@@ -31,16 +31,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Related Reading', anchor: '#related' },
     ],
-    intro: 'Cursor Pro and Continue.dev were two widely compared AI coding assistants in early 2026. In June 2026, Cursor acquired the Continue.dev team in an acqui-hire and Continue.dev was discontinued: the final v2.0.0 release shipped on June 19, 2026, the GitHub repository is read-only, and hosted user data was scheduled for deletion after the July 15, 2026 export deadline. Cursor itself has changed too: [Cursor announced on August 14, 2026](https://cursor.com/blog/joining-spacex) that SpaceX had completed its acquisition, new customers buy The X Subscription since October 12, 2026, and on [November 30, 2026 Cursor became Grok Build](https://grok.com/news/cursor-is-now-grok-build). Cline, the usual Continue.dev replacement, [is joining Replit](https://cline.bot/announcement). This article covers what happened to Continue.dev, the current Cursor plans and which open-source tools replace it.',
+    intro: 'Cursor Pro and Continue.dev were two widely compared AI coding assistants in early 2026. In June 2026, Cursor acquired the Continue.dev team in an acqui-hire and Continue.dev was discontinued: the final v2.0.0 release shipped on June 19, 2026, the GitHub repository is read-only, and hosted user data was reportedly scheduled for deletion after a July 15, 2026 export deadline. Cursor itself has changed too: [Cursor announced on August 14, 2026](https://cursor.com/blog/joining-spacex) that SpaceX had completed its acquisition, new customers buy The X Subscription since October 12, 2026, and on [November 30, 2026 Cursor became Grok Build](https://grok.com/news/cursor-is-now-grok-build). Cline, the usual Continue.dev replacement, [is joining Replit](https://cline.bot/announcement). This article covers what happened to Continue.dev, the current Cursor plans and which open-source tools replace it.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Cursor acquired the Continue.dev team in June 2026 and Continue.dev is discontinued — final release v2.0.0 on June 19, 2026, repository read-only, export deadline was July 15, 2026',
+          'Cursor acquired the Continue.dev team in June 2026 and Continue.dev is discontinued — final release v2.0.0 on June 19, 2026, repository read-only, the export deadline was reportedly July 15, 2026',
           'Stale-project warning: no Continue.dev release since June 19, 2026 and no commit to its main branch since July 21, 2026 — existing installs get no feature or security updates',
           'Cursor was renamed Grok Build on November 30, 2026; Pro ($20/month) is a legacy plan, and new plans are Plus $8, Premium $30, Super $100 and Ultra $200 per month',
-          'Only Premium and above include third-party models such as Claude and GPT, billed at API list price from prepaid credit; Plus covers Grok Build\'s own models (Grok and Composer)',
+          'Only Premium and above offer third-party models such as Claude and GPT, charged to prepaid credit at the API\'s list price; Plus covers Grok Build\'s own models (Grok and Composer)',
           'Free open-source replacements: Cline (Apache 2.0, v4.1.30 on December 16, 2026) and Kilo Code (MIT, v7.10.0 on December 18, 2026), both usable with Ollama',
           'Cline is joining Replit: Cline accounts, credits and ClinePass end on January 15, 2027; the open-source extension keeps working with your own provider or a local model',
         ],
@@ -49,8 +49,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Best Pick: Cursor Premium for Cloud, Cline for Local (Continue.dev Is Discontinued)',
         content: [
-          '<strong>Cursor Premium ($30/month) is the lowest new Cursor plan that includes third-party models such as Claude and GPT, and Cline is a free replacement for Continue.dev that runs local models. Continue.dev itself is no longer an option — Cursor acquired the team in June 2026 and its last release was June 19, 2026.</strong>',
-          'Cursor\'s old Pro plan ($20/month) is a legacy plan: it is not available to new customers, but existing subscribers keep it until they switch or cancel. New customers choose a plan on The X Subscription, launched October 12, 2026: Plus $8, Premium $30, Super $100 and Ultra $200 per month ($80, $300, $1,000 and $2,000 per year), before tax. Paid plans share one weekly usage pool between Grok Build and the Grok apps. Plus covers Grok Build\'s own models only; Premium and above can also use third-party models such as Claude, GPT and Gemini, billed at API list price from prepaid credit.',
+          '<strong>Cursor Premium ($30/month) is the lowest new Cursor plan that offers third-party models such as Claude and GPT, and Cline is a free replacement for Continue.dev that runs local models. Continue.dev itself is no longer an option — Cursor acquired the team in June 2026 and its last release was June 19, 2026.</strong>',
+          'Cursor\'s old Pro plan ($20/month) is a legacy plan: it is not available to new customers, but existing subscribers keep it until they switch or cancel. New customers choose a plan on The X Subscription, launched October 12, 2026: Plus $8, Premium $30, Super $100 and Ultra $200 per month ($80, $300, $1,000 and $2,000 per year), before tax. Paid plans share one weekly usage pool between Grok Build and the Grok apps. Plus covers Grok Build\'s own models only; Premium and above can also use third-party models such as Claude, GPT and Gemini, charged to prepaid credit at the API\'s list price.',
           'Cline is the recommended free alternative for the workflows Continue.dev served: Apache 2.0, a VS Code extension, a JetBrains plugin, a CLI and a desktop app, with support for Ollama, LM Studio and OpenAI-compatible APIs. Its latest release is v4.1.30 (December 16, 2026). On December 16, 2026 Cline announced that it [is joining Replit](https://cline.bot/announcement): new Cline sign-ups are closed, and Cline credits and ClinePass end on January 15, 2027. The code stays Apache 2.0 and works with your own API key or a local model; the announcement does not set out a development roadmap.',
         ],
         affiliateLinks: [
@@ -86,7 +86,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Feature': 'Last update',
-            'Cursor': 'December 7, 2026',
+            'Cursor': 'December 16, 2026',
             'Continue.dev (discontinued)': 'Release June 19; commit July 21, 2026 — stale',
             'Cline (replacement)': 'December 16, 2026 (v4.1.30)',
           },
@@ -103,14 +103,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Cline (replacement)': 'VS Code, JetBrains, CLI, desktop app',
           },
           {
-            'Feature': 'Cloud models included',
+            'Feature': 'Cloud models on offer',
             'Cursor': 'Premium+: third-party at API price; Plus: own only',
             'Continue.dev (discontinued)': 'No — bring your own API key',
             'Cline (replacement)': 'No — bring your own API key',
           },
           {
             'Feature': 'Local model support',
-            'Cursor': 'Not documented; requests go via its servers',
+            'Cursor': 'Desktop: not documented; Grok Build CLI: Ollama',
             'Continue.dev (discontinued)': 'Ollama, LM Studio, vLLM and others',
             'Cline (replacement)': 'Ollama, LM Studio, OpenAI-compatible APIs',
           },
@@ -121,10 +121,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Moving Off Continue.dev: What to Check First',
         items: [
           'The installed extension can still be used, but no fixes will follow. The [final 2.0.0 release](https://github.com/continuedev/continue) removed anonymous telemetry and authentication.',
-          'The July 15, 2026 export deadline for hosted data has passed. Set up your providers, model names and API keys again in the new tool.',
+          'The export deadline for hosted data, reportedly July 15, 2026, has passed. Set up your providers, model names and API keys again in the new tool.',
           'JetBrains users: Continue\'s README recommends its CLI over its own JetBrains plugin. Both Cline and Kilo Code publish JetBrains plugins.',
           '[Kilo Code](https://kilo.ai) — MIT license, VS Code, JetBrains and CLI, supports Ollama and LM Studio. Latest release v7.10.0 (December 18, 2026).',
-          '⚠️ [Aider](https://aider.chat) — terminal only, and stale: latest release v0.86.0 on August 9, 2025, last commit May 22, 2026. It may be unmaintained, so check before relying on it.',
+          '⚠️ [Aider](https://aider.chat) — terminal only, and stale: latest PyPI release 0.86.2 on February 12, 2026, last commit May 22, 2026. It may be unmaintained, so check before relying on it.',
           'Roo Code, another name you may find in older lists, is [archived on GitHub](https://github.com/RooCodeInc/Roo-Code); its last release was May 15, 2026.',
         ],
       },
@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cursor Pro Today: Keep the $20 Legacy Plan or Switch?',
         content: [
           'Existing Pro subscribers keep the $20/month plan until they switch or cancel. It has two monthly pools, one for included models and one for third-party models. The closest new plan is Premium at $30/month, which has no included third-party allowance: Claude, GPT and Gemini are paid from prepaid credit, and you can set a monthly limit for extra usage. The [legacy plan documentation](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) calls switching optional and permanent.',
-          'Team seats cost $30 (Premium), $100 (Super) or $200 (Ultra) per month, and third-party requests on team plans can carry an extra $0.25 per million tokens. You can [add your own API key](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) on Premium and above and on legacy Pro, Pro+ and Ultra, but it works with chat models only, Tab completion stays on built-in models and every request goes through Grok Build\'s servers. The documentation does not describe connecting a local model server.',
+          'Team seats cost $30 (Premium), $100 (Super) or $200 (Ultra) per month, and third-party requests on team plans can carry an extra $0.25 per million tokens. You can [add your own API key](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) on Premium and above and on legacy Pro, Pro+ and Ultra, but it works with chat models only, Tab completion stays on built-in models and every request goes through Grok Build\'s servers. The desktop app documentation does not describe connecting a local model server; the separate Grok Build CLI documents Ollama.',
         ],
       },
       faq: {
@@ -146,11 +146,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Is Continue.dev still available?',
-            a: 'The extension and source code remain available, but the product is discontinued and has had no release since June 19, 2026. The repository states it is no longer actively maintained, so existing installations receive no feature or security updates. The July 15, 2026 deadline for exporting hosted-account data has passed. Open-source replacements include Cline and Kilo Code.',
+            a: 'The extension and source code remain available, but the product is discontinued and has had no release since June 19, 2026. The repository states it is no longer actively maintained, so existing installations receive no feature or security updates. The deadline for exporting hosted-account data, reportedly July 15, 2026, has passed. Open-source replacements include Cline and Kilo Code.',
           },
           {
             q: 'What should Continue.dev users switch to?',
-            a: 'Cline and Kilo Code are the closest replacements: both are open source, work in VS Code and JetBrains and can use local models through Ollama. Aider is an option for terminal-only work, but its latest release (v0.86.0) dates from August 9, 2025 and its last commit from May 22, 2026, so it may be unmaintained.',
+            a: 'Cline and Kilo Code are the closest replacements: both are open source, work in VS Code and JetBrains and can use local models through Ollama. Aider is an option for terminal-only work, but its latest PyPI release (0.86.2) dates from February 12, 2026 and its last commit from May 22, 2026, so it may be unmaintained.',
           },
           {
             q: 'Who owns Cursor now?',
@@ -158,15 +158,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Is Cursor Pro still available?',
-            a: 'Not to new customers. Pro ($20/month) is now a legacy plan: existing subscribers keep it until they switch or cancel, with two monthly usage pools (included models and other models) plus on-demand usage. New customers choose Plus ($8/month), Premium ($30), Super ($100) or Ultra ($200). Switching away from a legacy plan is permanent.',
+            a: 'Not to new customers. Pro ($20/month) is now a legacy plan: existing subscribers keep it until they switch or cancel, with two usage pools that reset monthly, one for included models and one for the rest, plus on-demand usage. New customers choose Plus ($8/month), Premium ($30), Super ($100) or Ultra ($200). Switching away from a legacy plan is permanent.',
           },
           {
             q: 'How does the new Cursor usage pool work?',
-            a: 'Paid plans share one weekly pool across Grok Build and the Grok apps. It is measured as a multiple of Plus (Premium 4x, Super 15x, Ultra 50x) rather than in tokens. Third-party models such as Claude and GPT are not drawn from the pool; on Premium and above they are billed at API list price from prepaid credit.',
+            a: 'Paid plans share one weekly pool across Grok Build and the Grok apps. It is measured as a multiple of Plus (Premium 4x, Super 15x, Ultra 50x) rather than in tokens. Third-party models such as Claude and GPT are not drawn from the pool; on Premium and above they are charged to prepaid credit at the API\'s list price.',
           },
           {
             q: 'Is Cursor worth it compared with Cline?',
-            a: 'Pick Cursor Premium ($30/month) if you want one editor with agent features and hosted frontier models, and remember that Claude and GPT usage is billed on top at API list price. Pick Cline if you run local models through Ollama or already pay for API access, because it is free and open source. Plus ($8/month) includes Grok Build\'s own models only.',
+            a: 'Pick Cursor Premium ($30/month) if you want one editor with agent features and hosted frontier models, and remember that Claude and GPT usage is billed on top at API list price. Pick Cline if you want a free, open-source VS Code or JetBrains extension that runs local models through Ollama or uses API access you already pay for. Plus ($8/month) allows Grok Build\'s own models only.',
           },
           {
             q: 'Is Cursor now called Grok Build?',
@@ -217,16 +217,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Weiterführende Artikel', anchor: '#related' },
     ],
-    intro: 'Cursor Pro und Continue.dev gehörten Anfang 2026 zu den meistverglichenen KI-Coding-Assistenten. Im Juni 2026 hat Cursor das Continue.dev-Team in einem Acqui-Hire übernommen, und Continue.dev wurde eingestellt: Das finale Release v2.0.0 erschien am 19. Juni 2026, das GitHub-Repository ist schreibgeschützt, und die Daten gehosteter Konten sollten nach der Export-Frist am 15. Juli 2026 gelöscht werden. Auch Cursor selbst hat sich verändert: [Cursor gab am 14. August 2026 bekannt](https://cursor.com/blog/joining-spacex), dass SpaceX die Übernahme abgeschlossen hat, Neukunden buchen seit dem 12. Oktober 2026 The X Subscription, und am [30. November 2026 wurde Cursor zu Grok Build](https://grok.com/news/cursor-is-now-grok-build). Cline, der übliche Ersatz für Continue.dev, [wechselt zu Replit](https://cline.bot/announcement). Dieser Artikel zeigt, was mit Continue.dev passiert ist, welche Cursor-Pläne es heute gibt und welche Open-Source-Tools es ersetzen.',
+    intro: 'Cursor Pro und Continue.dev gehörten Anfang 2026 zu den meistverglichenen KI-Coding-Assistenten. Im Juni 2026 hat Cursor das Continue.dev-Team in einem Acqui-Hire übernommen, und Continue.dev wurde eingestellt: Das finale Release v2.0.0 erschien am 19. Juni 2026, das GitHub-Repository ist schreibgeschützt, und die Daten gehosteter Konten sollten Berichten zufolge nach der Export-Frist am 15. Juli 2026 gelöscht werden. Auch Cursor selbst hat sich verändert: [Cursor gab am 14. August 2026 bekannt](https://cursor.com/blog/joining-spacex), dass SpaceX die Übernahme abgeschlossen hat, Neukunden buchen seit dem 12. Oktober 2026 The X Subscription, und am [30. November 2026 wurde Cursor zu Grok Build](https://grok.com/news/cursor-is-now-grok-build). Cline, der übliche Ersatz für Continue.dev, [wechselt zu Replit](https://cline.bot/announcement). Dieser Artikel zeigt, was mit Continue.dev passiert ist, welche Cursor-Pläne es heute gibt und welche Open-Source-Tools es ersetzen.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Cursor hat das Continue.dev-Team im Juni 2026 übernommen und Continue.dev eingestellt — finales Release v2.0.0 am 19. Juni 2026, Repository schreibgeschützt, Export-Frist war der 15. Juli 2026',
+          'Cursor hat das Continue.dev-Team im Juni 2026 übernommen und Continue.dev eingestellt — finales Release v2.0.0 am 19. Juni 2026, Repository schreibgeschützt, Export-Frist war Berichten zufolge der 15. Juli 2026',
           'Warnung vor veraltetem Projekt: kein Continue.dev-Release seit dem 19. Juni 2026 und kein Commit auf dem Hauptzweig seit dem 21. Juli 2026 — bestehende Installationen erhalten weder Funktions- noch Sicherheitsupdates',
           'Cursor heißt seit dem 30. November 2026 Grok Build; Pro (20 $/Monat) ist ein Legacy-Plan, neu gibt es Plus 8 $, Premium 30 $, Super 100 $ und Ultra 200 $ pro Monat',
-          'Nur Premium und höher enthalten Drittanbieter-Modelle wie Claude und GPT, abgerechnet zum API-Listenpreis über Guthaben im Voraus; Plus umfasst die eigenen Modelle von Grok Build (Grok und Composer)',
+          'Nur Premium und höher bieten Drittanbieter-Modelle wie Claude und GPT an, zulasten eines Prepaid-Guthabens zum Listenpreis der API; Plus umfasst die eigenen Modelle von Grok Build (Grok und Composer)',
           'Kostenloser Open-Source-Ersatz: Cline (Apache 2.0, v4.1.30 am 16. Dezember 2026) und Kilo Code (MIT, v7.10.0 am 18. Dezember 2026), beide mit Ollama nutzbar',
           'Cline wechselt zu Replit: Cline-Konten, Guthaben und ClinePass enden am 15. Januar 2027; die Open-Source-Erweiterung läuft mit eigenem Anbieter oder lokalem Modell weiter',
         ],
@@ -235,8 +235,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Beste Wahl: Cursor Premium für Cloud, Cline für lokal (Continue.dev ist eingestellt)',
         content: [
-          '<strong>Cursor Premium (30 $/Monat) ist der günstigste neue Cursor-Plan mit Drittanbieter-Modellen wie Claude und GPT, und Cline ist ein kostenloser Ersatz für Continue.dev, der lokale Modelle ausführt. Continue.dev selbst ist keine Option mehr — Cursor hat das Team im Juni 2026 übernommen, das letzte Release war am 19. Juni 2026.</strong>',
-          'Cursors alter Pro-Plan (20 $/Monat) ist ein Legacy-Plan: Neukunden können ihn nicht mehr buchen, bestehende Abonnenten behalten ihn, bis sie wechseln oder kündigen. Neukunden wählen einen Plan über The X Subscription, gestartet am 12. Oktober 2026: Plus 8 $, Premium 30 $, Super 100 $ und Ultra 200 $ pro Monat (80 $, 300 $, 1.000 $ und 2.000 $ pro Jahr), jeweils zzgl. Steuern. Bezahlte Pläne teilen sich ein wöchentliches Nutzungskontingent für Grok Build und die Grok-Apps. Plus umfasst nur die eigenen Modelle von Grok Build; Premium und höher können zusätzlich Drittanbieter-Modelle wie Claude, GPT und Gemini nutzen, abgerechnet zum API-Listenpreis über Guthaben im Voraus.',
+          '<strong>Cursor Premium (30 $/Monat) ist der günstigste neue Cursor-Plan, der Drittanbieter-Modelle wie Claude und GPT anbietet, und Cline ist ein kostenloser Ersatz für Continue.dev, der lokale Modelle ausführt. Continue.dev selbst ist keine Option mehr — Cursor hat das Team im Juni 2026 übernommen, das letzte Release war am 19. Juni 2026.</strong>',
+          'Cursors alter Pro-Plan (20 $/Monat) ist ein Legacy-Plan: Neukunden können ihn nicht mehr buchen, bestehende Abonnenten behalten ihn, bis sie wechseln oder kündigen. Neukunden wählen einen Plan über The X Subscription, gestartet am 12. Oktober 2026: Plus 8 $, Premium 30 $, Super 100 $ und Ultra 200 $ pro Monat (80 $, 300 $, 1.000 $ und 2.000 $ pro Jahr), jeweils zzgl. Steuern. Bezahlte Pläne teilen sich ein wöchentliches Nutzungskontingent für Grok Build und die Grok-Apps. Plus umfasst nur die eigenen Modelle von Grok Build; Premium und höher können zusätzlich Drittanbieter-Modelle wie Claude, GPT und Gemini nutzen, zulasten eines Prepaid-Guthabens zum Listenpreis der API.',
           'Cline ist die empfohlene kostenlose Alternative für die Workflows, die Continue.dev abdeckte: Apache 2.0, VS-Code-Erweiterung, JetBrains-Plugin, CLI und Desktop-App, mit Unterstützung für Ollama, LM Studio und OpenAI-kompatible APIs. Das jüngste Release ist v4.1.30 (16. Dezember 2026). Am 16. Dezember 2026 gab Cline bekannt, dass es [zu Replit wechselt](https://cline.bot/announcement): Neue Cline-Anmeldungen sind geschlossen, und Cline-Guthaben sowie ClinePass enden am 15. Januar 2027. Der Code bleibt unter Apache 2.0 und funktioniert mit eigenem API-Schlüssel oder einem lokalen Modell; eine Entwicklungs-Roadmap nennt die Ankündigung nicht.',
         ],
         affiliateLinks: [
@@ -272,7 +272,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Merkmal': 'Letztes Update',
-            'Cursor': '7. Dezember 2026',
+            'Cursor': '16. Dezember 2026',
             'Continue.dev (eingestellt)': 'Release 19.6.; Commit 21.7.2026 — veraltet',
             'Cline (Ersatz)': '16. Dezember 2026 (v4.1.30)',
           },
@@ -289,14 +289,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Cline (Ersatz)': 'VS Code, JetBrains, CLI, Desktop-App',
           },
           {
-            'Merkmal': 'Cloud-Modelle enthalten',
+            'Merkmal': 'Cloud-Modelle im Angebot',
             'Cursor': 'Premium+: Drittanbieter zum API-Preis; Plus: nur eigene',
             'Continue.dev (eingestellt)': 'Nein — eigener API-Schlüssel',
             'Cline (Ersatz)': 'Nein — eigener API-Schlüssel',
           },
           {
             'Merkmal': 'Unterstützung lokaler Modelle',
-            'Cursor': 'Nicht dokumentiert; Anfragen über eigene Server',
+            'Cursor': 'Desktop: nicht dokumentiert; CLI: Ollama',
             'Continue.dev (eingestellt)': 'Ollama, LM Studio, vLLM u. a.',
             'Cline (Ersatz)': 'Ollama, LM Studio, OpenAI-kompatible APIs',
           },
@@ -307,10 +307,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Umstieg von Continue.dev: Das sollten Sie zuerst prüfen',
         items: [
           'Die installierte Erweiterung lässt sich weiter nutzen, Fehlerbehebungen folgen aber nicht mehr. Das [finale Release 2.0.0](https://github.com/continuedev/continue) hat anonyme Telemetrie und Anmeldung entfernt.',
-          'Die Export-Frist für gehostete Daten am 15. Juli 2026 ist abgelaufen. Richten Sie Anbieter, Modellnamen und API-Schlüssel im neuen Tool erneut ein.',
+          'Die Export-Frist für gehostete Daten, Berichten zufolge der 15. Juli 2026, ist abgelaufen. Richten Sie Anbieter, Modellnamen und API-Schlüssel im neuen Tool erneut ein.',
           'JetBrains-Nutzer: Laut README empfiehlt Continue die CLI statt des eigenen JetBrains-Plugins. Cline und Kilo Code bieten beide JetBrains-Plugins an.',
           '[Kilo Code](https://kilo.ai) — MIT-Lizenz, VS Code, JetBrains und CLI, unterstützt Ollama und LM Studio. Jüngstes Release v7.10.0 (18. Dezember 2026).',
-          '⚠️ [Aider](https://aider.chat) — nur fürs Terminal und veraltet: jüngstes Release v0.86.0 am 9. August 2025, letzter Commit am 22. Mai 2026. Möglicherweise nicht mehr gepflegt, also vor dem Einsatz prüfen.',
+          '⚠️ [Aider](https://aider.chat) — nur fürs Terminal und veraltet: jüngstes PyPI-Release 0.86.2 am 12. Februar 2026, letzter Commit am 22. Mai 2026. Möglicherweise nicht mehr gepflegt, also vor dem Einsatz prüfen.',
           'Roo Code, das in älteren Listen noch auftaucht, ist [auf GitHub archiviert](https://github.com/RooCodeInc/Roo-Code); das letzte Release war am 15. Mai 2026.',
         ],
       },
@@ -319,7 +319,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cursor Pro heute: Legacy-Plan für 20 $ behalten oder wechseln?',
         content: [
           'Bestehende Pro-Abonnenten behalten den Plan für 20 $/Monat, bis sie wechseln oder kündigen. Er hat zwei monatliche Kontingente, eines für enthaltene Modelle und eines für Drittanbieter-Modelle. Der nächstliegende neue Plan ist Premium für 30 $/Monat, der kein Drittanbieter-Kontingent enthält: Claude, GPT und Gemini werden aus Guthaben bezahlt, für Zusatznutzung lässt sich ein Monatslimit setzen. Die [Dokumentation zu den Legacy-Plänen](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) bezeichnet den Wechsel als freiwillig und endgültig.',
-          'Team-Plätze kosten 30 $ (Premium), 100 $ (Super) oder 200 $ (Ultra) pro Monat, und Drittanbieter-Anfragen in Team-Plänen können zusätzlich 0,25 $ pro Million Tokens kosten. Einen [eigenen API-Schlüssel](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) können Sie ab Premium sowie in den Legacy-Plänen Pro, Pro+ und Ultra hinterlegen, er gilt aber nur für Chat-Modelle, die Tab-Vervollständigung bleibt bei den eingebauten Modellen, und jede Anfrage läuft über die Server von Grok Build. Die Anbindung eines lokalen Modellservers beschreibt die Dokumentation nicht.',
+          'Team-Plätze kosten 30 $ (Premium), 100 $ (Super) oder 200 $ (Ultra) pro Monat, und Drittanbieter-Anfragen in Team-Plänen können zusätzlich 0,25 $ pro Million Tokens kosten. Einen [eigenen API-Schlüssel](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) können Sie ab Premium sowie in den Legacy-Plänen Pro, Pro+ und Ultra hinterlegen, er gilt aber nur für Chat-Modelle, die Tab-Vervollständigung bleibt bei den eingebauten Modellen, und jede Anfrage läuft über die Server von Grok Build. Für die Desktop-App ist kein lokaler Modellserver dokumentiert; die separate Grok-Build-CLI dokumentiert Ollama.',
         ],
       },
       faq: {
@@ -332,11 +332,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Ist Continue.dev noch verfügbar?',
-            a: 'Erweiterung und Quellcode sind weiterhin verfügbar, doch das Produkt ist eingestellt und hat seit dem 19. Juni 2026 kein Release mehr erhalten. Laut Repository wird es nicht mehr aktiv gepflegt, bestehende Installationen erhalten also weder Funktions- noch Sicherheitsupdates. Die Frist zum Export gehosteter Kontodaten am 15. Juli 2026 ist abgelaufen. Open-Source-Ersatz sind zum Beispiel Cline und Kilo Code.',
+            a: 'Erweiterung und Quellcode sind weiterhin verfügbar, doch das Produkt ist eingestellt und hat seit dem 19. Juni 2026 kein Release mehr erhalten. Laut Repository wird es nicht mehr aktiv gepflegt, bestehende Installationen erhalten also weder Funktions- noch Sicherheitsupdates. Die Frist zum Export gehosteter Kontodaten, Berichten zufolge der 15. Juli 2026, ist abgelaufen. Open-Source-Ersatz sind zum Beispiel Cline und Kilo Code.',
           },
           {
             q: 'Worauf sollen Continue.dev-Nutzer wechseln?',
-            a: 'Cline und Kilo Code sind die nächsten Ersatzlösungen: Beide sind Open Source, laufen in VS Code und JetBrains und können über Ollama lokale Modelle nutzen. Aider ist eine Option für reines Terminal-Arbeiten, doch sein jüngstes Release (v0.86.0) stammt vom 9. August 2025 und der letzte Commit vom 22. Mai 2026 — möglicherweise wird es nicht mehr gepflegt.',
+            a: 'Cline und Kilo Code sind die nächsten Ersatzlösungen: Beide sind Open Source, laufen in VS Code und JetBrains und können über Ollama lokale Modelle nutzen. Aider ist eine Option für reines Terminal-Arbeiten, doch sein jüngstes PyPI-Release (0.86.2) stammt vom 12. Februar 2026 und der letzte Commit vom 22. Mai 2026 — möglicherweise wird es nicht mehr gepflegt.',
           },
           {
             q: 'Wem gehört Cursor jetzt?',
@@ -344,15 +344,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Ist Cursor Pro noch erhältlich?',
-            a: 'Nicht für Neukunden. Pro (20 $/Monat) ist jetzt ein Legacy-Plan: Bestehende Abonnenten behalten ihn, bis sie wechseln oder kündigen, mit zwei monatlichen Nutzungskontingenten (enthaltene und andere Modelle) plus Nutzung auf Abruf. Neukunden wählen Plus (8 $/Monat), Premium (30 $), Super (100 $) oder Ultra (200 $). Ein Wechsel aus einem Legacy-Plan ist endgültig.',
+            a: 'Nicht für Neukunden. Pro (20 $/Monat) ist jetzt ein Legacy-Plan: Bestehende Abonnenten behalten ihn, bis sie wechseln oder kündigen, mit zwei Nutzungskontingenten, die monatlich neu beginnen (eines für enthaltene Modelle, eines für alle übrigen), plus Nutzung auf Abruf. Neukunden wählen Plus (8 $/Monat), Premium (30 $), Super (100 $) oder Ultra (200 $). Ein Wechsel aus einem Legacy-Plan ist endgültig.',
           },
           {
             q: 'Wie funktioniert das neue Cursor-Nutzungskontingent?',
-            a: 'Bezahlte Pläne teilen sich ein wöchentliches Kontingent für Grok Build und die Grok-Apps. Es wird als Vielfaches von Plus gemessen (Premium 4x, Super 15x, Ultra 50x), nicht in Tokens. Drittanbieter-Modelle wie Claude und GPT zählen nicht zum Kontingent; ab Premium werden sie zum API-Listenpreis über Guthaben im Voraus abgerechnet.',
+            a: 'Bezahlte Pläne teilen sich ein wöchentliches Kontingent für Grok Build und die Grok-Apps. Es wird als Vielfaches von Plus gemessen (Premium 4x, Super 15x, Ultra 50x), nicht in Tokens. Drittanbieter-Modelle wie Claude und GPT zählen nicht zum Kontingent; ab Premium werden sie zulasten eines Prepaid-Guthabens zum Listenpreis der API abgerechnet.',
           },
           {
             q: 'Lohnt sich Cursor im Vergleich zu Cline?',
-            a: 'Wählen Sie Cursor Premium (30 $/Monat), wenn Sie einen Editor mit Agent-Funktionen und gehosteten Frontier-Modellen an einem Ort wollen — Claude- und GPT-Nutzung kommt zum API-Listenpreis hinzu. Wählen Sie Cline, wenn Sie lokale Modelle über Ollama betreiben oder bereits API-Zugang bezahlen, da es kostenlos und Open Source ist. Plus (8 $/Monat) umfasst nur die eigenen Modelle von Grok Build.',
+            a: 'Wählen Sie Cursor Premium (30 $/Monat), wenn Sie einen Editor mit Agent-Funktionen und gehosteten Frontier-Modellen an einem Ort wollen — Claude- und GPT-Nutzung kommt zum API-Listenpreis hinzu. Wählen Sie Cline, wenn Sie eine kostenlose Open-Source-Erweiterung für VS Code oder JetBrains wollen, die lokale Modelle über Ollama ausführt oder Ihren bereits bezahlten API-Zugang nutzt. Plus (8 $/Monat) erlaubt nur die eigenen Modelle von Grok Build.',
           },
           {
             q: 'Heißt Cursor jetzt Grok Build?',
@@ -403,16 +403,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Lectures complémentaires', anchor: '#related' },
     ],
-    intro: 'Cursor Pro et Continue.dev comptaient parmi les assistants de code IA les plus comparés début 2026. En juin 2026, Cursor a racheté l\'équipe de Continue.dev lors d\'un acqui-hire et Continue.dev a été arrêté : la dernière version v2.0.0 est sortie le 19 juin 2026, le dépôt GitHub est en lecture seule et les données des comptes hébergés devaient être supprimées après la date limite d\'export du 15 juillet 2026. Cursor a changé lui aussi : [Cursor a annoncé le 14 août 2026](https://cursor.com/blog/joining-spacex) que SpaceX avait finalisé son acquisition, les nouveaux clients souscrivent The X Subscription depuis le 12 octobre 2026 et, le [30 novembre 2026, Cursor est devenu Grok Build](https://grok.com/news/cursor-is-now-grok-build). Cline, le remplaçant habituel de Continue.dev, [rejoint Replit](https://cline.bot/announcement). Cet article explique ce qui est arrivé à Continue.dev, les forfaits actuels de Cursor et les outils open source qui le remplacent.',
+    intro: 'Cursor Pro et Continue.dev comptaient parmi les assistants de code IA les plus comparés début 2026. En juin 2026, Cursor a racheté l\'équipe de Continue.dev lors d\'un acqui-hire et Continue.dev a été arrêté : la dernière version v2.0.0 est sortie le 19 juin 2026, le dépôt GitHub est en lecture seule et les données des comptes hébergés devaient, selon la presse, être supprimées après la date limite d\'export du 15 juillet 2026. Cursor a changé lui aussi : [Cursor a annoncé le 14 août 2026](https://cursor.com/blog/joining-spacex) que SpaceX avait finalisé son acquisition, les nouveaux clients souscrivent The X Subscription depuis le 12 octobre 2026 et, le [30 novembre 2026, Cursor est devenu Grok Build](https://grok.com/news/cursor-is-now-grok-build). Cline, le remplaçant habituel de Continue.dev, [rejoint Replit](https://cline.bot/announcement). Cet article explique ce qui est arrivé à Continue.dev, les forfaits actuels de Cursor et les outils open source qui le remplacent.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Cursor a racheté l\'équipe de Continue.dev en juin 2026 et Continue.dev est arrêté — dernière version v2.0.0 le 19 juin 2026, dépôt en lecture seule, date limite d\'export le 15 juillet 2026',
+          'Cursor a racheté l\'équipe de Continue.dev en juin 2026 et Continue.dev est arrêté — dernière version v2.0.0 le 19 juin 2026, dépôt en lecture seule, date limite d\'export, selon la presse, le 15 juillet 2026',
           'Avertissement projet obsolète : aucune version de Continue.dev depuis le 19 juin 2026 et aucun commit sur sa branche principale depuis le 21 juillet 2026 — les installations existantes ne reçoivent ni nouveautés ni correctifs de sécurité',
           'Cursor s\'appelle Grok Build depuis le 30 novembre 2026 ; Pro (20 $/mois) est un forfait hérité, les nouveaux forfaits sont Plus 8 $, Premium 30 $, Super 100 $ et Ultra 200 $ par mois',
-          'Seuls Premium et au-dessus incluent des modèles tiers comme Claude et GPT, facturés au tarif API public via un crédit prépayé ; Plus couvre les modèles propres à Grok Build (Grok et Composer)',
+          'Seuls Premium et au-dessus proposent des modèles tiers comme Claude et GPT, débités d\'un crédit prépayé au tarif public de l\'API ; Plus couvre les modèles propres à Grok Build (Grok et Composer)',
           'Remplaçants open source gratuits : Cline (Apache 2.0, v4.1.30 le 16 décembre 2026) et Kilo Code (MIT, v7.10.0 le 18 décembre 2026), tous deux utilisables avec Ollama',
           'Cline rejoint Replit : les comptes, crédits et ClinePass de Cline prennent fin le 15 janvier 2027 ; l\'extension open source continue de fonctionner avec votre fournisseur ou un modèle local',
         ],
@@ -422,7 +422,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Meilleur choix : Cursor Premium pour le cloud, Cline pour le local (Continue.dev est arrêté)',
         content: [
           '<strong>Cursor Premium (30 $/mois) est le nouveau forfait Cursor le moins cher incluant des modèles tiers comme Claude et GPT, et Cline est un remplaçant gratuit de Continue.dev qui exécute des modèles locaux. Continue.dev n\'est plus une option — Cursor a racheté l\'équipe en juin 2026 et sa dernière version date du 19 juin 2026.</strong>',
-          'L\'ancien forfait Pro de Cursor (20 $/mois) est un forfait hérité : il n\'est plus proposé aux nouveaux clients, mais les abonnés actuels le gardent jusqu\'à ce qu\'ils changent ou résilient. Les nouveaux clients choisissent un forfait sur The X Subscription, lancée le 12 octobre 2026 : Plus 8 $, Premium 30 $, Super 100 $ et Ultra 200 $ par mois (80 $, 300 $, 1 000 $ et 2 000 $ par an), hors taxes. Les forfaits payants partagent un quota d\'usage hebdomadaire entre Grok Build et les applications Grok. Plus ne couvre que les modèles propres à Grok Build ; Premium et au-dessus peuvent aussi utiliser des modèles tiers comme Claude, GPT et Gemini, facturés au tarif API public via un crédit prépayé.',
+          'L\'ancien forfait Pro de Cursor (20 $/mois) est un forfait hérité : il n\'est plus proposé aux nouveaux clients, mais les abonnés actuels le gardent jusqu\'à ce qu\'ils changent ou résilient. Les nouveaux clients choisissent un forfait sur The X Subscription, lancée le 12 octobre 2026 : Plus 8 $, Premium 30 $, Super 100 $ et Ultra 200 $ par mois (80 $, 300 $, 1 000 $ et 2 000 $ par an), hors taxes. Les forfaits payants partagent un quota d\'usage hebdomadaire entre Grok Build et les applications Grok. Plus ne couvre que les modèles propres à Grok Build ; Premium et au-dessus peuvent aussi utiliser des modèles tiers comme Claude, GPT et Gemini, débités d\'un crédit prépayé au tarif public de l\'API.',
           'Cline est l\'alternative gratuite recommandée pour les usages de Continue.dev : Apache 2.0, extension VS Code, plugin JetBrains, CLI et application de bureau, avec la prise en charge d\'Ollama, de LM Studio et des API compatibles OpenAI. Sa dernière version est la v4.1.30 (16 décembre 2026). Le 16 décembre 2026, Cline a annoncé qu\'il [rejoint Replit](https://cline.bot/announcement) : les nouvelles inscriptions Cline sont fermées, et les crédits Cline et ClinePass prennent fin le 15 janvier 2027. Le code reste sous Apache 2.0 et fonctionne avec votre propre clé API ou un modèle local ; l\'annonce ne présente pas de feuille de route de développement.',
         ],
         affiliateLinks: [
@@ -458,7 +458,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Critère': 'Dernière mise à jour',
-            'Cursor': '7 décembre 2026',
+            'Cursor': '16 décembre 2026',
             'Continue.dev (arrêté)': 'Version 19/06 ; commit 21/07/2026 — obsolète',
             'Cline (remplaçant)': '16 décembre 2026 (v4.1.30)',
           },
@@ -475,14 +475,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Cline (remplaçant)': 'VS Code, JetBrains, CLI, application de bureau',
           },
           {
-            'Critère': 'Modèles cloud inclus',
+            'Critère': 'Modèles cloud proposés',
             'Cursor': 'Premium+ : tiers au tarif API ; Plus : propres',
             'Continue.dev (arrêté)': 'Non — votre propre clé API',
             'Cline (remplaçant)': 'Non — votre propre clé API',
           },
           {
             'Critère': 'Prise en charge des modèles locaux',
-            'Cursor': 'Non documentée ; requêtes via ses serveurs',
+            'Cursor': 'Bureau : non documenté ; CLI : Ollama',
             'Continue.dev (arrêté)': 'Ollama, LM Studio, vLLM et autres',
             'Cline (remplaçant)': 'Ollama, LM Studio, API compatibles OpenAI',
           },
@@ -493,10 +493,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Quitter Continue.dev : ce qu’il faut vérifier d’abord',
         items: [
           'L\'extension installée reste utilisable, mais aucun correctif ne suivra. La [version finale 2.0.0](https://github.com/continuedev/continue) a supprimé la télémétrie anonyme et l\'authentification.',
-          'La date limite d\'export des données hébergées, le 15 juillet 2026, est passée. Reconfigurez vos fournisseurs, noms de modèles et clés API dans le nouvel outil.',
+          'La date limite d\'export des données hébergées, selon la presse le 15 juillet 2026, est passée. Reconfigurez vos fournisseurs, noms de modèles et clés API dans le nouvel outil.',
           'Utilisateurs de JetBrains : le README de Continue recommande sa CLI plutôt que son plugin JetBrains. Cline et Kilo Code proposent tous deux un plugin JetBrains.',
           '[Kilo Code](https://kilo.ai) — licence MIT, VS Code, JetBrains et CLI, compatible Ollama et LM Studio. Dernière version v7.10.0 (18 décembre 2026).',
-          '⚠️ [Aider](https://aider.chat) — terminal uniquement, et obsolète : dernière version v0.86.0 le 9 août 2025, dernier commit le 22 mai 2026. Il n\'est peut-être plus maintenu, vérifiez avant de vous y fier.',
+          '⚠️ [Aider](https://aider.chat) — terminal uniquement, et obsolète : dernière version sur PyPI 0.86.2 le 12 février 2026, dernier commit le 22 mai 2026. Il n\'est peut-être plus maintenu, vérifiez avant de vous y fier.',
           'Roo Code, que l\'on trouve encore dans d\'anciennes listes, est [archivé sur GitHub](https://github.com/RooCodeInc/Roo-Code) ; sa dernière version date du 15 mai 2026.',
         ],
       },
@@ -505,7 +505,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cursor Pro aujourd’hui : garder le forfait hérité à 20 $ ou changer ?',
         content: [
           'Les abonnés Pro actuels gardent le forfait à 20 $/mois jusqu\'à ce qu\'ils changent ou résilient. Il comprend deux quotas mensuels, l\'un pour les modèles inclus, l\'autre pour les modèles tiers. Le nouveau forfait le plus proche est Premium à 30 $/mois, sans quota de modèles tiers inclus : Claude, GPT et Gemini sont payés par crédit prépayé, et vous pouvez fixer un plafond mensuel pour l\'usage supplémentaire. La [documentation des forfaits hérités](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) indique que le changement est facultatif et définitif.',
-          'Les sièges d\'équipe coûtent 30 $ (Premium), 100 $ (Super) ou 200 $ (Ultra) par mois, et les requêtes vers des modèles tiers en équipe peuvent ajouter 0,25 $ par million de jetons. Vous pouvez [ajouter votre propre clé API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) à partir de Premium et sur les anciens forfaits Pro, Pro+ et Ultra, mais elle ne vaut que pour les modèles de chat, la complétion Tab reste sur les modèles intégrés et chaque requête passe par les serveurs de Grok Build. La documentation ne décrit pas la connexion d\'un serveur de modèles local.',
+          'Les sièges d\'équipe coûtent 30 $ (Premium), 100 $ (Super) ou 200 $ (Ultra) par mois, et les requêtes vers des modèles tiers en équipe peuvent ajouter 0,25 $ par million de jetons. Vous pouvez [ajouter votre propre clé API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) à partir de Premium et sur les anciens forfaits Pro, Pro+ et Ultra, mais elle ne vaut que pour les modèles de chat, la complétion Tab reste sur les modèles intégrés et chaque requête passe par les serveurs de Grok Build. La documentation de l\'application de bureau ne décrit pas de serveur local ; la CLI Grok Build, distincte, documente Ollama.',
         ],
       },
       faq: {
@@ -518,11 +518,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Continue.dev est-il toujours disponible ?',
-            a: 'L\'extension et le code source restent disponibles, mais le produit est arrêté et n\'a plus reçu de version depuis le 19 juin 2026. Le dépôt indique qu\'il n\'est plus activement maintenu : les installations existantes ne reçoivent ni nouveautés ni correctifs de sécurité. La date limite d\'export des données de compte hébergé, le 15 juillet 2026, est passée. Cline et Kilo Code sont des remplaçants open source.',
+            a: 'L\'extension et le code source restent disponibles, mais le produit est arrêté et n\'a plus reçu de version depuis le 19 juin 2026. Le dépôt indique qu\'il n\'est plus activement maintenu : les installations existantes ne reçoivent ni nouveautés ni correctifs de sécurité. La date limite d\'export des données de compte hébergé, selon la presse le 15 juillet 2026, est passée. Cline et Kilo Code sont des remplaçants open source.',
           },
           {
             q: 'Vers quoi les utilisateurs de Continue.dev doivent-ils migrer ?',
-            a: 'Cline et Kilo Code sont les remplaçants les plus proches : tous deux open source, disponibles pour VS Code et JetBrains, avec des modèles locaux via Ollama. Aider convient à un usage en terminal seul, mais sa dernière version (v0.86.0) date du 9 août 2025 et son dernier commit du 22 mai 2026 : il n\'est peut-être plus maintenu.',
+            a: 'Cline et Kilo Code sont les remplaçants les plus proches : tous deux open source, disponibles pour VS Code et JetBrains, avec des modèles locaux via Ollama. Aider convient à un usage en terminal seul, mais sa dernière version sur PyPI (0.86.2) date du 12 février 2026 et son dernier commit du 22 mai 2026 : il n\'est peut-être plus maintenu.',
           },
           {
             q: 'À qui appartient Cursor maintenant ?',
@@ -530,15 +530,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Cursor Pro est-il encore disponible ?',
-            a: 'Pas pour les nouveaux clients. Pro (20 $/mois) est désormais un forfait hérité : les abonnés actuels le gardent jusqu\'à ce qu\'ils changent ou résilient, avec deux quotas mensuels (modèles inclus et autres modèles) plus un usage à la demande. Les nouveaux clients choisissent Plus (8 $/mois), Premium (30 $), Super (100 $) ou Ultra (200 $). Quitter un forfait hérité est définitif.',
+            a: 'Pas pour les nouveaux clients. Pro (20 $/mois) est désormais un forfait hérité : les abonnés actuels le gardent jusqu\'à ce qu\'ils changent ou résilient, avec deux quotas remis à zéro chaque mois, l\'un pour les modèles inclus et l\'autre pour le reste, plus un usage à la demande. Les nouveaux clients choisissent Plus (8 $/mois), Premium (30 $), Super (100 $) ou Ultra (200 $). Quitter un forfait hérité est définitif.',
           },
           {
             q: 'Comment fonctionne le nouveau quota d\'usage de Cursor ?',
-            a: 'Les forfaits payants partagent un quota hebdomadaire entre Grok Build et les applications Grok. Il est exprimé en multiple de Plus (Premium 4x, Super 15x, Ultra 50x) et non en jetons. Les modèles tiers comme Claude et GPT ne puisent pas dans ce quota ; à partir de Premium, ils sont facturés au tarif API public via un crédit prépayé.',
+            a: 'Les forfaits payants partagent un quota hebdomadaire entre Grok Build et les applications Grok. Il est exprimé en multiple de Plus (Premium 4x, Super 15x, Ultra 50x) et non en jetons. Les modèles tiers comme Claude et GPT ne puisent pas dans ce quota ; à partir de Premium, ils sont débités d\'un crédit prépayé au tarif public de l\'API.',
           },
           {
             q: 'Cursor vaut-il le coup face à Cline ?',
-            a: 'Choisissez Cursor Premium (30 $/mois) si vous voulez un éditeur avec des fonctions d\'agent et des modèles de pointe hébergés au même endroit, en sachant que Claude et GPT sont facturés en plus au tarif API public. Choisissez Cline si vous utilisez des modèles locaux via Ollama ou payez déjà un accès API, car il est gratuit et open source. Plus (8 $/mois) ne couvre que les modèles propres à Grok Build.',
+            a: 'Choisissez Cursor Premium (30 $/mois) si vous voulez un éditeur avec des fonctions d\'agent et des modèles de pointe hébergés au même endroit, en sachant que Claude et GPT sont facturés en plus au tarif API public. Choisissez Cline si vous voulez une extension gratuite et open source pour VS Code ou JetBrains, qui exécute des modèles locaux via Ollama ou utilise un accès API que vous payez déjà. Plus (8 $/mois) ne permet que les modèles propres à Grok Build.',
           },
           {
             q: 'Cursor s’appelle-t-il désormais Grok Build ?',
@@ -589,16 +589,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: '関連記事', anchor: '#related' },
     ],
-    intro: 'Cursor ProとContinue.devは、2026年初めによく比較されたAIコーディングアシスタントでした。2026年6月、CursorはアクイハイヤーでContinue.devのチームを買収し、Continue.devは終了しました。最終版のv2.0.0は2026年6月19日に公開され、GitHubリポジトリは読み取り専用となり、ホスト型アカウントのデータは2026年7月15日のエクスポート期限後に削除される予定でした。Cursor自体も変わりました。[Cursorは2026年8月14日](https://cursor.com/blog/joining-spacex)にSpaceXによる買収の完了を発表し、2026年10月12日以降の新規顧客はThe X Subscriptionを契約し、[2026年11月30日にCursorはGrok Buildになりました](https://grok.com/news/cursor-is-now-grok-build)。Continue.devの定番の代替であるClineは[Replitに合流します](https://cline.bot/announcement)。本記事では、Continue.devに何が起きたか、Cursorの現在のプラン、代わりになるオープンソースツールを解説します。',
+    intro: 'Cursor ProとContinue.devは、2026年初めによく比較されたAIコーディングアシスタントでした。2026年6月、CursorはアクイハイヤーでContinue.devのチームを買収し、Continue.devは終了しました。最終版のv2.0.0は2026年6月19日に公開され、GitHubリポジトリは読み取り専用となり、ホスト型アカウントのデータは2026年7月15日のエクスポート期限後に削除される予定と報じられていました。Cursor自体も変わりました。[Cursorは2026年8月14日](https://cursor.com/blog/joining-spacex)にSpaceXによる買収の完了を発表し、2026年10月12日以降の新規顧客はThe X Subscriptionを契約し、[2026年11月30日にCursorはGrok Buildになりました](https://grok.com/news/cursor-is-now-grok-build)。Continue.devの定番の代替であるClineは[Replitに合流します](https://cline.bot/announcement)。本記事では、Continue.devに何が起きたか、Cursorの現在のプラン、代わりになるオープンソースツールを解説します。',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Cursorは2026年6月にContinue.devのチームを買収し、Continue.devは終了 — 最終リリースは2026年6月19日のv2.0.0、リポジトリは読み取り専用、エクスポート期限は2026年7月15日でした',
+          'Cursorは2026年6月にContinue.devのチームを買収し、Continue.devは終了 — 最終リリースは2026年6月19日のv2.0.0、リポジトリは読み取り専用、エクスポート期限は2026年7月15日と報じられていました',
           '更新停止の警告：Continue.devは2026年6月19日以降リリースがなく、メインブランチは2026年7月21日以降コミットがありません — 既存のインストールには機能更新もセキュリティ更新も届きません',
           'Cursorは2026年11月30日にGrok Buildへ改称。Pro（月額$20）はレガシープランで、新プランは月額Plus $8、Premium $30、Super $100、Ultra $200',
-          'ClaudeやGPTなどのサードパーティモデルが使えるのはPremium以上のみで、前払いクレジットからAPI定価で課金されます。PlusはGrok Build独自のモデル（GrokとComposer）のみ',
+          'ClaudeやGPTなどのサードパーティモデルを提供するのはPremium以上のみで、API定価で前払いクレジットから差し引かれます。PlusはGrok Build独自のモデル（GrokとComposer）のみ',
           '無料のオープンソース代替：Cline（Apache 2.0、2026年12月16日にv4.1.30）とKilo Code（MIT、2026年12月18日にv7.10.0）。どちらもOllamaで使えます',
           'ClineはReplitに合流：Clineのアカウント、クレジット、ClinePassは2027年1月15日に終了。オープンソース拡張機能は自分のプロバイダーやローカルモデルで引き続き動きます',
         ],
@@ -608,7 +608,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '最適な選択：クラウドはCursor Premium、ローカルはCline（Continue.devは終了）',
         content: [
           '<strong>ClaudeやGPTなどのサードパーティモデルを含むCursorの新プランで最安なのはPremium（月額$30）で、ClineはローカルモデルでContinue.devの代わりに使える無料ツールです。Continue.dev自体はもう選択肢になりません — Cursorが2026年6月にチームを買収し、最終リリースは2026年6月19日でした。</strong>',
-          'Cursorの旧Proプラン（月額$20）はレガシープランで、新規顧客は利用できませんが、既存の契約者は切り替えるか解約するまで継続できます。新規顧客は2026年10月12日に開始されたThe X Subscriptionからプランを選びます：Plus $8、Premium $30、Super $100、Ultra $200（年額は$80、$300、$1,000、$2,000、税別）。有料プランはGrok BuildとGrokアプリで週ごとの利用枠を共有します。PlusはGrok Build独自のモデルのみで、Premium以上ではClaude、GPT、Geminiなどのサードパーティモデルも使えますが、前払いクレジットからAPI定価で課金されます。',
+          'Cursorの旧Proプラン（月額$20）はレガシープランで、新規顧客は利用できませんが、既存の契約者は切り替えるか解約するまで継続できます。新規顧客は2026年10月12日に開始されたThe X Subscriptionからプランを選びます：Plus $8、Premium $30、Super $100、Ultra $200（年額は$80、$300、$1,000、$2,000、税別）。有料プランはGrok BuildとGrokアプリで週ごとの利用枠を共有します。PlusはGrok Build独自のモデルのみで、Premium以上ではClaude、GPT、Geminiなどのサードパーティモデルも使えますが、API定価で前払いクレジットから差し引かれます。',
           'Clineは、Continue.devが担っていたワークフロー向けの推奨の無料代替です。Apache 2.0で、VS Code拡張機能、JetBrainsプラグイン、CLI、デスクトップアプリがあり、Ollama、LM Studio、OpenAI互換APIに対応します。最新リリースはv4.1.30（2026年12月16日）です。2026年12月16日、Clineは[Replitへの合流](https://cline.bot/announcement)を発表しました。Clineの新規登録は締め切られ、クレジットとClinePassは2027年1月15日に終了します。コードはApache 2.0のままで、自分のAPIキーやローカルモデルで動きます。発表には開発ロードマップは示されていません。',
         ],
         affiliateLinks: [
@@ -644,7 +644,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             '項目': '最終更新',
-            'Cursor': '2026年12月7日',
+            'Cursor': '2026年12月16日',
             'Continue.dev (終了)': 'リリース6/19、コミット2026/7/21 — 更新停止',
             'Cline (代替)': '2026年12月16日（v4.1.30）',
           },
@@ -661,14 +661,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Cline (代替)': 'VS Code、JetBrains、CLI、デスクトップ',
           },
           {
-            '項目': 'クラウドモデル込み',
+            '項目': '利用できるクラウドモデル',
             'Cursor': 'Premium以上：他社モデルはAPI価格、Plusは独自のみ',
             'Continue.dev (終了)': 'いいえ — 自分のAPIキー',
             'Cline (代替)': 'いいえ — 自分のAPIキー',
           },
           {
             '項目': 'ローカルモデル対応',
-            'Cursor': '記載なし（通信はベンダーのサーバー経由）',
+            'Cursor': 'デスクトップ：記載なし／CLI：Ollama対応',
             'Continue.dev (終了)': 'Ollama、LM Studio、vLLMなど',
             'Cline (代替)': 'Ollama、LM Studio、OpenAI互換API',
           },
@@ -679,10 +679,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Continue.devから移行する前に確認すること',
         items: [
           'インストール済みの拡張機能は使えますが、修正は提供されません。[最終リリース2.0.0](https://github.com/continuedev/continue)で匿名テレメトリと認証は削除されました。',
-          'ホスト型データのエクスポート期限（2026年7月15日）は過ぎています。新しいツールでプロバイダー、モデル名、APIキーを設定し直してください。',
+          'ホスト型データのエクスポート期限（報道では2026年7月15日）は過ぎています。新しいツールでプロバイダー、モデル名、APIキーを設定し直してください。',
           'JetBrainsユーザーの方へ：ContinueのREADMEはJetBrainsプラグインよりCLIを推奨しています。ClineとKilo CodeはどちらもJetBrainsプラグインを公開しています。',
           '[Kilo Code](https://kilo.ai) — MITライセンス。VS Code、JetBrains、CLIに対応し、OllamaとLM Studioを使えます。最新リリースはv7.10.0（2026年12月18日）です。',
-          '⚠️ [Aider](https://aider.chat) — ターミナル専用で、更新が止まっています。最新リリースはv0.86.0（2025年8月9日）、最後のコミットは2026年5月22日です。メンテナンスされていない可能性があるため、利用前に確認してください。',
+          '⚠️ [Aider](https://aider.chat) — ターミナル専用で、更新が止まっています。PyPIの最新リリースは0.86.2（2026年2月12日）、最後のコミットは2026年5月22日です。メンテナンスされていない可能性があるため、利用前に確認してください。',
           '古い一覧に残っているRoo Codeは[GitHubでアーカイブ済み](https://github.com/RooCodeInc/Roo-Code)で、最終リリースは2026年5月15日です。',
         ],
       },
@@ -691,7 +691,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cursor Proの現状：$20のレガシープランを続けるか、切り替えるか',
         content: [
           '既存のPro契約者は、切り替えるか解約するまで月額$20のプランを継続できます。含まれるモデル用とサードパーティモデル用の2つの月次利用枠があります。最も近い新プランは月額$30のPremiumですが、サードパーティモデルの利用枠は含まれず、Claude、GPT、Geminiは前払いクレジットで支払います。追加利用には月ごとの上限を設定できます。[レガシープランの公式ドキュメント](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans)では、切り替えは任意で元に戻せないとされています。',
-          'チームの席は月額$30（Premium）、$100（Super）、$200（Ultra）で、チームプランのサードパーティモデル利用には100万トークンあたり$0.25が加算される場合があります。Premium以上と旧Pro・Pro+・Ultraでは[自分のAPIキーを追加](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)できますが、使えるのはチャットモデルのみで、Tab補完は内蔵モデルのままで、すべてのリクエストはGrok Buildのサーバーを経由します。ローカルモデルサーバーへの接続はドキュメントに記載されていません。',
+          'チームの席は月額$30（Premium）、$100（Super）、$200（Ultra）で、チームプランのサードパーティモデル利用には100万トークンあたり$0.25が加算される場合があります。Premium以上と旧Pro・Pro+・Ultraでは[自分のAPIキーを追加](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)できますが、使えるのはチャットモデルのみで、Tab補完は内蔵モデルのままで、すべてのリクエストはGrok Buildのサーバーを経由します。デスクトップアプリの資料にローカルサーバー接続の記載はありませんが、別のGrok Build CLIはOllamaを案内しています。',
         ],
       },
       faq: {
@@ -704,11 +704,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Continue.devはまだ使えますか？',
-            a: '拡張機能とソースコードは引き続き入手できますが、製品は終了しており、2026年6月19日以降リリースはありません。リポジトリには積極的にはメンテナンスされていないと記載されており、既存のインストールには機能更新もセキュリティ更新も届きません。ホスト型アカウントのデータをエクスポートする2026年7月15日の期限はすでに過ぎています。オープンソースの代替にはClineやKilo Codeがあります。',
+            a: '拡張機能とソースコードは引き続き入手できますが、製品は終了しており、2026年6月19日以降リリースはありません。リポジトリには積極的にはメンテナンスされていないと記載されており、既存のインストールには機能更新もセキュリティ更新も届きません。ホスト型アカウントのデータをエクスポートする期限（報道では2026年7月15日）はすでに過ぎています。オープンソースの代替にはClineやKilo Codeがあります。',
           },
           {
             q: 'Continue.devのユーザーは何に移行すべきですか？',
-            a: 'ClineとKilo Codeが最も近い代替です。どちらもオープンソースで、VS CodeとJetBrainsで動き、Ollama経由でローカルモデルを使えます。ターミナルだけの作業ならAiderも選択肢ですが、最新リリース（v0.86.0）は2025年8月9日、最後のコミットは2026年5月22日で、メンテナンスされていない可能性があります。',
+            a: 'ClineとKilo Codeが最も近い代替です。どちらもオープンソースで、VS CodeとJetBrainsで動き、Ollama経由でローカルモデルを使えます。ターミナルだけの作業ならAiderも選択肢ですが、PyPIの最新リリース（0.86.2）は2026年2月12日、最後のコミットは2026年5月22日で、メンテナンスされていない可能性があります。',
           },
           {
             q: 'Cursorは今、誰のものですか？',
@@ -716,15 +716,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Cursor Proはまだ契約できますか？',
-            a: '新規顧客はできません。Pro（月額$20）はレガシープランで、既存の契約者は切り替えるか解約するまで、月ごとの2つの利用枠（含まれるモデルとその他のモデル）とオンデマンド利用付きで継続できます。新規顧客はPlus（月額$8）、Premium（$30）、Super（$100）、Ultra（$200）から選びます。レガシープランから切り替えると元に戻せません。',
+            a: '新規顧客はできません。Pro（月額$20）はレガシープランで、既存の契約者は切り替えるか解約するまで、毎月リセットされる2つの利用枠（含まれるモデル用とそれ以外用）とオンデマンド利用付きで継続できます。新規顧客はPlus（月額$8）、Premium（$30）、Super（$100）、Ultra（$200）から選びます。レガシープランから切り替えると元に戻せません。',
           },
           {
             q: '新しいCursorの利用枠はどう機能しますか？',
-            a: '有料プランはGrok BuildとGrokアプリで週ごとの利用枠を共有します。枠はトークンではなくPlusの倍数で表されます（Premiumは4倍、Superは15倍、Ultraは50倍）。ClaudeやGPTなどのサードパーティモデルは利用枠から消費されず、Premium以上では前払いクレジットからAPI定価で課金されます。',
+            a: '有料プランはGrok BuildとGrokアプリで週ごとの利用枠を共有します。枠はトークンではなくPlusの倍数で表されます（Premiumは4倍、Superは15倍、Ultraは50倍）。ClaudeやGPTなどのサードパーティモデルは利用枠から消費されず、Premium以上ではAPI定価で前払いクレジットから差し引かれます。',
           },
           {
             q: 'CursorはClineと比べて価値がありますか？',
-            a: 'エージェント機能とホスト型の最先端モデルを一つのエディタで使いたいならCursor Premium（月額$30）を選んでください。ただしClaudeとGPTの利用はAPI定価で別途課金されます。Ollamaでローカルモデルを動かす場合や、すでにAPI利用料を払っている場合は、無料でオープンソースのClineが向いています。Plus（月額$8）はGrok Build独自のモデルのみです。',
+            a: 'エージェント機能とホスト型の最先端モデルを一つのエディタで使いたいならCursor Premium（月額$30）を選んでください。ただしClaudeとGPTの利用はAPI定価で別途課金されます。VS CodeやJetBrainsの無料オープンソース拡張で、Ollama経由のローカルモデルや契約済みのAPIを使いたいならClineが向いています。Plus（月額$8）はGrok Build独自のモデルのみ利用できます。',
           },
           {
             q: 'CursorはGrok Buildという名前になったのですか？',
@@ -775,16 +775,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: '延伸阅读', anchor: '#related' },
     ],
-    intro: 'Cursor Pro和Continue.dev曾是2026年初被比较较多的AI编程助手。2026年6月，Cursor通过人才收购（acqui-hire）收购了Continue.dev团队，Continue.dev随之停止：最终版v2.0.0于2026年6月19日发布，GitHub仓库已设为只读，托管账户数据原定在2026年7月15日导出截止后删除。Cursor本身也发生了变化：[Cursor于2026年8月14日宣布](https://cursor.com/blog/joining-spacex)SpaceX已完成收购；自2026年10月12日起，新用户订阅The X Subscription；[2026年11月30日，Cursor更名为Grok Build](https://grok.com/news/cursor-is-now-grok-build)。Continue.dev的常见替代品Cline[正在并入Replit](https://cline.bot/announcement)。本文介绍Continue.dev的情况、Cursor当前的套餐，以及可替代它的开源工具。',
+    intro: 'Cursor Pro和Continue.dev曾是2026年初被比较较多的AI编程助手。2026年6月，Cursor通过人才收购（acqui-hire）收购了Continue.dev团队，Continue.dev随之停止：最终版v2.0.0于2026年6月19日发布，GitHub仓库已设为只读，据报道，托管账户数据原定在2026年7月15日导出截止后删除。Cursor本身也发生了变化：[Cursor于2026年8月14日宣布](https://cursor.com/blog/joining-spacex)SpaceX已完成收购；自2026年10月12日起，新用户订阅The X Subscription；[2026年11月30日，Cursor更名为Grok Build](https://grok.com/news/cursor-is-now-grok-build)。Continue.dev的常见替代品Cline[正在并入Replit](https://cline.bot/announcement)。本文介绍Continue.dev的情况、Cursor当前的套餐，以及可替代它的开源工具。',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Cursor于2026年6月收购了Continue.dev团队，Continue.dev已停止——最终版本v2.0.0发布于2026年6月19日，仓库只读，导出截止日期为2026年7月15日',
+          'Cursor于2026年6月收购了Continue.dev团队，Continue.dev已停止——最终版本v2.0.0发布于2026年6月19日，仓库只读，据报道导出截止日期为2026年7月15日',
           '停更警告：Continue.dev自2026年6月19日起没有新版本，主分支自2026年7月21日起没有提交——现有安装不会收到功能更新或安全补丁',
           'Cursor于2026年11月30日更名为Grok Build；Pro（每月$20）是遗留套餐，新套餐为每月Plus $8、Premium $30、Super $100、Ultra $200',
-          '只有Premium及以上才包含Claude、GPT等第三方模型，并从预付额度中按API标价计费；Plus仅含Grok Build自有模型（Grok和Composer）',
+          '只有Premium及以上才提供Claude、GPT等第三方模型，并按API标价从预付额度中扣除；Plus仅含Grok Build自有模型（Grok和Composer）',
           '免费开源替代：Cline（Apache 2.0，2026年12月16日发布v4.1.30）和Kilo Code（MIT，2026年12月18日发布v7.10.0），两者都可配合Ollama使用',
           'Cline正在并入Replit：Cline账户、点数和ClinePass将于2027年1月15日终止；开源扩展仍可通过你自己的提供商或本地模型使用',
         ],
@@ -794,7 +794,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '最佳选择：云端用Cursor Premium，本地用Cline（Continue.dev已停止）',
         content: [
           '<strong>Cursor Premium（每月$30）是Cursor新套餐中最便宜且包含Claude、GPT等第三方模型的套餐，Cline则是可运行本地模型、替代Continue.dev的免费工具。Continue.dev本身已不再是选项——Cursor于2026年6月收购了团队，最后一个版本发布于2026年6月19日。</strong>',
-          'Cursor原有的Pro套餐（每月$20）是遗留套餐：新用户无法订阅，现有订阅者在切换或取消前可继续使用。新用户通过2026年10月12日上线的The X Subscription选择套餐：每月Plus $8、Premium $30、Super $100、Ultra $200（年付分别为$80、$300、$1,000、$2,000，不含税）。付费套餐在Grok Build和Grok应用之间共享每周用量额度。Plus仅含Grok Build自有模型；Premium及以上还可使用Claude、GPT和Gemini等第三方模型，并从预付额度中按API标价计费。',
+          'Cursor原有的Pro套餐（每月$20）是遗留套餐：新用户无法订阅，现有订阅者在切换或取消前可继续使用。新用户通过2026年10月12日上线的The X Subscription选择套餐：每月Plus $8、Premium $30、Super $100、Ultra $200（年付分别为$80、$300、$1,000、$2,000，不含税）。付费套餐在Grok Build和Grok应用之间共享每周用量额度。Plus仅含Grok Build自有模型；Premium及以上还可使用Claude、GPT和Gemini等第三方模型，并按API标价从预付额度中扣除。',
           'Cline是Continue.dev原有工作流的推荐免费替代：Apache 2.0，提供VS Code扩展、JetBrains插件、CLI和桌面应用，支持Ollama、LM Studio及兼容OpenAI的API。最新版本是v4.1.30（2026年12月16日）。2026年12月16日，Cline宣布[并入Replit](https://cline.bot/announcement)：Cline停止接受新注册，Cline点数和ClinePass将于2027年1月15日终止。代码仍为Apache 2.0，可用自己的API密钥或本地模型运行；公告未给出开发路线图。',
         ],
         affiliateLinks: [
@@ -830,7 +830,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             '特性': '最近更新',
-            'Cursor': '2026年12月7日',
+            'Cursor': '2026年12月16日',
             'Continue.dev (已停止)': '版本6月19日；提交2026年7月21日——已停更',
             'Cline (替代)': '2026年12月16日（v4.1.30）',
           },
@@ -847,14 +847,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Cline (替代)': 'VS Code、JetBrains、CLI、桌面应用',
           },
           {
-            '特性': '是否含云端模型',
+            '特性': '是否提供云端模型',
             'Cursor': 'Premium以上：第三方按API价；Plus仅自有',
             'Continue.dev (已停止)': '否——需自备API密钥',
             'Cline (替代)': '否——需自备API密钥',
           },
           {
             '特性': '本地模型支持',
-            'Cursor': '文档未说明；请求经厂商服务器',
+            'Cursor': '桌面版：未说明；CLI：支持Ollama',
             'Continue.dev (已停止)': 'Ollama、LM Studio、vLLM等',
             'Cline (替代)': 'Ollama、LM Studio、兼容OpenAI的API',
           },
@@ -865,10 +865,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '从Continue.dev迁移：先检查这些',
         items: [
           '已安装的扩展仍可使用，但不会再有修复。[最终版本2.0.0](https://github.com/continuedev/continue)已移除匿名遥测和身份验证。',
-          '托管数据的导出截止日期（2026年7月15日）已过。请在新工具中重新设置提供商、模型名称和API密钥。',
+          '托管数据的导出截止日期（据报道为2026年7月15日）已过。请在新工具中重新设置提供商、模型名称和API密钥。',
           'JetBrains用户：Continue的README建议使用其CLI而非其JetBrains插件。Cline和Kilo Code都发布了JetBrains插件。',
           '[Kilo Code](https://kilo.ai) — MIT许可证，支持VS Code、JetBrains和CLI，可使用Ollama和LM Studio。最新版本v7.10.0（2026年12月18日）。',
-          '⚠️ [Aider](https://aider.chat) — 仅限终端且已停更：最新版本v0.86.0发布于2025年8月9日，最近一次提交是2026年5月22日。它可能已无人维护，使用前请先确认。',
+          '⚠️ [Aider](https://aider.chat) — 仅限终端且已停更：PyPI最新版本0.86.2发布于2026年2月12日，最近一次提交是2026年5月22日。它可能已无人维护，使用前请先确认。',
           '旧清单中仍可见的Roo Code已[在GitHub上归档](https://github.com/RooCodeInc/Roo-Code)，最后一个版本发布于2026年5月15日。',
         ],
       },
@@ -877,7 +877,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cursor Pro现状：保留$20遗留套餐还是切换？',
         content: [
           '现有Pro订阅者在切换或取消前可继续使用每月$20的套餐。它有两个月度额度，一个用于内含模型，一个用于第三方模型。最接近的新套餐是每月$30的Premium，但不含第三方模型额度：Claude、GPT和Gemini用预付额度支付，额外用量可设置每月上限。[遗留套餐文档](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans)说明切换是可选的且不可撤销。',
-          '团队席位每月$30（Premium）、$100（Super）或$200（Ultra），团队套餐中的第三方模型请求可能每百万token加收$0.25。Premium及以上以及旧版Pro、Pro+、Ultra可以[添加自己的API密钥](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)，但仅适用于聊天模型，Tab补全仍用内置模型，且所有请求都经过Grok Build的服务器。文档未说明如何连接本地模型服务器。',
+          '团队席位每月$30（Premium）、$100（Super）或$200（Ultra），团队套餐中的第三方模型请求可能每百万token加收$0.25。Premium及以上以及旧版Pro、Pro+、Ultra可以[添加自己的API密钥](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)，但仅适用于聊天模型，Tab补全仍用内置模型，且所有请求都经过Grok Build的服务器。桌面应用文档未说明本地模型服务器；独立的Grok Build CLI文档提供了Ollama配置。',
         ],
       },
       faq: {
@@ -890,11 +890,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Continue.dev还能用吗？',
-            a: '扩展和源代码仍可获取，但产品已停止，自2026年6月19日起没有任何新版本。仓库声明不再积极维护，因此现有安装不会收到功能更新或安全补丁。导出托管账户数据的2026年7月15日截止日期已过。开源替代包括Cline和Kilo Code。',
+            a: '扩展和源代码仍可获取，但产品已停止，自2026年6月19日起没有任何新版本。仓库声明不再积极维护，因此现有安装不会收到功能更新或安全补丁。导出托管账户数据的截止日期（据报道为2026年7月15日）已过。开源替代包括Cline和Kilo Code。',
           },
           {
             q: 'Continue.dev用户应该换用什么？',
-            a: 'Cline和Kilo Code是最接近的替代：两者都开源，支持VS Code和JetBrains，并能通过Ollama使用本地模型。Aider适合纯终端工作，但其最新版本（v0.86.0）发布于2025年8月9日，最近一次提交是2026年5月22日，可能已无人维护。',
+            a: 'Cline和Kilo Code是最接近的替代：两者都开源，支持VS Code和JetBrains，并能通过Ollama使用本地模型。Aider适合纯终端工作，但其PyPI最新版本（0.86.2）发布于2026年2月12日，最近一次提交是2026年5月22日，可能已无人维护。',
           },
           {
             q: '现在谁拥有Cursor？',
@@ -902,15 +902,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Cursor Pro还能订阅吗？',
-            a: '新用户不能。Pro（每月$20）现为遗留套餐：现有订阅者在切换或取消前可继续使用，包含两个月度用量额度（内含模型和其他模型）以及按需用量。新用户可选择Plus（每月$8）、Premium（$30）、Super（$100）或Ultra（$200）。从遗留套餐切换后不可撤销。',
+            a: '新用户不能。Pro（每月$20）现为遗留套餐：现有订阅者在切换或取消前可继续使用，包含两个每月重置的用量额度（一个用于内含模型，一个用于其余模型）以及按需用量。新用户可选择Plus（每月$8）、Premium（$30）、Super（$100）或Ultra（$200）。从遗留套餐切换后不可撤销。',
           },
           {
             q: 'Cursor新的用量额度如何运作？',
-            a: '付费套餐在Grok Build和Grok应用之间共享每周额度。额度以Plus的倍数衡量（Premium为4倍，Super为15倍，Ultra为50倍），而非以token计。Claude和GPT等第三方模型不占用该额度；Premium及以上从预付额度中按API标价计费。',
+            a: '付费套餐在Grok Build和Grok应用之间共享每周额度。额度以Plus的倍数衡量（Premium为4倍，Super为15倍，Ultra为50倍），而非以token计。Claude和GPT等第三方模型不占用该额度；Premium及以上按API标价从预付额度中扣除。',
           },
           {
             q: '和Cline相比，Cursor值得吗？',
-            a: '如果你想在一个编辑器里获得智能体功能和云端前沿模型，请选Cursor Premium（每月$30），并注意Claude和GPT的用量另按API标价计费。如果你通过Ollama运行本地模型或已在付费使用API，请选免费开源的Cline。Plus（每月$8）仅含Grok Build自有模型。',
+            a: '如果你想在一个编辑器里获得智能体功能和云端前沿模型，请选Cursor Premium（每月$30），并注意Claude和GPT的用量另按API标价计费。如果你想要一个免费开源的VS Code或JetBrains扩展，通过Ollama运行本地模型或使用已付费的API，请选Cline。Plus（每月$8）仅可使用Grok Build自有模型。',
           },
           {
             q: 'Cursor现在叫Grok Build了吗？',
@@ -961,16 +961,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Leituras relacionadas', anchor: '#related' },
     ],
-    intro: 'Cursor Pro e Continue.dev estavam entre os assistentes de programação com IA mais comparados no início de 2026. Em junho de 2026, a Cursor adquiriu a equipe do Continue.dev em um acqui-hire e o Continue.dev foi descontinuado: a versão final v2.0.0 saiu em 19 de junho de 2026, o repositório do GitHub está somente leitura e os dados das contas hospedadas seriam excluídos após o prazo de exportação de 15 de julho de 2026. A Cursor também mudou: [a Cursor anunciou em 14 de agosto de 2026](https://cursor.com/blog/joining-spacex) que a SpaceX havia concluído a aquisição, desde 12 de outubro de 2026 novos clientes assinam o The X Subscription e, em [30 de novembro de 2026, a Cursor passou a ser Grok Build](https://grok.com/news/cursor-is-now-grok-build). O Cline, o substituto habitual do Continue.dev, [está se juntando à Replit](https://cline.bot/announcement). Este artigo explica o que aconteceu com o Continue.dev, quais são os planos atuais da Cursor e quais ferramentas open source o substituem.',
+    intro: 'Cursor Pro e Continue.dev estavam entre os assistentes de programação com IA mais comparados no início de 2026. Em junho de 2026, a Cursor adquiriu a equipe do Continue.dev em um acqui-hire e o Continue.dev foi descontinuado: a versão final v2.0.0 saiu em 19 de junho de 2026, o repositório do GitHub está somente leitura e os dados das contas hospedadas, segundo relatos, seriam excluídos após o prazo de exportação de 15 de julho de 2026. A Cursor também mudou: [a Cursor anunciou em 14 de agosto de 2026](https://cursor.com/blog/joining-spacex) que a SpaceX havia concluído a aquisição, desde 12 de outubro de 2026 novos clientes assinam o The X Subscription e, em [30 de novembro de 2026, a Cursor passou a ser Grok Build](https://grok.com/news/cursor-is-now-grok-build). O Cline, o substituto habitual do Continue.dev, [está se juntando à Replit](https://cline.bot/announcement). Este artigo explica o que aconteceu com o Continue.dev, quais são os planos atuais da Cursor e quais ferramentas open source o substituem.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'A Cursor adquiriu a equipe do Continue.dev em junho de 2026 e o Continue.dev está descontinuado — versão final v2.0.0 em 19 de junho de 2026, repositório somente leitura, prazo de exportação foi 15 de julho de 2026',
+          'A Cursor adquiriu a equipe do Continue.dev em junho de 2026 e o Continue.dev está descontinuado — versão final v2.0.0 em 19 de junho de 2026, repositório somente leitura, prazo de exportação foi, segundo relatos, 15 de julho de 2026',
           'Aviso de projeto desatualizado: nenhuma versão do Continue.dev desde 19 de junho de 2026 e nenhum commit no branch principal desde 21 de julho de 2026 — instalações existentes não recebem novidades nem correções de segurança',
           'A Cursor se chama Grok Build desde 30 de novembro de 2026; o Pro ($20/mês) é um plano legado, e os novos planos são Plus $8, Premium $30, Super $100 e Ultra $200 por mês',
-          'Somente Premium e superiores incluem modelos de terceiros como Claude e GPT, cobrados ao preço de tabela da API com crédito pré-pago; o Plus cobre os modelos próprios do Grok Build (Grok e Composer)',
+          'Somente Premium e superiores oferecem modelos de terceiros como Claude e GPT, debitados do crédito pré-pago ao preço de tabela da API; o Plus cobre os modelos próprios do Grok Build (Grok e Composer)',
           'Substitutos gratuitos e open source: Cline (Apache 2.0, v4.1.30 em 16 de dezembro de 2026) e Kilo Code (MIT, v7.10.0 em 18 de dezembro de 2026), ambos utilizáveis com Ollama',
           'O Cline está se juntando à Replit: contas, créditos e ClinePass do Cline terminam em 15 de janeiro de 2027; a extensão open source continua funcionando com seu provedor ou um modelo local',
         ],
@@ -980,7 +980,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Melhor opção: Cursor Premium para nuvem, Cline para local (Continue.dev descontinuado)',
         content: [
           '<strong>O Cursor Premium ($30/mês) é o plano novo mais barato da Cursor que inclui modelos de terceiros como Claude e GPT, e o Cline é um substituto gratuito do Continue.dev que executa modelos locais. O Continue.dev não é mais uma opção: a Cursor adquiriu a equipe em junho de 2026 e a última versão foi em 19 de junho de 2026.</strong>',
-          'O antigo plano Pro da Cursor ($20/mês) é um plano legado: não está disponível para novos clientes, mas os assinantes atuais o mantêm até trocarem ou cancelarem. Os novos clientes escolhem um plano no The X Subscription, lançado em 12 de outubro de 2026: Plus $8, Premium $30, Super $100 e Ultra $200 por mês ($80, $300, $1.000 e $2.000 por ano), sem impostos. Os planos pagos compartilham uma cota de uso semanal entre o Grok Build e os apps Grok. O Plus cobre apenas os modelos próprios do Grok Build; Premium e superiores também podem usar modelos de terceiros como Claude, GPT e Gemini, cobrados ao preço de tabela da API com crédito pré-pago.',
+          'O antigo plano Pro da Cursor ($20/mês) é um plano legado: não está disponível para novos clientes, mas os assinantes atuais o mantêm até trocarem ou cancelarem. Os novos clientes escolhem um plano no The X Subscription, lançado em 12 de outubro de 2026: Plus $8, Premium $30, Super $100 e Ultra $200 por mês ($80, $300, $1.000 e $2.000 por ano), sem impostos. Os planos pagos compartilham uma cota de uso semanal entre o Grok Build e os apps Grok. O Plus cobre apenas os modelos próprios do Grok Build; Premium e superiores também podem usar modelos de terceiros como Claude, GPT e Gemini, debitados do crédito pré-pago ao preço de tabela da API.',
           'O Cline é a alternativa gratuita recomendada para os fluxos de trabalho que o Continue.dev atendia: Apache 2.0, extensão do VS Code, plugin JetBrains, CLI e app de desktop, com suporte a Ollama, LM Studio e APIs compatíveis com OpenAI. A versão mais recente é a v4.1.30 (16 de dezembro de 2026). Em 16 de dezembro de 2026, o Cline anunciou que [está se juntando à Replit](https://cline.bot/announcement): novos cadastros no Cline estão encerrados, e os créditos do Cline e o ClinePass terminam em 15 de janeiro de 2027. O código continua sob Apache 2.0 e funciona com sua própria chave de API ou um modelo local; o anúncio não apresenta um roteiro de desenvolvimento.',
         ],
         affiliateLinks: [
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Característica': 'Última atualização',
-            'Cursor': '7 de dezembro de 2026',
+            'Cursor': '16 de dezembro de 2026',
             'Continue.dev (descontinuado)': 'Versão 19/6; commit 21/7/2026 — parado',
             'Cline (substituto)': '16 de dezembro de 2026 (v4.1.30)',
           },
@@ -1033,14 +1033,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Cline (substituto)': 'VS Code, JetBrains, CLI, app de desktop',
           },
           {
-            'Característica': 'Modelos em nuvem incluídos',
+            'Característica': 'Modelos em nuvem oferecidos',
             'Cursor': 'Premium+: terceiros a preço de API; Plus: próprios',
             'Continue.dev (descontinuado)': 'Não — sua própria chave de API',
             'Cline (substituto)': 'Não — sua própria chave de API',
           },
           {
             'Característica': 'Suporte a modelos locais',
-            'Cursor': 'Não documentado; passa pelos servidores',
+            'Cursor': 'Desktop: não documentado; CLI: Ollama',
             'Continue.dev (descontinuado)': 'Ollama, LM Studio, vLLM e outros',
             'Cline (substituto)': 'Ollama, LM Studio, APIs compatíveis com OpenAI',
           },
@@ -1051,10 +1051,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Como sair do Continue.dev: o que conferir primeiro',
         items: [
           'A extensão instalada ainda pode ser usada, mas não virão correções. A [versão final 2.0.0](https://github.com/continuedev/continue) removeu a telemetria anônima e a autenticação.',
-          'O prazo de 15 de julho de 2026 para exportar os dados hospedados já passou. Configure novamente provedores, nomes de modelos e chaves de API na nova ferramenta.',
+          'O prazo para exportar os dados hospedados, segundo relatos 15 de julho de 2026, já passou. Configure novamente provedores, nomes de modelos e chaves de API na nova ferramenta.',
           'Usuários de JetBrains: o README do Continue recomenda a CLI em vez do próprio plugin JetBrains. O Cline e o Kilo Code publicam plugins para JetBrains.',
           '[Kilo Code](https://kilo.ai) — licença MIT, VS Code, JetBrains e CLI, com suporte a Ollama e LM Studio. Versão mais recente v7.10.0 (18 de dezembro de 2026).',
-          '⚠️ [Aider](https://aider.chat) — apenas terminal e parado: última versão v0.86.0 em 9 de agosto de 2025, último commit em 22 de maio de 2026. Pode estar sem manutenção, verifique antes de depender dele.',
+          '⚠️ [Aider](https://aider.chat) — apenas terminal e parado: última versão no PyPI 0.86.2 em 12 de fevereiro de 2026, último commit em 22 de maio de 2026. Pode estar sem manutenção, verifique antes de depender dele.',
           'O Roo Code, que ainda aparece em listas antigas, está [arquivado no GitHub](https://github.com/RooCodeInc/Roo-Code); a última versão foi em 15 de maio de 2026.',
         ],
       },
@@ -1063,7 +1063,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cursor Pro hoje: manter o plano legado de $20 ou trocar?',
         content: [
           'Os assinantes atuais do Pro mantêm o plano de $20/mês até trocarem ou cancelarem. Ele tem duas cotas mensais, uma para os modelos incluídos e outra para modelos de terceiros. O plano novo mais próximo é o Premium, a $30/mês, sem cota de modelos de terceiros: Claude, GPT e Gemini são pagos com crédito pré-pago, e você pode definir um limite mensal de uso adicional. A [documentação dos planos legados](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) diz que a troca é opcional e permanente.',
-          'Os assentos de equipe custam $30 (Premium), $100 (Super) ou $200 (Ultra) por mês, e solicitações a modelos de terceiros em planos de equipe podem somar $0,25 por milhão de tokens. Você pode [adicionar sua própria chave de API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) a partir do Premium e nos planos legados Pro, Pro+ e Ultra, mas ela vale só para modelos de chat, o autocompletar Tab continua nos modelos integrados e toda solicitação passa pelos servidores do Grok Build. A documentação não descreve como conectar um servidor de modelos local.',
+          'Os assentos de equipe custam $30 (Premium), $100 (Super) ou $200 (Ultra) por mês, e solicitações a modelos de terceiros em planos de equipe podem somar $0,25 por milhão de tokens. Você pode [adicionar sua própria chave de API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) a partir do Premium e nos planos legados Pro, Pro+ e Ultra, mas ela vale só para modelos de chat, o autocompletar Tab continua nos modelos integrados e toda solicitação passa pelos servidores do Grok Build. A documentação do app de desktop não descreve um servidor local; a CLI do Grok Build documenta o Ollama.',
         ],
       },
       faq: {
@@ -1076,11 +1076,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O Continue.dev ainda está disponível?',
-            a: 'A extensão e o código-fonte continuam disponíveis, mas o produto está descontinuado e não recebe nenhuma versão desde 19 de junho de 2026. O repositório informa que não é mais mantido ativamente, então as instalações existentes não recebem novidades nem correções de segurança. O prazo de 15 de julho de 2026 para exportar os dados das contas hospedadas já passou. Cline e Kilo Code são substitutos open source.',
+            a: 'A extensão e o código-fonte continuam disponíveis, mas o produto está descontinuado e não recebe nenhuma versão desde 19 de junho de 2026. O repositório informa que não é mais mantido ativamente, então as instalações existentes não recebem novidades nem correções de segurança. O prazo para exportar os dados das contas hospedadas, segundo relatos 15 de julho de 2026, já passou. Cline e Kilo Code são substitutos open source.',
           },
           {
             q: 'Para onde os usuários do Continue.dev devem migrar?',
-            a: 'Cline e Kilo Code são os substitutos mais próximos: ambos open source, funcionam no VS Code e no JetBrains e usam modelos locais com Ollama. O Aider é uma opção só de terminal, mas sua última versão (v0.86.0) é de 9 de agosto de 2025 e o último commit, de 22 de maio de 2026: pode estar sem manutenção.',
+            a: 'Cline e Kilo Code são os substitutos mais próximos: ambos open source, funcionam no VS Code e no JetBrains e usam modelos locais com Ollama. O Aider é uma opção só de terminal, mas sua última versão no PyPI (0.86.2) é de 12 de fevereiro de 2026 e o último commit, de 22 de maio de 2026: pode estar sem manutenção.',
           },
           {
             q: 'Quem é o dono da Cursor agora?',
@@ -1088,15 +1088,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O Cursor Pro ainda está disponível?',
-            a: 'Não para novos clientes. O Pro ($20/mês) agora é um plano legado: os assinantes atuais o mantêm até trocarem ou cancelarem, com duas cotas mensais de uso (modelos incluídos e outros modelos) mais uso sob demanda. Os novos clientes escolhem Plus ($8/mês), Premium ($30), Super ($100) ou Ultra ($200). Sair de um plano legado é permanente.',
+            a: 'Não para novos clientes. O Pro ($20/mês) agora é um plano legado: os assinantes atuais o mantêm até trocarem ou cancelarem, com duas cotas de uso renovadas a cada mês, uma para os modelos incluídos e outra para os demais, além do uso sob demanda. Os novos clientes escolhem Plus ($8/mês), Premium ($30), Super ($100) ou Ultra ($200). Sair de um plano legado é permanente.',
           },
           {
             q: 'Como funciona a nova cota de uso da Cursor?',
-            a: 'Os planos pagos compartilham uma cota semanal entre o Grok Build e os apps Grok. Ela é medida como múltiplo do Plus (Premium 4x, Super 15x, Ultra 50x) e não em tokens. Modelos de terceiros, como Claude e GPT, não consomem a cota; a partir do Premium, são cobrados ao preço de tabela da API com crédito pré-pago.',
+            a: 'Os planos pagos compartilham uma cota semanal entre o Grok Build e os apps Grok. Ela é medida como múltiplo do Plus (Premium 4x, Super 15x, Ultra 50x) e não em tokens. Modelos de terceiros, como Claude e GPT, não consomem a cota; a partir do Premium, são debitados do crédito pré-pago ao preço de tabela da API.',
           },
           {
             q: 'Vale a pena a Cursor em comparação com o Cline?',
-            a: 'Escolha o Cursor Premium ($30/mês) se quiser um editor com recursos de agente e modelos de fronteira hospedados em um só lugar, lembrando que o uso de Claude e GPT é cobrado à parte ao preço de tabela da API. Escolha o Cline se você roda modelos locais com Ollama ou já paga acesso a APIs, pois ele é gratuito e open source. O Plus ($8/mês) cobre apenas os modelos próprios do Grok Build.',
+            a: 'Escolha o Cursor Premium ($30/mês) se quiser um editor com recursos de agente e modelos de fronteira hospedados em um só lugar, lembrando que o uso de Claude e GPT é cobrado à parte ao preço de tabela da API. Escolha o Cline se quiser uma extensão gratuita e open source para VS Code ou JetBrains que rode modelos locais com Ollama ou use o acesso a APIs que você já paga. O Plus ($8/mês) permite apenas os modelos próprios do Grok Build.',
           },
           {
             q: 'A Cursor agora se chama Grok Build?',
@@ -1147,16 +1147,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: 'FAQ', anchor: '#faq' },
       { label: 'Lecturas relacionadas', anchor: '#related' },
     ],
-    intro: 'Cursor Pro y Continue.dev estaban entre los asistentes de programación con IA más comparados a principios de 2026. En junio de 2026, Cursor adquirió al equipo de Continue.dev en un acqui-hire y Continue.dev quedó descontinuado: la versión final v2.0.0 salió el 19 de junio de 2026, el repositorio de GitHub es de solo lectura y los datos de las cuentas alojadas debían eliminarse tras la fecha límite de exportación del 15 de julio de 2026. Cursor también ha cambiado: [Cursor anunció el 14 de agosto de 2026](https://cursor.com/blog/joining-spacex) que SpaceX había completado su adquisición, los nuevos clientes contratan The X Subscription desde el 12 de octubre de 2026 y el [30 de noviembre de 2026 Cursor pasó a ser Grok Build](https://grok.com/news/cursor-is-now-grok-build). Cline, el reemplazo habitual de Continue.dev, [se une a Replit](https://cline.bot/announcement). Este artículo explica qué ocurrió con Continue.dev, los planes actuales de Cursor y qué herramientas de código abierto lo reemplazan.',
+    intro: 'Cursor Pro y Continue.dev estaban entre los asistentes de programación con IA más comparados a principios de 2026. En junio de 2026, Cursor adquirió al equipo de Continue.dev en un acqui-hire y Continue.dev quedó descontinuado: la versión final v2.0.0 salió el 19 de junio de 2026, el repositorio de GitHub es de solo lectura y los datos de las cuentas alojadas, según se informó, debían eliminarse tras la fecha límite de exportación del 15 de julio de 2026. Cursor también ha cambiado: [Cursor anunció el 14 de agosto de 2026](https://cursor.com/blog/joining-spacex) que SpaceX había completado su adquisición, los nuevos clientes contratan The X Subscription desde el 12 de octubre de 2026 y el [30 de noviembre de 2026 Cursor pasó a ser Grok Build](https://grok.com/news/cursor-is-now-grok-build). Cline, el reemplazo habitual de Continue.dev, [se une a Replit](https://cline.bot/announcement). Este artículo explica qué ocurrió con Continue.dev, los planes actuales de Cursor y qué herramientas de código abierto lo reemplazan.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Cursor adquirió al equipo de Continue.dev en junio de 2026 y Continue.dev está descontinuado — versión final v2.0.0 el 19 de junio de 2026, repositorio de solo lectura, fecha límite de exportación el 15 de julio de 2026',
+          'Cursor adquirió al equipo de Continue.dev en junio de 2026 y Continue.dev está descontinuado — versión final v2.0.0 el 19 de junio de 2026, repositorio de solo lectura, fecha límite de exportación, según se informó, el 15 de julio de 2026',
           'Aviso de proyecto obsoleto: ninguna versión de Continue.dev desde el 19 de junio de 2026 ni commits en su rama principal desde el 21 de julio de 2026 — las instalaciones existentes no reciben novedades ni parches de seguridad',
           'Cursor se llama Grok Build desde el 30 de noviembre de 2026; Pro ($20/mes) es un plan heredado y los nuevos planes son Plus $8, Premium $30, Super $100 y Ultra $200 al mes',
-          'Solo Premium y superiores incluyen modelos de terceros como Claude y GPT, facturados al precio de lista de la API con crédito prepago; Plus cubre los modelos propios de Grok Build (Grok y Composer)',
+          'Solo Premium y superiores ofrecen modelos de terceros como Claude y GPT, cargados al crédito prepago según el precio de lista de la API; Plus cubre los modelos propios de Grok Build (Grok y Composer)',
           'Reemplazos gratuitos y de código abierto: Cline (Apache 2.0, v4.1.30 el 16 de diciembre de 2026) y Kilo Code (MIT, v7.10.0 el 18 de diciembre de 2026), ambos utilizables con Ollama',
           'Cline se une a Replit: las cuentas, créditos y ClinePass de Cline terminan el 15 de enero de 2027; la extensión de código abierto sigue funcionando con tu proveedor o un modelo local',
         ],
@@ -1166,7 +1166,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Mejor opción: Cursor Premium para la nube, Cline para local (Continue.dev está descontinuado)',
         content: [
           '<strong>Cursor Premium ($30/mes) es el plan nuevo más barato de Cursor que incluye modelos de terceros como Claude y GPT, y Cline es un reemplazo gratuito de Continue.dev que ejecuta modelos locales. Continue.dev ya no es una opción: Cursor adquirió al equipo en junio de 2026 y su última versión fue el 19 de junio de 2026.</strong>',
-          'El antiguo plan Pro de Cursor ($20/mes) es un plan heredado: no está disponible para nuevos clientes, pero los suscriptores actuales lo conservan hasta que cambien o cancelen. Los nuevos clientes eligen un plan en The X Subscription, lanzada el 12 de octubre de 2026: Plus $8, Premium $30, Super $100 y Ultra $200 al mes ($80, $300, $1.000 y $2.000 al año), impuestos aparte. Los planes de pago comparten un cupo de uso semanal entre Grok Build y las apps de Grok. Plus cubre solo los modelos propios de Grok Build; Premium y superiores también pueden usar modelos de terceros como Claude, GPT y Gemini, facturados al precio de lista de la API con crédito prepago.',
+          'El antiguo plan Pro de Cursor ($20/mes) es un plan heredado: no está disponible para nuevos clientes, pero los suscriptores actuales lo conservan hasta que cambien o cancelen. Los nuevos clientes eligen un plan en The X Subscription, lanzada el 12 de octubre de 2026: Plus $8, Premium $30, Super $100 y Ultra $200 al mes ($80, $300, $1.000 y $2.000 al año), impuestos aparte. Los planes de pago comparten un cupo de uso semanal entre Grok Build y las apps de Grok. Plus cubre solo los modelos propios de Grok Build; Premium y superiores también pueden usar modelos de terceros como Claude, GPT y Gemini, cargados al crédito prepago según el precio de lista de la API.',
           'Cline es la alternativa gratuita recomendada para los flujos de trabajo que cubría Continue.dev: Apache 2.0, extensión de VS Code, plugin de JetBrains, CLI y app de escritorio, compatible con Ollama, LM Studio y APIs compatibles con OpenAI. Su versión más reciente es la v4.1.30 (16 de diciembre de 2026). El 16 de diciembre de 2026 Cline anunció que [se une a Replit](https://cline.bot/announcement): las nuevas altas en Cline están cerradas y los créditos de Cline y ClinePass terminan el 15 de enero de 2027. El código sigue bajo Apache 2.0 y funciona con tu propia clave de API o un modelo local; el anuncio no detalla una hoja de ruta de desarrollo.',
         ],
         affiliateLinks: [
@@ -1202,7 +1202,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'Característica': 'Última actualización',
-            'Cursor': '7 de diciembre de 2026',
+            'Cursor': '16 de diciembre de 2026',
             'Continue.dev (descontinuado)': 'Versión 19/6; commit 21/7/2026 — obsoleto',
             'Cline (reemplazo)': '16 de diciembre de 2026 (v4.1.30)',
           },
@@ -1219,14 +1219,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Cline (reemplazo)': 'VS Code, JetBrains, CLI, app de escritorio',
           },
           {
-            'Característica': 'Modelos en la nube incluidos',
+            'Característica': 'Modelos en la nube ofrecidos',
             'Cursor': 'Premium+: terceros a precio API; Plus: propios',
             'Continue.dev (descontinuado)': 'No — tu propia clave de API',
             'Cline (reemplazo)': 'No — tu propia clave de API',
           },
           {
             'Característica': 'Soporte de modelos locales',
-            'Cursor': 'No documentado; pasa por sus servidores',
+            'Cursor': 'Escritorio: no documentado; CLI: Ollama',
             'Continue.dev (descontinuado)': 'Ollama, LM Studio, vLLM y otros',
             'Cline (reemplazo)': 'Ollama, LM Studio, APIs compatibles con OpenAI',
           },
@@ -1237,10 +1237,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cómo dejar Continue.dev: qué revisar primero',
         items: [
           'La extensión instalada se puede seguir usando, pero no habrá correcciones. La [versión final 2.0.0](https://github.com/continuedev/continue) eliminó la telemetría anónima y la autenticación.',
-          'La fecha límite del 15 de julio de 2026 para exportar datos alojados ya pasó. Vuelve a configurar proveedores, nombres de modelos y claves de API en la nueva herramienta.',
+          'La fecha límite para exportar datos alojados, según se informó el 15 de julio de 2026, ya pasó. Vuelve a configurar proveedores, nombres de modelos y claves de API en la nueva herramienta.',
           'Usuarios de JetBrains: el README de Continue recomienda su CLI en lugar de su plugin de JetBrains. Cline y Kilo Code publican plugins para JetBrains.',
           '[Kilo Code](https://kilo.ai) — licencia MIT, VS Code, JetBrains y CLI, compatible con Ollama y LM Studio. Versión más reciente v7.10.0 (18 de diciembre de 2026).',
-          '⚠️ [Aider](https://aider.chat) — solo terminal y obsoleto: última versión v0.86.0 el 9 de agosto de 2025, último commit el 22 de mayo de 2026. Puede que no tenga mantenimiento, compruébalo antes de depender de él.',
+          '⚠️ [Aider](https://aider.chat) — solo terminal y obsoleto: última versión en PyPI 0.86.2 el 12 de febrero de 2026, último commit el 22 de mayo de 2026. Puede que no tenga mantenimiento, compruébalo antes de depender de él.',
           'Roo Code, que aún aparece en listas antiguas, está [archivado en GitHub](https://github.com/RooCodeInc/Roo-Code); su última versión fue el 15 de mayo de 2026.',
         ],
       },
@@ -1249,7 +1249,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cursor Pro hoy: ¿conservar el plan heredado de $20 o cambiar?',
         content: [
           'Los suscriptores actuales de Pro conservan el plan de $20/mes hasta que cambien o cancelen. Tiene dos cupos mensuales, uno para modelos incluidos y otro para modelos de terceros. El plan nuevo más cercano es Premium a $30/mes, que no incluye cupo de modelos de terceros: Claude, GPT y Gemini se pagan con crédito prepago, y puedes fijar un límite mensual de uso adicional. La [documentación de planes heredados](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) dice que el cambio es opcional y permanente.',
-          'Las plazas de equipo cuestan $30 (Premium), $100 (Super) o $200 (Ultra) al mes, y las peticiones a modelos de terceros en planes de equipo pueden sumar $0,25 por millón de tokens. Puedes [añadir tu propia clave de API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) desde Premium y en los planes heredados Pro, Pro+ y Ultra, pero solo sirve para modelos de chat, el autocompletado Tab sigue con los modelos integrados y cada petición pasa por los servidores de Grok Build. La documentación no describe cómo conectar un servidor de modelos local.',
+          'Las plazas de equipo cuestan $30 (Premium), $100 (Super) o $200 (Ultra) al mes, y las peticiones a modelos de terceros en planes de equipo pueden sumar $0,25 por millón de tokens. Puedes [añadir tu propia clave de API](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) desde Premium y en los planes heredados Pro, Pro+ y Ultra, pero solo sirve para modelos de chat, el autocompletado Tab sigue con los modelos integrados y cada petición pasa por los servidores de Grok Build. La documentación de la app de escritorio no describe un servidor local; la CLI de Grok Build sí documenta Ollama.',
         ],
       },
       faq: {
@@ -1262,11 +1262,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Sigue disponible Continue.dev?',
-            a: 'La extensión y el código fuente siguen disponibles, pero el producto está descontinuado y no ha publicado ninguna versión desde el 19 de junio de 2026. El repositorio indica que ya no se mantiene activamente, por lo que las instalaciones existentes no reciben novedades ni parches de seguridad. La fecha límite del 15 de julio de 2026 para exportar los datos de cuentas alojadas ya pasó. Cline y Kilo Code son reemplazos de código abierto.',
+            a: 'La extensión y el código fuente siguen disponibles, pero el producto está descontinuado y no ha publicado ninguna versión desde el 19 de junio de 2026. El repositorio indica que ya no se mantiene activamente, por lo que las instalaciones existentes no reciben novedades ni parches de seguridad. La fecha límite para exportar los datos de cuentas alojadas, según se informó el 15 de julio de 2026, ya pasó. Cline y Kilo Code son reemplazos de código abierto.',
           },
           {
             q: '¿A qué deberían migrar los usuarios de Continue.dev?',
-            a: 'Cline y Kilo Code son los reemplazos más cercanos: ambos son de código abierto, funcionan en VS Code y JetBrains y usan modelos locales con Ollama. Aider es una opción solo de terminal, pero su última versión (v0.86.0) es del 9 de agosto de 2025 y su último commit del 22 de mayo de 2026: puede que no tenga mantenimiento.',
+            a: 'Cline y Kilo Code son los reemplazos más cercanos: ambos son de código abierto, funcionan en VS Code y JetBrains y usan modelos locales con Ollama. Aider es una opción solo de terminal, pero su última versión en PyPI (0.86.2) es del 12 de febrero de 2026 y su último commit del 22 de mayo de 2026: puede que no tenga mantenimiento.',
           },
           {
             q: '¿De quién es Cursor ahora?',
@@ -1274,15 +1274,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Sigue disponible Cursor Pro?',
-            a: 'No para nuevos clientes. Pro ($20/mes) es ahora un plan heredado: los suscriptores actuales lo conservan hasta que cambien o cancelen, con dos cupos mensuales de uso (modelos incluidos y otros modelos) más uso bajo demanda. Los nuevos clientes eligen Plus ($8/mes), Premium ($30), Super ($100) o Ultra ($200). Salir de un plan heredado es permanente.',
+            a: 'No para nuevos clientes. Pro ($20/mes) es ahora un plan heredado: los suscriptores actuales lo conservan hasta que cambien o cancelen, con dos cupos de uso que se renuevan cada mes, uno para los modelos incluidos y otro para el resto, más uso bajo demanda. Los nuevos clientes eligen Plus ($8/mes), Premium ($30), Super ($100) o Ultra ($200). Salir de un plan heredado es permanente.',
           },
           {
             q: '¿Cómo funciona el nuevo cupo de uso de Cursor?',
-            a: 'Los planes de pago comparten un cupo semanal entre Grok Build y las apps de Grok. Se mide como múltiplo de Plus (Premium 4x, Super 15x, Ultra 50x) y no en tokens. Los modelos de terceros como Claude y GPT no consumen del cupo; desde Premium se facturan al precio de lista de la API con crédito prepago.',
+            a: 'Los planes de pago comparten un cupo semanal entre Grok Build y las apps de Grok. Se mide como múltiplo de Plus (Premium 4x, Super 15x, Ultra 50x) y no en tokens. Los modelos de terceros como Claude y GPT no consumen del cupo; desde Premium se cargan al crédito prepago según el precio de lista de la API.',
           },
           {
             q: '¿Vale la pena Cursor frente a Cline?',
-            a: 'Elige Cursor Premium ($30/mes) si quieres un editor con funciones de agente y modelos de frontera alojados en un solo lugar, sabiendo que el uso de Claude y GPT se factura aparte al precio de lista de la API. Elige Cline si ejecutas modelos locales con Ollama o ya pagas acceso a APIs, porque es gratuito y de código abierto. Plus ($8/mes) cubre solo los modelos propios de Grok Build.',
+            a: 'Elige Cursor Premium ($30/mes) si quieres un editor con funciones de agente y modelos de frontera alojados en un solo lugar, sabiendo que el uso de Claude y GPT se factura aparte al precio de lista de la API. Elige Cline si quieres una extensión gratuita y de código abierto para VS Code o JetBrains que ejecute modelos locales con Ollama o use el acceso a APIs que ya pagas. Plus ($8/mes) permite solo los modelos propios de Grok Build.',
           },
           {
             q: '¿Cursor se llama ahora Grok Build?',
@@ -1333,16 +1333,16 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
       { label: 'قراءات ذات صلة', anchor: '#related' },
     ],
-    intro: 'كان Cursor Pro وContinue.dev من أكثر مساعدَي البرمجة بالذكاء الاصطناعي مقارنةً في أوائل 2026. في يونيو 2026 استحوذت Cursor على فريق Continue.dev ضمن صفقة استقطاب مواهب (acqui-hire) وتوقف Continue.dev: صدر الإصدار الأخير v2.0.0 في 19 يونيو 2026، ومستودع GitHub للقراءة فقط، وكان من المقرر حذف بيانات الحسابات المستضافة بعد موعد التصدير في 15 يوليو 2026. وتغيّرت Cursor نفسها أيضًا: [أعلنت Cursor في 14 أغسطس 2026](https://cursor.com/blog/joining-spacex) أن SpaceX أتمّت استحواذها، ومنذ 12 أكتوبر 2026 يشترك العملاء الجدد في The X Subscription، وفي [30 نوفمبر 2026 أصبحت Cursor تحمل اسم Grok Build](https://grok.com/news/cursor-is-now-grok-build). أما Cline، البديل المعتاد لـ Continue.dev، [فينضم إلى Replit](https://cline.bot/announcement). يشرح هذا المقال ما حدث لـ Continue.dev، وخطط Cursor الحالية، والأدوات مفتوحة المصدر التي تحل محله.',
+    intro: 'كان Cursor Pro وContinue.dev من أكثر مساعدَي البرمجة بالذكاء الاصطناعي مقارنةً في أوائل 2026. في يونيو 2026 استحوذت Cursor على فريق Continue.dev ضمن صفقة استقطاب مواهب (acqui-hire) وتوقف Continue.dev: صدر الإصدار الأخير v2.0.0 في 19 يونيو 2026، ومستودع GitHub للقراءة فقط، وكان من المقرر، بحسب تقارير، حذف بيانات الحسابات المستضافة بعد موعد التصدير في 15 يوليو 2026. وتغيّرت Cursor نفسها أيضًا: [أعلنت Cursor في 14 أغسطس 2026](https://cursor.com/blog/joining-spacex) أن SpaceX أتمّت استحواذها، ومنذ 12 أكتوبر 2026 يشترك العملاء الجدد في The X Subscription، وفي [30 نوفمبر 2026 أصبحت Cursor تحمل اسم Grok Build](https://grok.com/news/cursor-is-now-grok-build). أما Cline، البديل المعتاد لـ Continue.dev، [فينضم إلى Replit](https://cline.bot/announcement). يشرح هذا المقال ما حدث لـ Continue.dev، وخطط Cursor الحالية، والأدوات مفتوحة المصدر التي تحل محله.',
     sections: {
       tldr: {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'استحوذت Cursor على فريق Continue.dev في يونيو 2026 وتوقف Continue.dev — الإصدار الأخير v2.0.0 في 19 يونيو 2026، والمستودع للقراءة فقط، وكان موعد التصدير 15 يوليو 2026',
+          'استحوذت Cursor على فريق Continue.dev في يونيو 2026 وتوقف Continue.dev — الإصدار الأخير v2.0.0 في 19 يونيو 2026، والمستودع للقراءة فقط، وكان موعد التصدير بحسب تقارير 15 يوليو 2026',
           'تحذير مشروع متوقف: لا إصدارات لـ Continue.dev منذ 19 يونيو 2026 ولا إيداعات في فرعه الرئيسي منذ 21 يوليو 2026 — التثبيتات الحالية لا تتلقى تحديثات للميزات أو الأمان',
           'أصبح اسم Cursor هو Grok Build منذ 30 نوفمبر 2026؛ Pro (20 دولارًا شهريًا) خطة قديمة، والخطط الجديدة شهريًا: Plus بـ 8 دولارات وPremium بـ 30 وSuper بـ 100 وUltra بـ 200',
-          'النماذج الخارجية مثل Claude وGPT مشمولة في Premium وما فوق فقط، وتُحاسَب بسعر القائمة لواجهة API من رصيد مدفوع مسبقًا؛ أما Plus فيشمل نماذج Grok Build الخاصة (Grok وComposer)',
+          'النماذج الخارجية مثل Claude وGPT متاحة في Premium وما فوق فقط، وتُحاسَب من رصيد مدفوع مسبقًا وفق سعر القائمة لواجهة API؛ أما Plus فيشمل نماذج Grok Build الخاصة (Grok وComposer)',
           'بديلان مجانيان مفتوحا المصدر: Cline (Apache 2.0، الإصدار v4.1.30 في 16 ديسمبر 2026) وKilo Code (MIT، الإصدار v7.10.0 في 18 ديسمبر 2026)، وكلاهما يعمل مع Ollama',
           'ينضم Cline إلى Replit: تنتهي حسابات Cline وأرصدته وClinePass في 15 يناير 2027؛ وتظل الإضافة مفتوحة المصدر تعمل مع مزوّدك الخاص أو نموذج محلي',
         ],
@@ -1352,7 +1352,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'أفضل خيار: Cursor Premium للسحابة وCline للمحلي (Continue.dev متوقف)',
         content: [
           '<strong>Cursor Premium (30 دولارًا شهريًا) هي أرخص خطة جديدة في Cursor تشمل نماذج خارجية مثل Claude وGPT، وCline بديل مجاني لـ Continue.dev يشغّل النماذج المحلية. أما Continue.dev نفسه فلم يعد خيارًا — استحوذت Cursor على الفريق في يونيو 2026 وكان آخر إصدار في 19 يونيو 2026.</strong>',
-          'خطة Pro القديمة في Cursor (20 دولارًا شهريًا) خطة قديمة: غير متاحة للعملاء الجدد، لكن المشتركين الحاليين يحتفظون بها حتى يغيّروا خطتهم أو يلغوا الاشتراك. يختار العملاء الجدد خطتهم عبر The X Subscription التي أُطلقت في 12 أكتوبر 2026: Plus بـ 8 دولارات وPremium بـ 30 وSuper بـ 100 وUltra بـ 200 دولار شهريًا (80 و300 و1000 و2000 دولار سنويًا)، قبل الضرائب. تتشارك الخطط المدفوعة حصة استخدام أسبوعية واحدة بين Grok Build وتطبيقات Grok. يشمل Plus نماذج Grok Build الخاصة فقط؛ ويمكن في Premium وما فوق استخدام نماذج خارجية مثل Claude وGPT وGemini أيضًا، وتُحاسَب بسعر القائمة لواجهة API من رصيد مدفوع مسبقًا.',
+          'خطة Pro القديمة في Cursor (20 دولارًا شهريًا) خطة قديمة: غير متاحة للعملاء الجدد، لكن المشتركين الحاليين يحتفظون بها حتى يغيّروا خطتهم أو يلغوا الاشتراك. يختار العملاء الجدد خطتهم عبر The X Subscription التي أُطلقت في 12 أكتوبر 2026: Plus بـ 8 دولارات وPremium بـ 30 وSuper بـ 100 وUltra بـ 200 دولار شهريًا (80 و300 و1000 و2000 دولار سنويًا)، قبل الضرائب. تتشارك الخطط المدفوعة حصة استخدام أسبوعية واحدة بين Grok Build وتطبيقات Grok. يشمل Plus نماذج Grok Build الخاصة فقط؛ ويمكن في Premium وما فوق استخدام نماذج خارجية مثل Claude وGPT وGemini أيضًا، وتُحاسَب من رصيد مدفوع مسبقًا وفق سعر القائمة لواجهة API.',
           'Cline هو البديل المجاني الموصى به لسير العمل الذي كان يخدمه Continue.dev: ترخيص Apache 2.0، إضافة لـ VS Code وإضافة لـ JetBrains وواجهة CLI وتطبيق سطح مكتب، مع دعم Ollama وLM Studio وواجهات API المتوافقة مع OpenAI. وأحدث إصدار له v4.1.30 (16 ديسمبر 2026). في 16 ديسمبر 2026 أعلن Cline أنه [ينضم إلى Replit](https://cline.bot/announcement): أُغلق التسجيل الجديد في Cline، وتنتهي أرصدة Cline وClinePass في 15 يناير 2027. وتبقى الشيفرة تحت Apache 2.0 وتعمل بمفتاح API الخاص بك أو بنموذج محلي؛ ولا يحدد الإعلان خارطة طريق للتطوير.',
         ],
         affiliateLinks: [
@@ -1388,7 +1388,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             'الميزة': 'آخر تحديث',
-            'Cursor': '7 ديسمبر 2026',
+            'Cursor': '16 ديسمبر 2026',
             'Continue.dev (متوقف)': 'إصدار 19 يونيو؛ إيداع 21 يوليو 2026 — متوقف',
             'Cline (بديل)': '16 ديسمبر 2026 (v4.1.30)',
           },
@@ -1405,14 +1405,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Cline (بديل)': 'VS Code وJetBrains وCLI وتطبيق سطح مكتب',
           },
           {
-            'الميزة': 'نماذج السحابة المشمولة',
+            'الميزة': 'نماذج السحابة المتاحة',
             'Cursor': 'Premium+: خارجية بسعر API؛ Plus: الخاصة فقط',
             'Continue.dev (متوقف)': 'لا — مفتاح API الخاص بك',
             'Cline (بديل)': 'لا — مفتاح API الخاص بك',
           },
           {
             'الميزة': 'دعم النماذج المحلية',
-            'Cursor': 'غير موثّق؛ الطلبات عبر خوادمه',
+            'Cursor': 'سطح المكتب: غير موثّق؛ CLI: يدعم Ollama',
             'Continue.dev (متوقف)': 'Ollama وLM Studio وvLLM وغيرها',
             'Cline (بديل)': 'Ollama وLM Studio وواجهات API متوافقة مع OpenAI',
           },
@@ -1423,10 +1423,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'الانتقال من Continue.dev: ما الذي تتحقق منه أولًا',
         items: [
           'يمكن الاستمرار في استخدام الإضافة المثبّتة، لكن لن تصدر إصلاحات. أزال [الإصدار الأخير 2.0.0](https://github.com/continuedev/continue) القياس عن بُعد المجهول والمصادقة.',
-          'انقضى موعد 15 يوليو 2026 لتصدير البيانات المستضافة. أعِد إعداد المزوّدين وأسماء النماذج ومفاتيح API في الأداة الجديدة.',
+          'انقضى موعد تصدير البيانات المستضافة، وهو 15 يوليو 2026 بحسب تقارير. أعِد إعداد المزوّدين وأسماء النماذج ومفاتيح API في الأداة الجديدة.',
           'لمستخدمي JetBrains: يوصي ملف README الخاص بـ Continue بواجهة CLI بدلًا من إضافته لـ JetBrains. وينشر كلٌّ من Cline وKilo Code إضافة لـ JetBrains.',
           '[Kilo Code](https://kilo.ai) — ترخيص MIT، يعمل في VS Code وJetBrains وCLI، ويدعم Ollama وLM Studio. أحدث إصدار v7.10.0 (18 ديسمبر 2026).',
-          '⚠️ [Aider](https://aider.chat) — للطرفية فقط ومتوقف: أحدث إصدار v0.86.0 في 9 أغسطس 2025، وآخر إيداع في 22 مايو 2026. قد لا تتم صيانته، فتحقق قبل الاعتماد عليه.',
+          '⚠️ [Aider](https://aider.chat) — للطرفية فقط ومتوقف: أحدث إصدار على PyPI هو 0.86.2 في 12 فبراير 2026، وآخر إيداع في 22 مايو 2026. قد لا تتم صيانته، فتحقق قبل الاعتماد عليه.',
           'أما Roo Code الذي ما زال يظهر في قوائم قديمة فهو [مؤرشف على GitHub](https://github.com/RooCodeInc/Roo-Code)، وكان آخر إصدار له في 15 مايو 2026.',
         ],
       },
@@ -1435,7 +1435,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cursor Pro اليوم: الاحتفاظ بالخطة القديمة بـ 20 دولارًا أم التغيير؟',
         content: [
           'يحتفظ مشتركو Pro الحاليون بخطة 20 دولارًا شهريًا حتى يغيّروا خطتهم أو يلغوا الاشتراك. وفيها حصتان شهريتان، إحداهما للنماذج المشمولة والأخرى للنماذج الخارجية. أقرب خطة جديدة هي Premium بـ 30 دولارًا شهريًا، ولا تتضمن حصة للنماذج الخارجية: يُدفع ثمن Claude وGPT وGemini من رصيد مدفوع مسبقًا، ويمكنك تحديد سقف شهري للاستخدام الإضافي. وتنص [وثائق الخطط القديمة](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) على أن التغيير اختياري ولا رجعة فيه.',
-          'تكلف مقاعد الفرق 30 دولارًا (Premium) أو 100 (Super) أو 200 (Ultra) شهريًا، وقد تُضاف 0.25 دولار لكل مليون token على طلبات النماذج الخارجية في خطط الفرق. ويمكنك [إضافة مفتاح API خاص بك](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) في Premium وما فوق وفي خطط Pro وPro+ وUltra القديمة، لكنه يعمل مع نماذج الدردشة فقط، ويبقى الإكمال بزر Tab على النماذج المدمجة، وتمر كل الطلبات عبر خوادم Grok Build. ولا تصف الوثائق ربط خادم نماذج محلي.',
+          'تكلف مقاعد الفرق 30 دولارًا (Premium) أو 100 (Super) أو 200 (Ultra) شهريًا، وقد تُضاف 0.25 دولار لكل مليون token على طلبات النماذج الخارجية في خطط الفرق. ويمكنك [إضافة مفتاح API خاص بك](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys) في Premium وما فوق وفي خطط Pro وPro+ وUltra القديمة، لكنه يعمل مع نماذج الدردشة فقط، ويبقى الإكمال بزر Tab على النماذج المدمجة، وتمر كل الطلبات عبر خوادم Grok Build. ولا تصف وثائق تطبيق سطح المكتب ربط خادم محلي، بينما توثّق أداة Grok Build CLI المنفصلة استخدام Ollama.',
         ],
       },
       faq: {
@@ -1448,11 +1448,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل Continue.dev لا يزال متاحًا؟',
-            a: 'الإضافة والشيفرة المصدرية لا تزالان متاحتين، لكن المنتج متوقف ولم يصدر له أي إصدار منذ 19 يونيو 2026. يذكر المستودع أنه لم يعد يُصان بنشاط، لذا لا تتلقى التثبيتات الحالية تحديثات للميزات أو الأمان. وقد انقضى موعد 15 يوليو 2026 لتصدير بيانات الحسابات المستضافة. ومن البدائل مفتوحة المصدر Cline وKilo Code.',
+            a: 'الإضافة والشيفرة المصدرية لا تزالان متاحتين، لكن المنتج متوقف ولم يصدر له أي إصدار منذ 19 يونيو 2026. يذكر المستودع أنه لم يعد يُصان بنشاط، لذا لا تتلقى التثبيتات الحالية تحديثات للميزات أو الأمان. وقد انقضى موعد تصدير بيانات الحسابات المستضافة، وهو 15 يوليو 2026 بحسب تقارير. ومن البدائل مفتوحة المصدر Cline وKilo Code.',
           },
           {
             q: 'إلى ماذا ينتقل مستخدمو Continue.dev؟',
-            a: 'Cline وKilo Code هما أقرب بديلين: كلاهما مفتوح المصدر ويعمل في VS Code وJetBrains ويستخدم النماذج المحلية عبر Ollama. وAider خيار للعمل عبر الطرفية فقط، لكن أحدث إصدار له (v0.86.0) يعود إلى 9 أغسطس 2025 وآخر إيداع إلى 22 مايو 2026، وقد لا تتم صيانته.',
+            a: 'Cline وKilo Code هما أقرب بديلين: كلاهما مفتوح المصدر ويعمل في VS Code وJetBrains ويستخدم النماذج المحلية عبر Ollama. وAider خيار للعمل عبر الطرفية فقط، لكن أحدث إصدار له على PyPI ‏(0.86.2) يعود إلى 12 فبراير 2026 وآخر إيداع إلى 22 مايو 2026، وقد لا تتم صيانته.',
           },
           {
             q: 'لمن تعود ملكية Cursor الآن؟',
@@ -1460,15 +1460,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل لا يزال Cursor Pro متاحًا؟',
-            a: 'ليس للعملاء الجدد. أصبحت خطة Pro (20 دولارًا شهريًا) خطة قديمة: يحتفظ بها المشتركون الحاليون حتى يغيّروا خطتهم أو يلغوا الاشتراك، مع حصتَي استخدام شهريتين (النماذج المشمولة والنماذج الأخرى) إضافة إلى الاستخدام عند الطلب. يختار العملاء الجدد بين Plus (8 دولارات شهريًا) وPremium (30) وSuper (100) وUltra (200). والخروج من خطة قديمة لا رجعة فيه.',
+            a: 'ليس للعملاء الجدد. أصبحت خطة Pro (20 دولارًا شهريًا) خطة قديمة: يحتفظ بها المشتركون الحاليون حتى يغيّروا خطتهم أو يلغوا الاشتراك، مع حصتَي استخدام تتجددان شهريًا، إحداهما للنماذج المشمولة والأخرى لبقية النماذج، إضافة إلى الاستخدام عند الطلب. يختار العملاء الجدد بين Plus (8 دولارات شهريًا) وPremium (30) وSuper (100) وUltra (200). والخروج من خطة قديمة لا رجعة فيه.',
           },
           {
             q: 'كيف تعمل حصة الاستخدام الجديدة في Cursor؟',
-            a: 'تتشارك الخطط المدفوعة حصة أسبوعية واحدة بين Grok Build وتطبيقات Grok. تُقاس الحصة كمضاعف لخطة Plus (Premium أربعة أضعاف، Super خمسة عشر ضعفًا، Ultra خمسون ضعفًا) وليس بالرموز. لا تُخصم النماذج الخارجية مثل Claude وGPT من الحصة؛ وفي Premium وما فوق يُحاسَب عليها بسعر القائمة لواجهة API من رصيد مدفوع مسبقًا.',
+            a: 'تتشارك الخطط المدفوعة حصة أسبوعية واحدة بين Grok Build وتطبيقات Grok. تُقاس الحصة كمضاعف لخطة Plus (Premium أربعة أضعاف، Super خمسة عشر ضعفًا، Ultra خمسون ضعفًا) وليس بالرموز. لا تُخصم النماذج الخارجية مثل Claude وGPT من الحصة؛ وفي Premium وما فوق يُحاسَب عليها من رصيد مدفوع مسبقًا وفق سعر القائمة لواجهة API.',
           },
           {
             q: 'هل يستحق Cursor مقارنةً بـ Cline؟',
-            a: 'اختر Cursor Premium (30 دولارًا شهريًا) إذا أردت محررًا واحدًا بميزات الوكيل ونماذج متقدمة مستضافة، مع العلم أن استخدام Claude وGPT يُحاسَب إضافيًا بسعر القائمة لواجهة API. اختر Cline إذا كنت تشغّل نماذج محلية عبر Ollama أو تدفع بالفعل مقابل واجهات API، فهو مجاني ومفتوح المصدر. أما Plus (8 دولارات شهريًا) فيشمل نماذج Grok Build الخاصة فقط.',
+            a: 'اختر Cursor Premium (30 دولارًا شهريًا) إذا أردت محررًا واحدًا بميزات الوكيل ونماذج متقدمة مستضافة، مع العلم أن استخدام Claude وGPT يُحاسَب إضافيًا بسعر القائمة لواجهة API. اختر Cline إذا أردت إضافة مجانية مفتوحة المصدر لـ VS Code أو JetBrains تشغّل نماذج محلية عبر Ollama أو تستخدم وصول API الذي تدفع مقابله بالفعل. أما Plus (8 دولارات شهريًا) فيتيح نماذج Grok Build الخاصة فقط.',
           },
           {
             q: 'هل أصبح اسم Cursor هو Grok Build؟',
@@ -1528,7 +1528,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       { label: '자주 묻는 질문', anchor: '#faq' },
       { label: '관련 읽을거리', anchor: '#related' },
     ],
-    intro: 'Cursor Pro와 Continue.dev는 2026년 초 자주 비교된 AI 코딩 어시스턴트였습니다. 2026년 6월 Cursor는 인재 인수(acqui-hire)로 Continue.dev 팀을 인수했고 Continue.dev는 종료되었습니다. 최종 버전 v2.0.0은 2026년 6월 19일에 배포되었고, GitHub 리포지토리는 읽기 전용이며, 호스팅 계정 데이터는 2026년 7월 15일 내보내기 기한 이후 삭제될 예정이었습니다. Cursor도 달라졌습니다. [Cursor는 2026년 8월 14일](https://cursor.com/blog/joining-spacex) SpaceX의 인수가 완료되었다고 발표했고, 2026년 10월 12일부터 신규 고객은 The X Subscription에 가입하며, [2026년 11월 30일 Cursor는 Grok Build가 되었습니다](https://grok.com/news/cursor-is-now-grok-build). Continue.dev의 대표 대체재인 Cline은 [Replit에 합류합니다](https://cline.bot/announcement). 이 글은 Continue.dev에 일어난 일, Cursor의 현재 요금제, 이를 대체하는 오픈소스 도구를 다룹니다.',
+    intro: 'Cursor Pro와 Continue.dev는 2026년 초 자주 비교된 AI 코딩 어시스턴트였습니다. 2026년 6월 Cursor는 인재 인수(acqui-hire)로 Continue.dev 팀을 인수했고 Continue.dev는 종료되었습니다. 최종 버전 v2.0.0은 2026년 6월 19일에 배포되었고, GitHub 리포지토리는 읽기 전용이며, 호스팅 계정 데이터는 2026년 7월 15일 내보내기 기한 이후 삭제될 예정이었던 것으로 보도되었습니다. Cursor도 달라졌습니다. [Cursor는 2026년 8월 14일](https://cursor.com/blog/joining-spacex) SpaceX의 인수가 완료되었다고 발표했고, 2026년 10월 12일부터 신규 고객은 The X Subscription에 가입하며, [2026년 11월 30일 Cursor는 Grok Build가 되었습니다](https://grok.com/news/cursor-is-now-grok-build). Continue.dev의 대표 대체재인 Cline은 [Replit에 합류합니다](https://cline.bot/announcement). 이 글은 Continue.dev에 일어난 일, Cursor의 현재 요금제, 이를 대체하는 오픈소스 도구를 다룹니다.',
     quickAnswerTop: {
       ko: {
         question: 'Continue.dev는 Cursor에 인수된 뒤 어떻게 되었나요?',
@@ -1562,10 +1562,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Cursor가 2026년 6월 Continue.dev 팀을 인수했고 Continue.dev는 종료 — 최종 릴리스 v2.0.0은 2026년 6월 19일, 리포지토리 읽기 전용, 내보내기 기한은 2026년 7월 15일이었음',
+          'Cursor가 2026년 6월 Continue.dev 팀을 인수했고 Continue.dev는 종료 — 최종 릴리스 v2.0.0은 2026년 6월 19일, 리포지토리 읽기 전용, 내보내기 기한은 2026년 7월 15일로 보도됨',
           '업데이트 중단 경고: Continue.dev는 2026년 6월 19일 이후 릴리스가 없고 메인 브랜치는 2026년 7월 21일 이후 커밋이 없음 — 기존 설치본은 기능 업데이트도 보안 업데이트도 받지 못함',
           'Cursor는 2026년 11월 30일 Grok Build로 이름 변경; Pro(월 $20)는 레거시 요금제이며 새 요금제는 월 Plus $8, Premium $30, Super $100, Ultra $200',
-          'Claude와 GPT 같은 서드파티 모델은 Premium 이상에서만 포함되며 선불 크레딧에서 API 정가로 청구; Plus는 Grok Build 자체 모델(Grok, Composer)만 포함',
+          'Claude와 GPT 같은 서드파티 모델은 Premium 이상에서만 제공되며 API 정가로 선불 크레딧에서 차감; Plus는 Grok Build 자체 모델(Grok, Composer)만 제공',
           '무료 오픈소스 대체재: Cline(Apache 2.0, 2026년 12월 16일 v4.1.30)과 Kilo Code(MIT, 2026년 12월 18일 v7.10.0), 둘 다 Ollama와 사용 가능',
           'Cline은 Replit에 합류: Cline 계정, 크레딧, ClinePass는 2027년 1월 15일에 종료; 오픈소스 확장은 직접 연결한 제공업체나 로컬 모델로 계속 작동',
         ],
@@ -1574,8 +1574,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: '최선의 선택: 클라우드는 Cursor Premium, 로컬은 Cline (Continue.dev 종료)',
         content: [
-          '<strong>Claude와 GPT 같은 서드파티 모델을 포함하는 가장 저렴한 새 Cursor 요금제는 Premium(월 $30)이며, Cline은 로컬 모델을 실행하는 무료 Continue.dev 대체재입니다. Continue.dev 자체는 더 이상 선택지가 아닙니다 — Cursor가 2026년 6월 팀을 인수했고 마지막 릴리스는 2026년 6월 19일이었습니다.</strong>',
-          'Cursor의 기존 Pro 요금제(월 $20)는 레거시 요금제입니다. 신규 고객은 가입할 수 없지만 기존 구독자는 변경하거나 해지할 때까지 유지할 수 있습니다. 신규 고객은 2026년 10월 12일에 출시된 The X Subscription에서 요금제를 선택합니다: 월 Plus $8, Premium $30, Super $100, Ultra $200(연간 $80, $300, $1,000, $2,000, 세금 별도). 유료 요금제는 Grok Build와 Grok 앱이 주간 사용량 풀을 공유합니다. Plus는 Grok Build 자체 모델 전용이며, Premium 이상에서는 Claude, GPT, Gemini 같은 서드파티 모델도 사용할 수 있지만 선불 크레딧에서 API 정가로 청구됩니다.',
+          '<strong>Claude와 GPT 같은 서드파티 모델을 제공하는 가장 저렴한 새 Cursor 요금제는 Premium(월 $30)이며, Cline은 로컬 모델을 실행하는 무료 Continue.dev 대체재입니다. Continue.dev 자체는 더 이상 선택지가 아닙니다 — Cursor가 2026년 6월 팀을 인수했고 마지막 릴리스는 2026년 6월 19일이었습니다.</strong>',
+          'Cursor의 기존 Pro 요금제(월 $20)는 레거시 요금제입니다. 신규 고객은 가입할 수 없지만 기존 구독자는 변경하거나 해지할 때까지 유지할 수 있습니다. 신규 고객은 2026년 10월 12일에 출시된 The X Subscription에서 요금제를 선택합니다: 월 Plus $8, Premium $30, Super $100, Ultra $200(연간 $80, $300, $1,000, $2,000, 세금 별도). 유료 요금제는 Grok Build와 Grok 앱이 주간 사용량 풀을 공유합니다. Plus는 Grok Build 자체 모델 전용이며, Premium 이상에서는 Claude, GPT, Gemini 같은 서드파티 모델도 사용할 수 있지만 API 정가로 선불 크레딧에서 차감됩니다.',
           'Cline은 Continue.dev가 담당하던 워크플로를 위한 추천 무료 대안입니다. Apache 2.0이며 VS Code 확장, JetBrains 플러그인, CLI, 데스크톱 앱을 제공하고 Ollama, LM Studio, OpenAI 호환 API를 지원합니다. 최신 릴리스는 v4.1.30(2026년 12월 16일)입니다. 2026년 12월 16일 Cline은 [Replit 합류](https://cline.bot/announcement)를 발표했습니다. 신규 가입은 마감되었고 Cline 크레딧과 ClinePass는 2027년 1월 15일에 종료됩니다. 코드는 Apache 2.0으로 유지되며 직접 발급한 API 키나 로컬 모델로 작동합니다. 발표에는 개발 로드맵이 제시되어 있지 않습니다.',
         ],
         affiliateLinks: [
@@ -1611,7 +1611,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             '항목': '마지막 업데이트',
-            'Cursor': '2026년 12월 7일',
+            'Cursor': '2026년 12월 16일',
             'Continue.dev (종료)': '릴리스 6/19, 커밋 2026/7/21 — 업데이트 중단',
             'Cline (대체재)': '2026년 12월 16일(v4.1.30)',
           },
@@ -1628,14 +1628,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Cline (대체재)': 'VS Code, JetBrains, CLI, 데스크톱',
           },
           {
-            '항목': '클라우드 모델 포함',
+            '항목': '제공 클라우드 모델',
             'Cursor': 'Premium 이상: 서드파티는 API가, Plus는 자체만',
             'Continue.dev (종료)': '아니요 — 본인 API 키',
             'Cline (대체재)': '아니요 — 본인 API 키',
           },
           {
             '항목': '로컬 모델 지원',
-            'Cursor': '문서에 없음, 요청은 자체 서버 경유',
+            'Cursor': '데스크톱: 문서에 없음, CLI: Ollama 지원',
             'Continue.dev (종료)': 'Ollama, LM Studio, vLLM 등',
             'Cline (대체재)': 'Ollama, LM Studio, OpenAI 호환 API',
           },
@@ -1646,10 +1646,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Continue.dev에서 옮기기 전에 확인할 것',
         items: [
           '설치된 확장은 계속 사용할 수 있지만 수정은 제공되지 않습니다. [최종 릴리스 2.0.0](https://github.com/continuedev/continue)에서 익명 텔레메트리와 인증 기능이 제거되었습니다.',
-          '호스팅 데이터 내보내기 기한(2026년 7월 15일)은 지났습니다. 새 도구에서 제공업체, 모델 이름, API 키를 다시 설정하십시오.',
+          '호스팅 데이터 내보내기 기한(보도상 2026년 7월 15일)은 지났습니다. 새 도구에서 제공업체, 모델 이름, API 키를 다시 설정하십시오.',
           'JetBrains 사용자: Continue README는 자체 JetBrains 플러그인 대신 CLI를 권장합니다. Cline과 Kilo Code는 모두 JetBrains 플러그인을 제공합니다.',
           '[Kilo Code](https://kilo.ai) — MIT 라이선스이며 VS Code, JetBrains, CLI를 지원하고 Ollama와 LM Studio를 사용할 수 있습니다. 최신 릴리스는 v7.10.0(2026년 12월 18일)입니다.',
-          '⚠️ [Aider](https://aider.chat) — 터미널 전용이며 업데이트가 멈췄습니다. 최신 릴리스 v0.86.0은 2025년 8월 9일, 마지막 커밋은 2026년 5월 22일입니다. 유지보수되지 않을 수 있으니 의존하기 전에 확인하십시오.',
+          '⚠️ [Aider](https://aider.chat) — 터미널 전용이며 업데이트가 멈췄습니다. PyPI 최신 릴리스 0.86.2는 2026년 2월 12일, 마지막 커밋은 2026년 5월 22일입니다. 유지보수되지 않을 수 있으니 의존하기 전에 확인하십시오.',
           '예전 목록에 남아 있는 Roo Code는 [GitHub에서 보관 처리](https://github.com/RooCodeInc/Roo-Code)되었으며 마지막 릴리스는 2026년 5월 15일입니다.',
         ],
       },
@@ -1658,7 +1658,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cursor Pro 현황: $20 레거시 요금제를 유지할까, 바꿀까?',
         content: [
           '기존 Pro 구독자는 변경하거나 해지할 때까지 월 $20 요금제를 유지합니다. 포함 모델용과 서드파티 모델용의 월간 풀 두 개가 있습니다. 가장 가까운 새 요금제는 월 $30 Premium이지만 서드파티 모델 풀이 포함되지 않으며 Claude, GPT, Gemini는 선불 크레딧으로 결제하고 추가 사용에는 월 한도를 설정할 수 있습니다. [레거시 요금제 문서](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans)는 전환이 선택 사항이며 되돌릴 수 없다고 안내합니다.',
-          '팀 좌석은 월 $30(Premium), $100(Super), $200(Ultra)이며 팀 요금제의 서드파티 요청에는 100만 토큰당 $0.25가 추가될 수 있습니다. Premium 이상과 레거시 Pro, Pro+, Ultra에서는 [직접 API 키를 추가](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)할 수 있지만 채팅 모델에만 적용되고 Tab 자동완성은 내장 모델을 그대로 쓰며 모든 요청은 Grok Build 서버를 거칩니다. 로컬 모델 서버 연결 방법은 문서에 나와 있지 않습니다.',
+          '팀 좌석은 월 $30(Premium), $100(Super), $200(Ultra)이며 팀 요금제의 서드파티 요청에는 100만 토큰당 $0.25가 추가될 수 있습니다. Premium 이상과 레거시 Pro, Pro+, Ultra에서는 [직접 API 키를 추가](https://docs.grok.com/build/agents-window/help/models-and-usage/api-keys)할 수 있지만 채팅 모델에만 적용되고 Tab 자동완성은 내장 모델을 그대로 쓰며 모든 요청은 Grok Build 서버를 거칩니다. 데스크톱 앱 문서에는 로컬 모델 서버 연결이 없지만, 별도의 Grok Build CLI 문서는 Ollama를 안내합니다.',
         ],
       },
       faq: {
@@ -1671,11 +1671,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Continue.dev는 아직 사용할 수 있나요?',
-            a: '확장과 소스 코드는 계속 받을 수 있지만 제품은 종료되었고 2026년 6월 19일 이후 릴리스가 없습니다. 리포지토리는 더 이상 적극적으로 유지보수되지 않는다고 밝히고 있어 기존 설치본은 기능 업데이트도 보안 업데이트도 받지 못합니다. 호스팅 계정 데이터를 내보내는 2026년 7월 15일 기한은 지났습니다. 오픈소스 대체재로는 Cline과 Kilo Code가 있습니다.',
+            a: '확장과 소스 코드는 계속 받을 수 있지만 제품은 종료되었고 2026년 6월 19일 이후 릴리스가 없습니다. 리포지토리는 더 이상 적극적으로 유지보수되지 않는다고 밝히고 있어 기존 설치본은 기능 업데이트도 보안 업데이트도 받지 못합니다. 호스팅 계정 데이터를 내보내는 기한(보도상 2026년 7월 15일)은 지났습니다. 오픈소스 대체재로는 Cline과 Kilo Code가 있습니다.',
           },
           {
             q: 'Continue.dev 사용자는 무엇으로 옮겨야 하나요?',
-            a: 'Cline과 Kilo Code가 가장 가까운 대체재입니다. 둘 다 오픈소스이고 VS Code와 JetBrains에서 작동하며 Ollama로 로컬 모델을 사용할 수 있습니다. 터미널 작업만 한다면 Aider도 선택지이지만 최신 릴리스(v0.86.0)는 2025년 8월 9일, 마지막 커밋은 2026년 5월 22일이어서 유지보수되지 않을 수 있습니다.',
+            a: 'Cline과 Kilo Code가 가장 가까운 대체재입니다. 둘 다 오픈소스이고 VS Code와 JetBrains에서 작동하며 Ollama로 로컬 모델을 사용할 수 있습니다. 터미널 작업만 한다면 Aider도 선택지이지만 PyPI 최신 릴리스(0.86.2)는 2026년 2월 12일, 마지막 커밋은 2026년 5월 22일이어서 유지보수되지 않을 수 있습니다.',
           },
           {
             q: '지금 Cursor는 누가 소유하나요?',
@@ -1683,15 +1683,15 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Cursor Pro는 아직 가입할 수 있나요?',
-            a: '신규 고객은 불가능합니다. Pro(월 $20)는 이제 레거시 요금제이며, 기존 구독자는 변경하거나 해지할 때까지 월간 사용량 풀 두 개(포함 모델과 기타 모델)와 온디맨드 사용량을 포함해 유지합니다. 신규 고객은 Plus(월 $8), Premium($30), Super($100), Ultra($200) 중에서 선택합니다. 레거시 요금제에서 전환하면 되돌릴 수 없습니다.',
+            a: '신규 고객은 불가능합니다. Pro(월 $20)는 이제 레거시 요금제이며, 기존 구독자는 변경하거나 해지할 때까지 매월 초기화되는 사용량 풀 두 개(포함 모델용과 나머지 모델용)와 온디맨드 사용량을 포함해 유지합니다. 신규 고객은 Plus(월 $8), Premium($30), Super($100), Ultra($200) 중에서 선택합니다. 레거시 요금제에서 전환하면 되돌릴 수 없습니다.',
           },
           {
             q: '새 Cursor 사용량 풀은 어떻게 작동하나요?',
-            a: '유료 요금제는 Grok Build와 Grok 앱이 주간 풀을 공유합니다. 풀은 토큰이 아니라 Plus의 배수로 측정됩니다(Premium 4배, Super 15배, Ultra 50배). Claude, GPT 같은 서드파티 모델은 풀에서 차감되지 않으며 Premium 이상에서는 선불 크레딧에서 API 정가로 청구됩니다.',
+            a: '유료 요금제는 Grok Build와 Grok 앱이 주간 풀을 공유합니다. 풀은 토큰이 아니라 Plus의 배수로 측정됩니다(Premium 4배, Super 15배, Ultra 50배). Claude, GPT 같은 서드파티 모델은 풀에서 차감되지 않으며 Premium 이상에서는 API 정가로 선불 크레딧에서 차감됩니다.',
           },
           {
             q: 'Cline과 비교해 Cursor는 가치가 있나요?',
-            a: '에이전트 기능과 호스팅 최첨단 모델을 한 편집기에서 쓰고 싶다면 Cursor Premium(월 $30)을 선택하십시오. 다만 Claude와 GPT 사용량은 API 정가로 별도 청구됩니다. Ollama로 로컬 모델을 실행하거나 이미 API 비용을 내고 있다면 무료 오픈소스인 Cline이 적합합니다. Plus(월 $8)는 Grok Build 자체 모델만 포함합니다.',
+            a: '에이전트 기능과 호스팅 최첨단 모델을 한 편집기에서 쓰고 싶다면 Cursor Premium(월 $30)을 선택하십시오. 다만 Claude와 GPT 사용량은 API 정가로 별도 청구됩니다. Ollama로 로컬 모델을 실행하거나 이미 비용을 내는 API를 쓰는 무료 오픈소스 VS Code·JetBrains 확장을 원한다면 Cline이 적합합니다. Plus(월 $8)는 Grok Build 자체 모델만 사용할 수 있습니다.',
           },
           {
             q: 'Cursor는 이제 Grok Build라고 부르나요?',
