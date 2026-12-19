@@ -1,0 +1,180 @@
+
+## 2026-12-19 (vs origin/main)
+- KernelAI is a free app for iPhone, iPad and Android that downloads open-weight language models onto the phone and runs them there through llama.cpp, so chat keeps working without a connection once a model is stored. It has been on the App Store since January 2026 and comes from a single publisher, s
+- **KernelAI (iOS version 2.2.1, updated 27 November 2026) is a free chat app that runs 53 downloadable open models, from 112 MB to 3.11 GB, on the phone itself.** It is closed source. PromptQuorum has not tested it; sources are [kernelai.app](https://kernelai.app), the store listings and the privacy 
+- Maintenance: iOS version 2.2.1 was released on 27 November 2026 and Google Play shows the same update date, so no stale-project warning applies.
+- This review is based on the website, the App Store and Google Play listings and the privacy policy, checked on 19 December 2026. PromptQuorum has not installed, tested or benchmarked the app.
+- Version reviewed: 2.2.1 on iOS, released on 27 November 2026 per the [App Store listing](https://apps.apple.com/us/app/id6757350731); the first release was on 17 January 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app) shows an update on 27 November 2026, but its v
+- 16+ on the US App Store listing
+- **Voice.** Dictation uses the iPhone\'s own on-device speech recognition, and replies can be read aloud with the system voices. On Android, voice input needs Android 13 or later, per Google Play.
+- The developer also fills in privacy labels in both stores, and they list data types such as approximate location and search history. The policy text does not go through them one by one; see the FAQ below.
+- **Android parity.** The Google Play description lists documents, vision, voice input and web search, but not Siri, Shortcuts or the widget; how the Android version behaves was not tried.
+- iOS, Android, macOS, Windows, Linux
+- Freemium / MIT, AGPL (desktop)
+- What do the store privacy labels say?
+- Both labels are filled in by the developer. Apple says it has not verified its label, which lists location, search history, identifiers, usage data and diagnostics as linked to you. Google Play lists crash logs, diagnostics, device IDs, approximate location (optional), app interactions and search hi
+- What does the Android version offer?
+- The Google Play description names offline chat, document chat (PDF, DOCX, CSV, Markdown and text; scanned PDFs are not supported), questions about images, GGUF import in preview, custom instructions, folders, export as Markdown or JSON without attachments and optional web search. Voice input needs A
+- Which model should an older phone start with?
+- The publisher\'s [model catalog](https://kernelai.app/models) says 18 of the 53 models are under 1 GB and suggests starting at the small end on an older iPhone; bigger files generally answer better and generate more slowly. The app checks memory and disables models that will not fit. The [terms](htt
+- KernelAI is a free, account-free chat app that, by its developer\'s account, runs 53 open models entirely on iPhone, iPad and Android phones, with documents, vision and Shortcuts on top. Against that, it is closed source, comes from a single publisher, grants only a personal, non-commercial licence,
+- [kernelai.app](https://kernelai.app) — home page, model catalog and FAQ, checked 19 December 2026.
+- [KernelAI on the App Store](https://apps.apple.com/us/app/id6757350731) — description, version 2.2.1 and release notes, checked 19 December 2026.
+- [KernelAI on Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app) — listing and update date, checked 19 December 2026.
+- KernelAI ist eine kostenlose App für iPhone, iPad und Android, die offene Sprachmodelle auf das Telefon lädt und dort über llama.cpp ausführt, sodass der Chat ohne Verbindung funktioniert, sobald ein Modell gespeichert ist. Sie ist seit Januar 2026 im App Store und stammt von einem einzelnen Herausg
+- **KernelAI (iOS-Version 2.2.1, Stand 27. November 2026) ist eine kostenlose Chat-App, die 53 ladbare offene Modelle von 112 MB bis 3,11 GB direkt auf dem Telefon ausführt.** Sie ist nicht quelloffen. PromptQuorum hat sie nicht getestet; Quellen sind [kernelai.app](https://kernelai.app), die Store-Ei
+- Pflege: Die iOS-Version 2.2.1 erschien am 27. November 2026, und Google Play zeigt dasselbe Update-Datum; ein Warnhinweis für veraltete Projekte entfällt daher.
+- Diese Rezension basiert auf der Website, den Einträgen im App Store und bei Google Play sowie der Datenschutzerklärung, geprüft am 19. Dezember 2026. PromptQuorum hat die App weder installiert noch getestet oder einem Benchmark unterzogen.
+- Geprüfte Version: 2.2.1 unter iOS, laut [App-Store-Eintrag](https://apps.apple.com/us/app/id6757350731) am 27. November 2026 veröffentlicht; die Erstveröffentlichung war am 17. Januar 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=de) zeigt ein Update vom 27. N
+- 16+ laut US-App-Store-Eintrag
+- **Sprache.** Die Diktierfunktion nutzt die geräteeigene Spracherkennung des iPhones, und Antworten lassen sich mit den Systemstimmen vorlesen. Unter Android braucht die Spracheingabe laut Google Play Android 13 oder neuer.
+- Der Entwickler füllt außerdem in beiden Stores Datenschutzangaben aus. Darin stehen Datenarten wie ungefährer Standort und Suchverlauf. Der Text der Datenschutzerklärung geht nicht Punkt für Punkt darauf ein; Näheres in den häufigen Fragen unten.
+- **Android-Gleichstand.** Die Beschreibung bei Google Play nennt Dokumente, Vision, Spracheingabe und Websuche, aber weder Siri noch Kurzbefehle oder das Widget; wie sich die Android-Version verhält, wurde nicht ausprobiert.
+- iOS, Android, macOS, Windows, Linux
+- Freemium / MIT, AGPL (Desktop)
+- Was steht in den Datenschutzangaben der Stores?
+- Beide Angaben stammen vom Entwickler. Apple erklärt, sie nicht geprüft zu haben; dort gelten Standort, Suchverlauf, Kennungen, Nutzungsdaten und Diagnosedaten als mit Ihnen verknüpft. Google Play nennt Absturzprotokolle, Diagnosedaten, Geräte-IDs, ungefähren Standort (optional), App-Interaktionen un
+- Was bietet die Android-Version?
+- Die Beschreibung bei Google Play nennt Offline-Chat, Chat mit Dokumenten (PDF, DOCX, CSV, Markdown und Text; gescannte PDFs werden nicht unterstützt), Fragen zu Bildern, GGUF-Import als Vorschaufunktion, eigene Anweisungen, Ordner, Export als Markdown oder JSON ohne Anhänge und optionale Websuche. D
+- Mit welchem Modell sollte ein älteres Telefon beginnen?
+- Laut [Modellkatalog](https://kernelai.app/models) des Herausgebers sind 18 der 53 Modelle kleiner als 1 GB; auf einem älteren iPhone empfiehlt er den Einstieg bei den kleinen. Größere Dateien antworten meist besser und erzeugen Text langsamer. Die App prüft den Arbeitsspeicher und sperrt Modelle, di
+- KernelAI ist eine kostenlose Chat-App ohne Konto, die nach Darstellung ihres Entwicklers 53 offene Modelle vollständig auf iPhone, iPad und Android-Telefonen ausführt, dazu mit Dokumenten, Vision und Kurzbefehlen. Dagegen spricht: Sie ist nicht quelloffen, stammt von einem einzelnen Herausgeber, gew
+- [kernelai.app](https://kernelai.app) — Startseite, Modellkatalog und FAQ, geprüft am 19. Dezember 2026.
+- [KernelAI im App Store](https://apps.apple.com/us/app/id6757350731) — Beschreibung, Version 2.2.1 und Versionshinweise, geprüft am 19. Dezember 2026.
+- [KernelAI bei Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=de) — Eintrag und Update-Datum, geprüft am 19. Dezember 2026.
+- KernelAI es una app gratuita para iPhone, iPad y Android que descarga modelos de lenguaje abiertos al teléfono y los ejecuta ahí mediante llama.cpp, de modo que el chat sigue funcionando sin conexión una vez guardado un modelo. Está en la App Store desde enero de 2026 y procede de un único editor, a
+- **KernelAI (versión 2.2.1 en iOS, del 27 de noviembre de 2026) es una app de chat gratuita que ejecuta en el teléfono 53 modelos abiertos descargables, de 112 MB a 3,11 GB.** Es de código cerrado. PromptQuorum no la ha probado; fuentes: [kernelai.app](https://kernelai.app), tiendas y política de pri
+- Mantenimiento: la versión 2.2.1 de iOS salió el 27 de noviembre de 2026 y Google Play muestra la misma fecha de actualización, así que no se aplica la advertencia de proyecto abandonado.
+- Esta reseña se basa en el sitio web, las fichas de la App Store y Google Play y la política de privacidad, consultados el 19 de diciembre de 2026. PromptQuorum no ha instalado, probado ni medido la app.
+- Versión revisada: 2.2.1 en iOS, publicada el 27 de noviembre de 2026 según la [ficha de la App Store](https://apps.apple.com/us/app/id6757350731); el primer lanzamiento fue el 17 de enero de 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=es) muestra una actuali
+- 16+ en la ficha de la App Store de EE. UU.
+- **Voz.** El dictado usa el reconocimiento de voz del propio iPhone en el dispositivo, y las respuestas pueden leerse en voz alta con las voces del sistema. En Android, la entrada por voz requiere Android 13 o posterior, según Google Play.
+- El desarrollador también rellena las etiquetas de privacidad de ambas tiendas, que mencionan datos como la ubicación aproximada y el historial de búsqueda. El texto de la política no las repasa una por una; consulta las preguntas frecuentes.
+- **Paridad en Android.** La descripción de Google Play enumera documentos, visión, entrada por voz y búsqueda web, pero no Siri, Atajos ni el widget; no se ha probado cómo se comporta la versión de Android.
+- iOS, Android, macOS, Windows, Linux
+- Freemium / MIT, AGPL (escritorio)
+- ¿Qué dicen las etiquetas de privacidad de las tiendas?
+- Ambas las rellena el desarrollador. Apple indica que no ha verificado la suya, que señala ubicación, historial de búsqueda, identificadores, datos de uso y diagnósticos como vinculados a ti. Google Play enumera registros de fallos, diagnósticos, identificadores del dispositivo, ubicación aproximada 
+- ¿Qué ofrece la versión de Android?
+- La descripción de Google Play menciona chat sin conexión, chat con documentos (PDF, DOCX, CSV, Markdown y texto; no admite PDF escaneados), preguntas sobre imágenes, importación de GGUF en fase preliminar, instrucciones personalizadas, carpetas, exportación en Markdown o JSON sin adjuntos y búsqueda
+- ¿Con qué modelo conviene empezar en un teléfono antiguo?
+- El [catálogo de modelos](https://kernelai.app/models) del editor indica que 18 de los 53 pesan menos de 1 GB y sugiere empezar por los pequeños en un iPhone antiguo; los archivos grandes suelen responder mejor y generar más despacio. La app comprueba la memoria y desactiva los modelos que no caben. 
+- KernelAI es una app de chat gratuita y sin cuenta que, según su desarrollador, ejecuta 53 modelos abiertos por completo en iPhone, iPad y teléfonos Android, con documentos, visión y Atajos además. En contra, es de código cerrado, procede de un único editor, solo concede una licencia personal y no co
+- [kernelai.app](https://kernelai.app) — página de inicio, catálogo de modelos y preguntas frecuentes, consultados el 19 de diciembre de 2026.
+- [KernelAI en la App Store](https://apps.apple.com/us/app/id6757350731) — descripción, versión 2.2.1 y notas de versión, consultadas el 19 de diciembre de 2026.
+- [KernelAI en Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=es) — ficha y fecha de actualización, consultadas el 19 de diciembre de 2026.
+- KernelAI est une application gratuite pour iPhone, iPad et Android qui télécharge des modèles de langage ouverts sur le téléphone et les exécute sur place via llama.cpp, de sorte que le chat continue de fonctionner sans connexion dès qu\'un modèle est stocké. Elle est sur l\'App Store depuis janvier
+- **KernelAI (version 2.2.1 sur iOS, du 27 novembre 2026) est une application de chat gratuite qui exécute sur le téléphone 53 modèles ouverts téléchargeables, de 112 Mo à 3,11 Go.** Son code est fermé. Non testée par PromptQuorum ; sources : [kernelai.app](https://kernelai.app), boutiques et politiqu
+- Maintenance : la version 2.2.1 pour iOS est sortie le 27 novembre 2026 et Google Play affiche la même date de mise à jour ; aucun avertissement de projet abandonné ne s\'applique.
+- Ce test s\'appuie sur le site web, les fiches de l\'App Store et de Google Play et la politique de confidentialité, consultés le 19 décembre 2026. PromptQuorum n\'a ni installé, ni testé, ni évalué l\'application.
+- Version testée : 2.2.1 sur iOS, publiée le 27 novembre 2026 d\'après la [fiche de l\'App Store](https://apps.apple.com/us/app/id6757350731) ; la première version date du 17 janvier 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=fr) affiche une mise à jour du 27
+- 16+ sur la fiche américaine de l\'App Store
+- **Voix.** La dictée utilise la reconnaissance vocale intégrée à l\'iPhone, sur l\'appareil, et les réponses peuvent être lues à voix haute avec les voix du système. Sur Android, la saisie vocale exige Android 13 ou ultérieur, d\'après Google Play.
+- Le développeur remplit aussi les fiches de confidentialité des deux boutiques, qui mentionnent des données comme la position approximative et l\'historique de recherche. Le texte de la politique ne les reprend pas une à une ; voir les questions fréquentes.
+- **Équivalence sur Android.** La description sur Google Play cite les documents, la vision, la saisie vocale et la recherche web, mais ni Siri, ni Raccourcis, ni le widget ; le comportement de la version Android n\'a pas été essayé.
+- iOS, Android, macOS, Windows, Linux
+- Freemium / MIT, AGPL (ordinateur)
+- Que disent les fiches de confidentialité des boutiques ?
+- Les deux sont remplies par le développeur. Apple précise ne pas avoir vérifié la sienne, qui indique la position, l\'historique de recherche, les identifiants, les données d\'utilisation et les diagnostics comme liés à vous. Google Play cite les journaux de plantage, les diagnostics, les identifiant
+- Que propose la version Android ?
+- La description sur Google Play cite le chat hors ligne, le chat avec des documents (PDF, DOCX, CSV, Markdown et texte ; les PDF numérisés ne sont pas pris en charge), les questions sur des images, l\'import GGUF en version préliminaire, des consignes personnalisées, des dossiers, l\'export en Markdo
+- Par quel modèle commencer sur un téléphone ancien ?
+- Le [catalogue de modèles](https://kernelai.app/models) de l\'éditeur indique que 18 des 53 modèles pèsent moins de 1 Go et conseille de commencer par les petits sur un iPhone ancien ; les gros fichiers répondent en général mieux et génèrent plus lentement. L\'application vérifie la mémoire et désact
+- KernelAI est une application de chat gratuite et sans compte qui, selon son développeur, exécute 53 modèles ouverts entièrement sur iPhone, iPad et téléphones Android, avec documents, vision et Raccourcis en plus. En revanche, elle est à code fermé, vient d\'un éditeur unique, n\'accorde qu\'une lic
+- [kernelai.app](https://kernelai.app) — page d\'accueil, catalogue de modèles et FAQ, consultés le 19 décembre 2026.
+- [KernelAI sur l\'App Store](https://apps.apple.com/us/app/id6757350731) — description, version 2.2.1 et notes de version, consultées le 19 décembre 2026.
+- [KernelAI sur Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=fr) — fiche et date de mise à jour, consultées le 19 décembre 2026.
+- KernelAIは、オープンウェイトの言語モデルをスマートフォンにダウンロードし、llama.cppで端末内実行する、iPhone・iPad・Android向けの無料アプリです。モデルを保存すれば、通信なしでもチャットを続けられます。2026年1月からApp Storeで公開されている単独の発行元のアプリのため、このレビューは公式サイト、各ストアの掲載情報、プライバシーポリシー（2026年12月19日確認）の記載の範囲にとどめています。
+- **KernelAI（iOS版2.2.1、2026年11月27日更新）は、53のオープンモデル（112 MB〜3.11 GB）をスマートフォン上で実行する無料のチャットアプリです。** クローズドソースです。PromptQuorumは検証しておらず、根拠は[kernelai.app](https://kernelai.app)、ストア掲載情報、プライバシーポリシーです。
+- 保守状況：iOS版バージョン2.2.1は2026年11月27日に公開され、Google Playも同じ更新日を示しているため、放置プロジェクトの警告は該当しません。
+- このレビューは、公式サイト、App StoreとGoogle Playの掲載情報、プライバシーポリシー（2026年12月19日確認）に基づきます。PromptQuorumはアプリをインストール・検証・ベンチマークしていません。
+- 確認したバージョン：iOS版2.2.1。[App Storeの掲載情報](https://apps.apple.com/us/app/id6757350731)では2026年11月27日公開、初公開は2026年1月17日です。[Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ja)も2026年11月27日の更新を示していますが、バージョン番号は読み取れませんでした。ストア上の名称は国によって異なり、たとえばドイツでは「KernelAI - Offline-KI-Chat」、日本では「K
+- **音声。** 音声入力はiPhone標準の端末内音声認識を使い、返信はシステム音声で読み上げられます。Google Playによると、Androidの音声入力にはAndroid 13以降が必要です。
+- 開発者は両ストアのプライバシー表示にも回答しており、そこにはおおよその位置情報や検索履歴などのデータ種別が並びます。ポリシー本文はこれらを一つずつ説明していません。下のよくある質問をご覧ください。
+- **Androidとの機能差。** Google Playの説明には文書、画像、音声入力、ウェブ検索がありますが、Siri、ショートカット、ウィジェットはありません。Android版の動作は試していません。
+- iOS、Android、macOS、Windows、Linux
+- フリーミアム／MIT, AGPL （デスクトップ）
+- ストアのプライバシー表示には何が書かれていますか？
+- どちらも開発者の申告です。Appleは検証していないと明記しており、位置情報、検索履歴、識別子、使用状況データ、診断情報がユーザーに関連付けられるとしています。Google Playは、クラッシュログ、診断、端末ID、おおよその位置情報（任意）、アプリ内の操作、検索履歴（任意）を挙げ、第三者と共有せず、通信は暗号化されるとしています。2026年8月16日付のポリシーは、IPによる位置推定を無効にしたSentryへの診断送信を説明し、個人には結び付かないとしています。アプリが実際に何を送るかは、PromptQuorumは確認できていません。
+- Google Playの説明には、オフラインチャット、文書との対話（PDF、DOCX、CSV、Markdown、テキスト。スキャンしたPDFは非対応）、画像への質問、GGUFの取り込み（プレビュー）、カスタム指示、フォルダ、添付を除くMarkdown・JSON書き出し、任意のウェブ検索があります。音声入力にはAndroid 13以降と、対応する音声認識および言語パックが必要です。Siri、ショートカット、ウィジェットはAndroid版の説明にありません。
+- 古いスマートフォンではどのモデルから始めるべきですか？
+- 発行元の[モデル一覧](https://kernelai.app/models)によると53のうち18は1 GB未満で、古いiPhoneでは小さいものから始めることを勧めています。大きいファイルほど回答は良くなる傾向がありますが、生成は遅くなります。アプリはメモリを確認し、収まらないモデルを無効にします。[利用規約](https://kernelai.app/terms)は、モデルが自信を持って誤ることがあると注意しています。
+- KernelAIは、開発者の説明では53のオープンモデルをiPhone・iPad・Androidの端末内だけで動かす、アカウント不要の無料チャットアプリで、資料の読み取り、画像入力、ショートカット連携も備えます。一方で、クローズドソースで発行元は単独、許諾は個人・非商用に限られ、PromptQuorumは品質、Androidでの挙動、通信内容を確認できていません。ストアのプライバシー表示には、おおよその位置情報や検索履歴などが挙がっています。アカウントなしで多くのモデルを試したい好奇心のある方向けです。オープンソースを望む方は[PocketPal AI](/ja/power-local-llm
+- [kernelai.app](https://kernelai.app) — トップページ、モデルカタログ、FAQ（2026年12月19日確認）。
+- [App StoreのKernelAI](https://apps.apple.com/us/app/id6757350731) — 説明、バージョン2.2.1、リリースノート（2026年12月19日確認）。
+- [Google PlayのKernelAI](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ja) — 掲載情報と更新日（2026年12月19日確認）。
+- O KernelAI é um app gratuito para iPhone, iPad e Android que baixa modelos de linguagem abertos para o celular e os executa ali com o llama.cpp, de modo que o chat continua funcionando sem conexão depois que um modelo está salvo. Ele está na App Store desde janeiro de 2026 e vem de um único publicad
+- **O KernelAI (versão 2.2.1 no iOS, de 27 de novembro de 2026) é um app de chat gratuito que executa no celular 53 modelos abertos para baixar, de 112 MB a 3,11 GB.** É de código fechado. Não testado pela PromptQuorum; fontes: [kernelai.app](https://kernelai.app), lojas e política de privacidade.
+- Manutenção: a versão 2.2.1 para iOS saiu em 27 de novembro de 2026 e o Google Play mostra a mesma data de atualização; por isso não há aviso de projeto abandonado.
+- Esta análise se baseia no site, nas páginas da App Store e do Google Play e na política de privacidade, consultados em 19 de dezembro de 2026. A PromptQuorum não instalou, testou nem mediu o desempenho do app.
+- Versão analisada: 2.2.1 no iOS, publicada em 27 de novembro de 2026 segundo a [página da App Store](https://apps.apple.com/us/app/id6757350731); o primeiro lançamento foi em 17 de janeiro de 2026. O [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=pt-BR) mostra uma atu
+- 16+ na página americana da App Store
+- **Voz.** O ditado usa o reconhecimento de fala do próprio iPhone, no aparelho, e as respostas podem ser lidas em voz alta com as vozes do sistema. No Android, a entrada de voz exige Android 13 ou posterior, segundo o Google Play.
+- O desenvolvedor também preenche os rótulos de privacidade das duas lojas, que citam dados como localização aproximada e histórico de busca. O texto da política não os trata um a um; veja as perguntas frequentes.
+- **Paridade no Android.** A descrição no Google Play lista documentos, visão, entrada de voz e busca na web, mas não Siri, Atalhos nem o widget; o comportamento da versão Android não foi testado.
+- iOS, Android, macOS, Windows, Linux
+- Freemium / MIT, AGPL (desktop)
+- O que dizem os rótulos de privacidade das lojas?
+- Os dois são preenchidos pelo desenvolvedor. A Apple informa que não verificou o seu, que aponta localização, histórico de busca, identificadores, dados de uso e diagnósticos como vinculados a você. O Google Play lista registros de falhas, diagnósticos, IDs do aparelho, localização aproximada (opcion
+- O que a versão para Android oferece?
+- A descrição no Google Play cita chat offline, conversa com documentos (PDF, DOCX, CSV, Markdown e texto; PDFs digitalizados não são aceitos), perguntas sobre imagens, importação de GGUF em prévia, instruções personalizadas, pastas, exportação em Markdown ou JSON sem anexos e busca na web opcional. A
+- Com qual modelo começar em um celular mais antigo?
+- O [catálogo de modelos](https://kernelai.app/models) do publicador informa que 18 dos 53 têm menos de 1 GB e sugere começar pelos pequenos em um iPhone antigo; arquivos maiores costumam responder melhor e gerar mais devagar. O app verifica a memória e desativa os modelos que não cabem. Os [termos](h
+- O KernelAI é um app de chat gratuito e sem conta que, segundo o desenvolvedor, executa 53 modelos abertos inteiramente em iPhone, iPad e celulares Android, com documentos, visão e Atalhos de quebra. Em contrapartida, é de código fechado, vem de um único publicador, concede apenas uma licença pessoal
+- [kernelai.app](https://kernelai.app) — página inicial, catálogo de modelos e perguntas frequentes, consultados em 19 de dezembro de 2026.
+- [KernelAI na App Store](https://apps.apple.com/us/app/id6757350731) — descrição, versão 2.2.1 e notas de versão, consultadas em 19 de dezembro de 2026.
+- [KernelAI no Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=pt-BR) — página e data de atualização, consultadas em 19 de dezembro de 2026.
+- KernelAI تطبيق مجاني لأجهزة iPhone وiPad وAndroid ينزّل نماذج لغوية مفتوحة الأوزان إلى الهاتف ويشغّلها عليه عبر llama.cpp، فتستمر الدردشة بلا اتصال بمجرد حفظ نموذج. التطبيق متاح في App Store منذ يناير 2026 وهو من ناشر واحد، لذلك تقتصر هذه المراجعة على ما يقوله موقعه وصفحاته في المتجرين وسياسة الخصوص
+- **KernelAI (إصدار iOS ‏2.2.1، بتاريخ 27 نوفمبر 2026) تطبيق دردشة مجاني يشغّل على الهاتف نفسه 53 نموذجًا مفتوحًا قابلًا للتنزيل، من 112 MB إلى 3.11 GB.** وهو مغلق المصدر. لم تختبره PromptQuorum؛ المصادر هي [kernelai.app](https://kernelai.app) وصفحتا المتجرين وسياسة الخصوصية.
+- الصيانة: صدر إصدار iOS ‏2.2.1 في 27 نوفمبر 2026 ويعرض Google Play تاريخ التحديث نفسه، لذا لا ينطبق تحذير المشروع المهجور.
+- تستند هذه المراجعة إلى الموقع وصفحتي App Store وGoogle Play وسياسة الخصوصية، وقد تحققنا منها في 19 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تُجرِ عليه قياسات أداء.
+- الإصدار الذي رُوجع: 2.2.1 على iOS، صدر في 27 نوفمبر 2026 بحسب [صفحة App Store](https://apps.apple.com/us/app/id6757350731)، وكان الإطلاق الأول في 17 يناير 2026. يعرض [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ar) تحديثًا في 27 نوفمبر 2026، لكن تعذّرت قراءة رقم إص
+- 16+ في صفحة App Store الأمريكية
+- **الصوت.** يستخدم الإملاء التعرف على الكلام المدمج في iPhone على الجهاز، ويمكن قراءة الردود بصوت عالٍ بأصوات النظام. وعلى Android يتطلب الإدخال الصوتي Android ‏13 أو أحدث بحسب Google Play.
+- يملأ المطوّر أيضًا بطاقات الخصوصية في المتجرين، وهي تذكر أنواع بيانات مثل الموقع التقريبي وسجل البحث. ولا يتناولها نص السياسة واحدًا واحدًا؛ انظر الأسئلة الشائعة أدناه.
+- **التكافؤ على Android.** يذكر وصف Google Play المستندات والرؤية والإدخال الصوتي والبحث على الويب، لكنه لا يذكر Siri أو «الاختصارات» أو الأداة؛ ولم يُجرَّب سلوك نسخة Android.
+- iOS وAndroid وmacOS وWindows وLinux
+- فريميوم / MIT, AGPL (سطح المكتب)
+- ماذا تقول بطاقات الخصوصية في المتجرين؟
+- يملأ المطوّر البطاقتين بنفسه. وتقول Apple إنها لم تتحقق من بطاقتها التي تذكر الموقع وسجل البحث والمعرّفات وبيانات الاستخدام والتشخيصات على أنها مرتبطة بك. ويذكر Google Play سجلات الأعطال والتشخيصات ومعرّفات الجهاز والموقع التقريبي (اختياري) والتفاعل مع التطبيق وسجل البحث (اختياري)، دون مشاركة مع أطر
+- يذكر وصف Google Play الدردشة بلا إنترنت، والدردشة مع المستندات (PDF وDOCX وCSV وMarkdown والنصوص؛ ولا يدعم ملفات PDF الممسوحة ضوئيًا)، والأسئلة عن الصور، واستيراد GGUF كميزة تجريبية، والتعليمات المخصصة، والمجلدات، والتصدير بصيغة Markdown أو JSON دون المرفقات، والبحث الاختياري على الويب. ويتطلب الإدخ
+- بأي نموذج يبدأ هاتف قديم؟
+- يقول [كتالوج النماذج](https://kernelai.app/models) لدى الناشر إن 18 من 53 نموذجًا أصغر من 1 GB، وينصح بالبدء بالصغيرة على iPhone قديم؛ والملفات الأكبر تجيب عادةً بشكل أفضل وتولّد النص أبطأ. ويفحص التطبيق الذاكرة ويعطّل النماذج التي لا تتسع لها. وتنبّه [الشروط](https://kernelai.app/terms) إلى أن النم
+- KernelAI تطبيق دردشة مجاني بلا حساب يشغّل، بحسب مطوّره، 53 نموذجًا مفتوحًا بالكامل على iPhone وiPad وهواتف Android، مع المستندات والرؤية و«الاختصارات». في المقابل هو مغلق المصدر، ومن ناشر واحد، ويمنح ترخيصًا شخصيًا غير تجاري فقط، ولم تستطع PromptQuorum التحقق من جودته أو من سلوكه على Android أو من ح
+- [kernelai.app](https://kernelai.app) — الصفحة الرئيسية وكتالوج النماذج والأسئلة الشائعة، تم التحقق في 19 ديسمبر 2026.
+- [KernelAI على App Store](https://apps.apple.com/us/app/id6757350731) — الوصف والإصدار 2.2.1 وملاحظات الإصدار، تم التحقق في 19 ديسمبر 2026.
+- [KernelAI على Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ar) — الصفحة وتاريخ التحديث، تم التحقق في 19 ديسمبر 2026.
+- KernelAI 是一款适用于 iPhone、iPad 和 Android 的免费应用，它把开放权重语言模型下载到手机上，并通过 llama.cpp 在本机运行，模型存好后无需联网即可聊天。它自 2026 年 1 月起在 App Store 上架，发布者为单一主体，因此本评测仅限于官网、各应用商店页面和隐私政策中的说法（2026 年 12 月 19 日核对）。
+- **KernelAI（iOS 版 2.2.1，2026 年 11 月 27 日更新）是一款免费聊天应用，在手机本机运行 53 个可下载的开放模型（112 MB 至 3.11 GB）。** 它是闭源的。PromptQuorum 未做测试；资料来自 [kernelai.app](https://kernelai.app)、应用商店页面和隐私政策。
+- 维护情况：iOS 版本 2.2.1 于 2026 年 11 月 27 日发布，Google Play 显示相同的更新日期，因此不适用“长期未更新”警告。
+- 本评测基于官网、App Store 与 Google Play 页面以及隐私政策（2026 年 12 月 19 日核对）。PromptQuorum 没有安装、测试或对该应用做基准测试。
+- 评测版本：iOS 版 2.2.1，据 [App Store 页面](https://apps.apple.com/us/app/id6757350731)于 2026 年 11 月 27 日发布；首次发布是在 2026 年 1 月 17 日。[Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=zh-CN) 显示 2026 年 11 月 27 日有更新，但未能读取其版本号。商店名称因国家而异，例如德国为“KernelAI - Offline-KI-Chat”，日本为“KernelAI - 
+- **语音。** 听写使用 iPhone 自带的设备端语音识别，回复可用系统语音朗读。据 Google Play，Android 上的语音输入需要 Android 13 及以上。
+- 开发者还填写了两家应用商店的隐私标签，其中列出了大致位置和搜索记录等数据类型。政策正文没有逐项说明，详见下方常见问题。
+- **Android 功能对等。** Google Play 说明列出了文档、视觉、语音输入和网页搜索，但没有 Siri、快捷指令或小组件；Android 版的实际表现未经试用。
+- iOS、Android、macOS、Windows、Linux
+- 两份标签都由开发者填写。Apple 说明未对其进行核实，标签称位置、搜索记录、标识符、使用数据和诊断信息会与你关联。Google Play 列出崩溃日志、诊断信息、设备 ID、大致位置（可选）、应用内互动和搜索记录（可选），称不与第三方共享，传输过程加密。2026 年 8 月 16 日的隐私政策描述了发送给 Sentry 的诊断信息，基于 IP 的位置推断已关闭，且不与身份关联。PromptQuorum 无法核实应用实际发送了什么。
+- Google Play 说明列出离线聊天、文档对话（PDF、DOCX、CSV、Markdown 和文本；不支持扫描版 PDF）、图片提问、预览版 GGUF 导入、自定义指令、文件夹、导出为 Markdown 或 JSON（不含附件）以及可选的网页搜索。语音输入需要 Android 13 及以上，并配有兼容的语音识别器和语言包。说明中没有提到 Android 上的 Siri、快捷指令或小组件。
+- 发布者的[模型目录](https://kernelai.app/models)称 53 个模型中有 18 个小于 1 GB，并建议旧 iPhone 从小模型开始；文件越大通常回答越好，生成也越慢。应用会检查内存，禁用装不下的模型。[使用条款](https://kernelai.app/terms)提醒，模型可能自信地给出错误答案。
+- KernelAI 是一款免费、无需账号的聊天应用，据开发者称可在 iPhone、iPad 和 Android 手机上完全本地运行 53 个开放模型，并提供文档、视觉和快捷指令支持。但它闭源、发布者为单一主体、仅授予个人非商业许可，而且 PromptQuorum 无法核实其质量、在 Android 上的表现和网络流量；应用商店的隐私标签列有大致位置和搜索记录等数据。它适合想不注册账号就体验大量模型的好奇用户；偏好开源的读者可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)，需要 Mac 版本的读者可看看 [Locally AI]
+- [kernelai.app](https://kernelai.app) — 首页、模型目录和常见问题（2026 年 12 月 19 日核对）。
+- [App Store 上的 KernelAI](https://apps.apple.com/us/app/id6757350731) — 说明、版本 2.2.1 和更新说明（2026 年 12 月 19 日核对）。
+- [Google Play 上的 KernelAI](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=zh-CN) — 商店页面和更新日期（2026 年 12 月 19 日核对）。
+- KernelAI는 오픈 웨이트 언어 모델을 휴대폰에 내려받아 llama.cpp로 기기에서 직접 실행하는 iPhone·iPad·Android용 무료 앱으로, 모델을 저장해 두면 연결 없이도 채팅할 수 있습니다. 2026년 1월부터 App Store에 올라와 있고 단일 게시자가 낸 앱이므로, 이 리뷰는 공식 웹사이트와 각 스토어 페이지, 개인정보 처리방침의 설명(2026년 12월 19일 확인)에 한정합니다.
+- **KernelAI(iOS 버전 2.2.1, 2026년 11월 27일 업데이트)는 112 MB~3.11 GB의 오픈 모델 53개를 휴대폰에서 직접 실행하는 무료 채팅 앱입니다.** 비공개 소스입니다. PromptQuorum은 테스트하지 않았으며, 근거는 [kernelai.app](https://kernelai.app), 스토어 페이지, 개인정보 처리방침입니다.
+- 유지 관리: iOS 버전 2.2.1은 2026년 11월 27일에 공개되었고 Google Play도 같은 업데이트 날짜를 표시하므로, 방치된 프로젝트 경고는 해당되지 않습니다.
+- 이 리뷰는 공식 웹사이트, App Store·Google Play 페이지, 개인정보 처리방침(2026년 12월 19일 확인)에 근거합니다. PromptQuorum은 앱을 설치·테스트·벤치마크하지 않았습니다.
+- 확인한 버전: iOS 2.2.1. [App Store 페이지](https://apps.apple.com/us/app/id6757350731)에 따르면 2026년 11월 27일에 공개되었고 최초 공개는 2026년 1월 17일입니다. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ko)도 2026년 11월 27일 업데이트를 표시하지만 버전 번호는 읽지 못했습니다. 스토어 이름은 국가마다 달라서, 예를 들어 독일에서는 \'KernelAI - 
+- **음성.** 받아쓰기는 iPhone 자체의 온디바이스 음성 인식을 사용하며, 답변은 시스템 음성으로 읽어 줄 수 있습니다. Google Play에 따르면 Android의 음성 입력에는 Android 13 이상이 필요합니다.
+- 개발자는 두 스토어의 개인정보 표시도 직접 작성했으며, 여기에는 대략적인 위치와 검색 기록 같은 데이터 유형이 올라 있습니다. 처리방침 본문은 이를 하나씩 설명하지 않으니 아래 자주 묻는 질문을 참고하세요.
+- **Android 기능 동등성.** Google Play 설명에는 문서, 비전, 음성 입력, 웹 검색이 있지만 Siri, 단축어, 위젯은 없습니다. Android 버전의 동작은 직접 써 보지 않았습니다.
+- iOS, Android, macOS, Windows, Linux
+- 스토어의 개인정보 표시에는 무엇이 적혀 있습니까?
+- 두 표시 모두 개발자가 작성합니다. Apple은 검증하지 않았다고 밝히며, 위치, 검색 기록, 식별자, 사용 데이터, 진단 정보가 사용자와 연결된다고 되어 있습니다. Google Play에는 비정상 종료 로그, 진단, 기기 ID, 대략적인 위치(선택), 앱 상호작용, 검색 기록(선택)이 올라 있고, 제3자와 공유하지 않으며 전송 중 암호화한다고 되어 있습니다. 2026년 8월 16일자 처리방침은 IP 위치 추정을 끈 채 Sentry로 보내는 진단 정보를 설명하며 신원과 연결되지 않는다고 합니다. 앱이 실제로 무엇을 보내는지는 Pro
+- Google Play 설명에는 오프라인 채팅, 문서 채팅(PDF, DOCX, CSV, Markdown, 텍스트. 스캔한 PDF는 지원하지 않음), 이미지 질문, 미리보기 단계의 GGUF 가져오기, 맞춤 지침, 폴더, 첨부를 제외한 Markdown·JSON 내보내기, 선택형 웹 검색이 있습니다. 음성 입력은 Android 13 이상과 호환되는 음성 인식기, 언어 팩이 필요합니다. Android 설명에는 Siri, 단축어, 위젯이 없습니다.
+- 오래된 휴대폰은 어떤 모델부터 시작하면 좋습니까?
+- 게시자의 [모델 카탈로그](https://kernelai.app/models)는 53개 중 18개가 1 GB 미만이라고 밝히며, 오래된 iPhone에서는 작은 모델부터 시작하라고 안내합니다. 파일이 클수록 대체로 답이 좋아지지만 생성은 느려집니다. 앱은 메모리를 확인해 들어가지 않는 모델을 비활성화합니다. [이용 약관](https://kernelai.app/terms)은 모델이 확신에 차서 틀릴 수 있다고 경고합니다.
+- KernelAI는 개발자의 설명에 따르면 오픈 모델 53개를 iPhone·iPad·Android 휴대폰에서 전부 로컬로 실행하는 계정 불필요 무료 채팅 앱이며, 문서·비전·단축어도 지원합니다. 반면 비공개 소스이고 게시자가 단일 주체이며 개인·비상업적 사용만 허용하고, PromptQuorum은 품질, Android에서의 동작, 네트워크 트래픽을 확인하지 못했습니다. 스토어의 개인정보 표시에는 대략적인 위치와 검색 기록 같은 데이터가 올라 있습니다. 계정 없이 많은 모델을 써 보고 싶은 호기심 많은 사용자에게 어울리며, 오픈 소스를 
+- [kernelai.app](https://kernelai.app) — 홈페이지, 모델 카탈로그, FAQ(2026년 12월 19일 확인).
+- [App Store의 KernelAI](https://apps.apple.com/us/app/id6757350731) — 설명, 버전 2.2.1, 릴리스 노트(2026년 12월 19일 확인).
+- [Google Play의 KernelAI](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ko) — 스토어 페이지와 업데이트 날짜(2026년 12월 19일 확인).

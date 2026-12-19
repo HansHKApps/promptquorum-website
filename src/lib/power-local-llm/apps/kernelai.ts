@@ -9,6 +9,9 @@
 // Closed source: the maker's GitHub account (KA-devl) holds no KernelAI repository; the terms grant a personal, non-commercial licence.
 // Last upstream update: 2026-10-15 (App Store version 2.2.0, Google Play) → NOT stale (3-month rule).
 
+// 2026-12-19 re-check: App Store lookup API v2.2.1 (currentVersionReleaseDate 2026-11-27), Google Play "Updated on Nov 27, 2026",
+// kernelai.app, /models, /privacy (2026-08-16) and /terms (2026-01-05) unchanged in date; App Store age rating now 16+.
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -48,14 +51,14 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'kernelai-review',
   pqReview: {
-    date: '2026-10-24',
-    version: '2.2.0',
+    date: '2026-12-19',
+    version: '2.2.1',
     versionSourceUrl: 'https://apps.apple.com/us/app/id6757350731',
   },
   // Comparison attributes taken from kernelai.app and the App Store description on 2026-10-24; a missing key = not stated there, never false.
   compare: { offline: true, modelDownloads: true, importModels: true, visionInput: true, voice: true }, // importModels = GGUF import (marked experimental); voice = on-device dictation plus read-aloud with system voices
-  verdict: 'Best for iPhone and Android users who want a free, account-free offline chat app with a large catalog of downloadable open models; closed source from a single publisher, a personal non-commercial licence, an Android feature set the sources do not describe and privacy claims that rest on the developer\'s own policy.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-15', // App Store currentVersionReleaseDate for v2.2.0 and Google Play "Updated on Oct 15, 2026", read 2026-10-24
+  verdict: 'Best for iPhone and Android users who want a free, account-free offline chat app with a large catalog of downloadable open models; closed source from a single publisher, a personal non-commercial licence, an Android version that does not list the iOS Siri and Shortcuts features, store privacy labels that name location and search history, and privacy claims that rest on the developer\'s own policy.',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-11-27', // App Store currentVersionReleaseDate for v2.2.1 and Google Play "Updated on Nov 27, 2026", read 2026-12-19
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id6757350731',
 }
