@@ -32,7 +32,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // open-source core; the separate CocoIndex Plus edition needs a license key
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs publish no RAM/VRAM floor for the framework; embedding/extraction models you pick decide it
-  stars: 12062, // github.com/cocoindex-io/cocoindex, GitHub API 2026-11-08
+  stars: 12062, // github.com/cocoindex-io/cocoindex, GitHub API 2026-12-19
   addedDate: '2026-11-08',
   status: 'listed',
   uses: ['build', 'docs'],
