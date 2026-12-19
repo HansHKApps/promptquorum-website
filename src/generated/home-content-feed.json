@@ -13852,6 +13852,87 @@
   },
   {
     "lang": "en",
+    "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+    "excerpt": "Which local AI engine should you use? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM and SGLang compared by hardware, model size and workload.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI-Engines 2026: llama.cpp, MLX, vLLM und mehr",
+    "excerpt": "Welche Engine für lokale KI passt? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM und SGLang im Vergleich nach Hardware, Modellgröße und Einsatz.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/de/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "fr",
+    "title": "Moteurs d’IA locale 2026 : llama.cpp, MLX, vLLM et plus",
+    "excerpt": "Quel moteur d’IA locale choisir ? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM et SGLang comparés selon le matériel, le modèle et l’usage.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/fr/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIエンジン2026：llama.cpp・MLX・vLLM",
+    "excerpt": "ローカルAIはどのエンジンを使うべきか。llama.cpp、Strata、Basalt、MLX、Splash、oMLX、vLLM、SGLangを、ハードウェア、モデルの大きさ、用途で比較します。",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ja/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "zh",
+    "title": "本地AI引擎对比2026：llama.cpp、MLX、vLLM怎么选",
+    "excerpt": "本地AI该用哪个引擎？按硬件、模型大小和使用场景对比llama.cpp、Strata、Basalt、MLX、Splash、oMLX、vLLM和SGLang，说明各自解决什么问题、何时切换。",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/zh/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "es",
+    "title": "Motores de IA local 2026: llama.cpp, MLX, vLLM y más",
+    "excerpt": "¿Qué motor de IA local usar? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM y SGLang comparados por hardware, tamaño de modelo y tipo de uso.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/es/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "pt",
+    "title": "Motores de IA local 2026: llama.cpp, MLX, vLLM e mais",
+    "excerpt": "Qual motor de IA local usar? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM e SGLang comparados por hardware, tamanho do modelo e tipo de uso.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/pt/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "ar",
+    "title": "محركات الذكاء الاصطناعي المحلي 2026: llama.cpp وMLX وvLLM",
+    "excerpt": "أي محرك للذكاء الاصطناعي المحلي تختار؟ مقارنة llama.cpp وStrata وBasalt وMLX وSplash وoMLX وvLLM وSGLang حسب العتاد وحجم النموذج وطريقة الاستخدام.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ar/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 엔진 비교 2026: llama.cpp, MLX, vLLM 선택법",
+    "excerpt": "로컬 AI에는 어떤 엔진이 맞을까요? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM, SGLang을 하드웨어, 모델 크기, 용도별로 비교합니다.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ko/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "en",
     "title": "Local LLM Developer Stack: Ollama, vLLM, llama.cpp and Continue",
     "excerpt": "A three-tier local LLM developer stack: Ollama for one machine, vLLM for a shared server, plus Continue in the editor. Versions, licences and setup steps.",
     "publishDate": "2026-04-05",
@@ -22711,7 +22792,7 @@
     "title": "インターネットなしのオフラインコーディング環境：完全ローカル開発セットアップ (2026)",
     "excerpt": "14時間のフライトで試したオフライン開発環境。ローカルLLM、npmとpipのキャッシュ、DevDocs、ripgrepで約60 GB。チェックリスト付き。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/local-coding-llm-without-internet",
     "cluster": "power-local-llm"
   },
@@ -44320,7 +44401,7 @@
     "title": "AI Notebook Rezension: Kostenlose Open-Source-Alternative zu NotebookLM",
     "excerpt": "AI Notebook Rezension: freie NotebookLM-Alternative für Mac und Windows mit Quellenangaben und lokaler KI über Ollama. Nicht selbst getestet.",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/ai-notebook-review",
     "cluster": "power-local-llm"
   },
@@ -44338,7 +44419,7 @@
     "title": "AI Notebookレビュー：NotebookLMの無料オープンソース代替",
     "excerpt": "AI Notebookレビュー：Mac・Windows向けの無料NotebookLM代替。引用つき回答とOllamaによるローカルAIに対応。実機テストは未実施です。",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/ai-notebook-review",
     "cluster": "power-local-llm"
   },
@@ -44383,7 +44464,7 @@
     "title": "AI Notebook 리뷰: 무료 오픈소스 NotebookLM 대안",
     "excerpt": "AI Notebook 리뷰: Mac·Windows용 무료 NotebookLM 대안. 인용이 붙는 답변과 Ollama 로컬 AI를 지원합니다. 직접 테스트하지 않았습니다.",
     "publishDate": "2026-11-14",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/ai-notebook-review",
     "cluster": "power-local-llm"
   },
@@ -49585,7 +49666,7 @@
     "title": "PicoClaw-Rezension: Open-Source-Agent für lokale KI auf kleinen Geräten",
     "excerpt": "PicoClaw-Rezension: kostenloser Go-Agent für lokale KI mit Ollama oder vLLM, auch mit Cloud-Modellen. Android-APK, Einrichtung, Sicherheit und Pflegestand.",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/picoclaw-review",
     "cluster": "power-local-llm"
   },
@@ -49603,7 +49684,7 @@
     "title": "PicoClawレビュー：小型デバイスのローカルAI向けオープンソースエージェント",
     "excerpt": "PicoClawレビュー：OllamaやvLLMのローカルAIにもクラウドにも接続できる、Go製の無料エージェント。Android版APK、導入方法、セキュリティ報告、保守状況をまとめます。",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/picoclaw-review",
     "cluster": "power-local-llm"
   },
@@ -49648,7 +49729,7 @@
     "title": "PicoClaw 리뷰: 소형 기기의 로컬 AI를 위한 오픈소스 에이전트",
     "excerpt": "PicoClaw 리뷰: Sipeed가 GitHub에 공개한 무료 Go 에이전트. Ollama·vLLM 로컬 AI나 클라우드에 연결합니다. Android APK, 보안 보고, 유지 관리 현황.",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/picoclaw-review",
     "cluster": "power-local-llm"
   },
@@ -66757,7 +66838,7 @@
     "title": "Jan vs LM Studio: Welches ist besser?",
     "excerpt": "Jan (Apache 2.0, MCP) oder LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, offline, für Mac, Windows und Linux. Was passt zu Ihnen?",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/prompt-bites/jan-vs-lm-studio",
     "cluster": "prompt-bites"
   },
@@ -66775,7 +66856,7 @@
     "title": "Jan vs LM Studio：どちらが優れていますか？",
     "excerpt": "Jan（Apache 2.0・MCP対応）とLM Studio（洗練UI・モデルストア）を比較。どちらも無料・オフライン対応でMac/Windows/Linux対応。カスタマイズならJan、手軽さならLM Studio。",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/prompt-bites/jan-vs-lm-studio",
     "cluster": "prompt-bites"
   },
@@ -66820,7 +66901,7 @@
     "title": "Jan vs LM Studio: 어느 쪽이 더 낫습니까?",
     "excerpt": "Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 무엇을 고를까요?",
     "publishDate": "2026-05-18",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/prompt-bites/jan-vs-lm-studio",
     "cluster": "prompt-bites"
   },
@@ -69025,7 +69106,7 @@
     "title": "Ollama-Modelle in das MLX-Format konvertieren",
     "excerpt": "mlx-lm konvertiert Ollama- oder GGUF-Dateien nicht direkt. Laden Sie ein MLX-Modell von mlx-community oder wandeln Sie Safetensors mit mlx_lm.convert um.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/prompt-bites/convert-ollama-model-to-mlx",
     "cluster": "prompt-bites"
   },
@@ -69043,7 +69124,7 @@
     "title": "OllamaモデルをMLX形式に変換する方法",
     "excerpt": "mlx-lmはOllamaやGGUFのファイルを直接変換できません。mlx-communityの変換済みモデルを使うか、Hugging Faceのsafetensorsをmlx_lm.convertで変換します。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/prompt-bites/convert-ollama-model-to-mlx",
     "cluster": "prompt-bites"
   },
@@ -69088,7 +69169,7 @@
     "title": "Ollama 모델을 MLX 형식으로 변환하는 방법",
     "excerpt": "mlx-lm은 Ollama·GGUF 파일을 직접 변환하지 못합니다. mlx-community 모델을 쓰거나 safetensors를 변환하십시오.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/prompt-bites/convert-ollama-model-to-mlx",
     "cluster": "prompt-bites"
   },
@@ -70483,7 +70564,7 @@
     "title": "Kann man auf einem Xperia ein lokales LLM ausführen?",
     "excerpt": "Lokales LLM auf dem Xperia: RAM der 1er-, 5er- und 10er-Modelle, passende Modelldateien für 6 bis 16 GB und PocketPal AI aus Google Play einrichten.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/prompt-bites/run-local-llm-on-xperia-japan",
     "cluster": "prompt-bites"
   },
@@ -70501,7 +70582,7 @@
     "title": "XperiaでローカルLLMを動かせる？",
     "excerpt": "XperiaでローカルLLMを動かす方法。1・5・10シリーズのRAM容量、6〜16 GBに合うモデルファイル、Google PlayからのPocketPal AI導入手順を解説します。",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/prompt-bites/run-local-llm-on-xperia-japan",
     "cluster": "prompt-bites"
   },
@@ -70546,7 +70627,7 @@
     "title": "Xperia 스마트폰에서 로컬 LLM을 실행할 수 있습니까?",
     "excerpt": "Xperia에서 로컬 LLM 실행하기: 1·5·10 시리즈의 RAM 용량, 6~16 GB에 맞는 모델 파일, Google Play의 PocketPal AI 설정 방법을 안내합니다.",
     "publishDate": "2026-05-27",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/prompt-bites/run-local-llm-on-xperia-japan",
     "cluster": "prompt-bites"
   },
@@ -75343,7 +75424,7 @@
     "title": "Lokale KI 2027 #7: NAS als KI-Gedächtnis",
     "excerpt": "NAS 2027 und lokale KI: was Synology, QNAP, UGREEN und Asustor verkaufen, als Beta testen oder angekündigt haben, samt Datenschutz und Speicherpreisen.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
@@ -75361,7 +75442,7 @@
     "title": "ローカルAI 2027 #7：NASはAI記憶層へ",
     "excerpt": "ローカルAI向けNASの2027年に向けた現状。UGREEN、Synology、QNAP、Asustorの販売中・ベータ・発表済みの機能と、端末に残るデータ、メモリ価格の影響を整理。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
     "cluster": "prompt-bites"
   },
@@ -75406,7 +75487,7 @@
     "title": "로컬 AI 2027 #7: NAS AI 메모리",
     "excerpt": "2027년을 앞둔 로컬 AI NAS 현황: UGREEN, Synology, QNAP, Asustor의 판매·베타·발표 기능과 기기에 남는 데이터, 메모리 가격의 영향을 정리합니다.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/prompt-bites/local-ai-trend-2027-ai-nas-home-server",
     "cluster": "prompt-bites"
   },

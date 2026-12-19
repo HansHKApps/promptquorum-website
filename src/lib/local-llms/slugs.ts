@@ -109,6 +109,7 @@ export const LLM_SLUG_TO_KEY: Record<string, string> = {
   'lm-studio-vs-jan-ai':                  'lm-studio-vs-jan-ai',
   'open-webui-vs-sillytavern':            'open-webui-vs-sillytavern',
   'llamacpp-vs-ollama-vs-vllm':           'llamacpp-vs-ollama-vs-vllm',
+  'local-ai-engines-compared':            'local-ai-engines-compared',
   'local-llm-developer-stack':            'local-llm-developer-stack',
 
   // Models by Use Case (EXPANDED from Best Models)

@@ -200,6 +200,7 @@ export const llmThemes: LLMTheme[] = [
       'lm-studio-vs-jan-ai',
       'open-webui-vs-sillytavern',
       'llamacpp-vs-ollama-vs-vllm',
+      'local-ai-engines-compared',
       'cherry-studio-ai-desktop-client',
       'open-webui-review',
       'lobechat-review',

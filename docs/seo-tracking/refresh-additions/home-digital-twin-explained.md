@@ -394,3 +394,21 @@ Titles, meta descriptions and lead answers of the earlier draft were restored af
 - "6 min de leitura" - read time updated for the longer article (7 min).
 - "6 دقائق للقراءة" - read time updated for the longer article (7 min).
 - "6분 소요" - read time updated for the longer article (7 min).
+
+## 2026-12-19 (vs origin/main)
+- Wie bekomme ich meinen Grundriss in Home Assistant angezeigt?
+- Das ist die Ansichtsebene, die auf denselben Entitäten aufsetzt. Ohne Zusatzsoftware platziert die eingebaute [Picture-Elements-Karte](https://www.home-assistant.io/dashboards/picture-elements/) Symbole, Texte und Schaltflächen nach Koordinaten auf einem Bild, etwa deinem Grundriss. Aus der Communit
+- Wie bekomme ich meinen Grundriss in Home Assistant angezeigt?
+- Das ist die Ansichtsebene, die auf denselben Entitäten aufsetzt. Ohne Zusatzsoftware platziert die eingebaute Picture-Elements-Karte Symbole, Texte und Schaltflächen nach Koordinaten auf einem Bild, etwa deinem Grundriss. Aus der Community kommen ha-floorplan, das Entitäten mit Objekten einer SVG-Ze
+- Home Assistantで自宅の間取り図に機器を表示するには？
+- 間取り表示は、同じエンティティの上に載せる「見た目」の層です。追加ソフトなしなら、標準の[Picture elementsカード](https://www.home-assistant.io/dashboards/picture-elements/)で、間取り図などの画像の上に座標を指定してアイコン、文字、ボタンを配置できます。コミュニティ製では、SVG図面の要素にエンティティを割り当てる[ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan)や、部屋を描いて3Dで表示する[NextFloor](https://git
+- Home Assistantで自宅の間取り図に機器を表示するには？
+- 間取り表示は、同じエンティティの上に載せる「見た目」の層です。追加ソフトなしなら、標準のPicture elementsカードで、間取り図などの画像の上に座標を指定してアイコン、文字、ボタンを配置できます。コミュニティ製では、SVG図面の要素にエンティティを割り当てるha-floorplanや、部屋を描いて3Dで表示するNextFloorとDioramaがあります。GitHub上の最終更新日（2026年12月19日確認）は、NextFloorが2026年12月16日、Dioramaが2026年12月2日、ha-floorplanが2026年9月13日（3か月以上前）です。この3つは第三者製のた
+- Home Assistant에서 우리 집 평면도에 기기를 표시하려면 어떻게 하나요?
+- 평면도 화면은 같은 엔티티 위에 얹는 보기 계층입니다. 추가 소프트웨어 없이는 기본 제공 [Picture elements 카드](https://www.home-assistant.io/dashboards/picture-elements/)로 평면도 같은 이미지 위에 좌표를 지정해 아이콘, 글자, 버튼을 배치할 수 있습니다. 커뮤니티 프로젝트로는 SVG 도면의 객체에 엔티티를 연결하는 [ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan), 방을 직접 그려 3D로 보는 [N
+- 삼성 SmartThings 맵 뷰나 LG ThinQ 3D 홈뷰가 홈 디지털 트윈인가요?
+- 두 기능은 평면도 위에서 기기를 보고 다루는 제조사 앱 화면이며, 이 글이 말하는 "자동화나 로컬 LLM이 조회하는 상태 모델"과는 초점이 다릅니다. [삼성 영국 지원 페이지](https://www.samsung.com/uk/support/apps-services/what-is-the-smartthings-map-view/)(2024년 12월 10일 갱신)에 따르면 SmartThings 맵 뷰는 평면도를 가상 이미지로 만들어 연결 기기를 모아 실시간으로 보여주며, 휴대폰은 Android 10 이상(RAM 6GB 이상) 또는 iOS 
+- Home Assistant에서 우리 집 평면도에 기기를 표시하려면 어떻게 하나요?
+- 평면도 화면은 같은 엔티티 위에 얹는 보기 계층입니다. 추가 소프트웨어 없이는 기본 제공 Picture elements 카드로 평면도 같은 이미지 위에 좌표를 지정해 아이콘, 글자, 버튼을 배치할 수 있습니다. 커뮤니티 프로젝트로는 SVG 도면의 객체에 엔티티를 연결하는 ha-floorplan, 방을 직접 그려 3D로 보는 NextFloor와 Diorama가 있습니다. GitHub 기준 마지막 업데이트(2026년 12월 19일 확인)는 NextFloor 2026년 12월 16일, Diorama 2026년 12월 2일, ha-floo
+- 삼성 SmartThings 맵 뷰나 LG ThinQ 3D 홈뷰가 홈 디지털 트윈인가요?
+- 두 기능은 평면도 위에서 기기를 보고 다루는 제조사 앱 화면이며, 이 글이 말하는 "자동화나 로컬 LLM이 조회하는 상태 모델"과는 초점이 다릅니다. 삼성 영국 지원 페이지(2024년 12월 10일 갱신)에 따르면 SmartThings 맵 뷰는 평면도를 가상 이미지로 만들어 연결 기기를 모아 실시간으로 보여주며, 휴대폰은 Android 10 이상(RAM 6GB 이상) 또는 iOS 16 이상(RAM 3GB 이상, A12 Bionic 이상) 등의 조건이 있습니다. LG ThinQ의 3D 홈뷰는 2024년 8월 27일 출시 안내 기준으로
