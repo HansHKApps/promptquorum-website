@@ -1,0 +1,456 @@
+
+## 2026-12-19 (vs origin/main)
+- SEO Meets AI: What GEO Adds to the Old Playbook
+- **Generative Engine Optimization (GEO) structures content so AI search engines such as ChatGPT, Perplexity, Gemini and Claude can quote and cite it. It builds on traditional SEO rather than replacing it: ranking helps you get found, clear answers help you get cited.**
+- **Generative Engine Optimization (GEO) is the practice of structuring content so AI search engines (ChatGPT, Perplexity, Gemini, Claude) cite it when synthesizing answers — adding to the traditional SEO goal of ranking among Google\'s blue links a second goal: being named in the 2–7 sources an AI qu
+- 2026-12-19 against Google Search Central, OpenAI, Anthropic and Perplexity crawler documentation, SE Ranking (June 2026) and WebFX (March 2026)
+- SEO Meets AI: How to Get Cited by ChatGPT (2026)
+- What Is Query Fan-Out and Which Prompts Should You Target?
+- SEO Meets AI: What GEO Adds to the Old Playbook
+- SEO (Search Engine Optimization) focuses on ranking pages in traditional search engine results like Google and Bing, where users choose from a list of blue links. GEO (Generative Engine Optimization) focuses on getting your content cited inside AI-generated answers from ChatGPT, Perplexity, Gemini, 
+- Yes — traditional SEO is the foundation for GEO, not an alternative to it. Google says a page must be indexed and snippet-eligible, on a site included in its generative AI features (the Search Console default), to appear in AI Overviews and AI Mode, with no other technical requirements, so crawlabil
+- Query fan-out is when an AI search feature sends several related searches for one question and builds its answer from what they return. Google describes it for AI Overviews and AI Mode: a question about a weed-filled lawn can trigger searches on herbicides or on prevention. Cover the sub-questions o
+- Which prompts should I target first?
+- Start with questions you have evidence for: question-style queries in Search Console, questions customers ask sales or support, and the sample grounding queries in Bing Webmaster Tools. Run a shortlist in ChatGPT, Perplexity and Google, note which sources are named, and begin where a competitor is c
+- Can I keep my site out of Google\'s AI answers?
+- Yes. Search Console has a control for Search generative AI features. Excluding your site removes its links and content from AI Overviews, AI Mode and AI features in Discover, so it also gets no traffic from them. Google says the setting is not a ranking signal elsewhere in Search. It does not contro
+- Schema markup helps machines parse a page, but Google says AI Overviews and AI Mode need no special schema, and one 2025 study found no consistent citation lift from schema alone
+- AI Overviews and AI Mode need an indexed, snippet-eligible page on a site that has not opted out in Search Console — classic SEO fundamentals remain the entry ticket
+- Google states that a page must be indexed and eligible to show a snippet, on a site that has not opted out in Search Console, to appear in AI Overviews and AI Mode. Crawlability, indexing and content quality are therefore the entry ticket for GEO visibility on Google — not optional.
+- Time to results (rough estimate)
+- **Search generative AI control** — a Search Console setting that can take a site out of AI Overviews, AI Mode and AI features in Discover. Sites are included by default; Google says the setting is not a ranking signal elsewhere in Search and does not cover AI model training (Google-Extended does)
+- Vague marketing language ("powerful," "seamless," "revolutionary," "leading") gives an AI system nothing to quote. Use specific facts: exact numbers, named entities, measurable claims. If you can\'t source a claim, leave it out.
+- **Answer first** — put the direct answer in the first sentence of every section; a retrieved passage is easier to quote when it opens with its answer. This is the core principle of [prompt engineering](/prompt-engineering/what-is-prompt-engineering) applied to written content
+- **Entity density** — mention 5—7 named entities per article (product names, company names, technical terms, researcher names) where they are relevant, so each passage is unambiguous. The count is a rule of thumb; no provider publishes a target
+- **Specific facts over vague claims** — exact numbers, dates, and named sources give a system something to quote; phrases like "leading solution" or "powerful tool" do not
+- **Structured formatting** — tables and bullet lists are easy to scan and to quote; Google says its AI features require no special formatting or chunking
+- PromptQuorum dispatches one prompt to up to 25 AI models simultaneously — including GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind), and local models via Ollama — and returns all responses side-by-side for comparison.
+- Four named entities, one specific number (25), one verifiable function (side-by-side comparison). That gives an AI engine something specific to extract and attribute. PromptQuorum includes 9 built-in prompt frameworks (CO-STAR, CRAFT, RISEN, SPECS, TRACE, and four others) that help structure content
+- What Is Query Fan-Out and Which Prompts Should You Target?
+- **Query fan-out means an AI search feature runs several related searches for one question before answering. Target questions you have evidence people ask, and cover them on one strong page rather than one page per wording.**
+- Google\'s guide to AI Overviews and AI Mode gives an example: a question about fixing a lawn full of weeds can trigger further searches on herbicides, on removing weeds without chemicals and on prevention. The same guide warns that separate pages for every variation, made mainly to manipulate result
+- Where to find your target prompts:
+- **Search Console** — look in the Performance report for queries phrased as questions; your pages already appear for them
+- **Sales and support** — write down what customers ask before buying or when they get stuck
+- **Bing Webmaster Tools** — the AI Performance report lists a sample of grounding queries, the phrases used to retrieve cited content
+- **Then test** — ask your shortlist in each assistant, note which sources are named, and start where a competitor is cited and you are not
+- Google\'s guide to its AI features says they are rooted in its core Search ranking systems: a page must be indexed and snippet-eligible, and the site must be included in Search generative AI features in Search Console (the default). No special markup or AI file is required. Ahrefs, analysing 1.4 mil
+- What others publish about you also counts: Google notes that its AI features may show what blogs, videos and forums say about products and services, and that seeking inauthentic mentions is not as helpful as it might seem.
+- European companies should check their AI use against the EU AI Act, which sets transparency duties for providers and deployers of certain AI systems and bans specific manipulative or deceptive practices. It does not set rules for which pages an AI answer cites. Mistral AI (France) offers its own ass
+- Japan\'s AI Guidelines for Business, published by METI and MIC in April 2024, are guidance for organisations that develop, provide or use AI. They are not a ranking or citation rule, so for Japanese audiences test your prompts in Japanese in the assistants those readers use.
+- Europe, China and Japan have different rules and guidance on AI transparency and labelling. None of those named here tells you how to get cited. Localize your GEO work: test prompts in each market\'s language and check legal duties separately.
+- **Bing Webmaster Tools** — the AI Performance report (public preview since 2026) shows how often your pages are cited as sources in Microsoft Copilot and AI summaries in Bing, with sample grounding queries
+- Convert prose descriptions into bullet lists where possible. Use tables for comparisons. Keep paragraphs to 2–3 sentences max. Open each section with its answer so the passage still makes sense when quoted alone.
+- SEO (Search Engine Optimization) focuses on ranking pages in traditional search engine results like Google and Bing, where users choose from a list of blue links. GEO (Generative Engine Optimization) focuses on getting your content cited inside AI-generated answers from ChatGPT, Perplexity, Gemini, 
+- Yes — traditional SEO is the foundation for GEO, not an alternative to it. Google says a page must be indexed and snippet-eligible, on a site included in its generative AI features (the Search Console default), to appear in AI Overviews and AI Mode, with no other technical requirements, so crawlabil
+- Query fan-out is when an AI search feature sends several related searches for one question and builds its answer from what they return. Google describes it for AI Overviews and AI Mode: a question about a weed-filled lawn can trigger searches on herbicides or on prevention. Cover the sub-questions o
+- Which prompts should I target first?
+- Start with questions you have evidence for: question-style queries in Search Console, questions customers ask sales or support, and the sample grounding queries in Bing Webmaster Tools. Run a shortlist in ChatGPT, Perplexity and Google, note which sources are named, and begin where a competitor is c
+- Can I keep my site out of Google\'s AI answers?
+- Yes. Search Console has a control for Search generative AI features. Excluding your site removes its links and content from AI Overviews, AI Mode and AI features in Discover, so it also gets no traffic from them. Google says the setting is not a ranking signal elsewhere in Search. It does not contro
+- [Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — eligibility for AI Overviews and AI Mode, query fan-out, structured data and machine-readable files
+- [Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — how to include or exclude a site from generative AI features
+- [Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — citation counts and grounding queries for Copilot and Bing
+- [Ahrefs, 2026. "Why ChatGPT Cites One Page Over Another"](https://ahrefs.com/blog/why-chatgpt-cites-pages/) — analysis of 1.4 million ChatGPT prompts and the sources cited
+- SEO trifft KI: Was GEO dem alten Regelwerk hinzufügt
+- **Generative Engine Optimization (GEO) strukturiert Inhalte so, dass KI-Suchmaschinen wie ChatGPT, Perplexity, Gemini und Claude sie zitieren können. GEO baut auf klassischem SEO auf, statt es zu ersetzen: Rankings helfen beim Gefundenwerden, klare Antworten beim Zitiertwerden.**
+- **Generative Engine Optimization (GEO) ist die Praxis, Inhalte so zu strukturieren, dass KI-Suchmaschinen (ChatGPT, Perplexity, Gemini, Claude) sie zitieren, wenn sie Antworten zusammenstellen — das klassische SEO-Ziel, unter Googles blauen Links zu ranken, wird dabei durch ein zweites Ziel ergänzt:
+- 2026-12-19 gegen die Crawler-Dokumentation von Google Search Central, OpenAI, Anthropic und Perplexity, SE Ranking (Juni 2026) und WebFX (März 2026)
+- Was ist Query Fan-out, und auf welche Prompts sollten Sie abzielen?
+- SEO trifft KI: Was GEO dem alten Regelwerk hinzufügt
+- SEO (Suchmaschinenoptimierung) zielt darauf, Seiten in den klassischen Ergebnissen von Google und Bing zu platzieren, wo Nutzer aus einer Liste blauer Links wählen. GEO (Generative Engine Optimization) zielt darauf, dass Ihre Inhalte in KI-generierten Antworten von ChatGPT, Perplexity, Gemini und Cl
+- Ja — klassisches SEO ist die Grundlage für GEO, keine Alternative dazu. Google erklärt, dass eine Seite indexiert und snippet-fähig sein muss, um in AI Overviews und im AI Mode zu erscheinen, und die Website muss in den generativen KI-Funktionen enthalten sein (Standard in der Search Console) – weit
+- Was bedeutet Query Fan-out?
+- Query Fan-out bedeutet, dass eine KI-Suche zu einer Frage mehrere verwandte Suchanfragen ausführt und ihre Antwort aus den Ergebnissen zusammensetzt. Google beschreibt das für AI Overviews und AI Mode: Eine Frage zu einem Rasen voller Unkraut kann Suchen zu Unkrautvernichtern oder zur Vorbeugung aus
+- Auf welche Prompts sollte ich zuerst abzielen?
+- Beginnen Sie mit belegbaren Fragen: Anfragen in Frageform aus der Search Console, Fragen von Kunden an Vertrieb oder Support und die Grounding-Anfragen aus den Bing Webmaster Tools. Stellen Sie eine Kurzliste in ChatGPT, Perplexity und Google, notieren Sie die genannten Quellen und beginnen Sie dort
+- Kann ich meine Website aus den KI-Antworten von Google heraushalten?
+- Ja. Die Search Console hat eine Steuerung für generative KI-Funktionen in der Suche. Ein Ausschluss entfernt Links und Inhalte Ihrer Website aus AI Overviews, AI Mode und den KI-Funktionen in Discover; von dort kommt dann auch kein Traffic. Laut Google ist die Einstellung in der übrigen Suche kein R
+- Schema-Markup hilft Maschinen, eine Seite zu verstehen, doch laut Google brauchen AI Overviews und der AI Mode kein spezielles Schema, und eine Studie von 2025 fand keinen durchgängigen Zitierzuwachs allein durch Schema
+- AI Overviews und AI Mode setzen eine indexierte, snippet-fähige Seite auf einer Website voraus, die sich in der Search Console nicht abgemeldet hat — klassische SEO-Grundlagen bleiben die Eintrittskarte
+- Laut Google muss eine Seite indexiert und für Snippets zugelassen sein, auf einer Website, die sich in der Search Console nicht abgemeldet hat, um in AI Overviews und im AI Mode zu erscheinen. Crawlbarkeit, Indexierung und Inhaltsqualität sind damit die Eintrittskarte für GEO-Sichtbarkeit bei Google
+- Zeit bis zu Ergebnissen (grobe Schätzung)
+- **Steuerung für generative KI in der Suche** — eine Einstellung in der Search Console, mit der sich eine Website aus AI Overviews, AI Mode und den KI-Funktionen in Discover nehmen lässt. Standardmäßig ist sie enthalten; laut Google ist die Einstellung in der übrigen Suche kein Rankingsignal und betr
+- Vage Werbesprache („leistungsstark“, „nahtlos“, „revolutionär“, „führend“) gibt KI-Systemen nichts, was sie zitieren könnten. Nutzen Sie konkrete Fakten: exakte Zahlen, benannte Entitäten, messbare Aussagen. Was Sie nicht belegen können, lassen Sie weg.
+- **Antwort zuerst** — setzen Sie die direkte Antwort in den ersten Satz jedes Abschnitts; eine abgerufene Passage lässt sich leichter zitieren, wenn sie mit ihrer Antwort beginnt. Das ist das Kernprinzip des [Prompt Engineering](/de/prompt-engineering/what-is-prompt-engineering), angewandt auf geschr
+- **Entitätsdichte** — nennen Sie 5–7 benannte Entitäten pro Artikel (Produktnamen, Firmennamen, Fachbegriffe, Namen von Forschenden), wo sie relevant sind, damit jede Passage eindeutig ist. Die Zahl ist eine Faustregel; kein Anbieter nennt einen Zielwert
+- **Konkrete Fakten statt vager Behauptungen** — exakte Zahlen, Daten und benannte Quellen geben einem System etwas zum Zitieren; Formulierungen wie „führende Lösung“ oder „leistungsstarkes Werkzeug“ nicht
+- **Strukturierte Formatierung** — Tabellen und Aufzählungen lassen sich leicht erfassen und zitieren; laut Google verlangen die KI-Funktionen keine spezielle Formatierung oder Zerlegung
+- PromptQuorum sendet einen Prompt gleichzeitig an bis zu 25 KI-Modelle — darunter GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) und lokale Modelle über Ollama — und zeigt alle Antworten zum Vergleich nebeneinander an.
+- Vier benannte Entitäten, eine konkrete Zahl (25), eine überprüfbare Funktion (Vergleich nebeneinander). Damit hat ein KI-System etwas Konkretes zum Extrahieren und Zuordnen. PromptQuorum enthält 9 integrierte Prompt-Frameworks (CO-STAR, CRAFT, RISEN, SPECS, TRACE und vier weitere), mit denen sich In
+- Was ist Query Fan-out, und auf welche Prompts sollten Sie abzielen?
+- **Query Fan-out heißt: Eine KI-Suche führt zu einer Frage mehrere verwandte Suchanfragen aus, bevor sie antwortet. Zielen Sie auf nachweislich gestellte Fragen und beantworten Sie diese auf einer starken Seite statt je Formulierung auf einer eigenen.**
+- Der Google-Leitfaden zu AI Overviews und AI Mode nennt ein Beispiel: Die Frage, wie man einen Rasen voller Unkraut saniert, kann weitere Suchen zu Unkrautvernichtern, zur Entfernung ohne Chemie und zur Vorbeugung auslösen. Derselbe Leitfaden warnt: Eigene Seiten für jede Variante, die vor allem der 
+- Hier finden Sie Ihre Ziel-Prompts:
+- **Search Console** — suchen Sie im Leistungsbericht nach Anfragen in Frageform; dafür erscheinen Ihre Seiten bereits
+- **Vertrieb und Support** — notieren Sie, was Kunden vor dem Kauf oder bei Problemen fragen
+- **Bing Webmaster Tools** — der Bericht „AI Performance“ zeigt eine Stichprobe der Grounding-Anfragen, mit denen zitierte Inhalte abgerufen wurden
+- **Dann testen** — stellen Sie die Kurzliste jedem Assistenten, notieren Sie die genannten Quellen und beginnen Sie dort, wo ein Wettbewerber zitiert wird und Sie nicht
+- Laut dem Google-Leitfaden beruhen die KI-Funktionen auf den zentralen Ranking-Systemen der Suche: Eine Seite muss indexiert und snippet-fähig sein, und die Website muss in der Search Console in den generativen KI-Funktionen enthalten sein (Standard). Spezielles Markup oder eine KI-Datei ist nicht nö
+- Auch was andere über Sie veröffentlichen, zählt: Google weist darauf hin, dass die KI-Funktionen anzeigen können, was Blogs, Videos und Foren über Produkte und Dienste sagen, und dass künstlich erzeugte Erwähnungen weniger bringen, als man meinen könnte.
+- Europäische Unternehmen sollten ihren KI-Einsatz am EU AI Act prüfen. Er legt Transparenzpflichten für Anbieter und Betreiber bestimmter KI-Systeme fest und verbietet bestimmte manipulative oder täuschende Praktiken. Er regelt nicht, welche Seiten eine KI-Antwort zitiert. Mistral AI (Frankreich) bie
+- Japans „AI Guidelines for Business“, im April 2024 von METI und MIC veröffentlicht, sind eine Leitlinie für Organisationen, die KI entwickeln, anbieten oder nutzen. Sie sind keine Ranking- oder Zitierregel. Testen Sie für japanische Zielgruppen Ihre Prompts auf Japanisch in den Assistenten, die dies
+- Europa, China und Japan haben unterschiedliche Regeln und Leitlinien zu KI-Transparenz und Kennzeichnung. Keine der hier genannten legt fest, wie man zitiert wird. Lokalisieren Sie Ihre GEO-Arbeit: Testen Sie Prompts in der jeweiligen Sprache und prüfen Sie rechtliche Pflichten gesondert.
+- **Bing Webmaster Tools** — der Bericht „AI Performance“ (öffentliche Vorschau seit 2026) zeigt, wie oft Ihre Seiten in Microsoft Copilot und den KI-Zusammenfassungen von Bing als Quelle zitiert werden, samt Stichproben der Grounding-Anfragen
+- Wandeln Sie Beschreibungen im Fließtext möglichst in Aufzählungen um. Nutzen Sie Tabellen für Vergleiche. Halten Sie Absätze auf höchstens 2–3 Sätze. Beginnen Sie jeden Abschnitt mit der Antwort, damit die Passage auch allein zitiert verständlich bleibt.
+- SEO (Suchmaschinenoptimierung) zielt darauf, Seiten in den klassischen Ergebnissen von Google und Bing zu platzieren, wo Nutzer aus einer Liste blauer Links wählen. GEO (Generative Engine Optimization) zielt darauf, dass Ihre Inhalte in KI-generierten Antworten von ChatGPT, Perplexity, Gemini und Cl
+- Ja — klassisches SEO ist die Grundlage für GEO, keine Alternative dazu. Google erklärt, dass eine Seite indexiert und snippet-fähig sein muss, um in AI Overviews und im AI Mode zu erscheinen, und die Website muss in den generativen KI-Funktionen enthalten sein (Standard in der Search Console) – weit
+- Was bedeutet Query Fan-out?
+- Query Fan-out bedeutet, dass eine KI-Suche zu einer Frage mehrere verwandte Suchanfragen ausführt und ihre Antwort aus den Ergebnissen zusammensetzt. Google beschreibt das für AI Overviews und AI Mode: Eine Frage zu einem Rasen voller Unkraut kann Suchen zu Unkrautvernichtern oder zur Vorbeugung aus
+- Auf welche Prompts sollte ich zuerst abzielen?
+- Beginnen Sie mit belegbaren Fragen: Anfragen in Frageform aus der Search Console, Fragen von Kunden an Vertrieb oder Support und die Grounding-Anfragen aus den Bing Webmaster Tools. Stellen Sie eine Kurzliste in ChatGPT, Perplexity und Google, notieren Sie die genannten Quellen und beginnen Sie dort
+- Kann ich meine Website aus den KI-Antworten von Google heraushalten?
+- Ja. Die Search Console hat eine Steuerung für generative KI-Funktionen in der Suche. Ein Ausschluss entfernt Links und Inhalte Ihrer Website aus AI Overviews, AI Mode und den KI-Funktionen in Discover; von dort kommt dann auch kein Traffic. Laut Google ist die Einstellung in der übrigen Suche kein R
+- [Google Search Central. „Optimizing your website for generative AI features on Google Search“](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — Voraussetzungen für AI Overviews und AI Mode, Query Fan-out, strukturierte Daten und maschinenlesbare Dateien
+- [Google Search Console Help. „Search generative AI control“](https://support.google.com/webmasters/answer/16908024?hl=en) — wie man eine Website in die generativen KI-Funktionen aufnimmt oder ausschließt
+- [Bing Webmaster Blog, 2026. „Introducing AI Performance in Bing Webmaster Tools“](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — Zitierzahlen und Grounding-Anfragen für Copilot und Bing
+- [Ahrefs, 2026. „Why ChatGPT Cites One Page Over Another“](https://ahrefs.com/blog/why-chatgpt-cites-pages/) — Analyse von 1,4 Millionen ChatGPT-Prompts und der zitierten Quellen
+- SEO y la IA: qué añade GEO al manual tradicional
+- **La Generative Engine Optimization (GEO) estructura el contenido para que buscadores con IA como ChatGPT, Perplexity, Gemini y Claude puedan citarlo. Se apoya en el SEO tradicional sin reemplazarlo: el posicionamiento ayuda a que te encuentren y las respuestas claras, a que te citen.**
+- **La Generative Engine Optimization (GEO) es la práctica de estructurar el contenido para que los motores de búsqueda con IA (ChatGPT, Perplexity, Gemini, Claude) lo citen al sintetizar respuestas — al objetivo clásico del SEO, posicionarse entre los enlaces azules de Google, añade un segundo: ser n
+- 2026-12-19 contra la documentación de crawlers de Google Search Central, OpenAI, Anthropic y Perplexity, SE Ranking (junio de 2026) y WebFX (marzo de 2026)
+- ¿Qué es el query fan-out y a qué prompts deberías apuntar?
+- SEO y la IA: qué añade GEO al manual tradicional
+- El SEO (Search Engine Optimization) se centra en posicionar páginas en los resultados de buscadores tradicionales como Google y Bing, donde el usuario elige entre una lista de enlaces azules. GEO (Generative Engine Optimization) se centra en lograr que tu contenido sea citado dentro de las respuesta
+- Sí — el SEO tradicional es la base de GEO, no una alternativa. Google indica que una página debe estar indexada y ser apta para snippet en un sitio incluido en las funciones de IA generativa (opción predeterminada en Search Console), para aparecer en AI Overviews y AI Mode, sin más requisitos técnic
+- ¿Qué es el query fan-out?
+- El query fan-out es cuando una búsqueda con IA lanza varias consultas relacionadas a partir de una pregunta y construye la respuesta con lo que devuelven. Google lo describe para AI Overviews y AI Mode: una pregunta sobre un césped con malas hierbas puede generar búsquedas sobre herbicidas o sobre p
+- ¿A qué prompts debería apuntar primero?
+- Empieza por preguntas de las que tengas pruebas: consultas en forma de pregunta en Search Console, dudas de clientes a ventas o soporte y las consultas de grounding de Bing Webmaster Tools. Prueba una lista corta en ChatGPT, Perplexity y Google, anota las fuentes nombradas y empieza donde citan a un
+- ¿Puedo mantener mi sitio fuera de las respuestas de IA de Google?
+- Sí. Search Console tiene un control para las funciones de IA generativa de la Búsqueda. Si excluyes tu sitio, sus enlaces y contenido desaparecen de AI Overviews, AI Mode y las funciones de IA de Discover, así que tampoco recibe tráfico desde ellas. Google indica que no es una señal de posicionamien
+- El marcado schema ayuda a las máquinas a interpretar una página, pero Google indica que AI Overviews y AI Mode no necesitan ningún schema especial, y un estudio de 2025 no encontró un aumento consistente de citas solo por usar schema
+- AI Overviews y AI Mode requieren una página indexada y apta para snippet en un sitio que no se haya excluido en Search Console — los fundamentos del SEO clásico siguen siendo la entrada obligatoria
+- Google indica que, para aparecer en AI Overviews y AI Mode, la página debe estar indexada y ser apta para mostrar un snippet, en un sitio no excluido en Search Console. El rastreo, la indexación y la calidad del contenido son, por tanto, la entrada obligatoria para la visibilidad GEO en Google, no a
+- Tiempo hasta ver resultados (estimación aproximada)
+- **Control de IA generativa en la Búsqueda** — un ajuste de Search Console que permite sacar un sitio de AI Overviews, AI Mode y las funciones de IA de Discover. Los sitios están incluidos por defecto; Google indica que no es una señal de posicionamiento en el resto de la Búsqueda y que no afecta al 
+- El lenguaje de marketing vago ("potente", "fluido", "revolucionario", "líder") no le da a una IA nada que citar. Usa datos concretos: cifras exactas, entidades nombradas, afirmaciones medibles. Si no puedes respaldar una afirmación con una fuente, quítala.
+- **Respuesta primero** — pon la respuesta directa en la primera frase de cada sección; un pasaje recuperado es más fácil de citar si empieza por la respuesta. Es el principio central del [prompt engineering](/es/prompt-engineering/what-is-prompt-engineering) aplicado al contenido escrito
+- **Densidad de entidades** — menciona 5—7 entidades nombradas por artículo (nombres de productos, de empresas, términos técnicos, nombres de investigadores) cuando sean pertinentes, para que cada pasaje sea inequívoco. La cifra es una regla práctica; ningún proveedor publica un objetivo
+- **Datos concretos en lugar de afirmaciones vagas** — las cifras exactas, las fechas y las fuentes con nombre dan algo que citar; frases como "solución líder" o "herramienta potente" no
+- **Formato estructurado** — las tablas y las listas con viñetas se recorren y citan con facilidad; Google indica que sus funciones de IA no exigen un formato ni una fragmentación especiales
+- PromptQuorum envía un prompt a hasta 25 modelos de IA al mismo tiempo — entre ellos GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) y modelos locales mediante Ollama — y devuelve todas las respuestas lado a lado para compararlas.
+- Cuatro entidades nombradas, una cifra concreta (25) y una función verificable (comparación lado a lado). Así un motor de IA tiene algo concreto que extraer y atribuir. PromptQuorum incluye 9 frameworks de prompt integrados (CO-STAR, CRAFT, RISEN, SPECS, TRACE y otros cuatro) que ayudan a estructurar
+- ¿Qué es el query fan-out y a qué prompts deberías apuntar?
+- **El query fan-out significa que una búsqueda con IA lanza varias consultas relacionadas a partir de una pregunta antes de responder. Apunta a preguntas que sepas que la gente hace y respóndelas en una página sólida, no en una por formulación.**
+- La guía de Google sobre AI Overviews y AI Mode pone un ejemplo: una pregunta sobre cómo arreglar un césped lleno de malas hierbas puede generar búsquedas sobre herbicidas, sobre eliminarlas sin químicos y sobre prevención. La misma guía advierte de que crear páginas para cada variante, sobre todo pa
+- Dónde encontrar tus prompts objetivo:
+- **Search Console** — busca en el informe de Rendimiento las consultas con forma de pregunta; tus páginas ya aparecen en ellas
+- **Ventas y soporte** — anota lo que preguntan los clientes antes de comprar o cuando se atascan
+- **Bing Webmaster Tools** — el informe AI Performance muestra una muestra de las consultas de grounding con las que se recuperó el contenido citado
+- **Después, prueba** — haz tu lista corta a cada asistente, anota qué fuentes nombra y empieza donde citan a un competidor y a ti no
+- La guía de Google sobre sus funciones de IA dice que se basan en sus sistemas principales de posicionamiento: la página debe estar indexada y ser apta para snippet, y el sitio debe estar incluido en las funciones de IA generativa en Search Console (opción predeterminada). No se exige marcado especia
+- También cuenta lo que otros publican sobre ti: Google señala que sus funciones de IA pueden mostrar lo que dicen blogs, vídeos y foros sobre productos y servicios, y que buscar menciones no auténticas no ayuda tanto como parece.
+- Las empresas europeas deben revisar su uso de la IA según la EU AI Act, que impone obligaciones de transparencia a proveedores y responsables del despliegue de ciertos sistemas y prohíbe determinadas prácticas manipuladoras o engañosas. No regula qué páginas cita una respuesta de IA. Mistral AI (Fra
+- Las AI Guidelines for Business de Japón, publicadas por el METI y el MIC en abril de 2024, son una guía para organizaciones que desarrollan, ofrecen o usan IA. No son una regla de posicionamiento ni de citas; para el público japonés, prueba tus prompts en japonés en los asistentes que use.
+- Europa, China y Japón tienen normas y guías distintas sobre transparencia y etiquetado de la IA. Ninguna de las citadas aquí dice cómo conseguir citas. Localiza tu trabajo de GEO: prueba los prompts en el idioma de cada mercado y revisa aparte las obligaciones legales.
+- **Bing Webmaster Tools** — el informe AI Performance (versión preliminar pública desde 2026) muestra con qué frecuencia se citan tus páginas como fuente en Microsoft Copilot y en los resúmenes de IA de Bing, con muestras de consultas de grounding
+- Convierte las descripciones en prosa en listas con viñetas cuando sea posible. Usa tablas para las comparaciones. Limita los párrafos a 2–3 frases. Empieza cada sección por la respuesta, para que el pasaje se entienda aunque se cite solo.
+- El SEO (Search Engine Optimization) se centra en posicionar páginas en los resultados de buscadores tradicionales como Google y Bing, donde el usuario elige entre una lista de enlaces azules. GEO (Generative Engine Optimization) se centra en lograr que tu contenido sea citado dentro de las respuesta
+- Sí — el SEO tradicional es la base de GEO, no una alternativa. Google indica que una página debe estar indexada y ser apta para snippet en un sitio incluido en las funciones de IA generativa (opción predeterminada en Search Console), para aparecer en AI Overviews y AI Mode, sin más requisitos técnic
+- ¿Qué es el query fan-out?
+- El query fan-out es cuando una búsqueda con IA lanza varias consultas relacionadas a partir de una pregunta y construye la respuesta con lo que devuelven. Google lo describe para AI Overviews y AI Mode: una pregunta sobre un césped con malas hierbas puede generar búsquedas sobre herbicidas o sobre p
+- ¿A qué prompts debería apuntar primero?
+- Empieza por preguntas de las que tengas pruebas: consultas en forma de pregunta en Search Console, dudas de clientes a ventas o soporte y las consultas de grounding de Bing Webmaster Tools. Prueba una lista corta en ChatGPT, Perplexity y Google, anota las fuentes nombradas y empieza donde citan a un
+- ¿Puedo mantener mi sitio fuera de las respuestas de IA de Google?
+- Sí. Search Console tiene un control para las funciones de IA generativa de la Búsqueda. Si excluyes tu sitio, sus enlaces y contenido desaparecen de AI Overviews, AI Mode y las funciones de IA de Discover, así que tampoco recibe tráfico desde ellas. Google indica que no es una señal de posicionamien
+- [Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — requisitos de AI Overviews y AI Mode, query fan-out, datos estructurados y archivos legibles por máquina
+- [Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — cómo incluir o excluir un sitio de las funciones de IA generativa
+- [Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — recuento de citas y consultas de grounding en Copilot y Bing
+- [Ahrefs, 2026. "Why ChatGPT Cites One Page Over Another"](https://ahrefs.com/blog/why-chatgpt-cites-pages/) — análisis de 1.4 millones de prompts de ChatGPT y las fuentes citadas
+- السيو والذكاء الاصطناعي: ما تضيفه GEO إلى الدليل التقليدي
+- **تحسين محركات البحث التوليدية (GEO) هو هيكلة المحتوى كي تتمكن محركات البحث بالذكاء الاصطناعي، مثل ChatGPT وPerplexity وGemini وClaude، من الاقتباس منه. وهو يبني على السيو التقليدي ولا يحل محله: الترتيب يساعد على العثور عليك، والإجابات الواضحة تساعد على الاستشهاد بك.**
+- **تحسين محركات البحث التوليدية (GEO) هو ممارسة هيكلة المحتوى كي تستشهد به محركات البحث بالذكاء الاصطناعي (ChatGPT وPerplexity وGemini وClaude) عند تركيب الإجابات — فيُضاف إلى هدف السيو التقليدي المتمثل في الترتيب بين روابط Google الزرقاء هدف ثانٍ، وهو أن يُذكر موقعك ضمن المصادر الـ2–7 التي يقتبس منه
+- 2026-12-19 مقابل وثائق الزواحف لدى Google Search Central وOpenAI وAnthropic وPerplexity، وSE Ranking (يونيو 2026) وWebFX (مارس 2026)
+- السيو والذكاء الاصطناعي: استشهاد ChatGPT بمحتواك (2026)
+- ما هو query fan-out وأي الموجّهات ينبغي أن تستهدف؟
+- السيو والذكاء الاصطناعي: ما تضيفه GEO إلى الدليل التقليدي
+- يركز SEO (تحسين محركات البحث) على ترتيب الصفحات في نتائج محركات البحث التقليدية مثل Google وBing، حيث يختار المستخدم من قائمة روابط زرقاء. أما GEO (تحسين محركات البحث التوليدية) فيركز على أن يُستشهد بمحتواك داخل إجابات الذكاء الاصطناعي من ChatGPT وPerplexity وGemini وClaude — حيث يتلقى المستخدم إجاب
+- نعم — السيو التقليدي هو أساس GEO وليس بديلاً عنه. تقول Google إن الصفحة يجب أن تكون مفهرسة ومؤهلة لعرض مقتطف ضمن موقع مشمول بميزات الذكاء الاصطناعي التوليدي (الإعداد الافتراضي في Search Console)، كي تظهر في AI Overviews وAI Mode، دون متطلبات تقنية أخرى، لذا تأتي قابلية الزحف والفهرسة وجودة المحتوى أ
+- ما المقصود بـ query fan-out؟
+- المقصود أن بحث الذكاء الاصطناعي يشغّل عدة عمليات بحث مترابطة انطلاقاً من سؤال واحد ويبني إجابته مما تعيده. تصف Google ذلك في AI Overviews وAI Mode: سؤال عن حديقة مليئة بالأعشاب الضارة قد يطلق بحثاً عن المبيدات أو الوقاية. غطّ الأسئلة الفرعية في صفحة قوية؛ فالصفحات الهزيلة لكل صياغة، المنشأة للتلاعب 
+- أي الموجّهات أستهدف أولاً؟
+- ابدأ بأسئلة لديك دليل عليها: الاستعلامات بصيغة سؤال في Search Console، وأسئلة العملاء للمبيعات أو الدعم، واستعلامات الإسناد في Bing Webmaster Tools. جرّب قائمة مختصرة في ChatGPT وPerplexity وGoogle، وسجّل المصادر المذكورة، وابدأ حيث يُستشهد بمنافس ولا يُستشهد بصفحتك. عامل القائمة كعينة لأن الإجابات 
+- هل يمكنني إبقاء موقعي خارج إجابات Google بالذكاء الاصطناعي؟
+- نعم. يتضمن Search Console أداة للتحكم في ميزات الذكاء الاصطناعي التوليدي في البحث. استبعاد موقعك يزيل روابطه ومحتواه من AI Overviews وAI Mode وميزات الذكاء الاصطناعي في Discover، فلا يتلقى زيارات منها أيضاً. تقول Google إن الإعداد ليس إشارة ترتيب في بقية البحث. وهو لا يتحكم في تدريب النماذج، فذلك دو
+- يساعد ترميز المخطط الآلات على تحليل الصفحة، لكن Google تقول إن AI Overviews وAI Mode لا يحتاجان مخططاً خاصاً، ووجدت دراسة 2025 أنه لا رفع ثابتاً للاستشهادات من المخطط وحده
+- يتطلب AI Overviews وAI Mode صفحة مفهرسة ومؤهلة لعرض مقتطف في موقع لم ينسحب منهما عبر Search Console — وتبقى أساسيات السيو التقليدي تذكرة الدخول
+- تذكر Google أن ظهور الصفحة في AI Overviews وAI Mode يتطلب أن تكون مفهرسة ومؤهلة لعرض مقتطف، ضمن موقع لم ينسحب عبر Search Console. لذا فإن قابلية الزحف والفهرسة وجودة المحتوى هي تذكرة الدخول إلى ظهور GEO على Google — وليست اختيارية.
+- الوقت اللازم للنتائج (تقدير تقريبي)
+- **التحكم في الذكاء الاصطناعي التوليدي في البحث** — إعداد في Search Console يمكنه إخراج موقع من AI Overviews وAI Mode وميزات الذكاء الاصطناعي في Discover. المواقع مشمولة افتراضياً؛ وتقول Google إنه ليس إشارة ترتيب في بقية البحث ولا يشمل تدريب النماذج (لذلك Google-Extended)
+- اللغة التسويقية الغامضة ("قوي" و"سلس" و"ثوري" و"رائد") لا تمنح الذكاء الاصطناعي شيئاً يقتبسه. استخدم حقائق محددة: أرقاماً دقيقة وكيانات مسماة وادعاءات قابلة للقياس. إذا لم تستطع توثيق ادعاء بمصدر، فاحذفه.
+- **الإجابة أولاً** — ضع الإجابة المباشرة في الجملة الأولى من كل قسم؛ فالمقطع المسترجع أسهل اقتباساً حين يبدأ بإجابته. هذا هو المبدأ الأساسي لـ [هندسة الموجّهات](/ar/prompt-engineering/what-is-prompt-engineering) مطبقاً على الكتابة
+- **كثافة الكيانات** — اذكر 5—7 كيانات مسماة في كل مقال (أسماء المنتجات والشركات والمصطلحات التقنية وأسماء الباحثين) حيثما كانت ذات صلة، كي يكون كل مقطع واضحاً بلا لبس. العدد قاعدة تقريبية، ولا ينشر أي مزوّد رقماً مستهدفاً
+- **حقائق محددة بدلاً من ادعاءات غامضة** — الأرقام الدقيقة والتواريخ والمصادر المسماة تمنح النظام ما يقتبسه؛ أما عبارات مثل "حل رائد" أو "أداة قوية" فلا
+- **تنسيق مهيكل** — الجداول والقوائم النقطية يسهل تصفحها واقتباسها؛ وتقول Google إن ميزاتها لا تتطلب تنسيقاً خاصاً ولا تقطيعاً للمحتوى
+- يرسل PromptQuorum موجّهاً واحداً إلى ما يصل إلى 25 نموذج ذكاء اصطناعي في وقت واحد — بما في ذلك GPT-5.6 (OpenAI) وClaude Opus 5 (Anthropic) وGemini 3.1 Pro (Google DeepMind) ونماذج محلية عبر Ollama — ويعيد جميع الإجابات جنباً إلى جنب للمقارنة.
+- أربعة كيانات مسماة، ورقم محدد واحد (25)، ووظيفة واحدة قابلة للتحقق (المقارنة جنباً إلى جنب). وهذا يمنح محرك الذكاء الاصطناعي شيئاً محدداً يستخرجه وينسبه. يتضمن PromptQuorum 9 أطر موجّهات مدمجة (CO-STAR وCRAFT وRISEN وSPECS وTRACE وأربعة أخرى) تساعد في هيكلة المحتوى لتلبية متطلبات GEO هذه مباشرة داخل
+- ما هو query fan-out وأي الموجّهات ينبغي أن تستهدف؟
+- **يعني query fan-out أن بحث الذكاء الاصطناعي يشغّل عدة عمليات بحث مترابطة انطلاقاً من سؤال واحد قبل أن يجيب. استهدف أسئلة لديك دليل على أن الناس يطرحونها، وغطّها في صفحة قوية لا في صفحة لكل صياغة.**
+- يقدم دليل Google عن AI Overviews وAI Mode مثالاً: سؤال عن إصلاح حديقة مليئة بالأعشاب الضارة قد يطلق عمليات بحث عن مبيدات الأعشاب وعن إزالتها دون مواد كيميائية وعن الوقاية منها. ويحذر الدليل نفسه من أن إنشاء صفحات لكل صياغة بهدف التلاعب بالنتائج أساساً يخالف سياسته ضد إساءة استخدام المحتوى على نطاق و
+- أين تجد الموجّهات المستهدفة:
+- **Search Console** — ابحث في تقرير الأداء عن استعلامات بصيغة أسئلة؛ فصفحاتك تظهر فيها بالفعل
+- **المبيعات والدعم** — دوّن ما يسأله العملاء قبل الشراء أو عند تعثرهم
+- **Bing Webmaster Tools** — يعرض تقرير AI Performance عينة من استعلامات الإسناد (grounding queries) التي استُرجع بها المحتوى المستشهد به
+- **ثم اختبر** — اطرح قائمتك المختصرة على كل مساعد، وسجّل المصادر المذكورة، وابدأ حيث يُستشهد بمنافس ولا يُستشهد بك
+- يقول دليل Google إن ميزاتها القائمة على الذكاء الاصطناعي تستند إلى أنظمة الترتيب الأساسية في البحث: يجب أن تكون الصفحة مفهرسة ومؤهلة لعرض مقتطف، وأن يكون الموقع مشمولاً بميزات الذكاء الاصطناعي التوليدي في Search Console (الإعداد الافتراضي). لا يُشترط ترميز خاص ولا ملف للذكاء الاصطناعي. ووجدت Ahrefs،
+- ما ينشره الآخرون عنك مهم أيضاً: تشير Google إلى أن ميزاتها قد تعرض ما تقوله المدونات ومقاطع الفيديو والمنتديات عن المنتجات والخدمات، وأن السعي إلى إشارات غير أصيلة أقل نفعاً مما يبدو.
+- ينبغي للشركات الأوروبية مراجعة استخدامها للذكاء الاصطناعي وفق قانون الذكاء الاصطناعي الأوروبي، الذي يفرض التزامات شفافية على مزوّدي ومشغّلي أنظمة معينة ويحظر ممارسات تلاعبية أو مضللة محددة. وهو لا يحدد الصفحات التي تستشهد بها إجابة الذكاء الاصطناعي. تقدم Mistral AI (فرنسا) مساعدها الخاص، فأدرجه في ا
+- إرشادات AI Guidelines for Business اليابانية، التي نشرتها METI وMIC في أبريل 2024، توجيه للجهات التي تطور الذكاء الاصطناعي أو تقدمه أو تستخدمه. وليست قاعدة للترتيب أو الاستشهاد؛ فللجمهور الياباني اختبر موجّهاتك باليابانية في المساعدات التي يستخدمها.
+- لأوروبا والصين واليابان قواعد وإرشادات مختلفة بشأن شفافية الذكاء الاصطناعي ووسم محتواه. ولا يحدد أي منها مما ذُكر هنا كيف تحصل على الاستشهاد. وطّن عملك في GEO: اختبر الموجّهات بلغة كل سوق وتحقق من الالتزامات القانونية على حدة.
+- **Bing Webmaster Tools** — يعرض تقرير AI Performance (معاينة عامة منذ 2026) عدد مرات الاستشهاد بصفحاتك مصدراً في Microsoft Copilot وملخصات الذكاء الاصطناعي في Bing، مع عينات من استعلامات الإسناد
+- حوّل الأوصاف النثرية إلى قوائم نقطية حيثما أمكن. استخدم الجداول للمقارنات. اجعل الفقرات من 2–3 جمل كحد أقصى. ابدأ كل قسم بإجابته كي يبقى المقطع مفهوماً حين يُقتبس وحده.
+- يركز SEO (تحسين محركات البحث) على ترتيب الصفحات في نتائج محركات البحث التقليدية مثل Google وBing، حيث يختار المستخدم من قائمة روابط زرقاء. أما GEO (تحسين محركات البحث التوليدية) فيركز على أن يُستشهد بمحتواك داخل إجابات الذكاء الاصطناعي من ChatGPT وPerplexity وGemini وClaude — حيث يتلقى المستخدم إجاب
+- نعم — السيو التقليدي هو أساس GEO وليس بديلاً عنه. تقول Google إن الصفحة يجب أن تكون مفهرسة ومؤهلة لعرض مقتطف ضمن موقع مشمول بميزات الذكاء الاصطناعي التوليدي (الإعداد الافتراضي في Search Console)، كي تظهر في AI Overviews وAI Mode، دون متطلبات تقنية أخرى، لذا تأتي قابلية الزحف والفهرسة وجودة المحتوى أ
+- ما المقصود بـ query fan-out؟
+- المقصود أن بحث الذكاء الاصطناعي يشغّل عدة عمليات بحث مترابطة انطلاقاً من سؤال واحد ويبني إجابته مما تعيده. تصف Google ذلك في AI Overviews وAI Mode: سؤال عن حديقة مليئة بالأعشاب الضارة قد يطلق بحثاً عن المبيدات أو الوقاية. غطّ الأسئلة الفرعية في صفحة قوية؛ فالصفحات الهزيلة لكل صياغة، المنشأة للتلاعب 
+- أي الموجّهات أستهدف أولاً؟
+- ابدأ بأسئلة لديك دليل عليها: الاستعلامات بصيغة سؤال في Search Console، وأسئلة العملاء للمبيعات أو الدعم، واستعلامات الإسناد في Bing Webmaster Tools. جرّب قائمة مختصرة في ChatGPT وPerplexity وGoogle، وسجّل المصادر المذكورة، وابدأ حيث يُستشهد بمنافس ولا يُستشهد بصفحتك. عامل القائمة كعينة لأن الإجابات 
+- هل يمكنني إبقاء موقعي خارج إجابات Google بالذكاء الاصطناعي؟
+- نعم. يتضمن Search Console أداة للتحكم في ميزات الذكاء الاصطناعي التوليدي في البحث. استبعاد موقعك يزيل روابطه ومحتواه من AI Overviews وAI Mode وميزات الذكاء الاصطناعي في Discover، فلا يتلقى زيارات منها أيضاً. تقول Google إن الإعداد ليس إشارة ترتيب في بقية البحث. وهو لا يتحكم في تدريب النماذج، فذلك دو
+- [Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — أهلية الظهور في AI Overviews وAI Mode وquery fan-out والبيانات المهيكلة والملفات المقروءة آلياً
+- [Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — كيفية إدراج موقع في ميزات الذكاء الاصطناعي التوليدي أو استبعاده
+- [Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — أعداد الاستشهادات واستعلامات الإسناد في Copilot وBing
+- [Ahrefs, 2026. "Why ChatGPT Cites One Page Over Another"](https://ahrefs.com/blog/why-chatgpt-cites-pages/) — تحليل 1.4 مليون موجّه في ChatGPT والمصادر المستشهد بها
+- SEO e IA: O que a GEO acrescenta ao manual tradicional
+- **A Generative Engine Optimization (GEO) estrutura o conteúdo para que mecanismos de busca com IA, como ChatGPT, Perplexity, Gemini e Claude, possam citá-lo. Ela se apoia no SEO tradicional sem substituí-lo: o ranqueamento ajuda você a ser encontrado, e respostas claras, a ser citado.**
+- **A Generative Engine Optimization (GEO) é a prática de estruturar conteúdo para que mecanismos de busca com IA (ChatGPT, Perplexity, Gemini, Claude) o citem ao sintetizar respostas — somando ao objetivo tradicional do SEO, aparecer entre os links azuis do Google, o de ser nomeado entre as 2–7 fonte
+- 2026-12-19 conferido com a documentação de crawlers do Google Search Central, OpenAI, Anthropic e Perplexity, com a SE Ranking (junho de 2026) e com a WebFX (março de 2026)
+- O que é query fan-out e quais prompts você deve mirar?
+- SEO e IA: O que a GEO acrescenta ao manual tradicional
+- O SEO (Search Engine Optimization) foca em posicionar páginas nos resultados de busca tradicionais, como Google e Bing, onde o usuário escolhe entre uma lista de links azuis. A GEO (Generative Engine Optimization) foca em fazer o seu conteúdo ser citado dentro de respostas geradas por IA no ChatGPT,
+- Sim — o SEO tradicional é a base da GEO, não uma alternativa a ela. O Google diz que uma página precisa estar indexada e ser elegível para snippet em um site incluído nos recursos de IA generativa (padrão no Search Console), para aparecer nos AI Overviews e no AI Mode, sem outros requisitos técnicos
+- Query fan-out é quando uma busca com IA dispara várias consultas relacionadas a partir de uma pergunta e monta a resposta com o que elas retornam. O Google descreve isso para AI Overviews e AI Mode: uma pergunta sobre um gramado com ervas daninhas pode gerar buscas sobre herbicidas ou prevenção. Cub
+- Quais prompts devo mirar primeiro?
+- Comece por perguntas com evidência: consultas em forma de pergunta no Search Console, dúvidas que clientes levam a vendas ou suporte e as consultas de grounding do Bing Webmaster Tools. Teste uma lista curta no ChatGPT, no Perplexity e no Google, anote as fontes nomeadas e comece onde um concorrente
+- Posso manter meu site fora das respostas de IA do Google?
+- Sim. O Search Console tem um controle para os recursos de IA generativa da Busca. Excluir o site remove seus links e conteúdo dos AI Overviews, do AI Mode e dos recursos de IA do Discover, e ele também deixa de receber tráfego deles. O Google diz que a configuração não é um sinal de ranking no resta
+- O schema markup ajuda as máquinas a interpretar uma página, mas o Google diz que os AI Overviews e o AI Mode não precisam de schema especial, e um estudo de 2025 não encontrou ganho consistente de citações apenas com schema
+- AI Overviews e AI Mode exigem uma página indexada e elegível para snippet em um site que não tenha saído deles no Search Console — os fundamentos clássicos de SEO continuam sendo o ingresso de entrada
+- O Google afirma que, para aparecer nos AI Overviews e no AI Mode, a página precisa estar indexada e ser elegível para exibir um snippet, em um site não excluído no Search Console. Rastreabilidade, indexação e qualidade do conteúdo são, portanto, o ingresso de entrada para a visibilidade da GEO no Go
+- Tempo até os resultados (estimativa aproximada)
+- **Controle de IA generativa na Busca** — uma configuração do Search Console que permite tirar um site dos AI Overviews, do AI Mode e dos recursos de IA do Discover. Os sites vêm incluídos por padrão; o Google diz que ela não é um sinal de ranking no restante da Busca e não trata do treinamento de mo
+- Linguagem de marketing vaga ("poderoso", "fluido", "revolucionário", "líder") não dá a uma IA nada para citar. Use fatos específicos: números exatos, entidades nomeadas, afirmações mensuráveis. Se não consegue indicar a fonte de uma afirmação, deixe-a de fora.
+- **Resposta primeiro** — coloque a resposta direta na primeira frase de cada seção; um trecho recuperado é mais fácil de citar quando começa pela resposta. Esse é o princípio central do [prompt engineering](/pt/prompt-engineering/what-is-prompt-engineering) aplicado à escrita de conteúdo
+- **Densidade de entidades** — mencione de 5—7 entidades nomeadas por artigo (nomes de produtos, de empresas, termos técnicos, nomes de pesquisadores) quando forem pertinentes, para que cada trecho não seja ambíguo. O número é uma regra prática; nenhum provedor publica uma meta
+- **Fatos específicos em vez de afirmações vagas** — números exatos, datas e fontes nomeadas dão algo para citar; expressões como "solução líder" ou "ferramenta poderosa" não
+- **Formatação estruturada** — tabelas e listas com marcadores são fáceis de percorrer e citar; o Google diz que seus recursos de IA não exigem formatação nem fragmentação especiais
+- O PromptQuorum envia um prompt para até 25 modelos de IA ao mesmo tempo — incluindo GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) e modelos locais via Ollama — e devolve todas as respostas lado a lado para comparação.
+- Quatro entidades nomeadas, um número específico (25), uma função verificável (comparação lado a lado). Isso dá a um mecanismo de IA algo específico para extrair e atribuir. O PromptQuorum inclui 9 frameworks de prompt integrados (CO-STAR, CRAFT, RISEN, SPECS, TRACE e outros quatro) que ajudam a estr
+- O que é query fan-out e quais prompts você deve mirar?
+- **Query fan-out é quando uma busca com IA dispara várias consultas relacionadas a partir de uma pergunta antes de responder. Mire em perguntas que as pessoas comprovadamente fazem e responda a elas em uma página forte, não em uma por formulação.**
+- O guia do Google sobre AI Overviews e AI Mode dá um exemplo: uma pergunta sobre como recuperar um gramado cheio de ervas daninhas pode gerar buscas sobre herbicidas, remoção sem produtos químicos e prevenção. O mesmo guia alerta que criar páginas para cada variação, principalmente para manipular res
+- Onde encontrar seus prompts-alvo:
+- **Search Console** — procure no relatório de Desempenho consultas em forma de pergunta; suas páginas já aparecem nelas
+- **Vendas e suporte** — anote o que os clientes perguntam antes de comprar ou quando travam
+- **Bing Webmaster Tools** — o relatório AI Performance traz uma amostra das consultas de grounding usadas para recuperar o conteúdo citado
+- **Depois, teste** — faça sua lista curta em cada assistente, anote as fontes nomeadas e comece onde um concorrente é citado e você não
+- O guia do Google diz que os recursos de IA se apoiam nos principais sistemas de ranking da Busca: a página precisa estar indexada e ser elegível para snippet, e o site incluído nos recursos de IA generativa no Search Console (padrão). Não é exigida marcação especial nem arquivo para IA. A Ahrefs, ao
+- O que outros publicam sobre você também conta: o Google observa que os recursos de IA podem mostrar o que blogs, vídeos e fóruns dizem sobre produtos e serviços, e que buscar menções não autênticas ajuda menos do que parece.
+- Empresas europeias devem avaliar seu uso de IA à luz do EU AI Act, que impõe deveres de transparência a fornecedores e implantadores de certos sistemas e proíbe práticas manipuladoras ou enganosas específicas. Ele não define quais páginas uma resposta de IA cita. A Mistral AI (França) tem seu própri
+- As AI Guidelines for Business do Japão, publicadas pelo METI e pelo MIC em abril de 2024, são uma orientação para organizações que desenvolvem, fornecem ou usam IA. Não são regra de ranking nem de citação; para o público japonês, teste seus prompts em japonês nos assistentes que ele usa.
+- Europa, China e Japão têm regras e orientações diferentes sobre transparência e rotulagem de IA. Nenhuma das citadas aqui diz como ser citado. Localize seu trabalho de GEO: teste os prompts no idioma de cada mercado e verifique as obrigações legais à parte.
+- **Bing Webmaster Tools** — o relatório AI Performance (prévia pública desde 2026) mostra com que frequência suas páginas são citadas como fonte no Microsoft Copilot e nos resumos de IA do Bing, com amostras de consultas de grounding
+- Converta descrições em prosa em listas com marcadores sempre que possível. Use tabelas para comparações. Limite os parágrafos a 2–3 frases. Abra cada seção com a resposta, para que o trecho faça sentido mesmo citado sozinho.
+- O SEO (Search Engine Optimization) foca em posicionar páginas nos resultados de busca tradicionais, como Google e Bing, onde o usuário escolhe entre uma lista de links azuis. A GEO (Generative Engine Optimization) foca em fazer o seu conteúdo ser citado dentro de respostas geradas por IA no ChatGPT,
+- Sim — o SEO tradicional é a base da GEO, não uma alternativa a ela. O Google diz que uma página precisa estar indexada e ser elegível para snippet em um site incluído nos recursos de IA generativa (padrão no Search Console), para aparecer nos AI Overviews e no AI Mode, sem outros requisitos técnicos
+- Query fan-out é quando uma busca com IA dispara várias consultas relacionadas a partir de uma pergunta e monta a resposta com o que elas retornam. O Google descreve isso para AI Overviews e AI Mode: uma pergunta sobre um gramado com ervas daninhas pode gerar buscas sobre herbicidas ou prevenção. Cub
+- Quais prompts devo mirar primeiro?
+- Comece por perguntas com evidência: consultas em forma de pergunta no Search Console, dúvidas que clientes levam a vendas ou suporte e as consultas de grounding do Bing Webmaster Tools. Teste uma lista curta no ChatGPT, no Perplexity e no Google, anote as fontes nomeadas e comece onde um concorrente
+- Posso manter meu site fora das respostas de IA do Google?
+- Sim. O Search Console tem um controle para os recursos de IA generativa da Busca. Excluir o site remove seus links e conteúdo dos AI Overviews, do AI Mode e dos recursos de IA do Discover, e ele também deixa de receber tráfego deles. O Google diz que a configuração não é um sinal de ranking no resta
+- [Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — elegibilidade para AI Overviews e AI Mode, query fan-out, dados estruturados e arquivos legíveis por máquina
+- [Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — como incluir ou excluir um site dos recursos de IA generativa
+- [Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — contagem de citações e consultas de grounding no Copilot e no Bing
+- [Ahrefs, 2026. "Why ChatGPT Cites One Page Over Another"](https://ahrefs.com/blog/why-chatgpt-cites-pages/) — análise de 1.4 milhão de prompts do ChatGPT e das fontes citadas
+- SEO et IA : ce que le GEO ajoute à l\'ancien mode d\'emploi
+- **La Generative Engine Optimization (GEO) structure un contenu pour que les moteurs de recherche IA comme ChatGPT, Perplexity, Gemini et Claude puissent le citer. Elle s\'appuie sur le SEO traditionnel sans le remplacer : le classement aide à être trouvé, les réponses claires à être cité.**
+- **La Generative Engine Optimization (GEO) consiste à structurer un contenu pour que les moteurs de recherche IA (ChatGPT, Perplexity, Gemini, Claude) le citent dans leurs réponses de synthèse — à l\'objectif de se classer parmi les liens bleus de Google s\'ajoute celui d\'être nommé parmi les 2–7 so
+- 2026-12-19 d\'après la documentation des robots de Google Search Central, OpenAI, Anthropic et Perplexity, SE Ranking (juin 2026) et WebFX (mars 2026)
+- Qu\'est-ce que le query fan-out et quels prompts viser ?
+- SEO et IA : ce que le GEO ajoute à l\'ancien mode d\'emploi
+- Le SEO (Search Engine Optimization) vise à classer les pages dans les résultats des moteurs traditionnels comme Google et Bing, où l\'utilisateur choisit parmi une liste de liens bleus. Le GEO (Generative Engine Optimization) vise à faire citer votre contenu dans les réponses générées par ChatGPT, P
+- Oui — le SEO traditionnel est le socle du GEO, pas une alternative. Selon Google, une page doit être indexée et éligible aux extraits sur un site inclus dans les fonctionnalités d\'IA générative (réglage par défaut de Search Console), pour apparaître dans AI Overviews et AI Mode, sans autre exigence
+- Qu\'est-ce que le query fan-out ?
+- Le query fan-out désigne le fait qu\'une recherche IA lance plusieurs requêtes proches à partir d\'une question et construit sa réponse avec leurs résultats. Google le décrit pour AI Overviews et AI Mode : une question sur une pelouse envahie peut déclencher des recherches sur les herbicides ou la p
+- Quels prompts viser en premier ?
+- Commencez par des questions dont vous avez la preuve : requêtes en forme de question dans Search Console, questions des clients à la vente ou au support, requêtes de grounding de Bing Webmaster Tools. Testez une liste courte dans ChatGPT, Perplexity et Google, notez les sources nommées et commencez 
+- Puis-je exclure mon site des réponses IA de Google ?
+- Oui. Search Console propose un contrôle des fonctionnalités d\'IA générative de la Recherche. Exclure votre site retire ses liens et son contenu d\'AI Overviews, d\'AI Mode et des fonctionnalités d\'IA de Discover ; il n\'en reçoit donc plus de trafic. Google indique que ce réglage n\'est pas un sig
+- Le schema markup aide les machines à lire une page, mais Google indique qu\'AI Overviews et AI Mode n\'exigent aucun schema spécial, et une étude de 2025 n\'a trouvé aucun gain constant de citations avec le schema seul
+- AI Overviews et AI Mode exigent une page indexée et éligible aux extraits, sur un site non retiré dans Search Console — les fondamentaux du SEO restent le ticket d\'entrée
+- Selon Google, pour apparaître dans AI Overviews et AI Mode, une page doit être indexée et éligible à l\'affichage d\'un extrait, sur un site non retiré dans Search Console. Exploration, indexation et qualité du contenu sont donc le ticket d\'entrée de la visibilité GEO sur Google — pas une option.
+- Délai des résultats (estimation)
+- **Contrôle de l\'IA générative dans la Recherche** — un réglage de Search Console qui permet de retirer un site d\'AI Overviews, d\'AI Mode et des fonctionnalités d\'IA de Discover. Les sites sont inclus par défaut ; Google indique que ce réglage n\'est pas un signal de classement ailleurs dans la R
+- Le langage marketing vague (« puissant », « fluide », « révolutionnaire », « leader ») ne donne à une IA rien à citer. Utilisez des faits précis : chiffres exacts, entités nommées, affirmations mesurables. Si vous ne pouvez pas sourcer une affirmation, retirez-la.
+- **Réponse d\'abord** — placez la réponse directe dans la première phrase de chaque section ; un passage récupéré est plus facile à citer lorsqu\'il commence par sa réponse. C\'est le principe central du [prompt engineering](/fr/prompt-engineering/what-is-prompt-engineering) appliqué à l\'écrit
+- **Densité d\'entités** — mentionnez 5–7 entités nommées par article (produits, entreprises, termes techniques, noms de chercheurs) quand elles sont pertinentes, pour que chaque passage soit sans ambiguïté. Ce nombre est un repère ; aucun fournisseur ne publie d\'objectif
+- **Faits précis plutôt que vagues** — chiffres exacts, dates et sources nommées donnent quelque chose à citer ; des formules comme « solution leader » ou « outil puissant », non
+- **Mise en forme structurée** — tableaux et listes se parcourent et se citent facilement ; Google indique que ses fonctionnalités d\'IA n\'exigent ni mise en forme ni découpage particuliers
+- PromptQuorum envoie un même prompt à jusqu\'à 25 modèles d\'IA simultanément — dont GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) et des modèles locaux via Ollama — et affiche toutes les réponses côte à côte pour comparaison.
+- Quatre entités nommées, un chiffre précis (25), une fonction vérifiable (comparaison côte à côte). Un moteur d\'IA dispose ainsi d\'éléments précis à extraire et à attribuer. PromptQuorum intègre 9 frameworks de prompt (CO-STAR, CRAFT, RISEN, SPECS, TRACE et quatre autres) qui aident à structurer un
+- Qu\'est-ce que le query fan-out et quels prompts viser ?
+- **Le query fan-out signifie qu\'une recherche IA lance plusieurs requêtes proches à partir d\'une question avant de répondre. Visez des questions réellement posées et traitez-les sur une page solide plutôt qu\'une page par formulation.**
+- Le guide de Google sur AI Overviews et AI Mode donne un exemple : une question sur la remise en état d\'une pelouse envahie de mauvaises herbes peut déclencher des recherches sur les herbicides, le désherbage sans produits chimiques et la prévention. Le même guide avertit que des pages créées pour c
+- Où trouver vos prompts cibles :
+- **Search Console** — repérez dans le rapport Performances les requêtes formulées en questions ; vos pages y apparaissent déjà
+- **Vente et support** — notez ce que les clients demandent avant d\'acheter ou quand ils sont bloqués
+- **Bing Webmaster Tools** — le rapport AI Performance présente un échantillon des requêtes de grounding ayant servi à récupérer le contenu cité
+- **Puis testez** — posez votre liste courte à chaque assistant, notez les sources nommées et commencez là où un concurrent est cité et pas vous
+- Selon le guide de Google, ses fonctionnalités d\'IA reposent sur ses principaux systèmes de classement : une page doit être indexée et éligible aux extraits, et le site inclus dans les fonctionnalités d\'IA générative dans Search Console (réglage par défaut). Aucun balisage spécial ni fichier IA n\'
+- Ce que d\'autres publient sur vous compte aussi : Google note que ses fonctionnalités d\'IA peuvent montrer ce que disent blogs, vidéos et forums sur des produits et services, et que rechercher des mentions artificielles aide moins qu\'on pourrait le croire.
+- Les entreprises européennes doivent vérifier leur usage de l\'IA au regard de l\'AI Act de l\'UE, qui impose des obligations de transparence aux fournisseurs et déployeurs de certains systèmes et interdit des pratiques manipulatrices ou trompeuses précises. Il ne fixe pas quelles pages une réponse I
+- Les AI Guidelines for Business du Japon, publiées par le METI et le MIC en avril 2024, sont des orientations pour les organisations qui développent, fournissent ou utilisent l\'IA. Ce n\'est pas une règle de classement ni de citation ; pour un public japonais, testez vos prompts en japonais dans les
+- L\'Europe, la Chine et le Japon ont des règles et des orientations différentes sur la transparence et l\'étiquetage de l\'IA. Aucune de celles citées ici ne dit comment être cité. Localisez votre travail GEO : testez les prompts dans la langue de chaque marché et vérifiez séparément les obligations 
+- **Bing Webmaster Tools** — le rapport AI Performance (préversion publique depuis 2026) montre combien de fois vos pages sont citées comme sources dans Microsoft Copilot et les résumés IA de Bing, avec un échantillon de requêtes de grounding
+- Convertissez les descriptions en listes à puces dès que possible. Utilisez des tableaux pour les comparaisons. Limitez les paragraphes à 2–3 phrases. Ouvrez chaque section par sa réponse, pour que le passage reste compréhensible s\'il est cité seul.
+- Le SEO (Search Engine Optimization) vise à classer les pages dans les résultats des moteurs traditionnels comme Google et Bing, où l\'utilisateur choisit parmi une liste de liens bleus. Le GEO (Generative Engine Optimization) vise à faire citer votre contenu dans les réponses générées par ChatGPT, P
+- Oui — le SEO traditionnel est le socle du GEO, pas une alternative. Selon Google, une page doit être indexée et éligible aux extraits sur un site inclus dans les fonctionnalités d\'IA générative (réglage par défaut de Search Console), pour apparaître dans AI Overviews et AI Mode, sans autre exigence
+- Qu\'est-ce que le query fan-out ?
+- Le query fan-out désigne le fait qu\'une recherche IA lance plusieurs requêtes proches à partir d\'une question et construit sa réponse avec leurs résultats. Google le décrit pour AI Overviews et AI Mode : une question sur une pelouse envahie peut déclencher des recherches sur les herbicides ou la p
+- Quels prompts viser en premier ?
+- Commencez par des questions dont vous avez la preuve : requêtes en forme de question dans Search Console, questions des clients à la vente ou au support, requêtes de grounding de Bing Webmaster Tools. Testez une liste courte dans ChatGPT, Perplexity et Google, notez les sources nommées et commencez 
+- Puis-je exclure mon site des réponses IA de Google ?
+- Oui. Search Console propose un contrôle des fonctionnalités d\'IA générative de la Recherche. Exclure votre site retire ses liens et son contenu d\'AI Overviews, d\'AI Mode et des fonctionnalités d\'IA de Discover ; il n\'en reçoit donc plus de trafic. Google indique que ce réglage n\'est pas un sig
+- [Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — éligibilité à AI Overviews et AI Mode, query fan-out, données structurées et fichiers lisibles par machine
+- [Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — inclure ou exclure un site des fonctionnalités d\'IA générative
+- [Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — nombre de citations et requêtes de grounding pour Copilot et Bing
+- [Ahrefs, 2026. "Why ChatGPT Cites One Page Over Another"](https://ahrefs.com/blog/why-chatgpt-cites-pages/) — analyse de 1.4 million de prompts ChatGPT et des sources citées
+- **Generative Engine Optimization（GEO）とは、ChatGPT、Perplexity、Gemini、ClaudeなどのAI検索エンジンが引用できるようにコンテンツを構造化する取り組みです。従来のSEOを置き換えるのではなく土台にします。順位は見つけてもらうために、明確な回答は引用されるために役立ちます。**
+- **Generative Engine Optimization（GEO）とは、AI検索エンジン（ChatGPT、Perplexity、Gemini、Claude）が回答を合成する際にコンテンツを引用するよう、構造を整える取り組みです。Googleの青いリンクの中で上位表示を目指す従来のSEOの目標に加えて、AIが1回の回答で引用する2～7件のソースに名前が挙がることを目指します。**\n\nGEOは従来のSEOを置き換えるものではなく、2つ目の最適化レイヤーを加えるものです。AIプラットフォームがウェブサイトに送るトラフィックはいまだ全体の1%未満（SE Rankingの2026年データでは
+- 2026-12-19（Google Search Central、OpenAI、Anthropic、Perplexityのクローラー文書、SE Ranking（2026年6月）、WebFX（2026年3月）に照らして確認）
+- SEOとAI：GEOでChatGPTに引用される方法（2026）
+- クエリファンアウトとは？どのプロンプトを狙うべきか
+- SEO（検索エンジン最適化）は、GoogleやBingなど従来の検索結果でページを上位表示させる取り組みで、ユーザーは青いリンクの一覧から選びます。GEO（Generative Engine Optimization）は、ChatGPT、Perplexity、Gemini、ClaudeなどのAIが生成する回答の中でコンテンツが引用されることを目指す取り組みで、ユーザーは選択肢の一覧ではなく、合成された1つの回答を受け取ります。両方が必要です。Googleは、AI OverviewsとAIモードに表示されるには、生成AI機能からの除外を設定していないサイトで、ページがインデックスされ、スニペット
+- はい。従来のSEOはGEOの代替ではなく土台です。Googleは、AI OverviewsとAIモードに表示されるにはページがインデックスされ、スニペットの表示対象であること、そしてサイトが生成AI機能の対象（Search Consoleの初期設定）であることが必要で、それ以外の技術要件はないと述べています。そのため、クロール可能性、インデックス、コンテンツの質が最優先です。従来の順位を押し上げるE-E-A-T（経験、専門性、権威性、信頼性）のシグナルは、AIに引用される可能性も高めます。2つの分野は基本要件を共有しており、GEOは回答ファースト構造、エンティティ密度、スキーママークアップを追
+- クエリファンアウトとは、AI検索が1つの質問に対して関連する複数の検索を実行し、その結果から回答を組み立てる仕組みです。GoogleはAI OverviewsとAIモードについて、雑草だらけの芝生の質問から除草剤や予防の検索が行われる例を説明しています。派生する質問は1本の充実したページで扱ってください。検索結果の操作を狙った言い回しごとの薄いページは、Googleのスパムポリシーに違反する可能性があります。
+- 根拠のある質問から始めます。Search Consoleの質問形式のクエリ、営業やサポートに寄せられる質問、Bing Webmaster Toolsのグラウンディングクエリです。絞った質問をChatGPT、Perplexity、Googleに投げて挙がる出典を記録し、競合が引用されて自社ページがされていない質問から着手します。回答は毎回変わるため、一覧はサンプルとして扱ってください。
+- GoogleのAI回答に自分のサイトを出さないようにできますか？
+- できます。Search Consoleには検索の生成AI機能を制御する設定があります。除外すると、サイトのリンクとコンテンツはAI Overviews、AIモード、DiscoverのAI機能から外れ、そこからのトラフィックもなくなります。Googleは、この設定は検索の他の部分の順位シグナルではないと述べています。AIモデルの学習は制御できず、それはGoogle-Extendedの役割です。反映には数日かかることがあります。
+- スキーママークアップは機械によるページの解析を助けますが、GoogleはAI OverviewsとAIモードに特別なスキーマは不要としており、2025年の調査ではスキーマだけでは引用が一貫して増えないことも示されています
+- AI OverviewsとAIモードには、Search Consoleで除外していないサイトの、インデックスされスニペット表示対象のページが必要です。従来のSEOの基本が入口であることに変わりはありません
+- Googleは、AI OverviewsとAIモードに表示されるには、Search Consoleで除外していないサイトで、ページがインデックスされ、スニペットの表示対象であることが必要だと述べています。そのため、クロール可能性、インデックス、コンテンツの質は、GoogleでのGEOの可視性を得るための入口であり、省略できません。
+- **検索の生成AIコントロール** — サイトをAI Overviews、AIモード、DiscoverのAI機能の対象から外せるSearch Consoleの設定です。初期状態は対象です。Googleは、この設定は検索の他の部分の順位シグナルではなく、AIモデルの学習は対象外（学習はGoogle-Extendedで制御）だと述べています
+- 「強力な」「シームレスな」「革新的な」「業界をリードする」といった曖昧な宣伝文句には、AIが引用できる中身がありません。具体的な事実を使ってください。正確な数値、固有名詞、測定可能な主張です。裏付けを示せない主張は載せないでください。
+- **回答を先に** — すべてのセクションの1文目に直接の答えを置きます。取得された一節は、冒頭に答えがあるほうが引用しやすくなります。これは、書き言葉に応用した[プロンプトエンジニアリング](/ja/prompt-engineering/what-is-prompt-engineering)の中核原則です
+- **エンティティ密度** — 記事1本につき5～7件の固有名詞（製品名、企業名、技術用語、研究者名）を関連する箇所で挙げ、各一節が何の話か明確にします。件数は経験則で、目標値を公表しているプロバイダーはありません
+- **曖昧な主張より具体的な事実** — 正確な数値、日付、出典名は引用の材料になります。「業界をリードするソリューション」や「強力なツール」といった表現はなりません
+- **構造化された書式** — 表や箇条書きは読み取りやすく、引用もしやすい形式です。ただしGoogleは、AI機能に特別な書式やコンテンツの分割は不要だと述べています
+- PromptQuorumは、1つのプロンプトを最大25のAIモデルに同時に送信します。GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）、Gemini 3.1 Pro（Google DeepMind）のほか、Ollama経由のローカルモデルも含まれ、すべての回答を並べて比較できる形で返します。
+- 固有名詞が4つ、具体的な数値が1つ（25）、検証できる機能が1つ（並べての比較）あります。AIエンジンにとって、抽出して出典を示せる具体的な材料になります。PromptQuorumには9つのプロンプトフレームワーク（CO-STAR、CRAFT、RISEN、SPECS、TRACE、ほか4つ）が組み込まれており、これらのGEO要件を満たすコンテンツ構造をアプリ内で直接整えられます。
+- クエリファンアウトとは？どのプロンプトを狙うべきか
+- **クエリファンアウトとは、AI検索が1つの質問に対して関連する複数の検索を実行してから回答する仕組みです。実際に聞かれていると確認できる質問を選び、言い回しごとではなく1本の充実したページで答えます。**
+- AI OverviewsとAIモードに関するGoogleのガイドでは、雑草だらけの芝生の直し方を尋ねると、除草剤、薬剤を使わない除草、予防法といった追加の検索が行われる例が示されています。同じガイドは、主に検索結果を操作する目的で言い回しごとに別ページを作ることは、大量生成コンテンツの不正使用に関するスパムポリシー違反だと注意しています。
+- **Search Console** — 検索パフォーマンスレポートで質問形式のクエリを探します。すでに自社ページが表示されている質問です
+- **営業とサポート** — 購入前や困ったときに顧客が尋ねることを書き留めます
+- **Bing Webmaster Tools** — 「AI Performance」レポートには、引用されたコンテンツの取得に使われたグラウンディングクエリの一部が表示されます
+- **試す** — 絞り込んだ質問を各アシスタントに投げ、挙がった出典を記録し、競合が引用されて自社がされていない質問から着手します
+- Googleのガイドによると、AI機能は検索の主要なランキングシステムを土台にしています。ページがインデックスされスニペットの表示対象であること、サイトがSearch Consoleで生成AI機能の対象（初期設定）であることが必要で、特別なマークアップやAI向けファイルは不要です。Ahrefsは140万件のChatGPTプロンプトを分析し、引用されたURLの88%が一般の検索結果から来ていたと報告しました。順位対策は出発点であり、引用の保証ではありません。
+- 他者が自社について発信する内容も影響します。Googleは、AI機能がブログ、動画、フォーラムで語られる製品やサービスの情報を表示することがあり、不自然な言及を集めても思うほど役立たないと述べています。
+- 日本では、経済産業省と総務省が2024年4月に「AI事業者ガイドライン」を公表しました。AIの開発・提供・利用を行う事業者向けの指針であり、順位や引用のルールではありません。日本の読者向けには、日本語のプロンプトで、読者が使うアシスタントを使ってテストしてください。
+- 欧州の企業は、AIの利用をEU AI Actに照らして確認する必要があります。同法は特定のAIシステムの提供者と導入者に透明性の義務を課し、特定の操作的・欺瞞的な行為を禁じますが、AIの回答がどのページを引用するかは定めていません。Mistral AI（フランス）は独自のアシスタントを提供しているため、対象読者が使うならテストに加えてください。
+- 欧州、中国、日本では、AIの透明性や表示に関する規制や指針が異なります。ここで挙げたものは、引用される方法を定めるものではありません。GEOは市場ごとに現地語のプロンプトでテストし、法的義務は別に確認してください。
+- **Bing Webmaster Tools** — 「AI Performance」レポート（2026年からパブリックプレビュー）は、Microsoft CopilotやBingのAI要約で自社ページが出典として引用された回数と、グラウンディングクエリの例を示します
+- 文章での説明は、可能な限り箇条書きに変換します。比較には表を使います。段落は最大でも2～3文にとどめます。各セクションは答えから始め、その一節だけを引用されても意味が通るようにします。
+- SEO（検索エンジン最適化）は、GoogleやBingなど従来の検索結果でページを上位表示させる取り組みで、ユーザーは青いリンクの一覧から選びます。GEO（Generative Engine Optimization）は、ChatGPT、Perplexity、Gemini、ClaudeなどのAIが生成する回答の中でコンテンツが引用されることを目指す取り組みで、ユーザーは選択肢の一覧ではなく、合成された1つの回答を受け取ります。両方が必要です。Googleは、AI OverviewsとAIモードに表示されるには、生成AI機能からの除外を設定していないサイトで、ページがインデックスされ、スニペット
+- はい。従来のSEOはGEOの代替ではなく土台です。Googleは、AI OverviewsとAIモードに表示されるにはページがインデックスされ、スニペットの表示対象であること、そしてサイトが生成AI機能の対象（Search Consoleの初期設定）であることが必要で、それ以外の技術要件はないと述べています。そのため、クロール可能性、インデックス、コンテンツの質が最優先です。従来の順位を押し上げるE-E-A-T（経験、専門性、権威性、信頼性）のシグナルは、AIに引用される可能性も高めます。2つの分野は基本要件を共有しており、GEOは回答ファースト構造、エンティティ密度、スキーママークアップを追
+- クエリファンアウトとは、AI検索が1つの質問に対して関連する複数の検索を実行し、その結果から回答を組み立てる仕組みです。GoogleはAI OverviewsとAIモードについて、雑草だらけの芝生の質問から除草剤や予防の検索が行われる例を説明しています。派生する質問は1本の充実したページで扱ってください。検索結果の操作を狙った言い回しごとの薄いページは、Googleのスパムポリシーに違反する可能性があります。
+- 根拠のある質問から始めます。Search Consoleの質問形式のクエリ、営業やサポートに寄せられる質問、Bing Webmaster Toolsのグラウンディングクエリです。絞った質問をChatGPT、Perplexity、Googleに投げて挙がる出典を記録し、競合が引用されて自社ページがされていない質問から着手します。回答は毎回変わるため、一覧はサンプルとして扱ってください。
+- GoogleのAI回答に自分のサイトを出さないようにできますか？
+- できます。Search Consoleには検索の生成AI機能を制御する設定があります。除外すると、サイトのリンクとコンテンツはAI Overviews、AIモード、DiscoverのAI機能から外れ、そこからのトラフィックもなくなります。Googleは、この設定は検索の他の部分の順位シグナルではないと述べています。AIモデルの学習は制御できず、それはGoogle-Extendedの役割です。反映には数日かかることがあります。
+- [Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — AI OverviewsとAIモードの表示条件、クエリファンアウト、構造化データ、機械可読ファイル
+- [Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — 生成AI機能へのサイトの掲載と除外の方法
+- [Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — CopilotとBingでの引用回数とグラウンディングクエリ
+- [Ahrefs, 2026. "Why ChatGPT Cites One Page Over Another"](https://ahrefs.com/blog/why-chatgpt-cites-pages/) — 140万件のChatGPTプロンプトと引用元の分析
+- **生成式引擎优化（GEO）是通过结构化内容，让ChatGPT、Perplexity、Gemini、Claude等AI搜索引擎能够引用你的内容。它建立在传统SEO之上，而不是取而代之：排名帮助你被找到，清晰的回答帮助你被引用。**
+- **生成式引擎优化（GEO）是通过结构化内容，让AI搜索引擎（ChatGPT、Perplexity、Gemini、Claude）在合成回答时引用你的做法。它在传统SEO“在Google蓝色链接中排名”的目标之外，增加了第二个目标：成为AI每次回答所引用的2-7个来源之一。**\n\nGEO不会取代传统SEO，而是在其之上增加第二层优化。目前AI平台带给网站的流量仍不足1%（SE Ranking 2026年数据为0.32%），但两年内增长了796%（WebFX）。
+- 2026-12-19，对照Google Search Central、OpenAI、Anthropic和Perplexity的爬虫文档、SE Ranking（2026年6月）以及WebFX（2026年3月）核对
+- SEO遇上AI：让ChatGPT引用你的内容（2026）
+- 什么是查询扇出（query fan-out），应瞄准哪些提示？
+- SEO（搜索引擎优化）的目标是让页面在Google、Bing等传统搜索结果中排名靠前，用户从一串蓝色链接中自行选择。GEO（生成式引擎优化）的目标是让你的内容被ChatGPT、Perplexity、Gemini和Claude生成的回答引用，用户得到的是一个合成回答，而不是一份选项列表。两者缺一不可：Google表示，要出现在AI Overviews和AI Mode中，页面必须被收录并有资格显示摘要，且网站没有退出其生成式AI功能，因此传统SEO基础仍然是入场券。
+- 重要——传统SEO是GEO的基础，而不是替代选项。Google表示，页面必须被收录并有资格显示摘要，网站须包含在生成式AI功能中（Search Console默认设置），才能出现在AI Overviews和AI Mode中，此外没有其他技术要求，所以可爬取性、收录和内容质量是第一位的。提升传统排名的E-E-A-T（经验、专业性、权威性、可信度）信号，同样会提高被AI引用的概率。两者的基础要求相同，区别在于GEO额外增加了回答优先结构、实体密度和结构化数据这几层。
+- 查询扇出指AI搜索针对一个问题同时发起多个相关搜索，再根据结果组织回答。Google在AI Overviews和AI Mode中就是这样描述的：询问长满杂草的草坪，可能触发关于除草剂或预防的搜索。请用一个扎实的页面覆盖这些子问题；为操纵结果而给每种问法建单薄页面，可能违反Google的垃圾内容政策。
+- 从有依据的问题开始：Search Console中的问句查询、客户向销售或客服提出的问题，以及Bing Webmaster Tools中的grounding查询。把精选问题放到ChatGPT、Perplexity和Google中测试，记录被点名的来源，先处理竞争对手被引用而你的页面没有的问题。回答每次都可能不同，清单只是样本。
+- 可以。Search Console提供搜索生成式AI功能的控制项。排除网站后，其链接和内容会从AI Overviews、AI Mode以及Discover的AI功能中移除，也就不再从这些位置获得流量。Google表示该设置不是搜索其他部分的排名信号。它不控制AI模型训练，训练由Google-Extended控制。更改可能需要几天生效。
+- 结构化数据有助于机器解析页面，但Google表示AI Overviews和AI Mode不需要特殊的结构化数据，2025年的一项研究也发现，仅靠结构化数据并不能稳定提升引用
+- 出现在AI Overviews和AI Mode需要页面被收录并有资格显示摘要，且网站未在Search Console中退出——传统SEO基础仍是入场券
+- Google表示，要出现在AI Overviews和AI Mode中，页面须被收录并有资格显示摘要，且网站未在Search Console中退出。因此，可爬取性、收录和内容质量是在Google上获得GEO可见度的入场券，而非可选项。
+- **搜索生成式AI控制项**——Search Console中的一项设置，可让网站退出AI Overviews、AI Mode以及Discover中的AI功能。网站默认包含在内；Google表示该设置不是搜索其他部分的排名信号，也不涉及AI模型训练（训练由Google-Extended控制）
+- “强大”“无缝”“革命性”“领先”这类空泛的营销用语没有可供AI引用的内容。请使用具体事实：确切数字、明确的实体、可衡量的论断。给不出来源的论断，就不要写。
+- **回答优先**——每个小节的第一句就给出直接答案；被检索到的段落如果以答案开头，就更容易被引用。这正是[提示工程](/zh/prompt-engineering/what-is-prompt-engineering)的核心原则在书面内容上的应用
+- **实体密度**——每篇文章提及5-7个明确的实体（产品名、公司名、技术术语、研究者姓名），在相关处提及，让每个段落指向明确。这个数量只是经验值，没有服务商公布过目标数字
+- **具体事实胜过空泛论断**——确切的数字、日期和有名称的来源能提供可引用的内容；“领先的解决方案”“强大的工具”之类的说法则不能
+- **结构化格式**——表格和项目符号列表便于浏览和引用；Google表示其AI功能不要求特殊格式或内容切块
+- PromptQuorum可将一个提示同时发送给最多25个AI模型——包括GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）、Gemini 3.1 Pro（Google DeepMind）以及通过Ollama运行的本地模型——并把所有回答并排返回，方便对比。
+- 四个明确的实体、一个具体数字（25）、一项可验证的功能（并排对比）。这给了AI引擎可提取并标注来源的具体内容。PromptQuorum内置9种提示框架（CO-STAR、CRAFT、RISEN、SPECS、TRACE等），可直接在应用内帮助你构建满足这些GEO要求的内容。
+- 什么是查询扇出（query fan-out），应瞄准哪些提示？
+- **查询扇出指AI搜索在回答一个问题前，会同时发起多个相关搜索。请瞄准有证据表明用户确实在问的问题，并用一个扎实的页面回答，而不是每种问法各建一页。**
+- Google关于AI Overviews和AI Mode的指南举了一个例子：询问如何整治长满杂草的草坪，可能触发关于除草剂、不用化学品除草以及预防杂草的更多搜索。同一指南提醒，主要为操纵结果而给每种问法单独建页面，违反其大规模内容滥用的垃圾内容政策。
+- **Search Console**——在“效果”报告中查找问句形式的查询，你的页面已经出现在这些搜索里
+- **销售与客服**——记录客户购买前或遇到困难时提出的问题
+- **Bing Webmaster Tools**——“AI Performance”报告列出部分grounding查询，即检索到被引用内容所用的短语
+- **然后测试**——把精选问题逐一问各个AI助手，记录被点名的来源，从竞争对手被引用而你没有的问题入手
+- Google的指南指出，其AI功能以搜索的核心排名系统为基础：页面须被收录并有资格显示摘要，网站须在Search Console中包含于生成式AI功能（默认）。不需要特殊标记或AI专用文件。Ahrefs分析140万条ChatGPT提示后发现，被引用网址中有88%来自其常规搜索结果。因此做好排名是起点，并不保证被引用。
+- 他人发布的关于你的内容同样重要：Google指出，其AI功能可能展示博客、视频和论坛对产品与服务的评价，而刻意制造不真实的提及，作用没有想象中大。
+- 欧洲企业应对照欧盟《AI法案》检查自身的AI使用。该法案对特定AI系统的提供者和部署者规定了透明度义务，并禁止特定的操纵或欺骗做法，但并不规定AI回答引用哪些页面。Mistral AI（法国）提供自有AI助手，如果你的受众使用它，请纳入测试。
+- 日本经济产业省（METI）与总务省（MIC）于2024年4月发布《AI事业者指南》，面向开发、提供或使用AI的组织。它不是排名或引用规则；面向日本受众时，请用日语提示在他们使用的助手中测试。
+- 欧洲、中国和日本在AI透明度与内容标识方面的规定和指引各不相同，这里提到的任何一项都没有规定如何才能被引用。请本地化GEO工作：用各市场的语言测试提示，并单独核查法律义务。
+- **Bing Webmaster Tools**——“AI Performance”报告（2026年起公开预览）显示你的页面在Microsoft Copilot和Bing的AI摘要中作为来源被引用的次数，并附部分grounding查询
+- 尽可能把描述性文字改成项目符号列表。对比内容用表格。每段最多2-3句。每个小节以答案开头，让段落单独被引用时仍能看懂。
+- SEO（搜索引擎优化）的目标是让页面在Google、Bing等传统搜索结果中排名靠前，用户从一串蓝色链接中自行选择。GEO（生成式引擎优化）的目标是让你的内容被ChatGPT、Perplexity、Gemini和Claude生成的回答引用，用户得到的是一个合成回答，而不是一份选项列表。两者缺一不可：Google表示，要出现在AI Overviews和AI Mode中，页面必须被收录并有资格显示摘要，且网站没有退出其生成式AI功能，因此传统SEO基础仍然是入场券。
+- 重要——传统SEO是GEO的基础，而不是替代选项。Google表示，页面必须被收录并有资格显示摘要，网站须包含在生成式AI功能中（Search Console默认设置），才能出现在AI Overviews和AI Mode中，此外没有其他技术要求，所以可爬取性、收录和内容质量是第一位的。提升传统排名的E-E-A-T（经验、专业性、权威性、可信度）信号，同样会提高被AI引用的概率。两者的基础要求相同，区别在于GEO额外增加了回答优先结构、实体密度和结构化数据这几层。
+- 查询扇出指AI搜索针对一个问题同时发起多个相关搜索，再根据结果组织回答。Google在AI Overviews和AI Mode中就是这样描述的：询问长满杂草的草坪，可能触发关于除草剂或预防的搜索。请用一个扎实的页面覆盖这些子问题；为操纵结果而给每种问法建单薄页面，可能违反Google的垃圾内容政策。
+- 从有依据的问题开始：Search Console中的问句查询、客户向销售或客服提出的问题，以及Bing Webmaster Tools中的grounding查询。把精选问题放到ChatGPT、Perplexity和Google中测试，记录被点名的来源，先处理竞争对手被引用而你的页面没有的问题。回答每次都可能不同，清单只是样本。
+- 可以。Search Console提供搜索生成式AI功能的控制项。排除网站后，其链接和内容会从AI Overviews、AI Mode以及Discover的AI功能中移除，也就不再从这些位置获得流量。Google表示该设置不是搜索其他部分的排名信号。它不控制AI模型训练，训练由Google-Extended控制。更改可能需要几天生效。
+- [Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)——AI Overviews和AI Mode的收录资格、查询扇出、结构化数据与机器可读文件
+- [Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en)——如何让网站加入或退出生成式AI功能
+- [Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview)——Copilot和Bing中的引用次数与grounding查询
+- [Ahrefs, 2026. "Why ChatGPT Cites One Page Over Another"](https://ahrefs.com/blog/why-chatgpt-cites-pages/)——对140万条ChatGPT提示及其引用来源的分析
+- SEO와 AI의 만남: GEO가 기존 방식에 더하는 것
+- **생성형 엔진 최적화(GEO)는 ChatGPT, Perplexity, Gemini, Claude 같은 AI 검색 엔진이 인용할 수 있도록 콘텐츠를 구조화하는 기법입니다. 기존 SEO를 대체하지 않고 그 위에 쌓습니다. 순위는 발견되는 데, 명확한 답변은 인용되는 데 도움이 됩니다.**
+- **생성형 엔진 최적화(GEO)란 AI 검색 엔진(ChatGPT, Perplexity, Gemini, Claude)이 답변을 합성할 때 해당 콘텐츠를 인용하도록 구조화하는 기법입니다. Google의 파란색 링크 중 상위에 노출되는 기존 SEO 목표에, AI가 답변마다 인용하는 2~7개 출처 안에 이름이 오르는 두 번째 목표를 더합니다.**\n\nGEO는 기존 SEO를 대체하지 않고, 두 번째 최적화 레이어를 추가합니다. AI 플랫폼이 웹사이트로 보내는 트래픽은 아직 1% 미만(SE Ranking의 2026년 데이터 기준 0.32%)
+- 2026-12-19, Google Search Central·OpenAI·Anthropic·Perplexity 크롤러 문서, SE Ranking(2026년 6월), WebFX(2026년 3월) 기준
+- AI 검색 최적화(GEO) 방법: ChatGPT·Perplexity·Gemini가 인용하는 사이트의 답변 우선 구조, AI 크롤러 설정, 타기팅할 질문과 인용 추적.
+- 쿼리 팬아웃이란 무엇이며 어떤 질문(프롬프트)을 타기팅해야 하는가?
+- SEO와 AI의 만남: GEO가 기존 방식에 더하는 것
+- SEO(검색 엔진 최적화)는 사용자가 파란색 링크 목록에서 선택하는 Google·Bing 같은 전통적인 검색 엔진 결과에서 페이지 순위를 높이는 데 집중합니다. GEO(생성형 엔진 최적화)는 ChatGPT·Perplexity·Gemini·Claude의 AI 생성 답변 안에서 콘텐츠가 인용되도록 하는 데 집중합니다. 사용자는 선택지 목록 대신 하나의 통합 답변을 받습니다. 두 가지 모두 필요합니다. Google은 AI Overviews와 AI Mode에 표시되려면 생성형 AI 기능에서 제외하지 않은 사이트의 페이지가 색인되어 있고 스
+- 그렇습니다. 기존 SEO는 GEO의 대안이 아니라 토대입니다. Google은 AI Overviews와 AI Mode에 표시되려면 페이지가 색인되어 있고 스니펫을 표시할 수 있어야 하며 사이트가 생성형 AI 기능에 포함되어 있어야 하고(Search Console 기본값) 그 밖의 기술 요건은 없다고 밝히고 있으므로, 크롤링 가능성·색인·콘텐츠 품질이 우선입니다. 기존 순위를 높이는 E-E-A-T(경험·전문성·권위성·신뢰성) 신호는 AI 인용 확률도 강화합니다. 두 분야는 기초 요건을 공유하며, 차이점은 GEO가 답변 우선 구조·엔티티
+- 쿼리 팬아웃은 AI 검색이 하나의 질문에 대해 관련 검색 여러 개를 실행하고 그 결과로 답변을 구성하는 방식입니다. Google은 AI Overviews와 AI Mode에 대해, 잡초가 무성한 잔디에 관한 질문이 제초제나 예방법 검색으로 이어지는 예를 설명합니다. 하위 질문은 충실한 한 페이지에서 다루십시오. 결과를 조작하려고 표현마다 만든 빈약한 페이지는 Google 스팸 정책에 위반될 수 있습니다.
+- 근거가 있는 질문부터 시작하십시오. Search Console의 질문형 검색어, 영업·고객지원에 들어오는 질문, Bing Webmaster Tools의 그라운딩 쿼리입니다. 추린 질문을 ChatGPT, Perplexity, Google에 입력해 언급되는 출처를 기록하고, 경쟁사는 인용되는데 내 페이지는 빠지는 질문부터 손보십시오. 답변은 실행마다 달라지므로 목록은 표본으로 보십시오.
+- Google의 AI 답변에서 내 사이트를 제외할 수 있습니까?
+- 가능합니다. Search Console에는 검색 생성형 AI 기능을 제어하는 설정이 있습니다. 사이트를 제외하면 링크와 콘텐츠가 AI Overviews, AI Mode, Discover의 AI 기능에서 빠지며 그곳에서 오는 트래픽도 없어집니다. Google은 이 설정이 검색의 다른 영역에서 순위 신호가 아니라고 밝힙니다. AI 모델 학습은 제어하지 않으며 그 역할은 Google-Extended입니다. 반영에는 며칠이 걸릴 수 있습니다.
+- 스키마 마크업은 기계가 페이지를 파싱하는 데 도움이 되지만, Google은 AI Overviews와 AI Mode에 특별한 스키마가 필요하지 않다고 밝히고 있으며, 2025년의 한 연구에서는 스키마만으로는 인용이 일관되게 늘지 않았습니다
+- AI Overviews와 AI Mode에 표시되려면 Search Console에서 제외하지 않은 사이트의 색인되고 스니펫 표시가 가능한 페이지가 필요합니다. 기존 SEO의 기본기가 여전히 입장권입니다
+- Google은 AI Overviews와 AI Mode에 표시되려면 Search Console에서 제외하지 않은 사이트의 페이지가 색인되어 있고 스니펫을 표시할 수 있어야 한다고 밝히고 있습니다. 따라서 크롤링 가능성·색인·콘텐츠 품질은 Google에서 GEO 가시성을 얻기 위한 입장권이며 선택 사항이 아닙니다.
+- **검색 생성형 AI 제어** — 사이트를 AI Overviews, AI Mode, Discover의 AI 기능에서 제외할 수 있는 Search Console 설정입니다. 기본값은 포함입니다. Google은 이 설정이 검색의 다른 영역에서 순위 신호가 아니며 AI 모델 학습은 다루지 않는다고(학습은 Google-Extended) 밝히고 있습니다
+- "강력한", "원활한", "혁신적인", "선도적인" 같은 모호한 마케팅 표현에는 AI가 인용할 내용이 없습니다. 정확한 수치·명명된 엔티티·측정 가능한 주장 등 구체적인 사실을 사용하십시오. 출처를 댈 수 없는 주장은 빼십시오.
+- **답변 우선** — 모든 섹션의 첫 문장에 직접 답변을 두십시오. 검색된 구절은 답으로 시작할 때 인용하기가 더 쉽습니다. 이것이 글쓰기에 적용된 [프롬프트 엔지니어링](/ko/prompt-engineering/what-is-prompt-engineering)의 핵심 원칙입니다
+- **엔티티 밀도** — 글 하나당 5~7개의 명명된 엔티티(제품명·회사명·기술 용어·연구자명)를 관련 있는 곳에서 언급해 각 구절의 의미를 분명히 하십시오. 이 개수는 경험칙이며, 목표 수치를 공개한 제공업체는 없습니다
+- **모호한 주장 대신 구체적인 사실** — 정확한 수치·날짜·명명된 출처는 인용할 거리를 주지만, "선도적인 솔루션"이나 "강력한 도구" 같은 표현은 그렇지 않습니다
+- **구조화된 서식** — 표와 글머리 기호 목록은 훑어보고 인용하기 쉽습니다. 다만 Google은 AI 기능에 특별한 서식이나 콘텐츠 분할이 필요하지 않다고 밝히고 있습니다
+- PromptQuorum은 하나의 프롬프트를 GPT-5.6(OpenAI)·Claude Opus 5(Anthropic)·Gemini 3.1 Pro(Google DeepMind), 그리고 Ollama를 통한 로컬 모델을 포함해 최대 25개의 AI 모델에 동시에 전송하고, 모든 응답을 나란히 반환하여 비교할 수 있게 합니다.
+- 명명된 엔티티 4개, 구체적인 숫자 1개(25), 검증 가능한 기능 1개(나란히 비교)가 들어 있습니다. AI 엔진이 추출해 출처로 표기할 수 있는 구체적인 재료가 됩니다. PromptQuorum에는 이러한 GEO 요건에 맞게 콘텐츠를 구성하도록 앱 안에서 바로 도와주는 9개의 내장 프롬프트 프레임워크(CO-STAR·CRAFT·RISEN·SPECS·TRACE 외 4개)가 포함되어 있습니다.
+- 쿼리 팬아웃이란 무엇이며 어떤 질문(프롬프트)을 타기팅해야 하는가?
+- **쿼리 팬아웃은 AI 검색이 하나의 질문에 답하기 전에 관련 검색 여러 개를 실행하는 방식입니다. 실제로 사람들이 묻는다는 근거가 있는 질문을 고르고, 표현마다 페이지를 만들지 말고 충실한 한 페이지에서 답하십시오.**
+- AI Overviews와 AI Mode에 관한 Google 가이드는 예를 듭니다. 잡초가 무성한 잔디를 고치는 방법을 물으면 제초제, 화학약품 없는 제거, 예방법에 대한 추가 검색이 일어날 수 있습니다. 같은 가이드는 주로 검색 결과를 조작하려고 표현마다 별도 페이지를 만드는 것은 대규모 콘텐츠 악용에 관한 스팸 정책 위반이라고 경고합니다.
+- **Search Console** — 실적 보고서에서 질문 형태의 검색어를 찾으십시오. 이미 페이지가 노출되는 질문입니다
+- **영업·고객지원** — 고객이 구매 전이나 막혔을 때 묻는 내용을 기록하십시오
+- **Bing Webmaster Tools** — AI Performance 보고서에서 인용된 콘텐츠를 가져오는 데 쓰인 그라운딩 쿼리 표본을 볼 수 있습니다
+- **그다음 테스트** — 추린 질문을 각 AI 어시스턴트에 입력해 언급되는 출처를 기록하고, 경쟁사는 인용되는데 내 페이지는 빠지는 질문부터 시작하십시오
+- Google 가이드에 따르면 AI 기능은 검색의 핵심 순위 시스템에 기반합니다. 페이지가 색인되어 스니펫을 표시할 수 있어야 하고, 사이트가 Search Console에서 생성형 AI 기능에 포함되어 있어야 합니다(기본값). 특별한 마크업이나 AI용 파일은 필요 없습니다. Ahrefs는 ChatGPT 프롬프트 140만 개를 분석해 인용된 URL의 88%가 일반 검색 결과에서 왔다고 보고했습니다. 순위 작업은 출발점일 뿐 인용을 보장하지 않습니다.
+- 다른 곳에서 나에 대해 게시한 내용도 중요합니다. Google은 AI 기능이 블로그, 동영상, 포럼에서 제품과 서비스에 대해 하는 말을 보여 줄 수 있으며, 진정성 없는 언급을 만드는 것은 생각만큼 도움이 되지 않는다고 밝힙니다.
+- 유럽 기업은 EU AI Act에 비추어 AI 사용을 점검해야 합니다. 이 법은 특정 AI 시스템의 제공자와 배포자에게 투명성 의무를 부과하고 특정 조작·기만 관행을 금지하지만, AI 답변이 어떤 페이지를 인용할지는 정하지 않습니다. Mistral AI(프랑스)는 자체 어시스턴트를 제공하므로, 대상 고객이 쓴다면 테스트에 포함하십시오.
+- 일본 경제산업성(METI)과 총무성(MIC)은 2024년 4월 AI 사업자 가이드라인(AI Guidelines for Business)을 발표했습니다. AI를 개발·제공·이용하는 조직을 위한 지침이며 순위나 인용 규칙이 아닙니다. 일본 독자를 대상으로 한다면 그들이 쓰는 어시스턴트에서 일본어 프롬프트로 테스트하십시오.
+- 유럽·중국·일본은 AI 투명성과 표시에 관한 규정과 지침이 서로 다릅니다. 여기서 언급한 어느 것도 인용받는 방법을 정하지 않습니다. GEO는 시장별 언어로 프롬프트를 테스트해 현지화하고, 법적 의무는 따로 확인하십시오.
+- **Bing Webmaster Tools** — AI Performance 보고서(2026년부터 공개 프리뷰)는 Microsoft Copilot과 Bing의 AI 요약에서 내 페이지가 출처로 인용된 횟수와 그라운딩 쿼리 표본을 보여 줍니다
+- 가능하면 산문 설명을 글머리 기호 목록으로 바꾸십시오. 비교에는 표를 사용하십시오. 단락은 최대 2~3문장으로 유지하십시오. 각 섹션을 답으로 시작해, 그 구절만 인용돼도 뜻이 통하게 하십시오.
+- SEO(검색 엔진 최적화)는 사용자가 파란색 링크 목록에서 선택하는 Google·Bing 같은 전통적인 검색 엔진 결과에서 페이지 순위를 높이는 데 집중합니다. GEO(생성형 엔진 최적화)는 ChatGPT·Perplexity·Gemini·Claude의 AI 생성 답변 안에서 콘텐츠가 인용되도록 하는 데 집중합니다. 사용자는 선택지 목록 대신 하나의 통합 답변을 받습니다. 두 가지 모두 필요합니다. Google은 AI Overviews와 AI Mode에 표시되려면 생성형 AI 기능에서 제외하지 않은 사이트의 페이지가 색인되어 있고 스
+- 그렇습니다. 기존 SEO는 GEO의 대안이 아니라 토대입니다. Google은 AI Overviews와 AI Mode에 표시되려면 페이지가 색인되어 있고 스니펫을 표시할 수 있어야 하며 사이트가 생성형 AI 기능에 포함되어 있어야 하고(Search Console 기본값) 그 밖의 기술 요건은 없다고 밝히고 있으므로, 크롤링 가능성·색인·콘텐츠 품질이 우선입니다. 기존 순위를 높이는 E-E-A-T(경험·전문성·권위성·신뢰성) 신호는 AI 인용 확률도 강화합니다. 두 분야는 기초 요건을 공유하며, 차이점은 GEO가 답변 우선 구조·엔티티
+- 쿼리 팬아웃은 AI 검색이 하나의 질문에 대해 관련 검색 여러 개를 실행하고 그 결과로 답변을 구성하는 방식입니다. Google은 AI Overviews와 AI Mode에 대해, 잡초가 무성한 잔디에 관한 질문이 제초제나 예방법 검색으로 이어지는 예를 설명합니다. 하위 질문은 충실한 한 페이지에서 다루십시오. 결과를 조작하려고 표현마다 만든 빈약한 페이지는 Google 스팸 정책에 위반될 수 있습니다.
+- 근거가 있는 질문부터 시작하십시오. Search Console의 질문형 검색어, 영업·고객지원에 들어오는 질문, Bing Webmaster Tools의 그라운딩 쿼리입니다. 추린 질문을 ChatGPT, Perplexity, Google에 입력해 언급되는 출처를 기록하고, 경쟁사는 인용되는데 내 페이지는 빠지는 질문부터 손보십시오. 답변은 실행마다 달라지므로 목록은 표본으로 보십시오.
+- Google의 AI 답변에서 내 사이트를 제외할 수 있습니까?
+- 가능합니다. Search Console에는 검색 생성형 AI 기능을 제어하는 설정이 있습니다. 사이트를 제외하면 링크와 콘텐츠가 AI Overviews, AI Mode, Discover의 AI 기능에서 빠지며 그곳에서 오는 트래픽도 없어집니다. Google은 이 설정이 검색의 다른 영역에서 순위 신호가 아니라고 밝힙니다. AI 모델 학습은 제어하지 않으며 그 역할은 Google-Extended입니다. 반영에는 며칠이 걸릴 수 있습니다.
+- [Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — AI Overviews와 AI Mode의 표시 자격, 쿼리 팬아웃, 구조화 데이터, 기계 판독용 파일
+- [Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — 생성형 AI 기능에 사이트를 포함하거나 제외하는 방법
+- [Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — Copilot과 Bing의 인용 횟수와 그라운딩 쿼리
+- [Ahrefs, 2026. "Why ChatGPT Cites One Page Over Another"](https://ahrefs.com/blog/why-chatgpt-cites-pages/) — ChatGPT 프롬프트 140만 개와 인용 출처 분석
