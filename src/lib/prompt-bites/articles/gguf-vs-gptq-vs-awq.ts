@@ -114,7 +114,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'speed',
         title: 'Speed and Quality Depend on the Kernel, Not Only the Format',
         content: [
-          '<strong>The same AWQ or GPTQ file can be much slower or faster depending on the GPU kernel that runs it.</strong> One third-party vLLM benchmark (Qwen2.5-32B on an NVIDIA H200) reports AWQ on its default kernel running slower than FP16 and AWQ and GPTQ with the Marlin kernel running faster (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> reports the same kernel gap.',
+          '<strong>The same AWQ or GPTQ file can be much slower or faster depending on the GPU kernel that runs it.</strong> One vLLM benchmark attributed to JarvisLabs (Qwen2.5-32B on an NVIDIA H200) reports AWQ on its default kernel running slower than FP16 and AWQ and GPTQ with the Marlin kernel running faster (as reported by <a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> cites matching figures.',
           'Quality loss at 4 bit is small but measurable, and results differ by model and test. One published HumanEval comparison on Qwen2.5-32B put AWQ at 51.8% against 56.1% for FP16, with GPTQ at 46.3% (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Treat such numbers as directional and test on your own model and task.',
           'GGUF files can be loaded by vLLM, but the <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLM documentation</a> describes that support as highly experimental and under-optimized. For GGUF, use llama.cpp, Ollama or LM Studio.',
           "vLLM has since moved GGUF support into a separate package, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, which you install before serving a GGUF file.",
@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What is GGUF?',
-            a: 'GGUF (GPT-Generated Unified Format) is the single-file model format of llama.cpp. It stores quantized weights, tokenizer and metadata together and runs on CPU, GPU or both. It replaced the older GGML format.',
+            a: 'GGUF is the single-file model format of llama.cpp. It stores quantized weights, tokenizer and metadata together and runs on CPU, GPU or both. It replaced the older GGML format.',
           },
           {
             q: 'What is the difference between GPTQ and AWQ?',
@@ -174,7 +174,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What is the difference between GGUF and non-GGUF models?',
-            a: 'A non-GGUF model is usually a safetensors checkpoint for PyTorch/Transformers in FP16/BF16, or a GPTQ/AWQ checkpoint, and needs a GPU framework. GGUF packs a quantized model into one file for llama.cpp-based tools, which also run on CPU.',
+            a: 'A non-GGUF model is usually a safetensors checkpoint for PyTorch/Transformers in FP16/BF16, or a GPTQ/AWQ checkpoint, and is usually run with a GPU framework. GGUF packs a quantized model into one file for llama.cpp-based tools, which also run on CPU.',
           },
           {
             q: 'What is the difference between ONNX and GGUF?',
@@ -318,7 +318,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'speed',
         title: 'السرعة والجودة تعتمدان على النواة وليس التنسيق وحده',
         content: [
-          '<strong>قد يكون ملف AWQ أو GPTQ نفسه أبطأ بكثير أو أسرع بحسب نواة GPU التي تشغّله.</strong> يفيد اختبار أداء واحد من جهة خارجية على vLLM (نموذج Qwen2.5-32B على NVIDIA H200) بأن AWQ بالنواة الافتراضية أبطأ من FP16، وبأن AWQ وGPTQ مع نواة Marlin أسرع (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>)؛ وتفيد <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> بالفجوة نفسها بين النواتين.',
+          '<strong>قد يكون ملف AWQ أو GPTQ نفسه أبطأ بكثير أو أسرع بحسب نواة GPU التي تشغّله.</strong> يفيد اختبار أداء واحد على vLLM منسوب إلى JarvisLabs (نموذج Qwen2.5-32B على NVIDIA H200) بأن AWQ بالنواة الافتراضية أبطأ من FP16، وبأن AWQ وGPTQ مع نواة Marlin أسرع (كما أوردته <a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>)؛ وتفيد <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> أرقامًا مطابقة.',
           'فقدان الجودة عند 4 بت صغير لكنه قابل للقياس، ويختلف باختلاف النموذج والاختبار. في مقارنة HumanEval منشورة على Qwen2.5-32B سجّلت AWQ نسبة 51.8% مقابل 56.1% لـ FP16، وسجّلت GPTQ نسبة 46.3% (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). تعامل مع هذه الأرقام كمؤشر فقط، واختبر على نموذجك ومهمتك.',
           'يستطيع vLLM تحميل ملفات GGUF، لكن <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">وثائق vLLM</a> تصف هذا الدعم بأنه تجريبي للغاية وغير محسَّن بالكامل. مع GGUF استخدم llama.cpp أو Ollama أو LM Studio.',
           "نقل vLLM لاحقاً دعم GGUF إلى حزمة منفصلة هي <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>، ويجب تثبيتها قبل تقديم ملف GGUF.",
@@ -366,7 +366,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما هو GGUF؟',
-            a: 'GGUF (GPT-Generated Unified Format) هو تنسيق النموذج في ملف واحد الخاص بـ llama.cpp. يخزّن الأوزان المكمَّمة والمُجزّئ والبيانات الوصفية معًا ويعمل على CPU أو GPU أو كليهما. وقد حلّ محل تنسيق GGML القديم.',
+            a: 'GGUF هو تنسيق النموذج في ملف واحد الخاص بـ llama.cpp. يخزّن الأوزان المكمَّمة والمُجزّئ والبيانات الوصفية معًا ويعمل على CPU أو GPU أو كليهما. وقد حلّ محل تنسيق GGML القديم.',
           },
           {
             q: 'ما الفرق بين GPTQ وAWQ؟',
@@ -378,11 +378,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما الفرق بين نماذج GGUF وغير GGUF؟',
-            a: 'النموذج غير GGUF عادةً نقطة safetensors لـ PyTorch/Transformers بدقة FP16/BF16، أو نقطة GPTQ/AWQ، ويحتاج إلى إطار عمل GPU. يجمع GGUF نموذجًا مكمَّمًا في ملف واحد لأدوات قائمة على llama.cpp، وهي تعمل أيضًا على CPU.',
+            a: 'النموذج غير GGUF عادةً نقطة safetensors لـ PyTorch/Transformers بدقة FP16/BF16، أو نقطة GPTQ/AWQ، ويُشغَّل عادةً بإطار عمل على GPU. يجمع GGUF نموذجًا مكمَّمًا في ملف واحد لأدوات قائمة على llama.cpp، وهي تعمل أيضًا على CPU.',
           },
           {
             q: 'ما الفرق بين ONNX وGGUF؟',
-            a: 'ONNX تنسيق رسم بياني للنموذج محايد للعتاد يشغّله ONNX Runtime، ويُستخدم للنشر على أجهزة متنوعة مثل NPU. أما GGUF فخاص بـ llama.cpp وهو الطريق الأبسط لتشغيل نماذج الدردشة على حاسوب شخصي.',
+            a: 'ONNX تنسيق رسم بياني للنموذج محايد للعتاد يشغّله ONNX Runtime، ويُستخدم للنشر على أجهزة متنوعة مثل NPU. أما GGUF فخاص بـ llama.cpp وهو طريق أبسط لتشغيل نماذج الدردشة على حاسوب شخصي.',
           },
           {
             q: 'هل أستطيع جلب نموذج GGUF أو AWQ المكمَّم الخاص بي إلى مزوّد مستضاف؟',
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'speed',
         title: 'Geschwindigkeit und Qualität hängen vom Kernel ab, nicht nur vom Format',
         content: [
-          '<strong>Dieselbe AWQ- oder GPTQ-Datei kann je nach GPU-Kernel deutlich langsamer oder schneller laufen.</strong> Ein Drittanbieter-Benchmark mit vLLM (Qwen2.5-32B auf einer NVIDIA H200) berichtet, dass AWQ mit dem Standard-Kernel langsamer als FP16 läuft, AWQ und GPTQ mit dem Marlin-Kernel dagegen schneller (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> berichtet dieselbe Kernel-Lücke.',
+          '<strong>Dieselbe AWQ- oder GPTQ-Datei kann je nach GPU-Kernel deutlich langsamer oder schneller laufen.</strong> Ein JarvisLabs zugeschriebener vLLM-Benchmark (Qwen2.5-32B auf einer NVIDIA H200) berichtet, dass AWQ mit dem Standard-Kernel langsamer als FP16 läuft, AWQ und GPTQ mit dem Marlin-Kernel dagegen schneller (wiedergegeben von <a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> nennt übereinstimmende Zahlen.',
           'Der Qualitätsverlust bei 4 Bit ist klein, aber messbar und hängt von Modell und Test ab. Ein veröffentlichter HumanEval-Vergleich mit Qwen2.5-32B nannte für AWQ 51,8 % gegenüber 56,1 % für FP16, für GPTQ 46,3 % (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Verstehen Sie solche Zahlen als Richtwerte und testen Sie mit Ihrem eigenen Modell und Ihrer Aufgabe.',
           'GGUF-Dateien lassen sich in vLLM laden, doch die <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLM-Dokumentation</a> beschreibt diese Unterstützung als hochgradig experimentell und nicht optimiert. Nutzen Sie für GGUF llama.cpp, Ollama oder LM Studio.',
           "Inzwischen hat vLLM die GGUF-Unterstützung in ein eigenes Paket ausgelagert, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>. Installieren Sie es, bevor Sie eine GGUF-Datei bereitstellen.",
@@ -570,7 +570,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Was ist GGUF?',
-            a: 'GGUF (GPT-Generated Unified Format) ist das Einzeldatei-Modellformat von llama.cpp. Es speichert quantisierte Gewichte, Tokenizer und Metadaten zusammen und läuft auf CPU, GPU oder beidem. Es löste das ältere GGML-Format ab.',
+            a: 'GGUF ist das Einzeldatei-Modellformat von llama.cpp. Es speichert quantisierte Gewichte, Tokenizer und Metadaten zusammen und läuft auf CPU, GPU oder beidem. Es löste das ältere GGML-Format ab.',
           },
           {
             q: 'Was ist der Unterschied zwischen GPTQ und AWQ?',
@@ -582,7 +582,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Was ist der Unterschied zwischen GGUF- und Nicht-GGUF-Modellen?',
-            a: 'Ein Nicht-GGUF-Modell ist meist ein safetensors-Checkpoint für PyTorch/Transformers in FP16/BF16 oder ein GPTQ/AWQ-Checkpoint und braucht ein GPU-Framework. GGUF verpackt ein quantisiertes Modell in eine Datei für llama.cpp-basierte Tools, die auch auf der CPU laufen.',
+            a: 'Ein Nicht-GGUF-Modell ist meist ein safetensors-Checkpoint für PyTorch/Transformers in FP16/BF16 oder ein GPTQ/AWQ-Checkpoint und wird meist mit einem GPU-Framework ausgeführt. GGUF verpackt ein quantisiertes Modell in eine Datei für llama.cpp-basierte Tools, die auch auf der CPU laufen.',
           },
           {
             q: 'Was ist der Unterschied zwischen ONNX und GGUF?',
@@ -726,7 +726,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'speed',
         title: 'La velocidad y la calidad dependen del kernel, no solo del formato',
         content: [
-          '<strong>El mismo archivo AWQ o GPTQ puede ser mucho más lento o más rápido según el kernel de GPU que lo ejecute.</strong> Un benchmark de terceros con vLLM (Qwen2.5-32B en una NVIDIA H200) indica que AWQ con el kernel por defecto va más lento que FP16, y que AWQ y GPTQ con el kernel Marlin van más rápido (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> indica la misma brecha entre kernels.',
+          '<strong>El mismo archivo AWQ o GPTQ puede ser mucho más lento o más rápido según el kernel de GPU que lo ejecute.</strong> Un benchmark de vLLM atribuido a JarvisLabs (Qwen2.5-32B en una NVIDIA H200) indica que AWQ con el kernel por defecto va más lento que FP16, y que AWQ y GPTQ con el kernel Marlin van más rápido (según recoge <a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> cita cifras coincidentes.',
           'La pérdida de calidad a 4 bits es pequeña pero medible y varía según el modelo y la prueba. Una comparación HumanEval publicada con Qwen2.5-32B dio 51,8 % a AWQ frente a 56,1 % de FP16, y 46,3 % a GPTQ (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Toma estas cifras como orientativas y prueba con tu modelo y tu tarea.',
           'vLLM puede cargar archivos GGUF, pero la <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">documentación de vLLM</a> describe ese soporte como muy experimental y poco optimizado. Para GGUF usa llama.cpp, Ollama o LM Studio.',
           "Desde entonces, vLLM ha trasladado el soporte de GGUF a un paquete aparte, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, que debes instalar antes de servir un archivo GGUF.",
@@ -774,7 +774,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué es GGUF?',
-            a: 'GGUF (GPT-Generated Unified Format) es el formato de modelo en un solo archivo de llama.cpp. Guarda pesos cuantizados, tokenizador y metadatos juntos y corre en CPU, GPU o ambos. Sustituyó al antiguo formato GGML.',
+            a: 'GGUF es el formato de modelo en un solo archivo de llama.cpp. Guarda pesos cuantizados, tokenizador y metadatos juntos y corre en CPU, GPU o ambos. Sustituyó al antiguo formato GGML.',
           },
           {
             q: '¿Cuál es la diferencia entre GPTQ y AWQ?',
@@ -786,11 +786,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Qué diferencia hay entre modelos GGUF y no GGUF?',
-            a: 'Un modelo no GGUF suele ser un checkpoint safetensors para PyTorch/Transformers en FP16/BF16, o un checkpoint GPTQ/AWQ, y requiere un framework de GPU. GGUF empaqueta un modelo cuantizado en un archivo para herramientas basadas en llama.cpp, que también corren en CPU.',
+            a: 'Un modelo no GGUF suele ser un checkpoint safetensors para PyTorch/Transformers en FP16/BF16, o un checkpoint GPTQ/AWQ, y suele ejecutarse con un framework de GPU. GGUF empaqueta un modelo cuantizado en un archivo para herramientas basadas en llama.cpp, que también corren en CPU.',
           },
           {
             q: '¿Qué diferencia hay entre ONNX y GGUF?',
-            a: 'ONNX es un formato de grafo de modelo neutral al hardware que ejecuta ONNX Runtime, usado para desplegar en dispositivos como NPU. GGUF es específico de llama.cpp y es la vía más simple para ejecutar LLM de chat en un ordenador personal.',
+            a: 'ONNX es un formato de grafo de modelo neutral al hardware que ejecuta ONNX Runtime, usado para desplegar en dispositivos como NPU. GGUF es específico de llama.cpp y es una vía más sencilla para ejecutar LLM de chat en un ordenador personal.',
           },
           {
             q: '¿Puedo llevar mi propio modelo GGUF o AWQ cuantizado a un proveedor alojado?',
@@ -930,7 +930,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'speed',
         title: 'Vitesse et qualité dépendent du noyau, pas seulement du format',
         content: [
-          '<strong>Un même fichier AWQ ou GPTQ peut être bien plus lent ou plus rapide selon le noyau GPU qui l\'exécute.</strong> Un benchmark tiers sous vLLM (Qwen2.5-32B sur un NVIDIA H200) indique qu\'AWQ avec le noyau par défaut est plus lent que FP16, alors qu\'AWQ et GPTQ avec le noyau Marlin sont plus rapides (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>) ; <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> signale le même écart entre noyaux.',
+          '<strong>Un même fichier AWQ ou GPTQ peut être bien plus lent ou plus rapide selon le noyau GPU qui l\'exécute.</strong> Un benchmark vLLM attribué à JarvisLabs (Qwen2.5-32B sur un NVIDIA H200) indique qu\'AWQ avec le noyau par défaut est plus lent que FP16, alors qu\'AWQ et GPTQ avec le noyau Marlin sont plus rapides (rapporté par <a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>) ; <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> cite des chiffres concordants.',
           'La perte de qualité à 4 bits est faible mais mesurable, et varie selon le modèle et le test. Une comparaison HumanEval publiée sur Qwen2.5-32B donne 51,8 % pour AWQ contre 56,1 % pour FP16, et 46,3 % pour GPTQ (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Considérez ces chiffres comme indicatifs et testez sur votre modèle et votre tâche.',
           'vLLM peut charger des fichiers GGUF, mais la <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">documentation de vLLM</a> décrit ce support comme très expérimental et peu optimisé. Pour GGUF, utilisez llama.cpp, Ollama ou LM Studio.',
           "Depuis, vLLM a déplacé la prise en charge de GGUF dans un paquet séparé, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, à installer avant de servir un fichier GGUF.",
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qu\'est-ce que GGUF ?',
-            a: 'GGUF (GPT-Generated Unified Format) est le format de modèle en un seul fichier de llama.cpp. Il regroupe poids quantifiés, tokenizer et métadonnées, et tourne sur CPU, GPU ou les deux. Il a remplacé l\'ancien format GGML.',
+            a: 'GGUF est le format de modèle en un seul fichier de llama.cpp. Il regroupe poids quantifiés, tokenizer et métadonnées, et tourne sur CPU, GPU ou les deux. Il a remplacé l\'ancien format GGML.',
           },
           {
             q: 'Quelle différence entre GPTQ et AWQ ?',
@@ -990,11 +990,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quelle différence entre modèles GGUF et non-GGUF ?',
-            a: 'Un modèle non-GGUF est généralement un checkpoint safetensors pour PyTorch/Transformers en FP16/BF16, ou un checkpoint GPTQ/AWQ, et exige un framework GPU. GGUF regroupe un modèle quantifié en un fichier pour les outils basés sur llama.cpp, qui tournent aussi sur CPU.',
+            a: 'Un modèle non-GGUF est généralement un checkpoint safetensors pour PyTorch/Transformers en FP16/BF16, ou un checkpoint GPTQ/AWQ, et s\'exécute généralement avec un framework GPU. GGUF regroupe un modèle quantifié en un fichier pour les outils basés sur llama.cpp, qui tournent aussi sur CPU.',
           },
           {
             q: 'Quelle différence entre ONNX et GGUF ?',
-            a: 'ONNX est un format de graphe de modèle indépendant du matériel, exécuté par ONNX Runtime, utilisé pour déployer sur divers appareils comme les NPU. GGUF est propre à llama.cpp et reste la voie la plus simple pour faire tourner des LLM de chat sur un ordinateur personnel.',
+            a: 'ONNX est un format de graphe de modèle indépendant du matériel, exécuté par ONNX Runtime, utilisé pour déployer sur divers appareils comme les NPU. GGUF est propre à llama.cpp et reste une voie plus simple pour faire tourner des LLM de chat sur un ordinateur personnel.',
           },
           {
             q: 'Puis-je utiliser mon propre modèle GGUF ou AWQ quantifié chez un hébergeur ?',
@@ -1134,7 +1134,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'speed',
         title: '速度と品質はフォーマットだけでなくカーネルにも左右される',
         content: [
-          '<strong>同じAWQまたはGPTQファイルでも、実行するGPUカーネルによって速度が大きく変わります。</strong>第三者のvLLMベンチマークの1件（NVIDIA H200上のQwen2.5-32B）では、デフォルトカーネルのAWQはFP16より遅く、MarlinカーネルのAWQとGPTQは高速だったと報告されています(<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>)。<a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a>も同じカーネル間の差を報告しています。',
+          '<strong>同じAWQまたはGPTQファイルでも、実行するGPUカーネルによって速度が大きく変わります。</strong>JarvisLabsによるとされるvLLMベンチマークの1件（NVIDIA H200上のQwen2.5-32B）では、デフォルトカーネルのAWQはFP16より遅く、MarlinカーネルのAWQとGPTQは高速だったと報告されています(紹介:<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>)。<a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a>も一致する数値を挙げています。',
           '4ビットでの品質低下は小さいものの測定可能で、モデルやテストによって異なります。Qwen2.5-32Bで公開されているHumanEvalの比較では、AWQが51.8%、FP16が56.1%、GPTQが46.3%でした(<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>)。こうした数値は目安として扱い、自分のモデルとタスクで検証してください。',
           'vLLMはGGUFファイルを読み込めますが、<a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLMのドキュメント</a>ではそのサポートは非常に実験的で最適化が不十分とされています。GGUFにはllama.cpp、Ollama、LM Studioを使ってください。',
           "その後、vLLMのGGUF対応は別パッケージの<a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>に移されました。GGUFファイルを配信する前にインストールしてください。",
@@ -1194,11 +1194,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GGUFと非GGUFモデルの違いは何ですか?',
-            a: '非GGUFモデルは通常、PyTorch/Transformers向けのFP16/BF16のsafetensorsチェックポイント、またはGPTQ/AWQチェックポイントで、GPUフレームワークが必要です。GGUFは量子化モデルを1つのファイルにまとめ、CPUでも動くllama.cppベースのツールで使えます。',
+            a: '非GGUFモデルは通常、PyTorch/Transformers向けのFP16/BF16のsafetensorsチェックポイント、またはGPTQ/AWQチェックポイントで、通常はGPUフレームワークで実行します。GGUFは量子化モデルを1つのファイルにまとめ、CPUでも動くllama.cppベースのツールで使えます。',
           },
           {
             q: 'ONNXとGGUFの違いは何ですか?',
-            a: 'ONNXはONNX Runtimeで実行されるハードウェア非依存のモデルグラフ形式で、NPUなど各種デバイスへの展開に使われます。GGUFはllama.cpp専用で、個人のPCでチャットLLMを動かす最も簡単な方法です。',
+            a: 'ONNXはONNX Runtimeで実行されるハードウェア非依存のモデルグラフ形式で、NPUなど各種デバイスへの展開に使われます。GGUFはllama.cpp専用で、個人のPCでチャットLLMを動かすより簡単な方法です。',
           },
           {
             q: '自分で量子化したGGUFやAWQモデルをホスティング事業者に持ち込めますか?',
@@ -1338,7 +1338,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'speed',
         title: '속도와 품질은 형식뿐 아니라 커널에도 좌우된다',
         content: [
-          '<strong>같은 AWQ나 GPTQ 파일도 실행하는 GPU 커널에 따라 속도가 크게 달라질 수 있습니다.</strong> 서드파티 vLLM 벤치마크 한 건(NVIDIA H200의 Qwen2.5-32B)에 따르면 기본 커널의 AWQ는 FP16보다 느렸고, Marlin 커널을 쓴 AWQ와 GPTQ는 더 빨랐다고 합니다(<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a>도 같은 커널 간 차이를 보고합니다.',
+          '<strong>같은 AWQ나 GPTQ 파일도 실행하는 GPU 커널에 따라 속도가 크게 달라질 수 있습니다.</strong> JarvisLabs의 것으로 알려진 vLLM 벤치마크 한 건(NVIDIA H200의 Qwen2.5-32B)에 따르면 기본 커널의 AWQ는 FP16보다 느렸고, Marlin 커널을 쓴 AWQ와 GPTQ는 더 빨랐다고 합니다(인용 출처: <a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a>도 일치하는 수치를 제시합니다.',
           '4비트에서의 품질 손실은 작지만 측정 가능하며, 모델과 테스트에 따라 다릅니다. Qwen2.5-32B에 대한 공개된 HumanEval 비교에서는 AWQ가 51.8%, FP16이 56.1%, GPTQ가 46.3%였습니다(<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). 이런 수치는 참고용으로만 보고, 자신의 모델과 작업으로 테스트하세요.',
           'vLLM은 GGUF 파일을 로드할 수 있지만, <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLM 문서</a>는 그 지원을 매우 실험적이며 최적화가 덜 되어 있다고 설명합니다. GGUF에는 llama.cpp, Ollama, LM Studio를 사용하세요.',
           "이후 vLLM은 GGUF 지원을 별도 패키지인 <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>으로 옮겼습니다. GGUF 파일을 서빙하기 전에 이 플러그인을 설치해야 합니다.",
@@ -1398,11 +1398,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GGUF 모델과 비 GGUF 모델의 차이는 무엇인가요?',
-            a: '비 GGUF 모델은 보통 PyTorch/Transformers용 FP16/BF16 safetensors 체크포인트이거나 GPTQ/AWQ 체크포인트이며 GPU 프레임워크가 필요합니다. GGUF는 양자화된 모델을 하나의 파일로 묶어 CPU에서도 실행되는 llama.cpp 기반 도구에서 사용합니다.',
+            a: '비 GGUF 모델은 보통 PyTorch/Transformers용 FP16/BF16 safetensors 체크포인트이거나 GPTQ/AWQ 체크포인트이며, 보통 GPU 프레임워크로 실행합니다. GGUF는 양자화된 모델을 하나의 파일로 묶어 CPU에서도 실행되는 llama.cpp 기반 도구에서 사용합니다.',
           },
           {
             q: 'ONNX와 GGUF의 차이는 무엇인가요?',
-            a: 'ONNX는 ONNX Runtime이 실행하는 하드웨어 중립적 모델 그래프 형식으로, NPU 같은 다양한 기기에 배포할 때 쓰입니다. GGUF는 llama.cpp 전용이며 개인 컴퓨터에서 채팅 LLM을 실행하는 가장 간단한 방법입니다.',
+            a: 'ONNX는 ONNX Runtime이 실행하는 하드웨어 중립적 모델 그래프 형식으로, NPU 같은 다양한 기기에 배포할 때 쓰입니다. GGUF는 llama.cpp 전용이며 개인 컴퓨터에서 채팅 LLM을 실행하는 더 간단한 방법입니다.',
           },
           {
             q: '직접 양자화한 GGUF 또는 AWQ 모델을 호스팅 제공업체에 가져갈 수 있나요?',
@@ -1542,7 +1542,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'speed',
         title: 'Velocidade e qualidade dependem do kernel, não só do formato',
         content: [
-          '<strong>O mesmo arquivo AWQ ou GPTQ pode ser bem mais lento ou mais rápido conforme o kernel de GPU que o executa.</strong> Um benchmark de terceiros com vLLM (Qwen2.5-32B em uma NVIDIA H200) relata que o AWQ com o kernel padrão roda mais devagar que FP16, e que AWQ e GPTQ com o kernel Marlin rodam mais rápido (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); a <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> relata a mesma diferença entre kernels.',
+          '<strong>O mesmo arquivo AWQ ou GPTQ pode ser bem mais lento ou mais rápido conforme o kernel de GPU que o executa.</strong> Um benchmark de vLLM atribuído à JarvisLabs (Qwen2.5-32B em uma NVIDIA H200) relata que o AWQ com o kernel padrão roda mais devagar que FP16, e que AWQ e GPTQ com o kernel Marlin rodam mais rápido (conforme relatado pela <a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); a <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> cita números coincidentes.',
           'A perda de qualidade em 4 bits é pequena, mas mensurável, e varia conforme o modelo e o teste. Uma comparação HumanEval publicada com Qwen2.5-32B deu 51,8% para AWQ contra 56,1% do FP16, e 46,3% para GPTQ (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Trate esses números como indicativos e teste com seu modelo e sua tarefa.',
           'O vLLM consegue carregar arquivos GGUF, mas a <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">documentação do vLLM</a> descreve esse suporte como altamente experimental e pouco otimizado. Para GGUF, use llama.cpp, Ollama ou LM Studio.',
           "Desde então, o vLLM moveu o suporte a GGUF para um pacote separado, o <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, que você instala antes de servir um arquivo GGUF.",
@@ -1590,7 +1590,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O que é GGUF?',
-            a: 'GGUF (GPT-Generated Unified Format) é o formato de modelo em arquivo único do llama.cpp. Guarda pesos quantizados, tokenizador e metadados juntos e roda em CPU, GPU ou ambos. Substituiu o antigo formato GGML.',
+            a: 'GGUF é o formato de modelo em arquivo único do llama.cpp. Guarda pesos quantizados, tokenizador e metadados juntos e roda em CPU, GPU ou ambos. Substituiu o antigo formato GGML.',
           },
           {
             q: 'Qual a diferença entre GPTQ e AWQ?',
@@ -1602,11 +1602,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Qual a diferença entre modelos GGUF e não GGUF?',
-            a: 'Um modelo não GGUF costuma ser um checkpoint safetensors para PyTorch/Transformers em FP16/BF16, ou um checkpoint GPTQ/AWQ, e exige um framework de GPU. O GGUF empacota um modelo quantizado em um arquivo para ferramentas baseadas no llama.cpp, que também rodam em CPU.',
+            a: 'Um modelo não GGUF costuma ser um checkpoint safetensors para PyTorch/Transformers em FP16/BF16, ou um checkpoint GPTQ/AWQ, e costuma ser executado com um framework de GPU. O GGUF empacota um modelo quantizado em um arquivo para ferramentas baseadas no llama.cpp, que também rodam em CPU.',
           },
           {
             q: 'Qual a diferença entre ONNX e GGUF?',
-            a: 'ONNX é um formato de grafo de modelo neutro em relação ao hardware, executado pelo ONNX Runtime e usado para implantar em dispositivos como NPUs. O GGUF é específico do llama.cpp e é o caminho mais simples para rodar LLMs de chat em um computador pessoal.',
+            a: 'ONNX é um formato de grafo de modelo neutro em relação ao hardware, executado pelo ONNX Runtime e usado para implantar em dispositivos como NPUs. O GGUF é específico do llama.cpp e é um caminho mais simples para rodar LLMs de chat em um computador pessoal.',
           },
           {
             q: 'Posso levar meu próprio modelo GGUF ou AWQ quantizado a um provedor hospedado?',
@@ -1746,7 +1746,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'speed',
         title: '速度和质量取决于内核，而不只是格式',
         content: [
-          '<strong>同一个 AWQ 或 GPTQ 文件，运行速度可能因 GPU 内核不同而相差很大。</strong>一项第三方 vLLM 基准测试（NVIDIA H200 上的 Qwen2.5-32B）报告称，使用默认内核的 AWQ 比 FP16 慢，而使用 Marlin 内核的 AWQ 和 GPTQ 更快（<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>）；<a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> 报告了同样的内核差距。',
+          '<strong>同一个 AWQ 或 GPTQ 文件，运行速度可能因 GPU 内核不同而相差很大。</strong>一项据称来自 JarvisLabs 的 vLLM 基准测试（NVIDIA H200 上的 Qwen2.5-32B）报告称，使用默认内核的 AWQ 比 FP16 慢，而使用 Marlin 内核的 AWQ 和 GPTQ 更快（转引自 <a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>）；<a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> 引用了一致的数据。',
           '4 位量化的质量损失很小但可测量，且因模型和测试而异。一项基于 Qwen2.5-32B 的已发表 HumanEval 对比中，AWQ 为 51.8%，FP16 为 56.1%，GPTQ 为 46.3%（<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>）。请将这些数字仅作参考，并用自己的模型和任务测试。',
           'vLLM 可以加载 GGUF 文件，但 <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLM 文档</a>将该支持描述为高度实验性且尚未充分优化。使用 GGUF 时请选择 llama.cpp、Ollama 或 LM Studio。',
           "此后 vLLM 已将 GGUF 支持移至单独的软件包 <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>，提供 GGUF 文件服务前需要先安装它。",
@@ -1794,7 +1794,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '什么是 GGUF？',
-            a: 'GGUF（GPT-Generated Unified Format）是 llama.cpp 的单文件模型格式。它把量化权重、分词器和元数据存放在一起，可在 CPU、GPU 或两者上运行。它取代了旧的 GGML 格式。',
+            a: 'GGUF是 llama.cpp 的单文件模型格式。它把量化权重、分词器和元数据存放在一起，可在 CPU、GPU 或两者上运行。它取代了旧的 GGML 格式。',
           },
           {
             q: 'GPTQ 和 AWQ 有什么区别？',
@@ -1806,7 +1806,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GGUF 与非 GGUF 模型有什么区别？',
-            a: '非 GGUF 模型通常是适用于 PyTorch/Transformers 的 FP16/BF16 safetensors 检查点，或 GPTQ/AWQ 检查点，需要 GPU 框架。GGUF 把量化模型打包成一个文件，供基于 llama.cpp 的工具使用，这些工具也能在 CPU 上运行。',
+            a: '非 GGUF 模型通常是适用于 PyTorch/Transformers 的 FP16/BF16 safetensors 检查点，或 GPTQ/AWQ 检查点，通常使用 GPU 框架运行。GGUF 把量化模型打包成一个文件，供基于 llama.cpp 的工具使用，这些工具也能在 CPU 上运行。',
           },
           {
             q: 'ONNX 和 GGUF 有什么区别？',
