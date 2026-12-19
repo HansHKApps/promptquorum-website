@@ -456,3 +456,15 @@ Gaps left, all on queries too thin to drive a change: en "mineru llm", "mineru v
 ## Other changes not counted as removed lines (short strings or links)
 - [zh] demo link "https://opendatalab.github.io/MinerU/demo/" -> "/MinerU/zh/demo/" -- Chinese demo exists
 - [all 9, local-pdf-parsers-compared] MinerU last update 2026-11-13 -> 2026-12-18 -- stale date; number-only
+
+## 2026-12-19 (vs origin/main)
+- **OCR:** modellbasierte OCR für gescannte PDFs und bildbasierte Dokumente. Das Zeichenverzeichnis des mitgelieferten OCR-Modells (Version 4.4.6) enthält ä, ö, ü, Ä, Ö, Ü und ß; wie gut Ihre Scans erkannt werden, sollten Sie an eigenen Seiten prüfen.
+- [Zeichenverzeichnis des OCR-Modells, Version 4.4.6](https://github.com/opendatalab/MinerU/blob/mineru-4.4.6-released/mineru/model/ocr/data/ppocrv6_dict.txt) — gelesen 2026-12-19.
+- **OCR：** スキャン文書・画像PDFに対応したモデルベースOCR。バージョン4.4.6に同梱のOCR文字辞書にはひらがなとカタカナが含まれ、変更履歴によると日本語は中国語と共通の`ch`モデルで処理されます。
+- バージョン4.4.6に同梱のOCR文字辞書にはひらがなとカタカナが含まれます。変更履歴によると、3.4で日本語の言語選択肢は廃止され、`ch`モデルに統合されました。縦書きについては、3.0.0の変更履歴がpipelineバックエンドでの対応を「限定的」と記載しています。日本語の認識精度は当サイトでは測定していないため、実際の文書で数ページ試してから使ってください。
+- [OCR文字辞書（4.4.6）](https://github.com/opendatalab/MinerU/blob/mineru-4.4.6-released/mineru/model/ocr/data/ppocrv6_dict.txt) と[変更履歴](https://github.com/opendatalab/MinerU/blob/mineru-4.4.6-released/docs/en/reference/changelog.md)、2026-12-19参照。
+- **OCR:** 스캔 문서 및 이미지 PDF 처리. 다만 4.4.6의 basic 등급이 쓰는 OCR 모델의 문자 사전에는 한글이 없어(2026년 12월 19일 확인), 한국어 스캔 문서의 한글은 basic 등급에서 인식되지 않을 것으로 판단됩니다.
+- 네. 모델 기반 OCR이 스캔 문서와 이미지 PDF를 처리합니다. 한국어 스캔본은 아래의 한글 OCR 항목을 먼저 확인하세요.
+- 4.4.6 기준으로 basic 등급은 한글을 인식하지 못할 것으로 판단됩니다. 함께 배포되는 PP-OCRv6 문자 사전에 한글이 없기 때문입니다(2026년 12월 19일 확인, 직접 테스트는 하지 않음). PDF의 기본 명령줄 등급은 standard(소형 모델+VLM)이지만, 해당 VLM의 모델 카드 언어 태그에는 중국어와 영어만 있고 한국어 인식 성능은 당사가 확인하지 않았습니다. API·WebUI는 CPU 사양에 따라 basic까지만 제공할 수 있습니다. 업무에 쓰기 전에 직접 가진 페이지 몇 장으로 결과를 확인하세요.
+- README의 지원 형식 목록에 HWP와 HWPX는 없습니다(2026년 12월 19일 확인). 먼저 PDF나 DOCX로 저장한 뒤 처리해야 합니다.
+- [OCR 모델 문자 사전(4.4.6)](https://github.com/opendatalab/MinerU/blob/mineru-4.4.6-released/mineru/model/ocr/data/ppocrv6_dict.txt)과 [MinerU2.5-Pro 모델 카드](https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B), 2026-12-19 조회.
