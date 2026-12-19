@@ -655,7 +655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Die Releases 1.2.0 bis 1.4.0 bringen Teilaktualisierungen, neue Konnektoren und einige Verhaltensänderungen, die beim Upgrade wichtig sind.** Die folgenden Punkte stammen aus den Release Notes und dem Changelog des Herstellers."
         ],
         "items": [
-          "**Teilaktualisierungen (1.3.0).** cocoindex update --select begrenzt den Lauf auf die benannten Komponenten und das, was sie benötigen (übergeordnete Komponenten, Wurzel und untergeordnete Mounts); so lässt sich ein Teil der Pipeline gezielt untersuchen.",
+          "**Teilaktualisierungen (1.3.0).** cocoindex update --select begrenzt den Lauf auf die benannten Komponenten und das, was sie benötigen (übergeordnete Komponenten, Wurzel und use_mount-Kindkomponenten); so lässt sich ein Teil der Pipeline gezielt untersuchen.",
           "**Neues Chunking beim Upgrade (1.2.1).** Der Textsplitter setzt Chunk-Grenzen jetzt anders; der erste Lauf nach dem Upgrade zerlegt die betroffenen Dateien neu und wiederholt die Arbeit, die von geänderten Chunks abhängt.",
           "**Fehlgeschlagene Läufe werden sichtbar (1.2.1).** Ein cocoindex update ohne Live-Modus endet nun mit Status 1, wenn ein Fehler unbehandelt bleibt – wichtig für Cron- und CI-Jobs.",
           "**Suche in SQLite (1.4.0).** SQLite-Tabellenziele können Volltextindizes (FTS5) und gewöhnliche Indizes deklarieren.",
@@ -1067,7 +1067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Les versions 1.2.0 à 1.4.0 ajoutent des mises à jour partielles, de nouveaux connecteurs et quelques changements de comportement à connaître avant de mettre à niveau.** Les points ci-dessous viennent des notes de version et du journal des changements de l’éditeur."
         ],
         "items": [
-          "**Mises à jour partielles (1.3.0).** cocoindex update --select limite l’exécution aux composants désignés et à ce dont ils ont besoin (parents, racine et montages enfants), ce qui permet de déboguer une partie ciblée du pipeline.",
+          "**Mises à jour partielles (1.3.0).** cocoindex update --select limite l’exécution aux composants désignés et à ce dont ils ont besoin (parents, racine et composants enfants use_mount), ce qui permet de déboguer une partie ciblée du pipeline.",
           "**Redécoupage à la mise à niveau (1.2.1).** Le découpeur de texte place désormais les limites des segments autrement ; la première exécution après la mise à niveau redécoupe les fichiers concernés et refait le travail qui dépend des segments modifiés.",
           "**Échecs visibles (1.2.1).** Un cocoindex update hors mode live se termine désormais avec le statut 1 si un échec n’est pas géré, ce qui compte pour les tâches cron et CI.",
           "**Recherche SQLite (1.4.0).** Les cibles de tables SQLite peuvent déclarer des index plein texte (FTS5) et des index ordinaires.",
@@ -1479,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Las versiones 1.2.0 a 1.4.0 añaden actualizaciones parciales, nuevos conectores y algunos cambios de comportamiento que conviene conocer antes de actualizar.** Los puntos siguientes salen de las notas de versión y el registro de cambios del fabricante."
         ],
         "items": [
-          "**Actualizaciones parciales (1.3.0).** cocoindex update --select limita la ejecución a los componentes que indiques y a lo que estos necesitan (padres, raíz y montajes hijos), así puedes depurar una parte concreta del pipeline.",
+          "**Actualizaciones parciales (1.3.0).** cocoindex update --select limita la ejecución a los componentes que indiques y a lo que estos necesitan (padres, raíz y componentes hijos use_mount), así puedes depurar una parte concreta del pipeline.",
           "**Nueva fragmentación al actualizar (1.2.1).** El divisor de texto coloca ahora de otra forma los límites de los fragmentos; la primera ejecución tras actualizar vuelve a fragmentar los archivos afectados y repite el trabajo que depende de los fragmentos que cambien.",
           "**Fallos visibles (1.2.1).** Un cocoindex update sin modo en vivo termina ahora con estado 1 si queda un fallo sin gestionar, algo importante en tareas cron y de CI.",
           "**Búsqueda en SQLite (1.4.0).** Los destinos de tabla de SQLite pueden declarar índices de texto completo (FTS5) e índices normales.",
@@ -1891,7 +1891,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**As versões 1.2.0 a 1.4.0 trazem atualizações parciais, novos conectores e algumas mudanças de comportamento que importam na hora de atualizar.** Os pontos abaixo vêm das notas de versão e do registro de mudanças do fabricante."
         ],
         "items": [
-          "**Atualizações parciais (1.3.0).** cocoindex update --select limita a execução aos componentes que você indicar e ao que eles precisam (pais, raiz e montagens filhas), o que permite depurar uma parte específica do pipeline.",
+          "**Atualizações parciais (1.3.0).** cocoindex update --select limita a execução aos componentes que você indicar e ao que eles precisam (pais, raiz e componentes filhos use_mount), o que permite depurar uma parte específica do pipeline.",
           "**Novo particionamento ao atualizar (1.2.1).** O divisor de texto agora posiciona os limites dos trechos de outra forma; a primeira execução depois da atualização redivide os arquivos afetados e refaz o trabalho que depende dos trechos alterados.",
           "**Falhas ficam visíveis (1.2.1).** Um cocoindex update fora do modo ao vivo agora termina com status 1 quando uma falha não é tratada, o que importa em tarefas cron e de CI.",
           "**Busca no SQLite (1.4.0).** Destinos de tabela no SQLite podem declarar índices de texto completo (FTS5) e índices comuns.",
@@ -2303,7 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**リリース1.2.0から1.4.0では、部分更新、新しいコネクター、そしてアップグレード時に注意が必要な動作変更がいくつか加わりました。** 以下は提供元のリリースノートと変更履歴に基づきます。"
         ],
         "items": [
-          "**部分更新（1.3.0）。** cocoindex update --select は実行範囲を指定したコンポーネントとそれに必要なもの（親、ルート、子マウント）に限定するため、パイプラインの一部に絞って調べられます。",
+          "**部分更新（1.3.0）。** cocoindex update --select は実行範囲を指定したコンポーネントとそれに必要なもの（親、ルート、use_mount の子）に限定するため、パイプラインの一部に絞って調べられます。",
           "**アップグレード時の再分割（1.2.1）。** テキスト分割の区切り位置が変わったため、アップグレード後の最初の実行では対象ファイルが分割し直され、変わったチャンクに依存する処理が再実行されます。",
           "**失敗の検知（1.2.1）。** ライブモード以外の cocoindex update は、処理されない失敗があると終了ステータス1を返します。cronやCIのジョブで重要です。",
           "**SQLiteの検索（1.4.0）。** SQLiteのテーブル出力先で、全文検索（FTS5）インデックスと通常のインデックスを宣言できます。",
@@ -2715,7 +2715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**1.2.0 到 1.4.0 版本增加了局部更新、新的连接器，以及升级时需要留意的几处行为变化。** 以下内容来自开发方的发布说明和更新日志。"
         ],
         "items": [
-          "**局部更新（1.3.0）。** cocoindex update --select 将运行范围限制为你指定的组件及其所需部分（父级、根和子挂载），便于针对性地调试管道的某一部分。",
+          "**局部更新（1.3.0）。** cocoindex update --select 将运行范围限制为你指定的组件及其所需部分（父级、根和 use_mount 子组件），便于针对性地调试管道的某一部分。",
           "**升级后重新分块（1.2.1）。** 文本分割器现在以不同方式划分块边界，升级后的首次运行会对相关文件重新分块，并重做依赖已变化分块的工作。",
           "**失败可被发现（1.2.1）。** 非实时模式的 cocoindex update 在出现未处理的失败时以状态码 1 退出，这对 cron 和 CI 任务很重要。",
           "**SQLite 搜索（1.4.0）。** SQLite 表目标可以声明全文索引（FTS5）和普通索引。",
@@ -3127,7 +3127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**تضيف الإصدارات من 1.2.0 إلى 1.4.0 التحديث الجزئي وموصلات جديدة وبعض التغييرات في السلوك التي تهمّك عند الترقية.** النقاط التالية مأخوذة من ملاحظات الإصدار وسجل التغييرات لدى المطوّر."
         ],
         "items": [
-          "**التحديث الجزئي (1.3.0).** يقصر cocoindex update --select التشغيل على المكوّنات التي تحددها وما تحتاج إليه (المكوّنات الأصل والجذر والتركيبات الفرعية)، فتفحص جزءًا محددًا من خط المعالجة.",
+          "**التحديث الجزئي (1.3.0).** يقصر cocoindex update --select التشغيل على المكوّنات التي تحددها وما تحتاج إليه (المكوّنات الأصل والجذر والمكوّنات الفرعية عبر use_mount)، فتفحص جزءًا محددًا من خط المعالجة.",
           "**إعادة التقطيع عند الترقية (1.2.1).** صار مقسّم النص يضع حدود المقاطع بطريقة مختلفة، فيعيد أول تشغيل بعد الترقية تقطيع الملفات المعنية ويكرر العمل المعتمد على المقاطع التي تغيّرت.",
           "**ظهور حالات الإخفاق (1.2.1).** ينتهي cocoindex update خارج الوضع المباشر الآن برمز 1 عند وجود إخفاق غير معالَج، وهذا مهم لمهام cron وCI.",
           "**البحث في SQLite (1.4.0).** يمكن لوجهات جداول SQLite التصريح بفهارس نص كامل (FTS5) وفهارس عادية.",
@@ -3539,7 +3539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**1.2.0에서 1.4.0까지의 릴리스는 부분 업데이트, 새 커넥터, 업그레이드할 때 알아야 할 동작 변경을 추가했습니다.** 아래 내용은 제작사의 릴리스 노트와 변경 기록을 바탕으로 합니다."
         ],
         "items": [
-          "**부분 업데이트(1.3.0).** cocoindex update --select는 실행 범위를 지정한 컴포넌트와 거기에 필요한 것(상위, 루트, 하위 마운트)으로 제한하므로 파이프라인의 특정 부분을 점검할 수 있습니다.",
+          "**부분 업데이트(1.3.0).** cocoindex update --select는 실행 범위를 지정한 컴포넌트와 거기에 필요한 것(상위, 루트, use_mount 하위 컴포넌트)으로 제한하므로 파이프라인의 특정 부분을 점검할 수 있습니다.",
           "**업그레이드 시 재분할(1.2.1).** 텍스트 분할기의 청크 경계가 달라져, 업그레이드 후 첫 실행에서 해당 파일을 다시 분할하고 변경된 청크에 의존하는 작업을 다시 수행합니다.",
           "**실패 감지(1.2.1).** 라이브 모드가 아닌 cocoindex update는 처리되지 않은 실패가 있으면 종료 상태 1을 반환합니다. cron과 CI 작업에서 중요합니다.",
           "**SQLite 검색(1.4.0).** SQLite 테이블 대상에 전문 검색(FTS5) 인덱스와 일반 인덱스를 선언할 수 있습니다.",
