@@ -3,15 +3,18 @@
 - AI Home Automations 2026: Local LLM Beyond IFTTT
 - Local AI automation in Home Assistant: AI Task or conversation agent, examples with prompts, Ollama setup and guardrails that keep locks deterministic.
 - Use a tool-capable model and test it
+- Run it locally via Ollama + Home Assistant — the model needs no cloud (online integrations such as weather still send requests)
+- Use a function-calling model that handles your commands reliably, as small as that allows, and constrain scope
 - An AI Task returns data to your automation; it cannot control devices by itself
 - **An LLM adds three things rules lack: it understands plain language, infers intent, and reasons over multiple context signals at once.** Use it where nuance matters; keep rules where determinism matters. If a simple threshold can express it, keep the plain rule.
 - **These examples show where an LLM-driven automation beats a rule: each is a plain-language goal resolved against live context.** If the result is a message or a yes/no decision, use an AI Task and let the automation send or act; if the model should operate devices itself, call a conversation agent 
 - Each example needs the matching entities: a weather entity, presence, a sleep or bed sensor, window contacts. Start with a notification and allow device actions once the results look right.
 - **An AI Task is not a conversation agent:** it does not use AI tools, so it cannot control devices. Your automation reads the result and runs the action.
 - **Set it up with Ollama:** select Add AI task under the Ollama integration, then pick your preferred AI Task entity under Settings > System > AI. Image attachments need a vision-capable model.
-- **Ask a question with `ai_task.evaluate`:** the official doorbell example checks a camera snapshot for a delivery driver and acts only at an estimated probability of at least 0.9. That number is an estimate, not a guarantee.
-- Sentence triggers and local command handling can answer before the model does; `conversation.process` calls the agent directly and skips sentence triggers.
+- **Ask a question with `ai_task.evaluate`:** the official doorbell example checks a camera snapshot for a delivery driver and acts only at an estimated probability of at least 0.9. That number is an estimate, not a guarantee. Check local privacy rules before a camera covers public space or neighbours
+- Sentence triggers and local command handling can answer before the model does; when aimed at an LLM agent such as Ollama, `conversation.process` calls that agent directly and skips sentence triggers.
 - Running llama.cpp, vLLM or LM Studio instead of Ollama? Home Assistant 2026.8 added a llama.cpp integration for OpenAI-compatible servers.
+- **Keep safety-critical automations deterministic, constrain the model\'s scope, and pick the smallest model that handles your commands reliably to keep latency low.** LLM automations should enhance, not own, critical functions.
 - **Watch the context window:** the Ollama integration defaults to 8192 tokens, and with device control your exposed entities count against it.
 - **Plan for the model being offline:** basic lighting, heating and alarm rules should still work when the model computer is off.
 - [AI Task integration](https://www.home-assistant.io/integrations/ai_task/)
@@ -24,15 +27,18 @@
 - The ones where wording or context matters: summaries, reminders that weigh several signals, or judging a camera image. Anything a threshold or schedule can express, such as motion lights, stays a normal rule.
 - أتمتة المنزل باللغة الطبيعية
 - استخدم نموذجًا يدعم الأدوات واختبره
+- شغّله محليًا عبر Ollama + Home Assistant — لا يحتاج النموذج إلى السحابة (أما التكاملات المتصلة بالإنترنت مثل الطقس فتظل ترسل طلبات)
+- استخدم نموذجًا يدعم استدعاء الدوال وينفّذ أوامرك بشكل موثوق، بأصغر حجم يسمح بذلك، وقيّد النطاق
 - يعيد AI Task البيانات إلى الأتمتة، ولا يستطيع التحكم بالأجهزة بمفرده
 - **يضيف النموذج اللغوي ثلاثة أشياء تفتقر إليها القواعد: يفهم اللغة الطبيعية، ويستنتج النية، ويستدل على إشارات سياق متعددة في آنٍ واحد.** استخدمه حيث يهم الفارق الدقيق؛ واحتفظ بالقواعد حيث يهم الحتمية. وإذا كان حدّ رقمي بسيط يكفي، فأبقِ القاعدة العادية.
 - **توضّح هذه الأمثلة متى تتفوق الأتمتة المعتمدة على LLM على القاعدة: كل مثال هدف مكتوب بلغة طبيعية ويُقيَّم وفق السياق الحالي.** إذا كانت النتيجة رسالة أو قرارًا بنعم أو لا، فاستخدم AI Task ودع الأتمتة ترسل أو تنفّذ؛ وإذا كان على النموذج تشغيل الأجهزة بنفسه، فاستدعِ عامل محادثة مفعَّلًا عليه التحكم ب
 - يحتاج كل مثال إلى الكيانات المناسبة: كيان للطقس، وحالة التواجد، ومستشعر للنوم أو السرير، ومستشعرات النوافذ. ابدأ بإشعار، ولا تسمح بإجراءات الأجهزة إلا بعد أن تصبح النتائج صحيحة.
 - **AI Task ليس عامل محادثة:** فهو لا يستخدم أدوات الذكاء الاصطناعي، ولذلك لا يتحكم بالأجهزة. تقرأ الأتمتة النتيجة وتنفّذ الإجراء.
 - **الإعداد مع Ollama:** اختر «Add AI task» ضمن تكامل Ollama، ثم حدّد كيان AI Task المفضّل من الإعدادات > النظام > AI. وتحتاج مرفقات الصور إلى نموذج يدعم الرؤية.
-- **اطرح سؤالًا عبر `ai_task.evaluate`:** يفحص مثال جرس الباب الرسمي صورة الكاميرا بحثًا عن عامل توصيل، ولا ينفّذ إلا عند احتمال تقديري لا يقل عن 0.9. هذه القيمة تقدير وليست ضمانًا.
-- قد تجيب محفّزات الجمل والأوامر المعالَجة محليًا قبل النموذج؛ أما `conversation.process` فيستدعي العامل مباشرة ويتجاوز محفّزات الجمل.
+- **اطرح سؤالًا عبر `ai_task.evaluate`:** يفحص مثال جرس الباب الرسمي صورة الكاميرا بحثًا عن عامل توصيل، ولا ينفّذ إلا عند احتمال تقديري لا يقل عن 0.9. هذه القيمة تقدير وليست ضمانًا. تحقق من قواعد الخصوصية المحلية قبل أن تغطي الكاميرا مكانًا عامًا أو الجيران.
+- قد تجيب محفّزات الجمل والأوامر المعالَجة محليًا قبل النموذج؛ وعند توجيه `conversation.process` إلى عامل LLM مثل Ollama فإنه يستدعي هذا العامل مباشرة ويتجاوز محفّزات الجمل.
 - هل تستخدم llama.cpp أو vLLM أو LM Studio بدلًا من Ollama؟ أضاف Home Assistant 2026.8 تكامل llama.cpp للخوادم المتوافقة مع OpenAI.
+- **الإبقاء على أتمتة السلامة الحرجة حتمية، وتقييد نطاق النموذج، واختيار أصغر نموذج ينفّذ أوامرك بشكل موثوق للحفاظ على زمن الاستجابة منخفضًا.** يجب أن تُحسّن أتمتة النموذج اللغوي الوظائف الحرجة لا أن تمتلكها.
 - **انتبه إلى نافذة السياق:** القيمة الافتراضية في تكامل Ollama هي 8192 رمزًا، ومع التحكم بالأجهزة تُحتسب الكيانات المعروضة ضمنها.
 - **خطّط لتوقف النموذج:** ينبغي أن تستمر القواعد الأساسية للإضاءة والتدفئة والإنذار في العمل حتى عند إطفاء جهاز النموذج.
 - [تكامل AI Task (بالإنجليزية)](https://www.home-assistant.io/integrations/ai_task/)
@@ -44,8 +50,10 @@
 - ما الأتمتة التي تستحق إسنادها إلى LLM محلي؟
 - المهام التي تهم فيها الصياغة أو السياق: الملخصات، والتذكيرات التي تجمع عدة إشارات، وتقييم صورة الكاميرا. أما ما يمكن التعبير عنه بحدّ رقمي أو جدول زمني، مثل الإضاءة عند الحركة، فيبقى قاعدة عادية.
 - [التوجيه المقيَّد](/ar/prompt-engineering/constrained-prompting) — الأسلوب وراء ضمانات الموثوقية: حدِّد ما يُسمح للنموذج بفعله
-- Heim-Automatisierungen 2026 mit lokalem LLM: natürlichsprachliche Regeln schlagen starre Wenn-Dann-Regeln. Mit Beispielen, Prompts und Architektur.
+- Heim-Automatisierungen 2026 mit lokalem LLM: natürlichsprachliche Regeln gehen über starre Wenn-Dann-Regeln hinaus. Mit Beispielen, Prompts, Architektur.
 - Modell mit Tool-Support wählen und testen
+- Betreiben Sie es lokal über Ollama + Home Assistant – das Modell braucht keine Cloud (Online-Integrationen wie Wetter senden weiterhin Anfragen)
+- Nutzen Sie ein Function-Calling-Modell, das Ihre Befehle zuverlässig ausführt, so klein wie dabei möglich, und grenzen Sie den Umfang ein
 - Ein AI Task liefert Daten an Ihre Automatisierung; Geräte steuern kann er allein nicht
 - **Ein LLM fügt drei Dinge hinzu, die Regeln fehlen: Es versteht natürliche Sprache, leitet Absicht ab und schlussfolgert über mehrere Kontextsignale auf einmal.** Nutzen Sie es, wo Nuance zählt; behalten Sie Regeln, wo Determinismus zählt. Lässt sich etwas mit einem einfachen Schwellenwert ausdrücke
 - **Diese Beispiele zeigen, wo eine LLM-gestützte Automatisierung eine Regel übertrifft: Jedes ist ein Ziel in Alltagssprache, das gegen den aktuellen Kontext ausgewertet wird.** Soll nur eine Nachricht oder eine Ja/Nein-Entscheidung herauskommen, nutzen Sie einen AI Task und lassen die Automatisierun
@@ -56,9 +64,10 @@
 - **Kontext anhängen:** Über `attachments` lässt sich ein Kamerabild übergeben (`media_content_id`, `media_content_type`); das offizielle Beispiel zählt Hühner im Stall und stellt die Zahl als Sensor bereit.
 - **Ein AI Task ist kein Konversationsagent:** Er nutzt keine KI-Werkzeuge und kann deshalb keine Geräte steuern. Ihre Automatisierung liest das Ergebnis und führt die Aktion aus.
 - **Mit Ollama einrichten:** Wählen Sie in der Ollama-Integration „Add AI task“ und legen Sie die bevorzugte AI-Task-Entität unter Einstellungen > System > KI fest. Bildanhänge brauchen ein Modell mit Bildverarbeitung.
-- **Fragen mit `ai_task.evaluate` stellen:** Das offizielle Türklingel-Beispiel prüft ein Kamerabild auf einen Paketboten und handelt erst ab einer geschätzten Wahrscheinlichkeit von 0,9. Der Wert ist eine Schätzung, keine Garantie.
-- Satz-Auslöser und lokal verarbeitete Befehle können antworten, bevor das Modell dran ist; `conversation.process` ruft den Agenten direkt auf und überspringt Satz-Auslöser.
+- **Fragen mit `ai_task.evaluate` stellen:** Das offizielle Türklingel-Beispiel prüft ein Kamerabild auf einen Paketboten und handelt erst ab einer geschätzten Wahrscheinlichkeit von 0,9. Der Wert ist eine Schätzung, keine Garantie. Prüfen Sie die örtlichen Datenschutzregeln, bevor eine Kamera öffentl
+- Satz-Auslöser und lokal verarbeitete Befehle können antworten, bevor das Modell dran ist; richtet sich `conversation.process` an einen LLM-Agenten wie Ollama, ruft die Aktion diesen direkt auf und überspringt Satz-Auslöser.
 - Sie nutzen llama.cpp, vLLM oder LM Studio statt Ollama? Home Assistant 2026.8 hat eine llama.cpp-Integration für OpenAI-kompatible Server eingeführt.
+- **Halten Sie sicherheitskritische Automatisierungen deterministisch, grenzen Sie den Umfang des Modells ein und wählen Sie das kleinste Modell, das Ihre Befehle zuverlässig ausführt, um die Latenz niedrig zu halten.** LLM-Automatisierungen sollten kritische Funktionen verbessern, nicht besitzen.
 - **Kontextfenster im Blick behalten:** Die Ollama-Integration ist auf 8192 Token voreingestellt, und bei Gerätesteuerung zählen die freigegebenen Entitäten mit.
 - **Den Ausfall des Modells einplanen:** Grundregeln für Licht, Heizung und Alarm sollten auch funktionieren, wenn der Modellrechner aus ist.
 - [AI-Task-Integration (englisch)](https://www.home-assistant.io/integrations/ai_task/)
@@ -70,15 +79,18 @@
 - Welche KI-Automatisierungen lohnen sich im Smart Home mit lokalem LLM?
 - Die, bei denen Formulierung oder Kontext zählen: Zusammenfassungen, Erinnerungen aus mehreren Signalen oder die Bewertung eines Kamerabilds. Was sich mit Schwellenwert oder Zeitplan ausdrücken lässt, etwa Bewegungslicht, bleibt eine normale Regel.
 - Usa un modelo con tools y pruébalo
+- Ejecútalo en local vía Ollama + Home Assistant — el modelo no necesita la nube (las integraciones en línea, como la del tiempo, siguen enviando solicitudes)
+- Usa un modelo con llamada a funciones que ejecute tus órdenes con fiabilidad, tan pequeño como eso permita, y limita el alcance
 - Una tarea de IA devuelve datos a tu automatización; no puede controlar dispositivos por sí sola
 - **Un LLM añade tres cosas que faltan a las reglas: entiende el lenguaje natural, infiere la intención y razona sobre varias señales de contexto a la vez.** Úsalo donde importe el matiz; mantén reglas donde importe el determinismo. Si un simple umbral basta, quédate con la regla normal.
 - **Estos ejemplos muestran dónde una automatización con LLM supera a una regla: cada uno es un objetivo en lenguaje natural que se resuelve con el contexto actual.** Si el resultado es un mensaje o una decisión de sí o no, usa una tarea de IA (AI Task) y deja que la automatización envíe o actúe; si e
 - Cada ejemplo necesita las entidades correspondientes: una entidad de clima, presencia, un sensor de sueño o de cama y contactos de ventana. Empieza con una notificación y permite acciones sobre dispositivos cuando los resultados sean correctos.
 - **Una tarea de IA no es un agente de conversación:** no usa herramientas de IA, así que no puede controlar dispositivos. Tu automatización lee el resultado y ejecuta la acción.
 - **Configúrala con Ollama:** elige «Add AI task» en la integración de Ollama y marca la entidad preferida en Ajustes > Sistema > IA. Los adjuntos de imagen necesitan un modelo con visión.
-- **Pregunta con `ai_task.evaluate`:** el ejemplo oficial del timbre revisa una foto de la cámara en busca de un repartidor y solo actúa con una probabilidad estimada de al menos 0,9. Es una estimación, no una garantía.
-- Los disparadores por frase y los comandos locales pueden responder antes que el modelo; `conversation.process` llama al agente directamente y omite esos disparadores.
+- **Pregunta con `ai_task.evaluate`:** el ejemplo oficial del timbre revisa una foto de la cámara en busca de un repartidor y solo actúa con una probabilidad estimada de al menos 0,9. Es una estimación, no una garantía. Revisa la normativa local de privacidad antes de que una cámara capte la vía públi
+- Los disparadores por frase y los comandos locales pueden responder antes que el modelo; cuando apunta a un agente LLM como Ollama, `conversation.process` llama a ese agente directamente y omite esos disparadores.
 - ¿Usas llama.cpp, vLLM o LM Studio en lugar de Ollama? Home Assistant 2026.8 añadió una integración llama.cpp para servidores compatibles con OpenAI.
+- **Mantén las automatizaciones críticas de seguridad deterministas, limita el alcance del modelo y elige el modelo más pequeño que ejecute tus órdenes con fiabilidad para mantener baja la latencia.** Las automatizaciones con LLM deben mejorar, no poseer, las funciones críticas.
 - **Vigila la ventana de contexto:** la integración de Ollama viene con 8192 tokens y, con control de dispositivos, las entidades expuestas cuentan.
 - **Prevé que el modelo no esté disponible:** las reglas básicas de luz, calefacción y alarma deben seguir funcionando con el equipo del modelo apagado.
 - [Integración AI Task (en inglés)](https://www.home-assistant.io/integrations/ai_task/)
@@ -89,6 +101,9 @@
 - Depende del tamaño del modelo, del hardware y de cuántas entidades expongas. Un modelo que cabe entero en la GPU responde antes que uno que usa también la memoria del sistema. Mídelo en tu equipo y deja fuera del modelo los disparadores instantáneos.
 - ¿Qué automatizaciones merece la pena confiar a un LLM local?
 - Aquellas en las que importan la redacción o el contexto: resúmenes, recordatorios que combinan varias señales o la valoración de una imagen de cámara. Lo que se expresa con un umbral o un horario, como la luz por movimiento, sigue siendo una regla normal.
+- 로컬 LLM으로 상황 인식형 홈 자동화를 구축하십시오. IFTTT를 넘어서는 자연어 규칙, 예시, 프롬프트, 아키텍처 및 안전장치.
+- Ollama + Home Assistant를 통해 로컬에서 실행합니다 — 모델에는 클라우드가 필요 없습니다(날씨 같은 온라인 통합은 여전히 요청을 보냅니다)
+- 명령을 안정적으로 처리하는 함수 호출 모델을 그 조건에서 가능한 한 작은 크기로 사용하고, 범위를 제한하십시오
 - AI Task는 자동화에 데이터를 돌려줄 뿐 스스로 기기를 제어할 수 없습니다
 - **LLM은 규칙에 없는 세 가지를 추가합니다. 자연어를 이해하고, 의도를 추론하며, 여러 컨텍스트 신호를 동시에 처리합니다.** 뉘앙스가 중요한 곳에는 LLM을, 결정론이 중요한 곳에는 규칙을 사용하십시오. 단순한 임계값으로 표현할 수 있다면 일반 규칙을 그대로 사용합니다.
 - **아래 예시는 LLM 기반 자동화가 규칙보다 나은 지점을 보여 줍니다. 모두 자연어로 적은 목표를 현재 상황에 맞춰 판단하는 의도 기반 자동화입니다.** 결과가 메시지나 예/아니요 판단이라면 AI Task를 쓰고 전송이나 실행은 자동화가 맡습니다. 모델이 직접 기기를 조작해야 한다면 `conversation.process` 동작 등으로 기기 제어 권한이 있는 대화 에이전트를 호출합니다.
@@ -98,9 +113,10 @@
 - **맥락 첨부하기:** `attachments`로 카메라 이미지(`media_content_id`, `media_content_type`)를 전달할 수 있습니다. 공식 예시는 닭장 이미지에서 닭의 수를 세어 센서로 제공합니다.
 - **AI Task는 대화 에이전트가 아닙니다:** AI 도구를 사용하지 않으므로 기기를 제어할 수 없습니다. 자동화가 결과를 읽고 동작을 실행합니다.
 - **Ollama에서 설정하기:** Ollama 통합에서 ‘Add AI task’를 선택한 다음, 설정 > 시스템 > AI에서 기본 AI Task 엔티티를 지정합니다. 이미지 첨부에는 이미지를 인식하는 모델이 필요합니다.
-- **`ai_task.evaluate`로 질문하기:** 공식 초인종 예시는 카메라 이미지에 택배 기사가 있는지 확인하고, 추정 확률이 0.9 이상일 때만 동작합니다. 이 값은 추정치이며 보장이 아닙니다.
-- 문장 트리거와 로컬에서 처리되는 명령은 모델보다 먼저 응답할 수 있습니다. `conversation.process`는 에이전트를 직접 호출하므로 문장 트리거를 건너뜁니다.
+- **`ai_task.evaluate`로 질문하기:** 공식 초인종 예시는 카메라 이미지에 택배 기사가 있는지 확인하고, 추정 확률이 0.9 이상일 때만 동작합니다. 이 값은 추정치이며 보장이 아닙니다. 카메라가 공공장소나 이웃을 비추기 전에 지역의 개인정보 보호 규정을 확인하십시오.
+- 문장 트리거와 로컬에서 처리되는 명령은 모델보다 먼저 응답할 수 있습니다. `conversation.process`를 Ollama 같은 LLM 에이전트에 지정하면 해당 에이전트를 직접 호출하므로 문장 트리거를 건너뜁니다.
 - Ollama 대신 llama.cpp, vLLM, LM Studio를 사용합니까? Home Assistant 2026.8에 OpenAI 호환 서버용 llama.cpp 통합이 추가되었습니다.
+- **안전 필수 자동화는 결정론적으로 유지하고, 모델의 범위를 제한하며, 지연 시간을 낮게 유지하기 위해 명령을 안정적으로 처리하는 가장 작은 모델을 선택하십시오.** LLM 자동화는 중요한 기능을 소유하는 것이 아니라 보완해야 합니다.
 - **컨텍스트 창 확인하기:** Ollama 통합의 기본값은 8192토큰이며, 기기 제어를 켜면 노출한 엔티티도 여기에 포함됩니다.
 - **모델이 꺼진 상황 대비하기:** 조명·난방·경보의 기본 규칙은 모델 컴퓨터가 꺼져 있어도 동작해야 합니다.
 - [AI Task 통합 (영문)](https://www.home-assistant.io/integrations/ai_task/)
@@ -114,15 +130,18 @@
 - Automatisations maison IA 2026 : LLM local, règles en langage naturel, exemples avec leurs prompts et garde-fous. Dépasse le si-ceci-alors-cela.
 - **Un LLM local vous laisse écrire des automatisations comme des objectifs en langage naturel et raisonner sur le contexte — heure, présence et états de capteurs — au lieu de câbler des déclencheurs rigides.** Il tourne via Ollama et Home Assistant sur votre propre matériel, donc aucun cloud n\'est n
 - Choisir un modèle avec tools et le tester
+- Faites-le tourner en local via Ollama + Home Assistant — le modèle n\'a pas besoin du cloud (les intégrations en ligne comme la météo envoient toujours des requêtes)
+- Utilisez un modèle à appel de fonctions qui exécute vos commandes de façon fiable, aussi petit que cela le permet, et limitez le périmètre
 - Une tâche IA renvoie des données à votre automatisation ; elle ne commande pas d’appareils à elle seule
 - **Un LLM ajoute trois choses qui manquent aux règles : il comprend le langage naturel, infère l\'intention et raisonne sur plusieurs signaux de contexte à la fois.** Utilisez-le là où la nuance compte ; gardez les règles là où le déterminisme compte. Si un simple seuil suffit, gardez la règle classi
 - **Ces exemples montrent où une automatisation pilotée par LLM dépasse une règle : chacun est un objectif en langage courant évalué selon le contexte du moment.** Si le résultat est un message ou une décision oui/non, utilisez une tâche IA (AI Task) et laissez l’automatisation envoyer ou agir ; si le
 - Chaque exemple exige les entités correspondantes : une entité météo, la présence, un capteur de sommeil ou de lit, des contacts de fenêtre. Commencez par une notification et n’autorisez les actions sur les appareils qu’une fois les résultats satisfaisants.
 - **Une tâche IA n’est pas un agent de conversation :** elle n’utilise pas les outils IA et ne peut donc pas commander d’appareils. Votre automatisation lit le résultat et exécute l’action.
 - **Configuration avec Ollama :** choisissez « Add AI task » dans l’intégration Ollama, puis l’entité AI Task préférée dans Paramètres > Système > IA. Les images jointes exigent un modèle capable de les analyser.
-- **Posez une question avec `ai_task.evaluate` :** l’exemple officiel de la sonnette cherche un livreur sur une image de la caméra et n’agit qu’à partir d’une probabilité estimée de 0,9. C’est une estimation, pas une garantie.
-- Les déclencheurs par phrase et les commandes traitées localement peuvent répondre avant le modèle ; `conversation.process` appelle l’agent directement et ignore ces déclencheurs.
+- **Posez une question avec `ai_task.evaluate` :** l’exemple officiel de la sonnette cherche un livreur sur une image de la caméra et n’agit qu’à partir d’une probabilité estimée de 0,9. C’est une estimation, pas une garantie. Vérifiez les règles locales de protection de la vie privée avant qu’une cam
+- Les déclencheurs par phrase et les commandes traitées localement peuvent répondre avant le modèle ; lorsqu’elle vise un agent LLM comme Ollama, l’action `conversation.process` appelle directement cet agent et ignore ces déclencheurs.
 - Vous utilisez llama.cpp, vLLM ou LM Studio plutôt qu’Ollama ? Home Assistant 2026.8 a ajouté une intégration llama.cpp pour les serveurs compatibles OpenAI.
+- **Gardez les automatisations critiques de sécurité déterministes, limitez le périmètre du modèle et choisissez le plus petit modèle qui exécute vos commandes de façon fiable pour garder la latence basse.** Les automatisations LLM doivent améliorer, non posséder, les fonctions critiques.
 - **Surveillez la fenêtre de contexte :** l’intégration Ollama est réglée par défaut sur 8192 tokens et, avec le contrôle des appareils, les entités exposées en consomment une partie.
 - **Prévoyez l’indisponibilité du modèle :** les règles de base pour l’éclairage, le chauffage et l’alarme doivent fonctionner même quand la machine du modèle est éteinte.
 - [Intégration AI Task (en anglais)](https://www.home-assistant.io/integrations/ai_task/)
@@ -134,15 +153,18 @@
 - Quelles automatisations vaut-il la peine de confier à un LLM local ?
 - Celles où la formulation ou le contexte comptent : résumés, rappels combinant plusieurs signaux ou analyse d’une image de caméra. Ce qui s’exprime par un seuil ou un horaire, comme l’éclairage sur détection de mouvement, reste une règle classique.
 - ローカルLLMで自宅の自動化を状況対応型に。Home AssistantのAI Taskと会話エージェントの使い分け、例、ガードレールを解説します。
+- Ollama + Home Assistant でローカルに動かす——モデルにクラウドは不要（天気などのオンライン統合は引き続きリクエストを送信する）
+- 指示を確実に実行できる関数呼び出しモデルを、その範囲でできるだけ小さいサイズで使い、範囲を絞る
 - AI Taskは自動化にデータを返すだけで、単独では機器を制御できません
 - **LLM はルールに欠ける三つを加えます：自然言語を理解し、意図を推測し、複数の文脈シグナルを一度に推論します。** ニュアンスが重要な場面で使い、決定論が重要な場面ではルールを保ちましょう。 単純なしきい値で表せるものは、通常のルールのままにします。
 - **次の例は、LLMを使う自動化がルールより有利になる場面を示します。いずれも自然な言葉で書いた目的を、その時の状況に照らして判断します。** 結果がメッセージや「はい/いいえ」の判断ならAI Taskを使い、送信や実行は自動化に任せます。モデル自身に機器を操作させる場合は、`conversation.process` アクションなどで機器制御を許可した会話エージェントを呼び出します。
 - 各例には対応するエンティティが必要です。天気、在室、睡眠やベッドのセンサー、窓の開閉センサーなどです。まず通知から始め、結果が正しいことを確認してから機器操作を許可します。
 - **AI Taskは会話エージェントではありません:** AIツールを使わないため、機器を制御できません。自動化が結果を読み取り、アクションを実行します。
 - **Ollamaでの設定:** Ollama統合で「Add AI task」を選び、設定 > システム > AI で優先するAI Taskエンティティを指定します。画像の添付には画像認識に対応したモデルが必要です。
-- **`ai_task.evaluate` で質問する:** 公式のドアベルの例は、カメラ画像に配達員がいるかを確認し、推定確率が0.9以上のときだけ動作します。この値は推定であり、保証ではありません。
-- 文章トリガーやローカルで処理されるコマンドは、モデルより先に応答することがあります。`conversation.process` はエージェントを直接呼び出すため、文章トリガーは実行されません。
+- **`ai_task.evaluate` で質問する:** 公式のドアベルの例は、カメラ画像に配達員がいるかを確認し、推定確率が0.9以上のときだけ動作します。この値は推定であり、保証ではありません。カメラが公共の場所や隣人を映す前に、地域のプライバシー規則を確認してください。
+- 文章トリガーやローカルで処理されるコマンドは、モデルより先に応答することがあります。`conversation.process` の宛先がOllamaなどのLLMエージェントの場合は、そのエージェントを直接呼び出すため、文章トリガーは実行されません。
 - Ollamaの代わりにllama.cpp、vLLM、LM Studioを使う場合は、Home Assistant 2026.8で追加されたllama.cpp統合がOpenAI互換サーバーに対応します。
+- **安全に直結する自動化は決定論的に保ち、モデルの範囲を絞り、レイテンシを低く保つため、指示を確実に実行できる最小のモデルを選びましょう。** LLM 自動化は重要機能を強化すべきであり、所有すべきではありません。
 - **コンテキスト長に注意:** Ollama統合の既定値は8192トークンで、機器制御を有効にすると公開したエンティティもここに含まれます。
 - **モデルが停止した場合に備える:** 照明・暖房・警報の基本ルールは、モデル用のPCが停止していても動くようにします。
 - [AI Task統合(英語)](https://www.home-assistant.io/integrations/ai_task/)
@@ -157,15 +179,18 @@
 - Automações domésticas com IA 2026: LLM local além do se-isto-então. Regras em linguagem natural, exemplos, prompts, arquitetura e salvaguardas.
 - **Um LLM local deixa você escrever automações como objetivos em linguagem natural e raciocinar sobre o contexto — hora, presença e estados de sensores — em vez de cablear gatilhos rígidos.** Ele roda via Ollama e Home Assistant no seu próprio hardware, sem precisar de nuvem.
 - Use um modelo com tools e teste
+- Rode-o localmente via Ollama + Home Assistant — o modelo não precisa de nuvem (integrações online, como a de clima, continuam enviando solicitações)
+- Use um modelo com chamada de funções que execute seus comandos com confiabilidade, tão pequeno quanto isso permitir, e restrinja o escopo
 - Uma tarefa de IA devolve dados à automação; sozinha, ela não controla dispositivos
 - **Um LLM acrescenta três coisas que faltam às regras: entende a linguagem natural, infere a intenção e raciocina sobre vários sinais de contexto de uma vez.** Use-o onde a nuance importa; mantenha regras onde o determinismo importa. Se um simples limite resolve, mantenha a regra comum.
 - **Estes exemplos mostram onde uma automação com LLM supera uma regra: cada um é um objetivo em linguagem natural resolvido com o contexto do momento.** Se o resultado for uma mensagem ou uma decisão de sim ou não, use uma tarefa de IA (AI Task) e deixe a automação enviar ou agir; se o modelo precisa
 - Cada exemplo precisa das entidades correspondentes: uma entidade de clima, presença, um sensor de sono ou de cama e contatos de janela. Comece com uma notificação e libere ações em dispositivos quando os resultados estiverem corretos.
 - **Uma tarefa de IA não é um agente de conversa:** ela não usa ferramentas de IA, portanto não controla dispositivos. A automação lê o resultado e executa a ação.
 - **Configuração com Ollama:** escolha “Add AI task” na integração do Ollama e defina a entidade preferida em Configurações > Sistema > IA. Anexos de imagem exigem um modelo com visão.
-- **Pergunte com `ai_task.evaluate`:** o exemplo oficial da campainha procura um entregador em uma imagem da câmera e só age com probabilidade estimada de pelo menos 0,9. É uma estimativa, não uma garantia.
-- Gatilhos por frase e comandos tratados localmente podem responder antes do modelo; `conversation.process` chama o agente diretamente e ignora esses gatilhos.
+- **Pergunte com `ai_task.evaluate`:** o exemplo oficial da campainha procura um entregador em uma imagem da câmera e só age com probabilidade estimada de pelo menos 0,9. É uma estimativa, não uma garantia. Verifique as regras locais de privacidade antes que uma câmera capte espaços públicos ou vizinh
+- Gatilhos por frase e comandos tratados localmente podem responder antes do modelo; quando direcionada a um agente LLM como o Ollama, a ação `conversation.process` chama esse agente diretamente e ignora esses gatilhos.
 - Usa llama.cpp, vLLM ou LM Studio em vez do Ollama? O Home Assistant 2026.8 adicionou uma integração llama.cpp para servidores compatíveis com a OpenAI.
+- **Mantenha as automações críticas de segurança determinísticas, restrinja o escopo do modelo e escolha o menor modelo que execute seus comandos com confiabilidade para manter a latência baixa.** As automações com LLM devem aprimorar, não possuir, as funções críticas.
 - **Fique de olho na janela de contexto:** a integração do Ollama vem com 8192 tokens e, com controle de dispositivos, as entidades expostas contam.
 - **Preveja o modelo fora do ar:** as regras básicas de luz, aquecimento e alarme devem continuar funcionando com o computador do modelo desligado.
 - [Integração AI Task (em inglês)](https://www.home-assistant.io/integrations/ai_task/)
@@ -177,15 +202,18 @@
 - Quais automações vale a pena entregar a um LLM local?
 - Aquelas em que a redação ou o contexto importam: resumos, lembretes que combinam vários sinais ou a avaliação de uma imagem de câmera. O que um limite ou um horário expressa, como luz por movimento, continua sendo uma regra comum.
 - 用本地LLM让家居自动化读懂情境：Home Assistant中AI Task与对话代理如何分工、附带提示词示例、整体架构以及保证可靠运行的安全护栏。
+- 经由 Ollama + Home Assistant 在本地运行——模型无需云端（天气等在线集成仍会发送请求）
+- 使用能可靠执行你指令的函数调用模型，在此前提下尽量选小的，并限制范围
 - AI Task只把数据返回给自动化，本身不能控制设备
 - **LLM 带来规则所缺的三样东西：它理解自然语言、推断意图，并同时就多个情境信号进行推理。** 在细微差别重要之处用它；在确定性重要之处保留规则。能用简单阈值表达的事情，继续用普通规则即可。
 - **下面的例子展示了LLM自动化优于固定规则的场景：每个例子都是用日常语言写下的目标，并结合当下情境判断。** 如果结果只是一条消息或一个是/否判断，请使用AI Task，由自动化负责发送或执行；如果要让模型自己操作设备，请调用开启了设备控制的对话代理，例如使用 `conversation.process` 动作。
 - 每个例子都需要对应的实体：天气实体、在家状态、睡眠或床垫传感器、窗户开合传感器。先从通知开始，结果可靠后再允许操作设备。
 - **AI Task不是对话代理：**它不使用AI工具，因此无法控制设备。由你的自动化读取结果并执行动作。
 - **在Ollama中设置：**在Ollama集成中选择“Add AI task”，再到 设置 > 系统 > AI 中指定首选的AI Task实体。图片附件需要支持视觉的模型。
-- **用 `ai_task.evaluate` 提问：**官方门铃示例检查摄像头画面中是否有快递员，仅当估计概率达到0.9及以上时才执行。该数值是估计，并非保证。
-- 语句触发器和本地处理的指令可能先于模型作出回应；`conversation.process` 直接调用代理，不会运行语句触发器。
+- **用 `ai_task.evaluate` 提问：**官方门铃示例检查摄像头画面中是否有快递员，仅当估计概率达到0.9及以上时才执行。该数值是估计，并非保证。让摄像头拍到公共区域或邻居之前，请先查看当地的隐私规定。
+- 语句触发器和本地处理的指令可能先于模型作出回应；当 `conversation.process` 指向Ollama等LLM代理时，它会直接调用该代理，不会运行语句触发器。
 - 如果用llama.cpp、vLLM或LM Studio代替Ollama，Home Assistant 2026.8新增的llama.cpp集成支持OpenAI兼容服务器。
+- **把安全攸关的自动化保持为确定性，限制模型的范围，并选用能可靠执行指令的最小模型以保持低延迟。** LLM 自动化应当增强而非掌管关键功能。
 - **留意上下文窗口：**Ollama集成默认8192个token，开启设备控制后，已公开的实体也占用其中。
 - **考虑模型离线的情况：**即使运行模型的电脑关机，照明、供暖和警报的基本规则也应照常工作。
 - [AI Task 集成（英文）](https://www.home-assistant.io/integrations/ai_task/)
