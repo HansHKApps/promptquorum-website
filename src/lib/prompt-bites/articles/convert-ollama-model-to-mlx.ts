@@ -170,7 +170,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Ollama, GGUF, Safetensors zu MLX konvertieren 2026',
     metaDescription: 'mlx-lm konvertiert Ollama- oder GGUF-Dateien nicht direkt. Laden Sie ein MLX-Modell von mlx-community oder wandeln Sie Safetensors mit mlx_lm.convert um.',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     leadAnswerBlock: '<strong>mlx-lm liest den Ollama-Speicher nicht.</strong> Fertige MLX-Modelle gibt es bei mlx-community, oder Sie wandeln die originalen Safetensors von Hugging Face am Mac mit mlx_lm.convert um.',
@@ -250,6 +250,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Zugriff auf ein zugangsbeschränktes Modell verweigert:</strong> Akzeptieren Sie die Bedingungen auf der Modellseite und melden Sie sich mit <code>hf auth login</code> an.',
           '<strong>Das Modell benötigt eigenen Code:</strong> Setzen Sie <code>--trust-remote-code</code> nur, wenn Sie dem Repository vertrauen, denn dabei wird dessen Code ausgeführt.',
           '<strong>Architektur nicht unterstützt:</strong> Aktualisieren Sie mit <code>pip install -U mlx-lm</code> und prüfen Sie, ob mlx-lm die Modellfamilie unterstützt.',
+          '<strong>pip findet keine passende Distribution (No matching distribution):</strong> Ursache kann ein nicht natives Python sein. Laut der MLX-Installationsanleitung läuft auf einem Mac mit Apple Silicon die x86-Variante, wenn <code>platform.processor()</code> den Wert <code>i386</code> statt <code>arm</code> liefert. Verwenden Sie ein natives arm-Python und deaktivieren Sie beim Terminal „Mit Rosetta öffnen“, falls die Option gesetzt ist.',
         ],
       },
       body3: {
@@ -257,6 +258,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Ollama 0.19, angekündigt am 30. März 2026, brachte eine MLX-basierte Engine für Apple Silicon. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Die Ollama-Ankündigung</a> beschreibt sie als Preview für Macs mit mehr als 32 GB Unified Memory, gestartet mit Qwen3.5-35B-A3B. Seit <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Version 0.40</a> (25. September 2026) laufen laut den Versionshinweisen von Ollama die von der MLX-Runtime unterstützten Modellarchitekturen auf Apple Silicon automatisch über MLX.',
           'Ollama dokumentiert keinen Weg, gespeicherte Modelle für mlx-lm zu exportieren. Für ein MLX-Modell zur Nutzung mit mlx-lm gelten weiterhin die obigen Schritte: ein vorkonvertiertes mlx-community-Modell verwenden oder die originalen Hugging-Face-Gewichte selbst konvertieren.',
+          'Wenn Sie MLX nur innerhalb von Ollama nutzen möchten, ist eventuell keine Konvertierung nötig: In der Ollama-Bibliothek führt die <a href="https://ollama.com/library/gemma4/tags" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Tag-Liste von gemma4</a> Tags mit <code>-mlx</code> im Namen, etwa <code>gemma4:12b-mlx</code> (Stand: 19. Dezember 2026). Diese Tags sind für Ollama bestimmt und werden getrennt von den Modellen der obigen mlx-lm-Schritte verwaltet.',
         ],
       },
       faq: {
@@ -310,6 +312,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ollama-FAQ — Speicherort der Modelle](https://docs.ollama.com/faq)',
           '[gguf2mlx auf PyPI — Beschreibung des GGUF-Konverters durch den Entwickler](https://pypi.org/project/gguf2mlx/)',
           '[Model Card und Lizenz von Meta Llama 3 8B](https://huggingface.co/meta-llama/Meta-Llama-3-8B)',
+          '[MLX-Installationsanleitung — natives Python und Rosetta](https://ml-explore.github.io/mlx/build/html/install.html)',
+          '[Ollama-Bibliothek — Tags von gemma4](https://ollama.com/library/gemma4/tags)',
         ],
       },
     },
@@ -474,7 +478,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Ollama・GGUFをMLXに変換する方法 2026',
     metaDescription: 'mlx-lmはOllamaやGGUFのファイルを直接変換できません。mlx-communityの変換済みモデルを使うか、Hugging Faceのsafetensorsをmlx_lm.convertで変換します。',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     leadAnswerBlock: '<strong>mlx-lmはOllamaの保存領域を読めません。</strong>mlx-communityの変換済みモデルを使うか、Hugging Faceの元のsafetensorsをMac上のmlx_lm.convertで変換します。',
@@ -554,6 +558,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>アクセス制限のあるモデルで拒否される：</strong>モデルページで規約に同意し、<code>hf auth login</code>でサインインしてください。',
           '<strong>モデルに独自コードが必要：</strong>リポジトリのコードが実行されるため、信頼できる場合にのみ<code>--trust-remote-code</code>を追加してください。',
           '<strong>アーキテクチャが未対応：</strong><code>pip install -U mlx-lm</code>で更新し、mlx-lmがそのモデルファミリーに対応しているか確認してください。',
+          '<strong>pipで対応するパッケージが見つからない（No matching distribution）：</strong>ネイティブでないPythonが原因の可能性があります。MLXのインストール手順によると、Apple Silicon Macで<code>platform.processor()</code>が<code>arm</code>ではなく<code>i386</code>を返す場合はx86版です。ネイティブのarm版Pythonを使い、ターミナルで「Rosettaを使用して開く」が有効ならオフにしてください。',
         ],
       },
       body3: {
@@ -561,6 +566,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '2026年3月30日に発表されたOllama 0.19で、Apple Silicon向けのMLXベースのエンジンが追加されました。<a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollamaの公式発表</a>では、32 GBを超えるユニファイドメモリを搭載したMac向けのプレビューとして説明されており、Qwen3.5-35B-A3Bで開始されました。<a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">バージョン0.40</a>（2026年9月25日）以降は、Ollamaのリリースノートによると、MLXランタイムが対応するモデルアーキテクチャはApple Silicon上で自動的にMLXで動作します。',
           'Ollamaは、保存済みモデルをmlx-lm向けにエクスポートする方法を公開していません。mlx-lmで使うMLXモデルが必要な場合は、上記の手順が引き続き当てはまります。mlx-communityの事前変換済みモデルを使うか、元のHugging Faceの重みを自分で変換してください。',
+          'Ollama内でMLXを使いたいだけなら、変換が不要な場合があります。2026年12月19日に確認した時点で、Ollamaライブラリの<a href="https://ollama.com/library/gemma4/tags" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gemma4のタグ一覧</a>には、<code>gemma4:12b-mlx</code>のように名前に<code>-mlx</code>が付くタグがあります。これらはOllama用で、上記のmlx-lmの手順で使うモデルとは別に管理されます。',
         ],
       },
       faq: {
@@ -614,6 +620,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ollama FAQ — モデルの保存場所](https://docs.ollama.com/faq)',
           '[PyPIのgguf2mlx — 開発者によるGGUF変換ツールの説明](https://pypi.org/project/gguf2mlx/)',
           '[Meta Llama 3 8Bのモデルカードとライセンス](https://huggingface.co/meta-llama/Meta-Llama-3-8B)',
+          '[MLXのインストール手順 — ネイティブPythonとRosetta](https://ml-explore.github.io/mlx/build/html/install.html)',
+          '[Ollamaライブラリ — gemma4のタグ一覧](https://ollama.com/library/gemma4/tags)',
         ],
       },
     },
@@ -1255,7 +1263,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Ollama·GGUF 모델 MLX 변환 방법 (2026)',
     metaDescription: 'mlx-lm은 Ollama·GGUF 파일을 직접 변환하지 못합니다. mlx-community 모델을 쓰거나 safetensors를 변환하십시오.',
     publishDate: '2026-05-22',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['Llama 3', 'Qwen3.5', 'Mistral', 'DeepSeek V4.1 Flash'],
@@ -1362,6 +1370,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>접근 제한 모델에서 거부됨:</strong> 모델 페이지에서 약관에 동의한 뒤 <code>hf auth login</code>으로 로그인하십시오.',
           '<strong>모델에 자체 코드가 필요함:</strong> 저장소의 코드가 실행되므로 신뢰하는 경우에만 <code>--trust-remote-code</code>를 추가하십시오.',
           '<strong>지원하지 않는 아키텍처:</strong> <code>pip install -U mlx-lm</code>으로 업데이트하고 mlx-lm이 해당 모델 계열을 지원하는지 확인하십시오.',
+          '<strong>pip에서 맞는 배포판을 찾지 못함(No matching distribution):</strong> 네이티브가 아닌 Python이 원인일 수 있습니다. MLX 설치 문서에 따르면 Apple Silicon Mac에서 <code>platform.processor()</code>가 <code>arm</code>이 아니라 <code>i386</code>을 반환하면 x86용 Python입니다. 네이티브 arm Python을 사용하고, 터미널에 \'Rosetta를 사용하여 열기\'가 켜져 있으면 끄십시오.',
         ],
       },
       body3: {
@@ -1369,6 +1378,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '2026년 3월 30일에 발표된 Ollama 0.19는 Apple Silicon용 MLX 기반 엔진을 추가했습니다. <a href="https://ollama.com/blog/mlx" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Ollama 공지</a>는 이를 통합 메모리 32 GB 초과 Mac을 위한 프리뷰로 설명하며, Qwen3.5-35B-A3B로 시작되었습니다. Ollama 릴리스 노트에 따르면 <a href="https://github.com/ollama/ollama/releases/tag/v0.40.0" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">0.40 버전</a>(2026년 9월 25일)부터는 MLX 런타임이 지원하는 모델 아키텍처가 Apple Silicon에서 자동으로 MLX로 실행됩니다.',
           'Ollama는 저장된 모델을 mlx-lm용으로 내보내는 방법을 문서화하지 않았습니다. mlx-lm에서 사용할 MLX 모델이 필요하다면 위 단계가 그대로 적용됩니다. mlx-community의 사전 변환 모델을 사용하거나 원본 Hugging Face 가중치를 직접 변환하십시오.',
+          'Ollama 안에서 MLX를 쓰는 것이 목적이라면 변환이 필요 없을 수 있습니다. 2026년 12월 19일 확인 기준, Ollama 라이브러리의 <a href="https://ollama.com/library/gemma4/tags" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gemma4 태그 목록</a>에는 <code>gemma4:12b-mlx</code>처럼 이름에 <code>-mlx</code>가 붙은 태그가 있습니다. 이 태그는 Ollama용이며, 위의 mlx-lm 절차에서 쓰는 모델과는 따로 관리됩니다.',
         ],
       },
       faq: {
@@ -1424,6 +1434,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[Ollama FAQ — 모델 저장 위치](https://docs.ollama.com/faq)',
           '[PyPI의 gguf2mlx — 개발자의 GGUF 변환 도구 설명](https://pypi.org/project/gguf2mlx/)',
           '[Meta Llama 3 8B 모델 카드와 라이선스](https://huggingface.co/meta-llama/Meta-Llama-3-8B)',
+          '[MLX 설치 문서 — 네이티브 Python과 Rosetta](https://ml-explore.github.io/mlx/build/html/install.html)',
+          '[Ollama 라이브러리 — gemma4 태그 목록](https://ollama.com/library/gemma4/tags)',
         ],
       },
     },

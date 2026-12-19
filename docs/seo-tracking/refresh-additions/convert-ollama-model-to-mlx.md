@@ -602,3 +602,17 @@
 - 160. 예, 프리뷰로 제공됩니다. Ollama 0.19(2026년 3월 30일)는 Apple Silicon용 MLX 기반 엔진을 추가했으며, 통합 메모리 32 GB 초과 Mac을 대상으로 발표되어 Qwen :: allowed (fact): preview-only answer is out of date since Ollama 0.40
 - 161. [CPU 전용 최고의 Ollama 모델](/ko/prompt-bites/best-ollama-models-cpu-only) -- best Ollama models CPU-only :: allowed (language rule): caption restored, but in the page language instead of English
 - 162. [MacBook 로컬 LLM 최고의 eGPU 설정 2026](/ko/prompt-bites/best-egpu-setup-for-macbook-local-llm-2026) -- eGPU setup f :: allowed (language rule): caption restored, but in the page language instead of English
+
+## 2026-12-19 (vs origin/main)
+- <strong>pip findet keine passende Distribution (No matching distribution):</strong> Ursache kann ein nicht natives Python sein. Laut der MLX-Installationsanleitung läuft auf einem Mac mit Apple Silicon die x86-Variante, wenn <code>platform.processor()</code> den Wert <code>i386</code> statt <code>ar
+- Wenn Sie MLX nur innerhalb von Ollama nutzen möchten, ist eventuell keine Konvertierung nötig: In der Ollama-Bibliothek führt die <a href="https://ollama.com/library/gemma4/tags" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">Tag-Liste von gemma4</a> Tags mit <code>-m
+- [MLX-Installationsanleitung — natives Python und Rosetta](https://ml-explore.github.io/mlx/build/html/install.html)
+- [Ollama-Bibliothek — Tags von gemma4](https://ollama.com/library/gemma4/tags)
+- <strong>pipで対応するパッケージが見つからない（No matching distribution）：</strong>ネイティブでないPythonが原因の可能性があります。MLXのインストール手順によると、Apple Silicon Macで<code>platform.processor()</code>が<code>arm</code>ではなく<code>i386</code>を返す場合はx86版です。ネイティブのarm版Pythonを使い、ターミナルで「Rosettaを使用して開く」が有効ならオフにしてください。
+- Ollama内でMLXを使いたいだけなら、変換が不要な場合があります。2026年12月19日に確認した時点で、Ollamaライブラリの<a href="https://ollama.com/library/gemma4/tags" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gemma4のタグ一覧</a>には、<code>gemma4:12b-mlx</code>のように名前に<code>-mlx</code>が付くタグがあります。これらはOllama用で、上記のmlx-lmの手順
+- [MLXのインストール手順 — ネイティブPythonとRosetta](https://ml-explore.github.io/mlx/build/html/install.html)
+- [Ollamaライブラリ — gemma4のタグ一覧](https://ollama.com/library/gemma4/tags)
+- <strong>pip에서 맞는 배포판을 찾지 못함(No matching distribution):</strong> 네이티브가 아닌 Python이 원인일 수 있습니다. MLX 설치 문서에 따르면 Apple Silicon Mac에서 <code>platform.processor()</code>가 <code>arm</code>이 아니라 <code>i386</code>을 반환하면 x86용 Python입니다. 네이티브 arm Python을 사용하고, 터미널에 \'Rosetta를 사용하여 열기\'가 켜져 있으면 끄십시오.
+- Ollama 안에서 MLX를 쓰는 것이 목적이라면 변환이 필요 없을 수 있습니다. 2026년 12월 19일 확인 기준, Ollama 라이브러리의 <a href="https://ollama.com/library/gemma4/tags" rel="noopener noreferrer" target="_blank" class="text-primary hover:underline">gemma4 태그 목록</a>에는 <code>gemma4:12b-mlx</code>처럼 이름에 <code>-mlx</code>가 붙은 태그가 있습니다. 이 태그는 
+- [MLX 설치 문서 — 네이티브 Python과 Rosetta](https://ml-explore.github.io/mlx/build/html/install.html)
+- [Ollama 라이브러리 — gemma4 태그 목록](https://ollama.com/library/gemma4/tags)
