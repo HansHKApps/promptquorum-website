@@ -534,7 +534,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Models:** For the Skales app as a whole, the maker names a free trial model, your own provider keys, Skales Local, Ollama and LM Studio; which of these the phone app supports was not checked.',
           '**Requirements and price:** iOS 16+ per the maker. Skales is free for private use, education and businesses of up to two people; the App Store price and the phone app\'s version were not read, because the listing was seen by title only.',
           '**Privacy and licence:** The privacy notice describes Skales as installed programs, not a cloud service, with API keys held in the operating system\'s secure storage on Android and iOS. The licence is proprietary and the source code is not published, so these claims cannot be audited independently.',
-          '**Install path:** App Store (the listing is titled Skales). The desktop version 12.9.65 was released on 10 November 2026; the phone app\'s own version was not checked.',
+          '**Install path:** App Store (the listing is titled Skales). The desktop version 12.9.70 was released on 24 November 2026; the phone app\'s own version was not checked.',
         ],
         callouts: [
           {
@@ -1350,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelle:** Für die Skales-App insgesamt nennt der Hersteller ein kostenloses Testmodell, eigene Anbieter-Schlüssel, Skales Local, Ollama und LM Studio; welche davon die Handy-App unterstützt, haben wir nicht geprüft.',
           '**Anforderungen und Preis:** iOS 16 oder neuer laut Hersteller. Skales ist für private Nutzung, Bildung und Unternehmen mit bis zu zwei Personen kostenlos; den App-Store-Preis und die Version der Handy-App haben wir nicht gelesen, weil der Eintrag nur dem Titel nach gesehen wurde.',
           '**Datenschutz und Lizenz:** Die Datenschutzerklärung beschreibt Skales als installierte Programme, nicht als Cloud-Dienst; API-Schlüssel liegen unter Android und iOS im sicheren Speicher des Betriebssystems. Die Lizenz ist proprietär und der Quellcode nicht veröffentlicht, daher lassen sich diese Angaben nicht unabhängig prüfen.',
-          '**Installationsweg:** App Store (der Eintrag heißt Skales). Die Desktop-Version 12.9.65 erschien am 10. November 2026; die Version der Handy-App haben wir nicht geprüft.',
+          '**Installationsweg:** App Store (der Eintrag heißt Skales). Die Desktop-Version 12.9.70 erschien am 24. November 2026; die Version der Handy-App haben wir nicht geprüft.',
         ],
         callouts: [
           {
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**モデル：**Skalesアプリ全体について、開発元は無料の試用モデル、自分のプロバイダーキー、Skales Local、Ollama、LM Studioを挙げています。スマートフォンアプリがどれに対応するかは確認していません。',
           '**動作要件と価格：**開発元によるとiOS 16以降。Skalesは個人利用、教育、2人までの事業者なら無料です。App Storeの価格とスマートフォンアプリのバージョンは、掲載ページをタイトルしか確認できていないため読んでいません。',
           '**プライバシーとライセンス：**プライバシー通知は、Skalesをクラウドサービスではなくインストール型のプログラムと説明し、APIキーはAndroidとiOSではOSの安全なストレージに保管されるとしています。ライセンスはプロプライエタリでソースコードは公開されていないため、これらの記述を独立して検証することはできません。',
-          '**入手経路：**App Store（掲載タイトルはSkales）。デスクトップ版12.9.65は2026年11月10日公開です。スマートフォンアプリ自体のバージョンは確認していません。',
+          '**入手経路：**App Store（掲載タイトルはSkales）。デスクトップ版12.9.70は2026年11月24日公開です。スマートフォンアプリ自体のバージョンは確認していません。',
         ],
         callouts: [
           {
@@ -2990,7 +2990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modèles :** Pour l’appli Skales dans son ensemble, l’éditeur cite un modèle d’essai gratuit, vos propres clés de fournisseur, Skales Local, Ollama et LM Studio ; nous n’avons pas vérifié lesquels l’appli mobile prend en charge.',
           '**Configuration et prix :** iOS 16 ou ultérieur selon l’éditeur. Skales est gratuit pour un usage privé, l’éducation et les entreprises de deux personnes au plus ; nous n’avons pas lu le prix sur l’App Store ni la version de l’appli mobile, car la fiche n’a été vue que par son titre.',
           '**Confidentialité et licence :** L’avis de confidentialité décrit Skales comme des programmes installés, et non comme un service cloud ; les clés d’API sont conservées dans le stockage sécurisé du système sur Android et iOS. La licence est propriétaire et le code source n’est pas publié ; ces affirmations ne peuvent donc pas être auditées de façon indépendante.',
-          '**Voie d’installation :** App Store (la fiche s’intitule Skales). La version de bureau 12.9.65 a été publiée le 10 novembre 2026 ; nous n’avons pas vérifié la version propre à l’appli mobile.',
+          '**Voie d’installation :** App Store (la fiche s’intitule Skales). La version de bureau 12.9.70 a été publiée le 24 novembre 2026 ; nous n’avons pas vérifié la version propre à l’appli mobile.',
         ],
         callouts: [
           {
@@ -3806,7 +3806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**模型：**就 Skales 应用整体而言，开发者列出了免费试用模型、你自己的服务商密钥、Skales Local、Ollama 和 LM Studio；手机应用支持其中哪些，我们没有核实。',
           '**要求与价格：**据开发者称需要 iOS 16 或更高。Skales 对个人使用、教育和不超过两人的企业免费；我们只看到了 App Store 页面的标题，因此没有读取 App Store 价格和手机应用的版本。',
           '**隐私与许可：**隐私声明把 Skales 描述为安装在本机的程序，而非云服务；在 Android 和 iOS 上，API 密钥保存在操作系统的安全存储中。许可为专有，源代码未公开，因此这些说法无法被独立审计。',
-          '**安装途径：**App Store（页面标题为 Skales）。桌面版 12.9.65 发布于 2026 年 11 月 10 日；手机应用自身的版本我们没有核实。',
+          '**安装途径：**App Store（页面标题为 Skales）。桌面版 12.9.70 发布于 2026 年 11 月 24 日；手机应用自身的版本我们没有核实。',
         ],
         callouts: [
           {
@@ -4622,7 +4622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelos:** Para la app Skales en conjunto, el desarrollador menciona un modelo de prueba gratuito, tus propias claves de proveedor, Skales Local, Ollama y LM Studio; no comprobamos cuáles admite la app móvil.',
           '**Requisitos y precio:** iOS 16 o posterior según el desarrollador. Skales es gratis para uso privado, educación y empresas de hasta dos personas; no leímos el precio de la App Store ni la versión de la app móvil, porque la ficha solo se vio por su título.',
           '**Privacidad y licencia:** El aviso de privacidad describe Skales como programas instalados, no como un servicio en la nube; las claves de API se guardan en el almacenamiento seguro del sistema operativo en Android e iOS. La licencia es propietaria y el código fuente no está publicado, por lo que estas afirmaciones no se pueden auditar de forma independiente.',
-          '**Vía de instalación:** App Store (la ficha se titula Skales). La versión de escritorio 12.9.65 se publicó el 10 de noviembre de 2026; no comprobamos la versión propia de la app móvil.',
+          '**Vía de instalación:** App Store (la ficha se titula Skales). La versión de escritorio 12.9.70 se publicó el 24 de noviembre de 2026; no comprobamos la versión propia de la app móvil.',
         ],
         callouts: [
           {
@@ -5440,7 +5440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**모델:** Skales 앱 전체 기준으로 개발사는 무료 체험 모델, 자신의 제공업체 키, Skales Local, Ollama, LM Studio를 언급합니다. 휴대폰 앱이 이 중 무엇을 지원하는지는 확인하지 않았습니다.',
           '**요구 사항과 가격:** 개발사에 따르면 iOS 16 이상. Skales는 개인 사용, 교육, 2인 이하 사업체에는 무료입니다. 등록 정보는 제목만 확인했기 때문에 App Store 가격과 휴대폰 앱의 버전은 읽지 못했습니다.',
           '**개인정보와 라이선스:** 개인정보 처리 안내는 Skales를 클라우드 서비스가 아닌 설치형 프로그램으로 설명하며, Android와 iOS에서는 API 키를 운영체제의 보안 저장소에 보관한다고 밝힙니다. 라이선스는 독점이고 소스 코드는 공개되지 않아 이 설명들을 독립적으로 검증할 수 없습니다.',
-          '**설치 경로:** App Store(등록 정보 제목은 Skales). 데스크톱 버전 12.9.65는 2026년 11월 10일에 출시되었으며, 휴대폰 앱 자체의 버전은 확인하지 않았습니다.',
+          '**설치 경로:** App Store(등록 정보 제목은 Skales). 데스크톱 버전 12.9.70은 2026년 11월 24일에 출시되었으며, 휴대폰 앱 자체의 버전은 확인하지 않았습니다.',
         ],
         callouts: [
           {
@@ -6259,7 +6259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelos:** Para o app Skales como um todo, o desenvolvedor cita um modelo de teste gratuito, suas próprias chaves de provedor, Skales Local, Ollama e LM Studio; não verificamos quais deles o app do celular suporta.',
           '**Requisitos e preço:** iOS 16 ou superior segundo o desenvolvedor. O Skales é gratuito para uso privado, educação e empresas de até duas pessoas; não lemos o preço na App Store nem a versão do app do celular, porque a página só foi vista pelo título.',
           '**Privacidade e licença:** O aviso de privacidade descreve o Skales como programas instalados, não como um serviço em nuvem; as chaves de API ficam no armazenamento seguro do sistema operacional no Android e no iOS. A licença é proprietária e o código-fonte não é publicado, então essas afirmações não podem ser auditadas de forma independente.',
-          '**Caminho de instalação:** App Store (a página se chama Skales). A versão para desktop 12.9.65 foi lançada em 10 de novembro de 2026; não verificamos a versão própria do app do celular.',
+          '**Caminho de instalação:** App Store (a página se chama Skales). A versão para desktop 12.9.70 foi lançada em 24 de novembro de 2026; não verificamos a versão própria do app do celular.',
         ],
         callouts: [
           {
@@ -7075,7 +7075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**النماذج:** بالنسبة إلى تطبيق Skales ككل، يذكر المطوّر نموذجًا تجريبيًا مجانيًا ومفاتيح المزوّد الخاصة بك وSkales Local وOllama وLM Studio؛ ولم نتحقق مما يدعمه تطبيق الهاتف منها.',
           '**المتطلبات والسعر:** iOS 16 أو أحدث بحسب المطوّر. Skales مجاني للاستخدام الخاص والتعليم والشركات حتى شخصين؛ ولم نقرأ سعر App Store ولا إصدار تطبيق الهاتف لأننا رأينا عنوان الصفحة فقط.',
           '**الخصوصية والترخيص:** يصف إشعار الخصوصية Skales بأنه برامج مثبّتة وليس خدمة سحابية، وتُحفظ مفاتيح API في التخزين الآمن لنظام التشغيل على Android وiOS. الترخيص مغلق المصدر والشيفرة المصدرية غير منشورة، لذلك لا يمكن تدقيق هذه الادعاءات بصورة مستقلة.',
-          '**طريقة التثبيت:** App Store (عنوان الصفحة Skales). صدر إصدار سطح المكتب 12.9.65 في 10 نوفمبر 2026؛ ولم نتحقق من إصدار تطبيق الهاتف نفسه.',
+          '**طريقة التثبيت:** App Store (عنوان الصفحة Skales). صدر إصدار سطح المكتب 12.9.70 في 24 نوفمبر 2026؛ ولم نتحقق من إصدار تطبيق الهاتف نفسه.',
         ],
         callouts: [
           {
