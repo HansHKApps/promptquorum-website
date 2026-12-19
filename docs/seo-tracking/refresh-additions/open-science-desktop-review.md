@@ -1,7 +1,11 @@
 
 ## 2026-12-19 (vs origin/main)
 - Open Science Desktop (formerly Open Science) is a free, MIT-licensed desktop app for macOS, Windows and Linux. It bundles an AI agent workbench for research: literature searches, code, notebooks, figures and reports, with project files and run history kept in local folders. You can use built-in free
+- Open Science Desktop review: free, MIT-licensed AI research workbench for macOS, Windows and Linux. Free or own models, local files, privacy limits.
+- Open Science Desktop is a free, MIT-licensed AI research workbench with local project folders and free or own models. Install, privacy limits, alternatives.
+- Researchers, students and developers who want an agent workbench for literature, code and reports on their own computer and are happy to pick a built-in cloud model, bring a provider key or connect a local endpoint
 - **Open Science Desktop is a free, MIT-licensed desktop app whose AI agent searches literature, runs code and notebooks and writes reports from your project folders.** It ships no local model: you choose a free cloud model, your own key or a local endpoint.
+- Price: the app is free, with built-in free cloud models; paid providers bill their own usage.
 - Bundles an OpenCode agent runtime; free cloud, own-key or local models.
 - Installers are published for macOS, Windows and Linux; the latest release is v0.7.4.
 - The app is free under the MIT license; built-in free cloud models exist, and paid providers bill their own usage.
@@ -11,6 +15,7 @@
 - Local models: the custom endpoint setting accepts a local Ollama server (default address 127.0.0.1:11434/v1, no key needed) or an OpenAI- or Anthropic-compatible server, and can fetch its model list.
 - Version 0.7.4 is mainly a fix release: terminals follow the accounts chosen in Settings, and the browser client is easier to use on a phone.
 - The built-in free models come from [OpenCode Zen](https://opencode.ai/docs/zen), a cloud service of the OpenCode team, so prompts sent to them leave your computer. Its documentation says the models are hosted in the US and EU and that providers generally do not retain data or train on it, with liste
+- **Open Science Desktop fits people who want an agent workbench on their own computer and can choose where the model runs: a built-in free cloud model, their own provider key or a local endpoint.**
 - Not a fit: anyone who needs a confirmed fully offline tool. PromptQuorum has not checked whether the app works with no internet connection, even with a local model.
 - Unverified: how well a local model works in the app. Settings offer a local Ollama endpoint, but PromptQuorum did not run one.
 - Unverified: the maker\'s docs page still describes unsigned-build warnings and a macOS workaround, and the download page says the Linux packages are x86_64 only. GitHub says macOS builds are signed and release v0.7.4 also lists ARM64 Linux packages. This review follows GitHub.
@@ -21,12 +26,18 @@
 - The repository belongs to the ai4s-research organisation. Its page says it is sponsored and primarily maintained by APEVON TECHNOLOGIES PTE. LTD. in Singapore, and several core maintainers are APEVON team members.
 - Which interface languages does it have?
 - The README lists English, Simplified Chinese, Japanese, Spanish, German, French and Korean. Portuguese (Brazil) and Arabic are registered but cannot be selected yet.
+- **Open Science Desktop is worth a look if you want a free, inspectable research workbench on your own computer and accept the data terms of the model you pick, whether a free cloud one, your own provider or a local one.**
 - [Release v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — latest release, assets and release notes.
-- [OpenCode Zen documentation](https://opencode.ai/docs/zen) — hosting, retention and training terms of the built-in cloud models.
+- [OpenCode Zen documentation](https://opencode.ai/docs/zen) — hosting, retention and training terms of the built-in cloud models (the page is now titled Console models).
 - [Settings texts in v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — custom endpoint and local Ollama option.
 - Open Science Desktop (früher Open Science) ist eine kostenlose Desktop-App unter MIT-Lizenz für macOS, Windows und Linux. Sie bündelt eine Agenten-Arbeitsumgebung für die Forschung: Literatursuche, Code, Notebooks, Abbildungen und Berichte, wobei Projektdateien und Ausführungsverlauf in lokalen Ordn
+- Open Science Desktop im Test: kostenlose KI-Forschungsumgebung (MIT) für macOS, Windows und Linux. Gratis oder eigene Modelle, Datenschutzgrenzen.
+- Open Science Desktop ist eine kostenlose KI-Forschungsumgebung unter MIT-Lizenz mit lokalen Projektordnern und freier Modellwahl. Installation, Datenschutz, Alternativen.
+- Forschende, Studierende und Entwickler, die eine Agenten-Arbeitsumgebung für Literatur, Code und Berichte auf dem eigenen Rechner möchten und ein integriertes Cloud-Modell, einen eigenen Anbieterschlüssel oder einen lokalen Endpunkt nutzen wollen
 - **Open Science Desktop ist eine kostenlose Desktop-App (MIT), deren KI-Agent in Ihren Projektordnern Literatur sucht, Code ausführt und Berichte erstellt.** Ein lokales Modell ist nicht enthalten: Sie wählen ein Gratis-Cloud-Modell, einen eigenen Schlüssel oder einen lokalen Endpunkt.
+- Preis: Die App ist kostenlos, mit integrierten Gratis-Cloud-Modellen; bezahlte Anbieter berechnen ihre Nutzung selbst.
 - Enthält eine OpenCode-Agenten-Laufzeit; Gratis-Cloud-, eigene oder lokale Modelle.
+- Stellen Sie es sich als Forschungsarbeitsplatz auf Ihrem Rechner mit eingebautem Agenten vor. Ihre Dateien und der Verlauf bleiben in lokalen Ordnern, die Eingaben gehen aber an den Modellanbieter, den Sie wählen.
 - Installer gibt es für macOS, Windows und Linux; das aktuelle Release ist v0.7.4.
 - Die App ist unter der MIT-Lizenz kostenlos; es gibt integrierte Gratis-Cloud-Modelle, bezahlte Anbieter rechnen ihre Nutzung selbst ab.
 - Das Repository gehört zur Organisation ai4s-research, die sich als gesponsert und hauptsächlich betreut von APEVON TECHNOLOGIES PTE. LTD. (Singapur) beschreibt. Das Projekt wurde im Juli 2026 auf GitHub angelegt, hat mehr als ${ST.de('open-science-desktop', 'bare')} Sterne und hieß früher Open Scien
@@ -35,6 +46,7 @@
 - Lokale Modelle: Die Einstellung für eigene Endpunkte akzeptiert einen lokalen Ollama-Server (Standardadresse 127.0.0.1:11434/v1, ohne Schlüssel) oder einen OpenAI- bzw. Anthropic-kompatiblen Server und kann dessen Modellliste abrufen.
 - Version 0.7.4 ist vor allem ein Fehlerbehebungs-Release: Terminals folgen den in den Einstellungen gewählten Konten, und der Browser-Client lässt sich auf dem Handy leichter bedienen.
 - Die integrierten kostenlosen Modelle stammen von [OpenCode Zen](https://opencode.ai/docs/zen), einem Cloud-Dienst des OpenCode-Teams; Eingaben an diese Modelle verlassen also Ihren Rechner. Laut dessen Dokumentation werden die Modelle in den USA und der EU betrieben, und die Anbieter speichern in de
+- **Open Science Desktop passt zu Menschen, die eine Agenten-Arbeitsumgebung auf dem eigenen Rechner möchten und selbst wählen, wo das Modell läuft: integriertes Gratis-Cloud-Modell, eigener Anbieterschlüssel oder lokaler Endpunkt.**
 - Nicht geeignet: wer ein nachweislich vollständig offlinefähiges Werkzeug braucht. PromptQuorum hat nicht geprüft, ob die App ganz ohne Internet funktioniert, auch nicht mit lokalem Modell.
 - Nicht überprüft: wie gut ein lokales Modell in der App arbeitet. Die Einstellungen bieten einen lokalen Ollama-Endpunkt, PromptQuorum hat aber keinen ausgeführt.
 - Nicht überprüft: Die Dokumentation des Herstellers beschreibt noch Warnungen für unsignierte Builds samt macOS-Workaround, und die Download-Seite nennt die Linux-Pakete nur für x86_64. Laut GitHub sind die macOS-Builds signiert, und v0.7.4 enthält auch ARM64-Pakete für Linux. Dieser Test folgt GitHu
@@ -45,12 +57,18 @@
 - Das Repository gehört der Organisation ai4s-research. Laut deren Seite wird sie von APEVON TECHNOLOGIES PTE. LTD. in Singapur gesponsert und hauptsächlich gepflegt; mehrere Kern-Maintainer gehören zum APEVON-Team.
 - Gibt es eine deutsche Oberfläche?
 - Ja. Die README nennt Englisch, vereinfachtes Chinesisch, Japanisch, Spanisch, Deutsch, Französisch und Koreanisch als Oberflächensprachen, und es gibt eine deutsche README. Portugiesisch (Brasilien) und Arabisch sind angelegt, aber noch nicht wählbar.
+- **Open Science Desktop ist einen Blick wert, wenn Sie eine kostenlose, einsehbare Forschungsumgebung auf dem eigenen Rechner möchten und die Datenbedingungen des gewählten Modells akzeptieren, ob Gratis-Cloud, eigener Anbieter oder lokal.**
 - [Release v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — aktuelles Release, Dateien und Release-Hinweise.
-- [Dokumentation zu OpenCode Zen](https://opencode.ai/docs/zen) — Hosting, Speicherung und Trainingsbedingungen der integrierten Cloud-Modelle.
+- [Dokumentation zu OpenCode Zen](https://opencode.ai/docs/zen) — Hosting, Speicherung und Trainingsbedingungen der integrierten Cloud-Modelle (Seitentitel inzwischen „Console models“).
 - [Einstellungstexte in v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — eigener Endpunkt und lokale Ollama-Option.
 - Open Science Desktop (antes Open Science) es una app de escritorio gratuita, con licencia MIT, para macOS, Windows y Linux. Reúne un banco de trabajo de agentes de IA para investigar: búsquedas bibliográficas, código, cuadernos, figuras e informes, con los archivos del proyecto y el historial de eje
+- Análisis de Open Science Desktop: banco de trabajo de IA para investigar, gratuito y con licencia MIT. Modelos gratis o tuyos, archivos locales.
+- Open Science Desktop es un banco de trabajo de investigación con IA, gratuito y con licencia MIT, con carpetas locales y modelos gratis o propios. Instalación, privacidad y alternativas.
+- Investigadores, estudiantes y desarrolladores que quieren un banco de trabajo de agentes para bibliografía, código e informes en su propio equipo y que quieren usar un modelo en la nube integrado, su clave de proveedor o un endpoint local
 - **Open Science Desktop es una app gratuita con licencia MIT cuyo agente de IA busca bibliografía, ejecuta código y redacta informes en tus carpetas de proyecto.** No incluye modelo local: eliges un modelo gratuito en la nube, tu clave o un endpoint local.
+- Precio: la app es gratuita e incluye modelos gratis en la nube; los proveedores de pago facturan su uso.
 - Incluye un entorno OpenCode; modelos gratis en la nube, con clave o locales.
+- Piensa en un espacio de investigación en tu equipo con un agente integrado. Tus archivos y tu historial se quedan en carpetas locales, pero los prompts van al proveedor de modelos que elijas.
 - Hay instaladores para macOS, Windows y Linux; la última versión es la v0.7.4.
 - La app es gratuita con licencia MIT; trae modelos gratuitos en la nube y los proveedores de pago cobran su propio uso.
 - El repositorio pertenece a la organización ai4s-research, que se describe como patrocinada y mantenida principalmente por APEVON TECHNOLOGIES PTE. LTD. (Singapur). El proyecto se creó en GitHub en julio de 2026, tiene más de ${ST.es('open-science-desktop', 'bare')} estrellas y antes se llamaba Open 
@@ -59,6 +77,7 @@
 - Modelos locales: el ajuste de endpoint personalizado admite un servidor Ollama local (dirección por defecto 127.0.0.1:11434/v1, sin clave) o un servidor compatible con OpenAI o Anthropic, y puede obtener su lista de modelos.
 - La versión 0.7.4 es sobre todo de correcciones: los terminales usan las cuentas elegidas en Ajustes y el cliente web se maneja mejor en el móvil.
 - Los modelos gratuitos integrados proceden de [OpenCode Zen](https://opencode.ai/docs/zen), un servicio en la nube del equipo de OpenCode, así que lo que les envías sale de tu equipo. Su documentación dice que los modelos se alojan en EE. UU. y la UE y que los proveedores por lo general no conservan 
+- **Open Science Desktop encaja con quien quiere un banco de trabajo de agentes en su propio equipo y quiere elegir dónde se ejecuta el modelo: uno gratuito en la nube integrado, su clave de proveedor o un endpoint local.**
 - No encaja: quien necesita una herramienta con funcionamiento totalmente sin conexión confirmado. PromptQuorum no ha comprobado si la app funciona sin internet, ni siquiera con un modelo local.
 - Sin verificar: qué tal funciona un modelo local en la app. Los ajustes ofrecen un endpoint local de Ollama, pero PromptQuorum no ejecutó ninguno.
 - Sin verificar: la documentación del desarrollador aún describe avisos de compilaciones sin firmar y un truco para macOS, y la página de descargas dice que los paquetes Linux son solo x86_64. GitHub indica que las versiones de macOS están firmadas y la v0.7.4 incluye también paquetes Linux ARM64. Est
@@ -69,12 +88,18 @@
 - El repositorio pertenece a la organización ai4s-research. Su página indica que la patrocina y mantiene principalmente APEVON TECHNOLOGIES PTE. LTD., de Singapur, y que varios mantenedores principales son del equipo de APEVON.
 - ¿La interfaz está en español?
 - Sí. El README enumera inglés, chino simplificado, japonés, español, alemán, francés y coreano como idiomas de la interfaz, y hay un README en español. El portugués de Brasil y el árabe están registrados pero aún no se pueden elegir.
+- **Open Science Desktop merece un vistazo si quieres un banco de trabajo de investigación gratuito e inspeccionable en tu propio equipo y aceptas las condiciones de datos del modelo que elijas, sea gratuito en la nube, de tu proveedor o local.**
 - [Versión v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — última versión, archivos y notas de la versión.
-- [Documentación de OpenCode Zen](https://opencode.ai/docs/zen) — alojamiento, retención y entrenamiento de los modelos en la nube integrados.
+- [Documentación de OpenCode Zen](https://opencode.ai/docs/zen) — alojamiento, retención y entrenamiento de los modelos en la nube integrados (la página se titula ahora Console models).
 - [Textos de Ajustes en la v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — endpoint personalizado y opción de Ollama local.
 - Open Science Desktop (anciennement Open Science) est une application de bureau gratuite, sous licence MIT, pour macOS, Windows et Linux. Elle réunit un poste de travail d\'agents IA pour la recherche : recherches bibliographiques, code, notebooks, figures et rapports, avec les fichiers du projet et 
+- Test d\'Open Science Desktop : poste de recherche IA gratuit sous licence MIT pour macOS, Windows et Linux. Modèles gratuits ou à vous, confidentialité.
+- Open Science Desktop est un poste de recherche IA gratuit sous licence MIT, avec dossiers de projet locaux et modèles gratuits ou personnels. Installation, confidentialité, alternatives.
+- Chercheurs, étudiants et développeurs qui veulent un poste de travail d\'agents pour la bibliographie, le code et les rapports sur leur propre ordinateur et qui veulent utiliser un modèle cloud intégré, leur clé de fournisseur ou un point d\'accès local
 - **Open Science Desktop est une application gratuite (MIT) dont l\'agent IA cherche des publications, exécute du code et rédige des rapports dans vos dossiers de projet.** Aucun modèle local n\'est inclus : modèle cloud gratuit, clé personnelle ou point d\'accès local, au choix.
+- Prix : application gratuite avec modèles cloud gratuits intégrés ; les fournisseurs payants facturent leur usage.
 - Environnement OpenCode inclus ; modèles cloud gratuits, à clé ou locaux.
+- Imaginez un espace de recherche sur votre ordinateur avec un agent intégré. Vos fichiers et votre historique restent dans des dossiers locaux, mais les prompts partent chez le fournisseur de modèles que vous choisissez.
 - Des installateurs existent pour macOS, Windows et Linux ; la dernière version est la v0.7.4.
 - L\'application est gratuite sous licence MIT ; des modèles cloud gratuits sont intégrés et les fournisseurs payants facturent leur usage.
 - Le dépôt appartient à l\'organisation ai4s-research, qui se décrit comme sponsorisée et principalement maintenue par APEVON TECHNOLOGIES PTE. LTD. (Singapour). Le projet a été créé sur GitHub en juillet 2026, compte plus de ${ST.fr('open-science-desktop', 'bare')} étoiles et s\'appelait auparavant O
@@ -83,6 +108,7 @@
 - Modèles locaux : le réglage de point d\'accès personnalisé accepte un serveur Ollama local (adresse par défaut 127.0.0.1:11434/v1, sans clé) ou un serveur compatible OpenAI ou Anthropic, et peut récupérer sa liste de modèles.
 - La version 0.7.4 corrige surtout des défauts : les terminaux suivent les comptes choisis dans les réglages et le client web est plus pratique sur téléphone.
 - Les modèles gratuits intégrés viennent d\'[OpenCode Zen](https://opencode.ai/docs/zen), un service cloud de l\'équipe OpenCode : ce que vous leur envoyez quitte donc votre ordinateur. Sa documentation indique que les modèles sont hébergés aux États-Unis et dans l\'UE et que les fournisseurs ne conse
+- **Open Science Desktop convient à ceux qui veulent un poste de travail d\'agents sur leur propre ordinateur et veulent choisir où tourne le modèle : modèle cloud gratuit intégré, clé de fournisseur ou point d\'accès local.**
 - Ne convient pas : à qui exige un outil dont le fonctionnement entièrement hors ligne est confirmé. PromptQuorum n\'a pas vérifié que l\'application fonctionne sans internet, même avec un modèle local.
 - Non vérifié : la qualité de fonctionnement d\'un modèle local dans l\'application. Les réglages proposent un point d\'accès Ollama local, mais PromptQuorum n\'en a exécuté aucun.
 - Non vérifié : la documentation du mainteneur décrit encore des alertes de versions non signées et une astuce macOS, et la page de téléchargement limite les paquets Linux au x86_64. GitHub indique que les versions macOS sont signées et la v0.7.4 propose aussi des paquets Linux ARM64. Ce test suit Git
@@ -93,12 +119,18 @@
 - Le dépôt appartient à l\'organisation ai4s-research. Sa page indique qu\'elle est parrainée et principalement maintenue par APEVON TECHNOLOGIES PTE. LTD., à Singapour, et que plusieurs mainteneurs principaux font partie de l\'équipe APEVON.
 - L\'interface est-elle disponible en français ?
 - Oui. Le README cite l\'anglais, le chinois simplifié, le japonais, l\'espagnol, l\'allemand, le français et le coréen comme langues d\'interface, et un README en français existe. Le portugais du Brésil et l\'arabe sont déclarés mais pas encore sélectionnables.
+- **Open Science Desktop mérite un coup d\'œil si vous voulez un poste de recherche gratuit et inspectable sur votre propre ordinateur et acceptez les conditions de données du modèle choisi, qu\'il soit cloud gratuit, chez votre fournisseur ou local.**
 - [Version v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — dernière version, fichiers et notes de version.
-- [Documentation d\'OpenCode Zen](https://opencode.ai/docs/zen) — hébergement, conservation et entraînement des modèles cloud intégrés.
+- [Documentation d\'OpenCode Zen](https://opencode.ai/docs/zen) — hébergement, conservation et entraînement des modèles cloud intégrés (la page s\'intitule désormais Console models).
 - [Textes des réglages de la v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — point d\'accès personnalisé et option Ollama locale.
 - Open Science Desktop（旧称 Open Science）は、macOS、Windows、Linux向けの無料のデスクトップアプリで、MITライセンスです。文献検索、コード、ノートブック、図、レポートまでを扱う研究用のエージェント環境をまとめており、プロジェクトのファイルと実行履歴はローカルのフォルダーに残ります。モデルは、内蔵されたOpenCode Zenの無料クラウドモデル、ご自身のプロバイダーキー、またはOllamaなどのローカルエンドポイントから選べます。このレビューは、開発元のサイト、GitHubリポジトリ、README、リリースページに基づいています。PromptQ
+- Open Science Desktopのレビュー。macOS・Windows・Linux対応の無料MITライセンスAI研究ワークベンチ。モデルは無料か自前、ファイルはローカル、プライバシーの限界も解説。
+- Open Science Desktopは、ローカルのプロジェクトフォルダーを使い、モデルは無料か自前の、無料のMITライセンスAI研究ワークベンチ。導入、プライバシー、代替ツール。
+- 文献、コード、レポートのためのエージェント環境を自分のパソコンで使いたく、内蔵クラウドモデル、自分のプロバイダーキー、ローカルエンドポイントのいずれかを使いたい研究者、学生、開発者
 - **Open Science Desktopは、macOS、Windows、Linux向けの無料のMITライセンスのデスクトップアプリで、プロジェクトフォルダー上でAIエージェントが文献検索、コードとノートブックの実行、図とレポートの作成を行います。** ローカルモデルは付属しません。内蔵の無料クラウドモデルを選ぶか、プロバイダーのキーを追加するか、Ollamaなどのローカルエンドポイントを接続します。パソコンの外に出るデータはその選択次第です。開発元はベータ版の研究ツールと位置づけています。
+- 価格：アプリは無料で、無料クラウドモデルを内蔵。有料プロバイダーの利用料は提供元が請求します。
 - OpenCode実行環境を同梱。無料クラウド・自前キー・ローカルのモデルに対応。
+- エージェントを内蔵した、パソコン上の研究用ワークスペースと考えてください。ファイルと履歴はローカルのフォルダーに残りますが、プロンプトは選んだモデルプロバイダーに送られます。
 - macOS、Windows、Linux向けのインストーラーが公開されており、最新リリースはv0.7.4です。
 - アプリはMITライセンスで無料です。内蔵の無料クラウドモデルがあり、有料プロバイダーの利用料は各社に支払います。
 - リポジトリはai4s-researchという組織のもので、同組織はAPEVON TECHNOLOGIES PTE. LTD.（シンガポール）がスポンサーとなり主に保守していると説明しています。プロジェクトは2026年7月にGitHubで作成され、${ST.ja('open-science-desktop', 'bare')}を超えるスターがあり、以前の名称はOpen Scienceでした。最新版のv0.7.4は2026年12月10日に公開され、リポジトリへの最後のプッシュは2026年12月14日です。開発は継続しており、放置プロジェクトの警告は該当しません。
@@ -106,7 +138,8 @@
 - 通常の利用者はインストーラーを使ってください。ソースからのビルドにはNode.js、pnpm、Rust、Tauriの前提環境が必要です。エージェントにはモデルが必要です（内蔵の無料モデル、プロバイダーのキー、またはローカルエンドポイント）。リリースノートによるとアプリ内の自動更新はないため、新しい版はGitHub Releasesから入手してください。
 - ローカルモデル：カスタムエンドポイント設定で、ローカルのOllamaサーバー（既定は127.0.0.1:11434/v1、キー不要）やOpenAI・Anthropic互換サーバーを指定でき、モデル一覧の取得もできます。
 - バージョン0.7.4は主に不具合修正版です。ターミナルは設定で選んだアカウントに従い、ブラウザー版はスマートフォンで使いやすくなりました。
-- 内蔵の無料モデルは、OpenCodeチームのクラウドサービス[OpenCode Zen](https://opencode.ai/docs/zen)が提供するため、送ったプロンプトはパソコンの外に出ます。同サービスのドキュメントによると、モデルは米国とEUでホストされ、提供元は原則としてデータを保持せず学習にも使いませんが、例外も列挙されています。一部の無料モデルは、無料期間中に収集したデータをモデル改善に使う場合があります。選ぶモデルの記載を確認し、未確認のまま機密の研究内容や個人情報を無料モデルに送らないでください。
+- 内蔵の無料モデルは、OpenCodeチームのクラウドサービス[OpenCode Zen](https://opencode.ai/docs/zen)が提供するため、送ったプロンプトはパソコンの外に出ます。同サービスのドキュメントによると、モデルは米国とEUでホストされ、提供元は原則としてデータを保持せず学習にも使いませんが、例外も列挙されています。リクエストを一定期間保持するものがあり、一部の無料モデルは、無料期間中に収集したデータをモデル改善に使う場合があります。選ぶモデルの記載を確認し、未確認のまま機密の研究内容や個人情報を無料モデルに送らないでください。
+- **Open Science Desktopは、自分のパソコンでエージェント型のワークベンチを使いたく、モデルの実行先（内蔵の無料クラウドモデル、自分のプロバイダーキー、ローカルエンドポイント）を自分で選びたい方に向いています。**
 - 向かない方：完全オフラインで動くことが確認されたツールが必要な方。ローカルモデル利用時を含め、インターネット接続なしで動くかをPromptQuorumは確認していません。
 - 未確認：ローカルモデルがアプリ内でどの程度うまく動くか。設定にはローカルのOllamaエンドポイントがありますが、PromptQuorumは実行していません。
 - 未確認：開発元のドキュメントは今も未署名ビルドの警告とmacOS向けの回避策を載せ、ダウンロードページはLinux版をx86_64のみとしています。GitHubではmacOS版は署名済みで、v0.7.4にはARM64のLinux版もあります。このレビューはGitHubに従います。
@@ -116,12 +149,18 @@
 - Open Science Desktopはどこが開発していますか？APEVONとは？
 - リポジトリはai4s-researchという組織のものです。同組織のページによると、シンガポールのAPEVON TECHNOLOGIES PTE. LTD.がスポンサーとして主に保守しており、主要メンテナーの数名はAPEVONのメンバーです。
 - はい。READMEは画面の対応言語として英語、簡体字中国語、日本語、スペイン語、ドイツ語、フランス語、韓国語を挙げており、日本語版のREADMEもあります。ポルトガル語（ブラジル）とアラビア語は登録されていますが、まだ選択できません。
+- **Open Science Desktopは、自分のパソコンで無料かつ中身を確認できる研究ワークベンチを使いたく、選ぶモデル（無料クラウド、契約中のプロバイダー、ローカル）のデータ条件を受け入れられる方なら、試す価値があります。**
 - [リリースv0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — 最新リリース、アセット、リリースノート。
-- [OpenCode Zenのドキュメント](https://opencode.ai/docs/zen) — 内蔵クラウドモデルのホスティング、保持、学習の条件。
+- [OpenCode Zenのドキュメント](https://opencode.ai/docs/zen) — 内蔵クラウドモデルのホスティング、保持、学習の条件（ページの現在の題名はConsole models）。
 - [v0.7.4の設定画面の文言](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — カスタムエンドポイントとローカルOllama。
 - O Open Science Desktop (antes chamado Open Science) é um app de desktop gratuito, com licença MIT, para macOS, Windows e Linux. Ele reúne uma bancada de agentes de IA para pesquisa: buscas bibliográficas, código, notebooks, figuras e relatórios, com os arquivos do projeto e o histórico de execuções 
+- Análise do Open Science Desktop: bancada de pesquisa com IA gratuita, licença MIT, para macOS, Windows e Linux. Modelos grátis ou seus, arquivos locais.
+- O Open Science Desktop é uma bancada de pesquisa com IA gratuita, licença MIT, com pastas de projeto locais e modelos grátis ou próprios. Instalação, privacidade e alternativas.
+- Pesquisadores, estudantes e desenvolvedores que querem uma bancada de agentes para bibliografia, código e relatórios no próprio computador e que querem usar um modelo na nuvem integrado, a própria chave de provedor ou um endpoint local
 - **O Open Science Desktop é um app gratuito com licença MIT cujo agente de IA busca bibliografia, roda código e escreve relatórios nas suas pastas de projeto.** Não traz modelo local: você escolhe um modelo grátis na nuvem, sua chave ou um endpoint local.
+- Preço: o app é gratuito e traz modelos grátis na nuvem; provedores pagos cobram o próprio uso.
 - Inclui ambiente OpenCode; modelos grátis na nuvem, com chave ou locais.
+- Pense nele como um espaço de pesquisa no seu computador com um agente embutido. Seus arquivos e o histórico ficam em pastas locais, mas os prompts vão para o provedor de modelos que você escolher.
 - Há instaladores para macOS, Windows e Linux; a versão mais recente é a v0.7.4.
 - O app é gratuito com licença MIT; há modelos grátis na nuvem integrados e os provedores pagos cobram o próprio uso.
 - O repositório pertence à organização ai4s-research, que se descreve como patrocinada e mantida principalmente pela APEVON TECHNOLOGIES PTE. LTD. (Singapura). O projeto foi criado no GitHub em julho de 2026, tem mais de ${ST.pt('open-science-desktop', 'bare')} estrelas e antes se chamava Open Science
@@ -130,6 +169,7 @@
 - Modelos locais: a configuração de endpoint personalizado aceita um servidor Ollama local (endereço padrão 127.0.0.1:11434/v1, sem chave) ou um servidor compatível com OpenAI ou Anthropic, e pode buscar a lista de modelos.
 - A versão 0.7.4 é principalmente de correções: os terminais seguem as contas escolhidas nas configurações e o cliente web ficou mais fácil de usar no celular.
 - Os modelos gratuitos integrados vêm do [OpenCode Zen](https://opencode.ai/docs/zen), um serviço em nuvem da equipe do OpenCode, portanto o que você envia a eles sai do seu computador. A documentação informa que os modelos são hospedados nos EUA e na UE e que os provedores em geral não retêm dados ne
+- **O Open Science Desktop combina com quem quer uma bancada de agentes no próprio computador e quer escolher onde o modelo roda: um modelo grátis na nuvem integrado, a própria chave de provedor ou um endpoint local.**
 - Não serve: quem precisa de uma ferramenta com funcionamento totalmente offline confirmado. A PromptQuorum não verificou se o app funciona sem internet, nem com um modelo local.
 - Não verificado: quão bem um modelo local funciona no app. As configurações oferecem um endpoint local do Ollama, mas a PromptQuorum não executou nenhum.
 - Não verificado: a documentação do desenvolvedor ainda descreve avisos de versões sem assinatura e um contorno para macOS, e a página de download diz que os pacotes Linux são só x86_64. O GitHub informa que as versões de macOS são assinadas e a v0.7.4 também traz pacotes Linux ARM64. Esta análise seg
@@ -140,12 +180,18 @@
 - O repositório pertence à organização ai4s-research. A página dela informa que é patrocinada e mantida principalmente pela APEVON TECHNOLOGIES PTE. LTD., de Singapura, e que vários mantenedores principais são da equipe da APEVON.
 - A interface está em português?
 - Ainda não dá para escolher. O README lista inglês, chinês simplificado, japonês, espanhol, alemão, francês e coreano; o português do Brasil e o árabe estão registrados, mas não podem ser selecionados.
+- **O Open Science Desktop vale uma olhada se você quer uma bancada de pesquisa gratuita e inspecionável no próprio computador e aceita as condições de dados do modelo escolhido, seja grátis na nuvem, do seu provedor ou local.**
 - [Versão v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — versão mais recente, arquivos e notas da versão.
-- [Documentação do OpenCode Zen](https://opencode.ai/docs/zen) — hospedagem, retenção e treinamento dos modelos em nuvem integrados.
+- [Documentação do OpenCode Zen](https://opencode.ai/docs/zen) — hospedagem, retenção e treinamento dos modelos em nuvem integrados (a página agora se chama Console models).
 - [Textos das configurações na v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — endpoint personalizado e opção de Ollama local.
 - Open Science Desktop（原名 Open Science）是一款面向 macOS、Windows 和 Linux 的免费桌面应用，采用 MIT 许可证。它把用于研究的智能体工作台整合在一起：文献检索、代码、笔记本、图表和报告，项目文件和运行历史保存在本地文件夹中。您可以使用内置的 OpenCode Zen 免费云端模型，添加自己的提供商密钥，或把应用指向 Ollama 之类的本地端点。本评测依据开发方网站、GitHub 仓库、README 和发布页面。PromptQuorum 没有安装或测试过这款应用。
+- Open Science Desktop 评测：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。免费或自带模型，文件在本地，并说明隐私边界与替代方案。
+- Open Science Desktop 是免费、MIT 许可的 AI 研究工作台，项目文件在本地，可用免费模型或自己的提供商。安装、隐私边界与替代方案。
+- 希望在自己电脑上用智能体工作台处理文献、代码和报告，愿意选用内置云端模型、自备提供商密钥或连接本地端点的研究人员、学生和开发者
 - **Open Science Desktop 是一款免费、MIT 许可的桌面应用，支持 macOS、Windows 和 Linux，让 AI 智能体在您的项目文件夹上检索文献、运行代码和笔记本，并生成图表与报告。** 它不附带本地模型：您可以选用内置的免费云端模型、添加提供商密钥，或连接 Ollama 之类的本地端点，因此哪些数据会离开您的电脑取决于这一选择。开发方称其为测试版研究工具。
+- 价格：应用免费并内置免费云端模型；付费提供商按用量自行收费。
 - 内置 OpenCode 运行环境；支持免费云端、自备密钥或本地模型。
+- 可以把它看作内置智能体的电脑端研究空间。文件和历史保存在本地文件夹中，但提示词会发送给您选择的模型提供商。
 - 提供 macOS、Windows 和 Linux 安装包；最新版本为 v0.7.4。
 - 应用采用 MIT 许可证，免费；内置免费云端模型，付费提供商按其用量另行收费。
 - 该仓库属于 ai4s-research 组织，该组织自称由 APEVON TECHNOLOGIES PTE. LTD.（新加坡）赞助并主要维护。项目于 2026 年 7 月在 GitHub 创建，星标超过 ${ST.zh('open-science-desktop', 'bare')}，此前名为 Open Science。最新版本 v0.7.4 发布于 2026 年 12 月 10 日，代码仓库最近一次推送是 2026 年 12 月 14 日，开发仍在继续，因此不适用停滞项目警告。
@@ -153,7 +199,8 @@
 - 普通用户应使用安装包。从源码构建需要 Node.js、pnpm、Rust 和 Tauri 的前置环境。智能体需要一个模型：内置免费模型、提供商密钥或本地端点。发布说明指出应用内没有自动更新，新版本请从 GitHub Releases 下载。
 - 本地模型：自定义端点设置支持本地 Ollama 服务器（默认地址 127.0.0.1:11434/v1，无需密钥）或 OpenAI、Anthropic 兼容服务器，并可获取其模型列表。
 - 0.7.4 版本以修复为主：终端跟随“设置”中选定的账户，网页客户端在手机上更易使用。
-- 内置免费模型来自 OpenCode 团队的云服务 [OpenCode Zen](https://opencode.ai/docs/zen)，因此发给它们的内容会离开您的电脑。其文档称模型托管在美国和欧盟，提供商一般不保留数据，也不用数据训练模型，但列有例外：部分免费模型在免费期内可能使用收集到的数据改进模型。请查看所选模型的说明；未经确认，不要把涉密研究内容或个人信息发送给免费模型。
+- 内置免费模型来自 OpenCode 团队的云服务 [OpenCode Zen](https://opencode.ai/docs/zen)，因此发给它们的内容会离开您的电脑。其文档称模型托管在美国和欧盟，提供商一般不保留数据，也不用数据训练模型，但列有例外：有些会在一段时间内保留请求，部分免费模型在免费期内可能使用收集到的数据改进模型。请查看所选模型的说明；未经确认，不要把涉密研究内容或个人信息发送给免费模型。
+- **Open Science Desktop 适合希望在自己电脑上使用智能体工作台、并自行决定模型在哪里运行（内置免费云端模型、自己的提供商密钥或本地端点）的人。**
 - 不适合：需要经过确认可完全离线运行的工具的人。即使使用本地模型，PromptQuorum 也未核实该应用能否在没有网络的情况下工作。
 - 未核实：本地模型在该应用中的实际效果。设置中提供本地 Ollama 端点，但 PromptQuorum 没有运行过。
 - 未核实：开发方文档仍描述未签名版本的警告和 macOS 变通办法，下载页称 Linux 安装包仅支持 x86_64。GitHub 显示 macOS 版本已签名，v0.7.4 还提供 ARM64 Linux 安装包。本评测以 GitHub 为准。
@@ -162,12 +209,18 @@
 - Open Science Desktop 由谁开发？APEVON 是什么？
 - 代码仓库属于 ai4s-research 组织。其页面称该组织由新加坡公司 APEVON TECHNOLOGIES PTE. LTD. 赞助并主要维护，多名核心维护者是 APEVON 团队成员。
 - 有。README 列出的界面语言为英语、简体中文、日语、西班牙语、德语、法语和韩语，并提供中文版 README。巴西葡萄牙语和阿拉伯语已登记，但尚无法选择。
+- **如果您想在自己的电脑上使用免费、可检查的研究工作台，并能接受所选模型（免费云端、自己的提供商或本地）的数据条款，Open Science Desktop 值得一试。**
 - [v0.7.4 版本](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — 最新版本、安装文件和发布说明。
-- [OpenCode Zen 文档](https://opencode.ai/docs/zen) — 内置云端模型的托管、数据保留与训练条款。
+- [OpenCode Zen 文档](https://opencode.ai/docs/zen) — 内置云端模型的托管、数据保留与训练条款（该页面现标题为 Console models）。
 - [v0.7.4 设置界面文本](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — 自定义端点与本地 Ollama 选项。
 - Open Science Desktop (واسمه السابق Open Science) تطبيق مجاني لسطح المكتب بترخيص MIT يعمل على macOS وWindows وLinux. يجمع منصة عمل لوكلاء الذكاء الاصطناعي في البحث: بحث في الأدبيات، وشيفرة، ودفاتر، ورسومًا وتقارير، مع بقاء ملفات المشروع وسجل التشغيل في مجلدات محلية. يمكنك استخدام النماذج السحابية الم
+- مراجعة Open Science Desktop: منصة بحث مجانية بالذكاء الاصطناعي بترخيص MIT لأنظمة macOS وWindows وLinux. نماذج مجانية أو خاصة، ملفات محلية، خصوصية.
+- Open Science Desktop منصة بحث مجانية بترخيص MIT مع مجلدات مشاريع محلية ونماذج مجانية أو خاصة بك. التثبيت وحدود الخصوصية والبدائل.
+- باحثون وطلاب ومطورون يريدون منصة وكلاء للأدبيات والشيفرة والتقارير على حاسوبهم الخاص، ويريدون استخدام نموذج سحابي مدمج أو مفتاح مزوّدهم أو نقطة اتصال محلية
 - **Open Science Desktop تطبيق مجاني بترخيص MIT، يبحث وكيله الذكي في الأدبيات ويشغّل الشيفرة ويكتب التقارير من مجلدات مشروعك.** لا يتضمن نموذجًا محليًا: تختار نموذجًا سحابيًا مجانيًا أو مفتاحك أو نقطة اتصال محلية.
+- السعر: التطبيق مجاني وفيه نماذج سحابية مجانية مدمجة؛ ويحاسب المزوّدون المدفوعون على استخدامهم.
 - يضم بيئة OpenCode؛ نماذج سحابية مجانية أو بمفتاحك أو محلية.
+- تخيله مساحة بحث على حاسوبك فيها وكيل مدمج. تبقى ملفاتك وسجلك في مجلدات محلية، لكن الأوامر النصية تذهب إلى مزوّد النماذج الذي تختاره.
 - تتوفر برامج تثبيت لأنظمة macOS وWindows وLinux؛ وآخر إصدار هو v0.7.4.
 - التطبيق مجاني بترخيص MIT؛ وفيه نماذج سحابية مجانية مدمجة، أما المزوّدون المدفوعون فيحاسبون على استخدامهم.
 - المستودع تابع لمنظمة ai4s-research التي تصف نفسها بأنها برعاية شركة APEVON TECHNOLOGIES PTE. LTD. (سنغافورة) وبصيانة رئيسية منها. أُنشئ المشروع على GitHub في يوليو 2026، وله أكثر من ${ST.ar('open-science-desktop', 'bare')} نجمة، وكان اسمه سابقًا Open Science. أحدث إصدار هو v0.7.4 بتاريخ 10 ديسمبر 20
@@ -176,6 +229,7 @@
 - النماذج المحلية: يقبل إعداد نقطة الاتصال المخصصة خادم Ollama محليًا (العنوان الافتراضي 127.0.0.1:11434/v1 دون مفتاح) أو خادمًا متوافقًا مع OpenAI أو Anthropic، ويمكنه جلب قائمة نماذجه.
 - الإصدار 0.7.4 إصدار إصلاحات في المقام الأول: تتبع الطرفيات الحسابات المختارة في الإعدادات، وأصبح عميل المتصفح أسهل استخدامًا على الهاتف.
 - تأتي النماذج المجانية المدمجة من [OpenCode Zen](https://opencode.ai/docs/zen)، وهي خدمة سحابية لفريق OpenCode، لذا فإن ما ترسله إليها يغادر حاسوبك. وتذكر وثائقها أن النماذج مستضافة في الولايات المتحدة والاتحاد الأوروبي، وأن المزوّدين لا يحتفظون بالبيانات ولا يدرّبون عليها عمومًا، مع استثناءات مذكورة
+- **يناسب Open Science Desktop من يريد منصة وكلاء على حاسوبه الخاص ويريد اختيار مكان تشغيل النموذج: نموذج سحابي مجاني مدمج أو مفتاح مزوّده أو نقطة اتصال محلية.**
 - لا يناسب: من يحتاج إلى أداة ثبت أنها تعمل دون اتصال تمامًا. لم تتحقق PromptQuorum من عمل التطبيق دون إنترنت، حتى مع نموذج محلي.
 - غير متحقق منه: مدى جودة عمل نموذج محلي داخل التطبيق. توفر الإعدادات نقطة اتصال Ollama محلية، لكن PromptQuorum لم تشغّلها.
 - غير متحقق منه: لا تزال وثائق المطوّر تصف تحذيرات الإصدارات غير الموقّعة وحلًّا بديلًا لنظام macOS، وتقول صفحة التنزيل إن حزم Linux لمعمارية x86_64 فقط. أما GitHub فيذكر أن إصدارات macOS موقّعة، ويتضمن v0.7.4 حزم Linux لمعمارية ARM64 أيضًا. تتبع هذه المراجعة GitHub.
@@ -185,12 +239,18 @@
 - من يطوّر Open Science Desktop، وما هي APEVON؟
 - المستودع تابع لمنظمة ai4s-research. وتذكر صفحتها أن شركة APEVON TECHNOLOGIES PTE. LTD. في سنغافورة ترعاها وتتولى صيانتها بصورة رئيسية، وأن عددًا من القائمين الأساسيين على الصيانة أعضاء في فريق APEVON.
 - ليس بعد. يذكر README الإنجليزية والصينية المبسطة واليابانية والإسبانية والألمانية والفرنسية والكورية؛ أما العربية والبرتغالية البرازيلية فمسجلتان لكن لا يمكن اختيارهما حتى الآن.
+- **يستحق Open Science Desktop النظر إن كنت تريد منصة بحث مجانية وقابلة للفحص على حاسوبك الخاص وتقبل شروط البيانات للنموذج الذي تختاره، سحابيًا مجانيًا كان أو من مزوّدك أو محليًا.**
 - [الإصدار v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — آخر إصدار والملفات وملاحظات الإصدار.
-- [وثائق OpenCode Zen](https://opencode.ai/docs/zen) — استضافة النماذج السحابية المدمجة والاحتفاظ بالبيانات وشروط التدريب.
+- [وثائق OpenCode Zen](https://opencode.ai/docs/zen) — استضافة النماذج السحابية المدمجة والاحتفاظ بالبيانات وشروط التدريب (عنوان الصفحة حاليًا Console models).
 - [نصوص الإعدادات في v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — نقطة الاتصال المخصصة وخيار Ollama المحلي.
 - Open Science Desktop(이전 이름 Open Science)은 macOS, Windows, Linux용 무료 데스크톱 앱이며 MIT 라이선스입니다. 문헌 검색, 코드, 노트북, 그림, 보고서까지 다루는 연구용 에이전트 작업 환경을 한데 묶었고, 프로젝트 파일과 실행 기록은 로컬 폴더에 남습니다. 내장된 OpenCode Zen 무료 클라우드 모델을 쓰거나, 본인의 제공업체 키를 추가하거나, Ollama 같은 로컬 엔드포인트를 지정할 수 있습니다. 이 리뷰는 개발 측 웹사이트, GitHub 저장소, README, 릴리스 페
+- Open Science Desktop 리뷰: macOS·Windows·Linux용 무료 MIT 라이선스 AI 연구 워크벤치. 무료 또는 직접 연결 모델, 로컬 파일, 개인정보 한계를 정리했습니다.
+- Open Science Desktop은 로컬 프로젝트 폴더와 무료 또는 직접 고른 모델을 쓰는 무료 MIT 라이선스 AI 연구 워크벤치입니다. 설치, 개인정보 한계, 대안.
+- 문헌, 코드, 보고서를 위한 에이전트 작업 환경을 자신의 컴퓨터에서 쓰고 싶고, 내장 클라우드 모델, 본인의 제공업체 키, 로컬 엔드포인트 중 하나를 쓰려는 연구자, 학생, 개발자
 - **Open Science Desktop은 macOS, Windows, Linux용 무료 MIT 라이선스 데스크톱 앱으로, 프로젝트 폴더에서 AI 에이전트가 문헌을 검색하고 코드와 노트북을 실행하며 그림과 보고서를 만듭니다.** 로컬 모델은 포함되어 있지 않습니다. 내장 무료 클라우드 모델을 고르거나, 제공업체 키를 추가하거나, Ollama 같은 로컬 엔드포인트를 연결하므로, 컴퓨터 밖으로 나가는 데이터는 그 선택에 달려 있습니다. 개발 측은 베타 연구 도구라고 설명합니다.
+- 가격: 앱은 무료이며 무료 클라우드 모델이 내장되어 있고, 유료 제공업체는 사용료를 따로 청구합니다.
 - OpenCode 런타임 포함, 무료 클라우드·개인 키·로컬 모델을 지원합니다.
+- 에이전트가 내장된, 컴퓨터 위의 연구 공간이라고 생각하시면 됩니다. 파일과 기록은 로컬 폴더에 남지만, 프롬프트는 선택한 모델 제공업체로 전송됩니다.
 - macOS, Windows, Linux용 설치 파일이 배포되며 최신 릴리스는 v0.7.4입니다.
 - 앱은 MIT 라이선스로 무료입니다. 내장 무료 클라우드 모델이 있으며, 유료 제공업체는 사용료를 따로 청구합니다.
 - 저장소는 ai4s-research 조직 소유이며, 이 조직은 APEVON TECHNOLOGIES PTE. LTD.(싱가포르)가 후원하고 주로 유지 관리한다고 설명합니다. 프로젝트는 2026년 7월 GitHub에 만들어졌고, 별이 ${ST.ko('open-science-desktop', 'bare')}개를 넘으며, 이전 이름은 Open Science였습니다. 최신 버전 v0.7.4는 2026년 12월 10일에 릴리스되었고 저장소의 마지막 푸시는 2026년 12월 14일이어서, 개발이 계속되고 있으며 방치된 프로젝트 경고는 해당되지 않
@@ -198,7 +258,8 @@
 - 일반 사용자는 설치 파일을 사용하십시오. 소스에서 빌드하려면 Node.js, pnpm, Rust, Tauri 사전 요건이 필요합니다. 에이전트에는 모델이 필요합니다. 내장 무료 모델, 제공업체 키, 로컬 엔드포인트 중 하나를 쓰면 됩니다. 릴리스 노트에 따르면 앱 내 자동 업데이트가 없으므로 새 버전은 GitHub Releases에서 내려받으십시오.
 - 로컬 모델: 사용자 지정 엔드포인트 설정에서 로컬 Ollama 서버(기본 주소 127.0.0.1:11434/v1, 키 불필요)나 OpenAI·Anthropic 호환 서버를 지정하고 모델 목록을 가져올 수 있습니다.
 - 0.7.4 버전은 주로 오류 수정 릴리스입니다. 터미널이 설정에서 고른 계정을 따르고, 브라우저 클라이언트를 휴대폰에서 쓰기 편해졌습니다.
-- 내장 무료 모델은 OpenCode 팀의 클라우드 서비스인 [OpenCode Zen](https://opencode.ai/docs/zen)에서 제공하므로, 이 모델에 보낸 내용은 컴퓨터 밖으로 나갑니다. 해당 문서에 따르면 모델은 미국과 EU에서 호스팅되며 제공업체는 일반적으로 데이터를 보관하거나 학습에 쓰지 않지만, 예외가 명시되어 있습니다. 일부 무료 모델은 무료 기간에 수집한 데이터를 모델 개선에 사용할 수 있습니다. 선택한 모델의 항목을 확인하고, 확인 없이 기밀 연구 내용이나 개인정보를 무료 모델에 보내지 마십시오.
+- 내장 무료 모델은 OpenCode 팀의 클라우드 서비스인 [OpenCode Zen](https://opencode.ai/docs/zen)에서 제공하므로, 이 모델에 보낸 내용은 컴퓨터 밖으로 나갑니다. 해당 문서에 따르면 모델은 미국과 EU에서 호스팅되며 제공업체는 일반적으로 데이터를 보관하거나 학습에 쓰지 않지만, 예외가 명시되어 있습니다. 일부는 요청을 일정 기간 보관하며, 일부 무료 모델은 무료 기간에 수집한 데이터를 모델 개선에 사용할 수 있습니다. 선택한 모델의 항목을 확인하고, 확인 없이 기밀 연구 내용이나 개인정보를 무
+- **Open Science Desktop은 자신의 컴퓨터에서 에이전트 작업 환경을 쓰고 싶고 모델 실행 위치(내장 무료 클라우드 모델, 본인의 제공업체 키, 로컬 엔드포인트)를 직접 고르려는 분께 맞습니다.**
 - 맞지 않음: 완전한 오프라인 동작이 확인된 도구가 필요한 분. 로컬 모델을 쓰더라도 인터넷 없이 동작하는지는 PromptQuorum이 확인하지 않았습니다.
 - 확인 못 함: 앱에서 로컬 모델이 얼마나 잘 동작하는지. 설정에 로컬 Ollama 엔드포인트가 있지만 PromptQuorum은 실행해 보지 않았습니다.
 - 확인 못 함: 개발 측 문서는 여전히 서명되지 않은 빌드 경고와 macOS 우회 방법을 안내하고, 다운로드 페이지는 Linux 패키지가 x86_64 전용이라고 적고 있습니다. GitHub에 따르면 macOS 빌드는 서명되어 있고 v0.7.4에는 ARM64 Linux 패키지도 있습니다. 이 리뷰는 GitHub를 따릅니다.
@@ -208,6 +269,7 @@
 - Open Science Desktop은 누가 만듭니까? APEVON은 어떤 회사입니까?
 - 저장소는 ai4s-research 조직 소유입니다. 해당 조직 페이지에 따르면 싱가포르의 APEVON TECHNOLOGIES PTE. LTD.가 후원하며 주로 유지 관리하고, 핵심 메인테이너 중 여러 명이 APEVON 팀원입니다.
 - 예. README는 인터페이스 언어로 영어, 중국어 간체, 일본어, 스페인어, 독일어, 프랑스어, 한국어를 들고 있으며 한국어 README도 있습니다. 브라질 포르투갈어와 아랍어는 등록되어 있지만 아직 선택할 수 없습니다.
+- **자신의 컴퓨터에서 무료이고 내용을 확인할 수 있는 연구 워크벤치를 쓰고 싶고 선택하는 모델(무료 클라우드, 본인 제공업체, 로컬)의 데이터 조건을 받아들일 수 있다면 Open Science Desktop은 살펴볼 만합니다.**
 - [릴리스 v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — 최신 릴리스, 파일, 릴리스 노트.
-- [OpenCode Zen 문서](https://opencode.ai/docs/zen) — 내장 클라우드 모델의 호스팅, 보관, 학습 조건.
+- [OpenCode Zen 문서](https://opencode.ai/docs/zen) — 내장 클라우드 모델의 호스팅, 보관, 학습 조건(현재 페이지 제목은 Console models).
 - [v0.7.4 설정 화면 문구](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — 사용자 지정 엔드포인트와 로컬 Ollama 옵션.

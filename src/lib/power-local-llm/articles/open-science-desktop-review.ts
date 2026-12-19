@@ -29,11 +29,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Open Science Desktop (formerly Open Science) is a free, MIT-licensed desktop app for macOS, Windows and Linux. It bundles an AI agent workbench for research: literature searches, code, notebooks, figures and reports, with project files and run history kept in local folders. You can use built-in free cloud models from OpenCode Zen, add your own provider key, or point the app at a local endpoint such as Ollama. This review is based on the maker\'s website, the GitHub repository, its README and the release pages. PromptQuorum has not installed or tested the app.',
     metaDescription:
-      'Open Science Desktop review: free, MIT-licensed AI research workbench for macOS, Windows and Linux. Your own model, local files, privacy limits.',
+      'Open Science Desktop review: free, MIT-licensed AI research workbench for macOS, Windows and Linux. Free or own models, local files, privacy limits.',
     twitterDescription:
-      'Open Science Desktop is a free, MIT-licensed AI research workbench with local project folders and your own model provider. Install, privacy limits, alternatives.',
+      'Open Science Desktop is a free, MIT-licensed AI research workbench with local project folders and free or own models. Install, privacy limits, alternatives.',
     audience:
-      'Researchers, students and developers who want an agent workbench for literature, code and reports on their own computer and are comfortable bringing a model provider key',
+      'Researchers, students and developers who want an agent workbench for literature, code and reports on their own computer and are happy to pick a built-in cloud model, bring a provider key or connect a local endpoint',
     readTime: '8 min read',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -56,7 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open Science Desktop is a desktop workbench in which an AI agent plans and runs research tasks on files in your local workspace and links each output to the code and inputs behind it. It suits people who want that workflow on their own computer and accept that the model provider they choose sees the prompts.',
         bullets: [
           'Platforms: macOS 13+, Windows 10/11 x64, Linux (.deb and .rpm).',
-          'Price: the app is free; model-provider usage is billed by the provider.',
+          'Price: the app is free, with built-in free cloud models; paid providers bill their own usage.',
           'License: MIT (LICENSE file in the repository).',
           'Bundles an OpenCode agent runtime; free cloud, own-key or local models.',
           'Beta software in active development.',
@@ -164,14 +164,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The README says command execution, file deletion, dependency installation and remote connections are approved by the user, and that provider credentials are stored in app-private runtime configuration. It also says Settings contains a plain-language data-flow view of what can be sent to the selected provider. The osd command has a setting called full approval that turns these prompts off, and the maker says it is a deliberate choice, not a default.',
           'Two features widen what the agent can reach. Browser control uses your real Chrome profile with its logins, and computer use can read and operate apps on your screen. The remote-access gateway is off by default and listens on the local machine until you opt in.',
           'No privacy policy, terms or imprint page was found on the maker\'s website. The sponsor page names a contact address for privacy questions, and whether the app sends telemetry or analytics is not stated in the sources read.',
-          'The built-in free models come from [OpenCode Zen](https://opencode.ai/docs/zen), a cloud service of the OpenCode team, so prompts sent to them leave your computer. Its documentation says the models are hosted in the US and EU and that providers generally do not retain data or train on it, with listed exceptions: some free models may use collected data to improve the model during their free period. Read the entry for the model you pick, and do not send confidential research to a free model without checking it.',
+          'The built-in free models come from [OpenCode Zen](https://opencode.ai/docs/zen), a cloud service of the OpenCode team, so prompts sent to them leave your computer. Its documentation says the models are hosted in the US and EU and that providers generally do not retain data or train on it, with listed exceptions: some keep requests for a period, and some free models may use collected data to improve the model during their free period. Read the entry for the model you pick, and do not send confidential research to a free model without checking it.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Who Should Use It',
         content: [
-          '**Open Science Desktop fits people who want an agent workbench on their own computer and can manage a provider key.**',
+          '**Open Science Desktop fits people who want an agent workbench on their own computer and can choose where the model runs: a built-in free cloud model, their own provider key or a local endpoint.**',
         ],
         items: [
           'Researchers and students who want literature, code, figures and reports kept together with traceable sources.',
@@ -251,7 +251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          '**Open Science Desktop is worth a look if you want a free, inspectable research workbench on your own computer and already use a model provider.**',
+          '**Open Science Desktop is worth a look if you want a free, inspectable research workbench on your own computer and accept the data terms of the model you pick, whether a free cloud one, your own provider or a local one.**',
           'On paper it covers a lot: local project folders, provenance links, notebooks, remote runs, connectors, approval prompts and MIT-licensed code. Releases arrive often, which suggests an active project.',
           'The trade-offs are real. It is beta software, the model comes from a provider you choose, the Windows and Linux installers are unsigned, and no privacy policy was found. PromptQuorum has not tested it. Try it on a non-sensitive project, keep the approval prompts on, and check the data-flow view in Settings before you rely on it.',
         ],
@@ -268,7 +268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub repository](https://github.com/ai4s-research/open-science) — README, capabilities, safety and privacy section, star count and commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — MIT license text.',
           '[Release v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — latest release, assets and release notes.',
-          '[OpenCode Zen documentation](https://opencode.ai/docs/zen) — hosting, retention and training terms of the built-in cloud models.',
+          '[OpenCode Zen documentation](https://opencode.ai/docs/zen) — hosting, retention and training terms of the built-in cloud models (the page is now titled Console models).',
           '[Settings texts in v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — custom endpoint and local Ollama option.',
         ],
       },
@@ -298,11 +298,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Open Science Desktop (früher Open Science) ist eine kostenlose Desktop-App unter MIT-Lizenz für macOS, Windows und Linux. Sie bündelt eine Agenten-Arbeitsumgebung für die Forschung: Literatursuche, Code, Notebooks, Abbildungen und Berichte, wobei Projektdateien und Ausführungsverlauf in lokalen Ordnern bleiben. Sie können integrierte kostenlose Cloud-Modelle von OpenCode Zen nutzen, einen eigenen Anbieterschlüssel eintragen oder die App auf einen lokalen Endpunkt wie Ollama verweisen. Dieser Test stützt sich auf die Website des Herstellers, das GitHub-Repository, die README und die Release-Seiten. PromptQuorum hat die App weder installiert noch getestet.',
     metaDescription:
-      'Open Science Desktop im Test: kostenlose KI-Forschungsumgebung (MIT) für macOS, Windows und Linux. Eigenes Modell, lokale Dateien, Datenschutzgrenzen.',
+      'Open Science Desktop im Test: kostenlose KI-Forschungsumgebung (MIT) für macOS, Windows und Linux. Gratis oder eigene Modelle, Datenschutzgrenzen.',
     twitterDescription:
-      'Open Science Desktop ist eine kostenlose KI-Forschungsumgebung unter MIT-Lizenz mit lokalen Projektordnern und eigenem Modellanbieter. Installation, Datenschutz, Alternativen.',
+      'Open Science Desktop ist eine kostenlose KI-Forschungsumgebung unter MIT-Lizenz mit lokalen Projektordnern und freier Modellwahl. Installation, Datenschutz, Alternativen.',
     audience:
-      'Forschende, Studierende und Entwickler, die eine Agenten-Arbeitsumgebung für Literatur, Code und Berichte auf dem eigenen Rechner möchten und einen Schlüssel für einen Modellanbieter mitbringen',
+      'Forschende, Studierende und Entwickler, die eine Agenten-Arbeitsumgebung für Literatur, Code und Berichte auf dem eigenen Rechner möchten und ein integriertes Cloud-Modell, einen eigenen Anbieterschlüssel oder einen lokalen Endpunkt nutzen wollen',
     readTime: '8 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -325,7 +325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open Science Desktop ist eine Desktop-Arbeitsumgebung, in der ein KI-Agent Forschungsaufgaben auf Dateien Ihres lokalen Arbeitsbereichs plant und ausführt und jedes Ergebnis mit Code und Eingaben verknüpft. Sie eignet sich für Menschen, die diesen Ablauf auf dem eigenen Rechner wollen und akzeptieren, dass der gewählte Modellanbieter die Eingaben sieht.',
         bullets: [
           'Plattformen: macOS 13+, Windows 10/11 x64, Linux (.deb und .rpm).',
-          'Preis: Die App ist kostenlos; die Nutzung des Modellanbieters berechnet der Anbieter.',
+          'Preis: Die App ist kostenlos, mit integrierten Gratis-Cloud-Modellen; bezahlte Anbieter berechnen ihre Nutzung selbst.',
           'Lizenz: MIT (LICENSE-Datei im Repository).',
           'Enthält eine OpenCode-Agenten-Laufzeit; Gratis-Cloud-, eigene oder lokale Modelle.',
           'Beta-Software in aktiver Entwicklung.',
@@ -359,7 +359,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Stellen Sie es sich als Forschungsarbeitsplatz auf Ihrem Rechner mit eingebautem Agenten vor. Ihre Dateien und der Verlauf bleiben in lokalen Ordnern, die Eingaben gehen aber an den Modellanbieter, den Sie verbinden.',
+            text: 'Stellen Sie es sich als Forschungsarbeitsplatz auf Ihrem Rechner mit eingebautem Agenten vor. Ihre Dateien und der Verlauf bleiben in lokalen Ordnern, die Eingaben gehen aber an den Modellanbieter, den Sie wählen.',
           },
         ],
         items: [
@@ -433,14 +433,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Laut README werden Befehlsausführung, Löschen von Dateien, Installieren von Abhängigkeiten und Verbindungen nach außen vom Nutzer freigegeben, und Zugangsdaten des Anbieters liegen in der App-eigenen Laufzeitkonfiguration. Außerdem enthalte Settings eine verständliche Datenfluss-Ansicht dazu, was an den gewählten Anbieter gehen kann. Der Befehl osd kennt eine Einstellung namens volle Freigabe, die diese Abfragen abschaltet; der Hersteller nennt das eine bewusste Entscheidung, keine Voreinstellung.',
           'Zwei Funktionen erweitern, worauf der Agent zugreifen kann. Die Browsersteuerung nutzt Ihr echtes Chrome-Profil samt Anmeldungen, und die Computersteuerung kann Apps auf Ihrem Bildschirm lesen und bedienen. Das Gateway für Fernzugriff ist standardmäßig aus und lauscht nur auf dem lokalen Rechner, bis Sie es aktivieren.',
           'Auf der Website des Herstellers wurde weder eine Datenschutzerklärung noch Nutzungsbedingungen oder ein Impressum gefunden. Die Sponsorenseite nennt eine Kontaktadresse für Datenschutzfragen, und ob die App Telemetrie oder Analysedaten sendet, steht in den gelesenen Quellen nicht.',
-          'Die integrierten kostenlosen Modelle stammen von [OpenCode Zen](https://opencode.ai/docs/zen), einem Cloud-Dienst des OpenCode-Teams; Eingaben an diese Modelle verlassen also Ihren Rechner. Laut dessen Dokumentation werden die Modelle in den USA und der EU betrieben, und die Anbieter speichern in der Regel keine Daten und trainieren nicht damit, mit aufgeführten Ausnahmen: Manche Gratis-Modelle dürfen während der kostenlosen Phase erfasste Daten zur Verbesserung des Modells nutzen. Prüfen Sie den Eintrag zum gewählten Modell, und senden Sie vertrauliche oder personenbezogene Forschungsdaten nicht ungeprüft an ein Gratis-Modell.',
+          'Die integrierten kostenlosen Modelle stammen von [OpenCode Zen](https://opencode.ai/docs/zen), einem Cloud-Dienst des OpenCode-Teams; Eingaben an diese Modelle verlassen also Ihren Rechner. Laut dessen Dokumentation werden die Modelle in den USA und der EU betrieben, und die Anbieter speichern in der Regel keine Daten und trainieren nicht damit, mit aufgeführten Ausnahmen: Einige speichern Anfragen für eine Zeit, und manche Gratis-Modelle dürfen während der kostenlosen Phase erfasste Daten zur Verbesserung des Modells nutzen. Prüfen Sie den Eintrag zum gewählten Modell, und senden Sie vertrauliche oder personenbezogene Forschungsdaten nicht ungeprüft an ein Gratis-Modell.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Für wen geeignet',
         content: [
-          '**Open Science Desktop passt zu Menschen, die eine Agenten-Arbeitsumgebung auf dem eigenen Rechner möchten und einen Anbieterschlüssel verwalten können.**',
+          '**Open Science Desktop passt zu Menschen, die eine Agenten-Arbeitsumgebung auf dem eigenen Rechner möchten und selbst wählen, wo das Modell läuft: integriertes Gratis-Cloud-Modell, eigener Anbieterschlüssel oder lokaler Endpunkt.**',
         ],
         items: [
           'Forschende und Studierende, die Literatur, Code, Abbildungen und Berichte mit nachvollziehbaren Quellen zusammenhalten möchten.',
@@ -520,7 +520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content: [
-          '**Open Science Desktop ist einen Blick wert, wenn Sie eine kostenlose, einsehbare Forschungsumgebung auf dem eigenen Rechner möchten und bereits einen Modellanbieter nutzen.**',
+          '**Open Science Desktop ist einen Blick wert, wenn Sie eine kostenlose, einsehbare Forschungsumgebung auf dem eigenen Rechner möchten und die Datenbedingungen des gewählten Modells akzeptieren, ob Gratis-Cloud, eigener Anbieter oder lokal.**',
           'Auf dem Papier deckt es viel ab: lokale Projektordner, Herkunftsverknüpfungen, Notebooks, Läufe auf entfernten Rechnern, Anbindungen, Freigabeabfragen und Code unter MIT-Lizenz. Releases erscheinen häufig, was auf ein aktives Projekt hindeutet.',
           'Die Kompromisse sind real. Es ist Beta-Software, das Modell stammt von einem Anbieter Ihrer Wahl, die Windows- und Linux-Installer sind nicht signiert, und eine Datenschutzerklärung wurde nicht gefunden. PromptQuorum hat es nicht getestet. Probieren Sie es an einem unkritischen Projekt aus, lassen Sie die Freigabeabfragen eingeschaltet und prüfen Sie die Datenfluss-Ansicht in Settings, bevor Sie sich darauf verlassen.',
         ],
@@ -537,7 +537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub-Repository](https://github.com/ai4s-research/open-science) — README, Fähigkeiten, Abschnitt zu Sicherheit und Datenschutz, Sternezahl und Commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — Text der MIT-Lizenz.',
           '[Release v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — aktuelles Release, Dateien und Release-Hinweise.',
-          '[Dokumentation zu OpenCode Zen](https://opencode.ai/docs/zen) — Hosting, Speicherung und Trainingsbedingungen der integrierten Cloud-Modelle.',
+          '[Dokumentation zu OpenCode Zen](https://opencode.ai/docs/zen) — Hosting, Speicherung und Trainingsbedingungen der integrierten Cloud-Modelle (Seitentitel inzwischen „Console models“).',
           '[Einstellungstexte in v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — eigener Endpunkt und lokale Ollama-Option.',
         ],
       },
@@ -567,11 +567,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Open Science Desktop (antes Open Science) es una app de escritorio gratuita, con licencia MIT, para macOS, Windows y Linux. Reúne un banco de trabajo de agentes de IA para investigar: búsquedas bibliográficas, código, cuadernos, figuras e informes, con los archivos del proyecto y el historial de ejecuciones en carpetas locales. Puedes usar modelos gratuitos en la nube de OpenCode Zen ya integrados, añadir tu propia clave de proveedor o apuntar la app a un endpoint local como Ollama. Este análisis se basa en el sitio web del desarrollador, el repositorio de GitHub, su README y las páginas de versiones. PromptQuorum no ha instalado ni probado la app.',
     metaDescription:
-      'Análisis de Open Science Desktop: banco de trabajo de IA para investigar, gratuito y con licencia MIT. Tu modelo, archivos locales y privacidad.',
+      'Análisis de Open Science Desktop: banco de trabajo de IA para investigar, gratuito y con licencia MIT. Modelos gratis o tuyos, archivos locales.',
     twitterDescription:
-      'Open Science Desktop es un banco de trabajo de investigación con IA, gratuito y con licencia MIT, con carpetas locales y tu propio proveedor. Instalación, privacidad y alternativas.',
+      'Open Science Desktop es un banco de trabajo de investigación con IA, gratuito y con licencia MIT, con carpetas locales y modelos gratis o propios. Instalación, privacidad y alternativas.',
     audience:
-      'Investigadores, estudiantes y desarrolladores que quieren un banco de trabajo de agentes para bibliografía, código e informes en su propio equipo y que aportan la clave de un proveedor de modelos',
+      'Investigadores, estudiantes y desarrolladores que quieren un banco de trabajo de agentes para bibliografía, código e informes en su propio equipo y que quieren usar un modelo en la nube integrado, su clave de proveedor o un endpoint local',
     readTime: '8 min de lectura',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -594,7 +594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open Science Desktop es un banco de trabajo de escritorio en el que un agente de IA planifica y ejecuta tareas de investigación sobre archivos de tu espacio de trabajo local y vincula cada resultado con el código y los datos de entrada que lo originaron. Es adecuado para quien quiere ese flujo en su propio equipo y acepta que el proveedor de modelos elegido ve los prompts.',
         bullets: [
           'Plataformas: macOS 13+, Windows 10/11 x64, Linux (.deb y .rpm).',
-          'Precio: la app es gratuita; el uso del proveedor de modelos lo factura el proveedor.',
+          'Precio: la app es gratuita e incluye modelos gratis en la nube; los proveedores de pago facturan su uso.',
           'Licencia: MIT (archivo LICENSE del repositorio).',
           'Incluye un entorno OpenCode; modelos gratis en la nube, con clave o locales.',
           'Software en beta y en desarrollo activo.',
@@ -628,7 +628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Piensa en un espacio de investigación en tu equipo con un agente integrado. Tus archivos y tu historial se quedan en carpetas locales, pero los prompts van al proveedor de modelos que conectes.',
+            text: 'Piensa en un espacio de investigación en tu equipo con un agente integrado. Tus archivos y tu historial se quedan en carpetas locales, pero los prompts van al proveedor de modelos que elijas.',
           },
         ],
         items: [
@@ -702,14 +702,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El README dice que la ejecución de comandos, el borrado de archivos, la instalación de dependencias y las conexiones remotas las aprueba el usuario, y que las credenciales del proveedor se guardan en la configuración privada de la app. También dice que Settings incluye una vista en lenguaje sencillo de lo que puede enviarse al proveedor elegido. El comando osd tiene un ajuste llamado aprobación total que desactiva estas confirmaciones; el desarrollador lo presenta como una decisión deliberada, no como valor por defecto.',
           'Dos funciones amplían lo que el agente puede alcanzar. El control del navegador usa tu perfil real de Chrome con sus sesiones iniciadas, y el uso del equipo puede leer y manejar apps en tu pantalla. La pasarela de acceso remoto viene desactivada y escucha solo en la máquina local hasta que la actives.',
           'No se encontró en el sitio del desarrollador ninguna política de privacidad, términos ni aviso legal. La página del patrocinador indica una dirección de contacto para consultas de privacidad, y las fuentes leídas no dicen si la app envía telemetría o analíticas.',
-          'Los modelos gratuitos integrados proceden de [OpenCode Zen](https://opencode.ai/docs/zen), un servicio en la nube del equipo de OpenCode, así que lo que les envías sale de tu equipo. Su documentación dice que los modelos se alojan en EE. UU. y la UE y que los proveedores por lo general no conservan datos ni entrenan con ellos, con excepciones enumeradas: algunos modelos gratuitos pueden usar los datos recogidos para mejorar el modelo durante el periodo gratuito. Lee la entrada del modelo que elijas y no envíes investigación confidencial a un modelo gratuito sin comprobarlo.',
+          'Los modelos gratuitos integrados proceden de [OpenCode Zen](https://opencode.ai/docs/zen), un servicio en la nube del equipo de OpenCode, así que lo que les envías sale de tu equipo. Su documentación dice que los modelos se alojan en EE. UU. y la UE y que los proveedores por lo general no conservan datos ni entrenan con ellos, con excepciones enumeradas: algunos guardan las solicitudes durante un tiempo y algunos modelos gratuitos pueden usar los datos recogidos para mejorar el modelo durante el periodo gratuito. Lee la entrada del modelo que elijas y no envíes investigación confidencial a un modelo gratuito sin comprobarlo.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Para quién es',
         content: [
-          '**Open Science Desktop encaja con quien quiere un banco de trabajo de agentes en su propio equipo y sabe gestionar la clave de un proveedor.**',
+          '**Open Science Desktop encaja con quien quiere un banco de trabajo de agentes en su propio equipo y quiere elegir dónde se ejecuta el modelo: uno gratuito en la nube integrado, su clave de proveedor o un endpoint local.**',
         ],
         items: [
           'Investigadores y estudiantes que quieren reunir bibliografía, código, figuras e informes con fuentes trazables.',
@@ -789,7 +789,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content: [
-          '**Open Science Desktop merece un vistazo si quieres un banco de trabajo de investigación gratuito e inspeccionable en tu propio equipo y ya usas un proveedor de modelos.**',
+          '**Open Science Desktop merece un vistazo si quieres un banco de trabajo de investigación gratuito e inspeccionable en tu propio equipo y aceptas las condiciones de datos del modelo que elijas, sea gratuito en la nube, de tu proveedor o local.**',
           'Sobre el papel cubre mucho: carpetas de proyecto locales, enlaces de trazabilidad, cuadernos, ejecuciones remotas, conectores, confirmaciones de aprobación y código con licencia MIT. Las versiones llegan a menudo, lo que sugiere un proyecto activo.',
           'Las contrapartidas son reales. Es software en beta, el modelo viene de un proveedor que eliges tú, los instaladores de Windows y Linux no están firmados y no se encontró una política de privacidad. PromptQuorum no lo ha probado. Pruébalo con un proyecto no sensible, deja activadas las confirmaciones de aprobación y revisa la vista de flujo de datos en Settings antes de depender de él.',
         ],
@@ -806,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Repositorio de GitHub](https://github.com/ai4s-research/open-science) — README, capacidades, sección de seguridad y privacidad, número de estrellas y commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — texto de la licencia MIT.',
           '[Versión v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — última versión, archivos y notas de la versión.',
-          '[Documentación de OpenCode Zen](https://opencode.ai/docs/zen) — alojamiento, retención y entrenamiento de los modelos en la nube integrados.',
+          '[Documentación de OpenCode Zen](https://opencode.ai/docs/zen) — alojamiento, retención y entrenamiento de los modelos en la nube integrados (la página se titula ahora Console models).',
           '[Textos de Ajustes en la v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — endpoint personalizado y opción de Ollama local.',
         ],
       },
@@ -836,11 +836,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Open Science Desktop (anciennement Open Science) est une application de bureau gratuite, sous licence MIT, pour macOS, Windows et Linux. Elle réunit un poste de travail d\'agents IA pour la recherche : recherches bibliographiques, code, notebooks, figures et rapports, avec les fichiers du projet et l\'historique d\'exécution conservés dans des dossiers locaux. Vous pouvez utiliser les modèles cloud gratuits d\'OpenCode Zen intégrés, ajouter votre propre clé de fournisseur ou pointer l\'application vers un point d\'accès local comme Ollama. Ce test s\'appuie sur le site du mainteneur, le dépôt GitHub, son README et les pages de versions. PromptQuorum n\'a ni installé ni testé l\'application.',
     metaDescription:
-      'Test d\'Open Science Desktop : poste de recherche IA gratuit sous licence MIT pour macOS, Windows et Linux. Votre modèle, fichiers locaux, confidentialité.',
+      'Test d\'Open Science Desktop : poste de recherche IA gratuit sous licence MIT pour macOS, Windows et Linux. Modèles gratuits ou à vous, confidentialité.',
     twitterDescription:
-      'Open Science Desktop est un poste de recherche IA gratuit sous licence MIT, avec dossiers de projet locaux et votre propre fournisseur. Installation, confidentialité, alternatives.',
+      'Open Science Desktop est un poste de recherche IA gratuit sous licence MIT, avec dossiers de projet locaux et modèles gratuits ou personnels. Installation, confidentialité, alternatives.',
     audience:
-      'Chercheurs, étudiants et développeurs qui veulent un poste de travail d\'agents pour la bibliographie, le code et les rapports sur leur propre ordinateur et qui apportent une clé de fournisseur de modèles',
+      'Chercheurs, étudiants et développeurs qui veulent un poste de travail d\'agents pour la bibliographie, le code et les rapports sur leur propre ordinateur et qui veulent utiliser un modèle cloud intégré, leur clé de fournisseur ou un point d\'accès local',
     readTime: '8 min de lecture',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -863,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open Science Desktop est un poste de travail de bureau où un agent IA planifie et exécute des tâches de recherche sur les fichiers de votre espace de travail local et relie chaque résultat au code et aux entrées qui l\'ont produit. Il convient à ceux qui veulent ce flux sur leur propre ordinateur et acceptent que le fournisseur de modèles choisi voie les prompts.',
         bullets: [
           'Plateformes : macOS 13+, Windows 10/11 x64, Linux (.deb et .rpm).',
-          'Prix : l\'application est gratuite ; l\'usage du fournisseur de modèles est facturé par celui-ci.',
+          'Prix : application gratuite avec modèles cloud gratuits intégrés ; les fournisseurs payants facturent leur usage.',
           'Licence : MIT (fichier LICENSE du dépôt).',
           'Environnement OpenCode inclus ; modèles cloud gratuits, à clé ou locaux.',
           'Logiciel en bêta, en développement actif.',
@@ -897,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Imaginez un espace de recherche sur votre ordinateur avec un agent intégré. Vos fichiers et votre historique restent dans des dossiers locaux, mais les prompts partent chez le fournisseur de modèles que vous connectez.',
+            text: 'Imaginez un espace de recherche sur votre ordinateur avec un agent intégré. Vos fichiers et votre historique restent dans des dossiers locaux, mais les prompts partent chez le fournisseur de modèles que vous choisissez.',
           },
         ],
         items: [
@@ -971,14 +971,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le README indique que l\'exécution de commandes, la suppression de fichiers, l\'installation de dépendances et les connexions distantes sont approuvées par l\'utilisateur, et que les identifiants du fournisseur sont stockés dans la configuration privée de l\'application. Il précise aussi que Settings contient une vue en langage clair de ce qui peut être envoyé au fournisseur choisi. La commande osd propose un réglage nommé approbation totale qui désactive ces demandes ; le mainteneur parle d\'un choix délibéré, pas d\'une valeur par défaut.',
           'Deux fonctions élargissent ce que l\'agent peut atteindre. Le pilotage du navigateur utilise votre vrai profil Chrome avec ses connexions, et l\'utilisation de l\'ordinateur peut lire et manipuler des applications à l\'écran. La passerelle d\'accès à distance est désactivée par défaut et n\'écoute que sur la machine locale tant que vous ne l\'activez pas.',
           'Aucune politique de confidentialité, aucune condition d\'utilisation ni aucune mention légale n\'ont été trouvées sur le site du mainteneur. La page du sponsor indique une adresse de contact pour les questions de confidentialité, et les sources lues ne disent pas si l\'application envoie de la télémétrie ou des statistiques d\'usage.',
-          'Les modèles gratuits intégrés viennent d\'[OpenCode Zen](https://opencode.ai/docs/zen), un service cloud de l\'équipe OpenCode : ce que vous leur envoyez quitte donc votre ordinateur. Sa documentation indique que les modèles sont hébergés aux États-Unis et dans l\'UE et que les fournisseurs ne conservent en général pas les données et ne les utilisent pas pour l\'entraînement, avec des exceptions listées : certains modèles gratuits peuvent utiliser les données collectées pour améliorer le modèle pendant la période gratuite. Lisez la fiche du modèle choisi et n\'envoyez pas de recherche confidentielle à un modèle gratuit sans vérification.',
+          'Les modèles gratuits intégrés viennent d\'[OpenCode Zen](https://opencode.ai/docs/zen), un service cloud de l\'équipe OpenCode : ce que vous leur envoyez quitte donc votre ordinateur. Sa documentation indique que les modèles sont hébergés aux États-Unis et dans l\'UE et que les fournisseurs ne conservent en général pas les données et ne les utilisent pas pour l\'entraînement, avec des exceptions listées : certains conservent les requêtes un certain temps, et certains modèles gratuits peuvent utiliser les données collectées pour améliorer le modèle pendant la période gratuite. Lisez la fiche du modèle choisi et n\'envoyez pas de recherche confidentielle à un modèle gratuit sans vérification.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Pour qui',
         content: [
-          '**Open Science Desktop convient à ceux qui veulent un poste de travail d\'agents sur leur propre ordinateur et savent gérer une clé de fournisseur.**',
+          '**Open Science Desktop convient à ceux qui veulent un poste de travail d\'agents sur leur propre ordinateur et veulent choisir où tourne le modèle : modèle cloud gratuit intégré, clé de fournisseur ou point d\'accès local.**',
         ],
         items: [
           'Chercheurs et étudiants qui veulent réunir bibliographie, code, figures et rapports avec des sources traçables.',
@@ -1058,7 +1058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          '**Open Science Desktop mérite un coup d\'œil si vous voulez un poste de recherche gratuit et inspectable sur votre propre ordinateur et utilisez déjà un fournisseur de modèles.**',
+          '**Open Science Desktop mérite un coup d\'œil si vous voulez un poste de recherche gratuit et inspectable sur votre propre ordinateur et acceptez les conditions de données du modèle choisi, qu\'il soit cloud gratuit, chez votre fournisseur ou local.**',
           'Sur le papier, il couvre beaucoup : dossiers de projet locaux, liens de traçabilité, notebooks, exécutions distantes, connecteurs, demandes d\'approbation et code sous licence MIT. Les versions sortent souvent, ce qui suggère un projet actif.',
           'Les compromis sont réels. C\'est un logiciel en bêta, le modèle vient d\'un fournisseur de votre choix, les installateurs Windows et Linux ne sont pas signés et aucune politique de confidentialité n\'a été trouvée. PromptQuorum ne l\'a pas testé. Essayez-le sur un projet non sensible, laissez les demandes d\'approbation activées et consultez la vue du flux de données dans Settings avant de vous y fier.',
         ],
@@ -1075,7 +1075,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Dépôt GitHub](https://github.com/ai4s-research/open-science) — README, capacités, section sécurité et confidentialité, nombre d\'étoiles et commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — texte de la licence MIT.',
           '[Version v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — dernière version, fichiers et notes de version.',
-          '[Documentation d\'OpenCode Zen](https://opencode.ai/docs/zen) — hébergement, conservation et entraînement des modèles cloud intégrés.',
+          '[Documentation d\'OpenCode Zen](https://opencode.ai/docs/zen) — hébergement, conservation et entraînement des modèles cloud intégrés (la page s\'intitule désormais Console models).',
           '[Textes des réglages de la v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — point d\'accès personnalisé et option Ollama locale.',
         ],
       },
@@ -1105,11 +1105,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Open Science Desktop（旧称 Open Science）は、macOS、Windows、Linux向けの無料のデスクトップアプリで、MITライセンスです。文献検索、コード、ノートブック、図、レポートまでを扱う研究用のエージェント環境をまとめており、プロジェクトのファイルと実行履歴はローカルのフォルダーに残ります。モデルは、内蔵されたOpenCode Zenの無料クラウドモデル、ご自身のプロバイダーキー、またはOllamaなどのローカルエンドポイントから選べます。このレビューは、開発元のサイト、GitHubリポジトリ、README、リリースページに基づいています。PromptQuorumはこのアプリをインストールしておらず、試用もしていません。',
     metaDescription:
-      'Open Science Desktopのレビュー。macOS・Windows・Linux対応の無料MITライセンスAI研究ワークベンチ。モデルは自前、ファイルはローカル、プライバシーの限界も解説。',
+      'Open Science Desktopのレビュー。macOS・Windows・Linux対応の無料MITライセンスAI研究ワークベンチ。モデルは無料か自前、ファイルはローカル、プライバシーの限界も解説。',
     twitterDescription:
-      'Open Science Desktopは、ローカルのプロジェクトフォルダーと自前のモデルプロバイダーを使う、無料のMITライセンスAI研究ワークベンチ。導入、プライバシー、代替ツール。',
+      'Open Science Desktopは、ローカルのプロジェクトフォルダーを使い、モデルは無料か自前の、無料のMITライセンスAI研究ワークベンチ。導入、プライバシー、代替ツール。',
     audience:
-      '文献、コード、レポートのためのエージェント環境を自分のパソコンで使いたく、モデルプロバイダーのキーを用意できる研究者、学生、開発者',
+      '文献、コード、レポートのためのエージェント環境を自分のパソコンで使いたく、内蔵クラウドモデル、自分のプロバイダーキー、ローカルエンドポイントのいずれかを使いたい研究者、学生、開発者',
     readTime: '8分で読める',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -1132,7 +1132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open Science Desktopは、ローカルのワークスペース上のファイルに対してAIエージェントが研究タスクを計画・実行し、各成果物を元のコードと入力に結びつけるデスクトップのワークベンチです。この流れを自分のパソコンで行いたく、選んだモデルプロバイダーにプロンプトが見えることを受け入れられる方に向いています。',
         bullets: [
           '対応：macOS 13以降、Windows 10/11 x64、Linux（.deb／.rpm）。',
-          '価格：アプリは無料。モデルプロバイダーの利用料は提供元が請求します。',
+          '価格：アプリは無料で、無料クラウドモデルを内蔵。有料プロバイダーの利用料は提供元が請求します。',
           'ライセンス：MIT（リポジトリのLICENSEファイル）。',
           'OpenCode実行環境を同梱。無料クラウド・自前キー・ローカルのモデルに対応。',
           'ベータ版ソフトウェアで、活発に開発中。',
@@ -1166,7 +1166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'エージェントを内蔵した、パソコン上の研究用ワークスペースと考えてください。ファイルと履歴はローカルのフォルダーに残りますが、プロンプトは接続したモデルプロバイダーに送られます。',
+            text: 'エージェントを内蔵した、パソコン上の研究用ワークスペースと考えてください。ファイルと履歴はローカルのフォルダーに残りますが、プロンプトは選んだモデルプロバイダーに送られます。',
           },
         ],
         items: [
@@ -1240,14 +1240,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'READMEによれば、コマンドの実行、ファイルの削除、依存関係のインストール、リモート接続はユーザーが承認する仕組みで、プロバイダーの認証情報はアプリ専用のランタイム設定に保存されます。また、Settingsには、選んだプロバイダーに何が送られうるかを平易に示す画面があるとしています。osdコマンドの「完全承認」という設定はこれらの確認を無効にし、開発元はこれを既定ではなく意図的な選択だと述べています。',
           '2つの機能は、エージェントが届く範囲を広げます。ブラウザー操作はログイン状態を含むご自身のChromeプロファイルを使い、コンピューター操作は画面上のアプリを読み取って操作できます。リモートアクセスのゲートウェイは既定でオフで、有効にするまでローカルマシンでのみ待ち受けます。',
           '開発元のサイトには、プライバシーポリシー、利用規約、運営者情報のページは見つかりませんでした。スポンサーのページにはプライバシーに関する問い合わせ先が記載されており、アプリがテレメトリーや解析データを送るかどうかは、確認した情報源には書かれていません。',
-          '内蔵の無料モデルは、OpenCodeチームのクラウドサービス[OpenCode Zen](https://opencode.ai/docs/zen)が提供するため、送ったプロンプトはパソコンの外に出ます。同サービスのドキュメントによると、モデルは米国とEUでホストされ、提供元は原則としてデータを保持せず学習にも使いませんが、例外も列挙されています。一部の無料モデルは、無料期間中に収集したデータをモデル改善に使う場合があります。選ぶモデルの記載を確認し、未確認のまま機密の研究内容や個人情報を無料モデルに送らないでください。',
+          '内蔵の無料モデルは、OpenCodeチームのクラウドサービス[OpenCode Zen](https://opencode.ai/docs/zen)が提供するため、送ったプロンプトはパソコンの外に出ます。同サービスのドキュメントによると、モデルは米国とEUでホストされ、提供元は原則としてデータを保持せず学習にも使いませんが、例外も列挙されています。リクエストを一定期間保持するものがあり、一部の無料モデルは、無料期間中に収集したデータをモデル改善に使う場合があります。選ぶモデルの記載を確認し、未確認のまま機密の研究内容や個人情報を無料モデルに送らないでください。',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '向いている人',
         content: [
-          '**Open Science Desktopは、自分のパソコンでエージェント型のワークベンチを使いたく、プロバイダーのキーを管理できる方に向いています。**',
+          '**Open Science Desktopは、自分のパソコンでエージェント型のワークベンチを使いたく、モデルの実行先（内蔵の無料クラウドモデル、自分のプロバイダーキー、ローカルエンドポイント）を自分で選びたい方に向いています。**',
         ],
         items: [
           '文献、コード、図、レポートを、追跡できる出典とともにまとめたい研究者と学生。',
@@ -1327,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content: [
-          '**Open Science Desktopは、自分のパソコンで無料かつ中身を確認できる研究ワークベンチを使いたく、すでにモデルプロバイダーを使っている方なら、試す価値があります。**',
+          '**Open Science Desktopは、自分のパソコンで無料かつ中身を確認できる研究ワークベンチを使いたく、選ぶモデル（無料クラウド、契約中のプロバイダー、ローカル）のデータ条件を受け入れられる方なら、試す価値があります。**',
           '仕様上は幅広くカバーしています。ローカルのプロジェクトフォルダー、由来のリンク、ノートブック、リモート実行、コネクター、承認の確認、MITライセンスのコードです。リリースの頻度が高く、活発なプロジェクトであることがうかがえます。',
           'トレードオフは現実的です。ベータ版ソフトウェアで、モデルは選んだプロバイダー由来、WindowsとLinuxのインストーラーは未署名で、プライバシーポリシーは見つかりませんでした。PromptQuorumは試用していません。機密性のないプロジェクトで試し、承認の確認をオンのままにして、頼る前にSettingsのデータフロー画面を確認してください。',
         ],
@@ -1344,7 +1344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHubリポジトリ](https://github.com/ai4s-research/open-science) — README、機能、安全とプライバシーの項、スター数、コミット。',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — MITライセンスの本文。',
           '[リリースv0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — 最新リリース、アセット、リリースノート。',
-          '[OpenCode Zenのドキュメント](https://opencode.ai/docs/zen) — 内蔵クラウドモデルのホスティング、保持、学習の条件。',
+          '[OpenCode Zenのドキュメント](https://opencode.ai/docs/zen) — 内蔵クラウドモデルのホスティング、保持、学習の条件（ページの現在の題名はConsole models）。',
           '[v0.7.4の設定画面の文言](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — カスタムエンドポイントとローカルOllama。',
         ],
       },
@@ -1374,11 +1374,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'O Open Science Desktop (antes chamado Open Science) é um app de desktop gratuito, com licença MIT, para macOS, Windows e Linux. Ele reúne uma bancada de agentes de IA para pesquisa: buscas bibliográficas, código, notebooks, figuras e relatórios, com os arquivos do projeto e o histórico de execuções em pastas locais. Você pode usar os modelos gratuitos na nuvem do OpenCode Zen já integrados, adicionar sua própria chave de provedor ou apontar o app para um endpoint local como o Ollama. Esta análise se baseia no site do desenvolvedor, no repositório do GitHub, no README e nas páginas de versões. A PromptQuorum não instalou nem testou o app.',
     metaDescription:
-      'Análise do Open Science Desktop: bancada de pesquisa com IA gratuita, licença MIT, para macOS, Windows e Linux. Seu modelo e arquivos locais.',
+      'Análise do Open Science Desktop: bancada de pesquisa com IA gratuita, licença MIT, para macOS, Windows e Linux. Modelos grátis ou seus, arquivos locais.',
     twitterDescription:
-      'O Open Science Desktop é uma bancada de pesquisa com IA gratuita, licença MIT, com pastas de projeto locais e seu próprio provedor. Instalação, privacidade e alternativas.',
+      'O Open Science Desktop é uma bancada de pesquisa com IA gratuita, licença MIT, com pastas de projeto locais e modelos grátis ou próprios. Instalação, privacidade e alternativas.',
     audience:
-      'Pesquisadores, estudantes e desenvolvedores que querem uma bancada de agentes para bibliografia, código e relatórios no próprio computador e que trazem a chave de um provedor de modelos',
+      'Pesquisadores, estudantes e desenvolvedores que querem uma bancada de agentes para bibliografia, código e relatórios no próprio computador e que querem usar um modelo na nuvem integrado, a própria chave de provedor ou um endpoint local',
     readTime: '8 min de leitura',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -1401,7 +1401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O Open Science Desktop é uma bancada de desktop em que um agente de IA planeja e executa tarefas de pesquisa sobre arquivos do seu espaço de trabalho local e liga cada resultado ao código e às entradas que o geraram. Serve para quem quer esse fluxo no próprio computador e aceita que o provedor de modelos escolhido veja os prompts.',
         bullets: [
           'Plataformas: macOS 13+, Windows 10/11 x64, Linux (.deb e .rpm).',
-          'Preço: o app é gratuito; o uso do provedor de modelos é cobrado pelo provedor.',
+          'Preço: o app é gratuito e traz modelos grátis na nuvem; provedores pagos cobram o próprio uso.',
           'Licença: MIT (arquivo LICENSE do repositório).',
           'Inclui ambiente OpenCode; modelos grátis na nuvem, com chave ou locais.',
           'Software em beta, em desenvolvimento ativo.',
@@ -1435,7 +1435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Pense nele como um espaço de pesquisa no seu computador com um agente embutido. Seus arquivos e o histórico ficam em pastas locais, mas os prompts vão para o provedor de modelos que você conectar.',
+            text: 'Pense nele como um espaço de pesquisa no seu computador com um agente embutido. Seus arquivos e o histórico ficam em pastas locais, mas os prompts vão para o provedor de modelos que você escolher.',
           },
         ],
         items: [
@@ -1509,14 +1509,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O README diz que a execução de comandos, a exclusão de arquivos, a instalação de dependências e as conexões remotas são aprovadas pelo usuário, e que as credenciais do provedor ficam na configuração privada do app. Diz também que o Settings traz uma visão em linguagem simples do que pode ser enviado ao provedor escolhido. O comando osd tem uma opção chamada aprovação total que desativa essas confirmações; o desenvolvedor a apresenta como escolha deliberada, não como padrão.',
           'Dois recursos ampliam o que o agente pode alcançar. O controle do navegador usa o seu perfil real do Chrome, com logins, e o uso do computador pode ler e operar apps na sua tela. O gateway de acesso remoto vem desativado e escuta apenas na máquina local até você ativá-lo.',
           'Não foram encontrados no site do desenvolvedor política de privacidade, termos ou aviso legal. A página do patrocinador indica um endereço de contato para dúvidas de privacidade, e as fontes lidas não dizem se o app envia telemetria ou análises de uso.',
-          'Os modelos gratuitos integrados vêm do [OpenCode Zen](https://opencode.ai/docs/zen), um serviço em nuvem da equipe do OpenCode, portanto o que você envia a eles sai do seu computador. A documentação informa que os modelos são hospedados nos EUA e na UE e que os provedores em geral não retêm dados nem treinam com eles, com exceções listadas: alguns modelos gratuitos podem usar os dados coletados para melhorar o modelo durante o período grátis. Leia a entrada do modelo escolhido e não envie pesquisa confidencial ou dados pessoais a um modelo gratuito sem conferir.',
+          'Os modelos gratuitos integrados vêm do [OpenCode Zen](https://opencode.ai/docs/zen), um serviço em nuvem da equipe do OpenCode, portanto o que você envia a eles sai do seu computador. A documentação informa que os modelos são hospedados nos EUA e na UE e que os provedores em geral não retêm dados nem treinam com eles, com exceções listadas: alguns guardam as solicitações por um tempo, e alguns modelos gratuitos podem usar os dados coletados para melhorar o modelo durante o período grátis. Leia a entrada do modelo escolhido e não envie pesquisa confidencial ou dados pessoais a um modelo gratuito sem conferir.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'Para quem serve',
         content: [
-          '**O Open Science Desktop combina com quem quer uma bancada de agentes no próprio computador e sabe gerenciar a chave de um provedor.**',
+          '**O Open Science Desktop combina com quem quer uma bancada de agentes no próprio computador e quer escolher onde o modelo roda: um modelo grátis na nuvem integrado, a própria chave de provedor ou um endpoint local.**',
         ],
         items: [
           'Pesquisadores e estudantes que querem reunir bibliografia, código, figuras e relatórios com fontes rastreáveis.',
@@ -1596,7 +1596,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          '**O Open Science Desktop vale uma olhada se você quer uma bancada de pesquisa gratuita e inspecionável no próprio computador e já usa um provedor de modelos.**',
+          '**O Open Science Desktop vale uma olhada se você quer uma bancada de pesquisa gratuita e inspecionável no próprio computador e aceita as condições de dados do modelo escolhido, seja grátis na nuvem, do seu provedor ou local.**',
           'No papel ele cobre muita coisa: pastas de projeto locais, vínculos de rastreabilidade, notebooks, execuções remotas, conectores, confirmações de aprovação e código com licença MIT. As versões saem com frequência, o que sugere um projeto ativo.',
           'Os compromissos são reais. É software em beta, o modelo vem de um provedor que você escolhe, os instaladores de Windows e Linux não são assinados e não se encontrou política de privacidade. A PromptQuorum não o testou. Experimente em um projeto não sensível, mantenha as confirmações de aprovação ligadas e confira a visão de fluxo de dados no Settings antes de depender dele.',
         ],
@@ -1613,7 +1613,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Repositório no GitHub](https://github.com/ai4s-research/open-science) — README, capacidades, seção de segurança e privacidade, número de estrelas e commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — texto da licença MIT.',
           '[Versão v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — versão mais recente, arquivos e notas da versão.',
-          '[Documentação do OpenCode Zen](https://opencode.ai/docs/zen) — hospedagem, retenção e treinamento dos modelos em nuvem integrados.',
+          '[Documentação do OpenCode Zen](https://opencode.ai/docs/zen) — hospedagem, retenção e treinamento dos modelos em nuvem integrados (a página agora se chama Console models).',
           '[Textos das configurações na v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — endpoint personalizado e opção de Ollama local.',
         ],
       },
@@ -1643,11 +1643,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Open Science Desktop（原名 Open Science）是一款面向 macOS、Windows 和 Linux 的免费桌面应用，采用 MIT 许可证。它把用于研究的智能体工作台整合在一起：文献检索、代码、笔记本、图表和报告，项目文件和运行历史保存在本地文件夹中。您可以使用内置的 OpenCode Zen 免费云端模型，添加自己的提供商密钥，或把应用指向 Ollama 之类的本地端点。本评测依据开发方网站、GitHub 仓库、README 和发布页面。PromptQuorum 没有安装或测试过这款应用。',
     metaDescription:
-      'Open Science Desktop 评测：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。自带模型，文件在本地，并说明隐私边界与替代方案。',
+      'Open Science Desktop 评测：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。免费或自带模型，文件在本地，并说明隐私边界与替代方案。',
     twitterDescription:
-      'Open Science Desktop 是免费、MIT 许可的 AI 研究工作台，项目文件在本地，使用自己的模型提供商。安装、隐私边界与替代方案。',
+      'Open Science Desktop 是免费、MIT 许可的 AI 研究工作台，项目文件在本地，可用免费模型或自己的提供商。安装、隐私边界与替代方案。',
     audience:
-      '希望在自己电脑上用智能体工作台处理文献、代码和报告，并且能自备模型提供商密钥的研究人员、学生和开发者',
+      '希望在自己电脑上用智能体工作台处理文献、代码和报告，愿意选用内置云端模型、自备提供商密钥或连接本地端点的研究人员、学生和开发者',
     readTime: '阅读约8分钟',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -1670,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open Science Desktop 是一个桌面工作台，AI 智能体在您本地工作区的文件上规划并执行研究任务，并把每项产出关联到背后的代码和输入。适合希望在自己电脑上完成这一流程、并接受所选模型提供商会看到提示词的人。',
         bullets: [
           '平台：macOS 13+、Windows 10/11 x64、Linux（.deb 和 .rpm）。',
-          '价格：应用免费；模型提供商的使用费用由提供商收取。',
+          '价格：应用免费并内置免费云端模型；付费提供商按用量自行收费。',
           '许可证：MIT（仓库中的 LICENSE 文件）。',
           '内置 OpenCode 运行环境；支持免费云端、自备密钥或本地模型。',
           '测试版软件，正在积极开发。',
@@ -1704,7 +1704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '可以把它看作内置智能体的电脑端研究空间。文件和历史保存在本地文件夹中，但提示词会发送给您接入的模型提供商。',
+            text: '可以把它看作内置智能体的电脑端研究空间。文件和历史保存在本地文件夹中，但提示词会发送给您选择的模型提供商。',
           },
         ],
         items: [
@@ -1778,14 +1778,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'README 称命令执行、文件删除、依赖安装和远程连接都由用户批准，提供商凭据保存在应用私有的运行配置中。它还称 Settings 中有一个通俗易懂的数据流视图，说明哪些内容可能发送给所选提供商。osd 命令中名为完全批准的设置会关闭这些确认；开发方称这是有意的选择，而非默认值。',
           '有两项功能会扩大智能体能触及的范围。浏览器控制使用您真实的 Chrome 配置文件及其登录状态，电脑操控可以读取并操作您屏幕上的应用。远程访问网关默认关闭，在您启用之前只监听本机。',
           '在开发方网站上没有找到隐私政策、服务条款或公司信息页面。赞助方页面给出了隐私问题的联系邮箱，而已阅读的来源没有说明应用是否发送遥测或分析数据。',
-          '内置免费模型来自 OpenCode 团队的云服务 [OpenCode Zen](https://opencode.ai/docs/zen)，因此发给它们的内容会离开您的电脑。其文档称模型托管在美国和欧盟，提供商一般不保留数据，也不用数据训练模型，但列有例外：部分免费模型在免费期内可能使用收集到的数据改进模型。请查看所选模型的说明；未经确认，不要把涉密研究内容或个人信息发送给免费模型。',
+          '内置免费模型来自 OpenCode 团队的云服务 [OpenCode Zen](https://opencode.ai/docs/zen)，因此发给它们的内容会离开您的电脑。其文档称模型托管在美国和欧盟，提供商一般不保留数据，也不用数据训练模型，但列有例外：有些会在一段时间内保留请求，部分免费模型在免费期内可能使用收集到的数据改进模型。请查看所选模型的说明；未经确认，不要把涉密研究内容或个人信息发送给免费模型。',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '适合谁用',
         content: [
-          '**Open Science Desktop 适合希望在自己电脑上使用智能体工作台、并能管理提供商密钥的人。**',
+          '**Open Science Desktop 适合希望在自己电脑上使用智能体工作台、并自行决定模型在哪里运行（内置免费云端模型、自己的提供商密钥或本地端点）的人。**',
         ],
         items: [
           '希望把文献、代码、图表和报告与可追溯来源放在一起的研究人员和学生。',
@@ -1865,7 +1865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content: [
-          '**如果您想在自己的电脑上使用免费、可检查的研究工作台，并且已经在使用模型提供商，Open Science Desktop 值得一试。**',
+          '**如果您想在自己的电脑上使用免费、可检查的研究工作台，并能接受所选模型（免费云端、自己的提供商或本地）的数据条款，Open Science Desktop 值得一试。**',
           '从资料看，它覆盖面很广：本地项目文件夹、来源关联、笔记本、远程运行、连接器、批准确认，以及 MIT 许可的代码。版本发布频繁，说明项目较为活跃。',
           '代价也是实实在在的。它是测试版软件，模型来自您选择的提供商，Windows 和 Linux 安装包未签名，也没有找到隐私政策。PromptQuorum 没有测试过它。请先在不敏感的项目上试用，保持批准确认开启，并在依赖它之前查看 Settings 中的数据流视图。',
         ],
@@ -1882,7 +1882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub 仓库](https://github.com/ai4s-research/open-science) — README、功能、安全与隐私部分、星标数和提交记录。',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — MIT 许可证文本。',
           '[v0.7.4 版本](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — 最新版本、安装文件和发布说明。',
-          '[OpenCode Zen 文档](https://opencode.ai/docs/zen) — 内置云端模型的托管、数据保留与训练条款。',
+          '[OpenCode Zen 文档](https://opencode.ai/docs/zen) — 内置云端模型的托管、数据保留与训练条款（该页面现标题为 Console models）。',
           '[v0.7.4 设置界面文本](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — 自定义端点与本地 Ollama 选项。',
         ],
       },
@@ -1912,11 +1912,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Open Science Desktop (واسمه السابق Open Science) تطبيق مجاني لسطح المكتب بترخيص MIT يعمل على macOS وWindows وLinux. يجمع منصة عمل لوكلاء الذكاء الاصطناعي في البحث: بحث في الأدبيات، وشيفرة، ودفاتر، ورسومًا وتقارير، مع بقاء ملفات المشروع وسجل التشغيل في مجلدات محلية. يمكنك استخدام النماذج السحابية المجانية المدمجة من OpenCode Zen، أو إضافة مفتاح مزوّدك الخاص، أو توجيه التطبيق إلى نقطة اتصال محلية مثل Ollama. تستند هذه المراجعة إلى موقع المطوّر ومستودع GitHub وملف README وصفحات الإصدارات. لم تثبّت PromptQuorum التطبيق ولم تختبره.',
     metaDescription:
-      'مراجعة Open Science Desktop: منصة بحث مجانية بالذكاء الاصطناعي بترخيص MIT لأنظمة macOS وWindows وLinux. نموذجك الخاص وملفات محلية وحدود الخصوصية.',
+      'مراجعة Open Science Desktop: منصة بحث مجانية بالذكاء الاصطناعي بترخيص MIT لأنظمة macOS وWindows وLinux. نماذج مجانية أو خاصة، ملفات محلية، خصوصية.',
     twitterDescription:
-      'Open Science Desktop منصة بحث مجانية بترخيص MIT مع مجلدات مشاريع محلية ومزوّد نماذج من اختيارك. التثبيت وحدود الخصوصية والبدائل.',
+      'Open Science Desktop منصة بحث مجانية بترخيص MIT مع مجلدات مشاريع محلية ونماذج مجانية أو خاصة بك. التثبيت وحدود الخصوصية والبدائل.',
     audience:
-      'باحثون وطلاب ومطورون يريدون منصة وكلاء للأدبيات والشيفرة والتقارير على حاسوبهم الخاص، ويستطيعون توفير مفتاح مزوّد نماذج',
+      'باحثون وطلاب ومطورون يريدون منصة وكلاء للأدبيات والشيفرة والتقارير على حاسوبهم الخاص، ويريدون استخدام نموذج سحابي مدمج أو مفتاح مزوّدهم أو نقطة اتصال محلية',
     readTime: '8 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -1939,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open Science Desktop منصة عمل لسطح المكتب يخطط فيها وكيل ذكاء اصطناعي لمهام بحثية وينفذها على ملفات مساحة عملك المحلية، ويربط كل ناتج بالشيفرة والمدخلات التي أنتجته. يناسب من يريد هذا المسار على حاسوبه الخاص ويقبل أن يرى مزوّد النماذج الذي يختاره الأوامر النصية.',
         bullets: [
           'المنصات: macOS 13+ وWindows 10/11 x64 وLinux (‏.deb و.rpm).',
-          'السعر: التطبيق مجاني؛ ويحاسب المزوّد على استخدام النموذج.',
+          'السعر: التطبيق مجاني وفيه نماذج سحابية مجانية مدمجة؛ ويحاسب المزوّدون المدفوعون على استخدامهم.',
           'الترخيص: MIT (ملف LICENSE في المستودع).',
           'يضم بيئة OpenCode؛ نماذج سحابية مجانية أو بمفتاحك أو محلية.',
           'برنامج تجريبي (بيتا) قيد التطوير النشط.',
@@ -1973,7 +1973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'تخيله مساحة بحث على حاسوبك فيها وكيل مدمج. تبقى ملفاتك وسجلك في مجلدات محلية، لكن الأوامر النصية تذهب إلى مزوّد النماذج الذي تربطه.',
+            text: 'تخيله مساحة بحث على حاسوبك فيها وكيل مدمج. تبقى ملفاتك وسجلك في مجلدات محلية، لكن الأوامر النصية تذهب إلى مزوّد النماذج الذي تختاره.',
           },
         ],
         items: [
@@ -2047,14 +2047,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يقول README إن تنفيذ الأوامر وحذف الملفات وتثبيت الاعتماديات والاتصالات البعيدة تتم بموافقة المستخدم، وإن بيانات اعتماد المزوّد تُخزَّن في إعدادات تشغيل خاصة بالتطبيق. ويقول أيضًا إن Settings تتضمن عرضًا بلغة بسيطة لما يمكن إرساله إلى المزوّد المختار. يتضمن الأمر osd إعدادًا يسمى الموافقة الكاملة يوقف هذه الطلبات؛ ويصفه المطوّر بأنه خيار متعمد وليس الإعداد الافتراضي.',
           'ميزتان توسّعان ما يمكن للوكيل الوصول إليه. يستخدم التحكم في المتصفح ملف Chrome الحقيقي الخاص بك مع تسجيلات الدخول، ويستطيع التحكم في الحاسوب قراءة التطبيقات على شاشتك وتشغيلها. أما بوابة الوصول عن بُعد فهي معطّلة افتراضيًا وتستمع على الجهاز المحلي فقط إلى أن تفعّلها.',
           'لم نعثر على سياسة خصوصية أو شروط استخدام أو صفحة بيانات الشركة في موقع المطوّر. وتذكر صفحة الراعي عنوان تواصل لأسئلة الخصوصية، ولا تذكر المصادر التي قرأناها ما إذا كان التطبيق يرسل بيانات قياس أو تحليلات.',
-          'تأتي النماذج المجانية المدمجة من [OpenCode Zen](https://opencode.ai/docs/zen)، وهي خدمة سحابية لفريق OpenCode، لذا فإن ما ترسله إليها يغادر حاسوبك. وتذكر وثائقها أن النماذج مستضافة في الولايات المتحدة والاتحاد الأوروبي، وأن المزوّدين لا يحتفظون بالبيانات ولا يدرّبون عليها عمومًا، مع استثناءات مذكورة: قد تستخدم بعض النماذج المجانية البيانات المجمّعة لتحسين النموذج خلال فترة المجانية. اقرأ ما يخص النموذج الذي تختاره، ولا ترسل أبحاثًا سرية أو بيانات شخصية إلى نموذج مجاني قبل التحقق.',
+          'تأتي النماذج المجانية المدمجة من [OpenCode Zen](https://opencode.ai/docs/zen)، وهي خدمة سحابية لفريق OpenCode، لذا فإن ما ترسله إليها يغادر حاسوبك. وتذكر وثائقها أن النماذج مستضافة في الولايات المتحدة والاتحاد الأوروبي، وأن المزوّدين لا يحتفظون بالبيانات ولا يدرّبون عليها عمومًا، مع استثناءات مذكورة: يحتفظ بعضها بالطلبات مدة من الزمن، وقد تستخدم بعض النماذج المجانية البيانات المجمّعة لتحسين النموذج خلال فترة المجانية. اقرأ ما يخص النموذج الذي تختاره، ولا ترسل أبحاثًا سرية أو بيانات شخصية إلى نموذج مجاني قبل التحقق.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: 'لمن يناسب',
         content: [
-          '**يناسب Open Science Desktop من يريد منصة وكلاء على حاسوبه الخاص ويستطيع إدارة مفتاح مزوّد.**',
+          '**يناسب Open Science Desktop من يريد منصة وكلاء على حاسوبه الخاص ويريد اختيار مكان تشغيل النموذج: نموذج سحابي مجاني مدمج أو مفتاح مزوّده أو نقطة اتصال محلية.**',
         ],
         items: [
           'باحثون وطلاب يريدون جمع الأدبيات والشيفرة والرسوم والتقارير مع مصادر يمكن تتبعها.',
@@ -2134,7 +2134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content: [
-          '**يستحق Open Science Desktop النظر إن كنت تريد منصة بحث مجانية وقابلة للفحص على حاسوبك الخاص وتستخدم مزوّد نماذج بالفعل.**',
+          '**يستحق Open Science Desktop النظر إن كنت تريد منصة بحث مجانية وقابلة للفحص على حاسوبك الخاص وتقبل شروط البيانات للنموذج الذي تختاره، سحابيًا مجانيًا كان أو من مزوّدك أو محليًا.**',
           'على الورق يغطي الكثير: مجلدات مشاريع محلية، وروابط تتبّع المصدر، ودفاتر، وتشغيلًا عن بُعد، وموصّلات، وطلبات موافقة، وشيفرة بترخيص MIT. وتصدر الإصدارات بوتيرة عالية، ما يوحي بمشروع نشط.',
           'والمقايضات حقيقية. إنه برنامج تجريبي (بيتا)، والنموذج يأتي من مزوّد تختاره، ومثبّتات Windows وLinux غير موقّعة، ولم نجد سياسة خصوصية. لم تختبره PromptQuorum. جرّبه على مشروع غير حساس، وأبقِ طلبات الموافقة مفعّلة، وراجع عرض تدفق البيانات في Settings قبل أن تعتمد عليه.',
         ],
@@ -2151,7 +2151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مستودع GitHub](https://github.com/ai4s-research/open-science) — README والقدرات وقسم الأمان والخصوصية وعدد النجوم والالتزامات.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — نص ترخيص MIT.',
           '[الإصدار v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — آخر إصدار والملفات وملاحظات الإصدار.',
-          '[وثائق OpenCode Zen](https://opencode.ai/docs/zen) — استضافة النماذج السحابية المدمجة والاحتفاظ بالبيانات وشروط التدريب.',
+          '[وثائق OpenCode Zen](https://opencode.ai/docs/zen) — استضافة النماذج السحابية المدمجة والاحتفاظ بالبيانات وشروط التدريب (عنوان الصفحة حاليًا Console models).',
           '[نصوص الإعدادات في v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — نقطة الاتصال المخصصة وخيار Ollama المحلي.',
         ],
       },
@@ -2181,11 +2181,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Open Science Desktop(이전 이름 Open Science)은 macOS, Windows, Linux용 무료 데스크톱 앱이며 MIT 라이선스입니다. 문헌 검색, 코드, 노트북, 그림, 보고서까지 다루는 연구용 에이전트 작업 환경을 한데 묶었고, 프로젝트 파일과 실행 기록은 로컬 폴더에 남습니다. 내장된 OpenCode Zen 무료 클라우드 모델을 쓰거나, 본인의 제공업체 키를 추가하거나, Ollama 같은 로컬 엔드포인트를 지정할 수 있습니다. 이 리뷰는 개발 측 웹사이트, GitHub 저장소, README, 릴리스 페이지를 근거로 합니다. PromptQuorum은 이 앱을 설치하거나 테스트하지 않았습니다.',
     metaDescription:
-      'Open Science Desktop 리뷰: macOS·Windows·Linux용 무료 MIT 라이선스 AI 연구 워크벤치. 모델은 직접 연결, 파일은 로컬, 개인정보 한계와 대안을 정리했습니다.',
+      'Open Science Desktop 리뷰: macOS·Windows·Linux용 무료 MIT 라이선스 AI 연구 워크벤치. 무료 또는 직접 연결 모델, 로컬 파일, 개인정보 한계를 정리했습니다.',
     twitterDescription:
-      'Open Science Desktop은 로컬 프로젝트 폴더와 직접 고른 모델 제공업체를 쓰는 무료 MIT 라이선스 AI 연구 워크벤치입니다. 설치, 개인정보 한계, 대안.',
+      'Open Science Desktop은 로컬 프로젝트 폴더와 무료 또는 직접 고른 모델을 쓰는 무료 MIT 라이선스 AI 연구 워크벤치입니다. 설치, 개인정보 한계, 대안.',
     audience:
-      '문헌, 코드, 보고서를 위한 에이전트 작업 환경을 자신의 컴퓨터에서 쓰고 싶고, 모델 제공업체 키를 준비할 수 있는 연구자, 학생, 개발자',
+      '문헌, 코드, 보고서를 위한 에이전트 작업 환경을 자신의 컴퓨터에서 쓰고 싶고, 내장 클라우드 모델, 본인의 제공업체 키, 로컬 엔드포인트 중 하나를 쓰려는 연구자, 학생, 개발자',
     readTime: '8분 읽기',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: false,
@@ -2208,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Open Science Desktop은 AI 에이전트가 로컬 작업 공간의 파일에서 연구 작업을 계획하고 실행하며, 각 결과물을 그 바탕이 된 코드와 입력에 연결하는 데스크톱 워크벤치입니다. 이 흐름을 자신의 컴퓨터에서 하고 싶고, 선택한 모델 제공업체가 프롬프트를 볼 수 있다는 점을 받아들이는 분께 맞습니다.',
         bullets: [
           '플랫폼: macOS 13+, Windows 10/11 x64, Linux(.deb 및 .rpm).',
-          '가격: 앱은 무료이며, 모델 제공업체 사용료는 제공업체가 청구합니다.',
+          '가격: 앱은 무료이며 무료 클라우드 모델이 내장되어 있고, 유료 제공업체는 사용료를 따로 청구합니다.',
           '라이선스: MIT(저장소의 LICENSE 파일).',
           'OpenCode 런타임 포함, 무료 클라우드·개인 키·로컬 모델을 지원합니다.',
           '활발히 개발 중인 베타 소프트웨어.',
@@ -2242,7 +2242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '에이전트가 내장된, 컴퓨터 위의 연구 공간이라고 생각하시면 됩니다. 파일과 기록은 로컬 폴더에 남지만, 프롬프트는 연결한 모델 제공업체로 전송됩니다.',
+            text: '에이전트가 내장된, 컴퓨터 위의 연구 공간이라고 생각하시면 됩니다. 파일과 기록은 로컬 폴더에 남지만, 프롬프트는 선택한 모델 제공업체로 전송됩니다.',
           },
         ],
         items: [
@@ -2316,14 +2316,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'README에 따르면 명령 실행, 파일 삭제, 의존성 설치, 원격 연결은 사용자가 승인하며, 제공업체 자격 증명은 앱 전용 런타임 설정에 저장됩니다. 또한 Settings에는 선택한 제공업체로 무엇이 전송될 수 있는지 쉬운 말로 보여 주는 데이터 흐름 화면이 있다고 합니다. osd 명령의 전체 승인이라는 설정은 이러한 확인을 끄며, 개발 측은 이것이 기본값이 아닌 의도적인 선택이라고 설명합니다.',
           '두 기능은 에이전트가 닿는 범위를 넓힙니다. 브라우저 제어는 로그인 상태가 있는 실제 Chrome 프로필을 사용하고, 컴퓨터 사용 기능은 화면의 앱을 읽고 조작할 수 있습니다. 원격 접속 게이트웨이는 기본적으로 꺼져 있으며, 켜기 전까지는 로컬 머신에서만 대기합니다.',
           '개발 측 웹사이트에서는 개인정보 처리방침, 이용 약관, 사업자 정보 페이지를 찾지 못했습니다. 후원사 페이지에는 개인정보 문의용 연락처가 있으며, 앱이 원격 측정이나 분석 데이터를 보내는지는 읽은 출처에 나와 있지 않습니다.',
-          '내장 무료 모델은 OpenCode 팀의 클라우드 서비스인 [OpenCode Zen](https://opencode.ai/docs/zen)에서 제공하므로, 이 모델에 보낸 내용은 컴퓨터 밖으로 나갑니다. 해당 문서에 따르면 모델은 미국과 EU에서 호스팅되며 제공업체는 일반적으로 데이터를 보관하거나 학습에 쓰지 않지만, 예외가 명시되어 있습니다. 일부 무료 모델은 무료 기간에 수집한 데이터를 모델 개선에 사용할 수 있습니다. 선택한 모델의 항목을 확인하고, 확인 없이 기밀 연구 내용이나 개인정보를 무료 모델에 보내지 마십시오.',
+          '내장 무료 모델은 OpenCode 팀의 클라우드 서비스인 [OpenCode Zen](https://opencode.ai/docs/zen)에서 제공하므로, 이 모델에 보낸 내용은 컴퓨터 밖으로 나갑니다. 해당 문서에 따르면 모델은 미국과 EU에서 호스팅되며 제공업체는 일반적으로 데이터를 보관하거나 학습에 쓰지 않지만, 예외가 명시되어 있습니다. 일부는 요청을 일정 기간 보관하며, 일부 무료 모델은 무료 기간에 수집한 데이터를 모델 개선에 사용할 수 있습니다. 선택한 모델의 항목을 확인하고, 확인 없이 기밀 연구 내용이나 개인정보를 무료 모델에 보내지 마십시오.',
         ],
       },
       whoShouldUse: {
         id: 'who-should-use',
         title: '이런 분께 적합합니다',
         content: [
-          '**Open Science Desktop은 자신의 컴퓨터에서 에이전트 작업 환경을 쓰고 싶고 제공업체 키를 관리할 수 있는 분께 맞습니다.**',
+          '**Open Science Desktop은 자신의 컴퓨터에서 에이전트 작업 환경을 쓰고 싶고 모델 실행 위치(내장 무료 클라우드 모델, 본인의 제공업체 키, 로컬 엔드포인트)를 직접 고르려는 분께 맞습니다.**',
         ],
         items: [
           '문헌, 코드, 그림, 보고서를 추적 가능한 출처와 함께 모으고 싶은 연구자와 학생.',
@@ -2403,7 +2403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content: [
-          '**자신의 컴퓨터에서 무료이고 내용을 확인할 수 있는 연구 워크벤치를 쓰고 싶고 이미 모델 제공업체를 사용 중이라면 Open Science Desktop은 살펴볼 만합니다.**',
+          '**자신의 컴퓨터에서 무료이고 내용을 확인할 수 있는 연구 워크벤치를 쓰고 싶고 선택하는 모델(무료 클라우드, 본인 제공업체, 로컬)의 데이터 조건을 받아들일 수 있다면 Open Science Desktop은 살펴볼 만합니다.**',
           '자료상으로는 폭넓게 다룹니다. 로컬 프로젝트 폴더, 출처 연결, 노트북, 원격 실행, 커넥터, 승인 확인, MIT 라이선스 코드가 그렇습니다. 릴리스가 잦아 활발한 프로젝트로 보입니다.',
           '절충점도 분명합니다. 베타 소프트웨어이고, 모델은 직접 고른 제공업체에서 오며, Windows와 Linux 설치 파일은 서명되지 않았고, 개인정보 처리방침은 찾지 못했습니다. PromptQuorum은 테스트하지 않았습니다. 민감하지 않은 프로젝트로 먼저 써 보고, 승인 확인은 켜 두며, 의존하기 전에 Settings의 데이터 흐름 화면을 확인하십시오.',
         ],
@@ -2420,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GitHub 저장소](https://github.com/ai4s-research/open-science) — README, 기능, 안전 및 개인정보 항목, 별 수와 커밋.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — MIT 라이선스 전문.',
           '[릴리스 v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — 최신 릴리스, 파일, 릴리스 노트.',
-          '[OpenCode Zen 문서](https://opencode.ai/docs/zen) — 내장 클라우드 모델의 호스팅, 보관, 학습 조건.',
+          '[OpenCode Zen 문서](https://opencode.ai/docs/zen) — 내장 클라우드 모델의 호스팅, 보관, 학습 조건(현재 페이지 제목은 Console models).',
           '[v0.7.4 설정 화면 문구](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — 사용자 지정 엔드포인트와 로컬 Ollama 옵션.',
         ],
       },
