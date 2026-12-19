@@ -480,7 +480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/tolaria-review-hero-de.webp',
@@ -691,6 +691,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Punkt: 'Internet',
             'Angaben der Quellen': 'Laut README funktioniert ein Vault vollständig offline; Git-Remotes, gehostete Modellanbieter und die Update-Prüfung brauchen eine Verbindung',
           },
+          {
+            Punkt: 'Git-Installation',
+            'Angaben der Quellen': 'Die Desktop-App von Tolaria bringt kein eigenes Git mit, sondern ruft das auf dem Rechner installierte Git auf ([Quellcode](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src-tauri/src/git/mod.rs), geprüft am 19. Dezember 2026). Für die Git-Funktionen muss Git also vorher installiert sein, unter Windows etwa Git for Windows; in den Einstellungen lässt sich auch ein Git in WSL wählen',
+          },
         ],
         note: 'Die Download-Seite nennt keine Mindestversionen der Betriebssysteme. Laut README sind die Windows-Installer per Authenticode signiert, die Installationsseite sagt dagegen, diese Signatur werde nach der Zertifikatsbeschaffung noch ergänzt; auf firmenverwalteten Geräten kann zuvor eine Freigabe durch die IT nötig sein. PromptQuorum hat die Setup-.exe von 2026.12.4 am 18. Dezember 2026 untersucht, ohne sie auszuführen, und keine eingebettete Authenticode-Signatur gefunden. Die MCP-Einrichtung braucht auf jedem System Node.js 18+ oder Bun 1+ im PATH; unter Linux soll Node.js laut README aus der Distribution installiert werden.',
       },
@@ -838,6 +842,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Wer steht hinter Tolaria?',
             a: 'Laut Website wurde es von Luca, dem Gründer von Refactoring, nach Jahren des Schreibens und Notierens geschaffen, und laut README hat er es für sich selbst gebaut und teilt es als Open Source. Das README nennt Codacy, CodeScene, CircleCI und Unblocked als Werkzeuge, die das Projekt unterstützen; ein Unternehmen oder ein Bezahlplan wird nicht beschrieben.',
           },
+          {
+            q: 'Gibt es Tolaria mit deutscher Oberfläche?',
+            a: 'Ja. Der Desktop-Quellcode der Stable-Version 2026.12.4 enthält deutsche Oberflächentexte (de-DE). Voreingestellt folgt die Anzeigesprache dem System; nicht unterstützte Sprachen und fehlende Texte erscheinen auf Englisch, und in den Einstellungen lässt sich die Sprache festlegen ([Sprachlogik im Code](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src/lib/i18n.ts)). Gepflegt werden die Übersetzungen mit dem Übersetzungswerkzeug Lara CLI ([Entwurfsnotiz](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/docs/adr/0087-json-catalogs-and-lara-cli-localization.md)). PromptQuorum hat die Qualität der deutschen Texte nicht geprüft. Stand: 19. Dezember 2026.',
+          },
         ],
       },
       verdict: {
@@ -855,6 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Stable-Release v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — Installationsdateien und Veröffentlichungsdatum.',
           '[Datenschutzerklärung von Tolaria](https://tolaria.md/privacy) — nur Android-App, zuletzt aktualisiert am 15. Dezember 2026.',
           '[Obsidian-Preise](https://obsidian.md/de/pricing) und [Lizenzübersicht](https://obsidian.md/de/license) — für den Vergleich genutzt.',
+          '[Sprachlogik](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src/lib/i18n.ts) und [Git-Aufruf](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src-tauri/src/git/mod.rs) der Stable-Version — geprüft am 19. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -1656,7 +1665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/tolaria-review-hero-ja.webp',
@@ -1864,6 +1873,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '項目': 'インターネット',
             '情報源の記載': 'READMEではvaultは完全にオフラインで動作するとされ、Gitリモート、ホスト型モデル、更新確認には接続が必要です',
           },
+          {
+            '項目': 'Gitの導入',
+            '情報源の記載': 'TolariaのデスクトップアプリはGitを同梱せず、パソコンにインストール済みのGitを呼び出します（[ソースコード](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src-tauri/src/git/mod.rs)、2026年12月19日確認）。Git機能を使う場合は先にGitを導入してください。WindowsではGit for Windowsなどを使います。設定ではWSL側のGitも選べます',
+          },
         ],
         note: 'ダウンロードページには最低OSバージョンの記載がありません。READMEはWindowsインストーラーがAuthenticode署名済みとしていますが、インストールページでは証明書の準備後に署名を追加するとしており、企業管理の端末ではIT部門の承認が必要になる場合があります。PromptQuorumが2026年12月18日に2026.12.4のセットアップ.exeを実行せずに調べたところ、埋め込みのAuthenticode署名は見つかりませんでした。MCPの設定には、どのOSでもPATH上のNode.js 18以上またはBun 1以上が必要です。READMEによると、LinuxではNode.jsをディストリビューションから導入します。',
       },
@@ -2011,6 +2024,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Tolariaは誰が作っていますか。',
             a: '公式サイトによれば、Refactoring創業者のLucaが長年の執筆とノート作りを経て作ったもので、READMEでは自分のために作り、オープンソースとして共有しているとされています。READMEはCodacy、CodeScene、CircleCI、Unblockedをプロジェクトを支えるツールとして挙げており、会社や有料プランの説明はありません。',
           },
+          {
+            q: 'Tolariaは日本語表示に対応していますか。',
+            a: '対応しています。安定版2026.12.4のデスクトップアプリのソースには日本語（ja-JP）の画面表示用テキストが含まれています。表示言語の既定はシステムの言語に従い、未対応の言語や未翻訳の項目は英語になります。設定で言語を指定することもできます（[言語処理のコード](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src/lib/i18n.ts)）。翻訳はLara CLIという翻訳ツールで管理されています（[設計記録](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/docs/adr/0087-json-catalogs-and-lara-cli-localization.md)）。PromptQuorumは訳文の品質や日本語入力（IME）の動作を検証していません。プロジェクトの[対応プラットフォームの説明](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/site/reference/supported-platforms.md)は、Linuxでは入力メソッドの設定などによって挙動が変わる場合があるとしています。2026年12月19日に確認しました。',
+          },
         ],
       },
       verdict: {
@@ -2028,6 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[安定版リリース v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — インストーラーのファイルとリリース日。',
           '[Tolariaプライバシーポリシー](https://tolaria.md/privacy) — Androidアプリのみ対象、最終更新2026年12月15日。',
           '[Obsidianの料金](https://obsidian.md/ja/pricing)と[ライセンス概要](https://obsidian.md/ja/license) — 比較に使用。',
+          '[安定版の言語処理コード](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src/lib/i18n.ts)、[Gitを呼び出すコード](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src-tauri/src/git/mod.rs)、[対応プラットフォーム](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/site/reference/supported-platforms.md) — 2026年12月19日確認。',
         ],
       },
       relatedReading: {
@@ -3220,7 +3238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/tolaria-review-hero-ko.webp',
@@ -3428,6 +3446,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '항목': '인터넷',
             '출처의 설명': 'README는 vault가 완전히 오프라인으로 작동한다고 하며, Git 원격 저장소와 호스팅 모델 제공업체, 업데이트 확인에는 연결이 필요합니다',
           },
+          {
+            '항목': 'Git 설치',
+            '출처의 설명': 'Tolaria 데스크톱 앱에는 Git이 들어 있지 않고 컴퓨터에 설치된 Git을 호출합니다([소스 코드](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src-tauri/src/git/mod.rs), 2026년 12월 19일 확인). Git 기능을 쓰려면 Git을 먼저 설치하십시오. Windows에서는 예를 들어 Git for Windows를 쓰며, 설정에는 WSL의 Git을 고르는 선택지도 있습니다',
+          },
         ],
         note: '다운로드 페이지에는 최소 운영체제 버전이 나와 있지 않습니다. README는 Windows 설치 파일이 Authenticode로 서명되었다고 하지만 설치 페이지는 인증서 준비 후 서명을 추가할 예정이라고 하며, 회사가 관리하는 기기에서는 먼저 IT 부서의 승인이 필요할 수 있습니다. PromptQuorum이 2026년 12월 18일에 2026.12.4 설치 .exe를 실행하지 않고 검사한 결과, 내장된 Authenticode 서명은 없었습니다. MCP 설정에는 모든 운영체제에서 PATH에 Node.js 18+ 또는 Bun 1+가 필요합니다. README에 따르면 Linux에서는 배포판에서 Node.js를 설치합니다.',
       },
@@ -3575,6 +3597,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Tolaria는 누가 만들었습니까?',
             a: '웹사이트에 따르면 Refactoring 창업자 Luca가 오랜 글쓰기와 노트 작성 끝에 만들었고, README는 본인이 쓰려고 만들어 오픈소스로 공유한다고 밝힙니다. README는 Codacy, CodeScene, CircleCI, Unblocked를 프로젝트를 돕는 도구로 언급하며, 회사나 유료 요금제는 설명되어 있지 않습니다.',
           },
+          {
+            q: 'Tolaria에 한국어 화면이 있습니까?',
+            a: '있습니다. 안정 버전 2026.12.4의 데스크톱 앱 소스에는 한국어(ko-KR) 인터페이스 문자열이 들어 있습니다. 표시 언어 기본값은 시스템 언어를 따르고, 지원하지 않는 언어이거나 번역이 빠진 문자열은 영어로 표시되며, 설정에서 직접 고를 수도 있습니다([언어 처리 코드](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src/lib/i18n.ts)). 번역은 Lara CLI라는 번역 도구로 관리합니다([설계 기록](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/docs/adr/0087-json-catalogs-and-lara-cli-localization.md)). PromptQuorum은 화면의 번역 품질이나 한글 입력을 시험하지 않았습니다. 프로젝트의 [지원 플랫폼 문서](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/site/reference/supported-platforms.md)는 Linux의 동작이 입력기 설정 등에 따라 달라질 수 있다고 밝힙니다. 2026년 12월 19일에 확인했습니다.',
+          },
         ],
       },
       verdict: {
@@ -3592,6 +3618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[안정 릴리스 v2026-12-04](https://github.com/refactoringhq/tolaria/releases/tag/v2026-12-04) — 설치 파일과 릴리스 날짜.',
           '[Tolaria 개인정보 처리방침](https://tolaria.md/privacy) — Android 앱 전용, 2026년 12월 15일 최종 업데이트.',
           '[Obsidian 요금](https://obsidian.md/ko/pricing)과 [라이선스 개요](https://obsidian.md/ko/license) — 비교에 사용.',
+          '[안정 버전의 언어 처리 코드](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src/lib/i18n.ts), [Git 호출 코드](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/src-tauri/src/git/mod.rs), [지원 플랫폼](https://github.com/refactoringhq/tolaria/blob/v2026-12-04/site/reference/supported-platforms.md) — 2026년 12월 19일 확인.',
         ],
       },
       relatedReading: {
