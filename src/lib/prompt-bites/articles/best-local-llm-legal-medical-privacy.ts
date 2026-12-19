@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'What is the best local LLM setup for legal and medical document privacy?',
         answer: 'An RTX 4090 24GB workstation or Mac Studio with 32GB+ unified memory, running Qwen3 14B with Ollama cloud features off, is our suggested setup (not tested by us on legal or medical documents) — documents are processed on your own machine. Pair it with encryption and access controls; running locally alone isn\'t automatically compliant.',
         bullets: [
-          'Hardware: RTX 4090 24GB workstation or Mac Studio 32GB+ unified memory — either fits a capable 14B model (a 32B-class model needs 48 GB or more on the Mac, because macOS and other apps need memory too).',
+          'Hardware: RTX 4090 24GB workstation or Mac Studio 32GB+ unified memory — either fits a capable 14B model (larger models around 32B leave little headroom on 32 GB, so more memory helps).',
           'Software: Ollama with cloud features turned off, so prompts are processed on your own machine.',
           'Compliance: local hosting is necessary but not sufficient — pair with disk encryption, access controls, and audit logging.',
         ],
@@ -51,7 +51,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Hardware: RTX 4090 24GB workstation or Mac Studio 32GB+ unified memory — both fit a capable 14B model (a 32B-class model needs 48 GB or more on the Mac)',
+          'Hardware: RTX 4090 24GB workstation or Mac Studio 32GB+ unified memory — both fit a capable 14B model (larger models around 32B leave little headroom on 32 GB, so more memory helps)',
           'Software: Ollama with cloud features turned off, so prompts are processed on your own machine',
           'Running locally is necessary but not sufficient for HIPAA/privilege compliance — encryption and access controls are still required',
           'This is general technical orientation, not legal advice — confirm your specific obligations with qualified counsel',
@@ -61,31 +61,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Best Pick: RTX 4090 Workstation or Mac Studio, with Cloud Features Off',
         content: [
-          '<strong>For legal and medical document work, the right hardware is either an RTX 4090 24 GB workstation or a Mac Studio with 32 GB or more of unified memory — both fit a capable model like Qwen3 14B (on a Mac, a 32B-class model needs 48 GB or more because macOS and other apps need memory too), run through Ollama with its cloud features turned off.</strong> Keeping inference entirely on owned hardware means privileged attorney-client communications or PHI (protected health information) are not sent to a third-party API by the model, addressing the core "does this data leave my control" question that cloud AI services raise for these professions.',
+          '<strong>For legal and medical document work, the right hardware is either an RTX 4090 24 GB workstation or a Mac Studio with 32 GB or more of unified memory — both fit a capable model like Qwen3 14B (larger models around 32B leave little headroom on 32 GB, so more memory helps), run through Ollama with its cloud features turned off.</strong> Keeping inference entirely on owned hardware means privileged attorney-client communications or PHI (protected health information) are not sent to a third-party API by the model, addressing the core "does this data leave my control" question that cloud AI services raise for these professions.',
           'Apple refreshed the Mac Studio lineup. On [Apple\'s US store](https://www.apple.com/shop/buy-mac/mac-studio), the Mac Studio M5 Max starts at $2,499 and the Mac Studio M5 Ultra at $5,499 (checked 19 December 2026). The M5 Max goes up to 128 GB of unified memory and the M5 Ultra up to 512 GB; the 512 GB option was announced as a later addition and is far more than the 32 GB+ this use case needs. PromptQuorum has not benchmarked either chip directly.',
           'A dedicated NAS for encrypted document storage, separate from the inference machine, is worth adding to this setup — it keeps the source documents themselves encrypted at rest, with access controls independent of whatever machine happens to be running the LLM at a given time.',
-          'Running locally is a necessary step, not a complete compliance solution. HIPAA (for medical use) and attorney-client privilege protections (for legal use) both have requirements around access controls, audit logging, encryption, and staff training that a local LLM setup does not automatically satisfy just by being offline. Treat this as the technical foundation for a compliant workflow, and work with qualified legal or compliance counsel to confirm the full set of requirements for your specific practice.',
+          'Running locally is a necessary step, not a complete compliance solution. The HIPAA Security Rule asks for safeguards such as risk analysis, access controls, audit controls and workforce training; attorney-client privilege and confidentiality duties depend on your jurisdiction. Running a model offline does not by itself meet either. Treat this as the technical foundation for a compliant workflow, and work with qualified legal or compliance counsel to confirm the full set of requirements for your specific practice.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=RTX%204090%2024GB%20workstation',
             productName: 'RTX 4090 24GB workstation build',
             productCategory: 'workstation',
-            priceRange: '2000-3000',
             label: 'Check RTX 4090 workstation options on Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=Mac%20Studio%2032GB',
             productName: 'Mac Studio M5 Max/M5 Ultra (32GB+ unified memory)',
             productCategory: 'desktop',
-            priceRange: '2500-5500',
             label: 'Check Mac Studio configurations on Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=encrypted%20NAS%204%20bay',
             productName: 'Encrypted 4-bay NAS',
             productCategory: 'nas',
-            priceRange: '400-700',
             label: 'Check encrypted NAS options on Amazon',
           },
         ],
@@ -94,8 +91,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX 4090 Workstation vs Mac Studio for This Use Case',
         content: [
-          'An RTX 4090 workstation is generally the faster option for a given model size and has the more mature software ecosystem for tasks like local fine-tuning on your own document set. A Mac Studio is quieter, more power-efficient for always-on use, and its unified memory scales higher (up to 256 GB in the Mac Studio M5 Ultra, with a 512 GB configuration announced as a later addition) if you need to run very large models.',
-          'Either is a defensible choice — pick based on whether raw speed and fine-tuning flexibility (RTX 4090) or quiet, efficient, always-on operation with higher memory ceilings (Mac Studio) matters more for your specific workflow.',
+          'For models that fit in 24 GB, an RTX 4090 workstation is often faster, and many fine-tuning tools target NVIDIA\'s CUDA first. A Mac Studio typically draws less power and offers far more unified memory (up to 512 GB on the M5 Ultra) for larger models.',
+          'Either is a defensible choice — pick based on whether raw speed and fine-tuning flexibility (RTX 4090) or typically quieter, efficient, always-on operation with higher memory ceilings (Mac Studio) matters more for your specific workflow.',
           'The RTX 4090 is a previous-generation GeForce card; NVIDIA\'s newer [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) has 32 GB of memory against 24 GB on the [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). If you are buying new, compare current price and availability of both before choosing the 4090.',
         ],
       },
@@ -109,7 +106,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Model': 'gpt-oss-20b', 'Licence': 'Apache 2.0', 'Note': '14 GB in Ollama' },
           { 'Model': 'Gemma 4 31B', 'Licence': 'Apache 2.0', 'Note': 'General-purpose model' },
           { 'Model': 'MedGemma', 'Licence': 'Google HAI-DEF terms', 'Note': 'Clinical use may need approval' },
-          { 'Model': 'Llama 4 multimodal', 'Licence': 'Llama 4 Community', 'Note': 'Not granted to EU-based users' },
+          { 'Model': 'Llama 4 multimodal', 'Licence': 'Llama 4 Community', 'Note': 'No licence to EU-domiciled devs' },
         ],
         content: [
           'A licence decides whether you may use a model for client or patient work at all, so read it first. MedGemma is released under Google\'s [Health AI Developer Foundations terms](https://developers.google.com/health-ai-developer-foundations/terms), which carry a prohibited-use policy and require regulatory authorization for clinical use where applicable. Meta\'s [Llama 4 use policy](https://www.llama.com/llama4/use-policy/) does not grant rights to its multimodal models to individuals or companies based in the EU.',
@@ -138,7 +135,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Does running a local LLM make my practice HIPAA compliant automatically?',
-            a: 'No. Local hosting addresses the "where does the data go" question but HIPAA also requires access controls, audit logging, staff training, breach notification procedures, and often a formal risk assessment. Confirm your full obligations with qualified compliance counsel.',
+            a: 'No. Local hosting addresses the "where does the data go" question but HIPAA also requires access controls, audit logging, staff training, breach notification procedures, and a documented risk analysis. Confirm your full obligations with qualified compliance counsel.',
           },
           {
             q: 'Can I use a cloud API instead if I sign a Business Associate Agreement?',
@@ -150,7 +147,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Do I need to air-gap the machine entirely?',
-            a: 'Full air-gapping is the most conservative approach and eliminates network-based exfiltration risk entirely, but it also blocks legitimate updates and remote access. Many practices instead use a tightly firewalled, monitored network segment — the right approach depends on your specific risk assessment.',
+            a: 'Full air-gapping is the most conservative approach and removes the network path for data to leave (removable media and physical access remain), but it also blocks legitimate updates and remote access. Many practices instead use a tightly firewalled, monitored network segment — the right approach depends on your specific risk assessment.',
           },
           {
             q: 'What is a good private local LLM for law firms?',
@@ -158,7 +155,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Does Ollama send data anywhere when it runs locally?',
-            a: 'Ollama states that it does not see your prompts or data when you run locally. Its cloud models and web search are different, and you can turn them off with OLLAMA_NO_CLOUD=1. The desktop apps still download updates.',
+            a: 'Ollama says that in local use your prompts and data are not visible to it. Its cloud models and web search are different, and you can turn them off with OLLAMA_NO_CLOUD=1. The desktop apps still download updates.',
           },
         ],
       },
@@ -168,10 +165,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Apple: Mac Studio](https://www.apple.com/shop/buy-mac/mac-studio)',
           '[45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)',
+          '[45 CFR 164, Subpart C](https://www.ecfr.gov/current/title-45/part-164/subpart-C)',
           '[Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)',
           '[Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)',
           '[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)',
-          '[Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)',
+          '[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)',
           '[Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)',
           '[Llama 4](https://www.llama.com/llama4/use-policy/)',
           '[Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)',
@@ -198,7 +196,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-legal-medical-privacy-overview-hero-ar.webp',
     title: 'أفضل إعداد LLM محلي لخصوصية المستندات القانونية والطبية؟',
     seoTitle: 'أفضل إعداد LLM محلي لخصوصية القانون/الطب 2026',
-    metaDescription: 'محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+ تشغّل Qwen3 14B دون اتصال، تُبقي المستندات القانونية والملفات الطبية بعيدًا عن السحابة.',
+    metaDescription: 'LLM محلي لمكاتب المحاماة والسجلات الطبية: العتاد ونماذج Ollama وتراخيصها وإيقاف الميزات السحابية والتحققات المطلوبة.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
@@ -225,7 +223,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'ما هو أفضل إعداد LLM محلي لخصوصية المستندات القانونية والطبية؟',
         answer: 'محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+، تشغّل Qwen3 14B مع تعطيل ميزات السحابة في Ollama، هي الإعداد الذي نقترحه (لم نختبره على مستندات قانونية أو طبية) — وتُعالَج المستندات على جهازك. اقرنه بالتشفير وضوابط الوصول؛ التشغيل محليًا وحده لا يعني الامتثال تلقائيًا، وفي دول الخليج يجب أيضًا مراعاة أطر حماية البيانات المحلية مثل PDPL السعودي.',
         bullets: [
-          'العتاد: محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+ — كلاهما يستوعب نموذجًا قادرًا من فئة 14B (ونموذج من فئة 32B يحتاج إلى 48 GB أو أكثر على جهاز Mac لأن macOS والتطبيقات الأخرى تحتاج إلى ذاكرة أيضًا).',
+          'العتاد: محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+ — كلاهما يستوعب نموذجًا قادرًا من فئة 14B (النماذج بحجم 32B تقريبًا تترك هامشًا ضيقًا على 32 GB).',
           'البرمجيات: Ollama مع تعطيل ميزات السحابة، فتُعالَج المطالبات على جهازك.',
           'الامتثال: الاستضافة المحلية ضرورية لكنها غير كافية — اقرنها بتشفير القرص وضوابط الوصول وتسجيل التدقيق، وفي سياقات الخليج بمتطلبات PDPL أو ما يعادلها.',
         ],
@@ -237,7 +235,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'العتاد: محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+ — كلاهما يستوعب نموذجًا قادرًا من فئة 14B (ونموذج من فئة 32B يحتاج إلى 48 GB أو أكثر على جهاز Mac)',
+          'العتاد: محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+ — كلاهما يستوعب نموذجًا قادرًا من فئة 14B (النماذج بحجم 32B تقريبًا تترك هامشًا ضيقًا على 32 GB)',
           'البرمجيات: Ollama مع تعطيل ميزات السحابة، فتُعالَج المطالبات على جهازك',
           'التشغيل محليًا ضروري لكنه غير كافٍ للامتثال لـ HIPAA أو الامتيازات القانونية — لا يزال التشفير وضوابط الوصول مطلوبين',
           'في الأسواق الخليجية، أضف اعتبار سيادة البيانات وأطرًا محلية مثل PDPL السعودي إلى مراجعتك — هذا توجيه تقني عام، وليس استشارة قانونية؛ تأكد من التزاماتك المحددة مع مستشار مؤهل',
@@ -247,31 +245,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'أفضل اختيار: محطة عمل RTX 4090 أو Mac Studio، مع إيقاف الميزات السحابية',
         content: [
-          '<strong>لعمل المستندات القانونية والطبية، العتاد الصحيح هو إما محطة عمل RTX 4090 24 GB أو Mac Studio بذاكرة موحدة 32 GB أو أكثر — كلاهما يستوعب نموذجًا قادرًا مثل Qwen3 14B (وعلى جهاز Mac يحتاج نموذج من فئة 32B إلى 48 GB أو أكثر لأن macOS والتطبيقات الأخرى تحتاج إلى ذاكرة أيضًا)، يعمل عبر Ollama مع تعطيل ميزات السحابة.</strong> إبقاء الاستدلال بالكامل على عتاد مملوك يعني أن اتصالات الامتياز بين المحامي والموكل أو معلومات الصحة المحمية (PHI) لا يرسلها النموذج إلى واجهة برمجة تطبيقات من طرف ثالث، ما يعالج السؤال الأساسي "هل تغادر هذه البيانات سيطرتي" الذي تثيره خدمات الذكاء الاصطناعي السحابية لهذه المهن.',
+          '<strong>لعمل المستندات القانونية والطبية، العتاد الصحيح هو إما محطة عمل RTX 4090 24 GB أو Mac Studio بذاكرة موحدة 32 GB أو أكثر — كلاهما يستوعب نموذجًا قادرًا مثل Qwen3 14B (النماذج بحجم 32B تقريبًا تترك هامشًا ضيقًا على 32 GB)، يعمل عبر Ollama مع تعطيل ميزات السحابة.</strong> إبقاء الاستدلال بالكامل على عتاد مملوك يعني أن اتصالات الامتياز بين المحامي والموكل أو معلومات الصحة المحمية (PHI) لا يرسلها النموذج إلى واجهة برمجة تطبيقات من طرف ثالث، ما يعالج السؤال الأساسي "هل تغادر هذه البيانات سيطرتي" الذي تثيره خدمات الذكاء الاصطناعي السحابية لهذه المهن.',
           'حدّثت Apple تشكيلة Mac Studio. في [متجر Apple الأمريكي](https://www.apple.com/shop/buy-mac/mac-studio) يبدأ Mac Studio M5 Max بسعر $2,499 وMac Studio M5 Ultra بسعر $5,499 (تم التحقق في 19 ديسمبر 2026). تصل الذاكرة الموحدة إلى 128 GB في M5 Max وإلى 512 GB في M5 Ultra، وقد أُعلن عن خيار 512 GB كإضافة لاحقة، وهو يتجاوز كثيرًا مستوى 32 GB+ المطلوب هنا. لم تختبر PromptQuorum أيًا من الشريحتين مباشرة.',
           'يستحق إضافة جهاز NAS مخصص لتخزين المستندات المشفَّرة، منفصل عن جهاز الاستدلال، إلى هذا الإعداد — يُبقي المستندات المصدرية نفسها مشفَّرة أثناء السكون، بضوابط وصول مستقلة عن أي جهاز يشغّل LLM في وقت معين.',
-          'التشغيل محليًا خطوة ضرورية، وليس حلًا كاملًا للامتثال. يمتلك كل من HIPAA (للاستخدام الطبي) وحماية امتياز المحامي والموكل (للاستخدام القانوني) متطلبات حول ضوابط الوصول وتسجيل التدقيق والتشفير وتدريب الموظفين لا يستوفيها إعداد LLM محلي تلقائيًا لمجرد كونه غير متصل. في دول الخليج، تُضاف طبقة أخرى: تفرض أطر مثل نظام حماية البيانات الشخصية (PDPL) في السعودية أو قانون حماية البيانات الشخصية في دولة الإمارات متطلبات إضافية حول مكان معالجة البيانات وتخزينها ونقلها عبر الحدود، وهي اعتبارات سيادة بيانات تنطبق حتى مع الاستضافة المحلية بالكامل. عامل هذا كالأساس التقني لسير عمل متوافق، واعمل مع مستشار قانوني أو امتثال مؤهل لتأكيد المجموعة الكاملة من المتطلبات لممارستك المحددة وولايتك القضائية.',
+          'التشغيل محليًا خطوة ضرورية، وليس حلًا كاملًا للامتثال. تشترط قاعدة الأمن في HIPAA، من بين أمور أخرى، تحليل المخاطر وضوابط الوصول والتدقيق وتدريب العاملين، أما امتياز المحامي والموكل فيختلف بحسب الولاية القضائية. والتشغيل دون اتصال لا يكفي وحده. في دول الخليج، قد تنطبق أيضًا قوانين مثل نظام حماية البيانات الشخصية (PDPL) في السعودية أو قانون حماية البيانات في الإمارات، بحسب نوع البيانات والجهة؛ تحقق من ذلك مع مستشار مؤهل حتى مع الاستضافة المحلية. عامل هذا كالأساس التقني لسير عمل متوافق، واعمل مع مستشار قانوني أو امتثال مؤهل لتأكيد المجموعة الكاملة من المتطلبات لممارستك المحددة وولايتك القضائية.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=RTX%204090%2024GB%20workstation',
             productName: 'RTX 4090 24GB workstation build',
             productCategory: 'workstation',
-            priceRange: '2000-3000',
             label: 'تحقق من خيارات محطة عمل RTX 4090 على أمازون',
           },
           {
             url: 'https://www.amazon.com/s?k=Mac%20Studio%2032GB',
             productName: 'Mac Studio M5 Max/M5 Ultra (32GB+ unified memory)',
             productCategory: 'desktop',
-            priceRange: '2500-5500',
             label: 'تحقق من تكوينات Mac Studio على أمازون',
           },
           {
             url: 'https://www.amazon.com/s?k=encrypted%20NAS%204%20bay',
             productName: 'Encrypted 4-bay NAS',
             productCategory: 'nas',
-            priceRange: '400-700',
             label: 'تحقق من خيارات NAS المشفَّر على أمازون',
           },
         ],
@@ -280,8 +275,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'محطة عمل RTX 4090 مقابل Mac Studio لهذه الحالة',
         content: [
-          'عمومًا تُعد محطة عمل RTX 4090 الخيار الأسرع لحجم نموذج معين ولديها منظومة برمجية أكثر نضجًا لمهام مثل الضبط الدقيق المحلي على مجموعة مستنداتك الخاصة. أما Mac Studio فهو أهدأ، وأكثر كفاءة في استهلاك الطاقة للاستخدام الدائم التشغيل، وتتوسع ذاكرته الموحدة أعلى (حتى 256 GB في طراز Mac Studio M5 Ultra، مع توفر تكوين بذاكرة 512 GB أُعلن عنه كإضافة لاحقة) إذا احتجت تشغيل نماذج كبيرة جدًا.',
-          'كلاهما اختيار مدافَع عنه — اختر بناءً على ما إذا كانت السرعة الخام ومرونة الضبط الدقيق (RTX 4090) أو التشغيل الهادئ الفعّال دائم التشغيل بأسقف ذاكرة أعلى (Mac Studio) أهم لسير عملك المحدد.',
+          'مع النماذج التي تتسع لها 24 GB تكون محطة RTX 4090 أسرع غالبًا، وكثير من أدوات الضبط الدقيق تدعم CUDA من NVIDIA أولًا. ويستهلك Mac Studio عادةً طاقة أقل ويوفر ذاكرة موحدة أكبر بكثير (حتى 512 GB في M5 Ultra).',
+          'كلاهما اختيار مدافَع عنه — اختر بناءً على ما إذا كانت السرعة الخام ومرونة الضبط الدقيق (RTX 4090) أو التشغيل الأهدأ عادةً الفعّال دائم التشغيل بأسقف ذاكرة أعلى (Mac Studio) أهم لسير عملك المحدد.',
           'بطاقة RTX 4090 من جيل GeForce السابق. تملك [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) الأحدث ذاكرة 32 GB مقابل 24 GB في [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). إذا كنت تشتري جديدًا فقارن السعر والتوفر للبطاقتين قبل اختيار 4090.',
         ],
       },
@@ -295,7 +290,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'النموذج': 'gpt-oss-20b', 'الترخيص': 'Apache 2.0', 'ملاحظة': '14 GB في Ollama' },
           { 'النموذج': 'Gemma 4 31B', 'الترخيص': 'Apache 2.0', 'ملاحظة': 'نموذج عام الاستخدام' },
           { 'النموذج': 'MedGemma', 'الترخيص': 'شروط Google HAI-DEF', 'ملاحظة': 'قد يلزم ترخيص للاستخدام السريري' },
-          { 'النموذج': 'Llama 4 متعدد الوسائط', 'الترخيص': 'Llama 4 Community', 'ملاحظة': 'لا يُمنح للمقيمين في الاتحاد الأوروبي' },
+          { 'النموذج': 'Llama 4 متعدد الوسائط', 'الترخيص': 'Llama 4 Community', 'ملاحظة': 'لا ترخيص للمقيمين أو المقار في الاتحاد الأوروبي' },
         ],
         content: [
           'الترخيص هو ما يحدد إن كان يجوز استخدام نموذج في ملفات العملاء أو المرضى، فاقرأه أولًا. يخضع MedGemma لـ[شروط Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) من Google، وتتضمن سياسة استخدامات محظورة وتشترط ترخيصًا تنظيميًا للاستخدام السريري عند الاقتضاء. ولا تمنح [سياسة استخدام Llama 4](https://www.llama.com/llama4/use-policy/) حقوق نماذجه متعددة الوسائط للأفراد أو الشركات المقيمين في الاتحاد الأوروبي.',
@@ -324,7 +319,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'هل يجعل تشغيل LLM محلي ممارستي متوافقة مع HIPAA تلقائيًا؟',
-            a: 'لا. تعالج الاستضافة المحلية سؤال "إلى أين تذهب البيانات" لكن HIPAA يتطلب أيضًا ضوابط وصول وتسجيل تدقيق وتدريب موظفين وإجراءات إشعار بالخرق، وغالبًا تقييم مخاطر رسمي. تأكد من التزاماتك الكاملة مع مستشار امتثال مؤهل.',
+            a: 'لا. تعالج الاستضافة المحلية سؤال "إلى أين تذهب البيانات" لكن HIPAA يتطلب أيضًا ضوابط وصول وتسجيل تدقيق وتدريب موظفين وإجراءات إشعار بالخرق، وتحليلًا موثقًا للمخاطر. تأكد من التزاماتك الكاملة مع مستشار امتثال مؤهل.',
           },
           {
             q: 'هل يمكنني استخدام واجهة برمجة تطبيقات سحابية بدلًا من ذلك إذا وقّعت اتفاقية شريك أعمال؟',
@@ -336,7 +331,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل أحتاج عزل الجهاز عن الشبكة بالكامل (air-gap)؟',
-            a: 'العزل الكامل عن الشبكة هو النهج الأكثر تحفظًا ويلغي خطر تسريب البيانات عبر الشبكة تمامًا، لكنه يمنع أيضًا التحديثات المشروعة والوصول عن بُعد. تستخدم كثير من الممارسات بدلًا من ذلك شريحة شبكة محكمة الجدار الناري ومراقَبة — يعتمد النهج الصحيح على تقييم المخاطر الخاص بك.',
+            a: 'العزل الكامل عن الشبكة هو النهج الأكثر تحفظًا ويزيل مسار الشبكة، وتبقى الوسائط القابلة للإزالة والوصول المادي، لكنه يمنع أيضًا التحديثات المشروعة والوصول عن بُعد. تستخدم كثير من الممارسات بدلًا من ذلك شريحة شبكة محكمة الجدار الناري ومراقَبة — يعتمد النهج الصحيح على تقييم المخاطر الخاص بك.',
           },
           {
             q: 'ما النموذج المحلي الخاص المناسب لمكتب محاماة؟',
@@ -354,10 +349,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Apple: Mac Studio](https://www.apple.com/shop/buy-mac/mac-studio)',
           '[45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)',
+          '[45 CFR 164, Subpart C](https://www.ecfr.gov/current/title-45/part-164/subpart-C)',
           '[Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)',
           '[Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)',
           '[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)',
-          '[Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)',
+          '[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)',
           '[Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)',
           '[Llama 4](https://www.llama.com/llama4/use-policy/)',
           '[Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)',
@@ -384,7 +380,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-legal-medical-privacy-overview-hero-de.webp',
     title: 'Das beste lokale LLM-Setup für den Schutz juristischer und medizinischer Dokumente?',
     seoTitle: 'Lokales LLM für Kanzlei und Praxis: Datenschutz 2026',
-    metaDescription: 'Eine RTX-4090-24GB-Workstation oder ein Mac Studio mit 32GB+ Speicher, mit offline laufendem Qwen3 14B, hält Rechtsdaten und PHI von Cloud-APIs fern.',
+    metaDescription: 'Lokales LLM für Kanzlei und Praxis: Hardware, Ollama-Modelle und Lizenzen, Cloud-Funktionen aus und die Prüfungen, die vor echten Daten nötig sind.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
@@ -411,9 +407,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Was ist das beste lokale LLM-Setup für den Schutz juristischer und medizinischer Dokumente?',
         answer: 'Eine RTX-4090-24GB-Workstation oder ein Mac Studio mit 32GB+ Unified Memory, auf dem Qwen3 14B mit abgeschalteten Cloud-Funktionen von Ollama läuft, ist unsere vorgeschlagene Konfiguration (von uns nicht an juristischen oder medizinischen Dokumenten getestet) — die Dokumente werden auf Ihrem eigenen Rechner verarbeitet. Kombinieren Sie es mit Verschlüsselung, Zugriffskontrollen und einer DSGVO-konformen technisch-organisatorischen Absicherung; lokaler Betrieb allein ist nicht automatisch compliant.',
         bullets: [
-          'Hardware: RTX-4090-24GB-Workstation oder Mac Studio mit 32GB+ Unified Memory — beide fassen ein leistungsfähiges 14B-Modell (ein Modell der 32B-Klasse braucht auf dem Mac 48 GB oder mehr, da auch macOS und andere Programme Speicher brauchen).',
+          'Hardware: RTX-4090-24GB-Workstation oder Mac Studio mit 32GB+ Unified Memory — beide fassen ein leistungsfähiges 14B-Modell (bei Modellen um 32B wird es mit 32 GB knapp, mehr Speicher hilft).',
           'Software: Ollama mit abgeschalteten Cloud-Funktionen, sodass Prompts auf Ihrem eigenen Rechner verarbeitet werden.',
-          'Compliance: lokales Hosting ist notwendig, aber nicht hinreichend — kombinieren Sie es mit Festplattenverschlüsselung, Zugriffskontrollen und Audit-Logging gemäß Art. 25 DSGVO und, wo einschlägig, BSI-Grundschutz.',
+          'Compliance: lokales Hosting ist notwendig, aber nicht hinreichend — kombinieren Sie es mit Festplattenverschlüsselung, Zugriffskontrollen und Audit-Logging als mögliche Maßnahmen nach Art. 25 und 32 DSGVO.',
         ],
         updatedDate: '2026-12',
       },
@@ -423,7 +419,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Hardware: RTX-4090-24GB-Workstation oder Mac Studio mit 32GB+ Unified Memory — beide fassen ein leistungsfähiges 14B-Modell (ein Modell der 32B-Klasse braucht auf dem Mac 48 GB oder mehr)',
+          'Hardware: RTX-4090-24GB-Workstation oder Mac Studio mit 32GB+ Unified Memory — beide fassen ein leistungsfähiges 14B-Modell (bei Modellen um 32B wird es mit 32 GB knapp, mehr Speicher hilft)',
           'Software: Ollama mit abgeschalteten Cloud-Funktionen, sodass Prompts auf Ihrem eigenen Rechner verarbeitet werden',
           'Lokaler Betrieb ist notwendig, aber nicht hinreichend für HIPAA-/Privileg-Compliance bzw. die Anforderungen der DSGVO — Verschlüsselung und Zugriffskontrollen bleiben erforderlich',
           'Dies ist allgemeine technische Orientierung, keine Rechtsberatung — bestätigen Sie Ihre spezifischen Pflichten (u. a. nach DSGVO und berufsrechtlichen Vorgaben) mit qualifizierter Rechtsberatung',
@@ -433,31 +429,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Beste Wahl: RTX-4090-Workstation oder Mac Studio, mit abgeschalteten Cloud-Funktionen',
         content: [
-          '<strong>Für juristische und medizinische Dokumentenarbeit ist die richtige Hardware entweder eine RTX-4090-24-GB-Workstation oder ein Mac Studio mit 32 GB oder mehr Unified Memory — beide fassen ein leistungsfähiges Modell wie Qwen3 14B (auf dem Mac braucht ein Modell der 32B-Klasse 48 GB oder mehr, da auch macOS und andere Programme Speicher brauchen), betrieben über Ollama mit abgeschalteten Cloud-Funktionen.</strong> Wird die Inferenz vollständig auf eigener Hardware gehalten, werden privilegierte Mandantenkommunikation oder Gesundheitsdaten vom Modell nicht an eine Drittanbieter-API gesendet — das adressiert die zentrale Frage „verlassen diese Daten meine Kontrolle", die Cloud-KI-Dienste für diese Berufsgruppen aufwerfen, und deckt sich mit dem Prinzip der Datenminimierung sowie dem in Art. 25 DSGVO verankerten Grundsatz „Datenschutz durch Technikgestaltung".',
+          '<strong>Für juristische und medizinische Dokumentenarbeit ist die richtige Hardware entweder eine RTX-4090-24-GB-Workstation oder ein Mac Studio mit 32 GB oder mehr Unified Memory — beide fassen ein leistungsfähiges Modell wie Qwen3 14B (bei Modellen um 32B wird es mit 32 GB knapp, mehr Speicher hilft), betrieben über Ollama mit abgeschalteten Cloud-Funktionen.</strong> Wird die Inferenz vollständig auf eigener Hardware gehalten, werden privilegierte Mandantenkommunikation oder Gesundheitsdaten vom Modell nicht an eine Drittanbieter-API gesendet — das adressiert die zentrale Frage „verlassen diese Daten meine Kontrolle", die Cloud-KI-Dienste für diese Berufsgruppen aufwerfen, und deckt sich mit dem Prinzip der Datenminimierung sowie dem in Art. 25 DSGVO verankerten Grundsatz „Datenschutz durch Technikgestaltung".',
           'Apple hat die Mac-Studio-Reihe aktualisiert. Im [deutschen Apple Store](https://www.apple.com/de/shop/buy-mac/mac-studio) startet der Mac Studio M5 Max bei 2.999 € und der Mac Studio M5 Ultra bei 6.599 € (Stand 19. Dezember 2026). Der M5 Max reicht bis 128 GB Unified Memory, der M5 Ultra bis 512 GB; die 512-GB-Option wurde als späterer Zusatz angekündigt und geht weit über die 32 GB+ hinaus, die dieser Zweck braucht. PromptQuorum hat keinen der beiden Chips selbst getestet.',
           'Ein dediziertes NAS für verschlüsselte Dokumentenspeicherung, getrennt von der Inferenzmaschine, lohnt sich als Ergänzung zu diesem Setup — es hält die Quelldokumente selbst verschlüsselt im Ruhezustand (data at rest), mit Zugriffskontrollen unabhängig davon, welche Maschine gerade das LLM betreibt.',
-          'Der lokale Betrieb ist ein notwendiger Schritt, keine vollständige Compliance-Lösung. HIPAA (für den medizinischen Bereich), das anwaltliche Vertraulichkeitsprivileg (für den juristischen Bereich) sowie die DSGVO (Art. 25, 32) haben allesamt Anforderungen an Zugriffskontrollen, Audit-Logging, Verschlüsselung und Mitarbeiterschulung, die ein lokales LLM-Setup nicht allein dadurch erfüllt, dass es offline läuft. Betrachten Sie dies als das technische Fundament eines konformen Workflows und arbeiten Sie mit qualifizierter Rechts- oder Compliance-Beratung zusammen, um die vollständigen Anforderungen für Ihre spezifische Praxis zu bestätigen — insbesondere im Hinblick auf eine dokumentierte technisch-organisatorische Maßnahme (TOM) nach Art. 32 DSGVO und, im behördennahen Kontext, die Vorgaben des BSI-Grundschutz.',
+          'Der lokale Betrieb ist ein notwendiger Schritt, keine vollständige Compliance-Lösung. Die HIPAA Security Rule verlangt unter anderem Risikoanalyse, Zugriffs- und Protokollierungskontrollen sowie Schulungen. Anwaltliche Vertraulichkeit und die DSGVO (Art. 25, 32) stellen je nach Fall eigene Anforderungen. Der Offline-Betrieb allein erfüllt keine davon. Betrachten Sie dies als das technische Fundament eines konformen Workflows und arbeiten Sie mit qualifizierter Rechts- oder Compliance-Beratung zusammen, um die vollständigen Anforderungen für Ihre spezifische Praxis zu bestätigen — insbesondere im Hinblick auf eine dokumentierte technisch-organisatorische Maßnahme (TOM) nach Art. 32 DSGVO und, im behördennahen Kontext, die Vorgaben des BSI-Grundschutz.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.amazon.de/s?k=RTX%204090%2024GB%20workstation',
             productName: 'RTX 4090 24GB workstation build',
             productCategory: 'workstation',
-            priceRange: '2000-3000',
             label: 'RTX-4090-Workstation-Optionen bei Amazon prüfen',
           },
           {
             url: 'https://www.amazon.de/s?k=Mac%20Studio%2032GB',
             productName: 'Mac Studio M5 Max/M5 Ultra (32GB+ unified memory)',
             productCategory: 'desktop',
-            priceRange: '2500-5500',
             label: 'Mac-Studio-Konfigurationen bei Amazon prüfen',
           },
           {
             url: 'https://www.amazon.de/s?k=encrypted%20NAS%204%20bay',
             productName: 'Encrypted 4-bay NAS',
             productCategory: 'nas',
-            priceRange: '400-700',
             label: 'Verschlüsselte NAS-Optionen bei Amazon prüfen',
           },
         ],
@@ -466,8 +459,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'RTX-4090-Workstation vs. Mac Studio für diesen Anwendungsfall',
         content: [
-          'Eine RTX-4090-Workstation ist bei gegebener Modellgröße im Allgemeinen die schnellere Option und hat das ausgereiftere Software-Ökosystem für Aufgaben wie lokales Fine-Tuning auf dem eigenen Dokumentenbestand. Ein Mac Studio ist leiser, energieeffizienter im Dauerbetrieb, und sein Unified Memory skaliert höher (bis zu 256 GB im Mac Studio M5 Ultra, mit einer als späterer Zusatz angekündigten 512-GB-Konfiguration), wenn Sie sehr große Modelle betreiben müssen.',
-          'Beides ist eine vertretbare Wahl — entscheiden Sie danach, ob rohe Geschwindigkeit und Fine-Tuning-Flexibilität (RTX 4090) oder leiser, effizienter Dauerbetrieb mit höheren Speicherobergrenzen (Mac Studio) für Ihren spezifischen Workflow wichtiger ist.',
+          'Bei Modellen, die in 24 GB passen, ist eine RTX-4090-Workstation oft schneller, und viele Fine-Tuning-Werkzeuge unterstützen zuerst NVIDIAs CUDA. Ein Mac Studio braucht meist weniger Strom und bietet für große Modelle deutlich mehr Unified Memory (beim M5 Ultra bis 512 GB).',
+          'Beides ist eine vertretbare Wahl — entscheiden Sie danach, ob rohe Geschwindigkeit und Fine-Tuning-Flexibilität (RTX 4090) oder meist leiserer, effizienter Dauerbetrieb mit höheren Speicherobergrenzen (Mac Studio) für Ihren spezifischen Workflow wichtiger ist.',
           'Die RTX 4090 ist eine GeForce-Karte der vorherigen Generation. Die neuere [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) von NVIDIA hat 32 GB Speicher, die [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/) 24 GB. Wenn Sie neu kaufen, vergleichen Sie Preis und Verfügbarkeit beider Karten, bevor Sie sich für die 4090 entscheiden.',
         ],
       },
@@ -481,7 +474,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modell': 'gpt-oss-20b', 'Lizenz': 'Apache 2.0', 'Hinweis': '14 GB in Ollama' },
           { 'Modell': 'Gemma 4 31B', 'Lizenz': 'Apache 2.0', 'Hinweis': 'Allzweckmodell' },
           { 'Modell': 'MedGemma', 'Lizenz': 'Google HAI-DEF-Bedingungen', 'Hinweis': 'Klinik: ggf. Zulassung nötig' },
-          { 'Modell': 'Llama 4 multimodal', 'Lizenz': 'Llama 4 Community', 'Hinweis': 'Nicht für Nutzer mit Sitz in der EU' },
+          { 'Modell': 'Llama 4 multimodal', 'Lizenz': 'Llama 4 Community', 'Hinweis': 'Keine Lizenz bei EU-Sitz' },
         ],
         content: [
           'Die Lizenz entscheidet, ob Sie ein Modell überhaupt für Mandanten- oder Patientenarbeit nutzen dürfen – lesen Sie sie zuerst. MedGemma steht unter den [Bedingungen der Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) von Google. Sie enthalten eine Richtlinie zu verbotenen Nutzungen und verlangen für die klinische Nutzung, soweit einschlägig, eine behördliche Zulassung. Die [Nutzungsrichtlinie zu Llama 4](https://www.llama.com/llama4/use-policy/) räumt Personen und Unternehmen mit Sitz in der EU keine Rechte an den multimodalen Modellen ein.',
@@ -510,7 +503,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Macht der Betrieb eines lokalen LLM meine Praxis automatisch HIPAA-konform?',
-            a: 'Nein. Lokales Hosting adressiert die Frage „wohin gehen die Daten", aber HIPAA verlangt zudem Zugriffskontrollen, Audit-Logging, Mitarbeiterschulung, Verfahren zur Meldung von Datenschutzverletzungen und oft eine formale Risikobewertung. In der EU gelten analog die Anforderungen der DSGVO, insbesondere Art. 32 (Sicherheit der Verarbeitung). Bestätigen Sie Ihre vollständigen Pflichten mit qualifizierter Compliance-Beratung.',
+            a: 'Nein. Lokales Hosting adressiert die Frage „wohin gehen die Daten", aber HIPAA verlangt zudem Zugriffskontrollen, Audit-Logging, Mitarbeiterschulung, Verfahren zur Meldung von Datenschutzverletzungen und eine dokumentierte Risikoanalyse. In der EU gelten analog die Anforderungen der DSGVO, insbesondere Art. 32 (Sicherheit der Verarbeitung). Bestätigen Sie Ihre vollständigen Pflichten mit qualifizierter Compliance-Beratung.',
           },
           {
             q: 'Kann ich stattdessen eine Cloud-API nutzen, wenn ich eine Auftragsverarbeitungsvereinbarung unterschreibe?',
@@ -522,7 +515,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Muss ich die Maschine vollständig vom Netz trennen (Air-Gapping)?',
-            a: 'Vollständiges Air-Gapping ist der konservativste Ansatz und eliminiert netzwerkbasierte Exfiltrationsrisiken vollständig, blockiert aber auch legitime Updates und Fernzugriff. Viele Praxen nutzen stattdessen ein streng abgeschottetes, überwachtes Netzwerksegment — der richtige Ansatz hängt von Ihrer spezifischen Risikobewertung ab.',
+            a: 'Vollständiges Air-Gapping ist der konservativste Ansatz und entfernt den Netzwerkweg für Datenabfluss (Wechselmedien und physischer Zugriff bleiben), blockiert aber auch legitime Updates und Fernzugriff. Viele Praxen nutzen stattdessen ein streng abgeschottetes, überwachtes Netzwerksegment — der richtige Ansatz hängt von Ihrer spezifischen Risikobewertung ab.',
           },
           {
             q: 'Welches private lokale LLM eignet sich für eine Anwaltskanzlei?',
@@ -540,10 +533,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Apple: Mac Studio](https://www.apple.com/de/shop/buy-mac/mac-studio)',
           '[45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)',
+          '[45 CFR 164, Subpart C](https://www.ecfr.gov/current/title-45/part-164/subpart-C)',
           '[Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)',
           '[Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)',
           '[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)',
-          '[Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)',
+          '[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)',
           '[Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)',
           '[Llama 4](https://www.llama.com/llama4/use-policy/)',
           '[Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)',
@@ -572,7 +566,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-legal-medical-privacy-overview-hero-es.webp',
     title: '¿Cuál es la Mejor Configuración de LLM Local para la Privacidad de Documentos Legales y Médicos?',
     seoTitle: 'LLM local para privacidad legal y médica: guía 2026',
-    metaDescription: 'Una estación RTX 4090 24GB o Mac Studio con 32GB+ de memoria, con Qwen3 14B sin conexión, mantiene datos legales y PHI fuera de cualquier API en la nube.',
+    metaDescription: 'LLM local para despachos e historiales médicos: hardware, modelos de Ollama y licencias, nube desactivada y las revisiones antes de usar datos reales.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
@@ -599,7 +593,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '¿Cuál es la mejor configuración de LLM local para la privacidad de documentos legales y médicos?',
         answer: 'Una estación de trabajo RTX 4090 24GB o un Mac Studio con 32GB+ de memoria unificada, ejecutando Qwen3 14B con las funciones en la nube de Ollama desactivadas, es la configuración que sugerimos (no la hemos probado con documentos legales o médicos) — los documentos se procesan en tu propio equipo. Combínala con cifrado y controles de acceso; ejecutar localmente por sí solo no garantiza el cumplimiento automáticamente, sea bajo el RGPD europeo o marcos latinoamericanos como la LFPDPPP mexicana.',
         bullets: [
-          'Hardware: estación de trabajo RTX 4090 24GB o Mac Studio con 32GB+ de memoria unificada — cualquiera de las dos soporta un modelo capaz de 14B (un modelo de clase 32B necesita 48 GB o más en el Mac, porque macOS y otras aplicaciones también necesitan memoria).',
+          'Hardware: estación de trabajo RTX 4090 24GB o Mac Studio con 32GB+ de memoria unificada — cualquiera de las dos soporta un modelo capaz de 14B (con modelos de unos 32B, 32 GB dejan poco margen).',
           'Software: Ollama con las funciones en la nube desactivadas, de modo que los prompts se procesan en tu propio equipo.',
           'Cumplimiento: el alojamiento local es necesario pero no suficiente — combínalo con cifrado de disco, controles de acceso y registro de auditoría, considerando tanto el RGPD/AEPD en la UE como marcos como la Ley 25.326 argentina en Latinoamérica.',
         ],
@@ -611,7 +605,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Hardware: estación de trabajo RTX 4090 24GB o Mac Studio con 32GB+ de memoria unificada — ambas soportan un modelo capaz de 14B (un modelo de clase 32B necesita 48 GB o más en el Mac)',
+          'Hardware: estación de trabajo RTX 4090 24GB o Mac Studio con 32GB+ de memoria unificada — ambas soportan un modelo capaz de 14B (con modelos de unos 32B, 32 GB dejan poco margen)',
           'Software: Ollama con las funciones en la nube desactivadas, de modo que los prompts se procesan en tu propio equipo',
           'Ejecutar localmente es necesario pero no suficiente para el cumplimiento de HIPAA/privilegio — el cifrado y los controles de acceso siguen siendo obligatorios, igual que bajo el RGPD europeo (con la AEPD como autoridad en España) o marcos latinoamericanos como la LFPDPPP de México',
           'Esto es orientación técnica general, no asesoría legal — confirma tus obligaciones específicas con asesoría legal calificada',
@@ -621,31 +615,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Mejor Opción: Estación de Trabajo RTX 4090 o Mac Studio, con las Funciones en la Nube Desactivadas',
         content: [
-          '<strong>Para el trabajo con documentos legales y médicos, el hardware correcto es una estación de trabajo RTX 4090 24 GB o un Mac Studio con 32 GB o más de memoria unificada — ambos soportan un modelo capaz como Qwen3 14B (en un Mac, un modelo de clase 32B necesita 48 GB o más porque macOS y otras aplicaciones también necesitan memoria), ejecutado a través de Ollama con las funciones en la nube desactivadas.</strong> Mantener la inferencia enteramente en hardware propio significa que las comunicaciones privilegiadas abogado-cliente o la PHI (información de salud protegida) no son enviadas por el modelo a una API de terceros, abordando la pregunta central de "¿esta información sale de mi control?" que plantean los servicios de IA en la nube para estas profesiones.',
+          '<strong>Para el trabajo con documentos legales y médicos, el hardware correcto es una estación de trabajo RTX 4090 24 GB o un Mac Studio con 32 GB o más de memoria unificada — ambos soportan un modelo capaz como Qwen3 14B (con modelos de unos 32B, 32 GB dejan poco margen), ejecutado a través de Ollama con las funciones en la nube desactivadas.</strong> Mantener la inferencia enteramente en hardware propio significa que las comunicaciones privilegiadas abogado-cliente o la PHI (información de salud protegida) no son enviadas por el modelo a una API de terceros, abordando la pregunta central de "¿esta información sale de mi control?" que plantean los servicios de IA en la nube para estas profesiones.',
           'Apple renovó la línea Mac Studio. En la [Apple Store de España](https://www.apple.com/es/shop/buy-mac/mac-studio), el Mac Studio M5 Max parte de 3.029 € y el Mac Studio M5 Ultra de 6.649 € (comprobado el 19 de diciembre de 2026). El M5 Max llega hasta 128 GB de memoria unificada y el M5 Ultra hasta 512 GB; la opción de 512 GB se anunció como incorporación posterior y supera con mucho los 32 GB+ que requiere este uso. PromptQuorum no ha probado directamente ninguno de los dos chips.',
           'Un NAS dedicado para almacenamiento cifrado de documentos, separado de la máquina de inferencia, vale la pena añadirlo a esta configuración — mantiene los documentos fuente cifrados en reposo, con controles de acceso independientes de la máquina que esté ejecutando el LLM en un momento dado.',
-          'Ejecutar localmente es un paso necesario, no una solución de cumplimiento completa. HIPAA (para uso médico) y las protecciones de privilegio abogado-cliente (para uso legal) en Estados Unidos, así como el RGPD y la supervisión de la AEPD en la Unión Europea o marcos como la LFPDPPP de México y la Ley 25.326 de Argentina en Latinoamérica, tienen requisitos sobre controles de acceso, registro de auditoría, cifrado y capacitación del personal que una configuración de LLM local no satisface automáticamente solo por estar sin conexión. Trata esto como la base técnica de un flujo de trabajo conforme, y trabaja con asesoría legal o de cumplimiento calificada para confirmar el conjunto completo de requisitos de tu práctica específica y jurisdicción.',
+          'Ejecutar localmente es un paso necesario, no una solución de cumplimiento completa. La norma de seguridad de HIPAA exige, entre otras cosas, análisis de riesgos, controles de acceso y auditoría y formación del personal; el secreto profesional y el RGPD u otras leyes locales tienen sus propios requisitos según el caso. Ejecutar sin conexión no basta por sí solo. Trata esto como la base técnica de un flujo de trabajo conforme, y trabaja con asesoría legal o de cumplimiento calificada para confirmar el conjunto completo de requisitos de tu práctica específica y jurisdicción.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.amazon.es/s?k=RTX%204090%2024GB%20workstation',
             productName: 'RTX 4090 24GB workstation build',
             productCategory: 'workstation',
-            priceRange: '2000-3000',
             label: 'Consulta opciones de estación de trabajo RTX 4090 en Amazon',
           },
           {
             url: 'https://www.amazon.es/s?k=Mac%20Studio%2032GB',
             productName: 'Mac Studio M5 Max/M5 Ultra (32GB+ unified memory)',
             productCategory: 'desktop',
-            priceRange: '2500-5500',
             label: 'Consulta configuraciones de Mac Studio en Amazon',
           },
           {
             url: 'https://www.amazon.es/s?k=encrypted%20NAS%204%20bay',
             productName: 'Encrypted 4-bay NAS',
             productCategory: 'nas',
-            priceRange: '400-700',
             label: 'Consulta opciones de NAS cifrado en Amazon',
           },
         ],
@@ -654,8 +645,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'Estación de Trabajo RTX 4090 vs Mac Studio para Este Caso de Uso',
         content: [
-          'Una estación de trabajo RTX 4090 es generalmente la opción más rápida para un tamaño de modelo dado y tiene el ecosistema de software más maduro para tareas como el fine-tuning local sobre tu propio conjunto de documentos. Un Mac Studio es más silencioso, más eficiente energéticamente para uso continuo, y su memoria unificada escala más alto (hasta 256 GB en el Mac Studio M5 Ultra, con una configuración de 512 GB anunciada como incorporación posterior) si necesitas ejecutar modelos muy grandes.',
-          'Cualquiera es una elección defendible — elige según si la velocidad bruta y la flexibilidad de fine-tuning (RTX 4090) o la operación silenciosa, eficiente y continua con techos de memoria más altos (Mac Studio) importa más para tu flujo de trabajo específico.',
+          'Con modelos que caben en 24 GB, una RTX 4090 suele ser más rápida, y muchas herramientas de fine-tuning priorizan CUDA de NVIDIA. Un Mac Studio suele consumir menos y ofrece mucha más memoria unificada (hasta 512 GB en el M5 Ultra).',
+          'Cualquiera es una elección defendible — elige según si la velocidad bruta y la flexibilidad de fine-tuning (RTX 4090) o una operación normalmente más silenciosa, eficiente y continua con techos de memoria más altos (Mac Studio) importa más para tu flujo de trabajo específico.',
           'La RTX 4090 es una tarjeta GeForce de la generación anterior. La [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), más reciente, tiene 32 GB de memoria frente a los 24 GB de la [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). Si compras nueva, compara precio y disponibilidad de ambas antes de elegir la 4090.',
         ],
       },
@@ -669,7 +660,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modelo': 'gpt-oss-20b', 'Licencia': 'Apache 2.0', 'Nota': '14 GB en Ollama' },
           { 'Modelo': 'Gemma 4 31B', 'Licencia': 'Apache 2.0', 'Nota': 'Modelo de uso general' },
           { 'Modelo': 'MedGemma', 'Licencia': 'Términos Google HAI-DEF', 'Nota': 'Uso clínico: quizá autorización' },
-          { 'Modelo': 'Llama 4 multimodal', 'Licencia': 'Llama 4 Community', 'Nota': 'No concedida a usuarios de la UE' },
+          { 'Modelo': 'Llama 4 multimodal', 'Licencia': 'Llama 4 Community', 'Nota': 'Sin licencia si resides en la UE' },
         ],
         content: [
           'La licencia decide si puedes usar un modelo con datos de clientes o pacientes, así que léela primero. MedGemma se rige por los [términos de Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) de Google, que incluyen una política de usos prohibidos y exigen autorización regulatoria para el uso clínico cuando corresponda. La [política de uso de Llama 4](https://www.llama.com/llama4/use-policy/) no concede derechos sobre sus modelos multimodales a personas o empresas establecidas en la UE.',
@@ -698,7 +689,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '¿Ejecutar un LLM local hace que mi práctica cumpla automáticamente con HIPAA?',
-            a: 'No. El alojamiento local aborda la pregunta de "a dónde van los datos", pero HIPAA también exige controles de acceso, registro de auditoría, capacitación del personal, procedimientos de notificación de brechas y, a menudo, una evaluación de riesgo formal. Confirma tus obligaciones completas con asesoría de cumplimiento calificada — y si operas también en la UE o Latinoamérica, verifica los requisitos equivalentes bajo el RGPD/AEPD o normativas locales como la LFPDPPP.',
+            a: 'No. El alojamiento local aborda la pregunta de "a dónde van los datos", pero HIPAA también exige controles de acceso, registro de auditoría, capacitación del personal, procedimientos de notificación de brechas y un análisis de riesgos documentado. Confirma tus obligaciones completas con asesoría de cumplimiento calificada — y si operas también en la UE o Latinoamérica, verifica los requisitos equivalentes bajo el RGPD/AEPD o normativas locales como la LFPDPPP.',
           },
           {
             q: '¿Puedo usar una API en la nube en su lugar si firmo un Acuerdo de Asociado Comercial?',
@@ -710,7 +701,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Necesito aislar completamente la máquina de la red (air-gap)?',
-            a: 'El aislamiento total de red es el enfoque más conservador y elimina por completo el riesgo de exfiltración basada en red, pero también bloquea actualizaciones legítimas y acceso remoto. Muchas prácticas usan en cambio un segmento de red estrechamente controlado y monitoreado — el enfoque correcto depende de tu evaluación de riesgo específica.',
+            a: 'El aislamiento total de red es el enfoque más conservador y elimina la vía de red (quedan los soportes extraíbles y el acceso físico), pero también bloquea actualizaciones legítimas y acceso remoto. Muchas prácticas usan en cambio un segmento de red estrechamente controlado y monitoreado — el enfoque correcto depende de tu evaluación de riesgo específica.',
           },
           {
             q: '¿Qué LLM local privado sirve para un despacho de abogados?',
@@ -728,10 +719,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Apple: Mac Studio](https://www.apple.com/es/shop/buy-mac/mac-studio)',
           '[45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)',
+          '[45 CFR 164, Subpart C](https://www.ecfr.gov/current/title-45/part-164/subpart-C)',
           '[Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)',
           '[Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)',
           '[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)',
-          '[Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)',
+          '[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)',
           '[Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)',
           '[Llama 4](https://www.llama.com/llama4/use-policy/)',
           '[Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)',
@@ -758,7 +750,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-legal-medical-privacy-overview-hero-fr.webp',
     title: 'Quelle est la meilleure configuration de LLM local pour la confidentialité des documents juridiques et médicaux ?',
     seoTitle: 'Meilleure config LLM local pour confidentialité 2026',
-    metaDescription: 'Une station RTX 4090 24 Go ou Mac Studio 32 Go+ exécutant Qwen3 14B hors ligne garde les documents juridiques et médicaux hors de tout cloud.',
+    metaDescription: 'LLM local pour cabinets et dossiers médicaux : matériel, modèles Ollama et licences, cloud désactivé et vérifications avant toute donnée réelle.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
@@ -785,7 +777,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Quelle est la meilleure configuration de LLM local pour la confidentialité des documents juridiques et médicaux ?',
         answer: 'Une station RTX 4090 24 Go ou un Mac Studio avec 32 Go+ de mémoire unifiée, exécutant Qwen3 14B avec les fonctions cloud d\'Ollama désactivées, est la configuration que nous suggérons (non testée par nous sur des documents juridiques ou médicaux) — les documents sont traités sur votre propre machine. Associez-la à un chiffrement et des contrôles d\'accès ; l\'exécution locale seule n\'est pas automatiquement conforme.',
         bullets: [
-          'Matériel : station RTX 4090 24 Go ou Mac Studio 32 Go+ de mémoire unifiée — les deux conviennent à un modèle 14B performant (un modèle de classe 32B demande 48 Go ou plus sur le Mac, car macOS et les autres applications utilisent aussi de la mémoire).',
+          'Matériel : station RTX 4090 24 Go ou Mac Studio 32 Go+ de mémoire unifiée — les deux conviennent à un modèle 14B performant (avec des modèles d\'environ 32B, 32 Go laissent peu de marge).',
           'Logiciel : Ollama avec les fonctions cloud désactivées, les prompts sont traités sur votre propre machine.',
           'Conformité : l\'hébergement local est nécessaire mais non suffisant — associez-le à un chiffrement du disque, des contrôles d\'accès et une journalisation d\'audit.',
         ],
@@ -797,7 +789,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Matériel : station RTX 4090 24 Go ou Mac Studio 32 Go+ de mémoire unifiée — les deux conviennent à un modèle 14B performant (un modèle de classe 32B demande 48 Go ou plus sur le Mac)',
+          'Matériel : station RTX 4090 24 Go ou Mac Studio 32 Go+ de mémoire unifiée — les deux conviennent à un modèle 14B performant (avec des modèles d\'environ 32B, 32 Go laissent peu de marge)',
           'Logiciel : Ollama avec les fonctions cloud désactivées, les prompts sont traités sur votre propre machine',
           'L\'exécution locale est nécessaire mais non suffisante pour la conformité HIPAA/secret professionnel — le chiffrement et les contrôles d\'accès restent requis',
           'Ceci est une orientation technique générale, pas un conseil juridique — confirmez vos obligations spécifiques auprès d\'un conseil qualifié',
@@ -807,31 +799,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Meilleur choix : station RTX 4090 ou Mac Studio, fonctions cloud désactivées',
         content: [
-          '<strong>Pour le travail sur des documents juridiques et médicaux, le bon matériel est soit une station de travail RTX 4090 24 Go, soit un Mac Studio avec 32 Go ou plus de mémoire unifiée — les deux accueillent un modèle performant comme Qwen3 14B (sur un Mac, un modèle de classe 32B demande 48 Go ou plus, car macOS et les autres applications utilisent aussi de la mémoire), exécuté via Ollama avec les fonctions cloud désactivées.</strong> Garder l\'inférence entièrement sur du matériel possédé signifie que les communications privilégiées avocat-client ou les PHI (informations de santé protégées) ne sont pas envoyées par le modèle à une API tierce, ce qui répond à la question centrale de savoir « où vont ces données » que soulèvent les services d\'IA cloud pour ces professions.',
+          '<strong>Pour le travail sur des documents juridiques et médicaux, le bon matériel est soit une station de travail RTX 4090 24 Go, soit un Mac Studio avec 32 Go ou plus de mémoire unifiée — les deux accueillent un modèle performant comme Qwen3 14B (avec des modèles d\'environ 32B, 32 Go laissent peu de marge), exécuté via Ollama avec les fonctions cloud désactivées.</strong> Garder l\'inférence entièrement sur du matériel possédé signifie que les communications privilégiées avocat-client ou les PHI (informations de santé protégées) ne sont pas envoyées par le modèle à une API tierce, ce qui répond à la question centrale de savoir « où vont ces données » que soulèvent les services d\'IA cloud pour ces professions.',
           'Apple a renouvelé la gamme Mac Studio. Sur [l\'Apple Store français](https://www.apple.com/fr/shop/buy-mac/mac-studio), le Mac Studio M5 Max démarre à 2 999 € et le Mac Studio M5 Ultra à 6 599 € (vérifié le 19 décembre 2026). Le M5 Max monte jusqu\'à 128 Go de mémoire unifiée et le M5 Ultra jusqu\'à 512 Go ; l\'option 512 Go a été annoncée comme ajout ultérieur et dépasse largement les 32 Go+ requis ici. PromptQuorum n\'a testé aucune de ces deux puces directement.',
           'Un NAS dédié pour le stockage chiffré des documents, distinct de la machine d\'inférence, mérite d\'être ajouté à cette configuration — il garde les documents source eux-mêmes chiffrés au repos, avec des contrôles d\'accès indépendants de la machine qui exécute le LLM à un moment donné.',
-          'L\'exécution locale est une étape nécessaire, pas une solution de conformité complète. La loi HIPAA (pour l\'usage médical) et les protections du secret professionnel avocat-client (pour l\'usage juridique) comportent toutes deux des exigences en matière de contrôles d\'accès, de journalisation d\'audit, de chiffrement et de formation du personnel qu\'une configuration de LLM local ne satisfait pas automatiquement par le simple fait d\'être hors ligne. Considérez ceci comme le socle technique d\'un flux de travail conforme, et travaillez avec un conseil juridique ou de conformité qualifié pour confirmer l\'ensemble des exigences propres à votre pratique.',
+          'L\'exécution locale est une étape nécessaire, pas une solution de conformité complète. La règle de sécurité HIPAA exige notamment une analyse des risques, des contrôles d\'accès et d\'audit et la formation du personnel ; le secret professionnel dépend de votre juridiction. Le fonctionnement hors ligne ne suffit pas. Considérez ceci comme le socle technique d\'un flux de travail conforme, et travaillez avec un conseil juridique ou de conformité qualifié pour confirmer l\'ensemble des exigences propres à votre pratique.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.amazon.fr/s?k=RTX%204090%2024GB%20workstation',
             productName: 'RTX 4090 24GB workstation build',
             productCategory: 'workstation',
-            priceRange: '2000-3000',
             label: 'Vérifier les options de station RTX 4090 sur Amazon',
           },
           {
             url: 'https://www.amazon.fr/s?k=Mac%20Studio%2032GB',
             productName: 'Mac Studio M5 Max/M5 Ultra (32GB+ unified memory)',
             productCategory: 'desktop',
-            priceRange: '2500-5500',
             label: 'Vérifier les configurations Mac Studio sur Amazon',
           },
           {
             url: 'https://www.amazon.fr/s?k=encrypted%20NAS%204%20bay',
             productName: 'Encrypted 4-bay NAS',
             productCategory: 'nas',
-            priceRange: '400-700',
             label: 'Vérifier les options de NAS chiffré sur Amazon',
           },
         ],
@@ -840,8 +829,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'Station RTX 4090 face au Mac Studio pour cet usage',
         content: [
-          'Une station RTX 4090 est généralement l\'option la plus rapide pour une taille de modèle donnée et dispose de l\'écosystème logiciel le plus mature pour des tâches comme le fine-tuning local sur votre propre ensemble de documents. Un Mac Studio est plus silencieux, plus économe en énergie pour un usage permanent, et sa mémoire unifiée évolue plus haut (jusqu\'à 256 Go dans le Mac Studio M5 Ultra, avec une configuration à 512 Go annoncée comme ajout ultérieur) si vous devez exécuter de très grands modèles.',
-          'Les deux sont des choix défendables — choisissez selon que la vitesse brute et la flexibilité de fine-tuning (RTX 4090) ou le fonctionnement silencieux, économe et permanent avec des plafonds de mémoire plus élevés (Mac Studio) compte davantage pour votre flux de travail spécifique.',
+          'Pour les modèles qui tiennent dans 24 Go, une station RTX 4090 est souvent plus rapide, et beaucoup d\'outils de fine-tuning visent d\'abord CUDA de NVIDIA. Un Mac Studio consomme généralement moins et offre bien plus de mémoire unifiée (jusqu\'à 512 Go avec le M5 Ultra).',
+          'Les deux sont des choix défendables — choisissez selon que la vitesse brute et la flexibilité de fine-tuning (RTX 4090) ou un fonctionnement généralement plus silencieux, économe et permanent avec des plafonds de mémoire plus élevés (Mac Studio) compte davantage pour votre flux de travail spécifique.',
           'La RTX 4090 est une carte GeForce de la génération précédente. La [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), plus récente, dispose de 32 Go de mémoire contre 24 Go pour la [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). Pour un achat neuf, comparez prix et disponibilité des deux avant de choisir la 4090.',
         ],
       },
@@ -855,7 +844,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modèle': 'gpt-oss-20b', 'Licence': 'Apache 2.0', 'Remarque': '14 Go dans Ollama' },
           { 'Modèle': 'Gemma 4 31B', 'Licence': 'Apache 2.0', 'Remarque': 'Modèle généraliste' },
           { 'Modèle': 'MedGemma', 'Licence': 'Conditions Google HAI-DEF', 'Remarque': 'Usage clinique : autorisation possible' },
-          { 'Modèle': 'Llama 4 multimodal', 'Licence': 'Llama 4 Community', 'Remarque': 'Non accordé aux acteurs de l\'UE' },
+          { 'Modèle': 'Llama 4 multimodal', 'Licence': 'Llama 4 Community', 'Remarque': 'Pas de licence si siège dans l\'UE' },
         ],
         content: [
           'La licence détermine si vous pouvez utiliser un modèle pour des dossiers clients ou patients : lisez-la d\'abord. MedGemma est soumis aux [conditions Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) de Google, qui comportent une liste d\'usages interdits et exigent, le cas échéant, une autorisation réglementaire pour l\'usage clinique. La [politique d\'utilisation de Llama 4](https://www.llama.com/llama4/use-policy/) n\'accorde pas de droits sur ses modèles multimodaux aux personnes et entreprises établies dans l\'UE.',
@@ -884,7 +873,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'L\'exécution d\'un LLM local rend-elle automatiquement mon cabinet conforme à la HIPAA ?',
-            a: 'Non. L\'hébergement local répond à la question « où vont les données », mais la HIPAA exige aussi des contrôles d\'accès, une journalisation d\'audit, une formation du personnel, des procédures de notification des violations et souvent une évaluation formelle des risques. Confirmez l\'ensemble de vos obligations auprès d\'un conseil de conformité qualifié.',
+            a: 'Non. L\'hébergement local répond à la question « où vont les données », mais la HIPAA exige aussi des contrôles d\'accès, une journalisation d\'audit, une formation du personnel, des procédures de notification des violations et une analyse des risques documentée. Confirmez l\'ensemble de vos obligations auprès d\'un conseil de conformité qualifié.',
           },
           {
             q: 'Puis-je utiliser une API cloud à la place si je signe un accord d\'association commerciale (BAA) ?',
@@ -896,7 +885,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Dois-je isoler complètement la machine du réseau (air-gap) ?',
-            a: 'L\'isolement complet est l\'approche la plus prudente et élimine entièrement le risque d\'exfiltration par le réseau, mais il bloque aussi les mises à jour légitimes et l\'accès à distance. De nombreux cabinets utilisent plutôt un segment réseau étroitement pare-feu et surveillé — l\'approche adaptée dépend de votre évaluation des risques spécifique.',
+            a: 'L\'isolement complet est l\'approche la plus prudente et supprime la voie réseau (les supports amovibles et l\'accès physique restent), mais il bloque aussi les mises à jour légitimes et l\'accès à distance. De nombreux cabinets utilisent plutôt un segment réseau étroitement pare-feu et surveillé — l\'approche adaptée dépend de votre évaluation des risques spécifique.',
           },
           {
             q: 'Quel LLM local privé pour un cabinet d\'avocats ?',
@@ -914,10 +903,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Apple: Mac Studio](https://www.apple.com/fr/shop/buy-mac/mac-studio)',
           '[45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)',
+          '[45 CFR 164, Subpart C](https://www.ecfr.gov/current/title-45/part-164/subpart-C)',
           '[Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)',
           '[Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)',
           '[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)',
-          '[Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)',
+          '[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)',
           '[Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)',
           '[Llama 4](https://www.llama.com/llama4/use-policy/)',
           '[Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)',
@@ -945,7 +935,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-legal-medical-privacy-overview-hero-ja.webp',
     title: '法務・医療文書のプライバシーに最適なローカルLLMセットアップは?',
     seoTitle: '2026年版 法務・医療向けローカルLLM構成ガイド',
-    metaDescription: 'RTX 4090 24GBワークステーションか32GB以上の統合メモリを持つMac Studioで、Qwen3 14Bを完全オフラインで実行すれば、機密の法務文書やPHIをクラウドAPIから遠ざけられます。',
+    metaDescription: '法律事務所と医療記録向けのローカルLLM構成。ハードウェア、Ollamaモデルとライセンス、クラウド機能の無効化、実データを入れる前に必要な確認事項を解説します。',
     publishDate: '2026-07-14',
     dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
@@ -958,7 +948,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-nas-storage-local-ai-models-2026',
     siblingBites: ['can-local-llm-help-gdpr', 'is-qwen-gdpr-compliant', 'best-pii-redaction-tool-local-llm'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>RTX 4090 24GBワークステーションか、32GB以上の統合メモリを持つMac Studioで、Qwen3 14BのようなモデルをOllamaのクラウド機能を無効にして実行することで、秘匿特権のある法務文書やPHI(保護対象保健情報)を一切のサードパーティ製クラウドAPIから遠ざけられます。</strong>ローカルでの実行はコンプライアンスにとって必要条件ですが十分条件ではありません — 具体的な法的・規制上の義務に見合ったディスク暗号化、アクセス制御、監査ログと組み合わせる必要があります。',
+    leadAnswerBlock: '<strong>RTX 4090か32 GB以上のMac Studioで、クラウド機能を無効にしたOllamaでQwen3 14Bを実行します。</strong>文書は自分の端末で処理されます。それだけで法令に適合するわけではありません。',
     toc: [
       { label: 'ベストピック: RTX 4090ワークステーションまたはMac Studio、クラウド機能はオフ', anchor: '#best-pick' },
       { label: 'この用途におけるRTX 4090ワークステーション vs Mac Studio', anchor: '#comparison' },
@@ -972,7 +962,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '法務・医療文書のプライバシーに最適なローカルLLMセットアップは?',
         answer: 'RTX 4090 24GBワークステーションか32GB以上の統合メモリを持つMac Studioで、Qwen3 14BをOllamaのクラウド機能を無効にして実行する構成を推奨します（当サイトは法務・医療文書では検証していません）— 文書は自分の端末で処理されます。暗号化とアクセス制御を組み合わせてください。ローカルで実行するだけでは自動的にコンプライアンスを満たすわけではありません。',
         bullets: [
-          'ハードウェア: RTX 4090 24GBワークステーションか32GB以上の統合メモリを持つMac Studio — どちらも14Bクラスの高性能モデルを収めます（macOSや他のアプリもメモリを使うため、32BクラスはMacでは48GB以上が必要です）。',
+          'ハードウェア: RTX 4090 24GBワークステーションか32GB以上の統合メモリを持つMac Studio — どちらも14Bクラスの高性能モデルを収めます（32B前後のモデルでは32GBだと余裕が少なくなります）。',
           'ソフトウェア: クラウド機能を無効にしたOllama。プロンプトは自分の端末で処理されます。',
           'コンプライアンス: ローカルホスティングは必要条件ですが十分条件ではありません — ディスク暗号化、アクセス制御、監査ログと組み合わせてください。日本ではAPPI(個人情報保護法)が該当する国内の枠組みです。',
         ],
@@ -984,7 +974,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'ハードウェア: RTX 4090 24GBワークステーションか32GB以上の統合メモリを持つMac Studio — どちらも14Bクラスの高性能モデルを収める（32BクラスはMacでは48GB以上が必要）',
+          'ハードウェア: RTX 4090 24GBワークステーションか32GB以上の統合メモリを持つMac Studio — どちらも14Bクラスの高性能モデルを収める（32B前後のモデルでは32GBだと余裕が少なくなります）',
           'ソフトウェア: クラウド機能を無効にしたOllama。プロンプトは自分の端末で処理されます',
           'ローカルでの実行はHIPAA/秘匿特権コンプライアンスにとって必要条件だが十分条件ではない — 暗号化とアクセス制御が引き続き必要',
           '日本のコンテキストでは、関連する国内の枠組みとしてAPPI(個人情報保護法)も考慮すること — これは一般的な技術的方向づけであり法的助言ではない。具体的な義務は有資格の弁護士に確認すること',
@@ -994,31 +984,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'ベストピック: RTX 4090ワークステーションまたはMac Studio、クラウド機能はオフ',
         content: [
-          '<strong>法務・医療文書作業には、正しいハードウェアはRTX 4090 24GBワークステーションか、32GB以上の統合メモリを持つMac Studioのどちらかです — どちらもQwen3 14Bのような高性能モデルを収め（macOSや他のアプリもメモリを使うため、32BクラスはMacでは48GB以上が必要）、クラウド機能を無効にしたOllamaで実行できます。</strong>推論を完全に自己所有のハードウェア上に保つことで、秘匿特権のある弁護士・依頼者間の通信やPHI(保護対象保健情報)がモデルからサードパーティ製APIへ送られなくなり、これらの専門職種にとってクラウドAIサービスが提起する「このデータは自分のコントロールを離れるのか」という核心的な問いに対処できます。',
+          '<strong>法務・医療文書作業には、正しいハードウェアはRTX 4090 24GBワークステーションか、32GB以上の統合メモリを持つMac Studioのどちらかです — どちらもQwen3 14Bのような高性能モデルを収め（32B前後のモデルでは32GBだと余裕が少なくなります）、クラウド機能を無効にしたOllamaで実行できます。</strong>推論を完全に自己所有のハードウェア上に保つことで、秘匿特権のある弁護士・依頼者間の通信やPHI(保護対象保健情報)がモデルからサードパーティ製APIへ送られなくなり、これらの専門職種にとってクラウドAIサービスが提起する「このデータは自分のコントロールを離れるのか」という核心的な問いに対処できます。',
           'AppleはMac Studioのラインナップを刷新しました。[Apple日本公式ストア](https://www.apple.com/jp/shop/buy-mac/mac-studio)では、Mac Studio M5 Maxは¥419,800から、M5 Ultraは¥949,800からです（2026年12月19日確認）。統合メモリはM5 Maxが最大128GB、M5 Ultraが最大512GBで、512GB構成は後から追加されると発表されたもので、この用途に必要な32GB以上を大きく超えます。PromptQuorumはどちらのチップも直接ベンチマークしていません。',
           '推論マシンとは別に、暗号化された文書保存専用のNASを追加する価値もあります — ソースの文書自体を保管時に暗号化しておき、その時々でLLMを実行しているマシンとは独立したアクセス制御を持たせられます。',
-          'ローカルで実行することは必要なステップであって、完全なコンプライアンスソリューションではありません。HIPAA(医療利用向け)と弁護士・依頼者間の秘匿特権保護(法務利用向け)は、どちらもアクセス制御、監査ログ、暗号化、スタッフ研修に関する要件を持っており、単にオフラインであるというだけでローカルLLMセットアップが自動的にこれらを満たすわけではありません。日本国内で運用する場合は、個人情報保護法(APPI)がPHIや依頼者データの取り扱いに関連する国内の枠組みとなり、同様に独自の要件があります。これをコンプライアンスの取れたワークフローの技術的基盤として扱い、自分の具体的な業務に必要な要件の全体像を確認するために、有資格の法務またはコンプライアンス顧問と協力してください。',
+          'ローカルで実行することは必要なステップであって、完全なコンプライアンスソリューションではありません。HIPAAのセキュリティ規則は、リスク分析、アクセス制御、監査の仕組み、職員研修などを求めます。弁護士と依頼者の秘匿特権や守秘義務は法域によって異なります。オフラインで動かすだけではどちらも満たせません。日本国内で運用する場合は、個人情報保護法(APPI)がPHIや依頼者データの取り扱いに関連する国内の枠組みとなり、同様に独自の要件があります。これをコンプライアンスの取れたワークフローの技術的基盤として扱い、自分の具体的な業務に必要な要件の全体像を確認するために、有資格の法務またはコンプライアンス顧問と協力してください。',
         ],
         affiliateLinks: [
           {
             url: 'https://www.amazon.co.jp/s?k=RTX%204090%2024GB%20workstation',
             productName: 'RTX 4090 24GB workstation build',
             productCategory: 'workstation',
-            priceRange: '2000-3000',
             label: 'AmazonでRTX 4090ワークステーションの選択肢を確認',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=Mac%20Studio%2032GB',
             productName: 'Mac Studio M5 Max/M5 Ultra (32GB+ unified memory)',
             productCategory: 'desktop',
-            priceRange: '2500-5500',
             label: 'AmazonでMac Studio構成を確認',
           },
           {
             url: 'https://www.amazon.co.jp/s?k=encrypted%20NAS%204%20bay',
             productName: 'Encrypted 4-bay NAS',
             productCategory: 'nas',
-            priceRange: '400-700',
             label: 'Amazonで暗号化NASの選択肢を確認',
           },
         ],
@@ -1027,8 +1014,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'この用途におけるRTX 4090ワークステーション vs Mac Studio',
         content: [
-          'RTX 4090ワークステーションは、同じモデルサイズに対して一般により高速で、自分の文書セットでのローカルファインチューニングのようなタスクに対してより成熟したソフトウェアエコシステムを持っています。Mac Studioはより静かで、常時稼働の用途に対して電力効率が高く、非常に大きなモデルを動かす必要がある場合、統合メモリはより高くスケールします(Mac Studio M5 Ultraで最大256GB、512GB構成は後から追加されると発表)。',
-          'どちらも妥当な選択です — 生の速度とファインチューニングの柔軟性(RTX 4090)か、静かで効率的な、より高いメモリ上限を持つ常時稼働の運用(Mac Studio)のどちらが自分の具体的なワークフローにとってより重要かに基づいて選んでください。',
+          '24GBに収まるモデルではRTX 4090の方が速いことが多く、ファインチューニング用ツールの多くはNVIDIAのCUDAを優先します。Mac Studioは一般に消費電力が少なく、統合メモリははるかに大きくできます（M5 Ultraで最大512GB）。',
+          'どちらも妥当な選択です — 生の速度とファインチューニングの柔軟性(RTX 4090)か、一般に静かで効率的な、より高いメモリ上限を持つ常時稼働の運用(Mac Studio)のどちらが自分の具体的なワークフローにとってより重要かに基づいて選んでください。',
           'RTX 4090は一世代前のGeForceカードです。後継世代の[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)はメモリ32GB、[RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)は24GBです。新品を買う場合は、両者の価格と在庫を比べてから選んでください。',
         ],
       },
@@ -1042,7 +1029,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'モデル': 'gpt-oss-20b', 'ライセンス': 'Apache 2.0', '備考': 'Ollamaで14GB' },
           { 'モデル': 'Gemma 4 31B', 'ライセンス': 'Apache 2.0', '備考': '汎用モデル' },
           { 'モデル': 'MedGemma', 'ライセンス': 'Google HAI-DEF規約', '備考': '臨床利用は承認が必要な場合あり' },
-          { 'モデル': 'Llama 4 マルチモーダル', 'ライセンス': 'Llama 4 Community', '備考': 'EU拠点の利用者には許諾なし' },
+          { 'モデル': 'Llama 4 マルチモーダル', 'ライセンス': 'Llama 4 Community', '備考': 'EU拠点の個人・企業には許諾なし' },
         ],
         content: [
           '依頼者や患者の業務に使えるかどうかはライセンスで決まるため、まず読んでください。MedGemmaはGoogleの[Health AI Developer Foundations利用規約](https://developers.google.com/health-ai-developer-foundations/terms)の対象で、禁止用途ポリシーがあり、臨床利用には該当する場合に規制当局の承認が必要です。Metaの[Llama 4利用ポリシー](https://www.llama.com/llama4/use-policy/)は、マルチモーダルモデルの権利をEUに拠点を置く個人や企業に与えていません。',
@@ -1071,7 +1058,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'ローカルLLMを実行すれば自動的にHIPAAコンプライアンスを満たしますか?',
-            a: 'いいえ。ローカルホスティングは「データがどこに行くか」という問いに対処しますが、HIPAAはアクセス制御、監査ログ、スタッフ研修、侵害通知手順、そしてしばしば正式なリスク評価も要求します。完全な義務については有資格のコンプライアンス顧問に確認してください。',
+            a: 'いいえ。ローカルホスティングは「データがどこに行くか」という問いに対処しますが、HIPAAはアクセス制御、監査ログ、スタッフ研修、侵害通知手順、そして文書化されたリスク分析も要求します。完全な義務については有資格のコンプライアンス顧問に確認してください。',
           },
           {
             q: '業務提携契約(BAA)に署名すれば代わりにクラウドAPIを使えますか?',
@@ -1083,7 +1070,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'マシンを完全にエアギャップする必要がありますか?',
-            a: '完全なエアギャップは最も保守的なアプローチで、ネットワーク経由の情報流出リスクを完全に排除しますが、正当なアップデートやリモートアクセスもブロックします。多くの業務ではむしろ、厳密にファイアウォールで区切られ監視されたネットワークセグメントを使用します — 正しいアプローチは具体的なリスク評価に依存します。',
+            a: '完全なエアギャップは最も保守的なアプローチで、ネットワーク経由の経路はなくなりますが、外部記憶媒体や物理アクセスのリスクは残ります。また、正当なアップデートやリモートアクセスもブロックします。多くの業務ではむしろ、厳密にファイアウォールで区切られ監視されたネットワークセグメントを使用します — 正しいアプローチは具体的なリスク評価に依存します。',
           },
           {
             q: '法律事務所向けのプライベートなローカルLLMは何がよいですか?',
@@ -1101,10 +1088,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Apple: Mac Studio](https://www.apple.com/jp/shop/buy-mac/mac-studio)',
           '[45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)',
+          '[45 CFR 164, Subpart C](https://www.ecfr.gov/current/title-45/part-164/subpart-C)',
           '[Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)',
           '[Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)',
           '[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)',
-          '[Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)',
+          '[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)',
           '[Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)',
           '[Llama 4](https://www.llama.com/llama4/use-policy/)',
           '[Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)',
@@ -1134,7 +1122,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-legal-medical-privacy-overview-hero-ko.webp',
     title: '법률 및 의료 문서 프라이버시를 위한 최적의 로컬 LLM 설정은?',
     seoTitle: '법률/의료 프라이버시 최적 로컬 LLM 설정 2026',
-    metaDescription: 'RTX 4090 24GB 워크스테이션이나 Mac Studio(32GB+ 메모리)에서 Qwen3 14B를 오프라인으로 구동하면 법률 문서와 PHI가 클라우드 API를 벗어나지 않습니다.',
+    metaDescription: '로펌과 의료 기록용 로컬 LLM 구성: 하드웨어, Ollama 모델과 라이선스, 클라우드 기능 끄기, 실제 데이터 입력 전 확인 사항을 정리했습니다.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
@@ -1147,7 +1135,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-nas-storage-local-ai-models-2026',
     siblingBites: ['can-local-llm-help-gdpr', 'is-qwen-gdpr-compliant', 'best-pii-redaction-tool-local-llm'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>32GB 이상 통합 메모리를 갖춘 RTX 4090 24GB 워크스테이션이나 Mac Studio에서 Qwen3 14B 같은 모델을 클라우드 기능을 끈 Ollama로 구동하면, 특권이 있는 법률 문서와 PHI(보호되는 건강 정보)가 서드파티 클라우드 API로 전송되지 않습니다.</strong> 로컬 실행은 필요하지만 그 자체로 충분한 규정 준수 조건은 아닙니다 — 구체적인 법률 또는 규제 의무에 맞는 디스크 암호화, 접근 통제, 감사 로깅과 함께 사용해야 합니다.',
+    leadAnswerBlock: '<strong>RTX 4090 또는 32 GB 이상 Mac Studio에서 클라우드 기능을 끈 Ollama로 Qwen3 14B를 실행하십시오.</strong> 문서는 사용자 기기에서 처리됩니다. 이것만으로 규정을 준수하게 되지는 않습니다.',
     toc: [
       { label: '최적의 선택: RTX 4090 워크스테이션 또는 Mac Studio, 클라우드 기능 끄기', anchor: '#best-pick' },
       { label: '이 사용 사례를 위한 RTX 4090 워크스테이션 대 Mac Studio', anchor: '#comparison' },
@@ -1161,7 +1149,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '법률 및 의료 문서 프라이버시를 위한 최적의 로컬 LLM 설정은 무엇입니까?',
         answer: '32GB 이상 통합 메모리를 갖춘 RTX 4090 24GB 워크스테이션이나 Mac Studio에서 Qwen3 14B를 Ollama 클라우드 기능을 끄고 구동하는 구성을 권합니다(저희가 법률·의료 문서로 시험하지는 않았습니다) — 문서는 사용자 기기에서 처리됩니다. 암호화와 접근 통제를 함께 사용하십시오. 로컬 실행만으로 자동으로 규정을 준수하는 것은 아닙니다.',
         bullets: [
-          '하드웨어: RTX 4090 24GB 워크스테이션이나 Mac Studio 32GB 이상 통합 메모리 — 둘 다 유능한 14B 모델에 맞습니다(32B급 모델은 macOS와 다른 앱도 메모리를 쓰므로 Mac에서는 48GB 이상이 필요합니다).',
+          '하드웨어: RTX 4090 24GB 워크스테이션이나 Mac Studio 32GB 이상 통합 메모리 — 둘 다 유능한 14B 모델에 맞습니다(32B 안팎 모델은 32GB에서 여유가 적습니다).',
           '소프트웨어: 클라우드 기능을 끈 Ollama. 프롬프트는 사용자 기기에서 처리됩니다.',
           '규정 준수: 로컬 호스팅은 필요하지만 충분하지는 않습니다 — 디스크 암호화, 접근 통제, 감사 로깅과 함께 사용하십시오.',
         ],
@@ -1173,7 +1161,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '하드웨어: RTX 4090 24GB 워크스테이션이나 Mac Studio 32GB 이상 통합 메모리 — 둘 다 유능한 14B 모델에 맞습니다(32B급 모델은 Mac에서는 48GB 이상이 필요합니다)',
+          '하드웨어: RTX 4090 24GB 워크스테이션이나 Mac Studio 32GB 이상 통합 메모리 — 둘 다 유능한 14B 모델에 맞습니다(32B 안팎 모델은 32GB에서 여유가 적습니다)',
           '소프트웨어: 클라우드 기능을 끈 Ollama. 프롬프트는 사용자 기기에서 처리됩니다',
           '로컬 실행은 HIPAA/특권 준수에 필요하지만 충분하지 않습니다 — 암호화와 접근 통제가 여전히 필요합니다',
           '이는 일반적인 기술적 방향 제시이지 법률 자문이 아닙니다 — 구체적인 의무는 자격을 갖춘 법률 전문가와 확인하십시오',
@@ -1183,31 +1171,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: '최적의 선택: RTX 4090 워크스테이션 또는 Mac Studio, 클라우드 기능 끄기',
         content: [
-          '<strong>법률 및 의료 문서 작업에는 RTX 4090 24GB 워크스테이션이나 32GB 이상 통합 메모리를 갖춘 Mac Studio가 올바른 하드웨어이며, 둘 다 Qwen3 14B 같은 유능한 모델을 수용하며(Mac에서 32B급 모델은 macOS와 다른 앱도 메모리를 쓰므로 48GB 이상이 필요합니다), 클라우드 기능을 끈 Ollama에서 실행됩니다.</strong> 추론을 전적으로 소유한 하드웨어에서 유지하면 특권이 있는 변호사-의뢰인 커뮤니케이션이나 PHI(보호되는 건강 정보)가 모델이 서드파티 API로 전송하지 않게 되어, 클라우드 AI 서비스가 이러한 직군에 제기하는 핵심 질문인 "이 데이터가 내 통제를 벗어나는가"를 해결합니다.',
+          '<strong>법률 및 의료 문서 작업에는 RTX 4090 24GB 워크스테이션이나 32GB 이상 통합 메모리를 갖춘 Mac Studio가 올바른 하드웨어이며, 둘 다 Qwen3 14B 같은 유능한 모델을 수용하며(32B 안팎 모델은 32GB에서 여유가 적습니다), 클라우드 기능을 끈 Ollama에서 실행됩니다.</strong> 추론을 전적으로 소유한 하드웨어에서 유지하면 특권이 있는 변호사-의뢰인 커뮤니케이션이나 PHI(보호되는 건강 정보)가 모델이 서드파티 API로 전송하지 않게 되어, 클라우드 AI 서비스가 이러한 직군에 제기하는 핵심 질문인 "이 데이터가 내 통제를 벗어나는가"를 해결합니다.',
           'Apple은 Mac Studio 라인업을 새로 출시했습니다. [Apple 한국 스토어](https://www.apple.com/kr/shop/buy-mac/mac-studio) 기준 Mac Studio M5 Max는 ₩4,290,000부터, Mac Studio M5 Ultra는 ₩9,490,000부터입니다(2026년 12월 19일 확인). 통합 메모리는 M5 Max가 최대 128GB, M5 Ultra가 최대 512GB이며, 512GB 구성은 추후 추가되는 구성으로 발표된 것으로 이 용도에 필요한 32GB 이상을 크게 넘습니다. PromptQuorum은 두 칩을 직접 벤치마크하지 않았습니다.',
           '추론 머신과 별개인 전용 NAS를 암호화된 문서 저장소로 이 설정에 추가할 가치가 있습니다 — 이는 원본 문서 자체를 저장 시 암호화된 상태로 유지하며, 특정 시점에 LLM을 구동하는 기기와 무관한 접근 통제를 제공합니다.',
-          '로컬 실행은 필요한 단계이지 완전한 규정 준수 해법이 아닙니다. 의료용 HIPAA와 법률용 변호사-의뢰인 특권 보호 모두 접근 통제, 감사 로깅, 암호화, 직원 교육에 관한 요건을 가지고 있으며, 로컬 LLM 설정이 단지 오프라인이라는 이유만으로 이를 자동으로 충족하지는 않습니다. 한국에서 배포한다면 개인정보 보호법(PIPA)과 그 규제 기관인 개인정보보호위원회(PIPC)가 관련된 지역 프레임워크이며, 유사한 방식으로 접근 통제, 목적 제한, 침해 통지에 관한 자체 요건을 부과합니다. 이를 규정 준수 워크플로의 기술적 토대로 취급하고, 특정 업무 분야에 대한 전체 요건을 확인하기 위해 자격을 갖춘 법률 또는 규정 준수 전문가와 협력하십시오.',
+          '로컬 실행은 필요한 단계이지 완전한 규정 준수 해법이 아닙니다. HIPAA 보안 규칙은 위험 분석, 접근 통제, 감사 통제, 직원 교육 등을 요구합니다. 변호사-의뢰인 특권과 비밀유지 의무는 관할에 따라 다릅니다. 오프라인 실행만으로는 어느 쪽도 충족되지 않습니다. 한국에서 배포한다면 개인정보 보호법(PIPA)과 그 규제 기관인 개인정보보호위원회(PIPC)가 관련된 지역 프레임워크이며, 유사한 방식으로 접근 통제, 목적 제한, 침해 통지에 관한 자체 요건을 부과합니다. 이를 규정 준수 워크플로의 기술적 토대로 취급하고, 특정 업무 분야에 대한 전체 요건을 확인하기 위해 자격을 갖춘 법률 또는 규정 준수 전문가와 협력하십시오.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=RTX%204090%2024GB%20workstation',
             productName: 'RTX 4090 24GB workstation build',
             productCategory: 'workstation',
-            priceRange: '2000-3000',
             label: 'Amazon에서 RTX 4090 24GB 워크스테이션 옵션 확인하기',
           },
           {
             url: 'https://www.amazon.com/s?k=Mac%20Studio%2032GB',
             productName: 'Mac Studio M5 Max/M5 Ultra (32GB+ unified memory)',
             productCategory: 'desktop',
-            priceRange: '2500-5500',
             label: 'Amazon에서 Mac Studio 32GB 구성 확인하기',
           },
           {
             url: 'https://www.amazon.com/s?k=encrypted%20NAS%204%20bay',
             productName: 'Encrypted 4-bay NAS',
             productCategory: 'nas',
-            priceRange: '400-700',
             label: 'Amazon에서 암호화된 NAS 옵션 확인하기',
           },
         ],
@@ -1216,8 +1201,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: '이 사용 사례를 위한 RTX 4090 워크스테이션 대 Mac Studio',
         content: [
-          'RTX 4090 워크스테이션은 일반적으로 주어진 모델 크기에서 더 빠른 옵션이며 자체 문서 데이터셋에 대한 로컬 파인튜닝 같은 작업에 더 성숙한 소프트웨어 생태계를 갖추고 있습니다. Mac Studio는 더 조용하고 상시 가동에 더 전력 효율적이며, 매우 큰 모델을 실행해야 한다면 통합 메모리가 더 높게(Mac Studio M5 Ultra 기준 최대 256GB, 2026년 10월 말부터는 512GB 구성도 제공) 확장됩니다.',
-          '어느 쪽이든 방어 가능한 선택입니다 — 원시 속도와 파인튜닝 유연성(RTX 4090)이 더 중요한지, 아니면 더 높은 메모리 한계를 갖춘 조용하고 효율적인 상시 가동 운영(Mac Studio)이 특정 워크플로에 더 중요한지에 따라 선택하십시오.',
+          '24GB에 들어가는 모델은 RTX 4090이 더 빠른 경우가 많고, 많은 파인튜닝 도구가 NVIDIA CUDA를 우선 지원합니다. Mac Studio는 대체로 전력을 덜 쓰고 통합 메모리를 훨씬 크게 구성할 수 있습니다(M5 Ultra 최대 512GB).',
+          '어느 쪽이든 방어 가능한 선택입니다 — 원시 속도와 파인튜닝 유연성(RTX 4090)이 더 중요한지, 아니면 더 높은 메모리 한계를 갖춘 대체로 더 조용하고 효율적인 상시 가동 운영(Mac Studio)이 특정 워크플로에 더 중요한지에 따라 선택하십시오.',
           'RTX 4090은 이전 세대 GeForce 카드입니다. 최신 [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)은 32GB, [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)은 24GB 메모리를 갖추고 있습니다. 새 제품을 산다면 4090을 고르기 전에 두 카드의 가격과 재고를 비교하십시오.',
         ],
       },
@@ -1231,7 +1216,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '모델': 'gpt-oss-20b', '라이선스': 'Apache 2.0', '비고': 'Ollama 14GB' },
           { '모델': 'Gemma 4 31B', '라이선스': 'Apache 2.0', '비고': '범용 모델' },
           { '모델': 'MedGemma', '라이선스': 'Google HAI-DEF 약관', '비고': '임상 사용은 승인이 필요할 수 있음' },
-          { '모델': 'Llama 4 멀티모달', '라이선스': 'Llama 4 Community', '비고': 'EU 소재 이용자에게는 미허여' },
+          { '모델': 'Llama 4 멀티모달', '라이선스': 'Llama 4 Community', '비고': 'EU 소재 개인·기업에는 미허여' },
         ],
         content: [
           '의뢰인이나 환자 업무에 모델을 쓸 수 있는지는 라이선스가 정하므로 먼저 읽어야 합니다. MedGemma는 Google의 [Health AI Developer Foundations 약관](https://developers.google.com/health-ai-developer-foundations/terms)을 따르며, 금지 용도 정책이 있고 임상 사용에는 해당하는 경우 규제 당국의 승인이 필요합니다. Meta의 [Llama 4 사용 정책](https://www.llama.com/llama4/use-policy/)은 EU에 거주하거나 본사를 둔 이용자에게 멀티모달 모델의 권리를 부여하지 않습니다.',
@@ -1260,7 +1245,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '로컬 LLM을 구동하면 자동으로 내 업무가 HIPAA를 준수하게 됩니까?',
-            a: '아닙니다. 로컬 호스팅은 "데이터가 어디로 가는가"라는 질문을 다루지만, HIPAA는 접근 통제, 감사 로깅, 직원 교육, 침해 통지 절차, 그리고 종종 공식적인 위험 평가도 요구합니다. 전체 의무는 자격을 갖춘 규정 준수 전문가와 확인하십시오.',
+            a: '아닙니다. 로컬 호스팅은 "데이터가 어디로 가는가"라는 질문을 다루지만, HIPAA는 접근 통제, 감사 로깅, 직원 교육, 침해 통지 절차, 그리고 문서화된 위험 분석도 요구합니다. 전체 의무는 자격을 갖춘 규정 준수 전문가와 확인하십시오.',
           },
           {
             q: '업무 제휴 계약서(BAA)에 서명하면 대신 클라우드 API를 사용할 수 있습니까?',
@@ -1272,7 +1257,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '기기를 완전히 에어갭 처리해야 합니까?',
-            a: '완전한 에어갭이 가장 보수적인 접근 방식이며 네트워크 기반 유출 위험을 완전히 없애지만, 정당한 업데이트와 원격 접근도 차단합니다. 많은 업무 환경은 대신 엄격하게 방화벽으로 보호되고 모니터링되는 네트워크 세그먼트를 사용합니다 — 올바른 접근 방식은 구체적인 위험 평가에 따라 다릅니다.',
+            a: '완전한 에어갭이 가장 보수적인 접근 방식이며 네트워크 경로는 없어지지만 이동식 저장장치와 물리적 접근 위험은 남습니다. 또한 정당한 업데이트와 원격 접근도 차단합니다. 많은 업무 환경은 대신 엄격하게 방화벽으로 보호되고 모니터링되는 네트워크 세그먼트를 사용합니다 — 올바른 접근 방식은 구체적인 위험 평가에 따라 다릅니다.',
           },
           {
             q: '로펌에 적합한 프라이빗 로컬 LLM은 무엇입니까?',
@@ -1290,10 +1275,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Apple: Mac Studio](https://www.apple.com/kr/shop/buy-mac/mac-studio)',
           '[45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)',
+          '[45 CFR 164, Subpart C](https://www.ecfr.gov/current/title-45/part-164/subpart-C)',
           '[Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)',
           '[Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)',
           '[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)',
-          '[Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)',
+          '[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)',
           '[Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)',
           '[Llama 4](https://www.llama.com/llama4/use-policy/)',
           '[Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)',
@@ -1323,7 +1309,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-legal-medical-privacy-overview-hero-pt.webp',
     title: 'Qual a Melhor Configuração de LLM Local para Privacidade de Documentos Jurídicos e Médicos?',
     seoTitle: 'LLM local para privacidade jurídica e médica 2026',
-    metaDescription: 'Uma workstation RTX 4090 24GB ou Mac Studio com 32GB+ de memória, com Qwen3 14B offline, mantém documentos jurídicos e PHI fora de qualquer API na nuvem.',
+    metaDescription: 'LLM local para escritórios e prontuários: hardware, modelos do Ollama e licenças, nuvem desativada e as conferências antes de usar dados reais.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
@@ -1350,7 +1336,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: 'Qual é a melhor configuração de LLM local para privacidade de documentos jurídicos e médicos?',
         answer: 'Uma workstation RTX 4090 24GB ou um Mac Studio com 32GB+ de memória unificada, rodando o Qwen3 14B com os recursos de nuvem do Ollama desativados, é a configuração que sugerimos (não testada por nós com documentos jurídicos ou médicos) — os documentos são processados no seu próprio computador. Combine com criptografia e controles de acesso; rodar localmente sozinho não é automaticamente compatível. No Brasil, isso também precisa se alinhar com a LGPD (Lei Geral de Proteção de Dados) e a supervisão da ANPD (Autoridade Nacional de Proteção de Dados).',
         bullets: [
-          'Hardware: workstation RTX 4090 24GB ou Mac Studio com 32GB+ de memória unificada — ambos comportam um modelo capaz de 14B (um modelo da classe 32B exige 48 GB ou mais no Mac, porque o macOS e outros apps também precisam de memória).',
+          'Hardware: workstation RTX 4090 24GB ou Mac Studio com 32GB+ de memória unificada — ambos comportam um modelo capaz de 14B (com modelos de cerca de 32B, 32 GB deixam pouca folga).',
           'Software: Ollama com os recursos de nuvem desativados, para que os prompts sejam processados no seu próprio computador.',
           'Conformidade: hospedagem local é necessária, mas não suficiente — combine com criptografia de disco, controles de acesso e registro de auditoria, considerando também os requisitos da LGPD.',
         ],
@@ -1362,7 +1348,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          'Hardware: workstation RTX 4090 24GB ou Mac Studio com 32GB+ de memória unificada — ambos comportam um modelo capaz de 14B (um modelo da classe 32B exige 48 GB ou mais no Mac)',
+          'Hardware: workstation RTX 4090 24GB ou Mac Studio com 32GB+ de memória unificada — ambos comportam um modelo capaz de 14B (com modelos de cerca de 32B, 32 GB deixam pouca folga)',
           'Software: Ollama com os recursos de nuvem desativados, para que os prompts sejam processados no seu próprio computador',
           'Rodar localmente é necessário, mas não suficiente para conformidade com HIPAA/sigilo profissional e, no Brasil, com a LGPD — criptografia e controles de acesso ainda são exigidos',
           'Esta é orientação técnica geral, não aconselhamento jurídico — confirme suas obrigações específicas (incluindo perante a ANPD, no caso brasileiro) com um advogado qualificado',
@@ -1372,31 +1358,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: 'Melhor Escolha: Workstation RTX 4090 ou Mac Studio, com os Recursos em Nuvem Desativados',
         content: [
-          '<strong>Para trabalho com documentos jurídicos e médicos, o hardware certo é uma workstation RTX 4090 24 GB ou um Mac Studio com 32 GB ou mais de memória unificada — ambos comportam um modelo capaz como o Qwen3 14B (no Mac, um modelo da classe 32B exige 48 GB ou mais, porque o macOS e outros apps também precisam de memória), rodado através do Ollama com os recursos de nuvem desativados.</strong> Manter a inferência inteiramente em hardware próprio significa que comunicações privilegiadas entre advogado e cliente ou PHI (informações de saúde protegidas) não são enviadas pelo modelo a uma API de terceiros, endereçando a questão central de "esses dados saem do meu controle" que serviços de IA na nuvem levantam para essas profissões.',
+          '<strong>Para trabalho com documentos jurídicos e médicos, o hardware certo é uma workstation RTX 4090 24 GB ou um Mac Studio com 32 GB ou mais de memória unificada — ambos comportam um modelo capaz como o Qwen3 14B (com modelos de cerca de 32B, 32 GB deixam pouca folga), rodado através do Ollama com os recursos de nuvem desativados.</strong> Manter a inferência inteiramente em hardware próprio significa que comunicações privilegiadas entre advogado e cliente ou PHI (informações de saúde protegidas) não são enviadas pelo modelo a uma API de terceiros, endereçando a questão central de "esses dados saem do meu controle" que serviços de IA na nuvem levantam para essas profissões.',
           'A Apple renovou a linha Mac Studio. Na [Apple Store Brasil](https://www.apple.com/br/shop/buy-mac/mac-studio), o Mac Studio M5 Max parte de R$ 30.999 e o Mac Studio M5 Ultra de R$ 69.999 (conferido em 19 de dezembro de 2026). O M5 Max vai até 128 GB de memória unificada e o M5 Ultra até 512 GB; a opção de 512 GB foi anunciada como acréscimo posterior e vai muito além dos 32 GB+ que este uso exige. A PromptQuorum não testou nenhum dos dois chips diretamente.',
           'Um NAS dedicado para armazenamento criptografado de documentos, separado da máquina de inferência, vale a pena adicionar a essa configuração — ele mantém os documentos-fonte criptografados em repouso, com controles de acesso independentes de qual máquina esteja rodando o LLM em um determinado momento.',
-          'Rodar localmente é um passo necessário, não uma solução completa de conformidade. A HIPAA (para uso médico) e as proteções de sigilo advogado-cliente (para uso jurídico) têm requisitos sobre controles de acesso, registro de auditoria, criptografia e treinamento de equipe que uma configuração de LLM local não satisfaz automaticamente apenas por estar offline. No contexto brasileiro, a LGPD (Lei Geral de Proteção de Dados) e a supervisão da ANPD (Autoridade Nacional de Proteção de Dados) impõem exigências equivalentes sobre tratamento de dados pessoais sensíveis, como registros de saúde e informações jurídicas privilegiadas — princípios como minimização de dados, finalidade específica e segurança da informação se aplicam mesmo quando o processamento é inteiramente local. Trate isso como a base técnica para um fluxo de trabalho compatível, e trabalhe com um advogado ou consultor de conformidade qualificado para confirmar o conjunto completo de requisitos para sua prática específica.',
+          'Rodar localmente é um passo necessário, não uma solução completa de conformidade. A regra de segurança da HIPAA exige, entre outros pontos, análise de risco, controles de acesso e auditoria e treinamento da equipe; o sigilo profissional depende da jurisdição. Rodar offline não basta. No contexto brasileiro, a LGPD (Lei Geral de Proteção de Dados) e a supervisão da ANPD (Autoridade Nacional de Proteção de Dados) impõem exigências equivalentes sobre tratamento de dados pessoais sensíveis, como registros de saúde e informações jurídicas privilegiadas — princípios como minimização de dados, finalidade específica e segurança da informação se aplicam mesmo quando o processamento é inteiramente local. Trate isso como a base técnica para um fluxo de trabalho compatível, e trabalhe com um advogado ou consultor de conformidade qualificado para confirmar o conjunto completo de requisitos para sua prática específica.',
         ],
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=RTX%204090%2024GB%20workstation',
             productName: 'RTX 4090 24GB workstation build',
             productCategory: 'workstation',
-            priceRange: '2000-3000',
             label: 'Confira opções de workstation com RTX 4090 na Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=Mac%20Studio%2032GB',
             productName: 'Mac Studio M5 Max/M5 Ultra (32GB+ unified memory)',
             productCategory: 'desktop',
-            priceRange: '2500-5500',
             label: 'Confira as configurações do Mac Studio na Amazon',
           },
           {
             url: 'https://www.amazon.com/s?k=encrypted%20NAS%204%20bay',
             productName: 'Encrypted 4-bay NAS',
             productCategory: 'nas',
-            priceRange: '400-700',
             label: 'Confira opções de NAS criptografado na Amazon',
           },
         ],
@@ -1405,8 +1388,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: 'Workstation RTX 4090 vs Mac Studio para Este Caso de Uso',
         content: [
-          'Uma workstation RTX 4090 é geralmente a opção mais rápida para um determinado tamanho de modelo e tem o ecossistema de software mais maduro para tarefas como fine-tuning local no seu próprio conjunto de documentos. Um Mac Studio é mais silencioso, mais eficiente em energia para uso sempre ligado, e sua memória unificada escala mais alto (até 256 GB no Mac Studio M5 Ultra, com uma configuração de 512 GB anunciada como acréscimo posterior) se você precisar rodar modelos muito grandes.',
-          'Qualquer um é uma escolha defensável — escolha com base em se velocidade bruta e flexibilidade de fine-tuning (RTX 4090) ou operação silenciosa, eficiente e sempre ligada com tetos de memória mais altos (Mac Studio) importa mais para seu fluxo de trabalho específico.',
+          'Para modelos que cabem em 24 GB, uma RTX 4090 costuma ser mais rápida, e muitas ferramentas de fine-tuning priorizam o CUDA da NVIDIA. Um Mac Studio em geral consome menos e oferece muito mais memória unificada (até 512 GB no M5 Ultra).',
+          'Qualquer um é uma escolha defensável — escolha com base em se velocidade bruta e flexibilidade de fine-tuning (RTX 4090) ou operação geralmente mais silenciosa, eficiente e sempre ligada com tetos de memória mais altos (Mac Studio) importa mais para seu fluxo de trabalho específico.',
           'A RTX 4090 é uma placa de vídeo GeForce da geração anterior. A [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), mais nova, tem 32 GB de memória contra 24 GB da [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). Se for comprar nova, compare preço e disponibilidade das duas antes de escolher a 4090.',
         ],
       },
@@ -1420,7 +1403,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Modelo': 'gpt-oss-20b', 'Licença': 'Apache 2.0', 'Observação': '14 GB no Ollama' },
           { 'Modelo': 'Gemma 4 31B', 'Licença': 'Apache 2.0', 'Observação': 'Modelo de uso geral' },
           { 'Modelo': 'MedGemma', 'Licença': 'Termos Google HAI-DEF', 'Observação': 'Uso clínico: pode exigir autorização' },
-          { 'Modelo': 'Llama 4 multimodal', 'Licença': 'Llama 4 Community', 'Observação': 'Não concedida a usuários da UE' },
+          { 'Modelo': 'Llama 4 multimodal', 'Licença': 'Llama 4 Community', 'Observação': 'Sem licença para sediados na UE' },
         ],
         content: [
           'A licença define se você pode usar um modelo com dados de clientes ou pacientes, então leia-a primeiro. O MedGemma segue os [termos da Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) do Google, que trazem uma política de usos proibidos e exigem autorização regulatória para uso clínico quando aplicável. A [política de uso do Llama 4](https://www.llama.com/llama4/use-policy/) não concede direitos sobre os modelos multimodais a pessoas ou empresas sediadas na UE.',
@@ -1449,7 +1432,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Rodar um LLM local torna minha prática automaticamente compatível com a HIPAA ou a LGPD?',
-            a: 'Não. A hospedagem local endereça a questão de "para onde vão os dados", mas a HIPAA também exige controles de acesso, registro de auditoria, treinamento de equipe, procedimentos de notificação de violação e frequentemente uma avaliação formal de risco. No Brasil, a LGPD impõe exigências semelhantes — base legal para o tratamento, medidas de segurança adequadas e, em muitos casos, a designação de um encarregado de dados — sob supervisão da ANPD. Confirme suas obrigações completas com um advogado ou consultor de conformidade qualificado.',
+            a: 'Não. A hospedagem local endereça a questão de "para onde vão os dados", mas a HIPAA também exige controles de acesso, registro de auditoria, treinamento de equipe, procedimentos de notificação de violação e uma análise de risco documentada. No Brasil, a LGPD impõe exigências semelhantes — base legal para o tratamento, medidas de segurança adequadas e, em muitos casos, a designação de um encarregado de dados — sob supervisão da ANPD. Confirme suas obrigações completas com um advogado ou consultor de conformidade qualificado.',
           },
           {
             q: 'Posso usar uma API na nuvem em vez disso se assinar um acordo de proteção de dados apropriado?',
@@ -1461,7 +1444,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Preciso isolar completamente a máquina da rede (air-gap)?',
-            a: 'O air-gap completo é a abordagem mais conservadora e elimina inteiramente o risco de exfiltração baseada em rede, mas também bloqueia atualizações legítimas e acesso remoto. Muitas práticas em vez disso usam um segmento de rede rigorosamente protegido por firewall e monitorado — a abordagem certa depende da sua avaliação de risco específica.',
+            a: 'O air-gap completo é a abordagem mais conservadora e remove o caminho pela rede (mídias removíveis e acesso físico continuam), mas também bloqueia atualizações legítimas e acesso remoto. Muitas práticas em vez disso usam um segmento de rede rigorosamente protegido por firewall e monitorado — a abordagem certa depende da sua avaliação de risco específica.',
           },
           {
             q: 'Qual LLM local e privado serve para um escritório de advocacia?',
@@ -1479,10 +1462,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Apple: Mac Studio](https://www.apple.com/br/shop/buy-mac/mac-studio)',
           '[45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)',
+          '[45 CFR 164, Subpart C](https://www.ecfr.gov/current/title-45/part-164/subpart-C)',
           '[Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)',
           '[Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)',
           '[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)',
-          '[Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)',
+          '[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)',
           '[Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)',
           '[Llama 4](https://www.llama.com/llama4/use-policy/)',
           '[Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)',
@@ -1510,7 +1494,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-legal-medical-privacy-overview-hero-zh.webp',
     title: '法律和医疗文档隐私的最佳本地 LLM 配置是什么？',
     seoTitle: '2026 年法律/医疗隐私最佳本地 LLM 配置',
-    metaDescription: 'RTX 4090 24GB 工作站或配备 32GB+ 统一内存的 Mac Studio，完全离线运行 Qwen3 14B，使受保护的法律和 PHI 文档不接触任何云端 API。',
+    metaDescription: '面向律所和病历的本地 LLM 配置：硬件、Ollama 模型及许可、关闭云功能，以及在放入真实客户或患者数据之前仍需完成的各项设置与检查，并附来源链接。',
     publishDate: '2026-07-14',
     dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
@@ -1523,7 +1507,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     parentArticle: '/power-local-llm/best-nas-storage-local-ai-models-2026',
     siblingBites: ['can-local-llm-help-gdpr', 'is-qwen-gdpr-compliant', 'best-pii-redaction-tool-local-llm'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>RTX 4090 24 GB 工作站或配备 32 GB 以上统一内存的 Mac Studio，通过关闭云功能的 Ollama 运行 Qwen3 14B 等模型，可使受保护的法律文档和 PHI（受保护健康信息）不接触任何第三方云端 API。</strong>本地运行是合规的必要条件而非充分条件——还必须搭配符合你具体法律或监管义务的磁盘加密、访问控制和审计日志。',
+    leadAnswerBlock: '<strong>在 RTX 4090 或 32 GB 以上的 Mac Studio 上，用关闭云功能的 Ollama 运行 Qwen3 14B。</strong>文档在你自己的机器上处理。仅凭这一点并不代表合规。',
     toc: [
       { label: '最佳选择：RTX 4090 工作站或 Mac Studio，关闭云功能', anchor: '#best-pick' },
       { label: '此用例下 RTX 4090 工作站对比 Mac Studio', anchor: '#comparison' },
@@ -1537,7 +1521,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         question: '法律和医疗文档隐私的最佳本地 LLM 配置是什么？',
         answer: 'RTX 4090 24GB 工作站或配备 32GB+ 统一内存的 Mac Studio，在关闭 Ollama 云功能的情况下运行 Qwen3 14B，是我们建议的配置（我们未在法律或医疗文档上测试）——文档在你自己的机器上处理。请搭配加密和访问控制；仅仅本地运行并不自动等于合规。',
         bullets: [
-          '硬件：RTX 4090 24GB 工作站或 Mac Studio 32GB+ 统一内存——两者都能容纳能力强大的 14B 模型（32B 级模型在 Mac 上需要 48 GB 以上，因为 macOS 和其他应用也需要内存）。',
+          '硬件：RTX 4090 24GB 工作站或 Mac Studio 32GB+ 统一内存——两者都能容纳能力强大的 14B 模型（32B 左右的模型在 32 GB 上余量很小）。',
           '软件：关闭云功能的 Ollama，提示词在你自己的机器上处理。',
           '合规：本地托管是必要条件，而非充分条件——需搭配磁盘加密、访问控制和审计日志。',
         ],
@@ -1549,7 +1533,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '硬件：RTX 4090 24GB 工作站或 Mac Studio 32GB+ 统一内存——两者都能容纳能力强大的 14B 模型（32B 级模型在 Mac 上需要 48 GB 以上）',
+          '硬件：RTX 4090 24GB 工作站或 Mac Studio 32GB+ 统一内存——两者都能容纳能力强大的 14B 模型（32B 左右的模型在 32 GB 上余量很小）',
           '软件：关闭云功能的 Ollama，提示词在你自己的机器上处理',
           '本地运行是 HIPAA/特权合规的必要条件而非充分条件——仍需要加密和访问控制',
           '这只是一般性技术说明，而非法律建议——请与合格法律顾问确认你的具体义务',
@@ -1559,31 +1543,28 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'best-pick',
         title: '最佳选择：RTX 4090 工作站或 Mac Studio，关闭云功能',
         content: [
-          '<strong>对于法律和医疗文档工作，正确的硬件是 RTX 4090 24 GB 工作站或配备 32 GB 以上统一内存的 Mac Studio——两者都能容纳如 Qwen3 14B 这样能力强大的模型（在 Mac 上，32B 级模型需要 48 GB 以上，因为 macOS 和其他应用也需要内存），通过关闭云功能的 Ollama 运行。</strong>将推理完全保留在自有硬件上，意味着受保护的律师-客户通信或 PHI（受保护健康信息）不会被模型发送到第三方 API,解决了云端 AI 服务给这些行业带来的核心「数据是否离开我的掌控」问题。',
+          '<strong>对于法律和医疗文档工作，正确的硬件是 RTX 4090 24 GB 工作站或配备 32 GB 以上统一内存的 Mac Studio——两者都能容纳如 Qwen3 14B 这样能力强大的模型（32B 左右的模型在 32 GB 上余量很小），通过关闭云功能的 Ollama 运行。</strong>将推理完全保留在自有硬件上，意味着受保护的律师-客户通信或 PHI（受保护健康信息）不会被模型发送到第三方 API,解决了云端 AI 服务给这些行业带来的核心「数据是否离开我的掌控」问题。',
           'Apple 已于 2026 年 8 月更新 Mac Studio 系列。在 [Apple 美国商店](https://www.apple.com/shop/buy-mac/mac-studio)，Mac Studio M5 Max 起售价 $2,499，M5 Ultra 起售价 $5,499（2026 年 12 月 19 日核对）。M5 Max 最高支持 128 GB 统一内存，M5 Ultra 最高 512 GB；512 GB 选项公布为后续增加的配置，远超本场景所需的 32 GB 以上。PromptQuorum 并未直接对这两款芯片进行基准测试。',
           '为加密文档存储配备一台独立于推理机器的专用 NAS，值得加入这套配置中——这能让源文档本身在静态时保持加密,访问控制独立于任何时刻恰好在运行 LLM 的机器。',
-          '本地运行是必要的一步，而非完整的合规方案。HIPAA（医疗用途）和律师-客户特权保护（法律用途）都对访问控制、审计日志、加密和员工培训有要求，而本地 LLM 配置仅凭离线这一点并不能自动满足这些要求。对于面向中国大陆读者的类似部署，相关的本地框架是《个人信息保护法》（PIPL），由国家互联网信息办公室（网信办，CAC）担任主要监管机构。请将其视为合规工作流的技术基础，并与合格的法律或合规顾问合作，确认你具体执业所需的完整要求集。',
+          '本地运行是必要的一步，而非完整的合规方案。HIPAA 安全规则要求风险分析、访问控制、审计控制和员工培训等措施；律师与客户之间的特权和保密义务因司法辖区而异。仅离线运行并不能满足这些要求。对于面向中国大陆读者的类似部署，相关的本地框架是《个人信息保护法》（PIPL），由国家互联网信息办公室（网信办，CAC）担任主要监管机构。请将其视为合规工作流的技术基础，并与合格的法律或合规顾问合作，确认你具体执业所需的完整要求集。',
         ],
         affiliateLinks: [
           {
             url: 'https://www.amazon.com/s?k=RTX%204090%2024GB%20workstation',
             productName: 'RTX 4090 24GB 工作站配置',
             productCategory: 'workstation',
-            priceRange: '2000-3000',
             label: '在 Amazon 查看 RTX 4090 工作站选项',
           },
           {
             url: 'https://www.amazon.com/s?k=Mac%20Studio%2032GB',
             productName: 'Mac Studio M5 Max/M5 Ultra（32GB+ 统一内存）',
             productCategory: 'desktop',
-            priceRange: '2500-5500',
             label: '在 Amazon 查看 Mac Studio 配置',
           },
           {
             url: 'https://www.amazon.com/s?k=encrypted%20NAS%204%20bay',
             productName: '加密 4 盘位 NAS',
             productCategory: 'nas',
-            priceRange: '400-700',
             label: '在 Amazon 查看加密 NAS 选项',
           },
         ],
@@ -1592,8 +1573,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'comparison',
         title: '此用例下 RTX 4090 工作站对比 Mac Studio',
         content: [
-          '对于给定的模型规模，RTX 4090 工作站通常速度更快，并且在本地针对自有文档集进行微调等任务上拥有更成熟的软件生态。Mac Studio 更安静，长期开机使用时能效更高，其统一内存扩展性更高（Mac Studio M5 Ultra 最高可达 256GB，512GB 配置公布为后续增加），适合需要运行超大模型的情况。',
-          '两者都是站得住脚的选择——根据你具体工作流更看重原始速度和微调灵活性（RTX 4090），还是安静、高效、常开运行加更高内存上限（Mac Studio）来选择。',
+          '对于能放进 24 GB 的模型，RTX 4090 通常更快，许多微调工具也优先支持 NVIDIA 的 CUDA。Mac Studio 一般功耗更低，统一内存大得多（M5 Ultra 最高 512 GB）。',
+          '两者都是站得住脚的选择——根据你具体工作流更看重原始速度和微调灵活性（RTX 4090），还是通常更安静、高效、常开运行加更高内存上限（Mac Studio）来选择。',
           'RTX 4090 是上一代 GeForce 显卡。更新的 [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) 配备 32 GB 显存，[RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/) 为 24 GB。如购买新卡，请先比较两者的价格和货源再决定是否选 4090。',
         ],
       },
@@ -1607,7 +1588,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { '模型': 'gpt-oss-20b', '许可': 'Apache 2.0', '备注': 'Ollama 中 14 GB' },
           { '模型': 'Gemma 4 31B', '许可': 'Apache 2.0', '备注': '通用模型' },
           { '模型': 'MedGemma', '许可': 'Google HAI-DEF 条款', '备注': '临床使用可能需监管批准' },
-          { '模型': 'Llama 4 多模态', '许可': 'Llama 4 Community', '备注': '不授予欧盟用户' },
+          { '模型': 'Llama 4 多模态', '许可': 'Llama 4 Community', '备注': '不授予居住或总部在欧盟者' },
         ],
         content: [
           '能否把某个模型用于客户或患者业务由许可决定，请先阅读。MedGemma 适用 Google 的 [Health AI Developer Foundations 条款](https://developers.google.com/health-ai-developer-foundations/terms)，其中有禁止用途政策，且在适用情况下临床使用需要监管批准。Meta 的 [Llama 4 使用政策](https://www.llama.com/llama4/use-policy/)不向居住地或主要营业地在欧盟的个人和公司授予其多模态模型的权利。',
@@ -1636,7 +1617,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '运行本地 LLM 会自动让我的诊所符合 HIPAA 吗？',
-            a: '不会。本地托管解决了「数据去了哪里」的问题，但 HIPAA 还要求访问控制、审计日志、员工培训、违规通知程序，通常还需要正式的风险评估。请与合格的合规顾问确认你的完整义务。',
+            a: '不会。本地托管解决了「数据去了哪里」的问题，但 HIPAA 还要求访问控制、审计日志、员工培训、违规通知程序，以及书面的风险分析。请与合格的合规顾问确认你的完整义务。',
           },
           {
             q: '如果签署业务伙伴协议，我能改用云端 API 吗？',
@@ -1648,7 +1629,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '我需要将机器完全物理隔离吗？',
-            a: '完全物理隔离是最保守的做法，能彻底消除基于网络的数据泄露风险，但也会阻止合法的更新和远程访问。许多机构改用严格防火墙隔离、受监控的网络分段——正确的方式取决于你具体的风险评估。',
+            a: '完全物理隔离是最保守的做法，可切断网络外泄途径（移动存储和物理接触的风险仍在），但也会阻止合法的更新和远程访问。许多机构改用严格防火墙隔离、受监控的网络分段——正确的方式取决于你具体的风险评估。',
           },
           {
             q: '律师事务所适合用什么私有本地 LLM？',
@@ -1666,10 +1647,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           '[Apple: Mac Studio](https://www.apple.com/shop/buy-mac/mac-studio)',
           '[45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)',
+          '[45 CFR 164, Subpart C](https://www.ecfr.gov/current/title-45/part-164/subpart-C)',
           '[Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)',
           '[Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)',
           '[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)',
-          '[Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)',
+          '[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)',
           '[Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)',
           '[Llama 4](https://www.llama.com/llama4/use-policy/)',
           '[Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)',
