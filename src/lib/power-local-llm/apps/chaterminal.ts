@@ -1,15 +1,11 @@
 // Local AI App Directory — Mobile LM Server by "chaterminal" (layer: mobile / Android, on-device chat + API server)
-// Added 2026-10-26 on request (Google Play link com.chaterminal.mobilellm). Verified on 2026-10-26 against: the Google Play
-// listing (title "Mobile LM Server - Local AI", developer account "chaterminal", an individual in China; v1.1.10, updated
-// 2026-10-22, Android 7.0+, 1K+ downloads, 3.8 from 45 ratings, category Tools, "Contains ads" and "In-app purchases" labels,
-// description: LiteRT-LM and llama.cpp GGUF engines, OpenAI- and Ollama-compatible API server, optional hybrid cloud routing,
-// built-in chat; what's new: "Fixed the issue where the built-in chat of the gguf model could not use online search") and the
-// privacy policy the listing links (ledger.chaterminal.com/mobilellm/index.html, a JavaScript page, read from its bundled
-// script; "Effective: APRIL 2026"). The developer website chaterminal.com returned an AccessDenied error (HTTP 403) on
-// 2026-10-26, so it is NOT usable; the Play listing is the only working official channel. No source repository was found
-// (the GitHub project named "chaterminal" by mdgaziur is an unrelated terminal chat tool); the policy footer calls it a
-// "Mobile LLM Open Source Project" but names no repository, so the licence is recorded as closed source / unverified.
-// Not tested hands-on. Last upstream update 2026-10-22 is < 90 days old, so no stale warning.
+// Added 2026-10-26 on request (Google Play link com.chaterminal.mobilellm). Re-verified 2026-12-19 against the Google Play
+// listing (title "Mobile LM Server -LM Studio AI", developer account "Chaterminal", China; v1.1.19, updated 2026-12-14,
+// Android 8.0+, 1K+ downloads, 3.5 from 54 US reviews, "Contains ads" and "In-app purchases"; description: LiteRT-LM and
+// llama.cpp GGUF engines, OpenAI- and Ollama-compatible API server with API key, image and audio input, image generation,
+// document knowledge base, optional cloud fallback) and the linked privacy policy (effective April 2026). chaterminal.com
+// returned HTTP 403. No source code found: github.com/liz535868/mobile-LM-Server holds a README and images only, so the
+// licence is recorded as closed source. Not tested hands-on. Last upstream update < 90 days old, so no stale warning.
 
 import type { ToolRecord } from './types'
 
@@ -20,11 +16,11 @@ export const app: ToolRecord = {
   interfaces: ['mobile'],
   exposesApi: true, // seeded 2026-11-01 from the former `api-servers` category (taxonomy v2: API serving is a facet, not a category)
   locality: 'hybrid', // inference runs on the phone, but the listing advertises optional cloud offload ("hybrid AI routing"), built-in online search and ad serving
-  platforms: ['android'], // Google Play only, Android 7.0+; no iOS or desktop build found
+  platforms: ['android'], // Google Play only, Android 8.0+; no iOS or desktop build found
   worksWith: ['llama.cpp', 'LiteRT-LM', 'OpenAI-compatible clients', 'Ollama-compatible clients'],
   engine: 'builtin', // ships LiteRT-LM and llama.cpp (GGUF) per the listing
   license: 'Closed source', // no repository found; the policy footer says "Open Source Project" but links nothing
-  price: 'freemium', // free install; Play labels "Contains ads" and "In-app purchases" (US store shows items from $2.99; not converted for other locales)
+  price: 'freemium', // free install; Play labels "Contains ads" and "In-app purchases" (US store shows $3.99 per item, 2026-12-19)
   hardware: null, // no RAM/storage requirement stated; depends on the model loaded
   stars: null,
   addedDate: '2026-10-26',
@@ -35,7 +31,7 @@ export const app: ToolRecord = {
     googlePlay: 'https://play.google.com/store/apps/details?id=com.chaterminal.mobilellm',
   },
   installEffort: 'installer',
-  installEvidence: 'Google Play listing com.chaterminal.mobilellm (install button, Android 7.0+, 1K+ downloads, v1.1.10 updated 2026-10-22), read 2026-10-26',
+  installEvidence: 'Google Play listing com.chaterminal.mobilellm (install button, Android 8.0+, 1K+ downloads, v1.1.19 updated 2026-12-14), read 2026-12-19',
   tagline: {
     en: 'Android app that runs GGUF and LiteRT-LM models on the phone and serves them through an OpenAI- and Ollama-compatible API — contains ads and in-app purchases',
     de: 'Android-App, die GGUF- und LiteRT-LM-Modelle auf dem Telefon ausführt und über eine OpenAI- und Ollama-kompatible API bereitstellt — enthält Werbung und In-App-Käufe',
@@ -47,19 +43,19 @@ export const app: ToolRecord = {
     ar: 'تطبيق Android يشغّل نماذج GGUF وLiteRT-LM على الهاتف ويتيحها عبر واجهة API متوافقة مع OpenAI وOllama — يحتوي على إعلانات ومشتريات داخل التطبيق',
     ko: 'GGUF 및 LiteRT-LM 모델을 휴대폰에서 실행하고 OpenAI·Ollama 호환 API로 제공하는 Android 앱 — 광고와 인앱 구매 포함',
   },
-  // Comparison attributes (mobile-chat segment), read 2026-10-26: `offline` = the Play description says models run "completely offline"
+  // Comparison attributes (mobile-chat segment), re-read 2026-12-19: `offline` = the Play description says models run "completely offline"
   // (hybrid cloud routing and online search are optional); `modelDownloads` = the privacy policy lists a "Model Download Successful"
-  // event and the developer's Play reply mentions saving downloaded models on the device. importModels / visionInput / voice are
-  // not stated in the sources read and stay unset, never false.
-  compare: { offline: true, modelDownloads: true },
+  // event and the listing describes model downloads from Hugging Face and ModelScope. `visionInput` = the listing says "Use image
+  // and audio inputs with compatible models". importModels / voice are not set, never false.
+  compare: { offline: true, modelDownloads: true, visionInput: true },
   reviewSlug: 'chaterminal-review',
   pqReview: {
-    date: '2026-10-26',
-    version: '1.1.10',
+    date: '2026-12-19',
+    version: '1.1.19',
     versionSourceUrl: 'https://play.google.com/store/apps/details?id=com.chaterminal.mobilellm',
   },
   verdict: 'A fit for Android users who want to run GGUF models and expose a phone-hosted OpenAI-style API, and who accept ads, a closed-source build, a privacy policy that also lists ad-related data collection, and a developer website that returned an error when checked.',
-  lastVerifiedDate: '2026-10-26',
-  lastUpstreamUpdate: '2026-10-22', // Google Play "Updated on Oct 22, 2026" (v1.1.10)
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-14', // Google Play "Updated on Dec 14, 2026" (v1.1.19)
   lastUpstreamUpdateSource: 'https://play.google.com/store/apps/details?id=com.chaterminal.mobilellm',
 }

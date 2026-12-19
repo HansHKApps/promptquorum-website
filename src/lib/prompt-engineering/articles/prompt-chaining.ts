@@ -4,6 +4,7 @@
 import type { Language } from "@/lib/blog/blogContent";
 
 import type { PEArticle } from "@/lib/prompt-engineering/types";
+import { authorPerson } from "@/lib/author";
 import { keyToSlug } from "@/lib/prompt-engineering/slugs";
 import { buildOgImageObject } from "@/lib/imageObjectSchema";
 
@@ -12,9 +13,9 @@ const OG_SLUG = keyToSlug('prompt-chaining');
 export const article: Partial<Record<Language, PEArticle>> = {
     en: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-05-02',
-      last_full_refresh: '2026-11-02',
-      current_models_mentioned: ['claude-sonnet-4-6'],
+      next_refresh_due: '2027-06-19',
+      last_full_refresh: '2026-12-19',
+      current_models_mentioned: ['claude-sonnet-5-5'],
       theme: 'Techniques',
       designSkin: 'hub',
       heroImage: '/images/prompt-chaining-overview-hero-en.webp',
@@ -22,8 +23,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       intro: 'Prompt chaining turns one overloaded prompt into a short pipeline of focused model calls. This guide gives the definition, examples, a LangChain code sample and the cases where you should not chain.',
       leadAnswerBlock: '**Prompt chaining splits a complex task into a sequence of smaller prompts, where each model call takes the previous step\'s output as its input. Use it when a task breaks into fixed steps that you want to inspect, test and reuse separately.**',
       publishDate: '2026-03-26',
-      dateModified: '2026-11-06',
-      lastFactChecked: '2026-11-02 — Anthropic workflow description, Claude prompting guide, LangChain documentation and the Wu et al. and Khattab et al. papers re-checked against the primary sources',
+      dateModified: '2026-12-19',
+      lastFactChecked: '2026-12-19 — model IDs, Anthropic workflow guide, Claude prompting guide, LangChain documentation and migration guide, and the Wu et al. abstract checked against the primary sources',
       toc: [
         { label: 'Key Takeaways', anchor: 'key-takeaways' },
         { label: 'Prompt chaining splits one task into connected prompts', anchor: 'what-is' },
@@ -59,9 +60,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Prompt Chaining: Examples, LangChain Code and Patterns',
         description: 'Prompt chaining explained: what it is, worked examples, a LangChain code sample, common patterns and when a single prompt is the better choice.',
         datePublished: '2026-03-26',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-19',
         proficiencyLevel: 'Intermediate',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+        author: authorPerson(),
         publisher: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -156,6 +157,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Four common patterns for prompt chains',
           content: [
             '**Most chains reuse a few recurring shapes.** Pick the one that matches your task and adapt the steps.',
+            'A gate is a check in your code between two steps: if the output fails it, retry that step a limited number of times or stop. Subtasks that do not depend on each other can also run side by side, which Anthropic treats as a separate pattern called parallelization.',
           ],
           items: [
             'Analyze → Plan → Draft → Refine: articles, reports, strategies.',
@@ -187,6 +189,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Prompt chaining examples for common tasks',
           content: [
             '**These examples show where a chain replaces one overloaded prompt.** The first two come from Anthropic\'s description of the pattern; the review chain is the self-correction pattern from Claude\'s prompting guide.',
+            'The document question row follows the two-step example in the DAIR.AI Prompting Guide: first pull the relevant quotes, then answer from them.',
           ],
           columns: ['Use case', 'Chain steps', 'Why chain it'],
           rows: [
@@ -215,6 +218,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Chain steps': 'Extract → group → summarize',
               'Why chain it': 'Keeps each call small and checkable',
             },
+            {
+              'Use case': 'Questions about a long document',
+              'Chain steps': 'Extract quotes → answer',
+              'Why chain it': 'The answer can be checked against the quotes',
+            },
           ],
           tableFormat: true,
         },
@@ -224,8 +232,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**To chain prompts in LangChain, load a chat model with `init_chat_model`, call `invoke` once per step and pass each step\'s text into the next prompt.** The sample runs the changelog chain from above; it assumes `langchain`, your provider\'s integration package and its API key are set up.',
             'For advanced needs, LangChain points to LangGraph, its low-level orchestration framework for combining deterministic and agentic workflows (for example branching or loops). Agents are created with `create_agent`.',
+            'LangChain also documents composing steps with the `|` operator, as in `prompt | model | parser`. Older tutorials use `LLMChain`: LangChain moved these legacy chains to the separate `langchain-classic` package.',
           ],
-          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-4-6")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as bullets:\\n{notes}")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
+          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-5-5")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as \'- \' bullets:\\n{notes}")\nif not changes.lstrip().startswith("- "):  # gate: stop before a bad result spreads\n    raise ValueError("Step 1 did not return a bullet list")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
           codeLanguage: 'python',
         },
         whenToUse: {
@@ -351,7 +360,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Frequently Asked Questions',
           faqs: [
             {
-              q: 'What is prompt chaining?',
+              q: 'What is the definition of prompt chaining?',
               a: 'Prompt chaining is a technique that decomposes a task into a sequence of steps, where each LLM call processes the output of the previous one. Each step has one narrow job, and you can check or edit the result between steps.',
             },
             {
@@ -382,6 +391,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'What is a simple example of prompt chaining?',
               a: 'Anthropic\'s example: generate marketing copy in one call, then translate it into another language in a second call. Between the two calls you can check the copy before it is translated.',
             },
+            {
+              q: 'Can you still use LLMChain for prompt chaining in LangChain?',
+              a: 'Legacy chains such as `LLMChain` were moved from `langchain` to the `langchain-classic` package, so old code needs that package and new import paths. For new code, call `invoke` step by step or compose the steps with the `|` operator.',
+            },
+            {
+              q: 'Do newer reasoning models still need prompt chaining?',
+              a: 'Less often for plain reasoning. Claude\'s prompting guide says that with adaptive thinking and subagent orchestration, Claude handles most multistep reasoning internally, and that explicit chaining is still useful when you need to inspect intermediate outputs or enforce a specific pipeline structure.',
+            },
+            {
+              q: 'What is the difference between a prompt chain and an AI agent?',
+              a: 'In a chain, your code fixes the steps and their order in advance. An agent lets the model decide which step or tool comes next. Anthropic calls the first a workflow and suggests agents for open-ended problems where the steps cannot be predicted.',
+            },
           ],
         },
         relatedReading: {
@@ -406,15 +427,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Wu, Terry and Cai (2022). "AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts." CHI 2022. arXiv:2110.01691](https://arxiv.org/abs/2110.01691) — user study with 20 participants on chaining.',
             '[LangChain documentation](https://docs.langchain.com/oss/python/langchain/overview) — `init_chat_model`, `create_agent` and LangGraph.',
             '[Khattab et al. (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — programmatic prompt pipelines.',
+            '[DAIR.AI Prompting Guide, "Prompt Chaining"](https://www.promptingguide.ai/techniques/prompt_chaining) — two-step document question answering example.',
+            '[LangChain v1 migration guide](https://docs.langchain.com/oss/python/migrate/langchain-v1) — legacy chains such as `LLMChain` moved to `langchain-classic`.',
           ],
         },
       },
     },
     de: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-05-02',
-      last_full_refresh: '2026-11-02',
-      current_models_mentioned: ['claude-sonnet-4-6'],
+      next_refresh_due: '2027-06-19',
+      last_full_refresh: '2026-12-19',
+      current_models_mentioned: ['claude-sonnet-5-5'],
       theme: 'Techniques',
       designSkin: 'hub',
       heroImage: '/images/prompt-chaining-overview-hero-de.webp',
@@ -422,8 +445,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       intro: 'Prompt Chaining macht aus einem überladenen Prompt eine kurze Pipeline fokussierter Modellaufrufe. Dieser Leitfaden liefert Definition, Beispiele, ein LangChain-Codebeispiel und die Fälle, in denen Sie nicht verketten sollten.',
       leadAnswerBlock: '**Prompt Chaining zerlegt eine komplexe Aufgabe in eine Folge kleinerer Prompts, wobei jeder Modellaufruf die Ausgabe des vorherigen Schritts als Eingabe erhält. Nutzen Sie es, wenn sich die Aufgabe in feste Schritte teilen lässt, die Sie getrennt prüfen, testen und wiederverwenden möchten.**',
       publishDate: '2026-03-26',
-      dateModified: '2026-11-06',
-      lastFactChecked: '2026-11-02 — Beschreibung des Workflows bei Anthropic, Claude-Prompting-Leitfaden, LangChain-Dokumentation sowie die Arbeiten von Wu et al. und Khattab et al. anhand der Primärquellen erneut geprüft',
+      dateModified: '2026-12-19',
+      lastFactChecked: '2026-12-19 — Modell-IDs, Workflow-Leitfaden von Anthropic, Claude-Prompting-Leitfaden, LangChain-Dokumentation und Migrationsleitfaden sowie das Abstract von Wu et al. an den Primärquellen geprüft',
       toc: [
         { label: 'Zusammenfassung', anchor: 'key-takeaways' },
         { label: 'Prompt Chaining zerlegt eine Aufgabe in verbundene Prompts', anchor: 'what-is' },
@@ -459,9 +482,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Prompt Chaining: Beispiele, LangChain-Code und Muster',
         description: 'Prompt Chaining erklärt: Definition, Beispiele für Prompt-Ketten, ein LangChain-Codebeispiel, typische Muster und wann ein einzelner Prompt reicht.',
         datePublished: '2026-03-26',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-19',
         proficiencyLevel: 'Intermediate',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+        author: authorPerson(),
         publisher: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -556,6 +579,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Vier gängige Muster für Prompt-Ketten',
           content: [
             '**Die meisten Ketten greifen auf wenige wiederkehrende Formen zurück.** Wählen Sie die passende und passen Sie die Schritte an.',
+            'Ein Gate ist eine Prüfung in Ihrem Code zwischen zwei Schritten: Besteht die Ausgabe sie nicht, wiederholen Sie den Schritt begrenzt oft oder brechen ab. Voneinander unabhängige Teilaufgaben können auch parallel laufen; Anthropic führt diese Parallelisierung als eigenes Muster.',
           ],
           items: [
             'Analysieren → Planen → Entwerfen → Verfeinern: Artikel, Berichte, Strategien.',
@@ -587,6 +611,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Beispiele für Prompt Chaining bei typischen Aufgaben',
           content: [
             '**Diese Beispiele zeigen, wo eine Kette einen überladenen Prompt ersetzt.** Die ersten beiden stammen aus Anthropics Beschreibung des Musters, die Review-Kette ist das Selbstkorrektur-Muster aus dem Prompting-Leitfaden für Claude.',
+            'Die Zeile zu Fragen an Dokumente folgt dem zweistufigen Beispiel im Prompting Guide von DAIR.AI: zuerst die relevanten Zitate herausziehen, dann auf ihrer Basis antworten.',
           ],
           columns: ['Anwendungsfall', 'Schritte der Kette', 'Warum verketten'],
           rows: [
@@ -615,6 +640,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Schritte der Kette': 'Extrahieren → gruppieren → zusammenfassen',
               'Warum verketten': 'Hält jeden Aufruf klein und prüfbar',
             },
+            {
+              Anwendungsfall: 'Fragen zu einem langen Dokument',
+              'Schritte der Kette': 'Zitate extrahieren → antworten',
+              'Warum verketten': 'Die Antwort lässt sich an den Zitaten prüfen',
+            },
           ],
           tableFormat: true,
         },
@@ -624,8 +654,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Für Prompt Chaining in LangChain laden Sie ein Chat-Modell mit `init_chat_model`, rufen pro Schritt `invoke` auf und reichen den Text jedes Schritts an den nächsten Prompt weiter.** Das Beispiel führt die Changelog-Kette von oben aus; vorausgesetzt sind `langchain`, das Integrationspaket Ihres Anbieters und dessen API-Schlüssel.',
             'Für anspruchsvollere Anforderungen verweist LangChain auf LangGraph, sein Low-Level-Framework zur Orchestrierung deterministischer und agentischer Workflows (z. B. Verzweigungen oder Schleifen). Agenten erstellen Sie mit `create_agent`.',
+            'LangChain dokumentiert auch das Verbinden von Schritten mit dem Operator `|`, etwa `prompt | model | parser`. Ältere Tutorials nutzen `LLMChain`: Diese Legacy-Chains hat LangChain in das separate Paket `langchain-classic` verschoben.',
           ],
-          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-4-6")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as bullets:\\n{notes}")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
+          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-5-5")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as \'- \' bullets:\\n{notes}")\nif not changes.lstrip().startswith("- "):  # gate: stop before a bad result spreads\n    raise ValueError("Step 1 did not return a bullet list")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
           codeLanguage: 'python',
         },
         whenToUse: {
@@ -782,6 +813,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'Was ist ein einfaches Beispiel für Prompt Chaining?',
               a: 'Anthropics Beispiel: Marketingtext in einem Aufruf erzeugen und ihn in einem zweiten Aufruf in eine andere Sprache übersetzen. Zwischen beiden Aufrufen können Sie den Text prüfen, bevor er übersetzt wird.',
             },
+            {
+              q: 'Kann man LLMChain in LangChain noch für Prompt-Ketten verwenden?',
+              a: 'Legacy-Chains wie `LLMChain` wurden aus `langchain` in das Paket `langchain-classic` verschoben. Alter Code braucht daher dieses Paket und neue Importpfade. In neuem Code rufen Sie `invoke` Schritt für Schritt auf oder verbinden die Schritte mit dem Operator `|`.',
+            },
+            {
+              q: 'Brauchen neuere Reasoning-Modelle noch Prompt Chaining?',
+              a: 'Für reines Schlussfolgern seltener. Laut dem Claude-Prompting-Leitfaden erledigt Claude mit adaptivem Denken und Subagenten-Orchestrierung die meisten mehrstufigen Überlegungen intern. Explizites Verketten bleibt nützlich, wenn Sie Zwischenergebnisse prüfen oder eine feste Pipeline erzwingen müssen.',
+            },
+            {
+              q: 'Was ist der Unterschied zwischen einer Prompt-Kette und einem KI-Agenten?',
+              a: 'Bei einer Kette legt Ihr Code die Schritte und ihre Reihenfolge vorab fest. Ein Agent lässt das Modell entscheiden, welcher Schritt oder welches Werkzeug als Nächstes kommt. Anthropic nennt Ersteres einen Workflow und empfiehlt Agenten für offene Probleme, deren Schritte sich nicht vorhersagen lassen.',
+            },
           ],
         },
         relatedReading: {
@@ -806,15 +849,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Wu, Terry und Cai (2022). „AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts.“ CHI 2022. arXiv:2110.01691](https://arxiv.org/abs/2110.01691) — Nutzerstudie mit 20 Teilnehmenden zum Chaining.',
             '[LangChain-Dokumentation](https://docs.langchain.com/oss/python/langchain/overview) — `init_chat_model`, `create_agent` und LangGraph.',
             '[Khattab et al. (2023). „DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.“ arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — programmatische Prompt-Pipelines.',
+            '[DAIR.AI Prompting Guide, „Prompt Chaining“](https://www.promptingguide.ai/de/techniques/prompt_chaining) — zweistufiges Beispiel für Fragen zu einem Dokument.',
+            '[Migrationsleitfaden zu LangChain v1](https://docs.langchain.com/oss/python/migrate/langchain-v1) — Legacy-Chains wie `LLMChain` liegen jetzt in `langchain-classic`.',
           ],
         },
       },
     },
     es: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-05-02',
-      last_full_refresh: '2026-11-02',
-      current_models_mentioned: ['claude-sonnet-4-6'],
+      next_refresh_due: '2027-06-19',
+      last_full_refresh: '2026-12-19',
+      current_models_mentioned: ['claude-sonnet-5-5'],
       theme: 'Techniques',
       designSkin: 'hub',
       heroImage: '/images/prompt-chaining-overview-hero-es.webp',
@@ -822,8 +867,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       intro: 'El encadenamiento de prompts convierte un prompt sobrecargado en una canalización corta de llamadas al modelo. Esta guía incluye la definición, ejemplos, un código con LangChain y los casos en los que no conviene encadenar.',
       leadAnswerBlock: '**El encadenamiento de prompts (prompt chaining) divide una tarea compleja en una secuencia de prompts más pequeños, donde cada llamada al modelo recibe como entrada la salida del paso anterior. Úsalo cuando la tarea se pueda dividir en pasos fijos que quieras revisar, probar y reutilizar por separado.**',
       publishDate: '2026-03-26',
-      dateModified: '2026-11-06',
-      lastFactChecked: '2026-11-02 — descripción del flujo en Anthropic, guía de prompting de Claude, documentación de LangChain y los trabajos de Wu et al. y Khattab et al. comprobados de nuevo en las fuentes primarias',
+      dateModified: '2026-12-19',
+      lastFactChecked: '2026-12-19 — ID de modelos, guía de flujos de Anthropic, guía de prompting de Claude, documentación y guía de migración de LangChain y resumen de Wu et al. comprobados en las fuentes primarias',
       toc: [
         { label: 'Puntos clave', anchor: 'key-takeaways' },
         { label: 'El encadenamiento divide una tarea en prompts conectados', anchor: 'what-is' },
@@ -859,9 +904,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Encadenamiento de prompts: ejemplos y código LangChain',
         description: 'Encadenamiento de prompts explicado: qué es, ejemplos de cadenas, un código de ejemplo con LangChain, patrones habituales y cuándo basta un solo prompt.',
         datePublished: '2026-03-26',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-19',
         proficiencyLevel: 'Intermediate',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+        author: authorPerson(),
         publisher: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -956,6 +1001,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Cuatro patrones habituales de las cadenas de prompts',
           content: [
             '**La mayoría de las cadenas reutilizan unas pocas formas recurrentes.** Elige la que encaje con tu tarea y adapta los pasos.',
+            'Una compuerta (gate) es una comprobación en tu código entre dos pasos: si la salida no la supera, repite ese paso un número limitado de veces o detén la cadena. Las subtareas que no dependen entre sí también pueden ejecutarse en paralelo; Anthropic trata esa paralelización como un patrón aparte.',
           ],
           items: [
             'Analizar → Planificar → Redactar → Refinar: artículos, informes, estrategias.',
@@ -987,6 +1033,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Ejemplos de encadenamiento de prompts para tareas comunes',
           content: [
             '**Estos ejemplos muestran dónde una cadena sustituye a un prompt sobrecargado.** Los dos primeros proceden de la descripción del patrón de Anthropic; la cadena de revisión es el patrón de autocorrección de la guía de prompting de Claude.',
+            'La fila sobre preguntas a un documento sigue el ejemplo de dos pasos de la Prompting Guide de DAIR.AI: primero extraer las citas relevantes y después responder a partir de ellas.',
           ],
           columns: ['Caso de uso', 'Pasos de la cadena', 'Por qué encadenar'],
           rows: [
@@ -1015,6 +1062,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Pasos de la cadena': 'Extraer → agrupar → resumir',
               'Por qué encadenar': 'Mantiene cada llamada pequeña y verificable',
             },
+            {
+              'Caso de uso': 'Preguntas sobre un documento largo',
+              'Pasos de la cadena': 'Extraer citas → responder',
+              'Por qué encadenar': 'La respuesta se puede contrastar con las citas',
+            },
           ],
           tableFormat: true,
         },
@@ -1024,8 +1076,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Para encadenar prompts en LangChain, carga un modelo de chat con `init_chat_model`, llama a `invoke` en cada paso y pasa el texto de cada paso al siguiente prompt.** El ejemplo ejecuta la cadena del registro de cambios anterior; supone que tienes instalados `langchain`, el paquete de integración de tu proveedor y su clave de API.',
             'Para necesidades avanzadas, LangChain remite a LangGraph, su framework de orquestación de bajo nivel para combinar flujos deterministas y de agentes (por ejemplo, ramas o bucles). Los agentes se crean con `create_agent`.',
+            'LangChain también documenta cómo encadenar pasos con el operador `|`, por ejemplo `prompt | model | parser`. Los tutoriales antiguos usan `LLMChain`: LangChain trasladó esas cadenas heredadas al paquete aparte `langchain-classic`.',
           ],
-          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-4-6")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as bullets:\\n{notes}")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
+          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-5-5")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as \'- \' bullets:\\n{notes}")\nif not changes.lstrip().startswith("- "):  # gate: stop before a bad result spreads\n    raise ValueError("Step 1 did not return a bullet list")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
           codeLanguage: 'python',
         },
         whenToUse: {
@@ -1151,7 +1204,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Preguntas frecuentes',
           faqs: [
             {
-              q: '¿Qué es el encadenamiento de prompts?',
+              q: '¿Qué es el prompt chaining y cuál es su significado?',
               a: 'El encadenamiento de prompts es una técnica que descompone una tarea en una secuencia de pasos, donde cada llamada al LLM procesa la salida de la anterior. Cada paso tiene una tarea concreta y puedes revisar o editar el resultado entre pasos.',
             },
             {
@@ -1182,6 +1235,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: '¿Cuál es un ejemplo sencillo de encadenamiento de prompts?',
               a: 'El ejemplo de Anthropic: generar texto de marketing en una llamada y traducirlo a otro idioma en una segunda llamada. Entre las dos llamadas puedes revisar el texto antes de traducirlo.',
             },
+            {
+              q: '¿Se puede seguir usando LLMChain para encadenar prompts en LangChain?',
+              a: 'Las cadenas heredadas como `LLMChain` pasaron de `langchain` al paquete `langchain-classic`, así que el código antiguo necesita ese paquete y nuevas rutas de importación. En código nuevo, llama a `invoke` paso a paso o une los pasos con el operador `|`.',
+            },
+            {
+              q: '¿Los modelos de razonamiento más nuevos todavía necesitan encadenar prompts?',
+              a: 'Para razonar, menos a menudo. Según la guía de prompting de Claude, con el pensamiento adaptativo y la orquestación de subagentes Claude resuelve internamente la mayor parte del razonamiento de varios pasos, y el encadenamiento explícito sigue siendo útil cuando necesitas revisar salidas intermedias o imponer una estructura concreta.',
+            },
+            {
+              q: '¿En qué se diferencia una cadena de prompts de un agente de IA?',
+              a: 'En una cadena, tu código fija de antemano los pasos y su orden. Un agente deja que el modelo decida qué paso o herramienta viene después. Anthropic llama flujo de trabajo a lo primero y propone agentes para problemas abiertos cuyos pasos no se pueden prever.',
+            },
           ],
         },
         relatedReading: {
@@ -1206,15 +1271,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Wu, Terry y Cai (2022). «AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts.» CHI 2022. arXiv:2110.01691](https://arxiv.org/abs/2110.01691) — estudio con 20 participantes sobre el encadenamiento.',
             '[Documentación de LangChain](https://docs.langchain.com/oss/python/langchain/overview) — `init_chat_model`, `create_agent` y LangGraph.',
             '[Khattab et al. (2023). «DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.» arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — canalizaciones de prompts programáticas.',
+            '[DAIR.AI Prompting Guide, «Prompt Chaining»](https://www.promptingguide.ai/techniques/prompt_chaining) — ejemplo de dos pasos para preguntas sobre un documento (en inglés).',
+            '[Guía de migración a LangChain v1](https://docs.langchain.com/oss/python/migrate/langchain-v1) — las cadenas heredadas como `LLMChain` están ahora en `langchain-classic`.',
           ],
         },
       },
     },
     ar: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-05-02',
-      last_full_refresh: '2026-11-02',
-      current_models_mentioned: ['claude-sonnet-4-6'],
+      next_refresh_due: '2027-06-19',
+      last_full_refresh: '2026-12-19',
+      current_models_mentioned: ['claude-sonnet-5-5'],
       theme: 'Techniques',
       designSkin: 'hub',
       heroImage: '/images/prompt-chaining-overview-hero-ar.webp',
@@ -1222,8 +1289,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       intro: 'يحوّل ربط البرومبتات برومبتًا واحدًا مثقلًا إلى خط معالجة قصير من استدعاءات مركّزة للنموذج. يقدّم هذا الدليل التعريف والأمثلة وكود LangChain والحالات التي لا يناسبها الربط.',
       leadAnswerBlock: '**يقسّم ربط البرومبتات (Prompt Chaining) المهمة المعقدة إلى سلسلة من البرومبتات الأصغر، ويتلقى كل استدعاء للنموذج مخرجات الخطوة السابقة مدخلًا له. استخدمه عندما تنقسم المهمة إلى خطوات ثابتة تريد فحصها واختبارها وإعادة استخدامها كلًّا على حدة.**',
       publishDate: '2026-03-26',
-      dateModified: '2026-11-06',
-      lastFactChecked: '2026-11-02 — أُعيد التحقق من وصف Anthropic لسير العمل ودليل Claude للبرومبتات ووثائق LangChain وورقتَي Wu وآخرين وKhattab وآخرين في المصادر الأولية',
+      dateModified: '2026-12-19',
+      lastFactChecked: '2026-12-19 — تم التحقق من معرّفات النماذج ودليل Anthropic لسير العمل ودليل Claude للبرومبتات ووثائق LangChain ودليل الترحيل وملخص ورقة Wu وآخرين من المصادر الأولية',
       toc: [
         { label: 'النقاط الرئيسية', anchor: 'key-takeaways' },
         { label: 'يقسّم ربط البرومبتات المهمة إلى برومبتات مترابطة', anchor: 'what-is' },
@@ -1259,9 +1326,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'ربط البرومبتات: أمثلة وكود LangChain وأنماط',
         description: 'شرح ربط البرومبتات (Prompt Chaining): تعريفه وأمثلة عملية وكود LangChain وأنماط شائعة، ومتى يكفي برومبت واحد بدلًا من سلسلة.',
         datePublished: '2026-03-26',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-19',
         proficiencyLevel: 'Intermediate',
-        author: { '@type': 'Organization', name: 'PromptQuorum' },
+        author: authorPerson(),
         publisher: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -1327,6 +1394,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**يفكّك ربط البرومبتات المهمة إلى سلسلة خطوات، يعالج فيها كل استدعاء للنموذج اللغوي مخرجات الاستدعاء السابق.** بدلًا من طلب كل شيء دفعة واحدة، تنفّذ خطوات مثل التحليل والتخطيط والصياغة والمراجعة، ولكل خطوة مسؤولية محددة.',
             'لكل خطوة مدخل محدد وصيغة مخرجات محددة وعمل واحد. وبين الخطوات يمكن لشيفرتك التحقق من المخرجات أو تعديلها، فتعمل السلسلة كخط معالجة قابل للاختبار لا كمحادثة تأمل أن تنتهي جيدًا.',
           ],
+          image: '/images/prompt-chaining-basic-flow-ar.svg',
+          imageCaption: 'مخطط لسلسلة برومبتات: يمرر كل استدعاء للنموذج مخرجاته إلى التالي.',
         },
         benefits: {
           id: 'why-it-matters',
@@ -1346,6 +1415,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'أربعة أنماط شائعة لسلاسل البرومبتات',
           content: [
             '**تعيد معظم السلاسل استخدام أشكال قليلة متكررة.** اختر الشكل المناسب لمهمتك وعدّل الخطوات.',
+            'البوابة (gate) فحص في الكود بين خطوتين: إذا لم تجتزه المخرجات فأعد الخطوة عددًا محدودًا من المرات أو أوقف السلسلة. ويمكن أيضًا تشغيل المهام الفرعية المستقلة بالتوازي، وتعدّ Anthropic هذا التوازي نمطًا منفصلًا.',
           ],
           items: [
             'تحليل ← تخطيط ← صياغة ← تحسين: المقالات والتقارير والاستراتيجيات.',
@@ -1353,6 +1423,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'تصنيف ← توجيه ← توليد: فرز المدخلات ثم إرسال كل منها إلى برومبت متخصص.',
             'مسودة ← مراجعة ← تحسين: تصحيح ذاتي متكرر للنصوص أو الشيفرة أو التصاميم.',
           ],
+          image: '/images/prompt-chaining-patterns-ar.svg',
+          imageCaption: 'أنماط شائعة: تسلسلي ومتفرع ومتوازٍ.',
         },
         example: {
           id: 'example',
@@ -1367,12 +1439,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**الخطوة 3، الكتابة:** «اعتمادًا على القائمة المصنّفة، اكتب رسالة بريد قصيرة لسجل التغييرات بمقدمة و3 إلى 6 نقاط. ركّز على الفوائد لا على التفاصيل الداخلية.»',
             'أصبح كل برومبت أبسط وقابلًا للاختبار منفردًا وصالحًا لإعادة الاستخدام في سير عمل أخرى.',
           ],
+          image: '/images/prompt-chaining-example-ar.svg',
+          imageCaption: 'مثال: استخراج التغييرات ثم تصنيفها ثم كتابة سجل التغييرات.',
         },
         examples: {
           id: 'examples',
           title: 'أمثلة على ربط البرومبتات لمهام شائعة',
           content: [
             '**توضح هذه الأمثلة أين تحل السلسلة محل برومبت مثقل.** المثالان الأولان من وصف Anthropic للنمط، وسلسلة المراجعة هي نمط التصحيح الذاتي في دليل Claude للبرومبتات.',
+            'يتبع صف أسئلة المستندات المثال ذا الخطوتين في Prompting Guide من DAIR.AI: استخرج أولًا الاقتباسات ذات الصلة، ثم أجب اعتمادًا عليها.',
           ],
           columns: ['حالة الاستخدام', 'خطوات السلسلة', 'سبب الربط'],
           rows: [
@@ -1393,6 +1468,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'خطوات السلسلة': 'استخراج ← تجميع ← تلخيص',
               'سبب الربط': 'يبقي كل استدعاء صغيرًا وقابلًا للفحص',
             },
+            {
+              'حالة الاستخدام': 'أسئلة حول مستند طويل',
+              'خطوات السلسلة': 'استخراج الاقتباسات → الإجابة',
+              'سبب الربط': 'يمكن مطابقة الإجابة مع الاقتباسات',
+            },
           ],
           tableFormat: true,
         },
@@ -1402,8 +1482,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**لربط البرومبتات في LangChain، حمّل نموذج محادثة بـ `init_chat_model` واستدعِ `invoke` في كل خطوة ومرّر نص كل خطوة إلى البرومبت التالي.** ينفّذ المثال سلسلة سجل التغييرات أعلاه، ويفترض أنك أعددت `langchain` وحزمة التكامل الخاصة بمزوّدك ومفتاح API.',
             'وللاحتياجات المتقدمة يشير LangChain إلى LangGraph، وهو إطاره منخفض المستوى للتنسيق بين سير العمل الحتمية وسير عمل الوكلاء (مثل التفرع أو الحلقات). تُنشأ الوكلاء بـ `create_agent`.',
+            'توثّق LangChain أيضًا تركيب الخطوات بالمعامل `|` كما في `prompt | model | parser`. وتستخدم الشروحات القديمة `LLMChain`، وقد نقلت LangChain هذه السلاسل القديمة إلى الحزمة المنفصلة `langchain-classic`.',
           ],
-          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-4-6")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as bullets:\\n{notes}")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
+          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-5-5")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as \'- \' bullets:\\n{notes}")\nif not changes.lstrip().startswith("- "):  # gate: stop before a bad result spreads\n    raise ValueError("Step 1 did not return a bullet list")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
           codeLanguage: 'python',
         },
         whenToUse: {
@@ -1560,6 +1641,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'ما مثال بسيط على ربط البرومبتات؟',
               a: 'مثال Anthropic: توليد نص تسويقي في استدعاء ثم ترجمته إلى لغة أخرى في استدعاء ثانٍ. وبين الاستدعاءين يمكنك فحص النص قبل ترجمته.',
             },
+            {
+              q: 'هل ما زال يمكن استخدام LLMChain لربط البرومبتات في LangChain؟',
+              a: 'نُقلت السلاسل القديمة مثل `LLMChain` من `langchain` إلى حزمة `langchain-classic`، لذا يحتاج الكود القديم إلى هذه الحزمة وإلى مسارات استيراد جديدة. في الكود الجديد استدعِ `invoke` خطوة بخطوة أو اربط الخطوات بالمعامل `|`.',
+            },
+            {
+              q: 'هل ما زالت نماذج الاستدلال الأحدث تحتاج إلى ربط البرومبتات؟',
+              a: 'أقل من ذي قبل في الاستدلال وحده. يذكر دليل Claude للبرومبتات أن Claude، بفضل التفكير التكيّفي وتنسيق الوكلاء الفرعيين، يتولى معظم الاستدلال متعدد الخطوات داخليًا، وأن الربط الصريح يبقى مفيدًا عندما تحتاج إلى فحص المخرجات الوسيطة أو فرض بنية محددة لخط المعالجة.',
+            },
+            {
+              q: 'ما الفرق بين سلسلة البرومبتات ووكيل الذكاء الاصطناعي؟',
+              a: 'في السلسلة يحدد الكود الخطوات وترتيبها مسبقًا. أما الوكيل فيترك للنموذج أن يقرر الخطوة أو الأداة التالية. تسمّي Anthropic الأولى سير عمل، وتقترح الوكلاء للمسائل المفتوحة التي لا يمكن توقع خطواتها.',
+            },
           ],
         },
         relatedReading: {
@@ -1584,15 +1677,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Wu وTerry وCai (2022). «AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts.» CHI 2022، arXiv:2110.01691](https://arxiv.org/abs/2110.01691) — دراسة مستخدمين شملت 20 مشاركًا عن الربط.',
             '[وثائق LangChain](https://docs.langchain.com/oss/python/langchain/overview) — ‏`init_chat_model` و`create_agent` وLangGraph.',
             '[Khattab وآخرون (2023). «DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.» arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — خطوط معالجة برومبتات برمجية.',
+            '[DAIR.AI Prompting Guide, "Prompt Chaining"](https://www.promptingguide.ai/techniques/prompt_chaining) — مثال من خطوتين للإجابة عن أسئلة حول مستند (بالإنجليزية).',
+            '[دليل الترحيل إلى LangChain v1](https://docs.langchain.com/oss/python/migrate/langchain-v1) — السلاسل القديمة مثل `LLMChain` أصبحت في `langchain-classic`.',
           ],
         },
       },
     },
     pt: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-05-02',
-      last_full_refresh: '2026-11-02',
-      current_models_mentioned: ['claude-sonnet-4-6'],
+      next_refresh_due: '2027-06-19',
+      last_full_refresh: '2026-12-19',
+      current_models_mentioned: ['claude-sonnet-5-5'],
       theme: 'Techniques',
       designSkin: 'hub',
       heroImage: '/images/prompt-chaining-overview-hero-pt.webp',
@@ -1600,8 +1695,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       intro: 'O encadeamento de prompts transforma um prompt sobrecarregado em um pipeline curto de chamadas focadas ao modelo. Este guia traz a definição, exemplos, um código com LangChain e os casos em que você não deve encadear.',
       leadAnswerBlock: '**O encadeamento de prompts (prompt chaining) divide uma tarefa complexa em uma sequência de prompts menores, em que cada chamada ao modelo recebe como entrada a saída da etapa anterior. Use quando a tarefa se divide em etapas fixas que você quer inspecionar, testar e reutilizar separadamente.**',
       publishDate: '2026-03-26',
-      dateModified: '2026-11-06',
-      lastFactChecked: '2026-11-02 — descrição do fluxo na Anthropic, guia de prompting do Claude, documentação do LangChain e os trabalhos de Wu et al. e Khattab et al. conferidos novamente nas fontes primárias',
+      dateModified: '2026-12-19',
+      lastFactChecked: '2026-12-19 — IDs de modelos, guia de fluxos da Anthropic, guia de prompting do Claude, documentação e guia de migração do LangChain e resumo de Wu et al. conferidos nas fontes primárias',
       toc: [
         { label: 'Pontos principais', anchor: 'key-takeaways' },
         { label: 'O encadeamento divide uma tarefa em prompts conectados', anchor: 'what-is' },
@@ -1637,9 +1732,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Encadeamento de prompts: exemplos e código LangChain',
         description: 'Encadeamento de prompts explicado: o que é, exemplos de cadeias, um código de exemplo com LangChain, padrões comuns e quando um único prompt basta.',
         datePublished: '2026-03-26',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-19',
         proficiencyLevel: 'Intermediate',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+        author: authorPerson(),
         publisher: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -1713,6 +1808,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**O encadeamento de prompts decompõe uma tarefa em uma sequência de etapas, em que cada chamada ao LLM processa a saída da anterior.** Em vez de pedir tudo de uma vez, você executa etapas como analisar, planejar, redigir e revisar, cada uma com uma responsabilidade estreita.',
             'Cada etapa tem uma entrada definida, um formato de saída definido e uma única função. Entre as etapas, seu código pode validar ou editar a saída, e a cadeia se comporta como um pipeline que você pode testar, não como um chat do qual você espera um bom resultado.',
           ],
+          image: '/images/prompt-chaining-basic-flow-pt.svg',
+          imageCaption: 'Diagrama de uma cadeia de prompts: cada chamada ao modelo passa sua saída para a próxima.',
         },
         benefits: {
           id: 'why-it-matters',
@@ -1732,6 +1829,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Quatro padrões comuns de cadeias de prompts',
           content: [
             '**A maioria das cadeias reutiliza algumas formas recorrentes.** Escolha a que combina com a sua tarefa e adapte as etapas.',
+            'Um gate é uma verificação no seu código entre duas etapas: se a saída não passar, repita a etapa um número limitado de vezes ou interrompa a cadeia. Subtarefas independentes também podem rodar em paralelo; a Anthropic trata essa paralelização como um padrão à parte.',
           ],
           items: [
             'Analisar → Planejar → Redigir → Refinar: artigos, relatórios, estratégias.',
@@ -1739,6 +1837,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Classificar → Direcionar → Gerar: triar entradas e enviar cada uma a um prompt especializado.',
             'Rascunho → Revisão → Refinamento: autocorreção iterativa de textos, código ou designs.',
           ],
+          image: '/images/prompt-chaining-patterns-pt.svg',
+          imageCaption: 'Padrões comuns: sequencial, ramificado e paralelo.',
         },
         example: {
           id: 'example',
@@ -1753,12 +1853,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Etapa 3, redigir:** «Com a lista rotulada, escreva um e-mail curto de changelog com introdução e 3 a 6 tópicos. Foque nos benefícios, não em detalhes internos.»',
             'Agora cada prompt é mais simples, testável isoladamente e reutilizável em outros fluxos.',
           ],
+          image: '/images/prompt-chaining-example-pt.svg',
+          imageCaption: 'Exemplo: extrair mudanças, classificá-las e depois escrever o changelog.',
         },
         examples: {
           id: 'examples',
           title: 'Exemplos de encadeamento de prompts para tarefas comuns',
           content: [
             '**Estes exemplos mostram onde uma cadeia substitui um prompt sobrecarregado.** Os dois primeiros vêm da descrição do padrão pela Anthropic; a cadeia de revisão é o padrão de autocorreção do guia de prompting do Claude.',
+            'A linha sobre perguntas a um documento segue o exemplo de duas etapas do Prompting Guide da DAIR.AI: primeiro extrair as citações relevantes e depois responder com base nelas.',
           ],
           columns: ['Caso de uso', 'Etapas da cadeia', 'Por que encadear'],
           rows: [
@@ -1787,6 +1890,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Etapas da cadeia': 'Extrair → agrupar → resumir',
               'Por que encadear': 'Mantém cada chamada pequena e verificável',
             },
+            {
+              'Caso de uso': 'Perguntas sobre um documento longo',
+              'Etapas da cadeia': 'Extrair citações → responder',
+              'Por que encadear': 'A resposta pode ser conferida com as citações',
+            },
           ],
           tableFormat: true,
         },
@@ -1796,8 +1904,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Para encadear prompts no LangChain, carregue um modelo de chat com `init_chat_model`, chame `invoke` a cada etapa e passe o texto de cada etapa ao prompt seguinte.** O exemplo executa a cadeia de changelog acima; ele pressupõe que `langchain`, o pacote de integração do seu provedor e a chave de API estejam configurados.',
             'Para necessidades avançadas, o LangChain indica o LangGraph, seu framework de orquestração de baixo nível para combinar fluxos determinísticos e de agentes (por exemplo, ramificações ou laços). Os agentes são criados com `create_agent`.',
+            'O LangChain também documenta a composição de etapas com o operador `|`, como em `prompt | model | parser`. Tutoriais antigos usam `LLMChain`: o LangChain moveu essas cadeias legadas para o pacote separado `langchain-classic`.',
           ],
-          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-4-6")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as bullets:\\n{notes}")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
+          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-5-5")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as \'- \' bullets:\\n{notes}")\nif not changes.lstrip().startswith("- "):  # gate: stop before a bad result spreads\n    raise ValueError("Step 1 did not return a bullet list")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
           codeLanguage: 'python',
         },
         whenToUse: {
@@ -1954,6 +2063,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'Qual é um exemplo simples de encadeamento de prompts?',
               a: 'O exemplo da Anthropic: gerar um texto de marketing em uma chamada e traduzi-lo para outro idioma em uma segunda chamada. Entre as duas chamadas, você pode conferir o texto antes da tradução.',
             },
+            {
+              q: 'Ainda dá para usar LLMChain para encadear prompts no LangChain?',
+              a: 'Cadeias legadas como `LLMChain` saíram de `langchain` para o pacote `langchain-classic`, então código antigo precisa desse pacote e de novos caminhos de importação. Em código novo, chame `invoke` etapa por etapa ou una as etapas com o operador `|`.',
+            },
+            {
+              q: 'Modelos de raciocínio mais novos ainda precisam de encadeamento de prompts?',
+              a: 'Para raciocínio puro, com menos frequência. Segundo o guia de prompting do Claude, com pensamento adaptativo e orquestração de subagentes o Claude resolve internamente a maior parte do raciocínio em várias etapas, e o encadeamento explícito continua útil quando você precisa inspecionar saídas intermediárias ou impor uma estrutura específica.',
+            },
+            {
+              q: 'Qual é a diferença entre uma cadeia de prompts e um agente de IA?',
+              a: 'Em uma cadeia, seu código define de antemão as etapas e a ordem. Um agente deixa o modelo decidir qual etapa ou ferramenta vem a seguir. A Anthropic chama o primeiro de workflow e sugere agentes para problemas abertos cujas etapas não podem ser previstas.',
+            },
           ],
         },
         relatedReading: {
@@ -1978,15 +2099,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Wu, Terry e Cai (2022). «AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts.» CHI 2022. arXiv:2110.01691](https://arxiv.org/abs/2110.01691) — estudo com 20 participantes sobre encadeamento.',
             '[Documentação do LangChain](https://docs.langchain.com/oss/python/langchain/overview) — `init_chat_model`, `create_agent` e LangGraph.',
             '[Khattab et al. (2023). «DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.» arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — pipelines de prompts programáticos.',
+            '[DAIR.AI Prompting Guide, "Prompt Chaining"](https://www.promptingguide.ai/techniques/prompt_chaining) — exemplo de duas etapas para perguntas sobre um documento (em inglês).',
+            '[Guia de migração para o LangChain v1](https://docs.langchain.com/oss/python/migrate/langchain-v1) — cadeias legadas como `LLMChain` agora ficam em `langchain-classic`.',
           ],
         },
       },
     },
     fr: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-05-02',
-      last_full_refresh: '2026-11-02',
-      current_models_mentioned: ['claude-sonnet-4-6'],
+      next_refresh_due: '2027-06-19',
+      last_full_refresh: '2026-12-19',
+      current_models_mentioned: ['claude-sonnet-5-5'],
       theme: 'Techniques',
       designSkin: 'hub',
       heroImage: '/images/prompt-chaining-overview-hero-fr.webp',
@@ -1994,8 +2117,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       intro: 'Le chaînage de prompts transforme un prompt surchargé en un court pipeline d\'appels ciblés au modèle. Ce guide donne la définition, des exemples, un code LangChain et les cas où il vaut mieux ne pas chaîner.',
       leadAnswerBlock: '**Le chaînage de prompts (prompt chaining) découpe une tâche complexe en une suite de prompts plus petits, où chaque appel au modèle reçoit en entrée la sortie de l\'étape précédente. Utilisez-le quand la tâche se divise en étapes fixes que vous voulez inspecter, tester et réutiliser séparément.**',
       publishDate: '2026-03-26',
-      dateModified: '2026-11-06',
-      lastFactChecked: '2026-11-02 — description du workflow chez Anthropic, guide de prompting de Claude, documentation LangChain et travaux de Wu et al. et Khattab et al. revérifiés dans les sources primaires',
+      dateModified: '2026-12-19',
+      lastFactChecked: '2026-12-19 — identifiants de modèles, guide des workflows d\'Anthropic, guide de prompting de Claude, documentation et guide de migration LangChain et résumé de Wu et al. vérifiés dans les sources primaires',
       toc: [
         { label: 'Points clés', anchor: 'key-takeaways' },
         { label: 'Le chaînage découpe une tâche en prompts reliés', anchor: 'what-is' },
@@ -2031,9 +2154,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Chaînage de prompts : exemples et code LangChain',
         description: 'Chaînage de prompts expliqué : définition, exemples de chaînes, exemple de code LangChain, schémas courants et cas où un seul prompt suffit.',
         datePublished: '2026-03-26',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-19',
         proficiencyLevel: 'Intermediate',
-        author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+        author: authorPerson(),
         publisher: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -2128,6 +2251,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Quatre schémas courants pour les chaînes de prompts',
           content: [
             '**La plupart des chaînes reprennent quelques formes récurrentes.** Choisissez celle qui correspond à votre tâche et adaptez les étapes.',
+            'Un « gate » est un contrôle dans votre code entre deux étapes : si la sortie échoue, relancez l\'étape un nombre limité de fois ou arrêtez la chaîne. Des sous-tâches indépendantes peuvent aussi s\'exécuter en parallèle ; Anthropic traite cette parallélisation comme un schéma distinct.',
           ],
           items: [
             'Analyser → Planifier → Rédiger → Affiner : articles, rapports, stratégies.',
@@ -2159,6 +2283,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Exemples de chaînage de prompts pour des tâches courantes',
           content: [
             '**Ces exemples montrent où une chaîne remplace un prompt surchargé.** Les deux premiers viennent de la description du schéma par Anthropic ; la chaîne de relecture est le schéma d\'autocorrection du guide de prompting de Claude.',
+            'La ligne sur les questions à un document reprend l\'exemple en deux étapes du Prompting Guide de DAIR.AI : extraire d\'abord les citations utiles, puis répondre à partir d\'elles.',
           ],
           columns: ['Cas d\'usage', 'Étapes de la chaîne', 'Pourquoi chaîner'],
           rows: [
@@ -2187,6 +2312,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
               'Étapes de la chaîne': 'Extraire → grouper → résumer',
               'Pourquoi chaîner': 'Garde chaque appel court et vérifiable',
             },
+            {
+              'Cas d\'usage': 'Questions sur un long document',
+              'Étapes de la chaîne': 'Extraire des citations → répondre',
+              'Pourquoi chaîner': 'La réponse se vérifie face aux citations',
+            },
           ],
           tableFormat: true,
         },
@@ -2196,8 +2326,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**Pour chaîner des prompts dans LangChain, chargez un modèle de chat avec `init_chat_model`, appelez `invoke` à chaque étape et transmettez le texte de chaque étape au prompt suivant.** L\'exemple exécute la chaîne du journal des modifications ci-dessus ; il suppose que `langchain`, le paquet d\'intégration de votre fournisseur et sa clé d\'API sont en place.',
             'Pour les besoins avancés, LangChain renvoie vers LangGraph, son framework d\'orchestration bas niveau pour combiner workflows déterministes et agentiques (par exemple branches ou boucles). Les agents se créent avec `create_agent`.',
+            'LangChain documente aussi la composition des étapes avec l\'opérateur `|`, par exemple `prompt | model | parser`. Les anciens tutoriels utilisent `LLMChain` : LangChain a déplacé ces anciennes chaînes dans le paquet séparé `langchain-classic`.',
           ],
-          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-4-6")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as bullets:\\n{notes}")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
+          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-5-5")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as \'- \' bullets:\\n{notes}")\nif not changes.lstrip().startswith("- "):  # gate: stop before a bad result spreads\n    raise ValueError("Step 1 did not return a bullet list")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
           codeLanguage: 'python',
         },
         whenToUse: {
@@ -2354,6 +2485,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'Quel est un exemple simple de chaînage de prompts ?',
               a: 'L\'exemple d\'Anthropic : générer un texte marketing dans un premier appel, puis le traduire dans une autre langue dans un second appel. Entre les deux, vous pouvez vérifier le texte avant sa traduction.',
             },
+            {
+              q: 'Peut-on encore utiliser LLMChain pour chaîner des prompts dans LangChain ?',
+              a: 'Les anciennes chaînes comme `LLMChain` sont passées de `langchain` au paquet `langchain-classic` : l\'ancien code demande ce paquet et de nouveaux imports. Pour du nouveau code, appelez `invoke` étape par étape ou reliez les étapes avec l\'opérateur `|`.',
+            },
+            {
+              q: 'Les modèles de raisonnement récents ont-ils encore besoin du chaînage de prompts ?',
+              a: 'Moins souvent pour le raisonnement seul. Selon le guide de prompting de Claude, avec la réflexion adaptative et l\'orchestration de sous-agents, Claude gère en interne l\'essentiel du raisonnement en plusieurs étapes, et le chaînage explicite reste utile pour inspecter les sorties intermédiaires ou imposer une structure précise.',
+            },
+            {
+              q: 'Quelle différence entre une chaîne de prompts et un agent IA ?',
+              a: 'Dans une chaîne, votre code fixe à l\'avance les étapes et leur ordre. Un agent laisse le modèle choisir l\'étape ou l\'outil suivant. Anthropic appelle le premier un workflow et propose les agents pour des problèmes ouverts dont les étapes sont imprévisibles.',
+            },
           ],
         },
         relatedReading: {
@@ -2378,15 +2521,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Wu, Terry et Cai (2022). « AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts. » CHI 2022. arXiv:2110.01691](https://arxiv.org/abs/2110.01691) — étude utilisateurs avec 20 participants sur le chaînage.',
             '[Documentation LangChain](https://docs.langchain.com/oss/python/langchain/overview) — `init_chat_model`, `create_agent` et LangGraph.',
             '[Khattab et al. (2023). « DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines. » arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — pipelines de prompts programmatiques.',
+            '[DAIR.AI Prompting Guide, « Prompt Chaining »](https://www.promptingguide.ai/techniques/prompt_chaining) — exemple en deux étapes de questions sur un document (en anglais).',
+            '[Guide de migration vers LangChain v1](https://docs.langchain.com/oss/python/migrate/langchain-v1) — les anciennes chaînes comme `LLMChain` se trouvent désormais dans `langchain-classic`.',
           ],
         },
       },
     },
     ja: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-05-02',
-      last_full_refresh: '2026-11-02',
-      current_models_mentioned: ['claude-sonnet-4-6'],
+      next_refresh_due: '2027-06-19',
+      last_full_refresh: '2026-12-19',
+      current_models_mentioned: ['claude-sonnet-5-5'],
       theme: 'Techniques',
       designSkin: 'hub',
       heroImage: '/images/prompt-chaining-overview-hero-ja.webp',
@@ -2394,8 +2539,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       intro: 'プロンプトチェーンは、詰め込みすぎた1つのプロンプトを、役割の絞られた短い呼び出しの連なりに変える手法です。このガイドでは定義、例、LangChainのコード例、チェーンにしない方がよい場面を説明します。',
       leadAnswerBlock: '**プロンプトチェーンとは、複雑なタスクを小さなプロンプトの連なりに分け、各モデル呼び出しが前のステップの出力を入力として受け取る手法です。タスクを固定のステップに分けられ、それぞれを確認・テスト・再利用したいときに使います。**',
       publishDate: '2026-03-26',
-      dateModified: '2026-11-06',
-      lastFactChecked: '2026-11-02 — Anthropicのワークフロー説明、Claudeのプロンプトガイド、LangChainのドキュメント、Wuら・Khattabらの論文を一次情報で再確認',
+      dateModified: '2026-12-19',
+      lastFactChecked: '2026-12-19 — モデルID、Anthropicのワークフロー解説、Claudeのプロンプトガイド、LangChainのドキュメントと移行ガイド、Wuらの論文要旨を一次情報で確認',
       toc: [
         { label: '重要ポイント', anchor: 'key-takeaways' },
         { label: 'プロンプトチェーンはタスクをつながったプロンプトに分ける', anchor: 'what-is' },
@@ -2431,9 +2576,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'プロンプトチェーンの例とLangChainコード',
         description: 'プロンプトチェーン（プロンプトチェイニング）とは何かを、具体例、LangChainのコード例、代表的なパターン、単一プロンプトで十分なケースまで解説します。',
         datePublished: '2026-03-26',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-19',
         proficiencyLevel: 'Intermediate',
-        author: { '@type': 'Organization', name: 'PromptQuorum' },
+        author: authorPerson(),
         publisher: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -2501,7 +2646,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         patterns: {
           id: 'patterns',
           title: 'プロンプトチェーンのよくある4つのパターン',
-          content: ['**ほとんどのチェーンは、いくつかの繰り返し現れる形を使っています。** タスクに合うものを選び、ステップを調整してください。'],
+          content: ['**ほとんどのチェーンは、いくつかの繰り返し現れる形を使っています。** タスクに合うものを選び、ステップを調整してください。', 'ゲートとは、2つのステップの間にコードで入れる確認です。出力が条件を満たさなければ、回数を決めてそのステップをやり直すか、処理を止めます。互いに依存しないサブタスクは並列に実行することもでき、Anthropicはこの並列化を別のパターンとして扱っています。'],
           items: [
             '分析 → 計画 → 下書き → 推敲：記事、レポート、戦略。',
             '抽出 → 変換 → 要約：生のドキュメント、ログ、サポートチケット。',
@@ -2532,6 +2677,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'よくある作業でのプロンプトチェーンの例',
           content: [
             '**これらの例は、詰め込みすぎたプロンプトをチェーンで置き換える場面を示します。** 最初の2つはAnthropicによるパターンの説明に基づき、レビューのチェーンはClaudeのプロンプトガイドにある自己修正パターンです。',
+            '文書への質問の行は、DAIR.AIのPrompting Guideにある2段階の例にならっています。まず関連する引用を抜き出し、次にその引用をもとに回答します。',
           ],
           columns: ['用途', 'チェーンのステップ', 'チェーンにする理由'],
           rows: [
@@ -2540,6 +2686,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { '用途': 'サポートの仕分け', 'チェーンのステップ': '分類 → 振り分け → 返信', 'チェーンにする理由': 'カテゴリごとに専用プロンプト' },
             { '用途': 'コード・文章のレビュー', 'チェーンのステップ': '下書き → レビュー → 改善', 'チェーンにする理由': '執筆と批評を別の呼び出しにする' },
             { '用途': 'ログ分析', 'チェーンのステップ': '抽出 → グループ化 → 要約', 'チェーンにする理由': '各呼び出しを小さく保てる' },
+            {
+              '用途': '長い文書への質問',
+              'チェーンのステップ': '引用を抽出 → 回答',
+              'チェーンにする理由': '回答を引用と照らし合わせて確認できる',
+            },
           ],
           tableFormat: true,
         },
@@ -2549,8 +2700,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**LangChainでプロンプトをチェーンにするには、`init_chat_model`でチャットモデルを読み込み、ステップごとに`invoke`を呼んで、各ステップのテキストを次のプロンプトに渡します。** 次のコードは上の変更履歴チェーンを実行します。`langchain`、利用するプロバイダーの連携パッケージ、APIキーが設定済みであることが前提です。',
             '高度な要件については、LangChainは決定的なワークフローとエージェント型のワークフローを組み合わせる低レベルのオーケストレーション基盤としてLangGraphを案内しています（たとえば分岐やループ）。エージェントは`create_agent`で作成します。',
+            'LangChainでは `prompt | model | parser` のように `|` 演算子でステップをつなぐ書き方も文書化されています。古いチュートリアルにある `LLMChain` などの旧チェーンは、別パッケージの `langchain-classic` に移されました。',
           ],
-          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-4-6")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as bullets:\\n{notes}")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
+          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-5-5")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as \'- \' bullets:\\n{notes}")\nif not changes.lstrip().startswith("- "):  # gate: stop before a bad result spreads\n    raise ValueError("Step 1 did not return a bullet list")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
           codeLanguage: 'python',
         },
         whenToUse: {
@@ -2697,6 +2849,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'プロンプトチェーンの簡単な例は？',
               a: 'Anthropicの例です。1回目の呼び出しでマーケティング文を生成し、2回目の呼び出しで別の言語に翻訳します。2つの呼び出しの間で、翻訳前に文を確認できます。',
             },
+            {
+              q: 'LangChainのプロンプトチェーンでLLMChainはまだ使えますか？',
+              a: '`LLMChain` などの旧チェーンは `langchain` から `langchain-classic` パッケージに移されたため、古いコードにはこのパッケージと新しいインポート先が必要です。新しく書くコードでは、`invoke` をステップごとに呼ぶか、`|` 演算子でつなぎます。',
+            },
+            {
+              q: '新しい推論モデルでもプロンプトチェーン（プロンプトチェイニング）は必要ですか？',
+              a: '推論そのものが目的なら、必要な場面は減っています。Claudeのプロンプトガイドによると、適応的思考とサブエージェントの連携により、Claudeは多段階の推論の大半を内部で処理します。途中の出力を確認したい場合や、決まった処理の流れを守らせたい場合には、明示的なチェーンが今も役立ちます。',
+            },
+            {
+              q: 'プロンプトチェーンとAIエージェントの違いは何ですか？',
+              a: 'チェーンでは、ステップとその順序をコードで事前に決めます。エージェントでは、次のステップやツールをモデルが判断します。Anthropicは前者をワークフローと呼び、ステップを予測できない自由度の高い問題にはエージェントを勧めています。',
+            },
           ],
         },
         relatedReading: {
@@ -2721,15 +2885,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Wu、Terry、Cai（2022）「AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts」CHI 2022、arXiv:2110.01691](https://arxiv.org/abs/2110.01691) — チェーン化に関する20人のユーザー調査。',
             '[LangChainドキュメント](https://docs.langchain.com/oss/python/langchain/overview) — `init_chat_model`、`create_agent`、LangGraph。',
             '[Khattabら（2023）「DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines」arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — プログラムによるプロンプトパイプライン。',
+            '[DAIR.AI Prompting Guide「プロンプトチェーン」](https://www.promptingguide.ai/jp/techniques/prompt_chaining) — 文書への質問に答える2段階の例。',
+            '[LangChain v1移行ガイド](https://docs.langchain.com/oss/python/migrate/langchain-v1) — `LLMChain` などの旧チェーンは `langchain-classic` に移動。',
           ],
         },
       },
     },
     zh: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-05-02',
-      last_full_refresh: '2026-11-02',
-      current_models_mentioned: ['claude-sonnet-4-6'],
+      next_refresh_due: '2027-06-19',
+      last_full_refresh: '2026-12-19',
+      current_models_mentioned: ['claude-sonnet-5-5'],
       theme: 'Techniques',
       designSkin: 'hub',
       heroImage: '/images/prompt-chaining-overview-hero-zh.webp',
@@ -2737,8 +2903,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       intro: '提示链把一个过载的提示拆成一条由专注调用组成的短流水线。本文给出定义、示例、LangChain代码示例，以及不该使用提示链的情形。',
       leadAnswerBlock: '**提示链（Prompt Chaining）把复杂任务拆成一系列较小的提示，每次模型调用都以上一步的输出作为输入。当任务可以拆成固定步骤，并且你希望分别检查、测试和复用每一步时，就适合使用它。**',
       publishDate: '2026-03-26',
-      dateModified: '2026-11-06',
-      lastFactChecked: '2026-11-02 — 已对照一手资料重新核对Anthropic的工作流说明、Claude提示指南、LangChain文档以及Wu等人和Khattab等人的论文',
+      dateModified: '2026-12-19',
+      lastFactChecked: '2026-12-19 — 已对照一手资料核对模型 ID、Anthropic 工作流指南、Claude 提示指南、LangChain 文档与迁移指南以及 Wu 等人论文摘要',
       toc: [
         { label: '核心要点', anchor: 'key-takeaways' },
         { label: '提示链把一个任务拆成相互衔接的提示', anchor: 'what-is' },
@@ -2774,9 +2940,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: '提示链：复杂任务分步示例与LangChain代码',
         description: '提示链（Prompt Chaining）详解：定义、复杂任务的分步示例、LangChain代码示例、常见模式，以及什么时候单个提示就已足够。',
         datePublished: '2026-03-26',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-19',
         proficiencyLevel: 'Intermediate',
-        author: { '@type': 'Organization', name: 'PromptQuorum' },
+        author: authorPerson(),
         publisher: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -2842,7 +3008,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         patterns: {
           id: 'patterns',
           title: '提示链的四种常见模式',
-          content: ['**大多数提示链都在重复使用几种固定形态。** 选择与你的任务匹配的一种，再调整步骤。'],
+          content: ['**大多数提示链都在重复使用几种固定形态。** 选择与你的任务匹配的一种，再调整步骤。', '闸门（gate）是在两个步骤之间用代码做的检查：如果输出未通过，就在限定次数内重试该步骤，或直接停止。彼此独立的子任务也可以并行执行，Anthropic 把这种并行化视为另一种模式。'],
           items: [
             '分析 → 规划 → 起草 → 润色：文章、报告、策略。',
             '提取 → 转换 → 总结：原始文档、日志、支持工单。',
@@ -2871,7 +3037,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         examples: {
           id: 'examples',
           title: '常见任务的提示链示例',
-          content: ['**这些示例展示了提示链在哪些地方可以取代一个过载的提示。** 前两项来自Anthropic对该模式的说明，审阅链是Claude提示指南中的自我修正模式。'],
+          content: ['**这些示例展示了提示链在哪些地方可以取代一个过载的提示。** 前两项来自Anthropic对该模式的说明，审阅链是Claude提示指南中的自我修正模式。', '“长文档问答”一行参照 DAIR.AI Prompting Guide 中的两步示例：先抽取相关引文，再依据引文作答。'],
           columns: ['用例', '链的步骤', '为何串联'],
           rows: [
             { '用例': '营销文案', '链的步骤': '写文案 → 翻译', '为何串联': '翻译前先检查文案' },
@@ -2879,6 +3045,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { '用例': '支持工单分流', '链的步骤': '分类 → 路由 → 回复', '为何串联': '每个类别有专属提示' },
             { '用例': '代码或文本审阅', '链的步骤': '草稿 → 审阅 → 改进', '为何串联': '写作与批评分开调用' },
             { '用例': '日志分析', '链的步骤': '提取 → 分组 → 总结', '为何串联': '让每次调用保持小而可查' },
+            {
+              '用例': '针对长文档提问',
+              '链的步骤': '抽取引文 → 作答',
+              '为何串联': '可以对照引文核对答案',
+            },
           ],
           tableFormat: true,
         },
@@ -2888,8 +3059,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**要在LangChain中串联提示，用`init_chat_model`加载聊天模型，每一步调用一次`invoke`，并把每一步的文本传给下一个提示。** 示例运行上文的更新日志链，前提是已配置`langchain`、你所用提供商的集成包及其API密钥。',
             '对于更高级的需求，LangChain指向LangGraph，这是它用于组合确定性和智能体工作流的底层编排框架（例如分支或循环）。智能体通过`create_agent`创建。',
+            'LangChain 文档中也可以用 `|` 运算符组合步骤，例如 `prompt | model | parser`。旧教程使用的 `LLMChain` 等旧版链，已被 LangChain 移到单独的 `langchain-classic` 包中。',
           ],
-          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-4-6")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as bullets:\\n{notes}")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
+          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-5-5")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as \'- \' bullets:\\n{notes}")\nif not changes.lstrip().startswith("- "):  # gate: stop before a bad result spreads\n    raise ValueError("Step 1 did not return a bullet list")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
           codeLanguage: 'python',
         },
         whenToUse: {
@@ -3006,6 +3178,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: '不是。提示链改变调用模型的方式，即按顺序使用多个提示；微调则通过示例训练来改变模型本身。两者可以结合，[提示工程与微调的对比](/zh/prompt-engineering/prompt-engineering-vs-fine-tuning)说明了各自的适用情形。',
             },
             { q: '提示链的简单例子是什么？', a: 'Anthropic的例子：第一次调用生成营销文案，第二次调用把它翻译成另一种语言。两次调用之间，你可以在翻译前检查文案。' },
+            {
+              q: '在 LangChain 中还能用 LLMChain 做提示链吗？',
+              a: '`LLMChain` 等旧版链已从 `langchain` 移到 `langchain-classic` 包，旧代码需要安装该包并修改导入路径。新代码可以逐步调用 `invoke`，或用 `|` 运算符连接各步骤。',
+            },
+            {
+              q: '有了新的推理模型，复杂任务分步提示结构还有必要吗？',
+              a: '单纯为了推理时，需要的场合变少了。Claude 提示指南称，借助自适应思考和子代理编排，Claude 能在内部完成大部分多步推理；当你需要检查中间输出或强制执行特定流程时，显式的提示链仍然有用。',
+            },
+            {
+              q: '提示链和 AI 智能体有什么区别？',
+              a: '提示链由代码事先固定步骤和顺序。智能体则让模型决定下一步做什么、用什么工具。Anthropic 把前者称为工作流，对于无法预知步骤的开放式问题则建议使用智能体。',
+            },
           ],
         },
         relatedReading: {
@@ -3030,15 +3214,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Wu、Terry和Cai（2022）。“AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts.” CHI 2022，arXiv:2110.01691](https://arxiv.org/abs/2110.01691) — 关于串联提示的20人用户研究。',
             '[LangChain文档](https://docs.langchain.com/oss/python/langchain/overview) — `init_chat_model`、`create_agent`和LangGraph。',
             '[Khattab等人（2023）。“DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.” arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — 程序化的提示流水线。',
+            '[DAIR.AI Prompting Guide《Prompt Chaining》](https://www.promptingguide.ai/techniques/prompt_chaining) — 文档问答的两步示例（英文）。',
+            '[LangChain v1 迁移指南](https://docs.langchain.com/oss/python/migrate/langchain-v1) — `LLMChain` 等旧版链现位于 `langchain-classic`。',
           ],
         },
       },
     },
     ko: {
       freshness_tier: 'semi_annual',
-      next_refresh_due: '2027-05-02',
-      last_full_refresh: '2026-11-02',
-      current_models_mentioned: ['claude-sonnet-4-6'],
+      next_refresh_due: '2027-06-19',
+      last_full_refresh: '2026-12-19',
+      current_models_mentioned: ['claude-sonnet-5-5'],
       theme: 'Techniques',
       designSkin: 'hub',
       heroImage: '/images/prompt-chaining-overview-hero-ko.webp',
@@ -3046,8 +3232,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
       intro: '프롬프트 체이닝은 과부하된 프롬프트 하나를 역할이 분명한 짧은 호출 파이프라인으로 바꿉니다. 이 글은 정의, 예시, LangChain 코드 예제, 체이닝하지 말아야 할 경우를 다룹니다.',
       leadAnswerBlock: '**프롬프트 체이닝은 복잡한 작업을 작은 프롬프트의 연속으로 나누고, 각 모델 호출이 이전 단계의 출력을 입력으로 받게 하는 기법입니다. 작업을 고정된 단계로 나눌 수 있고 각 단계를 따로 점검, 테스트, 재사용하려 할 때 사용합니다.**',
       publishDate: '2026-03-26',
-      dateModified: '2026-11-06',
-      lastFactChecked: '2026-11-02 — Anthropic의 워크플로 설명, Claude 프롬프트 가이드, LangChain 문서, Wu 외와 Khattab 외의 논문을 1차 자료로 다시 확인',
+      dateModified: '2026-12-19',
+      lastFactChecked: '2026-12-19 — 모델 ID, Anthropic 워크플로 가이드, Claude 프롬프트 가이드, LangChain 문서와 마이그레이션 가이드, Wu 외 논문 초록을 1차 자료로 확인',
       toc: [
         { label: '핵심 내용', anchor: 'key-takeaways' },
         { label: '프롬프트 체이닝은 작업을 연결된 프롬프트로 나눕니다', anchor: 'what-is' },
@@ -3083,9 +3269,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: '프롬프트 체이닝: 예시와 LangChain 코드 예제',
         description: '프롬프트 체이닝이란 무엇인지, 복잡한 작업을 단계로 나누는 예시, LangChain 코드 예제, 대표 패턴과 단일 프롬프트가 나은 경우를 설명합니다.',
         datePublished: '2026-03-26',
-        dateModified: '2026-11-06',
+        dateModified: '2026-12-19',
         proficiencyLevel: 'Intermediate',
-        author: { '@type': 'Organization', name: 'PromptQuorum' },
+        author: authorPerson(),
         publisher: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -3140,6 +3326,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**프롬프트 체이닝은 작업을 단계의 연속으로 분해하며, 각 LLM 호출이 이전 호출의 출력을 처리합니다.** 모든 것을 한 번에 요청하는 대신 분석, 계획, 초안, 검토 같은 단계를 차례로 실행하고, 각 단계는 하나의 책임만 맡습니다.',
             '각 단계에는 정해진 입력, 정해진 출력 형식, 하나의 역할이 있습니다. 단계 사이에서 코드가 출력을 검증하거나 수정할 수 있으므로, 체인은 결과를 바라는 채팅이 아니라 테스트할 수 있는 파이프라인처럼 동작합니다.',
           ],
+          image: '/images/prompt-chaining-basic-flow-ko.svg',
+          imageCaption: '프롬프트 체인 도식: 각 모델 호출의 출력이 다음 호출로 전달됩니다.',
         },
         benefits: {
           id: 'why-it-matters',
@@ -3157,13 +3345,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         patterns: {
           id: 'patterns',
           title: '프롬프트 체인의 일반적인 네 가지 패턴',
-          content: ['**대부분의 체인은 몇 가지 반복되는 형태를 재사용합니다.** 작업에 맞는 형태를 골라 단계를 조정하십시오.'],
+          content: ['**대부분의 체인은 몇 가지 반복되는 형태를 재사용합니다.** 작업에 맞는 형태를 골라 단계를 조정하십시오.', '게이트는 두 단계 사이에 코드로 넣는 검사입니다. 출력이 통과하지 못하면 정해진 횟수만큼 그 단계를 다시 실행하거나 중단합니다. 서로 의존하지 않는 하위 작업은 병렬로 실행할 수도 있으며, Anthropic은 이 병렬화를 별도의 패턴으로 다룹니다.'],
           items: [
             '분석 → 계획 → 초안 → 다듬기: 기사, 보고서, 전략.',
             '추출 → 변환 → 요약: 원문 문서, 로그, 지원 티켓.',
             '분류 → 라우팅 → 생성: 입력을 분류한 뒤 전용 프롬프트로 보냄.',
             '초안 → 검토 → 개선: 글, 코드, 디자인의 반복적 자기 수정.',
           ],
+          image: '/images/prompt-chaining-patterns-ko.svg',
+          imageCaption: '대표 패턴: 순차, 분기, 병렬.',
         },
         example: {
           id: 'example',
@@ -3178,12 +3368,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**3단계, 작성:** "분류된 목록으로 소개 문단과 3~6개 항목이 있는 짧은 변경 내역 이메일을 작성해 주세요. 내부 세부 사항이 아니라 이점에 집중해 주세요."',
             '이제 각 프롬프트는 더 단순하고, 따로 테스트할 수 있으며, 다른 워크플로에서도 재사용할 수 있습니다.',
           ],
+          image: '/images/prompt-chaining-example-ko.svg',
+          imageCaption: '예시: 변경 사항 추출, 분류, 변경 내역 작성.',
         },
         examples: {
           id: 'examples',
           title: '자주 쓰는 작업의 프롬프트 체이닝 예시',
           content: [
             '**이 예시들은 과부하된 프롬프트를 체인이 대체하는 지점을 보여 줍니다.** 처음 두 가지는 Anthropic의 패턴 설명에서 가져왔고, 검토 체인은 Claude 프롬프트 가이드의 자기 수정 패턴입니다.',
+            '문서 질문 행은 DAIR.AI Prompting Guide의 2단계 예시를 따릅니다. 먼저 관련 인용문을 뽑고, 그 인용문을 바탕으로 답합니다.',
           ],
           columns: ['사용 사례', '체인 단계', '체이닝하는 이유'],
           rows: [
@@ -3192,6 +3385,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { '사용 사례': '지원 분류', '체인 단계': '분류 → 라우팅 → 답변', '체이닝하는 이유': '범주마다 전용 프롬프트' },
             { '사용 사례': '코드·글 검토', '체인 단계': '초안 → 검토 → 개선', '체이닝하는 이유': '작성과 비평을 별도 호출로' },
             { '사용 사례': '로그 분석', '체인 단계': '추출 → 그룹화 → 요약', '체이닝하는 이유': '각 호출을 작고 점검 가능하게' },
+            {
+              '사용 사례': '긴 문서에 대한 질문',
+              '체인 단계': '인용문 추출 → 답변',
+              '체이닝하는 이유': '답변을 인용문과 대조할 수 있습니다',
+            },
           ],
           tableFormat: true,
         },
@@ -3201,8 +3399,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           content: [
             '**LangChain에서 프롬프트를 체이닝하려면 `init_chat_model`로 채팅 모델을 불러오고, 단계마다 `invoke`를 호출해 각 단계의 텍스트를 다음 프롬프트에 전달합니다.** 아래 예제는 앞의 변경 내역 체인을 실행하며, `langchain`, 사용하는 제공업체의 통합 패키지, API 키가 설정되어 있다고 가정합니다.',
             '고급 요구 사항에는 LangChain은 결정적 워크플로와 에이전트형 워크플로를 결합하는 저수준 오케스트레이션 프레임워크인 LangGraph를 안내합니다 (예: 분기나 반복). 에이전트는 `create_agent`로 만듭니다.',
+            'LangChain은 `prompt | model | parser`처럼 `|` 연산자로 단계를 연결하는 방식도 문서화합니다. 예전 튜토리얼에 나오는 `LLMChain` 같은 레거시 체인은 별도 패키지인 `langchain-classic`으로 옮겨졌습니다.',
           ],
-          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-4-6")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as bullets:\\n{notes}")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
+          codeBlock: 'from langchain.chat_models import init_chat_model\n\nmodel = init_chat_model("claude-sonnet-5-5")  # any supported chat model\n\n\ndef run(prompt: str) -> str:\n    return model.invoke(prompt).text\n\n\nnotes = "..."  # raw release notes\n\nchanges = run(f"List every user-visible change as \'- \' bullets:\\n{notes}")\nif not changes.lstrip().startswith("- "):  # gate: stop before a bad result spreads\n    raise ValueError("Step 1 did not return a bullet list")\nlabeled = run(f"Label each bullet as bug fix, improvement or new feature:\\n{changes}")\nemail = run(f"Write a short user-facing changelog email from this list:\\n{labeled}")\nprint(email)',
           codeLanguage: 'python',
         },
         whenToUse: {
@@ -3355,6 +3554,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: '프롬프트 체이닝의 간단한 예시는 무엇입니까?',
               a: 'Anthropic의 예시입니다. 첫 호출에서 마케팅 문구를 생성하고, 두 번째 호출에서 다른 언어로 번역합니다. 두 호출 사이에서 번역 전에 문구를 점검할 수 있습니다.',
             },
+            {
+              q: 'LangChain에서 프롬프트 체이닝에 LLMChain을 아직 쓸 수 있나요?',
+              a: '`LLMChain` 같은 레거시 체인은 `langchain`에서 `langchain-classic` 패키지로 옮겨졌으므로, 예전 코드는 이 패키지와 새 import 경로가 필요합니다. 새 코드에서는 `invoke`를 단계별로 호출하거나 `|` 연산자로 연결합니다.',
+            },
+            {
+              q: '최신 추론 모델에도 프롬프트 체이닝이 필요한가요?',
+              a: '추론만을 위해서라면 필요한 경우가 줄었습니다. Claude 프롬프트 가이드에 따르면 Claude는 적응형 사고와 하위 에이전트 조율로 대부분의 다단계 추론을 내부에서 처리합니다. 중간 출력을 점검하거나 특정 파이프라인 구조를 강제해야 할 때는 명시적 체이닝이 여전히 유용합니다.',
+            },
+            {
+              q: '프롬프트 체인과 AI 에이전트는 무엇이 다른가요?',
+              a: '체인은 코드가 단계와 순서를 미리 정합니다. 에이전트는 다음 단계나 도구를 모델이 결정합니다. Anthropic은 전자를 워크플로라고 부르며, 단계를 예측할 수 없는 개방형 문제에는 에이전트를 제안합니다.',
+            },
           ],
         },
         relatedReading: {
@@ -3379,6 +3590,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Wu, Terry, Cai (2022). "AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts." CHI 2022, arXiv:2110.01691](https://arxiv.org/abs/2110.01691) — 체이닝에 관한 20명 규모의 사용자 연구.',
             '[LangChain 문서](https://docs.langchain.com/oss/python/langchain/overview) — `init_chat_model`, `create_agent`, LangGraph.',
             '[Khattab 외 (2023). "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines." arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — 프로그램 방식의 프롬프트 파이프라인.',
+            '[DAIR.AI Prompting Guide, "Prompt Chaining"](https://www.promptingguide.ai/techniques/prompt_chaining) — 문서 질의응답 2단계 예시(영어).',
+            '[LangChain v1 마이그레이션 가이드](https://docs.langchain.com/oss/python/migrate/langchain-v1) — `LLMChain` 같은 레거시 체인은 `langchain-classic`에 있습니다.',
           ],
         },
       },
