@@ -1,0 +1,122 @@
+
+## 2026-12-19 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- **TranscriptionSuite is a free GPL-3.0 app that turns speech into text on your own computer, with live mode, speaker labels, an audio notebook and an API.** Its README says audio never leaves your machine. This review of version 1.3.10 uses public sources, not hands-on testing.
+- Maturity: about ${st.en('transcriptionsuite')} GitHub stars and a single maintainer who calls the project vibe-coded.
+- [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB in v1.3.10, although the README says about 3-5 GB; no Docker)
+- [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB in v1.3.10; server runs elsewhere)
+- **AI summaries.** The website describes per-note summaries and a chat assistant; output quality depends on the AI provider you connect.
+- Three hardware details from the README are easy to miss. On Apple silicon, Live Mode decodes on the CPU rather than the GPU. The whisper.cpp route for AMD and Intel graphics (Vulkan) offers no speaker labels. NVIDIA cards of the GTX 10-series and older need the separate CUDA Legacy server image, whi
+- Which languages can TranscriptionSuite transcribe, including German, Japanese and Korean?
+- It depends on the model. Whisper covers more than 90 languages, including German, Japanese and Korean. SenseVoice covers Chinese, English, Cantonese, Japanese and Korean. Parakeet and Canary cover 25 European languages, so they suit German but not Japanese or Korean. This review did not measure accu
+- Can TranscriptionSuite transcribe Zoom or Teams calls?
+- The [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) says it records from a microphone or from system audio. Live Mode adds no speaker labels, so record or import on the Session tab with Speaker Diarization switched on. To capture your own voice and the other side 
+- How long does the first setup take?
+- On the Docker platforms the [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) says the first server start downloads several GB and can take 10-20 minutes on reasonable hardware; later starts are fast. The download includes the speech model you choose.
+- Does it run on older NVIDIA graphics cards?
+- Yes, with a switch. The README says GTX 10-series, GTX 900-series and similar older cards need the CUDA Legacy image, chosen in the Server tab, because the default image supports RTX 20-series and newer.
+- **TranscriptionSuite ist eine kostenlose GPL-3.0-App, die Sprache auf Ihrem Rechner in Text wandelt, mit Live-Modus, Sprecherzuordnung, Audio-Notizbuch und API.** Laut README verlässt kein Audio das Gerät. Diese Rezension zu Version 1.3.10 nutzt öffentliche Quellen, keinen Praxistest.
+- Reife: rund ${st.de('transcriptionsuite')} GitHub-Sterne und ein einzelner Maintainer, der das Projekt als „vibe-codiert“ bezeichnet.
+- [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB in v1.3.10, obwohl das README rund 3–5 GB nennt; ohne Docker)
+- [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB in v1.3.10; der Server läuft anderswo)
+- **KI-Zusammenfassungen.** Laut Website lässt sich zu jeder Notiz eine Zusammenfassung erzeugen oder darüber chatten; das Ergebnis hängt vom angebundenen KI-Anbieter ab.
+- Drei Hardware-Details aus dem README werden leicht übersehen. Auf Apple silicon rechnet der Live-Modus auf der CPU statt auf der GPU. Der whisper.cpp-Weg für AMD- und Intel-Grafik (Vulkan) bietet keine Sprecherzuordnung. NVIDIA-Karten der GTX-10-Serie und älter brauchen das separate Server-Image „CU
+- Welche Sprachen transkribiert TranscriptionSuite, auch Deutsch?
+- Das hängt vom Modell ab. Whisper deckt über 90 Sprachen ab, darunter Deutsch. SenseVoice beherrscht Chinesisch, Englisch, Kantonesisch, Japanisch und Koreanisch, also kein Deutsch. Parakeet und Canary decken 25 europäische Sprachen ab. Wie genau die Ergebnisse auf Deutsch sind, hat diese Rezension n
+- Kann TranscriptionSuite Zoom- oder Teams-Gespräche transkribieren?
+- Laut [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) nimmt die App über Mikrofon oder Systemaudio auf. Der Live-Modus ordnet keine Sprecher zu; nehmen Sie daher im Reiter „Session“ mit eingeschalteter Sprecherzuordnung auf oder importieren Sie die Datei. Um die ei
+- Wie lange dauert die erste Einrichtung?
+- Auf den Docker-Plattformen lädt der erste Serverstart laut [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) mehrere GB herunter und kann auf ordentlicher Hardware 10–20 Minuten dauern; spätere Starts sind schnell. Enthalten ist das Sprachmodell, das Sie wählen.
+- Läuft die App auf älteren NVIDIA-Grafikkarten?
+- Ja, mit einer Umstellung. Laut README brauchen die GTX-10-Serie, die GTX-900-Serie und ähnlich alte Karten das Image „CUDA Legacy“, wählbar im Reiter „Server“, weil das Standard-Image erst ab der RTX-20-Serie funktioniert.
+- **TranscriptionSuite est une application gratuite (GPL-3.0) qui transcrit la parole sur votre ordinateur, avec mode direct, étiquettes de locuteurs, carnet audio et API.** Selon le README, l’audio reste sur votre machine. Ce test de la version 1.3.10 repose sur des sources publiques, sans essai prat
+- Maturité : environ ${st.fr('transcriptionsuite')} étoiles GitHub et un seul mainteneur qui qualifie le projet de « vibe-codé ».
+- [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 Mo dans la v1.3.10, alors que le README indique environ 3 à 5 Go ; sans Docker)
+- [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 Mo dans la v1.3.10 ; le serveur tourne ailleurs)
+- **Résumés par IA.** Selon le site, vous pouvez générer un résumé de chaque note ou en discuter ; le résultat dépend du fournisseur d’IA connecté.
+- Trois détails matériels du README passent facilement inaperçus. Sur Apple silicon, le mode direct calcule sur le processeur et non sur le GPU. La voie whisper.cpp pour les cartes AMD et Intel (Vulkan) ne propose pas d’étiquettes de locuteurs. Les cartes NVIDIA GTX série 10 et antérieures exigent l’i
+- Quelles langues TranscriptionSuite transcrit-il, dont le français ?
+- Cela dépend du modèle. Whisper couvre plus de 90 langues, dont le français. SenseVoice gère le chinois, l’anglais, le cantonais, le japonais et le coréen, mais pas le français. Parakeet et Canary couvrent 25 langues européennes. Ce test n’a mesuré la précision dans aucune langue.
+- TranscriptionSuite peut-il transcrire des appels Zoom ou Teams ?
+- Selon le [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md), l’application enregistre depuis un microphone ou l’audio système. Le mode direct n’attribue pas de locuteurs : enregistrez ou importez depuis l’onglet Session avec la diarisation activée. Pour capter à la f
+- Combien de temps prend la première installation ?
+- Sur les plateformes Docker, le [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) indique que le premier démarrage du serveur télécharge plusieurs Go et peut durer 10 à 20 minutes sur un matériel correct ; les suivants sont rapides. Le modèle vocal choisi est compris
+- Fonctionne-t-il sur d’anciennes cartes graphiques NVIDIA ?
+- Oui, avec un réglage. Selon le README, les GTX série 10, série 900 et cartes comparables exigent l’image « CUDA Legacy », à choisir dans l’onglet Server, car l’image par défaut prend en charge la série RTX 20 et les suivantes.
+- TranscriptionSuiteレビュー｜ローカル文字起こし
+- 成熟度：GitHubスターは約${st.ja('transcriptionsuite')}で、メンテナーは1人。作者自身がバイブコーディングと述べています。
+- [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（v1.3.10では812 MB。READMEの記載は約3〜5 GB。Docker不要）
+- [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（v1.3.10では123 MB、サーバーは別の場所で実行）
+- **AI要約。** 公式サイトによると、ノートごとに要約を生成したり内容について会話したりできます。結果は接続するAIプロバイダーによって変わります。
+- READMEには見落としやすいハードウェアの注意点が3つあります。Apple siliconのライブモードはGPUではなくCPUで処理します。AMDやIntelのGPU向けのwhisper.cpp（Vulkan）では話者ラベルが使えません。GTX 10シリーズ以前のNVIDIAカードは、Serverタブで選ぶ別のサーバーイメージ「CUDA Legacy」が必要です。
+- TranscriptionSuiteは日本語の文字起こしに対応していますか？
+- モデルによります。Whisperは日本語を含む90以上の言語に対応し、SenseVoiceは中国語、英語、広東語、日本語、韓国語に対応します。ParakeetとCanaryは25のヨーロッパ言語向けで、日本語には対応しません。本レビューでは日本語の精度を測定していません。
+- ZoomやTeamsの会議を文字起こしできますか？
+- [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)によると、マイクまたはシステム音声から録音できます。ライブモードには話者ラベルが付かないため、SessionタブでSpeaker Diarizationをオンにして録音するか、ファイルを取り込んでください。自分の声と相手の声をまとめて拾う方法として、[Qiitaの記事](https://qiita.com/itlegacy/items/3d06980e48e448069fc9)はWindowsで仮想オーディオケーブルを使っています
+- [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)によると、Docker環境では初回のサーバー起動で数GBをダウンロードし、標準的な性能のマシンで10〜20分かかることがあります。2回目以降は速く起動します。ダウンロードには選んだ音声モデルが含まれます。
+- 古いNVIDIAのグラフィックカードでも動きますか？
+- 設定を切り替えれば動きます。READMEによると、GTX 10シリーズやGTX 900シリーズなどの古いカードは、標準イメージがRTX 20シリーズ以降向けのため、Serverタブで「CUDA Legacy」イメージを選ぶ必要があります。
+- 成熟度：约${st.zh('transcriptionsuite')}个GitHub星标，只有一位维护者，作者自称项目是“氛围编程”的产物。
+- [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（v1.3.10实际为812 MB，README写的是约3-5 GB；无需Docker）
+- [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（v1.3.10为123 MB，服务器在别处运行）
+- **AI摘要。** 官网称可以为任意笔记生成摘要或就内容对话；结果取决于你连接的AI服务商。
+- README中有三个容易忽略的硬件细节。在Apple silicon上，Live Mode用CPU而不是GPU解码。面向AMD和Intel显卡的whisper.cpp（Vulkan）路线不提供说话人标注。GTX 10系列及更早的NVIDIA显卡需要单独的“CUDA Legacy”服务器镜像，在Server标签页中选择。
+- TranscriptionSuite支持中文转录吗？
+- 取决于模型。Whisper支持90多种语言，包括中文、日语和韩语；SenseVoice支持中文、英语、粤语、日语和韩语；Parakeet和Canary面向25种欧洲语言，不支持中文。本评测没有测量任何语言的准确率。
+- TranscriptionSuite能转录Zoom或Teams会议吗？
+- 据[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)，它可从麦克风或系统音频录音。Live Mode不带说话人标注，因此请在Session标签页打开Speaker Diarization后录音或导入文件。若要同时录下自己和对方的声音，一篇[Qiita日文文章](https://qiita.com/itlegacy/items/3d06980e48e448069fc9)在Windows上用虚拟音频线把两路合在一起。录音前请征得参会者同意，并确认适用于你的录音规定。
+- 据[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)，在Docker平台上首次启动服务器会下载数GB内容，在配置合理的电脑上可能需要10-20分钟，之后启动很快。下载内容包含你所选的语音模型。
+- 可以，但需要切换。据README，GTX 10系列、GTX 900系列等旧显卡需要在Server标签页选择“CUDA Legacy”镜像，因为默认镜像支持的是RTX 20系列及更新型号。
+- **TranscriptionSuite es una app gratuita (GPL-3.0) que convierte la voz en texto en tu equipo, con modo en vivo, etiquetas de hablante, cuaderno de audio y API.** Según su README, el audio no sale de tu máquina. Esta reseña de la versión 1.3.10 usa fuentes públicas, sin prueba práctica.
+- Madurez: unas ${st.es('transcriptionsuite')} estrellas en GitHub y un único mantenedor que califica el proyecto de «vibe-codeado».
+- [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB en la v1.3.10, aunque el README indica unos 3-5 GB; sin Docker)
+- [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB en la v1.3.10; el servidor se ejecuta en otro sitio)
+- **Resúmenes con IA.** Según el sitio web, puedes generar un resumen de cualquier nota o conversar sobre ella; el resultado depende del proveedor de IA que conectes.
+- Hay tres detalles de hardware del README fáciles de pasar por alto. En Apple silicon, el modo en vivo calcula en la CPU y no en la GPU. La vía whisper.cpp para gráficas AMD e Intel (Vulkan) no ofrece etiquetas de hablante. Las tarjetas NVIDIA GTX serie 10 y anteriores necesitan la imagen de servidor
+- ¿Qué idiomas transcribe TranscriptionSuite, incluido el español?
+- Depende del modelo. Whisper cubre más de 90 idiomas, entre ellos el español. SenseVoice maneja chino, inglés, cantonés, japonés y coreano, pero no español. Parakeet y Canary cubren 25 idiomas europeos. Esta reseña no midió la precisión en ningún idioma.
+- ¿Puede TranscriptionSuite transcribir llamadas de Zoom o Teams?
+- Según el [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md), graba desde un micrófono o desde el audio del sistema. El modo en vivo no etiqueta hablantes, así que graba o importa desde la pestaña Session con la diarización activada. Para captar a la vez tu voz y la d
+- ¿Cuánto tarda la primera configuración?
+- En las plataformas con Docker, el [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) dice que el primer arranque del servidor descarga varios GB y puede tardar 10-20 minutos en un equipo razonable; los siguientes son rápidos. Incluye el modelo de voz que elijas.
+- ¿Funciona con tarjetas gráficas NVIDIA antiguas?
+- Sí, cambiando un ajuste. Según el README, las GTX serie 10, serie 900 y similares necesitan la imagen «CUDA Legacy», que se elige en la pestaña Server, porque la imagen por defecto admite la serie RTX 20 y posteriores.
+- **O TranscriptionSuite é um app gratuito (GPL-3.0) que transforma fala em texto no seu computador, com modo ao vivo, rótulos de falante, caderno de áudio e API.** Segundo o README, o áudio não sai da máquina. Esta análise da versão 1.3.10 usa fontes públicas, sem teste prático.
+- Maturidade: cerca de ${st.pt('transcriptionsuite')} estrelas no GitHub e um único mantenedor que chama o projeto de «vibe-codado».
+- [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB na v1.3.10, embora o README cite cerca de 3-5 GB; sem Docker)
+- [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB na v1.3.10; o servidor roda em outro lugar)
+- **Resumos com IA.** Segundo o site, você pode gerar um resumo de qualquer nota ou conversar sobre ela; o resultado depende do provedor de IA conectado.
+- Três detalhes de hardware do README passam fácil despercebidos. Em Apple silicon, o modo ao vivo processa na CPU, e não na GPU. O caminho whisper.cpp para placas AMD e Intel (Vulkan) não oferece rótulos de falante. Placas NVIDIA GTX da série 10 e anteriores precisam da imagem de servidor separada «C
+- Quais idiomas o TranscriptionSuite transcreve, incluindo o português?
+- Depende do modelo. O Whisper cobre mais de 90 idiomas, entre eles o português. O SenseVoice lida com chinês, inglês, cantonês, japonês e coreano, mas não com português. Parakeet e Canary cobrem 25 idiomas europeus. Esta análise não mediu a precisão em nenhum idioma.
+- O TranscriptionSuite transcreve chamadas do Zoom ou do Teams?
+- Segundo o [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md), ele grava pelo microfone ou pelo áudio do sistema. O modo ao vivo não rotula falantes, então grave ou importe na aba Session com a diarização ativada. Para captar sua voz e a dos outros ao mesmo tempo, um 
+- Quanto tempo leva a primeira configuração?
+- Nas plataformas com Docker, o [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) diz que a primeira inicialização do servidor baixa vários GB e pode levar 10-20 minutos em um hardware razoável; as seguintes são rápidas. O download inclui o modelo de voz escolhido.
+- Funciona em placas de vídeo NVIDIA antigas?
+- Sim, com uma troca. Segundo o README, GTX série 10, série 900 e similares precisam da imagem «CUDA Legacy», escolhida na aba Server, porque a imagem padrão atende a série RTX 20 e mais novas.
+- **TranscriptionSuite تطبيق مجاني بترخيص GPL-3.0 يحوّل الكلام إلى نص على حاسوبك، مع وضع مباشر وتمييز المتحدثين ودفتر صوتي وAPI.** يقول README إن الصوت لا يغادر جهازك. تعتمد مراجعة الإصدار 1.3.10 على مصادر عامة دون اختبار عملي.
+- النضج: نحو ${st.ar('transcriptionsuite')} نجمة على GitHub ومشرف واحد يصف المشروع بأنه مكتوب بأسلوب «vibe coding».
+- [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB في الإصدار 1.3.10 مع أن README يذكر نحو 3-5 GB؛ دون Docker)
+- [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB في الإصدار 1.3.10؛ ويعمل الخادم في مكان آخر)
+- **ملخصات بالذكاء الاصطناعي.** يقول الموقع إنه يمكنك توليد ملخص لأي ملاحظة أو الدردشة حولها؛ وتتوقف النتيجة على مزوّد الذكاء الاصطناعي الذي تربطه.
+- في README ثلاثة تفاصيل عتادية يسهل تفويتها. على Apple silicon يعمل الوضع المباشر على CPU لا على GPU. مسار whisper.cpp لبطاقات AMD وIntel (Vulkan) لا يقدّم تمييز المتحدثين. وتحتاج بطاقات NVIDIA من سلسلة GTX 10 والأقدم إلى صورة خادم منفصلة باسم «CUDA Legacy» تُختار من تبويب Server.
+- ما اللغات التي ينسخها TranscriptionSuite، ومنها العربية؟
+- يتوقف ذلك على النموذج. يغطي Whisper أكثر من 90 لغة، منها العربية. أما SenseVoice فيدعم الصينية والإنجليزية والكانتونية واليابانية والكورية دون العربية، ويغطي Parakeet وCanary 25 لغة أوروبية. لم تقِس هذه المراجعة الدقة بأي لغة.
+- هل ينسخ TranscriptionSuite مكالمات Zoom أو Teams؟
+- بحسب [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) يسجّل من الميكروفون أو من صوت النظام. الوضع المباشر لا يميّز المتحدثين، فسجّل أو استورد من تبويب Session مع تفعيل تمييز المتحدثين. ولالتقاط صوتك وصوت الطرف الآخر معًا، يدمج [مقال ياباني على Qiita](https://qiita.
+- بحسب [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)، ينزّل أول تشغيل للخادم على منصات Docker عدة غيغابايت وقد يستغرق 10-20 دقيقة على عتاد معقول، ثم تصبح مرات التشغيل التالية سريعة. ويشمل التنزيل النموذج الصوتي الذي تختاره.
+- هل يعمل على بطاقات NVIDIA القديمة؟
+- نعم، مع تبديل إعداد. بحسب README تحتاج سلسلتا GTX 10 وGTX 900 وما شابههما إلى صورة «CUDA Legacy» من تبويب Server، لأن الصورة الافتراضية تدعم سلسلة RTX 20 والأحدث.
+- 성숙도: GitHub 별은 약 ${st.ko('transcriptionsuite')}개이며, 관리자는 한 명이고 스스로 바이브 코딩이라고 밝힙니다.
+- [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (v1.3.10 기준 812 MB이며 README에는 약 3~5 GB로 적혀 있습니다. Docker 불필요)
+- [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (v1.3.10 기준 123 MB, 서버는 다른 곳에서 실행)
+- **AI 요약.** 공식 사이트에 따르면 어떤 노트든 요약을 만들거나 내용에 대해 대화할 수 있으며, 결과는 연결한 AI 제공자에 따라 달라집니다.
+- README에는 놓치기 쉬운 하드웨어 세부 사항이 세 가지 있습니다. Apple silicon에서 라이브 모드는 GPU가 아니라 CPU로 디코딩합니다. AMD·Intel 그래픽용 whisper.cpp(Vulkan) 경로는 화자 구분을 제공하지 않습니다. GTX 10 시리즈 이하의 NVIDIA 카드는 Server 탭에서 선택하는 별도의 “CUDA Legacy” 서버 이미지가 필요합니다.
+- TranscriptionSuite는 한국어 전사를 지원합니까?
+- 모델에 따라 다릅니다. Whisper는 한국어를 포함한 90개 이상의 언어를 지원하고, SenseVoice는 중국어, 영어, 광둥어, 일본어, 한국어를 지원합니다. Parakeet과 Canary는 유럽 언어 25개용이라 한국어에는 맞지 않습니다. 이 리뷰는 한국어 정확도를 측정하지 않았습니다.
+- Zoom이나 Teams 회의를 전사할 수 있습니까?
+- [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)에 따르면 마이크나 시스템 오디오로 녹음합니다. 라이브 모드는 화자를 구분하지 않으므로 Session 탭에서 Speaker Diarization을 켜고 녹음하거나 파일을 가져오십시오. 내 목소리와 상대방 목소리를 함께 담는 방법으로, [일본어 Qiita 글](https://qiita.com/itlegacy/items/3d06980e48e448069fc9)은 Windows에서 가상 오디오
+- [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)에 따르면 Docker 플랫폼에서는 서버를 처음 시작할 때 수 GB를 내려받으며, 적당한 사양의 컴퓨터에서 10~20분이 걸릴 수 있습니다. 이후에는 빠르게 시작합니다. 선택한 음성 모델도 이때 내려받습니다.
+- 오래된 NVIDIA 그래픽 카드에서도 작동합니까?
+- 설정을 바꾸면 작동합니다. README에 따르면 GTX 10 시리즈, GTX 900 시리즈 등 오래된 카드는 기본 이미지가 RTX 20 시리즈 이상용이므로 Server 탭에서 “CUDA Legacy” 이미지를 선택해야 합니다.
