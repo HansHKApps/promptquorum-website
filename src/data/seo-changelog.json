@@ -113499,5 +113499,94 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ad501534-bcf1-4370-be1c-64ae4ef70b00",
+    "slug": "seo-meets-ai",
+    "date": "2026-12-19T18:56:25.470Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "SEO Meets AI: How GEO Is Replacing the Old Playbook",
+        "new": "SEO Meets AI: What GEO Adds to the Old Playbook"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "SEO Meets AI: How GEO Gets Your Content Cited by ChatGPT (2026)",
+        "new": "SEO Meets AI: How to Get Cited by ChatGPT (2026)"
+      },
+      {
+        "field": "de.title",
+        "old": "SEO trifft KI: Wie GEO das alte Regelwerk ersetzt",
+        "new": "SEO trifft KI: Was GEO dem alten Regelwerk hinzufügt"
+      },
+      {
+        "field": "es.title",
+        "old": "SEO y la IA: cómo GEO está reemplazando el manual tradicional",
+        "new": "SEO y la IA: qué añade GEO al manual tradicional"
+      },
+      {
+        "field": "ar.title",
+        "old": "السيو والذكاء الاصطناعي: كيف تحل GEO محل الدليل التقليدي",
+        "new": "السيو والذكاء الاصطناعي: ما تضيفه GEO إلى الدليل التقليدي"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "السيو والذكاء الاصطناعي: كيف تجعل ChatGPT يستشهد بمحتواك (2026)",
+        "new": "السيو والذكاء الاصطناعي: استشهاد ChatGPT بمحتواك (2026)"
+      },
+      {
+        "field": "pt.title",
+        "old": "SEO e IA: Como a GEO Está Substituindo o Manual Tradicional",
+        "new": "SEO e IA: O que a GEO acrescenta ao manual tradicional"
+      },
+      {
+        "field": "fr.title",
+        "old": "SEO et IA : comment le GEO remplace l\\'ancien mode d\\'emploi",
+        "new": "SEO et IA : ce que le GEO ajoute à l\\'ancien mode d\\'emploi"
+      },
+      {
+        "field": "ja.title",
+        "old": "SEOとAI：GEOが従来の手法に取って代わる理由",
+        "new": "SEOとAI：GEOが従来の手法に加えるもの"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "SEOとAI：GEOでChatGPTに引用されるコンテンツ戦略（2026）",
+        "new": "SEOとAI：GEOでChatGPTに引用される方法（2026）"
+      },
+      {
+        "field": "zh.title",
+        "old": "SEO遇上AI：GEO如何取代旧的优化打法",
+        "new": "SEO遇上AI：GEO为旧打法增加了什么"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "SEO遇上AI：GEO如何让ChatGPT引用你的内容（2026）",
+        "new": "SEO遇上AI：让ChatGPT引用你的内容（2026）"
+      },
+      {
+        "field": "ko.title",
+        "old": "SEO와 AI의 만남: GEO가 기존 방식을 대체하는 방법",
+        "new": "SEO와 AI의 만남: GEO가 기존 방식에 더하는 것"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "ChatGPT·Perplexity·Gemini에 인용되려면? 답변 우선 구조, robots.txt의 AI 크롤러 설정, 스키마, AI 검색 인용 추적 방법을 정리했습니다.",
+        "new": "AI 검색 최적화(GEO) 방법: ChatGPT·Perplexity·Gemini가 인용하는 사이트의 답변 우선 구조, AI 크롤러 설정, 타기팅할 질문과 인용 추적."
+      }
+    ],
+    "reason": "Full refresh: query fan-out section, lead answer, sourced statistics, corrected claims",
+    "queries": [
+      "ai 검색 최적화; ai가 인용하는 사이트; chatgpt seo"
+    ],
+    "baseline": {
+      "position": 11.49,
+      "impressions": 431,
+      "clicks": 4,
+      "ctr": 0.009280742459396751,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
