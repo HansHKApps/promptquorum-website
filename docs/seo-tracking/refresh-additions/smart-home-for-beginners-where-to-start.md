@@ -1,0 +1,832 @@
+
+## 2026-12-19 (vs origin/main)
+- New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations.
+- Do You Need a Smart Home Hub?
+- **Not always: a Wi-Fi device can run from its maker\'s app, while Zigbee devices need a coordinator and Thread devices need a border router.** A hub pays off once you want devices from several brands to work together in one app and one set of automations.
+- Often controlled through the maker\'s app
+- A smart speaker or hub adds it to one app
+- Built into many hubs, or a USB stick
+- Some speakers, TV boxes and hubs have one
+- Stands in for the appliance\'s remote
+- **Standalone devices or a hub:** standalone devices are quick to set up but are often split across several apps. A hub puts them in one place and lets one device\'s sensor switch another on.
+- **You can start without a hub and add one later.** Matter devices can be added to a compatible controller, so choose Matter or Zigbee if you plan to grow.
+- **Examples of Thread border routers:** HomePod mini, HomePod (2nd generation), Apple TV 4K (2nd generation, or 3rd generation with Ethernet), Nest Hub (2nd gen), Nest Wifi Pro, Google TV Streamer (4K), and Echo (4th Gen).
+- [Home Assistant Green](https://www.home-assistant.io/green/) has a recommended price of US$199 before tax or €179 including tax (checked December 19, 2026); a Zigbee or Thread adapter is extra. The optional Home Assistant Link subscription is recommended for Google or Alexa voice control.
+- A smart plug is an easy first device: it needs no wiring and makes an existing lamp switchable.
+- Before buying a Wi-Fi device, check which Wi-Fi band it needs, and keep the Matter setup code that comes with a Matter device.
+- Cutting power at the wall switch also cuts off a smart bulb. Leave that switch on, or use a smart switch or button instead.
+- Buying before checking that a device works with your hub and whether any feature needs a paid subscription.
+- Skipping security basics: install updates, use unique passwords, and turn on two-factor sign-in where offered.
+- Do I need a smart home hub?
+- Not for every device. Wi-Fi devices often work with their own app, but Zigbee devices need a coordinator, Thread devices need a border router, and a hub is what joins different brands into shared automations.
+- Is there a smart home starter kit for beginners?
+- Some brands sell kits, but you can assemble your own: a hub, one smart plug or bulb, and one sensor. Before buying a kit, check that its devices use Matter or Zigbee and work with the hub you chose.
+- Can I control my TV and air conditioner too?
+- If they have an infrared remote, an IR hub such as SwitchBot Hub Mini can send the remote\'s commands. Check that your model is supported before buying.
+- [Home Assistant Green](https://www.home-assistant.io/green/): price and add-on radios
+- [Home Assistant Zigbee (ZHA) documentation](https://www.home-assistant.io/integrations/zha/): Zigbee coordinators
+- [Apple Support: Thread border routers](https://support.apple.com/en-us/102078)
+- [Google Nest Help: Thread](https://support.google.com/googlenest/answer/9249088?hl=en)
+- [Amazon Developer: Thread support](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot API documentation](https://github.com/OpenWonderLabs/SwitchBotAPI): infrared remote devices
+- New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations.
+- المنزل الذكي للمبتدئين ⁨2026⁩: أي مركز ومن أين تبدأ
+- جديد على المنازل الذكية؟ ماذا تشتري أولًا، وهل تحتاج إلى مركز، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة خطوة بخطوة.
+- هل تحتاج إلى مركز للمنزل الذكي؟
+- **ليس دائمًا: كثير من أجهزة Wi-Fi يعمل بتطبيق الشركة المصنّعة، أما أجهزة Zigbee فتحتاج إلى منسّق، وأجهزة Thread إلى موجّه حدودي.** يفيدك المركز عندما تريد أن تعمل علامات مختلفة معًا في تطبيق واحد وأتمتات مشتركة.
+- يُتحكم به غالبًا بتطبيق الشركة
+- سماعة ذكية أو مركز يضيفه إلى تطبيق واحد
+- مدمج في مراكز كثيرة أو قطعة USB
+- مدمج في بعض السماعات وأجهزة التلفاز والمراكز
+- يحل محل جهاز التحكم عن بُعد
+- **أجهزة مستقلة أم مركز:** الأجهزة المستقلة سريعة الإعداد لكنها تتوزع غالبًا على عدة تطبيقات. المركز يجمعها ويتيح لمستشعر واحد تشغيل جهاز آخر.
+- **يمكنك البدء دون مركز وإضافته لاحقًا.** يمكن إضافة أجهزة Matter إلى متحكم متوافق، فاختر Matter أو Zigbee إن كنت ستتوسع.
+- **أمثلة على موجّهات Thread الحدودية:** HomePod mini وHomePod (الجيل الثاني) وApple TV 4K (الجيل الثاني، أو الثالث بمنفذ Ethernet) وNest Hub (الجيل الثاني) وNest Wifi Pro وGoogle TV Streamer (4K) وEcho (الجيل الرابع).
+- السعر الموصى به لجهاز [Home Assistant Green](https://www.home-assistant.io/green/) هو 199 دولارًا أمريكيًا قبل الضريبة (تم التحقق في 19 ديسمبر 2026)؛ ومحوّل Zigbee أو Thread يُشترى منفصلًا، وقد تختلف الأسعار المحلية. يُوصى بالاشتراك الاختياري Home Assistant Link للتحكم الصوتي عبر Google أو Alexa.
+- القابس الذكي جهاز أول سهل: لا يحتاج إلى تمديدات ويجعل مصباحك الحالي قابلًا للتحكم.
+- قبل شراء جهاز Wi-Fi تحقّق من نطاق Wi-Fi الذي يحتاجه، واحتفظ برمز الإعداد لأجهزة Matter.
+- قطع الكهرباء من مفتاح الحائط يفصل المصباح الذكي أيضًا. أبقِ المفتاح مشغّلًا أو استخدم مفتاحًا أو زرًا ذكيًا.
+- الشراء دون التحقق من توافق الجهاز مع مركزك ومن وجود ميزات تتطلب اشتراكًا مدفوعًا.
+- إهمال أساسيات الأمان: ثبّت التحديثات واستخدم كلمات مرور فريدة وفعّل التحقق بخطوتين إن توفر.
+- هل أحتاج إلى مركز للمنزل الذكي؟
+- ليس لكل جهاز. أجهزة Wi-Fi تعمل غالبًا بتطبيقها، لكن Zigbee يحتاج إلى منسّق وThread إلى موجّه حدودي، والمركز هو ما يجمع العلامات المختلفة في أتمتات مشتركة.
+- هل يوجد طقم منزل ذكي للمبتدئين؟
+- تبيع بعض العلامات أطقمًا، ويمكنك تجميع طقمك: مركز وقابس أو مصباح ذكي ومستشعر. قبل شراء طقم تأكد أن أجهزته تدعم Matter أو Zigbee وتعمل مع مركزك.
+- هل يمكنني التحكم بالتلفاز والمكيف أيضًا؟
+- إذا كانا يعملان بجهاز تحكم بالأشعة تحت الحمراء، فيمكن لمركز مثل SwitchBot Hub Mini إرسال أوامره. تأكد من دعم طرازك قبل الشراء.
+- [Home Assistant Green](https://www.home-assistant.io/green/): السعر ومحوّلات الراديو
+- [توثيق Zigbee (ZHA) في Home Assistant](https://www.home-assistant.io/integrations/zha/): منسّقات Zigbee
+- [دعم Apple: موجّهات Thread الحدودية](https://support.apple.com/en-us/102078) (بالإنجليزية)
+- [مساعدة Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=ar)
+- [Amazon Developer: دعم Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html) (بالإنجليزية)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [توثيق واجهة SwitchBot البرمجية](https://github.com/OpenWonderLabs/SwitchBotAPI): أجهزة الأشعة تحت الحمراء
+- جديد على المنازل الذكية؟ ماذا تشتري أولًا، وهل تحتاج إلى مركز، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة خطوة بخطوة.
+- Smart Home für Anfänger: Brauchen Sie einen Hub, was kaufen Sie zuerst und wie richten Sie den ersten Raum ein? Schritt für Schritt mit lokalen Geräten.
+- Brauchen Sie einen Smart-Home-Hub?
+- **Nicht immer: Ein WLAN-Gerät läuft oft über die App des Herstellers, Zigbee-Geräte brauchen dagegen einen Koordinator und Thread-Geräte einen Border Router.** Ein Hub lohnt sich, sobald Geräte mehrerer Marken in einer App und in gemeinsamen Automatisierungen zusammenarbeiten sollen.
+- Oft über die Hersteller-App steuerbar
+- Lautsprecher oder Hub bindet es in eine App ein
+- In vielen Hubs enthalten oder als USB-Stick
+- In manchen Lautsprechern, TV-Boxen und Hubs
+- Ersetzt die Fernbedienung des Geräts
+- **Einzelgeräte oder Hub:** Einzelgeräte sind schnell eingerichtet, verteilen sich aber oft auf mehrere Apps. Ein Hub bündelt sie, sodass ein Sensor auch ein Gerät anderer Art schalten kann.
+- **Sie können ohne Hub beginnen und ihn später ergänzen.** Matter-Geräte lassen sich in einen kompatiblen Controller aufnehmen; wählen Sie deshalb Matter oder Zigbee, wenn Sie wachsen möchten.
+- **Beispiele für Thread Border Router:** HomePod mini, HomePod (2. Generation), Apple TV 4K (2. Generation oder 3. Generation mit Ethernet), Nest Hub (2. Generation), Nest Wifi Pro, Google TV Streamer (4K) und Echo (4. Generation).
+- [Home Assistant Green](https://www.home-assistant.io/green/) hat eine unverbindliche Preisempfehlung von 179 € inklusive Steuern (Stand 19. Dezember 2026); ein Zigbee- oder Thread-Adapter kostet extra. Das optionale Abo Home Assistant Link wird für die Sprachsteuerung über Google oder Alexa empfohle
+- Eine smarte Steckdose ist ein einfaches erstes Gerät: Sie braucht keine Verkabelung und macht eine vorhandene Lampe schaltbar.
+- Prüfen Sie vor dem Kauf eines WLAN-Geräts, welches WLAN-Band es benötigt, und bewahren Sie bei Matter-Geräten den Einrichtungscode auf.
+- Wird die Lampe am Wandschalter stromlos, ist auch die smarte Glühlampe nicht erreichbar. Lassen Sie den Schalter an oder nutzen Sie einen smarten Schalter oder Taster.
+- Kaufen, ohne zu prüfen, ob das Gerät mit Ihrem Hub funktioniert und ob Funktionen ein kostenpflichtiges Abo erfordern.
+- Sicherheitsgrundlagen auslassen: Updates einspielen, eigene Passwörter verwenden und, wo angeboten, die Zwei-Faktor-Anmeldung aktivieren.
+- Brauche ich einen Smart-Home-Hub?
+- Nicht für jedes Gerät. WLAN-Geräte funktionieren oft mit eigener App, Zigbee-Geräte brauchen aber einen Koordinator und Thread-Geräte einen Border Router. Erst ein Hub verbindet verschiedene Marken in gemeinsamen Automatisierungen.
+- Gibt es ein Smart-Home-Starterset für Einsteiger?
+- Manche Marken verkaufen Sets, Sie können aber selbst zusammenstellen: Hub, eine smarte Steckdose oder Lampe und ein Sensor. Prüfen Sie vor dem Kauf eines Sets, ob die Geräte Matter oder Zigbee nutzen und mit Ihrem Hub funktionieren.
+- Kann ich auch Fernseher und Klimagerät steuern?
+- Wenn sie eine Infrarot-Fernbedienung haben, kann ein IR-Hub wie der SwitchBot Hub Mini deren Befehle senden. Prüfen Sie vor dem Kauf, ob Ihr Modell unterstützt wird.
+- [Home Assistant Green](https://www.home-assistant.io/green/): Preis und Funkadapter
+- [Home-Assistant-Dokumentation zu Zigbee (ZHA)](https://www.home-assistant.io/integrations/zha/): Zigbee-Koordinatoren
+- [Apple Support: Thread Border Router](https://support.apple.com/de-de/102078)
+- [Google-Nest-Hilfe: Thread](https://support.google.com/googlenest/answer/9249088?hl=de)
+- [Amazon Developer: Thread-Unterstützung](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot-API-Dokumentation](https://github.com/OpenWonderLabs/SwitchBotAPI): Infrarot-Geräte
+- Smart Home für Anfänger: Brauchen Sie einen Hub, was kaufen Sie zuerst und wie richten Sie den ersten Raum ein? Schritt für Schritt mit lokalen Geräten.
+- ¿Nuevo en smart home? Qué comprar primero, si necesitas un hub y cómo montar una habitación con dispositivos locales y automatizaciones sencillas.
+- ¿Necesitas un hub de smart home?
+- **No siempre: un dispositivo Wi-Fi suele funcionar con la app de su fabricante, mientras que Zigbee necesita un coordinador y Thread un router de borde.** Un hub compensa cuando quieres que varias marcas funcionen juntas en una sola app y con automatizaciones comunes.
+- Suele controlarse con la app del fabricante
+- Un altavoz o hub lo añade a una sola app
+- Incluido en muchos hubs, o en memoria USB
+- Lo traen algunos altavoces, TV boxes y hubs
+- Sustituye al mando del aparato
+- **Dispositivos sueltos o hub:** los sueltos se configuran rápido, pero a menudo quedan repartidos en varias apps. Un hub los reúne y permite que un sensor active otro dispositivo.
+- **Puedes empezar sin hub y añadirlo después.** Los dispositivos Matter se pueden añadir a un controlador compatible; elige Matter o Zigbee si piensas crecer.
+- **Ejemplos de routers de borde Thread:** HomePod mini, HomePod (2.ª generación), Apple TV 4K (2.ª generación, o 3.ª con Ethernet), Nest Hub (2.ª generación), Nest Wifi Pro, Google TV Streamer (4K) y Echo (4.ª generación).
+- [Home Assistant Green](https://www.home-assistant.io/green/) tiene un precio recomendado de 179 € con impuestos o 199 US$ sin ellos (comprobado el 19 de diciembre de 2026); el adaptador Zigbee o Thread va aparte. La suscripción opcional Home Assistant Link se recomienda para el control por voz con G
+- Un enchufe inteligente es un buen primer dispositivo: no necesita cableado y permite controlar una lámpara que ya tienes.
+- Antes de comprar un dispositivo Wi-Fi, comprueba qué banda Wi-Fi necesita y guarda el código de configuración de los dispositivos Matter.
+- Cortar la corriente en el interruptor de la pared deja sin conexión a la bombilla inteligente. Déjalo encendido o usa un interruptor o botón inteligente.
+- Comprar sin comprobar que el dispositivo funciona con tu hub y si alguna función exige una suscripción de pago.
+- Saltarse la seguridad básica: instala actualizaciones, usa contraseñas únicas y activa la verificación en dos pasos cuando exista.
+- ¿Necesito un hub de smart home?
+- No para todos los dispositivos. Los Wi-Fi suelen funcionar con su propia app, pero Zigbee necesita un coordinador y Thread un router de borde; el hub une marcas distintas en automatizaciones comunes.
+- ¿Hay kits de inicio de smart home para principiantes?
+- Algunas marcas venden kits, pero puedes montar el tuyo: un hub, un enchufe o bombilla y un sensor. Antes de comprar un kit, comprueba que sus dispositivos usan Matter o Zigbee y funcionan con tu hub.
+- ¿Puedo controlar también la tele y el aire acondicionado?
+- Si tienen mando por infrarrojos, un hub IR como SwitchBot Hub Mini puede enviar sus órdenes. Comprueba que tu modelo es compatible antes de comprar.
+- [Home Assistant Green](https://www.home-assistant.io/green/): precio y adaptadores de radio
+- [Documentación de Zigbee (ZHA) de Home Assistant](https://www.home-assistant.io/integrations/zha/): coordinadores Zigbee
+- [Soporte de Apple: routers de borde Thread](https://support.apple.com/es-es/102078)
+- [Ayuda de Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=es)
+- [Amazon Developer: compatibilidad con Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [Documentación de la API de SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI): dispositivos infrarrojos
+- ¿Nuevo en smart home? Qué comprar primero, si necesitas un hub y cómo montar una habitación con dispositivos locales y automatizaciones sencillas.
+- 스마트홈 입문 2026: 원룸 최소 구성과 허브 고르기
+- 스마트홈이 처음이라면? 원룸에서 먼저 살 것, 허브가 필요한 경우, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.
+- **항상 필요한 것은 아닙니다. Wi-Fi 기기는 제조사 앱으로 쓰는 경우가 많지만, Zigbee 기기에는 코디네이터가, Thread 기기에는 보더 라우터가 필요합니다.** 여러 브랜드 기기를 하나의 앱과 공통 자동화로 묶고 싶을 때 허브가 유용합니다.
+- **단독 기기와 허브의 차이:** 단독 기기는 설정이 빠르지만 앱이 여러 개로 나뉘기 쉽습니다. 허브로 묶으면 한 센서가 다른 기기를 작동시킬 수 있습니다.
+- **허브 없이 시작한 뒤 나중에 추가할 수 있습니다.** Matter 기기는 호환 컨트롤러에 추가할 수 있으므로, 확장 계획이 있다면 Matter나 Zigbee를 고르십시오.
+- **Thread 보더 라우터 예시:** HomePod mini, HomePod(2세대), Apple TV 4K(2세대, 또는 3세대 이더넷 모델), Nest Hub(2세대), Nest Wifi Pro, Google TV Streamer(4K), Echo(4세대).
+- **여러 브랜드를 섞을 때:** 필요한 컨트롤러 수는 기기의 통신 방식에 따라 다릅니다. [Matter](https://csa-iot.org/all-solutions/matter/)는 SmartThings를 포함한 여러 플랫폼에서 사용되므로, 구매 전 Matter 지원 여부를 확인하십시오.
+- [Home Assistant Green](https://www.home-assistant.io/green/)의 권장 소비자가는 세금 별도 199달러입니다(2026년 12월 19일 확인). Zigbee·Thread 어댑터는 별도이며 국내 판매가는 다를 수 있습니다. Google이나 Alexa 음성 제어에는 선택형 구독 서비스 Home Assistant Link가 권장됩니다.
+- 첫 기기로는 스마트 플러그가 간편합니다. 배선 작업 없이 기존 조명을 켜고 끌 수 있습니다.
+- Wi-Fi 기기를 사기 전에 필요한 Wi-Fi 주파수 대역을 확인하고, Matter 기기의 설정 코드는 보관하십시오.
+- 벽 스위치로 전원을 끄면 스마트 전구도 제어할 수 없습니다. 스위치는 켜 두거나 스마트 스위치·버튼을 사용하십시오.
+- 보유한 허브와 호환되는지, 유료 구독이 필요한 기능이 있는지 확인하지 않고 구매하는 것.
+- 기본 보안 생략: 업데이트를 설치하고, 고유한 비밀번호를 쓰고, 지원하면 2단계 인증을 켜십시오.
+- 모든 기기에 필요한 것은 아닙니다. Wi-Fi 기기는 전용 앱으로 쓰는 경우가 많지만 Zigbee는 코디네이터, Thread는 보더 라우터가 필요합니다. 여러 브랜드를 함께 자동화할 때 허브가 유용합니다.
+- 원룸 스마트홈 스타터 키트가 필요합니까, 뭘 먼저 사야 합니까?
+- 키트가 꼭 필요하지는 않습니다. 브랜드별 키트도 있지만 허브, 스마트 플러그나 전구, 센서 하나로 직접 구성할 수 있습니다. 키트를 사기 전에 Matter나 Zigbee를 지원하고 허브와 호환되는지 확인하십시오.
+- 적외선 리모컨을 쓰는 가전이라면 SwitchBot Hub Mini 같은 적외선 허브가 리모컨 신호를 보낼 수 있습니다. 구매 전에 지원 여부를 확인하십시오.
+- [Home Assistant Green](https://www.home-assistant.io/green/): 가격 및 무선 어댑터
+- [Home Assistant Zigbee(ZHA) 문서](https://www.home-assistant.io/integrations/zha/): Zigbee 코디네이터
+- [Apple 지원: Thread 보더 라우터](https://support.apple.com/en-us/102078) (영문)
+- [Google Nest 고객센터: Thread](https://support.google.com/googlenest/answer/9249088?hl=ko)
+- [Amazon Developer: Thread 지원](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html) (영문)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot API 문서](https://github.com/OpenWonderLabs/SwitchBotAPI): 적외선 가전
+- 스마트홈이 처음이라면? 원룸에서 먼저 살 것, 허브가 필요한 경우, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.
+- Maison Connectée Débutant 2026 : Quel Hub, Où Commencer
+- Maison connectée pour débutant : quoi acheter en premier, faut-il un hub et comment démarrer sans abonnement obligatoire, pièce par pièce, en local.
+- Faut-il un hub pour une maison connectée ?
+- **Pas toujours : un appareil Wi-Fi fonctionne souvent avec l\'application de son fabricant, alors que Zigbee exige un coordinateur et Thread un routeur de bordure.** Un hub devient utile quand vous voulez réunir plusieurs marques dans une application et des automatisations communes.
+- Souvent piloté par l\'application du fabricant
+- Une enceinte ou un hub l\'ajoute à une application
+- Intégré à de nombreux hubs, ou clé USB
+- Routeur de bordure Thread
+- Présent dans certaines enceintes, box et hubs
+- Remplace la télécommande de l\'appareil
+- **Appareils autonomes ou hub :** les appareils autonomes s\'installent vite mais se répartissent souvent entre plusieurs applications. Un hub les regroupe et permet à un capteur d\'en commander un autre.
+- **Vous pouvez commencer sans hub et l\'ajouter ensuite.** Les appareils Matter peuvent être ajoutés à un contrôleur compatible : choisissez Matter ou Zigbee si vous comptez agrandir.
+- **Exemples de routeurs de bordure Thread :** HomePod mini, HomePod (2e génération), Apple TV 4K (2e génération, ou 3e génération avec Ethernet), Nest Hub (2e génération), Nest Wifi Pro, Google TV Streamer (4K) et Echo (4e génération).
+- [Home Assistant Green](https://www.home-assistant.io/green/) a un prix public conseillé de 179 € taxes comprises (vérifié le 19 décembre 2026) ; un adaptateur Zigbee ou Thread est en plus. L\'abonnement facultatif Home Assistant Link est recommandé pour la commande vocale Google ou Alexa.
+- Une prise connectée est un premier appareil facile : aucun câblage, et une lampe existante devient pilotable.
+- Avant d\'acheter un appareil Wi-Fi, vérifiez la bande Wi-Fi qu\'il demande et conservez le code de configuration des appareils Matter.
+- Couper le courant à l\'interrupteur mural rend aussi l\'ampoule connectée injoignable. Laissez l\'interrupteur allumé, ou utilisez un interrupteur ou un bouton connecté.
+- Acheter sans vérifier que l\'appareil fonctionne avec votre hub et si certaines fonctions exigent un abonnement payant.
+- Négliger la sécurité de base : installer les mises à jour, utiliser des mots de passe uniques et activer la double authentification quand elle existe.
+- Ai-je besoin d\'un hub de maison connectée ?
+- Pas pour chaque appareil. Les appareils Wi-Fi fonctionnent souvent avec leur propre application, mais Zigbee exige un coordinateur et Thread un routeur de bordure ; le hub réunit les marques dans des automatisations communes.
+- Existe-t-il un kit de démarrage pour débutants ?
+- Certaines marques vendent des kits, mais vous pouvez composer le vôtre : un hub, une prise ou une ampoule connectée et un capteur. Avant d\'acheter un kit, vérifiez que ses appareils utilisent Matter ou Zigbee et fonctionnent avec votre hub.
+- Puis-je aussi piloter la télévision et la climatisation ?
+- Si elles ont une télécommande infrarouge, un hub IR comme le SwitchBot Hub Mini peut envoyer ses commandes. Vérifiez que votre modèle est pris en charge avant d\'acheter.
+- [Home Assistant Green](https://www.home-assistant.io/green/) : prix et adaptateurs radio
+- [Documentation Zigbee (ZHA) de Home Assistant](https://www.home-assistant.io/integrations/zha/) : coordinateurs Zigbee
+- [Assistance Apple : routeurs de bordure Thread](https://support.apple.com/en-us/102078) (en anglais)
+- [Aide Google Nest : Thread](https://support.google.com/googlenest/answer/9249088?hl=fr)
+- [Amazon Developer : prise en charge de Thread](https://developer.amazon.com/fr-FR/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance : Matter](https://csa-iot.org/all-solutions/matter/)
+- [Documentation API SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI) : appareils infrarouges
+- Maison connectée pour débutant : quoi acheter en premier, faut-il un hub et comment démarrer sans abonnement obligatoire, pièce par pièce, en local.
+- スマートホーム初心者向けに、最初に買うもの、ハブが必要なケース、ローカル対応機器を使った一部屋の整え方と簡単な自動化を、順を追って解説します。
+- **必ずしも必要ではありません。Wi-Fi機器はメーカーのアプリで使えることが多い一方、Zigbee機器にはコーディネーター、Thread機器にはボーダールーターが必要です。** 複数メーカーの機器を一つのアプリと共通の自動化でまとめたいときに、ハブが役立ちます。
+- **単体機器とハブの違い：** 単体機器は設定が簡単ですが、アプリが分かれがちです。ハブでまとめると、あるセンサーをきっかけに別の機器を動かせます。
+- **ハブなしで始めて、後から追加することもできます。** Matter機器は対応コントローラーに登録できるため、拡張する予定ならMatterかZigbeeを選びましょう。
+- **Threadボーダールーターの例：** HomePod mini、HomePod（第2世代）、Apple TV 4K（第2世代、または第3世代のEthernetモデル）、Nest Hub（第2世代）、Nest Wifi Pro、Google TV Streamer（4K）、Echo（第4世代）。
+- [Home Assistant Green](https://www.home-assistant.io/green/) の希望小売価格は税抜199米ドルです（2026年12月19日確認）。ZigbeeやThreadのアダプターは別売りで、日本での販売価格は異なる場合があります。GoogleやAlexaで音声操作するには、任意の有料サービスHome Assistant Linkが推奨されています。
+- 最初の機器にはスマートプラグが手軽です。配線工事なしで、今ある照明をオン・オフできるようになります。
+- Wi-Fi機器を買う前に必要なWi-Fiの周波数帯を確認し、Matter機器の設定コードは保管しておきましょう。
+- 壁のスイッチで電源を切ると、スマート電球は操作できなくなります。スイッチは入れたままにするか、スマートスイッチやボタンを使いましょう。
+- 手持ちのハブで使えるか、有料サブスクリプションが必要な機能がないかを確認せずに買うこと。
+- 基本のセキュリティを省くこと。更新を適用し、使い回さないパスワードを使い、二段階認証があれば有効にしましょう。
+- すべての機器に必要なわけではありません。Wi-Fi機器は専用アプリで使えることが多いですが、Zigbeeはコーディネーター、Threadはボーダールーターが必要です。メーカーをまたぐ自動化にはハブが役立ちます。
+- メーカー各社のセットもありますが、ハブ、スマートプラグか電球、センサー1個で自分でも組めます。キットを買う前に、MatterかZigbee対応で手持ちのハブで使えるか確認してください。
+- 赤外線リモコン対応の家電なら、SwitchBot Hub Miniなどの赤外線ハブでリモコン信号を送れます。購入前に対応を確認してください。
+- [Home Assistant Green](https://www.home-assistant.io/green/)：価格と無線アダプター
+- [Home AssistantのZigbee（ZHA）ドキュメント](https://www.home-assistant.io/integrations/zha/)：Zigbeeコーディネーター
+- [Appleサポート：Threadボーダールーター](https://support.apple.com/ja-jp/102078)
+- [Google Nestヘルプ：Thread](https://support.google.com/googlenest/answer/9249088?hl=ja)
+- [Amazon Developer：Thread対応](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance：Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot APIドキュメント](https://github.com/OpenWonderLabs/SwitchBotAPI)：赤外線家電
+- スマートホーム初心者向けに、最初に買うもの、ハブが必要なケース、ローカル対応機器を使った一部屋の整え方と簡単な自動化を、順を追って解説します。
+- Novo em casa inteligente? O que comprar primeiro, se você precisa de um hub e como montar um cômodo com dispositivos locais e automações simples.
+- Você precisa de um hub de casa inteligente?
+- **Nem sempre: um aparelho Wi-Fi costuma funcionar pelo app do fabricante, enquanto Zigbee precisa de um coordenador e Thread de um roteador de borda.** Um hub compensa quando você quer várias marcas em um só app e com automações em comum.
+- Muitas vezes controlado pelo app do fabricante
+- Alto-falante ou hub o coloca em um só app
+- Embutido em muitos hubs ou em um pendrive USB
+- Presente em certos alto-falantes, TV boxes e hubs
+- Faz o papel do controle remoto
+- **Aparelhos avulsos ou hub:** os avulsos são rápidos de configurar, mas costumam ficar espalhados em vários apps. Um hub os reúne e permite que um sensor acione outro aparelho.
+- **Você pode começar sem hub e adicionar depois.** Aparelhos Matter podem ser adicionados a um controlador compatível; prefira Matter ou Zigbee se pretende crescer.
+- **Exemplos de roteadores de borda Thread:** HomePod mini, HomePod (2ª geração), Apple TV 4K (2ª geração, ou 3ª com Ethernet), Nest Hub (2ª geração), Nest Wifi Pro, Google TV Streamer (4K) e Echo (4ª geração).
+- O [Home Assistant Green](https://www.home-assistant.io/green/) tem preço sugerido de US$ 199 sem impostos (verificado em 19 de dezembro de 2026); o adaptador Zigbee ou Thread é à parte, e o preço no Brasil pode variar bastante por causa dos impostos de importação. A assinatura opcional Home Assistan
+- Uma tomada inteligente é um bom primeiro aparelho: não exige fiação e permite controlar um abajur que você já tem.
+- Antes de comprar um aparelho Wi-Fi, veja qual banda de Wi-Fi ele exige e guarde o código de configuração dos aparelhos Matter.
+- Cortar a energia no interruptor da parede também desliga a lâmpada inteligente da rede. Deixe-o ligado ou use um interruptor ou botão inteligente.
+- Comprar sem conferir se o aparelho funciona com o seu hub e se algum recurso exige assinatura paga.
+- Pular o básico de segurança: instale atualizações, use senhas únicas e ative a verificação em duas etapas quando houver.
+- Preciso de um hub de casa inteligente?
+- Não para todo aparelho. Os de Wi-Fi costumam funcionar com o próprio app, mas Zigbee precisa de um coordenador e Thread de um roteador de borda; o hub une marcas diferentes em automações em comum.
+- Existe kit inicial de casa inteligente para iniciantes?
+- Algumas marcas vendem kits, mas você pode montar o seu: um hub, uma tomada ou lâmpada e um sensor. Antes de comprar um kit, confira se os aparelhos usam Matter ou Zigbee e funcionam com o seu hub.
+- Dá para controlar também a TV e o ar-condicionado?
+- Se eles têm controle por infravermelho, um hub IR como o SwitchBot Hub Mini pode enviar os comandos. Confirme se o seu modelo é compatível antes de comprar.
+- [Home Assistant Green](https://www.home-assistant.io/green/): preço e adaptadores de rádio
+- [Documentação de Zigbee (ZHA) do Home Assistant](https://www.home-assistant.io/integrations/zha/): coordenadores Zigbee
+- [Suporte da Apple: roteadores de borda Thread](https://support.apple.com/pt-br/102078)
+- [Ajuda do Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=pt-BR)
+- [Amazon Developer: suporte a Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [Documentação da API SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI): aparelhos infravermelhos
+- Novo em casa inteligente? O que comprar primeiro, se você precisa de um hub e como montar um cômodo com dispositivos locais e automações simples.
+- 智能家居新手入门：先买什么、是否需要中枢，如何用支持本地控制的设备和简单自动化一步步搭建第一个房间，并避开布线、订阅和兼容性方面的常见错误。
+- **不一定：Wi-Fi 设备通常可以用厂商自己的 App，而 Zigbee 设备需要协调器，Thread 设备需要边界路由器。** 当你想让多个品牌在同一个 App 里联动时，中枢才真正有价值。
+- **单独设备与中枢的区别：** 单独设备上手快，但常常分散在多个 App 里。中枢把它们集中起来，让一个传感器可以触发另一台设备。
+- **可以先不买中枢，以后再加。** Matter 设备可以添加到兼容的控制器中，计划扩展时优先选 Matter 或 Zigbee。
+- **Thread 边界路由器示例：** HomePod mini、HomePod（第 2 代）、Apple TV 4K（第 2 代，或带以太网的第 3 代）、Nest Hub（第 2 代）、Nest Wifi Pro、Google TV Streamer（4K）和 Echo（第 4 代）。
+- [Home Assistant Green](https://www.home-assistant.io/green/) 的建议零售价为 199 美元（不含税，2026 年 12 月 19 日核对）；Zigbee 或 Thread 适配器另购。用 Google 或 Alexa 语音控制时，建议订阅可选服务 Home Assistant Link。
+- 智能插座是很好的第一件设备：无需布线，就能让现有台灯可控。
+- 购买 Wi-Fi 设备前先确认它需要哪个 Wi-Fi 频段，Matter 设备的设置码请保存好。
+- 用墙壁开关断电后，智能灯泡也会离线。请保持开关常开，或改用智能开关、按钮。
+- 没确认设备能否配合你的中枢、哪些功能需要付费订阅就下单。
+- 忽略基本安全：及时更新、使用不重复的密码，支持时开启两步验证。
+- 并非每台设备都需要。Wi-Fi 设备常可用自带 App，但 Zigbee 需要协调器，Thread 需要边界路由器；跨品牌联动则要靠中枢。
+- 部分品牌有套装，也可以自己搭：一个中枢、一个智能插座或灯泡、一个传感器。买套装前先确认设备支持 Matter 或 Zigbee，并能配合你的中枢。
+- 如果它们使用红外遥控器，SwitchBot Hub Mini 这类红外中枢可以发送遥控指令。购买前请确认型号是否支持。
+- [Home Assistant Green](https://www.home-assistant.io/green/)：价格与无线适配器
+- [Home Assistant Zigbee（ZHA）文档](https://www.home-assistant.io/integrations/zha/)：Zigbee 协调器
+- [Apple 支持：Thread 边界路由器](https://support.apple.com/en-us/102078)（英文）
+- [Google Nest 帮助：Thread](https://support.google.com/googlenest/answer/9249088?hl=zh-Hans)
+- [Amazon Developer：Thread 支持](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance：Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot API 文档](https://github.com/OpenWonderLabs/SwitchBotAPI)：红外家电
+- 智能家居新手入门：先买什么、是否需要中枢，如何用支持本地控制的设备和简单自动化一步步搭建第一个房间，并避开布线、订阅和兼容性方面的常见错误。
+
+## 2026-12-19 (vs origin/main)
+- New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations.
+- Pick one hub, start with a single room, add a few local-capable devices (bulbs, a sensor, a plug), and set up one or two automations. Get that working before expanding. Choosing a local-first hub such as Home Assistant from the start helps keep your data private and can save you re-doing your setup 
+- Do You Need a Smart Home Hub?
+- **Not always: a Wi-Fi device can run from its maker\'s app, while Zigbee devices need a coordinator and Thread devices need a border router.** A hub pays off once you want devices from several brands to work together in one app and one set of automations.
+- Often controlled through the maker\'s app
+- A smart speaker or hub adds it to one app
+- Built into many hubs, or a USB stick
+- Some speakers, TV boxes and hubs have one
+- Stands in for the appliance\'s remote
+- **Standalone devices or a hub:** standalone devices are quick to set up but are often split across several apps. A hub puts them in one place and lets one device\'s sensor switch another on.
+- **You can start without a hub and add one later.** Matter devices can be added to a compatible controller, so choose Matter or Zigbee if you plan to grow.
+- **Examples of Thread border routers:** HomePod mini, HomePod (2nd generation), Apple TV 4K (2nd generation, or 3rd generation with Ethernet), Nest Hub (2nd gen), Nest Wifi Pro, Google TV Streamer (4K), and Echo (4th Gen).
+- **Mixing brands:** how many controllers you need depends on how your devices connect. [Matter](https://csa-iot.org/all-solutions/matter/) is used on several platforms, including SmartThings, so check for Matter support before you buy.
+- [Home Assistant Green](https://www.home-assistant.io/green/) has a recommended price of US$199 before tax or €179 including tax (checked December 19, 2026); a Zigbee or Thread adapter is extra. The optional Home Assistant Link subscription is recommended for Google or Alexa voice control.
+- A smart plug is an easy first device: it needs no wiring and makes an existing lamp switchable.
+- Before buying a Wi-Fi device, check which Wi-Fi band it needs, and keep the Matter setup code that comes with a Matter device.
+- Cutting power at the wall switch also cuts off a smart bulb. Leave that switch on, or use a smart switch or button instead. Have a qualified electrician install any in-wall switch.
+- Buying before checking that a device works with your hub and whether any feature needs a paid subscription.
+- Skipping security basics: install updates, use unique passwords, and turn on two-factor sign-in where offered.
+- Do I need a smart home hub?
+- Not for every device. Wi-Fi devices often work with their own app, but Zigbee devices need a coordinator, Thread devices need a border router, and a hub is what joins different brands into shared automations.
+- Is there a smart home starter kit for beginners?
+- Some brands sell kits, but you can assemble your own: a hub, one smart plug or bulb, and one sensor. Before buying a kit, check that its devices use Matter or Zigbee and work with the hub you chose.
+- Can I control my TV and air conditioner too?
+- If they have an infrared remote, an IR hub such as SwitchBot Hub Mini can send the remote\'s commands. Check that your model is supported before buying.
+- [Home Assistant Green](https://www.home-assistant.io/green/): price and add-on radios
+- [Home Assistant Zigbee (ZHA) documentation](https://www.home-assistant.io/integrations/zha/): Zigbee coordinators
+- [Apple Support: Thread border routers](https://support.apple.com/en-us/102078)
+- [Google Nest Help: Thread](https://support.google.com/googlenest/answer/9249088?hl=en)
+- [Amazon Developer: Thread support](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot API documentation](https://github.com/OpenWonderLabs/SwitchBotAPI): infrared remote devices
+- New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations.
+- المنزل الذكي للمبتدئين ⁨2026⁩: أي مركز ومن أين تبدأ
+- جديد على المنازل الذكية؟ ماذا تشتري أولًا، وهل تحتاج إلى مركز، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة خطوة بخطوة.
+- اختر مركزًا، وابدأ بغرفة واحدة، وأضف عدة أجهزة ذات قدرة محلية (مصابيح وحساسًا وقابس)، وأعدّ أتمتة أو اثنتين. اجعل ذلك يعمل قبل التوسع. اختيار مركز محلي أولًا مثل Home Assistant من البداية يساعد على إبقاء بياناتك خاصة وقد يوفّر عليك إعادة إعداد نظامك لاحقًا.
+- هل تحتاج إلى مركز للمنزل الذكي؟
+- **ليس دائمًا: كثير من أجهزة Wi-Fi يعمل بتطبيق الشركة المصنّعة، أما أجهزة Zigbee فتحتاج إلى منسّق، وأجهزة Thread إلى موجّه حدودي.** يفيدك المركز عندما تريد أن تعمل علامات مختلفة معًا في تطبيق واحد وأتمتات مشتركة.
+- يُتحكم به غالبًا بتطبيق الشركة
+- سماعة ذكية أو مركز يضيفه إلى تطبيق واحد
+- مدمج في مراكز كثيرة أو قطعة USB
+- مدمج في بعض السماعات وأجهزة التلفاز والمراكز
+- يحل محل جهاز التحكم عن بُعد
+- **أجهزة مستقلة أم مركز:** الأجهزة المستقلة سريعة الإعداد لكنها تتوزع غالبًا على عدة تطبيقات. المركز يجمعها ويتيح لمستشعر واحد تشغيل جهاز آخر.
+- **يمكنك البدء دون مركز وإضافته لاحقًا.** يمكن إضافة أجهزة Matter إلى متحكم متوافق، فاختر Matter أو Zigbee إن كنت ستتوسع.
+- **أمثلة على موجّهات Thread الحدودية:** HomePod mini وHomePod (الجيل الثاني) وApple TV 4K (الجيل الثاني، أو الثالث بمنفذ Ethernet) وNest Hub (الجيل الثاني) وNest Wifi Pro وGoogle TV Streamer (4K) وEcho (الجيل الرابع).
+- **عند خلط العلامات:** يعتمد عدد المتحكمات المطلوبة على طريقة اتصال أجهزتك. يُستخدم [Matter](https://csa-iot.org/all-solutions/matter/) في منصات عدة، منها SmartThings، لذا تحقّق من دعم Matter قبل الشراء.
+- السعر الموصى به لجهاز [Home Assistant Green](https://www.home-assistant.io/green/) هو 199 دولارًا أمريكيًا قبل الضريبة (تم التحقق في 19 ديسمبر 2026)؛ ومحوّل Zigbee أو Thread يُشترى منفصلًا، وقد تختلف الأسعار المحلية. يُوصى بالاشتراك الاختياري Home Assistant Link للتحكم الصوتي عبر Google أو Alexa.
+- القابس الذكي جهاز أول سهل: لا يحتاج إلى تمديدات ويجعل مصباحك الحالي قابلًا للتحكم.
+- قبل شراء جهاز Wi-Fi تحقّق من نطاق Wi-Fi الذي يحتاجه، واحتفظ برمز الإعداد لأجهزة Matter.
+- قطع الكهرباء من مفتاح الحائط يفصل المصباح الذكي أيضًا. أبقِ المفتاح مشغّلًا أو استخدم مفتاحًا أو زرًا ذكيًا. يجب أن يتولى كهربائي مؤهل تركيب أي مفتاح داخل الجدار.
+- الشراء دون التحقق من توافق الجهاز مع مركزك ومن وجود ميزات تتطلب اشتراكًا مدفوعًا.
+- إهمال أساسيات الأمان: ثبّت التحديثات واستخدم كلمات مرور فريدة وفعّل التحقق بخطوتين إن توفر.
+- هل أحتاج إلى مركز للمنزل الذكي؟
+- ليس لكل جهاز. أجهزة Wi-Fi تعمل غالبًا بتطبيقها، لكن Zigbee يحتاج إلى منسّق وThread إلى موجّه حدودي، والمركز هو ما يجمع العلامات المختلفة في أتمتات مشتركة.
+- هل يوجد طقم منزل ذكي للمبتدئين؟
+- تبيع بعض العلامات أطقمًا، ويمكنك تجميع طقمك: مركز وقابس أو مصباح ذكي ومستشعر. قبل شراء طقم تأكد أن أجهزته تدعم Matter أو Zigbee وتعمل مع مركزك.
+- هل يمكنني التحكم بالتلفاز والمكيف أيضًا؟
+- إذا كانا يعملان بجهاز تحكم بالأشعة تحت الحمراء، فيمكن لمركز مثل SwitchBot Hub Mini إرسال أوامره. تأكد من دعم طرازك قبل الشراء.
+- [Home Assistant Green](https://www.home-assistant.io/green/): السعر ومحوّلات الراديو
+- [توثيق Zigbee (ZHA) في Home Assistant](https://www.home-assistant.io/integrations/zha/): منسّقات Zigbee
+- [دعم Apple: موجّهات Thread الحدودية](https://support.apple.com/en-us/102078) (بالإنجليزية)
+- [مساعدة Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=ar)
+- [Amazon Developer: دعم Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html) (بالإنجليزية)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [توثيق واجهة SwitchBot البرمجية](https://github.com/OpenWonderLabs/SwitchBotAPI): أجهزة الأشعة تحت الحمراء
+- جديد على المنازل الذكية؟ ماذا تشتري أولًا، وهل تحتاج إلى مركز، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة خطوة بخطوة.
+- Smart Home für Anfänger: Brauchen Sie einen Hub, was kaufen Sie zuerst und wie richten Sie den ersten Raum ein? Schritt für Schritt mit lokalen Geräten.
+- Wählen Sie einen Hub, beginnen Sie mit einem einzigen Raum, fügen Sie ein paar lokal-fähige Geräte hinzu (Leuchtmittel, einen Sensor, eine Steckdose) und richten Sie ein oder zwei Automatisierungen ein. Bringen Sie das zum Laufen, bevor Sie erweitern. Einen Local-First-Hub wie Home Assistant von Anf
+- Brauchen Sie einen Smart-Home-Hub?
+- **Nicht immer: Ein WLAN-Gerät läuft oft über die App des Herstellers, Zigbee-Geräte brauchen dagegen einen Koordinator und Thread-Geräte einen Border Router.** Ein Hub lohnt sich, sobald Geräte mehrerer Marken in einer App und in gemeinsamen Automatisierungen zusammenarbeiten sollen.
+- Oft über die Hersteller-App steuerbar
+- Lautsprecher oder Hub bindet es in eine App ein
+- In vielen Hubs enthalten oder als USB-Stick
+- In manchen Lautsprechern, TV-Boxen und Hubs
+- Ersetzt die Fernbedienung des Geräts
+- **Einzelgeräte oder Hub:** Einzelgeräte sind schnell eingerichtet, verteilen sich aber oft auf mehrere Apps. Ein Hub bündelt sie, sodass ein Sensor auch ein Gerät anderer Art schalten kann.
+- **Sie können ohne Hub beginnen und ihn später ergänzen.** Matter-Geräte lassen sich in einen kompatiblen Controller aufnehmen; wählen Sie deshalb Matter oder Zigbee, wenn Sie wachsen möchten.
+- **Beispiele für Thread Border Router:** HomePod mini, HomePod (2. Generation), Apple TV 4K (2. Generation oder 3. Generation mit Ethernet), Nest Hub (2. Generation), Nest Wifi Pro, Google TV Streamer (4K) und Echo (4. Generation).
+- **Marken mischen:** Wie viele Controller Sie brauchen, hängt davon ab, wie Ihre Geräte verbunden sind. [Matter](https://csa-iot.org/all-solutions/matter/) wird auf mehreren Plattformen genutzt, darunter SmartThings; prüfen Sie daher vor dem Kauf die Matter-Unterstützung.
+- [Home Assistant Green](https://www.home-assistant.io/green/) hat eine unverbindliche Preisempfehlung von 179 € inklusive Steuern (Stand 19. Dezember 2026); ein Zigbee- oder Thread-Adapter kostet extra. Das optionale Abo Home Assistant Link wird für die Sprachsteuerung über Google oder Alexa empfohle
+- Eine smarte Steckdose ist ein einfaches erstes Gerät: Sie braucht keine Verkabelung und macht eine vorhandene Lampe schaltbar.
+- Prüfen Sie vor dem Kauf eines WLAN-Geräts, welches WLAN-Band es benötigt, und bewahren Sie bei Matter-Geräten den Einrichtungscode auf.
+- Wird die Lampe am Wandschalter stromlos, ist auch die smarte Glühlampe nicht erreichbar. Lassen Sie den Schalter an oder nutzen Sie einen smarten Schalter oder Taster. Unterputz-Schalter sollte eine Elektrofachkraft einbauen.
+- Kaufen, ohne zu prüfen, ob das Gerät mit Ihrem Hub funktioniert und ob Funktionen ein kostenpflichtiges Abo erfordern.
+- Sicherheitsgrundlagen auslassen: Updates einspielen, eigene Passwörter verwenden und, wo angeboten, die Zwei-Faktor-Anmeldung aktivieren.
+- Brauche ich einen Smart-Home-Hub?
+- Nicht für jedes Gerät. WLAN-Geräte funktionieren oft mit eigener App, Zigbee-Geräte brauchen aber einen Koordinator und Thread-Geräte einen Border Router. Erst ein Hub verbindet verschiedene Marken in gemeinsamen Automatisierungen.
+- Gibt es ein Smart-Home-Starterset für Einsteiger?
+- Manche Marken verkaufen Sets, Sie können aber selbst zusammenstellen: Hub, eine smarte Steckdose oder Lampe und ein Sensor. Prüfen Sie vor dem Kauf eines Sets, ob die Geräte Matter oder Zigbee nutzen und mit Ihrem Hub funktionieren.
+- Kann ich auch Fernseher und Klimagerät steuern?
+- Wenn sie eine Infrarot-Fernbedienung haben, kann ein IR-Hub wie der SwitchBot Hub Mini deren Befehle senden. Prüfen Sie vor dem Kauf, ob Ihr Modell unterstützt wird.
+- [Home Assistant Green](https://www.home-assistant.io/green/): Preis und Funkadapter
+- [Home-Assistant-Dokumentation zu Zigbee (ZHA)](https://www.home-assistant.io/integrations/zha/): Zigbee-Koordinatoren
+- [Apple Support: Thread Border Router](https://support.apple.com/de-de/102078)
+- [Google-Nest-Hilfe: Thread](https://support.google.com/googlenest/answer/9249088?hl=de)
+- [Amazon Developer: Thread-Unterstützung](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot-API-Dokumentation](https://github.com/OpenWonderLabs/SwitchBotAPI): Infrarot-Geräte
+- Smart Home für Anfänger: Brauchen Sie einen Hub, was kaufen Sie zuerst und wie richten Sie den ersten Raum ein? Schritt für Schritt mit lokalen Geräten.
+- ¿Nuevo en smart home? Qué comprar primero, si necesitas un hub y cómo montar una habitación con dispositivos locales y automatizaciones sencillas.
+- Elige un hub, empieza con una sola habitación, añade unos pocos dispositivos con capacidad local (bombillas, un sensor, un enchufe) y configura una o dos automatizaciones. Haz que eso funcione antes de ampliar. Elegir un hub local-first como Home Assistant desde el principio ayuda a mantener tus dat
+- ¿Necesitas un hub de smart home?
+- **No siempre: un dispositivo Wi-Fi suele funcionar con la app de su fabricante, mientras que Zigbee necesita un coordinador y Thread un router de borde.** Un hub compensa cuando quieres que varias marcas funcionen juntas en una sola app y con automatizaciones comunes.
+- Suele controlarse con la app del fabricante
+- Un altavoz o hub lo añade a una sola app
+- Incluido en muchos hubs, o en memoria USB
+- Lo traen algunos altavoces, TV boxes y hubs
+- Sustituye al mando del aparato
+- **Dispositivos sueltos o hub:** los sueltos se configuran rápido, pero a menudo quedan repartidos en varias apps. Un hub los reúne y permite que un sensor active otro dispositivo.
+- **Puedes empezar sin hub y añadirlo después.** Los dispositivos Matter se pueden añadir a un controlador compatible; elige Matter o Zigbee si piensas crecer.
+- **Ejemplos de routers de borde Thread:** HomePod mini, HomePod (2.ª generación), Apple TV 4K (2.ª generación, o 3.ª con Ethernet), Nest Hub (2.ª generación), Nest Wifi Pro, Google TV Streamer (4K) y Echo (4.ª generación).
+- **Si mezclas marcas:** cuántos controladores necesitas depende de cómo se conectan tus dispositivos. [Matter](https://csa-iot.org/all-solutions/matter/) se usa en varias plataformas, incluida SmartThings, así que comprueba la compatibilidad con Matter antes de comprar.
+- [Home Assistant Green](https://www.home-assistant.io/green/) tiene un precio recomendado de 179 € con impuestos o 199 US$ sin ellos (comprobado el 19 de diciembre de 2026); el adaptador Zigbee o Thread va aparte. La suscripción opcional Home Assistant Link se recomienda para el control por voz con G
+- Un enchufe inteligente es un buen primer dispositivo: no necesita cableado y permite controlar una lámpara que ya tienes.
+- Antes de comprar un dispositivo Wi-Fi, comprueba qué banda Wi-Fi necesita y guarda el código de configuración de los dispositivos Matter.
+- Cortar la corriente en el interruptor de la pared deja sin conexión a la bombilla inteligente. Déjalo encendido o usa un interruptor o botón inteligente. La instalación de cualquier interruptor empotrado debe hacerla un electricista cualificado.
+- Comprar sin comprobar que el dispositivo funciona con tu hub y si alguna función exige una suscripción de pago.
+- Saltarse la seguridad básica: instala actualizaciones, usa contraseñas únicas y activa la verificación en dos pasos cuando exista.
+- ¿Necesito un hub de smart home?
+- No para todos los dispositivos. Los Wi-Fi suelen funcionar con su propia app, pero Zigbee necesita un coordinador y Thread un router de borde; el hub une marcas distintas en automatizaciones comunes.
+- ¿Hay kits de inicio de smart home para principiantes?
+- Algunas marcas venden kits, pero puedes montar el tuyo: un hub, un enchufe o bombilla y un sensor. Antes de comprar un kit, comprueba que sus dispositivos usan Matter o Zigbee y funcionan con tu hub.
+- ¿Puedo controlar también la tele y el aire acondicionado?
+- Si tienen mando por infrarrojos, un hub IR como SwitchBot Hub Mini puede enviar sus órdenes. Comprueba que tu modelo es compatible antes de comprar.
+- [Home Assistant Green](https://www.home-assistant.io/green/): precio y adaptadores de radio
+- [Documentación de Zigbee (ZHA) de Home Assistant](https://www.home-assistant.io/integrations/zha/): coordinadores Zigbee
+- [Soporte de Apple: routers de borde Thread](https://support.apple.com/es-es/102078)
+- [Ayuda de Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=es)
+- [Amazon Developer: compatibilidad con Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [Documentación de la API de SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI): dispositivos infrarrojos
+- ¿Nuevo en smart home? Qué comprar primero, si necesitas un hub y cómo montar una habitación con dispositivos locales y automatizaciones sencillas.
+- 스마트홈 입문 2026: 원룸 최소 구성과 허브 고르기
+- 스마트홈이 처음이라면? 원룸에서 먼저 살 것, 허브가 필요한 경우, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.
+- 허브를 선택하고, 한 방만 시작하고, 로컬 지원 기기(전구, 센서, 플러그) 몇 가지를 추가하고, 자동화 한두 개를 설정하십시오. 확장하기 전에 그것이 잘 작동하도록 하십시오. 처음부터 Home Assistant와 같은 로컬 우선 허브를 선택하면 데이터를 비공개로 유지하는 데 도움이 되고 나중에 다시 설정하는 수고를 덜 수 있습니다.
+- **항상 필요한 것은 아닙니다. Wi-Fi 기기는 제조사 앱으로 쓰는 경우가 많지만, Zigbee 기기에는 코디네이터가, Thread 기기에는 보더 라우터가 필요합니다.** 여러 브랜드 기기를 하나의 앱과 공통 자동화로 묶고 싶을 때 허브가 유용합니다.
+- **단독 기기와 허브의 차이:** 단독 기기는 설정이 빠르지만 앱이 여러 개로 나뉘기 쉽습니다. 허브로 묶으면 한 센서가 다른 기기를 작동시킬 수 있습니다.
+- **허브 없이 시작한 뒤 나중에 추가할 수 있습니다.** Matter 기기는 호환 컨트롤러에 추가할 수 있으므로, 확장 계획이 있다면 Matter나 Zigbee를 고르십시오.
+- **Thread 보더 라우터 예시:** HomePod mini, HomePod(2세대), Apple TV 4K(2세대, 또는 3세대 이더넷 모델), Nest Hub(2세대), Nest Wifi Pro, Google TV Streamer(4K), Echo(4세대).
+- **여러 브랜드를 섞을 때:** 필요한 컨트롤러 수는 기기의 통신 방식에 따라 다릅니다. [Matter](https://csa-iot.org/all-solutions/matter/)는 SmartThings를 포함한 여러 플랫폼에서 사용되므로, 구매 전 Matter 지원 여부를 확인하십시오.
+- [Home Assistant Green](https://www.home-assistant.io/green/)의 권장 소비자가는 세금 별도 199달러입니다(2026년 12월 19일 확인). Zigbee·Thread 어댑터는 별도이며 국내 판매가는 다를 수 있습니다. Google이나 Alexa 음성 제어에는 선택형 구독 서비스 Home Assistant Link가 권장됩니다.
+- 첫 기기로는 스마트 플러그가 간편합니다. 배선 작업 없이 기존 조명을 켜고 끌 수 있습니다.
+- Wi-Fi 기기를 사기 전에 필요한 Wi-Fi 주파수 대역을 확인하고, Matter 기기의 설정 코드는 보관하십시오.
+- 벽 스위치로 전원을 끄면 스마트 전구도 제어할 수 없습니다. 스위치는 켜 두거나 스마트 스위치·버튼을 사용하십시오. 벽면 매립형 스위치는 자격을 갖춘 전기 기술자에게 설치를 맡기십시오.
+- 보유한 허브와 호환되는지, 유료 구독이 필요한 기능이 있는지 확인하지 않고 구매하는 것.
+- 기본 보안 생략: 업데이트를 설치하고, 고유한 비밀번호를 쓰고, 지원하면 2단계 인증을 켜십시오.
+- 모든 기기에 필요한 것은 아닙니다. Wi-Fi 기기는 전용 앱으로 쓰는 경우가 많지만 Zigbee는 코디네이터, Thread는 보더 라우터가 필요합니다. 여러 브랜드를 함께 자동화할 때 허브가 유용합니다.
+- 원룸 스마트홈 스타터 키트가 필요합니까, 뭘 먼저 사야 합니까?
+- 키트가 꼭 필요하지는 않습니다. 브랜드별 키트도 있지만 허브, 스마트 플러그나 전구, 센서 하나로 직접 구성할 수 있습니다. 키트를 사기 전에 Matter나 Zigbee를 지원하고 허브와 호환되는지 확인하십시오.
+- 적외선 리모컨을 쓰는 가전이라면 SwitchBot Hub Mini 같은 적외선 허브가 리모컨 신호를 보낼 수 있습니다. 구매 전에 지원 여부를 확인하십시오.
+- [Home Assistant Green](https://www.home-assistant.io/green/): 가격 및 무선 어댑터
+- [Home Assistant Zigbee(ZHA) 문서](https://www.home-assistant.io/integrations/zha/): Zigbee 코디네이터
+- [Apple 지원: Thread 보더 라우터](https://support.apple.com/en-us/102078) (영문)
+- [Google Nest 고객센터: Thread](https://support.google.com/googlenest/answer/9249088?hl=ko)
+- [Amazon Developer: Thread 지원](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html) (영문)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot API 문서](https://github.com/OpenWonderLabs/SwitchBotAPI): 적외선 가전
+- 스마트홈이 처음이라면? 원룸에서 먼저 살 것, 허브가 필요한 경우, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.
+- Maison Connectée Débutant 2026 : Quel Hub, Où Commencer
+- Maison connectée pour débutant : quoi acheter en premier, faut-il un hub et comment démarrer sans abonnement obligatoire, pièce par pièce, en local.
+- Choisissez un hub, commencez par une seule pièce, ajoutez quelques appareils à capacité locale (ampoules, un capteur, une prise) et configurez une ou deux automatisations. Faites fonctionner cela avant d\'étendre. Choisir un hub local-first comme Home Assistant dès le départ aide à garder vos donnée
+- Faut-il un hub pour une maison connectée ?
+- **Pas toujours : un appareil Wi-Fi fonctionne souvent avec l\'application de son fabricant, alors que Zigbee exige un coordinateur et Thread un routeur de bordure.** Un hub devient utile quand vous voulez réunir plusieurs marques dans une application et des automatisations communes.
+- Souvent piloté par l\'application du fabricant
+- Une enceinte ou un hub l\'ajoute à une application
+- Intégré à de nombreux hubs, ou clé USB
+- Routeur de bordure Thread
+- Présent dans certaines enceintes, box et hubs
+- Remplace la télécommande de l\'appareil
+- **Appareils autonomes ou hub :** les appareils autonomes s\'installent vite mais se répartissent souvent entre plusieurs applications. Un hub les regroupe et permet à un capteur d\'en commander un autre.
+- **Vous pouvez commencer sans hub et l\'ajouter ensuite.** Les appareils Matter peuvent être ajoutés à un contrôleur compatible : choisissez Matter ou Zigbee si vous comptez agrandir.
+- **Exemples de routeurs de bordure Thread :** HomePod mini, HomePod (2e génération), Apple TV 4K (2e génération, ou 3e génération avec Ethernet), Nest Hub (2e génération), Nest Wifi Pro, Google TV Streamer (4K) et Echo (4e génération).
+- **Mélanger les marques :** le nombre de contrôleurs nécessaires dépend du mode de connexion de vos appareils. [Matter](https://csa-iot.org/all-solutions/matter/) est utilisé sur plusieurs plateformes, dont SmartThings : vérifiez la prise en charge de Matter avant d\'acheter.
+- [Home Assistant Green](https://www.home-assistant.io/green/) a un prix public conseillé de 179 € taxes comprises (vérifié le 19 décembre 2026) ; un adaptateur Zigbee ou Thread est en plus. L\'abonnement facultatif Home Assistant Link est recommandé pour la commande vocale Google ou Alexa.
+- Une prise connectée est un premier appareil facile : aucun câblage, et une lampe existante devient pilotable.
+- Avant d\'acheter un appareil Wi-Fi, vérifiez la bande Wi-Fi qu\'il demande et conservez le code de configuration des appareils Matter.
+- Couper le courant à l\'interrupteur mural rend aussi l\'ampoule connectée injoignable. Laissez l\'interrupteur allumé, ou utilisez un interrupteur ou un bouton connecté. Faites installer tout interrupteur encastré par un électricien qualifié.
+- Acheter sans vérifier que l\'appareil fonctionne avec votre hub et si certaines fonctions exigent un abonnement payant.
+- Négliger la sécurité de base : installer les mises à jour, utiliser des mots de passe uniques et activer la double authentification quand elle existe.
+- Ai-je besoin d\'un hub de maison connectée ?
+- Pas pour chaque appareil. Les appareils Wi-Fi fonctionnent souvent avec leur propre application, mais Zigbee exige un coordinateur et Thread un routeur de bordure ; le hub réunit les marques dans des automatisations communes.
+- Existe-t-il un kit de démarrage pour débutants ?
+- Certaines marques vendent des kits, mais vous pouvez composer le vôtre : un hub, une prise ou une ampoule connectée et un capteur. Avant d\'acheter un kit, vérifiez que ses appareils utilisent Matter ou Zigbee et fonctionnent avec votre hub.
+- Puis-je aussi piloter la télévision et la climatisation ?
+- Si elles ont une télécommande infrarouge, un hub IR comme le SwitchBot Hub Mini peut envoyer ses commandes. Vérifiez que votre modèle est pris en charge avant d\'acheter.
+- [Home Assistant Green](https://www.home-assistant.io/green/) : prix et adaptateurs radio
+- [Documentation Zigbee (ZHA) de Home Assistant](https://www.home-assistant.io/integrations/zha/) : coordinateurs Zigbee
+- [Assistance Apple : routeurs de bordure Thread](https://support.apple.com/en-us/102078) (en anglais)
+- [Aide Google Nest : Thread](https://support.google.com/googlenest/answer/9249088?hl=fr)
+- [Amazon Developer : prise en charge de Thread](https://developer.amazon.com/fr-FR/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance : Matter](https://csa-iot.org/all-solutions/matter/)
+- [Documentation API SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI) : appareils infrarouges
+- Maison connectée pour débutant : quoi acheter en premier, faut-il un hub et comment démarrer sans abonnement obligatoire, pièce par pièce, en local.
+- スマートホーム初心者向けに、最初に買うもの、ハブが必要なケース、ローカル対応機器を使った一部屋の整え方と簡単な自動化を、順を追って解説します。
+- ハブを選び、一部屋から始め、ローカル対応機器をいくつか（電球、センサー、プラグ）追加し、1〜2 個の自動化を設定します。それを動かしてから拡張しましょう。Home Assistant のようなローカルファーストのハブを最初から選べば、データをプライベートに保ちやすくなり、後で設定をやり直す手間を省ける可能性があります。
+- **必ずしも必要ではありません。Wi-Fi機器はメーカーのアプリで使えることが多い一方、Zigbee機器にはコーディネーター、Thread機器にはボーダールーターが必要です。** 複数メーカーの機器を一つのアプリと共通の自動化でまとめたいときに、ハブが役立ちます。
+- **単体機器とハブの違い：** 単体機器は設定が簡単ですが、アプリが分かれがちです。ハブでまとめると、あるセンサーをきっかけに別の機器を動かせます。
+- **ハブなしで始めて、後から追加することもできます。** Matter機器は対応コントローラーに登録できるため、拡張する予定ならMatterかZigbeeを選びましょう。
+- **Threadボーダールーターの例：** HomePod mini、HomePod（第2世代）、Apple TV 4K（第2世代、または第3世代のEthernetモデル）、Nest Hub（第2世代）、Nest Wifi Pro、Google TV Streamer（4K）、Echo（第4世代）。
+- **複数メーカーを組み合わせる場合：** 必要なコントローラーの数は、機器の接続方式によって異なります。[Matter](https://csa-iot.org/all-solutions/matter/)はSmartThingsを含む複数のプラットフォームで使われているため、購入前にMatter対応を確認してください。
+- [Home Assistant Green](https://www.home-assistant.io/green/) の希望小売価格は税抜199米ドルです（2026年12月19日確認）。ZigbeeやThreadのアダプターは別売りで、日本での販売価格は異なる場合があります。GoogleやAlexaで音声操作するには、任意の有料サービスHome Assistant Linkが推奨されています。
+- 最初の機器にはスマートプラグが手軽です。配線工事なしで、今ある照明をオン・オフできるようになります。
+- Wi-Fi機器を買う前に必要なWi-Fiの周波数帯を確認し、Matter機器の設定コードは保管しておきましょう。
+- 壁のスイッチで電源を切ると、スマート電球は操作できなくなります。スイッチは入れたままにするか、スマートスイッチやボタンを使いましょう。壁に埋め込むスイッチの取り付けは、資格のある電気工事士に依頼してください。
+- 手持ちのハブで使えるか、有料サブスクリプションが必要な機能がないかを確認せずに買うこと。
+- 基本のセキュリティを省くこと。更新を適用し、使い回さないパスワードを使い、二段階認証があれば有効にしましょう。
+- すべての機器に必要なわけではありません。Wi-Fi機器は専用アプリで使えることが多いですが、Zigbeeはコーディネーター、Threadはボーダールーターが必要です。メーカーをまたぐ自動化にはハブが役立ちます。
+- メーカー各社のセットもありますが、ハブ、スマートプラグか電球、センサー1個で自分でも組めます。キットを買う前に、MatterかZigbee対応で手持ちのハブで使えるか確認してください。
+- 赤外線リモコン対応の家電なら、SwitchBot Hub Miniなどの赤外線ハブでリモコン信号を送れます。購入前に対応を確認してください。
+- [Home Assistant Green](https://www.home-assistant.io/green/)：価格と無線アダプター
+- [Home AssistantのZigbee（ZHA）ドキュメント](https://www.home-assistant.io/integrations/zha/)：Zigbeeコーディネーター
+- [Appleサポート：Threadボーダールーター](https://support.apple.com/ja-jp/102078)
+- [Google Nestヘルプ：Thread](https://support.google.com/googlenest/answer/9249088?hl=ja)
+- [Amazon Developer：Thread対応](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance：Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot APIドキュメント](https://github.com/OpenWonderLabs/SwitchBotAPI)：赤外線家電
+- スマートホーム初心者向けに、最初に買うもの、ハブが必要なケース、ローカル対応機器を使った一部屋の整え方と簡単な自動化を、順を追って解説します。
+- Novo em casa inteligente? O que comprar primeiro, se você precisa de um hub e como montar um cômodo com dispositivos locais e automações simples.
+- Escolha um hub, comece por um único cômodo, adicione alguns dispositivos com capacidade local (lâmpadas, um sensor, uma tomada) e configure uma ou duas automações. Faça isso funcionar antes de expandir. Escolher um hub local-first como o Home Assistant desde o início ajuda a manter seus dados privad
+- Você precisa de um hub de casa inteligente?
+- **Nem sempre: um aparelho Wi-Fi costuma funcionar pelo app do fabricante, enquanto Zigbee precisa de um coordenador e Thread de um roteador de borda.** Um hub compensa quando você quer várias marcas em um só app e com automações em comum.
+- Muitas vezes controlado pelo app do fabricante
+- Alto-falante ou hub o coloca em um só app
+- Embutido em muitos hubs ou em um pendrive USB
+- Presente em certos alto-falantes, TV boxes e hubs
+- Faz o papel do controle remoto
+- **Aparelhos avulsos ou hub:** os avulsos são rápidos de configurar, mas costumam ficar espalhados em vários apps. Um hub os reúne e permite que um sensor acione outro aparelho.
+- **Você pode começar sem hub e adicionar depois.** Aparelhos Matter podem ser adicionados a um controlador compatível; prefira Matter ou Zigbee se pretende crescer.
+- **Exemplos de roteadores de borda Thread:** HomePod mini, HomePod (2ª geração), Apple TV 4K (2ª geração, ou 3ª com Ethernet), Nest Hub (2ª geração), Nest Wifi Pro, Google TV Streamer (4K) e Echo (4ª geração).
+- **Misturando marcas:** quantos controladores você precisa depende de como os aparelhos se conectam. O [Matter](https://csa-iot.org/all-solutions/matter/) é usado em várias plataformas, incluindo o SmartThings, então confira o suporte a Matter antes de comprar.
+- O [Home Assistant Green](https://www.home-assistant.io/green/) tem preço sugerido de US$ 199 sem impostos (verificado em 19 de dezembro de 2026); o adaptador Zigbee ou Thread é à parte, e o preço no Brasil pode variar bastante por causa dos impostos de importação. A assinatura opcional Home Assistan
+- Uma tomada inteligente é um bom primeiro aparelho: não exige fiação e permite controlar um abajur que você já tem.
+- Antes de comprar um aparelho Wi-Fi, veja qual banda de Wi-Fi ele exige e guarde o código de configuração dos aparelhos Matter.
+- Cortar a energia no interruptor da parede também desliga a lâmpada inteligente da rede. Deixe-o ligado ou use um interruptor ou botão inteligente. A instalação de qualquer interruptor embutido na parede deve ser feita por um eletricista qualificado.
+- Comprar sem conferir se o aparelho funciona com o seu hub e se algum recurso exige assinatura paga.
+- Pular o básico de segurança: instale atualizações, use senhas únicas e ative a verificação em duas etapas quando houver.
+- Preciso de um hub de casa inteligente?
+- Não para todo aparelho. Os de Wi-Fi costumam funcionar com o próprio app, mas Zigbee precisa de um coordenador e Thread de um roteador de borda; o hub une marcas diferentes em automações em comum.
+- Existe kit inicial de casa inteligente para iniciantes?
+- Algumas marcas vendem kits, mas você pode montar o seu: um hub, uma tomada ou lâmpada e um sensor. Antes de comprar um kit, confira se os aparelhos usam Matter ou Zigbee e funcionam com o seu hub.
+- Dá para controlar também a TV e o ar-condicionado?
+- Se eles têm controle por infravermelho, um hub IR como o SwitchBot Hub Mini pode enviar os comandos. Confirme se o seu modelo é compatível antes de comprar.
+- [Home Assistant Green](https://www.home-assistant.io/green/): preço e adaptadores de rádio
+- [Documentação de Zigbee (ZHA) do Home Assistant](https://www.home-assistant.io/integrations/zha/): coordenadores Zigbee
+- [Suporte da Apple: roteadores de borda Thread](https://support.apple.com/pt-br/102078)
+- [Ajuda do Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=pt-BR)
+- [Amazon Developer: suporte a Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [Documentação da API SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI): aparelhos infravermelhos
+- Novo em casa inteligente? O que comprar primeiro, se você precisa de um hub e como montar um cômodo com dispositivos locais e automações simples.
+- 智能家居新手入门：先买什么、是否需要中枢，如何用支持本地控制的设备和简单自动化一步步搭建第一个房间，并避开布线、订阅和兼容性方面的常见错误。
+- 选一个中枢，从单个房间起步，添加少量支持本地的设备（灯泡、一个传感器、一个插座），并设置一两条自动化。先把这些跑通再扩展。从一开始就选择像 Home Assistant 这样的本地优先中枢，有助于让数据保持私密，也可能省去日后重新设置的麻烦。
+- **不一定：Wi-Fi 设备通常可以用厂商自己的 App，而 Zigbee 设备需要协调器，Thread 设备需要边界路由器。** 当你想让多个品牌在同一个 App 里联动时，中枢才真正有价值。
+- **单独设备与中枢的区别：** 单独设备上手快，但常常分散在多个 App 里。中枢把它们集中起来，让一个传感器可以触发另一台设备。
+- **可以先不买中枢，以后再加。** Matter 设备可以添加到兼容的控制器中，计划扩展时优先选 Matter 或 Zigbee。
+- **Thread 边界路由器示例：** HomePod mini、HomePod（第 2 代）、Apple TV 4K（第 2 代，或带以太网的第 3 代）、Nest Hub（第 2 代）、Nest Wifi Pro、Google TV Streamer（4K）和 Echo（第 4 代）。
+- **混用不同品牌时：** 需要几个控制器取决于设备的连接方式。[Matter](https://csa-iot.org/all-solutions/matter/) 已用于包括 SmartThings 在内的多个平台，购买前请确认是否支持 Matter。
+- [Home Assistant Green](https://www.home-assistant.io/green/) 的建议零售价为 199 美元（不含税，2026 年 12 月 19 日核对）；Zigbee 或 Thread 适配器另购。用 Google 或 Alexa 语音控制时，建议订阅可选服务 Home Assistant Link。
+- 智能插座是很好的第一件设备：无需布线，就能让现有台灯可控。
+- 购买 Wi-Fi 设备前先确认它需要哪个 Wi-Fi 频段，Matter 设备的设置码请保存好。
+- 用墙壁开关断电后，智能灯泡也会离线。请保持开关常开，或改用智能开关、按钮。任何墙内开关都应请持证电工安装。
+- 没确认设备能否配合你的中枢、哪些功能需要付费订阅就下单。
+- 忽略基本安全：及时更新、使用不重复的密码，支持时开启两步验证。
+- 并非每台设备都需要。Wi-Fi 设备常可用自带 App，但 Zigbee 需要协调器，Thread 需要边界路由器；跨品牌联动则要靠中枢。
+- 部分品牌有套装，也可以自己搭：一个中枢、一个智能插座或灯泡、一个传感器。买套装前先确认设备支持 Matter 或 Zigbee，并能配合你的中枢。
+- 如果它们使用红外遥控器，SwitchBot Hub Mini 这类红外中枢可以发送遥控指令。购买前请确认型号是否支持。
+- [Home Assistant Green](https://www.home-assistant.io/green/)：价格与无线适配器
+- [Home Assistant Zigbee（ZHA）文档](https://www.home-assistant.io/integrations/zha/)：Zigbee 协调器
+- [Apple 支持：Thread 边界路由器](https://support.apple.com/en-us/102078)（英文）
+- [Google Nest 帮助：Thread](https://support.google.com/googlenest/answer/9249088?hl=zh-Hans)
+- [Amazon Developer：Thread 支持](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance：Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot API 文档](https://github.com/OpenWonderLabs/SwitchBotAPI)：红外家电
+- 智能家居新手入门：先买什么、是否需要中枢，如何用支持本地控制的设备和简单自动化一步步搭建第一个房间，并避开布线、订阅和兼容性方面的常见错误。
+
+## 2026-12-19 (vs origin/main)
+- New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations.
+- Pick one hub, start with a single room, add a few local-capable devices (bulbs, a sensor, a plug), and set up one or two automations. Get that working before expanding. Choosing a local-first hub such as Home Assistant from the start helps keep your data private and can save you re-doing your setup 
+- The biggest beginner mistake is buying lots of devices at once. Instead, pick a hub, get one room working with a couple of local devices, set up a simple automation, and grow from there. Starting local-first helps keep your data private and can save redoing your setup later.
+- Do You Need a Smart Home Hub?
+- **Not always: a Wi-Fi device can run from its maker\'s app, while Zigbee devices need a coordinator and Thread devices need a border router.** A hub pays off once you want devices from several brands to work together in one app and one set of automations.
+- Often controlled through the maker\'s app
+- A smart speaker or hub adds it to one app
+- Built into many hubs, or a USB stick
+- Some speakers, TV boxes and hubs have one
+- Stands in for the appliance\'s remote
+- **Standalone devices or a hub:** standalone devices are quick to set up but are often split across several apps. A hub puts them in one place and lets one device\'s sensor switch another on.
+- **You can start without a hub and add one later.** Matter devices can be added to a compatible controller, so choose Matter or Zigbee if you plan to grow.
+- **Examples of Thread border routers:** HomePod mini, HomePod (2nd generation), Apple TV 4K (2nd generation, or 3rd generation with Ethernet), Nest Hub (2nd gen), Nest Wifi Pro, Google TV Streamer (4K), and Echo (4th Gen).
+- **Mixing brands:** how many controllers you need depends on how your devices connect. [Matter](https://csa-iot.org/all-solutions/matter/) is used on several platforms, including SmartThings, so check for Matter support before you buy.
+- [Home Assistant Green](https://www.home-assistant.io/green/) has a recommended price of US$199 before tax or €179 including tax (checked December 19, 2026); a Zigbee or Thread adapter is extra. The optional Home Assistant Link subscription is recommended for Google or Alexa voice control.
+- A smart plug is an easy first device: it needs no wiring and makes an existing lamp switchable.
+- Before buying a Wi-Fi device, check which Wi-Fi band it needs, and keep the Matter setup code that comes with a Matter device.
+- Cutting power at the wall switch also cuts off a smart bulb. Leave that switch on, or use a smart switch or button instead. Have a qualified electrician install any in-wall switch.
+- Buying before checking that a device works with your hub and whether any feature needs a paid subscription.
+- Skipping security basics: install updates, use unique passwords, and turn on two-factor sign-in where offered.
+- Cloud ecosystems are easier to start with, but a local-first hub helps keep your data private and works offline. If privacy matters to you, starting local-first can save you a harder migration later, and it is still beginner-friendly.
+- Do I need a smart home hub?
+- Not for every device. Wi-Fi devices often work with their own app, but Zigbee devices need a coordinator, Thread devices need a border router, and a hub is what joins different brands into shared automations.
+- Is there a smart home starter kit for beginners?
+- Some brands sell kits, but you can assemble your own: a hub, one smart plug or bulb, and one sensor. Before buying a kit, check that its devices use Matter or Zigbee and work with the hub you chose.
+- Can I control my TV and air conditioner too?
+- If they have an infrared remote, an IR hub such as SwitchBot Hub Mini can send the remote\'s commands. Check that your model is supported before buying.
+- [Home Assistant Green](https://www.home-assistant.io/green/): price and add-on radios
+- [Home Assistant Zigbee (ZHA) documentation](https://www.home-assistant.io/integrations/zha/): Zigbee coordinators
+- [Apple Support: Thread border routers](https://support.apple.com/en-us/102078)
+- [Google Nest Help: Thread](https://support.google.com/googlenest/answer/9249088?hl=en)
+- [Amazon Developer: Thread support](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot API documentation](https://github.com/OpenWonderLabs/SwitchBotAPI): infrared remote devices
+- New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations.
+- المنزل الذكي للمبتدئين ⁨2026⁩: أي مركز ومن أين تبدأ
+- جديد على المنازل الذكية؟ ماذا تشتري أولًا، وهل تحتاج إلى مركز، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة خطوة بخطوة.
+- اختر مركزًا، وابدأ بغرفة واحدة، وأضف عدة أجهزة ذات قدرة محلية (مصابيح وحساسًا وقابس)، وأعدّ أتمتة أو اثنتين. اجعل ذلك يعمل قبل التوسع. اختيار مركز محلي أولًا مثل Home Assistant من البداية يساعد على إبقاء بياناتك خاصة وقد يوفّر عليك إعادة إعداد نظامك لاحقًا.
+- أكبر خطأ للمبتدئ هو شراء الكثير من الأجهزة دفعة واحدة. بدلًا من ذلك، اختر مركزًا، وجهّز غرفة ببضعة أجهزة محلية، وأعدّ أتمتة بسيطة، ثم انمُ من هناك. البدء محليًا أولًا يساعد على إبقاء بياناتك خاصة وقد يوفّر عليك إعادة الإعداد لاحقًا.
+- هل تحتاج إلى مركز للمنزل الذكي؟
+- **ليس دائمًا: كثير من أجهزة Wi-Fi يعمل بتطبيق الشركة المصنّعة، أما أجهزة Zigbee فتحتاج إلى منسّق، وأجهزة Thread إلى موجّه حدودي.** يفيدك المركز عندما تريد أن تعمل علامات مختلفة معًا في تطبيق واحد وأتمتات مشتركة.
+- يُتحكم به غالبًا بتطبيق الشركة
+- سماعة ذكية أو مركز يضيفه إلى تطبيق واحد
+- مدمج في مراكز كثيرة أو قطعة USB
+- مدمج في بعض السماعات وأجهزة التلفاز والمراكز
+- يحل محل جهاز التحكم عن بُعد
+- **أجهزة مستقلة أم مركز:** الأجهزة المستقلة سريعة الإعداد لكنها تتوزع غالبًا على عدة تطبيقات. المركز يجمعها ويتيح لمستشعر واحد تشغيل جهاز آخر.
+- **يمكنك البدء دون مركز وإضافته لاحقًا.** يمكن إضافة أجهزة Matter إلى متحكم متوافق، فاختر Matter أو Zigbee إن كنت ستتوسع.
+- **أمثلة على موجّهات Thread الحدودية:** HomePod mini وHomePod (الجيل الثاني) وApple TV 4K (الجيل الثاني، أو الثالث بمنفذ Ethernet) وNest Hub (الجيل الثاني) وNest Wifi Pro وGoogle TV Streamer (4K) وEcho (الجيل الرابع).
+- **عند خلط العلامات:** يعتمد عدد المتحكمات المطلوبة على طريقة اتصال أجهزتك. يُستخدم [Matter](https://csa-iot.org/all-solutions/matter/) في منصات عدة، منها SmartThings، لذا تحقّق من دعم Matter قبل الشراء.
+- السعر الموصى به لجهاز [Home Assistant Green](https://www.home-assistant.io/green/) هو 199 دولارًا أمريكيًا قبل الضريبة (تم التحقق في 19 ديسمبر 2026)؛ ومحوّل Zigbee أو Thread يُشترى منفصلًا، وقد تختلف الأسعار المحلية. يُوصى بالاشتراك الاختياري Home Assistant Link للتحكم الصوتي عبر Google أو Alexa.
+- القابس الذكي جهاز أول سهل: لا يحتاج إلى تمديدات ويجعل مصباحك الحالي قابلًا للتحكم.
+- قبل شراء جهاز Wi-Fi تحقّق من نطاق Wi-Fi الذي يحتاجه، واحتفظ برمز الإعداد لأجهزة Matter.
+- قطع الكهرباء من مفتاح الحائط يفصل المصباح الذكي أيضًا. أبقِ المفتاح مشغّلًا أو استخدم مفتاحًا أو زرًا ذكيًا. يجب أن يتولى كهربائي مؤهل تركيب أي مفتاح داخل الجدار.
+- الشراء دون التحقق من توافق الجهاز مع مركزك ومن وجود ميزات تتطلب اشتراكًا مدفوعًا.
+- إهمال أساسيات الأمان: ثبّت التحديثات واستخدم كلمات مرور فريدة وفعّل التحقق بخطوتين إن توفر.
+- المنظومات السحابية أسهل للبدء، لكن المركز المحلي أولًا يساعد على إبقاء بياناتك خاصة ويعمل بدون اتصال. إذا كانت الخصوصية تهمك، فإن البدء محليًا أولًا قد يوفّر عليك ترحيلًا أصعب لاحقًا، ولا يزال مناسبًا للمبتدئين.
+- هل أحتاج إلى مركز للمنزل الذكي؟
+- ليس لكل جهاز. أجهزة Wi-Fi تعمل غالبًا بتطبيقها، لكن Zigbee يحتاج إلى منسّق وThread إلى موجّه حدودي، والمركز هو ما يجمع العلامات المختلفة في أتمتات مشتركة.
+- هل يوجد طقم منزل ذكي للمبتدئين؟
+- تبيع بعض العلامات أطقمًا، ويمكنك تجميع طقمك: مركز وقابس أو مصباح ذكي ومستشعر. قبل شراء طقم تأكد أن أجهزته تدعم Matter أو Zigbee وتعمل مع مركزك.
+- هل يمكنني التحكم بالتلفاز والمكيف أيضًا؟
+- إذا كانا يعملان بجهاز تحكم بالأشعة تحت الحمراء، فيمكن لمركز مثل SwitchBot Hub Mini إرسال أوامره. تأكد من دعم طرازك قبل الشراء.
+- [Home Assistant Green](https://www.home-assistant.io/green/): السعر ومحوّلات الراديو
+- [توثيق Zigbee (ZHA) في Home Assistant](https://www.home-assistant.io/integrations/zha/): منسّقات Zigbee
+- [دعم Apple: موجّهات Thread الحدودية](https://support.apple.com/en-us/102078) (بالإنجليزية)
+- [مساعدة Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=ar)
+- [Amazon Developer: دعم Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html) (بالإنجليزية)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [توثيق واجهة SwitchBot البرمجية](https://github.com/OpenWonderLabs/SwitchBotAPI): أجهزة الأشعة تحت الحمراء
+- جديد على المنازل الذكية؟ ماذا تشتري أولًا، وهل تحتاج إلى مركز، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة خطوة بخطوة.
+- Smart Home für Anfänger: Brauchen Sie einen Hub, was kaufen Sie zuerst und wie richten Sie den ersten Raum ein? Schritt für Schritt mit lokalen Geräten.
+- Wählen Sie einen Hub, beginnen Sie mit einem einzigen Raum, fügen Sie ein paar lokal-fähige Geräte hinzu (Leuchtmittel, einen Sensor, eine Steckdose) und richten Sie ein oder zwei Automatisierungen ein. Bringen Sie das zum Laufen, bevor Sie erweitern. Einen Local-First-Hub wie Home Assistant von Anf
+- Der größte Einsteigerfehler ist, viele Geräte auf einmal zu kaufen. Wählen Sie stattdessen einen Hub, bringen Sie einen Raum mit ein paar lokalen Geräten zum Laufen, richten Sie eine einfache Automatisierung ein und wachsen Sie von dort. Local-First zu starten hilft, Ihre Daten privat zu halten, und
+- Brauchen Sie einen Smart-Home-Hub?
+- **Nicht immer: Ein WLAN-Gerät läuft oft über die App des Herstellers, Zigbee-Geräte brauchen dagegen einen Koordinator und Thread-Geräte einen Border Router.** Ein Hub lohnt sich, sobald Geräte mehrerer Marken in einer App und in gemeinsamen Automatisierungen zusammenarbeiten sollen.
+- Oft über die Hersteller-App steuerbar
+- Lautsprecher oder Hub bindet es in eine App ein
+- In vielen Hubs enthalten oder als USB-Stick
+- In manchen Lautsprechern, TV-Boxen und Hubs
+- Ersetzt die Fernbedienung des Geräts
+- **Einzelgeräte oder Hub:** Einzelgeräte sind schnell eingerichtet, verteilen sich aber oft auf mehrere Apps. Ein Hub bündelt sie, sodass ein Sensor auch ein Gerät anderer Art schalten kann.
+- **Sie können ohne Hub beginnen und ihn später ergänzen.** Matter-Geräte lassen sich in einen kompatiblen Controller aufnehmen; wählen Sie deshalb Matter oder Zigbee, wenn Sie wachsen möchten.
+- **Beispiele für Thread Border Router:** HomePod mini, HomePod (2. Generation), Apple TV 4K (2. Generation oder 3. Generation mit Ethernet), Nest Hub (2. Generation), Nest Wifi Pro, Google TV Streamer (4K) und Echo (4. Generation).
+- **Marken mischen:** Wie viele Controller Sie brauchen, hängt davon ab, wie Ihre Geräte verbunden sind. [Matter](https://csa-iot.org/all-solutions/matter/) wird auf mehreren Plattformen genutzt, darunter SmartThings; prüfen Sie daher vor dem Kauf die Matter-Unterstützung.
+- [Home Assistant Green](https://www.home-assistant.io/green/) hat eine unverbindliche Preisempfehlung von 179 € inklusive Steuern (Stand 19. Dezember 2026); ein Zigbee- oder Thread-Adapter kostet extra. Das optionale Abo Home Assistant Link wird für die Sprachsteuerung über Google oder Alexa empfohle
+- Eine smarte Steckdose ist ein einfaches erstes Gerät: Sie braucht keine Verkabelung und macht eine vorhandene Lampe schaltbar.
+- Prüfen Sie vor dem Kauf eines WLAN-Geräts, welches WLAN-Band es benötigt, und bewahren Sie bei Matter-Geräten den Einrichtungscode auf.
+- Wird die Lampe am Wandschalter stromlos, ist auch die smarte Glühlampe nicht erreichbar. Lassen Sie den Schalter an oder nutzen Sie einen smarten Schalter oder Taster. Unterputz-Schalter sollte eine Elektrofachkraft einbauen.
+- Kaufen, ohne zu prüfen, ob das Gerät mit Ihrem Hub funktioniert und ob Funktionen ein kostenpflichtiges Abo erfordern.
+- Sicherheitsgrundlagen auslassen: Updates einspielen, eigene Passwörter verwenden und, wo angeboten, die Zwei-Faktor-Anmeldung aktivieren.
+- Cloud-Ökosysteme sind einfacher zu starten, aber ein Local-First-Hub hilft, Ihre Daten privat zu halten, und funktioniert offline. Wenn Datenschutz für Sie zählt, kann Ihnen ein Local-First-Start eine spätere, aufwendigere Migration ersparen – und er ist trotzdem einsteigerfreundlich.
+- Brauche ich einen Smart-Home-Hub?
+- Nicht für jedes Gerät. WLAN-Geräte funktionieren oft mit eigener App, Zigbee-Geräte brauchen aber einen Koordinator und Thread-Geräte einen Border Router. Erst ein Hub verbindet verschiedene Marken in gemeinsamen Automatisierungen.
+- Gibt es ein Smart-Home-Starterset für Einsteiger?
+- Manche Marken verkaufen Sets, Sie können aber selbst zusammenstellen: Hub, eine smarte Steckdose oder Lampe und ein Sensor. Prüfen Sie vor dem Kauf eines Sets, ob die Geräte Matter oder Zigbee nutzen und mit Ihrem Hub funktionieren.
+- Kann ich auch Fernseher und Klimagerät steuern?
+- Wenn sie eine Infrarot-Fernbedienung haben, kann ein IR-Hub wie der SwitchBot Hub Mini deren Befehle senden. Prüfen Sie vor dem Kauf, ob Ihr Modell unterstützt wird.
+- [Home Assistant Green](https://www.home-assistant.io/green/): Preis und Funkadapter
+- [Home-Assistant-Dokumentation zu Zigbee (ZHA)](https://www.home-assistant.io/integrations/zha/): Zigbee-Koordinatoren
+- [Apple Support: Thread Border Router](https://support.apple.com/de-de/102078)
+- [Google-Nest-Hilfe: Thread](https://support.google.com/googlenest/answer/9249088?hl=de)
+- [Amazon Developer: Thread-Unterstützung](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot-API-Dokumentation](https://github.com/OpenWonderLabs/SwitchBotAPI): Infrarot-Geräte
+- Smart Home für Anfänger: Brauchen Sie einen Hub, was kaufen Sie zuerst und wie richten Sie den ersten Raum ein? Schritt für Schritt mit lokalen Geräten.
+- ¿Nuevo en smart home? Qué comprar primero, si necesitas un hub y cómo montar una habitación con dispositivos locales y automatizaciones sencillas.
+- Elige un hub, empieza con una sola habitación, añade unos pocos dispositivos con capacidad local (bombillas, un sensor, un enchufe) y configura una o dos automatizaciones. Haz que eso funcione antes de ampliar. Elegir un hub local-first como Home Assistant desde el principio ayuda a mantener tus dat
+- El mayor error de principiante es comprar muchos dispositivos a la vez. En su lugar, elige un hub, haz funcionar una habitación con un par de dispositivos locales, configura una automatización simple y crece desde ahí. Empezar local-first ayuda a mantener tus datos privados y puede ahorrarte rehacer
+- ¿Necesitas un hub de smart home?
+- **No siempre: un dispositivo Wi-Fi suele funcionar con la app de su fabricante, mientras que Zigbee necesita un coordinador y Thread un router de borde.** Un hub compensa cuando quieres que varias marcas funcionen juntas en una sola app y con automatizaciones comunes.
+- Suele controlarse con la app del fabricante
+- Un altavoz o hub lo añade a una sola app
+- Incluido en muchos hubs, o en memoria USB
+- Lo traen algunos altavoces, TV boxes y hubs
+- Sustituye al mando del aparato
+- **Dispositivos sueltos o hub:** los sueltos se configuran rápido, pero a menudo quedan repartidos en varias apps. Un hub los reúne y permite que un sensor active otro dispositivo.
+- **Puedes empezar sin hub y añadirlo después.** Los dispositivos Matter se pueden añadir a un controlador compatible; elige Matter o Zigbee si piensas crecer.
+- **Ejemplos de routers de borde Thread:** HomePod mini, HomePod (2.ª generación), Apple TV 4K (2.ª generación, o 3.ª con Ethernet), Nest Hub (2.ª generación), Nest Wifi Pro, Google TV Streamer (4K) y Echo (4.ª generación).
+- **Si mezclas marcas:** cuántos controladores necesitas depende de cómo se conectan tus dispositivos. [Matter](https://csa-iot.org/all-solutions/matter/) se usa en varias plataformas, incluida SmartThings, así que comprueba la compatibilidad con Matter antes de comprar.
+- [Home Assistant Green](https://www.home-assistant.io/green/) tiene un precio recomendado de 179 € con impuestos o 199 US$ sin ellos (comprobado el 19 de diciembre de 2026); el adaptador Zigbee o Thread va aparte. La suscripción opcional Home Assistant Link se recomienda para el control por voz con G
+- Un enchufe inteligente es un buen primer dispositivo: no necesita cableado y permite controlar una lámpara que ya tienes.
+- Antes de comprar un dispositivo Wi-Fi, comprueba qué banda Wi-Fi necesita y guarda el código de configuración de los dispositivos Matter.
+- Cortar la corriente en el interruptor de la pared deja sin conexión a la bombilla inteligente. Déjalo encendido o usa un interruptor o botón inteligente. La instalación de cualquier interruptor empotrado debe hacerla un electricista cualificado.
+- Comprar sin comprobar que el dispositivo funciona con tu hub y si alguna función exige una suscripción de pago.
+- Saltarse la seguridad básica: instala actualizaciones, usa contraseñas únicas y activa la verificación en dos pasos cuando exista.
+- Los ecosistemas en la nube son más fáciles de empezar, pero un hub local-first ayuda a mantener tus datos privados y funciona sin conexión. Si la privacidad te importa, empezar local-first puede ahorrarte una migración más difícil después, y sigue siendo apto para principiantes.
+- ¿Necesito un hub de smart home?
+- No para todos los dispositivos. Los Wi-Fi suelen funcionar con su propia app, pero Zigbee necesita un coordinador y Thread un router de borde; el hub une marcas distintas en automatizaciones comunes.
+- ¿Hay kits de inicio de smart home para principiantes?
+- Algunas marcas venden kits, pero puedes montar el tuyo: un hub, un enchufe o bombilla y un sensor. Antes de comprar un kit, comprueba que sus dispositivos usan Matter o Zigbee y funcionan con tu hub.
+- ¿Puedo controlar también la tele y el aire acondicionado?
+- Si tienen mando por infrarrojos, un hub IR como SwitchBot Hub Mini puede enviar sus órdenes. Comprueba que tu modelo es compatible antes de comprar.
+- [Home Assistant Green](https://www.home-assistant.io/green/): precio y adaptadores de radio
+- [Documentación de Zigbee (ZHA) de Home Assistant](https://www.home-assistant.io/integrations/zha/): coordinadores Zigbee
+- [Soporte de Apple: routers de borde Thread](https://support.apple.com/es-es/102078)
+- [Ayuda de Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=es)
+- [Amazon Developer: compatibilidad con Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [Documentación de la API de SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI): dispositivos infrarrojos
+- ¿Nuevo en smart home? Qué comprar primero, si necesitas un hub y cómo montar una habitación con dispositivos locales y automatizaciones sencillas.
+- 스마트홈 입문 2026: 원룸 최소 구성과 허브 고르기
+- 스마트홈이 처음이라면? 원룸에서 먼저 살 것, 허브가 필요한 경우, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.
+- 허브를 선택하고, 한 방만 시작하고, 로컬 지원 기기(전구, 센서, 플러그) 몇 가지를 추가하고, 자동화 한두 개를 설정하십시오. 확장하기 전에 그것이 잘 작동하도록 하십시오. 처음부터 Home Assistant와 같은 로컬 우선 허브를 선택하면 데이터를 비공개로 유지하는 데 도움이 되고 나중에 다시 설정하는 수고를 덜 수 있습니다.
+- 초보자의 가장 큰 실수는 한꺼번에 기기를 많이 구매하는 것입니다. 대신 허브를 선택하고, 로컬 기기 한두 개로 한 방을 작동시키고, 간단한 자동화를 설정한 뒤 거기서부터 성장하십시오. 로컬 우선으로 시작하면 데이터를 비공개로 유지하는 데 도움이 되고 나중에 설정을 다시 하는 수고를 덜 수 있습니다.
+- **항상 필요한 것은 아닙니다. Wi-Fi 기기는 제조사 앱으로 쓰는 경우가 많지만, Zigbee 기기에는 코디네이터가, Thread 기기에는 보더 라우터가 필요합니다.** 여러 브랜드 기기를 하나의 앱과 공통 자동화로 묶고 싶을 때 허브가 유용합니다.
+- **단독 기기와 허브의 차이:** 단독 기기는 설정이 빠르지만 앱이 여러 개로 나뉘기 쉽습니다. 허브로 묶으면 한 센서가 다른 기기를 작동시킬 수 있습니다.
+- **허브 없이 시작한 뒤 나중에 추가할 수 있습니다.** Matter 기기는 호환 컨트롤러에 추가할 수 있으므로, 확장 계획이 있다면 Matter나 Zigbee를 고르십시오.
+- **Thread 보더 라우터 예시:** HomePod mini, HomePod(2세대), Apple TV 4K(2세대, 또는 3세대 이더넷 모델), Nest Hub(2세대), Nest Wifi Pro, Google TV Streamer(4K), Echo(4세대).
+- **여러 브랜드를 섞을 때:** 필요한 컨트롤러 수는 기기의 통신 방식에 따라 다릅니다. [Matter](https://csa-iot.org/all-solutions/matter/)는 SmartThings를 포함한 여러 플랫폼에서 사용되므로, 구매 전 Matter 지원 여부를 확인하십시오.
+- [Home Assistant Green](https://www.home-assistant.io/green/)의 권장 소비자가는 세금 별도 199달러입니다(2026년 12월 19일 확인). Zigbee·Thread 어댑터는 별도이며 국내 판매가는 다를 수 있습니다. Google이나 Alexa 음성 제어에는 선택형 구독 서비스 Home Assistant Link가 권장됩니다.
+- 첫 기기로는 스마트 플러그가 간편합니다. 배선 작업 없이 기존 조명을 켜고 끌 수 있습니다.
+- Wi-Fi 기기를 사기 전에 필요한 Wi-Fi 주파수 대역을 확인하고, Matter 기기의 설정 코드는 보관하십시오.
+- 벽 스위치로 전원을 끄면 스마트 전구도 제어할 수 없습니다. 스위치는 켜 두거나 스마트 스위치·버튼을 사용하십시오. 벽면 매립형 스위치는 자격을 갖춘 전기 기술자에게 설치를 맡기십시오.
+- 보유한 허브와 호환되는지, 유료 구독이 필요한 기능이 있는지 확인하지 않고 구매하는 것.
+- 기본 보안 생략: 업데이트를 설치하고, 고유한 비밀번호를 쓰고, 지원하면 2단계 인증을 켜십시오.
+- 클라우드 에코시스템이 시작하기 더 쉽지만 로컬 우선 허브는 데이터를 비공개로 유지하는 데 도움이 되고 오프라인에서도 작동합니다. 프라이버시가 중요하다면 로컬 우선으로 시작하면 나중에 더 어려운 마이그레이션을 덜 수 있으며 여전히 초보자에게도 적합합니다.
+- 모든 기기에 필요한 것은 아닙니다. Wi-Fi 기기는 전용 앱으로 쓰는 경우가 많지만 Zigbee는 코디네이터, Thread는 보더 라우터가 필요합니다. 여러 브랜드를 함께 자동화할 때 허브가 유용합니다.
+- 원룸 스마트홈 스타터 키트가 필요합니까, 뭘 먼저 사야 합니까?
+- 키트가 꼭 필요하지는 않습니다. 브랜드별 키트도 있지만 허브, 스마트 플러그나 전구, 센서 하나로 직접 구성할 수 있습니다. 키트를 사기 전에 Matter나 Zigbee를 지원하고 허브와 호환되는지 확인하십시오.
+- 적외선 리모컨을 쓰는 가전이라면 SwitchBot Hub Mini 같은 적외선 허브가 리모컨 신호를 보낼 수 있습니다. 구매 전에 지원 여부를 확인하십시오.
+- [Home Assistant Green](https://www.home-assistant.io/green/): 가격 및 무선 어댑터
+- [Home Assistant Zigbee(ZHA) 문서](https://www.home-assistant.io/integrations/zha/): Zigbee 코디네이터
+- [Apple 지원: Thread 보더 라우터](https://support.apple.com/en-us/102078) (영문)
+- [Google Nest 고객센터: Thread](https://support.google.com/googlenest/answer/9249088?hl=ko)
+- [Amazon Developer: Thread 지원](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html) (영문)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot API 문서](https://github.com/OpenWonderLabs/SwitchBotAPI): 적외선 가전
+- 스마트홈이 처음이라면? 원룸에서 먼저 살 것, 허브가 필요한 경우, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.
+- Maison Connectée Débutant 2026 : Quel Hub, Où Commencer
+- Maison connectée pour débutant : quoi acheter en premier, faut-il un hub et comment démarrer sans abonnement obligatoire, pièce par pièce, en local.
+- Choisissez un hub, commencez par une seule pièce, ajoutez quelques appareils à capacité locale (ampoules, un capteur, une prise) et configurez une ou deux automatisations. Faites fonctionner cela avant d\'étendre. Choisir un hub local-first comme Home Assistant dès le départ aide à garder vos donnée
+- La plus grosse erreur de débutant est d\'acheter beaucoup d\'appareils d\'un coup. Choisissez plutôt un hub, faites fonctionner une pièce avec deux ou trois appareils locaux, configurez une automatisation simple et grandissez à partir de là. Démarrer en local-first aide à garder vos données privées 
+- Faut-il un hub pour une maison connectée ?
+- **Pas toujours : un appareil Wi-Fi fonctionne souvent avec l\'application de son fabricant, alors que Zigbee exige un coordinateur et Thread un routeur de bordure.** Un hub devient utile quand vous voulez réunir plusieurs marques dans une application et des automatisations communes.
+- Souvent piloté par l\'application du fabricant
+- Une enceinte ou un hub l\'ajoute à une application
+- Intégré à de nombreux hubs, ou clé USB
+- Routeur de bordure Thread
+- Présent dans certaines enceintes, box et hubs
+- Remplace la télécommande de l\'appareil
+- **Appareils autonomes ou hub :** les appareils autonomes s\'installent vite mais se répartissent souvent entre plusieurs applications. Un hub les regroupe et permet à un capteur d\'en commander un autre.
+- **Vous pouvez commencer sans hub et l\'ajouter ensuite.** Les appareils Matter peuvent être ajoutés à un contrôleur compatible : choisissez Matter ou Zigbee si vous comptez agrandir.
+- **Exemples de routeurs de bordure Thread :** HomePod mini, HomePod (2e génération), Apple TV 4K (2e génération, ou 3e génération avec Ethernet), Nest Hub (2e génération), Nest Wifi Pro, Google TV Streamer (4K) et Echo (4e génération).
+- **Mélanger les marques :** le nombre de contrôleurs nécessaires dépend du mode de connexion de vos appareils. [Matter](https://csa-iot.org/all-solutions/matter/) est utilisé sur plusieurs plateformes, dont SmartThings : vérifiez la prise en charge de Matter avant d\'acheter.
+- [Home Assistant Green](https://www.home-assistant.io/green/) a un prix public conseillé de 179 € taxes comprises (vérifié le 19 décembre 2026) ; un adaptateur Zigbee ou Thread est en plus. L\'abonnement facultatif Home Assistant Link est recommandé pour la commande vocale Google ou Alexa.
+- Une prise connectée est un premier appareil facile : aucun câblage, et une lampe existante devient pilotable.
+- Avant d\'acheter un appareil Wi-Fi, vérifiez la bande Wi-Fi qu\'il demande et conservez le code de configuration des appareils Matter.
+- Couper le courant à l\'interrupteur mural rend aussi l\'ampoule connectée injoignable. Laissez l\'interrupteur allumé, ou utilisez un interrupteur ou un bouton connecté. Faites installer tout interrupteur encastré par un électricien qualifié.
+- Acheter sans vérifier que l\'appareil fonctionne avec votre hub et si certaines fonctions exigent un abonnement payant.
+- Négliger la sécurité de base : installer les mises à jour, utiliser des mots de passe uniques et activer la double authentification quand elle existe.
+- Les écosystèmes cloud sont plus faciles à démarrer, mais un hub local-first aide à garder vos données privées et fonctionne hors ligne. Si la confidentialité vous importe, démarrer en local-first peut vous épargner une migration plus difficile plus tard, et reste adapté aux débutants.
+- Ai-je besoin d\'un hub de maison connectée ?
+- Pas pour chaque appareil. Les appareils Wi-Fi fonctionnent souvent avec leur propre application, mais Zigbee exige un coordinateur et Thread un routeur de bordure ; le hub réunit les marques dans des automatisations communes.
+- Existe-t-il un kit de démarrage pour débutants ?
+- Certaines marques vendent des kits, mais vous pouvez composer le vôtre : un hub, une prise ou une ampoule connectée et un capteur. Avant d\'acheter un kit, vérifiez que ses appareils utilisent Matter ou Zigbee et fonctionnent avec votre hub.
+- Puis-je aussi piloter la télévision et la climatisation ?
+- Si elles ont une télécommande infrarouge, un hub IR comme le SwitchBot Hub Mini peut envoyer ses commandes. Vérifiez que votre modèle est pris en charge avant d\'acheter.
+- [Home Assistant Green](https://www.home-assistant.io/green/) : prix et adaptateurs radio
+- [Documentation Zigbee (ZHA) de Home Assistant](https://www.home-assistant.io/integrations/zha/) : coordinateurs Zigbee
+- [Assistance Apple : routeurs de bordure Thread](https://support.apple.com/en-us/102078) (en anglais)
+- [Aide Google Nest : Thread](https://support.google.com/googlenest/answer/9249088?hl=fr)
+- [Amazon Developer : prise en charge de Thread](https://developer.amazon.com/fr-FR/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance : Matter](https://csa-iot.org/all-solutions/matter/)
+- [Documentation API SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI) : appareils infrarouges
+- Maison connectée pour débutant : quoi acheter en premier, faut-il un hub et comment démarrer sans abonnement obligatoire, pièce par pièce, en local.
+- スマートホーム初心者向けに、最初に買うもの、ハブが必要なケース、ローカル対応機器を使った一部屋の整え方と簡単な自動化を、順を追って解説します。
+- ハブを選び、一部屋から始め、ローカル対応機器をいくつか（電球、センサー、プラグ）追加し、1〜2 個の自動化を設定します。それを動かしてから拡張しましょう。Home Assistant のようなローカルファーストのハブを最初から選べば、データをプライベートに保ちやすくなり、後で設定をやり直す手間を省ける可能性があります。
+- 最大の初心者の失敗は、機器を一度にたくさん買うことです。代わりにハブを選び、ローカル機器を2〜3 個入れた一部屋を動かし、簡単な自動化を設定し、そこから育てましょう。ローカルファーストで始めればデータをプライベートに保ちやすくなり、後で設定をやり直す手間を省ける可能性があります。
+- **必ずしも必要ではありません。Wi-Fi機器はメーカーのアプリで使えることが多い一方、Zigbee機器にはコーディネーター、Thread機器にはボーダールーターが必要です。** 複数メーカーの機器を一つのアプリと共通の自動化でまとめたいときに、ハブが役立ちます。
+- **単体機器とハブの違い：** 単体機器は設定が簡単ですが、アプリが分かれがちです。ハブでまとめると、あるセンサーをきっかけに別の機器を動かせます。
+- **ハブなしで始めて、後から追加することもできます。** Matter機器は対応コントローラーに登録できるため、拡張する予定ならMatterかZigbeeを選びましょう。
+- **Threadボーダールーターの例：** HomePod mini、HomePod（第2世代）、Apple TV 4K（第2世代、または第3世代のEthernetモデル）、Nest Hub（第2世代）、Nest Wifi Pro、Google TV Streamer（4K）、Echo（第4世代）。
+- **複数メーカーを組み合わせる場合：** 必要なコントローラーの数は、機器の接続方式によって異なります。[Matter](https://csa-iot.org/all-solutions/matter/)はSmartThingsを含む複数のプラットフォームで使われているため、購入前にMatter対応を確認してください。
+- [Home Assistant Green](https://www.home-assistant.io/green/) の希望小売価格は税抜199米ドルです（2026年12月19日確認）。ZigbeeやThreadのアダプターは別売りで、日本での販売価格は異なる場合があります。GoogleやAlexaで音声操作するには、任意の有料サービスHome Assistant Linkが推奨されています。
+- 最初の機器にはスマートプラグが手軽です。配線工事なしで、今ある照明をオン・オフできるようになります。
+- Wi-Fi機器を買う前に必要なWi-Fiの周波数帯を確認し、Matter機器の設定コードは保管しておきましょう。
+- 壁のスイッチで電源を切ると、スマート電球は操作できなくなります。スイッチは入れたままにするか、スマートスイッチやボタンを使いましょう。壁に埋め込むスイッチの取り付けは、資格のある電気工事士に依頼してください。
+- 手持ちのハブで使えるか、有料サブスクリプションが必要な機能がないかを確認せずに買うこと。
+- 基本のセキュリティを省くこと。更新を適用し、使い回さないパスワードを使い、二段階認証があれば有効にしましょう。
+- クラウドエコシステムは始めやすいですが、ローカルファーストのハブはデータをプライベートに保ちやすく、オフラインで動きます。プライバシーが重要なら、ローカルファーストで始めると後の面倒な移行を避けられる可能性があり、それでも初心者向けです。
+- すべての機器に必要なわけではありません。Wi-Fi機器は専用アプリで使えることが多いですが、Zigbeeはコーディネーター、Threadはボーダールーターが必要です。メーカーをまたぐ自動化にはハブが役立ちます。
+- メーカー各社のセットもありますが、ハブ、スマートプラグか電球、センサー1個で自分でも組めます。キットを買う前に、MatterかZigbee対応で手持ちのハブで使えるか確認してください。
+- 赤外線リモコン対応の家電なら、SwitchBot Hub Miniなどの赤外線ハブでリモコン信号を送れます。購入前に対応を確認してください。
+- [Home Assistant Green](https://www.home-assistant.io/green/)：価格と無線アダプター
+- [Home AssistantのZigbee（ZHA）ドキュメント](https://www.home-assistant.io/integrations/zha/)：Zigbeeコーディネーター
+- [Appleサポート：Threadボーダールーター](https://support.apple.com/ja-jp/102078)
+- [Google Nestヘルプ：Thread](https://support.google.com/googlenest/answer/9249088?hl=ja)
+- [Amazon Developer：Thread対応](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance：Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot APIドキュメント](https://github.com/OpenWonderLabs/SwitchBotAPI)：赤外線家電
+- スマートホーム初心者向けに、最初に買うもの、ハブが必要なケース、ローカル対応機器を使った一部屋の整え方と簡単な自動化を、順を追って解説します。
+- Novo em casa inteligente? O que comprar primeiro, se você precisa de um hub e como montar um cômodo com dispositivos locais e automações simples.
+- Escolha um hub, comece por um único cômodo, adicione alguns dispositivos com capacidade local (lâmpadas, um sensor, uma tomada) e configure uma ou duas automações. Faça isso funcionar antes de expandir. Escolher um hub local-first como o Home Assistant desde o início ajuda a manter seus dados privad
+- O maior erro de iniciante é comprar muitos dispositivos de uma vez. Em vez disso, escolha um hub, faça um cômodo funcionar com dois ou três dispositivos locais, configure uma automação simples e cresça a partir daí. Começar local-first ajuda a manter seus dados privados e pode poupar você de refazer
+- Você precisa de um hub de casa inteligente?
+- **Nem sempre: um aparelho Wi-Fi costuma funcionar pelo app do fabricante, enquanto Zigbee precisa de um coordenador e Thread de um roteador de borda.** Um hub compensa quando você quer várias marcas em um só app e com automações em comum.
+- Muitas vezes controlado pelo app do fabricante
+- Alto-falante ou hub o coloca em um só app
+- Embutido em muitos hubs ou em um pendrive USB
+- Presente em certos alto-falantes, TV boxes e hubs
+- Faz o papel do controle remoto
+- **Aparelhos avulsos ou hub:** os avulsos são rápidos de configurar, mas costumam ficar espalhados em vários apps. Um hub os reúne e permite que um sensor acione outro aparelho.
+- **Você pode começar sem hub e adicionar depois.** Aparelhos Matter podem ser adicionados a um controlador compatível; prefira Matter ou Zigbee se pretende crescer.
+- **Exemplos de roteadores de borda Thread:** HomePod mini, HomePod (2ª geração), Apple TV 4K (2ª geração, ou 3ª com Ethernet), Nest Hub (2ª geração), Nest Wifi Pro, Google TV Streamer (4K) e Echo (4ª geração).
+- **Misturando marcas:** quantos controladores você precisa depende de como os aparelhos se conectam. O [Matter](https://csa-iot.org/all-solutions/matter/) é usado em várias plataformas, incluindo o SmartThings, então confira o suporte a Matter antes de comprar.
+- O [Home Assistant Green](https://www.home-assistant.io/green/) tem preço sugerido de US$ 199 sem impostos (verificado em 19 de dezembro de 2026); o adaptador Zigbee ou Thread é à parte, e o preço no Brasil pode variar bastante por causa dos impostos de importação. A assinatura opcional Home Assistan
+- Uma tomada inteligente é um bom primeiro aparelho: não exige fiação e permite controlar um abajur que você já tem.
+- Antes de comprar um aparelho Wi-Fi, veja qual banda de Wi-Fi ele exige e guarde o código de configuração dos aparelhos Matter.
+- Cortar a energia no interruptor da parede também desliga a lâmpada inteligente da rede. Deixe-o ligado ou use um interruptor ou botão inteligente. A instalação de qualquer interruptor embutido na parede deve ser feita por um eletricista qualificado.
+- Comprar sem conferir se o aparelho funciona com o seu hub e se algum recurso exige assinatura paga.
+- Pular o básico de segurança: instale atualizações, use senhas únicas e ative a verificação em duas etapas quando houver.
+- Ecossistemas na nuvem são mais fáceis de começar, mas um hub local-first ajuda a manter seus dados privados e funciona offline. Se a privacidade importa, começar local-first pode poupar você de uma migração mais difícil depois, e ainda é amigável para iniciantes.
+- Preciso de um hub de casa inteligente?
+- Não para todo aparelho. Os de Wi-Fi costumam funcionar com o próprio app, mas Zigbee precisa de um coordenador e Thread de um roteador de borda; o hub une marcas diferentes em automações em comum.
+- Existe kit inicial de casa inteligente para iniciantes?
+- Algumas marcas vendem kits, mas você pode montar o seu: um hub, uma tomada ou lâmpada e um sensor. Antes de comprar um kit, confira se os aparelhos usam Matter ou Zigbee e funcionam com o seu hub.
+- Dá para controlar também a TV e o ar-condicionado?
+- Se eles têm controle por infravermelho, um hub IR como o SwitchBot Hub Mini pode enviar os comandos. Confirme se o seu modelo é compatível antes de comprar.
+- [Home Assistant Green](https://www.home-assistant.io/green/): preço e adaptadores de rádio
+- [Documentação de Zigbee (ZHA) do Home Assistant](https://www.home-assistant.io/integrations/zha/): coordenadores Zigbee
+- [Suporte da Apple: roteadores de borda Thread](https://support.apple.com/pt-br/102078)
+- [Ajuda do Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=pt-BR)
+- [Amazon Developer: suporte a Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)
+- [Documentação da API SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI): aparelhos infravermelhos
+- Novo em casa inteligente? O que comprar primeiro, se você precisa de um hub e como montar um cômodo com dispositivos locais e automações simples.
+- 智能家居新手入门：先买什么、是否需要中枢，如何用支持本地控制的设备和简单自动化一步步搭建第一个房间，并避开布线、订阅和兼容性方面的常见错误。
+- 选一个中枢，从单个房间起步，添加少量支持本地的设备（灯泡、一个传感器、一个插座），并设置一两条自动化。先把这些跑通再扩展。从一开始就选择像 Home Assistant 这样的本地优先中枢，有助于让数据保持私密，也可能省去日后重新设置的麻烦。
+- 最大的新手错误是一次买太多设备。相反，先选一个中枢，用两三件本地设备把一个房间跑通，设置一条简单自动化，再从那里成长。本地优先起步有助于让数据保持私密，也可能省去日后重做配置的麻烦。
+- **不一定：Wi-Fi 设备通常可以用厂商自己的 App，而 Zigbee 设备需要协调器，Thread 设备需要边界路由器。** 当你想让多个品牌在同一个 App 里联动时，中枢才真正有价值。
+- **单独设备与中枢的区别：** 单独设备上手快，但常常分散在多个 App 里。中枢把它们集中起来，让一个传感器可以触发另一台设备。
+- **可以先不买中枢，以后再加。** Matter 设备可以添加到兼容的控制器中，计划扩展时优先选 Matter 或 Zigbee。
+- **Thread 边界路由器示例：** HomePod mini、HomePod（第 2 代）、Apple TV 4K（第 2 代，或带以太网的第 3 代）、Nest Hub（第 2 代）、Nest Wifi Pro、Google TV Streamer（4K）和 Echo（第 4 代）。
+- **混用不同品牌时：** 需要几个控制器取决于设备的连接方式。[Matter](https://csa-iot.org/all-solutions/matter/) 已用于包括 SmartThings 在内的多个平台，购买前请确认是否支持 Matter。
+- [Home Assistant Green](https://www.home-assistant.io/green/) 的建议零售价为 199 美元（不含税，2026 年 12 月 19 日核对）；Zigbee 或 Thread 适配器另购。用 Google 或 Alexa 语音控制时，建议订阅可选服务 Home Assistant Link。
+- 智能插座是很好的第一件设备：无需布线，就能让现有台灯可控。
+- 购买 Wi-Fi 设备前先确认它需要哪个 Wi-Fi 频段，Matter 设备的设置码请保存好。
+- 用墙壁开关断电后，智能灯泡也会离线。请保持开关常开，或改用智能开关、按钮。任何墙内开关都应请持证电工安装。
+- 没确认设备能否配合你的中枢、哪些功能需要付费订阅就下单。
+- 忽略基本安全：及时更新、使用不重复的密码，支持时开启两步验证。
+- 云端生态更易上手，但本地优先中枢有助于让数据保持私密，并可离线工作。如果你看重隐私，从本地优先起步也可能省去日后更困难的迁移，而且对新手依然友好。
+- 并非每台设备都需要。Wi-Fi 设备常可用自带 App，但 Zigbee 需要协调器，Thread 需要边界路由器；跨品牌联动则要靠中枢。
+- 部分品牌有套装，也可以自己搭：一个中枢、一个智能插座或灯泡、一个传感器。买套装前先确认设备支持 Matter 或 Zigbee，并能配合你的中枢。
+- 如果它们使用红外遥控器，SwitchBot Hub Mini 这类红外中枢可以发送遥控指令。购买前请确认型号是否支持。
+- [Home Assistant Green](https://www.home-assistant.io/green/)：价格与无线适配器
+- [Home Assistant Zigbee（ZHA）文档](https://www.home-assistant.io/integrations/zha/)：Zigbee 协调器
+- [Apple 支持：Thread 边界路由器](https://support.apple.com/en-us/102078)（英文）
+- [Google Nest 帮助：Thread](https://support.google.com/googlenest/answer/9249088?hl=zh-Hans)
+- [Amazon Developer：Thread 支持](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)
+- [Connectivity Standards Alliance：Matter](https://csa-iot.org/all-solutions/matter/)
+- [SwitchBot API 文档](https://github.com/OpenWonderLabs/SwitchBotAPI)：红外家电
+- 智能家居新手入门：先买什么、是否需要中枢，如何用支持本地控制的设备和简单自动化一步步搭建第一个房间，并避开布线、订阅和兼容性方面的常见错误。
