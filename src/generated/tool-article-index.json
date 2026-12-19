@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 427,
+    "totalCount": 428,
     "capped": true
   },
   "llama.cpp": {
@@ -93,6 +93,14 @@
         "title": "llama.cpp: What It Is, How to Install, First Command",
         "url": "/power-local-llm/llama-cpp-explained",
         "dateModified": "2026-12-18",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-ai-engines-compared",
+        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+        "url": "/local-llms/local-ai-engines-compared",
+        "dateModified": "2026-12-19",
         "tier": "about"
       },
       {
@@ -158,17 +166,9 @@
         "url": "/power-local-llm/second-me-review",
         "dateModified": "2026-12-18",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "solomd-review",
-        "title": "SoloMD Review: Free Markdown Notes App with AI Chat for Local Models and MCP",
-        "url": "/power-local-llm/solomd-review",
-        "dateModified": "2026-12-18",
-        "tier": "about"
       }
     ],
-    "totalCount": 224,
+    "totalCount": 225,
     "capped": true
   },
   "vLLM": {
@@ -179,6 +179,14 @@
         "title": "vLLM Explained: High-Throughput LLM Serving with PagedAttention (2026)",
         "url": "/power-local-llm/vllm-explained",
         "dateModified": "2026-11-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-ai-engines-compared",
+        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+        "url": "/local-llms/local-ai-engines-compared",
+        "dateModified": "2026-12-19",
         "tier": "about"
       },
       {
@@ -244,17 +252,9 @@
         "url": "/power-local-llm/openllm-review",
         "dateModified": "2026-12-15",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "candle-vllm-review",
-        "title": "candle-vllm Review: vLLM-Style LLM Server in Rust, on Candle",
-        "url": "/power-local-llm/candle-vllm-review",
-        "dateModified": "2026-12-14",
-        "tier": "about"
       }
     ],
-    "totalCount": 120,
+    "totalCount": 121,
     "capped": true
   },
   "LocalAI": {
@@ -526,6 +526,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "local-ai-engines-compared",
+        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+        "url": "/local-llms/local-ai-engines-compared",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "kilo-code-review",
         "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
@@ -588,17 +596,9 @@
         "url": "/power-local-llm/lmdeploy-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "openllm-review",
-        "title": "OpenLLM Review: BentoML's Self-Hostable LLM API Server",
-        "url": "/power-local-llm/openllm-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 20,
+    "totalCount": 21,
     "capped": true
   },
   "ExLlamaV2": {
@@ -838,6 +838,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "local-ai-engines-compared",
+        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+        "url": "/local-llms/local-ai-engines-compared",
+        "dateModified": "2026-12-19",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
@@ -852,17 +860,9 @@
         "url": "/power-local-llm/open-felix-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "mlx-vs-ollama-vs-llama-cpp-mac",
-        "title": "MLX vs Ollama vs llama.cpp on Mac 2026: Which Framework for Apple Silicon LLMs?",
-        "url": "/local-llms/mlx-vs-ollama-vs-llama-cpp-mac",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "LM Studio": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 211,
+    "totalCount": 212,
     "capped": true
   },
   "Atomic Chat": {
@@ -10570,6 +10570,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "local-ai-engines-compared",
+        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+        "url": "/local-llms/local-ai-engines-compared",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
@@ -10578,7 +10586,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Coil": {
@@ -12180,6 +12188,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "local-ai-engines-compared",
+        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+        "url": "/local-llms/local-ai-engines-compared",
+        "dateModified": "2026-12-19",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
@@ -12210,17 +12226,9 @@
         "url": "/power-local-llm/best-local-ai-app-low-end-pc",
         "dateModified": "2026-12-16",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "autogpt-local-review-2026",
-        "title": "AutoGPT Review: Classic Agent vs. Hosted Platform",
-        "url": "/power-local-llm/autogpt-local-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 68,
+    "totalCount": 69,
     "capped": true
   },
   "Newelle": {
@@ -12388,7 +12396,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 109,
+    "totalCount": 110,
     "capped": true
   },
   "Sokuji": {
@@ -14854,6 +14862,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "local-ai-engines-compared",
+        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+        "url": "/local-llms/local-ai-engines-compared",
+        "dateModified": "2026-12-19",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-mac",
         "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama, Jan and 5 More",
@@ -14916,17 +14932,9 @@
         "url": "/power-local-llm/claude-code-local-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "pagegrok-review",
-        "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
-        "url": "/power-local-llm/pagegrok-review",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "openai-edge-tts": {

@@ -13852,6 +13852,87 @@
   },
   {
     "lang": "en",
+    "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
+    "excerpt": "Which local AI engine should you use? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM and SGLang compared by hardware, model size and workload.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "de",
+    "title": "Lokale KI-Engines 2026: llama.cpp, MLX, vLLM und mehr",
+    "excerpt": "Welche Engine für lokale KI passt? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM und SGLang im Vergleich nach Hardware, Modellgröße und Einsatz.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/de/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "fr",
+    "title": "Moteurs d’IA locale 2026 : llama.cpp, MLX, vLLM et plus",
+    "excerpt": "Quel moteur d’IA locale choisir ? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM et SGLang comparés selon le matériel, le modèle et l’usage.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/fr/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "ja",
+    "title": "ローカルAIエンジン2026：llama.cpp・MLX・vLLM",
+    "excerpt": "ローカルAIはどのエンジンを使うべきか。llama.cpp、Strata、Basalt、MLX、Splash、oMLX、vLLM、SGLangを、ハードウェア、モデルの大きさ、用途で比較します。",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ja/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "zh",
+    "title": "本地AI引擎对比2026：llama.cpp、MLX、vLLM怎么选",
+    "excerpt": "本地AI该用哪个引擎？按硬件、模型大小和使用场景对比llama.cpp、Strata、Basalt、MLX、Splash、oMLX、vLLM和SGLang，说明各自解决什么问题、何时切换。",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/zh/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "es",
+    "title": "Motores de IA local 2026: llama.cpp, MLX, vLLM y más",
+    "excerpt": "¿Qué motor de IA local usar? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM y SGLang comparados por hardware, tamaño de modelo y tipo de uso.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/es/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "pt",
+    "title": "Motores de IA local 2026: llama.cpp, MLX, vLLM e mais",
+    "excerpt": "Qual motor de IA local usar? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM e SGLang comparados por hardware, tamanho do modelo e tipo de uso.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/pt/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "ar",
+    "title": "محركات الذكاء الاصطناعي المحلي 2026: llama.cpp وMLX وvLLM",
+    "excerpt": "أي محرك للذكاء الاصطناعي المحلي تختار؟ مقارنة llama.cpp وStrata وBasalt وMLX وSplash وoMLX وvLLM وSGLang حسب العتاد وحجم النموذج وطريقة الاستخدام.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ar/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "ko",
+    "title": "로컬 AI 엔진 비교 2026: llama.cpp, MLX, vLLM 선택법",
+    "excerpt": "로컬 AI에는 어떤 엔진이 맞을까요? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM, SGLang을 하드웨어, 모델 크기, 용도별로 비교합니다.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ko/local-llms/local-ai-engines-compared",
+    "cluster": "local-llms"
+  },
+  {
+    "lang": "en",
     "title": "Local LLM Developer Stack: Ollama, vLLM, llama.cpp and Continue",
     "excerpt": "A three-tier local LLM developer stack: Ollama for one machine, vLLM for a shared server, plus Continue in the editor. Versions, licences and setup steps.",
     "publishDate": "2026-04-05",
