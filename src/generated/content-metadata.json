@@ -2068,6 +2068,24 @@
       ],
       "images": []
     },
+    "local-ai-engines-compared": {
+      "dateModified": "2026-12-19",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-19",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "local-llm-developer-stack": {
       "dateModified": "2026-12-11",
       "lastFactChecked": null,

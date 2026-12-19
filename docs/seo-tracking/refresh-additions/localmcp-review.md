@@ -568,3 +568,28 @@
 - zh, dataAccess, old line 2276 ("**据 App Store 描述，已连接的客户端可以搜索八类 Mac 数据，所有..."): verified-wrong count: the listing names seven searchable kinds before the knowledge graph, not eight
 - ko, pricing, old line 2528 ("**스토어 정보와 개발사 페이지에 따르면 LocalMCP는 한국 Mac ..."): verified-wrong attribution: the developer page calls it a one-time purchase but states no price
 - ko, dataAccess, old line 2570 ("**App Store 설명에 따르면 연결된 클라이언트는 여덟 종류의 Ma..."): verified-wrong count: the listing names seven searchable kinds before the knowledge graph, not eight
+
+## 2026-12-19 (vs origin/main)
+- [LocalMCP im Mac App Store](https://apps.apple.com/de/app/localmcp/id6811374818?mt=12)
+- Nein. [LMCP, veröffentlicht als Local MCP](https://www.local-mcp.com/de), ist ein anderes Produkt eines anderen Anbieters für macOS und Windows mit Konto und Tarif. Das hier beschriebene LocalMCP ist die Mac-App-Store-App von Mobile Box.
+- Funktioniert LocalMCP mit LM Studio oder Claude Desktop?
+- Beide Apps können MCP-Server einbinden, die Kombination mit LocalMCP ist aber nicht bestätigt. Laut [LM-Studio-Dokumentation](https://lmstudio.ai/docs/app/mcp) lassen sich seit Version 0.3.17 lokale und entfernte MCP-Server über die Datei mcp.json eintragen; die [Claude-Hilfe](https://support.claude
+- Was ist bei E-Mails und Kontakten anderer Personen nach der DSGVO zu beachten?
+- Die Datenschutzhinweise des Entwicklers vom 3. Oktober 2026 halten fest, dass technische Freigaben keine erforderliche Rechtsgrundlage für die Verarbeitung von Daten anderer Personen ersetzen. Nutzt Ihr Client einen externen KI- oder Cloud-Dienst, können die Inhalte dorthin übertragen werden, auch a
+- [LocalMCP im Mac App Store](https://apps.apple.com/de/app/localmcp/id6811374818?mt=12) — Version und Versionsverlauf, Preis, Voraussetzungen, Beschreibung und Datenschutzangabe.
+- [Website von Local MCP (LMCP)](https://www.local-mcp.com/de) — das andere Produkt mit ähnlichem Namen.
+- [LM-Studio-Dokumentation zu MCP](https://lmstudio.ai/docs/app/mcp) und [Claude-Hilfe zu lokalen MCP-Servern](https://support.claude.com/de/articles/10949351) — MCP-Unterstützung der Clients.
+- [Mac App StoreのLocalMCP](https://apps.apple.com/jp/app/localmcp/id6811374818?mt=12)
+- いいえ。[Local MCPとして公開されているLMCP](https://www.local-mcp.com/ja)は、別の開発元によるmacOSとWindows向けの別製品で、アカウントと料金プランがあります。ここで扱うLocalMCPは、Mobile BoxのMac App Storeアプリです。
+- LM StudioやClaude Desktopでも使えますか？
+- どちらもMCPサーバーを接続できるアプリですが、LocalMCPとの組み合わせは確認できていません。[LM Studioのドキュメント](https://lmstudio.ai/docs/app/mcp)によると、0.3.17以降はローカルとリモートのMCPサーバーをmcp.jsonで追加できます。[Claudeのヘルプ記事](https://support.claude.com/ja/articles/10949351)は、Claude DesktopでローカルMCPサーバーを導入する方法を説明しています（いずれも2026年12月19日確認）。LocalMCPの開発元ページはこの2つのアプリ
+- [Mac App StoreのLocalMCP](https://apps.apple.com/jp/app/localmcp/id6811374818?mt=12) — バージョンと更新履歴、価格、要件、説明、プライバシー表示。
+- [Local MCP（LMCP）のサイト](https://www.local-mcp.com/ja) — 名前の似た別製品。
+- [LM StudioのMCPドキュメント](https://lmstudio.ai/docs/app/mcp)と[Claude DesktopのローカルMCPサーバー解説](https://support.claude.com/ja/articles/10949351) — クライアント側のMCP対応。
+- [Mac App Store의 LocalMCP](https://apps.apple.com/kr/app/localmcp/id6811374818?mt=12)
+- 아닙니다. [Local MCP라는 이름으로 공개된 LMCP](https://www.local-mcp.com/ko)는 다른 개발사의 별도 제품으로 macOS와 Windows를 지원하며 계정과 요금제를 사용합니다. 여기서 설명하는 LocalMCP는 Mobile Box의 Mac App Store 앱입니다.
+- LM Studio나 Claude Desktop에서도 쓸 수 있나요?
+- 두 앱 모두 MCP 서버를 연결할 수 있지만, LocalMCP와의 조합은 확인되지 않았습니다. [LM Studio 문서](https://lmstudio.ai/docs/app/mcp)에 따르면 0.3.17부터 로컬 및 원격 MCP 서버를 mcp.json 파일로 추가할 수 있고, [Claude 지원 문서](https://support.claude.com/ko/articles/10949351)는 Claude Desktop의 로컬 MCP 서버 설치 방법을 안내합니다(2026년 12월 19일 확인). LocalMCP 개발사 페이지는 두 앱을
+- [Mac App Store의 LocalMCP](https://apps.apple.com/kr/app/localmcp/id6811374818?mt=12) — 버전과 버전 기록, 가격, 요구 사항, 설명, 개인정보 보호 표시.
+- [Local MCP(LMCP) 웹사이트](https://www.local-mcp.com/ko) — 이름이 비슷한 별도 제품.
+- [LM Studio MCP 문서](https://lmstudio.ai/docs/app/mcp)와 [Claude Desktop 로컬 MCP 서버 안내](https://support.claude.com/ko/articles/10949351) — 클라이언트 쪽 MCP 지원.
