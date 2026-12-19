@@ -397,6 +397,7 @@ npm run check:refresh-integrity -- src/lib/<cluster>/articles/<slug>.ts --base <
 - **Removed or replaced text = FAIL.** A competitor-gap refresh only adds sections, rows, FAQ entries and examples; it never removes or rewrites what already ranks. Each removed line is justified in the Step 6 report (for example a risk-checker fix or a verified-wrong fact) or restored.
 - **Copy overlap = FAIL.** During Step 0.5, save each competitor page's text to a scratch file; any 8+ consecutive words shared with added text must be rewritten from primary sources.
 - **Additions log.** `--log` appends every new text line to `docs/seo-tracking/refresh-additions/<slug>.md`, so a page that later drops in position can be inspected for what it gained.
+- **Size record (owner rule 2026-12-19, MANDATORY).** After the refresh is committed and before it is merged, run `python3 scripts/refresh-size-record.py <batch> <page-url> origin/main HEAD <clicks-28d-before>` and commit `docs/seo-tracking/refresh-size.csv`. It stores words added and removed per page, so the level of update can be compared with later clicks. Read the figures from that file; do not recalculate them.
 - Report the result line in Step 6 next to `Risk gate`. Any later text edit re-opens both checks.
 
 #### Risk patterns the independent reviews actually found (2026-11-20)
