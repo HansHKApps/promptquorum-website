@@ -5,16 +5,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/ai-automations-local-llm-overview-hero-en.webp',
     title: 'Smarter Home Automations with a Local LLM (2026)',
-    seoTitle: 'AI Home Automation 2026: Local LLM Beyond IFTTT',
+    seoTitle: 'AI Home Automations 2026: Local LLM Beyond IFTTT',
     intro:
       'A local LLM enables context-aware home automations described in plain language — going beyond rigid if-this-then-that rules. This guide explains the limits of rule-based automation, what an LLM adds, real example automations with their prompts, the architecture, and the guardrails that keep it reliable, all running locally with no cloud.',
     metaDescription:
-      'Build context-aware home automations with a local LLM: plain-language rules that beat if-this-then-that. Examples, prompts, architecture, and guardrails.',
+      'Local AI automation in Home Assistant: AI Task or conversation agent, examples with prompts, Ollama setup and guardrails that keep locks deterministic.',
     twitterDescription:
       'A local LLM makes home automations context-aware: "if it looks like rain and I am leaving, remind me." Examples, prompts, and guardrails.',
     readTime: '9 min read',
@@ -40,9 +40,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Reasons over context: time, presence, sensors',
           'Runs locally via Ollama + Home Assistant — no cloud',
           'Keep safety-critical rules deterministic, not LLM-driven',
-          'Best with a small, fast function-calling model',
+          'Use a tool-capable model and test it',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -53,12 +53,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'AI Task Action', anchor: 'ai-task' },
       { label: 'The Architecture', anchor: 'architecture' },
       { label: 'Reliability and Guardrails', anchor: 'guardrails' },
+      { label: 'Sources', anchor: 'sources' },
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'A local LLM turns rigid trigger-action rules into context-aware automations described in plain language, running locally via Ollama and Home Assistant.' },
       { type: 'plain-terms', content: 'Normal automations are exact: if motion detected, turn on light. They cannot weigh "is it already bright?" or "is anyone home?" unless you script every case. A local LLM can read the context and a plain-language goal and decide — and it runs on your own hardware, so it stays private.' },
     ],
+    schemaExtras: { inLanguage: 'en' },
     sections: {
       tldr: {
         id: 'tldr',
@@ -71,6 +73,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Run it locally via Ollama + Home Assistant — no cloud, no data leaving the house',
           'Keep safety-critical automations (locks, alarms) as deterministic rules',
           'Use a small function-calling model and constrain scope for reliability',
+          'An AI Task returns data to your automation; it cannot control devices by itself',
         ],
       },
       ruleLimits: {
@@ -88,7 +91,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-adds',
         title: 'What an LLM Adds: Context, Intent, Language',
         content:
-          '**An LLM adds three things rules lack: it understands plain language, infers intent, and reasons over multiple context signals at once.** Use it where nuance matters; keep rules where determinism matters.',
+          '**An LLM adds three things rules lack: it understands plain language, infers intent, and reasons over multiple context signals at once.** Use it where nuance matters; keep rules where determinism matters. If a simple threshold can express it, keep the plain rule.',
         columns: ['Aspect', 'Rule-based', 'Local-LLM driven'],
         rows: [
           { 'Aspect': 'Trigger handling', 'Rule-based': 'Fixed action per trigger', 'Local-LLM driven': 'Weighs context before acting' },
@@ -101,13 +104,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'examples',
         title: 'Example Automations (With the Prompts)',
         content:
-          '**These examples show where an LLM-driven automation beats a rule: each is a plain-language goal the model resolves against live context.** Wire them as Home Assistant automations that call the conversation agent.',
+          '**These examples show where an LLM-driven automation beats a rule: each is a plain-language goal resolved against live context.** If the result is a message or a yes/no decision, use an AI Task and let the automation send or act; if the model should operate devices itself, call a conversation agent with device control, for example with the `conversation.process` action.',
         numberedItems: [
           { title: 'Leaving-home reminder', whyItMatters: 'Prompt: "If it looks like rain in the next hour and I am heading out, remind me to take an umbrella." The model checks the weather entity and presence before notifying — a rule would need explicit thresholds.' },
           { title: 'Adaptive evening scene', whyItMatters: 'Prompt: "When the last person gets home after sunset, set a warm, low-light scene unless someone is already asleep." The model weighs presence, time, and sleep state together.' },
           { title: 'Energy nudge', whyItMatters: 'Prompt: "If heating is on and a window has been open more than five minutes, turn the heating down and tell me which room." The model combines two sensor states and explains its action.' },
         ],
         items: [
+          'Each example needs the matching entities: a weather entity, presence, a sleep or bed sensor, window contacts. Start with a notification and allow device actions once the results look right.',
           'Provide the model the relevant entity states in the prompt so it has the context to reason over.',
           'For the end-to-end setup, see [running your smart home on a local LLM](/smart-home/local-llm-smart-home-complete-guide).',
         ],
@@ -121,7 +125,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Call it from a trigger:** set `task_name` and `instructions`, store the answer with `response_variable`, then pass `generated_text.data` to a notification or another action.',
           '**Ask for structured fields:** a `structure` block defines named fields (text or number selectors), so later steps read values like `comfort_report.data.weather_description` instead of parsing prose.',
           '**Attach context:** `attachments` can pass a camera image (`media_content_id`, `media_content_type`); the official example counts birds in a coop image and exposes the number as a sensor.',
-          '**Check the provider:** if you omit the entity ID, the action uses your preferred AI Task entity. Before relying on it, confirm your local provider offers an AI Task sub-entry; image attachments need a vision-capable model.',
+          '**An AI Task is not a conversation agent:** it does not use AI tools, so it cannot control devices. Your automation reads the result and runs the action.',
+          '**Set it up with Ollama:** select Add AI task under the Ollama integration, then pick your preferred AI Task entity under Settings > System > AI. Image attachments need a vision-capable model.',
+          '**Ask a question with `ai_task.evaluate`:** the official doorbell example checks a camera snapshot for a delivery driver and acts only at an estimated probability of at least 0.9. That number is an estimate, not a guarantee.',
         ],
       },
       architecture: {
@@ -133,6 +139,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant automation supplies the trigger and current entity states.',
           'The local model (via the [Ollama integration](/smart-home/home-assistant-ollama-integration)) reasons and returns actions.',
           'Only entities you expose to Assist are actionable, which bounds what the model can do.',
+          'Sentence triggers and local command handling can answer before the model does; `conversation.process` calls the agent directly and skips sentence triggers.',
+          'Running llama.cpp, vLLM or LM Studio instead of Ollama? Home Assistant 2026.8 added a llama.cpp integration for OpenAI-compatible servers.',
         ],
       },
       guardrails: {
@@ -145,7 +153,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Constrain scope:** expose only the entities the model needs and add a system prompt limiting actions.',
           '**Pick the model for latency:** see [best local LLM models for smart home control](/smart-home/best-local-llm-models-smart-home).',
           '**Log and review:** check the conversation logs to confirm the model acts as intended before trusting it unattended.',
+          '**Watch the context window:** the Ollama integration defaults to 8192 tokens, and with device control your exposed entities count against it.',
+          '**Plan for the model being offline:** basic lighting, heating and alarm rules should still work when the model computer is off.',
           '**For agent patterns and workflows, see** [autonomous local agents that actually work](/power-local-llm/autonomous-local-agents-actually-work) (cross-cluster).',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[AI Task integration](https://www.home-assistant.io/integrations/ai_task/)',
+          '[Ollama integration](https://www.home-assistant.io/integrations/ollama/)',
+          '[llama.cpp integration](https://www.home-assistant.io/integrations/llama_cpp/)',
+          '[Building the AI-powered local smart home](https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant)',
         ],
       },
       faqSection: {
@@ -154,8 +174,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Are local-LLM automations reliable enough to trust?', a: 'For comfort and convenience automations, yes — when you constrain scope and review behaviour first. Keep safety-critical automations (locks, alarms, smoke detectors) as deterministic rules rather than routing them through the model.' },
           { q: 'Does an LLM replace all my automations?', a: 'No. Use deterministic rules for simple, time-sensitive, or safety-critical triggers, and reserve the LLM for automations that need context, nuance, or natural-language goals. The two work together.' },
-          { q: 'What model is best for AI automations?', a: 'A small, fast, function-calling model keeps automation latency low while reliably emitting device actions. See the best local LLM models for smart home guide for current picks matched to hardware.' },
-          { q: 'How much latency do LLM automations add?', a: 'Latency depends on model size and hardware. A small model on a mini PC with a GPU or NPU responds quickly enough for non-instant automations; avoid routing latency-critical triggers through the model.' },
+          { q: 'What model is best for AI automations?', a: 'A model that supports tools, which Home Assistant requires for device control. The Ollama integration defaults to qwen3:4b-instruct; smaller models make more mistakes, so test on your own commands and move up if needed.' },
+          { q: 'How much latency do LLM automations add?', a: 'It depends on model size, hardware and how many entities are exposed. A model running fully on a GPU answers faster than one spilling into system memory. Measure on your own setup and keep instant triggers out of the model.' },
+          { q: 'Which automations are worth handing to a local LLM?', a: 'The ones where wording or context matters: summaries, reminders that weigh several signals, or judging a camera image. Anything a threshold or schedule can express, such as motion lights, stays a normal rule.' },
         ],
       },
       relatedReading: {
@@ -172,39 +193,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Smarter Home Automations with a Local LLM (2026)',
-      description: 'Build context-aware home automations with a local LLM: plain-language rules that beat if-this-then-that. Examples, prompts, architecture, and guardrails.',
-      url: 'https://www.promptquorum.com/smart-home/ai-automations-local-llm',
-      inLanguage: 'en',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
-      about: [{ '@type': 'Thing', name: 'Home automation' }, { '@type': 'Thing', name: 'Local LLM' }, { '@type': 'Thing', name: 'Context-aware automation' }],
-      'proficiencyLevel': 'Intermediate',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'en',
-      mainEntity: [
-        { '@type': 'Question', name: 'Are local-LLM automations reliable enough to trust?', acceptedAnswer: { '@type': 'Answer', text: 'For comfort and convenience automations, yes — when you constrain scope and review behaviour first. Keep safety-critical automations as deterministic rules.' } },
-        { '@type': 'Question', name: 'Does an LLM replace all my automations?', acceptedAnswer: { '@type': 'Answer', text: 'No. Use deterministic rules for simple, time-sensitive, or safety-critical triggers, and reserve the LLM for context-rich, natural-language automations.' } },
-        { '@type': 'Question', name: 'What model is best for AI automations?', acceptedAnswer: { '@type': 'Answer', text: 'A small, fast, function-calling model keeps latency low while reliably emitting device actions. Match the model to your hardware.' } },
-        { '@type': 'Question', name: 'How much latency do LLM automations add?', acceptedAnswer: { '@type': 'Answer', text: 'It depends on model size and hardware. A small model on a mini PC with a GPU or NPU responds quickly enough for non-instant automations.' } },
-      ],
-    },
   },
 
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/ai-automations-local-llm-overview-hero-ar.webp',
     title: 'أتمتة المنزل الذكي بنموذج لغوي محلي (⁨2026⁩)',
@@ -223,7 +218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'أتمتة المنزل بالذكاء الاصطناعي نموذج llm محلي',
       'home assistant llm أتمتة',
       'أتمتة المنزل الذكي الواعية بالسياق',
-      'أتمتة المنزل بالغة الطبيعية',
+      'أتمتة المنزل باللغة الطبيعية',
       'أتمتة نموذج llm المحلي',
     ],
     leadAnswerBlock:
@@ -238,9 +233,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'استدلال على السياق: الوقت والتواجد والمستشعرات',
           'يعمل محليًا عبر Ollama + Home Assistant — بدون سحابة',
           'الإبقاء على القواعد الحتمية للسلامة الحرجة وعدم تفويضها للنموذج',
-          'الأفضل مع نموذج صغير سريع يدعم استدعاء الدوال',
+          'استخدم نموذجًا يدعم الأدوات واختبره',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -251,12 +246,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'إجراء AI Task', anchor: 'ai-task' },
       { label: 'البنية التقنية', anchor: 'architecture' },
       { label: 'الموثوقية والضمانات', anchor: 'guardrails' },
+      { label: 'المصادر', anchor: 'sources' },
       { label: 'أسئلة شائعة', anchor: 'faq' },
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'يحوّل النموذج اللغوي المحلي قواعد الأتمتة الصارمة إلى أتمتة تدرك السياق وتُوصَف بلغة طبيعية، تعمل محليًا عبر Ollama و Home Assistant.' },
       { type: 'plain-terms', content: 'الأتمتة العادية دقيقة: إذا اكتُشفت حركة، أضئ المصباح. لا تستطيع الموازنة بين "هل المكان مضيء بالفعل؟" أو "هل أحد في المنزل؟" ما لم تُبرمج كل حالة. النموذج اللغوي المحلي يقرأ السياق وهدفًا بلغة طبيعية ويتخذ القرار — ويعمل على جهازك الخاص فيبقى خاصًا.' },
     ],
+    schemaExtras: { inLanguage: 'ar' },
     sections: {
       tldr: {
         id: 'tldr',
@@ -269,6 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'شغّله محليًا عبر Ollama + Home Assistant — بدون سحابة، لا تغادر البيانات المنزل',
           'الإبقاء على أتمتة السلامة الحرجة (الأقفال والإنذارات) كقواعد حتمية',
           'استخدم نموذجًا صغيرًا يدعم استدعاء الدوال وقيّد النطاق لتحقيق الموثوقية',
+          'يعيد AI Task البيانات إلى الأتمتة، ولا يستطيع التحكم بالأجهزة بمفرده',
         ],
       },
       ruleLimits: {
@@ -286,7 +284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-adds',
         title: 'ما يضيفه النموذج اللغوي: السياق والنية واللغة',
         content:
-          '**يضيف النموذج اللغوي ثلاثة أشياء تفتقر إليها القواعد: يفهم اللغة الطبيعية، ويستنتج النية، ويستدل على إشارات سياق متعددة في آنٍ واحد.** استخدمه حيث يهم الفارق الدقيق؛ واحتفظ بالقواعد حيث يهم الحتمية.',
+          '**يضيف النموذج اللغوي ثلاثة أشياء تفتقر إليها القواعد: يفهم اللغة الطبيعية، ويستنتج النية، ويستدل على إشارات سياق متعددة في آنٍ واحد.** استخدمه حيث يهم الفارق الدقيق؛ واحتفظ بالقواعد حيث يهم الحتمية. وإذا كان حدّ رقمي بسيط يكفي، فأبقِ القاعدة العادية.',
         columns: ['الجانب', 'قائم على القواعد', 'مدفوع بنموذج LLM محلي'],
         rows: [
           { 'الجانب': 'معالجة المحفّز', 'قائم على القواعد': 'إجراء ثابت لكل محفّز', 'مدفوع بنموذج LLM محلي': 'يوازن السياق قبل التصرف' },
@@ -299,13 +297,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'examples',
         title: 'أمثلة على الأتمتة (مع صياغة التعليمات)',
         content:
-          '**تُظهر هذه الأمثلة أين تتفوق الأتمتة المدفوعة بنموذج LLM على القاعدة: كل واحدة هدف بلغة طبيعية يحلّه النموذج في مواجهة السياق الحي.** اربطها كأتمتة في Home Assistant تستدعي عامل المحادثة.',
+          '**توضّح هذه الأمثلة متى تتفوق الأتمتة المعتمدة على LLM على القاعدة: كل مثال هدف مكتوب بلغة طبيعية ويُقيَّم وفق السياق الحالي.** إذا كانت النتيجة رسالة أو قرارًا بنعم أو لا، فاستخدم AI Task ودع الأتمتة ترسل أو تنفّذ؛ وإذا كان على النموذج تشغيل الأجهزة بنفسه، فاستدعِ عامل محادثة مفعَّلًا عليه التحكم بالأجهزة، مثلًا عبر الإجراء `conversation.process`.',
         numberedItems: [
           { title: 'تذكير عند المغادرة', whyItMatters: 'التعليمة: "إذا كانت هناك احتمالية مطر خلال الساعة القادمة وكنت خارجًا، ذكّرني بأخذ المظلة." يتحقق النموذج من كيان الطقس والتواجد قبل الإخطار — القاعدة ستحتاج إلى عتبات صريحة.' },
           { title: 'مشهد مسائي تكيفي', whyItMatters: 'التعليمة: "عندما يعود آخر شخص إلى المنزل بعد الغروب، اضبط مشهدًا دافئًا خافتًا ما لم يكن أحدهم نائمًا بالفعل." يوازن النموذج بين التواجد والوقت وحالة النوم معًا.' },
           { title: 'تنبيه الطاقة', whyItMatters: 'التعليمة: "إذا كانت التدفئة شغّالة ونافذة مفتوحة أكثر من خمس دقائق، اخفض التدفئة وأخبرني أي غرفة." يجمع النموذج حالتَي مستشعر ويشرح إجراءه.' },
         ],
         items: [
+          'يحتاج كل مثال إلى الكيانات المناسبة: كيان للطقس، وحالة التواجد، ومستشعر للنوم أو السرير، ومستشعرات النوافذ. ابدأ بإشعار، ولا تسمح بإجراءات الأجهزة إلا بعد أن تصبح النتائج صحيحة.',
           'زوّد النموذج بحالات الكيانات ذات الصلة في التعليمة حتى يمتلك السياق اللازم للاستدلال.',
           'للإعداد الكامل من البداية للنهاية، راجع [تشغيل منزلك الذكي على نموذج LLM محلي](/ar/smart-home/local-llm-smart-home-complete-guide).',
         ],
@@ -319,7 +318,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**استدعِه من مشغّل:** اضبط `task_name` و`instructions`، واحفظ الإجابة باستخدام `response_variable`، ثم مرّر `generated_text.data` إلى إشعار أو إجراء آخر.',
           '**اطلب حقولًا منظمة:** تعرّف كتلة `structure` حقولًا مسمّاة (محددات نص أو رقم)، فتقرأ الخطوات اللاحقة قيمًا مثل `comfort_report.data.weather_description` بدل تحليل نص حر.',
           '**أرفق السياق:** يمكن لـ `attachments` تمرير صورة كاميرا (`media_content_id` و`media_content_type`)؛ يعدّ المثال الرسمي الطيور في صورة قن دجاج ويعرض الرقم كحساس.',
-          '**تحقق من المزوّد:** عند حذف معرّف الكيان يستخدم الإجراء كيان AI Task المفضل لديك. قبل الاعتماد عليه، تأكد من أن مزوّدك المحلي يوفّر إدخالًا فرعيًا لـ AI Task؛ وتتطلب مرفقات الصور نموذجًا يدعم الرؤية.',
+          '**AI Task ليس عامل محادثة:** فهو لا يستخدم أدوات الذكاء الاصطناعي، ولذلك لا يتحكم بالأجهزة. تقرأ الأتمتة النتيجة وتنفّذ الإجراء.',
+          '**الإعداد مع Ollama:** اختر «Add AI task» ضمن تكامل Ollama، ثم حدّد كيان AI Task المفضّل من الإعدادات > النظام > AI. وتحتاج مرفقات الصور إلى نموذج يدعم الرؤية.',
+          '**اطرح سؤالًا عبر `ai_task.evaluate`:** يفحص مثال جرس الباب الرسمي صورة الكاميرا بحثًا عن عامل توصيل، ولا ينفّذ إلا عند احتمال تقديري لا يقل عن 0.9. هذه القيمة تقدير وليست ضمانًا.',
         ],
       },
       architecture: {
@@ -331,6 +332,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'توفّر أتمتة Home Assistant المحفّزَ وحالات الكيانات الحالية.',
           'يستدل النموذج المحلي (عبر [تكامل Ollama](/ar/smart-home/home-assistant-ollama-integration)) ويعيد الإجراءات.',
           'الكيانات التي تعرضها لـ Assist فقط هي القابلة للتشغيل، مما يحدد نطاق تأثير النموذج.',
+          'قد تجيب محفّزات الجمل والأوامر المعالَجة محليًا قبل النموذج؛ أما `conversation.process` فيستدعي العامل مباشرة ويتجاوز محفّزات الجمل.',
+          'هل تستخدم llama.cpp أو vLLM أو LM Studio بدلًا من Ollama؟ أضاف Home Assistant 2026.8 تكامل llama.cpp للخوادم المتوافقة مع OpenAI.',
         ],
       },
       guardrails: {
@@ -343,7 +346,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**قيّد النطاق:** اعرض فقط الكيانات التي يحتاجها النموذج وأضف تعليمة نظام تحدّ الإجراءات.',
           '**اختر النموذج حسب زمن الاستجابة:** راجع [أفضل نماذج LLM المحلية للتحكم في المنزل الذكي](/ar/smart-home/best-local-llm-models-smart-home).',
           '**سجّل وراجع:** تحقق من سجلات المحادثة للتأكد من أن النموذج يتصرف كما هو مقصود قبل الوثوق به دون إشراف.',
+          '**انتبه إلى نافذة السياق:** القيمة الافتراضية في تكامل Ollama هي 8192 رمزًا، ومع التحكم بالأجهزة تُحتسب الكيانات المعروضة ضمنها.',
+          '**خطّط لتوقف النموذج:** ينبغي أن تستمر القواعد الأساسية للإضاءة والتدفئة والإنذار في العمل حتى عند إطفاء جهاز النموذج.',
           '**لأنماط العوامل وتدفقات العمل، راجع** [العوامل المحلية المستقلة التي تعمل فعلًا](/ar/power-local-llm/autonomous-local-agents-actually-work) (متعدد العناقيد).',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          '[تكامل AI Task (بالإنجليزية)](https://www.home-assistant.io/integrations/ai_task/)',
+          '[تكامل Ollama (بالإنجليزية)](https://www.home-assistant.io/integrations/ollama/)',
+          '[تكامل llama.cpp (بالإنجليزية)](https://www.home-assistant.io/integrations/llama_cpp/)',
+          '[Building the AI-powered local smart home (بالإنجليزية)](https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant)',
         ],
       },
       faqSection: {
@@ -352,8 +367,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'هل أتمتة النموذج اللغوي المحلي موثوقة بما يكفي للاعتماد عليها؟', a: 'لأتمتة الراحة والسهولة، نعم — عند تقييد النطاق ومراجعة السلوك أولًا. أبقِ أتمتة السلامة الحرجة (الأقفال والإنذارات وكاشفات الدخان) كقواعد حتمية بدلًا من توجيهها عبر النموذج.' },
           { q: 'هل يستبدل النموذج اللغوي كل أتمتتي؟', a: 'لا. استخدم القواعد الحتمية للمحفزات البسيطة أو الحساسة للوقت أو الحرجة للسلامة، واحتفظ بالنموذج اللغوي للأتمتة التي تحتاج سياقًا أو فوارق دقيقة أو أهدافًا بلغة طبيعية. الاثنان يعملان معًا.' },
-          { q: 'ما أفضل نموذج لأتمتة الذكاء الاصطناعي؟', a: 'نموذج صغير سريع يدعم استدعاء الدوال يحافظ على زمن استجابة أتمتة منخفض مع إصدار إجراءات الأجهزة بشكل موثوق. راجع دليل أفضل نماذج LLM المحلية للمنزل الذكي للاختيارات المتوافقة مع الجهاز.' },
-          { q: 'كم تضيف أتمتة النموذج اللغوي من زمن استجابة؟', a: 'يعتمد زمن الاستجابة على حجم النموذج والجهاز. نموذج صغير على mini PC مزود بـ GPU أو NPU يستجيب بسرعة كافية للأتمتة غير الفورية؛ تجنب توجيه المحفزات الحساسة للتأخر عبر النموذج.' },
+          { q: 'ما أفضل نموذج لأتمتة الذكاء الاصطناعي؟', a: 'نموذج يدعم الأدوات (tools)، وهو شرط في Home Assistant للتحكم بالأجهزة. يستخدم تكامل Ollama افتراضيًا qwen3:4b-instruct؛ والنماذج الأصغر ترتكب أخطاء أكثر، فاختبره على أوامرك وانتقل إلى نموذج أكبر عند الحاجة.' },
+          { q: 'كم تضيف أتمتة النموذج اللغوي من زمن استجابة؟', a: 'يعتمد ذلك على حجم النموذج والعتاد وعدد الكيانات المعروضة. النموذج الذي يعمل كاملًا على GPU يجيب أسرع من نموذج يمتد إلى ذاكرة النظام. قِس على جهازك، وأبقِ المحفّزات الفورية خارج النموذج.' },
+          { q: 'ما الأتمتة التي تستحق إسنادها إلى LLM محلي؟', a: 'المهام التي تهم فيها الصياغة أو السياق: الملخصات، والتذكيرات التي تجمع عدة إشارات، وتقييم صورة الكاميرا. أما ما يمكن التعبير عنه بحدّ رقمي أو جدول زمني، مثل الإضاءة عند الحركة، فيبقى قاعدة عادية.' },
         ],
       },
       relatedReading: {
@@ -365,44 +381,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[أفضل نماذج LLM المحلية للتحكم في المنزل الذكي](/ar/smart-home/best-local-llm-models-smart-home) — اختر نموذجًا ذا زمن استجابة منخفض',
           '[العوامل المحلية المستقلة التي تعمل فعلًا](/ar/power-local-llm/autonomous-local-agents-actually-work) — متعدد العناقيد: أنماط العوامل',
           '[الفرق بين System Prompt وUser Prompt](/ar/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference) — أعِدَّ الـ system prompt الذي يحدد الأجهزة التي يمكن للنموذج التحكم بها',
-          '[الضغط المقيَّد](/ar/prompt-engineering/constrained-prompting) — الأسلوب وراء ضمانات الموثوقية: حدِّد ما يُسمح للنموذج بفعله',
+          '[التوجيه المقيَّد](/ar/prompt-engineering/constrained-prompting) — الأسلوب وراء ضمانات الموثوقية: حدِّد ما يُسمح للنموذج بفعله',
           '[تقليل هلوسة نماذج اللغة الكبيرة في أتمتة المنزل (2026)](/ar/smart-home/reducing-llm-hallucinations-home-automation) — امنع النموذج من اختلاق حالات الأجهزة',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'أتمتة المنزل الذكي بنموذج لغوي محلي (2026)',
-      description: 'بناء أتمتة منزلية تدرك السياق باستخدام نموذج LLM محلي: قواعد بلغة طبيعية تتفوق على if-this-then-that. أمثلة وتعليمات وبنية تقنية وضمانات.',
-      url: 'https://www.promptquorum.com/ar/smart-home/ai-automations-local-llm',
-      inLanguage: 'ar',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
-      about: [{ '@type': 'Thing', name: 'أتمتة المنزل' }, { '@type': 'Thing', name: 'نموذج LLM محلي' }, { '@type': 'Thing', name: 'أتمتة واعية بالسياق' }],
-      'proficiencyLevel': 'Intermediate',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ar',
-      mainEntity: [
-        { '@type': 'Question', name: 'هل أتمتة النموذج اللغوي المحلي موثوقة بما يكفي للاعتماد عليها؟', acceptedAnswer: { '@type': 'Answer', text: 'لأتمتة الراحة والسهولة، نعم — عند تقييد النطاق ومراجعة السلوك أولًا. أبقِ أتمتة السلامة الحرجة كقواعد حتمية.' } },
-        { '@type': 'Question', name: 'هل يستبدل النموذج اللغوي كل أتمتتي؟', acceptedAnswer: { '@type': 'Answer', text: 'لا. استخدم القواعد الحتمية للمحفزات البسيطة أو الحساسة للوقت أو الحرجة، واحتفظ بالنموذج اللغوي للأتمتة الغنية بالسياق واللغة الطبيعية.' } },
-        { '@type': 'Question', name: 'ما أفضل نموذج لأتمتة الذكاء الاصطناعي؟', acceptedAnswer: { '@type': 'Answer', text: 'نموذج صغير سريع يدعم استدعاء الدوال يحافظ على زمن استجابة منخفض مع إصدار إجراءات الأجهزة بشكل موثوق. طابق النموذج مع جهازك.' } },
-        { '@type': 'Question', name: 'كم تضيف أتمتة النموذج اللغوي من زمن استجابة؟', acceptedAnswer: { '@type': 'Answer', text: 'يعتمد على حجم النموذج والجهاز. نموذج صغير على mini PC مزود بـ GPU أو NPU يستجيب بسرعة كافية للأتمتة غير الفورية.' } },
-      ],
     },
   },
 
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/ai-automations-local-llm-overview-hero-de.webp',
     title: 'Smartere Heim-Automatisierungen mit einem lokalen LLM (2026)',
@@ -410,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Ein lokales LLM ermöglicht kontextbewusste Heim-Automatisierungen, die in natürlicher Sprache beschrieben werden – über starre Wenn-dann-Regeln hinaus. Dieser Leitfaden erklärt die Grenzen regelbasierter Automatisierung, was ein LLM hinzufügt, echte Beispiel-Automatisierungen mit ihren Prompts, die Architektur und die Leitplanken, die sie zuverlässig halten – alles lokal, ohne Cloud.',
     metaDescription:
-      'Heim-Automatisierungen 2026 mit lokalem LLM: natürlichsprachliche Regeln schlagen starre Wenn-Dann-Regeln. Beispiele, Prompts, Architektur.',
+      'Heim-Automatisierungen 2026 mit lokalem LLM: natürlichsprachliche Regeln schlagen starre Wenn-Dann-Regeln. Mit Beispielen, Prompts und Architektur.',
     twitterDescription:
       'Ein lokales LLM macht Heim-Automatisierungen kontextbewusst: „Wenn es nach Regen aussieht und ich gehe, erinnere mich." Beispiele, Prompts und Leitplanken.',
     readTime: '9 Min. Lesezeit',
@@ -436,9 +426,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Schlussfolgert über Kontext: Zeit, Anwesenheit, Sensoren',
           'Läuft lokal über Ollama + Home Assistant – ohne Cloud',
           'Halten Sie sicherheitskritische Regeln deterministisch, nicht LLM-gesteuert',
-          'Am besten mit einem kleinen, schnellen Function-Calling-Modell',
+          'Modell mit Tool-Support wählen und testen',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -449,12 +439,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'AI-Task-Aktion', anchor: 'ai-task' },
       { label: 'Die Architektur', anchor: 'architecture' },
       { label: 'Zuverlässigkeit und Leitplanken', anchor: 'guardrails' },
+      { label: 'Quellen', anchor: 'sources' },
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Ein lokales LLM verwandelt starre Auslöser-Aktion-Regeln in kontextbewusste Automatisierungen, die in natürlicher Sprache beschrieben werden und lokal über Ollama und Home Assistant laufen.' },
       { type: 'plain-terms', content: 'Normale Automatisierungen sind exakt: Wenn Bewegung erkannt, Licht an. Sie können nicht abwägen „ist es schon hell?" oder „ist jemand zu Hause?", außer Sie skripten jeden Fall. Ein lokales LLM kann den Kontext und ein natürlichsprachliches Ziel lesen und entscheiden – und es läuft auf Ihrer eigenen Hardware, bleibt also privat.' },
     ],
+    schemaExtras: { inLanguage: 'de' },
     sections: {
       tldr: {
         id: 'tldr',
@@ -467,6 +459,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Betreiben Sie es lokal über Ollama + Home Assistant – ohne Cloud, keine Daten verlassen das Haus',
           'Halten Sie sicherheitskritische Automatisierungen (Schlösser, Alarme) als deterministische Regeln',
           'Nutzen Sie ein kleines Function-Calling-Modell und grenzen Sie den Umfang für Zuverlässigkeit ein',
+          'Ein AI Task liefert Daten an Ihre Automatisierung; Geräte steuern kann er allein nicht',
         ],
       },
       ruleLimits: {
@@ -484,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-adds',
         title: 'Was ein LLM hinzufügt: Kontext, Absicht, Sprache',
         content:
-          '**Ein LLM fügt drei Dinge hinzu, die Regeln fehlen: Es versteht natürliche Sprache, leitet Absicht ab und schlussfolgert über mehrere Kontextsignale auf einmal.** Nutzen Sie es, wo Nuance zählt; behalten Sie Regeln, wo Determinismus zählt.',
+          '**Ein LLM fügt drei Dinge hinzu, die Regeln fehlen: Es versteht natürliche Sprache, leitet Absicht ab und schlussfolgert über mehrere Kontextsignale auf einmal.** Nutzen Sie es, wo Nuance zählt; behalten Sie Regeln, wo Determinismus zählt. Lässt sich etwas mit einem einfachen Schwellenwert ausdrücken, bleiben Sie bei der normalen Regel.',
         columns: ['Aspekt', 'Regelbasiert', 'Lokal-LLM-gesteuert'],
         rows: [
           { 'Aspekt': 'Auslöser-Verarbeitung', 'Regelbasiert': 'Feste Aktion pro Auslöser', 'Lokal-LLM-gesteuert': 'Wägt Kontext vor dem Handeln ab' },
@@ -497,13 +490,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'examples',
         title: 'Beispiel-Automatisierungen (mit den Prompts)',
         content:
-          '**Diese Beispiele zeigen, wo eine LLM-gesteuerte Automatisierung eine Regel schlägt: Jedes ist ein natürlichsprachliches Ziel, das das Modell gegen den Live-Kontext auflöst.** Verdrahten Sie sie als Home-Assistant-Automatisierungen, die den Konversations-Agenten aufrufen.',
+          '**Diese Beispiele zeigen, wo eine LLM-gestützte Automatisierung eine Regel übertrifft: Jedes ist ein Ziel in Alltagssprache, das gegen den aktuellen Kontext ausgewertet wird.** Soll nur eine Nachricht oder eine Ja/Nein-Entscheidung herauskommen, nutzen Sie einen AI Task und lassen die Automatisierung senden oder schalten. Soll das Modell selbst Geräte bedienen, rufen Sie einen Konversationsagenten mit Gerätesteuerung auf, etwa über die Aktion `conversation.process`.',
         numberedItems: [
           { title: 'Erinnerung beim Verlassen', whyItMatters: 'Prompt: „Wenn es in der nächsten Stunde nach Regen aussieht und ich rausgehe, erinnere mich an einen Schirm." Das Modell prüft die Wetter-Entität und Anwesenheit, bevor es benachrichtigt – eine Regel bräuchte explizite Schwellenwerte.' },
           { title: 'Adaptive Abendszene', whyItMatters: 'Prompt: „Wenn die letzte Person nach Sonnenuntergang heimkommt, stelle eine warme, gedämpfte Szene ein, außer jemand schläft schon." Das Modell wägt Anwesenheit, Zeit und Schlafzustand zusammen ab.' },
           { title: 'Energie-Hinweis', whyItMatters: 'Prompt: „Wenn die Heizung läuft und ein Fenster seit mehr als fünf Minuten offen ist, drehe die Heizung herunter und sag mir, welcher Raum." Das Modell kombiniert zwei Sensorzustände und erklärt seine Aktion.' },
         ],
         items: [
+          'Jedes Beispiel braucht passende Entitäten: eine Wetter-Entität, Anwesenheit, einen Schlaf- oder Bettsensor, Fensterkontakte. Beginnen Sie mit einer Benachrichtigung und erlauben Sie Geräteaktionen erst, wenn die Ergebnisse stimmen.',
           'Geben Sie dem Modell die relevanten Entitätszustände im Prompt, damit es den Kontext zum Schlussfolgern hat.',
           'Für das End-to-End-Setup siehe [Ihr Smart Home mit einem lokalen LLM betreiben](/de/smart-home/local-llm-smart-home-complete-guide).',
         ],
@@ -512,12 +506,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'ai-task',
         title: 'Die AI-Task-Aktion: LLM-Ausgabe in jeder Automation',
         content:
-          '**Mit der Home-Assistant-Aktion `ai_task.generate_data` kann eine Automation, ein Skript oder ein Template-Sensor ein KI-Modell um Text oder strukturierte Daten bitten und die Antwort im nächsten Schritt verwenden.** Das Ergebnis landet in einer Antwortvariablen, die du weiterverwenden kannst. AI Task wurde mit Home Assistant 2025.7 eingeführt.',
+          '**Mit der Home-Assistant-Aktion `ai_task.generate_data` kann eine Automation, ein Skript oder ein Template-Sensor ein KI-Modell um Text oder strukturierte Daten bitten und die Antwort im nächsten Schritt verwenden.** Das Ergebnis landet in einer Antwortvariablen, die Sie weiterverwenden können. AI Task wurde mit Home Assistant 2025.7 eingeführt.',
         items: [
-          '**Aus einem Trigger aufrufen:** Setze `task_name` und `instructions`, speichere die Antwort mit `response_variable` und übergib `generated_text.data` an eine Benachrichtigung oder eine andere Aktion.',
-          '**Strukturierte Felder anfordern:** Ein `structure`-Block definiert benannte Felder (Text- oder Zahlen-Selektoren), sodass spätere Schritte Werte wie `comfort_report.data.weather_description` lesen, statt Fließtext zu parsen.',
-          '**Kontext anhängen:** Mit `attachments` lässt sich ein Kamerabild übergeben (`media_content_id`, `media_content_type`); das offizielle Beispiel zählt Vögel in einem Hühnerstall-Bild und stellt die Zahl als Sensor bereit.',
-          '**Anbieter prüfen:** Ohne Entity-ID nutzt die Aktion deine bevorzugte AI-Task-Entität. Prüfe vor dem Einsatz, ob dein lokaler Anbieter einen AI-Task-Untereintrag bietet; Bildanhänge brauchen ein Modell mit Bildverständnis.',
+          '**Aus einem Auslöser aufrufen:** Setzen Sie `task_name` und `instructions`, speichern Sie die Antwort mit `response_variable` und übergeben Sie `generated_text.data` an eine Benachrichtigung oder eine andere Aktion.',
+          '**Strukturierte Felder anfordern:** Ein `structure`-Block definiert benannte Felder (Text- oder Zahlen-Selektoren), sodass spätere Schritte Werte wie `comfort_report.data.weather_description` lesen, statt Fließtext zu zerlegen.',
+          '**Kontext anhängen:** Über `attachments` lässt sich ein Kamerabild übergeben (`media_content_id`, `media_content_type`); das offizielle Beispiel zählt Hühner im Stall und stellt die Zahl als Sensor bereit.',
+          '**Ein AI Task ist kein Konversationsagent:** Er nutzt keine KI-Werkzeuge und kann deshalb keine Geräte steuern. Ihre Automatisierung liest das Ergebnis und führt die Aktion aus.',
+          '**Mit Ollama einrichten:** Wählen Sie in der Ollama-Integration „Add AI task“ und legen Sie die bevorzugte AI-Task-Entität unter Einstellungen > System > KI fest. Bildanhänge brauchen ein Modell mit Bildverarbeitung.',
+          '**Fragen mit `ai_task.evaluate` stellen:** Das offizielle Türklingel-Beispiel prüft ein Kamerabild auf einen Paketboten und handelt erst ab einer geschätzten Wahrscheinlichkeit von 0,9. Der Wert ist eine Schätzung, keine Garantie.',
         ],
       },
       architecture: {
@@ -529,6 +525,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Die Home-Assistant-Automatisierung liefert den Auslöser und die aktuellen Entitätszustände.',
           'Das lokale Modell (über die [Ollama-Anbindung](/de/smart-home/home-assistant-ollama-integration)) schlussfolgert und gibt Aktionen zurück.',
           'Nur Entitäten, die Sie Assist freigeben, sind ausführbar, was begrenzt, was das Modell tun kann.',
+          'Satz-Auslöser und lokal verarbeitete Befehle können antworten, bevor das Modell dran ist; `conversation.process` ruft den Agenten direkt auf und überspringt Satz-Auslöser.',
+          'Sie nutzen llama.cpp, vLLM oder LM Studio statt Ollama? Home Assistant 2026.8 hat eine llama.cpp-Integration für OpenAI-kompatible Server eingeführt.',
         ],
       },
       guardrails: {
@@ -541,7 +539,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Umfang eingrenzen:** Geben Sie nur die Entitäten frei, die das Modell braucht, und fügen Sie einen System-Prompt hinzu, der Aktionen begrenzt.',
           '**Modell nach Latenz wählen:** siehe [beste lokale LLM-Modelle für die Smart-Home-Steuerung](/de/smart-home/best-local-llm-models-smart-home).',
           '**Protokollieren und prüfen:** Prüfen Sie die Konversationsprotokolle, um zu bestätigen, dass das Modell wie beabsichtigt handelt, bevor Sie ihm unbeaufsichtigt vertrauen.',
+          '**Kontextfenster im Blick behalten:** Die Ollama-Integration ist auf 8192 Token voreingestellt, und bei Gerätesteuerung zählen die freigegebenen Entitäten mit.',
+          '**Den Ausfall des Modells einplanen:** Grundregeln für Licht, Heizung und Alarm sollten auch funktionieren, wenn der Modellrechner aus ist.',
           '**Für Agenten-Muster und Workflows siehe** [autonome lokale Agenten, die wirklich funktionieren](/de/power-local-llm/autonomous-local-agents-actually-work) (clusterübergreifend).',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          '[AI-Task-Integration (englisch)](https://www.home-assistant.io/integrations/ai_task/)',
+          '[Ollama-Integration (englisch)](https://www.home-assistant.io/integrations/ollama/)',
+          '[llama.cpp-Integration (englisch)](https://www.home-assistant.io/integrations/llama_cpp/)',
+          '[Building the AI-powered local smart home (englisch)](https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant)',
         ],
       },
       faqSection: {
@@ -550,8 +560,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Sind lokale LLM-Automatisierungen zuverlässig genug, um ihnen zu vertrauen?', a: 'Für Komfort- und Bequemlichkeits-Automatisierungen ja – wenn Sie den Umfang eingrenzen und das Verhalten zuerst prüfen. Halten Sie sicherheitskritische Automatisierungen (Schlösser, Alarme, Rauchmelder) als deterministische Regeln, statt sie über das Modell zu leiten.' },
           { q: 'Ersetzt ein LLM alle meine Automatisierungen?', a: 'Nein. Nutzen Sie deterministische Regeln für einfache, zeitkritische oder sicherheitskritische Auslöser und reservieren Sie das LLM für Automatisierungen, die Kontext, Nuance oder natürlichsprachliche Ziele brauchen. Beide arbeiten zusammen.' },
-          { q: 'Welches Modell ist am besten für KI-Automatisierungen?', a: 'Ein kleines, schnelles Function-Calling-Modell hält die Automatisierungs-Latenz niedrig und gibt zuverlässig Geräteaktionen aus. Siehe den Leitfaden zu den besten lokalen LLM-Modellen fürs Smart Home für auf Hardware abgestimmte Empfehlungen.' },
-          { q: 'Wie viel Latenz fügen LLM-Automatisierungen hinzu?', a: 'Die Latenz hängt von Modellgröße und Hardware ab. Ein kleines Modell auf einem Mini-PC mit GPU oder NPU reagiert schnell genug für nicht-sofortige Automatisierungen; leiten Sie latenzkritische Auslöser nicht über das Modell.' },
+          { q: 'Welches Modell ist am besten für KI-Automatisierungen?', a: 'Ein Modell mit Werkzeug-Unterstützung (Tools), denn Home Assistant verlangt das für die Gerätesteuerung. Die Ollama-Integration nutzt standardmäßig qwen3:4b-instruct; kleinere Modelle machen mehr Fehler, testen Sie also mit Ihren eigenen Befehlen und wechseln Sie bei Bedarf.' },
+          { q: 'Wie viel Latenz fügen LLM-Automatisierungen hinzu?', a: 'Das hängt von Modellgröße, Hardware und Zahl der freigegebenen Entitäten ab. Läuft das Modell vollständig auf der GPU, antwortet es schneller als mit ausgelagerten Teilen im Arbeitsspeicher. Messen Sie selbst und halten Sie zeitkritische Auslöser vom Modell fern.' },
+          { q: 'Welche KI-Automatisierungen lohnen sich im Smart Home mit lokalem LLM?', a: 'Die, bei denen Formulierung oder Kontext zählen: Zusammenfassungen, Erinnerungen aus mehreren Signalen oder die Bewertung eines Kamerabilds. Was sich mit Schwellenwert oder Zeitplan ausdrücken lässt, etwa Bewegungslicht, bleibt eine normale Regel.' },
         ],
       },
       relatedReading: {
@@ -568,39 +579,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Smartere Heim-Automatisierungen mit einem lokalen LLM (2026)',
-      description: 'Heim-Automatisierungen 2026 mit lokalem LLM: natürlichsprachliche Regeln schlagen starre Wenn-Dann-Regeln. Beispiele, Prompts, Architektur.',
-      url: 'https://www.promptquorum.com/de/smart-home/ai-automations-local-llm',
-      inLanguage: 'de',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
-      about: [{ '@type': 'Thing', name: 'Heimautomatisierung' }, { '@type': 'Thing', name: 'Lokales LLM' }, { '@type': 'Thing', name: 'Kontextbewusste Automatisierung' }],
-      'proficiencyLevel': 'Intermediate',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'de',
-      mainEntity: [
-        { '@type': 'Question', name: 'Sind lokale LLM-Automatisierungen zuverlässig genug, um ihnen zu vertrauen?', acceptedAnswer: { '@type': 'Answer', text: 'Für Komfort- und Bequemlichkeits-Automatisierungen ja – wenn Sie den Umfang eingrenzen und das Verhalten zuerst prüfen. Halten Sie sicherheitskritische Automatisierungen als deterministische Regeln.' } },
-        { '@type': 'Question', name: 'Ersetzt ein LLM alle meine Automatisierungen?', acceptedAnswer: { '@type': 'Answer', text: 'Nein. Nutzen Sie deterministische Regeln für einfache, zeitkritische oder sicherheitskritische Auslöser und reservieren Sie das LLM für kontextreiche, natürlichsprachliche Automatisierungen.' } },
-        { '@type': 'Question', name: 'Welches Modell ist am besten für KI-Automatisierungen?', acceptedAnswer: { '@type': 'Answer', text: 'Ein kleines, schnelles Function-Calling-Modell hält die Latenz niedrig und gibt zuverlässig Geräteaktionen aus. Passen Sie das Modell an Ihre Hardware an.' } },
-        { '@type': 'Question', name: 'Wie viel Latenz fügen LLM-Automatisierungen hinzu?', acceptedAnswer: { '@type': 'Answer', text: 'Das hängt von Modellgröße und Hardware ab. Ein kleines Modell auf einem Mini-PC mit GPU oder NPU reagiert schnell genug für nicht-sofortige Automatisierungen.' } },
-      ],
-    },
   },
 
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/ai-automations-local-llm-overview-hero-es.webp',
     title: 'Automatizaciones del Hogar Más Inteligentes con un LLM Local (2026)',
@@ -634,9 +619,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Razona sobre el contexto: hora, presencia, sensores',
           'Se ejecuta en local vía Ollama + Home Assistant — sin nube',
           'Mantén las reglas críticas de seguridad deterministas, no guiadas por el LLM',
-          'Mejor con un modelo pequeño y rápido con llamada a funciones',
+          'Usa un modelo con tools y pruébalo',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -647,12 +632,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Acción AI Task', anchor: 'ai-task' },
       { label: 'La arquitectura', anchor: 'architecture' },
       { label: 'Fiabilidad y salvaguardas', anchor: 'guardrails' },
+      { label: 'Fuentes', anchor: 'sources' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Un LLM local convierte las rígidas reglas disparador-acción en automatizaciones conscientes del contexto descritas en lenguaje natural, ejecutándose en local vía Ollama y Home Assistant.' },
       { type: 'plain-terms', content: 'Las automatizaciones normales son exactas: si se detecta movimiento, enciende la luz. No pueden sopesar "¿ya hay luz?" o "¿hay alguien en casa?" a menos que programes cada caso. Un LLM local puede leer el contexto y un objetivo en lenguaje natural y decidir, y se ejecuta en tu propio hardware, así que se mantiene privado.' },
     ],
+    schemaExtras: { inLanguage: 'es' },
     sections: {
       tldr: {
         id: 'tldr',
@@ -665,6 +652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ejecútalo en local vía Ollama + Home Assistant — sin nube, sin que los datos salgan de casa',
           'Mantén las automatizaciones críticas de seguridad (cerraduras, alarmas) como reglas deterministas',
           'Usa un modelo pequeño con llamada a funciones y limita el alcance para la fiabilidad',
+          'Una tarea de IA devuelve datos a tu automatización; no puede controlar dispositivos por sí sola',
         ],
       },
       ruleLimits: {
@@ -682,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-adds',
         title: 'Qué añade un LLM: contexto, intención, lenguaje',
         content:
-          '**Un LLM añade tres cosas que faltan a las reglas: entiende el lenguaje natural, infiere la intención y razona sobre varias señales de contexto a la vez.** Úsalo donde importe el matiz; mantén reglas donde importe el determinismo.',
+          '**Un LLM añade tres cosas que faltan a las reglas: entiende el lenguaje natural, infiere la intención y razona sobre varias señales de contexto a la vez.** Úsalo donde importe el matiz; mantén reglas donde importe el determinismo. Si un simple umbral basta, quédate con la regla normal.',
         columns: ['Aspecto', 'Basado en reglas', 'Guiado por LLM local'],
         rows: [
           { 'Aspecto': 'Manejo de disparadores', 'Basado en reglas': 'Acción fija por disparador', 'Guiado por LLM local': 'Sopesa el contexto antes de actuar' },
@@ -695,13 +683,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'examples',
         title: 'Automatizaciones de ejemplo (con los prompts)',
         content:
-          '**Estos ejemplos muestran dónde una automatización guiada por LLM supera a una regla: cada uno es un objetivo en lenguaje natural que el modelo resuelve frente al contexto en vivo.** Cáblealos como automatizaciones de Home Assistant que llaman al agente de conversación.',
+          '**Estos ejemplos muestran dónde una automatización con LLM supera a una regla: cada uno es un objetivo en lenguaje natural que se resuelve con el contexto actual.** Si el resultado es un mensaje o una decisión de sí o no, usa una tarea de IA (AI Task) y deja que la automatización envíe o actúe; si el modelo debe manejar dispositivos, llama a un agente de conversación con control de dispositivos, por ejemplo con la acción `conversation.process`.',
         numberedItems: [
           { title: 'Recordatorio al salir', whyItMatters: 'Prompt: "Si parece que va a llover en la próxima hora y voy a salir, recuérdame llevar un paraguas". El modelo comprueba la entidad del tiempo y la presencia antes de notificar; una regla necesitaría umbrales explícitos.' },
           { title: 'Escena nocturna adaptativa', whyItMatters: 'Prompt: "Cuando la última persona llegue a casa tras el atardecer, pon una escena cálida y tenue salvo que alguien ya duerma". El modelo sopesa presencia, hora y estado de sueño a la vez.' },
           { title: 'Aviso de energía', whyItMatters: 'Prompt: "Si la calefacción está encendida y una ventana lleva más de cinco minutos abierta, baja la calefacción y dime qué habitación". El modelo combina dos estados de sensor y explica su acción.' },
         ],
         items: [
+          'Cada ejemplo necesita las entidades correspondientes: una entidad de clima, presencia, un sensor de sueño o de cama y contactos de ventana. Empieza con una notificación y permite acciones sobre dispositivos cuando los resultados sean correctos.',
           'Da al modelo los estados de entidad relevantes en el prompt para que tenga el contexto sobre el que razonar.',
           'Para la configuración de extremo a extremo, consulta [ejecutar tu smart home con un LLM local](/es/smart-home/local-llm-smart-home-complete-guide).',
         ],
@@ -715,7 +704,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Llámala desde un disparador:** define `task_name` e `instructions`, guarda la respuesta con `response_variable` y pasa `generated_text.data` a una notificación u otra acción.',
           '**Pide campos estructurados:** un bloque `structure` define campos con nombre (selectores de texto o número), de modo que los pasos posteriores leen valores como `comfort_report.data.weather_description` en lugar de analizar prosa.',
           '**Adjunta contexto:** `attachments` puede pasar una imagen de cámara (`media_content_id`, `media_content_type`); el ejemplo oficial cuenta aves en la imagen de un gallinero y expone el número como sensor.',
-          '**Comprueba el proveedor:** si omites el ID de entidad, la acción usa tu entidad AI Task preferida. Antes de depender de ella, verifica que tu proveedor local ofrezca una subentrada AI Task; las imágenes requieren un modelo con visión.',
+          '**Una tarea de IA no es un agente de conversación:** no usa herramientas de IA, así que no puede controlar dispositivos. Tu automatización lee el resultado y ejecuta la acción.',
+          '**Configúrala con Ollama:** elige «Add AI task» en la integración de Ollama y marca la entidad preferida en Ajustes > Sistema > IA. Los adjuntos de imagen necesitan un modelo con visión.',
+          '**Pregunta con `ai_task.evaluate`:** el ejemplo oficial del timbre revisa una foto de la cámara en busca de un repartidor y solo actúa con una probabilidad estimada de al menos 0,9. Es una estimación, no una garantía.',
         ],
       },
       architecture: {
@@ -727,6 +718,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'La automatización de Home Assistant proporciona el disparador y los estados actuales de las entidades.',
           'El modelo local (vía la [integración de Ollama](/es/smart-home/home-assistant-ollama-integration)) razona y devuelve acciones.',
           'Solo las entidades que expones a Assist son accionables, lo que limita lo que el modelo puede hacer.',
+          'Los disparadores por frase y los comandos locales pueden responder antes que el modelo; `conversation.process` llama al agente directamente y omite esos disparadores.',
+          '¿Usas llama.cpp, vLLM o LM Studio en lugar de Ollama? Home Assistant 2026.8 añadió una integración llama.cpp para servidores compatibles con OpenAI.',
         ],
       },
       guardrails: {
@@ -739,7 +732,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Limita el alcance:** expón solo las entidades que el modelo necesita y añade un prompt de sistema que limite las acciones.',
           '**Elige el modelo por latencia:** consulta [mejores modelos LLM locales para el control del smart home](/es/smart-home/best-local-llm-models-smart-home).',
           '**Registra y revisa:** comprueba los registros de conversación para confirmar que el modelo actúa según lo previsto antes de confiar en él sin supervisión.',
+          '**Vigila la ventana de contexto:** la integración de Ollama viene con 8192 tokens y, con control de dispositivos, las entidades expuestas cuentan.',
+          '**Prevé que el modelo no esté disponible:** las reglas básicas de luz, calefacción y alarma deben seguir funcionando con el equipo del modelo apagado.',
           '**Para patrones de agentes y flujos de trabajo, consulta** [agentes locales autónomos que de verdad funcionan](/es/power-local-llm/autonomous-local-agents-actually-work) (entre clústeres).',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          '[Integración AI Task (en inglés)](https://www.home-assistant.io/integrations/ai_task/)',
+          '[Integración Ollama (en inglés)](https://www.home-assistant.io/integrations/ollama/)',
+          '[Integración llama.cpp (en inglés)](https://www.home-assistant.io/integrations/llama_cpp/)',
+          '[Building the AI-powered local smart home (en inglés)](https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant)',
         ],
       },
       faqSection: {
@@ -748,8 +753,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿Son las automatizaciones con LLM local lo bastante fiables para confiar en ellas?', a: 'Para automatizaciones de confort y comodidad, sí, cuando limitas el alcance y revisas el comportamiento primero. Mantén las automatizaciones críticas de seguridad (cerraduras, alarmas, detectores de humo) como reglas deterministas en vez de enrutarlas por el modelo.' },
           { q: '¿Reemplaza un LLM todas mis automatizaciones?', a: 'No. Usa reglas deterministas para disparadores simples, sensibles al tiempo o críticos de seguridad, y reserva el LLM para automatizaciones que necesiten contexto, matiz u objetivos en lenguaje natural. Los dos trabajan juntos.' },
-          { q: '¿Qué modelo es mejor para automatizaciones con IA?', a: 'Un modelo pequeño, rápido y con llamada a funciones mantiene baja la latencia de la automatización mientras emite acciones de dispositivo de forma fiable. Consulta la guía de mejores modelos LLM locales para smart home para opciones ajustadas al hardware.' },
-          { q: '¿Cuánta latencia añaden las automatizaciones con LLM?', a: 'La latencia depende del tamaño del modelo y el hardware. Un modelo pequeño en un mini PC con GPU o NPU responde lo bastante rápido para automatizaciones no instantáneas; evita enrutar disparadores críticos de latencia por el modelo.' },
+          { q: '¿Qué modelo es mejor para automatizaciones con IA?', a: 'Un modelo que admita herramientas (tools), requisito de Home Assistant para controlar dispositivos. La integración de Ollama usa por defecto qwen3:4b-instruct; los modelos pequeños cometen más errores, así que pruébalo con tus propios comandos y sube de tamaño si hace falta.' },
+          { q: '¿Cuánta latencia añaden las automatizaciones con LLM?', a: 'Depende del tamaño del modelo, del hardware y de cuántas entidades expongas. Un modelo que cabe entero en la GPU responde antes que uno que usa también la memoria del sistema. Mídelo en tu equipo y deja fuera del modelo los disparadores instantáneos.' },
+          { q: '¿Qué automatizaciones merece la pena confiar a un LLM local?', a: 'Aquellas en las que importan la redacción o el contexto: resúmenes, recordatorios que combinan varias señales o la valoración de una imagen de cámara. Lo que se expresa con un umbral o un horario, como la luz por movimiento, sigue siendo una regla normal.' },
         ],
       },
       relatedReading: {
@@ -766,39 +772,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Automatizaciones del Hogar Más Inteligentes con un LLM Local (2026)',
-      description: 'Automatizaciones del hogar con IA 2026: LLM local más allá de si-esto-entonces. Reglas en lenguaje natural, ejemplos, prompts y salvaguardas.',
-      url: 'https://www.promptquorum.com/es/smart-home/ai-automations-local-llm',
-      inLanguage: 'es',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
-      about: [{ '@type': 'Thing', name: 'Automatización del hogar' }, { '@type': 'Thing', name: 'LLM local' }, { '@type': 'Thing', name: 'Automatización consciente del contexto' }],
-      'proficiencyLevel': 'Intermediate',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'es',
-      mainEntity: [
-        { '@type': 'Question', name: '¿Son las automatizaciones con LLM local lo bastante fiables para confiar en ellas?', acceptedAnswer: { '@type': 'Answer', text: 'Para automatizaciones de confort y comodidad, sí, cuando limitas el alcance y revisas el comportamiento primero. Mantén las automatizaciones críticas de seguridad como reglas deterministas.' } },
-        { '@type': 'Question', name: '¿Reemplaza un LLM todas mis automatizaciones?', acceptedAnswer: { '@type': 'Answer', text: 'No. Usa reglas deterministas para disparadores simples, sensibles al tiempo o críticos de seguridad, y reserva el LLM para automatizaciones ricas en contexto y en lenguaje natural.' } },
-        { '@type': 'Question', name: '¿Qué modelo es mejor para automatizaciones con IA?', acceptedAnswer: { '@type': 'Answer', text: 'Un modelo pequeño, rápido y con llamada a funciones mantiene baja la latencia mientras emite acciones de dispositivo de forma fiable. Ajusta el modelo a tu hardware.' } },
-        { '@type': 'Question', name: '¿Cuánta latencia añaden las automatizaciones con LLM?', acceptedAnswer: { '@type': 'Answer', text: 'Depende del tamaño del modelo y el hardware. Un modelo pequeño en un mini PC con GPU o NPU responde lo bastante rápido para automatizaciones no instantáneas.' } },
-      ],
-    },
   },
 
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/ai-automations-local-llm-overview-hero-ko.webp',
     title: '로컬 LLM으로 더 스마트한 홈 자동화 (2026)',
@@ -832,9 +812,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '컨텍스트 추론: 시간, 재실 여부, 센서',
           'Ollama + Home Assistant를 통해 로컬 실행 — 클라우드 불필요',
           '안전 필수 규칙은 결정론적으로 유지하고 LLM에 위임하지 마십시오',
-          '소형 고속 함수 호출 모델에 가장 적합합니다',
+          '도구 지원 모델을 쓰고 직접 시험하기',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -845,12 +825,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'AI Task 액션', anchor: 'ai-task' },
       { label: '아키텍처', anchor: 'architecture' },
       { label: '신뢰성 및 안전장치', anchor: 'guardrails' },
+      { label: '출처', anchor: 'sources' },
       { label: '자주 묻는 질문', anchor: 'faq' },
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: '로컬 LLM은 경직된 트리거-동작 규칙을 자연어로 기술된 상황 인식형 자동화로 전환합니다. Ollama와 Home Assistant를 통해 로컬에서 실행됩니다.' },
       { type: 'plain-terms', content: '일반 자동화는 정밀합니다. 모션 감지 시 조명을 켭니다. 모든 경우를 스크립트로 작성하지 않으면 "이미 밝은가?" 또는 "집에 누군가 있는가?"를 판단할 수 없습니다. 로컬 LLM은 컨텍스트와 자연어 목표를 읽고 결정을 내립니다. 자신의 하드웨어에서 실행되므로 개인 정보가 보호됩니다.' },
     ],
+    schemaExtras: { inLanguage: 'ko' },
     sections: {
       tldr: {
         id: 'tldr',
@@ -863,6 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ollama + Home Assistant를 통해 로컬에서 실행합니다 — 클라우드 없이 데이터가 집을 떠나지 않습니다',
           '안전 필수 자동화(잠금, 경보)는 결정론적 규칙으로 유지하십시오',
           '소형 함수 호출 모델을 사용하고 신뢰성을 위해 범위를 제한하십시오',
+          'AI Task는 자동화에 데이터를 돌려줄 뿐 스스로 기기를 제어할 수 없습니다',
         ],
       },
       ruleLimits: {
@@ -880,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-adds',
         title: 'LLM이 추가하는 기능: 컨텍스트, 의도, 언어',
         content:
-          '**LLM은 규칙에 없는 세 가지를 추가합니다. 자연어를 이해하고, 의도를 추론하며, 여러 컨텍스트 신호를 동시에 처리합니다.** 뉘앙스가 중요한 곳에는 LLM을, 결정론이 중요한 곳에는 규칙을 사용하십시오.',
+          '**LLM은 규칙에 없는 세 가지를 추가합니다. 자연어를 이해하고, 의도를 추론하며, 여러 컨텍스트 신호를 동시에 처리합니다.** 뉘앙스가 중요한 곳에는 LLM을, 결정론이 중요한 곳에는 규칙을 사용하십시오. 단순한 임계값으로 표현할 수 있다면 일반 규칙을 그대로 사용합니다.',
         columns: ['측면', '규칙 기반', '로컬 LLM 구동'],
         rows: [
           { '측면': '트리거 처리', '규칙 기반': '트리거마다 고정 동작', '로컬 LLM 구동': '행동 전 컨텍스트 판단' },
@@ -893,13 +876,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'examples',
         title: '자동화 예시 (프롬프트 포함)',
         content:
-          '**이 예시들은 LLM 구동 자동화가 규칙보다 뛰어난 경우를 보여 줍니다. 각각 모델이 실시간 컨텍스트에 대해 처리하는 자연어 목표입니다.** 대화 에이전트를 호출하는 Home Assistant 자동화로 연결하십시오.',
+          '**아래 예시는 LLM 기반 자동화가 규칙보다 나은 지점을 보여 줍니다. 모두 자연어로 적은 목표를 현재 상황에 맞춰 판단하는 의도 기반 자동화입니다.** 결과가 메시지나 예/아니요 판단이라면 AI Task를 쓰고 전송이나 실행은 자동화가 맡습니다. 모델이 직접 기기를 조작해야 한다면 `conversation.process` 동작 등으로 기기 제어 권한이 있는 대화 에이전트를 호출합니다.',
         numberedItems: [
           { title: '외출 알림', whyItMatters: '프롬프트: "한 시간 이내에 비가 올 것 같고 외출할 예정이라면 우산을 챙기라고 알려 주십시오." 모델은 날씨 엔티티와 재실 여부를 확인한 후 알림을 전송합니다. 규칙은 명시적인 임계값이 필요합니다.' },
           { title: '적응형 저녁 장면', whyItMatters: '프롬프트: "일몰 후 마지막 사람이 귀가하면, 누군가 이미 자고 있지 않다면 따뜻하고 낮은 조도의 장면을 설정하십시오." 모델은 재실 여부, 시간, 수면 상태를 함께 판단합니다.' },
           { title: '에너지 알림', whyItMatters: '프롬프트: "난방이 켜져 있고 창문이 5분 이상 열려 있다면 난방을 낮추고 어느 방인지 알려 주십시오." 모델은 두 센서 상태를 결합하고 동작을 설명합니다.' },
         ],
         items: [
+          '각 예시에는 해당 엔티티가 필요합니다. 날씨 엔티티, 재실 정보, 수면 또는 침대 센서, 창문 접점 센서 등입니다. 먼저 알림부터 적용하고 결과가 정확해지면 기기 동작을 허용합니다.',
           '모델이 추론할 컨텍스트를 가질 수 있도록 관련 엔티티 상태를 프롬프트에 포함하십시오.',
           '엔드-투-엔드 설정은 [로컬 LLM으로 스마트 홈 운영하기](/ko/smart-home/local-llm-smart-home-complete-guide)를 참조하십시오.',
         ],
@@ -910,10 +894,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Home Assistant의 `ai_task.generate_data` 액션을 사용하면 자동화, 스크립트, 템플릿 센서가 AI 모델에 텍스트나 구조화된 데이터를 요청하고 그 응답을 다음 단계에서 사용할 수 있습니다.** 결과는 응답 변수에 저장되어 재사용할 수 있습니다. AI Task는 Home Assistant 2025.7에서 도입되었습니다.',
         items: [
-          '**트리거에서 호출하기:** `task_name`과 `instructions`를 설정하고 `response_variable`로 응답을 저장한 뒤, `generated_text.data`를 알림이나 다른 액션에 전달합니다.',
-          '**구조화된 필드 요청하기:** `structure` 블록으로 이름 있는 필드(텍스트 또는 숫자 셀렉터)를 정의하면, 이후 단계에서 문장을 파싱하지 않고 `comfort_report.data.weather_description` 같은 값을 읽을 수 있습니다.',
-          '**컨텍스트 첨부하기:** `attachments`로 카메라 이미지(`media_content_id`, `media_content_type`)를 전달할 수 있습니다. 공식 예제는 닭장 이미지에서 새의 수를 세어 그 숫자를 센서로 노출합니다.',
-          '**제공자 확인하기:** 엔티티 ID를 생략하면 기본으로 설정한 AI Task 엔티티가 사용됩니다. 의존하기 전에 사용하는 로컬 제공자가 AI Task 하위 항목을 제공하는지 확인하세요. 이미지 첨부에는 비전을 지원하는 모델이 필요합니다.',
+          '**트리거에서 호출하기:** `task_name`과 `instructions`를 지정하고 `response_variable`로 응답을 저장한 뒤, `generated_text.data`를 알림이나 다른 동작에 전달합니다.',
+          '**구조화된 필드 요청하기:** `structure` 블록으로 이름 있는 필드(텍스트 또는 숫자 선택기)를 정의하면, 이후 단계에서 문장을 해석하지 않고 `comfort_report.data.weather_description` 같은 값을 읽습니다.',
+          '**맥락 첨부하기:** `attachments`로 카메라 이미지(`media_content_id`, `media_content_type`)를 전달할 수 있습니다. 공식 예시는 닭장 이미지에서 닭의 수를 세어 센서로 제공합니다.',
+          '**AI Task는 대화 에이전트가 아닙니다:** AI 도구를 사용하지 않으므로 기기를 제어할 수 없습니다. 자동화가 결과를 읽고 동작을 실행합니다.',
+          '**Ollama에서 설정하기:** Ollama 통합에서 ‘Add AI task’를 선택한 다음, 설정 > 시스템 > AI에서 기본 AI Task 엔티티를 지정합니다. 이미지 첨부에는 이미지를 인식하는 모델이 필요합니다.',
+          '**`ai_task.evaluate`로 질문하기:** 공식 초인종 예시는 카메라 이미지에 택배 기사가 있는지 확인하고, 추정 확률이 0.9 이상일 때만 동작합니다. 이 값은 추정치이며 보장이 아닙니다.',
         ],
       },
       architecture: {
@@ -925,6 +911,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant 자동화가 트리거와 현재 엔티티 상태를 제공합니다.',
           '로컬 모델([Ollama 통합](/ko/smart-home/home-assistant-ollama-integration) 경유)이 추론하고 동작을 반환합니다.',
           'Assist에 노출한 엔티티만 작동 가능하여 모델이 할 수 있는 작업이 제한됩니다.',
+          '문장 트리거와 로컬에서 처리되는 명령은 모델보다 먼저 응답할 수 있습니다. `conversation.process`는 에이전트를 직접 호출하므로 문장 트리거를 건너뜁니다.',
+          'Ollama 대신 llama.cpp, vLLM, LM Studio를 사용합니까? Home Assistant 2026.8에 OpenAI 호환 서버용 llama.cpp 통합이 추가되었습니다.',
         ],
       },
       guardrails: {
@@ -937,7 +925,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**범위 제한:** 모델에 필요한 엔티티만 노출하고 동작을 제한하는 시스템 프롬프트를 추가하십시오.',
           '**지연 시간에 맞는 모델 선택:** [스마트 홈 제어를 위한 최고의 로컬 LLM 모델](/ko/smart-home/best-local-llm-models-smart-home)을 참조하십시오.',
           '**기록 및 검토:** 무인으로 신뢰하기 전에 대화 로그를 확인하여 모델이 의도대로 동작하는지 확인하십시오.',
+          '**컨텍스트 창 확인하기:** Ollama 통합의 기본값은 8192토큰이며, 기기 제어를 켜면 노출한 엔티티도 여기에 포함됩니다.',
+          '**모델이 꺼진 상황 대비하기:** 조명·난방·경보의 기본 규칙은 모델 컴퓨터가 꺼져 있어도 동작해야 합니다.',
           '**에이전트 패턴 및 워크플로우는** [실제로 작동하는 자율 로컬 에이전트](/ko/power-local-llm/autonomous-local-agents-actually-work)(크로스 클러스터)를 참조하십시오.',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '[AI Task 통합 (영문)](https://www.home-assistant.io/integrations/ai_task/)',
+          '[Ollama 통합 (영문)](https://www.home-assistant.io/integrations/ollama/)',
+          '[llama.cpp 통합 (영문)](https://www.home-assistant.io/integrations/llama_cpp/)',
+          '[Building the AI-powered local smart home (영문)](https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant)',
         ],
       },
       faqSection: {
@@ -946,8 +946,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '로컬 LLM 자동화는 신뢰할 만큼 충분히 안정적입니까?', a: '편의 자동화의 경우 범위를 제한하고 동작을 먼저 검토한다면 그렇습니다. 안전 필수 자동화(잠금, 경보, 화재 감지기)는 모델을 통해 위임하지 않고 결정론적 규칙으로 유지하십시오.' },
           { q: 'LLM이 모든 자동화를 대체합니까?', a: '아닙니다. 단순하거나 시간에 민감하거나 안전에 중요한 트리거에는 결정론적 규칙을 사용하고, 컨텍스트·뉘앙스·자연어 목표가 필요한 자동화에는 LLM을 사용하십시오. 두 가지는 함께 작동합니다.' },
-          { q: 'AI 자동화에 가장 적합한 모델은 무엇입니까?', a: '소형 고속 함수 호출 모델은 자동화 지연 시간을 낮게 유지하면서 장치 동작을 안정적으로 출력합니다. 하드웨어에 맞는 선택은 스마트 홈을 위한 최고의 로컬 LLM 모델 가이드를 참조하십시오.' },
-          { q: 'LLM 자동화는 얼마나 많은 지연 시간을 추가합니까?', a: '지연 시간은 모델 크기와 하드웨어에 따라 달라집니다. GPU 또는 NPU가 있는 미니 PC의 소형 모델은 즉각적이지 않은 자동화에 충분히 빠르게 응답합니다. 지연에 민감한 트리거는 모델을 통해 처리하지 마십시오.' },
+          { q: 'AI 자동화에 가장 적합한 모델은 무엇입니까?', a: '도구(tools)를 지원하는 모델입니다. Home Assistant에서 기기를 제어하려면 필요합니다. Ollama 통합의 기본 모델은 qwen3:4b-instruct입니다. 작은 모델일수록 실수가 많으므로 직접 쓰는 명령으로 시험하고 필요하면 더 큰 모델로 바꿉니다.' },
+          { q: 'LLM 자동화는 얼마나 많은 지연 시간을 추가합니까?', a: '모델 크기, 하드웨어, 노출한 엔티티 수에 따라 다릅니다. GPU에 전부 올라가는 모델은 시스템 메모리까지 쓰는 모델보다 빠릅니다. 직접 측정하고, 즉시 반응해야 하는 트리거는 모델을 거치지 않게 합니다.' },
+          { q: '로컬 LLM에 맡길 만한 자동화는 무엇입니까?', a: '표현이나 상황 판단이 중요한 작업입니다. 요약, 여러 신호를 종합하는 알림, 카메라 이미지 판별 등이 해당합니다. 동작 감지 조명처럼 임계값이나 일정으로 표현할 수 있는 것은 일반 규칙으로 둡니다.' },
         ],
       },
       relatedReading: {
@@ -964,39 +965,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: '로컬 LLM으로 더 스마트한 홈 자동화 (2026)',
-      description: '로컬 LLM으로 상황 인식형 홈 자동화를 구축하십시오. IFTTT를 능가하는 자연어 규칙, 예시, 프롬프트, 아키텍처 및 안전장치.',
-      url: 'https://www.promptquorum.com/ko/smart-home/ai-automations-local-llm',
-      inLanguage: 'ko',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
-      about: [{ '@type': 'Thing', name: '홈 자동화' }, { '@type': 'Thing', name: '로컬 LLM' }, { '@type': 'Thing', name: '상황 인식형 자동화' }],
-      'proficiencyLevel': 'Intermediate',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ko',
-      mainEntity: [
-        { '@type': 'Question', name: '로컬 LLM 자동화는 신뢰할 만큼 충분히 안정적입니까?', acceptedAnswer: { '@type': 'Answer', text: '편의 자동화의 경우 범위를 제한하고 동작을 먼저 검토한다면 그렇습니다. 안전 필수 자동화는 결정론적 규칙으로 유지하십시오.' } },
-        { '@type': 'Question', name: 'LLM이 모든 자동화를 대체합니까?', acceptedAnswer: { '@type': 'Answer', text: '아닙니다. 단순하거나 시간에 민감하거나 안전에 중요한 트리거에는 결정론적 규칙을 사용하고, 풍부한 컨텍스트와 자연어가 필요한 자동화에는 LLM을 사용하십시오.' } },
-        { '@type': 'Question', name: 'AI 자동화에 가장 적합한 모델은 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '소형 고속 함수 호출 모델은 지연 시간을 낮게 유지하면서 장치 동작을 안정적으로 출력합니다. 하드웨어에 맞는 모델을 선택하십시오.' } },
-        { '@type': 'Question', name: 'LLM 자동화는 얼마나 많은 지연 시간을 추가합니까?', acceptedAnswer: { '@type': 'Answer', text: '모델 크기와 하드웨어에 따라 달라집니다. GPU 또는 NPU가 있는 미니 PC의 소형 모델은 즉각적이지 않은 자동화에 충분히 빠르게 응답합니다.' } },
-      ],
-    },
   },
 
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/ai-automations-local-llm-overview-hero-fr.webp',
     title: 'Des Automatisations Maison Plus Intelligentes avec un LLM Local (2026)',
@@ -1004,7 +979,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Un LLM local permet des automatisations maison conscientes du contexte décrites en langage naturel — au-delà des règles rigides si-ceci-alors-cela. Ce guide explique les limites de l\'automatisation par règles, ce qu\'ajoute un LLM, de vrais exemples d\'automatisations avec leurs prompts, l\'architecture et les garde-fous qui la gardent fiable, le tout tournant en local sans cloud.',
     metaDescription:
-      'Automatisations maison IA 2026 : LLM local, règles en langage naturel, exemples avec prompts et garde-fous. Dépasse le si-ceci-alors-cela.',
+      'Automatisations maison IA 2026 : LLM local, règles en langage naturel, exemples avec leurs prompts et garde-fous. Dépasse le si-ceci-alors-cela.',
     twitterDescription:
       'Un LLM local rend les automatisations maison conscientes du contexte : « s\'il semble pleuvoir et que je pars, rappelle-le-moi ». Exemples, prompts et garde-fous.',
     readTime: '9 min de lecture',
@@ -1019,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'automatisations llm local',
     ],
     leadAnswerBlock:
-      '**Un LLM local vous laisse écrire des automatisations comme des objectifs en langage naturel et raisonner sur le contexte — heure, présence et états de capteurs — au lieu de câbler des déclencheurs rigides.** Il tourne via Ollama et Home Assistant sur votre propre matériel, donc l\'automatisation consciente du contexte ne nécessite aucun cloud.',
+      '**Un LLM local vous laisse écrire des automatisations comme des objectifs en langage naturel et raisonner sur le contexte — heure, présence et états de capteurs — au lieu de câbler des déclencheurs rigides.** Il tourne via Ollama et Home Assistant sur votre propre matériel, donc aucun cloud n\'est nécessaire.',
     quickAnswerTop: {
       fr: {
         question: 'Comment un LLM local améliore-t-il l\'automatisation de la maison ?',
@@ -1030,9 +1005,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Raisonne sur le contexte : heure, présence, capteurs',
           'Tourne en local via Ollama + Home Assistant — sans cloud',
           'Gardez les règles critiques de sécurité déterministes, pas pilotées par le LLM',
-          'Idéal avec un petit modèle rapide à appel de fonctions',
+          'Choisir un modèle avec tools et le tester',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1043,12 +1018,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Action AI Task', anchor: 'ai-task' },
       { label: 'L\'architecture', anchor: 'architecture' },
       { label: 'Fiabilité et garde-fous', anchor: 'guardrails' },
+      { label: 'Sources', anchor: 'sources' },
       { label: 'FAQ', anchor: 'faq' },
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Un LLM local transforme les règles rigides déclencheur-action en automatisations conscientes du contexte décrites en langage naturel, tournant en local via Ollama et Home Assistant.' },
       { type: 'plain-terms', content: 'Les automatisations normales sont exactes : si mouvement détecté, allumer la lumière. Elles ne peuvent pas peser « fait-il déjà clair ? » ou « y a-t-il quelqu\'un ? » sauf si vous scriptez chaque cas. Un LLM local peut lire le contexte et un objectif en langage naturel et décider — et il tourne sur votre propre matériel, donc il reste privé.' },
     ],
+    schemaExtras: { inLanguage: 'fr' },
     sections: {
       tldr: {
         id: 'tldr',
@@ -1061,6 +1038,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Faites-le tourner en local via Ollama + Home Assistant — sans cloud, aucune donnée ne quitte la maison',
           'Gardez les automatisations critiques de sécurité (serrures, alarmes) comme règles déterministes',
           'Utilisez un petit modèle à appel de fonctions et limitez le périmètre pour la fiabilité',
+          'Une tâche IA renvoie des données à votre automatisation ; elle ne commande pas d’appareils à elle seule',
         ],
       },
       ruleLimits: {
@@ -1078,7 +1056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-adds',
         title: 'Ce qu\'ajoute un LLM : contexte, intention, langage',
         content:
-          '**Un LLM ajoute trois choses qui manquent aux règles : il comprend le langage naturel, infère l\'intention et raisonne sur plusieurs signaux de contexte à la fois.** Utilisez-le là où la nuance compte ; gardez les règles là où le déterminisme compte.',
+          '**Un LLM ajoute trois choses qui manquent aux règles : il comprend le langage naturel, infère l\'intention et raisonne sur plusieurs signaux de contexte à la fois.** Utilisez-le là où la nuance compte ; gardez les règles là où le déterminisme compte. Si un simple seuil suffit, gardez la règle classique.',
         columns: ['Aspect', 'Par règles', 'Piloté par LLM local'],
         rows: [
           { 'Aspect': 'Gestion des déclencheurs', 'Par règles': 'Action fixe par déclencheur', 'Piloté par LLM local': 'Pèse le contexte avant d\'agir' },
@@ -1091,13 +1069,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'examples',
         title: 'Exemples d\'automatisations (avec les prompts)',
         content:
-          '**Ces exemples montrent où une automatisation pilotée par LLM bat une règle : chacun est un objectif en langage naturel que le modèle résout face au contexte en direct.** Câblez-les comme des automatisations Home Assistant qui appellent l\'agent de conversation.',
+          '**Ces exemples montrent où une automatisation pilotée par LLM dépasse une règle : chacun est un objectif en langage courant évalué selon le contexte du moment.** Si le résultat est un message ou une décision oui/non, utilisez une tâche IA (AI Task) et laissez l’automatisation envoyer ou agir ; si le modèle doit commander lui-même des appareils, appelez un agent de conversation avec contrôle des appareils, par exemple via l’action `conversation.process`.',
         numberedItems: [
           { title: 'Rappel en partant', whyItMatters: 'Prompt : « S\'il semble pleuvoir dans l\'heure et que je sors, rappelle-moi de prendre un parapluie. » Le modèle vérifie l\'entité météo et la présence avant de notifier — une règle nécessiterait des seuils explicites.' },
           { title: 'Scène du soir adaptative', whyItMatters: 'Prompt : « Quand la dernière personne rentre après le coucher du soleil, mets une scène chaude et tamisée sauf si quelqu\'un dort déjà. » Le modèle pèse présence, heure et état de sommeil ensemble.' },
           { title: 'Coup de pouce énergie', whyItMatters: 'Prompt : « Si le chauffage est allumé et qu\'une fenêtre est ouverte depuis plus de cinq minutes, baisse le chauffage et dis-moi quelle pièce. » Le modèle combine deux états de capteur et explique son action.' },
         ],
         items: [
+          'Chaque exemple exige les entités correspondantes : une entité météo, la présence, un capteur de sommeil ou de lit, des contacts de fenêtre. Commencez par une notification et n’autorisez les actions sur les appareils qu’une fois les résultats satisfaisants.',
           'Fournissez au modèle les états d\'entité pertinents dans le prompt pour qu\'il ait le contexte sur lequel raisonner.',
           'Pour la configuration de bout en bout, voir [faire tourner votre maison connectée sur un LLM local](/fr/smart-home/local-llm-smart-home-complete-guide).',
         ],
@@ -1111,7 +1090,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Appelez-la depuis un déclencheur :** définissez `task_name` et `instructions`, enregistrez la réponse avec `response_variable`, puis transmettez `generated_text.data` à une notification ou à une autre action.',
           '**Demandez des champs structurés :** un bloc `structure` définit des champs nommés (sélecteurs texte ou nombre), de sorte que les étapes suivantes lisent des valeurs comme `comfort_report.data.weather_description` au lieu d\'analyser du texte libre.',
           '**Joignez du contexte :** `attachments` peut transmettre une image de caméra (`media_content_id`, `media_content_type`) ; l\'exemple officiel compte les oiseaux sur l\'image d\'un poulailler et expose le nombre comme capteur.',
-          '**Vérifiez le fournisseur :** sans ID d\'entité, l\'action utilise votre entité AI Task préférée. Avant de vous y fier, vérifiez que votre fournisseur local propose une sous-entrée AI Task ; les images exigent un modèle capable de vision.',
+          '**Une tâche IA n’est pas un agent de conversation :** elle n’utilise pas les outils IA et ne peut donc pas commander d’appareils. Votre automatisation lit le résultat et exécute l’action.',
+          '**Configuration avec Ollama :** choisissez « Add AI task » dans l’intégration Ollama, puis l’entité AI Task préférée dans Paramètres > Système > IA. Les images jointes exigent un modèle capable de les analyser.',
+          '**Posez une question avec `ai_task.evaluate` :** l’exemple officiel de la sonnette cherche un livreur sur une image de la caméra et n’agit qu’à partir d’une probabilité estimée de 0,9. C’est une estimation, pas une garantie.',
         ],
       },
       architecture: {
@@ -1123,6 +1104,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'L\'automatisation Home Assistant fournit le déclencheur et les états d\'entité actuels.',
           'Le modèle local (via l\'[intégration Ollama](/fr/smart-home/home-assistant-ollama-integration)) raisonne et renvoie des actions.',
           'Seules les entités que vous exposez à Assist sont actionnables, ce qui borne ce que le modèle peut faire.',
+          'Les déclencheurs par phrase et les commandes traitées localement peuvent répondre avant le modèle ; `conversation.process` appelle l’agent directement et ignore ces déclencheurs.',
+          'Vous utilisez llama.cpp, vLLM ou LM Studio plutôt qu’Ollama ? Home Assistant 2026.8 a ajouté une intégration llama.cpp pour les serveurs compatibles OpenAI.',
         ],
       },
       guardrails: {
@@ -1135,7 +1118,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Limitez le périmètre :** n\'exposez que les entités dont le modèle a besoin et ajoutez un prompt système limitant les actions.',
           '**Choisissez le modèle selon la latence :** voir [meilleurs modèles LLM locaux pour le contrôle de la maison connectée](/fr/smart-home/best-local-llm-models-smart-home).',
           '**Journalisez et vérifiez :** consultez les journaux de conversation pour confirmer que le modèle agit comme prévu avant de lui faire confiance sans surveillance.',
+          '**Surveillez la fenêtre de contexte :** l’intégration Ollama est réglée par défaut sur 8192 tokens et, avec le contrôle des appareils, les entités exposées en consomment une partie.',
+          '**Prévoyez l’indisponibilité du modèle :** les règles de base pour l’éclairage, le chauffage et l’alarme doivent fonctionner même quand la machine du modèle est éteinte.',
           '**Pour les schémas d\'agents et les workflows, voir** [les agents locaux autonomes qui fonctionnent vraiment](/fr/power-local-llm/autonomous-local-agents-actually-work) (inter-clusters).',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Intégration AI Task (en anglais)](https://www.home-assistant.io/integrations/ai_task/)',
+          '[Intégration Ollama (en anglais)](https://www.home-assistant.io/integrations/ollama/)',
+          '[Intégration llama.cpp (en anglais)](https://www.home-assistant.io/integrations/llama_cpp/)',
+          '[Building the AI-powered local smart home (en anglais)](https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant)',
         ],
       },
       faqSection: {
@@ -1144,8 +1139,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Les automatisations par LLM local sont-elles assez fiables pour qu\'on s\'y fie ?', a: 'Pour les automatisations de confort et de commodité, oui — quand vous limitez le périmètre et vérifiez le comportement d\'abord. Gardez les automatisations critiques de sécurité (serrures, alarmes, détecteurs de fumée) comme règles déterministes plutôt que de les router via le modèle.' },
           { q: 'Un LLM remplace-t-il toutes mes automatisations ?', a: 'Non. Utilisez des règles déterministes pour les déclencheurs simples, sensibles au temps ou critiques de sécurité, et réservez le LLM aux automatisations nécessitant contexte, nuance ou objectifs en langage naturel. Les deux fonctionnent ensemble.' },
-          { q: 'Quel modèle est le meilleur pour les automatisations IA ?', a: 'Un petit modèle rapide à appel de fonctions garde la latence d\'automatisation basse tout en émettant de façon fiable des actions d\'appareil. Voir le guide des meilleurs modèles LLM locaux pour la maison connectée pour des choix adaptés au matériel.' },
-          { q: 'Combien de latence ajoutent les automatisations LLM ?', a: 'La latence dépend de la taille du modèle et du matériel. Un petit modèle sur un mini-PC avec GPU ou NPU répond assez vite pour des automatisations non instantanées ; évitez de router les déclencheurs critiques en latence via le modèle.' },
+          { q: 'Quel modèle est le meilleur pour les automatisations IA ?', a: 'Un modèle qui prend en charge les outils (tools), ce que Home Assistant exige pour commander des appareils. L’intégration Ollama utilise par défaut qwen3:4b-instruct ; les petits modèles se trompent davantage, testez donc avec vos propres commandes et montez en taille si nécessaire.' },
+          { q: 'Combien de latence ajoutent les automatisations LLM ?', a: 'Cela dépend de la taille du modèle, du matériel et du nombre d’entités exposées. Un modèle entièrement chargé sur le GPU répond plus vite qu’un modèle qui déborde sur la mémoire système. Mesurez sur votre installation et gardez les déclencheurs instantanés hors du modèle.' },
+          { q: 'Quelles automatisations vaut-il la peine de confier à un LLM local ?', a: 'Celles où la formulation ou le contexte comptent : résumés, rappels combinant plusieurs signaux ou analyse d’une image de caméra. Ce qui s’exprime par un seuil ou un horaire, comme l’éclairage sur détection de mouvement, reste une règle classique.' },
         ],
       },
       relatedReading: {
@@ -1162,39 +1158,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Des Automatisations Maison Plus Intelligentes avec un LLM Local (2026)',
-      description: 'Automatisations maison IA 2026 : LLM local, règles en langage naturel, exemples avec prompts et garde-fous. Dépasse le si-ceci-alors-cela.',
-      url: 'https://www.promptquorum.com/fr/smart-home/ai-automations-local-llm',
-      inLanguage: 'fr',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
-      about: [{ '@type': 'Thing', name: 'Automatisation de la maison' }, { '@type': 'Thing', name: 'LLM local' }, { '@type': 'Thing', name: 'Automatisation consciente du contexte' }],
-      'proficiencyLevel': 'Intermediate',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'fr',
-      mainEntity: [
-        { '@type': 'Question', name: 'Les automatisations par LLM local sont-elles assez fiables pour qu\'on s\'y fie ?', acceptedAnswer: { '@type': 'Answer', text: 'Pour les automatisations de confort et de commodité, oui — quand vous limitez le périmètre et vérifiez le comportement d\'abord. Gardez les automatisations critiques de sécurité comme règles déterministes.' } },
-        { '@type': 'Question', name: 'Un LLM remplace-t-il toutes mes automatisations ?', acceptedAnswer: { '@type': 'Answer', text: 'Non. Utilisez des règles déterministes pour les déclencheurs simples, sensibles au temps ou critiques, et réservez le LLM aux automatisations riches en contexte et en langage naturel.' } },
-        { '@type': 'Question', name: 'Quel modèle est le meilleur pour les automatisations IA ?', acceptedAnswer: { '@type': 'Answer', text: 'Un petit modèle rapide à appel de fonctions garde la latence basse tout en émettant de façon fiable des actions d\'appareil. Adaptez le modèle à votre matériel.' } },
-        { '@type': 'Question', name: 'Combien de latence ajoutent les automatisations LLM ?', acceptedAnswer: { '@type': 'Answer', text: 'Cela dépend de la taille du modèle et du matériel. Un petit modèle sur un mini-PC avec GPU ou NPU répond assez vite pour des automatisations non instantanées.' } },
-      ],
-    },
   },
 
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/ai-automations-local-llm-overview-hero-ja.webp',
     title: 'ローカルLLMでより賢い家の自動化（2026）',
@@ -1202,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'ローカルLLMは、自然言語で記述する文脈を理解した家の自動化を可能にします——硬直した「もし〜なら」ルールを超えて。本ガイドは、ルールベース自動化の限界、LLM が加えるもの、プロンプト付きの実例自動化、アーキテクチャ、そして信頼性を保つガードレールを説明します——すべてローカルで、クラウドなしに動きます。',
     metaDescription:
-      'ローカルLLM（2026）でコンテキスト対応のホームオートメーション構築：自然言語ルールが固定のif-thenを超える。例、プロンプト、アーキテクチャ、ガードレールを解説。Home Assistantとの連携方法と実際の設定手順も紹介。',
+      'ローカルLLMで自宅の自動化を状況対応型に。Home AssistantのAI Taskと会話エージェントの使い分け、例、ガードレールを解説します。',
     twitterDescription:
       'ローカルLLMは家の自動化を文脈対応にします：「雨が降りそうで外出するなら、傘を思い出させて」。例、プロンプト、ガードレール。',
     readTime: '9分で読める',
@@ -1228,9 +1198,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '文脈を踏まえて推論：時刻、在宅、センサー',
           'Ollama + Home Assistant でローカルに動く——クラウドなし',
           '安全に直結するルールは決定論的に保ち、LLM 任せにしない',
-          '小型で高速な関数呼び出しモデルが最適',
+          'ツール対応モデルを選び、実際に試す',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1241,12 +1211,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'AI Taskアクション', anchor: 'ai-task' },
       { label: 'アーキテクチャ', anchor: 'architecture' },
       { label: '信頼性とガードレール', anchor: 'guardrails' },
+      { label: '出典', anchor: 'sources' },
       { label: 'よくある質問', anchor: 'faq' },
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'ローカルLLMは硬直したトリガー・動作ルールを、自然言語で記述する文脈対応の自動化に変え、Ollama と Home Assistant を介してローカルに動きます。' },
       { type: 'plain-terms', content: '通常の自動化は厳密です：動きを検知したら点灯。各ケースをスクリプト化しない限り、「もう明るい？」や「誰か在宅？」を比較考量できません。ローカルLLMは文脈と自然言語の目標を読んで判断でき、しかも自分のハードウェアで動くためプライベートに保たれます。' },
     ],
+    schemaExtras: { inLanguage: 'ja' },
     sections: {
       tldr: {
         id: 'tldr',
@@ -1259,6 +1231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ollama + Home Assistant でローカルに動かす——クラウドなし、データは家を出ない',
           '安全に直結する自動化（施錠、アラーム）は決定論的ルールとして保つ',
           '信頼性のため、小型の関数呼び出しモデルを使い、範囲を絞る',
+          'AI Taskは自動化にデータを返すだけで、単独では機器を制御できません',
         ],
       },
       ruleLimits: {
@@ -1276,7 +1249,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-adds',
         title: 'LLM が加えるもの：文脈、意図、言語',
         content:
-          '**LLM はルールに欠ける三つを加えます：自然言語を理解し、意図を推測し、複数の文脈シグナルを一度に推論します。** ニュアンスが重要な場面で使い、決定論が重要な場面ではルールを保ちましょう。',
+          '**LLM はルールに欠ける三つを加えます：自然言語を理解し、意図を推測し、複数の文脈シグナルを一度に推論します。** ニュアンスが重要な場面で使い、決定論が重要な場面ではルールを保ちましょう。 単純なしきい値で表せるものは、通常のルールのままにします。',
         columns: ['観点', 'ルールベース', 'ローカルLLM駆動'],
         rows: [
           { '観点': 'トリガー処理', 'ルールベース': 'トリガーごとに固定動作', 'ローカルLLM駆動': '動作前に文脈を比較考量' },
@@ -1289,13 +1262,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'examples',
         title: '実例自動化（プロンプト付き）',
         content:
-          '**これらの例は、LLM 駆動の自動化がルールに勝る場面を示します：いずれもモデルがライブな文脈に照らして解決する自然言語の目標です。** 会話エージェントを呼び出す Home Assistant 自動化として配線します。',
+          '**次の例は、LLMを使う自動化がルールより有利になる場面を示します。いずれも自然な言葉で書いた目的を、その時の状況に照らして判断します。** 結果がメッセージや「はい/いいえ」の判断ならAI Taskを使い、送信や実行は自動化に任せます。モデル自身に機器を操作させる場合は、`conversation.process` アクションなどで機器制御を許可した会話エージェントを呼び出します。',
         numberedItems: [
           { title: '外出時のリマインダー', whyItMatters: 'プロンプト：「次の1時間で雨になりそうで、私が出かけるなら、傘を思い出させて。」 モデルは通知の前に天気エンティティと在宅を確認します——ルールなら明示的な閾値が必要です。' },
           { title: '適応的な夜のシーン', whyItMatters: 'プロンプト：「最後の人が日没後に帰宅したら、誰かがすでに寝ていない限り、暖かく控えめなシーンにして。」 モデルは在宅・時刻・睡眠状態をまとめて比較考量します。' },
           { title: '省エネの一言', whyItMatters: 'プロンプト：「暖房がついていて、窓が5分以上開いているなら、暖房を下げてどの部屋か教えて。」 モデルは二つのセンサー状態を組み合わせ、その動作を説明します。' },
         ],
         items: [
+          '各例には対応するエンティティが必要です。天気、在室、睡眠やベッドのセンサー、窓の開閉センサーなどです。まず通知から始め、結果が正しいことを確認してから機器操作を許可します。',
           '推論できる文脈を持たせるため、関連するエンティティ状態をプロンプトでモデルに与えましょう。',
           'エンドツーエンドの構成は[ローカルLLMでスマートホームを動かす](/ja/smart-home/local-llm-smart-home-complete-guide)を参照。',
         ],
@@ -1309,7 +1283,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**トリガーから呼び出す：** `task_name`と`instructions`を設定し、`response_variable`で回答を保存して、`generated_text.data`を通知や別のアクションに渡します。',
           '**構造化フィールドを要求する：** `structure`ブロックで名前付きフィールド（テキストまたは数値セレクター）を定義すると、後続のステップは文章を解析せず`comfort_report.data.weather_description`のような値を読み取れます。',
           '**コンテキストを添付する：** `attachments`でカメラ画像（`media_content_id`、`media_content_type`）を渡せます。公式の例では鶏舎の画像から鳥の数を数え、その数をセンサーとして公開しています。',
-          '**プロバイダーを確認する：** エンティティIDを省略すると、優先のAI Taskエンティティが使われます。利用前に、ローカルのプロバイダーがAI Taskのサブエントリーを提供しているか確認してください。画像の添付には画像対応モデルが必要です。',
+          '**AI Taskは会話エージェントではありません:** AIツールを使わないため、機器を制御できません。自動化が結果を読み取り、アクションを実行します。',
+          '**Ollamaでの設定:** Ollama統合で「Add AI task」を選び、設定 > システム > AI で優先するAI Taskエンティティを指定します。画像の添付には画像認識に対応したモデルが必要です。',
+          '**`ai_task.evaluate` で質問する:** 公式のドアベルの例は、カメラ画像に配達員がいるかを確認し、推定確率が0.9以上のときだけ動作します。この値は推定であり、保証ではありません。',
         ],
       },
       architecture: {
@@ -1321,6 +1297,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant の自動化がトリガーと現在のエンティティ状態を供給します。',
           'ローカルモデル（[Ollama 統合](/ja/smart-home/home-assistant-ollama-integration)経由）が推論し、動作を返します。',
           'Assist に公開したエンティティだけが操作可能で、それがモデルにできることを制限します。',
+          '文章トリガーやローカルで処理されるコマンドは、モデルより先に応答することがあります。`conversation.process` はエージェントを直接呼び出すため、文章トリガーは実行されません。',
+          'Ollamaの代わりにllama.cpp、vLLM、LM Studioを使う場合は、Home Assistant 2026.8で追加されたllama.cpp統合がOpenAI互換サーバーに対応します。',
         ],
       },
       guardrails: {
@@ -1333,7 +1311,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**範囲を絞る：** モデルに必要なエンティティだけを公開し、動作を制限するシステムプロンプトを加える。',
           '**レイテンシでモデルを選ぶ：** [スマートホーム制御に最適なローカルLLMモデル](/ja/smart-home/best-local-llm-models-smart-home)を参照。',
           '**記録して見直す：** 監視なしで信頼する前に、会話ログを確認してモデルが意図通り動くか確かめる。',
+          '**コンテキスト長に注意:** Ollama統合の既定値は8192トークンで、機器制御を有効にすると公開したエンティティもここに含まれます。',
+          '**モデルが停止した場合に備える:** 照明・暖房・警報の基本ルールは、モデル用のPCが停止していても動くようにします。',
           '**エージェントのパターンとワークフローは** [本当に機能する自律ローカルエージェント](/ja/power-local-llm/autonomous-local-agents-actually-work)（クラスター横断）を参照。',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '出典',
+        items: [
+          '[AI Task統合(英語)](https://www.home-assistant.io/integrations/ai_task/)',
+          '[Ollama統合(英語)](https://www.home-assistant.io/integrations/ollama/)',
+          '[llama.cpp統合(英語)](https://www.home-assistant.io/integrations/llama_cpp/)',
+          '[Building the AI-powered local smart home(英語)](https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant)',
         ],
       },
       faqSection: {
@@ -1342,8 +1332,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'ローカルLLMの自動化は信頼できるほど確かですか？', a: '快適さや利便性の自動化なら、範囲を絞り先に挙動を確認すれば、はい。安全に直結する自動化（施錠、アラーム、煙感知器）はモデルを介さず、決定論的ルールとして保ちましょう。' },
           { q: 'LLM はすべての自動化を置き換えますか？', a: 'いいえ。単純・時間に敏感・安全に直結するトリガーには決定論的ルールを使い、文脈・ニュアンス・自然言語の目標が必要な自動化に LLM を充てましょう。両者は協調します。' },
-          { q: 'AI 自動化に最適なモデルは？', a: '小型で高速な関数呼び出しモデルは、機器の動作を確実に出力しつつ自動化のレイテンシを低く保ちます。ハードウェアに合わせた候補はスマートホーム向け最適ローカルLLMモデルのガイドを参照。' },
-          { q: 'LLM 自動化はどれくらいレイテンシを足しますか？', a: 'レイテンシはモデルサイズとハードウェア次第です。GPU や NPU 付きのミニPCの小型モデルは、即時でない自動化には十分速く応答します；レイテンシに敏感なトリガーをモデル経由にしないようにしましょう。' },
+          { q: 'AI 自動化に最適なモデルは？', a: 'ツール(tools)に対応したモデルです。Home Assistantで機器を制御するには必須です。Ollama統合の既定モデルは qwen3:4b-instruct です。小さいモデルほど誤りが増えるため、実際に使う指示で試し、必要なら大きいモデルに替えます。' },
+          { q: 'LLM 自動化はどれくらいレイテンシを足しますか？', a: 'モデルの大きさ、ハードウェア、公開するエンティティ数によって変わります。GPUに全体が載るモデルは、システムメモリも使うモデルより速く応答します。自分の環境で測定し、即時性が必要なトリガーはモデルを通さないでください。' },
+          { q: 'ローカルLLMに任せる価値がある自動化はどれですか?', a: '言い回しや状況の判断が重要なものです。要約、複数の情報を踏まえた通知、カメラ画像の判定などです。人感センサーの照明のように、しきい値やスケジュールで表せるものは通常のルールにします。' },
         ],
       },
       relatedReading: {
@@ -1360,47 +1351,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'ローカルLLMでより賢い家の自動化（2026）',
-      description: 'ローカルLLM（2026）でコンテキスト対応のホームオートメーション構築：自然言語ルールが固定のif-thenを超える。例、プロンプト、アーキテクチャ、ガードレールを解説。Home Assistantとの連携方法と実際の設定手順も紹介。',
-      url: 'https://www.promptquorum.com/ja/smart-home/ai-automations-local-llm',
-      inLanguage: 'ja',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
-      about: [{ '@type': 'Thing', name: 'ホーム自動化' }, { '@type': 'Thing', name: 'ローカルLLM' }, { '@type': 'Thing', name: '文脈対応の自動化' }],
-      'proficiencyLevel': 'Intermediate',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ja',
-      mainEntity: [
-        { '@type': 'Question', name: 'ローカルLLMの自動化は信頼できるほど確かですか？', acceptedAnswer: { '@type': 'Answer', text: '快適さや利便性の自動化なら、範囲を絞り先に挙動を確認すれば、はい。安全に直結する自動化は決定論的ルールとして保ちましょう。' } },
-        { '@type': 'Question', name: 'LLM はすべての自動化を置き換えますか？', acceptedAnswer: { '@type': 'Answer', text: 'いいえ。単純・時間に敏感・安全に直結するトリガーには決定論的ルールを使い、文脈や自然言語の目標が必要な自動化に LLM を充てましょう。' } },
-        { '@type': 'Question', name: 'AI 自動化に最適なモデルは？', acceptedAnswer: { '@type': 'Answer', text: '小型で高速な関数呼び出しモデルは、機器の動作を確実に出力しつつレイテンシを低く保ちます。ハードウェアに合わせて選びましょう。' } },
-        { '@type': 'Question', name: 'LLM 自動化はどれくらいレイテンシを足しますか？', acceptedAnswer: { '@type': 'Answer', text: 'モデルサイズとハードウェア次第です。GPU や NPU 付きのミニPCの小型モデルは、即時でない自動化には十分速く応答します。' } },
-      ],
-    },
   },
 
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/ai-automations-local-llm-overview-hero-pt.webp',
     title: 'Automações Domésticas Mais Inteligentes com um LLM Local (2026)',
-    seoTitle: 'Automação com IA 2026: LLM Local além do IFTTT',
+    seoTitle: 'Automação com IA 2026: um LLM local além do IFTTT',
     intro:
       'Um LLM local permite automações domésticas conscientes do contexto descritas em linguagem natural — indo além das rígidas regras se-isto-então-aquilo. Este guia explica os limites da automação baseada em regras, o que um LLM acrescenta, automações de exemplo reais com seus prompts, a arquitetura e as salvaguardas que a mantêm confiável, tudo rodando localmente sem nuvem.',
     metaDescription:
-      'Automações domésticas com IA 2026: LLM local além do se-isto-então. Regras em linguagem natural, exemplos, prompts e salvaguardas.',
+      'Automações domésticas com IA 2026: LLM local além do se-isto-então. Regras em linguagem natural, exemplos, prompts, arquitetura e salvaguardas.',
     twitterDescription:
       'Um LLM local torna as automações domésticas conscientes do contexto: "se parecer que vai chover e eu estiver saindo, me lembre". Exemplos, prompts e salvaguardas.',
     readTime: '9 min de leitura',
@@ -1415,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'automações llm local',
     ],
     leadAnswerBlock:
-      '**Um LLM local deixa você escrever automações como objetivos em linguagem natural e raciocinar sobre o contexto — hora, presença e estados de sensores — em vez de cablear gatilhos rígidos.** Ele roda via Ollama e Home Assistant no seu próprio hardware, então a automação consciente do contexto não precisa de nuvem.',
+      '**Um LLM local deixa você escrever automações como objetivos em linguagem natural e raciocinar sobre o contexto — hora, presença e estados de sensores — em vez de cablear gatilhos rígidos.** Ele roda via Ollama e Home Assistant no seu próprio hardware, sem precisar de nuvem.',
     quickAnswerTop: {
       pt: {
         question: 'Como um LLM local melhora a automação doméstica?',
@@ -1426,9 +1391,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Raciocina sobre o contexto: hora, presença, sensores',
           'Roda localmente via Ollama + Home Assistant — sem nuvem',
           'Mantenha as regras críticas de segurança determinísticas, não guiadas pelo LLM',
-          'Melhor com um modelo pequeno e rápido com chamada de funções',
+          'Use um modelo com tools e teste',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1439,12 +1404,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Ação AI Task', anchor: 'ai-task' },
       { label: 'A arquitetura', anchor: 'architecture' },
       { label: 'Confiabilidade e salvaguardas', anchor: 'guardrails' },
+      { label: 'Fontes', anchor: 'sources' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Um LLM local transforma regras rígidas gatilho-ação em automações conscientes do contexto descritas em linguagem natural, rodando localmente via Ollama e Home Assistant.' },
       { type: 'plain-terms', content: 'Automações normais são exatas: se detectar movimento, acende a luz. Elas não conseguem ponderar "já está claro?" ou "tem alguém em casa?" a menos que você programe cada caso. Um LLM local consegue ler o contexto e um objetivo em linguagem natural e decidir, e roda no seu próprio hardware, então permanece privado.' },
     ],
+    schemaExtras: { inLanguage: 'pt-BR' },
     sections: {
       tldr: {
         id: 'tldr',
@@ -1457,6 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Rode-o localmente via Ollama + Home Assistant — sem nuvem, sem dados saindo de casa',
           'Mantenha as automações críticas de segurança (fechaduras, alarmes) como regras determinísticas',
           'Use um modelo pequeno com chamada de funções e restrinja o escopo para a confiabilidade',
+          'Uma tarefa de IA devolve dados à automação; sozinha, ela não controla dispositivos',
         ],
       },
       ruleLimits: {
@@ -1474,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-adds',
         title: 'O que um LLM acrescenta: contexto, intenção, linguagem',
         content:
-          '**Um LLM acrescenta três coisas que faltam às regras: entende a linguagem natural, infere a intenção e raciocina sobre vários sinais de contexto de uma vez.** Use-o onde a nuance importa; mantenha regras onde o determinismo importa.',
+          '**Um LLM acrescenta três coisas que faltam às regras: entende a linguagem natural, infere a intenção e raciocina sobre vários sinais de contexto de uma vez.** Use-o onde a nuance importa; mantenha regras onde o determinismo importa. Se um simples limite resolve, mantenha a regra comum.',
         columns: ['Aspecto', 'Baseado em regras', 'Guiado por LLM local'],
         rows: [
           { 'Aspecto': 'Tratamento de gatilhos', 'Baseado em regras': 'Ação fixa por gatilho', 'Guiado por LLM local': 'Pondera o contexto antes de agir' },
@@ -1487,13 +1455,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'examples',
         title: 'Automações de exemplo (com os prompts)',
         content:
-          '**Estes exemplos mostram onde uma automação guiada por LLM supera uma regra: cada um é um objetivo em linguagem natural que o modelo resolve frente ao contexto ao vivo.** Cableie-os como automações do Home Assistant que chamam o agente de conversa.',
+          '**Estes exemplos mostram onde uma automação com LLM supera uma regra: cada um é um objetivo em linguagem natural resolvido com o contexto do momento.** Se o resultado for uma mensagem ou uma decisão de sim ou não, use uma tarefa de IA (AI Task) e deixe a automação enviar ou agir; se o modelo precisar operar dispositivos, chame um agente de conversa com controle de dispositivos, por exemplo com a ação `conversation.process`.',
         numberedItems: [
           { title: 'Lembrete ao sair', whyItMatters: 'Prompt: "Se parecer que vai chover na próxima hora e eu estiver saindo, me lembre de levar um guarda-chuva." O modelo verifica a entidade do clima e a presença antes de notificar — uma regra precisaria de limiares explícitos.' },
           { title: 'Cena noturna adaptativa', whyItMatters: 'Prompt: "Quando a última pessoa chegar em casa após o pôr do sol, defina uma cena quente e de pouca luz, a menos que alguém já esteja dormindo." O modelo pondera presença, hora e estado de sono juntos.' },
           { title: 'Aviso de energia', whyItMatters: 'Prompt: "Se o aquecimento estiver ligado e uma janela estiver aberta há mais de cinco minutos, abaixe o aquecimento e me diga qual cômodo." O modelo combina dois estados de sensor e explica sua ação.' },
         ],
         items: [
+          'Cada exemplo precisa das entidades correspondentes: uma entidade de clima, presença, um sensor de sono ou de cama e contatos de janela. Comece com uma notificação e libere ações em dispositivos quando os resultados estiverem corretos.',
           'Forneça ao modelo os estados de entidade relevantes no prompt para que ele tenha o contexto sobre o qual raciocinar.',
           'Para a configuração de ponta a ponta, veja [rodar sua casa inteligente em um LLM local](/pt/smart-home/local-llm-smart-home-complete-guide).',
         ],
@@ -1507,7 +1476,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chame a partir de um gatilho:** defina `task_name` e `instructions`, guarde a resposta com `response_variable` e passe `generated_text.data` para uma notificação ou outra ação.',
           '**Peça campos estruturados:** um bloco `structure` define campos nomeados (seletores de texto ou número), de modo que as etapas seguintes leiam valores como `comfort_report.data.weather_description` em vez de analisar texto corrido.',
           '**Anexe contexto:** `attachments` pode enviar uma imagem de câmera (`media_content_id`, `media_content_type`); o exemplo oficial conta aves na imagem de um galinheiro e expõe o número como sensor.',
-          '**Confira o provedor:** sem o ID da entidade, a ação usa sua entidade AI Task preferida. Antes de depender dela, verifique se o seu provedor local oferece uma subentrada AI Task; imagens exigem um modelo com visão.',
+          '**Uma tarefa de IA não é um agente de conversa:** ela não usa ferramentas de IA, portanto não controla dispositivos. A automação lê o resultado e executa a ação.',
+          '**Configuração com Ollama:** escolha “Add AI task” na integração do Ollama e defina a entidade preferida em Configurações > Sistema > IA. Anexos de imagem exigem um modelo com visão.',
+          '**Pergunte com `ai_task.evaluate`:** o exemplo oficial da campainha procura um entregador em uma imagem da câmera e só age com probabilidade estimada de pelo menos 0,9. É uma estimativa, não uma garantia.',
         ],
       },
       architecture: {
@@ -1519,6 +1490,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A automação do Home Assistant fornece o gatilho e os estados atuais das entidades.',
           'O modelo local (via a [integração do Ollama](/pt/smart-home/home-assistant-ollama-integration)) raciocina e retorna ações.',
           'Apenas as entidades que você expõe ao Assist são acionáveis, o que limita o que o modelo pode fazer.',
+          'Gatilhos por frase e comandos tratados localmente podem responder antes do modelo; `conversation.process` chama o agente diretamente e ignora esses gatilhos.',
+          'Usa llama.cpp, vLLM ou LM Studio em vez do Ollama? O Home Assistant 2026.8 adicionou uma integração llama.cpp para servidores compatíveis com a OpenAI.',
         ],
       },
       guardrails: {
@@ -1531,7 +1504,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Restrinja o escopo:** exponha só as entidades que o modelo precisa e adicione um prompt de sistema que limite as ações.',
           '**Escolha o modelo pela latência:** veja [melhores modelos LLM locais para o controle da casa inteligente](/pt/smart-home/best-local-llm-models-smart-home).',
           '**Registre e revise:** confira os registros de conversa para confirmar que o modelo age como esperado antes de confiar nele sem supervisão.',
+          '**Fique de olho na janela de contexto:** a integração do Ollama vem com 8192 tokens e, com controle de dispositivos, as entidades expostas contam.',
+          '**Preveja o modelo fora do ar:** as regras básicas de luz, aquecimento e alarme devem continuar funcionando com o computador do modelo desligado.',
           '**Para padrões de agentes e fluxos de trabalho, veja** [agentes locais autônomos que realmente funcionam](/pt/power-local-llm/autonomous-local-agents-actually-work) (entre clusters).',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          '[Integração AI Task (em inglês)](https://www.home-assistant.io/integrations/ai_task/)',
+          '[Integração Ollama (em inglês)](https://www.home-assistant.io/integrations/ollama/)',
+          '[Integração llama.cpp (em inglês)](https://www.home-assistant.io/integrations/llama_cpp/)',
+          '[Building the AI-powered local smart home (em inglês)](https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant)',
         ],
       },
       faqSection: {
@@ -1540,8 +1525,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'As automações com LLM local são confiáveis o bastante para confiar nelas?', a: 'Para automações de conforto e comodidade, sim — quando você restringe o escopo e revisa o comportamento primeiro. Mantenha as automações críticas de segurança (fechaduras, alarmes, detectores de fumaça) como regras determinísticas em vez de roteá-las pelo modelo.' },
           { q: 'Um LLM substitui todas as minhas automações?', a: 'Não. Use regras determinísticas para gatilhos simples, sensíveis ao tempo ou críticos de segurança, e reserve o LLM para automações que precisam de contexto, nuance ou objetivos em linguagem natural. Os dois trabalham juntos.' },
-          { q: 'Qual modelo é melhor para automações com IA?', a: 'Um modelo pequeno, rápido e com chamada de funções mantém a latência da automação baixa enquanto emite ações de dispositivo de forma confiável. Veja o guia dos melhores modelos LLM locais para casa inteligente para escolhas ajustadas ao hardware.' },
-          { q: 'Quanta latência as automações com LLM acrescentam?', a: 'A latência depende do tamanho do modelo e do hardware. Um modelo pequeno em um mini PC com GPU ou NPU responde rápido o bastante para automações não instantâneas; evite rotear gatilhos críticos de latência pelo modelo.' },
+          { q: 'Qual modelo é melhor para automações com IA?', a: 'Um modelo com suporte a ferramentas (tools), exigência do Home Assistant para controlar dispositivos. A integração do Ollama usa por padrão o qwen3:4b-instruct; modelos menores erram mais, então teste com seus próprios comandos e suba de tamanho se necessário.' },
+          { q: 'Quanta latência as automações com LLM acrescentam?', a: 'Depende do tamanho do modelo, do hardware e de quantas entidades estão expostas. Um modelo que cabe inteiro na GPU responde mais rápido do que um que usa a memória do sistema. Meça no seu equipamento e mantenha gatilhos instantâneos fora do modelo.' },
+          { q: 'Quais automações vale a pena entregar a um LLM local?', a: 'Aquelas em que a redação ou o contexto importam: resumos, lembretes que combinam vários sinais ou a avaliação de uma imagem de câmera. O que um limite ou um horário expressa, como luz por movimento, continua sendo uma regra comum.' },
         ],
       },
       relatedReading: {
@@ -1558,39 +1544,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
       },
     },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: 'Automações Domésticas Mais Inteligentes com um LLM Local (2026)',
-      description: 'Automações domésticas com IA 2026: LLM local além do se-isto-então. Regras em linguagem natural, exemplos, prompts e salvaguardas.',
-      url: 'https://www.promptquorum.com/pt/smart-home/ai-automations-local-llm',
-      inLanguage: 'pt-BR',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
-      about: [{ '@type': 'Thing', name: 'Automação residencial' }, { '@type': 'Thing', name: 'LLM local' }, { '@type': 'Thing', name: 'Automação consciente do contexto' }],
-      'proficiencyLevel': 'Intermediate',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'pt-BR',
-      mainEntity: [
-        { '@type': 'Question', name: 'As automações com LLM local são confiáveis o bastante para confiar nelas?', acceptedAnswer: { '@type': 'Answer', text: 'Para automações de conforto e comodidade, sim — quando você restringe o escopo e revisa o comportamento primeiro. Mantenha as automações críticas de segurança como regras determinísticas.' } },
-        { '@type': 'Question', name: 'Um LLM substitui todas as minhas automações?', acceptedAnswer: { '@type': 'Answer', text: 'Não. Use regras determinísticas para gatilhos simples, sensíveis ao tempo ou críticos, e reserve o LLM para automações ricas em contexto e em linguagem natural.' } },
-        { '@type': 'Question', name: 'Qual modelo é melhor para automações com IA?', acceptedAnswer: { '@type': 'Answer', text: 'Um modelo pequeno, rápido e com chamada de funções mantém a latência baixa enquanto emite ações de dispositivo de forma confiável. Ajuste o modelo ao seu hardware.' } },
-        { '@type': 'Question', name: 'Quanta latência as automações com LLM acrescentam?', acceptedAnswer: { '@type': 'Answer', text: 'Depende do tamanho do modelo e do hardware. Um modelo pequeno em um mini PC com GPU ou NPU responde rápido o bastante para automações não instantâneas.' } },
-      ],
-    },
   },
 
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-19',
-    next_refresh_due: '2027-04-19',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI & LLMs in the Smart Home',
     heroImage: '/images/ai-automations-local-llm-overview-hero-zh.webp',
     title: '用本地 LLM 实现更聪明的家庭自动化（2026）',
@@ -1598,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '本地 LLM 让你用自然语言描述具备情境感知的家庭自动化——超越僵化的“如果-那么”规则。本指南讲解基于规则的自动化的局限、LLM 带来了什么、带提示词的真实示例自动化、架构，以及保持其可靠的护栏，全部在本地运行、无需云端。',
     metaDescription:
-      '用本地LLM构建情境感知家庭自动化（2026年）：自然语言规则替代僵硬触发条件，包含真实使用示例、提示词设计思路、系统架构说明和可靠性护栏，全程本地运行无需任何云端服务。',
+      '用本地LLM让家居自动化读懂情境：Home Assistant中AI Task与对话代理如何分工、附带提示词示例、整体架构以及保证可靠运行的安全护栏。',
     twitterDescription:
       '本地 LLM 让家庭自动化具备情境感知：“如果看起来要下雨而我要出门，就提醒我。”示例、提示词和护栏。',
     readTime: '阅读约9分钟',
@@ -1624,9 +1584,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '就情境进行推理：时间、在家情况、传感器',
           '经由 Ollama + Home Assistant 在本地运行——无云端',
           '把安全攸关的规则保持为确定性，而非交给 LLM',
-          '小而快的函数调用模型最为合适',
+          '选用支持工具调用的模型并实测',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1637,12 +1597,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'AI Task 操作', anchor: 'ai-task' },
       { label: '架构', anchor: 'architecture' },
       { label: '可靠性与护栏', anchor: 'guardrails' },
+      { label: '来源', anchor: 'sources' },
       { label: '常见问题', anchor: 'faq' },
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: '本地 LLM 把僵化的触发器-动作规则，变成用自然语言描述、具备情境感知的自动化，经由 Ollama 和 Home Assistant 在本地运行。' },
       { type: 'plain-terms', content: '普通自动化是精确的：检测到移动就开灯。除非你为每种情况编写脚本，否则它们无法权衡“是不是已经很亮了？”或“有人在家吗？”。本地 LLM 能读取情境和一个自然语言目标并做出判断——而且它在你自己的硬件上运行，因此保持私密。' },
     ],
+    schemaExtras: { inLanguage: 'zh' },
     sections: {
       tldr: {
         id: 'tldr',
@@ -1655,6 +1617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '经由 Ollama + Home Assistant 在本地运行——无云端，数据不出家门',
           '把安全攸关的自动化（门锁、报警）保持为确定性规则',
           '为可靠性使用小型函数调用模型并限制范围',
+          'AI Task只把数据返回给自动化，本身不能控制设备',
         ],
       },
       ruleLimits: {
@@ -1672,7 +1635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'llm-adds',
         title: 'LLM 带来了什么：情境、意图、语言',
         content:
-          '**LLM 带来规则所缺的三样东西：它理解自然语言、推断意图，并同时就多个情境信号进行推理。** 在细微差别重要之处用它；在确定性重要之处保留规则。',
+          '**LLM 带来规则所缺的三样东西：它理解自然语言、推断意图，并同时就多个情境信号进行推理。** 在细微差别重要之处用它；在确定性重要之处保留规则。能用简单阈值表达的事情，继续用普通规则即可。',
         columns: ['方面', '基于规则', '由本地 LLM 驱动'],
         rows: [
           { '方面': '触发处理', '基于规则': '每个触发器固定动作', '由本地 LLM 驱动': '行动前权衡情境' },
@@ -1685,13 +1648,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'examples',
         title: '示例自动化（附提示词）',
         content:
-          '**这些示例展示了由 LLM 驱动的自动化在哪里胜过规则：每一个都是模型对照实时情境去解决的自然语言目标。** 把它们连线为调用对话代理的 Home Assistant 自动化。',
+          '**下面的例子展示了LLM自动化优于固定规则的场景：每个例子都是用日常语言写下的目标，并结合当下情境判断。** 如果结果只是一条消息或一个是/否判断，请使用AI Task，由自动化负责发送或执行；如果要让模型自己操作设备，请调用开启了设备控制的对话代理，例如使用 `conversation.process` 动作。',
         numberedItems: [
           { title: '出门提醒', whyItMatters: '提示词：“如果接下来一小时看起来要下雨而我要出门，就提醒我带把伞。”模型在通知前会检查天气实体和在家情况——规则则需要明确的阈值。' },
           { title: '自适应夜间场景', whyItMatters: '提示词：“当最后一个人在日落后到家时，设置一个温暖、低亮度的场景，除非已经有人在睡。”模型把在家情况、时间和睡眠状态一并权衡。' },
           { title: '节能提示', whyItMatters: '提示词：“如果暖气开着且某扇窗已开超过五分钟，就调低暖气并告诉我是哪个房间。”模型结合两个传感器状态并解释其动作。' },
         ],
         items: [
+          '每个例子都需要对应的实体：天气实体、在家状态、睡眠或床垫传感器、窗户开合传感器。先从通知开始，结果可靠后再允许操作设备。',
           '在提示词中把相关的实体状态提供给模型，让它有可供推理的情境。',
           '端到端配置参见[用本地LLM运行你的智能家居](/zh/smart-home/local-llm-smart-home-complete-guide)。',
         ],
@@ -1705,7 +1669,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**从触发器调用：** 设置 `task_name` 和 `instructions`，用 `response_variable` 保存回答，再把 `generated_text.data` 传给通知或其他操作。',
           '**请求结构化字段：** `structure` 块用于定义命名字段（文本或数字选择器），后续步骤可直接读取 `comfort_report.data.weather_description` 这样的值，而无需解析整段文字。',
           '**附加上下文：** `attachments` 可以传入摄像头图像（`media_content_id`、`media_content_type`）；官方示例会统计鸡舍图像中的鸟数，并将该数字作为传感器公开。',
-          '**确认提供方：** 省略实体 ID 时，该操作会使用你首选的 AI Task 实体。依赖它之前，请确认你的本地提供方提供 AI Task 子条目；图像附件需要支持视觉的模型。',
+          '**AI Task不是对话代理：**它不使用AI工具，因此无法控制设备。由你的自动化读取结果并执行动作。',
+          '**在Ollama中设置：**在Ollama集成中选择“Add AI task”，再到 设置 > 系统 > AI 中指定首选的AI Task实体。图片附件需要支持视觉的模型。',
+          '**用 `ai_task.evaluate` 提问：**官方门铃示例检查摄像头画面中是否有快递员，仅当估计概率达到0.9及以上时才执行。该数值是估计，并非保证。',
         ],
       },
       architecture: {
@@ -1717,6 +1683,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Home Assistant 自动化提供触发器和当前的实体状态。',
           '本地模型（经由 [Ollama 集成](/zh/smart-home/home-assistant-ollama-integration)）进行推理并返回动作。',
           '只有你向 Assist 暴露的实体才可被操作，这限定了模型能做什么。',
+          '语句触发器和本地处理的指令可能先于模型作出回应；`conversation.process` 直接调用代理，不会运行语句触发器。',
+          '如果用llama.cpp、vLLM或LM Studio代替Ollama，Home Assistant 2026.8新增的llama.cpp集成支持OpenAI兼容服务器。',
         ],
       },
       guardrails: {
@@ -1729,7 +1697,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**限制范围：** 只暴露模型需要的实体，并加一段限制动作的系统提示词。',
           '**按延迟选模型：** 参见[智能家居控制的最佳本地 LLM 模型](/zh/smart-home/best-local-llm-models-smart-home)。',
           '**记录并复查：** 在无人值守地信任之前，查看对话日志确认模型按预期行事。',
+          '**留意上下文窗口：**Ollama集成默认8192个token，开启设备控制后，已公开的实体也占用其中。',
+          '**考虑模型离线的情况：**即使运行模型的电脑关机，照明、供暖和警报的基本规则也应照常工作。',
           '**关于代理模式与工作流，参见** [真正有效的自主本地代理](/zh/power-local-llm/autonomous-local-agents-actually-work)（跨集群）。',
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '来源',
+        items: [
+          '[AI Task 集成（英文）](https://www.home-assistant.io/integrations/ai_task/)',
+          '[Ollama 集成（英文）](https://www.home-assistant.io/integrations/ollama/)',
+          '[llama.cpp 集成（英文）](https://www.home-assistant.io/integrations/llama_cpp/)',
+          '[Building the AI-powered local smart home（英文）](https://www.home-assistant.io/blog/2025/09/11/ai-in-home-assistant)',
         ],
       },
       faqSection: {
@@ -1738,8 +1718,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '本地 LLM 的自动化可靠到值得信任吗？', a: '对于舒适和便利类自动化，是的——前提是你限制范围并先复查行为。把安全攸关的自动化（门锁、报警、烟雾探测器）保持为确定性规则，而不要交给模型路由。' },
           { q: 'LLM 会取代我所有的自动化吗？', a: '不会。对简单、时间敏感或安全攸关的触发器使用确定性规则，把需要情境、细微差别或自然语言目标的自动化留给 LLM。两者协同工作。' },
-          { q: 'AI 自动化用哪个模型最好？', a: '小而快、支持函数调用的模型能在可靠地输出设备动作的同时保持低自动化延迟。匹配硬件的选择参见智能家居最佳本地 LLM 模型指南。' },
-          { q: 'LLM 自动化会增加多少延迟？', a: '延迟取决于模型大小和硬件。带 GPU 或 NPU 的迷你 PC 上的小型模型，对非即时自动化响应足够快；不要把对延迟敏感的触发器交给模型路由。' },
+          { q: 'AI 自动化用哪个模型最好？', a: '支持工具调用(tools)的模型，这是Home Assistant控制设备的前提。Ollama集成默认使用qwen3:4b-instruct；模型越小出错越多，请用自己的指令测试，必要时换更大的模型。' },
+          { q: 'LLM 自动化会增加多少延迟？', a: '取决于模型大小、硬件和公开的实体数量。完全运行在GPU上的模型比部分占用系统内存的模型响应更快。请在自己的环境中实测，需要即时响应的触发器不要经过模型。' },
+          { q: '哪些自动化值得交给本地LLM？', a: '措辞或情境很重要的任务：摘要、综合多个信号的提醒、判断摄像头画面等。能用阈值或时间表表达的事情，例如人体感应开灯，继续用普通规则。' },
         ],
       },
       relatedReading: {
@@ -1755,32 +1736,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[减少家庭自动化中的LLM幻觉（2026年）](/zh/smart-home/reducing-llm-hallucinations-home-automation) — 防止模型编造设备状态',
         ],
       },
-    },
-    schema: {
-      '@context': 'https://schema.org',
-      '@type': 'TechArticle',
-      headline: '用本地 LLM 实现更聪明的家庭自动化（2026）',
-      description: '用本地LLM构建情境感知家庭自动化（2026年）：自然语言规则替代僵硬触发条件，包含真实使用示例、提示词设计思路、系统架构说明和可靠性护栏，全程本地运行无需任何云端服务。',
-      url: 'https://www.promptquorum.com/zh/smart-home/ai-automations-local-llm',
-      inLanguage: 'zh',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
-      publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-      datePublished: '2026-06-04',
-      dateModified: '2026-10-19',
-      about: [{ '@type': 'Thing', name: '家庭自动化' }, { '@type': 'Thing', name: '本地 LLM' }, { '@type': 'Thing', name: '情境感知自动化' }],
-      'proficiencyLevel': 'Intermediate',
-      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'zh',
-      mainEntity: [
-        { '@type': 'Question', name: '本地 LLM 的自动化可靠到值得信任吗？', acceptedAnswer: { '@type': 'Answer', text: '对于舒适和便利类自动化，是的——前提是你限制范围并先复查行为。把安全攸关的自动化保持为确定性规则。' } },
-        { '@type': 'Question', name: 'LLM 会取代我所有的自动化吗？', acceptedAnswer: { '@type': 'Answer', text: '不会。对简单、时间敏感或安全攸关的触发器使用确定性规则，把需要情境和自然语言目标的自动化留给 LLM。' } },
-        { '@type': 'Question', name: 'AI 自动化用哪个模型最好？', acceptedAnswer: { '@type': 'Answer', text: '小而快、支持函数调用的模型能在可靠输出设备动作的同时保持低延迟。按你的硬件匹配模型。' } },
-        { '@type': 'Question', name: 'LLM 自动化会增加多少延迟？', acceptedAnswer: { '@type': 'Answer', text: '取决于模型大小和硬件。带 GPU 或 NPU 的迷你 PC 上的小型模型，对非即时自动化响应足够快。' } },
-      ],
     },
   },
 }
