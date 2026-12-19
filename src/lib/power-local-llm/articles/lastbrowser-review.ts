@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama and a model are a separate installation; the browser does not bundle one.",
           "The features page lists built-in on-device inference as not yet released.",
-          "Free for personal use, education and research; commercial use in companies needs a paid licence, and no prices are published (website terms; a press report differs)."
+          "Free for personal use, education and research; commercial use in companies needs a paid licence, and no prices are published (maker's website; a press report differs)."
         ],
         "updatedDate": "2026-12"
       }
@@ -128,7 +128,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Maintenance: version 0.1.60 was released on 26 October 2026 and the repository was updated on 10 December 2026, so no stale-project warning applies; the project is young, with beta releases. An unsigned Windows beta candidate (0.1.62 RC2) followed on 20 November 2026.",
-          "Cost: free for personal use, education and research; commercial use needs a paid licence, and the sources publish no prices.",
+          "Cost: free for personal use, education and research. The maker's site requires a paid licence for commercial use (no prices published), while the repository carries GPL-3.0 and a press report says commercial use is free; ask the project first.",
           "Platforms: Windows 10 and 11 (64-bit) as the main target, Linux x64 as a preview, no macOS version.",
           "AI: bring your own provider credentials or use local Ollama models; the on-device model that would ship inside the browser is not yet released.",
           "Privacy: no account and no telemetry code according to the maker; selected tab content goes to the provider you pick."
@@ -178,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Price",
-            "How to get it": "Free for personal use, education and research; paid licence for commercial use"
+            "How to get it": "Personal use free; maker: paid for business (press differs)"
           },
           {
             "Option": "Website",
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Features Confirmed by the Sources",
         "content": [
-          "**Every item below comes from the maker's site, release notes or repository; none has been independently tested.**"
+          "**Every item below comes from the maker's site, release notes, repository or a press report quoting the maker; none has been independently tested.**"
         ],
         "items": [
           "**Sidekick sidebar.** An AI assistant built into the browser, with selectable personas and configurable AI providers or local Ollama models.",
@@ -264,10 +264,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Open source.** The source code is public on GitHub under GPL-3.0.",
           "**Frequent releases.** Versions 0.1.55 to 0.1.60 appeared between 12 and 26 October 2026.",
           "**Spaces and vertical tabs.** The maker says Spaces keep cookies, caches and logins apart, so work and private accounts can run side by side, next to a vertical tab sidebar.",
-          "**Built-in terminal.** A PowerShell or CMD terminal sits in the sidebar; according to the maker, commands Sidekick suggests need manual approval by default.",
+          "**Built-in terminal.** A PowerShell or CMD terminal sits in the sidebar; according to the maker's statements in [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), commands Sidekick suggests need manual approval by default.",
           "**Workflows, MCP and streaming.** The website lists 48 agentic workflows, connections to MCP servers and Widevine L3 playback for services such as Netflix and Spotify."
         ],
-        "note": "The features page says local inference built into the browser is not yet released and that downloading a model does not by itself mean usable inference; this is separate from using Ollama. The 0.1.60 release notes, however, say “Local AI is included again”, so treat inference built into the browser as unconfirmed."
+        "note": "The features page says local inference built into the browser is not yet released and that downloading a model does not by itself mean usable inference; this is separate from using Ollama. The 0.1.60 release notes, however, say, in German, that local AI is included again, so treat inference built into the browser as unconfirmed."
       },
       "privacy": {
         "id": "privacy",
@@ -300,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Performance and stability.** Speed, memory use, crashes and Sidekick answer quality with local models are untested.",
           "**Default page access.** The privacy policy says selected tab content is sent to the chosen provider; how much of a page Sidekick can read by default was not tested.",
           "**Linux.** The Linux build is a preview that first appeared in version 0.1.60; it was not run.",
-          "**Licence terms.** The source is GPL-3.0, while commercial use needs a paid licence; the sources we read do not explain how the two fit together, and no prices are published. A press report differs: IT Brief UK wrote on 3 November 2026 that it is free for private and commercial use under GPL-3.0.",
+          "**Licence terms.** The source is GPL-3.0, while the maker's site requires a paid licence for commercial use; the sources we read do not explain how the two fit together, and no prices are published. A press report differs: IT Brief UK wrote on 3 November 2026 that it is free for private and commercial use under GPL-3.0. The repository LICENSE file is plain GPL-3.0, which permits commercial use.",
           "**Operator details.** The imprint lists \"LastBrowser Project\" with a contact person and no street address, legal form or register number.",
           "**Browser security.** Update speed for Chromium security fixes and the effect of the early beta status were not assessed."
         ]
@@ -353,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Is LastBrowser free for commercial use?",
-            "a": "The sources disagree. The website, checked on 19 December 2026, says it is free for personal use, education and research and that commercial use in companies needs a paid licence, with no published prices. [IT Brief UK reported on 3 November 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) that it is free for private and commercial use under GPL-3.0, and quoted the founder saying a commercial licence had been considered first. Ask the project in writing before using it at work."
+            "a": "The sources disagree. The website, checked on 19 December 2026, says it is free for personal use, education and research and that commercial use in companies needs a paid licence, with no published prices. [IT Brief UK reported on 3 November 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) that it is free for private and commercial use under GPL-3.0, and quoted the founder saying a commercial licence had been considered first. The repository LICENSE file is plain GPL-3.0, which permits commercial use. The enterprise page points to contacting the project. Ask the project in writing before using it at work."
           },
           {
             "q": "Is LastBrowser's Sidekick the same as the macOS app Sidekick?",
@@ -519,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama und ein Modell sind eine separate Installation; der Browser bringt keines mit.",
           "Die Funktionsseite führt die eingebaute Inferenz auf dem Gerät als noch nicht veröffentlicht auf.",
-          "Kostenlos für private Nutzung, Ausbildung und Forschung; für die gewerbliche Nutzung in Unternehmen ist eine kostenpflichtige Lizenz nötig, und Preise sind nicht veröffentlicht (Bedingungen der Website; ein Pressebericht weicht ab)."
+          "Kostenlos für private Nutzung, Ausbildung und Forschung; für die gewerbliche Nutzung in Unternehmen ist eine kostenpflichtige Lizenz nötig, und Preise sind nicht veröffentlicht (Website des Herstellers; ein Pressebericht weicht ab)."
         ],
         "updatedDate": "2026-12"
       }
@@ -599,7 +599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Pflege: Version 0.1.60 erschien am 26. Oktober 2026 und das Repository wurde am 10. Dezember 2026 aktualisiert; eine Warnung vor veralteten Projekten entfällt, das Projekt ist jedoch jung und liefert Beta-Versionen. Am 20. November 2026 folgte ein unsignierter Windows-Beta-Kandidat (0.1.62 RC2).",
-          "Kosten: kostenlos für private Nutzung, Ausbildung und Forschung; die gewerbliche Nutzung braucht eine kostenpflichtige Lizenz, und die Quellen nennen keine Preise.",
+          "Kosten: kostenlos für private Nutzung, Ausbildung und Forschung. Die Website des Herstellers verlangt für die gewerbliche Nutzung eine kostenpflichtige Lizenz (keine Preise veröffentlicht), das Repository steht dagegen unter GPL-3.0, und laut einem Pressebericht ist die gewerbliche Nutzung kostenlos; fragen Sie zuerst beim Projekt nach.",
           "Plattformen: Windows 10 und 11 (64 Bit) als Hauptziel, Linux x64 als Vorschau, keine macOS-Version.",
           "KI: eigene Zugangsdaten eines Anbieters mitbringen oder lokale Ollama-Modelle nutzen; das Modell auf dem Gerät, das im Browser mitgeliefert würde, ist noch nicht veröffentlicht.",
           "Datenschutz: laut Hersteller kein Konto und kein Telemetrie-Code; ausgewählte Tab-Inhalte gehen an den Anbieter, den Sie wählen."
@@ -649,7 +649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Preis",
-            "Bezug": "Kostenlos für private Nutzung, Ausbildung und Forschung; kostenpflichtige Lizenz für die gewerbliche Nutzung"
+            "Bezug": "Privat frei; Hersteller: gewerblich zahlpflichtig (strittig)"
           },
           {
             "Option": "Website",
@@ -726,7 +726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Von den Quellen bestätigte Funktionen",
         "content": [
-          "**Alle folgenden Punkte stammen von der Website, den Release-Hinweisen oder dem Repository des Herstellers; keiner wurde unabhängig getestet.**"
+          "**Alle folgenden Punkte stammen von der Website, den Release-Hinweisen , dem Repository des Herstellers oder einem Pressebericht, der ihn zitiert; keiner wurde unabhängig getestet.**"
         ],
         "items": [
           "**Sidekick-Seitenleiste.** Ein in den Browser eingebauter KI-Assistent mit wählbaren Personas und konfigurierbaren KI-Anbietern oder lokalen Ollama-Modellen.",
@@ -735,10 +735,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Quelloffen.** Der Quellcode ist auf GitHub unter GPL-3.0 öffentlich.",
           "**Häufige Releases.** Die Versionen 0.1.55 bis 0.1.60 erschienen zwischen dem 12. und 26. Oktober 2026.",
           "**Spaces und vertikale Tabs.** Laut Hersteller trennen Spaces Cookies, Caches und Logins, sodass Arbeits- und Privatkonten nebeneinander laufen; dazu kommt eine vertikale Tab-Leiste.",
-          "**Eingebautes Terminal.** In der Seitenleiste läuft ein PowerShell- oder CMD-Terminal; von Sidekick vorgeschlagene Befehle müssen laut Hersteller standardmäßig von Hand freigegeben werden.",
+          "**Eingebautes Terminal.** In der Seitenleiste läuft ein PowerShell- oder CMD-Terminal; von Sidekick vorgeschlagene Befehle müssen laut Herstellerangaben gegenüber [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) standardmäßig von Hand freigegeben werden.",
           "**Workflows, MCP und Streaming.** Die Website nennt 48 agentische Workflows, Anbindungen an MCP-Server und Widevine-L3-Wiedergabe für Dienste wie Netflix und Spotify."
         ],
-        "note": "Die Funktionsseite sagt, dass die im Browser eingebaute lokale Inferenz noch nicht veröffentlicht ist und dass das Herunterladen eines Modells für sich genommen keine nutzbare Inferenz bedeutet; das ist von der Nutzung von Ollama getrennt. Die Release-Hinweise zu 0.1.60 sagen dagegen, die lokale KI sei wieder enthalten; die im Browser eingebaute Inferenz gilt deshalb als unbestätigt."
+        "note": "Die Funktionsseite sagt, dass die im Browser eingebaute lokale Inferenz noch nicht veröffentlicht ist und dass das Herunterladen eines Modells für sich genommen keine nutzbare Inferenz bedeutet; das ist von der Nutzung von Ollama getrennt. Die Release-Hinweise zu 0.1.60 sagen dagegen auf Deutsch, die lokale KI sei wieder enthalten; die im Browser eingebaute Inferenz gilt deshalb als unbestätigt."
       },
       "privacy": {
         "id": "privacy",
@@ -771,7 +771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Leistung und Stabilität.** Geschwindigkeit, Speicherverbrauch, Abstürze und die Qualität der Sidekick-Antworten mit lokalen Modellen sind ungetestet.",
           "**Standardzugriff auf Seiten.** Die Datenschutzerklärung sagt, dass ausgewählte Tab-Inhalte an den gewählten Anbieter gesendet werden; wie viel einer Seite Sidekick standardmäßig lesen kann, wurde nicht getestet.",
           "**Linux.** Der Linux-Build ist eine Vorschau, die erstmals in Version 0.1.60 erschien; er wurde nicht ausgeführt.",
-          "**Lizenzbedingungen.** Der Quellcode steht unter GPL-3.0, während die gewerbliche Nutzung eine kostenpflichtige Lizenz braucht; die von uns gelesenen Quellen erklären nicht, wie beides zusammenpasst, und Preise sind nicht veröffentlicht. Ein Pressebericht weicht ab: Laut IT Brief UK vom 3. November 2026 ist die App unter GPL-3.0 privat und gewerblich kostenlos.",
+          "**Lizenzbedingungen.** Der Quellcode steht unter GPL-3.0, während die Website des Herstellers für die gewerbliche Nutzung eine kostenpflichtige Lizenz verlangt; die von uns gelesenen Quellen erklären nicht, wie beides zusammenpasst, und Preise sind nicht veröffentlicht. Ein Pressebericht weicht ab: Laut IT Brief UK vom 3. November 2026 ist die App unter GPL-3.0 privat und gewerblich kostenlos. Die LICENSE-Datei im Repository ist die unveränderte GPL-3.0, die eine gewerbliche Nutzung erlaubt.",
           "**Angaben zum Betreiber.** Das Impressum nennt \"LastBrowser Project\" mit einer Kontaktperson, aber ohne Straßenadresse, Rechtsform oder Registernummer.",
           "**Browsersicherheit.** Die Geschwindigkeit von Chromium-Sicherheitsupdates und die Folgen des frühen Beta-Status wurden nicht bewertet."
         ]
@@ -824,7 +824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Ist LastBrowser für die gewerbliche Nutzung kostenlos?",
-            "a": "Die Quellen widersprechen sich. Die Website (geprüft am 19. Dezember 2026) nennt private Nutzung, Ausbildung und Forschung kostenlos und verlangt für die gewerbliche Nutzung in Unternehmen eine kostenpflichtige Lizenz ohne veröffentlichte Preise. [IT Brief UK berichtete am 3. November 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), die App sei unter GPL-3.0 privat und gewerblich kostenlos, und zitierte den Gründer, man habe zunächst eine kommerzielle Lizenz erwogen. Klären Sie das vor dem Einsatz im Betrieb schriftlich mit dem Projekt."
+            "a": "Die Quellen widersprechen sich. Die Website (geprüft am 19. Dezember 2026) nennt private Nutzung, Ausbildung und Forschung kostenlos und verlangt für die gewerbliche Nutzung in Unternehmen eine kostenpflichtige Lizenz ohne veröffentlichte Preise. [IT Brief UK berichtete am 3. November 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), die App sei unter GPL-3.0 privat und gewerblich kostenlos, und zitierte den Gründer, man habe zunächst eine kommerzielle Lizenz erwogen. Die LICENSE-Datei im Repository ist die unveränderte GPL-3.0, die eine gewerbliche Nutzung erlaubt. Die Enterprise-Seite verweist auf eine Kontaktaufnahme mit dem Projekt. Klären Sie das vor dem Einsatz im Betrieb schriftlich mit dem Projekt."
           },
           {
             "q": "Ist Sidekick von LastBrowser dasselbe wie die macOS-App Sidekick?",
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama y un modelo son una instalación aparte; el navegador no incluye ninguno.",
           "La página de funciones indica que la inferencia integrada en el dispositivo aún no se ha publicado.",
-          "Gratis para uso personal, educación e investigación; el uso comercial en empresas requiere una licencia de pago y no se publican precios (condiciones del sitio web; una noticia difiere)."
+          "Gratis para uso personal, educación e investigación; el uso comercial en empresas requiere una licencia de pago y no se publican precios (sitio web del creador; una noticia difiere)."
         ],
         "updatedDate": "2026-12"
       }
@@ -998,7 +998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Mantenimiento: la versión 0.1.60 se publicó el 26 de octubre de 2026 y el repositorio se actualizó el 10 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado; el proyecto es joven y publica versiones beta. El 20 de noviembre de 2026 apareció una beta candidata para Windows sin firmar (0.1.62 RC2).",
-          "Coste: gratis para uso personal, educación e investigación; el uso comercial requiere una licencia de pago y las fuentes no publican precios.",
+          "Coste: gratis para uso personal, educación e investigación. El sitio del creador exige una licencia de pago para el uso comercial (sin precios publicados), mientras que el repositorio lleva GPL-3.0 y una noticia dice que el uso comercial es gratis; consulta antes al proyecto.",
           "Plataformas: Windows 10 y 11 (64 bits) como objetivo principal, Linux x64 como versión preliminar, sin versión para macOS.",
           "IA: aporta las credenciales de tu propio proveedor o usa modelos locales de Ollama; el modelo en el dispositivo que se incluiría dentro del navegador aún no se ha publicado.",
           "Privacidad: sin cuenta y, según el creador, sin código de telemetría; el contenido seleccionado de una pestaña va al proveedor que elijas."
@@ -1048,7 +1048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Precio",
-            "Cómo conseguirlo": "Gratis para uso personal, educación e investigación; licencia de pago para uso comercial"
+            "Cómo conseguirlo": "Personal gratis; creador: empresas pagan (hay discrepancia)"
           },
           {
             "Opción": "Sitio web",
@@ -1125,7 +1125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Funciones confirmadas por las fuentes",
         "content": [
-          "**Todo lo que sigue procede del sitio, de las notas de versión o del repositorio del creador; nada se ha probado de forma independiente.**"
+          "**Todo lo que sigue procede del sitio, de las notas de versión , del repositorio del creador o de una noticia que lo cita; nada se ha probado de forma independiente.**"
         ],
         "items": [
           "**Barra lateral Sidekick.** Un asistente de IA integrado en el navegador, con personalidades seleccionables y proveedores de IA configurables o modelos locales de Ollama.",
@@ -1134,10 +1134,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Código abierto.** El código fuente es público en GitHub bajo GPL-3.0.",
           "**Versiones frecuentes.** Las versiones 0.1.55 a 0.1.60 aparecieron entre el 12 y el 26 de octubre de 2026.",
           "**Spaces y pestañas verticales.** Según el creador, los Spaces separan cookies, cachés e inicios de sesión para usar cuentas de trabajo y personales a la vez, junto a una barra de pestañas vertical.",
-          "**Terminal integrada.** La barra lateral incluye una terminal PowerShell o CMD; según el creador, las órdenes que sugiere Sidekick requieren por defecto aprobación manual.",
+          "**Terminal integrada.** La barra lateral incluye una terminal PowerShell o CMD; según las declaraciones del creador a [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), las órdenes que sugiere Sidekick requieren por defecto aprobación manual.",
           "**Flujos de trabajo, MCP y streaming.** El sitio enumera 48 flujos de trabajo agénticos, conexión con servidores MCP y reproducción Widevine L3 para servicios como Netflix y Spotify."
         ],
-        "note": "La página de funciones dice que la inferencia local integrada en el navegador aún no se ha publicado y que descargar un modelo no implica por sí solo una inferencia utilizable; esto es independiente de usar Ollama. Las notas de la versión 0.1.60 dicen en cambio que la IA local vuelve a estar incluida, así que la inferencia integrada en el navegador queda sin confirmar."
+        "note": "La página de funciones dice que la inferencia local integrada en el navegador aún no se ha publicado y que descargar un modelo no implica por sí solo una inferencia utilizable; esto es independiente de usar Ollama. Las notas de la versión 0.1.60 dicen en cambio, en alemán, que la IA local vuelve a estar incluida, así que la inferencia integrada en el navegador queda sin confirmar."
       },
       "privacy": {
         "id": "privacy",
@@ -1170,7 +1170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Rendimiento y estabilidad.** La velocidad, el uso de memoria, los fallos y la calidad de las respuestas de Sidekick con modelos locales no se han probado.",
           "**Acceso a la página por defecto.** La política de privacidad dice que el contenido seleccionado de una pestaña se envía al proveedor elegido; no se probó cuánto de una página puede leer Sidekick por defecto.",
           "**Linux.** La compilación para Linux es una versión preliminar que apareció por primera vez en la versión 0.1.60; no se ejecutó.",
-          "**Términos de la licencia.** El código fuente es GPL-3.0, mientras que el uso comercial requiere una licencia de pago; las fuentes que leímos no explican cómo encajan ambas cosas, y no se publican precios. Una noticia difiere: IT Brief UK escribió el 3 de noviembre de 2026 que es gratis para uso privado y comercial bajo GPL-3.0.",
+          "**Términos de la licencia.** El código fuente es GPL-3.0, mientras que el sitio del creador exige una licencia de pago para el uso comercial; las fuentes que leímos no explican cómo encajan ambas cosas, y no se publican precios. Una noticia difiere: IT Brief UK escribió el 3 de noviembre de 2026 que es gratis para uso privado y comercial bajo GPL-3.0. El archivo LICENSE del repositorio es la GPL-3.0 sin añadidos, que permite el uso comercial.",
           "**Datos del operador.** El aviso legal indica \"LastBrowser Project\" con una persona de contacto, sin dirección postal, forma jurídica ni número de registro.",
           "**Seguridad del navegador.** No se evaluaron la rapidez con la que se aplican las correcciones de seguridad de Chromium ni el efecto del estado beta temprano."
         ]
@@ -1223,7 +1223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿LastBrowser es gratis para uso comercial?",
-            "a": "Las fuentes se contradicen. El sitio web, consultado el 19 de diciembre de 2026, dice que es gratis para uso personal, educación e investigación y que el uso comercial en empresas requiere una licencia de pago, sin precios publicados. [IT Brief UK informó el 3 de noviembre de 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) de que es gratis para uso privado y comercial bajo GPL-3.0, y citó al fundador diciendo que antes se había planteado una licencia comercial. Pregunta por escrito al proyecto antes de usarlo en el trabajo."
+            "a": "Las fuentes se contradicen. El sitio web, consultado el 19 de diciembre de 2026, dice que es gratis para uso personal, educación e investigación y que el uso comercial en empresas requiere una licencia de pago, sin precios publicados. [IT Brief UK informó el 3 de noviembre de 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) de que es gratis para uso privado y comercial bajo GPL-3.0, y citó al fundador diciendo que antes se había planteado una licencia comercial. El archivo LICENSE del repositorio es la GPL-3.0 sin añadidos, que permite el uso comercial. La página para empresas remite a contactar con el proyecto. Pregunta por escrito al proyecto antes de usarlo en el trabajo."
           },
           {
             "q": "¿El Sidekick de LastBrowser es lo mismo que la app de macOS Sidekick?",
@@ -1317,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama et un modèle sont une installation distincte ; le navigateur n’en fournit pas.",
           "La page des fonctions indique que l’inférence intégrée sur l’appareil n’est pas encore disponible.",
-          "Gratuit pour un usage personnel, pédagogique et de recherche ; l’usage commercial en entreprise exige une licence payante, et aucun prix n’est publié (conditions du site ; un article de presse diverge)."
+          "Gratuit pour un usage personnel, pédagogique et de recherche ; l’usage commercial en entreprise exige une licence payante, et aucun prix n’est publié (site du créateur ; un article de presse diverge)."
         ],
         "updatedDate": "2026-12"
       }
@@ -1397,7 +1397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Maintenance : la version 0.1.60 est sortie le 26 octobre 2026 et le dépôt a été mis à jour le 10 décembre 2026, donc aucun avertissement de projet inactif ne s’applique ; le projet est jeune, avec des versions bêta. Une version bêta candidate Windows non signée (0.1.62 RC2) a suivi le 20 novembre 2026.",
-          "Coût : gratuit pour un usage personnel, pédagogique et de recherche ; l’usage commercial exige une licence payante, et les sources ne publient aucun prix.",
+          "Coût : gratuit pour un usage personnel, pédagogique et de recherche. Le site du créateur exige une licence payante pour l’usage commercial (aucun prix publié), tandis que le dépôt est sous GPL-3.0 et qu’un article de presse dit l’usage commercial gratuit ; interrogez d’abord le projet.",
           "Plateformes : Windows 10 et 11 (64 bits) comme cible principale, Linux x64 en aperçu, pas de version macOS.",
           "IA : apportez les identifiants de votre fournisseur ou utilisez des modèles Ollama locaux ; le modèle sur l’appareil qui serait livré dans le navigateur n’est pas encore disponible.",
           "Confidentialité : ni compte ni code de télémétrie selon le créateur ; le contenu des onglets sélectionnés part chez le fournisseur que vous choisissez."
@@ -1447,7 +1447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Prix",
-            "Comment l’obtenir": "Gratuit pour un usage personnel, pédagogique et de recherche ; licence payante pour l’usage commercial"
+            "Comment l’obtenir": "Perso gratuit ; créateur : pro payant (la presse diverge)"
           },
           {
             "Option": "Site web",
@@ -1524,7 +1524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Fonctions confirmées par les sources",
         "content": [
-          "**Chaque point ci-dessous vient du site, des notes de version ou du dépôt du créateur ; aucun n’a été testé de façon indépendante.**"
+          "**Chaque point ci-dessous vient du site, des notes de version , du dépôt du créateur ou d’un article de presse qui le cite ; aucun n’a été testé de façon indépendante.**"
         ],
         "items": [
           "**Barre latérale Sidekick.** Un assistant IA intégré au navigateur, avec des personas au choix et des fournisseurs d’IA configurables ou des modèles Ollama locaux.",
@@ -1533,10 +1533,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Open source.** Le code source est public sur GitHub sous licence GPL-3.0.",
           "**Versions fréquentes.** Les versions 0.1.55 à 0.1.60 sont apparues entre le 12 et le 26 octobre 2026.",
           "**Spaces et onglets verticaux.** Selon le créateur, les Spaces séparent cookies, caches et connexions pour utiliser côte à côte comptes professionnels et personnels, avec une barre d’onglets verticale.",
-          "**Terminal intégré.** La barre latérale contient un terminal PowerShell ou CMD ; selon le créateur, les commandes suggérées par Sidekick demandent par défaut une validation manuelle.",
+          "**Terminal intégré.** La barre latérale contient un terminal PowerShell ou CMD ; selon les propos du créateur rapportés par [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), les commandes suggérées par Sidekick demandent par défaut une validation manuelle.",
           "**Workflows, MCP et streaming.** Le site annonce 48 workflows agentiques, la connexion à des serveurs MCP et la lecture Widevine L3 pour des services comme Netflix et Spotify."
         ],
-        "note": "La page des fonctions indique que l’inférence locale intégrée au navigateur n’est pas encore disponible et que télécharger un modèle ne signifie pas à lui seul une inférence utilisable ; cela est distinct de l’utilisation d’Ollama. Les notes de la version 0.1.60 indiquent au contraire que l’IA locale est de nouveau incluse : l’inférence intégrée au navigateur reste donc non confirmée."
+        "note": "La page des fonctions indique que l’inférence locale intégrée au navigateur n’est pas encore disponible et que télécharger un modèle ne signifie pas à lui seul une inférence utilisable ; cela est distinct de l’utilisation d’Ollama. Les notes de la version 0.1.60 indiquent au contraire, en allemand, que l’IA locale est de nouveau incluse : l’inférence intégrée au navigateur reste donc non confirmée."
       },
       "privacy": {
         "id": "privacy",
@@ -1569,7 +1569,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Performances et stabilité.** La vitesse, l’utilisation de la mémoire, les plantages et la qualité des réponses de Sidekick avec des modèles locaux n’ont pas été testés.",
           "**Accès aux pages par défaut.** La politique de confidentialité indique que le contenu des onglets sélectionnés est envoyé au fournisseur choisi ; la part d’une page que Sidekick peut lire par défaut n’a pas été testée.",
           "**Linux.** La version Linux est un aperçu apparu avec la version 0.1.60 ; elle n’a pas été exécutée.",
-          "**Conditions de licence.** Le code source est sous GPL-3.0, alors que l’usage commercial exige une licence payante ; les sources que nous avons lues n’expliquent pas comment les deux s’articulent, et aucun prix n’est publié. Un article de presse diverge : IT Brief UK a écrit le 3 novembre 2026 que le logiciel est gratuit pour un usage privé et commercial sous GPL-3.0.",
+          "**Conditions de licence.** Le code source est sous GPL-3.0, alors que le site du créateur exige une licence payante pour l’usage commercial ; les sources que nous avons lues n’expliquent pas comment les deux s’articulent, et aucun prix n’est publié. Un article de presse diverge : IT Brief UK a écrit le 3 novembre 2026 que le logiciel est gratuit pour un usage privé et commercial sous GPL-3.0. Le fichier LICENSE du dépôt est la GPL-3.0 sans ajout, qui autorise l’usage commercial.",
           "**Informations sur l’exploitant.** Les mentions légales indiquent « LastBrowser Project » avec une personne de contact, sans adresse postale, forme juridique ni numéro de registre.",
           "**Sécurité du navigateur.** La rapidité des correctifs de sécurité de Chromium et l’effet du statut de bêta précoce n’ont pas été évalués."
         ]
@@ -1622,7 +1622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowser est-il gratuit pour un usage commercial ?",
-            "a": "Les sources se contredisent. Le site, consulté le 19 décembre 2026, indique la gratuité pour un usage personnel, pédagogique et de recherche et exige une licence payante pour l’usage commercial en entreprise, sans prix publié. [IT Brief UK a rapporté le 3 novembre 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) qu’il est gratuit pour un usage privé et commercial sous GPL-3.0, citant le fondateur selon qui une licence commerciale avait d’abord été envisagée. Demandez une réponse écrite au projet avant un usage professionnel."
+            "a": "Les sources se contredisent. Le site, consulté le 19 décembre 2026, indique la gratuité pour un usage personnel, pédagogique et de recherche et exige une licence payante pour l’usage commercial en entreprise, sans prix publié. [IT Brief UK a rapporté le 3 novembre 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) qu’il est gratuit pour un usage privé et commercial sous GPL-3.0, citant le fondateur selon qui une licence commerciale avait d’abord été envisagée. Le fichier LICENSE du dépôt est la GPL-3.0 sans ajout, qui autorise l’usage commercial. La page entreprise renvoie à une prise de contact avec le projet. Demandez une réponse écrite au projet avant un usage professionnel."
           },
           {
             "q": "Le Sidekick de LastBrowser est-il le même que l’appli macOS Sidekick ?",
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollamaとモデルは別途インストールが必要で、ブラウザには同梱されていません。",
           "機能ページでは、ブラウザ内蔵のオンデバイス推論は未公開と記載されています。",
-          "個人利用、教育、研究は無料。企業での商用利用は有料ライセンスが必要で、価格は公表されていません（公式サイトの条件。異なる報道もあります）。"
+          "個人利用、教育、研究は無料。企業での商用利用は有料ライセンスが必要で、価格は公表されていません（開発者のサイトの記載。異なる報道もあります）。"
         ],
         "updatedDate": "2026-12"
       }
@@ -1796,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "メンテナンス：バージョン0.1.60は2026年10月26日に公開され、リポジトリは2026年12月10日に更新されたため、更新停止の警告は付きません。ただしプロジェクトは新しく、ベータ版のリリースです。2026年11月20日には署名なしのWindows向けベータ候補（0.1.62 RC2）が出ています。",
-          "費用：個人利用、教育、研究は無料です。商用利用は有料ライセンスが必要で、情報源に価格は載っていません。",
+          "費用：個人利用、教育、研究は無料です。開発者のサイトは商用利用に有料ライセンスを求めています（価格は非公開）。一方、リポジトリはGPL-3.0で、商用利用は無料とする報道もあります。事前にプロジェクトに確認してください。",
           "対応環境：主な対象はWindows 10と11（64ビット）、Linux x64はプレビュー、macOS版はありません。",
           "AI：自分のプロバイダーの認証情報を使うか、ローカルのOllamaモデルを使います。ブラウザ内に収める予定のオンデバイスモデルは未公開です。",
           "プライバシー：開発者によると、アカウントもテレメトリのコードもありません。選択したタブの内容は、選んだプロバイダーに送られます。"
@@ -1846,7 +1846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "価格",
-            "入手方法": "個人利用、教育、研究は無料。商用利用は有料ライセンス"
+            "入手方法": "個人は無料／商用は開発者サイトで有料（異なる報道あり）"
           },
           {
             "項目": "公式サイト",
@@ -1923,7 +1923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "情報源で確認できた機能",
         "content": [
-          "**以下の項目はすべて、開発者のサイト、リリースノート、リポジトリに基づくもので、独立したテストは行っていません。**"
+          "**以下の項目はすべて、開発者のサイト、リリースノート、リポジトリ、または開発者の発言を引用した報道に基づくもので、独立したテストは行っていません。**"
         ],
         "items": [
           "**Sidekickサイドバー。**ブラウザに組み込まれたAIアシスタントで、ペルソナを選べ、AIプロバイダーまたはローカルのOllamaモデルを設定できます。",
@@ -1932,10 +1932,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**オープンソース。**ソースコードはGitHubでGPL-3.0のもと公開されています。",
           "**頻繁なリリース。**バージョン0.1.55から0.1.60までが、2026年10月12日から26日の間に出ています。",
           "**Spacesと縦型タブ。**開発者によると、SpacesはCookie、キャッシュ、ログインを分けるため、仕事用と個人用のアカウントを併用できます。縦型のタブサイドバーもあります。",
-          "**内蔵ターミナル。**サイドバーでPowerShellやCMDのターミナルが使えます。開発者によると、Sidekickが提案するコマンドは標準で手動の承認が必要です。",
+          "**内蔵ターミナル。**サイドバーでPowerShellやCMDのターミナルが使えます。[IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)が伝える開発者の説明によると、Sidekickが提案するコマンドは標準で手動の承認が必要です。",
           "**ワークフロー、MCP、動画配信。**公式サイトは48のエージェントワークフロー、MCPサーバーとの接続、NetflixやSpotifyなどに使うWidevine L3再生を挙げています。"
         ],
-        "note": "機能ページによると、ブラウザ内蔵のローカル推論は未公開で、モデルをダウンロードしただけでは使える推論にはなりません。これはOllamaを使う場合とは別の話です。一方で0.1.60のリリースノートには「ローカルAIが再び同梱された」とあるため、ブラウザ内蔵の推論は未確認として扱ってください。"
+        "note": "機能ページによると、ブラウザ内蔵のローカル推論は未公開で、モデルをダウンロードしただけでは使える推論にはなりません。これはOllamaを使う場合とは別の話です。一方で0.1.60のリリースノートにはドイツ語で、ローカルAIが再び同梱されたと書かれているため、ブラウザ内蔵の推論は未確認として扱ってください。"
       },
       "privacy": {
         "id": "privacy",
@@ -1968,7 +1968,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**性能と安定性。**速度、メモリ使用量、クラッシュ、ローカルモデルでのSidekickの回答品質は未検証です。",
           "**ページへの標準のアクセス範囲。**プライバシーポリシーでは、選択したタブの内容が選んだプロバイダーに送られるとされていますが、Sidekickが標準でページのどこまで読めるかは検証していません。",
           "**Linux。**Linux版はバージョン0.1.60で初めて登場したプレビューで、実行していません。",
-          "**ライセンス条件。**ソースはGPL-3.0ですが、商用利用には有料ライセンスが必要とされています。確認した情報源には両者がどう両立するのか説明がなく、価格も公表されていません。報道には異なる記述もあります。IT Brief UKは2026年11月3日、GPL-3.0のもとで個人利用も商用利用も無料と伝えました。",
+          "**ライセンス条件。**ソースはGPL-3.0ですが、開発者のサイトは商用利用に有料ライセンスを求めています。確認した情報源には両者がどう両立するのか説明がなく、価格も公表されていません。報道には異なる記述もあります。IT Brief UKは2026年11月3日、GPL-3.0のもとで個人利用も商用利用も無料と伝えました。リポジトリのLICENSEファイルは追加条項のないGPL-3.0で、商用利用を認めています。",
           "**運営者の情報。**運営者情報には「LastBrowser Project」と担当者の連絡先が記載されていますが、番地、法的形態、登記番号はありません。",
           "**ブラウザのセキュリティ。**Chromiumのセキュリティ修正の反映の速さと、初期のベータ段階であることの影響は評価していません。"
         ]
@@ -2021,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowserは商用利用でも無料ですか？",
-            "a": "情報源が一致していません。2026年12月19日に確認した公式サイトは、個人利用、教育、研究は無料で、企業の商用利用には有料ライセンスが必要（価格は非公開）としています。一方、[IT Brief UKは2026年11月3日](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)、GPL-3.0のもとで個人利用も商用利用も無料と報じ、当初は商用ライセンスを検討したという創業者の発言を引用しています。業務で使う前に、プロジェクトに書面で確認してください。"
+            "a": "情報源が一致していません。2026年12月19日に確認した公式サイトは、個人利用、教育、研究は無料で、企業の商用利用には有料ライセンスが必要（価格は非公開）としています。一方、[IT Brief UKは2026年11月3日](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)、GPL-3.0のもとで個人利用も商用利用も無料と報じ、当初は商用ライセンスを検討したという創業者の発言を引用しています。リポジトリのLICENSEファイルは追加条項のないGPL-3.0で、商用利用を認めています。企業向けページはプロジェクトへの問い合わせを案内しています。業務で使う前に、プロジェクトに書面で確認してください。"
           },
           {
             "q": "LastBrowserのSidekickは、macOSアプリのSidekickと同じものですか？",
@@ -2115,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "O Ollama e um modelo são uma instalação à parte; o navegador não inclui nenhum.",
           "A página de recursos lista a inferência embutida no próprio dispositivo como ainda não lançada.",
-          "Grátis para uso pessoal, educação e pesquisa; o uso comercial em empresas exige uma licença paga, e nenhum preço é publicado (termos do site; uma reportagem diverge)."
+          "Grátis para uso pessoal, educação e pesquisa; o uso comercial em empresas exige uma licença paga, e nenhum preço é publicado (site do criador; uma reportagem diverge)."
         ],
         "updatedDate": "2026-12"
       }
@@ -2195,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "Manutenção: a versão 0.1.60 foi lançada em 26 de outubro de 2026 e o repositório foi atualizado em 10 de dezembro de 2026, então não há aviso de projeto parado; o projeto é jovem, com versões beta. Em 20 de novembro de 2026 saiu uma versão candidata beta para Windows sem assinatura (0.1.62 RC2).",
-          "Custo: grátis para uso pessoal, educação e pesquisa; o uso comercial exige uma licença paga, e as fontes não publicam preços.",
+          "Custo: grátis para uso pessoal, educação e pesquisa. O site do criador exige licença paga para uso comercial (sem preços publicados), enquanto o repositório usa GPL-3.0 e uma reportagem diz que o uso comercial é grátis; consulte antes o projeto.",
           "Plataformas: Windows 10 e 11 (64 bits) como alvo principal, Linux x64 como prévia, sem versão para macOS.",
           "IA: traga as credenciais do seu provedor ou use modelos locais do Ollama; o modelo no próprio dispositivo que viria dentro do navegador ainda não foi lançado.",
           "Privacidade: sem conta e sem código de telemetria, segundo o criador; o conteúdo da aba selecionada vai para o provedor que você escolher."
@@ -2245,7 +2245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Preço",
-            "Como obter": "Grátis para uso pessoal, educação e pesquisa; licença paga para uso comercial"
+            "Como obter": "Pessoal grátis; criador: empresa paga (há divergência)"
           },
           {
             "Opção": "Site",
@@ -2322,7 +2322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "Recursos confirmados pelas fontes",
         "content": [
-          "**Todos os itens abaixo vêm do site, das notas de versão ou do repositório do criador; nenhum foi testado de forma independente.**"
+          "**Todos os itens abaixo vêm do site, das notas de versão , do repositório do criador ou de uma reportagem que o cita; nenhum foi testado de forma independente.**"
         ],
         "items": [
           "**Barra lateral Sidekick.** Um assistente de IA embutido no navegador, com personas selecionáveis e provedores de IA configuráveis ou modelos locais do Ollama.",
@@ -2331,10 +2331,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Código aberto.** O código-fonte é público no GitHub sob GPL-3.0.",
           "**Versões frequentes.** As versões 0.1.55 a 0.1.60 apareceram entre 12 e 26 de outubro de 2026.",
           "**Spaces e abas verticais.** Segundo o criador, os Spaces separam cookies, caches e logins para usar contas de trabalho e pessoais lado a lado, junto de uma barra de abas vertical.",
-          "**Terminal embutido.** A barra lateral tem um terminal PowerShell ou CMD; segundo o criador, comandos sugeridos pelo Sidekick exigem aprovação manual por padrão.",
+          "**Terminal embutido.** A barra lateral tem um terminal PowerShell ou CMD; segundo declarações do criador ao [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick), comandos sugeridos pelo Sidekick exigem aprovação manual por padrão.",
           "**Fluxos de trabalho, MCP e streaming.** O site lista 48 fluxos de trabalho agênticos, conexão com servidores MCP e reprodução Widevine L3 para serviços como Netflix e Spotify."
         ],
-        "note": "A página de recursos diz que a inferência local embutida no navegador ainda não foi lançada e que baixar um modelo não significa, por si só, ter uma inferência utilizável; isso é diferente de usar o Ollama. Já as notas da versão 0.1.60 dizem que a IA local voltou a ser incluída, então considere a inferência embutida no navegador não confirmada."
+        "note": "A página de recursos diz que a inferência local embutida no navegador ainda não foi lançada e que baixar um modelo não significa, por si só, ter uma inferência utilizável; isso é diferente de usar o Ollama. Já as notas da versão 0.1.60 dizem, em alemão, que a IA local voltou a ser incluída, então considere a inferência embutida no navegador não confirmada."
       },
       "privacy": {
         "id": "privacy",
@@ -2367,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Desempenho e estabilidade.** Velocidade, uso de memória, travamentos e qualidade das respostas do Sidekick com modelos locais não foram testados.",
           "**Acesso padrão às páginas.** A política de privacidade diz que o conteúdo da aba selecionada é enviado ao provedor escolhido; quanto de uma página o Sidekick consegue ler por padrão não foi testado.",
           "**Linux.** A versão para Linux é uma prévia que apareceu pela primeira vez na versão 0.1.60; ela não foi executada.",
-          "**Termos de licença.** O código-fonte é GPL-3.0, enquanto o uso comercial exige uma licença paga; as fontes que lemos não explicam como as duas coisas se encaixam, e nenhum preço é publicado. Uma reportagem diverge: o IT Brief UK escreveu em 3 de novembro de 2026 que ele é grátis para uso pessoal e comercial sob GPL-3.0.",
+          "**Termos de licença.** O código-fonte é GPL-3.0, enquanto o site do criador exige licença paga para uso comercial; as fontes que lemos não explicam como as duas coisas se encaixam, e nenhum preço é publicado. Uma reportagem diverge: o IT Brief UK escreveu em 3 de novembro de 2026 que ele é grátis para uso pessoal e comercial sob GPL-3.0. O arquivo LICENSE do repositório é a GPL-3.0 sem acréscimos, que permite o uso comercial.",
           "**Dados do operador.** O aviso legal lista \"LastBrowser Project\" com uma pessoa de contato e sem endereço, forma jurídica nem número de registro.",
           "**Segurança do navegador.** A rapidez das correções de segurança do Chromium e o efeito do status beta inicial não foram avaliados."
         ]
@@ -2420,7 +2420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O LastBrowser é grátis para uso comercial?",
-            "a": "As fontes se contradizem. O site, conferido em 19 de dezembro de 2026, diz que é grátis para uso pessoal, educação e pesquisa e que o uso comercial em empresas exige licença paga, sem preços publicados. O [IT Brief UK informou em 3 de novembro de 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) que é grátis para uso pessoal e comercial sob GPL-3.0 e citou o fundador dizendo que antes havia cogitado uma licença comercial. Peça uma resposta por escrito ao projeto antes de usar no trabalho."
+            "a": "As fontes se contradizem. O site, conferido em 19 de dezembro de 2026, diz que é grátis para uso pessoal, educação e pesquisa e que o uso comercial em empresas exige licença paga, sem preços publicados. O [IT Brief UK informou em 3 de novembro de 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) que é grátis para uso pessoal e comercial sob GPL-3.0 e citou o fundador dizendo que antes havia cogitado uma licença comercial. O arquivo LICENSE do repositório é a GPL-3.0 sem acréscimos, que permite o uso comercial. A página para empresas orienta entrar em contato com o projeto. Peça uma resposta por escrito ao projeto antes de usar no trabalho."
           },
           {
             "q": "O Sidekick do LastBrowser é o mesmo app Sidekick para macOS?",
@@ -2514,7 +2514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama والنموذج يُثبَّتان بشكل منفصل؛ فالمتصفح لا يضمّ أيًّا منهما.",
           "تذكر صفحة الميزات أن الاستدلال المدمج على الجهاز لم يصدر بعد.",
-          "مجاني للاستخدام الشخصي والتعليم والبحث؛ أما الاستخدام التجاري في الشركات فيتطلب ترخيصًا مدفوعًا، ولا تُنشر أسعار (شروط الموقع؛ ويختلف عنها خبر صحفي)."
+          "مجاني للاستخدام الشخصي والتعليم والبحث؛ أما الاستخدام التجاري في الشركات فيتطلب ترخيصًا مدفوعًا، ولا تُنشر أسعار (موقع المطوّر؛ ويختلف عنها خبر صحفي)."
         ],
         "updatedDate": "2026-12"
       }
@@ -2594,7 +2594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "الصيانة: صدر الإصدار 0.1.60 في 26 أكتوبر 2026 وحُدّث المستودع في 10 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف؛ والمشروع فتي ويصدر إصدارات تجريبية. ثم نُشر في 20 نوفمبر 2026 إصدار تجريبي مرشح لـ Windows غير موقّع (0.1.62 RC2).",
-          "التكلفة: مجاني للاستخدام الشخصي والتعليم والبحث؛ أما الاستخدام التجاري فيتطلب ترخيصًا مدفوعًا، ولا تنشر المصادر أسعارًا.",
+          "التكلفة: مجاني للاستخدام الشخصي والتعليم والبحث. يشترط موقع المطوّر ترخيصًا مدفوعًا للاستخدام التجاري (دون أسعار منشورة)، بينما يحمل المستودع ترخيص GPL-3.0 ويقول خبر صحفي إن الاستخدام التجاري مجاني؛ اسأل المشروع أولًا.",
           "المنصات: Windows 10 و11 (64 بت) هدف رئيسي، وLinux x64 معاينة تجريبية، ولا توجد نسخة macOS.",
           "الذكاء الاصطناعي: أحضر بيانات اعتماد مزوّدك أو استخدم نماذج Ollama المحلية؛ أما النموذج المدمج على الجهاز الذي سيأتي داخل المتصفح فلم يصدر بعد.",
           "الخصوصية: لا حساب ولا شيفرة قياس عن بُعد بحسب المطوّر؛ ويذهب محتوى علامة التبويب المحددة إلى المزوّد الذي تختاره."
@@ -2644,7 +2644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "السعر",
-            "مصدر الحصول عليه": "مجاني للاستخدام الشخصي والتعليم والبحث؛ وترخيص مدفوع للاستخدام التجاري"
+            "مصدر الحصول عليه": "شخصي مجاني؛ المطوّر: التجاري مدفوع (خبر يخالف)"
           },
           {
             "الخيار": "الموقع",
@@ -2721,7 +2721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "الميزات التي أكدتها المصادر",
         "content": [
-          "**كل بند أدناه مأخوذ من موقع المطوّر أو ملاحظات الإصدار أو المستودع؛ ولم يُختبر أي منها بشكل مستقل.**"
+          "**كل بند أدناه مأخوذ من موقع المطوّر أو ملاحظات الإصدار أو المستودع أو خبر صحفي ينقل كلامه؛ ولم يُختبر أي منها بشكل مستقل.**"
         ],
         "items": [
           "**شريط Sidekick الجانبي.** مساعد ذكاء اصطناعي مدمج في المتصفح، بشخصيات قابلة للاختيار ومزوّدي ذكاء اصطناعي قابلين للضبط أو نماذج Ollama محلية.",
@@ -2730,10 +2730,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**مفتوح المصدر.** الشيفرة المصدرية عامة على GitHub بترخيص GPL-3.0.",
           "**إصدارات متكررة.** ظهرت الإصدارات من 0.1.55 إلى 0.1.60 بين 12 و26 أكتوبر 2026.",
           "**المساحات Spaces وعلامات التبويب العمودية.** بحسب المطوّر، تفصل Spaces ملفات تعريف الارتباط والذاكرة المؤقتة وجلسات الدخول، فيمكن استخدام حسابات العمل والحسابات الشخصية معًا، مع شريط عمودي لعلامات التبويب.",
-          "**طرفية مدمجة.** يحتوي الشريط الجانبي على طرفية PowerShell أو CMD؛ وبحسب المطوّر تتطلب الأوامر التي يقترحها Sidekick موافقة يدوية افتراضيًا.",
+          "**طرفية مدمجة.** يحتوي الشريط الجانبي على طرفية PowerShell أو CMD؛ وبحسب إفادات المطوّر لموقع [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) تتطلب الأوامر التي يقترحها Sidekick موافقة يدوية افتراضيًا.",
           "**سير العمل وMCP والبث.** يذكر الموقع 48 سير عمل وكيليًا واتصالًا بخوادم MCP وتشغيل Widevine L3 لخدمات مثل Netflix وSpotify."
         ],
-        "note": "تقول صفحة الميزات إن الاستدلال المحلي المدمج في المتصفح لم يصدر بعد، وإن تنزيل نموذج لا يعني وحده وجود استدلال قابل للاستخدام؛ وهذا منفصل عن استخدام Ollama. أما ملاحظات الإصدار 0.1.60 فتقول إن الذكاء الاصطناعي المحلي أُعيد تضمينه، لذا يبقى الاستدلال المدمج في المتصفح غير مؤكد."
+        "note": "تقول صفحة الميزات إن الاستدلال المحلي المدمج في المتصفح لم يصدر بعد، وإن تنزيل نموذج لا يعني وحده وجود استدلال قابل للاستخدام؛ وهذا منفصل عن استخدام Ollama. أما ملاحظات الإصدار 0.1.60 فتقول، بالألمانية، إن الذكاء الاصطناعي المحلي أُعيد تضمينه، لذا يبقى الاستدلال المدمج في المتصفح غير مؤكد."
       },
       "privacy": {
         "id": "privacy",
@@ -2766,7 +2766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الأداء والاستقرار.** السرعة واستهلاك الذاكرة والأعطال وجودة إجابات Sidekick مع النماذج المحلية لم تُختبر.",
           "**الوصول الافتراضي إلى الصفحات.** تقول سياسة الخصوصية إن محتوى علامة التبويب المحددة يُرسل إلى المزوّد المختار؛ ولم يُختبر مقدار ما يستطيع Sidekick قراءته من الصفحة افتراضيًا.",
           "**Linux.** نسخة Linux معاينة ظهرت أول مرة في الإصدار 0.1.60؛ ولم تُشغَّل.",
-          "**شروط الترخيص.** الشيفرة المصدرية بترخيص GPL-3.0 بينما يتطلب الاستخدام التجاري ترخيصًا مدفوعًا؛ ولا تشرح المصادر التي قرأناها كيف يتوافق الأمران، ولا تُنشر أسعار. ويختلف خبر صحفي: كتب IT Brief UK في 3 نوفمبر 2026 أنه مجاني للاستخدام الخاص والتجاري بترخيص GPL-3.0.",
+          "**شروط الترخيص.** الشيفرة المصدرية بترخيص GPL-3.0 بينما يشترط موقع المطوّر ترخيصًا مدفوعًا للاستخدام التجاري؛ ولا تشرح المصادر التي قرأناها كيف يتوافق الأمران، ولا تُنشر أسعار. ويختلف خبر صحفي: كتب IT Brief UK في 3 نوفمبر 2026 أنه مجاني للاستخدام الخاص والتجاري بترخيص GPL-3.0. وملف LICENSE في المستودع هو GPL-3.0 دون إضافات، وهو يسمح بالاستخدام التجاري.",
           "**بيانات الجهة المشغّلة.** تذكر بيانات imprint «LastBrowser Project» مع شخص للتواصل، دون عنوان شارع أو شكل قانوني أو رقم سجل.",
           "**أمان المتصفح.** لم تُقيَّم سرعة وصول إصلاحات Chromium الأمنية ولا أثر حالة النسخة التجريبية المبكرة."
         ]
@@ -2819,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل LastBrowser مجاني للاستخدام التجاري؟",
-            "a": "المصادر متعارضة. يقول الموقع، الذي روجع في 19 ديسمبر 2026، إنه مجاني للاستخدام الشخصي والتعليم والبحث، وإن الاستخدام التجاري في الشركات يتطلب ترخيصًا مدفوعًا دون أسعار منشورة. بينما [ذكر IT Brief UK في 3 نوفمبر 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) أنه مجاني للاستخدام الخاص والتجاري بترخيص GPL-3.0، ونقل عن المؤسس أنه فكّر أولًا في ترخيص تجاري. اطلب من المشروع ردًا مكتوبًا قبل استخدامه في العمل."
+            "a": "المصادر متعارضة. يقول الموقع، الذي روجع في 19 ديسمبر 2026، إنه مجاني للاستخدام الشخصي والتعليم والبحث، وإن الاستخدام التجاري في الشركات يتطلب ترخيصًا مدفوعًا دون أسعار منشورة. بينما [ذكر IT Brief UK في 3 نوفمبر 2026](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) أنه مجاني للاستخدام الخاص والتجاري بترخيص GPL-3.0، ونقل عن المؤسس أنه فكّر أولًا في ترخيص تجاري. وملف LICENSE في المستودع هو GPL-3.0 دون إضافات، وهو يسمح بالاستخدام التجاري. وتوجّه صفحة الشركات إلى التواصل مع المشروع. اطلب من المشروع ردًا مكتوبًا قبل استخدامه في العمل."
           },
           {
             "q": "هل Sidekick في LastBrowser هو نفسه تطبيق Sidekick لـ macOS؟",
@@ -2913,7 +2913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama 和模型需要另行安装；浏览器本身不附带。",
           "功能页面将内置的设备端推理列为尚未发布。",
-          "个人使用、教育和研究免费；公司的商业使用需要付费许可，且没有公布价格（官网条款；另有报道说法不同）。"
+          "个人使用、教育和研究免费；公司的商业使用需要付费许可，且没有公布价格（开发者网站说法；另有报道说法不同）。"
         ],
         "updatedDate": "2026-12"
       }
@@ -2993,7 +2993,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "维护情况：0.1.60 版于 2026 年 10 月 26 日发布，代码仓库于 2026 年 12 月 10 日更新，因此不适用停更警告；项目还很年轻，发布的是测试版。2026 年 11 月 20 日又发布了未签名的 Windows 测试候选版（0.1.62 RC2）。",
-          "费用：个人使用、教育和研究免费；商业使用需要付费许可，资料没有公布价格。",
+          "费用：个人使用、教育和研究免费。开发者网站要求商业使用购买付费许可（未公布价格），而代码仓库采用 GPL-3.0，另有报道称商业使用免费；请先向项目方确认。",
           "平台：以 Windows 10 和 11（64 位）为主要目标，Linux x64 为预览版，没有 macOS 版本。",
           "AI：自带提供商凭据或使用本地 Ollama 模型；将内置在浏览器中的设备端模型尚未发布。",
           "隐私：据开发者所述，没有账号也没有遥测代码；所选标签页内容会发送给你选择的提供商。"
@@ -3043,7 +3043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "选项": "价格",
-            "获取方式": "个人使用、教育和研究免费；商业使用需付费许可"
+            "获取方式": "个人免费；开发者网站称商用需付费（报道不一）"
           },
           {
             "选项": "官方网站",
@@ -3120,7 +3120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "资料证实的功能",
         "content": [
-          "**以下每一项都来自开发者的网站、发布说明或代码仓库；均未经过独立测试。**"
+          "**以下每一项都来自开发者的网站、发布说明、代码仓库或引述开发者的媒体报道；均未经过独立测试。**"
         ],
         "items": [
           "**Sidekick 侧边栏。**内置于浏览器的 AI 助手，可选择人设，并可配置 AI 提供商或本地 Ollama 模型。",
@@ -3129,10 +3129,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**开源。**源代码以 GPL-3.0 许可在 GitHub 上公开。",
           "**发布频繁。**0.1.55 至 0.1.60 版本在 2026 年 10 月 12 日至 26 日之间陆续发布。",
           "**Spaces 与垂直标签页。**开发者称，Spaces 将 Cookie、缓存和登录会话分开，工作账号与个人账号可以并用；另有垂直标签栏。",
-          "**内置终端。**侧边栏提供 PowerShell 或 CMD 终端；据开发者称，Sidekick 建议的命令默认需要手动批准。",
+          "**内置终端。**侧边栏提供 PowerShell 或 CMD 终端；据开发者向 [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) 所述，Sidekick 建议的命令默认需要手动批准。",
           "**工作流、MCP 与流媒体。**网站列出 48 个智能体工作流、MCP 服务器连接，以及用于 Netflix、Spotify 等服务的 Widevine L3 播放。"
         ],
-        "note": "功能页面称，内置于浏览器的本地推理尚未发布，且下载模型本身并不等于可用的推理；这与使用 Ollama 是两回事。但 0.1.60 的发布说明称“本地 AI 重新包含在内”，因此浏览器内置推理应视为尚未证实。"
+        "note": "功能页面称，内置于浏览器的本地推理尚未发布，且下载模型本身并不等于可用的推理；这与使用 Ollama 是两回事。但 0.1.60 的发布说明用德语写明本地 AI 已重新包含在内，因此浏览器内置推理应视为尚未证实。"
       },
       "privacy": {
         "id": "privacy",
@@ -3165,7 +3165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**性能与稳定性。**速度、内存占用、崩溃情况以及 Sidekick 使用本地模型时的回答质量均未测试。",
           "**默认页面访问。**隐私政策称所选标签页内容会发送给所选提供商；Sidekick 默认能读取页面的多少内容未经测试。",
           "**Linux。**Linux 版本是预览版，首次出现在 0.1.60 版中；未运行过。",
-          "**许可条款。**源代码为 GPL-3.0，而商业使用需要付费许可；我们阅读的资料没有说明两者如何并存，也没有公布价格。有报道说法不同：IT Brief UK 于 2026 年 11 月 3 日称其依据 GPL-3.0 对个人和商业使用均免费。",
+          "**许可条款。**源代码为 GPL-3.0，而开发者网站要求商业使用购买付费许可；我们阅读的资料没有说明两者如何并存，也没有公布价格。有报道说法不同：IT Brief UK 于 2026 年 11 月 3 日称其依据 GPL-3.0 对个人和商业使用均免费。代码仓库中的 LICENSE 文件是未附加条款的 GPL-3.0，允许商业使用。",
           "**运营方信息。**公司信息页面列出“LastBrowser Project”及一名联系人，没有街道地址、法律形式或注册号。",
           "**浏览器安全。**Chromium 安全修复的跟进速度，以及早期测试版状态的影响，均未评估。"
         ]
@@ -3218,7 +3218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowser 商业使用免费吗？",
-            "a": "资料说法不一致。2026 年 12 月 19 日核查的官网称个人使用、教育和研究免费，公司的商业使用需要付费许可，且未公布价格。而 [IT Brief UK 于 2026 年 11 月 3 日报道](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)称其依据 GPL-3.0 对个人和商业使用均免费，并引述创始人说曾先考虑过商业许可。用于工作之前，请向项目方索取书面确认。"
+            "a": "资料说法不一致。2026 年 12 月 19 日核查的官网称个人使用、教育和研究免费，公司的商业使用需要付费许可，且未公布价格。而 [IT Brief UK 于 2026 年 11 月 3 日报道](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)称其依据 GPL-3.0 对个人和商业使用均免费，并引述创始人说曾先考虑过商业许可。代码仓库中的 LICENSE 文件是未附加条款的 GPL-3.0，允许商业使用。企业页面引导用户联系项目方。用于工作之前，请向项目方索取书面确认。"
           },
           {
             "q": "LastBrowser 的 Sidekick 与 macOS 应用 Sidekick 是同一个产品吗？",
@@ -3312,7 +3312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "bullets": [
           "Ollama와 모델은 별도로 설치해야 하며, 브라우저에는 포함되어 있지 않습니다.",
           "기능 페이지는 내장 온디바이스 추론을 아직 출시되지 않은 것으로 나열합니다.",
-          "개인 사용, 교육, 연구에는 무료이며, 기업의 상업적 사용에는 유료 라이선스가 필요하고 가격은 공개되어 있지 않습니다(웹사이트 조건 기준이며 다른 보도도 있습니다)."
+          "개인 사용, 교육, 연구에는 무료이며, 기업의 상업적 사용에는 유료 라이선스가 필요하고 가격은 공개되어 있지 않습니다(개발자 웹사이트 기준이며 다른 보도도 있습니다)."
         ],
         "updatedDate": "2026-12"
       }
@@ -3392,7 +3392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         "items": [
           "유지보수: 버전 0.1.60은 2026년 10월 26일에 출시되었고 저장소는 2026년 12월 10일에 업데이트되어 업데이트 중단 경고는 해당되지 않습니다. 프로젝트는 아직 어리며 베타 릴리스 단계입니다. 2026년 11월 20일에는 서명되지 않은 Windows 베타 후보(0.1.62 RC2)가 나왔습니다.",
-          "비용: 개인 사용, 교육, 연구에는 무료이며, 상업적 사용에는 유료 라이선스가 필요하고 출처는 가격을 공개하지 않습니다.",
+          "비용: 개인 사용, 교육, 연구에는 무료입니다. 개발자 웹사이트는 상업적 사용에 유료 라이선스를 요구하지만(가격 비공개), 저장소는 GPL-3.0이며 상업적 사용도 무료라는 보도가 있으므로 먼저 프로젝트에 확인하십시오.",
           "플랫폼: 주요 대상은 Windows 10 및 11(64비트), Linux x64는 미리보기이며 macOS 버전은 없습니다.",
           "AI: 직접 제공업체 자격 증명을 가져오거나 로컬 Ollama 모델을 쓸 수 있으며, 브라우저 안에 들어갈 온디바이스 모델은 아직 출시되지 않았습니다.",
           "개인정보: 개발자에 따르면 계정과 텔레메트리 코드가 없으며, 선택한 탭 내용은 고른 제공업체로 전송됩니다."
@@ -3442,7 +3442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "옵션": "가격",
-            "입수 방법": "개인 사용, 교육, 연구에는 무료, 상업적 사용에는 유료 라이선스"
+            "입수 방법": "개인 무료, 개발자 사이트는 상업용 유료(보도 상이)"
           },
           {
             "옵션": "웹사이트",
@@ -3519,7 +3519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "key-features",
         "title": "출처가 확인한 기능",
         "content": [
-          "**아래 항목은 모두 개발자의 사이트, 릴리스 노트, 저장소에서 가져온 것이며, 독립적으로 테스트하지 않았습니다.**"
+          "**아래 항목은 모두 개발자의 사이트, 릴리스 노트, 저장소 또는 개발자를 인용한 보도에서 가져온 것이며, 독립적으로 테스트하지 않았습니다.**"
         ],
         "items": [
           "**Sidekick 사이드바.** 브라우저에 내장된 AI 어시스턴트로, 선택 가능한 페르소나와 설정 가능한 AI 제공업체 또는 로컬 Ollama 모델을 지원합니다.",
@@ -3528,10 +3528,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**오픈소스.** 소스 코드는 GitHub에서 GPL-3.0으로 공개되어 있습니다.",
           "**잦은 릴리스.** 버전 0.1.55부터 0.1.60까지가 2026년 10월 12일부터 26일 사이에 나왔습니다.",
           "**Spaces와 세로 탭.** 개발자에 따르면 Spaces는 쿠키, 캐시, 로그인을 분리해 업무용과 개인용 계정을 함께 쓸 수 있으며, 세로 탭 사이드바도 있습니다.",
-          "**내장 터미널.** 사이드바에 PowerShell 또는 CMD 터미널이 있으며, 개발자에 따르면 Sidekick이 제안한 명령은 기본적으로 직접 승인해야 합니다.",
+          "**내장 터미널.** 사이드바에 PowerShell 또는 CMD 터미널이 있으며, [IT Brief UK](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick)에 전한 개발자의 설명에 따르면 Sidekick이 제안한 명령은 기본적으로 직접 승인해야 합니다.",
           "**워크플로, MCP, 스트리밍.** 웹사이트는 48개의 에이전트 워크플로, MCP 서버 연결, Netflix와 Spotify 같은 서비스용 Widevine L3 재생을 안내합니다."
         ],
-        "note": "기능 페이지는 브라우저에 내장된 로컬 추론이 아직 출시되지 않았으며 모델을 내려받는 것만으로 쓸 수 있는 추론이 되는 것은 아니라고 밝히는데, 이는 Ollama를 사용하는 것과는 별개입니다. 반면 0.1.60 릴리스 노트는 로컬 AI가 다시 포함되었다고 밝히므로, 브라우저 내장 추론은 확인되지 않은 것으로 보아야 합니다."
+        "note": "기능 페이지는 브라우저에 내장된 로컬 추론이 아직 출시되지 않았으며 모델을 내려받는 것만으로 쓸 수 있는 추론이 되는 것은 아니라고 밝히는데, 이는 Ollama를 사용하는 것과는 별개입니다. 반면 0.1.60 릴리스 노트는 독일어로 로컬 AI가 다시 포함되었다고 밝히므로, 브라우저 내장 추론은 확인되지 않은 것으로 보아야 합니다."
       },
       "privacy": {
         "id": "privacy",
@@ -3564,7 +3564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**성능과 안정성.** 속도, 메모리 사용량, 충돌, 로컬 모델을 쓴 Sidekick 답변 품질은 테스트하지 않았습니다.",
           "**기본 페이지 접근 범위.** 개인정보 처리방침은 선택한 탭 내용이 고른 제공업체로 전송된다고 밝히며, Sidekick이 기본적으로 페이지의 얼마만큼을 읽을 수 있는지는 테스트하지 않았습니다.",
           "**Linux.** Linux 빌드는 버전 0.1.60에서 처음 나온 미리보기이며 실행해 보지 않았습니다.",
-          "**라이선스 조건.** 소스는 GPL-3.0인 반면 상업적 사용에는 유료 라이선스가 필요한데, 우리가 읽은 출처는 이 둘이 어떻게 양립하는지 설명하지 않으며 가격도 공개되어 있지 않습니다. 보도 내용은 다릅니다. IT Brief UK는 2026년 11월 3일 GPL-3.0에 따라 개인과 상업적 사용 모두 무료라고 전했습니다.",
+          "**라이선스 조건.** 소스는 GPL-3.0인 반면 개발자 웹사이트는 상업적 사용에 유료 라이선스를 요구하는데, 우리가 읽은 출처는 이 둘이 어떻게 양립하는지 설명하지 않으며 가격도 공개되어 있지 않습니다. 보도 내용은 다릅니다. IT Brief UK는 2026년 11월 3일 GPL-3.0에 따라 개인과 상업적 사용 모두 무료라고 전했습니다. 저장소의 LICENSE 파일은 추가 조항이 없는 GPL-3.0으로, 상업적 사용을 허용합니다.",
           "**운영 주체 정보.** 사업자 정보(imprint)에는 \"LastBrowser Project\"와 담당자 연락처가 나열되어 있으며 도로명 주소, 법적 형태, 등록 번호는 없습니다.",
           "**브라우저 보안.** Chromium 보안 수정의 반영 속도와 초기 베타 상태의 영향은 평가하지 않았습니다."
         ]
@@ -3617,7 +3617,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "LastBrowser는 상업적 사용에도 무료입니까?",
-            "a": "출처가 서로 다릅니다. 2026년 12월 19일에 확인한 웹사이트는 개인 사용, 교육, 연구는 무료이고 기업의 상업적 사용에는 유료 라이선스가 필요하다고 하며 가격은 공개하지 않습니다. 반면 [IT Brief UK는 2026년 11월 3일](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) GPL-3.0에 따라 개인과 상업적 사용 모두 무료라고 보도하면서, 처음에는 상업용 라이선스를 검토했다는 창업자의 말을 인용했습니다. 업무에 쓰기 전에 프로젝트에 서면으로 확인하십시오."
+            "a": "출처가 서로 다릅니다. 2026년 12월 19일에 확인한 웹사이트는 개인 사용, 교육, 연구는 무료이고 기업의 상업적 사용에는 유료 라이선스가 필요하다고 하며 가격은 공개하지 않습니다. 반면 [IT Brief UK는 2026년 11월 3일](https://itbrief.co.uk/story/lastbrowser-launches-open-source-browser-with-sidekick) GPL-3.0에 따라 개인과 상업적 사용 모두 무료라고 보도하면서, 처음에는 상업용 라이선스를 검토했다는 창업자의 말을 인용했습니다. 저장소의 LICENSE 파일은 추가 조항이 없는 GPL-3.0으로, 상업적 사용을 허용합니다. 기업용 페이지는 프로젝트에 문의하도록 안내합니다. 업무에 쓰기 전에 프로젝트에 서면으로 확인하십시오."
           },
           {
             "q": "LastBrowser의 Sidekick은 macOS 앱 Sidekick과 같은 것입니까?",
