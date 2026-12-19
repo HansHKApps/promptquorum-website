@@ -1,6 +1,7 @@
 
 ## 2026-12-19 (vs origin/main)
 - @/lib/power-local-llm/app-facts
+- **TranscriptionSuite is a free GPL-3.0 app that turns speech into text on your own computer, with live mode, speaker labels, an audio notebook and an API.** Its README says audio never leaves your machine. This review of version 1.3.10 uses public sources, not hands-on testing.
 - Maturity: about ${st.en('transcriptionsuite')} GitHub stars and a single maintainer who calls the project vibe-coded.
 - [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB in v1.3.10, although the README says about 3-5 GB; no Docker)
 - [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB in v1.3.10; server runs elsewhere)
@@ -14,6 +15,7 @@
 - On the Docker platforms the [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) says the first server start downloads several GB and can take 10-20 minutes on reasonable hardware; later starts are fast. The download includes the speech model you choose.
 - Does it run on older NVIDIA graphics cards?
 - Yes, with a switch. The README says GTX 10-series, GTX 900-series and similar older cards need the CUDA Legacy image, chosen in the Server tab, because the default image supports RTX 20-series and newer.
+- **TranscriptionSuite ist eine kostenlose GPL-3.0-App, die Sprache auf Ihrem Rechner in Text wandelt, mit Live-Modus, Sprecherzuordnung, Audio-Notizbuch und API.** Laut README verlässt kein Audio das Gerät. Diese Rezension zu Version 1.3.10 nutzt öffentliche Quellen, keinen Praxistest.
 - Reife: rund ${st.de('transcriptionsuite')} GitHub-Sterne und ein einzelner Maintainer, der das Projekt als „vibe-codiert“ bezeichnet.
 - [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB in v1.3.10, obwohl das README rund 3–5 GB nennt; ohne Docker)
 - [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB in v1.3.10; der Server läuft anderswo)
@@ -27,6 +29,7 @@
 - Auf den Docker-Plattformen lädt der erste Serverstart laut [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) mehrere GB herunter und kann auf ordentlicher Hardware 10–20 Minuten dauern; spätere Starts sind schnell. Enthalten ist das Sprachmodell, das Sie wählen.
 - Läuft die App auf älteren NVIDIA-Grafikkarten?
 - Ja, mit einer Umstellung. Laut README brauchen die GTX-10-Serie, die GTX-900-Serie und ähnlich alte Karten das Image „CUDA Legacy“, wählbar im Reiter „Server“, weil das Standard-Image erst ab der RTX-20-Serie funktioniert.
+- **TranscriptionSuite est une application gratuite (GPL-3.0) qui transcrit la parole sur votre ordinateur, avec mode direct, étiquettes de locuteurs, carnet audio et API.** Selon le README, l’audio reste sur votre machine. Ce test de la version 1.3.10 repose sur des sources publiques, sans essai prat
 - Maturité : environ ${st.fr('transcriptionsuite')} étoiles GitHub et un seul mainteneur qui qualifie le projet de « vibe-codé ».
 - [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 Mo dans la v1.3.10, alors que le README indique environ 3 à 5 Go ; sans Docker)
 - [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 Mo dans la v1.3.10 ; le serveur tourne ailleurs)
@@ -64,6 +67,7 @@
 - 据[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)，它可从麦克风或系统音频录音。Live Mode不带说话人标注，因此请在Session标签页打开Speaker Diarization后录音或导入文件。若要同时录下自己和对方的声音，一篇[Qiita日文文章](https://qiita.com/itlegacy/items/3d06980e48e448069fc9)在Windows上用虚拟音频线把两路合在一起。录音前请征得参会者同意，并确认适用于你的录音规定。
 - 据[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)，在Docker平台上首次启动服务器会下载数GB内容，在配置合理的电脑上可能需要10-20分钟，之后启动很快。下载内容包含你所选的语音模型。
 - 可以，但需要切换。据README，GTX 10系列、GTX 900系列等旧显卡需要在Server标签页选择“CUDA Legacy”镜像，因为默认镜像支持的是RTX 20系列及更新型号。
+- **TranscriptionSuite es una app gratuita (GPL-3.0) que convierte la voz en texto en tu equipo, con modo en vivo, etiquetas de hablante, cuaderno de audio y API.** Según su README, el audio no sale de tu máquina. Esta reseña de la versión 1.3.10 usa fuentes públicas, sin prueba práctica.
 - Madurez: unas ${st.es('transcriptionsuite')} estrellas en GitHub y un único mantenedor que califica el proyecto de «vibe-codeado».
 - [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB en la v1.3.10, aunque el README indica unos 3-5 GB; sin Docker)
 - [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB en la v1.3.10; el servidor se ejecuta en otro sitio)
@@ -77,6 +81,7 @@
 - En las plataformas con Docker, el [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) dice que el primer arranque del servidor descarga varios GB y puede tardar 10-20 minutos en un equipo razonable; los siguientes son rápidos. Incluye el modelo de voz que elijas.
 - ¿Funciona con tarjetas gráficas NVIDIA antiguas?
 - Sí, cambiando un ajuste. Según el README, las GTX serie 10, serie 900 y similares necesitan la imagen «CUDA Legacy», que se elige en la pestaña Server, porque la imagen por defecto admite la serie RTX 20 y posteriores.
+- **O TranscriptionSuite é um app gratuito (GPL-3.0) que transforma fala em texto no seu computador, com modo ao vivo, rótulos de falante, caderno de áudio e API.** Segundo o README, o áudio não sai da máquina. Esta análise da versão 1.3.10 usa fontes públicas, sem teste prático.
 - Maturidade: cerca de ${st.pt('transcriptionsuite')} estrelas no GitHub e um único mantenedor que chama o projeto de «vibe-codado».
 - [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB na v1.3.10, embora o README cite cerca de 3-5 GB; sem Docker)
 - [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB na v1.3.10; o servidor roda em outro lugar)
@@ -90,6 +95,7 @@
 - Nas plataformas com Docker, o [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) diz que a primeira inicialização do servidor baixa vários GB e pode levar 10-20 minutos em um hardware razoável; as seguintes são rápidas. O download inclui o modelo de voz escolhido.
 - Funciona em placas de vídeo NVIDIA antigas?
 - Sim, com uma troca. Segundo o README, GTX série 10, série 900 e similares precisam da imagem «CUDA Legacy», escolhida na aba Server, porque a imagem padrão atende a série RTX 20 e mais novas.
+- **TranscriptionSuite تطبيق مجاني بترخيص GPL-3.0 يحوّل الكلام إلى نص على حاسوبك، مع وضع مباشر وتمييز المتحدثين ودفتر صوتي وAPI.** يقول README إن الصوت لا يغادر جهازك. تعتمد مراجعة الإصدار 1.3.10 على مصادر عامة دون اختبار عملي.
 - النضج: نحو ${st.ar('transcriptionsuite')} نجمة على GitHub ومشرف واحد يصف المشروع بأنه مكتوب بأسلوب «vibe coding».
 - [TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB في الإصدار 1.3.10 مع أن README يذكر نحو 3-5 GB؛ دون Docker)
 - [TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB في الإصدار 1.3.10؛ ويعمل الخادم في مكان آخر)
