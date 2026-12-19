@@ -7,8 +7,9 @@
 // (Apple Intelligence) with a lightweight fallback on other devices. The only network path is the OPTIONAL web search (off by default;
 // the query text goes to DuckDuckGo or Brave). The App Store description says "no cloud transmission / no external servers" and does not
 // mention web search; the README and the 6.0 release notes do.
-// No separate developer website exists (the listing links none; the repo "homepage" is the App Store page), so `url` is the App Store
-// listing and the repo is in storeLinks.github. The licence is recorded as "Not stated": source is public but has no LICENSE file.
+// The listing linked no developer website. 2026-12-19: the App Store listing returns 404 in all checked storefronts and the lookup API
+// returns no result (developer account still lists other apps; camoulabs.github.io does not list Compass). Marked `delisted`; `url` is now
+// the public repository. Last archived live listing: 2026-11-05. The licence is recorded as "Not stated": source is public but has no LICENSE file.
 // Not tested hands-on.
 
 import type { ToolRecord } from './types'
@@ -29,13 +30,13 @@ export const app: ToolRecord = {
   addedDate: '2026-10-26',
   status: 'listed',
   uses: ['chat', 'phone'],
-  url: 'apps.apple.com/us/app/compass-local-ai/id6760742955', // no separate official website; the App Store listing is the official channel
+  url: 'github.com/CamouLabs/Compass', // the App Store listing was not found on 2026-12-19; the repository is the remaining official channel
+  upstreamStatus: { state: 'delisted' }, // removal date unknown
   storeLinks: {
-    appStore: 'https://apps.apple.com/us/app/compass-local-ai/id6760742955',
     github: 'https://github.com/CamouLabs/Compass',
   },
-  installEffort: 'installer',
-  installEvidence: 'App Store listing id6760742955 (free download, iOS/iPadOS/macOS/visionOS 26.0+, v6.1 released 2026-08-20); the repo has no Releases and its only other path is an Xcode build, read 2026-10-26',
+  installEffort: 'terminal-setup',
+  installEvidence: 'App Store listing id6760742955 not found on 2026-12-19; the repo has no Releases, so the remaining path is an Xcode build (README: Xcode 16+, iOS 26), read 2026-12-19',
   tagline: {
     en: 'Free iPhone chat app that answers on the device with Apple Intelligence, reads screenshots with on-device OCR and has optional web search',
     de: 'Kostenlose iPhone-Chat-App, die auf dem Gerät mit Apple Intelligence antwortet, Screenshots per OCR liest und optional im Web sucht',
@@ -53,12 +54,12 @@ export const app: ToolRecord = {
   compare: { offline: true, modelDownloads: false },
   reviewSlug: 'compass-local-ai-review',
   pqReview: {
-    date: '2026-10-26',
+    date: '2026-12-19',
     version: '6.1',
-    versionSourceUrl: 'https://apps.apple.com/us/app/compass-local-ai/id6760742955',
+    versionSourceUrl: 'https://web.archive.org/web/20261105221825/https://apps.apple.com/us/app/compass-local-ai/id6760742955',
   },
-  verdict: 'Worth a look for iPhone owners with an Apple Intelligence device who want a minimal, free, on-device chat app with public source code, if they accept a one-person project that has no licence file and is untested here.',
-  lastVerifiedDate: '2026-10-26',
-  lastUpstreamUpdate: '2026-08-20', // App Store version 6.1 (iTunes lookup currentVersionReleaseDate 2026-08-20T06:04:14Z); 67 days before 2026-10-26, so no stale warning yet
-  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/compass-local-ai/id6760742955',
+  verdict: 'Not found in the App Store on 19 December 2026, so not an option for new installs; the public source code has no licence file and the app is untested here.',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-08-20', // App Store version 6.1; more than 90 days before 2026-12-19, so the stale warning is on
+  lastUpstreamUpdateSource: 'https://web.archive.org/web/20261105221825/https://apps.apple.com/us/app/compass-local-ai/id6760742955',
 }
