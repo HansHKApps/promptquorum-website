@@ -3,10 +3,11 @@
 // Sources read 2026-11-17: official website yovoice.leemysw.com (EN page, schema.org data, community page and community terms), GitHub repository leemysw/yovoice
 // (README, LICENSE = Apache-2.0, docs/models.md, docs/ai.md, docs/api.md, docs/cli.md, docs/architecture.md, CHANGELOG.md, GitHub API), Releases v0.8.0, and the maker's
 // personal site leemysw.com.
+// Re-checked 2026-12-19: release v0.10.0 (2026-12-01), README, LICENSE, docs, THIRD_PARTY_NOTICES, website, community terms (unchanged).
 // Notes:
 // - Written "yovoice" by the project and "YoVoice" in the directory request; the tile uses the project's own spelling in the review text and "YoVoice" as the display name.
-// - Repository created 2026-09-15 (GitHub API), so the project is about two months old. Stars: GitHub API 2234 on 2026-11-17.
-// - Version: latest release v0.8.0 published 2026-11-15 (GitHub API). Release assets seen: macOS arm64 .dmg and .zip, Windows x64 -setup.exe plus CUDA 12.4 and CUDA 13.3
+// - Repository created 2026-09-15 (GitHub API), so the project is about three months old. Stars: GitHub API 2597 on 2026-12-19.
+// - Version: latest release v0.10.0 published 2026-12-01 (GitHub API). Release assets seen: macOS arm64 .dmg and .zip, Windows x64 -setup.exe plus CUDA 12.4 and CUDA 13.3
 //   setup variants, Linux x64 .deb and .tar.gz, standalone CLI zips for the three OSes, SHA256SUMS.txt.
 // - License: Apache-2.0 for the app (LICENSE file + GitHub API). Model weights carry their own licenses; several are non-commercial (README "Supported Models" note).
 // - No privacy policy or imprint page exists on the website (/privacy, /terms and /imprint return 404 on 2026-11-17); only the community terms exist
@@ -17,7 +18,7 @@
 // - compare: languages left unset on purpose (the count depends on the model chosen; the app UI itself has 12 interface languages). streaming = the docs describe a
 //   "Listen while generating" option when the model and engine support streaming; cpuUsable = README says Linux runs on the CPU out of the box and the CLI supports a CPU backend.
 // - Platforms: macOS 14+ Apple Silicon only (no Intel build listed), Windows 10/11 x64, Linux x64. The Linux app does not self-update yet (README).
-// Last upstream update: 2026-11-17 (last commit; latest release 2026-11-15) → NOT stale (3-month rule).
+// Last upstream update: 2026-12-19 (last commit; latest release 2026-12-01) → NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
 
@@ -34,7 +35,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0',
   price: 'free', // no paid plan found; optional cloud AI providers are billed by those providers
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no minimum stated; requirements depend on the model chosen (docs/models.md lists file sizes)
-  stars: 2234, // GitHub API read 2026-11-17
+  stars: 2597, // GitHub API read 2026-12-19
   addedDate: '2026-11-17',
   status: 'listed',
   uses: ['audio', 'agent'],
@@ -44,7 +45,7 @@ export const app: ToolRecord = {
     web: 'https://yovoice.leemysw.com',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v0.8.0 (2026-11-15) checked 2026-11-17: yovoice-v0.8.0-macos-arm64.dmg and .zip, yovoice-v0.8.0-windows-x64-setup.exe (plus CUDA 12.4 and CUDA 13.3 setup variants), yovoice-v0.8.0-linux-x64.deb and .tar.gz; README install table and the official website point to the same packages. A standalone CLI zip per OS also exists.',
+  installEvidence: 'GitHub Releases v0.10.0 (2026-12-01) checked 2026-12-19: macOS arm64 .dmg and .zip, Windows x64 setup .exe (plus CUDA 12.4 and CUDA 13.3 setup variants), Linux x64 .deb and .tar.gz, SHA256SUMS.txt; README install table and the official website point to the same packages. A standalone CLI zip per OS also exists.',
   tagline: {
     en: 'Apache-2.0 desktop studio that generates speech, clones and designs voices, writes songs and scores with local models, and exposes a CLI, HTTP API and MCP server for AI agents',
     de: 'Desktop-Studio unter Apache-2.0, das Sprache erzeugt, Stimmen klont und gestaltet, mit lokalen Modellen Songs und Partituren schreibt und KI-Agenten eine CLI, eine HTTP-API und einen MCP-Server bietet',
@@ -60,14 +61,14 @@ export const app: ToolRecord = {
   mcpSupport: true, // yovoice serve / in-app local API / `yovoice mcp` expose an MCP server (docs/api.md, docs/cli.md)
   reviewSlug: 'yovoice-review',
   pqReview: {
-    date: '2026-11-17',
-    version: '0.8.0',
-    versionSourceUrl: 'https://github.com/leemysw/yovoice/releases/tag/v0.8.0',
+    date: '2026-12-19',
+    version: '0.10.0',
+    versionSourceUrl: 'https://github.com/leemysw/yovoice/releases/tag/v0.10.0',
   },
-  verdict: 'Best for people who want speech, voice cloning and AI music in one free local studio with a CLI and MCP server for agents, and who accept downloading large model files; limited by a two-month-old, single-maintainer project, no privacy policy page, several model weights that are non-commercial, an Apple-silicon-only Mac build, and quality, speed and privacy claims PromptQuorum could not test.',
+  verdict: 'Best for people who want speech, voice cloning and AI music in one free local studio with a CLI and MCP server for agents, and who accept downloading large model files; limited by a three-month-old, single-maintainer project, no privacy policy page, several model weights that are non-commercial, an Apple-silicon-only Mac build, and quality, speed and privacy claims PromptQuorum could not test.',
   hqCountry: 'SG',
   hqCountrySource: 'https://yovoice.leemysw.com/en/community/terms/', // governing law named as Singapore; maker's personal site also carries a Guangdong ICP filing, so the flag rests on the terms only
-  lastVerifiedDate: '2026-11-17',
-  lastUpstreamUpdate: '2026-11-17', // GitHub API: latest commit on main 2026-11-17T17:19Z; latest release v0.8.0 published 2026-11-15
-  lastUpstreamUpdateSource: 'https://github.com/leemysw/yovoice/commits/main (last commit 2026-11-17; latest release 2026-11-15)',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-19', // GitHub API: latest commit on main 2026-12-19; latest release v0.10.0 published 2026-12-01
+  lastUpstreamUpdateSource: 'https://github.com/leemysw/yovoice/commits/main (last commit 2026-12-19; latest release 2026-12-01)',
 }
