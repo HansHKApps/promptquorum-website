@@ -757,3 +757,15 @@ The "uncensored output is your responsibility" sentence was restored in all 9 lo
 All 9 locales: storage cell names encrypted synced copies; automatic sync with an account code (attributed to the privacy policy);
 sensitive-data advice now follows the policy; frontier models need Basic or higher, uncensored ones Pro or higher (FAQ and Pay As You Go cell);
 payment cell names Stripe; guest limits moved to the website source line. AR: client apps, not customers, publish code. DE/ES: a hash is no longer called encryption.
+
+## 2026-12-18 (vs origin/main)
+- Gibt es Obscurify.ai auf Deutsch?
+- Die Bedienoberfläche ist englisch. Laut dem deutschen Google-Play-Eintrag ist die Android-App auf Englisch, die KI-Modelle antworten aber auf Deutsch, wenn Sie auf Deutsch schreiben; auch die Weboberfläche ist englisch. PromptQuorum hat die Qualität deutscher Antworten nicht getestet, sie kann je na
+- Was gilt bei Obscurify.ai für die DSGVO?
+- Betreiber ist die US-Firma CryptoTalks LLC. Laut Datenschutzerklärung hat sie weder im EWR noch im Vereinigten Königreich eine Niederlassung. Soweit EU-Datenschutzrecht gilt, verarbeitet sie Daten nach eigener Angabe zur Vertragserfüllung und aufgrund berechtigter Interessen und nennt Rechte auf Aus
+- 通常の入金は追跡可。バウチャーはアカウントと非連結（Stripeはカードを把握）
+- Obscurify.aiは日本語に対応していますか。
+- 画面表示は英語です。日本語版のGoogle Playの掲載情報によると、Androidアプリの画面は英語ですが、日本語で話しかけるとAIモデルは日本語で答えます。ウェブ版の画面も英語です。PromptQuorumは日本語の回答品質を検証しておらず、品質は選ぶモデルによって変わる可能性があります。
+- 일반 충전은 추적 가능. 바우처는 계정과 미연결(Stripe는 카드 확인)
+- Obscurify.ai는 한국어를 지원하나요?
+- 화면 표시는 영어입니다. 한국어 Google Play 등록 정보에 따르면 Android 앱 화면은 영어이지만, 한국어로 쓰면 AI 모델이 한국어로 답합니다. 웹 화면도 영어입니다. PromptQuorum은 한국어 답변 품질을 테스트하지 않았으며, 품질은 선택한 모델에 따라 다를 수 있습니다.
