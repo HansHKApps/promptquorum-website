@@ -1,0 +1,1394 @@
+
+## 2026-12-19 (vs origin/main)
+- Run a WeChat assistant on a local LLM: Tencent\'s official ClawBot with Ollama, or the archived WeChatFerry hook. Setup, account risks, hardware prices.
+- **Yes. Ollama and Qwen3 can run a WeChat assistant on your own PC, with no cloud LLM API.** Use Tencent\'s official ClawBot plugin (one-to-one chats) or the older WeChatFerry hook on Windows, which is archived and carries more account risk.
+- Use WeChatFerry (Windows-only) to hook into the WeChat PC client, connect it to Ollama over its local HTTP API, and route incoming messages to a Qwen3 model. Total setup time is roughly 30–60 minutes for someone comfortable with Python. The hardware decision matters more than the software: a budget 
+- WeChatFerry: a Windows hook library for WeChat. Its repository is archived (last update July 10, 2026); the last GitHub release pairs with WeChat client 3.9.12.51
+- $479 barebones / $1,039 with 32GB + 1TB
+- Two routes work with a local model: Tencent\'s official ClawBot plugin with OpenClaw and Ollama (one-to-one chats), or WeChatFerry + Ollama + Qwen3 on Windows, whose repository is now archived
+- Buy hardware for the job you actually want: a budget N150 box (GMKtec G3 Plus, $329.99 with 16 GB, checked December 19, 2026) is enough for a light Qwen3 4B assistant
+- For an always-on local AI server that can grow past a simple bot, the Minisforum UM890 Pro ($1,039 with 32 GB and 1 TB, checked December 19, 2026) is the better spend: about 3x the price, a different class of headroom
+- **Skip building this at all if:** you need this to run on macOS/Linux natively (WeChatFerry is Windows-only; the official ClawBot route below does not use it), you\'re not comfortable accepting some account risk from an unofficial integration, or you need message volume higher than personal-assistan
+- WeChatFerry is no longer maintained: its [GitHub repository](https://github.com/lich0821/WeChatFerry) is archived (read-only), with the last update on July 10, 2026, more than three months ago. A user [reported](https://github.com/Hello-Mr-Crab/pywechat/issues/112) in October 2025 that WeChat 3.9.12
+- The official route: WeChat ClawBot with a local model
+- **Tencent launched an official ClawBot plugin for personal WeChat on March 22, 2026** ([IT之家 report, in Chinese](https://www.ithome.com/0/931/431.htm)). Its [openclaw-weixin plugin](https://github.com/Tencent/openclaw-weixin) connects WeChat to OpenClaw, and OpenClaw can use a model served by [Ollam
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **One-to-one chats only:** the [OpenClaw WeChat page](https://docs.openclaw.ai/channels/wechat) advertises direct chats, not group chats.
+- **Lock down who can message it:** the same page warns that plugin 2.4.8 does not register OpenClaw\'s pairing adapter, so the pairing commands cannot control who sends direct messages. Check this for your version and test from a second account.
+- **Memory:** [Ollama recommends at least 64k tokens of context](https://docs.ollama.com/integrations/openclaw) for OpenClaw with local models, which needs far more memory than plain chat. Test this before relying on a 16 GB machine.
+- **Ollama URL:** use the native address without `/v1`; [OpenClaw warns](https://docs.openclaw.ai/providers/ollama) that the OpenAI-compatible path breaks tool calling.
+- **Alternative agent:** [CowAgent](https://docs.cowagent.ai/channels/weixin) also connects through the official WeChat channel (WeChat 8.0.69 or later, one-to-one). It can send proactive messages only within 24 hours of your last message, and it supports local Ollama models.
+- An official channel is not a guarantee against restrictions, and messages still pass through Tencent. According to [PANews\' summary of the ClawBot terms (in Chinese)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a), Tencent provides the message channel, runs security che
+- **The Minisforum UM890 Pro is the right fit specifically if this project is going to grow past a small experiment.** It pairs an AMD Ryzen 9 8945HS (8 cores/16 threads) with Radeon 780M graphics, two DDR5 SO-DIMM slots supporting up to 96 GB, two PCIe 4.0 M.2 SSD slots, and dual 2.5GbE networking. C
+- **If the WeChat assistant is genuinely the only serious workload, an N150 mini PC is much cheaper and still gets the job done.** Two real options: the GMKtec G3 Plus ($329.99 with 16 GB and 512 GB on GMKtec\'s US store, €329.99 on the [EU store](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-i
+- Hardware and software needed before starting:\n\n- **Windows 10/11** (WeChatFerry requirement — this architecture is fundamentally Windows-based)\n- **WeChat PC client**, for the WeChatFerry route only: the last GitHub release (v39.5.2) pairs with WeChat 3.9.12.51, and the archived repository will n
+- The minimal working bot code uses WeChatFerry to receive messages and Ollama\'s HTTP API to generate responses, with basic multi-turn memory and a trigger keyword so the bot does not answer every message:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAM
+- **WeChat client version dependency:** WeChatFerry works only with specific WeChat PC client versions (3.9.12.51 for the last GitHub release, v39.5.2). The repository is archived, so do not expect support for newer clients.
+- **What the terms say:** the [Weixin software license for mainland China accounts](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) bans logging in or automating through software or plugins Tencent has not authorized (clause 8.2.1.6) and allows warnings, feature limits o
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Report on the official ClawBot launch, in Chinese.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Tencent\'s MIT-licensed plugin, requirements and install commands.
+- https://docs.openclaw.ai/channels/wechat
+- Direct-chat scope and the access-control warning.
+- https://docs.ollama.com/integrations/openclaw
+- Setup with Ollama and the context recommendation.
+- https://docs.openclaw.ai/providers/ollama
+- Native Ollama URL and tool calling.
+- https://docs.cowagent.ai/channels/weixin
+- WeChat channel, 24-hour proactive window, supported clients.
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Secondary summary of the ClawBot terms, in Chinese.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Tencent\'s license for mainland China accounts, in Chinese.
+- https://www.wechat.com/en/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Rules on bots and third-party software for international accounts.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- Repository status (archived).
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Last GitHub release and paired WeChat version.
+- https://pypi.org/project/wcferry/
+- Python package and latest version.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- User report about the old client being refused login.
+- Minisforum Store: UM890 Pro
+- US prices, checked December 19, 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- EU prices, checked December 19, 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- EU price of the G3 Plus, checked December 19, 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- US price of the EQ14, checked December 19, 2026.
+- https://ollama.com/library/qwen3/tags
+- Not natively. WeChatFerry requires Windows and hooks into the WeChat Windows PC client via DLL injection. macOS users can run Windows in a virtual machine (Parallels or VMware Fusion) to use this setup, at the cost of added complexity. The official ClawBot route runs through OpenClaw instead, which 
+- WeChat\'s Terms of Service prohibit automated bots. Accounts detected using automation tools risk temporary suspension or a permanent ban. Use this only for personal productivity at low message volumes — the account risk is real, and this is not an officially sanctioned integration. Tencent\\\'s lic
+- Qwen3 8B is the best balance of quality and speed for Chinese-language WeChat responses for most users — strong Chinese comprehension, and the roughly 5.2 GB (Q4) model fits in 8 GB of VRAM or runs at an acceptable pace on 16 GB of CPU RAM.
+- Yes. WeChatFerry exposes group messages with a room ID. Filter which groups the bot responds in via `msg.roomid`, and require an explicit trigger keyword (e.g. "@ai") so the bot doesn\'t reply to every message in a group. The official ClawBot plugin advertises one-to-one chats only.
+- For a light Qwen3 4B assistant, any modern 16 GB Windows PC is enough — a budget N150 mini PC like the GMKtec G3 Plus ($329.99 with 16 GB, checked December 19, 2026) covers this. For Qwen3 8B to feel responsive and for 24/7 always-on operation, 32 GB RAM and a Ryzen-class CPU is the better spend — t
+- No. WeChatFerry is an unofficial automation/integration approach, not an official WeChat bot API. Use it cautiously, keep message volume low and personal, and understand the account risk that comes with any unofficial automation tool. Tencent\\\'s official option is the ClawBot plugin, described abo
+- Can I connect WeChat to a local model without WeChatFerry?
+- Yes, where Tencent\\\'s ClawBot plugin is available on your account. It connects WeChat to OpenClaw, which can run a model in Ollama on your own computer. It covers one-to-one chats, and messages still pass through Tencent\\\'s servers.
+- Not natively. WeChatFerry requires Windows and hooks into the WeChat Windows PC client via DLL injection. macOS users can run Windows in a virtual machine (Parallels or VMware Fusion) to use this setup, at the cost of added complexity. The official ClawBot route runs through OpenClaw instead, which 
+- WeChat\'s Terms of Service prohibit automated bots. Accounts detected using automation tools risk temporary suspension or a permanent ban. Use this only for personal productivity at low message volumes — the account risk is real, and this is not an officially sanctioned integration. Tencent\\\'s lic
+- Qwen3 8B is the best balance of quality and speed for Chinese-language WeChat responses for most users — strong Chinese comprehension, and the roughly 5.2 GB (Q4) model fits in 8 GB of VRAM or runs at an acceptable pace on 16 GB of CPU RAM.
+- Yes. WeChatFerry exposes group messages with a room ID. Filter which groups the bot responds in via `msg.roomid`, and require an explicit trigger keyword (e.g. "@ai") so the bot doesn\'t reply to every message in a group. The official ClawBot plugin advertises one-to-one chats only.
+- For a light Qwen3 4B assistant, any modern 16 GB Windows PC is enough — a budget N150 mini PC like the GMKtec G3 Plus ($329.99 with 16 GB, checked December 19, 2026) covers this. For Qwen3 8B to feel responsive and for 24/7 always-on operation, 32 GB RAM and a Ryzen-class CPU is the better spend — t
+- No. WeChatFerry is an unofficial automation/integration approach, not an official WeChat bot API. Use it cautiously, keep message volume low and personal, and understand the account risk that comes with any unofficial automation tool. Tencent\\\'s official option is the ClawBot plugin, described abo
+- Can I connect WeChat to a local model without WeChatFerry?
+- Yes, where Tencent\\\'s ClawBot plugin is available on your account. It connects WeChat to OpenClaw, which can run a model in Ollama on your own computer. It covers one-to-one chats, and messages still pass through Tencent\\\'s servers.
+- Run a WeChat assistant on a local LLM: Tencent\'s official ClawBot with Ollama, or the archived WeChatFerry hook. Setup, account risks, hardware prices.
+- WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise.
+- **Ja. Mit Ollama und Qwen3 läuft ein WeChat-Assistent auf Ihrem eigenen PC, ohne Cloud-LLM-API.** Nutzen Sie Tencents offizielles ClawBot-Plugin (Einzelchats) oder unter Windows das ältere WeChatFerry, dessen Repository archiviert ist und das mehr Kontorisiko birgt.
+- WeChatFerry (nur Windows) nutzen, um in den WeChat-PC-Client einzuhaken, über die lokale HTTP-API mit Ollama verbinden und eingehende Nachrichten an ein Qwen3-Modell weiterleiten. Die Einrichtung dauert für jemanden mit Python-Kenntnissen etwa 30–60 Minuten. Wichtiger als der Code ist die Hardware-E
+- WeChatFerry: eine Hook-Bibliothek für WeChat unter Windows. Das Repository ist archiviert (letzte Aktualisierung 10. Juli 2026); das letzte GitHub-Release passt zum WeChat-Client 3.9.12.51
+- 489 € Barebone / 1.079 € mit 32 GB + 512 GB
+- Zwei Wege funktionieren mit einem lokalen Modell: Tencents offizielles ClawBot-Plugin mit OpenClaw und Ollama (Einzelchats) oder WeChatFerry + Ollama + Qwen3 unter Windows, dessen Repository inzwischen archiviert ist
+- Kaufen Sie Hardware für die Aufgabe, die Sie wirklich haben: Ein günstiger N150-Rechner (GMKtec G3 Plus, 329,99 € mit 16 GB, geprüft am 19. Dezember 2026) reicht für einen leichten Qwen3-4B-Assistenten
+- Für einen dauerhaft laufenden lokalen KI-Server, der über einen einfachen Bot hinauswächst, ist der Minisforum UM890 Pro (1.079 € mit 32 GB und 512 GB, geprüft am 19. Dezember 2026) die bessere Wahl: etwa das Dreifache des Preises, aber eine andere Klasse an Spielraum
+- WeChatFerry wird nicht mehr gepflegt: Das [GitHub-Repository](https://github.com/lich0821/WeChatFerry) ist archiviert (schreibgeschützt), die letzte Aktualisierung war am 10. Juli 2026 und liegt damit mehr als drei Monate zurück. Ein Nutzer [berichtete](https://github.com/Hello-Mr-Crab/pywechat/issu
+- Der offizielle Weg: WeChat ClawBot mit lokalem Modell
+- **Tencent hat am 22. März 2026 ein offizielles ClawBot-Plugin für private WeChat-Konten gestartet** ([Bericht von IT之家, auf Chinesisch](https://www.ithome.com/0/931/431.htm)). Das [Plugin openclaw-weixin](https://github.com/Tencent/openclaw-weixin) verbindet WeChat mit OpenClaw, und OpenClaw kann ei
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **Nur Einzelchats:** Die [OpenClaw-Seite zu WeChat](https://docs.openclaw.ai/channels/wechat) (Englisch) nennt Direktchats, keine Gruppenchats.
+- **Zugriff absichern:** Dieselbe Seite warnt, dass Plugin 2.4.8 keinen Pairing-Adapter von OpenClaw registriert. Die Pairing-Befehle steuern also nicht, wer Direktnachrichten senden darf. Prüfen Sie das für Ihre Version und testen Sie mit einem Zweitkonto.
+- **Speicher:** [Ollama empfiehlt für OpenClaw mit lokalen Modellen mindestens 64k Token Kontext](https://docs.ollama.com/integrations/openclaw). Das braucht deutlich mehr Arbeitsspeicher als ein einfacher Chat. Testen Sie das, bevor Sie sich auf einen 16-GB-Rechner verlassen.
+- **Ollama-Adresse:** Verwenden Sie die native URL ohne `/v1`; [OpenClaw warnt](https://docs.openclaw.ai/providers/ollama), dass der OpenAI-kompatible Pfad Tool-Aufrufe stört.
+- **Alternativer Agent:** [CowAgent](https://docs.cowagent.ai/channels/weixin) nutzt ebenfalls den offiziellen WeChat-Kanal (WeChat ab 8.0.69, Einzelchats). Von sich aus kann er nur innerhalb von 24 Stunden nach Ihrer letzten Nachricht schreiben und unterstützt lokale Ollama-Modelle.
+- Ein offizieller Kanal schützt nicht sicher vor Einschränkungen, und die Nachrichten laufen weiterhin über Tencent. Laut der [Zusammenfassung der ClawBot-Bedingungen bei PANews (Chinesisch)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a) stellt Tencent den Nachrichtenkana
+- **Der Minisforum UM890 Pro passt speziell dann, wenn dieses Projekt über ein kleines Experiment hinauswachsen soll.** Er kombiniert einen AMD Ryzen 9 8945HS (8 Kerne/16 Threads) mit Radeon-780M-Grafik, zwei DDR5-SO-DIMM-Steckplätzen mit bis zu 96 GB, zwei PCIe-4.0-M.2-SSD-Steckplätzen und Dual-2,5Gb
+- **Wenn der WeChat-Assistent wirklich die einzige ernsthafte Aufgabe ist, ist ein N150-Mini-PC deutlich günstiger und erledigt die Aufgabe trotzdem.** Zwei echte Optionen: der GMKtec G3 Plus (329,99 € mit 16 GB und 512 GB im [EU-Store von GMKtec](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-i
+- Benötigte Hardware und Software vor dem Start:\n\n- **Windows 10/11** (Voraussetzung für WeChatFerry — diese Architektur ist grundsätzlich Windows-basiert)\n- **WeChat-PC-Client**, nur für den WeChatFerry-Weg: Das letzte GitHub-Release (v39.5.2) passt zu WeChat 3.9.12.51, und das archivierte Reposit
+- Der minimal funktionsfähige Bot-Code nutzt WeChatFerry zum Empfangen von Nachrichten und die Ollama-HTTP-API zur Antwortgenerierung, mit einfachem Mehrschritt-Gedächtnis und einem Auslöse-Schlüsselwort, damit der Bot nicht auf jede Nachricht antwortet:\n\n```python\nimport requests\nfrom queue impor
+- **Abhängigkeit von der WeChat-Client-Version:** WeChatFerry funktioniert nur mit bestimmten WeChat-PC-Client-Versionen (3.9.12.51 beim letzten GitHub-Release v39.5.2). Das Repository ist archiviert, mit Unterstützung neuerer Clients ist nicht zu rechnen.
+- **Was die Bedingungen sagen:** Die [Weixin-Softwarelizenz für Konten aus Festlandchina](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) untersagt Anmeldung oder Automatisierung über nicht von Tencent autorisierte Software oder Plugins (Ziffer 8.2.1.6) und erlaubt Verwa
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Bericht zum Start des offiziellen ClawBot, auf Chinesisch.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Tencents Plugin unter MIT-Lizenz, Voraussetzungen und Installationsbefehle.
+- https://docs.openclaw.ai/channels/wechat
+- Beschränkung auf Direktchats und Warnung zur Zugriffskontrolle (Englisch).
+- https://docs.ollama.com/integrations/openclaw
+- Einrichtung mit Ollama und Empfehlung zur Kontextgröße (Englisch).
+- https://docs.openclaw.ai/providers/ollama
+- Native Ollama-URL und Tool-Aufrufe (Englisch).
+- https://docs.cowagent.ai/channels/weixin
+- WeChat-Kanal, 24-Stunden-Fenster, unterstützte Clients (Englisch).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Sekundäre Zusammenfassung der ClawBot-Bedingungen, auf Chinesisch.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Tencents Lizenz für Konten aus Festlandchina, auf Chinesisch.
+- https://www.wechat.com/de/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Regeln zu Bots und Drittsoftware für internationale Konten.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- Status des Repositorys (archiviert).
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Letztes GitHub-Release und passende WeChat-Version.
+- https://pypi.org/project/wcferry/
+- Python-Paket und neueste Version.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Nutzerbericht über die abgelehnte Anmeldung mit altem Client.
+- Minisforum Store: UM890 Pro
+- US-Preise, geprüft am 19. Dezember 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- EU-Preise, geprüft am 19. Dezember 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- EU-Preis des G3 Plus, geprüft am 19. Dezember 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- US-Preis des EQ14, geprüft am 19. Dezember 2026.
+- https://ollama.com/library/qwen3/tags
+- Downloadgrößen der Qwen3-Modelle.
+- Nicht nativ. WeChatFerry benötigt Windows und hakt sich via DLL-Injektion in den WeChat-Windows-PC-Client ein. macOS-Nutzer können Windows in einer virtuellen Maschine (Parallels oder VMware Fusion) verwenden, mit zusätzlicher Komplexität. Der offizielle ClawBot-Weg läuft stattdessen über OpenClaw, 
+- Die WeChat-Nutzungsbedingungen verbieten automatisierte Bots. Konten, bei denen Automatisierungstools erkannt werden, riskieren eine vorübergehende Sperre oder einen dauerhaften Bann. Nutzen Sie dies nur bei geringem Nachrichtenvolumen für persönliche Produktivität — das Kontenrisiko ist real, und d
+- Qwen3 8B bietet für die meisten Nutzer die beste Balance aus Qualität und Geschwindigkeit — starkes Chinesisch-Verständnis, und das etwa 5,2 GB große (Q4) Modell passt in 8 GB VRAM oder läuft mit 16 GB CPU-RAM in akzeptablem Tempo.
+- Ja. WeChatFerry liefert Gruppennachrichten inklusive Raum-ID. Filtern Sie über `msg.roomid`, in welchen Gruppen der Bot antworten soll, und verlangen Sie ein explizites Auslöse-Schlüsselwort (z. B. „@ai"), damit der Bot nicht auf jede Gruppennachricht reagiert. Das offizielle ClawBot-Plugin nennt nu
+- Für einen leichten Qwen3-4B-Assistenten reicht jeder moderne Windows-PC mit 16 GB RAM — ein günstiger N150-Mini-PC wie der GMKtec G3 Plus (329,99 € mit 16 GB, geprüft am 19. Dezember 2026) deckt das ab. Damit sich Qwen3 8B reaktionsschnell anfühlt und für dauerhaften 24/7-Betrieb ist 32 GB RAM und e
+- Nein. WeChatFerry ist ein inoffizieller Automatisierungs-/Integrationsansatz, keine offizielle WeChat-Bot-API. Nutzen Sie es vorsichtig, halten Sie das Nachrichtenvolumen niedrig und persönlich, und seien Sie sich des Kontenrisikos jeder inoffiziellen Automatisierung bewusst. Tencents offizieller We
+- Kann ich WeChat auch ohne WeChatFerry mit einem lokalen Modell verbinden?
+- Ja, sofern Tencents ClawBot-Plugin für Ihr Konto verfügbar ist. Es verbindet WeChat mit OpenClaw, das ein Modell in Ollama auf Ihrem eigenen Rechner nutzen kann. Es deckt Einzelchats ab, und die Nachrichten laufen weiterhin über die Server von Tencent.
+- Nicht nativ. WeChatFerry benötigt Windows und hakt sich via DLL-Injektion in den WeChat-Windows-PC-Client ein. macOS-Nutzer können Windows in einer virtuellen Maschine (Parallels oder VMware Fusion) verwenden, mit zusätzlicher Komplexität. Der offizielle ClawBot-Weg läuft stattdessen über OpenClaw, 
+- Die WeChat-Nutzungsbedingungen verbieten automatisierte Bots. Konten, bei denen Automatisierungstools erkannt werden, riskieren eine vorübergehende Sperre oder einen dauerhaften Bann. Nutzen Sie dies nur bei geringem Nachrichtenvolumen für persönliche Produktivität — das Kontenrisiko ist real, und d
+- Qwen3 8B bietet für die meisten Nutzer die beste Balance aus Qualität und Geschwindigkeit — starkes Chinesisch-Verständnis, und das etwa 5,2 GB große (Q4) Modell passt in 8 GB VRAM oder läuft mit 16 GB CPU-RAM in akzeptablem Tempo.
+- Ja. WeChatFerry liefert Gruppennachrichten inklusive Raum-ID. Filtern Sie über `msg.roomid`, in welchen Gruppen der Bot antworten soll, und verlangen Sie ein explizites Auslöse-Schlüsselwort (z. B. „@ai"), damit der Bot nicht auf jede Gruppennachricht reagiert. Das offizielle ClawBot-Plugin nennt nu
+- Für einen leichten Qwen3-4B-Assistenten reicht jeder moderne Windows-PC mit 16 GB RAM — ein günstiger N150-Mini-PC wie der GMKtec G3 Plus (329,99 € mit 16 GB, geprüft am 19. Dezember 2026) deckt das ab. Damit sich Qwen3 8B reaktionsschnell anfühlt und für dauerhaften 24/7-Betrieb ist 32 GB RAM und e
+- Nein. WeChatFerry ist ein inoffizieller Automatisierungs-/Integrationsansatz, keine offizielle WeChat-Bot-API. Nutzen Sie es vorsichtig, halten Sie das Nachrichtenvolumen niedrig und persönlich, und seien Sie sich des Kontenrisikos jeder inoffiziellen Automatisierung bewusst. Tencents offizieller We
+- Kann ich WeChat auch ohne WeChatFerry mit einem lokalen Modell verbinden?
+- Ja, sofern Tencents ClawBot-Plugin für Ihr Konto verfügbar ist. Es verbindet WeChat mit OpenClaw, das ein Modell in Ollama auf Ihrem eigenen Rechner nutzen kann. Es deckt Einzelchats ab, und die Nachrichten laufen weiterhin über die Server von Tencent.
+- WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise.
+- Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel.
+- **Oui. Ollama et Qwen3 peuvent faire tourner un assistant WeChat sur votre propre PC, sans API LLM cloud.** Utilisez le plugin officiel ClawBot de Tencent (conversations individuelles) ou, sous Windows, l\'ancien WeChatFerry, archivé et plus risqué pour le compte.
+- Utilisez WeChatFerry (Windows uniquement) pour vous accrocher au client PC WeChat, connectez-le à Ollama via son API HTTP locale, et acheminez les messages entrants vers un modèle Qwen3. L'installation prend environ 30 à 60 minutes pour quelqu'un à l'aise avec Python. La décision matérielle compte p
+- WeChatFerry : une bibliothèque d\'accroche à WeChat sous Windows. Son dépôt est archivé (dernière mise à jour le 10 juillet 2026) ; la dernière version GitHub correspond au client WeChat 3.9.12.51
+- 489 € barebone / 1 079 € avec 32 Go + 512 Go
+- Deux voies fonctionnent avec un modèle local : le plugin officiel ClawBot de Tencent avec OpenClaw et Ollama (conversations individuelles), ou WeChatFerry + Ollama + Qwen3 sous Windows, dont le dépôt est désormais archivé
+- Achetez le matériel pour l\'usage réel visé : un boîtier N150 économique (GMKtec G3 Plus, 329,99 € avec 16 Go, vérifié le 19 décembre 2026) suffit pour un assistant léger Qwen3 4B
+- Pour un serveur IA local permanent qui dépasse un simple bot, le Minisforum UM890 Pro (1 079 € avec 32 Go et 512 Go, vérifié le 19 décembre 2026) est le meilleur investissement : environ 3 fois le prix, mais une autre classe de marge
+- WeChatFerry n\'est plus maintenu : son [dépôt GitHub](https://github.com/lich0821/WeChatFerry) est archivé (lecture seule), avec une dernière mise à jour le 10 juillet 2026, il y a plus de trois mois. Un utilisateur a [signalé](https://github.com/Hello-Mr-Crab/pywechat/issues/112) en octobre 2025 qu
+- La voie officielle : WeChat ClawBot avec un modèle local
+- **Tencent a lancé le 22 mars 2026 un plugin ClawBot officiel pour le WeChat personnel** ([article d\'IT之家, en chinois](https://www.ithome.com/0/931/431.htm)). Son [plugin openclaw-weixin](https://github.com/Tencent/openclaw-weixin) relie WeChat à OpenClaw, et OpenClaw peut utiliser un modèle servi p
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **Conversations individuelles uniquement :** la [page WeChat d\'OpenClaw](https://docs.openclaw.ai/channels/wechat) (en anglais) annonce les messages directs, pas les groupes.
+- **Contrôlez qui peut écrire :** la même page avertit que le plugin 2.4.8 n\'enregistre pas d\'adaptateur d\'appairage OpenClaw, si bien que les commandes d\'appairage ne contrôlent pas l\'envoi de messages directs. Vérifiez votre version et testez depuis un second compte.
+- **Mémoire :** [Ollama recommande au moins 64k tokens de contexte](https://docs.ollama.com/integrations/openclaw) pour OpenClaw avec des modèles locaux, ce qui demande bien plus de mémoire qu\'un simple chat. Testez avant de compter sur une machine de 16 Go.
+- **Adresse d\'Ollama :** utilisez l\'URL native sans `/v1` ; [OpenClaw prévient](https://docs.openclaw.ai/providers/ollama) que le chemin compatible OpenAI casse l\'appel d\'outils.
+- **Autre agent :** [CowAgent](https://docs.cowagent.ai/channels/weixin) passe aussi par le canal WeChat officiel (WeChat 8.0.69 ou plus, conversations individuelles). Il ne peut écrire de lui-même que dans les 24 heures suivant votre dernier message et prend en charge les modèles Ollama locaux.
+- Un canal officiel ne garantit pas l\'absence de restrictions, et les messages passent toujours par Tencent. Selon le [résumé des conditions ClawBot publié par PANews (en chinois)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a), Tencent fournit le canal de messages, effec
+- **Le Minisforum UM890 Pro convient spécifiquement si ce projet doit dépasser une petite expérimentation.** Il associe un AMD Ryzen 9 8945HS (8 cœurs/16 threads) à une puce graphique Radeon 780M, deux emplacements SO-DIMM DDR5 supportant jusqu'à 96 Go, deux emplacements SSD M.2 PCIe 4.0 et un réseau 
+- **Si l'assistant WeChat est vraiment votre seule charge sérieuse, un mini-PC N150 est bien moins cher et fait le travail.** Deux options réelles : le GMKtec G3 Plus (329,99 € avec 16 Go et 512 Go sur la [boutique UE de GMKtec](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lak
+- Matériel et logiciels nécessaires avant de commencer :\n\n- **Windows 10/11** (requis par WeChatFerry — cette architecture est fondamentalement basée sur Windows)\n- **Client PC WeChat**, pour la voie WeChatFerry uniquement : la dernière version GitHub (v39.5.2) correspond à WeChat 3.9.12.51, et le 
+- Le code minimal fonctionnel utilise WeChatFerry pour recevoir les messages et l'API HTTP d'Ollama pour générer les réponses, avec une mémoire multi-tours simple et un mot-clé déclencheur pour que le bot ne réponde pas à chaque message :\n\n```python\nimport requests\nfrom queue import Empty\nfrom wc
+- **Dépendance à la version du client WeChat :** WeChatFerry ne fonctionne qu\'avec des versions précises du client PC WeChat (3.9.12.51 pour la dernière version GitHub, v39.5.2). Le dépôt est archivé : n\'attendez pas de prise en charge des clients plus récents.
+- **Ce que disent les conditions :** la [licence logicielle Weixin pour les comptes de Chine continentale](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) interdit de se connecter ou d\'automatiser via des logiciels ou plugins non autorisés par Tencent (clause 8.2.1.6) e
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Article sur le lancement du ClawBot officiel, en chinois.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Plugin de Tencent sous licence MIT, prérequis et commandes.
+- https://docs.openclaw.ai/channels/wechat
+- Portée limitée aux messages directs et alerte sur le contrôle d\'accès (en anglais).
+- https://docs.ollama.com/integrations/openclaw
+- Installation avec Ollama et contexte recommandé (en anglais).
+- https://docs.openclaw.ai/providers/ollama
+- URL native d\'Ollama et appel d\'outils (en anglais).
+- https://docs.cowagent.ai/channels/weixin
+- Canal WeChat, fenêtre de 24 heures, clients pris en charge (en anglais).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Résumé secondaire des conditions ClawBot, en chinois.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Licence de Tencent pour les comptes de Chine continentale, en chinois.
+- https://www.wechat.com/fr/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Règles sur les bots et logiciels tiers pour les comptes internationaux.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Dernière version GitHub et version WeChat associée.
+- https://pypi.org/project/wcferry/
+- Paquet Python et dernière version.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Témoignage sur l\'ancien client refusé à la connexion.
+- Minisforum Store: UM890 Pro
+- Prix américains, vérifiés le 19 décembre 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- Prix UE, vérifiés le 19 décembre 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- Prix UE du G3 Plus, vérifié le 19 décembre 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- Prix américain de l\'EQ14, vérifié le 19 décembre 2026.
+- https://ollama.com/library/qwen3/tags
+- Tailles de téléchargement des modèles Qwen3.
+- Pas nativement. WeChatFerry nécessite Windows et s'accroche au client PC WeChat Windows via injection DLL. Les utilisateurs macOS peuvent faire tourner Windows dans une machine virtuelle (Parallels ou VMware Fusion) pour utiliser cette configuration, avec une complexité supplémentaire. La voie offic
+- Les conditions d'utilisation de WeChat interdisent les bots automatisés. Les comptes détectés utilisant des outils d'automatisation risquent une suspension temporaire ou un bannissement permanent. Réservez ceci à la productivité personnelle à faible volume de messages — le risque sur le compte est r
+- Qwen3 8B offre le meilleur équilibre qualité/vitesse pour la plupart des utilisateurs — bonne compréhension du chinois, et le modèle d'environ 5,2 Go (Q4) tient dans 8 Go de VRAM ou tourne à un rythme acceptable avec 16 Go de RAM CPU.
+- Oui. WeChatFerry expose les messages de groupe avec un identifiant de salon. Filtrez via `msg.roomid` les groupes où le bot doit répondre, et exigez un mot-clé déclencheur explicite (ex. « @ai ») pour qu'il ne réponde pas à chaque message de groupe. Le plugin officiel ClawBot n\'annonce que les conv
+- Pour un assistant léger Qwen3 4B, tout PC Windows moderne avec 16 Go de RAM suffit — un mini-PC N150 économique comme le GMKtec G3 Plus (329,99 € avec 16 Go, vérifié le 19 décembre 2026) couvre ce besoin. Pour que Qwen3 8B soit réactif et pour un fonctionnement 24/7 permanent, 32 Go de RAM et un CPU
+- Non. WeChatFerry est une approche d'automatisation/intégration non officielle, pas une API bot WeChat officielle. Utilisez-la avec prudence, gardez un volume de messages faible et personnel, et soyez conscient du risque de compte lié à toute automatisation non officielle. L\'option officielle de Ten
+- Puis-je relier WeChat à un modèle local sans WeChatFerry ?
+- Oui, si le plugin ClawBot de Tencent est disponible sur votre compte. Il relie WeChat à OpenClaw, qui peut exécuter un modèle dans Ollama sur votre ordinateur. Il couvre les conversations individuelles, et les messages passent toujours par les serveurs de Tencent.
+- Pas nativement. WeChatFerry nécessite Windows et s'accroche au client PC WeChat Windows via injection DLL. Les utilisateurs macOS peuvent faire tourner Windows dans une machine virtuelle (Parallels ou VMware Fusion) pour utiliser cette configuration, avec une complexité supplémentaire. La voie offic
+- Les conditions d'utilisation de WeChat interdisent les bots automatisés. Les comptes détectés utilisant des outils d'automatisation risquent une suspension temporaire ou un bannissement permanent. Réservez ceci à la productivité personnelle à faible volume de messages — le risque sur le compte est r
+- Qwen3 8B offre le meilleur équilibre qualité/vitesse pour la plupart des utilisateurs — bonne compréhension du chinois, et le modèle d'environ 5,2 Go (Q4) tient dans 8 Go de VRAM ou tourne à un rythme acceptable avec 16 Go de RAM CPU.
+- Oui. WeChatFerry expose les messages de groupe avec un identifiant de salon. Filtrez via `msg.roomid` les groupes où le bot doit répondre, et exigez un mot-clé déclencheur explicite (ex. « @ai ») pour qu'il ne réponde pas à chaque message de groupe. Le plugin officiel ClawBot n\'annonce que les conv
+- Pour un assistant léger Qwen3 4B, tout PC Windows moderne avec 16 Go de RAM suffit — un mini-PC N150 économique comme le GMKtec G3 Plus (329,99 € avec 16 Go, vérifié le 19 décembre 2026) couvre ce besoin. Pour que Qwen3 8B soit réactif et pour un fonctionnement 24/7 permanent, 32 Go de RAM et un CPU
+- Non. WeChatFerry est une approche d'automatisation/intégration non officielle, pas une API bot WeChat officielle. Utilisez-la avec prudence, gardez un volume de messages faible et personnel, et soyez conscient du risque de compte lié à toute automatisation non officielle. L\'option officielle de Ten
+- Puis-je relier WeChat à un modèle local sans WeChatFerry ?
+- Oui, si le plugin ClawBot de Tencent est disponible sur votre compte. Il relie WeChat à OpenClaw, qui peut exécuter un modèle dans Ollama sur votre ordinateur. Il couvre les conversations individuelles, et les messages passent toujours par les serveurs de Tencent.
+- Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel.
+- ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。
+- **はい。OllamaとQwen3を使えば、クラウドLLM APIなしで自分のPC上でWeChatアシスタントを動かせます。**テンセント公式のClawBotプラグイン（1対1のみ）か、Windows用の旧来のWeChatFerry（アーカイブ済みでアカウントのリスクが高め）を使います。
+- WeChatFerry（Windows専用）でWeChat PCクライアントにフックし、ローカルのHTTP API経由でOllamaに接続し、受信メッセージをQwen3モデルに転送します。Pythonに慣れている人であれば、セットアップは約30〜60分です。コードよりもハードウェアの選択の方が重要です——軽量なアシスタントには安価なN150ボックスで十分ですが、常時稼働のローカルAIサーバーを本気で目指すならRyzen級マシンの価値があります。現在はテンセント公式のClawBotプラグインという第2の方法があり、WeChatFerryのリポジトリはアーカイブされています。まず両者を比較してくだ
+- WeChatFerry：Windows版WeChatにフックするライブラリです。リポジトリはアーカイブ済み（最終更新2026年7月10日）で、GitHubの最新リリースはWeChatクライアント3.9.12.51に対応します
+- ローカルモデルで使える方法は2つです。OpenClawとOllamaを使うテンセント公式のClawBotプラグイン（1対1チャット）か、Windows上のWeChatFerry＋Ollama＋Qwen3（リポジトリはアーカイブ済み）です
+- 実際の用途に合わせてハードウェアを選びます。軽量なQwen3 4BアシスタントならN150ミニPC（GMKtec G3 Plus、16GB構成で329.99米ドル、2026年12月19日確認）で十分です
+- 単純なボットを超えて常時稼働のローカルAIサーバーを目指すなら、Minisforum UM890 Pro（32GB＋1TB構成で1,039米ドル、2026年12月19日確認）がより良い投資です。価格は約3倍ですが、拡張性のクラスが異なります
+- WeChatFerryは開発が止まっています。[GitHubリポジトリ](https://github.com/lich0821/WeChatFerry)はアーカイブ（読み取り専用）で、最終更新は2026年7月10日と3か月以上前です。2025年10月には、WeChat 3.9.12が「バージョンが古い」としてログインできないという[利用者の報告](https://github.com/Hello-Mr-Crab/pywechat/issues/112)もあります。構築や機器購入の前に動作を確認してください。
+- 公式ルート：WeChat ClawBotとローカルモデル
+- **テンセントは2026年3月22日、個人向けWeChat用の公式ClawBotプラグインを公開しました**（[IT之家の記事、中国語](https://www.ithome.com/0/931/431.htm)）。[openclaw-weixinプラグイン](https://github.com/Tencent/openclaw-weixin)がWeChatをOpenClawに接続し、OpenClawは自分のPCで[Ollama](https://docs.ollama.com/integrations/openclaw)が提供するモデルを利用できるため、クラウドLLM APIは不要です。展
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **1対1チャットのみ：**[OpenClawのWeChatページ](https://docs.openclaw.ai/channels/wechat)（英語）が案内しているのはダイレクトチャットで、グループチャットは含まれません。
+- **送信できる相手を制限する：**同ページは、プラグイン2.4.8がOpenClawのペアリングアダプターを登録しないため、ペアリングコマンドではDMの送信者を制御できないと警告しています。使用するバージョンで確認し、別アカウントからテストしてください。
+- **メモリ：**[OllamaはOpenClawでローカルモデルを使う場合、64kトークン以上のコンテキストを推奨](https://docs.ollama.com/integrations/openclaw)しています。通常のチャットよりはるかに多くのメモリが必要です。16GBのPCに頼る前に確認してください。
+- **OllamaのURL：**`/v1`を付けないネイティブのアドレスを使います。[OpenClawによると](https://docs.openclaw.ai/providers/ollama)、OpenAI互換パスではツール呼び出しが壊れます。
+- **別の選択肢：**[CowAgent](https://docs.cowagent.ai/ja/channels/weixin)も公式のWeChatチャネル（WeChat 8.0.69以降、1対1）を使います。自発的な送信は最後のメッセージから24時間以内に限られ、ローカルのOllamaモデルに対応します。
+- 公式チャネルでも制限されない保証はなく、メッセージはテンセントのサーバーを経由します。[PANewsによるClawBot規約の要約（中国語）](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a)によると、テンセントはメッセージ経路を提供し、安全審査を行い、IPアドレス・端末・操作を記録し、サービスを制限または終了できます。
+- **Minisforum UM890 Proは、このプロジェクトが小さな実験を超えて発展する場合に特に適しています。** AMD Ryzen 9 8945HS（8コア/16スレッド）にRadeon 780Mグラフィックス、最大96GBに対応するDDR5 SO-DIMMスロット2基、PCIe 4.0 M.2 SSDスロット2基、デュアル2.5GbEネットワークを組み合わせています。2026年8月時点で、Amazon.co.jpでは32GB/2TB構成が約17万8千円で確認できました（価格は変動するため購入前に必ず確認してください）——32GB/1TBなどのより標準的な構成ではおおよそ15万〜18
+- **WeChatアシスタントが本当に唯一の本格的な用途であれば、N150ミニPCの方がはるかに安く、それでも十分に役目を果たします。** 現実的な選択肢は2つ：GMKtec G3 Plus（RAMは32GBまで交換可能なDDR4 SO-DIMMで、はんだ付けされたライバル製品に対する実質的な強みがあります）とBeelink EQ14（デュアル2.5GbEネットワークを備えるが、はんだ付けされた16GBが上限）です。2026年12月19日時点の米ドル価格は、G3 Plus（16GB／512GB）が[GMKtec](https://de.gmktec.com/products/gmktec-nuc
+- 開始前に必要なハードウェアとソフトウェア：\n\n- **Windows 10/11**（WeChatFerryの必須要件——このアーキテクチャは根本的にWindowsベースです）\n- **WeChat PCクライアント**（WeChatFerryを使う場合のみ）——GitHubの最新リリース（v39.5.2）はWeChat 3.9.12.51に対応し、アーカイブ済みのため新しいバージョンには追従しません\n- **Python 3.10以上**\n- **Ollama** を同じマシンにインストール\n- **CPU上でQwen3 8Bを快適に動かすには16GB RAMを推奨**（8GBは
+- この最小限の動作するボットコードは、WeChatFerryでメッセージを受信し、OllamaのHTTP APIで応答を生成します。すべてのメッセージに応答しないよう、シンプルな複数ターンのメモリとトリガーキーワードを備えています：\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconvers
+- **WeChatクライアントのバージョン依存性：**WeChatFerryは特定のWeChat PCクライアントでのみ動作します（GitHubの最新リリースv39.5.2は3.9.12.51）。リポジトリはアーカイブ済みのため、新しいクライアントへの対応は期待できません。
+- **規約の内容：**[中国本土アカウント向けのWeixinソフトウェア使用許諾](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN)は、テンセントが許可していないソフトウェアやプラグインによるログイン・自動化を禁じ（8.2.1.6）、警告、機能制限、アカウント停止を認めています（8.5.1）。国際アカウント向けの[WeChat利用規定](https://www.wechat.com/ja/acceptable_use_policy.html)も、自動化ボットと無許可の第三者ソフトウェアを禁
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- MITライセンスのテンセント製プラグイン、要件と導入コマンド。
+- https://docs.openclaw.ai/channels/wechat
+- ダイレクトチャット限定とアクセス制御の注意（英語）。
+- https://docs.ollama.com/integrations/openclaw
+- https://docs.openclaw.ai/providers/ollama
+- OllamaのネイティブURLとツール呼び出し（英語）。
+- https://docs.cowagent.ai/ja/channels/weixin
+- WeChatチャネル、24時間の制限、対応クライアント。
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- https://www.wechat.com/ja/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- 国際アカウント向けのボット・第三者ソフトに関する規定。
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- GitHubの最新リリースと対応WeChatバージョン。
+- https://pypi.org/project/wcferry/
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- 旧クライアントでログインできないという利用者の報告。
+- Minisforum Store: UM890 Pro
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- G3 Plusの欧州価格（2026年12月19日確認）。
+- https://www.bee-link.com/products/beelink-eq14-n150
+- EQ14の米国価格（2026年12月19日確認）。
+- https://ollama.com/library/qwen3/tags
+- ネイティブには動きません。WeChatFerryはWindowsを必要とし、DLLインジェクションを介してWindows版WeChat PCクライアントにフックします。macOSユーザーは仮想マシン（ParallelsやVMware Fusion）でWindowsを動かすことでこの構成を利用できますが、複雑さが増します。公式のClawBotルートはOpenClaw経由で、macOSやLinuxにもインストールできます。
+- WeChatの利用規約は自動化ボットを禁止しています。自動化ツールの使用が検出されたアカウントは、一時停止または永久停止のリスクがあります。低頻度の個人的な生産性向上目的にのみ使用してください——アカウントリスクは実在し、これは公式に承認されたインテグレーションではありません。中国本土アカウント向けの使用許諾では、無許可ソフトウェアに対して警告、機能制限、停止が認められています。
+- ほとんどのユーザーにとって、Qwen3 8Bが品質と速度の最良のバランスです——中国語の理解力が高く、約5.2GB（Q4）のモデルは8GBのVRAMに収まるか、16GBのCPU RAMで許容できる速度で動作します。
+- はい。WeChatFerryはルームIDとともにグループメッセージを公開します。`msg.roomid`でボットが応答すべきグループをフィルタリングし、すべてのグループメッセージに反応しないよう「@ai」などの明示的なトリガーキーワードを設定してください。公式のClawBotプラグインが案内しているのは1対1チャットのみです。
+- 軽量なQwen3 4Bアシスタントであれば、16GB RAMを備えた現行のWindows PCで十分です——GMKtec G3 Plusのような安価なN150ミニPCがこれをカバーします。Qwen3 8Bを快適に応答させ、24時間常時稼働させるには、32GB RAMとRyzen級CPUがより良い投資です——このティアで推奨するのはMinisforum UM890 Pro（32GB＋1TB構成で1,039米ドル、2026年12月19日確認）です。
+- いいえ。WeChatFerryは非公式な自動化・インテグレーション手法であり、公式のWeChatボットAPIではありません。慎重に使用し、メッセージ量を低く個人的な範囲に抑え、あらゆる非公式自動化に伴うアカウントリスクを理解した上で利用してください。テンセント公式の方法は、上で説明したClawBotプラグインです。
+- WeChatFerryを使わずにWeChatをローカルモデルに接続できますか？
+- はい、テンセントのClawBotプラグインがお使いのアカウントで利用できる場合は可能です。WeChatをOpenClawに接続し、OpenClawは自分のPCのOllamaでモデルを実行できます。対象は1対1チャットで、メッセージはテンセントのサーバーを経由します。
+- ネイティブには動きません。WeChatFerryはWindowsを必要とし、DLLインジェクションを介してWindows版WeChat PCクライアントにフックします。macOSユーザーは仮想マシン（ParallelsやVMware Fusion）でWindowsを動かすことでこの構成を利用できますが、複雑さが増します。公式のClawBotルートはOpenClaw経由で、macOSやLinuxにもインストールできます。
+- WeChatの利用規約は自動化ボットを禁止しています。自動化ツールの使用が検出されたアカウントは、一時停止または永久停止のリスクがあります。低頻度の個人的な生産性向上目的にのみ使用してください——アカウントリスクは実在し、これは公式に承認されたインテグレーションではありません。中国本土アカウント向けの使用許諾では、無許可ソフトウェアに対して警告、機能制限、停止が認められています。
+- ほとんどのユーザーにとって、Qwen3 8Bが品質と速度の最良のバランスです——中国語の理解力が高く、約5.2GB（Q4）のモデルは8GBのVRAMに収まるか、16GBのCPU RAMで許容できる速度で動作します。
+- はい。WeChatFerryはルームIDとともにグループメッセージを公開します。`msg.roomid`でボットが応答すべきグループをフィルタリングし、すべてのグループメッセージに反応しないよう「@ai」などの明示的なトリガーキーワードを設定してください。公式のClawBotプラグインが案内しているのは1対1チャットのみです。
+- 軽量なQwen3 4Bアシスタントであれば、16GB RAMを備えた現行のWindows PCで十分です——GMKtec G3 Plusのような安価なN150ミニPCがこれをカバーします。Qwen3 8Bを快適に応答させ、24時間常時稼働させるには、32GB RAMとRyzen級CPUがより良い投資です——このティアで推奨するのはMinisforum UM890 Pro（32GB＋1TB構成で1,039米ドル、2026年12月19日確認）です。
+- いいえ。WeChatFerryは非公式な自動化・インテグレーション手法であり、公式のWeChatボットAPIではありません。慎重に使用し、メッセージ量を低く個人的な範囲に抑え、あらゆる非公式自動化に伴うアカウントリスクを理解した上で利用してください。テンセント公式の方法は、上で説明したClawBotプラグインです。
+- WeChatFerryを使わずにWeChatをローカルモデルに接続できますか？
+- はい、テンセントのClawBotプラグインがお使いのアカウントで利用できる場合は可能です。WeChatをOpenClawに接続し、OpenClawは自分のPCのOllamaでモデルを実行できます。対象は1対1チャットで、メッセージはテンセントのサーバーを経由します。
+- ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。
+- 用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。
+- **可以。用Ollama和Qwen3，能在自己的电脑上运行微信助手，无需云端LLM API。**可选腾讯官方ClawBot插件（仅私聊），或Windows上较早的WeChatFerry（已归档，账号风险更高）。
+- 使用WeChatFerry（仅支持Windows）挂接微信PC客户端，通过本地HTTP API连接Ollama，并将收到的消息转发给Qwen3模型。对熟悉Python的人来说，整个搭建过程大约需要30–60分钟。硬件选择比代码本身更重要——预算款N150主机足以支撑一个轻量助手；如果你想要一台真正常驻运行的本地AI服务器，Ryzen级主机则更值得投入。现在还有腾讯官方ClawBot插件这条路线，而WeChatFerry仓库已归档，建议先比较两者。
+- WeChatFerry：Windows下挂接微信的开源库——仓库已归档（最后更新2026年7月10日），GitHub最新发行版对应微信客户端3.9.12.51
+- 本地模型有两条可行路线：腾讯官方ClawBot插件配合OpenClaw和Ollama（仅私聊），或Windows上的WeChatFerry + Ollama + Qwen3（其仓库现已归档）
+- 按实际需求购买硬件：一台预算款N150主机（GMKtec G3 Plus，16GB版$329.99，2026年12月19日核对）足以支撑一个轻量的Qwen3 4B助手
+- 如果目标是一台能超越简单机器人的常驻本地AI服务器，Minisforum UM890 Pro（32GB+1TB配置$1,039，2026年12月19日核对）是更值得的投入——价格约为前者的3倍，但拓展空间完全不是一个量级
+- WeChatFerry已停止维护：其[GitHub仓库](https://github.com/lich0821/WeChatFerry)已归档（只读），最后更新是2026年7月10日，已超过三个月。2025年10月有[用户反馈](https://github.com/Hello-Mr-Crab/pywechat/issues/112)称微信3.9.12因版本过低无法登录。动手搭建或购买硬件前请先实测。
+- **2026年3月22日，腾讯为个人微信推出官方ClawBot插件**（[IT之家报道](https://www.ithome.com/0/931/431.htm)）。[openclaw-weixin插件](https://github.com/Tencent/openclaw-weixin)把微信接入OpenClaw，而OpenClaw可以调用你自己电脑上由[Ollama](https://docs.ollama.com/integrations/openclaw)提供的模型，因此不需要云端LLM API。该功能灰度推送，发布时要求iOS微信8.0.70及以上。需要较新的Node.js和Op
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **仅支持私聊：**[OpenClaw的微信文档](https://docs.openclaw.ai/channels/wechat)（英文）只说明支持私聊，不包括群聊。
+- **限制谁能发消息：**该页面提醒，插件2.4.8没有注册OpenClaw配对适配器，因此配对命令无法控制谁能私聊机器人。请按你的版本核实，并用第二个账号测试。
+- **内存：**[Ollama建议OpenClaw搭配本地模型时至少使用64k上下文](https://docs.ollama.com/integrations/openclaw)，内存需求远高于普通聊天。不要未经测试就依赖16GB机器。
+- **Ollama地址：**使用不带`/v1`的原生地址；[OpenClaw提示](https://docs.openclaw.ai/providers/ollama)，OpenAI兼容路径会导致工具调用失效。
+- **另一种代理：**[CowAgent](https://docs.cowagent.ai/zh/channels/weixin)同样走官方微信通道（微信8.0.69及以上，仅私聊）。主动发送消息仅限于你最后一条消息后的24小时内，并支持本地Ollama模型。
+- 官方通道也不保证账号不受限制，消息仍经过腾讯服务器。据[PANews对ClawBot使用条款的梳理](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a)，腾讯只提供消息通道，会做安全审核，记录IP地址、设备和操作信息，并可限制或终止服务。
+- **当这个项目有可能发展成不止一次小实验时，Minisforum UM890 Pro尤其适合。** 它搭载AMD Ryzen 9 8945HS（8核/16线程）、Radeon 780M显卡、两个支持最高96GB的DDR5 SO-DIMM插槽、两个PCIe 4.0 M.2 SSD插槽，以及双2.5GbE网络。2026年12月19日核对，[Minisforum美国官方商店](https://store.minisforum.com/products/minisforum-um890pro-mini-pc)标价为裸机版$479、32GB+1TB配置$1,039（价格会波动，请以页面为准）。
+- **如果微信助手确实是你唯一认真对待的任务，N150迷你主机会便宜得多，而且照样能完成任务。** 两个真实的选择：GMKtec G3 Plus（2026年12月19日核对，[GMKtec欧洲商店](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150)16GB+512GB版€329.99，美国商店$329.99；其内存是可更换的DDR4 SO-DIMM，最高可升至32GB，相比焊死内存的竞品是真实优势）和Beelink EQ14（2026年12月19日核对，[Beelink官方商店](ht
+- 开始之前需要准备的硬件和软件：\n\n- **Windows 10/11**（WeChatFerry的必需条件——这套架构本质上基于Windows）\n- **微信PC客户端**（仅WeChatFerry路线需要）——GitHub最新发行版（v39.5.2）对应微信3.9.12.51，仓库已归档，不会再跟进新版本\n- **Python 3.10及以上**\n- 与之同一台机器上安装 **Ollama**\n- **推荐16GB内存**，以在CPU上流畅运行Qwen3 8B（8GB是硬性下限，仅适用于更小的3B模型）\n- Qwen3 8B模型权重需要 **6–8GB磁盘空间**\n\n推荐的
+- 这段最小可运行的机器人代码使用WeChatFerry接收消息，并调用Ollama的HTTP API生成回复，同时具备简单的多轮记忆和触发关键词，避免机器人回复每一条消息：\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list]
+- **依赖微信客户端版本：**WeChatFerry只能配合特定版本的微信PC客户端（GitHub最新发行版v39.5.2对应3.9.12.51）。仓库已归档，不要指望支持更新的客户端。
+- **条款怎么说：**[《腾讯微信软件许可及服务协议》](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN)禁止通过非腾讯授权的第三方软件、插件登录或自动化操作微信（8.2.1.6），违规可被警告、限制功能或封号（8.5.1）。面向国际账号的[WeChat可接受使用政策](https://www.wechat.com/zh_CN/acceptable_use_policy.html)同样禁止自动化机器人和未经授权的第三方软件。
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- https://docs.openclaw.ai/channels/wechat
+- https://docs.ollama.com/integrations/openclaw
+- https://docs.openclaw.ai/providers/ollama
+- https://docs.cowagent.ai/zh/channels/weixin
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- https://www.wechat.com/zh_CN/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- https://pypi.org/project/wcferry/
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Minisforum Store: UM890 Pro
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- G3 Plus欧洲价格，2026年12月19日核对。
+- https://www.bee-link.com/products/beelink-eq14-n150
+- https://ollama.com/library/qwen3/tags
+- 无法原生运行。WeChatFerry需要Windows环境，通过DLL注入挂接Windows版微信PC客户端。macOS用户可以在虚拟机（Parallels或VMware Fusion）中运行Windows来使用这套方案，但会增加复杂度。官方ClawBot路线通过OpenClaw运行，也可安装在macOS和Linux上。
+- 微信服务条款禁止自动化机器人。被检测到使用自动化工具的账号存在临时限制或永久封禁的风险。请仅在低消息量的个人生产力场景下使用——账号风险是真实存在的，这不是一项官方认可的集成。腾讯的软件许可协议允许对使用未授权软件的账号进行警告、功能限制或封禁。
+- 对大多数用户而言，Qwen3 8B在质量和速度之间取得了最佳平衡——中文理解能力强，约5.2GB（Q4）的模型能装入8GB显存，或在16GB CPU内存上以尚可接受的速度运行。
+- 可以。WeChatFerry会连同房间ID一起暴露群消息。通过`msg.roomid`过滤机器人应该在哪些群回复，并设置一个明确的触发关键词（如"@ai"），避免它回复群里的每一条消息。官方ClawBot插件仅说明支持私聊。
+- 如果只是轻量的Qwen3 4B助手，任何配备16GB内存的现代Windows电脑就足够——GMKtec G3 Plus这类预算款N150迷你主机（16GB版$329.99，2026年12月19日核对）就能满足。要让Qwen3 8B运行流畅并实现24/7常驻运行，32GB内存加Ryzen级CPU是更好的投入——这个档位我们推荐Minisforum UM890 Pro（32GB+1TB配置$1,039，2026年12月19日核对）。
+- 不是。WeChatFerry是一种非官方的自动化/集成方案，不是官方的微信机器人API。请谨慎使用，将消息量控制在较低且个人化的范围内，并了解任何非官方自动化方案都伴随着账号风险。腾讯的官方方案是上文介绍的ClawBot插件。
+- 不用WeChatFerry，能把微信接到本地模型吗？
+- 可以，前提是你的账号已开放腾讯ClawBot插件。它把微信接入OpenClaw，OpenClaw可在你自己的电脑上用Ollama运行模型。该方式仅支持私聊，消息仍经过腾讯服务器。
+- 无法原生运行。WeChatFerry需要Windows环境，通过DLL注入挂接Windows版微信PC客户端。macOS用户可以在虚拟机（Parallels或VMware Fusion）中运行Windows来使用这套方案，但会增加复杂度。官方ClawBot路线通过OpenClaw运行，也可安装在macOS和Linux上。
+- 微信服务条款禁止自动化机器人。被检测到使用自动化工具的账号存在临时限制或永久封禁的风险。请仅在低消息量的个人生产力场景下使用——账号风险是真实存在的，这不是一项官方认可的集成。腾讯的软件许可协议允许对使用未授权软件的账号进行警告、功能限制或封禁。
+- 对大多数用户而言，Qwen3 8B在质量和速度之间取得了最佳平衡——中文理解能力强，约5.2GB（Q4）的模型能装入8GB显存，或在16GB CPU内存上以尚可接受的速度运行。
+- 可以。WeChatFerry会连同房间ID一起暴露群消息。通过`msg.roomid`过滤机器人应该在哪些群回复，并设置一个明确的触发关键词（如"@ai"），避免它回复群里的每一条消息。官方ClawBot插件仅说明支持私聊。
+- 如果只是轻量的Qwen3 4B助手，任何配备16GB内存的现代Windows电脑就足够——GMKtec G3 Plus这类预算款N150迷你主机（16GB版$329.99，2026年12月19日核对）就能满足。要让Qwen3 8B运行流畅并实现24/7常驻运行，32GB内存加Ryzen级CPU是更好的投入——这个档位我们推荐Minisforum UM890 Pro（32GB+1TB配置$1,039，2026年12月19日核对）。
+- 不是。WeChatFerry是一种非官方的自动化/集成方案，不是官方的微信机器人API。请谨慎使用，将消息量控制在较低且个人化的范围内，并了解任何非官方自动化方案都伴随着账号风险。腾讯的官方方案是上文介绍的ClawBot插件。
+- 不用WeChatFerry，能把微信接到本地模型吗？
+- 可以，前提是你的账号已开放腾讯ClawBot插件。它把微信接入OpenClaw，OpenClaw可在你自己的电脑上用Ollama运行模型。该方式仅支持私聊，消息仍经过腾讯服务器。
+- 用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。
+- Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.
+- **Sí. Con Ollama y Qwen3 puedes ejecutar un asistente de WeChat en tu propio PC, sin API de LLM en la nube.** Usa el plugin oficial ClawBot de Tencent (chats individuales) o, en Windows, el antiguo WeChatFerry, archivado y con más riesgo para la cuenta.
+- Usa WeChatFerry (solo Windows) para conectarte al cliente de WeChat, conéctalo a Ollama mediante su API HTTP local y enruta los mensajes entrantes a un modelo Qwen3. La configuración toma entre 30 y 60 minutos para alguien cómodo con Python. La decisión de hardware importa más que el código: un mini
+- WeChatFerry: una biblioteca para engancharse a WeChat en Windows. Su repositorio está archivado (última actualización el 10 de julio de 2026); la última versión de GitHub corresponde al cliente de WeChat 3.9.12.51
+- 489–1.079 € / $479–1.039 USD
+- 329,99 € / $329,99 USD (16 GB)
+- Hay dos vías con un modelo local: el plugin oficial ClawBot de Tencent con OpenClaw y Ollama (chats individuales) o WeChatFerry + Ollama + Qwen3 en Windows, cuyo repositorio ya está archivado
+- Compra el hardware según la tarea real: un equipo N150 económico (GMKtec G3 Plus, 329,99 € con 16 GB, comprobado el 19 de diciembre de 2026) basta para un asistente ligero con Qwen3 4B
+- Para un servidor de IA local siempre activo que crezca más allá de un bot simple, el Minisforum UM890 Pro (1.079 € con 32 GB y 512 GB, comprobado el 19 de diciembre de 2026) es mejor inversión: unas 3 veces el precio, pero otra clase de margen
+- WeChatFerry ya no se mantiene: su [repositorio de GitHub](https://github.com/lich0821/WeChatFerry) está archivado (solo lectura), con la última actualización el 10 de julio de 2026, hace más de tres meses. Un usuario [informó](https://github.com/Hello-Mr-Crab/pywechat/issues/112) en octubre de 2025 
+- La vía oficial: WeChat ClawBot con un modelo local
+- **Tencent lanzó el 22 de marzo de 2026 un plugin ClawBot oficial para el WeChat personal** ([noticia de IT之家, en chino](https://www.ithome.com/0/931/431.htm)). Su [plugin openclaw-weixin](https://github.com/Tencent/openclaw-weixin) conecta WeChat con OpenClaw, y OpenClaw puede usar un modelo servido
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **Solo chats individuales:** la [página de WeChat de OpenClaw](https://docs.openclaw.ai/channels/wechat) (en inglés) anuncia mensajes directos, no grupos.
+- **Limita quién puede escribir:** la misma página avisa de que el plugin 2.4.8 no registra un adaptador de emparejamiento de OpenClaw, así que esos comandos no controlan quién envía mensajes directos. Compruébalo en tu versión y prueba desde una segunda cuenta.
+- **Memoria:** [Ollama recomienda al menos 64k tokens de contexto](https://docs.ollama.com/integrations/openclaw) para OpenClaw con modelos locales, lo que exige mucha más memoria que un chat simple. Pruébalo antes de fiarte de un equipo de 16 GB.
+- **URL de Ollama:** usa la dirección nativa sin `/v1`; [OpenClaw advierte](https://docs.openclaw.ai/providers/ollama) de que la ruta compatible con OpenAI rompe las llamadas a herramientas.
+- **Agente alternativo:** [CowAgent](https://docs.cowagent.ai/channels/weixin) también usa el canal oficial de WeChat (8.0.69 o posterior, chats individuales). Solo puede escribir por iniciativa propia en las 24 horas siguientes a tu último mensaje y admite modelos locales de Ollama.
+- Un canal oficial no garantiza que no haya restricciones, y los mensajes siguen pasando por Tencent. Según el [resumen de las condiciones de ClawBot de PANews (en chino)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a), Tencent aporta el canal de mensajes, hace controles d
+- **El Minisforum UM890 Pro encaja especialmente si este proyecto va a crecer más allá de un pequeño experimento.** Combina un AMD Ryzen 9 8945HS (8 núcleos/16 hilos) con gráficos Radeon 780M, dos ranuras SO-DIMM DDR5 que admiten hasta 96 GB, dos ranuras SSD M.2 PCIe 4.0 y red doble de 2,5GbE. El 19 d
+- **Si el asistente de WeChat es realmente tu única carga seria, un mini PC N150 es mucho más barato y aun así cumple.** Dos opciones reales: el GMKtec G3 Plus (329,99 € con 16 GB y 512 GB en la [tienda de la UE de GMKtec](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- Hardware y software necesarios antes de empezar:\n\n- **Windows 10/11** (requisito de WeChatFerry — esta arquitectura es fundamentalmente de Windows)\n- **Cliente de WeChat para PC**, solo para la vía WeChatFerry: la última versión de GitHub (v39.5.2) corresponde a WeChat 3.9.12.51 y el repositorio 
+- El código mínimo funcional usa WeChatFerry para recibir mensajes y la API HTTP de Ollama para generar respuestas, con memoria básica de varios turnos y una palabra clave de activación para que el bot no responda a cada mensaje:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry imp
+- **Dependencia de la versión del cliente de WeChat:** WeChatFerry solo funciona con versiones concretas del cliente para PC (3.9.12.51 en la última versión de GitHub, v39.5.2). El repositorio está archivado, así que no esperes compatibilidad con clientes más nuevos.
+- **Qué dicen las condiciones:** la [licencia de software de Weixin para cuentas de China continental](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) prohíbe iniciar sesión o automatizar mediante software o plugins no autorizados por Tencent (cláusula 8.2.1.6) y permite
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Noticia del lanzamiento del ClawBot oficial, en chino.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Plugin de Tencent con licencia MIT, requisitos y comandos.
+- https://docs.openclaw.ai/channels/wechat
+- Alcance de mensajes directos y aviso de control de acceso (en inglés).
+- https://docs.ollama.com/integrations/openclaw
+- Configuración con Ollama y contexto recomendado (en inglés).
+- https://docs.openclaw.ai/providers/ollama
+- URL nativa de Ollama y llamadas a herramientas (en inglés).
+- https://docs.cowagent.ai/channels/weixin
+- Canal WeChat, ventana de 24 horas y clientes compatibles (en inglés).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Resumen secundario de las condiciones de ClawBot, en chino.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Licencia de Tencent para cuentas de China continental, en chino.
+- https://www.wechat.com/es/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Normas sobre bots y software de terceros para cuentas internacionales.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- Estado del repositorio (archivado).
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Última versión en GitHub y versión de WeChat asociada.
+- https://pypi.org/project/wcferry/
+- Paquete de Python y última versión.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Testimonio sobre el cliente antiguo rechazado.
+- Minisforum Store: UM890 Pro
+- Precios de EE. UU., comprobados el 19 de diciembre de 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- Precios de la UE, comprobados el 19 de diciembre de 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- Precio UE del G3 Plus, comprobado el 19 de diciembre de 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- Precio en EE. UU. del EQ14, comprobado el 19 de diciembre de 2026.
+- https://ollama.com/library/qwen3/tags
+- Tamaños de descarga de Qwen3.
+- No de forma nativa. WeChatFerry requiere Windows y se conecta al cliente de WeChat para Windows mediante inyección de DLL. Los usuarios de macOS pueden ejecutar Windows en una máquina virtual (Parallels o VMware Fusion) para usar esta configuración, con complejidad añadida. La vía oficial ClawBot fu
+- Los términos de servicio de WeChat prohíben los bots automatizados. Las cuentas detectadas usando herramientas de automatización corren el riesgo de suspensión temporal o bloqueo permanente. Úsalo solo con bajo volumen de mensajes para productividad personal — el riesgo de cuenta es real, y esto no 
+- Para la mayoría de usuarios, Qwen3 8B ofrece el mejor equilibrio entre calidad y velocidad — buena comprensión del chino, y el modelo de unos 5,2 GB (Q4) cabe en 8 GB de VRAM o funciona a un ritmo aceptable con 16 GB de RAM en CPU.
+- Sí. WeChatFerry expone los mensajes de grupo junto con el ID de la sala. Filtra mediante `msg.roomid` en qué grupos debe responder el bot, y exige una palabra clave de activación explícita (p. ej. "@ai") para que no responda a cada mensaje del grupo. El plugin oficial ClawBot solo anuncia chats indi
+- Para un asistente ligero con Qwen3 4B, cualquier PC Windows moderno con 16 GB de RAM es suficiente — un mini PC N150 económico como el GMKtec G3 Plus (329,99 € con 16 GB, comprobado el 19 de diciembre de 2026) cubre esto. Para que Qwen3 8B se sienta ágil y para funcionamiento 24/7 permanente, 32 GB 
+- No. WeChatFerry es un enfoque de automatización/integración no oficial, no una API oficial de bots de WeChat. Úsalo con precaución, mantén el volumen de mensajes bajo y personal, y sé consciente del riesgo de cuenta que conlleva cualquier automatización no oficial. La opción oficial de Tencent es el
+- ¿Puedo conectar WeChat a un modelo local sin WeChatFerry?
+- Sí, si el plugin ClawBot de Tencent está disponible en tu cuenta. Conecta WeChat con OpenClaw, que puede ejecutar un modelo en Ollama en tu propio ordenador. Cubre chats individuales y los mensajes siguen pasando por los servidores de Tencent.
+- No de forma nativa. WeChatFerry requiere Windows y se conecta al cliente de WeChat para Windows mediante inyección de DLL. Los usuarios de macOS pueden ejecutar Windows en una máquina virtual (Parallels o VMware Fusion) para usar esta configuración, con complejidad añadida. La vía oficial ClawBot fu
+- Los términos de servicio de WeChat prohíben los bots automatizados. Las cuentas detectadas usando herramientas de automatización corren el riesgo de suspensión temporal o bloqueo permanente. Úsalo solo con bajo volumen de mensajes para productividad personal — el riesgo de cuenta es real, y esto no 
+- Para la mayoría de usuarios, Qwen3 8B ofrece el mejor equilibrio entre calidad y velocidad — buena comprensión del chino, y el modelo de unos 5,2 GB (Q4) cabe en 8 GB de VRAM o funciona a un ritmo aceptable con 16 GB de RAM en CPU.
+- Sí. WeChatFerry expone los mensajes de grupo junto con el ID de la sala. Filtra mediante `msg.roomid` en qué grupos debe responder el bot, y exige una palabra clave de activación explícita (p. ej. "@ai") para que no responda a cada mensaje del grupo. El plugin oficial ClawBot solo anuncia chats indi
+- Para un asistente ligero con Qwen3 4B, cualquier PC Windows moderno con 16 GB de RAM es suficiente — un mini PC N150 económico como el GMKtec G3 Plus (329,99 € con 16 GB, comprobado el 19 de diciembre de 2026) cubre esto. Para que Qwen3 8B se sienta ágil y para funcionamiento 24/7 permanente, 32 GB 
+- No. WeChatFerry es un enfoque de automatización/integración no oficial, no una API oficial de bots de WeChat. Úsalo con precaución, mantén el volumen de mensajes bajo y personal, y sé consciente del riesgo de cuenta que conlleva cualquier automatización no oficial. La opción oficial de Tencent es el
+- ¿Puedo conectar WeChat a un modelo local sin WeChatFerry?
+- Sí, si el plugin ClawBot de Tencent está disponible en tu cuenta. Conecta WeChat con OpenClaw, que puede ejecutar un modelo en Ollama en tu propio ordenador. Cubre chats individuales y los mensajes siguen pasando por los servidores de Tencent.
+- Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.
+- 로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다.
+- **네. Ollama와 Qwen3로 클라우드 LLM API 없이 내 PC에서 위챗 비서를 돌릴 수 있습니다.** 텐센트 공식 ClawBot 플러그인(1:1 전용) 또는 Windows용 기존 WeChatFerry(보관 처리되어 계정 위험이 더 큼)를 사용합니다.
+- WeChatFerry(Windows 전용)로 위챗 PC 클라이언트에 연결하고, 로컬 HTTP API를 통해 Ollama에 연결한 뒤, 수신 메시지를 Qwen3 모델로 전달합니다. Python에 익숙한 사람이라면 설정에 약 30~60분이 걸립니다. 코드보다 중요한 것은 하드웨어 선택입니다 — 가벼운 비서라면 저가형 N150 박스로 충분하지만, 진짜 상시 가동되는 로컬 AI 서버를 원한다면 Ryzen급 기기에 투자할 가치가 있습니다. 이제 텐센트 공식 ClawBot 플러그인이라는 두 번째 방법이 있고 WeChatFerry 저장소는 보관
+- WeChatFerry: Windows 위챗에 연결하는 라이브러리. 저장소는 보관 처리되었으며(마지막 업데이트 2026년 7월 10일), GitHub 최신 릴리스는 위챗 클라이언트 3.9.12.51에 맞춰져 있습니다
+- $479(베어본)–$1,039(32GB+1TB)
+- 로컬 모델로 가능한 방법은 두 가지입니다. OpenClaw와 Ollama를 쓰는 텐센트 공식 ClawBot 플러그인(1:1 채팅) 또는 Windows의 WeChatFerry + Ollama + Qwen3(저장소는 현재 보관 처리됨)입니다
+- 실제 필요에 맞게 하드웨어를 구매하세요: 저가형 N150 기기(GMKtec G3 Plus, 16GB 구성 $329.99, 2026년 12월 19일 확인)면 가벼운 Qwen3 4B 비서에 충분합니다
+- 단순한 봇을 넘어서는 상시 가동 로컬 AI 서버를 원한다면 Minisforum UM890 Pro(32GB+1TB 구성 $1,039, 2026년 12월 19일 확인)가 더 나은 투자입니다. 가격은 약 3배지만 여유 공간의 수준 자체가 다릅니다
+- WeChatFerry는 더 이상 유지 관리되지 않습니다. [GitHub 저장소](https://github.com/lich0821/WeChatFerry)는 보관 처리(읽기 전용)되었고 마지막 업데이트는 2026년 7월 10일로 3개월이 넘었습니다. 2025년 10월에는 WeChat 3.9.12가 버전이 낮다며 로그인되지 않는다는 [사용자 보고](https://github.com/Hello-Mr-Crab/pywechat/issues/112)도 있었습니다. 구축하거나 장비를 사기 전에 직접 확인하세요.
+- 공식 방법: WeChat ClawBot과 로컬 모델
+- **텐센트는 2026년 3월 22일 개인 위챗용 공식 ClawBot 플러그인을 출시했습니다**([IT之家 기사, 중국어](https://www.ithome.com/0/931/431.htm)). [openclaw-weixin 플러그인](https://github.com/Tencent/openclaw-weixin)이 위챗을 OpenClaw에 연결하고, OpenClaw는 내 컴퓨터에서 [Ollama](https://docs.ollama.com/integrations/openclaw)가 제공하는 모델을 사용할 수 있어 클라우드 LLM AP
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **1:1 채팅 전용:** [OpenClaw의 위챗 문서](https://docs.openclaw.ai/channels/wechat)(영어)는 다이렉트 채팅만 안내하며 그룹 채팅은 포함되지 않습니다.
+- **메시지를 보낼 수 있는 사람 제한:** 같은 문서는 플러그인 2.4.8이 OpenClaw 페어링 어댑터를 등록하지 않아 페어링 명령으로 DM 발신자를 통제할 수 없다고 경고합니다. 사용 중인 버전에서 확인하고 두 번째 계정으로 테스트하세요.
+- **메모리:** [Ollama는 로컬 모델로 OpenClaw를 쓸 때 컨텍스트 64k 토큰 이상을 권장](https://docs.ollama.com/integrations/openclaw)합니다. 일반 채팅보다 훨씬 많은 메모리가 필요하므로 16GB 기기를 믿기 전에 시험하세요.
+- **Ollama URL:** `/v1` 없는 기본 주소를 사용하세요. [OpenClaw에 따르면](https://docs.openclaw.ai/providers/ollama) OpenAI 호환 경로는 도구 호출을 깨뜨립니다.
+- **다른 에이전트:** [CowAgent](https://docs.cowagent.ai/channels/weixin)도 공식 위챗 채널(8.0.69 이상, 1:1)을 사용합니다. 먼저 메시지를 보내는 것은 사용자의 마지막 메시지 후 24시간 이내로 제한되며 로컬 Ollama 모델을 지원합니다.
+- 공식 채널이라도 제한이 없다는 보장은 없으며 메시지는 여전히 텐센트를 거칩니다. [PANews의 ClawBot 약관 요약(중국어)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a)에 따르면 텐센트는 메시지 통로를 제공하고 보안 검사를 하며 IP 주소, 기기, 작업 기록을 남기고 서비스를 제한하거나 종료할 수 있습니다.
+- **Minisforum UM890 Pro는 이 프로젝트가 소규모 실험을 넘어 발전할 경우 특히 적합합니다.** AMD Ryzen 9 8945HS(8코어/16스레드)에 Radeon 780M 그래픽, 최대 96GB를 지원하는 DDR5 SO-DIMM 슬롯 2개, PCIe 4.0 M.2 SSD 슬롯 2개, 듀얼 2.5GbE 네트워킹을 결합했습니다. 2026년 12월 19일 확인 기준 [Minisforum 미국 스토어](https://store.minisforum.com/products/minisforum-um890pro-mini-pc)의 
+- **위챗 비서가 정말로 유일한 진지한 작업이라면, N150 미니PC가 훨씬 저렴하면서도 제 역할을 합니다.** 현실적인 선택지는 두 가지입니다: GMKtec G3 Plus(2026년 12월 19일 확인, [GMKtec EU 스토어](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150) 16GB+512GB €329.99, 미국 스토어 $329.99; RAM은 32GB까지 교체 가능한 DDR4 SO-DIMM으로, 납땜형 경쟁 제품 대비 실질적인 
+- 시작하기 전에 필요한 하드웨어와 소프트웨어:\n\n- **Windows 10/11** (WeChatFerry 필수 요건 — 이 아키텍처는 근본적으로 Windows 기반입니다)\n- **위챗 PC 클라이언트**(WeChatFerry 방식에만 필요) — GitHub 최신 릴리스(v39.5.2)는 위챗 3.9.12.51에 맞춰져 있으며, 보관 처리된 저장소는 이후 버전을 따라가지 않습니다\n- **Python 3.10 이상**\n- 같은 기기에 **Ollama** 설치\n- CPU에서 Qwen3 8B를 원활하게 실행하려면 **16GB R
+- 이 최소한의 동작하는 봇 코드는 WeChatFerry로 메시지를 수신하고 Ollama의 HTTP API로 응답을 생성하며, 모든 메시지에 응답하지 않도록 간단한 다중 턴 메모리와 트리거 키워드를 갖추고 있습니다:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconv
+- **위챗 클라이언트 버전 의존성:** WeChatFerry는 특정 위챗 PC 클라이언트 버전에서만 동작합니다(GitHub 최신 릴리스 v39.5.2 기준 3.9.12.51). 저장소가 보관 처리되었으므로 새 클라이언트 지원은 기대하기 어렵습니다.
+- **약관 내용:** [중국 본토 계정용 Weixin 소프트웨어 라이선스](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN)는 텐센트가 승인하지 않은 소프트웨어나 플러그인으로 로그인·자동화하는 것을 금지하고(8.2.1.6), 경고, 기능 제한, 계정 정지를 허용합니다(8.5.1). 국제 계정용 [WeChat 이용 제한 정책](https://www.wechat.com/ko/acceptable_use_policy.html)도 자동화 봇과 무단 서드
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- MIT 라이선스 텐센트 플러그인, 요구 사항과 설치 명령.
+- https://docs.openclaw.ai/channels/wechat
+- https://docs.ollama.com/integrations/openclaw
+- https://docs.openclaw.ai/providers/ollama
+- Ollama 기본 URL과 도구 호출(영어).
+- https://docs.cowagent.ai/channels/weixin
+- 위챗 채널, 24시간 제한, 지원 클라이언트(영어).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- https://www.wechat.com/ko/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- https://pypi.org/project/wcferry/
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- 구버전 클라이언트 로그인 거부에 관한 사용자 보고.
+- Minisforum Store: UM890 Pro
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- G3 Plus EU 가격, 2026년 12월 19일 확인.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- EQ14 미국 가격, 2026년 12월 19일 확인.
+- https://ollama.com/library/qwen3/tags
+- 네이티브로는 동작하지 않습니다. WeChatFerry는 Windows가 필요하며 DLL 인젝션을 통해 Windows용 위챗 PC 클라이언트에 연결합니다. macOS 사용자는 가상머신(Parallels 또는 VMware Fusion)에서 Windows를 실행하여 이 구성을 사용할 수 있지만 복잡성이 추가됩니다. 공식 ClawBot 방식은 OpenClaw를 통해 동작하며 OpenClaw는 macOS와 Linux에도 설치할 수 있습니다.
+- 위챗 이용약관은 자동화된 봇을 금지합니다. 자동화 도구 사용이 탐지된 계정은 일시 정지나 영구 차단의 위험이 있습니다. 낮은 메시지량의 개인 생산성 향상 용도로만 사용하세요 — 계정 위험은 실재하며, 이는 공식적으로 승인된 통합이 아닙니다. 중국 본토 계정용 라이선스는 무단 소프트웨어 사용에 대해 경고, 기능 제한, 정지를 허용합니다.
+- 대부분의 사용자에게는 Qwen3 8B가 품질과 속도의 최적 균형을 제공합니다 — 중국어 이해력이 뛰어나며, 약 5.2GB(Q4)의 모델은 8GB VRAM에 들어가거나 16GB CPU RAM에서 받아들일 만한 속도로 동작합니다.
+- 네. WeChatFerry는 방 ID와 함께 그룹 메시지를 노출합니다. `msg.roomid`로 봇이 응답해야 할 그룹을 필터링하고, 모든 그룹 메시지에 반응하지 않도록 명시적인 트리거 키워드(예: "@ai")를 요구하세요. 공식 ClawBot 플러그인은 1:1 채팅만 안내합니다.
+- 가벼운 Qwen3 4B 비서라면 16GB RAM을 갖춘 현행 Windows PC로 충분합니다 — GMKtec G3 Plus 같은 저가형 N150 미니PC(16GB 구성 $329.99, 2026년 12월 19일 확인)가 이를 충족합니다. Qwen3 8B가 반응성 있게 느껴지고 24/7 상시 가동을 원한다면, 32GB RAM과 Ryzen급 CPU가 더 나은 투자입니다 — 이 등급에서 저희의 선택은 Minisforum UM890 Pro(32GB+1TB 구성 $1,039, 2026년 12월 19일 확인)입니다.
+- 아닙니다. WeChatFerry는 비공식 자동화/통합 방식이며 공식 위챗 봇 API가 아닙니다. 신중하게 사용하고, 메시지량을 낮고 개인적인 수준으로 유지하며, 모든 비공식 자동화에 따르는 계정 위험을 이해하세요. 텐센트의 공식 방법은 위에서 설명한 ClawBot 플러그인입니다.
+- WeChatFerry 없이 위챗을 로컬 모델에 연결할 수 있나요?
+- 네, 계정에서 텐센트 ClawBot 플러그인을 사용할 수 있다면 가능합니다. 위챗을 OpenClaw에 연결하고 OpenClaw는 내 컴퓨터의 Ollama에서 모델을 실행할 수 있습니다. 1:1 채팅이 대상이며 메시지는 여전히 텐센트 서버를 거칩니다.
+- 네이티브로는 동작하지 않습니다. WeChatFerry는 Windows가 필요하며 DLL 인젝션을 통해 Windows용 위챗 PC 클라이언트에 연결합니다. macOS 사용자는 가상머신(Parallels 또는 VMware Fusion)에서 Windows를 실행하여 이 구성을 사용할 수 있지만 복잡성이 추가됩니다. 공식 ClawBot 방식은 OpenClaw를 통해 동작하며 OpenClaw는 macOS와 Linux에도 설치할 수 있습니다.
+- 위챗 이용약관은 자동화된 봇을 금지합니다. 자동화 도구 사용이 탐지된 계정은 일시 정지나 영구 차단의 위험이 있습니다. 낮은 메시지량의 개인 생산성 향상 용도로만 사용하세요 — 계정 위험은 실재하며, 이는 공식적으로 승인된 통합이 아닙니다. 중국 본토 계정용 라이선스는 무단 소프트웨어 사용에 대해 경고, 기능 제한, 정지를 허용합니다.
+- 대부분의 사용자에게는 Qwen3 8B가 품질과 속도의 최적 균형을 제공합니다 — 중국어 이해력이 뛰어나며, 약 5.2GB(Q4)의 모델은 8GB VRAM에 들어가거나 16GB CPU RAM에서 받아들일 만한 속도로 동작합니다.
+- 네. WeChatFerry는 방 ID와 함께 그룹 메시지를 노출합니다. `msg.roomid`로 봇이 응답해야 할 그룹을 필터링하고, 모든 그룹 메시지에 반응하지 않도록 명시적인 트리거 키워드(예: "@ai")를 요구하세요. 공식 ClawBot 플러그인은 1:1 채팅만 안내합니다.
+- 가벼운 Qwen3 4B 비서라면 16GB RAM을 갖춘 현행 Windows PC로 충분합니다 — GMKtec G3 Plus 같은 저가형 N150 미니PC(16GB 구성 $329.99, 2026년 12월 19일 확인)가 이를 충족합니다. Qwen3 8B가 반응성 있게 느껴지고 24/7 상시 가동을 원한다면, 32GB RAM과 Ryzen급 CPU가 더 나은 투자입니다 — 이 등급에서 저희의 선택은 Minisforum UM890 Pro(32GB+1TB 구성 $1,039, 2026년 12월 19일 확인)입니다.
+- 아닙니다. WeChatFerry는 비공식 자동화/통합 방식이며 공식 위챗 봇 API가 아닙니다. 신중하게 사용하고, 메시지량을 낮고 개인적인 수준으로 유지하며, 모든 비공식 자동화에 따르는 계정 위험을 이해하세요. 텐센트의 공식 방법은 위에서 설명한 ClawBot 플러그인입니다.
+- WeChatFerry 없이 위챗을 로컬 모델에 연결할 수 있나요?
+- 네, 계정에서 텐센트 ClawBot 플러그인을 사용할 수 있다면 가능합니다. 위챗을 OpenClaw에 연결하고 OpenClaw는 내 컴퓨터의 Ollama에서 모델을 실행할 수 있습니다. 1:1 채팅이 대상이며 메시지는 여전히 텐센트 서버를 거칩니다.
+- 로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다.
+- Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.
+- **Sim. Com Ollama e Qwen3 você roda um assistente do WeChat no seu próprio PC, sem API de LLM na nuvem.** Use o plugin oficial ClawBot da Tencent (conversas individuais) ou, no Windows, o antigo WeChatFerry, arquivado e com mais risco para a conta.
+- Use o WeChatFerry (somente Windows) para se conectar ao cliente do WeChat no PC, conecte-o ao Ollama via API HTTP local e encaminhe as mensagens recebidas para um modelo Qwen3. A configuração leva de 30 a 60 minutos para quem tem familiaridade com Python. A decisão de hardware importa mais que o cód
+- WeChatFerry: uma biblioteca que se conecta ao WeChat no Windows. O repositório está arquivado (última atualização em 10 de julho de 2026); a última versão no GitHub corresponde ao cliente WeChat 3.9.12.51
+- US$ 479–1.039 (loja dos EUA; no Brasil há impostos)
+- US$ 329,99 (16 GB, loja dos EUA)
+- Há dois caminhos com um modelo local: o plugin oficial ClawBot da Tencent com OpenClaw e Ollama (conversas individuais) ou WeChatFerry + Ollama + Qwen3 no Windows, cujo repositório já está arquivado
+- Compre o hardware pela tarefa real: uma máquina N150 econômica (GMKtec G3 Plus, US$ 329,99 com 16 GB na loja dos EUA, verificado em 19 de dezembro de 2026) já basta para um assistente leve com Qwen3 4B
+- Para um servidor de IA local sempre ativo que cresça além de um bot simples, o Minisforum UM890 Pro (US$ 1.039 com 32 GB e 1 TB na loja dos EUA, verificado em 19 de dezembro de 2026) é o melhor investimento: cerca de 3 vezes o preço, mas outra classe de capacidade
+- O WeChatFerry não é mais mantido: o [repositório no GitHub](https://github.com/lich0821/WeChatFerry) está arquivado (somente leitura), com a última atualização em 10 de julho de 2026, há mais de três meses. Um usuário [relatou](https://github.com/Hello-Mr-Crab/pywechat/issues/112) em outubro de 2025
+- O caminho oficial: WeChat ClawBot com um modelo local
+- **Em 22 de março de 2026, a Tencent lançou um plugin ClawBot oficial para o WeChat pessoal** ([reportagem do IT之家, em chinês](https://www.ithome.com/0/931/431.htm)). O [plugin openclaw-weixin](https://github.com/Tencent/openclaw-weixin) conecta o WeChat ao OpenClaw, que pode usar um modelo servido p
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **Só conversas individuais:** a [página do WeChat no OpenClaw](https://docs.openclaw.ai/channels/wechat) (em inglês) anuncia mensagens diretas, não grupos.
+- **Limite quem pode escrever:** a mesma página avisa que o plugin 2.4.8 não registra um adaptador de pareamento do OpenClaw, então esses comandos não controlam quem envia mensagens diretas. Confira na sua versão e teste de uma segunda conta.
+- **Memória:** o [Ollama recomenda pelo menos 64k tokens de contexto](https://docs.ollama.com/integrations/openclaw) para o OpenClaw com modelos locais, o que exige bem mais memória que um chat simples. Teste antes de contar com uma máquina de 16 GB.
+- **URL do Ollama:** use o endereço nativo sem `/v1`; o [OpenClaw avisa](https://docs.openclaw.ai/providers/ollama) que o caminho compatível com OpenAI quebra a chamada de ferramentas.
+- **Agente alternativo:** o [CowAgent](https://docs.cowagent.ai/channels/weixin) também usa o canal oficial do WeChat (8.0.69 ou superior, conversas individuais). Só envia mensagens por conta própria nas 24 horas após a sua última mensagem e aceita modelos locais do Ollama.
+- Um canal oficial não garante que não haverá restrições, e as mensagens continuam passando pela Tencent. Segundo o [resumo dos termos do ClawBot feito pelo PANews (em chinês)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a), a Tencent fornece o canal de mensagens, faz veri
+- **O Minisforum UM890 Pro é especialmente adequado se este projeto for crescer além de um pequeno experimento.** Ele combina um AMD Ryzen 9 8945HS (8 núcleos/16 threads) com gráficos Radeon 780M, dois slots SO-DIMM DDR5 com suporte a até 96 GB, dois slots SSD M.2 PCIe 4.0 e rede dupla de 2,5GbE. Em 1
+- **Se o assistente do WeChat é realmente sua única carga séria, um mini PC N150 é bem mais barato e ainda dá conta do recado.** Duas opções reais: o GMKtec G3 Plus (a RAM é um SO-DIMM DDR4 substituível até 32 GB, uma vantagem real sobre rivais com RAM soldada) e o Beelink EQ14 (rede dupla 2,5GbE, mas
+- Hardware e software necessários antes de começar:\n\n- **Windows 10/11** (exigência do WeChatFerry — essa arquitetura é fundamentalmente baseada em Windows)\n- **Cliente do WeChat para PC**, só para o caminho WeChatFerry: a última versão no GitHub (v39.5.2) corresponde ao WeChat 3.9.12.51, e o repos
+- O código mínimo funcional usa o WeChatFerry para receber mensagens e a API HTTP do Ollama para gerar respostas, com memória básica de múltiplas interações e uma palavra-chave de gatilho para que o bot não responda a toda mensagem:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry 
+- **Dependência da versão do cliente do WeChat:** o WeChatFerry só funciona com versões específicas do cliente para PC (3.9.12.51 na última versão no GitHub, v39.5.2). O repositório está arquivado, então não espere suporte a clientes mais novos.
+- **O que dizem os termos:** a [licença de software do Weixin para contas da China continental](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) proíbe entrar ou automatizar por software ou plugins não autorizados pela Tencent (cláusula 8.2.1.6) e permite advertência, lim
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Reportagem sobre o lançamento do ClawBot oficial, em chinês.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Plugin da Tencent com licença MIT, requisitos e comandos.
+- https://docs.openclaw.ai/channels/wechat
+- Escopo de mensagens diretas e aviso de controle de acesso (em inglês).
+- https://docs.ollama.com/integrations/openclaw
+- Configuração com Ollama e contexto recomendado (em inglês).
+- https://docs.openclaw.ai/providers/ollama
+- URL nativa do Ollama e chamada de ferramentas (em inglês).
+- https://docs.cowagent.ai/channels/weixin
+- Canal WeChat, janela de 24 horas e clientes aceitos (em inglês).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Resumo secundário dos termos do ClawBot, em chinês.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Licença da Tencent para contas da China continental, em chinês.
+- https://www.wechat.com/pt_BR/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Regras sobre bots e software de terceiros para contas internacionais.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- Situação do repositório (arquivado).
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Última versão no GitHub e versão correspondente do WeChat.
+- https://pypi.org/project/wcferry/
+- Pacote Python e versão mais recente.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Relato sobre o cliente antigo recusado no login.
+- Minisforum Store: UM890 Pro
+- Preços nos EUA, verificados em 19 de dezembro de 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- Preços na UE, verificados em 19 de dezembro de 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- Preço na UE do G3 Plus, verificado em 19 de dezembro de 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- Preço nos EUA do EQ14, verificado em 19 de dezembro de 2026.
+- https://ollama.com/library/qwen3/tags
+- Tamanhos de download do Qwen3.
+- Não nativamente. O WeChatFerry exige Windows e se conecta ao cliente WeChat para Windows via injeção de DLL. Usuários de macOS podem rodar o Windows em uma máquina virtual (Parallels ou VMware Fusion) para usar essa configuração, com complexidade adicional. O caminho oficial ClawBot roda pelo OpenCl
+- Os termos de uso do WeChat proíbem bots automatizados. Contas detectadas usando ferramentas de automação correm o risco de suspensão temporária ou banimento permanente. Use isso apenas em baixo volume de mensagens para produtividade pessoal — o risco de conta é real, e isso não é uma integração ofic
+- Para a maioria dos usuários, o Qwen3 8B oferece o melhor equilíbrio entre qualidade e velocidade — boa compreensão do chinês, e o modelo de cerca de 5,2 GB (Q4) cabe em 8 GB de VRAM ou roda em ritmo aceitável com 16 GB de RAM na CPU.
+- Sim. O WeChatFerry expõe mensagens de grupo junto com um ID de sala. Filtre via `msg.roomid` em quais grupos o bot deve responder, e exija uma palavra-chave de gatilho explícita (ex.: "@ai") para que ele não responda a toda mensagem do grupo. O plugin oficial ClawBot anuncia apenas conversas individ
+- Para um assistente leve com Qwen3 4B, qualquer PC Windows moderno com 16 GB de RAM já basta — um mini PC N150 econômico como o GMKtec G3 Plus cobre isso. Para o Qwen3 8B parecer responsivo e para operação 24/7 permanente, 32 GB de RAM e uma CPU classe Ryzen são o melhor investimento — nossa escolha 
+- Não. O WeChatFerry é uma abordagem de automação/integração não oficial, não uma API oficial de bots do WeChat. Use com cautela, mantenha o volume de mensagens baixo e pessoal, e esteja ciente do risco de conta que acompanha qualquer automação não oficial. A opção oficial da Tencent é o plugin ClawBo
+- Posso conectar o WeChat a um modelo local sem o WeChatFerry?
+- Sim, se o plugin ClawBot da Tencent estiver disponível na sua conta. Ele conecta o WeChat ao OpenClaw, que pode rodar um modelo no Ollama do seu próprio computador. Cobre conversas individuais, e as mensagens continuam passando pelos servidores da Tencent.
+- Não nativamente. O WeChatFerry exige Windows e se conecta ao cliente WeChat para Windows via injeção de DLL. Usuários de macOS podem rodar o Windows em uma máquina virtual (Parallels ou VMware Fusion) para usar essa configuração, com complexidade adicional. O caminho oficial ClawBot roda pelo OpenCl
+- Os termos de uso do WeChat proíbem bots automatizados. Contas detectadas usando ferramentas de automação correm o risco de suspensão temporária ou banimento permanente. Use isso apenas em baixo volume de mensagens para produtividade pessoal — o risco de conta é real, e isso não é uma integração ofic
+- Para a maioria dos usuários, o Qwen3 8B oferece o melhor equilíbrio entre qualidade e velocidade — boa compreensão do chinês, e o modelo de cerca de 5,2 GB (Q4) cabe em 8 GB de VRAM ou roda em ritmo aceitável com 16 GB de RAM na CPU.
+- Sim. O WeChatFerry expõe mensagens de grupo junto com um ID de sala. Filtre via `msg.roomid` em quais grupos o bot deve responder, e exija uma palavra-chave de gatilho explícita (ex.: "@ai") para que ele não responda a toda mensagem do grupo. O plugin oficial ClawBot anuncia apenas conversas individ
+- Para um assistente leve com Qwen3 4B, qualquer PC Windows moderno com 16 GB de RAM já basta — um mini PC N150 econômico como o GMKtec G3 Plus cobre isso. Para o Qwen3 8B parecer responsivo e para operação 24/7 permanente, 32 GB de RAM e uma CPU classe Ryzen são o melhor investimento — nossa escolha 
+- Não. O WeChatFerry é uma abordagem de automação/integração não oficial, não uma API oficial de bots do WeChat. Use com cautela, mantenha o volume de mensagens baixo e pessoal, e esteja ciente do risco de conta que acompanha qualquer automação não oficial. A opção oficial da Tencent é o plugin ClawBo
+- Posso conectar o WeChat a um modelo local sem o WeChatFerry?
+- Sim, se o plugin ClawBot da Tencent estiver disponível na sua conta. Ele conecta o WeChat ao OpenClaw, que pode rodar um modelo no Ollama do seu próprio computador. Cobre conversas individuais, e as mensagens continuam passando pelos servidores da Tencent.
+- Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.
+- مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة.
+- **نعم. يمكن تشغيل مساعد WeChat على جهازك باستخدام Ollama وQwen3 دون أي API سحابي للنماذج.** استخدم إضافة ClawBot الرسمية من Tencent (محادثات فردية فقط) أو WeChatFerry الأقدم على Windows، وهو مؤرشف ومخاطره على الحساب أعلى.
+- استخدم WeChatFerry (يعمل على Windows فقط) للاتصال بعميل WeChat لسطح المكتب، ثم اربطه بـ Ollama عبر واجهة HTTP محلية، ووجّه الرسائل الواردة إلى نموذج Qwen3. يستغرق الإعداد نحو 30 إلى 60 دقيقة لمن لديه إلمام بلغة Python. قرار الأجهزة أهم من الكود نفسه: جهاز N150 اقتصادي يكفي لمساعد خفيف؛ أما جهاز من ف
+- WeChatFerry: مكتبة للربط بعميل WeChat على Windows. مستودعها مؤرشف (آخر تحديث 10 يوليو 2026)، وآخر إصدار على GitHub يطابق عميل WeChat رقم 3.9.12.51
+- $479 (بدون ذاكرة) – $1,039 (مع 32GB و1TB)
+- هناك طريقان مع نموذج محلي: إضافة ClawBot الرسمية من Tencent مع OpenClaw وOllama (محادثات فردية)، أو WeChatFerry مع Ollama وQwen3 على Windows، ومستودعه الآن مؤرشف
+- اشترِ الجهاز وفق الاستخدام الفعلي: جهاز N150 اقتصادي (GMKtec G3 Plus، ‏$329.99 بذاكرة 16GB، تم التحقق في 19 ديسمبر 2026) يكفي لمساعد خفيف بنموذج Qwen3 4B
+- لخادم ذكاء اصطناعي محلي يعمل باستمرار ويتجاوز مجرد بوت بسيط، يُعد Minisforum UM890 Pro (‏$1,039 مع 32GB و1TB، تم التحقق في 19 ديسمبر 2026) الاستثمار الأفضل: بسعر يقارب 3 أضعاف، لكن بمستوى مختلف تمامًا من السعة
+- لم يعد WeChatFerry يُصان: [مستودعه على GitHub](https://github.com/lich0821/WeChatFerry) مؤرشف (للقراءة فقط)، وآخر تحديث له في 10 يوليو 2026، أي منذ أكثر من ثلاثة أشهر. وأبلغ [أحد المستخدمين](https://github.com/Hello-Mr-Crab/pywechat/issues/112) في أكتوبر 2025 أن WeChat 3.9.12 رفض تسجيل الدخول لأنه ق
+- الطريق الرسمي: WeChat ClawBot مع نموذج محلي
+- **أطلقت Tencent في 22 مارس 2026 إضافة ClawBot الرسمية لحسابات WeChat الشخصية** ([تقرير IT之家 بالصينية](https://www.ithome.com/0/931/431.htm)). تربط [إضافة openclaw-weixin](https://github.com/Tencent/openclaw-weixin) بين WeChat وOpenClaw، ويستطيع OpenClaw استخدام نموذج يقدّمه [Ollama](https://docs.oll
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **محادثات فردية فقط:** تذكر [صفحة WeChat في OpenClaw](https://docs.openclaw.ai/channels/wechat) (بالإنجليزية) المحادثات المباشرة لا المجموعات.
+- **قيّد من يستطيع المراسلة:** تحذّر الصفحة نفسها من أن الإضافة 2.4.8 لا تسجّل مُهايئ الإقران في OpenClaw، فلا تتحكم أوامر الإقران فيمن يرسل رسائل مباشرة. تحقق من إصدارك واختبر من حساب ثانٍ.
+- **الذاكرة:** [يوصي Ollama بسياق لا يقل عن 64k رمز](https://docs.ollama.com/integrations/openclaw) لـ OpenClaw مع النماذج المحلية، وهذا يتطلب ذاكرة أكبر بكثير من الدردشة العادية. اختبر قبل الاعتماد على جهاز بذاكرة 16GB.
+- **عنوان Ollama:** استخدم العنوان الأصلي دون `/v1`؛ [تحذّر OpenClaw](https://docs.openclaw.ai/providers/ollama) من أن المسار المتوافق مع OpenAI يعطّل استدعاء الأدوات.
+- **وكيل بديل:** يستخدم [CowAgent](https://docs.cowagent.ai/channels/weixin) أيضًا قناة WeChat الرسمية (8.0.69 أو أحدث، محادثات فردية). لا يرسل من تلقاء نفسه إلا خلال 24 ساعة من آخر رسالة منك، ويدعم نماذج Ollama المحلية.
+- القناة الرسمية لا تضمن عدم التقييد، والرسائل تمر عبر Tencent. وفقًا [لملخص PANews لشروط ClawBot (بالصينية)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a)، توفّر Tencent قناة الرسائل وتجري فحوص أمان وتسجّل عنوان IP والجهاز والعمليات، ولها أن تقيّد الخدمة أو تنهيها.
+- **يناسب Minisforum UM890 Pro بشكل خاص إذا كان هذا المشروع سينمو إلى ما هو أبعد من تجربة صغيرة.** يجمع بين معالج AMD Ryzen 9 8945HS (8 أنوية/16 خيطًا) ورسومات Radeon 780M، وفتحتَي SO-DIMM من نوع DDR5 تدعمان حتى 96GB، وفتحتَي SSD من نوع M.2 بمعيار PCIe 4.0، وشبكة مزدوجة بسرعة 2.5GbE. في 19 ديسمبر 2026
+- **إذا كان مساعد WeChat فعليًا هو مهمتك الجادة الوحيدة، فإن جهاز N150 المصغّر أرخص بكثير ويكفي للمهمة.** هناك خياران حقيقيان: GMKtec G3 Plus (ذاكرته من نوع DDR4 SO-DIMM قابلة للاستبدال حتى 32GB، وهي ميزة حقيقية مقارنةً بالمنافسين ذوي الذاكرة الملحومة) وBeelink EQ14 (شبكة مزدوجة بسرعة 2.5GbE لكن بحد أ
+- الأجهزة والبرمجيات المطلوبة قبل البدء:\n\n- **Windows 10/11** (شرط أساسي لـ WeChatFerry — هذه البنية تعتمد بشكل جوهري على Windows)\n- **عميل WeChat لسطح المكتب**، لطريق WeChatFerry فقط: آخر إصدار على GitHub (v39.5.2) يطابق WeChat 3.9.12.51، والمستودع المؤرشف لن يتابع الإصدارات الأحدث\n- **بايثون 3.1
+- يستخدم هذا الكود الأدنى العامل WeChatFerry لاستقبال الرسائل وواجهة برمجة تطبيقات HTTP الخاصة بـ Ollama لتوليد الردود، مع ذاكرة بسيطة متعددة الأدوار وكلمة تفعيل محفّزة كي لا يرد البوت على كل رسالة:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = 
+- **الاعتماد على إصدار عميل WeChat:** لا يعمل WeChatFerry إلا مع إصدارات محددة من عميل سطح المكتب (3.9.12.51 لآخر إصدار على GitHub ‏v39.5.2). المستودع مؤرشف، فلا تتوقع دعم الإصدارات الأحدث.
+- **ما تنص عليه الشروط:** يحظر [ترخيص برنامج Weixin لحسابات البر الرئيسي الصيني](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) تسجيل الدخول أو الأتمتة عبر برامج أو إضافات لم تصرّح بها Tencent (البند 8.2.1.6)، ويجيز التحذير أو تقييد الوظائف أو حظر الحساب (8.5.1). كما تح
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- تقرير عن إطلاق ClawBot الرسمي، بالصينية.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- إضافة Tencent برخصة MIT، والمتطلبات وأوامر التثبيت.
+- https://docs.openclaw.ai/channels/wechat
+- نطاق المحادثات المباشرة وتحذير التحكم في الوصول (بالإنجليزية).
+- https://docs.ollama.com/integrations/openclaw
+- الإعداد مع Ollama والسياق الموصى به (بالإنجليزية).
+- https://docs.openclaw.ai/providers/ollama
+- عنوان Ollama الأصلي واستدعاء الأدوات (بالإنجليزية).
+- https://docs.cowagent.ai/channels/weixin
+- قناة WeChat ونافذة 24 ساعة والعملاء المدعومون (بالإنجليزية).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- ملخص ثانوي لشروط ClawBot، بالصينية.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- ترخيص Tencent لحسابات البر الرئيسي، بالصينية.
+- https://www.wechat.com/ar/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- قواعد البوتات وبرامج الجهات الخارجية للحسابات الدولية.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- آخر إصدار على GitHub وإصدار WeChat المطابق.
+- https://pypi.org/project/wcferry/
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- بلاغ مستخدم عن رفض تسجيل الدخول بالعميل القديم.
+- Minisforum Store: UM890 Pro
+- أسعار أمريكية، تم التحقق في 19 ديسمبر 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- أسعار أوروبية، تم التحقق في 19 ديسمبر 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- سعر G3 Plus الأوروبي، تم التحقق في 19 ديسمبر 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- سعر EQ14 الأمريكي، تم التحقق في 19 ديسمبر 2026.
+- https://ollama.com/library/qwen3/tags
+- لا يعمل بشكل أصلي. يتطلب WeChatFerry نظام Windows ويتصل بعميل WeChat لنظام Windows عبر حقن DLL. يمكن لمستخدمي macOS تشغيل Windows داخل جهاز افتراضي (Parallels أو VMware Fusion) لاستخدام هذا الإعداد، مع تعقيد إضافي. أما الطريق الرسمي ClawBot فيعمل عبر OpenClaw الذي يمكن تثبيته على macOS وLinux أيضًا.
+- تحظر شروط استخدام WeChat البوتات الآلية. الحسابات التي يُكتشف استخدامها لأدوات أتمتة تواجه خطر التعليق المؤقت أو الحظر الدائم. استخدمه فقط بحجم رسائل منخفض للإنتاجية الشخصية — خطر الحساب حقيقي، وهذا ليس تكاملًا معتمدًا رسميًا. ويجيز ترخيص Tencent لحسابات البر الرئيسي التحذير أو التقييد أو الحظر بسبب
+- بالنسبة لمعظم المستخدمين، يقدّم Qwen3 8B أفضل توازن بين الجودة والسرعة — فهم قوي للغة الصينية، والنموذج بحجم نحو 5.2GB (بصيغة Q4) يتسع في 8GB من VRAM أو يعمل بوتيرة مقبولة مع 16GB من ذاكرة المعالج.
+- نعم. يكشف WeChatFerry عن رسائل المجموعات مع معرّف الغرفة. صفِّ عبر `msg.roomid` المجموعات التي يجب أن يرد فيها البوت، واشترط كلمة تفعيل محفّزة صريحة (مثل "@ai") كي لا يرد على كل رسالة في المجموعة. وتذكر إضافة ClawBot الرسمية المحادثات الفردية فقط.
+- بالنسبة لمساعد خفيف بنموذج Qwen3 4B، يكفي أي جهاز Windows حديث بذاكرة 16GB — يغطي هذا الاحتياج جهاز N150 المصغّر الاقتصادي مثل GMKtec G3 Plus ($329.99 بذاكرة 16GB، تم التحقق في 19 ديسمبر 2026). ليشعر Qwen3 8B بالاستجابة السريعة وللتشغيل المستمر على مدار الساعة، تُعد ذاكرة 32GB مع معالج من فئة Ryzen 
+- لا. WeChatFerry نهج أتمتة/تكامل غير رسمي، وليس واجهة برمجة تطبيقات رسمية لبوتات WeChat. استخدمه بحذر، وحافظ على حجم رسائل منخفض وشخصي، وكن على دراية بمخاطر الحساب المصاحبة لأي أتمتة غير رسمية. أما خيار Tencent الرسمي فهو إضافة ClawBot الموصوفة أعلاه.
+- هل يمكنني ربط WeChat بنموذج محلي دون WeChatFerry؟
+- نعم، إذا كانت إضافة ClawBot من Tencent متاحة لحسابك. فهي تربط WeChat بـ OpenClaw الذي يمكنه تشغيل نموذج في Ollama على جهازك. تغطي المحادثات الفردية، وتظل الرسائل تمر عبر خوادم Tencent.
+- لا يعمل بشكل أصلي. يتطلب WeChatFerry نظام Windows ويتصل بعميل WeChat لنظام Windows عبر حقن DLL. يمكن لمستخدمي macOS تشغيل Windows داخل جهاز افتراضي (Parallels أو VMware Fusion) لاستخدام هذا الإعداد، مع تعقيد إضافي. أما الطريق الرسمي ClawBot فيعمل عبر OpenClaw الذي يمكن تثبيته على macOS وLinux أيضًا.
+- تحظر شروط استخدام WeChat البوتات الآلية. الحسابات التي يُكتشف استخدامها لأدوات أتمتة تواجه خطر التعليق المؤقت أو الحظر الدائم. استخدمه فقط بحجم رسائل منخفض للإنتاجية الشخصية — خطر الحساب حقيقي، وهذا ليس تكاملًا معتمدًا رسميًا. ويجيز ترخيص Tencent لحسابات البر الرئيسي التحذير أو التقييد أو الحظر بسبب
+- بالنسبة لمعظم المستخدمين، يقدّم Qwen3 8B أفضل توازن بين الجودة والسرعة — فهم قوي للغة الصينية، والنموذج بحجم نحو 5.2GB (بصيغة Q4) يتسع في 8GB من VRAM أو يعمل بوتيرة مقبولة مع 16GB من ذاكرة المعالج.
+- نعم. يكشف WeChatFerry عن رسائل المجموعات مع معرّف الغرفة. صفِّ عبر `msg.roomid` المجموعات التي يجب أن يرد فيها البوت، واشترط كلمة تفعيل محفّزة صريحة (مثل "@ai") كي لا يرد على كل رسالة في المجموعة. وتذكر إضافة ClawBot الرسمية المحادثات الفردية فقط.
+- بالنسبة لمساعد خفيف بنموذج Qwen3 4B، يكفي أي جهاز Windows حديث بذاكرة 16GB — يغطي هذا الاحتياج جهاز N150 المصغّر الاقتصادي مثل GMKtec G3 Plus ($329.99 بذاكرة 16GB، تم التحقق في 19 ديسمبر 2026). ليشعر Qwen3 8B بالاستجابة السريعة وللتشغيل المستمر على مدار الساعة، تُعد ذاكرة 32GB مع معالج من فئة Ryzen 
+- لا. WeChatFerry نهج أتمتة/تكامل غير رسمي، وليس واجهة برمجة تطبيقات رسمية لبوتات WeChat. استخدمه بحذر، وحافظ على حجم رسائل منخفض وشخصي، وكن على دراية بمخاطر الحساب المصاحبة لأي أتمتة غير رسمية. أما خيار Tencent الرسمي فهو إضافة ClawBot الموصوفة أعلاه.
+- هل يمكنني ربط WeChat بنموذج محلي دون WeChatFerry؟
+- نعم، إذا كانت إضافة ClawBot من Tencent متاحة لحسابك. فهي تربط WeChat بـ OpenClaw الذي يمكنه تشغيل نموذج في Ollama على جهازك. تغطي المحادثات الفردية، وتظل الرسائل تمر عبر خوادم Tencent.
+- مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة.
+
+## 2026-12-19 (vs origin/main)
+- Run a WeChat assistant on a local LLM: Tencent\'s official ClawBot with Ollama, or the archived WeChatFerry hook. Setup, account risks, hardware prices.
+- **Yes. Ollama and Qwen3 can run a WeChat assistant on your own PC, with no cloud LLM API.** Use Tencent\'s official ClawBot plugin (one-to-one chats) or the older WeChatFerry hook on Windows, which is archived and carries more account risk.
+- Use WeChatFerry (Windows-only) to hook into the WeChat PC client, connect it to Ollama over its local HTTP API, and route incoming messages to a Qwen3 model. Total setup time is roughly 30–60 minutes for someone comfortable with Python. The hardware decision matters more than the software: a budget 
+- WeChatFerry: a Windows hook library for WeChat. Its repository is archived (last update July 10, 2026); the last GitHub release pairs with WeChat client 3.9.12.51
+- $479 barebones / $1,039 with 32GB + 1TB
+- Two routes work with a local model: Tencent\'s official ClawBot plugin with OpenClaw and Ollama (one-to-one chats), or WeChatFerry + Ollama + Qwen3 on Windows, whose repository is now archived
+- Buy hardware for the job you actually want: a budget N150 box (GMKtec G3 Plus, $329.99 with 16 GB, checked December 19, 2026) is enough for a light Qwen3 4B assistant
+- For an always-on local AI server that can grow past a simple bot, the Minisforum UM890 Pro ($1,039 with 32 GB and 1 TB, checked December 19, 2026) is the better spend: about 3x the price, a different class of headroom
+- **Skip building this at all if:** you need this to run on macOS/Linux natively (WeChatFerry is Windows-only; the official ClawBot route below does not use it), you\'re not comfortable accepting some account risk from an unofficial integration, or you need message volume higher than personal-assistan
+- WeChatFerry is no longer maintained: its [GitHub repository](https://github.com/lich0821/WeChatFerry) is archived (read-only), with the last update on July 10, 2026, more than three months ago. A user [reported](https://github.com/Hello-Mr-Crab/pywechat/issues/112) in October 2025 that WeChat 3.9.12
+- The official route: WeChat ClawBot with a local model
+- **Tencent launched an official ClawBot plugin for personal WeChat on March 22, 2026** ([IT之家 report, in Chinese](https://www.ithome.com/0/931/431.htm)). Its [openclaw-weixin plugin](https://github.com/Tencent/openclaw-weixin) connects WeChat to OpenClaw, and OpenClaw can use a model served by [Ollam
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **One-to-one chats only:** the [OpenClaw WeChat page](https://docs.openclaw.ai/channels/wechat) advertises direct chats, not group chats.
+- **Lock down who can message it:** the same page warns that plugin 2.4.8 does not register OpenClaw\'s pairing adapter, so the pairing commands cannot control who sends direct messages. Check this for your version and test from a second account.
+- **Memory:** [Ollama recommends at least 64k tokens of context](https://docs.ollama.com/integrations/openclaw) for OpenClaw with local models, which needs far more memory than plain chat. Test this before relying on a 16 GB machine.
+- **Ollama URL:** use the native address without `/v1`; [OpenClaw warns](https://docs.openclaw.ai/providers/ollama) that the OpenAI-compatible path breaks tool calling.
+- **Alternative agent:** [CowAgent](https://docs.cowagent.ai/channels/weixin) also connects through the official WeChat channel (WeChat 8.0.69 or later, one-to-one). It can send proactive messages only within 24 hours of your last message, and it supports local Ollama models.
+- An official channel is not a guarantee against restrictions, and messages still pass through Tencent. According to [PANews\' summary of the ClawBot terms (in Chinese)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a), Tencent provides the message channel, runs security che
+- **The Minisforum UM890 Pro is the right fit specifically if this project is going to grow past a small experiment.** It pairs an AMD Ryzen 9 8945HS (8 cores/16 threads) with Radeon 780M graphics, two DDR5 SO-DIMM slots supporting up to 96 GB, two PCIe 4.0 M.2 SSD slots, and dual 2.5GbE networking. C
+- **If the WeChat assistant is genuinely the only serious workload, an N150 mini PC is much cheaper and still gets the job done.** Two real options: the GMKtec G3 Plus ($329.99 with 16 GB and 512 GB on GMKtec\'s US store, €329.99 on the [EU store](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-i
+- Hardware and software needed before starting:\n\n- **Windows 10/11** (WeChatFerry requirement — this architecture is fundamentally Windows-based)\n- **WeChat PC client**, for the WeChatFerry route only: the last GitHub release (v39.5.2) pairs with WeChat 3.9.12.51, and the archived repository will n
+- The minimal working bot code uses WeChatFerry to receive messages and Ollama\'s HTTP API to generate responses, with basic multi-turn memory and a trigger keyword so the bot does not answer every message:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAM
+- **WeChat client version dependency:** WeChatFerry works only with specific WeChat PC client versions (3.9.12.51 for the last GitHub release, v39.5.2). The repository is archived, so do not expect support for newer clients.
+- **What the terms say:** the [Weixin software license for mainland China accounts](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) bans logging in or automating through software or plugins Tencent has not authorized (clause 8.2.1.6) and allows warnings, feature limits o
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Report on the official ClawBot launch, in Chinese.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Tencent\'s MIT-licensed plugin, requirements and install commands.
+- https://docs.openclaw.ai/channels/wechat
+- Direct-chat scope and the access-control warning.
+- https://docs.ollama.com/integrations/openclaw
+- Setup with Ollama and the context recommendation.
+- https://docs.openclaw.ai/providers/ollama
+- Native Ollama URL and tool calling.
+- https://docs.cowagent.ai/channels/weixin
+- WeChat channel, 24-hour proactive window, supported clients.
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Secondary summary of the ClawBot terms, in Chinese.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Tencent\'s license for mainland China accounts, in Chinese.
+- https://www.wechat.com/en/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Rules on bots and third-party software for international accounts.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- Repository status (archived).
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Last GitHub release and paired WeChat version.
+- https://pypi.org/project/wcferry/
+- Python package and latest version.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- User report about the old client being refused login.
+- Minisforum Store: UM890 Pro
+- US prices, checked December 19, 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- EU prices, checked December 19, 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- EU price of the G3 Plus, checked December 19, 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- US price of the EQ14, checked December 19, 2026.
+- https://ollama.com/library/qwen3/tags
+- Not natively. WeChatFerry requires Windows and hooks into the WeChat Windows PC client via DLL injection. macOS users can run Windows in a virtual machine (Parallels or VMware Fusion) to use this setup, at the cost of added complexity. The official ClawBot route runs through OpenClaw instead, which 
+- WeChat\'s Terms of Service prohibit automated bots. Accounts detected using automation tools risk temporary suspension or a permanent ban. Use this only for personal productivity at low message volumes — the account risk is real, and this is not an officially sanctioned integration. Tencent\\\'s lic
+- Qwen3 8B is the best balance of quality and speed for Chinese-language WeChat responses for most users — strong Chinese comprehension, and the roughly 5.2 GB (Q4) model fits in 8 GB of VRAM or runs at an acceptable pace on 16 GB of CPU RAM.
+- Yes. WeChatFerry exposes group messages with a room ID. Filter which groups the bot responds in via `msg.roomid`, and require an explicit trigger keyword (e.g. "@ai") so the bot doesn\'t reply to every message in a group. The official ClawBot plugin advertises one-to-one chats only.
+- For a light Qwen3 4B assistant, any modern 16 GB Windows PC is enough — a budget N150 mini PC like the GMKtec G3 Plus ($329.99 with 16 GB, checked December 19, 2026) covers this. For Qwen3 8B to feel responsive and for 24/7 always-on operation, 32 GB RAM and a Ryzen-class CPU is the better spend — t
+- No. WeChatFerry is an unofficial automation/integration approach, not an official WeChat bot API. Use it cautiously, keep message volume low and personal, and understand the account risk that comes with any unofficial automation tool. Tencent\\\'s official option is the ClawBot plugin, described abo
+- Can I connect WeChat to a local model without WeChatFerry?
+- Yes, where Tencent\\\'s ClawBot plugin is available on your account. It connects WeChat to OpenClaw, which can run a model in Ollama on your own computer. It covers one-to-one chats, and messages still pass through Tencent\\\'s servers.
+- Not natively. WeChatFerry requires Windows and hooks into the WeChat Windows PC client via DLL injection. macOS users can run Windows in a virtual machine (Parallels or VMware Fusion) to use this setup, at the cost of added complexity. The official ClawBot route runs through OpenClaw instead, which 
+- WeChat\'s Terms of Service prohibit automated bots. Accounts detected using automation tools risk temporary suspension or a permanent ban. Use this only for personal productivity at low message volumes — the account risk is real, and this is not an officially sanctioned integration. Tencent\\\'s lic
+- Qwen3 8B is the best balance of quality and speed for Chinese-language WeChat responses for most users — strong Chinese comprehension, and the roughly 5.2 GB (Q4) model fits in 8 GB of VRAM or runs at an acceptable pace on 16 GB of CPU RAM.
+- Yes. WeChatFerry exposes group messages with a room ID. Filter which groups the bot responds in via `msg.roomid`, and require an explicit trigger keyword (e.g. "@ai") so the bot doesn\'t reply to every message in a group. The official ClawBot plugin advertises one-to-one chats only.
+- For a light Qwen3 4B assistant, any modern 16 GB Windows PC is enough — a budget N150 mini PC like the GMKtec G3 Plus ($329.99 with 16 GB, checked December 19, 2026) covers this. For Qwen3 8B to feel responsive and for 24/7 always-on operation, 32 GB RAM and a Ryzen-class CPU is the better spend — t
+- No. WeChatFerry is an unofficial automation/integration approach, not an official WeChat bot API. Use it cautiously, keep message volume low and personal, and understand the account risk that comes with any unofficial automation tool. Tencent\\\'s official option is the ClawBot plugin, described abo
+- Can I connect WeChat to a local model without WeChatFerry?
+- Yes, where Tencent\\\'s ClawBot plugin is available on your account. It connects WeChat to OpenClaw, which can run a model in Ollama on your own computer. It covers one-to-one chats, and messages still pass through Tencent\\\'s servers.
+- Run a WeChat assistant on a local LLM: Tencent\'s official ClawBot with Ollama, or the archived WeChatFerry hook. Setup, account risks, hardware prices.
+- WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise.
+- **Ja. Mit Ollama und Qwen3 läuft ein WeChat-Assistent auf Ihrem eigenen PC, ohne Cloud-LLM-API.** Nutzen Sie Tencents offizielles ClawBot-Plugin (Einzelchats) oder unter Windows das ältere WeChatFerry, dessen Repository archiviert ist und das mehr Kontorisiko birgt.
+- WeChatFerry (nur Windows) nutzen, um in den WeChat-PC-Client einzuhaken, über die lokale HTTP-API mit Ollama verbinden und eingehende Nachrichten an ein Qwen3-Modell weiterleiten. Die Einrichtung dauert für jemanden mit Python-Kenntnissen etwa 30–60 Minuten. Wichtiger als der Code ist die Hardware-E
+- WeChatFerry: eine Hook-Bibliothek für WeChat unter Windows. Das Repository ist archiviert (letzte Aktualisierung 10. Juli 2026); das letzte GitHub-Release passt zum WeChat-Client 3.9.12.51
+- 489 € Barebone / 1.079 € mit 32 GB + 512 GB
+- Lokales Modell, zwei Wege: Tencents offizieller ClawBot (Einzelchats) oder WeChatFerry unter Windows (archiviert)
+- Kaufen Sie Hardware für die Aufgabe, die Sie wirklich haben: Ein günstiger N150-Rechner (GMKtec G3 Plus, 329,99 € mit 16 GB, geprüft am 19. Dezember 2026) reicht für einen leichten Qwen3-4B-Assistenten
+- Für einen dauerhaft laufenden lokalen KI-Server, der über einen einfachen Bot hinauswächst, ist der Minisforum UM890 Pro (1.079 € mit 32 GB und 512 GB, geprüft am 19. Dezember 2026) die bessere Wahl: etwa das Dreifache des Preises, aber eine andere Klasse an Spielraum
+- WeChatFerry wird nicht mehr gepflegt: Das [GitHub-Repository](https://github.com/lich0821/WeChatFerry) ist archiviert (schreibgeschützt), die letzte Aktualisierung war am 10. Juli 2026 und liegt damit mehr als drei Monate zurück. Ein Nutzer [berichtete](https://github.com/Hello-Mr-Crab/pywechat/issu
+- Der offizielle Weg: WeChat ClawBot mit lokalem Modell
+- **Tencent hat am 22. März 2026 ein offizielles ClawBot-Plugin für private WeChat-Konten gestartet** ([Bericht von IT之家, auf Chinesisch](https://www.ithome.com/0/931/431.htm)). Das [Plugin openclaw-weixin](https://github.com/Tencent/openclaw-weixin) verbindet WeChat mit OpenClaw, und OpenClaw kann ei
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **Nur Einzelchats:** Die [OpenClaw-Seite zu WeChat](https://docs.openclaw.ai/channels/wechat) (Englisch) nennt Direktchats, keine Gruppenchats.
+- **Zugriff absichern:** Dieselbe Seite warnt, dass Plugin 2.4.8 keinen Pairing-Adapter von OpenClaw registriert. Die Pairing-Befehle steuern also nicht, wer Direktnachrichten senden darf. Prüfen Sie das für Ihre Version und testen Sie mit einem Zweitkonto.
+- **Speicher:** [Ollama empfiehlt für OpenClaw mit lokalen Modellen mindestens 64k Token Kontext](https://docs.ollama.com/integrations/openclaw). Das braucht deutlich mehr Arbeitsspeicher als ein einfacher Chat. Testen Sie das, bevor Sie sich auf einen 16-GB-Rechner verlassen.
+- **Ollama-Adresse:** Verwenden Sie die native URL ohne `/v1`; [OpenClaw warnt](https://docs.openclaw.ai/providers/ollama), dass der OpenAI-kompatible Pfad Tool-Aufrufe stört.
+- **Alternativer Agent:** [CowAgent](https://docs.cowagent.ai/channels/weixin) nutzt ebenfalls den offiziellen WeChat-Kanal (WeChat ab 8.0.69, Einzelchats). Von sich aus kann er nur innerhalb von 24 Stunden nach Ihrer letzten Nachricht schreiben und unterstützt lokale Ollama-Modelle.
+- Ein offizieller Kanal schützt nicht sicher vor Einschränkungen, und die Nachrichten laufen weiterhin über Tencent. Laut der [Zusammenfassung der ClawBot-Bedingungen bei PANews (Chinesisch)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a) stellt Tencent den Nachrichtenkana
+- **Der Minisforum UM890 Pro passt speziell dann, wenn dieses Projekt über ein kleines Experiment hinauswachsen soll.** Er kombiniert einen AMD Ryzen 9 8945HS (8 Kerne/16 Threads) mit Radeon-780M-Grafik, zwei DDR5-SO-DIMM-Steckplätzen mit bis zu 96 GB, zwei PCIe-4.0-M.2-SSD-Steckplätzen und Dual-2,5Gb
+- **Wenn der WeChat-Assistent wirklich die einzige ernsthafte Aufgabe ist, ist ein N150-Mini-PC deutlich günstiger und erledigt die Aufgabe trotzdem.** Zwei echte Optionen: der GMKtec G3 Plus (329,99 € mit 16 GB und 512 GB im [EU-Store von GMKtec](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-i
+- Benötigte Hardware und Software vor dem Start:\n\n- **Windows 10/11** (Voraussetzung für WeChatFerry — diese Architektur ist grundsätzlich Windows-basiert)\n- **WeChat-PC-Client**, nur für den WeChatFerry-Weg: Das letzte GitHub-Release (v39.5.2) passt zu WeChat 3.9.12.51, und das archivierte Reposit
+- Der minimal funktionsfähige Bot-Code nutzt WeChatFerry zum Empfangen von Nachrichten und die Ollama-HTTP-API zur Antwortgenerierung, mit einfachem Mehrschritt-Gedächtnis und einem Auslöse-Schlüsselwort, damit der Bot nicht auf jede Nachricht antwortet:\n\n```python\nimport requests\nfrom queue impor
+- **Abhängigkeit von der WeChat-Client-Version:** WeChatFerry funktioniert nur mit bestimmten WeChat-PC-Client-Versionen (3.9.12.51 beim letzten GitHub-Release v39.5.2). Das Repository ist archiviert, mit Unterstützung neuerer Clients ist nicht zu rechnen.
+- **Was die Bedingungen sagen:** Die [Weixin-Softwarelizenz für Konten aus Festlandchina](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) untersagt Anmeldung oder Automatisierung über nicht von Tencent autorisierte Software oder Plugins (Ziffer 8.2.1.6) und erlaubt Verwa
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Bericht zum Start des offiziellen ClawBot, auf Chinesisch.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Tencents Plugin unter MIT-Lizenz, Voraussetzungen und Installationsbefehle.
+- https://docs.openclaw.ai/channels/wechat
+- Beschränkung auf Direktchats und Warnung zur Zugriffskontrolle (Englisch).
+- https://docs.ollama.com/integrations/openclaw
+- Einrichtung mit Ollama und Empfehlung zur Kontextgröße (Englisch).
+- https://docs.openclaw.ai/providers/ollama
+- Native Ollama-URL und Tool-Aufrufe (Englisch).
+- https://docs.cowagent.ai/channels/weixin
+- WeChat-Kanal, 24-Stunden-Fenster, unterstützte Clients (Englisch).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Sekundäre Zusammenfassung der ClawBot-Bedingungen, auf Chinesisch.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Tencents Lizenz für Konten aus Festlandchina, auf Chinesisch.
+- https://www.wechat.com/de/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Regeln zu Bots und Drittsoftware für internationale Konten.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- Status des Repositorys (archiviert).
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Letztes GitHub-Release und passende WeChat-Version.
+- https://pypi.org/project/wcferry/
+- Python-Paket und neueste Version.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Nutzerbericht über die abgelehnte Anmeldung mit altem Client.
+- Minisforum Store: UM890 Pro
+- US-Preise, geprüft am 19. Dezember 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- EU-Preise, geprüft am 19. Dezember 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- EU-Preis des G3 Plus, geprüft am 19. Dezember 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- US-Preis des EQ14, geprüft am 19. Dezember 2026.
+- https://ollama.com/library/qwen3/tags
+- Downloadgrößen der Qwen3-Modelle.
+- Nicht nativ. WeChatFerry benötigt Windows und hakt sich via DLL-Injektion in den WeChat-Windows-PC-Client ein. macOS-Nutzer können Windows in einer virtuellen Maschine (Parallels oder VMware Fusion) verwenden, mit zusätzlicher Komplexität. Der offizielle ClawBot-Weg läuft stattdessen über OpenClaw, 
+- Die WeChat-Nutzungsbedingungen verbieten automatisierte Bots. Konten, bei denen Automatisierungstools erkannt werden, riskieren eine vorübergehende Sperre oder einen dauerhaften Bann. Nutzen Sie dies nur bei geringem Nachrichtenvolumen für persönliche Produktivität — das Kontenrisiko ist real, und d
+- Qwen3 8B bietet für die meisten Nutzer die beste Balance aus Qualität und Geschwindigkeit — starkes Chinesisch-Verständnis, und das etwa 5,2 GB große (Q4) Modell passt in 8 GB VRAM oder läuft mit 16 GB CPU-RAM in akzeptablem Tempo.
+- Ja. WeChatFerry liefert Gruppennachrichten inklusive Raum-ID. Filtern Sie über `msg.roomid`, in welchen Gruppen der Bot antworten soll, und verlangen Sie ein explizites Auslöse-Schlüsselwort (z. B. „@ai"), damit der Bot nicht auf jede Gruppennachricht reagiert. Das offizielle ClawBot-Plugin nennt nu
+- Für einen leichten Qwen3-4B-Assistenten reicht jeder moderne Windows-PC mit 16 GB RAM — ein günstiger N150-Mini-PC wie der GMKtec G3 Plus (329,99 € mit 16 GB, geprüft am 19. Dezember 2026) deckt das ab. Damit sich Qwen3 8B reaktionsschnell anfühlt und für dauerhaften 24/7-Betrieb ist 32 GB RAM und e
+- Nein. WeChatFerry ist ein inoffizieller Automatisierungs-/Integrationsansatz, keine offizielle WeChat-Bot-API. Nutzen Sie es vorsichtig, halten Sie das Nachrichtenvolumen niedrig und persönlich, und seien Sie sich des Kontenrisikos jeder inoffiziellen Automatisierung bewusst. Tencents offizieller We
+- Kann ich WeChat auch ohne WeChatFerry mit einem lokalen Modell verbinden?
+- Ja, sofern Tencents ClawBot-Plugin für Ihr Konto verfügbar ist. Es verbindet WeChat mit OpenClaw, das ein Modell in Ollama auf Ihrem eigenen Rechner nutzen kann. Es deckt Einzelchats ab, und die Nachrichten laufen weiterhin über die Server von Tencent.
+- Nicht nativ. WeChatFerry benötigt Windows und hakt sich via DLL-Injektion in den WeChat-Windows-PC-Client ein. macOS-Nutzer können Windows in einer virtuellen Maschine (Parallels oder VMware Fusion) verwenden, mit zusätzlicher Komplexität. Der offizielle ClawBot-Weg läuft stattdessen über OpenClaw, 
+- Die WeChat-Nutzungsbedingungen verbieten automatisierte Bots. Konten, bei denen Automatisierungstools erkannt werden, riskieren eine vorübergehende Sperre oder einen dauerhaften Bann. Nutzen Sie dies nur bei geringem Nachrichtenvolumen für persönliche Produktivität — das Kontenrisiko ist real, und d
+- Qwen3 8B bietet für die meisten Nutzer die beste Balance aus Qualität und Geschwindigkeit — starkes Chinesisch-Verständnis, und das etwa 5,2 GB große (Q4) Modell passt in 8 GB VRAM oder läuft mit 16 GB CPU-RAM in akzeptablem Tempo.
+- Ja. WeChatFerry liefert Gruppennachrichten inklusive Raum-ID. Filtern Sie über `msg.roomid`, in welchen Gruppen der Bot antworten soll, und verlangen Sie ein explizites Auslöse-Schlüsselwort (z. B. „@ai"), damit der Bot nicht auf jede Gruppennachricht reagiert. Das offizielle ClawBot-Plugin nennt nu
+- Für einen leichten Qwen3-4B-Assistenten reicht jeder moderne Windows-PC mit 16 GB RAM — ein günstiger N150-Mini-PC wie der GMKtec G3 Plus (329,99 € mit 16 GB, geprüft am 19. Dezember 2026) deckt das ab. Damit sich Qwen3 8B reaktionsschnell anfühlt und für dauerhaften 24/7-Betrieb ist 32 GB RAM und e
+- Nein. WeChatFerry ist ein inoffizieller Automatisierungs-/Integrationsansatz, keine offizielle WeChat-Bot-API. Nutzen Sie es vorsichtig, halten Sie das Nachrichtenvolumen niedrig und persönlich, und seien Sie sich des Kontenrisikos jeder inoffiziellen Automatisierung bewusst. Tencents offizieller We
+- Kann ich WeChat auch ohne WeChatFerry mit einem lokalen Modell verbinden?
+- Ja, sofern Tencents ClawBot-Plugin für Ihr Konto verfügbar ist. Es verbindet WeChat mit OpenClaw, das ein Modell in Ollama auf Ihrem eigenen Rechner nutzen kann. Es deckt Einzelchats ab, und die Nachrichten laufen weiterhin über die Server von Tencent.
+- WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise.
+- Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel.
+- **Oui. Ollama et Qwen3 peuvent faire tourner un assistant WeChat sur votre propre PC, sans API LLM cloud.** Utilisez le plugin officiel ClawBot de Tencent (conversations individuelles) ou, sous Windows, l\'ancien WeChatFerry, archivé et plus risqué pour le compte.
+- Utilisez WeChatFerry (Windows uniquement) pour vous accrocher au client PC WeChat, connectez-le à Ollama via son API HTTP locale, et acheminez les messages entrants vers un modèle Qwen3. L'installation prend environ 30 à 60 minutes pour quelqu'un à l'aise avec Python. La décision matérielle compte p
+- WeChatFerry : une bibliothèque d\'accroche à WeChat sous Windows. Son dépôt est archivé (dernière mise à jour le 10 juillet 2026) ; la dernière version GitHub correspond au client WeChat 3.9.12.51
+- 489 € barebone / 1 079 € avec 32 Go + 512 Go
+- Deux voies fonctionnent avec un modèle local : le plugin officiel ClawBot de Tencent avec OpenClaw et Ollama (conversations individuelles), ou WeChatFerry + Ollama + Qwen3 sous Windows, dont le dépôt est désormais archivé
+- Achetez le matériel pour l\'usage réel visé : un boîtier N150 économique (GMKtec G3 Plus, 329,99 € avec 16 Go, vérifié le 19 décembre 2026) suffit pour un assistant léger Qwen3 4B
+- Pour un serveur IA local permanent qui dépasse un simple bot, le Minisforum UM890 Pro (1 079 € avec 32 Go et 512 Go, vérifié le 19 décembre 2026) est le meilleur investissement : environ 3 fois le prix, mais une autre classe de marge
+- WeChatFerry n\'est plus maintenu : son [dépôt GitHub](https://github.com/lich0821/WeChatFerry) est archivé (lecture seule), avec une dernière mise à jour le 10 juillet 2026, il y a plus de trois mois. Un utilisateur a [signalé](https://github.com/Hello-Mr-Crab/pywechat/issues/112) en octobre 2025 qu
+- La voie officielle : WeChat ClawBot avec un modèle local
+- **Tencent a lancé le 22 mars 2026 un plugin ClawBot officiel pour le WeChat personnel** ([article d\'IT之家, en chinois](https://www.ithome.com/0/931/431.htm)). Son [plugin openclaw-weixin](https://github.com/Tencent/openclaw-weixin) relie WeChat à OpenClaw, et OpenClaw peut utiliser un modèle servi p
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **Conversations individuelles uniquement :** la [page WeChat d\'OpenClaw](https://docs.openclaw.ai/channels/wechat) (en anglais) annonce les messages directs, pas les groupes.
+- **Contrôlez qui peut écrire :** la même page avertit que le plugin 2.4.8 n\'enregistre pas d\'adaptateur d\'appairage OpenClaw, si bien que les commandes d\'appairage ne contrôlent pas l\'envoi de messages directs. Vérifiez votre version et testez depuis un second compte.
+- **Mémoire :** [Ollama recommande au moins 64k tokens de contexte](https://docs.ollama.com/integrations/openclaw) pour OpenClaw avec des modèles locaux, ce qui demande bien plus de mémoire qu\'un simple chat. Testez avant de compter sur une machine de 16 Go.
+- **Adresse d\'Ollama :** utilisez l\'URL native sans `/v1` ; [OpenClaw prévient](https://docs.openclaw.ai/providers/ollama) que le chemin compatible OpenAI casse l\'appel d\'outils.
+- **Autre agent :** [CowAgent](https://docs.cowagent.ai/channels/weixin) passe aussi par le canal WeChat officiel (WeChat 8.0.69 ou plus, conversations individuelles). Il ne peut écrire de lui-même que dans les 24 heures suivant votre dernier message et prend en charge les modèles Ollama locaux.
+- Un canal officiel ne garantit pas l\'absence de restrictions, et les messages passent toujours par Tencent. Selon le [résumé des conditions ClawBot publié par PANews (en chinois)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a), Tencent fournit le canal de messages, effec
+- **Le Minisforum UM890 Pro convient spécifiquement si ce projet doit dépasser une petite expérimentation.** Il associe un AMD Ryzen 9 8945HS (8 cœurs/16 threads) à une puce graphique Radeon 780M, deux emplacements SO-DIMM DDR5 supportant jusqu'à 96 Go, deux emplacements SSD M.2 PCIe 4.0 et un réseau 
+- **Si l'assistant WeChat est vraiment votre seule charge sérieuse, un mini-PC N150 est bien moins cher et fait le travail.** Deux options réelles : le GMKtec G3 Plus (329,99 € avec 16 Go et 512 Go sur la [boutique UE de GMKtec](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lak
+- Matériel et logiciels nécessaires avant de commencer :\n\n- **Windows 10/11** (requis par WeChatFerry — cette architecture est fondamentalement basée sur Windows)\n- **Client PC WeChat**, pour la voie WeChatFerry uniquement : la dernière version GitHub (v39.5.2) correspond à WeChat 3.9.12.51, et le 
+- Le code minimal fonctionnel utilise WeChatFerry pour recevoir les messages et l'API HTTP d'Ollama pour générer les réponses, avec une mémoire multi-tours simple et un mot-clé déclencheur pour que le bot ne réponde pas à chaque message :\n\n```python\nimport requests\nfrom queue import Empty\nfrom wc
+- **Dépendance à la version du client WeChat :** WeChatFerry ne fonctionne qu\'avec des versions précises du client PC WeChat (3.9.12.51 pour la dernière version GitHub, v39.5.2). Le dépôt est archivé : n\'attendez pas de prise en charge des clients plus récents.
+- **Ce que disent les conditions :** la [licence logicielle Weixin pour les comptes de Chine continentale](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) interdit de se connecter ou d\'automatiser via des logiciels ou plugins non autorisés par Tencent (clause 8.2.1.6) e
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Article sur le lancement du ClawBot officiel, en chinois.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Plugin de Tencent sous licence MIT, prérequis et commandes.
+- https://docs.openclaw.ai/channels/wechat
+- Portée limitée aux messages directs et alerte sur le contrôle d\'accès (en anglais).
+- https://docs.ollama.com/integrations/openclaw
+- Installation avec Ollama et contexte recommandé (en anglais).
+- https://docs.openclaw.ai/providers/ollama
+- URL native d\'Ollama et appel d\'outils (en anglais).
+- https://docs.cowagent.ai/channels/weixin
+- Canal WeChat, fenêtre de 24 heures, clients pris en charge (en anglais).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Résumé secondaire des conditions ClawBot, en chinois.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Licence de Tencent pour les comptes de Chine continentale, en chinois.
+- https://www.wechat.com/fr/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Règles sur les bots et logiciels tiers pour les comptes internationaux.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Dernière version GitHub et version WeChat associée.
+- https://pypi.org/project/wcferry/
+- Paquet Python et dernière version.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Témoignage sur l\'ancien client refusé à la connexion.
+- Minisforum Store: UM890 Pro
+- Prix américains, vérifiés le 19 décembre 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- Prix UE, vérifiés le 19 décembre 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- Prix UE du G3 Plus, vérifié le 19 décembre 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- Prix américain de l\'EQ14, vérifié le 19 décembre 2026.
+- https://ollama.com/library/qwen3/tags
+- Tailles de téléchargement des modèles Qwen3.
+- Pas nativement. WeChatFerry nécessite Windows et s'accroche au client PC WeChat Windows via injection DLL. Les utilisateurs macOS peuvent faire tourner Windows dans une machine virtuelle (Parallels ou VMware Fusion) pour utiliser cette configuration, avec une complexité supplémentaire. La voie offic
+- Les conditions d'utilisation de WeChat interdisent les bots automatisés. Les comptes détectés utilisant des outils d'automatisation risquent une suspension temporaire ou un bannissement permanent. Réservez ceci à la productivité personnelle à faible volume de messages — le risque sur le compte est r
+- Qwen3 8B offre le meilleur équilibre qualité/vitesse pour la plupart des utilisateurs — bonne compréhension du chinois, et le modèle d'environ 5,2 Go (Q4) tient dans 8 Go de VRAM ou tourne à un rythme acceptable avec 16 Go de RAM CPU.
+- Oui. WeChatFerry expose les messages de groupe avec un identifiant de salon. Filtrez via `msg.roomid` les groupes où le bot doit répondre, et exigez un mot-clé déclencheur explicite (ex. « @ai ») pour qu'il ne réponde pas à chaque message de groupe. Le plugin officiel ClawBot n\'annonce que les conv
+- Pour un assistant léger Qwen3 4B, tout PC Windows moderne avec 16 Go de RAM suffit — un mini-PC N150 économique comme le GMKtec G3 Plus (329,99 € avec 16 Go, vérifié le 19 décembre 2026) couvre ce besoin. Pour que Qwen3 8B soit réactif et pour un fonctionnement 24/7 permanent, 32 Go de RAM et un CPU
+- Non. WeChatFerry est une approche d'automatisation/intégration non officielle, pas une API bot WeChat officielle. Utilisez-la avec prudence, gardez un volume de messages faible et personnel, et soyez conscient du risque de compte lié à toute automatisation non officielle. L\'option officielle de Ten
+- Puis-je relier WeChat à un modèle local sans WeChatFerry ?
+- Oui, si le plugin ClawBot de Tencent est disponible sur votre compte. Il relie WeChat à OpenClaw, qui peut exécuter un modèle dans Ollama sur votre ordinateur. Il couvre les conversations individuelles, et les messages passent toujours par les serveurs de Tencent.
+- Pas nativement. WeChatFerry nécessite Windows et s'accroche au client PC WeChat Windows via injection DLL. Les utilisateurs macOS peuvent faire tourner Windows dans une machine virtuelle (Parallels ou VMware Fusion) pour utiliser cette configuration, avec une complexité supplémentaire. La voie offic
+- Les conditions d'utilisation de WeChat interdisent les bots automatisés. Les comptes détectés utilisant des outils d'automatisation risquent une suspension temporaire ou un bannissement permanent. Réservez ceci à la productivité personnelle à faible volume de messages — le risque sur le compte est r
+- Qwen3 8B offre le meilleur équilibre qualité/vitesse pour la plupart des utilisateurs — bonne compréhension du chinois, et le modèle d'environ 5,2 Go (Q4) tient dans 8 Go de VRAM ou tourne à un rythme acceptable avec 16 Go de RAM CPU.
+- Oui. WeChatFerry expose les messages de groupe avec un identifiant de salon. Filtrez via `msg.roomid` les groupes où le bot doit répondre, et exigez un mot-clé déclencheur explicite (ex. « @ai ») pour qu'il ne réponde pas à chaque message de groupe. Le plugin officiel ClawBot n\'annonce que les conv
+- Pour un assistant léger Qwen3 4B, tout PC Windows moderne avec 16 Go de RAM suffit — un mini-PC N150 économique comme le GMKtec G3 Plus (329,99 € avec 16 Go, vérifié le 19 décembre 2026) couvre ce besoin. Pour que Qwen3 8B soit réactif et pour un fonctionnement 24/7 permanent, 32 Go de RAM et un CPU
+- Non. WeChatFerry est une approche d'automatisation/intégration non officielle, pas une API bot WeChat officielle. Utilisez-la avec prudence, gardez un volume de messages faible et personnel, et soyez conscient du risque de compte lié à toute automatisation non officielle. L\'option officielle de Ten
+- Puis-je relier WeChat à un modèle local sans WeChatFerry ?
+- Oui, si le plugin ClawBot de Tencent est disponible sur votre compte. Il relie WeChat à OpenClaw, qui peut exécuter un modèle dans Ollama sur votre ordinateur. Il couvre les conversations individuelles, et les messages passent toujours par les serveurs de Tencent.
+- Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel.
+- ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。
+- **はい。OllamaとQwen3を使えば、クラウドLLM APIなしで自分のPC上でWeChatアシスタントを動かせます。**テンセント公式のClawBotプラグイン（1対1のみ）か、Windows用の旧来のWeChatFerry（アーカイブ済みでアカウントのリスクが高め）を使います。
+- WeChatFerry（Windows専用）でWeChat PCクライアントにフックし、ローカルのHTTP API経由でOllamaに接続し、受信メッセージをQwen3モデルに転送します。Pythonに慣れている人であれば、セットアップは約30〜60分です。コードよりもハードウェアの選択の方が重要です——軽量なアシスタントには安価なN150ボックスで十分ですが、常時稼働のローカルAIサーバーを本気で目指すならRyzen級マシンの価値があります。現在はテンセント公式のClawBotプラグインという第2の方法があり、WeChatFerryのリポジトリはアーカイブされています。まず両者を比較してくだ
+- WeChatFerry：Windows版WeChatにフックするライブラリです。リポジトリはアーカイブ済み（最終更新2026年7月10日）で、GitHubの最新リリースはWeChatクライアント3.9.12.51に対応します
+- ローカルモデルで使える方法は2つです。OpenClawとOllamaを使うテンセント公式のClawBotプラグイン（1対1チャット）か、Windows上のWeChatFerry＋Ollama＋Qwen3（リポジトリはアーカイブ済み）です
+- 実際の用途に合わせてハードウェアを選びます。軽量なQwen3 4BアシスタントならN150ミニPC（GMKtec G3 Plus、16GB構成で329.99米ドル、2026年12月19日確認）で十分です
+- 単純なボットを超えて常時稼働のローカルAIサーバーを目指すなら、Minisforum UM890 Pro（32GB＋1TB構成で1,039米ドル、2026年12月19日確認）がより良い投資です。価格は約3倍ですが、拡張性のクラスが異なります
+- WeChatFerryは開発が止まっています。[GitHubリポジトリ](https://github.com/lich0821/WeChatFerry)はアーカイブ（読み取り専用）で、最終更新は2026年7月10日と3か月以上前です。2025年10月には、WeChat 3.9.12が「バージョンが古い」としてログインできないという[利用者の報告](https://github.com/Hello-Mr-Crab/pywechat/issues/112)もあります。構築や機器購入の前に動作を確認してください。
+- 公式ルート：WeChat ClawBotとローカルモデル
+- **テンセントは2026年3月22日、個人向けWeChat用の公式ClawBotプラグインを公開しました**（[IT之家の記事、中国語](https://www.ithome.com/0/931/431.htm)）。[openclaw-weixinプラグイン](https://github.com/Tencent/openclaw-weixin)がWeChatをOpenClawに接続し、OpenClawは自分のPCで[Ollama](https://docs.ollama.com/integrations/openclaw)が提供するモデルを利用できるため、クラウドLLM APIは不要です。展
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **1対1チャットのみ：**[OpenClawのWeChatページ](https://docs.openclaw.ai/channels/wechat)（英語）が案内しているのはダイレクトチャットで、グループチャットは含まれません。
+- **送信できる相手を制限する：**同ページは、プラグイン2.4.8がOpenClawのペアリングアダプターを登録しないため、ペアリングコマンドではDMの送信者を制御できないと警告しています。使用するバージョンで確認し、別アカウントからテストしてください。
+- **メモリ：**[OllamaはOpenClawでローカルモデルを使う場合、64kトークン以上のコンテキストを推奨](https://docs.ollama.com/integrations/openclaw)しています。通常のチャットよりはるかに多くのメモリが必要です。16GBのPCに頼る前に確認してください。
+- **OllamaのURL：**`/v1`を付けないネイティブのアドレスを使います。[OpenClawによると](https://docs.openclaw.ai/providers/ollama)、OpenAI互換パスではツール呼び出しが壊れます。
+- **別の選択肢：**[CowAgent](https://docs.cowagent.ai/ja/channels/weixin)も公式のWeChatチャネル（WeChat 8.0.69以降、1対1）を使います。自発的な送信は最後のメッセージから24時間以内に限られ、ローカルのOllamaモデルに対応します。
+- 公式チャネルでも制限されない保証はなく、メッセージはテンセントのサーバーを経由します。[PANewsによるClawBot規約の要約（中国語）](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a)によると、テンセントはメッセージ経路を提供し、安全審査を行い、IPアドレス・端末・操作を記録し、サービスを制限または終了できます。
+- **Minisforum UM890 Proは、このプロジェクトが小さな実験を超えて発展する場合に特に適しています。** AMD Ryzen 9 8945HS（8コア/16スレッド）にRadeon 780Mグラフィックス、最大96GBに対応するDDR5 SO-DIMMスロット2基、PCIe 4.0 M.2 SSDスロット2基、デュアル2.5GbEネットワークを組み合わせています。2026年8月時点で、Amazon.co.jpでは32GB/2TB構成が約17万8千円で確認できました（価格は変動するため購入前に必ず確認してください）——32GB/1TBなどのより標準的な構成ではおおよそ15万〜18
+- **WeChatアシスタントが本当に唯一の本格的な用途であれば、N150ミニPCの方がはるかに安く、それでも十分に役目を果たします。** 現実的な選択肢は2つ：GMKtec G3 Plus（RAMは32GBまで交換可能なDDR4 SO-DIMMで、はんだ付けされたライバル製品に対する実質的な強みがあります）とBeelink EQ14（デュアル2.5GbEネットワークを備えるが、はんだ付けされた16GBが上限）です。2026年12月19日時点の米ドル価格は、G3 Plus（16GB／512GB）が[GMKtec](https://de.gmktec.com/products/gmktec-nuc
+- 開始前に必要なハードウェアとソフトウェア：\n\n- **Windows 10/11**（WeChatFerryの必須要件——このアーキテクチャは根本的にWindowsベースです）\n- **WeChat PCクライアント**（WeChatFerryを使う場合のみ）——GitHubの最新リリース（v39.5.2）はWeChat 3.9.12.51に対応し、アーカイブ済みのため新しいバージョンには追従しません\n- **Python 3.10以上**\n- **Ollama** を同じマシンにインストール\n- **CPU上でQwen3 8Bを快適に動かすには16GB RAMを推奨**（8GBは
+- この最小限の動作するボットコードは、WeChatFerryでメッセージを受信し、OllamaのHTTP APIで応答を生成します。すべてのメッセージに応答しないよう、シンプルな複数ターンのメモリとトリガーキーワードを備えています：\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconvers
+- **WeChatクライアントのバージョン依存性：**WeChatFerryは特定のWeChat PCクライアントでのみ動作します（GitHubの最新リリースv39.5.2は3.9.12.51）。リポジトリはアーカイブ済みのため、新しいクライアントへの対応は期待できません。
+- **規約の内容：**[中国本土アカウント向けのWeixinソフトウェア使用許諾](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN)は、テンセントが許可していないソフトウェアやプラグインによるログイン・自動化を禁じ（8.2.1.6）、警告、機能制限、アカウント停止を認めています（8.5.1）。国際アカウント向けの[WeChat利用規定](https://www.wechat.com/ja/acceptable_use_policy.html)も、自動化ボットと無許可の第三者ソフトウェアを禁
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- MITライセンスのテンセント製プラグイン、要件と導入コマンド。
+- https://docs.openclaw.ai/channels/wechat
+- ダイレクトチャット限定とアクセス制御の注意（英語）。
+- https://docs.ollama.com/integrations/openclaw
+- https://docs.openclaw.ai/providers/ollama
+- OllamaのネイティブURLとツール呼び出し（英語）。
+- https://docs.cowagent.ai/ja/channels/weixin
+- WeChatチャネル、24時間の制限、対応クライアント。
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- https://www.wechat.com/ja/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- 国際アカウント向けのボット・第三者ソフトに関する規定。
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- GitHubの最新リリースと対応WeChatバージョン。
+- https://pypi.org/project/wcferry/
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- 旧クライアントでログインできないという利用者の報告。
+- Minisforum Store: UM890 Pro
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- G3 Plusの欧州価格（2026年12月19日確認）。
+- https://www.bee-link.com/products/beelink-eq14-n150
+- EQ14の米国価格（2026年12月19日確認）。
+- https://ollama.com/library/qwen3/tags
+- ネイティブには動きません。WeChatFerryはWindowsを必要とし、DLLインジェクションを介してWindows版WeChat PCクライアントにフックします。macOSユーザーは仮想マシン（ParallelsやVMware Fusion）でWindowsを動かすことでこの構成を利用できますが、複雑さが増します。公式のClawBotルートはOpenClaw経由で、macOSやLinuxにもインストールできます。
+- WeChatの利用規約は自動化ボットを禁止しています。自動化ツールの使用が検出されたアカウントは、一時停止または永久停止のリスクがあります。低頻度の個人的な生産性向上目的にのみ使用してください——アカウントリスクは実在し、これは公式に承認されたインテグレーションではありません。中国本土アカウント向けの使用許諾では、無許可ソフトウェアに対して警告、機能制限、停止が認められています。
+- ほとんどのユーザーにとって、Qwen3 8Bが品質と速度の最良のバランスです——中国語の理解力が高く、約5.2GB（Q4）のモデルは8GBのVRAMに収まるか、16GBのCPU RAMで許容できる速度で動作します。
+- はい。WeChatFerryはルームIDとともにグループメッセージを公開します。`msg.roomid`でボットが応答すべきグループをフィルタリングし、すべてのグループメッセージに反応しないよう「@ai」などの明示的なトリガーキーワードを設定してください。公式のClawBotプラグインが案内しているのは1対1チャットのみです。
+- 軽量なQwen3 4Bアシスタントであれば、16GB RAMを備えた現行のWindows PCで十分です——GMKtec G3 Plusのような安価なN150ミニPCがこれをカバーします。Qwen3 8Bを快適に応答させ、24時間常時稼働させるには、32GB RAMとRyzen級CPUがより良い投資です——このティアで推奨するのはMinisforum UM890 Pro（32GB＋1TB構成で1,039米ドル、2026年12月19日確認）です。
+- いいえ。WeChatFerryは非公式な自動化・インテグレーション手法であり、公式のWeChatボットAPIではありません。慎重に使用し、メッセージ量を低く個人的な範囲に抑え、あらゆる非公式自動化に伴うアカウントリスクを理解した上で利用してください。テンセント公式の方法は、上で説明したClawBotプラグインです。
+- WeChatFerryを使わずにWeChatをローカルモデルに接続できますか？
+- はい、テンセントのClawBotプラグインがお使いのアカウントで利用できる場合は可能です。WeChatをOpenClawに接続し、OpenClawは自分のPCのOllamaでモデルを実行できます。対象は1対1チャットで、メッセージはテンセントのサーバーを経由します。
+- ネイティブには動きません。WeChatFerryはWindowsを必要とし、DLLインジェクションを介してWindows版WeChat PCクライアントにフックします。macOSユーザーは仮想マシン（ParallelsやVMware Fusion）でWindowsを動かすことでこの構成を利用できますが、複雑さが増します。公式のClawBotルートはOpenClaw経由で、macOSやLinuxにもインストールできます。
+- WeChatの利用規約は自動化ボットを禁止しています。自動化ツールの使用が検出されたアカウントは、一時停止または永久停止のリスクがあります。低頻度の個人的な生産性向上目的にのみ使用してください——アカウントリスクは実在し、これは公式に承認されたインテグレーションではありません。中国本土アカウント向けの使用許諾では、無許可ソフトウェアに対して警告、機能制限、停止が認められています。
+- ほとんどのユーザーにとって、Qwen3 8Bが品質と速度の最良のバランスです——中国語の理解力が高く、約5.2GB（Q4）のモデルは8GBのVRAMに収まるか、16GBのCPU RAMで許容できる速度で動作します。
+- はい。WeChatFerryはルームIDとともにグループメッセージを公開します。`msg.roomid`でボットが応答すべきグループをフィルタリングし、すべてのグループメッセージに反応しないよう「@ai」などの明示的なトリガーキーワードを設定してください。公式のClawBotプラグインが案内しているのは1対1チャットのみです。
+- 軽量なQwen3 4Bアシスタントであれば、16GB RAMを備えた現行のWindows PCで十分です——GMKtec G3 Plusのような安価なN150ミニPCがこれをカバーします。Qwen3 8Bを快適に応答させ、24時間常時稼働させるには、32GB RAMとRyzen級CPUがより良い投資です——このティアで推奨するのはMinisforum UM890 Pro（32GB＋1TB構成で1,039米ドル、2026年12月19日確認）です。
+- いいえ。WeChatFerryは非公式な自動化・インテグレーション手法であり、公式のWeChatボットAPIではありません。慎重に使用し、メッセージ量を低く個人的な範囲に抑え、あらゆる非公式自動化に伴うアカウントリスクを理解した上で利用してください。テンセント公式の方法は、上で説明したClawBotプラグインです。
+- WeChatFerryを使わずにWeChatをローカルモデルに接続できますか？
+- はい、テンセントのClawBotプラグインがお使いのアカウントで利用できる場合は可能です。WeChatをOpenClawに接続し、OpenClawは自分のPCのOllamaでモデルを実行できます。対象は1対1チャットで、メッセージはテンセントのサーバーを経由します。
+- ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。
+- 用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。
+- **可以。用Ollama和Qwen3，能在自己的电脑上运行微信助手，无需云端LLM API。**可选腾讯官方ClawBot插件（仅私聊），或Windows上较早的WeChatFerry（已归档，账号风险更高）。
+- 使用WeChatFerry（仅支持Windows）挂接微信PC客户端，通过本地HTTP API连接Ollama，并将收到的消息转发给Qwen3模型。对熟悉Python的人来说，整个搭建过程大约需要30–60分钟。硬件选择比代码本身更重要——预算款N150主机足以支撑一个轻量助手；如果你想要一台真正常驻运行的本地AI服务器，Ryzen级主机则更值得投入。现在还有腾讯官方ClawBot插件这条路线，而WeChatFerry仓库已归档，建议先比较两者。
+- WeChatFerry：Windows下挂接微信的开源库——仓库已归档（最后更新2026年7月10日），GitHub最新发行版对应微信客户端3.9.12.51
+- 本地模型有两条可行路线：腾讯官方ClawBot插件配合OpenClaw和Ollama（仅私聊），或Windows上的WeChatFerry + Ollama + Qwen3（其仓库现已归档）
+- 按实际需求购买硬件：一台预算款N150主机（GMKtec G3 Plus，16GB版$329.99，2026年12月19日核对）足以支撑一个轻量的Qwen3 4B助手
+- 如果目标是一台能超越简单机器人的常驻本地AI服务器，Minisforum UM890 Pro（32GB+1TB配置$1,039，2026年12月19日核对）是更值得的投入——价格约为前者的3倍，但拓展空间完全不是一个量级
+- WeChatFerry已停止维护：其[GitHub仓库](https://github.com/lich0821/WeChatFerry)已归档（只读），最后更新是2026年7月10日，已超过三个月。2025年10月有[用户反馈](https://github.com/Hello-Mr-Crab/pywechat/issues/112)称微信3.9.12因版本过低无法登录。动手搭建或购买硬件前请先实测。
+- **2026年3月22日，腾讯为个人微信推出官方ClawBot插件**（[IT之家报道](https://www.ithome.com/0/931/431.htm)）。[openclaw-weixin插件](https://github.com/Tencent/openclaw-weixin)把微信接入OpenClaw，而OpenClaw可以调用你自己电脑上由[Ollama](https://docs.ollama.com/integrations/openclaw)提供的模型，因此不需要云端LLM API。该功能灰度推送，发布时要求iOS微信8.0.70及以上。需要较新的Node.js和Op
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **仅支持私聊：**[OpenClaw的微信文档](https://docs.openclaw.ai/channels/wechat)（英文）只说明支持私聊，不包括群聊。
+- **限制谁能发消息：**该页面提醒，插件2.4.8没有注册OpenClaw配对适配器，因此配对命令无法控制谁能私聊机器人。请按你的版本核实，并用第二个账号测试。
+- **内存：**[Ollama建议OpenClaw搭配本地模型时至少使用64k上下文](https://docs.ollama.com/integrations/openclaw)，内存需求远高于普通聊天。不要未经测试就依赖16GB机器。
+- **Ollama地址：**使用不带`/v1`的原生地址；[OpenClaw提示](https://docs.openclaw.ai/providers/ollama)，OpenAI兼容路径会导致工具调用失效。
+- **另一种代理：**[CowAgent](https://docs.cowagent.ai/zh/channels/weixin)同样走官方微信通道（微信8.0.69及以上，仅私聊）。主动发送消息仅限于你最后一条消息后的24小时内，并支持本地Ollama模型。
+- 官方通道也不保证账号不受限制，消息仍经过腾讯服务器。据[PANews对ClawBot使用条款的梳理](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a)，腾讯只提供消息通道，会做安全审核，记录IP地址、设备和操作信息，并可限制或终止服务。
+- **当这个项目有可能发展成不止一次小实验时，Minisforum UM890 Pro尤其适合。** 它搭载AMD Ryzen 9 8945HS（8核/16线程）、Radeon 780M显卡、两个支持最高96GB的DDR5 SO-DIMM插槽、两个PCIe 4.0 M.2 SSD插槽，以及双2.5GbE网络。2026年12月19日核对，[Minisforum美国官方商店](https://store.minisforum.com/products/minisforum-um890pro-mini-pc)标价为裸机版$479、32GB+1TB配置$1,039（价格会波动，请以页面为准）。
+- **如果微信助手确实是你唯一认真对待的任务，N150迷你主机会便宜得多，而且照样能完成任务。** 两个真实的选择：GMKtec G3 Plus（2026年12月19日核对，[GMKtec欧洲商店](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150)16GB+512GB版€329.99，美国商店$329.99；其内存是可更换的DDR4 SO-DIMM，最高可升至32GB，相比焊死内存的竞品是真实优势）和Beelink EQ14（2026年12月19日核对，[Beelink官方商店](ht
+- 开始之前需要准备的硬件和软件：\n\n- **Windows 10/11**（WeChatFerry的必需条件——这套架构本质上基于Windows）\n- **微信PC客户端**（仅WeChatFerry路线需要）——GitHub最新发行版（v39.5.2）对应微信3.9.12.51，仓库已归档，不会再跟进新版本\n- **Python 3.10及以上**\n- 与之同一台机器上安装 **Ollama**\n- **推荐16GB内存**，以在CPU上流畅运行Qwen3 8B（8GB是硬性下限，仅适用于更小的3B模型）\n- Qwen3 8B模型权重需要 **6–8GB磁盘空间**\n\n推荐的
+- 这段最小可运行的机器人代码使用WeChatFerry接收消息，并调用Ollama的HTTP API生成回复，同时具备简单的多轮记忆和触发关键词，避免机器人回复每一条消息：\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconversation_history: dict[str, list]
+- **依赖微信客户端版本：**WeChatFerry只能配合特定版本的微信PC客户端（GitHub最新发行版v39.5.2对应3.9.12.51）。仓库已归档，不要指望支持更新的客户端。
+- **条款怎么说：**[《腾讯微信软件许可及服务协议》](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN)禁止通过非腾讯授权的第三方软件、插件登录或自动化操作微信（8.2.1.6），违规可被警告、限制功能或封号（8.5.1）。面向国际账号的[WeChat可接受使用政策](https://www.wechat.com/zh_CN/acceptable_use_policy.html)同样禁止自动化机器人和未经授权的第三方软件。
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- https://docs.openclaw.ai/channels/wechat
+- https://docs.ollama.com/integrations/openclaw
+- https://docs.openclaw.ai/providers/ollama
+- https://docs.cowagent.ai/zh/channels/weixin
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- https://www.wechat.com/zh_CN/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- https://pypi.org/project/wcferry/
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Minisforum Store: UM890 Pro
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- G3 Plus欧洲价格，2026年12月19日核对。
+- https://www.bee-link.com/products/beelink-eq14-n150
+- https://ollama.com/library/qwen3/tags
+- 无法原生运行。WeChatFerry需要Windows环境，通过DLL注入挂接Windows版微信PC客户端。macOS用户可以在虚拟机（Parallels或VMware Fusion）中运行Windows来使用这套方案，但会增加复杂度。官方ClawBot路线通过OpenClaw运行，也可安装在macOS和Linux上。
+- 微信服务条款禁止自动化机器人。被检测到使用自动化工具的账号存在临时限制或永久封禁的风险。请仅在低消息量的个人生产力场景下使用——账号风险是真实存在的，这不是一项官方认可的集成。腾讯的软件许可协议允许对使用未授权软件的账号进行警告、功能限制或封禁。
+- 对大多数用户而言，Qwen3 8B在质量和速度之间取得了最佳平衡——中文理解能力强，约5.2GB（Q4）的模型能装入8GB显存，或在16GB CPU内存上以尚可接受的速度运行。
+- 可以。WeChatFerry会连同房间ID一起暴露群消息。通过`msg.roomid`过滤机器人应该在哪些群回复，并设置一个明确的触发关键词（如"@ai"），避免它回复群里的每一条消息。官方ClawBot插件仅说明支持私聊。
+- 如果只是轻量的Qwen3 4B助手，任何配备16GB内存的现代Windows电脑就足够——GMKtec G3 Plus这类预算款N150迷你主机（16GB版$329.99，2026年12月19日核对）就能满足。要让Qwen3 8B运行流畅并实现24/7常驻运行，32GB内存加Ryzen级CPU是更好的投入——这个档位我们推荐Minisforum UM890 Pro（32GB+1TB配置$1,039，2026年12月19日核对）。
+- 不是。WeChatFerry是一种非官方的自动化/集成方案，不是官方的微信机器人API。请谨慎使用，将消息量控制在较低且个人化的范围内，并了解任何非官方自动化方案都伴随着账号风险。腾讯的官方方案是上文介绍的ClawBot插件。
+- 不用WeChatFerry，能把微信接到本地模型吗？
+- 可以，前提是你的账号已开放腾讯ClawBot插件。它把微信接入OpenClaw，OpenClaw可在你自己的电脑上用Ollama运行模型。该方式仅支持私聊，消息仍经过腾讯服务器。
+- 无法原生运行。WeChatFerry需要Windows环境，通过DLL注入挂接Windows版微信PC客户端。macOS用户可以在虚拟机（Parallels或VMware Fusion）中运行Windows来使用这套方案，但会增加复杂度。官方ClawBot路线通过OpenClaw运行，也可安装在macOS和Linux上。
+- 微信服务条款禁止自动化机器人。被检测到使用自动化工具的账号存在临时限制或永久封禁的风险。请仅在低消息量的个人生产力场景下使用——账号风险是真实存在的，这不是一项官方认可的集成。腾讯的软件许可协议允许对使用未授权软件的账号进行警告、功能限制或封禁。
+- 对大多数用户而言，Qwen3 8B在质量和速度之间取得了最佳平衡——中文理解能力强，约5.2GB（Q4）的模型能装入8GB显存，或在16GB CPU内存上以尚可接受的速度运行。
+- 可以。WeChatFerry会连同房间ID一起暴露群消息。通过`msg.roomid`过滤机器人应该在哪些群回复，并设置一个明确的触发关键词（如"@ai"），避免它回复群里的每一条消息。官方ClawBot插件仅说明支持私聊。
+- 如果只是轻量的Qwen3 4B助手，任何配备16GB内存的现代Windows电脑就足够——GMKtec G3 Plus这类预算款N150迷你主机（16GB版$329.99，2026年12月19日核对）就能满足。要让Qwen3 8B运行流畅并实现24/7常驻运行，32GB内存加Ryzen级CPU是更好的投入——这个档位我们推荐Minisforum UM890 Pro（32GB+1TB配置$1,039，2026年12月19日核对）。
+- 不是。WeChatFerry是一种非官方的自动化/集成方案，不是官方的微信机器人API。请谨慎使用，将消息量控制在较低且个人化的范围内，并了解任何非官方自动化方案都伴随着账号风险。腾讯的官方方案是上文介绍的ClawBot插件。
+- 不用WeChatFerry，能把微信接到本地模型吗？
+- 可以，前提是你的账号已开放腾讯ClawBot插件。它把微信接入OpenClaw，OpenClaw可在你自己的电脑上用Ollama运行模型。该方式仅支持私聊，消息仍经过腾讯服务器。
+- 用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。
+- Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.
+- **Sí. Con Ollama y Qwen3 puedes ejecutar un asistente de WeChat en tu propio PC, sin API de LLM en la nube.** Usa el plugin oficial ClawBot de Tencent (chats individuales) o, en Windows, el antiguo WeChatFerry, archivado y con más riesgo para la cuenta.
+- Usa WeChatFerry (solo Windows) para conectarte al cliente de WeChat, conéctalo a Ollama mediante su API HTTP local y enruta los mensajes entrantes a un modelo Qwen3. La configuración toma entre 30 y 60 minutos para alguien cómodo con Python. La decisión de hardware importa más que el código: un mini
+- WeChatFerry: una biblioteca para engancharse a WeChat en Windows. Su repositorio está archivado (última actualización el 10 de julio de 2026); la última versión de GitHub corresponde al cliente de WeChat 3.9.12.51
+- 489–1.079 € / $479–1.039 USD
+- 329,99 € / $329,99 USD (16 GB)
+- Hay dos vías con un modelo local: el plugin oficial ClawBot de Tencent con OpenClaw y Ollama (chats individuales) o WeChatFerry + Ollama + Qwen3 en Windows, cuyo repositorio ya está archivado
+- Compra el hardware según la tarea real: un equipo N150 económico (GMKtec G3 Plus, 329,99 € con 16 GB, comprobado el 19 de diciembre de 2026) basta para un asistente ligero con Qwen3 4B
+- Para un servidor de IA local siempre activo que crezca más allá de un bot simple, el Minisforum UM890 Pro (1.079 € con 32 GB y 512 GB, comprobado el 19 de diciembre de 2026) es mejor inversión: unas 3 veces el precio, pero otra clase de margen
+- WeChatFerry ya no se mantiene: su [repositorio de GitHub](https://github.com/lich0821/WeChatFerry) está archivado (solo lectura), con la última actualización el 10 de julio de 2026, hace más de tres meses. Un usuario [informó](https://github.com/Hello-Mr-Crab/pywechat/issues/112) en octubre de 2025 
+- La vía oficial: WeChat ClawBot con un modelo local
+- **Tencent lanzó el 22 de marzo de 2026 un plugin ClawBot oficial para el WeChat personal** ([noticia de IT之家, en chino](https://www.ithome.com/0/931/431.htm)). Su [plugin openclaw-weixin](https://github.com/Tencent/openclaw-weixin) conecta WeChat con OpenClaw, y OpenClaw puede usar un modelo servido
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **Solo chats individuales:** la [página de WeChat de OpenClaw](https://docs.openclaw.ai/channels/wechat) (en inglés) anuncia mensajes directos, no grupos.
+- **Limita quién puede escribir:** la misma página avisa de que el plugin 2.4.8 no registra un adaptador de emparejamiento de OpenClaw, así que esos comandos no controlan quién envía mensajes directos. Compruébalo en tu versión y prueba desde una segunda cuenta.
+- **Memoria:** [Ollama recomienda al menos 64k tokens de contexto](https://docs.ollama.com/integrations/openclaw) para OpenClaw con modelos locales, lo que exige mucha más memoria que un chat simple. Pruébalo antes de fiarte de un equipo de 16 GB.
+- **URL de Ollama:** usa la dirección nativa sin `/v1`; [OpenClaw advierte](https://docs.openclaw.ai/providers/ollama) de que la ruta compatible con OpenAI rompe las llamadas a herramientas.
+- **Agente alternativo:** [CowAgent](https://docs.cowagent.ai/channels/weixin) también usa el canal oficial de WeChat (8.0.69 o posterior, chats individuales). Solo puede escribir por iniciativa propia en las 24 horas siguientes a tu último mensaje y admite modelos locales de Ollama.
+- Un canal oficial no garantiza que no haya restricciones, y los mensajes siguen pasando por Tencent. Según el [resumen de las condiciones de ClawBot de PANews (en chino)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a), Tencent aporta el canal de mensajes, hace controles d
+- **El Minisforum UM890 Pro encaja especialmente si este proyecto va a crecer más allá de un pequeño experimento.** Combina un AMD Ryzen 9 8945HS (8 núcleos/16 hilos) con gráficos Radeon 780M, dos ranuras SO-DIMM DDR5 que admiten hasta 96 GB, dos ranuras SSD M.2 PCIe 4.0 y red doble de 2,5GbE. El 19 d
+- **Si el asistente de WeChat es realmente tu única carga seria, un mini PC N150 es mucho más barato y aun así cumple.** Dos opciones reales: el GMKtec G3 Plus (329,99 € con 16 GB y 512 GB en la [tienda de la UE de GMKtec](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- Hardware y software necesarios antes de empezar:\n\n- **Windows 10/11** (requisito de WeChatFerry — esta arquitectura es fundamentalmente de Windows)\n- **Cliente de WeChat para PC**, solo para la vía WeChatFerry: la última versión de GitHub (v39.5.2) corresponde a WeChat 3.9.12.51 y el repositorio 
+- El código mínimo funcional usa WeChatFerry para recibir mensajes y la API HTTP de Ollama para generar respuestas, con memoria básica de varios turnos y una palabra clave de activación para que el bot no responda a cada mensaje:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry imp
+- **Dependencia de la versión del cliente de WeChat:** WeChatFerry solo funciona con versiones concretas del cliente para PC (3.9.12.51 en la última versión de GitHub, v39.5.2). El repositorio está archivado, así que no esperes compatibilidad con clientes más nuevos.
+- **Qué dicen las condiciones:** la [licencia de software de Weixin para cuentas de China continental](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) prohíbe iniciar sesión o automatizar mediante software o plugins no autorizados por Tencent (cláusula 8.2.1.6) y permite
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Noticia del lanzamiento del ClawBot oficial, en chino.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Plugin de Tencent con licencia MIT, requisitos y comandos.
+- https://docs.openclaw.ai/channels/wechat
+- Alcance de mensajes directos y aviso de control de acceso (en inglés).
+- https://docs.ollama.com/integrations/openclaw
+- Configuración con Ollama y contexto recomendado (en inglés).
+- https://docs.openclaw.ai/providers/ollama
+- URL nativa de Ollama y llamadas a herramientas (en inglés).
+- https://docs.cowagent.ai/channels/weixin
+- Canal WeChat, ventana de 24 horas y clientes compatibles (en inglés).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Resumen secundario de las condiciones de ClawBot, en chino.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Licencia de Tencent para cuentas de China continental, en chino.
+- https://www.wechat.com/es/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Normas sobre bots y software de terceros para cuentas internacionales.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- Estado del repositorio (archivado).
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Última versión en GitHub y versión de WeChat asociada.
+- https://pypi.org/project/wcferry/
+- Paquete de Python y última versión.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Testimonio sobre el cliente antiguo rechazado.
+- Minisforum Store: UM890 Pro
+- Precios de EE. UU., comprobados el 19 de diciembre de 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- Precios de la UE, comprobados el 19 de diciembre de 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- Precio UE del G3 Plus, comprobado el 19 de diciembre de 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- Precio en EE. UU. del EQ14, comprobado el 19 de diciembre de 2026.
+- https://ollama.com/library/qwen3/tags
+- Tamaños de descarga de Qwen3.
+- No de forma nativa. WeChatFerry requiere Windows y se conecta al cliente de WeChat para Windows mediante inyección de DLL. Los usuarios de macOS pueden ejecutar Windows en una máquina virtual (Parallels o VMware Fusion) para usar esta configuración, con complejidad añadida. La vía oficial ClawBot fu
+- Los términos de servicio de WeChat prohíben los bots automatizados. Las cuentas detectadas usando herramientas de automatización corren el riesgo de suspensión temporal o bloqueo permanente. Úsalo solo con bajo volumen de mensajes para productividad personal — el riesgo de cuenta es real, y esto no 
+- Para la mayoría de usuarios, Qwen3 8B ofrece el mejor equilibrio entre calidad y velocidad — buena comprensión del chino, y el modelo de unos 5,2 GB (Q4) cabe en 8 GB de VRAM o funciona a un ritmo aceptable con 16 GB de RAM en CPU.
+- Sí. WeChatFerry expone los mensajes de grupo junto con el ID de la sala. Filtra mediante `msg.roomid` en qué grupos debe responder el bot, y exige una palabra clave de activación explícita (p. ej. "@ai") para que no responda a cada mensaje del grupo. El plugin oficial ClawBot solo anuncia chats indi
+- Para un asistente ligero con Qwen3 4B, cualquier PC Windows moderno con 16 GB de RAM es suficiente — un mini PC N150 económico como el GMKtec G3 Plus (329,99 € con 16 GB, comprobado el 19 de diciembre de 2026) cubre esto. Para que Qwen3 8B se sienta ágil y para funcionamiento 24/7 permanente, 32 GB 
+- No. WeChatFerry es un enfoque de automatización/integración no oficial, no una API oficial de bots de WeChat. Úsalo con precaución, mantén el volumen de mensajes bajo y personal, y sé consciente del riesgo de cuenta que conlleva cualquier automatización no oficial. La opción oficial de Tencent es el
+- ¿Puedo conectar WeChat a un modelo local sin WeChatFerry?
+- Sí, si el plugin ClawBot de Tencent está disponible en tu cuenta. Conecta WeChat con OpenClaw, que puede ejecutar un modelo en Ollama en tu propio ordenador. Cubre chats individuales y los mensajes siguen pasando por los servidores de Tencent.
+- No de forma nativa. WeChatFerry requiere Windows y se conecta al cliente de WeChat para Windows mediante inyección de DLL. Los usuarios de macOS pueden ejecutar Windows en una máquina virtual (Parallels o VMware Fusion) para usar esta configuración, con complejidad añadida. La vía oficial ClawBot fu
+- Los términos de servicio de WeChat prohíben los bots automatizados. Las cuentas detectadas usando herramientas de automatización corren el riesgo de suspensión temporal o bloqueo permanente. Úsalo solo con bajo volumen de mensajes para productividad personal — el riesgo de cuenta es real, y esto no 
+- Para la mayoría de usuarios, Qwen3 8B ofrece el mejor equilibrio entre calidad y velocidad — buena comprensión del chino, y el modelo de unos 5,2 GB (Q4) cabe en 8 GB de VRAM o funciona a un ritmo aceptable con 16 GB de RAM en CPU.
+- Sí. WeChatFerry expone los mensajes de grupo junto con el ID de la sala. Filtra mediante `msg.roomid` en qué grupos debe responder el bot, y exige una palabra clave de activación explícita (p. ej. "@ai") para que no responda a cada mensaje del grupo. El plugin oficial ClawBot solo anuncia chats indi
+- Para un asistente ligero con Qwen3 4B, cualquier PC Windows moderno con 16 GB de RAM es suficiente — un mini PC N150 económico como el GMKtec G3 Plus (329,99 € con 16 GB, comprobado el 19 de diciembre de 2026) cubre esto. Para que Qwen3 8B se sienta ágil y para funcionamiento 24/7 permanente, 32 GB 
+- No. WeChatFerry es un enfoque de automatización/integración no oficial, no una API oficial de bots de WeChat. Úsalo con precaución, mantén el volumen de mensajes bajo y personal, y sé consciente del riesgo de cuenta que conlleva cualquier automatización no oficial. La opción oficial de Tencent es el
+- ¿Puedo conectar WeChat a un modelo local sin WeChatFerry?
+- Sí, si el plugin ClawBot de Tencent está disponible en tu cuenta. Conecta WeChat con OpenClaw, que puede ejecutar un modelo en Ollama en tu propio ordenador. Cubre chats individuales y los mensajes siguen pasando por los servidores de Tencent.
+- Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.
+- 로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다.
+- **네. Ollama와 Qwen3로 클라우드 LLM API 없이 내 PC에서 위챗 비서를 돌릴 수 있습니다.** 텐센트 공식 ClawBot 플러그인(1:1 전용) 또는 Windows용 기존 WeChatFerry(보관 처리되어 계정 위험이 더 큼)를 사용합니다.
+- WeChatFerry(Windows 전용)로 위챗 PC 클라이언트에 연결하고, 로컬 HTTP API를 통해 Ollama에 연결한 뒤, 수신 메시지를 Qwen3 모델로 전달합니다. Python에 익숙한 사람이라면 설정에 약 30~60분이 걸립니다. 코드보다 중요한 것은 하드웨어 선택입니다 — 가벼운 비서라면 저가형 N150 박스로 충분하지만, 진짜 상시 가동되는 로컬 AI 서버를 원한다면 Ryzen급 기기에 투자할 가치가 있습니다. 이제 텐센트 공식 ClawBot 플러그인이라는 두 번째 방법이 있고 WeChatFerry 저장소는 보관
+- WeChatFerry: Windows 위챗에 연결하는 라이브러리. 저장소는 보관 처리되었으며(마지막 업데이트 2026년 7월 10일), GitHub 최신 릴리스는 위챗 클라이언트 3.9.12.51에 맞춰져 있습니다
+- $479(베어본)–$1,039(32GB+1TB)
+- 로컬 모델로 가능한 방법은 두 가지입니다. OpenClaw와 Ollama를 쓰는 텐센트 공식 ClawBot 플러그인(1:1 채팅) 또는 Windows의 WeChatFerry + Ollama + Qwen3(저장소는 현재 보관 처리됨)입니다
+- 실제 필요에 맞게 하드웨어를 구매하세요: 저가형 N150 기기(GMKtec G3 Plus, 16GB 구성 $329.99, 2026년 12월 19일 확인)면 가벼운 Qwen3 4B 비서에 충분합니다
+- 단순한 봇을 넘어서는 상시 가동 로컬 AI 서버를 원한다면 Minisforum UM890 Pro(32GB+1TB 구성 $1,039, 2026년 12월 19일 확인)가 더 나은 투자입니다. 가격은 약 3배지만 여유 공간의 수준 자체가 다릅니다
+- WeChatFerry는 더 이상 유지 관리되지 않습니다. [GitHub 저장소](https://github.com/lich0821/WeChatFerry)는 보관 처리(읽기 전용)되었고 마지막 업데이트는 2026년 7월 10일로 3개월이 넘었습니다. 2025년 10월에는 WeChat 3.9.12가 버전이 낮다며 로그인되지 않는다는 [사용자 보고](https://github.com/Hello-Mr-Crab/pywechat/issues/112)도 있었습니다. 구축하거나 장비를 사기 전에 직접 확인하세요.
+- 공식 방법: WeChat ClawBot과 로컬 모델
+- **텐센트는 2026년 3월 22일 개인 위챗용 공식 ClawBot 플러그인을 출시했습니다**([IT之家 기사, 중국어](https://www.ithome.com/0/931/431.htm)). [openclaw-weixin 플러그인](https://github.com/Tencent/openclaw-weixin)이 위챗을 OpenClaw에 연결하고, OpenClaw는 내 컴퓨터에서 [Ollama](https://docs.ollama.com/integrations/openclaw)가 제공하는 모델을 사용할 수 있어 클라우드 LLM AP
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **1:1 채팅 전용:** [OpenClaw의 위챗 문서](https://docs.openclaw.ai/channels/wechat)(영어)는 다이렉트 채팅만 안내하며 그룹 채팅은 포함되지 않습니다.
+- **메시지를 보낼 수 있는 사람 제한:** 같은 문서는 플러그인 2.4.8이 OpenClaw 페어링 어댑터를 등록하지 않아 페어링 명령으로 DM 발신자를 통제할 수 없다고 경고합니다. 사용 중인 버전에서 확인하고 두 번째 계정으로 테스트하세요.
+- **메모리:** [Ollama는 로컬 모델로 OpenClaw를 쓸 때 컨텍스트 64k 토큰 이상을 권장](https://docs.ollama.com/integrations/openclaw)합니다. 일반 채팅보다 훨씬 많은 메모리가 필요하므로 16GB 기기를 믿기 전에 시험하세요.
+- **Ollama URL:** `/v1` 없는 기본 주소를 사용하세요. [OpenClaw에 따르면](https://docs.openclaw.ai/providers/ollama) OpenAI 호환 경로는 도구 호출을 깨뜨립니다.
+- **다른 에이전트:** [CowAgent](https://docs.cowagent.ai/channels/weixin)도 공식 위챗 채널(8.0.69 이상, 1:1)을 사용합니다. 먼저 메시지를 보내는 것은 사용자의 마지막 메시지 후 24시간 이내로 제한되며 로컬 Ollama 모델을 지원합니다.
+- 공식 채널이라도 제한이 없다는 보장은 없으며 메시지는 여전히 텐센트를 거칩니다. [PANews의 ClawBot 약관 요약(중국어)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a)에 따르면 텐센트는 메시지 통로를 제공하고 보안 검사를 하며 IP 주소, 기기, 작업 기록을 남기고 서비스를 제한하거나 종료할 수 있습니다.
+- **Minisforum UM890 Pro는 이 프로젝트가 소규모 실험을 넘어 발전할 경우 특히 적합합니다.** AMD Ryzen 9 8945HS(8코어/16스레드)에 Radeon 780M 그래픽, 최대 96GB를 지원하는 DDR5 SO-DIMM 슬롯 2개, PCIe 4.0 M.2 SSD 슬롯 2개, 듀얼 2.5GbE 네트워킹을 결합했습니다. 2026년 12월 19일 확인 기준 [Minisforum 미국 스토어](https://store.minisforum.com/products/minisforum-um890pro-mini-pc)의 
+- **위챗 비서가 정말로 유일한 진지한 작업이라면, N150 미니PC가 훨씬 저렴하면서도 제 역할을 합니다.** 현실적인 선택지는 두 가지입니다: GMKtec G3 Plus(2026년 12월 19일 확인, [GMKtec EU 스토어](https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150) 16GB+512GB €329.99, 미국 스토어 $329.99; RAM은 32GB까지 교체 가능한 DDR4 SO-DIMM으로, 납땜형 경쟁 제품 대비 실질적인 
+- 시작하기 전에 필요한 하드웨어와 소프트웨어:\n\n- **Windows 10/11** (WeChatFerry 필수 요건 — 이 아키텍처는 근본적으로 Windows 기반입니다)\n- **위챗 PC 클라이언트**(WeChatFerry 방식에만 필요) — GitHub 최신 릴리스(v39.5.2)는 위챗 3.9.12.51에 맞춰져 있으며, 보관 처리된 저장소는 이후 버전을 따라가지 않습니다\n- **Python 3.10 이상**\n- 같은 기기에 **Ollama** 설치\n- CPU에서 Qwen3 8B를 원활하게 실행하려면 **16GB R
+- 이 최소한의 동작하는 봇 코드는 WeChatFerry로 메시지를 수신하고 Ollama의 HTTP API로 응답을 생성하며, 모든 메시지에 응답하지 않도록 간단한 다중 턴 메모리와 트리거 키워드를 갖추고 있습니다:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = "http://localhost:11434/api/chat"\nMODEL = "qwen3:8b"\nTRIGGER = "@ai"\n\nconv
+- **위챗 클라이언트 버전 의존성:** WeChatFerry는 특정 위챗 PC 클라이언트 버전에서만 동작합니다(GitHub 최신 릴리스 v39.5.2 기준 3.9.12.51). 저장소가 보관 처리되었으므로 새 클라이언트 지원은 기대하기 어렵습니다.
+- **약관 내용:** [중국 본토 계정용 Weixin 소프트웨어 라이선스](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN)는 텐센트가 승인하지 않은 소프트웨어나 플러그인으로 로그인·자동화하는 것을 금지하고(8.2.1.6), 경고, 기능 제한, 계정 정지를 허용합니다(8.5.1). 국제 계정용 [WeChat 이용 제한 정책](https://www.wechat.com/ko/acceptable_use_policy.html)도 자동화 봇과 무단 서드
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- MIT 라이선스 텐센트 플러그인, 요구 사항과 설치 명령.
+- https://docs.openclaw.ai/channels/wechat
+- https://docs.ollama.com/integrations/openclaw
+- https://docs.openclaw.ai/providers/ollama
+- Ollama 기본 URL과 도구 호출(영어).
+- https://docs.cowagent.ai/channels/weixin
+- 위챗 채널, 24시간 제한, 지원 클라이언트(영어).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- https://www.wechat.com/ko/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- https://pypi.org/project/wcferry/
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- 구버전 클라이언트 로그인 거부에 관한 사용자 보고.
+- Minisforum Store: UM890 Pro
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- G3 Plus EU 가격, 2026년 12월 19일 확인.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- EQ14 미국 가격, 2026년 12월 19일 확인.
+- https://ollama.com/library/qwen3/tags
+- 네이티브로는 동작하지 않습니다. WeChatFerry는 Windows가 필요하며 DLL 인젝션을 통해 Windows용 위챗 PC 클라이언트에 연결합니다. macOS 사용자는 가상머신(Parallels 또는 VMware Fusion)에서 Windows를 실행하여 이 구성을 사용할 수 있지만 복잡성이 추가됩니다. 공식 ClawBot 방식은 OpenClaw를 통해 동작하며 OpenClaw는 macOS와 Linux에도 설치할 수 있습니다.
+- 위챗 이용약관은 자동화된 봇을 금지합니다. 자동화 도구 사용이 탐지된 계정은 일시 정지나 영구 차단의 위험이 있습니다. 낮은 메시지량의 개인 생산성 향상 용도로만 사용하세요 — 계정 위험은 실재하며, 이는 공식적으로 승인된 통합이 아닙니다. 중국 본토 계정용 라이선스는 무단 소프트웨어 사용에 대해 경고, 기능 제한, 정지를 허용합니다.
+- 대부분의 사용자에게는 Qwen3 8B가 품질과 속도의 최적 균형을 제공합니다 — 중국어 이해력이 뛰어나며, 약 5.2GB(Q4)의 모델은 8GB VRAM에 들어가거나 16GB CPU RAM에서 받아들일 만한 속도로 동작합니다.
+- 네. WeChatFerry는 방 ID와 함께 그룹 메시지를 노출합니다. `msg.roomid`로 봇이 응답해야 할 그룹을 필터링하고, 모든 그룹 메시지에 반응하지 않도록 명시적인 트리거 키워드(예: "@ai")를 요구하세요. 공식 ClawBot 플러그인은 1:1 채팅만 안내합니다.
+- 가벼운 Qwen3 4B 비서라면 16GB RAM을 갖춘 현행 Windows PC로 충분합니다 — GMKtec G3 Plus 같은 저가형 N150 미니PC(16GB 구성 $329.99, 2026년 12월 19일 확인)가 이를 충족합니다. Qwen3 8B가 반응성 있게 느껴지고 24/7 상시 가동을 원한다면, 32GB RAM과 Ryzen급 CPU가 더 나은 투자입니다 — 이 등급에서 저희의 선택은 Minisforum UM890 Pro(32GB+1TB 구성 $1,039, 2026년 12월 19일 확인)입니다.
+- 아닙니다. WeChatFerry는 비공식 자동화/통합 방식이며 공식 위챗 봇 API가 아닙니다. 신중하게 사용하고, 메시지량을 낮고 개인적인 수준으로 유지하며, 모든 비공식 자동화에 따르는 계정 위험을 이해하세요. 텐센트의 공식 방법은 위에서 설명한 ClawBot 플러그인입니다.
+- WeChatFerry 없이 위챗을 로컬 모델에 연결할 수 있나요?
+- 네, 계정에서 텐센트 ClawBot 플러그인을 사용할 수 있다면 가능합니다. 위챗을 OpenClaw에 연결하고 OpenClaw는 내 컴퓨터의 Ollama에서 모델을 실행할 수 있습니다. 1:1 채팅이 대상이며 메시지는 여전히 텐센트 서버를 거칩니다.
+- 네이티브로는 동작하지 않습니다. WeChatFerry는 Windows가 필요하며 DLL 인젝션을 통해 Windows용 위챗 PC 클라이언트에 연결합니다. macOS 사용자는 가상머신(Parallels 또는 VMware Fusion)에서 Windows를 실행하여 이 구성을 사용할 수 있지만 복잡성이 추가됩니다. 공식 ClawBot 방식은 OpenClaw를 통해 동작하며 OpenClaw는 macOS와 Linux에도 설치할 수 있습니다.
+- 위챗 이용약관은 자동화된 봇을 금지합니다. 자동화 도구 사용이 탐지된 계정은 일시 정지나 영구 차단의 위험이 있습니다. 낮은 메시지량의 개인 생산성 향상 용도로만 사용하세요 — 계정 위험은 실재하며, 이는 공식적으로 승인된 통합이 아닙니다. 중국 본토 계정용 라이선스는 무단 소프트웨어 사용에 대해 경고, 기능 제한, 정지를 허용합니다.
+- 대부분의 사용자에게는 Qwen3 8B가 품질과 속도의 최적 균형을 제공합니다 — 중국어 이해력이 뛰어나며, 약 5.2GB(Q4)의 모델은 8GB VRAM에 들어가거나 16GB CPU RAM에서 받아들일 만한 속도로 동작합니다.
+- 네. WeChatFerry는 방 ID와 함께 그룹 메시지를 노출합니다. `msg.roomid`로 봇이 응답해야 할 그룹을 필터링하고, 모든 그룹 메시지에 반응하지 않도록 명시적인 트리거 키워드(예: "@ai")를 요구하세요. 공식 ClawBot 플러그인은 1:1 채팅만 안내합니다.
+- 가벼운 Qwen3 4B 비서라면 16GB RAM을 갖춘 현행 Windows PC로 충분합니다 — GMKtec G3 Plus 같은 저가형 N150 미니PC(16GB 구성 $329.99, 2026년 12월 19일 확인)가 이를 충족합니다. Qwen3 8B가 반응성 있게 느껴지고 24/7 상시 가동을 원한다면, 32GB RAM과 Ryzen급 CPU가 더 나은 투자입니다 — 이 등급에서 저희의 선택은 Minisforum UM890 Pro(32GB+1TB 구성 $1,039, 2026년 12월 19일 확인)입니다.
+- 아닙니다. WeChatFerry는 비공식 자동화/통합 방식이며 공식 위챗 봇 API가 아닙니다. 신중하게 사용하고, 메시지량을 낮고 개인적인 수준으로 유지하며, 모든 비공식 자동화에 따르는 계정 위험을 이해하세요. 텐센트의 공식 방법은 위에서 설명한 ClawBot 플러그인입니다.
+- WeChatFerry 없이 위챗을 로컬 모델에 연결할 수 있나요?
+- 네, 계정에서 텐센트 ClawBot 플러그인을 사용할 수 있다면 가능합니다. 위챗을 OpenClaw에 연결하고 OpenClaw는 내 컴퓨터의 Ollama에서 모델을 실행할 수 있습니다. 1:1 채팅이 대상이며 메시지는 여전히 텐센트 서버를 거칩니다.
+- 로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다.
+- Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.
+- **Sim. Com Ollama e Qwen3 você roda um assistente do WeChat no seu próprio PC, sem API de LLM na nuvem.** Use o plugin oficial ClawBot da Tencent (conversas individuais) ou, no Windows, o antigo WeChatFerry, arquivado e com mais risco para a conta.
+- Use o WeChatFerry (somente Windows) para se conectar ao cliente do WeChat no PC, conecte-o ao Ollama via API HTTP local e encaminhe as mensagens recebidas para um modelo Qwen3. A configuração leva de 30 a 60 minutos para quem tem familiaridade com Python. A decisão de hardware importa mais que o cód
+- WeChatFerry: uma biblioteca que se conecta ao WeChat no Windows. O repositório está arquivado (última atualização em 10 de julho de 2026); a última versão no GitHub corresponde ao cliente WeChat 3.9.12.51
+- US$ 479–1.039 (loja dos EUA; no Brasil há impostos)
+- US$ 329,99 (16 GB, loja dos EUA)
+- Há dois caminhos com um modelo local: o plugin oficial ClawBot da Tencent com OpenClaw e Ollama (conversas individuais) ou WeChatFerry + Ollama + Qwen3 no Windows, cujo repositório já está arquivado
+- Compre o hardware pela tarefa real: uma máquina N150 econômica (GMKtec G3 Plus, US$ 329,99 com 16 GB na loja dos EUA, verificado em 19 de dezembro de 2026) já basta para um assistente leve com Qwen3 4B
+- Para um servidor de IA local sempre ativo que cresça além de um bot simples, o Minisforum UM890 Pro (US$ 1.039 com 32 GB e 1 TB na loja dos EUA, verificado em 19 de dezembro de 2026) é o melhor investimento: cerca de 3 vezes o preço, mas outra classe de capacidade
+- O WeChatFerry não é mais mantido: o [repositório no GitHub](https://github.com/lich0821/WeChatFerry) está arquivado (somente leitura), com a última atualização em 10 de julho de 2026, há mais de três meses. Um usuário [relatou](https://github.com/Hello-Mr-Crab/pywechat/issues/112) em outubro de 2025
+- O caminho oficial: WeChat ClawBot com um modelo local
+- **Em 22 de março de 2026, a Tencent lançou um plugin ClawBot oficial para o WeChat pessoal** ([reportagem do IT之家, em chinês](https://www.ithome.com/0/931/431.htm)). O [plugin openclaw-weixin](https://github.com/Tencent/openclaw-weixin) conecta o WeChat ao OpenClaw, que pode usar um modelo servido p
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **Só conversas individuais:** a [página do WeChat no OpenClaw](https://docs.openclaw.ai/channels/wechat) (em inglês) anuncia mensagens diretas, não grupos.
+- **Limite quem pode escrever:** a mesma página avisa que o plugin 2.4.8 não registra um adaptador de pareamento do OpenClaw, então esses comandos não controlam quem envia mensagens diretas. Confira na sua versão e teste de uma segunda conta.
+- **Memória:** o [Ollama recomenda pelo menos 64k tokens de contexto](https://docs.ollama.com/integrations/openclaw) para o OpenClaw com modelos locais, o que exige bem mais memória que um chat simples. Teste antes de contar com uma máquina de 16 GB.
+- **URL do Ollama:** use o endereço nativo sem `/v1`; o [OpenClaw avisa](https://docs.openclaw.ai/providers/ollama) que o caminho compatível com OpenAI quebra a chamada de ferramentas.
+- **Agente alternativo:** o [CowAgent](https://docs.cowagent.ai/channels/weixin) também usa o canal oficial do WeChat (8.0.69 ou superior, conversas individuais). Só envia mensagens por conta própria nas 24 horas após a sua última mensagem e aceita modelos locais do Ollama.
+- Um canal oficial não garante que não haverá restrições, e as mensagens continuam passando pela Tencent. Segundo o [resumo dos termos do ClawBot feito pelo PANews (em chinês)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a), a Tencent fornece o canal de mensagens, faz veri
+- **O Minisforum UM890 Pro é especialmente adequado se este projeto for crescer além de um pequeno experimento.** Ele combina um AMD Ryzen 9 8945HS (8 núcleos/16 threads) com gráficos Radeon 780M, dois slots SO-DIMM DDR5 com suporte a até 96 GB, dois slots SSD M.2 PCIe 4.0 e rede dupla de 2,5GbE. Em 1
+- **Se o assistente do WeChat é realmente sua única carga séria, um mini PC N150 é bem mais barato e ainda dá conta do recado.** Duas opções reais: o GMKtec G3 Plus (a RAM é um SO-DIMM DDR4 substituível até 32 GB, uma vantagem real sobre rivais com RAM soldada) e o Beelink EQ14 (rede dupla 2,5GbE, mas
+- Hardware e software necessários antes de começar:\n\n- **Windows 10/11** (exigência do WeChatFerry — essa arquitetura é fundamentalmente baseada em Windows)\n- **Cliente do WeChat para PC**, só para o caminho WeChatFerry: a última versão no GitHub (v39.5.2) corresponde ao WeChat 3.9.12.51, e o repos
+- O código mínimo funcional usa o WeChatFerry para receber mensagens e a API HTTP do Ollama para gerar respostas, com memória básica de múltiplas interações e uma palavra-chave de gatilho para que o bot não responda a toda mensagem:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry 
+- **Dependência da versão do cliente do WeChat:** o WeChatFerry só funciona com versões específicas do cliente para PC (3.9.12.51 na última versão no GitHub, v39.5.2). O repositório está arquivado, então não espere suporte a clientes mais novos.
+- **O que dizem os termos:** a [licença de software do Weixin para contas da China continental](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) proíbe entrar ou automatizar por software ou plugins não autorizados pela Tencent (cláusula 8.2.1.6) e permite advertência, lim
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- Reportagem sobre o lançamento do ClawBot oficial, em chinês.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- Plugin da Tencent com licença MIT, requisitos e comandos.
+- https://docs.openclaw.ai/channels/wechat
+- Escopo de mensagens diretas e aviso de controle de acesso (em inglês).
+- https://docs.ollama.com/integrations/openclaw
+- Configuração com Ollama e contexto recomendado (em inglês).
+- https://docs.openclaw.ai/providers/ollama
+- URL nativa do Ollama e chamada de ferramentas (em inglês).
+- https://docs.cowagent.ai/channels/weixin
+- Canal WeChat, janela de 24 horas e clientes aceitos (em inglês).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- Resumo secundário dos termos do ClawBot, em chinês.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- Licença da Tencent para contas da China continental, em chinês.
+- https://www.wechat.com/pt_BR/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- Regras sobre bots e software de terceiros para contas internacionais.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- Situação do repositório (arquivado).
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- Última versão no GitHub e versão correspondente do WeChat.
+- https://pypi.org/project/wcferry/
+- Pacote Python e versão mais recente.
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- Relato sobre o cliente antigo recusado no login.
+- Minisforum Store: UM890 Pro
+- Preços nos EUA, verificados em 19 de dezembro de 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- Preços na UE, verificados em 19 de dezembro de 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- Preço na UE do G3 Plus, verificado em 19 de dezembro de 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- Preço nos EUA do EQ14, verificado em 19 de dezembro de 2026.
+- https://ollama.com/library/qwen3/tags
+- Tamanhos de download do Qwen3.
+- Não nativamente. O WeChatFerry exige Windows e se conecta ao cliente WeChat para Windows via injeção de DLL. Usuários de macOS podem rodar o Windows em uma máquina virtual (Parallels ou VMware Fusion) para usar essa configuração, com complexidade adicional. O caminho oficial ClawBot roda pelo OpenCl
+- Os termos de uso do WeChat proíbem bots automatizados. Contas detectadas usando ferramentas de automação correm o risco de suspensão temporária ou banimento permanente. Use isso apenas em baixo volume de mensagens para produtividade pessoal — o risco de conta é real, e isso não é uma integração ofic
+- Para a maioria dos usuários, o Qwen3 8B oferece o melhor equilíbrio entre qualidade e velocidade — boa compreensão do chinês, e o modelo de cerca de 5,2 GB (Q4) cabe em 8 GB de VRAM ou roda em ritmo aceitável com 16 GB de RAM na CPU.
+- Sim. O WeChatFerry expõe mensagens de grupo junto com um ID de sala. Filtre via `msg.roomid` em quais grupos o bot deve responder, e exija uma palavra-chave de gatilho explícita (ex.: "@ai") para que ele não responda a toda mensagem do grupo. O plugin oficial ClawBot anuncia apenas conversas individ
+- Para um assistente leve com Qwen3 4B, qualquer PC Windows moderno com 16 GB de RAM já basta — um mini PC N150 econômico como o GMKtec G3 Plus cobre isso. Para o Qwen3 8B parecer responsivo e para operação 24/7 permanente, 32 GB de RAM e uma CPU classe Ryzen são o melhor investimento — nossa escolha 
+- Não. O WeChatFerry é uma abordagem de automação/integração não oficial, não uma API oficial de bots do WeChat. Use com cautela, mantenha o volume de mensagens baixo e pessoal, e esteja ciente do risco de conta que acompanha qualquer automação não oficial. A opção oficial da Tencent é o plugin ClawBo
+- Posso conectar o WeChat a um modelo local sem o WeChatFerry?
+- Sim, se o plugin ClawBot da Tencent estiver disponível na sua conta. Ele conecta o WeChat ao OpenClaw, que pode rodar um modelo no Ollama do seu próprio computador. Cobre conversas individuais, e as mensagens continuam passando pelos servidores da Tencent.
+- Não nativamente. O WeChatFerry exige Windows e se conecta ao cliente WeChat para Windows via injeção de DLL. Usuários de macOS podem rodar o Windows em uma máquina virtual (Parallels ou VMware Fusion) para usar essa configuração, com complexidade adicional. O caminho oficial ClawBot roda pelo OpenCl
+- Os termos de uso do WeChat proíbem bots automatizados. Contas detectadas usando ferramentas de automação correm o risco de suspensão temporária ou banimento permanente. Use isso apenas em baixo volume de mensagens para produtividade pessoal — o risco de conta é real, e isso não é uma integração ofic
+- Para a maioria dos usuários, o Qwen3 8B oferece o melhor equilíbrio entre qualidade e velocidade — boa compreensão do chinês, e o modelo de cerca de 5,2 GB (Q4) cabe em 8 GB de VRAM ou roda em ritmo aceitável com 16 GB de RAM na CPU.
+- Sim. O WeChatFerry expõe mensagens de grupo junto com um ID de sala. Filtre via `msg.roomid` em quais grupos o bot deve responder, e exija uma palavra-chave de gatilho explícita (ex.: "@ai") para que ele não responda a toda mensagem do grupo. O plugin oficial ClawBot anuncia apenas conversas individ
+- Para um assistente leve com Qwen3 4B, qualquer PC Windows moderno com 16 GB de RAM já basta — um mini PC N150 econômico como o GMKtec G3 Plus cobre isso. Para o Qwen3 8B parecer responsivo e para operação 24/7 permanente, 32 GB de RAM e uma CPU classe Ryzen são o melhor investimento — nossa escolha 
+- Não. O WeChatFerry é uma abordagem de automação/integração não oficial, não uma API oficial de bots do WeChat. Use com cautela, mantenha o volume de mensagens baixo e pessoal, e esteja ciente do risco de conta que acompanha qualquer automação não oficial. A opção oficial da Tencent é o plugin ClawBo
+- Posso conectar o WeChat a um modelo local sem o WeChatFerry?
+- Sim, se o plugin ClawBot da Tencent estiver disponível na sua conta. Ele conecta o WeChat ao OpenClaw, que pode rodar um modelo no Ollama do seu próprio computador. Cobre conversas individuais, e as mensagens continuam passando pelos servidores da Tencent.
+- Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.
+- مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة.
+- **نعم. يمكن تشغيل مساعد WeChat على جهازك باستخدام Ollama وQwen3 دون أي API سحابي للنماذج.** استخدم إضافة ClawBot الرسمية من Tencent (محادثات فردية فقط) أو WeChatFerry الأقدم على Windows، وهو مؤرشف ومخاطره على الحساب أعلى.
+- استخدم WeChatFerry (يعمل على Windows فقط) للاتصال بعميل WeChat لسطح المكتب، ثم اربطه بـ Ollama عبر واجهة HTTP محلية، ووجّه الرسائل الواردة إلى نموذج Qwen3. يستغرق الإعداد نحو 30 إلى 60 دقيقة لمن لديه إلمام بلغة Python. قرار الأجهزة أهم من الكود نفسه: جهاز N150 اقتصادي يكفي لمساعد خفيف؛ أما جهاز من ف
+- WeChatFerry: مكتبة للربط بعميل WeChat على Windows. مستودعها مؤرشف (آخر تحديث 10 يوليو 2026)، وآخر إصدار على GitHub يطابق عميل WeChat رقم 3.9.12.51
+- $479 (بدون ذاكرة) – $1,039 (مع 32GB و1TB)
+- هناك طريقان مع نموذج محلي: إضافة ClawBot الرسمية من Tencent مع OpenClaw وOllama (محادثات فردية)، أو WeChatFerry مع Ollama وQwen3 على Windows، ومستودعه الآن مؤرشف
+- اشترِ الجهاز وفق الاستخدام الفعلي: جهاز N150 اقتصادي (GMKtec G3 Plus، ‏$329.99 بذاكرة 16GB، تم التحقق في 19 ديسمبر 2026) يكفي لمساعد خفيف بنموذج Qwen3 4B
+- لخادم ذكاء اصطناعي محلي يعمل باستمرار ويتجاوز مجرد بوت بسيط، يُعد Minisforum UM890 Pro (‏$1,039 مع 32GB و1TB، تم التحقق في 19 ديسمبر 2026) الاستثمار الأفضل: بسعر يقارب 3 أضعاف، لكن بمستوى مختلف تمامًا من السعة
+- لم يعد WeChatFerry يُصان: [مستودعه على GitHub](https://github.com/lich0821/WeChatFerry) مؤرشف (للقراءة فقط)، وآخر تحديث له في 10 يوليو 2026، أي منذ أكثر من ثلاثة أشهر. وأبلغ [أحد المستخدمين](https://github.com/Hello-Mr-Crab/pywechat/issues/112) في أكتوبر 2025 أن WeChat 3.9.12 رفض تسجيل الدخول لأنه ق
+- الطريق الرسمي: WeChat ClawBot مع نموذج محلي
+- **أطلقت Tencent في 22 مارس 2026 إضافة ClawBot الرسمية لحسابات WeChat الشخصية** ([تقرير IT之家 بالصينية](https://www.ithome.com/0/931/431.htm)). تربط [إضافة openclaw-weixin](https://github.com/Tencent/openclaw-weixin) بين WeChat وOpenClaw، ويستطيع OpenClaw استخدام نموذج يقدّمه [Ollama](https://docs.oll
+- ollama pull qwen3:8b\nollama launch openclaw\nopenclaw plugins install "@tencent-weixin/openclaw-weixin"\nopenclaw channels login --channel openclaw-weixin\nopenclaw gateway restart
+- **محادثات فردية فقط:** تذكر [صفحة WeChat في OpenClaw](https://docs.openclaw.ai/channels/wechat) (بالإنجليزية) المحادثات المباشرة لا المجموعات.
+- **قيّد من يستطيع المراسلة:** تحذّر الصفحة نفسها من أن الإضافة 2.4.8 لا تسجّل مُهايئ الإقران في OpenClaw، فلا تتحكم أوامر الإقران فيمن يرسل رسائل مباشرة. تحقق من إصدارك واختبر من حساب ثانٍ.
+- **الذاكرة:** [يوصي Ollama بسياق لا يقل عن 64k رمز](https://docs.ollama.com/integrations/openclaw) لـ OpenClaw مع النماذج المحلية، وهذا يتطلب ذاكرة أكبر بكثير من الدردشة العادية. اختبر قبل الاعتماد على جهاز بذاكرة 16GB.
+- **عنوان Ollama:** استخدم العنوان الأصلي دون `/v1`؛ [تحذّر OpenClaw](https://docs.openclaw.ai/providers/ollama) من أن المسار المتوافق مع OpenAI يعطّل استدعاء الأدوات.
+- **وكيل بديل:** يستخدم [CowAgent](https://docs.cowagent.ai/channels/weixin) أيضًا قناة WeChat الرسمية (8.0.69 أو أحدث، محادثات فردية). لا يرسل من تلقاء نفسه إلا خلال 24 ساعة من آخر رسالة منك، ويدعم نماذج Ollama المحلية.
+- القناة الرسمية لا تضمن عدم التقييد، والرسائل تمر عبر Tencent. وفقًا [لملخص PANews لشروط ClawBot (بالصينية)](https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a)، توفّر Tencent قناة الرسائل وتجري فحوص أمان وتسجّل عنوان IP والجهاز والعمليات، ولها أن تقيّد الخدمة أو تنهيها.
+- **يناسب Minisforum UM890 Pro بشكل خاص إذا كان هذا المشروع سينمو إلى ما هو أبعد من تجربة صغيرة.** يجمع بين معالج AMD Ryzen 9 8945HS (8 أنوية/16 خيطًا) ورسومات Radeon 780M، وفتحتَي SO-DIMM من نوع DDR5 تدعمان حتى 96GB، وفتحتَي SSD من نوع M.2 بمعيار PCIe 4.0، وشبكة مزدوجة بسرعة 2.5GbE. في 19 ديسمبر 2026
+- **إذا كان مساعد WeChat فعليًا هو مهمتك الجادة الوحيدة، فإن جهاز N150 المصغّر أرخص بكثير ويكفي للمهمة.** هناك خياران حقيقيان: GMKtec G3 Plus (ذاكرته من نوع DDR4 SO-DIMM قابلة للاستبدال حتى 32GB، وهي ميزة حقيقية مقارنةً بالمنافسين ذوي الذاكرة الملحومة) وBeelink EQ14 (شبكة مزدوجة بسرعة 2.5GbE لكن بحد أ
+- الأجهزة والبرمجيات المطلوبة قبل البدء:\n\n- **Windows 10/11** (شرط أساسي لـ WeChatFerry — هذه البنية تعتمد بشكل جوهري على Windows)\n- **عميل WeChat لسطح المكتب**، لطريق WeChatFerry فقط: آخر إصدار على GitHub (v39.5.2) يطابق WeChat 3.9.12.51، والمستودع المؤرشف لن يتابع الإصدارات الأحدث\n- **بايثون 3.1
+- يستخدم هذا الكود الأدنى العامل WeChatFerry لاستقبال الرسائل وواجهة برمجة تطبيقات HTTP الخاصة بـ Ollama لتوليد الردود، مع ذاكرة بسيطة متعددة الأدوار وكلمة تفعيل محفّزة كي لا يرد البوت على كل رسالة:\n\n```python\nimport requests\nfrom queue import Empty\nfrom wcferry import Wcf, WxMsg\n\nOLLAMA_URL = 
+- **الاعتماد على إصدار عميل WeChat:** لا يعمل WeChatFerry إلا مع إصدارات محددة من عميل سطح المكتب (3.9.12.51 لآخر إصدار على GitHub ‏v39.5.2). المستودع مؤرشف، فلا تتوقع دعم الإصدارات الأحدث.
+- **ما تنص عليه الشروط:** يحظر [ترخيص برنامج Weixin لحسابات البر الرئيسي الصيني](https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN) تسجيل الدخول أو الأتمتة عبر برامج أو إضافات لم تصرّح بها Tencent (البند 8.2.1.6)، ويجيز التحذير أو تقييد الوظائف أو حظر الحساب (8.5.1). كما تح
+- https://www.ithome.com/0/931/431.htm
+- IT之家: WeChat ClawBot (2026-03-22)
+- تقرير عن إطلاق ClawBot الرسمي، بالصينية.
+- https://github.com/Tencent/openclaw-weixin
+- Tencent/openclaw-weixin (GitHub)
+- إضافة Tencent برخصة MIT، والمتطلبات وأوامر التثبيت.
+- https://docs.openclaw.ai/channels/wechat
+- نطاق المحادثات المباشرة وتحذير التحكم في الوصول (بالإنجليزية).
+- https://docs.ollama.com/integrations/openclaw
+- الإعداد مع Ollama والسياق الموصى به (بالإنجليزية).
+- https://docs.openclaw.ai/providers/ollama
+- عنوان Ollama الأصلي واستدعاء الأدوات (بالإنجليزية).
+- https://docs.cowagent.ai/channels/weixin
+- قناة WeChat ونافذة 24 ساعة والعملاء المدعومون (بالإنجليزية).
+- https://www.panewslab.com/zh/articles/019d1f4f-eea4-7242-b54d-1e1e53bc147a
+- ملخص ثانوي لشروط ClawBot، بالصينية.
+- https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_agreement&s=default&cc=CN
+- ترخيص Tencent لحسابات البر الرئيسي، بالصينية.
+- https://www.wechat.com/ar/acceptable_use_policy.html
+- WeChat Acceptable Use Policy
+- قواعد البوتات وبرامج الجهات الخارجية للحسابات الدولية.
+- https://github.com/lich0821/WeChatFerry
+- lich0821/WeChatFerry (GitHub)
+- https://github.com/lich0821/WeChatFerry/releases/tag/v39.5.2
+- آخر إصدار على GitHub وإصدار WeChat المطابق.
+- https://pypi.org/project/wcferry/
+- https://github.com/Hello-Mr-Crab/pywechat/issues/112
+- بلاغ مستخدم عن رفض تسجيل الدخول بالعميل القديم.
+- Minisforum Store: UM890 Pro
+- أسعار أمريكية، تم التحقق في 19 ديسمبر 2026.
+- https://minisforumpc.eu/products/minisforum-um890-pro-mini-pc
+- أسعار أوروبية، تم التحقق في 19 ديسمبر 2026.
+- https://de.gmktec.com/products/gmktec-nucbox-g3-plus-intel%C2%AE-twin-lake-n150
+- GMKtec DE: NucBox G3 Plus
+- سعر G3 Plus الأوروبي، تم التحقق في 19 ديسمبر 2026.
+- https://www.bee-link.com/products/beelink-eq14-n150
+- سعر EQ14 الأمريكي، تم التحقق في 19 ديسمبر 2026.
+- https://ollama.com/library/qwen3/tags
+- لا يعمل بشكل أصلي. يتطلب WeChatFerry نظام Windows ويتصل بعميل WeChat لنظام Windows عبر حقن DLL. يمكن لمستخدمي macOS تشغيل Windows داخل جهاز افتراضي (Parallels أو VMware Fusion) لاستخدام هذا الإعداد، مع تعقيد إضافي. أما الطريق الرسمي ClawBot فيعمل عبر OpenClaw الذي يمكن تثبيته على macOS وLinux أيضًا.
+- تحظر شروط استخدام WeChat البوتات الآلية. الحسابات التي يُكتشف استخدامها لأدوات أتمتة تواجه خطر التعليق المؤقت أو الحظر الدائم. استخدمه فقط بحجم رسائل منخفض للإنتاجية الشخصية — خطر الحساب حقيقي، وهذا ليس تكاملًا معتمدًا رسميًا. ويجيز ترخيص Tencent لحسابات البر الرئيسي التحذير أو التقييد أو الحظر بسبب
+- بالنسبة لمعظم المستخدمين، يقدّم Qwen3 8B أفضل توازن بين الجودة والسرعة — فهم قوي للغة الصينية، والنموذج بحجم نحو 5.2GB (بصيغة Q4) يتسع في 8GB من VRAM أو يعمل بوتيرة مقبولة مع 16GB من ذاكرة المعالج.
+- نعم. يكشف WeChatFerry عن رسائل المجموعات مع معرّف الغرفة. صفِّ عبر `msg.roomid` المجموعات التي يجب أن يرد فيها البوت، واشترط كلمة تفعيل محفّزة صريحة (مثل "@ai") كي لا يرد على كل رسالة في المجموعة. وتذكر إضافة ClawBot الرسمية المحادثات الفردية فقط.
+- بالنسبة لمساعد خفيف بنموذج Qwen3 4B، يكفي أي جهاز Windows حديث بذاكرة 16GB — يغطي هذا الاحتياج جهاز N150 المصغّر الاقتصادي مثل GMKtec G3 Plus ($329.99 بذاكرة 16GB، تم التحقق في 19 ديسمبر 2026). ليشعر Qwen3 8B بالاستجابة السريعة وللتشغيل المستمر على مدار الساعة، تُعد ذاكرة 32GB مع معالج من فئة Ryzen 
+- لا. WeChatFerry نهج أتمتة/تكامل غير رسمي، وليس واجهة برمجة تطبيقات رسمية لبوتات WeChat. استخدمه بحذر، وحافظ على حجم رسائل منخفض وشخصي، وكن على دراية بمخاطر الحساب المصاحبة لأي أتمتة غير رسمية. أما خيار Tencent الرسمي فهو إضافة ClawBot الموصوفة أعلاه.
+- هل يمكنني ربط WeChat بنموذج محلي دون WeChatFerry؟
+- نعم، إذا كانت إضافة ClawBot من Tencent متاحة لحسابك. فهي تربط WeChat بـ OpenClaw الذي يمكنه تشغيل نموذج في Ollama على جهازك. تغطي المحادثات الفردية، وتظل الرسائل تمر عبر خوادم Tencent.
+- لا يعمل بشكل أصلي. يتطلب WeChatFerry نظام Windows ويتصل بعميل WeChat لنظام Windows عبر حقن DLL. يمكن لمستخدمي macOS تشغيل Windows داخل جهاز افتراضي (Parallels أو VMware Fusion) لاستخدام هذا الإعداد، مع تعقيد إضافي. أما الطريق الرسمي ClawBot فيعمل عبر OpenClaw الذي يمكن تثبيته على macOS وLinux أيضًا.
+- تحظر شروط استخدام WeChat البوتات الآلية. الحسابات التي يُكتشف استخدامها لأدوات أتمتة تواجه خطر التعليق المؤقت أو الحظر الدائم. استخدمه فقط بحجم رسائل منخفض للإنتاجية الشخصية — خطر الحساب حقيقي، وهذا ليس تكاملًا معتمدًا رسميًا. ويجيز ترخيص Tencent لحسابات البر الرئيسي التحذير أو التقييد أو الحظر بسبب
+- بالنسبة لمعظم المستخدمين، يقدّم Qwen3 8B أفضل توازن بين الجودة والسرعة — فهم قوي للغة الصينية، والنموذج بحجم نحو 5.2GB (بصيغة Q4) يتسع في 8GB من VRAM أو يعمل بوتيرة مقبولة مع 16GB من ذاكرة المعالج.
+- نعم. يكشف WeChatFerry عن رسائل المجموعات مع معرّف الغرفة. صفِّ عبر `msg.roomid` المجموعات التي يجب أن يرد فيها البوت، واشترط كلمة تفعيل محفّزة صريحة (مثل "@ai") كي لا يرد على كل رسالة في المجموعة. وتذكر إضافة ClawBot الرسمية المحادثات الفردية فقط.
+- بالنسبة لمساعد خفيف بنموذج Qwen3 4B، يكفي أي جهاز Windows حديث بذاكرة 16GB — يغطي هذا الاحتياج جهاز N150 المصغّر الاقتصادي مثل GMKtec G3 Plus ($329.99 بذاكرة 16GB، تم التحقق في 19 ديسمبر 2026). ليشعر Qwen3 8B بالاستجابة السريعة وللتشغيل المستمر على مدار الساعة، تُعد ذاكرة 32GB مع معالج من فئة Ryzen 
+- لا. WeChatFerry نهج أتمتة/تكامل غير رسمي، وليس واجهة برمجة تطبيقات رسمية لبوتات WeChat. استخدمه بحذر، وحافظ على حجم رسائل منخفض وشخصي، وكن على دراية بمخاطر الحساب المصاحبة لأي أتمتة غير رسمية. أما خيار Tencent الرسمي فهو إضافة ClawBot الموصوفة أعلاه.
+- هل يمكنني ربط WeChat بنموذج محلي دون WeChatFerry؟
+- نعم، إذا كانت إضافة ClawBot من Tencent متاحة لحسابك. فهي تربط WeChat بـ OpenClaw الذي يمكنه تشغيل نموذج في Ollama على جهازك. تغطي المحادثات الفردية، وتظل الرسائل تمر عبر خوادم Tencent.
+- مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة.
