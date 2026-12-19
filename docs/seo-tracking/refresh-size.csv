@@ -79,3 +79,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-19,batch2,/power-local-llm/murmur-review,2374,2854,658,178,27.7,7.5,4,85f04f57a,69f1dff55
 2026-12-19,batch2,/power-local-llm/compass-local-ai-review,2048,2550,704,202,34.4,9.9,4,5f86b3a20,6a22648ff
 2026-12-19,batch2,/prompt-engineering/seo-meets-ai,5902,6968,1495,429,25.3,7.3,4,1d15d5882,70928bd19
+2026-12-19,batch2,/power-local-llm/lastbrowser-review,2641,3239,709,111,26.8,4.2,4,fc49da9a2,612b41fb0

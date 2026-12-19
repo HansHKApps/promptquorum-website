@@ -12,6 +12,8 @@
 // The maker's pitch said "Windows and Linux", "only sees what you select plus page title and URL by default" and "open source (see repo)";
 // the first is softened to "Linux preview", the second is NOT confirmed by the public privacy policy (which says selected tab content goes to the
 // chosen provider) and is not repeated, the third resolved to GPL-3.0 for the source with a paid licence for commercial use.
+// Re-checked 2026-12-19: site and GitHub unchanged at v0.1.60 stable; IT Brief UK (2026-11-03) says free for commercial use under GPL-3.0 and developed in
+// Innsbruck, Austria, while the site still requires a paid commercial licence and the imprint cites German law (§ 5 DDG) — HQ flag left unset (owner to decide).
 // Not found: minimum OS versions, hardware needs, a list of named cloud providers. Not tested hands-on.
 
 import type { ToolRecord } from './types'
@@ -52,12 +54,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'lastbrowser-review',
   pqReview: {
-    date: '2026-11-06',
+    date: '2026-12-19',
     version: '0.1.60',
     versionSourceUrl: 'https://github.com/Loggableim/lastbrowser/releases/tag/v0.1.60',
   },
-  verdict: 'Best for Windows users who want a free browser with an AI sidebar they can point at a local Ollama model and who accept a very young project (repository created September 2026, beta releases, Linux still a preview, commercial use needs a paid licence); selected tab content goes to whichever provider you choose, and PromptQuorum did not test the app hands-on.',
-  lastVerifiedDate: '2026-11-06',
-  lastUpstreamUpdate: '2026-11-03', // GitHub API: repo pushed_at 2026-11-03 (latest release v0.1.60 of 2026-10-26), read 2026-11-06
+  verdict: 'Best for Windows users who want a free browser with an AI sidebar they can point at a local Ollama model and who accept a very young project (repository created September 2026, beta releases, Linux still a preview, commercial use needs a paid licence according to the website, while a press report says otherwise); selected tab content goes to whichever provider you choose, and PromptQuorum did not test the app hands-on.',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-10', // GitHub API: repo pushed_at 2026-12-10 (latest stable release v0.1.60 of 2026-10-26, pre-release beta-0.1.62-rc2 of 2026-11-20), read 2026-12-19
   lastUpstreamUpdateSource: 'https://github.com/Loggableim/lastbrowser',
 }
