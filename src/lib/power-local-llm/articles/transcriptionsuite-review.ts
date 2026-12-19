@@ -185,7 +185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Audio Notebook.** Recordings land in a calendar view with full-text search and an AI assistant that talks to any OpenAI-compatible provider.',
           '**Dictation shortcuts.** System-wide start and stop shortcuts and paste-at-cursor.',
           '**Integrations.** An OpenAI-compatible `/v1/audio/transcriptions` endpoint for tools such as Open WebUI and LM Studio, outgoing webhooks, and remote access over Tailscale or a local network.',
-          '**AI summaries.** The website says you can generate a summary of any note or chat about it; the result depends on the AI provider you connect.',
+          '**AI summaries.** The website describes per-note summaries and a chat assistant; output quality depends on the AI provider you connect.',
         ],
       },
       modelsHardware: {
