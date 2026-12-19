@@ -539,3 +539,15 @@
 - [ar] data-flow note "PromptQuorum has not inspected network traffic or the code" (localized) narrowed to "not inspected network traffic or audited the code": risk fix, the review now cites agent.go code it read, so the old sentence had become false.
 - [zh] data-flow note "PromptQuorum has not inspected network traffic or the code" (localized) narrowed to "not inspected network traffic or audited the code": risk fix, the review now cites agent.go code it read, so the old sentence had become false.
 - [ko] data-flow note "PromptQuorum has not inspected network traffic or the code" (localized) narrowed to "not inspected network traffic or audited the code": risk fix, the review now cites agent.go code it read, so the old sentence had become false.
+
+## 2026-12-19 (vs HEAD)
+- [Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — open report that the command filter can still be bypassed.
+- Wie richte ich PicoClaw mit Ollama ein?
+- Führen Sie picoclaw onboard aus und ergänzen Sie in ~/.picoclaw/config.json unter model_list einen Eintrag mit model_name (etwa local-llama), model ollama/llama3.1:8b und api_base http://localhost:11434/v1; tragen Sie denselben model_name als Standardmodell unter agents.defaults ein. Ein API-Schlüss
+- [PicoClaw-README zu Version 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/README.md) und [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — Einrichtung mit Ollama und Netzwerkadresse.
+- PicoClawをOllamaで使うにはどう設定しますか？
+- picoclaw onboardを実行し、~/.picoclaw/config.jsonのmodel_listに、model_name（例：local-llama）、model「ollama/llama3.1:8b」、api_base「http://localhost:11434/v1」の項目を追加します。同じmodel_nameをagents.defaultsの既定モデルに指定します。READMEによれば、APIキーは不要です。Ollamaが別のマシンで動いている場合は、localhostをそのマシンのアドレスに置き換えます。Ollamaは初期設定では127.0.0.1でしか待ち受けないため
+- [PicoClaw 0.3.1のREADME](https://github.com/sipeed/picoclaw/blob/v0.3.1/README.md)と[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — Ollamaでの設定とネットワークアドレス。
+- PicoClaw를 Ollama와 함께 사용하려면 어떻게 설정합니까?
+- picoclaw onboard를 실행한 뒤 ~/.picoclaw/config.json의 model_list에 model_name(예: local-llama), model \"ollama/llama3.1:8b\", api_base \"http://localhost:11434/v1\" 항목을 추가합니다. 같은 model_name을 agents.defaults의 기본 모델로 지정합니다. README에 따르면 API 키는 필요하지 않습니다. Ollama가 다른 컴퓨터에서 실행 중이면 localhost를 그 컴퓨터의 주소로 바꿉니다. Oll
+- [PicoClaw 0.3.1 README](https://github.com/sipeed/picoclaw/blob/v0.3.1/README.md)와 [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — Ollama 설정과 네트워크 주소.
