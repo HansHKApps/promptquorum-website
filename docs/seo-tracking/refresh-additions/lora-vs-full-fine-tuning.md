@@ -1,0 +1,1137 @@
+
+## 2026-12-19 (vs origin/main)
+- LoRA vs Full Fine-Tuning: VRAM and Example | Prompt Bites
+- LoRA vs full fine-tuning: LoRA trains small added weights and needs far less VRAM. With VRAM figures per method and a Hugging Face PEFT example.
+- <strong>LoRA trains small added low-rank matrices on a frozen model, needing far less VRAM than full fine-tuning, which updates every parameter.</strong> Full fine-tuning can reach slightly higher quality on large, well-curated datasets, but LoRA is the practical default for most local setups.
+- VRAM by Method: Full, LoRA, QLoRA
+- A 7B model that needs about 60–80 GB of VRAM for full fine-tuning can often be LoRA fine-tuned on a single consumer GPU
+- VRAM by Method: Full Fine-Tuning, LoRA and QLoRA
+- <strong>For a 7–8B model, the Axolotl documentation estimates about 60–80 GB of VRAM for full fine-tuning, 16–24 GB for LoRA and 10–14 GB for QLoRA.</strong> The estimates assume short contexts (512–2,048 tokens) and a micro batch size of 1–2; longer sequences and larger batches need more.
+- QLoRA is LoRA on a base model loaded in 4-bit form. The [QLoRA paper](https://arxiv.org/abs/2305.14314) reports fine-tuning a 65B model on a single 48 GB GPU. Some tools document lower minimums than these estimates, as listed on our [7B fine-tuning hardware page](/prompt-bites/fine-tuning-7b-model-l
+- LoRA Fine-Tuning Example with Hugging Face PEFT
+- <strong>A LoRA run needs three things: a file of example pairs, a LoRA configuration and a trainer.</strong> The sketch below follows the [PEFT LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) and the [TRL SFTTrainer documentation](https://huggingface.co/docs/trl/main/en/s
+- r is the rank of the added matrices. A higher rank gives more learning capacity and uses more memory; the PEFT default is 8.
+- lora_alpha scales the update (by lora_alpha / r in standard LoRA).
+- target_modules chooses the layers to adapt; all-linear adapts every linear layer except the output layer.
+- Test the adapter on examples that were not in the training file before you merge it.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — the original method paper
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-bit base model with LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — controlled comparison with full fine-tuning
+- [Axolotl: choosing a fine-tuning method](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM estimates per method
+- [Hugging Face PEFT: LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, target modules, merging
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — dataset formats and training
+- The exact figure depends on model size, context length, batch size and optimizer. The Axolotl documentation puts LoRA at roughly 2–3 times less memory than full fine-tuning: for a 7–8B model about 16–24 GB instead of 60–80 GB. The saving comes from tracking gradients and optimizer state only for the
+- Should I use LoRA fine-tuning or RAG?
+- Use retrieval (RAG) when answers depend on documents or facts that change, because the documents can be updated without retraining. Use LoRA when the model should answer in a certain tone or format, or handle one task more reliably. The two can be combined.
+- Does a LoRA adapter slow down inference?
+- It can while the adapter is loaded separately from the base model. Merging the adapter into the base weights removes that extra step, at the price of no longer swapping it out.
+- LoRA Fine-Tuning: Beispiel und Vergleich | Prompt Bites
+- LoRA vs. vollständiges Fine-Tuning: LoRA braucht deutlich weniger VRAM. Mit VRAM-Werten je Methode und einem Beispiel mit Hugging Face PEFT.
+- <strong>LoRA trainiert kleine Zusatzmatrizen auf einem eingefrorenen Modell und braucht viel weniger VRAM als vollständiges Fine-Tuning, das jeden Parameter ändert.</strong> Vollständiges Fine-Tuning kann bei großen, sorgfältig kuratierten Datensätzen eine etwas höhere Qualität erreichen, aber LoRA 
+- VRAM je Methode: Voll, LoRA, QLoRA
+- Beispiel für LoRA-Fine-Tuning
+- Ein 7B-Modell, das für vollständiges Fine-Tuning etwa 60–80 GB VRAM benötigt, lässt sich mit LoRA oft auf einer einzelnen Consumer-GPU feinabstimmen
+- VRAM je Methode: vollständiges Fine-Tuning, LoRA und QLoRA
+- <strong>Für ein 7–8B-Modell schätzt die Axolotl-Dokumentation etwa 60–80 GB VRAM für vollständiges Fine-Tuning, 16–24 GB für LoRA und 10–14 GB für QLoRA.</strong> Die Schätzungen gelten für kurze Kontexte (512–2.048 Tokens) und eine Micro-Batch-Größe von 1–2; längere Sequenzen und größere Batches br
+- QLoRA ist LoRA auf einem in 4 Bit geladenen Basismodell. Das [QLoRA-Paper](https://arxiv.org/abs/2305.14314) berichtet vom Fine-Tuning eines 65B-Modells auf einer einzelnen GPU mit 48 GB. Manche Werkzeuge nennen niedrigere Mindestwerte, siehe unsere [Hardware-Seite zum 7B-Fine-Tuning](/de/prompt-bit
+- Vollständiges Fine-Tuning
+- Beispiel: LoRA-Fine-Tuning mit Hugging Face PEFT
+- <strong>Ein LoRA-Lauf braucht drei Dinge: eine Datei mit Beispielpaaren, eine LoRA-Konfiguration und einen Trainer.</strong> Die Skizze folgt der [PEFT-Anleitung zu LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) und der [Dokumentation zum TRL-SFTTrainer](https://huggingface.co
+- r ist der Rang der Zusatzmatrizen. Ein höherer Rang bietet mehr Lernkapazität und braucht mehr Speicher; der PEFT-Standardwert ist 8.
+- lora_alpha skaliert die Änderung (bei Standard-LoRA mit lora_alpha / r).
+- target_modules wählt die angepassten Schichten; all-linear passt alle linearen Schichten außer der Ausgabeschicht an.
+- Testen Sie den Adapter vor dem Zusammenführen mit Beispielen, die nicht in der Trainingsdatei standen.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — das Originalpaper zur Methode
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-Bit-Basismodell mit LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — kontrollierter Vergleich mit vollständigem Fine-Tuning
+- [Axolotl: Wahl der Fine-Tuning-Methode](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM-Schätzungen je Methode (Englisch)
+- [Hugging Face PEFT: LoRA-Anleitung](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — Rang, Alpha, Zielmodule, Zusammenführen
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — Datenformate und Training
+- Die genaue Zahl hängt von Modellgröße, Kontextlänge, Batchgröße und Optimizer ab. Laut Axolotl-Dokumentation braucht LoRA etwa 2- bis 3-mal weniger Speicher als vollständiges Fine-Tuning: für ein 7–8B-Modell etwa 16–24 GB statt 60–80 GB. Die Ersparnis entsteht, weil Gradienten und Optimizer-Zustand 
+- LoRA-Fine-Tuning oder RAG: Was sollte ich nutzen?
+- Nutzen Sie Retrieval (RAG), wenn Antworten von Dokumenten oder Fakten abhängen, die sich ändern, denn die Dokumente lassen sich ohne neues Training aktualisieren. Nutzen Sie LoRA, wenn das Modell in einem bestimmten Ton oder Format antworten oder eine Aufgabe zuverlässiger lösen soll. Beides lässt s
+- Verlangsamt ein LoRA-Adapter die Inferenz?
+- Das kann passieren, solange der Adapter getrennt vom Basismodell geladen ist. Wird er in die Basisgewichte eingerechnet, entfällt dieser Zusatzschritt, allerdings lässt er sich dann nicht mehr austauschen.
+- LoRA : exemple de fine-tuning et comparatif | Prompt Bites
+- LoRA ou fine-tuning complet : LoRA demande bien moins de VRAM. Avec les besoins en VRAM de chaque méthode et un exemple Hugging Face PEFT.
+- <strong>LoRA entraîne de petites matrices ajoutées à un modèle gelé, avec bien moins de VRAM que le fine-tuning complet, qui modifie chaque paramètre.</strong> Le fine-tuning complet peut atteindre une qualité légèrement supérieure sur de grands jeux de données bien curés, mais LoRA reste le choix p
+- VRAM par méthode : complet, LoRA, QLoRA
+- Exemple de fine-tuning LoRA
+- Un modèle 7B nécessitant environ 60 à 80 Go de VRAM pour un fine-tuning complet peut souvent être ajusté avec LoRA sur un seul GPU grand public
+- VRAM par méthode : fine-tuning complet, LoRA et QLoRA
+- <strong>Pour un modèle 7–8B, la documentation d\'Axolotl estime environ 60 à 80 Go de VRAM pour un fine-tuning complet, 16 à 24 Go pour LoRA et 10 à 14 Go pour QLoRA.</strong> Ces estimations supposent des contextes courts (512 à 2 048 tokens) et un micro-batch de 1 à 2 ; des séquences plus longues 
+- QLoRA applique LoRA à un modèle de base chargé en 4 bits. L\'[article QLoRA](https://arxiv.org/abs/2305.14314) rapporte le fine-tuning d\'un modèle 65B sur un seul GPU de 48 Go. Certains outils documentent des minimums plus bas, voir notre [page sur le matériel pour un 7B](/fr/prompt-bites/fine-tuni
+- Exemple de fine-tuning LoRA avec Hugging Face PEFT
+- <strong>Un entraînement LoRA demande trois éléments : un fichier de paires d\'exemples, une configuration LoRA et un trainer.</strong> L\'ébauche ci-dessous suit le [guide LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) et la [documentation du SFTTrainer de TRL](https:/
+- r est le rang des matrices ajoutées. Un rang plus élevé offre plus de capacité et consomme plus de mémoire ; la valeur par défaut de PEFT est 8.
+- lora_alpha met à l\'échelle la modification (par lora_alpha / r en LoRA standard).
+- target_modules choisit les couches à adapter ; all-linear adapte toutes les couches linéaires sauf la couche de sortie.
+- Testez l\'adaptateur sur des exemples absents du fichier d\'entraînement avant de le fusionner.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — l\'article d\'origine
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modèle de base en 4 bits avec LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparaison contrôlée avec le fine-tuning complet
+- [Axolotl : choisir une méthode de fine-tuning](https://docs.axolotl.ai/docs/choosing_method.html) — estimations de VRAM par méthode (en anglais)
+- [Hugging Face PEFT : guide LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rang, alpha, modules ciblés, fusion
+- [Hugging Face TRL : SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formats de données et entraînement
+- Le chiffre exact dépend de la taille du modèle, de la longueur de contexte, de la taille de batch et de l\'optimiseur. Selon la documentation d\'Axolotl, LoRA demande environ 2 à 3 fois moins de mémoire que le fine-tuning complet : pour un modèle 7–8B, environ 16 à 24 Go au lieu de 60 à 80 Go. L\'éc
+- Faut-il choisir le fine-tuning LoRA ou le RAG ?
+- Choisissez la recherche documentaire (RAG) si les réponses dépendent de documents ou de faits qui changent, car les documents se mettent à jour sans réentraînement. Choisissez LoRA si le modèle doit adopter un ton ou un format, ou réussir une tâche plus régulièrement. Les deux peuvent se combiner.
+- Un adaptateur LoRA ralentit-il l\'inférence ?
+- C\'est possible tant que l\'adaptateur est chargé séparément du modèle de base. Le fusionner dans les poids supprime cette étape, mais on ne peut alors plus le remplacer.
+- LoRAファインチューニング実装例 | Prompt Bites
+- LoRAとフルファインチューニングの違いを解説。必要VRAMの目安（全体更新・LoRA・QLoRA）と、Hugging Face PEFTを使った実装例を掲載しています。
+- 完全なFine-Tuningに約60〜80GBのVRAMが必要な7Bモデルでも、LoRAなら単一のコンシューマー向けGPUでファインチューニングできることが多いです
+- 手法別の必要VRAM：フルファインチューニング・LoRA・QLoRA
+- <strong>7〜8Bモデルの場合、Axolotlのドキュメントでは、フルファインチューニングに約60〜80GB、LoRAに16〜24GB、QLoRAに10〜14GBのVRAMが目安とされています。</strong>この目安は短いコンテキスト（512〜2,048トークン）とマイクロバッチサイズ1〜2が前提で、系列が長くバッチが大きいほど多く必要になります。
+- QLoRAは、4ビットで読み込んだベースモデルにLoRAを適用する手法です。[QLoRAの論文](https://arxiv.org/abs/2305.14314)は、65Bモデルを48GBのGPU1枚でファインチューニングしたと報告しています。ツールによってはより低い最小値を示しています（[7Bファインチューニングのハードウェアのページ](/ja/prompt-bites/fine-tuning-7b-model-locally-hardware)を参照）。
+- Hugging Face PEFTによるLoRAファインチューニングの実装例
+- <strong>LoRAの学習に必要なのは、入力と出力の例をまとめたファイル、LoRAの設定、トレーナーの3つです。</strong>次のコードは[PEFTのLoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora)と[TRLのSFTTrainerのドキュメント](https://huggingface.co/docs/trl/main/en/sft_trainer)に沿った例です。モデル名を置き換え、インストールしたライブラリのバージョンで動作を確認してください。
+- rは追加する行列のランクです。大きくすると表現力が増えますが、メモリも多く使います。PEFTの既定値は8です。
+- lora_alphaは変更量のスケールを決めます（標準のLoRAではlora_alpha / r）。
+- target_modulesは適応させる層を選びます。all-linearは出力層を除くすべての線形層が対象です。
+- マージする前に、学習ファイルに含まれていない例でアダプターを試してください。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 手法の原論文（英語）
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4ビットのベースモデルとLoRA（英語）
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — フルファインチューニングとの比較研究（英語）
+- [Axolotl：手法の選び方](https://docs.axolotl.ai/docs/choosing_method.html) — 手法別のVRAM目安（英語）
+- [Hugging Face PEFT：LoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — ランク、alpha、対象層、マージ（英語）
+- [Hugging Face TRL：SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — データ形式と学習（英語）
+- 正確な数値はモデルサイズ、コンテキスト長、バッチサイズ、オプティマイザーによって異なります。Axolotlのドキュメントでは、LoRAはフルファインチューニングより必要メモリがおよそ2〜3分の1で、7〜8Bモデルなら60〜80GBに対して16〜24GBが目安です。勾配とオプティマイザー状態を追加した小さな行列の分だけ保持するためです。
+- LoRAのファインチューニングとRAGはどちらを使うべきですか?
+- 回答が変化する文書や事実に依存する場合は、再学習せずに文書を更新できる検索拡張生成（RAG）が向いています。口調や出力形式をそろえたい場合や、特定のタスクを安定させたい場合はLoRAが向いています。両方を組み合わせることもできます。
+- アダプターをベースモデルと別に読み込んでいる間は遅くなることがあります。ベースの重みにマージするとこの追加処理はなくなりますが、アダプターの入れ替えはできなくなります。
+- LoRA 与全量微调:显存与示例 | Prompt Bites
+- LoRA 只训练少量新增权重,所需 VRAM 远低于更新每个参数的全量微调。本页比较两种方法与 QLoRA 的显存估计,说明何时选择哪一种,并给出使用 Hugging Face PEFT 的微调示例代码。
+- 全量微调需要约 60–80 GB VRAM 的 7B 模型,用 LoRA 通常可在单张消费级 GPU 上完成微调
+- 各方法所需 VRAM:全量微调、LoRA 与 QLoRA
+- <strong>对于 7–8B 模型,Axolotl 文档估计全量微调约需 60–80 GB VRAM,LoRA 约需 16–24 GB,QLoRA 约需 10–14 GB。</strong>这些估计以较短的上下文(512–2,048 tokens)和 1–2 的微批量为前提;序列更长、批量更大时需要更多显存。
+- QLoRA 是在以 4 位方式加载的基础模型上应用 LoRA。[QLoRA 论文](https://arxiv.org/abs/2305.14314)报告在单张 48 GB GPU 上微调了 65B 模型。部分工具给出的最低要求更低,见我们的 [7B 微调硬件页面](/zh/prompt-bites/fine-tuning-7b-model-locally-hardware)。
+- 使用 Hugging Face PEFT 的 LoRA 微调示例
+- <strong>一次 LoRA 训练需要三样东西:示例对文件、LoRA 配置和训练器。</strong>下面的示例依据 [PEFT 的 LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora)和 [TRL SFTTrainer 文档](https://huggingface.co/docs/trl/main/en/sft_trainer)编写;请替换模型名称,并按所安装的库版本核对。
+- r 是新增矩阵的秩。秩越高学习能力越强,占用内存也越多;PEFT 默认值为 8。
+- lora_alpha 控制更新的缩放(标准 LoRA 中为 lora_alpha / r)。
+- target_modules 选择要适配的层;all-linear 适配除输出层以外的所有线性层。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 方法原始论文(英文)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4 位基础模型加 LoRA(英文)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 与全量微调的对照研究(英文)
+- [Axolotl:如何选择微调方法](https://docs.axolotl.ai/docs/choosing_method.html) — 各方法 VRAM 估计(英文)
+- [Hugging Face PEFT:LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 秩、alpha、目标层、合并(英文)
+- [Hugging Face TRL:SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 数据格式与训练(英文)
+- 具体数字取决于模型大小、上下文长度、批量大小和优化器。Axolotl 文档给出的估计是,LoRA 所需内存约为全量微调的二分之一到三分之一:7–8B 模型约 16–24 GB,而全量微调约 60–80 GB。节省来自只需为新增的小矩阵保存梯度和优化器状态。
+- 如果答案依赖会变化的文档或事实,应使用检索增强生成(RAG),因为无需重新训练即可更新文档。如果希望模型以特定语气或格式回答,或更稳定地完成某项任务,应使用 LoRA。两者也可以结合使用。
+- 当适配器与基础模型分开加载时可能会。把适配器合并进基础权重后,这一额外步骤就消失了,但之后无法再替换适配器。
+- LoRA: ejemplo de ajuste fino y comparación | Prompt Bites
+- LoRA frente a fine-tuning completo: LoRA necesita mucha menos VRAM. Con cifras de VRAM para cada método y un ejemplo de código con Hugging Face PEFT.
+- <strong>LoRA entrena pequeñas matrices añadidas a un modelo congelado y usa mucha menos VRAM que el fine-tuning completo, que cambia cada parámetro.</strong> El fine-tuning completo puede alcanzar una calidad ligeramente superior en conjuntos de datos grandes y bien curados, pero LoRA es la opción p
+- VRAM por método: completo, LoRA, QLoRA
+- Ejemplo de ajuste fino con LoRA
+- Un modelo de 7B que necesita unos 60–80 GB de VRAM para un fine-tuning completo a menudo puede ajustarse con LoRA en una sola GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA y QLoRA
+- <strong>Para un modelo de 7–8B, la documentación de Axolotl estima unos 60–80 GB de VRAM para el fine-tuning completo, 16–24 GB para LoRA y 10–14 GB para QLoRA.</strong> Las estimaciones suponen contextos cortos (512–2,048 tokens) y un micro batch de 1–2; secuencias más largas y lotes mayores requie
+- QLoRA es LoRA sobre un modelo base cargado en 4 bits. El [artículo de QLoRA](https://arxiv.org/abs/2305.14314) describe el ajuste de un modelo de 65B en una sola GPU de 48 GB. Algunas herramientas documentan mínimos más bajos, como recoge nuestra [página de hardware para 7B](/es/prompt-bites/fine-tu
+- Ejemplo de ajuste fino LoRA con Hugging Face PEFT
+- <strong>Un entrenamiento LoRA necesita tres cosas: un archivo de pares de ejemplo, una configuración LoRA y un entrenador.</strong> El esquema siguiente se basa en la [guía LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) y en la [documentación de SFTTrainer de TRL](http
+- r es el rango de las matrices añadidas. Un rango mayor da más capacidad y usa más memoria; el valor por defecto de PEFT es 8.
+- lora_alpha escala el cambio (por lora_alpha / r en LoRA estándar).
+- target_modules elige las capas que se adaptan; all-linear adapta todas las capas lineales salvo la de salida.
+- Prueba el adaptador con ejemplos que no estaban en el archivo de entrenamiento antes de fusionarlo.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artículo original del método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base en 4 bits con LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparación controlada con el fine-tuning completo
+- [Axolotl: cómo elegir el método](https://docs.axolotl.ai/docs/choosing_method.html) — estimaciones de VRAM por método (en inglés)
+- [Hugging Face PEFT: guía de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rango, alpha, módulos objetivo, fusión
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de datos y entrenamiento
+- La cifra exacta depende del tamaño del modelo, la longitud de contexto, el tamaño de lote y el optimizador. Según la documentación de Axolotl, LoRA necesita entre 2 y 3 veces menos memoria que el fine-tuning completo: para un modelo de 7–8B, unos 16–24 GB en lugar de 60–80 GB. El ahorro se debe a qu
+- ¿Debo usar ajuste fino con LoRA o RAG?
+- Usa recuperación (RAG) cuando las respuestas dependan de documentos o datos que cambian, porque los documentos se actualizan sin volver a entrenar. Usa LoRA cuando el modelo deba responder con un tono o formato concreto, o resolver una tarea con más fiabilidad. Se pueden combinar.
+- ¿Un adaptador LoRA ralentiza la inferencia?
+- Puede hacerlo mientras el adaptador se carga aparte del modelo base. Al fusionarlo en los pesos base desaparece ese paso, pero ya no se puede intercambiar.
+- LoRA: exemplo de ajuste fino e comparação | Prompt Bites
+- LoRA vs fine-tuning completo: o LoRA precisa de muito menos VRAM. Com números de VRAM para cada método e um exemplo de código com Hugging Face PEFT.
+- <strong>O LoRA treina pequenas matrizes adicionadas a um modelo congelado e usa muito menos VRAM que o fine-tuning completo, que altera cada parâmetro.</strong> O fine-tuning completo pode atingir uma qualidade ligeiramente superior em conjuntos de dados grandes e bem selecionados, mas o LoRA é a es
+- VRAM por método: completo, LoRA, QLoRA
+- Exemplo de ajuste fino com LoRA
+- Um modelo de 7B que precisa de cerca de 60–80 GB de VRAM para fine-tuning completo geralmente pode ser ajustado com LoRA em uma única GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA e QLoRA
+- <strong>Para um modelo de 7–8B, a documentação do Axolotl estima cerca de 60–80 GB de VRAM para o fine-tuning completo, 16–24 GB para o LoRA e 10–14 GB para o QLoRA.</strong> As estimativas supõem contextos curtos (512–2,048 tokens) e um micro batch de 1–2; sequências mais longas e lotes maiores exi
+- QLoRA é o LoRA sobre um modelo base carregado em 4 bits. O [artigo do QLoRA](https://arxiv.org/abs/2305.14314) relata o ajuste de um modelo de 65B em uma única GPU de 48 GB. Algumas ferramentas documentam mínimos mais baixos, como mostra nossa [página de hardware para 7B](/pt/prompt-bites/fine-tunin
+- Exemplo de ajuste fino LoRA com Hugging Face PEFT
+- <strong>Um treinamento LoRA precisa de três coisas: um arquivo de pares de exemplo, uma configuração LoRA e um treinador.</strong> O esboço abaixo segue o [guia de LoRA do PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) e a [documentação do SFTTrainer do TRL](https://huggingfac
+- r é o rank das matrizes adicionadas. Um rank maior dá mais capacidade e usa mais memória; o padrão do PEFT é 8.
+- lora_alpha define a escala da alteração (por lora_alpha / r no LoRA padrão).
+- target_modules escolhe as camadas adaptadas; all-linear adapta todas as camadas lineares, exceto a de saída.
+- Teste o adaptador com exemplos que não estavam no arquivo de treinamento antes de fundi-lo.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artigo original do método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base em 4 bits com LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparação controlada com o fine-tuning completo
+- [Axolotl: como escolher o método](https://docs.axolotl.ai/docs/choosing_method.html) — estimativas de VRAM por método (em inglês)
+- [Hugging Face PEFT: guia de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, módulos-alvo, fusão
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de dados e treinamento
+- O valor exato depende do tamanho do modelo, do comprimento de contexto, do tamanho do lote e do otimizador. Segundo a documentação do Axolotl, o LoRA precisa de 2 a 3 vezes menos memória que o fine-tuning completo: para um modelo de 7–8B, cerca de 16–24 GB em vez de 60–80 GB. A economia vem de guard
+- Devo usar ajuste fino com LoRA ou RAG?
+- Use recuperação (RAG) quando as respostas dependerem de documentos ou fatos que mudam, porque os documentos são atualizados sem novo treinamento. Use LoRA quando o modelo precisar responder em um tom ou formato específico ou cumprir uma tarefa com mais consistência. Os dois podem ser combinados.
+- Um adaptador LoRA deixa a inferência mais lenta?
+- Pode deixar enquanto o adaptador é carregado separadamente do modelo base. Fundi-lo aos pesos base elimina essa etapa, mas depois não dá mais para trocá-lo.
+- LoRA والضبط الدقيق الكامل مع مثال | Prompt Bites
+- LoRA مقابل الضبط الدقيق الكامل: يحتاج LoRA إلى ذاكرة VRAM أقل بكثير. مع أرقام VRAM لكل طريقة ومثال عملي باستخدام مكتبة Hugging Face PEFT.
+- VRAM لكل طريقة: الكامل وLoRA وQLoRA
+- مثال على الضبط الدقيق باستخدام LoRA
+- تجمّد طريقة LoRA النموذج الأساسي وتدرّب أوزانًا صغيرة مضافة، مستخدمة ذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل
+- نموذج بحجم 7B يحتاج إلى نحو 60–80 جيجابايت من VRAM للضبط الدقيق الكامل يمكن غالبًا ضبطه بدقة باستخدام LoRA على وحدة معالجة رسومات استهلاكية واحدة
+- VRAM لكل طريقة: الضبط الدقيق الكامل وLoRA وQLoRA
+- <strong>بالنسبة إلى نموذج بحجم 7–8B تقدّر وثائق Axolotl أن الضبط الدقيق الكامل يحتاج إلى نحو 60–80 جيجابايت من VRAM، وLoRA إلى 16–24 جيجابايت، وQLoRA إلى 10–14 جيجابايت.</strong> تفترض هذه التقديرات سياقات قصيرة (512–2,048 رمزًا) وحجم دفعة مصغرة بين 1 و2؛ والتسلسلات الأطول والدفعات الأكبر تحتاج إلى 
+- QLoRA هو LoRA فوق نموذج أساسي محمَّل بصيغة 4 بت. وتذكر [ورقة QLoRA](https://arxiv.org/abs/2305.14314) ضبط نموذج بحجم 65B على وحدة معالجة رسومية واحدة بسعة 48 جيجابايت. وتوثّق بعض الأدوات حدودًا دنيا أقل، كما في [صفحة العتاد لضبط نماذج 7B](/ar/prompt-bites/fine-tuning-7b-model-locally-hardware).
+- مثال على الضبط الدقيق باستخدام LoRA ومكتبة Hugging Face PEFT
+- <strong>تحتاج عملية تدريب LoRA إلى ثلاثة أشياء: ملف أزواج من الأمثلة، وإعداد LoRA، ومدرِّب.</strong> يتبع المخطط التالي [دليل LoRA في PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) و[وثائق SFTTrainer في TRL](https://huggingface.co/docs/trl/main/en/sft_trainer)؛ استبدل اسم النم
+- r هو رتبة المصفوفات المضافة. الرتبة الأعلى تمنح قدرة تعلّم أكبر وتستهلك ذاكرة أكثر، والقيمة الافتراضية في PEFT هي 8.
+- lora_alpha يضبط مقياس التعديل (بمقدار lora_alpha / r في LoRA القياسي).
+- target_modules يحدد الطبقات المراد تكييفها؛ والخيار all-linear يشمل كل الطبقات الخطية عدا طبقة الإخراج.
+- اختبر المحوّل على أمثلة لم تكن في ملف التدريب قبل دمجه.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — الورقة الأصلية للطريقة (بالإنجليزية)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — نموذج أساسي بصيغة 4 بت مع LoRA (بالإنجليزية)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — مقارنة محكومة مع الضبط الدقيق الكامل (بالإنجليزية)
+- [Axolotl: اختيار طريقة الضبط](https://docs.axolotl.ai/docs/choosing_method.html) — تقديرات VRAM لكل طريقة (بالإنجليزية)
+- [Hugging Face PEFT: دليل LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — الرتبة وalpha والطبقات المستهدفة والدمج (بالإنجليزية)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — صيغ البيانات والتدريب (بالإنجليزية)
+- يعتمد الرقم الدقيق على حجم النموذج وطول السياق وحجم الدفعة والمُحسِّن. وتشير وثائق Axolotl إلى أن LoRA يحتاج إلى ذاكرة أقل بنحو مرتين إلى ثلاث مرات من الضبط الدقيق الكامل: نحو 16–24 جيجابايت لنموذج 7–8B بدلًا من 60–80 جيجابايت. ويأتي التوفير من تتبع التدرجات وحالة المُحسِّن للمصفوفات الصغيرة المضافة
+- هل أستخدم الضبط الدقيق بـ LoRA أم RAG؟
+- استخدم الاسترجاع (RAG) عندما تعتمد الإجابات على مستندات أو حقائق تتغير، لأن المستندات تُحدَّث دون إعادة تدريب. واستخدم LoRA عندما تريد أن يجيب النموذج بنبرة أو تنسيق معين أو أن ينجز مهمة محددة بثبات أكبر. ويمكن الجمع بينهما.
+- هل يبطئ محوّل LoRA الاستدلال؟
+- قد يحدث ذلك ما دام المحوّل محمَّلًا بشكل منفصل عن النموذج الأساسي. ودمجه في الأوزان الأساسية يزيل هذه الخطوة، لكن لا يعود بالإمكان استبداله.
+- LoRA 파인튜닝 예제와 전체 파인튜닝 | Prompt Bites
+- LoRA와 전체 파인튜닝의 차이를 정리했습니다. 방식별 필요 VRAM(전체·LoRA·QLoRA)과 Hugging Face PEFT를 사용한 파인튜닝 예제 코드를 담았습니다.
+- 방식별 VRAM: 전체, LoRA, QLoRA
+- 전체 파인튜닝에 약 60~80GB의 VRAM이 필요한 7B 모델도 LoRA를 사용하면 단일 소비자용 GPU에서 파인튜닝할 수 있는 경우가 많습니다
+- 방식별 필요 VRAM: 전체 파인튜닝, LoRA, QLoRA
+- <strong>7~8B 모델의 경우 Axolotl 문서는 전체 파인튜닝에 약 60~80GB, LoRA에 16~24GB, QLoRA에 10~14GB의 VRAM을 추정합니다.</strong> 이 추정치는 짧은 컨텍스트(512~2,048 토큰)와 마이크로 배치 크기 1~2를 가정하며, 시퀀스가 길고 배치가 클수록 더 많이 필요합니다.
+- QLoRA는 4비트로 불러온 기본 모델에 LoRA를 적용하는 방식입니다. [QLoRA 논문](https://arxiv.org/abs/2305.14314)은 48GB GPU 한 장으로 65B 모델을 파인튜닝했다고 보고합니다. 일부 도구는 더 낮은 최소값을 문서화하고 있습니다. [7B 파인튜닝 하드웨어 페이지](/ko/prompt-bites/fine-tuning-7b-model-locally-hardware)를 참고하십시오.
+- Hugging Face PEFT를 사용한 LoRA 파인튜닝 예제
+- <strong>LoRA 학습에는 예시 쌍 파일, LoRA 설정, 트레이너의 세 가지가 필요합니다.</strong> 아래 코드는 [PEFT의 LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora)와 [TRL SFTTrainer 문서](https://huggingface.co/docs/trl/main/en/sft_trainer)를 따른 예시입니다. 모델 이름을 바꾸고 설치한 라이브러리 버전에서 확인하십시오.
+- r은 추가 행렬의 랭크입니다. 랭크가 높을수록 학습 용량이 커지고 메모리를 더 사용합니다. PEFT 기본값은 8입니다.
+- lora_alpha는 변경의 크기를 조절합니다(표준 LoRA에서는 lora_alpha / r).
+- target_modules는 조정할 층을 선택합니다. all-linear는 출력층을 제외한 모든 선형 층을 조정합니다.
+- 병합하기 전에 학습 파일에 없던 예시로 어댑터를 시험하십시오.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 방법을 제안한 원 논문(영어)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4비트 기본 모델과 LoRA(영어)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 전체 파인튜닝과의 통제 비교(영어)
+- [Axolotl: 파인튜닝 방식 선택](https://docs.axolotl.ai/docs/choosing_method.html) — 방식별 VRAM 추정치(영어)
+- [Hugging Face PEFT: LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 랭크, alpha, 대상 층, 병합(영어)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 데이터 형식과 학습(영어)
+- 정확한 수치는 모델 크기, 컨텍스트 길이, 배치 크기, 옵티마이저에 따라 다릅니다. Axolotl 문서에 따르면 LoRA는 전체 파인튜닝보다 메모리가 약 2~3배 적게 필요하며, 7~8B 모델 기준으로 60~80GB 대신 약 16~24GB입니다. 그레이디언트와 옵티마이저 상태를 추가된 작은 행렬에 대해서만 유지하기 때문입니다.
+- LoRA 파인튜닝과 RAG 중 무엇을 사용해야 합니까?
+- 답이 계속 바뀌는 문서나 사실에 의존한다면 재학습 없이 문서를 갱신할 수 있는 검색 증강 생성(RAG)이 적합합니다. 특정 어조나 형식으로 답하게 하거나 한 가지 작업을 더 안정적으로 처리하게 하려면 LoRA가 적합합니다. 두 방식은 함께 쓸 수 있습니다.
+- LoRA 어댑터를 사용하면 추론이 느려집니까?
+- 어댑터를 기본 모델과 따로 불러온 상태에서는 느려질 수 있습니다. 기본 가중치에 병합하면 이 추가 단계가 없어지지만, 이후에는 어댑터를 교체할 수 없습니다.
+
+## 2026-12-19 (vs origin/main)
+- LoRA vs Full Fine-Tuning: VRAM and Example | Prompt Bites
+- LoRA vs full fine-tuning: LoRA trains small added weights and needs far less VRAM. With VRAM figures per method and a Hugging Face PEFT example.
+- <strong>LoRA trains small added low-rank matrices on a frozen model, needing far less VRAM than full fine-tuning, which updates every parameter.</strong> Full fine-tuning can reach slightly higher quality on large, well-curated datasets, but LoRA is the practical default for most local setups.
+- VRAM by Method: Full, LoRA, QLoRA
+- A 7B model that needs about 60–80 GB of VRAM for full fine-tuning can often be LoRA fine-tuned on a single consumer GPU
+- VRAM by Method: Full Fine-Tuning, LoRA and QLoRA
+- <strong>For a 7–8B model, the Axolotl documentation estimates about 60–80 GB of VRAM for full fine-tuning, 16–24 GB for LoRA and 10–14 GB for QLoRA.</strong> The estimates assume short contexts (512–2,048 tokens) and a micro batch size of 1–2; longer sequences and larger batches need more.
+- QLoRA is LoRA on a base model loaded in 4-bit form. The [QLoRA paper](https://arxiv.org/abs/2305.14314) reports fine-tuning a 65B model on one GPU with 48 GB of memory. Some tools document lower minimums than these estimates, as listed on our [7B fine-tuning hardware page](/prompt-bites/fine-tuning-
+- LoRA Fine-Tuning Example with Hugging Face PEFT
+- <strong>A LoRA run needs three things: a file of example pairs, a LoRA configuration and a trainer.</strong> The sketch below follows the [PEFT LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) and the [TRL SFTTrainer documentation](https://huggingface.co/docs/trl/main/en/s
+- r is the rank of the added matrices. A higher rank gives more learning capacity and uses more memory; the PEFT default is 8.
+- lora_alpha scales the update (by lora_alpha / r in standard LoRA).
+- target_modules chooses the layers to adapt; all-linear adapts every linear layer except the output layer.
+- Test the adapter on examples that were not in the training file before you merge it.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — the original method paper
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-bit base model with LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — controlled comparison with full fine-tuning
+- [Axolotl: choosing a fine-tuning method](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM estimates per method
+- [Hugging Face PEFT: LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, target modules, merging
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — dataset formats and training
+- The exact figure depends on model size, context length, batch size and optimizer. The Axolotl documentation puts LoRA at roughly 2–3 times less memory than full fine-tuning: for a 7–8B model about 16–24 GB instead of 60–80 GB. The saving comes from tracking gradients and optimizer state only for the
+- Should I use LoRA fine-tuning or RAG?
+- Use retrieval (RAG) when answers depend on documents or facts that change, because the documents can be updated without retraining. Use LoRA when the model should answer in a certain tone or format, or handle one task more reliably. The two can be combined.
+- Does a LoRA adapter slow down inference?
+- It can while the adapter is loaded separately from the base model. Merging the adapter into the base weights removes that extra step, at the price of no longer swapping it out.
+- LoRA Fine-Tuning: Beispiel und Vergleich | Prompt Bites
+- LoRA vs. vollständiges Fine-Tuning: LoRA braucht deutlich weniger VRAM. Mit VRAM-Werten je Methode und einem Beispiel mit Hugging Face PEFT.
+- <strong>LoRA trainiert kleine Zusatzmatrizen auf einem eingefrorenen Modell und braucht viel weniger VRAM als vollständiges Fine-Tuning, das jeden Parameter ändert.</strong> Vollständiges Fine-Tuning kann bei großen, sorgfältig kuratierten Datensätzen eine etwas höhere Qualität erreichen, aber LoRA 
+- VRAM je Methode: Voll, LoRA, QLoRA
+- Beispiel für LoRA-Fine-Tuning
+- Ein 7B-Modell, das für vollständiges Fine-Tuning etwa 60–80 GB VRAM benötigt, lässt sich mit LoRA oft auf einer einzelnen Consumer-GPU feinabstimmen
+- VRAM je Methode: vollständiges Fine-Tuning, LoRA und QLoRA
+- <strong>Für ein 7–8B-Modell schätzt die Axolotl-Dokumentation etwa 60–80 GB VRAM für vollständiges Fine-Tuning, 16–24 GB für LoRA und 10–14 GB für QLoRA.</strong> Die Schätzungen gelten für kurze Kontexte (512–2.048 Tokens) und eine Micro-Batch-Größe von 1–2; längere Sequenzen und größere Batches br
+- QLoRA ist LoRA auf einem in 4 Bit geladenen Basismodell. Das [QLoRA-Paper](https://arxiv.org/abs/2305.14314) berichtet vom Fine-Tuning eines 65B-Modells auf einer einzelnen GPU mit 48 GB. Manche Werkzeuge nennen niedrigere Mindestwerte, siehe unsere [Hardware-Seite zum 7B-Fine-Tuning](/de/prompt-bit
+- Vollständiges Fine-Tuning
+- Beispiel: LoRA-Fine-Tuning mit Hugging Face PEFT
+- <strong>Ein LoRA-Lauf braucht drei Dinge: eine Datei mit Beispielpaaren, eine LoRA-Konfiguration und einen Trainer.</strong> Die Skizze folgt der [PEFT-Anleitung zu LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) und der [Dokumentation zum TRL-SFTTrainer](https://huggingface.co
+- r ist der Rang der Zusatzmatrizen. Ein höherer Rang bietet mehr Lernkapazität und braucht mehr Speicher; der PEFT-Standardwert ist 8.
+- lora_alpha skaliert die Änderung (bei Standard-LoRA mit lora_alpha / r).
+- target_modules wählt die angepassten Schichten; all-linear passt alle linearen Schichten außer der Ausgabeschicht an.
+- Testen Sie den Adapter vor dem Zusammenführen mit Beispielen, die nicht in der Trainingsdatei standen.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — das Originalpaper zur Methode
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-Bit-Basismodell mit LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — kontrollierter Vergleich mit vollständigem Fine-Tuning
+- [Axolotl: Wahl der Fine-Tuning-Methode](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM-Schätzungen je Methode (Englisch)
+- [Hugging Face PEFT: LoRA-Anleitung](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — Rang, Alpha, Zielmodule, Zusammenführen
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — Datenformate und Training
+- Die genaue Zahl hängt von Modellgröße, Kontextlänge, Batchgröße und Optimizer ab. Laut Axolotl-Dokumentation braucht LoRA etwa 2- bis 3-mal weniger Speicher als vollständiges Fine-Tuning: für ein 7–8B-Modell etwa 16–24 GB statt 60–80 GB. Die Ersparnis entsteht, weil Gradienten und Optimizer-Zustand 
+- LoRA-Fine-Tuning oder RAG: Was sollte ich nutzen?
+- Nutzen Sie Retrieval (RAG), wenn Antworten von Dokumenten oder Fakten abhängen, die sich ändern, denn die Dokumente lassen sich ohne neues Training aktualisieren. Nutzen Sie LoRA, wenn das Modell in einem bestimmten Ton oder Format antworten oder eine Aufgabe zuverlässiger lösen soll. Beides lässt s
+- Verlangsamt ein LoRA-Adapter die Inferenz?
+- Das kann passieren, solange der Adapter getrennt vom Basismodell geladen ist. Wird er in die Basisgewichte eingerechnet, entfällt dieser Zusatzschritt, allerdings lässt er sich dann nicht mehr austauschen.
+- LoRA : exemple de fine-tuning et comparatif | Prompt Bites
+- LoRA ou fine-tuning complet : LoRA demande beaucoup moins de VRAM. Avec les besoins en VRAM de chaque méthode et un exemple Hugging Face PEFT.
+- <strong>LoRA entraîne de petites matrices ajoutées à un modèle gelé, avec bien moins de VRAM que le fine-tuning complet, qui modifie chaque paramètre.</strong> Le fine-tuning complet peut atteindre une qualité légèrement supérieure sur de grands jeux de données bien curés, mais LoRA reste le choix p
+- VRAM par méthode : complet, LoRA, QLoRA
+- Exemple de fine-tuning LoRA
+- Un modèle 7B nécessitant environ 60 à 80 Go de VRAM pour un fine-tuning complet peut souvent être ajusté avec LoRA sur un seul GPU grand public
+- VRAM par méthode : fine-tuning complet, LoRA et QLoRA
+- <strong>Pour un modèle 7–8B, la documentation d\'Axolotl estime environ 60 à 80 Go de VRAM pour un fine-tuning complet, 16 à 24 Go pour LoRA et 10 à 14 Go pour QLoRA.</strong> Ces estimations supposent des contextes courts (512 à 2 048 tokens) et un micro-batch de 1 à 2 ; des séquences plus longues 
+- QLoRA applique LoRA à un modèle de base chargé en 4 bits. L\'[article QLoRA](https://arxiv.org/abs/2305.14314) rapporte le fine-tuning d\'un modèle 65B sur un seul GPU de 48 Go. Certains outils documentent des minimums plus bas, voir notre [page sur le matériel pour un 7B](/fr/prompt-bites/fine-tuni
+- Exemple de fine-tuning LoRA avec Hugging Face PEFT
+- <strong>Un entraînement LoRA demande trois éléments : un fichier de paires d\'exemples, une configuration LoRA et un trainer.</strong> L\'ébauche ci-dessous suit le [guide LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) et la [documentation du SFTTrainer de TRL](https:/
+- r est le rang des matrices ajoutées. Un rang plus élevé offre plus de capacité et consomme plus de mémoire ; la valeur par défaut de PEFT est 8.
+- lora_alpha met à l\'échelle la modification (par lora_alpha / r en LoRA standard).
+- target_modules choisit les couches à adapter ; all-linear adapte toutes les couches linéaires sauf la couche de sortie.
+- Testez l\'adaptateur sur des exemples absents du fichier d\'entraînement avant de le fusionner.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — l\'article d\'origine
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modèle de base en 4 bits avec LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparaison contrôlée avec le fine-tuning complet
+- [Axolotl : choisir une méthode de fine-tuning](https://docs.axolotl.ai/docs/choosing_method.html) — estimations de VRAM par méthode (en anglais)
+- [Hugging Face PEFT : guide LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rang, alpha, modules ciblés, fusion
+- [Hugging Face TRL : SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formats de données et entraînement
+- Le chiffre exact dépend de la taille du modèle, de la longueur de contexte, de la taille de batch et de l\'optimiseur. Selon la documentation d\'Axolotl, LoRA demande environ 2 à 3 fois moins de mémoire que le fine-tuning complet : pour un modèle 7–8B, environ 16 à 24 Go au lieu de 60 à 80 Go. L\'éc
+- Faut-il choisir le fine-tuning LoRA ou le RAG ?
+- Choisissez la recherche documentaire (RAG) si les réponses dépendent de documents ou de faits qui changent, car les documents se mettent à jour sans réentraînement. Choisissez LoRA si le modèle doit adopter un ton ou un format, ou réussir une tâche plus régulièrement. Les deux peuvent se combiner.
+- Un adaptateur LoRA ralentit-il l\'inférence ?
+- C\'est possible tant que l\'adaptateur est chargé séparément du modèle de base. Le fusionner dans les poids supprime cette étape, mais on ne peut alors plus le remplacer.
+- LoRAファインチューニング実装例 | Prompt Bites
+- LoRAとフルファインチューニングの違いを解説。必要VRAMの目安（全体更新・LoRA・QLoRA）と、Hugging Face PEFTを使った実装例を掲載しています。
+- 完全なFine-Tuningに約60〜80GBのVRAMが必要な7Bモデルでも、LoRAなら単一のコンシューマー向けGPUでファインチューニングできることが多いです
+- 手法別の必要VRAM：フルファインチューニング・LoRA・QLoRA
+- <strong>7〜8Bモデルの場合、Axolotlのドキュメントでは、フルファインチューニングに約60〜80GB、LoRAに16〜24GB、QLoRAに10〜14GBのVRAMが目安とされています。</strong>この目安は短いコンテキスト（512〜2,048トークン）とマイクロバッチサイズ1〜2が前提で、系列が長くバッチが大きいほど多く必要になります。
+- QLoRAは、4ビットで読み込んだベースモデルにLoRAを適用する手法です。[QLoRAの論文](https://arxiv.org/abs/2305.14314)は、65Bモデルを48GBのGPU1枚でファインチューニングしたと報告しています。ツールによってはより低い最小値を示しています（[7Bファインチューニングのハードウェアのページ](/ja/prompt-bites/fine-tuning-7b-model-locally-hardware)を参照）。
+- Hugging Face PEFTによるLoRAファインチューニングの実装例
+- <strong>LoRAの学習に必要なのは、入力と出力の例をまとめたファイル、LoRAの設定、トレーナーの3つです。</strong>次のコードは[PEFTのLoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora)と[TRLのSFTTrainerのドキュメント](https://huggingface.co/docs/trl/main/en/sft_trainer)に沿った例です。モデル名を置き換え、インストールしたライブラリのバージョンで動作を確認してください。
+- rは追加する行列のランクです。大きくすると表現力が増えますが、メモリも多く使います。PEFTの既定値は8です。
+- lora_alphaは変更量のスケールを決めます（標準のLoRAではlora_alpha / r）。
+- target_modulesは適応させる層を選びます。all-linearは出力層を除くすべての線形層が対象です。
+- マージする前に、学習ファイルに含まれていない例でアダプターを試してください。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 手法の原論文（英語）
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4ビットのベースモデルとLoRA（英語）
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — フルファインチューニングとの比較研究（英語）
+- [Axolotl：手法の選び方](https://docs.axolotl.ai/docs/choosing_method.html) — 手法別のVRAM目安（英語）
+- [Hugging Face PEFT：LoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — ランク、alpha、対象層、マージ（英語）
+- [Hugging Face TRL：SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — データ形式と学習（英語）
+- 正確な数値はモデルサイズ、コンテキスト長、バッチサイズ、オプティマイザーによって異なります。Axolotlのドキュメントでは、LoRAはフルファインチューニングより必要メモリがおよそ2〜3分の1で、7〜8Bモデルなら60〜80GBに対して16〜24GBが目安です。勾配とオプティマイザー状態を追加した小さな行列の分だけ保持するためです。
+- LoRAのファインチューニングとRAGはどちらを使うべきですか?
+- 回答が変化する文書や事実に依存する場合は、再学習せずに文書を更新できる検索拡張生成（RAG）が向いています。口調や出力形式をそろえたい場合や、特定のタスクを安定させたい場合はLoRAが向いています。両方を組み合わせることもできます。
+- アダプターをベースモデルと別に読み込んでいる間は遅くなることがあります。ベースの重みにマージするとこの追加処理はなくなりますが、アダプターの入れ替えはできなくなります。
+- LoRA 与全量微调:显存与示例 | Prompt Bites
+- LoRA 只训练少量新增权重,所需 VRAM 远低于更新每个参数的全量微调。本页比较两种方法与 QLoRA 的显存估计,说明何时选择哪一种,并给出使用 Hugging Face PEFT 的微调示例代码。
+- 全量微调需要约 60–80 GB VRAM 的 7B 模型,用 LoRA 通常可在单张消费级 GPU 上完成微调
+- 各方法所需 VRAM:全量微调、LoRA 与 QLoRA
+- <strong>对于 7–8B 模型,Axolotl 文档估计全量微调约需 60–80 GB VRAM,LoRA 约需 16–24 GB,QLoRA 约需 10–14 GB。</strong>这些估计以较短的上下文(512–2,048 tokens)和 1–2 的微批量为前提;序列更长、批量更大时需要更多显存。
+- QLoRA 是在以 4 位方式加载的基础模型上应用 LoRA。[QLoRA 论文](https://arxiv.org/abs/2305.14314)报告在单张 48 GB GPU 上微调了 65B 模型。部分工具给出的最低要求更低,见我们的 [7B 微调硬件页面](/zh/prompt-bites/fine-tuning-7b-model-locally-hardware)。
+- 使用 Hugging Face PEFT 的 LoRA 微调示例
+- <strong>一次 LoRA 训练需要三样东西:示例对文件、LoRA 配置和训练器。</strong>下面的示例依据 [PEFT 的 LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora)和 [TRL SFTTrainer 文档](https://huggingface.co/docs/trl/main/en/sft_trainer)编写;请替换模型名称,并按所安装的库版本核对。
+- r 是新增矩阵的秩。秩越高学习能力越强,占用内存也越多;PEFT 默认值为 8。
+- lora_alpha 控制更新的缩放(标准 LoRA 中为 lora_alpha / r)。
+- target_modules 选择要适配的层;all-linear 适配除输出层以外的所有线性层。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 方法原始论文(英文)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4 位基础模型加 LoRA(英文)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 与全量微调的对照研究(英文)
+- [Axolotl:如何选择微调方法](https://docs.axolotl.ai/docs/choosing_method.html) — 各方法 VRAM 估计(英文)
+- [Hugging Face PEFT:LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 秩、alpha、目标层、合并(英文)
+- [Hugging Face TRL:SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 数据格式与训练(英文)
+- 具体数字取决于模型大小、上下文长度、批量大小和优化器。Axolotl 文档给出的估计是,LoRA 所需内存约为全量微调的二分之一到三分之一:7–8B 模型约 16–24 GB,而全量微调约 60–80 GB。节省来自只需为新增的小矩阵保存梯度和优化器状态。
+- 如果答案依赖会变化的文档或事实,应使用检索增强生成(RAG),因为无需重新训练即可更新文档。如果希望模型以特定语气或格式回答,或更稳定地完成某项任务,应使用 LoRA。两者也可以结合使用。
+- 当适配器与基础模型分开加载时可能会。把适配器合并进基础权重后,这一额外步骤就消失了,但之后无法再替换适配器。
+- LoRA: ejemplo de ajuste fino y comparación | Prompt Bites
+- LoRA frente a fine-tuning completo: LoRA necesita mucha menos VRAM. Con cifras de VRAM para cada método y un ejemplo de código con Hugging Face PEFT.
+- <strong>LoRA entrena pequeñas matrices añadidas a un modelo congelado y usa mucha menos VRAM que el fine-tuning completo, que cambia cada parámetro.</strong> El fine-tuning completo puede alcanzar una calidad ligeramente superior en conjuntos de datos grandes y bien curados, pero LoRA es la opción p
+- VRAM por método: completo, LoRA, QLoRA
+- Ejemplo de ajuste fino con LoRA
+- Un modelo de 7B que necesita unos 60–80 GB de VRAM para un fine-tuning completo a menudo puede ajustarse con LoRA en una sola GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA y QLoRA
+- <strong>Para un modelo de 7–8B, la documentación de Axolotl estima unos 60–80 GB de VRAM para el fine-tuning completo, 16–24 GB para LoRA y 10–14 GB para QLoRA.</strong> Las estimaciones suponen contextos cortos (512–2,048 tokens) y un micro batch de 1–2; secuencias más largas y lotes mayores requie
+- QLoRA es LoRA sobre un modelo base cargado en 4 bits. El [artículo de QLoRA](https://arxiv.org/abs/2305.14314) describe el ajuste de un modelo de 65B en una sola GPU de 48 GB. Algunas herramientas documentan mínimos más bajos, como recoge nuestra [página de hardware para 7B](/es/prompt-bites/fine-tu
+- Ejemplo de ajuste fino LoRA con Hugging Face PEFT
+- <strong>Un entrenamiento LoRA necesita tres cosas: un archivo de pares de ejemplo, una configuración LoRA y un entrenador.</strong> El esquema siguiente se basa en la [guía LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) y en la [documentación de SFTTrainer de TRL](http
+- r es el rango de las matrices añadidas. Un rango mayor da más capacidad y usa más memoria; el valor por defecto de PEFT es 8.
+- lora_alpha escala el cambio (por lora_alpha / r en LoRA estándar).
+- target_modules elige las capas que se adaptan; all-linear adapta todas las capas lineales salvo la de salida.
+- Prueba el adaptador con ejemplos que no estaban en el archivo de entrenamiento antes de fusionarlo.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artículo original del método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base en 4 bits con LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparación controlada con el fine-tuning completo
+- [Axolotl: cómo elegir el método](https://docs.axolotl.ai/docs/choosing_method.html) — estimaciones de VRAM por método (en inglés)
+- [Hugging Face PEFT: guía de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rango, alpha, módulos objetivo, fusión
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de datos y entrenamiento
+- La cifra exacta depende del tamaño del modelo, la longitud de contexto, el tamaño de lote y el optimizador. Según la documentación de Axolotl, LoRA necesita entre 2 y 3 veces menos memoria que el fine-tuning completo: para un modelo de 7–8B, unos 16–24 GB en lugar de 60–80 GB. El ahorro se debe a qu
+- ¿Debo usar ajuste fino con LoRA o RAG?
+- Usa recuperación (RAG) cuando las respuestas dependan de documentos o datos que cambian, porque los documentos se actualizan sin volver a entrenar. Usa LoRA cuando el modelo deba responder con un tono o formato concreto, o resolver una tarea con más fiabilidad. Se pueden combinar.
+- ¿Un adaptador LoRA ralentiza la inferencia?
+- Puede hacerlo mientras el adaptador se carga aparte del modelo base. Al fusionarlo en los pesos base desaparece ese paso, pero ya no se puede intercambiar.
+- LoRA: exemplo de ajuste fino e comparação | Prompt Bites
+- LoRA vs fine-tuning completo: o LoRA precisa de muito menos VRAM. Com números de VRAM para cada método e um exemplo de código com Hugging Face PEFT.
+- <strong>O LoRA treina pequenas matrizes adicionadas a um modelo congelado e usa muito menos VRAM que o fine-tuning completo, que altera cada parâmetro.</strong> O fine-tuning completo pode atingir uma qualidade ligeiramente superior em conjuntos de dados grandes e bem selecionados, mas o LoRA é a es
+- VRAM por método: completo, LoRA, QLoRA
+- Exemplo de ajuste fino com LoRA
+- Um modelo de 7B que precisa de cerca de 60–80 GB de VRAM para fine-tuning completo geralmente pode ser ajustado com LoRA em uma única GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA e QLoRA
+- <strong>Para um modelo de 7–8B, a documentação do Axolotl estima cerca de 60–80 GB de VRAM para o fine-tuning completo, 16–24 GB para o LoRA e 10–14 GB para o QLoRA.</strong> As estimativas supõem contextos curtos (512–2,048 tokens) e um micro batch de 1–2; sequências mais longas e lotes maiores exi
+- QLoRA é o LoRA sobre um modelo base carregado em 4 bits. O [artigo do QLoRA](https://arxiv.org/abs/2305.14314) relata o ajuste de um modelo de 65B em uma única GPU de 48 GB. Algumas ferramentas documentam mínimos mais baixos, como mostra nossa [página de hardware para 7B](/pt/prompt-bites/fine-tunin
+- Exemplo de ajuste fino LoRA com Hugging Face PEFT
+- <strong>Um treinamento LoRA precisa de três coisas: um arquivo de pares de exemplo, uma configuração LoRA e um treinador.</strong> O esboço abaixo segue o [guia de LoRA do PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) e a [documentação do SFTTrainer do TRL](https://huggingfac
+- r é o rank das matrizes adicionadas. Um rank maior dá mais capacidade e usa mais memória; o padrão do PEFT é 8.
+- lora_alpha define a escala da alteração (por lora_alpha / r no LoRA padrão).
+- target_modules escolhe as camadas adaptadas; all-linear adapta todas as camadas lineares, exceto a de saída.
+- Teste o adaptador com exemplos que não estavam no arquivo de treinamento antes de fundi-lo.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artigo original do método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base em 4 bits com LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparação controlada com o fine-tuning completo
+- [Axolotl: como escolher o método](https://docs.axolotl.ai/docs/choosing_method.html) — estimativas de VRAM por método (em inglês)
+- [Hugging Face PEFT: guia de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, módulos-alvo, fusão
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de dados e treinamento
+- O valor exato depende do tamanho do modelo, do comprimento de contexto, do tamanho do lote e do otimizador. Segundo a documentação do Axolotl, o LoRA precisa de 2 a 3 vezes menos memória que o fine-tuning completo: para um modelo de 7–8B, cerca de 16–24 GB em vez de 60–80 GB. A economia vem de guard
+- Devo usar ajuste fino com LoRA ou RAG?
+- Use recuperação (RAG) quando as respostas dependerem de documentos ou fatos que mudam, porque os documentos são atualizados sem novo treinamento. Use LoRA quando o modelo precisar responder em um tom ou formato específico ou cumprir uma tarefa com mais consistência. Os dois podem ser combinados.
+- Um adaptador LoRA deixa a inferência mais lenta?
+- Pode deixar enquanto o adaptador é carregado separadamente do modelo base. Fundi-lo aos pesos base elimina essa etapa, mas depois não dá mais para trocá-lo.
+- LoRA والضبط الدقيق الكامل مع مثال | Prompt Bites
+- LoRA مقابل الضبط الدقيق الكامل: يحتاج LoRA إلى ذاكرة VRAM أقل بكثير. مع أرقام VRAM لكل طريقة ومثال عملي باستخدام مكتبة Hugging Face PEFT.
+- <strong>يدرّب LoRA مصفوفات صغيرة مضافة فوق نموذج مجمّد، بذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل الذي يحدّث كل معامل.</strong> يمكن للضبط الدقيق الكامل أن يحقق جودة أعلى قليلًا على مجموعات بيانات كبيرة ومنسقة جيدًا، لكن LoRA هو الخيار العملي محليًا.
+- VRAM لكل طريقة: الكامل وLoRA وQLoRA
+- مثال على الضبط الدقيق باستخدام LoRA
+- تجمّد طريقة LoRA النموذج الأساسي وتدرّب أوزانًا صغيرة مضافة، مستخدمة ذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل
+- نموذج بحجم 7B يحتاج إلى نحو 60–80 جيجابايت من VRAM للضبط الدقيق الكامل يمكن غالبًا ضبطه بدقة باستخدام LoRA على وحدة معالجة رسومات استهلاكية واحدة
+- VRAM لكل طريقة: الضبط الدقيق الكامل وLoRA وQLoRA
+- <strong>بالنسبة إلى نموذج بحجم 7–8B تقدّر وثائق Axolotl أن الضبط الدقيق الكامل يحتاج إلى نحو 60–80 جيجابايت من VRAM، وLoRA إلى 16–24 جيجابايت، وQLoRA إلى 10–14 جيجابايت.</strong> تفترض هذه التقديرات سياقات قصيرة (512–2,048 رمزًا) وحجم دفعة مصغرة بين 1 و2؛ والتسلسلات الأطول والدفعات الأكبر تحتاج إلى 
+- QLoRA هو LoRA فوق نموذج أساسي محمَّل بصيغة 4 بت. وتذكر [ورقة QLoRA](https://arxiv.org/abs/2305.14314) ضبط نموذج بحجم 65B على وحدة معالجة رسومية واحدة بسعة 48 جيجابايت. وتوثّق بعض الأدوات حدودًا دنيا أقل، كما في [صفحة العتاد لضبط نماذج 7B](/ar/prompt-bites/fine-tuning-7b-model-locally-hardware).
+- مثال على الضبط الدقيق باستخدام LoRA ومكتبة Hugging Face PEFT
+- <strong>تحتاج عملية تدريب LoRA إلى ثلاثة أشياء: ملف أزواج من الأمثلة، وإعداد LoRA، ومدرِّب.</strong> يتبع المخطط التالي [دليل LoRA في PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) و[وثائق SFTTrainer في TRL](https://huggingface.co/docs/trl/main/en/sft_trainer)؛ استبدل اسم النم
+- r هو رتبة المصفوفات المضافة. الرتبة الأعلى تمنح قدرة تعلّم أكبر وتستهلك ذاكرة أكثر، والقيمة الافتراضية في PEFT هي 8.
+- lora_alpha يضبط مقياس التعديل (بمقدار lora_alpha / r في LoRA القياسي).
+- target_modules يحدد الطبقات المراد تكييفها؛ والخيار all-linear يشمل كل الطبقات الخطية عدا طبقة الإخراج.
+- اختبر المحوّل على أمثلة لم تكن في ملف التدريب قبل دمجه.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — الورقة الأصلية للطريقة (بالإنجليزية)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — نموذج أساسي بصيغة 4 بت مع LoRA (بالإنجليزية)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — مقارنة محكومة مع الضبط الدقيق الكامل (بالإنجليزية)
+- [Axolotl: اختيار طريقة الضبط](https://docs.axolotl.ai/docs/choosing_method.html) — تقديرات VRAM لكل طريقة (بالإنجليزية)
+- [Hugging Face PEFT: دليل LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — الرتبة وalpha والطبقات المستهدفة والدمج (بالإنجليزية)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — صيغ البيانات والتدريب (بالإنجليزية)
+- يعتمد الرقم الدقيق على حجم النموذج وطول السياق وحجم الدفعة والمُحسِّن. وتشير وثائق Axolotl إلى أن LoRA يحتاج إلى ذاكرة أقل بنحو مرتين إلى ثلاث مرات من الضبط الدقيق الكامل: نحو 16–24 جيجابايت لنموذج 7–8B بدلًا من 60–80 جيجابايت. ويأتي التوفير من تتبع التدرجات وحالة المُحسِّن للمصفوفات الصغيرة المضافة
+- هل أستخدم الضبط الدقيق بـ LoRA أم RAG؟
+- استخدم الاسترجاع (RAG) عندما تعتمد الإجابات على مستندات أو حقائق تتغير، لأن المستندات تُحدَّث دون إعادة تدريب. واستخدم LoRA عندما تريد أن يجيب النموذج بنبرة أو تنسيق معين أو أن ينجز مهمة محددة بثبات أكبر. ويمكن الجمع بينهما.
+- هل يبطئ محوّل LoRA الاستدلال؟
+- قد يحدث ذلك ما دام المحوّل محمَّلًا بشكل منفصل عن النموذج الأساسي. ودمجه في الأوزان الأساسية يزيل هذه الخطوة، لكن لا يعود بالإمكان استبداله.
+- LoRA 파인튜닝 예제와 전체 파인튜닝 | Prompt Bites
+- LoRA와 전체 파인튜닝의 차이를 정리했습니다. 방식별 필요 VRAM(전체·LoRA·QLoRA)과 Hugging Face PEFT를 사용한 파인튜닝 예제 코드를 담았습니다.
+- <strong>LoRA는 원본 모델을 고정한 상태에서 소수의 추가된 저랭크 가중치 행렬만 학습하므로, 모델의 모든 파라미터를 업데이트하는 전체 파인튜닝보다 필요한 VRAM이 훨씬 적습니다.</strong> 대규모 정제 데이터셋에서는 전체 파인튜닝이 약간 더 나을 수 있지만, 로컬에서는 LoRA가 실용적입니다.
+- 방식별 VRAM: 전체, LoRA, QLoRA
+- 전체 파인튜닝에 약 60~80GB의 VRAM이 필요한 7B 모델도 LoRA를 사용하면 단일 소비자용 GPU에서 파인튜닝할 수 있는 경우가 많습니다
+- 방식별 필요 VRAM: 전체 파인튜닝, LoRA, QLoRA
+- <strong>7~8B 모델의 경우 Axolotl 문서는 전체 파인튜닝에 약 60~80GB, LoRA에 16~24GB, QLoRA에 10~14GB의 VRAM을 추정합니다.</strong> 이 추정치는 짧은 컨텍스트(512~2,048 토큰)와 마이크로 배치 크기 1~2를 가정하며, 시퀀스가 길고 배치가 클수록 더 많이 필요합니다.
+- QLoRA는 4비트로 불러온 기본 모델에 LoRA를 적용하는 방식입니다. [QLoRA 논문](https://arxiv.org/abs/2305.14314)은 48GB GPU 한 장으로 65B 모델을 파인튜닝했다고 보고합니다. 일부 도구는 더 낮은 최소값을 문서화하고 있습니다. [7B 파인튜닝 하드웨어 페이지](/ko/prompt-bites/fine-tuning-7b-model-locally-hardware)를 참고하십시오.
+- Hugging Face PEFT를 사용한 LoRA 파인튜닝 예제
+- <strong>LoRA 학습에는 예시 쌍 파일, LoRA 설정, 트레이너의 세 가지가 필요합니다.</strong> 아래 코드는 [PEFT의 LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora)와 [TRL SFTTrainer 문서](https://huggingface.co/docs/trl/main/en/sft_trainer)를 따른 예시입니다. 모델 이름을 바꾸고 설치한 라이브러리 버전에서 확인하십시오.
+- r은 추가 행렬의 랭크입니다. 랭크가 높을수록 학습 용량이 커지고 메모리를 더 사용합니다. PEFT 기본값은 8입니다.
+- lora_alpha는 변경의 크기를 조절합니다(표준 LoRA에서는 lora_alpha / r).
+- target_modules는 조정할 층을 선택합니다. all-linear는 출력층을 제외한 모든 선형 층을 조정합니다.
+- 병합하기 전에 학습 파일에 없던 예시로 어댑터를 시험하십시오.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 방법을 제안한 원 논문(영어)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4비트 기본 모델과 LoRA(영어)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 전체 파인튜닝과의 통제 비교(영어)
+- [Axolotl: 파인튜닝 방식 선택](https://docs.axolotl.ai/docs/choosing_method.html) — 방식별 VRAM 추정치(영어)
+- [Hugging Face PEFT: LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 랭크, alpha, 대상 층, 병합(영어)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 데이터 형식과 학습(영어)
+- 정확한 수치는 모델 크기, 컨텍스트 길이, 배치 크기, 옵티마이저에 따라 다릅니다. Axolotl 문서에 따르면 LoRA는 전체 파인튜닝보다 메모리가 약 2~3배 적게 필요하며, 7~8B 모델 기준으로 60~80GB 대신 약 16~24GB입니다. 그레이디언트와 옵티마이저 상태를 추가된 작은 행렬에 대해서만 유지하기 때문입니다.
+- LoRA 파인튜닝과 RAG 중 무엇을 사용해야 합니까?
+- 답이 계속 바뀌는 문서나 사실에 의존한다면 재학습 없이 문서를 갱신할 수 있는 검색 증강 생성(RAG)이 적합합니다. 특정 어조나 형식으로 답하게 하거나 한 가지 작업을 더 안정적으로 처리하게 하려면 LoRA가 적합합니다. 두 방식은 함께 쓸 수 있습니다.
+- LoRA 어댑터를 사용하면 추론이 느려집니까?
+- 어댑터를 기본 모델과 따로 불러온 상태에서는 느려질 수 있습니다. 기본 가중치에 병합하면 이 추가 단계가 없어지지만, 이후에는 어댑터를 교체할 수 없습니다.
+
+## 2026-12-19 (vs origin/main)
+- LoRA vs Full Fine-Tuning: VRAM and Example | Prompt Bites
+- LoRA vs full fine-tuning: LoRA trains small added weights and needs far less VRAM. With VRAM figures per method and a Hugging Face PEFT example.
+- <strong>LoRA trains small added low-rank matrices on a frozen model, needing far less VRAM than full fine-tuning, which updates every parameter.</strong> Full fine-tuning can reach slightly higher quality on large, well-curated datasets, but LoRA is the practical default for most local setups.
+- VRAM by Method: Full, LoRA, QLoRA
+- A 7B model that needs about 60–80 GB of VRAM for full fine-tuning can often be LoRA fine-tuned on a single consumer GPU
+- VRAM by Method: Full Fine-Tuning, LoRA and QLoRA
+- <strong>For a 7–8B model, the Axolotl documentation estimates about 60–80 GB of VRAM for full fine-tuning, 16–24 GB for LoRA and 10–14 GB for QLoRA.</strong> The estimates assume short contexts (512–2,048 tokens) and a micro batch size of 1–2; longer sequences and larger batches need more.
+- QLoRA is LoRA on a base model loaded in 4-bit form. The [QLoRA paper](https://arxiv.org/abs/2305.14314) reports fine-tuning a 65B model on one GPU with 48 GB of memory. Some tools document lower minimums than these estimates, as listed on our [7B fine-tuning hardware page](/prompt-bites/fine-tuning-
+- LoRA Fine-Tuning Example with Hugging Face PEFT
+- <strong>A LoRA run needs three things: a file of example pairs, a LoRA configuration and a trainer.</strong> The sketch below follows the [PEFT LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) and the [TRL SFTTrainer documentation](https://huggingface.co/docs/trl/main/en/s
+- r is the rank of the added matrices. A higher rank gives more learning capacity and uses more memory; the PEFT default is 8.
+- lora_alpha scales the update (by lora_alpha / r in standard LoRA).
+- target_modules chooses the layers to adapt; all-linear adapts every linear layer except the output layer.
+- Test the adapter on examples that were not in the training file before you merge it.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — the original method paper
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-bit base model with LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — controlled comparison with full fine-tuning
+- [Axolotl: choosing a fine-tuning method](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM estimates per method
+- [Hugging Face PEFT: LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, target modules, merging
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — dataset formats and training
+- The exact figure depends on model size, context length, batch size and optimizer. The Axolotl documentation puts LoRA at roughly 2–3 times less memory than full fine-tuning: for a 7–8B model about 16–24 GB instead of 60–80 GB. The saving comes from tracking gradients and optimizer state only for the
+- Should I use LoRA fine-tuning or RAG?
+- Use retrieval (RAG) when answers depend on documents or facts that change, because the documents can be updated without retraining. Use LoRA when the model should answer in a certain tone or format, or handle one task more reliably. The two can be combined.
+- Does a LoRA adapter slow down inference?
+- It can while the adapter is loaded separately from the base model. Merging the adapter into the base weights removes that extra step, at the price of no longer swapping it out.
+- LoRA Fine-Tuning: Beispiel und Vergleich | Prompt Bites
+- LoRA vs. vollständiges Fine-Tuning: LoRA braucht deutlich weniger VRAM. Mit VRAM-Werten je Methode und einem Beispiel mit Hugging Face PEFT.
+- <strong>LoRA trainiert kleine Zusatzmatrizen auf einem eingefrorenen Modell und braucht viel weniger VRAM als vollständiges Fine-Tuning, das jeden Parameter ändert.</strong> Vollständiges Fine-Tuning kann bei großen, sorgfältig kuratierten Datensätzen eine etwas höhere Qualität erreichen, aber LoRA 
+- VRAM je Methode: Voll, LoRA, QLoRA
+- Beispiel für LoRA-Fine-Tuning
+- Ein 7B-Modell, das für vollständiges Fine-Tuning etwa 60–80 GB VRAM benötigt, lässt sich mit LoRA oft auf einer einzelnen Consumer-GPU feinabstimmen
+- VRAM je Methode: vollständiges Fine-Tuning, LoRA und QLoRA
+- <strong>Für ein 7–8B-Modell schätzt die Axolotl-Dokumentation etwa 60–80 GB VRAM für vollständiges Fine-Tuning, 16–24 GB für LoRA und 10–14 GB für QLoRA.</strong> Die Schätzungen gelten für kurze Kontexte (512–2.048 Tokens) und eine Micro-Batch-Größe von 1–2; längere Sequenzen und größere Batches br
+- QLoRA ist LoRA auf einem in 4 Bit geladenen Basismodell. Das [QLoRA-Paper](https://arxiv.org/abs/2305.14314) berichtet vom Fine-Tuning eines 65B-Modells auf einer einzelnen GPU mit 48 GB. Manche Werkzeuge nennen niedrigere Mindestwerte, siehe unsere [Hardware-Seite zum 7B-Fine-Tuning](/de/prompt-bit
+- Vollständiges Fine-Tuning
+- Beispiel: LoRA-Fine-Tuning mit Hugging Face PEFT
+- <strong>Ein LoRA-Lauf braucht drei Dinge: eine Datei mit Beispielpaaren, eine LoRA-Konfiguration und einen Trainer.</strong> Die Skizze folgt der [PEFT-Anleitung zu LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) und der [Dokumentation zum TRL-SFTTrainer](https://huggingface.co
+- r ist der Rang der Zusatzmatrizen. Ein höherer Rang bietet mehr Lernkapazität und braucht mehr Speicher; der PEFT-Standardwert ist 8.
+- lora_alpha skaliert die Änderung (bei Standard-LoRA mit lora_alpha / r).
+- target_modules wählt die angepassten Schichten; all-linear passt alle linearen Schichten außer der Ausgabeschicht an.
+- Testen Sie den Adapter vor dem Zusammenführen mit Beispielen, die nicht in der Trainingsdatei standen.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — das Originalpaper zur Methode
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-Bit-Basismodell mit LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — kontrollierter Vergleich mit vollständigem Fine-Tuning
+- [Axolotl: Wahl der Fine-Tuning-Methode](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM-Schätzungen je Methode (Englisch)
+- [Hugging Face PEFT: LoRA-Anleitung](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — Rang, Alpha, Zielmodule, Zusammenführen
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — Datenformate und Training
+- Die genaue Zahl hängt von Modellgröße, Kontextlänge, Batchgröße und Optimizer ab. Laut Axolotl-Dokumentation braucht LoRA etwa 2- bis 3-mal weniger Speicher als vollständiges Fine-Tuning: für ein 7–8B-Modell etwa 16–24 GB statt 60–80 GB. Die Ersparnis entsteht, weil Gradienten und Optimizer-Zustand 
+- LoRA-Fine-Tuning oder RAG: Was sollte ich nutzen?
+- Nutzen Sie Retrieval (RAG), wenn Antworten von Dokumenten oder Fakten abhängen, die sich ändern, denn die Dokumente lassen sich ohne neues Training aktualisieren. Nutzen Sie LoRA, wenn das Modell in einem bestimmten Ton oder Format antworten oder eine Aufgabe zuverlässiger lösen soll. Beides lässt s
+- Verlangsamt ein LoRA-Adapter die Inferenz?
+- Das kann passieren, solange der Adapter getrennt vom Basismodell geladen ist. Wird er in die Basisgewichte eingerechnet, entfällt dieser Zusatzschritt, allerdings lässt er sich dann nicht mehr austauschen.
+- LoRA : exemple de fine-tuning et comparatif | Prompt Bites
+- LoRA ou fine-tuning complet : LoRA demande beaucoup moins de VRAM. Avec les besoins en VRAM de chaque méthode et un exemple Hugging Face PEFT.
+- <strong>LoRA entraîne de petites matrices ajoutées à un modèle gelé, avec bien moins de VRAM que le fine-tuning complet, qui modifie chaque paramètre.</strong> Le fine-tuning complet peut atteindre une qualité légèrement supérieure sur de grands jeux de données bien curés, mais LoRA reste le choix p
+- VRAM par méthode : complet, LoRA, QLoRA
+- Exemple de fine-tuning LoRA
+- Un modèle 7B nécessitant environ 60 à 80 Go de VRAM pour un fine-tuning complet peut souvent être ajusté avec LoRA sur un seul GPU grand public
+- VRAM par méthode : fine-tuning complet, LoRA et QLoRA
+- <strong>Pour un modèle 7–8B, la documentation d\'Axolotl estime environ 60 à 80 Go de VRAM pour un fine-tuning complet, 16 à 24 Go pour LoRA et 10 à 14 Go pour QLoRA.</strong> Ces estimations supposent des contextes courts (512 à 2 048 tokens) et un micro-batch de 1 à 2 ; des séquences plus longues 
+- QLoRA applique LoRA à un modèle de base chargé en 4 bits. L\'[article QLoRA](https://arxiv.org/abs/2305.14314) rapporte le fine-tuning d\'un modèle 65B sur un seul GPU de 48 Go. Certains outils documentent des minimums plus bas, voir notre [page sur le matériel pour un 7B](/fr/prompt-bites/fine-tuni
+- Exemple de fine-tuning LoRA avec Hugging Face PEFT
+- <strong>Un entraînement LoRA demande trois éléments : un fichier de paires d\'exemples, une configuration LoRA et un trainer.</strong> L\'ébauche ci-dessous suit le [guide LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) et la [documentation du SFTTrainer de TRL](https:/
+- r est le rang des matrices ajoutées. Un rang plus élevé offre plus de capacité et consomme plus de mémoire ; la valeur par défaut de PEFT est 8.
+- lora_alpha met à l\'échelle la modification (par lora_alpha / r en LoRA standard).
+- target_modules choisit les couches à adapter ; all-linear adapte toutes les couches linéaires sauf la couche de sortie.
+- Testez l\'adaptateur sur des exemples absents du fichier d\'entraînement avant de le fusionner.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — l\'article d\'origine
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modèle de base en 4 bits avec LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparaison contrôlée avec le fine-tuning complet
+- [Axolotl : choisir une méthode de fine-tuning](https://docs.axolotl.ai/docs/choosing_method.html) — estimations de VRAM par méthode (en anglais)
+- [Hugging Face PEFT : guide LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rang, alpha, modules ciblés, fusion
+- [Hugging Face TRL : SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formats de données et entraînement
+- Le chiffre exact dépend de la taille du modèle, de la longueur de contexte, de la taille de batch et de l\'optimiseur. Selon la documentation d\'Axolotl, LoRA demande environ 2 à 3 fois moins de mémoire que le fine-tuning complet : pour un modèle 7–8B, environ 16 à 24 Go au lieu de 60 à 80 Go. L\'éc
+- Faut-il choisir le fine-tuning LoRA ou le RAG ?
+- Choisissez la recherche documentaire (RAG) si les réponses dépendent de documents ou de faits qui changent, car les documents se mettent à jour sans réentraînement. Choisissez LoRA si le modèle doit adopter un ton ou un format, ou réussir une tâche plus régulièrement. Les deux peuvent se combiner.
+- Un adaptateur LoRA ralentit-il l\'inférence ?
+- C\'est possible tant que l\'adaptateur est chargé séparément du modèle de base. Le fusionner dans les poids supprime cette étape, mais on ne peut alors plus le remplacer.
+- LoRAファインチューニング実装例 | Prompt Bites
+- LoRAとフルファインチューニングの違いを解説。必要VRAMの目安（全体更新・LoRA・QLoRA）と、Hugging Face PEFTを使った実装例を掲載しています。
+- 完全なFine-Tuningに約60〜80GBのVRAMが必要な7Bモデルでも、LoRAなら単一のコンシューマー向けGPUでファインチューニングできることが多いです
+- 手法別の必要VRAM：フルファインチューニング・LoRA・QLoRA
+- <strong>7〜8Bモデルの場合、Axolotlのドキュメントでは、フルファインチューニングに約60〜80GB、LoRAに16〜24GB、QLoRAに10〜14GBのVRAMが目安とされています。</strong>この目安は短いコンテキスト（512〜2,048トークン）とマイクロバッチサイズ1〜2が前提で、系列が長くバッチが大きいほど多く必要になります。
+- QLoRAは、4ビットで読み込んだベースモデルにLoRAを適用する手法です。[QLoRAの論文](https://arxiv.org/abs/2305.14314)は、65Bモデルを48GBのGPU1枚でファインチューニングしたと報告しています。ツールによってはより低い最小値を示しています（[7Bファインチューニングのハードウェアのページ](/ja/prompt-bites/fine-tuning-7b-model-locally-hardware)を参照）。
+- Hugging Face PEFTによるLoRAファインチューニングの実装例
+- <strong>LoRAの学習に必要なのは、入力と出力の例をまとめたファイル、LoRAの設定、トレーナーの3つです。</strong>次のコードは[PEFTのLoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora)と[TRLのSFTTrainerのドキュメント](https://huggingface.co/docs/trl/main/en/sft_trainer)に沿った例です。モデル名を置き換え、インストールしたライブラリのバージョンで動作を確認してください。
+- rは追加する行列のランクです。大きくすると表現力が増えますが、メモリも多く使います。PEFTの既定値は8です。
+- lora_alphaは変更量のスケールを決めます（標準のLoRAではlora_alpha / r）。
+- target_modulesは適応させる層を選びます。all-linearは出力層を除くすべての線形層が対象です。
+- マージする前に、学習ファイルに含まれていない例でアダプターを試してください。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 手法の原論文（英語）
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4ビットのベースモデルとLoRA（英語）
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — フルファインチューニングとの比較研究（英語）
+- [Axolotl：手法の選び方](https://docs.axolotl.ai/docs/choosing_method.html) — 手法別のVRAM目安（英語）
+- [Hugging Face PEFT：LoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — ランク、alpha、対象層、マージ（英語）
+- [Hugging Face TRL：SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — データ形式と学習（英語）
+- 正確な数値はモデルサイズ、コンテキスト長、バッチサイズ、オプティマイザーによって異なります。Axolotlのドキュメントでは、LoRAはフルファインチューニングより必要メモリがおよそ2〜3分の1で、7〜8Bモデルなら60〜80GBに対して16〜24GBが目安です。勾配とオプティマイザー状態を追加した小さな行列の分だけ保持するためです。
+- LoRAのファインチューニングとRAGはどちらを使うべきですか?
+- 回答が変化する文書や事実に依存する場合は、再学習せずに文書を更新できる検索拡張生成（RAG）が向いています。口調や出力形式をそろえたい場合や、特定のタスクを安定させたい場合はLoRAが向いています。両方を組み合わせることもできます。
+- アダプターをベースモデルと別に読み込んでいる間は遅くなることがあります。ベースの重みにマージするとこの追加処理はなくなりますが、アダプターの入れ替えはできなくなります。
+- LoRA 与全量微调:显存与示例 | Prompt Bites
+- LoRA 只训练少量新增权重,所需 VRAM 远低于更新每个参数的全量微调。本页比较两种方法与 QLoRA 的显存估计,说明何时选择哪一种,并给出使用 Hugging Face PEFT 的微调示例代码。
+- 全量微调需要约 60–80 GB VRAM 的 7B 模型,用 LoRA 通常可在单张消费级 GPU 上完成微调
+- 各方法所需 VRAM:全量微调、LoRA 与 QLoRA
+- <strong>对于 7–8B 模型,Axolotl 文档估计全量微调约需 60–80 GB VRAM,LoRA 约需 16–24 GB,QLoRA 约需 10–14 GB。</strong>这些估计以较短的上下文(512–2,048 tokens)和 1–2 的微批量为前提;序列更长、批量更大时需要更多显存。
+- QLoRA 是在以 4 位方式加载的基础模型上应用 LoRA。[QLoRA 论文](https://arxiv.org/abs/2305.14314)报告在单张 48 GB GPU 上微调了 65B 模型。部分工具给出的最低要求更低,见我们的 [7B 微调硬件页面](/zh/prompt-bites/fine-tuning-7b-model-locally-hardware)。
+- 使用 Hugging Face PEFT 的 LoRA 微调示例
+- <strong>一次 LoRA 训练需要三样东西:示例对文件、LoRA 配置和训练器。</strong>下面的示例依据 [PEFT 的 LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora)和 [TRL SFTTrainer 文档](https://huggingface.co/docs/trl/main/en/sft_trainer)编写;请替换模型名称,并按所安装的库版本核对。
+- r 是新增矩阵的秩。秩越高学习能力越强,占用内存也越多;PEFT 默认值为 8。
+- lora_alpha 控制更新的缩放(标准 LoRA 中为 lora_alpha / r)。
+- target_modules 选择要适配的层;all-linear 适配除输出层以外的所有线性层。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 方法原始论文(英文)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4 位基础模型加 LoRA(英文)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 与全量微调的对照研究(英文)
+- [Axolotl:如何选择微调方法](https://docs.axolotl.ai/docs/choosing_method.html) — 各方法 VRAM 估计(英文)
+- [Hugging Face PEFT:LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 秩、alpha、目标层、合并(英文)
+- [Hugging Face TRL:SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 数据格式与训练(英文)
+- 具体数字取决于模型大小、上下文长度、批量大小和优化器。Axolotl 文档给出的估计是,LoRA 所需内存约为全量微调的二分之一到三分之一:7–8B 模型约 16–24 GB,而全量微调约 60–80 GB。节省来自只需为新增的小矩阵保存梯度和优化器状态。
+- 如果答案依赖会变化的文档或事实,应使用检索增强生成(RAG),因为无需重新训练即可更新文档。如果希望模型以特定语气或格式回答,或更稳定地完成某项任务,应使用 LoRA。两者也可以结合使用。
+- 当适配器与基础模型分开加载时可能会。把适配器合并进基础权重后,这一额外步骤就消失了,但之后无法再替换适配器。
+- LoRA: ejemplo de ajuste fino y comparación | Prompt Bites
+- LoRA frente a fine-tuning completo: LoRA necesita mucha menos VRAM. Con cifras de VRAM para cada método y un ejemplo de código con Hugging Face PEFT.
+- <strong>LoRA entrena pequeñas matrices añadidas a un modelo congelado y usa mucha menos VRAM que el fine-tuning completo, que cambia cada parámetro.</strong> El fine-tuning completo puede alcanzar una calidad ligeramente superior en conjuntos de datos grandes y bien curados, pero LoRA es la opción p
+- VRAM por método: completo, LoRA, QLoRA
+- Ejemplo de ajuste fino con LoRA
+- Un modelo de 7B que necesita unos 60–80 GB de VRAM para un fine-tuning completo a menudo puede ajustarse con LoRA en una sola GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA y QLoRA
+- <strong>Para un modelo de 7–8B, la documentación de Axolotl estima unos 60–80 GB de VRAM para el fine-tuning completo, 16–24 GB para LoRA y 10–14 GB para QLoRA.</strong> Las estimaciones suponen contextos cortos (512–2,048 tokens) y un micro batch de 1–2; secuencias más largas y lotes mayores requie
+- QLoRA es LoRA sobre un modelo base cargado en 4 bits. El [artículo de QLoRA](https://arxiv.org/abs/2305.14314) describe el ajuste de un modelo de 65B en una sola GPU de 48 GB. Algunas herramientas documentan mínimos más bajos, como recoge nuestra [página de hardware para 7B](/es/prompt-bites/fine-tu
+- Ejemplo de ajuste fino LoRA con Hugging Face PEFT
+- <strong>Un entrenamiento LoRA necesita tres cosas: un archivo de pares de ejemplo, una configuración LoRA y un entrenador.</strong> El esquema siguiente se basa en la [guía LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) y en la [documentación de SFTTrainer de TRL](http
+- r es el rango de las matrices añadidas. Un rango mayor da más capacidad y usa más memoria; el valor por defecto de PEFT es 8.
+- lora_alpha escala el cambio (por lora_alpha / r en LoRA estándar).
+- target_modules elige las capas que se adaptan; all-linear adapta todas las capas lineales salvo la de salida.
+- Prueba el adaptador con ejemplos que no estaban en el archivo de entrenamiento antes de fusionarlo.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artículo original del método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base en 4 bits con LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparación controlada con el fine-tuning completo
+- [Axolotl: cómo elegir el método](https://docs.axolotl.ai/docs/choosing_method.html) — estimaciones de VRAM por método (en inglés)
+- [Hugging Face PEFT: guía de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rango, alpha, módulos objetivo, fusión
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de datos y entrenamiento
+- La cifra exacta depende del tamaño del modelo, la longitud de contexto, el tamaño de lote y el optimizador. Según la documentación de Axolotl, LoRA necesita entre 2 y 3 veces menos memoria que el fine-tuning completo: para un modelo de 7–8B, unos 16–24 GB en lugar de 60–80 GB. El ahorro se debe a qu
+- ¿Debo usar ajuste fino con LoRA o RAG?
+- Usa recuperación (RAG) cuando las respuestas dependan de documentos o datos que cambian, porque los documentos se actualizan sin volver a entrenar. Usa LoRA cuando el modelo deba responder con un tono o formato concreto, o resolver una tarea con más fiabilidad. Se pueden combinar.
+- ¿Un adaptador LoRA ralentiza la inferencia?
+- Puede hacerlo mientras el adaptador se carga aparte del modelo base. Al fusionarlo en los pesos base desaparece ese paso, pero ya no se puede intercambiar.
+- LoRA: exemplo de ajuste fino e comparação | Prompt Bites
+- LoRA vs fine-tuning completo: o LoRA precisa de muito menos VRAM. Com números de VRAM para cada método e um exemplo de código com Hugging Face PEFT.
+- <strong>O LoRA treina pequenas matrizes adicionadas a um modelo congelado e usa muito menos VRAM que o fine-tuning completo, que altera cada parâmetro.</strong> O fine-tuning completo pode atingir uma qualidade ligeiramente superior em conjuntos de dados grandes e bem selecionados, mas o LoRA é a es
+- VRAM por método: completo, LoRA, QLoRA
+- Exemplo de ajuste fino com LoRA
+- Um modelo de 7B que precisa de cerca de 60–80 GB de VRAM para fine-tuning completo geralmente pode ser ajustado com LoRA em uma única GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA e QLoRA
+- <strong>Para um modelo de 7–8B, a documentação do Axolotl estima cerca de 60–80 GB de VRAM para o fine-tuning completo, 16–24 GB para o LoRA e 10–14 GB para o QLoRA.</strong> As estimativas supõem contextos curtos (512–2,048 tokens) e um micro batch de 1–2; sequências mais longas e lotes maiores exi
+- QLoRA é o LoRA sobre um modelo base carregado em 4 bits. O [artigo do QLoRA](https://arxiv.org/abs/2305.14314) relata o ajuste de um modelo de 65B em uma única GPU de 48 GB. Algumas ferramentas documentam mínimos mais baixos, como mostra nossa [página de hardware para 7B](/pt/prompt-bites/fine-tunin
+- Exemplo de ajuste fino LoRA com Hugging Face PEFT
+- <strong>Um treinamento LoRA precisa de três coisas: um arquivo de pares de exemplo, uma configuração LoRA e um treinador.</strong> O esboço abaixo segue o [guia de LoRA do PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) e a [documentação do SFTTrainer do TRL](https://huggingfac
+- r é o rank das matrizes adicionadas. Um rank maior dá mais capacidade e usa mais memória; o padrão do PEFT é 8.
+- lora_alpha define a escala da alteração (por lora_alpha / r no LoRA padrão).
+- target_modules escolhe as camadas adaptadas; all-linear adapta todas as camadas lineares, exceto a de saída.
+- Teste o adaptador com exemplos que não estavam no arquivo de treinamento antes de fundi-lo.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artigo original do método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base em 4 bits com LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparação controlada com o fine-tuning completo
+- [Axolotl: como escolher o método](https://docs.axolotl.ai/docs/choosing_method.html) — estimativas de VRAM por método (em inglês)
+- [Hugging Face PEFT: guia de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, módulos-alvo, fusão
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de dados e treinamento
+- O valor exato depende do tamanho do modelo, do comprimento de contexto, do tamanho do lote e do otimizador. Segundo a documentação do Axolotl, o LoRA precisa de 2 a 3 vezes menos memória que o fine-tuning completo: para um modelo de 7–8B, cerca de 16–24 GB em vez de 60–80 GB. A economia vem de guard
+- Devo usar ajuste fino com LoRA ou RAG?
+- Use recuperação (RAG) quando as respostas dependerem de documentos ou fatos que mudam, porque os documentos são atualizados sem novo treinamento. Use LoRA quando o modelo precisar responder em um tom ou formato específico ou cumprir uma tarefa com mais consistência. Os dois podem ser combinados.
+- Um adaptador LoRA deixa a inferência mais lenta?
+- Pode deixar enquanto o adaptador é carregado separadamente do modelo base. Fundi-lo aos pesos base elimina essa etapa, mas depois não dá mais para trocá-lo.
+- LoRA والضبط الدقيق الكامل مع مثال | Prompt Bites
+- LoRA مقابل الضبط الدقيق الكامل: يحتاج LoRA إلى ذاكرة VRAM أقل بكثير. مع أرقام VRAM لكل طريقة ومثال عملي باستخدام مكتبة Hugging Face PEFT.
+- <strong>يدرّب LoRA مصفوفات صغيرة مضافة فوق نموذج مجمّد، بذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل الذي يحدّث كل معامل.</strong> يمكن للضبط الدقيق الكامل أن يحقق جودة أعلى قليلًا على مجموعات بيانات كبيرة ومنسقة جيدًا، لكن LoRA هو الخيار العملي محليًا.
+- VRAM لكل طريقة: الكامل وLoRA وQLoRA
+- مثال على الضبط الدقيق باستخدام LoRA
+- تجمّد طريقة LoRA النموذج الأساسي وتدرّب أوزانًا صغيرة مضافة، مستخدمة ذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل
+- نموذج بحجم 7B يحتاج إلى نحو 60–80 جيجابايت من VRAM للضبط الدقيق الكامل يمكن غالبًا ضبطه بدقة باستخدام LoRA على وحدة معالجة رسومات استهلاكية واحدة
+- VRAM لكل طريقة: الضبط الدقيق الكامل وLoRA وQLoRA
+- <strong>بالنسبة إلى نموذج بحجم 7–8B تقدّر وثائق Axolotl أن الضبط الدقيق الكامل يحتاج إلى نحو 60–80 جيجابايت من VRAM، وLoRA إلى 16–24 جيجابايت، وQLoRA إلى 10–14 جيجابايت.</strong> تفترض هذه التقديرات سياقات قصيرة (512–2,048 رمزًا) وحجم دفعة مصغرة بين 1 و2؛ والتسلسلات الأطول والدفعات الأكبر تحتاج إلى 
+- QLoRA هو LoRA فوق نموذج أساسي محمَّل بصيغة 4 بت. وتذكر [ورقة QLoRA](https://arxiv.org/abs/2305.14314) ضبط نموذج بحجم 65B على وحدة معالجة رسومية واحدة بسعة 48 جيجابايت. وتوثّق بعض الأدوات حدودًا دنيا أقل، كما في [صفحة العتاد لضبط نماذج 7B](/ar/prompt-bites/fine-tuning-7b-model-locally-hardware).
+- مثال على الضبط الدقيق باستخدام LoRA ومكتبة Hugging Face PEFT
+- <strong>تحتاج عملية تدريب LoRA إلى ثلاثة أشياء: ملف أزواج من الأمثلة، وإعداد LoRA، ومدرِّب.</strong> يتبع المخطط التالي [دليل LoRA في PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) و[وثائق SFTTrainer في TRL](https://huggingface.co/docs/trl/main/en/sft_trainer)؛ استبدل اسم النم
+- r هو رتبة المصفوفات المضافة. الرتبة الأعلى تمنح قدرة تعلّم أكبر وتستهلك ذاكرة أكثر، والقيمة الافتراضية في PEFT هي 8.
+- lora_alpha يضبط مقياس التعديل (بمقدار lora_alpha / r في LoRA القياسي).
+- target_modules يحدد الطبقات المراد تكييفها؛ والخيار all-linear يشمل كل الطبقات الخطية عدا طبقة الإخراج.
+- اختبر المحوّل على أمثلة لم تكن في ملف التدريب قبل دمجه.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — الورقة الأصلية للطريقة (بالإنجليزية)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — نموذج أساسي بصيغة 4 بت مع LoRA (بالإنجليزية)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — مقارنة محكومة مع الضبط الدقيق الكامل (بالإنجليزية)
+- [Axolotl: اختيار طريقة الضبط](https://docs.axolotl.ai/docs/choosing_method.html) — تقديرات VRAM لكل طريقة (بالإنجليزية)
+- [Hugging Face PEFT: دليل LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — الرتبة وalpha والطبقات المستهدفة والدمج (بالإنجليزية)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — صيغ البيانات والتدريب (بالإنجليزية)
+- يعتمد الرقم الدقيق على حجم النموذج وطول السياق وحجم الدفعة والمُحسِّن. وتشير وثائق Axolotl إلى أن LoRA يحتاج إلى ذاكرة أقل بنحو مرتين إلى ثلاث مرات من الضبط الدقيق الكامل: نحو 16–24 جيجابايت لنموذج 7–8B بدلًا من 60–80 جيجابايت. ويأتي التوفير من تتبع التدرجات وحالة المُحسِّن للمصفوفات الصغيرة المضافة
+- هل أستخدم الضبط الدقيق بـ LoRA أم RAG؟
+- استخدم الاسترجاع (RAG) عندما تعتمد الإجابات على مستندات أو حقائق تتغير، لأن المستندات تُحدَّث دون إعادة تدريب. واستخدم LoRA عندما تريد أن يجيب النموذج بنبرة أو تنسيق معين أو أن ينجز مهمة محددة بثبات أكبر. ويمكن الجمع بينهما.
+- هل يبطئ محوّل LoRA الاستدلال؟
+- قد يحدث ذلك ما دام المحوّل محمَّلًا بشكل منفصل عن النموذج الأساسي. ودمجه في الأوزان الأساسية يزيل هذه الخطوة، لكن لا يعود بالإمكان استبداله.
+- LoRA 파인튜닝 예제와 전체 파인튜닝 | Prompt Bites
+- LoRA와 전체 파인튜닝의 차이를 정리했습니다. 방식별 필요 VRAM(전체·LoRA·QLoRA)과 Hugging Face PEFT를 사용한 파인튜닝 예제 코드를 담았습니다.
+- <strong>LoRA는 원본 모델을 고정한 상태에서 소수의 추가된 저랭크 가중치 행렬만 학습하므로, 모델의 모든 파라미터를 업데이트하는 전체 파인튜닝보다 필요한 VRAM이 훨씬 적습니다.</strong> 대규모 정제 데이터셋에서는 전체 파인튜닝이 약간 더 나을 수 있지만, 로컬에서는 LoRA가 실용적입니다.
+- 방식별 VRAM: 전체, LoRA, QLoRA
+- 전체 파인튜닝에 약 60~80GB의 VRAM이 필요한 7B 모델도 LoRA를 사용하면 단일 소비자용 GPU에서 파인튜닝할 수 있는 경우가 많습니다
+- 방식별 필요 VRAM: 전체 파인튜닝, LoRA, QLoRA
+- <strong>7~8B 모델의 경우 Axolotl 문서는 전체 파인튜닝에 약 60~80GB, LoRA에 16~24GB, QLoRA에 10~14GB의 VRAM을 추정합니다.</strong> 이 추정치는 짧은 컨텍스트(512~2,048 토큰)와 마이크로 배치 크기 1~2를 가정하며, 시퀀스가 길고 배치가 클수록 더 많이 필요합니다.
+- QLoRA는 4비트로 불러온 기본 모델에 LoRA를 적용하는 방식입니다. [QLoRA 논문](https://arxiv.org/abs/2305.14314)은 48GB GPU 한 장으로 65B 모델을 파인튜닝했다고 보고합니다. 일부 도구는 더 낮은 최소값을 문서화하고 있습니다. [7B 파인튜닝 하드웨어 페이지](/ko/prompt-bites/fine-tuning-7b-model-locally-hardware)를 참고하십시오.
+- Hugging Face PEFT를 사용한 LoRA 파인튜닝 예제
+- <strong>LoRA 학습에는 예시 쌍 파일, LoRA 설정, 트레이너의 세 가지가 필요합니다.</strong> 아래 코드는 [PEFT의 LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora)와 [TRL SFTTrainer 문서](https://huggingface.co/docs/trl/main/en/sft_trainer)를 따른 예시입니다. 모델 이름을 바꾸고 설치한 라이브러리 버전에서 확인하십시오.
+- r은 추가 행렬의 랭크입니다. 랭크가 높을수록 학습 용량이 커지고 메모리를 더 사용합니다. PEFT 기본값은 8입니다.
+- lora_alpha는 변경의 크기를 조절합니다(표준 LoRA에서는 lora_alpha / r).
+- target_modules는 조정할 층을 선택합니다. all-linear는 출력층을 제외한 모든 선형 층을 조정합니다.
+- 병합하기 전에 학습 파일에 없던 예시로 어댑터를 시험하십시오.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 방법을 제안한 원 논문(영어)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4비트 기본 모델과 LoRA(영어)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 전체 파인튜닝과의 통제 비교(영어)
+- [Axolotl: 파인튜닝 방식 선택](https://docs.axolotl.ai/docs/choosing_method.html) — 방식별 VRAM 추정치(영어)
+- [Hugging Face PEFT: LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 랭크, alpha, 대상 층, 병합(영어)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 데이터 형식과 학습(영어)
+- 정확한 수치는 모델 크기, 컨텍스트 길이, 배치 크기, 옵티마이저에 따라 다릅니다. Axolotl 문서에 따르면 LoRA는 전체 파인튜닝보다 메모리가 약 2~3배 적게 필요하며, 7~8B 모델 기준으로 60~80GB 대신 약 16~24GB입니다. 그레이디언트와 옵티마이저 상태를 추가된 작은 행렬에 대해서만 유지하기 때문입니다.
+- LoRA 파인튜닝과 RAG 중 무엇을 사용해야 합니까?
+- 답이 계속 바뀌는 문서나 사실에 의존한다면 재학습 없이 문서를 갱신할 수 있는 검색 증강 생성(RAG)이 적합합니다. 특정 어조나 형식으로 답하게 하거나 한 가지 작업을 더 안정적으로 처리하게 하려면 LoRA가 적합합니다. 두 방식은 함께 쓸 수 있습니다.
+- LoRA 어댑터를 사용하면 추론이 느려집니까?
+- 어댑터를 기본 모델과 따로 불러온 상태에서는 느려질 수 있습니다. 기본 가중치에 병합하면 이 추가 단계가 없어지지만, 이후에는 어댑터를 교체할 수 없습니다.
+
+## 2026-12-19 (vs origin/main)
+- LoRA vs Full Fine-Tuning: VRAM and Example | Prompt Bites
+- LoRA vs full fine-tuning: LoRA trains small added weights and needs far less VRAM. With VRAM figures per method and a Hugging Face PEFT example.
+- <strong>LoRA trains small added low-rank matrices on a frozen model, needing far less VRAM than full fine-tuning, which updates every parameter.</strong> Full fine-tuning can reach slightly higher quality on large, well-curated datasets, but LoRA is the practical default for most local setups.
+- VRAM by Method: Full, LoRA, QLoRA
+- A 7B model that needs about 60–80 GB of VRAM for full fine-tuning can often be LoRA fine-tuned on a single consumer GPU
+- VRAM by Method: Full Fine-Tuning, LoRA and QLoRA
+- <strong>For a 7–8B model, the Axolotl documentation estimates about 60–80 GB of VRAM for full fine-tuning, 16–24 GB for LoRA and 10–14 GB for QLoRA.</strong> The estimates assume short contexts (512–2,048 tokens) and a micro batch size of 1–2; longer sequences and larger batches need more.
+- QLoRA is LoRA on a base model loaded in 4-bit form. The [QLoRA paper](https://arxiv.org/abs/2305.14314) reports fine-tuning a 65B model on one GPU with 48 GB of memory. Some tools document lower minimums than these estimates, as listed on our [7B fine-tuning hardware page](/prompt-bites/fine-tuning-
+- LoRA Fine-Tuning Example with Hugging Face PEFT
+- <strong>A LoRA run needs three things: a file of example pairs, a LoRA configuration and a trainer.</strong> The sketch below follows the [PEFT LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) and the [TRL SFTTrainer documentation](https://huggingface.co/docs/trl/main/en/s
+- r is the rank of the added matrices. A higher rank gives more learning capacity and uses more memory; the PEFT default is 8.
+- lora_alpha scales the update (by lora_alpha / r in standard LoRA).
+- target_modules chooses the layers to adapt; all-linear adapts every linear layer except the output layer.
+- Test the adapter on examples that were not in the training file before you merge it.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — the original method paper
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-bit base model with LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — controlled comparison with full fine-tuning
+- [Axolotl: choosing a fine-tuning method](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM estimates per method
+- [Hugging Face PEFT: LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, target modules, merging
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — dataset formats and training
+- The exact figure depends on model size, context length, batch size and optimizer. The Axolotl documentation puts LoRA at roughly 2–3 times less memory than full fine-tuning: for a 7–8B model about 16–24 GB instead of 60–80 GB. The saving comes from tracking gradients and optimizer state only for the
+- Should I use LoRA fine-tuning or RAG?
+- Use retrieval (RAG) when answers depend on documents or facts that change, because the documents can be updated without retraining. Use LoRA when the model should answer in a certain tone or format, or handle one task more reliably. The two can be combined.
+- Does a LoRA adapter slow down inference?
+- It can while the adapter is loaded separately from the base model. Merging the adapter into the base weights removes that extra step, at the price of no longer swapping it out.
+- LoRA Fine-Tuning: Beispiel und Vergleich | Prompt Bites
+- LoRA vs. vollständiges Fine-Tuning: LoRA braucht deutlich weniger VRAM. Mit VRAM-Werten je Methode und einem Beispiel mit Hugging Face PEFT.
+- <strong>LoRA trainiert kleine Zusatzmatrizen auf einem eingefrorenen Modell und braucht viel weniger VRAM als vollständiges Fine-Tuning, das jeden Parameter ändert.</strong> Vollständiges Fine-Tuning kann bei großen, sorgfältig kuratierten Datensätzen eine etwas höhere Qualität erreichen, aber LoRA 
+- VRAM je Methode: Voll, LoRA, QLoRA
+- Beispiel für LoRA-Fine-Tuning
+- Ein 7B-Modell, das für vollständiges Fine-Tuning etwa 60–80 GB VRAM benötigt, lässt sich mit LoRA oft auf einer einzelnen Consumer-GPU feinabstimmen
+- VRAM je Methode: vollständiges Fine-Tuning, LoRA und QLoRA
+- <strong>Für ein 7–8B-Modell schätzt die Axolotl-Dokumentation etwa 60–80 GB VRAM für vollständiges Fine-Tuning, 16–24 GB für LoRA und 10–14 GB für QLoRA.</strong> Die Schätzungen gelten für kurze Kontexte (512–2.048 Tokens) und eine Micro-Batch-Größe von 1–2; längere Sequenzen und größere Batches br
+- QLoRA ist LoRA auf einem in 4 Bit geladenen Basismodell. Das [QLoRA-Paper](https://arxiv.org/abs/2305.14314) berichtet vom Fine-Tuning eines 65B-Modells auf einer einzelnen GPU mit 48 GB. Manche Werkzeuge nennen niedrigere Mindestwerte, siehe unsere [Hardware-Seite zum 7B-Fine-Tuning](/de/prompt-bit
+- Vollständiges Fine-Tuning
+- LoRA-Feinabstimmungsbeispiel mit Hugging Face PEFT
+- <strong>Ein LoRA-Lauf braucht drei Dinge: eine Datei mit Beispielpaaren, eine LoRA-Konfiguration und einen Trainer.</strong> Die Skizze folgt der [PEFT-Anleitung zu LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) und der [Dokumentation zum TRL-SFTTrainer](https://huggingface.co
+- r ist der Rang der Zusatzmatrizen. Ein höherer Rang bietet mehr Lernkapazität und braucht mehr Speicher; der PEFT-Standardwert ist 8.
+- lora_alpha skaliert die Änderung (bei Standard-LoRA mit lora_alpha / r).
+- target_modules wählt die angepassten Schichten; all-linear passt alle linearen Schichten außer der Ausgabeschicht an.
+- Testen Sie den Adapter vor dem Zusammenführen mit Beispielen, die nicht in der Trainingsdatei standen.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — das Originalpaper zur Methode
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-Bit-Basismodell mit LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — kontrollierter Vergleich mit vollständigem Fine-Tuning
+- [Axolotl: Wahl der Fine-Tuning-Methode](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM-Schätzungen je Methode (Englisch)
+- [Hugging Face PEFT: LoRA-Anleitung](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — Rang, Alpha, Zielmodule, Zusammenführen
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — Datenformate und Training
+- Die genaue Zahl hängt von Modellgröße, Kontextlänge, Batchgröße und Optimizer ab. Laut Axolotl-Dokumentation braucht LoRA etwa 2- bis 3-mal weniger Speicher als vollständiges Fine-Tuning: für ein 7–8B-Modell etwa 16–24 GB statt 60–80 GB. Die Ersparnis entsteht, weil Gradienten und Optimizer-Zustand 
+- LoRA-Fine-Tuning oder RAG: Was sollte ich nutzen?
+- Nutzen Sie Retrieval (RAG), wenn Antworten von Dokumenten oder Fakten abhängen, die sich ändern, denn die Dokumente lassen sich ohne neues Training aktualisieren. Nutzen Sie LoRA, wenn das Modell in einem bestimmten Ton oder Format antworten oder eine Aufgabe zuverlässiger lösen soll. Beides lässt s
+- Verlangsamt ein LoRA-Adapter die Inferenz?
+- Das kann passieren, solange der Adapter getrennt vom Basismodell geladen ist. Wird er in die Basisgewichte eingerechnet, entfällt dieser Zusatzschritt, allerdings lässt er sich dann nicht mehr austauschen.
+- LoRA : exemple de fine-tuning et comparatif | Prompt Bites
+- LoRA ou fine-tuning complet : LoRA demande beaucoup moins de VRAM. Avec les besoins en VRAM de chaque méthode et un exemple Hugging Face PEFT.
+- <strong>LoRA entraîne de petites matrices ajoutées à un modèle gelé, avec bien moins de VRAM que le fine-tuning complet, qui modifie chaque paramètre.</strong> Le fine-tuning complet peut atteindre une qualité légèrement supérieure sur de grands jeux de données bien curés, mais LoRA reste le choix p
+- VRAM par méthode : complet, LoRA, QLoRA
+- Exemple de fine-tuning LoRA
+- Un modèle 7B nécessitant environ 60 à 80 Go de VRAM pour un fine-tuning complet peut souvent être ajusté avec LoRA sur un seul GPU grand public
+- VRAM par méthode : fine-tuning complet, LoRA et QLoRA
+- <strong>Pour un modèle 7–8B, la documentation d\'Axolotl estime environ 60 à 80 Go de VRAM pour un fine-tuning complet, 16 à 24 Go pour LoRA et 10 à 14 Go pour QLoRA.</strong> Ces estimations supposent des contextes courts (512 à 2 048 tokens) et un micro-batch de 1 à 2 ; des séquences plus longues 
+- QLoRA applique LoRA à un modèle de base chargé en 4 bits. L\'[article QLoRA](https://arxiv.org/abs/2305.14314) rapporte le fine-tuning d\'un modèle 65B sur un seul GPU de 48 Go. Certains outils documentent des minimums plus bas, voir notre [page sur le matériel pour un 7B](/fr/prompt-bites/fine-tuni
+- Exemple de fine-tuning LoRA avec Hugging Face PEFT
+- <strong>Un entraînement LoRA demande trois éléments : un fichier de paires d\'exemples, une configuration LoRA et un trainer.</strong> L\'ébauche ci-dessous suit le [guide LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) et la [documentation du SFTTrainer de TRL](https:/
+- r est le rang des matrices ajoutées. Un rang plus élevé offre plus de capacité et consomme plus de mémoire ; la valeur par défaut de PEFT est 8.
+- lora_alpha met à l\'échelle la modification (par lora_alpha / r en LoRA standard).
+- target_modules choisit les couches à adapter ; all-linear adapte toutes les couches linéaires sauf la couche de sortie.
+- Testez l\'adaptateur sur des exemples absents du fichier d\'entraînement avant de le fusionner.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — l\'article d\'origine
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modèle de base en 4 bits avec LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparaison contrôlée avec le fine-tuning complet
+- [Axolotl : choisir une méthode de fine-tuning](https://docs.axolotl.ai/docs/choosing_method.html) — estimations de VRAM par méthode (en anglais)
+- [Hugging Face PEFT : guide LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rang, alpha, modules ciblés, fusion
+- [Hugging Face TRL : SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formats de données et entraînement
+- Le chiffre exact dépend de la taille du modèle, de la longueur de contexte, de la taille de batch et de l\'optimiseur. Selon la documentation d\'Axolotl, LoRA demande environ 2 à 3 fois moins de mémoire que le fine-tuning complet : pour un modèle 7–8B, environ 16 à 24 Go au lieu de 60 à 80 Go. L\'éc
+- Faut-il choisir le fine-tuning LoRA ou le RAG ?
+- Choisissez la recherche documentaire (RAG) si les réponses dépendent de documents ou de faits qui changent, car les documents se mettent à jour sans réentraînement. Choisissez LoRA si le modèle doit adopter un ton ou un format, ou réussir une tâche plus régulièrement. Les deux peuvent se combiner.
+- Un adaptateur LoRA ralentit-il l\'inférence ?
+- C\'est possible tant que l\'adaptateur est chargé séparément du modèle de base. Le fusionner dans les poids supprime cette étape, mais on ne peut alors plus le remplacer.
+- LoRAファインチューニング実装例 | Prompt Bites
+- LoRAとフルファインチューニングの違いを解説。必要VRAMの目安（全体更新・LoRA・QLoRA）と、Hugging Face PEFTを使った実装例を掲載しています。
+- 完全なFine-Tuningに約60〜80GBのVRAMが必要な7Bモデルでも、LoRAなら単一のコンシューマー向けGPUでファインチューニングできることが多いです
+- 手法別の必要VRAM：フルファインチューニング・LoRA・QLoRA
+- <strong>7〜8Bモデルの場合、Axolotlのドキュメントでは、フルファインチューニングに約60〜80GB、LoRAに16〜24GB、QLoRAに10〜14GBのVRAMが目安とされています。</strong>この目安は短いコンテキスト（512〜2,048トークン）とマイクロバッチサイズ1〜2が前提で、系列が長くバッチが大きいほど多く必要になります。
+- QLoRAは、4ビットで読み込んだベースモデルにLoRAを適用する手法です。[QLoRAの論文](https://arxiv.org/abs/2305.14314)は、65Bモデルを48GBのGPU1枚でファインチューニングしたと報告しています。ツールによってはより低い最小値を示しています（[7Bファインチューニングのハードウェアのページ](/ja/prompt-bites/fine-tuning-7b-model-locally-hardware)を参照）。
+- Hugging Face PEFTによるLoRAファインチューニングの実装例
+- <strong>LoRAの学習に必要なのは、入力と出力の例をまとめたファイル、LoRAの設定、トレーナーの3つです。</strong>次のコードは[PEFTのLoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora)と[TRLのSFTTrainerのドキュメント](https://huggingface.co/docs/trl/main/en/sft_trainer)に沿った例です。モデル名を置き換え、インストールしたライブラリのバージョンで動作を確認してください。
+- rは追加する行列のランクです。大きくすると表現力が増えますが、メモリも多く使います。PEFTの既定値は8です。
+- lora_alphaは変更量のスケールを決めます（標準のLoRAではlora_alpha / r）。
+- target_modulesは適応させる層を選びます。all-linearは出力層を除くすべての線形層が対象です。
+- マージする前に、学習ファイルに含まれていない例でアダプターを試してください。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 手法の原論文（英語）
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4ビットのベースモデルとLoRA（英語）
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — フルファインチューニングとの比較研究（英語）
+- [Axolotl：手法の選び方](https://docs.axolotl.ai/docs/choosing_method.html) — 手法別のVRAM目安（英語）
+- [Hugging Face PEFT：LoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — ランク、alpha、対象層、マージ（英語）
+- [Hugging Face TRL：SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — データ形式と学習（英語）
+- 正確な数値はモデルサイズ、コンテキスト長、バッチサイズ、オプティマイザーによって異なります。Axolotlのドキュメントでは、LoRAはフルファインチューニングより必要メモリがおよそ2〜3分の1で、7〜8Bモデルなら60〜80GBに対して16〜24GBが目安です。勾配とオプティマイザー状態を追加した小さな行列の分だけ保持するためです。
+- LoRAのファインチューニングとRAGはどちらを使うべきですか?
+- 回答が変化する文書や事実に依存する場合は、再学習せずに文書を更新できる検索拡張生成（RAG）が向いています。口調や出力形式をそろえたい場合や、特定のタスクを安定させたい場合はLoRAが向いています。両方を組み合わせることもできます。
+- アダプターをベースモデルと別に読み込んでいる間は遅くなることがあります。ベースの重みにマージするとこの追加処理はなくなりますが、アダプターの入れ替えはできなくなります。
+- LoRA 与全量微调:显存与示例 | Prompt Bites
+- LoRA 只训练少量新增权重,所需 VRAM 远低于更新每个参数的全量微调。本页比较两种方法与 QLoRA 的显存估计,说明何时选择哪一种,并给出使用 Hugging Face PEFT 的微调示例代码。
+- 全量微调需要约 60–80 GB VRAM 的 7B 模型,用 LoRA 通常可在单张消费级 GPU 上完成微调
+- 各方法所需 VRAM:全量微调、LoRA 与 QLoRA
+- <strong>对于 7–8B 模型,Axolotl 文档估计全量微调约需 60–80 GB VRAM,LoRA 约需 16–24 GB,QLoRA 约需 10–14 GB。</strong>这些估计以较短的上下文(512–2,048 tokens)和 1–2 的微批量为前提;序列更长、批量更大时需要更多显存。
+- QLoRA 是在以 4 位方式加载的基础模型上应用 LoRA。[QLoRA 论文](https://arxiv.org/abs/2305.14314)报告在单张 48 GB GPU 上微调了 65B 模型。部分工具给出的最低要求更低,见我们的 [7B 微调硬件页面](/zh/prompt-bites/fine-tuning-7b-model-locally-hardware)。
+- 使用 Hugging Face PEFT 的 LoRA 微调示例
+- <strong>一次 LoRA 训练需要三样东西:示例对文件、LoRA 配置和训练器。</strong>下面的示例依据 [PEFT 的 LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora)和 [TRL SFTTrainer 文档](https://huggingface.co/docs/trl/main/en/sft_trainer)编写;请替换模型名称,并按所安装的库版本核对。
+- r 是新增矩阵的秩。秩越高学习能力越强,占用内存也越多;PEFT 默认值为 8。
+- lora_alpha 控制更新的缩放(标准 LoRA 中为 lora_alpha / r)。
+- target_modules 选择要适配的层;all-linear 适配除输出层以外的所有线性层。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 方法原始论文(英文)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4 位基础模型加 LoRA(英文)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 与全量微调的对照研究(英文)
+- [Axolotl:如何选择微调方法](https://docs.axolotl.ai/docs/choosing_method.html) — 各方法 VRAM 估计(英文)
+- [Hugging Face PEFT:LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 秩、alpha、目标层、合并(英文)
+- [Hugging Face TRL:SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 数据格式与训练(英文)
+- 具体数字取决于模型大小、上下文长度、批量大小和优化器。Axolotl 文档给出的估计是,LoRA 所需内存约为全量微调的二分之一到三分之一:7–8B 模型约 16–24 GB,而全量微调约 60–80 GB。节省来自只需为新增的小矩阵保存梯度和优化器状态。
+- 如果答案依赖会变化的文档或事实,应使用检索增强生成(RAG),因为无需重新训练即可更新文档。如果希望模型以特定语气或格式回答,或更稳定地完成某项任务,应使用 LoRA。两者也可以结合使用。
+- 当适配器与基础模型分开加载时可能会。把适配器合并进基础权重后,这一额外步骤就消失了,但之后无法再替换适配器。
+- LoRA: ejemplo de ajuste fino y comparación | Prompt Bites
+- LoRA frente a fine-tuning completo: LoRA necesita mucha menos VRAM. Con cifras de VRAM para cada método y un ejemplo de código con Hugging Face PEFT.
+- <strong>LoRA entrena pequeñas matrices añadidas a un modelo congelado y usa mucha menos VRAM que el fine-tuning completo, que cambia cada parámetro.</strong> El fine-tuning completo puede alcanzar una calidad ligeramente superior en conjuntos de datos grandes y bien curados, pero LoRA es la opción p
+- VRAM por método: completo, LoRA, QLoRA
+- Ejemplo de ajuste fino con LoRA
+- Un modelo de 7B que necesita unos 60–80 GB de VRAM para un fine-tuning completo a menudo puede ajustarse con LoRA en una sola GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA y QLoRA
+- <strong>Para un modelo de 7–8B, la documentación de Axolotl estima unos 60–80 GB de VRAM para el fine-tuning completo, 16–24 GB para LoRA y 10–14 GB para QLoRA.</strong> Las estimaciones suponen contextos cortos (512–2,048 tokens) y un micro batch de 1–2; secuencias más largas y lotes mayores requie
+- QLoRA es LoRA sobre un modelo base cargado en 4 bits. El [artículo de QLoRA](https://arxiv.org/abs/2305.14314) describe el ajuste de un modelo de 65B en una sola GPU de 48 GB. Algunas herramientas documentan mínimos más bajos, como recoge nuestra [página de hardware para 7B](/es/prompt-bites/fine-tu
+- Ejemplo de ajuste fino LoRA con Hugging Face PEFT
+- <strong>Un entrenamiento LoRA necesita tres cosas: un archivo de pares de ejemplo, una configuración LoRA y un entrenador.</strong> El esquema siguiente se basa en la [guía LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) y en la [documentación de SFTTrainer de TRL](http
+- r es el rango de las matrices añadidas. Un rango mayor da más capacidad y usa más memoria; el valor por defecto de PEFT es 8.
+- lora_alpha escala el cambio (por lora_alpha / r en LoRA estándar).
+- target_modules elige las capas que se adaptan; all-linear adapta todas las capas lineales salvo la de salida.
+- Prueba el adaptador con ejemplos que no estaban en el archivo de entrenamiento antes de fusionarlo.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artículo original del método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base en 4 bits con LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparación controlada con el fine-tuning completo
+- [Axolotl: cómo elegir el método](https://docs.axolotl.ai/docs/choosing_method.html) — estimaciones de VRAM por método (en inglés)
+- [Hugging Face PEFT: guía de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rango, alpha, módulos objetivo, fusión
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de datos y entrenamiento
+- La cifra exacta depende del tamaño del modelo, la longitud de contexto, el tamaño de lote y el optimizador. Según la documentación de Axolotl, LoRA necesita entre 2 y 3 veces menos memoria que el fine-tuning completo: para un modelo de 7–8B, unos 16–24 GB en lugar de 60–80 GB. El ahorro se debe a qu
+- ¿Debo usar ajuste fino con LoRA o RAG?
+- Usa recuperación (RAG) cuando las respuestas dependan de documentos o datos que cambian, porque los documentos se actualizan sin volver a entrenar. Usa LoRA cuando el modelo deba responder con un tono o formato concreto, o resolver una tarea con más fiabilidad. Se pueden combinar.
+- ¿Un adaptador LoRA ralentiza la inferencia?
+- Puede hacerlo mientras el adaptador se carga aparte del modelo base. Al fusionarlo en los pesos base desaparece ese paso, pero ya no se puede intercambiar.
+- LoRA: exemplo de ajuste fino e comparação | Prompt Bites
+- LoRA vs fine-tuning completo: o LoRA precisa de muito menos VRAM. Com números de VRAM para cada método e um exemplo de código com Hugging Face PEFT.
+- <strong>O LoRA treina pequenas matrizes adicionadas a um modelo congelado e usa muito menos VRAM que o fine-tuning completo, que altera cada parâmetro.</strong> O fine-tuning completo pode atingir uma qualidade ligeiramente superior em conjuntos de dados grandes e bem selecionados, mas o LoRA é a es
+- VRAM por método: completo, LoRA, QLoRA
+- Exemplo de ajuste fino com LoRA
+- Um modelo de 7B que precisa de cerca de 60–80 GB de VRAM para fine-tuning completo geralmente pode ser ajustado com LoRA em uma única GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA e QLoRA
+- <strong>Para um modelo de 7–8B, a documentação do Axolotl estima cerca de 60–80 GB de VRAM para o fine-tuning completo, 16–24 GB para o LoRA e 10–14 GB para o QLoRA.</strong> As estimativas supõem contextos curtos (512–2,048 tokens) e um micro batch de 1–2; sequências mais longas e lotes maiores exi
+- QLoRA é o LoRA sobre um modelo base carregado em 4 bits. O [artigo do QLoRA](https://arxiv.org/abs/2305.14314) relata o ajuste de um modelo de 65B em uma única GPU de 48 GB. Algumas ferramentas documentam mínimos mais baixos, como mostra nossa [página de hardware para 7B](/pt/prompt-bites/fine-tunin
+- Exemplo de ajuste fino LoRA com Hugging Face PEFT
+- <strong>Um treinamento LoRA precisa de três coisas: um arquivo de pares de exemplo, uma configuração LoRA e um treinador.</strong> O esboço abaixo segue o [guia de LoRA do PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) e a [documentação do SFTTrainer do TRL](https://huggingfac
+- r é o rank das matrizes adicionadas. Um rank maior dá mais capacidade e usa mais memória; o padrão do PEFT é 8.
+- lora_alpha define a escala da alteração (por lora_alpha / r no LoRA padrão).
+- target_modules escolhe as camadas adaptadas; all-linear adapta todas as camadas lineares, exceto a de saída.
+- Teste o adaptador com exemplos que não estavam no arquivo de treinamento antes de fundi-lo.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artigo original do método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base em 4 bits com LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparação controlada com o fine-tuning completo
+- [Axolotl: como escolher o método](https://docs.axolotl.ai/docs/choosing_method.html) — estimativas de VRAM por método (em inglês)
+- [Hugging Face PEFT: guia de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, módulos-alvo, fusão
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de dados e treinamento
+- O valor exato depende do tamanho do modelo, do comprimento de contexto, do tamanho do lote e do otimizador. Segundo a documentação do Axolotl, o LoRA precisa de 2 a 3 vezes menos memória que o fine-tuning completo: para um modelo de 7–8B, cerca de 16–24 GB em vez de 60–80 GB. A economia vem de guard
+- Devo usar ajuste fino com LoRA ou RAG?
+- Use recuperação (RAG) quando as respostas dependerem de documentos ou fatos que mudam, porque os documentos são atualizados sem novo treinamento. Use LoRA quando o modelo precisar responder em um tom ou formato específico ou cumprir uma tarefa com mais consistência. Os dois podem ser combinados.
+- Um adaptador LoRA deixa a inferência mais lenta?
+- Pode deixar enquanto o adaptador é carregado separadamente do modelo base. Fundi-lo aos pesos base elimina essa etapa, mas depois não dá mais para trocá-lo.
+- LoRA والضبط الدقيق الكامل مع مثال | Prompt Bites
+- LoRA مقابل الضبط الدقيق الكامل: يحتاج LoRA إلى ذاكرة VRAM أقل بكثير. مع أرقام VRAM لكل طريقة ومثال عملي باستخدام مكتبة Hugging Face PEFT.
+- <strong>يدرّب LoRA مصفوفات صغيرة مضافة فوق نموذج مجمّد، بذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل الذي يحدّث كل معامل.</strong> يمكن للضبط الدقيق الكامل أن يحقق جودة أعلى قليلًا على مجموعات بيانات كبيرة ومنسقة جيدًا، لكن LoRA هو الخيار العملي محليًا.
+- VRAM لكل طريقة: الكامل وLoRA وQLoRA
+- مثال على الضبط الدقيق باستخدام LoRA
+- تجمّد طريقة LoRA النموذج الأساسي وتدرّب أوزانًا صغيرة مضافة، مستخدمة ذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل
+- نموذج بحجم 7B يحتاج إلى نحو 60–80 جيجابايت من VRAM للضبط الدقيق الكامل يمكن غالبًا ضبطه بدقة باستخدام LoRA على وحدة معالجة رسومات استهلاكية واحدة
+- VRAM لكل طريقة: الضبط الدقيق الكامل وLoRA وQLoRA
+- <strong>بالنسبة إلى نموذج بحجم 7–8B تقدّر وثائق Axolotl أن الضبط الدقيق الكامل يحتاج إلى نحو 60–80 جيجابايت من VRAM، وLoRA إلى 16–24 جيجابايت، وQLoRA إلى 10–14 جيجابايت.</strong> تفترض هذه التقديرات سياقات قصيرة (512–2,048 رمزًا) وحجم دفعة مصغرة بين 1 و2؛ والتسلسلات الأطول والدفعات الأكبر تحتاج إلى 
+- QLoRA هو LoRA فوق نموذج أساسي محمَّل بصيغة 4 بت. وتذكر [ورقة QLoRA](https://arxiv.org/abs/2305.14314) ضبط نموذج بحجم 65B على وحدة معالجة رسومية واحدة بسعة 48 جيجابايت. وتوثّق بعض الأدوات حدودًا دنيا أقل، كما في [صفحة العتاد لضبط نماذج 7B](/ar/prompt-bites/fine-tuning-7b-model-locally-hardware).
+- مثال ضبط دقيق لورا (LoRA) باستخدام Hugging Face PEFT
+- <strong>تحتاج عملية تدريب LoRA إلى ثلاثة أشياء: ملف أزواج من الأمثلة، وإعداد LoRA، ومدرِّب.</strong> يتبع المخطط التالي [دليل LoRA في PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) و[وثائق SFTTrainer في TRL](https://huggingface.co/docs/trl/main/en/sft_trainer)؛ استبدل اسم النم
+- r هو رتبة المصفوفات المضافة. الرتبة الأعلى تمنح قدرة تعلّم أكبر وتستهلك ذاكرة أكثر، والقيمة الافتراضية في PEFT هي 8.
+- lora_alpha يضبط مقياس التعديل (بمقدار lora_alpha / r في LoRA القياسي).
+- target_modules يحدد الطبقات المراد تكييفها؛ والخيار all-linear يشمل كل الطبقات الخطية عدا طبقة الإخراج.
+- اختبر المحوّل على أمثلة لم تكن في ملف التدريب قبل دمجه.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — الورقة الأصلية للطريقة (بالإنجليزية)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — نموذج أساسي بصيغة 4 بت مع LoRA (بالإنجليزية)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — مقارنة محكومة مع الضبط الدقيق الكامل (بالإنجليزية)
+- [Axolotl: اختيار طريقة الضبط](https://docs.axolotl.ai/docs/choosing_method.html) — تقديرات VRAM لكل طريقة (بالإنجليزية)
+- [Hugging Face PEFT: دليل LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — الرتبة وalpha والطبقات المستهدفة والدمج (بالإنجليزية)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — صيغ البيانات والتدريب (بالإنجليزية)
+- يعتمد الرقم الدقيق على حجم النموذج وطول السياق وحجم الدفعة والمُحسِّن. وتشير وثائق Axolotl إلى أن LoRA يحتاج إلى ذاكرة أقل بنحو مرتين إلى ثلاث مرات من الضبط الدقيق الكامل: نحو 16–24 جيجابايت لنموذج 7–8B بدلًا من 60–80 جيجابايت. ويأتي التوفير من تتبع التدرجات وحالة المُحسِّن للمصفوفات الصغيرة المضافة
+- هل أستخدم الضبط الدقيق بـ LoRA أم RAG؟
+- استخدم الاسترجاع (RAG) عندما تعتمد الإجابات على مستندات أو حقائق تتغير، لأن المستندات تُحدَّث دون إعادة تدريب. واستخدم LoRA عندما تريد أن يجيب النموذج بنبرة أو تنسيق معين أو أن ينجز مهمة محددة بثبات أكبر. ويمكن الجمع بينهما.
+- هل يبطئ محوّل LoRA الاستدلال؟
+- قد يحدث ذلك ما دام المحوّل محمَّلًا بشكل منفصل عن النموذج الأساسي. ودمجه في الأوزان الأساسية يزيل هذه الخطوة، لكن لا يعود بالإمكان استبداله.
+- LoRA 파인튜닝 예제와 전체 파인튜닝 | Prompt Bites
+- LoRA와 전체 파인튜닝의 차이를 정리했습니다. 방식별 필요 VRAM(전체·LoRA·QLoRA)과 Hugging Face PEFT를 사용한 파인튜닝 예제 코드를 담았습니다.
+- <strong>LoRA는 원본 모델을 고정한 상태에서 소수의 추가된 저랭크 가중치 행렬만 학습하므로, 모델의 모든 파라미터를 업데이트하는 전체 파인튜닝보다 필요한 VRAM이 훨씬 적습니다.</strong> 대규모 정제 데이터셋에서는 전체 파인튜닝이 약간 더 나을 수 있지만, 로컬에서는 LoRA가 실용적입니다.
+- 방식별 VRAM: 전체, LoRA, QLoRA
+- 전체 파인튜닝에 약 60~80GB의 VRAM이 필요한 7B 모델도 LoRA를 사용하면 단일 소비자용 GPU에서 파인튜닝할 수 있는 경우가 많습니다
+- 방식별 필요 VRAM: 전체 파인튜닝, LoRA, QLoRA
+- <strong>7~8B 모델의 경우 Axolotl 문서는 전체 파인튜닝에 약 60~80GB, LoRA에 16~24GB, QLoRA에 10~14GB의 VRAM을 추정합니다.</strong> 이 추정치는 짧은 컨텍스트(512~2,048 토큰)와 마이크로 배치 크기 1~2를 가정하며, 시퀀스가 길고 배치가 클수록 더 많이 필요합니다.
+- QLoRA는 4비트로 불러온 기본 모델에 LoRA를 적용하는 방식입니다. [QLoRA 논문](https://arxiv.org/abs/2305.14314)은 48GB GPU 한 장으로 65B 모델을 파인튜닝했다고 보고합니다. 일부 도구는 더 낮은 최소값을 문서화하고 있습니다. [7B 파인튜닝 하드웨어 페이지](/ko/prompt-bites/fine-tuning-7b-model-locally-hardware)를 참고하십시오.
+- Hugging Face PEFT를 사용한 LoRA 파인튜닝 예제
+- <strong>LoRA 학습에는 예시 쌍 파일, LoRA 설정, 트레이너의 세 가지가 필요합니다.</strong> 아래 코드는 [PEFT의 LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora)와 [TRL SFTTrainer 문서](https://huggingface.co/docs/trl/main/en/sft_trainer)를 따른 예시입니다. 모델 이름을 바꾸고 설치한 라이브러리 버전에서 확인하십시오.
+- r은 추가 행렬의 랭크입니다. 랭크가 높을수록 학습 용량이 커지고 메모리를 더 사용합니다. PEFT 기본값은 8입니다.
+- lora_alpha는 변경의 크기를 조절합니다(표준 LoRA에서는 lora_alpha / r).
+- target_modules는 조정할 층을 선택합니다. all-linear는 출력층을 제외한 모든 선형 층을 조정합니다.
+- 병합하기 전에 학습 파일에 없던 예시로 어댑터를 시험하십시오.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 방법을 제안한 원 논문(영어)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4비트 기본 모델과 LoRA(영어)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 전체 파인튜닝과의 통제 비교(영어)
+- [Axolotl: 파인튜닝 방식 선택](https://docs.axolotl.ai/docs/choosing_method.html) — 방식별 VRAM 추정치(영어)
+- [Hugging Face PEFT: LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 랭크, alpha, 대상 층, 병합(영어)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 데이터 형식과 학습(영어)
+- 정확한 수치는 모델 크기, 컨텍스트 길이, 배치 크기, 옵티마이저에 따라 다릅니다. Axolotl 문서에 따르면 LoRA는 전체 파인튜닝보다 메모리가 약 2~3배 적게 필요하며, 7~8B 모델 기준으로 60~80GB 대신 약 16~24GB입니다. 그레이디언트와 옵티마이저 상태를 추가된 작은 행렬에 대해서만 유지하기 때문입니다.
+- LoRA 파인튜닝과 RAG 중 무엇을 사용해야 합니까?
+- 답이 계속 바뀌는 문서나 사실에 의존한다면 재학습 없이 문서를 갱신할 수 있는 검색 증강 생성(RAG)이 적합합니다. 특정 어조나 형식으로 답하게 하거나 한 가지 작업을 더 안정적으로 처리하게 하려면 LoRA가 적합합니다. 두 방식은 함께 쓸 수 있습니다.
+- LoRA 어댑터를 사용하면 추론이 느려집니까?
+- 어댑터를 기본 모델과 따로 불러온 상태에서는 느려질 수 있습니다. 기본 가중치에 병합하면 이 추가 단계가 없어지지만, 이후에는 어댑터를 교체할 수 없습니다.
+
+## 2026-12-19 (vs origin/main)
+- LoRA vs Full Fine-Tuning: VRAM and Example | Prompt Bites
+- LoRA vs full fine-tuning: LoRA trains small added weights and needs far less VRAM. With VRAM figures per method and a Hugging Face PEFT example.
+- <strong>LoRA trains small added low-rank matrices on a frozen model, needing far less VRAM than full fine-tuning, which updates every parameter.</strong> Full fine-tuning can reach slightly higher quality on large, well-curated datasets, but LoRA is the practical default for most local setups.
+- VRAM by Method: Full, LoRA, QLoRA
+- A 7B model that needs about 60–80 GB of VRAM for full fine-tuning can often be LoRA fine-tuned on a single consumer GPU
+- VRAM by Method: Full Fine-Tuning, LoRA and QLoRA
+- <strong>For a 7–8B model, the Axolotl documentation estimates about 60–80 GB of VRAM for full fine-tuning, 16–24 GB for LoRA and 10–14 GB for QLoRA.</strong> The estimates assume short contexts (512–2,048 tokens) and a micro batch size of 1–2; longer sequences and larger batches need more.
+- QLoRA is LoRA on a base model loaded in 4-bit form. The [QLoRA paper](https://arxiv.org/abs/2305.14314) reports fine-tuning a 65B model on one GPU with 48 GB of memory. Some tools document lower minimums than these estimates, as listed on our [7B fine-tuning hardware page](/prompt-bites/fine-tuning-
+- LoRA Fine-Tuning Example with Hugging Face PEFT
+- <strong>A LoRA run needs three things: a file of example pairs, a LoRA configuration and a trainer.</strong> The sketch below follows the [PEFT LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) and the [TRL SFTTrainer documentation](https://huggingface.co/docs/trl/main/en/s
+- r is the rank of the added matrices. A higher rank gives more learning capacity and uses more memory; the PEFT default is 8.
+- lora_alpha scales the update (by lora_alpha / r in standard LoRA).
+- target_modules chooses the layers to adapt; all-linear adapts every linear layer except the output layer.
+- Test the adapter on examples that were not in the training file before you merge it.
+- A controlled study of LoRA and full fine-tuning on code and math tasks (Biderman et al., published in TMLR) found that standard low-rank LoRA settings substantially underperform full fine-tuning when a task requires learning a large amount of new knowledge, while LoRA preserves more of the base mode
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — the original method paper
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-bit base model with LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — controlled comparison with full fine-tuning
+- [Axolotl: choosing a fine-tuning method](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM estimates per method
+- [Hugging Face PEFT: LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, target modules, merging
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — dataset formats and training
+- The exact figure depends on model size, context length, batch size and optimizer. The Axolotl documentation estimates that for a 7–8B model LoRA needs about 16–24 GB instead of 60–80 GB. The saving comes from tracking gradients and optimizer state only for the small added matrices.
+- Should I use LoRA fine-tuning or RAG?
+- Use retrieval (RAG) when answers depend on documents or facts that change, because the documents can be updated without retraining. Use LoRA when the model should answer in a certain tone or format, or handle one task more reliably. The two can be combined.
+- Does a LoRA adapter slow down inference?
+- It can while the adapter is loaded separately from the base model. Merging the adapter into the base weights removes that extra step, at the price of no longer swapping it out.
+- LoRA Fine-Tuning: Beispiel und Vergleich | Prompt Bites
+- LoRA vs. vollständiges Fine-Tuning: LoRA braucht deutlich weniger VRAM. Mit VRAM-Werten je Methode und einem Beispiel mit Hugging Face PEFT.
+- <strong>LoRA trainiert kleine Zusatzmatrizen auf einem eingefrorenen Modell und braucht viel weniger VRAM als vollständiges Fine-Tuning, das jeden Parameter ändert.</strong> Vollständiges Fine-Tuning kann bei großen, sorgfältig kuratierten Datensätzen eine etwas höhere Qualität erreichen, aber LoRA 
+- VRAM je Methode: Voll, LoRA, QLoRA
+- Beispiel für LoRA-Fine-Tuning
+- Ein 7B-Modell, das für vollständiges Fine-Tuning etwa 60–80 GB VRAM benötigt, lässt sich mit LoRA oft auf einer einzelnen Consumer-GPU feinabstimmen
+- VRAM je Methode: vollständiges Fine-Tuning, LoRA und QLoRA
+- <strong>Für ein 7–8B-Modell schätzt die Axolotl-Dokumentation etwa 60–80 GB VRAM für vollständiges Fine-Tuning, 16–24 GB für LoRA und 10–14 GB für QLoRA.</strong> Die Schätzungen gelten für kurze Kontexte (512–2.048 Tokens) und eine Micro-Batch-Größe von 1–2; längere Sequenzen und größere Batches br
+- QLoRA ist LoRA auf einem in 4 Bit geladenen Basismodell. Das [QLoRA-Paper](https://arxiv.org/abs/2305.14314) berichtet vom Fine-Tuning eines 65B-Modells auf einer einzelnen GPU mit 48 GB. Manche Werkzeuge nennen niedrigere Mindestwerte, siehe unsere [Hardware-Seite zum 7B-Fine-Tuning](/de/prompt-bit
+- Vollständiges Fine-Tuning
+- LoRA-Feinabstimmungsbeispiel mit Hugging Face PEFT
+- <strong>Ein LoRA-Lauf braucht drei Dinge: eine Datei mit Beispielpaaren, eine LoRA-Konfiguration und einen Trainer.</strong> Die Skizze folgt der [PEFT-Anleitung zu LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) und der [Dokumentation zum TRL-SFTTrainer](https://huggingface.co
+- r ist der Rang der Zusatzmatrizen. Ein höherer Rang bietet mehr Lernkapazität und braucht mehr Speicher; der PEFT-Standardwert ist 8.
+- lora_alpha skaliert die Änderung (bei Standard-LoRA mit lora_alpha / r).
+- target_modules wählt die angepassten Schichten; all-linear passt alle linearen Schichten außer der Ausgabeschicht an.
+- Testen Sie den Adapter vor dem Zusammenführen mit Beispielen, die nicht in der Trainingsdatei standen.
+- Eine kontrollierte Studie zu LoRA und vollständigem Fine-Tuning bei Code- und Mathematikaufgaben (Biderman et al., veröffentlicht in TMLR) ergab, dass Standard-LoRA-Einstellungen mit niedrigem Rang deutlich schlechter abschneiden als vollständiges Fine-Tuning, wenn eine Aufgabe viel neues Wissen erf
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — das Originalpaper zur Methode
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4-Bit-Basismodell mit LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — kontrollierter Vergleich mit vollständigem Fine-Tuning
+- [Axolotl: Wahl der Fine-Tuning-Methode](https://docs.axolotl.ai/docs/choosing_method.html) — VRAM-Schätzungen je Methode (Englisch)
+- [Hugging Face PEFT: LoRA-Anleitung](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — Rang, Alpha, Zielmodule, Zusammenführen
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — Datenformate und Training
+- Die genaue Zahl hängt von Modellgröße, Kontextlänge, Batchgröße und Optimizer ab. Laut Schätzung der Axolotl-Dokumentation braucht LoRA für ein 7–8B-Modell etwa 16–24 GB statt 60–80 GB. Die Ersparnis entsteht, weil Gradienten und Optimizer-Zustand nur für die kleinen Zusatzmatrizen geführt werden.
+- LoRA-Fine-Tuning oder RAG: Was sollte ich nutzen?
+- Nutzen Sie Retrieval (RAG), wenn Antworten von Dokumenten oder Fakten abhängen, die sich ändern, denn die Dokumente lassen sich ohne neues Training aktualisieren. Nutzen Sie LoRA, wenn das Modell in einem bestimmten Ton oder Format antworten oder eine Aufgabe zuverlässiger lösen soll. Beides lässt s
+- Verlangsamt ein LoRA-Adapter die Inferenz?
+- Das kann passieren, solange der Adapter getrennt vom Basismodell geladen ist. Wird er in die Basisgewichte eingerechnet, entfällt dieser Zusatzschritt, allerdings lässt er sich dann nicht mehr austauschen.
+- LoRA : exemple de fine-tuning et comparatif | Prompt Bites
+- LoRA ou fine-tuning complet : LoRA demande beaucoup moins de VRAM. Avec les besoins en VRAM de chaque méthode et un exemple Hugging Face PEFT.
+- <strong>LoRA entraîne de petites matrices ajoutées à un modèle gelé, avec bien moins de VRAM que le fine-tuning complet, qui modifie chaque paramètre.</strong> Le fine-tuning complet peut atteindre une qualité légèrement supérieure sur de grands jeux de données bien curés, mais LoRA reste le choix p
+- VRAM par méthode : complet, LoRA, QLoRA
+- Exemple de fine-tuning LoRA
+- Un modèle 7B nécessitant environ 60 à 80 Go de VRAM pour un fine-tuning complet peut souvent être ajusté avec LoRA sur un seul GPU grand public
+- VRAM par méthode : fine-tuning complet, LoRA et QLoRA
+- <strong>Pour un modèle 7–8B, la documentation d\'Axolotl estime environ 60 à 80 Go de VRAM pour un fine-tuning complet, 16 à 24 Go pour LoRA et 10 à 14 Go pour QLoRA.</strong> Ces estimations supposent des contextes courts (512 à 2 048 tokens) et un micro-batch de 1 à 2 ; des séquences plus longues 
+- QLoRA applique LoRA à un modèle de base chargé en 4 bits. L\'[article QLoRA](https://arxiv.org/abs/2305.14314) rapporte le fine-tuning d\'un modèle 65B sur un seul GPU de 48 Go. Certains outils documentent des minimums plus bas, voir notre [page sur le matériel pour un 7B](/fr/prompt-bites/fine-tuni
+- Exemple de fine-tuning LoRA avec Hugging Face PEFT
+- <strong>Un entraînement LoRA demande trois éléments : un fichier de paires d\'exemples, une configuration LoRA et un trainer.</strong> L\'ébauche ci-dessous suit le [guide LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) et la [documentation du SFTTrainer de TRL](https:/
+- r est le rang des matrices ajoutées. Un rang plus élevé offre plus de capacité et consomme plus de mémoire ; la valeur par défaut de PEFT est 8.
+- lora_alpha met à l\'échelle la modification (par lora_alpha / r en LoRA standard).
+- target_modules choisit les couches à adapter ; all-linear adapte toutes les couches linéaires sauf la couche de sortie.
+- Testez l\'adaptateur sur des exemples absents du fichier d\'entraînement avant de le fusionner.
+- Une étude contrôlée de LoRA et du fine-tuning complet sur des tâches de code et de mathématiques (Biderman et al., publiée dans TMLR) a montré que les réglages LoRA standard à faible rang sont nettement moins performants que le fine-tuning complet lorsqu\'une tâche exige d\'apprendre beaucoup de con
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — l\'article d\'origine
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modèle de base en 4 bits avec LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparaison contrôlée avec le fine-tuning complet
+- [Axolotl : choisir une méthode de fine-tuning](https://docs.axolotl.ai/docs/choosing_method.html) — estimations de VRAM par méthode (en anglais)
+- [Hugging Face PEFT : guide LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rang, alpha, modules ciblés, fusion
+- [Hugging Face TRL : SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formats de données et entraînement
+- Le chiffre exact dépend de la taille du modèle, de la longueur de contexte, de la taille de batch et de l\'optimiseur. La documentation d\'Axolotl estime que, pour un modèle 7–8B, LoRA demande environ 16 à 24 Go au lieu de 60 à 80 Go. L\'économie vient du fait que les gradients et l\'état de l\'opti
+- Faut-il choisir le fine-tuning LoRA ou le RAG ?
+- Choisissez la recherche documentaire (RAG) si les réponses dépendent de documents ou de faits qui changent, car les documents se mettent à jour sans réentraînement. Choisissez LoRA si le modèle doit adopter un ton ou un format, ou réussir une tâche plus régulièrement. Les deux peuvent se combiner.
+- Un adaptateur LoRA ralentit-il l\'inférence ?
+- C\'est possible tant que l\'adaptateur est chargé séparément du modèle de base. Le fusionner dans les poids supprime cette étape, mais on ne peut alors plus le remplacer.
+- LoRAファインチューニング実装例 | Prompt Bites
+- LoRAとフルファインチューニングの違いを解説。必要VRAMの目安（全体更新・LoRA・QLoRA）と、Hugging Face PEFTを使った実装例を掲載しています。
+- 完全なFine-Tuningに約60〜80GBのVRAMが必要な7Bモデルでも、LoRAなら単一のコンシューマー向けGPUでファインチューニングできることが多いです
+- 手法別の必要VRAM：フルファインチューニング・LoRA・QLoRA
+- <strong>7〜8Bモデルの場合、Axolotlのドキュメントでは、フルファインチューニングに約60〜80GB、LoRAに16〜24GB、QLoRAに10〜14GBのVRAMが目安とされています。</strong>この目安は短いコンテキスト（512〜2,048トークン）とマイクロバッチサイズ1〜2が前提で、系列が長くバッチが大きいほど多く必要になります。
+- QLoRAは、4ビットで読み込んだベースモデルにLoRAを適用する手法です。[QLoRAの論文](https://arxiv.org/abs/2305.14314)は、65Bモデルを48GBのGPU1枚でファインチューニングしたと報告しています。ツールによってはより低い最小値を示しています（[7Bファインチューニングのハードウェアのページ](/ja/prompt-bites/fine-tuning-7b-model-locally-hardware)を参照）。
+- Hugging Face PEFTによるLoRAファインチューニングの実装例
+- <strong>LoRAの学習に必要なのは、入力と出力の例をまとめたファイル、LoRAの設定、トレーナーの3つです。</strong>次のコードは[PEFTのLoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora)と[TRLのSFTTrainerのドキュメント](https://huggingface.co/docs/trl/main/en/sft_trainer)に沿った例です。モデル名を置き換え、インストールしたライブラリのバージョンで動作を確認してください。
+- rは追加する行列のランクです。大きくすると表現力が増えますが、メモリも多く使います。PEFTの既定値は8です。
+- lora_alphaは変更量のスケールを決めます（標準のLoRAではlora_alpha / r）。
+- target_modulesは適応させる層を選びます。all-linearは出力層を除くすべての線形層が対象です。
+- マージする前に、学習ファイルに含まれていない例でアダプターを試してください。
+- コードと数学のタスクでLoRAとフルファインチューニングを比較した統制研究(Biderman氏ら、TMLR掲載)では、タスクが大量の新しい知識の習得を必要とする場合、標準的な低ランクのLoRA設定はフルファインチューニングを大きく下回る一方、無関係なタスクではベースモデル本来の能力をより多く保持することが示されました。著者らは、考えられる説明の一つとしてランクを挙げています。フルファインチューニングは、一般的なLoRA設定の10〜100倍高いランクで重みを更新します。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 手法の原論文（英語）
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4ビットのベースモデルとLoRA（英語）
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — フルファインチューニングとの比較研究（英語）
+- [Axolotl：手法の選び方](https://docs.axolotl.ai/docs/choosing_method.html) — 手法別のVRAM目安（英語）
+- [Hugging Face PEFT：LoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — ランク、alpha、対象層、マージ（英語）
+- [Hugging Face TRL：SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — データ形式と学習（英語）
+- 正確な数値はモデルサイズ、コンテキスト長、バッチサイズ、オプティマイザーによって異なります。Axolotlのドキュメントの目安では、7〜8BモデルのLoRAに必要なメモリは、60〜80GBではなく約16〜24GBです。勾配とオプティマイザー状態を追加した小さな行列の分だけ保持するためです。
+- LoRAのファインチューニングとRAGはどちらを使うべきですか?
+- 回答が変化する文書や事実に依存する場合は、再学習せずに文書を更新できる検索拡張生成（RAG）が向いています。口調や出力形式をそろえたい場合や、特定のタスクを安定させたい場合はLoRAが向いています。両方を組み合わせることもできます。
+- アダプターをベースモデルと別に読み込んでいる間は遅くなることがあります。ベースの重みにマージするとこの追加処理はなくなりますが、アダプターの入れ替えはできなくなります。
+- LoRA 与全量微调:显存与示例 | Prompt Bites
+- LoRA 只训练少量新增权重,所需 VRAM 远低于更新每个参数的全量微调。本页比较两种方法与 QLoRA 的显存估计,说明何时选择哪一种,并给出使用 Hugging Face PEFT 的微调示例代码。
+- 全量微调需要约 60–80 GB VRAM 的 7B 模型,用 LoRA 通常可在单张消费级 GPU 上完成微调
+- 各方法所需 VRAM:全量微调、LoRA 与 QLoRA
+- <strong>对于 7–8B 模型,Axolotl 文档估计全量微调约需 60–80 GB VRAM,LoRA 约需 16–24 GB,QLoRA 约需 10–14 GB。</strong>这些估计以较短的上下文(512–2,048 tokens)和 1–2 的微批量为前提;序列更长、批量更大时需要更多显存。
+- QLoRA 是在以 4 位方式加载的基础模型上应用 LoRA。[QLoRA 论文](https://arxiv.org/abs/2305.14314)报告在单张 48 GB GPU 上微调了 65B 模型。部分工具给出的最低要求更低,见我们的 [7B 微调硬件页面](/zh/prompt-bites/fine-tuning-7b-model-locally-hardware)。
+- 使用 Hugging Face PEFT 的 LoRA 微调示例
+- <strong>一次 LoRA 训练需要三样东西:示例对文件、LoRA 配置和训练器。</strong>下面的示例依据 [PEFT 的 LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora)和 [TRL SFTTrainer 文档](https://huggingface.co/docs/trl/main/en/sft_trainer)编写;请替换模型名称,并按所安装的库版本核对。
+- r 是新增矩阵的秩。秩越高学习能力越强,占用内存也越多;PEFT 默认值为 8。
+- lora_alpha 控制更新的缩放(标准 LoRA 中为 lora_alpha / r)。
+- target_modules 选择要适配的层;all-linear 适配除输出层以外的所有线性层。
+- 一项针对代码和数学任务、对比LoRA与全量微调的对照研究(Biderman等人,发表于TMLR)发现:当任务需要学习大量新知识时,标准的低秩LoRA设置明显不如全量微调;而在无关任务上,LoRA能更好地保留基础模型的原有能力。作者认为秩是一种可能的解释:全量微调更新权重时的秩比典型LoRA配置高10到100倍。
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 方法原始论文(英文)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4 位基础模型加 LoRA(英文)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 与全量微调的对照研究(英文)
+- [Axolotl:如何选择微调方法](https://docs.axolotl.ai/docs/choosing_method.html) — 各方法 VRAM 估计(英文)
+- [Hugging Face PEFT:LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 秩、alpha、目标层、合并(英文)
+- [Hugging Face TRL:SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 数据格式与训练(英文)
+- 具体数字取决于模型大小、上下文长度、批量大小和优化器。Axolotl 文档估计,对 7–8B 模型,LoRA 约需 16–24 GB,而不是 60–80 GB。节省来自只需为新增的小矩阵保存梯度和优化器状态。
+- 如果答案依赖会变化的文档或事实,应使用检索增强生成(RAG),因为无需重新训练即可更新文档。如果希望模型以特定语气或格式回答,或更稳定地完成某项任务,应使用 LoRA。两者也可以结合使用。
+- 当适配器与基础模型分开加载时可能会。把适配器合并进基础权重后,这一额外步骤就消失了,但之后无法再替换适配器。
+- LoRA: ejemplo de ajuste fino y comparación | Prompt Bites
+- LoRA frente a fine-tuning completo: LoRA necesita mucha menos VRAM. Con cifras de VRAM para cada método y un ejemplo de código con Hugging Face PEFT.
+- <strong>LoRA entrena pequeñas matrices añadidas a un modelo congelado y usa mucha menos VRAM que el fine-tuning completo, que cambia cada parámetro.</strong> El fine-tuning completo puede alcanzar una calidad ligeramente superior en conjuntos de datos grandes y bien curados, pero LoRA es la opción p
+- VRAM por método: completo, LoRA, QLoRA
+- Ejemplo de ajuste fino con LoRA
+- Un modelo de 7B que necesita unos 60–80 GB de VRAM para un fine-tuning completo a menudo puede ajustarse con LoRA en una sola GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA y QLoRA
+- <strong>Para un modelo de 7–8B, la documentación de Axolotl estima unos 60–80 GB de VRAM para el fine-tuning completo, 16–24 GB para LoRA y 10–14 GB para QLoRA.</strong> Las estimaciones suponen contextos cortos (512–2,048 tokens) y un micro batch de 1–2; secuencias más largas y lotes mayores requie
+- QLoRA es LoRA sobre un modelo base cargado en 4 bits. El [artículo de QLoRA](https://arxiv.org/abs/2305.14314) describe el ajuste de un modelo de 65B en una sola GPU de 48 GB. Algunas herramientas documentan mínimos más bajos, como recoge nuestra [página de hardware para 7B](/es/prompt-bites/fine-tu
+- Ejemplo de ajuste fino LoRA con Hugging Face PEFT
+- <strong>Un entrenamiento LoRA necesita tres cosas: un archivo de pares de ejemplo, una configuración LoRA y un entrenador.</strong> El esquema siguiente se basa en la [guía LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) y en la [documentación de SFTTrainer de TRL](http
+- r es el rango de las matrices añadidas. Un rango mayor da más capacidad y usa más memoria; el valor por defecto de PEFT es 8.
+- lora_alpha escala el cambio (por lora_alpha / r en LoRA estándar).
+- target_modules elige las capas que se adaptan; all-linear adapta todas las capas lineales salvo la de salida.
+- Prueba el adaptador con ejemplos que no estaban en el archivo de entrenamiento antes de fusionarlo.
+- Un estudio controlado de LoRA y el fine-tuning completo en tareas de código y matemáticas (Biderman et al., publicado en TMLR) concluyó que los ajustes estándar de LoRA de rango bajo rinden bastante peor que el fine-tuning completo cuando la tarea exige aprender mucho conocimiento nuevo, mientras qu
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artículo original del método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base en 4 bits con LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparación controlada con el fine-tuning completo
+- [Axolotl: cómo elegir el método](https://docs.axolotl.ai/docs/choosing_method.html) — estimaciones de VRAM por método (en inglés)
+- [Hugging Face PEFT: guía de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rango, alpha, módulos objetivo, fusión
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de datos y entrenamiento
+- La cifra exacta depende del tamaño del modelo, la longitud de contexto, el tamaño de lote y el optimizador. La documentación de Axolotl estima que, para un modelo de 7–8B, LoRA necesita unos 16–24 GB en lugar de 60–80 GB. El ahorro se debe a que los gradientes y el estado del optimizador solo se gua
+- ¿Debo usar ajuste fino con LoRA o RAG?
+- Usa recuperación (RAG) cuando las respuestas dependan de documentos o datos que cambian, porque los documentos se actualizan sin volver a entrenar. Usa LoRA cuando el modelo deba responder con un tono o formato concreto, o resolver una tarea con más fiabilidad. Se pueden combinar.
+- ¿Un adaptador LoRA ralentiza la inferencia?
+- Puede hacerlo mientras el adaptador se carga aparte del modelo base. Al fusionarlo en los pesos base desaparece ese paso, pero ya no se puede intercambiar.
+- LoRA: exemplo de ajuste fino e comparação | Prompt Bites
+- LoRA vs fine-tuning completo: o LoRA precisa de muito menos VRAM. Com números de VRAM para cada método e um exemplo de código com Hugging Face PEFT.
+- <strong>O LoRA treina pequenas matrizes adicionadas a um modelo congelado e usa muito menos VRAM que o fine-tuning completo, que altera cada parâmetro.</strong> O fine-tuning completo pode atingir uma qualidade ligeiramente superior em conjuntos de dados grandes e bem selecionados, mas o LoRA é a es
+- VRAM por método: completo, LoRA, QLoRA
+- Exemplo de ajuste fino com LoRA
+- Um modelo de 7B que precisa de cerca de 60–80 GB de VRAM para fine-tuning completo geralmente pode ser ajustado com LoRA em uma única GPU de consumo
+- VRAM por método: fine-tuning completo, LoRA e QLoRA
+- <strong>Para um modelo de 7–8B, a documentação do Axolotl estima cerca de 60–80 GB de VRAM para o fine-tuning completo, 16–24 GB para o LoRA e 10–14 GB para o QLoRA.</strong> As estimativas supõem contextos curtos (512–2,048 tokens) e um micro batch de 1–2; sequências mais longas e lotes maiores exi
+- QLoRA é o LoRA sobre um modelo base carregado em 4 bits. O [artigo do QLoRA](https://arxiv.org/abs/2305.14314) relata o ajuste de um modelo de 65B em uma única GPU de 48 GB. Algumas ferramentas documentam mínimos mais baixos, como mostra nossa [página de hardware para 7B](/pt/prompt-bites/fine-tunin
+- Exemplo de ajuste fino LoRA com Hugging Face PEFT
+- <strong>Um treinamento LoRA precisa de três coisas: um arquivo de pares de exemplo, uma configuração LoRA e um treinador.</strong> O esboço abaixo segue o [guia de LoRA do PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) e a [documentação do SFTTrainer do TRL](https://huggingfac
+- r é o rank das matrizes adicionadas. Um rank maior dá mais capacidade e usa mais memória; o padrão do PEFT é 8.
+- lora_alpha define a escala da alteração (por lora_alpha / r no LoRA padrão).
+- target_modules escolhe as camadas adaptadas; all-linear adapta todas as camadas lineares, exceto a de saída.
+- Teste o adaptador com exemplos que não estavam no arquivo de treinamento antes de fundi-lo.
+- Um estudo controlado de LoRA e fine-tuning completo em tarefas de código e matemática (Biderman et al., publicado na TMLR) concluiu que as configurações padrão de LoRA de baixo rank têm desempenho bem inferior ao do fine-tuning completo quando a tarefa exige aprender muito conhecimento novo, enquant
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — artigo original do método
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — modelo base em 4 bits com LoRA
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — comparação controlada com o fine-tuning completo
+- [Axolotl: como escolher o método](https://docs.axolotl.ai/docs/choosing_method.html) — estimativas de VRAM por método (em inglês)
+- [Hugging Face PEFT: guia de LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — rank, alpha, módulos-alvo, fusão
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — formatos de dados e treinamento
+- O valor exato depende do tamanho do modelo, do comprimento de contexto, do tamanho do lote e do otimizador. A documentação do Axolotl estima que, para um modelo de 7–8B, o LoRA precisa de cerca de 16–24 GB em vez de 60–80 GB. A economia vem de guardar gradientes e estado do otimizador só para as peq
+- Devo usar ajuste fino com LoRA ou RAG?
+- Use recuperação (RAG) quando as respostas dependerem de documentos ou fatos que mudam, porque os documentos são atualizados sem novo treinamento. Use LoRA quando o modelo precisar responder em um tom ou formato específico ou cumprir uma tarefa com mais consistência. Os dois podem ser combinados.
+- Um adaptador LoRA deixa a inferência mais lenta?
+- Pode deixar enquanto o adaptador é carregado separadamente do modelo base. Fundi-lo aos pesos base elimina essa etapa, mas depois não dá mais para trocá-lo.
+- LoRA والضبط الدقيق الكامل مع مثال | Prompt Bites
+- LoRA مقابل الضبط الدقيق الكامل: يحتاج LoRA إلى ذاكرة VRAM أقل بكثير. مع أرقام VRAM لكل طريقة ومثال عملي باستخدام مكتبة Hugging Face PEFT.
+- <strong>يدرّب LoRA مصفوفات صغيرة مضافة فوق نموذج مجمّد، بذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل الذي يحدّث كل معامل.</strong> يمكن للضبط الدقيق الكامل أن يحقق جودة أعلى قليلًا على مجموعات بيانات كبيرة ومنسقة جيدًا، لكن LoRA هو الخيار العملي محليًا.
+- VRAM لكل طريقة: الكامل وLoRA وQLoRA
+- مثال على الضبط الدقيق باستخدام LoRA
+- تجمّد طريقة LoRA النموذج الأساسي وتدرّب أوزانًا صغيرة مضافة، مستخدمة ذاكرة VRAM أقل بكثير من الضبط الدقيق الكامل
+- نموذج بحجم 7B يحتاج إلى نحو 60–80 جيجابايت من VRAM للضبط الدقيق الكامل يمكن غالبًا ضبطه بدقة باستخدام LoRA على وحدة معالجة رسومات استهلاكية واحدة
+- VRAM لكل طريقة: الضبط الدقيق الكامل وLoRA وQLoRA
+- <strong>بالنسبة إلى نموذج بحجم 7–8B تقدّر وثائق Axolotl أن الضبط الدقيق الكامل يحتاج إلى نحو 60–80 جيجابايت من VRAM، وLoRA إلى 16–24 جيجابايت، وQLoRA إلى 10–14 جيجابايت.</strong> تفترض هذه التقديرات سياقات قصيرة (512–2,048 رمزًا) وحجم دفعة مصغرة بين 1 و2؛ والتسلسلات الأطول والدفعات الأكبر تحتاج إلى 
+- QLoRA هو LoRA فوق نموذج أساسي محمَّل بصيغة 4 بت. وتذكر [ورقة QLoRA](https://arxiv.org/abs/2305.14314) ضبط نموذج بحجم 65B على وحدة معالجة رسومية واحدة بسعة 48 جيجابايت. وتوثّق بعض الأدوات حدودًا دنيا أقل، كما في [صفحة العتاد لضبط نماذج 7B](/ar/prompt-bites/fine-tuning-7b-model-locally-hardware).
+- مثال ضبط دقيق لورا (LoRA) باستخدام Hugging Face PEFT
+- <strong>تحتاج عملية تدريب LoRA إلى ثلاثة أشياء: ملف أزواج من الأمثلة، وإعداد LoRA، ومدرِّب.</strong> يتبع المخطط التالي [دليل LoRA في PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) و[وثائق SFTTrainer في TRL](https://huggingface.co/docs/trl/main/en/sft_trainer)؛ استبدل اسم النم
+- r هو رتبة المصفوفات المضافة. الرتبة الأعلى تمنح قدرة تعلّم أكبر وتستهلك ذاكرة أكثر، والقيمة الافتراضية في PEFT هي 8.
+- lora_alpha يضبط مقياس التعديل (بمقدار lora_alpha / r في LoRA القياسي).
+- target_modules يحدد الطبقات المراد تكييفها؛ والخيار all-linear يشمل كل الطبقات الخطية عدا طبقة الإخراج.
+- اختبر المحوّل على أمثلة لم تكن في ملف التدريب قبل دمجه.
+- وجدت دراسة محكومة قارنت بين LoRA والضبط الدقيق الكامل في مهام البرمجة والرياضيات (Biderman وآخرون، منشورة في TMLR) أن إعدادات LoRA القياسية منخفضة الرتبة تؤدي أسوأ بكثير من الضبط الدقيق الكامل عندما تتطلب المهمة تعلم قدر كبير من المعرفة الجديدة، بينما يحافظ LoRA على قدر أكبر من قدرات النموذج الأساسي
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — الورقة الأصلية للطريقة (بالإنجليزية)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — نموذج أساسي بصيغة 4 بت مع LoRA (بالإنجليزية)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — مقارنة محكومة مع الضبط الدقيق الكامل (بالإنجليزية)
+- [Axolotl: اختيار طريقة الضبط](https://docs.axolotl.ai/docs/choosing_method.html) — تقديرات VRAM لكل طريقة (بالإنجليزية)
+- [Hugging Face PEFT: دليل LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — الرتبة وalpha والطبقات المستهدفة والدمج (بالإنجليزية)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — صيغ البيانات والتدريب (بالإنجليزية)
+- يعتمد الرقم الدقيق على حجم النموذج وطول السياق وحجم الدفعة والمُحسِّن. وتقدّر وثائق Axolotl أن LoRA يحتاج لنموذج 7–8B إلى نحو 16–24 جيجابايت بدلًا من 60–80 جيجابايت. ويأتي التوفير من تتبع التدرجات وحالة المُحسِّن للمصفوفات الصغيرة المضافة فقط.
+- هل أستخدم الضبط الدقيق بـ LoRA أم RAG؟
+- استخدم الاسترجاع (RAG) عندما تعتمد الإجابات على مستندات أو حقائق تتغير، لأن المستندات تُحدَّث دون إعادة تدريب. واستخدم LoRA عندما تريد أن يجيب النموذج بنبرة أو تنسيق معين أو أن ينجز مهمة محددة بثبات أكبر. ويمكن الجمع بينهما.
+- هل يبطئ محوّل LoRA الاستدلال؟
+- قد يحدث ذلك ما دام المحوّل محمَّلًا بشكل منفصل عن النموذج الأساسي. ودمجه في الأوزان الأساسية يزيل هذه الخطوة، لكن لا يعود بالإمكان استبداله.
+- LoRA 파인튜닝 예제와 전체 파인튜닝 | Prompt Bites
+- LoRA와 전체 파인튜닝의 차이를 정리했습니다. 방식별 필요 VRAM(전체·LoRA·QLoRA)과 Hugging Face PEFT를 사용한 파인튜닝 예제 코드를 담았습니다.
+- <strong>LoRA는 원본 모델을 고정한 상태에서 소수의 추가된 저랭크 가중치 행렬만 학습하므로, 모델의 모든 파라미터를 업데이트하는 전체 파인튜닝보다 필요한 VRAM이 훨씬 적습니다.</strong> 대규모 정제 데이터셋에서는 전체 파인튜닝이 약간 더 나을 수 있지만, 로컬에서는 LoRA가 실용적입니다.
+- 방식별 VRAM: 전체, LoRA, QLoRA
+- 전체 파인튜닝에 약 60~80GB의 VRAM이 필요한 7B 모델도 LoRA를 사용하면 단일 소비자용 GPU에서 파인튜닝할 수 있는 경우가 많습니다
+- 방식별 필요 VRAM: 전체 파인튜닝, LoRA, QLoRA
+- <strong>7~8B 모델의 경우 Axolotl 문서는 전체 파인튜닝에 약 60~80GB, LoRA에 16~24GB, QLoRA에 10~14GB의 VRAM을 추정합니다.</strong> 이 추정치는 짧은 컨텍스트(512~2,048 토큰)와 마이크로 배치 크기 1~2를 가정하며, 시퀀스가 길고 배치가 클수록 더 많이 필요합니다.
+- QLoRA는 4비트로 불러온 기본 모델에 LoRA를 적용하는 방식입니다. [QLoRA 논문](https://arxiv.org/abs/2305.14314)은 48GB GPU 한 장으로 65B 모델을 파인튜닝했다고 보고합니다. 일부 도구는 더 낮은 최소값을 문서화하고 있습니다. [7B 파인튜닝 하드웨어 페이지](/ko/prompt-bites/fine-tuning-7b-model-locally-hardware)를 참고하십시오.
+- Hugging Face PEFT를 사용한 LoRA 파인튜닝 예제
+- <strong>LoRA 학습에는 예시 쌍 파일, LoRA 설정, 트레이너의 세 가지가 필요합니다.</strong> 아래 코드는 [PEFT의 LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora)와 [TRL SFTTrainer 문서](https://huggingface.co/docs/trl/main/en/sft_trainer)를 따른 예시입니다. 모델 이름을 바꾸고 설치한 라이브러리 버전에서 확인하십시오.
+- r은 추가 행렬의 랭크입니다. 랭크가 높을수록 학습 용량이 커지고 메모리를 더 사용합니다. PEFT 기본값은 8입니다.
+- lora_alpha는 변경의 크기를 조절합니다(표준 LoRA에서는 lora_alpha / r).
+- target_modules는 조정할 층을 선택합니다. all-linear는 출력층을 제외한 모든 선형 층을 조정합니다.
+- 병합하기 전에 학습 파일에 없던 예시로 어댑터를 시험하십시오.
+- 코드와 수학 과제에서 LoRA와 전체 파인튜닝을 비교한 통제 연구(Biderman 외, TMLR 게재)에 따르면, 과제가 많은 새로운 지식의 학습을 요구할 때 표준적인 낮은 랭크의 LoRA 설정은 전체 파인튜닝보다 크게 뒤처지는 반면, 관련 없는 과제에서는 LoRA가 기본 모델의 원래 능력을 더 많이 보존했습니다. 저자들은 랭크를 가능한 설명 중 하나로 제시합니다. 전체 파인튜닝은 일반적인 LoRA 구성보다 10~100배 높은 랭크로 가중치를 업데이트합니다.
+- [LoRA: Low-Rank Adaptation of Large Language Models](https://arxiv.org/abs/2106.09685) — 방법을 제안한 원 논문(영어)
+- [QLoRA: Efficient Finetuning of Quantized LLMs](https://arxiv.org/abs/2305.14314) — 4비트 기본 모델과 LoRA(영어)
+- [LoRA Learns Less and Forgets Less](https://arxiv.org/abs/2405.09673) — 전체 파인튜닝과의 통제 비교(영어)
+- [Axolotl: 파인튜닝 방식 선택](https://docs.axolotl.ai/docs/choosing_method.html) — 방식별 VRAM 추정치(영어)
+- [Hugging Face PEFT: LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora) — 랭크, alpha, 대상 층, 병합(영어)
+- [Hugging Face TRL: SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer) — 데이터 형식과 학습(영어)
+- 정확한 수치는 모델 크기, 컨텍스트 길이, 배치 크기, 옵티마이저에 따라 다릅니다. Axolotl 문서는 7~8B 모델에서 LoRA에 60~80GB 대신 약 16~24GB가 필요하다고 추정합니다. 그레이디언트와 옵티마이저 상태를 추가된 작은 행렬에 대해서만 유지하기 때문입니다.
+- LoRA 파인튜닝과 RAG 중 무엇을 사용해야 합니까?
+- 답이 계속 바뀌는 문서나 사실에 의존한다면 재학습 없이 문서를 갱신할 수 있는 검색 증강 생성(RAG)이 적합합니다. 특정 어조나 형식으로 답하게 하거나 한 가지 작업을 더 안정적으로 처리하게 하려면 LoRA가 적합합니다. 두 방식은 함께 쓸 수 있습니다.
+- LoRA 어댑터를 사용하면 추론이 느려집니까?
+- 어댑터를 기본 모델과 따로 불러온 상태에서는 느려질 수 있습니다. 기본 가중치에 병합하면 이 추가 단계가 없어지지만, 이후에는 어댑터를 교체할 수 없습니다.

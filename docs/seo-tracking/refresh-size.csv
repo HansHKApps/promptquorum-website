@@ -72,3 +72,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-19,batch2,/power-local-llm/evershelf-review,2576,2808,618,386,24.0,15.0,5,62e59d25e,2dbc03745
 2026-12-19,batch2,/power-local-llm/dayflow-review,2354,2736,434,52,18.4,2.2,5,6c5550f61,9b4f3d6b0
 2026-12-19,batch2,/power-local-llm/screenpipe-review,2907,3128,809,588,27.8,20.2,5,313b8f1d4,aabd5a15c
+2026-12-19,batch2,/prompt-bites/lora-vs-full-fine-tuning,1291,1860,635,66,49.2,5.1,4,209d1f98e,619bca018
