@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'National plan (19 May 2026): about 100,000 households in 2026, 2 million apartment households by 2035',
           'National grant: 600 won per watt in Seoul, 800 won elsewhere, up to 500 W',
-          'Jeju paid 80% of a 500 W system; applications closed on 4 December 2026',
+          'Jeju offered 80% of a 500 W system; applications closed on 4 December 2026',
           'Apartments: management consent is needed for protrusions on railings or outer walls',
           'Unconfirmed: KEPCO notification, meter change and electrical inspection',
         ],
@@ -57,7 +57,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The ministry\'s 19 May 2026 renewable energy plan includes balcony solar for apartments.',
           'The plan starts with about 100,000 households in 2026 and targets 2 million apartment households by 2035; a 2030 target had been reported during the April 2026 budget round.',
           'The modules discussed are in the 300–500 W class, estimated at roughly 30–60 kWh a month, worth about 10,000 won a month on a household bill.',
-          'Local governments add money: Jeju\'s 2026 round covered 80% of a 1,000,000 won system (500 W per household, 400 households) and closed on 4 December.',
+          'Local governments add money: Jeju\'s 2026 round offered 80% of a 1,000,000 won system (500 W per household, 400 homeowner households) and closed on 4 December.',
           'Apartments need management consent for anything protruding from a balcony railing or outer wall. Whether KEPCO notification, a meter change or an electrical inspection applies, we could not confirm.',
           'The government plans a mandatory minimum 5-year defect warranty and dedicated after-sales service, because earlier programmes suffered from poor fastening, inverter failures and installers that went out of business.',
         ],
@@ -85,14 +85,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**The national programme pays a fixed grant per watt, up to 500 W per household: 600 won per watt in Seoul and 800 won elsewhere, which works out to at most 300,000 or 400,000 won, according to [an Energy Daily report of 23 September 2026](https://www.energydaily.co.kr/news/articleView.html?idxno=203607).** The national share is capped at 40% of total project cost, and local governments add their own money, so your own share depends on where you live. The July 2026 programme notice also required KS-certified microinverters ([News Tomato](https://newstomato.com/ReadNews.aspx?no=1309261)), so check the certification of the model you are offered.',
           'The 2026 supplementary budget set aside 37.5 billion won for 100,000 households: 25,000 in Seoul and 75,000 elsewhere. Demand started far below that. A July phone survey of local governments by the Korea Energy Agency found demand for 13,629 households, about 3.9 billion won, and Gyeonggi Province had no plan to take part that year ([Segye Ilbo, 23 September](https://www.segye.com/newsView/20260923511005)).',
           'For 2027, the same report said the ministry planned to double the budget to 75 billion won. The ministry\'s 2027 budget [has since been finalised](https://www.etoday.co.kr/news/view/2656173), but we could not confirm the balcony solar amount in it. The Korea Energy Agency\'s renewable energy centre gave [advance notice on 8 December](https://www.knrec.or.kr/biz/pds/notice/view.do?no=7343) that it will recruit participating installers for 2027, including balcony solar, with applications from late December into early January. That call is for companies, not households: ask your city or district when its own 2027 round opens.',
-          'Separately, the ministry announced a one-off 10,000 won carbon-neutrality point payment for installing a home balcony panel of 1 kW or less, from January 2026 ([Herald report, December 2025](https://www.heraldk.com/article/2025120917560453539)). Check that it still applies before counting on it.',
+          'Separately, the ministry announced a 10,000 won carbon-neutrality point payment per installation for installing a home balcony panel of 1 kW or less, from January 2026 ([Herald report, December 2025](https://www.heraldk.com/article/2025120917560453539)). Check that it still applies before counting on it.',
         ],
       },
       localSubsidies: {
         id: 'local-subsidies',
-        title: 'Local Subsidies: What Jeju Paid in 2026',
+        title: 'Local Subsidies: What Jeju Offered in 2026',
         content: [
-          '**Local governments run the application rounds, and a clear 2026 example is Jeju: [an Asia Economy report of 14 October 2026](https://view.asiae.co.kr/article/2026101410591116395) said the province covered 80% of the installation cost of a 500 W system, 800,000 of 1,000,000 won, leaving the household 200,000 won.** The round was for 400 households in detached homes and apartments, with a budget of 320 million won in national and provincial funds. Applications ran until 4 December, so check for a new notice before planning around these terms.',
+          '**Local governments run the application rounds, and a clear 2026 example is Jeju: [an Asia Economy report of 14 October 2026](https://view.asiae.co.kr/article/2026101410591116395) said the province offered 80% of the installation cost of a 500 W system, 800,000 of 1,000,000 won, leaving the household 200,000 won.** The round was for 400 homeowner households in detached homes and apartments, with a budget of 320 million won in national and provincial funds. Applications ran until 4 December, so check for a new notice before planning around these terms.',
           'Households that already received a mini-solar subsidy from an earlier national or local programme are excluded. Applicants must sign with the designated partner company, and warranties run three to five years depending on the component, with at least one follow-up inspection a year. A Jeju official warned residents to confirm a company is officially designated before applying, because of false advertising.',
           'Balcony solar subsidies in Korea are not new. A [Seoul programme from 2014](https://news.seoul.go.kr/env/archives/48655) offered 50% of installation cost up to 300,000 won for 200–260 W railing-mounted modules that connect to household power through a plug, with five years of free after-sales service. Other cities and provinces run their own schemes, so the amount depends on where you live.',
         ],
@@ -103,6 +103,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**In a Korean apartment complex, installing something that protrudes from a balcony railing or outer wall needs the consent of the managing entity, under [Article 19(2), item 5 of the Enforcement Decree of the Multi-Family Housing Management Act](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287261).** The decree does not mention solar panels by name, so ask the management office how it treats your mounting before you sign with an installer. The rules of your complex set the details.',
           'Local programmes build this in. Mokpo\'s 2026 round asked owners to get the management office\'s consent before signing with a participating installer ([Jungbu News](https://www.jungbunews.com/news/articleView.html?idxno=2723149)). Gimje\'s second 2026 round opened the subsidy to tenants who have the owner\'s consent and let households in one complex apply as a group ([ANewsA](https://www.anewsa.com/detail.php?number=3217755)). Jeonju\'s 2026 programme asked for the management entity\'s consent form and, for co-owned homes, the co-owners\' consent ([The Fact](https://news.tf.co.kr/read/ogmeta/2369755.htm)).',
+        ],
+        callouts: [
+          { type: 'note', text: 'This is general information, not legal advice. Check your case with your management office or a qualified professional.' },
         ],
       },
       gridRulesUnconfirmed: {
@@ -132,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Is balcony solar legal in South Korea?', a: 'Nothing we found bans it, and the government and local authorities are promoting it. In apartments, management consent is needed for protrusions on railings or outer walls. We could not confirm whether grid notification or an inspection applies.' },
           { q: 'What is the national plan for balcony solar?', a: 'On 19 May 2026 the Ministry of Climate, Energy and Environment announced the first Basic Renewable Energy Plan. Reporting says it starts with about 100,000 apartment households in 2026 and targets 2 million by 2035; a 2030 target had been reported in April.' },
           { q: 'How much is the national balcony solar grant?', a: 'For 2026 it is 600 won per watt in Seoul and 800 won elsewhere, for up to 500 W per household, so at most 300,000 or 400,000 won. Local governments add their own money.' },
-          { q: 'How much did Jeju pay, and can I still apply?', a: 'Jeju covered 80% of a 1,000,000 won, 500 W system, so households paid 200,000 won. Applications for that 2026 round ran until 4 December. Watch for a new notice from the province.' },
+          { q: 'How much did Jeju offer, and can I still apply?', a: 'Jeju offered 80% of a 1,000,000 won, 500 W system to homeowners, leaving a household share of 200,000 won. Applications for that 2026 round ran until 4 December. Watch for a new notice from the province.' },
           { q: 'Do I need permission from my apartment management office?', a: 'Yes for anything that protrudes from a balcony railing or outer wall: the Enforcement Decree of the Multi-Family Housing Management Act requires the managing entity\'s consent.' },
           { q: 'Can tenants get a balcony solar subsidy?', a: 'It depends on the local programme. Gimje opened its second 2026 round to tenants with the owner\'s consent. Read your own city or district notice.' },
           { q: 'Do I need to notify KEPCO?', a: 'We could not confirm it. None of the sources we reviewed mentions KEPCO notification, a meter change or an inspection for balcony units. Ask your programme operator or KEPCO in writing.' },
@@ -140,7 +143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'What warranty should I expect?', a: 'The government plans a mandatory minimum five-year defect warranty with dedicated after-sales service. Jeju\'s programme lists three to five years depending on the component and at least one inspection a year.' },
           { q: 'Why did earlier programmes struggle?', a: 'Reporting cites poor structural fastening and wind-pressure risk, inverter failures, weak maintenance and installers that went out of business, which ended after-sales service.' },
           { q: 'Can I install outside a subsidy programme?', a: 'We found no source that addresses it. The same grid and safety questions apply, and you would have no designated installer to handle them, so confirm the rules with KEPCO and your apartment management first.' },
-          { q: 'Is there a carbon-neutrality point payment?', a: 'The ministry announced a one-off 10,000 won payment for installing a home balcony panel of 1 kW or less from January 2026. Check that it still applies.' },
+          { q: 'Is there a carbon-neutrality point payment?', a: 'The ministry announced a 10,000 won payment per installation for installing a home balcony panel of 1 kW or less from January 2026. Check that it still applies.' },
         ],
       },
       relatedReading: {
@@ -193,7 +196,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Nationaler Plan (19. Mai 2026): rund 100.000 Haushalte 2026, 2 Millionen Wohnungshaushalte bis 2035',
           'Nationaler Zuschuss: 600 Won je Watt in Seoul, 800 Won sonst, bis 500 W',
-          'Jeju zahlte 80 % eines 500-W-Systems; Anträge endeten am 4. Dezember 2026',
+          'Jeju bot 80 % eines 500-W-Systems; Anträge endeten am 4. Dezember 2026',
           'Wohnanlagen: Zustimmung der Verwaltung für Anbauten an Geländer oder Außenwand',
           'Unbestätigt: Meldung bei KEPCO, Zählertausch und elektrische Prüfung',
         ],
@@ -219,7 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Der Plan des Ministeriums vom 19. Mai 2026 umfasst Balkonsolar für Wohnungen.',
           'Der Plan beginnt 2026 mit rund 100.000 Haushalten und zielt bis 2035 auf 2 Millionen Wohnungshaushalte; in der Haushaltsrunde im April 2026 war noch 2030 genannt worden.',
           'Besprochen werden Module der Klasse 300–500 W, geschätzt auf etwa 30–60 kWh im Monat, was rund 10.000 Won monatlich auf der Stromrechnung entspricht.',
-          'Regionen legen Geld dazu: Jejus Runde 2026 übernahm 80 % eines Systems für 1.000.000 Won (500 W je Haushalt, 400 Haushalte) und endete am 4. Dezember.',
+          'Regionen legen Geld dazu: Jejus Runde 2026 bot 80 % eines Systems für 1.000.000 Won (500 W je Haushalt, 400 Eigentümerhaushalte) und endete am 4. Dezember.',
           'In Wohnanlagen braucht alles, was aus Balkongeländer oder Außenwand herausragt, die Zustimmung der Verwaltung. Ob KEPCO-Meldung, Zählertausch oder Prüfung gelten, konnten wir nicht bestätigen.',
           'Die Regierung plant eine verpflichtende Mindestgarantie von 5 Jahren und einen eigenen Kundendienst, weil frühere Programme unter schlechter Befestigung, Wechselrichterausfällen und geschlossenen Installationsbetrieben litten.',
         ],
@@ -247,14 +250,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Das nationale Programm zahlt einen festen Zuschuss je Watt für bis zu 500 W pro Haushalt: 600 Won je Watt in Seoul und 800 Won außerhalb, also höchstens 300.000 beziehungsweise 400.000 Won, laut [einem Bericht von Energy Daily vom 23. September 2026](https://www.energydaily.co.kr/news/articleView.html?idxno=203607).** Der staatliche Anteil ist auf 40 % der Projektkosten begrenzt, die Regionen legen eigenes Geld dazu; Ihr Eigenanteil hängt daher vom Wohnort ab. Die Ausschreibung des Programms vom Juli 2026 verlangte außerdem KS-zertifizierte Mikrowechselrichter ([News Tomato](https://newstomato.com/ReadNews.aspx?no=1309261)); prüfen Sie also die Zertifizierung des angebotenen Modells.',
           'Der Nachtragshaushalt 2026 stellte 37,5 Milliarden Won für 100.000 Haushalte bereit: 25.000 in Seoul und 75.000 außerhalb. Die Nachfrage lag anfangs weit darunter. Eine Telefonumfrage der koreanischen Energieagentur bei den Kommunen im Juli ergab Bedarf für 13.629 Haushalte, rund 3,9 Milliarden Won; die Provinz Gyeonggi wollte in dem Jahr nicht teilnehmen ([Segye Ilbo, 23. September](https://www.segye.com/newsView/20260923511005)).',
           'Für 2027 wollte das Ministerium das Budget demselben Bericht zufolge auf 75 Milliarden Won verdoppeln. Der Haushalt 2027 des Ministeriums [ist inzwischen beschlossen](https://www.etoday.co.kr/news/view/2656173), den Betrag für Balkonsolar darin konnten wir aber nicht bestätigen. Das Zentrum für erneuerbare Energien der Energieagentur hat [am 8. Dezember vorab angekündigt](https://www.knrec.or.kr/biz/pds/notice/view.do?no=7343), Installationsbetriebe für 2027 einschließlich Balkonsolar auszuwählen, mit Bewerbungen von Ende Dezember bis Anfang Januar. Der Aufruf richtet sich an Firmen, nicht an Haushalte: Fragen Sie Ihre Stadt oder Ihren Bezirk, wann die eigene Runde 2027 startet.',
-          'Davon unabhängig kündigte das Ministerium ab Januar 2026 eine einmalige Gutschrift von 10.000 Won in Klimaneutralitätspunkten für ein Balkonmodul bis 1 kW im Haushalt an ([Herald-Bericht, Dezember 2025](https://www.heraldk.com/article/2025120917560453539)). Prüfen Sie, ob das noch gilt, bevor Sie damit rechnen.',
+          'Davon unabhängig kündigte das Ministerium ab Januar 2026 eine Gutschrift von 10.000 Won in Klimaneutralitätspunkten je Installation für ein Balkonmodul bis 1 kW im Haushalt an ([Herald-Bericht, Dezember 2025](https://www.heraldk.com/article/2025120917560453539)). Prüfen Sie, ob das noch gilt, bevor Sie damit rechnen.',
         ],
       },
       localSubsidies: {
         id: 'local-subsidies',
-        title: 'Regionale Förderung: Was Jeju 2026 gezahlt hat',
+        title: 'Regionale Förderung: Was Jeju 2026 angeboten hat',
         content: [
-          '**Die Antragsrunden laufen über die Regionen, und ein klares Beispiel 2026 ist Jeju: Laut [einem Bericht von Asia Economy vom 14. Oktober 2026](https://view.asiae.co.kr/article/2026101410591116395) übernahm die Provinz 80 % der Installationskosten eines 500-W-Systems, 800.000 von 1.000.000 Won, der Haushalt zahlte 200.000 Won.** Die Runde galt für 400 Haushalte in Einfamilienhäusern und Wohnungen, mit 320 Millionen Won aus nationalen und Provinzmitteln. Anträge liefen bis 4. Dezember; prüfen Sie also, ob es eine neue Ausschreibung gibt.',
+          '**Die Antragsrunden laufen über die Regionen, und ein klares Beispiel 2026 ist Jeju: Laut [einem Bericht von Asia Economy vom 14. Oktober 2026](https://view.asiae.co.kr/article/2026101410591116395) bot die Provinz an, 80 % der Installationskosten eines 500-W-Systems, 800.000 von 1.000.000 Won, zu übernehmen; beim Haushalt blieben 200.000 Won.** Die Runde galt für 400 Eigentümerhaushalte in Einfamilienhäusern und Wohnungen, mit 320 Millionen Won aus nationalen und Provinzmitteln. Anträge liefen bis 4. Dezember; prüfen Sie also, ob es eine neue Ausschreibung gibt.',
           'Haushalte, die bereits aus einem früheren nationalen oder regionalen Programm eine Mini-Solar-Förderung erhalten haben, sind ausgeschlossen. Antragsteller müssen mit dem benannten Partnerunternehmen abschließen; die Garantien laufen je nach Bauteil drei bis fünf Jahre, mit mindestens einer Nachkontrolle pro Jahr. Ein Beamter aus Jeju warnte die Bewohner, vor dem Antrag zu prüfen, ob ein Unternehmen offiziell benannt ist, wegen irreführender Werbung.',
           'Balkonsolar-Förderung ist in Korea nicht neu. Ein [Programm der Stadt Seoul von 2014](https://news.seoul.go.kr/env/archives/48655) übernahm 50 % der Installationskosten bis 300.000 Won für am Geländer montierte Module mit 200–260 W, die per Stecker ans Hausnetz gehen, mit fünf Jahren kostenlosem Kundendienst. Andere Städte und Provinzen betreiben eigene Programme, die Höhe hängt also vom Wohnort ab.',
         ],
@@ -265,6 +268,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**In einer koreanischen Wohnanlage braucht die Montage von allem, was aus Balkongeländer oder Außenwand herausragt, die Zustimmung der Verwaltungsstelle, nach [Artikel 19 Absatz 2 Nummer 5 der Durchführungsverordnung zum Gesetz über die Verwaltung von Mehrfamilienhäusern](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287261).** Die Verordnung nennt Solarmodule nicht ausdrücklich; fragen Sie daher das Verwaltungsbüro, bevor Sie mit einem Installateur abschließen. Die Einzelheiten regelt die Hausordnung Ihrer Anlage.',
           'Regionale Programme setzen das voraus. In Mokpos Runde 2026 mussten Eigentümer vor dem Vertrag mit einem Partnerbetrieb die Zustimmung des Verwaltungsbüros einholen ([Jungbu News](https://www.jungbunews.com/news/articleView.html?idxno=2723149)). Gimje öffnete seine zweite Runde 2026 für Mieter mit Einverständnis des Eigentümers und ließ Sammelanträge mehrerer Haushalte einer Anlage zu ([ANewsA](https://www.anewsa.com/detail.php?number=3217755)). Jeonjus Programm 2026 verlangte die Zustimmungserklärung der Verwaltungsstelle und bei Miteigentum auch die der Miteigentümer ([The Fact](https://news.tf.co.kr/read/ogmeta/2369755.htm)).',
+        ],
+        callouts: [
+          { type: 'note', text: 'Dies sind allgemeine Informationen, keine Rechtsberatung. Klären Sie Ihren Fall mit der Verwaltung oder einer Fachperson.' },
         ],
       },
       gridRulesUnconfirmed: {
@@ -294,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Ist ein Balkonkraftwerk in Südkorea legal?', a: 'Wir haben kein Verbot gefunden, und Regierung wie Regionen fördern es. In Wohnanlagen ist für Anbauten an Geländer oder Außenwand die Zustimmung der Verwaltung nötig. Ob eine Netzmeldung oder Prüfung gilt, konnten wir nicht bestätigen.' },
           { q: 'Was ist der nationale Plan für Balkonsolar?', a: 'Am 19. Mai 2026 stellte das Ministerium für Klima, Energie und Umwelt den ersten Basisplan für erneuerbare Energien vor. Berichten zufolge beginnt er 2026 mit rund 100.000 Wohnungshaushalten und zielt bis 2035 auf 2 Millionen; im April war noch 2030 genannt worden.' },
           { q: 'Wie hoch ist der nationale Zuschuss für Balkonsolar?', a: '2026 sind es 600 Won je Watt in Seoul und 800 Won außerhalb, für bis zu 500 W je Haushalt, also höchstens 300.000 oder 400.000 Won. Die Regionen legen eigenes Geld dazu.' },
-          { q: 'Wie viel zahlte Jeju, und kann ich noch beantragen?', a: 'Jeju übernahm 80 % eines 500-W-Systems für 1.000.000 Won, der Haushalt zahlte 200.000 Won. Die Anträge dieser Runde 2026 liefen bis 4. Dezember. Achten Sie auf eine neue Ausschreibung der Provinz.' },
+          { q: 'Wie viel bot Jeju an, und kann ich noch beantragen?', a: 'Jeju bot Eigentümern 80 % eines 500-W-Systems für 1.000.000 Won an; beim Haushalt blieben 200.000 Won. Die Anträge dieser Runde 2026 liefen bis 4. Dezember. Achten Sie auf eine neue Ausschreibung der Provinz.' },
           { q: 'Brauche ich die Erlaubnis der Hausverwaltung?', a: 'Ja, für alles, was aus Balkongeländer oder Außenwand herausragt: Die Durchführungsverordnung zum Gesetz über die Verwaltung von Mehrfamilienhäusern verlangt die Zustimmung der Verwaltungsstelle.' },
           { q: 'Bekommen Mieter eine Förderung für Balkonsolar?', a: 'Das hängt vom regionalen Programm ab. Gimje öffnete seine zweite Runde 2026 für Mieter mit Einverständnis des Eigentümers. Lesen Sie die Ausschreibung Ihrer Stadt oder Ihres Bezirks.' },
           { q: 'Muss ich KEPCO informieren?', a: 'Das konnten wir nicht bestätigen. Keine geprüfte Quelle erwähnt eine KEPCO-Meldung, einen Zählertausch oder eine Prüfung für Balkongeräte. Fragen Sie den Programmträger oder KEPCO schriftlich.' },
@@ -302,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Welche Garantie kann ich erwarten?', a: 'Die Regierung plant eine verpflichtende Mindestgarantie von fünf Jahren mit eigenem Kundendienst. Das Programm von Jeju nennt je nach Bauteil drei bis fünf Jahre und mindestens eine Kontrolle pro Jahr.' },
           { q: 'Warum hatten frühere Programme Probleme?', a: 'Berichte nennen schlechte Befestigung und Winddruckrisiko, Wechselrichterausfälle, mangelhafte Wartung und Installationsbetriebe, die schlossen, womit der Kundendienst endete.' },
           { q: 'Kann ich außerhalb eines Förderprogramms installieren?', a: 'Dazu fanden wir keine Quelle. Dieselben Fragen zu Netz und Sicherheit gelten, und Sie hätten keinen benannten Installateur, der sie erledigt; klären Sie die Regeln daher vorab mit KEPCO und Ihrer Hausverwaltung.' },
-          { q: 'Gibt es Klimaneutralitätspunkte?', a: 'Das Ministerium kündigte ab Januar 2026 einmalig 10.000 Won für die Installation eines Balkonmoduls bis 1 kW im Haushalt an. Prüfen Sie, ob das noch gilt.' },
+          { q: 'Gibt es Klimaneutralitätspunkte?', a: 'Das Ministerium kündigte ab Januar 2026 je Installation 10.000 Won für die Installation eines Balkonmoduls bis 1 kW im Haushalt an. Prüfen Sie, ob das noch gilt.' },
         ],
       },
       relatedReading: {
@@ -356,7 +362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Plan national (19 mai 2026) : environ 100 000 foyers en 2026, 2 millions de foyers en immeuble d\'ici 2035',
           'Aide nationale : 600 wons par watt à Séoul, 800 ailleurs, jusqu\'à 500 W',
-          'Jeju finançait 80 % d\'un système de 500 W ; candidatures closes le 4 décembre 2026',
+          'Jeju proposait 80 % d\'un système de 500 W ; candidatures closes le 4 décembre 2026',
           'Immeubles : accord du gestionnaire pour tout élément saillant du garde-corps ou du mur',
           'Non confirmé : déclaration à KEPCO, changement de compteur et inspection électrique',
         ],
@@ -382,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le plan ministériel du 19 mai 2026 inclut le solaire de balcon.',
           'Le plan démarre avec environ 100 000 foyers en 2026 et vise 2 millions de foyers en immeuble d\'ici 2035 ; lors du débat budgétaire d\'avril 2026, c\'est 2030 qui avait été rapporté.',
           'Les modules évoqués relèvent de la classe 300–500 W, estimés à environ 30–60 kWh par mois, soit environ 10 000 wons par mois sur la facture d\'un foyer.',
-          'Les collectivités complètent : la campagne 2026 de Jeju couvrait 80 % d\'un système de 1 000 000 de wons (500 W par foyer, 400 foyers) et s\'est close le 4 décembre.',
+          'Les collectivités complètent : la campagne 2026 de Jeju proposait 80 % d\'un système de 1 000 000 de wons (500 W par foyer, 400 foyers propriétaires) et s\'est close le 4 décembre.',
           'En immeuble, tout élément saillant du garde-corps ou du mur extérieur exige l\'accord du gestionnaire. Déclaration à KEPCO, compteur et inspection : non confirmés.',
           'Le gouvernement prévoit une garantie minimale obligatoire de 5 ans et un service après-vente dédié, car les programmes précédents ont souffert de fixations défaillantes, de pannes d\'onduleurs et d\'installateurs ayant cessé leur activité.',
         ],
@@ -410,14 +416,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Le programme national verse un montant fixe par watt, dans la limite de 500 W par foyer : 600 wons par watt à Séoul et 800 ailleurs, soit au plus 300 000 ou 400 000 wons, selon [un article d\'Energy Daily du 23 septembre 2026](https://www.energydaily.co.kr/news/articleView.html?idxno=203607).** La part de l\'État est plafonnée à 40 % du coût du projet et les collectivités ajoutent leurs fonds : votre reste à charge dépend donc de votre lieu de résidence. L\'avis de juillet 2026 imposait aussi des micro-onduleurs certifiés KS ([News Tomato](https://newstomato.com/ReadNews.aspx?no=1309261)) : vérifiez la certification du modèle proposé.',
           'Le budget rectificatif 2026 a réservé 37,5 milliards de wons pour 100 000 foyers : 25 000 à Séoul et 75 000 ailleurs. La demande a d\'abord été bien inférieure. Une enquête téléphonique menée en juillet par l\'agence coréenne de l\'énergie auprès des collectivités faisait état de 13 629 foyers, soit environ 3,9 milliards de wons, et la province de Gyeonggi ne prévoyait pas de participer cette année-là ([Segye Ilbo, 23 septembre](https://www.segye.com/newsView/20260923511005)).',
           'Pour 2027, le même article indiquait que le ministère prévoyait de doubler le budget, à 75 milliards de wons. Le budget 2027 du ministère [a depuis été arrêté](https://www.etoday.co.kr/news/view/2656173), mais nous n\'avons pas pu confirmer le montant réservé au solaire de balcon. Le centre des énergies renouvelables de l\'agence a [annoncé le 8 décembre](https://www.knrec.or.kr/biz/pds/notice/view.do?no=7343) qu\'il recrutera les installateurs participants pour 2027, solaire de balcon compris, avec des candidatures de fin décembre à début janvier. Cet appel vise les entreprises, pas les foyers : demandez à votre ville ou arrondissement quand s\'ouvre sa campagne 2027.',
-          'Par ailleurs, le ministère a annoncé, à compter de janvier 2026, un versement unique de 10 000 wons en points de neutralité carbone pour l\'installation d\'un panneau de balcon domestique de 1 kW au plus ([article de Herald, décembre 2025](https://www.heraldk.com/article/2025120917560453539)). Vérifiez qu\'il s\'applique toujours avant d\'y compter.',
+          'Par ailleurs, le ministère a annoncé, à compter de janvier 2026, un versement de 10 000 wons par installation en points de neutralité carbone pour l\'installation d\'un panneau de balcon domestique de 1 kW au plus ([article de Herald, décembre 2025](https://www.heraldk.com/article/2025120917560453539)). Vérifiez qu\'il s\'applique toujours avant d\'y compter.',
         ],
       },
       localSubsidies: {
         id: 'local-subsidies',
-        title: 'Aides locales : ce que Jeju a financé en 2026',
+        title: 'Aides locales : ce que Jeju a proposé en 2026',
         content: [
-          '**Les campagnes de candidature sont gérées par les collectivités, et Jeju offre un exemple clair pour 2026 : selon [un article d\'Asia Economy du 14 octobre 2026](https://view.asiae.co.kr/article/2026101410591116395), la province couvrait 80 % du coût d\'installation d\'un système de 500 W, soit 800 000 sur 1 000 000 de wons, le foyer payant 200 000 wons.** La campagne visait 400 foyers en maisons et en immeubles, avec 320 millions de wons de fonds nationaux et provinciaux. Les candidatures couraient jusqu\'au 4 décembre : cherchez un nouvel appel avant de compter sur ces conditions.',
+          '**Les campagnes de candidature sont gérées par les collectivités, et Jeju offre un exemple clair pour 2026 : selon [un article d\'Asia Economy du 14 octobre 2026](https://view.asiae.co.kr/article/2026101410591116395), la province proposait de prendre en charge 80 % du coût d\'installation d\'un système de 500 W, soit 800 000 sur 1 000 000 de wons, laissant 200 000 wons au foyer.** La campagne visait 400 foyers propriétaires en maisons et en immeubles, avec 320 millions de wons de fonds nationaux et provinciaux. Les candidatures couraient jusqu\'au 4 décembre : cherchez un nouvel appel avant de compter sur ces conditions.',
           'Les foyers ayant déjà reçu une aide pour un mini-solaire d\'un programme national ou local antérieur sont exclus. Les candidats doivent contracter avec l\'entreprise partenaire désignée ; les garanties vont de trois à cinq ans selon le composant, avec au moins un contrôle de suivi par an. Un responsable de Jeju a mis en garde les habitants : vérifiez qu\'une entreprise est officiellement désignée avant de candidater, à cause de publicités trompeuses.',
           'Les aides au solaire de balcon ne sont pas nouvelles en Corée. Un [programme de Séoul de 2014](https://news.seoul.go.kr/env/archives/48655) offrait 50 % du coût d\'installation jusqu\'à 300 000 wons pour des modules de 200–260 W fixés au garde-corps et branchés sur le réseau domestique par une prise, avec cinq ans de service après-vente gratuit. D\'autres villes et provinces ont leurs propres dispositifs : le montant dépend donc de votre lieu de résidence.',
         ],
@@ -428,6 +434,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dans un ensemble d\'habitation coréen, installer un élément qui dépasse d\'un garde-corps de balcon ou d\'un mur extérieur exige l\'accord de l\'entité gestionnaire, selon [l\'article 19, paragraphe 2, point 5 du décret d\'application de la loi sur la gestion des immeubles collectifs](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287261).** Le décret ne cite pas les panneaux solaires : demandez au bureau de gestion comment il traite votre fixation avant de signer avec un installateur. Le règlement de votre résidence fixe les détails.',
           'Les programmes locaux l\'intègrent. La campagne 2026 de Mokpo demandait aux propriétaires d\'obtenir l\'accord du bureau de gestion avant de signer avec un installateur participant ([Jungbu News](https://www.jungbunews.com/news/articleView.html?idxno=2723149)). La seconde campagne 2026 de Gimje a ouvert l\'aide aux locataires ayant l\'accord du propriétaire et autorisé les candidatures groupées d\'une même résidence ([ANewsA](https://www.anewsa.com/detail.php?number=3217755)). Le programme 2026 de Jeonju demandait l\'accord écrit du gestionnaire et, en cas de copropriété du logement, celui des copropriétaires ([The Fact](https://news.tf.co.kr/read/ogmeta/2369755.htm)).',
+        ],
+        callouts: [
+          { type: 'note', text: 'Ces informations sont générales et ne constituent pas un conseil juridique. Vérifiez votre cas auprès du gestionnaire ou d\'un professionnel qualifié.' },
         ],
       },
       gridRulesUnconfirmed: {
@@ -457,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Le solaire de balcon est-il légal en Corée du Sud ?', a: 'Nous n\'avons trouvé aucune interdiction, et le gouvernement comme les collectivités le promeuvent. En immeuble, l\'accord du gestionnaire est requis pour tout élément saillant du garde-corps ou du mur. Nous n\'avons pas confirmé si une déclaration au réseau ou une inspection s\'applique.' },
           { q: 'Quel est le plan national pour le solaire de balcon ?', a: 'Le 19 mai 2026, le ministère du Climat, de l\'Énergie et de l\'Environnement a annoncé le premier plan de base pour les énergies renouvelables. Selon la presse, il démarre avec environ 100 000 foyers en immeuble en 2026 et vise 2 millions d\'ici 2035 ; en avril, 2030 avait été rapporté.' },
           { q: 'Quel est le montant de l\'aide nationale ?', a: 'En 2026, 600 wons par watt à Séoul et 800 ailleurs, dans la limite de 500 W par foyer, soit au plus 300 000 ou 400 000 wons. Les collectivités ajoutent leurs fonds.' },
-          { q: 'Combien finançait Jeju, et puis-je encore candidater ?', a: 'Jeju couvrait 80 % d\'un système de 500 W à 1 000 000 de wons, le foyer payant 200 000 wons. Les candidatures de cette campagne 2026 couraient jusqu\'au 4 décembre. Guettez un nouvel appel de la province.' },
+          { q: 'Combien proposait Jeju, et puis-je encore candidater ?', a: 'Jeju proposait aux propriétaires 80 % d\'un système de 500 W à 1 000 000 de wons, laissant 200 000 wons au foyer. Les candidatures de cette campagne 2026 couraient jusqu\'au 4 décembre. Guettez un nouvel appel de la province.' },
           { q: 'Faut-il l\'autorisation du gestionnaire de l\'immeuble ?', a: 'Oui pour tout élément saillant d\'un garde-corps ou d\'un mur extérieur : le décret d\'application de la loi sur la gestion des immeubles collectifs exige l\'accord de l\'entité gestionnaire.' },
           { q: 'Un locataire peut-il obtenir l\'aide ?', a: 'Cela dépend du programme local. Gimje a ouvert sa seconde campagne 2026 aux locataires ayant l\'accord du propriétaire. Lisez l\'avis de votre ville ou arrondissement.' },
           { q: 'Dois-je prévenir KEPCO ?', a: 'Nous n\'avons pas pu le confirmer. Aucune source consultée ne mentionne de déclaration à KEPCO, de changement de compteur ou d\'inspection pour les appareils de balcon. Interrogez par écrit l\'organisme du programme ou KEPCO.' },
@@ -465,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Quelle garantie puis-je attendre ?', a: 'Le gouvernement prévoit une garantie minimale obligatoire de cinq ans avec service après-vente dédié. Le programme de Jeju indique trois à cinq ans selon le composant et au moins un contrôle par an.' },
           { q: 'Pourquoi les programmes précédents ont-ils peiné ?', a: 'La presse cite une mauvaise fixation et un risque lié à la pression du vent, des pannes d\'onduleurs, une maintenance défaillante et des installateurs ayant cessé leur activité, ce qui a mis fin au service après-vente.' },
           { q: 'Puis-je installer hors programme d\'aide ?', a: 'Nous n\'avons trouvé aucune source qui traite ce cas. Les mêmes questions de réseau et de sécurité se posent, sans installateur désigné pour s\'en charger : confirmez donc les règles auprès de KEPCO et de la gestion de votre immeuble.' },
-          { q: 'Existe-t-il des points de neutralité carbone ?', a: 'Le ministère a annoncé, à partir de janvier 2026, un versement unique de 10 000 wons pour l\'installation d\'un panneau de balcon de 1 kW au plus. Vérifiez qu\'il s\'applique toujours.' },
+          { q: 'Existe-t-il des points de neutralité carbone ?', a: 'Le ministère a annoncé, à partir de janvier 2026, un versement de 10 000 wons par installation pour l\'installation d\'un panneau de balcon de 1 kW au plus. Vérifiez qu\'il s\'applique toujours.' },
         ],
       },
       relatedReading: {
@@ -519,7 +528,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '国の計画（2026年5月19日）：2026年に約10万世帯、2035年までに200万の集合住宅世帯',
           '国の補助：ソウルは1 Wあたり600ウォン、その他は800ウォン、500 Wまで',
-          '済州道は500 Wシステムの80％を負担、申請は2026年12月4日で締め切り',
+          '済州道は500 Wシステムの80％補助を提示、申請は2026年12月4日で締め切り',
           '集合住宅：手すりや外壁から突き出す設置物には管理主体の同意が必要',
           '未確認：KEPCOへの届出、メーター交換、電気安全検査',
         ],
@@ -545,7 +554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '韓国はバルコニーソーラーを推進しています。気候エネルギー環境部は2026年5月19日に初の再生可能エネルギー基本計画を発表し、集合住宅向けバルコニーソーラーがその一要素です。',
           '計画は2026年に約10万世帯から始め、2035年までに200万の集合住宅世帯を目標とします。2026年4月の予算審議の時点では2030年と報じられていました。',
           '想定されるモジュールは300〜500 W級で、月およそ30〜60 kWhの発電、世帯の電気料金で月約1万ウォン相当と見積もられています。',
-          '自治体は独自に上乗せします。済州道の2026年の募集は100万ウォンのシステムの80％を負担し（1世帯500 W、400世帯）、12月4日に締め切られました。',
+          '自治体は独自に上乗せします。済州道の2026年の募集は100万ウォンのシステムの80％補助を提示し（1世帯500 W、住宅所有者の400世帯）、12月4日に締め切られました。',
           '集合住宅では、手すりや外壁から突き出す設置物に管理主体の同意が必要です。KEPCOへの届出、メーター交換、電気安全検査の要否は確認できませんでした。',
           '政府は最低5年の瑕疵保証と専任のアフターサービスを義務化する方針です。過去のプログラムでは、固定の不備、インバーターの故障、施工業者の廃業が問題になったためです。',
         ],
@@ -578,9 +587,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       localSubsidies: {
         id: 'local-subsidies',
-        title: '自治体補助金：2026年に済州道が支払った内容',
+        title: '自治体補助金：2026年に済州道が提示した内容',
         content: [
-          '**申請募集は自治体が行います。2026年の分かりやすい例が済州道で、[2026年10月14日のアジア経済の報道](https://view.asiae.co.kr/article/2026101410591116395)によれば、500 Wシステムの設置費100万ウォンのうち80万ウォン（80％）を負担し、世帯の支払いは20万ウォンでした。** 対象は戸建てと集合住宅の400世帯、予算は国費と道費で3億2,000万ウォンです。申請は12月4日までだったため、この条件を前提にする前に新しい公告を確認してください。',
+          '**申請募集は自治体が行います。2026年の分かりやすい例が済州道で、[2026年10月14日のアジア経済の報道](https://view.asiae.co.kr/article/2026101410591116395)によれば、500 Wシステムの設置費100万ウォンのうち80万ウォン（80％）の補助を提示し、世帯負担は20万ウォンという条件でした。** 対象は戸建てと集合住宅の住宅所有者の400世帯、予算は国費と道費で3億2,000万ウォンです。申請は12月4日までだったため、この条件を前提にする前に新しい公告を確認してください。',
           '過去に国や自治体のミニ太陽光補助金を受けた世帯は対象外です。申請者は指定された提携企業と契約する必要があり、保証は部品により3〜5年、年1回以上の点検があります。済州道の担当者は、虚偽広告があるため、申請前に企業が正式に指定されているか確認するよう住民に注意を促しました。',
           '韓国でバルコニーソーラーの補助金は新しくありません。[2014年のソウル市のプログラム](https://news.seoul.go.kr/env/archives/48655)は、手すりに取り付け、プラグで家庭の電源につなぐ200〜260 Wモジュールに、設置費の50％（上限30万ウォン）を補助し、5年間の無償アフターサービスを付けていました。他の市や道も独自の制度を持つため、金額は居住地によって異なります。',
         ],
@@ -591,6 +600,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**韓国の集合住宅では、バルコニーの手すりや外壁から突き出すものを設置するには、[共同住宅管理法施行令第19条第2項第5号](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287261)により管理主体の同意が必要です。** 施行令はソーラーパネルを名指ししていないため、施工業者と契約する前に、取り付け方がどう扱われるか管理事務所に確認してください。詳細は各団地の管理規約で定まります。',
           '自治体の事業もこれを前提にしています。木浦市の2026年の募集は、参加業者と契約する前に管理事務所の同意を得るよう所有者に求めました（[中部ニュース](https://www.jungbunews.com/news/articleView.html?idxno=2723149)）。金堤市の2026年2次募集は、所有者の同意を得た賃借人も対象にし、同じ団地の複数世帯によるまとめ申請を認めました（[ANewsA](https://www.anewsa.com/detail.php?number=3217755)）。全州市の2026年の事業は管理主体の同意書を求め、共同名義の住宅では共同所有者の同意も必要としました（[The Fact](https://news.tf.co.kr/read/ogmeta/2369755.htm)）。',
+        ],
+        callouts: [
+          { type: 'note', text: 'これは一般的な情報であり、法的助言ではありません。個別の事情は管理事務所や専門家に確認してください。' },
         ],
       },
       gridRulesUnconfirmed: {
@@ -620,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '韓国でバルコニーソーラーは合法ですか？', a: '禁止する規定は見つからず、政府も自治体も推進しています。集合住宅では、手すりや外壁から突き出す設置物に管理主体の同意が必要です。系統への届出や検査の要否は確認できませんでした。' },
           { q: 'バルコニーソーラーの国の計画とは何ですか？', a: '2026年5月19日、気候エネルギー環境部が初の再生可能エネルギー基本計画を発表しました。報道によれば、2026年に約10万の集合住宅世帯から始め、2035年までに200万世帯を目標とします。4月時点では2030年と報じられていました。' },
           { q: 'ベランダ太陽光の国の補助はいくらですか？', a: '2026年はソウルが1 Wあたり600ウォン、その他が800ウォンで、1世帯500 Wまでのため最大30万または40万ウォンです。自治体が独自に上乗せします。' },
-          { q: '済州道はいくら支払い、今も申請できますか？', a: '済州道は100万ウォンの500 Wシステムの80％を負担し、世帯の支払いは20万ウォンでした。この2026年の募集は12月4日が締め切りです。道の新しい公告を確認してください。' },
+          { q: '済州道の補助はいくらで、今も申請できますか？', a: '済州道は住宅所有者に100万ウォンの500 Wシステムの80％補助を提示し、世帯負担は20万ウォンという条件でした。この2026年の募集は12月4日が締め切りです。道の新しい公告を確認してください。' },
           { q: '管理事務所の許可は必要ですか？', a: 'バルコニーの手すりや外壁から突き出すものには必要です。共同住宅管理法施行令が管理主体の同意を求めています。' },
           { q: '賃借人も補助を受けられますか？', a: '自治体の事業によります。金堤市は2026年の2次募集で、所有者の同意を得た賃借人も対象にしました。お住まいの市や区の公告を確認してください。' },
           { q: 'KEPCOに届け出る必要がありますか？', a: '確認できませんでした。確認した資料には、バルコニー機器についてKEPCOへの届出、メーター交換、検査への言及がありません。プログラム運営者かKEPCOに書面で質問してください。' },
@@ -682,7 +694,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '国家计划（2026年5月19日）：2026年约10万户，到2035年达200万户公寓住户',
           '国家补贴：首尔每瓦600韩元，其他地区800韩元，最多500 W',
-          '济州承担500 W系统的80%，申请已于2026年12月4日截止',
+          '济州提供500 W系统80%的补贴，申请已于2026年12月4日截止',
           '公寓：栏杆或外墙上的突出物需要管理主体同意',
           '未确认：KEPCO申报、更换电表、电气安全检查',
         ],
@@ -708,7 +720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '韩国在推广阳台光伏：气候能源环境部于2026年5月19日公布了首个可再生能源基本计划，公寓阳台光伏是其中一项内容。',
           '计划2026年从约10万户开始，目标是到2035年达200万户公寓住户；2026年4月预算审议时曾报道目标年为2030年。',
           '所讨论的组件为300–500 W级，估计每月发电约30–60 kWh，约相当于家庭电费每月1万韩元。',
-          '地方政府另行追加：济州2026年批次承担100万韩元系统费用的80%（每户500 W，400户），已于12月4日截止。',
+          '地方政府另行追加：济州2026年批次对100万韩元的系统提供80%补贴（每户500 W，400户房屋业主），已于12月4日截止。',
           '在公寓中，栏杆或外墙上的突出装置需要管理主体同意。KEPCO申报、更换电表或检查是否适用，我们无法确认。',
           '政府计划强制至少5年缺陷质保和专门的售后服务，因为早期项目曾出现固定不牢、逆变器故障和安装商倒闭的问题。',
         ],
@@ -736,14 +748,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**国家项目按瓦定额补贴，每户最多500 W：据[Energy Daily 2026年9月23日的报道](https://www.energydaily.co.kr/news/articleView.html?idxno=203607)，首尔每瓦600韩元，其他地区每瓦800韩元，即最多分别为30万和40万韩元。** 国家出资上限为项目总费用的40%，地方政府另行追加，因此自付金额取决于居住地。2026年7月的项目公告还要求使用通过KS认证的微型逆变器（[News Tomato](https://newstomato.com/ReadNews.aspx?no=1309261)），请核对报价机型的认证。',
           '2026年追加预算为10万户安排了375亿韩元：首尔2.5万户，其他地区7.5万户。起初需求远低于此。韩国能源公团7月对地方政府的电话调查显示，需求为13,629户，约39亿韩元，京畿道当年无参与计划（[世界日报，9月23日](https://www.segye.com/newsView/20260923511005)）。',
           '同一报道称，该部计划把2027年预算翻倍至750亿韩元。该部2027年预算[现已确定](https://www.etoday.co.kr/news/view/2656173)，但其中阳台光伏的金额我们无法确认。韩国能源公团可再生能源中心[12月8日发布预告](https://www.knrec.or.kr/biz/pds/notice/view.do?no=7343)，将招募包括阳台光伏在内的2027年参与安装企业，申请时间为12月下旬至1月初。该招募面向企业而非住户，请向所在市或区询问2027年本地批次何时开放。',
-          '另外，该部宣布自2026年1月起，家庭安装1 kW及以下阳台光伏板可获一次性1万韩元的碳中和积分（[Herald 2025年12月报道](https://www.heraldk.com/article/2025120917560453539)）。计入预期前请确认是否仍然适用。',
+          '另外，该部宣布自2026年1月起，家庭安装1 kW及以下阳台光伏板每次安装可获1万韩元的碳中和积分（[Herald 2025年12月报道](https://www.heraldk.com/article/2025120917560453539)）。计入预期前请确认是否仍然适用。',
         ],
       },
       localSubsidies: {
         id: 'local-subsidies',
         title: '地方补贴：济州2026年提供了什么',
         content: [
-          '**申请批次由地方政府运营，2026年的清晰例子是济州：据[亚洲经济2026年10月14日的报道](https://view.asiae.co.kr/article/2026101410591116395)，该道对一套500 W系统100万韩元的安装费用承担80%，即80万韩元，住户支付20万韩元。** 该批次面向独栋住宅和公寓共400户，国家和道级资金为3.2亿韩元。申请截止于12月4日，按这些条件做打算前请查看是否有新公告。',
+          '**申请批次由地方政府运营，2026年的清晰例子是济州：据[亚洲经济2026年10月14日的报道](https://view.asiae.co.kr/article/2026101410591116395)，该道对一套500 W系统100万韩元的安装费用提供80%的补贴，即80万韩元，住户自付部分为20万韩元。** 该批次面向独栋住宅和公寓的400户房屋业主，国家和道级资金为3.2亿韩元。申请截止于12月4日，按这些条件做打算前请查看是否有新公告。',
           '此前已从国家或地方项目获得过迷你光伏补贴的住户被排除在外。申请人须与指定的合作企业签约；质保按部件为三至五年，每年至少一次回访检查。济州的一名官员提醒居民，因存在虚假宣传，申请前要确认企业是否为正式指定。',
           '阳台光伏补贴在韩国并不新鲜。[2014年首尔的一个项目](https://news.seoul.go.kr/env/archives/48655)为挂在栏杆上、通过插头接入家庭电源的200–260 W组件提供安装费用50%的补贴，上限30万韩元，并提供五年免费售后。其他城市和道有各自的方案，因此金额取决于您的居住地。',
         ],
@@ -754,6 +766,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**在韩国公寓小区，安装从阳台栏杆或外墙向外突出的物件，须依据[《共同住宅管理法施行令》第19条第2款第5项](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287261)取得管理主体同意。** 该施行令未点名光伏板，因此与安装商签约前，请向管理办公室确认您的固定方式如何认定。具体细节由小区管理规约规定。',
           '地方项目也以此为前提。木浦市2026年批次要求业主在与参与企业签约前取得管理办公室同意（[中部新闻](https://www.jungbunews.com/news/articleView.html?idxno=2723149)）。金堤市2026年第二批次把补贴扩大到经业主同意的租户，并允许同一小区多户集体申请（[ANewsA](https://www.anewsa.com/detail.php?number=3217755)）。全州市2026年的项目要求提交管理主体同意书，共有产权住宅还需共有人同意（[The Fact](https://news.tf.co.kr/read/ogmeta/2369755.htm)）。',
+        ],
+        callouts: [
+          { type: 'note', text: '本文为一般信息，不构成法律建议。请向物业管理方或专业人士确认您的具体情况。' },
         ],
       },
       gridRulesUnconfirmed: {
@@ -783,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '阳台光伏在韩国合法吗？', a: '我们没有找到禁止性规定，政府和地方当局都在推广。公寓中栏杆或外墙上的突出装置需要管理主体同意。是否适用并网申报或检查，我们无法确认。' },
           { q: '阳台光伏的国家计划是什么？', a: '2026年5月19日，气候能源环境部公布了首个可再生能源基本计划。据报道，计划2026年从约10万户公寓住户开始，目标是到2035年达200万户；4月时曾报道为2030年。' },
           { q: '阳台光伏国家补贴是多少？', a: '2026年首尔每瓦600韩元，其他地区800韩元，每户最多500 W，即最多30万或40万韩元。地方政府另行追加。' },
-          { q: '济州补贴多少，现在还能申请吗？', a: '济州承担100万韩元500 W系统的80%，住户支付20万韩元。该2026年批次申请截止于12月4日。请留意该道的新公告。' },
+          { q: '济州补贴多少，现在还能申请吗？', a: '济州向房屋业主提供100万韩元500 W系统80%的补贴，住户自付部分为20万韩元。该2026年批次申请截止于12月4日。请留意该道的新公告。' },
           { q: '需要物业管理方许可吗？', a: '从阳台栏杆或外墙向外突出的装置需要：《共同住宅管理法施行令》要求取得管理主体同意。' },
           { q: '租户能获得补贴吗？', a: '取决于地方项目。金堤市2026年第二批次向经业主同意的租户开放。请阅读所在市或区的公告。' },
           { q: '我需要通知KEPCO吗？', a: '我们无法确认。我们查阅的资料均未提到阳台设备需要KEPCO申报、更换电表或检查。请以书面形式询问项目运营方或KEPCO。' },
@@ -791,7 +806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '可以期待怎样的质保？', a: '政府计划强制至少五年的缺陷质保并配备专门售后服务。济州项目按部件列出三至五年质保，每年至少一次检查。' },
           { q: '早期项目为何受挫？', a: '报道列举了固定不牢和风压风险、逆变器故障、维护不善，以及安装商倒闭导致售后服务终止。' },
           { q: '可以在补贴项目之外安装吗？', a: '我们没有找到涉及此事的资料。同样的并网和安全问题依然适用，而且没有指定安装商替您处理，因此请先向KEPCO和您所在公寓的物业确认规则。' },
-          { q: '有碳中和积分吗？', a: '该部宣布自2026年1月起，家庭安装1 kW及以下阳台光伏板可获一次性1万韩元。请确认是否仍然适用。' },
+          { q: '有碳中和积分吗？', a: '该部宣布自2026年1月起，家庭安装1 kW及以下阳台光伏板每次安装可获1万韩元。请确认是否仍然适用。' },
         ],
       },
       relatedReading: {
@@ -845,7 +860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Plan nacional (19 de mayo de 2026): unos 100 000 hogares en 2026, 2 millones de hogares en bloques para 2035',
           'Ayuda nacional: 600 wones por vatio en Seúl, 800 en el resto, hasta 500 W',
-          'Jeju pagó el 80 % de un sistema de 500 W; las solicitudes cerraron el 4 de diciembre de 2026',
+          'Jeju ofreció el 80 % de un sistema de 500 W; las solicitudes cerraron el 4 de diciembre de 2026',
           'Bloques: hace falta consentimiento para elementos que sobresalgan de barandillas o fachada',
           'Sin confirmar: aviso a KEPCO, cambio de contador e inspección eléctrica',
         ],
@@ -871,7 +886,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El plan ministerial del 19 de mayo de 2026 incluye la solar de balcón.',
           'El plan empieza con unos 100 000 hogares en 2026 y apunta a 2 millones de hogares en bloques para 2035; en el debate presupuestario de abril de 2026 se había informado de 2030.',
           'Los módulos de los que se habla son de la clase de 300–500 W, con una producción estimada de unos 30–60 kWh al mes, que equivalen a unos 10 000 wones mensuales en la factura de un hogar.',
-          'Los gobiernos locales añaden dinero: la convocatoria de Jeju de 2026 cubrió el 80 % de un sistema de 1 000 000 de wones (500 W por hogar, 400 hogares) y cerró el 4 de diciembre.',
+          'Los gobiernos locales añaden dinero: la convocatoria de Jeju de 2026 ofreció el 80 % de un sistema de 1 000 000 de wones (500 W por hogar, 400 hogares propietarios) y cerró el 4 de diciembre.',
           'En los bloques, lo que sobresalga de la barandilla o la fachada exige el consentimiento de la administración. Aviso a KEPCO, contador e inspección: sin confirmar.',
           'El Gobierno prevé una garantía mínima obligatoria de 5 años y un servicio posventa específico, porque los programas anteriores sufrieron fijaciones deficientes, averías de inversores e instaladores que cerraron.',
         ],
@@ -899,14 +914,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**El programa nacional paga una cantidad fija por vatio, hasta 500 W por hogar: 600 wones por vatio en Seúl y 800 en el resto, es decir, como máximo 300 000 o 400 000 wones, según [un reportaje de Energy Daily del 23 de septiembre de 2026](https://www.energydaily.co.kr/news/articleView.html?idxno=203607).** La parte estatal tiene un tope del 40 % del coste del proyecto y los gobiernos locales añaden fondos, así que lo que pagas depende de dónde vivas. La convocatoria de julio de 2026 exigía además microinversores con certificación KS ([News Tomato](https://newstomato.com/ReadNews.aspx?no=1309261)): comprueba la del modelo que te ofrezcan.',
           'El presupuesto suplementario de 2026 reservó 37 500 millones de wones para 100 000 hogares: 25 000 en Seúl y 75 000 en el resto. La demanda inicial quedó muy por debajo. Una encuesta telefónica de la Agencia de Energía de Corea a los gobiernos locales en julio halló demanda para 13 629 hogares, unos 3900 millones de wones, y la provincia de Gyeonggi no preveía participar ese año ([Segye Ilbo, 23 de septiembre](https://www.segye.com/newsView/20260923511005)).',
           'Para 2027, el mismo reportaje indicaba que el ministerio planeaba duplicar el presupuesto hasta 75 000 millones de wones. El presupuesto de 2027 del ministerio [ya está aprobado](https://www.etoday.co.kr/news/view/2656173), pero no pudimos confirmar la partida para solar de balcón. El centro de energías renovables de la agencia [anunció por adelantado el 8 de diciembre](https://www.knrec.or.kr/biz/pds/notice/view.do?no=7343) que seleccionará instaladores participantes para 2027, incluida la solar de balcón, con solicitudes de finales de diciembre a principios de enero. La convocatoria es para empresas, no para hogares: pregunta en tu ciudad o distrito cuándo abre su ronda de 2027.',
-          'Aparte, el ministerio anunció desde enero de 2026 un pago único de 10 000 wones en puntos de neutralidad de carbono por instalar en casa un panel de balcón de hasta 1 kW ([Herald, diciembre de 2025](https://www.heraldk.com/article/2025120917560453539)). Comprueba que sigue vigente antes de contar con él.',
+          'Aparte, el ministerio anunció desde enero de 2026 un pago de 10 000 wones por instalación en puntos de neutralidad de carbono por instalar en casa un panel de balcón de hasta 1 kW ([Herald, diciembre de 2025](https://www.heraldk.com/article/2025120917560453539)). Comprueba que sigue vigente antes de contar con él.',
         ],
       },
       localSubsidies: {
         id: 'local-subsidies',
-        title: 'Ayudas locales: qué pagó Jeju en 2026',
+        title: 'Ayudas locales: qué ofreció Jeju en 2026',
         content: [
-          '**Las convocatorias las gestionan los gobiernos locales, y un ejemplo claro de 2026 es Jeju: según [un reportaje de Asia Economy del 14 de octubre de 2026](https://view.asiae.co.kr/article/2026101410591116395), la provincia cubría el 80 % del coste de instalación de un sistema de 500 W, 800 000 de 1 000 000 de wones, y el hogar pagaba 200 000 wones.** La ronda era para 400 hogares en casas y apartamentos, con 320 millones de wones de fondos nacionales y provinciales. Las solicitudes duraron hasta el 4 de diciembre, así que busca una convocatoria nueva antes de contar con estas condiciones.',
+          '**Las convocatorias las gestionan los gobiernos locales, y un ejemplo claro de 2026 es Jeju: según [un reportaje de Asia Economy del 14 de octubre de 2026](https://view.asiae.co.kr/article/2026101410591116395), la provincia ofrecía el 80 % del coste de instalación de un sistema de 500 W, 800 000 de 1 000 000 de wones, y al hogar le quedaban 200 000 wones.** La ronda era para 400 hogares propietarios en casas y apartamentos, con 320 millones de wones de fondos nacionales y provinciales. Las solicitudes duraron hasta el 4 de diciembre, así que busca una convocatoria nueva antes de contar con estas condiciones.',
           'Quedan excluidos los hogares que ya recibieron una ayuda para minisolar de un programa nacional o local anterior. Los solicitantes deben contratar con la empresa colaboradora designada; las garantías van de tres a cinco años según el componente, con al menos una revisión de seguimiento al año. Un funcionario de Jeju advirtió a los residentes de que comprueben que una empresa está oficialmente designada antes de solicitar, por publicidad engañosa.',
           'Las ayudas a la solar de balcón no son nuevas en Corea. Un [programa de Seúl de 2014](https://news.seoul.go.kr/env/archives/48655) ofrecía el 50 % del coste de instalación hasta 300 000 wones para módulos de 200–260 W fijados a la barandilla y conectados a la red doméstica mediante un enchufe, con cinco años de servicio posventa gratuito. Otras ciudades y provincias tienen sus propios planes, así que el importe depende de dónde vivas.',
         ],
@@ -917,6 +932,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**En un complejo de viviendas coreano, instalar algo que sobresalga de la barandilla del balcón o de la fachada requiere el consentimiento de la entidad gestora, según [el artículo 19, apartado 2, punto 5 del decreto de aplicación de la Ley de Gestión de Viviendas Colectivas](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287261).** El decreto no menciona los paneles solares, así que pregunta en la oficina de administración cómo trata tu fijación antes de firmar con un instalador. Las normas de tu complejo fijan los detalles.',
           'Los programas locales lo dan por hecho. La ronda de 2026 de Mokpo pedía a los propietarios el consentimiento de la administración antes de contratar con un instalador participante ([Jungbu News](https://www.jungbunews.com/news/articleView.html?idxno=2723149)). La segunda ronda de 2026 de Gimje abrió la ayuda a inquilinos con permiso del propietario y permitió solicitudes conjuntas de hogares del mismo complejo ([ANewsA](https://www.anewsa.com/detail.php?number=3217755)). El programa de Jeonju de 2026 pedía el consentimiento escrito de la administración y, en viviendas en copropiedad, el de los copropietarios ([The Fact](https://news.tf.co.kr/read/ogmeta/2369755.htm)).',
+        ],
+        callouts: [
+          { type: 'note', text: 'Esta es información general, no asesoramiento legal. Confirma tu caso con la administración o un profesional cualificado.' },
         ],
       },
       gridRulesUnconfirmed: {
@@ -946,7 +964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Es legal la energía solar de balcón en Corea del Sur?', a: 'No encontramos ninguna prohibición, y el Gobierno y las autoridades locales la promueven. En los bloques hace falta consentimiento para lo que sobresalga de barandillas o fachada. No pudimos confirmar si se aplica un aviso a la red o una inspección.' },
           { q: '¿Cuál es el plan nacional para la solar de balcón?', a: 'El 19 de mayo de 2026 el Ministerio de Clima, Energía y Medio Ambiente anunció el primer Plan Básico de Energías Renovables. Según la prensa, empieza con unos 100 000 hogares en bloques en 2026 y apunta a 2 millones para 2035; en abril se había informado de 2030.' },
           { q: '¿Cuánto es la ayuda nacional para solar de balcón?', a: 'En 2026 son 600 wones por vatio en Seúl y 800 en el resto, hasta 500 W por hogar: como máximo 300 000 o 400 000 wones. Los gobiernos locales añaden fondos.' },
-          { q: '¿Cuánto pagó Jeju y puedo solicitarlo aún?', a: 'Jeju cubría el 80 % de un sistema de 500 W de 1 000 000 de wones y el hogar pagaba 200 000. Las solicitudes de esa ronda de 2026 duraron hasta el 4 de diciembre. Estate atento a una nueva convocatoria.' },
+          { q: '¿Cuánto ofreció Jeju y puedo solicitarlo aún?', a: 'Jeju ofrecía a los propietarios el 80 % de un sistema de 500 W de 1 000 000 de wones y al hogar le quedaban 200 000. Las solicitudes de esa ronda de 2026 duraron hasta el 4 de diciembre. Estate atento a una nueva convocatoria.' },
           { q: '¿Necesito permiso de la administración del edificio?', a: 'Sí para todo lo que sobresalga de la barandilla o la fachada: el decreto de aplicación de la Ley de Gestión de Viviendas Colectivas exige el consentimiento de la entidad gestora.' },
           { q: '¿Pueden pedir la ayuda los inquilinos?', a: 'Depende del programa local. Gimje abrió su segunda ronda de 2026 a inquilinos con permiso del propietario. Lee la convocatoria de tu ciudad o distrito.' },
           { q: '¿Tengo que avisar a KEPCO?', a: 'No pudimos confirmarlo. Ninguna fuente revisada menciona aviso a KEPCO, cambio de contador o inspección para equipos de balcón. Pregunta por escrito al organizador del programa o a KEPCO.' },
@@ -954,7 +972,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Qué garantía puedo esperar?', a: 'El Gobierno prevé una garantía mínima obligatoria de cinco años con servicio posventa específico. El programa de Jeju indica de tres a cinco años según el componente y al menos una inspección al año.' },
           { q: '¿Por qué tuvieron problemas los programas anteriores?', a: 'La prensa cita fijaciones deficientes y riesgo por presión del viento, averías de inversores, mantenimiento deficiente e instaladores que cerraron y pusieron fin al servicio posventa.' },
           { q: '¿Puedo instalar fuera de un programa de ayudas?', a: 'No encontramos ninguna fuente que lo aborde. Se aplican las mismas preguntas de red y seguridad, y no tendrías un instalador designado que las gestione, así que confirma las normas con KEPCO y con la administración de tu edificio.' },
-          { q: '¿Hay puntos de neutralidad de carbono?', a: 'El ministerio anunció desde enero de 2026 un pago único de 10 000 wones por instalar un panel de balcón de hasta 1 kW. Comprueba que sigue vigente.' },
+          { q: '¿Hay puntos de neutralidad de carbono?', a: 'El ministerio anunció desde enero de 2026 un pago de 10 000 wones por instalación por instalar un panel de balcón de hasta 1 kW. Comprueba que sigue vigente.' },
         ],
       },
       relatedReading: {
@@ -1008,7 +1026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'Plano nacional (19 de maio de 2026): cerca de 100 mil domicílios em 2026, 2 milhões de domicílios em apartamentos até 2035',
           'Subsídio nacional: 600 wones por watt em Seul, 800 no restante, até 500 W',
-          'Jeju pagou 80 % de um sistema de 500 W; inscrições encerradas em 4 de dezembro de 2026',
+          'Jeju ofereceu 80 % de um sistema de 500 W; inscrições encerradas em 4 de dezembro de 2026',
           'Prédios: é preciso consentimento para itens salientes em guarda-corpo ou parede externa',
           'Não confirmado: aviso à KEPCO, troca de medidor e inspeção elétrica',
         ],
@@ -1034,7 +1052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O plano do ministério de 19 de maio de 2026 inclui a solar de varanda.',
           'O plano começa com cerca de 100 mil domicílios em 2026 e mira 2 milhões de domicílios em apartamentos até 2035; no debate do orçamento em abril de 2026, falava-se em 2030.',
           'Os módulos em discussão são da classe de 300–500 W, com geração estimada em cerca de 30–60 kWh por mês, o que vale cerca de 10 mil wones por mês na conta de um domicílio.',
-          'Governos locais acrescentam dinheiro: a rodada de 2026 de Jeju cobriu 80 % de um sistema de 1.000.000 de wones (500 W por domicílio, 400 domicílios) e fechou em 4 de dezembro.',
+          'Governos locais acrescentam dinheiro: a rodada de 2026 de Jeju ofereceu 80 % de um sistema de 1.000.000 de wones (500 W por domicílio, 400 domicílios de proprietários) e fechou em 4 de dezembro.',
           'Em prédios, o que se projeta do guarda-corpo ou da parede externa exige consentimento da administração. Aviso à KEPCO, medidor e inspeção: não confirmados.',
           'O governo planeja uma garantia mínima obrigatória de 5 anos e serviço pós-venda dedicado, porque programas anteriores sofreram com fixação deficiente, falhas de inversores e instaladoras que fecharam.',
         ],
@@ -1062,14 +1080,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O programa nacional paga um valor fixo por watt, até 500 W por domicílio: 600 wones por watt em Seul e 800 no restante, ou seja, no máximo 300.000 ou 400.000 wones, segundo [reportagem da Energy Daily de 23 de setembro de 2026](https://www.energydaily.co.kr/news/articleView.html?idxno=203607).** A parcela federal é limitada a 40 % do custo do projeto e os governos locais acrescentam recursos, então o que você paga depende de onde mora. O edital de julho de 2026 também exigia microinversores com certificação KS ([News Tomato](https://newstomato.com/ReadNews.aspx?no=1309261)): confira a certificação do modelo oferecido.',
           'O orçamento suplementar de 2026 reservou 37,5 bilhões de wones para 100 mil domicílios: 25 mil em Seul e 75 mil no restante. A demanda inicial ficou muito abaixo. Uma pesquisa telefônica da Agência de Energia da Coreia com governos locais em julho apontou demanda de 13.629 domicílios, cerca de 3,9 bilhões de wones, e a província de Gyeonggi não planejava participar naquele ano ([Segye Ilbo, 23 de setembro](https://www.segye.com/newsView/20260923511005)).',
           'Para 2027, a mesma reportagem dizia que o ministério planejava dobrar o orçamento para 75 bilhões de wones. O orçamento de 2027 do ministério [já foi definido](https://www.etoday.co.kr/news/view/2656173), mas não conseguimos confirmar a verba para solar de varanda. O centro de energias renováveis da agência [avisou antecipadamente em 8 de dezembro](https://www.knrec.or.kr/biz/pds/notice/view.do?no=7343) que vai selecionar instaladoras participantes para 2027, incluindo solar de varanda, com inscrições do fim de dezembro ao início de janeiro. A chamada é para empresas, não para domicílios: pergunte à sua cidade ou distrito quando abre a rodada de 2027.',
-          'Além disso, o ministério anunciou, a partir de janeiro de 2026, um pagamento único de 10.000 wones em pontos de neutralidade de carbono pela instalação de um painel de varanda residencial de até 1 kW ([Herald, dezembro de 2025](https://www.heraldk.com/article/2025120917560453539)). Confira se ainda vale antes de contar com ele.',
+          'Além disso, o ministério anunciou, a partir de janeiro de 2026, um pagamento de 10.000 wones por instalação em pontos de neutralidade de carbono pela instalação de um painel de varanda residencial de até 1 kW ([Herald, dezembro de 2025](https://www.heraldk.com/article/2025120917560453539)). Confira se ainda vale antes de contar com ele.',
         ],
       },
       localSubsidies: {
         id: 'local-subsidies',
-        title: 'Subsídios locais: o que Jeju pagou em 2026',
+        title: 'Subsídios locais: o que Jeju ofereceu em 2026',
         content: [
-          '**As rodadas de inscrição são conduzidas por governos locais, e um exemplo claro de 2026 é Jeju: segundo [reportagem da Asia Economy de 14 de outubro de 2026](https://view.asiae.co.kr/article/2026101410591116395), a província cobria 80 % do custo de instalação de um sistema de 500 W, 800.000 de 1.000.000 de wones, e o domicílio pagava 200.000 wones.** A rodada era para 400 domicílios em casas e apartamentos, com 320 milhões de wones de recursos nacionais e provinciais. As inscrições foram até 4 de dezembro, então procure um novo edital antes de contar com essas condições.',
+          '**As rodadas de inscrição são conduzidas por governos locais, e um exemplo claro de 2026 é Jeju: segundo [reportagem da Asia Economy de 14 de outubro de 2026](https://view.asiae.co.kr/article/2026101410591116395), a província oferecia 80 % do custo de instalação de um sistema de 500 W, 800.000 de 1.000.000 de wones, e restavam 200.000 wones para o domicílio.** A rodada era para 400 domicílios de proprietários em casas e apartamentos, com 320 milhões de wones de recursos nacionais e provinciais. As inscrições foram até 4 de dezembro, então procure um novo edital antes de contar com essas condições.',
           'Domicílios que já receberam subsídio para mini solar de um programa nacional ou local anterior ficam excluídos. Os candidatos devem contratar a empresa parceira designada; as garantias vão de três a cinco anos conforme o componente, com pelo menos uma inspeção de acompanhamento por ano. Um funcionário de Jeju alertou os moradores para confirmar que a empresa é oficialmente designada antes de se inscrever, por causa de propaganda enganosa.',
           'Subsídios para solar de varanda não são novidade na Coreia. Um [programa de Seul de 2014](https://news.seoul.go.kr/env/archives/48655) oferecia 50 % do custo de instalação até 300.000 wones para módulos de 200–260 W fixados no guarda-corpo e ligados à rede doméstica por uma tomada, com cinco anos de pós-venda gratuito. Outras cidades e províncias têm seus próprios esquemas, então o valor depende de onde você mora.',
         ],
@@ -1080,6 +1098,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Em um condomínio coreano, instalar algo que se projete do guarda-corpo da varanda ou da parede externa exige o consentimento da entidade gestora, conforme [o artigo 19, parágrafo 2, item 5 do decreto regulamentador da Lei de Gestão de Habitação Coletiva](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287261).** O decreto não cita painéis solares, então pergunte à administração como trata a sua fixação antes de assinar com um instalador. As regras do condomínio definem os detalhes.',
           'Os programas locais já preveem isso. A rodada de 2026 de Mokpo pedia que o proprietário obtivesse o consentimento da administração antes de contratar uma instaladora participante ([Jungbu News](https://www.jungbunews.com/news/articleView.html?idxno=2723149)). A segunda rodada de 2026 de Gimje abriu o subsídio a inquilinos com autorização do proprietário e permitiu inscrição conjunta de domicílios do mesmo condomínio ([ANewsA](https://www.anewsa.com/detail.php?number=3217755)). O programa de 2026 de Jeonju pedia o consentimento por escrito da administração e, em imóveis em copropriedade, o dos coproprietários ([The Fact](https://news.tf.co.kr/read/ogmeta/2369755.htm)).',
+        ],
+        callouts: [
+          { type: 'note', text: 'Estas são informações gerais, não aconselhamento jurídico. Confirme o seu caso com a administração ou um profissional qualificado.' },
         ],
       },
       gridRulesUnconfirmed: {
@@ -1109,7 +1130,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'A energia solar de varanda é legal na Coreia do Sul?', a: 'Não encontramos proibição, e o governo e as autoridades locais a promovem. Em prédios, é preciso consentimento para itens salientes em guarda-corpo ou parede externa. Não confirmamos se valem aviso à rede ou inspeção.' },
           { q: 'Qual é o plano nacional para a solar de varanda?', a: 'Em 19 de maio de 2026, o Ministério do Clima, Energia e Meio Ambiente anunciou o primeiro Plano Básico de Energias Renováveis. Segundo a imprensa, começa com cerca de 100 mil domicílios em apartamentos em 2026 e mira 2 milhões até 2035; em abril, falava-se em 2030.' },
           { q: 'Quanto é o subsídio nacional para solar de varanda?', a: 'Em 2026 são 600 wones por watt em Seul e 800 no restante, até 500 W por domicílio: no máximo 300.000 ou 400.000 wones. Os governos locais acrescentam recursos.' },
-          { q: 'Quanto Jeju pagou, e ainda dá para se inscrever?', a: 'Jeju cobria 80 % de um sistema de 500 W de 1.000.000 de wones, e o domicílio pagava 200.000 wones. As inscrições dessa rodada de 2026 foram até 4 de dezembro. Fique atento a um novo edital.' },
+          { q: 'Quanto Jeju ofereceu, e ainda dá para se inscrever?', a: 'Jeju oferecia aos proprietários 80 % de um sistema de 500 W de 1.000.000 de wones, restando 200.000 wones para o domicílio. As inscrições dessa rodada de 2026 foram até 4 de dezembro. Fique atento a um novo edital.' },
           { q: 'Preciso de autorização da administração do prédio?', a: 'Sim para o que se projete do guarda-corpo ou da parede externa: o decreto da Lei de Gestão de Habitação Coletiva exige o consentimento da entidade gestora.' },
           { q: 'Inquilinos podem receber o subsídio?', a: 'Depende do programa local. Gimje abriu sua segunda rodada de 2026 a inquilinos com autorização do proprietário. Leia o edital da sua cidade ou distrito.' },
           { q: 'Preciso avisar a KEPCO?', a: 'Não conseguimos confirmar. Nenhuma fonte analisada menciona aviso à KEPCO, troca de medidor ou inspeção para equipamentos de varanda. Pergunte por escrito ao responsável pelo programa ou à KEPCO.' },
@@ -1117,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Que garantia posso esperar?', a: 'O governo planeja uma garantia mínima obrigatória de cinco anos com pós-venda dedicado. O programa de Jeju indica de três a cinco anos conforme o componente e pelo menos uma inspeção por ano.' },
           { q: 'Por que programas anteriores tiveram dificuldades?', a: 'A imprensa cita fixação deficiente e risco de pressão do vento, falhas de inversores, manutenção fraca e instaladoras que fecharam e encerraram o pós-venda.' },
           { q: 'Posso instalar fora de um programa de subsídio?', a: 'Não encontramos fonte que trate disso. Valem as mesmas perguntas de rede e segurança, e você não teria um instalador designado para cuidar delas; por isso, confirme as regras com a KEPCO e a administração do seu prédio.' },
-          { q: 'Há pontos de neutralidade de carbono?', a: 'O ministério anunciou, a partir de janeiro de 2026, um pagamento único de 10.000 wones pela instalação de um painel de varanda de até 1 kW. Confira se ainda vale.' },
+          { q: 'Há pontos de neutralidade de carbono?', a: 'O ministério anunciou, a partir de janeiro de 2026, um pagamento de 10.000 wones por instalação pela instalação de um painel de varanda de até 1 kW. Confira se ainda vale.' },
         ],
       },
       relatedReading: {
@@ -1171,7 +1192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'الخطة الوطنية (19 مايو 2026): نحو 100 ألف أسرة في 2026 ومليونا أسرة في الشقق بحلول 2035',
           'المنحة الوطنية: 600 وون لكل واط في سيول و800 في غيرها، حتى 500 واط',
-          'دفعت جيجو 80% من نظام بقدرة 500 واط، وأُغلق التقديم في 4 ديسمبر 2026',
+          'عرضت جيجو دعم 80% من نظام بقدرة 500 واط، وأُغلق التقديم في 4 ديسمبر 2026',
           'المجمعات السكنية: يلزم موافقة على ما يبرز من الدرابزين أو الجدار الخارجي',
           'غير مؤكد: الإبلاغ إلى KEPCO وتغيير العدّاد والفحص الكهربائي',
         ],
@@ -1197,7 +1218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تشمل خطة الوزارة في 19 مايو 2026 طاقة الشرفة للشقق.',
           'تبدأ الخطة بنحو 100 ألف أسرة في 2026 وتستهدف مليوني أسرة في الشقق بحلول 2035؛ وكان عام 2030 قد ذُكر أثناء مناقشة الميزانية في أبريل 2026.',
           'الوحدات المطروحة من فئة 300–500 واط، ويُقدَّر إنتاجها بنحو 30–60 كيلوواط ساعة شهريًا، أي ما يعادل نحو 10 آلاف وون شهريًا في فاتورة الأسرة.',
-          'تضيف الحكومات المحلية أموالها: غطت جولة جيجو لعام 2026 نسبة 80% من نظام بتكلفة مليون وون (500 واط لكل أسرة، 400 أسرة) وأُغلقت في 4 ديسمبر.',
+          'تضيف الحكومات المحلية أموالها: عرضت جولة جيجو لعام 2026 دعم 80% من نظام بتكلفة مليون وون (500 واط لكل أسرة، 400 أسرة من ملاك المساكن) وأُغلقت في 4 ديسمبر.',
           'في المجمعات السكنية يلزم موافقة الإدارة على ما يبرز من الدرابزين أو الجدار الخارجي. أما الإبلاغ إلى KEPCO والعدّاد والفحص فلم نستطع تأكيدها.',
           'تخطط الحكومة لضمان إلزامي لا يقل عن 5 سنوات وخدمة ما بعد بيع مخصصة، لأن البرامج السابقة عانت من سوء التثبيت وأعطال العاكسات وإغلاق شركات التركيب.',
         ],
@@ -1225,14 +1246,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**يدفع البرنامج الوطني مبلغًا ثابتًا لكل واط حتى 500 واط للأسرة: 600 وون للواط في سيول و800 خارجها، أي 300 ألف أو 400 ألف وون كحد أقصى، وفق [تقرير Energy Daily بتاريخ 23 سبتمبر 2026](https://www.energydaily.co.kr/news/articleView.html?idxno=203607).** حصة الدولة محددة بسقف 40% من تكلفة المشروع، وتضيف الحكومات المحلية أموالها، لذا يتوقف ما تدفعه على مكان سكنك. واشترط إعلان البرنامج في يوليو 2026 أيضًا محولات دقيقة حاصلة على شهادة KS ([News Tomato](https://newstomato.com/ReadNews.aspx?no=1309261))، فتحقق من شهادة الطراز المعروض عليك.',
           'خصصت الميزانية التكميلية لعام 2026 مبلغ 37.5 مليار وون لـ100 ألف أسرة: 25 ألفًا في سيول و75 ألفًا خارجها. لكن الطلب كان في البداية أقل بكثير: أظهر مسح هاتفي أجرته وكالة الطاقة الكورية للحكومات المحلية في يوليو طلبًا يعادل 13,629 أسرة، أي نحو 3.9 مليار وون، ولم تخطط مقاطعة غيونغي للمشاركة ذلك العام ([Segye Ilbo، 23 سبتمبر](https://www.segye.com/newsView/20260923511005)).',
           'وبشأن 2027 ذكر التقرير نفسه أن الوزارة تعتزم مضاعفة الميزانية إلى 75 مليار وون. وقد [أُقرّت ميزانية الوزارة لعام 2027](https://www.etoday.co.kr/news/view/2656173) لاحقًا، لكننا لم نستطع تأكيد مبلغ الطاقة الشمسية للشرفة فيها. وأعلن مركز الطاقة المتجددة التابع للوكالة [مسبقًا في 8 ديسمبر](https://www.knrec.or.kr/biz/pds/notice/view.do?no=7343) أنه سيختار شركات التركيب المشاركة لعام 2027، بما فيها طاقة الشرفة، مع تقديم الطلبات من أواخر ديسمبر إلى مطلع يناير. هذه الدعوة للشركات لا للأسر، فاسأل مدينتك أو حيّك عن موعد فتح جولتها لعام 2027.',
-          'وأعلنت الوزارة، ابتداءً من يناير 2026، دفعة لمرة واحدة قدرها 10 آلاف وون من نقاط الحياد الكربوني عند تركيب لوح شرفة منزلي بقدرة 1 كيلوواط أو أقل ([تقرير Herald، ديسمبر 2025](https://www.heraldk.com/article/2025120917560453539)). تأكد من استمرارها قبل الاعتماد عليها.',
+          'وأعلنت الوزارة، ابتداءً من يناير 2026، دفعة قدرها 10 آلاف وون لكل عملية تركيب من نقاط الحياد الكربوني عند تركيب لوح شرفة منزلي بقدرة 1 كيلوواط أو أقل ([تقرير Herald، ديسمبر 2025](https://www.heraldk.com/article/2025120917560453539)). تأكد من استمرارها قبل الاعتماد عليها.',
         ],
       },
       localSubsidies: {
         id: 'local-subsidies',
-        title: 'الدعم المحلي: ما دفعته جيجو في 2026',
+        title: 'الدعم المحلي: ما عرضته جيجو في 2026',
         content: [
-          '**تدير الحكومات المحلية جولات التقديم، ومثال واضح لعام 2026 هو جيجو: بحسب [تقرير Asia Economy في 14 أكتوبر 2026](https://view.asiae.co.kr/article/2026101410591116395) كانت المقاطعة تغطي 80% من تكلفة تركيب نظام بقدرة 500 واط، أي 800 ألف وون من أصل مليون، فتدفع الأسرة 200 ألف وون.** خصصت الجولة لـ400 أسرة في المنازل والشقق، بميزانية 320 مليون وون من أموال وطنية وإقليمية. استمر التقديم حتى 4 ديسمبر، فابحث عن إعلان جديد قبل الاعتماد على هذه الشروط.',
+          '**تدير الحكومات المحلية جولات التقديم، ومثال واضح لعام 2026 هو جيجو: بحسب [تقرير Asia Economy في 14 أكتوبر 2026](https://view.asiae.co.kr/article/2026101410591116395) كانت المقاطعة تعرض دعم 80% من تكلفة تركيب نظام بقدرة 500 واط، أي 800 ألف وون من أصل مليون، ويبقى على الأسرة 200 ألف وون.** خصصت الجولة لـ400 أسرة من ملاك المساكن في المنازل والشقق، بميزانية 320 مليون وون من أموال وطنية وإقليمية. استمر التقديم حتى 4 ديسمبر، فابحث عن إعلان جديد قبل الاعتماد على هذه الشروط.',
           'تُستبعد الأسر التي حصلت سابقًا على دعم للطاقة الشمسية المصغّرة من برنامج وطني أو محلي سابق. وعلى المتقدمين التعاقد مع الشركة الشريكة المعيّنة؛ وتمتد الضمانات من ثلاث إلى خمس سنوات بحسب المكوّن، مع فحص متابعة واحد على الأقل سنويًا. وحذّر مسؤول في جيجو السكان من التأكد من أن الشركة معيّنة رسميًا قبل التقديم، بسبب الإعلانات المضللة.',
           'دعم الطاقة الشمسية للشرفة ليس جديدًا في كوريا. فقد قدّم [برنامج لسيول عام 2014](https://news.seoul.go.kr/env/archives/48655) 50% من تكلفة التركيب بسقف 300 ألف وون لوحدات بقدرة 200–260 واط تُثبَّت على الدرابزين وتتصل بكهرباء المنزل عبر قابس، مع خمس سنوات من خدمة ما بعد البيع المجانية. وتدير مدن ومقاطعات أخرى خططها الخاصة، فيعتمد المبلغ على مكان سكنك.',
         ],
@@ -1243,6 +1264,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**في المجمعات السكنية الكورية يتطلب تركيب ما يبرز من درابزين الشرفة أو الجدار الخارجي موافقة الجهة المديرة، وفق [المادة 19 الفقرة 2 البند 5 من اللائحة التنفيذية لقانون إدارة المساكن المشتركة](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287261).** لا تذكر اللائحة الألواح الشمسية بالاسم، فاسأل مكتب الإدارة عن رأيه في طريقة التثبيت قبل التعاقد مع المركّب. وتحدد لوائح مجمعك التفاصيل.',
           'والبرامج المحلية تفترض ذلك. فقد طلبت جولة موكبو لعام 2026 من المالكين الحصول على موافقة مكتب الإدارة قبل التعاقد مع شركة مشاركة ([Jungbu News](https://www.jungbunews.com/news/articleView.html?idxno=2723149)). وفتحت جولة غيمجي الثانية لعام 2026 الدعم للمستأجرين الحاصلين على موافقة المالك، وسمحت بالتقديم الجماعي لأسر المجمع الواحد ([ANewsA](https://www.anewsa.com/detail.php?number=3217755)). وطلب برنامج جيونجو لعام 2026 نموذج موافقة الجهة المديرة، وفي المساكن المشتركة الملكية موافقة الشركاء أيضًا ([The Fact](https://news.tf.co.kr/read/ogmeta/2369755.htm)).',
+        ],
+        callouts: [
+          { type: 'note', text: 'هذه معلومات عامة وليست استشارة قانونية. تأكد من حالتك لدى إدارة المبنى أو مختص مؤهل.' },
         ],
       },
       gridRulesUnconfirmed: {
@@ -1272,7 +1296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل الطاقة الشمسية للشرفة قانونية في كوريا الجنوبية؟', a: 'لم نجد ما يحظرها، والحكومة والسلطات المحلية تروّج لها. وفي المجمعات السكنية يلزم موافقة الإدارة على ما يبرز من الدرابزين أو الجدار. ولم نستطع تأكيد ما إذا كان إبلاغ الشبكة أو الفحص مطلوبًا.' },
           { q: 'ما الخطة الوطنية للطاقة الشمسية للشرفة؟', a: 'في 19 مايو 2026 أعلنت وزارة المناخ والطاقة والبيئة أول خطة أساسية للطاقة المتجددة. وبحسب التغطية تبدأ بنحو 100 ألف أسرة في الشقق في 2026 وتستهدف مليونين بحلول 2035؛ وكان 2030 قد ذُكر في أبريل.' },
           { q: 'كم تبلغ المنحة الوطنية لطاقة الشرفة؟', a: 'في 2026 هي 600 وون للواط في سيول و800 خارجها حتى 500 واط للأسرة، أي 300 ألف أو 400 ألف وون كحد أقصى. وتضيف الحكومات المحلية أموالها.' },
-          { q: 'كم دفعت جيجو وهل ما زال التقديم ممكنًا؟', a: 'غطت جيجو 80% من نظام بقدرة 500 واط تكلفته مليون وون، فدفعت الأسرة 200 ألف وون. استمر التقديم في جولة 2026 هذه حتى 4 ديسمبر. ترقّب إعلانًا جديدًا من المقاطعة.' },
+          { q: 'كم عرضت جيجو وهل ما زال التقديم ممكنًا؟', a: 'عرضت جيجو على ملاك المساكن دعم 80% من نظام بقدرة 500 واط تكلفته مليون وون، ويبقى على الأسرة 200 ألف وون. استمر التقديم في جولة 2026 هذه حتى 4 ديسمبر. ترقّب إعلانًا جديدًا من المقاطعة.' },
           { q: 'هل أحتاج إذنًا من إدارة المبنى؟', a: 'نعم لكل ما يبرز من درابزين الشرفة أو الجدار الخارجي: تشترط اللائحة التنفيذية لقانون إدارة المساكن المشتركة موافقة الجهة المديرة.' },
           { q: 'هل يحصل المستأجرون على الدعم؟', a: 'يتوقف ذلك على البرنامج المحلي. فتحت غيمجي جولتها الثانية لعام 2026 للمستأجرين بموافقة المالك. اقرأ إعلان مدينتك أو حيّك.' },
           { q: 'هل عليّ إبلاغ KEPCO؟', a: 'لم نستطع تأكيد ذلك. لا يذكر أي مصدر راجعناه الإبلاغ إلى KEPCO أو تغيير العدّاد أو الفحص لأجهزة الشرفة. اسأل الجهة المشغّلة للبرنامج أو KEPCO كتابةً.' },
@@ -1280,7 +1304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'ما الضمان الذي يمكن توقعه؟', a: 'تخطط الحكومة لضمان إلزامي لا يقل عن خمس سنوات مع خدمة ما بعد بيع مخصصة. ويذكر برنامج جيجو من ثلاث إلى خمس سنوات بحسب المكوّن وفحصًا واحدًا على الأقل سنويًا.' },
           { q: 'لماذا تعثّرت البرامج السابقة؟', a: 'تذكر التغطية سوء التثبيت وخطر ضغط الرياح وأعطال العاكسات وضعف الصيانة وإغلاق شركات التركيب الذي أنهى خدمة ما بعد البيع.' },
           { q: 'هل يمكنني التركيب خارج برنامج الدعم؟', a: 'لم نجد مصدرًا يتناول ذلك. تنطبق الأسئلة نفسها عن الشبكة والسلامة، ولن يكون لديك مركّب معيّن يتولاها، فتأكد من القواعد لدى KEPCO وإدارة مبناك أولًا.' },
-          { q: 'هل توجد نقاط للحياد الكربوني؟', a: 'أعلنت الوزارة، ابتداءً من يناير 2026، دفعة لمرة واحدة قدرها 10 آلاف وون عند تركيب لوح شرفة بقدرة 1 كيلوواط أو أقل. تأكد من استمرارها.' },
+          { q: 'هل توجد نقاط للحياد الكربوني؟', a: 'أعلنت الوزارة، ابتداءً من يناير 2026، دفعة قدرها 10 آلاف وون لكل عملية تركيب عند تركيب لوح شرفة بقدرة 1 كيلوواط أو أقل. تأكد من استمرارها.' },
         ],
       },
       relatedReading: {
@@ -1315,7 +1339,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     theme: 'Balcony Solar Legislation',
     heroImage: '/images/balcony-solar-south-korea-overview-hero-ko.webp',
-    title: '베란다 태양광 보조금 2026: 국가 지원, 지자체 신청, 관리 동의와 한전 규정',
+    title: '베란다 태양광 보조금 2026: 국가 지원, 지자체 신청, 관리 동의와 한전 신고 확인',
     seoTitle: '베란다 태양광 보조금 2026: 국가 지원·신청·규정',
     intro: '한국은 베란다 태양광(베란다형 미니 태양광)을 규제하기보다 확대하고 있습니다. 2026년 5월 국가 계획이 발표된 뒤 국비 지원 사업이 시작됐고 지자체가 예산을 더합니다. 확인한 2026년 신청 접수는 마감됐고, 아파트 난간 설치에는 관리주체 동의가 필요하며, 계통 쪽 행정 절차는 아직 확인하지 못했습니다.',
     metaDescription: '아파트 베란다 태양광 설치 보조금: 국비 최대 40만 원, 2035년 200만 가구 목표. 난간 설치는 관리주체 동의가 필요하고 한전 신고 규정은 미확인입니다.',
@@ -1334,7 +1358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           '국가 계획(2026년 5월 19일): 2026년 약 10만 가구, 2035년까지 공동주택 200만 가구',
           '국비 지원: 서울 W당 600원, 그 외 지역 800원, 500 W까지',
-          '제주는 500 W 설비의 80% 지원, 2026년 12월 4일 접수 마감',
+          '제주는 500 W 설비의 80% 지원 제시, 2026년 12월 4일 접수 마감',
           '아파트: 난간·외벽 돌출물 설치는 관리주체 동의 필요',
           '미확인: 한전 신고, 계량기 교체, 전기 안전 검사',
         ],
@@ -1360,7 +1384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '한국은 베란다 태양광을 확대하고 있습니다. 기후에너지환경부는 2026년 5월 19일 제1차 재생에너지 기본계획을 발표했고, 공동주택 베란다 태양광이 그 한 축입니다.',
           '계획은 2026년 약 10만 가구로 시작해 2035년까지 공동주택 200만 가구를 목표로 합니다. 2026년 4월 예산 심의 당시에는 2030년으로 보도됐습니다.',
           '다루는 모듈은 300~500 W급이며 월 약 30~60 kWh를 생산해 가구 전기요금 기준 월 약 1만 원에 해당하는 것으로 추정됩니다.',
-          '지자체가 예산을 더합니다. 제주의 2026년 접수는 100만 원짜리 설비의 80%를 지원했고(가구당 500 W, 400가구) 12월 4일 마감됐습니다.',
+          '지자체가 예산을 더합니다. 제주의 2026년 접수는 100만 원짜리 설비의 80% 지원을 제시했고(가구당 500 W, 주택 소유자 400가구) 12월 4일 마감됐습니다.',
           '아파트는 난간이나 외벽에 돌출물을 달려면 관리주체 동의가 필요합니다. 한전 신고, 계량기 교체, 전기 안전 검사 적용 여부는 확인하지 못했습니다.',
           '정부는 최소 5년 하자보증과 전담 사후관리를 의무화할 계획입니다. 이전 사업에서 고정 불량, 인버터 고장, 시공업체 폐업 문제가 있었기 때문입니다.',
         ],
@@ -1393,9 +1417,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       localSubsidies: {
         id: 'local-subsidies',
-        title: '지자체 보조금: 2026년 제주가 지원한 내용',
+        title: '지자체 보조금: 2026년 제주가 제시한 지원 내용',
         content: [
-          '**신청 접수는 지자체가 운영하며, 2026년의 분명한 사례가 제주입니다. [2026년 10월 14일 아시아경제 보도](https://view.asiae.co.kr/article/2026101410591116395)에 따르면 500 W 시스템 설치비 100만 원 중 80%인 80만 원을 지원해 가구 부담은 20만 원이었습니다.** 대상은 단독주택과 공동주택 400가구, 예산은 국비와 도비 3억 2천만 원입니다. 접수는 12월 4일까지였으므로 이 조건을 전제로 계획하기 전에 새 공고를 확인하시기 바랍니다.',
+          '**신청 접수는 지자체가 운영하며, 2026년의 분명한 사례가 제주입니다. [2026년 10월 14일 아시아경제 보도](https://view.asiae.co.kr/article/2026101410591116395)에 따르면 500 W 시스템 설치비 100만 원 중 80%인 80만 원 지원을 제시해 가구 부담은 20만 원인 조건이었습니다.** 대상은 단독주택과 공동주택의 주택 소유자 400가구, 예산은 국비와 도비 3억 2천만 원입니다. 접수는 12월 4일까지였으므로 이 조건을 전제로 계획하기 전에 새 공고를 확인하시기 바랍니다.',
           '이전에 국가나 지자체의 미니태양광 보조금을 받은 가구는 제외됩니다. 신청자는 지정된 협력 업체와 계약해야 하며, 보증은 부품에 따라 3~5년이고 연 1회 이상 사후 점검이 있습니다. 제주의 담당자는 허위 광고가 있으니 신청 전에 업체가 공식 지정 업체인지 확인하라고 주민들에게 당부했습니다.',
           '한국에서 베란다 태양광 보조금은 새롭지 않습니다. [2014년 서울시 사업](https://news.seoul.go.kr/env/archives/48655)은 난간에 달고 플러그로 가정 전원에 연결하는 200~260 W 모듈에 설치비의 50%(최대 30만 원)를 지원했고 5년 무상 AS를 제공했습니다. 다른 시·도도 자체 사업을 운영하므로 금액은 거주 지역에 따라 달라집니다.',
         ],
@@ -1406,6 +1430,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**아파트에서 발코니 난간이나 외벽에 돌출물을 설치하려면 [공동주택관리법 시행령 제19조 제2항 제5호](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287261)에 따라 관리주체의 동의를 받아야 합니다.** 시행령은 태양광 패널을 따로 언급하지 않으므로, 시공업체와 계약하기 전에 거치 방식이 어떻게 판단되는지 관리사무소에 확인하시기 바랍니다. 세부 기준은 단지의 관리규약에서 정합니다.',
           '지자체 사업도 이를 전제로 합니다. 목포시의 2026년 사업은 참여기업과 계약하기 전에 관리사무소장 등 관리주체의 설치 동의를 받도록 했습니다([중부뉴스통신](https://www.jungbunews.com/news/articleView.html?idxno=2723149)). 김제시의 2026년 2차 공고는 소유주의 설치 동의를 받은 임차인까지 대상을 넓히고, 같은 아파트 여러 세대의 단체 신청을 허용했습니다([ANewsA](https://www.anewsa.com/detail.php?number=3217755)). 전주시의 2026년 사업은 관리주체 동의서를, 공동명의 주택은 공동 소유주의 동의서를 함께 요구했습니다([더팩트](https://news.tf.co.kr/read/ogmeta/2369755.htm)).',
+        ],
+        callouts: [
+          { type: 'note', text: '이 글은 일반 정보이며 법률 자문이 아닙니다. 개별 사안은 관리사무소나 전문가에게 확인하시기 바랍니다.' },
         ],
       },
       gridRulesUnconfirmed: {
@@ -1435,7 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '한국에서 베란다 태양광은 합법인가요?', a: '금지하는 규정은 찾지 못했고 정부와 지자체가 확대하고 있습니다. 아파트는 난간이나 외벽 돌출물에 관리주체 동의가 필요합니다. 계통 신고나 검사가 적용되는지는 확인하지 못했습니다.' },
           { q: '베란다 태양광 국가 계획은 무엇인가요?', a: '2026년 5월 19일 기후에너지환경부가 제1차 재생에너지 기본계획을 발표했습니다. 보도에 따르면 2026년 약 10만 공동주택 가구로 시작해 2035년까지 200만 가구가 목표이며, 4월 예산 심의 때는 2030년으로 보도됐습니다.' },
           { q: '베란다 태양광 국비 보조금은 얼마인가요?', a: '2026년 기준 서울은 W당 600원, 그 외 지역은 800원이며 가구당 500 W까지여서 최대 30만 원 또는 40만 원입니다. 지자체가 지방비를 더합니다.' },
-          { q: '제주는 얼마를 지원했고, 지금도 신청할 수 있나요?', a: '제주는 100만 원짜리 500 W 설비의 80%를 지원해 가구 부담은 20만 원이었습니다. 해당 2026년 접수는 12월 4일까지였습니다. 새 공고를 확인하시기 바랍니다.' },
+          { q: '제주의 지원 조건은 무엇이었고, 지금도 신청할 수 있나요?', a: '제주는 주택 소유자에게 100만 원짜리 500 W 설비의 80% 지원을 제시했고, 가구 부담은 20만 원인 조건이었습니다. 해당 2026년 접수는 12월 4일까지였습니다. 새 공고를 확인하시기 바랍니다.' },
           { q: '베란다 태양광 설치에 관리사무소 동의가 필요한가요?', a: '발코니 난간이나 외벽에 돌출물을 설치하는 경우에는 필요합니다. 공동주택관리법 시행령이 관리주체의 동의를 요구합니다.' },
           { q: '세입자도 보조금을 받을 수 있나요?', a: '지자체 사업에 따라 다릅니다. 김제시는 2026년 2차 공고에서 소유주 동의를 받은 임차인까지 대상을 넓혔습니다. 거주 시·군·구 공고를 확인하시기 바랍니다.' },
           { q: '한전에 신고해야 하나요?', a: '확인하지 못했습니다. 확인한 자료에는 베란다 장치에 대한 한전 신고, 계량기 교체, 검사 언급이 없습니다. 사업 운영 기관이나 한전에 서면으로 문의하시기 바랍니다.' },
@@ -1461,7 +1488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: '베란다 태양광 보조금 2026: 국가 지원, 지자체 신청, 관리 동의와 한전 규정',
+      headline: '베란다 태양광 보조금 2026: 국가 지원, 지자체 신청, 관리 동의와 한전 신고 확인',
       description: '아파트 베란다 태양광 설치 보조금: 국비 최대 40만 원, 2035년 200만 가구 목표. 난간 설치는 관리주체 동의가 필요하고 한전 신고 규정은 미확인입니다.',
       datePublished: '2026-10-18',
       dateModified: '2026-12-19',
