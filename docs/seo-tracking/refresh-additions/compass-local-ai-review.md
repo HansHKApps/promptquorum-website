@@ -7,6 +7,7 @@
 - Listed as free with no in-app purchases; not found in the App Store on 19 December 2026.
 - Compass - Local AI is a free iPhone and iPad chat app that used Apple Intelligence for on-device answers, read attached images with OCR and could optionally search the web; it was not found in the App Store on 19 December 2026.
 - It was installed from the App Store. The model built into the device produced the answer; with web search turned on in Settings, the app also sent a search query to DuckDuckGo or Brave to cite sources.
+- Developer: the App Store seller is Shryas Bhurat and the copyright line reads Camou Labs; the version history in the archived listing goes back to at least 23 March 2026.
 - Website: the Camou Labs site lists other apps from the company, not Compass; the public pages for Compass are the GitHub repository and an archived copy of the App Store listing.
 - Not found in the App Store: on 19 December 2026 the listing returned "not found" in every storefront we tried and Apple\'s lookup service returned no result. We do not know why. The last app update we can verify is version 6.1 of 20 August 2026, more than three months ago, so the project may be unma
 - Not found in the App Store on 19 December 2026 (was a free download for iOS or iPadOS 26.0 or later)
@@ -36,20 +37,26 @@
 - App Store listings of [Locally AI](https://apps.apple.com/us/app/id6741426692), [Local Chat](https://apps.apple.com/us/app/id6504043428) and [PocketPal AI](https://apps.apple.com/us/app/id6502579498) — version, languages and requirements, checked 19 December 2026.
 - [Local AI on iPhone Guide](/power-local-llm/local-ai-on-iphone-guide) — which iPhones can run a model and how to start.
 - Compass - Local AI review: a free on-device iPhone chat app that was not found in the App Store on 19 December 2026. What it did and what to use instead.
+- Compass - Local AI vorgestellt: KI-Chat auf dem iPhone
+- Compass - Local AI: KI-Chat auf dem iPhone im Überblick
 - Compass - Local AI ist eine kostenlose Chat-App für iPhone und iPad des App-Store-Anbieters Shryas Bhurat, in dessen Copyright-Zeile Camou Labs steht. Laut Eintrag und öffentlicher README antwortet sie mit Apple Intelligence auf dem Gerät, liest angehängte Bilder per OCR auf dem Gerät und bietet ein
-- Compass - Local AI im Test: Die kostenlose iPhone-Chat-App mit Apple Intelligence war am 19.12.2026 nicht im App Store. Fakten und Alternativen.
-- Compass - Local AI im Test: eine kostenlose iPhone-Chat-App, die am 19. Dezember 2026 nicht im App Store zu finden war. Was sie bot und welche Alternativen es gibt.
+- Compass - Local AI im Überblick: Die kostenlose iPhone-Chat-App mit Apple Intelligence war am 19.12.2026 nicht im App Store. Fakten und Alternativen.
+- Compass - Local AI im Überblick: eine kostenlose iPhone-Chat-App, die am 19. Dezember 2026 nicht im App Store zu finden war. Was sie bot und welche Alternativen es gibt.
+- Compass - Local AI Überblick
 - **Compass - Local AI, eine kostenlose iPhone-Chat-App, die mit Apple Intelligence auf dem Gerät antwortete, war am 19. Dezember 2026 nicht im App Store zu finden.** **Quellcode und README stehen weiter auf GitHub; laut README ist die Websuche optional und standardmäßig aus.**
+- Laut Entwickler standardmäßig ja: Chat, OCR und Gedächtnis laufen auf dem Gerät, und nichts verlässt es, solange Sie die Websuche nicht einschalten. Für diesen Überblick wurde die App weder ausprobiert noch ihr Netzwerkverkehr geprüft.
 - War als kostenlos ohne In-App-Käufe aufgeführt; am 19. Dezember 2026 nicht im App Store zu finden.
 - Welche App Sie stattdessen nutzen können
 - Compass - Local AI ist eine kostenlose Chat-App für iPhone und iPad, die mit Apple Intelligence auf dem Gerät antwortete, angehängte Bilder per OCR las und optional im Web suchen konnte; am 19. Dezember 2026 war sie nicht im App Store zu finden.
 - Installiert wurde sie aus dem App Store. Die Antwort erzeugte das im Gerät eingebaute Modell; bei eingeschalteter Websuche sendete die App zusätzlich eine Suchanfrage an DuckDuckGo oder Brave, um Quellen zu zitieren.
+- Entwickler: Anbieter im App Store ist Shryas Bhurat, die Copyright-Zeile nennt Camou Labs; die Versionshistorie im archivierten Eintrag reicht mindestens bis zum 23. März 2026 zurück.
 - Website: Die Seite von Camou Labs führt andere Apps der Firma auf, nicht Compass; öffentlich zu Compass gibt es das GitHub-Repository und eine archivierte Kopie des App-Store-Eintrags.
 - Nicht im App Store zu finden: Am 19. Dezember 2026 meldete der Eintrag in jedem geprüften Länder-Store „nicht gefunden“, und Apples Lookup-Dienst lieferte kein Ergebnis. Den Grund kennen wir nicht. Das letzte nachprüfbare Update ist Version 6.1 vom 20. August 2026, mehr als drei Monate alt; das Proj
+- Dieser Überblick beruht auf dem App-Store-Eintrag, den Lookup-Daten von Apple und der öffentlichen README, geprüft am 26. Oktober 2026. Es gab keine praktische Nutzung, keine Netzwerkanalyse und keine Benchmarks.
 - Am 19. Dezember 2026 nicht im App Store gefunden (früher kostenloser Download ab iOS oder iPadOS 26.0)
 - Nicht gefunden (der Eintrag nannte macOS 26.0+ und Apple M1+; für iPad entwickelt, nicht für macOS geprüft)
 - Keine Seite zu Compass gefunden; [camoulabs.github.io](https://camoulabs.github.io) führt andere Apps auf
-- Getestete Version: 6.1, veröffentlicht am 20. August 2026 mit dem Hinweis „Better UI“. Version 6.0 (11. August 2026) brachte einen Denkmodus, der Denk-, Such- und Antwortschritte zeigt, kürzere Antworten, kompakte Quellen und eine stärkere Websuche. Der Eintrag führte die App als kostenlos ohne In-A
+- Geprüfter Stand laut Eintrag: Version 6.1, veröffentlicht am 20. August 2026 mit dem Hinweis „Better UI“. Version 6.0 (11. August 2026) brachte einen Denkmodus, der Denk-, Such- und Antwortschritte zeigt, kürzere Antworten, kompakte Quellen und eine stärkere Websuche. Der Eintrag führte die App als 
 - Welche App Sie stattdessen nutzen können
 - **Wenn Sie heute eine private Chat-App installieren möchten: Diese drei standen am 19. Dezember 2026 im App Store.** Sie laden offene Modelle herunter und brauchen daher mehr Speicher als Compass.
 - **[Locally AI](https://apps.apple.com/de/app/id6741426692).** Kostenlos, ab iOS 18.1, aktualisiert am 4. November 2026; der Eintrag nennt 11 App-Sprachen, darunter Deutsch.
@@ -58,6 +65,7 @@
 - Keine dieser Apps wurde hier getestet. Wer Compass selbst bauen möchte, braucht laut README Xcode 16 oder neuer und iOS 26.
 - **Wer die App noch installiert hat** und ein Apple-Intelligence-Gerät nutzt, um einfach auf dem Gerät zu chatten; neue Nutzer sollten eine Alternative wählen.
 - **Warum der Eintrag verschwunden ist.** Weder auf der Seite von Camou Labs noch im Repository haben wir eine öffentliche Mitteilung des Entwicklers gefunden.
+- **Praktisches Verhalten.** Für diesen Überblick wurden weder Antwortzeiten gemessen noch die Offline-Nutzung getestet noch die Antwortqualität bewertet, auch nicht im Denkmodus.
 - **Support und Hersteller.** Der Eintrag zeigte weder Website noch Support-Link; die Erklärung verweist auf eine Support-E-Mail auf der App-Store-Seite, die dort nicht mehr erreichbar ist.
 - Ist Compass - Local AI noch im App Store?
 - Am 19. Dezember 2026 nicht: Der Eintrag meldete „nicht gefunden“, und Apples Lookup-Dienst lieferte kein Ergebnis. Unter dem Entwicklerkonto standen weiterhin andere Apps.
@@ -80,6 +88,7 @@
 - Figuraba como gratuita y sin compras dentro de la app; no aparecía en la App Store el 19 de diciembre de 2026.
 - Compass - Local AI es una app de chat gratuita para iPhone y iPad que respondía en el dispositivo con Apple Intelligence, leía imágenes adjuntas con OCR y podía buscar en la web; el 19 de diciembre de 2026 no aparecía en la App Store.
 - Se instalaba desde la App Store. La respuesta la generaba el modelo integrado en el dispositivo; con la búsqueda web activada en Ajustes, la app enviaba además una consulta a DuckDuckGo o a Brave para citar fuentes.
+- Desarrollador: el vendedor en la App Store es Shryas Bhurat y la línea de copyright dice Camou Labs; el historial de versiones de la ficha archivada se remonta al menos al 23 de marzo de 2026.
 - Sitio web: la web de Camou Labs muestra otras apps de la empresa, no Compass; lo público sobre Compass es el repositorio de GitHub y una copia archivada de la ficha de la App Store.
 - No aparece en la App Store: el 19 de diciembre de 2026 la ficha devolvía «no encontrado» en todas las tiendas por país que probamos y el servicio de consulta de Apple no daba resultados. No sabemos el motivo. La última actualización verificable es la versión 6.1 del 20 de agosto de 2026, hace más de
 - No aparecía en la App Store el 19 de diciembre de 2026 (era una descarga gratuita para iOS o iPadOS 26.0 o posterior)
@@ -116,6 +125,7 @@
 - Quelle appli utiliser à la place
 - Compass - Local AI est une appli de chat gratuite pour iPhone et iPad qui répondait sur l’appareil avec Apple Intelligence, lisait les images jointes par OCR et pouvait chercher sur le web ; elle était introuvable sur l’App Store le 19 décembre 2026.
 - On l’installait depuis l’App Store. La réponse était produite par le modèle intégré à l’appareil ; avec la recherche web activée dans les réglages, l’appli envoyait en plus une requête à DuckDuckGo ou à Brave pour citer des sources.
+- Développeur : le vendeur sur l’App Store est Shryas Bhurat et la ligne de copyright indique Camou Labs ; l’historique des versions de la fiche archivée remonte au moins au 23 mars 2026.
 - Site web : le site de Camou Labs présente d’autres applis de l’entreprise, pas Compass ; les pages publiques sur Compass sont le dépôt GitHub et une copie archivée de la fiche App Store.
 - Introuvable sur l’App Store : le 19 décembre 2026, la fiche répondait « introuvable » dans toutes les boutiques nationales essayées et le service de recherche d’Apple ne renvoyait aucun résultat. Nous n’en connaissons pas la raison. La dernière mise à jour vérifiable est la version 6.1 du 20 août 20
 - Introuvable sur l’App Store le 19 décembre 2026 (téléchargement auparavant gratuit, iOS ou iPadOS 26.0 ou ultérieur)
@@ -152,6 +162,7 @@
 - 掲載時は無料でアプリ内課金の記載なし。2026年12月19日時点ではApp Storeで見つかりません。
 - Compass - Local AIは、Apple Intelligenceで端末内に回答し、添付画像をOCRで読み取り、任意でWeb検索もできた無料のiPhone・iPad向けチャットアプリです。2026年12月19日時点でApp Storeに見つかりません。
 - App Storeからインストールするアプリでした。回答は端末に内蔵されたモデルが生成し、設定でWeb検索をオンにすると、出典を示すために検索クエリもDuckDuckGoまたはBraveに送られました。
+- 開発元:App Storeの販売元はShryas Bhurat、著作権表記はCamou Labsです。アーカイブ版の掲載ページのバージョン履歴は、少なくとも2026年3月23日までさかのぼります。
 - Webサイト:Camou Labsのサイトには同社の他のアプリが掲載されていますが、Compassはありません。Compassの公開情報はGitHubリポジトリと、App Store掲載ページの保存版です。
 - App Storeで見つかりません。2026年12月19日、確認した各国のストアで掲載ページは「見つからない」となり、Appleのルックアップサービスも結果を返しませんでした。理由は分かりません。確認できる最後の更新は2026年8月20日のバージョン6.1で、3か月以上前のため、開発が止まっている可能性があります。利用を前提にする前に入手できるかご確認ください。
 - 2026年12月19日時点でApp Storeに見つかりません(以前はiOS・iPadOS 26.0以降向けの無料ダウンロード)
@@ -187,6 +198,7 @@
 - Aparecia como gratuito e sem compras no app; não foi encontrado na App Store em 19 de dezembro de 2026.
 - O Compass - Local AI é um app de chat gratuito para iPhone e iPad que respondia no aparelho com o Apple Intelligence, lia imagens anexadas com OCR e podia pesquisar na web; em 19 de dezembro de 2026 não foi encontrado na App Store.
 - Ele era instalado pela App Store. A resposta era gerada pelo modelo embutido no aparelho; com a busca na web ativada em Ajustes, o app também enviava uma consulta ao DuckDuckGo ou ao Brave para citar fontes.
+- Desenvolvedor: o vendedor na App Store é Shryas Bhurat e a linha de copyright cita a Camou Labs; o histórico de versões da página arquivada remonta pelo menos a 23 de março de 2026.
 - Site: o site da Camou Labs mostra outros apps da empresa, não o Compass; o que há de público sobre o Compass é o repositório no GitHub e uma cópia arquivada da página da App Store.
 - Não encontrado na App Store: em 19 de dezembro de 2026, a página retornava "não encontrado" em todas as lojas por país que testamos e o serviço de consulta da Apple não trazia resultado. Não sabemos o motivo. A última atualização verificável é a versão 6.1, de 20 de agosto de 2026, há mais de três m
 - Não encontrado na App Store em 19 de dezembro de 2026 (era um download gratuito para iOS ou iPadOS 26.0 ou posterior)
@@ -223,6 +235,7 @@
 - ما الذي تستخدمه بدلًا منه
 - Compass - Local AI تطبيق دردشة مجاني لـ iPhone وiPad كان يجيب على الجهاز عبر Apple Intelligence ويقرأ الصور المرفقة بـ OCR ويمكنه البحث على الويب اختياريًا؛ ولم يُعثر عليه في App Store يوم 19 ديسمبر 2026.
 - كان يُثبَّت من App Store. وكان النموذج المدمج في الجهاز يولّد الإجابة؛ ومع تفعيل البحث على الويب من الإعدادات كان التطبيق يرسل أيضًا استعلامًا إلى DuckDuckGo أو Brave لإرفاق المصادر.
+- المطوّر: البائع في App Store هو Shryas Bhurat ويذكر سطر حقوق النشر Camou Labs؛ ويعود سجل الإصدارات في الصفحة المؤرشفة إلى 23 مارس 2026 على الأقل.
 - الموقع: يعرض موقع Camou Labs تطبيقات أخرى للشركة وليس Compass؛ وما هو متاح علنًا عن Compass هو مستودع GitHub ونسخة مؤرشفة من صفحة App Store.
 - غير موجود في App Store: في 19 ديسمبر 2026 أعادت الصفحة «غير موجود» في كل متاجر الدول التي جرّبناها ولم تُرجع خدمة البحث من Apple أي نتيجة. لا نعرف السبب. آخر تحديث يمكن التحقق منه هو الإصدار 6.1 بتاريخ 20 أغسطس 2026، أي منذ أكثر من ثلاثة أشهر، وقد يكون المشروع بلا صيانة. تحقق من توفره قبل الاعتماد ع
 - لم يُعثر عليه في App Store يوم 19 ديسمبر 2026 (كان تنزيلًا مجانيًا لـ iOS أو iPadOS بالإصدار 26.0 أو أحدث)
@@ -259,15 +272,16 @@
 - 页面曾显示免费、无应用内购买;2026 年 12 月 19 日在 App Store 中已找不到。
 - Compass - Local AI 是一款免费的 iPhone 和 iPad 聊天应用,曾借助 Apple Intelligence 在设备上作答、用 OCR 读取附加图片并可选搜索网页;2026 年 12 月 19 日在 App Store 中已找不到。
 - 它曾通过 App Store 安装。答案由设备内置的模型生成;在设置中开启网页搜索后,应用还会向 DuckDuckGo 或 Brave 发送搜索查询,以便标注来源。
+- 开发方:App Store 卖家为 Shryas Bhurat,版权行写的是 Camou Labs;存档页面的版本历史至少可追溯到 2026 年 3 月 23 日。
 - 网站:Camou Labs 网站列出了该公司的其他应用,但没有 Compass;关于 Compass 的公开页面只有 GitHub 仓库和 App Store 页面的存档。
 - App Store 中已找不到:2026 年 12 月 19 日,我们尝试的各国商店页面均显示“未找到”,Apple 查询服务也没有返回结果。原因不明。可核实的最后一次更新是 2026 年 8 月 20 日的 6.1 版,距今超过三个月,项目可能已无人维护。依赖它之前请先确认能否获取。
 - 2026 年 12 月 19 日在 App Store 中已找不到(此前为免费下载,需 iOS 或 iPadOS 26.0 及以上)
 - 未找到(页面曾写明 macOS 26.0 及以上、Apple M1 及以上;为 iPad 设计,未针对 macOS 验证)
 - 未找到 Compass 页面;[camoulabs.github.io](https://camoulabs.github.io) 列出的是其他应用
 - 评测版本:6.1,发布于 2026 年 8 月 20 日,更新说明为 “Better UI”。6.0 版(2026 年 8 月 11 日)加入了显示思考、搜索和回答步骤的思考模式、更简短的回答、紧凑的来源显示和更强的网页搜索。商店页面曾显示该应用免费,未列出应用内购买。
-- **如果你现在想安装一款私密聊天应用,以下三款在 2026 年 12 月 19 日仍在 App Store 上架。** 它们需要下载开放模型,因此占用空间比 Compass 大。
-- **[Locally AI](https://apps.apple.com/cn/app/id6741426692)。** 免费,需 iOS 18.1 及以上,2026 年 11 月 4 日更新;商店页面列出 11 种应用语言,包括中文。
-- **[Local Chat](https://apps.apple.com/cn/app/id6504043428)。** 免费安装,可选应用内购买,需 iOS 26.0 及以上,聊天功能需 iPhone 12 及以上,2026 年 9 月 21 日更新;支持 33 种语言,包括中文。
+- **2026 年 12 月 19 日,以下三款中只有 PocketPal AI 能在中国区 App Store 找到;Locally AI 和 Local Chat 在美国区等其他商店上架。** 它们需要下载开放模型,因此占用空间比 Compass 大。
+- **[Locally AI](https://apps.apple.com/us/app/id6741426692)。** 免费,需 iOS 18.1 及以上,2026 年 11 月 4 日更新;商店页面列出 11 种应用语言,包括中文。
+- **[Local Chat](https://apps.apple.com/us/app/id6504043428)。** 免费安装,可选应用内购买,需 iOS 26.0 及以上,聊天功能需 iPhone 12 及以上,2026 年 9 月 21 日更新;支持 33 种语言,包括中文。
 - **[PocketPal AI](https://apps.apple.com/cn/app/id6502579498)。** 免费开源,也有 Android 版,2026 年 12 月 5 日更新;商店页面只显示英语。
 - 本文未试用以上任何应用。若想自己构建 Compass,README 要求 Xcode 16 及以上和 iOS 26。
 - **仍装有该应用**、使用支持 Apple Intelligence 的设备、想要简单设备端聊天的用户;新用户应选择替代应用。
@@ -284,7 +298,7 @@
 - [Apple 提供的 Compass - Local AI 查询数据](https://itunes.apple.com/lookup?id=6760742955&country=us) — 2026 年 12 月 19 日无返回结果。
 - [Camou Labs 网站](https://camoulabs.github.io) — 公司列出的应用,2026 年 12 月 19 日查看。
 - [Apple:Apple Intelligence 支持的设备](https://support.apple.com/en-us/121115) — 2026 年 12 月 19 日查看。
-- [Locally AI](https://apps.apple.com/cn/app/id6741426692)、[Local Chat](https://apps.apple.com/cn/app/id6504043428) 和 [PocketPal AI](https://apps.apple.com/cn/app/id6502579498) 的 App Store 页面 — 版本、语言和系统要求,2026 年 12 月 19 日查看。
+- [Locally AI](https://apps.apple.com/us/app/id6741426692)、[Local Chat](https://apps.apple.com/us/app/id6504043428) 和 [PocketPal AI](https://apps.apple.com/cn/app/id6502579498) 的 App Store 页面 — 版本、语言和系统要求,2026 年 12 月 19 日查看。
 - [iPhone 本地 AI 指南](/zh/power-local-llm/local-ai-on-iphone-guide) — 哪些 iPhone 能运行模型以及如何上手。
 - Compass - Local AI는 App Store 판매자 Shryas Bhurat(저작권 표기는 Camou Labs)이 제공하는 iPhone·iPad용 무료 채팅 앱입니다. 스토어 페이지와 공개 README에 따르면 Apple Intelligence로 기기에서 답하고, 첨부한 이미지를 기기 내 OCR로 읽으며, 선택적으로 웹 검색도 제공합니다. 이 리뷰는 2026년 10월 26일에 확인한 스토어 페이지와 README를 바탕으로 합니다. 2026년 12월 19일 현재 이 앱은 App Store에서 찾을 수 없었습니다. 아래 스토어
 - Compass - Local AI 리뷰: Apple Intelligence 무료 iPhone 채팅 앱은 2026년 12월 19일 App Store에 없었습니다. 사실과 대안 앱을 정리합니다.
@@ -293,6 +307,7 @@
 - 무료이며 인앱 구입이 없다고 표시되었으나, 2026년 12월 19일 App Store에서 찾을 수 없었습니다.
 - Compass - Local AI는 Apple Intelligence로 기기에서 답하고 첨부 이미지를 OCR로 읽으며 선택적으로 웹 검색을 하던 iPhone·iPad용 무료 채팅 앱입니다. 2026년 12월 19일 App Store에서 찾을 수 없었습니다.
 - App Store에서 설치하던 앱입니다. 답변은 기기에 내장된 모델이 만들었고, 설정에서 웹 검색을 켜면 출처 인용을 위해 검색어도 DuckDuckGo 또는 Brave로 전송했습니다.
+- 개발 주체: App Store 판매자는 Shryas Bhurat이고 저작권 표기는 Camou Labs입니다. 보관된 페이지의 버전 기록은 적어도 2026년 3월 23일까지 거슬러 올라갑니다.
 - 웹사이트: Camou Labs 사이트에는 회사의 다른 앱만 있고 Compass는 없습니다. Compass의 공개 자료는 GitHub 저장소와 App Store 페이지의 보관본입니다.
 - App Store에서 찾을 수 없습니다. 2026년 12월 19일 확인한 모든 국가 스토어에서 페이지가 "찾을 수 없음"으로 나왔고 Apple 조회 서비스도 결과를 반환하지 않았습니다. 이유는 알 수 없습니다. 확인 가능한 마지막 업데이트는 2026년 8월 20일의 6.1 버전으로 3개월이 넘어, 프로젝트가 더 이상 관리되지 않을 수 있습니다. 사용을 전제로 하기 전에 받을 수 있는지 확인하시기 바랍니다.
 - 2026년 12월 19일 App Store에서 찾을 수 없음(이전에는 iOS 또는 iPadOS 26.0 이상용 무료 다운로드)

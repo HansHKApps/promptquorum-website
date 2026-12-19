@@ -133,7 +133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Developer: the App Store seller is Shryas Bhurat and the copyright line reads Camou Labs; the first release came on 29 March 2026.',
+          'Developer: the App Store seller is Shryas Bhurat and the copyright line reads Camou Labs; the version history in the archived listing goes back to at least 23 March 2026.',
           'Requirements: iOS or iPadOS 26.0 or later; the full Apple Intelligence experience needs a device that supports it.',
           'Source: the code is public on GitHub, but the repository has no licence file and no published releases.',
           'Website: the Camou Labs site lists other apps from the company, not Compass; the public pages for Compass are the GitHub repository and an archived copy of the App Store listing.',
@@ -438,16 +438,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-04-26',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/compass-local-ai-review-hero-de.webp',
-    title: 'Compass - Local AI im Test: Kostenloser KI-Chat auf dem iPhone',
-    seoTitle: 'Compass - Local AI im Test: KI-Chat auf dem iPhone',
+    title: 'Compass - Local AI vorgestellt: KI-Chat auf dem iPhone',
+    seoTitle: 'Compass - Local AI: KI-Chat auf dem iPhone im Überblick',
     intro: 'Compass - Local AI ist eine kostenlose Chat-App für iPhone und iPad des App-Store-Anbieters Shryas Bhurat, in dessen Copyright-Zeile Camou Labs steht. Laut Eintrag und öffentlicher README antwortet sie mit Apple Intelligence auf dem Gerät, liest angehängte Bilder per OCR auf dem Gerät und bietet eine optionale Websuche. Dieser Test gibt Store-Eintrag und README wieder, wie am 26. Oktober 2026 geprüft. Am 19. Dezember 2026 war die App nicht mehr im App Store zu finden; die Store-Angaben unten geben den Eintrag mit Stand 26. Oktober 2026 wieder.',
-    metaDescription: 'Compass - Local AI im Test: Die kostenlose iPhone-Chat-App mit Apple Intelligence war am 19.12.2026 nicht im App Store. Fakten und Alternativen.',
-    twitterDescription: 'Compass - Local AI im Test: eine kostenlose iPhone-Chat-App, die am 19. Dezember 2026 nicht im App Store zu finden war. Was sie bot und welche Alternativen es gibt.',
+    metaDescription: 'Compass - Local AI im Überblick: Die kostenlose iPhone-Chat-App mit Apple Intelligence war am 19.12.2026 nicht im App Store. Fakten und Alternativen.',
+    twitterDescription: 'Compass - Local AI im Überblick: eine kostenlose iPhone-Chat-App, die am 19. Dezember 2026 nicht im App Store zu finden war. Was sie bot und welche Alternativen es gibt.',
     audience: 'iPhone- und iPad-Nutzer, die wissen möchten, ob Compass - Local AI Chats wirklich auf dem Gerät hält, was die optionale Websuche nach außen sendet und was die Quellen bestätigen und was nicht.',
     readTime: '6 Min. Lesezeit',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'Compass - Local AI Test',
+    primaryTerm: 'Compass - Local AI Überblick',
     targetKeywords: [
       'compass local ai test',
       'compass local ai app',
@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Bleiben meine Chats in Compass auf dem iPhone?',
-        answer: 'Laut Entwickler standardmäßig ja: Chat, OCR und Gedächtnis laufen auf dem Gerät, und nichts verlässt es, solange Sie die Websuche nicht einschalten. Dieser Test hat die App weder ausprobiert noch ihren Netzwerkverkehr geprüft.',
+        answer: 'Laut Entwickler standardmäßig ja: Chat, OCR und Gedächtnis laufen auf dem Gerät, und nichts verlässt es, solange Sie die Websuche nicht einschalten. Für diesen Überblick wurde die App weder ausprobiert noch ihr Netzwerkverkehr geprüft.',
         bullets: [
           'War als kostenlos ohne In-App-Käufe aufgeführt; am 19. Dezember 2026 nicht im App Store zu finden.',
           'Nutzt Apples Foundation Models, wo Apple Intelligence verfügbar ist, und einen schlanken Ersatz auf anderen Geräten.',
@@ -549,7 +549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Entwickler: Anbieter im App Store ist Shryas Bhurat, die Copyright-Zeile nennt Camou Labs; die erste Version erschien am 29. März 2026.',
+          'Entwickler: Anbieter im App Store ist Shryas Bhurat, die Copyright-Zeile nennt Camou Labs; die Versionshistorie im archivierten Eintrag reicht mindestens bis zum 23. März 2026 zurück.',
           'Voraussetzungen: iOS oder iPadOS 26.0 oder neuer; das volle Apple-Intelligence-Erlebnis braucht ein Gerät, das es unterstützt.',
           'Quellcode: Der Code ist auf GitHub öffentlich, das Repository enthält aber keine Lizenzdatei und keine veröffentlichten Releases.',
           'Website: Die Seite von Camou Labs führt andere Apps der Firma auf, nicht Compass; öffentlich zu Compass gibt es das GitHub-Repository und eine archivierte Kopie des App-Store-Eintrags.',
@@ -561,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'note',
-            text: 'Dieser Test beruht auf dem App-Store-Eintrag, den Lookup-Daten von Apple und der öffentlichen README, geprüft am 26. Oktober 2026. Es gab keine praktische Nutzung, keine Netzwerkanalyse und keine Benchmarks.',
+            text: 'Dieser Überblick beruht auf dem App-Store-Eintrag, den Lookup-Daten von Apple und der öffentlichen README, geprüft am 26. Oktober 2026. Es gab keine praktische Nutzung, keine Netzwerkanalyse und keine Benchmarks.',
           },
         ],
       },
@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Bezugsquelle: '[Datenschutzerklärung von Compass](https://github.com/CamouLabs/Compass#privacy-policy) (ein Abschnitt der Repository-README)',
           },
         ],
-        note: 'Getestete Version: 6.1, veröffentlicht am 20. August 2026 mit dem Hinweis „Better UI“. Version 6.0 (11. August 2026) brachte einen Denkmodus, der Denk-, Such- und Antwortschritte zeigt, kürzere Antworten, kompakte Quellen und eine stärkere Websuche. Der Eintrag führte die App als kostenlos ohne In-App-Käufe.',
+        note: 'Geprüfter Stand laut Eintrag: Version 6.1, veröffentlicht am 20. August 2026 mit dem Hinweis „Better UI“. Version 6.0 (11. August 2026) brachte einen Denkmodus, der Denk-, Such- und Antwortschritte zeigt, kürzere Antworten, kompakte Quellen und eine stärkere Websuche. Der Eintrag führte die App als kostenlos ohne In-App-Käufe.',
       },
       alternativesNow: {
         id: 'alternatives-now',
@@ -674,7 +674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was wir nicht prüfen konnten',
         items: [
           '**Warum der Eintrag verschwunden ist.** Weder auf der Seite von Camou Labs noch im Repository haben wir eine öffentliche Mitteilung des Entwicklers gefunden.',
-          '**Praktisches Verhalten.** Dieser Test hat weder Antwortzeiten gemessen noch die Offline-Nutzung getestet noch die Antwortqualität bewertet, auch nicht im Denkmodus.',
+          '**Praktisches Verhalten.** Für diesen Überblick wurden weder Antwortzeiten gemessen noch die Offline-Nutzung getestet noch die Antwortqualität bewertet, auch nicht im Denkmodus.',
           '**Das Ersatzmodell.** Die README nennt es schlank, benennt es aber nicht und sagt nicht, wie es sich zu Apple Intelligence verhält.',
           '**Die Lizenz.** Das Repository enthält keine LICENSE-Datei; die Bedingungen für eine Wiederverwendung des Codes sind daher unklar.',
           '**Store-Version und Repository.** Es gibt weder Releases noch Tags, und der letzte Push ins Repository (11. August 2026) liegt vor Version 6.1 vom 20. August 2026.',
@@ -901,7 +901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Desarrollador: el vendedor en la App Store es Shryas Bhurat y la línea de copyright dice Camou Labs; la primera versión salió el 29 de marzo de 2026.',
+          'Desarrollador: el vendedor en la App Store es Shryas Bhurat y la línea de copyright dice Camou Labs; el historial de versiones de la ficha archivada se remonta al menos al 23 de marzo de 2026.',
           'Requisitos: iOS o iPadOS 26.0 o posterior; la experiencia completa de Apple Intelligence necesita un dispositivo compatible.',
           'Código: el código es público en GitHub, pero el repositorio no tiene archivo de licencia ni versiones publicadas.',
           'Sitio web: la web de Camou Labs muestra otras apps de la empresa, no Compass; lo público sobre Compass es el repositorio de GitHub y una copia archivada de la ficha de la App Store.',
@@ -1253,7 +1253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Développeur : le vendeur sur l’App Store est Shryas Bhurat et la ligne de copyright indique Camou Labs ; la première version est sortie le 29 mars 2026.',
+          'Développeur : le vendeur sur l’App Store est Shryas Bhurat et la ligne de copyright indique Camou Labs ; l’historique des versions de la fiche archivée remonte au moins au 23 mars 2026.',
           'Prérequis : iOS ou iPadOS 26.0 ou version ultérieure ; l’expérience complète d’Apple Intelligence exige un appareil compatible.',
           'Code source : le code est public sur GitHub, mais le dépôt n’a ni fichier de licence ni version publiée.',
           'Site web : le site de Camou Labs présente d’autres applis de l’entreprise, pas Compass ; les pages publiques sur Compass sont le dépôt GitHub et une copie archivée de la fiche App Store.',
@@ -1605,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '開発元:App Storeの販売元はShryas Bhurat、著作権表記はCamou Labsです。最初のリリースは2026年3月29日でした。',
+          '開発元:App Storeの販売元はShryas Bhurat、著作権表記はCamou Labsです。アーカイブ版の掲載ページのバージョン履歴は、少なくとも2026年3月23日までさかのぼります。',
           '動作条件:iOSまたはiPadOS 26.0以降。Apple Intelligenceの全機能には、対応する端末が必要です。',
           'ソースコード:コードはGitHubで公開されていますが、リポジトリにはライセンスファイルも公開リリースもありません。',
           'Webサイト:Camou Labsのサイトには同社の他のアプリが掲載されていますが、Compassはありません。Compassの公開情報はGitHubリポジトリと、App Store掲載ページの保存版です。',
@@ -1957,7 +1957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Desenvolvedor: o vendedor na App Store é Shryas Bhurat e a linha de copyright cita a Camou Labs; a primeira versão saiu em 29 de março de 2026.',
+          'Desenvolvedor: o vendedor na App Store é Shryas Bhurat e a linha de copyright cita a Camou Labs; o histórico de versões da página arquivada remonta pelo menos a 23 de março de 2026.',
           'Requisitos: iOS ou iPadOS 26.0 ou posterior; a experiência completa do Apple Intelligence exige um aparelho compatível.',
           'Código: o código é público no GitHub, mas o repositório não tem arquivo de licença nem releases publicadas.',
           'Site: o site da Camou Labs mostra outros apps da empresa, não o Compass; o que há de público sobre o Compass é o repositório no GitHub e uma cópia arquivada da página da App Store.',
@@ -2309,7 +2309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'المطوّر: البائع في App Store هو Shryas Bhurat ويذكر سطر حقوق النشر Camou Labs؛ وصدر أول إصدار في 29 مارس 2026.',
+          'المطوّر: البائع في App Store هو Shryas Bhurat ويذكر سطر حقوق النشر Camou Labs؛ ويعود سجل الإصدارات في الصفحة المؤرشفة إلى 23 مارس 2026 على الأقل.',
           'المتطلبات: iOS أو iPadOS بالإصدار 26.0 أو أحدث؛ وتتطلب التجربة الكاملة لـ Apple Intelligence جهازًا يدعمه.',
           'الشيفرة: الشيفرة المصدرية عامة على GitHub، لكن المستودع بلا ملف ترخيص وبلا إصدارات منشورة.',
           'الموقع: يعرض موقع Camou Labs تطبيقات أخرى للشركة وليس Compass؛ وما هو متاح علنًا عن Compass هو مستودع GitHub ونسخة مؤرشفة من صفحة App Store.',
@@ -2661,7 +2661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '开发方:App Store 卖家为 Shryas Bhurat,版权行写的是 Camou Labs;首个版本发布于 2026 年 3 月 29 日。',
+          '开发方:App Store 卖家为 Shryas Bhurat,版权行写的是 Camou Labs;存档页面的版本历史至少可追溯到 2026 年 3 月 23 日。',
           '系统要求:iOS 或 iPadOS 26.0 及以上;完整的 Apple Intelligence 体验需要支持它的设备。',
           '源代码:代码在 GitHub 上公开,但仓库没有许可证文件,也没有发布版本。',
           '网站:Camou Labs 网站列出了该公司的其他应用,但没有 Compass;关于 Compass 的公开页面只有 GitHub 仓库和 App Store 页面的存档。',
@@ -2734,11 +2734,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'alternatives-now',
         title: '可以改用哪些应用',
         content: [
-          '**如果你现在想安装一款私密聊天应用,以下三款在 2026 年 12 月 19 日仍在 App Store 上架。** 它们需要下载开放模型,因此占用空间比 Compass 大。',
+          '**2026 年 12 月 19 日,以下三款中只有 PocketPal AI 能在中国区 App Store 找到;Locally AI 和 Local Chat 在美国区等其他商店上架。** 它们需要下载开放模型,因此占用空间比 Compass 大。',
         ],
         items: [
-          '**[Locally AI](https://apps.apple.com/cn/app/id6741426692)。** 免费,需 iOS 18.1 及以上,2026 年 11 月 4 日更新;商店页面列出 11 种应用语言,包括中文。',
-          '**[Local Chat](https://apps.apple.com/cn/app/id6504043428)。** 免费安装,可选应用内购买,需 iOS 26.0 及以上,聊天功能需 iPhone 12 及以上,2026 年 9 月 21 日更新;支持 33 种语言,包括中文。',
+          '**[Locally AI](https://apps.apple.com/us/app/id6741426692)。** 免费,需 iOS 18.1 及以上,2026 年 11 月 4 日更新;商店页面列出 11 种应用语言,包括中文。',
+          '**[Local Chat](https://apps.apple.com/us/app/id6504043428)。** 免费安装,可选应用内购买,需 iOS 26.0 及以上,聊天功能需 iPhone 12 及以上,2026 年 9 月 21 日更新;支持 33 种语言,包括中文。',
           '**[PocketPal AI](https://apps.apple.com/cn/app/id6502579498)。** 免费开源,也有 Android 版,2026 年 12 月 5 日更新;商店页面只显示英语。',
         ],
         note: '本文未试用以上任何应用。若想自己构建 Compass,README 要求 Xcode 16 及以上和 iOS 26。',
@@ -2876,7 +2876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Apple 提供的 Compass - Local AI 查询数据](https://itunes.apple.com/lookup?id=6760742955&country=us) — 2026 年 12 月 19 日无返回结果。',
           '[Camou Labs 网站](https://camoulabs.github.io) — 公司列出的应用,2026 年 12 月 19 日查看。',
           '[Apple:Apple Intelligence 支持的设备](https://support.apple.com/en-us/121115) — 2026 年 12 月 19 日查看。',
-          '[Locally AI](https://apps.apple.com/cn/app/id6741426692)、[Local Chat](https://apps.apple.com/cn/app/id6504043428) 和 [PocketPal AI](https://apps.apple.com/cn/app/id6502579498) 的 App Store 页面 — 版本、语言和系统要求,2026 年 12 月 19 日查看。',
+          '[Locally AI](https://apps.apple.com/us/app/id6741426692)、[Local Chat](https://apps.apple.com/us/app/id6504043428) 和 [PocketPal AI](https://apps.apple.com/cn/app/id6502579498) 的 App Store 页面 — 版本、语言和系统要求,2026 年 12 月 19 日查看。',
         ],
       },
       relatedReading: {
@@ -3013,7 +3013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '개발 주체: App Store 판매자는 Shryas Bhurat이고 저작권 표기는 Camou Labs입니다. 첫 버전은 2026년 3월 29일에 나왔습니다.',
+          '개발 주체: App Store 판매자는 Shryas Bhurat이고 저작권 표기는 Camou Labs입니다. 보관된 페이지의 버전 기록은 적어도 2026년 3월 23일까지 거슬러 올라갑니다.',
           '요구 사항: iOS 또는 iPadOS 26.0 이상이며, Apple Intelligence 기능을 모두 쓰려면 이를 지원하는 기기가 필요합니다.',
           '소스 코드: 코드는 GitHub에 공개되어 있지만 저장소에 라이선스 파일도 공개 릴리스도 없습니다.',
           '웹사이트: Camou Labs 사이트에는 회사의 다른 앱만 있고 Compass는 없습니다. Compass의 공개 자료는 GitHub 저장소와 App Store 페이지의 보관본입니다.',
