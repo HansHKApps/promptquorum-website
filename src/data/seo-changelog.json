@@ -112837,5 +112837,34 @@
       "period": "2026-11-22..2026-12-19 (EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "39fd0ed3-5372-4bcb-926f-7a231f610771",
+    "slug": "yovoice-review",
+    "date": "2026-12-19T14:20:58.044Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "YoVoice review: free Apache-2.0 local studio for text-to-speech, voice cloning and AI music on Mac, Windows and Linux, with CLI and MCP. Not tested.",
+        "new": "YoVoice review (leemysw/yovoice on GitHub): free local AI studio for text-to-speech, voice cloning and music on Mac, Windows and Linux. Not tested."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do YoVoice: estúdio local gratuito (Apache-2.0) de texto em fala, clonagem de voz e música com IA no Mac, Windows e Linux, com CLI e MCP.",
+        "new": "Análise do YoVoice: estúdio local gratuito (Apache-2.0) de texto em fala, clonagem de voz e música com IA no Mac, Windows e Linux. Não testado."
+      }
+    ],
+    "reason": "Full refresh: v0.10.0, hardware values, data flow; EN meta names leemysw/yovoice on GitHub; PT meta says not tested",
+    "queries": [
+      "yovoice; yovoice github; leemysw/yovoice"
+    ],
+    "baseline": {
+      "position": 13.3,
+      "impressions": 279,
+      "clicks": 1,
+      "ctr": 0.0035842293906810036,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
