@@ -20,7 +20,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       heroImage: '/images/seo-meets-ai-overview-hero-en.webp',
       title: 'SEO Meets AI: What GEO Adds to the Old Playbook',
       leadAnswerBlock: '**Generative Engine Optimization (GEO) structures content so AI search engines such as ChatGPT, Perplexity, Gemini and Claude can quote and cite it. It builds on traditional SEO rather than replacing it: ranking helps you get found, clear answers help you get cited.**',
-      intro: '**Generative Engine Optimization (GEO) is the practice of structuring content so AI search engines (ChatGPT, Perplexity, Gemini, Claude) cite it when synthesizing answers — adding to the traditional SEO goal of ranking among Google\'s blue links a second goal: being named in the 2–7 sources an AI quotes per response.**\n\nGEO does not replace traditional SEO; it adds a second optimization layer for a search landscape where AI platforms still send under 1% of website traffic (0.32% in SE Ranking\'s 2026 data) but grew 796% in two years (WebFX).',
+      intro: '**Generative Engine Optimization (GEO) is the practice of structuring content so AI search engines (ChatGPT, Perplexity, Gemini, Claude) cite it when synthesizing answers — adding to the traditional SEO goal of ranking among Google\'s blue links a second goal: being named among the few sources an AI answer cites.**\n\nGEO does not replace traditional SEO; it adds a second optimization layer for a search landscape where AI platforms still send under 1% of website traffic (0.32% in SE Ranking\'s 2026 data) but grew 796% in two years (WebFX).',
       publishDate: '2026-03-23',
       dateModified: '2026-12-19',
       lastFactChecked: '2026-12-19 against Google Search Central, OpenAI, Anthropic and Perplexity crawler documentation, SE Ranking (June 2026) and WebFX (March 2026)',
@@ -97,7 +97,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Does AI search traffic convert better than organic search?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Somewhat on average, and by much more in some B2B cases. A WebFX analysis of 2.3 billion sessions found generative AI visitors completed a measurable action in 54.15% of sessions vs. 45.23% for organic search. Ahrefs reported 23× higher conversion rates from AI search for its own site. For e-commerce, the evidence is mixed — an analysis of 973 e-commerce sites reported by Practical Ecommerce found AI search converted worse than organic. The advantage is clearest for B2B and high-consideration purchases.',
+              text: 'Somewhat on average, and by much more in some cases. A WebFX analysis of 2.3 billion sessions found generative AI visitors completed a measurable action in 54.15% of sessions vs. 45.23% for organic search. Ahrefs reported 23× higher conversion rates from AI search for its own site. For e-commerce, the evidence is mixed — an analysis of 973 e-commerce sites reported by Practical Ecommerce found ChatGPT referrals converted worse than organic search (it covered ChatGPT only).',
             },
           },
           {
@@ -113,7 +113,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'How fast is AI search growing?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Generative AI traffic grew 796% from January 2024 to December 2025, with session conversions growing 6,432% in the same period. AI-generated traffic to U.S. retail sites increased 4,700% year-over-year as of July 2025. Despite this growth, WebFX found that generative AI accounts for only 0.18% of total web sessions — direct (35.51%) and organic search (27.12%) still dominate. SE Ranking, tracking 101,574 websites from January 2025 to April 2026, measured AI platforms at 0.32% of total website traffic, with ChatGPT delivering 74.78% of that AI referral traffic.',
+              text: 'Generative AI traffic grew 796% from January 2024 to December 2025, with conversions up 6,432% year-over-year. AI-generated traffic to U.S. retail sites increased 4,700% year-over-year as of July 2025. Despite this growth, WebFX found that generative AI accounts for only 0.18% of total web sessions — direct (35.51%) and organic search (27.12%) still dominate. SE Ranking, tracking 101,574 websites from January to April 2026, measured AI platforms at 0.32% of total website traffic, with ChatGPT delivering 74.78% of that AI referral traffic.',
             },
           },
           {
@@ -121,7 +121,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Is SEO still relevant in the age of AI search?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes — traditional SEO is the foundation for GEO, not an alternative to it. Google says a page must be indexed and snippet-eligible, on a site included in its generative AI features (the Search Console default), to appear in AI Overviews and AI Mode, with no other technical requirements, so crawlability, indexing and content quality come first. E-E-A-T (Experience, Expertise, Authoritativeness and Trustworthiness) signals that boost traditional rankings also strengthen AI citation probability. The two disciplines share foundational requirements — the difference is that GEO adds answer-first structure, entity density, and schema markup as additional layers.',
+              text: 'Yes — traditional SEO is the foundation for GEO, not an alternative to it. Google says a page must be indexed and snippet-eligible, on a site included in its generative AI features (the Search Console default), to appear in AI Overviews and AI Mode, with no other technical requirements, so crawlability, indexing and content quality come first. E-E-A-T (Experience, Expertise, Authoritativeness and Trustworthiness) signals that support traditional rankings may also help AI citation. The two disciplines share foundational requirements — the difference is that GEO adds answer-first structure, entity density, and schema markup as additional layers.',
             },
           },
           {
@@ -129,7 +129,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'What\'s the first step to optimize my content for GEO?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Start by auditing your current content through an AI lens: take 10 of your highest-traffic pages and query ChatGPT, Perplexity, and Google AI Overviews with questions related to your topic. Check whether your content is cited or recommended. This identifies gaps where you\'re not appearing in AI answers. From there, prioritize adding JSON-LD schema markup (Article and FAQPage are highest-impact), restructuring content to answer-first format, and adding FAQ sections that anticipate sub-questions AI systems decompose from broader user queries.',
+              text: 'Start by auditing your current content through an AI lens: take 10 of your highest-traffic pages and query ChatGPT, Perplexity, and Google AI Overviews with questions related to your topic. Check whether your content is cited or recommended. This identifies gaps where you\'re not appearing in AI answers. From there, prioritize restructuring content to answer-first format with standalone paragraphs and adding FAQ sections that anticipate sub-questions AI systems decompose from broader user queries. Article and FAQPage JSON-LD helps describe the page.',
             },
           },
           {
@@ -161,7 +161,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Is GEO different from AEO (Answer Engine Optimization)?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GEO and AEO are closely related but not identical. AEO focuses on optimizing for direct answer boxes and featured snippets in traditional search engines. GEO specifically targets generative AI engines (ChatGPT, Gemini, Perplexity, Claude) that synthesize answers from multiple sources using RAG pipelines. GEO requires answer-first structure, schema markup, and entity density — AEO techniques overlap significantly, but GEO adds the requirement of standalone, extractable paragraphs that can be cited out of context.',
+              text: 'GEO and AEO are closely related but not identical. AEO focuses on optimizing for direct answer boxes and featured snippets in traditional search engines. GEO specifically targets generative AI engines (ChatGPT, Gemini, Perplexity, Claude) that synthesize answers from multiple sources using RAG pipelines. GEO benefits from answer-first structure and standalone paragraphs that can be cited out of context; schema markup helps describe the page. AEO techniques overlap significantly.',
             },
           },
           {
@@ -221,7 +221,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: 'GEO vs. SEO: Two Different Games',
           content: [
-            '**Traditional SEO earns a slot among 10 blue links; GEO earns a citation among the 2—7 sources an AI model typically names in a single synthesized answer.** The ranking signals, content formats, and success metrics are fundamentally different. Understanding how [AI systems work and their limitations](/prompt-engineering/ai-limitations-what-llms-cant-do) is essential to optimizing for GEO.',
+            '**Traditional SEO earns a slot among 10 blue links; GEO earns a place among the few sources an AI answer cites.** The ranking signals, content formats, and success metrics are fundamentally different. Understanding how [AI systems work and their limitations](/prompt-engineering/ai-limitations-what-llms-cant-do) is essential to optimizing for GEO.',
           ],
           callouts: [
             {
@@ -244,8 +244,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         conversionAnalysis: {
           title: 'Why AI Traffic Converts Differently',
           content: [
-            '**Visitors arriving from AI search engines convert at significantly higher rates than organic search visitors — because they arrive pre-informed, after the AI has already synthesized and compared options on their behalf.**',
-            '**Note on metrics:** The studies below measure different things — session-level conversion rate (WebFX), goal-completion lift (Ahrefs), and B2B-specific conversion (SEMrush). These numbers are not directly comparable; each is sourced and labeled.',
+            '**In several datasets, visitors arriving from AI search convert at higher rates than organic search visitors, possibly because the AI has already compared options for them; e-commerce data points the other way.**',
+            '**Note on metrics:** The studies below measure different things — session-level conversion rate (WebFX), goal-completion lift (Ahrefs), and AI-versus-organic visitor value in digital marketing and SEO topics (SEMrush). These numbers are not directly comparable; each is sourced and labeled.',
             'A WebFX analysis of 2.3 billion site sessions (January 2024—December 2025) found:',
           ],
           callouts: [
@@ -260,13 +260,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'AI-referred visitors converted at a **54.15% session conversion rate** vs. 45.23% for organic search',
             'AI traffic conversions grew **6,432% year-over-year** — faster than session growth, meaning a higher share of visitors are converting',
           ],
-          blockquote: 'The premium is larger in some B2B cases. Ahrefs reported AI search tools converted at 23× the rate of organic search for its own site. SEMrush found AI search traffic converted at 4.4× the organic rate across a study of 500+ B2B topics. However, an analysis of 973 e-commerce websites reported by Practical Ecommerce found AI-referred visitors converted worse than organic — the advantage is task- and sector-dependent. WebFX defines session conversion as a measurable action (form submission, download, quote request) within the same session, so the 54.15% and 45.23% figures are not purchase rates. AI citation is also not deterministic: the same question can return different sources from different models, and from the same model on different days.',
+          blockquote: 'The premium is larger in some cases. Ahrefs reported AI search tools converted at 23× the rate of organic search for its own site. SEMrush found AI search traffic converted at 4.4× the organic rate across a study of 500+ digital marketing and SEO topics. However, an analysis of 973 e-commerce websites reported by Practical Ecommerce found ChatGPT referrals (the only AI source it measured) converted worse than organic — the advantage is task- and sector-dependent. WebFX defines session conversion as a measurable action (form submission, download, quote request) within the same session, so the 54.15% and 45.23% figures are not purchase rates. AI citation is also not deterministic: the same question can return different sources from different models, and from the same model on different days.',
         },
         technicalFoundations: {
           title: 'What Are the Technical Foundations of GEO?',
           content: [
             '**Correct JSON-LD schema markup helps search engines and AI systems parse who wrote a page, what it answers and when it was updated — but it is not a citation switch: Google states that no special schema is needed to appear in AI Overviews or AI Mode.**',
-            'JSON-LD (JavaScript Object Notation for Linked Data) is the schema format recommended by Google and the most AI-parseable structured data format. Placed in a `<script>` block in the page `<head>`, it decouples semantic labels from visible HTML — which keeps it separate from the visible HTML and easier to maintain than inline Microdata or RDFa. When combined with [well-structured writing](/prompt-engineering/write-better-code-with-ai), schema markup becomes your GEO foundation.',
+            'JSON-LD (JavaScript Object Notation for Linked Data) is the schema format recommended by Google. Placed in a `<script>` block in the page `<head>`, it decouples semantic labels from visible HTML — which keeps it separate from the visible HTML and easier to maintain than inline Microdata or RDFa. When combined with [well-structured writing](/prompt-engineering/write-better-code-with-ai), schema markup becomes your GEO foundation.',
             'The schema types that describe a content page most accurately:',
           ],
           callouts: [
@@ -349,7 +349,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Every competitor could publish this unchanged. Zero entities, zero specific facts, zero verifiable claims — AI engines skip it entirely.',
             '**Good — entity-rich, fact-dense (citation-ready):**',
           ],
-          blockquote: 'PromptQuorum dispatches one prompt to up to 25 AI models simultaneously — including GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind), and local models via Ollama — and returns all responses side-by-side for comparison.',
+          blockquote: 'PromptQuorum, a free desktop beta, dispatches one prompt to up to 25 AI models simultaneously — including GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind), and local models via Ollama — and returns all responses side-by-side for comparison.',
         },
         goodExampleExplanation: {
           content: [
@@ -375,21 +375,21 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Does Traditional SEO Still Matter for GEO?',
           content: [
             '**Google AI Overviews and AI Mode draw on the same index as classic search: a page must be indexed and eligible to show a snippet, so SEO fundamentals feed GEO visibility.**',
-            'Google\'s guide to its AI features says they are rooted in its core Search ranking systems: a page must be indexed and snippet-eligible, and the site must be included in Search generative AI features in Search Console (the default). No special markup or AI file is required. Ahrefs, analysing 1.4 million ChatGPT prompts, found that 88% of the URLs ChatGPT cited came from its general search results. Ranking work is therefore a starting point, not a guarantee of citation.',
+            'Google\'s guide to its AI features says they are rooted in its core Search ranking systems: a page must be indexed and snippet-eligible, and the site must be included in Search generative AI features in Search Console (the default). No special markup or AI file is required. Ahrefs, analysing 1.4 million ChatGPT prompts, found that 88% of the URLs ChatGPT cited came from its general search results. Ranking work is therefore a starting point, not a guarantee of citation. Third-party studies measure correlation, and cited pages do not always match the top-10 results.',
             'What others publish about you also counts: Google notes that its AI features may show what blogs, videos and forums say about products and services, and that seeking inauthentic mentions is not as helpful as it might seem.',
             'The hybrid SEO + GEO stack:',
           ],
           snippets: [
             {
               type: 'in-one-sentence',
-              text: 'E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) signals boost both traditional search rankings and AI citation probability.',
+              text: 'E-E-A-T (Experience, Expertise, Authoritativeness and Trustworthiness) signals support traditional search rankings and may help AI citation.',
             },
           ],
           callouts: [
             {
               type: 'pro-tip',
               label: '💡 Pro Tip',
-              text: 'Don\'t abandon SEO for GEO. They reinforce each other: improve Core Web Vitals (SEO) → rank higher → get cited in AI Overviews (GEO). E-E-A-T signals strengthen both. Optimize the full stack, not just one layer.',
+              text: 'Don\'t abandon SEO for GEO. They reinforce each other: improve Core Web Vitals (SEO) → rank higher → get cited in AI Overviews (GEO). E-E-A-T signals may help both. Optimize the full stack, not just one layer.',
             },
           ],
           columns: ['Layer', 'What to Do', 'Why'],
@@ -424,8 +424,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         platformBreakdown: {
           title: 'Which AI Platforms Send the Most Referral Traffic?',
           content: [
-            '**ChatGPT delivers 74.78% of AI referral traffic to websites; Gemini follows at 11.56%, Perplexity at 7.23%, Copilot at 3.51% and Claude at 2.62% (SE Ranking, 101,574 websites, January 2025–April 2026) — making ChatGPT the highest-leverage GEO target for most sites.**',
-            'These are shares of visits that AI platforms send to websites, not shares of users or queries. Other trackers report different splits (StatCounter put ChatGPT at 78.16% in March 2026; a B2B-focused tracker put it at 62.6%), so treat the ranking as stable and the exact percentage as approximate.',
+            '**ChatGPT delivers 74.78% of AI referral traffic to websites; Gemini follows at 11.56%, Perplexity at 7.23%, Copilot at 3.51% and Claude at 2.62% (SE Ranking, 101,574 websites, January–April 2026) — making ChatGPT the highest-leverage GEO target for most sites.**',
+            'These are shares of visits that AI platforms send to websites, not shares of users or queries. Other trackers report different splits ([StatCounter](https://gs.statcounter.com/ai-chatbot-market-share) put ChatGPT at 78.16% in March 2026), so treat the ranking as stable and the exact percentage as approximate.',
           ],
           callouts: [
             {
@@ -473,7 +473,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'How Does GEO Differ Across Regions and Markets?',
           content: [
             'European companies should check their AI use against the EU AI Act, which sets transparency duties for providers and deployers of certain AI systems and bans specific manipulative or deceptive practices. It does not set rules for which pages an AI answer cites. Mistral AI (France) offers its own assistant, so include it in your prompt tests if your audience uses it.',
-            'In China, generative search is dominated by **Baidu ERNIE** and **Alibaba Qwen**-based search products. GEO strategies targeting Chinese markets require optimization for Chinese-language entity graphs, distinct from Google or OpenAI knowledge bases. China\'s rules on generative AI, including the Interim Measures (2023) and the 2025 measures on labelling AI-generated content, require providers to label AI-generated content, which affects how Chinese platforms present sources.',
+            'In China, widely used AI assistants and search products include ByteDance\'s Doubao, Alibaba\'s Qwen, DeepSeek and Baidu\'s ERNIE-based search. GEO strategies targeting Chinese markets require optimization for Chinese-language entity graphs, distinct from Google or OpenAI knowledge bases. China\'s rules on generative AI, including the Interim Measures (2023) and the 2025 measures on labelling AI-generated content, require providers to label AI-generated content.',
             'Japan\'s AI Guidelines for Business, published by METI and MIC in April 2024, are guidance for organisations that develop, provide or use AI. They are not a ranking or citation rule, so for Japanese audiences test your prompts in Japanese in the assistants those readers use.',
           ],
           callouts: [
@@ -572,7 +572,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Does AI search traffic convert better than organic search?',
-              a: 'Somewhat on average, and by much more in some B2B cases. A WebFX analysis of 2.3 billion sessions found generative AI visitors completed a measurable action in 54.15% of sessions vs. 45.23% for organic search. Ahrefs reported 23× higher conversion rates from AI search for its own site. For e-commerce, the evidence is mixed — an analysis of 973 e-commerce sites reported by Practical Ecommerce found AI search converted worse than organic. The advantage is clearest for B2B and high-consideration purchases.',
+              a: 'Somewhat on average, and by much more in some cases. A WebFX analysis of 2.3 billion sessions found generative AI visitors completed a measurable action in 54.15% of sessions vs. 45.23% for organic search. Ahrefs reported 23× higher conversion rates from AI search for its own site. For e-commerce, the evidence is mixed — an analysis of 973 e-commerce sites reported by Practical Ecommerce found ChatGPT referrals converted worse than organic search (it covered ChatGPT only).',
             },
             {
               q: 'How much does schema markup improve AI citation rates?',
@@ -580,15 +580,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'How fast is AI search growing?',
-              a: 'Generative AI traffic grew 796% from January 2024 to December 2025, with session conversions growing 6,432% in the same period. AI-generated traffic to U.S. retail sites increased 4,700% year-over-year as of July 2025. Despite this growth, WebFX found that generative AI accounts for only 0.18% of total web sessions — direct (35.51%) and organic search (27.12%) still dominate. SE Ranking, tracking 101,574 websites from January 2025 to April 2026, measured AI platforms at 0.32% of total website traffic, with ChatGPT delivering 74.78% of that AI referral traffic.',
+              a: 'Generative AI traffic grew 796% from January 2024 to December 2025, with conversions up 6,432% year-over-year. AI-generated traffic to U.S. retail sites increased 4,700% year-over-year as of July 2025. Despite this growth, WebFX found that generative AI accounts for only 0.18% of total web sessions — direct (35.51%) and organic search (27.12%) still dominate. SE Ranking, tracking 101,574 websites from January to April 2026, measured AI platforms at 0.32% of total website traffic, with ChatGPT delivering 74.78% of that AI referral traffic.',
             },
             {
               q: 'Is SEO still relevant in the age of AI search?',
-              a: 'Yes — traditional SEO is the foundation for GEO, not an alternative to it. Google says a page must be indexed and snippet-eligible, on a site included in its generative AI features (the Search Console default), to appear in AI Overviews and AI Mode, with no other technical requirements, so crawlability, indexing and content quality come first. E-E-A-T (Experience, Expertise, Authoritativeness and Trustworthiness) signals that boost traditional rankings also strengthen AI citation probability. The two disciplines share foundational requirements — the difference is that GEO adds answer-first structure, entity density, and schema markup as additional layers.',
+              a: 'Yes — traditional SEO is the foundation for GEO, not an alternative to it. Google says a page must be indexed and snippet-eligible, on a site included in its generative AI features (the Search Console default), to appear in AI Overviews and AI Mode, with no other technical requirements, so crawlability, indexing and content quality come first. E-E-A-T (Experience, Expertise, Authoritativeness and Trustworthiness) signals that support traditional rankings may also help AI citation. The two disciplines share foundational requirements — the difference is that GEO adds answer-first structure, entity density, and schema markup as additional layers.',
             },
             {
               q: 'What\'s the first step to optimize my content for GEO?',
-              a: 'Start by auditing your current content through an AI lens: take 10 of your highest-traffic pages and query ChatGPT, Perplexity, and Google AI Overviews with questions related to your topic. Check whether your content is cited or recommended. This identifies gaps where you\'re not appearing in AI answers. From there, prioritize adding JSON-LD schema markup (Article and FAQPage are highest-impact), restructuring content to answer-first format, and adding FAQ sections that anticipate sub-questions AI systems decompose from broader user queries.',
+              a: 'Start by auditing your current content through an AI lens: take 10 of your highest-traffic pages and query ChatGPT, Perplexity, and Google AI Overviews with questions related to your topic. Check whether your content is cited or recommended. This identifies gaps where you\'re not appearing in AI answers. From there, prioritize restructuring content to answer-first format with standalone paragraphs and adding FAQ sections that anticipate sub-questions AI systems decompose from broader user queries. Article and FAQPage JSON-LD helps describe the page.',
             },
             {
               q: 'What is llms.txt and do I need one?',
@@ -604,7 +604,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Is GEO different from AEO (Answer Engine Optimization)?',
-              a: 'GEO and AEO are closely related but not identical. AEO focuses on optimizing for direct answer boxes and featured snippets in traditional search engines. GEO specifically targets generative AI engines (ChatGPT, Gemini, Perplexity, Claude) that synthesize answers from multiple sources using RAG pipelines. GEO requires answer-first structure, schema markup, and entity density — AEO techniques overlap significantly, but GEO adds the requirement of standalone, extractable paragraphs that can be cited out of context.',
+              a: 'GEO and AEO are closely related but not identical. AEO focuses on optimizing for direct answer boxes and featured snippets in traditional search engines. GEO specifically targets generative AI engines (ChatGPT, Gemini, Perplexity, Claude) that synthesize answers from multiple sources using RAG pipelines. GEO benefits from answer-first structure and standalone paragraphs that can be cited out of context; schema markup helps describe the page. AEO techniques overlap significantly.',
             },
             {
               q: 'What is query fan-out?',
@@ -625,8 +625,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[Aggarwal et al., 2023. "GEO: Generative Engine Optimization"](https://arxiv.org/abs/2311.09735) — the foundational academic paper defining GEO as a discipline and measuring citation lift from structured content',
             '[WebFX, 2026. "Study: AI Traffic Grew 796% & Out-Converts Organic Search"](https://www.webfx.com/blog/seo/gen-ai-search-trends/) — analysis of 2.3 billion sessions on AI vs. organic conversion rates',
-            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — vendor study on JSON-LD schema and AI citation frequency',
-            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — referral shares by AI platform across 101,574 websites, January 2025–April 2026',
+            '[xSeek / Milestone Research. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — vendor page; its 40% schema figure refers to rich-result impressions (Milestone, 2023), not AI citations',
+            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — referral shares by AI platform across 101,574 websites, January–April 2026',
             '[Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — eligibility for AI Overviews and AI Mode, query fan-out, structured data and machine-readable files',
             '[Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — how to include or exclude a site from generative AI features',
             '[Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — citation counts and grounding queries for Copilot and Bing',
@@ -638,6 +638,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[SearchAtlas, 2025. "The Limits of Schema Markup for AI Search"](https://searchatlas.com/research/the-limits-of-schema-markup-for-ai-search/) — citation analysis of schema coverage across OpenAI, Gemini and Perplexity',
             '[Adobe, 2025. "Generative AI-powered shopping rises with traffic to retail sites"](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites) — 4,700% year-over-year growth in AI traffic to U.S. retail sites, July 2025',
             '[Practical Ecommerce. "Mixed Reports on AI Ecommerce Traffic"](https://www.practicalecommerce.com/mixed-reports-on-ai-ecommerce-traffic) — summary of the 973-site e-commerce conversion analysis',
+            '[Ahrefs. "AI search traffic conversions"](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) — the 23× figure, Ahrefs own site only',
+            '[Semrush. "AI search and SEO traffic study"](https://www.semrush.com/blog/ai-search-seo-traffic-study/) — 500+ digital marketing and SEO topics',
+            '[StatCounter. "AI chatbot market share"](https://gs.statcounter.com/ai-chatbot-market-share) — monthly referral shares by AI chatbot',
           ],
         },
       },
@@ -650,7 +653,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       heroImage: '/images/seo-meets-ai-overview-hero-de.webp',
       title: 'SEO trifft KI: Was GEO dem alten Regelwerk hinzufügt',
       leadAnswerBlock: '**Generative Engine Optimization (GEO) strukturiert Inhalte so, dass KI-Suchmaschinen wie ChatGPT, Perplexity, Gemini und Claude sie zitieren können. GEO baut auf klassischem SEO auf, statt es zu ersetzen: Rankings helfen beim Gefundenwerden, klare Antworten beim Zitiertwerden.**',
-      intro: '**Generative Engine Optimization (GEO) ist die Praxis, Inhalte so zu strukturieren, dass KI-Suchmaschinen (ChatGPT, Perplexity, Gemini, Claude) sie zitieren, wenn sie Antworten zusammenstellen — das klassische SEO-Ziel, unter Googles blauen Links zu ranken, wird dabei durch ein zweites Ziel ergänzt: unter den 2–7 Quellen genannt zu werden, die eine KI pro Antwort zitiert.**\n\nGEO ersetzt klassisches SEO nicht, sondern fügt eine zweite Optimierungsebene hinzu: KI-Plattformen senden bislang weniger als 1 % des Website-Traffics (0,32 % in den Daten von SE Ranking 2026), sind aber in zwei Jahren um 796 % gewachsen (WebFX).',
+      intro: '**Generative Engine Optimization (GEO) ist die Praxis, Inhalte so zu strukturieren, dass KI-Suchmaschinen (ChatGPT, Perplexity, Gemini, Claude) sie zitieren, wenn sie Antworten zusammenstellen — das klassische SEO-Ziel, unter Googles blauen Links zu ranken, wird dabei durch ein zweites Ziel ergänzt: unter den wenigen Quellen genannt zu werden, die eine KI-Antwort zitiert.**\n\nGEO ersetzt klassisches SEO nicht, sondern fügt eine zweite Optimierungsebene hinzu: KI-Plattformen senden bislang weniger als 1 % des Website-Traffics (0,32 % in den Daten von SE Ranking 2026), sind aber in zwei Jahren um 796 % gewachsen (WebFX).',
       publishDate: '2026-03-23',
       dateModified: '2026-12-19',
       lastFactChecked: '2026-12-19 gegen die Crawler-Dokumentation von Google Search Central, OpenAI, Anthropic und Perplexity, SE Ranking (Juni 2026) und WebFX (März 2026)',
@@ -730,7 +733,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Konvertiert Traffic aus der KI-Suche besser als organische Suche?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Im Durchschnitt etwas besser, in manchen B2B-Fällen deutlich. Eine WebFX-Analyse von 2,3 Milliarden Sessions ergab, dass Besucher aus generativer KI in 54,15 % der Sessions eine messbare Aktion abschlossen, gegenüber 45,23 % bei organischer Suche. Ahrefs meldete für die eigene Website 23× höhere Konversionsraten aus der KI-Suche. Im E-Commerce ist die Lage gemischt — eine von Practical Ecommerce berichtete Analyse von 973 E-Commerce-Websites zeigte, dass die KI-Suche schlechter konvertierte als die organische Suche. Der Vorteil ist bei B2B und bei Käufen mit hohem Abwägungsaufwand am deutlichsten.',
+              text: 'Im Durchschnitt etwas besser, in manchen Fällen deutlich. Eine WebFX-Analyse von 2,3 Milliarden Sessions ergab, dass Besucher aus generativer KI in 54,15 % der Sessions eine messbare Aktion abschlossen, gegenüber 45,23 % bei organischer Suche. Ahrefs meldete für die eigene Website 23× höhere Konversionsraten aus der KI-Suche. Im E-Commerce ist die Lage gemischt — eine von Practical Ecommerce berichtete Analyse von 973 E-Commerce-Websites zeigte, dass Verweise von ChatGPT (nur diese wurden untersucht) schlechter konvertierten als die organische Suche.',
             },
           },
           {
@@ -746,7 +749,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Wie schnell wächst die KI-Suche?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Der Traffic aus generativer KI wuchs von Januar 2024 bis Dezember 2025 um 796 %, die Konversionen pro Session wuchsen im selben Zeitraum um 6.432 %. Der durch KI generierte Traffic zu US-Einzelhandelsseiten stieg bis Juli 2025 um 4.700 % im Jahresvergleich. Trotz dieses Wachstums macht generative KI laut WebFX nur 0,18 % aller Web-Sessions aus — direkter Traffic (35,51 %) und organische Suche (27,12 %) dominieren weiterhin. SE Ranking, das von Januar 2025 bis April 2026 101.574 Websites auswertete, maß den Anteil der KI-Plattformen am gesamten Website-Traffic mit 0,32 %, wobei ChatGPT 74,78 % dieses KI-Referral-Traffics lieferte.',
+              text: 'Der Traffic aus generativer KI wuchs von Januar 2024 bis Dezember 2025 um 796 %, die Konversionen stiegen im Jahresvergleich um 6.432 %. Der durch KI generierte Traffic zu US-Einzelhandelsseiten stieg bis Juli 2025 um 4.700 % im Jahresvergleich. Trotz dieses Wachstums macht generative KI laut WebFX nur 0,18 % aller Web-Sessions aus — direkter Traffic (35,51 %) und organische Suche (27,12 %) dominieren weiterhin. SE Ranking, das von Januar bis April 2026 101.574 Websites auswertete, maß den Anteil der KI-Plattformen am gesamten Website-Traffic mit 0,32 %, wobei ChatGPT 74,78 % dieses KI-Referral-Traffics lieferte.',
             },
           },
           {
@@ -754,7 +757,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Ist SEO im Zeitalter der KI-Suche noch relevant?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Ja — klassisches SEO ist die Grundlage für GEO, keine Alternative dazu. Google erklärt, dass eine Seite indexiert und snippet-fähig sein muss, um in AI Overviews und im AI Mode zu erscheinen, und die Website muss in den generativen KI-Funktionen enthalten sein (Standard in der Search Console) – weitere technische Anforderungen gibt es nicht; Crawlbarkeit, Indexierung und Inhaltsqualität kommen also zuerst. E-E-A-T-Signale (Experience, Expertise, Authoritativeness, Trustworthiness), die klassische Rankings stärken, erhöhen auch die Wahrscheinlichkeit, zitiert zu werden. Beide Disziplinen teilen dieselben Grundanforderungen — der Unterschied: GEO ergänzt Antwort-zuerst-Struktur, Entitätsdichte und Schema-Markup als zusätzliche Ebenen.',
+              text: 'Ja — klassisches SEO ist die Grundlage für GEO, keine Alternative dazu. Google erklärt, dass eine Seite indexiert und snippet-fähig sein muss, um in AI Overviews und im AI Mode zu erscheinen, und die Website muss in den generativen KI-Funktionen enthalten sein (Standard in der Search Console) – weitere technische Anforderungen gibt es nicht; Crawlbarkeit, Indexierung und Inhaltsqualität kommen also zuerst. E-E-A-T-Signale (Experience, Expertise, Authoritativeness, Trustworthiness), die klassische Rankings stärken, können auch die Chance erhöhen, zitiert zu werden. Beide Disziplinen teilen dieselben Grundanforderungen — der Unterschied: GEO ergänzt Antwort-zuerst-Struktur, Entitätsdichte und Schema-Markup als zusätzliche Ebenen.',
             },
           },
           {
@@ -794,7 +797,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Unterscheidet sich GEO von AEO (Answer Engine Optimization)?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GEO und AEO sind eng verwandt, aber nicht identisch. AEO optimiert auf direkte Antwortboxen und Featured Snippets in klassischen Suchmaschinen. GEO richtet sich gezielt an generative KI-Systeme (ChatGPT, Gemini, Perplexity, Claude), die Antworten mithilfe von RAG-Pipelines aus mehreren Quellen zusammenstellen. GEO erfordert Antwort-zuerst-Struktur, Schema-Markup und Entitätsdichte — AEO-Techniken überschneiden sich stark damit, GEO verlangt aber zusätzlich eigenständige, extrahierbare Absätze, die auch aus dem Kontext gelöst zitiert werden können.',
+              text: 'GEO und AEO sind eng verwandt, aber nicht identisch. AEO optimiert auf direkte Antwortboxen und Featured Snippets in klassischen Suchmaschinen. GEO richtet sich gezielt an generative KI-Systeme (ChatGPT, Gemini, Perplexity, Claude), die Antworten mithilfe von RAG-Pipelines aus mehreren Quellen zusammenstellen. GEO profitiert von einer Antwort-zuerst-Struktur und eigenständigen Absätzen, die auch ohne Kontext zitiert werden können; Schema-Markup hilft, die Seite zu beschreiben. AEO-Techniken überschneiden sich stark damit.',
             },
           },
           {
@@ -874,7 +877,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'geo-vs-seo-two-different-games',
           title: 'GEO vs. SEO: Zwei verschiedene Spiele',
           content: [
-            '**Klassisches SEO erkämpft einen Platz unter 10 blauen Links; GEO erkämpft ein Zitat unter den 2–7 Quellen, die ein KI-Modell in einer zusammengestellten Antwort üblicherweise nennt.** Ranking-Signale, Inhaltsformate und Erfolgskennzahlen unterscheiden sich grundlegend. Wer versteht, wie [KI-Systeme funktionieren und wo ihre Grenzen liegen](/de/prompt-engineering/ai-limitations-what-llms-cant-do), kann GEO besser umsetzen.',
+            '**Klassisches SEO erkämpft einen Platz unter 10 blauen Links; GEO erkämpft einen Platz unter den wenigen Quellen, die eine KI-Antwort zitiert.** Ranking-Signale, Inhaltsformate und Erfolgskennzahlen unterscheiden sich grundlegend. Wer versteht, wie [KI-Systeme funktionieren und wo ihre Grenzen liegen](/de/prompt-engineering/ai-limitations-what-llms-cant-do), kann GEO besser umsetzen.',
           ],
           callouts: [
             {
@@ -898,8 +901,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-ai-traffic-converts-differently',
           title: 'Warum KI-Traffic anders konvertiert',
           content: [
-            '**Besucher aus KI-Suchmaschinen konvertieren deutlich häufiger als Besucher der organischen Suche — weil sie vorinformiert ankommen, nachdem die KI Optionen bereits für sie zusammengefasst und verglichen hat.**',
-            '**Hinweis zu den Kennzahlen:** Die folgenden Studien messen Unterschiedliches — die Konversionsrate pro Session (WebFX), den Zuwachs bei Zielerreichungen (Ahrefs) und die B2B-spezifische Konversion (SEMrush). Die Zahlen sind nicht direkt vergleichbar; jede ist mit Quelle und Bezeichnung angegeben.',
+            '**In mehreren Datensätzen konvertieren Besucher aus der KI-Suche häufiger als organische Besucher, möglicherweise weil die KI Optionen bereits verglichen hat; E-Commerce-Daten zeigen in die andere Richtung.**',
+            '**Hinweis zu den Kennzahlen:** Die folgenden Studien messen Unterschiedliches — die Konversionsrate pro Session (WebFX), den Zuwachs bei Zielerreichungen (Ahrefs) und den Besucherwert von KI- gegenüber organischem Traffic bei Themen aus Digitalmarketing und SEO (SEMrush). Die Zahlen sind nicht direkt vergleichbar; jede ist mit Quelle und Bezeichnung angegeben.',
             'Eine WebFX-Analyse von 2,3 Milliarden Website-Sessions (Januar 2024 bis Dezember 2025) ergab:',
           ],
           callouts: [
@@ -914,14 +917,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Besucher aus KI erreichten eine **Session-Konversionsrate von 54,15 %** gegenüber 45,23 % bei organischer Suche',
             'Die Konversionen aus KI-Traffic wuchsen im Jahresvergleich um **6.432 %** — schneller als die Sessions, ein höherer Anteil der Besucher konvertiert also',
           ],
-          blockquote: 'In manchen B2B-Fällen ist der Vorsprung größer. Ahrefs meldete, dass KI-Suchwerkzeuge auf der eigenen Website mit der 23-fachen Rate der organischen Suche konvertierten. SEMrush fand, dass KI-Such-Traffic in einer Studie über mehr als 500 B2B-Themen mit der 4,4-fachen organischen Rate konvertierte. Eine von Practical Ecommerce berichtete Analyse von 973 E-Commerce-Websites ergab dagegen, dass aus KI kommende Besucher schlechter konvertierten als organische — der Vorteil hängt von Aufgabe und Branche ab. WebFX definiert Session-Konversion als messbare Aktion (Formularversand, Download, Angebotsanfrage) innerhalb derselben Session; die Werte 54,15 % und 45,23 % sind also keine Kaufquoten. KI-Zitate sind zudem nicht deterministisch: Dieselbe Frage kann bei verschiedenen Modellen und beim selben Modell an verschiedenen Tagen unterschiedliche Quellen liefern.',
+          blockquote: 'In manchen Fällen ist der Vorsprung größer. Ahrefs meldete, dass KI-Suchwerkzeuge auf der eigenen Website mit der 23-fachen Rate der organischen Suche konvertierten. SEMrush fand, dass KI-Such-Traffic in einer Studie über mehr als 500 Themen aus Digitalmarketing und SEO mit der 4,4-fachen organischen Rate konvertierte. Eine von Practical Ecommerce berichtete Analyse von 973 E-Commerce-Websites ergab dagegen, dass von ChatGPT kommende Besucher (nur diese KI-Quelle wurde gemessen) schlechter konvertierten als organische — der Vorteil hängt von Aufgabe und Branche ab. WebFX definiert Session-Konversion als messbare Aktion (Formularversand, Download, Angebotsanfrage) innerhalb derselben Session; die Werte 54,15 % und 45,23 % sind also keine Kaufquoten. KI-Zitate sind zudem nicht deterministisch: Dieselbe Frage kann bei verschiedenen Modellen und beim selben Modell an verschiedenen Tagen unterschiedliche Quellen liefern.',
         },
         technicalFoundations: {
           id: 'what-are-the-technical-foundations-of-geo',
           title: 'Was sind die technischen Grundlagen von GEO?',
           content: [
             '**Korrektes JSON-LD-Schema-Markup hilft Suchmaschinen und KI-Systemen zu erfassen, wer eine Seite verfasst hat, welche Frage sie beantwortet und wann sie aktualisiert wurde — es ist aber kein Zitierschalter: Laut Google ist kein spezielles Schema nötig, um in AI Overviews oder im AI Mode zu erscheinen.**',
-            'JSON-LD (JavaScript Object Notation for Linked Data) ist das von Google empfohlene Schema-Format und das am besten maschinenlesbare strukturierte Datenformat. In einem `<script>`-Block im `<head>` der Seite trennt es die semantischen Angaben vom sichtbaren HTML und lässt sich dadurch leichter pflegen als Inline-Microdata oder RDFa. In Kombination mit [gut strukturiertem Schreiben](/de/prompt-engineering/write-better-code-with-ai) wird Schema-Markup zu Ihrem GEO-Fundament.',
+            'JSON-LD (JavaScript Object Notation for Linked Data) ist das von Google empfohlene Schema-Format. In einem `<script>`-Block im `<head>` der Seite trennt es die semantischen Angaben vom sichtbaren HTML und lässt sich dadurch leichter pflegen als Inline-Microdata oder RDFa. In Kombination mit [gut strukturiertem Schreiben](/de/prompt-engineering/write-better-code-with-ai) wird Schema-Markup zu Ihrem GEO-Fundament.',
             'Die Schema-Typen, die eine Inhaltsseite am genauesten beschreiben:',
           ],
           callouts: [
@@ -1006,7 +1009,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Jeder Wettbewerber könnte diesen Satz unverändert veröffentlichen. Keine Entitäten, keine konkreten Fakten, keine überprüfbaren Aussagen — KI-Systeme überspringen ihn komplett.',
             '**Gut — entitätsreich und faktendicht (zitierfähig):**',
           ],
-          blockquote: 'PromptQuorum sendet einen Prompt gleichzeitig an bis zu 25 KI-Modelle — darunter GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) und lokale Modelle über Ollama — und zeigt alle Antworten zum Vergleich nebeneinander an.',
+          blockquote: 'PromptQuorum, eine kostenlose Desktop-Beta, sendet einen Prompt gleichzeitig an bis zu 25 KI-Modelle — darunter GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) und lokale Modelle über Ollama — und zeigt alle Antworten zum Vergleich nebeneinander an.',
         },
         goodExampleExplanation: {
           content: [
@@ -1017,7 +1020,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'what-is-query-fan-out',
           title: 'Was ist Query Fan-out, und auf welche Prompts sollten Sie abzielen?',
           content: [
-            '**Query Fan-out heißt: Eine KI-Suche führt zu einer Frage mehrere verwandte Suchanfragen aus, bevor sie antwortet. Zielen Sie auf nachweislich gestellte Fragen und beantworten Sie diese auf einer starken Seite statt je Formulierung auf einer eigenen.**',
+            '**In mehreren Datensätzen konvertieren Besucher aus der KI-Suche häufiger als organische Besucher, möglicherweise weil die KI Optionen bereits verglichen hat; E-Commerce-Daten zeigen in die andere Richtung.**',
             'Der Google-Leitfaden zu AI Overviews und AI Mode nennt ein Beispiel: Die Frage, wie man einen Rasen voller Unkraut saniert, kann weitere Suchen zu Unkrautvernichtern, zur Entfernung ohne Chemie und zur Vorbeugung auslösen. Derselbe Leitfaden warnt: Eigene Seiten für jede Variante, die vor allem der Manipulation dienen, verstoßen gegen die Spamrichtlinie zum massenhaften Missbrauch von Inhalten.',
             'Hier finden Sie Ihre Ziel-Prompts:',
           ],
@@ -1033,21 +1036,21 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Spielt klassisches SEO für GEO noch eine Rolle?',
           content: [
             '**Google AI Overviews und der AI Mode greifen auf denselben Index zu wie die klassische Suche: Eine Seite muss indexiert und für Snippets zugelassen sein, daher speisen SEO-Grundlagen die GEO-Sichtbarkeit.**',
-            'Laut dem Google-Leitfaden beruhen die KI-Funktionen auf den zentralen Ranking-Systemen der Suche: Eine Seite muss indexiert und snippet-fähig sein, und die Website muss in der Search Console in den generativen KI-Funktionen enthalten sein (Standard). Spezielles Markup oder eine KI-Datei ist nicht nötig. Ahrefs fand bei der Analyse von 1,4 Millionen ChatGPT-Prompts, dass 88 % der zitierten URLs aus den allgemeinen Suchergebnissen von ChatGPT stammten. Ranking-Arbeit ist also ein Ausgangspunkt, keine Zitiergarantie.',
+            'Laut dem Google-Leitfaden beruhen die KI-Funktionen auf den zentralen Ranking-Systemen der Suche: Eine Seite muss indexiert und snippet-fähig sein, und die Website muss in der Search Console in den generativen KI-Funktionen enthalten sein (Standard). Spezielles Markup oder eine KI-Datei ist nicht nötig. Ahrefs fand bei der Analyse von 1,4 Millionen ChatGPT-Prompts, dass 88 % der zitierten URLs aus den allgemeinen Suchergebnissen von ChatGPT stammten. Ranking-Arbeit ist also ein Ausgangspunkt, keine Zitiergarantie. Studien von Drittanbietern messen nur Korrelationen, und die zitierten Seiten entsprechen nicht immer den Top-10-Ergebnissen.',
             'Auch was andere über Sie veröffentlichen, zählt: Google weist darauf hin, dass die KI-Funktionen anzeigen können, was Blogs, Videos und Foren über Produkte und Dienste sagen, und dass künstlich erzeugte Erwähnungen weniger bringen, als man meinen könnte.',
             'Der hybride SEO-und-GEO-Stack:',
           ],
           snippets: [
             {
               type: 'in-one-sentence',
-              text: 'E-E-A-T-Signale (Experience, Expertise, Authoritativeness, Trustworthiness) stärken sowohl klassische Suchrankings als auch die Wahrscheinlichkeit, von KI zitiert zu werden.',
+              text: 'E-E-A-T-Signale (Experience, Expertise, Authoritativeness, Trustworthiness) stützen klassische Suchrankings und können helfen, von KI zitiert zu werden.',
             },
           ],
           callouts: [
             {
               type: 'pro-tip',
               label: '💡 Profi-Tipp',
-              text: 'Geben Sie SEO nicht für GEO auf. Beides verstärkt sich gegenseitig: Core Web Vitals verbessern (SEO) → höher ranken → in AI Overviews zitiert werden (GEO). E-E-A-T-Signale stärken beide Seiten. Optimieren Sie den gesamten Stack, nicht nur eine Ebene.',
+              text: 'Geben Sie SEO nicht für GEO auf. Beides verstärkt sich gegenseitig: Core Web Vitals verbessern (SEO) → höher ranken → in AI Overviews zitiert werden (GEO). E-E-A-T-Signale können beiden Seiten helfen. Optimieren Sie den gesamten Stack, nicht nur eine Ebene.',
             },
           ],
           columns: ['Ebene', 'Was zu tun ist', 'Warum'],
@@ -1075,7 +1078,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               'Ebene': 'Zitate aufbauen',
               'Was zu tun ist': 'Links von maßgeblichen Quellen (arXiv, Reuters, offizielle Dokumentationen)',
-              'Warum': 'Vertrauenswürdige Links stärken Autorität; KI-Wirkung unbelegt',
+              'Warum': 'Vertrauenswürdige Links können Autorität stärken; KI-Wirkung unbelegt',
             },
           ],
         },
@@ -1083,8 +1086,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'which-ai-platforms-dominate-the-search-market',
           title: 'Welche KI-Plattformen senden den meisten Referral-Traffic?',
           content: [
-            '**ChatGPT liefert 74,78 % des KI-Referral-Traffics zu Websites; Gemini folgt mit 11,56 %, Perplexity mit 7,23 %, Copilot mit 3,51 % und Claude mit 2,62 % (SE Ranking, 101.574 Websites, Januar 2025 bis April 2026) — damit ist ChatGPT für die meisten Websites das wirkungsvollste GEO-Ziel.**',
-            'Das sind Anteile der Besuche, die KI-Plattformen an Websites senden, keine Anteile an Nutzern oder Anfragen. Andere Tracker melden abweichende Verteilungen (StatCounter sah ChatGPT im März 2026 bei 78,16 %, ein B2B-orientierter Tracker bei 62,6 %); die Rangfolge gilt daher als stabil, der genaue Prozentwert nur als Näherung.',
+            '**ChatGPT liefert 74,78 % des KI-Referral-Traffics zu Websites; Gemini folgt mit 11,56 %, Perplexity mit 7,23 %, Copilot mit 3,51 % und Claude mit 2,62 % (SE Ranking, 101.574 Websites, Januar bis April 2026) — damit ist ChatGPT für die meisten Websites das wirkungsvollste GEO-Ziel.**',
+            'Das sind Anteile der Besuche, die KI-Plattformen an Websites senden, keine Anteile an Nutzern oder Anfragen. Andere Tracker melden abweichende Verteilungen ([StatCounter](https://gs.statcounter.com/ai-chatbot-market-share) sah ChatGPT im März 2026 bei 78,16 %); die Rangfolge gilt daher als stabil, der genaue Prozentwert nur als Näherung.',
           ],
           callouts: [
             {
@@ -1133,7 +1136,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Wie unterscheidet sich GEO nach Regionen und Märkten?',
           content: [
             'Europäische Unternehmen sollten ihren KI-Einsatz am EU AI Act prüfen. Er legt Transparenzpflichten für Anbieter und Betreiber bestimmter KI-Systeme fest und verbietet bestimmte manipulative oder täuschende Praktiken. Er regelt nicht, welche Seiten eine KI-Antwort zitiert. Mistral AI (Frankreich) bietet einen eigenen Assistenten an; testen Sie ihn mit, wenn Ihre Zielgruppe ihn nutzt.',
-            'In China wird die generative Suche von Produkten auf Basis von **Baidu ERNIE** und **Alibaba Qwen** dominiert. GEO-Strategien für den chinesischen Markt erfordern eine Optimierung für chinesischsprachige Entitätsgraphen, die sich von den Wissensbasen von Google oder OpenAI unterscheiden. Chinas Vorschriften zu generativer KI, darunter die Interim Measures (2023) und die Maßnahmen von 2025 zur Kennzeichnung KI-generierter Inhalte, verpflichten Anbieter zur Kennzeichnung KI-generierter Inhalte, was beeinflusst, wie chinesische Plattformen Quellen darstellen.',
+            'In China gehören Doubao von ByteDance, Qwen von Alibaba, DeepSeek und die ERNIE-basierte Suche von Baidu zu den weit verbreiteten KI-Assistenten und Suchprodukten. GEO-Strategien für den chinesischen Markt erfordern eine Optimierung für chinesischsprachige Entitätsgraphen, die sich von den Wissensbasen von Google oder OpenAI unterscheiden. Chinas Vorschriften zu generativer KI, darunter die Interim Measures (2023) und die Maßnahmen von 2025 zur Kennzeichnung KI-generierter Inhalte, verpflichten Anbieter zur Kennzeichnung KI-generierter Inhalte.',
             'Japans „AI Guidelines for Business“, im April 2024 von METI und MIC veröffentlicht, sind eine Leitlinie für Organisationen, die KI entwickeln, anbieten oder nutzen. Sie sind keine Ranking- oder Zitierregel. Testen Sie für japanische Zielgruppen Ihre Prompts auf Japanisch in den Assistenten, die diese nutzen.',
           ],
           callouts: [
@@ -1234,7 +1237,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Konvertiert Traffic aus der KI-Suche besser als organische Suche?',
-              a: 'Im Durchschnitt etwas besser, in manchen B2B-Fällen deutlich. Eine WebFX-Analyse von 2,3 Milliarden Sessions ergab, dass Besucher aus generativer KI in 54,15 % der Sessions eine messbare Aktion abschlossen, gegenüber 45,23 % bei organischer Suche. Ahrefs meldete für die eigene Website 23× höhere Konversionsraten aus der KI-Suche. Im E-Commerce ist die Lage gemischt — eine von Practical Ecommerce berichtete Analyse von 973 E-Commerce-Websites zeigte, dass die KI-Suche schlechter konvertierte als die organische Suche. Der Vorteil ist bei B2B und bei Käufen mit hohem Abwägungsaufwand am deutlichsten.',
+              a: 'Im Durchschnitt etwas besser, in manchen Fällen deutlich. Eine WebFX-Analyse von 2,3 Milliarden Sessions ergab, dass Besucher aus generativer KI in 54,15 % der Sessions eine messbare Aktion abschlossen, gegenüber 45,23 % bei organischer Suche. Ahrefs meldete für die eigene Website 23× höhere Konversionsraten aus der KI-Suche. Im E-Commerce ist die Lage gemischt — eine von Practical Ecommerce berichtete Analyse von 973 E-Commerce-Websites zeigte, dass Verweise von ChatGPT (nur diese wurden untersucht) schlechter konvertierten als die organische Suche.',
             },
             {
               q: 'Hilft Schema-Markup dabei, von ChatGPT und Perplexity zitiert zu werden?',
@@ -1242,11 +1245,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Wie schnell wächst die KI-Suche?',
-              a: 'Der Traffic aus generativer KI wuchs von Januar 2024 bis Dezember 2025 um 796 %, die Konversionen pro Session wuchsen im selben Zeitraum um 6.432 %. Der durch KI generierte Traffic zu US-Einzelhandelsseiten stieg bis Juli 2025 um 4.700 % im Jahresvergleich. Trotz dieses Wachstums macht generative KI laut WebFX nur 0,18 % aller Web-Sessions aus — direkter Traffic (35,51 %) und organische Suche (27,12 %) dominieren weiterhin. SE Ranking, das von Januar 2025 bis April 2026 101.574 Websites auswertete, maß den Anteil der KI-Plattformen am gesamten Website-Traffic mit 0,32 %, wobei ChatGPT 74,78 % dieses KI-Referral-Traffics lieferte.',
+              a: 'Der Traffic aus generativer KI wuchs von Januar 2024 bis Dezember 2025 um 796 %, die Konversionen stiegen im Jahresvergleich um 6.432 %. Der durch KI generierte Traffic zu US-Einzelhandelsseiten stieg bis Juli 2025 um 4.700 % im Jahresvergleich. Trotz dieses Wachstums macht generative KI laut WebFX nur 0,18 % aller Web-Sessions aus — direkter Traffic (35,51 %) und organische Suche (27,12 %) dominieren weiterhin. SE Ranking, das von Januar bis April 2026 101.574 Websites auswertete, maß den Anteil der KI-Plattformen am gesamten Website-Traffic mit 0,32 %, wobei ChatGPT 74,78 % dieses KI-Referral-Traffics lieferte.',
             },
             {
               q: 'Ist SEO im Zeitalter der KI-Suche noch relevant?',
-              a: 'Ja — klassisches SEO ist die Grundlage für GEO, keine Alternative dazu. Google erklärt, dass eine Seite indexiert und snippet-fähig sein muss, um in AI Overviews und im AI Mode zu erscheinen, und die Website muss in den generativen KI-Funktionen enthalten sein (Standard in der Search Console) – weitere technische Anforderungen gibt es nicht; Crawlbarkeit, Indexierung und Inhaltsqualität kommen also zuerst. E-E-A-T-Signale (Experience, Expertise, Authoritativeness, Trustworthiness), die klassische Rankings stärken, erhöhen auch die Wahrscheinlichkeit, zitiert zu werden. Beide Disziplinen teilen dieselben Grundanforderungen — der Unterschied: GEO ergänzt Antwort-zuerst-Struktur, Entitätsdichte und Schema-Markup als zusätzliche Ebenen.',
+              a: 'Ja — klassisches SEO ist die Grundlage für GEO, keine Alternative dazu. Google erklärt, dass eine Seite indexiert und snippet-fähig sein muss, um in AI Overviews und im AI Mode zu erscheinen, und die Website muss in den generativen KI-Funktionen enthalten sein (Standard in der Search Console) – weitere technische Anforderungen gibt es nicht; Crawlbarkeit, Indexierung und Inhaltsqualität kommen also zuerst. E-E-A-T-Signale (Experience, Expertise, Authoritativeness, Trustworthiness), die klassische Rankings stärken, können auch die Chance erhöhen, zitiert zu werden. Beide Disziplinen teilen dieselben Grundanforderungen — der Unterschied: GEO ergänzt Antwort-zuerst-Struktur, Entitätsdichte und Schema-Markup als zusätzliche Ebenen.',
             },
             {
               q: 'Was ist der erste Schritt, um meine Inhalte für GEO zu optimieren?',
@@ -1266,7 +1269,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Unterscheidet sich GEO von AEO (Answer Engine Optimization)?',
-              a: 'GEO und AEO sind eng verwandt, aber nicht identisch. AEO optimiert auf direkte Antwortboxen und Featured Snippets in klassischen Suchmaschinen. GEO richtet sich gezielt an generative KI-Systeme (ChatGPT, Gemini, Perplexity, Claude), die Antworten mithilfe von RAG-Pipelines aus mehreren Quellen zusammenstellen. GEO erfordert Antwort-zuerst-Struktur, Schema-Markup und Entitätsdichte — AEO-Techniken überschneiden sich stark damit, GEO verlangt aber zusätzlich eigenständige, extrahierbare Absätze, die auch aus dem Kontext gelöst zitiert werden können.',
+              a: 'GEO und AEO sind eng verwandt, aber nicht identisch. AEO optimiert auf direkte Antwortboxen und Featured Snippets in klassischen Suchmaschinen. GEO richtet sich gezielt an generative KI-Systeme (ChatGPT, Gemini, Perplexity, Claude), die Antworten mithilfe von RAG-Pipelines aus mehreren Quellen zusammenstellen. GEO profitiert von einer Antwort-zuerst-Struktur und eigenständigen Absätzen, die auch ohne Kontext zitiert werden können; Schema-Markup hilft, die Seite zu beschreiben. AEO-Techniken überschneiden sich stark damit.',
             },
             {
               q: 'Muss ich bei GEO die DSGVO beachten?',
@@ -1296,8 +1299,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[Aggarwal et al., 2023. „GEO: Generative Engine Optimization“](https://arxiv.org/abs/2311.09735) — die grundlegende wissenschaftliche Arbeit, die GEO als Disziplin definiert und den Zitierzuwachs durch strukturierte Inhalte misst',
             '[WebFX, 2026. „Study: AI Traffic Grew 796% & Out-Converts Organic Search“](https://www.webfx.com/blog/seo/gen-ai-search-trends/) — Analyse von 2,3 Milliarden Sessions zu Konversionsraten von KI-Traffic im Vergleich zu organischem Traffic',
-            '[xSeek / Milestone Research, 2026. „Structured Data for AI Search: 40% More Citations“](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — Anbieterstudie zu JSON-LD-Schema und KI-Zitierhäufigkeit',
-            '[SE Ranking, 2026. „AI traffic grew 16x from 2024 to 2026“](https://seranking.com/blog/ai-traffic-research-study/) — Referral-Anteile nach KI-Plattform über 101.574 Websites, Januar 2025 bis April 2026',
+            '[xSeek / Milestone Research, 2026. „Structured Data for AI Search: 40% More Citations“](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — Anbieterseite; die 40 % für Schema beziehen sich auf Impressionen von Rich Results (Milestone, 2023), nicht auf KI-Zitate',
+            '[SE Ranking, 2026. „AI traffic grew 16x from 2024 to 2026“](https://seranking.com/blog/ai-traffic-research-study/) — Referral-Anteile nach KI-Plattform über 101.574 Websites, Januar bis April 2026',
             '[Google Search Central. „Optimizing your website for generative AI features on Google Search“](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — Voraussetzungen für AI Overviews und AI Mode, Query Fan-out, strukturierte Daten und maschinenlesbare Dateien',
             '[Google Search Console Help. „Search generative AI control“](https://support.google.com/webmasters/answer/16908024?hl=en) — wie man eine Website in die generativen KI-Funktionen aufnimmt oder ausschließt',
             '[Bing Webmaster Blog, 2026. „Introducing AI Performance in Bing Webmaster Tools“](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — Zitierzahlen und Grounding-Anfragen für Copilot und Bing',
@@ -1309,6 +1312,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[SearchAtlas, 2025. "The Limits of Schema Markup for AI Search"](https://searchatlas.com/research/the-limits-of-schema-markup-for-ai-search/) — Zitationsanalyse der Schema-Abdeckung bei OpenAI, Gemini und Perplexity',
             '[Adobe, 2025. "Generative AI-powered shopping rises with traffic to retail sites"](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites) — 4.700 % Jahreswachstum des KI-Traffics auf US-Handelsseiten, Juli 2025',
             '[Practical Ecommerce. "Mixed Reports on AI Ecommerce Traffic"](https://www.practicalecommerce.com/mixed-reports-on-ai-ecommerce-traffic) — Zusammenfassung der Konversionsanalyse von 973 E-Commerce-Websites',
+            '[Ahrefs. „AI search traffic conversions“](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) — der 23×-Wert, nur die eigene Website von Ahrefs',
+            '[Semrush. „AI search and SEO traffic study“](https://www.semrush.com/blog/ai-search-seo-traffic-study/) — über 500 Themen aus Digitalmarketing und SEO',
+            '[StatCounter. „AI chatbot market share“](https://gs.statcounter.com/ai-chatbot-market-share) — monatliche Verweisanteile der KI-Chatbots',
           ],
         },
       },
@@ -1321,7 +1327,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       heroImage: '/images/seo-meets-ai-overview-hero-es.webp',
       title: 'SEO y la IA: qué añade GEO al manual tradicional',
       leadAnswerBlock: '**La Generative Engine Optimization (GEO) estructura el contenido para que buscadores con IA como ChatGPT, Perplexity, Gemini y Claude puedan citarlo. Se apoya en el SEO tradicional sin reemplazarlo: el posicionamiento ayuda a que te encuentren y las respuestas claras, a que te citen.**',
-      intro: '**La Generative Engine Optimization (GEO) es la práctica de estructurar el contenido para que los motores de búsqueda con IA (ChatGPT, Perplexity, Gemini, Claude) lo citen al sintetizar respuestas — al objetivo clásico del SEO, posicionarse entre los enlaces azules de Google, añade un segundo: ser nombrado en las 2–7 fuentes que una IA cita en cada respuesta.**\n\nGEO no reemplaza al SEO tradicional; añade una segunda capa de optimización para un panorama de búsqueda en el que las plataformas de IA todavía envían menos del 1% del tráfico de los sitios web (0.32% en los datos de 2026 de SE Ranking), pero crecieron un 796% en dos años (WebFX).',
+      intro: '**La Generative Engine Optimization (GEO) es la práctica de estructurar el contenido para que los motores de búsqueda con IA (ChatGPT, Perplexity, Gemini, Claude) lo citen al sintetizar respuestas — al objetivo clásico del SEO, posicionarse entre los enlaces azules de Google, añade un segundo: ser nombrado entre las pocas fuentes que cita una respuesta de IA.**\n\nGEO no reemplaza al SEO tradicional; añade una segunda capa de optimización para un panorama de búsqueda en el que las plataformas de IA todavía envían menos del 1% del tráfico de los sitios web (0.32% en los datos de 2026 de SE Ranking), pero crecieron un 796% en dos años (WebFX).',
       publishDate: '2026-03-23',
       dateModified: '2026-12-19',
       lastFactChecked: '2026-12-19 contra la documentación de crawlers de Google Search Central, OpenAI, Anthropic y Perplexity, SE Ranking (junio de 2026) y WebFX (marzo de 2026)',
@@ -1402,7 +1408,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: '¿El tráfico de la búsqueda con IA convierte mejor que la búsqueda orgánica?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'En promedio algo mejor, y mucho mejor en algunos casos B2B. Un análisis de WebFX de 2.3 mil millones de sesiones encontró que los visitantes de IA generativa completaron una acción medible en el 54.15% de las sesiones frente al 45.23% de la búsqueda orgánica. Ahrefs informó de tasas de conversión 23× más altas desde la búsqueda con IA en su propio sitio. En e-commerce la evidencia es mixta: un análisis de 973 sitios de e-commerce recogido por Practical Ecommerce encontró que la búsqueda con IA convertía peor que la orgánica. La ventaja es más clara en B2B y en compras de alta consideración.',
+              text: 'En promedio algo mejor, y mucho mejor en algunos casos. Un análisis de WebFX de 2.3 mil millones de sesiones encontró que los visitantes de IA generativa completaron una acción medible en el 54.15% de las sesiones frente al 45.23% de la búsqueda orgánica. Ahrefs informó de tasas de conversión 23× más altas desde la búsqueda con IA en su propio sitio. En e-commerce la evidencia es mixta: un análisis de 973 sitios de e-commerce recogido por Practical Ecommerce encontró que las visitas referidas por ChatGPT (la única fuente de IA analizada) convertían peor que la búsqueda orgánica.',
             },
           },
           {
@@ -1418,7 +1424,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: '¿Qué tan rápido crece la búsqueda con IA?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'El tráfico de IA generativa creció un 796% entre enero de 2024 y diciembre de 2025, y las conversiones de sesión crecieron un 6,432% en el mismo período. El tráfico generado por IA hacia sitios minoristas de EE. UU. aumentó un 4,700% interanual a julio de 2025. A pesar de este crecimiento, WebFX encontró que la IA generativa representa solo el 0.18% de las sesiones web totales — el tráfico directo (35.51%) y la búsqueda orgánica (27.12%) siguen dominando. SE Ranking, que siguió 101,574 sitios web de enero de 2025 a abril de 2026, midió las plataformas de IA en el 0.32% del tráfico total de sitios web, y ChatGPT aportó el 74.78% de ese tráfico de referencia de IA.',
+              text: 'El tráfico de IA generativa creció un 796% entre enero de 2024 y diciembre de 2025, y las conversiones crecieron un 6,432% interanual. El tráfico generado por IA hacia sitios minoristas de EE. UU. aumentó un 4,700% interanual a julio de 2025. A pesar de este crecimiento, WebFX encontró que la IA generativa representa solo el 0.18% de las sesiones web totales — el tráfico directo (35.51%) y la búsqueda orgánica (27.12%) siguen dominando. SE Ranking, que siguió 101,574 sitios web de enero a abril de 2026, midió las plataformas de IA en el 0.32% del tráfico total de sitios web, y ChatGPT aportó el 74.78% de ese tráfico de referencia de IA.',
             },
           },
           {
@@ -1426,7 +1432,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: '¿Sigue siendo relevante el SEO en la era de la búsqueda con IA?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Sí — el SEO tradicional es la base de GEO, no una alternativa. Google indica que una página debe estar indexada y ser apta para snippet en un sitio incluido en las funciones de IA generativa (opción predeterminada en Search Console), para aparecer en AI Overviews y AI Mode, sin más requisitos técnicos, así que el rastreo, la indexación y la calidad del contenido van primero. Las señales E-E-A-T (Experience, Expertise, Authoritativeness y Trustworthiness) que mejoran el posicionamiento tradicional también aumentan la probabilidad de ser citado por la IA. Las dos disciplinas comparten requisitos básicos — la diferencia es que GEO añade estructura respuesta-primero, densidad de entidades y marcado schema como capas adicionales.',
+              text: 'Sí — el SEO tradicional es la base de GEO, no una alternativa. Google indica que una página debe estar indexada y ser apta para snippet en un sitio incluido en las funciones de IA generativa (opción predeterminada en Search Console), para aparecer en AI Overviews y AI Mode, sin más requisitos técnicos, así que el rastreo, la indexación y la calidad del contenido van primero. Las señales E-E-A-T (Experience, Expertise, Authoritativeness y Trustworthiness) que mejoran el posicionamiento tradicional también pueden aumentar la probabilidad de ser citado por la IA. Las dos disciplinas comparten requisitos básicos — la diferencia es que GEO añade estructura respuesta-primero, densidad de entidades y marcado schema como capas adicionales.',
             },
           },
           {
@@ -1434,7 +1440,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: '¿Cuál es el primer paso para optimizar mi contenido para GEO?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Empieza auditando tu contenido actual con una mirada de IA: toma 10 de tus páginas con más tráfico y haz a ChatGPT, Perplexity y Google AI Overviews preguntas relacionadas con tu tema. Comprueba si tu contenido aparece citado o recomendado. Así identificas dónde no apareces en las respuestas de IA. A partir de ahí, prioriza añadir marcado schema JSON-LD (Article y FAQPage son los de mayor impacto), reestructurar el contenido en formato respuesta-primero y añadir secciones de preguntas frecuentes que anticipen las subpreguntas en que los sistemas de IA descomponen las consultas más amplias.',
+              text: 'Empieza auditando tu contenido actual con una mirada de IA: toma 10 de tus páginas con más tráfico y haz a ChatGPT, Perplexity y Google AI Overviews preguntas relacionadas con tu tema. Comprueba si tu contenido aparece citado o recomendado. Así identificas dónde no apareces en las respuestas de IA. A partir de ahí, prioriza reestructurar el contenido en formato respuesta-primero con párrafos independientes y añadir secciones de preguntas frecuentes que anticipen las subpreguntas en que los sistemas de IA descomponen las consultas más amplias. El JSON-LD de Article y FAQPage ayuda a describir la página.',
             },
           },
           {
@@ -1466,7 +1472,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: '¿GEO es distinto de AEO (Answer Engine Optimization)?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GEO y AEO están muy relacionados, pero no son idénticos. AEO se centra en optimizar para los cuadros de respuesta directa y los featured snippets de los buscadores tradicionales. GEO apunta específicamente a los motores de IA generativa (ChatGPT, Gemini, Perplexity, Claude) que sintetizan respuestas a partir de varias fuentes mediante pipelines RAG. GEO requiere estructura respuesta-primero, marcado schema y densidad de entidades — las técnicas de AEO se solapan bastante, pero GEO añade el requisito de párrafos independientes y extraíbles que puedan citarse fuera de contexto.',
+              text: 'GEO y AEO están muy relacionados, pero no son idénticos. AEO se centra en optimizar para los cuadros de respuesta directa y los featured snippets de los buscadores tradicionales. GEO apunta específicamente a los motores de IA generativa (ChatGPT, Gemini, Perplexity, Claude) que sintetizan respuestas a partir de varias fuentes mediante pipelines RAG. GEO se beneficia de una estructura respuesta-primero y de párrafos independientes que puedan citarse fuera de contexto; el marcado schema ayuda a describir la página. Las técnicas de AEO se solapan bastante.',
             },
           },
           {
@@ -1527,7 +1533,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: 'GEO vs. SEO: dos juegos distintos',
           content: [
-            '**El SEO tradicional gana un puesto entre 10 enlaces azules; GEO gana una cita entre las 2—7 fuentes que un modelo de IA suele nombrar en una sola respuesta sintetizada.** Las señales de ranking, los formatos de contenido y las métricas de éxito son fundamentalmente distintos. Entender [cómo funcionan los sistemas de IA y cuáles son sus límites](/es/prompt-engineering/ai-limitations-what-llms-cant-do) es esencial para optimizar para GEO.',
+            '**El SEO tradicional gana un puesto entre 10 enlaces azules; GEO gana un lugar entre las pocas fuentes que cita una respuesta de IA.** Las señales de ranking, los formatos de contenido y las métricas de éxito son fundamentalmente distintos. Entender [cómo funcionan los sistemas de IA y cuáles son sus límites](/es/prompt-engineering/ai-limitations-what-llms-cant-do) es esencial para optimizar para GEO.',
           ],
           callouts: [
             {
@@ -1550,8 +1556,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         conversionAnalysis: {
           title: 'Por qué el tráfico de IA convierte de otra manera',
           content: [
-            '**Los visitantes que llegan desde motores de búsqueda con IA convierten a tasas bastante más altas que los de la búsqueda orgánica, porque llegan ya informados: la IA ya sintetizó y comparó las opciones en su nombre.**',
-            '**Nota sobre las métricas:** los estudios siguientes miden cosas distintas — la tasa de conversión por sesión (WebFX), el aumento en finalización de objetivos (Ahrefs) y la conversión específica de B2B (SEMrush). Estas cifras no son directamente comparables; cada una tiene su fuente y su etiqueta.',
+            '**En varios conjuntos de datos, los visitantes que llegan desde la búsqueda con IA convierten más que los orgánicos, posiblemente porque la IA ya comparó las opciones; los datos de e-commerce apuntan en sentido contrario.**',
+            '**Nota sobre las métricas:** los estudios siguientes miden cosas distintas — la tasa de conversión por sesión (WebFX), el aumento en finalización de objetivos (Ahrefs) y el valor del visitante de IA frente al orgánico en temas de marketing digital y SEO (SEMrush). Estas cifras no son directamente comparables; cada una tiene su fuente y su etiqueta.',
             'Un análisis de WebFX de 2.3 mil millones de sesiones de sitios web (de enero de 2024 a diciembre de 2025) encontró lo siguiente:',
           ],
           callouts: [
@@ -1566,13 +1572,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Los visitantes referidos por IA convirtieron a una **tasa de conversión por sesión del 54.15%** frente al 45.23% de la búsqueda orgánica',
             'Las conversiones del tráfico de IA crecieron un **6,432% interanual** — más rápido que las sesiones, lo que significa que una mayor proporción de visitantes convierte',
           ],
-          blockquote: 'La diferencia es mayor en algunos casos B2B. Ahrefs informó de que las herramientas de búsqueda con IA convertían a 23× la tasa de la búsqueda orgánica en su propio sitio. SEMrush encontró que el tráfico de búsqueda con IA convertía a 4.4× la tasa orgánica en un estudio de más de 500 temas B2B. Sin embargo, un análisis de 973 sitios de e-commerce recogido por Practical Ecommerce encontró que los visitantes referidos por IA convertían peor que los orgánicos — la ventaja depende de la tarea y del sector. WebFX define la conversión por sesión como una acción medible (envío de formulario, descarga, solicitud de presupuesto) dentro de la misma sesión, así que las cifras del 54.15% y el 45.23% no son tasas de compra. Además, la citación de la IA no es determinista: la misma pregunta puede devolver fuentes distintas en modelos distintos, y en el mismo modelo en días distintos.',
+          blockquote: 'La diferencia es mayor en algunos casos. Ahrefs informó de que las herramientas de búsqueda con IA convertían a 23× la tasa de la búsqueda orgánica en su propio sitio. SEMrush encontró que el tráfico de búsqueda con IA convertía a 4.4× la tasa orgánica en un estudio de más de 500 temas de marketing digital y SEO. Sin embargo, un análisis de 973 sitios de e-commerce recogido por Practical Ecommerce encontró que los visitantes referidos por ChatGPT (la única fuente de IA medida) convertían peor que los orgánicos — la ventaja depende de la tarea y del sector. WebFX define la conversión por sesión como una acción medible (envío de formulario, descarga, solicitud de presupuesto) dentro de la misma sesión, así que las cifras del 54.15% y el 45.23% no son tasas de compra. Además, la citación de la IA no es determinista: la misma pregunta puede devolver fuentes distintas en modelos distintos, y en el mismo modelo en días distintos.',
         },
         technicalFoundations: {
           title: '¿Cuáles son los fundamentos técnicos de GEO?',
           content: [
             '**El marcado schema JSON-LD correcto ayuda a los buscadores y a los sistemas de IA a entender quién escribió una página, qué responde y cuándo se actualizó — pero no es un interruptor de citas: Google indica que no hace falta ningún schema especial para aparecer en AI Overviews ni en AI Mode.**',
-            'JSON-LD (JavaScript Object Notation for Linked Data) es el formato de schema recomendado por Google y el formato de datos estructurados más fácil de interpretar para la IA. Se coloca en un bloque `<script>` dentro del `<head>` de la página y separa las etiquetas semánticas del HTML visible — por eso es más fácil de mantener que Microdata o RDFa en línea. Combinado con una [redacción bien estructurada](/es/prompt-engineering/write-better-code-with-ai), el marcado schema se convierte en tu base de GEO.',
+            'JSON-LD (JavaScript Object Notation for Linked Data) es el formato de schema recomendado por Google. Se coloca en un bloque `<script>` dentro del `<head>` de la página y separa las etiquetas semánticas del HTML visible — por eso es más fácil de mantener que Microdata o RDFa en línea. Combinado con una [redacción bien estructurada](/es/prompt-engineering/write-better-code-with-ai), el marcado schema se convierte en tu base de GEO.',
             'Los tipos de schema que describen con mayor precisión una página de contenido:',
           ],
           callouts: [
@@ -1655,7 +1661,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Cualquier competidor podría publicar esto tal cual. Cero entidades, cero datos concretos, cero afirmaciones verificables — los motores de IA lo descartan por completo.',
             '**Bien — rico en entidades y denso en datos (listo para ser citado):**',
           ],
-          blockquote: 'PromptQuorum envía un prompt a hasta 25 modelos de IA al mismo tiempo — entre ellos GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) y modelos locales mediante Ollama — y devuelve todas las respuestas lado a lado para compararlas.',
+          blockquote: 'PromptQuorum, una beta gratuita de escritorio, envía un prompt a hasta 25 modelos de IA al mismo tiempo — entre ellos GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) y modelos locales mediante Ollama — y devuelve todas las respuestas lado a lado para compararlas.',
         },
         goodExampleExplanation: {
           content: [
@@ -1681,14 +1687,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Sigue importando el SEO tradicional para GEO?',
           content: [
             '**Google AI Overviews y AI Mode se basan en el mismo índice que la búsqueda clásica: la página debe estar indexada y ser apta para mostrar un snippet, así que los fundamentos del SEO alimentan la visibilidad GEO.**',
-            'La guía de Google sobre sus funciones de IA dice que se basan en sus sistemas principales de posicionamiento: la página debe estar indexada y ser apta para snippet, y el sitio debe estar incluido en las funciones de IA generativa en Search Console (opción predeterminada). No se exige marcado especial ni ningún archivo para IA. Ahrefs, al analizar 1.4 millones de prompts de ChatGPT, vio que el 88% de las URL citadas procedían de sus resultados de búsqueda generales. El posicionamiento es un punto de partida, no una garantía de cita.',
+            'La guía de Google sobre sus funciones de IA dice que se basan en sus sistemas principales de posicionamiento: la página debe estar indexada y ser apta para snippet, y el sitio debe estar incluido en las funciones de IA generativa en Search Console (opción predeterminada). No se exige marcado especial ni ningún archivo para IA. Ahrefs, al analizar 1.4 millones de prompts de ChatGPT, vio que el 88% de las URL citadas procedían de sus resultados de búsqueda generales. El posicionamiento es un punto de partida, no una garantía de cita. Los estudios de terceros miden correlación, y las páginas citadas no siempre coinciden con los 10 primeros resultados.',
             'También cuenta lo que otros publican sobre ti: Google señala que sus funciones de IA pueden mostrar lo que dicen blogs, vídeos y foros sobre productos y servicios, y que buscar menciones no auténticas no ayuda tanto como parece.',
             'El stack híbrido de SEO + GEO:',
           ],
           snippets: [
             {
               type: 'in-one-sentence',
-              text: 'Las señales E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) mejoran tanto el posicionamiento en la búsqueda tradicional como la probabilidad de ser citado por la IA.',
+              text: 'Las señales E-E-A-T (Experience, Expertise, Authoritativeness y Trustworthiness) mejoran el posicionamiento en la búsqueda tradicional y pueden ayudar a que la IA te cite.',
             },
           ],
           callouts: [
@@ -1723,15 +1729,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               'Capa': 'Construcción de citas',
               'Qué hacer': 'Enlaces desde fuentes de autoridad (arXiv, Reuters, documentación oficial)',
-              'Por qué': 'Enlaces fiables suman autoridad; efecto en citas IA no probado',
+              'Por qué': 'Los enlaces fiables pueden aportar autoridad; efecto en citas IA no probado',
             },
           ],
         },
         platformBreakdown: {
           title: '¿Qué plataformas de IA envían más tráfico de referencia?',
           content: [
-            '**ChatGPT aporta el 74.78% del tráfico de referencia de IA hacia sitios web; le siguen Gemini con el 11.56%, Perplexity con el 7.23%, Copilot con el 3.51% y Claude con el 2.62% (SE Ranking, 101,574 sitios web, enero de 2025–abril de 2026) — lo que convierte a ChatGPT en el objetivo GEO de mayor impacto para la mayoría de los sitios.**',
-            'Estas cifras son cuotas de las visitas que las plataformas de IA envían a sitios web, no cuotas de usuarios ni de consultas. Otros rastreadores informan repartos distintos (StatCounter situó a ChatGPT en el 78.16% en marzo de 2026; un rastreador centrado en B2B lo situó en el 62.6%), así que considera estable el orden del ranking y aproximado el porcentaje exacto.',
+            '**ChatGPT aporta el 74.78% del tráfico de referencia de IA hacia sitios web; le siguen Gemini con el 11.56%, Perplexity con el 7.23%, Copilot con el 3.51% y Claude con el 2.62% (SE Ranking, 101,574 sitios web, enero–abril de 2026) — lo que convierte a ChatGPT en el objetivo GEO de mayor impacto para la mayoría de los sitios.**',
+            'Estas cifras son cuotas de las visitas que las plataformas de IA envían a sitios web, no cuotas de usuarios ni de consultas. Otros rastreadores informan repartos distintos ([StatCounter](https://gs.statcounter.com/ai-chatbot-market-share) situó a ChatGPT en el 78.16% en marzo de 2026), así que considera estable el orden del ranking y aproximado el porcentaje exacto.',
           ],
           callouts: [
             {
@@ -1779,7 +1785,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Cómo cambia GEO según la región y el mercado?',
           content: [
             'Las empresas europeas deben revisar su uso de la IA según la EU AI Act, que impone obligaciones de transparencia a proveedores y responsables del despliegue de ciertos sistemas y prohíbe determinadas prácticas manipuladoras o engañosas. No regula qué páginas cita una respuesta de IA. Mistral AI (Francia) ofrece su propio asistente: inclúyelo en tus pruebas si tu público lo usa.',
-            'En China, la búsqueda generativa está dominada por productos basados en **Baidu ERNIE** y **Alibaba Qwen**. Las estrategias GEO para el mercado chino requieren optimizar para grafos de entidades en chino, distintos de las bases de conocimiento de Google u OpenAI. Las normas chinas sobre IA generativa, entre ellas las Interim Measures (2023) y las medidas de 2025 sobre el etiquetado de contenido generado por IA, obligan a los proveedores a etiquetar ese contenido, lo que afecta a cómo las plataformas chinas presentan las fuentes.',
+            'En China, entre los asistentes y buscadores con IA de uso extendido figuran Doubao de ByteDance, Qwen de Alibaba, DeepSeek y la búsqueda de Baidu basada en ERNIE. Las estrategias GEO para el mercado chino requieren optimizar para grafos de entidades en chino, distintos de las bases de conocimiento de Google u OpenAI. Las normas chinas sobre IA generativa, entre ellas las Interim Measures (2023) y las medidas de 2025 sobre el etiquetado de contenido generado por IA, obligan a los proveedores a etiquetar ese contenido.',
             'Las AI Guidelines for Business de Japón, publicadas por el METI y el MIC en abril de 2024, son una guía para organizaciones que desarrollan, ofrecen o usan IA. No son una regla de posicionamiento ni de citas; para el público japonés, prueba tus prompts en japonés en los asistentes que use.',
           ],
           callouts: [
@@ -1878,7 +1884,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿El tráfico de la búsqueda con IA convierte mejor que la búsqueda orgánica?',
-              a: 'En promedio algo mejor, y mucho mejor en algunos casos B2B. Un análisis de WebFX de 2.3 mil millones de sesiones encontró que los visitantes de IA generativa completaron una acción medible en el 54.15% de las sesiones frente al 45.23% de la búsqueda orgánica. Ahrefs informó de tasas de conversión 23× más altas desde la búsqueda con IA en su propio sitio. En e-commerce la evidencia es mixta: un análisis de 973 sitios de e-commerce recogido por Practical Ecommerce encontró que la búsqueda con IA convertía peor que la orgánica. La ventaja es más clara en B2B y en compras de alta consideración.',
+              a: 'En promedio algo mejor, y mucho mejor en algunos casos. Un análisis de WebFX de 2.3 mil millones de sesiones encontró que los visitantes de IA generativa completaron una acción medible en el 54.15% de las sesiones frente al 45.23% de la búsqueda orgánica. Ahrefs informó de tasas de conversión 23× más altas desde la búsqueda con IA en su propio sitio. En e-commerce la evidencia es mixta: un análisis de 973 sitios de e-commerce recogido por Practical Ecommerce encontró que las visitas referidas por ChatGPT (la única fuente de IA analizada) convertían peor que la búsqueda orgánica.',
             },
             {
               q: '¿Cuánto mejora el marcado schema las tasas de citación de la IA?',
@@ -1886,15 +1892,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿Qué tan rápido crece la búsqueda con IA?',
-              a: 'El tráfico de IA generativa creció un 796% entre enero de 2024 y diciembre de 2025, y las conversiones de sesión crecieron un 6,432% en el mismo período. El tráfico generado por IA hacia sitios minoristas de EE. UU. aumentó un 4,700% interanual a julio de 2025. A pesar de este crecimiento, WebFX encontró que la IA generativa representa solo el 0.18% de las sesiones web totales — el tráfico directo (35.51%) y la búsqueda orgánica (27.12%) siguen dominando. SE Ranking, que siguió 101,574 sitios web de enero de 2025 a abril de 2026, midió las plataformas de IA en el 0.32% del tráfico total de sitios web, y ChatGPT aportó el 74.78% de ese tráfico de referencia de IA.',
+              a: 'El tráfico de IA generativa creció un 796% entre enero de 2024 y diciembre de 2025, y las conversiones crecieron un 6,432% interanual. El tráfico generado por IA hacia sitios minoristas de EE. UU. aumentó un 4,700% interanual a julio de 2025. A pesar de este crecimiento, WebFX encontró que la IA generativa representa solo el 0.18% de las sesiones web totales — el tráfico directo (35.51%) y la búsqueda orgánica (27.12%) siguen dominando. SE Ranking, que siguió 101,574 sitios web de enero a abril de 2026, midió las plataformas de IA en el 0.32% del tráfico total de sitios web, y ChatGPT aportó el 74.78% de ese tráfico de referencia de IA.',
             },
             {
               q: '¿Sigue siendo relevante el SEO en la era de la búsqueda con IA?',
-              a: 'Sí — el SEO tradicional es la base de GEO, no una alternativa. Google indica que una página debe estar indexada y ser apta para snippet en un sitio incluido en las funciones de IA generativa (opción predeterminada en Search Console), para aparecer en AI Overviews y AI Mode, sin más requisitos técnicos, así que el rastreo, la indexación y la calidad del contenido van primero. Las señales E-E-A-T (Experience, Expertise, Authoritativeness y Trustworthiness) que mejoran el posicionamiento tradicional también aumentan la probabilidad de ser citado por la IA. Las dos disciplinas comparten requisitos básicos — la diferencia es que GEO añade estructura respuesta-primero, densidad de entidades y marcado schema como capas adicionales.',
+              a: 'Sí — el SEO tradicional es la base de GEO, no una alternativa. Google indica que una página debe estar indexada y ser apta para snippet en un sitio incluido en las funciones de IA generativa (opción predeterminada en Search Console), para aparecer en AI Overviews y AI Mode, sin más requisitos técnicos, así que el rastreo, la indexación y la calidad del contenido van primero. Las señales E-E-A-T (Experience, Expertise, Authoritativeness y Trustworthiness) que mejoran el posicionamiento tradicional también pueden aumentar la probabilidad de ser citado por la IA. Las dos disciplinas comparten requisitos básicos — la diferencia es que GEO añade estructura respuesta-primero, densidad de entidades y marcado schema como capas adicionales.',
             },
             {
               q: '¿Cuál es el primer paso para optimizar mi contenido para GEO?',
-              a: 'Empieza auditando tu contenido actual con una mirada de IA: toma 10 de tus páginas con más tráfico y haz a ChatGPT, Perplexity y Google AI Overviews preguntas relacionadas con tu tema. Comprueba si tu contenido aparece citado o recomendado. Así identificas dónde no apareces en las respuestas de IA. A partir de ahí, prioriza añadir marcado schema JSON-LD (Article y FAQPage son los de mayor impacto), reestructurar el contenido en formato respuesta-primero y añadir secciones de preguntas frecuentes que anticipen las subpreguntas en que los sistemas de IA descomponen las consultas más amplias.',
+              a: 'Empieza auditando tu contenido actual con una mirada de IA: toma 10 de tus páginas con más tráfico y haz a ChatGPT, Perplexity y Google AI Overviews preguntas relacionadas con tu tema. Comprueba si tu contenido aparece citado o recomendado. Así identificas dónde no apareces en las respuestas de IA. A partir de ahí, prioriza reestructurar el contenido en formato respuesta-primero con párrafos independientes y añadir secciones de preguntas frecuentes que anticipen las subpreguntas en que los sistemas de IA descomponen las consultas más amplias. El JSON-LD de Article y FAQPage ayuda a describir la página.',
             },
             {
               q: '¿Qué es llms.txt y necesito uno?',
@@ -1910,7 +1916,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿GEO es distinto de AEO (Answer Engine Optimization)?',
-              a: 'GEO y AEO están muy relacionados, pero no son idénticos. AEO se centra en optimizar para los cuadros de respuesta directa y los featured snippets de los buscadores tradicionales. GEO apunta específicamente a los motores de IA generativa (ChatGPT, Gemini, Perplexity, Claude) que sintetizan respuestas a partir de varias fuentes mediante pipelines RAG. GEO requiere estructura respuesta-primero, marcado schema y densidad de entidades — las técnicas de AEO se solapan bastante, pero GEO añade el requisito de párrafos independientes y extraíbles que puedan citarse fuera de contexto.',
+              a: 'GEO y AEO están muy relacionados, pero no son idénticos. AEO se centra en optimizar para los cuadros de respuesta directa y los featured snippets de los buscadores tradicionales. GEO apunta específicamente a los motores de IA generativa (ChatGPT, Gemini, Perplexity, Claude) que sintetizan respuestas a partir de varias fuentes mediante pipelines RAG. GEO se beneficia de una estructura respuesta-primero y de párrafos independientes que puedan citarse fuera de contexto; el marcado schema ayuda a describir la página. Las técnicas de AEO se solapan bastante.',
             },
             {
               q: '¿Qué es el query fan-out?',
@@ -1931,8 +1937,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[Aggarwal et al., 2023. "GEO: Generative Engine Optimization"](https://arxiv.org/abs/2311.09735) — el artículo académico fundacional que define GEO como disciplina y mide el aumento de citas gracias al contenido estructurado',
             '[WebFX, 2026. "Study: AI Traffic Grew 796% & Out-Converts Organic Search"](https://www.webfx.com/blog/seo/gen-ai-search-trends/) — análisis de 2.3 mil millones de sesiones sobre tasas de conversión de IA frente a orgánico',
-            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — estudio de un proveedor sobre schema JSON-LD y frecuencia de citas de IA',
-            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — cuotas de referencia por plataforma de IA en 101,574 sitios web, enero de 2025–abril de 2026',
+            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — página de un proveedor; su cifra del 40% sobre schema se refiere a impresiones de resultados enriquecidos (Milestone, 2023), no a citas de IA',
+            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — cuotas de referencia por plataforma de IA en 101,574 sitios web, enero–abril de 2026',
             '[Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — requisitos de AI Overviews y AI Mode, query fan-out, datos estructurados y archivos legibles por máquina',
             '[Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — cómo incluir o excluir un sitio de las funciones de IA generativa',
             '[Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — recuento de citas y consultas de grounding en Copilot y Bing',
@@ -1944,6 +1950,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[SearchAtlas, 2025. "The Limits of Schema Markup for AI Search"](https://searchatlas.com/research/the-limits-of-schema-markup-for-ai-search/) — análisis de citas según la cobertura de schema en OpenAI, Gemini y Perplexity',
             '[Adobe, 2025. "Generative AI-powered shopping rises with traffic to retail sites"](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites) — crecimiento interanual del 4,700% del tráfico de IA a sitios minoristas de EE. UU., julio de 2025',
             '[Practical Ecommerce. "Mixed Reports on AI Ecommerce Traffic"](https://www.practicalecommerce.com/mixed-reports-on-ai-ecommerce-traffic) — resumen del análisis de conversión de 973 sitios de e-commerce',
+            '[Ahrefs. "AI search traffic conversions"](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) — la cifra de 23×, solo el sitio de Ahrefs',
+            '[Semrush. "AI search and SEO traffic study"](https://www.semrush.com/blog/ai-search-seo-traffic-study/) — más de 500 temas de marketing digital y SEO',
+            '[StatCounter. "AI chatbot market share"](https://gs.statcounter.com/ai-chatbot-market-share) — cuotas mensuales de referencias por chatbot',
           ],
         },
       },
@@ -1956,7 +1965,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       heroImage: '/images/seo-meets-ai-overview-hero-ar.webp',
       title: 'السيو والذكاء الاصطناعي: ما تضيفه GEO إلى الدليل التقليدي',
       leadAnswerBlock: '**تحسين محركات البحث التوليدية (GEO) هو هيكلة المحتوى كي تتمكن محركات البحث بالذكاء الاصطناعي، مثل ChatGPT وPerplexity وGemini وClaude، من الاقتباس منه. وهو يبني على السيو التقليدي ولا يحل محله: الترتيب يساعد على العثور عليك، والإجابات الواضحة تساعد على الاستشهاد بك.**',
-      intro: '**تحسين محركات البحث التوليدية (GEO) هو ممارسة هيكلة المحتوى كي تستشهد به محركات البحث بالذكاء الاصطناعي (ChatGPT وPerplexity وGemini وClaude) عند تركيب الإجابات — فيُضاف إلى هدف السيو التقليدي المتمثل في الترتيب بين روابط Google الزرقاء هدف ثانٍ، وهو أن يُذكر موقعك ضمن المصادر الـ2–7 التي يقتبس منها الذكاء الاصطناعي في كل إجابة.**\n\nلا تحل GEO محل السيو التقليدي؛ بل تضيف طبقة ثانية من التحسين في مشهد بحثي لا تزال منصات الذكاء الاصطناعي ترسل فيه أقل من 1% من حركة مرور المواقع (0.32% في بيانات SE Ranking لعام 2026)، لكنها نمت 796% خلال عامين (WebFX).',
+      intro: '**تحسين محركات البحث التوليدية (GEO) هو ممارسة هيكلة المحتوى كي تستشهد به محركات البحث بالذكاء الاصطناعي (ChatGPT وPerplexity وGemini وClaude) عند تركيب الإجابات — فيُضاف إلى هدف السيو التقليدي المتمثل في الترتيب بين روابط Google الزرقاء هدف ثانٍ، وهو أن يُذكر موقعك ضمن المصادر القليلة التي تستشهد بها إجابة الذكاء الاصطناعي.**\n\nلا تحل GEO محل السيو التقليدي؛ بل تضيف طبقة ثانية من التحسين في مشهد بحثي لا تزال منصات الذكاء الاصطناعي ترسل فيه أقل من 1% من حركة مرور المواقع (0.32% في بيانات SE Ranking لعام 2026)، لكنها نمت 796% خلال عامين (WebFX).',
       publishDate: '2026-03-23',
       dateModified: '2026-12-19',
       lastFactChecked: '2026-12-19 مقابل وثائق الزواحف لدى Google Search Central وOpenAI وAnthropic وPerplexity، وSE Ranking (يونيو 2026) وWebFX (مارس 2026)',
@@ -2037,7 +2046,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'هل تتحول حركة مرور بحث الذكاء الاصطناعي بشكل أفضل من البحث العضوي؟',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'إلى حد ما في المتوسط، وبفارق أكبر بكثير في بعض حالات B2B. وجد تحليل WebFX لـ 2.3 مليار جلسة أن زوار الذكاء الاصطناعي التوليدي أتمّوا إجراءً قابلاً للقياس في 54.15% من الجلسات مقابل 45.23% للبحث العضوي. وأفادت Ahrefs بمعدلات تحويل أعلى بـ 23× من بحث الذكاء الاصطناعي لموقعها الخاص. أما في التجارة الإلكترونية فالأدلة متباينة — إذ وجد تحليل لـ 973 موقع تجارة إلكترونية نقلته Practical Ecommerce أن بحث الذكاء الاصطناعي تحوّل بشكل أسوأ من العضوي. وتبدو الميزة أوضح في B2B والمشتريات التي تتطلب دراسة طويلة.',
+              text: 'إلى حد ما في المتوسط، وبفارق أكبر بكثير في بعض الحالات. وجد تحليل WebFX لـ 2.3 مليار جلسة أن زوار الذكاء الاصطناعي التوليدي أتمّوا إجراءً قابلاً للقياس في 54.15% من الجلسات مقابل 45.23% للبحث العضوي. وأفادت Ahrefs بمعدلات تحويل أعلى بـ 23× من بحث الذكاء الاصطناعي لموقعها الخاص. أما في التجارة الإلكترونية فالأدلة متباينة — إذ وجد تحليل لـ 973 موقع تجارة إلكترونية نقلته Practical Ecommerce أن الإحالات من ChatGPT (مصدر الذكاء الاصطناعي الوحيد المدروس) تحولت بشكل أسوأ من البحث العضوي.',
             },
           },
           {
@@ -2053,7 +2062,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'ما سرعة نمو بحث الذكاء الاصطناعي؟',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'نمت حركة مرور الذكاء الاصطناعي التوليدي 796% من يناير 2024 إلى ديسمبر 2025، ونمت تحويلات الجلسات 6,432% في الفترة نفسها. وارتفعت حركة المرور المولّدة بالذكاء الاصطناعي إلى مواقع التجزئة الأمريكية 4,700% على أساس سنوي حتى يوليو 2025. ورغم هذا النمو، وجدت WebFX أن الذكاء الاصطناعي التوليدي يمثل 0.18% فقط من إجمالي جلسات الويب — بينما لا يزال الوصول المباشر (35.51%) والبحث العضوي (27.12%) يهيمنان. وقاست SE Ranking، التي تتبعت 101,574 موقعاً من يناير 2025 إلى أبريل 2026، منصات الذكاء الاصطناعي عند 0.32% من إجمالي حركة مرور المواقع، مع إرسال ChatGPT نسبة 74.78% من حركة الإحالة هذه.',
+              text: 'نمت حركة مرور الذكاء الاصطناعي التوليدي 796% من يناير 2024 إلى ديسمبر 2025، وارتفعت التحويلات 6,432% على أساس سنوي. وارتفعت حركة المرور المولّدة بالذكاء الاصطناعي إلى مواقع التجزئة الأمريكية 4,700% على أساس سنوي حتى يوليو 2025. ورغم هذا النمو، وجدت WebFX أن الذكاء الاصطناعي التوليدي يمثل 0.18% فقط من إجمالي جلسات الويب — بينما لا يزال الوصول المباشر (35.51%) والبحث العضوي (27.12%) يهيمنان. وقاست SE Ranking، التي تتبعت 101,574 موقعاً من يناير إلى أبريل 2026، منصات الذكاء الاصطناعي عند 0.32% من إجمالي حركة مرور المواقع، مع إرسال ChatGPT نسبة 74.78% من حركة الإحالة هذه.',
             },
           },
           {
@@ -2061,7 +2070,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'هل لا يزال السيو مهماً في عصر بحث الذكاء الاصطناعي؟',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'نعم — السيو التقليدي هو أساس GEO وليس بديلاً عنه. تقول Google إن الصفحة يجب أن تكون مفهرسة ومؤهلة لعرض مقتطف ضمن موقع مشمول بميزات الذكاء الاصطناعي التوليدي (الإعداد الافتراضي في Search Console)، كي تظهر في AI Overviews وAI Mode، دون متطلبات تقنية أخرى، لذا تأتي قابلية الزحف والفهرسة وجودة المحتوى أولاً. كما أن إشارات E-E-A-T (الخبرة والاختصاص والمصداقية والموثوقية) التي ترفع الترتيب التقليدي تعزز أيضاً احتمال الاستشهاد بالذكاء الاصطناعي. يشترك المجالان في المتطلبات الأساسية — والفرق أن GEO تضيف بنية الإجابة أولاً وكثافة الكيانات وترميز المخطط كطبقات إضافية.',
+              text: 'نعم — السيو التقليدي هو أساس GEO وليس بديلاً عنه. تقول Google إن الصفحة يجب أن تكون مفهرسة ومؤهلة لعرض مقتطف ضمن موقع مشمول بميزات الذكاء الاصطناعي التوليدي (الإعداد الافتراضي في Search Console)، كي تظهر في AI Overviews وAI Mode، دون متطلبات تقنية أخرى، لذا تأتي قابلية الزحف والفهرسة وجودة المحتوى أولاً. كما أن إشارات E-E-A-T (الخبرة والاختصاص والمصداقية والموثوقية) التي ترفع الترتيب التقليدي قد تعزز أيضاً احتمال الاستشهاد بالذكاء الاصطناعي. يشترك المجالان في المتطلبات الأساسية — والفرق أن GEO تضيف بنية الإجابة أولاً وكثافة الكيانات وترميز المخطط كطبقات إضافية.',
             },
           },
           {
@@ -2069,7 +2078,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'ما الخطوة الأولى لتحسين محتواي لـ GEO؟',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'ابدأ بتدقيق محتواك الحالي بمنظور الذكاء الاصطناعي: اختر 10 من صفحاتك الأعلى زيارة واسأل ChatGPT وPerplexity وGoogle AI Overviews أسئلة مرتبطة بموضوعك. تحقق مما إذا كان محتواك مستشهداً به أو موصى به. يكشف هذا الثغرات التي لا تظهر فيها في إجابات الذكاء الاصطناعي. بعد ذلك أعطِ الأولوية لإضافة ترميز JSON-LD (Article وFAQPage الأعلى أثراً)، وإعادة هيكلة المحتوى بصيغة الإجابة أولاً، وإضافة أقسام أسئلة شائعة تستبق الأسئلة الفرعية التي تفكك أنظمة الذكاء الاصطناعي إليها استعلامات المستخدمين الأوسع.',
+              text: 'ابدأ بتدقيق محتواك الحالي بمنظور الذكاء الاصطناعي: اختر 10 من صفحاتك الأعلى زيارة واسأل ChatGPT وPerplexity وGoogle AI Overviews أسئلة مرتبطة بموضوعك. تحقق مما إذا كان محتواك مستشهداً به أو موصى به. يكشف هذا الثغرات التي لا تظهر فيها في إجابات الذكاء الاصطناعي. بعد ذلك أعطِ الأولوية لإعادة هيكلة المحتوى بصيغة الإجابة أولاً بفقرات مستقلة، وإضافة أقسام أسئلة شائعة تستبق الأسئلة الفرعية التي تفكك أنظمة الذكاء الاصطناعي إليها استعلامات المستخدمين الأوسع. ويساعد ترميز JSON-LD من نوع Article وFAQPage على وصف الصفحة.',
             },
           },
           {
@@ -2101,7 +2110,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'هل GEO مختلفة عن AEO (تحسين محركات الإجابة)؟',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GEO وAEO مرتبطتان ارتباطاً وثيقاً لكنهما ليستا متطابقتين. تركز AEO على التحسين لصناديق الإجابة المباشرة والمقتطفات المميزة في محركات البحث التقليدية. أما GEO فتستهدف تحديداً محركات الذكاء الاصطناعي التوليدية (ChatGPT وGemini وPerplexity وClaude) التي تركّب إجابات من مصادر متعددة باستخدام خطوط معالجة RAG. تتطلب GEO بنية الإجابة أولاً وترميز المخطط وكثافة الكيانات — وتتداخل تقنيات AEO معها كثيراً، لكن GEO تضيف شرط فقرات مستقلة قابلة للاستخراج يمكن الاستشهاد بها خارج سياقها.',
+              text: 'GEO وAEO مرتبطتان ارتباطاً وثيقاً لكنهما ليستا متطابقتين. تركز AEO على التحسين لصناديق الإجابة المباشرة والمقتطفات المميزة في محركات البحث التقليدية. أما GEO فتستهدف تحديداً محركات الذكاء الاصطناعي التوليدية (ChatGPT وGemini وPerplexity وClaude) التي تركّب إجابات من مصادر متعددة باستخدام خطوط معالجة RAG. تستفيد GEO من بنية الإجابة أولاً ومن فقرات مستقلة يمكن الاستشهاد بها خارج سياقها؛ ويساعد ترميز المخطط على وصف الصفحة. وتتداخل تقنيات AEO معها كثيراً.',
             },
           },
           {
@@ -2162,7 +2171,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: 'GEO مقابل SEO: لعبتان مختلفتان',
           content: [
-            '**يكسب السيو التقليدي موضعاً بين 10 روابط زرقاء، بينما تكسب GEO استشهاداً بين المصادر الـ2—7 التي يذكرها نموذج الذكاء الاصطناعي عادةً في إجابة مركّبة واحدة.** إشارات الترتيب وصيغ المحتوى ومقاييس النجاح مختلفة جذرياً. إن فهم [كيف تعمل أنظمة الذكاء الاصطناعي وحدودها](/ar/prompt-engineering/ai-limitations-what-llms-cant-do) أمر أساسي للتحسين لـ GEO.',
+            '**يكسب السيو التقليدي موضعاً بين 10 روابط زرقاء، بينما تكسب GEO مكاناً بين المصادر القليلة التي تستشهد بها إجابة الذكاء الاصطناعي.** إشارات الترتيب وصيغ المحتوى ومقاييس النجاح مختلفة جذرياً. إن فهم [كيف تعمل أنظمة الذكاء الاصطناعي وحدودها](/ar/prompt-engineering/ai-limitations-what-llms-cant-do) أمر أساسي للتحسين لـ GEO.',
           ],
           callouts: [
             {
@@ -2185,8 +2194,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         conversionAnalysis: {
           title: 'لماذا تتحول حركة مرور الذكاء الاصطناعي بشكل مختلف',
           content: [
-            '**يتحول الزوار القادمون من محركات البحث بالذكاء الاصطناعي بمعدلات أعلى بكثير من زوار البحث العضوي — لأنهم يصلون مطّلعين مسبقاً، بعد أن ركّب الذكاء الاصطناعي الخيارات وقارن بينها نيابةً عنهم.**',
-            '**ملاحظة حول المقاييس:** تقيس الدراسات أدناه أشياء مختلفة — معدل تحويل الجلسات (WebFX)، والارتفاع في إتمام الأهداف (Ahrefs)، والتحويل الخاص بـ B2B (SEMrush). هذه الأرقام غير قابلة للمقارنة المباشرة؛ وكل منها موثق بمصدره وموسوم.',
+            '**في عدة مجموعات بيانات، يتحول الزوار القادمون من البحث بالذكاء الاصطناعي بمعدلات أعلى من زوار البحث العضوي، ربما لأن الذكاء الاصطناعي قارن الخيارات مسبقاً؛ أما بيانات التجارة الإلكترونية فتشير إلى العكس.**',
+            '**ملاحظة حول المقاييس:** تقيس الدراسات أدناه أشياء مختلفة — معدل تحويل الجلسات (WebFX)، والارتفاع في إتمام الأهداف (Ahrefs)، وقيمة زائر الذكاء الاصطناعي مقارنة بالعضوي في موضوعات التسويق الرقمي والسيو (SEMrush). هذه الأرقام غير قابلة للمقارنة المباشرة؛ وكل منها موثق بمصدره وموسوم.',
             'وجد تحليل WebFX لـ 2.3 مليار جلسة موقع (يناير 2024—ديسمبر 2025) ما يلي:',
           ],
           callouts: [
@@ -2201,13 +2210,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'تحول الزوار القادمون من الذكاء الاصطناعي بمعدل **54.15% من الجلسات** مقابل 45.23% للبحث العضوي',
             'نمت تحويلات حركة مرور الذكاء الاصطناعي **6,432% على أساس سنوي** — أسرع من نمو الجلسات، أي أن حصة أكبر من الزوار تُتمّ التحويل',
           ],
-          blockquote: 'العلاوة أكبر في بعض حالات B2B. أفادت Ahrefs بأن أدوات بحث الذكاء الاصطناعي تحولت بمعدل 23× معدل البحث العضوي لموقعها الخاص. ووجدت SEMrush أن حركة بحث الذكاء الاصطناعي تحولت بمعدل 4.4× المعدل العضوي في دراسة شملت أكثر من 500 موضوع B2B. غير أن تحليل لـ 973 موقع تجارة إلكترونية نقلته Practical Ecommerce وجد أن الزوار القادمين من الذكاء الاصطناعي تحولوا بشكل أسوأ من العضويين — فالميزة تعتمد على المهمة والقطاع. وتعرّف WebFX تحويل الجلسة بأنه إجراء قابل للقياس (إرسال نموذج أو تنزيل أو طلب عرض سعر) ضمن الجلسة نفسها، لذا فإن رقمي 54.15% و45.23% ليسا معدلات شراء. كما أن الاستشهاد بالذكاء الاصطناعي ليس حتمياً: فالسؤال نفسه قد يعيد مصادر مختلفة من نماذج مختلفة، ومن النموذج نفسه في أيام مختلفة.',
+          blockquote: 'العلاوة أكبر في بعض الحالات. أفادت Ahrefs بأن أدوات بحث الذكاء الاصطناعي تحولت بمعدل 23× معدل البحث العضوي لموقعها الخاص. ووجدت SEMrush أن حركة بحث الذكاء الاصطناعي تحولت بمعدل 4.4× المعدل العضوي في دراسة شملت أكثر من 500 موضوع في التسويق الرقمي والسيو. غير أن تحليل لـ 973 موقع تجارة إلكترونية نقلته Practical Ecommerce وجد أن الزوار القادمين من ChatGPT (مصدر الذكاء الاصطناعي الوحيد المقاس) تحولوا بشكل أسوأ من العضويين — فالميزة تعتمد على المهمة والقطاع. وتعرّف WebFX تحويل الجلسة بأنه إجراء قابل للقياس (إرسال نموذج أو تنزيل أو طلب عرض سعر) ضمن الجلسة نفسها، لذا فإن رقمي 54.15% و45.23% ليسا معدلات شراء. كما أن الاستشهاد بالذكاء الاصطناعي ليس حتمياً: فالسؤال نفسه قد يعيد مصادر مختلفة من نماذج مختلفة، ومن النموذج نفسه في أيام مختلفة.',
         },
         technicalFoundations: {
           title: 'ما الأسس التقنية لـ GEO؟',
           content: [
             '**يساعد ترميز JSON-LD الصحيح محركات البحث وأنظمة الذكاء الاصطناعي على تحليل من كتب الصفحة وما تجيب عنه ومتى حُدّثت — لكنه ليس مفتاح استشهاد: تذكر Google أنه لا حاجة إلى مخطط خاص للظهور في AI Overviews أو AI Mode.**',
-            'JSON-LD (JavaScript Object Notation for Linked Data) هو صيغة المخطط التي توصي بها Google وأكثر صيغ البيانات المهيكلة قابلية للتحليل من الذكاء الاصطناعي. يوضع في كتلة `<script>` داخل `<head>` الصفحة، فيفصل التسميات الدلالية عن HTML المرئي — مما يجعله منفصلاً عنه وأسهل صيانة من Microdata أو RDFa المضمّنة. وعند دمجه مع [كتابة جيدة البنية](/ar/prompt-engineering/write-better-code-with-ai)، يصبح ترميز المخطط أساس GEO لديك.',
+            'JSON-LD (JavaScript Object Notation for Linked Data) هو صيغة المخطط التي توصي بها Google. يوضع في كتلة `<script>` داخل `<head>` الصفحة، فيفصل التسميات الدلالية عن HTML المرئي — مما يجعله منفصلاً عنه وأسهل صيانة من Microdata أو RDFa المضمّنة. وعند دمجه مع [كتابة جيدة البنية](/ar/prompt-engineering/write-better-code-with-ai)، يصبح ترميز المخطط أساس GEO لديك.',
             'أنواع المخطط التي تصف صفحة المحتوى بأكبر دقة:',
           ],
           callouts: [
@@ -2290,7 +2299,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'يمكن لأي منافس نشر هذا النص كما هو. لا كيانات ولا حقائق محددة ولا ادعاءات قابلة للتحقق — تتخطاه محركات الذكاء الاصطناعي كلياً.',
             '**جيد — غني بالكيانات وكثيف الحقائق (جاهز للاستشهاد):**',
           ],
-          blockquote: 'يرسل PromptQuorum موجّهاً واحداً إلى ما يصل إلى 25 نموذج ذكاء اصطناعي في وقت واحد — بما في ذلك GPT-5.6 (OpenAI) وClaude Opus 5 (Anthropic) وGemini 3.1 Pro (Google DeepMind) ونماذج محلية عبر Ollama — ويعيد جميع الإجابات جنباً إلى جنب للمقارنة.',
+          blockquote: 'يرسل PromptQuorum (إصدار تجريبي مجاني لسطح المكتب) موجّهاً واحداً إلى ما يصل إلى 25 نموذج ذكاء اصطناعي في وقت واحد — بما في ذلك GPT-5.6 (OpenAI) وClaude Opus 5 (Anthropic) وGemini 3.1 Pro (Google DeepMind) ونماذج محلية عبر Ollama — ويعيد جميع الإجابات جنباً إلى جنب للمقارنة.',
         },
         goodExampleExplanation: {
           content: [
@@ -2316,14 +2325,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'هل لا يزال السيو التقليدي مهماً لـ GEO؟',
           content: [
             '**يعتمد Google AI Overviews وAI Mode على الفهرس نفسه الذي يعتمد عليه البحث التقليدي: يجب أن تكون الصفحة مفهرسة ومؤهلة لعرض مقتطف، لذا تغذي أساسيات السيو ظهور GEO.**',
-            'يقول دليل Google إن ميزاتها القائمة على الذكاء الاصطناعي تستند إلى أنظمة الترتيب الأساسية في البحث: يجب أن تكون الصفحة مفهرسة ومؤهلة لعرض مقتطف، وأن يكون الموقع مشمولاً بميزات الذكاء الاصطناعي التوليدي في Search Console (الإعداد الافتراضي). لا يُشترط ترميز خاص ولا ملف للذكاء الاصطناعي. ووجدت Ahrefs، بعد تحليل 1.4 مليون موجّه في ChatGPT، أن 88% من الروابط المستشهد بها جاءت من نتائج بحثه العامة. فالترتيب نقطة انطلاق لا ضمان للاستشهاد.',
+            'يقول دليل Google إن ميزاتها القائمة على الذكاء الاصطناعي تستند إلى أنظمة الترتيب الأساسية في البحث: يجب أن تكون الصفحة مفهرسة ومؤهلة لعرض مقتطف، وأن يكون الموقع مشمولاً بميزات الذكاء الاصطناعي التوليدي في Search Console (الإعداد الافتراضي). لا يُشترط ترميز خاص ولا ملف للذكاء الاصطناعي. ووجدت Ahrefs، بعد تحليل 1.4 مليون موجّه في ChatGPT، أن 88% من الروابط المستشهد بها جاءت من نتائج بحثه العامة. فالترتيب نقطة انطلاق لا ضمان للاستشهاد. دراسات الأطراف الثالثة تقيس ارتباطاً فقط، والصفحات المستشهد بها لا تطابق دائماً نتائج المراكز العشرة الأولى.',
             'ما ينشره الآخرون عنك مهم أيضاً: تشير Google إلى أن ميزاتها قد تعرض ما تقوله المدونات ومقاطع الفيديو والمنتديات عن المنتجات والخدمات، وأن السعي إلى إشارات غير أصيلة أقل نفعاً مما يبدو.',
             'حزمة السيو + GEO الهجينة:',
           ],
           snippets: [
             {
               type: 'in-one-sentence',
-              text: 'تعزز إشارات E-E-A-T (الخبرة والاختصاص والمصداقية والموثوقية) كلاً من ترتيب البحث التقليدي واحتمال الاستشهاد بالذكاء الاصطناعي.',
+              text: 'تدعم إشارات E-E-A-T (الخبرة والاختصاص والمصداقية والموثوقية) ترتيب البحث التقليدي وقد تساعد على الاستشهاد بالذكاء الاصطناعي.',
             },
           ],
           callouts: [
@@ -2365,8 +2374,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         platformBreakdown: {
           title: 'أي منصات الذكاء الاصطناعي ترسل أكبر حركة إحالة؟',
           content: [
-            '**ترسل ChatGPT نسبة 74.78% من حركة الإحالة من الذكاء الاصطناعي إلى المواقع؛ ويليها Gemini بنسبة 11.56% وPerplexity بنسبة 7.23% وCopilot بنسبة 3.51% وClaude بنسبة 2.62% (SE Ranking، 101,574 موقعاً، يناير 2025–أبريل 2026) — مما يجعل ChatGPT الهدف الأعلى أثراً لـ GEO في معظم المواقع.**',
-            'هذه حصص من الزيارات التي ترسلها منصات الذكاء الاصطناعي إلى المواقع، لا حصص من المستخدمين أو الاستعلامات. تُبلغ متتبعات أخرى عن توزيعات مختلفة (وضعت StatCounter ChatGPT عند 78.16% في مارس 2026؛ ووضعته متتبعة تركز على B2B عند 62.6%)، لذا اعتبر الترتيب مستقراً والنسبة الدقيقة تقريبية.',
+            '**ترسل ChatGPT نسبة 74.78% من حركة الإحالة من الذكاء الاصطناعي إلى المواقع؛ ويليها Gemini بنسبة 11.56% وPerplexity بنسبة 7.23% وCopilot بنسبة 3.51% وClaude بنسبة 2.62% (SE Ranking، 101,574 موقعاً، يناير–أبريل 2026) — مما يجعل ChatGPT الهدف الأعلى أثراً لـ GEO في معظم المواقع.**',
+            'هذه حصص من الزيارات التي ترسلها منصات الذكاء الاصطناعي إلى المواقع، لا حصص من المستخدمين أو الاستعلامات. تُبلغ متتبعات أخرى عن توزيعات مختلفة (وضعت [StatCounter](https://gs.statcounter.com/ai-chatbot-market-share) ChatGPT عند 78.16% في مارس 2026)، لذا اعتبر الترتيب مستقراً والنسبة الدقيقة تقريبية.',
           ],
           callouts: [
             {
@@ -2414,7 +2423,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'كيف تختلف GEO عبر المناطق والأسواق؟',
           content: [
             'ينبغي للشركات الأوروبية مراجعة استخدامها للذكاء الاصطناعي وفق قانون الذكاء الاصطناعي الأوروبي، الذي يفرض التزامات شفافية على مزوّدي ومشغّلي أنظمة معينة ويحظر ممارسات تلاعبية أو مضللة محددة. وهو لا يحدد الصفحات التي تستشهد بها إجابة الذكاء الاصطناعي. تقدم Mistral AI (فرنسا) مساعدها الخاص، فأدرجه في اختباراتك إن كان جمهورك يستخدمه.',
-            'في الصين، يهيمن على البحث التوليدي منتجات البحث المبنية على **Baidu ERNIE** و**Alibaba Qwen**. تتطلب استراتيجيات GEO التي تستهدف الأسواق الصينية التحسين لرسوم الكيانات باللغة الصينية، وهي تختلف عن قواعد معرفة Google أو OpenAI. وتُلزم القواعد الصينية الخاصة بالذكاء الاصطناعي التوليدي، ومنها التدابير المؤقتة (2023) وتدابير 2025 بشأن وسم المحتوى المولّد بالذكاء الاصطناعي، المزوّدين بوسم المحتوى المولّد بالذكاء الاصطناعي، مما يؤثر في كيفية عرض المنصات الصينية للمصادر.',
+            'في الصين، تشمل مساعدات الذكاء الاصطناعي ومنتجات البحث واسعة الاستخدام Doubao من ByteDance وQwen من Alibaba وDeepSeek وبحث Baidu القائم على ERNIE. تتطلب استراتيجيات GEO التي تستهدف الأسواق الصينية التحسين لرسوم الكيانات باللغة الصينية، وهي تختلف عن قواعد معرفة Google أو OpenAI. وتُلزم القواعد الصينية الخاصة بالذكاء الاصطناعي التوليدي، ومنها التدابير المؤقتة (2023) وتدابير 2025 بشأن وسم المحتوى المولّد بالذكاء الاصطناعي، المزوّدين بوسم المحتوى المولّد بالذكاء الاصطناعي.',
             'إرشادات AI Guidelines for Business اليابانية، التي نشرتها METI وMIC في أبريل 2024، توجيه للجهات التي تطور الذكاء الاصطناعي أو تقدمه أو تستخدمه. وليست قاعدة للترتيب أو الاستشهاد؛ فللجمهور الياباني اختبر موجّهاتك باليابانية في المساعدات التي يستخدمها.',
           ],
           callouts: [
@@ -2513,7 +2522,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'هل تتحول حركة مرور بحث الذكاء الاصطناعي بشكل أفضل من البحث العضوي؟',
-              a: 'إلى حد ما في المتوسط، وبفارق أكبر بكثير في بعض حالات B2B. وجد تحليل WebFX لـ 2.3 مليار جلسة أن زوار الذكاء الاصطناعي التوليدي أتمّوا إجراءً قابلاً للقياس في 54.15% من الجلسات مقابل 45.23% للبحث العضوي. وأفادت Ahrefs بمعدلات تحويل أعلى بـ 23× من بحث الذكاء الاصطناعي لموقعها الخاص. أما في التجارة الإلكترونية فالأدلة متباينة — إذ وجد تحليل لـ 973 موقع تجارة إلكترونية نقلته Practical Ecommerce أن بحث الذكاء الاصطناعي تحوّل بشكل أسوأ من العضوي. وتبدو الميزة أوضح في B2B والمشتريات التي تتطلب دراسة طويلة.',
+              a: 'إلى حد ما في المتوسط، وبفارق أكبر بكثير في بعض الحالات. وجد تحليل WebFX لـ 2.3 مليار جلسة أن زوار الذكاء الاصطناعي التوليدي أتمّوا إجراءً قابلاً للقياس في 54.15% من الجلسات مقابل 45.23% للبحث العضوي. وأفادت Ahrefs بمعدلات تحويل أعلى بـ 23× من بحث الذكاء الاصطناعي لموقعها الخاص. أما في التجارة الإلكترونية فالأدلة متباينة — إذ وجد تحليل لـ 973 موقع تجارة إلكترونية نقلته Practical Ecommerce أن الإحالات من ChatGPT (مصدر الذكاء الاصطناعي الوحيد المدروس) تحولت بشكل أسوأ من البحث العضوي.',
             },
             {
               q: 'إلى أي مدى يحسّن ترميز المخطط معدلات الاستشهاد بالذكاء الاصطناعي؟',
@@ -2521,15 +2530,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'ما سرعة نمو بحث الذكاء الاصطناعي؟',
-              a: 'نمت حركة مرور الذكاء الاصطناعي التوليدي 796% من يناير 2024 إلى ديسمبر 2025، ونمت تحويلات الجلسات 6,432% في الفترة نفسها. وارتفعت حركة المرور المولّدة بالذكاء الاصطناعي إلى مواقع التجزئة الأمريكية 4,700% على أساس سنوي حتى يوليو 2025. ورغم هذا النمو، وجدت WebFX أن الذكاء الاصطناعي التوليدي يمثل 0.18% فقط من إجمالي جلسات الويب — بينما لا يزال الوصول المباشر (35.51%) والبحث العضوي (27.12%) يهيمنان. وقاست SE Ranking، التي تتبعت 101,574 موقعاً من يناير 2025 إلى أبريل 2026، منصات الذكاء الاصطناعي عند 0.32% من إجمالي حركة مرور المواقع، مع إرسال ChatGPT نسبة 74.78% من حركة الإحالة هذه.',
+              a: 'نمت حركة مرور الذكاء الاصطناعي التوليدي 796% من يناير 2024 إلى ديسمبر 2025، وارتفعت التحويلات 6,432% على أساس سنوي. وارتفعت حركة المرور المولّدة بالذكاء الاصطناعي إلى مواقع التجزئة الأمريكية 4,700% على أساس سنوي حتى يوليو 2025. ورغم هذا النمو، وجدت WebFX أن الذكاء الاصطناعي التوليدي يمثل 0.18% فقط من إجمالي جلسات الويب — بينما لا يزال الوصول المباشر (35.51%) والبحث العضوي (27.12%) يهيمنان. وقاست SE Ranking، التي تتبعت 101,574 موقعاً من يناير إلى أبريل 2026، منصات الذكاء الاصطناعي عند 0.32% من إجمالي حركة مرور المواقع، مع إرسال ChatGPT نسبة 74.78% من حركة الإحالة هذه.',
             },
             {
               q: 'هل لا يزال السيو مهماً في عصر بحث الذكاء الاصطناعي؟',
-              a: 'نعم — السيو التقليدي هو أساس GEO وليس بديلاً عنه. تقول Google إن الصفحة يجب أن تكون مفهرسة ومؤهلة لعرض مقتطف ضمن موقع مشمول بميزات الذكاء الاصطناعي التوليدي (الإعداد الافتراضي في Search Console)، كي تظهر في AI Overviews وAI Mode، دون متطلبات تقنية أخرى، لذا تأتي قابلية الزحف والفهرسة وجودة المحتوى أولاً. كما أن إشارات E-E-A-T (الخبرة والاختصاص والمصداقية والموثوقية) التي ترفع الترتيب التقليدي تعزز أيضاً احتمال الاستشهاد بالذكاء الاصطناعي. يشترك المجالان في المتطلبات الأساسية — والفرق أن GEO تضيف بنية الإجابة أولاً وكثافة الكيانات وترميز المخطط كطبقات إضافية.',
+              a: 'نعم — السيو التقليدي هو أساس GEO وليس بديلاً عنه. تقول Google إن الصفحة يجب أن تكون مفهرسة ومؤهلة لعرض مقتطف ضمن موقع مشمول بميزات الذكاء الاصطناعي التوليدي (الإعداد الافتراضي في Search Console)، كي تظهر في AI Overviews وAI Mode، دون متطلبات تقنية أخرى، لذا تأتي قابلية الزحف والفهرسة وجودة المحتوى أولاً. كما أن إشارات E-E-A-T (الخبرة والاختصاص والمصداقية والموثوقية) التي ترفع الترتيب التقليدي قد تعزز أيضاً احتمال الاستشهاد بالذكاء الاصطناعي. يشترك المجالان في المتطلبات الأساسية — والفرق أن GEO تضيف بنية الإجابة أولاً وكثافة الكيانات وترميز المخطط كطبقات إضافية.',
             },
             {
               q: 'ما الخطوة الأولى لتحسين محتواي لـ GEO؟',
-              a: 'ابدأ بتدقيق محتواك الحالي بمنظور الذكاء الاصطناعي: اختر 10 من صفحاتك الأعلى زيارة واسأل ChatGPT وPerplexity وGoogle AI Overviews أسئلة مرتبطة بموضوعك. تحقق مما إذا كان محتواك مستشهداً به أو موصى به. يكشف هذا الثغرات التي لا تظهر فيها في إجابات الذكاء الاصطناعي. بعد ذلك أعطِ الأولوية لإضافة ترميز JSON-LD (Article وFAQPage الأعلى أثراً)، وإعادة هيكلة المحتوى بصيغة الإجابة أولاً، وإضافة أقسام أسئلة شائعة تستبق الأسئلة الفرعية التي تفكك أنظمة الذكاء الاصطناعي إليها استعلامات المستخدمين الأوسع.',
+              a: 'ابدأ بتدقيق محتواك الحالي بمنظور الذكاء الاصطناعي: اختر 10 من صفحاتك الأعلى زيارة واسأل ChatGPT وPerplexity وGoogle AI Overviews أسئلة مرتبطة بموضوعك. تحقق مما إذا كان محتواك مستشهداً به أو موصى به. يكشف هذا الثغرات التي لا تظهر فيها في إجابات الذكاء الاصطناعي. بعد ذلك أعطِ الأولوية لإعادة هيكلة المحتوى بصيغة الإجابة أولاً بفقرات مستقلة، وإضافة أقسام أسئلة شائعة تستبق الأسئلة الفرعية التي تفكك أنظمة الذكاء الاصطناعي إليها استعلامات المستخدمين الأوسع. ويساعد ترميز JSON-LD من نوع Article وFAQPage على وصف الصفحة.',
             },
             {
               q: 'ما هو llms.txt وهل أحتاج إليه؟',
@@ -2545,7 +2554,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'هل GEO مختلفة عن AEO (تحسين محركات الإجابة)؟',
-              a: 'GEO وAEO مرتبطتان ارتباطاً وثيقاً لكنهما ليستا متطابقتين. تركز AEO على التحسين لصناديق الإجابة المباشرة والمقتطفات المميزة في محركات البحث التقليدية. أما GEO فتستهدف تحديداً محركات الذكاء الاصطناعي التوليدية (ChatGPT وGemini وPerplexity وClaude) التي تركّب إجابات من مصادر متعددة باستخدام خطوط معالجة RAG. تتطلب GEO بنية الإجابة أولاً وترميز المخطط وكثافة الكيانات — وتتداخل تقنيات AEO معها كثيراً، لكن GEO تضيف شرط فقرات مستقلة قابلة للاستخراج يمكن الاستشهاد بها خارج سياقها.',
+              a: 'GEO وAEO مرتبطتان ارتباطاً وثيقاً لكنهما ليستا متطابقتين. تركز AEO على التحسين لصناديق الإجابة المباشرة والمقتطفات المميزة في محركات البحث التقليدية. أما GEO فتستهدف تحديداً محركات الذكاء الاصطناعي التوليدية (ChatGPT وGemini وPerplexity وClaude) التي تركّب إجابات من مصادر متعددة باستخدام خطوط معالجة RAG. تستفيد GEO من بنية الإجابة أولاً ومن فقرات مستقلة يمكن الاستشهاد بها خارج سياقها؛ ويساعد ترميز المخطط على وصف الصفحة. وتتداخل تقنيات AEO معها كثيراً.',
             },
             {
               q: 'ما المقصود بـ query fan-out؟',
@@ -2566,8 +2575,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[Aggarwal et al., 2023. "GEO: Generative Engine Optimization"](https://arxiv.org/abs/2311.09735) — الورقة الأكاديمية التأسيسية التي تعرّف GEO كتخصص وتقيس الارتفاع في الاستشهادات من المحتوى المهيكل',
             '[WebFX, 2026. "Study: AI Traffic Grew 796% & Out-Converts Organic Search"](https://www.webfx.com/blog/seo/gen-ai-search-trends/) — تحليل لـ 2.3 مليار جلسة حول معدلات تحويل الذكاء الاصطناعي مقابل العضوي',
-            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — دراسة لأحد الموردين حول JSON-LD schema وتكرار الاستشهاد بالذكاء الاصطناعي',
-            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — حصص الإحالة حسب منصة الذكاء الاصطناعي عبر 101,574 موقعاً، يناير 2025–أبريل 2026',
+            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — صفحة أحد الموردين؛ رقم 40% الخاص بالمخطط يتعلق بظهور النتائج المنسّقة (Milestone، 2023) وليس باستشهادات الذكاء الاصطناعي',
+            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — حصص الإحالة حسب منصة الذكاء الاصطناعي عبر 101,574 موقعاً، يناير–أبريل 2026',
             '[Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — أهلية الظهور في AI Overviews وAI Mode وquery fan-out والبيانات المهيكلة والملفات المقروءة آلياً',
             '[Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — كيفية إدراج موقع في ميزات الذكاء الاصطناعي التوليدي أو استبعاده',
             '[Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — أعداد الاستشهادات واستعلامات الإسناد في Copilot وBing',
@@ -2579,6 +2588,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[SearchAtlas, 2025. "The Limits of Schema Markup for AI Search"](https://searchatlas.com/research/the-limits-of-schema-markup-for-ai-search/) — تحليل الاستشهادات بحسب تغطية schema لدى OpenAI وGemini وPerplexity',
             '[Adobe, 2025. "Generative AI-powered shopping rises with traffic to retail sites"](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites) — نمو سنوي بنسبة 4,700% في حركة الذكاء الاصطناعي إلى مواقع التجزئة الأمريكية، يوليو 2025',
             '[Practical Ecommerce. "Mixed Reports on AI Ecommerce Traffic"](https://www.practicalecommerce.com/mixed-reports-on-ai-ecommerce-traffic) — ملخص تحليل التحويل لـ 973 موقع تجارة إلكترونية',
+            '[Ahrefs. "AI search traffic conversions"](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) — رقم 23× لموقع Ahrefs نفسه فقط',
+            '[Semrush. "AI search and SEO traffic study"](https://www.semrush.com/blog/ai-search-seo-traffic-study/) — أكثر من 500 موضوع في التسويق الرقمي والسيو',
+            '[StatCounter. "AI chatbot market share"](https://gs.statcounter.com/ai-chatbot-market-share) — حصص الإحالات الشهرية لروبوتات المحادثة',
           ],
         },
       },
@@ -2591,7 +2603,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       heroImage: '/images/seo-meets-ai-overview-hero-pt.webp',
       title: 'SEO e IA: O que a GEO acrescenta ao manual tradicional',
       leadAnswerBlock: '**A Generative Engine Optimization (GEO) estrutura o conteúdo para que mecanismos de busca com IA, como ChatGPT, Perplexity, Gemini e Claude, possam citá-lo. Ela se apoia no SEO tradicional sem substituí-lo: o ranqueamento ajuda você a ser encontrado, e respostas claras, a ser citado.**',
-      intro: '**A Generative Engine Optimization (GEO) é a prática de estruturar conteúdo para que mecanismos de busca com IA (ChatGPT, Perplexity, Gemini, Claude) o citem ao sintetizar respostas — somando ao objetivo tradicional do SEO, aparecer entre os links azuis do Google, o de ser nomeado entre as 2–7 fontes que uma IA cita em cada resposta.**\n\nA GEO não substitui o SEO tradicional; ela adiciona uma segunda camada de otimização para um cenário de busca em que as plataformas de IA ainda enviam menos de 1% do tráfego dos sites (0.32% nos dados de 2026 da SE Ranking), mas cresceram 796% em dois anos (WebFX).',
+      intro: '**A Generative Engine Optimization (GEO) é a prática de estruturar conteúdo para que mecanismos de busca com IA (ChatGPT, Perplexity, Gemini, Claude) o citem ao sintetizar respostas — somando ao objetivo tradicional do SEO, aparecer entre os links azuis do Google, o de ser nomeado entre as poucas fontes que uma resposta de IA cita.**\n\nA GEO não substitui o SEO tradicional; ela adiciona uma segunda camada de otimização para um cenário de busca em que as plataformas de IA ainda enviam menos de 1% do tráfego dos sites (0.32% nos dados de 2026 da SE Ranking), mas cresceram 796% em dois anos (WebFX).',
       publishDate: '2026-03-23',
       dateModified: '2026-12-19',
       lastFactChecked: '2026-12-19 conferido com a documentação de crawlers do Google Search Central, OpenAI, Anthropic e Perplexity, com a SE Ranking (junho de 2026) e com a WebFX (março de 2026)',
@@ -2672,7 +2684,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'O tráfego da busca com IA converte melhor do que a busca orgânica?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Um pouco melhor na média, e muito melhor em alguns casos B2B. Uma análise da WebFX com 2.3 billion de sessões constatou que os visitantes vindos de IA generativa concluíram uma ação mensurável em 54.15% das sessões, contra 45.23% na busca orgânica. A Ahrefs relatou taxas de conversão 23× maiores vindas da busca com IA no próprio site. No e-commerce, a evidência é mista — uma análise de 973 sites de e-commerce relatada pela Practical Ecommerce concluiu que a busca com IA converteu pior do que a orgânica. A vantagem é mais clara em B2B e em compras de alta consideração.',
+              text: 'Um pouco melhor na média, e muito melhor em alguns casos. Uma análise da WebFX com 2,3 bilhões de sessões constatou que os visitantes vindos de IA generativa concluíram uma ação mensurável em 54.15% das sessões, contra 45.23% na busca orgânica. A Ahrefs relatou taxas de conversão 23× maiores vindas da busca com IA no próprio site. No e-commerce, a evidência é mista — uma análise de 973 sites de e-commerce relatada pela Practical Ecommerce concluiu que as visitas vindas do ChatGPT (a única fonte de IA analisada) converteram pior do que a busca orgânica.',
             },
           },
           {
@@ -2688,7 +2700,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Com que velocidade a busca com IA está crescendo?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'O tráfego de IA generativa cresceu 796% de janeiro de 2024 a dezembro de 2025, com as conversões de sessões crescendo 6,432% no mesmo período. O tráfego gerado por IA para sites de varejo dos EUA aumentou 4,700% ano a ano em julho de 2025. Apesar desse crescimento, a WebFX constatou que a IA generativa responde por apenas 0.18% do total de sessões da web — o tráfego direto (35.51%) e a busca orgânica (27.12%) ainda dominam. A SE Ranking, acompanhando 101,574 sites de janeiro de 2025 a abril de 2026, mediu as plataformas de IA em 0.32% do tráfego total dos sites, com o ChatGPT entregando 74.78% desse tráfego de referência de IA.',
+              text: 'O tráfego de IA generativa cresceu 796% de janeiro de 2024 a dezembro de 2025, com as conversões crescendo 6,432% ano a ano. O tráfego gerado por IA para sites de varejo dos EUA aumentou 4,700% ano a ano em julho de 2025. Apesar desse crescimento, a WebFX constatou que a IA generativa responde por apenas 0.18% do total de sessões da web — o tráfego direto (35.51%) e a busca orgânica (27.12%) ainda dominam. A SE Ranking, acompanhando 101,574 sites de janeiro a abril de 2026, mediu as plataformas de IA em 0.32% do tráfego total dos sites, com o ChatGPT entregando 74.78% desse tráfego de referência de IA.',
             },
           },
           {
@@ -2696,7 +2708,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'O SEO ainda é relevante na era da busca com IA?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Sim — o SEO tradicional é a base da GEO, não uma alternativa a ela. O Google diz que uma página precisa estar indexada e ser elegível para snippet em um site incluído nos recursos de IA generativa (padrão no Search Console), para aparecer nos AI Overviews e no AI Mode, sem outros requisitos técnicos, então rastreabilidade, indexação e qualidade do conteúdo vêm primeiro. Os sinais de E-E-A-T (Experience, Expertise, Authoritativeness e Trustworthiness) que melhoram os rankings tradicionais também aumentam a probabilidade de citação por IA. As duas disciplinas compartilham requisitos básicos — a diferença é que a GEO adiciona estrutura com a resposta primeiro, densidade de entidades e schema markup como camadas extras.',
+              text: 'Sim — o SEO tradicional é a base da GEO, não uma alternativa a ela. O Google diz que uma página precisa estar indexada e ser elegível para snippet em um site incluído nos recursos de IA generativa (padrão no Search Console), para aparecer nos AI Overviews e no AI Mode, sem outros requisitos técnicos, então rastreabilidade, indexação e qualidade do conteúdo vêm primeiro. Os sinais de E-E-A-T (Experience, Expertise, Authoritativeness e Trustworthiness) que melhoram os rankings tradicionais também podem aumentar a probabilidade de citação por IA. As duas disciplinas compartilham requisitos básicos — a diferença é que a GEO adiciona estrutura com a resposta primeiro, densidade de entidades e schema markup como camadas extras.',
             },
           },
           {
@@ -2704,7 +2716,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Qual é o primeiro passo para otimizar meu conteúdo para GEO?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Comece auditando seu conteúdo atual pela ótica da IA: pegue 10 das suas páginas com mais tráfego e faça ao ChatGPT, ao Perplexity e aos Google AI Overviews perguntas relacionadas ao seu tema. Verifique se o seu conteúdo é citado ou recomendado. Isso mostra as lacunas em que você não aparece nas respostas de IA. A partir daí, priorize adicionar schema markup JSON-LD (Article e FAQPage têm o maior impacto), reestruturar o conteúdo no formato com a resposta primeiro e incluir seções de FAQ que antecipem as subperguntas em que os sistemas de IA decompõem consultas mais amplas.',
+              text: 'Comece auditando seu conteúdo atual pela ótica da IA: pegue 10 das suas páginas com mais tráfego e faça ao ChatGPT, ao Perplexity e aos Google AI Overviews perguntas relacionadas ao seu tema. Verifique se o seu conteúdo é citado ou recomendado. Isso mostra as lacunas em que você não aparece nas respostas de IA. A partir daí, priorize reestruturar o conteúdo no formato com a resposta primeiro, com parágrafos independentes, e incluir seções de FAQ que antecipem as subperguntas em que os sistemas de IA decompõem consultas mais amplas. O JSON-LD de Article e FAQPage ajuda a descrever a página.',
             },
           },
           {
@@ -2736,7 +2748,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'A GEO é diferente da AEO (Answer Engine Optimization)?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GEO e AEO são muito próximas, mas não idênticas. A AEO foca em otimizar para caixas de resposta direta e featured snippets nos mecanismos de busca tradicionais. A GEO tem como alvo específico os mecanismos de IA generativa (ChatGPT, Gemini, Perplexity, Claude), que sintetizam respostas a partir de várias fontes usando pipelines de RAG. A GEO exige estrutura com a resposta primeiro, schema markup e densidade de entidades — as técnicas de AEO se sobrepõem bastante, mas a GEO acrescenta a exigência de parágrafos independentes e extraíveis, que possam ser citados fora de contexto.',
+              text: 'GEO e AEO são muito próximas, mas não idênticas. A AEO foca em otimizar para caixas de resposta direta e featured snippets nos mecanismos de busca tradicionais. A GEO tem como alvo específico os mecanismos de IA generativa (ChatGPT, Gemini, Perplexity, Claude), que sintetizam respostas a partir de várias fontes usando pipelines de RAG. A GEO se beneficia da estrutura com a resposta primeiro e de parágrafos independentes que possam ser citados fora de contexto; o schema markup ajuda a descrever a página. As técnicas de AEO se sobrepõem bastante.',
             },
           },
           {
@@ -2797,7 +2809,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: 'GEO vs. SEO: dois jogos diferentes',
           content: [
-            '**O SEO tradicional conquista uma posição entre 10 links azuis; a GEO conquista uma citação entre as 2—7 fontes que um modelo de IA costuma nomear em uma única resposta sintetizada.** Os sinais de ranqueamento, os formatos de conteúdo e as métricas de sucesso são fundamentalmente diferentes. Entender como [os sistemas de IA funcionam e quais são suas limitações](/pt/prompt-engineering/ai-limitations-what-llms-cant-do) é essencial para otimizar para GEO.',
+            '**O SEO tradicional conquista uma posição entre 10 links azuis; a GEO conquista um lugar entre as poucas fontes que uma resposta de IA cita.** Os sinais de ranqueamento, os formatos de conteúdo e as métricas de sucesso são fundamentalmente diferentes. Entender como [os sistemas de IA funcionam e quais são suas limitações](/pt/prompt-engineering/ai-limitations-what-llms-cant-do) é essencial para otimizar para GEO.',
           ],
           callouts: [
             {
@@ -2820,9 +2832,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         conversionAnalysis: {
           title: 'Por que o tráfego de IA converte de forma diferente',
           content: [
-            '**Os visitantes que chegam dos mecanismos de busca com IA convertem a taxas significativamente maiores do que os da busca orgânica — porque chegam já informados, depois que a IA sintetizou e comparou as opções em nome deles.**',
-            '**Nota sobre as métricas:** os estudos abaixo medem coisas diferentes — taxa de conversão por sessão (WebFX), aumento na conclusão de metas (Ahrefs) e conversão específica de B2B (SEMrush). Esses números não são diretamente comparáveis; cada um tem sua fonte e seu rótulo.',
-            'Uma análise da WebFX com 2.3 billion de sessões de sites (janeiro de 2024—dezembro de 2025) constatou:',
+            '**Em vários conjuntos de dados, visitantes vindos da busca com IA convertem mais do que os orgânicos, possivelmente porque a IA já comparou as opções; os dados de e-commerce apontam no sentido contrário.**',
+            '**Nota sobre as métricas:** os estudos abaixo medem coisas diferentes — taxa de conversão por sessão (WebFX), aumento na conclusão de metas (Ahrefs) e valor do visitante de IA frente ao orgânico em temas de marketing digital e SEO (SEMrush). Esses números não são diretamente comparáveis; cada um tem sua fonte e seu rótulo.',
+            'Uma análise da WebFX com 2,3 bilhões de sessões de sites (janeiro de 2024—dezembro de 2025) constatou:',
           ],
           callouts: [
             {
@@ -2836,13 +2848,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Os visitantes vindos de IA converteram a uma **taxa de conversão de sessão de 54.15%** vs. 45.23% da busca orgânica',
             'As conversões do tráfego de IA cresceram **6,432% ano a ano** — mais rápido do que as sessões, o que significa que uma parcela maior dos visitantes está convertendo',
           ],
-          blockquote: 'O prêmio é maior em alguns casos B2B. A Ahrefs relatou que as ferramentas de busca com IA converteram a 23× a taxa da busca orgânica no próprio site. A SEMrush constatou que o tráfego da busca com IA converteu a 4.4× a taxa orgânica em um estudo com mais de 500 tópicos B2B. Por outro lado, uma análise de 973 sites de e-commerce relatada pela Practical Ecommerce concluiu que os visitantes vindos de IA converteram pior do que os orgânicos — a vantagem depende da tarefa e do setor. A WebFX define a conversão de sessão como uma ação mensurável (envio de formulário, download, pedido de orçamento) dentro da mesma sessão, então os números de 54.15% e 45.23% não são taxas de compra. A citação por IA também não é determinística: a mesma pergunta pode retornar fontes diferentes de modelos diferentes, e do mesmo modelo em dias diferentes.',
+          blockquote: 'O prêmio é maior em alguns casos. A Ahrefs relatou que as ferramentas de busca com IA converteram a 23× a taxa da busca orgânica no próprio site. A SEMrush constatou que o tráfego da busca com IA converteu a 4.4× a taxa orgânica em um estudo com mais de 500 tópicos de marketing digital e SEO. Por outro lado, uma análise de 973 sites de e-commerce relatada pela Practical Ecommerce concluiu que os visitantes vindos do ChatGPT (a única fonte de IA medida) converteram pior do que os orgânicos — a vantagem depende da tarefa e do setor. A WebFX define a conversão de sessão como uma ação mensurável (envio de formulário, download, pedido de orçamento) dentro da mesma sessão, então os números de 54.15% e 45.23% não são taxas de compra. A citação por IA também não é determinística: a mesma pergunta pode retornar fontes diferentes de modelos diferentes, e do mesmo modelo em dias diferentes.',
         },
         technicalFoundations: {
           title: 'Quais são os fundamentos técnicos da GEO?',
           content: [
             '**O schema markup JSON-LD correto ajuda mecanismos de busca e sistemas de IA a entender quem escreveu uma página, o que ela responde e quando foi atualizada — mas não é um botão de citação: o Google afirma que nenhum schema especial é necessário para aparecer nos AI Overviews ou no AI Mode.**',
-            'JSON-LD (JavaScript Object Notation for Linked Data) é o formato de schema recomendado pelo Google e o formato de dados estruturados mais fácil de interpretar para a IA. Colocado em um bloco `<script>` no `<head>` da página, ele separa os rótulos semânticos do HTML visível — o que o mantém independente do HTML visível e mais fácil de manter do que Microdata ou RDFa embutidos. Combinado com uma [escrita bem estruturada](/pt/prompt-engineering/write-better-code-with-ai), o schema markup se torna a base da sua GEO.',
+            'JSON-LD (JavaScript Object Notation for Linked Data) é o formato de schema recomendado pelo Google. Colocado em um bloco `<script>` no `<head>` da página, ele separa os rótulos semânticos do HTML visível — o que o mantém independente do HTML visível e mais fácil de manter do que Microdata ou RDFa embutidos. Combinado com uma [escrita bem estruturada](/pt/prompt-engineering/write-better-code-with-ai), o schema markup se torna a base da sua GEO.',
             'Os tipos de schema que descrevem uma página de conteúdo com mais precisão:',
           ],
           callouts: [
@@ -2925,7 +2937,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Qualquer concorrente poderia publicar isso sem alterar uma vírgula. Zero entidades, zero fatos específicos, zero afirmações verificáveis — os mecanismos de IA simplesmente a ignoram.',
             '**Bom — rico em entidades e denso em fatos (pronto para ser citado):**',
           ],
-          blockquote: 'O PromptQuorum envia um prompt para até 25 modelos de IA ao mesmo tempo — incluindo GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) e modelos locais via Ollama — e devolve todas as respostas lado a lado para comparação.',
+          blockquote: 'O PromptQuorum, um beta gratuito para desktop, envia um prompt para até 25 modelos de IA ao mesmo tempo — incluindo GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) e modelos locais via Ollama — e devolve todas as respostas lado a lado para comparação.',
         },
         goodExampleExplanation: {
           content: [
@@ -2951,14 +2963,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'O SEO tradicional ainda importa para a GEO?',
           content: [
             '**Os Google AI Overviews e o AI Mode usam o mesmo índice da busca clássica: a página precisa estar indexada e ser elegível para exibir um snippet, então os fundamentos de SEO alimentam a visibilidade na GEO.**',
-            'O guia do Google diz que os recursos de IA se apoiam nos principais sistemas de ranking da Busca: a página precisa estar indexada e ser elegível para snippet, e o site incluído nos recursos de IA generativa no Search Console (padrão). Não é exigida marcação especial nem arquivo para IA. A Ahrefs, ao analisar 1.4 milhão de prompts do ChatGPT, constatou que 88% das URLs citadas vinham dos resultados gerais de busca dele. Ranquear é um ponto de partida, não garantia de citação.',
+            'O guia do Google diz que os recursos de IA se apoiam nos principais sistemas de ranking da Busca: a página precisa estar indexada e ser elegível para snippet, e o site incluído nos recursos de IA generativa no Search Console (padrão). Não é exigida marcação especial nem arquivo para IA. A Ahrefs, ao analisar 1.4 milhão de prompts do ChatGPT, constatou que 88% das URLs citadas vinham dos resultados gerais de busca dele. Ranquear é um ponto de partida, não garantia de citação. Estudos de terceiros medem correlação, e as páginas citadas nem sempre coincidem com os 10 primeiros resultados.',
             'O que outros publicam sobre você também conta: o Google observa que os recursos de IA podem mostrar o que blogs, vídeos e fóruns dizem sobre produtos e serviços, e que buscar menções não autênticas ajuda menos do que parece.',
             'A pilha híbrida de SEO + GEO:',
           ],
           snippets: [
             {
               type: 'in-one-sentence',
-              text: 'Os sinais de E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) melhoram tanto os rankings da busca tradicional quanto a probabilidade de citação por IA.',
+              text: 'Os sinais de E-E-A-T (Experience, Expertise, Authoritativeness e Trustworthiness) melhoram os rankings da busca tradicional e podem ajudar na citação por IA.',
             },
           ],
           callouts: [
@@ -2993,15 +3005,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               'Camada': 'Construção de citações',
               'O que fazer': 'Links de fontes autoritativas (arXiv, Reuters, documentação oficial)',
-              'Por quê': 'Links confiáveis somam autoridade; efeito em citações não provado',
+              'Por quê': 'Links confiáveis podem somar autoridade; efeito em citações não provado',
             },
           ],
         },
         platformBreakdown: {
           title: 'Quais plataformas de IA enviam mais tráfego de referência?',
           content: [
-            '**O ChatGPT entrega 74.78% do tráfego de referência de IA para sites; o Gemini vem em seguida com 11.56%, o Perplexity com 7.23%, o Copilot com 3.51% e o Claude com 2.62% (SE Ranking, 101,574 sites, janeiro de 2025–abril de 2026) — o que faz do ChatGPT o alvo de GEO de maior alavancagem para a maioria dos sites.**',
-            'Esses números são parcelas das visitas que as plataformas de IA enviam aos sites, não parcelas de usuários ou de consultas. Outros rastreadores relatam divisões diferentes (a StatCounter colocou o ChatGPT em 78.16% em março de 2026; um rastreador focado em B2B o colocou em 62.6%), então trate a ordem do ranking como estável e o percentual exato como aproximado.',
+            '**O ChatGPT entrega 74.78% do tráfego de referência de IA para sites; o Gemini vem em seguida com 11.56%, o Perplexity com 7.23%, o Copilot com 3.51% e o Claude com 2.62% (SE Ranking, 101,574 sites, janeiro–abril de 2026) — o que faz do ChatGPT o alvo de GEO de maior alavancagem para a maioria dos sites.**',
+            'Esses números são parcelas das visitas que as plataformas de IA enviam aos sites, não parcelas de usuários ou de consultas. Outros rastreadores relatam divisões diferentes (a [StatCounter](https://gs.statcounter.com/ai-chatbot-market-share) colocou o ChatGPT em 78.16% em março de 2026), então trate a ordem do ranking como estável e o percentual exato como aproximado.',
           ],
           callouts: [
             {
@@ -3049,7 +3061,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Como a GEO muda entre regiões e mercados?',
           content: [
             'Empresas europeias devem avaliar seu uso de IA à luz do EU AI Act, que impõe deveres de transparência a fornecedores e implantadores de certos sistemas e proíbe práticas manipuladoras ou enganosas específicas. Ele não define quais páginas uma resposta de IA cita. A Mistral AI (França) tem seu próprio assistente: inclua-o nos testes se o seu público o usa.',
-            'Na China, a busca generativa é dominada por produtos de busca baseados em **Baidu ERNIE** e **Alibaba Qwen**. As estratégias de GEO para o mercado chinês exigem otimização para grafos de entidades em chinês, distintos das bases de conhecimento do Google ou da OpenAI. As regras chinesas sobre IA generativa, incluindo as Interim Measures (2023) e as medidas de 2025 sobre rotulagem de conteúdo gerado por IA, exigem que os provedores rotulem esse conteúdo, o que afeta como as plataformas chinesas exibem as fontes.',
+            'Na China, entre os assistentes e produtos de busca com IA amplamente usados estão o Doubao, da ByteDance, o Qwen, da Alibaba, o DeepSeek e a busca da Baidu baseada em ERNIE. As estratégias de GEO para o mercado chinês exigem otimização para grafos de entidades em chinês, distintos das bases de conhecimento do Google ou da OpenAI. As regras chinesas sobre IA generativa, incluindo as Interim Measures (2023) e as medidas de 2025 sobre rotulagem de conteúdo gerado por IA, exigem que os provedores rotulem esse conteúdo.',
             'As AI Guidelines for Business do Japão, publicadas pelo METI e pelo MIC em abril de 2024, são uma orientação para organizações que desenvolvem, fornecem ou usam IA. Não são regra de ranking nem de citação; para o público japonês, teste seus prompts em japonês nos assistentes que ele usa.',
           ],
           callouts: [
@@ -3148,7 +3160,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'O tráfego da busca com IA converte melhor do que a busca orgânica?',
-              a: 'Um pouco melhor na média, e muito melhor em alguns casos B2B. Uma análise da WebFX com 2.3 billion de sessões constatou que os visitantes vindos de IA generativa concluíram uma ação mensurável em 54.15% das sessões, contra 45.23% na busca orgânica. A Ahrefs relatou taxas de conversão 23× maiores vindas da busca com IA no próprio site. No e-commerce, a evidência é mista — uma análise de 973 sites de e-commerce relatada pela Practical Ecommerce concluiu que a busca com IA converteu pior do que a orgânica. A vantagem é mais clara em B2B e em compras de alta consideração.',
+              a: 'Um pouco melhor na média, e muito melhor em alguns casos. Uma análise da WebFX com 2,3 bilhões de sessões constatou que os visitantes vindos de IA generativa concluíram uma ação mensurável em 54.15% das sessões, contra 45.23% na busca orgânica. A Ahrefs relatou taxas de conversão 23× maiores vindas da busca com IA no próprio site. No e-commerce, a evidência é mista — uma análise de 973 sites de e-commerce relatada pela Practical Ecommerce concluiu que as visitas vindas do ChatGPT (a única fonte de IA analisada) converteram pior do que a busca orgânica.',
             },
             {
               q: 'Quanto o schema markup melhora as taxas de citação por IA?',
@@ -3156,15 +3168,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Com que velocidade a busca com IA está crescendo?',
-              a: 'O tráfego de IA generativa cresceu 796% de janeiro de 2024 a dezembro de 2025, com as conversões de sessões crescendo 6,432% no mesmo período. O tráfego gerado por IA para sites de varejo dos EUA aumentou 4,700% ano a ano em julho de 2025. Apesar desse crescimento, a WebFX constatou que a IA generativa responde por apenas 0.18% do total de sessões da web — o tráfego direto (35.51%) e a busca orgânica (27.12%) ainda dominam. A SE Ranking, acompanhando 101,574 sites de janeiro de 2025 a abril de 2026, mediu as plataformas de IA em 0.32% do tráfego total dos sites, com o ChatGPT entregando 74.78% desse tráfego de referência de IA.',
+              a: 'O tráfego de IA generativa cresceu 796% de janeiro de 2024 a dezembro de 2025, com as conversões crescendo 6,432% ano a ano. O tráfego gerado por IA para sites de varejo dos EUA aumentou 4,700% ano a ano em julho de 2025. Apesar desse crescimento, a WebFX constatou que a IA generativa responde por apenas 0.18% do total de sessões da web — o tráfego direto (35.51%) e a busca orgânica (27.12%) ainda dominam. A SE Ranking, acompanhando 101,574 sites de janeiro a abril de 2026, mediu as plataformas de IA em 0.32% do tráfego total dos sites, com o ChatGPT entregando 74.78% desse tráfego de referência de IA.',
             },
             {
               q: 'O SEO ainda é relevante na era da busca com IA?',
-              a: 'Sim — o SEO tradicional é a base da GEO, não uma alternativa a ela. O Google diz que uma página precisa estar indexada e ser elegível para snippet em um site incluído nos recursos de IA generativa (padrão no Search Console), para aparecer nos AI Overviews e no AI Mode, sem outros requisitos técnicos, então rastreabilidade, indexação e qualidade do conteúdo vêm primeiro. Os sinais de E-E-A-T (Experience, Expertise, Authoritativeness e Trustworthiness) que melhoram os rankings tradicionais também aumentam a probabilidade de citação por IA. As duas disciplinas compartilham requisitos básicos — a diferença é que a GEO adiciona estrutura com a resposta primeiro, densidade de entidades e schema markup como camadas extras.',
+              a: 'Sim — o SEO tradicional é a base da GEO, não uma alternativa a ela. O Google diz que uma página precisa estar indexada e ser elegível para snippet em um site incluído nos recursos de IA generativa (padrão no Search Console), para aparecer nos AI Overviews e no AI Mode, sem outros requisitos técnicos, então rastreabilidade, indexação e qualidade do conteúdo vêm primeiro. Os sinais de E-E-A-T (Experience, Expertise, Authoritativeness e Trustworthiness) que melhoram os rankings tradicionais também podem aumentar a probabilidade de citação por IA. As duas disciplinas compartilham requisitos básicos — a diferença é que a GEO adiciona estrutura com a resposta primeiro, densidade de entidades e schema markup como camadas extras.',
             },
             {
               q: 'Qual é o primeiro passo para otimizar meu conteúdo para GEO?',
-              a: 'Comece auditando seu conteúdo atual pela ótica da IA: pegue 10 das suas páginas com mais tráfego e faça ao ChatGPT, ao Perplexity e aos Google AI Overviews perguntas relacionadas ao seu tema. Verifique se o seu conteúdo é citado ou recomendado. Isso mostra as lacunas em que você não aparece nas respostas de IA. A partir daí, priorize adicionar schema markup JSON-LD (Article e FAQPage têm o maior impacto), reestruturar o conteúdo no formato com a resposta primeiro e incluir seções de FAQ que antecipem as subperguntas em que os sistemas de IA decompõem consultas mais amplas.',
+              a: 'Comece auditando seu conteúdo atual pela ótica da IA: pegue 10 das suas páginas com mais tráfego e faça ao ChatGPT, ao Perplexity e aos Google AI Overviews perguntas relacionadas ao seu tema. Verifique se o seu conteúdo é citado ou recomendado. Isso mostra as lacunas em que você não aparece nas respostas de IA. A partir daí, priorize reestruturar o conteúdo no formato com a resposta primeiro, com parágrafos independentes, e incluir seções de FAQ que antecipem as subperguntas em que os sistemas de IA decompõem consultas mais amplas. O JSON-LD de Article e FAQPage ajuda a descrever a página.',
             },
             {
               q: 'O que é o llms.txt e eu preciso de um?',
@@ -3180,7 +3192,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'A GEO é diferente da AEO (Answer Engine Optimization)?',
-              a: 'GEO e AEO são muito próximas, mas não idênticas. A AEO foca em otimizar para caixas de resposta direta e featured snippets nos mecanismos de busca tradicionais. A GEO tem como alvo específico os mecanismos de IA generativa (ChatGPT, Gemini, Perplexity, Claude), que sintetizam respostas a partir de várias fontes usando pipelines de RAG. A GEO exige estrutura com a resposta primeiro, schema markup e densidade de entidades — as técnicas de AEO se sobrepõem bastante, mas a GEO acrescenta a exigência de parágrafos independentes e extraíveis, que possam ser citados fora de contexto.',
+              a: 'GEO e AEO são muito próximas, mas não idênticas. A AEO foca em otimizar para caixas de resposta direta e featured snippets nos mecanismos de busca tradicionais. A GEO tem como alvo específico os mecanismos de IA generativa (ChatGPT, Gemini, Perplexity, Claude), que sintetizam respostas a partir de várias fontes usando pipelines de RAG. A GEO se beneficia da estrutura com a resposta primeiro e de parágrafos independentes que possam ser citados fora de contexto; o schema markup ajuda a descrever a página. As técnicas de AEO se sobrepõem bastante.',
             },
             {
               q: 'O que é query fan-out?',
@@ -3200,9 +3212,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Fontes e leitura complementar',
           items: [
             '[Aggarwal et al., 2023. "GEO: Generative Engine Optimization"](https://arxiv.org/abs/2311.09735) — o artigo acadêmico fundamental que define a GEO como disciplina e mede o ganho de citações com conteúdo estruturado',
-            '[WebFX, 2026. "Study: AI Traffic Grew 796% & Out-Converts Organic Search"](https://www.webfx.com/blog/seo/gen-ai-search-trends/) — análise de 2.3 billion de sessões sobre taxas de conversão de IA vs. orgânico',
-            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — estudo de um fornecedor sobre schema JSON-LD e frequência de citações por IA',
-            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — participação de referência por plataforma de IA em 101,574 sites, janeiro de 2025–abril de 2026',
+            '[WebFX, 2026. "Study: AI Traffic Grew 796% & Out-Converts Organic Search"](https://www.webfx.com/blog/seo/gen-ai-search-trends/) — análise de 2,3 bilhões de sessões sobre taxas de conversão de IA vs. orgânico',
+            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — página de um fornecedor; o número de 40% sobre schema se refere a impressões em rich results (Milestone, 2023), não a citações de IA',
+            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — participação de referência por plataforma de IA em 101,574 sites, janeiro–abril de 2026',
             '[Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — elegibilidade para AI Overviews e AI Mode, query fan-out, dados estruturados e arquivos legíveis por máquina',
             '[Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — como incluir ou excluir um site dos recursos de IA generativa',
             '[Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — contagem de citações e consultas de grounding no Copilot e no Bing',
@@ -3214,6 +3226,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[SearchAtlas, 2025. "The Limits of Schema Markup for AI Search"](https://searchatlas.com/research/the-limits-of-schema-markup-for-ai-search/) — análise de citações pela cobertura de schema em OpenAI, Gemini e Perplexity',
             '[Adobe, 2025. "Generative AI-powered shopping rises with traffic to retail sites"](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites) — crescimento anual de 4.700% no tráfego de IA para sites de varejo dos EUA, julho de 2025',
             '[Practical Ecommerce. "Mixed Reports on AI Ecommerce Traffic"](https://www.practicalecommerce.com/mixed-reports-on-ai-ecommerce-traffic) — resumo da análise de conversão de 973 sites de e-commerce',
+            '[Ahrefs. "AI search traffic conversions"](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) — o número de 23×, apenas o site da Ahrefs',
+            '[Semrush. "AI search and SEO traffic study"](https://www.semrush.com/blog/ai-search-seo-traffic-study/) — mais de 500 tópicos de marketing digital e SEO',
+            '[StatCounter. "AI chatbot market share"](https://gs.statcounter.com/ai-chatbot-market-share) — participação mensal de referências por chatbot',
           ],
         },
       },
@@ -3226,7 +3241,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       heroImage: '/images/seo-meets-ai-overview-hero-fr.webp',
       title: 'SEO et IA : ce que le GEO ajoute à l\'ancien mode d\'emploi',
       leadAnswerBlock: '**La Generative Engine Optimization (GEO) structure un contenu pour que les moteurs de recherche IA comme ChatGPT, Perplexity, Gemini et Claude puissent le citer. Elle s\'appuie sur le SEO traditionnel sans le remplacer : le classement aide à être trouvé, les réponses claires à être cité.**',
-      intro: '**La Generative Engine Optimization (GEO) consiste à structurer un contenu pour que les moteurs de recherche IA (ChatGPT, Perplexity, Gemini, Claude) le citent dans leurs réponses de synthèse — à l\'objectif de se classer parmi les liens bleus de Google s\'ajoute celui d\'être nommé parmi les 2–7 sources qu\'une IA cite par réponse.**\n\nLe GEO ne remplace pas le SEO traditionnel : il ajoute une seconde couche d\'optimisation. Les plateformes IA envoient encore moins de 1 % du trafic des sites (0.32 % dans les données 2026 de SE Ranking), mais ce trafic a progressé de 796 % en deux ans (WebFX).',
+      intro: '**La Generative Engine Optimization (GEO) consiste à structurer un contenu pour que les moteurs de recherche IA (ChatGPT, Perplexity, Gemini, Claude) le citent dans leurs réponses de synthèse — à l\'objectif de se classer parmi les liens bleus de Google s\'ajoute celui d\'être nommé parmi les rares sources qu\'une réponse d\'IA cite.**\n\nLe GEO ne remplace pas le SEO traditionnel : il ajoute une seconde couche d\'optimisation. Les plateformes IA envoient encore moins de 1 % du trafic des sites (0.32 % dans les données 2026 de SE Ranking), mais ce trafic a progressé de 796 % en deux ans (WebFX).',
       publishDate: '2026-03-23',
       dateModified: '2026-12-19',
       lastFactChecked: '2026-12-19 d\'après la documentation des robots de Google Search Central, OpenAI, Anthropic et Perplexity, SE Ranking (juin 2026) et WebFX (mars 2026)',
@@ -3312,7 +3327,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Le trafic de la recherche IA convertit-il mieux que la recherche organique ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Un peu en moyenne, et beaucoup plus dans certains cas B2B. Une analyse de WebFX portant sur 2.3 milliards de sessions montre que les visiteurs venus de l\'IA générative ont accompli une action mesurable dans 54.15 % des sessions, contre 45.23 % pour la recherche organique. Ahrefs a observé des taux de conversion 23× supérieurs via la recherche IA sur son propre site. Pour l\'e-commerce, les résultats sont partagés : une analyse de 973 sites e-commerce rapportée par Practical Ecommerce a trouvé que la recherche IA convertissait moins bien que l\'organique. L\'avantage est le plus net pour le B2B et les achats très réfléchis.',
+              text: 'Un peu en moyenne, et beaucoup plus dans certains cas. Une analyse de WebFX portant sur 2.3 milliards de sessions montre que les visiteurs venus de l\'IA générative ont accompli une action mesurable dans 54.15 % des sessions, contre 45.23 % pour la recherche organique. Ahrefs a observé des taux de conversion 23× supérieurs via la recherche IA sur son propre site. Pour l\'e-commerce, les résultats sont partagés : une analyse de 973 sites e-commerce rapportée par Practical Ecommerce a trouvé que les visites venues de ChatGPT (seule source d\'IA étudiée) convertissaient moins bien que la recherche organique.',
             },
           },
           {
@@ -3328,7 +3343,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'À quelle vitesse la recherche IA progresse-t-elle ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Le trafic de l\'IA générative a progressé de 796 % entre janvier 2024 et décembre 2025, et les conversions de sessions de 6 432 % sur la même période. Le trafic généré par l\'IA vers les sites de commerce américains a augmenté de 4 700 % sur un an en juillet 2025. Malgré cette croissance, WebFX constate que l\'IA générative ne représente que 0.18 % des sessions web totales — le trafic direct (35.51 %) et la recherche organique (27.12 %) dominent toujours. SE Ranking, qui a suivi 101 574 sites de janvier 2025 à avril 2026, a mesuré les plateformes IA à 0.32 % du trafic total des sites, dont 74.78 % proviennent de ChatGPT.',
+              text: 'Le trafic de l\'IA générative a progressé de 796 % entre janvier 2024 et décembre 2025, et les conversions de 6 432 % sur un an. Le trafic généré par l\'IA vers les sites de commerce américains a augmenté de 4 700 % sur un an en juillet 2025. Malgré cette croissance, WebFX constate que l\'IA générative ne représente que 0.18 % des sessions web totales — le trafic direct (35.51 %) et la recherche organique (27.12 %) dominent toujours. SE Ranking, qui a suivi 101 574 sites de janvier à avril 2026, a mesuré les plateformes IA à 0.32 % du trafic total des sites, dont 74.78 % proviennent de ChatGPT.',
             },
           },
           {
@@ -3336,7 +3351,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Le SEO est-il encore pertinent à l\'ère de la recherche IA ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Oui — le SEO traditionnel est le socle du GEO, pas une alternative. Selon Google, une page doit être indexée et éligible aux extraits sur un site inclus dans les fonctionnalités d\'IA générative (réglage par défaut de Search Console), pour apparaître dans AI Overviews et AI Mode, sans autre exigence technique : exploration, indexation et qualité du contenu passent donc en premier. Les signaux E-E-A-T (Experience, Expertise, Authoritativeness et Trustworthiness) qui améliorent le classement traditionnel augmentent aussi la probabilité d\'être cité par une IA. Les deux disciplines partagent les mêmes bases — le GEO ajoute la structure réponse d\'abord, la densité d\'entités et le schema markup.',
+              text: 'Oui — le SEO traditionnel est le socle du GEO, pas une alternative. Selon Google, une page doit être indexée et éligible aux extraits sur un site inclus dans les fonctionnalités d\'IA générative (réglage par défaut de Search Console), pour apparaître dans AI Overviews et AI Mode, sans autre exigence technique : exploration, indexation et qualité du contenu passent donc en premier. Les signaux E-E-A-T (Experience, Expertise, Authoritativeness et Trustworthiness) qui améliorent le classement traditionnel peuvent aussi augmenter la probabilité d\'être cité par une IA. Les deux disciplines partagent les mêmes bases — le GEO ajoute la structure réponse d\'abord, la densité d\'entités et le schema markup.',
             },
           },
           {
@@ -3344,7 +3359,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Quelle est la première étape pour optimiser mon contenu pour le GEO ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Commencez par auditer votre contenu actuel avec un regard IA : prenez vos 10 pages les plus visitées et posez à ChatGPT, Perplexity et Google AI Overviews des questions liées à votre sujet. Vérifiez si votre contenu est cité ou recommandé. Vous repérez ainsi les réponses où vous êtes absent. Ensuite, ajoutez en priorité du schema JSON-LD (Article et FAQPage ont le plus d\'impact), restructurez le contenu au format réponse d\'abord et ajoutez des sections FAQ qui anticipent les sous-questions que les systèmes IA tirent des requêtes plus larges.',
+              text: 'Commencez par auditer votre contenu actuel avec un regard IA : prenez vos 10 pages les plus visitées et posez à ChatGPT, Perplexity et Google AI Overviews des questions liées à votre sujet. Vérifiez si votre contenu est cité ou recommandé. Vous repérez ainsi les réponses où vous êtes absent. Ensuite, restructurez en priorité le contenu au format réponse d\'abord, avec des paragraphes autonomes, et ajoutez des sections FAQ qui anticipent les sous-questions que les systèmes IA tirent des requêtes plus larges. Le JSON-LD Article et FAQPage aide à décrire la page.',
             },
           },
           {
@@ -3376,7 +3391,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'Le GEO est-il différent de l\'AEO (Answer Engine Optimization) ?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GEO et AEO sont proches mais pas identiques. L\'AEO optimise pour les encadrés de réponse directe et les extraits optimisés des moteurs traditionnels. Le GEO cible spécifiquement les moteurs d\'IA générative (ChatGPT, Gemini, Perplexity, Claude) qui synthétisent des réponses à partir de plusieurs sources via des pipelines RAG. Le GEO exige une structure réponse d\'abord, du schema markup et une densité d\'entités — les techniques d\'AEO se recoupent largement, mais le GEO ajoute l\'exigence de paragraphes autonomes et extractibles, citables hors contexte.',
+              text: 'GEO et AEO sont proches mais pas identiques. L\'AEO optimise pour les encadrés de réponse directe et les extraits optimisés des moteurs traditionnels. Le GEO cible spécifiquement les moteurs d\'IA générative (ChatGPT, Gemini, Perplexity, Claude) qui synthétisent des réponses à partir de plusieurs sources via des pipelines RAG. Le GEO profite d\'une structure réponse d\'abord et de paragraphes autonomes citables hors contexte ; le schema markup aide à décrire la page. Les techniques d\'AEO se recoupent largement.',
             },
           },
           {
@@ -3439,7 +3454,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: 'GEO vs SEO : deux jeux différents',
           content: [
-            '**Le SEO vise une place parmi 10 liens bleus ; le GEO vise une citation parmi les 2–7 sources qu\'un modèle d\'IA nomme en général dans une même réponse de synthèse.** Les signaux de classement, les formats de contenu et les indicateurs de succès sont fondamentalement différents. Comprendre [le fonctionnement des systèmes d\'IA et leurs limites](/fr/prompt-engineering/ai-limitations-what-llms-cant-do) est essentiel pour optimiser le GEO.',
+            '**Le SEO vise une place parmi 10 liens bleus ; le GEO vise une place parmi les rares sources qu\'une réponse d\'IA cite.** Les signaux de classement, les formats de contenu et les indicateurs de succès sont fondamentalement différents. Comprendre [le fonctionnement des systèmes d\'IA et leurs limites](/fr/prompt-engineering/ai-limitations-what-llms-cant-do) est essentiel pour optimiser le GEO.',
           ],
           callouts: [
             {
@@ -3462,8 +3477,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         conversionAnalysis: {
           title: 'Pourquoi le trafic IA convertit différemment',
           content: [
-            '**Les visiteurs venus des moteurs de recherche IA convertissent nettement mieux que ceux de la recherche organique — ils arrivent déjà informés, l\'IA ayant synthétisé et comparé les options à leur place.**',
-            '**Note sur les indicateurs :** les études ci-dessous mesurent des choses différentes — taux de conversion par session (WebFX), hausse des objectifs atteints (Ahrefs) et conversion B2B (SEMrush). Ces chiffres ne sont pas directement comparables ; chacun est sourcé et étiqueté.',
+            '**Dans plusieurs jeux de données, les visiteurs venus de la recherche IA convertissent davantage que les visiteurs organiques, peut-être parce que l\'IA a déjà comparé les options ; les données e-commerce vont dans l\'autre sens.**',
+            '**Note sur les indicateurs :** les études ci-dessous mesurent des choses différentes — taux de conversion par session (WebFX), hausse des objectifs atteints (Ahrefs) et valeur du visiteur IA face à l\'organique sur des sujets de marketing digital et de SEO (SEMrush). Ces chiffres ne sont pas directement comparables ; chacun est sourcé et étiqueté.',
             'Une analyse de WebFX portant sur 2.3 milliards de sessions (janvier 2024 — décembre 2025) montre que :',
           ],
           callouts: [
@@ -3478,13 +3493,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Les visiteurs venus de l\'IA ont converti à un **taux de 54.15 % par session** contre 45.23 % pour la recherche organique',
             'Les conversions du trafic IA ont augmenté de **6 432 % sur un an** — plus vite que les sessions, donc une part croissante de visiteurs convertit',
           ],
-          blockquote: 'L\'écart est plus grand dans certains cas B2B. Ahrefs a observé que les outils de recherche IA convertissaient 23× mieux que la recherche organique sur son propre site. SEMrush a trouvé que le trafic de recherche IA convertissait 4.4× mieux que l\'organique sur plus de 500 sujets B2B. En revanche, une analyse de 973 sites e-commerce rapportée par Practical Ecommerce montre que les visiteurs venus de l\'IA convertissaient moins bien que l\'organique — l\'avantage dépend de la tâche et du secteur. WebFX définit la conversion de session comme une action mesurable (envoi de formulaire, téléchargement, demande de devis) dans la même session : les 54.15 % et 45.23 % ne sont donc pas des taux d\'achat. La citation par l\'IA n\'est pas non plus déterministe : une même question peut renvoyer des sources différentes selon les modèles, et selon les jours pour un même modèle.',
+          blockquote: 'L\'écart est plus grand dans certains cas. Ahrefs a observé que les outils de recherche IA convertissaient 23× mieux que la recherche organique sur son propre site. SEMrush a trouvé que le trafic de recherche IA convertissait 4.4× mieux que l\'organique sur plus de 500 sujets de marketing digital et de SEO. En revanche, une analyse de 973 sites e-commerce rapportée par Practical Ecommerce montre que les visiteurs venus de ChatGPT (seule source d\'IA mesurée) convertissaient moins bien que l\'organique — l\'avantage dépend de la tâche et du secteur. WebFX définit la conversion de session comme une action mesurable (envoi de formulaire, téléchargement, demande de devis) dans la même session : les 54.15 % et 45.23 % ne sont donc pas des taux d\'achat. La citation par l\'IA n\'est pas non plus déterministe : une même question peut renvoyer des sources différentes selon les modèles, et selon les jours pour un même modèle.',
         },
         technicalFoundations: {
           title: 'Quels sont les fondamentaux techniques du GEO ?',
           content: [
             '**Un schema JSON-LD correct aide les moteurs et les systèmes d\'IA à comprendre qui a écrit une page, à quoi elle répond et quand elle a été mise à jour — mais ce n\'est pas un interrupteur de citation : Google indique qu\'aucun schema spécial n\'est nécessaire pour apparaître dans AI Overviews ou AI Mode.**',
-            'JSON-LD (JavaScript Object Notation for Linked Data) est le format de schema recommandé par Google et le format de données structurées le plus lisible par l\'IA. Placé dans un bloc `<script>` du `<head>`, il sépare les étiquettes sémantiques du HTML visible — ce qui le rend plus simple à maintenir que les Microdata ou le RDFa intégrés au code. Associé à [une rédaction bien structurée](/fr/prompt-engineering/write-better-code-with-ai), le schema markup devient votre socle GEO.',
+            'JSON-LD (JavaScript Object Notation for Linked Data) est le format de schema recommandé par Google. Placé dans un bloc `<script>` du `<head>`, il sépare les étiquettes sémantiques du HTML visible — ce qui le rend plus simple à maintenir que les Microdata ou le RDFa intégrés au code. Associé à [une rédaction bien structurée](/fr/prompt-engineering/write-better-code-with-ai), le schema markup devient votre socle GEO.',
             'Les types de schema qui décrivent le plus fidèlement une page de contenu :',
           ],
           callouts: [
@@ -3567,7 +3582,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'N\'importe quel concurrent pourrait publier ce texte tel quel. Zéro entité, zéro fait précis, zéro affirmation vérifiable — les moteurs d\'IA l\'ignorent complètement.',
             '**Bon — riche en entités et en faits (prêt à être cité) :**',
           ],
-          blockquote: 'PromptQuorum envoie un même prompt à jusqu\'à 25 modèles d\'IA simultanément — dont GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) et des modèles locaux via Ollama — et affiche toutes les réponses côte à côte pour comparaison.',
+          blockquote: 'PromptQuorum, une bêta gratuite pour ordinateur, envoie un même prompt à jusqu\'à 25 modèles d\'IA simultanément — dont GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), Gemini 3.1 Pro (Google DeepMind) et des modèles locaux via Ollama — et affiche toutes les réponses côte à côte pour comparaison.',
         },
         goodExampleExplanation: {
           content: [
@@ -3593,14 +3608,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Le SEO traditionnel compte-t-il encore pour le GEO ?',
           content: [
             '**Google AI Overviews et AI Mode s\'appuient sur le même index que la recherche classique : une page doit être indexée et éligible à l\'affichage d\'un extrait, donc les fondamentaux du SEO alimentent la visibilité GEO.**',
-            'Selon le guide de Google, ses fonctionnalités d\'IA reposent sur ses principaux systèmes de classement : une page doit être indexée et éligible aux extraits, et le site inclus dans les fonctionnalités d\'IA générative dans Search Console (réglage par défaut). Aucun balisage spécial ni fichier IA n\'est requis. Ahrefs, en analysant 1.4 million de prompts ChatGPT, a constaté que 88 % des URL citées venaient de ses résultats de recherche généraux. Le classement est un point de départ, pas une garantie de citation.',
+            'Selon le guide de Google, ses fonctionnalités d\'IA reposent sur ses principaux systèmes de classement : une page doit être indexée et éligible aux extraits, et le site inclus dans les fonctionnalités d\'IA générative dans Search Console (réglage par défaut). Aucun balisage spécial ni fichier IA n\'est requis. Ahrefs, en analysant 1.4 million de prompts ChatGPT, a constaté que 88 % des URL citées venaient de ses résultats de recherche généraux. Le classement est un point de départ, pas une garantie de citation. Les études tierces mesurent une corrélation, et les pages citées ne correspondent pas toujours au top 10.',
             'Ce que d\'autres publient sur vous compte aussi : Google note que ses fonctionnalités d\'IA peuvent montrer ce que disent blogs, vidéos et forums sur des produits et services, et que rechercher des mentions artificielles aide moins qu\'on pourrait le croire.',
             'La pile hybride SEO + GEO :',
           ],
           snippets: [
             {
               type: 'in-one-sentence',
-              text: 'Les signaux E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) améliorent à la fois le classement dans la recherche traditionnelle et la probabilité d\'être cité par une IA.',
+              text: 'Les signaux E-E-A-T (Experience, Expertise, Authoritativeness et Trustworthiness) soutiennent le classement dans la recherche traditionnelle et peuvent aider à être cité par une IA.',
             },
           ],
           callouts: [
@@ -3635,15 +3650,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               Couche: 'Construction de citations',
               'À faire': 'Liens depuis des sources faisant autorité (arXiv, Reuters, documentation officielle)',
-              Pourquoi: 'Liens fiables = autorité ; effet sur citations IA non démontré',
+              Pourquoi: 'Des liens fiables peuvent renforcer l\'autorité ; effet sur citations IA non démontré',
             },
           ],
         },
         platformBreakdown: {
           title: 'Quelles plateformes IA envoient le plus de trafic ?',
           content: [
-            '**ChatGPT apporte 74.78 % du trafic de référence IA vers les sites ; Gemini suit avec 11.56 %, Perplexity 7.23 %, Copilot 3.51 % et Claude 2.62 % (SE Ranking, 101 574 sites, janvier 2025–avril 2026) — ce qui fait de ChatGPT la cible GEO au meilleur rendement pour la plupart des sites.**',
-            'Ces chiffres sont des parts de visites que les plateformes IA envoient aux sites, pas des parts d\'utilisateurs ou de requêtes. D\'autres outils de suivi donnent d\'autres répartitions (StatCounter place ChatGPT à 78.16 % en mars 2026 ; un outil orienté B2B à 62.6 %) : considérez le classement comme stable et le pourcentage exact comme approximatif.',
+            '**ChatGPT apporte 74.78 % du trafic de référence IA vers les sites ; Gemini suit avec 11.56 %, Perplexity 7.23 %, Copilot 3.51 % et Claude 2.62 % (SE Ranking, 101 574 sites, janvier–avril 2026) — ce qui fait de ChatGPT la cible GEO au meilleur rendement pour la plupart des sites.**',
+            'Ces chiffres sont des parts de visites que les plateformes IA envoient aux sites, pas des parts d\'utilisateurs ou de requêtes. D\'autres outils de suivi donnent d\'autres répartitions ([StatCounter](https://gs.statcounter.com/ai-chatbot-market-share) place ChatGPT à 78.16 % en mars 2026) : considérez le classement comme stable et le pourcentage exact comme approximatif.',
           ],
           callouts: [
             {
@@ -3691,7 +3706,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Comment le GEO varie-t-il selon les régions et les marchés ?',
           content: [
             'Les entreprises européennes doivent vérifier leur usage de l\'IA au regard de l\'AI Act de l\'UE, qui impose des obligations de transparence aux fournisseurs et déployeurs de certains systèmes et interdit des pratiques manipulatrices ou trompeuses précises. Il ne fixe pas quelles pages une réponse IA cite. Mistral AI (France) propose son propre assistant : incluez-le dans vos tests si votre public l\'utilise.',
-            'En Chine, la recherche générative est dominée par des produits basés sur **Baidu ERNIE** et **Alibaba Qwen**. Une stratégie GEO pour le marché chinois exige une optimisation pour des graphes d\'entités en chinois, distincts des bases de connaissances de Google ou d\'OpenAI. Les règles chinoises sur l\'IA générative, dont les mesures provisoires (2023) et les mesures de 2025 sur l\'étiquetage des contenus générés par l\'IA, obligent les fournisseurs à étiqueter ces contenus, ce qui influe sur la façon dont les plateformes chinoises présentent leurs sources.',
+            'En Chine, les assistants et produits de recherche IA très utilisés comprennent Doubao de ByteDance, Qwen d\'Alibaba, DeepSeek et la recherche de Baidu basée sur ERNIE. Une stratégie GEO pour le marché chinois exige une optimisation pour des graphes d\'entités en chinois, distincts des bases de connaissances de Google ou d\'OpenAI. Les règles chinoises sur l\'IA générative, dont les mesures provisoires (2023) et les mesures de 2025 sur l\'étiquetage des contenus générés par l\'IA, obligent les fournisseurs à étiqueter ces contenus.',
             'Les AI Guidelines for Business du Japon, publiées par le METI et le MIC en avril 2024, sont des orientations pour les organisations qui développent, fournissent ou utilisent l\'IA. Ce n\'est pas une règle de classement ni de citation ; pour un public japonais, testez vos prompts en japonais dans les assistants qu\'il utilise.',
           ],
           callouts: [
@@ -3790,7 +3805,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Le trafic de la recherche IA convertit-il mieux que la recherche organique ?',
-              a: 'Un peu en moyenne, et beaucoup plus dans certains cas B2B. Une analyse de WebFX portant sur 2.3 milliards de sessions montre que les visiteurs venus de l\'IA générative ont accompli une action mesurable dans 54.15 % des sessions, contre 45.23 % pour la recherche organique. Ahrefs a observé des taux de conversion 23× supérieurs via la recherche IA sur son propre site. Pour l\'e-commerce, les résultats sont partagés : une analyse de 973 sites e-commerce rapportée par Practical Ecommerce a trouvé que la recherche IA convertissait moins bien que l\'organique. L\'avantage est le plus net pour le B2B et les achats très réfléchis.',
+              a: 'Un peu en moyenne, et beaucoup plus dans certains cas. Une analyse de WebFX portant sur 2.3 milliards de sessions montre que les visiteurs venus de l\'IA générative ont accompli une action mesurable dans 54.15 % des sessions, contre 45.23 % pour la recherche organique. Ahrefs a observé des taux de conversion 23× supérieurs via la recherche IA sur son propre site. Pour l\'e-commerce, les résultats sont partagés : une analyse de 973 sites e-commerce rapportée par Practical Ecommerce a trouvé que les visites venues de ChatGPT (seule source d\'IA étudiée) convertissaient moins bien que la recherche organique.',
             },
             {
               q: 'Dans quelle mesure le schema markup améliore-t-il les citations IA ?',
@@ -3798,15 +3813,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'À quelle vitesse la recherche IA progresse-t-elle ?',
-              a: 'Le trafic de l\'IA générative a progressé de 796 % entre janvier 2024 et décembre 2025, et les conversions de sessions de 6 432 % sur la même période. Le trafic généré par l\'IA vers les sites de commerce américains a augmenté de 4 700 % sur un an en juillet 2025. Malgré cette croissance, WebFX constate que l\'IA générative ne représente que 0.18 % des sessions web totales — le trafic direct (35.51 %) et la recherche organique (27.12 %) dominent toujours. SE Ranking, qui a suivi 101 574 sites de janvier 2025 à avril 2026, a mesuré les plateformes IA à 0.32 % du trafic total des sites, dont 74.78 % proviennent de ChatGPT.',
+              a: 'Le trafic de l\'IA générative a progressé de 796 % entre janvier 2024 et décembre 2025, et les conversions de 6 432 % sur un an. Le trafic généré par l\'IA vers les sites de commerce américains a augmenté de 4 700 % sur un an en juillet 2025. Malgré cette croissance, WebFX constate que l\'IA générative ne représente que 0.18 % des sessions web totales — le trafic direct (35.51 %) et la recherche organique (27.12 %) dominent toujours. SE Ranking, qui a suivi 101 574 sites de janvier à avril 2026, a mesuré les plateformes IA à 0.32 % du trafic total des sites, dont 74.78 % proviennent de ChatGPT.',
             },
             {
               q: 'Le SEO est-il encore pertinent à l\'ère de la recherche IA ?',
-              a: 'Oui — le SEO traditionnel est le socle du GEO, pas une alternative. Selon Google, une page doit être indexée et éligible aux extraits sur un site inclus dans les fonctionnalités d\'IA générative (réglage par défaut de Search Console), pour apparaître dans AI Overviews et AI Mode, sans autre exigence technique : exploration, indexation et qualité du contenu passent donc en premier. Les signaux E-E-A-T (Experience, Expertise, Authoritativeness et Trustworthiness) qui améliorent le classement traditionnel augmentent aussi la probabilité d\'être cité par une IA. Les deux disciplines partagent les mêmes bases — le GEO ajoute la structure réponse d\'abord, la densité d\'entités et le schema markup.',
+              a: 'Oui — le SEO traditionnel est le socle du GEO, pas une alternative. Selon Google, une page doit être indexée et éligible aux extraits sur un site inclus dans les fonctionnalités d\'IA générative (réglage par défaut de Search Console), pour apparaître dans AI Overviews et AI Mode, sans autre exigence technique : exploration, indexation et qualité du contenu passent donc en premier. Les signaux E-E-A-T (Experience, Expertise, Authoritativeness et Trustworthiness) qui améliorent le classement traditionnel peuvent aussi augmenter la probabilité d\'être cité par une IA. Les deux disciplines partagent les mêmes bases — le GEO ajoute la structure réponse d\'abord, la densité d\'entités et le schema markup.',
             },
             {
               q: 'Quelle est la première étape pour optimiser mon contenu pour le GEO ?',
-              a: 'Commencez par auditer votre contenu actuel avec un regard IA : prenez vos 10 pages les plus visitées et posez à ChatGPT, Perplexity et Google AI Overviews des questions liées à votre sujet. Vérifiez si votre contenu est cité ou recommandé. Vous repérez ainsi les réponses où vous êtes absent. Ensuite, ajoutez en priorité du schema JSON-LD (Article et FAQPage ont le plus d\'impact), restructurez le contenu au format réponse d\'abord et ajoutez des sections FAQ qui anticipent les sous-questions que les systèmes IA tirent des requêtes plus larges.',
+              a: 'Commencez par auditer votre contenu actuel avec un regard IA : prenez vos 10 pages les plus visitées et posez à ChatGPT, Perplexity et Google AI Overviews des questions liées à votre sujet. Vérifiez si votre contenu est cité ou recommandé. Vous repérez ainsi les réponses où vous êtes absent. Ensuite, restructurez en priorité le contenu au format réponse d\'abord, avec des paragraphes autonomes, et ajoutez des sections FAQ qui anticipent les sous-questions que les systèmes IA tirent des requêtes plus larges. Le JSON-LD Article et FAQPage aide à décrire la page.',
             },
             {
               q: 'Qu\'est-ce que llms.txt et en ai-je besoin ?',
@@ -3822,7 +3837,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Le GEO est-il différent de l\'AEO (Answer Engine Optimization) ?',
-              a: 'GEO et AEO sont proches mais pas identiques. L\'AEO optimise pour les encadrés de réponse directe et les extraits optimisés des moteurs traditionnels. Le GEO cible spécifiquement les moteurs d\'IA générative (ChatGPT, Gemini, Perplexity, Claude) qui synthétisent des réponses à partir de plusieurs sources via des pipelines RAG. Le GEO exige une structure réponse d\'abord, du schema markup et une densité d\'entités — les techniques d\'AEO se recoupent largement, mais le GEO ajoute l\'exigence de paragraphes autonomes et extractibles, citables hors contexte.',
+              a: 'GEO et AEO sont proches mais pas identiques. L\'AEO optimise pour les encadrés de réponse directe et les extraits optimisés des moteurs traditionnels. Le GEO cible spécifiquement les moteurs d\'IA générative (ChatGPT, Gemini, Perplexity, Claude) qui synthétisent des réponses à partir de plusieurs sources via des pipelines RAG. Le GEO profite d\'une structure réponse d\'abord et de paragraphes autonomes citables hors contexte ; le schema markup aide à décrire la page. Les techniques d\'AEO se recoupent largement.',
             },
             {
               q: 'Qu\'est-ce que le query fan-out ?',
@@ -3843,8 +3858,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[Aggarwal et al., 2023. "GEO: Generative Engine Optimization"](https://arxiv.org/abs/2311.09735) — l\'article académique fondateur qui définit le GEO comme discipline et mesure le gain de citations apporté par un contenu structuré',
             '[WebFX, 2026. "Study: AI Traffic Grew 796% & Out-Converts Organic Search"](https://www.webfx.com/blog/seo/gen-ai-search-trends/) — analyse de 2.3 milliards de sessions comparant les taux de conversion IA et organique',
-            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — étude d\'éditeur sur le schema JSON-LD et la fréquence de citation par l\'IA',
-            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — parts de trafic de référence par plateforme IA sur 101 574 sites, janvier 2025–avril 2026',
+            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — page d\'un éditeur ; son chiffre de 40 % sur le schema porte sur les impressions de résultats enrichis (Milestone, 2023), pas sur les citations par l\'IA',
+            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — parts de trafic de référence par plateforme IA sur 101 574 sites, janvier–avril 2026',
             '[Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — éligibilité à AI Overviews et AI Mode, query fan-out, données structurées et fichiers lisibles par machine',
             '[Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — inclure ou exclure un site des fonctionnalités d\'IA générative',
             '[Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — nombre de citations et requêtes de grounding pour Copilot et Bing',
@@ -3856,6 +3871,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[SearchAtlas, 2025. "The Limits of Schema Markup for AI Search"](https://searchatlas.com/research/the-limits-of-schema-markup-for-ai-search/) — analyse des citations selon la couverture schema chez OpenAI, Gemini et Perplexity',
             '[Adobe, 2025. "Generative AI-powered shopping rises with traffic to retail sites"](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites) — croissance annuelle de 4 700 % du trafic IA vers les sites de commerce américains, juillet 2025',
             '[Practical Ecommerce. "Mixed Reports on AI Ecommerce Traffic"](https://www.practicalecommerce.com/mixed-reports-on-ai-ecommerce-traffic) — synthèse de l\'analyse de conversion de 973 sites e-commerce',
+            '[Ahrefs. "AI search traffic conversions"](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) — le chiffre de 23×, sur le seul site d’Ahrefs',
+            '[Semrush. "AI search and SEO traffic study"](https://www.semrush.com/blog/ai-search-seo-traffic-study/) — plus de 500 sujets de marketing digital et de SEO',
+            '[StatCounter. "AI chatbot market share"](https://gs.statcounter.com/ai-chatbot-market-share) — parts mensuelles des visites référées par chatbot',
           ],
         },
       },
@@ -3868,7 +3886,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       heroImage: '/images/seo-meets-ai-overview-hero-ja.webp',
       title: 'SEOとAI：GEOが従来の手法に加えるもの',
       leadAnswerBlock: '**Generative Engine Optimization（GEO）とは、ChatGPT、Perplexity、Gemini、ClaudeなどのAI検索エンジンが引用できるようにコンテンツを構造化する取り組みです。従来のSEOを置き換えるのではなく土台にします。順位は見つけてもらうために、明確な回答は引用されるために役立ちます。**',
-      intro: '**Generative Engine Optimization（GEO）とは、AI検索エンジン（ChatGPT、Perplexity、Gemini、Claude）が回答を合成する際にコンテンツを引用するよう、構造を整える取り組みです。Googleの青いリンクの中で上位表示を目指す従来のSEOの目標に加えて、AIが1回の回答で引用する2～7件のソースに名前が挙がることを目指します。**\n\nGEOは従来のSEOを置き換えるものではなく、2つ目の最適化レイヤーを加えるものです。AIプラットフォームがウェブサイトに送るトラフィックはいまだ全体の1%未満（SE Rankingの2026年データでは0.32%）ですが、2年間で796%増加しました（WebFX）。',
+      intro: '**Generative Engine Optimization（GEO）とは、AI検索エンジン（ChatGPT、Perplexity、Gemini、Claude）が回答を合成する際にコンテンツを引用するよう、構造を整える取り組みです。Googleの青いリンクの中で上位表示を目指す従来のSEOの目標に加えて、AIの回答が引用する少数のソースに名前が挙がることを目指します。**\n\nGEOは従来のSEOを置き換えるものではなく、2つ目の最適化レイヤーを加えるものです。AIプラットフォームがウェブサイトに送るトラフィックはいまだ全体の1%未満（SE Rankingの2026年データでは0.32%）ですが、2年間で796%増加しました（WebFX）。',
       publishDate: '2026-03-23',
       dateModified: '2026-12-19',
       lastFactChecked: '2026-12-19（Google Search Central、OpenAI、Anthropic、Perplexityのクローラー文書、SE Ranking（2026年6月）、WebFX（2026年3月）に照らして確認）',
@@ -3955,7 +3973,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'AI検索経由のトラフィックは、オーガニック検索よりコンバージョンしやすいですか？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '平均では多少高く、B2Bの一部の事例ではそれよりはるかに高くなります。WebFXが23億セッションを分析したところ、生成AI経由の訪問者が測定可能なアクションを完了したセッションは54.15%で、オーガニック検索の45.23%を上回りました。Ahrefsは自社サイトでAI検索経由のコンバージョン率が23倍だったと報告しています。一方、eコマースでは結果が分かれます。Practical Ecommerceが紹介した973のeコマースサイトの分析では、AI検索のコンバージョンはオーガニックより低くなりました。優位性が最も明確なのは、B2Bや検討期間の長い購買です。',
+              text: '平均では多少高く、一部の事例ではそれよりはるかに高くなります。WebFXが23億セッションを分析したところ、生成AI経由の訪問者が測定可能なアクションを完了したセッションは54.15%で、オーガニック検索の45.23%を上回りました。Ahrefsは自社サイトでAI検索経由のコンバージョン率が23倍だったと報告しています。一方、eコマースでは結果が分かれます。Practical Ecommerceが紹介した973のeコマースサイトの分析では、ChatGPT経由（調査対象のAIはChatGPTのみ）のコンバージョンはオーガニック検索より低くなりました。',
             },
           },
           {
@@ -3971,7 +3989,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'AI検索はどのくらいの速さで成長していますか？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '生成AI経由のトラフィックは2024年1月から2025年12月にかけて796%増加し、セッションのコンバージョンは同期間に6,432%増えました。米国の小売サイトへのAI生成トラフィックは、2025年7月時点で前年同期比4,700%増加しています。ただしこの成長にもかかわらず、WebFXによると生成AIはウェブセッション全体のわずか0.18%で、ダイレクト（35.51%）とオーガニック検索（27.12%）が依然として大半を占めます。SE Rankingは2025年1月から2026年4月まで101,574サイトを追跡し、AIプラットフォームがウェブサイト全体のトラフィックの0.32%を占め、そのAIリファラルトラフィックの74.78%をChatGPTが占めると測定しました。',
+              text: '生成AI経由のトラフィックは2024年1月から2025年12月にかけて796%増加し、コンバージョンは前年比6,432%増えました。米国の小売サイトへのAI生成トラフィックは、2025年7月時点で前年同期比4,700%増加しています。ただしこの成長にもかかわらず、WebFXによると生成AIはウェブセッション全体のわずか0.18%で、ダイレクト（35.51%）とオーガニック検索（27.12%）が依然として大半を占めます。SE Rankingは2026年1月から4月まで101,574サイトを追跡し、AIプラットフォームがウェブサイト全体のトラフィックの0.32%を占め、そのAIリファラルトラフィックの74.78%をChatGPTが占めると測定しました。',
             },
           },
           {
@@ -3979,7 +3997,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'AI検索の時代でもSEOは重要ですか？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'はい。従来のSEOはGEOの代替ではなく土台です。Googleは、AI OverviewsとAIモードに表示されるにはページがインデックスされ、スニペットの表示対象であること、そしてサイトが生成AI機能の対象（Search Consoleの初期設定）であることが必要で、それ以外の技術要件はないと述べています。そのため、クロール可能性、インデックス、コンテンツの質が最優先です。従来の順位を押し上げるE-E-A-T（経験、専門性、権威性、信頼性）のシグナルは、AIに引用される可能性も高めます。2つの分野は基本要件を共有しており、GEOは回答ファースト構造、エンティティ密度、スキーママークアップを追加のレイヤーとして加える点が異なります。',
+              text: 'はい。従来のSEOはGEOの代替ではなく土台です。Googleは、AI OverviewsとAIモードに表示されるにはページがインデックスされ、スニペットの表示対象であること、そしてサイトが生成AI機能の対象（Search Consoleの初期設定）であることが必要で、それ以外の技術要件はないと述べています。そのため、クロール可能性、インデックス、コンテンツの質が最優先です。従来の順位を押し上げるE-E-A-T（経験、専門性、権威性、信頼性）のシグナルは、AIに引用される可能性も高めうるものです。2つの分野は基本要件を共有しており、GEOは回答ファースト構造、エンティティ密度、スキーママークアップを追加のレイヤーとして加える点が異なります。',
             },
           },
           {
@@ -3987,7 +4005,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'GEOのためにコンテンツを最適化する最初のステップは何ですか？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'まず、AIの視点で現在のコンテンツを点検します。トラフィックの多いページを10件選び、そのトピックに関する質問をChatGPT、Perplexity、Google AI Overviewsに投げて、自社コンテンツが引用または推奨されるかを確認します。これでAIの回答に表示されていない部分が見えてきます。そのうえで、JSON-LDスキーママークアップ（ArticleとFAQPageが最も効果的）の追加、回答ファースト形式への再構成、AIが広いクエリから分解する副次的な質問を想定したFAQセクションの追加を優先します。',
+              text: 'まず、AIの視点で現在のコンテンツを点検します。トラフィックの多いページを10件選び、そのトピックに関する質問をChatGPT、Perplexity、Google AI Overviewsに投げて、自社コンテンツが引用または推奨されるかを確認します。これでAIの回答に表示されていない部分が見えてきます。そのうえで、独立した段落を持つ回答ファースト形式への再構成と、AIが広いクエリから分解する副次的な質問を想定したFAQセクションの追加を優先します。ArticleとFAQPageのJSON-LDはページの内容を説明するのに役立ちます。',
             },
           },
           {
@@ -4019,7 +4037,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'GEOはAEO（Answer Engine Optimization）と違いますか？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GEOとAEOは近い関係にありますが、同じではありません。AEOは、従来の検索エンジンの直接回答ボックスやfeatured snippetに向けた最適化に重点を置きます。GEOは、RAGパイプラインを使って複数のソースから回答を合成する生成AIエンジン（ChatGPT、Gemini、Perplexity、Claude）を対象とします。GEOには回答ファースト構造、スキーママークアップ、エンティティ密度が必要で、AEOの手法とは大きく重なりますが、GEOは文脈から切り離しても引用できる、独立して抽出可能な段落という要件が加わります。',
+              text: 'GEOとAEOは近い関係にありますが、同じではありません。AEOは、従来の検索エンジンの直接回答ボックスやfeatured snippetに向けた最適化に重点を置きます。GEOは、RAGパイプラインを使って複数のソースから回答を合成する生成AIエンジン（ChatGPT、Gemini、Perplexity、Claude）を対象とします。GEOには、回答ファースト構造と、文脈から切り離しても引用できる独立した段落が有効です。スキーママークアップはページの内容を説明するのに役立ちます。AEOの手法とは大きく重なります。',
             },
           },
           {
@@ -4082,7 +4100,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: 'GEOとSEO：異なる2つのゲーム',
           content: [
-            '**従来のSEOは10件の青いリンクの中の1枠を獲得するもので、GEOはAIモデルが1回の合成回答で通常挙げる2～7件のソースの中で引用を獲得するものです。** ランキングのシグナル、コンテンツの形式、成功指標は根本的に異なります。[AIシステムの仕組みと限界](/ja/prompt-engineering/ai-limitations-what-llms-cant-do)を理解することは、GEOの最適化に欠かせません。',
+            '**従来のSEOは10件の青いリンクの中の1枠を獲得するもので、GEOはAIの回答が引用する少数のソースに入ることを目指すものです。** ランキングのシグナル、コンテンツの形式、成功指標は根本的に異なります。[AIシステムの仕組みと限界](/ja/prompt-engineering/ai-limitations-what-llms-cant-do)を理解することは、GEOの最適化に欠かせません。',
           ],
           callouts: [
             {
@@ -4105,8 +4123,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         conversionAnalysis: {
           title: 'AI経由のトラフィックでコンバージョンが変わる理由',
           content: [
-            '**AI検索エンジンから訪れる人は、AIがすでに選択肢を合成・比較したうえで来訪するため、事前に情報を得た状態で到着し、オーガニック検索の訪問者よりかなり高い率でコンバージョンします。**',
-            '**指標についての注記：** 以下の調査は、それぞれ異なるものを測定しています。セッション単位のコンバージョン率（WebFX）、ゴール達成の上昇幅（Ahrefs）、B2B特有のコンバージョン（SEMrush）です。これらの数値は直接比較できません。それぞれ出典とラベルを示しています。',
+            '**複数のデータでは、AI検索経由の訪問者はオーガニック検索の訪問者より高い率でコンバージョンしています。AIが事前に選択肢を比較しているためと考えられますが、eコマースのデータは逆の傾向を示しています。**',
+            '**指標についての注記：** 以下の調査は、それぞれ異なるものを測定しています。セッション単位のコンバージョン率（WebFX）、ゴール達成の上昇幅（Ahrefs）、デジタルマーケティングとSEOのトピックにおけるAI経由とオーガニックの訪問者価値（SEMrush）です。これらの数値は直接比較できません。それぞれ出典とラベルを示しています。',
             'WebFXが23億件のサイトセッション（2024年1月～2025年12月）を分析した結果は次のとおりです。',
           ],
           callouts: [
@@ -4121,13 +4139,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'AI経由の訪問者の**セッションコンバージョン率は54.15%**で、オーガニック検索は45.23%でした',
             'AI経由のトラフィックのコンバージョンは**前年比6,432%**増加しました。セッションの伸びを上回っており、コンバージョンする訪問者の割合が高まっていることを意味します',
           ],
-          blockquote: 'B2Bの一部の事例では、プレミアムはさらに大きくなります。Ahrefsは、自社サイトでAI検索ツールのコンバージョン率がオーガニック検索の23倍だったと報告しました。SEMrushは、500以上のB2Bトピックを対象とした調査で、AI検索経由のトラフィックのコンバージョン率がオーガニックの4.4倍だったとしています。一方、Practical Ecommerceが紹介した973のeコマースサイトの分析では、AI経由の訪問者のコンバージョンはオーガニックより低く、優位性はタスクや業種によって異なります。WebFXはセッションコンバージョンを、同一セッション内で測定可能なアクション（フォーム送信、ダウンロード、見積り依頼）が行われたものと定義しているため、54.15%と45.23%は購入率ではありません。AIによる引用も決定論的ではありません。同じ質問でも、モデルが異なれば、また同じモデルでも日によって、異なるソースが返ることがあります。',
+          blockquote: '一部の事例では、プレミアムはさらに大きくなります。Ahrefsは、自社サイトでAI検索ツールのコンバージョン率がオーガニック検索の23倍だったと報告しました。SEMrushは、デジタルマーケティングとSEOに関する500以上のトピックを対象とした調査で、AI検索経由のトラフィックのコンバージョン率がオーガニックの4.4倍だったとしています。一方、Practical Ecommerceが紹介した973のeコマースサイトの分析では、ChatGPT経由（測定されたAIはChatGPTのみ）の訪問者のコンバージョンはオーガニックより低く、優位性はタスクや業種によって異なります。WebFXはセッションコンバージョンを、同一セッション内で測定可能なアクション（フォーム送信、ダウンロード、見積り依頼）が行われたものと定義しているため、54.15%と45.23%は購入率ではありません。AIによる引用も決定論的ではありません。同じ質問でも、モデルが異なれば、また同じモデルでも日によって、異なるソースが返ることがあります。',
         },
         technicalFoundations: {
           title: 'GEOの技術的基礎とは？',
           content: [
             '**正しいJSON-LDスキーママークアップは、検索エンジンやAIシステムが、ページの著者、そのページが答える内容、更新日を解析する助けになります。ただし引用のスイッチではありません。Googleは、AI OverviewsやAIモードに表示されるために特別なスキーマは不要だと述べています。**',
-            'JSON-LD（JavaScript Object Notation for Linked Data）は、Googleが推奨するスキーマ形式であり、AIが最も解析しやすい構造化データ形式です。ページの`<head>`内の`<script>`ブロックに記述することで、意味的なラベルを表示されるHTMLから切り離せるため、インラインのMicrodataやRDFaより保守しやすくなります。[構造のしっかりした文章](/ja/prompt-engineering/write-better-code-with-ai)と組み合わせると、スキーママークアップはGEOの土台になります。',
+            'JSON-LD（JavaScript Object Notation for Linked Data）は、Googleが推奨するスキーマ形式です。ページの`<head>`内の`<script>`ブロックに記述することで、意味的なラベルを表示されるHTMLから切り離せるため、インラインのMicrodataやRDFaより保守しやすくなります。[構造のしっかりした文章](/ja/prompt-engineering/write-better-code-with-ai)と組み合わせると、スキーママークアップはGEOの土台になります。',
             'コンテンツページを最も正確に記述できるスキーマの種類は次のとおりです。',
           ],
           callouts: [
@@ -4210,7 +4228,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'これは競合のどの会社でもそのまま掲載できる文章です。エンティティはゼロ、具体的な事実もゼロ、検証できる主張もゼロで、AIエンジンは完全にスキップします。',
             '**良い例 — エンティティが豊富で事実が詰まった文章（引用に適しています）：**',
           ],
-          blockquote: 'PromptQuorumは、1つのプロンプトを最大25のAIモデルに同時に送信します。GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）、Gemini 3.1 Pro（Google DeepMind）のほか、Ollama経由のローカルモデルも含まれ、すべての回答を並べて比較できる形で返します。',
+          blockquote: '無料のデスクトップ向けベータ版であるPromptQuorumは、1つのプロンプトを最大25のAIモデルに同時に送信します。GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）、Gemini 3.1 Pro（Google DeepMind）のほか、Ollama経由のローカルモデルも含まれ、すべての回答を並べて比較できる形で返します。',
         },
         goodExampleExplanation: {
           content: [
@@ -4236,14 +4254,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '従来のSEOはGEOでも重要か？',
           content: [
             '**Google AI OverviewsとAIモードは、通常の検索と同じインデックスを利用します。ページがインデックスされ、スニペットの表示対象である必要があるため、SEOの基本はGEOの可視性につながります。**',
-            'Googleのガイドによると、AI機能は検索の主要なランキングシステムを土台にしています。ページがインデックスされスニペットの表示対象であること、サイトがSearch Consoleで生成AI機能の対象（初期設定）であることが必要で、特別なマークアップやAI向けファイルは不要です。Ahrefsは140万件のChatGPTプロンプトを分析し、引用されたURLの88%が一般の検索結果から来ていたと報告しました。順位対策は出発点であり、引用の保証ではありません。',
+            'Googleのガイドによると、AI機能は検索の主要なランキングシステムを土台にしています。ページがインデックスされスニペットの表示対象であること、サイトがSearch Consoleで生成AI機能の対象（初期設定）であることが必要で、特別なマークアップやAI向けファイルは不要です。Ahrefsは140万件のChatGPTプロンプトを分析し、引用されたURLの88%が一般の検索結果から来ていたと報告しました。順位対策は出発点であり、引用の保証ではありません。サードパーティの調査が測定しているのは相関であり、引用されるページが上位10件と常に一致するわけではありません。',
             '他者が自社について発信する内容も影響します。Googleは、AI機能がブログ、動画、フォーラムで語られる製品やサービスの情報を表示することがあり、不自然な言及を集めても思うほど役立たないと述べています。',
             'SEOとGEOを組み合わせた構成は次のとおりです。',
           ],
           snippets: [
             {
               type: 'in-one-sentence',
-              text: 'E-E-A-T（経験、専門性、権威性、信頼性）のシグナルは、従来の検索順位とAIによる引用の可能性の両方を高めます。',
+              text: 'E-E-A-T（経験と専門性、権威性、信頼性）のシグナルは、従来の検索順位を支え、AIに引用される助けになる可能性があります。',
             },
           ],
           callouts: [
@@ -4285,8 +4303,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         platformBreakdown: {
           title: 'リファラルトラフィックが最も多いAIプラットフォームは？',
           content: [
-            '**AIリファラルトラフィックのうち、ChatGPTがウェブサイトにもたらす割合は74.78%で、Gemini 11.56%、Perplexity 7.23%、Copilot 3.51%、Claude 2.62%が続きます（SE Ranking、101,574サイト、2025年1月～2026年4月）。そのためChatGPTは、ほとんどのサイトにとって最も効果の大きいGEOの対象です。**',
-            'これらはAIプラットフォームがウェブサイトに送る訪問の割合であり、ユーザー数やクエリ数の割合ではありません。他のトラッカーは異なる内訳を報告しています（StatCounterは2026年3月のChatGPTを78.16%、B2B重視のトラッカーは62.6%としています）。そのため、順位は安定していると捉え、正確な割合は目安として扱ってください。',
+            '**AIリファラルトラフィックのうち、ChatGPTがウェブサイトにもたらす割合は74.78%で、Gemini 11.56%、Perplexity 7.23%、Copilot 3.51%、Claude 2.62%が続きます（SE Ranking、101,574サイト、2026年1月～4月）。そのためChatGPTは、ほとんどのサイトにとって最も効果の大きいGEOの対象です。**',
+            'これらはAIプラットフォームがウェブサイトに送る訪問の割合であり、ユーザー数やクエリ数の割合ではありません。他のトラッカーは異なる内訳を報告しています（[StatCounter](https://gs.statcounter.com/ai-chatbot-market-share)は2026年3月のChatGPTを78.16%としています）。そのため、順位は安定していると捉え、正確な割合は目安として扱ってください。',
           ],
           callouts: [
             {
@@ -4334,7 +4352,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '地域や市場によってGEOはどう異なるか？',
           content: [
             '日本では、経済産業省と総務省が2024年4月に「AI事業者ガイドライン」を公表しました。AIの開発・提供・利用を行う事業者向けの指針であり、順位や引用のルールではありません。日本の読者向けには、日本語のプロンプトで、読者が使うアシスタントを使ってテストしてください。',
-            '中国では、生成検索は**百度ERNIE**と**Alibaba Qwen**を基盤とする検索製品が主流です。中国市場向けのGEO戦略では、GoogleやOpenAIのナレッジベースとは異なる、中国語のエンティティグラフに向けた最適化が必要です。中国の生成AIに関する規制（2023年の暫定措置と、AI生成コンテンツの表示ラベルに関する2025年の措置を含む）は、事業者にAI生成コンテンツへのラベル付けを求めており、中国のプラットフォームが出典を提示する方法にも影響します。',
+            '中国で広く使われているAIアシスタントや検索製品には、ByteDanceのDoubao、AlibabaのQwen、DeepSeek、BaiduのERNIEを基盤とする検索などがあります。中国市場向けのGEO戦略では、GoogleやOpenAIのナレッジベースとは異なる、中国語のエンティティグラフに向けた最適化が必要です。中国の生成AIに関する規制（2023年の暫定措置と、AI生成コンテンツの表示ラベルに関する2025年の措置を含む）は、事業者にAI生成コンテンツへのラベル付けを求めています。',
             '欧州の企業は、AIの利用をEU AI Actに照らして確認する必要があります。同法は特定のAIシステムの提供者と導入者に透明性の義務を課し、特定の操作的・欺瞞的な行為を禁じますが、AIの回答がどのページを引用するかは定めていません。Mistral AI（フランス）は独自のアシスタントを提供しているため、対象読者が使うならテストに加えてください。',
           ],
           callouts: [
@@ -4433,7 +4451,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'AI検索経由のトラフィックは、オーガニック検索よりコンバージョンしやすいですか？',
-              a: '平均では多少高く、B2Bの一部の事例ではそれよりはるかに高くなります。WebFXが23億セッションを分析したところ、生成AI経由の訪問者が測定可能なアクションを完了したセッションは54.15%で、オーガニック検索の45.23%を上回りました。Ahrefsは自社サイトでAI検索経由のコンバージョン率が23倍だったと報告しています。一方、eコマースでは結果が分かれます。Practical Ecommerceが紹介した973のeコマースサイトの分析では、AI検索のコンバージョンはオーガニックより低くなりました。優位性が最も明確なのは、B2Bや検討期間の長い購買です。',
+              a: '平均では多少高く、一部の事例ではそれよりはるかに高くなります。WebFXが23億セッションを分析したところ、生成AI経由の訪問者が測定可能なアクションを完了したセッションは54.15%で、オーガニック検索の45.23%を上回りました。Ahrefsは自社サイトでAI検索経由のコンバージョン率が23倍だったと報告しています。一方、eコマースでは結果が分かれます。Practical Ecommerceが紹介した973のeコマースサイトの分析では、ChatGPT経由（調査対象のAIはChatGPTのみ）のコンバージョンはオーガニック検索より低くなりました。',
             },
             {
               q: 'スキーママークアップはAIによる引用率をどの程度高めますか？',
@@ -4441,15 +4459,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'AI検索はどのくらいの速さで成長していますか？',
-              a: '生成AI経由のトラフィックは2024年1月から2025年12月にかけて796%増加し、セッションのコンバージョンは同期間に6,432%増えました。米国の小売サイトへのAI生成トラフィックは、2025年7月時点で前年同期比4,700%増加しています。ただしこの成長にもかかわらず、WebFXによると生成AIはウェブセッション全体のわずか0.18%で、ダイレクト（35.51%）とオーガニック検索（27.12%）が依然として大半を占めます。SE Rankingは2025年1月から2026年4月まで101,574サイトを追跡し、AIプラットフォームがウェブサイト全体のトラフィックの0.32%を占め、そのAIリファラルトラフィックの74.78%をChatGPTが占めると測定しました。',
+              a: '生成AI経由のトラフィックは2024年1月から2025年12月にかけて796%増加し、コンバージョンは前年比6,432%増えました。米国の小売サイトへのAI生成トラフィックは、2025年7月時点で前年同期比4,700%増加しています。ただしこの成長にもかかわらず、WebFXによると生成AIはウェブセッション全体のわずか0.18%で、ダイレクト（35.51%）とオーガニック検索（27.12%）が依然として大半を占めます。SE Rankingは2026年1月から4月まで101,574サイトを追跡し、AIプラットフォームがウェブサイト全体のトラフィックの0.32%を占め、そのAIリファラルトラフィックの74.78%をChatGPTが占めると測定しました。',
             },
             {
               q: 'AI検索の時代でもSEOは重要ですか？',
-              a: 'はい。従来のSEOはGEOの代替ではなく土台です。Googleは、AI OverviewsとAIモードに表示されるにはページがインデックスされ、スニペットの表示対象であること、そしてサイトが生成AI機能の対象（Search Consoleの初期設定）であることが必要で、それ以外の技術要件はないと述べています。そのため、クロール可能性、インデックス、コンテンツの質が最優先です。従来の順位を押し上げるE-E-A-T（経験、専門性、権威性、信頼性）のシグナルは、AIに引用される可能性も高めます。2つの分野は基本要件を共有しており、GEOは回答ファースト構造、エンティティ密度、スキーママークアップを追加のレイヤーとして加える点が異なります。',
+              a: 'はい。従来のSEOはGEOの代替ではなく土台です。Googleは、AI OverviewsとAIモードに表示されるにはページがインデックスされ、スニペットの表示対象であること、そしてサイトが生成AI機能の対象（Search Consoleの初期設定）であることが必要で、それ以外の技術要件はないと述べています。そのため、クロール可能性、インデックス、コンテンツの質が最優先です。従来の順位を押し上げるE-E-A-T（経験、専門性、権威性、信頼性）のシグナルは、AIに引用される可能性も高めうるものです。2つの分野は基本要件を共有しており、GEOは回答ファースト構造、エンティティ密度、スキーママークアップを追加のレイヤーとして加える点が異なります。',
             },
             {
               q: 'GEOのためにコンテンツを最適化する最初のステップは何ですか？',
-              a: 'まず、AIの視点で現在のコンテンツを点検します。トラフィックの多いページを10件選び、そのトピックに関する質問をChatGPT、Perplexity、Google AI Overviewsに投げて、自社コンテンツが引用または推奨されるかを確認します。これでAIの回答に表示されていない部分が見えてきます。そのうえで、JSON-LDスキーママークアップ（ArticleとFAQPageが最も効果的）の追加、回答ファースト形式への再構成、AIが広いクエリから分解する副次的な質問を想定したFAQセクションの追加を優先します。',
+              a: 'まず、AIの視点で現在のコンテンツを点検します。トラフィックの多いページを10件選び、そのトピックに関する質問をChatGPT、Perplexity、Google AI Overviewsに投げて、自社コンテンツが引用または推奨されるかを確認します。これでAIの回答に表示されていない部分が見えてきます。そのうえで、独立した段落を持つ回答ファースト形式への再構成と、AIが広いクエリから分解する副次的な質問を想定したFAQセクションの追加を優先します。ArticleとFAQPageのJSON-LDはページの内容を説明するのに役立ちます。',
             },
             {
               q: 'llms.txtとは何ですか？必要ですか？',
@@ -4465,7 +4483,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'GEOはAEO（Answer Engine Optimization）と違いますか？',
-              a: 'GEOとAEOは近い関係にありますが、同じではありません。AEOは、従来の検索エンジンの直接回答ボックスやfeatured snippetに向けた最適化に重点を置きます。GEOは、RAGパイプラインを使って複数のソースから回答を合成する生成AIエンジン（ChatGPT、Gemini、Perplexity、Claude）を対象とします。GEOには回答ファースト構造、スキーママークアップ、エンティティ密度が必要で、AEOの手法とは大きく重なりますが、GEOは文脈から切り離しても引用できる、独立して抽出可能な段落という要件が加わります。',
+              a: 'GEOとAEOは近い関係にありますが、同じではありません。AEOは、従来の検索エンジンの直接回答ボックスやfeatured snippetに向けた最適化に重点を置きます。GEOは、RAGパイプラインを使って複数のソースから回答を合成する生成AIエンジン（ChatGPT、Gemini、Perplexity、Claude）を対象とします。GEOには、回答ファースト構造と、文脈から切り離しても引用できる独立した段落が有効です。スキーママークアップはページの内容を説明するのに役立ちます。AEOの手法とは大きく重なります。',
             },
             {
               q: 'クエリファンアウトとは何ですか？',
@@ -4486,8 +4504,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[Aggarwal et al., 2023. "GEO: Generative Engine Optimization"](https://arxiv.org/abs/2311.09735) — GEOを一つの分野として定義し、構造化されたコンテンツによる引用の上昇幅を測定した基礎的な学術論文',
             '[WebFX, 2026. "Study: AI Traffic Grew 796% & Out-Converts Organic Search"](https://www.webfx.com/blog/seo/gen-ai-search-trends/) — AIとオーガニックのコンバージョン率について、23億セッションを分析した調査',
-            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — JSON-LDスキーマとAIによる引用頻度に関するベンダー調査',
-            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — 101,574サイトにおけるAIプラットフォーム別のリファラルの割合（2025年1月～2026年4月）',
+            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — ベンダーのページ。スキーマに関する40%はリッチリザルトの表示回数（Milestone、2023年）であり、AIの引用ではありません',
+            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — 101,574サイトにおけるAIプラットフォーム別のリファラルの割合（2026年1月～4月）',
             '[Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — AI OverviewsとAIモードの表示条件、クエリファンアウト、構造化データ、機械可読ファイル',
             '[Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — 生成AI機能へのサイトの掲載と除外の方法',
             '[Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — CopilotとBingでの引用回数とグラウンディングクエリ',
@@ -4499,6 +4517,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[SearchAtlas, 2025. "The Limits of Schema Markup for AI Search"](https://searchatlas.com/research/the-limits-of-schema-markup-for-ai-search/) — OpenAI・Gemini・Perplexityにおけるスキーマ網羅率と引用の分析',
             '[Adobe, 2025. "Generative AI-powered shopping rises with traffic to retail sites"](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites) — 米国小売サイトへのAIトラフィックが前年比4,700%増（2025年7月）',
             '[Practical Ecommerce. "Mixed Reports on AI Ecommerce Traffic"](https://www.practicalecommerce.com/mixed-reports-on-ai-ecommerce-traffic) — 973のeコマースサイトのコンバージョン分析の要約',
+            '[Ahrefs. "AI search traffic conversions"](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) — 23倍という数値（Ahrefs自社サイトのみ）',
+            '[Semrush. "AI search and SEO traffic study"](https://www.semrush.com/blog/ai-search-seo-traffic-study/) — デジタルマーケティングとSEOの500以上のトピック',
+            '[StatCounter. "AI chatbot market share"](https://gs.statcounter.com/ai-chatbot-market-share) — AIチャットボット別の月次参照シェア',
           ],
         },
       },
@@ -4511,7 +4532,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       heroImage: '/images/seo-meets-ai-overview-hero-zh.webp',
       title: 'SEO遇上AI：GEO为旧打法增加了什么',
       leadAnswerBlock: '**生成式引擎优化（GEO）是通过结构化内容，让ChatGPT、Perplexity、Gemini、Claude等AI搜索引擎能够引用你的内容。它建立在传统SEO之上，而不是取而代之：排名帮助你被找到，清晰的回答帮助你被引用。**',
-      intro: '**生成式引擎优化（GEO）是通过结构化内容，让AI搜索引擎（ChatGPT、Perplexity、Gemini、Claude）在合成回答时引用你的做法。它在传统SEO“在Google蓝色链接中排名”的目标之外，增加了第二个目标：成为AI每次回答所引用的2-7个来源之一。**\n\nGEO不会取代传统SEO，而是在其之上增加第二层优化。目前AI平台带给网站的流量仍不足1%（SE Ranking 2026年数据为0.32%），但两年内增长了796%（WebFX）。',
+      intro: '**生成式引擎优化（GEO）是通过结构化内容，让AI搜索引擎（ChatGPT、Perplexity、Gemini、Claude）在合成回答时引用你的做法。它在传统SEO“在Google蓝色链接中排名”的目标之外，增加了第二个目标：成为AI回答所引用的少数来源之一。**\n\nGEO不会取代传统SEO，而是在其之上增加第二层优化。目前AI平台带给网站的流量仍不足1%（SE Ranking 2026年数据为0.32%），但两年内增长了796%（WebFX）。',
       publishDate: '2026-03-23',
       dateModified: '2026-12-19',
       lastFactChecked: '2026-12-19，对照Google Search Central、OpenAI、Anthropic和Perplexity的爬虫文档、SE Ranking（2026年6月）以及WebFX（2026年3月）核对',
@@ -4604,7 +4625,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'AI搜索流量的转化率比自然搜索更高吗？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '平均略高，部分B2B场景高得多。WebFX分析了23亿次会话，发现生成式AI访客在54.15%的会话中完成了可衡量的行动，自然搜索为45.23%。Ahrefs报告称，其自身网站来自AI搜索的转化率高出23倍。电商方面证据不一：Practical Ecommerce报道的对973个电商网站的分析发现，AI搜索的转化率低于自然搜索。优势在B2B和高决策成本的购买中最明显。',
+              text: '平均略高，部分场景高得多。WebFX分析了23亿次会话，发现生成式AI访客在54.15%的会话中完成了可衡量的行动，自然搜索为45.23%。Ahrefs报告称，其自身网站来自AI搜索的转化率高出23倍。电商方面证据不一：Practical Ecommerce报道的对973个电商网站的分析发现，ChatGPT引荐流量（该分析只研究了ChatGPT这一AI来源）的转化率低于自然搜索。',
             },
           },
           {
@@ -4620,7 +4641,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'AI搜索增长有多快？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '从2024年1月到2025年12月，生成式AI流量增长了796%，同期会话转化数增长了6,432%。截至2025年7月，AI生成的美国零售网站流量同比增长4,700%。尽管增长迅猛，WebFX发现生成式AI仅占全部网页会话的0.18%，直接访问（35.51%）和自然搜索（27.12%）仍占主导。SE Ranking追踪了101,574个网站（2025年1月至2026年4月），测得AI平台占网站总流量的0.32%，其中ChatGPT贡献了74.78%的AI引荐流量。',
+              text: '从2024年1月到2025年12月，生成式AI流量增长了796%，转化数同比增长6,432%。截至2025年7月，AI生成的美国零售网站流量同比增长4,700%。尽管增长迅猛，WebFX发现生成式AI仅占全部网页会话的0.18%，直接访问（35.51%）和自然搜索（27.12%）仍占主导。SE Ranking追踪了101,574个网站（2026年1月至4月），测得AI平台占网站总流量的0.32%，其中ChatGPT贡献了74.78%的AI引荐流量。',
             },
           },
           {
@@ -4628,7 +4649,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: '在AI搜索时代，SEO还重要吗？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '重要——传统SEO是GEO的基础，而不是替代选项。Google表示，页面必须被收录并有资格显示摘要，网站须包含在生成式AI功能中（Search Console默认设置），才能出现在AI Overviews和AI Mode中，此外没有其他技术要求，所以可爬取性、收录和内容质量是第一位的。提升传统排名的E-E-A-T（经验、专业性、权威性、可信度）信号，同样会提高被AI引用的概率。两者的基础要求相同，区别在于GEO额外增加了回答优先结构、实体密度和结构化数据这几层。',
+              text: '重要——传统SEO是GEO的基础，而不是替代选项。Google表示，页面必须被收录并有资格显示摘要，网站须包含在生成式AI功能中（Search Console默认设置），才能出现在AI Overviews和AI Mode中，此外没有其他技术要求，所以可爬取性、收录和内容质量是第一位的。提升传统排名的E-E-A-T（经验、专业性、权威性、可信度）信号，也可能提高被AI引用的概率。两者的基础要求相同，区别在于GEO额外增加了回答优先结构、实体密度和结构化数据这几层。',
             },
           },
           {
@@ -4636,7 +4657,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: '为GEO优化内容的第一步是什么？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '先从AI的视角审查现有内容：选出流量最高的10个页面，用与你主题相关的问题去询问ChatGPT、Perplexity和Google AI Overviews，看你的内容是否被引用或推荐。这样可以找出你没有出现在AI回答中的缺口。然后优先添加JSON-LD结构化数据（Article和FAQPage影响最大）、把内容改成回答优先的格式，并补充FAQ板块，预判AI系统从宽泛问题中拆解出的子问题。',
+              text: '先从AI的视角审查现有内容：选出流量最高的10个页面，用与你主题相关的问题去询问ChatGPT、Perplexity和Google AI Overviews，看你的内容是否被引用或推荐。这样可以找出你没有出现在AI回答中的缺口。然后优先把内容改成回答优先、段落可独立成立的格式，并补充FAQ板块，预判AI系统从宽泛问题中拆解出的子问题。Article和FAQPage的JSON-LD有助于描述页面。',
             },
           },
           {
@@ -4668,7 +4689,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'GEO与AEO（答案引擎优化）有区别吗？',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GEO与AEO密切相关，但并不相同。AEO侧重于优化传统搜索引擎中的直接答案框和精选摘要。GEO则专门针对借助RAG流程、从多个来源合成回答的生成式AI引擎（ChatGPT、Gemini、Perplexity、Claude）。GEO需要回答优先结构、结构化数据和实体密度；AEO的做法与之大量重叠，但GEO还要求段落独立、可抽取，脱离上下文也能被引用。',
+              text: 'GEO与AEO密切相关，但并不相同。AEO侧重于优化传统搜索引擎中的直接答案框和精选摘要。GEO则专门针对借助RAG流程、从多个来源合成回答的生成式AI引擎（ChatGPT、Gemini、Perplexity、Claude）。GEO受益于回答优先结构和脱离上下文也能被引用的独立段落；结构化数据有助于描述页面。AEO的做法与之大量重叠。',
             },
           },
           {
@@ -4731,7 +4752,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         definition: {
           title: 'GEO与SEO：两场不同的游戏',
           content: [
-            '**传统SEO争的是10条蓝色链接中的一个位置；GEO争的是AI模型在一次合成回答中通常点名的2-7个来源之一。**两者的排名信号、内容形式和成功指标完全不同。了解[AI系统的工作方式及其局限](/zh/prompt-engineering/ai-limitations-what-llms-cant-do)，是做好GEO优化的前提。',
+            '**传统SEO争的是10条蓝色链接中的一个位置；GEO争的是AI回答所引用的少数来源中的一席。**两者的排名信号、内容形式和成功指标完全不同。了解[AI系统的工作方式及其局限](/zh/prompt-engineering/ai-limitations-what-llms-cant-do)，是做好GEO优化的前提。',
           ],
           callouts: [
             {
@@ -4754,8 +4775,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         conversionAnalysis: {
           title: 'AI流量的转化为何不同',
           content: [
-            '**来自AI搜索引擎的访客，转化率明显高于自然搜索访客——因为他们到达时已经“预先了解”：AI已替他们综合并比较了各种选项。**',
-            '**关于指标的说明：**下列研究衡量的内容各不相同——会话级转化率（WebFX）、目标完成提升幅度（Ahrefs）和B2B专项转化（SEMrush）。这些数字不能直接比较，每个都标明了来源。',
+            '**在多组数据中，来自AI搜索的访客转化率高于自然搜索访客，可能是因为AI已事先替他们比较过各种选项；电商数据则指向相反的结果。**',
+            '**关于指标的说明：**下列研究衡量的内容各不相同——会话级转化率（WebFX）、目标完成提升幅度（Ahrefs）和数字营销与SEO主题下AI访客与自然搜索访客的价值对比（SEMrush）。这些数字不能直接比较，每个都标明了来源。',
             'WebFX对23亿次网站会话（2024年1月至2025年12月）的分析发现：',
           ],
           callouts: [
@@ -4770,13 +4791,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'AI引荐访客的**会话转化率为54.15%**，自然搜索为45.23%',
             'AI流量的转化数同比增长**6,432%**——快于会话增长，说明转化的访客占比更高',
           ],
-          blockquote: '在部分B2B场景中，溢价更大。Ahrefs报告称，其自身网站来自AI搜索工具的转化率是自然搜索的23倍。SEMrush在对500多个B2B主题的研究中发现，AI搜索流量的转化率是自然搜索的4.4倍。但Practical Ecommerce报道的对973个电商网站的分析发现，AI引荐访客的转化率低于自然搜索——这一优势取决于任务和行业。WebFX把会话转化定义为同一会话内出现的可衡量行动（提交表单、下载、请求报价），因此54.15%和45.23%并不是购买率。AI引用也不是确定性的：同一个问题，不同模型会返回不同的来源，同一模型在不同日子也会如此。',
+          blockquote: '在部分场景中，溢价更大。Ahrefs报告称，其自身网站来自AI搜索工具的转化率是自然搜索的23倍。SEMrush在对500多个数字营销与SEO主题的研究中发现，AI搜索流量的转化率是自然搜索的4.4倍。但Practical Ecommerce报道的对973个电商网站的分析发现，ChatGPT引荐访客（仅测量了这一AI来源）的转化率低于自然搜索——这一优势取决于任务和行业。WebFX把会话转化定义为同一会话内出现的可衡量行动（提交表单、下载、请求报价），因此54.15%和45.23%并不是购买率。AI引用也不是确定性的：同一个问题，不同模型会返回不同的来源，同一模型在不同日子也会如此。',
         },
         technicalFoundations: {
           title: 'GEO的技术基础是什么？',
           content: [
             '**正确的JSON-LD结构化数据能帮助搜索引擎和AI系统解析页面由谁撰写、回答了什么、何时更新——但它不是引用开关：Google表示，要出现在AI Overviews或AI Mode中，不需要任何特殊的结构化数据。**',
-            'JSON-LD（JavaScript Object Notation for Linked Data）是Google推荐的结构化数据格式，也是最便于AI解析的格式。它放在页面`<head>`中的`<script>`块里，把语义标签与可见HTML分开，比内联的Microdata或RDFa更易维护。结合[结构清晰的写作](/zh/prompt-engineering/write-better-code-with-ai)，结构化数据就成为你的GEO基础。',
+            'JSON-LD（JavaScript Object Notation for Linked Data）是Google推荐的结构化数据格式。它放在页面`<head>`中的`<script>`块里，把语义标签与可见HTML分开，比内联的Microdata或RDFa更易维护。结合[结构清晰的写作](/zh/prompt-engineering/write-better-code-with-ai)，结构化数据就成为你的GEO基础。',
             '最能准确描述内容页面的结构化数据类型：',
           ],
           callouts: [
@@ -4859,7 +4880,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '任何竞争对手都可以原封不动地发布这句话。没有实体、没有具体事实、没有可验证的论断——AI引擎会直接跳过。',
             '**好——实体丰富、事实密集（可被引用）：**',
           ],
-          blockquote: 'PromptQuorum可将一个提示同时发送给最多25个AI模型——包括GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）、Gemini 3.1 Pro（Google DeepMind）以及通过Ollama运行的本地模型——并把所有回答并排返回，方便对比。',
+          blockquote: 'PromptQuorum（免费桌面测试版）可将一个提示同时发送给最多25个AI模型——包括GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）、Gemini 3.1 Pro（Google DeepMind）以及通过Ollama运行的本地模型——并把所有回答并排返回，方便对比。',
         },
         goodExampleExplanation: {
           content: [
@@ -4885,14 +4906,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '传统SEO对GEO仍然重要吗？',
           content: [
             '**Google AI Overviews和AI Mode使用与传统搜索相同的索引：页面必须被收录并有资格显示摘要，所以SEO基础决定着GEO可见度。**',
-            'Google的指南指出，其AI功能以搜索的核心排名系统为基础：页面须被收录并有资格显示摘要，网站须在Search Console中包含于生成式AI功能（默认）。不需要特殊标记或AI专用文件。Ahrefs分析140万条ChatGPT提示后发现，被引用网址中有88%来自其常规搜索结果。因此做好排名是起点，并不保证被引用。',
+            'Google的指南指出，其AI功能以搜索的核心排名系统为基础：页面须被收录并有资格显示摘要，网站须在Search Console中包含于生成式AI功能（默认）。不需要特殊标记或AI专用文件。Ahrefs分析140万条ChatGPT提示后发现，被引用网址中有88%来自其常规搜索结果。因此做好排名是起点，并不保证被引用。第三方研究衡量的是相关性，被引用的页面也并不总与前10名结果一致。',
             '他人发布的关于你的内容同样重要：Google指出，其AI功能可能展示博客、视频和论坛对产品与服务的评价，而刻意制造不真实的提及，作用没有想象中大。',
             'SEO + GEO的组合体系：',
           ],
           snippets: [
             {
               type: 'in-one-sentence',
-              text: 'E-E-A-T（经验、专业性、权威性、可信度）信号既能提升传统搜索排名，也能提高被AI引用的概率。',
+              text: 'E-E-A-T（经验、专业性、权威性、可信度）信号有助于传统搜索排名，也可能有助于被AI引用。',
             },
           ],
           callouts: [
@@ -4934,8 +4955,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         platformBreakdown: {
           title: '哪些AI平台带来最多引荐流量？',
           content: [
-            '**ChatGPT贡献了74.78%的AI引荐流量；Gemini为11.56%，Perplexity为7.23%，Copilot为3.51%，Claude为2.62%（SE Ranking，101,574个网站，2025年1月至2026年4月）——这使ChatGPT成为大多数网站杠杆最高的GEO目标。**',
-            '这些是AI平台带给网站的访问份额，而不是用户或查询的份额。其他追踪机构给出的分布不同（StatCounter在2026年3月把ChatGPT定为78.16%；一家专注B2B的追踪机构定为62.6%），因此排名顺序可以视为稳定，具体百分比只是近似值。',
+            '**ChatGPT贡献了74.78%的AI引荐流量；Gemini为11.56%，Perplexity为7.23%，Copilot为3.51%，Claude为2.62%（SE Ranking，101,574个网站，2026年1月至4月）——这使ChatGPT成为大多数网站杠杆最高的GEO目标。**',
+            '这些是AI平台带给网站的访问份额，而不是用户或查询的份额。其他追踪机构给出的分布不同（[StatCounter](https://gs.statcounter.com/ai-chatbot-market-share)在2026年3月把ChatGPT定为78.16%），因此排名顺序可以视为稳定，具体百分比只是近似值。',
           ],
           callouts: [
             {
@@ -4983,7 +5004,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'GEO在不同地区和市场有何差异？',
           content: [
             '欧洲企业应对照欧盟《AI法案》检查自身的AI使用。该法案对特定AI系统的提供者和部署者规定了透明度义务，并禁止特定的操纵或欺骗做法，但并不规定AI回答引用哪些页面。Mistral AI（法国）提供自有AI助手，如果你的受众使用它，请纳入测试。',
-            '在中国，生成式搜索由基于**百度文心一言（ERNIE）**和**阿里巴巴通义千问（Qwen）**的搜索产品主导。面向中国市场的GEO策略，需要针对中文实体图谱进行优化，这与Google或OpenAI的知识库不同。中国关于生成式AI的规定，包括2023年的《暂行办法》和2025年关于AI生成内容标识的办法，要求服务提供者对AI生成内容进行标识，这会影响中国平台呈现来源的方式。',
+            '在中国，广泛使用的AI助手和搜索产品包括字节跳动的豆包（Doubao）、阿里巴巴的通义千问（Qwen）、DeepSeek以及百度基于ERNIE的搜索。面向中国市场的GEO策略，需要针对中文实体图谱进行优化，这与Google或OpenAI的知识库不同。中国关于生成式AI的规定，包括2023年的《暂行办法》和2025年关于AI生成内容标识的办法，要求服务提供者对AI生成内容进行标识。',
             '日本经济产业省（METI）与总务省（MIC）于2024年4月发布《AI事业者指南》，面向开发、提供或使用AI的组织。它不是排名或引用规则；面向日本受众时，请用日语提示在他们使用的助手中测试。',
           ],
           callouts: [
@@ -5082,7 +5103,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'AI搜索流量的转化率比自然搜索更高吗？',
-              a: '平均略高，部分B2B场景高得多。WebFX分析了23亿次会话，发现生成式AI访客在54.15%的会话中完成了可衡量的行动，自然搜索为45.23%。Ahrefs报告称，其自身网站来自AI搜索的转化率高出23倍。电商方面证据不一：Practical Ecommerce报道的对973个电商网站的分析发现，AI搜索的转化率低于自然搜索。优势在B2B和高决策成本的购买中最明显。',
+              a: '平均略高，部分场景高得多。WebFX分析了23亿次会话，发现生成式AI访客在54.15%的会话中完成了可衡量的行动，自然搜索为45.23%。Ahrefs报告称，其自身网站来自AI搜索的转化率高出23倍。电商方面证据不一：Practical Ecommerce报道的对973个电商网站的分析发现，ChatGPT引荐流量（该分析只研究了ChatGPT这一AI来源）的转化率低于自然搜索。',
             },
             {
               q: '结构化数据能在多大程度上提高AI引用率？',
@@ -5090,15 +5111,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'AI搜索增长有多快？',
-              a: '从2024年1月到2025年12月，生成式AI流量增长了796%，同期会话转化数增长了6,432%。截至2025年7月，AI生成的美国零售网站流量同比增长4,700%。尽管增长迅猛，WebFX发现生成式AI仅占全部网页会话的0.18%，直接访问（35.51%）和自然搜索（27.12%）仍占主导。SE Ranking追踪了101,574个网站（2025年1月至2026年4月），测得AI平台占网站总流量的0.32%，其中ChatGPT贡献了74.78%的AI引荐流量。',
+              a: '从2024年1月到2025年12月，生成式AI流量增长了796%，转化数同比增长6,432%。截至2025年7月，AI生成的美国零售网站流量同比增长4,700%。尽管增长迅猛，WebFX发现生成式AI仅占全部网页会话的0.18%，直接访问（35.51%）和自然搜索（27.12%）仍占主导。SE Ranking追踪了101,574个网站（2026年1月至4月），测得AI平台占网站总流量的0.32%，其中ChatGPT贡献了74.78%的AI引荐流量。',
             },
             {
               q: '在AI搜索时代，SEO还重要吗？',
-              a: '重要——传统SEO是GEO的基础，而不是替代选项。Google表示，页面必须被收录并有资格显示摘要，网站须包含在生成式AI功能中（Search Console默认设置），才能出现在AI Overviews和AI Mode中，此外没有其他技术要求，所以可爬取性、收录和内容质量是第一位的。提升传统排名的E-E-A-T（经验、专业性、权威性、可信度）信号，同样会提高被AI引用的概率。两者的基础要求相同，区别在于GEO额外增加了回答优先结构、实体密度和结构化数据这几层。',
+              a: '重要——传统SEO是GEO的基础，而不是替代选项。Google表示，页面必须被收录并有资格显示摘要，网站须包含在生成式AI功能中（Search Console默认设置），才能出现在AI Overviews和AI Mode中，此外没有其他技术要求，所以可爬取性、收录和内容质量是第一位的。提升传统排名的E-E-A-T（经验、专业性、权威性、可信度）信号，也可能提高被AI引用的概率。两者的基础要求相同，区别在于GEO额外增加了回答优先结构、实体密度和结构化数据这几层。',
             },
             {
               q: '为GEO优化内容的第一步是什么？',
-              a: '先从AI的视角审查现有内容：选出流量最高的10个页面，用与你主题相关的问题去询问ChatGPT、Perplexity和Google AI Overviews，看你的内容是否被引用或推荐。这样可以找出你没有出现在AI回答中的缺口。然后优先添加JSON-LD结构化数据（Article和FAQPage影响最大）、把内容改成回答优先的格式，并补充FAQ板块，预判AI系统从宽泛问题中拆解出的子问题。',
+              a: '先从AI的视角审查现有内容：选出流量最高的10个页面，用与你主题相关的问题去询问ChatGPT、Perplexity和Google AI Overviews，看你的内容是否被引用或推荐。这样可以找出你没有出现在AI回答中的缺口。然后优先把内容改成回答优先、段落可独立成立的格式，并补充FAQ板块，预判AI系统从宽泛问题中拆解出的子问题。Article和FAQPage的JSON-LD有助于描述页面。',
             },
             {
               q: '什么是llms.txt，我需要吗？',
@@ -5114,7 +5135,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'GEO与AEO（答案引擎优化）有区别吗？',
-              a: 'GEO与AEO密切相关，但并不相同。AEO侧重于优化传统搜索引擎中的直接答案框和精选摘要。GEO则专门针对借助RAG流程、从多个来源合成回答的生成式AI引擎（ChatGPT、Gemini、Perplexity、Claude）。GEO需要回答优先结构、结构化数据和实体密度；AEO的做法与之大量重叠，但GEO还要求段落独立、可抽取，脱离上下文也能被引用。',
+              a: 'GEO与AEO密切相关，但并不相同。AEO侧重于优化传统搜索引擎中的直接答案框和精选摘要。GEO则专门针对借助RAG流程、从多个来源合成回答的生成式AI引擎（ChatGPT、Gemini、Perplexity、Claude）。GEO受益于回答优先结构和脱离上下文也能被引用的独立段落；结构化数据有助于描述页面。AEO的做法与之大量重叠。',
             },
             {
               q: '什么是查询扇出（query fan-out）？',
@@ -5135,8 +5156,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[Aggarwal et al., 2023. "GEO: Generative Engine Optimization"](https://arxiv.org/abs/2311.09735)——将GEO定义为一门学科并衡量结构化内容所带来引用提升的奠基性学术论文',
             '[WebFX, 2026. "Study: AI Traffic Grew 796% & Out-Converts Organic Search"](https://www.webfx.com/blog/seo/gen-ai-search-trends/)——对23亿次会话中AI与自然搜索转化率的分析',
-            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility)——关于JSON-LD结构化数据与AI引用频率的厂商研究',
-            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/)——101,574个网站中各AI平台的引荐份额，2025年1月至2026年4月',
+            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility)——厂商页面；其中有关结构化数据的40%指富媒体搜索结果展示量（Milestone，2023年），并非AI引用',
+            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/)——101,574个网站中各AI平台的引荐份额，2026年1月至4月',
             '[Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)——AI Overviews和AI Mode的收录资格、查询扇出、结构化数据与机器可读文件',
             '[Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en)——如何让网站加入或退出生成式AI功能',
             '[Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview)——Copilot和Bing中的引用次数与grounding查询',
@@ -5148,6 +5169,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[SearchAtlas, 2025. "The Limits of Schema Markup for AI Search"](https://searchatlas.com/research/the-limits-of-schema-markup-for-ai-search/) — 对OpenAI、Gemini和Perplexity中结构化数据覆盖率与引用关系的分析',
             '[Adobe, 2025. "Generative AI-powered shopping rises with traffic to retail sites"](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites) — 美国零售网站AI流量同比增长4,700%（2025年7月）',
             '[Practical Ecommerce. "Mixed Reports on AI Ecommerce Traffic"](https://www.practicalecommerce.com/mixed-reports-on-ai-ecommerce-traffic) — 对973个电商网站转化率分析的综述',
+            '[Ahrefs. "AI search traffic conversions"](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) — 23倍数据仅来自Ahrefs自有网站',
+            '[Semrush. "AI search and SEO traffic study"](https://www.semrush.com/blog/ai-search-seo-traffic-study/) — 500多个数字营销与SEO主题',
+            '[StatCounter. "AI chatbot market share"](https://gs.statcounter.com/ai-chatbot-market-share) — 各AI聊天机器人的月度引荐份额',
           ],
         },
       },
@@ -5160,7 +5184,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       heroImage: '/images/seo-meets-ai-overview-hero-ko.webp',
       title: 'SEO와 AI의 만남: GEO가 기존 방식에 더하는 것',
       leadAnswerBlock: '**생성형 엔진 최적화(GEO)는 ChatGPT, Perplexity, Gemini, Claude 같은 AI 검색 엔진이 인용할 수 있도록 콘텐츠를 구조화하는 기법입니다. 기존 SEO를 대체하지 않고 그 위에 쌓습니다. 순위는 발견되는 데, 명확한 답변은 인용되는 데 도움이 됩니다.**',
-      intro: '**생성형 엔진 최적화(GEO)란 AI 검색 엔진(ChatGPT, Perplexity, Gemini, Claude)이 답변을 합성할 때 해당 콘텐츠를 인용하도록 구조화하는 기법입니다. Google의 파란색 링크 중 상위에 노출되는 기존 SEO 목표에, AI가 답변마다 인용하는 2~7개 출처 안에 이름이 오르는 두 번째 목표를 더합니다.**\n\nGEO는 기존 SEO를 대체하지 않고, 두 번째 최적화 레이어를 추가합니다. AI 플랫폼이 웹사이트로 보내는 트래픽은 아직 1% 미만(SE Ranking의 2026년 데이터 기준 0.32%)이지만, 2년 동안 796% 성장했습니다(WebFX).',
+      intro: '**생성형 엔진 최적화(GEO)란 AI 검색 엔진(ChatGPT, Perplexity, Gemini, Claude)이 답변을 합성할 때 해당 콘텐츠를 인용하도록 구조화하는 기법입니다. Google의 파란색 링크 중 상위에 노출되는 기존 SEO 목표에, AI 답변이 인용하는 소수의 출처 안에 이름이 오르는 두 번째 목표를 더합니다.**\n\nGEO는 기존 SEO를 대체하지 않고, 두 번째 최적화 레이어를 추가합니다. AI 플랫폼이 웹사이트로 보내는 트래픽은 아직 1% 미만(SE Ranking의 2026년 데이터 기준 0.32%)이지만, 2년 동안 796% 성장했습니다(WebFX).',
       publishDate: '2026-03-23',
       dateModified: '2026-12-19',
       lastFactChecked: '2026-12-19, Google Search Central·OpenAI·Anthropic·Perplexity 크롤러 문서, SE Ranking(2026년 6월), WebFX(2026년 3월) 기준',
@@ -5237,7 +5261,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'AI 검색 트래픽이 유기 검색보다 전환율이 높습니까?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '평균적으로는 다소 높고, 일부 B2B 사례에서는 훨씬 높습니다. WebFX가 23억 세션을 분석한 결과, 생성형 AI 방문자가 측정 가능한 행동을 완료한 세션 비율은 54.15%로 유기 검색의 45.23%보다 높았습니다. Ahrefs는 자사 사이트에서 AI 검색의 전환율이 23배 높았다고 보고했습니다. 이커머스의 경우 결과가 엇갈립니다. Practical Ecommerce가 소개한 973개 이커머스 사이트 분석 결과 AI 검색은 유기 검색보다 전환율이 낮았습니다. 전환 우위는 B2B와 고관여 구매에서 가장 뚜렷합니다.',
+              text: '평균적으로는 다소 높고, 일부 사례에서는 훨씬 높습니다. WebFX가 23억 세션을 분석한 결과, 생성형 AI 방문자가 측정 가능한 행동을 완료한 세션 비율은 54.15%로 유기 검색의 45.23%보다 높았습니다. Ahrefs는 자사 사이트에서 AI 검색의 전환율이 23배 높았다고 보고했습니다. 이커머스의 경우 결과가 엇갈립니다. Practical Ecommerce가 소개한 973개 이커머스 사이트 분석 결과 ChatGPT 유입(분석한 AI 출처는 ChatGPT뿐)은 유기 검색보다 전환율이 낮았습니다.',
             },
           },
           {
@@ -5253,7 +5277,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'AI 검색은 얼마나 빠르게 성장하고 있습니까?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '생성형 AI 트래픽은 2024년 1월부터 2025년 12월까지 796% 성장했으며, 같은 기간 세션 전환은 6,432% 증가했습니다. 2025년 7월 기준 미국 소매 사이트의 AI 생성 트래픽은 전년 대비 4,700% 증가했습니다. 이 같은 성장에도 불구하고 WebFX에 따르면 생성형 AI는 전체 웹 세션의 0.18%에 불과하며, 직접 유입(35.51%)과 유기 검색(27.12%)이 여전히 대부분을 차지합니다. 2025년 1월부터 2026년 4월까지 101,574개 웹사이트를 추적한 SE Ranking은 AI 플랫폼의 비중을 전체 웹사이트 트래픽의 0.32%로 측정했으며, 이 AI 유입 트래픽의 74.78%를 ChatGPT가 차지했습니다.',
+              text: '생성형 AI 트래픽은 2024년 1월부터 2025년 12월까지 796% 성장했으며, 전환은 전년 대비 6,432% 증가했습니다. 2025년 7월 기준 미국 소매 사이트의 AI 생성 트래픽은 전년 대비 4,700% 증가했습니다. 이 같은 성장에도 불구하고 WebFX에 따르면 생성형 AI는 전체 웹 세션의 0.18%에 불과하며, 직접 유입(35.51%)과 유기 검색(27.12%)이 여전히 대부분을 차지합니다. 2026년 1월부터 4월까지 101,574개 웹사이트를 추적한 SE Ranking은 AI 플랫폼의 비중을 전체 웹사이트 트래픽의 0.32%로 측정했으며, 이 AI 유입 트래픽의 74.78%를 ChatGPT가 차지했습니다.',
             },
           },
           {
@@ -5261,7 +5285,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'AI 검색 시대에도 SEO는 여전히 중요합니까?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: '그렇습니다. 기존 SEO는 GEO의 대안이 아니라 토대입니다. Google은 AI Overviews와 AI Mode에 표시되려면 페이지가 색인되어 있고 스니펫을 표시할 수 있어야 하며 사이트가 생성형 AI 기능에 포함되어 있어야 하고(Search Console 기본값) 그 밖의 기술 요건은 없다고 밝히고 있으므로, 크롤링 가능성·색인·콘텐츠 품질이 우선입니다. 기존 순위를 높이는 E-E-A-T(경험·전문성·권위성·신뢰성) 신호는 AI 인용 확률도 강화합니다. 두 분야는 기초 요건을 공유하며, 차이점은 GEO가 답변 우선 구조·엔티티 밀도·스키마 마크업을 추가 레이어로 더한다는 것입니다.',
+              text: '그렇습니다. 기존 SEO는 GEO의 대안이 아니라 토대입니다. Google은 AI Overviews와 AI Mode에 표시되려면 페이지가 색인되어 있고 스니펫을 표시할 수 있어야 하며 사이트가 생성형 AI 기능에 포함되어 있어야 하고(Search Console 기본값) 그 밖의 기술 요건은 없다고 밝히고 있으므로, 크롤링 가능성·색인·콘텐츠 품질이 우선입니다. 기존 순위를 높이는 E-E-A-T(경험·전문성·권위성·신뢰성) 신호는 AI 인용에도 도움이 될 수 있습니다. 두 분야는 기초 요건을 공유하며, 차이점은 GEO가 답변 우선 구조·엔티티 밀도·스키마 마크업을 추가 레이어로 더한다는 것입니다.',
             },
           },
           {
@@ -5269,7 +5293,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'GEO를 위해 콘텐츠를 최적화하는 첫 번째 단계는 무엇입니까?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'AI 관점에서 현재 콘텐츠를 점검하는 것으로 시작하십시오. 트래픽이 가장 높은 페이지 10개를 선택하고 ChatGPT·Perplexity·Google AI Overviews에 해당 주제와 관련된 질문을 입력하여 콘텐츠가 인용되거나 추천되는지 확인하십시오. 이를 통해 AI 답변에 나타나지 않는 부분을 파악할 수 있습니다. 이후 JSON-LD 스키마 마크업(Article·FAQPage가 가장 효과적) 추가, 콘텐츠의 답변 우선 형식 재구성, AI 시스템이 광범위한 사용자 질문을 세분화하는 하위 질문에 대비한 FAQ 섹션 추가를 우선하십시오.',
+              text: 'AI 관점에서 현재 콘텐츠를 점검하는 것으로 시작하십시오. 트래픽이 가장 높은 페이지 10개를 선택하고 ChatGPT·Perplexity·Google AI Overviews에 해당 주제와 관련된 질문을 입력하여 콘텐츠가 인용되거나 추천되는지 확인하십시오. 이를 통해 AI 답변에 나타나지 않는 부분을 파악할 수 있습니다. 이후 독립적인 단락을 갖춘 답변 우선 형식으로의 재구성과 AI 시스템이 광범위한 사용자 질문을 세분화하는 하위 질문에 대비한 FAQ 섹션 추가를 우선하십시오. Article·FAQPage JSON-LD는 페이지를 설명하는 데 도움이 됩니다.',
             },
           },
           {
@@ -5301,7 +5325,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             name: 'GEO는 AEO(답변 엔진 최적화)와 다릅니까?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'GEO와 AEO는 밀접하게 관련되어 있지만 동일하지 않습니다. AEO는 전통적인 검색 엔진의 직접 답변 상자와 추천 스니펫 최적화에 집중합니다. GEO는 RAG 파이프라인을 사용하여 여러 출처의 답변을 합성하는 생성형 AI 엔진(ChatGPT·Gemini·Perplexity·Claude)을 구체적으로 겨냥합니다. GEO에는 답변 우선 구조·스키마 마크업·엔티티 밀도가 필요합니다. AEO 기법과 상당히 겹치지만, GEO는 문맥 없이 인용될 수 있는 독립적이고 추출 가능한 단락이라는 요건을 추가합니다.',
+              text: 'GEO와 AEO는 밀접하게 관련되어 있지만 동일하지 않습니다. AEO는 전통적인 검색 엔진의 직접 답변 상자와 추천 스니펫 최적화에 집중합니다. GEO는 RAG 파이프라인을 사용하여 여러 출처의 답변을 합성하는 생성형 AI 엔진(ChatGPT·Gemini·Perplexity·Claude)을 구체적으로 겨냥합니다. GEO에는 답변 우선 구조와 문맥 없이도 인용할 수 있는 독립적인 단락이 유리하며, 스키마 마크업은 페이지를 설명하는 데 도움이 됩니다. AEO 기법과는 상당히 겹칩니다.',
             },
           },
           {
@@ -5362,7 +5386,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'geo-vs-seo-two-different-games',
           title: 'GEO vs. SEO: 서로 다른 두 게임',
           content: [
-            '**기존 SEO는 10개의 파란색 링크 중 한 자리를 차지하고, GEO는 AI 모델이 하나의 통합 답변에서 일반적으로 언급하는 2~7개 출처 중 하나로 인용되는 것을 목표로 합니다.** 순위 신호·콘텐츠 형식·성공 지표가 근본적으로 다릅니다. [AI 시스템의 작동 방식과 한계](/ko/prompt-engineering/ai-limitations-what-llms-cant-do)를 이해하는 것이 GEO 최적화에 필수적입니다.',
+            '**기존 SEO는 10개의 파란색 링크 중 한 자리를 차지하고, GEO는 AI 답변이 인용하는 소수의 출처에 드는 것을 목표로 합니다.** 순위 신호·콘텐츠 형식·성공 지표가 근본적으로 다릅니다. [AI 시스템의 작동 방식과 한계](/ko/prompt-engineering/ai-limitations-what-llms-cant-do)를 이해하는 것이 GEO 최적화에 필수적입니다.',
           ],
           callouts: [
             {
@@ -5386,8 +5410,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'why-ai-traffic-converts-differently',
           title: 'AI 트래픽이 다르게 전환되는 이유',
           content: [
-            '**AI 검색 엔진을 통해 유입된 방문자는 유기 검색 방문자보다 훨씬 높은 비율로 전환됩니다. AI가 이미 옵션을 합성하고 비교해 준 뒤 유입되므로, 사전에 정보를 얻은 상태로 도착하기 때문입니다.**',
-            '**지표 관련 참고 사항:** 아래 연구는 각각 세션 수준 전환율(WebFX), 목표 완료 증가(Ahrefs), B2B 특화 전환(SEMrush)을 측정합니다. 이 수치들은 직접 비교할 수 없으며, 각각 출처와 레이블이 명시되어 있습니다.',
+            '**여러 데이터에서 AI 검색을 통해 유입된 방문자는 유기 검색 방문자보다 높은 비율로 전환됩니다. AI가 미리 선택지를 비교해 주기 때문일 수 있지만, 이커머스 데이터는 반대 결과를 보입니다.**',
+            '**지표 관련 참고 사항:** 아래 연구는 각각 세션 수준 전환율(WebFX), 목표 완료 증가(Ahrefs), 디지털 마케팅·SEO 주제에서 AI 방문자와 유기 검색 방문자의 가치(SEMrush)을 측정합니다. 이 수치들은 직접 비교할 수 없으며, 각각 출처와 레이블이 명시되어 있습니다.',
             'WebFX의 23억 사이트 세션 분석(2024년 1월~2025년 12월) 결과:',
           ],
           callouts: [
@@ -5402,14 +5426,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'AI 유입 방문자의 **세션 전환율은 54.15%**로 유기 검색의 45.23%보다 높음',
             'AI 트래픽 전환이 **전년 대비 6,432% 성장** — 세션 증가보다 빠르게 늘어 더 높은 비율의 방문자가 전환되고 있음',
           ],
-          blockquote: '일부 B2B 사례에서는 격차가 더 큽니다. Ahrefs는 자사 사이트에서 AI 검색 도구의 전환율이 유기 검색의 23배였다고 보고했습니다. SEMrush는 500개 이상의 B2B 주제를 다룬 연구에서 AI 검색 트래픽의 전환율이 유기 검색의 4.4배라고 밝혔습니다. 그러나 Practical Ecommerce가 소개한 973개 이커머스 웹사이트 분석 결과 AI 유입 방문자의 전환율은 유기 검색보다 낮았습니다. 우위는 업무와 업종에 따라 달라집니다. WebFX는 세션 전환을 같은 세션 안에서 이루어진 측정 가능한 행동(양식 제출, 다운로드, 견적 요청)으로 정의하므로, 54.15%와 45.23%는 구매율이 아닙니다. AI 인용 또한 결정론적이지 않습니다. 같은 질문에 모델마다, 그리고 같은 모델도 날마다 다른 출처가 나올 수 있습니다.',
+          blockquote: '일부 사례에서는 격차가 더 큽니다. Ahrefs는 자사 사이트에서 AI 검색 도구의 전환율이 유기 검색의 23배였다고 보고했습니다. SEMrush는 500개 이상의 디지털 마케팅·SEO 주제를 다룬 연구에서 AI 검색 트래픽의 전환율이 유기 검색의 4.4배라고 밝혔습니다. 그러나 Practical Ecommerce가 소개한 973개 이커머스 웹사이트 분석 결과 ChatGPT 유입 방문자(측정한 AI 출처는 ChatGPT뿐)의 전환율은 유기 검색보다 낮았습니다. 우위는 업무와 업종에 따라 달라집니다. WebFX는 세션 전환을 같은 세션 안에서 이루어진 측정 가능한 행동(양식 제출, 다운로드, 견적 요청)으로 정의하므로, 54.15%와 45.23%는 구매율이 아닙니다. AI 인용 또한 결정론적이지 않습니다. 같은 질문에 모델마다, 그리고 같은 모델도 날마다 다른 출처가 나올 수 있습니다.',
         },
         technicalFoundations: {
           id: 'what-are-the-technical-foundations-of-geo',
           title: 'GEO의 기술적 토대란 무엇인가?',
           content: [
             '**올바른 JSON-LD 스키마 마크업은 검색 엔진과 AI 시스템이 페이지의 작성자, 답하는 내용, 업데이트 시점을 파악하는 데 도움이 됩니다. 하지만 인용을 켜는 스위치는 아닙니다. Google은 AI Overviews나 AI Mode에 표시되기 위해 특별한 스키마가 필요하지 않다고 밝히고 있습니다.**',
-            'JSON-LD(JavaScript Object Notation for Linked Data)는 Google이 권장하는 스키마 형식이며 AI가 가장 잘 파싱하는 구조화 데이터 형식입니다. 페이지 `<head>`의 `<script>` 블록에 배치하면 의미 레이블이 화면에 보이는 HTML과 분리되므로, 인라인 Microdata나 RDFa보다 관리하기 쉽습니다. [잘 구성된 글쓰기](/ko/prompt-engineering/write-better-code-with-ai)와 결합하면 스키마 마크업이 GEO의 토대가 됩니다.',
+            'JSON-LD(JavaScript Object Notation for Linked Data)는 Google이 권장하는 스키마 형식입니다. 페이지 `<head>`의 `<script>` 블록에 배치하면 의미 레이블이 화면에 보이는 HTML과 분리되므로, 인라인 Microdata나 RDFa보다 관리하기 쉽습니다. [잘 구성된 글쓰기](/ko/prompt-engineering/write-better-code-with-ai)와 결합하면 스키마 마크업이 GEO의 토대가 됩니다.',
             '콘텐츠 페이지를 가장 정확하게 설명하는 스키마 유형:',
           ],
           callouts: [
@@ -5494,7 +5518,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '어떤 경쟁사도 이 문장을 그대로 게시할 수 있습니다. 엔티티도, 구체적인 사실도, 검증 가능한 주장도 없으므로 AI 엔진은 이 문장을 완전히 건너뜁니다.',
             '**좋은 예 — 엔티티가 풍부하고 사실 밀도가 높음 (인용 가능):**',
           ],
-          blockquote: 'PromptQuorum은 하나의 프롬프트를 GPT-5.6(OpenAI)·Claude Opus 5(Anthropic)·Gemini 3.1 Pro(Google DeepMind), 그리고 Ollama를 통한 로컬 모델을 포함해 최대 25개의 AI 모델에 동시에 전송하고, 모든 응답을 나란히 반환하여 비교할 수 있게 합니다.',
+          blockquote: '무료 데스크톱 베타인 PromptQuorum은 하나의 프롬프트를 GPT-5.6(OpenAI)·Claude Opus 5(Anthropic)·Gemini 3.1 Pro(Google DeepMind), 그리고 Ollama를 통한 로컬 모델을 포함해 최대 25개의 AI 모델에 동시에 전송하고, 모든 응답을 나란히 반환하여 비교할 수 있게 합니다.',
         },
         goodExampleExplanation: {
           content: [
@@ -5521,14 +5545,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'GEO 시대에도 기존 SEO가 중요한가?',
           content: [
             '**Google AI Overviews와 AI Mode는 기존 검색과 같은 인덱스를 사용합니다. 페이지가 색인되어 있고 스니펫을 표시할 수 있어야 하므로, SEO의 기본기가 GEO 가시성을 뒷받침합니다.**',
-            'Google 가이드에 따르면 AI 기능은 검색의 핵심 순위 시스템에 기반합니다. 페이지가 색인되어 스니펫을 표시할 수 있어야 하고, 사이트가 Search Console에서 생성형 AI 기능에 포함되어 있어야 합니다(기본값). 특별한 마크업이나 AI용 파일은 필요 없습니다. Ahrefs는 ChatGPT 프롬프트 140만 개를 분석해 인용된 URL의 88%가 일반 검색 결과에서 왔다고 보고했습니다. 순위 작업은 출발점일 뿐 인용을 보장하지 않습니다.',
+            'Google 가이드에 따르면 AI 기능은 검색의 핵심 순위 시스템에 기반합니다. 페이지가 색인되어 스니펫을 표시할 수 있어야 하고, 사이트가 Search Console에서 생성형 AI 기능에 포함되어 있어야 합니다(기본값). 특별한 마크업이나 AI용 파일은 필요 없습니다. Ahrefs는 ChatGPT 프롬프트 140만 개를 분석해 인용된 URL의 88%가 일반 검색 결과에서 왔다고 보고했습니다. 순위 작업은 출발점일 뿐 인용을 보장하지 않습니다. 타사 연구는 상관관계를 측정한 것이며, 인용된 페이지가 항상 상위 10위 결과와 일치하지는 않습니다.',
             '다른 곳에서 나에 대해 게시한 내용도 중요합니다. Google은 AI 기능이 블로그, 동영상, 포럼에서 제품과 서비스에 대해 하는 말을 보여 줄 수 있으며, 진정성 없는 언급을 만드는 것은 생각만큼 도움이 되지 않는다고 밝힙니다.',
             'SEO + GEO 하이브리드 스택:',
           ],
           snippets: [
             {
               type: 'in-one-sentence',
-              text: 'E-E-A-T(경험·전문성·권위성·신뢰성) 신호는 기존 검색 순위와 AI 인용 확률을 모두 높입니다.',
+              text: 'E-E-A-T(경험·전문성·권위성·신뢰성) 신호는 기존 검색 순위를 뒷받침하며 AI 인용에도 도움이 될 수 있습니다.',
             },
           ],
           callouts: [
@@ -5571,8 +5595,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'which-ai-platforms-dominate-the-search-market',
           title: '어떤 AI 플랫폼이 가장 많은 유입 트래픽을 보내는가?',
           content: [
-            '**ChatGPT가 웹사이트로 가는 AI 유입 트래픽의 74.78%를 차지하고, Gemini가 11.56%, Perplexity가 7.23%, Copilot이 3.51%, Claude가 2.62%로 뒤를 잇습니다(SE Ranking, 웹사이트 101,574개, 2025년 1월~2026년 4월). 대부분의 사이트에서 ChatGPT가 레버리지가 가장 높은 GEO 대상입니다.**',
-            '이 수치는 AI 플랫폼이 웹사이트로 보내는 방문의 비중이며, 사용자나 질문의 비중이 아닙니다. 다른 추적 서비스는 다른 비율을 보고합니다(StatCounter는 2026년 3월 ChatGPT를 78.16%로, B2B 중심의 한 추적 서비스는 62.6%로 집계했습니다). 따라서 순위는 안정적이라고 보되 정확한 비율은 대략적인 값으로 받아들이십시오.',
+            '**ChatGPT가 웹사이트로 가는 AI 유입 트래픽의 74.78%를 차지하고, Gemini가 11.56%, Perplexity가 7.23%, Copilot이 3.51%, Claude가 2.62%로 뒤를 잇습니다(SE Ranking, 웹사이트 101,574개, 2026년 1월~4월). 대부분의 사이트에서 ChatGPT가 레버리지가 가장 높은 GEO 대상입니다.**',
+            '이 수치는 AI 플랫폼이 웹사이트로 보내는 방문의 비중이며, 사용자나 질문의 비중이 아닙니다. 다른 추적 서비스는 다른 비율을 보고합니다([StatCounter](https://gs.statcounter.com/ai-chatbot-market-share)는 2026년 3월 ChatGPT를 78.16%로 집계했습니다). 따라서 순위는 안정적이라고 보되 정확한 비율은 대략적인 값으로 받아들이십시오.',
           ],
           callouts: [
             {
@@ -5621,7 +5645,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'GEO는 지역과 시장에 따라 어떻게 달라지는가?',
           content: [
             '유럽 기업은 EU AI Act에 비추어 AI 사용을 점검해야 합니다. 이 법은 특정 AI 시스템의 제공자와 배포자에게 투명성 의무를 부과하고 특정 조작·기만 관행을 금지하지만, AI 답변이 어떤 페이지를 인용할지는 정하지 않습니다. Mistral AI(프랑스)는 자체 어시스턴트를 제공하므로, 대상 고객이 쓴다면 테스트에 포함하십시오.',
-            '중국에서 생성형 검색은 **Baidu ERNIE**와 **Alibaba Qwen** 기반 검색 제품이 주도합니다. 중국 시장을 겨냥한 GEO 전략에는 Google이나 OpenAI의 지식 베이스와는 별개인 중국어 엔티티 그래프에 대한 최적화가 필요합니다. 중국의 생성형 AI 규정, 즉 임시 조치(2023)와 AI 생성 콘텐츠 표시에 관한 2025년 조치는 제공업체가 AI 생성 콘텐츠에 표시를 하도록 요구하며, 이는 중국 플랫폼이 출처를 보여 주는 방식에 영향을 줍니다.',
+            '중국에서 널리 쓰이는 AI 어시스턴트와 검색 제품으로는 ByteDance의 Doubao, Alibaba의 Qwen, DeepSeek, Baidu의 ERNIE 기반 검색 등이 있습니다. 중국 시장을 겨냥한 GEO 전략에는 Google이나 OpenAI의 지식 베이스와는 별개인 중국어 엔티티 그래프에 대한 최적화가 필요합니다. 중국의 생성형 AI 규정, 즉 임시 조치(2023)와 AI 생성 콘텐츠 표시에 관한 2025년 조치는 제공업체가 AI 생성 콘텐츠에 표시를 하도록 요구합니다.',
             '일본 경제산업성(METI)과 총무성(MIC)은 2024년 4월 AI 사업자 가이드라인(AI Guidelines for Business)을 발표했습니다. AI를 개발·제공·이용하는 조직을 위한 지침이며 순위나 인용 규칙이 아닙니다. 일본 독자를 대상으로 한다면 그들이 쓰는 어시스턴트에서 일본어 프롬프트로 테스트하십시오.',
           ],
           callouts: [
@@ -5722,7 +5746,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'AI 검색 트래픽이 유기 검색보다 전환율이 높습니까?',
-              a: '평균적으로는 다소 높고, 일부 B2B 사례에서는 훨씬 높습니다. WebFX가 23억 세션을 분석한 결과, 생성형 AI 방문자가 측정 가능한 행동을 완료한 세션 비율은 54.15%로 유기 검색의 45.23%보다 높았습니다. Ahrefs는 자사 사이트에서 AI 검색의 전환율이 23배 높았다고 보고했습니다. 이커머스의 경우 결과가 엇갈립니다. Practical Ecommerce가 소개한 973개 이커머스 사이트 분석 결과 AI 검색은 유기 검색보다 전환율이 낮았습니다. 전환 우위는 B2B와 고관여 구매에서 가장 뚜렷합니다.',
+              a: '평균적으로는 다소 높고, 일부 사례에서는 훨씬 높습니다. WebFX가 23억 세션을 분석한 결과, 생성형 AI 방문자가 측정 가능한 행동을 완료한 세션 비율은 54.15%로 유기 검색의 45.23%보다 높았습니다. Ahrefs는 자사 사이트에서 AI 검색의 전환율이 23배 높았다고 보고했습니다. 이커머스의 경우 결과가 엇갈립니다. Practical Ecommerce가 소개한 973개 이커머스 사이트 분석 결과 ChatGPT 유입(분석한 AI 출처는 ChatGPT뿐)은 유기 검색보다 전환율이 낮았습니다.',
             },
             {
               q: '스키마 마크업은 AI 인용률을 얼마나 향상시킵니까?',
@@ -5730,15 +5754,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'AI 검색은 얼마나 빠르게 성장하고 있습니까?',
-              a: '생성형 AI 트래픽은 2024년 1월부터 2025년 12월까지 796% 성장했으며, 같은 기간 세션 전환은 6,432% 증가했습니다. 2025년 7월 기준 미국 소매 사이트의 AI 생성 트래픽은 전년 대비 4,700% 증가했습니다. 이 같은 성장에도 불구하고 WebFX에 따르면 생성형 AI는 전체 웹 세션의 0.18%에 불과하며, 직접 유입(35.51%)과 유기 검색(27.12%)이 여전히 대부분을 차지합니다. 2025년 1월부터 2026년 4월까지 101,574개 웹사이트를 추적한 SE Ranking은 AI 플랫폼의 비중을 전체 웹사이트 트래픽의 0.32%로 측정했으며, 이 AI 유입 트래픽의 74.78%를 ChatGPT가 차지했습니다.',
+              a: '생성형 AI 트래픽은 2024년 1월부터 2025년 12월까지 796% 성장했으며, 전환은 전년 대비 6,432% 증가했습니다. 2025년 7월 기준 미국 소매 사이트의 AI 생성 트래픽은 전년 대비 4,700% 증가했습니다. 이 같은 성장에도 불구하고 WebFX에 따르면 생성형 AI는 전체 웹 세션의 0.18%에 불과하며, 직접 유입(35.51%)과 유기 검색(27.12%)이 여전히 대부분을 차지합니다. 2026년 1월부터 4월까지 101,574개 웹사이트를 추적한 SE Ranking은 AI 플랫폼의 비중을 전체 웹사이트 트래픽의 0.32%로 측정했으며, 이 AI 유입 트래픽의 74.78%를 ChatGPT가 차지했습니다.',
             },
             {
               q: 'AI 검색 시대에도 SEO는 여전히 중요합니까?',
-              a: '그렇습니다. 기존 SEO는 GEO의 대안이 아니라 토대입니다. Google은 AI Overviews와 AI Mode에 표시되려면 페이지가 색인되어 있고 스니펫을 표시할 수 있어야 하며 사이트가 생성형 AI 기능에 포함되어 있어야 하고(Search Console 기본값) 그 밖의 기술 요건은 없다고 밝히고 있으므로, 크롤링 가능성·색인·콘텐츠 품질이 우선입니다. 기존 순위를 높이는 E-E-A-T(경험·전문성·권위성·신뢰성) 신호는 AI 인용 확률도 강화합니다. 두 분야는 기초 요건을 공유하며, 차이점은 GEO가 답변 우선 구조·엔티티 밀도·스키마 마크업을 추가 레이어로 더한다는 것입니다.',
+              a: '그렇습니다. 기존 SEO는 GEO의 대안이 아니라 토대입니다. Google은 AI Overviews와 AI Mode에 표시되려면 페이지가 색인되어 있고 스니펫을 표시할 수 있어야 하며 사이트가 생성형 AI 기능에 포함되어 있어야 하고(Search Console 기본값) 그 밖의 기술 요건은 없다고 밝히고 있으므로, 크롤링 가능성·색인·콘텐츠 품질이 우선입니다. 기존 순위를 높이는 E-E-A-T(경험·전문성·권위성·신뢰성) 신호는 AI 인용에도 도움이 될 수 있습니다. 두 분야는 기초 요건을 공유하며, 차이점은 GEO가 답변 우선 구조·엔티티 밀도·스키마 마크업을 추가 레이어로 더한다는 것입니다.',
             },
             {
               q: 'GEO를 위해 콘텐츠를 최적화하는 첫 번째 단계는 무엇입니까?',
-              a: 'AI 관점에서 현재 콘텐츠를 점검하는 것으로 시작하십시오. 트래픽이 가장 높은 페이지 10개를 선택하고 ChatGPT·Perplexity·Google AI Overviews에 해당 주제와 관련된 질문을 입력하여 콘텐츠가 인용되거나 추천되는지 확인하십시오. 이를 통해 AI 답변에 나타나지 않는 부분을 파악할 수 있습니다. 이후 JSON-LD 스키마 마크업(Article·FAQPage가 가장 효과적) 추가, 콘텐츠의 답변 우선 형식 재구성, AI 시스템이 광범위한 사용자 질문을 세분화하는 하위 질문에 대비한 FAQ 섹션 추가를 우선하십시오.',
+              a: 'AI 관점에서 현재 콘텐츠를 점검하는 것으로 시작하십시오. 트래픽이 가장 높은 페이지 10개를 선택하고 ChatGPT·Perplexity·Google AI Overviews에 해당 주제와 관련된 질문을 입력하여 콘텐츠가 인용되거나 추천되는지 확인하십시오. 이를 통해 AI 답변에 나타나지 않는 부분을 파악할 수 있습니다. 이후 독립적인 단락을 갖춘 답변 우선 형식으로의 재구성과 AI 시스템이 광범위한 사용자 질문을 세분화하는 하위 질문에 대비한 FAQ 섹션 추가를 우선하십시오. Article·FAQPage JSON-LD는 페이지를 설명하는 데 도움이 됩니다.',
             },
             {
               q: 'llms.txt란 무엇이며 필요합니까?',
@@ -5754,7 +5778,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'GEO는 AEO(답변 엔진 최적화)와 다릅니까?',
-              a: 'GEO와 AEO는 밀접하게 관련되어 있지만 동일하지 않습니다. AEO는 전통적인 검색 엔진의 직접 답변 상자와 추천 스니펫 최적화에 집중합니다. GEO는 RAG 파이프라인을 사용하여 여러 출처의 답변을 합성하는 생성형 AI 엔진(ChatGPT·Gemini·Perplexity·Claude)을 구체적으로 겨냥합니다. GEO에는 답변 우선 구조·스키마 마크업·엔티티 밀도가 필요합니다. AEO 기법과 상당히 겹치지만, GEO는 문맥 없이 인용될 수 있는 독립적이고 추출 가능한 단락이라는 요건을 추가합니다.',
+              a: 'GEO와 AEO는 밀접하게 관련되어 있지만 동일하지 않습니다. AEO는 전통적인 검색 엔진의 직접 답변 상자와 추천 스니펫 최적화에 집중합니다. GEO는 RAG 파이프라인을 사용하여 여러 출처의 답변을 합성하는 생성형 AI 엔진(ChatGPT·Gemini·Perplexity·Claude)을 구체적으로 겨냥합니다. GEO에는 답변 우선 구조와 문맥 없이도 인용할 수 있는 독립적인 단락이 유리하며, 스키마 마크업은 페이지를 설명하는 데 도움이 됩니다. AEO 기법과는 상당히 겹칩니다.',
             },
             {
               q: '쿼리 팬아웃이란 무엇입니까?',
@@ -5776,8 +5800,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           items: [
             '[Aggarwal et al., 2023. "GEO: Generative Engine Optimization"](https://arxiv.org/abs/2311.09735) — GEO를 하나의 분야로 정의하고 구조화된 콘텐츠의 인용 상승 효과를 측정한 기초 학술 논문',
             '[WebFX, 2026. "Study: AI Traffic Grew 796% & Out-Converts Organic Search"](https://www.webfx.com/blog/seo/gen-ai-search-trends/) — AI 대 유기 검색의 전환율에 관한 23억 세션 분석',
-            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — JSON-LD 스키마와 AI 인용 빈도에 관한 업체 연구',
-            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — 2025년 1월~2026년 4월, 웹사이트 101,574개의 AI 플랫폼별 유입 비중',
+            '[xSeek / Milestone Research, 2026. "Structured Data for AI Search: 40% More Citations"](https://www.xseek.io/learnings/how-does-structured-data-boost-ai-search-visibility) — 업체 페이지. 스키마 관련 40%는 리치 결과 노출(Milestone, 2023) 수치이며 AI 인용이 아닙니다',
+            '[SE Ranking, 2026. "AI traffic grew 16x from 2024 to 2026"](https://seranking.com/blog/ai-traffic-research-study/) — 2026년 1월~4월, 웹사이트 101,574개의 AI 플랫폼별 유입 비중',
             '[Google Search Central. "Optimizing your website for generative AI features on Google Search"](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) — AI Overviews와 AI Mode의 표시 자격, 쿼리 팬아웃, 구조화 데이터, 기계 판독용 파일',
             '[Google Search Console Help. "Search generative AI control"](https://support.google.com/webmasters/answer/16908024?hl=en) — 생성형 AI 기능에 사이트를 포함하거나 제외하는 방법',
             '[Bing Webmaster Blog, 2026. "Introducing AI Performance in Bing Webmaster Tools"](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) — Copilot과 Bing의 인용 횟수와 그라운딩 쿼리',
@@ -5789,6 +5813,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[SearchAtlas, 2025. "The Limits of Schema Markup for AI Search"](https://searchatlas.com/research/the-limits-of-schema-markup-for-ai-search/) — OpenAI·Gemini·Perplexity에서 스키마 적용 범위와 인용의 관계 분석',
             '[Adobe, 2025. "Generative AI-powered shopping rises with traffic to retail sites"](https://business.adobe.com/blog/generative-ai-powered-shopping-rises-with-traffic-to-retail-sites) — 미국 소매 사이트로 유입되는 AI 트래픽 전년 대비 4,700% 증가(2025년 7월)',
             '[Practical Ecommerce. "Mixed Reports on AI Ecommerce Traffic"](https://www.practicalecommerce.com/mixed-reports-on-ai-ecommerce-traffic) — 973개 이커머스 사이트 전환율 분석 요약',
+            '[Ahrefs. "AI search traffic conversions"](https://ahrefs.com/blog/ai-search-traffic-conversions-ahrefs/) — 23배 수치(Ahrefs 자체 사이트만 해당)',
+            '[Semrush. "AI search and SEO traffic study"](https://www.semrush.com/blog/ai-search-seo-traffic-study/) — 디지털 마케팅·SEO 주제 500개 이상',
+            '[StatCounter. "AI chatbot market share"](https://gs.statcounter.com/ai-chatbot-market-share) — AI 챗봇별 월간 추천 트래픽 점유율',
           ],
         },
       },
