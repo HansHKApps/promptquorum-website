@@ -138,7 +138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Item': 'Operating system', 'What the sources say': 'iOS or iPadOS 26.0 or later per the App Store and the maker\'s site' },
           { 'Item': 'Model download', 'What the sources say': 'About 2.1 GB on iPhone 15 Pro and newer; about 1.2 GB (Orpheus Small, tracks up to 2 minutes) on older iPhones' },
-          { 'Item': 'Scene suggestions', 'What the sources say': 'Need Apple Intelligence on iPhone 15 Pro or newer with iOS 27; on other iPhones Score uses presets and prompts, from iPhone 12 Pro, 13 Pro, 14 or newer' },
+          { 'Item': 'Scene suggestions', 'What the sources say': 'Need Apple Intelligence on iPhone 15 Pro or newer with iOS 27; without it, Score works with presets and prompts but needs an iPhone 12 Pro, 13 Pro, 14 or newer' },
           { 'Item': 'Internet', 'What the sources say': 'Needed once to download the models, not for generating tracks afterwards' },
           { 'Item': 'Live sessions', 'What the sources say': 'Limited to a few minutes because of heat on the phone' },
         ],
@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Punkt': 'Betriebssystem', 'Angaben der Quellen': 'iOS oder iPadOS 26.0 oder neuer laut App Store und Website des Herstellers' },
           { 'Punkt': 'Modell-Download', 'Angaben der Quellen': 'Etwa 2,1 GB ab iPhone 15 Pro; etwa 1,2 GB (Orpheus Small, Tracks bis 2 Minuten) auf älteren iPhones' },
-          { 'Punkt': 'Szenenvorschläge', 'Angaben der Quellen': 'Benötigen Apple Intelligence auf iPhone 15 Pro oder neuer mit iOS 27; auf anderen iPhones arbeitet Score mit Presets und Prompts, ab iPhone 12 Pro, 13 Pro, 14 oder neuer' },
+          { 'Punkt': 'Szenenvorschläge', 'Angaben der Quellen': 'Benötigen Apple Intelligence auf iPhone 15 Pro oder neuer mit iOS 27; ohne sie arbeitet Score mit Presets und Prompts, braucht aber ein iPhone 12 Pro, 13 Pro, 14 oder neuer' },
           { 'Punkt': 'Internet', 'Angaben der Quellen': 'Einmal nötig für den Modell-Download, danach nicht zum Erzeugen von Tracks' },
           { 'Punkt': 'Live-Sitzungen', 'Angaben der Quellen': 'Wegen der Wärmeentwicklung am Telefon auf wenige Minuten begrenzt' },
         ],
@@ -734,7 +734,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'iOS o iPadOS 26.0 o posterior según la App Store y el sitio del creador' },
           { 'Elemento': 'Descarga del modelo', 'Qué dicen las fuentes': 'Unos 2.1 GB en iPhone 15 Pro y posteriores; unos 1.2 GB (Orpheus Small, pistas de hasta 2 minutos) en iPhone más antiguos' },
-          { 'Elemento': 'Sugerencias de escena', 'Qué dicen las fuentes': 'Requieren Apple Intelligence en un iPhone 15 Pro o posterior con iOS 27; en los demás, Score usa presets y prompts, a partir de iPhone 12 Pro, 13 Pro, 14 o posterior' },
+          { 'Elemento': 'Sugerencias de escena', 'Qué dicen las fuentes': 'Requieren Apple Intelligence en un iPhone 15 Pro o posterior con iOS 27; sin ella, Score funciona con presets y prompts, pero requiere un iPhone 12 Pro, 13 Pro, 14 o posterior' },
           { 'Elemento': 'Internet', 'Qué dicen las fuentes': 'Necesario una vez para descargar los modelos, no para generar pistas después' },
           { 'Elemento': 'Sesiones Live', 'Qué dicen las fuentes': 'Limitadas a unos pocos minutos por el calor del teléfono' },
         ],
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Élément': 'Système', 'Ce que disent les sources': 'iOS ou iPadOS 26.0 ou ultérieur selon l’App Store et le site du développeur' },
           { 'Élément': 'Modèles', 'Ce que disent les sources': 'Environ 2.1 GB sur iPhone 15 Pro et plus récents ; environ 1.2 GB (Orpheus Small, morceaux jusqu’à 2 minutes) sur les iPhone plus anciens' },
-          { 'Élément': 'Suggestions de scène', 'Ce que disent les sources': 'Requièrent Apple Intelligence sur iPhone 15 Pro ou plus récent avec iOS 27 ; ailleurs, Score fonctionne avec presets et prompts, à partir de l’iPhone 12 Pro, 13 Pro, 14 ou plus récent' },
+          { 'Élément': 'Suggestions de scène', 'Ce que disent les sources': 'Requièrent Apple Intelligence sur iPhone 15 Pro ou plus récent avec iOS 27 ; sans elle, Score fonctionne avec presets et prompts, mais exige un iPhone 12 Pro, 13 Pro, 14 ou plus récent' },
           { 'Élément': 'Internet', 'Ce que disent les sources': 'Nécessaire une fois pour télécharger les modèles, pas pour générer ensuite' },
           { 'Élément': 'Sessions Live', 'Ce que disent les sources': 'Limitées à quelques minutes à cause de l’échauffement du téléphone' },
         ],
@@ -1298,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '項目': 'OS', '情報源の記載': 'App Storeと開発者サイトによれば、iOSまたはiPadOS 26.0以降' },
           { '項目': 'モデルのダウンロード', '情報源の記載': 'iPhone 15 Pro以降は約2.1 GB。それ以前のiPhoneは約1.2 GB（Orpheus Small、曲は最長2分）' },
-          { '項目': 'シーンの提案', '情報源の記載': 'iPhone 15 Pro以降・iOS 27でApple Intelligenceが必要。それ以外のiPhoneではScoreをプリセットとプロンプトで使います（iPhone 12 Pro・13 Pro・14以降）' },
+          { '項目': 'シーンの提案', '情報源の記載': 'iPhone 15 Pro以降・iOS 27でApple Intelligenceが必要。Apple Intelligenceがない場合、Scoreはプリセットとプロンプトで使えますが、iPhone 12 Pro・13 Pro・14以降が必要です' },
           { '項目': 'インターネット', '情報源の記載': 'モデルのダウンロード時に一度だけ必要で、その後の曲の生成には不要' },
           { '項目': 'Liveセッション', '情報源の記載': 'iPhoneの発熱のため数分に制限されます' },
         ],
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmurで作った曲の著作権は自分のものになりますか？',
-            a: '自動的にはなりません。開発者の利用規約では、Murmurもモデル提供元も権利を主張せず、ライセンス料も発生しないとしています。ただしロイヤリティフリーは独占的な著作権を意味しません。規約はまた、主にプロンプトやプリセットから生成した音楽は、それだけでは著作権保護の対象にならないのが一般的です。また、生成した曲をAIモデルの学習に使うことは禁止されています。',
+            a: '自動的にはなりません。開発者の利用規約では、Murmurもモデル提供元も権利を主張せず、ライセンス料も発生しないとしています。ただしロイヤリティフリーは独占的な著作権を意味しません。規約はまた、主にプロンプトやプリセットから生成した音楽は、それだけでは一般に著作権保護の対象にならないとしています。また、生成した曲をAIモデルの学習に使うことは禁止されています。',
           },
           {
             q: 'どのiPhoneで使えますか？',
@@ -1580,7 +1580,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Item': 'Sistema operacional', 'O que dizem as fontes': 'iOS ou iPadOS 26.0 ou superior segundo a App Store e o site do desenvolvedor' },
           { 'Item': 'Download dos modelos', 'O que dizem as fontes': 'Cerca de 2.1 GB no iPhone 15 Pro e mais novos; cerca de 1.2 GB (Orpheus Small, faixas de até 2 minutos) em iPhones mais antigos' },
-          { 'Item': 'Sugestões de cena', 'O que dizem as fontes': 'Exigem Apple Intelligence no iPhone 15 Pro ou mais novo com iOS 27; nos demais, o Score funciona com presets e prompts, a partir do iPhone 12 Pro, 13 Pro, 14 ou mais novo' },
+          { 'Item': 'Sugestões de cena', 'O que dizem as fontes': 'Exigem Apple Intelligence no iPhone 15 Pro ou mais novo com iOS 27; sem ele, o Score funciona com presets e prompts, mas exige um iPhone 12 Pro, 13 Pro, 14 ou mais novo' },
           { 'Item': 'Internet', 'O que dizem as fontes': 'Necessária uma vez para baixar os modelos, não para gerar faixas depois' },
           { 'Item': 'Sessões Live', 'O que dizem as fontes': 'Limitadas a poucos minutos por causa do aquecimento do celular' },
         ],
@@ -1862,7 +1862,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'البند': 'نظام التشغيل', 'ما تقوله المصادر': 'iOS أو iPadOS 26.0 أو أحدث وفق App Store وموقع المطوّر' },
           { 'البند': 'تنزيل النموذج', 'ما تقوله المصادر': 'نحو 2.1 GB على iPhone 15 Pro وما بعده؛ ونحو 1.2 GB (Orpheus Small بمقطوعات حتى دقيقتين) على أجهزة iPhone الأقدم' },
-          { 'البند': 'اقتراحات المشهد', 'ما تقوله المصادر': 'تتطلب Apple Intelligence على iPhone 15 Pro أو أحدث مع iOS 27؛ وعلى غيرها يعمل Score بالإعدادات الجاهزة والأوامر النصية، ابتداءً من iPhone 12 Pro أو 13 Pro أو 14 أو أحدث' },
+          { 'البند': 'اقتراحات المشهد', 'ما تقوله المصادر': 'تتطلب Apple Intelligence على iPhone 15 Pro أو أحدث مع iOS 27؛ ومن دونها يعمل Score بالإعدادات الجاهزة والأوامر النصية، لكنه يتطلب iPhone 12 Pro أو 13 Pro أو 14 أو أحدث' },
           { 'البند': 'الإنترنت', 'ما تقوله المصادر': 'مطلوب مرة واحدة لتنزيل النماذج، لا لتوليد المقطوعات بعد ذلك' },
           { 'البند': 'جلسات Live', 'ما تقوله المصادر': 'محدودة ببضع دقائق بسبب سخونة الهاتف' },
         ],
@@ -2148,7 +2148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': '网络', '来源说明': '仅下载模型时需要一次，之后生成曲目无需联网' },
           { '项目': 'Live 会话', '来源说明': '因手机发热，时长限制在几分钟内' },
         ],
-        note: '据开发者介绍，4 GB 内存的 iPhone 使用较早的 Classic 引擎。首次下载建议使用 Wi-Fi。据 2.2.4 版本说明，将照片和视频配乐需要 iPhone 12 Pro、13 Pro、14 或更新机型。',
+        note: '据开发者介绍，4 GB 内存的 iPhone 使用较早的 Classic 引擎。首次下载建议使用 Wi-Fi。据 2.2.4 版本说明，为照片和视频配乐需要 iPhone 12 Pro、13 Pro、14 或更新机型。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2263,7 +2263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmur 支持哪些 iPhone？',
-            a: '据开发者介绍，任何运行 iOS 26 及以上的 iPhone 都可以。iPhone 15 Pro 及更新机型使用完整的 Orpheus 引擎，较旧机型使用 Orpheus Small（曲目最长 2 分钟），4 GB 内存机型使用 Classic 引擎。据 2.2.4 版本说明，将照片和视频配乐需要 iPhone 12 Pro、13 Pro、14 或更新机型。',
+            a: '据开发者介绍，任何运行 iOS 26 及以上的 iPhone 都可以。iPhone 15 Pro 及更新机型使用完整的 Orpheus 引擎，较旧机型使用 Orpheus Small（曲目最长 2 分钟），4 GB 内存机型使用 Classic 引擎。据 2.2.4 版本说明，为照片和视频配乐需要 iPhone 12 Pro、13 Pro、14 或更新机型。',
           },
         ],
       },
@@ -2426,7 +2426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '항목': '운영체제', '출처의 설명': 'App Store와 개발자 사이트 기준 iOS/iPadOS 26.0 이상' },
           { '항목': '모델 다운로드', '출처의 설명': 'iPhone 15 Pro 이상은 약 2.1 GB / 이전 iPhone은 약 1.2 GB(Orpheus Small, 트랙 최대 2분)' },
-          { '항목': '장면 제안', '출처의 설명': 'iOS 27을 탑재한 iPhone 15 Pro 이상에서 Apple Intelligence 필요 / 그 밖의 기기에서는 Score가 프리셋과 프롬프트로 작동(iPhone 12 Pro, 13 Pro, 14 이상)' },
+          { '항목': '장면 제안', '출처의 설명': 'iOS 27을 탑재한 iPhone 15 Pro 이상에서 Apple Intelligence 필요 / Apple Intelligence가 없으면 Score는 프리셋과 프롬프트로 작동하며, iPhone 12 Pro, 13 Pro, 14 이상이 필요' },
           { '항목': '인터넷', '출처의 설명': '모델 다운로드 시 1회만 필요하며 이후 트랙 생성에는 불필요' },
           { '항목': 'Live 세션', '출처의 설명': '휴대폰 발열 때문에 몇 분으로 제한' },
         ],
@@ -2541,7 +2541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmur로 만든 곡의 저작권은 제 것입니까?',
-            a: '자동으로 그렇게 되지는 않습니다. 개발자의 약관에 따르면 Murmur와 모델 제공업체는 소유권을 주장하지 않고 라이선스 비용도 없습니다. 그러나 로열티 프리는 독점 저작권을 뜻하지 않습니다. 약관은 또한 주로 프롬프트나 프리셋으로 생성한 음악은 그 자체로는 저작권 보호를 받지 못하는 것이 일반적입니다. 약관은 이 트랙을 AI 모델 학습에 쓰는 것도 금지합니다.',
+            a: '자동으로 그렇게 되지는 않습니다. 개발자의 약관에 따르면 Murmur와 모델 제공업체는 소유권을 주장하지 않고 라이선스 비용도 없습니다. 그러나 로열티 프리는 독점 저작권을 뜻하지 않습니다. 약관은 또한 주로 프롬프트나 프리셋으로 생성한 음악은 일반적으로 그 자체로는 저작권 보호를 받지 못한다고 밝힙니다. 약관은 이 트랙을 AI 모델 학습에 쓰는 것도 금지합니다.',
           },
           {
             q: '어떤 iPhone에서 작동합니까?',
