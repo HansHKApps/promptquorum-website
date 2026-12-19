@@ -958,3 +958,22 @@ hillnote.com/pricing: Team $100 a month or $1,000 a year, 20 members, then $5 a 
             "مصدر الحصول عليه": "Free بسعر $0؛ Plus $20 سنويًا؛ Pro $200 سنويًا أو $20 شهريًا؛ Team $100 شهريًا أو $1,000 سنويًا (20 عضوًا، ثم $5 لكل عضو شهريًا)"
             "获取方式": "Free $0；Plus $20/年；Pro $200/年或 $20/月；Team $100/月或 $1,000/年（含 20 人，超出部分每人每月 $5）"
             "입수 방법": "Free $0, Plus 연 $20, Pro 연 $200 또는 월 $20, Team 월 $100 또는 연 $1,000(20명 포함, 추가 인원은 1인당 월 $5)"
+
+## 2026-12-19 (vs origin/main)
+- Gibt es Hillnote auf Deutsch?
+- Der App Store nennt für die iPhone-App 31 Sprachen, darunter Deutsch (geprüft am 19. Dezember 2026). Laut Dokumentation des Herstellers wechseln Sie die Sprache über die Sprachschaltfläche oben auf dem Startbildschirm; die Übersetzungen sind noch in Arbeit, und ein Balken neben jeder Sprache zeigt, 
+- Kann ich meinen vorhandenen Obsidian-Vault in Hillnote öffnen?
+- Die Dokumentation des Herstellers beschreibt, dass Sie einen vorhandenen Ordner als Workspace öffnen können. Hillnote schreibt dann eigene Dateien readme.md, agents.md und CLAUDE.md in die oberste Ebene und überschreibt gleichnamige Dateien; sichern Sie diese also vorher. Ob Plugins oder die Link-Sc
+- [Hillnote-Dokumentation: Dateien und Ordner](https://hillnote.com/docs/files-and-folders), [Sprache einstellen](https://hillnote.com/docs/customise-hillnote) — vorhandene Ordner und Sprachwahl (geprüft am 19. Dezember 2026).
+- [Obsidian-Lizenzübersicht](https://obsidian.md/license) — Umfang der kostenlosen Nutzung (geprüft am 19. Dezember 2026). Beispiel für die Ollama-Anbindung: [Copilot-Plugin](https://community.obsidian.md/plugins/copilot).
+- App Storeは、iPhone版の対応言語として日本語を含む31言語を掲載しています（2026年12月19日確認）。開発者のドキュメントによると、ホーム画面上部の言語ボタンで表示言語を切り替えられます。翻訳はまだ作業中で、言語ごとに翻訳の信頼度を示すバーが表示されます。日本語訳の品質は確認していません。
+- 今あるObsidianのVaultフォルダをHillnoteで開けますか？
+- 開発者のドキュメントは、手元の既存フォルダをワークスペースとして開く場合を説明しています。その際、Hillnoteは最上位にreadme.md、agents.md、CLAUDE.mdを自分で書き出し、同じ名前のファイルは上書きします。先にコピーを取ってください。Obsidianのプラグインやリンク記法との互換性は確認していません。なおObsidianは個人・商用とも無料で、OllamaなどのローカルAIはコミュニティプラグインで接続します。
+- [Hillnoteのドキュメント：ファイルとフォルダ](https://hillnote.com/docs/files-and-folders)、[言語設定](https://hillnote.com/docs/customise-hillnote) — 既存フォルダと表示言語（2026年12月19日確認）。
+- [Obsidianのライセンス案内](https://obsidian.md/license) — 無料で使える範囲（2026年12月19日確認）。Ollama接続の例：[Copilotプラグイン](https://community.obsidian.md/plugins/copilot)。
+- Hillnote는 한국어로 사용할 수 있습니까?
+- App Store는 iPhone 앱의 지원 언어로 한국어를 포함한 31개 언어를 표시합니다(2026년 12월 19일 확인). 개발자 문서에 따르면 홈 화면 상단의 언어 버튼에서 언어를 바꿀 수 있으며, 번역은 아직 작업 중이고 언어마다 번역 신뢰도를 나타내는 막대가 표시됩니다. 한국어 번역의 품질은 확인하지 않았습니다.
+- 기존 Obsidian 보관함 폴더를 Hillnote에서 열 수 있습니까?
+- 개발자 문서는 이미 가지고 있는 폴더를 작업 공간으로 여는 경우를 안내합니다. 이때 Hillnote는 맨 위 폴더에 readme.md, agents.md, CLAUDE.md를 직접 작성하며 같은 이름의 파일은 덮어쓰므로, 먼저 사본을 만들어 두십시오. Obsidian 보관함과의 호환성(플러그인, 링크 표기 등)은 확인하지 않았습니다. 참고로 Obsidian은 개인·상업 용도 모두 무료이며, Ollama 같은 로컬 AI는 커뮤니티 플러그인으로 연결합니다.
+- [Hillnote 문서: 파일과 폴더](https://hillnote.com/docs/files-and-folders), [언어 설정](https://hillnote.com/docs/customise-hillnote) — 기존 폴더 열기와 언어 변경(2026년 12월 19일 확인).
+- [Obsidian 라이선스 안내](https://obsidian.md/license) — 무료 이용 범위(2026년 12월 19일 확인). Ollama 연결 예: [Copilot 플러그인](https://community.obsidian.md/plugins/copilot).

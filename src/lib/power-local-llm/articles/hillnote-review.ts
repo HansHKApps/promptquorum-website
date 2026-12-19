@@ -485,7 +485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-06-18",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/hillnote-review-hero-de.webp",
@@ -846,7 +846,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Kann ich einen bezahlten Hillnote-Tarif kündigen?",
             "a": "Laut Preisseite können Sie jederzeit kündigen, behalten den Zugang bis zum Ende des Abrechnungszeitraums und wechseln dann zu Free; Ihre lokalen Dateien bleiben auf Ihrer Festplatte."
-          }
+          },
+          {"q": "Gibt es Hillnote auf Deutsch?", "a": "Der App Store nennt für die iPhone-App 31 Sprachen, darunter Deutsch (geprüft am 19. Dezember 2026). Laut Dokumentation des Herstellers wechseln Sie die Sprache über die Sprachschaltfläche oben auf dem Startbildschirm; die Übersetzungen sind noch in Arbeit, und ein Balken neben jeder Sprache zeigt, wie verlässlich die Übersetzung ist. Die Qualität der deutschen Übersetzung haben wir nicht geprüft."},
+          {"q": "Kann ich meinen vorhandenen Obsidian-Vault in Hillnote öffnen?", "a": "Die Dokumentation des Herstellers beschreibt, dass Sie einen vorhandenen Ordner als Workspace öffnen können. Hillnote schreibt dann eigene Dateien readme.md, agents.md und CLAUDE.md in die oberste Ebene und überschreibt gleichnamige Dateien; sichern Sie diese also vorher. Ob Plugins oder die Link-Schreibweise von Obsidian weiter funktionieren, haben wir nicht geprüft. Zum Vergleich: Obsidian ist privat und geschäftlich kostenlos und bindet lokale KI wie Ollama über Community-Plugins an."}
         ]
       },
       "verdict": {
@@ -868,7 +870,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Über Hillnote](https://hillnote.com/about) und [Colloqi](https://colloqi.com), [Datenschutzseite von Colloqi](https://colloqi.com/privacy) — Entwickler und Standort.",
           "[Hillnote auf GitHub](https://github.com/Rajathbail/hillnote) — README, Releases und Dateien.",
           "[Hillnote im App Store](https://apps.apple.com/app/hillnote/id6754959344) — Beschreibung, Versionsverlauf und Anforderungen.",
-          "[Hillnote bei Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — Eintrag und Aktualisierungsdatum."
+          "[Hillnote bei Google Play](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — Eintrag und Aktualisierungsdatum.",
+          "[Hillnote-Dokumentation: Dateien und Ordner](https://hillnote.com/docs/files-and-folders), [Sprache einstellen](https://hillnote.com/docs/customise-hillnote) — vorhandene Ordner und Sprachwahl (geprüft am 19. Dezember 2026).",
+          "[Obsidian-Lizenzübersicht](https://obsidian.md/license) — Umfang der kostenlosen Nutzung (geprüft am 19. Dezember 2026). Beispiel für die Ollama-Anbindung: [Copilot-Plugin](https://community.obsidian.md/plugins/copilot)."
         ]
       },
       "relatedReading": {
@@ -1691,7 +1695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-06-18",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/hillnote-review-hero-ja.webp",
@@ -2052,7 +2056,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Hillnoteの有料プランは解約できますか？",
             "a": "料金ページによると、いつでも解約でき、請求期間の終わりまで利用でき、その後はFreeに戻ります。ローカルのファイルはディスクに残ります。"
-          }
+          },
+          {"q": "Hillnoteは日本語で使えますか？", "a": "App Storeは、iPhone版の対応言語として日本語を含む31言語を掲載しています（2026年12月19日確認）。開発者のドキュメントによると、ホーム画面上部の言語ボタンで表示言語を切り替えられます。翻訳はまだ作業中で、言語ごとに翻訳の信頼度を示すバーが表示されます。日本語訳の品質は確認していません。"},
+          {"q": "今あるObsidianのVaultフォルダをHillnoteで開けますか？", "a": "開発者のドキュメントは、手元の既存フォルダをワークスペースとして開く場合を説明しています。その際、Hillnoteは最上位にreadme.md、agents.md、CLAUDE.mdを自分で書き出し、同じ名前のファイルは上書きします。先にコピーを取ってください。Obsidianのプラグインやリンク記法との互換性は確認していません。なおObsidianは個人・商用とも無料で、OllamaなどのローカルAIはコミュニティプラグインで接続します。"}
         ]
       },
       "verdict": {
@@ -2074,7 +2080,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Hillnoteについて](https://hillnote.com/about)と[Colloqi](https://colloqi.com)、[Colloqiのプライバシーページ](https://colloqi.com/privacy) — 開発元と所在地。",
           "[GitHubのHillnote](https://github.com/Rajathbail/hillnote) — README、リリース、配布ファイル。",
           "[App StoreのHillnote](https://apps.apple.com/app/hillnote/id6754959344) — 説明、バージョン履歴、動作要件。",
-          "[Google PlayのHillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 掲載情報と更新日。"
+          "[Google PlayのHillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 掲載情報と更新日。",
+          "[Hillnoteのドキュメント：ファイルとフォルダ](https://hillnote.com/docs/files-and-folders)、[言語設定](https://hillnote.com/docs/customise-hillnote) — 既存フォルダと表示言語（2026年12月19日確認）。",
+          "[Obsidianのライセンス案内](https://obsidian.md/license) — 無料で使える範囲（2026年12月19日確認）。Ollama接続の例：[Copilotプラグイン](https://community.obsidian.md/plugins/copilot)。"
         ]
       },
       "relatedReading": {
@@ -3299,7 +3307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-06-18",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/hillnote-review-hero-ko.webp",
@@ -3660,7 +3668,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Hillnote 유료 플랜을 해지할 수 있습니까?",
             "a": "요금 페이지에 따르면 언제든 해지할 수 있고, 청구 기간이 끝날 때까지 이용한 뒤 Free로 돌아갑니다. 로컬 파일은 디스크에 그대로 남습니다."
-          }
+          },
+          {"q": "Hillnote는 한국어로 사용할 수 있습니까?", "a": "App Store는 iPhone 앱의 지원 언어로 한국어를 포함한 31개 언어를 표시합니다(2026년 12월 19일 확인). 개발자 문서에 따르면 홈 화면 상단의 언어 버튼에서 언어를 바꿀 수 있으며, 번역은 아직 작업 중이고 언어마다 번역 신뢰도를 나타내는 막대가 표시됩니다. 한국어 번역의 품질은 확인하지 않았습니다."},
+          {"q": "기존 Obsidian 보관함 폴더를 Hillnote에서 열 수 있습니까?", "a": "개발자 문서는 이미 가지고 있는 폴더를 작업 공간으로 여는 경우를 안내합니다. 이때 Hillnote는 맨 위 폴더에 readme.md, agents.md, CLAUDE.md를 직접 작성하며 같은 이름의 파일은 덮어쓰므로, 먼저 사본을 만들어 두십시오. Obsidian 보관함과의 호환성(플러그인, 링크 표기 등)은 확인하지 않았습니다. 참고로 Obsidian은 개인·상업 용도 모두 무료이며, Ollama 같은 로컬 AI는 커뮤니티 플러그인으로 연결합니다."}
         ]
       },
       "verdict": {
@@ -3682,7 +3692,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Hillnote 소개](https://hillnote.com/about)와 [Colloqi](https://colloqi.com), [Colloqi 개인정보 페이지](https://colloqi.com/privacy) — 개발사와 소재지.",
           "[GitHub의 Hillnote](https://github.com/Rajathbail/hillnote) — README, 릴리스, 배포 파일.",
           "[App Store의 Hillnote](https://apps.apple.com/app/hillnote/id6754959344) — 설명, 버전 기록, 요구 사항.",
-          "[Google Play의 Hillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 스토어 정보와 업데이트 날짜."
+          "[Google Play의 Hillnote](https://play.google.com/store/apps/details?id=com.hilltask.mobile.android) — 스토어 정보와 업데이트 날짜.",
+          "[Hillnote 문서: 파일과 폴더](https://hillnote.com/docs/files-and-folders), [언어 설정](https://hillnote.com/docs/customise-hillnote) — 기존 폴더 열기와 언어 변경(2026년 12월 19일 확인).",
+          "[Obsidian 라이선스 안내](https://obsidian.md/license) — 무료 이용 범위(2026년 12월 19일 확인). Ollama 연결 예: [Copilot 플러그인](https://community.obsidian.md/plugins/copilot)."
         ]
       },
       "relatedReading": {
