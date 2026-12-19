@@ -112930,5 +112930,114 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "9bb65734-e573-4100-a9a4-fe29f459acc2",
+    "slug": "screenpipe-review",
+    "date": "2026-12-19T16:16:00.410Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Screenpipe Review: Local Screen and Audio Recorder, MCP",
+        "new": "Screenpipe Review: Privacy, Pricing, Local Recording, MCP"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Screenpipe records your screen and audio on your computer and exposes the history through a timeline, REST API and MCP. License, pricing, privacy, limits.",
+        "new": "Is Screenpipe safe? It records screen and audio to your computer, with analytics on by default. Plans, license, privacy settings, MCP and limits."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Screenpipe-Rezension: lokaler Bildschirmrekorder mit MCP",
+        "new": "Screenpipe-Test: Datenschutz, Preise, lokale Aufnahme, MCP"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Screenpipe zeichnet Bildschirm und Audio lokal auf und bietet den Verlauf per Zeitleiste, REST-API und MCP. Lizenz, Preise, Datenschutz und Grenzen.",
+        "new": "Ist Screenpipe sicher? Es zeichnet Bildschirm und Audio lokal auf, Analyse ist voreingestellt. Tarife, Lizenz, Datenschutz-Einstellungen und MCP."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Reseña de Screenpipe: grabador local de pantalla y audio",
+        "new": "Reseña de Screenpipe: privacidad, precio y grabación local"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Screenpipe graba pantalla y audio en local y ofrece el historial con línea de tiempo, API REST y MCP. Licencia, precios, privacidad y límites.",
+        "new": "¿Es seguro Screenpipe? Graba pantalla y audio en local, con analítica activada por defecto. Planes, licencia, ajustes de privacidad, MCP y límites."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Screenpipe : enregistreur local avec MCP",
+        "new": "Test de Screenpipe : confidentialité, prix, local et MCP"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Screenpipe enregistre écran et audio en local et expose l\\'historique via chronologie, API REST et MCP. Licence, tarifs, confidentialité et limites.",
+        "new": "Screenpipe est-il sûr ? Il enregistre écran et audio en local, analyse activée par défaut. Offres, licence, réglages de confidentialité et MCP."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "Screenpipeレビュー：MCP対応の画面・音声記録",
+        "new": "Screenpipeレビュー：安全性・料金・ローカル記録とMCP"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Screenpipeは画面と音声をお使いのPCに記録し、履歴をタイムライン、REST API、MCPで提供します。ライセンス、料金、プライバシー、制限を解説。",
+        "new": "Screenpipeは安全？画面と音声をPC内に記録しますが、利用状況分析は初期設定で有効です。料金プラン、ライセンス、プライバシー設定、MCPを解説。"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Análise do Screenpipe: gravador local de tela e áudio",
+        "new": "Análise do Screenpipe: privacidade, preço e gravação local"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "O Screenpipe grava sua tela e seu áudio no seu computador e expõe o histórico por linha do tempo, API REST e MCP. Licença, preços, privacidade e limites.",
+        "new": "O Screenpipe é seguro? Ele grava tela e áudio no seu computador, com análise ativa por padrão. Planos, licença, ajustes de privacidade e MCP."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Screenpipe 评测：支持 MCP 的本地录屏录音",
+        "new": "Screenpipe 评测：安全性、价格、本地录制与 MCP"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Screenpipe 在本地录制屏幕和音频，并通过时间线、REST API 和 MCP 提供历史记录。涵盖许可证、定价、隐私、使用限制与替代方案。",
+        "new": "Screenpipe 安全吗？它把屏幕和音频记录在你的电脑上，但产品分析默认开启。本文依据公开资料介绍套餐与价格、源码许可证、隐私与遥测设置、MCP 接入方式以及主要使用限制。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة Screenpipe: مسجّل محلي للشاشة والصوت مع MCP",
+        "new": "مراجعة Screenpipe: الخصوصية والأسعار والتسجيل المحلي"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "يسجّل Screenpipe شاشتك وصوتك على حاسوبك ويتيح السجل عبر خط زمني وواجهة REST API وMCP. الترخيص والأسعار والخصوصية والحدود.",
+        "new": "هل Screenpipe آمن؟ يسجّل الشاشة والصوت على حاسوبك، لكن تحليلات المنتج مفعّلة افتراضيًا. تعرّف على الخطط والترخيص وإعدادات الخصوصية وMCP."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Screenpipe 리뷰: MCP 지원 로컬 화면·음성 녹화",
+        "new": "Screenpipe 리뷰: 안전성·가격·로컬 녹화·MCP"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Screenpipe는 화면과 오디오를 내 컴퓨터에 기록하고 타임라인, REST API, MCP로 제공합니다. 라이선스, 가격, 개인정보 보호, 한계를 정리했습니다.",
+        "new": "Screenpipe는 안전할까요? 화면과 오디오를 내 PC에 기록하지만 제품 분석이 기본으로 켜져 있습니다. 요금제, 라이선스, 개인정보 설정, MCP를 정리합니다."
+      }
+    ],
+    "reason": "Full refresh: v2.7.221, new pricing and domain, telemetry default, safety FAQ, titles rewritten",
+    "queries": [
+      "screenpipe; screenpipe review; is screenpipe safe"
+    ],
+    "baseline": {
+      "position": 10.3,
+      "impressions": 316,
+      "clicks": 1,
+      "ctr": 0.0031645569620253164,
+      "period": "2026-09-21..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
