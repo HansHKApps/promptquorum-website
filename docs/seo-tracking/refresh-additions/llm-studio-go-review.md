@@ -1,0 +1,325 @@
+
+## 2026-12-19 (vs origin/main)
+- LLM Studio Go is a free, ad-supported iPhone and iPad app from the developer Yevhenii Svistunov that downloads open models in GGUF and MLX format and runs chat, image, voice, music and speech generation on the device. It is not LM Studio, the desktop app from [lmstudio.ai](https://lmstudio.ai). This
+- LLM Studio Go review: free iPhone and iPad app with ads for local chat, voice, images, music and beta video. Prices, tracking labels, open points.
+- LLM Studio Go review: free local AI app for iPhone and iPad with ads, voice, images, music and beta video. Not LM Studio. Privacy labels and limits.
+- **LLM Studio Go (1.3.3, 17 November 2026) is a free iPhone and iPad app that, per its listing, runs local AI chat, voice, images and music on the device.** It shows ads and lists tracking identifiers. It is not LM Studio, and PromptQuorum has not tested it.
+- Adds voice conversation, music and song generation, text-to-speech and, since version 1.3, beta video generation.
+- LM Studio on iPhone and iPad
+- Active: version 1.3.3 dates from 17 November 2026; no stale-project warning.
+- Track record: on 19 December 2026 the US App Store showed one rating (1.0 of 5) and the Ukrainian store three (5.0); the German, British, French, Spanish, Japanese, Korean, Brazilian and Saudi stores showed none.
+- Basis: the App Store listing, the version history, the privacy policy, the support page and the developer's portfolio, read on 19 December 2026, with no hands-on testing.
+- **LLM Studio Go is an iPhone and iPad app that downloads open models in GGUF and MLX format and runs them on the device for chat, image generation, voice conversation, music, text-to-speech and, in beta, video.** The [App Store listing](https://apps.apple.com/us/app/llm-studio-go/id6815311113) names
+- **It is not LM Studio.** [LM Studio](https://lmstudio.ai) is a separate desktop application ([review](/power-local-llm/lm-studio-review)) whose iPhone app is called Locally, according to its [changelog](https://lmstudio.ai/changelog/lmstudio-v0.4.16); the listing and the developer's pages for LLM St
+- Is There an LM Studio App for iPhone and iPad?
+- **Yes: LM Studio's own mobile app is [Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692), free on the App Store from Element Labs; LLM Studio Go is an app from a different developer.** Per its listing, Locally AI runs open models on the iPhone or iPad with A
+- With [LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) it can also use models running in LM Studio on your computer. LM Studio says that connection is end-to-end encrypted, needs the same account in both apps and needs an internet connection to be set up.
+- Version reviewed: 1.3.3, released on 17 November 2026 per the App Store version history, which is the latest upstream update at the time of checking, so no stale-project warning applies. No dedicated product website was found: vans.wtf is the developer's portfolio, which lists LLM Studio Go for iOS 
+- Prices as shown on each App Store storefront on 19 December 2026, not converted. The purchase is not a subscription and can be restored with the same Apple Account, per the policy. The app was not found in the China storefront.
+- **Model library.** Browse GGUF and MLX models, import your own files and manage downloads; the policy names Hugging Face as the download source, and the app can measure how fast a model runs on your device. Version 1.3.2 shows Gemma 4 reasoning separately from the answer and shows the quantization o
+- **Video (beta), since 1.3.** A video studio turns an idea into a short vertical video, with a chat model writing the script, narration, music and generated scenes, and FastWan models turn a text description into a short clip. Video needs a device with at least 6 GB of memory; the developer says it i
+- **The privacy policy (headed effective 26 September 2026, read on 19 December 2026) says prompts, replies, attached documents and images, generated images, chat history, models and settings are processed and stored on the device, and that there is no LLM Studio Go account and no separate analytics S
+- **The ads are the main privacy trade-off.** Per the policy, Google AdMob can show them after a Google consent check and, where applicable, Apple's App Tracking Transparency prompt; Google and its partners may process your IP address, approximate location, device or advertising identifiers, ad intera
+- **Hands-on behavior.** PromptQuorum did not run the app, so answer quality, speed, battery use, the quality of music, voice and video output and the memory each model needs are unknown.
+- **Track record.** The app is about two months old and had very few App Store ratings when checked: one in the US store and three in the Ukrainian store.
+- **Model catalog.** The listing does not name most of the models offered or say which count as supported or compatible for vision, images and audio. The developer's portfolio names llama.cpp, MLX and Metal in the app's technology list.
+- LM Studio's own mobile app; runs models with MLX
+- iOS or iPadOS 18.0 or later; the app itself is about 149 MB, and models come on top. The listing calls audio models large downloads and says availability and speed depend on the device, free storage and the model.
+- Is LLM Studio Go the LM Studio app for iPhone?
+- No. LM Studio's mobile app is Locally AI by LM Studio. LLM Studio Go comes from the developer Yevhenii Svistunov, and its listing states no connection to LM Studio.
+- Can LLM Studio Go generate video on an iPhone?
+- Per the listing, yes, in beta since version 1.3: short vertical videos and text-to-video clips on devices with at least 6 GB of memory. The developer says it is slow and uses a lot of battery. We have not tested it.
+- Per its listing, LLM Studio Go gives iPhone and iPad owners a free way to run chat, image, voice, music, speech and beta video models locally, with optional web search and a local API for your own network. Against that, no source code is published, it shows Google ads whose App Store privacy labels 
+- [LLM Studio Go on the App Store (Germany)](https://apps.apple.com/de/app/llm-studio-go/id6815311113) — description, version history, requirements and in-app purchase, checked 19 December 2026.
+- [LLM Studio Go on the App Store (United States)](https://apps.apple.com/us/app/llm-studio-go/id6815311113) — privacy labels and US price, checked 19 December 2026.
+- [Privacy policy](https://vans.wtf/llm-studio/privacy-ios.html) — data handling, advertising and purchase, effective 26 September 2026.
+- [Locally AI by LM Studio on the App Store](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692) — LM Studio's mobile app, checked 19 December 2026.
+- [LM Link in Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) — using LM Studio on a computer from iPhone or iPad, checked 19 December 2026.
+- [Locally AI Review](/power-local-llm/locally-ai-review) — LM Studio's own iPhone, iPad and Mac app, which runs open models through MLX.
+- LLM Studio Go review: a free, ad-supported iPhone and iPad app that runs chat, image, voice, music and speech and beta video models on the device. What the App Store listing and the privacy policy confirm, and what they do not.
+- LLM Studio Go ist eine kostenlose, werbefinanzierte iPhone- und iPad-App des Entwicklers Yevhenii Svistunov, die offene Modelle im GGUF- und MLX-Format herunterlädt und Chat, Bilder, Sprache, Musik und Sprachausgabe auf dem Gerät erzeugt. Sie ist nicht LM Studio, die Desktop-App von [lmstudio.ai](ht
+- LLM Studio Go im Test: kostenlose iPhone-App mit Werbung für lokalen Chat, Sprache, Bilder, Musik und Beta-Video. Preise, Tracking, offene Punkte.
+- LLM Studio Go im Test: kostenlose lokale KI-App für iPhone und iPad mit Werbung, Sprache, Bildern, Musik und Beta-Video. Nicht LM Studio.
+- **LLM Studio Go (1.3.3, 17. November 2026) ist eine kostenlose iPhone-App, die laut Eintrag lokale KI für Chat, Sprache, Bilder und Musik ausführt.** Sie zeigt Werbung und nennt Tracking-Kennungen. Sie ist nicht LM Studio; PromptQuorum hat sie nicht getestet.
+- Ergänzt Sprachgespräche, Musik- und Songerzeugung, Sprachausgabe und seit Version 1.3 eine Videoerzeugung in der Beta.
+- LM Studio auf iPhone und iPad
+- Aktiv: Version 1.3.3 stammt vom 17. November 2026; keine Veraltet-Warnung.
+- Bilanz: Am 19. Dezember 2026 zeigte der US-App-Store eine Bewertung (1,0 von 5) und der ukrainische Store drei (5,0); in den Stores für Deutschland, Großbritannien, Frankreich, Spanien, Japan, Südkorea, Brasilien und Saudi-Arabien gab es keine.
+- Grundlage: App-Store-Eintrag, Versionsverlauf, Datenschutzerklärung, Support-Seite und Portfolio des Entwicklers, gelesen am 19. Dezember 2026, ohne eigenen Praxistest.
+- **LLM Studio Go ist eine iPhone- und iPad-App, die offene Modelle im GGUF- und MLX-Format herunterlädt und auf dem Gerät für Chat, Bilderzeugung, Sprachgespräche, Musik, Sprachausgabe und, in der Beta, Video ausführt.** Der [App-Store-Eintrag](https://apps.apple.com/de/app/llm-studio-go/id6815311113
+- **Es ist nicht LM Studio.** [LM Studio](https://lmstudio.ai) ist eine eigenständige Desktop-Anwendung ([Rezension](/de/power-local-llm/lm-studio-review)), deren iPhone-App laut [Changelog](https://lmstudio.ai/changelog/lmstudio-v0.4.16) Locally heißt; der Eintrag und die Seiten des Entwicklers von L
+- Gibt es eine LM-Studio-App für iPhone und iPad?
+- **Ja: Die eigene Mobil-App von LM Studio ist [Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692), kostenlos im App Store von Element Labs; LLM Studio Go stammt von einem anderen Entwickler.** Laut Eintrag führt Locally AI offene Modelle mit Apple MLX auf iPh
+- Über [LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) kann die App außerdem Modelle nutzen, die in LM Studio auf Ihrem Computer laufen. Laut LM Studio ist die Verbindung Ende-zu-Ende verschlüsselt, setzt dasselbe Konto in beiden Programmen voraus und braucht zum Aufbau eine Internetverbi
+- Geprüfte Version: 1.3.3, laut Versionsverlauf im App Store am 17. November 2026 veröffentlicht; das ist das neueste Update des Anbieters zum Zeitpunkt der Prüfung, daher gilt keine Warnung vor einem veralteten Projekt. Eine eigene Produkt-Website wurde nicht gefunden: vans.wtf ist das Portfolio des 
+- Preise wie am 19. Dezember 2026 im jeweiligen App Store angezeigt, nicht umgerechnet. Der Kauf ist kein Abonnement und lässt sich laut Erklärung mit derselben Apple-ID wiederherstellen. Im App Store für China wurde die App nicht gefunden.
+- **Modellbibliothek.** GGUF- und MLX-Modelle durchsuchen, eigene Dateien importieren und Downloads verwalten; die Erklärung nennt Hugging Face als Download-Quelle, und die App kann messen, wie schnell ein Modell auf Ihrem Gerät läuft. Version 1.3.2 zeigt die Denkschritte von Gemma 4 getrennt von der 
+- **Video (Beta), seit 1.3.** Ein Videostudio macht aus einer Idee ein kurzes Hochformatvideo, wobei ein Chatmodell das Skript schreibt und Sprecherton, Musik und erzeugte Szenen hinzukommen; FastWan-Modelle machen aus einer Textbeschreibung einen kurzen Clip. Video braucht ein Gerät mit mindestens 6 
+- **Die Datenschutzerklärung (laut Kopfzeile gültig ab 26. September 2026, gelesen am 19. Dezember 2026) besagt, dass Prompts, Antworten, angehängte Dokumente und Bilder, erzeugte Bilder, Chatverlauf, Modelle und Einstellungen auf dem Gerät verarbeitet und gespeichert werden und dass es kein LLM-Studi
+- **Die Werbung ist der wichtigste Datenschutz-Kompromiss.** Laut Erklärung kann Google AdMob sie nach einer Google-Einwilligungsprüfung und, wo anwendbar, der Abfrage zur App-Tracking-Transparenz von Apple zeigen; Google und seine Partner können IP-Adresse, ungefähren Standort, Geräte- oder Werbekenn
+- **Verhalten in der Praxis.** PromptQuorum hat die App nicht ausgeführt; Antwortqualität, Geschwindigkeit, Akkuverbrauch, die Qualität von Musik-, Sprach- und Videoausgabe und der Speicherbedarf der einzelnen Modelle sind daher unbekannt.
+- **Bilanz.** Die App ist rund zwei Monate alt und hatte bei der Prüfung nur sehr wenige Bewertungen: eine im US-Store und drei im ukrainischen.
+- **Modellkatalog.** Der Eintrag nennt die meisten angebotenen Modelle nicht und sagt nicht, welche für Bilder, Bildeingabe und Audio als unterstützt oder kompatibel gelten. Das Portfolio des Entwicklers führt llama.cpp, MLX und Metal in der Technikliste der App auf.
+- Eigene Mobil-App von LM Studio; rechnet mit MLX
+- iOS oder iPadOS 18.0 oder neuer; die App selbst ist etwa 149 MB groß, die Modelle kommen hinzu. Der Eintrag nennt Audiomodelle große Downloads und sagt, Verfügbarkeit und Geschwindigkeit hingen von Gerät, freiem Speicher und Modell ab.
+- Ist LLM Studio Go die LM-Studio-App fürs iPhone?
+- Nein. Die Mobil-App von LM Studio heißt Locally AI by LM Studio. LLM Studio Go stammt vom Entwickler Yevhenii Svistunov, und der Eintrag nennt keine Verbindung zu LM Studio.
+- Kann LLM Studio Go auf dem iPhone Videos erzeugen?
+- Laut Eintrag ja, seit Version 1.3 in der Beta: kurze Hochformatvideos und Text-zu-Video-Clips auf Geräten mit mindestens 6 GB Arbeitsspeicher. Laut Entwickler ist das langsam und verbraucht viel Akku. Wir haben es nicht getestet.
+- LLM Studio Go ist eine kostenlose iPhone- und iPad-App, die laut Eintrag Chat-, Bild-, Sprach-, Musik-, Sprachausgabe- und Video-Modelle (Beta) auf dem Gerät ausführt, mit optionaler Websuche und einer lokalen API für das eigene Netzwerk. Dagegen steht: Es wird kein Quellcode veröffentlicht, sie zei
+- [LLM Studio Go im App Store (Deutschland)](https://apps.apple.com/de/app/llm-studio-go/id6815311113) — Beschreibung, Versionsverlauf, Anforderungen und In-App-Kauf, geprüft am 19. Dezember 2026.
+- [LLM Studio Go im App Store (USA)](https://apps.apple.com/us/app/llm-studio-go/id6815311113) — Datenschutzangaben und US-Preis, geprüft am 19. Dezember 2026.
+- [Datenschutzerklärung](https://vans.wtf/llm-studio/privacy-ios.html) — Datenverarbeitung, Werbung und Kauf, gültig ab 26. September 2026.
+- [Locally AI by LM Studio im App Store](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692) — die Mobil-App von LM Studio, geprüft am 19. Dezember 2026.
+- [LM Link in Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) — LM Studio auf dem Computer vom iPhone oder iPad aus nutzen, geprüft am 19. Dezember 2026.
+- [Locally-AI-Rezension](/de/power-local-llm/locally-ai-review) — die eigene App von LM Studio für iPhone, iPad und Mac, die offene Modelle über MLX ausführt.
+- LLM Studio Go es una app gratuita y con anuncios para iPhone y iPad del desarrollador Yevhenii Svistunov que descarga modelos abiertos en formato GGUF y MLX y genera chat, imágenes, voz, música y lectura en voz alta en el dispositivo. No es LM Studio, la aplicación de escritorio de [lmstudio.ai](htt
+- Reseña de LLM Studio Go: app gratis con anuncios para iPhone con chat, voz, imágenes, música y vídeo en beta. Precios, rastreo y dudas pendientes.
+- Reseña de LLM Studio Go: app de IA local gratis para iPhone y iPad con anuncios, voz, imágenes, música y vídeo en beta. No es LM Studio.
+- **LLM Studio Go (1.3.3, 17 de noviembre de 2026) es una app gratuita para iPhone y iPad que, según su ficha, ejecuta IA local: chat, voz, imágenes y música.** Muestra anuncios y declara identificadores de rastreo. No es LM Studio y PromptQuorum no la ha probado.
+- Añade conversación por voz, generación de música y canciones, lectura en voz alta y, desde la versión 1.3, generación de vídeo en beta.
+- LM Studio en iPhone y iPad
+- Activa: la versión 1.3.3 es del 17 de noviembre de 2026; sin aviso de abandono.
+- Trayectoria: el 19 de diciembre de 2026 la App Store de EE. UU. mostraba una valoración (1,0 de 5) y la de Ucrania tres (5,0); las tiendas de Alemania, Reino Unido, Francia, España, Japón, Corea del Sur, Brasil y Arabia Saudí no mostraban ninguna.
+- Base: la ficha de la App Store, el historial de versiones, la política de privacidad, la página de soporte y el portafolio del desarrollador, leídos el 19 de diciembre de 2026, sin pruebas prácticas.
+- **LLM Studio Go es una app para iPhone y iPad que descarga modelos abiertos en formato GGUF y MLX y los ejecuta en el dispositivo para chat, generación de imágenes, conversación por voz, música, lectura en voz alta y, en beta, vídeo.** La [ficha de la App Store](https://apps.apple.com/es/app/llm-stu
+- **No es LM Studio.** [LM Studio](https://lmstudio.ai) es una aplicación de escritorio distinta ([reseña](/es/power-local-llm/lm-studio-review)) cuya app para iPhone se llama Locally, según su [registro de cambios](https://lmstudio.ai/changelog/lmstudio-v0.4.16); la ficha y las páginas del desarrolla
+- ¿Hay una app de LM Studio para iPhone y iPad?
+- **Sí: la app móvil de LM Studio es [Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692), gratuita en la App Store y publicada por Element Labs; LLM Studio Go es de otro desarrollador.** Según su ficha, Locally AI ejecuta modelos abiertos en el iPhone o iPad c
+- Con [LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) también puede usar los modelos que se ejecutan en LM Studio en tu ordenador. LM Studio afirma que la conexión está cifrada de extremo a extremo, exige la misma cuenta en ambas apps y necesita internet para establecerse.
+- Versión revisada: 1.3.3, publicada el 17 de noviembre de 2026 según el historial de versiones de la App Store, que es la última actualización del proyecto en el momento de la consulta, por lo que no se aplica ninguna advertencia de proyecto abandonado. No se encontró un sitio web propio del producto
+- Precios tal como se mostraban en cada tienda de la App Store el 19 de diciembre de 2026, sin conversión. La compra no es una suscripción y, según la política, puede restaurarse con la misma cuenta de Apple. La app no se encontró en la tienda de China.
+- **Biblioteca de modelos.** Explora modelos GGUF y MLX, importa tus propios archivos y gestiona las descargas; la política nombra a Hugging Face como origen de las descargas, y la app puede medir la velocidad de un modelo en tu dispositivo. La versión 1.3.2 muestra el razonamiento de Gemma 4 separado
+- **Vídeo (beta), desde la 1.3.** Un estudio de vídeo convierte una idea en un vídeo vertical corto, con un modelo de chat que escribe el guion, narración, música y escenas generadas, y los modelos FastWan convierten una descripción en un clip breve. El vídeo requiere un dispositivo con al menos 6 GB 
+- **La política de privacidad (encabezada como vigente desde el 26 de septiembre de 2026 y leída el 19 de diciembre de 2026) dice que las instrucciones, las respuestas, los documentos e imágenes adjuntos, las imágenes generadas, el historial de chats, los modelos y los ajustes se procesan y guardan en
+- **Los anuncios son el principal compromiso de privacidad.** Según la política, Google AdMob puede mostrarlos tras comprobar el consentimiento de Google y, cuando procede, el aviso de transparencia de seguimiento de apps de Apple; Google y sus socios pueden tratar tu dirección IP, ubicación aproximad
+- **Comportamiento real.** PromptQuorum no ejecutó la app, así que se desconocen la calidad de las respuestas, la velocidad, el consumo de batería, la calidad de la música, la voz y el vídeo y la memoria que necesita cada modelo.
+- **Trayectoria.** La app tiene unos dos meses y muy pocas valoraciones al consultarla: una en la tienda de EE. UU. y tres en la de Ucrania.
+- **Catálogo de modelos.** La ficha no nombra la mayoría de los modelos ofrecidos ni dice cuáles se consideran compatibles para visión, imágenes y audio. El portafolio del desarrollador incluye llama.cpp, MLX y Metal en la lista técnica de la app.
+- App móvil propia de LM Studio; usa MLX
+- iOS o iPadOS 18.0 o posterior; la app pesa unos 149 MB y los modelos se suman. La ficha califica los modelos de audio de descargas grandes y dice que la disponibilidad y la velocidad dependen del dispositivo, del espacio libre y del modelo.
+- ¿LLM Studio Go es la app de LM Studio para iPhone?
+- No. La app móvil de LM Studio es Locally AI by LM Studio. LLM Studio Go es del desarrollador Yevhenii Svistunov y su ficha no indica ninguna relación con LM Studio.
+- ¿Puede LLM Studio Go generar vídeo en un iPhone?
+- Según la ficha, sí, en beta desde la versión 1.3: vídeos verticales cortos y clips a partir de texto en dispositivos con al menos 6 GB de memoria. El desarrollador dice que es lento y gasta mucha batería. No lo hemos probado.
+- LLM Studio Go es una app gratuita para iPhone y iPad que, según su ficha, ejecuta modelos de chat, imagen, voz, música, lectura en voz alta y vídeo (beta) en el dispositivo, con búsqueda web opcional y una API local para tu propia red. En contra: no se publica código fuente, muestra anuncios de Goog
+- [LLM Studio Go en la App Store (Alemania)](https://apps.apple.com/de/app/llm-studio-go/id6815311113) — descripción, historial de versiones, requisitos y compra dentro de la app, consultados el 19 de diciembre de 2026.
+- [LLM Studio Go en la App Store (Estados Unidos)](https://apps.apple.com/us/app/llm-studio-go/id6815311113) — etiquetas de privacidad y precio en EE. UU., consultados el 19 de diciembre de 2026.
+- [Política de privacidad](https://vans.wtf/llm-studio/privacy-ios.html) — tratamiento de datos, anuncios y compra, vigente desde el 26 de septiembre de 2026.
+- [Locally AI by LM Studio en la App Store](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692) — la app móvil de LM Studio, consultada el 19 de diciembre de 2026.
+- [LM Link en Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) — usar LM Studio del ordenador desde iPhone o iPad, consultado el 19 de diciembre de 2026.
+- [Reseña de Locally AI](/es/power-local-llm/locally-ai-review) — la app propia de LM Studio para iPhone, iPad y Mac, que ejecuta modelos abiertos mediante MLX.
+- LLM Studio Go est une app gratuite financée par la publicité pour iPhone et iPad, du développeur Yevhenii Svistunov, qui télécharge des modèles ouverts au format GGUF et MLX et génère chat, images, voix, musique et synthèse vocale sur l'appareil. Ce n'est pas LM Studio, l'application de bureau de [l
+- Test de LLM Studio Go : app gratuite avec pub pour iPhone (chat, voix, images, musique et vidéo bêta en local). Prix, suivi, points non vérifiés.
+- Test de LLM Studio Go : app d'IA locale gratuite pour iPhone et iPad avec publicité, voix, images, musique et vidéo bêta. Pas LM Studio.
+- **LLM Studio Go (1.3.3, 17 novembre 2026) est une app gratuite pour iPhone et iPad qui, selon sa fiche, exécute une IA locale : chat, voix, images et musique.** Elle affiche des pubs et déclare des identifiants de suivi. Ce n'est pas LM Studio ; PromptQuorum ne l'a pas testée.
+- Ajoute la conversation vocale, la génération de musique et de chansons, la synthèse vocale et, depuis la version 1.3, la génération vidéo en bêta.
+- LM Studio sur iPhone et iPad
+- Active : la version 1.3.3 date du 17 novembre 2026 ; pas d'alerte d'abandon.
+- Historique : le 19 décembre 2026, l'App Store américain affichait une évaluation (1,0 sur 5) et la boutique ukrainienne trois (5,0) ; les boutiques allemande, britannique, française, espagnole, japonaise, coréenne, brésilienne et saoudienne n'en affichaient aucune.
+- Base : la fiche de l'App Store, l'historique des versions, la politique de confidentialité, la page d'assistance et le portfolio du développeur, lus le 19 décembre 2026, sans test pratique.
+- **LLM Studio Go est une app pour iPhone et iPad qui télécharge des modèles ouverts au format GGUF et MLX et les exécute sur l'appareil pour le chat, la génération d'images, la conversation vocale, la musique, la synthèse vocale et, en bêta, la vidéo.** La [fiche de l'App Store](https://apps.apple.co
+- **Ce n'est pas LM Studio.** [LM Studio](https://lmstudio.ai) est une application de bureau distincte ([test](/fr/power-local-llm/lm-studio-review)) dont l'app pour iPhone s'appelle Locally, d'après son [journal des modifications](https://lmstudio.ai/changelog/lmstudio-v0.4.16) ; la fiche et les page
+- Existe-t-il une app LM Studio pour iPhone et iPad ?
+- **Oui : l'app mobile de LM Studio est [Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692), gratuite sur l'App Store et publiée par Element Labs ; LLM Studio Go vient d'un autre développeur.** D'après sa fiche, Locally AI exécute des modèles ouverts sur l'iPh
+- Avec [LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally), elle peut aussi utiliser les modèles qui tournent dans LM Studio sur votre ordinateur. LM Studio indique que la connexion est chiffrée de bout en bout, qu'elle exige le même compte des deux côtés et qu'il faut internet pour l'établir
+- Version examinée : 1.3.3, publiée le 17 novembre 2026 selon l'historique des versions de l'App Store, ce qui est la dernière mise à jour du projet au moment de la consultation ; aucun avertissement de projet abandonné ne s'applique. Aucun site produit dédié n'a été trouvé : vans.wtf est le portfolio
+- Prix tels qu'affichés dans chaque boutique de l'App Store le 19 décembre 2026, sans conversion. L'achat n'est pas un abonnement et peut être restauré avec le même compte Apple, selon la politique. L'app n'a pas été trouvée dans la boutique chinoise.
+- **Bibliothèque de modèles.** Parcourez des modèles GGUF et MLX, importez vos propres fichiers et gérez les téléchargements ; la politique cite Hugging Face comme source de téléchargement, et l'app peut mesurer la vitesse d'un modèle sur votre appareil. La version 1.3.2 affiche le raisonnement de Gem
+- **Vidéo (bêta), depuis la 1.3.** Un studio vidéo transforme une idée en courte vidéo verticale, avec un modèle de chat qui écrit le script, une narration, de la musique et des scènes générées, et les modèles FastWan transforment une description en clip court. La vidéo demande un appareil avec au moi
+- **La politique de confidentialité (indiquée en vigueur depuis le 26 septembre 2026, lue le 19 décembre 2026) précise que les requêtes, les réponses, les documents et images joints, les images générées, l'historique des chats, les modèles et les réglages sont traités et stockés sur l'appareil, et qu'
+- **La publicité est le principal compromis de confidentialité.** Selon la politique, Google AdMob peut l'afficher après une vérification du consentement Google et, le cas échéant, la demande de transparence du suivi des apps d'Apple ; Google et ses partenaires peuvent traiter votre adresse IP, votre 
+- **Comportement en pratique.** PromptQuorum n'a pas lancé l'app ; la qualité des réponses, la vitesse, la consommation de batterie, la qualité de la musique, de la voix et de la vidéo et la mémoire nécessaire à chaque modèle sont donc inconnues.
+- **Historique.** L'app a environ deux mois et très peu d'évaluations lors de la consultation : une dans la boutique américaine et trois dans la boutique ukrainienne.
+- **Catalogue de modèles.** La fiche ne nomme pas la plupart des modèles proposés et ne dit pas lesquels sont réputés compatibles pour la vision, les images et l'audio. Le portfolio du développeur cite llama.cpp, MLX et Metal dans la liste technique de l'app.
+- App mobile officielle de LM Studio ; utilise MLX
+- iOS ou iPadOS 18.0 ou plus récent ; l'app pèse environ 149 Mo, et les modèles s'y ajoutent. La fiche qualifie les modèles audio de gros téléchargements et précise que la disponibilité et la vitesse dépendent de l'appareil, de l'espace libre et du modèle.
+- LLM Studio Go est-elle l'app LM Studio pour iPhone ?
+- Non. L'app mobile de LM Studio est Locally AI by LM Studio. LLM Studio Go vient du développeur Yevhenii Svistunov, et sa fiche n'indique aucun lien avec LM Studio.
+- LLM Studio Go peut-elle générer des vidéos sur iPhone ?
+- D'après la fiche, oui, en bêta depuis la version 1.3 : courtes vidéos verticales et clips à partir de texte sur les appareils avec au moins 6 Go de mémoire. Le développeur dit que c'est lent et gourmand en batterie. Nous ne l'avons pas testé.
+- LLM Studio Go est une app gratuite pour iPhone et iPad qui, selon sa fiche, exécute des modèles de chat, d'image, de voix, de musique, de synthèse vocale et de vidéo (bêta) sur l'appareil, avec une recherche web facultative et une API locale pour votre propre réseau. En face : aucun code source n'es
+- [LLM Studio Go sur l'App Store (Allemagne)](https://apps.apple.com/de/app/llm-studio-go/id6815311113) — description, historique des versions, configuration requise et achat intégré, consultés le 19 décembre 2026.
+- [LLM Studio Go sur l'App Store (États-Unis)](https://apps.apple.com/us/app/llm-studio-go/id6815311113) — étiquettes de confidentialité et prix américain, consultés le 19 décembre 2026.
+- [Politique de confidentialité](https://vans.wtf/llm-studio/privacy-ios.html) — traitement des données, publicité et achat, en vigueur depuis le 26 septembre 2026.
+- [Locally AI by LM Studio sur l'App Store](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692) — l'app mobile de LM Studio, consultée le 19 décembre 2026.
+- [LM Link dans Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) — utiliser LM Studio d'un ordinateur depuis un iPhone ou un iPad, consulté le 19 décembre 2026.
+- [Test de Locally AI](/fr/power-local-llm/locally-ai-review) — l'app officielle de LM Studio pour iPhone, iPad et Mac, qui exécute des modèles ouverts via MLX.
+- LLM Studio Goは、開発者Yevhenii Svistunov氏による無料の広告付きiPhone・iPadアプリです。GGUFおよびMLX形式のオープンモデルをダウンロードし、チャット、画像、音声、音楽、読み上げを端末上で生成します。[lmstudio.ai](https://lmstudio.ai)のデスクトップアプリ「LM Studio」とは別物です。このレビューは、9つのストアのApp Store掲載情報、バージョン履歴、開発者のプライバシーポリシーとサポートページを2026年12月19日に確認した内容に基づいています。PromptQuorumはアプリを実機で試していません。
+- LLM Studio Goレビュー：チャット・音声・画像・音楽・動画（ベータ）をローカルで動かす無料の広告付きiPhoneアプリ。LM Studioとは別物。価格と未確認点を整理。
+- LLM Studio Goレビュー：広告付き無料のローカルAIアプリ。音声・画像・音楽・動画（ベータ）に対応。LM Studioとは無関係。
+- **LLM Studio Go（1.3.3、2026年11月17日公開）は、掲載情報によれば、チャット・音声・画像・音楽のローカルAIを端末上で実行する無料のiPhone・iPadアプリです。** 広告があり、トラッキング用識別子が表示されています。LM Studioではなく、当サイトは未検証です。
+- 音声会話、音楽・歌の生成、読み上げに加え、バージョン1.3からはベータ版の動画生成に対応します。
+- 更新中：最新の1.3.3は2026年11月17日公開で、更新停止の警告はありません。
+- 実績：2026年12月19日時点で、米国のApp Storeの評価は1件（5点満点中1.0）、ウクライナのストアは3件（5.0）でした。日本、ドイツ、英国、フランス、スペイン、韓国、ブラジル、サウジアラビアのストアには評価がありませんでした。
+- 根拠：App Store掲載情報、バージョン履歴、プライバシーポリシー、サポートページ、開発者のポートフォリオ（2026年12月19日に確認）。実機での検証はしていません。
+- **LLM Studio Goは、GGUFおよびMLX形式のオープンモデルをダウンロードし、チャット、画像生成、音声会話、音楽、読み上げ、ベータ版の動画生成のために端末上で実行するiPhone・iPadアプリです。** [App Storeの掲載情報](https://apps.apple.com/jp/app/llm-studio-go/id6815311113)は提供者をYevhenii Svistunov氏としており、そこからリンクされる開発者サイト[vans.wtf](https://vans.wtf)は「Eugene Svistunov」と題された個人のポートフォリオです。
+- **LM Studioではありません。** [LM Studio](https://lmstudio.ai)は別のデスクトップアプリ（[レビュー](/ja/power-local-llm/lm-studio-review)）で、同社のiPhoneアプリは[変更履歴](https://lmstudio.ai/changelog/lmstudio-v0.4.16)によれば「Locally」という名前です。LLM Studio Goの掲載情報や開発者のページには、LM Studioとの関係は記載されていません。開発者のサイトにはLLM Studio Goという名前のAndroidアプリ（[Googl
+- iPhone・iPad向けのLM Studioアプリはある？
+- **あります。LM Studio公式のモバイルアプリは[Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692)で、Element Labsが提供し、App Storeから無料で入手できます。LLM Studio Goは別の開発者のアプリです。** 掲載情報によれば、Locally AIはApple MLXを使ってiPhone・iPad上でオープンモデルを実行します。
+- [LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally)を使うと、パソコンのLM Studioで動いているモデルをiPhoneから利用できます。LM Studioによれば接続はエンドツーエンドで暗号化され、両方で同じアカウントへのサインインが必要で、接続の確立にはインターネットが要ります。
+- 確認したバージョン：1.3.3。App Storeのバージョン履歴では2026年11月17日の公開で、確認時点の最新アップデートです。そのため更新停止の警告は該当しません。専用の製品サイトは見つかりませんでした。vans.wtfは開発者のポートフォリオで、iOS版とAndroid版のLLM Studio Goを掲載し、iOS版のプライバシーポリシーとサポートページを置いています。掲載は2026年10月15日に始まり、10月16日から11月17日にかけて7つのバージョン（1.0.8、1.0.9、1.2、1.2.1、1.3、1.3.2、1.3.3）が公開されました。
+- 2026年12月19日に各国のApp Storeで表示されていた価格で、換算はしていません。この課金は定期購読ではなく、ポリシーによれば同じApple Accountで復元できます。中国のストアではアプリが見つかりませんでした。
+- **モデルライブラリ。** GGUFとMLXのモデルを検索し、手持ちのファイルを取り込み、ダウンロードを管理できます。ポリシーはダウンロード元としてHugging Faceを挙げており、アプリは端末でのモデルの実行速度を測定できます。 バージョン1.3.2からは、Gemma 4の推論過程が回答と分けて表示され、取り込んだGGUFモデルの量子化も表示されます。
+- **動画（ベータ、1.3から）。** 動画スタジオは、アイデアから短い縦型動画を作ります。チャットモデルが台本を書き、ナレーション、音楽、生成したシーンを組み合わせます。FastWanモデルは文章の説明から短いクリップを生成します。動画にはメモリ6 GB以上の端末が必要で、開発者によれば生成は遅く、電池を多く消費し、端末が熱くなります。
+- **プライバシーポリシー（冒頭の施行日は2026年9月26日、2026年12月19日に確認）によれば、プロンプト、返答、添付した文書や画像、生成した画像、チャット履歴、モデル、設定は端末上で処理・保存され、LLM Studio Goのアカウントも別個の分析SDKもありません。音声の録音、音声データ、動画についての記載はありません。** モデルのダウンロードではHugging Face、場合によってはミラーのhf-mirror.comに接続し、IPアドレスなど通常の接続情報が送られます。Webアクセスをオンにすると、メッセージ内のリンクは直接読み込まれ、チャットの地球アイコンをオンにするとDuc
+- **広告が最大のプライバシー上のトレードオフです。** ポリシーによれば、Googleの同意確認と、該当する場合はAppleのApp Tracking Transparencyの確認を経て、Google AdMobが広告を表示することがあります。Googleとその提携先は、IPアドレス、おおよその位置情報、デバイスや広告の識別子、広告操作、診断データを処理することがありますが、アプリはプロンプト、返答、画像、チャット履歴、モデルファイルを広告目的でGoogleに送りません。開発者が申告し、Appleが検証していないApp Storeのプライバシー表示では、トラッキングに使われるデータとして識別
+- **実際の動作。** PromptQuorumはアプリを実行していないため、回答の質、速度、電池の消費、音楽・音声・動画の品質、各モデルに必要なメモリは不明です。
+- **実績。** アプリは公開約2か月で、確認時点の評価はごくわずかでした（米国のストアに1件、ウクライナのストアに3件）。
+- **モデルカタログ。** 掲載情報には提供モデルの大半が示されておらず、画像対応・画像生成・音声でどれが「対応」「互換」なのかも分かりません。開発者のポートフォリオは、アプリの技術一覧にllama.cpp、MLX、Metalを挙げています。
+- LM Studio公式のモバイルアプリ。MLXで実行
+- iOSまたはiPadOS 18.0以降が必要です。アプリ本体は約149 MBで、モデルは別にかかります。掲載情報は、音声モデルは大きなダウンロードで、利用できるモデルと速度は端末、空き容量、モデルによると説明しています。
+- LLM Studio GoはiPhone版のLM Studioですか？
+- いいえ。LM Studioのモバイルアプリは「Locally AI by LM Studio」です。LLM Studio Goは開発者Yevhenii Svistunov氏のアプリで、掲載情報にLM Studioとの関係は記載されていません。
+- LLM Studio GoはiPhoneで動画を生成できますか？
+- 掲載情報によれば可能です。バージョン1.3からベータ版として、メモリ6 GB以上の端末で短い縦型動画やテキストからのクリップを作れます。開発者は遅く電池を多く使うとしています。当サイトは試していません。
+- LLM Studio Goは、掲載情報によれば、チャット・画像・音声・音楽・読み上げ・動画（ベータ）のモデルを端末上で動かせる無料のiPhone・iPadアプリで、任意のWeb検索と自宅ネットワーク向けのローカルAPIも備えています。一方で、ソースコードは公開されておらず、トラッキング用の識別子がプライバシー表示に挙げられたGoogle広告が表示され、確認時点では公開約2か月で評価もごくわずかで、PromptQuorumは試していません。1つの無料アプリでさまざまなローカル生成を試したく、広告を許容できる人に向いています。公開されたコードを求める人は[PocketPal AI](/ja/pow
+- [App StoreのLLM Studio Go（ドイツ）](https://apps.apple.com/de/app/llm-studio-go/id6815311113) — 説明、バージョン履歴、動作要件、アプリ内課金。2026年12月19日に確認。
+- [App StoreのLLM Studio Go（米国）](https://apps.apple.com/us/app/llm-studio-go/id6815311113) — プライバシー表示と米国価格。2026年12月19日に確認。
+- [プライバシーポリシー](https://vans.wtf/llm-studio/privacy-ios.html) — データの扱い、広告、課金。2026年9月26日施行。
+- [App StoreのLocally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692) — LM Studioのモバイルアプリ。2026年12月19日に確認。
+- [LocallyのLM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) — パソコンのLM StudioをiPhone・iPadから使う方法。2026年12月19日に確認。
+- [Locally AIレビュー](/ja/power-local-llm/locally-ai-review) — MLXでオープンモデルを動かす、LM Studio公式のiPhone・iPad・Mac向けアプリ。
+- O LLM Studio Go é um app gratuito e com anúncios para iPhone e iPad, do desenvolvedor Yevhenii Svistunov, que baixa modelos abertos nos formatos GGUF e MLX e gera chat, imagens, voz, música e leitura em voz alta no próprio aparelho. Não é o LM Studio, o aplicativo de desktop de [lmstudio.ai](https:/
+- Análise do LLM Studio Go: app grátis com anúncios para iPhone com chat, voz, imagens, música e vídeo em beta. Preços, rastreamento e pendências.
+- Análise do LLM Studio Go: app de IA local grátis para iPhone e iPad com anúncios, voz, imagens, música e vídeo em beta. Não é o LM Studio.
+- **O LLM Studio Go (1.3.3, 17 de novembro de 2026) é um app grátis para iPhone e iPad que, segundo sua página, roda IA local: chat, voz, imagens e música.** Exibe anúncios e declara identificadores de rastreamento. Não é o LM Studio, e a PromptQuorum não o testou.
+- Acrescenta conversa por voz, geração de música e canções, leitura em voz alta e, desde a versão 1.3, geração de vídeo em beta.
+- LM Studio no iPhone e iPad
+- Ativo: a versão 1.3.3 é de 17 de novembro de 2026; sem aviso de abandono.
+- Histórico: em 19 de dezembro de 2026, a App Store dos EUA mostrava uma avaliação (1,0 de 5) e a da Ucrânia três (5,0); as lojas da Alemanha, do Reino Unido, da França, da Espanha, do Japão, da Coreia do Sul, do Brasil e da Arábia Saudita não mostravam nenhuma.
+- Base: a página da App Store, o histórico de versões, a política de privacidade, a página de suporte e o portfólio do desenvolvedor, lidos em 19 de dezembro de 2026, sem teste prático.
+- **O LLM Studio Go é um app para iPhone e iPad que baixa modelos abertos nos formatos GGUF e MLX e os executa no aparelho para chat, geração de imagens, conversa por voz, música, leitura em voz alta e, em beta, vídeo.** A [página da App Store](https://apps.apple.com/br/app/llm-studio-go/id6815311113)
+- **Não é o LM Studio.** O [LM Studio](https://lmstudio.ai) é um aplicativo de desktop à parte ([análise](/pt/power-local-llm/lm-studio-review)) cujo app para iPhone se chama Locally, segundo seu [changelog](https://lmstudio.ai/changelog/lmstudio-v0.4.16); a página e os sites do desenvolvedor do LLM S
+- Existe um app do LM Studio para iPhone e iPad?
+- **Sim: o app móvel do LM Studio é o [Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692), grátis na App Store e publicado pela Element Labs; o LLM Studio Go é de outro desenvolvedor.** Segundo a página, o Locally AI executa modelos abertos no iPhone ou iPad c
+- Com o [LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally), ele também usa modelos que rodam no LM Studio do seu computador. O LM Studio afirma que a conexão é criptografada de ponta a ponta, exige a mesma conta nos dois e precisa de internet para ser estabelecida.
+- Versão analisada: 1.3.3, lançada em 17 de novembro de 2026 segundo o histórico de versões da App Store, que é a última atualização do projeto no momento da consulta; por isso nenhum aviso de projeto abandonado se aplica. Não foi encontrado um site próprio do produto: vans.wtf é o portfólio do desenv
+- Preços como exibidos em cada loja da App Store em 19 de dezembro de 2026, sem conversão. A compra não é uma assinatura e, segundo a política, pode ser restaurada com a mesma conta Apple. O app não foi encontrado na loja da China.
+- **Biblioteca de modelos.** Navegue por modelos GGUF e MLX, importe seus próprios arquivos e gerencie os downloads; a política cita o Hugging Face como origem dos downloads, e o app pode medir a velocidade de um modelo no seu aparelho. A versão 1.3.2 mostra o raciocínio do Gemma 4 separado da respost
+- **Vídeo (beta), desde a 1.3.** Um estúdio de vídeo transforma uma ideia em um vídeo vertical curto, com um modelo de chat que escreve o roteiro, narração, música e cenas geradas, e os modelos FastWan transformam uma descrição em um clipe curto. O vídeo exige um aparelho com pelo menos 6 GB de memóri
+- **A política de privacidade (com cabeçalho em vigor desde 26 de setembro de 2026, lida em 19 de dezembro de 2026) diz que prompts, respostas, documentos e imagens anexados, imagens geradas, histórico de chats, modelos e ajustes são processados e armazenados no aparelho, e que não há conta do LLM Stu
+- **Os anúncios são a principal concessão de privacidade.** Segundo a política, o Google AdMob pode exibi-los após a verificação de consentimento do Google e, quando aplicável, o pedido de transparência de rastreamento de apps da Apple; o Google e seus parceiros podem processar endereço IP, localizaçã
+- **Comportamento na prática.** A PromptQuorum não executou o app, então qualidade das respostas, velocidade, consumo de bateria, qualidade da música, da voz e do vídeo e a memória exigida por cada modelo são desconhecidos.
+- **Histórico.** O app tem cerca de dois meses e pouquíssimas avaliações na consulta: uma na loja dos EUA e três na da Ucrânia.
+- **Catálogo de modelos.** A página não nomeia a maioria dos modelos oferecidos nem diz quais contam como compatíveis para visão, imagens e áudio. O portfólio do desenvolvedor cita llama.cpp, MLX e Metal na lista técnica do app.
+- App móvel do próprio LM Studio; usa MLX
+- iOS ou iPadOS 18.0 ou posterior; o app tem cerca de 149 MB, e os modelos vêm além disso. A página chama os modelos de áudio de downloads grandes e diz que disponibilidade e velocidade dependem do aparelho, do espaço livre e do modelo.
+- O LLM Studio Go é o app do LM Studio para iPhone?
+- Não. O app móvel do LM Studio é o Locally AI by LM Studio. O LLM Studio Go é do desenvolvedor Yevhenii Svistunov, e sua página não indica ligação com o LM Studio.
+- O LLM Studio Go gera vídeo no iPhone?
+- Segundo a página, sim, em beta desde a versão 1.3: vídeos verticais curtos e clipes a partir de texto em aparelhos com pelo menos 6 GB de memória. O desenvolvedor diz que é lento e gasta muita bateria. Não testamos.
+- O LLM Studio Go é um app gratuito para iPhone e iPad que, segundo sua página, executa modelos de chat, imagem, voz, música, leitura em voz alta e vídeo (beta) no aparelho, com busca na web opcional e uma API local para a sua própria rede. Em contrapartida, nenhum código-fonte é publicado, exibe anún
+- [LLM Studio Go na App Store (Alemanha)](https://apps.apple.com/de/app/llm-studio-go/id6815311113) — descrição, histórico de versões, requisitos e compra dentro do app, consultados em 19 de dezembro de 2026.
+- [LLM Studio Go na App Store (Estados Unidos)](https://apps.apple.com/us/app/llm-studio-go/id6815311113) — rótulos de privacidade e preço nos EUA, consultados em 19 de dezembro de 2026.
+- [Política de privacidade](https://vans.wtf/llm-studio/privacy-ios.html) — tratamento de dados, anúncios e compra, em vigor desde 26 de setembro de 2026.
+- [Locally AI by LM Studio na App Store](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692) — o app móvel do LM Studio, consultado em 19 de dezembro de 2026.
+- [LM Link no Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) — como usar o LM Studio do computador pelo iPhone ou iPad, consultado em 19 de dezembro de 2026.
+- [Análise do Locally AI](/pt/power-local-llm/locally-ai-review) — o app do próprio LM Studio para iPhone, iPad e Mac, que executa modelos abertos via MLX.
+- LLM Studio Go تطبيق مجاني بإعلانات لأجهزة iPhone وiPad من المطوّر Yevhenii Svistunov، يُنزّل نماذج مفتوحة بصيغتي GGUF وMLX ويولّد الدردشة والصور والصوت والموسيقى والقراءة الصوتية على الجهاز نفسه. وهو ليس LM Studio، تطبيق سطح المكتب من [lmstudio.ai](https://lmstudio.ai). تعتمد هذه المراجعة على صفحة ا
+- مراجعة LLM Studio Go: تطبيق مجاني بإعلانات على iPhone للدردشة والصوت والصور والموسيقى والفيديو التجريبي محليًا. الأسعار والتتبع وما لم نتحقق منه.
+- مراجعة LLM Studio Go: تطبيق ذكاء اصطناعي محلي مجاني بإعلانات مع الصوت والصور والموسيقى والفيديو التجريبي. لا علاقة له بـ LM Studio.
+- **LLM Studio Go (1.3.3، 17 نوفمبر 2026) تطبيق مجاني لـ iPhone وiPad يشغّل، بحسب صفحته، ذكاءً محليًا للدردشة والصوت والصور والموسيقى.** يعرض إعلانات ويذكر معرّفات تتبع. وهو ليس LM Studio، ولم تختبره PromptQuorum.
+- يضيف المحادثة الصوتية وتوليد الموسيقى والأغاني والقراءة الصوتية، ومنذ الإصدار 1.3 توليد الفيديو بنسخة تجريبية.
+- LM Studio على iPhone وiPad
+- نشط: الإصدار 1.3.3 بتاريخ 17 نوفمبر 2026؛ لا تحذير توقف.
+- السجل: في 19 ديسمبر 2026 أظهر متجر App Store الأمريكي تقييمًا واحدًا (1.0 من 5) وأظهر المتجر الأوكراني ثلاثة (5.0)؛ ولم تظهر تقييمات في متاجر ألمانيا وبريطانيا وفرنسا وإسبانيا واليابان وكوريا الجنوبية والبرازيل والسعودية.
+- الأساس: صفحة التطبيق في App Store وسجل الإصدارات وسياسة الخصوصية وصفحة الدعم وملف أعمال المطوّر، اطّلعنا عليها في 19 ديسمبر 2026 دون اختبار عملي.
+- **LLM Studio Go تطبيق لأجهزة iPhone وiPad يُنزّل نماذج مفتوحة بصيغتي GGUF وMLX ويشغّلها على الجهاز للدردشة وتوليد الصور والمحادثة الصوتية والموسيقى والقراءة الصوتية، وتوليد الفيديو تجريبيًا.** تذكر [صفحة App Store](https://apps.apple.com/sa/app/llm-studio-go/id6815311113) أن الناشر هو Yevhenii Svist
+- **هو ليس LM Studio.** [LM Studio](https://lmstudio.ai) تطبيق سطح مكتب مختلف ([مراجعة](/ar/power-local-llm/lm-studio-review)) يُسمّى تطبيقه على iPhone «Locally» بحسب [سجل التغييرات](https://lmstudio.ai/changelog/lmstudio-v0.4.16) لديه؛ ولا تذكر صفحة LLM Studio Go ولا صفحات مطوّرها أي صلة به. ويعرض مو
+- هل يوجد تطبيق LM Studio لأجهزة iPhone وiPad؟
+- **نعم: تطبيق LM Studio للجوال هو [Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692)، وهو مجاني في App Store وتنشره Element Labs؛ أما LLM Studio Go فمن مطوّر آخر.** وبحسب صفحته يشغّل Locally AI نماذج مفتوحة على iPhone أو iPad بتقنية Apple MLX.
+- ويمكنه عبر [LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) استخدام النماذج التي تعمل في LM Studio على حاسوبك أيضًا. وتقول LM Studio إن الاتصال مشفّر من طرف إلى طرف، ويتطلب الحساب نفسه في التطبيقين واتصالًا بالإنترنت لإنشائه.
+- الإصدار الذي راجعناه: 1.3.3، وصدر في 17 نوفمبر 2026 بحسب سجل إصدارات App Store، وهو آخر تحديث وقت الاطلاع، فلا ينطبق تحذير المشروع المتوقف. لم يُعثر على موقع مخصص للمنتج: vans.wtf هو ملف أعمال المطوّر، ويعرض LLM Studio Go لنظامي iOS وAndroid، ويستضيف سياسة الخصوصية لنسخة iOS وصفحة الدعم. ظهرت الصفحة
+- الأسعار كما ظهرت في كل متجر App Store في 19 ديسمبر 2026 دون تحويل. الشراء ليس اشتراكًا ويمكن استعادته بحسب السياسة بحساب Apple نفسه. ولم يُعثر على التطبيق في متجر الصين.
+- **مكتبة النماذج.** تصفّح نماذج GGUF وMLX واستيراد ملفاتك الخاصة وإدارة التنزيلات؛ وتذكر السياسة Hugging Face مصدرًا للتنزيل، ويستطيع التطبيق قياس سرعة تشغيل النموذج على جهازك. يعرض الإصدار 1.3.2 تفكير نموذج Gemma 4 منفصلًا عن الإجابة، ويُظهر مستوى التكميم لنماذج GGUF المستوردة.
+- **الفيديو (تجريبي)، منذ 1.3.** يحوّل استوديو الفيديو فكرة إلى فيديو عمودي قصير، إذ يكتب نموذج دردشة النص وتُضاف إليه قراءة صوتية وموسيقى ومشاهد مولَّدة، وتحوّل نماذج FastWan الوصف النصي إلى مقطع قصير. يحتاج الفيديو إلى جهاز بذاكرة لا تقل عن 6 GB؛ ويقول المطوّر إنه بطيء ويستهلك البطارية كثيرًا ويرفع 
+- **تقول سياسة الخصوصية (المدوَّن في رأسها أنها سارية من 26 سبتمبر 2026، واطّلعنا عليها في 19 ديسمبر 2026) إن الأوامر والردود والمستندات والصور المرفقة والصور المولَّدة وسجل الدردشة والنماذج والإعدادات تُعالج وتُخزَّن على الجهاز، وإنه لا يوجد حساب لـ LLM Studio Go ولا حزمة SDK منفصلة للتحليلات. ولا تذ
+- **الإعلانات هي أهم تنازل في الخصوصية.** بحسب السياسة قد تعرضها Google AdMob بعد التحقق من موافقة Google، وعند الاقتضاء نافذة شفافية تتبع التطبيقات من Apple؛ وقد تعالج Google وشركاؤها عنوان IP والموقع التقريبي ومعرّفات الجهاز أو الإعلانات وتفاعلات الإعلانات وبيانات التشخيص، بينما لا يرسل التطبيق إلى 
+- **السلوك العملي.** لم تشغّل PromptQuorum التطبيق، فجودة الإجابات والسرعة واستهلاك البطارية وجودة الموسيقى والصوت والفيديو والذاكرة التي يحتاجها كل نموذج غير معروفة.
+- **السجل.** عمر التطبيق نحو شهرين وكانت تقييماته قليلة جدًا وقت الاطلاع: تقييم واحد في المتجر الأمريكي وثلاثة في الأوكراني.
+- **كتالوج النماذج.** لا تذكر الصفحة معظم النماذج المعروضة ولا أيّها يُعد مدعومًا أو متوافقًا للرؤية والصور والصوت. ويذكر ملف أعمال المطوّر llama.cpp وMLX وMetal ضمن قائمة تقنيات التطبيق.
+- تطبيق LM Studio الرسمي للجوال، يعمل بـ MLX
+- نظام iOS أو iPadOS 18.0 أو أحدث؛ وحجم التطبيق نحو 149 MB وتُضاف إليه النماذج. تصف الصفحة نماذج الصوت بأنها تنزيلات كبيرة وتقول إن التوافر والسرعة يعتمدان على الجهاز والمساحة الحرة والنموذج.
+- هل LLM Studio Go هو تطبيق LM Studio لـ iPhone؟
+- لا. تطبيق LM Studio للجوال هو Locally AI by LM Studio. أما LLM Studio Go فمن المطوّر Yevhenii Svistunov، ولا تذكر صفحته أي صلة بـ LM Studio.
+- هل يستطيع LLM Studio Go توليد الفيديو على iPhone؟
+- بحسب الصفحة نعم، بنسخة تجريبية منذ الإصدار 1.3: فيديوهات عمودية قصيرة ومقاطع من النص على أجهزة بذاكرة لا تقل عن 6 GB. ويقول المطوّر إنه بطيء ويستهلك البطارية كثيرًا. ولم نختبره.
+- LLM Studio Go تطبيق مجاني لأجهزة iPhone وiPad يشغّل، بحسب صفحته، نماذج الدردشة والصور والصوت والموسيقى والقراءة الصوتية والفيديو (تجريبيًا) على الجهاز، مع بحث ويب اختياري وواجهة API محلية لشبكتك الخاصة. في المقابل لا تُنشر شيفرة مصدرية، ويعرض إعلانات Google تذكر تصنيفات الخصوصية في App Store معرّفات
+- [LLM Studio Go في App Store (ألمانيا)](https://apps.apple.com/de/app/llm-studio-go/id6815311113) — الوصف وسجل الإصدارات والمتطلبات والشراء داخل التطبيق، اطّلعنا عليها في 19 ديسمبر 2026.
+- [LLM Studio Go في App Store (الولايات المتحدة)](https://apps.apple.com/us/app/llm-studio-go/id6815311113) — تصنيفات الخصوصية والسعر الأمريكي، اطّلعنا عليها في 19 ديسمبر 2026.
+- [سياسة الخصوصية](https://vans.wtf/llm-studio/privacy-ios.html) — معالجة البيانات والإعلانات والشراء، سارية من 26 سبتمبر 2026.
+- [Locally AI by LM Studio في App Store](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692) — تطبيق LM Studio للجوال، اطّلعنا عليه في 19 ديسمبر 2026.
+- [LM Link في Locally](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) — استخدام LM Studio على الحاسوب من iPhone أو iPad، اطّلعنا عليه في 19 ديسمبر 2026.
+- [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review) — تطبيق LM Studio الرسمي لأجهزة iPhone وiPad وMac، ويشغّل نماذج مفتوحة عبر MLX.
+- LLM Studio Go 是开发者 Yevhenii Svistunov 推出的免费、含广告的 iPhone 和 iPad 应用，可下载 GGUF 和 MLX 格式的开放模型，并在设备上生成聊天、图像、语音、音乐和朗读。它不是 [lmstudio.ai](https://lmstudio.ai) 的桌面应用 LM Studio。本评测基于九个地区 App Store 的应用页面、版本历史，以及开发者的隐私政策和支持页面（2026 年 12 月 19 日查阅）；PromptQuorum 没有实际测试过这款应用。
+- LLM Studio Go 评测：免费、含广告的 iPhone 和 iPad 应用，本地运行聊天、语音、图像、音乐和测试版视频。价格、追踪标签与未能核实的内容。
+- LLM Studio Go 评测：含广告的免费本地 AI 应用，支持语音、图像、音乐和测试版视频。与 LM Studio 无关。隐私标签与局限。
+- **LLM Studio Go（1.3.3，2026 年 11 月 17 日发布）是一款免费的 iPhone 和 iPad 应用，据其应用页面，可在设备上运行聊天、语音、图像和音乐等本地 AI。** 应用含广告，并列出追踪标识符。它不是 LM Studio，PromptQuorum 未做测试。
+- 支持语音对话、音乐和歌曲生成、朗读，并从 1.3 版起提供测试版视频生成。
+- iPhone 和 iPad 上的 LM Studio
+- 仍在更新：1.3.3 版发布于 2026 年 11 月 17 日，不适用停更警告。
+- 口碑：2026 年 12 月 19 日，美国区 App Store 显示 1 条评分（1.0 分，满分 5 分），乌克兰区显示 3 条（5.0 分）；德国、英国、法国、西班牙、日本、韩国、巴西和沙特阿拉伯区均没有评分。
+- 依据：App Store 应用页面、版本历史、隐私政策、支持页面和开发者作品集，均于 2026 年 12 月 19 日查阅，未做实际测试。
+- **LLM Studio Go 是一款 iPhone 和 iPad 应用，可下载 GGUF 和 MLX 格式的开放模型，并在设备上运行，用于聊天、图像生成、语音对话、音乐、朗读以及测试版视频生成。** [App Store 页面](https://apps.apple.com/us/app/llm-studio-go/id6815311113)将 Yevhenii Svistunov 列为发布者；页面链接的开发者网站 [vans.wtf](https://vans.wtf) 是一个个人作品集，标题为“Eugene Svistunov”。
+- **它不是 LM Studio。** [LM Studio](https://lmstudio.ai) 是另一款桌面应用（[评测](/zh/power-local-llm/lm-studio-review)），据其[更新日志](https://lmstudio.ai/changelog/lmstudio-v0.4.16)，它的 iPhone 应用名为 Locally；LLM Studio Go 的应用页面和开发者页面均未说明与其有任何关联。开发者网站还展示了一款名为 LLM Studio Go 的 Android 应用（[Google Play](https://play.google.com
+- iPhone 和 iPad 上有 LM Studio 应用吗？
+- **有。LM Studio 的官方移动应用是 [Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692)，由 Element Labs 发布，可在 App Store 免费下载；LLM Studio Go 来自另一位开发者。** 据其应用页面，Locally AI 借助 Apple MLX 在 iPhone 或 iPad 上运行开放模型。
+- 通过 [LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally)，它还能使用电脑上 LM Studio 运行的模型。LM Studio 称该连接采用端到端加密，两端需登录同一账号，建立连接需要联网。
+- 评测版本：1.3.3，据 App Store 版本历史发布于 2026 年 11 月 17 日，这是查阅时的最新更新，因此不适用“项目已停止更新”的警告。未找到独立的产品网站：vans.wtf 是开发者的作品集，列出了 iOS 和 Android 版 LLM Studio Go，并托管着 iOS 版隐私政策和支持页面。应用页面于 2026 年 10 月 15 日上线，10 月 16 日至 11 月 17 日先后发布了七个版本（1.0.8、1.0.9、1.2、1.2.1、1.3、1.3.2、1.3.3）。
+- 价格为 2026 年 12 月 19 日各地区 App Store 显示的价格，未做换算。该购买不是订阅，根据政策可用同一个 Apple 账户恢复。在中国区商店未找到该应用。
+- **模型库。** 可浏览 GGUF 和 MLX 模型、导入自己的文件并管理下载；隐私政策提到下载来源为 Hugging Face，应用还能测量模型在你设备上的运行速度。 1.3.2 版将 Gemma 4 的推理过程与回答分开显示，并显示导入的 GGUF 模型的量化级别。
+- **视频（测试版，1.3 版起）。** 视频工作室可把一个想法做成竖屏短视频：聊天模型撰写脚本，再配上旁白、音乐和生成的画面；FastWan 模型可根据文字描述生成短片段。视频功能需要内存至少 6 GB 的设备；开发者称生成速度慢、耗电大且设备会发热。
+- **隐私政策（页首标注 2026 年 9 月 26 日生效，2026 年 12 月 19 日查阅）称，提示词、回复、附加的文档和图片、生成的图像、聊天记录、模型和设置都在设备上处理和保存，没有 LLM Studio Go 账号，也没有单独的分析 SDK。政策未提及语音录音、音频或视频。** 下载模型时会连接 Hugging Face，或在使用时连接镜像站 hf-mirror.com，对方会收到 IP 地址等常规连接数据。开启网络访问后，应用会直接读取你消息中的链接；聊天中的地球图标还会启用 DuckDuckGo 搜索，搜索词可能包含此前对话中的词语。可选的本地 API 需要访问密钥，但使用未加
+- **广告是最主要的隐私取舍。** 据政策，Google AdMob 可在检查 Google 同意状态后展示广告，适用时还会出现 Apple 的 App 跟踪透明度提示；Google 及其合作伙伴可能处理 IP 地址、大致位置、设备或广告标识符、广告互动和诊断数据，而应用不会为广告目的把提示词、回复、图片、聊天记录或模型文件发送给 Google。App Store 隐私标签由开发者提供、Apple 并未核实，其中列出：用于追踪你的数据为标识符；与你关联的数据为大致位置、浏览记录、标识符和使用数据（产品交互、广告数据），用途包括第三方广告和应用功能；诊断数据则不与你关联。拒绝追踪不会影响本地 AI
+- **实际表现。** PromptQuorum 没有运行这款应用，因此回答质量、速度、耗电、音乐、语音和视频的质量以及各模型所需内存均属未知。
+- **口碑。** 应用上线约两个月，查阅时评分极少：美国区 1 条，乌克兰区 3 条。
+- **模型目录。** 应用页面没有列出大部分可用模型，也没有说明哪些模型被视为支持或兼容视觉、图像和音频功能。开发者作品集在该应用的技术清单中列出了 llama.cpp、MLX 和 Metal。
+- LM Studio 官方移动应用，使用 MLX 运行
+- 需要 iOS 或 iPadOS 18.0 及以上；应用本身约 149 MB，模型另算。应用页面称音频模型下载较大，并说明可用性和速度取决于设备、剩余存储空间和所选模型。
+- LLM Studio Go 是 iPhone 版 LM Studio 吗？
+- 不是。LM Studio 的移动应用是 Locally AI by LM Studio。LLM Studio Go 出自开发者 Yevhenii Svistunov，其应用页面未说明与 LM Studio 有任何关联。
+- LLM Studio Go 能在 iPhone 上生成视频吗？
+- 据应用页面，可以：1.3 版起提供测试版功能，在内存至少 6 GB 的设备上生成竖屏短视频和文生视频片段。开发者称速度慢、耗电大。我们没有测试过。
+- LLM Studio Go 是一款免费的 iPhone 和 iPad 应用，据其应用页面，它在设备上运行聊天、图像、语音、音乐、朗读和视频（测试版）模型，并提供可选的网页搜索和面向自家网络的本地 API。但另一方面，它没有公开源代码，展示的 Google 广告在 App Store 隐私标签中列有追踪标识符，查阅时上线约两个月、评分极少，PromptQuorum 也没有测试过。它适合想用一个免费应用尝试多种本地生成功能并能接受广告的人；想要公开代码的读者可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)，偏好付费应用的读者可对
+- [App Store 上的 LLM Studio Go（德国）](https://apps.apple.com/de/app/llm-studio-go/id6815311113) — 描述、版本历史、系统要求和应用内购买，2026 年 12 月 19 日查阅。
+- [App Store 上的 LLM Studio Go（美国）](https://apps.apple.com/us/app/llm-studio-go/id6815311113) — 隐私标签和美国价格，2026 年 12 月 19 日查阅。
+- [隐私政策](https://vans.wtf/llm-studio/privacy-ios.html) — 数据处理、广告和购买，2026 年 9 月 26 日生效。
+- [App Store 上的 Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692) — LM Studio 的移动应用，2026 年 12 月 19 日查阅。
+- [Locally 中的 LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) — 在 iPhone 或 iPad 上使用电脑端 LM Studio，2026 年 12 月 19 日查阅。
+- [Locally AI 评测](/zh/power-local-llm/locally-ai-review) — LM Studio 官方的 iPhone、iPad 和 Mac 应用，通过 MLX 运行开放模型。
+- LLM Studio Go는 개발자 Yevhenii Svistunov가 만든 무료 광고 포함 iPhone·iPad 앱으로, GGUF와 MLX 형식의 오픈 모델을 내려받아 채팅, 이미지, 음성, 음악, 음성 읽기를 기기에서 생성합니다. [lmstudio.ai](https://lmstudio.ai)의 데스크톱 앱 LM Studio와는 다른 제품입니다. 이 리뷰는 아홉 개 스토어의 App Store 등록 정보, 버전 기록, 개발자의 개인정보 처리방침과 지원 페이지를 2026년 12월 19일에 확인한 내용을 바탕으로 합니다. PromptQu
+- LLM Studio Go 리뷰: 채팅, 음성, 이미지, 음악, 베타 영상을 로컬로 실행하는 무료 광고 포함 iPhone 앱. LM Studio와 별개. 가격과 미확인 사항 정리.
+- LLM Studio Go 리뷰: 광고가 있는 무료 로컬 AI 앱. 음성, 이미지, 음악, 베타 영상 지원. LM Studio와 무관.
+- **LLM Studio Go(1.3.3, 2026년 11월 17일)는 등록 정보에 따르면 채팅, 음성, 이미지, 음악용 로컬 AI를 기기에서 실행하는 무료 iPhone·iPad 앱입니다.** 광고가 있고 추적 식별자가 표시됩니다. LM Studio가 아니며 직접 테스트하지 않았습니다.
+- 음성 대화, 음악·노래 생성, 음성 읽기를 지원하며, 버전 1.3부터는 영상 생성이 베타로 추가되었습니다.
+- 업데이트 중: 1.3.3은 2026년 11월 17일 출시이며 중단 경고는 없습니다.
+- 실적: 2026년 12월 19일 기준 미국 App Store에는 평점 1개(5점 만점에 1.0), 우크라이나 스토어에는 3개(5.0)가 있었습니다. 한국, 독일, 영국, 프랑스, 스페인, 일본, 브라질, 사우디아라비아 스토어에는 평점이 없었습니다.
+- 근거: App Store 등록 정보, 버전 기록, 개인정보 처리방침, 지원 페이지, 개발자 포트폴리오(2026년 12월 19일 확인). 직접 테스트는 하지 않았습니다.
+- **LLM Studio Go는 GGUF와 MLX 형식의 오픈 모델을 내려받아 채팅, 이미지 생성, 음성 대화, 음악, 음성 읽기, 베타 영상 생성을 위해 기기에서 실행하는 iPhone·iPad 앱입니다.** [App Store 등록 정보](https://apps.apple.com/kr/app/llm-studio-go/id6815311113)는 게시자를 Yevhenii Svistunov로 표기하며, 여기에 연결된 개발자 사이트 [vans.wtf](https://vans.wtf)는 \"Eugene Svistunov\"라는 제목의 개인 
+- **LM Studio가 아닙니다.** [LM Studio](https://lmstudio.ai)는 별개의 데스크톱 애플리케이션([리뷰](/ko/power-local-llm/lm-studio-review))이며, [변경 기록](https://lmstudio.ai/changelog/lmstudio-v0.4.16)에 따르면 해당 회사의 iPhone 앱 이름은 Locally입니다. LLM Studio Go의 등록 정보와 개발자 페이지에는 LM Studio와의 관계가 적혀 있지 않습니다. 개발자 사이트에는 LLM Studio Go라는 이름의
+- iPhone·iPad용 LM Studio 앱이 있나요?
+- **있습니다. LM Studio의 공식 모바일 앱은 [Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692)이며, Element Labs가 배포하고 App Store에서 무료로 받을 수 있습니다. LLM Studio Go는 다른 개발자의 앱입니다.** 등록 정보에 따르면 Locally AI는 Apple MLX로 iPhone이나 iPad에서 오픈 모델을 실행합니다.
+- [LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally)를 쓰면 컴퓨터의 LM Studio에서 실행 중인 모델도 사용할 수 있습니다. LM Studio는 이 연결이 종단간 암호화되며, 양쪽에 같은 계정이 필요하고, 연결을 설정하려면 인터넷이 필요하다고 설명합니다.
+- 확인한 버전: 1.3.3. App Store 버전 기록에 따르면 2026년 11월 17일에 출시되었으며, 확인 시점의 최신 업데이트이므로 업데이트 중단 경고는 해당하지 않습니다. 전용 제품 웹사이트는 찾지 못했습니다. vans.wtf는 개발자의 포트폴리오로, iOS와 Android용 LLM Studio Go를 소개하며 iOS용 개인정보 처리방침과 지원 페이지를 호스팅합니다. 등록은 2026년 10월 15일에 나타났고, 10월 16일부터 11월 17일까지 일곱 개 버전(1.0.8, 1.0.9, 1.2, 1.2.1, 1.3, 1.3.2
+- 2026년 12월 19일 각 국가 App Store에 표시된 가격이며 환산하지 않았습니다. 이 구매는 구독이 아니며, 방침에 따르면 같은 Apple 계정으로 복원할 수 있습니다. 중국 스토어에서는 앱을 찾지 못했습니다.
+- **모델 라이브러리.** GGUF와 MLX 모델을 탐색하고, 직접 가진 파일을 가져오며, 다운로드를 관리합니다. 방침은 다운로드 출처로 Hugging Face를 명시하며, 앱은 모델이 내 기기에서 얼마나 빠르게 실행되는지 측정할 수 있습니다. 버전 1.3.2부터는 Gemma 4의 추론 과정이 답변과 분리되어 표시되고, 가져온 GGUF 모델의 양자화 수준도 표시됩니다.
+- **영상(베타, 1.3부터).** 영상 스튜디오는 아이디어를 짧은 세로 영상으로 만듭니다. 채팅 모델이 대본을 쓰고 내레이션, 음악, 생성한 장면이 더해지며, FastWan 모델은 글 설명을 짧은 클립으로 바꿉니다. 영상에는 메모리 6 GB 이상의 기기가 필요하고, 개발자에 따르면 느리고 배터리를 많이 쓰며 기기가 뜨거워집니다.
+- **개인정보 처리방침(상단에 2026년 9월 26일 시행으로 표기, 2026년 12월 19일 확인)에 따르면 프롬프트, 답변, 첨부한 문서와 이미지, 생성한 이미지, 채팅 기록, 모델, 설정은 기기에서 처리되고 저장되며, LLM Studio Go 계정도 별도의 분석 SDK도 없습니다. 음성 녹음, 오디오, 영상에 관한 언급은 없습니다.** 모델을 내려받을 때는 Hugging Face, 또는 사용하는 경우 미러 서버 hf-mirror.com에 연결되며, 이들은 IP 주소 같은 일반적인 연결 정보를 받습니다. 웹 접근을 켜면 앱이 메시
+- **광고가 가장 큰 개인정보 측면의 절충입니다.** 방침에 따르면 Google 동의 확인과 해당하는 경우 Apple의 앱 추적 투명성 안내를 거친 뒤 Google AdMob이 광고를 표시할 수 있습니다. Google과 파트너는 IP 주소, 대략적인 위치, 기기 또는 광고 식별자, 광고 상호작용, 진단 데이터를 처리할 수 있지만, 앱은 프롬프트, 답변, 이미지, 채팅 기록, 모델 파일을 광고 목적으로 Google에 보내지 않습니다. 개발자가 제공하고 Apple이 검증하지 않는 App Store 개인정보 표시에는 사용자를 추적하는 데 
+- **실제 동작.** PromptQuorum은 앱을 실행하지 않았으므로 답변 품질, 속도, 배터리 소모, 음악·음성·영상의 품질, 모델별 필요 메모리는 알 수 없습니다.
+- **실적.** 앱은 출시 약 두 달이며 확인 시점의 평점은 매우 적었습니다(미국 스토어 1개, 우크라이나 스토어 3개).
+- **모델 카탈로그.** 등록 정보에는 제공되는 모델 대부분이 나와 있지 않고, 비전·이미지·오디오에서 어떤 모델이 지원 또는 호환되는지도 없습니다. 개발자 포트폴리오는 앱의 기술 목록에 llama.cpp, MLX, Metal을 적고 있습니다.
+- LM Studio의 공식 모바일 앱, MLX로 실행
+- iOS 또는 iPadOS 18.0 이상이 필요합니다. 앱 자체는 약 149 MB이고 모델은 별도입니다. 등록 정보는 오디오 모델을 큰 다운로드라고 설명하며, 사용 가능 여부와 속도는 기기, 남은 저장 공간, 모델에 따라 달라진다고 밝힙니다.
+- LLM Studio Go가 iPhone용 LM Studio인가요?
+- 아닙니다. LM Studio의 모바일 앱은 Locally AI by LM Studio입니다. LLM Studio Go는 개발자 Yevhenii Svistunov의 앱이며, 등록 정보에 LM Studio와의 관계는 적혀 있지 않습니다.
+- LLM Studio Go로 iPhone에서 영상을 만들 수 있나요?
+- 등록 정보에 따르면 가능합니다. 버전 1.3부터 베타로, 메모리 6 GB 이상의 기기에서 짧은 세로 영상과 텍스트 기반 클립을 만듭니다. 개발자는 느리고 배터리를 많이 쓴다고 밝힙니다. 직접 테스트하지는 않았습니다.
+- LLM Studio Go는 등록 정보에 따르면 채팅, 이미지, 음성, 음악, 음성 읽기, 영상(베타) 모델을 기기에서 실행하는 무료 iPhone·iPad 앱이며, 선택 사항인 웹 검색과 내 네트워크용 로컬 API도 갖추고 있습니다. 반면 소스 코드가 공개되어 있지 않고, 개인정보 표시에 추적용 식별자가 나열된 Google 광고가 표시되며, 확인 시점에 출시 약 두 달에 평점도 매우 적었고, PromptQuorum이 테스트하지 않았습니다. 무료 앱 하나로 여러 종류의 로컬 생성을 써 보고 싶고 광고를 감수할 수 있는 사람에게 맞습니다
+- [App Store의 LLM Studio Go(독일)](https://apps.apple.com/de/app/llm-studio-go/id6815311113) — 설명, 버전 기록, 요구 사항, 앱 내 구매. 2026년 12월 19일 확인.
+- [App Store의 LLM Studio Go(미국)](https://apps.apple.com/us/app/llm-studio-go/id6815311113) — 개인정보 표시와 미국 가격. 2026년 12월 19일 확인.
+- [개인정보 처리방침](https://vans.wtf/llm-studio/privacy-ios.html) — 데이터 처리, 광고, 구매. 2026년 9월 26일 시행.
+- [App Store의 Locally AI by LM Studio](https://apps.apple.com/us/app/locally-ai-by-lm-studio/id6741426692) — LM Studio의 모바일 앱. 2026년 12월 19일 확인.
+- [Locally의 LM Link](https://lmstudio.ai/docs/lmlink/lmlink-in-locally) — iPhone·iPad에서 컴퓨터의 LM Studio 사용하기. 2026년 12월 19일 확인.
+- [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review) — MLX로 오픈 모델을 실행하는 LM Studio의 공식 iPhone·iPad·Mac용 앱.
