@@ -1,15 +1,16 @@
 // Local AI App Directory — EverShelf: self-hosted pantry manager with optional AI (Gemini, OpenAI or a local Llama server) for product identification, expiry OCR and recipes
 // (layer: self-hosted web app + Android kiosk, Smart home AI / Vision & OCR)
 // Added 2026-11-01 at the operator's request (link from localhosted.com). No maker outreach — independent PromptQuorum entry; no founder-review badge; not hands-on tested.
-// Facts verified 2026-11-01 against: evershelf.site (home page is rendered client-side; copy read from /js/i18n/copy.json: "free forever", "Inventory and history stay on your
+// Re-verified 2026-12-19 (latest release v2.3.5 and last push 2026-12-16, kiosk 1.7.39, default LLAMA_MODEL llama3.2 is text-only).
+// Facts first verified 2026-11-01 against: evershelf.site (home page is rendered client-side; copy read from /js/i18n/copy.json: "free forever", "Inventory and history stay on your
 // device or home server", "AI helpers are optional", "No telemetry", FAQ incl. the unrelated iOS app of the same name), the GitHub API and README/Wiki/.env.example/SECURITY.md/
 // docker-compose.yml/evershelf-kiosk README of dadaloop82/EverShelf (MIT, created 2026-03-10, latest release v1.16.16 published 2026-10-25, last push 2026-11-01, PHP + SQLite,
-// image ghcr.io/dadaloop82/evershelf:latest, kiosk APK evershelf-kiosk.apk under release tag kiosk-1.7.24 / kiosk-latest).
-// Last upstream update: 2026-11-01 (newer of latest release 2026-10-25 and last push) -> NOT stale (3-month rule).
+// image ghcr.io/dadaloop82/evershelf:latest, kiosk APK evershelf-kiosk.apk under release tag kiosk-1.7.39 / kiosk-latest).
+// Last upstream update: 2026-12-16 (release v2.3.5 and last push) -> NOT stale (3-month rule).
 // EverShelf is NOT an LLM app: it is a pantry/inventory manager whose AI parts are optional. AI_PROVIDER is exclusive: gemini | openai | llama (the "llama" provider is any
 // OpenAI-compatible endpoint, e.g. Ollama, llama.cpp, vLLM). Locality is therefore 'hybrid': data in a local SQLite file, AI local only if the Llama provider is configured.
-// Not stated in the sources read: which AI features work with a local Llama model (photo identification and expiry OCR need a vision model); the Wiki describes the AI
-// features as Gemini features. Demo at evershelf.site/demo uses cloud AI ("no install, full AI"). Open Food Facts is the documented fallback for unknown barcodes.
+// Per the source code, photo features also go to the Llama server, so it needs a vision-capable model. The public demo switches AI generation off.
+// Open Food Facts is the documented fallback for unknown barcodes.
 
 import type { ToolRecord } from './types'
 
@@ -25,7 +26,7 @@ export const app: ToolRecord = {
   license: 'MIT', // GitHub API + LICENSE
   price: 'free', // site: "free forever"; optional donations, no premium tiers (site copy), README v1.12.0: no advertising
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no RAM floor documented; a local Llama server needs its own hardware
-  stars: 149, // GitHub API stargazers_count, read 2026-11-01
+  stars: 164, // GitHub API stargazers_count, read 2026-12-19
   addedDate: '2026-11-01',
   status: 'listed',
   uses: ['agent', 'serve'],
@@ -37,7 +38,7 @@ export const app: ToolRecord = {
     web: 'https://evershelf.site',
   },
   installEffort: 'one-command',
-  installEvidence: 'README quick start checked 2026-11-01: git clone + cp .env.example .env + docker compose up -d (image ghcr.io/dadaloop82/evershelf:latest, UI on port 8080); no installer, store listing or desktop binary; the GitHub release list carries only the Android kiosk APK (evershelf-kiosk.apk, tag kiosk-1.7.24), which needs the server',
+  installEvidence: 'README quick start checked 2026-12-19: git clone + cp .env.example .env + docker compose up -d (image ghcr.io/dadaloop82/evershelf:latest, UI on port 8080); no installer, store listing or desktop binary; the GitHub release list carries only the Android kiosk APK (evershelf-kiosk.apk, tag kiosk-1.7.39), which needs the server',
   tagline: {
     en: 'Self-hosted pantry manager with barcode scanning, expiry tracking and shopping lists, whose AI (Gemini, OpenAI or your own Llama server) is optional',
     de: 'Selbst gehosteter Vorratsmanager mit Barcode-Scan, Ablaufverfolgung und Einkaufslisten, dessen KI (Gemini, OpenAI oder ein eigener Llama-Server) optional ist',
@@ -51,12 +52,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'evershelf-review',
   pqReview: {
-    date: '2026-11-01',
-    version: 'v1.16.16',
+    date: '2026-12-19',
+    version: 'v2.3.5',
     versionSourceUrl: 'https://github.com/dadaloop82/EverShelf/releases',
   },
-  verdict: 'Best for self-hosters who want a free, MIT-licensed pantry and expiry tracker with barcode scanning, a shopping list and Home Assistant or MCP hooks; the AI is optional and, unless you point it at your own Llama server, sends data to Gemini or OpenAI. Limited by a Docker setup with a hand-edited .env, an unverified claim set for the local-Llama route, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-11-01',
-  lastUpstreamUpdate: '2026-11-01', // GitHub API pushed_at 2026-11-01T16:48Z; latest release v1.16.16 published 2026-10-25
+  verdict: 'Best for self-hosters who want a free, MIT-licensed pantry and expiry tracker with barcode scanning, a shopping list and Home Assistant or MCP hooks; the AI is optional and, unless you point it at your own Llama server, sends data to Gemini or OpenAI. Limited by a Docker setup with a hand-edited .env, a vision model being needed for photos on the local-Llama route, and no hands-on testing by PromptQuorum.',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-16', // GitHub API pushed_at 2026-12-16; latest release v2.3.5 published 2026-12-16
   lastUpstreamUpdateSource: 'https://github.com/dadaloop82/EverShelf',
 }

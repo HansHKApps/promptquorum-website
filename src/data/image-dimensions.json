@@ -47149,6 +47149,11 @@
     "width": 1200,
     "height": 675
   },
+  "/images/prompt-chaining-basic-flow-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/prompt-chaining-basic-flow-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -47174,7 +47179,22 @@
     "width": 800,
     "height": 400
   },
+  "/images/prompt-chaining-basic-flow-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/prompt-chaining-basic-flow-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/prompt-chaining-basic-flow-zh.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/prompt-chaining-example-ar.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
@@ -47200,6 +47220,16 @@
     "height": 400
   },
   "/images/prompt-chaining-example-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/prompt-chaining-example-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/prompt-chaining-example-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
@@ -47254,6 +47284,11 @@
     "width": 1200,
     "height": 675
   },
+  "/images/prompt-chaining-patterns-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/prompt-chaining-patterns-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
@@ -47275,6 +47310,16 @@
     "height": 400
   },
   "/images/prompt-chaining-patterns-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/prompt-chaining-patterns-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/prompt-chaining-patterns-pt.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
