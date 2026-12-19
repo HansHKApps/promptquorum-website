@@ -2,8 +2,8 @@
 // Slug: murmur-review
 // Companion to: bark-tts-review, mlx-audio-review, local-llm-voice-audio-compared
 // Sources: the App Store listing (apps.apple.com/us/app/id6776807467, iTunes lookup API, per-storefront in-app prices), murmurapps.com and
-// murmurapps.com/privacy (last updated 2026-10-16), all checked 2026-10-24 — no hands-on testing. Pro prices are per-storefront
-// App Store prices (US $17.99, DE/ES/FR 19,99 EUR, JP JPY 3,000, KR KRW 29,000, BR R$ 79,90), never converted.
+// murmurapps.com/privacy (2026-10-16) and /terms (2026-10-04), all checked 2026-12-19 — no hands-on testing. Pro prices are per-storefront
+// App Store prices (US $12.99, DE/ES/FR 14,99 EUR, JP JPY 2,000, KR KRW 22,000, CN CNY 88, BR R$ 79,90), never converted.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -13,14 +13,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/murmur-review-hero-en.webp',
     title: 'Murmur Review: On-Device AI Music Generator for iPhone',
     seoTitle: 'Murmur Review: On-Device AI Music Generator for iPhone',
     intro:
-      'Murmur is an iPhone app by the independent developer [Konstantin Tabakov](https://murmurapps.com) that composes instrumental music for photos, videos and games, and says it generates every track on the phone after a one-time model download. It is free to download, with a one-time Pro unlock. This review is based on the App Store listing, the maker\'s website and its privacy policy, checked on 24 October 2026; PromptQuorum has not tested the app hands-on.',
+      'Murmur is an iPhone app by the independent developer [Konstantin Tabakov](https://murmurapps.com) that composes instrumental music for photos, videos and games, and says it generates every track on the phone after a one-time model download. It is free to download, with a one-time Pro unlock. This review is based on the App Store listing, the maker\'s website and its privacy policy, checked on 19 December 2026; PromptQuorum has not tested the app hands-on.',
     metaDescription:
       'Murmur review: iPhone app that composes instrumental AI music for photos, videos and games on the device. Free with a one-time Pro unlock; untested.',
     twitterDescription:
@@ -40,10 +40,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ai soundtrack for photos and videos',
       'murmur on-device ai music',
     ],
-    current_models_mentioned: ['Orpheus', 'Magenta RT'],
+    current_models_mentioned: ['Orpheus', 'Stable Audio 3 Medium', 'Magenta RT'],
     current_hardware_mentioned: ['iPhone', 'Apple Neural Engine', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Murmur (version 2.2.5, updated on 22 October 2026) is an iPhone app that composes instrumental music for your photos, videos and games on the device.** It is free to download and sells a one-time Pro unlock instead of a subscription. It produces no vocals, and every statement here comes from the App Store listing, the maker\'s site and its privacy policy.',
+      '**Murmur (version 2.2.11, updated on 1 December 2026) is an iPhone app that composes instrumental music for your photos, videos and games on the device.** It is free to download and sells a one-time Pro unlock instead of a subscription. It produces no vocals.',
     quickAnswerTop: {
       en: {
         question: 'Does Murmur really make AI music offline on the iPhone?',
@@ -55,7 +55,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Presets, Moments and Story Worlds give one-tap starting points.',
           'Exports include WAV files and videos with the new music.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -90,16 +90,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: version 2.2.5 was released on 22 October 2026 and the version history shows frequent releases since June, so no stale-project warning applies.',
+          'Maintenance: version 2.2.11 was released on 1 December 2026 and the version history shows frequent releases since June, so no stale-project warning applies.',
           'Engines: Orpheus for Score and standard tracks, Google\'s Magenta RT for Live mode, per the maker.',
-          'Cost: free tier with daily limits and a one-time Pro unlock; there is no subscription.',
+          'Cost: free tier with daily limits and a one-time Pro unlock ($12.99 on the US App Store on 19 December 2026); there is no subscription.',
           'Output: instrumental only, with no vocals or lyrics.',
-          'Maker: an independent developer, with no published source code.',
+          'Maker: an independent developer in Germany, with no published source code.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the App Store listing, the maker\'s website and privacy policy, checked on 24 October 2026. PromptQuorum has not installed, listened to or benchmarked the app, so sound quality is not assessed.',
+            text: 'This review is based on the App Store listing, the maker\'s website and privacy policy, checked on 19 December 2026. PromptQuorum has not installed, listened to or benchmarked the app, so sound quality is not assessed.',
           },
         ],
       },
@@ -108,7 +108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Is Murmur?',
         content: [
           '**Murmur is an AI music generator for iPhone that composes original instrumental tracks from presets, written scene descriptions or a photo or video you choose.** The App Store lists it as "Murmur: On-Device AI Music" in the Music category, from the seller Konstantin Tabakov, and the listing first appeared on 16 June 2026.',
-          'The maker says two engines do the work: Orpheus, described as powered by Stability AI, writes standard tracks and Score soundtracks, while Google\'s Magenta RT drives Live mode and stays selectable as a "Classic" engine. The App Store title varies by storefront, for example "Murmur: KI-Musik-Generator" in Germany and "Murmur: AI作曲・BGMメーカー" in Japan; all refer to the same app.',
+          'The maker says two engines do the work: Orpheus, described as powered by Stability AI, writes standard tracks and Score soundtracks, while Google\'s Magenta RT drives Live mode and stays selectable as a "Classic" engine. The App Store title varies by storefront, for example "Murmur: KI-Musik-Generator" in Germany and "Murmur: AI作曲・BGMメーカー" in Japan; all refer to the same app. The maker\'s terms (updated 4 October 2026) name the Orpheus model as Stable Audio 3 Medium, used under the Stability AI Community License.',
         ],
       },
       getIt: {
@@ -120,12 +120,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Option', 'How to get it'],
         rows: [
           { 'Option': 'iPhone', 'How to get it': '[Murmur on the App Store](https://apps.apple.com/app/id6776807467), free download with an in-app purchase' },
-          { 'Option': 'Murmur Pro', 'How to get it': 'One-time "Lifetime Unlock", $17.99 on the US storefront; no subscription' },
+          { 'Option': 'Murmur Pro', 'How to get it': 'One-time "Lifetime Unlock", $12.99 on the US storefront; no subscription' },
           { 'Option': 'Website', 'How to get it': '[murmurapps.com](https://murmurapps.com)' },
           { 'Option': 'Privacy policy', 'How to get it': '[murmurapps.com/privacy](https://murmurapps.com/privacy/)' },
           { 'Option': 'Source code', 'How to get it': 'Not published' },
         ],
-        note: 'Version reviewed: 2.2.5, released on 22 October 2026 per the App Store; the app is 75.9 MB before its model download. The listing also shows iPad, Mac with Apple silicon and Apple Vision compatibility, while the maker\'s site describes an iPhone app. Prices are from the US storefront and vary by country.',
+        note: 'Version reviewed: 2.2.11, released on 1 December 2026 per the App Store; the app is about 76 MB before its model download. The listing also shows iPad, Mac with Apple silicon and Apple Vision compatibility (designed for iPad, not verified for macOS), while the maker\'s site describes an iPhone app. Prices are from the US storefront and vary by country.',
       },
       requirements: {
         id: 'requirements',
@@ -136,13 +136,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Item', 'What the sources say'],
         rows: [
-          { 'Item': 'Operating system', 'What the sources say': 'iOS or iPadOS 26.0 or later per the App Store; the maker\'s FAQ says the Orpheus engine needs iOS 18 or later' },
-          { 'Item': 'Model download', 'What the sources say': 'About 2.1 GB for the full engine on iPhone 15 Pro and newer, about 1.2 GB (Orpheus Small) on older iPhones' },
+          { 'Item': 'Operating system', 'What the sources say': 'iOS or iPadOS 26.0 or later per the App Store and the maker\'s site' },
+          { 'Item': 'Model download', 'What the sources say': 'About 2.1 GB on iPhone 15 Pro and newer; about 1.2 GB (Orpheus Small, tracks up to 2 minutes) on older iPhones' },
           { 'Item': 'Scene suggestions', 'What the sources say': 'Need Apple Intelligence on iPhone 15 Pro or newer with iOS 27; Score still works with presets and prompts elsewhere' },
           { 'Item': 'Internet', 'What the sources say': 'Needed once to download the models, not for generating tracks afterwards' },
           { 'Item': 'Live sessions', 'What the sources say': 'Limited to a few minutes because of heat on the phone' },
         ],
-        note: 'The two operating-system figures differ between the listing and the site; the App Store entry is the one that decides whether the app installs, and the listing says nothing about RAM.',
+        note: 'iPhones with 4 GB of memory use the older Classic engine, per the maker. Wi-Fi is recommended for the first download.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -177,12 +177,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Score (new in 2.2).** Pick a photo or video, set a feeling such as epic or chill, and get a soundtrack that matches the clip length; you can keep or replace the original sound and retry without losing a take.',
-          '**Presets, Moments and Story Worlds.** More than 170 curated presets, 31 ready-made Moments such as birthdays and travel, and over 40 searchable cinematic moods.',
-          '**Live mode.** A continuous instrumental set composed second by second, which you steer by fading layers such as beat, bass, keys and strings in and out.',
-          '**Prompts and languages.** Custom scene prompts, with German, French, Spanish, Portuguese and Japanese prompts translated on the device; the App Store lists eleven interface languages.',
+          '**Presets, Moments and Story Worlds.** More than 200 presets with styles from over 30 countries, 31 ready-made Moments such as birthdays and travel, and over 40 searchable cinematic moods.',
+          '**Live mode.** A continuous instrumental set composed second by second, which you steer by fading layers such as beat, bass, keys and strings in and out. Free users get three 90-second sessions; with Pro a session usually runs a few minutes before the phone gets too warm.',
+          '**Prompts and languages.** Custom scene prompts in the app\'s 11 interface languages, translated on the device before the music is made.',
           '**Library and export.** Saved tracks can be edited and exported as WAV files, and finished videos can be saved, shared or posted to Instagram in 9:16 or 1:1.',
         ],
-        note: 'The Pro unlock lifts the free-tier limits: tracks up to 6 minutes, all presets, custom prompts, Live mode, WAV export and scoring full-length videos without a watermark.',
+        note: 'The Pro unlock lifts the free-tier limits: tracks up to 6 minutes, all presets, custom prompts, Live mode without the session cap, WAV export and scoring full-length videos without a watermark. The maker\'s release notes also say Pro buyers get its separate song app Lala free (iPhone 15 Pro or newer).',
       },
       privacy: {
         id: 'privacy',
@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Sound quality.** PromptQuorum did not listen to full tracks, so musical quality, variety and loop behaviour are not assessed; the examples on the site are the maker\'s own.',
           '**Licensing and rights.** The maker states that all tracks are royalty-free for commercial use and that the Orpheus model was trained on licensed and Creative Commons audio; PromptQuorum has not checked the engine licences, and this is not legal advice.',
-          '**Free-tier limits.** The FAQ gives three tracks a day of up to 30 seconds plus one free long track, while the pricing text speaks of unlimited fixed-length generations; the two are not reconciled.',
+          '**Free-tier limits.** The maker\'s site lists three tracks a day of up to 30 seconds, one longer trial track, one photo and one video score a day with a small Murmur mark, and three 90-second Live sessions; PromptQuorum has not checked these limits in the app.',
           '**Heat and battery.** The maker says Live sessions are limited by thermals; run time, battery drain and performance on older phones are untested.',
           '**Other devices.** The App Store listing shows iPad, Mac and Vision compatibility that the maker\'s site does not mention.',
         ],
@@ -226,8 +226,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'App': '[Bark](/power-local-llm/bark-tts-review)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Free / MIT', 'Key difference': 'Open-source speech model that can also produce sound effects and short music; a developer tool, not a phone app' },
           { 'App': '[MLX-Audio](/power-local-llm/mlx-audio-review)', 'Platforms': 'macOS (Apple silicon)', 'Price / license': 'Free / MIT', 'Key difference': 'Python library for speech generation and recognition on Macs; no music workflow' },
+          { 'App': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Platforms': 'iPhone, iPad', 'Price / license': 'Free + in-app purchase / closed', 'Key difference': 'Text-to-music with MusicGen on the device, instrumental, clips up to 30 seconds; runs on iOS 15 and later' },
+          { 'App': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Platforms': 'iPhone, iPad', 'Price / license': 'Free + in-app purchase / closed', 'Key difference': 'Prompt-to-audio on the device, including sound effects, with WAV export; needs iOS 18 or later' },
         ],
-        note: 'No other music-generation app has a PromptQuorum review yet, so these are the nearest on-device audio tools; confirm each app\'s current price, license and platforms on its own listing.',
+        note: 'Music Kitchen and Folie AI Audio are described from their App Store listings (checked 19 December 2026) and were not tested; Music Kitchen\'s free version shows ads. PromptQuorum has no review of either yet; confirm current price, license and platforms on each listing.',
       },
       faq: {
         id: 'faq',
@@ -239,15 +241,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Murmur write vocals or lyrics?',
-            a: 'No. The maker describes it as a pure instrumental generator aimed at background soundscapes, lo-fi beats and cinematic loops.',
+            a: 'No. The maker describes it as a pure instrumental generator aimed at background soundscapes, lo-fi beats and cinematic loops, and points to its separate app Lala for songs with singing.',
           },
           {
-            q: 'Why does the free tier look different in two places?',
-            a: 'The maker\'s FAQ lists three free tracks a day of up to 30 seconds plus one long track, while its pricing section describes unlimited generations at a fixed length. Check the limits inside the app before relying on either.',
+            q: 'What do I get without paying?',
+            a: 'Per the maker\'s site: three tracks a day of up to 30 seconds, one longer track to try, one photo and one video score a day of up to 30 seconds with a small "Made with Murmur" mark, and three 90-second Live sessions.',
           },
           {
             q: 'What does Pro cost outside the United States?',
-            a: 'On the App Store storefronts checked on 24 October 2026 the Lifetime Unlock was 19,99 € in Germany, Spain and France, ¥3,000 in Japan, ₩29,000 in South Korea and R$ 79,90 in Brazil, against $17.99 in the US.',
+            a: 'On the App Store storefronts checked on 19 December 2026 the Lifetime Unlock was 14,99 € in Germany, Spain and France, ¥2,000 in Japan, ₩22,000 in South Korea and R$ 79,90 in Brazil, against $12.99 in the US.',
+          },
+          {
+            q: 'Do I own the copyright to a Murmur track?',
+            a: 'Not automatically. The maker\'s terms say neither Murmur nor the model providers claim ownership and no licence fee is owed, but royalty-free does not mean exclusive copyright: music generated mainly from a prompt or preset generally is not protected on its own. The terms also forbid using the tracks to train AI models.',
+          },
+          {
+            q: 'Which iPhones does Murmur run on?',
+            a: 'Any iPhone with iOS 26 or later, per the maker. iPhone 15 Pro and newer get the full Orpheus engine, older iPhones get Orpheus Small with tracks up to 2 minutes, and iPhones with 4 GB of memory use the Classic engine.',
           },
         ],
       },
@@ -261,9 +271,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Murmur on the App Store](https://apps.apple.com/app/id6776807467) — description, version history, requirements, privacy labels and in-app purchase prices per storefront, checked 24 October 2026.',
-          '[Murmur website](https://murmurapps.com) — feature list, FAQ, engine descriptions and pricing text, checked 24 October 2026.',
+          '[Murmur on the App Store](https://apps.apple.com/app/id6776807467) — description, version history, requirements, privacy labels and in-app purchase prices per storefront, checked 19 December 2026.',
+          '[Murmur website](https://murmurapps.com) — feature list, FAQ, engine descriptions and pricing text, checked 19 December 2026.',
           '[Murmur privacy policy](https://murmurapps.com/privacy/) — data collection, third parties and opt-outs, last updated 16 October 2026.',
+          '[Murmur terms of service](https://murmurapps.com/terms/) — engine models, ownership of output and use limits, last updated 4 October 2026.',
+          'App Store listings of [Music Kitchen](https://apps.apple.com/app/id6760976893) and [Folie AI Audio](https://apps.apple.com/app/id6752224414) — features, requirements and purchase model, checked 19 December 2026.',
         ],
       },
       relatedReading: {
@@ -273,6 +285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bark Review](/power-local-llm/bark-tts-review) — a generative audio model that can add sound effects and music to speech.',
           '[MLX-Audio Review](/power-local-llm/mlx-audio-review) — speech generation and recognition on Apple silicon.',
           '[Voice and Audio Tools Compared](/power-local-llm/local-llm-voice-audio-compared) — the category comparison this review belongs to.',
+          '[Local AI on iPhone Guide](/power-local-llm/local-ai-on-iphone-guide) — what else runs on the phone itself.',
           '[Local LLM Software Directory](/directory) — the full catalogue of local AI tools.',
         ],
       },
@@ -286,7 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/murmur-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: '2026-10-24',
+      dateModified: '2026-12-19',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -314,14 +327,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/murmur-review-hero-de.webp',
     title: 'Murmur-Rezension: KI-Musikgenerator direkt auf dem iPhone',
     seoTitle: 'Murmur-Rezension: KI-Musik direkt auf dem iPhone erzeugen',
     intro:
-      'Murmur ist eine iPhone-App des unabhängigen Entwicklers [Konstantin Tabakov](https://murmurapps.com), die instrumentale Musik für Fotos, Videos und Spiele komponiert; laut Hersteller entsteht jeder Track nach einem einmaligen Modell-Download auf dem Telefon selbst. Der Download ist kostenlos, Pro wird einmalig freigeschaltet. Diese Rezension stützt sich auf den App-Store-Eintrag, die Website des Herstellers und seine Datenschutzerklärung, geprüft am 24. Oktober 2026; PromptQuorum hat die App nicht selbst getestet.',
+      'Murmur ist eine iPhone-App des unabhängigen Entwicklers [Konstantin Tabakov](https://murmurapps.com), die instrumentale Musik für Fotos, Videos und Spiele komponiert; laut Hersteller entsteht jeder Track nach einem einmaligen Modell-Download auf dem Telefon selbst. Der Download ist kostenlos, Pro wird einmalig freigeschaltet. Diese Rezension stützt sich auf den App-Store-Eintrag, die Website des Herstellers und seine Datenschutzerklärung, geprüft am 19. Dezember 2026; PromptQuorum hat die App nicht selbst getestet.',
     metaDescription:
       'Murmur-Rezension: iPhone-App, die instrumentale KI-Musik für Fotos, Videos und Spiele auf dem Gerät komponiert. Gratis, Pro als Einmalkauf; ungetestet.',
     twitterDescription:
@@ -341,10 +354,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ki soundtrack für fotos und videos',
       'murmur ki musik offline',
     ],
-    current_models_mentioned: ['Orpheus', 'Magenta RT'],
+    current_models_mentioned: ['Orpheus', 'Stable Audio 3 Medium', 'Magenta RT'],
     current_hardware_mentioned: ['iPhone', 'Apple Neural Engine', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Murmur (Version 2.2.5, aktualisiert am 22. Oktober 2026) ist eine iPhone-App, die instrumentale Musik für Ihre Fotos, Videos und Spiele direkt auf dem Gerät komponiert.** Der Download ist kostenlos, statt eines Abos gibt es eine einmalige Pro-Freischaltung. Gesang erzeugt die App nicht, und jede Aussage hier stammt aus dem App-Store-Eintrag, der Website des Herstellers und seiner Datenschutzerklärung.',
+      '**Murmur (Version 2.2.11, aktualisiert am 1. Dezember 2026) ist eine iPhone-App, die instrumentale Musik für Ihre Fotos, Videos und Spiele direkt auf dem Gerät komponiert.** Der Download ist kostenlos, statt eines Abos gibt es eine einmalige Pro-Freischaltung. Gesang erzeugt die App nicht.',
     quickAnswerTop: {
       de: {
         question: 'Erzeugt Murmur die KI-Musik wirklich offline auf dem iPhone?',
@@ -356,7 +369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Presets, Moments und Story Worlds bieten Startpunkte per Fingertipp.',
           'Exportiert werden WAV-Dateien und Videos mit der neuen Musik.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -391,16 +404,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Version 2.2.5 erschien am 22. Oktober 2026, und der Versionsverlauf zeigt seit Juni häufige Releases; ein Warnhinweis für veraltete Projekte entfällt daher.',
+          'Pflege: Version 2.2.11 erschien am 1. Dezember 2026, und der Versionsverlauf zeigt seit Juni häufige Releases; ein Warnhinweis für veraltete Projekte entfällt daher.',
           'Engines: laut Hersteller Orpheus für Score und normale Tracks, Googles Magenta RT für den Live-Modus.',
-          'Kosten: kostenlose Stufe mit Tageslimits und eine einmalige Pro-Freischaltung; ein Abo gibt es nicht.',
+          'Kosten: kostenlose Stufe mit Tageslimits und eine einmalige Pro-Freischaltung (14,99 € im deutschen App Store am 19. Dezember 2026); ein Abo gibt es nicht.',
           'Ausgabe: ausschließlich instrumental, ohne Gesang und ohne Liedtexte.',
-          'Hersteller: ein unabhängiger Entwickler, ohne veröffentlichten Quellcode.',
+          'Hersteller: ein unabhängiger Entwickler aus Deutschland, ohne veröffentlichten Quellcode.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension stützt sich auf den App-Store-Eintrag, die Website und die Datenschutzerklärung des Herstellers, geprüft am 24. Oktober 2026. PromptQuorum hat die App weder installiert noch angehört oder gemessen; die Klangqualität wird daher nicht bewertet.',
+            text: 'Diese Rezension stützt sich auf den App-Store-Eintrag, die Website und die Datenschutzerklärung des Herstellers, geprüft am 19. Dezember 2026. PromptQuorum hat die App weder installiert noch angehört oder gemessen; die Klangqualität wird daher nicht bewertet.',
           },
         ],
       },
@@ -409,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was ist Murmur?',
         content: [
           '**Murmur ist ein KI-Musikgenerator für das iPhone, der eigene Instrumental-Tracks aus Presets, schriftlichen Szenenbeschreibungen oder einem von Ihnen gewählten Foto oder Video komponiert.** Der App Store führt die App als „Murmur: On-Device AI Music“ in der Kategorie Musik, Anbieter ist Konstantin Tabakov, und der Eintrag erschien erstmals am 16. Juni 2026.',
-          'Laut Hersteller arbeiten zwei Engines: Orpheus, beschrieben als „powered by Stability AI“, schreibt normale Tracks und Score-Soundtracks, während Googles Magenta RT den Live-Modus antreibt und als „Classic“-Engine weiter auswählbar bleibt. Der Titel im App Store unterscheidet sich je nach Land, etwa „Murmur: KI-Musik-Generator“ in Deutschland und „Murmur: AI作曲・BGMメーカー“ in Japan; gemeint ist jeweils dieselbe App.',
+          'Laut Hersteller arbeiten zwei Engines: Orpheus, beschrieben als „powered by Stability AI“, schreibt normale Tracks und Score-Soundtracks, während Googles Magenta RT den Live-Modus antreibt und als „Classic“-Engine weiter auswählbar bleibt. Der Titel im App Store unterscheidet sich je nach Land, etwa „Murmur: KI-Musik-Generator“ in Deutschland und „Murmur: AI作曲・BGMメーカー“ in Japan; gemeint ist jeweils dieselbe App. Die Nutzungsbedingungen des Herstellers (Stand 4. Oktober 2026) nennen als Orpheus-Modell Stable Audio 3 Medium unter der Stability AI Community License.',
         ],
       },
       getIt: {
@@ -421,12 +434,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Option', 'Bezug'],
         rows: [
           { 'Option': 'iPhone', 'Bezug': '[Murmur im App Store](https://apps.apple.com/app/id6776807467), kostenloser Download mit In-App-Kauf' },
-          { 'Option': 'Murmur Pro', 'Bezug': 'Einmaliger „Lifetime Unlock“, 19,99 € (deutscher Store); kein Abo' },
+          { 'Option': 'Murmur Pro', 'Bezug': 'Einmaliger „Lifetime Unlock“, 14,99 € (deutscher Store); kein Abo' },
           { 'Option': 'Website', 'Bezug': '[murmurapps.com](https://murmurapps.com)' },
           { 'Option': 'Datenschutzerklärung', 'Bezug': '[murmurapps.com/privacy](https://murmurapps.com/privacy/)' },
           { 'Option': 'Quellcode', 'Bezug': 'Nicht veröffentlicht' },
         ],
-        note: 'Geprüfte Version: 2.2.5, laut App Store am 22. Oktober 2026 veröffentlicht; die App ist vor dem Modell-Download 75,9 MB groß. Der Eintrag nennt außerdem Kompatibilität mit iPad, Mac mit Apple Silicon und Apple Vision, während die Website des Herstellers eine iPhone-App beschreibt. Der Preis stammt aus dem deutschen App Store und variiert je nach Land.',
+        note: 'Geprüfte Version: 2.2.11, laut App Store am 1. Dezember 2026 veröffentlicht; die App ist vor dem Modell-Download rund 76 MB groß. Der Eintrag nennt außerdem Kompatibilität mit iPad, Mac mit Apple Silicon und Apple Vision (für das iPad entwickelt, nicht für macOS verifiziert), während die Website des Herstellers eine iPhone-App beschreibt. Der Preis stammt aus dem deutschen App Store und variiert je nach Land.',
       },
       requirements: {
         id: 'requirements',
@@ -437,13 +450,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Punkt', 'Angaben der Quellen'],
         rows: [
-          { 'Punkt': 'Betriebssystem', 'Angaben der Quellen': 'Laut App Store iOS oder iPadOS 26.0 oder neuer; laut FAQ des Herstellers braucht die Orpheus-Engine iOS 18 oder neuer' },
-          { 'Punkt': 'Modell-Download', 'Angaben der Quellen': 'Etwa 2,1 GB für die volle Engine ab iPhone 15 Pro, etwa 1,2 GB (Orpheus Small) auf älteren iPhones' },
+          { 'Punkt': 'Betriebssystem', 'Angaben der Quellen': 'iOS oder iPadOS 26.0 oder neuer laut App Store und Website des Herstellers' },
+          { 'Punkt': 'Modell-Download', 'Angaben der Quellen': 'Etwa 2,1 GB ab iPhone 15 Pro; etwa 1,2 GB (Orpheus Small, Tracks bis 2 Minuten) auf älteren iPhones' },
           { 'Punkt': 'Szenenvorschläge', 'Angaben der Quellen': 'Benötigen Apple Intelligence auf iPhone 15 Pro oder neuer mit iOS 27; Score funktioniert sonst weiter mit Presets und Prompts' },
           { 'Punkt': 'Internet', 'Angaben der Quellen': 'Einmal nötig für den Modell-Download, danach nicht zum Erzeugen von Tracks' },
           { 'Punkt': 'Live-Sitzungen', 'Angaben der Quellen': 'Wegen der Wärmeentwicklung am Telefon auf wenige Minuten begrenzt' },
         ],
-        note: 'Die beiden Angaben zum Betriebssystem unterscheiden sich zwischen Eintrag und Website; maßgeblich dafür, ob die App installiert werden kann, ist der App-Store-Eintrag, und zum Arbeitsspeicher sagt der Eintrag nichts.',
+        note: 'Laut Hersteller nutzen iPhones mit 4 GB Arbeitsspeicher die ältere Classic-Engine. Für den ersten Download wird WLAN empfohlen.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -478,12 +491,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Score (Vertonung, neu in 2.2).** Sie wählen ein Foto oder Video, legen eine Stimmung wie episch oder entspannt fest und erhalten einen Soundtrack in der Länge des Clips; den Originalton können Sie behalten oder ersetzen und neue Versuche starten, ohne einen Take zu verlieren.',
-          '**Presets, Moments und Story Worlds.** Mehr als 170 kuratierte Presets, 31 fertige Moments wie Geburtstage und Reisen sowie über 40 durchsuchbare cineastische Stimmungen.',
-          '**Live-Modus.** Ein durchgehendes Instrumental-Set, Sekunde für Sekunde komponiert, das Sie steuern, indem Sie Ebenen wie Beat, Bass, Keys und Streicher ein- und ausblenden.',
-          '**Prompts und Sprachen.** Eigene Szenen-Prompts, wobei deutsche, französische, spanische, portugiesische und japanische Prompts auf dem Gerät übersetzt werden; der App Store nennt elf Sprachen für die Oberfläche.',
+          '**Presets, Moments und Story Worlds.** Mehr als 200 Presets mit Stilen aus über 30 Ländern, 31 fertige Moments wie Geburtstage und Reisen sowie über 40 durchsuchbare cineastische Stimmungen.',
+          '**Live-Modus.** Ein durchgehendes Instrumental-Set, Sekunde für Sekunde komponiert, das Sie steuern, indem Sie Ebenen wie Beat, Bass, Keys und Streicher ein- und ausblenden. Kostenlos gibt es drei Sitzungen zu je 90 Sekunden; mit Pro läuft eine Sitzung meist einige Minuten, bis das Telefon zu warm wird.',
+          '**Prompts und Sprachen.** Eigene Szenen-Prompts in den 11 Oberflächensprachen der App, die vor dem Komponieren auf dem Gerät übersetzt werden.',
           '**Bibliothek und Export.** Gespeicherte Tracks lassen sich bearbeiten und als WAV-Dateien exportieren, fertige Videos können gespeichert, geteilt oder im Format 9:16 oder 1:1 auf Instagram gepostet werden.',
         ],
-        note: 'Die Pro-Freischaltung hebt die Grenzen der kostenlosen Stufe auf: Tracks bis 6 Minuten, alle Presets, eigene Prompts, Live-Modus, WAV-Export und die Vertonung ganzer Videos ohne Wasserzeichen.',
+        note: 'Die Pro-Freischaltung hebt die Grenzen der kostenlosen Stufe auf: Tracks bis 6 Minuten, alle Presets, eigene Prompts, Live-Modus ohne Sitzungslimit, WAV-Export und die Vertonung ganzer Videos ohne Wasserzeichen. Laut den Versionshinweisen erhalten Pro-Käufer außerdem die separate Song-App Lala des Herstellers kostenlos (ab iPhone 15 Pro).',
       },
       privacy: {
         id: 'privacy',
@@ -514,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Klangqualität.** PromptQuorum hat keine vollständigen Tracks angehört; musikalische Qualität, Abwechslung und Loop-Verhalten werden daher nicht bewertet. Die Beispiele auf der Website stammen vom Hersteller selbst.',
           '**Lizenzen und Rechte.** Der Hersteller gibt an, dass alle Tracks lizenzfrei kommerziell nutzbar sind und das Orpheus-Modell mit lizenziertem und Creative-Commons-Audio trainiert wurde; PromptQuorum hat die Lizenzen der Engines nicht geprüft, und dies ist keine Rechtsberatung.',
-          '**Grenzen der kostenlosen Stufe.** Die FAQ nennt drei Tracks pro Tag mit bis zu 30 Sekunden plus einen kostenlosen langen Track, während der Preistext von unbegrenzten Generierungen mit fester Länge spricht; beide Angaben sind nicht miteinander abgeglichen.',
+          '**Grenzen der kostenlosen Stufe.** Die Website nennt drei Tracks pro Tag mit bis zu 30 Sekunden, einen längeren Probetrack, je eine Foto- und eine Videovertonung pro Tag mit kleinem Murmur-Hinweis und drei Live-Sitzungen zu 90 Sekunden; PromptQuorum hat diese Grenzen nicht in der App geprüft.',
           '**Wärme und Akku.** Laut Hersteller sind Live-Sitzungen durch die Temperatur begrenzt; Laufzeit, Akkuverbrauch und Leistung auf älteren Telefonen sind ungetestet.',
           '**Andere Geräte.** Der App-Store-Eintrag nennt Kompatibilität mit iPad, Mac und Vision, die auf der Website des Herstellers nicht erwähnt wird.',
         ],
@@ -527,8 +540,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'App': '[Bark](/de/power-local-llm/bark-tts-review)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Kostenlos / MIT', 'Wichtigster Unterschied': 'Quelloffenes Sprachmodell, das auch Soundeffekte und kurze Musik erzeugen kann; ein Entwicklerwerkzeug, keine Smartphone-App' },
           { 'App': '[MLX-Audio](/de/power-local-llm/mlx-audio-review)', 'Plattformen': 'macOS (Apple Silicon)', 'Preis / Lizenz': 'Kostenlos / MIT', 'Wichtigster Unterschied': 'Python-Bibliothek für Sprachausgabe und Spracherkennung auf Macs; kein Musik-Workflow' },
+          { 'App': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Plattformen': 'iPhone, iPad', 'Preis / Lizenz': 'Gratis + In-App-Kauf / proprietär', 'Wichtigster Unterschied': 'Text-zu-Musik mit MusicGen auf dem Gerät, instrumental, Clips bis 30 Sekunden; läuft ab iOS 15' },
+          { 'App': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Plattformen': 'iPhone, iPad', 'Preis / Lizenz': 'Gratis + In-App-Kauf / proprietär', 'Wichtigster Unterschied': 'Prompt-zu-Audio auf dem Gerät, auch Soundeffekte, mit WAV-Export; ab iOS 18' },
         ],
-        note: 'Zu keiner anderen Musik-App gibt es bisher eine PromptQuorum-Rezension; dies sind daher die nächstliegenden Audio-Werkzeuge für das eigene Gerät. Prüfen Sie aktuellen Preis, Lizenz und Plattformen jeder App in ihrem eigenen Eintrag.',
+        note: 'Music Kitchen und Folie AI Audio sind nach ihren App-Store-Einträgen beschrieben (geprüft am 19. Dezember 2026) und wurden nicht getestet; die Gratisversion von Music Kitchen zeigt Werbung. Zu beiden gibt es noch keine PromptQuorum-Rezension; prüfen Sie Preis, Lizenz und Plattformen im jeweiligen Eintrag.',
       },
       faq: {
         id: 'faq',
@@ -540,15 +555,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Erzeugt Murmur Gesang oder Liedtexte?',
-            a: 'Nein. Der Hersteller beschreibt die App als reinen Instrumental-Generator für Hintergrundklänge, Lo-Fi-Beats und cineastische Loops.',
+            a: 'Nein. Der Hersteller beschreibt die App als reinen Instrumental-Generator für Hintergrundklänge, Lo-Fi-Beats und cineastische Loops und verweist für Songs mit Gesang auf seine separate App Lala.',
           },
           {
-            q: 'Warum ist die kostenlose Stufe an zwei Stellen unterschiedlich beschrieben?',
-            a: 'Die FAQ des Herstellers nennt drei kostenlose Tracks pro Tag mit bis zu 30 Sekunden plus einen langen Track, während der Preisabschnitt unbegrenzte Generierungen mit fester Länge beschreibt. Prüfen Sie die Grenzen in der App, bevor Sie sich auf eine der beiden Angaben verlassen.',
+            q: 'Was bekomme ich, ohne zu bezahlen?',
+            a: 'Laut Website des Herstellers: drei Tracks pro Tag mit bis zu 30 Sekunden, einen längeren Probetrack, je eine Foto- und eine Videovertonung pro Tag bis 30 Sekunden mit kleinem Hinweis „Made with Murmur“ und drei Live-Sitzungen zu 90 Sekunden.',
           },
           {
             q: 'Was kostet Pro außerhalb der USA?',
-            a: 'In den am 24. Oktober 2026 geprüften App-Store-Ländern kostete der Lifetime Unlock 19,99 € in Deutschland, Spanien und Frankreich, 3.000 ¥ in Japan, 29.000 ₩ in Südkorea und R$ 79,90 in Brasilien, gegenüber 17,99 $ in den USA.',
+            a: 'In den am 19. Dezember 2026 geprüften App-Store-Ländern kostete der Lifetime Unlock 14,99 € in Deutschland, Spanien und Frankreich, 2.000 ¥ in Japan, 22.000 ₩ in Südkorea und R$ 79,90 in Brasilien, gegenüber 12,99 $ in den USA.',
+          },
+          {
+            q: 'Gehört mir das Urheberrecht an einem Murmur-Track?',
+            a: 'Nicht automatisch. Laut Nutzungsbedingungen beanspruchen weder Murmur noch die Modellanbieter die Tracks, und es fällt keine Lizenzgebühr an. Lizenzfrei heißt aber nicht exklusives Urheberrecht: Musik, die vorwiegend aus einem Prompt oder Preset entsteht, ist für sich in der Regel nicht geschützt. Die GEMA erwähnen die Bedingungen nicht. Das Training von KI-Modellen mit den Tracks ist untersagt.',
+          },
+          {
+            q: 'Auf welchen iPhones läuft Murmur?',
+            a: 'Laut Hersteller auf jedem iPhone ab iOS 26. Ab iPhone 15 Pro gibt es die volle Orpheus-Engine, ältere iPhones nutzen Orpheus Small mit Tracks bis 2 Minuten, und iPhones mit 4 GB Arbeitsspeicher die Classic-Engine.',
           },
         ],
       },
@@ -562,9 +585,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Murmur im App Store](https://apps.apple.com/app/id6776807467) — Beschreibung, Versionsverlauf, Anforderungen, Datenschutzangaben und In-App-Kaufpreise je Land, geprüft am 24. Oktober 2026.',
-          '[Website von Murmur](https://murmurapps.com) — Funktionsliste, FAQ, Engine-Beschreibungen und Preistext, geprüft am 24. Oktober 2026.',
+          '[Murmur im App Store](https://apps.apple.com/app/id6776807467) — Beschreibung, Versionsverlauf, Anforderungen, Datenschutzangaben und In-App-Kaufpreise je Land, geprüft am 19. Dezember 2026.',
+          '[Website von Murmur](https://murmurapps.com) — Funktionsliste, FAQ, Engine-Beschreibungen und Preistext, geprüft am 19. Dezember 2026.',
           '[Datenschutzerklärung von Murmur](https://murmurapps.com/privacy/) — Datenerhebung, Drittanbieter und Abschaltmöglichkeiten, zuletzt aktualisiert am 16. Oktober 2026.',
+          '[Nutzungsbedingungen von Murmur](https://murmurapps.com/terms/) — Modelle, Rechte an den Ergebnissen und Nutzungsgrenzen, zuletzt aktualisiert am 4. Oktober 2026.',
+          'App-Store-Einträge von [Music Kitchen](https://apps.apple.com/app/id6760976893) und [Folie AI Audio](https://apps.apple.com/app/id6752224414) — Funktionen, Anforderungen und Bezahlmodell, geprüft am 19. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -574,6 +599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bark-Rezension](/de/power-local-llm/bark-tts-review) — ein generatives Audiomodell, das Sprache um Soundeffekte und Musik ergänzen kann.',
           '[MLX-Audio-Rezension](/de/power-local-llm/mlx-audio-review) — Sprachausgabe und Spracherkennung auf Apple Silicon.',
           '[Sprach- und Audio-Werkzeuge im Vergleich](/de/power-local-llm/local-llm-voice-audio-compared) — der Kategorievergleich, zu dem diese Rezension gehört.',
+          '[Leitfaden: Lokale KI auf dem iPhone](/de/power-local-llm/local-ai-on-iphone-guide) — was sonst noch direkt auf dem Telefon läuft.',
           '[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge.',
         ],
       },
@@ -583,14 +609,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/murmur-review-hero-es.webp',
     title: 'Reseña de Murmur: generador de música con IA en el iPhone',
     seoTitle: 'Reseña de Murmur: música con IA en el propio iPhone',
     intro:
-      'Murmur es una app para iPhone del desarrollador independiente [Konstantin Tabakov](https://murmurapps.com) que compone música instrumental para fotos, vídeos y juegos, y según su creador genera cada pista en el propio teléfono tras una descarga única del modelo. Se descarga gratis y ofrece un desbloqueo Pro de pago único. Esta reseña se basa en la ficha de la App Store, el sitio web del creador y su política de privacidad, comprobados el 24 de octubre de 2026; PromptQuorum no ha probado la app.',
+      'Murmur es una app para iPhone del desarrollador independiente [Konstantin Tabakov](https://murmurapps.com) que compone música instrumental para fotos, vídeos y juegos, y según su creador genera cada pista en el propio teléfono tras una descarga única del modelo. Se descarga gratis y ofrece un desbloqueo Pro de pago único. Esta reseña se basa en la ficha de la App Store, el sitio web del creador y su política de privacidad, comprobados el 19 de diciembre de 2026; PromptQuorum no ha probado la app.',
     metaDescription:
       'Reseña de Murmur: app de iPhone que compone música instrumental con IA para fotos, vídeos y juegos en el dispositivo. Gratis, con Pro de pago único.',
     twitterDescription:
@@ -610,10 +636,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'banda sonora con ia para fotos y vídeos',
       'murmur música ia en el dispositivo',
     ],
-    current_models_mentioned: ['Orpheus', 'Magenta RT'],
+    current_models_mentioned: ['Orpheus', 'Stable Audio 3 Medium', 'Magenta RT'],
     current_hardware_mentioned: ['iPhone', 'Apple Neural Engine', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Murmur (versión 2.2.5, actualizada el 22 de octubre de 2026) es una app para iPhone que compone en el propio dispositivo música instrumental para tus fotos, vídeos y juegos.** Se descarga gratis y vende un desbloqueo Pro de pago único en lugar de una suscripción. No genera voces, y todo lo que se afirma aquí procede de la ficha de la App Store, del sitio del creador y de su política de privacidad.',
+      '**Murmur (versión 2.2.11, actualizada el 1 de diciembre de 2026) es una app para iPhone que compone en el propio dispositivo música instrumental para tus fotos, vídeos y juegos.** Se descarga gratis y vende un desbloqueo Pro de pago único en lugar de una suscripción. No genera voces.',
     quickAnswerTop: {
       es: {
         question: '¿Murmur crea de verdad música con IA sin conexión en el iPhone?',
@@ -625,7 +651,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Los Presets, Moments y Story Worlds ofrecen puntos de partida con un toque.',
           'Puedes exportar archivos WAV y vídeos con la nueva música.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -660,16 +686,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: la versión 2.2.5 se publicó el 22 de octubre de 2026 y el historial de versiones muestra actualizaciones frecuentes desde junio, así que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Mantenimiento: la versión 2.2.11 se publicó el 1 de diciembre de 2026 y el historial de versiones muestra actualizaciones frecuentes desde junio, así que no se aplica ninguna advertencia de proyecto abandonado.',
           'Motores: Orpheus para Score y las pistas estándar, y Magenta RT de Google para el modo Live, según el creador.',
-          'Coste: nivel gratuito con límites diarios y un desbloqueo Pro de pago único; no hay suscripción.',
+          'Coste: nivel gratuito con límites diarios y un desbloqueo Pro de pago único (14,99 € en la App Store española el 19 de diciembre de 2026); no hay suscripción.',
           'Resultado: solo música instrumental, sin voces ni letras.',
-          'Creador: un desarrollador independiente, sin código fuente publicado.',
+          'Creador: un desarrollador independiente de Alemania, sin código fuente publicado.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en la ficha de la App Store, el sitio web del creador y su política de privacidad, comprobados el 24 de octubre de 2026. PromptQuorum no ha instalado, escuchado ni medido la app, así que no se evalúa la calidad del sonido.',
+            text: 'Esta reseña se basa en la ficha de la App Store, el sitio web del creador y su política de privacidad, comprobados el 19 de diciembre de 2026. PromptQuorum no ha instalado, escuchado ni medido la app, así que no se evalúa la calidad del sonido.',
           },
         ],
       },
@@ -678,7 +704,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '¿Qué es Murmur?',
         content: [
           '**Murmur es un generador de música con IA para iPhone que compone pistas instrumentales originales a partir de presets, descripciones escritas de una escena o una foto o un vídeo que elijas.** La App Store lo muestra como "Murmur: On-Device AI Music" en la categoría Música, con Konstantin Tabakov como vendedor, y la ficha apareció por primera vez el 16 de junio de 2026.',
-          'Según el creador, el trabajo lo hacen dos motores: Orpheus, descrito como impulsado por Stability AI, escribe las pistas estándar y las bandas sonoras de Score, mientras que Magenta RT de Google mueve el modo Live y sigue disponible como motor "Classic". El título en la App Store cambia según la tienda de cada país, por ejemplo "Murmur: KI-Musik-Generator" en Alemania y "Murmur: AI作曲・BGMメーカー" en Japón; todos se refieren a la misma app.',
+          'Según el creador, el trabajo lo hacen dos motores: Orpheus, descrito como impulsado por Stability AI, escribe las pistas estándar y las bandas sonoras de Score, mientras que Magenta RT de Google mueve el modo Live y sigue disponible como motor "Classic". El título en la App Store cambia según la tienda de cada país, por ejemplo "Murmur: KI-Musik-Generator" en Alemania y "Murmur: AI作曲・BGMメーカー" en Japón; todos se refieren a la misma app. Los términos del creador (actualizados el 4 de octubre de 2026) identifican el modelo de Orpheus como Stable Audio 3 Medium, usado con la Stability AI Community License.',
         ],
       },
       getIt: {
@@ -690,12 +716,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Opción', 'Cómo conseguirlo'],
         rows: [
           { 'Opción': 'iPhone', 'Cómo conseguirlo': '[Murmur en la App Store](https://apps.apple.com/app/id6776807467), descarga gratuita con compra dentro de la app' },
-          { 'Opción': 'Murmur Pro', 'Cómo conseguirlo': '"Lifetime Unlock" de pago único, 19,99 € (tienda española); sin suscripción' },
+          { 'Opción': 'Murmur Pro', 'Cómo conseguirlo': '"Lifetime Unlock" de pago único, 14,99 € (tienda española); sin suscripción' },
           { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[murmurapps.com](https://murmurapps.com)' },
           { 'Opción': 'Política de privacidad', 'Cómo conseguirlo': '[murmurapps.com/privacy](https://murmurapps.com/privacy/)' },
           { 'Opción': 'Código fuente', 'Cómo conseguirlo': 'No publicado' },
         ],
-        note: 'Versión revisada: 2.2.5, publicada el 22 de octubre de 2026 según la App Store; la app ocupa 75.9 MB antes de descargar el modelo. La ficha también indica compatibilidad con iPad, Mac con Apple silicon y Apple Vision, mientras que el sitio del creador describe una app para iPhone. El precio indicado es el de la tienda española de la App Store y varía según el país.',
+        note: 'Versión revisada: 2.2.11, publicada el 1 de diciembre de 2026 según la App Store; la app ocupa unos 76 MB antes de descargar el modelo. La ficha también indica compatibilidad con iPad, Mac con Apple silicon y Apple Vision (diseñada para iPad, no verificada para macOS), mientras que el sitio del creador describe una app para iPhone. El precio indicado es el de la tienda española de la App Store y varía según el país.',
       },
       requirements: {
         id: 'requirements',
@@ -706,13 +732,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Elemento', 'Qué dicen las fuentes'],
         rows: [
-          { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'iOS o iPadOS 26.0 o posterior según la App Store; las preguntas frecuentes del creador dicen que el motor Orpheus necesita iOS 18 o posterior' },
-          { 'Elemento': 'Descarga del modelo', 'Qué dicen las fuentes': 'Unos 2.1 GB para el motor completo en iPhone 15 Pro y posteriores, unos 1.2 GB (Orpheus Small) en iPhone más antiguos' },
+          { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'iOS o iPadOS 26.0 o posterior según la App Store y el sitio del creador' },
+          { 'Elemento': 'Descarga del modelo', 'Qué dicen las fuentes': 'Unos 2.1 GB en iPhone 15 Pro y posteriores; unos 1.2 GB (Orpheus Small, pistas de hasta 2 minutos) en iPhone más antiguos' },
           { 'Elemento': 'Sugerencias de escena', 'Qué dicen las fuentes': 'Requieren Apple Intelligence en un iPhone 15 Pro o posterior con iOS 27; en los demás, Score sigue funcionando con presets y prompts' },
           { 'Elemento': 'Internet', 'Qué dicen las fuentes': 'Necesario una vez para descargar los modelos, no para generar pistas después' },
           { 'Elemento': 'Sesiones Live', 'Qué dicen las fuentes': 'Limitadas a unos pocos minutos por el calor del teléfono' },
         ],
-        note: 'Las dos cifras del sistema operativo no coinciden entre la ficha y el sitio; la de la App Store es la que decide si la app se instala, y la ficha no dice nada sobre la RAM.',
+        note: 'Según el creador, los iPhone con 4 GB de memoria usan el motor Classic, más antiguo. Se recomienda wifi para la primera descarga.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -747,12 +773,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Score (banda sonora, nuevo en la 2.2).** Elige una foto o un vídeo, define un sentimiento como épico o relajado y obtén una banda sonora ajustada a la duración del clip; puedes conservar o sustituir el sonido original y reintentar sin perder ninguna toma.',
-          '**Presets, Moments y Story Worlds.** Más de 170 presets seleccionados, 31 Moments listos para usar, como cumpleaños y viajes, y más de 40 ambientes cinematográficos que se pueden buscar.',
-          '**Modo Live.** Un set instrumental continuo compuesto segundo a segundo, que diriges subiendo y bajando capas como ritmo, bajo, teclados y cuerdas.',
-          '**Prompts e idiomas.** Prompts de escena personalizados; los escritos en alemán, francés, español, portugués y japonés se traducen en el dispositivo, y la App Store indica once idiomas de interfaz.',
+          '**Presets, Moments y Story Worlds.** Más de 200 presets con estilos de más de 30 países, 31 Moments listos para usar, como cumpleaños y viajes, y más de 40 ambientes cinematográficos que se pueden buscar.',
+          '**Modo Live.** Un set instrumental continuo compuesto segundo a segundo, que diriges subiendo y bajando capas como ritmo, bajo, teclados y cuerdas. Gratis hay tres sesiones de 90 segundos; con Pro una sesión suele durar unos minutos hasta que el teléfono se calienta demasiado.',
+          '**Prompts e idiomas.** Prompts de escena personalizados en los 11 idiomas de la interfaz, traducidos en el dispositivo antes de componer.',
           '**Biblioteca y exportación.** Las pistas guardadas se pueden editar y exportar como archivos WAV, y los vídeos terminados se pueden guardar, compartir o publicar en Instagram en 9:16 o 1:1.',
         ],
-        note: 'El desbloqueo Pro elimina los límites del nivel gratuito: pistas de hasta 6 minutos, todos los presets, prompts personalizados, modo Live, exportación WAV y bandas sonoras para vídeos completos sin marca de agua.',
+        note: 'El desbloqueo Pro elimina los límites del nivel gratuito: pistas de hasta 6 minutos, todos los presets, prompts personalizados, modo Live sin tope de sesión, exportación WAV y bandas sonoras para vídeos completos sin marca de agua. Las notas de versión dicen además que quien compra Pro recibe gratis Lala, la app de canciones del mismo creador (iPhone 15 Pro o posterior).',
       },
       privacy: {
         id: 'privacy',
@@ -783,7 +809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Calidad del sonido.** PromptQuorum no escuchó pistas completas, así que no se evalúan la calidad musical, la variedad ni el comportamiento de los loops; los ejemplos del sitio son del propio creador.',
           '**Licencias y derechos.** El creador afirma que todas las pistas son libres de derechos para uso comercial y que el modelo Orpheus se entrenó con audio con licencia y Creative Commons; PromptQuorum no ha revisado las licencias de los motores, y esto no es asesoramiento jurídico.',
-          '**Límites del nivel gratuito.** Las preguntas frecuentes hablan de tres pistas al día de hasta 30 segundos más una pista larga gratis, mientras que el texto de precios habla de generaciones ilimitadas de duración fija; ambas versiones no se concilian.',
+          '**Límites del nivel gratuito.** El sitio del creador indica tres pistas al día de hasta 30 segundos, una pista larga de prueba, una banda sonora para una foto y otra para un vídeo al día con una pequeña marca de Murmur, y tres sesiones Live de 90 segundos; PromptQuorum no ha comprobado estos límites en la app.',
           '**Calor y batería.** El creador dice que las sesiones Live están limitadas por la temperatura; la duración, el consumo de batería y el rendimiento en teléfonos más antiguos no se han probado.',
           '**Otros dispositivos.** La ficha de la App Store muestra compatibilidad con iPad, Mac y Vision que el sitio del creador no menciona.',
         ],
@@ -796,8 +822,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'App': '[Bark](/es/power-local-llm/bark-tts-review)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': 'Modelo de voz de código abierto que también puede producir efectos de sonido y música breve; una herramienta para desarrolladores, no una app para el teléfono' },
           { 'App': '[MLX-Audio](/es/power-local-llm/mlx-audio-review)', 'Plataformas': 'macOS (Apple silicon)', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': 'Biblioteca de Python para generación y reconocimiento de voz en Mac; sin flujo de trabajo para música' },
+          { 'App': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Plataformas': 'iPhone, iPad', 'Precio / licencia': 'Gratis + compra en la app / cerrado', 'Diferencia clave': 'Texto a música con MusicGen en el dispositivo, instrumental, clips de hasta 30 segundos; funciona desde iOS 15' },
+          { 'App': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Plataformas': 'iPhone, iPad', 'Precio / licencia': 'Gratis + compra en la app / cerrado', 'Diferencia clave': 'De prompt a audio en el dispositivo, también efectos de sonido, con exportación WAV; requiere iOS 18' },
         ],
-        note: 'Ninguna otra app de generación musical tiene todavía una reseña en PromptQuorum, así que estas son las herramientas de audio en el dispositivo más cercanas; confirma el precio, la licencia y las plataformas actuales de cada app en su propia ficha.',
+        note: 'Music Kitchen y Folie AI Audio se describen según sus fichas de la App Store (consultadas el 19 de diciembre de 2026) y no se han probado; la versión gratuita de Music Kitchen muestra anuncios. PromptQuorum aún no tiene reseña de ninguna; confirma precio, licencia y plataformas en cada ficha.',
       },
       faq: {
         id: 'faq',
@@ -809,15 +837,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Murmur genera voces o letras?',
-            a: 'No. El creador lo describe como un generador puramente instrumental pensado para ambientes de fondo, ritmos lo-fi y loops cinematográficos.',
+            a: 'No. El creador lo describe como un generador puramente instrumental pensado para ambientes de fondo, ritmos lo-fi y loops cinematográficos, y para canciones con voz remite a su otra app, Lala.',
           },
           {
-            q: '¿Por qué el nivel gratuito aparece distinto en dos sitios?',
-            a: 'Las preguntas frecuentes del creador indican tres pistas gratuitas al día de hasta 30 segundos más una pista larga, mientras que su sección de precios describe generaciones ilimitadas de duración fija. Comprueba los límites dentro de la app antes de fiarte de cualquiera de las dos.',
+            q: '¿Qué obtengo sin pagar?',
+            a: 'Según el sitio del creador: tres pistas al día de hasta 30 segundos, una pista larga de prueba, una banda sonora para una foto y otra para un vídeo al día de hasta 30 segundos con la marca «Made with Murmur», y tres sesiones Live de 90 segundos.',
           },
           {
             q: '¿Cuánto cuesta Pro fuera de Estados Unidos?',
-            a: 'En las tiendas de la App Store consultadas el 24 de octubre de 2026, el Lifetime Unlock costaba 19,99 € en Alemania, España y Francia, ¥3,000 en Japón, ₩29,000 en Corea del Sur y R$ 79,90 en Brasil, frente a $17.99 en Estados Unidos.',
+            a: 'En las tiendas de la App Store consultadas el 19 de diciembre de 2026, el Lifetime Unlock costaba 14,99 € en Alemania, España y Francia, ¥2,000 en Japón, ₩22,000 en Corea del Sur y R$ 79,90 en Brasil, frente a $12.99 en Estados Unidos.',
+          },
+          {
+            q: '¿Los derechos de autor de una pista de Murmur son míos?',
+            a: 'No automáticamente. Según los términos del creador, ni Murmur ni los proveedores de modelos reclaman la propiedad y no se debe ninguna tasa de licencia, pero libre de regalías no significa derechos exclusivos: la música generada principalmente a partir de un prompt o preset no suele estar protegida por sí sola. Los términos prohíben además usar las pistas para entrenar modelos de IA.',
+          },
+          {
+            q: '¿En qué iPhone funciona Murmur?',
+            a: 'Según el creador, en cualquier iPhone con iOS 26 o posterior. El iPhone 15 Pro y posteriores usan el motor Orpheus completo, los más antiguos Orpheus Small con pistas de hasta 2 minutos y los de 4 GB de memoria el motor Classic.',
           },
         ],
       },
@@ -831,9 +867,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Murmur en la App Store](https://apps.apple.com/app/id6776807467) — descripción, historial de versiones, requisitos, etiquetas de privacidad y precios de compras dentro de la app por tienda, comprobado el 24 de octubre de 2026.',
-          '[Sitio web de Murmur](https://murmurapps.com) — lista de funciones, preguntas frecuentes, descripción de los motores y texto de precios, comprobado el 24 de octubre de 2026.',
+          '[Murmur en la App Store](https://apps.apple.com/app/id6776807467) — descripción, historial de versiones, requisitos, etiquetas de privacidad y precios de compras dentro de la app por tienda, comprobado el 19 de diciembre de 2026.',
+          '[Sitio web de Murmur](https://murmurapps.com) — lista de funciones, preguntas frecuentes, descripción de los motores y texto de precios, comprobado el 19 de diciembre de 2026.',
           '[Política de privacidad de Murmur](https://murmurapps.com/privacy/) — recopilación de datos, terceros y opciones de exclusión, actualizada por última vez el 16 de octubre de 2026.',
+          '[Términos de servicio de Murmur](https://murmurapps.com/terms/) — modelos, propiedad de lo generado y límites de uso, actualizados el 4 de octubre de 2026.',
+          'Fichas de la App Store de [Music Kitchen](https://apps.apple.com/app/id6760976893) y [Folie AI Audio](https://apps.apple.com/app/id6752224414) — funciones, requisitos y forma de pago, consultadas el 19 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -843,6 +881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reseña de Bark](/es/power-local-llm/bark-tts-review) — un modelo de audio generativo que puede añadir efectos de sonido y música a la voz.',
           '[Reseña de MLX-Audio](/es/power-local-llm/mlx-audio-review) — generación y reconocimiento de voz en Apple silicon.',
           '[Herramientas de voz y audio comparadas](/es/power-local-llm/local-llm-voice-audio-compared) — la comparativa de categoría a la que pertenece esta reseña.',
+          '[Guía de IA local en el iPhone](/es/power-local-llm/local-ai-on-iphone-guide) — qué más funciona en el propio teléfono.',
           '[Directorio de software de LLM local](/es/directory) — el catálogo completo de herramientas de IA local.',
         ],
       },
@@ -852,14 +891,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/murmur-review-hero-fr.webp',
     title: 'Test de Murmur : générateur de musique IA embarqué pour iPhone',
     seoTitle: 'Test de Murmur : musique IA générée sur l’iPhone',
     intro:
-      'Murmur est une application iPhone du développeur indépendant [Konstantin Tabakov](https://murmurapps.com) qui compose de la musique instrumentale pour vos photos, vidéos et jeux ; selon lui, chaque morceau est généré sur le téléphone après un téléchargement unique des modèles. Le téléchargement est gratuit, avec un déblocage Pro en achat unique. Ce test repose sur la fiche App Store, le site du développeur et sa politique de confidentialité, consultés le 24 octobre 2026 ; PromptQuorum n’a pas testé l’application en conditions réelles.',
+      'Murmur est une application iPhone du développeur indépendant [Konstantin Tabakov](https://murmurapps.com) qui compose de la musique instrumentale pour vos photos, vidéos et jeux ; selon lui, chaque morceau est généré sur le téléphone après un téléchargement unique des modèles. Le téléchargement est gratuit, avec un déblocage Pro en achat unique. Ce test repose sur la fiche App Store, le site du développeur et sa politique de confidentialité, consultés le 19 décembre 2026 ; PromptQuorum n’a pas testé l’application en conditions réelles.',
     metaDescription:
       'Test de Murmur : app iPhone composant sur l’appareil de la musique IA instrumentale pour photos, vidéos et jeux. Gratuite, Pro en achat unique, non testée.',
     twitterDescription:
@@ -879,10 +918,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'bande-son ia pour photos et vidéos',
       'murmur musique ia embarquée',
     ],
-    current_models_mentioned: ['Orpheus', 'Magenta RT'],
+    current_models_mentioned: ['Orpheus', 'Stable Audio 3 Medium', 'Magenta RT'],
     current_hardware_mentioned: ['iPhone', 'Apple Neural Engine', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Murmur (version 2.2.5, mise à jour le 22 octobre 2026) est une application iPhone qui compose sur l’appareil de la musique instrumentale pour vos photos, vidéos et jeux.** Le téléchargement est gratuit, et un déblocage Pro en achat unique remplace l’abonnement. Elle ne produit pas de voix, et chaque affirmation ici provient de la fiche App Store, du site du développeur et de sa politique de confidentialité.',
+      '**Murmur (version 2.2.11, mise à jour le 1er décembre 2026) est une application iPhone qui compose sur l’appareil de la musique instrumentale pour vos photos, vidéos et jeux.** Le téléchargement est gratuit, et un déblocage Pro en achat unique remplace l’abonnement. Elle ne produit pas de voix.',
     quickAnswerTop: {
       fr: {
         question: 'Murmur génère-t-il vraiment de la musique IA hors ligne sur l’iPhone ?',
@@ -894,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Presets, Moments et Story Worlds offrent des points de départ en un geste.',
           'Exports en fichiers WAV et en vidéos accompagnées de la nouvelle musique.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -929,16 +968,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : la version 2.2.5 est sortie le 22 octobre 2026 et l’historique des versions montre des mises à jour fréquentes depuis juin ; aucun avertissement de projet délaissé ne s’applique.',
+          'Maintenance : la version 2.2.11 est sortie le 1er décembre 2026 et l’historique des versions montre des mises à jour fréquentes depuis juin ; aucun avertissement de projet délaissé ne s’applique.',
           'Moteurs : Orpheus pour Score et les morceaux standard, Magenta RT de Google pour le mode Live, selon le développeur.',
-          'Coût : version gratuite avec limites quotidiennes et déblocage Pro en achat unique ; aucun abonnement.',
+          'Coût : version gratuite avec limites quotidiennes et déblocage Pro en achat unique (14,99 € sur l’App Store français le 19 décembre 2026) ; aucun abonnement.',
           'Sortie : uniquement instrumentale, sans voix ni paroles.',
-          'Éditeur : un développeur indépendant, sans code source publié.',
+          'Éditeur : un développeur indépendant établi en Allemagne, sans code source publié.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Ce test repose sur la fiche App Store, le site du développeur et sa politique de confidentialité, consultés le 24 octobre 2026. PromptQuorum n’a ni installé, ni écouté, ni mesuré l’application : la qualité sonore n’est donc pas évaluée.',
+            text: 'Ce test repose sur la fiche App Store, le site du développeur et sa politique de confidentialité, consultés le 19 décembre 2026. PromptQuorum n’a ni installé, ni écouté, ni mesuré l’application : la qualité sonore n’est donc pas évaluée.',
           },
         ],
       },
@@ -947,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qu’est-ce que Murmur ?',
         content: [
           '**Murmur est un générateur de musique IA pour iPhone qui compose des morceaux instrumentaux originaux à partir de presets, de descriptions de scène écrites ou d’une photo ou vidéo de votre choix.** L’App Store le référence sous le nom « Murmur: On-Device AI Music » dans la catégorie Musique, vendu par Konstantin Tabakov ; la fiche est apparue le 16 juin 2026.',
-          'Selon le développeur, deux moteurs se partagent le travail : Orpheus, présenté comme reposant sur Stability AI, écrit les morceaux standard et les bandes-son Score, tandis que Magenta RT de Google pilote le mode Live et reste sélectionnable comme moteur « Classic ». Le titre sur l’App Store varie selon le pays, par exemple « Murmur: KI-Musik-Generator » en Allemagne et « Murmur: AI作曲・BGMメーカー » au Japon ; il s’agit toujours de la même application.',
+          'Selon le développeur, deux moteurs se partagent le travail : Orpheus, présenté comme reposant sur Stability AI, écrit les morceaux standard et les bandes-son Score, tandis que Magenta RT de Google pilote le mode Live et reste sélectionnable comme moteur « Classic ». Le titre sur l’App Store varie selon le pays, par exemple « Murmur: KI-Musik-Generator » en Allemagne et « Murmur: AI作曲・BGMメーカー » au Japon ; il s’agit toujours de la même application. Les conditions du développeur (mises à jour le 4 octobre 2026) indiquent que le modèle d’Orpheus est Stable Audio 3 Medium, utilisé sous la Stability AI Community License.',
         ],
       },
       getIt: {
@@ -959,12 +998,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Option', 'Comment l’obtenir'],
         rows: [
           { 'Option': 'iPhone', 'Comment l’obtenir': '[Murmur sur l’App Store](https://apps.apple.com/app/id6776807467), téléchargement gratuit avec achat intégré' },
-          { 'Option': 'Murmur Pro', 'Comment l’obtenir': '« Lifetime Unlock » en achat unique, 19,99 € (App Store français) ; sans abonnement' },
+          { 'Option': 'Murmur Pro', 'Comment l’obtenir': '« Lifetime Unlock » en achat unique, 14,99 € (App Store français) ; sans abonnement' },
           { 'Option': 'Site web', 'Comment l’obtenir': '[murmurapps.com](https://murmurapps.com)' },
           { 'Option': 'Confidentialité', 'Comment l’obtenir': '[murmurapps.com/privacy](https://murmurapps.com/privacy/)' },
           { 'Option': 'Code source', 'Comment l’obtenir': 'Non publié' },
         ],
-        note: 'Version testée : 2.2.5, publiée le 22 octobre 2026 selon l’App Store ; l’application pèse 75.9 MB avant le téléchargement des modèles. La fiche indique aussi une compatibilité iPad, Mac à puce Apple et Apple Vision, alors que le site du développeur décrit une application iPhone. Les prix proviennent de l’App Store français et varient selon le pays.',
+        note: 'Version examinée : 2.2.11, publiée le 1er décembre 2026 selon l’App Store ; l’application pèse environ 76 MB avant le téléchargement des modèles. La fiche indique aussi une compatibilité iPad, Mac à puce Apple et Apple Vision (conçue pour iPad, non vérifiée pour macOS), alors que le site du développeur décrit une application iPhone. Les prix proviennent de l’App Store français et varient selon le pays.',
       },
       requirements: {
         id: 'requirements',
@@ -975,13 +1014,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Élément', 'Ce que disent les sources'],
         rows: [
-          { 'Élément': 'Système', 'Ce que disent les sources': 'iOS ou iPadOS 26.0 ou ultérieur selon l’App Store ; la FAQ du développeur indique qu’Orpheus requiert iOS 18 ou ultérieur' },
-          { 'Élément': 'Modèles', 'Ce que disent les sources': 'Environ 2.1 GB pour le moteur complet sur iPhone 15 Pro et plus récents, environ 1.2 GB (Orpheus Small) sur les iPhone plus anciens' },
+          { 'Élément': 'Système', 'Ce que disent les sources': 'iOS ou iPadOS 26.0 ou ultérieur selon l’App Store et le site du développeur' },
+          { 'Élément': 'Modèles', 'Ce que disent les sources': 'Environ 2.1 GB sur iPhone 15 Pro et plus récents ; environ 1.2 GB (Orpheus Small, morceaux jusqu’à 2 minutes) sur les iPhone plus anciens' },
           { 'Élément': 'Suggestions de scène', 'Ce que disent les sources': 'Requièrent Apple Intelligence sur iPhone 15 Pro ou plus récent avec iOS 27 ; ailleurs, Score fonctionne avec presets et prompts' },
           { 'Élément': 'Internet', 'Ce que disent les sources': 'Nécessaire une fois pour télécharger les modèles, pas pour générer ensuite' },
           { 'Élément': 'Sessions Live', 'Ce que disent les sources': 'Limitées à quelques minutes à cause de l’échauffement du téléphone' },
         ],
-        note: 'Les deux versions minimales du système diffèrent entre la fiche et le site ; c’est la fiche App Store qui détermine si l’application s’installe, et elle ne dit rien de la RAM.',
+        note: 'Selon le développeur, les iPhone dotés de 4 GB de mémoire utilisent l’ancien moteur Classic. Le Wi-Fi est conseillé pour le premier téléchargement.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1016,12 +1055,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Score (nouveau en 2.2).** Choisissez une photo ou une vidéo, fixez une ambiance (épique, détendue…) et obtenez une bande-son de la durée du clip ; vous pouvez garder ou remplacer le son d’origine et relancer sans perdre une prise.',
-          '**Presets, Moments et Story Worlds.** Plus de 170 presets sélectionnés, 31 Moments prêts à l’emploi comme les anniversaires ou les voyages, et plus de 40 ambiances cinématographiques consultables par recherche.',
-          '**Mode Live.** Un set instrumental continu composé seconde par seconde, que vous pilotez en faisant entrer ou sortir des couches comme le rythme, la basse, les claviers et les cordes.',
-          '**Prompts et langues.** Prompts de scène personnalisés ; les prompts en allemand, français, espagnol, portugais et japonais sont traduits sur l’appareil, et l’App Store liste onze langues d’interface.',
+          '**Presets, Moments et Story Worlds.** Plus de 200 presets avec des styles de plus de 30 pays, 31 Moments prêts à l’emploi comme les anniversaires ou les voyages, et plus de 40 ambiances cinématographiques consultables par recherche.',
+          '**Mode Live.** Un set instrumental continu composé seconde par seconde, que vous pilotez en faisant entrer ou sortir des couches comme le rythme, la basse, les claviers et les cordes. La version gratuite offre trois sessions de 90 secondes ; avec Pro, une session dure généralement quelques minutes avant que le téléphone ne chauffe trop.',
+          '**Prompts et langues.** Prompts de scène personnalisés dans les 11 langues de l’interface, traduits sur l’appareil avant la composition.',
           '**Bibliothèque et export.** Les morceaux enregistrés peuvent être modifiés et exportés en WAV, et les vidéos finies enregistrées, partagées ou publiées sur Instagram en 9:16 ou 1:1.',
         ],
-        note: 'Le déblocage Pro lève les limites de la version gratuite : morceaux jusqu’à 6 minutes, tous les presets, prompts personnalisés, mode Live, export WAV et mise en musique de vidéos entières sans filigrane.',
+        note: 'Le déblocage Pro lève les limites de la version gratuite : morceaux jusqu’à 6 minutes, tous les presets, prompts personnalisés, mode Live sans plafond de session, export WAV et mise en musique de vidéos entières sans filigrane. Les notes de version indiquent aussi que les acheteurs de Pro reçoivent gratuitement Lala, l’application de chansons du même développeur (iPhone 15 Pro ou plus récent).',
       },
       privacy: {
         id: 'privacy',
@@ -1052,7 +1091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualité sonore.** PromptQuorum n’a pas écouté de morceaux complets : qualité musicale, variété et comportement des boucles ne sont pas évalués ; les exemples du site proviennent du développeur.',
           '**Licences et droits.** Le développeur affirme que tous les morceaux sont libres de droits pour un usage commercial et que le modèle Orpheus a été entraîné sur de l’audio sous licence et sous Creative Commons ; PromptQuorum n’a pas vérifié les licences des moteurs, et ceci ne constitue pas un conseil juridique.',
-          '**Limites de la version gratuite.** La FAQ annonce trois morceaux par jour de 30 secondes maximum plus un morceau long gratuit, tandis que le texte tarifaire parle de générations illimitées à durée fixe ; les deux ne sont pas conciliés.',
+          '**Limites de la version gratuite.** Le site du développeur annonce trois morceaux par jour de 30 secondes maximum, un morceau long à l’essai, une mise en musique de photo et une de vidéo par jour avec une petite mention Murmur, et trois sessions Live de 90 secondes ; PromptQuorum n’a pas vérifié ces limites dans l’application.',
           '**Chauffe et batterie.** Le développeur indique que les sessions Live sont limitées par la température ; autonomie, consommation et performances sur les anciens téléphones ne sont pas testées.',
           '**Autres appareils.** La fiche App Store indique une compatibilité iPad, Mac et Vision que le site du développeur ne mentionne pas.',
         ],
@@ -1065,8 +1104,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Application': '[Bark](/fr/power-local-llm/bark-tts-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Modèle vocal open source qui peut aussi produire des effets sonores et de courtes musiques ; un outil de développeur, pas une application mobile' },
           { 'Application': '[MLX-Audio](/fr/power-local-llm/mlx-audio-review)', 'Plateformes': 'macOS (puce Apple)', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Bibliothèque Python de synthèse et de reconnaissance vocales sur Mac ; pas de flux de travail musical' },
+          { 'Application': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Plateformes': 'iPhone, iPad', 'Prix / licence': 'Gratuit + achat intégré / fermé', 'Différence clé': 'Texte vers musique avec MusicGen sur l’appareil, instrumental, extraits jusqu’à 30 secondes ; dès iOS 15' },
+          { 'Application': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Plateformes': 'iPhone, iPad', 'Prix / licence': 'Gratuit + achat intégré / fermé', 'Différence clé': 'Du prompt à l’audio sur l’appareil, effets sonores compris, avec export WAV ; iOS 18 requis' },
         ],
-        note: 'Aucune autre application de génération musicale n’a encore de test PromptQuorum : ce sont donc les outils audio sur l’appareil les plus proches ; vérifiez le prix, la licence et les plateformes actuels de chaque application sur sa propre fiche.',
+        note: 'Music Kitchen et Folie AI Audio sont décrites d’après leurs fiches App Store (consultées le 19 décembre 2026) et n’ont pas été testées ; la version gratuite de Music Kitchen affiche de la publicité. PromptQuorum n’a encore publié de test pour aucune des deux ; vérifiez prix, licence et plateformes sur chaque fiche.',
       },
       faq: {
         id: 'faq',
@@ -1078,15 +1119,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmur produit-il des voix ou des paroles ?',
-            a: 'Non. Le développeur le décrit comme un générateur purement instrumental, destiné aux ambiances de fond, aux beats lo-fi et aux boucles cinématographiques.',
+            a: 'Non. Le développeur le décrit comme un générateur purement instrumental, destiné aux ambiances de fond, aux beats lo-fi et aux boucles cinématographiques, et renvoie vers son autre application, Lala, pour des chansons chantées.',
           },
           {
-            q: 'Pourquoi la version gratuite est-elle décrite différemment à deux endroits ?',
-            a: 'La FAQ du développeur annonce trois morceaux gratuits par jour de 30 secondes maximum plus un morceau long, tandis que sa section tarifaire décrit des générations illimitées à durée fixe. Vérifiez les limites dans l’application avant de vous fier à l’une ou l’autre.',
+            q: 'Qu’obtient-on sans payer ?',
+            a: 'Selon le site du développeur : trois morceaux par jour de 30 secondes maximum, un morceau long à l’essai, une mise en musique de photo et une de vidéo par jour (30 secondes maximum) avec la mention « Made with Murmur », et trois sessions Live de 90 secondes.',
           },
           {
             q: 'Combien coûte Pro en dehors des États-Unis ?',
-            a: 'Sur les App Store consultés le 24 octobre 2026, le Lifetime Unlock coûtait 19,99 € en Allemagne, en Espagne et en France, 3 000 ¥ au Japon, 29 000 ₩ en Corée du Sud et 79,90 R$ au Brésil, contre 17,99 $ aux États-Unis.',
+            a: 'Sur les App Store consultés le 19 décembre 2026, le Lifetime Unlock coûtait 14,99 € en Allemagne, en Espagne et en France, 2 000 ¥ au Japon, 22 000 ₩ en Corée du Sud et 79,90 R$ au Brésil, contre 12,99 $ aux États-Unis.',
+          },
+          {
+            q: 'Suis-je titulaire des droits d’auteur d’un morceau Murmur ?',
+            a: 'Pas automatiquement. Selon les conditions du développeur, ni Murmur ni les fournisseurs de modèles ne revendiquent la propriété et aucune redevance n’est due, mais libre de droits ne veut pas dire droit d’auteur exclusif : une musique générée surtout à partir d’un prompt ou d’un preset n’est généralement pas protégée en elle-même. Les conditions interdisent aussi d’entraîner des modèles d’IA avec ces morceaux.',
+          },
+          {
+            q: 'Sur quels iPhone Murmur fonctionne-t-il ?',
+            a: 'Selon le développeur, sur tout iPhone sous iOS 26 ou ultérieur. L’iPhone 15 Pro et les suivants utilisent le moteur Orpheus complet, les plus anciens Orpheus Small (morceaux jusqu’à 2 minutes) et ceux à 4 GB de mémoire le moteur Classic.',
           },
         ],
       },
@@ -1100,9 +1149,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Murmur sur l’App Store](https://apps.apple.com/app/id6776807467) — description, historique des versions, prérequis, étiquettes de confidentialité et prix des achats intégrés par pays, consultés le 24 octobre 2026.',
-          '[Site de Murmur](https://murmurapps.com) — liste des fonctions, FAQ, description des moteurs et texte tarifaire, consultés le 24 octobre 2026.',
+          '[Murmur sur l’App Store](https://apps.apple.com/app/id6776807467) — description, historique des versions, prérequis, étiquettes de confidentialité et prix des achats intégrés par pays, consultés le 19 décembre 2026.',
+          '[Site de Murmur](https://murmurapps.com) — liste des fonctions, FAQ, description des moteurs et texte tarifaire, consultés le 19 décembre 2026.',
           '[Politique de confidentialité de Murmur](https://murmurapps.com/privacy/) — collecte de données, tiers et options de refus, mise à jour le 16 octobre 2026.',
+          '[Conditions d’utilisation de Murmur](https://murmurapps.com/terms/) — modèles, propriété des créations et limites d’usage, mises à jour le 4 octobre 2026.',
+          'Fiches App Store de [Music Kitchen](https://apps.apple.com/app/id6760976893) et [Folie AI Audio](https://apps.apple.com/app/id6752224414) — fonctions, prérequis et mode de paiement, consultées le 19 décembre 2026.',
         ],
       },
       relatedReading: {
@@ -1112,6 +1163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Test de Bark](/fr/power-local-llm/bark-tts-review) — un modèle audio génératif qui peut ajouter effets sonores et musique à la voix.',
           '[Test de MLX-Audio](/fr/power-local-llm/mlx-audio-review) — synthèse et reconnaissance vocales sur puce Apple.',
           '[Comparatif des outils voix et audio](/fr/power-local-llm/local-llm-voice-audio-compared) — le comparatif de catégorie auquel appartient ce test.',
+          '[Guide de l’IA locale sur iPhone](/fr/power-local-llm/local-ai-on-iphone-guide) — ce qui fonctionne aussi directement sur le téléphone.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
         ],
       },
@@ -1121,14 +1173,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/murmur-review-hero-ja.webp',
     title: 'Murmurレビュー：iPhoneで動くオンデバイスAI作曲アプリ',
     seoTitle: 'Murmurレビュー：iPhoneで作曲するオンデバイスAI音楽',
     intro:
-      'Murmurは、独立系開発者の[Konstantin Tabakov](https://murmurapps.com)によるiPhoneアプリです。写真・動画・ゲーム向けに、インストゥルメンタル音楽を作曲します。開発者によれば、初回にモデルを一度ダウンロードした後は、すべての曲をiPhone上で生成します。ダウンロードは無料で、Proは買い切りで解放できます。このレビューは、2026年10月24日に確認したApp Storeの掲載情報、開発者の公式サイト、プライバシーポリシーに基づきます。PromptQuorumは実機でのテストを行っていません。',
+      'Murmurは、独立系開発者の[Konstantin Tabakov](https://murmurapps.com)によるiPhoneアプリです。写真・動画・ゲーム向けに、インストゥルメンタル音楽を作曲します。開発者によれば、初回にモデルを一度ダウンロードした後は、すべての曲をiPhone上で生成します。ダウンロードは無料で、Proは買い切りで解放できます。このレビューは、2026年12月19日に確認したApp Storeの掲載情報、開発者の公式サイト、プライバシーポリシーに基づきます。PromptQuorumは実機でのテストを行っていません。',
     metaDescription:
       'Murmurレビュー：写真・動画・ゲーム向けのBGMをiPhone上で作曲するAI音楽アプリ。無料で、Proは買い切り。料金、動作要件、プライバシー、未検証の点を解説します。',
     twitterDescription:
@@ -1148,10 +1200,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '写真 動画 ai bgm 自動生成',
       'murmur オンデバイス ai 音楽',
     ],
-    current_models_mentioned: ['Orpheus', 'Magenta RT'],
+    current_models_mentioned: ['Orpheus', 'Stable Audio 3 Medium', 'Magenta RT'],
     current_hardware_mentioned: ['iPhone', 'Apple Neural Engine', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Murmur（バージョン2.2.5、2026年10月22日更新）は、写真・動画・ゲーム向けのインストゥルメンタル音楽をiPhone上で作曲するアプリです。**ダウンロードは無料で、サブスクリプションではなく買い切りのPro解放を販売しています。ボーカルは生成しません。本記事の記載はすべて、App Storeの掲載情報、開発者のサイトとプライバシーポリシーに基づきます。',
+      '**Murmur（バージョン2.2.11、2026年12月1日更新）は、写真・動画・ゲーム向けのインストゥルメンタル音楽をiPhone上で作曲するアプリです。**ダウンロードは無料で、サブスクリプションではなく買い切りのPro解放を販売しています。ボーカルは生成しません。',
     quickAnswerTop: {
       ja: {
         question: 'MurmurはiPhoneで本当にオフラインでAI音楽を作れますか？',
@@ -1163,7 +1215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Presets・Moments・Story Worldsでワンタップで作曲を始められます。',
           '書き出しはWAVファイルと、新しい音楽を付けた動画に対応します。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1198,16 +1250,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'メンテナンス：バージョン2.2.5は2026年10月22日に公開され、バージョン履歴では6月以降に頻繁なリリースが確認できるため、更新停止の警告は対象外です。',
+          'メンテナンス：バージョン2.2.11は2026年12月1日に公開され、バージョン履歴では6月以降に頻繁なリリースが確認できるため、更新停止の警告は対象外です。',
           'エンジン：開発者によれば、Scoreと通常の曲はOrpheus、LiveモードはGoogleのMagenta RTが担当します。',
-          '費用：1日あたりの制限付きの無料版と、買い切りのPro解放があります。サブスクリプションはありません。',
+          '費用：1日あたりの制限付きの無料版と、買い切りのPro解放（2026年12月19日の日本のApp Storeで¥2,000）があります。サブスクリプションはありません。',
           '出力：インストゥルメンタルのみで、ボーカルや歌詞は生成しません。',
-          '開発元：独立系の個人開発者で、ソースコードは公開されていません。',
+          '開発元：ドイツの独立系個人開発者で、ソースコードは公開されていません。',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'このレビューは、2026年10月24日に確認したApp Storeの掲載情報、開発者のサイトとプライバシーポリシーに基づきます。PromptQuorumはアプリのインストール、試聴、ベンチマークを行っていないため、音質は評価していません。',
+            text: 'このレビューは、2026年12月19日に確認したApp Storeの掲載情報、開発者のサイトとプライバシーポリシーに基づきます。PromptQuorumはアプリのインストール、試聴、ベンチマークを行っていないため、音質は評価していません。',
           },
         ],
       },
@@ -1216,7 +1268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Murmurとは',
         content: [
           '**Murmurは、プリセット、文章によるシーンの説明、または選んだ写真や動画から、オリジナルのインストゥルメンタル曲を作曲するiPhone向けAI音楽生成アプリです。**App Storeでは「Murmur: On-Device AI Music」として「ミュージック」カテゴリに掲載され、販売元はKonstantin Tabakovです。掲載が初めて確認できるのは2026年6月16日です。',
-          '開発者によれば、2つのエンジンが使われています。Stability AIの技術を基盤とするとされるOrpheusが通常の曲とScoreのサウンドトラックを作り、GoogleのMagenta RTがLiveモードを担当し、「Classic」エンジンとしても選択できます。App Storeのタイトルはストアごとに異なり、たとえばドイツでは「Murmur: KI-Musik-Generator」、日本では「Murmur: AI作曲・BGMメーカー」ですが、いずれも同じアプリです。',
+          '開発者によれば、2つのエンジンが使われています。Stability AIの技術を基盤とするとされるOrpheusが通常の曲とScoreのサウンドトラックを作り、GoogleのMagenta RTがLiveモードを担当し、「Classic」エンジンとしても選択できます。App Storeのタイトルはストアごとに異なり、たとえばドイツでは「Murmur: KI-Musik-Generator」、日本では「Murmur: AI作曲・BGMメーカー」ですが、いずれも同じアプリです。開発者の利用規約（2026年10月4日更新）では、Orpheusのモデルは Stable Audio 3 Medium で、Stability AI Community License のもとで利用されていると記載されています。',
         ],
       },
       getIt: {
@@ -1228,12 +1280,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['項目', '入手方法'],
         rows: [
           { '項目': 'iPhone', '入手方法': '[App StoreのMurmur](https://apps.apple.com/app/id6776807467)、無料ダウンロード（App内課金あり）' },
-          { '項目': 'Murmur Pro', '入手方法': '買い切りの「Lifetime Unlock」、¥3,000（日本のApp Store）。サブスクリプションなし' },
+          { '項目': 'Murmur Pro', '入手方法': '買い切りの「Lifetime Unlock」、¥2,000（日本のApp Store）。サブスクリプションなし' },
           { '項目': '公式サイト', '入手方法': '[murmurapps.com](https://murmurapps.com)' },
           { '項目': 'プライバシーポリシー', '入手方法': '[murmurapps.com/privacy](https://murmurapps.com/privacy/)' },
           { '項目': 'ソースコード', '入手方法': '非公開' },
         ],
-        note: 'レビュー対象のバージョン：2.2.5（App Storeによれば2026年10月22日公開）。モデルのダウンロード前のアプリサイズは75.9 MBです。掲載情報にはiPad、Appleシリコン搭載Mac、Apple Visionへの対応も表示されていますが、開発者のサイトではiPhoneアプリとして説明されています。価格は国や地域のストアによって異なります。',
+        note: 'レビュー対象のバージョン：2.2.11（App Storeによれば2026年12月1日公開）。モデルのダウンロード前のアプリサイズは約76 MBです。掲載情報にはiPad、Appleシリコン搭載Mac、Apple Visionへの対応も表示されていますが（iPad向けの設計で、macOSでは未検証）、開発者のサイトではiPhoneアプリとして説明されています。価格は国や地域のストアによって異なります。',
       },
       requirements: {
         id: 'requirements',
@@ -1244,13 +1296,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['項目', '情報源の記載'],
         rows: [
-          { '項目': 'OS', '情報源の記載': 'App StoreではiOSまたはiPadOS 26.0以降。開発者のFAQではOrpheusエンジンにはiOS 18以降が必要としています' },
-          { '項目': 'モデルのダウンロード', '情報源の記載': 'iPhone 15 Pro以降はフルエンジンで約2.1 GB、それ以前のiPhoneは約1.2 GB（Orpheus Small）' },
+          { '項目': 'OS', '情報源の記載': 'App Storeと開発者サイトによれば、iOSまたはiPadOS 26.0以降' },
+          { '項目': 'モデルのダウンロード', '情報源の記載': 'iPhone 15 Pro以降は約2.1 GB。それ以前のiPhoneは約1.2 GB（Orpheus Small、曲は最長2分）' },
           { '項目': 'シーンの提案', '情報源の記載': 'iPhone 15 Pro以降・iOS 27でApple Intelligenceが必要。それ以外でもScoreはプリセットとプロンプトで使えます' },
           { '項目': 'インターネット', '情報源の記載': 'モデルのダウンロード時に一度だけ必要で、その後の曲の生成には不要' },
           { '項目': 'Liveセッション', '情報源の記載': 'iPhoneの発熱のため数分に制限されます' },
         ],
-        note: 'OSの2つの数値は掲載情報とサイトで異なります。アプリをインストールできるかどうかを決めるのはApp Storeの記載です。また、掲載情報にはRAMについての記載がありません。',
+        note: '開発者によれば、メモリ4 GBのiPhoneは以前からのClassicエンジンを使います。初回のダウンロードはWi-Fi環境が推奨です。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1285,12 +1337,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Score（2.2の新機能）。**写真や動画を選び、エピックやチルなどの雰囲気を指定すると、クリップの長さに合ったサウンドトラックが作られます。元の音声は残すことも置き換えることもでき、テイクを失わずに作り直せます。',
-          '**Presets・Moments・Story Worlds。**170以上の厳選プリセット、誕生日や旅行などすぐに使える31のMoments（シーン）、検索できる40以上の映画的なムード（Story Worlds）を用意しています。',
-          '**Liveモード。**1秒ごとに作曲される連続したインストゥルメンタルで、ビート、ベース、キー、ストリングスなどのレイヤーをフェードイン・アウトして操作します。',
-          '**プロンプトと言語。**独自のシーンプロンプトに対応し、ドイツ語、フランス語、スペイン語、ポルトガル語、日本語のプロンプトはiPhone上で翻訳されます。App Storeには11のインターフェース言語が掲載されています。',
+          '**Presets・Moments・Story Worlds。**30以上の国のスタイルを含む200以上のプリセット、誕生日や旅行などすぐに使える31のMoments（シーン）、検索できる40以上の映画的なムード（Story Worlds）を用意しています。',
+          '**Liveモード。**1秒ごとに作曲される連続したインストゥルメンタルで、ビート、ベース、キー、ストリングスなどのレイヤーをフェードイン・アウトして操作します。無料では90秒のセッションを3回利用でき、Proでは通常、本体が熱くなるまで数分間続けられます。',
+          '**プロンプトと言語。**アプリの11のインターフェース言語で独自のシーンプロンプトを書くことができ、作曲前にiPhone上で翻訳されます。',
           '**ライブラリと書き出し。**保存した曲は編集してWAVファイルで書き出せます。完成した動画は保存、共有、または9:16か1:1でInstagramに投稿できます。',
         ],
-        note: 'Pro解放で無料版の制限がなくなります：最長6分の曲、すべてのプリセット、独自プロンプト、Liveモード、WAV書き出し、透かしなしでのフルレングス動画へのScore。',
+        note: 'Pro解放で無料版の制限がなくなります：最長6分の曲、すべてのプリセット、独自プロンプト、回数制限のないLiveモード、WAV書き出し、透かしなしでのフルレングス動画へのScore。リリースノートによれば、Pro購入者は同じ開発者の歌生成アプリLalaも無料で利用できます（iPhone 15 Pro以降）。',
       },
       privacy: {
         id: 'privacy',
@@ -1321,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**音質。**PromptQuorumは曲を通して聴いていないため、音楽的な品質、バリエーション、ループの挙動は評価していません。サイト上のサンプルは開発者自身のものです。',
           '**ライセンスと権利。**開発者は、すべての曲が商用利用可能なロイヤリティフリーであり、Orpheusモデルはライセンス取得済みの音源とクリエイティブ・コモンズの音源で学習されたとしています。PromptQuorumはエンジンのライセンスを確認しておらず、本記事は法的助言ではありません。',
-          '**無料版の制限。**FAQでは1日3曲（各最長30秒）と長尺の曲1曲が無料とされる一方、料金の説明では固定長の生成が無制限とされており、両者の整合は取れていません。',
+          '**無料版の制限。**開発者サイトでは、1日3曲（各最長30秒）、お試しの長い曲1曲、写真と動画のScoreが1日1回ずつ（小さなMurmur表示付き）、90秒のLiveセッション3回とされています。PromptQuorumはアプリ内でこの制限を確認していません。',
           '**発熱とバッテリー。**開発者はLiveセッションが発熱により制限されるとしています。連続使用時間、バッテリー消費、古い機種での性能はテストされていません。',
           '**その他のデバイス。**App Storeの掲載情報にはiPad、Mac、Visionへの対応が表示されていますが、開発者のサイトでは触れられていません。',
         ],
@@ -1334,8 +1386,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'アプリ': '[Bark](/ja/power-local-llm/bark-tts-review)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '無料／MIT', '主な違い': '効果音や短い音楽も生成できるオープンソースの音声モデル。スマートフォンアプリではなく開発者向けツール' },
           { 'アプリ': '[MLX-Audio](/ja/power-local-llm/mlx-audio-review)', '対応プラットフォーム': 'macOS（Appleシリコン）', '価格／ライセンス': '無料／MIT', '主な違い': 'Mac上で音声生成と音声認識を行うPythonライブラリ。音楽制作のワークフローはなし' },
+          { 'アプリ': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', '対応プラットフォーム': 'iPhone, iPad', '価格／ライセンス': '無料＋App内課金／非公開', '主な違い': '端末内のMusicGenで文章から作曲。インストのみ、最長30秒。iOS 15以降で動作' },
+          { 'アプリ': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', '対応プラットフォーム': 'iPhone, iPad', '価格／ライセンス': '無料＋App内課金／非公開', '主な違い': '端末内でプロンプトから音声を生成（効果音も可）。WAV書き出し対応、iOS 18以降' },
         ],
-        note: 'PromptQuorumには他の音楽生成アプリのレビューがまだないため、最も近いオンデバイスの音声ツールを挙げています。各アプリの最新の価格、ライセンス、対応プラットフォームはそれぞれの掲載ページで確認してください。',
+        note: 'Music KitchenとFolie AI AudioはApp Storeの掲載情報（2026年12月19日確認）に基づく説明で、テストはしていません。Music Kitchenの無料版には広告が表示されます。どちらもPromptQuorumのレビューはまだありません。価格、ライセンス、対応機種は各掲載ページで確認してください。',
       },
       faq: {
         id: 'faq',
@@ -1347,15 +1401,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmurはボーカルや歌詞を生成しますか？',
-            a: 'いいえ。開発者は、BGM的なサウンドスケープ、lo-fiビート、映画的なループを目的とした純粋なインストゥルメンタル生成アプリだと説明しています。',
+            a: 'いいえ。開発者は、BGM的なサウンドスケープ、lo-fiビート、映画的なループを目的とした純粋なインストゥルメンタル生成アプリだと説明し、歌入りの曲には別アプリのLalaを案内しています。',
           },
           {
-            q: '無料版の内容が2か所で異なるのはなぜですか？',
-            a: '開発者のFAQでは1日3曲（各最長30秒）と長尺の曲1曲が無料とされる一方、料金のセクションでは固定長の生成が無制限と説明されています。どちらかを前提にする前に、アプリ内で制限を確認してください。',
+            q: '無料でどこまで使えますか？',
+            a: '開発者サイトによれば、1日3曲（各最長30秒）、お試しの長い曲1曲、写真と動画のScoreが1日1回ずつ（最長30秒、「Made with Murmur」の表示付き）、90秒のLiveセッション3回です。',
           },
           {
             q: '米国以外ではProの価格はいくらですか？',
-            a: '2026年10月24日に確認したApp Storeの各ストアでは、Lifetime Unlockはドイツ・スペイン・フランスで€19.99、日本で¥3,000、韓国で₩29,000、ブラジルでR$79.90、米国では$17.99でした。',
+            a: '2026年12月19日に確認したApp Storeの各ストアでは、Lifetime Unlockはドイツ・スペイン・フランスで€14.99、日本で¥2,000、韓国で₩22,000、ブラジルでR$79.90、米国では$12.99でした。',
+          },
+          {
+            q: 'Murmurで作った曲の著作権は自分のものになりますか？',
+            a: '自動的にはなりません。開発者の利用規約では、Murmurもモデル提供元も権利を主張せず、ライセンス料も発生しないとしています。ただしロイヤリティフリーは独占的な著作権を意味しません。主にプロンプトやプリセットから生成した音楽は、それだけでは著作権保護の対象にならないのが一般的です。また、生成した曲をAIモデルの学習に使うことは禁止されています。',
+          },
+          {
+            q: 'どのiPhoneで使えますか？',
+            a: '開発者によれば、iOS 26以降のiPhoneで使えます。iPhone 15 Pro以降はフル版のOrpheus、それ以前の機種は最長2分のOrpheus Small、メモリ4 GBの機種はClassicエンジンを使います。',
           },
         ],
       },
@@ -1369,9 +1431,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[App StoreのMurmur](https://apps.apple.com/app/id6776807467) — 説明文、バージョン履歴、動作要件、プライバシーラベル、ストアごとのApp内課金価格（2026年10月24日確認）。',
-          '[Murmur公式サイト](https://murmurapps.com) — 機能一覧、FAQ、エンジンの説明、料金の説明（2026年10月24日確認）。',
+          '[App StoreのMurmur](https://apps.apple.com/app/id6776807467) — 説明文、バージョン履歴、動作要件、プライバシーラベル、ストアごとのApp内課金価格（2026年12月19日確認）。',
+          '[Murmur公式サイト](https://murmurapps.com) — 機能一覧、FAQ、エンジンの説明、料金の説明（2026年12月19日確認）。',
           '[Murmurプライバシーポリシー](https://murmurapps.com/privacy/) — データ収集、第三者、オプトアウト（2026年10月16日最終更新）。',
+          '[Murmur利用規約](https://murmurapps.com/terms/) — 使用モデル、生成物の権利、利用上の制限（2026年10月4日最終更新）。',
+          '[Music Kitchen](https://apps.apple.com/app/id6760976893)と[Folie AI Audio](https://apps.apple.com/app/id6752224414)のApp Store掲載情報 — 機能、動作要件、課金形態（2026年12月19日確認）。',
         ],
       },
       relatedReading: {
@@ -1381,6 +1445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Barkレビュー](/ja/power-local-llm/bark-tts-review) — 音声に効果音や音楽を加えられる生成オーディオモデル。',
           '[MLX-Audioレビュー](/ja/power-local-llm/mlx-audio-review) — Appleシリコンでの音声生成と音声認識。',
           '[音声・オーディオツール比較](/ja/power-local-llm/local-llm-voice-audio-compared) — このレビューが属するカテゴリの比較記事。',
+          '[iPhoneのローカルAIガイド](/ja/power-local-llm/local-ai-on-iphone-guide) — ほかに端末内で動くもの。',
           '[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの全カタログ。',
         ],
       },
@@ -1390,14 +1455,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/murmur-review-hero-pt.webp',
     title: 'Análise do Murmur: gerador de música com IA no próprio iPhone',
     seoTitle: 'Análise do Murmur: música com IA direto no iPhone',
     intro:
-      'O Murmur é um app para iPhone do desenvolvedor independente [Konstantin Tabakov](https://murmurapps.com) que compõe músicas instrumentais para fotos, vídeos e jogos e, segundo ele, gera cada faixa no próprio celular depois de um download único dos modelos. O download é gratuito, com um desbloqueio Pro de pagamento único. Esta análise se baseia na página da App Store, no site do desenvolvedor e na política de privacidade dele, verificados em 24 de outubro de 2026; a PromptQuorum não testou o app na prática.',
+      'O Murmur é um app para iPhone do desenvolvedor independente [Konstantin Tabakov](https://murmurapps.com) que compõe músicas instrumentais para fotos, vídeos e jogos e, segundo ele, gera cada faixa no próprio celular depois de um download único dos modelos. O download é gratuito, com um desbloqueio Pro de pagamento único. Esta análise se baseia na página da App Store, no site do desenvolvedor e na política de privacidade dele, verificados em 19 de dezembro de 2026; a PromptQuorum não testou o app na prática.',
     metaDescription:
       'Análise do Murmur: app para iPhone que compõe música instrumental com IA para fotos, vídeos e jogos no aparelho. Grátis, com Pro vitalício; não testado.',
     twitterDescription:
@@ -1417,10 +1482,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'trilha sonora com ia para fotos e vídeos',
       'murmur música com ia offline',
     ],
-    current_models_mentioned: ['Orpheus', 'Magenta RT'],
+    current_models_mentioned: ['Orpheus', 'Stable Audio 3 Medium', 'Magenta RT'],
     current_hardware_mentioned: ['iPhone', 'Apple Neural Engine', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**O Murmur (versão 2.2.5, atualizada em 22 de outubro de 2026) é um app para iPhone que compõe, no próprio aparelho, músicas instrumentais para suas fotos, vídeos e jogos.** O download é gratuito e, em vez de assinatura, ele vende um desbloqueio Pro de pagamento único. Ele não gera vocais, e tudo o que consta aqui vem da página da App Store, do site do desenvolvedor e da política de privacidade dele.',
+      '**O Murmur (versão 2.2.11, atualizada em 1º de dezembro de 2026) é um app para iPhone que compõe, no próprio aparelho, músicas instrumentais para suas fotos, vídeos e jogos.** O download é gratuito e, em vez de assinatura, ele vende um desbloqueio Pro de pagamento único. Ele não gera vocais.',
     quickAnswerTop: {
       pt: {
         question: 'O Murmur realmente cria música com IA offline no iPhone?',
@@ -1432,7 +1497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Presets, Moments e Story Worlds oferecem pontos de partida com um toque.',
           'É possível exportar arquivos WAV e vídeos com a nova trilha.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1467,16 +1532,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: a versão 2.2.5 foi lançada em 22 de outubro de 2026 e o histórico de versões mostra atualizações frequentes desde junho, então não se aplica nenhum aviso de projeto parado.',
+          'Manutenção: a versão 2.2.11 foi lançada em 1º de dezembro de 2026 e o histórico de versões mostra atualizações frequentes desde junho, então não se aplica nenhum aviso de projeto parado.',
           'Motores: Orpheus para o Score e as faixas padrão, e o Magenta RT do Google para o modo Live, segundo o desenvolvedor.',
-          'Custo: plano gratuito com limites diários e um desbloqueio Pro de pagamento único; não há assinatura.',
+          'Custo: plano gratuito com limites diários e um desbloqueio Pro de pagamento único (R$ 79,90 na App Store brasileira em 19 de dezembro de 2026); não há assinatura.',
           'Resultado: apenas instrumental, sem vocais nem letras.',
-          'Desenvolvedor: um desenvolvedor independente, sem código-fonte publicado.',
+          'Desenvolvedor: um desenvolvedor independente da Alemanha, sem código-fonte publicado.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia na página da App Store, no site do desenvolvedor e na política de privacidade dele, verificados em 24 de outubro de 2026. A PromptQuorum não instalou, não ouviu nem fez benchmark do app, por isso a qualidade do som não foi avaliada.',
+            text: 'Esta análise se baseia na página da App Store, no site do desenvolvedor e na política de privacidade dele, verificados em 19 de dezembro de 2026. A PromptQuorum não instalou, não ouviu nem fez benchmark do app, por isso a qualidade do som não foi avaliada.',
           },
         ],
       },
@@ -1485,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o Murmur?',
         content: [
           '**O Murmur é um gerador de música com IA para iPhone que compõe faixas instrumentais originais a partir de presets, descrições de cena escritas ou de uma foto ou vídeo que você escolher.** A App Store o lista como "Murmur: On-Device AI Music" na categoria Música, com o vendedor Konstantin Tabakov, e a página apareceu pela primeira vez em 16 de junho de 2026.',
-          'O desenvolvedor diz que dois motores fazem o trabalho: o Orpheus, descrito como baseado em tecnologia da Stability AI, cria as faixas padrão e as trilhas do Score, enquanto o Magenta RT do Google move o modo Live e continua disponível como motor "Classic". O título na App Store varia conforme a loja de cada país, por exemplo "Murmur: KI-Musik-Generator" na Alemanha e "Murmur: AI作曲・BGMメーカー" no Japão; todos se referem ao mesmo app.',
+          'O desenvolvedor diz que dois motores fazem o trabalho: o Orpheus, descrito como baseado em tecnologia da Stability AI, cria as faixas padrão e as trilhas do Score, enquanto o Magenta RT do Google move o modo Live e continua disponível como motor "Classic". O título na App Store varia conforme a loja de cada país, por exemplo "Murmur: KI-Musik-Generator" na Alemanha e "Murmur: AI作曲・BGMメーカー" no Japão; todos se referem ao mesmo app. Os termos do desenvolvedor (atualizados em 4 de outubro de 2026) identificam o modelo do Orpheus como Stable Audio 3 Medium, usado sob a Stability AI Community License.',
         ],
       },
       getIt: {
@@ -1502,7 +1567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opção': 'Política de privacidade', 'Onde obter': '[murmurapps.com/privacy](https://murmurapps.com/privacy/)' },
           { 'Opção': 'Código-fonte', 'Onde obter': 'Não publicado' },
         ],
-        note: 'Versão analisada: 2.2.5, lançada em 22 de outubro de 2026 segundo a App Store; o app tem 75.9 MB antes do download dos modelos. A página também indica compatibilidade com iPad, Mac com Apple silicon e Apple Vision, enquanto o site do desenvolvedor descreve um app para iPhone. O preço acima é o da App Store brasileira; os preços variam por país.',
+        note: 'Versão analisada: 2.2.11, lançada em 1º de dezembro de 2026 segundo a App Store; o app tem cerca de 76 MB antes do download dos modelos. A página também indica compatibilidade com iPad, Mac com Apple silicon e Apple Vision (feito para iPad, não verificado no macOS), enquanto o site do desenvolvedor descreve um app para iPhone. O preço acima é o da App Store brasileira; os preços variam por país.',
       },
       requirements: {
         id: 'requirements',
@@ -1513,13 +1578,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Item', 'O que dizem as fontes'],
         rows: [
-          { 'Item': 'Sistema operacional', 'O que dizem as fontes': 'iOS ou iPadOS 26.0 ou superior segundo a App Store; o FAQ do desenvolvedor diz que o motor Orpheus exige iOS 18 ou superior' },
-          { 'Item': 'Download dos modelos', 'O que dizem as fontes': 'Cerca de 2.1 GB para o motor completo no iPhone 15 Pro e mais novos, cerca de 1.2 GB (Orpheus Small) em iPhones mais antigos' },
+          { 'Item': 'Sistema operacional', 'O que dizem as fontes': 'iOS ou iPadOS 26.0 ou superior segundo a App Store e o site do desenvolvedor' },
+          { 'Item': 'Download dos modelos', 'O que dizem as fontes': 'Cerca de 2.1 GB no iPhone 15 Pro e mais novos; cerca de 1.2 GB (Orpheus Small, faixas de até 2 minutos) em iPhones mais antigos' },
           { 'Item': 'Sugestões de cena', 'O que dizem as fontes': 'Exigem Apple Intelligence no iPhone 15 Pro ou mais novo com iOS 27; nos demais, o Score funciona com presets e prompts' },
           { 'Item': 'Internet', 'O que dizem as fontes': 'Necessária uma vez para baixar os modelos, não para gerar faixas depois' },
           { 'Item': 'Sessões Live', 'O que dizem as fontes': 'Limitadas a poucos minutos por causa do aquecimento do celular' },
         ],
-        note: 'Os dois números de sistema operacional divergem entre a App Store e o site; o que vale para saber se o app instala é o da App Store, e a página não diz nada sobre RAM.',
+        note: 'Segundo o desenvolvedor, iPhones com 4 GB de memória usam o motor Classic, mais antigo. Recomenda-se Wi-Fi no primeiro download.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1554,12 +1619,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Score (trilha sonora, novo na 2.2).** Escolha uma foto ou vídeo, defina um clima como épico ou relaxado e receba uma trilha com a duração do clipe; você pode manter ou substituir o som original e tentar de novo sem perder uma versão.',
-          '**Presets, Moments e Story Worlds.** Mais de 170 presets selecionados, 31 Moments prontos, como aniversários e viagens, e mais de 40 climas cinematográficos pesquisáveis.',
-          '**Modo Live (ao vivo).** Um set instrumental contínuo composto segundo a segundo, que você conduz ativando e desativando gradualmente camadas como batida, baixo, teclados e cordas.',
-          '**Prompts e idiomas.** Prompts de cena personalizados, com prompts em alemão, francês, espanhol, português e japonês traduzidos no aparelho; a App Store lista onze idiomas de interface.',
+          '**Presets, Moments e Story Worlds.** Mais de 200 presets com estilos de mais de 30 países, 31 Moments prontos, como aniversários e viagens, e mais de 40 climas cinematográficos pesquisáveis.',
+          '**Modo Live (ao vivo).** Um set instrumental contínuo composto segundo a segundo, que você conduz ativando e desativando gradualmente camadas como batida, baixo, teclados e cordas. No plano grátis há três sessões de 90 segundos; com o Pro, uma sessão costuma durar alguns minutos até o celular esquentar demais.',
+          '**Prompts e idiomas.** Prompts de cena personalizados nos 11 idiomas da interface, traduzidos no aparelho antes da composição.',
           '**Biblioteca e exportação.** As faixas salvas podem ser editadas e exportadas como arquivos WAV, e os vídeos prontos podem ser salvos, compartilhados ou publicados no Instagram em 9:16 ou 1:1.',
         ],
-        note: 'O desbloqueio Pro remove os limites do plano gratuito: faixas de até 6 minutos, todos os presets, prompts personalizados, modo Live, exportação em WAV e trilhas para vídeos completos sem marca d\'água.',
+        note: 'O desbloqueio Pro remove os limites do plano gratuito: faixas de até 6 minutos, todos os presets, prompts personalizados, modo Live sem limite de sessão, exportação em WAV e trilhas para vídeos completos sem marca d\'água. As notas de versão também dizem que quem compra o Pro ganha o Lala, app de canções do mesmo desenvolvedor (iPhone 15 Pro ou mais novo).',
       },
       privacy: {
         id: 'privacy',
@@ -1590,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualidade do som.** A PromptQuorum não ouviu faixas completas, então qualidade musical, variedade e comportamento dos loops não foram avaliados; os exemplos do site são do próprio desenvolvedor.',
           '**Licenciamento e direitos.** O desenvolvedor afirma que todas as faixas são livres de royalties para uso comercial e que o modelo Orpheus foi treinado com áudio licenciado e em Creative Commons; a PromptQuorum não verificou as licenças dos motores, e isto não é aconselhamento jurídico.',
-          '**Limites do plano gratuito.** O FAQ fala em três faixas por dia de até 30 segundos, mais uma faixa longa grátis, enquanto o texto de preços fala em gerações ilimitadas de duração fixa; as duas informações não são conciliadas.',
+          '**Limites do plano gratuito.** O site do desenvolvedor lista três faixas por dia de até 30 segundos, uma faixa longa de teste, uma trilha para foto e outra para vídeo por dia com uma pequena marca do Murmur e três sessões Live de 90 segundos; a PromptQuorum não conferiu esses limites no app.',
           '**Aquecimento e bateria.** O desenvolvedor diz que as sessões Live são limitadas pela temperatura; tempo de uso, consumo de bateria e desempenho em celulares mais antigos não foram testados.',
           '**Outros aparelhos.** A página da App Store indica compatibilidade com iPad, Mac e Vision, que o site do desenvolvedor não menciona.',
         ],
@@ -1603,8 +1668,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'App': '[Bark](/pt/power-local-llm/bark-tts-review)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': 'Modelo de fala de código aberto que também gera efeitos sonoros e trechos curtos de música; uma ferramenta para desenvolvedores, não um app de celular' },
           { 'App': '[MLX-Audio](/pt/power-local-llm/mlx-audio-review)', 'Plataformas': 'macOS (Apple silicon)', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': 'Biblioteca Python para geração e reconhecimento de fala em Macs; sem fluxo de trabalho para música' },
+          { 'App': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Plataformas': 'iPhone, iPad', 'Preço / licença': 'Grátis + compra no app / fechado', 'Diferença principal': 'Texto para música com MusicGen no aparelho, instrumental, trechos de até 30 segundos; roda a partir do iOS 15' },
+          { 'App': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Plataformas': 'iPhone, iPad', 'Preço / licença': 'Grátis + compra no app / fechado', 'Diferença principal': 'Prompt para áudio no aparelho, inclusive efeitos sonoros, com exportação em WAV; exige iOS 18' },
         ],
-        note: 'Nenhum outro app de geração de música tem análise na PromptQuorum ainda, por isso estas são as ferramentas de áudio no aparelho mais próximas; confirme preço, licença e plataformas atuais na página de cada app.',
+        note: 'Music Kitchen e Folie AI Audio são descritos a partir das páginas na App Store (verificadas em 19 de dezembro de 2026) e não foram testados; a versão gratuita do Music Kitchen mostra anúncios. A PromptQuorum ainda não tem análise de nenhum deles; confirme preço, licença e plataformas em cada página.',
       },
       faq: {
         id: 'faq',
@@ -1616,15 +1683,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Murmur cria vocais ou letras?',
-            a: 'Não. O desenvolvedor o descreve como um gerador puramente instrumental, voltado a ambientações sonoras de fundo, batidas lo-fi e loops cinematográficos.',
+            a: 'Não. O desenvolvedor o descreve como um gerador puramente instrumental, voltado a ambientações sonoras de fundo, batidas lo-fi e loops cinematográficos, e indica seu outro app, o Lala, para canções com voz.',
           },
           {
-            q: 'Por que o plano gratuito aparece de forma diferente em dois lugares?',
-            a: 'O FAQ do desenvolvedor fala em três faixas grátis por dia de até 30 segundos, mais uma faixa longa, enquanto a seção de preços descreve gerações ilimitadas de duração fixa. Confira os limites dentro do app antes de contar com qualquer uma das duas.',
+            q: 'O que recebo sem pagar?',
+            a: 'Segundo o site do desenvolvedor: três faixas por dia de até 30 segundos, uma faixa longa de teste, uma trilha para foto e outra para vídeo por dia (até 30 segundos) com a marca "Made with Murmur" e três sessões Live de 90 segundos.',
           },
           {
             q: 'Quanto custa o Pro fora dos Estados Unidos?',
-            a: 'Nas lojas da App Store verificadas em 24 de outubro de 2026, o Lifetime Unlock custava 19,99 € na Alemanha, na Espanha e na França, ¥3.000 no Japão, ₩29.000 na Coreia do Sul e R$ 79,90 no Brasil, contra US$ 17,99 nos EUA.',
+            a: 'Nas lojas da App Store verificadas em 19 de dezembro de 2026, o Lifetime Unlock custava 14,99 € na Alemanha, na Espanha e na França, ¥2.000 no Japão, ₩22.000 na Coreia do Sul e R$ 79,90 no Brasil, contra US$ 12,99 nos EUA.',
+          },
+          {
+            q: 'Os direitos autorais de uma faixa do Murmur são meus?',
+            a: 'Não automaticamente. Pelos termos do desenvolvedor, nem o Murmur nem os fornecedores dos modelos reivindicam a propriedade e não há taxa de licença, mas livre de royalties não significa direito autoral exclusivo: música gerada principalmente a partir de um prompt ou preset, em geral, não é protegida por si só. Os termos também proíbem usar as faixas para treinar modelos de IA.',
+          },
+          {
+            q: 'Em quais iPhones o Murmur funciona?',
+            a: 'Segundo o desenvolvedor, em qualquer iPhone com iOS 26 ou superior. O iPhone 15 Pro e mais novos usam o motor Orpheus completo, os mais antigos o Orpheus Small (faixas de até 2 minutos) e os de 4 GB de memória o motor Classic.',
           },
         ],
       },
@@ -1638,9 +1713,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Murmur na App Store](https://apps.apple.com/app/id6776807467) — descrição, histórico de versões, requisitos, rótulos de privacidade e preços de compras no app por loja, verificado em 24 de outubro de 2026.',
-          '[Site do Murmur](https://murmurapps.com) — lista de recursos, FAQ, descrição dos motores e texto de preços, verificado em 24 de outubro de 2026.',
+          '[Murmur na App Store](https://apps.apple.com/app/id6776807467) — descrição, histórico de versões, requisitos, rótulos de privacidade e preços de compras no app por loja, verificado em 19 de dezembro de 2026.',
+          '[Site do Murmur](https://murmurapps.com) — lista de recursos, FAQ, descrição dos motores e texto de preços, verificado em 19 de dezembro de 2026.',
           '[Política de privacidade do Murmur](https://murmurapps.com/privacy/) — coleta de dados, terceiros e opções de desativação, atualizada pela última vez em 16 de outubro de 2026.',
+          '[Termos de serviço do Murmur](https://murmurapps.com/terms/) — modelos, propriedade do que é gerado e limites de uso, atualizados em 4 de outubro de 2026.',
+          'Páginas na App Store do [Music Kitchen](https://apps.apple.com/app/id6760976893) e do [Folie AI Audio](https://apps.apple.com/app/id6752224414) — recursos, requisitos e forma de pagamento, verificadas em 19 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -1650,6 +1727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do Bark](/pt/power-local-llm/bark-tts-review) — um modelo de áudio generativo que pode adicionar efeitos sonoros e música à fala.',
           '[Análise do MLX-Audio](/pt/power-local-llm/mlx-audio-review) — geração e reconhecimento de fala em Apple silicon.',
           '[Ferramentas de voz e áudio comparadas](/pt/power-local-llm/local-llm-voice-audio-compared) — a comparação de categoria à qual esta análise pertence.',
+          '[Guia de IA local no iPhone](/pt/power-local-llm/local-ai-on-iphone-guide) — o que mais roda no próprio celular.',
           '[Diretório de software para LLMs locais](/pt/directory) — o catálogo completo de ferramentas de IA local.',
         ],
       },
@@ -1659,14 +1737,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/murmur-review-hero-ar.webp',
     title: 'مراجعة Murmur: مولّد موسيقى بالذكاء الاصطناعي على iPhone',
     seoTitle: 'مراجعة Murmur: موسيقى بالذكاء الاصطناعي على iPhone',
     intro:
-      'Murmur تطبيق لـ iPhone من المطوّر المستقل [Konstantin Tabakov](https://murmurapps.com) يؤلّف موسيقى آلية للصور ومقاطع الفيديو والألعاب، ويقول إنه يولّد كل مقطوعة على الهاتف نفسه بعد تنزيل النموذج مرة واحدة. التطبيق مجاني التنزيل، مع ترقية Pro تُدفع مرة واحدة. تستند هذه المراجعة إلى صفحة التطبيق في App Store وموقع المطوّر وسياسة الخصوصية، وقد رُوجعت في 24 أكتوبر 2026؛ ولم تختبر PromptQuorum التطبيق عمليًا.',
+      'Murmur تطبيق لـ iPhone من المطوّر المستقل [Konstantin Tabakov](https://murmurapps.com) يؤلّف موسيقى آلية للصور ومقاطع الفيديو والألعاب، ويقول إنه يولّد كل مقطوعة على الهاتف نفسه بعد تنزيل النموذج مرة واحدة. التطبيق مجاني التنزيل، مع ترقية Pro تُدفع مرة واحدة. تستند هذه المراجعة إلى صفحة التطبيق في App Store وموقع المطوّر وسياسة الخصوصية، وقد رُوجعت في 19 ديسمبر 2026؛ ولم تختبر PromptQuorum التطبيق عمليًا.',
     metaDescription:
       'مراجعة Murmur: تطبيق iPhone يؤلّف موسيقى آلية بالذكاء الاصطناعي لصورك وفيديوهاتك وألعابك على الجهاز نفسه. مجاني مع ترقية Pro لمرة واحدة؛ لم نختبره.',
     twitterDescription:
@@ -1686,10 +1764,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'موسيقى تصويرية بالذكاء الاصطناعي للصور والفيديو',
       'murmur موسيقى على الجهاز',
     ],
-    current_models_mentioned: ['Orpheus', 'Magenta RT'],
+    current_models_mentioned: ['Orpheus', 'Stable Audio 3 Medium', 'Magenta RT'],
     current_hardware_mentioned: ['iPhone', 'Apple Neural Engine', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Murmur (الإصدار 2.2.5، حُدِّث في 22 أكتوبر 2026) تطبيق لـ iPhone يؤلّف موسيقى آلية لصورك وفيديوهاتك وألعابك على الجهاز نفسه.** تنزيله مجاني، ويبيع ترقية Pro تُدفع مرة واحدة بدلًا من الاشتراك. لا ينتج غناءً، وكل ما يرد هنا مصدره صفحة App Store وموقع المطوّر وسياسة الخصوصية.',
+      '**Murmur (الإصدار 2.2.11، حُدِّث في 1 ديسمبر 2026) تطبيق لـ iPhone يؤلّف موسيقى آلية لصورك وفيديوهاتك وألعابك على الجهاز نفسه.** تنزيله مجاني، ويبيع ترقية Pro تُدفع مرة واحدة بدلًا من الاشتراك. لا ينتج غناءً.',
     quickAnswerTop: {
       ar: {
         question: 'هل يولّد Murmur الموسيقى بالذكاء الاصطناعي على iPhone دون اتصال فعلًا؟',
@@ -1701,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'توفّر Presets وMoments وStory Worlds نقاط بداية بلمسة واحدة.',
           'يشمل التصدير ملفات WAV وفيديوهات بالموسيقى الجديدة.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1736,16 +1814,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: صدر الإصدار 2.2.5 في 22 أكتوبر 2026، ويُظهر سجل الإصدارات تحديثات متكررة منذ يونيو، لذا لا ينطبق تحذير المشروع المتوقف.',
+          'الصيانة: صدر الإصدار 2.2.11 في 1 ديسمبر 2026، ويُظهر سجل الإصدارات تحديثات متكررة منذ يونيو، لذا لا ينطبق تحذير المشروع المتوقف.',
           'المحرّكات: Orpheus لوضع Score والمقطوعات العادية، وMagenta RT من Google لوضع Live، وفق المطوّر.',
-          'التكلفة: فئة مجانية بحدود يومية وترقية Pro تُدفع مرة واحدة؛ ولا يوجد اشتراك.',
+          'التكلفة: فئة مجانية بحدود يومية وترقية Pro تُدفع مرة واحدة ($12.99 في App Store الأمريكي بتاريخ 19 ديسمبر 2026)؛ ولا يوجد اشتراك.',
           'المخرجات: موسيقى آلية فقط، بلا غناء أو كلمات.',
-          'المطوّر: مطوّر مستقل، وبلا شيفرة مصدرية منشورة.',
+          'المطوّر: مطوّر مستقل في ألمانيا، وبلا شيفرة مصدرية منشورة.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى صفحة App Store وموقع المطوّر وسياسة الخصوصية، وقد رُوجعت في 24 أكتوبر 2026. لم تثبّت PromptQuorum التطبيق ولم تستمع إليه ولم تقِس أداءه، لذا لا تقيّم المراجعة جودة الصوت.',
+            text: 'تستند هذه المراجعة إلى صفحة App Store وموقع المطوّر وسياسة الخصوصية، وقد رُوجعت في 19 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تستمع إليه ولم تقِس أداءه، لذا لا تقيّم المراجعة جودة الصوت.',
           },
         ],
       },
@@ -1754,7 +1832,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو Murmur؟',
         content: [
           '**Murmur مولّد موسيقى بالذكاء الاصطناعي لـ iPhone يؤلّف مقطوعات آلية أصلية انطلاقًا من إعدادات جاهزة أو أوصاف مكتوبة للمشهد أو صورة أو فيديو تختاره.** يدرجه App Store باسم "Murmur: On-Device AI Music" ضمن فئة الموسيقى، والبائع Konstantin Tabakov، وقد ظهرت صفحته لأول مرة في 16 يونيو 2026.',
-          'يقول المطوّر إن محرّكين يتوليان العمل: Orpheus، الموصوف بأنه مدعوم من Stability AI، يكتب المقطوعات العادية وموسيقى Score، بينما يشغّل Magenta RT من Google وضع Live ويبقى متاحًا للاختيار بوصفه محرّكًا "Classic". يختلف اسم التطبيق في App Store من متجر لآخر، فهو مثلًا "Murmur: KI-Musik-Generator" في ألمانيا و"Murmur: AI作曲・BGMメーカー" في اليابان؛ وكلها تشير إلى التطبيق نفسه.',
+          'يقول المطوّر إن محرّكين يتوليان العمل: Orpheus، الموصوف بأنه مدعوم من Stability AI، يكتب المقطوعات العادية وموسيقى Score، بينما يشغّل Magenta RT من Google وضع Live ويبقى متاحًا للاختيار بوصفه محرّكًا "Classic". يختلف اسم التطبيق في App Store من متجر لآخر، فهو مثلًا "Murmur: KI-Musik-Generator" في ألمانيا و"Murmur: AI作曲・BGMメーカー" في اليابان؛ وكلها تشير إلى التطبيق نفسه. وتحدد شروط المطوّر (المحدَّثة في 4 أكتوبر 2026) نموذج Orpheus بأنه Stable Audio 3 Medium المستخدم بموجب Stability AI Community License.',
         ],
       },
       getIt: {
@@ -1766,12 +1844,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['الخيار', 'مصدر الحصول عليه'],
         rows: [
           { 'الخيار': 'iPhone', 'مصدر الحصول عليه': '[Murmur على App Store](https://apps.apple.com/app/id6776807467)، تنزيل مجاني مع شراء داخل التطبيق' },
-          { 'الخيار': 'Murmur Pro', 'مصدر الحصول عليه': '"Lifetime Unlock" لمرة واحدة، $17.99 (المتجر الأمريكي)؛ بلا اشتراك' },
+          { 'الخيار': 'Murmur Pro', 'مصدر الحصول عليه': '"Lifetime Unlock" لمرة واحدة، $12.99 (المتجر الأمريكي)؛ بلا اشتراك' },
           { 'الخيار': 'الموقع', 'مصدر الحصول عليه': '[murmurapps.com](https://murmurapps.com)' },
           { 'الخيار': 'سياسة الخصوصية', 'مصدر الحصول عليه': '[murmurapps.com/privacy](https://murmurapps.com/privacy/)' },
           { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': 'غير منشورة' },
         ],
-        note: 'الإصدار الذي رُوجع: 2.2.5، صدر في 22 أكتوبر 2026 وفق App Store؛ وحجم التطبيق 75.9 MB قبل تنزيل النموذج. تُظهر الصفحة أيضًا توافقًا مع iPad وMac بمعالج Apple silicon وApple Vision، بينما يصف موقع المطوّر تطبيقًا لـ iPhone. الأسعار من المتجر الأمريكي وتختلف حسب البلد.',
+        note: 'الإصدار الذي رُوجع: 2.2.11، صدر في 1 ديسمبر 2026 وفق App Store؛ وحجم التطبيق نحو 76 MB قبل تنزيل النموذج. تُظهر الصفحة أيضًا توافقًا مع iPad وMac بمعالج Apple silicon وApple Vision (مصمَّم لـ iPad ولم يُتحقق منه على macOS)، بينما يصف موقع المطوّر تطبيقًا لـ iPhone. الأسعار من المتجر الأمريكي وتختلف حسب البلد.',
       },
       requirements: {
         id: 'requirements',
@@ -1782,13 +1860,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['البند', 'ما تقوله المصادر'],
         rows: [
-          { 'البند': 'نظام التشغيل', 'ما تقوله المصادر': 'iOS أو iPadOS 26.0 أو أحدث وفق App Store؛ وتقول الأسئلة الشائعة لدى المطوّر إن محرّك Orpheus يتطلب iOS 18 أو أحدث' },
-          { 'البند': 'تنزيل النموذج', 'ما تقوله المصادر': 'نحو 2.1 GB للمحرّك الكامل على iPhone 15 Pro وما بعده، ونحو 1.2 GB (Orpheus Small) على أجهزة iPhone الأقدم' },
+          { 'البند': 'نظام التشغيل', 'ما تقوله المصادر': 'iOS أو iPadOS 26.0 أو أحدث وفق App Store وموقع المطوّر' },
+          { 'البند': 'تنزيل النموذج', 'ما تقوله المصادر': 'نحو 2.1 GB على iPhone 15 Pro وما بعده؛ ونحو 1.2 GB (Orpheus Small بمقطوعات حتى دقيقتين) على أجهزة iPhone الأقدم' },
           { 'البند': 'اقتراحات المشهد', 'ما تقوله المصادر': 'تتطلب Apple Intelligence على iPhone 15 Pro أو أحدث مع iOS 27؛ ويبقى Score عاملًا بالإعدادات الجاهزة والأوامر النصية على غيرها' },
           { 'البند': 'الإنترنت', 'ما تقوله المصادر': 'مطلوب مرة واحدة لتنزيل النماذج، لا لتوليد المقطوعات بعد ذلك' },
           { 'البند': 'جلسات Live', 'ما تقوله المصادر': 'محدودة ببضع دقائق بسبب سخونة الهاتف' },
         ],
-        note: 'يختلف رقما نظام التشغيل بين صفحة المتجر والموقع؛ وصفحة App Store هي التي تحدد إن كان التطبيق سيُثبَّت، ولا تذكر الصفحة شيئًا عن ذاكرة RAM.',
+        note: 'وفق المطوّر، تستخدم أجهزة iPhone ذات ذاكرة 4 GB محرّك Classic الأقدم. ويُنصح بشبكة Wi-Fi للتنزيل الأول.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1823,12 +1901,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Score (جديد في 2.2).** اختر صورة أو فيديو، وحدد إحساسًا مثل الملحمي أو الهادئ، لتحصل على موسيقى تصويرية بطول المقطع؛ ويمكنك إبقاء الصوت الأصلي أو استبداله، وإعادة المحاولة دون فقدان أي نسخة.',
-          '**Presets وMoments وStory Worlds.** أكثر من 170 إعدادًا جاهزًا منتقى، و31 من Moments الجاهزة مثل أعياد الميلاد والسفر، وأكثر من 40 حالة مزاجية سينمائية قابلة للبحث.',
-          '**وضع Live.** مقطوعة آلية متواصلة تُؤلَّف ثانية بثانية، توجّهها بإظهار طبقات مثل الإيقاع والباص والمفاتيح والوتريات أو إخفائها تدريجيًا.',
-          '**الأوامر النصية واللغات.** أوامر مخصصة لوصف المشهد، مع ترجمة الأوامر المكتوبة بالألمانية والفرنسية والإسبانية والبرتغالية واليابانية على الجهاز؛ ويدرج App Store إحدى عشرة لغة للواجهة.',
+          '**Presets وMoments وStory Worlds.** أكثر من 200 إعداد جاهز بأنماط من أكثر من 30 بلدًا، و31 من Moments الجاهزة مثل أعياد الميلاد والسفر، وأكثر من 40 حالة مزاجية سينمائية قابلة للبحث.',
+          '**وضع Live.** مقطوعة آلية متواصلة تُؤلَّف ثانية بثانية، توجّهها بإظهار طبقات مثل الإيقاع والباص والمفاتيح والوتريات أو إخفائها تدريجيًا. تتيح الفئة المجانية ثلاث جلسات مدة كل منها 90 ثانية؛ ومع Pro تستمر الجلسة عادة بضع دقائق حتى يسخن الهاتف كثيرًا.',
+          '**الأوامر النصية واللغات.** أوامر مخصصة لوصف المشهد بلغات الواجهة الإحدى عشرة، تُترجم على الجهاز قبل التأليف.',
           '**المكتبة والتصدير.** يمكن تعديل المقطوعات المحفوظة وتصديرها ملفات WAV، ويمكن حفظ الفيديوهات الجاهزة أو مشاركتها أو نشرها على Instagram بنسبة 9:16 أو 1:1.',
         ],
-        note: 'ترفع ترقية Pro حدود الفئة المجانية: مقطوعات حتى 6 دقائق، وجميع الإعدادات الجاهزة، والأوامر المخصصة، ووضع Live، وتصدير WAV، وتأليف موسيقى لفيديوهات كاملة الطول بلا علامة مائية.',
+        note: 'ترفع ترقية Pro حدود الفئة المجانية: مقطوعات حتى 6 دقائق، وجميع الإعدادات الجاهزة، والأوامر المخصصة، ووضع Live بلا حد للجلسات، وتصدير WAV، وتأليف موسيقى لفيديوهات كاملة الطول بلا علامة مائية. وتذكر ملاحظات الإصدار أيضًا أن مشتري Pro يحصلون مجانًا على Lala، تطبيق الأغاني من المطوّر نفسه (iPhone 15 Pro أو أحدث).',
       },
       privacy: {
         id: 'privacy',
@@ -1859,7 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**جودة الصوت.** لم تستمع PromptQuorum إلى مقطوعات كاملة، لذا لم تُقيَّم الجودة الموسيقية ولا التنوع ولا سلوك التكرار الحلقي؛ والأمثلة المعروضة على الموقع من إعداد المطوّر نفسه.',
           '**الترخيص والحقوق.** يقول المطوّر إن جميع المقطوعات خالية من حقوق الاستخدام للاستخدام التجاري، وإن نموذج Orpheus دُرِّب على صوتيات مرخّصة وأخرى بترخيص Creative Commons؛ ولم تتحقق PromptQuorum من تراخيص المحرّكات، وهذا ليس استشارة قانونية.',
-          '**حدود الفئة المجانية.** تذكر الأسئلة الشائعة ثلاث مقطوعات يوميًا مدة كل منها حتى 30 ثانية إضافة إلى مقطوعة طويلة مجانية واحدة، بينما يتحدث نص التسعير عن توليد غير محدود بطول ثابت؛ ولا يوفّق المطوّر بين الروايتين.',
+          '**حدود الفئة المجانية.** يذكر موقع المطوّر ثلاث مقطوعات يوميًا حتى 30 ثانية لكل منها، ومقطوعة طويلة للتجربة، وتأليفًا لصورة واحدة وآخر لفيديو واحد يوميًا مع علامة Murmur صغيرة، وثلاث جلسات Live مدة كل منها 90 ثانية؛ ولم تتحقق PromptQuorum من هذه الحدود داخل التطبيق.',
           '**السخونة والبطارية.** يقول المطوّر إن جلسات Live محدودة بسبب الحرارة؛ ولم تُختبر مدة التشغيل ولا استهلاك البطارية ولا الأداء على الهواتف الأقدم.',
           '**الأجهزة الأخرى.** تُظهر صفحة App Store توافقًا مع iPad وMac وVision لا يذكره موقع المطوّر.',
         ],
@@ -1872,8 +1950,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'التطبيق': '[Bark](/ar/power-local-llm/bark-tts-review)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': 'نموذج كلام مفتوح المصدر يمكنه أيضًا إنتاج مؤثرات صوتية وموسيقى قصيرة؛ أداة للمطورين، لا تطبيق للهاتف' },
           { 'التطبيق': '[MLX-Audio](/ar/power-local-llm/mlx-audio-review)', 'المنصات': 'macOS (Apple silicon)', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': 'مكتبة Python لتوليد الكلام والتعرّف عليه على أجهزة Mac؛ بلا مسار عمل للموسيقى' },
+          { 'التطبيق': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'المنصات': 'iPhone, iPad', 'السعر / الرخصة': 'مجاني + شراء داخل التطبيق / مغلق', 'الفرق الأبرز': 'تحويل النص إلى موسيقى بنموذج MusicGen على الجهاز، آلية فقط، مقاطع حتى 30 ثانية؛ يعمل من iOS 15' },
+          { 'التطبيق': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'المنصات': 'iPhone, iPad', 'السعر / الرخصة': 'مجاني + شراء داخل التطبيق / مغلق', 'الفرق الأبرز': 'تحويل الأمر النصي إلى صوت على الجهاز، بما فيه المؤثرات، مع تصدير WAV؛ يتطلب iOS 18' },
         ],
-        note: 'لا توجد بعد مراجعة من PromptQuorum لأي تطبيق آخر لتوليد الموسيقى، لذا فهذه أقرب أدوات الصوت العاملة على الجهاز؛ تحقّق من السعر والرخصة والمنصات الحالية لكل تطبيق في صفحته الخاصة.',
+        note: 'وصف Music Kitchen وFolie AI Audio مأخوذ من صفحتيهما في App Store (رُوجعتا في 19 ديسمبر 2026) ولم يُختبرا؛ وتعرض النسخة المجانية من Music Kitchen إعلانات. لا توجد بعد مراجعة من PromptQuorum لأي منهما؛ تحقّق من السعر والرخصة والمنصات في كل صفحة.',
       },
       faq: {
         id: 'faq',
@@ -1885,15 +1965,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يكتب Murmur غناءً أو كلمات أغانٍ؟',
-            a: 'لا. يصفه المطوّر بأنه مولّد موسيقى آلية بحتة موجّه إلى الأجواء الصوتية الخلفية وإيقاعات lo-fi والحلقات السينمائية.',
+            a: 'لا. يصفه المطوّر بأنه مولّد موسيقى آلية بحتة موجّه إلى الأجواء الصوتية الخلفية وإيقاعات lo-fi والحلقات السينمائية، ويحيل من يريد أغاني بغناء إلى تطبيقه الآخر Lala.',
           },
           {
-            q: 'لماذا تبدو الفئة المجانية مختلفة في موضعين؟',
-            a: 'تذكر الأسئلة الشائعة لدى المطوّر ثلاث مقطوعات مجانية يوميًا مدة كل منها حتى 30 ثانية إضافة إلى مقطوعة طويلة واحدة، بينما يصف قسم التسعير توليدًا غير محدود بطول ثابت. تحقّق من الحدود داخل التطبيق قبل الاعتماد على أي منهما.',
+            q: 'ماذا أحصل عليه دون دفع؟',
+            a: 'وفق موقع المطوّر: ثلاث مقطوعات يوميًا حتى 30 ثانية لكل منها، ومقطوعة طويلة للتجربة، وتأليف لصورة واحدة وآخر لفيديو واحد يوميًا (حتى 30 ثانية) مع علامة "Made with Murmur"، وثلاث جلسات Live مدة كل منها 90 ثانية.',
           },
           {
             q: 'كم تكلّف ترقية Pro خارج الولايات المتحدة؟',
-            a: 'في متاجر App Store التي رُوجعت في 24 أكتوبر 2026، كان سعر Lifetime Unlock هو 19.99 € في ألمانيا وإسبانيا وفرنسا، و¥3,000 في اليابان، و₩29,000 في كوريا الجنوبية، وR$ 79.90 في البرازيل، مقابل $17.99 في الولايات المتحدة.',
+            a: 'في متاجر App Store التي رُوجعت في 19 ديسمبر 2026، كان سعر Lifetime Unlock هو 14.99 € في ألمانيا وإسبانيا وفرنسا، و¥2,000 في اليابان، و₩22,000 في كوريا الجنوبية، وR$ 79.90 في البرازيل، مقابل $12.99 في الولايات المتحدة.',
+          },
+          {
+            q: 'هل أملك حقوق المؤلف لمقطوعة من Murmur؟',
+            a: 'ليس تلقائيًا. تقول شروط المطوّر إن Murmur ومزوّدي النماذج لا يطالبون بالملكية وإنه لا رسوم ترخيص مستحقة، لكن «خالية من حقوق الاستخدام» لا تعني حقوق مؤلف حصرية: فالموسيقى المولَّدة أساسًا من أمر نصي أو إعداد جاهز لا تحظى عادةً بحماية بمفردها. وتحظر الشروط أيضًا استخدام المقطوعات لتدريب نماذج الذكاء الاصطناعي.',
+          },
+          {
+            q: 'على أي أجهزة iPhone يعمل Murmur؟',
+            a: 'وفق المطوّر، على أي iPhone يعمل بنظام iOS 26 أو أحدث. يحصل iPhone 15 Pro وما بعده على محرّك Orpheus الكامل، والأقدم على Orpheus Small بمقطوعات حتى دقيقتين، وأجهزة الذاكرة 4 GB على محرّك Classic.',
           },
         ],
       },
@@ -1907,9 +1995,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Murmur على App Store](https://apps.apple.com/app/id6776807467) — الوصف وسجل الإصدارات والمتطلبات وملصقات الخصوصية وأسعار الشراء داخل التطبيق لكل متجر، رُوجعت في 24 أكتوبر 2026.',
-          '[موقع Murmur](https://murmurapps.com) — قائمة الميزات والأسئلة الشائعة وأوصاف المحرّكات ونص التسعير، رُوجعت في 24 أكتوبر 2026.',
+          '[Murmur على App Store](https://apps.apple.com/app/id6776807467) — الوصف وسجل الإصدارات والمتطلبات وملصقات الخصوصية وأسعار الشراء داخل التطبيق لكل متجر، رُوجعت في 19 ديسمبر 2026.',
+          '[موقع Murmur](https://murmurapps.com) — قائمة الميزات والأسئلة الشائعة وأوصاف المحرّكات ونص التسعير، رُوجعت في 19 ديسمبر 2026.',
           '[سياسة خصوصية Murmur](https://murmurapps.com/privacy/) — جمع البيانات والأطراف الثالثة وخيارات الإيقاف، آخر تحديث في 16 أكتوبر 2026.',
+          '[شروط خدمة Murmur](https://murmurapps.com/terms/) — النماذج وملكية المخرجات وحدود الاستخدام، آخر تحديث في 4 أكتوبر 2026.',
+          'صفحتا [Music Kitchen](https://apps.apple.com/app/id6760976893) و[Folie AI Audio](https://apps.apple.com/app/id6752224414) في App Store — الميزات والمتطلبات ونموذج الدفع، رُوجعتا في 19 ديسمبر 2026.',
         ],
       },
       relatedReading: {
@@ -1919,6 +2009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة Bark](/ar/power-local-llm/bark-tts-review) — نموذج صوتي توليدي يمكنه إضافة مؤثرات صوتية وموسيقى إلى الكلام.',
           '[مراجعة MLX-Audio](/ar/power-local-llm/mlx-audio-review) — توليد الكلام والتعرّف عليه على Apple silicon.',
           '[مقارنة أدوات الصوت والكلام](/ar/power-local-llm/local-llm-voice-audio-compared) — مقارنة الفئة التي تنتمي إليها هذه المراجعة.',
+          '[دليل الذكاء الاصطناعي المحلي على iPhone](/ar/power-local-llm/local-ai-on-iphone-guide) — ما الذي يعمل أيضًا على الهاتف نفسه.',
           '[دليل برامج LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية.',
         ],
       },
@@ -1928,14 +2019,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/murmur-review-hero-zh.webp',
     title: 'Murmur 评测：在 iPhone 本机运行的 AI 音乐生成器',
     seoTitle: 'Murmur 评测：iPhone 端侧 AI 音乐生成应用',
     intro:
-      'Murmur 是独立开发者 [Konstantin Tabakov](https://murmurapps.com) 推出的 iPhone 应用，可为照片、视频和游戏创作纯器乐音乐。开发者表示，只需一次性下载模型，之后每首曲目都在手机本机生成。应用可免费下载，Pro 版为一次性解锁。本评测基于 2026年10月24日核对的 App Store 页面、开发者官网及其隐私政策；PromptQuorum 未上手实测该应用。',
+      'Murmur 是独立开发者 [Konstantin Tabakov](https://murmurapps.com) 推出的 iPhone 应用，可为照片、视频和游戏创作纯器乐音乐。开发者表示，只需一次性下载模型，之后每首曲目都在手机本机生成。应用可免费下载，Pro 版为一次性解锁。本评测基于 2026年12月19日核对的 App Store 页面、开发者官网及其隐私政策；PromptQuorum 未上手实测该应用。',
     metaDescription:
       'Murmur 评测：在 iPhone 本机为照片、视频和游戏生成纯器乐 AI 音乐的应用。免费下载，Pro 一次性解锁；PromptQuorum 未实测，本文说明来源能证实什么。',
     twitterDescription:
@@ -1955,10 +2046,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '照片视频 ai 配乐',
       'murmur 本地 ai 音乐',
     ],
-    current_models_mentioned: ['Orpheus', 'Magenta RT'],
+    current_models_mentioned: ['Orpheus', 'Stable Audio 3 Medium', 'Magenta RT'],
     current_hardware_mentioned: ['iPhone', 'Apple Neural Engine', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Murmur（版本 2.2.5，2026年10月22日更新）是一款 iPhone 应用，可在手机本机为你的照片、视频和游戏创作纯器乐音乐。**它可免费下载，付费方式是一次性 Pro 解锁而非订阅。它不生成人声；本文所有说法均来自 App Store 页面、开发者官网及其隐私政策。',
+      '**Murmur（版本 2.2.11，2026年12月1日更新）是一款 iPhone 应用，可在手机本机为你的照片、视频和游戏创作纯器乐音乐。**它可免费下载，付费方式是一次性 Pro 解锁而非订阅。它不生成人声。',
     quickAnswerTop: {
       zh: {
         question: 'Murmur 真的能在 iPhone 上离线生成 AI 音乐吗？',
@@ -1970,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Presets、Moments 和 Story Worlds 提供一键起步的模板。',
           '可导出 WAV 文件，或导出配上新音乐的视频。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2005,16 +2096,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护状态：版本 2.2.5 于 2026年10月22日发布，版本历史显示自 6 月以来更新频繁，因此无需显示项目停更警告。',
+          '维护状态：版本 2.2.11 于 2026年12月1日发布，版本历史显示自 6 月以来更新频繁，因此无需显示项目停更警告。',
           '引擎：据开发者介绍，Score 和普通曲目使用 Orpheus，Live 模式使用 Google 的 Magenta RT。',
-          '费用：免费版有每日限额，Pro 为一次性解锁，没有订阅。',
+          '费用：免费版有每日限额，Pro 为一次性解锁（2026年12月19日美国区 App Store 为 $12.99），没有订阅。',
           '输出：仅限纯器乐，不含人声或歌词。',
-          '开发者：一位独立开发者，未公开源代码。',
+          '开发者：一位位于德国的独立开发者，未公开源代码。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '本评测基于 2026年10月24日核对的 App Store 页面、开发者官网及隐私政策。PromptQuorum 没有安装、试听或跑分测试该应用，因此不评价音质。',
+            text: '本评测基于 2026年12月19日核对的 App Store 页面、开发者官网及隐私政策。PromptQuorum 没有安装、试听或跑分测试该应用，因此不评价音质。',
           },
         ],
       },
@@ -2023,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Murmur 是什么？',
         content: [
           '**Murmur 是一款 iPhone AI 音乐生成器，可根据预设、文字场景描述或你选择的照片或视频，创作原创纯器乐曲目。**它在 App Store 上的名称为“Murmur: On-Device AI Music”，归入“音乐”类别，销售者为 Konstantin Tabakov，于 2026年6月16日首次上架。',
-          '开发者表示由两个引擎完成生成：Orpheus（官方描述为由 Stability AI 提供支持）负责普通曲目和 Score 配乐，Google 的 Magenta RT 驱动 Live 模式，并仍可作为“Classic”引擎选用。App Store 上的应用名称因地区而异，例如德国为“Murmur: KI-Musik-Generator”，日本为“Murmur: AI作曲・BGMメーカー”；它们都是同一款应用。',
+          '开发者表示由两个引擎完成生成：Orpheus（官方描述为由 Stability AI 提供支持）负责普通曲目和 Score 配乐，Google 的 Magenta RT 驱动 Live 模式，并仍可作为“Classic”引擎选用。App Store 上的应用名称因地区而异，例如德国为“Murmur: KI-Musik-Generator”，日本为“Murmur: AI作曲・BGMメーカー”；它们都是同一款应用。开发者条款（2026年10月4日更新）写明 Orpheus 使用的模型是 Stable Audio 3 Medium，依据 Stability AI Community License 使用。',
         ],
       },
       getIt: {
@@ -2035,12 +2126,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['选项', '获取方式'],
         rows: [
           { '选项': 'iPhone', '获取方式': '[App Store 上的 Murmur](https://apps.apple.com/app/id6776807467)，免费下载，含 App 内购买' },
-          { '选项': 'Murmur Pro', '获取方式': '一次性“Lifetime Unlock”，$17.99（美国区）；无订阅' },
+          { '选项': 'Murmur Pro', '获取方式': '一次性“Lifetime Unlock”，$12.99（美国区），中国大陆区 ¥88.00；无订阅' },
           { '选项': '官网', '获取方式': '[murmurapps.com](https://murmurapps.com)' },
           { '选项': '隐私政策', '获取方式': '[murmurapps.com/privacy](https://murmurapps.com/privacy/)' },
           { '选项': '源代码', '获取方式': '未公开' },
         ],
-        note: '本次评测版本：2.2.5，据 App Store 于 2026年10月22日发布；下载模型前应用大小为 75.9 MB。App Store 页面还显示兼容 iPad、搭载 Apple 芯片的 Mac 和 Apple Vision，而开发者官网介绍的是 iPhone 应用。价格取自美国区，各国/地区有所不同。',
+        note: '本次评测版本：2.2.11，据 App Store 于 2026年12月1日发布；下载模型前应用大小约 76 MB。App Store 页面还显示兼容 iPad、搭载 Apple 芯片的 Mac 和 Apple Vision（为 iPad 设计，未针对 macOS 验证），而开发者官网介绍的是 iPhone 应用。价格取自美国区，各国/地区有所不同。',
       },
       requirements: {
         id: 'requirements',
@@ -2051,13 +2142,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['项目', '来源说明'],
         rows: [
-          { '项目': '操作系统', '来源说明': '据 App Store 为 iOS 或 iPadOS 26.0 及以上；开发者 FAQ 称 Orpheus 引擎需要 iOS 18 及以上' },
-          { '项目': '模型下载', '来源说明': 'iPhone 15 Pro 及更新机型下载完整引擎约 2.1 GB，较旧 iPhone 下载 Orpheus Small 约 1.2 GB' },
+          { '项目': '操作系统', '来源说明': '据 App Store 和开发者官网，为 iOS 或 iPadOS 26.0 及以上' },
+          { '项目': '模型下载', '来源说明': 'iPhone 15 Pro 及更新机型约 2.1 GB；较旧 iPhone 约 1.2 GB（Orpheus Small，曲目最长 2 分钟）' },
           { '项目': '场景建议', '来源说明': '需在 iPhone 15 Pro 或更新机型上使用 iOS 27 的 Apple Intelligence；其他机型上 Score 仍可用预设和提示词' },
           { '项目': '网络', '来源说明': '仅下载模型时需要一次，之后生成曲目无需联网' },
           { '项目': 'Live 会话', '来源说明': '因手机发热，时长限制在几分钟内' },
         ],
-        note: 'App Store 页面和官网给出的两个系统版本不一致；能否安装以 App Store 条目为准，该页面也未提及内存要求。',
+        note: '据开发者介绍，4 GB 内存的 iPhone 使用较早的 Classic 引擎。首次下载建议使用 Wi-Fi。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2092,12 +2183,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Score（2.2 版新增）。**选一张照片或一段视频，设定一种情绪（如史诗或轻松），即可得到与片段时长匹配的配乐；你可以保留或替换原声，重试时也不会丢失已有版本。',
-          '**Presets、Moments 和 Story Worlds。**超过 170 个精选预设、31 个现成的 Moments（如生日、旅行），以及 40 多种可搜索的电影感氛围。',
-          '**Live 模式。**逐秒创作、连续播放的器乐，你可以通过淡入淡出节拍、贝斯、键盘和弦乐等声部来调控。',
-          '**提示词与语言。**支持自定义场景提示词，德语、法语、西班牙语、葡萄牙语和日语提示词会在手机本机翻译；App Store 列出 11 种界面语言。',
+          '**Presets、Moments 和 Story Worlds。**超过 200 个预设，风格来自 30 多个国家；另有 31 个现成的 Moments（如生日、旅行）以及 40 多种可搜索的电影感氛围。',
+          '**Live 模式。**逐秒创作、连续播放的器乐，你可以通过淡入淡出节拍、贝斯、键盘和弦乐等声部来调控。免费版提供 3 次各 90 秒的会话；Pro 版通常可持续几分钟，直到手机过热。',
+          '**提示词与语言。**可用应用的 11 种界面语言编写场景提示词，作曲前在手机本机翻译。',
           '**曲库与导出。**已保存的曲目可编辑并导出为 WAV 文件，完成的视频可保存、分享，或以 9:16 或 1:1 发布到 Instagram。',
         ],
-        note: 'Pro 解锁会取消免费版限制：曲目最长 6 分钟、全部预设、自定义提示词、Live 模式、WAV 导出，以及为完整视频配乐且无水印。',
+        note: 'Pro 解锁会取消免费版限制：曲目最长 6 分钟、全部预设、自定义提示词、无次数限制的 Live 模式、WAV 导出，以及为完整视频配乐且无水印。版本说明还写明，Pro 买家可免费获得同一开发者的歌曲应用 Lala（需 iPhone 15 Pro 或更新机型）。',
       },
       privacy: {
         id: 'privacy',
@@ -2128,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**音质。**PromptQuorum 未试听完整曲目，因此不评价音乐质量、多样性和循环表现；官网上的示例均由开发者提供。',
           '**授权与版权。**开发者称所有曲目均免版税、可商用，并称 Orpheus 模型使用已授权及 Creative Commons 音频训练；PromptQuorum 未核查引擎许可证，本文不构成法律建议。',
-          '**免费版限额。**FAQ 写的是每天 3 首、每首最长 30 秒，外加 1 首免费长曲；而定价说明写的是不限次数的固定时长生成，两者并不一致。',
+          '**免费版限额。**开发者官网列出：每天 3 首、每首最长 30 秒，1 首试用长曲，每天各 1 次照片和视频配乐（带小型 Murmur 标记），以及 3 次 90 秒的 Live 会话；PromptQuorum 未在应用内核实这些限额。',
           '**发热与续航。**开发者称 Live 会话受发热限制；运行时长、耗电情况和在旧机型上的表现均未经测试。',
           '**其他设备。**App Store 页面显示兼容 iPad、Mac 和 Vision，但开发者官网未提及。',
         ],
@@ -2141,8 +2232,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '应用': '[Bark](/zh/power-local-llm/bark-tts-review)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '免费 / MIT', '主要区别': '开源语音模型，也能生成音效和短音乐；是开发者工具，而非手机应用' },
           { '应用': '[MLX-Audio](/zh/power-local-llm/mlx-audio-review)', '平台': 'macOS（Apple 芯片）', '价格 / 许可证': '免费 / MIT', '主要区别': '在 Mac 上做语音生成和识别的 Python 库；没有音乐创作流程' },
+          { '应用': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', '平台': 'iPhone, iPad', '价格 / 许可证': '免费+内购 / 闭源', '主要区别': '本机 MusicGen 文本生成音乐，仅器乐，片段最长 30 秒；iOS 15 起可运行' },
+          { '应用': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', '平台': 'iPhone, iPad', '价格 / 许可证': '免费+内购 / 闭源', '主要区别': '本机由提示词生成音频（含音效），支持 WAV 导出；需 iOS 18' },
         ],
-        note: 'PromptQuorum 目前还没有评测过其他音乐生成应用，因此这里列出的是最接近的端侧音频工具；请在各应用的官方页面核实当前价格、许可证和支持平台。',
+        note: 'Music Kitchen 和 Folie AI Audio 依据其 App Store 页面介绍（2026年12月19日核对），未经测试；Music Kitchen 免费版含广告。PromptQuorum 尚未评测这两款应用；请在各页面核实价格、许可证和支持平台。',
       },
       faq: {
         id: 'faq',
@@ -2154,15 +2247,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmur 会生成人声或歌词吗？',
-            a: '不会。开发者将它描述为纯器乐生成器，面向背景音景、lo-fi 节拍和电影感循环。',
+            a: '不会。开发者将它描述为纯器乐生成器，面向背景音景、lo-fi 节拍和电影感循环；想要带人声的歌曲，开发者推荐另一款应用 Lala。',
           },
           {
-            q: '为什么两处对免费版的说法不一样？',
-            a: '开发者 FAQ 写的是每天 3 首免费曲目、每首最长 30 秒，外加 1 首长曲；而定价部分描述的是不限次数的固定时长生成。请先在应用内确认限额，再决定依据哪一种说法。',
+            q: '不付费能用到什么？',
+            a: '据开发者官网：每天 3 首、每首最长 30 秒，1 首试用长曲，每天各 1 次最长 30 秒的照片和视频配乐（带“Made with Murmur”标记），以及 3 次 90 秒的 Live 会话。',
           },
           {
             q: 'Pro 在美国以外的价格是多少？',
-            a: '在 2026年10月24日核对的各地区 App Store 中，Lifetime Unlock 在德国、西班牙和法国为 €19.99，日本为 ¥3,000（日元），韩国为 ₩29,000，巴西为 R$79.90，美国为 $17.99。',
+            a: '在 2026年12月19日核对的各地区 App Store 中，Lifetime Unlock 在德国、西班牙和法国为 €14.99，日本为 ¥2,000（日元），韩国为 ₩22,000，巴西为 R$79.90，中国大陆为 ¥88.00，美国为 $12.99。',
+          },
+          {
+            q: 'Murmur 曲目的版权归我吗？',
+            a: '并非自动归你。开发者条款称 Murmur 和模型提供方都不主张所有权，也无需支付许可费；但免版税并不等于拥有独占版权：主要由提示词或预设生成的音乐，本身通常不受版权保护。条款还禁止用这些曲目训练 AI 模型。',
+          },
+          {
+            q: 'Murmur 支持哪些 iPhone？',
+            a: '据开发者介绍，任何运行 iOS 26 及以上的 iPhone 都可以。iPhone 15 Pro 及更新机型使用完整的 Orpheus 引擎，较旧机型使用 Orpheus Small（曲目最长 2 分钟），4 GB 内存机型使用 Classic 引擎。',
           },
         ],
       },
@@ -2176,9 +2277,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store 上的 Murmur](https://apps.apple.com/app/id6776807467) — 描述、版本历史、运行要求、隐私标签及各地区 App 内购买价格，核对于 2026年10月24日。',
-          '[Murmur 官网](https://murmurapps.com) — 功能列表、FAQ、引擎说明和定价文字，核对于 2026年10月24日。',
+          '[App Store 上的 Murmur](https://apps.apple.com/app/id6776807467) — 描述、版本历史、运行要求、隐私标签及各地区 App 内购买价格，核对于 2026年12月19日。',
+          '[Murmur 官网](https://murmurapps.com) — 功能列表、FAQ、引擎说明和定价文字，核对于 2026年12月19日。',
           '[Murmur 隐私政策](https://murmurapps.com/privacy/) — 数据收集、第三方及退出选项，最后更新于 2026年10月16日。',
+          '[Murmur 服务条款](https://murmurapps.com/terms/) — 所用模型、生成内容的权利与使用限制，最后更新于 2026年10月4日。',
+          '[Music Kitchen](https://apps.apple.com/app/id6760976893) 与 [Folie AI Audio](https://apps.apple.com/app/id6752224414) 的 App Store 页面 — 功能、运行要求和付费方式，核对于 2026年12月19日。',
         ],
       },
       relatedReading: {
@@ -2188,6 +2291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bark 评测](/zh/power-local-llm/bark-tts-review) — 可为语音添加音效和音乐的生成式音频模型。',
           '[MLX-Audio 评测](/zh/power-local-llm/mlx-audio-review) — 在 Apple 芯片上进行语音生成和识别。',
           '[语音与音频工具对比](/zh/power-local-llm/local-llm-voice-audio-compared) — 本评测所属类别的对比文章。',
+          '[iPhone 本地 AI 指南](/zh/power-local-llm/local-ai-on-iphone-guide) — 还有哪些功能可在手机本机运行。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具完整目录。',
         ],
       },
@@ -2197,14 +2301,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/murmur-review-hero-ko.webp',
     title: 'Murmur 리뷰: iPhone용 온디바이스 AI 음악 생성 앱',
     seoTitle: 'Murmur 리뷰: iPhone 온디바이스 AI 음악 생성 앱',
     intro:
-      'Murmur는 독립 개발자 [Konstantin Tabakov](https://murmurapps.com)가 만든 iPhone 앱으로, 사진·동영상·게임에 쓸 연주곡을 작곡하며, 1회 모델 다운로드 후에는 모든 트랙을 휴대폰에서 생성한다고 밝히고 있습니다. 다운로드는 무료이고 Pro 기능은 1회 구매로 잠금 해제합니다. 이 리뷰는 2026년 10월 24일에 확인한 App Store 페이지, 개발자 웹사이트, 개인정보 처리방침을 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
+      'Murmur는 독립 개발자 [Konstantin Tabakov](https://murmurapps.com)가 만든 iPhone 앱으로, 사진·동영상·게임에 쓸 연주곡을 작곡하며, 1회 모델 다운로드 후에는 모든 트랙을 휴대폰에서 생성한다고 밝히고 있습니다. 다운로드는 무료이고 Pro 기능은 1회 구매로 잠금 해제합니다. 이 리뷰는 2026년 12월 19일에 확인한 App Store 페이지, 개발자 웹사이트, 개인정보 처리방침을 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
     metaDescription:
       'Murmur 리뷰: 사진·동영상·게임용 연주곡을 기기에서 직접 작곡하는 iPhone AI 음악 앱입니다. 무료 다운로드에 Pro는 1회 구매이며, 직접 테스트하지는 않았습니다.',
     twitterDescription:
@@ -2224,10 +2328,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '사진 동영상 ai 배경음악',
       'murmur 온디바이스 ai 음악',
     ],
-    current_models_mentioned: ['Orpheus', 'Magenta RT'],
+    current_models_mentioned: ['Orpheus', 'Stable Audio 3 Medium', 'Magenta RT'],
     current_hardware_mentioned: ['iPhone', 'Apple Neural Engine', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Murmur(버전 2.2.5, 2026년 10월 22일 업데이트)는 사진·동영상·게임에 쓸 연주곡을 기기에서 직접 작곡하는 iPhone 앱입니다.** 다운로드는 무료이며, 구독 대신 Pro 기능을 1회 구매로 판매합니다. 보컬은 만들지 않으며, 이 글의 모든 내용은 App Store 페이지, 개발자 사이트, 개인정보 처리방침에 근거합니다.',
+      '**Murmur(버전 2.2.11, 2026년 12월 1일 업데이트)는 사진·동영상·게임에 쓸 연주곡을 기기에서 직접 작곡하는 iPhone 앱입니다.** 다운로드는 무료이며, 구독 대신 Pro 기능을 1회 구매로 판매합니다. 보컬은 만들지 않습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Murmur는 정말 iPhone에서 오프라인으로 AI 음악을 만듭니까?',
@@ -2239,7 +2343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Presets, Moments, Story Worlds가 한 번의 탭으로 시작점을 제공합니다.',
           'WAV 파일과 새 음악을 입힌 동영상으로 내보낼 수 있습니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2274,16 +2378,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지 관리: 버전 2.2.5가 2026년 10월 22일에 출시되었고 버전 기록상 6월 이후 업데이트가 잦으므로, 업데이트 중단 경고는 해당하지 않습니다.',
+          '유지 관리: 버전 2.2.11이 2026년 12월 1일에 출시되었고 버전 기록상 6월 이후 업데이트가 잦으므로, 업데이트 중단 경고는 해당하지 않습니다.',
           '엔진: 개발자에 따르면 Score와 일반 트랙에는 Orpheus, Live 모드에는 Google의 Magenta RT를 사용합니다.',
-          '비용: 일일 제한이 있는 무료 등급과 1회 구매형 Pro 잠금 해제가 있으며, 구독은 없습니다.',
+          '비용: 일일 제한이 있는 무료 등급과 1회 구매형 Pro 잠금 해제(2026년 12월 19일 한국 App Store 기준 ₩22,000)가 있으며, 구독은 없습니다.',
           '결과물: 연주곡 전용이며 보컬이나 가사는 없습니다.',
-          '개발자: 독립 개발자 1인이 만들며, 공개된 소스 코드는 없습니다.',
+          '개발자: 독일의 독립 개발자 1인이 만들며, 공개된 소스 코드는 없습니다.',
         ],
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 10월 24일에 확인한 App Store 페이지, 개발자 웹사이트, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 들어 보거나 벤치마크하지 않았으므로 음질은 평가하지 않습니다.',
+            text: '이 리뷰는 2026년 12월 19일에 확인한 App Store 페이지, 개발자 웹사이트, 개인정보 처리방침을 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 들어 보거나 벤치마크하지 않았으므로 음질은 평가하지 않습니다.',
           },
         ],
       },
@@ -2292,7 +2396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Murmur란?',
         content: [
           '**Murmur는 프리셋, 직접 쓴 장면 설명, 또는 사용자가 고른 사진이나 동영상으로 오리지널 연주곡을 작곡하는 iPhone용 AI 음악 생성 앱입니다.** App Store에는 판매자 Konstantin Tabakov의 "Murmur: On-Device AI Music"으로 음악 카테고리에 등록되어 있으며, 2026년 6월 16일에 처음 공개되었습니다.',
-          '개발자는 두 엔진이 작업을 맡는다고 설명합니다. Stability AI 기반으로 소개되는 Orpheus가 일반 트랙과 Score 사운드트랙을 만들고, Google의 Magenta RT는 Live 모드를 구동하며 "Classic" 엔진으로도 계속 선택할 수 있습니다. App Store의 앱 이름은 국가별 스토어마다 달라서 독일에서는 "Murmur: KI-Musik-Generator", 일본에서는 "Murmur: AI作曲・BGMメーカー"로 표시되지만 모두 같은 앱입니다.',
+          '개발자는 두 엔진이 작업을 맡는다고 설명합니다. Stability AI 기반으로 소개되는 Orpheus가 일반 트랙과 Score 사운드트랙을 만들고, Google의 Magenta RT는 Live 모드를 구동하며 "Classic" 엔진으로도 계속 선택할 수 있습니다. App Store의 앱 이름은 국가별 스토어마다 달라서 독일에서는 "Murmur: KI-Musik-Generator", 일본에서는 "Murmur: AI作曲・BGMメーカー"로 표시되지만 모두 같은 앱입니다. 개발자의 약관(2026년 10월 4일 업데이트)은 Orpheus 모델을 Stability AI Community License에 따라 사용하는 Stable Audio 3 Medium으로 명시합니다.',
         ],
       },
       getIt: {
@@ -2304,12 +2408,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['옵션', '입수 방법'],
         rows: [
           { '옵션': 'iPhone', '입수 방법': '[App Store의 Murmur](https://apps.apple.com/app/id6776807467), 무료 다운로드, 앱 내 구입 있음' },
-          { '옵션': 'Murmur Pro', '입수 방법': '1회 구매 "Lifetime Unlock", ₩29,000(한국 스토어), 구독 없음' },
+          { '옵션': 'Murmur Pro', '입수 방법': '1회 구매 "Lifetime Unlock", ₩22,000(한국 스토어), 구독 없음' },
           { '옵션': '웹사이트', '입수 방법': '[murmurapps.com](https://murmurapps.com)' },
           { '옵션': '개인정보 처리방침', '입수 방법': '[murmurapps.com/privacy](https://murmurapps.com/privacy/)' },
           { '옵션': '소스 코드', '입수 방법': '공개되지 않음' },
         ],
-        note: '리뷰 대상 버전: App Store 기준 2026년 10월 22일에 출시된 2.2.5이며, 앱 크기는 모델 다운로드 전 75.9 MB입니다. App Store 페이지에는 iPad, Apple silicon Mac, Apple Vision 호환도 표시되지만 개발자 사이트는 iPhone 앱으로 소개합니다. 가격은 한국 스토어 기준이며 국가마다 다릅니다(미국 스토어는 $17.99).',
+        note: '리뷰 대상 버전: App Store 기준 2026년 12월 1일에 출시된 2.2.11이며, 앱 크기는 모델 다운로드 전 약 76 MB입니다. App Store 페이지에는 iPad, Apple silicon Mac, Apple Vision 호환도 표시되지만(iPad용으로 설계, macOS에서는 미검증) 개발자 사이트는 iPhone 앱으로 소개합니다. 가격은 한국 스토어 기준이며 국가마다 다릅니다(미국 스토어는 $12.99).',
       },
       requirements: {
         id: 'requirements',
@@ -2320,13 +2424,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['항목', '출처의 설명'],
         rows: [
-          { '항목': '운영체제', '출처의 설명': 'App Store 기준 iOS/iPadOS 26.0 이상 / 개발자 FAQ는 Orpheus 엔진에 iOS 18 이상 필요라고 설명' },
-          { '항목': '모델 다운로드', '출처의 설명': 'iPhone 15 Pro 이상은 전체 엔진 약 2.1 GB, 이전 iPhone은 약 1.2 GB(Orpheus Small)' },
+          { '항목': '운영체제', '출처의 설명': 'App Store와 개발자 사이트 기준 iOS/iPadOS 26.0 이상' },
+          { '항목': '모델 다운로드', '출처의 설명': 'iPhone 15 Pro 이상은 약 2.1 GB / 이전 iPhone은 약 1.2 GB(Orpheus Small, 트랙 최대 2분)' },
           { '항목': '장면 제안', '출처의 설명': 'iOS 27을 탑재한 iPhone 15 Pro 이상에서 Apple Intelligence 필요 / 그 밖의 기기에서도 Score는 프리셋과 프롬프트로 작동' },
           { '항목': '인터넷', '출처의 설명': '모델 다운로드 시 1회만 필요하며 이후 트랙 생성에는 불필요' },
           { '항목': 'Live 세션', '출처의 설명': '휴대폰 발열 때문에 몇 분으로 제한' },
         ],
-        note: '운영체제 요구 사항은 App Store 페이지와 사이트 사이에 차이가 있습니다. 앱 설치 가능 여부를 결정하는 것은 App Store 항목이며, App Store 페이지에는 RAM에 관한 언급이 없습니다.',
+        note: '개발자에 따르면 메모리 4 GB iPhone은 이전 Classic 엔진을 사용합니다. 첫 다운로드에는 Wi-Fi가 권장됩니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2361,12 +2465,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Score(2.2에서 새로 추가).** 사진이나 동영상을 고르고 웅장함이나 차분함 같은 느낌을 지정하면 클립 길이에 맞는 사운드트랙이 만들어집니다. 원래 소리를 유지하거나 교체할 수 있고, 이전 결과를 잃지 않고 다시 생성할 수 있습니다.',
-          '**Presets, Moments, Story Worlds.** 엄선된 170개 이상의 프리셋, 생일이나 여행 같은 31개의 기성 Moments, 검색 가능한 40개 이상의 영화적 분위기를 제공합니다.',
-          '**Live 모드.** 1초 단위로 작곡되는 연속 연주곡으로, 비트·베이스·키·스트링 같은 레이어를 페이드 인/아웃하며 조절합니다.',
-          '**프롬프트와 언어.** 사용자 지정 장면 프롬프트를 지원하며, 독일어·프랑스어·스페인어·포르투갈어·일본어 프롬프트는 기기에서 번역됩니다. App Store에는 11개 인터페이스 언어가 표시되어 있습니다.',
+          '**Presets, Moments, Story Worlds.** 30개 이상 국가의 스타일을 포함한 200개 이상의 프리셋, 생일이나 여행 같은 31개의 기성 Moments, 검색 가능한 40개 이상의 영화적 분위기를 제공합니다.',
+          '**Live 모드.** 1초 단위로 작곡되는 연속 연주곡으로, 비트·베이스·키·스트링 같은 레이어를 페이드 인/아웃하며 조절합니다. 무료 등급은 90초 세션 3회이며, Pro에서는 보통 휴대폰이 뜨거워지기까지 몇 분간 이어집니다.',
+          '**프롬프트와 언어.** 앱의 11개 인터페이스 언어로 장면 프롬프트를 쓸 수 있으며, 작곡 전에 기기에서 번역됩니다.',
           '**라이브러리와 내보내기.** 저장한 트랙은 편집하고 WAV 파일로 내보낼 수 있으며, 완성한 동영상은 저장·공유하거나 9:16 또는 1:1 비율로 Instagram에 게시할 수 있습니다.',
         ],
-        note: 'Pro 잠금 해제는 무료 등급의 제한을 없앱니다. 최대 6분 길이의 트랙, 모든 프리셋, 사용자 지정 프롬프트, Live 모드, WAV 내보내기, 워터마크 없는 전체 길이 동영상 스코어링이 가능해집니다.',
+        note: 'Pro 잠금 해제는 무료 등급의 제한을 없앱니다. 최대 6분 길이의 트랙, 모든 프리셋, 사용자 지정 프롬프트, 횟수 제한 없는 Live 모드, WAV 내보내기, 워터마크 없는 전체 길이 동영상 스코어링이 가능해집니다. 릴리스 노트에 따르면 Pro 구매자는 같은 개발자의 노래 앱 Lala도 무료로 받습니다(iPhone 15 Pro 이상).',
       },
       privacy: {
         id: 'privacy',
@@ -2397,7 +2501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**음질.** PromptQuorum은 전체 트랙을 들어 보지 않았으므로 음악적 품질, 다양성, 루프 동작은 평가하지 않았습니다. 사이트의 예시는 개발자가 직접 제공한 것입니다.',
           '**라이선스와 권리.** 개발자는 모든 트랙이 상업적 용도로 로열티 프리이며 Orpheus 모델이 라이선스를 받은 오디오와 Creative Commons 오디오로 학습되었다고 밝힙니다. PromptQuorum은 엔진 라이선스를 확인하지 않았으며, 이는 법률 자문이 아닙니다.',
-          '**무료 등급 제한.** FAQ는 하루 최대 30초 트랙 3개와 무료 긴 트랙 1개를 제시하는 반면, 가격 안내 문구는 고정 길이 생성 무제한이라고 설명합니다. 두 내용은 서로 맞춰져 있지 않습니다.',
+          '**무료 등급 제한.** 개발자 사이트는 하루 최대 30초 트랙 3개, 체험용 긴 트랙 1개, 하루 사진 1건·동영상 1건 스코어링(작은 Murmur 표시 포함), 90초 Live 세션 3회를 안내합니다. PromptQuorum은 앱에서 이 제한을 확인하지 않았습니다.',
           '**발열과 배터리.** 개발자는 Live 세션이 발열로 제한된다고 말합니다. 실행 시간, 배터리 소모, 구형 휴대폰에서의 성능은 테스트되지 않았습니다.',
           '**다른 기기.** App Store 페이지에는 개발자 사이트에서 언급하지 않는 iPad, Mac, Vision 호환이 표시되어 있습니다.',
         ],
@@ -2410,8 +2514,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '앱': '[Bark](/ko/power-local-llm/bark-tts-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 / MIT', '핵심 차이점': '효과음과 짧은 음악도 만들 수 있는 오픈소스 음성 모델이며, 휴대폰 앱이 아닌 개발자 도구입니다' },
           { '앱': '[MLX-Audio](/ko/power-local-llm/mlx-audio-review)', '플랫폼': 'macOS(Apple silicon)', '가격 / 라이선스': '무료 / MIT', '핵심 차이점': 'Mac에서 음성 생성과 인식을 하는 Python 라이브러리이며, 음악 워크플로는 없습니다' },
+          { '앱': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', '플랫폼': 'iPhone, iPad', '가격 / 라이선스': '무료+앱 내 구입 / 비공개', '핵심 차이점': '기기에서 MusicGen으로 텍스트를 음악으로 생성, 연주곡, 최대 30초, iOS 15 이상' },
+          { '앱': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', '플랫폼': 'iPhone, iPad', '가격 / 라이선스': '무료+앱 내 구입 / 비공개', '핵심 차이점': '기기에서 프롬프트로 오디오(효과음 포함) 생성, WAV 내보내기, iOS 18 이상' },
         ],
-        note: '다른 음악 생성 앱은 아직 PromptQuorum 리뷰가 없으므로, 이들은 가장 가까운 온디바이스 오디오 도구입니다. 각 앱의 현재 가격, 라이선스, 플랫폼은 해당 앱의 페이지에서 확인하십시오.',
+        note: 'Music Kitchen과 Folie AI Audio는 App Store 페이지(2026년 12월 19일 확인)를 바탕으로 설명했으며 테스트하지 않았습니다. Music Kitchen 무료 버전에는 광고가 표시됩니다. 두 앱 모두 아직 PromptQuorum 리뷰가 없으므로 가격, 라이선스, 플랫폼은 각 페이지에서 확인하십시오.',
       },
       faq: {
         id: 'faq',
@@ -2423,15 +2529,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmur는 보컬이나 가사도 만듭니까?',
-            a: '아닙니다. 개발자는 Murmur를 배경 사운드스케이프, 로파이 비트, 영화적 루프를 위한 순수 연주곡 생성 앱으로 설명합니다.',
+            a: '아닙니다. 개발자는 Murmur를 배경 사운드스케이프, 로파이 비트, 영화적 루프를 위한 순수 연주곡 생성 앱으로 설명하며, 노래가 필요하면 별도 앱 Lala를 안내합니다.',
           },
           {
-            q: '무료 등급 설명이 두 곳에서 다른 이유는 무엇입니까?',
-            a: '개발자 FAQ는 하루 최대 30초 무료 트랙 3개와 긴 트랙 1개를 제시하는 반면, 가격 안내 섹션은 고정 길이 생성 무제한을 설명합니다. 어느 쪽을 믿기 전에 앱 안에서 제한을 확인하십시오.',
+            q: '결제하지 않고 무엇을 쓸 수 있습니까?',
+            a: '개발자 사이트에 따르면 하루 최대 30초 트랙 3개, 체험용 긴 트랙 1개, 하루 사진 1건·동영상 1건 스코어링(최대 30초, "Made with Murmur" 표시), 90초 Live 세션 3회입니다.',
           },
           {
             q: '미국 외 지역에서 Pro 가격은 얼마입니까?',
-            a: '2026년 10월 24일에 확인한 App Store 스토어별 Lifetime Unlock 가격은 독일·스페인·프랑스 €19.99, 일본 ¥3,000, 한국 ₩29,000, 브라질 R$79.90이었으며, 미국은 $17.99였습니다.',
+            a: '2026년 12월 19일에 확인한 App Store 스토어별 Lifetime Unlock 가격은 독일·스페인·프랑스 €14.99, 일본 ¥2,000, 한국 ₩22,000, 브라질 R$79.90이었으며, 미국은 $12.99였습니다.',
+          },
+          {
+            q: 'Murmur로 만든 곡의 저작권은 제 것입니까?',
+            a: '자동으로 그렇게 되지는 않습니다. 개발자의 약관에 따르면 Murmur와 모델 제공업체는 소유권을 주장하지 않고 라이선스 비용도 없습니다. 그러나 로열티 프리는 독점 저작권을 뜻하지 않습니다. 주로 프롬프트나 프리셋으로 생성한 음악은 그 자체로는 저작권 보호를 받지 못하는 것이 일반적입니다. 약관은 이 트랙을 AI 모델 학습에 쓰는 것도 금지합니다.',
+          },
+          {
+            q: '어떤 iPhone에서 작동합니까?',
+            a: '개발자에 따르면 iOS 26 이상 iPhone이면 됩니다. iPhone 15 Pro 이상은 전체 Orpheus 엔진, 이전 기종은 최대 2분 트랙의 Orpheus Small, 메모리 4 GB 기종은 Classic 엔진을 사용합니다.',
           },
         ],
       },
@@ -2445,9 +2559,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[App Store의 Murmur](https://apps.apple.com/app/id6776807467) — 설명, 버전 기록, 요구 사항, 개인정보 레이블, 스토어별 앱 내 구입 가격, 2026년 10월 24일 확인.',
-          '[Murmur 웹사이트](https://murmurapps.com) — 기능 목록, FAQ, 엔진 설명, 가격 안내 문구, 2026년 10월 24일 확인.',
+          '[App Store의 Murmur](https://apps.apple.com/app/id6776807467) — 설명, 버전 기록, 요구 사항, 개인정보 레이블, 스토어별 앱 내 구입 가격, 2026년 12월 19일 확인.',
+          '[Murmur 웹사이트](https://murmurapps.com) — 기능 목록, FAQ, 엔진 설명, 가격 안내 문구, 2026년 12월 19일 확인.',
           '[Murmur 개인정보 처리방침](https://murmurapps.com/privacy/) — 데이터 수집, 제3자, 수집 거부 방법, 2026년 10월 16일 최종 업데이트.',
+          '[Murmur 서비스 약관](https://murmurapps.com/terms/) — 사용 모델, 생성물 권리, 이용 제한, 2026년 10월 4일 최종 업데이트.',
+          '[Music Kitchen](https://apps.apple.com/app/id6760976893)과 [Folie AI Audio](https://apps.apple.com/app/id6752224414)의 App Store 페이지 — 기능, 요구 사항, 결제 방식, 2026년 12월 19일 확인.',
         ],
       },
       relatedReading: {
@@ -2457,6 +2573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Bark 리뷰](/ko/power-local-llm/bark-tts-review) — 음성에 효과음과 음악을 더할 수 있는 생성형 오디오 모델.',
           '[MLX-Audio 리뷰](/ko/power-local-llm/mlx-audio-review) — Apple silicon에서의 음성 생성과 인식.',
           '[음성·오디오 도구 비교](/ko/power-local-llm/local-llm-voice-audio-compared) — 이 리뷰가 속한 카테고리 비교 글.',
+          '[iPhone 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-iphone-guide) — 휴대폰에서 직접 실행되는 다른 기능.',
           '[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구 전체 목록.',
         ],
       },
