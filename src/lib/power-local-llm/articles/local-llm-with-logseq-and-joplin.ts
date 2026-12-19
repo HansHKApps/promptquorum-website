@@ -287,10 +287,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       logseqAi: {
         id: 'logseq-ai',
-        title: 'Logseq AI Integration Options With a Local LLM',
-        content: '**Logseq has two routes to local AI: the MCP server of the database version, and community plugins made for file graphs.** We found no built-in AI chat or semantic search in the Logseq documentation. The newer database version is still beta.',
+        title: 'Logseq AI Integration: Plugin Setup With Ollama (and MCP)',
+        content: '**Logseq has two routes to local AI: the MCP server of the database version, and community plugins made for file graphs.** We found no built-in AI chat or semantic search in the Logseq documentation. The newer database version is still beta. With Logseq OG and the semantic-search plugin below, your Markdown graph can serve as a local knowledge base.',
         items: [
-          '**MCP server (database version):** enable it under Settings > AI > MCP Server. It listens at `http://127.0.0.1:12315/mcp`, and the documentation names LM Studio as one client, so a local model there can work with your graph.',
+          '**MCP server (database version):** enable it under Settings > AI > MCP Server. It listens at `http://127.0.0.1:12315/mcp`, and the documentation names LM Studio as one client, so a local model there can work with your graph. Create an authorization token there, start the server, and give your client the token as `Authorization: Bearer <token>`.',
           '**logseq-copilot (file graphs):** a chat plugin by jarodise with no update since January 10, 2025. It is not marked as supporting database graphs, so use it with Logseq OG.',
           '**Set up logseq-copilot:** install "Logseq Copilot" from the Marketplace, set API Endpoint to `http://localhost:11434/v1`, enter any non-empty API Key and your model name (for example `qwen3.5:4b`), then use Verify Connection.',
           '**Use it:** run `/copilot` on a block or press Ctrl+Shift+H. Three custom prompts are available as `/copilot1` to `/copilot3`. The reply is inserted as a child block. If the block contains only a `[[page link]]`, the plugin sends that page\'s content.',
@@ -306,14 +306,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       joplinAi: {
         id: 'joplin-ai',
-        title: 'Joplin AI: Built-In Features and the Jarvis Plugin',
+        title: 'Joplin AI With Ollama: Built-In and Jarvis Plugin',
         content: '**Start with Joplin\'s own AI features for a single note, and add Jarvis when you want answers drawn from many notes.** The built-in features are beta, desktop only and off until you enable them.',
         items: [
           '**Built-in [AI chat](https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_chat.md):** Settings → AI → Enable AI features, choose an OpenAI-compatible provider, set `http://localhost:11434/v1` for Ollama, then use Test AI configuration. Private-network addresses need no API key; `.local` host names count as remote, and remote providers have their own switch that is off by default.',
           '**AI chat panel:** Cmd+Shift+I on macOS or Ctrl+Alt+I elsewhere. It works on the open note or a selection only, needs the Markdown editor, and does not keep history after a restart.',
           '**Built-in semantic search:** runs on your device with a model of about 140 MB. The index is not synced, and it processes about 100 notes every 5 minutes, so 10,000 notes take roughly 8 hours. Not available on Intel Macs, mobile or the command-line app.',
           '**MCP server:** off by default, with every tool off until you allow it.',
-          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0** by Alon Bukai (December 13, 2026): chat on a note or your collection ("Chat with your notes"), related notes, research, edit selection and autocomplete. Notes tagged `jarvis-exclude` are left out.',
+          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0** by Alon Bukai (December 13, 2026): chat on a note or your collection ("Chat with your notes"), related notes, research, edit selection and autocomplete. Notes tagged `jarvis-exclude` are left out. Install it via Tools → Options → Plugins (on macOS, in Joplin\'s settings): search for Jarvis and press Install, then restart Joplin. Note chat is at Tools → Jarvis → Chat with your notes.',
           '**Jarvis chat with Ollama:** set Chat: Model to "(online) OpenAI or compatible: custom model", enter any API key and your model ID, set the custom chat endpoint to `http://127.0.0.1:11434/v1/chat/completions`, mark it as a conversation model and set the timeout to 600.',
           '**Jarvis embeddings with Ollama:** set Notes: Semantic similarity model to "(offline) Ollama", the model ID to `nomic-embed-text` and the endpoint to `http://127.0.0.1:11434/api/embed`. Keep OLLAMA_MAX_LOADED_MODELS above 1 so both models stay loaded.',
         ],
@@ -333,7 +333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Notion AI architecture:** notes leave your machine to be processed by the model providers Notion uses (the current list is on Notion\'s subprocessor page), under Notion\'s data-processing terms — but still off your infrastructure.',
           '**Logseq OG + logseq-copilot architecture:** Logseq runs as a local app, the plugin sends prompts to your local Ollama, no note content reaches a third party unless you explicitly configure a cloud provider in the plugin.',
           '**Joplin + Jarvis architecture:** Joplin runs as a local app, Jarvis sends prompts to your local Ollama, embedding generation runs locally, no note content reaches a third party unless you explicitly configure a cloud provider in Jarvis.',
-          '**Data residency:** with Logseq or Joplin + Ollama, every byte of note content stays on your machine. With Notion AI, note content is sent to Notion\'s servers and model providers; check Notion\'s subprocessor list for where they operate.',
+          '**Data residency:** With Logseq or Joplin + Ollama, the AI step processes note content on your machine; sync services you turn on still receive copies.',
           '**Audit trail:** with local LLMs, you can watch network traffic (Wireshark, Little Snitch, etc.) after setup and check that no request carries note content to a cloud service. Other traffic, such as update checks or Joplin\'s geolocation lookup, can still appear. With Notion AI, outbound calls are inherent — there is nothing to verify.',
           '**Subprocessor risk:** Notion AI relies on the model providers listed on Notion\'s subprocessor page, each of which is a further party to review. Logseq and Joplin + Ollama have no subprocessors for the AI layer.',
         ],
@@ -351,7 +351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sync Without a Vendor Cloud',
         content: '**Both apps can sync without the app maker holding readable notes, but the options differ.** For Logseq they depend on whether you use a database graph or a file graph.',
         items: [
-          '**Logseq OG (file graphs):** sync the folder of Markdown files with Git, [Syncthing](https://syncthing.net) or iCloud Drive. Syncthing connects your devices directly.',
+          '**Logseq OG (file graphs):** sync the folder of Markdown files with Git, [Syncthing](https://syncthing.net) or iCloud Drive. Syncthing connects your devices directly. Logseq OG also has a built-in Git auto-commit setting that commits at a set interval; set up any remote push yourself.',
           '**Logseq Sync (database graphs):** a paid feature for Open Collective backers ($5 per month) and sponsors ($15 per month), protected by an encryption password. The documentation says it can also be self-hosted.',
           '**Joplin targets:** Joplin Cloud, Nextcloud, S3, WebDAV, Dropbox, OneDrive or a file system folder.',
           '**Joplin Cloud prices (checked December 19, 2026):** Basic €2.99 per month (2 GB), Pro €5.99 (30 GB), Pro 100 GB €9.99, Teams €7.99 per user with at least two users. Yearly billing costs less.',
@@ -388,11 +388,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gdpr',
         title: 'GDPR and EU Data Residency',
         content:
-          '**For EU and DACH users, Logseq or Joplin with Ollama can be easier to assess under the GDPR than Notion AI.** When the model runs on the controller\'s machine, the AI step adds no processor and no international transfer. Sync services, cloud models and plugins that call out need their own review.',
+          '**For EU and DACH users, Logseq or Joplin with Ollama can be easier to assess under the GDPR than Notion AI.** When the model runs on the controller\'s machine, the AI step adds no processor and no international transfer. Sync services, cloud models and plugins that call out need their own review. This is not legal advice.',
         items: [
           '**Article 28 (Processor agreements):** with Notion AI, Notion acts as processor under its Data Processing Addendum and relies on sub-processors for AI, so the DPA and its sub-processor list need review. With Logseq / Joplin + Ollama, there is no third-party processor — just the data controller running local software.',
           '**Article 44 (International transfers):** depending on which providers Notion uses for a request, Notion AI may involve transfers outside the EU that need Standard Contractual Clauses and a transfer assessment — check Notion\'s DPA and subprocessor list. Local Ollama processing avoids the transfer for the AI step.',
-          '**BSI IT-Grundschutz (DACH):** the German federal IT security guidance generally treats cloud services as outsourcing that needs a formal risk assessment. Local AI processing falls under the simpler in-house IT measures.',
+          '**BSI IT-Grundschutz (DACH):** check which modules apply to your cloud use and your local systems.',
           '**Right to erasure (Article 17):** with Notion AI, deleted content may remain with AI providers for a retention period (Notion states up to 30 days on non-Enterprise plans). With local Ollama, deletion is deletion on your own filesystem, including any backups and sync copies you control.',
           '**Auditability:** local stacks are easier to audit. Run a packet capture once, verify zero outbound traffic during AI use, document the result. Cloud AI services require relying on the vendor\'s SOC 2 / ISO 27001 reports.',
           '**EU-friendly hosting (when sync involves a server):** a self-hosted Joplin Server can run on EU infrastructure (for example Hetzner, OVH or IONOS). Check where any hosted sync service, including Joplin Cloud and Logseq Sync, stores data before relying on it.',
@@ -400,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'For organisations needing a defensible AI-features story under GDPR, the local-LLM-on-Logseq-or-Joplin stack is the simplest answer. The DPA discussion goes from "we use Notion and its AI sub-processors with these clauses" to "we use local software running on the controller\'s endpoint, no processor involved". The compliance team\'s job becomes much easier.',
+            text: 'A local setup can shorten the data-flow description; sync and cloud services still need review.',
           },
         ],
       },
@@ -408,7 +408,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'notion-migration',
         title: 'Migrating From Notion AI to Logseq or Joplin',
         content:
-          '**Notion offers a native Markdown export that both Logseq and Joplin can import — how much structure survives depends on your pages, so test a sample first.** Either way, the migration is a one-time export-import, not an ongoing sync, and it stops sending page content to Notion\'s AI providers immediately.',
+          '**Notion offers a native Markdown export that both Logseq and Joplin can import — how much structure survives depends on your pages, so test a sample first.** Either way, the migration is a one-time export-import, not an ongoing sync. Once you stop using Notion AI, no new requests are made from those features.',
         numberedItems: [
           '**Export from Notion:** Settings → Workspace → General → "Export all workspace content" → choose "Markdown & CSV" → download the ZIP. The export contains one .md file per page plus folders for nested pages.',
           '**Unzip and clean up:** Notion\'s export uses long page-ID suffixes in filenames (e.g., `My Page 1f8b2a3c4d5e6f7g8h9i.md`). Run a quick rename script to drop the IDs if filenames matter for your new tool.',
@@ -450,7 +450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Leaving Jarvis on its default cloud model.** Set the chat and embedding models to Ollama before indexing private notes.',
           '**Installing logseq-copilot on a database graph.** It is not marked as supporting database graphs; use it with Logseq OG, or use the MCP server.',
           '**Pointing Jarvis embeddings at `/v1`.** The Ollama embedding endpoint is `/api/embed`; chat uses `/v1/chat/completions`.',
-          '**Pointing a second computer at `localhost`.** localhost means the machine you are on. Use the LAN address of the computer running Ollama, and only on a network you trust.',
+          '**Pointing a second computer at `localhost`.** localhost means the machine you are on. Use the LAN address of the computer running Ollama, and only on a network you trust. To allow that, on the Ollama computer give the environment variable `OLLAMA_HOST` the value `0.0.0.0:11434`, then restart Ollama. Warning: this exposes Ollama to everyone on your local network.',
           '**Assuming encryption is on.** Turn on Joplin\'s end-to-end encryption yourself.',
           '**Never checking network traffic.** A firewall tool such as Little Snitch or Wireshark shows where requests go. Joplin also saves note locations by default and contacts a geolocation service for that; switch it off if you do not want it.',
         ],
@@ -817,10 +817,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       logseqAi: {
         id: 'logseq-ai',
-        title: 'Opciones de IA en Logseq con un LLM local',
-        content: '**Logseq tiene dos vías hacia la IA local: el servidor MCP de la versión con base de datos y los complementos hechos para grafos en archivos.** No encontramos chat de IA ni búsqueda semántica integrados en la documentación de Logseq. La versión con base de datos sigue en beta.',
+        title: 'Configurar un plugin de IA de Logseq con Ollama (y MCP)',
+        content: '**Logseq tiene dos vías hacia la IA local: el servidor MCP de la versión con base de datos y los complementos hechos para grafos en archivos.** No encontramos chat de IA ni búsqueda semántica integrados en la documentación de Logseq. La versión con base de datos sigue en beta. Con Logseq OG y el plugin de búsqueda semántica de abajo, tu grafo Markdown puede servir como base de conocimiento local.',
         items: [
-          '**Servidor MCP (versión con base de datos):** actívalo en Settings > AI > MCP Server. Escucha en `http://127.0.0.1:12315/mcp` y la documentación cita LM Studio como cliente, así que un modelo local allí puede trabajar con tu grafo.',
+          '**Servidor MCP (versión con base de datos):** actívalo en Settings > AI > MCP Server. Escucha en `http://127.0.0.1:12315/mcp` y la documentación cita LM Studio como cliente, así que un modelo local allí puede trabajar con tu grafo. Crea allí un token de autorización, inicia el servidor y entrega el token a tu cliente como `Authorization: Bearer <token>`.',
           '**logseq-copilot (grafos en archivos):** complemento de chat de jarodise sin actualizar desde el 10 de enero de 2025. No está marcado como compatible con grafos en base de datos: úsalo con Logseq OG.',
           '**Configuración:** instala "Logseq Copilot" desde el Marketplace, pon API Endpoint en `http://localhost:11434/v1`, escribe una API Key no vacía y el nombre del modelo (por ejemplo `qwen3.5:4b`) y pulsa Verify Connection.',
           '**Uso:** ejecuta `/copilot` sobre un bloque o pulsa Ctrl+Shift+H. Hay tres prompts propios en `/copilot1` a `/copilot3`. La respuesta se inserta como bloque hijo. Si el bloque solo contiene un `[[enlace a página]]`, el complemento envía el contenido de esa página.',
@@ -836,14 +836,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       joplinAi: {
         id: 'joplin-ai',
-        title: 'IA en Joplin: funciones integradas y el complemento Jarvis',
+        title: 'IA en Joplin con Ollama: integrada y plugin Jarvis',
         content: '**Empieza con la IA propia de Joplin para una sola nota y añade Jarvis cuando quieras respuestas basadas en muchas.** Las funciones integradas están en beta, son solo de escritorio y vienen desactivadas.',
         items: [
           '**[Chat de IA](https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_chat.md) integrado:** Settings → AI → Enable AI features, elige un proveedor compatible con OpenAI, pon `http://localhost:11434/v1` para Ollama y usa Test AI configuration. Las direcciones de red privada no necesitan clave; los nombres `.local` cuentan como remotos y los proveedores remotos tienen su propio interruptor, desactivado.',
           '**Panel de chat:** Cmd+Shift+I en macOS o Ctrl+Alt+I en el resto. Trabaja solo con la nota abierta o una selección, necesita el editor Markdown y no conserva el historial al reiniciar.',
           '**Búsqueda semántica integrada:** se ejecuta en tu equipo con un modelo de unos 140 MB. El índice no se sincroniza y procesa unas 100 notas cada 5 minutos, así que 10.000 notas llevan unas 8 horas. No disponible en Mac con Intel, móvil ni la app de línea de comandos.',
           '**Servidor MCP:** desactivado de fábrica, con todas las herramientas apagadas hasta que las permitas.',
-          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**, de Alon Bukai (13 de diciembre de 2026): chat sobre una nota o tu colección ("Chat with your notes"), notas relacionadas, investigación, edición de selección y autocompletado. Las notas con la etiqueta `jarvis-exclude` quedan fuera.',
+          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**, de Alon Bukai (13 de diciembre de 2026): chat sobre una nota o tu colección ("Chat with your notes"), notas relacionadas, investigación, edición de selección y autocompletado. Las notas con la etiqueta `jarvis-exclude` quedan fuera. Instálalo en Tools → Options → Plugins (en macOS, en los ajustes de Joplin): busca Jarvis, pulsa Install y reinicia Joplin. El chat con notas está en Tools → Jarvis → Chat with your notes.',
           '**Chat de Jarvis con Ollama:** pon Chat: Model en "(online) OpenAI or compatible: custom model", escribe cualquier clave API y el ID del modelo, indica `http://127.0.0.1:11434/v1/chat/completions` como endpoint, márcalo como modelo de conversación y fija el tiempo de espera en 600.',
           '**Embeddings de Jarvis con Ollama:** pon Notes: Semantic similarity model en "(offline) Ollama", el ID `nomic-embed-text` y el endpoint `http://127.0.0.1:11434/api/embed`. Mantén OLLAMA_MAX_LOADED_MODELS por encima de 1 para que ambos modelos sigan cargados.',
         ],
@@ -863,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Arquitectura de Notion AI:** las notas salen de tu máquina para ser procesadas por los proveedores de modelos que usa Notion (la lista actual está en la página de subencargados de Notion), bajo los términos de tratamiento de datos de Notion — pero aún fuera de tu infraestructura.',
           '**Arquitectura de Logseq OG + logseq-copilot:** Logseq se ejecuta como aplicación local, el complemento envía los prompts a tu Ollama local y ningún contenido llega a terceros salvo que configures un proveedor en la nube.',
           '**Arquitectura de Joplin + Jarvis:** Joplin se ejecuta como una aplicación local, Jarvis envía los prompts a tu Ollama local, la generación de embeddings se ejecuta localmente, ningún contenido de nota llega a un tercero a menos que configures explícitamente un proveedor en la nube en Jarvis.',
-          '**Residencia de datos:** con Logseq o Joplin + Ollama, cada byte de contenido de nota permanece en tu máquina. Con Notion AI, el contenido de las notas se envía a los servidores de Notion y a sus proveedores de modelos; consulta la lista de subencargados de Notion para saber dónde operan.',
+          '**Residencia de datos:** con Logseq o Joplin + Ollama, el paso de IA procesa el contenido de las notas en tu equipo; los servicios de sincronización que actives siguen recibiendo copias.',
           '**Pista de auditoría:** tras configurarlo, observa el tráfico de red (Wireshark, Little Snitch, etc.) y comprueba que ninguna petición lleve el contenido de las notas a un servicio en la nube. Puede haber otro tráfico, como actualizaciones o la geolocalización de Joplin.',
           '**Riesgo de subprocesadores:** Notion AI depende de los proveedores de modelos que figuran en la página de subencargados de Notion, cada uno de los cuales es un tercero adicional que debe revisarse. Logseq y Joplin + Ollama no tienen subprocesadores para la capa de IA.',
         ],
@@ -881,7 +881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sincronización sin la nube del proveedor',
         content: '**Ambas apps pueden sincronizar sin que su creador tenga las notas legibles, pero las opciones difieren.** En Logseq dependen de si usas un grafo en base de datos o en archivos.',
         items: [
-          '**Logseq OG (grafos en archivos):** sincroniza la carpeta de archivos Markdown con Git, [Syncthing](https://syncthing.net) o iCloud Drive. Syncthing conecta tus dispositivos directamente.',
+          '**Logseq OG (grafos en archivos):** sincroniza la carpeta de archivos Markdown con Git, [Syncthing](https://syncthing.net) o iCloud Drive. Syncthing conecta tus dispositivos directamente. Logseq OG tiene además un ajuste integrado de auto-commit de Git que confirma cambios cada cierto intervalo; el envío a un remoto lo configuras tú.',
           '**Logseq Sync (grafos en base de datos):** función de pago para backers (5 $ al mes) y sponsors (15 $ al mes) de Open Collective, protegida con contraseña de cifrado. La documentación indica que también se puede autoalojar.',
           '**Destinos de Joplin:** Joplin Cloud, Nextcloud, S3, WebDAV, Dropbox, OneDrive o una carpeta del sistema de archivos.',
           '**Precios de Joplin Cloud (comprobados el 19 de diciembre de 2026):** Basic 2,99 € al mes (2 GB), Pro 5,99 € (30 GB), Pro 100 GB 9,99 €, Teams 7,99 € por usuario con un mínimo de dos. El pago anual sale más barato.',
@@ -918,11 +918,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gdpr',
         title: 'RGPD y residencia de datos en la UE',
         content:
-          '**Para usuarios de la UE, Logseq o Joplin con Ollama puede ser más fácil de evaluar bajo el RGPD que Notion AI.** Si el modelo se ejecuta en el equipo del responsable, el paso de IA no añade encargado del tratamiento ni transferencia internacional. La sincronización, los modelos en la nube y los complementos que se conectan fuera requieren su propia revisión.',
+          '**Para usuarios de la UE, Logseq o Joplin con Ollama puede ser más fácil de evaluar bajo el RGPD que Notion AI.** Si el modelo se ejecuta en el equipo del responsable, el paso de IA no añade encargado del tratamiento ni transferencia internacional. La sincronización, los modelos en la nube y los complementos que se conectan fuera requieren su propia revisión. Esto no es asesoramiento jurídico.',
         items: [
           '**Artículo 28 (Acuerdos con encargados del tratamiento):** con Notion AI, Notion actúa como encargado del tratamiento bajo su Adenda de Procesamiento de Datos y recurre a subencargados para la IA, por lo que hay que revisar el APD y su lista de subencargados. Con Logseq / Joplin + Ollama, no hay ningún encargado del tratamiento de terceros — solo el responsable ejecutando software local.',
           '**Artículo 44 (Transferencias internacionales):** según los proveedores que Notion use para una solicitud, Notion AI puede implicar transferencias fuera de la UE que requieren Cláusulas Contractuales Estándar y una evaluación de la transferencia — consulta el APD y la lista de subencargados de Notion. El procesamiento local de Ollama evita la transferencia en el paso de IA.',
-          '**BSI IT-Grundschutz (DACH):** las directrices federales de seguridad informática de Alemania suelen tratar los servicios en la nube como subcontratación que requiere una evaluación formal de riesgos. El procesamiento de IA local cae bajo las medidas más sencillas de TI interna.',
+          '**BSI IT-Grundschutz (DACH):** comprueba qué módulos se aplican a tu uso de la nube y a tus sistemas locales.',
           '**Derecho de supresión (Artículo 17):** con Notion AI, el contenido eliminado puede permanecer en los proveedores de IA durante un periodo de retención (Notion indica hasta 30 días en los planes que no son Enterprise). Con Ollama local, la eliminación es la eliminación en tu propio sistema de archivos, incluidas las copias de seguridad y de sincronización que controlas.',
           '**Auditabilidad:** las pilas locales se pueden comprobar por cuenta propia. Captura el tráfico una vez, verifica que ninguna petición envíe contenido de las notas a un servicio en la nube y documéntalo. Con la IA en la nube dependes de los informes SOC 2 / ISO 27001 del proveedor.',
           '**Alojamiento en la UE (si la sincronización usa un servidor):** un Joplin Server autoalojado puede funcionar en infraestructura de la UE (por ejemplo Hetzner, OVH o IONOS). Comprueba dónde guarda los datos cualquier servicio alojado, incluidos Joplin Cloud y Logseq Sync, antes de depender de él.',
@@ -930,7 +930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para organizaciones que necesitan una historia defendible de funciones de IA bajo el RGPD, la pila de LLM local en Logseq o Joplin es la respuesta más sencilla. La discusión sobre el APD pasa de "usamos Notion y sus subencargados de IA con estas cláusulas" a "usamos software local ejecutándose en el endpoint del responsable, sin ningún encargado del tratamiento implicado". El trabajo del equipo de cumplimiento se vuelve mucho más sencillo.',
+            text: 'Una configuración local puede acortar la descripción del flujo de datos; la sincronización y los servicios en la nube siguen requiriendo revisión.',
           },
         ],
       },
@@ -938,7 +938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'notion-migration',
         title: 'Migrar de Notion AI a Logseq o Joplin',
         content:
-          '**Notion ofrece una exportación nativa en Markdown que Logseq y Joplin pueden importar; cuánta estructura sobrevive depende de tus páginas, así que prueba primero con una muestra.** La migración es una exportación e importación única, no una sincronización continua.',
+          '**Notion ofrece una exportación nativa en Markdown que Logseq y Joplin pueden importar; cuánta estructura sobrevive depende de tus páginas, así que prueba primero con una muestra.** La migración es una exportación e importación única, no una sincronización continua. Cuando dejes de usar Notion AI, esas funciones no generarán nuevas solicitudes.',
         numberedItems: [
           '**Exportar desde Notion:** Settings → Workspace → General → "Export all workspace content" → "Markdown & CSV" → descarga el ZIP. Incluye un archivo .md por página y carpetas para las subpáginas.',
           '**Descomprimir y limpiar:** la exportación de Notion usa sufijos largos de ID de página en los nombres de archivo (p. ej., `My Page 1f8b2a3c4d5e6f7g8h9i.md`). Ejecuta un script rápido de renombrado para eliminar los IDs si los nombres de archivo importan para tu nueva herramienta.',
@@ -980,7 +980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dejar Jarvis con su modelo en la nube por defecto.** Cambia chat y embeddings a Ollama antes de indexar notas privadas.',
           '**Instalar logseq-copilot en un grafo en base de datos.** No está marcado como compatible; úsalo con Logseq OG o recurre al servidor MCP.',
           '**Apuntar los embeddings de Jarvis a `/v1`.** El endpoint de embeddings de Ollama es `/api/embed`; el chat usa `/v1/chat/completions`.',
-          '**Apuntar otro ordenador a `localhost`.** localhost es la máquina en la que estás. Usa la dirección de red local del equipo con Ollama, y solo en una red de confianza.',
+          '**Apuntar otro ordenador a `localhost`.** localhost es la máquina en la que estás. Usa la dirección de red local del equipo con Ollama, y solo en una red de confianza. Para permitirlo, define `OLLAMA_HOST=0.0.0.0:11434` en el equipo con Ollama y reinícialo. Aviso: así Ollama queda expuesto a todos en tu red local.',
           '**Dar por hecho el cifrado.** El cifrado de extremo a extremo de Joplin lo activas tú.',
           '**No revisar nunca el tráfico de red.** Un cortafuegos como Little Snitch o Wireshark muestra a dónde van las peticiones. Joplin además guarda de fábrica la ubicación de las notas y consulta un servicio de geolocalización; desactívalo si no lo quieres.',
         ],
@@ -1360,10 +1360,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       logseqAi: {
         id: 'logseq-ai',
-        title: 'Opções de IA no Logseq com um LLM local',
-        content: '**O Logseq tem dois caminhos para a IA local: o servidor MCP da versão com banco de dados e plugins feitos para grafos em arquivos.** Não encontramos chat de IA nem busca semântica integrados na documentação. A versão com banco de dados ainda está em beta.',
+        title: 'Configurar um plugin de IA do Logseq com Ollama (e MCP)',
+        content: '**O Logseq tem dois caminhos para a IA local: o servidor MCP da versão com banco de dados e plugins feitos para grafos em arquivos.** Não encontramos chat de IA nem busca semântica integrados na documentação. A versão com banco de dados ainda está em beta. Com o Logseq OG e o plugin de busca semântica abaixo, seu grafo Markdown pode servir como base de conhecimento local.',
         items: [
-          '**Servidor MCP (versão com banco):** ative em Settings > AI > MCP Server. Ele escuta em `http://127.0.0.1:12315/mcp` e a documentação cita o LM Studio como cliente, então um modelo local ali pode trabalhar com o seu grafo.',
+          '**Servidor MCP (versão com banco):** ative em Settings > AI > MCP Server. Ele escuta em `http://127.0.0.1:12315/mcp` e a documentação cita o LM Studio como cliente, então um modelo local ali pode trabalhar com o seu grafo. Crie ali um token de autorização, inicie o servidor e informe o token ao cliente como `Authorization: Bearer <token>`.',
           '**logseq-copilot (grafos em arquivos):** plugin de chat de jarodise sem atualização desde 10 de janeiro de 2025. Ele não é marcado como compatível com grafos em banco: use com o Logseq OG.',
           '**Configuração:** instale "Logseq Copilot" pelo Marketplace, defina API Endpoint como `http://localhost:11434/v1`, informe uma API Key qualquer e o nome do modelo (por exemplo `qwen3.5:4b`) e clique em Verify Connection.',
           '**Uso:** rode `/copilot` sobre um bloco ou pressione Ctrl+Shift+H. Há três prompts próprios em `/copilot1` a `/copilot3`. A resposta entra como bloco filho. Se o bloco contém apenas um `[[link de página]]`, o plugin envia o conteúdo da página.',
@@ -1379,14 +1379,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       joplinAi: {
         id: 'joplin-ai',
-        title: 'IA no Joplin: recursos integrados e o plugin Jarvis',
+        title: 'IA no Joplin com Ollama: integrada e plugin Jarvis',
         content: '**Comece pela IA do próprio Joplin para uma nota e acrescente o Jarvis quando quiser respostas a partir de muitas.** Os recursos integrados estão em beta, são só de desktop e vêm desligados.',
         items: [
           '**[Chat de IA](https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_chat.md) integrado:** Settings → AI → Enable AI features, escolha um provedor compatível com OpenAI, defina `http://localhost:11434/v1` para o Ollama e use Test AI configuration. Endereços de rede privada não exigem chave; nomes `.local` contam como remotos, e provedores remotos têm chave própria, desligada.',
           '**Painel de chat:** Cmd+Shift+I no macOS ou Ctrl+Alt+I nos demais. Trabalha só com a nota aberta ou uma seleção, precisa do editor Markdown e não guarda o histórico ao reiniciar.',
           '**Busca semântica integrada:** roda no seu aparelho com um modelo de cerca de 140 MB. O índice não é sincronizado e processa cerca de 100 notas a cada 5 minutos, ou seja, 10.000 notas levam umas 8 horas. Indisponível em Mac com Intel, no celular e no app de linha de comando.',
           '**Servidor MCP:** desligado de fábrica, com todas as ferramentas desativadas até você permitir.',
-          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**, de Alon Bukai (13 de dezembro de 2026): chat sobre uma nota ou a coleção ("Chat with your notes"), notas relacionadas, pesquisa, edição de seleção e autocompletar. Notas com a etiqueta `jarvis-exclude` ficam de fora.',
+          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**, de Alon Bukai (13 de dezembro de 2026): chat sobre uma nota ou a coleção ("Chat with your notes"), notas relacionadas, pesquisa, edição de seleção e autocompletar. Notas com a etiqueta `jarvis-exclude` ficam de fora. Instale em Tools → Options → Plugins (no macOS, nas configurações do Joplin): procure Jarvis, clique em Install e reinicie o Joplin. O chat com as notas fica em Tools → Jarvis → Chat with your notes.',
           '**Chat do Jarvis com Ollama:** defina Chat: Model como "(online) OpenAI or compatible: custom model", informe uma chave de API qualquer e o ID do modelo, endpoint `http://127.0.0.1:11434/v1/chat/completions`, marque como modelo de conversa e ajuste o tempo limite para 600.',
           '**Embeddings do Jarvis com Ollama:** defina Notes: Semantic similarity model como "(offline) Ollama", o ID `nomic-embed-text` e o endpoint `http://127.0.0.1:11434/api/embed`. Mantenha OLLAMA_MAX_LOADED_MODELS acima de 1 para os dois modelos ficarem carregados.',
         ],
@@ -1406,7 +1406,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Arquitetura do Notion AI:** as notas saem da sua máquina para serem processadas pelos provedores de modelos que o Notion usa (a lista atual está na página de subprocessadores do Notion), sob os termos de tratamento de dados do Notion — mas ainda fora da sua infraestrutura.',
           '**Arquitetura Logseq OG + logseq-copilot:** o Logseq roda como app local, o plugin envia os prompts ao seu Ollama local e nenhum conteúdo chega a terceiros, a menos que você configure um provedor na nuvem.',
           '**Arquitetura do Joplin + Jarvis:** o Joplin roda como um aplicativo local, o Jarvis envia os prompts para o seu Ollama local, a geração de embeddings roda localmente, nenhum conteúdo de nota chega a um terceiro a menos que você configure explicitamente um provedor de nuvem no Jarvis.',
-          '**Residência de dados:** com Logseq ou Joplin + Ollama, cada byte de conteúdo de nota permanece na sua máquina. Com o Notion AI, o conteúdo das notas é enviado aos servidores do Notion e a seus provedores de modelos; consulte a lista de subprocessadores do Notion para saber onde eles operam.',
+          '**Residência de dados:** com Logseq ou Joplin + Ollama, a etapa de IA processa o conteúdo das notas no seu computador; os serviços de sincronização que você ativar continuam recebendo cópias.',
           '**Trilha de auditoria:** depois de configurar, observe o tráfego de rede (Wireshark, Little Snitch etc.) e confirme que nenhuma requisição leva o conteúdo das notas a um serviço na nuvem. Pode haver outro tráfego, como atualizações ou a geolocalização do Joplin.',
           '**Risco de subprocessadores:** o Notion AI depende dos provedores de modelos listados na página de subprocessadores do Notion, e cada um deles é mais uma parte a ser avaliada. O Logseq e o Joplin + Ollama não têm subprocessadores para a camada de IA.',
         ],
@@ -1424,7 +1424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sincronizar sem a nuvem do fornecedor',
         content: '**Os dois conseguem sincronizar sem que o fornecedor tenha suas notas legíveis, mas as opções diferem.** No Logseq, dependem do tipo de grafo.',
         items: [
-          '**Logseq OG (grafos em arquivos):** sincronize a pasta de arquivos Markdown com Git, [Syncthing](https://syncthing.net) ou iCloud Drive. O Syncthing liga seus aparelhos diretamente.',
+          '**Logseq OG (grafos em arquivos):** sincronize a pasta de arquivos Markdown com Git, [Syncthing](https://syncthing.net) ou iCloud Drive. O Syncthing liga seus aparelhos diretamente. O Logseq OG também tem uma opção integrada de auto-commit do Git, que grava commits em um intervalo definido; o envio para um remoto você configura.',
           '**Logseq Sync (grafos em banco):** recurso pago para backers (US$ 5 por mês) e sponsors (US$ 15 por mês) do Open Collective, protegido por senha de criptografia. A documentação informa que também é possível hospedar por conta própria.',
           '**Destinos do Joplin:** Joplin Cloud, Nextcloud, S3, WebDAV, Dropbox, OneDrive ou uma pasta do sistema de arquivos.',
           '**Preços do Joplin Cloud (verificados em 19 de dezembro de 2026):** Basic € 2,99 por mês (2 GB), Pro € 5,99 (30 GB), Pro 100 GB € 9,99, Teams € 7,99 por usuário com mínimo de dois. O pagamento anual sai mais barato.',
@@ -1461,11 +1461,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gdpr',
         title: 'GDPR e residência de dados na UE',
         content:
-          '**Para quem está sujeito à LGPD ou ao GDPR, Logseq ou Joplin com Ollama pode ser mais simples de avaliar que o Notion AI.** Se o modelo roda na máquina do controlador, a etapa de IA não acrescenta operador nem transferência internacional. Sincronização, modelos na nuvem e plugins que acessam a rede exigem análise própria.',
+          '**Para quem está sujeito à LGPD ou ao GDPR, Logseq ou Joplin com Ollama pode ser mais simples de avaliar que o Notion AI.** Se o modelo roda na máquina do controlador, a etapa de IA não acrescenta operador nem transferência internacional. Sincronização, modelos na nuvem e plugins que acessam a rede exigem análise própria. Isto não é aconselhamento jurídico.',
         items: [
           '**Artigo 28 (Acordos de operador):** com o Notion AI, o Notion atua como operador sob seu Adendo de Tratamento de Dados e recorre a subprocessadores para a IA, então o DPA e a lista de subprocessadores precisam ser revisados. Com Logseq / Joplin + Ollama, não há nenhum operador terceiro — apenas o controlador de dados rodando software local.',
           '**Artigo 44 (Transferências internacionais):** dependendo dos provedores que o Notion usa em cada solicitação, o Notion AI pode envolver transferências para fora da UE que exigem Cláusulas Contratuais Padrão e uma avaliação da transferência — consulte o DPA e a lista de subprocessadores do Notion. O processamento local do Ollama evita a transferência na etapa de IA.',
-          '**BSI IT-Grundschutz (DACH):** as orientações federais alemãs de segurança de TI geralmente tratam os serviços em nuvem como terceirização que exige avaliação formal de risco. O processamento de IA local cai sob as medidas mais simples de TI interna.',
+          '**BSI IT-Grundschutz (DACH):** verifique quais módulos se aplicam ao seu uso de nuvem e aos seus sistemas locais.',
           '**Direito ao apagamento (Artigo 17):** com o Notion AI, o conteúdo apagado pode permanecer com os provedores de IA durante um período de retenção (o Notion afirma até 30 dias nos planos que não são Enterprise). Com o Ollama local, o apagamento é o apagamento no seu próprio sistema de arquivos, incluindo quaisquer backups e cópias de sincronização que você controla.',
           '**Auditabilidade:** as pilhas locais podem ser verificadas por você. Capture o tráfego uma vez, confirme que nenhuma requisição envia o conteúdo das notas a um serviço na nuvem e registre o resultado. Com IA na nuvem, você depende dos relatórios SOC 2 / ISO 27001 do fornecedor.',
           '**Hospedagem (se a sincronização usa um servidor):** um Joplin Server próprio pode rodar em infraestrutura na UE ou no Brasil. Verifique onde qualquer serviço hospedado, inclusive Joplin Cloud e Logseq Sync, guarda os dados antes de depender dele.',
@@ -1473,7 +1473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para organizações que precisam de um argumento defensável de recursos de IA sob o GDPR, a pilha de LLM local no Logseq ou Joplin é a resposta mais simples. A discussão sobre o DPA passa de "usamos o Notion e seus subprocessadores de IA com estas cláusulas" para "usamos software local rodando no endpoint do controlador, sem nenhum operador envolvido". O trabalho da equipe de conformidade se torna muito mais fácil.',
+            text: 'Uma configuração local pode encurtar a descrição do fluxo de dados; a sincronização e os serviços na nuvem ainda exigem análise.',
           },
         ],
       },
@@ -1481,7 +1481,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'notion-migration',
         title: 'Migrar do Notion AI para o Logseq ou Joplin',
         content:
-          '**O Notion oferece exportação nativa em Markdown que Logseq e Joplin conseguem importar; quanto da estrutura se preserva depende das suas páginas, então teste antes com uma amostra.** A migração é uma exportação e importação única, não uma sincronização contínua.',
+          '**O Notion oferece exportação nativa em Markdown que Logseq e Joplin conseguem importar; quanto da estrutura se preserva depende das suas páginas, então teste antes com uma amostra.** A migração é uma exportação e importação única, não uma sincronização contínua. Quando você deixar de usar o Notion AI, esses recursos não farão novas requisições.',
         numberedItems: [
           '**Exportar do Notion:** Settings → Workspace → General → "Export all workspace content" → "Markdown & CSV" → baixe o ZIP, com um arquivo .md por página e pastas para as subpáginas.',
           '**Descompactar e limpar:** a exportação do Notion usa sufixos longos de ID de página nos nomes de arquivo (por exemplo, `My Page 1f8b2a3c4d5e6f7g8h9i.md`). Execute um script rápido de renomeação para remover os IDs se os nomes de arquivo importarem para a sua nova ferramenta.',
@@ -1523,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Deixar o Jarvis no modelo de nuvem padrão.** Passe chat e embeddings para o Ollama antes de indexar notas privadas.',
           '**Instalar o logseq-copilot em um grafo em banco.** Ele não é marcado como compatível; use com o Logseq OG ou o servidor MCP.',
           '**Apontar os embeddings do Jarvis para `/v1`.** O endpoint de embeddings do Ollama é `/api/embed`; o chat usa `/v1/chat/completions`.',
-          '**Apontar outro computador para `localhost`.** localhost é a máquina em que você está. Use o endereço de rede local do computador com Ollama, e só em rede confiável.',
+          '**Apontar outro computador para `localhost`.** localhost é a máquina em que você está. Use o endereço de rede local do computador com Ollama, e só em rede confiável. Para permitir isso, defina `OLLAMA_HOST=0.0.0.0:11434` no computador com Ollama e reinicie o Ollama. Atenção: isso expõe o Ollama a todos na sua rede local.',
           '**Presumir que há criptografia.** A criptografia de ponta a ponta do Joplin você precisa ativar.',
           '**Nunca olhar o tráfego de rede.** Um firewall como o Little Snitch ou o Wireshark mostra para onde vão as requisições. O Joplin também grava por padrão a localização das notas e consulta um serviço de geolocalização; desligue se não quiser.',
         ],
@@ -1902,10 +1902,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       logseqAi: {
         id: 'logseq-ai',
-        title: 'KI-Optionen in Logseq mit lokalem LLM',
-        content: '**Logseq hat zwei Wege zu lokaler KI: den MCP-Server der Datenbankversion und Community-Plugins für Dateigraphen.** Einen eingebauten KI-Chat oder eine semantische Suche haben wir in der Logseq-Dokumentation nicht gefunden. Die neuere Datenbankversion ist noch Beta.',
+        title: 'Logseq-KI-Plugin mit Ollama einrichten (und MCP)',
+        content: '**Logseq hat zwei Wege zu lokaler KI: den MCP-Server der Datenbankversion und Community-Plugins für Dateigraphen.** Einen eingebauten KI-Chat oder eine semantische Suche haben wir in der Logseq-Dokumentation nicht gefunden. Die neuere Datenbankversion ist noch Beta. Mit Logseq OG und dem unten genannten Plugin für semantische Suche kann Ihr Markdown-Graph als lokale Wissensdatenbank dienen.',
         items: [
-          '**MCP-Server (Datenbankversion):** unter Settings > AI > MCP Server aktivieren. Er lauscht auf `http://127.0.0.1:12315/mcp`; die Dokumentation nennt LM Studio als einen Client, so kann ein lokales Modell dort mit Ihrem Graphen arbeiten.',
+          '**MCP-Server (Datenbankversion):** unter Settings > AI > MCP Server aktivieren. Er lauscht auf `http://127.0.0.1:12315/mcp`; die Dokumentation nennt LM Studio als einen Client, so kann ein lokales Modell dort mit Ihrem Graphen arbeiten. Erstellen Sie dort ein Autorisierungs-Token, starten Sie den Server und übergeben Sie das Token an Ihren Client als `Authorization: Bearer <token>`.',
           '**logseq-copilot (Dateigraphen):** ein Chat-Plugin von jarodise ohne Update seit dem 10. Januar 2025. Es ist nicht als datenbankfähig markiert, verwenden Sie es daher mit Logseq OG.',
           '**Einrichtung:** „Logseq Copilot" aus dem Marketplace installieren, API Endpoint auf `http://localhost:11434/v1` setzen, einen beliebigen nicht leeren API Key und den Modellnamen (z. B. `qwen3.5:4b`) eintragen, dann Verify Connection ausführen.',
           '**Nutzung:** `/copilot` auf einem Block ausführen oder Ctrl+Shift+H drücken. Drei eigene Prompts liegen auf `/copilot1` bis `/copilot3`. Die Antwort wird als Unterblock eingefügt. Besteht der Block nur aus einem `[[Seitenlink]]`, sendet das Plugin den Inhalt dieser Seite.',
@@ -1921,14 +1921,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       joplinAi: {
         id: 'joplin-ai',
-        title: 'Joplin-KI: Eingebaute Funktionen und das Jarvis-Plugin',
+        title: 'Joplin-KI mit Ollama: eingebaut und Jarvis-Plugin',
         content: '**Beginnen Sie mit den eigenen KI-Funktionen von Joplin für einzelne Notizen und ergänzen Sie Jarvis, wenn Antworten aus vielen Notizen kommen sollen.** Die eingebauten Funktionen sind Beta, nur am Desktop und bis zur Aktivierung ausgeschaltet.',
         items: [
           '**Eingebauter [KI-Chat](https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_chat.md):** Settings → AI → Enable AI features, einen OpenAI-kompatiblen Anbieter wählen, für Ollama `http://localhost:11434/v1` eintragen, dann Test AI configuration. Adressen im privaten Netz brauchen keinen API-Schlüssel; `.local`-Namen zählen als extern, und externe Anbieter haben einen eigenen Schalter, der ausgeschaltet ist.',
           '**KI-Chat-Fenster:** Cmd+Shift+I unter macOS, sonst Ctrl+Alt+I. Es arbeitet nur mit der offenen Notiz oder einer Auswahl, benötigt den Markdown-Editor und behält den Verlauf nach einem Neustart nicht.',
           '**Eingebaute semantische Suche:** läuft auf Ihrem Gerät mit einem Modell von rund 140 MB. Der Index wird nicht synchronisiert; verarbeitet werden etwa 100 Notizen in 5 Minuten, 10.000 Notizen dauern also rund 8 Stunden. Nicht auf Intel-Macs, Mobilgeräten oder in der Kommandozeilen-App.',
           '**MCP-Server:** ab Werk aus, alle Werkzeuge deaktiviert, bis Sie sie freigeben.',
-          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0** von Alon Bukai (13. Dezember 2026): Chat zu einer Notiz oder zur Sammlung („Chat with your notes"), verwandte Notizen, Recherche, Auswahl bearbeiten und Autovervollständigung. Notizen mit dem Tag `jarvis-exclude` bleiben außen vor.',
+          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0** von Alon Bukai (13. Dezember 2026): Chat zu einer Notiz oder zur Sammlung („Chat with your notes"), verwandte Notizen, Recherche, Auswahl bearbeiten und Autovervollständigung. Notizen mit dem Tag `jarvis-exclude` bleiben außen vor. Installation über Tools → Options → Plugins (unter macOS in den Joplin-Einstellungen): nach Jarvis suchen, Install klicken und Joplin neu starten. Der Notizen-Chat liegt unter Tools → Jarvis → Chat with your notes.',
           '**Jarvis-Chat mit Ollama:** Chat: Model auf „(online) OpenAI or compatible: custom model" setzen, beliebigen API-Schlüssel und Modell-ID eintragen, als eigenen Chat-Endpunkt `http://127.0.0.1:11434/v1/chat/completions` angeben, als Konversationsmodell markieren und das Timeout auf 600 setzen.',
           '**Jarvis-Embeddings mit Ollama:** Notes: Semantic similarity model auf „(offline) Ollama" setzen, Modell-ID `nomic-embed-text`, Endpunkt `http://127.0.0.1:11434/api/embed`. OLLAMA_MAX_LOADED_MODELS größer als 1 halten, damit beide Modelle geladen bleiben.',
         ],
@@ -1948,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Notion-AI-Architektur:** Notizen verlassen Ihren Rechner zur Verarbeitung durch die von Notion genutzten Modellanbieter (die aktuelle Liste steht auf der Subprozessor-Seite von Notion), unter den Datenverarbeitungsbedingungen von Notion — aber dennoch außerhalb Ihrer Infrastruktur.',
           '**Architektur Logseq OG + logseq-copilot:** Logseq läuft als lokale App, das Plugin sendet Prompts an Ihr lokales Ollama, kein Notizinhalt erreicht einen Dritten, sofern Sie nicht ausdrücklich einen Cloud-Anbieter im Plugin konfigurieren.',
           '**Joplin + Jarvis-Architektur:** Joplin läuft als lokale App, Jarvis sendet Prompts an Ihr lokales Ollama, die Embedding-Generierung läuft lokal, kein Notizinhalt erreicht einen Dritten, sofern Sie nicht ausdrücklich einen Cloud-Anbieter in Jarvis konfigurieren.',
-          '**Datenresidenz:** Mit Logseq oder Joplin + Ollama bleibt jedes Byte Notizinhalt auf Ihrem Rechner. Bei Notion AI werden Notizinhalte an die Server von Notion und an dessen Modellanbieter gesendet; wo diese arbeiten, entnehmen Sie der Subprozessor-Liste von Notion.',
+          '**Datenresidenz:** Mit Logseq oder Joplin + Ollama verarbeitet der KI-Schritt die Notizinhalte auf Ihrem Rechner; von Ihnen aktivierte Sync-Dienste erhalten weiterhin Kopien.',
           '**Audit-Spur:** Beobachten Sie nach der Einrichtung den Netzwerkverkehr (Wireshark, Little Snitch usw.) und prüfen Sie, dass keine Anfrage Notizinhalte an einen Cloud-Dienst trägt. Anderer Verkehr, etwa Update-Prüfungen oder die Standortabfrage von Joplin, kann weiterhin auftreten.',
           '**Unterauftragsverarbeiter-Risiko:** Notion AI stützt sich auf die Modellanbieter, die auf der Subprozessor-Seite von Notion aufgeführt sind; jeder von ihnen ist eine weitere Partei, die geprüft werden muss. Logseq und Joplin + Ollama haben keine Unterauftragsverarbeiter für die KI-Schicht.',
         ],
@@ -1966,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Synchronisierung ohne Anbieter-Cloud',
         content: '**Beide Apps können synchronisieren, ohne dass der App-Anbieter lesbare Notizen erhält, die Möglichkeiten unterscheiden sich aber.** Bei Logseq hängen sie davon ab, ob Sie einen Datenbank- oder einen Dateigraphen nutzen.',
         items: [
-          '**Logseq OG (Dateigraphen):** den Ordner mit Markdown-Dateien über Git, [Syncthing](https://syncthing.net) oder iCloud Drive abgleichen. Syncthing verbindet Ihre Geräte direkt.',
+          '**Logseq OG (Dateigraphen):** den Ordner mit Markdown-Dateien über Git, [Syncthing](https://syncthing.net) oder iCloud Drive abgleichen. Syncthing verbindet Ihre Geräte direkt. Logseq OG hat außerdem eine eingebaute Git-Auto-Commit-Einstellung, die in festen Abständen committet; das Pushen auf ein Remote richten Sie selbst ein.',
           '**Logseq Sync (Datenbankgraphen):** kostenpflichtig für Open-Collective-Backer (5 $ pro Monat) und -Sponsoren (15 $ pro Monat), geschützt durch ein Verschlüsselungspasswort. Laut Dokumentation auch selbst zu hosten.',
           '**Joplin-Ziele:** Joplin Cloud, Nextcloud, S3, WebDAV, Dropbox, OneDrive oder ein Ordner im Dateisystem.',
           '**Preise Joplin Cloud (geprüft am 19. Dezember 2026):** Basic 2,99 € pro Monat (2 GB), Pro 5,99 € (30 GB), Pro 100 GB 9,99 €, Teams 7,99 € pro Nutzer ab zwei Nutzern. Jährliche Zahlung ist günstiger.',
@@ -2003,11 +2003,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gdpr',
         title: 'DSGVO und EU-Datenresidenz',
         content:
-          '**Für Nutzer in der EU und im DACH-Raum lässt sich Logseq oder Joplin mit Ollama unter der DSGVO leichter bewerten als Notion AI.** Läuft das Modell auf dem Rechner des Verantwortlichen, kommt durch den KI-Schritt kein Auftragsverarbeiter und keine internationale Übermittlung hinzu. Sync-Dienste, Cloud-Modelle und Plugins mit externen Aufrufen müssen gesondert geprüft werden.',
+          '**Für Nutzer in der EU und im DACH-Raum lässt sich Logseq oder Joplin mit Ollama unter der DSGVO leichter bewerten als Notion AI.** Läuft das Modell auf dem Rechner des Verantwortlichen, kommt durch den KI-Schritt kein Auftragsverarbeiter und keine internationale Übermittlung hinzu. Sync-Dienste, Cloud-Modelle und Plugins mit externen Aufrufen müssen gesondert geprüft werden. Dies ist keine Rechtsberatung.',
         items: [
           '**Artikel 28 (Auftragsverarbeitungsverträge):** Bei Notion AI handelt Notion als Auftragsverarbeiter auf Grundlage seines Data Processing Addendum und setzt für KI Unterauftragsverarbeiter ein, sodass der AVV und dessen Unterauftragsverarbeiter-Liste geprüft werden müssen. Bei Logseq / Joplin + Ollama gibt es keinen Drittauftragsverarbeiter — nur den Verantwortlichen, der lokale Software ausführt.',
           '**Artikel 44 (Internationale Übermittlungen):** Je nachdem, welche Anbieter Notion für eine Anfrage einsetzt, kann Notion AI Übermittlungen außerhalb der EU umfassen, die Standardvertragsklauseln und eine Transfer-Bewertung erfordern — prüfen Sie den AVV und die Subprozessor-Liste von Notion. Lokale Ollama-Verarbeitung vermeidet die Übermittlung für den KI-Schritt.',
-          '**BSI IT-Grundschutz (DACH):** Die Vorgaben des Bundesamts für Sicherheit in der Informationstechnik zum IT-Grundschutz behandeln Cloud-Dienste in der Regel als Outsourcing, das eine formelle Risikobewertung erfordert. Lokale KI-Verarbeitung fällt unter die einfacheren Maßnahmen für die eigene IT und ist für Mittelstand und öffentliche Verwaltung prüfungstechnisch deutlich leichter zu vertreten.',
+          '**BSI IT-Grundschutz (DACH):** Prüfen Sie, welche Bausteine für Ihre Cloud-Nutzung und Ihre lokalen Systeme gelten.',
           '**Recht auf Löschung (Artikel 17):** Bei Notion AI können gelöschte Inhalte für einen Aufbewahrungszeitraum bei KI-Anbietern verbleiben (laut Notion bis zu 30 Tage in Nicht-Enterprise-Tarifen). Bei lokalem Ollama ist Löschung eine Löschung auf Ihrem eigenen Dateisystem, einschließlich aller Backups und Sync-Kopien, die Sie kontrollieren.',
           '**Auditierbarkeit:** Lokale Stacks lassen sich selbst prüfen. Zeichnen Sie einmal den Netzverkehr auf, prüfen Sie, dass keine Anfrage Notizinhalte an einen Cloud-Dienst sendet, und dokumentieren Sie das Ergebnis. Bei Cloud-KI-Diensten sind Sie auf die SOC-2- oder ISO-27001-Berichte des Anbieters angewiesen.',
           '**Hosting in der EU (wenn die Synchronisierung einen Server braucht):** Ein selbstgehosteter Joplin Server kann auf EU-Infrastruktur laufen (etwa Hetzner, OVH oder IONOS). Prüfen Sie bei jedem gehosteten Sync-Dienst, auch Joplin Cloud und Logseq Sync, wo er Daten speichert, bevor Sie sich darauf verlassen.',
@@ -2015,7 +2015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Für Organisationen, die eine vertretbare KI-Funktionen-Story unter der DSGVO benötigen, ist der Stack mit lokalem LLM auf Logseq oder Joplin die einfachste Antwort. Die AVV-Diskussion verschiebt sich von „wir nutzen Notion und dessen KI-Unterauftragsverarbeiter mit folgenden Klauseln" zu „wir nutzen lokale Software, die auf dem Endgerät des Verantwortlichen läuft, ohne beteiligten Auftragsverarbeiter". Die Arbeit des Compliance-Teams wird deutlich einfacher.',
+            text: 'Eine lokale Einrichtung kann die Beschreibung der Datenflüsse verkürzen; Sync- und Cloud-Dienste müssen trotzdem geprüft werden.',
           },
         ],
       },
@@ -2023,7 +2023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'notion-migration',
         title: 'Migration von Notion AI zu Logseq oder Joplin',
         content:
-          '**Notion bietet einen nativen Markdown-Export, den Logseq und Joplin importieren können; wie viel Struktur erhalten bleibt, hängt von Ihren Seiten ab, testen Sie daher zuerst eine Stichprobe.** Die Migration ist ein einmaliger Export und Import, kein laufender Abgleich.',
+          '**Notion bietet einen nativen Markdown-Export, den Logseq und Joplin importieren können; wie viel Struktur erhalten bleibt, hängt von Ihren Seiten ab, testen Sie daher zuerst eine Stichprobe.** Die Migration ist ein einmaliger Export und Import, kein laufender Abgleich. Sobald Sie Notion AI nicht mehr nutzen, gehen von diesen Funktionen keine neuen Anfragen aus.',
         numberedItems: [
           '**Aus Notion exportieren:** Settings → Workspace → General → „Export all workspace content" → „Markdown & CSV" wählen → ZIP herunterladen. Der Export enthält eine .md-Datei je Seite und Ordner für Unterseiten.',
           '**Entpacken und aufräumen:** Notions Export verwendet lange Seiten-ID-Suffixe in Dateinamen (z. B. `My Page 1f8b2a3c4d5e6f7g8h9i.md`). Führen Sie ein schnelles Umbenennungs-Skript aus, um die IDs zu entfernen, falls Dateinamen für Ihr neues Tool wichtig sind.',
@@ -2065,7 +2065,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jarvis beim voreingestellten Cloud-Modell belassen.** Chat- und Embedding-Modell auf Ollama stellen, bevor private Notizen indexiert werden.',
           '**logseq-copilot auf einem Datenbankgraphen installieren.** Es ist nicht als datenbankfähig markiert; mit Logseq OG nutzen oder den MCP-Server verwenden.',
           '**Jarvis-Embeddings auf `/v1` richten.** Der Embedding-Endpunkt von Ollama ist `/api/embed`; der Chat nutzt `/v1/chat/completions`.',
-          '**Von einem zweiten Rechner auf `localhost` zeigen.** localhost meint das Gerät, an dem Sie sitzen. Nutzen Sie die LAN-Adresse des Ollama-Rechners, und nur in einem vertrauenswürdigen Netz.',
+          '**Von einem zweiten Rechner auf `localhost` zeigen.** localhost meint das Gerät, an dem Sie sitzen. Nutzen Sie die LAN-Adresse des Ollama-Rechners, und nur in einem vertrauenswürdigen Netz. Dazu setzen Sie `OLLAMA_HOST=0.0.0.0:11434` auf dem Ollama-Rechner und starten Ollama neu. Achtung: Damit ist Ollama für alle in Ihrem lokalen Netz erreichbar.',
           '**Verschlüsselung voraussetzen.** Die Ende-zu-Ende-Verschlüsselung von Joplin schalten Sie selbst ein.',
           '**Nie den Netzwerkverkehr prüfen.** Ein Firewall-Werkzeug wie Little Snitch oder Wireshark zeigt, wohin Anfragen gehen. Joplin speichert außerdem ab Werk den Standort von Notizen und kontaktiert dafür einen Geolokalisierungsdienst; schalten Sie das bei Bedarf ab.',
         ],
@@ -2439,10 +2439,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       logseqAi: {
         id: 'logseq-ai',
-        title: 'Options IA de Logseq avec un LLM local',
-        content: '**Deux voies vers l\'IA locale dans Logseq : le serveur MCP de la version à base de données et les plugins pour graphes en fichiers.** Nous n\'avons trouvé ni chat IA ni recherche sémantique intégrés dans la documentation. La version à base de données est encore en bêta.',
+        title: 'Configurer un plugin IA Logseq avec Ollama (et MCP)',
+        content: '**Deux voies vers l\'IA locale dans Logseq : le serveur MCP de la version à base de données et les plugins pour graphes en fichiers.** Nous n\'avons trouvé ni chat IA ni recherche sémantique intégrés dans la documentation. La version à base de données est encore en bêta. Avec Logseq OG et le plugin de recherche sémantique ci-dessous, votre graphe Markdown peut servir de base de connaissances locale.',
         items: [
-          '**Serveur MCP (version base) :** activez-le dans Settings > AI > MCP Server. Il écoute sur `http://127.0.0.1:12315/mcp` et la documentation cite LM Studio comme client : un modèle local peut y travailler avec votre graphe.',
+          '**Serveur MCP (version base) :** activez-le dans Settings > AI > MCP Server. Il écoute sur `http://127.0.0.1:12315/mcp` et la documentation cite LM Studio comme client : un modèle local peut y travailler avec votre graphe. Créez-y un jeton d\'autorisation, démarrez le serveur et fournissez le jeton à votre client sous la forme `Authorization: Bearer <token>`.',
           '**logseq-copilot (graphes en fichiers) :** plugin de chat de jarodise sans mise à jour depuis le 10 janvier 2025. Il n\'est pas déclaré compatible avec les graphes en base : utilisez-le avec Logseq OG.',
           '**Réglage :** installez « Logseq Copilot » depuis le Marketplace, mettez API Endpoint à `http://localhost:11434/v1`, saisissez une API Key non vide et le nom du modèle (par exemple `qwen3.5:4b`), puis Verify Connection.',
           '**Usage :** lancez `/copilot` sur un bloc ou Ctrl+Shift+H. Trois prompts personnalisés sont disponibles de `/copilot1` à `/copilot3`. La réponse s\'insère en bloc enfant. Si le bloc ne contient qu\'un `[[lien de page]]`, le plugin envoie le contenu de cette page.',
@@ -2458,14 +2458,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       joplinAi: {
         id: 'joplin-ai',
-        title: 'IA de Joplin : fonctions intégrées et plugin Jarvis',
+        title: 'IA de Joplin avec Ollama : intégrée et plugin Jarvis',
         content: '**Commencez par l\'IA propre de Joplin pour une note, puis ajoutez Jarvis pour des réponses tirées de nombreuses notes.** Les fonctions intégrées sont en bêta, réservées à l\'ordinateur et désactivées par défaut.',
         items: [
           '**[Chat IA](https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_chat.md) intégré :** Settings → AI → Enable AI features, choisissez un fournisseur compatible OpenAI, saisissez `http://localhost:11434/v1` pour Ollama puis Test AI configuration. Les adresses de réseau privé n\'exigent pas de clé ; les noms `.local` sont considérés comme distants, et les fournisseurs distants ont leur propre interrupteur, désactivé.',
           '**Panneau de chat :** Cmd+Shift+I sur macOS, Ctrl+Alt+I ailleurs. Il travaille sur la note ouverte ou une sélection seulement, nécessite l\'éditeur Markdown et ne conserve pas l\'historique après redémarrage.',
           '**Recherche sémantique intégrée :** sur votre appareil avec un modèle d\'environ 140 Mo. L\'index n\'est pas synchronisé et traite environ 100 notes toutes les 5 minutes, soit à peu près 8 heures pour 10 000 notes. Indisponible sur Mac Intel, mobile et application en ligne de commande.',
           '**Serveur MCP :** désactivé par défaut, avec tous les outils coupés tant que vous ne les autorisez pas.',
-          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0** d\'Alon Bukai (13 décembre 2026) : chat sur une note ou la collection (« Chat with your notes »), notes liées, recherche, édition de sélection et autocomplétion. Les notes étiquetées `jarvis-exclude` sont ignorées.',
+          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0** d\'Alon Bukai (13 décembre 2026) : chat sur une note ou la collection (« Chat with your notes »), notes liées, recherche, édition de sélection et autocomplétion. Les notes étiquetées `jarvis-exclude` sont ignorées. Installation via Tools → Options → Plugins (sur macOS, dans les réglages de Joplin) : cherchez Jarvis, cliquez sur Install puis redémarrez Joplin. Le chat sur vos notes se trouve dans Tools → Jarvis → Chat with your notes.',
           '**Chat Jarvis avec Ollama :** réglez Chat: Model sur « (online) OpenAI or compatible: custom model », saisissez une clé API quelconque et l\'ID du modèle, indiquez `http://127.0.0.1:11434/v1/chat/completions` comme endpoint, cochez modèle conversationnel et fixez le délai à 600.',
           '**Embeddings Jarvis avec Ollama :** réglez Notes: Semantic similarity model sur « (offline) Ollama », l\'ID `nomic-embed-text` et l\'endpoint `http://127.0.0.1:11434/api/embed`. Gardez OLLAMA_MAX_LOADED_MODELS au-dessus de 1 pour garder les deux modèles chargés.',
         ],
@@ -2485,7 +2485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Architecture Notion AI :** les notes quittent votre machine pour être traitées par les fournisseurs de modèles qu\'utilise Notion (la liste actuelle figure sur la page des sous-traitants de Notion), selon les conditions de traitement des données de Notion — mais toujours en dehors de votre infrastructure.',
           '**Architecture Logseq OG + logseq-copilot :** Logseq s\'exécute en application locale, le plugin envoie les prompts à votre Ollama local et aucun contenu n\'atteint un tiers sauf si vous configurez un fournisseur cloud.',
           '**Architecture Joplin + Jarvis :** Joplin s\'exécute en application locale, Jarvis envoie les prompts à votre Ollama local, la génération d\'embeddings s\'exécute localement, aucun contenu de note n\'atteint un tiers sauf si vous configurez explicitement un fournisseur cloud dans Jarvis.',
-          '**Résidence des données :** avec Logseq ou Joplin + Ollama, chaque octet de contenu de note reste sur votre machine. Avec Notion AI, le contenu des notes est envoyé aux serveurs de Notion et à ses fournisseurs de modèles ; consultez la liste des sous-traitants de Notion pour savoir où ils opèrent.',
+          '**Résidence des données :** avec Logseq ou Joplin + Ollama, l\'étape IA traite le contenu des notes sur votre machine ; les services de synchronisation que vous activez en reçoivent toujours des copies.',
           '**Piste d\'audit :** après réglage, observez le trafic réseau (Wireshark, Little Snitch, etc.) et vérifiez qu\'aucune requête n\'emporte le contenu des notes vers un service cloud. D\'autres flux, comme les mises à jour ou la géolocalisation de Joplin, peuvent apparaître.',
           '**Risque sous-traitant :** Notion AI s\'appuie sur les fournisseurs de modèles listés sur la page des sous-traitants de Notion, chacun constituant une partie supplémentaire à examiner. Logseq et Joplin + Ollama n\'ont aucun sous-traitant pour la couche IA.',
         ],
@@ -2503,7 +2503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Synchroniser sans le cloud de l\'éditeur',
         content: '**Les deux peuvent synchroniser sans que l\'éditeur détienne vos notes lisibles, mais les options diffèrent.** Chez Logseq, elles dépendent du type de graphe.',
         items: [
-          '**Logseq OG (graphes en fichiers) :** synchronisez le dossier de fichiers Markdown avec Git, [Syncthing](https://syncthing.net) ou iCloud Drive. Syncthing relie vos appareils directement.',
+          '**Logseq OG (graphes en fichiers) :** synchronisez le dossier de fichiers Markdown avec Git, [Syncthing](https://syncthing.net) ou iCloud Drive. Syncthing relie vos appareils directement. Logseq OG dispose aussi d\'un réglage intégré d\'auto-commit Git qui crée des commits à intervalle défini ; l\'envoi vers un dépôt distant reste à configurer.',
           '**Logseq Sync (graphes en base) :** fonction payante pour les backers (5 $ par mois) et sponsors (15 $ par mois) Open Collective, protégée par un mot de passe de chiffrement. La documentation indique qu\'un auto-hébergement est possible.',
           '**Cibles Joplin :** Joplin Cloud, Nextcloud, S3, WebDAV, Dropbox, OneDrive ou un dossier local.',
           '**Tarifs Joplin Cloud (vérifiés le 19 décembre 2026) :** Basic 2,99 € par mois (2 Go), Pro 5,99 € (30 Go), Pro 100 Go 9,99 €, Teams 7,99 € par utilisateur à partir de deux. L\'abonnement annuel revient moins cher.',
@@ -2540,11 +2540,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gdpr',
         title: 'RGPD et résidence des données UE',
         content:
-          '**Pour les utilisateurs de l\'UE, Logseq ou Joplin avec Ollama peut être plus simple à évaluer au regard du RGPD que Notion AI.** Si le modèle tourne sur la machine du responsable de traitement, l\'étape IA n\'ajoute ni sous-traitant ni transfert international. La synchronisation, les modèles cloud et les plugins qui sortent du réseau demandent leur propre examen.',
+          '**Pour les utilisateurs de l\'UE, Logseq ou Joplin avec Ollama peut être plus simple à évaluer au regard du RGPD que Notion AI.** Si le modèle tourne sur la machine du responsable de traitement, l\'étape IA n\'ajoute ni sous-traitant ni transfert international. La synchronisation, les modèles cloud et les plugins qui sortent du réseau demandent leur propre examen. Ceci ne constitue pas un conseil juridique.',
         items: [
           '**Article 28 (contrats de sous-traitance) :** avec Notion AI, Notion agit en tant que sous-traitant au titre de son Data Processing Addendum et s\'appuie sur des sous-traitants ultérieurs pour l\'IA ; le DPA et sa liste de sous-traitants ultérieurs doivent donc être examinés. Avec Logseq / Joplin + Ollama, il n\'y a pas de sous-traitant tiers — juste le responsable de traitement exécutant un logiciel local.',
           '**Article 44 (transferts internationaux) :** selon les fournisseurs que Notion utilise pour une requête, Notion AI peut impliquer des transferts hors de l\'UE nécessitant des Clauses Contractuelles Types et une évaluation du transfert — consultez le DPA et la liste des sous-traitants de Notion. Le traitement Ollama local évite le transfert pour l\'étape IA.',
-          '**BSI IT-Grundschutz (DACH) :** les recommandations fédérales allemandes de sécurité IT considèrent généralement les services cloud comme de l\'externalisation nécessitant une évaluation formelle des risques. Le traitement IA local relève des mesures plus simples de l\'IT interne.',
+          '**BSI IT-Grundschutz (DACH) :** vérifiez quels modules s\'appliquent à votre usage du cloud et à vos systèmes locaux.',
           '**Droit à l\'effacement (article 17) :** avec Notion AI, le contenu supprimé peut rester chez les fournisseurs d\'IA pendant une durée de rétention (Notion indique jusqu\'à 30 jours sur les offres hors Enterprise). Avec Ollama local, la suppression est une suppression sur votre propre système de fichiers, y compris les sauvegardes et copies de synchronisation que vous contrôlez.',
           '**Auditabilité :** les piles locales se vérifient soi-même. Capturez le trafic une fois, vérifiez qu\'aucune requête n\'envoie le contenu des notes à un service cloud et consignez le résultat. Avec une IA cloud, vous dépendez des rapports SOC 2 / ISO 27001 du fournisseur.',
           '**Hébergement dans l\'UE (si la synchro passe par un serveur) :** un Joplin Server auto-hébergé peut tourner sur une infrastructure de l\'UE (Hetzner, OVH ou IONOS, par exemple). Vérifiez où tout service hébergé, Joplin Cloud et Logseq Sync compris, stocke les données avant de vous y fier.',
@@ -2552,7 +2552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Pour les organisations ayant besoin d\'une histoire défendable de fonctionnalités IA sous le RGPD, la pile LLM-local-sur-Logseq-ou-Joplin est la réponse la plus simple. La discussion DPA passe de « nous utilisons Notion et ses sous-traitants ultérieurs pour l\'IA avec ces clauses » à « nous utilisons un logiciel local s\'exécutant sur le terminal du responsable, sans sous-traitant impliqué ». Le travail de l\'équipe conformité devient bien plus facile.',
+            text: 'Une configuration locale peut raccourcir la description des flux de données ; la synchronisation et les services cloud restent à examiner.',
           },
         ],
       },
@@ -2560,7 +2560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'notion-migration',
         title: 'Migrer de Notion AI vers Logseq ou Joplin',
         content:
-          '**Notion propose un export Markdown natif que Logseq et Joplin peuvent importer ; la structure conservée dépend de vos pages, testez donc d\'abord un échantillon.** La migration est un export-import unique, pas une synchronisation continue.',
+          '**Notion propose un export Markdown natif que Logseq et Joplin peuvent importer ; la structure conservée dépend de vos pages, testez donc d\'abord un échantillon.** La migration est un export-import unique, pas une synchronisation continue. Dès que vous cessez d\'utiliser Notion AI, ces fonctions n\'émettent plus de nouvelles requêtes.',
         numberedItems: [
           '**Exporter depuis Notion :** Settings → Workspace → General → « Export all workspace content » → « Markdown & CSV » → téléchargez le ZIP, avec un fichier .md par page et des dossiers pour les sous-pages.',
           '**Décompresser et nettoyer :** l\'export de Notion utilise de longs suffixes d\'ID de page dans les noms de fichiers (par ex. `My Page 1f8b2a3c4d5e6f7g8h9i.md`). Exécutez un script de renommage rapide pour supprimer les ID si les noms de fichiers comptent pour votre nouvel outil.',
@@ -2602,7 +2602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Laisser Jarvis sur son modèle cloud par défaut.** Passez le chat et les embeddings sur Ollama avant d\'indexer des notes privées.',
           '**Installer logseq-copilot sur un graphe en base.** Il n\'est pas déclaré compatible ; utilisez-le avec Logseq OG ou passez par le serveur MCP.',
           '**Diriger les embeddings Jarvis vers `/v1`.** Le point d\'accès d\'embedding d\'Ollama est `/api/embed` ; le chat utilise `/v1/chat/completions`.',
-          '**Pointer un second ordinateur vers `localhost`.** localhost désigne la machine en cours. Utilisez l\'adresse locale de l\'ordinateur qui fait tourner Ollama, et seulement sur un réseau de confiance.',
+          '**Pointer un second ordinateur vers `localhost`.** localhost désigne la machine en cours. Utilisez l\'adresse locale de l\'ordinateur qui fait tourner Ollama, et seulement sur un réseau de confiance. Pour l\'autoriser, définissez `OLLAMA_HOST=0.0.0.0:11434` sur l\'ordinateur Ollama et redémarrez Ollama. Attention : Ollama devient accessible à tout le réseau local.',
           '**Supposer le chiffrement actif.** C\'est à vous d\'activer le chiffrement de bout en bout de Joplin.',
           '**Ne jamais contrôler le réseau.** Un pare-feu comme Little Snitch ou Wireshark montre où vont les requêtes. Joplin enregistre aussi par défaut la position des notes et interroge un service de géolocalisation ; désactivez-le si vous n\'en voulez pas.',
         ],
@@ -2961,10 +2961,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       logseqAi: {
         id: 'logseq-ai',
-        title: 'LogseqでローカルLLMを使う方法',
-        content: '**LogseqのローカルAIには、データベース版のMCPサーバーと、ファイル型グラフ向けプラグインの2つの経路があります。** 公式ドキュメントに内蔵のAIチャットや意味検索は見当たりません。データベース版はまだベータです。',
+        title: 'OllamaでLogseqのAIプラグインを設定する（MCPも）',
+        content: '**LogseqのローカルAIには、データベース版のMCPサーバーと、ファイル型グラフ向けプラグインの2つの経路があります。** 公式ドキュメントに内蔵のAIチャットや意味検索は見当たりません。データベース版はまだベータです。Logseq OGと下記の意味検索プラグインを使えば、Markdownのグラフをローカルのナレッジベースとして活用できます。',
         items: [
-          '**MCPサーバー（DB版）：** Settings > AI > MCP Serverで有効化します。`http://127.0.0.1:12315/mcp`で待ち受け、ドキュメントはクライアントの例にLM Studioを挙げています。そこで動くローカルモデルがグラフを扱えます。',
+          '**MCPサーバー（DB版）：** Settings > AI > MCP Serverで有効化します。`http://127.0.0.1:12315/mcp`で待ち受け、ドキュメントはクライアントの例にLM Studioを挙げています。そこで動くローカルモデルがグラフを扱えます。そこで認証トークンを作成してサーバーを起動し、クライアントに`Authorization: Bearer <token>`として渡します。',
           '**logseq-copilot（ファイル型）：** jarodise作のチャットプラグインで、2025年1月10日以降更新がありません。DB型グラフ対応とは明記されていないため、Logseq OGで使ってください。',
           '**設定：** Marketplaceから「Logseq Copilot」を導入し、API Endpointを`http://localhost:11434/v1`、API Keyは任意の文字列、モデル名（例：`qwen3.5:4b`）を入力してVerify Connectionを押します。',
           '**使い方：** ブロックで`/copilot`を実行するかCtrl+Shift+Hを押します。独自プロンプトは`/copilot1`〜`/copilot3`の3つ。回答は子ブロックに入ります。ブロックが`[[ページリンク]]`だけなら、そのページの内容が送られます。',
@@ -2980,14 +2980,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       joplinAi: {
         id: 'joplin-ai',
-        title: 'JoplinのAI：内蔵機能とJarvisプラグイン',
+        title: 'OllamaでJoplinのAI：内蔵機能とJarvisプラグイン',
         content: '**ノート1件ならJoplin内蔵のAIから始め、多数のノートを根拠にした回答が欲しくなったらJarvisを加えます。** 内蔵機能はベータで、デスクトップ版限定、初期状態はオフです。',
         items: [
           '**内蔵の[AIチャット](https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_chat.md)：** Settings → AI → Enable AI featuresを有効にし、OpenAI互換プロバイダーを選んで`http://localhost:11434/v1`を指定、Test AI configurationで確認します。プライベートネットワークのアドレスはキー不要です。`.local`はリモート扱いで、リモート提供元は別のスイッチ（初期オフ）があります。',
           '**チャットパネル：** macOSはCmd+Shift+I、その他はCtrl+Alt+I。開いているノートか選択範囲のみが対象で、Markdownエディターが必要です。再起動すると履歴は残りません。',
           '**内蔵の意味検索：** 約140MBのモデルで端末内で動きます。インデックスは同期されず、5分あたり約100件を処理するため、1万件では約8時間かかります。Intel Mac、モバイル、CLI版では使えません。',
           '**MCPサーバー：** 初期状態はオフで、許可するまで全ツールが無効です。',
-          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**（Alon Bukai作、2026年12月13日）：ノート1件や全体へのチャット（「Chat with your notes」）、関連ノート、リサーチ、選択範囲の編集、自動補完。`jarvis-exclude`タグのノートは対象外です。',
+          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**（Alon Bukai作、2026年12月13日）：ノート1件や全体へのチャット（「Chat with your notes」）、関連ノート、リサーチ、選択範囲の編集、自動補完。`jarvis-exclude`タグのノートは対象外です。インストールはTools → Options → Plugins（macOSではJoplinの設定画面）でJarvisを検索してInstallを押し、Joplinを再起動します。ノートとのチャットはTools → Jarvis → Chat with your notesです。',
           '**JarvisのチャットをOllamaに：** Chat: Modelを「(online) OpenAI or compatible: custom model」にし、任意のAPIキーとモデルIDを入力、エンドポイントは`http://127.0.0.1:11434/v1/chat/completions`、会話モデルに指定して、タイムアウトは600にします。',
           '**Jarvisの埋め込みをOllamaに：** Notes: Semantic similarity modelを「(offline) Ollama」にし、IDは`nomic-embed-text`、エンドポイントは`http://127.0.0.1:11434/api/embed`。両モデルを読み込んだままにするにはOLLAMA_MAX_LOADED_MODELSを2以上にします。',
         ],
@@ -3007,7 +3007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Notion AI のアーキテクチャ：** ノートがマシンを離れ、Notion が利用するモデルプロバイダー（最新の一覧は Notion のサブプロセッサーページに掲載）で、Notion のデータ処理条件の下に処理されます — ただし依然としてあなたのインフラ外。',
           '**Logseq OG + logseq-copilotの構成：** Logseqはローカルアプリで、プラグインはプロンプトをローカルのOllamaに送ります。クラウド提供元を設定しない限り、内容は第三者に届きません。',
           '**Joplin + Jarvis のアーキテクチャ：** Joplin はローカルアプリとして動作し、Jarvis はローカル Ollama にプロンプトを送信。埋め込み生成もローカル。Jarvis 内でクラウドプロバイダを明示的に設定しない限り、ノート内容が第三者に到達することはありません。',
-          '**データ主権：** Logseq または Joplin + Ollama では、ノート内容の全バイトがマシン上に留まります。Notion AI では、ノート内容が Notion のサーバーとモデルプロバイダーに送信されます。それらの所在地は Notion のサブプロセッサー一覧で確認してください。',
+          '**データの所在：** LogseqやJoplin + Ollamaでは、AI処理はお使いの端末内でノートを扱います。有効にした同期サービスには引き続きコピーが送られます。',
           '**監査の記録：** 設定後に通信（Wireshark、Little Snitchなど）を観察し、ノート内容がクラウドサービスに送られていないことを確認します。更新確認やJoplinの位置情報など別の通信はあり得ます。',
           '**副処理者リスク：** Notion AI は Notion のサブプロセッサーページに掲載されたモデルプロバイダーに依存しており、それぞれが追加で確認すべき当事者となります。Logseq と Joplin + Ollama は、AI 層に副処理者がありません。',
         ],
@@ -3025,7 +3025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '提供元のクラウドを使わない同期',
         content: '**どちらも提供元がノートを読める状態で持たない同期が可能ですが、選択肢は異なります。** Logseqはグラフの種類で変わります。',
         items: [
-          '**Logseq OG（ファイル型）：** MarkdownフォルダーをGit、[Syncthing](https://syncthing.net)、iCloud Driveで同期します。Syncthingは端末同士を直接つなぎます。',
+          '**Logseq OG（ファイル型）：** MarkdownフォルダーをGit、[Syncthing](https://syncthing.net)、iCloud Driveで同期します。Syncthingは端末同士を直接つなぎます。Logseq OGには一定間隔でコミットするGit自動コミット設定も内蔵されています。リモートへのプッシュは自分で設定します。',
           '**Logseq Sync（DB型）：** Open Collectiveのbacker（月5ドル）とsponsor（月15ドル）向けの有料機能で、暗号化パスワードで保護します。ドキュメントによると自前ホストも可能です。',
           '**Joplinの同期先：** Joplin Cloud、Nextcloud、S3、WebDAV、Dropbox、OneDrive、ファイルシステムのフォルダー。',
           '**Joplin Cloudの料金（2026年12月19日確認）：** Basicは月2.99ユーロ（2GB）、Proは5.99ユーロ（30GB）、Pro 100GBは9.99ユーロ、Teamsは1ユーザー7.99ユーロ（2名以上）。年払いは割安です。',
@@ -3083,7 +3083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'notion-migration',
         title: 'Notion AI から Logseq または Joplin への移行',
         content:
-          '**Notionは標準のMarkdownエクスポートを備え、LogseqもJoplinも取り込めます。どこまで構造が残るかはページ次第なので、まず一部で試してください。** 移行は一度きりの書き出しと取り込みで、継続的な同期ではありません。',
+          '**Notionは標準のMarkdownエクスポートを備え、LogseqもJoplinも取り込めます。どこまで構造が残るかはページ次第なので、まず一部で試してください。** 移行は一度きりの書き出しと取り込みで、継続的な同期ではありません。Notion AIの利用をやめれば、その機能から新たなリクエストは発生しません。',
         numberedItems: [
           '**Notionから書き出す：** Settings → Workspace → General → 「Export all workspace content」→「Markdown & CSV」→ ZIPをダウンロード。ページごとの.mdファイルと、下位ページ用フォルダーが含まれます。',
           '**解凍してクリーンアップ：** Notion のエクスポートはファイル名に長いページ ID サフィックスを使用（例：`My Page 1f8b2a3c4d5e6f7g8h9i.md`）。新ツールでファイル名が重要なら、ID を削除する簡単なリネームスクリプトを実行します。',
@@ -3125,7 +3125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jarvisを初期のクラウドモデルのまま使う。** 非公開ノートを索引化する前に、チャットと埋め込みをOllamaに切り替えます。',
           '**logseq-copilotをDB型グラフに入れる。** 対応とは明記されていません。Logseq OGで使うか、MCPサーバーを使います。',
           '**Jarvisの埋め込み先を`/v1`にする。** Ollamaの埋め込みは`/api/embed`、チャットは`/v1/chat/completions`です。',
-          '**別のPCから`localhost`を指定する。** localhostは今使っている端末です。OllamaのあるPCのLANアドレスを、信頼できるネットワーク内だけで使います。',
+          '**別のPCから`localhost`を指定する。** localhostは今使っている端末です。OllamaのあるPCのLANアドレスを、信頼できるネットワーク内だけで使います。接続を許可するには、OllamaのPCで`OLLAMA_HOST=0.0.0.0:11434`を設定してOllamaを再起動します。注意：LAN内の全員がOllamaにアクセスできるようになります。',
           '**暗号化されていると思い込む。** Joplinのエンドツーエンド暗号化は自分で有効にします。',
           '**通信を一度も確認しない。** Little SnitchなどのファイアウォールやWiresharkで送信先が分かります。Joplinは初期状態でノートの位置情報を保存し、位置情報サービスに問い合わせるので、不要なら無効にします。',
         ],
@@ -3480,10 +3480,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       logseqAi: {
         id: 'logseq-ai',
-        title: '在Logseq中使用本地大模型',
-        content: '**Logseq接入本地AI有两条路：数据库版的MCP服务器，以及面向文件型图谱的插件。** 官方文档中未见内置AI聊天或语义搜索。数据库版仍处于测试阶段。',
+        title: '用Ollama设置Logseq AI插件（以及MCP）',
+        content: '**Logseq接入本地AI有两条路：数据库版的MCP服务器，以及面向文件型图谱的插件。** 官方文档中未见内置AI聊天或语义搜索。数据库版仍处于测试阶段。借助Logseq OG和下面的语义搜索插件，你的Markdown图谱可以充当本地知识库。',
         items: [
-          '**MCP服务器（数据库版）：** 在Settings > AI > MCP Server中启用，监听`http://127.0.0.1:12315/mcp`。文档以LM Studio为客户端示例，因此其中的本地模型可以操作你的图谱。',
+          '**MCP服务器（数据库版）：** 在Settings > AI > MCP Server中启用，监听`http://127.0.0.1:12315/mcp`。文档以LM Studio为客户端示例，因此其中的本地模型可以操作你的图谱。在那里创建授权令牌并启动服务器，然后以`Authorization: Bearer <token>`形式提供给客户端。',
           '**logseq-copilot（文件型）：** jarodise开发的聊天插件，自2025年1月10日起未更新，也未标注支持数据库图谱，请配合Logseq OG使用。',
           '**设置：** 从Marketplace安装“Logseq Copilot”，将API Endpoint设为`http://localhost:11434/v1`，API Key填任意非空内容，填写模型名（如`qwen3.5:4b`），点击Verify Connection。',
           '**用法：** 在块上执行`/copilot`或按Ctrl+Shift+H。自定义提示词有`/copilot1`到`/copilot3`三个。回答插入为子块。若块中只有一个`[[页面链接]]`，插件会发送该页面内容。',
@@ -3499,14 +3499,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       joplinAi: {
         id: 'joplin-ai',
-        title: 'Joplin的AI：内置功能与Jarvis插件',
+        title: '用Ollama的Joplin AI：内置功能与Jarvis插件',
         content: '**单条笔记先用Joplin自带的AI；需要基于大量笔记回答时再加Jarvis。** 内置功能为测试版，仅限桌面端，默认关闭。',
         items: [
           '**内置[AI聊天](https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_chat.md)：** Settings → AI → Enable AI features，选择兼容OpenAI的提供方，填`http://localhost:11434/v1`连接Ollama，再点Test AI configuration。私有网络地址无需密钥；`.local`名称按远程处理，远程提供方另有默认关闭的开关。',
           '**聊天面板：** macOS按Cmd+Shift+I，其他系统按Ctrl+Alt+I。只处理当前笔记或选中内容，需要Markdown编辑器，重启后不保留对话记录。',
           '**内置语义搜索：** 用约140MB的模型在本机运行。索引不同步，每5分钟约处理100条笔记，1万条约需8小时。Intel芯片Mac、移动端和命令行版不支持。',
           '**MCP服务器：** 默认关闭，所有工具在你允许之前都不可用。',
-          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**（作者Alon Bukai，2026年12月13日）：针对单条笔记或整个笔记库聊天（“Chat with your notes”）、相关笔记、研究、选区编辑和自动补全。带`jarvis-exclude`标签的笔记会被排除。',
+          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**（作者Alon Bukai，2026年12月13日）：针对单条笔记或整个笔记库聊天（“Chat with your notes”）、相关笔记、研究、选区编辑和自动补全。带`jarvis-exclude`标签的笔记会被排除。安装方法：打开Tools → Options → Plugins（macOS在Joplin设置中），搜索Jarvis并点击Install，然后重启Joplin。笔记对话位于Tools → Jarvis → Chat with your notes。',
           '**让Jarvis聊天走Ollama：** 将Chat: Model设为“(online) OpenAI or compatible: custom model”，填任意API密钥和模型ID，端点填`http://127.0.0.1:11434/v1/chat/completions`，选择对话模型，超时设为600。',
           '**让Jarvis嵌入走Ollama：** 将Notes: Semantic similarity model设为“(offline) Ollama”，ID填`nomic-embed-text`，端点填`http://127.0.0.1:11434/api/embed`。OLLAMA_MAX_LOADED_MODELS应大于1，让两个模型保持加载。',
         ],
@@ -3526,7 +3526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Notion AI 架构：** 笔记离开您的设备，由 Notion 使用的模型提供商处理（当前名单见 Notion 的子处理方页面），受 Notion 数据处理条款约束——但仍在您的基础设施之外。',
           '**Logseq OG + logseq-copilot架构：** Logseq作为本地应用运行，插件把提示词发给本地Ollama，除非你配置云端提供方，否则内容不会到达第三方。',
           '**Joplin + Jarvis 架构：** Joplin 作为本地应用运行，Jarvis 将提示词发送至您的本地 Ollama，嵌入生成本地运行，除非您在 Jarvis 中明确配置云端提供商，否则没有笔记内容到达第三方。',
-          '**数据驻留：** 使用 Logseq 或 Joplin + Ollama，笔记内容的每一字节都留在您的设备上。使用 Notion AI 时，笔记内容会发送至 Notion 的服务器和模型提供商；其运营地点请查阅 Notion 的子处理方名单。',
+          '**数据驻留：** 使用Logseq或Joplin + Ollama时，AI处理在您的设备上处理笔记内容；您开启的同步服务仍会收到副本。',
           '**审计记录：** 设置完成后观察网络流量（Wireshark、Little Snitch等），确认没有请求把笔记内容发给云服务。可能仍有其他流量，例如更新检查或Joplin的定位查询。',
           '**子处理方风险：** Notion AI 依赖 Notion 子处理方页面列出的模型提供商，每一家都是需要额外审查的第三方。Logseq 和 Joplin + Ollama 在 AI 层没有子处理方。',
         ],
@@ -3544,7 +3544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '不依赖厂商云的同步',
         content: '**两者都可以在厂商无法读取笔记的情况下同步，但选项不同。** Logseq取决于图谱类型。',
         items: [
-          '**Logseq OG（文件型）：** 用Git、[Syncthing](https://syncthing.net)或iCloud Drive同步Markdown文件夹。Syncthing让设备直接互联。',
+          '**Logseq OG（文件型）：** 用Git、[Syncthing](https://syncthing.net)或iCloud Drive同步Markdown文件夹。Syncthing让设备直接互联。Logseq OG还内置Git自动提交设置，会按设定间隔提交；推送到远程仓库需自行配置。',
           '**Logseq Sync（数据库型）：** 面向Open Collective的backer（每月5美元）和sponsor（每月15美元）的付费功能，用加密密码保护。文档称也可自建。',
           '**Joplin同步目标：** Joplin Cloud、Nextcloud、S3、WebDAV、Dropbox、OneDrive或本地文件夹。',
           '**Joplin Cloud价格（2026年12月19日核对）：** Basic每月2.99欧元（2GB），Pro 5.99欧元（30GB），Pro 100GB 9.99欧元，Teams每用户7.99欧元（至少两人）。年付更便宜。',
@@ -3601,7 +3601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'notion-migration',
         title: '从 Notion AI 迁移到 Logseq 或 Joplin',
         content:
-          '**Notion提供原生Markdown导出，Logseq和Joplin都能导入；能保留多少结构取决于页面内容，请先用样本测试。** 迁移是一次性的导出和导入，不是持续同步。',
+          '**Notion提供原生Markdown导出，Logseq和Joplin都能导入；能保留多少结构取决于页面内容，请先用样本测试。** 迁移是一次性的导出和导入，不是持续同步。一旦停止使用Notion AI，这些功能就不会再发出新的请求。',
         numberedItems: [
           '**从Notion导出：** Settings → Workspace → General → “Export all workspace content” → “Markdown & CSV” → 下载ZIP。每个页面一个.md文件，子页面放在文件夹中。',
           '**解压和清理：** Notion 的导出在文件名中使用长页面 ID 后缀（例如，`My Page 1f8b2a3c4d5e6f7g8h9i.md`）。如果文件名对您的新工具重要，运行快速重命名脚本删除 ID。',
@@ -3643,7 +3643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**让Jarvis保持默认云端模型。** 索引私密笔记前，把聊天和嵌入都改为Ollama。',
           '**在数据库图谱上装logseq-copilot。** 它未标注支持，请用于Logseq OG，或改用MCP服务器。',
           '**把Jarvis嵌入指向`/v1`。** Ollama的嵌入端点是`/api/embed`，聊天用`/v1/chat/completions`。',
-          '**让另一台电脑访问`localhost`。** localhost指当前这台机器。请使用运行Ollama那台电脑的局域网地址，且仅限可信网络。',
+          '**让另一台电脑访问`localhost`。** localhost指当前这台机器。请使用运行Ollama那台电脑的局域网地址，且仅限可信网络。要允许访问，请在运行Ollama的电脑上设置`OLLAMA_HOST=0.0.0.0:11434`并重启Ollama。注意：这会让局域网内所有人都能访问Ollama。',
           '**以为已经加密。** Joplin的端到端加密需要自己开启。',
           '**从不检查网络流量。** 防火墙或Wireshark能看出请求发往哪里。Joplin默认还会保存笔记位置并查询定位服务，不需要请关闭。',
         ],
@@ -4006,10 +4006,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       logseqAi: {
         id: 'logseq-ai',
-        title: 'خيارات Logseq مع نموذج محلي',
-        content: '**في Logseq طريقان للذكاء الاصطناعي المحلي: خادم MCP في إصدار قاعدة البيانات، وملحقات رسوم الملفات.** لم نجد دردشة أو بحثاً دلالياً مدمجَين في التوثيق. وإصدار قاعدة البيانات ما زال تجريبياً.',
+        title: 'إعداد ملحق الذكاء الاصطناعي في Logseq مع Ollama (وMCP)',
+        content: '**في Logseq طريقان للذكاء الاصطناعي المحلي: خادم MCP في إصدار قاعدة البيانات، وملحقات رسوم الملفات.** لم نجد دردشة أو بحثاً دلالياً مدمجَين في التوثيق. وإصدار قاعدة البيانات ما زال تجريبياً. مع Logseq OG وملحق البحث الدلالي أدناه يمكن أن يعمل رسم Markdown لديك قاعدةَ معرفة محلية.',
         items: [
-          '**خادم MCP (قاعدة البيانات):** فعّله من Settings > AI > MCP Server. يستمع على `http://127.0.0.1:12315/mcp`، ويذكر التوثيق LM Studio عميلاً، فيستطيع نموذج محلي هناك التعامل مع رسمك.',
+          '**خادم MCP (قاعدة البيانات):** فعّله من Settings > AI > MCP Server. يستمع على `http://127.0.0.1:12315/mcp`، ويذكر التوثيق LM Studio عميلاً، فيستطيع نموذج محلي هناك التعامل مع رسمك. أنشئ هناك رمز تفويض، وشغّل الخادم، ومرّر الرمز إلى العميل بالصيغة `Authorization: Bearer <token>`.',
           '**logseq-copilot (رسوم الملفات):** ملحق دردشة من jarodise لم يُحدَّث منذ 10 يناير 2025، ولا يُعلن دعمه لرسوم قاعدة البيانات؛ استخدمه مع Logseq OG.',
           '**الإعداد:** ثبّت "Logseq Copilot" من Marketplace، واضبط API Endpoint على `http://localhost:11434/v1`، وأدخل أي API Key غير فارغ واسم النموذج (مثل `qwen3.5:4b`) ثم Verify Connection.',
           '**الاستخدام:** شغّل `/copilot` على كتلة أو اضغط Ctrl+Shift+H. هناك ثلاثة أوامر مخصصة من `/copilot1` إلى `/copilot3`. يُدرج الرد ككتلة فرعية. وإذا كانت الكتلة `[[رابط صفحة]]` فقط أرسل الملحق محتوى تلك الصفحة.',
@@ -4025,14 +4025,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       joplinAi: {
         id: 'joplin-ai',
-        title: 'Joplin: الميزات المدمجة وملحق Jarvis',
+        title: 'ذكاء Joplin مع Ollama: المدمج وملحق Jarvis',
         content: '**ابدأ بميزات Joplin لملاحظة واحدة، وأضف Jarvis عندما تريد إجابات من ملاحظات كثيرة.** الميزات المدمجة تجريبية ولسطح المكتب فقط ومتوقفة افتراضياً.',
         items: [
           '**[الدردشة المدمجة](https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_chat.md):** من Settings → AI → Enable AI features، اختر مزوداً متوافقاً مع OpenAI وضع `http://localhost:11434/v1` لـOllama ثم Test AI configuration. عناوين الشبكة الخاصة لا تحتاج مفتاحاً، وأسماء `.local` تُعد بعيدة، وللمزودين البعيدين مفتاح منفصل متوقف افتراضياً.',
           '**لوحة الدردشة:** Cmd+Shift+I على macOS أو Ctrl+Alt+I على غيره. تعمل على الملاحظة المفتوحة أو التحديد فقط، وتحتاج محرر Markdown، ولا تحفظ السجل بعد إعادة التشغيل.',
           '**البحث الدلالي المدمج:** على جهازك بنموذج نحو 140 ميجابايت. لا يُزامَن الفهرس، ويعالج نحو 100 ملاحظة كل 5 دقائق، أي نحو 8 ساعات لعشرة آلاف. غير متاح على ماك Intel والهاتف وسطر الأوامر.',
           '**خادم MCP:** متوقف افتراضياً، وكل أدواته معطلة حتى تسمح بها.',
-          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0** من Alon Bukai (13 ديسمبر 2026): دردشة على ملاحظة أو المجموعة ("Chat with your notes")، وملاحظات مرتبطة، وبحث، وتحرير التحديد، والإكمال التلقائي. تُستثنى الملاحظات بوسم `jarvis-exclude`.',
+          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0** من Alon Bukai (13 ديسمبر 2026): دردشة على ملاحظة أو المجموعة ("Chat with your notes")، وملاحظات مرتبطة، وبحث، وتحرير التحديد، والإكمال التلقائي. تُستثنى الملاحظات بوسم `jarvis-exclude`. للتثبيت: من Tools → Options → Plugins (وعلى macOS من إعدادات Joplin) ابحث عن Jarvis واضغط Install ثم أعد تشغيل Joplin. تجد الدردشة مع الملاحظات في Tools → Jarvis → Chat with your notes.',
           '**دردشة Jarvis مع Ollama:** اضبط Chat: Model على "(online) OpenAI or compatible: custom model"، وأدخل أي مفتاح API ومعرّف النموذج، والنقطة `http://127.0.0.1:11434/v1/chat/completions`، واختره نموذج محادثة، والمهلة 600.',
           '**تضمينات Jarvis مع Ollama:** اضبط Notes: Semantic similarity model على "(offline) Ollama" بالمعرّف `nomic-embed-text` والنقطة `http://127.0.0.1:11434/api/embed`. أبقِ OLLAMA_MAX_LOADED_MODELS أكبر من 1 ليبقى النموذجان محمّلين.',
         ],
@@ -4052,7 +4052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**هندسة Notion AI:** تغادر الملاحظات جهازك لمعالجتها بواسطة موفري النماذج اللغوية الذين يستخدمهم Notion (القائمة الحالية في صفحة المعالجين الفرعيين لدى Notion)، بموجب شروط معالجة البيانات لدى Notion — لكنها لا تزال خارج بنيتك التحتية.',
           '**بنية Logseq OG مع logseq-copilot:** يعمل Logseq محلياً ويرسل الملحق الطلبات إلى Ollama المحلي، ولا يصل المحتوى إلى طرف ثالث ما لم تضبط مزوداً سحابياً.',
           '**هندسة Joplin + Jarvis:** يعمل Joplin كتطبيق محلي، يُرسل Jarvis الموجّهات إلى Ollama المحلي الخاص بك، يعمل توليد التضمينات محلياً، لا يصل أي محتوى ملاحظات إلى طرف ثالث ما لم تُهيّئ صراحةً موفراً سحابياً في Jarvis.',
-          '**إقامة البيانات:** مع Logseq أو Joplin + Ollama، يبقى كل بايت من محتوى الملاحظات على جهازك. مع Notion AI، يُرسل محتوى الملاحظات إلى خوادم Notion وموفري النماذج لديه؛ راجع قائمة المعالجين الفرعيين لدى Notion لمعرفة أماكن عملهم.',
+          '**إقامة البيانات:** مع Logseq أو Joplin + Ollama تعالج خطوة الذكاء الاصطناعي محتوى الملاحظات على جهازك، لكن خدمات المزامنة التي تفعّلها تظل تتلقى نسخاً.',
           '**سجل التدقيق:** بعد الإعداد راقب حركة الشبكة (Wireshark أو Little Snitch) وتأكد أن لا طلب يحمل محتوى الملاحظات إلى خدمة سحابية. قد تظهر حركة أخرى مثل التحديثات أو تحديد موقع Joplin.',
           '**مخاطر المعالجين الفرعيين:** يعتمد Notion AI على موفري النماذج المدرجين في صفحة المعالجين الفرعيين لدى Notion، وكل منهم طرف إضافي تجب مراجعته. لا يوجد لدى Logseq وJoplin + Ollama أي معالجين فرعيين لطبقة الذكاء الاصطناعي.',
         ],
@@ -4070,7 +4070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المزامنة دون سحابة المورد',
         content: '**يمكن للتطبيقين المزامنة دون أن يملك المورد ملاحظاتك بشكل مقروء، لكن الخيارات تختلف.** وفي Logseq تعتمد على نوع الرسم.',
         items: [
-          '**Logseq OG (ملفات):** زامن مجلد Markdown عبر Git أو [Syncthing](https://syncthing.net) أو iCloud Drive. يربط Syncthing أجهزتك مباشرة.',
+          '**Logseq OG (ملفات):** زامن مجلد Markdown عبر Git أو [Syncthing](https://syncthing.net) أو iCloud Drive. يربط Syncthing أجهزتك مباشرة. ولدى Logseq OG أيضاً إعداد مدمج للإيداع التلقائي في Git على فترات محددة، أما الدفع إلى مستودع بعيد فتضبطه بنفسك.',
           '**Logseq Sync (قاعدة البيانات):** ميزة مدفوعة لداعمي Open Collective، backer بخمسة دولارات وsponsor بخمسة عشر شهرياً، محمية بكلمة تشفير. ويقول التوثيق إن الاستضافة الذاتية ممكنة.',
           '**وجهات Joplin:** Joplin Cloud وNextcloud وS3 وWebDAV وDropbox وOneDrive أو مجلد محلي.',
           '**أسعار Joplin Cloud (تحققنا في 19 ديسمبر 2026):** Basic بسعر 2.99 يورو شهرياً (2 جيجابايت)، وPro بسعر 5.99 يورو (30 جيجابايت)، وPro 100 GB بسعر 9.99 يورو، وTeams بسعر 7.99 يورو للمستخدم بحد أدنى اثنين. الاشتراك السنوي أرخص.',
@@ -4107,11 +4107,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'gdpr',
         title: 'GDPR وإقامة البيانات في الاتحاد الأوروبي',
         content:
-          '**لمستخدمي الاتحاد الأوروبي قد يكون Logseq أو Joplin مع Ollama أسهل تقييماً وفق GDPR من Notion AI.** إذا عمل النموذج على جهاز المسؤول عن المعالجة فلا تضيف خطوة الذكاء معالِجاً ولا نقلاً دولياً. المزامنة والنماذج السحابية والملحقات المتصلة تحتاج مراجعة مستقلة.',
+          '**لمستخدمي الاتحاد الأوروبي قد يكون Logseq أو Joplin مع Ollama أسهل تقييماً وفق GDPR من Notion AI.** إذا عمل النموذج على جهاز المسؤول عن المعالجة فلا تضيف خطوة الذكاء معالِجاً ولا نقلاً دولياً. المزامنة والنماذج السحابية والملحقات المتصلة تحتاج مراجعة مستقلة. هذا ليس استشارة قانونية.',
         items: [
           '**المادة 28 (اتفاقيات المعالجين):** مع Notion AI، يعمل Notion كمعالج بموجب ملحق معالجة البيانات (DPA) لديه ويعتمد على معالجين فرعيين للذكاء الاصطناعي، لذا تجب مراجعة DPA وقائمة معالجيه الفرعيين. مع Logseq / Joplin + Ollama، لا يوجد معالج بيانات طرف ثالث — المسؤول فقط يُشغّل برنامجاً محلياً.',
           '**المادة 44 (النقل الدولي):** بحسب الموفرين الذين يستخدمهم Notion لكل طلب، قد يتضمن Notion AI عمليات نقل خارج الاتحاد الأوروبي تتطلب بنوداً تعاقدية قياسية وتقييماً للنقل — راجع DPA وقائمة المعالجين الفرعيين لدى Notion. المعالجة المحلية بـ Ollama تتجنب النقل في خطوة الذكاء الاصطناعي.',
-          '**BSI IT-Grundschutz (DACH):** تتعامل إرشادات أمن المعلومات الاتحادية الألمانية عموماً مع الخدمات السحابية كاستعانة بمصادر خارجية تتطلب تقييم مخاطر رسمي. المعالجة المحلية بالذكاء الاصطناعي تندرج تحت إجراءات تقنية المعلومات الداخلية الأبسط.',
+          '**BSI IT-Grundschutz (DACH):** تحقق من الوحدات التي تنطبق على استخدامك للسحابة وعلى أنظمتك المحلية.',
           '**الحق في المحو (المادة 17):** مع Notion AI، قد يبقى المحتوى المحذوف لدى موفري الذكاء الاصطناعي طوال مدة احتفاظ (يذكر Notion حتى 30 يوماً في الخطط غير Enterprise). مع Ollama المحلي، الحذف هو حذف على نظام ملفاتك الخاص، بما في ذلك أي نسخ احتياطية ونسخ مزامنة تتحكم بها.',
           '**قابلية التدقيق:** يمكنك فحص المكدس المحلي بنفسك. التقط حركة الشبكة مرة، وتأكد أن لا طلب يرسل محتوى الملاحظات إلى خدمة سحابية، ووثّق النتيجة. ومع الذكاء السحابي تعتمد على تقارير SOC 2 / ISO 27001 لدى المزود.',
           '**الاستضافة في الاتحاد الأوروبي (إذا احتاجت المزامنة خادماً):** يمكن تشغيل Joplin Server ذاتياً على بنية أوروبية (مثل Hetzner أو OVH أو IONOS). تحقق من مكان تخزين البيانات في أي خدمة مستضافة، ومنها Joplin Cloud وLogseq Sync، قبل الاعتماد عليها.',
@@ -4119,7 +4119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'للمؤسسات التي تحتاج قصة قابلة للدفاع عنها لميزات الذكاء الاصطناعي بموجب GDPR، مكدس نموذج اللغة المحلي في Logseq أو Joplin هو الجواب الأبسط. تتحول مناقشة DPA من "نستخدم Notion ومعالجيه الفرعيين للذكاء الاصطناعي مع هذه البنود" إلى "نستخدم برنامجاً محلياً يعمل على نقطة نهاية المسؤول، دون أي معالج بيانات مُشارك". يصبح عمل فريق الامتثال أبسط بكثير.',
+            text: 'يمكن للإعداد المحلي أن يختصر وصف تدفق البيانات، لكن المزامنة والخدمات السحابية تظل بحاجة إلى مراجعة.',
           },
         ],
       },
@@ -4127,7 +4127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'notion-migration',
         title: 'الانتقال من Notion AI إلى Logseq أو Joplin',
         content:
-          '**يوفر Notion تصديراً أصلياً بصيغة Markdown يستطيع Logseq وJoplin استيراده؛ ومقدار ما يبقى من البنية يتوقف على صفحاتك، فجرّب عيّنة أولاً.** الانتقال تصدير واستيراد لمرة واحدة لا مزامنة مستمرة.',
+          '**يوفر Notion تصديراً أصلياً بصيغة Markdown يستطيع Logseq وJoplin استيراده؛ ومقدار ما يبقى من البنية يتوقف على صفحاتك، فجرّب عيّنة أولاً.** الانتقال تصدير واستيراد لمرة واحدة لا مزامنة مستمرة. بمجرد توقفك عن استخدام Notion AI لن تصدر عن تلك الميزات طلبات جديدة.',
         numberedItems: [
           '**التصدير من Notion:** Settings → Workspace → General → "Export all workspace content" → "Markdown & CSV" → نزّل ملف ZIP، وفيه ملف .md لكل صفحة ومجلدات للصفحات الفرعية.',
           '**فك الضغط والتنظيف:** يستخدم تصدير Notion لاحقات معرّف صفحة طويلة في أسماء الملفات (مثلاً `My Page 1f8b2a3c4d5e6f7g8h9i.md`). شغّل نصاً برمجياً سريعاً لإعادة التسمية لإزالة المعرّفات إن كانت أسماء الملفات مهمة لأداتك الجديدة.',
@@ -4169,7 +4169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ترك Jarvis على النموذج السحابي الافتراضي.** حوّل الدردشة والتضمينات إلى Ollama قبل فهرسة الملاحظات الخاصة.',
           '**تثبيت logseq-copilot على رسم قاعدة بيانات.** دعمه غير معلن؛ استخدمه مع Logseq OG أو استخدم خادم MCP.',
           '**توجيه تضمينات Jarvis إلى `/v1`.** نقطة التضمين في Ollama هي `/api/embed`، والدردشة `/v1/chat/completions`.',
-          '**توجيه حاسوب ثانٍ إلى `localhost`.** localhost هو الجهاز الحالي. استخدم عنوان الشبكة المحلية للحاسوب المشغّل لـOllama، على شبكة موثوقة فقط.',
+          '**توجيه حاسوب ثانٍ إلى `localhost`.** localhost هو الجهاز الحالي. استخدم عنوان الشبكة المحلية للحاسوب المشغّل لـOllama، على شبكة موثوقة فقط. للسماح بذلك اضبط `OLLAMA_HOST=0.0.0.0:11434` على حاسوب Ollama وأعد تشغيله. تحذير: هذا يكشف Ollama لكل من على شبكتك المحلية.',
           '**افتراض أن التشفير مفعّل.** تشفير Joplin من الطرف إلى الطرف تفعّله أنت.',
           '**عدم فحص حركة الشبكة أبداً.** يُظهر جدار ناري أو Wireshark وجهة الطلبات. ويحفظ Joplin افتراضياً موقع الملاحظات ويستعلم من خدمة تحديد الموقع؛ عطّل ذلك إن شئت.',
         ],
@@ -4541,10 +4541,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       logseqAi: {
         id: 'logseq-ai',
-        title: 'Logseq에서 로컬 LLM 쓰기',
-        content: '**Logseq의 로컬 AI에는 데이터베이스 버전의 MCP 서버와 파일 그래프용 플러그인, 두 가지 경로가 있습니다.** 공식 문서에서 내장 AI 채팅이나 의미 검색은 찾지 못했습니다. 데이터베이스 버전은 아직 베타입니다.',
+        title: 'Ollama로 Logseq AI 플러그인 설정(MCP 포함)',
+        content: '**Logseq의 로컬 AI에는 데이터베이스 버전의 MCP 서버와 파일 그래프용 플러그인, 두 가지 경로가 있습니다.** 공식 문서에서 내장 AI 채팅이나 의미 검색은 찾지 못했습니다. 데이터베이스 버전은 아직 베타입니다. Logseq OG와 아래의 의미 검색 플러그인을 쓰면 Markdown 그래프를 로컬 지식 베이스로 활용할 수 있습니다.',
         items: [
-          '**MCP 서버(DB판):** Settings > AI > MCP Server에서 켭니다. `http://127.0.0.1:12315/mcp`에서 대기하며 문서는 클라이언트 예로 LM Studio를 듭니다. 그 안의 로컬 모델이 그래프를 다룰 수 있습니다.',
+          '**MCP 서버(DB판):** Settings > AI > MCP Server에서 켭니다. `http://127.0.0.1:12315/mcp`에서 대기하며 문서는 클라이언트 예로 LM Studio를 듭니다. 그 안의 로컬 모델이 그래프를 다룰 수 있습니다. 그곳에서 인증 토큰을 만들고 서버를 시작한 뒤 클라이언트에 `Authorization: Bearer <token>` 형식으로 전달합니다.',
           '**logseq-copilot(파일 그래프):** jarodise의 채팅 플러그인으로 2025년 1월 10일 이후 업데이트가 없고 DB 그래프 지원도 명시돼 있지 않으므로 Logseq OG에서 쓰십시오.',
           '**설정:** Marketplace에서 "Logseq Copilot"을 설치하고 API Endpoint를 `http://localhost:11434/v1`로 지정한 뒤 아무 API Key와 모델 이름(예: `qwen3.5:4b`)을 넣고 Verify Connection을 누릅니다.',
           '**사용:** 블록에서 `/copilot`을 실행하거나 Ctrl+Shift+H를 누릅니다. 사용자 프롬프트는 `/copilot1`부터 `/copilot3`까지 3개이며 답은 하위 블록으로 들어갑니다. 블록이 `[[페이지 링크]]`뿐이면 해당 페이지 내용을 보냅니다.',
@@ -4560,14 +4560,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       joplinAi: {
         id: 'joplin-ai',
-        title: 'Joplin의 AI: 내장 기능과 Jarvis 플러그인',
+        title: 'Ollama로 쓰는 Joplin AI: 내장 기능과 Jarvis 플러그인',
         content: '**노트 하나는 Joplin 내장 AI로 시작하고, 많은 노트를 근거로 답이 필요하면 Jarvis를 추가하십시오.** 내장 기능은 베타이며 데스크톱 전용이고 기본값은 꺼짐입니다.',
         items: [
           '**내장 [AI 채팅](https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_chat.md):** Settings → AI → Enable AI features에서 OpenAI 호환 공급자를 고르고 `http://localhost:11434/v1`을 지정한 뒤 Test AI configuration으로 확인합니다. 사설망 주소는 키가 필요 없고 `.local` 이름은 원격으로 간주되며 원격 공급자에는 별도 스위치(기본 꺼짐)가 있습니다.',
           '**채팅 패널:** macOS는 Cmd+Shift+I, 그 외는 Ctrl+Alt+I. 열린 노트나 선택 영역만 다루고 Markdown 편집기가 필요하며 재시작하면 기록이 남지 않습니다.',
           '**내장 의미 검색:** 약 140MB 모델로 기기에서 실행됩니다. 색인은 동기화되지 않고 5분에 약 100개를 처리하므로 1만 개는 약 8시간 걸립니다. Intel Mac, 모바일, 명령줄 앱에서는 쓸 수 없습니다.',
           '**MCP 서버:** 기본값은 꺼짐이며 허용하기 전까지 모든 도구가 비활성화됩니다.',
-          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**(Alon Bukai, 2026년 12월 13일): 노트 하나나 전체와 채팅("Chat with your notes"), 관련 노트, 자료 조사, 선택 영역 편집, 자동 완성. `jarvis-exclude` 태그 노트는 제외됩니다.',
+          '**[Jarvis](https://github.com/alondmnt/joplin-plugin-jarvis) 0.15.0**(Alon Bukai, 2026년 12월 13일): 노트 하나나 전체와 채팅("Chat with your notes"), 관련 노트, 자료 조사, 선택 영역 편집, 자동 완성. `jarvis-exclude` 태그 노트는 제외됩니다. 설치는 Tools → Options → Plugins(macOS는 Joplin 설정)에서 Jarvis를 검색해 Install을 누른 뒤 Joplin을 다시 시작합니다. 노트 채팅은 Tools → Jarvis → Chat with your notes에 있습니다.',
           '**Jarvis 채팅을 Ollama로:** Chat: Model을 "(online) OpenAI or compatible: custom model"로 하고 아무 API 키와 모델 ID를 입력, 엔드포인트는 `http://127.0.0.1:11434/v1/chat/completions`, 대화 모델로 지정하고 시간 제한은 600으로 둡니다.',
           '**Jarvis 임베딩을 Ollama로:** Notes: Semantic similarity model을 "(offline) Ollama"로 하고 ID `nomic-embed-text`, 엔드포인트 `http://127.0.0.1:11434/api/embed`를 지정합니다. 두 모델이 계속 올라가 있도록 OLLAMA_MAX_LOADED_MODELS는 1보다 크게 두십시오.',
         ],
@@ -4587,7 +4587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Notion AI 아키텍처:** 노트가 Notion이 사용하는 모델 공급자(현재 목록은 Notion의 하위 처리자 페이지에 있음)에 의해 처리되기 위해 귀하의 컴퓨터를 떠나며, Notion의 데이터 처리 조건을 따르지만 여전히 귀하의 인프라 밖에 있습니다.',
           '**Logseq OG + logseq-copilot 구조:** Logseq는 로컬 앱으로 실행되고 플러그인은 프롬프트를 로컬 Ollama로 보냅니다. 클라우드 공급자를 설정하지 않는 한 내용은 제3자에게 가지 않습니다.',
           '**Joplin + Jarvis 아키텍처:** Joplin은 로컬 앱으로 실행되고, Jarvis가 로컬 Ollama로 프롬프트를 전송하며, 임베딩 생성이 로컬에서 실행되고, Jarvis에서 클라우드 공급자를 명시적으로 설정하지 않는 한 어떤 노트 내용도 제3자에게 도달하지 않습니다.',
-          '**데이터 거주:** Logseq 또는 Joplin + Ollama를 사용하면 모든 노트 내용 바이트가 귀하의 컴퓨터에 남습니다. Notion AI를 사용하면 노트 내용이 Notion의 서버와 모델 공급자에 전송되며, 이들이 어디서 운영되는지는 Notion의 하위 처리자 목록에서 확인하십시오.',
+          '**데이터 위치:** Logseq 또는 Joplin + Ollama에서는 AI 처리가 내 기기에서 노트 내용을 다룹니다. 직접 켠 동기화 서비스에는 여전히 사본이 전송됩니다.',
           '**감사 기록:** 설정 뒤 네트워크 트래픽(Wireshark, Little Snitch 등)을 관찰해 노트 내용을 클라우드 서비스로 보내는 요청이 없는지 확인하십시오. 업데이트 확인이나 Joplin 위치 조회 같은 다른 트래픽은 있을 수 있습니다.',
           '**하위 처리자 위험:** Notion AI는 Notion의 하위 처리자 페이지에 나열된 모델 공급자에 의존하며, 각 공급자는 추가로 검토해야 할 당사자입니다. Logseq와 Joplin + Ollama는 AI 계층에 대한 하위 처리자가 없습니다.',
         ],
@@ -4605,7 +4605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '업체 클라우드 없이 동기화하기',
         content: '**두 앱 모두 업체가 노트를 읽을 수 없는 방식으로 동기화할 수 있지만 선택지는 다릅니다.** Logseq는 그래프 유형에 따라 달라집니다.',
         items: [
-          '**Logseq OG(파일 그래프):** Markdown 폴더를 Git, [Syncthing](https://syncthing.net), iCloud Drive로 동기화합니다. Syncthing은 기기를 직접 연결합니다.',
+          '**Logseq OG(파일 그래프):** Markdown 폴더를 Git, [Syncthing](https://syncthing.net), iCloud Drive로 동기화합니다. Syncthing은 기기를 직접 연결합니다. Logseq OG에는 정해진 간격으로 커밋하는 Git 자동 커밋 설정도 내장돼 있습니다. 원격 푸시는 직접 설정하십시오.',
           '**Logseq Sync(DB 그래프):** Open Collective backer(월 5달러)와 sponsor(월 15달러)용 유료 기능으로 암호화 비밀번호로 보호됩니다. 문서에 따르면 자체 호스팅도 가능합니다.',
           '**Joplin 동기화 대상:** Joplin Cloud, Nextcloud, S3, WebDAV, Dropbox, OneDrive 또는 파일 시스템 폴더.',
           '**Joplin Cloud 요금(2026년 12월 19일 확인):** Basic 월 2.99유로(2GB), Pro 5.99유로(30GB), Pro 100GB 9.99유로, Teams 사용자당 7.99유로(2명 이상). 연간 결제가 더 저렴합니다.',
@@ -4661,7 +4661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'notion-migration',
         title: 'Notion AI에서 Logseq 또는 Joplin으로 마이그레이션',
         content:
-          '**Notion은 Logseq와 Joplin이 가져올 수 있는 Markdown 내보내기를 제공하지만 구조가 얼마나 남는지는 페이지에 따라 다르므로 일부로 먼저 시험하십시오.** 옮기기는 일회성 내보내기와 가져오기이며 지속 동기화가 아닙니다.',
+          '**Notion은 Logseq와 Joplin이 가져올 수 있는 Markdown 내보내기를 제공하지만 구조가 얼마나 남는지는 페이지에 따라 다르므로 일부로 먼저 시험하십시오.** 옮기기는 일회성 내보내기와 가져오기이며 지속 동기화가 아닙니다. Notion AI 사용을 중단하면 해당 기능에서 새 요청이 발생하지 않습니다.',
         numberedItems: [
           '**Notion에서 내보내기:** Settings → Workspace → General → "Export all workspace content" → "Markdown & CSV" → ZIP 다운로드. 페이지마다 .md 파일 하나와 하위 페이지 폴더가 들어 있습니다.',
           '**압축 해제 및 정리:** Notion 내보내기는 파일 이름에 긴 페이지 ID 접미사를 사용합니다(예: `My Page 1f8b2a3c4d5e6f7g8h9i.md`). 파일 이름이 새 도구에서 중요하다면 빠른 이름 바꾸기 스크립트를 실행하여 ID를 제거하십시오.',
@@ -4703,7 +4703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jarvis를 기본 클라우드 모델로 두기.** 비공개 노트를 색인하기 전에 채팅과 임베딩을 Ollama로 바꾸십시오.',
           '**DB 그래프에 logseq-copilot 설치하기.** 지원이 명시돼 있지 않습니다. Logseq OG에서 쓰거나 MCP 서버를 쓰십시오.',
           '**Jarvis 임베딩을 `/v1`로 지정하기.** Ollama 임베딩 엔드포인트는 `/api/embed`이고 채팅은 `/v1/chat/completions`입니다.',
-          '**다른 PC에서 `localhost` 지정하기.** localhost는 지금 쓰는 기기입니다. Ollama가 도는 PC의 로컬 네트워크 주소를 신뢰하는 망에서만 쓰십시오.',
+          '**다른 PC에서 `localhost` 지정하기.** localhost는 지금 쓰는 기기입니다. Ollama가 도는 PC의 로컬 네트워크 주소를 신뢰하는 망에서만 쓰십시오. 허용하려면 Ollama PC에서 `OLLAMA_HOST=0.0.0.0:11434`를 설정하고 Ollama를 다시 시작하십시오. 경고: 로컬 네트워크의 모든 사용자에게 Ollama가 노출됩니다.',
           '**암호화가 돼 있다고 가정하기.** Joplin의 종단간 암호화는 직접 켜야 합니다.',
           '**네트워크 트래픽을 한 번도 확인하지 않기.** 방화벽이나 Wireshark로 요청 목적지를 볼 수 있습니다. Joplin은 기본으로 노트 위치를 저장하고 위치 서비스에 조회하므로 원치 않으면 끄십시오.',
         ],
