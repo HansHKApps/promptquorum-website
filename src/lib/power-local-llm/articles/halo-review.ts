@@ -3,9 +3,10 @@
 // Companion to: openmausbot-review, kruvo-review, agent-zero-review, goose-review
 // Sources read 2026-11-17, no hands-on testing: hello-halo.cc (home, install, model setup, security/privacy/data flow, contact, changelog) and
 // github.com/openkursar/hello-halo (README, LICENSE, SECURITY.md, Releases API). The request came from the site owner, not from the maker.
-// Last upstream update 2026-11-15 (last commit; latest release v3.0.5 on 2026-11-01) => no stale warning.
-// HQ country not clear from any primary source (no privacy policy or imprint exists) => no flag on the tile.
-// Security page describes the public 3.0.4 build; not re-checked against 3.0.5.
+// Refreshed 2026-12-19 from primary sources (release v3.2.1 notes, README, docs, source at tag v3.2.1); no hands-on testing.
+// Last upstream update 2026-12-16 (last commit; latest release v3.2.1 on 2026-12-13) => no stale warning.
+// No privacy policy or imprint exists; the tile's HQ flag is an owner decision (see apps/halo.ts).
+// Security page describes the public 3.0.4 build; only the always-on trust mode was re-checked (3.2.1 source).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -21,16 +22,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-17',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/halo-review-hero-en.webp',
     title: 'Halo Review: Open-Source Desktop AI Workstation with Digital Humans',
-    seoTitle: 'Halo Review: Open-Source AI Workstation and Agents',
+    seoTitle: 'Halo AI Review: Open-Source Desktop AI Workstation',
     intro:
       'Halo is a free, open-source desktop app for working with AI: chat, coding agents, an AI-driven browser, Word, Excel, PowerPoint and PDF files, and a knowledge base. Version 3.0 adds "Digital Humans", AI members that stay on duty and can work in teams across computers. This review uses the official website, its documentation, the GitHub repository and the releases page. PromptQuorum did not install or test Halo hands-on.',
     metaDescription:
-      'Halo review: free MIT-licensed desktop AI workstation with chat, coding agents, an AI browser and Digital Humans. Install, models, privacy and limits.',
+      'Halo AI review: free open-source desktop app (MIT) with chat, coding agents, an AI browser and Digital Humans. Install, models, privacy and limits.',
     twitterDescription:
       'Halo is a free open-source desktop AI workstation with chat, coding agents, an AI browser and Digital Humans. Privacy trade-offs and limits explained.',
     audience:
@@ -48,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'open-source AI workstation',
     ],
     leadAnswerBlock:
-      '**Halo is a free, MIT-licensed desktop AI workstation for macOS, Windows and Linux that combines chat, coding agents, an AI-driven browser and Office document tools, and it ships no model of its own.** Your conversations stay on your computer, but the models you connect receive the context, and the maker\'s security page lists other data flows worth reading first.',
+      '**Halo is a free, MIT-licensed desktop AI workstation for macOS, Windows and Linux with chat, coding agents, an AI browser and Office tools, but no model of its own.** Files stay local; connected models receive the context. Read the security page first.',
     quickAnswerTop: {
       en: {
         question: 'What is Halo and who is it for?',
@@ -61,7 +62,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Agent engines: Claude Code, Codex, DeepSeek dsh or the project\'s own Halo SDK.',
           'Trade-offs: an always-on trust mode and plain-text keys in the public build, per the maker\'s security page.',
         ],
-        updatedDate: '2026-11-17',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -90,7 +91,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Think of a desktop workbench where the AI can use a real browser and terminal while you watch; the app is yours and open, but the models behind it are the ones you connect.' },
         ],
         items: [
-          'Maintenance: version 3.0.5 was released on 1 November 2026 and the default branch had a commit on 15 November 2026, so no stale-project warning applies.',
+          'Maintenance: version 3.2.1 was released on 13 December 2026 and the default branch had a commit on 16 December 2026, so no stale-project warning applies.',
+          'New in 3.2, per the maker\'s release notes: the project\'s own Halo SDK is now the default engine, models can be grouped so another one takes over on rate limits, and images can be generated through a ChatGPT subscription.',
           'Maker: the site credits an initiator, @openkursar-flynn on GitHub, and names no company, address or country; no privacy policy or imprint was found.',
           'Digital Humans: scheduled or event-driven AI agents, installable from a store and groupable into teams across computers; this 3.0 headline feature is untested here.',
           'Remote access: control Halo from a phone, a browser, or Feishu, WeChat and WeCom bots.',
@@ -130,8 +132,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribute': 'Price', 'Halo': 'Free' },
           { 'Attribute': 'License', 'Halo': 'MIT' },
           { 'Attribute': 'Own model included', 'Halo': 'No, you connect one' },
-          { 'Attribute': 'Agent engines', 'Halo': 'Claude Code, Codex, Halo SDK, DeepSeek dsh' },
-          { 'Attribute': 'Local models', 'Halo': 'Not in the docs; untested' },
+          { 'Attribute': 'Agent engines', 'Halo': 'Halo SDK (default), Claude Code, Codex, DeepSeek dsh' },
+          { 'Attribute': 'Local models', 'Halo': 'In the SDK guide; untested' },
           { 'Attribute': 'Remote access', 'Halo': 'Phone, browser, Feishu, WeChat, WeCom' },
           { 'Attribute': 'Interface languages', 'Halo': '7' },
         ],
@@ -160,6 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Digital Humans: scheduled or event-driven agents, installable from a store, created from one sentence, or grouped into teams that can include colleagues\' Digital Humans on other computers without a central server.',
           'Browser Actions: reusable scripts for platform operations, where the AI decides what to do and the script carries it out.',
           'MCP servers and Skills from the Claude Code ecosystem, 7 interface languages, and light and dark themes.',
+          'Since 3.2: model groups with an in-order or spread-across-accounts strategy, separate models for subagents, and one library for Skills, MCP servers and command-line tools.',
         ],
       },
       models: {
@@ -167,14 +170,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Models and Local AI',
         content: [
           '**Halo ships no model: it uses Claude Code, Codex, its own Halo SDK engine or any Anthropic- or OpenAI-compatible API, and it can sign in to several ChatGPT, Claude and GitHub Copilot accounts.**',
-          'The model setup page names OpenAI, Claude, DeepSeek and OpenRouter as examples and mentions free quota from Kiro and Tencent CodeBuddy that depends on what those services currently provide. It does not mention Ollama or LM Studio. The README says the Halo SDK is tuned for open-weight models and that any OpenAI-compatible API works, so a local server may be possible, but PromptQuorum did not test it. With the usual cloud accounts, your conversation context leaves the computer.',
+          'The model setup page names OpenAI, Claude, DeepSeek and OpenRouter as examples and mentions free quota from Kiro and Tencent CodeBuddy that depends on what those services currently provide. It does not mention Ollama or LM Studio. The README says the Halo SDK is tuned for open-weight models and that any OpenAI-compatible API works, so a local server may be possible, but PromptQuorum did not test it. With the usual cloud accounts, your conversation context leaves the computer. The Halo SDK developer guide in the repository does name Ollama and vLLM among OpenAI-compatible providers, which we have not tried.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacy and Permissions',
         content: [
-          '**Halo has no cloud service of its own and keeps conversations, files, memory and keys on your computer, but the maker\'s security page lists things that leave it and settings that deserve care.** The page describes the public 3.0.4 build; PromptQuorum did not compare it with 3.0.5.',
+          '**Halo has no cloud service of its own and keeps conversations, files, memory and keys on your computer, but the maker\'s security page lists things that leave it and settings that deserve care.** The page describes the public 3.0.4 build; PromptQuorum did not compare it with 3.2.1.',
         ],
         items: [
           'Sent to model providers: the conversation context, including messages, attachment contents and tool results.',
@@ -184,6 +187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Remote Access: Halo listens on all network interfaces on port 3456, anyone with the password has full control, local network traffic is unencrypted HTTP, and internet access goes through a Cloudflare tunnel and Halo\'s address service.',
           'Other traffic: update checks against GitHub, store-source checks every 6 hours, web search through Bing or Baidu, and IM platforms when a bot is connected.',
           'Personal WeChat bots: per the maker\'s security page for the 3.0.4 public build, they have no permission control, so anyone who messages one gets owner access.',
+          'Version 3.2.1: in the source code, the Trust Mode switch under Settings is still fixed to on. We did not run the app, and the other points above were not re-checked against 3.2.1.',
         ],
       },
       vsAlternatives: {
@@ -225,7 +229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Not a fit: anyone who wants approval prompts before every command; trust mode cannot be switched off in the 3.0.4 public build.',
           'Not a fit: people who need fully offline use; the documented model routes are cloud accounts and APIs.',
           'Unverified: where the maker is based. The site names no company, address or country, and no privacy policy or imprint was found.',
-          'Unverified: whether 3.0.5 changes the privacy and permission behavior that the security page describes for 3.0.4.',
+          'Unverified: whether 3.2.1 changes the privacy and permission behavior that the security page describes for 3.0.4.',
           'Unverified: the claims that Halo was largely built by itself, has more than 500,000 lines of code and runs stably in enterprise financial environments.',
           'Unverified: Digital Human teams across computers, the Android client and the IM bots; none was run, and no agent accuracy or speed figures were measured.',
         ],
@@ -235,10 +239,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'FAQ',
         faqs: [
           { q: 'Is Halo free?', a: 'Yes. The app is MIT-licensed and free; you pay your own model provider or use an account such as ChatGPT or Claude. The setup docs also mention free quota from Kiro and Tencent that depends on those services.' },
-          { q: 'Can Halo run local models with Ollama?', a: 'The documentation does not mention Ollama or LM Studio. The README says any Anthropic- or OpenAI-compatible API works, which may include a local server, but PromptQuorum did not test it.' },
+          { q: 'Can Halo run local models with Ollama?', a: 'The model setup page does not mention Ollama or LM Studio. The Halo SDK developer guide in the repository lists Ollama and vLLM among OpenAI-compatible providers, and the README says any compatible API works, but PromptQuorum did not test a local server.' },
           { q: 'What are Digital Humans?', a: 'AI members that run on a schedule or on events, can be installed from a store or created from one sentence, and can be grouped into teams. The Digital Human Protocol on GitHub lets people publish their own.' },
           { q: 'Does Halo work on a phone?', a: 'The Android .apk and an iOS build from source are remote clients for the Halo running on your computer, not standalone apps. You can also reach it through a browser or Feishu, WeChat and WeCom bots.' },
           { q: 'How does Halo update?', a: 'It downloads updates in the background and asks for a restart; required updates cannot be postponed, and a manual check is under Settings, About.' },
+          { q: 'How is Halo different from Claude Code Desktop?', a: 'Claude Code Desktop is Anthropic\'s own app; its quickstart asks for a paid Claude subscription, with other routes described separately. Halo is a third-party MIT app that can run Claude Code as one of several engines and accepts other Anthropic- or OpenAI-compatible APIs. We did not compare the two hands-on.' },
         ],
       },
       verdict: {
@@ -260,7 +265,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Contact page](https://hello-halo.cc/docs/en/contact.html) — maker contact channels; no company, address or country.',
           '[Changelog](https://hello-halo.cc/docs/en/guide/changelog.html) — release notes for 3.0.4.',
           '[GitHub repository and README](https://github.com/openkursar/hello-halo) — features, engines, install table and MIT license.',
-          '[Releases](https://github.com/openkursar/hello-halo/releases) — version 3.0.5, 1 November 2026, and installer files.',
+          '[Releases](https://github.com/openkursar/hello-halo/releases) — version 3.2.1, 13 December 2026, release notes and installer files.',
+          '[Halo SDK developer guide](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — provider support, including Ollama and vLLM.',
+          '[Claude Code Desktop quickstart](https://code.claude.com/docs/en/desktop-quickstart) — Anthropic\'s own desktop app and its subscription requirement.',
         ],
       },
       relatedReading: {
@@ -280,8 +287,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-17',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/halo-review-hero-de.webp',
     title: 'Halo-Rezension: quelloffene Desktop-KI-Arbeitsstation mit Digital Humans',
@@ -307,7 +314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'quelloffene KI-Arbeitsstation',
     ],
     leadAnswerBlock:
-      '**Halo ist eine kostenlose, MIT-lizenzierte Desktop-KI-Arbeitsstation für macOS, Windows und Linux, die Chat, Coding-Agenten, einen KI-gesteuerten Browser und Office-Dokumentwerkzeuge verbindet und kein eigenes Modell mitbringt.** Ihre Gespräche bleiben auf Ihrem Computer, doch die angebundenen Modelle erhalten den Kontext, und die Sicherheitsseite des Herstellers nennt weitere Datenflüsse, die Sie vorher lesen sollten.',
+      '**Halo ist eine kostenlose Desktop-KI-Arbeitsstation (MIT) für macOS, Windows und Linux mit Chat, Coding-Agenten, KI-Browser und Office-Werkzeugen, ohne eigenes Modell.** Dateien bleiben lokal; angebundene Modelle erhalten den Kontext. Lesen Sie zuerst die Sicherheitsseite.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Halo, und für wen ist es gedacht?',
@@ -320,7 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Agenten-Engines: Claude Code, Codex, DeepSeek dsh oder das projekteigene Halo SDK.',
           'Kompromisse: laut Sicherheitsseite des Herstellers ein dauerhaft aktiver Vertrauensmodus und Schlüssel im Klartext im öffentlichen Build.',
         ],
-        updatedDate: '2026-11-17',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -349,7 +356,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Stellen Sie sich eine Desktop-Arbeitsumgebung vor, in der die KI einen echten Browser und ein Terminal nutzt, während Sie zusehen; die App gehört Ihnen und ist offen, die Modelle dahinter sind jedoch die, die Sie anbinden.' },
         ],
         items: [
-          'Pflege: Version 3.0.5 erschien am 1. November 2026, und der Standard-Branch erhielt am 15. November 2026 einen Commit; eine Warnung vor einem veralteten Projekt entfällt.',
+          'Pflege: Version 3.2.1 erschien am 13. Dezember 2026, und der Standard-Branch erhielt am 16. Dezember 2026 einen Commit; eine Warnung vor einem veralteten Projekt entfällt.',
+          'Neu in 3.2 laut den Versionshinweisen des Herstellers: Das eigene Halo SDK ist jetzt die Standard-Engine, Modelle lassen sich gruppieren, sodass bei Ratenbegrenzungen ein anderes übernimmt, und Bilder können über ein ChatGPT-Abo erzeugt werden.',
           'Hersteller: Die Website nennt einen Initiator, @openkursar-flynn auf GitHub, aber kein Unternehmen, keine Adresse und kein Land; weder Datenschutzerklärung noch Impressum wurden gefunden.',
           'Digital Humans: zeitgesteuerte oder ereignisgesteuerte KI-Agenten, aus einem Store installierbar und zu rechnerübergreifenden Teams gruppierbar; dieses Hauptmerkmal von 3.0 wurde hier nicht getestet.',
           'Fernzugriff: Halo lässt sich per Smartphone, Browser oder über Feishu-, WeChat- und WeCom-Bots steuern.',
@@ -389,8 +397,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Merkmal': 'Preis', 'Halo': 'Kostenlos' },
           { 'Merkmal': 'Lizenz', 'Halo': 'MIT' },
           { 'Merkmal': 'Eigenes Modell enthalten', 'Halo': 'Nein, Sie binden eines an' },
-          { 'Merkmal': 'Agenten-Engines', 'Halo': 'Claude Code, Codex, Halo SDK, DeepSeek dsh' },
-          { 'Merkmal': 'Lokale Modelle', 'Halo': 'Nicht in der Doku; ungetestet' },
+          { 'Merkmal': 'Agenten-Engines', 'Halo': 'Halo SDK (Standard), Claude Code, Codex, DeepSeek dsh' },
+          { 'Merkmal': 'Lokale Modelle', 'Halo': 'Im SDK-Leitfaden; ungetestet' },
           { 'Merkmal': 'Fernzugriff', 'Halo': 'Smartphone, Browser, Feishu, WeChat, WeCom' },
           { 'Merkmal': 'Oberflächensprachen', 'Halo': '7' },
         ],
@@ -419,6 +427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Digital Humans: zeit- oder ereignisgesteuerte Agenten, aus einem Store installierbar, aus einem Satz erstellbar oder zu Teams gruppierbar, die Digital Humans von Kollegen auf anderen Computern ohne zentralen Server einschließen können.',
           'Browser Actions: wiederverwendbare Skripte für Plattformvorgänge, bei denen die KI entscheidet, was zu tun ist, und das Skript es ausführt.',
           'MCP-Server und Skills aus dem Claude-Code-Ökosystem, 7 Oberflächensprachen sowie helle und dunkle Designs.',
+          'Seit 3.2: Modellgruppen mit fester Reihenfolge oder Verteilung auf mehrere Konten, eigene Modelle für Unteragenten und eine gemeinsame Bibliothek für Skills, MCP-Server und Kommandozeilenwerkzeuge.',
         ],
       },
       models: {
@@ -426,14 +435,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modelle und lokale KI',
         content: [
           '**Halo bringt kein Modell mit: Es nutzt Claude Code, Codex, die eigene Halo-SDK-Engine oder jede Anthropic- bzw. OpenAI-kompatible API und kann sich bei mehreren ChatGPT-, Claude- und GitHub-Copilot-Konten anmelden.**',
-          'Die Seite zur Modelleinrichtung nennt OpenAI, Claude, DeepSeek und OpenRouter als Beispiele und erwähnt Gratiskontingente von Kiro und Tencent CodeBuddy, die davon abhängen, was diese Dienste aktuell bieten. Ollama und LM Studio werden nicht erwähnt. Die README sagt, das Halo SDK sei auf Open-Weight-Modelle abgestimmt und jede OpenAI-kompatible API funktioniere; ein lokaler Server könnte daher möglich sein, doch PromptQuorum hat das nicht getestet. Bei den üblichen Cloud-Konten verlässt der Gesprächskontext den Computer.',
+          'Die Seite zur Modelleinrichtung nennt OpenAI, Claude, DeepSeek und OpenRouter als Beispiele und erwähnt Gratiskontingente von Kiro und Tencent CodeBuddy, die davon abhängen, was diese Dienste aktuell bieten. Ollama und LM Studio werden nicht erwähnt. Die README sagt, das Halo SDK sei auf Open-Weight-Modelle abgestimmt und jede OpenAI-kompatible API funktioniere; ein lokaler Server könnte daher möglich sein, doch PromptQuorum hat das nicht getestet. Bei den üblichen Cloud-Konten verlässt der Gesprächskontext den Computer. Der Entwicklerleitfaden zum Halo SDK im Repository nennt allerdings Ollama und vLLM als OpenAI-kompatible Anbieter; ausprobiert haben wir das nicht.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Datenschutz und Berechtigungen',
         content: [
-          '**Halo hat keinen eigenen Cloud-Dienst und hält Gespräche, Dateien, Gedächtnis und Schlüssel auf Ihrem Computer, doch die Sicherheitsseite des Herstellers nennt Daten, die ihn verlassen, und Einstellungen, die Vorsicht verdienen.** Die Seite beschreibt den öffentlichen Build 3.0.4; PromptQuorum hat ihn nicht mit 3.0.5 verglichen.',
+          '**Halo hat keinen eigenen Cloud-Dienst und hält Gespräche, Dateien, Gedächtnis und Schlüssel auf Ihrem Computer, doch die Sicherheitsseite des Herstellers nennt Daten, die ihn verlassen, und Einstellungen, die Vorsicht verdienen.** Die Seite beschreibt den öffentlichen Build 3.0.4; PromptQuorum hat ihn nicht mit 3.2.1 verglichen.',
         ],
         items: [
           'An Modellanbieter gesendet: der Gesprächskontext, einschließlich Nachrichten, Anhangsinhalten und Werkzeugergebnissen.',
@@ -443,6 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Remote Access: Halo lauscht auf allen Netzwerkschnittstellen an Port 3456, jeder mit dem Passwort hat volle Kontrolle, der Verkehr im lokalen Netz ist unverschlüsseltes HTTP, und der Internetzugang läuft über einen Cloudflare-Tunnel und den Adressdienst von Halo.',
           'Weiterer Datenverkehr: Update-Prüfungen bei GitHub, Prüfung der Store-Quellen alle 6 Stunden, Websuche über Bing oder Baidu und IM-Plattformen, sobald ein Bot verbunden ist.',
           'Persönliche WeChat-Bots: Laut der Sicherheitsseite des Herstellers für den öffentlichen Build 3.0.4 haben sie keine Berechtigungskontrolle, sodass jeder, der ihnen schreibt, Besitzerzugriff erhält.',
+          'Version 3.2.1: Im Quellcode ist der Schalter für den Vertrauensmodus in den Einstellungen weiterhin fest aktiviert. Wir haben die App nicht ausgeführt; die übrigen Punkte oben wurden nicht gegen 3.2.1 geprüft.',
         ],
       },
       vsAlternatives: {
@@ -484,7 +494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nicht geeignet: wer vor jedem Befehl eine Rückfrage will; der Vertrauensmodus lässt sich im öffentlichen Build 3.0.4 nicht abschalten.',
           'Nicht geeignet: wer vollständig offline arbeiten muss; die dokumentierten Modellwege sind Cloud-Konten und APIs.',
           'Ungeprüft: wo der Hersteller sitzt. Die Website nennt weder Unternehmen noch Adresse noch Land, und es wurde weder Datenschutzerklärung noch Impressum gefunden.',
-          'Ungeprüft: ob 3.0.5 das Datenschutz- und Berechtigungsverhalten ändert, das die Sicherheitsseite für 3.0.4 beschreibt.',
+          'Ungeprüft: ob 3.2.1 das Datenschutz- und Berechtigungsverhalten ändert, das die Sicherheitsseite für 3.0.4 beschreibt.',
           'Ungeprüft: die Angaben, Halo sei überwiegend mit sich selbst gebaut worden, habe mehr als 500.000 Codezeilen und laufe stabil in Finanzumgebungen von Unternehmen.',
           'Ungeprüft: Digital-Human-Teams über mehrere Computer, der Android-Client und die IM-Bots; nichts davon wurde ausgeführt, und es wurden keine Genauigkeits- oder Geschwindigkeitswerte der Agenten gemessen.',
         ],
@@ -494,10 +504,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'FAQ',
         faqs: [
           { q: 'Ist Halo kostenlos?', a: 'Ja. Die App steht unter MIT-Lizenz und ist kostenlos; Sie bezahlen Ihren eigenen Modellanbieter oder nutzen ein Konto wie ChatGPT oder Claude. Die Einrichtungsdoku erwähnt zudem Gratiskontingente von Kiro und Tencent, die von diesen Diensten abhängen.' },
-          { q: 'Kann Halo lokale Modelle über Ollama nutzen?', a: 'Die Dokumentation erwähnt weder Ollama noch LM Studio. Die README sagt, jede Anthropic- oder OpenAI-kompatible API funktioniere, was einen lokalen Server einschließen könnte; PromptQuorum hat das nicht getestet.' },
+          { q: 'Kann Halo lokale Modelle über Ollama nutzen?', a: 'Die Seite zur Modelleinrichtung erwähnt weder Ollama noch LM Studio. Der Entwicklerleitfaden zum Halo SDK im Repository führt Ollama und vLLM als OpenAI-kompatible Anbieter auf, und laut README funktioniert jede kompatible API; PromptQuorum hat keinen lokalen Server getestet.' },
           { q: 'Was sind Digital Humans?', a: 'KI-Mitglieder, die nach Zeitplan oder bei Ereignissen laufen, aus einem Store installiert oder aus einem Satz erstellt und zu Teams gruppiert werden können. Über das Digital Human Protocol auf GitHub lassen sich eigene veröffentlichen.' },
           { q: 'Funktioniert Halo auf dem Smartphone?', a: 'Das Android-.apk und ein iOS-Build aus dem Quellcode sind Fernsteuerungen für das auf Ihrem Computer laufende Halo, keine eigenständigen Apps. Erreichbar ist es auch per Browser oder über Feishu-, WeChat- und WeCom-Bots.' },
           { q: 'Wie aktualisiert sich Halo?', a: 'Es lädt Updates im Hintergrund und bittet um einen Neustart; erforderliche Updates lassen sich nicht aufschieben, und eine manuelle Prüfung gibt es unter Einstellungen, Info.' },
+          { q: 'Worin unterscheidet sich Halo von Claude Code Desktop?', a: 'Claude Code Desktop ist die eigene App von Anthropic; die Schnellstart-Anleitung setzt ein kostenpflichtiges Claude-Abo voraus, andere Wege sind separat beschrieben. Halo ist eine MIT-lizenzierte App eines anderen Projekts, die Claude Code als eine von mehreren Engines nutzen kann und auch andere Anthropic- oder OpenAI-kompatible APIs akzeptiert. Praktisch verglichen haben wir beide nicht.' },
         ],
       },
       verdict: {
@@ -519,7 +530,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Kontaktseite](https://hello-halo.cc/docs/en/contact.html) — Kontaktwege des Herstellers; kein Unternehmen, keine Adresse, kein Land.',
           '[Changelog](https://hello-halo.cc/docs/en/guide/changelog.html) — Versionshinweise zu 3.0.4.',
           '[GitHub-Repository und README](https://github.com/openkursar/hello-halo) — Funktionen, Engines, Installationstabelle und MIT-Lizenz.',
-          '[Releases](https://github.com/openkursar/hello-halo/releases) — Version 3.0.5, 1. November 2026, und Installationsdateien.',
+          '[Releases](https://github.com/openkursar/hello-halo/releases) — Version 3.2.1, 13. Dezember 2026, Versionshinweise und Installationsdateien.',
+          '[Entwicklerleitfaden zum Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — unterstützte Anbieter, darunter Ollama und vLLM.',
+          '[Schnellstart zu Claude Code Desktop](https://code.claude.com/docs/de/desktop-quickstart) — die Desktop-App von Anthropic und ihre Abo-Voraussetzung.',
         ],
       },
       relatedReading: {
@@ -539,8 +552,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-17',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/halo-review-hero-es.webp',
     title: 'Reseña de Halo: estación de trabajo de IA de escritorio de código abierto con Digital Humans',
@@ -566,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'estación de trabajo de IA de código abierto',
     ],
     leadAnswerBlock:
-      '**Halo es una estación de trabajo de IA de escritorio gratuita y con licencia MIT para macOS, Windows y Linux que combina chat, agentes de programación, un navegador controlado por IA y herramientas de documentos Office, y no incluye ningún modelo propio.** Tus conversaciones se quedan en tu equipo, pero los modelos que conectes reciben el contexto, y la página de seguridad del fabricante enumera otros flujos de datos que conviene leer antes.',
+      '**Halo es una estación de IA de escritorio gratuita (MIT) para macOS, Windows y Linux con chat, agentes de código, navegador con IA y Office, sin modelo propio.** Los archivos quedan en tu equipo; los modelos conectados reciben el contexto. Lee antes la página de seguridad.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Halo y para quién es?',
@@ -579,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Motores de agente: Claude Code, Codex, DeepSeek dsh o el propio Halo SDK del proyecto.',
           'Compromisos: un modo de confianza siempre activo y claves en texto plano en la versión pública, según la página de seguridad del fabricante.',
         ],
-        updatedDate: '2026-11-17',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -608,7 +621,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Piensa en un espacio de trabajo de escritorio donde la IA usa un navegador y un terminal reales mientras tú miras; la app es tuya y abierta, pero los modelos que hay detrás son los que tú conectes.' },
         ],
         items: [
-          'Mantenimiento: la versión 3.0.5 salió el 1 de noviembre de 2026 y la rama principal recibió un commit el 15 de noviembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Mantenimiento: la versión 3.2.1 salió el 13 de diciembre de 2026 y la rama principal recibió un commit el 16 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Novedades de la 3.2 según las notas de versión del fabricante: el Halo SDK del proyecto es ahora el motor por defecto, los modelos se pueden agrupar para que otro tome el relevo ante límites de uso y se pueden generar imágenes con una suscripción de ChatGPT.',
           'Fabricante: el sitio cita a un iniciador, @openkursar-flynn en GitHub, y no nombra empresa, dirección ni país; no se encontró política de privacidad ni aviso legal.',
           'Digital Humans: agentes de IA programados o activados por eventos, instalables desde una tienda y agrupables en equipos entre varios equipos informáticos; esta función estrella de 3.0 no se probó aquí.',
           'Acceso remoto: controla Halo desde un móvil, un navegador o bots de Feishu, WeChat y WeCom.',
@@ -648,8 +662,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Precio', 'Halo': 'Gratis' },
           { 'Atributo': 'Licencia', 'Halo': 'MIT' },
           { 'Atributo': 'Modelo propio incluido', 'Halo': 'No, tú conectas uno' },
-          { 'Atributo': 'Motores de agente', 'Halo': 'Claude Code, Codex, Halo SDK, DeepSeek dsh' },
-          { 'Atributo': 'Modelos locales', 'Halo': 'No figuran en la documentación; sin probar' },
+          { 'Atributo': 'Motores de agente', 'Halo': 'Halo SDK (por defecto), Claude Code, Codex, DeepSeek dsh' },
+          { 'Atributo': 'Modelos locales', 'Halo': 'En la guía del SDK; sin probar' },
           { 'Atributo': 'Acceso remoto', 'Halo': 'Móvil, navegador, Feishu, WeChat, WeCom' },
           { 'Atributo': 'Idiomas de la interfaz', 'Halo': '7' },
         ],
@@ -678,6 +692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Digital Humans: agentes programados o activados por eventos, instalables desde una tienda, creados a partir de una frase o agrupados en equipos que pueden incluir los Digital Humans de colegas en otros equipos informáticos sin servidor central.',
           'Browser Actions: scripts reutilizables para operaciones en plataformas, donde la IA decide qué hacer y el script lo ejecuta.',
           'Servidores MCP y Skills del ecosistema de Claude Code, 7 idiomas de interfaz y temas claro y oscuro.',
+          'Desde la 3.2: grupos de modelos que se usan en orden o repartidos entre cuentas, modelos distintos para los subagentes y una sola biblioteca para Skills, servidores MCP y herramientas de línea de comandos.',
         ],
       },
       models: {
@@ -685,14 +700,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modelos e IA local',
         content: [
           '**Halo no incluye ningún modelo: usa Claude Code, Codex, su propio motor Halo SDK o cualquier API compatible con Anthropic u OpenAI, y puede iniciar sesión con varias cuentas de ChatGPT, Claude y GitHub Copilot.**',
-          'La página de configuración de modelos cita OpenAI, Claude, DeepSeek y OpenRouter como ejemplos y menciona cuotas gratuitas de Kiro y Tencent CodeBuddy que dependen de lo que esos servicios ofrezcan en cada momento. No menciona Ollama ni LM Studio. El README dice que el Halo SDK está ajustado para modelos de pesos abiertos y que cualquier API compatible con OpenAI funciona, así que un servidor local podría ser posible, pero PromptQuorum no lo probó. Con las cuentas en la nube habituales, el contexto de tu conversación sale del equipo.',
+          'La página de configuración de modelos cita OpenAI, Claude, DeepSeek y OpenRouter como ejemplos y menciona cuotas gratuitas de Kiro y Tencent CodeBuddy que dependen de lo que esos servicios ofrezcan en cada momento. No menciona Ollama ni LM Studio. El README dice que el Halo SDK está ajustado para modelos de pesos abiertos y que cualquier API compatible con OpenAI funciona, así que un servidor local podría ser posible, pero PromptQuorum no lo probó. Con las cuentas en la nube habituales, el contexto de tu conversación sale del equipo. La guía para desarrolladores del Halo SDK del repositorio sí nombra Ollama y vLLM entre los proveedores compatibles con OpenAI; no lo hemos probado.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidad y permisos',
         content: [
-          '**Halo no tiene servicio en la nube propio y guarda conversaciones, archivos, memoria y claves en tu equipo, pero la página de seguridad del fabricante enumera datos que salen de él y ajustes que merecen cuidado.** La página describe la versión pública 3.0.4; PromptQuorum no la comparó con la 3.0.5.',
+          '**Halo no tiene servicio en la nube propio y guarda conversaciones, archivos, memoria y claves en tu equipo, pero la página de seguridad del fabricante enumera datos que salen de él y ajustes que merecen cuidado.** La página describe la versión pública 3.0.4; PromptQuorum no la comparó con la 3.2.1.',
         ],
         items: [
           'Enviado a los proveedores de modelos: el contexto de la conversación, incluidos mensajes, contenido de adjuntos y resultados de herramientas.',
@@ -702,6 +717,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Acceso remoto: Halo escucha en todas las interfaces de red en el puerto 3456, cualquiera con la contraseña tiene control total, el tráfico de la red local es HTTP sin cifrar y el acceso por internet pasa por un túnel de Cloudflare y el servicio de direcciones de Halo.',
           'Otro tráfico: comprobaciones de actualización en GitHub, comprobación de las fuentes de la tienda cada 6 horas, búsqueda web con Bing o Baidu y plataformas de mensajería cuando se conecta un bot.',
           'Bots personales de WeChat: según la página de seguridad del fabricante para la versión pública 3.0.4, no tienen control de permisos, así que cualquiera que les escriba obtiene acceso de propietario.',
+          'Versión 3.2.1: en el código fuente, el interruptor del modo de confianza de los ajustes sigue fijado en activado. No ejecutamos la app, y los demás puntos anteriores no se volvieron a comprobar en la 3.2.1.',
         ],
       },
       vsAlternatives: {
@@ -743,7 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'No encaja: quien quiera confirmaciones antes de cada comando; el modo de confianza no se puede desactivar en la versión pública 3.0.4.',
           'No encaja: quien necesite uso totalmente sin conexión; las vías de modelo documentadas son cuentas en la nube y APIs.',
           'Sin verificar: dónde tiene su sede el fabricante. El sitio no nombra empresa, dirección ni país, y no se halló política de privacidad ni aviso legal.',
-          'Sin verificar: si la 3.0.5 cambia el comportamiento de privacidad y permisos que la página de seguridad describe para la 3.0.4.',
+          'Sin verificar: si la 3.2.1 cambia el comportamiento de privacidad y permisos que la página de seguridad describe para la 3.0.4.',
           'Sin verificar: las afirmaciones de que Halo se construyó en gran parte con él mismo, tiene más de 500.000 líneas de código y funciona de forma estable en entornos financieros de empresas.',
           'Sin verificar: los equipos de Digital Humans entre varios equipos informáticos, el cliente de Android y los bots de mensajería; no se ejecutó nada y no se midió la precisión ni la velocidad de los agentes.',
         ],
@@ -753,10 +769,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Es gratis Halo?', a: 'Sí. La app tiene licencia MIT y es gratuita; pagas a tu propio proveedor de modelos o usas una cuenta como ChatGPT o Claude. La documentación de configuración también menciona cuotas gratuitas de Kiro y Tencent que dependen de esos servicios.' },
-          { q: '¿Puede Halo usar modelos locales con Ollama?', a: 'La documentación no menciona Ollama ni LM Studio. El README dice que funciona cualquier API compatible con Anthropic u OpenAI, lo que podría incluir un servidor local, pero PromptQuorum no lo probó.' },
+          { q: '¿Puede Halo usar modelos locales con Ollama?', a: 'La página de configuración de modelos no menciona Ollama ni LM Studio. La guía para desarrolladores del Halo SDK del repositorio incluye Ollama y vLLM entre los proveedores compatibles con OpenAI, y el README dice que sirve cualquier API compatible, pero PromptQuorum no probó ningún servidor local.' },
           { q: '¿Qué son los Digital Humans?', a: 'Miembros de IA que se ejecutan según un horario o ante eventos, se instalan desde una tienda o se crean a partir de una frase, y pueden agruparse en equipos. El Digital Human Protocol en GitHub permite publicar los propios.' },
           { q: '¿Funciona Halo en el móvil?', a: 'El .apk de Android y una compilación de iOS desde el código fuente son clientes remotos del Halo que se ejecuta en tu equipo, no apps independientes. También se puede acceder desde un navegador o con bots de Feishu, WeChat y WeCom.' },
           { q: '¿Cómo se actualiza Halo?', a: 'Descarga las actualizaciones en segundo plano y pide reiniciar; las actualizaciones obligatorias no se pueden aplazar, y la comprobación manual está en Ajustes, Acerca de.' },
+          { q: '¿En qué se diferencia Halo de Claude Code Desktop?', a: 'Claude Code Desktop es la app propia de Anthropic; su guía de inicio pide una suscripción de pago a Claude, con otras vías descritas aparte. Halo es una app de terceros con licencia MIT que puede usar Claude Code como uno de varios motores y admite otras API compatibles con Anthropic u OpenAI. No comparamos ambas en la práctica.' },
         ],
       },
       verdict: {
@@ -778,7 +795,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Página de contacto](https://hello-halo.cc/docs/en/contact.html) — canales de contacto del fabricante; sin empresa, dirección ni país.',
           '[Registro de cambios](https://hello-halo.cc/docs/en/guide/changelog.html) — notas de la versión 3.0.4.',
           '[Repositorio de GitHub y README](https://github.com/openkursar/hello-halo) — funciones, motores, tabla de instalación y licencia MIT.',
-          '[Versiones](https://github.com/openkursar/hello-halo/releases) — versión 3.0.5, 1 de noviembre de 2026, y archivos de instalación.',
+          '[Versiones](https://github.com/openkursar/hello-halo/releases) — versión 3.2.1, 13 de diciembre de 2026, notas de versión y archivos de instalación.',
+          '[Guía para desarrolladores del Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — proveedores admitidos, entre ellos Ollama y vLLM.',
+          '[Inicio rápido de Claude Code Desktop](https://code.claude.com/docs/es/desktop-quickstart) — la app de escritorio de Anthropic y la suscripción que requiere.',
         ],
       },
       relatedReading: {
@@ -798,8 +817,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-17',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/halo-review-hero-fr.webp',
     title: 'Test de Halo : station de travail IA de bureau open source avec Digital Humans',
@@ -825,7 +844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'station de travail IA open source',
     ],
     leadAnswerBlock:
-      '**Halo est une station de travail IA de bureau gratuite, sous licence MIT, pour macOS, Windows et Linux, qui réunit chat, agents de code, navigateur piloté par l\'IA et outils de documents Office, sans fournir de modèle.** Vos conversations restent sur votre ordinateur, mais les modèles que vous connectez reçoivent le contexte, et la page de sécurité de l\'éditeur décrit d\'autres flux de données à lire d\'abord.',
+      '**Halo est une station IA de bureau gratuite (MIT) pour macOS, Windows et Linux avec chat, agents de code, navigateur IA et outils Office, sans modèle fourni.** Les fichiers restent locaux ; les modèles connectés reçoivent le contexte. Lisez d\'abord la page sécurité.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce que Halo et à qui s\'adresse-t-il ?',
@@ -838,7 +857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Moteurs d\'agent : Claude Code, Codex, DeepSeek dsh ou le Halo SDK du projet.',
           'Compromis : un mode de confiance toujours actif et des clés en clair dans la version publique, selon la page de sécurité de l\'éditeur.',
         ],
-        updatedDate: '2026-11-17',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -867,7 +886,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Imaginez un poste de travail de bureau où l\'IA utilise un vrai navigateur et un terminal sous vos yeux ; l\'application est à vous et ouverte, mais les modèles derrière sont ceux que vous connectez.' },
         ],
         items: [
-          'Maintenance : la version 3.0.5 est sortie le 1er novembre 2026 et la branche par défaut a reçu un commit le 15 novembre 2026 ; aucun avertissement de projet abandonné ne s\'applique.',
+          'Maintenance : la version 3.2.1 est sortie le 13 décembre 2026 et la branche par défaut a reçu un commit le 16 décembre 2026 ; aucun avertissement de projet abandonné ne s\'applique.',
+          'Nouveautés de la 3.2 d\'après les notes de version de l\'éditeur : le Halo SDK du projet devient le moteur par défaut, les modèles peuvent être groupés pour qu\'un autre prenne le relais en cas de limite de débit, et des images peuvent être générées via un abonnement ChatGPT.',
           'Éditeur : le site cite un initiateur, @openkursar-flynn sur GitHub, et ne nomme ni société, ni adresse, ni pays ; ni politique de confidentialité ni mentions légales n\'ont été trouvées.',
           'Digital Humans : agents IA planifiés ou déclenchés par des événements, installables depuis une boutique et regroupables en équipes sur plusieurs ordinateurs ; cette fonction phare de la 3.0 n\'a pas été testée ici.',
           'Accès à distance : pilotez Halo depuis un téléphone, un navigateur ou des bots Feishu, WeChat et WeCom.',
@@ -907,8 +927,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Attribut': 'Prix', 'Halo': 'Gratuit' },
           { 'Attribut': 'Licence', 'Halo': 'MIT' },
           { 'Attribut': 'Modèle propre inclus', 'Halo': 'Non, vous en connectez un' },
-          { 'Attribut': 'Moteurs d\'agent', 'Halo': 'Claude Code, Codex, Halo SDK, DeepSeek dsh' },
-          { 'Attribut': 'Modèles locaux', 'Halo': 'Absents de la doc ; non testés' },
+          { 'Attribut': 'Moteurs d\'agent', 'Halo': 'Halo SDK (par défaut), Claude Code, Codex, DeepSeek dsh' },
+          { 'Attribut': 'Modèles locaux', 'Halo': 'Dans le guide SDK ; non testés' },
           { 'Attribut': 'Accès à distance', 'Halo': 'Téléphone, navigateur, Feishu, WeChat, WeCom' },
           { 'Attribut': 'Langues de l\'interface', 'Halo': '7' },
         ],
@@ -937,6 +957,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Digital Humans : agents planifiés ou déclenchés par des événements, installables depuis une boutique, créés à partir d\'une phrase ou regroupés en équipes pouvant inclure les Digital Humans de collègues sur d\'autres ordinateurs, sans serveur central.',
           'Browser Actions : scripts réutilisables pour des opérations sur des plateformes, où l\'IA décide quoi faire et le script l\'exécute.',
           'Serveurs MCP et Skills de l\'écosystème Claude Code, 7 langues d\'interface et thèmes clair et sombre.',
+          'Depuis la 3.2 : groupes de modèles utilisés dans l\'ordre ou répartis entre comptes, modèles distincts pour les sous-agents et une bibliothèque unique pour les Skills, les serveurs MCP et les outils en ligne de commande.',
         ],
       },
       models: {
@@ -944,14 +965,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modèles et IA locale',
         content: [
           '**Halo ne fournit aucun modèle : il utilise Claude Code, Codex, son propre moteur Halo SDK ou toute API compatible Anthropic ou OpenAI, et peut se connecter à plusieurs comptes ChatGPT, Claude et GitHub Copilot.**',
-          'La page de configuration des modèles cite OpenAI, Claude, DeepSeek et OpenRouter en exemples et mentionne des quotas gratuits de Kiro et Tencent CodeBuddy qui dépendent de ce que ces services proposent actuellement. Elle ne mentionne ni Ollama ni LM Studio. Le README indique que le Halo SDK est réglé pour les modèles à poids ouverts et que toute API compatible OpenAI fonctionne ; un serveur local pourrait donc être possible, mais PromptQuorum ne l\'a pas testé. Avec les comptes cloud habituels, le contexte de votre conversation quitte l\'ordinateur.',
+          'La page de configuration des modèles cite OpenAI, Claude, DeepSeek et OpenRouter en exemples et mentionne des quotas gratuits de Kiro et Tencent CodeBuddy qui dépendent de ce que ces services proposent actuellement. Elle ne mentionne ni Ollama ni LM Studio. Le README indique que le Halo SDK est réglé pour les modèles à poids ouverts et que toute API compatible OpenAI fonctionne ; un serveur local pourrait donc être possible, mais PromptQuorum ne l\'a pas testé. Avec les comptes cloud habituels, le contexte de votre conversation quitte l\'ordinateur. Le guide développeur du Halo SDK dans le dépôt cite toutefois Ollama et vLLM parmi les fournisseurs compatibles OpenAI ; nous ne l\'avons pas essayé.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Confidentialité et autorisations',
         content: [
-          '**Halo n\'a pas de service cloud propre et garde conversations, fichiers, mémoire et clés sur votre ordinateur, mais la page de sécurité de l\'éditeur énumère des données qui le quittent et des réglages qui méritent attention.** La page décrit la version publique 3.0.4 ; PromptQuorum ne l\'a pas comparée à la 3.0.5.',
+          '**Halo n\'a pas de service cloud propre et garde conversations, fichiers, mémoire et clés sur votre ordinateur, mais la page de sécurité de l\'éditeur énumère des données qui le quittent et des réglages qui méritent attention.** La page décrit la version publique 3.0.4 ; PromptQuorum ne l\'a pas comparée à la 3.2.1.',
         ],
         items: [
           'Envoyé aux fournisseurs de modèles : le contexte de la conversation, y compris messages, contenu des pièces jointes et résultats d\'outils.',
@@ -961,6 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Accès à distance : Halo écoute sur toutes les interfaces réseau au port 3456, quiconque a le mot de passe a le contrôle total, le trafic du réseau local est du HTTP non chiffré et l\'accès par internet passe par un tunnel Cloudflare et le service d\'adresses de Halo.',
           'Autre trafic : vérifications de mise à jour auprès de GitHub, vérification des sources de la boutique toutes les 6 heures, recherche web via Bing ou Baidu et plateformes de messagerie quand un bot est connecté.',
           'Bots WeChat personnels : selon la page de sécurité de l\'éditeur pour la version publique 3.0.4, ils n\'ont aucun contrôle d\'autorisations ; quiconque leur écrit obtient un accès propriétaire.',
+          'Version 3.2.1 : dans le code source, l\'interrupteur du mode de confiance des réglages reste bloqué sur activé. Nous n\'avons pas exécuté l\'application, et les autres points ci-dessus n\'ont pas été revérifiés sur la 3.2.1.',
         ],
       },
       vsAlternatives: {
@@ -1002,7 +1024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Peu adapté : qui veut une confirmation avant chaque commande ; le mode de confiance ne peut pas être désactivé dans la version publique 3.0.4.',
           'Peu adapté : qui a besoin d\'un usage entièrement hors ligne ; les voies de modèles documentées sont des comptes cloud et des API.',
           'Non vérifié : où se trouve l\'éditeur. Le site ne nomme ni société, ni adresse, ni pays, et ni politique de confidentialité ni mentions légales n\'ont été trouvées.',
-          'Non vérifié : si la 3.0.5 modifie le comportement de confidentialité et d\'autorisations que la page de sécurité décrit pour la 3.0.4.',
+          'Non vérifié : si la 3.2.1 modifie le comportement de confidentialité et d\'autorisations que la page de sécurité décrit pour la 3.0.4.',
           'Non vérifié : les affirmations selon lesquelles Halo a été en grande partie construit avec lui-même, compte plus de 500 000 lignes de code et fonctionne de façon stable dans des environnements financiers d\'entreprise.',
           'Non vérifié : les équipes de Digital Humans sur plusieurs ordinateurs, le client Android et les bots de messagerie ; rien n\'a été exécuté et aucune précision ni vitesse d\'agent n\'a été mesurée.',
         ],
@@ -1012,10 +1034,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'FAQ',
         faqs: [
           { q: 'Halo est-il gratuit ?', a: 'Oui. L\'application est sous licence MIT et gratuite ; vous payez votre propre fournisseur de modèles ou utilisez un compte comme ChatGPT ou Claude. La doc de configuration mentionne aussi des quotas gratuits de Kiro et Tencent qui dépendent de ces services.' },
-          { q: 'Halo peut-il utiliser des modèles locaux avec Ollama ?', a: 'La documentation ne mentionne ni Ollama ni LM Studio. Le README indique que toute API compatible Anthropic ou OpenAI fonctionne, ce qui pourrait inclure un serveur local, mais PromptQuorum ne l\'a pas testé.' },
+          { q: 'Halo peut-il utiliser des modèles locaux avec Ollama ?', a: 'La page de configuration des modèles ne mentionne ni Ollama ni LM Studio. Le guide développeur du Halo SDK dans le dépôt cite Ollama et vLLM parmi les fournisseurs compatibles OpenAI, et le README indique que toute API compatible fonctionne, mais PromptQuorum n\'a testé aucun serveur local.' },
           { q: 'Que sont les Digital Humans ?', a: 'Des membres IA qui s\'exécutent selon un planning ou lors d\'événements, s\'installent depuis une boutique ou se créent à partir d\'une phrase, et peuvent être regroupés en équipes. Le Digital Human Protocol sur GitHub permet de publier les siens.' },
           { q: 'Halo fonctionne-t-il sur téléphone ?', a: 'Le .apk Android et une compilation iOS depuis les sources sont des clients distants du Halo qui tourne sur votre ordinateur, pas des applications autonomes. On peut aussi y accéder par un navigateur ou des bots Feishu, WeChat et WeCom.' },
           { q: 'Comment Halo se met-il à jour ?', a: 'Il télécharge les mises à jour en arrière-plan et demande un redémarrage ; les mises à jour obligatoires ne peuvent pas être reportées, et une vérification manuelle se trouve dans Réglages, À propos.' },
+          { q: 'Quelle différence entre Halo et Claude Code Desktop ?', a: 'Claude Code Desktop est l\'application d\'Anthropic ; son guide de démarrage demande un abonnement Claude payant, d\'autres voies étant décrites à part. Halo est une application tierce sous licence MIT qui peut utiliser Claude Code comme l\'un de plusieurs moteurs et accepte d\'autres API compatibles Anthropic ou OpenAI. Nous n\'avons pas comparé les deux en pratique.' },
         ],
       },
       verdict: {
@@ -1037,7 +1060,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Page de contact](https://hello-halo.cc/docs/en/contact.html) — canaux de contact de l\'éditeur ; ni société, ni adresse, ni pays.',
           '[Journal des modifications](https://hello-halo.cc/docs/en/guide/changelog.html) — notes de version de la 3.0.4.',
           '[Dépôt GitHub et README](https://github.com/openkursar/hello-halo) — fonctions, moteurs, tableau d\'installation et licence MIT.',
-          '[Versions](https://github.com/openkursar/hello-halo/releases) — version 3.0.5, 1er novembre 2026, et fichiers d\'installation.',
+          '[Versions](https://github.com/openkursar/hello-halo/releases) — version 3.2.1, 13 décembre 2026, notes de version et fichiers d\'installation.',
+          '[Guide développeur du Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — fournisseurs pris en charge, dont Ollama et vLLM.',
+          '[Démarrage rapide de Claude Code Desktop](https://code.claude.com/docs/fr/desktop-quickstart) — l\'application d\'Anthropic et l\'abonnement qu\'elle demande.',
         ],
       },
       relatedReading: {
@@ -1057,8 +1082,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-17',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/halo-review-hero-ja.webp',
     title: 'Haloレビュー：Digital Humans搭載のオープンソースAIワークステーション',
@@ -1097,7 +1122,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'エージェントエンジン：Claude Code、Codex、DeepSeek dsh、またはプロジェクト独自のHalo SDK。',
           'トレードオフ：開発元のセキュリティページによると、公開ビルドでは信頼モードが常時オンで、キーが平文で保存されます。',
         ],
-        updatedDate: '2026-11-17',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1126,7 +1151,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'AIが実際のブラウザとターミナルを、あなたが見ている前で使うデスクトップ作業環境だと考えてください。アプリは自分のものでオープンですが、裏で動くモデルは自分で接続するものです。' },
         ],
         items: [
-          'メンテナンス：バージョン3.0.5は2026年11月1日にリリースされ、デフォルトブランチには2026年11月15日にコミットがあったため、放置プロジェクトの警告は該当しません。',
+          'メンテナンス：バージョン3.2.1は2026年12月13日にリリースされ、デフォルトブランチには2026年12月16日にコミットがあったため、放置プロジェクトの警告は該当しません。',
+          '開発元のリリースノートによる3.2の新点：独自のHalo SDKが標準エンジンになり、モデルをグループ化してレート制限時に別のモデルへ切り替えられ、ChatGPTのサブスクリプションで画像を生成できます。',
           '開発元：サイトは発起人としてGitHubの@openkursar-flynnを挙げていますが、企業名、住所、国は記載がなく、プライバシーポリシーも運営者情報ページも見つかりませんでした。',
           'Digital Humans：スケジュールまたはイベントで動くAIエージェントで、ストアから導入でき、コンピューターをまたぐチームにまとめられます。3.0の目玉機能ですが、ここでは未検証です。',
           'リモートアクセス：スマートフォン、ブラウザ、Feishu・WeChat・WeComのボットからHaloを操作できます。',
@@ -1166,8 +1192,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '価格', 'Halo': '無料' },
           { '項目': 'ライセンス', 'Halo': 'MIT' },
           { '項目': '独自モデルの同梱', 'Halo': 'なし（自分で接続）' },
-          { '項目': 'エージェントエンジン', 'Halo': 'Claude Code、Codex、Halo SDK、DeepSeek dsh' },
-          { '項目': 'ローカルモデル', 'Halo': 'ドキュメントに記載なし、未検証' },
+          { '項目': 'エージェントエンジン', 'Halo': 'Halo SDK（標準）、Claude Code、Codex、DeepSeek dsh' },
+          { '項目': 'ローカルモデル', 'Halo': 'SDKガイドに記載、未検証' },
           { '項目': 'リモートアクセス', 'Halo': 'スマホ、ブラウザ、Feishu、WeChat、WeCom' },
           { '項目': '画面の言語数', 'Halo': '7' },
         ],
@@ -1196,6 +1222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Digital Humans：スケジュールまたはイベントで動くエージェントで、ストアから導入、一文から作成、または中央サーバーなしで他のコンピューター上の同僚のDigital Humansを含められるチームにまとめられます。',
           'Browser Actions：プラットフォーム操作用の再利用可能なスクリプトで、何をするかはAIが決め、スクリプトが実行します。',
           'Claude Codeエコシステムと互換のMCPサーバーとSkills、7つの画面言語、ライトとダークのテーマ。',
+          '3.2以降：順番に使う、または複数アカウントに分散するモデルグループ、サブエージェント用の個別モデル、Skills・MCPサーバー・コマンドラインツールをまとめたライブラリ。',
         ],
       },
       models: {
@@ -1203,14 +1230,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'モデルとローカルAI',
         content: [
           '**Haloはモデルを同梱せず、Claude Code、Codex、独自のHalo SDKエンジン、またはAnthropic互換・OpenAI互換のAPIを使い、複数のChatGPT、Claude、GitHub Copilotアカウントにサインインできます。**',
-          'モデル設定ページは例としてOpenAI、Claude、DeepSeek、OpenRouterを挙げ、KiroとTencent CodeBuddyの無料枠にも触れていますが、その内容は各サービスの現状次第です。OllamaやLM Studioへの言及はありません。READMEは、Halo SDKはオープンウェイトモデル向けに調整されており、OpenAI互換のAPIならどれでも使えると述べているため、ローカルサーバーも可能かもしれませんが、PromptQuorumは試していません。通常のクラウドアカウントでは、会話のコンテキストがコンピューターの外に送られます。',
+          'モデル設定ページは例としてOpenAI、Claude、DeepSeek、OpenRouterを挙げ、KiroとTencent CodeBuddyの無料枠にも触れていますが、その内容は各サービスの現状次第です。OllamaやLM Studioへの言及はありません。READMEは、Halo SDKはオープンウェイトモデル向けに調整されており、OpenAI互換のAPIならどれでも使えると述べているため、ローカルサーバーも可能かもしれませんが、PromptQuorumは試していません。通常のクラウドアカウントでは、会話のコンテキストがコンピューターの外に送られます。ただし、リポジトリ内のHalo SDK開発者ガイドには、OpenAI互換プロバイダーとしてOllamaとvLLMが挙げられています。当サイトは試していません。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'プライバシーと権限',
         content: [
-          '**Halo独自のクラウドサービスはなく、会話、ファイル、メモリ、キーはお使いのコンピューターに保存されますが、開発元のセキュリティページには外部に出るデータと注意が必要な設定が記載されています。** このページは公開ビルド3.0.4について書かれており、PromptQuorumは3.0.5との比較をしていません。',
+          '**Halo独自のクラウドサービスはなく、会話、ファイル、メモリ、キーはお使いのコンピューターに保存されますが、開発元のセキュリティページには外部に出るデータと注意が必要な設定が記載されています。** このページは公開ビルド3.0.4について書かれており、PromptQuorumは3.2.1との比較をしていません。',
         ],
         items: [
           'モデルプロバイダーに送られるもの：メッセージ、添付ファイルの内容、ツールの結果を含む会話コンテキスト。',
@@ -1220,6 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'リモートアクセス：Haloはすべてのネットワークインターフェースのポート3456で待ち受け、パスワードを知る人は全権限を持ち、ローカルネットワークの通信は暗号化されないHTTPで、インターネット経由はCloudflareトンネルとHaloのアドレスサービスを通ります。',
           'その他の通信：GitHubへの更新確認、6時間ごとのストアソース確認、BingまたはBaiduによるWeb検索、ボット接続時のメッセージングプラットフォーム。',
           '個人のWeChatボット：開発元のセキュリティページ（公開版3.0.4）によると、権限制御がなく、メッセージを送った人は誰でも所有者権限を得ます。',
+          'バージョン3.2.1：ソースコード上、設定の信頼モードのスイッチは引き続きオンに固定されています。アプリは実行しておらず、上記の他の項目は3.2.1で再確認していません。',
         ],
       },
       vsAlternatives: {
@@ -1261,7 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '不向き：コマンドごとに承認を求めたい人。公開ビルド3.0.4では信頼モードをオフにできません。',
           '不向き：完全にオフラインで使いたい人。ドキュメントにあるモデルの利用経路はクラウドアカウントとAPIです。',
           '未確認：開発元の所在地。サイトは企業名、住所、国を記載しておらず、プライバシーポリシーも運営者情報ページも見つかりませんでした。',
-          '未確認：3.0.5で、セキュリティページが3.0.4について述べるプライバシーと権限の挙動が変わったかどうか。',
+          '未確認：3.2.1で、セキュリティページが3.0.4について述べるプライバシーと権限の挙動が変わったかどうか。',
           '未確認：Haloの大部分がHalo自身で作られ、50万行を超えるコードがあり、企業の金融環境で安定稼働しているという主張。',
           '未確認：コンピューターをまたぐDigital Humansのチーム、Androidクライアント、メッセージングのボット。いずれも実行しておらず、エージェントの精度や速度も測定していません。',
         ],
@@ -1271,10 +1299,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'FAQ',
         faqs: [
           { q: 'Haloは無料ですか。', a: 'はい。アプリはMITライセンスで無料です。ご自身のモデルプロバイダーに支払うか、ChatGPTやClaudeなどのアカウントを使います。セットアップのドキュメントには、KiroとTencentの無料枠への言及もあり、その内容は各サービス次第です。' },
-          { q: 'HaloはOllamaでローカルモデルを使えますか。', a: 'ドキュメントにはOllamaもLM Studioも出てきません。READMEはAnthropic互換・OpenAI互換のAPIなら使えると述べており、ローカルサーバーも含まれるかもしれませんが、PromptQuorumは試していません。' },
+          { q: 'HaloはOllamaでローカルモデルを使えますか。', a: 'モデル設定ページにはOllamaもLM Studioも出てきません。リポジトリのHalo SDK開発者ガイドはOpenAI互換プロバイダーとしてOllamaとvLLMを挙げ、READMEは互換APIなら使えるとしていますが、PromptQuorumはローカルサーバーを試していません。' },
           { q: 'Digital Humansとは何ですか。', a: 'スケジュールやイベントで動くAIメンバーで、ストアから導入するか一文から作成でき、チームにまとめられます。GitHub上のDigital Human Protocolで、自作のものを公開できます。' },
           { q: 'Haloはスマートフォンで使えますか。', a: 'Androidの.apkとソースからビルドするiOS版は、お使いのコンピューターで動くHaloのリモートクライアントで、単独のアプリではありません。ブラウザやFeishu、WeChat、WeComのボット経由でも使えます。' },
           { q: 'Haloはどのように更新されますか。', a: 'バックグラウンドで更新をダウンロードし、再起動を促します。必須の更新は延期できず、手動確認は「設定」の「バージョン情報」にあります。' },
+          { q: 'HaloとClaude Codeのデスクトップ版は何が違いますか。', a: 'Claude CodeのデスクトップアプリはAnthropic自身の製品で、クイックスタートでは有料のClaudeサブスクリプションが必要とされ、他の利用方法は別ページで説明されています。Haloは別プロジェクトによるMITライセンスのアプリで、Claude Codeを複数のエンジンの一つとして使えるほか、Anthropic互換・OpenAI互換の他のAPIも利用できます。両者の実機比較はしていません。' },
         ],
       },
       verdict: {
@@ -1296,7 +1325,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[お問い合わせページ](https://hello-halo.cc/docs/en/contact.html) — 開発元の連絡手段。企業名、住所、国の記載なし。',
           '[変更履歴](https://hello-halo.cc/docs/en/guide/changelog.html) — 3.0.4のリリースノート。',
           '[GitHubリポジトリとREADME](https://github.com/openkursar/hello-halo) — 機能、エンジン、インストール表、MITライセンス。',
-          '[リリース](https://github.com/openkursar/hello-halo/releases) — バージョン3.0.5（2026年11月1日）とインストーラーファイル。',
+          '[リリース](https://github.com/openkursar/hello-halo/releases) — バージョン3.2.1（2026年12月13日）のリリースノートとインストーラーファイル。',
+          '[Halo SDK開発者ガイド](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — 対応プロバイダー（OllamaとvLLMを含む）。',
+          '[Claude Codeデスクトップ版クイックスタート](https://code.claude.com/docs/ja/desktop-quickstart) — Anthropicのデスクトップアプリと必要なサブスクリプション。',
         ],
       },
       relatedReading: {
@@ -1316,8 +1347,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-17',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/halo-review-hero-pt.webp',
     title: 'Análise do Halo: estação de trabalho de IA para desktop de código aberto com Digital Humans',
@@ -1343,7 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'estação de trabalho de IA de código aberto',
     ],
     leadAnswerBlock:
-      '**O Halo é uma estação de trabalho de IA para desktop, gratuita e com licença MIT, para macOS, Windows e Linux, que combina chat, agentes de programação, um navegador controlado por IA e ferramentas de documentos Office, e não traz nenhum modelo próprio.** Suas conversas ficam no seu computador, mas os modelos que você conecta recebem o contexto, e a página de segurança do fabricante lista outros fluxos de dados que vale a pena ler antes.',
+      '**O Halo é uma estação de IA para desktop gratuita (MIT) para macOS, Windows e Linux com chat, agentes de código, navegador com IA e Office, sem modelo próprio.** Os arquivos ficam no seu computador; os modelos conectados recebem o contexto. Leia antes a página de segurança.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Halo e para quem ele serve?',
@@ -1356,7 +1387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Motores de agente: Claude Code, Codex, DeepSeek dsh ou o próprio Halo SDK do projeto.',
           'Compromissos: um modo de confiança sempre ativo e chaves em texto simples na versão pública, segundo a página de segurança do fabricante.',
         ],
-        updatedDate: '2026-11-17',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1385,7 +1416,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Pense em um ambiente de trabalho de desktop em que a IA usa um navegador e um terminal reais enquanto você acompanha; o app é seu e aberto, mas os modelos por trás são os que você conectar.' },
         ],
         items: [
-          'Manutenção: a versão 3.0.5 foi lançada em 1º de novembro de 2026 e o branch padrão recebeu um commit em 15 de novembro de 2026, então nenhum aviso de projeto abandonado se aplica.',
+          'Manutenção: a versão 3.2.1 foi lançada em 13 de dezembro de 2026 e o branch padrão recebeu um commit em 16 de dezembro de 2026, então nenhum aviso de projeto abandonado se aplica.',
+          'Novidades da 3.2 segundo as notas de versão do fabricante: o Halo SDK do projeto passou a ser o motor padrão, os modelos podem ser agrupados para que outro assuma em caso de limite de uso e é possível gerar imagens com uma assinatura do ChatGPT.',
           'Fabricante: o site cita um iniciador, @openkursar-flynn no GitHub, e não nomeia empresa, endereço nem país; não foram encontrados política de privacidade nem aviso legal.',
           'Digital Humans: agentes de IA agendados ou acionados por eventos, instaláveis de uma loja e agrupáveis em equipes entre vários computadores; este recurso principal da 3.0 não foi testado aqui.',
           'Acesso remoto: controle o Halo por celular, navegador ou bots de Feishu, WeChat e WeCom.',
@@ -1425,8 +1457,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Atributo': 'Preço', 'Halo': 'Grátis' },
           { 'Atributo': 'Licença', 'Halo': 'MIT' },
           { 'Atributo': 'Modelo próprio incluído', 'Halo': 'Não, você conecta um' },
-          { 'Atributo': 'Motores de agente', 'Halo': 'Claude Code, Codex, Halo SDK, DeepSeek dsh' },
-          { 'Atributo': 'Modelos locais', 'Halo': 'Não constam na documentação; não testado' },
+          { 'Atributo': 'Motores de agente', 'Halo': 'Halo SDK (padrão), Claude Code, Codex, DeepSeek dsh' },
+          { 'Atributo': 'Modelos locais', 'Halo': 'No guia do SDK; não testado' },
           { 'Atributo': 'Acesso remoto', 'Halo': 'Celular, navegador, Feishu, WeChat, WeCom' },
           { 'Atributo': 'Idiomas da interface', 'Halo': '7' },
         ],
@@ -1455,6 +1487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Digital Humans: agentes agendados ou acionados por eventos, instaláveis de uma loja, criados a partir de uma frase ou agrupados em equipes que podem incluir os Digital Humans de colegas em outros computadores, sem servidor central.',
           'Browser Actions: scripts reutilizáveis para operações em plataformas, em que a IA decide o que fazer e o script executa.',
           'Servidores MCP e Skills do ecossistema do Claude Code, 7 idiomas de interface e temas claro e escuro.',
+          'Desde a 3.2: grupos de modelos usados em ordem ou distribuídos entre contas, modelos separados para subagentes e uma única biblioteca para Skills, servidores MCP e ferramentas de linha de comando.',
         ],
       },
       models: {
@@ -1462,14 +1495,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Modelos e IA local',
         content: [
           '**O Halo não traz nenhum modelo: usa o Claude Code, o Codex, o próprio motor Halo SDK ou qualquer API compatível com Anthropic ou OpenAI, e pode entrar em várias contas do ChatGPT, Claude e GitHub Copilot.**',
-          'A página de configuração de modelos cita OpenAI, Claude, DeepSeek e OpenRouter como exemplos e menciona cotas gratuitas da Kiro e da Tencent CodeBuddy que dependem do que esses serviços oferecem no momento. Ela não menciona Ollama nem LM Studio. O README diz que o Halo SDK é ajustado para modelos de pesos abertos e que qualquer API compatível com OpenAI funciona, então um servidor local pode ser possível, mas a PromptQuorum não testou. Com as contas em nuvem habituais, o contexto da sua conversa sai do computador.',
+          'A página de configuração de modelos cita OpenAI, Claude, DeepSeek e OpenRouter como exemplos e menciona cotas gratuitas da Kiro e da Tencent CodeBuddy que dependem do que esses serviços oferecem no momento. Ela não menciona Ollama nem LM Studio. O README diz que o Halo SDK é ajustado para modelos de pesos abertos e que qualquer API compatível com OpenAI funciona, então um servidor local pode ser possível, mas a PromptQuorum não testou. Com as contas em nuvem habituais, o contexto da sua conversa sai do computador. O guia do desenvolvedor do Halo SDK no repositório, porém, cita Ollama e vLLM entre os provedores compatíveis com OpenAI; não testamos isso.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'Privacidade e permissões',
         content: [
-          '**O Halo não tem serviço em nuvem próprio e guarda conversas, arquivos, memória e chaves no seu computador, mas a página de segurança do fabricante lista dados que saem dele e ajustes que merecem cuidado.** A página descreve a versão pública 3.0.4; a PromptQuorum não a comparou com a 3.0.5.',
+          '**O Halo não tem serviço em nuvem próprio e guarda conversas, arquivos, memória e chaves no seu computador, mas a página de segurança do fabricante lista dados que saem dele e ajustes que merecem cuidado.** A página descreve a versão pública 3.0.4; a PromptQuorum não a comparou com a 3.2.1.',
         ],
         items: [
           'Enviado aos provedores de modelos: o contexto da conversa, incluindo mensagens, conteúdo de anexos e resultados de ferramentas.',
@@ -1479,6 +1512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Acesso remoto: o Halo escuta em todas as interfaces de rede na porta 3456, qualquer pessoa com a senha tem controle total, o tráfego da rede local é HTTP sem criptografia e o acesso pela internet passa por um túnel da Cloudflare e pelo serviço de endereços do Halo.',
           'Outro tráfego: verificações de atualização no GitHub, verificação das fontes da loja a cada 6 horas, busca na web por Bing ou Baidu e plataformas de mensagens quando um bot está conectado.',
           'Bots pessoais do WeChat: segundo a página de segurança do fabricante para a versão pública 3.0.4, não têm controle de permissões, então qualquer pessoa que lhes escreva obtém acesso de proprietário.',
+          'Versão 3.2.1: no código-fonte, a chave do modo de confiança nas configurações continua fixa como ligada. Não executamos o app, e os demais pontos acima não foram verificados de novo na 3.2.1.',
         ],
       },
       vsAlternatives: {
@@ -1520,7 +1554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Não serve: quem quer confirmação antes de cada comando; o modo de confiança não pode ser desativado na versão pública 3.0.4.',
           'Não serve: quem precisa de uso totalmente offline; os caminhos de modelo documentados são contas em nuvem e APIs.',
           'Não verificado: onde fica a sede do fabricante. O site não nomeia empresa, endereço nem país, e não foram encontrados política de privacidade nem aviso legal.',
-          'Não verificado: se a 3.0.5 muda o comportamento de privacidade e permissões que a página de segurança descreve para a 3.0.4.',
+          'Não verificado: se a 3.2.1 muda o comportamento de privacidade e permissões que a página de segurança descreve para a 3.0.4.',
           'Não verificado: as afirmações de que o Halo foi construído em grande parte com ele mesmo, tem mais de 500.000 linhas de código e roda de forma estável em ambientes financeiros de empresas.',
           'Não verificado: equipes de Digital Humans entre vários computadores, o cliente Android e os bots de mensagens; nada disso foi executado e não se mediu a precisão nem a velocidade dos agentes.',
         ],
@@ -1530,10 +1564,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O Halo é gratuito?', a: 'Sim. O app tem licença MIT e é gratuito; você paga o seu próprio provedor de modelos ou usa uma conta como ChatGPT ou Claude. A documentação de configuração também menciona cotas gratuitas da Kiro e da Tencent que dependem desses serviços.' },
-          { q: 'O Halo consegue usar modelos locais com Ollama?', a: 'A documentação não menciona Ollama nem LM Studio. O README diz que qualquer API compatível com Anthropic ou OpenAI funciona, o que pode incluir um servidor local, mas a PromptQuorum não testou.' },
+          { q: 'O Halo consegue usar modelos locais com Ollama?', a: 'A página de configuração de modelos não menciona Ollama nem LM Studio. O guia do desenvolvedor do Halo SDK no repositório lista Ollama e vLLM entre os provedores compatíveis com OpenAI, e o README diz que qualquer API compatível funciona, mas a PromptQuorum não testou nenhum servidor local.' },
           { q: 'O que são Digital Humans?', a: 'Membros de IA que rodam em horários definidos ou diante de eventos, podem ser instalados de uma loja ou criados a partir de uma frase e agrupados em equipes. O Digital Human Protocol no GitHub permite publicar os seus próprios.' },
           { q: 'O Halo funciona no celular?', a: 'O .apk do Android e uma compilação de iOS a partir do código-fonte são clientes remotos do Halo que roda no seu computador, não apps independentes. Também é possível acessá-lo por um navegador ou por bots de Feishu, WeChat e WeCom.' },
           { q: 'Como o Halo se atualiza?', a: 'Ele baixa as atualizações em segundo plano e pede para reiniciar; atualizações obrigatórias não podem ser adiadas, e a verificação manual fica em Configurações, Sobre.' },
+          { q: 'Qual é a diferença entre o Halo e o Claude Code Desktop?', a: 'O Claude Code Desktop é o app da própria Anthropic; o guia de início pede uma assinatura paga do Claude, com outros caminhos descritos à parte. O Halo é um app de terceiros com licença MIT que pode usar o Claude Code como um entre vários motores e aceita outras APIs compatíveis com Anthropic ou OpenAI. Não comparamos os dois na prática.' },
         ],
       },
       verdict: {
@@ -1555,7 +1590,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Página de contato](https://hello-halo.cc/docs/en/contact.html) — canais de contato do fabricante; sem empresa, endereço nem país.',
           '[Changelog](https://hello-halo.cc/docs/en/guide/changelog.html) — notas da versão 3.0.4.',
           '[Repositório do GitHub e README](https://github.com/openkursar/hello-halo) — recursos, motores, tabela de instalação e licença MIT.',
-          '[Versões](https://github.com/openkursar/hello-halo/releases) — versão 3.0.5, 1º de novembro de 2026, e arquivos de instalação.',
+          '[Versões](https://github.com/openkursar/hello-halo/releases) — versão 3.2.1, 13 de dezembro de 2026, notas de versão e arquivos de instalação.',
+          '[Guia do desenvolvedor do Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — provedores compatíveis, incluindo Ollama e vLLM.',
+          '[Início rápido do Claude Code Desktop](https://code.claude.com/docs/pt/desktop-quickstart) — o app de desktop da Anthropic e a assinatura que ele exige.',
         ],
       },
       relatedReading: {
@@ -1575,8 +1612,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-17',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/halo-review-hero-zh.webp',
     title: 'Halo 评测：带 Digital Humans 的开源桌面 AI 工作站',
@@ -1615,7 +1652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '智能体引擎：Claude Code、Codex、DeepSeek dsh 或项目自带的 Halo SDK。',
           '取舍：据开发方的安全页面，公开版本的信任模式始终开启，密钥以明文保存。',
         ],
-        updatedDate: '2026-11-17',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1644,7 +1681,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '可以把它想成一个桌面工作台：AI 在您的注视下使用真实的浏览器和终端；应用归您所有且开放，但背后的模型由您自己接入。' },
         ],
         items: [
-          '维护情况：3.0.5 版于 2026年11月1日发布，默认分支在 2026年11月15日有提交，因此不适用项目停更警告。',
+          '维护情况：3.2.1 版于 2026年12月13日发布，默认分支在 2026年12月16日有提交，因此不适用项目停更警告。',
+          '据开发方发布说明，3.2 版的变化：自研 Halo SDK 成为默认引擎；可将模型分组，遇到限流时由另一个模型接手；还可用 ChatGPT 订阅生成图片。',
           '开发方：网站署名发起人为 GitHub 上的 @openkursar-flynn，未提及公司、地址或国家；也未找到隐私政策或版权所有者说明页面。',
           'Digital Humans：按计划或事件触发的 AI 智能体，可从商店安装，并可跨电脑组成团队；这是 3.0 的主打功能，本文未实测。',
           '远程访问：可通过手机、浏览器或飞书、微信、企业微信机器人控制 Halo。',
@@ -1684,8 +1722,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '属性': '价格', 'Halo': '免费' },
           { '属性': '许可证', 'Halo': 'MIT' },
           { '属性': '是否自带模型', 'Halo': '否，需自行接入' },
-          { '属性': '智能体引擎', 'Halo': 'Claude Code、Codex、Halo SDK、DeepSeek dsh' },
-          { '属性': '本地模型', 'Halo': '文档未提及；未测试' },
+          { '属性': '智能体引擎', 'Halo': 'Halo SDK（默认）、Claude Code、Codex、DeepSeek dsh' },
+          { '属性': '本地模型', 'Halo': 'SDK 指南有提及；未测试' },
           { '属性': '远程访问', 'Halo': '手机、浏览器、飞书、微信、企业微信' },
           { '属性': '界面语言数', 'Halo': '7' },
         ],
@@ -1714,6 +1752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Digital Humans：按计划或事件触发的智能体，可从商店安装、一句话创建，或组成团队，团队可包含同事其他电脑上的 Digital Humans，无需中央服务器。',
           'Browser Actions：用于平台操作的可复用脚本，由 AI 决定做什么，脚本负责执行。',
           '兼容 Claude Code 生态的 MCP 服务器和 Skills、7 种界面语言，以及浅色和深色主题。',
+          '3.2 起：按顺序使用或分散到多个账号的模型组、子代理可单独配置模型，以及统一管理 Skills、MCP 服务器和命令行工具的能力库。',
         ],
       },
       models: {
@@ -1721,14 +1760,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '模型与本地 AI',
         content: [
           '**Halo 不附带模型：它使用 Claude Code、Codex、自带的 Halo SDK 引擎或任何兼容 Anthropic 或 OpenAI 的 API，并可同时登录多个 ChatGPT、Claude 和 GitHub Copilot 账号。**',
-          '模型设置页面以 OpenAI、Claude、DeepSeek 和 OpenRouter 为例，并提到 Kiro 和腾讯 CodeBuddy 的免费额度，具体取决于这些服务当前的提供情况。页面未提及 Ollama 或 LM Studio。README 称 Halo SDK 针对开放权重模型做了调优，任何兼容 OpenAI 的 API 都能使用，因此本地服务器或许可行，但 PromptQuorum 没有测试。使用常见的云账号时，您的对话上下文会离开电脑。',
+          '模型设置页面以 OpenAI、Claude、DeepSeek 和 OpenRouter 为例，并提到 Kiro 和腾讯 CodeBuddy 的免费额度，具体取决于这些服务当前的提供情况。页面未提及 Ollama 或 LM Studio。README 称 Halo SDK 针对开放权重模型做了调优，任何兼容 OpenAI 的 API 都能使用，因此本地服务器或许可行，但 PromptQuorum 没有测试。使用常见的云账号时，您的对话上下文会离开电脑。不过，仓库中的 Halo SDK 开发者指南把 Ollama 和 vLLM 列为兼容 OpenAI 的服务商；我们没有试过。',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '隐私与权限',
         content: [
-          '**Halo 没有自己的云服务，对话、文件、记忆和密钥保存在您的电脑上，但开发方的安全页面列出了会离开电脑的数据和需要谨慎对待的设置。** 该页面描述的是 3.0.4 公开版本；PromptQuorum 没有将其与 3.0.5 比对。',
+          '**Halo 没有自己的云服务，对话、文件、记忆和密钥保存在您的电脑上，但开发方的安全页面列出了会离开电脑的数据和需要谨慎对待的设置。** 该页面描述的是 3.0.4 公开版本；PromptQuorum 没有将其与 3.2.1 比对。',
         ],
         items: [
           '发送给模型服务商：对话上下文，包括消息、附件内容和工具结果。',
@@ -1738,6 +1777,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '远程访问：Halo 在所有网络接口的 3456 端口监听，任何知道密码的人都拥有完全控制权，局域网流量为未加密的 HTTP，互联网访问经由 Cloudflare 隧道和 Halo 的地址服务。',
           '其他流量：向 GitHub 检查更新、每 6 小时检查商店来源、通过必应或百度进行网页搜索，以及连接机器人后的即时通讯平台。',
           '个人微信机器人：据开发方安全页面（公开版 3.0.4），它们没有权限控制，任何给它发消息的人都能获得所有者权限。',
+          '3.2.1 版：源代码中“设置”里的信任模式开关仍固定为开启。我们没有运行该应用，上述其他各点也未针对 3.2.1 重新核对。',
         ],
       },
       vsAlternatives: {
@@ -1779,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '不适合：希望每条命令前都有确认提示的人；在 3.0.4 公开版本中无法关闭信任模式。',
           '不适合：需要完全离线使用的人；文档中的模型途径是云账号和 API。',
           '未核实：开发方所在地。网站未提及公司、地址或国家，也未找到隐私政策或版权所有者说明页面。',
-          '未核实：3.0.5 是否改变了安全页面针对 3.0.4 所描述的隐私与权限行为。',
+          '未核实：3.2.1 是否改变了安全页面针对 3.0.4 所描述的隐私与权限行为。',
           '未核实：Halo 大部分由其自身构建、代码超过 50 万行、在企业金融环境中稳定运行的说法。',
           '未核实：跨电脑的 Digital Humans 团队、Android 客户端和即时通讯机器人；均未运行，也没有测量智能体的准确度或速度。',
         ],
@@ -1789,10 +1829,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
           { q: 'Halo 免费吗？', a: '是的。应用采用 MIT 许可，免费使用；您向自己的模型服务商付费，或使用 ChatGPT、Claude 等账号。设置文档还提到 Kiro 和腾讯的免费额度，具体取决于这些服务。' },
-          { q: 'Halo 能通过 Ollama 使用本地模型吗？', a: '文档没有提到 Ollama 或 LM Studio。README 称任何兼容 Anthropic 或 OpenAI 的 API 都能使用，其中可能包括本地服务器，但 PromptQuorum 没有测试。' },
+          { q: 'Halo 能通过 Ollama 使用本地模型吗？', a: '模型设置页面没有提到 Ollama 或 LM Studio。仓库中的 Halo SDK 开发者指南把 Ollama 和 vLLM 列为兼容 OpenAI 的服务商，README 也称任何兼容 API 都能使用，但 PromptQuorum 没有测试本地服务器。' },
           { q: '什么是 Digital Humans？', a: '按计划或事件运行的 AI 成员，可从商店安装或一句话创建，并可组成团队。GitHub 上的 Digital Human Protocol 允许用户发布自己的 Digital Human。' },
           { q: 'Halo 能在手机上使用吗？', a: 'Android 的 .apk 和需从源码构建的 iOS 版本是您电脑上运行的 Halo 的远程客户端，并非独立应用。也可以通过浏览器或飞书、微信、企业微信机器人访问。' },
           { q: 'Halo 如何更新？', a: '它在后台下载更新并提示重启；必需的更新无法推迟，手动检查位于“设置”的“关于”中。' },
+          { q: 'Halo 和 Claude Code 桌面版有什么区别？', a: 'Claude Code 桌面应用是 Anthropic 自家产品，其快速入门要求付费的 Claude 订阅，其他使用途径另有说明。Halo 是另一个项目的 MIT 许可应用，可把 Claude Code 作为多个引擎之一，也接受其他兼容 Anthropic 或 OpenAI 的 API。我们没有实测对比二者。' },
         ],
       },
       verdict: {
@@ -1814,7 +1855,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[联系页面](https://hello-halo.cc/docs/en/contact.html) — 开发方联系渠道；未提及公司、地址或国家。',
           '[更新日志](https://hello-halo.cc/docs/en/guide/changelog.html) — 3.0.4 的发布说明。',
           '[GitHub 仓库与 README](https://github.com/openkursar/hello-halo) — 功能、引擎、安装表和 MIT 许可证。',
-          '[发布页面](https://github.com/openkursar/hello-halo/releases) — 3.0.5 版（2026年11月1日）和安装文件。',
+          '[发布页面](https://github.com/openkursar/hello-halo/releases) — 3.2.1 版（2026年12月13日）的发布说明和安装文件。',
+          '[Halo SDK 开发者指南](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — 支持的服务商，包括 Ollama 和 vLLM。',
+          '[Claude Code 桌面版快速入门](https://code.claude.com/docs/zh-CN/desktop-quickstart) — Anthropic 的桌面应用及其订阅要求。',
         ],
       },
       relatedReading: {
@@ -1834,8 +1877,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-17',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/halo-review-hero-ar.webp',
     title: 'مراجعة Halo: محطة عمل ذكاء اصطناعي مفتوحة المصدر لسطح المكتب مع Digital Humans',
@@ -1874,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'محركات الوكلاء: Claude Code وCodex وDeepSeek dsh أو Halo SDK الخاص بالمشروع.',
           'المقايضات: وضع ثقة مفعّل دائمًا ومفاتيح بنص عادي في الإصدار العام، بحسب صفحة الأمان لدى المطوّر.',
         ],
-        updatedDate: '2026-11-17',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1903,7 +1946,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'تخيّل بيئة عمل على سطح المكتب يستخدم فيها الذكاء الاصطناعي متصفحًا وطرفية حقيقيين وأنت تراقب؛ التطبيق ملكك ومفتوح، لكن النماذج خلفه هي التي تربطها أنت.' },
         ],
         items: [
-          'الصيانة: صدر الإصدار 3.0.5 في 1 نوفمبر 2026، وسُجّل التزام على الفرع الافتراضي في 15 نوفمبر 2026، فلا ينطبق تحذير المشروع المتوقف.',
+          'الصيانة: صدر الإصدار 3.2.1 في 13 ديسمبر 2026، وسُجّل التزام على الفرع الافتراضي في 16 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.',
+          'الجديد في 3.2 بحسب ملاحظات الإصدار لدى المطوّر: أصبح Halo SDK الخاص بالمشروع المحرك الافتراضي، ويمكن تجميع النماذج ليتولى نموذج آخر العمل عند بلوغ حدود الاستخدام، ويمكن توليد الصور عبر اشتراك ChatGPT.',
           'المطوّر: يذكر الموقع مبادرًا هو @openkursar-flynn على GitHub، ولا يذكر شركة ولا عنوانًا ولا بلدًا؛ ولم نجد سياسة خصوصية ولا صفحة بيانات قانونية.',
           'Digital Humans: وكلاء ذكاء اصطناعي مجدولون أو محفَّزون بالأحداث، يمكن تثبيتهم من متجر وتجميعهم في فرق عبر عدة أجهزة؛ وهذه ميزة 3.0 الرئيسية ولم تُختبر هنا.',
           'الوصول عن بُعد: تحكّم في Halo من الهاتف أو المتصفح أو عبر روبوتات Feishu وWeChat وWeCom.',
@@ -1943,8 +1987,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخاصية': 'السعر', 'Halo': 'مجاني' },
           { 'الخاصية': 'الترخيص', 'Halo': 'MIT' },
           { 'الخاصية': 'نموذج خاص مضمَّن', 'Halo': 'لا، تربط نموذجًا بنفسك' },
-          { 'الخاصية': 'محركات الوكلاء', 'Halo': 'Claude Code وCodex وHalo SDK وDeepSeek dsh' },
-          { 'الخاصية': 'النماذج المحلية', 'Halo': 'غير مذكورة في الوثائق؛ لم تُختبر' },
+          { 'الخاصية': 'محركات الوكلاء', 'Halo': 'Halo SDK (افتراضي) وClaude Code وCodex وDeepSeek dsh' },
+          { 'الخاصية': 'النماذج المحلية', 'Halo': 'مذكورة في دليل SDK؛ لم تُختبر' },
           { 'الخاصية': 'الوصول عن بُعد', 'Halo': 'الهاتف والمتصفح وFeishu وWeChat وWeCom' },
           { 'الخاصية': 'لغات الواجهة', 'Halo': '7' },
         ],
@@ -1973,6 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Digital Humans: وكلاء مجدولون أو محفَّزون بالأحداث، يمكن تثبيتهم من متجر أو إنشاؤهم من جملة واحدة أو تجميعهم في فرق قد تضم Digital Humans لزملاء على أجهزة أخرى دون خادم مركزي.',
           'Browser Actions: سكربتات قابلة لإعادة الاستخدام لعمليات المنصات، حيث يقرر الذكاء الاصطناعي ما يفعله وينفّذه السكربت.',
           'خوادم MCP وSkills من منظومة Claude Code، و7 لغات للواجهة، وسمتان فاتحة وداكنة.',
+          'منذ 3.2: مجموعات نماذج تُستخدم بالترتيب أو تُوزَّع على عدة حسابات، ونماذج مستقلة للوكلاء الفرعيين، ومكتبة واحدة لـ Skills وخوادم MCP وأدوات سطر الأوامر.',
         ],
       },
       models: {
@@ -1980,14 +2025,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'النماذج والذكاء الاصطناعي المحلي',
         content: [
           '**لا يتضمن Halo أي نموذج: فهو يستخدم Claude Code أو Codex أو محرك Halo SDK الخاص به أو أي واجهة API متوافقة مع Anthropic أو OpenAI، ويمكنه تسجيل الدخول إلى عدة حسابات ChatGPT وClaude وGitHub Copilot.**',
-          'تذكر صفحة إعداد النماذج OpenAI وClaude وDeepSeek وOpenRouter أمثلةً، وتشير إلى حصص مجانية من Kiro وTencent CodeBuddy تعتمد على ما تقدمه تلك الخدمات حاليًا. ولا تذكر Ollama ولا LM Studio. يقول README إن Halo SDK مضبوط للنماذج مفتوحة الأوزان وإن أي واجهة API متوافقة مع OpenAI تعمل، فقد يكون الخادم المحلي ممكنًا، لكن PromptQuorum لم تختبر ذلك. ومع حسابات السحابة المعتادة يغادر سياق محادثتك الحاسوب.',
+          'تذكر صفحة إعداد النماذج OpenAI وClaude وDeepSeek وOpenRouter أمثلةً، وتشير إلى حصص مجانية من Kiro وTencent CodeBuddy تعتمد على ما تقدمه تلك الخدمات حاليًا. ولا تذكر Ollama ولا LM Studio. يقول README إن Halo SDK مضبوط للنماذج مفتوحة الأوزان وإن أي واجهة API متوافقة مع OpenAI تعمل، فقد يكون الخادم المحلي ممكنًا، لكن PromptQuorum لم تختبر ذلك. ومع حسابات السحابة المعتادة يغادر سياق محادثتك الحاسوب. غير أن دليل المطورين الخاص بـ Halo SDK في المستودع يذكر Ollama وvLLM ضمن المزوّدين المتوافقين مع OpenAI، ولم نجرّب ذلك.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: 'الخصوصية والصلاحيات',
         content: [
-          '**لا يملك Halo خدمة سحابية خاصة به ويحتفظ بالمحادثات والملفات والذاكرة والمفاتيح على حاسوبك، لكن صفحة الأمان لدى المطوّر تسرد بيانات تغادره وإعدادات تستحق الحذر.** تصف الصفحة الإصدار العام 3.0.4؛ ولم تقارنه PromptQuorum بالإصدار 3.0.5.',
+          '**لا يملك Halo خدمة سحابية خاصة به ويحتفظ بالمحادثات والملفات والذاكرة والمفاتيح على حاسوبك، لكن صفحة الأمان لدى المطوّر تسرد بيانات تغادره وإعدادات تستحق الحذر.** تصف الصفحة الإصدار العام 3.0.4؛ ولم تقارنه PromptQuorum بالإصدار 3.2.1.',
         ],
         items: [
           'يُرسَل إلى مزوّدي النماذج: سياق المحادثة، بما في ذلك الرسائل ومحتوى المرفقات ونتائج الأدوات.',
@@ -1997,6 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الوصول عن بُعد: يستمع Halo على جميع واجهات الشبكة عند المنفذ 3456، ولكل من يعرف كلمة المرور تحكم كامل، وحركة الشبكة المحلية HTTP غير مشفّر، ويمر الوصول عبر الإنترنت عبر نفق Cloudflare وخدمة العناوين الخاصة بـ Halo.',
           'حركة أخرى: فحوص التحديث لدى GitHub، وفحص مصادر المتجر كل 6 ساعات، وبحث الويب عبر Bing أو Baidu، ومنصات المراسلة عند ربط روبوت.',
           'روبوتات WeChat الشخصية: بحسب صفحة الأمان لدى المطوّر للإصدار العام 3.0.4، ليس لها أي تحكم في الصلاحيات، فكل من يراسل أحدها يحصل على صلاحيات المالك.',
+          'الإصدار 3.2.1: في الشيفرة المصدرية لا يزال مفتاح وضع الثقة في الإعدادات مثبّتًا على وضع التشغيل. لم نشغّل التطبيق، ولم نعد التحقق من النقاط الأخرى أعلاه في 3.2.1.',
         ],
       },
       vsAlternatives: {
@@ -2038,7 +2084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'غير مناسب: لمن يريد طلب موافقة قبل كل أمر؛ فلا يمكن إيقاف وضع الثقة في الإصدار العام 3.0.4.',
           'غير مناسب: لمن يحتاج إلى العمل دون اتصال بالكامل؛ فمسارات النماذج الموثقة هي حسابات سحابية وواجهات API.',
           'غير متحقَّق منه: مقر المطوّر. لا يذكر الموقع شركة ولا عنوانًا ولا بلدًا، ولم نجد سياسة خصوصية ولا صفحة بيانات قانونية.',
-          'غير متحقَّق منه: هل يغيّر الإصدار 3.0.5 سلوك الخصوصية والصلاحيات الذي تصفه صفحة الأمان للإصدار 3.0.4.',
+          'غير متحقَّق منه: هل يغيّر الإصدار 3.2.1 سلوك الخصوصية والصلاحيات الذي تصفه صفحة الأمان للإصدار 3.0.4.',
           'غير متحقَّق منه: الادعاءات بأن Halo بُني في معظمه بواسطة نفسه، ويتجاوز 500,000 سطر من الشيفرة، ويعمل باستقرار في بيئات مالية للشركات.',
           'غير متحقَّق منه: فرق Digital Humans عبر عدة أجهزة، وعميل Android، وروبوتات المراسلة؛ لم يُشغَّل أي منها، ولم تُقَس دقة الوكلاء أو سرعتهم.',
         ],
@@ -2048,10 +2094,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'هل Halo مجاني؟', a: 'نعم. التطبيق بترخيص MIT ومجاني؛ تدفع لمزوّد النماذج الخاص بك أو تستخدم حسابًا مثل ChatGPT أو Claude. وتشير وثائق الإعداد أيضًا إلى حصص مجانية من Kiro وTencent تعتمد على تلك الخدمات.' },
-          { q: 'هل يستطيع Halo تشغيل نماذج محلية عبر Ollama؟', a: 'لا تذكر الوثائق Ollama ولا LM Studio. يقول README إن أي واجهة API متوافقة مع Anthropic أو OpenAI تعمل، وقد يشمل ذلك خادمًا محليًا، لكن PromptQuorum لم تختبر ذلك.' },
+          { q: 'هل يستطيع Halo تشغيل نماذج محلية عبر Ollama؟', a: 'لا تذكر صفحة إعداد النماذج Ollama ولا LM Studio. ويُدرج دليل مطوري Halo SDK في المستودع Ollama وvLLM ضمن المزوّدين المتوافقين مع OpenAI، ويقول README إن أي واجهة API متوافقة تعمل، لكن PromptQuorum لم تختبر خادمًا محليًا.' },
           { q: 'ما هم Digital Humans؟', a: 'أعضاء ذكاء اصطناعي يعملون وفق جدول أو عند وقوع أحداث، ويمكن تثبيتهم من متجر أو إنشاؤهم من جملة واحدة وتجميعهم في فرق. ويتيح Digital Human Protocol على GitHub نشر Digital Humans خاصة بك.' },
           { q: 'هل يعمل Halo على الهاتف؟', a: 'تطبيق Android بصيغة .apk ونسخة iOS التي تُبنى من الشيفرة المصدرية عميلان بعيدان لتطبيق Halo الذي يعمل على حاسوبك، وليسا تطبيقين مستقلين. ويمكن الوصول إليه أيضًا عبر متصفح أو روبوتات Feishu وWeChat وWeCom.' },
           { q: 'كيف يتحدّث Halo؟', a: 'ينزّل التحديثات في الخلفية ويطلب إعادة التشغيل؛ ولا يمكن تأجيل التحديثات الإلزامية، والفحص اليدوي في الإعدادات ثم حول.' },
+          { q: 'ما الفرق بين Halo وتطبيق Claude Code لسطح المكتب؟', a: 'تطبيق Claude Code لسطح المكتب منتج Anthropic نفسها، ويطلب دليل البدء السريع اشتراك Claude مدفوعًا، مع طرق أخرى موصوفة في صفحة منفصلة. أما Halo فتطبيق من مشروع آخر بترخيص MIT يمكنه استخدام Claude Code ضمن عدة محركات، ويقبل واجهات API أخرى متوافقة مع Anthropic أو OpenAI. لم نقارن بينهما عمليًا.' },
         ],
       },
       verdict: {
@@ -2073,7 +2120,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[صفحة الاتصال](https://hello-halo.cc/docs/en/contact.html) — قنوات الاتصال بالمطوّر؛ دون شركة أو عنوان أو بلد.',
           '[سجل التغييرات](https://hello-halo.cc/docs/en/guide/changelog.html) — ملاحظات إصدار 3.0.4.',
           '[مستودع GitHub وREADME](https://github.com/openkursar/hello-halo) — المزايا والمحركات وجدول التثبيت وترخيص MIT.',
-          '[الإصدارات](https://github.com/openkursar/hello-halo/releases) — الإصدار 3.0.5 في 1 نوفمبر 2026 وملفات التثبيت.',
+          '[الإصدارات](https://github.com/openkursar/hello-halo/releases) — الإصدار 3.2.1 بتاريخ 13 ديسمبر 2026 وملاحظاته وملفات التثبيت.',
+          '[دليل مطوري Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — المزوّدون المدعومون، ومنهم Ollama وvLLM.',
+          '[البدء السريع لتطبيق Claude Code لسطح المكتب](https://code.claude.com/docs/en/desktop-quickstart) — تطبيق Anthropic لسطح المكتب والاشتراك الذي يتطلبه.',
         ],
       },
       relatedReading: {
@@ -2093,8 +2142,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-17',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/halo-review-hero-ko.webp',
     title: 'Halo 리뷰: Digital Humans를 갖춘 오픈소스 데스크톱 AI 워크스테이션',
@@ -2133,7 +2182,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '에이전트 엔진: Claude Code, Codex, DeepSeek dsh 또는 프로젝트 자체의 Halo SDK.',
           '절충점: 개발 측 보안 페이지에 따르면 공개 빌드는 신뢰 모드가 항상 켜져 있고 키가 평문으로 저장됩니다.',
         ],
-        updatedDate: '2026-11-17',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -2162,7 +2211,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'AI가 사용자가 지켜보는 가운데 실제 브라우저와 터미널을 쓰는 데스크톱 작업 환경이라고 생각하시면 됩니다. 앱은 사용자의 것이며 공개되어 있지만, 그 뒤의 모델은 사용자가 연결하는 것입니다.' },
         ],
         items: [
-          '유지보수: 버전 3.0.5는 2026년 11월 1일에 릴리스되었고 기본 브랜치에 2026년 11월 15일 커밋이 있어 방치 프로젝트 경고는 해당하지 않습니다.',
+          '유지보수: 버전 3.2.1은 2026년 12월 13일에 릴리스되었고 기본 브랜치에 2026년 12월 16일 커밋이 있어 방치 프로젝트 경고는 해당하지 않습니다.',
+          '개발사 릴리스 노트에 따른 3.2의 변화: 자체 Halo SDK가 기본 엔진이 되었고, 모델을 그룹으로 묶어 속도 제한 시 다른 모델이 이어받게 할 수 있으며, ChatGPT 구독으로 이미지를 생성할 수 있습니다.',
           '개발 측: 사이트는 GitHub의 @openkursar-flynn을 발기인으로 밝히지만 회사, 주소, 국가는 명시하지 않으며 개인정보 처리방침이나 운영자 정보 페이지도 찾지 못했습니다.',
           'Digital Humans: 일정이나 이벤트로 동작하는 AI 에이전트로, 스토어에서 설치하고 여러 컴퓨터에 걸친 팀으로 묶을 수 있습니다. 3.0의 핵심 기능이지만 여기서는 테스트하지 않았습니다.',
           '원격 접속: 휴대폰, 브라우저, Feishu·WeChat·WeCom 봇으로 Halo를 제어할 수 있습니다.',
@@ -2202,8 +2252,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '가격', 'Halo': '무료' },
           { '항목': '라이선스', 'Halo': 'MIT' },
           { '항목': '자체 모델 포함', 'Halo': '아니요, 직접 연결' },
-          { '항목': '에이전트 엔진', 'Halo': 'Claude Code, Codex, Halo SDK, DeepSeek dsh' },
-          { '항목': '로컬 모델', 'Halo': '문서에 언급 없음, 미테스트' },
+          { '항목': '에이전트 엔진', 'Halo': 'Halo SDK(기본), Claude Code, Codex, DeepSeek dsh' },
+          { '항목': '로컬 모델', 'Halo': 'SDK 가이드에 언급, 미테스트' },
           { '항목': '원격 접속', 'Halo': '휴대폰, 브라우저, Feishu, WeChat, WeCom' },
           { '항목': '인터페이스 언어', 'Halo': '7개' },
         ],
@@ -2232,6 +2282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Digital Humans: 일정이나 이벤트로 동작하는 에이전트로, 스토어에서 설치하거나 한 문장으로 만들거나, 중앙 서버 없이 다른 컴퓨터에 있는 동료의 Digital Humans까지 포함할 수 있는 팀으로 묶을 수 있습니다.',
           'Browser Actions: 플랫폼 작업을 위한 재사용 가능한 스크립트로, 무엇을 할지는 AI가 정하고 스크립트가 실행합니다.',
           'Claude Code 생태계와 호환되는 MCP 서버와 Skills, 7개 인터페이스 언어, 라이트·다크 테마.',
+          '3.2부터: 순서대로 사용하거나 여러 계정에 분산하는 모델 그룹, 하위 에이전트별 모델 지정, Skills·MCP 서버·명령줄 도구를 모은 하나의 라이브러리.',
         ],
       },
       models: {
@@ -2239,14 +2290,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '모델과 로컬 AI',
         content: [
           '**Halo는 모델을 포함하지 않으며 Claude Code, Codex, 자체 Halo SDK 엔진 또는 Anthropic 호환·OpenAI 호환 API를 사용하고, 여러 ChatGPT, Claude, GitHub Copilot 계정에 로그인할 수 있습니다.**',
-          '모델 설정 페이지는 예로 OpenAI, Claude, DeepSeek, OpenRouter를 들고 Kiro와 Tencent CodeBuddy의 무료 할당량도 언급하지만, 이는 각 서비스의 현재 제공 내용에 따라 다릅니다. Ollama나 LM Studio는 언급하지 않습니다. README는 Halo SDK가 오픈 웨이트 모델에 맞게 조정되었고 OpenAI 호환 API라면 무엇이든 동작한다고 하므로 로컬 서버도 가능할 수 있으나, PromptQuorum은 테스트하지 않았습니다. 일반적인 클라우드 계정을 쓰면 대화 컨텍스트가 컴퓨터 밖으로 나갑니다.',
+          '모델 설정 페이지는 예로 OpenAI, Claude, DeepSeek, OpenRouter를 들고 Kiro와 Tencent CodeBuddy의 무료 할당량도 언급하지만, 이는 각 서비스의 현재 제공 내용에 따라 다릅니다. Ollama나 LM Studio는 언급하지 않습니다. README는 Halo SDK가 오픈 웨이트 모델에 맞게 조정되었고 OpenAI 호환 API라면 무엇이든 동작한다고 하므로 로컬 서버도 가능할 수 있으나, PromptQuorum은 테스트하지 않았습니다. 일반적인 클라우드 계정을 쓰면 대화 컨텍스트가 컴퓨터 밖으로 나갑니다. 다만 저장소의 Halo SDK 개발자 가이드는 OpenAI 호환 제공업체로 Ollama와 vLLM을 언급합니다. 직접 시험해 보지는 않았습니다.',
         ],
       },
       privacy: {
         id: 'privacy',
         title: '개인정보와 권한',
         content: [
-          '**Halo에는 자체 클라우드 서비스가 없고 대화, 파일, 메모리, 키를 사용자의 컴퓨터에 보관하지만, 개발 측 보안 페이지에는 밖으로 나가는 데이터와 주의가 필요한 설정이 나와 있습니다.** 이 페이지는 3.0.4 공개 빌드를 설명하며, PromptQuorum은 3.0.5와 비교하지 않았습니다.',
+          '**Halo에는 자체 클라우드 서비스가 없고 대화, 파일, 메모리, 키를 사용자의 컴퓨터에 보관하지만, 개발 측 보안 페이지에는 밖으로 나가는 데이터와 주의가 필요한 설정이 나와 있습니다.** 이 페이지는 3.0.4 공개 빌드를 설명하며, PromptQuorum은 3.2.1과 비교하지 않았습니다.',
         ],
         items: [
           '모델 제공업체로 전송: 메시지, 첨부 파일 내용, 도구 결과를 포함한 대화 컨텍스트.',
@@ -2256,6 +2307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '원격 접속: Halo는 모든 네트워크 인터페이스의 3456번 포트에서 대기하고, 비밀번호를 아는 사람은 누구나 전체 제어권을 가지며, 로컬 네트워크 트래픽은 암호화되지 않은 HTTP이고, 인터넷 접속은 Cloudflare 터널과 Halo의 주소 서비스를 거칩니다.',
           '기타 트래픽: GitHub에 대한 업데이트 확인, 6시간마다 스토어 소스 확인, Bing 또는 Baidu를 통한 웹 검색, 봇이 연결된 경우 메신저 플랫폼.',
           '개인 WeChat 봇: 개발사의 보안 페이지(공개 빌드 3.0.4)에 따르면 권한 제어가 없어 메시지를 보내는 누구나 소유자 권한을 얻습니다.',
+          '버전 3.2.1: 소스 코드상 설정의 신뢰 모드 스위치는 여전히 켜짐으로 고정되어 있습니다. 앱은 실행하지 않았으며, 위의 다른 항목은 3.2.1 기준으로 다시 확인하지 않았습니다.',
         ],
       },
       vsAlternatives: {
@@ -2297,7 +2349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '부적합: 명령마다 승인을 받고 싶은 사람. 3.0.4 공개 빌드에서는 신뢰 모드를 끌 수 없습니다.',
           '부적합: 완전한 오프라인 사용이 필요한 사람. 문서에 나온 모델 경로는 클라우드 계정과 API입니다.',
           '미확인: 개발 측의 소재지. 사이트는 회사, 주소, 국가를 밝히지 않으며 개인정보 처리방침이나 운영자 정보 페이지도 찾지 못했습니다.',
-          '미확인: 보안 페이지가 3.0.4에 대해 설명한 개인정보 및 권한 동작이 3.0.5에서 바뀌었는지 여부.',
+          '미확인: 보안 페이지가 3.0.4에 대해 설명한 개인정보 및 권한 동작이 3.2.1에서 바뀌었는지 여부.',
           '미확인: Halo 대부분이 Halo 자신으로 만들어졌고, 코드가 50만 줄을 넘으며, 기업 금융 환경에서 안정적으로 가동된다는 주장.',
           '미확인: 여러 컴퓨터에 걸친 Digital Humans 팀, Android 클라이언트, 메신저 봇. 어느 것도 실행하지 않았으며 에이전트의 정확도나 속도도 측정하지 않았습니다.',
         ],
@@ -2307,10 +2359,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'FAQ',
         faqs: [
           { q: 'Halo는 무료입니까?', a: '예. 앱은 MIT 라이선스이며 무료입니다. 자신의 모델 제공업체에 비용을 내거나 ChatGPT, Claude 같은 계정을 사용합니다. 설정 문서에는 Kiro와 Tencent의 무료 할당량도 언급되는데, 이는 해당 서비스에 따라 달라집니다.' },
-          { q: 'Halo는 Ollama로 로컬 모델을 쓸 수 있습니까?', a: '문서에는 Ollama도 LM Studio도 나오지 않습니다. README는 Anthropic 호환 또는 OpenAI 호환 API라면 동작한다고 하며 여기에 로컬 서버가 포함될 수 있지만, PromptQuorum은 테스트하지 않았습니다.' },
+          { q: 'Halo는 Ollama로 로컬 모델을 쓸 수 있습니까?', a: '모델 설정 페이지에는 Ollama도 LM Studio도 나오지 않습니다. 저장소의 Halo SDK 개발자 가이드는 OpenAI 호환 제공업체로 Ollama와 vLLM을 들고 README는 호환 API라면 동작한다고 하지만, PromptQuorum은 로컬 서버를 테스트하지 않았습니다.' },
           { q: 'Digital Humans란 무엇입니까?', a: '일정이나 이벤트에 따라 실행되는 AI 구성원으로, 스토어에서 설치하거나 한 문장으로 만들 수 있고 팀으로 묶을 수 있습니다. GitHub의 Digital Human Protocol을 통해 직접 만든 것을 공개할 수 있습니다.' },
           { q: 'Halo는 휴대폰에서 작동합니까?', a: 'Android .apk와 소스에서 빌드하는 iOS 버전은 사용자의 컴퓨터에서 실행 중인 Halo의 원격 클라이언트이며 독립 실행형 앱이 아닙니다. 브라우저나 Feishu, WeChat, WeCom 봇으로도 접속할 수 있습니다.' },
           { q: 'Halo는 어떻게 업데이트됩니까?', a: '백그라운드에서 업데이트를 내려받고 재시작을 요청합니다. 필수 업데이트는 미룰 수 없으며 수동 확인은 설정의 정보 항목에 있습니다.' },
+          { q: 'Halo는 Claude Code 데스크톱 앱과 어떻게 다릅니까?', a: 'Claude Code 데스크톱 앱은 Anthropic의 자체 제품이며, 빠른 시작 문서는 유료 Claude 구독을 요구하고 다른 이용 경로는 별도로 설명합니다. Halo는 다른 프로젝트의 MIT 라이선스 앱으로, Claude Code를 여러 엔진 중 하나로 사용할 수 있고 Anthropic 호환 또는 OpenAI 호환 API도 받습니다. 두 앱을 직접 비교해 보지는 않았습니다.' },
         ],
       },
       verdict: {
@@ -2332,7 +2385,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[문의 페이지](https://hello-halo.cc/docs/en/contact.html) — 개발 측 연락 채널. 회사, 주소, 국가는 없음.',
           '[변경 내역](https://hello-halo.cc/docs/en/guide/changelog.html) — 3.0.4 릴리스 노트.',
           '[GitHub 저장소와 README](https://github.com/openkursar/hello-halo) — 기능, 엔진, 설치 표, MIT 라이선스.',
-          '[릴리스](https://github.com/openkursar/hello-halo/releases) — 버전 3.0.5(2026년 11월 1일)와 설치 파일.',
+          '[릴리스](https://github.com/openkursar/hello-halo/releases) — 버전 3.2.1(2026년 12월 13일) 릴리스 노트와 설치 파일.',
+          '[Halo SDK 개발자 가이드](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — Ollama와 vLLM을 포함한 지원 제공업체.',
+          '[Claude Code 데스크톱 빠른 시작](https://code.claude.com/docs/ko/desktop-quickstart) — Anthropic의 데스크톱 앱과 필요한 구독.',
         ],
       },
       relatedReading: {

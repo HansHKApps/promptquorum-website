@@ -26,7 +26,7 @@ export const app: ToolRecord = {
   license: 'MIT', // LICENSE file text read 2026-11-17
   price: 'free', // free, MIT; model usage billed by the user's own provider or account
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no hardware figure stated
-  stars: 1941, // GitHub API 2026-11-17
+  stars: 1958, // GitHub API 2026-12-19
   addedDate: '2026-11-17',
   status: 'listed',
   uses: ['chat', 'code', 'agent', 'docs'],
@@ -36,7 +36,7 @@ export const app: ToolRecord = {
     web: 'https://hello-halo.cc',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v3.0.5 (2026-11-01) lists Halo-3.0.5-arm64.dmg, Halo-3.0.5-Intel.dmg, Halo-Setup-3.0.5.exe, Halo-3.0.5.AppImage and Halo-3.0.5.apk; the install docs say no Node.js or command line is needed, the Mac build is notarized, the Windows installer is not code-signed yet (SmartScreen warning) and the Linux build has no AI terminal; checked 2026-11-17, installers not run',
+  installEvidence: 'GitHub Releases v3.2.1 (2026-12-13) lists Halo-3.2.1-arm64.dmg, Halo-3.2.1-Intel.dmg, Halo-Setup-3.2.1.exe, Halo-3.2.1.AppImage and Halo-3.2.1.apk; the install docs say no Node.js or command line is needed, the Mac build is notarized, the Windows installer is not code-signed yet (SmartScreen warning) and the Linux build has no AI terminal; checked 2026-12-19, installers not run',
   tagline: {
     en: 'Open-source desktop AI workstation for chat, coding agents, an AI-driven browser and Office documents, with persistent "Digital Humans" and remote access',
     de: 'Quelloffene Desktop-KI-Arbeitsstation für Chat, Coding-Agenten, einen KI-gesteuerten Browser und Office-Dokumente, mit dauerhaften „Digital Humans“ und Fernzugriff',
@@ -50,13 +50,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'halo-review',
   pqReview: {
-    date: '2026-11-17',
-    version: '3.0.5',
-    versionSourceUrl: 'https://github.com/openkursar/hello-halo/releases/tag/v3.0.5',
+    date: '2026-12-19',
+    version: '3.2.1',
+    versionSourceUrl: 'https://github.com/openkursar/hello-halo/releases/tag/v3.2.1',
   },
   hqCountry: 'CN',
   hqCountrySource: 'https://hello-halo.cc/', // OWNER DECISION 2026-11-17: country is a statement by the owner; the site has no privacy policy or imprint and shows no company or address
-  lastVerifiedDate: '2026-11-17',
-  lastUpstreamUpdate: '2026-11-15', // GitHub API: last commit on the default branch 2026-11-15T15:32Z (pushed_at 2026-11-17); latest release v3.0.5 published 2026-11-01
-  lastUpstreamUpdateSource: 'https://github.com/openkursar/hello-halo (last commit 2026-11-15; latest release v3.0.5, 2026-11-01)',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-16', // GitHub API: last commit on the default branch 2026-12-16T14:43Z; latest release v3.2.1 published 2026-12-13
+  lastUpstreamUpdateSource: 'https://github.com/openkursar/hello-halo (last commit 2026-12-16; latest release v3.2.1, 2026-12-13)',
 }
