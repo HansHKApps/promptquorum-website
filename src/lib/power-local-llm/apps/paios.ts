@@ -3,6 +3,8 @@
 // github.com/Puzzaks/PAIOS (README, CHANGELOG, ROADMAP, releases, GitHub API) and the
 // Google Play listing (page.puzzak.paios) — not TODO placeholders.
 
+// 2026-12-19: second round of developer comments (Gemini Nano v4 stable, 1.9.1 web UI and local network server), checked and integrated.
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -40,19 +42,21 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'paios-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   pqReview: {
-    date: '2026-12-14', // 1.8.9 = latest GitHub release, published 2026-11-20 (Play listing: 1.8.9-PlayStore)
-    version: '1.8.9',
+    date: '2026-12-19', // 1.9.1 = latest GitHub release, published 2026-12-18
+    version: '1.9.1',
     versionSourceUrl: 'https://github.com/Puzzaks/PAIOS/releases',
   },
   // Comparison attributes: each value verified against the project's official README/ROADMAP on 2026-10-02; a missing key = not stated there, never false.
   // Only Gemini Nano via AICore is supported (no model import), so those keys stay unset.
   compare: { offline: true },
-  lastVerifiedDate: '2026-12-14',
-  lastUpstreamUpdate: '2026-11-20', // GitHub release v1.8.9 and last push, read 2026-12-14
-  lastUpstreamUpdateSource: 'https://github.com/Puzzaks/PAIOS/releases/tag/v1.8.9',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-18', // GitHub release v1.9.1, read 2026-12-19
+  lastUpstreamUpdateSource: 'https://github.com/Puzzaks/PAIOS/releases/tag/v1.9.1',
   installEffort: 'installer',
-  installEvidence: 'PAIOS_v1.8.9_GitHub.apk release asset and Google Play listing, checked 2026-12-14',
-  founderReviewedDate: '2026-10-05', // developer Puzzak read the review and supplied corrections 2026-10-05
+  installEvidence: 'PAIOS_v1.9.1_GitHub.apk release asset, checked 2026-12-19; Google Play listing, checked 2026-12-14',
+  founderReviewedDate: '2026-12-19',
+  founderReviewDates: ['2026-10-05', '2026-12-19'],
+  // // developer Puzzak read the review and supplied corrections 2026-10-05
   founder: {
     who: {
       en: 'Puzzak, developer',
@@ -179,6 +183,11 @@ export const app: ToolRecord = {
     },
   },
   changelog: [
+    {
+      date: '2026-12-19',
+      note: 'Developer feedback: Gemini Nano v4 is the stable model on natively supporting phones; version 1.9.1 adds a web UI and a local network server.',
+      source: 'founder',
+    },
     {
       date: '2026-10-05',
       note: 'Developer review: clarified that only Gemini Nano is supported, image input is not implemented, device support is decided by Google (not locked to the Pixel 9/10), and the Play Store is required.',
