@@ -109,8 +109,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>A LoRA run needs three things: a file of example pairs, a LoRA configuration and a trainer.</strong> The sketch below follows the [PEFT LoRA guide](https://huggingface.co/docs/peft/main/en/developer_guides/lora) and the [TRL SFTTrainer documentation](https://huggingface.co/docs/trl/main/en/sft_trainer); replace the model name and check it against the library versions you install.',
         ],
-        codeBlock: `from datasets import load_dataset
+        codeBlock: `import torch
+from datasets import load_dataset
 from peft import AutoPeftModelForCausalLM, LoraConfig
+from transformers import AutoTokenizer
 from trl import SFTConfig, SFTTrainer
 
 # train.jsonl: one {"prompt": "...", "completion": "..."} object per line
@@ -120,7 +122,7 @@ lora = LoraConfig(r=16, lora_alpha=16, target_modules="all-linear", task_type="C
 
 trainer = SFTTrainer(
     model="your-base-model",
-    args=SFTConfig(output_dir="my-lora-adapter"),
+    args=SFTConfig(output_dir="my-lora-adapter", model_init_kwargs={"dtype": torch.bfloat16}),
     train_dataset=data,
     peft_config=lora,
 )
@@ -129,7 +131,8 @@ trainer.save_model()  # saves the adapter, not a full model
 
 # Optional: merge the adapter into the base model
 merged = AutoPeftModelForCausalLM.from_pretrained("my-lora-adapter").merge_and_unload()
-merged.save_pretrained("merged-model")`,
+merged.save_pretrained("merged-model")
+AutoTokenizer.from_pretrained("my-lora-adapter").save_pretrained("merged-model")`,
         items: [
           'r is the rank of the added matrices. A higher rank gives more learning capacity and uses more memory; the PEFT default is 8.',
           'lora_alpha scales the update (by lora_alpha / r in standard LoRA).',
@@ -141,7 +144,7 @@ merged.save_pretrained("merged-model")`,
         id: 'learns-less-forgets-less',
         title: 'LoRA Learns Less and Forgets Less',
         content: [
-          'A controlled study of LoRA and full fine-tuning on code and math tasks (Biderman et al., published in TMLR) found that standard low-rank LoRA settings substantially underperform full fine-tuning when a task requires learning a large amount of new knowledge, while LoRA preserves more of the base model\'s original abilities on unrelated tasks. The authors link the gap to rank: full fine-tuning updates weights with a rank 10 to 100 times higher than typical LoRA configurations.',
+          'A controlled study of LoRA and full fine-tuning on code and math tasks (Biderman et al., published in TMLR) found that standard low-rank LoRA settings substantially underperform full fine-tuning when a task requires learning a large amount of new knowledge, while LoRA preserves more of the base model\'s original abilities on unrelated tasks. The authors suggest rank as one possible explanation: full fine-tuning updates weights with a rank 10 to 100 times higher than typical LoRA configurations.',
           'In practice, LoRA is the safer choice when you want to adjust behavior without damaging general ability, and full fine-tuning is the better choice when you must teach the model a large new body of domain knowledge. Raising the LoRA rank and applying it to more weight matrices can narrow the gap, at the cost of more memory.',
         ],
       },
@@ -175,7 +178,7 @@ merged.save_pretrained("merged-model")`,
           },
           {
             q: 'How much VRAM does LoRA fine-tuning actually save compared to full fine-tuning?',
-            a: 'The exact figure depends on model size, context length, batch size and optimizer. The Axolotl documentation puts LoRA at roughly 2–3 times less memory than full fine-tuning: for a 7–8B model about 16–24 GB instead of 60–80 GB. The saving comes from tracking gradients and optimizer state only for the small added matrices.',
+            a: 'The exact figure depends on model size, context length, batch size and optimizer. The Axolotl documentation estimates that for a 7–8B model LoRA needs about 16–24 GB instead of 60–80 GB. The saving comes from tracking gradients and optimizer state only for the small added matrices.',
           },
           {
             q: 'What is QLoRA and how does it relate to LoRA?',
@@ -304,8 +307,10 @@ merged.save_pretrained("merged-model")`,
         content: [
           '<strong>Ein LoRA-Lauf braucht drei Dinge: eine Datei mit Beispielpaaren, eine LoRA-Konfiguration und einen Trainer.</strong> Die Skizze folgt der [PEFT-Anleitung zu LoRA](https://huggingface.co/docs/peft/main/en/developer_guides/lora) und der [Dokumentation zum TRL-SFTTrainer](https://huggingface.co/docs/trl/main/en/sft_trainer); ersetzen Sie den Modellnamen und prüfen Sie den Code gegen Ihre installierten Bibliotheksversionen.',
         ],
-        codeBlock: `from datasets import load_dataset
+        codeBlock: `import torch
+from datasets import load_dataset
 from peft import AutoPeftModelForCausalLM, LoraConfig
+from transformers import AutoTokenizer
 from trl import SFTConfig, SFTTrainer
 
 # train.jsonl: one {"prompt": "...", "completion": "..."} object per line
@@ -315,7 +320,7 @@ lora = LoraConfig(r=16, lora_alpha=16, target_modules="all-linear", task_type="C
 
 trainer = SFTTrainer(
     model="your-base-model",
-    args=SFTConfig(output_dir="my-lora-adapter"),
+    args=SFTConfig(output_dir="my-lora-adapter", model_init_kwargs={"dtype": torch.bfloat16}),
     train_dataset=data,
     peft_config=lora,
 )
@@ -324,7 +329,8 @@ trainer.save_model()  # saves the adapter, not a full model
 
 # Optional: merge the adapter into the base model
 merged = AutoPeftModelForCausalLM.from_pretrained("my-lora-adapter").merge_and_unload()
-merged.save_pretrained("merged-model")`,
+merged.save_pretrained("merged-model")
+AutoTokenizer.from_pretrained("my-lora-adapter").save_pretrained("merged-model")`,
         items: [
           'r ist der Rang der Zusatzmatrizen. Ein höherer Rang bietet mehr Lernkapazität und braucht mehr Speicher; der PEFT-Standardwert ist 8.',
           'lora_alpha skaliert die Änderung (bei Standard-LoRA mit lora_alpha / r).',
@@ -336,7 +342,7 @@ merged.save_pretrained("merged-model")`,
         id: 'learns-less-forgets-less',
         title: 'LoRA lernt weniger und vergisst weniger',
         content: [
-          'Eine kontrollierte Studie zu LoRA und vollständigem Fine-Tuning bei Code- und Mathematikaufgaben (Biderman et al., veröffentlicht in TMLR) ergab, dass Standard-LoRA-Einstellungen mit niedrigem Rang deutlich schlechter abschneiden als vollständiges Fine-Tuning, wenn eine Aufgabe viel neues Wissen erfordert, während LoRA bei nicht verwandten Aufgaben mehr der ursprünglichen Fähigkeiten des Basismodells bewahrt. Die Autoren führen den Unterschied auf den Rang zurück: Vollständiges Fine-Tuning aktualisiert Gewichte mit einem 10- bis 100-fach höheren Rang als typische LoRA-Konfigurationen.',
+          'Eine kontrollierte Studie zu LoRA und vollständigem Fine-Tuning bei Code- und Mathematikaufgaben (Biderman et al., veröffentlicht in TMLR) ergab, dass Standard-LoRA-Einstellungen mit niedrigem Rang deutlich schlechter abschneiden als vollständiges Fine-Tuning, wenn eine Aufgabe viel neues Wissen erfordert, während LoRA bei nicht verwandten Aufgaben mehr der ursprünglichen Fähigkeiten des Basismodells bewahrt. Die Autoren nennen den Rang als eine mögliche Erklärung: Vollständiges Fine-Tuning aktualisiert Gewichte mit einem 10- bis 100-fach höheren Rang als typische LoRA-Konfigurationen.',
           'In der Praxis ist LoRA die sicherere Wahl, wenn Sie das Verhalten anpassen möchten, ohne die allgemeinen Fähigkeiten zu beeinträchtigen. Vollständiges Fine-Tuning ist besser, wenn Sie dem Modell einen großen neuen Bestand an Fachwissen beibringen müssen. Ein höherer LoRA-Rang und der Einsatz auf mehr Gewichtsmatrizen können die Lücke verkleinern, kosten aber mehr Speicher.',
         ],
       },
@@ -370,7 +376,7 @@ merged.save_pretrained("merged-model")`,
           },
           {
             q: 'Wie viel VRAM spart LoRA-Fine-Tuning tatsächlich im Vergleich zu vollständigem Fine-Tuning?',
-            a: 'Die genaue Zahl hängt von Modellgröße, Kontextlänge, Batchgröße und Optimizer ab. Laut Axolotl-Dokumentation braucht LoRA etwa 2- bis 3-mal weniger Speicher als vollständiges Fine-Tuning: für ein 7–8B-Modell etwa 16–24 GB statt 60–80 GB. Die Ersparnis entsteht, weil Gradienten und Optimizer-Zustand nur für die kleinen Zusatzmatrizen geführt werden.',
+            a: 'Die genaue Zahl hängt von Modellgröße, Kontextlänge, Batchgröße und Optimizer ab. Laut Schätzung der Axolotl-Dokumentation braucht LoRA für ein 7–8B-Modell etwa 16–24 GB statt 60–80 GB. Die Ersparnis entsteht, weil Gradienten und Optimizer-Zustand nur für die kleinen Zusatzmatrizen geführt werden.',
           },
           {
             q: 'Was ist QLoRA und wie hängt es mit LoRA zusammen?',
@@ -499,8 +505,10 @@ merged.save_pretrained("merged-model")`,
         content: [
           '<strong>Un entraînement LoRA demande trois éléments : un fichier de paires d\'exemples, une configuration LoRA et un trainer.</strong> L\'ébauche ci-dessous suit le [guide LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) et la [documentation du SFTTrainer de TRL](https://huggingface.co/docs/trl/main/en/sft_trainer) ; remplacez le nom du modèle et vérifiez le code avec les versions de bibliothèques installées.',
         ],
-        codeBlock: `from datasets import load_dataset
+        codeBlock: `import torch
+from datasets import load_dataset
 from peft import AutoPeftModelForCausalLM, LoraConfig
+from transformers import AutoTokenizer
 from trl import SFTConfig, SFTTrainer
 
 # train.jsonl: one {"prompt": "...", "completion": "..."} object per line
@@ -510,7 +518,7 @@ lora = LoraConfig(r=16, lora_alpha=16, target_modules="all-linear", task_type="C
 
 trainer = SFTTrainer(
     model="your-base-model",
-    args=SFTConfig(output_dir="my-lora-adapter"),
+    args=SFTConfig(output_dir="my-lora-adapter", model_init_kwargs={"dtype": torch.bfloat16}),
     train_dataset=data,
     peft_config=lora,
 )
@@ -519,7 +527,8 @@ trainer.save_model()  # saves the adapter, not a full model
 
 # Optional: merge the adapter into the base model
 merged = AutoPeftModelForCausalLM.from_pretrained("my-lora-adapter").merge_and_unload()
-merged.save_pretrained("merged-model")`,
+merged.save_pretrained("merged-model")
+AutoTokenizer.from_pretrained("my-lora-adapter").save_pretrained("merged-model")`,
         items: [
           'r est le rang des matrices ajoutées. Un rang plus élevé offre plus de capacité et consomme plus de mémoire ; la valeur par défaut de PEFT est 8.',
           'lora_alpha met à l\'échelle la modification (par lora_alpha / r en LoRA standard).',
@@ -531,7 +540,7 @@ merged.save_pretrained("merged-model")`,
         id: 'learns-less-forgets-less',
         title: 'LoRA apprend moins et oublie moins',
         content: [
-          'Une étude contrôlée de LoRA et du fine-tuning complet sur des tâches de code et de mathématiques (Biderman et al., publiée dans TMLR) a montré que les réglages LoRA standard à faible rang sont nettement moins performants que le fine-tuning complet lorsqu\'une tâche exige d\'apprendre beaucoup de connaissances nouvelles, tandis que LoRA préserve davantage les capacités d\'origine du modèle de base sur des tâches sans rapport. Les auteurs relient cet écart au rang : le fine-tuning complet met à jour les poids avec un rang 10 à 100 fois supérieur à celui des configurations LoRA habituelles.',
+          'Une étude contrôlée de LoRA et du fine-tuning complet sur des tâches de code et de mathématiques (Biderman et al., publiée dans TMLR) a montré que les réglages LoRA standard à faible rang sont nettement moins performants que le fine-tuning complet lorsqu\'une tâche exige d\'apprendre beaucoup de connaissances nouvelles, tandis que LoRA préserve davantage les capacités d\'origine du modèle de base sur des tâches sans rapport. Les auteurs avancent le rang comme une explication possible : le fine-tuning complet met à jour les poids avec un rang 10 à 100 fois supérieur à celui des configurations LoRA habituelles.',
           'En pratique, LoRA est le choix le plus sûr pour ajuster le comportement sans dégrader les capacités générales, et le fine-tuning complet est préférable lorsqu\'il faut transmettre au modèle un vaste corpus de connaissances métier. Augmenter le rang LoRA et l\'appliquer à davantage de matrices de poids peut réduire l\'écart, au prix de plus de mémoire.',
         ],
       },
@@ -565,7 +574,7 @@ merged.save_pretrained("merged-model")`,
           },
           {
             q: 'Combien de VRAM le fine-tuning LoRA permet-il réellement d\'économiser par rapport au fine-tuning complet ?',
-            a: 'Le chiffre exact dépend de la taille du modèle, de la longueur de contexte, de la taille de batch et de l\'optimiseur. Selon la documentation d\'Axolotl, LoRA demande environ 2 à 3 fois moins de mémoire que le fine-tuning complet : pour un modèle 7–8B, environ 16 à 24 Go au lieu de 60 à 80 Go. L\'économie vient du fait que les gradients et l\'état de l\'optimiseur ne concernent que les petites matrices ajoutées.',
+            a: 'Le chiffre exact dépend de la taille du modèle, de la longueur de contexte, de la taille de batch et de l\'optimiseur. La documentation d\'Axolotl estime que, pour un modèle 7–8B, LoRA demande environ 16 à 24 Go au lieu de 60 à 80 Go. L\'économie vient du fait que les gradients et l\'état de l\'optimiseur ne concernent que les petites matrices ajoutées.',
           },
           {
             q: 'Qu\'est-ce que QLoRA et quel lien avec LoRA ?',
@@ -694,8 +703,10 @@ merged.save_pretrained("merged-model")`,
         content: [
           '<strong>LoRAの学習に必要なのは、入力と出力の例をまとめたファイル、LoRAの設定、トレーナーの3つです。</strong>次のコードは[PEFTのLoRAガイド](https://huggingface.co/docs/peft/main/en/developer_guides/lora)と[TRLのSFTTrainerのドキュメント](https://huggingface.co/docs/trl/main/en/sft_trainer)に沿った例です。モデル名を置き換え、インストールしたライブラリのバージョンで動作を確認してください。',
         ],
-        codeBlock: `from datasets import load_dataset
+        codeBlock: `import torch
+from datasets import load_dataset
 from peft import AutoPeftModelForCausalLM, LoraConfig
+from transformers import AutoTokenizer
 from trl import SFTConfig, SFTTrainer
 
 # train.jsonl: one {"prompt": "...", "completion": "..."} object per line
@@ -705,7 +716,7 @@ lora = LoraConfig(r=16, lora_alpha=16, target_modules="all-linear", task_type="C
 
 trainer = SFTTrainer(
     model="your-base-model",
-    args=SFTConfig(output_dir="my-lora-adapter"),
+    args=SFTConfig(output_dir="my-lora-adapter", model_init_kwargs={"dtype": torch.bfloat16}),
     train_dataset=data,
     peft_config=lora,
 )
@@ -714,7 +725,8 @@ trainer.save_model()  # saves the adapter, not a full model
 
 # Optional: merge the adapter into the base model
 merged = AutoPeftModelForCausalLM.from_pretrained("my-lora-adapter").merge_and_unload()
-merged.save_pretrained("merged-model")`,
+merged.save_pretrained("merged-model")
+AutoTokenizer.from_pretrained("my-lora-adapter").save_pretrained("merged-model")`,
         items: [
           'rは追加する行列のランクです。大きくすると表現力が増えますが、メモリも多く使います。PEFTの既定値は8です。',
           'lora_alphaは変更量のスケールを決めます（標準のLoRAではlora_alpha / r）。',
@@ -726,7 +738,7 @@ merged.save_pretrained("merged-model")`,
         id: 'learns-less-forgets-less',
         title: 'LoRAは学習量が少なく、忘却も少ない',
         content: [
-          'コードと数学のタスクでLoRAとフルファインチューニングを比較した統制研究(Biderman氏ら、TMLR掲載)では、タスクが大量の新しい知識の習得を必要とする場合、標準的な低ランクのLoRA設定はフルファインチューニングを大きく下回る一方、無関係なタスクではベースモデル本来の能力をより多く保持することが示されました。著者らはこの差をランクに結びつけています。フルファインチューニングは、一般的なLoRA設定の10〜100倍高いランクで重みを更新します。',
+          'コードと数学のタスクでLoRAとフルファインチューニングを比較した統制研究(Biderman氏ら、TMLR掲載)では、タスクが大量の新しい知識の習得を必要とする場合、標準的な低ランクのLoRA設定はフルファインチューニングを大きく下回る一方、無関係なタスクではベースモデル本来の能力をより多く保持することが示されました。著者らは、考えられる説明の一つとしてランクを挙げています。フルファインチューニングは、一般的なLoRA設定の10〜100倍高いランクで重みを更新します。',
           '実際には、一般的な能力を損なわずに振る舞いを調整したい場合はLoRAが安全な選択であり、モデルに大量の新しい専門知識を教え込む必要がある場合はフルファインチューニングが適しています。LoRAのランクを上げ、より多くの重み行列に適用することで差を縮められることがありますが、その分メモリを多く消費します。',
         ],
       },
@@ -760,7 +772,7 @@ merged.save_pretrained("merged-model")`,
           },
           {
             q: 'LoRAのFine-Tuningは、完全なFine-Tuningと比べて実際にどれくらいVRAMを節約できますか?',
-            a: '正確な数値はモデルサイズ、コンテキスト長、バッチサイズ、オプティマイザーによって異なります。Axolotlのドキュメントでは、LoRAはフルファインチューニングより必要メモリがおよそ2〜3分の1で、7〜8Bモデルなら60〜80GBに対して16〜24GBが目安です。勾配とオプティマイザー状態を追加した小さな行列の分だけ保持するためです。',
+            a: '正確な数値はモデルサイズ、コンテキスト長、バッチサイズ、オプティマイザーによって異なります。Axolotlのドキュメントの目安では、7〜8BモデルのLoRAに必要なメモリは、60〜80GBではなく約16〜24GBです。勾配とオプティマイザー状態を追加した小さな行列の分だけ保持するためです。',
           },
           {
             q: 'QLoRAとは何で、LoRAとどう関係しますか?',
@@ -889,8 +901,10 @@ merged.save_pretrained("merged-model")`,
         content: [
           '<strong>一次 LoRA 训练需要三样东西:示例对文件、LoRA 配置和训练器。</strong>下面的示例依据 [PEFT 的 LoRA 指南](https://huggingface.co/docs/peft/main/en/developer_guides/lora)和 [TRL SFTTrainer 文档](https://huggingface.co/docs/trl/main/en/sft_trainer)编写;请替换模型名称,并按所安装的库版本核对。',
         ],
-        codeBlock: `from datasets import load_dataset
+        codeBlock: `import torch
+from datasets import load_dataset
 from peft import AutoPeftModelForCausalLM, LoraConfig
+from transformers import AutoTokenizer
 from trl import SFTConfig, SFTTrainer
 
 # train.jsonl: one {"prompt": "...", "completion": "..."} object per line
@@ -900,7 +914,7 @@ lora = LoraConfig(r=16, lora_alpha=16, target_modules="all-linear", task_type="C
 
 trainer = SFTTrainer(
     model="your-base-model",
-    args=SFTConfig(output_dir="my-lora-adapter"),
+    args=SFTConfig(output_dir="my-lora-adapter", model_init_kwargs={"dtype": torch.bfloat16}),
     train_dataset=data,
     peft_config=lora,
 )
@@ -909,7 +923,8 @@ trainer.save_model()  # saves the adapter, not a full model
 
 # Optional: merge the adapter into the base model
 merged = AutoPeftModelForCausalLM.from_pretrained("my-lora-adapter").merge_and_unload()
-merged.save_pretrained("merged-model")`,
+merged.save_pretrained("merged-model")
+AutoTokenizer.from_pretrained("my-lora-adapter").save_pretrained("merged-model")`,
         items: [
           'r 是新增矩阵的秩。秩越高学习能力越强,占用内存也越多;PEFT 默认值为 8。',
           'lora_alpha 控制更新的缩放(标准 LoRA 中为 lora_alpha / r)。',
@@ -921,7 +936,7 @@ merged.save_pretrained("merged-model")`,
         id: 'learns-less-forgets-less',
         title: 'LoRA学得更少,也忘得更少',
         content: [
-          '一项针对代码和数学任务、对比LoRA与全量微调的对照研究(Biderman等人,发表于TMLR)发现:当任务需要学习大量新知识时,标准的低秩LoRA设置明显不如全量微调;而在无关任务上,LoRA能更好地保留基础模型的原有能力。作者将这一差距归因于秩:全量微调更新权重时的秩比典型LoRA配置高10到100倍。',
+          '一项针对代码和数学任务、对比LoRA与全量微调的对照研究(Biderman等人,发表于TMLR)发现:当任务需要学习大量新知识时,标准的低秩LoRA设置明显不如全量微调;而在无关任务上,LoRA能更好地保留基础模型的原有能力。作者认为秩是一种可能的解释:全量微调更新权重时的秩比典型LoRA配置高10到100倍。',
           '实际上,如果想调整模型行为又不损害其通用能力,LoRA是更稳妥的选择;如果必须让模型掌握大量新的领域知识,全量微调更合适。提高LoRA的秩并将其应用于更多权重矩阵可以缩小差距,但会占用更多内存。',
         ],
       },
@@ -955,7 +970,7 @@ merged.save_pretrained("merged-model")`,
           },
           {
             q: '与全量微调相比,LoRA 微调实际能节省多少 VRAM?',
-            a: '具体数字取决于模型大小、上下文长度、批量大小和优化器。Axolotl 文档给出的估计是,LoRA 所需内存约为全量微调的二分之一到三分之一:7–8B 模型约 16–24 GB,而全量微调约 60–80 GB。节省来自只需为新增的小矩阵保存梯度和优化器状态。',
+            a: '具体数字取决于模型大小、上下文长度、批量大小和优化器。Axolotl 文档估计,对 7–8B 模型,LoRA 约需 16–24 GB,而不是 60–80 GB。节省来自只需为新增的小矩阵保存梯度和优化器状态。',
           },
           {
             q: 'QLoRA是什么,与LoRA有何关系?',
@@ -1084,8 +1099,10 @@ merged.save_pretrained("merged-model")`,
         content: [
           '<strong>Un entrenamiento LoRA necesita tres cosas: un archivo de pares de ejemplo, una configuración LoRA y un entrenador.</strong> El esquema siguiente se basa en la [guía LoRA de PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) y en la [documentación de SFTTrainer de TRL](https://huggingface.co/docs/trl/main/en/sft_trainer); cambia el nombre del modelo y compruébalo con las versiones que instales.',
         ],
-        codeBlock: `from datasets import load_dataset
+        codeBlock: `import torch
+from datasets import load_dataset
 from peft import AutoPeftModelForCausalLM, LoraConfig
+from transformers import AutoTokenizer
 from trl import SFTConfig, SFTTrainer
 
 # train.jsonl: one {"prompt": "...", "completion": "..."} object per line
@@ -1095,7 +1112,7 @@ lora = LoraConfig(r=16, lora_alpha=16, target_modules="all-linear", task_type="C
 
 trainer = SFTTrainer(
     model="your-base-model",
-    args=SFTConfig(output_dir="my-lora-adapter"),
+    args=SFTConfig(output_dir="my-lora-adapter", model_init_kwargs={"dtype": torch.bfloat16}),
     train_dataset=data,
     peft_config=lora,
 )
@@ -1104,7 +1121,8 @@ trainer.save_model()  # saves the adapter, not a full model
 
 # Optional: merge the adapter into the base model
 merged = AutoPeftModelForCausalLM.from_pretrained("my-lora-adapter").merge_and_unload()
-merged.save_pretrained("merged-model")`,
+merged.save_pretrained("merged-model")
+AutoTokenizer.from_pretrained("my-lora-adapter").save_pretrained("merged-model")`,
         items: [
           'r es el rango de las matrices añadidas. Un rango mayor da más capacidad y usa más memoria; el valor por defecto de PEFT es 8.',
           'lora_alpha escala el cambio (por lora_alpha / r en LoRA estándar).',
@@ -1116,7 +1134,7 @@ merged.save_pretrained("merged-model")`,
         id: 'learns-less-forgets-less',
         title: 'LoRA aprende menos y olvida menos',
         content: [
-          'Un estudio controlado de LoRA y el fine-tuning completo en tareas de código y matemáticas (Biderman et al., publicado en TMLR) concluyó que los ajustes estándar de LoRA de rango bajo rinden bastante peor que el fine-tuning completo cuando la tarea exige aprender mucho conocimiento nuevo, mientras que LoRA conserva más de las capacidades originales del modelo base en tareas no relacionadas. Los autores atribuyen la brecha al rango: el fine-tuning completo actualiza los pesos con un rango entre 10 y 100 veces mayor que el de las configuraciones típicas de LoRA.',
+          'Un estudio controlado de LoRA y el fine-tuning completo en tareas de código y matemáticas (Biderman et al., publicado en TMLR) concluyó que los ajustes estándar de LoRA de rango bajo rinden bastante peor que el fine-tuning completo cuando la tarea exige aprender mucho conocimiento nuevo, mientras que LoRA conserva más de las capacidades originales del modelo base en tareas no relacionadas. Los autores proponen el rango como una posible explicación: el fine-tuning completo actualiza los pesos con un rango entre 10 y 100 veces mayor que el de las configuraciones típicas de LoRA.',
           'En la práctica, LoRA es la opción más segura cuando quieres ajustar el comportamiento sin dañar la capacidad general, y el fine-tuning completo es mejor cuando debes enseñar al modelo un gran cuerpo de conocimiento especializado. Aumentar el rango de LoRA y aplicarlo a más matrices de pesos puede reducir la brecha, a costa de más memoria.',
         ],
       },
@@ -1150,7 +1168,7 @@ merged.save_pretrained("merged-model")`,
           },
           {
             q: '¿Cuánta VRAM ahorra realmente el fine-tuning con LoRA en comparación con el fine-tuning completo?',
-            a: 'La cifra exacta depende del tamaño del modelo, la longitud de contexto, el tamaño de lote y el optimizador. Según la documentación de Axolotl, LoRA necesita entre 2 y 3 veces menos memoria que el fine-tuning completo: para un modelo de 7–8B, unos 16–24 GB en lugar de 60–80 GB. El ahorro se debe a que los gradientes y el estado del optimizador solo se guardan para las pequeñas matrices añadidas.',
+            a: 'La cifra exacta depende del tamaño del modelo, la longitud de contexto, el tamaño de lote y el optimizador. La documentación de Axolotl estima que, para un modelo de 7–8B, LoRA necesita unos 16–24 GB en lugar de 60–80 GB. El ahorro se debe a que los gradientes y el estado del optimizador solo se guardan para las pequeñas matrices añadidas.',
           },
           {
             q: '¿Qué es QLoRA y cómo se relaciona con LoRA?',
@@ -1279,8 +1297,10 @@ merged.save_pretrained("merged-model")`,
         content: [
           '<strong>Um treinamento LoRA precisa de três coisas: um arquivo de pares de exemplo, uma configuração LoRA e um treinador.</strong> O esboço abaixo segue o [guia de LoRA do PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) e a [documentação do SFTTrainer do TRL](https://huggingface.co/docs/trl/main/en/sft_trainer); troque o nome do modelo e confira com as versões que você instalar.',
         ],
-        codeBlock: `from datasets import load_dataset
+        codeBlock: `import torch
+from datasets import load_dataset
 from peft import AutoPeftModelForCausalLM, LoraConfig
+from transformers import AutoTokenizer
 from trl import SFTConfig, SFTTrainer
 
 # train.jsonl: one {"prompt": "...", "completion": "..."} object per line
@@ -1290,7 +1310,7 @@ lora = LoraConfig(r=16, lora_alpha=16, target_modules="all-linear", task_type="C
 
 trainer = SFTTrainer(
     model="your-base-model",
-    args=SFTConfig(output_dir="my-lora-adapter"),
+    args=SFTConfig(output_dir="my-lora-adapter", model_init_kwargs={"dtype": torch.bfloat16}),
     train_dataset=data,
     peft_config=lora,
 )
@@ -1299,7 +1319,8 @@ trainer.save_model()  # saves the adapter, not a full model
 
 # Optional: merge the adapter into the base model
 merged = AutoPeftModelForCausalLM.from_pretrained("my-lora-adapter").merge_and_unload()
-merged.save_pretrained("merged-model")`,
+merged.save_pretrained("merged-model")
+AutoTokenizer.from_pretrained("my-lora-adapter").save_pretrained("merged-model")`,
         items: [
           'r é o rank das matrizes adicionadas. Um rank maior dá mais capacidade e usa mais memória; o padrão do PEFT é 8.',
           'lora_alpha define a escala da alteração (por lora_alpha / r no LoRA padrão).',
@@ -1311,7 +1332,7 @@ merged.save_pretrained("merged-model")`,
         id: 'learns-less-forgets-less',
         title: 'LoRA aprende menos e esquece menos',
         content: [
-          'Um estudo controlado de LoRA e fine-tuning completo em tarefas de código e matemática (Biderman et al., publicado na TMLR) concluiu que as configurações padrão de LoRA de baixo rank têm desempenho bem inferior ao do fine-tuning completo quando a tarefa exige aprender muito conhecimento novo, enquanto o LoRA preserva mais as capacidades originais do modelo base em tarefas não relacionadas. Os autores ligam a diferença ao rank: o fine-tuning completo atualiza os pesos com um rank de 10 a 100 vezes maior que o das configurações típicas de LoRA.',
+          'Um estudo controlado de LoRA e fine-tuning completo em tarefas de código e matemática (Biderman et al., publicado na TMLR) concluiu que as configurações padrão de LoRA de baixo rank têm desempenho bem inferior ao do fine-tuning completo quando a tarefa exige aprender muito conhecimento novo, enquanto o LoRA preserva mais as capacidades originais do modelo base em tarefas não relacionadas. Os autores apontam o rank como uma possível explicação: o fine-tuning completo atualiza os pesos com um rank de 10 a 100 vezes maior que o das configurações típicas de LoRA.',
           'Na prática, o LoRA é a escolha mais segura quando você quer ajustar o comportamento sem prejudicar a capacidade geral, e o fine-tuning completo é melhor quando é preciso ensinar ao modelo um grande volume de conhecimento especializado. Aumentar o rank do LoRA e aplicá-lo a mais matrizes de pesos pode reduzir a diferença, ao custo de mais memória.',
         ],
       },
@@ -1345,7 +1366,7 @@ merged.save_pretrained("merged-model")`,
           },
           {
             q: 'Quanta VRAM o fine-tuning com LoRA realmente economiza em comparação com o fine-tuning completo?',
-            a: 'O valor exato depende do tamanho do modelo, do comprimento de contexto, do tamanho do lote e do otimizador. Segundo a documentação do Axolotl, o LoRA precisa de 2 a 3 vezes menos memória que o fine-tuning completo: para um modelo de 7–8B, cerca de 16–24 GB em vez de 60–80 GB. A economia vem de guardar gradientes e estado do otimizador só para as pequenas matrizes adicionadas.',
+            a: 'O valor exato depende do tamanho do modelo, do comprimento de contexto, do tamanho do lote e do otimizador. A documentação do Axolotl estima que, para um modelo de 7–8B, o LoRA precisa de cerca de 16–24 GB em vez de 60–80 GB. A economia vem de guardar gradientes e estado do otimizador só para as pequenas matrizes adicionadas.',
           },
           {
             q: 'O que é QLoRA e como se relaciona com o LoRA?',
@@ -1474,8 +1495,10 @@ merged.save_pretrained("merged-model")`,
         content: [
           '<strong>تحتاج عملية تدريب LoRA إلى ثلاثة أشياء: ملف أزواج من الأمثلة، وإعداد LoRA، ومدرِّب.</strong> يتبع المخطط التالي [دليل LoRA في PEFT](https://huggingface.co/docs/peft/main/en/developer_guides/lora) و[وثائق SFTTrainer في TRL](https://huggingface.co/docs/trl/main/en/sft_trainer)؛ استبدل اسم النموذج وتحقّق من الشيفرة مع إصدارات المكتبات التي تثبّتها.',
         ],
-        codeBlock: `from datasets import load_dataset
+        codeBlock: `import torch
+from datasets import load_dataset
 from peft import AutoPeftModelForCausalLM, LoraConfig
+from transformers import AutoTokenizer
 from trl import SFTConfig, SFTTrainer
 
 # train.jsonl: one {"prompt": "...", "completion": "..."} object per line
@@ -1485,7 +1508,7 @@ lora = LoraConfig(r=16, lora_alpha=16, target_modules="all-linear", task_type="C
 
 trainer = SFTTrainer(
     model="your-base-model",
-    args=SFTConfig(output_dir="my-lora-adapter"),
+    args=SFTConfig(output_dir="my-lora-adapter", model_init_kwargs={"dtype": torch.bfloat16}),
     train_dataset=data,
     peft_config=lora,
 )
@@ -1494,7 +1517,8 @@ trainer.save_model()  # saves the adapter, not a full model
 
 # Optional: merge the adapter into the base model
 merged = AutoPeftModelForCausalLM.from_pretrained("my-lora-adapter").merge_and_unload()
-merged.save_pretrained("merged-model")`,
+merged.save_pretrained("merged-model")
+AutoTokenizer.from_pretrained("my-lora-adapter").save_pretrained("merged-model")`,
         items: [
           'r هو رتبة المصفوفات المضافة. الرتبة الأعلى تمنح قدرة تعلّم أكبر وتستهلك ذاكرة أكثر، والقيمة الافتراضية في PEFT هي 8.',
           'lora_alpha يضبط مقياس التعديل (بمقدار lora_alpha / r في LoRA القياسي).',
@@ -1506,7 +1530,7 @@ merged.save_pretrained("merged-model")`,
         id: 'learns-less-forgets-less',
         title: 'LoRA يتعلم أقل وينسى أقل',
         content: [
-          'وجدت دراسة محكومة قارنت بين LoRA والضبط الدقيق الكامل في مهام البرمجة والرياضيات (Biderman وآخرون، منشورة في TMLR) أن إعدادات LoRA القياسية منخفضة الرتبة تؤدي أسوأ بكثير من الضبط الدقيق الكامل عندما تتطلب المهمة تعلم قدر كبير من المعرفة الجديدة، بينما يحافظ LoRA على قدر أكبر من قدرات النموذج الأساسي الأصلية في المهام غير المرتبطة. ويربط المؤلفون هذه الفجوة بالرتبة: إذ يحدّث الضبط الدقيق الكامل الأوزان برتبة أعلى بما بين 10 و100 مرة من إعدادات LoRA المعتادة.',
+          'وجدت دراسة محكومة قارنت بين LoRA والضبط الدقيق الكامل في مهام البرمجة والرياضيات (Biderman وآخرون، منشورة في TMLR) أن إعدادات LoRA القياسية منخفضة الرتبة تؤدي أسوأ بكثير من الضبط الدقيق الكامل عندما تتطلب المهمة تعلم قدر كبير من المعرفة الجديدة، بينما يحافظ LoRA على قدر أكبر من قدرات النموذج الأساسي الأصلية في المهام غير المرتبطة. ويقترح المؤلفون الرتبة بوصفها أحد التفسيرات الممكنة: إذ يحدّث الضبط الدقيق الكامل الأوزان برتبة أعلى بما بين 10 و100 مرة من إعدادات LoRA المعتادة.',
           'عمليًا، يُعد LoRA الخيار الأكثر أمانًا عندما تريد تعديل السلوك دون الإضرار بالقدرة العامة، ويكون الضبط الدقيق الكامل أفضل عندما يجب تعليم النموذج كمًّا كبيرًا من المعرفة المتخصصة الجديدة. ويمكن لرفع رتبة LoRA وتطبيقه على مصفوفات أوزان أكثر أن يقلص الفجوة، لكن على حساب ذاكرة أكبر.',
         ],
       },
@@ -1540,7 +1564,7 @@ merged.save_pretrained("merged-model")`,
           },
           {
             q: 'كم من VRAM يوفّره الضبط الدقيق باستخدام LoRA فعليًا مقارنة بالضبط الدقيق الكامل؟',
-            a: 'يعتمد الرقم الدقيق على حجم النموذج وطول السياق وحجم الدفعة والمُحسِّن. وتشير وثائق Axolotl إلى أن LoRA يحتاج إلى ذاكرة أقل بنحو مرتين إلى ثلاث مرات من الضبط الدقيق الكامل: نحو 16–24 جيجابايت لنموذج 7–8B بدلًا من 60–80 جيجابايت. ويأتي التوفير من تتبع التدرجات وحالة المُحسِّن للمصفوفات الصغيرة المضافة فقط.',
+            a: 'يعتمد الرقم الدقيق على حجم النموذج وطول السياق وحجم الدفعة والمُحسِّن. وتقدّر وثائق Axolotl أن LoRA يحتاج لنموذج 7–8B إلى نحو 16–24 جيجابايت بدلًا من 60–80 جيجابايت. ويأتي التوفير من تتبع التدرجات وحالة المُحسِّن للمصفوفات الصغيرة المضافة فقط.',
           },
           {
             q: 'ما هو QLoRA وما علاقته بـ LoRA؟',
@@ -1669,8 +1693,10 @@ merged.save_pretrained("merged-model")`,
         content: [
           '<strong>LoRA 학습에는 예시 쌍 파일, LoRA 설정, 트레이너의 세 가지가 필요합니다.</strong> 아래 코드는 [PEFT의 LoRA 가이드](https://huggingface.co/docs/peft/main/en/developer_guides/lora)와 [TRL SFTTrainer 문서](https://huggingface.co/docs/trl/main/en/sft_trainer)를 따른 예시입니다. 모델 이름을 바꾸고 설치한 라이브러리 버전에서 확인하십시오.',
         ],
-        codeBlock: `from datasets import load_dataset
+        codeBlock: `import torch
+from datasets import load_dataset
 from peft import AutoPeftModelForCausalLM, LoraConfig
+from transformers import AutoTokenizer
 from trl import SFTConfig, SFTTrainer
 
 # train.jsonl: one {"prompt": "...", "completion": "..."} object per line
@@ -1680,7 +1706,7 @@ lora = LoraConfig(r=16, lora_alpha=16, target_modules="all-linear", task_type="C
 
 trainer = SFTTrainer(
     model="your-base-model",
-    args=SFTConfig(output_dir="my-lora-adapter"),
+    args=SFTConfig(output_dir="my-lora-adapter", model_init_kwargs={"dtype": torch.bfloat16}),
     train_dataset=data,
     peft_config=lora,
 )
@@ -1689,7 +1715,8 @@ trainer.save_model()  # saves the adapter, not a full model
 
 # Optional: merge the adapter into the base model
 merged = AutoPeftModelForCausalLM.from_pretrained("my-lora-adapter").merge_and_unload()
-merged.save_pretrained("merged-model")`,
+merged.save_pretrained("merged-model")
+AutoTokenizer.from_pretrained("my-lora-adapter").save_pretrained("merged-model")`,
         items: [
           'r은 추가 행렬의 랭크입니다. 랭크가 높을수록 학습 용량이 커지고 메모리를 더 사용합니다. PEFT 기본값은 8입니다.',
           'lora_alpha는 변경의 크기를 조절합니다(표준 LoRA에서는 lora_alpha / r).',
@@ -1701,7 +1728,7 @@ merged.save_pretrained("merged-model")`,
         id: 'learns-less-forgets-less',
         title: 'LoRA는 덜 배우고 덜 잊는다',
         content: [
-          '코드와 수학 과제에서 LoRA와 전체 파인튜닝을 비교한 통제 연구(Biderman 외, TMLR 게재)에 따르면, 과제가 많은 새로운 지식의 학습을 요구할 때 표준적인 낮은 랭크의 LoRA 설정은 전체 파인튜닝보다 크게 뒤처지는 반면, 관련 없는 과제에서는 LoRA가 기본 모델의 원래 능력을 더 많이 보존했습니다. 저자들은 이 차이를 랭크와 연결합니다. 전체 파인튜닝은 일반적인 LoRA 구성보다 10~100배 높은 랭크로 가중치를 업데이트합니다.',
+          '코드와 수학 과제에서 LoRA와 전체 파인튜닝을 비교한 통제 연구(Biderman 외, TMLR 게재)에 따르면, 과제가 많은 새로운 지식의 학습을 요구할 때 표준적인 낮은 랭크의 LoRA 설정은 전체 파인튜닝보다 크게 뒤처지는 반면, 관련 없는 과제에서는 LoRA가 기본 모델의 원래 능력을 더 많이 보존했습니다. 저자들은 랭크를 가능한 설명 중 하나로 제시합니다. 전체 파인튜닝은 일반적인 LoRA 구성보다 10~100배 높은 랭크로 가중치를 업데이트합니다.',
           '실제로는 일반 능력을 해치지 않으면서 동작을 조정하고 싶다면 LoRA가 더 안전한 선택이고, 모델에 방대한 새 전문 지식을 가르쳐야 한다면 전체 파인튜닝이 더 적합합니다. LoRA 랭크를 높이고 더 많은 가중치 행렬에 적용하면 격차를 줄일 수 있지만 메모리를 더 사용합니다.',
         ],
       },
@@ -1735,7 +1762,7 @@ merged.save_pretrained("merged-model")`,
           },
           {
             q: 'LoRA 파인튜닝은 전체 파인튜닝에 비해 실제로 VRAM을 얼마나 절약합니까?',
-            a: '정확한 수치는 모델 크기, 컨텍스트 길이, 배치 크기, 옵티마이저에 따라 다릅니다. Axolotl 문서에 따르면 LoRA는 전체 파인튜닝보다 메모리가 약 2~3배 적게 필요하며, 7~8B 모델 기준으로 60~80GB 대신 약 16~24GB입니다. 그레이디언트와 옵티마이저 상태를 추가된 작은 행렬에 대해서만 유지하기 때문입니다.',
+            a: '정확한 수치는 모델 크기, 컨텍스트 길이, 배치 크기, 옵티마이저에 따라 다릅니다. Axolotl 문서는 7~8B 모델에서 LoRA에 60~80GB 대신 약 16~24GB가 필요하다고 추정합니다. 그레이디언트와 옵티마이저 상태를 추가된 작은 행렬에 대해서만 유지하기 때문입니다.',
           },
           {
             q: 'QLoRA란 무엇이며 LoRA와 어떤 관계인가요?',
