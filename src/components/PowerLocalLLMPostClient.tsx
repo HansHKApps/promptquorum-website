@@ -14,6 +14,8 @@ import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
 import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
 import { videosFor } from '@/lib/videos/registry'
 import { VideoBlock } from '@/components/VideoBlock'
+import { LocaleVideos } from '@/components/LocaleVideos'
+import { localeVideos } from '@/lib/videos/locale-videos'
 import { DIRECTORY_VIDEOS } from '@/data/site-videos'
 import { PilotPromoSlot } from '@/components/promo/PilotPromoSlot'
 import { AdTestSlot } from '@/components/promo/AdTestSlot'
@@ -1673,7 +1675,9 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
           <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}
 
-        {isDirectoryPage && <VideoBlock videos={DIRECTORY_VIDEOS} lang={lang} className="mb-10" />}
+        <LocaleVideos videoKey={isDirectoryPage ? 'directory' : slug} lang={lang} />
+
+        {isDirectoryPage && !localeVideos('directory', lang).length && <VideoBlock videos={DIRECTORY_VIDEOS} lang={lang} className="mb-10" />}
 
         {/* Local AI App Directory: the interactive hub renders full-bleed
             directly under the header/intro, ahead of every other content
