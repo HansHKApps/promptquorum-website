@@ -112101,5 +112101,113 @@
       "period": "2026-11-22..2026-12-19 (EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "adde16b2-ed7c-4457-b5db-2772e7a1f551",
+    "slug": "reins-review",
+    "date": "2026-12-19T09:02:16.070Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Reins Review: Ollama and LM Studio Chat App for iPhone",
+        "new": "Reins iOS Review: Ollama and LM Studio Chat App for iPhone"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Reins review: iPhone and iPad chat app for your Ollama or LM Studio server that also runs MLX models on the device. Free, Pro plans; untested.",
+        "new": "Reins review: the iOS app for your Ollama or LM Studio server that also runs MLX models on iPhone and iPad. Free, with Pro plans; not tested."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Reins : appli de chat iPhone pour Ollama et LM Studio",
+        "new": "Reins : appli de chat iPhone pour Ollama et LM Studio"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Reins : chat iPhone pour Ollama et LM Studio",
+        "new": "Reins : appli de chat iPhone pour Ollama et LM Studio"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Reins : appli de chat iPhone et iPad pour votre serveur Ollama ou LM Studio, avec modèles MLX sur l’appareil. Gratuite, formules Pro ; non testée.",
+        "new": "Reins : présentation de l’appli de chat iPhone et iPad pour votre serveur Ollama ou LM Studio, avec modèles MLX locaux. Formules Pro ; non testée."
+      }
+    ],
+    "reason": "batch 2 refresh: version 2.4.1, connect setup section, iOS in title",
+    "queries": [
+      "reins ollama; reins ios; reins app"
+    ],
+    "baseline": {
+      "position": 6.21,
+      "impressions": 481,
+      "clicks": 3,
+      "ctr": 0.006237006237006237,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a7e4bfa0-60b3-47fb-81be-d6372eb11a6f",
+    "slug": "us-state-ai-employment-laws-compliance",
+    "date": "2026-12-19T09:50:22.573Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Which US state AI employment laws apply to hiring: Colorado, California, Illinois, Texas and NYC, with dates, scope and the federal order. Not legal advice",
+        "new": "AI hiring laws in Colorado, California, Connecticut, Illinois, Texas and NYC: dates, scope, legal risks and the federal order. Not legal advice"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Welche US-KI-Arbeitsgesetze gelten fürs Recruiting: Colorado, Kalifornien, Illinois, Texas, NYC mit Stichtagen und Geltungsbereich. Kein Rechtsrat.",
+        "new": "KI-Recruiting-Gesetze in Colorado, Kalifornien, Connecticut, Illinois, Texas und NYC: Stichtage, Risiken, Executive Order. Keine Rechtsberatung"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Quelles lois d\\'État américaines sur l\\'IA s\\'appliquent au recrutement : Colorado, Californie, Illinois, Texas, NYC, dates, portée. Pas de conseil juridique.",
+        "new": "Lois sur l\\'IA au recrutement : Colorado, Californie, Connecticut, Illinois, Texas, NYC. Dates, risques juridiques et décret. Pas un avis juridique"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Qué leyes estatales de IA aplican a la contratación en EE. UU.: Colorado, California, Illinois, Texas y NYC, con fechas y alcance. No es asesoría legal.",
+        "new": "Leyes de IA en contratación: Colorado, California, Connecticut, Illinois, Texas y NYC. Fechas, riesgos y orden federal. No es asesoría legal"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Quais leis estaduais de IA se aplicam à contratação nos EUA: Colorado, Califórnia, Illinois, Texas e NYC, com datas. Não é aconselhamento jurídico.",
+        "new": "Leis de IA na contratação: Colorado, Califórnia, Connecticut, Illinois, Texas e NYC. Datas, riscos e ordem federal. Não é aconselhamento jurídico"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "哪些美国州级AI雇佣法适用于招聘与筛选：科罗拉多、加利福尼亚、伊利诺伊、得克萨斯、纽约市的生效日期与范围，以及联邦行政令的影响。附州适用性检查工具，不构成法律意见。",
+        "new": "科罗拉多、加州、康涅狄格、伊利诺伊、得州与纽约市的AI招聘法规：适用范围、生效日期、法律风险与联邦行政令解读。本文为一般信息，不构成法律意见。"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "採用に適用される米国の州別AI雇用法を整理：コロラド、カリフォルニア、イリノイ、テキサス、NYCの施行日と適用範囲、連邦大統領令の影響。法的助言ではありません。",
+        "new": "米国の採用AI規制を州別に解説。コロラド、加州、コネチカット、イリノイ、テキサス、NYCの施行日、適用範囲、法的リスク。法的助言ではありません。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "채용에 적용되는 미국 주별 AI 고용법을 정리합니다: 콜로라도, 캘리포니아, 일리노이, 텍사스, 뉴욕시의 시행일과 범위, 연방 행정명령. 법률 자문이 아닙니다.",
+        "new": "콜로라도·캘리포니아·코네티컷·일리노이·텍사스·뉴욕시 AI 채용법의 시행일, 법적 위험, 연방 행정명령 정리. 법률 자문이 아닙니다."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "أي قوانين ولائية للذكاء الاصطناعي تنطبق على التوظيف: كولورادو وكاليفورنيا وإلينوي وتكساس ونيويورك، مع التواريخ والنطاق. ليست استشارة قانونية.",
+        "new": "قوانين الذكاء الاصطناعي في التوظيف: كولورادو وكاليفورنيا وكونيتيكت وإلينوي وتكساس ونيويورك، مع التواريخ والمخاطر. ليست استشارة قانونية"
+      }
+    ],
+    "reason": "batch 2 refresh: Connecticut law, Colorado and California updates, legal risks FAQ",
+    "queries": [
+      "what are the legal risks of using ai in hiring and employee selection; ai hiring laws by state"
+    ],
+    "baseline": {
+      "position": 9.57,
+      "impressions": 3398,
+      "clicks": 6,
+      "ctr": 0.0017657445556209534,
+      "period": "2026-09-21..2026-12-19 (EN, 90d)"
+    },
+    "deployedAt": null
   }
 ]
