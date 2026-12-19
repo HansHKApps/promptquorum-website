@@ -11,6 +11,7 @@
 // latency budgets, helpdesk integration patterns, and build-vs-buy against commercial CX AI.
 // All 9 locales authored (en/de/fr/ja/zh/es/pt/ar/ko).
 
+import { authorPerson } from '@/lib/author'
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
 
@@ -381,9 +382,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       multiLanguage: {
         id: 'multi-language',
-        title: 'Multi-Language Support as a Real Differentiator',
+        title: 'Real-Time Multilingual Customer Support: Which LLM Solutions Fit',
         content:
-          '**A support organization serving customers in multiple languages benefits from a model family with broad, verified multi-language coverage rather than translating everything to English and back.** This is a genuine differentiator for a self-hosted stack, not a marketing checkbox — model quality still varies meaningfully by language pair.',
+          'For real-time multilingual support, start with a small or mid-size multilingual model such as Qwen3.5 4B or 9B or Gemma 4, then test latency and answer quality in each language you serve.\n\n**A support organization serving customers in multiple languages benefits from a model family with broad, verified multi-language coverage rather than translating everything to English and back.** This is a genuine differentiator for a self-hosted stack, not a marketing checkbox — model quality still varies meaningfully by language pair.',
         items: [
           'Model families like Qwen3.5/Qwen3.8 and Mistral publish broad multi-language training coverage and generally perform well across major European and Asian languages for drafting and classification tasks.',
           'Test intent-classification and RAG-answer quality per language pair before launch — a model that performs well in English and German is not guaranteed to perform equally well in Arabic or Korean without evaluation.',
@@ -540,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'en',
       datePublished: '2026-09-03',
       dateModified: '2026-12-19',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
       proficiencyLevel: 'Advanced',
@@ -859,7 +860,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         callouts: [
-          { type: 'note', text: 'Veröffentlichte Listenpreise zum Vergleich, geprüft am 19. Dezember 2026: [Intercom Fin](https://fin.ai/pricing) berechnet 0,99 $ pro Ergebnis (Outcome) und 1,99 $ pro Sprach-Ergebnis. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) rechnet KI-Agenten pro automatisierter Lösung ab; seit dem 18. Mai 2026 gibt es Resolution-Stufen; Konten auf der früheren Plattform erhalten je nach Tarif 5 bis 15 pro Agent und Monat. Prüfen Sie die aktuelle Anbieterseite und Ihren Vertrag.' },
+          { type: 'note', text: 'Veröffentlichte Listenpreise zum Vergleich, geprüft am 19. Dezember 2026: [Intercom Fin](https://fin.ai/pricing) berechnet 0,99 $ pro Ergebnis (Outcome) und 1,99 $ pro Sprach-Ergebnis. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) rechnet KI-Agenten pro automatisierter Lösung ab; seit dem 18. Mai 2026 gibt es Resolution-Stufen; Konten auf der früheren Plattform erhalten je nach Tarif 5 bis 15 Lösungen pro Agent und Monat. Prüfen Sie die aktuelle Anbieterseite und Ihren Vertrag.' },
         ],
       },
       commonMistakes: {
@@ -953,7 +954,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'de',
       datePublished: '2026-09-03',
       dateModified: '2026-12-19',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
       proficiencyLevel: 'Advanced',
@@ -1045,7 +1046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Aucune taille de modèle unique ne couvre tout le support.** 3-9B pour le routage d\'intention, 7-32B pour l\'agent-assist RAG et la déflexion, 70B+ pour l\'escalade asynchrone.',
           '**L\'ancrage documentaire l\'emporte sur le prompting pour contrôler les hallucinations.** Un pipeline RAG qui cite l\'article source de la base de connaissances est un garde-fou plus solide en contexte de support réglementé qu\'une simple instruction "ne réponds qu\'à partir de la base de connaissances" dans le prompt système.',
           '**Le chat en direct et le traitement asynchrone des tickets ont des budgets de latence différents.** Le chat en direct exige une réponse complète en environ 1-3 secondes, retrieval inclus ; le triage et le résumé asynchrones tolèrent 5-30 secondes par élément traité en lot.',
-          '**Le multilinguisme est un vrai différenciateur, pas une case à cocher.** Des modèles comme Qwen3.5/Qwen3.8 et Mistral couvrent bien assez de langues pour la rédaction en agent-assist dans la plupart des langues dont a besoin une organisation de support mondiale — vérifiez la qualité par paire de langues avant le lancement.',
+          '**Le multilinguisme est un vrai différenciateur, pas une case à cocher.** Des modèles comme Qwen3.5/Qwen3.8 et Mistral couvrent assez bien, pour la rédaction en agent-assist, la plupart des langues dont a besoin une organisation de support mondiale — vérifiez la qualité par paire de langues avant le lancement.',
           '**Les pipelines d\'agents vocaux empilent trois sources de latence.** Transcription, inférence LLM et synthèse vocale s\'exécutent en série ; chacune ajoute 100-500 ms, donc un LLM rapide seul ne suffit pas à une interaction vocale naturelle.',
           '**Construire ou acheter est une question de coût total de possession, pas de fonctionnalités.** Une pile auto-hébergée supprime les frais de plateforme par résolution ou par siège et garde les données en local, mais ajoute une infrastructure d\'inférence, du MLOps et de l\'ingénierie d\'intégration qu\'une plateforme d\'IA CX commerciale inclut dans son abonnement.',
         ],
@@ -1366,7 +1367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'fr',
       datePublished: '2026-09-03',
       dateModified: '2026-12-19',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
       proficiencyLevel: 'Advanced',
@@ -1597,7 +1598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Criterio': 'Mejor para', 'Arquitectura local autoalojada': 'Volumen alto de tickets, requisitos estrictos de localidad de datos, capacidad ML/IT interna', 'Plataforma de IA CX comercial': 'Valor rápido, capacidad de ingeniería limitada, casos de uso estándar' },
         ],
         callouts: [
-          { type: 'note', text: 'Precios de lista publicados para comparar, a 19 de diciembre de 2026: [Intercom Fin](https://fin.ai/pricing) cobra 0,99 $ por resultado (outcome) y 1,99 $ por resultado de voz. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) factura los agentes de IA por resolución automatizada, e introdujo niveles de resolución el 18 de mayo de 2026; las cuentas en la plataforma anterior incluyen de 5 a 15 por agente y mes según el plan. Comprueba la página actual del proveedor y tu contrato.' },
+          { type: 'note', text: 'Precios de lista publicados para comparar, a 19 de diciembre de 2026: [Intercom Fin](https://fin.ai/pricing) cobra 0,99 $ por resultado (outcome) y 1,99 $ por resultado de voz. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) factura los agentes de IA por resolución automatizada, e introdujo niveles de resolución el 18 de mayo de 2026; las cuentas en la plataforma anterior incluyen de 5 a 15 resoluciones por agente y mes según el plan. Comprueba la página actual del proveedor y tu contrato.' },
         ],
       },
       commonMistakes: {
@@ -1667,7 +1668,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'es',
       datePublished: '2026-09-03',
       dateModified: '2026-12-19',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
       proficiencyLevel: 'Advanced',
@@ -1772,7 +1773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Raciocínio de escalonamento assíncrono:** modelos 70B+ costumam levar 2-5 segundos por resposta — aceitável para revisão de tickets em lote, não para chat ao vivo.',
           '**Orçamento de latência do chat ao vivo:** cerca de 1-3 segundos no total, recuperação incluída, para que a resposta pareça natural.',
           '**Pilha de latência do pipeline de voz:** reconhecimento de voz (~100-300ms) + inferência do LLM + síntese de voz (~100-300ms) rodam em série, não em paralelo.',
-          '**Infraestrutura de serving corporativa:** vLLM e SGLang (não o Hugging Face TGI, que está em modo de manutenção e cujo repositório no GitHub está arquivado, último push em março de 2026) lidam com tráfego concorrente multiagente; O Ollama mira o uso local, principalmente de um único usuário (por padrão atende uma requisição por modelo por vez, veja o [FAQ](https://docs.ollama.com/faq)); para carga de produção compartilhada, vLLM ou SGLang, voltados a alto throughput, são a escolha usual.',
+          '**Infraestrutura de serving corporativa:** vLLM e SGLang (não o Hugging Face TGI, que está em modo de manutenção e cujo repositório no GitHub está arquivado, último push em março de 2026) lidam com tráfego concorrente multiagente; o Ollama mira o uso local, principalmente de um único usuário (por padrão atende uma requisição por modelo por vez, veja o [FAQ](https://docs.ollama.com/faq)); para carga de produção compartilhada, vLLM ou SGLang, voltados a alto throughput, são a escolha usual.',
           '**Deflexão se mede, não se presume:** qualquer implantação de deflexão completa precisa de um limiar de escalonamento definido (pontuação de confiança, qualidade de correspondência da recuperação ou solicitação explícita do usuário) que transfira para um agente humano.',
         ],
       },
@@ -1898,7 +1899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Critério': 'Melhor para', 'Arquitetura local auto-hospedada': 'Volume alto de tickets, requisitos rígidos de localidade de dados, capacidade interna de ML/TI', 'Plataforma de IA de CX comercial': 'Valor rápido, capacidade de engenharia limitada, casos de uso padrão' },
         ],
         callouts: [
-          { type: 'note', text: 'Preços de tabela publicados para comparação, em 19 de dezembro de 2026: o [Intercom Fin](https://fin.ai/pricing) cobra US$ 0,99 por resultado (outcome) e US$ 1,99 por resultado de voz. A [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) cobra agentes de IA por resolução automatizada, e introduziu faixas de resolução em 18 de maio de 2026; contas na plataforma anterior têm de 5 a 15 por agente ao mês, conforme o plano. Confira a página atual do fornecedor e o seu contrato.' },
+          { type: 'note', text: 'Preços de tabela publicados para comparação, em 19 de dezembro de 2026: o [Intercom Fin](https://fin.ai/pricing) cobra US$ 0,99 por resultado (outcome) e US$ 1,99 por resultado de voz. A [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) cobra agentes de IA por resolução automatizada, e introduziu faixas de resolução em 18 de maio de 2026; contas na plataforma anterior têm de 5 a 15 resoluções por agente ao mês, conforme o plano. Confira a página atual do fornecedor e o seu contrato.' },
         ],
       },
       commonMistakes: {
@@ -1968,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'pt-BR',
       datePublished: '2026-09-03',
       dateModified: '2026-12-19',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
       proficiencyLevel: 'Advanced',
@@ -2269,7 +2270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ja',
       datePublished: '2026-09-03',
       dateModified: '2026-12-19',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
       proficiencyLevel: 'Advanced',
@@ -2320,7 +2321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '本地llm zendesk freshdesk salesforce',
     ],
     leadAnswerBlock:
-      '**企业支持团队应运行分层的本地LLM技术栈：使用小型模型（3-9B参数）进行实时意图分类与实时聊天路由，使用中型模型（7-32B）进行基于知识库的RAG坐席辅助与分流，使用更大模型（70B以上）专门处理延迟无关紧要的异步升级推理。**没有任何单一模型规模能同时满足300毫秒的实时聊天SLA和复杂的多轮升级审核。',
+      '**企业支持团队应运行分层的本地LLM技术栈：使用小型模型（3-9B参数）进行实时意图分类与实时聊天路由，使用中型模型（7-32B）进行基于知识库的RAG坐席辅助与分流，使用更大模型（70B以上）专门处理延迟无关紧要的异步升级推理。**',
     affiliateLinks: AFFILIATE_LINKS_ZH,
     quickAnswerTop: {
       zh: {
@@ -2374,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**异步升级推理：**70B以上模型通常每次响应需要2-5秒——适合批量工单审核，不适合实时聊天。',
           '**实时聊天延迟预算：**含检索总计约1-3秒，才能让对话感觉自然流畅。',
           '**语音流水线延迟叠加：**语音识别（约100-300毫秒）+LLM推理+语音合成（约100-300毫秒）依次串行执行，而非并行。',
-          '**企业级服务基础设施：**vLLM和SGLang(而非处于维护模式且GitHub仓库已归档(最后一次推送为2026年3月)的Hugging Face TGI)可处理并发多坐席流量；Ollama主要面向本地的单用户使用（默认每个模型同一时间处理一个请求，参见其[FAQ](https://docs.ollama.com/faq)）；共享生产负载通常选用面向高吞吐的vLLM或SGLang。',
+          '**企业级服务基础设施：**vLLM和SGLang（而非处于维护模式且GitHub仓库已归档（最后一次推送为2026年3月）的Hugging Face TGI）可处理并发多坐席流量；Ollama主要面向本地的单用户使用（默认每个模型同一时间处理一个请求，参见其[FAQ](https://docs.ollama.com/faq)）；共享生产负载通常选用面向高吞吐的vLLM或SGLang。',
           '**分流效果需要衡量，不能假设：**任何完全分流部署都需要一个明确的升级阈值（置信度分数、检索匹配质量或用户明确请求），将对话转交给人工坐席。',
         ],
       },
@@ -2417,7 +2418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '自托管技术栈将原始工单和聊天内容保留在你自己掌控的基础设施内，减少能看到未脱敏客户数据的外部方数量。',
           '它消除了大多数联络中心量最大、最重复的业务——工单分诊和模板化回复——的按token或按请求计费成本。',
           '它让你完全掌控支持内容的保留与删除，而不必依赖供应商的数据处理条款。',
-          '仅靠本地化本身并不能使你自动符合GDPR、HIPAA或行业特定规则——关于适用于任何垂直领域的控制集（审计日志、访问控制、DPIA范围），请参阅[GDPR合规本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)的深度指南。',
+          '仅靠本地部署本身并不能使你自动符合GDPR、HIPAA或行业特定规则——关于适用于任何垂直领域的控制集（审计日志、访问控制、DPIA范围），请参阅[GDPR合规本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)的深度指南。',
           '这一权衡是真实的：你需要自行承担云API供应商原本会为你处理的推理基础设施、监控和模型生命周期管理工作。',
         ],
         callouts: [
@@ -2511,7 +2512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '第一天就上线完全分流，而不是先从坐席辅助开始并在移除人工审核前先衡量准确率。',
           '所有业务场景都用同一个大模型——用70B模型做实时聊天意图分类会浪费客户能立即感知到的延迟预算。',
-          '把Ollama部署为并发多坐席流量的服务层——它默认每个模型同一时间处理一个请求（OLLAMA_NUM_PARALLEL默认值为1）；共享生产负载应使用vLLM或SGLang（Hugging Face TGI处于维护模式，其GitHub仓库已归档(最后一次推送为2026年3月)；参见[推理服务器对比](/zh/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim)）。',
+          '把Ollama部署为并发多坐席流量的服务层——它默认每个模型同一时间处理一个请求（OLLAMA_NUM_PARALLEL默认值为1）；共享生产负载应使用vLLM或SGLang（Hugging Face TGI处于维护模式，其GitHub仓库已归档（最后一次推送为2026年3月）；参见[推理服务器对比](/zh/power-local-llm/enterprise-llm-inference-servers-vllm-tgi-nim)）。',
           '跳过检索锚定，仅依靠提示指令来防止政策或价格方面的幻觉回答。',
           '假设整个模型系列的多语言质量是均一的，而不测试支持组织实际需要的具体语言。',
           '在未文档化的API行为基础上构建helpdesk集成，而不是先与平台供应商确认字段级的写入权限。',
@@ -2570,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'zh',
       datePublished: '2026-09-03',
       dateModified: '2026-12-19',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
       proficiencyLevel: 'Advanced',
@@ -2621,7 +2622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '로컬 llm zendesk freshdesk salesforce',
     ],
     leadAnswerBlock:
-      '**엔터프라이즈 지원팀은 계층화된 로컬 LLM 스택을 운영해야 합니다: 실시간 의도 분류용 소형 모델(3-9B), 지식 베이스 기반 RAG 상담원 지원·디플렉션용 중형 모델(7-32B), 비동기 에스컬레이션 추론 전용 대형 모델(70B 이상)입니다.** 300ms 라이브 채팅 SLA와 복잡한 에스컬레이션 검토를 동시에 만족하는 단일 모델 크기는 없습니다.',
+      '**엔터프라이즈 지원팀은 계층화된 로컬 LLM 스택을 운영해야 합니다: 실시간 의도 분류용 소형 모델(3-9B), 지식 베이스 기반 RAG 상담원 지원·디플렉션용 중형 모델(7-32B), 비동기 에스컬레이션 추론 전용 대형 모델(70B 이상)입니다.**',
     affiliateLinks: AFFILIATE_LINKS_KO,
     quickAnswerTop: {
       ko: {
@@ -2746,7 +2747,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'latency-throughput',
         title: '지연시간 예산: 라이브 채팅 vs 비동기 티켓 처리',
         content:
-          '**라이브 채팅과 음성에는 엄격한 지연시간 상한선이 있지만, 티켓 분류와 QA 검토에는 없습니다.** 두 모델을 하나로 통합해 크기를 정하기보다는 이를 두 개의 별도 인프라 문제로 다루십시오.',
+          '**라이브 채팅과 음성에는 엄격한 지연시간 상한선이 있지만, 티켓 분류와 QA 검토에는 없습니다.** 모델 하나로 둘 다 감당하도록 크기를 정하기보다는 이를 두 개의 별도 인프라 문제로 다루십시오.',
         columns: ['채널', '목표 지연시간', '중요한 이유'],
         rows: [
           { '채널': '라이브 채팅(텍스트)', '목표 지연시간': '총 1-3초', '중요한 이유': '약 3초를 넘으면 대화가 끊긴 것처럼 느껴짐; 토큰 스트리밍으로 체감 지연시간 완화' },
@@ -2801,7 +2802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '기준': '적합한 경우', '셀프 호스팅 로컬 스택': '높은 티켓 볼륨, 엄격한 데이터 로컬리티 요건, 사내 ML/IT 역량', '상용 CX AI 플랫폼': '빠른 시간 내 가치 실현, 제한된 엔지니어링 역량, 표준 사용 사례' },
         ],
         callouts: [
-          { type: 'note', text: '비교용 공개 정가(2026년 12월 19일 기준): [Intercom Fin](https://fin.ai/pricing)은 성과(outcome) 1건당 $0.99, 음성 성과는 $1.99입니다. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)는 AI 에이전트를 자동 해결 건수로 과금하며, 2026년 5월 18일 해결 등급제가 도입되었으며, 이전 플랫폼 계정에는 요금제에 따라 상담원 1인당 월 5~15건이 포함됩니다. 최신 공급업체 페이지와 계약 조건을 확인하십시오.' },
+          { type: 'note', text: '비교용 공개 정가(2026년 12월 19일 기준): [Intercom Fin](https://fin.ai/pricing)은 성과(outcome) 1건당 $0.99, 음성 성과는 $1.99입니다. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)는 AI 에이전트를 자동 해결 건수로 과금하며, 2026년 5월 18일 해결 등급제가 도입되었고, 이전 플랫폼 계정에는 요금제에 따라 상담원 1인당 월 5~15건이 포함됩니다. 최신 공급업체 페이지와 계약 조건을 확인하십시오.' },
         ],
       },
       commonMistakes: {
@@ -2871,7 +2872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ko',
       datePublished: '2026-09-03',
       dateModified: '2026-12-19',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
       proficiencyLevel: 'Advanced',
@@ -2922,7 +2923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'نموذج لغة محلي zendesk freshdesk salesforce',
     ],
     leadAnswerBlock:
-      '**يجب على فرق دعم المؤسسات تشغيل بنية نماذج لغة محلية متدرجة: نموذج 3-9 مليار للتصنيف الفوري للنوايا، ونموذج 7-32 مليار للمساعدة الآلية عبر RAG والتحويل، ونموذج 70 مليار فأكثر لمراجعة التصعيد غير المتزامنة.** لا يوجد حجم نموذج واحد يفي باتفاقية مستوى خدمة 300 ملي ثانية ومراجعة تصعيد معقدة.',
+      '**يجب على فرق دعم المؤسسات تشغيل بنية نماذج لغة محلية متدرجة: نموذج 3-9 مليار للتصنيف الفوري للنوايا، ونموذج 7-32 مليار للمساعدة الآلية عبر RAG والتحويل، ونموذج 70 مليار فأكثر لمراجعة التصعيد غير المتزامنة.**',
     affiliateLinks: AFFILIATE_LINKS_AR,
     quickAnswerTop: {
       ar: {
@@ -2932,7 +2933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         bullets: [
           'استخدام نموذج بحجم 3-9 مليار (مثل Qwen3.5 4B أو Qwen3.5 9B) لتصنيف النوايا الفوري — عادةً أقل من ثانية على معالج رسومي من فئة RTX 4090 (تقدير تخطيطي وليس اختبار أداء)',
           'استخدام نموذج بحجم 7-32 مليار (مثل Qwen3.5/Qwen3.8 وMistral) للمساعدة الآلية عبر RAG وتحويل الدردشة',
-          'حجز النماذج بحجم 70 مليار فأكثر (Llama 3.3 70B وMistral Large) لمراجعة التصعيد غير المتزامنة، وليس للدردشة المباشرة (تحقق من الترخيص لكل إصدار، راجع اختيار النموذج)',
+          'حجز النماذج بحجم 70 مليار فأكثر (Llama 3.3 70B وMistral Large 4) لمراجعة التصعيد غير المتزامنة، وليس للدردشة المباشرة (تحقق من الترخيص لكل إصدار، راجع اختيار النموذج)',
           'قاعدة بيانات متجهية (Qdrant أو Weaviate) ترسّخ كل إجابة في قاعدة المعرفة الفعلية وتقلل مخاطر الهلوسة',
           'مسارات الصوت تضيف 300-800 ملي ثانية من زمن استجابة تحويل الكلام إلى نص وتحويل النص إلى كلام فوق زمن الاستدلال',
         ],
@@ -3102,7 +3103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المعيار': 'الأنسب لـ', 'البنية المحلية المستضافة ذاتيًا': 'حجم تذاكر مرتفع، متطلبات صارمة لمحلية البيانات، قدرة داخلية في تقنية المعلومات/التعلم الآلي', 'منصة CX تجارية': 'قيمة سريعة، قدرة هندسية محدودة، حالات استخدام قياسية' },
         ],
         callouts: [
-          { type: 'note', text: 'أسعار معلنة للمقارنة حتى 19 ديسمبر 2026: يتقاضى [Intercom Fin](https://fin.ai/pricing) مبلغ $0.99 لكل نتيجة (outcome) و$1.99 لكل نتيجة صوتية. وتحاسب [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) وكلاء الذكاء الاصطناعي لكل حل آلي، وقد أطلقت مستويات للحلول في 18 مايو 2026؛ أما الحسابات الباقية على المنصة السابقة فتشمل من 5 إلى 15 لكل موظف شهرياً حسب الباقة. تحقّق من صفحة المورّد الحالية ومن عقدك.' },
+          { type: 'note', text: 'أسعار معلنة للمقارنة حتى 19 ديسمبر 2026: يتقاضى [Intercom Fin](https://fin.ai/pricing) مبلغ $0.99 لكل نتيجة (outcome) و$1.99 لكل نتيجة صوتية. وتحاسب [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) وكلاء الذكاء الاصطناعي لكل حل آلي، وقد أطلقت مستويات للحلول في 18 مايو 2026؛ أما الحسابات الباقية على المنصة السابقة فتشمل من 5 إلى 15 حلاً لكل موظف شهرياً حسب الباقة. تحقّق من صفحة المورّد الحالية ومن عقدك.' },
         ],
       },
       commonMistakes: {
@@ -3172,7 +3173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ar',
       datePublished: '2026-09-03',
       dateModified: '2026-12-19',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Advanced',
       proficiencyLevel: 'Advanced',

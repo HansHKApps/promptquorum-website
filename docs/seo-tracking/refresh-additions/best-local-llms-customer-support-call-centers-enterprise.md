@@ -15,6 +15,8 @@
 - **KB-grounded agent-assist:** mid-size models (Qwen3.8 27B / Gemma 4 12B-31B) paired with a retrieval pipeline over your actual knowledge base draft a response and cite the source article — the human agent reviews before sending.
 - **Escalation and QA reasoning:** larger models (Llama 3.3 70B, Mistral Large 4, or a reasoning model like DeepSeek V4 for multi-step policy analysis) run asynchronously on flagged conversations where a few seconds of latency is irrelevant.
 - Model licences differ, so check the model card before a commercial deployment. Per their Hugging Face model cards, [Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B) and its 4B sibling, [Qwen3.8 27B](https://huggingface.co/Qwen/Qwen3.8-27B) and [Gemma 4](https://huggingface.co/google/gemma-4-31B-i
+- Real-Time Multilingual Customer Support: Which LLM Solutions Fit
+- For real-time multilingual support, start with a small or mid-size multilingual model such as Qwen3.5 4B or 9B or Gemma 4, then test latency and answer quality in each language you serve.\n\n**A support organization serving customers in multiple languages benefits from a model family with broad, ver
 - Model families like Qwen3.5/Qwen3.8 and Mistral publish broad multi-language training coverage and generally perform well across major European and Asian languages for drafting and classification tasks.
 - Open-weight starting points with broad stated language coverage: [Qwen3.5 4B and 9B](https://huggingface.co/Qwen/Qwen3.5-9B) (201 languages and dialects according to the model card) and [Gemma 4](https://huggingface.co/google/gemma-4-31B-it) (pre-trained on 140+ languages, 35+ supported out of the b
 - Voice-heavy centers can start after the call instead of during it: transcribe the recording locally with a speech-to-text model such as Whisper, let the LLM draft the ticket summary and category, and have the agent correct it before saving. No customer is waiting, so latency limits are loose, but re
@@ -58,7 +60,7 @@
 - Modèle 7-32B (Qwen3.5/Qwen3.8, Mistral) pour l\'agent-assist RAG et la déflexion du chat
 - Réserver les modèles 70B+ (Llama 3.3 70B, Mistral Large 4) à l\'examen d\'escalade asynchrone, pas au chat en direct (vérifier la licence à chaque version, voir Choix du modèle)
 - **Aucune taille de modèle unique ne couvre tout le support.** 3-9B pour le routage d\'intention, 7-32B pour l\'agent-assist RAG et la déflexion, 70B+ pour l\'escalade asynchrone.
-- **Le multilinguisme est un vrai différenciateur, pas une case à cocher.** Des modèles comme Qwen3.5/Qwen3.8 et Mistral couvrent bien assez de langues pour la rédaction en agent-assist dans la plupart des langues dont a besoin une organisation de support mondiale — vérifiez la qualité par paire de la
+- **Le multilinguisme est un vrai différenciateur, pas une case à cocher.** Des modèles comme Qwen3.5/Qwen3.8 et Mistral couvrent assez bien, pour la rédaction en agent-assist, la plupart des langues dont a besoin une organisation de support mondiale — vérifiez la qualité par paire de langues avant le
 - **Classification d\'intention en temps réel :** les modèles 3-9B répondent généralement en bien moins d\'une seconde sur un GPU de classe RTX 4090 (estimation de planification, pas un benchmark).
 - 3-9B pour l\'alternance de parole
 - Informations générales, ne constituant pas un conseil juridique. La conformité d\'un déploiement de support au RGPD, à l\'HIPAA, à PCI DSS ou au droit national de la protection des données dépend de la base légale, des contrats, des mesures de sécurité et de l\'analyse d\'impact, et doit être arrêté
@@ -151,13 +153,14 @@
 - ローカルLLMとクラウドLLMは併用すべきですか？
 - 併用は可能です。口座・決済・健康情報を含むチケットはローカル環境で処理し、機微性の低い問い合わせだけを、個人情報をマスキングしたうえで、委託先との契約が許す場合に限りクラウドモデルへ送ります。マスキングには漏れが起こり得るため匿名化ではなくリスク低減策と考え、振り分けルールは個人情報保護の責任者の承認を得てください。
 - 企业客户支持与呼叫中心本地LLM方案对比（2026年）
-- **企业支持团队应运行分层的本地LLM技术栈：使用小型模型（3-9B参数）进行实时意图分类与实时聊天路由，使用中型模型（7-32B）进行基于知识库的RAG坐席辅助与分流，使用更大模型（70B以上）专门处理延迟无关紧要的异步升级推理。**没有任何单一模型规模能同时满足300毫秒的实时聊天SLA和复杂的多轮升级审核。
+- **企业支持团队应运行分层的本地LLM技术栈：使用小型模型（3-9B参数）进行实时意图分类与实时聊天路由，使用中型模型（7-32B）进行基于知识库的RAG坐席辅助与分流，使用更大模型（70B以上）专门处理延迟无关紧要的异步升级推理。**
 - 实时意图分类使用3-9B模型（如Qwen3.5 4B、Qwen3.5 9B）——在RTX 4090级GPU上响应时间通常低于1秒（规划估算值，并非基准测试）
 - RAG支撑的坐席辅助与聊天分流使用7-32B模型（Qwen3.5/Qwen3.8、Mistral）
 - 70B以上模型（Llama 3.3 70B、Mistral Large 4）仅用于异步升级审核，不用于实时聊天（请按版本核对许可，参见模型选择）
 - **没有任何单一模型规模能覆盖所有支持业务场景。**3-9B模型负责实时意图分类与路由；7-32B模型负责RAG支撑的坐席辅助与分流；70B以上模型专门用于可接受2-5秒响应的异步升级推理。
 - **多语言覆盖是真正的差异化因素，而非勾选项。**Qwen3.5/Qwen3.8、Mistral等模型系列对全球支持组织所需的大多数语言覆盖良好，足以用于坐席辅助草稿撰写——上线前应逐语言验证质量。
 - **实时意图分类：**3-9B参数模型在RTX 4090级GPU上通常远低于1秒即可响应（规划估算值，并非基准测试）。
+- 仅靠本地部署本身并不能使你自动符合GDPR、HIPAA或行业特定规则——关于适用于任何垂直领域的控制集（审计日志、访问控制、DPIA范围），请参阅[GDPR合规本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)的深度指南。
 - 以下为一般性信息，不构成法律建议。客服部署是否符合GDPR、HIPAA、PCI DSS或各国个人信息保护法（如PIPL），取决于合法性基础、合同、安全措施和影响评估，应与数据保护官或法律顾问共同判断。通话录音或转写通常需要依据当地法律具备有记录的法律依据或取得同意。欧盟《人工智能法》也可能适用：与人交互的聊天机器人和语音机器人原则上须表明其为AI（第50条）；用于评估或监控坐席的AI可能属于就业领域的高风险用途（附件III）；在工作场所推断员工情绪原则上被禁止（第5条）。对有重大后果的决定，应保留人工决策者。时间点：第50条的透明度义务自2026年8月2日起适用；[(EU) 2026/1744
 - **意图分类：**小型模型（Qwen3.5 4B、Qwen3.5 9B）在定义清晰的工单类别上，经你自己带标签的工单验证后可达到可用精度，速度足以支持实时路由——这项任务不需要大型模型。
 - **基于知识库的坐席辅助：**中型模型（Qwen3.8 27B / Gemma 4 12B-31B）结合针对真实知识库的检索流水线，起草回答并引用出处文章——人工坐席在发送前审核。
@@ -173,7 +176,7 @@
 - 可以。小型模型（3-9B参数）经你自己带标签的工单验证后，能够对定义清晰的工单类别进行分类，速度足以支持实时路由，通过vLLM或SGLang提供服务时能处理并发多坐席流量，而不是Ollama默认采用的以单用户为主的模式。超出单个GPU承载能力的流量，可以通过在负载均衡器后增加更多推理节点实现横向扩展。
 - Qwen3.5/Qwen3.8、Mistral等公开了广泛多语言训练覆盖范围的模型系列，在分类和草稿撰写方面通常在主要欧洲和亚洲语言上表现良好。质量仍会因具体语言对而异，因此上线前应在支持组织实际服务的每种语言上测试意图分类和RAG回答质量，而不是假设覆盖是均一的。
 - 可以。含账户、支付或健康信息的工单留在本地，只有敏感度低的请求在个人信息脱敏后、且数据处理协议允许的情况下发送给云端模型。脱敏可能有遗漏，应视为降低风险的措施而非匿名化，路由规则需经数据保护负责人批准。
-- **엔터프라이즈 지원팀은 계층화된 로컬 LLM 스택을 운영해야 합니다: 실시간 의도 분류용 소형 모델(3-9B), 지식 베이스 기반 RAG 상담원 지원·디플렉션용 중형 모델(7-32B), 비동기 에스컬레이션 추론 전용 대형 모델(70B 이상)입니다.** 300ms 라이브 채팅 SLA와 복잡한 에스컬레이션 검토를 동시에 만족하는 단일 모델 크기는 없습니다.
+- **엔터프라이즈 지원팀은 계층화된 로컬 LLM 스택을 운영해야 합니다: 실시간 의도 분류용 소형 모델(3-9B), 지식 베이스 기반 RAG 상담원 지원·디플렉션용 중형 모델(7-32B), 비동기 에스컬레이션 추론 전용 대형 모델(70B 이상)입니다.**
 - 실시간 의도 분류에는 3-9B 모델(Qwen3.5 4B, Qwen3.5 9B 등) 사용 — RTX 4090급 GPU에서 일반적으로 1초 미만(계획용 추정치이며 벤치마크가 아님)
 - RAG 기반 상담원 지원과 채팅 디플렉션에는 7-32B 모델(Qwen3.5/Qwen3.8, Mistral 등) 사용
 - 70B 이상 모델(Llama 3.3 70B, Mistral Large 4)은 비동기 에스컬레이션 검토 전용, 라이브 채팅에는 사용하지 않음(릴리스별 라이선스 확인, 모델 선택 참조)
@@ -185,10 +188,11 @@
 - **지식 베이스 기반 상담원 지원:** 중형 모델(Qwen3.8 27B / Gemma 4 12B-31B)을 실제 지식 베이스에 대한 검색 파이프라인과 결합해 답변 초안을 작성하고 출처 문서를 인용합니다 — 인간 상담원이 발송 전 검토합니다.
 - **에스컬레이션 및 QA 추론:** 대형 모델(Llama 3.3 70B, Mistral Large 4, 또는 다단계 정책 분석을 위한 DeepSeek V4 같은 추론 모델)이 표시된 대화에 대해 비동기로 실행되며, 여기서는 몇 초의 지연시간이 무관합니다.
 - 모델마다 라이선스가 다르므로 상업적 배포 전에 모델 카드를 확인하십시오. Hugging Face 모델 카드에 따르면 [Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B)와 4B 버전, [Qwen3.8 27B](https://huggingface.co/Qwen/Qwen3.8-27B), [Gemma 4](https://huggingface.co/google/gemma-4-31B-it)는 Apache 2.0이고, [DeepSeek V4](https://huggingface.co/deepseek-a
+- **라이브 채팅과 음성에는 엄격한 지연시간 상한선이 있지만, 티켓 분류와 QA 검토에는 없습니다.** 모델 하나로 둘 다 감당하도록 크기를 정하기보다는 이를 두 개의 별도 인프라 문제로 다루십시오.
 - Qwen3.5/Qwen3.8, Mistral 같은 모델 계열은 광범위한 다국어 학습 커버리지를 공개하고 있으며, 주요 유럽 및 아시아 언어에서 초안 작성 및 분류 작업에 대체로 좋은 성능을 보입니다.
 - 지원 언어 범위를 폭넓게 명시한 오픈 웨이트 모델부터 검토할 수 있습니다: [Qwen3.5 4B·9B](https://huggingface.co/Qwen/Qwen3.5-9B)(모델 카드 기준 201개 언어·방언)와 [Gemma 4](https://huggingface.co/google/gemma-4-31B-it)(140개 이상 언어로 사전 학습, 35개 이상 기본 지원). 개발사 발표 내용이며 PromptQuorum의 테스트 결과가 아닙니다.
 - 전화 비중이 큰 컨택센터는 통화 중이 아니라 통화 후 처리부터 시작할 수 있습니다. 녹취를 Whisper 같은 음성 인식 모델로 내부에서 전사하고, LLM이 상담 요약과 분류 초안을 작성하면 상담원이 수정해 저장합니다. 기다리는 고객이 없어 지연시간 제약은 느슨하지만, 통화 녹음에는 여전히 법적 근거와 고지가 필요합니다.
-- 비교용 공개 정가(2026년 12월 19일 기준): [Intercom Fin](https://fin.ai/pricing)은 성과(outcome) 1건당 $0.99, 음성 성과는 $1.99입니다. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)는 AI 에이전트를 자동 해결 건수로 과금하며, 2026년 5월 18일 해결 등급제가 도입되었으며, 이전 플랫폼 계정에는 요금제에 따라 상담원 1인당 월 5~15건이 포함됩니다. 최신 공급업체 페이지와 계약 조건을 확
+- 비교용 공개 정가(2026년 12월 19일 기준): [Intercom Fin](https://fin.ai/pricing)은 성과(outcome) 1건당 $0.99, 음성 성과는 $1.99입니다. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)는 AI 에이전트를 자동 해결 건수로 과금하며, 2026년 5월 18일 해결 등급제가 도입되었고, 이전 플랫폼 계정에는 요금제에 따라 상담원 1인당 월 5~15건이 포함됩니다. 최신 공급업체 페이지와 계약 조건을 확인
 - [Intercom Fin 요금](https://fin.ai/pricing) — 성과 단위 공개 정가.
 - [Zendesk 자동 해결 안내](https://support.zendesk.com/hc/en-us/articles/5352026794010) — 과금 단위와 포함 건수.
 - [규정(EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) — AI 디지털 옴니버스, 적용일 변경.
@@ -197,9 +201,10 @@
 - 로컬 모델과 클라우드 모델을 함께 써도 되나요?
 - 가능합니다. 계좌·결제·건강 정보가 담긴 티켓은 로컬에서 처리하고, 민감도가 낮은 요청만 개인정보를 마스킹한 뒤, 위탁 계약이 허용하는 경우에 한해 클라우드 모델로 보내십시오. 마스킹은 누락이 생길 수 있으므로 익명화가 아닌 위험 완화 수단으로 보고, 라우팅 규칙은 개인정보 보호책임자의 승인을 받으십시오.
 - نماذج LLM محلية لدعم العملاء ومراكز الاتصال: نماذج متعددة اللغات، تصنيف التذاكر، RAG على قاعدة المعرفة، زمن الاستجابة، ومقارنة البناء والشراء.
-- **يجب على فرق دعم المؤسسات تشغيل بنية نماذج لغة محلية متدرجة: نموذج 3-9 مليار للتصنيف الفوري للنوايا، ونموذج 7-32 مليار للمساعدة الآلية عبر RAG والتحويل، ونموذج 70 مليار فأكثر لمراجعة التصعيد غير المتزامنة.** لا يوجد حجم نموذج واحد يفي باتفاقية مستوى خدمة 300 ملي ثانية ومراجعة تصعيد معقدة.
+- **يجب على فرق دعم المؤسسات تشغيل بنية نماذج لغة محلية متدرجة: نموذج 3-9 مليار للتصنيف الفوري للنوايا، ونموذج 7-32 مليار للمساعدة الآلية عبر RAG والتحويل، ونموذج 70 مليار فأكثر لمراجعة التصعيد غير المتزامنة.**
 - استخدام نموذج بحجم 3-9 مليار (مثل Qwen3.5 4B أو Qwen3.5 9B) لتصنيف النوايا الفوري — عادةً أقل من ثانية على معالج رسومي من فئة RTX 4090 (تقدير تخطيطي وليس اختبار أداء)
 - استخدام نموذج بحجم 7-32 مليار (مثل Qwen3.5/Qwen3.8 وMistral) للمساعدة الآلية عبر RAG وتحويل الدردشة
+- حجز النماذج بحجم 70 مليار فأكثر (Llama 3.3 70B وMistral Large 4) لمراجعة التصعيد غير المتزامنة، وليس للدردشة المباشرة (تحقق من الترخيص لكل إصدار، راجع اختيار النموذج)
 - **لا يوجد حجم نموذج واحد يغطي جميع أعباء عمل الدعم.** 3-9 مليار لتوجيه النوايا، و7-32 مليار للمساعدة الآلية عبر RAG والتحويل، و70 مليار فأكثر للتصعيد غير المتزامن.
 - **دعم اللغات المتعددة ميزة تمايز حقيقية، وليس مجرد بند يُستوفى.** تغطي نماذج مثل Qwen3.5/Qwen3.8 وMistral عددًا كافيًا من اللغات لصياغة مسودات المساعدة الآلية في معظم اللغات التي تحتاجها منظمة دعم عالمية — تحقق من الجودة لكل زوج لغوي قبل الإطلاق.
 - **تصنيف النوايا الفوري:** عادة ما تستجيب النماذج بحجم 3-9 مليار معامل في أقل بكثير من ثانية واحدة على معالج رسومي من فئة RTX 4090 (تقدير تخطيطي وليس اختبار أداء).
