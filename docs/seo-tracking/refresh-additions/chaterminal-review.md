@@ -29,6 +29,7 @@
 - **Cloud routing.** What is sent to a cloud endpoint, and when, is not described in detail.
 - **Hardware needs.** No RAM or storage requirement is stated; the stated floor is Android 8.0.
 - **License and source code.** No source code was found. The policy footer and a [GitHub page](https://github.com/liz535868/mobile-LM-Server) call the project open source, but that page holds only a README and images, so the app is treated as closed source.
+- Chaterminal is the developer account name on Google Play; the app is titled Mobile LM Server -LM Studio AI and uses the package name com.chaterminal.mobilellm.
 - No source code was found. The privacy policy footer calls it an open-source project, and a [GitHub page](https://github.com/liz535868/mobile-LM-Server) under the app\'s name holds a README and images but no code or license file. This review treats the app as closed source.
 - Is Mobile LM Server made by LM Studio?
 - No. The Play listing shows the developer account "Chaterminal", although the title includes "LM Studio AI". LM Studio announced [Locally as its mobile app for iPhone and iPad](https://lmstudio.ai/blog/locally-lm-link); we found no LM Studio app for Android.
@@ -75,6 +76,7 @@
 - **Cloud-Routing.** Was wann an einen Cloud-Endpunkt gesendet wird, ist nicht näher beschrieben.
 - **Hardware-Anforderungen.** Eine Anforderung an RAM oder Speicher wird nicht genannt; die angegebene Untergrenze ist Android 8.0.
 - **Lizenz und Quellcode.** Es wurde kein Quellcode gefunden. Die Fußzeile der Datenschutzerklärung und eine [GitHub-Seite](https://github.com/liz535868/mobile-LM-Server) nennen das Projekt Open Source, doch dort liegen nur README und Bilder; die App gilt daher als nicht quelloffen.
+- Chaterminal ist der Name des Entwicklerkontos bei Google Play; die App heißt Mobile LM Server -LM Studio AI und verwendet den Paketnamen com.chaterminal.mobilellm.
 - Es wurde kein Quellcode gefunden. Die Fußzeile der Datenschutzerklärung nennt die App ein Open-Source-Projekt, und eine [GitHub-Seite](https://github.com/liz535868/mobile-LM-Server) unter dem App-Namen enthält README und Bilder, aber weder Code noch Lizenzdatei. Diese Rezension behandelt die App als
 - Stammt Mobile LM Server von LM Studio?
 - Nein. Der Play-Eintrag nennt das Entwicklerkonto „Chaterminal“, auch wenn der Titel „LM Studio AI“ enthält. LM Studio hat [Locally als seine Mobil-App für iPhone und iPad](https://lmstudio.ai/blog/locally-lm-link) vorgestellt; eine LM-Studio-App für Android haben wir nicht gefunden.
@@ -121,6 +123,7 @@
 - **El enrutamiento a la nube.** No se describe con detalle qué se envía a un endpoint en la nube ni cuándo.
 - **Requisitos de hardware.** No se indica requisito de RAM ni de almacenamiento; el mínimo indicado es Android 8.0.
 - **Licencia y código fuente.** No se encontró código fuente. El pie de la política y una [página de GitHub](https://github.com/liz535868/mobile-LM-Server) llaman al proyecto de código abierto, pero esa página solo contiene un README e imágenes, así que la app se trata como de código cerrado.
+- Chaterminal es el nombre de la cuenta de desarrollador en Google Play; la app se titula Mobile LM Server -LM Studio AI y usa el nombre de paquete com.chaterminal.mobilellm.
 - No se encontró código fuente. El pie de la política de privacidad la llama proyecto de código abierto, y una [página de GitHub](https://github.com/liz535868/mobile-LM-Server) con el nombre de la app contiene un README e imágenes, pero ni código ni archivo de licencia. Este análisis la trata como de 
 - ¿Mobile LM Server es de LM Studio?
 - No. La ficha de Play muestra la cuenta de desarrollador «Chaterminal», aunque el título incluye «LM Studio AI». LM Studio presentó [Locally como su app móvil para iPhone y iPad](https://lmstudio.ai/blog/locally-lm-link); no encontramos ninguna app de LM Studio para Android.
@@ -167,6 +170,7 @@
 - **Le routage cloud.** Ce qui est envoyé à un point de terminaison cloud, et à quel moment, n\'est pas décrit en détail.
 - **Les besoins matériels.** Aucune exigence de RAM ou de stockage n\'est indiquée ; le minimum indiqué est Android 8.0.
 - **La licence et le code source.** Aucun code source n\'a été trouvé. Le pied de page de la politique et une [page GitHub](https://github.com/liz535868/mobile-LM-Server) qualifient le projet d\'open source, mais cette page ne contient qu\'un README et des images ; l\'application est donc considérée c
+- Chaterminal est le nom du compte développeur sur Google Play ; l\'application s\'intitule Mobile LM Server -LM Studio AI et utilise le nom de paquet com.chaterminal.mobilellm.
 - Aucun code source n\'a été trouvé. Le pied de page de la politique de confidentialité parle d\'un projet open source, et une [page GitHub](https://github.com/liz535868/mobile-LM-Server) au nom de l\'application contient un README et des images, sans code ni fichier de licence. Cet avis la considère 
 - Mobile LM Server est-elle éditée par LM Studio ?
 - Non. La fiche Play indique le compte développeur « Chaterminal », même si le titre contient « LM Studio AI ». LM Studio a présenté [Locally comme son application mobile pour iPhone et iPad](https://lmstudio.ai/blog/locally-lm-link) ; nous n\'avons trouvé aucune application LM Studio pour Android.
@@ -185,6 +189,7 @@
 - [LM Studio : LM Link sur iPhone et iPad](https://lmstudio.ai/blog/locally-lm-link) — annonce de l\'application mobile officielle de LM Studio.
 - [OlliteRT sur GitHub](https://github.com/NightMean/OlliteRT) — licence et format de modèle pris en charge.
 - Mobile LM Server(Google Playのパッケージ名はcom.chaterminal.mobilellm、開発者アカウント名は「chaterminal」)は、掲載情報によれば、GGUFとLiteRT-LMのモデルをスマートフォン上で動かし、OpenAI互換とOllama互換のエンドポイントとして公開するAndroidアプリです。広告とアプリ内課金が含まれます。本レビューは、2026年12月19日に確認したGoogle Playの掲載情報と、そこからリンクされているプライバシーポリシーに基づいており、実機での使用は行っていません。
+- **Mobile LM Serverは、GGUFとLiteRT-LMのモデルをオフラインで動かし、スマートフォンをOpenAI互換・Ollama互換のAPIサーバーにするとされる、ソース非公開のAndroidアプリです。** インストールは無料ですが、広告とアプリ内課金が含まれ、プライバシーポリシーには広告関連のデータ収集が記載されています。
 - [Google Play](https://play.google.com/store/apps/details?id=com.chaterminal.mobilellm)で無料インストール。Android 8.0以降が対象。
 - 端末内の画像生成、ドキュメント検索、任意で使うWeb検索とクラウドモデルも掲載されています。
 - 利用実績:米国版Google Playのページではダウンロード数1K+、54件の評価で平均3.5のため、公開されている実績は小さいです。
@@ -212,6 +217,7 @@
 - **クラウドへの振り分け。** クラウドのエンドポイントに何がいつ送られるのかは、詳しく説明されていません。
 - **必要なハードウェア。** RAMやストレージの要件は示されておらず、記載されている最低条件はAndroid 8.0です。
 - **ライセンスとソースコード。** ソースコードは見つかりませんでした。ポリシーのフッターと[GitHubのページ](https://github.com/liz535868/mobile-LM-Server)はオープンソースと称していますが、そのページはREADMEと画像だけのため、ソース非公開として扱います。
+- ChaterminalはGoogle Playの開発者アカウント名です。アプリのタイトルはMobile LM Server -LM Studio AIで、パッケージ名はcom.chaterminal.mobilellmです。
 - ソースコードは見つかりませんでした。プライバシーポリシーのフッターはオープンソースプロジェクトと称し、アプリ名の[GitHubページ](https://github.com/liz535868/mobile-LM-Server)にはREADMEと画像がありますが、コードもライセンスファイルもありません。本レビューはソース非公開として扱います。
 - Mobile LM ServerはLM Studioのアプリですか?
 - いいえ。タイトルに「LM Studio AI」とありますが、Playの開発者アカウントは「Chaterminal」です。LM Studioは[iPhoneとiPad向けのモバイルアプリとしてLocally](https://lmstudio.ai/blog/locally-lm-link)を発表しています。Android向けのLM Studioアプリは見つかりませんでした。
@@ -255,6 +261,7 @@
 - **O roteamento para a nuvem.** Não há descrição detalhada do que é enviado a um endpoint na nuvem, nem quando.
 - **Requisitos de hardware.** Não há requisito de RAM ou armazenamento; o mínimo informado é o Android 8.0.
 - **Licença e código-fonte.** Nenhum código-fonte foi encontrado. O rodapé da política e uma [página no GitHub](https://github.com/liz535868/mobile-LM-Server) chamam o projeto de código aberto, mas a página só tem README e imagens, então o app é tratado como de código fechado.
+- Chaterminal é o nome da conta do desenvolvedor no Google Play; o app se chama Mobile LM Server -LM Studio AI e usa o nome de pacote com.chaterminal.mobilellm.
 - Nenhum código-fonte foi encontrado. O rodapé da política de privacidade o chama de projeto de código aberto, e uma [página no GitHub](https://github.com/liz535868/mobile-LM-Server) com o nome do app tem README e imagens, mas nem código nem arquivo de licença. Esta análise o trata como de código fech
 - O Mobile LM Server é do LM Studio?
 - Não. A ficha do Play mostra a conta de desenvolvedor "Chaterminal", embora o título inclua "LM Studio AI". O LM Studio apresentou o [Locally como seu app para iPhone e iPad](https://lmstudio.ai/blog/locally-lm-link); não encontramos app do LM Studio para Android.
@@ -301,6 +308,7 @@
 - **التوجيه السحابي.** لا يوجد وصف مفصل لما يُرسل إلى نقطة الوصول السحابية ومتى.
 - **متطلبات العتاد.** لا يُذكر متطلب للذاكرة أو التخزين؛ والحد الأدنى المذكور هو Android 8.0.
 - **الترخيص والكود المصدري.** لم نعثر على كود مصدري. يصف تذييل السياسة و[صفحة على GitHub](https://github.com/liz535868/mobile-LM-Server) المشروع بأنه مفتوح المصدر، لكن تلك الصفحة لا تضم سوى README وصور، لذا يُعامل التطبيق بوصفه مغلق المصدر.
+- Chaterminal هو اسم حساب المطوّر على Google Play؛ أما التطبيق فعنوانه Mobile LM Server -LM Studio AI ويستخدم اسم الحزمة com.chaterminal.mobilellm.
 - لم نعثر على كود مصدري. يصف تذييل سياسة الخصوصية التطبيق بأنه مشروع مفتوح المصدر، وتضم [صفحة GitHub](https://github.com/liz535868/mobile-LM-Server) باسم التطبيق ملف README وصوراً دون كود أو ملف ترخيص. وتعامله هذه المراجعة بوصفه مغلق المصدر.
 - هل Mobile LM Server من إنتاج LM Studio؟
 - لا. تعرض صفحة Play حساب المطوّر «Chaterminal» مع أن العنوان يتضمن «LM Studio AI». وقد أعلنت LM Studio عن [Locally تطبيقاً لها على iPhone وiPad](https://lmstudio.ai/blog/locally-lm-link)؛ ولم نعثر على تطبيق LM Studio لنظام Android.
@@ -319,6 +327,7 @@
 - [LM Studio: ‏LM Link على iPhone وiPad](https://lmstudio.ai/blog/locally-lm-link) — إعلان تطبيق LM Studio الرسمي للهاتف.
 - [OlliteRT على GitHub](https://github.com/NightMean/OlliteRT) — الترخيص وصيغة النماذج المدعومة.
 - Mobile LM Server（Google Play 包名 com.chaterminal.mobilellm，开发者账号为“chaterminal”）是一款 Android 应用，根据其页面介绍，它在手机上运行 GGUF 和 LiteRT-LM 模型，并通过兼容 OpenAI 和兼容 Ollama 的端点对外提供服务。应用含有广告和应用内购买。本评测基于 Google Play 页面及其所链接的隐私政策，核实日期为 2026 年 12 月 19 日，未经实际使用。
+- **Mobile LM Server 是一款闭源的 Android 应用，称其可离线运行 GGUF 和 LiteRT-LM 模型，并把手机变成兼容 OpenAI 和兼容 Ollama 的 API 服务器。** 安装免费，但含有广告和应用内购买，其隐私政策列出了与广告相关的数据收集。
 - 可在 [Google Play](https://play.google.com/store/apps/details?id=com.chaterminal.mobilellm) 免费安装，需要 Android 8.0 或更高版本。
 - 页面还列出了设备端图像生成、文档搜索，以及可选的网页搜索和云端模型。
 - 影响范围：Google Play 美国页面显示下载量 1K+，54 个评分的平均分为 3.5，公开的口碑记录仍然有限。
@@ -339,13 +348,14 @@
 - **文档知识库。** SiloLibrary 可导入 PDF、Office、Markdown、TXT、EPUB 等文件，用 OCR 读取图片中的文字，并提供关键词和语义搜索。
 - **云端选项。** 可回退或自动路由到 DeepSeek 或自定义的兼容 OpenAI 端点，需要自行配置 API 并联网。
 - **根据隐私政策，提示词、模型输出和对话绝不会上传到任何服务器，但该应用确实会为广告收集使用数据。** 政策（2026 年 4 月生效）列出了应用启动、模型下载和模型启动事件、崩溃日志以及城市级的大致位置，用于广告投放、内容优化和服务改进。当前的 Play 描述还称，匿名分析和崩溃报告中不含聊天内容，网络功能只在你启用时使用。2026 年 4 月的政策页面没有提及可选的云端模型和网页搜索。
-- Google Play 的数据安全部分说法不同：它写明“未收集数据”，却又把大致位置列为可能出于分析以及广告或营销目的而共享的数据；同时注明数据在传输中加密、无法删除。页面带有“含广告”和“应用内购买”标签，美国商店价格为每件 US$3.99（核实于 2026 年 12 月 19 日），并称 Wikipedia 和 Wikidata 搜索是 Pro 功能，免费用户可通过试用或观看激励广告使用。一位用户在 2026 年 9 月写道，托管 API 需要先看广告，开发者回复称目前无法完全移除广告。开发者在 2026 年 6 月回复另一位用户时提到付费去广告功能。这些都是当事方的说法，本文未做测试。
+- Google Play 的数据安全部分说法不同：它写明“未收集数据”，却又把大致位置列为可能出于分析以及广告或营销目的而共享的数据；同时注明数据在传输中加密、无法删除。页面带有“含广告”和“应用内购买”标签，美国商店价格为每件 US$3.99（核实于 2026 年 12 月 19 日），并称 Wikipedia 和 Wikidata 搜索是 Pro 功能，免费用户可通过试用或观看激励广告使用。一位用户在 2026 年 9 月写道，托管 API 需要先看广告，开发者回复称目前无法完全移除广告。开发者在 2026 年 6 月回复另一位用户时提到付费去广告功能。相反，2026 年 10 月的一条评论
 - **希望在一个 Android 应用里聊天、生成图片并向文档提问的用户。** 页面列出了这三项功能，输出质量未经测试。
 - **模型。** 页面给出了格式和下载来源，但没有模型清单和大小。
 - **API。** 哪些端点可用、API 密钥能提供多大保护、广告如何影响运行中的服务器，均未测试。
 - **云端路由。** 哪些内容在何时发送到云端端点，没有详细说明。
 - **硬件需求。** 未说明内存或存储要求；注明的最低版本是 Android 8.0。
 - **许可证与源代码。** 未找到源代码。政策页脚和一个 [GitHub 页面](https://github.com/liz535868/mobile-LM-Server)称其为开源项目，但该页面只有 README 和图片，因此本应用按闭源处理。
+- Chaterminal 是 Google Play 上的开发者账号名；该应用名为 Mobile LM Server -LM Studio AI，包名为 com.chaterminal.mobilellm。
 - 未找到源代码。隐私政策页脚称其为开源项目，以应用名命名的 [GitHub 页面](https://github.com/liz535868/mobile-LM-Server)只有 README 和图片，没有代码和许可证文件。本评测将其视为闭源。
 - Mobile LM Server 是 LM Studio 出品的吗？
 - 不是。标题中虽有“LM Studio AI”，但 Play 页面的开发者账号是“Chaterminal”。LM Studio 发布的移动应用是[面向 iPhone 和 iPad 的 Locally](https://lmstudio.ai/blog/locally-lm-link)；我们没有找到 Android 版 LM Studio 应用。
@@ -361,6 +371,7 @@
 - [LM Studio：iPhone 和 iPad 上的 LM Link](https://lmstudio.ai/blog/locally-lm-link) — LM Studio 官方移动应用的发布公告。
 - [GitHub 上的 OlliteRT](https://github.com/NightMean/OlliteRT) — 许可证和支持的模型格式。
 - Mobile LM Server(Google Play 패키지 com.chaterminal.mobilellm, 개발자 계정 "chaterminal")는 게재 정보에 따르면 GGUF와 LiteRT-LM 모델을 휴대폰에서 실행하고 OpenAI 호환 및 Ollama 호환 엔드포인트로 제공하는 Android 앱입니다. 광고와 인앱 구매가 포함되어 있습니다. 이 리뷰는 2026년 12월 19일에 확인한 Google Play 게재 정보와 그곳에 링크된 개인정보 처리방침을 근거로 하며, 직접 사용한 내용은 없습니다.
+- **Mobile LM Server는 GGUF와 LiteRT-LM 모델을 오프라인으로 실행하고 휴대폰을 OpenAI 호환 및 Ollama 호환 API 서버로 바꿔 준다고 밝히는 비공개 소스 Android 앱입니다.** 설치는 무료이지만 광고와 인앱 구매가 포함되어 있으며, 개인정보 처리방침에는 광고 관련 데이터 수집이 나열되어 있습니다.
 - [Google Play](https://play.google.com/store/apps/details?id=com.chaterminal.mobilellm)에서 무료 설치, Android 8.0 이상.
 - 게재 정보에는 기기 내 이미지 생성, 문서 검색, 선택형 웹 검색과 클라우드 모델도 나와 있습니다.
 - 도달 범위: 미국 Google Play 페이지에는 다운로드 1K+, 54개 평점의 평균 3.5가 표시되어 있어 공개된 이력이 많지 않습니다.
@@ -388,6 +399,7 @@
 - **클라우드 라우팅.** 클라우드 엔드포인트로 무엇이 언제 전송되는지는 자세히 설명되어 있지 않습니다.
 - **하드웨어 요구 사항.** RAM이나 저장 공간 요구 사항은 없으며, 명시된 최소 조건은 Android 8.0입니다.
 - **라이선스와 소스 코드.** 소스 코드를 찾지 못했습니다. 처리방침 하단과 [GitHub 페이지](https://github.com/liz535868/mobile-LM-Server)는 오픈소스라고 하지만 그 페이지에는 README와 이미지만 있으므로 비공개 소스로 취급합니다.
+- Chaterminal은 Google Play의 개발자 계정 이름입니다. 앱 제목은 Mobile LM Server -LM Studio AI이며 패키지 이름은 com.chaterminal.mobilellm입니다.
 - 소스 코드를 찾지 못했습니다. 개인정보 처리방침 하단은 오픈소스 프로젝트라고 하고, 앱 이름의 [GitHub 페이지](https://github.com/liz535868/mobile-LM-Server)에는 README와 이미지가 있지만 코드와 라이선스 파일은 없습니다. 이 리뷰는 비공개 소스로 취급합니다.
 - Mobile LM Server는 LM Studio에서 만든 앱입니까?
 - 아닙니다. 제목에 "LM Studio AI"가 들어 있지만 Play 개발자 계정은 "Chaterminal"입니다. LM Studio는 [iPhone·iPad용 모바일 앱 Locally](https://lmstudio.ai/blog/locally-lm-link)를 발표했으며, Android용 LM Studio 앱은 찾지 못했습니다.

@@ -159,7 +159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy, Ads and Network Use',
         content: [
           '**According to the privacy policy, prompts, model output and conversations are never uploaded to any server, but the app does collect usage data for ads.** The policy (effective April 2026) lists app-launch, model-download and model-start events, crash logs and approximate, city-level location, used for ad serving, content optimization and service improvement. The current Play description adds that no chat content goes into anonymous analytics or crash reports and that network features are used only when enabled. The April 2026 policy page does not mention the optional cloud models or web search.',
-          'The Google Play Data safety section reads differently: it says "No data collected", yet lists approximate location as data that may be shared for analytics and advertising or marketing. It also says data is encrypted in transit and cannot be deleted. The listing carries "Contains ads" and "In-app purchases" labels, with a US price of $3.99 per item (checked 19 December 2026), and says Wikipedia and Wikidata search are Pro features that free users get through a trial or rewarded ads. One reviewer wrote in September 2026 that hosting the API required watching an ad, and the developer replied that ads could not be removed completely at that time. In a June 2026 reply to another reviewer, the developer referred to a paid remove-ads feature. These are the parties\' own statements and were not tested here.',
+          'The Google Play Data safety section reads differently: it says "No data collected", yet lists approximate location as data that may be shared for analytics and advertising or marketing. It also says data is encrypted in transit and cannot be deleted. The listing carries "Contains ads" and "In-app purchases" labels, with a US price of $3.99 per item (checked 19 December 2026), and says Wikipedia and Wikidata search are Pro features that free users get through a trial or rewarded ads. One reviewer wrote in September 2026 that hosting the API required watching an ad, and the developer replied that ads could not be removed completely at that time. In a June 2026 reply to another reviewer, the developer referred to a paid remove-ads feature. An October 2026 reviewer, by contrast, wrote that there were no intrusive ads. These are the parties\' own statements and were not tested here.',
         ],
         callouts: [
           {
@@ -229,7 +229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Is "Chaterminal" the app or the developer?',
-            a: 'Chaterminal is the developer account name on Google Play; the app is titled Mobile LM Server - Local AI and uses the package name com.chaterminal.mobilellm.',
+            a: 'Chaterminal is the developer account name on Google Play; the app is titled Mobile LM Server -LM Studio AI and uses the package name com.chaterminal.mobilellm.',
           },
           {
             q: 'Is Mobile LM Server open source?',
@@ -469,7 +469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz, Werbung und Netzwerknutzung',
         content: [
           '**Laut Datenschutzerklärung werden Prompts, Modellausgaben und Unterhaltungen nie auf einen Server hochgeladen, die App erhebt aber Nutzungsdaten für Werbung.** Die Erklärung (gültig ab April 2026) nennt App-Start-, Modell-Download- und Modellstart-Ereignisse, Absturzprotokolle und einen ungefähren Standort auf Stadtebene, verwendet für die Auslieferung von Werbung, die Optimierung von Inhalten und die Verbesserung des Dienstes. Die aktuelle Play-Beschreibung ergänzt, dass keine Chat-Inhalte in anonyme Analysen oder Absturzberichte gelangen und Netzwerkfunktionen nur nach Aktivierung genutzt werden. Die Erklärung vom April 2026 erwähnt die optionalen Cloud-Modelle und die Websuche nicht.',
-          'Der Abschnitt „Datensicherheit“ bei Google Play liest sich anders: Er sagt „Keine Daten erhoben“, führt aber den ungefähren Standort als Daten auf, die für Analyse sowie Werbung oder Marketing weitergegeben werden können. Außerdem heißt es, Daten würden verschlüsselt übertragen und könnten nicht gelöscht werden. Der Eintrag trägt die Kennzeichnungen „Enthält Werbung“ und „In-App-Käufe“, im deutschen Store mit 4,39 € je Artikel bei Abrechnung über Google Play (geprüft am 19. Dezember 2026), und nennt die Wikipedia- und Wikidata-Suche Pro-Funktionen, die kostenlose Nutzer per Testzugang oder Werbevideo erhalten. Ein Nutzer schrieb im September 2026, für das Hosten der API müsse man Werbung ansehen; der Entwickler antwortete, Werbung lasse sich derzeit nicht vollständig entfernen. In einer Antwort vom Juni 2026 an einen anderen Nutzer erwähnt der Entwickler eine bezahlte Funktion zum Entfernen der Werbung. Das sind Aussagen der Beteiligten, die hier nicht getestet wurden.',
+          'Der Abschnitt „Datensicherheit“ bei Google Play liest sich anders: Er sagt „Keine Daten erhoben“, führt aber den ungefähren Standort als Daten auf, die für Analyse sowie Werbung oder Marketing weitergegeben werden können. Außerdem heißt es, Daten würden verschlüsselt übertragen und könnten nicht gelöscht werden. Der Eintrag trägt die Kennzeichnungen „Enthält Werbung“ und „In-App-Käufe“, im deutschen Store mit 4,39 € je Artikel bei Abrechnung über Google Play (geprüft am 19. Dezember 2026), und nennt die Wikipedia- und Wikidata-Suche Pro-Funktionen, die kostenlose Nutzer per Testzugang oder Werbevideo erhalten. Ein Nutzer schrieb im September 2026, für das Hosten der API müsse man Werbung ansehen; der Entwickler antwortete, Werbung lasse sich derzeit nicht vollständig entfernen. In einer Antwort vom Juni 2026 an einen anderen Nutzer erwähnt der Entwickler eine bezahlte Funktion zum Entfernen der Werbung. Eine Rezension vom Oktober 2026 schrieb dagegen, es gebe keine aufdringliche Werbung. Das sind Aussagen der Beteiligten, die hier nicht getestet wurden.',
         ],
         callouts: [
           {
@@ -539,7 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ist „Chaterminal“ die App oder der Entwickler?',
-            a: 'Chaterminal ist der Name des Entwicklerkontos bei Google Play; die App heißt Mobile LM Server - Local AI und verwendet den Paketnamen com.chaterminal.mobilellm.',
+            a: 'Chaterminal ist der Name des Entwicklerkontos bei Google Play; die App heißt Mobile LM Server -LM Studio AI und verwendet den Paketnamen com.chaterminal.mobilellm.',
           },
           {
             q: 'Ist Mobile LM Server quelloffen?',
@@ -748,7 +748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad, anuncios y uso de la red',
         content: [
           '**Según la política de privacidad, los prompts, las respuestas del modelo y las conversaciones nunca se suben a ningún servidor, pero la app sí recopila datos de uso para los anuncios.** La política (vigente desde abril de 2026) enumera eventos de apertura de la app, de descarga de modelos y de inicio de modelos, registros de fallos y una ubicación aproximada a nivel de ciudad, usados para la publicidad, la optimización de contenido y la mejora del servicio. La descripción actual de Play añade que el contenido de los chats no entra en las analíticas anónimas ni en los informes de fallos, y que las funciones de red solo se usan si las activas. La política de abril de 2026 no menciona los modelos en la nube opcionales ni la búsqueda web.',
-          'La sección Seguridad de los datos de Google Play dice algo distinto: afirma «No se recogen datos», pero incluye la ubicación aproximada entre los datos que pueden compartirse para analíticas y para publicidad o marketing. También indica que los datos se cifran en tránsito y que no se pueden eliminar. La ficha lleva las etiquetas de anuncios y compras dentro de la app, a 4,39 € por artículo en la tienda española si se factura a través de Google Play (consultado el 19 de diciembre de 2026), y presenta la búsqueda en Wikipedia y Wikidata como funciones Pro, que los usuarios gratuitos obtienen con una prueba o anuncios recompensados. Un usuario escribió en septiembre de 2026 que alojar la API exigía ver un anuncio, y el desarrollador respondió que de momento no podía quitar los anuncios por completo. En una respuesta de junio de 2026 a otro usuario, menciona una función de pago para quitar anuncios. Son declaraciones de las partes que aquí no se probaron.',
+          'La sección Seguridad de los datos de Google Play dice algo distinto: afirma «No se recogen datos», pero incluye la ubicación aproximada entre los datos que pueden compartirse para analíticas y para publicidad o marketing. También indica que los datos se cifran en tránsito y que no se pueden eliminar. La ficha lleva las etiquetas de anuncios y compras dentro de la app, a 4,39 € por artículo en la tienda española si se factura a través de Google Play (consultado el 19 de diciembre de 2026), y presenta la búsqueda en Wikipedia y Wikidata como funciones Pro, que los usuarios gratuitos obtienen con una prueba o anuncios recompensados. Un usuario escribió en septiembre de 2026 que alojar la API exigía ver un anuncio, y el desarrollador respondió que de momento no podía quitar los anuncios por completo. En una respuesta de junio de 2026 a otro usuario, menciona una función de pago para quitar anuncios. En cambio, una reseña de octubre de 2026 decía que no había anuncios intrusivos. Son declaraciones de las partes que aquí no se probaron.',
         ],
         callouts: [
           {
@@ -818,7 +818,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿«Chaterminal» es la app o el desarrollador?',
-            a: 'Chaterminal es el nombre de la cuenta de desarrollador en Google Play; la app se titula Mobile LM Server - Local AI y usa el nombre de paquete com.chaterminal.mobilellm.',
+            a: 'Chaterminal es el nombre de la cuenta de desarrollador en Google Play; la app se titula Mobile LM Server -LM Studio AI y usa el nombre de paquete com.chaterminal.mobilellm.',
           },
           {
             q: '¿Mobile LM Server es de código abierto?',
@@ -1027,7 +1027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité, publicités et usage du réseau',
         content: [
           '**Selon la politique de confidentialité, les prompts, les réponses des modèles et les conversations ne sont jamais envoyés à un serveur, mais l\'application collecte bien des données d\'usage pour la publicité.** La politique (en vigueur depuis avril 2026) énumère les événements de lancement de l\'application, de téléchargement de modèle et de démarrage de modèle, les journaux de plantage et une localisation approximative au niveau de la ville, utilisés pour la diffusion de publicités, l\'optimisation du contenu et l\'amélioration du service. La description Play actuelle ajoute qu\'aucun contenu de chat ne figure dans les statistiques anonymes ou les rapports de plantage, et que les fonctions réseau ne servent que si vous les activez. La politique d\'avril 2026 ne mentionne ni les modèles cloud en option ni la recherche web.',
-          'La section Sécurité des données de Google Play dit autre chose : elle indique « Aucune donnée collectée », mais cite la localisation approximative parmi les données pouvant être partagées à des fins d\'analyse et de publicité ou marketing. Elle précise aussi que les données sont chiffrées en transit et ne peuvent pas être supprimées. La fiche porte les mentions « Contient des annonces » et « Achats intégrés », à 4,39 € par article dans la boutique française si la facturation passe par Play (vérifié le 19 décembre 2026), et présente la recherche Wikipedia et Wikidata comme des fonctions Pro, accessibles gratuitement par essai ou publicité récompensée. Un utilisateur a écrit en septembre 2026 que l\'hébergement de l\'API imposait de regarder une publicité ; le développeur a répondu qu\'il ne pouvait pas, pour l\'heure, supprimer entièrement les publicités. Dans une réponse de juin 2026 à un autre utilisateur, il évoque une fonction payante de suppression des publicités. Ces déclarations émanent des parties et n\'ont pas été testées ici.',
+          'La section Sécurité des données de Google Play dit autre chose : elle indique « Aucune donnée collectée », mais cite la localisation approximative parmi les données pouvant être partagées à des fins d\'analyse et de publicité ou marketing. Elle précise aussi que les données sont chiffrées en transit et ne peuvent pas être supprimées. La fiche porte les mentions « Contient des annonces » et « Achats intégrés », à 4,39 € par article dans la boutique française si la facturation passe par Play (vérifié le 19 décembre 2026), et présente la recherche Wikipedia et Wikidata comme des fonctions Pro, accessibles gratuitement par essai ou publicité récompensée. Un utilisateur a écrit en septembre 2026 que l\'hébergement de l\'API imposait de regarder une publicité ; le développeur a répondu qu\'il ne pouvait pas, pour l\'heure, supprimer entièrement les publicités. Dans une réponse de juin 2026 à un autre utilisateur, il évoque une fonction payante de suppression des publicités. À l\'inverse, un avis d\'octobre 2026 indiquait qu\'il n\'y avait pas de publicités intrusives. Ces déclarations émanent des parties et n\'ont pas été testées ici.',
         ],
         callouts: [
           {
@@ -1097,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '« Chaterminal » désigne-t-il l\'application ou le développeur ?',
-            a: 'Chaterminal est le nom du compte développeur sur Google Play ; l\'application s\'intitule Mobile LM Server - Local AI et utilise le nom de paquet com.chaterminal.mobilellm.',
+            a: 'Chaterminal est le nom du compte développeur sur Google Play ; l\'application s\'intitule Mobile LM Server -LM Studio AI et utilise le nom de paquet com.chaterminal.mobilellm.',
           },
           {
             q: 'Mobile LM Server est-elle open source ?',
@@ -1194,7 +1194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion', 'DeepSeek'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**Mobile LM Serverは、GGUFとLiteRT-LMのモデルをオフラインで動かし、スマートフォンをOpenAI互換・Ollama互換のAPIサーバーにするとされる、ソース非公開のAndroidアプリです。** インストールは無料ですが、広告とアプリ内課金が含まれ、プライバシーポリシーには「完全ローカル」という売り文句と並んで、広告関連のデータ収集が記載されています。',
+      '**Mobile LM Serverは、GGUFとLiteRT-LMのモデルをオフラインで動かし、スマートフォンをOpenAI互換・Ollama互換のAPIサーバーにするとされる、ソース非公開のAndroidアプリです。** インストールは無料ですが、広告とアプリ内課金が含まれ、プライバシーポリシーには広告関連のデータ収集が記載されています。',
     quickAnswerTop: {
       ja: {
         question: 'Mobile LM Serverはモデルをオフラインで動かせますか?無料ですか?',
@@ -1306,7 +1306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシー、広告、ネットワーク利用',
         content: [
           '**プライバシーポリシーによれば、プロンプト、モデルの出力、会話はどのサーバーにもアップロードされませんが、アプリは広告向けに利用データを収集します。** ポリシー(2026年4月発効)には、アプリの起動、モデルのダウンロード、モデルの開始のイベント、クラッシュログ、市区町村レベルのおおよその位置情報が挙げられ、広告配信、コンテンツの最適化、サービスの改善に使われるとあります。現在のPlayの説明文には、匿名の分析やクラッシュレポートにチャット内容は含まれず、ネットワーク機能は有効にしたときだけ使われる、とも書かれています。2026年4月のポリシーは、任意のクラウドモデルやWeb検索に触れていません。',
-          'Google Playのデータセーフティの内容は異なります。「データは収集されません」と表示しながら、分析と広告またはマーケティングの目的で共有される可能性のあるデータとして、おおよその位置情報を挙げています。データは転送中に暗号化され、削除できないとも書かれています。掲載情報には広告とアプリ内課金の表示があり、日本のストアでは1アイテム￥700です(2026年12月19日確認)。WikipediaとWikidataの検索はPro機能で、無料ユーザーは試用か広告視聴で使えるとされています。あるレビュー投稿者は2026年9月に、APIをホストするには広告を見る必要があったと書き、開発者は当面広告を完全には削除できないと返信しました。2026年6月の別の投稿者への返信では、有料の広告削除機能に触れています。いずれも当事者の記述で、本レビューでは検証していません。',
+          'Google Playのデータセーフティの内容は異なります。「データは収集されません」と表示しながら、分析と広告またはマーケティングの目的で共有される可能性のあるデータとして、おおよその位置情報を挙げています。データは転送中に暗号化され、削除できないとも書かれています。掲載情報には広告とアプリ内課金の表示があり、日本のストアでは1アイテム￥700です(2026年12月19日確認)。WikipediaとWikidataの検索はPro機能で、無料ユーザーは試用か広告視聴で使えるとされています。あるレビュー投稿者は2026年9月に、APIをホストするには広告を見る必要があったと書き、開発者は当面広告を完全には削除できないと返信しました。2026年6月の別の投稿者への返信では、有料の広告削除機能に触れています。一方、2026年10月のレビューには、煩わしい広告はなかったと書かれています。いずれも当事者の記述で、本レビューでは検証していません。',
         ],
         callouts: [
           {
@@ -1376,7 +1376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '「Chaterminal」はアプリ名ですか、開発者名ですか?',
-            a: 'ChaterminalはGoogle Playの開発者アカウント名です。アプリのタイトルはMobile LM Server - Local AIで、パッケージ名はcom.chaterminal.mobilellmです。',
+            a: 'ChaterminalはGoogle Playの開発者アカウント名です。アプリのタイトルはMobile LM Server -LM Studio AIで、パッケージ名はcom.chaterminal.mobilellmです。',
           },
           {
             q: 'Mobile LM Serverはオープンソースですか?',
@@ -1585,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade, anúncios e uso da rede',
         content: [
           '**Segundo a política de privacidade, prompts, respostas dos modelos e conversas nunca são enviados a nenhum servidor, mas o app coleta dados de uso para anúncios.** A política (com vigência de abril de 2026) lista eventos de abertura do app, de download de modelo e de início de modelo, logs de falhas e localização aproximada, em nível de cidade, usados para exibir anúncios, otimizar conteúdo e melhorar o serviço. A descrição atual no Play acrescenta que o conteúdo dos chats não entra em análises anônimas nem em relatórios de falha e que os recursos de rede só são usados quando ativados. A política de abril de 2026 não menciona os modelos na nuvem opcionais nem a busca na web.',
-          'A seção Segurança dos dados do Google Play diz outra coisa: informa "Nenhum dado coletado", mas lista a localização aproximada entre os dados que podem ser compartilhados para análise e para publicidade ou marketing. Também afirma que os dados são criptografados em trânsito e não podem ser excluídos. A ficha traz os rótulos de anúncios e compras no app, a R$ 23,99 por item na loja brasileira (consultado em 19 de dezembro de 2026), e apresenta a busca na Wikipedia e no Wikidata como recursos Pro, que usuários gratuitos obtêm por teste ou anúncio premiado. Um usuário escreveu em setembro de 2026 que hospedar a API exigia assistir a um anúncio, e o desenvolvedor respondeu que por enquanto não podia remover totalmente os anúncios. Em uma resposta de junho de 2026 a outro usuário, ele menciona um recurso pago para remover anúncios. São afirmações das próprias partes, não testadas aqui.',
+          'A seção Segurança dos dados do Google Play diz outra coisa: informa "Nenhum dado coletado", mas lista a localização aproximada entre os dados que podem ser compartilhados para análise e para publicidade ou marketing. Também afirma que os dados são criptografados em trânsito e não podem ser excluídos. A ficha traz os rótulos de anúncios e compras no app, a R$ 23,99 por item na loja brasileira (consultado em 19 de dezembro de 2026), e apresenta a busca na Wikipedia e no Wikidata como recursos Pro, que usuários gratuitos obtêm por teste ou anúncio premiado. Um usuário escreveu em setembro de 2026 que hospedar a API exigia assistir a um anúncio, e o desenvolvedor respondeu que por enquanto não podia remover totalmente os anúncios. Em uma resposta de junho de 2026 a outro usuário, ele menciona um recurso pago para remover anúncios. Já uma avaliação de outubro de 2026 dizia que não havia anúncios intrusivos. São afirmações das próprias partes, não testadas aqui.',
         ],
         callouts: [
           {
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '"Chaterminal" é o app ou o desenvolvedor?',
-            a: 'Chaterminal é o nome da conta do desenvolvedor no Google Play; o app se chama Mobile LM Server - Local AI e usa o nome de pacote com.chaterminal.mobilellm.',
+            a: 'Chaterminal é o nome da conta do desenvolvedor no Google Play; o app se chama Mobile LM Server -LM Studio AI e usa o nome de pacote com.chaterminal.mobilellm.',
           },
           {
             q: 'O Mobile LM Server é de código aberto?',
@@ -1864,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية والإعلانات واستخدام الشبكة',
         content: [
           '**بحسب سياسة الخصوصية، لا تُرفع المطالبات ومخرجات النموذج والمحادثات إلى أي خادم، لكن التطبيق يجمع بيانات استخدام للإعلانات.** وتسرد السياسة (السارية من أبريل 2026) أحداث تشغيل التطبيق وتنزيل النموذج وبدء تشغيله، وسجلات الأعطال، وموقعاً تقريبياً على مستوى المدينة، تُستخدم لعرض الإعلانات وتحسين المحتوى وتحسين الخدمة. ويضيف وصف Play الحالي أن محتوى المحادثات لا يدخل في التحليلات المجهولة أو تقارير الأعطال، وأن ميزات الشبكة لا تُستخدم إلا عند تفعيلها. ولا تذكر سياسة أبريل 2026 النماذج السحابية الاختيارية ولا البحث في الويب.',
-          'ويختلف قسم أمان البيانات في Google Play: فهو يقول إنه لا تُجمع بيانات، لكنه يدرج الموقع التقريبي ضمن ما قد يُشارَك لأغراض التحليلات والإعلان أو التسويق. ويذكر أيضاً أن البيانات مشفّرة أثناء النقل وأنه لا يمكن حذفها. وتحمل الصفحة تصنيفي الإعلانات والمشتريات داخل التطبيق، بسعر 3.99 دولاراً للعنصر في المتجر الأمريكي و16.99 ريالاً في المتجر السعودي (جرى التحقق في 19 ديسمبر 2026)، وتصف البحث في Wikipedia وWikidata بأنه من ميزات Pro التي يحصل عليها المستخدم المجاني بتجربة أو بمشاهدة إعلان مكافأة. وكتب أحد المراجعين في سبتمبر 2026 أن استضافة API تطلبت مشاهدة إعلان، ورد المطوّر بأنه لا يستطيع حالياً إزالة الإعلانات كلياً. وفي رد من يونيو 2026 على مراجع آخر، أشار المطوّر إلى ميزة مدفوعة لإزالة الإعلانات. هذه أقوال أصحابها ولم تُختبر هنا.',
+          'ويختلف قسم أمان البيانات في Google Play: فهو يقول إنه لا تُجمع بيانات، لكنه يدرج الموقع التقريبي ضمن ما قد يُشارَك لأغراض التحليلات والإعلان أو التسويق. ويذكر أيضاً أن البيانات مشفّرة أثناء النقل وأنه لا يمكن حذفها. وتحمل الصفحة تصنيفي الإعلانات والمشتريات داخل التطبيق، بسعر 3.99 دولاراً للعنصر في المتجر الأمريكي و16.99 ريالاً في المتجر السعودي (جرى التحقق في 19 ديسمبر 2026)، وتصف البحث في Wikipedia وWikidata بأنه من ميزات Pro التي يحصل عليها المستخدم المجاني بتجربة أو بمشاهدة إعلان مكافأة. وكتب أحد المراجعين في سبتمبر 2026 أن استضافة API تطلبت مشاهدة إعلان، ورد المطوّر بأنه لا يستطيع حالياً إزالة الإعلانات كلياً. وفي رد من يونيو 2026 على مراجع آخر، أشار المطوّر إلى ميزة مدفوعة لإزالة الإعلانات. وفي المقابل، كتب مراجع في أكتوبر 2026 أنه لا توجد إعلانات مزعجة. هذه أقوال أصحابها ولم تُختبر هنا.',
         ],
         callouts: [
           {
@@ -1934,7 +1934,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل «Chaterminal» هو التطبيق أم المطوّر؟',
-            a: 'Chaterminal هو اسم حساب المطوّر على Google Play؛ أما التطبيق فعنوانه Mobile LM Server - Local AI ويستخدم اسم الحزمة com.chaterminal.mobilellm.',
+            a: 'Chaterminal هو اسم حساب المطوّر على Google Play؛ أما التطبيق فعنوانه Mobile LM Server -LM Studio AI ويستخدم اسم الحزمة com.chaterminal.mobilellm.',
           },
           {
             q: 'هل Mobile LM Server مفتوح المصدر؟',
@@ -2031,7 +2031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion', 'DeepSeek'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**Mobile LM Server 是一款闭源的 Android 应用，称其可离线运行 GGUF 和 LiteRT-LM 模型，并把手机变成兼容 OpenAI 和兼容 Ollama 的 API 服务器。** 安装免费，但含有广告和应用内购买，其隐私政策在“完全本地”的宣传之外，还列出了与广告相关的数据收集。',
+      '**Mobile LM Server 是一款闭源的 Android 应用，称其可离线运行 GGUF 和 LiteRT-LM 模型，并把手机变成兼容 OpenAI 和兼容 Ollama 的 API 服务器。** 安装免费，但含有广告和应用内购买，其隐私政策列出了与广告相关的数据收集。',
     quickAnswerTop: {
       zh: {
         question: 'Mobile LM Server 能离线运行模型吗？它是免费的吗？',
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私、广告与网络使用',
         content: [
           '**根据隐私政策，提示词、模型输出和对话绝不会上传到任何服务器，但该应用确实会为广告收集使用数据。** 政策（2026 年 4 月生效）列出了应用启动、模型下载和模型启动事件、崩溃日志以及城市级的大致位置，用于广告投放、内容优化和服务改进。当前的 Play 描述还称，匿名分析和崩溃报告中不含聊天内容，网络功能只在你启用时使用。2026 年 4 月的政策页面没有提及可选的云端模型和网页搜索。',
-          'Google Play 的数据安全部分说法不同：它写明“未收集数据”，却又把大致位置列为可能出于分析以及广告或营销目的而共享的数据；同时注明数据在传输中加密、无法删除。页面带有“含广告”和“应用内购买”标签，美国商店价格为每件 US$3.99（核实于 2026 年 12 月 19 日），并称 Wikipedia 和 Wikidata 搜索是 Pro 功能，免费用户可通过试用或观看激励广告使用。一位用户在 2026 年 9 月写道，托管 API 需要先看广告，开发者回复称目前无法完全移除广告。开发者在 2026 年 6 月回复另一位用户时提到付费去广告功能。这些都是当事方的说法，本文未做测试。',
+          'Google Play 的数据安全部分说法不同：它写明“未收集数据”，却又把大致位置列为可能出于分析以及广告或营销目的而共享的数据；同时注明数据在传输中加密、无法删除。页面带有“含广告”和“应用内购买”标签，美国商店价格为每件 US$3.99（核实于 2026 年 12 月 19 日），并称 Wikipedia 和 Wikidata 搜索是 Pro 功能，免费用户可通过试用或观看激励广告使用。一位用户在 2026 年 9 月写道，托管 API 需要先看广告，开发者回复称目前无法完全移除广告。开发者在 2026 年 6 月回复另一位用户时提到付费去广告功能。相反，2026 年 10 月的一条评论称没有烦人的广告。这些都是当事方的说法，本文未做测试。',
         ],
         callouts: [
           {
@@ -2213,7 +2213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '“Chaterminal”是应用还是开发者？',
-            a: 'Chaterminal 是 Google Play 上的开发者账号名；该应用名为 Mobile LM Server - Local AI，包名为 com.chaterminal.mobilellm。',
+            a: 'Chaterminal 是 Google Play 上的开发者账号名；该应用名为 Mobile LM Server -LM Studio AI，包名为 com.chaterminal.mobilellm。',
           },
           {
             q: 'Mobile LM Server 是开源的吗？',
@@ -2310,7 +2310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Stable Diffusion', 'DeepSeek'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**Mobile LM Server는 GGUF와 LiteRT-LM 모델을 오프라인으로 실행하고 휴대폰을 OpenAI 호환 및 Ollama 호환 API 서버로 바꿔 준다고 밝히는 비공개 소스 Android 앱입니다.** 설치는 무료이지만 광고와 인앱 구매가 포함되어 있으며, 개인정보 처리방침에는 "완전한 로컬" 홍보와 함께 광고 관련 데이터 수집이 나열되어 있습니다.',
+      '**Mobile LM Server는 GGUF와 LiteRT-LM 모델을 오프라인으로 실행하고 휴대폰을 OpenAI 호환 및 Ollama 호환 API 서버로 바꿔 준다고 밝히는 비공개 소스 Android 앱입니다.** 설치는 무료이지만 광고와 인앱 구매가 포함되어 있으며, 개인정보 처리방침에는 광고 관련 데이터 수집이 나열되어 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Mobile LM Server는 모델을 오프라인으로 실행하며 무료입니까?',
@@ -2422,7 +2422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보, 광고, 네트워크 사용',
         content: [
           '**개인정보 처리방침에 따르면 프롬프트, 모델 출력, 대화는 어떤 서버에도 업로드되지 않지만, 앱은 광고를 위한 사용 데이터를 수집합니다.** 처리방침(시행일 2026년 4월)은 앱 실행, 모델 다운로드, 모델 시작 이벤트, 충돌 로그, 도시 단위의 대략적인 위치를 나열하며, 이는 광고 게재, 콘텐츠 최적화, 서비스 개선에 사용됩니다. 현재 Play 설명문은 익명 분석이나 충돌 보고에 채팅 내용이 들어가지 않으며 네트워크 기능은 켰을 때만 사용한다고도 밝힙니다. 2026년 4월 처리방침 페이지에는 선택형 클라우드 모델과 웹 검색에 대한 언급이 없습니다.',
-          'Google Play 데이터 보안 항목은 다르게 표시됩니다. "수집된 데이터 없음"이라고 하면서도 분석과 광고 또는 마케팅 목적으로 공유될 수 있는 데이터로 대략적인 위치를 나열합니다. 데이터는 전송 중 암호화되며 삭제할 수 없다고도 명시합니다. 게재 정보에는 광고 포함과 인앱 구매 표시가 있고, 한국 스토어 가격은 항목당 ₩5,900입니다(2026년 12월 19일 확인). Wikipedia·Wikidata 검색은 Pro 기능이며 무료 사용자는 체험이나 보상형 광고로 이용한다고 나와 있습니다. 한 리뷰어는 2026년 9월에 API를 호스팅하려면 광고를 봐야 했다고 적었고, 개발자는 당장은 광고를 완전히 없앨 수 없다고 답했습니다. 2026년 6월 다른 리뷰어에게 보낸 답글에서는 유료 광고 제거 기능을 언급합니다. 모두 당사자의 진술이며 여기서는 테스트하지 않았습니다.',
+          'Google Play 데이터 보안 항목은 다르게 표시됩니다. "수집된 데이터 없음"이라고 하면서도 분석과 광고 또는 마케팅 목적으로 공유될 수 있는 데이터로 대략적인 위치를 나열합니다. 데이터는 전송 중 암호화되며 삭제할 수 없다고도 명시합니다. 게재 정보에는 광고 포함과 인앱 구매 표시가 있고, 한국 스토어 가격은 항목당 ₩5,900입니다(2026년 12월 19일 확인). Wikipedia·Wikidata 검색은 Pro 기능이며 무료 사용자는 체험이나 보상형 광고로 이용한다고 나와 있습니다. 한 리뷰어는 2026년 9월에 API를 호스팅하려면 광고를 봐야 했다고 적었고, 개발자는 당장은 광고를 완전히 없앨 수 없다고 답했습니다. 2026년 6월 다른 리뷰어에게 보낸 답글에서는 유료 광고 제거 기능을 언급합니다. 반면 2026년 10월의 한 리뷰는 거슬리는 광고가 없었다고 적었습니다. 모두 당사자의 진술이며 여기서는 테스트하지 않았습니다.',
         ],
         callouts: [
           {
@@ -2492,7 +2492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '"Chaterminal"은 앱 이름입니까, 개발자 이름입니까?',
-            a: 'Chaterminal은 Google Play의 개발자 계정 이름입니다. 앱 제목은 Mobile LM Server - Local AI이며 패키지 이름은 com.chaterminal.mobilellm입니다.',
+            a: 'Chaterminal은 Google Play의 개발자 계정 이름입니다. 앱 제목은 Mobile LM Server -LM Studio AI이며 패키지 이름은 com.chaterminal.mobilellm입니다.',
           },
           {
             q: 'Mobile LM Server는 오픈소스입니까?',
