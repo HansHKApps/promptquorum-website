@@ -1,0 +1,248 @@
+
+## 2026-12-19 (vs origin/main)
+- Halo AI Review: Open-Source Desktop AI Workstation
+- Halo is a free, open-source desktop app for working with AI: chat, coding agents, an AI-driven browser, Word, Excel, PowerPoint and PDF files, and a knowledge base. Version 3.0 adds "Digital Humans", persistent AI agents that can work in teams across computers. This review uses the official website,
+- Halo AI review: free open-source desktop app with chat, coding agents, an AI browser and Digital Humans. Install, models, privacy and limits.
+- **Halo is a free desktop AI workstation for macOS, Windows and Linux with chat, coding agents, an AI browser and Office tools, but no model of its own.** Files are stored on your computer, but what the AI reads from them is sent to the connected model.
+- Price: free app (MIT text plus an added clause); model use is billed by the provider or account you connect.
+- Think of a desktop workbench where the AI can use a real browser and terminal as you look on; the app is yours and open, but the models behind it are the ones you connect.
+- Maintenance: version 3.2.1 was released on 13 December 2026 and the default branch had a commit on 16 December 2026, so no stale-project warning applies.
+- New in 3.2, per the maker\'s release notes: the project\'s own Halo SDK is now the default engine, models can be grouped so another one takes over on rate limits, and images can be generated through a ChatGPT subscription.
+- [.exe installer](https://github.com/openkursar/hello-halo/releases/latest) — not code-signed yet per the maker\'s install guide (3.0.4 docs), SmartScreen may warn
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) — MIT text plus a clause
+- Halo SDK (default), Claude Code, Codex, DeepSeek dsh
+- In the SDK guide; untested
+- Attributes come from the website, the docs and the README. A missing statement means unknown, not unsupported. The LICENSE file is the MIT text plus an added clause reserving the copyright holder\'s right of final interpretation, so it is not plain MIT; read it before commercial use.
+- A real browser and terminal as you look on, driven by the AI and yours to take over; web control is on by default in new conversations.
+- Digital Humans: persistent AI agents that can work in teams, scheduled or event-driven, installable from a store, created from one sentence, or grouped into teams that can include colleagues\' Digital Humans on other computers without a central server.
+- Since 3.2: model groups with an in-order or spread-across-accounts strategy, separate models for subagents, and one library for Skills, MCP servers and command-line tools.
+- The model setup page names OpenAI, Claude, DeepSeek and OpenRouter as examples and mentions free quota from Kiro and Tencent CodeBuddy that depends on what those services currently provide. It does not mention Ollama or LM Studio. The README says the Halo SDK is tuned for open-weight models and that
+- **Halo has no cloud service that stores your data and keeps conversations, files, memory and keys on your computer, but the maker\'s security page lists things that leave it and settings that deserve care.** The page describes the public 3.0.4 build; PromptQuorum did not compare it with 3.2.1.
+- Sent to model providers: the conversation context, including messages, files, attachment contents and tool results.
+- Version 3.2.1: in the source code, the Trust Mode switch under Settings is still fixed to on. We did not run the app, and the other points above were not re-checked against 3.2.1. The 3.2 release notes mention finer tool-permission controls, which we did not examine; they do not say approval prompts
+- Free, MIT text plus a clause
+- Not a fit: people who need a tested offline setup; the setup page documents no local server, and only the SDK guide names Ollama and vLLM, which we did not try.
+- Unverified: whether 3.2.1 changes the privacy and permission behavior that the security page describes for 3.0.4.
+- Yes. The app is free; you pay your own model provider or use an account such as ChatGPT or Claude. The setup docs also mention free quota from Kiro and Tencent that depends on those services. The LICENSE file is the MIT text plus an added clause reserving the copyright holder\'s right of final inter
+- The model setup page does not mention Ollama or LM Studio. The Halo SDK developer guide in the repository lists Ollama and vLLM among OpenAI-compatible providers, and the README says any compatible API works, but PromptQuorum did not test a local server.
+- How is Halo different from Claude Code Desktop?
+- Claude Code Desktop is Anthropic\'s own app; its quickstart asks for a paid Claude subscription, with other routes described separately. Halo is a free third-party app that can run Claude Code as one of several engines and accepts other Anthropic- or OpenAI-compatible APIs. We did not compare the tw
+- Halo is worth a look if you want one desktop app that covers chat, coding agents, a driven browser and Office files, you are comfortable connecting cloud models, and you accept an AI that acts without approval prompts. It is free, actively updated, and licensed under the MIT text plus an added claus
+- [GitHub repository and README](https://github.com/openkursar/hello-halo) — features, engines, install table and license file.
+- [Releases](https://github.com/openkursar/hello-halo/releases) — version 3.2.1, 13 December 2026, release notes and installer files.
+- [Halo SDK developer guide](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — provider support, including Ollama and vLLM.
+- [Claude Code Desktop quickstart](https://code.claude.com/docs/en/desktop-quickstart) — Anthropic\'s own desktop app and its subscription requirement.
+- Halo-Rezension: kostenlose Desktop-KI-Arbeitsstation mit Chat, Coding-Agenten, KI-Browser und Digital Humans. Modelle, Datenschutz, Grenzen.
+- **Halo ist eine kostenlose Desktop-KI-Arbeitsstation für macOS, Windows und Linux mit Chat, Coding-Agenten, KI-Browser und Office-Werkzeugen, ohne eigenes Modell.** Dateien werden auf Ihrem Computer gespeichert; was die KI daraus liest, geht an das angebundene Modell.
+- Preis: kostenlose App (MIT-Text plus Zusatzklausel); die Modellnutzung rechnet der angebundene Anbieter oder das Konto ab.
+- Pflege: Version 3.2.1 erschien am 13. Dezember 2026, und der Standard-Branch erhielt am 16. Dezember 2026 einen Commit; eine Warnung vor einem veralteten Projekt entfällt.
+- Neu in 3.2 laut den Versionshinweisen des Herstellers: Das eigene Halo SDK ist jetzt die Standard-Engine, Modelle lassen sich gruppieren, sodass bei Ratenbegrenzungen ein anderes übernimmt, und Bilder können über ein ChatGPT-Abo erzeugt werden.
+- [.exe-Installer](https://github.com/openkursar/hello-halo/releases/latest) — laut Installationsanleitung des Herstellers (Doku zu 3.0.4) noch nicht signiert, SmartScreen kann warnen
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) — MIT-Text plus Zusatzklausel
+- MIT-Text plus Zusatzklausel
+- Halo SDK (Standard), Claude Code, Codex, DeepSeek dsh
+- Im SDK-Leitfaden; ungetestet
+- Die Angaben stammen aus Website, Doku und README. Eine fehlende Aussage bedeutet „unbekannt“, nicht „nicht unterstützt“. Die LICENSE-Datei enthält den MIT-Text und eine Zusatzklausel, die dem Rechteinhaber die letztgültige Auslegung vorbehält; es ist also keine reine MIT-Lizenz. Lesen Sie sie vor ei
+- Seit 3.2: Modellgruppen mit fester Reihenfolge oder Verteilung auf mehrere Konten, eigene Modelle für Unteragenten und eine gemeinsame Bibliothek für Skills, MCP-Server und Kommandozeilenwerkzeuge.
+- Die Seite zur Modelleinrichtung nennt OpenAI, Claude, DeepSeek und OpenRouter als Beispiele und erwähnt Gratiskontingente von Kiro und Tencent CodeBuddy, die davon abhängen, was diese Dienste aktuell bieten. Ollama und LM Studio werden nicht erwähnt. Die README sagt, das Halo SDK sei auf Open-Weight
+- **Halo hat keinen Cloud-Dienst, der Ihre Daten speichert, und hält Gespräche, Dateien, Gedächtnis und Schlüssel auf Ihrem Computer, doch die Sicherheitsseite des Herstellers nennt Daten, die ihn verlassen, und Einstellungen, die Vorsicht verdienen.** Die Seite beschreibt den öffentlichen Build 3.0.4
+- An Modellanbieter gesendet: der Gesprächskontext, einschließlich Nachrichten, Dateien, Anhangsinhalten und Werkzeugergebnissen.
+- Version 3.2.1: Im Quellcode ist der Schalter für den Vertrauensmodus in den Einstellungen weiterhin fest aktiviert. Wir haben die App nicht ausgeführt; die übrigen Punkte oben wurden nicht gegen 3.2.1 geprüft. Die Versionshinweise zu 3.2 nennen feinere Werkzeugberechtigungen, die wir nicht untersuch
+- Kostenlos, MIT-Text plus Zusatzklausel
+- Nicht geeignet: wer eine getestete Offline-Einrichtung braucht; die Einrichtungsseite dokumentiert keinen lokalen Server, nur der SDK-Leitfaden nennt Ollama und vLLM, die wir nicht ausprobiert haben.
+- Ungeprüft: ob 3.2.1 das Datenschutz- und Berechtigungsverhalten ändert, das die Sicherheitsseite für 3.0.4 beschreibt.
+- Ja. Die App ist kostenlos; Sie bezahlen Ihren eigenen Modellanbieter oder nutzen ein Konto wie ChatGPT oder Claude. Die Einrichtungsdoku erwähnt zudem Gratiskontingente von Kiro und Tencent, die von diesen Diensten abhängen. Die LICENSE-Datei enthält den MIT-Text und eine Zusatzklausel, die dem Rech
+- Die Seite zur Modelleinrichtung erwähnt weder Ollama noch LM Studio. Der Entwicklerleitfaden zum Halo SDK im Repository führt Ollama und vLLM als OpenAI-kompatible Anbieter auf, und laut README funktioniert jede kompatible API; PromptQuorum hat keinen lokalen Server getestet.
+- Worin unterscheidet sich Halo von Claude Code Desktop?
+- Claude Code Desktop ist die eigene App von Anthropic; die Schnellstart-Anleitung setzt ein kostenpflichtiges Claude-Abo voraus, andere Wege sind separat beschrieben. Halo ist eine kostenlose App eines anderen Projekts, die Claude Code als eine von mehreren Engines nutzen kann und auch andere Anthrop
+- Halo ist einen Blick wert, wenn Sie eine Desktop-App für Chat, Coding-Agenten, einen gesteuerten Browser und Office-Dateien suchen, Cloud-Modelle anbinden möchten und eine KI ohne Freigabe-Rückfragen akzeptieren. Die App ist kostenlos, wird aktiv aktualisiert und steht unter dem MIT-Text plus Zusatz
+- [GitHub-Repository und README](https://github.com/openkursar/hello-halo) — Funktionen, Engines, Installationstabelle und Lizenzdatei.
+- [Releases](https://github.com/openkursar/hello-halo/releases) — Version 3.2.1, 13. Dezember 2026, Versionshinweise und Installationsdateien.
+- [Entwicklerleitfaden zum Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — unterstützte Anbieter, darunter Ollama und vLLM.
+- [Schnellstart zu Claude Code Desktop](https://code.claude.com/docs/de/desktop-quickstart) — die Desktop-App von Anthropic und ihre Abo-Voraussetzung.
+- Reseña de Halo: estación de IA de escritorio gratuita con chat, agentes de programación, navegador de IA y Digital Humans. Modelos, privacidad, límites.
+- **Halo es una estación de IA de escritorio gratuita para macOS, Windows y Linux con chat, agentes de código, navegador con IA y Office, sin modelo propio.** Los archivos se guardan en tu equipo, pero lo que la IA lee de ellos se envía al modelo conectado.
+- Precio: app gratuita (texto MIT más una cláusula añadida); el uso de modelos lo factura el proveedor o la cuenta que conectes.
+- Mantenimiento: la versión 3.2.1 salió el 13 de diciembre de 2026 y la rama principal recibió un commit el 16 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Novedades de la 3.2 según las notas de versión del fabricante: el Halo SDK del proyecto es ahora el motor por defecto, los modelos se pueden agrupar para que otro tome el relevo ante límites de uso y se pueden generar imágenes con una suscripción de ChatGPT.
+- [instalador .exe](https://github.com/openkursar/hello-halo/releases/latest) — según la guía de instalación del fabricante (documentación 3.0.4), aún sin firma de código; SmartScreen puede avisar
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) — Texto MIT más una cláusula
+- Texto MIT más una cláusula
+- Halo SDK (por defecto), Claude Code, Codex, DeepSeek dsh
+- En la guía del SDK; sin probar
+- Los atributos proceden del sitio web, la documentación y el README. Una afirmación ausente significa desconocido, no no compatible. El archivo LICENSE contiene el texto MIT más una cláusula añadida que reserva al titular de los derechos la interpretación final, así que no es MIT sin más; léelo antes
+- Desde la 3.2: grupos de modelos que se usan en orden o repartidos entre cuentas, modelos distintos para los subagentes y una sola biblioteca para Skills, servidores MCP y herramientas de línea de comandos.
+- La página de configuración de modelos cita OpenAI, Claude, DeepSeek y OpenRouter como ejemplos y menciona cuotas gratuitas de Kiro y Tencent CodeBuddy que dependen de lo que esos servicios ofrezcan en cada momento. No menciona Ollama ni LM Studio. El README dice que el Halo SDK está ajustado para mo
+- **Halo no tiene un servicio en la nube que almacene tus datos y guarda conversaciones, archivos, memoria y claves en tu equipo, pero la página de seguridad del fabricante enumera datos que salen de él y ajustes que merecen cuidado.** La página describe la versión pública 3.0.4; PromptQuorum no la co
+- Enviado a los proveedores de modelos: el contexto de la conversación, incluidos mensajes, archivos, contenido de adjuntos y resultados de herramientas.
+- Versión 3.2.1: en el código fuente, el interruptor del modo de confianza de los ajustes sigue fijado en activado. No ejecutamos la app, y los demás puntos anteriores no se volvieron a comprobar en la 3.2.1. Las notas de la 3.2 mencionan controles de permisos de herramientas más detallados, que no ex
+- Gratis, texto MIT más una cláusula
+- No encaja: quien necesite una configuración sin conexión probada; la página de configuración no documenta ningún servidor local y solo la guía del SDK nombra Ollama y vLLM, que no probamos.
+- Sin verificar: si la 3.2.1 cambia el comportamiento de privacidad y permisos que la página de seguridad describe para la 3.0.4.
+- Sí. La app es gratuita; pagas a tu propio proveedor de modelos o usas una cuenta como ChatGPT o Claude. La documentación de configuración también menciona cuotas gratuitas de Kiro y Tencent que dependen de esos servicios. El archivo LICENSE contiene el texto MIT más una cláusula añadida que reserva 
+- La página de configuración de modelos no menciona Ollama ni LM Studio. La guía para desarrolladores del Halo SDK del repositorio incluye Ollama y vLLM entre los proveedores compatibles con OpenAI, y el README dice que sirve cualquier API compatible, pero PromptQuorum no probó ningún servidor local.
+- ¿En qué se diferencia Halo de Claude Code Desktop?
+- Claude Code Desktop es la app propia de Anthropic; su guía de inicio pide una suscripción de pago a Claude, con otras vías descritas aparte. Halo es una app gratuita de terceros que puede usar Claude Code como uno de varios motores y admite otras API compatibles con Anthropic u OpenAI. No comparamos
+- Halo merece una mirada si quieres una sola app de escritorio que cubra chat, agentes de programación, un navegador controlado y archivos Office, te parece bien conectar modelos en la nube y aceptas una IA que actúa sin pedir aprobación. Es gratuita, se actualiza activamente y su licencia es el texto
+- [Repositorio de GitHub y README](https://github.com/openkursar/hello-halo) — funciones, motores, tabla de instalación y archivo de licencia.
+- [Versiones](https://github.com/openkursar/hello-halo/releases) — versión 3.2.1, 13 de diciembre de 2026, notas de versión y archivos de instalación.
+- [Guía para desarrolladores del Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — proveedores admitidos, entre ellos Ollama y vLLM.
+- [Inicio rápido de Claude Code Desktop](https://code.claude.com/docs/es/desktop-quickstart) — la app de escritorio de Anthropic y la suscripción que requiere.
+- Test de Halo : station de travail IA de bureau gratuite, avec chat, agents de code, navigateur IA et Digital Humans. Modèles, confidentialité.
+- **Halo est une station IA de bureau gratuite pour macOS, Windows et Linux avec chat, agents de code, navigateur IA et outils Office, sans modèle fourni.** Les fichiers sont stockés sur votre ordinateur, mais ce que l\'IA y lit est envoyé au modèle connecté.
+- Prix : application gratuite (texte MIT plus une clause ajoutée) ; l\'usage des modèles est facturé par le fournisseur ou le compte que vous connectez.
+- Maintenance : la version 3.2.1 est sortie le 13 décembre 2026 et la branche par défaut a reçu un commit le 16 décembre 2026 ; aucun avertissement de projet abandonné ne s\'applique.
+- Nouveautés de la 3.2 d\'après les notes de version de l\'éditeur : le Halo SDK du projet devient le moteur par défaut, les modèles peuvent être groupés pour qu\'un autre prenne le relais en cas de limite de débit, et des images peuvent être générées via un abonnement ChatGPT.
+- [installeur .exe](https://github.com/openkursar/hello-halo/releases/latest) — pas encore signé selon le guide d\'installation de l\'éditeur (documentation 3.0.4), SmartScreen peut alerter
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) — Texte MIT plus une clause
+- Texte MIT plus une clause
+- Halo SDK (par défaut), Claude Code, Codex, DeepSeek dsh
+- Dans le guide SDK ; non testés
+- Les attributs proviennent du site, de la doc et du README. Une affirmation absente signifie inconnu, pas non pris en charge. Le fichier LICENSE reprend le texte MIT avec une clause ajoutée qui réserve au titulaire des droits l\'interprétation finale ; ce n\'est donc pas une licence MIT pure. Lisez-l
+- Depuis la 3.2 : groupes de modèles utilisés dans l\'ordre ou répartis entre comptes, modèles distincts pour les sous-agents et une bibliothèque unique pour les Skills, les serveurs MCP et les outils en ligne de commande.
+- La page de configuration des modèles cite OpenAI, Claude, DeepSeek et OpenRouter en exemples et mentionne des quotas gratuits de Kiro et Tencent CodeBuddy qui dépendent de ce que ces services proposent actuellement. Elle ne mentionne ni Ollama ni LM Studio. Le README indique que le Halo SDK est régl
+- **Halo n\'a pas de service cloud qui stocke vos données et garde conversations, fichiers, mémoire et clés sur votre ordinateur, mais la page de sécurité de l\'éditeur énumère des données qui le quittent et des réglages qui méritent attention.** La page décrit la version publique 3.0.4 ; PromptQuorum
+- Envoyé aux fournisseurs de modèles : le contexte de la conversation, y compris messages, fichiers, contenu des pièces jointes et résultats d\'outils.
+- Version 3.2.1 : dans le code source, l\'interrupteur du mode de confiance des réglages reste bloqué sur activé. Nous n\'avons pas exécuté l\'application, et les autres points ci-dessus n\'ont pas été revérifiés sur la 3.2.1. Les notes de la 3.2 mentionnent des réglages de permissions d\'outils plus 
+- Gratuit, texte MIT plus une clause
+- Peu adapté : qui a besoin d\'une installation hors ligne testée ; la page de configuration ne documente aucun serveur local, seul le guide du SDK cite Ollama et vLLM, que nous n\'avons pas essayés.
+- Non vérifié : si la 3.2.1 modifie le comportement de confidentialité et d\'autorisations que la page de sécurité décrit pour la 3.0.4.
+- Oui. L\'application est gratuite ; vous payez votre propre fournisseur de modèles ou utilisez un compte comme ChatGPT ou Claude. La doc de configuration mentionne aussi des quotas gratuits de Kiro et Tencent qui dépendent de ces services. Le fichier LICENSE reprend le texte MIT avec une clause ajout
+- La page de configuration des modèles ne mentionne ni Ollama ni LM Studio. Le guide développeur du Halo SDK dans le dépôt cite Ollama et vLLM parmi les fournisseurs compatibles OpenAI, et le README indique que toute API compatible fonctionne, mais PromptQuorum n\'a testé aucun serveur local.
+- Quelle différence entre Halo et Claude Code Desktop ?
+- Claude Code Desktop est l\'application d\'Anthropic ; son guide de démarrage demande un abonnement Claude payant, d\'autres voies étant décrites à part. Halo est une application tierce gratuite qui peut utiliser Claude Code comme l\'un de plusieurs moteurs et accepte d\'autres API compatibles Anthro
+- Halo mérite un coup d\'œil si vous voulez une seule application de bureau couvrant chat, agents de code, navigateur piloté et fichiers Office, si connecter des modèles cloud ne vous gêne pas et si vous acceptez une IA qui agit sans demander d\'approbation. Elle est gratuite, activement mise à jour, 
+- [Dépôt GitHub et README](https://github.com/openkursar/hello-halo) — fonctions, moteurs, tableau d\'installation et fichier de licence.
+- [Versions](https://github.com/openkursar/hello-halo/releases) — version 3.2.1, 13 décembre 2026, notes de version et fichiers d\'installation.
+- [Guide développeur du Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — fournisseurs pris en charge, dont Ollama et vLLM.
+- [Démarrage rapide de Claude Code Desktop](https://code.claude.com/docs/fr/desktop-quickstart) — l\'application d\'Anthropic et l\'abonnement qu\'elle demande.
+- Haloのレビュー。チャット、コーディングエージェント、AIブラウザ、Digital Humansを備えた無料のデスクトップAIワークステーション。モデル、プライバシー、制約。
+- **Haloは、チャット、コーディングエージェント、AIが操作するブラウザ、Office文書ツールを一つにまとめた、macOS・Windows・Linux向けの無料のデスクトップAIワークステーションで、独自のモデルは同梱していません。** ファイルはお使いのコンピューターに保存されますが、AIがそこから読み取った内容は接続先のモデルに送られます。開発元のセキュリティページには先に読んでおきたい他のデータの流れも記載されています。
+- 価格：無料アプリ（MIT文面＋追加条項）。モデルの利用料は接続したプロバイダーまたはアカウントの請求になります。
+- メンテナンス：バージョン3.2.1は2026年12月13日にリリースされ、デフォルトブランチには2026年12月16日にコミットがあったため、放置プロジェクトの警告は該当しません。
+- 開発元のリリースノートによる3.2の新点：独自のHalo SDKが標準エンジンになり、モデルをグループ化してレート制限時に別のモデルへ切り替えられ、ChatGPTのサブスクリプションで画像を生成できます。
+- [.exeインストーラー](https://github.com/openkursar/hello-halo/releases/latest) — 開発元のインストールガイド（3.0.4版ドキュメント）によると未署名、SmartScreenが警告する場合あり
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) — MIT文面＋追加条項
+- Halo SDK（標準）、Claude Code、Codex、DeepSeek dsh
+- 各項目は公式サイト、ドキュメント、READMEに基づきます。記載がない項目は「不明」を意味し、「非対応」ではありません。LICENSEファイルはMITの文面に、著作権者が最終解釈権を留保する追加条項を加えたもので、純粋なMITではありません。商用利用の前に確認してください。
+- 3.2以降：順番に使う、または複数アカウントに分散するモデルグループ、サブエージェント用の個別モデル、Skills・MCPサーバー・コマンドラインツールをまとめたライブラリ。
+- モデル設定ページは例としてOpenAI、Claude、DeepSeek、OpenRouterを挙げ、KiroとTencent CodeBuddyの無料枠にも触れていますが、その内容は各サービスの現状次第です。OllamaやLM Studioへの言及はありません。READMEは、Halo SDKはオープンウェイトモデル向けに調整されており、OpenAI互換のAPIならどれでも使えると述べているため、ローカルサーバーも可能かもしれませんが、PromptQuorumは試していません。通常のクラウドアカウントでは、会話のコンテキストがコンピューターの外に送られます。ただし、リポジトリ内のHalo SD
+- **Haloにはデータを保存するクラウドサービスはなく、会話、ファイル、メモリ、キーはお使いのコンピューターに保存されますが、開発元のセキュリティページには外部に出るデータと注意が必要な設定が記載されています。** このページは公開ビルド3.0.4について書かれており、PromptQuorumは3.2.1との比較をしていません。
+- モデルプロバイダーに送られるもの：メッセージ、ファイル、添付ファイルの内容、ツールの結果を含む会話コンテキスト。
+- バージョン3.2.1：ソースコード上、設定の信頼モードのスイッチは引き続きオンに固定されています。アプリは実行しておらず、上記の他の項目は3.2.1で再確認していません。3.2のリリースノートはツール権限のより細かな制御に触れていますが、当サイトは確認していません。承認確認が追加されたとは書かれていません。
+- 不向き：検証済みのオフライン構成が必要な人。設定ページにローカルサーバーの説明はなく、OllamaとvLLMを挙げるのはSDKガイドだけで、当サイトは試していません。
+- 未確認：3.2.1で、セキュリティページが3.0.4について述べるプライバシーと権限の挙動が変わったかどうか。
+- はい。アプリは無料です。ご自身のモデルプロバイダーに支払うか、ChatGPTやClaudeなどのアカウントを使います。セットアップのドキュメントには、KiroとTencentの無料枠への言及もあり、その内容は各サービス次第です。LICENSEファイルはMITの文面に、著作権者が最終解釈権を留保する追加条項を加えたもので、純粋なMITではありません。商用利用の前に確認してください。
+- モデル設定ページにはOllamaもLM Studioも出てきません。リポジトリのHalo SDK開発者ガイドはOpenAI互換プロバイダーとしてOllamaとvLLMを挙げ、READMEは互換APIなら使えるとしていますが、PromptQuorumはローカルサーバーを試していません。
+- HaloとClaude Codeのデスクトップ版は何が違いますか。
+- Claude CodeのデスクトップアプリはAnthropic自身の製品で、クイックスタートでは有料のClaudeサブスクリプションが必要とされ、他の利用方法は別ページで説明されています。Haloは別プロジェクトによる無料アプリで、Claude Codeを複数のエンジンの一つとして使えるほか、Anthropic互換・OpenAI互換の他のAPIも利用できます。両者の実機比較はしていません。
+- チャット、コーディングエージェント、操作されるブラウザ、Officeファイルを一つのデスクトップアプリで済ませたく、クラウドモデルの接続に抵抗がなく、承認なしで動くAIを許容できるなら、Haloは試す価値があります。無料で活発に更新されており、ライセンスはMIT文面に追加条項を加えたものです。
+- [GitHubリポジトリとREADME](https://github.com/openkursar/hello-halo) — 機能、エンジン、インストール表、ライセンスファイル。
+- [リリース](https://github.com/openkursar/hello-halo/releases) — バージョン3.2.1（2026年12月13日）のリリースノートとインストーラーファイル。
+- [Halo SDK開発者ガイド](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — 対応プロバイダー（OllamaとvLLMを含む）。
+- [Claude Codeデスクトップ版クイックスタート](https://code.claude.com/docs/ja/desktop-quickstart) — Anthropicのデスクトップアプリと必要なサブスクリプション。
+- Análise do Halo: estação de IA para desktop gratuita, com chat, agentes de programação, navegador de IA e Digital Humans. Modelos, privacidade, limites.
+- **O Halo é uma estação de IA para desktop gratuita para macOS, Windows e Linux com chat, agentes de código, navegador com IA e Office, sem modelo próprio.** Os arquivos ficam armazenados no seu computador, mas o que a IA lê deles é enviado ao modelo conectado.
+- Preço: app gratuito (texto MIT mais uma cláusula adicional); o uso dos modelos é cobrado pelo provedor ou pela conta que você conectar.
+- Manutenção: a versão 3.2.1 foi lançada em 13 de dezembro de 2026 e o branch padrão recebeu um commit em 16 de dezembro de 2026, então nenhum aviso de projeto abandonado se aplica.
+- Novidades da 3.2 segundo as notas de versão do fabricante: o Halo SDK do projeto passou a ser o motor padrão, os modelos podem ser agrupados para que outro assuma em caso de limite de uso e é possível gerar imagens com uma assinatura do ChatGPT.
+- [instalador .exe](https://github.com/openkursar/hello-halo/releases/latest) — segundo o guia de instalação do fabricante (documentação 3.0.4), ainda sem assinatura; o SmartScreen pode avisar
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) — Texto MIT mais uma cláusula
+- Texto MIT mais uma cláusula
+- Halo SDK (padrão), Claude Code, Codex, DeepSeek dsh
+- No guia do SDK; não testado
+- Os atributos vêm do site, da documentação e do README. Uma afirmação ausente significa desconhecido, não sem suporte. O arquivo LICENSE traz o texto MIT com uma cláusula adicional que reserva ao detentor dos direitos a interpretação final, portanto não é MIT puro; leia-o antes de uso comercial.
+- Desde a 3.2: grupos de modelos usados em ordem ou distribuídos entre contas, modelos separados para subagentes e uma única biblioteca para Skills, servidores MCP e ferramentas de linha de comando.
+- A página de configuração de modelos cita OpenAI, Claude, DeepSeek e OpenRouter como exemplos e menciona cotas gratuitas da Kiro e da Tencent CodeBuddy que dependem do que esses serviços oferecem no momento. Ela não menciona Ollama nem LM Studio. O README diz que o Halo SDK é ajustado para modelos de
+- **O Halo não tem um serviço em nuvem que armazene seus dados e guarda conversas, arquivos, memória e chaves no seu computador, mas a página de segurança do fabricante lista dados que saem dele e ajustes que merecem cuidado.** A página descreve a versão pública 3.0.4; a PromptQuorum não a comparou co
+- Enviado aos provedores de modelos: o contexto da conversa, incluindo mensagens, arquivos, conteúdo de anexos e resultados de ferramentas.
+- Versão 3.2.1: no código-fonte, a chave do modo de confiança nas configurações continua fixa como ligada. Não executamos o app, e os demais pontos acima não foram verificados de novo na 3.2.1. As notas da 3.2 mencionam controles mais finos de permissão de ferramentas, que não examinamos; elas não diz
+- Grátis, texto MIT mais uma cláusula
+- Não serve: quem precisa de uma configuração offline testada; a página de configuração não documenta nenhum servidor local e só o guia do SDK cita Ollama e vLLM, que não testamos.
+- Não verificado: se a 3.2.1 muda o comportamento de privacidade e permissões que a página de segurança descreve para a 3.0.4.
+- Sim. O app é gratuito; você paga o seu próprio provedor de modelos ou usa uma conta como ChatGPT ou Claude. A documentação de configuração também menciona cotas gratuitas da Kiro e da Tencent que dependem desses serviços. O arquivo LICENSE traz o texto MIT com uma cláusula adicional que reserva ao d
+- A página de configuração de modelos não menciona Ollama nem LM Studio. O guia do desenvolvedor do Halo SDK no repositório lista Ollama e vLLM entre os provedores compatíveis com OpenAI, e o README diz que qualquer API compatível funciona, mas a PromptQuorum não testou nenhum servidor local.
+- Qual é a diferença entre o Halo e o Claude Code Desktop?
+- O Claude Code Desktop é o app da própria Anthropic; o guia de início pede uma assinatura paga do Claude, com outros caminhos descritos à parte. O Halo é um app gratuito de terceiros que pode usar o Claude Code como um entre vários motores e aceita outras APIs compatíveis com Anthropic ou OpenAI. Não
+- O Halo vale uma olhada se você quer um único app de desktop que cubra chat, agentes de programação, um navegador controlado e arquivos Office, aceita conectar modelos em nuvem e tolera uma IA que age sem pedir aprovação. Ele é gratuito, atualizado ativamente, e a licença é o texto MIT mais uma cláus
+- [Repositório do GitHub e README](https://github.com/openkursar/hello-halo) — recursos, motores, tabela de instalação e arquivo de licença.
+- [Versões](https://github.com/openkursar/hello-halo/releases) — versão 3.2.1, 13 de dezembro de 2026, notas de versão e arquivos de instalação.
+- [Guia do desenvolvedor do Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — provedores compatíveis, incluindo Ollama e vLLM.
+- [Início rápido do Claude Code Desktop](https://code.claude.com/docs/pt/desktop-quickstart) — o app de desktop da Anthropic e a assinatura que ele exige.
+- Halo 评测：免费桌面 AI 工作站，集聊天、编程智能体、AI 浏览器和 Digital Humans 于一体。模型、隐私与局限一文说清。
+- **Halo 是一款适用于 macOS、Windows 和 Linux 的免费桌面 AI 工作站，集聊天、编程智能体、AI 操作的浏览器和 Office 文档工具于一体，自身不附带任何模型。** 文件保存在您的电脑上，但 AI 从中读取的内容会发送给所连接的模型。开发方的安全页面还列出了其他值得先读的数据流向。
+- 价格：免费应用（MIT 文本加附加条款）；模型用量由您接入的服务商或账号计费。
+- 维护情况：3.2.1 版于 2026年12月13日发布，默认分支在 2026年12月16日有提交，因此不适用项目停更警告。
+- 据开发方发布说明，3.2 版的变化：自研 Halo SDK 成为默认引擎；可将模型分组，遇到限流时由另一个模型接手；还可用 ChatGPT 订阅生成图片。
+- [.exe 安装程序](https://github.com/openkursar/hello-halo/releases/latest) — 据开发方安装指南（3.0.4 版文档）尚未代码签名，SmartScreen 可能提示
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) — MIT 文本加附加条款
+- Halo SDK（默认）、Claude Code、Codex、DeepSeek dsh
+- 各项属性来自官网、文档和 README。未提及的内容表示未知，而不是不支持。LICENSE 文件是 MIT 文本加一条附加条款，保留版权所有者的最终解释权，因此并非纯 MIT 许可；商用前请先阅读。
+- 3.2 起：按顺序使用或分散到多个账号的模型组、子代理可单独配置模型，以及统一管理 Skills、MCP 服务器和命令行工具的能力库。
+- 模型设置页面以 OpenAI、Claude、DeepSeek 和 OpenRouter 为例，并提到 Kiro 和腾讯 CodeBuddy 的免费额度，具体取决于这些服务当前的提供情况。页面未提及 Ollama 或 LM Studio。README 称 Halo SDK 针对开放权重模型做了调优，任何兼容 OpenAI 的 API 都能使用，因此本地服务器或许可行，但 PromptQuorum 没有测试。使用常见的云账号时，您的对话上下文会离开电脑。不过，仓库中的 Halo SDK 开发者指南把 Ollama 和 vLLM 列为兼容 OpenAI 的服务商；我们没有试过。
+- **Halo 没有存储您数据的云服务，对话、文件、记忆和密钥保存在您的电脑上，但开发方的安全页面列出了会离开电脑的数据和需要谨慎对待的设置。** 该页面描述的是 3.0.4 公开版本；PromptQuorum 没有将其与 3.2.1 比对。
+- 发送给模型服务商：对话上下文，包括消息、文件、附件内容和工具结果。
+- 3.2.1 版：源代码中“设置”里的信任模式开关仍固定为开启。我们没有运行该应用，上述其他各点也未针对 3.2.1 重新核对。3.2 发布说明提到更细的工具权限控制，我们没有查看；其中并未说增加了审批提示。
+- 不适合：需要经过验证的离线配置的人；设置页面没有记录任何本地服务器，只有 SDK 指南提到 Ollama 和 vLLM，我们没有试过。
+- 未核实：3.2.1 是否改变了安全页面针对 3.0.4 所描述的隐私与权限行为。
+- 是的。应用免费使用；您向自己的模型服务商付费，或使用 ChatGPT、Claude 等账号。设置文档还提到 Kiro 和腾讯的免费额度，具体取决于这些服务。LICENSE 文件是 MIT 文本加一条附加条款，保留版权所有者的最终解释权，因此并非纯 MIT 许可；商用前请先阅读。
+- 模型设置页面没有提到 Ollama 或 LM Studio。仓库中的 Halo SDK 开发者指南把 Ollama 和 vLLM 列为兼容 OpenAI 的服务商，README 也称任何兼容 API 都能使用，但 PromptQuorum 没有测试本地服务器。
+- Halo 和 Claude Code 桌面版有什么区别？
+- Claude Code 桌面应用是 Anthropic 自家产品，其快速入门要求付费的 Claude 订阅，其他使用途径另有说明。Halo 是另一个项目的 免费应用，可把 Claude Code 作为多个引擎之一，也接受其他兼容 Anthropic 或 OpenAI 的 API。我们没有实测对比二者。
+- 如果您想用一个桌面应用涵盖聊天、编程智能体、受控浏览器和 Office 文件，不介意接入云端模型，并能接受 AI 不经审批就执行操作，Halo 值得一看。它免费且更新活跃，许可证为 MIT 文本加附加条款。
+- [GitHub 仓库与 README](https://github.com/openkursar/hello-halo) — 功能、引擎、安装表和许可证文件。
+- [发布页面](https://github.com/openkursar/hello-halo/releases) — 3.2.1 版（2026年12月13日）的发布说明和安装文件。
+- [Halo SDK 开发者指南](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — 支持的服务商，包括 Ollama 和 vLLM。
+- [Claude Code 桌面版快速入门](https://code.claude.com/docs/zh-CN/desktop-quickstart) — Anthropic 的桌面应用及其订阅要求。
+- مراجعة Halo: محطة عمل ذكاء اصطناعي مجانية لسطح المكتب مع دردشة ووكلاء برمجة ومتصفح ذكي وDigital Humans. النماذج والخصوصية والحدود قبل التثبيت.
+- **Halo محطة عمل ذكاء اصطناعي مجانية لأنظمة macOS وWindows وLinux، تجمع الدردشة ووكلاء البرمجة ومتصفحًا يتحكم فيه الذكاء الاصطناعي وأدوات مستندات Office، ولا تتضمن نموذجًا خاصًا بها.** تُحفظ الملفات على حاسوبك، لكن ما يقرؤه الذكاء الاصطناعي منها يُرسَل إلى النموذج المتصل.
+- السعر: تطبيق مجاني (نص MIT مع بند مضاف)؛ ويُحاسَب استخدام النماذج لدى المزوّد أو الحساب الذي تربطه.
+- الصيانة: صدر الإصدار 3.2.1 في 13 ديسمبر 2026، وسُجّل التزام على الفرع الافتراضي في 16 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- الجديد في 3.2 بحسب ملاحظات الإصدار لدى المطوّر: أصبح Halo SDK الخاص بالمشروع المحرك الافتراضي، ويمكن تجميع النماذج ليتولى نموذج آخر العمل عند بلوغ حدود الاستخدام، ويمكن توليد الصور عبر اشتراك ChatGPT.
+- [مثبّت .exe](https://github.com/openkursar/hello-halo/releases/latest) — غير موقَّع بعد بحسب دليل التثبيت لدى المطوّر (وثائق 3.0.4)، وقد يحذّر SmartScreen
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) — نص MIT مع بند مضاف
+- Halo SDK (افتراضي) وClaude Code وCodex وDeepSeek dsh
+- مذكورة في دليل SDK؛ لم تُختبر
+- تأتي الخصائص من الموقع والوثائق وملف README. غياب أي بيان يعني أنه غير معروف، لا أنه غير مدعوم. ملف LICENSE هو نص MIT مع بند مضاف يحتفظ لصاحب حقوق النشر بحق التفسير النهائي، فهو ليس ترخيص MIT خالصًا؛ اقرأه قبل الاستخدام التجاري.
+- منذ 3.2: مجموعات نماذج تُستخدم بالترتيب أو تُوزَّع على عدة حسابات، ونماذج مستقلة للوكلاء الفرعيين، ومكتبة واحدة لـ Skills وخوادم MCP وأدوات سطر الأوامر.
+- تذكر صفحة إعداد النماذج OpenAI وClaude وDeepSeek وOpenRouter أمثلةً، وتشير إلى حصص مجانية من Kiro وTencent CodeBuddy تعتمد على ما تقدمه تلك الخدمات حاليًا. ولا تذكر Ollama ولا LM Studio. يقول README إن Halo SDK مضبوط للنماذج مفتوحة الأوزان وإن أي واجهة API متوافقة مع OpenAI تعمل، فقد يكون الخادم الم
+- **لا يملك Halo خدمة سحابية تخزّن بياناتك ويحتفظ بالمحادثات والملفات والذاكرة والمفاتيح على حاسوبك، لكن صفحة الأمان لدى المطوّر تسرد بيانات تغادره وإعدادات تستحق الحذر.** تصف الصفحة الإصدار العام 3.0.4؛ ولم تقارنه PromptQuorum بالإصدار 3.2.1.
+- يُرسَل إلى مزوّدي النماذج: سياق المحادثة، بما في ذلك الرسائل والملفات ومحتوى المرفقات ونتائج الأدوات.
+- الإصدار 3.2.1: في الشيفرة المصدرية لا يزال مفتاح وضع الثقة في الإعدادات مثبّتًا على وضع التشغيل. لم نشغّل التطبيق، ولم نعد التحقق من النقاط الأخرى أعلاه في 3.2.1. تذكر ملاحظات الإصدار 3.2 تحكمًا أدق في صلاحيات الأدوات لم نفحصه؛ ولا تقول إنه أضيفت طلبات موافقة.
+- مجاني، نص MIT مع بند مضاف
+- غير مناسب: لمن يحتاج إلى إعداد مجرَّب دون اتصال؛ فصفحة الإعداد لا توثّق أي خادم محلي، ووحده دليل SDK يذكر Ollama وvLLM، ولم نجرّبهما.
+- غير متحقَّق منه: هل يغيّر الإصدار 3.2.1 سلوك الخصوصية والصلاحيات الذي تصفه صفحة الأمان للإصدار 3.0.4.
+- نعم. التطبيق مجاني؛ تدفع لمزوّد النماذج الخاص بك أو تستخدم حسابًا مثل ChatGPT أو Claude. وتشير وثائق الإعداد أيضًا إلى حصص مجانية من Kiro وTencent تعتمد على تلك الخدمات. ملف LICENSE هو نص MIT مع بند مضاف يحتفظ لصاحب حقوق النشر بحق التفسير النهائي، فهو ليس ترخيص MIT خالصًا؛ اقرأه قبل الاستخدام التجار
+- لا تذكر صفحة إعداد النماذج Ollama ولا LM Studio. ويُدرج دليل مطوري Halo SDK في المستودع Ollama وvLLM ضمن المزوّدين المتوافقين مع OpenAI، ويقول README إن أي واجهة API متوافقة تعمل، لكن PromptQuorum لم تختبر خادمًا محليًا.
+- ما الفرق بين Halo وتطبيق Claude Code لسطح المكتب؟
+- تطبيق Claude Code لسطح المكتب منتج Anthropic نفسها، ويطلب دليل البدء السريع اشتراك Claude مدفوعًا، مع طرق أخرى موصوفة في صفحة منفصلة. أما Halo فتطبيق مجاني من مشروع آخر يمكنه استخدام Claude Code ضمن عدة محركات، ويقبل واجهات API أخرى متوافقة مع Anthropic أو OpenAI. لم نقارن بينهما عمليًا.
+- يستحق Halo نظرة إذا أردت تطبيق سطح مكتب واحدًا يغطي الدردشة ووكلاء البرمجة ومتصفحًا متحكَّمًا فيه وملفات Office، ولا تمانع ربط نماذج سحابية، وتقبل ذكاءً اصطناعيًا يتصرف دون طلب موافقة. إنه مجاني ويُحدَّث بنشاط، وترخيصه نص MIT مع بند مضاف.
+- [مستودع GitHub وREADME](https://github.com/openkursar/hello-halo) — المزايا والمحركات وجدول التثبيت وملف الترخيص.
+- [الإصدارات](https://github.com/openkursar/hello-halo/releases) — الإصدار 3.2.1 بتاريخ 13 ديسمبر 2026 وملاحظاته وملفات التثبيت.
+- [دليل مطوري Halo SDK](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — المزوّدون المدعومون، ومنهم Ollama وvLLM.
+- [البدء السريع لتطبيق Claude Code لسطح المكتب](https://code.claude.com/docs/en/desktop-quickstart) — تطبيق Anthropic لسطح المكتب والاشتراك الذي يتطلبه.
+- Halo 리뷰: 채팅, 코딩 에이전트, AI 브라우저, Digital Humans를 갖춘 무료 데스크톱 AI 워크스테이션. 모델, 개인정보, 한계를 정리했습니다.
+- **Halo는 채팅, 코딩 에이전트, AI가 조작하는 브라우저, Office 문서 도구를 하나로 묶은 macOS·Windows·Linux용 무료 데스크톱 AI 워크스테이션이며, 자체 모델은 포함하지 않습니다.** 파일은 사용자의 컴퓨터에 저장되지만 AI가 파일에서 읽은 내용은 연결된 모델로 전송됩니다. 개발 측 보안 페이지에는 먼저 읽어 둘 만한 다른 데이터 흐름도 나와 있습니다.
+- 가격: 무료 앱(MIT 문안 + 추가 조항). 모델 사용료는 연결한 제공업체나 계정에서 청구됩니다.
+- 유지보수: 버전 3.2.1은 2026년 12월 13일에 릴리스되었고 기본 브랜치에 2026년 12월 16일 커밋이 있어 방치 프로젝트 경고는 해당하지 않습니다.
+- 개발사 릴리스 노트에 따른 3.2의 변화: 자체 Halo SDK가 기본 엔진이 되었고, 모델을 그룹으로 묶어 속도 제한 시 다른 모델이 이어받게 할 수 있으며, ChatGPT 구독으로 이미지를 생성할 수 있습니다.
+- [.exe 설치 파일](https://github.com/openkursar/hello-halo/releases/latest) — 개발사의 설치 가이드(3.0.4 문서)에 따르면 아직 코드 서명 없음, SmartScreen 경고 가능
+- [openkursar/hello-halo](https://github.com/openkursar/hello-halo) — MIT 문안 + 추가 조항
+- Halo SDK(기본), Claude Code, Codex, DeepSeek dsh
+- 항목은 웹사이트, 문서, README에서 가져왔습니다. 언급이 없는 항목은 "알 수 없음"이며 "미지원"이 아닙니다. LICENSE 파일은 MIT 문안에 저작권자의 최종 해석권을 유보하는 추가 조항을 더한 것이므로 순수 MIT가 아닙니다. 상업적 이용 전에 확인하세요.
+- 3.2부터: 순서대로 사용하거나 여러 계정에 분산하는 모델 그룹, 하위 에이전트별 모델 지정, Skills·MCP 서버·명령줄 도구를 모은 하나의 라이브러리.
+- 모델 설정 페이지는 예로 OpenAI, Claude, DeepSeek, OpenRouter를 들고 Kiro와 Tencent CodeBuddy의 무료 할당량도 언급하지만, 이는 각 서비스의 현재 제공 내용에 따라 다릅니다. Ollama나 LM Studio는 언급하지 않습니다. README는 Halo SDK가 오픈 웨이트 모델에 맞게 조정되었고 OpenAI 호환 API라면 무엇이든 동작한다고 하므로 로컬 서버도 가능할 수 있으나, PromptQuorum은 테스트하지 않았습니다. 일반적인 클라우드 계정을 쓰면 대화 컨텍스트가 컴퓨터 밖으
+- **Halo에는 데이터를 저장하는 클라우드 서비스가 없고 대화, 파일, 메모리, 키를 사용자의 컴퓨터에 보관하지만, 개발 측 보안 페이지에는 밖으로 나가는 데이터와 주의가 필요한 설정이 나와 있습니다.** 이 페이지는 3.0.4 공개 빌드를 설명하며, PromptQuorum은 3.2.1과 비교하지 않았습니다.
+- 모델 제공업체로 전송: 메시지, 파일, 첨부 파일 내용, 도구 결과를 포함한 대화 컨텍스트.
+- 버전 3.2.1: 소스 코드상 설정의 신뢰 모드 스위치는 여전히 켜짐으로 고정되어 있습니다. 앱은 실행하지 않았으며, 위의 다른 항목은 3.2.1 기준으로 다시 확인하지 않았습니다. 3.2 릴리스 노트는 더 세밀한 도구 권한 제어를 언급하지만 직접 확인하지 않았으며, 승인 확인이 추가되었다고는 하지 않습니다.
+- 부적합: 검증된 오프라인 구성이 필요한 사람. 설정 페이지에는 로컬 서버가 문서화되어 있지 않고 SDK 가이드만 Ollama와 vLLM을 언급하며, 직접 시험하지는 않았습니다.
+- 미확인: 보안 페이지가 3.0.4에 대해 설명한 개인정보 및 권한 동작이 3.2.1에서 바뀌었는지 여부.
+- 예. 앱은 무료입니다. 자신의 모델 제공업체에 비용을 내거나 ChatGPT, Claude 같은 계정을 사용합니다. 설정 문서에는 Kiro와 Tencent의 무료 할당량도 언급되는데, 이는 해당 서비스에 따라 달라집니다. LICENSE 파일은 MIT 문안에 저작권자의 최종 해석권을 유보하는 추가 조항을 더한 것이므로 순수 MIT가 아닙니다. 상업적 이용 전에 확인하세요.
+- 모델 설정 페이지에는 Ollama도 LM Studio도 나오지 않습니다. 저장소의 Halo SDK 개발자 가이드는 OpenAI 호환 제공업체로 Ollama와 vLLM을 들고 README는 호환 API라면 동작한다고 하지만, PromptQuorum은 로컬 서버를 테스트하지 않았습니다.
+- Halo는 Claude Code 데스크톱 앱과 어떻게 다릅니까?
+- Claude Code 데스크톱 앱은 Anthropic의 자체 제품이며, 빠른 시작 문서는 유료 Claude 구독을 요구하고 다른 이용 경로는 별도로 설명합니다. Halo는 다른 프로젝트의 무료 앱으로, Claude Code를 여러 엔진 중 하나로 사용할 수 있고 Anthropic 호환 또는 OpenAI 호환 API도 받습니다. 두 앱을 직접 비교해 보지는 않았습니다.
+- 채팅, 코딩 에이전트, 조작되는 브라우저, Office 파일을 하나의 데스크톱 앱으로 처리하고 싶고, 클라우드 모델 연결이 괜찮으며, 승인 없이 움직이는 AI를 감수할 수 있다면 Halo는 살펴볼 만합니다. 무료이고 활발히 업데이트되며, 라이선스는 MIT 문안에 추가 조항을 더한 것입니다.
+- [GitHub 저장소와 README](https://github.com/openkursar/hello-halo) — 기능, 엔진, 설치 표, 라이선스 파일.
+- [릴리스](https://github.com/openkursar/hello-halo/releases) — 버전 3.2.1(2026년 12월 13일) 릴리스 노트와 설치 파일.
+- [Halo SDK 개발자 가이드](https://github.com/openkursar/hello-halo/blob/main/src/sdk/halo-sdk/docs/guide.md) — Ollama와 vLLM을 포함한 지원 제공업체.
+- [Claude Code 데스크톱 빠른 시작](https://code.claude.com/docs/ko/desktop-quickstart) — Anthropic의 데스크톱 앱과 필요한 구독.
