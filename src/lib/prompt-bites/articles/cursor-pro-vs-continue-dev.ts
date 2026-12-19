@@ -150,7 +150,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'What should Continue.dev users switch to?',
-            a: 'Cline and Kilo Code are the closest replacements: both are open source, work in VS Code and JetBrains and can use local models through Ollama. Aider is an option for terminal-only work, but its latest PyPI release (0.86.2) dates from February 12, 2026 and its last commit from May 22, 2026, so it may be unmaintained.',
+            a: 'Cline and Kilo Code are the closest replacements: both are open source, work in VS Code and JetBrains and can use local models through Ollama (Cline\'s JetBrains plugin is free but not open source). Aider is an option for terminal-only work, but its latest PyPI release (0.86.2) dates from February 12, 2026 and its last commit from May 22, 2026, so it may be unmaintained.',
           },
           {
             q: 'Who owns Cursor now?',
@@ -166,7 +166,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Is Cursor worth it compared with Cline?',
-            a: 'Pick Cursor Premium ($30/month) if you want one editor with agent features and hosted frontier models, and remember that Claude and GPT usage is billed on top at API list price. Pick Cline if you want a free, open-source VS Code or JetBrains extension that runs local models through Ollama or uses API access you already pay for. Plus ($8/month) allows Grok Build\'s own models only.',
+            a: 'Pick Cursor Premium ($30/month) if you want one editor with agent features and hosted frontier models, and remember that Claude and GPT usage is billed on top at API list price. Pick Cline if you want a free extension for VS Code (open source) or JetBrains that runs local models through Ollama or uses API access you already pay for. Plus ($8/month) allows Grok Build\'s own models only.',
           },
           {
             q: 'Is Cursor now called Grok Build?',
@@ -336,7 +336,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Worauf sollen Continue.dev-Nutzer wechseln?',
-            a: 'Cline und Kilo Code sind die nächsten Ersatzlösungen: Beide sind Open Source, laufen in VS Code und JetBrains und können über Ollama lokale Modelle nutzen. Aider ist eine Option für reines Terminal-Arbeiten, doch sein jüngstes PyPI-Release (0.86.2) stammt vom 12. Februar 2026 und der letzte Commit vom 22. Mai 2026 — möglicherweise wird es nicht mehr gepflegt.',
+            a: 'Cline und Kilo Code sind die nächsten Ersatzlösungen: Beide sind Open Source, laufen in VS Code und JetBrains und können über Ollama lokale Modelle nutzen (Clines JetBrains-Plugin ist kostenlos, aber nicht Open Source). Aider ist eine Option für reines Terminal-Arbeiten, doch sein jüngstes PyPI-Release (0.86.2) stammt vom 12. Februar 2026 und der letzte Commit vom 22. Mai 2026 — möglicherweise wird es nicht mehr gepflegt.',
           },
           {
             q: 'Wem gehört Cursor jetzt?',
@@ -352,7 +352,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Lohnt sich Cursor im Vergleich zu Cline?',
-            a: 'Wählen Sie Cursor Premium (30 $/Monat), wenn Sie einen Editor mit Agent-Funktionen und gehosteten Frontier-Modellen an einem Ort wollen — Claude- und GPT-Nutzung kommt zum API-Listenpreis hinzu. Wählen Sie Cline, wenn Sie eine kostenlose Open-Source-Erweiterung für VS Code oder JetBrains wollen, die lokale Modelle über Ollama ausführt oder Ihren bereits bezahlten API-Zugang nutzt. Plus (8 $/Monat) erlaubt nur die eigenen Modelle von Grok Build.',
+            a: 'Wählen Sie Cursor Premium (30 $/Monat), wenn Sie einen Editor mit Agent-Funktionen und gehosteten Frontier-Modellen an einem Ort wollen — Claude- und GPT-Nutzung kommt zum API-Listenpreis hinzu. Wählen Sie Cline, wenn Sie eine kostenlose Erweiterung für VS Code (Open Source) oder JetBrains wollen, die lokale Modelle über Ollama ausführt oder Ihren bereits bezahlten API-Zugang nutzt. Plus (8 $/Monat) erlaubt nur die eigenen Modelle von Grok Build.',
           },
           {
             q: 'Heißt Cursor jetzt Grok Build?',
@@ -522,7 +522,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Vers quoi les utilisateurs de Continue.dev doivent-ils migrer ?',
-            a: 'Cline et Kilo Code sont les remplaçants les plus proches : tous deux open source, disponibles pour VS Code et JetBrains, avec des modèles locaux via Ollama. Aider convient à un usage en terminal seul, mais sa dernière version sur PyPI (0.86.2) date du 12 février 2026 et son dernier commit du 22 mai 2026 : il n\'est peut-être plus maintenu.',
+            a: 'Cline et Kilo Code sont les remplaçants les plus proches : tous deux open source, disponibles pour VS Code et JetBrains, avec des modèles locaux via Ollama (le plugin JetBrains de Cline est gratuit, mais pas open source). Aider convient à un usage en terminal seul, mais sa dernière version sur PyPI (0.86.2) date du 12 février 2026 et son dernier commit du 22 mai 2026 : il n\'est peut-être plus maintenu.',
           },
           {
             q: 'À qui appartient Cursor maintenant ?',
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Cursor vaut-il le coup face à Cline ?',
-            a: 'Choisissez Cursor Premium (30 $/mois) si vous voulez un éditeur avec des fonctions d\'agent et des modèles de pointe hébergés au même endroit, en sachant que Claude et GPT sont facturés en plus au tarif API public. Choisissez Cline si vous voulez une extension gratuite et open source pour VS Code ou JetBrains, qui exécute des modèles locaux via Ollama ou utilise un accès API que vous payez déjà. Plus (8 $/mois) ne permet que les modèles propres à Grok Build.',
+            a: 'Choisissez Cursor Premium (30 $/mois) si vous voulez un éditeur avec des fonctions d\'agent et des modèles de pointe hébergés au même endroit, en sachant que Claude et GPT sont facturés en plus au tarif API public. Choisissez Cline si vous voulez une extension gratuite pour VS Code (open source) ou JetBrains, qui exécute des modèles locaux via Ollama ou utilise un accès API que vous payez déjà. Plus (8 $/mois) ne permet que les modèles propres à Grok Build.',
           },
           {
             q: 'Cursor s’appelle-t-il désormais Grok Build ?',
@@ -708,7 +708,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Continue.devのユーザーは何に移行すべきですか？',
-            a: 'ClineとKilo Codeが最も近い代替です。どちらもオープンソースで、VS CodeとJetBrainsで動き、Ollama経由でローカルモデルを使えます。ターミナルだけの作業ならAiderも選択肢ですが、PyPIの最新リリース（0.86.2）は2026年2月12日、最後のコミットは2026年5月22日で、メンテナンスされていない可能性があります。',
+            a: 'ClineとKilo Codeが最も近い代替です。どちらもオープンソースで、VS CodeとJetBrainsで動き、Ollama経由でローカルモデルを使えます（ClineのJetBrainsプラグインは無料ですが、オープンソースではありません）。ターミナルだけの作業ならAiderも選択肢ですが、PyPIの最新リリース（0.86.2）は2026年2月12日、最後のコミットは2026年5月22日で、メンテナンスされていない可能性があります。',
           },
           {
             q: 'Cursorは今、誰のものですか？',
@@ -724,7 +724,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'CursorはClineと比べて価値がありますか？',
-            a: 'エージェント機能とホスト型の最先端モデルを一つのエディタで使いたいならCursor Premium（月額$30）を選んでください。ただしClaudeとGPTの利用はAPI定価で別途課金されます。VS CodeやJetBrainsの無料オープンソース拡張で、Ollama経由のローカルモデルや契約済みのAPIを使いたいならClineが向いています。Plus（月額$8）はGrok Build独自のモデルのみ利用できます。',
+            a: 'エージェント機能とホスト型の最先端モデルを一つのエディタで使いたいならCursor Premium（月額$30）を選んでください。ただしClaudeとGPTの利用はAPI定価で別途課金されます。VS Code（オープンソース）やJetBrainsの無料拡張で、Ollama経由のローカルモデルや契約済みのAPIを使いたいならClineが向いています。Plus（月額$8）はGrok Build独自のモデルのみ利用できます。',
           },
           {
             q: 'CursorはGrok Buildという名前になったのですか？',
@@ -894,7 +894,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Continue.dev用户应该换用什么？',
-            a: 'Cline和Kilo Code是最接近的替代：两者都开源，支持VS Code和JetBrains，并能通过Ollama使用本地模型。Aider适合纯终端工作，但其PyPI最新版本（0.86.2）发布于2026年2月12日，最近一次提交是2026年5月22日，可能已无人维护。',
+            a: 'Cline和Kilo Code是最接近的替代：两者都开源，支持VS Code和JetBrains，并能通过Ollama使用本地模型（Cline的JetBrains插件免费，但并非开源）。Aider适合纯终端工作，但其PyPI最新版本（0.86.2）发布于2026年2月12日，最近一次提交是2026年5月22日，可能已无人维护。',
           },
           {
             q: '现在谁拥有Cursor？',
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '和Cline相比，Cursor值得吗？',
-            a: '如果你想在一个编辑器里获得智能体功能和云端前沿模型，请选Cursor Premium（每月$30），并注意Claude和GPT的用量另按API标价计费。如果你想要一个免费开源的VS Code或JetBrains扩展，通过Ollama运行本地模型或使用已付费的API，请选Cline。Plus（每月$8）仅可使用Grok Build自有模型。',
+            a: '如果你想在一个编辑器里获得智能体功能和云端前沿模型，请选Cursor Premium（每月$30），并注意Claude和GPT的用量另按API标价计费。如果你想要一个免费的VS Code（开源）或JetBrains扩展，通过Ollama运行本地模型或使用已付费的API，请选Cline。Plus（每月$8）仅可使用Grok Build自有模型。',
           },
           {
             q: 'Cursor现在叫Grok Build了吗？',
@@ -1051,7 +1051,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Como sair do Continue.dev: o que conferir primeiro',
         items: [
           'A extensão instalada ainda pode ser usada, mas não virão correções. A [versão final 2.0.0](https://github.com/continuedev/continue) removeu a telemetria anônima e a autenticação.',
-          'O prazo para exportar os dados hospedados, segundo relatos 15 de julho de 2026, já passou. Configure novamente provedores, nomes de modelos e chaves de API na nova ferramenta.',
+          'O prazo para exportar os dados hospedados, segundo relatos, 15 de julho de 2026, já passou. Configure novamente provedores, nomes de modelos e chaves de API na nova ferramenta.',
           'Usuários de JetBrains: o README do Continue recomenda a CLI em vez do próprio plugin JetBrains. O Cline e o Kilo Code publicam plugins para JetBrains.',
           '[Kilo Code](https://kilo.ai) — licença MIT, VS Code, JetBrains e CLI, com suporte a Ollama e LM Studio. Versão mais recente v7.10.0 (18 de dezembro de 2026).',
           '⚠️ [Aider](https://aider.chat) — apenas terminal e parado: última versão no PyPI 0.86.2 em 12 de fevereiro de 2026, último commit em 22 de maio de 2026. Pode estar sem manutenção, verifique antes de depender dele.',
@@ -1076,11 +1076,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O Continue.dev ainda está disponível?',
-            a: 'A extensão e o código-fonte continuam disponíveis, mas o produto está descontinuado e não recebe nenhuma versão desde 19 de junho de 2026. O repositório informa que não é mais mantido ativamente, então as instalações existentes não recebem novidades nem correções de segurança. O prazo para exportar os dados das contas hospedadas, segundo relatos 15 de julho de 2026, já passou. Cline e Kilo Code são substitutos open source.',
+            a: 'A extensão e o código-fonte continuam disponíveis, mas o produto está descontinuado e não recebe nenhuma versão desde 19 de junho de 2026. O repositório informa que não é mais mantido ativamente, então as instalações existentes não recebem novidades nem correções de segurança. O prazo para exportar os dados das contas hospedadas, segundo relatos, 15 de julho de 2026, já passou. Cline e Kilo Code são substitutos open source.',
           },
           {
             q: 'Para onde os usuários do Continue.dev devem migrar?',
-            a: 'Cline e Kilo Code são os substitutos mais próximos: ambos open source, funcionam no VS Code e no JetBrains e usam modelos locais com Ollama. O Aider é uma opção só de terminal, mas sua última versão no PyPI (0.86.2) é de 12 de fevereiro de 2026 e o último commit, de 22 de maio de 2026: pode estar sem manutenção.',
+            a: 'Cline e Kilo Code são os substitutos mais próximos: ambos open source, funcionam no VS Code e no JetBrains e usam modelos locais com Ollama (o plugin JetBrains do Cline é gratuito, mas não é open source). O Aider é uma opção só de terminal, mas sua última versão no PyPI (0.86.2) é de 12 de fevereiro de 2026 e o último commit, de 22 de maio de 2026: pode estar sem manutenção.',
           },
           {
             q: 'Quem é o dono da Cursor agora?',
@@ -1096,7 +1096,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Vale a pena a Cursor em comparação com o Cline?',
-            a: 'Escolha o Cursor Premium ($30/mês) se quiser um editor com recursos de agente e modelos de fronteira hospedados em um só lugar, lembrando que o uso de Claude e GPT é cobrado à parte ao preço de tabela da API. Escolha o Cline se quiser uma extensão gratuita e open source para VS Code ou JetBrains que rode modelos locais com Ollama ou use o acesso a APIs que você já paga. O Plus ($8/mês) permite apenas os modelos próprios do Grok Build.',
+            a: 'Escolha o Cursor Premium ($30/mês) se quiser um editor com recursos de agente e modelos de fronteira hospedados em um só lugar, lembrando que o uso de Claude e GPT é cobrado à parte ao preço de tabela da API. Escolha o Cline se quiser uma extensão gratuita para VS Code (open source) ou JetBrains que rode modelos locais com Ollama ou use o acesso a APIs que você já paga. O Plus ($8/mês) permite apenas os modelos próprios do Grok Build.',
           },
           {
             q: 'A Cursor agora se chama Grok Build?',
@@ -1237,7 +1237,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Cómo dejar Continue.dev: qué revisar primero',
         items: [
           'La extensión instalada se puede seguir usando, pero no habrá correcciones. La [versión final 2.0.0](https://github.com/continuedev/continue) eliminó la telemetría anónima y la autenticación.',
-          'La fecha límite para exportar datos alojados, según se informó el 15 de julio de 2026, ya pasó. Vuelve a configurar proveedores, nombres de modelos y claves de API en la nueva herramienta.',
+          'La fecha límite para exportar datos alojados, según se informó, el 15 de julio de 2026, ya pasó. Vuelve a configurar proveedores, nombres de modelos y claves de API en la nueva herramienta.',
           'Usuarios de JetBrains: el README de Continue recomienda su CLI en lugar de su plugin de JetBrains. Cline y Kilo Code publican plugins para JetBrains.',
           '[Kilo Code](https://kilo.ai) — licencia MIT, VS Code, JetBrains y CLI, compatible con Ollama y LM Studio. Versión más reciente v7.10.0 (18 de diciembre de 2026).',
           '⚠️ [Aider](https://aider.chat) — solo terminal y obsoleto: última versión en PyPI 0.86.2 el 12 de febrero de 2026, último commit el 22 de mayo de 2026. Puede que no tenga mantenimiento, compruébalo antes de depender de él.',
@@ -1262,11 +1262,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Sigue disponible Continue.dev?',
-            a: 'La extensión y el código fuente siguen disponibles, pero el producto está descontinuado y no ha publicado ninguna versión desde el 19 de junio de 2026. El repositorio indica que ya no se mantiene activamente, por lo que las instalaciones existentes no reciben novedades ni parches de seguridad. La fecha límite para exportar los datos de cuentas alojadas, según se informó el 15 de julio de 2026, ya pasó. Cline y Kilo Code son reemplazos de código abierto.',
+            a: 'La extensión y el código fuente siguen disponibles, pero el producto está descontinuado y no ha publicado ninguna versión desde el 19 de junio de 2026. El repositorio indica que ya no se mantiene activamente, por lo que las instalaciones existentes no reciben novedades ni parches de seguridad. La fecha límite para exportar los datos de cuentas alojadas, según se informó, el 15 de julio de 2026, ya pasó. Cline y Kilo Code son reemplazos de código abierto.',
           },
           {
             q: '¿A qué deberían migrar los usuarios de Continue.dev?',
-            a: 'Cline y Kilo Code son los reemplazos más cercanos: ambos son de código abierto, funcionan en VS Code y JetBrains y usan modelos locales con Ollama. Aider es una opción solo de terminal, pero su última versión en PyPI (0.86.2) es del 12 de febrero de 2026 y su último commit del 22 de mayo de 2026: puede que no tenga mantenimiento.',
+            a: 'Cline y Kilo Code son los reemplazos más cercanos: ambos son de código abierto, funcionan en VS Code y JetBrains y usan modelos locales con Ollama (el plugin de JetBrains de Cline es gratuito, pero no de código abierto). Aider es una opción solo de terminal, pero su última versión en PyPI (0.86.2) es del 12 de febrero de 2026 y su último commit del 22 de mayo de 2026: puede que no tenga mantenimiento.',
           },
           {
             q: '¿De quién es Cursor ahora?',
@@ -1282,7 +1282,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Vale la pena Cursor frente a Cline?',
-            a: 'Elige Cursor Premium ($30/mes) si quieres un editor con funciones de agente y modelos de frontera alojados en un solo lugar, sabiendo que el uso de Claude y GPT se factura aparte al precio de lista de la API. Elige Cline si quieres una extensión gratuita y de código abierto para VS Code o JetBrains que ejecute modelos locales con Ollama o use el acceso a APIs que ya pagas. Plus ($8/mes) permite solo los modelos propios de Grok Build.',
+            a: 'Elige Cursor Premium ($30/mes) si quieres un editor con funciones de agente y modelos de frontera alojados en un solo lugar, sabiendo que el uso de Claude y GPT se factura aparte al precio de lista de la API. Elige Cline si quieres una extensión gratuita para VS Code (código abierto) o JetBrains que ejecute modelos locales con Ollama o use el acceso a APIs que ya pagas. Plus ($8/mes) permite solo los modelos propios de Grok Build.',
           },
           {
             q: '¿Cursor se llama ahora Grok Build?',
@@ -1452,7 +1452,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'إلى ماذا ينتقل مستخدمو Continue.dev؟',
-            a: 'Cline وKilo Code هما أقرب بديلين: كلاهما مفتوح المصدر ويعمل في VS Code وJetBrains ويستخدم النماذج المحلية عبر Ollama. وAider خيار للعمل عبر الطرفية فقط، لكن أحدث إصدار له على PyPI ‏(0.86.2) يعود إلى 12 فبراير 2026 وآخر إيداع إلى 22 مايو 2026، وقد لا تتم صيانته.',
+            a: 'Cline وKilo Code هما أقرب بديلين: كلاهما مفتوح المصدر ويعمل في VS Code وJetBrains ويستخدم النماذج المحلية عبر Ollama (إضافة Cline لـ JetBrains مجانية لكنها ليست مفتوحة المصدر). وAider خيار للعمل عبر الطرفية فقط، لكن أحدث إصدار له على PyPI ‏(0.86.2) يعود إلى 12 فبراير 2026 وآخر إيداع إلى 22 مايو 2026، وقد لا تتم صيانته.',
           },
           {
             q: 'لمن تعود ملكية Cursor الآن؟',
@@ -1468,7 +1468,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل يستحق Cursor مقارنةً بـ Cline؟',
-            a: 'اختر Cursor Premium (30 دولارًا شهريًا) إذا أردت محررًا واحدًا بميزات الوكيل ونماذج متقدمة مستضافة، مع العلم أن استخدام Claude وGPT يُحاسَب إضافيًا بسعر القائمة لواجهة API. اختر Cline إذا أردت إضافة مجانية مفتوحة المصدر لـ VS Code أو JetBrains تشغّل نماذج محلية عبر Ollama أو تستخدم وصول API الذي تدفع مقابله بالفعل. أما Plus (8 دولارات شهريًا) فيتيح نماذج Grok Build الخاصة فقط.',
+            a: 'اختر Cursor Premium (30 دولارًا شهريًا) إذا أردت محررًا واحدًا بميزات الوكيل ونماذج متقدمة مستضافة، مع العلم أن استخدام Claude وGPT يُحاسَب إضافيًا بسعر القائمة لواجهة API. اختر Cline إذا أردت إضافة مجانية لـ VS Code (مفتوحة المصدر) أو JetBrains تشغّل نماذج محلية عبر Ollama أو تستخدم وصول API الذي تدفع مقابله بالفعل. أما Plus (8 دولارات شهريًا) فيتيح نماذج Grok Build الخاصة فقط.',
           },
           {
             q: 'هل أصبح اسم Cursor هو Grok Build؟',
@@ -1675,7 +1675,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Continue.dev 사용자는 무엇으로 옮겨야 하나요?',
-            a: 'Cline과 Kilo Code가 가장 가까운 대체재입니다. 둘 다 오픈소스이고 VS Code와 JetBrains에서 작동하며 Ollama로 로컬 모델을 사용할 수 있습니다. 터미널 작업만 한다면 Aider도 선택지이지만 PyPI 최신 릴리스(0.86.2)는 2026년 2월 12일, 마지막 커밋은 2026년 5월 22일이어서 유지보수되지 않을 수 있습니다.',
+            a: 'Cline과 Kilo Code가 가장 가까운 대체재입니다. 둘 다 오픈소스이고 VS Code와 JetBrains에서 작동하며 Ollama로 로컬 모델을 사용할 수 있습니다(Cline의 JetBrains 플러그인은 무료지만 오픈소스는 아닙니다). 터미널 작업만 한다면 Aider도 선택지이지만 PyPI 최신 릴리스(0.86.2)는 2026년 2월 12일, 마지막 커밋은 2026년 5월 22일이어서 유지보수되지 않을 수 있습니다.',
           },
           {
             q: '지금 Cursor는 누가 소유하나요?',
@@ -1691,7 +1691,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Cline과 비교해 Cursor는 가치가 있나요?',
-            a: '에이전트 기능과 호스팅 최첨단 모델을 한 편집기에서 쓰고 싶다면 Cursor Premium(월 $30)을 선택하십시오. 다만 Claude와 GPT 사용량은 API 정가로 별도 청구됩니다. Ollama로 로컬 모델을 실행하거나 이미 비용을 내는 API를 쓰는 무료 오픈소스 VS Code·JetBrains 확장을 원한다면 Cline이 적합합니다. Plus(월 $8)는 Grok Build 자체 모델만 사용할 수 있습니다.',
+            a: '에이전트 기능과 호스팅 최첨단 모델을 한 편집기에서 쓰고 싶다면 Cursor Premium(월 $30)을 선택하십시오. 다만 Claude와 GPT 사용량은 API 정가로 별도 청구됩니다. Ollama로 로컬 모델을 실행하거나 이미 비용을 내는 API를 쓰는 무료 VS Code(오픈소스)·JetBrains 확장을 원한다면 Cline이 적합합니다. Plus(월 $8)는 Grok Build 자체 모델만 사용할 수 있습니다.',
           },
           {
             q: 'Cursor는 이제 Grok Build라고 부르나요?',
