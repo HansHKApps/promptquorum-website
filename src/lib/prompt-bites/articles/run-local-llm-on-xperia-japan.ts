@@ -173,7 +173,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware Guides',
     heroImage: '/images/run-local-llm-on-xperia-japan-overview-hero-de.webp',
     title: 'Kann man auf einem Xperia ein lokales LLM ausführen?',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     seoTitle: 'Lokales LLM auf dem Xperia (2026): Modelle nach RAM',
     metaDescription: 'Lokales LLM auf dem Xperia: RAM der 1er-, 5er- und 10er-Modelle, passende Modelldateien für 6 bis 16 GB und PocketPal AI aus Google Play einrichten.',
     publishDate: '2026-05-27',
@@ -325,6 +325,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'Warum wird mein Xperia heiß oder entlädt sich schnell?',
             a: 'Die Texterzeugung lastet den Chip aus. Nutzen Sie ein kleineres Modell, halten Sie Sitzungen kurz, nehmen Sie bei warmem Gerät eine dicke Hülle ab und pausieren Sie bei einer Temperaturwarnung von Android.',
+          },
+          {
+            q: 'Kann ich eine GGUF-Datei laden, die schon auf dem Smartphone liegt?',
+            a: 'Ja. Laut der [offiziellen PocketPal-Anleitung](https://github.com/a-ghorbani/pocketpal-ai#readme) (geprüft am 19. Dezember 2026) fügen Sie im Menü (☰) unter „Models“ über „+“ ein Modell von Hugging Face oder aus dem Gerätespeicher hinzu. Prüfen Sie die Lizenz der Quelle und wählen Sie eine Größe, die in den freien RAM passt.',
+          },
+          {
+            q: 'Nutzt PocketPal AI die GPU oder NPU des Snapdragon?',
+            a: 'Laut [Entwickler](https://github.com/a-ghorbani/pocketpal-ai#readme) (geprüft am 19. Dezember 2026) unterstützt die App unter Android neben der CPU auch die Adreno-GPU (OpenCL) und die Hexagon-NPU von Qualcomm und weicht aus, wenn ein Weg nicht verfügbar ist. Bei welchen Xperia-Modellen und Modelldateien das greift, steht dort nicht; messen Sie das Tempo mit der Benchmark-Funktion der App.',
           },
         ],
       },
@@ -497,7 +505,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware Guides',
     heroImage: '/images/run-local-llm-on-xperia-japan-overview-hero-ja.webp',
     title: 'XperiaでローカルLLMを動かせる？',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     seoTitle: 'XperiaでローカルLLM：RAM別の対応モデル【2026年】',
     metaDescription: 'XperiaでローカルLLMを動かす方法。1・5・10シリーズのRAM容量、6〜16 GBに合うモデルファイル、Google PlayからのPocketPal AI導入手順を解説します。',
     publishDate: '2026-05-27',
@@ -649,6 +657,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'Xperiaが熱くなる、電池の減りが速いのはなぜですか？',
             a: '文章の生成はチップを使い続けるためです。小さいモデルを使い、短時間で区切り、熱いときは厚いケースを外し、Androidの温度警告が出たら休ませてください。',
+          },
+          {
+            q: '端末に保存済みのGGUFファイルは読み込めますか？',
+            a: 'はい。[PocketPalの公式説明](https://github.com/a-ghorbani/pocketpal-ai#readme)（2026年12月19日確認）によると、メニュー（☰）の「Models」で「+」を押すと、Hugging Faceのほか端末内のファイルからもモデルを追加できます。入手元のライセンスを確認し、空きRAMに収まるサイズを選んでください。',
+          },
+          {
+            q: 'PocketPal AIはSnapdragonのGPUやNPUを使いますか？',
+            a: '[開発者の説明](https://github.com/a-ghorbani/pocketpal-ai#readme)（2026年12月19日確認）では、AndroidでCPUに加えてAdreno GPU（OpenCL）とQualcommのHexagon NPUに対応し、使えない場合は自動で切り替えます。どのXperiaとモデルの組み合わせで有効になるかは記載がないため、アプリのベンチマーク機能で実際の速度を確かめてください。',
           },
         ],
       },
@@ -1307,7 +1323,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Hardware Guides',
     heroImage: '/images/run-local-llm-on-xperia-japan-overview-hero-ko.webp',
     title: 'Xperia 스마트폰에서 로컬 LLM을 실행할 수 있습니까?',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     seoTitle: 'Xperia 로컬 LLM(2026): RAM별로 쓸 수 있는 모델',
     metaDescription: 'Xperia에서 로컬 LLM 실행하기: 1·5·10 시리즈의 RAM 용량, 6~16 GB에 맞는 모델 파일, Google Play의 PocketPal AI 설정 방법을 안내합니다.',
     publishDate: '2026-05-27',
@@ -1459,6 +1475,14 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'Xperia가 뜨거워지거나 배터리가 빨리 닳는 이유는 무엇입니까?',
             a: '텍스트 생성이 칩을 계속 사용하기 때문입니다. 더 작은 모델을 쓰고, 짧게 나눠 사용하고, 뜨거우면 두꺼운 케이스를 벗기며, Android 온도 경고가 뜨면 잠시 멈추십시오.',
+          },
+          {
+            q: '휴대전화에 이미 저장한 GGUF 파일을 불러올 수 있습니까?',
+            a: '예. [PocketPal 공식 안내](https://github.com/a-ghorbani/pocketpal-ai#readme)(2026년 12월 19일 확인)에 따르면 메뉴(☰)의 Models에서 +를 눌러 Hugging Face뿐 아니라 휴대전화 저장 공간의 파일도 추가할 수 있습니다. 파일을 받은 곳의 라이선스를 확인하고 여유 RAM에 들어가는 크기를 고르십시오.',
+          },
+          {
+            q: 'PocketPal AI는 Snapdragon의 GPU나 NPU를 사용합니까?',
+            a: '[개발자 안내](https://github.com/a-ghorbani/pocketpal-ai#readme)(2026년 12월 19일 확인)에 따르면 Android에서는 CPU 외에 Adreno GPU(OpenCL)와 Qualcomm Hexagon NPU 경로를 지원하며, 사용할 수 없으면 다른 방식으로 대체합니다. 어떤 Xperia와 모델 조합에서 작동하는지는 밝히지 않으므로 앱의 벤치마크 기능으로 실제 속도를 확인하십시오.',
           },
         ],
       },

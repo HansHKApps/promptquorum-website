@@ -355,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-de.webp',
@@ -657,6 +657,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Beweist eine Quellenangabe, dass die Antwort stimmt?',
             a: 'Nein. Sie zeigt, welche Textstelle die App genutzt hat; öffnen Sie sie und prüfen Sie, ob sie den Satz wirklich stützt. PromptQuorum hat die Genauigkeit der Quellenangaben nicht getestet.',
           },
+          {
+            q: 'Funktioniert AI Notebook mit deutschen Dokumenten?',
+            a: 'Die Oberfläche gibt es laut README nur auf Englisch und Tschechisch; die lokale Spracherkennung umfasst Deutsch. Meta führt Deutsch als offiziell unterstützte Sprache von Llama 3.2, der Familie des Standard-Chatmodells. Die Modellkarte von nomic-embed-text v1.5, dem Embedding-Modell hinter der Suche, nennt dagegen nur Englisch (beide geprüft am 19. Dezember 2026). PromptQuorum hat Deutsch nicht getestet: Stellen Sie einige Fragen, deren Antworten Sie kennen, und prüfen Sie die zitierten Stellen.',
+          },
         ],
       },
       verdict: {
@@ -677,6 +681,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — Ankündigung des neuen Namens vom 16. Juli 2026.',
           '[Open Notebook](https://github.com/lfnovo/open-notebook) — README und MIT-Lizenz des Projekts, das AI Notebook angeregt hat.',
           '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — die optionale Websuche und der aufgerufene Dienst.',
+          '[Modellkarte Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — offiziell unterstützte Sprachen (geprüft am 19. Dezember 2026).',
+          '[Modellkarte nomic-embed-text v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) — Sprachangabe des Embedding-Modells (geprüft am 19. Dezember 2026).',
         ],
       },
       relatedReading: {
@@ -1727,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-ja.webp',
@@ -2028,6 +2034,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '引用があれば回答は正しいといえますか？',
             a: 'いいえ。引用はアプリが使った箇所を示すだけです。開いて、その文を本当に裏づけているか確認してください。PromptQuorumは引用の正確さをテストしていません。',
           },
+          {
+            q: 'AI Notebookは日本語の文書で使えますか？',
+            a: 'そのままの設定で十分に使えるかは確認されていません。READMEによると画面は英語とチェコ語のみで、ローカルの言語判定にも日本語は含まれません。既定のチャットモデルが属するLlama 3.2について、Metaが公式サポートする言語に日本語はなく、検索を担う埋め込みモデルnomic-embed-text v1.5のモデルカードの言語表記は英語だけです（いずれも2026年12月19日確認）。READMEには入力欄のモデル切り替えと、別の埋め込みモデルでの再インデックスが記載されています。PromptQuorumは日本語でのテストをしていないため、答えを知っている質問で引用箇所を確認してください。',
+          },
         ],
       },
       verdict: {
@@ -2048,6 +2058,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — 2026年7月16日の名称変更の発表。',
           '[Open Notebook](https://github.com/lfnovo/open-notebook) — AI Notebookの着想元プロジェクトのREADMEとMITライセンス。',
           '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — 任意のWeb検索と呼び出し先のサービス。',
+          '[Llama 3.2モデルカード](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 公式サポート言語（2026年12月19日確認）。',
+          '[nomic-embed-text v1.5モデルカード](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) — 埋め込みモデルの言語表記（2026年12月19日確認）。',
         ],
       },
       relatedReading: {
@@ -2411,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-14',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/ai-notebook-review-hero-ko.webp',
@@ -2712,6 +2724,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '인용이 있으면 답변이 맞는 건가요?',
             a: '아닙니다. 인용은 앱이 어떤 구절을 사용했는지 보여줄 뿐입니다. 열어서 그 문장을 실제로 뒷받침하는지 확인하세요. PromptQuorum은 인용 정확도를 테스트하지 않았습니다.',
           },
+          {
+            q: 'AI Notebook을 한국어 문서에 쓸 수 있나요?',
+            a: '기본 설정만으로 충분한지는 확인되지 않았습니다. README에 따르면 인터페이스는 영어와 체코어뿐이며, 로컬 언어 감지 대상에도 한국어는 없습니다. 기본 채팅 모델 계열인 Llama 3.2의 Meta 공식 지원 언어에 한국어는 포함되지 않고, 검색에 쓰이는 임베딩 모델 nomic-embed-text v1.5의 모델 카드에는 언어가 영어로만 표시되어 있습니다(모두 2026년 12월 19일 확인). README에는 입력창의 모델 선택과 다른 임베딩 모델을 사용한 재색인이 안내되어 있습니다. PromptQuorum은 한국어를 테스트하지 않았으므로, 답을 아는 질문을 던져 인용된 구절을 확인하세요.',
+          },
         ],
       },
       verdict: {
@@ -2732,6 +2748,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Google: NotebookLM → Gemini Notebook](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) — 2026년 7월 16일 이름 변경 발표.',
           '[Open Notebook](https://github.com/lfnovo/open-notebook) — AI Notebook에 영감을 준 프로젝트의 README와 MIT 라이선스.',
           '[WebSearch.swift](https://github.com/lukoplt/AI-notebook/blob/main/Sources/AINotebookCore/Providers/WebSearch.swift) — 선택형 웹 검색과 호출하는 서비스.',
+          '[Llama 3.2 모델 카드](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 공식 지원 언어 (2026년 12월 19일 확인).',
+          '[nomic-embed-text v1.5 모델 카드](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) — 임베딩 모델의 언어 표시 (2026년 12월 19일 확인).',
         ],
       },
       relatedReading: {
