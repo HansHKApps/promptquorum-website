@@ -1320,7 +1320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'Où l’obtenir': '[Politique de confidentialité de Compass](https://github.com/CamouLabs/Compass#privacy-policy) (une section du README du dépôt)',
           },
         ],
-        note: 'Version testée : 6.1, sortie le 20 août 2026 avec la mention « Better UI ». La version 6.0 (11 août 2026) a ajouté un mode réflexion qui montre les étapes de réflexion, de recherche et de réponse, des réponses plus courtes, des sources compactes et une recherche web renforcée. La fiche présentait l’appli comme gratuite, sans achat intégré.',
+        note: 'Version examinée : 6.1, sortie le 20 août 2026 avec la mention « Better UI ». La version 6.0 (11 août 2026) a ajouté un mode réflexion qui montre les étapes de réflexion, de recherche et de réponse, des réponses plus courtes, des sources compactes et une recherche web renforcée. La fiche présentait l’appli comme gratuite, sans achat intégré.',
       },
       alternativesNow: {
         id: 'alternatives-now',
