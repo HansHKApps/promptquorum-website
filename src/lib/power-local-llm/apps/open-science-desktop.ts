@@ -3,6 +3,8 @@
 // Added 2026-11-17 from PromptQuorum's own research (not hands-on tested). No maker outreach: independent PromptQuorum entry; no founder-review badge.
 // Sources read 2026-11-17: official website (openedscience.com home, /download/, /docs/, /ai4s-research/, /open-science-desktop-vs-openscience/), GitHub repository
 // ai4s-research/open-science (API metadata, README on the default branch "master", LICENSE head, Releases API incl. v0.7.3 asset list and release notes, commits).
+// Refreshed 2026-12-19: latest release v0.7.4 (2026-12-10), pushed_at 2026-12-14; download page lists v0.7.4; docs page still shows unsigned-build text;
+// bundled OpenCode Zen is a built-in free cloud provider (apps/desktop/src/lib/zenModels.ts); custom endpoint setting covers local Ollama.
 // Notes:
 // - No existing tile under another name: searched src/lib/power-local-llm and docs for "open science", "openedscience", "ai4s", "openscience" (nothing).
 // - NAME COLLISION: "OpenScience" by Synthetic Sciences is a different, independent Apache-2.0 project (npm/npx CLI that opens a browser workspace), per the maker's own comparison page. Not this app.
@@ -33,7 +35,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free', // app is free; model-provider usage is billed by the provider the user connects
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no requirement stated; depends on the model/provider connected
-  stars: 2104,
+  stars: 2149,
   addedDate: '2026-11-17',
   status: 'listed',
   uses: ['chat', 'agent', 'docs'],
@@ -43,7 +45,7 @@ export const app: ToolRecord = {
     web: 'https://openedscience.com',
   },
   installEffort: 'installer',
-  installEvidence: 'On 2026-11-17 the GitHub release v0.7.3 listed Open.Science_0.7.3_aarch64.dmg and _x64.dmg (macOS), Open.Science_0.7.3_x64-setup.exe and _x64_en-US.msi (Windows), and .deb/.rpm packages for x86_64 and ARM64 (Linux). The website download page links the same installers. A terminal-only osd CLI archive and a no-root install script also exist.',
+  installEvidence: 'On 2026-12-19 the GitHub release v0.7.4 listed Open.Science_0.7.4_aarch64.dmg and _x64.dmg (macOS), Open.Science_0.7.4_x64-setup.exe and _x64_en-US.msi (Windows), and .deb/.rpm packages for x86_64 and ARM64 (Linux). The website download page links the same installers. A terminal-only osd CLI archive and a no-root install script also exist.',
   mcpSupport: true,
   tagline: {
     en: 'Free desktop AI research workbench with agent chat, notebooks, figures and reports, local project folders and your own model provider.',
@@ -58,13 +60,13 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'open-science-desktop-review',
   pqReview: {
-    date: '2026-11-17',
-    version: '0.7.3',
-    versionSourceUrl: 'https://github.com/ai4s-research/open-science/releases/tag/v0.7.3',
+    date: '2026-12-19',
+    version: '0.7.4',
+    versionSourceUrl: 'https://github.com/ai4s-research/open-science/releases/tag/v0.7.4',
   },
   hqCountry: 'SG',
   hqCountrySource: 'https://openedscience.com/ai4s-research/',
-  lastVerifiedDate: '2026-11-17',
-  lastUpstreamUpdate: '2026-11-17', // GitHub pushed_at 2026-11-17T10:22Z (API, 2026-11-17); latest release v0.7.3 published 2026-11-16
-  lastUpstreamUpdateSource: 'https://github.com/ai4s-research/open-science (last commit 2026-11-17; latest release v0.7.3 on 2026-11-16)',
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-14', // GitHub pushed_at 2026-12-14T05:49Z (API, 2026-12-19); latest release v0.7.4 published 2026-12-10
+  lastUpstreamUpdateSource: 'https://github.com/ai4s-research/open-science (last push 2026-12-14; latest release v0.7.4 on 2026-12-10)',
 }

@@ -1,9 +1,9 @@
 // Open Science Desktop Review: free MIT desktop AI research workbench (bring your own model provider)
 // Slug: open-science-desktop-review
 // Companion to: local-deep-research-review, vane-review, cherry-studio-ai-desktop-client-2026, anythingllm-review
-// Sources (all read 2026-11-17, no hands-on testing): maker website (home, download, docs, ai4s-research sponsor page, comparison page), GitHub repository
-// ai4s-research/open-science (README on master, LICENSE head, Releases API incl. v0.7.3 assets and notes, commits). The request came from the site owner, not from the maker.
-// Last upstream update 2026-11-17 (last commit; latest release v0.7.3 on 2026-11-16) => no stale warning.
+// Sources (read 2026-11-17 and 2026-12-19, no hands-on testing): maker website (home, download, docs, ai4s-research sponsor page, comparison page), GitHub repository
+// ai4s-research/open-science (README on master, LICENSE head, Releases API incl. v0.7.4 assets and notes, commits; settings texts and model_probe.rs at v0.7.4; opencode.ai/docs/zen). The request came from the site owner, not from the maker.
+// Last upstream update 2026-12-14 (pushed_at; latest release v0.7.4 on 2026-12-10) => no stale warning.
 // Theme: 'Local AI Agents & Tool Use' (agent workbench). HQ: Singapore (sponsor page). No privacy policy page exists on the site.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -20,14 +20,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-en.webp',
     title: 'Open Science Desktop Review: Free AI Research Workbench for Your Own Files',
     seoTitle: 'Open Science Desktop Review: Free AI Research Workbench',
     intro:
-      'Open Science Desktop (formerly Open Science) is a free, MIT-licensed desktop app for macOS, Windows and Linux. It bundles an AI agent workbench for research: literature searches, code, notebooks, figures and reports, with project files and run history kept in local folders. You connect your own model provider, so the model itself usually runs in the cloud unless you point the app at a local endpoint. This review is based on the maker\'s website, the GitHub repository, its README and the release pages. PromptQuorum has not installed or tested the app.',
+      'Open Science Desktop (formerly Open Science) is a free, MIT-licensed desktop app for macOS, Windows and Linux. It bundles an AI agent workbench for research: literature searches, code, notebooks, figures and reports, with project files and run history kept in local folders. You can use built-in free cloud models from OpenCode Zen, add your own provider key, or point the app at a local endpoint such as Ollama. This review is based on the maker\'s website, the GitHub repository, its README and the release pages. PromptQuorum has not installed or tested the app.',
     metaDescription:
       'Open Science Desktop review: free, MIT-licensed AI research workbench for macOS, Windows and Linux. Your own model, local files, privacy limits.',
     twitterDescription:
@@ -48,7 +48,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Open Science Desktop is a free, MIT-licensed desktop app for macOS, Windows and Linux that runs an AI agent over your own project folders to search literature, run code and notebooks, and produce figures and reports.** It does not include a model: you add a provider key or endpoint, so what leaves your machine depends on that choice. The maker calls it beta research tooling.',
+      '**Open Science Desktop is a free, MIT-licensed desktop app whose AI agent searches literature, runs code and notebooks and writes reports from your project folders.** It ships no local model: you choose a free cloud model, your own key or a local endpoint.',
     quickAnswerTop: {
       en: {
         question: 'What is Open Science Desktop and who is it for?',
@@ -58,10 +58,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Platforms: macOS 13+, Windows 10/11 x64, Linux (.deb and .rpm).',
           'Price: the app is free; model-provider usage is billed by the provider.',
           'License: MIT (LICENSE file in the repository).',
-          'Bundles an OpenCode agent runtime; bring your own provider or endpoint.',
+          'Bundles an OpenCode agent runtime; free cloud, own-key or local models.',
           'Beta software in active development.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -94,8 +94,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Installers are published for macOS, Windows and Linux; the latest release is v0.7.3.',
-          'The app is free under the MIT license; you pay your model provider for usage.',
+          'Installers are published for macOS, Windows and Linux; the latest release is v0.7.4.',
+          'The app is free under the MIT license; built-in free cloud models exist, and paid providers bill their own usage.',
           'The agent asks for approval before running commands, deleting files, installing dependencies or using the network.',
           'The maker describes it as beta research tooling and says outputs must be verified before use.',
           'PromptQuorum has not tested the app, so every capability below is a maker statement.',
@@ -112,7 +112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Overview',
         content: [
           '**Open Science Desktop turns a research request into a plan, local execution and a set of linked outputs inside one desktop app.**',
-          `The repository belongs to the ai4s-research organisation, which describes itself as sponsored and primarily maintained by APEVON TECHNOLOGIES PTE. LTD. (Singapore). The project was created on GitHub in July 2026, has more than ${ST.en('open-science-desktop', 'bare')} stars and was previously called Open Science. Version 0.7.3 was released on 16 November 2026 and the repository had a commit on 17 November 2026, so development is ongoing and no stale-project warning applies.`,
+          `The repository belongs to the ai4s-research organisation, which describes itself as sponsored and primarily maintained by APEVON TECHNOLOGIES PTE. LTD. (Singapore). The project was created on GitHub in July 2026, has more than ${ST.en('open-science-desktop', 'bare')} stars and was previously called Open Science. The latest release, v0.7.4, is dated 10 December 2026, and the last push to the repository was on 14 December 2026, so development is ongoing and no stale-project warning applies.`,
           'The app is built with Tauri 2 and React and starts a bundled OpenCode runtime in the background, separate from any OpenCode setup you already have. The README says it is a working desktop MVP in active development, and the maker calls it beta research tooling.',
           'The maker describes it as an open-source desktop alternative to Claude Science and similar workbenches, and its README claims first place on the ResearchClawBench leaderboard. PromptQuorum has not compared it with other tools and has not checked that ranking.',
           'A different project called OpenScience, from Synthetic Sciences, is an independent Apache-2.0 command-line tool that opens a browser workspace. The maker\'s own comparison page says the two are separate projects. This review covers only Open Science Desktop.',
@@ -123,7 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'How to Get It',
         content: [
           '**You install Open Science Desktop with a normal installer from GitHub Releases, which the maker\'s download page also links.**',
-          'The v0.7.3 release lists .dmg files for Apple Silicon and Intel Macs, a Windows .exe setup file plus an .msi for IT-managed deployment, and .deb and .rpm packages for x86_64 and ARM64 Linux. The README says the macOS packages are signed and notarized, while the Windows and Linux builds are not signed yet. Pick one Windows format and stay on it.',
+          'The v0.7.4 release lists .dmg files for Apple Silicon and Intel Macs, a Windows .exe setup file plus an .msi for IT-managed deployment, and .deb and .rpm packages for x86_64 and ARM64 Linux. The README says the macOS packages are signed and notarized, while the Windows and Linux builds are not signed yet. Pick one Windows format and stay on it.',
         ],
         columns: ['Platform', 'How to get it'],
         rows: [
@@ -134,7 +134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Platform': '[Website](https://openedscience.com)', 'How to get it': 'Official site with [download page](https://openedscience.com/download/) and [docs](https://openedscience.com/docs/)' },
           { 'Platform': 'Privacy policy', 'How to get it': 'No policy page found; see the Privacy section' },
         ],
-        note: 'Normal users should use the installers. Building from source needs Node.js, pnpm, Rust and the Tauri prerequisites. The app needs a model provider key or endpoint before the agent can answer.',
+        note: 'Normal users should use the installers. Building from source needs Node.js, pnpm, Rust and the Tauri prerequisites. The agent needs a model: a built-in free one, a provider key or a local endpoint. The release notes say there is no in-app auto-update, so download new versions from GitHub Releases.',
       },
       features: {
         id: 'features',
@@ -152,6 +152,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Browser control through your own Chrome profile, and computer use of desktop apps through accessibility APIs.',
           'An opt-in gateway that serves the same interface to a browser or phone, and an osd command for headless servers and scripts.',
           'Interface languages: English, Simplified Chinese, Japanese, Spanish, German, French and Korean.',
+          'Local models: the custom endpoint setting accepts a local Ollama server (default address 127.0.0.1:11434/v1, no key needed) or an OpenAI- or Anthropic-compatible server, and can fetch its model list.',
+          'Version 0.7.4 is mainly a fix release: terminals follow the accounts chosen in Settings, and the browser client is easier to use on a phone.',
         ],
       },
       privacy: {
@@ -162,6 +164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'The README says command execution, file deletion, dependency installation and remote connections are approved by the user, and that provider credentials are stored in app-private runtime configuration. It also says Settings contains a plain-language data-flow view of what can be sent to the selected provider. The osd command has a setting called full approval that turns these prompts off, and the maker says it is a deliberate choice, not a default.',
           'Two features widen what the agent can reach. Browser control uses your real Chrome profile with its logins, and computer use can read and operate apps on your screen. The remote-access gateway is off by default and listens on the local machine until you opt in.',
           'No privacy policy, terms or imprint page was found on the maker\'s website. The sponsor page names a contact address for privacy questions, and whether the app sends telemetry or analytics is not stated in the sources read.',
+          'The built-in free models come from [OpenCode Zen](https://opencode.ai/docs/zen), a cloud service of the OpenCode team, so prompts sent to them leave your computer. Its documentation says the models are hosted in the US and EU and that providers generally do not retain data or train on it, with listed exceptions: some free models may use collected data to improve the model during their free period. Read the entry for the model you pick, and do not send confidential research to a free model without checking it.',
         ],
       },
       whoShouldUse: {
@@ -183,13 +186,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Open Science Desktop is not a fit for everyone, and several details remain unverified.**',
         ],
         items: [
-          'Not a fit: anyone who needs a fully offline tool without connecting any model provider.',
+          'Not a fit: anyone who needs a confirmed fully offline tool. PromptQuorum has not checked whether the app works with no internet connection, even with a local model.',
           'Not a fit: users who need signed Windows or Linux installers today; the README lists Windows code signing as near-term work.',
-          'Unverified: whether a local model works well through the app. The README mentions custom OpenAI-compatible endpoints, but PromptQuorum did not run one.',
+          'Unverified: how well a local model works in the app. Settings offer a local Ollama endpoint, but PromptQuorum did not run one.',
           'Unverified: the ResearchClawBench ranking and the quality of generated papers, surveys and citations.',
           'Unverified: hardware requirements beyond the operating system, account requirements and telemetry.',
           'Unverified: a privacy policy. None was found, so the privacy statements here come from the README.',
-          'Unverified: the maker\'s website lists v0.7.2 and an unsigned-macOS workaround, while GitHub shows v0.7.3 and signed macOS builds. This review follows GitHub.',
+          'Unverified: the maker\'s docs page still describes unsigned-build warnings and a macOS workaround, and the download page says the Linux packages are x86_64 only. GitHub says macOS builds are signed and release v0.7.4 also lists ARM64 Linux packages. This review follows GitHub.',
           'Unverified: the repository license shows as Other on GitHub; the MIT text comes from the LICENSE file, and bundled third-party skills keep their own licenses.',
         ],
       },
@@ -202,7 +205,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Tool', 'Noted in sources'],
         rows: [
-          { 'Tool': 'Open Science Desktop', 'Noted in sources': 'MIT desktop workbench; bring your own model' },
+          { 'Tool': 'Open Science Desktop', 'Noted in sources': 'MIT desktop workbench; free cloud, own-key or local models' },
           { 'Tool': 'Local Deep Research', 'Noted in sources': 'Self-hosted cited research agent; local or cloud LLMs' },
           { 'Tool': 'Vane', 'Noted in sources': 'Self-hosted answering engine with cited answers' },
           { 'Tool': 'Cherry Studio', 'Noted in sources': 'Agent-based desktop app with many providers and MCP' },
@@ -220,7 +223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does it run models on my computer?',
-            a: 'Not by itself. It bundles an agent runtime, not a model, and you add a provider key or endpoint. The README mentions custom OpenAI-compatible endpoints, but PromptQuorum did not test a local model.',
+            a: 'Not by itself: no local model is included. You can point it at a local Ollama server or another OpenAI- or Anthropic-compatible endpoint through the custom endpoint setting. PromptQuorum did not test a local model.',
           },
           {
             q: 'Is it the same as OpenScience from Synthetic Sciences?',
@@ -232,7 +235,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How often is it updated?',
-            a: 'The releases page shows v0.7.0 on 26 October, v0.7.1 on 29 October, v0.7.2 on 7 November and v0.7.3 on 16 November 2026, so four releases shipped within about three weeks.',
+            a: 'The releases page shows v0.7.0 on 26 October, v0.7.1 on 29 October, v0.7.2 on 7 November, v0.7.3 on 16 November and v0.7.4 on 10 December 2026. The app does not update itself, so you download each new version from GitHub.',
+          },
+          {
+            q: 'Who makes Open Science Desktop, and what is APEVON?',
+            a: 'The repository belongs to the ai4s-research organisation. Its page says it is sponsored and primarily maintained by APEVON TECHNOLOGIES PTE. LTD. in Singapore, and several core maintainers are APEVON team members.',
+          },
+          {
+            q: 'Which interface languages does it have?',
+            a: 'The README lists English, Simplified Chinese, Japanese, Spanish, German, French and Korean. Portuguese (Brazil) and Arabic are registered but cannot be selected yet.',
           },
         ],
       },
@@ -256,7 +267,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Comparison with OpenScience](https://openedscience.com/open-science-desktop-vs-openscience/) — maker\'s note that the two projects are independent.',
           '[GitHub repository](https://github.com/ai4s-research/open-science) — README, capabilities, safety and privacy section, star count and commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — MIT license text.',
-          '[Release v0.7.3](https://github.com/ai4s-research/open-science/releases/tag/v0.7.3) — latest release, assets and release notes.',
+          '[Release v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — latest release, assets and release notes.',
+          '[OpenCode Zen documentation](https://opencode.ai/docs/zen) — hosting, retention and training terms of the built-in cloud models.',
+          '[Settings texts in v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — custom endpoint and local Ollama option.',
         ],
       },
       relatedReading: {
@@ -276,14 +289,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-de.webp',
     title: 'Open Science Desktop im Test: kostenlose KI-Forschungsumgebung für Ihre eigenen Dateien',
     seoTitle: 'Open Science Desktop im Test: KI-Forschungsumgebung',
     intro:
-      'Open Science Desktop (früher Open Science) ist eine kostenlose Desktop-App unter MIT-Lizenz für macOS, Windows und Linux. Sie bündelt eine Agenten-Arbeitsumgebung für die Forschung: Literatursuche, Code, Notebooks, Abbildungen und Berichte, wobei Projektdateien und Ausführungsverlauf in lokalen Ordnern bleiben. Sie verbinden Ihren eigenen Modellanbieter, daher läuft das Modell meist in der Cloud, sofern Sie die App nicht auf einen lokalen Endpunkt verweisen. Dieser Test stützt sich auf die Website des Herstellers, das GitHub-Repository, die README und die Release-Seiten. PromptQuorum hat die App weder installiert noch getestet.',
+      'Open Science Desktop (früher Open Science) ist eine kostenlose Desktop-App unter MIT-Lizenz für macOS, Windows und Linux. Sie bündelt eine Agenten-Arbeitsumgebung für die Forschung: Literatursuche, Code, Notebooks, Abbildungen und Berichte, wobei Projektdateien und Ausführungsverlauf in lokalen Ordnern bleiben. Sie können integrierte kostenlose Cloud-Modelle von OpenCode Zen nutzen, einen eigenen Anbieterschlüssel eintragen oder die App auf einen lokalen Endpunkt wie Ollama verweisen. Dieser Test stützt sich auf die Website des Herstellers, das GitHub-Repository, die README und die Release-Seiten. PromptQuorum hat die App weder installiert noch getestet.',
     metaDescription:
       'Open Science Desktop im Test: kostenlose KI-Forschungsumgebung (MIT) für macOS, Windows und Linux. Eigenes Modell, lokale Dateien, Datenschutzgrenzen.',
     twitterDescription:
@@ -304,7 +317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Open Science Desktop ist eine kostenlose Desktop-App unter MIT-Lizenz für macOS, Windows und Linux, in der ein KI-Agent auf Ihren Projektordnern Literatur sucht, Code und Notebooks ausführt und Abbildungen sowie Berichte erstellt.** Ein Modell ist nicht enthalten: Sie tragen einen Anbieterschlüssel oder Endpunkt ein, daher hängt es von dieser Wahl ab, was Ihren Rechner verlässt. Der Hersteller nennt die App Beta-Forschungswerkzeug.',
+      '**Open Science Desktop ist eine kostenlose Desktop-App (MIT), deren KI-Agent in Ihren Projektordnern Literatur sucht, Code ausführt und Berichte erstellt.** Ein lokales Modell ist nicht enthalten: Sie wählen ein Gratis-Cloud-Modell, einen eigenen Schlüssel oder einen lokalen Endpunkt.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Open Science Desktop, und für wen ist es gedacht?',
@@ -314,10 +327,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Plattformen: macOS 13+, Windows 10/11 x64, Linux (.deb und .rpm).',
           'Preis: Die App ist kostenlos; die Nutzung des Modellanbieters berechnet der Anbieter.',
           'Lizenz: MIT (LICENSE-Datei im Repository).',
-          'Enthält eine OpenCode-Agenten-Laufzeit; eigener Anbieter oder Endpunkt nötig.',
+          'Enthält eine OpenCode-Agenten-Laufzeit; Gratis-Cloud-, eigene oder lokale Modelle.',
           'Beta-Software in aktiver Entwicklung.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -350,8 +363,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Installer gibt es für macOS, Windows und Linux; das aktuelle Release ist v0.7.3.',
-          'Die App ist unter der MIT-Lizenz kostenlos; die Nutzung bezahlen Sie bei Ihrem Modellanbieter.',
+          'Installer gibt es für macOS, Windows und Linux; das aktuelle Release ist v0.7.4.',
+          'Die App ist unter der MIT-Lizenz kostenlos; es gibt integrierte Gratis-Cloud-Modelle, bezahlte Anbieter rechnen ihre Nutzung selbst ab.',
           'Der Agent fragt nach Ihrer Freigabe, bevor er Befehle ausführt, Dateien löscht, Abhängigkeiten installiert oder das Netzwerk nutzt.',
           'Der Hersteller nennt die App ein Beta-Forschungswerkzeug und weist darauf hin, dass Ergebnisse vor der Verwendung zu prüfen sind.',
           'PromptQuorum hat die App nicht getestet, daher sind alle genannten Fähigkeiten Herstellerangaben.',
@@ -368,7 +381,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Überblick',
         content: [
           '**Open Science Desktop macht aus einer Forschungsanfrage einen Plan, lokale Ausführung und verknüpfte Ergebnisse in einer einzigen Desktop-App.**',
-          `Das Repository gehört zur Organisation ai4s-research, die sich als gesponsert und hauptsächlich betreut von APEVON TECHNOLOGIES PTE. LTD. (Singapur) beschreibt. Das Projekt wurde im Juli 2026 auf GitHub angelegt, hat mehr als ${ST.de('open-science-desktop', 'bare')} Sterne und hieß früher Open Science. Version 0.7.3 erschien am 16. November 2026, und das Repository hatte am 17. November 2026 einen Commit; die Entwicklung läuft also weiter, und eine Warnung vor einem verwaisten Projekt entfällt.`,
+          `Das Repository gehört zur Organisation ai4s-research, die sich als gesponsert und hauptsächlich betreut von APEVON TECHNOLOGIES PTE. LTD. (Singapur) beschreibt. Das Projekt wurde im Juli 2026 auf GitHub angelegt, hat mehr als ${ST.de('open-science-desktop', 'bare')} Sterne und hieß früher Open Science. Das neueste Release v0.7.4 stammt vom 10. Dezember 2026, der letzte Push ins Repository vom 14. Dezember 2026; die Entwicklung läuft also, und eine Warnung vor einem ruhenden Projekt gilt nicht.`,
           'Die App basiert auf Tauri 2 und React und startet im Hintergrund eine mitgelieferte OpenCode-Laufzeit, getrennt von einer eventuell vorhandenen OpenCode-Einrichtung. Laut README ist sie ein funktionierendes Desktop-MVP in aktiver Entwicklung, und der Hersteller nennt sie ein Beta-Forschungswerkzeug.',
           'Der Hersteller beschreibt sie als quelloffene Desktop-Alternative zu Claude Science und ähnlichen Arbeitsumgebungen, und die README nimmt Platz eins in der Rangliste ResearchClawBench für sich in Anspruch. PromptQuorum hat sie nicht mit anderen Werkzeugen verglichen und die Platzierung nicht geprüft.',
           'Ein anderes Projekt namens OpenScience von Synthetic Sciences ist ein unabhängiges Kommandozeilenwerkzeug unter Apache-2.0, das einen Browser-Arbeitsbereich öffnet. Laut der Vergleichsseite des Herstellers sind beide Projekte getrennt. Dieser Test behandelt nur Open Science Desktop.',
@@ -379,7 +392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'So bekommen Sie die App',
         content: [
           '**Sie installieren Open Science Desktop mit einem normalen Installer von GitHub Releases, den auch die Download-Seite des Herstellers verlinkt.**',
-          'Das Release v0.7.3 listet .dmg-Dateien für Macs mit Apple Silicon und Intel, eine Windows-Setup-Datei (.exe) sowie eine .msi für IT-verwaltete Rollouts und .deb- und .rpm-Pakete für Linux auf x86_64 und ARM64. Laut README sind die macOS-Pakete signiert und notarisiert, die Windows- und Linux-Builds noch nicht signiert. Wählen Sie ein Windows-Format und bleiben Sie dabei.',
+          'Das Release v0.7.4 listet .dmg-Dateien für Macs mit Apple Silicon und Intel, eine Windows-Setup-Datei (.exe) sowie eine .msi für IT-verwaltete Rollouts und .deb- und .rpm-Pakete für Linux auf x86_64 und ARM64. Laut README sind die macOS-Pakete signiert und notarisiert, die Windows- und Linux-Builds noch nicht signiert. Wählen Sie ein Windows-Format und bleiben Sie dabei.',
         ],
         columns: ['Plattform', 'So bekommen Sie sie'],
         rows: [
@@ -390,7 +403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plattform': '[Website](https://openedscience.com)', 'So bekommen Sie sie': 'Offizielle Seite mit [Download-Seite](https://openedscience.com/download/) und [Doku](https://openedscience.com/docs/)' },
           { 'Plattform': 'Datenschutzerklärung', 'So bekommen Sie sie': 'Keine Erklärung gefunden; siehe Abschnitt Datenschutz' },
         ],
-        note: 'Normale Nutzer sollten die Installer verwenden. Der Bau aus dem Quellcode erfordert Node.js, pnpm, Rust und die Tauri-Voraussetzungen. Die App braucht einen Anbieterschlüssel oder Endpunkt, bevor der Agent antworten kann.',
+        note: 'Normale Nutzer sollten die Installer verwenden. Der Bau aus dem Quellcode erfordert Node.js, pnpm, Rust und die Tauri-Voraussetzungen. Der Agent braucht ein Modell: ein integriertes kostenloses, einen Anbieterschlüssel oder einen lokalen Endpunkt. Laut Release-Hinweisen aktualisiert sich die App nicht selbst; neue Versionen laden Sie über GitHub Releases.',
       },
       features: {
         id: 'features',
@@ -408,6 +421,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Browsersteuerung über Ihr eigenes Chrome-Profil und Bedienung von Desktop-Apps über Barrierefreiheits-Schnittstellen.',
           'Ein optionales Gateway, das dieselbe Oberfläche an Browser oder Smartphone liefert, und ein Befehl osd für Server ohne Bildschirm und Skripte.',
           'Oberflächensprachen: Englisch, Vereinfachtes Chinesisch, Japanisch, Spanisch, Deutsch, Französisch und Koreanisch.',
+          'Lokale Modelle: Die Einstellung für eigene Endpunkte akzeptiert einen lokalen Ollama-Server (Standardadresse 127.0.0.1:11434/v1, ohne Schlüssel) oder einen OpenAI- bzw. Anthropic-kompatiblen Server und kann dessen Modellliste abrufen.',
+          'Version 0.7.4 ist vor allem ein Fehlerbehebungs-Release: Terminals folgen den in den Einstellungen gewählten Konten, und der Browser-Client lässt sich auf dem Handy leichter bedienen.',
         ],
       },
       privacy: {
@@ -418,6 +433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Laut README werden Befehlsausführung, Löschen von Dateien, Installieren von Abhängigkeiten und Verbindungen nach außen vom Nutzer freigegeben, und Zugangsdaten des Anbieters liegen in der App-eigenen Laufzeitkonfiguration. Außerdem enthalte Settings eine verständliche Datenfluss-Ansicht dazu, was an den gewählten Anbieter gehen kann. Der Befehl osd kennt eine Einstellung namens volle Freigabe, die diese Abfragen abschaltet; der Hersteller nennt das eine bewusste Entscheidung, keine Voreinstellung.',
           'Zwei Funktionen erweitern, worauf der Agent zugreifen kann. Die Browsersteuerung nutzt Ihr echtes Chrome-Profil samt Anmeldungen, und die Computersteuerung kann Apps auf Ihrem Bildschirm lesen und bedienen. Das Gateway für Fernzugriff ist standardmäßig aus und lauscht nur auf dem lokalen Rechner, bis Sie es aktivieren.',
           'Auf der Website des Herstellers wurde weder eine Datenschutzerklärung noch Nutzungsbedingungen oder ein Impressum gefunden. Die Sponsorenseite nennt eine Kontaktadresse für Datenschutzfragen, und ob die App Telemetrie oder Analysedaten sendet, steht in den gelesenen Quellen nicht.',
+          'Die integrierten kostenlosen Modelle stammen von [OpenCode Zen](https://opencode.ai/docs/zen), einem Cloud-Dienst des OpenCode-Teams; Eingaben an diese Modelle verlassen also Ihren Rechner. Laut dessen Dokumentation werden die Modelle in den USA und der EU betrieben, und die Anbieter speichern in der Regel keine Daten und trainieren nicht damit, mit aufgeführten Ausnahmen: Manche Gratis-Modelle dürfen während der kostenlosen Phase erfasste Daten zur Verbesserung des Modells nutzen. Prüfen Sie den Eintrag zum gewählten Modell, und senden Sie vertrauliche oder personenbezogene Forschungsdaten nicht ungeprüft an ein Gratis-Modell.',
         ],
       },
       whoShouldUse: {
@@ -439,13 +455,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Open Science Desktop passt nicht für alle, und mehrere Details sind nicht überprüft.**',
         ],
         items: [
-          'Nicht geeignet: wer ein vollständig offlinefähiges Werkzeug ohne Anbindung eines Modellanbieters braucht.',
+          'Nicht geeignet: wer ein nachweislich vollständig offlinefähiges Werkzeug braucht. PromptQuorum hat nicht geprüft, ob die App ganz ohne Internet funktioniert, auch nicht mit lokalem Modell.',
           'Nicht geeignet: wer heute signierte Windows- oder Linux-Installer benötigt; die README nennt die Windows-Codesignierung als kurzfristige Aufgabe.',
-          'Nicht überprüft: ob ein lokales Modell über die App gut funktioniert. Die README erwähnt eigene OpenAI-kompatible Endpunkte, PromptQuorum hat aber keinen ausgeführt.',
+          'Nicht überprüft: wie gut ein lokales Modell in der App arbeitet. Die Einstellungen bieten einen lokalen Ollama-Endpunkt, PromptQuorum hat aber keinen ausgeführt.',
           'Nicht überprüft: die Platzierung bei ResearchClawBench und die Qualität erzeugter Paper, Übersichten und Quellenangaben.',
           'Nicht überprüft: Hardwareanforderungen über das Betriebssystem hinaus, Kontopflicht und Telemetrie.',
           'Nicht überprüft: eine Datenschutzerklärung. Es wurde keine gefunden, daher stammen die Datenschutzaussagen hier aus der README.',
-          'Nicht überprüft: Die Website des Herstellers nennt v0.7.2 und einen Workaround für unsigniertes macOS, GitHub zeigt dagegen v0.7.3 und signierte macOS-Builds. Dieser Test folgt GitHub.',
+          'Nicht überprüft: Die Dokumentation des Herstellers beschreibt noch Warnungen für unsignierte Builds samt macOS-Workaround, und die Download-Seite nennt die Linux-Pakete nur für x86_64. Laut GitHub sind die macOS-Builds signiert, und v0.7.4 enthält auch ARM64-Pakete für Linux. Dieser Test folgt GitHub.',
           'Nicht überprüft: Die Repository-Lizenz erscheint auf GitHub als Other; der MIT-Text stammt aus der LICENSE-Datei, und mitgelieferte Skills von Dritten behalten ihre eigenen Lizenzen.',
         ],
       },
@@ -458,7 +474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Werkzeug', 'In den Quellen vermerkt'],
         rows: [
-          { 'Werkzeug': 'Open Science Desktop', 'In den Quellen vermerkt': 'MIT-Desktop-Arbeitsumgebung; eigenes Modell nötig' },
+          { 'Werkzeug': 'Open Science Desktop', 'In den Quellen vermerkt': 'MIT-Desktop-Umgebung; Gratis-Cloud, eigene oder lokale Modelle' },
           { 'Werkzeug': 'Local Deep Research', 'In den Quellen vermerkt': 'Selbst gehosteter Rechercheagent mit Belegen; lokale oder Cloud-LLMs' },
           { 'Werkzeug': 'Vane', 'In den Quellen vermerkt': 'Selbst gehostete Antwortmaschine mit belegten Antworten' },
           { 'Werkzeug': 'Cherry Studio', 'In den Quellen vermerkt': 'Agentenbasierte Desktop-App, viele Anbieter, MCP' },
@@ -476,7 +492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Laufen Modelle auf meinem Rechner?',
-            a: 'Nicht von selbst. Die App bündelt eine Agenten-Laufzeit, kein Modell, und Sie tragen einen Anbieterschlüssel oder Endpunkt ein. Die README erwähnt eigene OpenAI-kompatible Endpunkte, PromptQuorum hat aber kein lokales Modell getestet.',
+            a: 'Nicht von selbst: Ein lokales Modell ist nicht enthalten. Über die Einstellung für eigene Endpunkte können Sie einen lokalen Ollama-Server oder einen anderen OpenAI- oder Anthropic-kompatiblen Endpunkt anbinden. PromptQuorum hat kein lokales Modell getestet.',
           },
           {
             q: 'Ist es dasselbe wie OpenScience von Synthetic Sciences?',
@@ -488,7 +504,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie oft wird es aktualisiert?',
-            a: 'Die Release-Seite zeigt v0.7.0 am 26. Oktober, v0.7.1 am 29. Oktober, v0.7.2 am 7. November und v0.7.3 am 16. November 2026; vier Releases erschienen also innerhalb von etwa drei Wochen.',
+            a: 'Die Release-Seite zeigt v0.7.0 am 26. Oktober, v0.7.1 am 29. Oktober, v0.7.2 am 7. November, v0.7.3 am 16. November und v0.7.4 am 10. Dezember 2026. Die App aktualisiert sich nicht selbst; jede neue Version laden Sie von GitHub.',
+          },
+          {
+            q: 'Wer entwickelt Open Science Desktop, und was ist APEVON?',
+            a: 'Das Repository gehört der Organisation ai4s-research. Laut deren Seite wird sie von APEVON TECHNOLOGIES PTE. LTD. in Singapur gesponsert und hauptsächlich gepflegt; mehrere Kern-Maintainer gehören zum APEVON-Team.',
+          },
+          {
+            q: 'Gibt es eine deutsche Oberfläche?',
+            a: 'Ja. Die README nennt Englisch, vereinfachtes Chinesisch, Japanisch, Spanisch, Deutsch, Französisch und Koreanisch als Oberflächensprachen, und es gibt eine deutsche README. Portugiesisch (Brasilien) und Arabisch sind angelegt, aber noch nicht wählbar.',
           },
         ],
       },
@@ -512,7 +536,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Vergleich mit OpenScience](https://openedscience.com/open-science-desktop-vs-openscience/) — Hinweis des Herstellers, dass beide Projekte unabhängig sind.',
           '[GitHub-Repository](https://github.com/ai4s-research/open-science) — README, Fähigkeiten, Abschnitt zu Sicherheit und Datenschutz, Sternezahl und Commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — Text der MIT-Lizenz.',
-          '[Release v0.7.3](https://github.com/ai4s-research/open-science/releases/tag/v0.7.3) — aktuelles Release, Dateien und Release-Hinweise.',
+          '[Release v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — aktuelles Release, Dateien und Release-Hinweise.',
+          '[Dokumentation zu OpenCode Zen](https://opencode.ai/docs/zen) — Hosting, Speicherung und Trainingsbedingungen der integrierten Cloud-Modelle.',
+          '[Einstellungstexte in v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — eigener Endpunkt und lokale Ollama-Option.',
         ],
       },
       relatedReading: {
@@ -532,14 +558,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-es.webp',
     title: 'Análisis de Open Science Desktop: banco de trabajo de investigación con IA, gratuito y con tus propios archivos',
     seoTitle: 'Open Science Desktop: análisis del banco de trabajo con IA',
     intro:
-      'Open Science Desktop (antes Open Science) es una app de escritorio gratuita, con licencia MIT, para macOS, Windows y Linux. Reúne un banco de trabajo de agentes de IA para investigar: búsquedas bibliográficas, código, cuadernos, figuras e informes, con los archivos del proyecto y el historial de ejecuciones en carpetas locales. Conectas tu propio proveedor de modelos, así que el modelo suele ejecutarse en la nube salvo que apuntes la app a un endpoint local. Este análisis se basa en el sitio web del desarrollador, el repositorio de GitHub, su README y las páginas de versiones. PromptQuorum no ha instalado ni probado la app.',
+      'Open Science Desktop (antes Open Science) es una app de escritorio gratuita, con licencia MIT, para macOS, Windows y Linux. Reúne un banco de trabajo de agentes de IA para investigar: búsquedas bibliográficas, código, cuadernos, figuras e informes, con los archivos del proyecto y el historial de ejecuciones en carpetas locales. Puedes usar modelos gratuitos en la nube de OpenCode Zen ya integrados, añadir tu propia clave de proveedor o apuntar la app a un endpoint local como Ollama. Este análisis se basa en el sitio web del desarrollador, el repositorio de GitHub, su README y las páginas de versiones. PromptQuorum no ha instalado ni probado la app.',
     metaDescription:
       'Análisis de Open Science Desktop: banco de trabajo de IA para investigar, gratuito y con licencia MIT. Tu modelo, archivos locales y privacidad.',
     twitterDescription:
@@ -560,7 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Open Science Desktop es una app de escritorio gratuita, con licencia MIT, para macOS, Windows y Linux que ejecuta un agente de IA sobre tus carpetas de proyecto para buscar bibliografía, ejecutar código y cuadernos y generar figuras e informes.** No incluye ningún modelo: añades una clave o un endpoint de un proveedor, así que lo que sale de tu equipo depende de esa elección. El desarrollador la describe como una herramienta de investigación en beta.',
+      '**Open Science Desktop es una app gratuita con licencia MIT cuyo agente de IA busca bibliografía, ejecuta código y redacta informes en tus carpetas de proyecto.** No incluye modelo local: eliges un modelo gratuito en la nube, tu clave o un endpoint local.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es Open Science Desktop y para quién es?',
@@ -570,10 +596,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Plataformas: macOS 13+, Windows 10/11 x64, Linux (.deb y .rpm).',
           'Precio: la app es gratuita; el uso del proveedor de modelos lo factura el proveedor.',
           'Licencia: MIT (archivo LICENSE del repositorio).',
-          'Incluye un entorno de agentes OpenCode; hay que aportar proveedor o endpoint.',
+          'Incluye un entorno OpenCode; modelos gratis en la nube, con clave o locales.',
           'Software en beta y en desarrollo activo.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -606,8 +632,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Hay instaladores para macOS, Windows y Linux; la última versión es la v0.7.3.',
-          'La app es gratuita con licencia MIT; el uso lo pagas a tu proveedor de modelos.',
+          'Hay instaladores para macOS, Windows y Linux; la última versión es la v0.7.4.',
+          'La app es gratuita con licencia MIT; trae modelos gratuitos en la nube y los proveedores de pago cobran su propio uso.',
           'El agente pide aprobación antes de ejecutar comandos, borrar archivos, instalar dependencias o usar la red.',
           'El desarrollador la describe como una herramienta de investigación en beta y dice que hay que verificar los resultados antes de usarlos.',
           'PromptQuorum no ha probado la app, así que todas las capacidades de abajo son afirmaciones del desarrollador.',
@@ -624,7 +650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumen',
         content: [
           '**Open Science Desktop convierte una petición de investigación en un plan, una ejecución local y un conjunto de resultados vinculados dentro de una sola app de escritorio.**',
-          `El repositorio pertenece a la organización ai4s-research, que se describe como patrocinada y mantenida principalmente por APEVON TECHNOLOGIES PTE. LTD. (Singapur). El proyecto se creó en GitHub en julio de 2026, tiene más de ${ST.es('open-science-desktop', 'bare')} estrellas y antes se llamaba Open Science. La versión 0.7.3 salió el 16 de noviembre de 2026 y el repositorio recibió un commit el 17 de noviembre de 2026, así que el desarrollo continúa y no corresponde un aviso de proyecto abandonado.`,
+          `El repositorio pertenece a la organización ai4s-research, que se describe como patrocinada y mantenida principalmente por APEVON TECHNOLOGIES PTE. LTD. (Singapur). El proyecto se creó en GitHub en julio de 2026, tiene más de ${ST.es('open-science-desktop', 'bare')} estrellas y antes se llamaba Open Science. La última versión, v0.7.4, es del 10 de diciembre de 2026 y el último envío al repositorio fue el 14 de diciembre de 2026, así que el desarrollo sigue activo y no corresponde el aviso de proyecto abandonado.`,
           'La app está hecha con Tauri 2 y React e inicia en segundo plano un entorno OpenCode incluido, separado de cualquier configuración de OpenCode que ya tengas. Según el README, es un MVP de escritorio funcional en desarrollo activo, y el desarrollador lo llama herramienta de investigación en beta.',
           'El desarrollador la describe como una alternativa de escritorio de código abierto a Claude Science y bancos de trabajo similares, y su README afirma ocupar el primer puesto en la clasificación ResearchClawBench. PromptQuorum no la ha comparado con otras herramientas ni ha comprobado esa clasificación.',
           'Otro proyecto llamado OpenScience, de Synthetic Sciences, es una herramienta de línea de comandos independiente con licencia Apache-2.0 que abre un espacio de trabajo en el navegador. La página de comparación del propio desarrollador indica que son proyectos distintos. Este análisis trata solo de Open Science Desktop.',
@@ -635,7 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Cómo conseguirla',
         content: [
           '**Instalas Open Science Desktop con un instalador normal de GitHub Releases, que también enlaza la página de descargas del desarrollador.**',
-          'La versión v0.7.3 incluye archivos .dmg para Mac con Apple Silicon e Intel, un instalador .exe para Windows más un .msi para despliegues gestionados por TI, y paquetes .deb y .rpm para Linux en x86_64 y ARM64. Según el README, los paquetes de macOS están firmados y notarizados, y las compilaciones de Windows y Linux todavía no están firmadas. Elige un formato de Windows y mantenlo.',
+          'La versión v0.7.4 incluye archivos .dmg para Mac con Apple Silicon e Intel, un instalador .exe para Windows más un .msi para despliegues gestionados por TI, y paquetes .deb y .rpm para Linux en x86_64 y ARM64. Según el README, los paquetes de macOS están firmados y notarizados, y las compilaciones de Windows y Linux todavía no están firmadas. Elige un formato de Windows y mantenlo.',
         ],
         columns: ['Plataforma', 'Cómo conseguirla'],
         rows: [
@@ -646,7 +672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': '[Sitio web](https://openedscience.com)', 'Cómo conseguirla': 'Sitio oficial con [descargas](https://openedscience.com/download/) y [documentación](https://openedscience.com/docs/)' },
           { 'Plataforma': 'Política de privacidad', 'Cómo conseguirla': 'No se encontró; consulta la sección de privacidad' },
         ],
-        note: 'Los usuarios normales deben usar los instaladores. Compilar desde el código fuente requiere Node.js, pnpm, Rust y los requisitos de Tauri. La app necesita una clave o un endpoint de proveedor antes de que el agente pueda responder.',
+        note: 'Los usuarios normales deben usar los instaladores. Compilar desde el código fuente requiere Node.js, pnpm, Rust y los requisitos de Tauri. El agente necesita un modelo: uno gratuito integrado, una clave de proveedor o un endpoint local. Las notas de versión indican que no hay actualización automática, así que las versiones nuevas se descargan de GitHub Releases.',
       },
       features: {
         id: 'features',
@@ -664,6 +690,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Control del navegador mediante tu propio perfil de Chrome y uso de apps de escritorio mediante las API de accesibilidad.',
           'Una pasarela opcional que ofrece la misma interfaz a un navegador o al móvil, y un comando osd para servidores sin pantalla y scripts.',
           'Idiomas de la interfaz: inglés, chino simplificado, japonés, español, alemán, francés y coreano.',
+          'Modelos locales: el ajuste de endpoint personalizado admite un servidor Ollama local (dirección por defecto 127.0.0.1:11434/v1, sin clave) o un servidor compatible con OpenAI o Anthropic, y puede obtener su lista de modelos.',
+          'La versión 0.7.4 es sobre todo de correcciones: los terminales usan las cuentas elegidas en Ajustes y el cliente web se maneja mejor en el móvil.',
         ],
       },
       privacy: {
@@ -674,6 +702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'El README dice que la ejecución de comandos, el borrado de archivos, la instalación de dependencias y las conexiones remotas las aprueba el usuario, y que las credenciales del proveedor se guardan en la configuración privada de la app. También dice que Settings incluye una vista en lenguaje sencillo de lo que puede enviarse al proveedor elegido. El comando osd tiene un ajuste llamado aprobación total que desactiva estas confirmaciones; el desarrollador lo presenta como una decisión deliberada, no como valor por defecto.',
           'Dos funciones amplían lo que el agente puede alcanzar. El control del navegador usa tu perfil real de Chrome con sus sesiones iniciadas, y el uso del equipo puede leer y manejar apps en tu pantalla. La pasarela de acceso remoto viene desactivada y escucha solo en la máquina local hasta que la actives.',
           'No se encontró en el sitio del desarrollador ninguna política de privacidad, términos ni aviso legal. La página del patrocinador indica una dirección de contacto para consultas de privacidad, y las fuentes leídas no dicen si la app envía telemetría o analíticas.',
+          'Los modelos gratuitos integrados proceden de [OpenCode Zen](https://opencode.ai/docs/zen), un servicio en la nube del equipo de OpenCode, así que lo que les envías sale de tu equipo. Su documentación dice que los modelos se alojan en EE. UU. y la UE y que los proveedores por lo general no conservan datos ni entrenan con ellos, con excepciones enumeradas: algunos modelos gratuitos pueden usar los datos recogidos para mejorar el modelo durante el periodo gratuito. Lee la entrada del modelo que elijas y no envíes investigación confidencial a un modelo gratuito sin comprobarlo.',
         ],
       },
       whoShouldUse: {
@@ -695,13 +724,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Open Science Desktop no es para todos y varios detalles siguen sin verificar.**',
         ],
         items: [
-          'No encaja: quien necesita una herramienta totalmente sin conexión, sin conectar ningún proveedor de modelos.',
+          'No encaja: quien necesita una herramienta con funcionamiento totalmente sin conexión confirmado. PromptQuorum no ha comprobado si la app funciona sin internet, ni siquiera con un modelo local.',
           'No encaja: quien necesita hoy instaladores firmados de Windows o Linux; el README menciona la firma de código en Windows como trabajo a corto plazo.',
-          'Sin verificar: si un modelo local funciona bien a través de la app. El README menciona endpoints compatibles con OpenAI, pero PromptQuorum no ejecutó ninguno.',
+          'Sin verificar: qué tal funciona un modelo local en la app. Los ajustes ofrecen un endpoint local de Ollama, pero PromptQuorum no ejecutó ninguno.',
           'Sin verificar: la clasificación en ResearchClawBench y la calidad de los artículos, revisiones y citas generados.',
           'Sin verificar: requisitos de hardware más allá del sistema operativo, necesidad de cuenta y telemetría.',
           'Sin verificar: una política de privacidad. No se encontró ninguna, así que las afirmaciones de privacidad de aquí proceden del README.',
-          'Sin verificar: el sitio del desarrollador indica la v0.7.2 y un truco para macOS sin firmar, mientras que GitHub muestra la v0.7.3 y compilaciones de macOS firmadas. Este análisis sigue a GitHub.',
+          'Sin verificar: la documentación del desarrollador aún describe avisos de compilaciones sin firmar y un truco para macOS, y la página de descargas dice que los paquetes Linux son solo x86_64. GitHub indica que las versiones de macOS están firmadas y la v0.7.4 incluye también paquetes Linux ARM64. Este análisis sigue a GitHub.',
           'Sin verificar: la licencia del repositorio aparece como Other en GitHub; el texto MIT procede del archivo LICENSE, y las habilidades de terceros incluidas conservan sus propias licencias.',
         ],
       },
@@ -714,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Herramienta', 'Indicado en las fuentes'],
         rows: [
-          { 'Herramienta': 'Open Science Desktop', 'Indicado en las fuentes': 'Banco de trabajo de escritorio MIT; tu propio modelo' },
+          { 'Herramienta': 'Open Science Desktop', 'Indicado en las fuentes': 'Escritorio MIT; modelos gratis en la nube, con clave o locales' },
           { 'Herramienta': 'Local Deep Research', 'Indicado en las fuentes': 'Agente de investigación autoalojado con citas; LLM locales o en la nube' },
           { 'Herramienta': 'Vane', 'Indicado en las fuentes': 'Motor de respuestas autoalojado con respuestas citadas' },
           { 'Herramienta': 'Cherry Studio', 'Indicado en las fuentes': 'App de escritorio con agentes, muchos proveedores y MCP' },
@@ -732,7 +761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Ejecuta modelos en mi equipo?',
-            a: 'Por sí sola, no. Incluye un entorno de agentes, no un modelo, y tú añades una clave o un endpoint de proveedor. El README menciona endpoints compatibles con OpenAI, pero PromptQuorum no probó un modelo local.',
+            a: 'Por sí sola, no: no incluye un modelo local. Con el ajuste de endpoint personalizado puedes conectar un servidor Ollama local u otro endpoint compatible con OpenAI o Anthropic. PromptQuorum no probó un modelo local.',
           },
           {
             q: '¿Es lo mismo que OpenScience de Synthetic Sciences?',
@@ -744,7 +773,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Con qué frecuencia se actualiza?',
-            a: 'La página de versiones muestra la v0.7.0 el 26 de octubre, la v0.7.1 el 29 de octubre, la v0.7.2 el 7 de noviembre y la v0.7.3 el 16 de noviembre de 2026; cuatro versiones en unas tres semanas.',
+            a: 'La página de versiones muestra la v0.7.0 el 26 de octubre, la v0.7.1 el 29 de octubre, la v0.7.2 el 7 de noviembre, la v0.7.3 el 16 de noviembre y la v0.7.4 el 10 de diciembre de 2026. La app no se actualiza sola: cada versión nueva se descarga de GitHub.',
+          },
+          {
+            q: '¿Quién desarrolla Open Science Desktop y qué es APEVON?',
+            a: 'El repositorio pertenece a la organización ai4s-research. Su página indica que la patrocina y mantiene principalmente APEVON TECHNOLOGIES PTE. LTD., de Singapur, y que varios mantenedores principales son del equipo de APEVON.',
+          },
+          {
+            q: '¿La interfaz está en español?',
+            a: 'Sí. El README enumera inglés, chino simplificado, japonés, español, alemán, francés y coreano como idiomas de la interfaz, y hay un README en español. El portugués de Brasil y el árabe están registrados pero aún no se pueden elegir.',
           },
         ],
       },
@@ -768,7 +805,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Comparación con OpenScience](https://openedscience.com/open-science-desktop-vs-openscience/) — nota del desarrollador de que ambos proyectos son independientes.',
           '[Repositorio de GitHub](https://github.com/ai4s-research/open-science) — README, capacidades, sección de seguridad y privacidad, número de estrellas y commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — texto de la licencia MIT.',
-          '[Versión v0.7.3](https://github.com/ai4s-research/open-science/releases/tag/v0.7.3) — última versión, archivos y notas de la versión.',
+          '[Versión v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — última versión, archivos y notas de la versión.',
+          '[Documentación de OpenCode Zen](https://opencode.ai/docs/zen) — alojamiento, retención y entrenamiento de los modelos en la nube integrados.',
+          '[Textos de Ajustes en la v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — endpoint personalizado y opción de Ollama local.',
         ],
       },
       relatedReading: {
@@ -788,14 +827,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-fr.webp',
     title: 'Test d\'Open Science Desktop : poste de recherche IA gratuit pour vos propres fichiers',
     seoTitle: 'Open Science Desktop : test du poste de recherche IA',
     intro:
-      'Open Science Desktop (anciennement Open Science) est une application de bureau gratuite, sous licence MIT, pour macOS, Windows et Linux. Elle réunit un poste de travail d\'agents IA pour la recherche : recherches bibliographiques, code, notebooks, figures et rapports, avec les fichiers du projet et l\'historique d\'exécution conservés dans des dossiers locaux. Vous connectez votre propre fournisseur de modèles, donc le modèle tourne en général dans le cloud, sauf si vous pointez l\'application vers un point d\'accès local. Ce test s\'appuie sur le site du mainteneur, le dépôt GitHub, son README et les pages de versions. PromptQuorum n\'a ni installé ni testé l\'application.',
+      'Open Science Desktop (anciennement Open Science) est une application de bureau gratuite, sous licence MIT, pour macOS, Windows et Linux. Elle réunit un poste de travail d\'agents IA pour la recherche : recherches bibliographiques, code, notebooks, figures et rapports, avec les fichiers du projet et l\'historique d\'exécution conservés dans des dossiers locaux. Vous pouvez utiliser les modèles cloud gratuits d\'OpenCode Zen intégrés, ajouter votre propre clé de fournisseur ou pointer l\'application vers un point d\'accès local comme Ollama. Ce test s\'appuie sur le site du mainteneur, le dépôt GitHub, son README et les pages de versions. PromptQuorum n\'a ni installé ni testé l\'application.',
     metaDescription:
       'Test d\'Open Science Desktop : poste de recherche IA gratuit sous licence MIT pour macOS, Windows et Linux. Votre modèle, fichiers locaux, confidentialité.',
     twitterDescription:
@@ -816,7 +855,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Open Science Desktop est une application de bureau gratuite, sous licence MIT, pour macOS, Windows et Linux, qui fait travailler un agent IA sur vos dossiers de projet pour chercher de la bibliographie, exécuter du code et des notebooks et produire des figures et des rapports.** Elle n\'inclut aucun modèle : vous ajoutez une clé ou un point d\'accès de fournisseur, donc ce qui quitte votre machine dépend de ce choix. Le mainteneur la qualifie d\'outil de recherche en bêta.',
+      '**Open Science Desktop est une application gratuite (MIT) dont l\'agent IA cherche des publications, exécute du code et rédige des rapports dans vos dossiers de projet.** Aucun modèle local n\'est inclus : modèle cloud gratuit, clé personnelle ou point d\'accès local, au choix.',
     quickAnswerTop: {
       fr: {
         question: 'Qu\'est-ce qu\'Open Science Desktop et à qui s\'adresse-t-il ?',
@@ -826,10 +865,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Plateformes : macOS 13+, Windows 10/11 x64, Linux (.deb et .rpm).',
           'Prix : l\'application est gratuite ; l\'usage du fournisseur de modèles est facturé par celui-ci.',
           'Licence : MIT (fichier LICENSE du dépôt).',
-          'Inclut un environnement d\'agents OpenCode ; fournisseur ou point d\'accès à apporter.',
+          'Environnement OpenCode inclus ; modèles cloud gratuits, à clé ou locaux.',
           'Logiciel en bêta, en développement actif.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -862,8 +901,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Des installateurs existent pour macOS, Windows et Linux ; la dernière version est la v0.7.3.',
-          'L\'application est gratuite sous licence MIT ; vous payez l\'usage à votre fournisseur de modèles.',
+          'Des installateurs existent pour macOS, Windows et Linux ; la dernière version est la v0.7.4.',
+          'L\'application est gratuite sous licence MIT ; des modèles cloud gratuits sont intégrés et les fournisseurs payants facturent leur usage.',
           'L\'agent demande votre accord avant d\'exécuter des commandes, de supprimer des fichiers, d\'installer des dépendances ou d\'utiliser le réseau.',
           'Le mainteneur la décrit comme un outil de recherche en bêta et précise qu\'il faut vérifier les résultats avant de les utiliser.',
           'PromptQuorum n\'a pas testé l\'application : toutes les capacités ci-dessous sont des déclarations du mainteneur.',
@@ -880,7 +919,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Présentation',
         content: [
           '**Open Science Desktop transforme une demande de recherche en plan, en exécution locale et en résultats reliés entre eux, dans une seule application de bureau.**',
-          `Le dépôt appartient à l\'organisation ai4s-research, qui se décrit comme sponsorisée et principalement maintenue par APEVON TECHNOLOGIES PTE. LTD. (Singapour). Le projet a été créé sur GitHub en juillet 2026, compte plus de ${ST.fr('open-science-desktop', 'bare')} étoiles et s\'appelait auparavant Open Science. La version 0.7.3 est sortie le 16 novembre 2026 et le dépôt a reçu un commit le 17 novembre 2026 : le développement se poursuit, aucun avertissement de projet abandonné ne s\'applique.`,
+          `Le dépôt appartient à l\'organisation ai4s-research, qui se décrit comme sponsorisée et principalement maintenue par APEVON TECHNOLOGIES PTE. LTD. (Singapour). Le projet a été créé sur GitHub en juillet 2026, compte plus de ${ST.fr('open-science-desktop', 'bare')} étoiles et s\'appelait auparavant Open Science. La dernière version, v0.7.4, date du 10 décembre 2026 et le dernier envoi au dépôt du 14 décembre 2026 : le développement se poursuit et l'avertissement de projet à l'abandon ne s'applique pas.`,
           'L\'application est construite avec Tauri 2 et React et lance en arrière-plan un environnement OpenCode fourni, distinct de toute configuration OpenCode que vous auriez déjà. Selon le README, c\'est un MVP de bureau fonctionnel en développement actif, et le mainteneur le qualifie d\'outil de recherche en bêta.',
           'Le mainteneur la présente comme une alternative de bureau open source à Claude Science et à des postes de travail similaires, et son README revendique la première place du classement ResearchClawBench. PromptQuorum ne l\'a pas comparée à d\'autres outils et n\'a pas vérifié ce classement.',
           'Un autre projet nommé OpenScience, de Synthetic Sciences, est un outil en ligne de commande indépendant sous licence Apache-2.0 qui ouvre un espace de travail dans le navigateur. La page de comparaison du mainteneur indique que les deux projets sont distincts. Ce test ne couvre qu\'Open Science Desktop.',
@@ -891,7 +930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Comment l\'obtenir',
         content: [
           '**Vous installez Open Science Desktop avec un installateur classique depuis GitHub Releases, que la page de téléchargement du mainteneur référence aussi.**',
-          'La version v0.7.3 propose des fichiers .dmg pour les Mac Apple Silicon et Intel, un installateur .exe pour Windows et un .msi pour les déploiements gérés par l\'informatique, ainsi que des paquets .deb et .rpm pour Linux en x86_64 et ARM64. Selon le README, les paquets macOS sont signés et notarisés, tandis que les versions Windows et Linux ne sont pas encore signées. Choisissez un format Windows et conservez-le.',
+          'La version v0.7.4 propose des fichiers .dmg pour les Mac Apple Silicon et Intel, un installateur .exe pour Windows et un .msi pour les déploiements gérés par l\'informatique, ainsi que des paquets .deb et .rpm pour Linux en x86_64 et ARM64. Selon le README, les paquets macOS sont signés et notarisés, tandis que les versions Windows et Linux ne sont pas encore signées. Choisissez un format Windows et conservez-le.',
         ],
         columns: ['Plateforme', 'Comment l\'obtenir'],
         rows: [
@@ -902,7 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plateforme': '[Site web](https://openedscience.com)', 'Comment l\'obtenir': 'Site officiel avec [téléchargement](https://openedscience.com/download/) et [documentation](https://openedscience.com/docs/)' },
           { 'Plateforme': 'Politique de confidentialité', 'Comment l\'obtenir': 'Aucune page trouvée ; voir la section confidentialité' },
         ],
-        note: 'Les utilisateurs ordinaires devraient utiliser les installateurs. Compiler depuis les sources demande Node.js, pnpm, Rust et les prérequis de Tauri. L\'application a besoin d\'une clé ou d\'un point d\'accès de fournisseur avant que l\'agent puisse répondre.',
+        note: 'Les utilisateurs ordinaires devraient utiliser les installateurs. Compiler depuis les sources demande Node.js, pnpm, Rust et les prérequis de Tauri. L\'agent a besoin d\'un modèle : un modèle gratuit intégré, une clé de fournisseur ou un point d\'accès local. D\'après les notes de version, l\'application ne se met pas à jour seule : téléchargez les nouvelles versions depuis GitHub Releases.',
       },
       features: {
         id: 'features',
@@ -920,6 +959,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Pilotage du navigateur via votre propre profil Chrome, et utilisation d\'applications de bureau via les API d\'accessibilité.',
           'Une passerelle optionnelle qui sert la même interface à un navigateur ou à un téléphone, et une commande osd pour les serveurs sans écran et les scripts.',
           'Langues de l\'interface : anglais, chinois simplifié, japonais, espagnol, allemand, français et coréen.',
+          'Modèles locaux : le réglage de point d\'accès personnalisé accepte un serveur Ollama local (adresse par défaut 127.0.0.1:11434/v1, sans clé) ou un serveur compatible OpenAI ou Anthropic, et peut récupérer sa liste de modèles.',
+          'La version 0.7.4 corrige surtout des défauts : les terminaux suivent les comptes choisis dans les réglages et le client web est plus pratique sur téléphone.',
         ],
       },
       privacy: {
@@ -930,6 +971,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Le README indique que l\'exécution de commandes, la suppression de fichiers, l\'installation de dépendances et les connexions distantes sont approuvées par l\'utilisateur, et que les identifiants du fournisseur sont stockés dans la configuration privée de l\'application. Il précise aussi que Settings contient une vue en langage clair de ce qui peut être envoyé au fournisseur choisi. La commande osd propose un réglage nommé approbation totale qui désactive ces demandes ; le mainteneur parle d\'un choix délibéré, pas d\'une valeur par défaut.',
           'Deux fonctions élargissent ce que l\'agent peut atteindre. Le pilotage du navigateur utilise votre vrai profil Chrome avec ses connexions, et l\'utilisation de l\'ordinateur peut lire et manipuler des applications à l\'écran. La passerelle d\'accès à distance est désactivée par défaut et n\'écoute que sur la machine locale tant que vous ne l\'activez pas.',
           'Aucune politique de confidentialité, aucune condition d\'utilisation ni aucune mention légale n\'ont été trouvées sur le site du mainteneur. La page du sponsor indique une adresse de contact pour les questions de confidentialité, et les sources lues ne disent pas si l\'application envoie de la télémétrie ou des statistiques d\'usage.',
+          'Les modèles gratuits intégrés viennent d\'[OpenCode Zen](https://opencode.ai/docs/zen), un service cloud de l\'équipe OpenCode : ce que vous leur envoyez quitte donc votre ordinateur. Sa documentation indique que les modèles sont hébergés aux États-Unis et dans l\'UE et que les fournisseurs ne conservent en général pas les données et ne les utilisent pas pour l\'entraînement, avec des exceptions listées : certains modèles gratuits peuvent utiliser les données collectées pour améliorer le modèle pendant la période gratuite. Lisez la fiche du modèle choisi et n\'envoyez pas de recherche confidentielle à un modèle gratuit sans vérification.',
         ],
       },
       whoShouldUse: {
@@ -951,13 +993,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Open Science Desktop ne convient pas à tout le monde, et plusieurs détails restent non vérifiés.**',
         ],
         items: [
-          'Ne convient pas : à qui veut un outil entièrement hors ligne, sans connecter de fournisseur de modèles.',
+          'Ne convient pas : à qui exige un outil dont le fonctionnement entièrement hors ligne est confirmé. PromptQuorum n\'a pas vérifié que l\'application fonctionne sans internet, même avec un modèle local.',
           'Ne convient pas : à qui a besoin dès aujourd\'hui d\'installateurs Windows ou Linux signés ; le README cite la signature de code Windows comme travail à court terme.',
-          'Non vérifié : si un modèle local fonctionne bien via l\'application. Le README mentionne des points d\'accès compatibles OpenAI, mais PromptQuorum n\'en a exécuté aucun.',
+          'Non vérifié : la qualité de fonctionnement d\'un modèle local dans l\'application. Les réglages proposent un point d\'accès Ollama local, mais PromptQuorum n\'en a exécuté aucun.',
           'Non vérifié : le classement ResearchClawBench et la qualité des articles, revues et citations générés.',
           'Non vérifié : les exigences matérielles au-delà du système d\'exploitation, l\'obligation de compte et la télémétrie.',
           'Non vérifié : une politique de confidentialité. Aucune n\'a été trouvée, donc les déclarations de confidentialité ici viennent du README.',
-          'Non vérifié : le site du mainteneur indique la v0.7.2 et une astuce pour macOS non signé, alors que GitHub affiche la v0.7.3 et des versions macOS signées. Ce test suit GitHub.',
+          'Non vérifié : la documentation du mainteneur décrit encore des alertes de versions non signées et une astuce macOS, et la page de téléchargement limite les paquets Linux au x86_64. GitHub indique que les versions macOS sont signées et la v0.7.4 propose aussi des paquets Linux ARM64. Ce test suit GitHub.',
           'Non vérifié : la licence du dépôt apparaît comme Other sur GitHub ; le texte MIT vient du fichier LICENSE, et les compétences tierces incluses gardent leurs propres licences.',
         ],
       },
@@ -970,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Outil', 'Noté dans les sources'],
         rows: [
-          { 'Outil': 'Open Science Desktop', 'Noté dans les sources': 'Poste de bureau MIT ; votre propre modèle' },
+          { 'Outil': 'Open Science Desktop', 'Noté dans les sources': 'Bureau MIT ; modèles cloud gratuits, à clé ou locaux' },
           { 'Outil': 'Local Deep Research', 'Noté dans les sources': 'Agent de recherche auto-hébergé avec citations ; LLM locaux ou cloud' },
           { 'Outil': 'Vane', 'Noté dans les sources': 'Moteur de réponses auto-hébergé, réponses citées' },
           { 'Outil': 'Cherry Studio', 'Noté dans les sources': 'Appli de bureau à agents, nombreux fournisseurs, MCP' },
@@ -988,7 +1030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Exécute-t-il des modèles sur mon ordinateur ?',
-            a: 'Pas par lui-même. Il fournit un environnement d\'agents, pas un modèle, et vous ajoutez une clé ou un point d\'accès de fournisseur. Le README mentionne des points d\'accès compatibles OpenAI, mais PromptQuorum n\'a pas testé de modèle local.',
+            a: 'Pas par lui-même : aucun modèle local n\'est fourni. Le réglage de point d\'accès personnalisé permet de connecter un serveur Ollama local ou un autre point d\'accès compatible OpenAI ou Anthropic. PromptQuorum n\'a pas testé de modèle local.',
           },
           {
             q: 'Est-ce la même chose qu\'OpenScience de Synthetic Sciences ?',
@@ -1000,7 +1042,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'À quelle fréquence est-il mis à jour ?',
-            a: 'La page des versions montre la v0.7.0 le 26 octobre, la v0.7.1 le 29 octobre, la v0.7.2 le 7 novembre et la v0.7.3 le 16 novembre 2026, soit quatre versions en environ trois semaines.',
+            a: 'La page des versions affiche la v0.7.0 le 26 octobre, la v0.7.1 le 29 octobre, la v0.7.2 le 7 novembre, la v0.7.3 le 16 novembre et la v0.7.4 le 10 décembre 2026. L\'application ne se met pas à jour seule : chaque version se télécharge sur GitHub.',
+          },
+          {
+            q: 'Qui développe Open Science Desktop, et qu\'est-ce qu\'APEVON ?',
+            a: 'Le dépôt appartient à l\'organisation ai4s-research. Sa page indique qu\'elle est parrainée et principalement maintenue par APEVON TECHNOLOGIES PTE. LTD., à Singapour, et que plusieurs mainteneurs principaux font partie de l\'équipe APEVON.',
+          },
+          {
+            q: 'L\'interface est-elle disponible en français ?',
+            a: 'Oui. Le README cite l\'anglais, le chinois simplifié, le japonais, l\'espagnol, l\'allemand, le français et le coréen comme langues d\'interface, et un README en français existe. Le portugais du Brésil et l\'arabe sont déclarés mais pas encore sélectionnables.',
           },
         ],
       },
@@ -1024,7 +1074,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Comparaison avec OpenScience](https://openedscience.com/open-science-desktop-vs-openscience/) — note du mainteneur indiquant que les deux projets sont indépendants.',
           '[Dépôt GitHub](https://github.com/ai4s-research/open-science) — README, capacités, section sécurité et confidentialité, nombre d\'étoiles et commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — texte de la licence MIT.',
-          '[Version v0.7.3](https://github.com/ai4s-research/open-science/releases/tag/v0.7.3) — dernière version, fichiers et notes de version.',
+          '[Version v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — dernière version, fichiers et notes de version.',
+          '[Documentation d\'OpenCode Zen](https://opencode.ai/docs/zen) — hébergement, conservation et entraînement des modèles cloud intégrés.',
+          '[Textes des réglages de la v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — point d\'accès personnalisé et option Ollama locale.',
         ],
       },
       relatedReading: {
@@ -1044,14 +1096,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-ja.webp',
     title: 'Open Science Desktop レビュー：自分のファイルで使える無料のAI研究ワークベンチ',
     seoTitle: 'Open Science Desktopレビュー：AI研究環境',
     intro:
-      'Open Science Desktop（旧称 Open Science）は、macOS、Windows、Linux向けの無料のデスクトップアプリで、MITライセンスです。文献検索、コード、ノートブック、図、レポートまでを扱う研究用のエージェント環境をまとめており、プロジェクトのファイルと実行履歴はローカルのフォルダーに残ります。モデルプロバイダーはご自身で接続するため、ローカルのエンドポイントを指定しない限り、モデル自体は通常クラウドで動きます。このレビューは、開発元のサイト、GitHubリポジトリ、README、リリースページに基づいています。PromptQuorumはこのアプリをインストールしておらず、試用もしていません。',
+      'Open Science Desktop（旧称 Open Science）は、macOS、Windows、Linux向けの無料のデスクトップアプリで、MITライセンスです。文献検索、コード、ノートブック、図、レポートまでを扱う研究用のエージェント環境をまとめており、プロジェクトのファイルと実行履歴はローカルのフォルダーに残ります。モデルは、内蔵されたOpenCode Zenの無料クラウドモデル、ご自身のプロバイダーキー、またはOllamaなどのローカルエンドポイントから選べます。このレビューは、開発元のサイト、GitHubリポジトリ、README、リリースページに基づいています。PromptQuorumはこのアプリをインストールしておらず、試用もしていません。',
     metaDescription:
       'Open Science Desktopのレビュー。macOS・Windows・Linux対応の無料MITライセンスAI研究ワークベンチ。モデルは自前、ファイルはローカル、プライバシーの限界も解説。',
     twitterDescription:
@@ -1072,7 +1124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Open Science Desktopは、macOS、Windows、Linux向けの無料のMITライセンスのデスクトップアプリで、プロジェクトフォルダー上でAIエージェントが文献検索、コードとノートブックの実行、図とレポートの作成を行います。** モデルは付属しません。プロバイダーのキーまたはエンドポイントを追加するため、パソコンの外に出るデータはその選択次第です。開発元はベータ版の研究ツールと位置づけています。',
+      '**Open Science Desktopは、macOS、Windows、Linux向けの無料のMITライセンスのデスクトップアプリで、プロジェクトフォルダー上でAIエージェントが文献検索、コードとノートブックの実行、図とレポートの作成を行います。** ローカルモデルは付属しません。内蔵の無料クラウドモデルを選ぶか、プロバイダーのキーを追加するか、Ollamaなどのローカルエンドポイントを接続します。パソコンの外に出るデータはその選択次第です。開発元はベータ版の研究ツールと位置づけています。',
     quickAnswerTop: {
       ja: {
         question: 'Open Science Desktopとは何で、誰向けですか？',
@@ -1082,10 +1134,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '対応：macOS 13以降、Windows 10/11 x64、Linux（.deb／.rpm）。',
           '価格：アプリは無料。モデルプロバイダーの利用料は提供元が請求します。',
           'ライセンス：MIT（リポジトリのLICENSEファイル）。',
-          'OpenCodeエージェント実行環境を同梱。プロバイダーまたはエンドポイントは自前。',
+          'OpenCode実行環境を同梱。無料クラウド・自前キー・ローカルのモデルに対応。',
           'ベータ版ソフトウェアで、活発に開発中。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1118,8 +1170,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'macOS、Windows、Linux向けのインストーラーが公開されており、最新リリースはv0.7.3です。',
-          'アプリはMITライセンスで無料です。利用料はモデルプロバイダーに支払います。',
+          'macOS、Windows、Linux向けのインストーラーが公開されており、最新リリースはv0.7.4です。',
+          'アプリはMITライセンスで無料です。内蔵の無料クラウドモデルがあり、有料プロバイダーの利用料は各社に支払います。',
           'コマンドの実行、ファイルの削除、依存関係のインストール、ネットワーク利用の前に、エージェントが承認を求めます。',
           '開発元はベータ版の研究ツールと説明し、出力は利用前に確認するよう述べています。',
           'PromptQuorumはこのアプリを試していないため、以下の機能はすべて開発元の説明です。',
@@ -1136,7 +1188,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概要',
         content: [
           '**Open Science Desktopは、研究の依頼を計画、ローカルでの実行、相互に結びついた成果物へと変える、ひとつのデスクトップアプリです。**',
-          `リポジトリはai4s-researchという組織のもので、同組織はAPEVON TECHNOLOGIES PTE. LTD.（シンガポール）がスポンサーとなり主に保守していると説明しています。プロジェクトは2026年7月にGitHubで作成され、${ST.ja('open-science-desktop', 'bare')}を超えるスターがあり、以前の名称はOpen Scienceでした。バージョン0.7.3は2026年11月16日にリリースされ、リポジトリには2026年11月17日にコミットがあったため、開発は継続しており、放置プロジェクトの警告は該当しません。`,
+          `リポジトリはai4s-researchという組織のもので、同組織はAPEVON TECHNOLOGIES PTE. LTD.（シンガポール）がスポンサーとなり主に保守していると説明しています。プロジェクトは2026年7月にGitHubで作成され、${ST.ja('open-science-desktop', 'bare')}を超えるスターがあり、以前の名称はOpen Scienceでした。最新版のv0.7.4は2026年12月10日に公開され、リポジトリへの最後のプッシュは2026年12月14日です。開発は継続しており、放置プロジェクトの警告は該当しません。`,
           'アプリはTauri 2とReactで作られ、バックグラウンドで同梱のOpenCode実行環境を起動します。すでにお使いのOpenCodeの設定とは分離されています。READMEによれば、活発に開発中の動作するデスクトップMVPで、開発元はベータ版の研究ツールと呼んでいます。',
           '開発元は、Claude Scienceなどの研究ワークベンチに代わるオープンソースのデスクトップ版だと説明しており、READMEはResearchClawBenchのランキングで1位だと主張しています。PromptQuorumは他のツールと比較しておらず、この順位も確認していません。',
           'Synthetic Sciencesの「OpenScience」は別のプロジェクトで、ブラウザーのワークスペースを開く独立したApache-2.0のコマンドラインツールです。開発元の比較ページも、両者は別のプロジェクトだと述べています。このレビューが扱うのはOpen Science Desktopのみです。',
@@ -1147,7 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '入手方法',
         content: [
           '**Open Science Desktopは、GitHub Releasesの通常のインストーラーで導入します。開発元のダウンロードページも同じ場所へリンクしています。**',
-          'v0.7.3のリリースには、Apple SiliconとIntel Mac向けの.dmg、Windows向けの.exeセットアップと、IT管理の展開向け.msi、x86_64とARM64のLinux向け.debと.rpmが含まれています。READMEによれば、macOS版は署名と公証済みで、WindowsとLinuxのビルドはまだ署名されていません。Windowsの形式はどちらか一方を選び、そのまま使い続けてください。',
+          'v0.7.4のリリースには、Apple SiliconとIntel Mac向けの.dmg、Windows向けの.exeセットアップと、IT管理の展開向け.msi、x86_64とARM64のLinux向け.debと.rpmが含まれています。READMEによれば、macOS版は署名と公証済みで、WindowsとLinuxのビルドはまだ署名されていません。Windowsの形式はどちらか一方を選び、そのまま使い続けてください。',
         ],
         columns: ['プラットフォーム', '入手方法'],
         rows: [
@@ -1158,7 +1210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'プラットフォーム': '[公式サイト](https://openedscience.com)', '入手方法': '公式サイト。[ダウンロード](https://openedscience.com/download/)と[ドキュメント](https://openedscience.com/docs/)あり' },
           { 'プラットフォーム': 'プライバシーポリシー', '入手方法': 'ページは見つからず。プライバシーの項を参照' },
         ],
-        note: '通常の利用者はインストーラーを使ってください。ソースからのビルドにはNode.js、pnpm、Rust、Tauriの前提環境が必要です。エージェントが応答するには、先にモデルプロバイダーのキーまたはエンドポイントが必要です。',
+        note: '通常の利用者はインストーラーを使ってください。ソースからのビルドにはNode.js、pnpm、Rust、Tauriの前提環境が必要です。エージェントにはモデルが必要です（内蔵の無料モデル、プロバイダーのキー、またはローカルエンドポイント）。リリースノートによるとアプリ内の自動更新はないため、新しい版はGitHub Releasesから入手してください。',
       },
       features: {
         id: 'features',
@@ -1176,6 +1228,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ご自身のChromeプロファイル経由のブラウザー操作と、アクセシビリティAPI経由のデスクトップアプリ操作。',
           '同じ画面をブラウザーやスマートフォンに提供する任意のゲートウェイと、画面のないサーバーやスクリプト向けのosdコマンド。',
           '表示言語：英語、簡体字中国語、日本語、スペイン語、ドイツ語、フランス語、韓国語。',
+          'ローカルモデル：カスタムエンドポイント設定で、ローカルのOllamaサーバー（既定は127.0.0.1:11434/v1、キー不要）やOpenAI・Anthropic互換サーバーを指定でき、モデル一覧の取得もできます。',
+          'バージョン0.7.4は主に不具合修正版です。ターミナルは設定で選んだアカウントに従い、ブラウザー版はスマートフォンで使いやすくなりました。',
         ],
       },
       privacy: {
@@ -1186,6 +1240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'READMEによれば、コマンドの実行、ファイルの削除、依存関係のインストール、リモート接続はユーザーが承認する仕組みで、プロバイダーの認証情報はアプリ専用のランタイム設定に保存されます。また、Settingsには、選んだプロバイダーに何が送られうるかを平易に示す画面があるとしています。osdコマンドの「完全承認」という設定はこれらの確認を無効にし、開発元はこれを既定ではなく意図的な選択だと述べています。',
           '2つの機能は、エージェントが届く範囲を広げます。ブラウザー操作はログイン状態を含むご自身のChromeプロファイルを使い、コンピューター操作は画面上のアプリを読み取って操作できます。リモートアクセスのゲートウェイは既定でオフで、有効にするまでローカルマシンでのみ待ち受けます。',
           '開発元のサイトには、プライバシーポリシー、利用規約、運営者情報のページは見つかりませんでした。スポンサーのページにはプライバシーに関する問い合わせ先が記載されており、アプリがテレメトリーや解析データを送るかどうかは、確認した情報源には書かれていません。',
+          '内蔵の無料モデルは、OpenCodeチームのクラウドサービス[OpenCode Zen](https://opencode.ai/docs/zen)が提供するため、送ったプロンプトはパソコンの外に出ます。同サービスのドキュメントによると、モデルは米国とEUでホストされ、提供元は原則としてデータを保持せず学習にも使いませんが、例外も列挙されています。一部の無料モデルは、無料期間中に収集したデータをモデル改善に使う場合があります。選ぶモデルの記載を確認し、未確認のまま機密の研究内容や個人情報を無料モデルに送らないでください。',
         ],
       },
       whoShouldUse: {
@@ -1207,13 +1262,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Open Science Desktopはすべての人に合うわけではなく、いくつかの点は確認できていません。**',
         ],
         items: [
-          '向かない方：モデルプロバイダーを一切接続せず、完全にオフラインで使えるツールが必要な方。',
+          '向かない方：完全オフラインで動くことが確認されたツールが必要な方。ローカルモデル利用時を含め、インターネット接続なしで動くかをPromptQuorumは確認していません。',
           '向かない方：署名済みのWindowsまたはLinuxインストーラーが今すぐ必要な方。READMEはWindowsのコード署名を近い将来の作業として挙げています。',
-          '未確認：ローカルモデルがアプリ経由でうまく動くか。READMEはOpenAI互換のカスタムエンドポイントに触れていますが、PromptQuorumは実行していません。',
+          '未確認：ローカルモデルがアプリ内でどの程度うまく動くか。設定にはローカルのOllamaエンドポイントがありますが、PromptQuorumは実行していません。',
           '未確認：ResearchClawBenchでの順位と、生成される論文、サーベイ、引用の品質。',
           '未確認：OS以外のハードウェア要件、アカウントの要否、テレメトリー。',
           '未確認：プライバシーポリシー。見つからなかったため、ここでのプライバシーの説明はREADMEに基づきます。',
-          '未確認：開発元のサイトはv0.7.2と未署名macOS向けの回避策を示していますが、GitHubはv0.7.3と署名済みのmacOSビルドを示しています。このレビューはGitHubに従います。',
+          '未確認：開発元のドキュメントは今も未署名ビルドの警告とmacOS向けの回避策を載せ、ダウンロードページはLinux版をx86_64のみとしています。GitHubではmacOS版は署名済みで、v0.7.4にはARM64のLinux版もあります。このレビューはGitHubに従います。',
           '未確認：リポジトリのライセンスはGitHub上でOtherと表示されます。MITの本文はLICENSEファイルに基づき、同梱の第三者スキルはそれぞれ独自のライセンスを保ちます。',
         ],
       },
@@ -1226,7 +1281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['ツール', '情報源での記載'],
         rows: [
-          { 'ツール': 'Open Science Desktop', '情報源での記載': 'MITのデスクトップ環境。モデルは自前' },
+          { 'ツール': 'Open Science Desktop', '情報源での記載': 'MITのデスクトップ環境。無料クラウド／自前キー／ローカル' },
           { 'ツール': 'Local Deep Research', '情報源での記載': '引用付きのセルフホスト研究エージェント。ローカル／クラウドLLM' },
           { 'ツール': 'Vane', '情報源での記載': '引用付き回答のセルフホスト型回答エンジン' },
           { 'ツール': 'Cherry Studio', '情報源での記載': '多数のプロバイダーとMCPを持つエージェント型デスクトップ' },
@@ -1244,7 +1299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '自分のパソコン上でモデルが動きますか？',
-            a: 'それ自体では動きません。同梱されるのはエージェント実行環境で、モデルではなく、プロバイダーのキーまたはエンドポイントを追加します。READMEはOpenAI互換のカスタムエンドポイントに触れていますが、PromptQuorumはローカルモデルを試していません。',
+            a: 'それ自体では動きません。ローカルモデルは同梱されていません。カスタムエンドポイント設定で、ローカルのOllamaサーバーや、OpenAI・Anthropic互換のエンドポイントに接続できます。PromptQuorumはローカルモデルを試していません。',
           },
           {
             q: 'Synthetic SciencesのOpenScienceと同じものですか？',
@@ -1256,7 +1311,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'どのくらいの頻度で更新されますか？',
-            a: 'リリースページには、v0.7.0が10月26日、v0.7.1が10月29日、v0.7.2が11月7日、v0.7.3が2026年11月16日と記録されており、約3週間で4回のリリースがありました。',
+            a: 'リリースページでは、v0.7.0が10月26日、v0.7.1が10月29日、v0.7.2が11月7日、v0.7.3が11月16日、v0.7.4が2026年12月10日です。アプリは自動更新されないため、新しい版はGitHubからダウンロードします。',
+          },
+          {
+            q: 'Open Science Desktopはどこが開発していますか？APEVONとは？',
+            a: 'リポジトリはai4s-researchという組織のものです。同組織のページによると、シンガポールのAPEVON TECHNOLOGIES PTE. LTD.がスポンサーとして主に保守しており、主要メンテナーの数名はAPEVONのメンバーです。',
+          },
+          {
+            q: '日本語で使えますか？',
+            a: 'はい。READMEは画面の対応言語として英語、簡体字中国語、日本語、スペイン語、ドイツ語、フランス語、韓国語を挙げており、日本語版のREADMEもあります。ポルトガル語（ブラジル）とアラビア語は登録されていますが、まだ選択できません。',
           },
         ],
       },
@@ -1280,7 +1343,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[OpenScienceとの比較](https://openedscience.com/open-science-desktop-vs-openscience/) — 両プロジェクトが独立していることを示す開発元の注記。',
           '[GitHubリポジトリ](https://github.com/ai4s-research/open-science) — README、機能、安全とプライバシーの項、スター数、コミット。',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — MITライセンスの本文。',
-          '[リリースv0.7.3](https://github.com/ai4s-research/open-science/releases/tag/v0.7.3) — 最新リリース、アセット、リリースノート。',
+          '[リリースv0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — 最新リリース、アセット、リリースノート。',
+          '[OpenCode Zenのドキュメント](https://opencode.ai/docs/zen) — 内蔵クラウドモデルのホスティング、保持、学習の条件。',
+          '[v0.7.4の設定画面の文言](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — カスタムエンドポイントとローカルOllama。',
         ],
       },
       relatedReading: {
@@ -1300,14 +1365,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-pt.webp',
     title: 'Análise do Open Science Desktop: bancada de pesquisa com IA, gratuita e com seus próprios arquivos',
     seoTitle: 'Análise do Open Science Desktop: bancada de pesquisa IA',
     intro:
-      'O Open Science Desktop (antes chamado Open Science) é um app de desktop gratuito, com licença MIT, para macOS, Windows e Linux. Ele reúne uma bancada de agentes de IA para pesquisa: buscas bibliográficas, código, notebooks, figuras e relatórios, com os arquivos do projeto e o histórico de execuções em pastas locais. Você conecta o seu próprio provedor de modelos, então o modelo normalmente roda na nuvem, a menos que você aponte o app para um endpoint local. Esta análise se baseia no site do desenvolvedor, no repositório do GitHub, no README e nas páginas de versões. A PromptQuorum não instalou nem testou o app.',
+      'O Open Science Desktop (antes chamado Open Science) é um app de desktop gratuito, com licença MIT, para macOS, Windows e Linux. Ele reúne uma bancada de agentes de IA para pesquisa: buscas bibliográficas, código, notebooks, figuras e relatórios, com os arquivos do projeto e o histórico de execuções em pastas locais. Você pode usar os modelos gratuitos na nuvem do OpenCode Zen já integrados, adicionar sua própria chave de provedor ou apontar o app para um endpoint local como o Ollama. Esta análise se baseia no site do desenvolvedor, no repositório do GitHub, no README e nas páginas de versões. A PromptQuorum não instalou nem testou o app.',
     metaDescription:
       'Análise do Open Science Desktop: bancada de pesquisa com IA gratuita, licença MIT, para macOS, Windows e Linux. Seu modelo e arquivos locais.',
     twitterDescription:
@@ -1328,7 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**O Open Science Desktop é um app de desktop gratuito, com licença MIT, para macOS, Windows e Linux que executa um agente de IA sobre as suas pastas de projeto para buscar bibliografia, rodar código e notebooks e gerar figuras e relatórios.** Ele não inclui modelo: você adiciona uma chave ou um endpoint de provedor, então o que sai do seu computador depende dessa escolha. O desenvolvedor o descreve como uma ferramenta de pesquisa em beta.',
+      '**O Open Science Desktop é um app gratuito com licença MIT cujo agente de IA busca bibliografia, roda código e escreve relatórios nas suas pastas de projeto.** Não traz modelo local: você escolhe um modelo grátis na nuvem, sua chave ou um endpoint local.',
     quickAnswerTop: {
       pt: {
         question: 'O que é o Open Science Desktop e para quem ele serve?',
@@ -1338,10 +1403,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Plataformas: macOS 13+, Windows 10/11 x64, Linux (.deb e .rpm).',
           'Preço: o app é gratuito; o uso do provedor de modelos é cobrado pelo provedor.',
           'Licença: MIT (arquivo LICENSE do repositório).',
-          'Inclui um ambiente de agentes OpenCode; é preciso trazer provedor ou endpoint.',
+          'Inclui ambiente OpenCode; modelos grátis na nuvem, com chave ou locais.',
           'Software em beta, em desenvolvimento ativo.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1374,8 +1439,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Há instaladores para macOS, Windows e Linux; a versão mais recente é a v0.7.3.',
-          'O app é gratuito com licença MIT; você paga o uso ao seu provedor de modelos.',
+          'Há instaladores para macOS, Windows e Linux; a versão mais recente é a v0.7.4.',
+          'O app é gratuito com licença MIT; há modelos grátis na nuvem integrados e os provedores pagos cobram o próprio uso.',
           'O agente pede aprovação antes de executar comandos, apagar arquivos, instalar dependências ou usar a rede.',
           'O desenvolvedor o descreve como ferramenta de pesquisa em beta e diz que os resultados devem ser verificados antes do uso.',
           'A PromptQuorum não testou o app, então todas as capacidades abaixo são afirmações do desenvolvedor.',
@@ -1392,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Visão geral',
         content: [
           '**O Open Science Desktop transforma um pedido de pesquisa em um plano, execução local e um conjunto de resultados ligados entre si, dentro de um único app de desktop.**',
-          `O repositório pertence à organização ai4s-research, que se descreve como patrocinada e mantida principalmente pela APEVON TECHNOLOGIES PTE. LTD. (Singapura). O projeto foi criado no GitHub em julho de 2026, tem mais de ${ST.pt('open-science-desktop', 'bare')} estrelas e antes se chamava Open Science. A versão 0.7.3 foi lançada em 16 de novembro de 2026 e o repositório teve um commit em 17 de novembro de 2026, então o desenvolvimento continua e não se aplica aviso de projeto abandonado.`,
+          `O repositório pertence à organização ai4s-research, que se descreve como patrocinada e mantida principalmente pela APEVON TECHNOLOGIES PTE. LTD. (Singapura). O projeto foi criado no GitHub em julho de 2026, tem mais de ${ST.pt('open-science-desktop', 'bare')} estrelas e antes se chamava Open Science. A versão mais recente, v0.7.4, é de 10 de dezembro de 2026 e o último envio ao repositório foi em 14 de dezembro de 2026, então o desenvolvimento continua e o aviso de projeto parado não se aplica.`,
           'O app é feito com Tauri 2 e React e inicia em segundo plano um ambiente OpenCode incluído, separado de qualquer configuração de OpenCode que você já tenha. Segundo o README, é um MVP de desktop funcional em desenvolvimento ativo, e o desenvolvedor o chama de ferramenta de pesquisa em beta.',
           'O desenvolvedor o descreve como uma alternativa de desktop de código aberto ao Claude Science e a bancadas semelhantes, e o README afirma o primeiro lugar no ranking ResearchClawBench. A PromptQuorum não o comparou com outras ferramentas e não verificou essa classificação.',
           'Outro projeto chamado OpenScience, da Synthetic Sciences, é uma ferramenta de linha de comando independente, com licença Apache-2.0, que abre um espaço de trabalho no navegador. A página de comparação do próprio desenvolvedor diz que os dois são projetos separados. Esta análise trata apenas do Open Science Desktop.',
@@ -1403,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Como obter',
         content: [
           '**Você instala o Open Science Desktop com um instalador comum do GitHub Releases, que a página de download do desenvolvedor também indica.**',
-          'A versão v0.7.3 traz arquivos .dmg para Macs com Apple Silicon e Intel, um instalador .exe para Windows mais um .msi para implantação gerenciada por TI, e pacotes .deb e .rpm para Linux em x86_64 e ARM64. Segundo o README, os pacotes de macOS são assinados e notarizados, e as versões de Windows e Linux ainda não são assinadas. Escolha um formato de Windows e continue com ele.',
+          'A versão v0.7.4 traz arquivos .dmg para Macs com Apple Silicon e Intel, um instalador .exe para Windows mais um .msi para implantação gerenciada por TI, e pacotes .deb e .rpm para Linux em x86_64 e ARM64. Segundo o README, os pacotes de macOS são assinados e notarizados, e as versões de Windows e Linux ainda não são assinadas. Escolha um formato de Windows e continue com ele.',
         ],
         columns: ['Plataforma', 'Como obter'],
         rows: [
@@ -1414,7 +1479,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Plataforma': '[Site](https://openedscience.com)', 'Como obter': 'Site oficial com [download](https://openedscience.com/download/) e [documentação](https://openedscience.com/docs/)' },
           { 'Plataforma': 'Política de privacidade', 'Como obter': 'Não encontrada; veja a seção de privacidade' },
         ],
-        note: 'Usuários comuns devem usar os instaladores. Compilar a partir do código-fonte exige Node.js, pnpm, Rust e os pré-requisitos do Tauri. O app precisa de uma chave ou de um endpoint de provedor antes que o agente possa responder.',
+        note: 'Usuários comuns devem usar os instaladores. Compilar a partir do código-fonte exige Node.js, pnpm, Rust e os pré-requisitos do Tauri. O agente precisa de um modelo: um gratuito integrado, uma chave de provedor ou um endpoint local. Segundo as notas de versão, o app não se atualiza sozinho; baixe as novas versões no GitHub Releases.',
       },
       features: {
         id: 'features',
@@ -1432,6 +1497,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Controle do navegador pelo seu próprio perfil do Chrome e uso de apps de desktop por APIs de acessibilidade.',
           'Um gateway opcional que serve a mesma interface a um navegador ou ao celular, e um comando osd para servidores sem tela e scripts.',
           'Idiomas da interface: inglês, chinês simplificado, japonês, espanhol, alemão, francês e coreano.',
+          'Modelos locais: a configuração de endpoint personalizado aceita um servidor Ollama local (endereço padrão 127.0.0.1:11434/v1, sem chave) ou um servidor compatível com OpenAI ou Anthropic, e pode buscar a lista de modelos.',
+          'A versão 0.7.4 é principalmente de correções: os terminais seguem as contas escolhidas nas configurações e o cliente web ficou mais fácil de usar no celular.',
         ],
       },
       privacy: {
@@ -1442,6 +1509,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'O README diz que a execução de comandos, a exclusão de arquivos, a instalação de dependências e as conexões remotas são aprovadas pelo usuário, e que as credenciais do provedor ficam na configuração privada do app. Diz também que o Settings traz uma visão em linguagem simples do que pode ser enviado ao provedor escolhido. O comando osd tem uma opção chamada aprovação total que desativa essas confirmações; o desenvolvedor a apresenta como escolha deliberada, não como padrão.',
           'Dois recursos ampliam o que o agente pode alcançar. O controle do navegador usa o seu perfil real do Chrome, com logins, e o uso do computador pode ler e operar apps na sua tela. O gateway de acesso remoto vem desativado e escuta apenas na máquina local até você ativá-lo.',
           'Não foram encontrados no site do desenvolvedor política de privacidade, termos ou aviso legal. A página do patrocinador indica um endereço de contato para dúvidas de privacidade, e as fontes lidas não dizem se o app envia telemetria ou análises de uso.',
+          'Os modelos gratuitos integrados vêm do [OpenCode Zen](https://opencode.ai/docs/zen), um serviço em nuvem da equipe do OpenCode, portanto o que você envia a eles sai do seu computador. A documentação informa que os modelos são hospedados nos EUA e na UE e que os provedores em geral não retêm dados nem treinam com eles, com exceções listadas: alguns modelos gratuitos podem usar os dados coletados para melhorar o modelo durante o período grátis. Leia a entrada do modelo escolhido e não envie pesquisa confidencial ou dados pessoais a um modelo gratuito sem conferir.',
         ],
       },
       whoShouldUse: {
@@ -1463,13 +1531,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O Open Science Desktop não serve para todos, e vários detalhes continuam sem verificação.**',
         ],
         items: [
-          'Não serve: quem precisa de uma ferramenta totalmente offline, sem conectar nenhum provedor de modelos.',
+          'Não serve: quem precisa de uma ferramenta com funcionamento totalmente offline confirmado. A PromptQuorum não verificou se o app funciona sem internet, nem com um modelo local.',
           'Não serve: quem precisa hoje de instaladores assinados para Windows ou Linux; o README cita a assinatura de código do Windows como trabalho de curto prazo.',
-          'Não verificado: se um modelo local funciona bem pelo app. O README menciona endpoints compatíveis com OpenAI, mas a PromptQuorum não executou nenhum.',
+          'Não verificado: quão bem um modelo local funciona no app. As configurações oferecem um endpoint local do Ollama, mas a PromptQuorum não executou nenhum.',
           'Não verificado: a posição no ResearchClawBench e a qualidade dos artigos, revisões e citações gerados.',
           'Não verificado: requisitos de hardware além do sistema operacional, exigência de conta e telemetria.',
           'Não verificado: uma política de privacidade. Nenhuma foi encontrada, então as afirmações de privacidade aqui vêm do README.',
-          'Não verificado: o site do desenvolvedor indica a v0.7.2 e um contorno para macOS sem assinatura, enquanto o GitHub mostra a v0.7.3 e versões assinadas de macOS. Esta análise segue o GitHub.',
+          'Não verificado: a documentação do desenvolvedor ainda descreve avisos de versões sem assinatura e um contorno para macOS, e a página de download diz que os pacotes Linux são só x86_64. O GitHub informa que as versões de macOS são assinadas e a v0.7.4 também traz pacotes Linux ARM64. Esta análise segue o GitHub.',
           'Não verificado: a licença do repositório aparece como Other no GitHub; o texto MIT vem do arquivo LICENSE, e as habilidades de terceiros incluídas mantêm as próprias licenças.',
         ],
       },
@@ -1482,7 +1550,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Ferramenta', 'Registrado nas fontes'],
         rows: [
-          { 'Ferramenta': 'Open Science Desktop', 'Registrado nas fontes': 'Bancada de desktop MIT; seu próprio modelo' },
+          { 'Ferramenta': 'Open Science Desktop', 'Registrado nas fontes': 'Desktop MIT; modelos grátis na nuvem, com chave ou locais' },
           { 'Ferramenta': 'Local Deep Research', 'Registrado nas fontes': 'Agente de pesquisa auto-hospedado com citações; LLMs locais ou na nuvem' },
           { 'Ferramenta': 'Vane', 'Registrado nas fontes': 'Mecanismo de respostas auto-hospedado, respostas citadas' },
           { 'Ferramenta': 'Cherry Studio', 'Registrado nas fontes': 'App de desktop com agentes, muitos provedores e MCP' },
@@ -1500,7 +1568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ele executa modelos no meu computador?',
-            a: 'Por si só, não. Ele inclui um ambiente de agentes, não um modelo, e você adiciona uma chave ou um endpoint de provedor. O README menciona endpoints compatíveis com OpenAI, mas a PromptQuorum não testou um modelo local.',
+            a: 'Por si só, não: não há modelo local incluído. Na configuração de endpoint personalizado, você pode conectar um servidor Ollama local ou outro endpoint compatível com OpenAI ou Anthropic. A PromptQuorum não testou um modelo local.',
           },
           {
             q: 'É o mesmo que o OpenScience da Synthetic Sciences?',
@@ -1512,7 +1580,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Com que frequência é atualizado?',
-            a: 'A página de versões mostra a v0.7.0 em 26 de outubro, a v0.7.1 em 29 de outubro, a v0.7.2 em 7 de novembro e a v0.7.3 em 16 de novembro de 2026; foram quatro versões em cerca de três semanas.',
+            a: 'A página de versões mostra a v0.7.0 em 26 de outubro, a v0.7.1 em 29 de outubro, a v0.7.2 em 7 de novembro, a v0.7.3 em 16 de novembro e a v0.7.4 em 10 de dezembro de 2026. O app não se atualiza sozinho: cada versão nova é baixada no GitHub.',
+          },
+          {
+            q: 'Quem desenvolve o Open Science Desktop e o que é a APEVON?',
+            a: 'O repositório pertence à organização ai4s-research. A página dela informa que é patrocinada e mantida principalmente pela APEVON TECHNOLOGIES PTE. LTD., de Singapura, e que vários mantenedores principais são da equipe da APEVON.',
+          },
+          {
+            q: 'A interface está em português?',
+            a: 'Ainda não dá para escolher. O README lista inglês, chinês simplificado, japonês, espanhol, alemão, francês e coreano; o português do Brasil e o árabe estão registrados, mas não podem ser selecionados.',
           },
         ],
       },
@@ -1536,7 +1612,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Comparação com o OpenScience](https://openedscience.com/open-science-desktop-vs-openscience/) — nota do desenvolvedor de que os dois projetos são independentes.',
           '[Repositório no GitHub](https://github.com/ai4s-research/open-science) — README, capacidades, seção de segurança e privacidade, número de estrelas e commits.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — texto da licença MIT.',
-          '[Versão v0.7.3](https://github.com/ai4s-research/open-science/releases/tag/v0.7.3) — versão mais recente, arquivos e notas da versão.',
+          '[Versão v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — versão mais recente, arquivos e notas da versão.',
+          '[Documentação do OpenCode Zen](https://opencode.ai/docs/zen) — hospedagem, retenção e treinamento dos modelos em nuvem integrados.',
+          '[Textos das configurações na v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — endpoint personalizado e opção de Ollama local.',
         ],
       },
       relatedReading: {
@@ -1556,14 +1634,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-zh.webp',
     title: 'Open Science Desktop 评测：用自己文件工作的免费 AI 研究工作台',
     seoTitle: 'Open Science Desktop 评测：AI 研究工作台',
     intro:
-      'Open Science Desktop（原名 Open Science）是一款面向 macOS、Windows 和 Linux 的免费桌面应用，采用 MIT 许可证。它把用于研究的智能体工作台整合在一起：文献检索、代码、笔记本、图表和报告，项目文件和运行历史保存在本地文件夹中。模型提供商由您自己接入，因此除非把应用指向本地端点，模型本身通常运行在云端。本评测依据开发方网站、GitHub 仓库、README 和发布页面。PromptQuorum 没有安装或测试过这款应用。',
+      'Open Science Desktop（原名 Open Science）是一款面向 macOS、Windows 和 Linux 的免费桌面应用，采用 MIT 许可证。它把用于研究的智能体工作台整合在一起：文献检索、代码、笔记本、图表和报告，项目文件和运行历史保存在本地文件夹中。您可以使用内置的 OpenCode Zen 免费云端模型，添加自己的提供商密钥，或把应用指向 Ollama 之类的本地端点。本评测依据开发方网站、GitHub 仓库、README 和发布页面。PromptQuorum 没有安装或测试过这款应用。',
     metaDescription:
       'Open Science Desktop 评测：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。自带模型，文件在本地，并说明隐私边界与替代方案。',
     twitterDescription:
@@ -1584,7 +1662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Open Science Desktop 是一款免费、MIT 许可的桌面应用，支持 macOS、Windows 和 Linux，让 AI 智能体在您的项目文件夹上检索文献、运行代码和笔记本，并生成图表与报告。** 它不自带模型：您需要添加提供商密钥或端点，因此哪些数据会离开您的电脑取决于这一选择。开发方称其为测试版研究工具。',
+      '**Open Science Desktop 是一款免费、MIT 许可的桌面应用，支持 macOS、Windows 和 Linux，让 AI 智能体在您的项目文件夹上检索文献、运行代码和笔记本，并生成图表与报告。** 它不附带本地模型：您可以选用内置的免费云端模型、添加提供商密钥，或连接 Ollama 之类的本地端点，因此哪些数据会离开您的电脑取决于这一选择。开发方称其为测试版研究工具。',
     quickAnswerTop: {
       zh: {
         question: 'Open Science Desktop 是什么，适合谁用？',
@@ -1594,10 +1672,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '平台：macOS 13+、Windows 10/11 x64、Linux（.deb 和 .rpm）。',
           '价格：应用免费；模型提供商的使用费用由提供商收取。',
           '许可证：MIT（仓库中的 LICENSE 文件）。',
-          '内置 OpenCode 智能体运行环境；需自备提供商或端点。',
+          '内置 OpenCode 运行环境；支持免费云端、自备密钥或本地模型。',
           '测试版软件，正在积极开发。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1630,8 +1708,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '提供 macOS、Windows 和 Linux 安装包；最新版本为 v0.7.3。',
-          '应用采用 MIT 许可证，免费；使用费用付给您的模型提供商。',
+          '提供 macOS、Windows 和 Linux 安装包；最新版本为 v0.7.4。',
+          '应用采用 MIT 许可证，免费；内置免费云端模型，付费提供商按其用量另行收费。',
           '智能体在运行命令、删除文件、安装依赖或使用网络之前会请求批准。',
           '开发方称其为测试版研究工具，并提醒产出内容在使用前需要核实。',
           'PromptQuorum 没有测试过这款应用，因此下面的所有功能都是开发方的说法。',
@@ -1648,7 +1726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '概览',
         content: [
           '**Open Science Desktop 在一个桌面应用中，把研究请求变成计划、本地执行和相互关联的产出。**',
-          `该仓库属于 ai4s-research 组织，该组织自称由 APEVON TECHNOLOGIES PTE. LTD.（新加坡）赞助并主要维护。项目于 2026 年 7 月在 GitHub 创建，星标超过 ${ST.zh('open-science-desktop', 'bare')}，此前名为 Open Science。0.7.3 版本于 2026 年 11 月 16 日发布，仓库在 2026 年 11 月 17 日有提交，说明开发仍在继续，不适用项目停更警告。`,
+          `该仓库属于 ai4s-research 组织，该组织自称由 APEVON TECHNOLOGIES PTE. LTD.（新加坡）赞助并主要维护。项目于 2026 年 7 月在 GitHub 创建，星标超过 ${ST.zh('open-science-desktop', 'bare')}，此前名为 Open Science。最新版本 v0.7.4 发布于 2026 年 12 月 10 日，代码仓库最近一次推送是 2026 年 12 月 14 日，开发仍在继续，因此不适用停滞项目警告。`,
           '应用基于 Tauri 2 和 React 构建，会在后台启动随附的 OpenCode 运行环境，与您已有的 OpenCode 设置相互独立。README 称它是正在积极开发的可用桌面 MVP，开发方称其为测试版研究工具。',
           '开发方称它是 Claude Science 等研究工作台的开源桌面替代品，README 还声称在 ResearchClawBench 排行榜上排名第一。PromptQuorum 没有与其他工具比较过，也没有核实该排名。',
           'Synthetic Sciences 的 OpenScience 是另一个项目，是一个独立的 Apache-2.0 命令行工具，会打开浏览器工作区。开发方自己的对比页面说明两者是不同的项目。本评测只涉及 Open Science Desktop。',
@@ -1659,7 +1737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '如何获取',
         content: [
           '**您可以通过 GitHub Releases 上的常规安装包安装 Open Science Desktop，开发方的下载页面也链接到同一处。**',
-          'v0.7.3 版本提供适用于 Apple Silicon 和 Intel Mac 的 .dmg 文件、Windows 的 .exe 安装程序以及面向 IT 部署的 .msi，还有 x86_64 和 ARM64 Linux 的 .deb 与 .rpm 包。README 称 macOS 安装包已签名并公证，而 Windows 和 Linux 的构建尚未签名。Windows 的两种格式请选一种并一直使用。',
+          'v0.7.4 版本提供适用于 Apple Silicon 和 Intel Mac 的 .dmg 文件、Windows 的 .exe 安装程序以及面向 IT 部署的 .msi，还有 x86_64 和 ARM64 Linux 的 .deb 与 .rpm 包。README 称 macOS 安装包已签名并公证，而 Windows 和 Linux 的构建尚未签名。Windows 的两种格式请选一种并一直使用。',
         ],
         columns: ['平台', '获取方式'],
         rows: [
@@ -1670,7 +1748,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '平台': '[官方网站](https://openedscience.com)', '获取方式': '官方网站，含[下载页面](https://openedscience.com/download/)和[文档](https://openedscience.com/docs/)' },
           { '平台': '隐私政策', '获取方式': '未找到政策页面；见隐私部分' },
         ],
-        note: '普通用户应使用安装包。从源码构建需要 Node.js、pnpm、Rust 和 Tauri 的前置环境。智能体回答之前，应用需要先配置模型提供商密钥或端点。',
+        note: '普通用户应使用安装包。从源码构建需要 Node.js、pnpm、Rust 和 Tauri 的前置环境。智能体需要一个模型：内置免费模型、提供商密钥或本地端点。发布说明指出应用内没有自动更新，新版本请从 GitHub Releases 下载。',
       },
       features: {
         id: 'features',
@@ -1688,6 +1766,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '通过您自己的 Chrome 配置文件控制浏览器，并通过辅助功能 API 操作桌面应用。',
           '一个可选的网关，把同一界面提供给浏览器或手机，以及用于无屏幕服务器和脚本的 osd 命令。',
           '界面语言：英语、简体中文、日语、西班牙语、德语、法语和韩语。',
+          '本地模型：自定义端点设置支持本地 Ollama 服务器（默认地址 127.0.0.1:11434/v1，无需密钥）或 OpenAI、Anthropic 兼容服务器，并可获取其模型列表。',
+          '0.7.4 版本以修复为主：终端跟随“设置”中选定的账户，网页客户端在手机上更易使用。',
         ],
       },
       privacy: {
@@ -1698,6 +1778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'README 称命令执行、文件删除、依赖安装和远程连接都由用户批准，提供商凭据保存在应用私有的运行配置中。它还称 Settings 中有一个通俗易懂的数据流视图，说明哪些内容可能发送给所选提供商。osd 命令中名为完全批准的设置会关闭这些确认；开发方称这是有意的选择，而非默认值。',
           '有两项功能会扩大智能体能触及的范围。浏览器控制使用您真实的 Chrome 配置文件及其登录状态，电脑操控可以读取并操作您屏幕上的应用。远程访问网关默认关闭，在您启用之前只监听本机。',
           '在开发方网站上没有找到隐私政策、服务条款或公司信息页面。赞助方页面给出了隐私问题的联系邮箱，而已阅读的来源没有说明应用是否发送遥测或分析数据。',
+          '内置免费模型来自 OpenCode 团队的云服务 [OpenCode Zen](https://opencode.ai/docs/zen)，因此发给它们的内容会离开您的电脑。其文档称模型托管在美国和欧盟，提供商一般不保留数据，也不用数据训练模型，但列有例外：部分免费模型在免费期内可能使用收集到的数据改进模型。请查看所选模型的说明；未经确认，不要把涉密研究内容或个人信息发送给免费模型。',
         ],
       },
       whoShouldUse: {
@@ -1719,13 +1800,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Open Science Desktop 并不适合所有人，还有若干细节未经核实。**',
         ],
         items: [
-          '不适合：需要完全离线、不接入任何模型提供商的工具的人。',
+          '不适合：需要经过确认可完全离线运行的工具的人。即使使用本地模型，PromptQuorum 也未核实该应用能否在没有网络的情况下工作。',
           '不适合：今天就需要已签名的 Windows 或 Linux 安装包的人；README 把 Windows 代码签名列为近期工作。',
-          '未核实：本地模型通过该应用是否运行良好。README 提到自定义 OpenAI 兼容端点，但 PromptQuorum 没有运行过。',
+          '未核实：本地模型在该应用中的实际效果。设置中提供本地 Ollama 端点，但 PromptQuorum 没有运行过。',
           '未核实：ResearchClawBench 排名，以及生成的论文、综述和引用的质量。',
           '未核实：操作系统之外的硬件要求、是否需要账号以及遥测情况。',
           '未核实：隐私政策。没有找到，因此这里的隐私说明来自 README。',
-          '未核实：开发方网站列出 v0.7.2 和未签名 macOS 的变通办法，而 GitHub 显示 v0.7.3 和已签名的 macOS 构建。本评测以 GitHub 为准。',
+          '未核实：开发方文档仍描述未签名版本的警告和 macOS 变通办法，下载页称 Linux 安装包仅支持 x86_64。GitHub 显示 macOS 版本已签名，v0.7.4 还提供 ARM64 Linux 安装包。本评测以 GitHub 为准。',
           '未核实：仓库许可证在 GitHub 上显示为 Other；MIT 文本来自 LICENSE 文件，随附的第三方技能保留各自的许可证。',
         ],
       },
@@ -1738,7 +1819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['工具', '来源中的记载'],
         rows: [
-          { '工具': 'Open Science Desktop', '来源中的记载': 'MIT 桌面工作台；自带模型' },
+          { '工具': 'Open Science Desktop', '来源中的记载': 'MIT 桌面工作台；免费云端、自备密钥或本地模型' },
           { '工具': 'Local Deep Research', '来源中的记载': '带引用的自托管研究智能体；本地或云端 LLM' },
           { '工具': 'Vane', '来源中的记载': '自托管答案引擎，答案带引用' },
           { '工具': 'Cherry Studio', '来源中的记载': '基于智能体的桌面应用，多提供商，支持 MCP' },
@@ -1756,7 +1837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '它会在我的电脑上运行模型吗？',
-            a: '它本身不会。它内置的是智能体运行环境，而不是模型，您需要添加提供商密钥或端点。README 提到自定义 OpenAI 兼容端点，但 PromptQuorum 没有测试过本地模型。',
+            a: '它本身不会：不附带本地模型。通过自定义端点设置，您可以连接本地 Ollama 服务器或其他 OpenAI、Anthropic 兼容端点。PromptQuorum 没有测试过本地模型。',
           },
           {
             q: '它和 Synthetic Sciences 的 OpenScience 是一回事吗？',
@@ -1768,7 +1849,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '更新频率如何？',
-            a: '发布页面显示，v0.7.0 于 10 月 26 日、v0.7.1 于 10 月 29 日、v0.7.2 于 11 月 7 日、v0.7.3 于 2026 年 11 月 16 日发布，约三周内发布了四个版本。',
+            a: '发布页面显示 v0.7.0 于 10 月 26 日、v0.7.1 于 10 月 29 日、v0.7.2 于 11 月 7 日、v0.7.3 于 11 月 16 日、v0.7.4 于 2026 年 12 月 10 日发布。应用不会自动更新，每个新版本都需从 GitHub 下载。',
+          },
+          {
+            q: 'Open Science Desktop 由谁开发？APEVON 是什么？',
+            a: '代码仓库属于 ai4s-research 组织。其页面称该组织由新加坡公司 APEVON TECHNOLOGIES PTE. LTD. 赞助并主要维护，多名核心维护者是 APEVON 团队成员。',
+          },
+          {
+            q: '有中文界面吗？',
+            a: '有。README 列出的界面语言为英语、简体中文、日语、西班牙语、德语、法语和韩语，并提供中文版 README。巴西葡萄牙语和阿拉伯语已登记，但尚无法选择。',
           },
         ],
       },
@@ -1792,7 +1881,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[与 OpenScience 的对比](https://openedscience.com/open-science-desktop-vs-openscience/) — 开发方关于两个项目相互独立的说明。',
           '[GitHub 仓库](https://github.com/ai4s-research/open-science) — README、功能、安全与隐私部分、星标数和提交记录。',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — MIT 许可证文本。',
-          '[v0.7.3 版本](https://github.com/ai4s-research/open-science/releases/tag/v0.7.3) — 最新版本、安装文件和发布说明。',
+          '[v0.7.4 版本](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — 最新版本、安装文件和发布说明。',
+          '[OpenCode Zen 文档](https://opencode.ai/docs/zen) — 内置云端模型的托管、数据保留与训练条款。',
+          '[v0.7.4 设置界面文本](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — 自定义端点与本地 Ollama 选项。',
         ],
       },
       relatedReading: {
@@ -1812,14 +1903,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-ar.webp',
     title: 'مراجعة Open Science Desktop: منصة بحث مجانية بالذكاء الاصطناعي تعمل على ملفاتك',
     seoTitle: 'مراجعة Open Science Desktop: منصة بحث بالذكاء الاصطناعي',
     intro:
-      'Open Science Desktop (واسمه السابق Open Science) تطبيق مجاني لسطح المكتب بترخيص MIT يعمل على macOS وWindows وLinux. يجمع منصة عمل لوكلاء الذكاء الاصطناعي في البحث: بحث في الأدبيات، وشيفرة، ودفاتر، ورسومًا وتقارير، مع بقاء ملفات المشروع وسجل التشغيل في مجلدات محلية. تربط مزوّد النماذج الخاص بك بنفسك، لذا يعمل النموذج عادةً في السحابة ما لم توجّه التطبيق إلى نقطة اتصال محلية. تستند هذه المراجعة إلى موقع المطوّر ومستودع GitHub وملف README وصفحات الإصدارات. لم تثبّت PromptQuorum التطبيق ولم تختبره.',
+      'Open Science Desktop (واسمه السابق Open Science) تطبيق مجاني لسطح المكتب بترخيص MIT يعمل على macOS وWindows وLinux. يجمع منصة عمل لوكلاء الذكاء الاصطناعي في البحث: بحث في الأدبيات، وشيفرة، ودفاتر، ورسومًا وتقارير، مع بقاء ملفات المشروع وسجل التشغيل في مجلدات محلية. يمكنك استخدام النماذج السحابية المجانية المدمجة من OpenCode Zen، أو إضافة مفتاح مزوّدك الخاص، أو توجيه التطبيق إلى نقطة اتصال محلية مثل Ollama. تستند هذه المراجعة إلى موقع المطوّر ومستودع GitHub وملف README وصفحات الإصدارات. لم تثبّت PromptQuorum التطبيق ولم تختبره.',
     metaDescription:
       'مراجعة Open Science Desktop: منصة بحث مجانية بالذكاء الاصطناعي بترخيص MIT لأنظمة macOS وWindows وLinux. نموذجك الخاص وملفات محلية وحدود الخصوصية.',
     twitterDescription:
@@ -1840,7 +1931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Open Science Desktop تطبيق مجاني لسطح المكتب بترخيص MIT يعمل على macOS وWindows وLinux، ويشغّل وكيل ذكاء اصطناعي على مجلدات مشروعك للبحث في الأدبيات وتشغيل الشيفرة والدفاتر وإنتاج الرسوم والتقارير.** لا يتضمن نموذجًا: تضيف مفتاح مزوّد أو نقطة اتصال، لذا يعتمد ما يغادر حاسوبك على هذا الاختيار. يصفه المطوّر بأنه أداة بحث تجريبية (بيتا).',
+      '**Open Science Desktop تطبيق مجاني بترخيص MIT، يبحث وكيله الذكي في الأدبيات ويشغّل الشيفرة ويكتب التقارير من مجلدات مشروعك.** لا يتضمن نموذجًا محليًا: تختار نموذجًا سحابيًا مجانيًا أو مفتاحك أو نقطة اتصال محلية.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو Open Science Desktop ولمن هو؟',
@@ -1850,10 +1941,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'المنصات: macOS 13+ وWindows 10/11 x64 وLinux (‏.deb و.rpm).',
           'السعر: التطبيق مجاني؛ ويحاسب المزوّد على استخدام النموذج.',
           'الترخيص: MIT (ملف LICENSE في المستودع).',
-          'يضم بيئة تشغيل وكلاء OpenCode؛ عليك توفير مزوّد أو نقطة اتصال.',
+          'يضم بيئة OpenCode؛ نماذج سحابية مجانية أو بمفتاحك أو محلية.',
           'برنامج تجريبي (بيتا) قيد التطوير النشط.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1886,8 +1977,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'تتوفر برامج تثبيت لأنظمة macOS وWindows وLinux؛ وآخر إصدار هو v0.7.3.',
-          'التطبيق مجاني بترخيص MIT؛ وتدفع تكلفة الاستخدام لمزوّد النماذج.',
+          'تتوفر برامج تثبيت لأنظمة macOS وWindows وLinux؛ وآخر إصدار هو v0.7.4.',
+          'التطبيق مجاني بترخيص MIT؛ وفيه نماذج سحابية مجانية مدمجة، أما المزوّدون المدفوعون فيحاسبون على استخدامهم.',
           'يطلب الوكيل موافقتك قبل تشغيل الأوامر أو حذف الملفات أو تثبيت الاعتماديات أو استخدام الشبكة.',
           'يصفه المطوّر بأنه أداة بحث تجريبية (بيتا) ويقول إن المخرجات يجب التحقق منها قبل استخدامها.',
           'لم تختبر PromptQuorum التطبيق، لذا فكل القدرات أدناه أقوال من المطوّر.',
@@ -1904,7 +1995,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'نظرة عامة',
         content: [
           '**يحوّل Open Science Desktop طلبًا بحثيًا إلى خطة وتنفيذ محلي ومخرجات مترابطة داخل تطبيق واحد لسطح المكتب.**',
-          `المستودع تابع لمنظمة ai4s-research التي تصف نفسها بأنها برعاية شركة APEVON TECHNOLOGIES PTE. LTD. (سنغافورة) وبصيانة رئيسية منها. أُنشئ المشروع على GitHub في يوليو 2026، وله أكثر من ${ST.ar('open-science-desktop', 'bare')} نجمة، وكان اسمه سابقًا Open Science. صدر الإصدار 0.7.3 في 16 نوفمبر 2026، وسُجّل في المستودع التزام (commit) في 17 نوفمبر 2026، فالتطوير مستمر ولا ينطبق تحذير المشروع المتوقف.`,
+          `المستودع تابع لمنظمة ai4s-research التي تصف نفسها بأنها برعاية شركة APEVON TECHNOLOGIES PTE. LTD. (سنغافورة) وبصيانة رئيسية منها. أُنشئ المشروع على GitHub في يوليو 2026، وله أكثر من ${ST.ar('open-science-desktop', 'bare')} نجمة، وكان اسمه سابقًا Open Science. أحدث إصدار هو v0.7.4 بتاريخ 10 ديسمبر 2026، وكان آخر دفع إلى المستودع في 14 ديسمبر 2026، فالتطوير مستمر ولا ينطبق تحذير المشروع المتوقف.`,
           'بُني التطبيق بـ Tauri 2 وReact، ويشغّل في الخلفية بيئة OpenCode مرفقة منفصلة عن أي إعداد OpenCode موجود لديك. يقول README إنه نموذج أولي عملي لسطح المكتب قيد التطوير النشط، ويسميه المطوّر أداة بحث تجريبية (بيتا).',
           'يصفه المطوّر بأنه بديل مفتوح المصدر لسطح المكتب عن Claude Science ومنصات العمل المشابهة، ويزعم README أنه في المركز الأول في لوحة ترتيب ResearchClawBench. لم تقارنه PromptQuorum بأدوات أخرى ولم تتحقق من هذا الترتيب.',
           'مشروع آخر باسم OpenScience من Synthetic Sciences هو أداة سطر أوامر مستقلة بترخيص Apache-2.0 تفتح مساحة عمل في المتصفح. وتقول صفحة المقارنة الخاصة بالمطوّر إن المشروعين منفصلان. تتناول هذه المراجعة Open Science Desktop فقط.',
@@ -1915,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'كيف تحصل عليه',
         content: [
           '**تثبّت Open Science Desktop ببرنامج تثبيت عادي من GitHub Releases، وتشير إليه أيضًا صفحة التنزيل لدى المطوّر.**',
-          'يضم الإصدار v0.7.3 ملفات ‎.dmg لأجهزة Mac بمعالج Apple Silicon وIntel، وملف تثبيت ‎.exe لنظام Windows إضافة إلى ‎.msi للنشر المُدار من قسم تقنية المعلومات، وحزم ‎.deb و‎.rpm لنظام Linux على x86_64 وARM64. يقول README إن حزم macOS موقّعة وموثّقة (notarized)، أما إصدارات Windows وLinux فلم تُوقَّع بعد. اختر صيغة واحدة لنظام Windows والتزم بها.',
+          'يضم الإصدار v0.7.4 ملفات ‎.dmg لأجهزة Mac بمعالج Apple Silicon وIntel، وملف تثبيت ‎.exe لنظام Windows إضافة إلى ‎.msi للنشر المُدار من قسم تقنية المعلومات، وحزم ‎.deb و‎.rpm لنظام Linux على x86_64 وARM64. يقول README إن حزم macOS موقّعة وموثّقة (notarized)، أما إصدارات Windows وLinux فلم تُوقَّع بعد. اختر صيغة واحدة لنظام Windows والتزم بها.',
         ],
         columns: ['المنصة', 'كيفية الحصول عليه'],
         rows: [
@@ -1926,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المنصة': '[الموقع](https://openedscience.com)', 'كيفية الحصول عليه': 'الموقع الرسمي مع [صفحة التنزيل](https://openedscience.com/download/) و[التوثيق](https://openedscience.com/docs/)' },
           { 'المنصة': 'سياسة الخصوصية', 'كيفية الحصول عليه': 'لم نجد صفحة سياسة؛ راجع قسم الخصوصية' },
         ],
-        note: 'ينبغي للمستخدمين العاديين استخدام برامج التثبيت. أما البناء من المصدر فيتطلب Node.js وpnpm وRust ومتطلبات Tauri. يحتاج التطبيق إلى مفتاح مزوّد نماذج أو نقطة اتصال قبل أن يتمكن الوكيل من الرد.',
+        note: 'ينبغي للمستخدمين العاديين استخدام برامج التثبيت. أما البناء من المصدر فيتطلب Node.js وpnpm وRust ومتطلبات Tauri. يحتاج الوكيل إلى نموذج: نموذج مجاني مدمج أو مفتاح مزوّد أو نقطة اتصال محلية. تذكر ملاحظات الإصدار أنه لا يوجد تحديث تلقائي داخل التطبيق، لذا نزّل الإصدارات الجديدة من GitHub Releases.',
       },
       features: {
         id: 'features',
@@ -1944,6 +2035,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'التحكم في المتصفح عبر ملف Chrome الخاص بك، وتشغيل تطبيقات سطح المكتب عبر واجهات إمكانية الوصول.',
           'بوابة اختيارية تقدّم الواجهة نفسها إلى المتصفح أو الهاتف، وأمر osd للخوادم بلا شاشة وللسكربتات.',
           'لغات الواجهة: الإنجليزية والصينية المبسطة واليابانية والإسبانية والألمانية والفرنسية والكورية.',
+          'النماذج المحلية: يقبل إعداد نقطة الاتصال المخصصة خادم Ollama محليًا (العنوان الافتراضي 127.0.0.1:11434/v1 دون مفتاح) أو خادمًا متوافقًا مع OpenAI أو Anthropic، ويمكنه جلب قائمة نماذجه.',
+          'الإصدار 0.7.4 إصدار إصلاحات في المقام الأول: تتبع الطرفيات الحسابات المختارة في الإعدادات، وأصبح عميل المتصفح أسهل استخدامًا على الهاتف.',
         ],
       },
       privacy: {
@@ -1954,6 +2047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يقول README إن تنفيذ الأوامر وحذف الملفات وتثبيت الاعتماديات والاتصالات البعيدة تتم بموافقة المستخدم، وإن بيانات اعتماد المزوّد تُخزَّن في إعدادات تشغيل خاصة بالتطبيق. ويقول أيضًا إن Settings تتضمن عرضًا بلغة بسيطة لما يمكن إرساله إلى المزوّد المختار. يتضمن الأمر osd إعدادًا يسمى الموافقة الكاملة يوقف هذه الطلبات؛ ويصفه المطوّر بأنه خيار متعمد وليس الإعداد الافتراضي.',
           'ميزتان توسّعان ما يمكن للوكيل الوصول إليه. يستخدم التحكم في المتصفح ملف Chrome الحقيقي الخاص بك مع تسجيلات الدخول، ويستطيع التحكم في الحاسوب قراءة التطبيقات على شاشتك وتشغيلها. أما بوابة الوصول عن بُعد فهي معطّلة افتراضيًا وتستمع على الجهاز المحلي فقط إلى أن تفعّلها.',
           'لم نعثر على سياسة خصوصية أو شروط استخدام أو صفحة بيانات الشركة في موقع المطوّر. وتذكر صفحة الراعي عنوان تواصل لأسئلة الخصوصية، ولا تذكر المصادر التي قرأناها ما إذا كان التطبيق يرسل بيانات قياس أو تحليلات.',
+          'تأتي النماذج المجانية المدمجة من [OpenCode Zen](https://opencode.ai/docs/zen)، وهي خدمة سحابية لفريق OpenCode، لذا فإن ما ترسله إليها يغادر حاسوبك. وتذكر وثائقها أن النماذج مستضافة في الولايات المتحدة والاتحاد الأوروبي، وأن المزوّدين لا يحتفظون بالبيانات ولا يدرّبون عليها عمومًا، مع استثناءات مذكورة: قد تستخدم بعض النماذج المجانية البيانات المجمّعة لتحسين النموذج خلال فترة المجانية. اقرأ ما يخص النموذج الذي تختاره، ولا ترسل أبحاثًا سرية أو بيانات شخصية إلى نموذج مجاني قبل التحقق.',
         ],
       },
       whoShouldUse: {
@@ -1975,13 +2069,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Open Science Desktop لا يناسب الجميع، وتبقى عدة تفاصيل غير مؤكدة.**',
         ],
         items: [
-          'لا يناسب: من يحتاج إلى أداة تعمل دون اتصال تمامًا ودون ربط أي مزوّد نماذج.',
+          'لا يناسب: من يحتاج إلى أداة ثبت أنها تعمل دون اتصال تمامًا. لم تتحقق PromptQuorum من عمل التطبيق دون إنترنت، حتى مع نموذج محلي.',
           'لا يناسب: من يحتاج اليوم إلى برامج تثبيت موقّعة لـ Windows أو Linux؛ إذ يذكر README توقيع الشيفرة في Windows كعمل قريب.',
-          'غير متحقق منه: هل يعمل نموذج محلي جيدًا عبر التطبيق. يذكر README نقاط اتصال مخصصة متوافقة مع OpenAI، لكن PromptQuorum لم تشغّل أيًا منها.',
+          'غير متحقق منه: مدى جودة عمل نموذج محلي داخل التطبيق. توفر الإعدادات نقطة اتصال Ollama محلية، لكن PromptQuorum لم تشغّلها.',
           'غير متحقق منه: الترتيب في ResearchClawBench، وجودة الأوراق والمراجعات والمراجع التي يولّدها.',
           'غير متحقق منه: متطلبات العتاد غير نظام التشغيل، وهل الحساب مطلوب، وبيانات القياس.',
           'غير متحقق منه: سياسة الخصوصية. لم نجد أيًا منها، لذا فإن تصريحات الخصوصية هنا مأخوذة من README.',
-          'غير متحقق منه: يعرض موقع المطوّر الإصدار v0.7.2 وحلًّا بديلًا لنظام macOS غير الموقّع، بينما يعرض GitHub الإصدار v0.7.3 وإصدارات macOS موقّعة. تتبع هذه المراجعة GitHub.',
+          'غير متحقق منه: لا تزال وثائق المطوّر تصف تحذيرات الإصدارات غير الموقّعة وحلًّا بديلًا لنظام macOS، وتقول صفحة التنزيل إن حزم Linux لمعمارية x86_64 فقط. أما GitHub فيذكر أن إصدارات macOS موقّعة، ويتضمن v0.7.4 حزم Linux لمعمارية ARM64 أيضًا. تتبع هذه المراجعة GitHub.',
           'غير متحقق منه: يظهر ترخيص المستودع على GitHub بوصفه Other؛ ونص MIT مأخوذ من ملف LICENSE، وتحتفظ المهارات المرفقة من أطراف ثالثة بتراخيصها الخاصة.',
         ],
       },
@@ -1994,7 +2088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['الأداة', 'المذكور في المصادر'],
         rows: [
-          { 'الأداة': 'Open Science Desktop', 'المذكور في المصادر': 'منصة سطح مكتب MIT؛ نموذجك الخاص' },
+          { 'الأداة': 'Open Science Desktop', 'المذكور في المصادر': 'منصة MIT؛ نماذج سحابية مجانية أو بمفتاحك أو محلية' },
           { 'الأداة': 'Local Deep Research', 'المذكور في المصادر': 'وكيل بحث مستضاف ذاتيًا مع مراجع؛ نماذج محلية أو سحابية' },
           { 'الأداة': 'Vane', 'المذكور في المصادر': 'محرك إجابات مستضاف ذاتيًا بإجابات موثّقة' },
           { 'الأداة': 'Cherry Studio', 'المذكور في المصادر': 'تطبيق سطح مكتب بوكلاء ومزوّدين كثر ودعم MCP' },
@@ -2012,7 +2106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يشغّل نماذج على حاسوبي؟',
-            a: 'ليس من تلقاء نفسه. فهو يضم بيئة تشغيل وكلاء وليس نموذجًا، وتضيف أنت مفتاح مزوّد أو نقطة اتصال. يذكر README نقاط اتصال مخصصة متوافقة مع OpenAI، لكن PromptQuorum لم تختبر نموذجًا محليًا.',
+            a: 'ليس من تلقاء نفسه: لا يأتي معه نموذج محلي. عبر إعداد نقطة الاتصال المخصصة يمكنك ربط خادم Ollama محلي أو نقطة اتصال أخرى متوافقة مع OpenAI أو Anthropic. لم تختبر PromptQuorum نموذجًا محليًا.',
           },
           {
             q: 'هل هو نفسه OpenScience من Synthetic Sciences؟',
@@ -2024,7 +2118,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما مدى تكرار تحديثه؟',
-            a: 'تعرض صفحة الإصدارات v0.7.0 في 26 أكتوبر، وv0.7.1 في 29 أكتوبر، وv0.7.2 في 7 نوفمبر، وv0.7.3 في 16 نوفمبر 2026؛ أي أربعة إصدارات في نحو ثلاثة أسابيع.',
+            a: 'تعرض صفحة الإصدارات v0.7.0 في 26 أكتوبر، وv0.7.1 في 29 أكتوبر، وv0.7.2 في 7 نوفمبر، وv0.7.3 في 16 نوفمبر، وv0.7.4 في 10 ديسمبر 2026. لا يحدّث التطبيق نفسه، لذا تنزّل كل إصدار جديد من GitHub.',
+          },
+          {
+            q: 'من يطوّر Open Science Desktop، وما هي APEVON؟',
+            a: 'المستودع تابع لمنظمة ai4s-research. وتذكر صفحتها أن شركة APEVON TECHNOLOGIES PTE. LTD. في سنغافورة ترعاها وتتولى صيانتها بصورة رئيسية، وأن عددًا من القائمين الأساسيين على الصيانة أعضاء في فريق APEVON.',
+          },
+          {
+            q: 'هل تتوفر واجهة بالعربية؟',
+            a: 'ليس بعد. يذكر README الإنجليزية والصينية المبسطة واليابانية والإسبانية والألمانية والفرنسية والكورية؛ أما العربية والبرتغالية البرازيلية فمسجلتان لكن لا يمكن اختيارهما حتى الآن.',
           },
         ],
       },
@@ -2048,7 +2150,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[المقارنة مع OpenScience](https://openedscience.com/open-science-desktop-vs-openscience/) — ملاحظة المطوّر بأن المشروعين مستقلان.',
           '[مستودع GitHub](https://github.com/ai4s-research/open-science) — README والقدرات وقسم الأمان والخصوصية وعدد النجوم والالتزامات.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — نص ترخيص MIT.',
-          '[الإصدار v0.7.3](https://github.com/ai4s-research/open-science/releases/tag/v0.7.3) — آخر إصدار والملفات وملاحظات الإصدار.',
+          '[الإصدار v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — آخر إصدار والملفات وملاحظات الإصدار.',
+          '[وثائق OpenCode Zen](https://opencode.ai/docs/zen) — استضافة النماذج السحابية المدمجة والاحتفاظ بالبيانات وشروط التدريب.',
+          '[نصوص الإعدادات في v0.7.4](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — نقطة الاتصال المخصصة وخيار Ollama المحلي.',
         ],
       },
       relatedReading: {
@@ -2068,14 +2172,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-17',
-    dateModified: '2026-11-17',
-    next_refresh_due: '2027-05-18',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-ko.webp',
     title: 'Open Science Desktop 리뷰: 내 파일로 작업하는 무료 AI 연구 워크벤치',
     seoTitle: 'Open Science Desktop 리뷰: AI 연구 워크벤치',
     intro:
-      'Open Science Desktop(이전 이름 Open Science)은 macOS, Windows, Linux용 무료 데스크톱 앱이며 MIT 라이선스입니다. 문헌 검색, 코드, 노트북, 그림, 보고서까지 다루는 연구용 에이전트 작업 환경을 한데 묶었고, 프로젝트 파일과 실행 기록은 로컬 폴더에 남습니다. 모델 제공업체는 직접 연결하므로, 앱을 로컬 엔드포인트로 지정하지 않는 한 모델 자체는 보통 클라우드에서 실행됩니다. 이 리뷰는 개발 측 웹사이트, GitHub 저장소, README, 릴리스 페이지를 근거로 합니다. PromptQuorum은 이 앱을 설치하거나 테스트하지 않았습니다.',
+      'Open Science Desktop(이전 이름 Open Science)은 macOS, Windows, Linux용 무료 데스크톱 앱이며 MIT 라이선스입니다. 문헌 검색, 코드, 노트북, 그림, 보고서까지 다루는 연구용 에이전트 작업 환경을 한데 묶었고, 프로젝트 파일과 실행 기록은 로컬 폴더에 남습니다. 내장된 OpenCode Zen 무료 클라우드 모델을 쓰거나, 본인의 제공업체 키를 추가하거나, Ollama 같은 로컬 엔드포인트를 지정할 수 있습니다. 이 리뷰는 개발 측 웹사이트, GitHub 저장소, README, 릴리스 페이지를 근거로 합니다. PromptQuorum은 이 앱을 설치하거나 테스트하지 않았습니다.',
     metaDescription:
       'Open Science Desktop 리뷰: macOS·Windows·Linux용 무료 MIT 라이선스 AI 연구 워크벤치. 모델은 직접 연결, 파일은 로컬, 개인정보 한계와 대안을 정리했습니다.',
     twitterDescription:
@@ -2096,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     leadAnswerBlock:
-      '**Open Science Desktop은 macOS, Windows, Linux용 무료 MIT 라이선스 데스크톱 앱으로, 프로젝트 폴더에서 AI 에이전트가 문헌을 검색하고 코드와 노트북을 실행하며 그림과 보고서를 만듭니다.** 모델은 포함되어 있지 않습니다. 제공업체 키나 엔드포인트를 추가하므로, 컴퓨터 밖으로 나가는 데이터는 그 선택에 달려 있습니다. 개발 측은 베타 연구 도구라고 설명합니다.',
+      '**Open Science Desktop은 macOS, Windows, Linux용 무료 MIT 라이선스 데스크톱 앱으로, 프로젝트 폴더에서 AI 에이전트가 문헌을 검색하고 코드와 노트북을 실행하며 그림과 보고서를 만듭니다.** 로컬 모델은 포함되어 있지 않습니다. 내장 무료 클라우드 모델을 고르거나, 제공업체 키를 추가하거나, Ollama 같은 로컬 엔드포인트를 연결하므로, 컴퓨터 밖으로 나가는 데이터는 그 선택에 달려 있습니다. 개발 측은 베타 연구 도구라고 설명합니다.',
     quickAnswerTop: {
       ko: {
         question: 'Open Science Desktop은 무엇이며 누구를 위한 것입니까?',
@@ -2106,10 +2210,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '플랫폼: macOS 13+, Windows 10/11 x64, Linux(.deb 및 .rpm).',
           '가격: 앱은 무료이며, 모델 제공업체 사용료는 제공업체가 청구합니다.',
           '라이선스: MIT(저장소의 LICENSE 파일).',
-          'OpenCode 에이전트 런타임이 포함되어 있으며, 제공업체나 엔드포인트는 직접 준비해야 합니다.',
+          'OpenCode 런타임 포함, 무료 클라우드·개인 키·로컬 모델을 지원합니다.',
           '활발히 개발 중인 베타 소프트웨어.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2142,8 +2246,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'macOS, Windows, Linux용 설치 파일이 배포되며 최신 릴리스는 v0.7.3입니다.',
-          '앱은 MIT 라이선스로 무료이고, 사용료는 모델 제공업체에 지불합니다.',
+          'macOS, Windows, Linux용 설치 파일이 배포되며 최신 릴리스는 v0.7.4입니다.',
+          '앱은 MIT 라이선스로 무료입니다. 내장 무료 클라우드 모델이 있으며, 유료 제공업체는 사용료를 따로 청구합니다.',
           '에이전트는 명령 실행, 파일 삭제, 의존성 설치, 네트워크 사용 전에 승인을 요청합니다.',
           '개발 측은 베타 연구 도구라고 설명하며, 결과물은 사용 전에 검증해야 한다고 밝힙니다.',
           'PromptQuorum은 이 앱을 테스트하지 않았으므로, 아래 기능은 모두 개발 측의 설명입니다.',
@@ -2160,7 +2264,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개요',
         content: [
           '**Open Science Desktop은 연구 요청을 계획, 로컬 실행, 서로 연결된 결과물로 바꿔 주는 하나의 데스크톱 앱입니다.**',
-          `저장소는 ai4s-research 조직 소유이며, 이 조직은 APEVON TECHNOLOGIES PTE. LTD.(싱가포르)가 후원하고 주로 유지 관리한다고 설명합니다. 프로젝트는 2026년 7월 GitHub에 만들어졌고, 별이 ${ST.ko('open-science-desktop', 'bare')}개를 넘으며, 이전 이름은 Open Science였습니다. 0.7.3 버전은 2026년 11월 16일에 릴리스되었고 저장소에는 2026년 11월 17일에 커밋이 있어, 개발이 계속되고 있으며 방치된 프로젝트 경고는 해당되지 않습니다.`,
+          `저장소는 ai4s-research 조직 소유이며, 이 조직은 APEVON TECHNOLOGIES PTE. LTD.(싱가포르)가 후원하고 주로 유지 관리한다고 설명합니다. 프로젝트는 2026년 7월 GitHub에 만들어졌고, 별이 ${ST.ko('open-science-desktop', 'bare')}개를 넘으며, 이전 이름은 Open Science였습니다. 최신 버전 v0.7.4는 2026년 12월 10일에 릴리스되었고 저장소의 마지막 푸시는 2026년 12월 14일이어서, 개발이 계속되고 있으며 방치된 프로젝트 경고는 해당되지 않습니다.`,
           '앱은 Tauri 2와 React로 만들어졌고, 이미 쓰고 있는 OpenCode 설정과는 별개로 번들된 OpenCode 런타임을 백그라운드에서 시작합니다. README는 활발히 개발 중인 동작하는 데스크톱 MVP라고 밝히고, 개발 측은 베타 연구 도구라고 부릅니다.',
           '개발 측은 Claude Science 같은 연구 워크벤치를 대체하는 오픈소스 데스크톱 앱이라고 설명하며, README는 ResearchClawBench 순위에서 1위라고 주장합니다. PromptQuorum은 다른 도구와 비교하지 않았고 이 순위도 확인하지 않았습니다.',
           'Synthetic Sciences의 OpenScience는 별개의 프로젝트로, 브라우저 작업 공간을 여는 독립적인 Apache-2.0 명령줄 도구입니다. 개발 측의 비교 페이지도 두 프로젝트가 별개라고 밝힙니다. 이 리뷰는 Open Science Desktop만 다룹니다.',
@@ -2171,7 +2275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '설치 방법',
         content: [
           '**Open Science Desktop은 GitHub Releases의 일반 설치 파일로 설치하며, 개발 측의 다운로드 페이지도 같은 곳을 안내합니다.**',
-          'v0.7.3 릴리스에는 Apple Silicon과 Intel Mac용 .dmg, Windows용 .exe 설치 파일과 IT 관리 배포용 .msi, x86_64와 ARM64 Linux용 .deb 및 .rpm 패키지가 있습니다. README에 따르면 macOS 패키지는 서명 및 공증되어 있고, Windows와 Linux 빌드는 아직 서명되지 않았습니다. Windows 형식은 하나를 골라 계속 사용하십시오.',
+          'v0.7.4 릴리스에는 Apple Silicon과 Intel Mac용 .dmg, Windows용 .exe 설치 파일과 IT 관리 배포용 .msi, x86_64와 ARM64 Linux용 .deb 및 .rpm 패키지가 있습니다. README에 따르면 macOS 패키지는 서명 및 공증되어 있고, Windows와 Linux 빌드는 아직 서명되지 않았습니다. Windows 형식은 하나를 골라 계속 사용하십시오.',
         ],
         columns: ['플랫폼', '받는 방법'],
         rows: [
@@ -2182,7 +2286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '[웹사이트](https://openedscience.com)', '받는 방법': '공식 사이트, [다운로드 페이지](https://openedscience.com/download/)와 [문서](https://openedscience.com/docs/)' },
           { '플랫폼': '개인정보 처리방침', '받는 방법': '페이지를 찾지 못함, 개인정보 항목 참조' },
         ],
-        note: '일반 사용자는 설치 파일을 사용하십시오. 소스에서 빌드하려면 Node.js, pnpm, Rust, Tauri 사전 요건이 필요합니다. 에이전트가 응답하려면 먼저 모델 제공업체 키나 엔드포인트가 필요합니다.',
+        note: '일반 사용자는 설치 파일을 사용하십시오. 소스에서 빌드하려면 Node.js, pnpm, Rust, Tauri 사전 요건이 필요합니다. 에이전트에는 모델이 필요합니다. 내장 무료 모델, 제공업체 키, 로컬 엔드포인트 중 하나를 쓰면 됩니다. 릴리스 노트에 따르면 앱 내 자동 업데이트가 없으므로 새 버전은 GitHub Releases에서 내려받으십시오.',
       },
       features: {
         id: 'features',
@@ -2200,6 +2304,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '자신의 Chrome 프로필을 통한 브라우저 제어와 접근성 API를 통한 데스크톱 앱 조작.',
           '같은 화면을 브라우저나 휴대폰에 제공하는 선택형 게이트웨이와, 화면 없는 서버와 스크립트를 위한 osd 명령.',
           '인터페이스 언어: 영어, 중국어 간체, 일본어, 스페인어, 독일어, 프랑스어, 한국어.',
+          '로컬 모델: 사용자 지정 엔드포인트 설정에서 로컬 Ollama 서버(기본 주소 127.0.0.1:11434/v1, 키 불필요)나 OpenAI·Anthropic 호환 서버를 지정하고 모델 목록을 가져올 수 있습니다.',
+          '0.7.4 버전은 주로 오류 수정 릴리스입니다. 터미널이 설정에서 고른 계정을 따르고, 브라우저 클라이언트를 휴대폰에서 쓰기 편해졌습니다.',
         ],
       },
       privacy: {
@@ -2210,6 +2316,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'README에 따르면 명령 실행, 파일 삭제, 의존성 설치, 원격 연결은 사용자가 승인하며, 제공업체 자격 증명은 앱 전용 런타임 설정에 저장됩니다. 또한 Settings에는 선택한 제공업체로 무엇이 전송될 수 있는지 쉬운 말로 보여 주는 데이터 흐름 화면이 있다고 합니다. osd 명령의 전체 승인이라는 설정은 이러한 확인을 끄며, 개발 측은 이것이 기본값이 아닌 의도적인 선택이라고 설명합니다.',
           '두 기능은 에이전트가 닿는 범위를 넓힙니다. 브라우저 제어는 로그인 상태가 있는 실제 Chrome 프로필을 사용하고, 컴퓨터 사용 기능은 화면의 앱을 읽고 조작할 수 있습니다. 원격 접속 게이트웨이는 기본적으로 꺼져 있으며, 켜기 전까지는 로컬 머신에서만 대기합니다.',
           '개발 측 웹사이트에서는 개인정보 처리방침, 이용 약관, 사업자 정보 페이지를 찾지 못했습니다. 후원사 페이지에는 개인정보 문의용 연락처가 있으며, 앱이 원격 측정이나 분석 데이터를 보내는지는 읽은 출처에 나와 있지 않습니다.',
+          '내장 무료 모델은 OpenCode 팀의 클라우드 서비스인 [OpenCode Zen](https://opencode.ai/docs/zen)에서 제공하므로, 이 모델에 보낸 내용은 컴퓨터 밖으로 나갑니다. 해당 문서에 따르면 모델은 미국과 EU에서 호스팅되며 제공업체는 일반적으로 데이터를 보관하거나 학습에 쓰지 않지만, 예외가 명시되어 있습니다. 일부 무료 모델은 무료 기간에 수집한 데이터를 모델 개선에 사용할 수 있습니다. 선택한 모델의 항목을 확인하고, 확인 없이 기밀 연구 내용이나 개인정보를 무료 모델에 보내지 마십시오.',
         ],
       },
       whoShouldUse: {
@@ -2231,13 +2338,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Open Science Desktop은 모두에게 맞지는 않으며, 몇 가지 세부 사항은 확인되지 않았습니다.**',
         ],
         items: [
-          '맞지 않음: 모델 제공업체를 전혀 연결하지 않고 완전히 오프라인으로 쓸 수 있는 도구가 필요한 분.',
+          '맞지 않음: 완전한 오프라인 동작이 확인된 도구가 필요한 분. 로컬 모델을 쓰더라도 인터넷 없이 동작하는지는 PromptQuorum이 확인하지 않았습니다.',
           '맞지 않음: 지금 당장 서명된 Windows 또는 Linux 설치 파일이 필요한 분. README는 Windows 코드 서명을 가까운 시일 내 작업으로 꼽습니다.',
-          '확인 못 함: 앱을 통해 로컬 모델이 잘 동작하는지. README는 사용자 지정 OpenAI 호환 엔드포인트를 언급하지만 PromptQuorum은 실행해 보지 않았습니다.',
+          '확인 못 함: 앱에서 로컬 모델이 얼마나 잘 동작하는지. 설정에 로컬 Ollama 엔드포인트가 있지만 PromptQuorum은 실행해 보지 않았습니다.',
           '확인 못 함: ResearchClawBench 순위와 생성된 논문, 조사, 인용의 품질.',
           '확인 못 함: 운영 체제 외의 하드웨어 요구 사항, 계정 필요 여부, 원격 측정.',
           '확인 못 함: 개인정보 처리방침. 찾지 못했으므로 여기의 개인정보 관련 설명은 README에서 가져왔습니다.',
-          '확인 못 함: 개발 측 웹사이트는 v0.7.2와 서명되지 않은 macOS용 우회 방법을 안내하지만, GitHub에는 v0.7.3과 서명된 macOS 빌드가 나와 있습니다. 이 리뷰는 GitHub를 따릅니다.',
+          '확인 못 함: 개발 측 문서는 여전히 서명되지 않은 빌드 경고와 macOS 우회 방법을 안내하고, 다운로드 페이지는 Linux 패키지가 x86_64 전용이라고 적고 있습니다. GitHub에 따르면 macOS 빌드는 서명되어 있고 v0.7.4에는 ARM64 Linux 패키지도 있습니다. 이 리뷰는 GitHub를 따릅니다.',
           '확인 못 함: 저장소 라이선스가 GitHub에서는 Other로 표시됩니다. MIT 전문은 LICENSE 파일에서 가져왔고, 함께 제공되는 서드파티 스킬은 각자의 라이선스를 유지합니다.',
         ],
       },
@@ -2250,7 +2357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['도구', '출처에 기재된 내용'],
         rows: [
-          { '도구': 'Open Science Desktop', '출처에 기재된 내용': 'MIT 데스크톱 워크벤치, 모델은 직접 연결' },
+          { '도구': 'Open Science Desktop', '출처에 기재된 내용': 'MIT 데스크톱 워크벤치, 무료 클라우드·개인 키·로컬' },
           { '도구': 'Local Deep Research', '출처에 기재된 내용': '인용 포함 자체 호스팅 연구 에이전트, 로컬/클라우드 LLM' },
           { '도구': 'Vane', '출처에 기재된 내용': '인용 있는 답변을 주는 자체 호스팅 답변 엔진' },
           { '도구': 'Cherry Studio', '출처에 기재된 내용': '다수 제공업체와 MCP를 지원하는 에이전트형 데스크톱 앱' },
@@ -2268,7 +2375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '내 컴퓨터에서 모델이 실행됩니까?',
-            a: '그 자체로는 실행되지 않습니다. 포함된 것은 에이전트 런타임이며 모델이 아니고, 제공업체 키나 엔드포인트를 추가해야 합니다. README는 사용자 지정 OpenAI 호환 엔드포인트를 언급하지만, PromptQuorum은 로컬 모델을 테스트하지 않았습니다.',
+            a: '그 자체로는 실행되지 않습니다. 로컬 모델은 포함되어 있지 않습니다. 사용자 지정 엔드포인트 설정에서 로컬 Ollama 서버나 OpenAI·Anthropic 호환 엔드포인트를 연결할 수 있습니다. PromptQuorum은 로컬 모델을 테스트하지 않았습니다.',
           },
           {
             q: 'Synthetic Sciences의 OpenScience와 같은 것입니까?',
@@ -2280,7 +2387,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '얼마나 자주 업데이트됩니까?',
-            a: '릴리스 페이지에는 v0.7.0이 10월 26일, v0.7.1이 10월 29일, v0.7.2가 11월 7일, v0.7.3이 2026년 11월 16일로 나와 있어, 약 3주 사이에 네 번 릴리스되었습니다.',
+            a: '릴리스 페이지에는 v0.7.0이 10월 26일, v0.7.1이 10월 29일, v0.7.2가 11월 7일, v0.7.3이 11월 16일, v0.7.4가 2026년 12월 10일로 나와 있습니다. 앱은 자동으로 업데이트되지 않으므로 새 버전은 GitHub에서 내려받습니다.',
+          },
+          {
+            q: 'Open Science Desktop은 누가 만듭니까? APEVON은 어떤 회사입니까?',
+            a: '저장소는 ai4s-research 조직 소유입니다. 해당 조직 페이지에 따르면 싱가포르의 APEVON TECHNOLOGIES PTE. LTD.가 후원하며 주로 유지 관리하고, 핵심 메인테이너 중 여러 명이 APEVON 팀원입니다.',
+          },
+          {
+            q: '한국어로 사용할 수 있습니까?',
+            a: '예. README는 인터페이스 언어로 영어, 중국어 간체, 일본어, 스페인어, 독일어, 프랑스어, 한국어를 들고 있으며 한국어 README도 있습니다. 브라질 포르투갈어와 아랍어는 등록되어 있지만 아직 선택할 수 없습니다.',
           },
         ],
       },
@@ -2304,7 +2419,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[OpenScience와의 비교](https://openedscience.com/open-science-desktop-vs-openscience/) — 두 프로젝트가 독립적이라는 개발 측의 안내.',
           '[GitHub 저장소](https://github.com/ai4s-research/open-science) — README, 기능, 안전 및 개인정보 항목, 별 수와 커밋.',
           '[LICENSE](https://github.com/ai4s-research/open-science/blob/master/LICENSE) — MIT 라이선스 전문.',
-          '[릴리스 v0.7.3](https://github.com/ai4s-research/open-science/releases/tag/v0.7.3) — 최신 릴리스, 파일, 릴리스 노트.',
+          '[릴리스 v0.7.4](https://github.com/ai4s-research/open-science/releases/tag/v0.7.4) — 최신 릴리스, 파일, 릴리스 노트.',
+          '[OpenCode Zen 문서](https://opencode.ai/docs/zen) — 내장 클라우드 모델의 호스팅, 보관, 학습 조건.',
+          '[v0.7.4 설정 화면 문구](https://github.com/ai4s-research/open-science/blob/v0.7.4/apps/desktop/src/i18n/locales/en/settings.json) — 사용자 지정 엔드포인트와 로컬 Ollama 옵션.',
         ],
       },
       relatedReading: {
