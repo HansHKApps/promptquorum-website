@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Jan (Apache 2.0, MCP) oder LM Studio (ausgefeilte Oberfläche, Modellshop): beide kostenlos, offline, für Mac, Windows und Linux. Was passt zu Ihnen?',
     leadAnswerBlock: 'Jan für offenen Code, LM Studio für Komfort. Beide sind kostenlos, führen lokale Modelle nach dem Download offline aus und unterstützen Apple-Silicon-Macs, Windows und Linux.',
     publishDate: '2026-05-18',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-18',
     quickAnswerTop: {
@@ -330,6 +330,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[LM Studio: Dienst ohne Oberfläche](https://lmstudio.ai/docs/developer/core/headless)',
           '[LM Studio Bionic: Dokumentation](https://lmstudio.ai/docs/bionic)',
           '[LM Studio Bionic: Preise](https://lmstudio.ai/pricing)',
+          '[Jan: Sprachauswahl in Version 0.8.8 (Quellcode)](https://github.com/janhq/jan/blob/v0.8.8/web-app/src/containers/LanguageSwitcher.tsx)',
+          '[LM Studio: Oberflächensprachen](https://lmstudio.ai/docs/app/user-interface/languages)',
         ],
       },
       relatedReading: {
@@ -367,7 +369,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Was ist LM Studio Bionic?',
-            a: 'Bionic ist eine eigenständige Agent-App von LM Studio für Mac, Windows und Linux, die offene Modelle für Programmierung, Recherche und Dateiarbeit nutzt. Sie führt lokale Modelle über die LM-Studio-Runtime aus und kann über ein LM-Studio-Konto Cloud-Modelle verwenden. Sie ist nicht als Open Source veröffentlicht und ersetzt die LM-Studio-Chat-App nicht. Die Preisseite von LM Studio nennt einen Free-Plan, Bionic+ für 20 US-Dollar pro Monat und Pro für 100 US-Dollar pro Monat.',
+            a: 'Bionic ist eine eigenständige Agent-App von LM Studio für Mac, Windows und Linux, die offene Modelle für Programmierung, Recherche und Dateiarbeit nutzt. Sie führt lokale Modelle über die LM-Studio-Runtime aus und kann über ein LM-Studio-Konto Cloud-Modelle verwenden. Sie ist nicht als Open Source veröffentlicht und ersetzt die LM-Studio-Chat-App nicht. Die Preisseite von LM Studio nannte am 19. Dezember 2026 einen Free-Plan, Bionic+ für 20 US-Dollar pro Monat und Pro für 100 US-Dollar pro Monat.',
           },
           {
             q: 'Welche App hat die größere Modellbibliothek?',
@@ -380,6 +382,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'Welche App hat die bessere lokale API?',
             a: 'Beide nehmen Anfragen im OpenAI- und im Anthropic-Format an. Jan nutzt standardmäßig Port 1337, ein API-Schlüssel ist optional. LM Studio nutzt Port 1234, die Authentifizierung ist standardmäßig deaktiviert.',
+          },
+          {
+            q: 'Haben Jan und LM Studio eine deutsche Oberfläche?',
+            a: 'Ja, beide lassen sich auf Deutsch umstellen. In Jan 0.8.8 wählen Sie die Sprache unter Einstellungen > Allgemein > Sprache. In LM Studio öffnen Sie die Einstellungen (Cmd + , unter macOS, Ctrl + , unter Windows und Linux) und nutzen das Menü Preferences > Language; die Übersetzungen dort stammen laut LM Studio von Freiwilligen aus der Community. Die Menüsprache legt nicht fest, wie gut ein Modell auf Deutsch antwortet – das hängt vom gewählten Modell ab. Stand: 19. Dezember 2026.',
           },
         ],
       },
@@ -562,7 +568,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Jan（Apache 2.0・MCP対応）とLM Studio（洗練UI・モデルストア）を比較。どちらも無料・オフライン対応でMac/Windows/Linux対応。カスタマイズならJan、手軽さならLM Studio。',
     leadAnswerBlock: 'コードを変えたいならJan、手軽さならLM Studio。どちらも無料で、Apple Silicon搭載Mac、Windows、Linuxで動き、モデルのダウンロード後はオフラインで使えます。',
     publishDate: '2026-05-18',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-18',
     quickAnswerTop: {
@@ -666,6 +672,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[LM Studioのヘッドレスサービス](https://lmstudio.ai/docs/developer/core/headless)',
           '[LM Studio Bionicのドキュメント](https://lmstudio.ai/docs/bionic)',
           '[LM Studio Bionicの料金](https://lmstudio.ai/pricing)',
+          '[Janの言語選択（バージョン0.8.8のソースコード）](https://github.com/janhq/jan/blob/v0.8.8/web-app/src/containers/LanguageSwitcher.tsx)',
+          '[LM Studioの表示言語](https://lmstudio.ai/docs/app/user-interface/languages)',
         ],
       },
       relatedReading: {
@@ -703,7 +711,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'LM Studio Bionicとは何ですか？',
-            a: 'BionicはLM Studioの独立したエージェントアプリ（Mac・Windows・Linux対応）で、オープンモデルをコーディング、リサーチ、ファイル作業に使います。ローカルモデルはLM Studioのランタイムで実行し、LM Studioアカウント経由でクラウドモデルも利用できます。オープンソースとしては公開されておらず、LM Studioのチャットアプリの代わりにもなりません。LM Studioの料金ページには、Freeプラン、月額20米ドルのBionic+、月額100米ドルのProが掲載されています。',
+            a: 'BionicはLM Studioの独立したエージェントアプリ（Mac・Windows・Linux対応）で、オープンモデルをコーディング、リサーチ、ファイル作業に使います。ローカルモデルはLM Studioのランタイムで実行し、LM Studioアカウント経由でクラウドモデルも利用できます。オープンソースとしては公開されておらず、LM Studioのチャットアプリの代わりにもなりません。2026年12月19日時点で、LM Studioの料金ページにはFreeプラン、月額20米ドルのBionic+、月額100米ドルのProが掲載されています。',
           },
           {
             q: 'どちらのアプリがモデルライブラリが大きいですか？',
@@ -716,6 +724,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'ローカルAPIはどちらが優れていますか？',
             a: 'どちらもOpenAI形式とAnthropic形式のリクエストを受け付けます。Janの既定ポートは1337で、APIキーは任意です。LM Studioはポート1234を使い、認証は初期状態でオフです。',
+          },
+          {
+            q: 'JanとLM Studioは日本語で使えますか？',
+            a: 'はい、どちらも画面表示を日本語に切り替えられます。Jan 0.8.8では「設定」>「全般」>「言語」で日本語を選びます。LM Studioは設定（macOSはCmd + ,、WindowsとLinuxはCtrl + ,）を開き、Preferences > Languageで切り替えます。LM Studioの翻訳はコミュニティの有志によるものです。メニューが日本語でも、回答の日本語の質は選ぶモデルによって変わります（2026年12月19日確認）。',
           },
         ],
       },
@@ -1423,7 +1435,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     metaDescription: 'Jan(Apache 2.0, MCP)과 LM Studio(세련된 UI, 모델 스토어) 비교: 둘 다 무료·오프라인, Mac/Windows/Linux 지원. 무엇을 고를까요?',
     leadAnswerBlock: '코드를 바꾸려면 Jan, 편의성은 LM Studio를 선택하십시오. 둘 다 무료이고 Apple Silicon Mac, Windows, Linux에서 로컬 모델을 실행하며 다운로드 후에는 오프라인으로 작동합니다.',
     publishDate: '2026-05-18',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-06-18',
     current_models_mentioned: [],
@@ -1554,6 +1566,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[LM Studio 헤드리스 서비스](https://lmstudio.ai/docs/developer/core/headless)',
           '[LM Studio Bionic 문서](https://lmstudio.ai/docs/bionic)',
           '[LM Studio Bionic 요금](https://lmstudio.ai/pricing)',
+          '[Jan 언어 선택(0.8.8 버전 소스 코드)](https://github.com/janhq/jan/blob/v0.8.8/web-app/src/containers/LanguageSwitcher.tsx)',
+          '[LM Studio 표시 언어](https://lmstudio.ai/docs/app/user-interface/languages)',
         ],
       },
       faq: {
@@ -1582,7 +1596,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'LM Studio Bionic이란 무엇입니까?',
-            a: 'Bionic은 LM Studio의 별도 에이전트 앱(Mac, Windows, Linux)으로, 오픈 모델을 코딩, 리서치, 파일 작업에 활용합니다. 로컬 모델은 LM Studio 런타임으로 실행하고, LM Studio 계정을 통해 클라우드 모델도 사용할 수 있습니다. 오픈 소스로 공개되지 않았으며 LM Studio 채팅 앱을 대체하지 않습니다. LM Studio 요금 페이지에는 Free 플랜, 월 20달러(USD)의 Bionic+, 월 100달러(USD)의 Pro가 안내되어 있습니다.',
+            a: 'Bionic은 LM Studio의 별도 에이전트 앱(Mac, Windows, Linux)으로, 오픈 모델을 코딩, 리서치, 파일 작업에 활용합니다. 로컬 모델은 LM Studio 런타임으로 실행하고, LM Studio 계정을 통해 클라우드 모델도 사용할 수 있습니다. 오픈 소스로 공개되지 않았으며 LM Studio 채팅 앱을 대체하지 않습니다. 2026년 12월 19일 기준 LM Studio 요금 페이지에는 Free 플랜, 월 20달러(USD)의 Bionic+, 월 100달러(USD)의 Pro가 안내되어 있습니다.',
           },
           {
             q: '어느 앱이 더 큰 모델 라이브러리를 제공합니까?',
@@ -1595,6 +1609,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: '어느 쪽의 로컬 API가 더 낫습니까?',
             a: '두 앱 모두 OpenAI 형식과 Anthropic 형식의 요청을 받습니다. Jan은 기본 포트 1337을 사용하며 API 키는 선택 사항입니다. LM Studio는 포트 1234를 사용하며 인증은 기본적으로 꺼져 있습니다.',
+          },
+          {
+            q: 'Jan과 LM Studio는 한국어로 사용할 수 있습니까?',
+            a: '예, 두 앱 모두 화면 언어를 한국어로 바꿀 수 있습니다. Jan 0.8.8에서는 ‘설정’ > ‘일반’ > ‘언어’에서 한국어를 선택합니다. LM Studio에서는 설정(macOS는 Cmd + , / Windows와 Linux는 Ctrl + ,)을 연 뒤 Preferences > Language에서 변경합니다. LM Studio의 번역은 커뮤니티 자원봉사자들이 제공합니다. 메뉴가 한국어여도 한국어 답변의 품질은 선택한 모델에 따라 달라집니다(2026년 12월 19일 확인).',
           },
         ],
       },
