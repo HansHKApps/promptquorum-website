@@ -23,7 +23,7 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'], // macOS 12+ (Apple silicon + Intel), Windows 10+ x64, Linux x64 AppImage (no AI terminal); Android APK is a remote client only, iOS builds from source
   worksWith: ['Claude Code', 'Codex', 'OpenAI', 'Anthropic', 'GitHub Copilot', 'DeepSeek', 'OpenRouter'],
   engine: 'external', // ships no model of its own; uses Claude Code, Codex, its own Halo SDK engine, or Anthropic/OpenAI-compatible APIs
-  license: 'Custom (MIT text plus an added right-of-final-interpretation clause)', // LICENSE at tag v3.2.1, read 2026-12-19
+  license: 'Custom (permissive text with an added right-of-final-interpretation clause)', // LICENSE at tag v3.2.1, read 2026-12-19
   price: 'free', // free; model usage billed by the user's own provider or account
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no hardware figure stated
   stars: 1958, // GitHub API 2026-12-19

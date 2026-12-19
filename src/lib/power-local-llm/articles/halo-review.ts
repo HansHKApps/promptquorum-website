@@ -1833,7 +1833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '什么是 Digital Humans？', a: '按计划或事件运行的 AI 成员，可从商店安装或一句话创建，并可组成团队。GitHub 上的 Digital Human Protocol 允许用户发布自己的 Digital Human。' },
           { q: 'Halo 能在手机上使用吗？', a: 'Android 的 .apk 和需从源码构建的 iOS 版本是您电脑上运行的 Halo 的远程客户端，并非独立应用。也可以通过浏览器或飞书、微信、企业微信机器人访问。' },
           { q: 'Halo 如何更新？', a: '它在后台下载更新并提示重启；必需的更新无法推迟，手动检查位于“设置”的“关于”中。' },
-          { q: 'Halo 和 Claude Code 桌面版有什么区别？', a: 'Claude Code 桌面应用是 Anthropic 自家产品，其快速入门要求付费的 Claude 订阅，其他使用途径另有说明。Halo 是另一个项目的 免费应用，可把 Claude Code 作为多个引擎之一，也接受其他兼容 Anthropic 或 OpenAI 的 API。我们没有实测对比二者。' },
+          { q: 'Halo 和 Claude Code 桌面版有什么区别？', a: 'Claude Code 桌面应用是 Anthropic 自家产品，其快速入门要求付费的 Claude 订阅，其他使用途径另有说明。Halo 是另一个项目的免费应用，可把 Claude Code 作为多个引擎之一，也接受其他兼容 Anthropic 或 OpenAI 的 API。我们没有实测对比二者。' },
         ],
       },
       verdict: {
