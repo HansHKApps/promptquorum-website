@@ -102,6 +102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'If you already run a local-first setup (Home Assistant, local storage, no cloud dependency), you may see less direct benefit since your data already stays local rather than needing a portability right to extract it from a manufacturer.',
           'The more relevant case is hybrid devices that still report some data to a manufacturer cloud service even in a mostly-local setup — portability rights are about that data specifically.',
           'The obligation has been legally in force since September 12, 2025, but this article does not track manufacturer-by-manufacturer compliance — check a specific device\'s current documentation rather than assuming broad industry-wide changes have already rolled out just because the deadline has passed.',
+          "Voice assistants are included only insofar as they interact with a connected product or related service, for example when you control a device by voice (Article 1(4)).",
         ],
       },
       newProducts: {
@@ -128,6 +129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Data holders can restrict sharing to protect product security (Article 4(2)) and can protect trade secrets, in exceptional cases by refusing specific data (Article 4(6)-(8)).",
           "You may not use the data to build a competing device (Article 4(10)), and companies designated as gatekeepers under the Digital Markets Act cannot receive it (Article 5(3)).",
           "Personal data about other people, for example guests in your home, is shared only with a valid GDPR legal basis (Articles 4(12) and 5(7)).",
+          "The user rights are tied to connected products placed on the EU market and to users in the EU, and the Regulation covers recipients of shared data that are in the EU (Article 1(3)). According to Germany's [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html) (in German), a device bought outside the EU and brought in later does not count as placed on the EU market.",
         ],
       },
       howToAsk: {
@@ -140,6 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Say which device you mean, which data you want and, if it should go to someone else, which third party (Article 5(1)). Access and sharing are free of charge to you.",
           "Before buying, ask what data the product produces, where it is stored and how you get it; sellers and service providers must tell you (Article 3(2)-(3)).",
           "If a request is refused or ignored, you can complain to the competent authority in your EU country (Articles 37 and 38), use a certified dispute settlement body (Article 10) or go to court.",
+          "A third party that receives your data may use it only for the purposes and on the terms agreed with you, and must erase it once it is no longer needed for that purpose, unless you agree otherwise for non-personal data (Article 6(1)). The data holder may use readily available non-personal data only on the basis of a contract with you (Article 4(13)).",
         ],
       },
       whatToCheck: {
@@ -297,6 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Wenn du bereits ein lokal-first-Setup betreibst (Home Assistant, lokaler Speicher, keine Cloud-Abhängigkeit), profitierst du möglicherweise weniger direkt, da deine Daten bereits lokal bleiben, statt ein Portabilitätsrecht zu brauchen, um sie von einem Hersteller zu extrahieren.',
           'Relevanter ist der Fall hybrider Geräte, die auch in einem größtenteils lokalen Setup noch einige Daten an einen Cloud-Dienst des Herstellers melden — Portabilitätsrechte betreffen speziell diese Daten.',
           'Die Pflicht gilt rechtlich seit dem 12. September 2025, aber dieser Artikel verfolgt nicht die Compliance einzelner Hersteller — prüfe die aktuelle Dokumentation eines konkreten Geräts, statt anzunehmen, dass branchenweite Änderungen bereits umgesetzt sind, nur weil die Frist verstrichen ist.',
+          "Sprachassistenten sind nur insoweit erfasst, als sie mit einem vernetzten Produkt oder verbundenen Dienst interagieren, etwa wenn du ein Gerät per Sprache steuerst (Artikel 1 Absatz 4).",
         ],
       },
       newProducts: {
@@ -323,6 +327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Dateninhaber können die Weitergabe zum Schutz der Produktsicherheit einschränken (Artikel 4 Absatz 2) und Geschäftsgeheimnisse schützen, in Ausnahmefällen durch Ablehnung bestimmter Daten (Artikel 4 Absätze 6–8).",
           "Du darfst die Daten nicht nutzen, um ein konkurrierendes Gerät zu entwickeln (Artikel 4 Absatz 10), und Torwächter nach dem Digital Markets Act dürfen sie nicht erhalten (Artikel 5 Absatz 3).",
           "Personenbezogene Daten anderer, etwa von Gästen, werden nur mit gültiger Rechtsgrundlage nach DSGVO weitergegeben (Artikel 4 Absatz 12 und Artikel 5 Absatz 7).",
+          "Die Nutzerrechte knüpfen an vernetzte Produkte an, die in der EU in Verkehr gebracht wurden, und an Nutzer in der EU; bei Datenempfängern erfasst die Verordnung solche in der EU (Artikel 1 Absatz 3). Nach Angaben der [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html) gilt ein außerhalb der EU gekauftes und später eingeführtes Gerät nicht als in der EU in Verkehr gebracht.",
         ],
       },
       howToAsk: {
@@ -335,6 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Nenne das Gerät, die gewünschten Daten und, falls sie an jemand anderen gehen sollen, den Dritten (Artikel 5 Absatz 1). Zugang und Weitergabe sind für dich kostenlos.",
           "Frage vor dem Kauf, welche Daten das Produkt erzeugt, wo sie gespeichert werden und wie du sie bekommst; Verkäufer und Diensteanbieter müssen dich informieren (Artikel 3 Absätze 2–3).",
           "Wird ein Antrag abgelehnt oder ignoriert, kannst du dich bei der zuständigen Behörde beschweren (Artikel 37 und 38), eine zugelassene Streitbeilegungsstelle nutzen (Artikel 10) oder klagen. In Deutschland ist seit dem 30. Mai 2026 die [Bundesnetzagentur](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260530_DA.html) zuständig.",
+          "Ein Dritter, der deine Daten erhält, darf sie nur zu den mit dir vereinbarten Zwecken und Bedingungen nutzen und muss sie löschen, sobald sie dafür nicht mehr nötig sind, außer du vereinbarst für nicht personenbezogene Daten etwas anderes (Artikel 6 Absatz 1). Der Dateninhaber darf ohne Weiteres verfügbare nicht personenbezogene Daten nur auf Grundlage eines Vertrags mit dir nutzen (Artikel 4 Absatz 13).",
         ],
       },
       whatToCheck: {
@@ -493,6 +499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Si vous utilisez déjà une configuration axée sur le local (Home Assistant, stockage local, aucune dépendance au cloud), vous constaterez peut-être un bénéfice moins direct puisque vos données restent déjà locales plutôt que d'avoir besoin d'un droit de portabilité pour les extraire d'un fabricant.",
           "Le cas le plus pertinent concerne les appareils hybrides qui rapportent encore certaines données à un service cloud du fabricant même dans une configuration majoritairement locale — les droits de portabilité concernent spécifiquement ces données.",
           "L'obligation est légalement en vigueur depuis le 12 septembre 2025, mais cet article ne suit pas la conformité fabricant par fabricant — vérifiez la documentation actuelle d'un appareil spécifique plutôt que de supposer que des changements généralisés à l'échelle de l'industrie ont déjà été déployés simplement parce que l'échéance est passée.",
+          "Les assistants vocaux ne sont visés que dans la mesure où ils interagissent avec un produit connecté ou un service connexe, par exemple quand vous commandez un appareil à la voix (article 1er, paragraphe 4).",
         ],
       },
       newProducts: {
@@ -519,6 +526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Le détenteur peut restreindre le partage pour la sécurité du produit (article 4, paragraphe 2) et protéger ses secrets d'affaires, en refusant exceptionnellement certaines données (article 4, paragraphes 6 à 8).",
           "Vous ne pouvez pas utiliser les données pour créer un appareil concurrent (article 4, paragraphe 10), et les contrôleurs d'accès au titre du Digital Markets Act ne peuvent pas les recevoir (article 5, paragraphe 3).",
           "Les données personnelles d'autres personnes, par exemple vos invités, ne sont partagées qu'avec une base légale RGPD valable (article 4, paragraphe 12, et article 5, paragraphe 7).",
+          "Les droits des utilisateurs concernent les produits connectés mis sur le marché de l'UE et les utilisateurs établis dans l'UE ; pour les destinataires des données, le règlement vise ceux situés dans l'UE (article 1er, paragraphe 3). Selon la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html) allemande (en allemand), un appareil acheté hors de l'UE puis importé n'est pas considéré comme mis sur le marché de l'UE.",
         ],
       },
       howToAsk: {
@@ -531,6 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Indiquez l'appareil, les données voulues et, s'il faut les transmettre, le tiers destinataire (article 5, paragraphe 1). L'accès et le partage sont gratuits pour vous.",
           "Avant d'acheter, demandez quelles données le produit génère, où elles sont stockées et comment les obtenir : vendeurs et prestataires doivent vous l'indiquer (article 3, paragraphes 2 et 3).",
           "En cas de refus ou de silence, vous pouvez saisir l'autorité compétente de votre pays (articles 37 et 38), un organisme de règlement des litiges certifié (article 10) ou un tribunal.",
+          "Le tiers qui reçoit vos données ne peut les utiliser qu'aux fins et aux conditions convenues avec vous et doit les effacer dès qu'elles ne sont plus nécessaires, sauf accord contraire pour les données non personnelles (article 6, paragraphe 1). Le détenteur ne peut utiliser les données non personnelles facilement accessibles que sur la base d'un contrat avec vous (article 4, paragraphe 13).",
         ],
       },
       whatToCheck: {
@@ -688,6 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'すでにローカルファーストの構成（Home Assistant、ローカルストレージ、クラウド依存なし）を運用している場合、データはすでにローカルに留まっているため、メーカーからそれを取り出すための移植性の権利が必要ないという点で、直接的な恩恵は少ないかもしれません。',
           'より関連性が高いのは、ほとんどローカルな構成であっても、依然として一部のデータをメーカーのクラウドサービスに報告するハイブリッド機器のケースです — 移植性の権利は特にそのデータに関するものです。',
           'この義務は2025年9月12日から法的に施行されていますが、この記事はメーカーごとのコンプライアンスを追跡していません — 期限が過ぎたからといって業界全体の変更がすでに展開されていると想定するのではなく、特定の機器の現在のドキュメントを確認してください。',
+          "音声アシスタントは、コネクテッド製品や関連サービスとやり取りする範囲でのみ対象です。たとえば声で機器を操作する場合です(第1条第4項)。",
         ],
       },
       newProducts: {
@@ -714,6 +724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "データ保有者は製品の安全のために共有を制限でき(第4条第2項)、営業秘密を守るため例外的に特定データを拒否できます(第4条第6項〜第8項)。",
           "取得したデータを競合機器の開発に使うことはできません(第4条第10項)。デジタル市場法の「ゲートキーパー」はこのデータを受け取れません(第5条第3項)。",
           "来客など他人の個人データは、GDPR上の適法な根拠がある場合のみ提供されます(第4条第12項、第5条第7項)。",
+          "利用者の権利は、EU市場に投入されたコネクテッド製品と、EU域内の利用者が対象です。データの受領者については、EU域内の受領者が対象です(第1条第3項)。ドイツの[Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html)(ドイツ語)によると、EU域外で購入して後から持ち込んだ機器は、EU市場に投入されたものとは扱われません。",
         ],
       },
       howToAsk: {
@@ -726,6 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "対象の機器、欲しいデータ、他者に渡す場合はその第三者を伝えます(第5条第1項)。アクセスと共有は利用者には無料です。",
           "購入前に、製品がどんなデータを生成し、どこに保存され、どう取得するかを確認してください。販売者やサービス提供者には説明義務があります(第3条第2項・第3項)。",
           "請求が拒否または無視された場合は、居住国などの所管当局に苦情を申し立てる(第37条・第38条)、認定された紛争解決機関を利用する(第10条)、裁判所に訴える方法があります。",
+          "データを受け取る第三者は、利用者と合意した目的と条件の範囲でのみ使用でき、不要になれば削除しなければなりません。非個人データについては別の合意も可能です(第6条第1項)。データ保有者は、容易に入手できる非個人データを、利用者との契約に基づいてのみ使用できます(第4条第13項)。",
         ],
       },
       whatToCheck: {
@@ -883,6 +895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '如果你已经在运行本地优先的配置（Home Assistant、本地存储、不依赖云端），你可能看到的直接好处较少，因为你的数据已经保留在本地，而不需要可携权才能从制造商那里提取出来。',
           '更相关的情形是混合型设备，即使在大部分本地化的配置中，仍会向制造商云服务报告部分数据——可携权正是针对这部分数据。',
           '该义务自2025年9月12日起已具有法律效力，但本文并未逐一追踪各制造商的合规情况——请查阅具体设备的当前文档，而不要仅因截止日期已过就假定行业范围内的变化已经全面落地。',
+          "语音助手仅在与联网产品或相关服务发生交互的范围内适用,例如用语音控制设备时(第1条第4款)。",
         ],
       },
       newProducts: {
@@ -909,6 +922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "数据持有者可为产品安全限制共享(第4条第2款),并可保护商业秘密,在例外情况下拒绝提供特定数据(第4条第6至8款)。",
           "不得用这些数据开发竞争性设备(第4条第10款);《数字市场法案》下的\"守门人\"企业不得接收(第5条第3款)。",
           "其他人的个人数据(例如访客),仅在具备GDPR合法依据时才会提供(第4条第12款、第5条第7款)。",
+          "用户权利针对投放到欧盟市场的联网产品以及欧盟境内的用户;就数据接收方而言,条例涵盖欧盟境内的接收方(第1条第3款)。据德国[联邦网络管理局](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html)(德语)说明,在欧盟以外购买、之后带入欧盟的设备不视为投放到欧盟市场。",
         ],
       },
       howToAsk: {
@@ -921,6 +935,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "说明是哪台设备、需要哪些数据;如需交给他人,指明第三方(第5条第1款)。访问和共享对你免费。",
           "购买前询问产品会产生哪些数据、存储在哪里、如何获取;销售方和服务提供方必须告知(第3条第2至3款)。",
           "若请求被拒绝或无人理会,可向所在欧盟国家的主管机关投诉(第37条、第38条),选择经认证的争议解决机构(第10条),或向法院起诉。",
+          "接收你数据的第三方只能按与你约定的目的和条件使用,并在该目的不再需要时删除;对非个人数据可另行约定(第6条第1款)。数据持有者只有依据与你的合同,才能使用易于获取的非个人数据(第4条第13款)。",
         ],
       },
       whatToCheck: {
@@ -1078,6 +1093,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Si ya tienes una configuración centrada en lo local (Home Assistant, almacenamiento local, sin dependencia de la nube), podrías ver un beneficio menos directo ya que tus datos ya permanecen locales en lugar de necesitar un derecho de portabilidad para extraerlos de un fabricante.',
           'El caso más relevante son los dispositivos híbridos que aún reportan algunos datos a un servicio en la nube del fabricante incluso en una configuración mayormente local — los derechos de portabilidad tratan específicamente sobre esos datos.',
           'La obligación ha estado legalmente en vigor desde el 12 de septiembre de 2025, pero este artículo no rastrea el cumplimiento fabricante por fabricante — verifica la documentación actual de un dispositivo específico en lugar de asumir que ya se han implementado cambios amplios en toda la industria solo porque el plazo ha pasado.',
+          "Los asistentes de voz solo están incluidos en la medida en que interactúan con un producto conectado o un servicio relacionado, por ejemplo cuando controlas un aparato con la voz (artículo 1, apartado 4).",
         ],
       },
       newProducts: {
@@ -1104,6 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "El titular puede restringir el uso compartido por la seguridad del producto (artículo 4, apartado 2) y proteger secretos comerciales, en casos excepcionales negando datos concretos (artículo 4, apartados 6 a 8).",
           "No puedes usar los datos para desarrollar un aparato competidor (artículo 4, apartado 10), y los guardianes de acceso del Reglamento de Mercados Digitales no pueden recibirlos (artículo 5, apartado 3).",
           "Los datos personales de otras personas, como tus invitados, solo se comparten con una base jurídica válida del RGPD (artículo 4, apartado 12, y artículo 5, apartado 7).",
+          "Los derechos de usuario se refieren a productos conectados introducidos en el mercado de la UE y a usuarios en la UE; en cuanto a los destinatarios de los datos, el Reglamento abarca a los que están en la UE (artículo 1, apartado 3). Según la [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html) alemana (en alemán), un aparato comprado fuera de la UE y traído después no cuenta como introducido en el mercado de la UE.",
         ],
       },
       howToAsk: {
@@ -1116,6 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Indica el aparato, los datos que quieres y, si deben ir a otra parte, el tercero (artículo 5, apartado 1). El acceso y el envío son gratuitos para ti.",
           "Antes de comprar, pregunta qué datos genera el producto, dónde se guardan y cómo obtenerlos; vendedores y proveedores de servicios deben informarte (artículo 3, apartados 2 y 3).",
           "Si deniegan o ignoran tu solicitud, puedes reclamar ante la autoridad competente de tu país (artículos 37 y 38), acudir a un órgano de resolución de litigios certificado (artículo 10) o a los tribunales.",
+          "El tercero que recibe tus datos solo puede usarlos para los fines y en las condiciones acordados contigo, y debe borrarlos cuando ya no sean necesarios, salvo que acordéis otra cosa para datos no personales (artículo 6, apartado 1). El titular solo puede usar los datos no personales fácilmente disponibles en virtud de un contrato contigo (artículo 4, apartado 13).",
         ],
       },
       whatToCheck: {
@@ -1273,6 +1291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Se você já usa uma configuração local-first (Home Assistant, armazenamento local, sem dependência de nuvem), pode ver um benefício menos direto, já que seus dados já permanecem locais em vez de precisar de um direito de portabilidade para extraí-los de um fabricante.',
           'O caso mais relevante são dispositivos híbridos que ainda reportam alguns dados para um serviço em nuvem do fabricante mesmo em uma configuração majoritariamente local — direitos de portabilidade tratam especificamente desses dados.',
           'A obrigação está legalmente em vigor desde 12 de setembro de 2025, mas este artigo não rastreia a conformidade fabricante por fabricante — verifique a documentação atual de um dispositivo específico em vez de presumir que mudanças amplas em toda a indústria já foram implementadas apenas porque o prazo passou.',
+          "Assistentes de voz só entram na medida em que interagem com um produto conectado ou serviço relacionado, por exemplo quando você controla um aparelho por voz (artigo 1, item 4).",
         ],
       },
       newProducts: {
@@ -1299,6 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "O detentor pode restringir o compartilhamento pela segurança do produto (artigo 4, item 2) e proteger segredos comerciais, em casos excepcionais recusando dados específicos (artigo 4, itens 6 a 8).",
           "Você não pode usar os dados para criar um aparelho concorrente (artigo 4, item 10), e os controladores de acesso do Digital Markets Act não podem recebê-los (artigo 5, item 3).",
           "Dados pessoais de outras pessoas, como visitantes, só são compartilhados com base legal válida do RGPD (artigo 4, item 12, e artigo 5, item 7).",
+          "Os direitos do usuário valem para produtos conectados colocados no mercado da UE e para usuários na UE; quanto aos destinatários dos dados, o regulamento abrange os que estão na UE (artigo 1, item 3). Segundo a [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html) alemã (em alemão), um aparelho comprado fora da UE e levado depois não conta como colocado no mercado da UE.",
         ],
       },
       howToAsk: {
@@ -1311,6 +1331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Diga qual é o aparelho, quais dados quer e, se forem para outra parte, qual terceiro (artigo 5, item 1). O acesso e o envio são gratuitos para você.",
           "Antes de comprar, pergunte que dados o produto gera, onde ficam e como obtê-los; vendedores e provedores de serviços precisam informar (artigo 3, itens 2 e 3).",
           "Se o pedido for recusado ou ignorado, você pode reclamar à autoridade competente do país da UE (artigos 37 e 38), recorrer a um órgão certificado de solução de disputas (artigo 10) ou à Justiça.",
+          "O terceiro que recebe seus dados só pode usá-los para as finalidades e nas condições combinadas com você e deve apagá-los quando deixarem de ser necessários, salvo acordo diferente para dados não pessoais (artigo 6, item 1). O detentor só pode usar dados não pessoais prontamente disponíveis com base em um contrato com você (artigo 4, item 13).",
         ],
       },
       whatToCheck: {
@@ -1468,6 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'إذا كنت تدير بالفعل إعدادًا محليًا أولاً (Home Assistant، تخزين محلي، لا اعتماد على السحابة)، فقد ترى فائدة أقل مباشرة لأن بياناتك تبقى بالفعل محلية بدلًا من الحاجة إلى حق قابلية النقل لاستخراجها من الشركة المصنّعة.',
           'الحالة الأكثر صلة هي الأجهزة الهجينة التي لا تزال تُبلغ عن بعض البيانات إلى خدمة سحابية للشركة المصنّعة حتى في إعداد محلي في الغالب — تتعلق حقوق قابلية النقل بتلك البيانات تحديدًا.',
           'أصبح الالتزام ساري المفعول قانونيًا منذ 12 سبتمبر 2025، لكن هذا المقال لا يتتبع الامتثال لكل شركة مصنّعة على حدة — تحقق من الوثائق الحالية لجهاز محدد بدلًا من افتراض أن التغييرات الواسعة على مستوى الصناعة قد طُبقت بالفعل لمجرد انقضاء الموعد النهائي.',
+          "لا تشمل اللائحة المساعدات الصوتية إلا بقدر تفاعلها مع منتج متصل أو خدمة مرتبطة به، مثل التحكم في جهاز بالصوت (المادة 1(4)).",
         ],
       },
       newProducts: {
@@ -1494,6 +1516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "يمكن لحائز البيانات تقييد المشاركة لأمن المنتج (المادة 4(2)) وحماية الأسرار التجارية، وفي حالات استثنائية رفض بيانات محددة (المادة 4(6)-(8)).",
           "لا يجوز استخدام البيانات لتطوير جهاز منافس (المادة 4(10))، ولا يجوز لـ\"حراس البوابة\" بموجب قانون الأسواق الرقمية استلامها (المادة 5(3)).",
           "البيانات الشخصية لغيرك، كالضيوف، لا تُشارك إلا بأساس قانوني صحيح وفق GDPR (المادتان 4(12) و5(7)).",
+          "ترتبط حقوق المستخدمين بالمنتجات المتصلة المطروحة في سوق الاتحاد الأوروبي وبالمستخدمين في الاتحاد، وتشمل اللائحة متلقي البيانات الموجودين فيه (المادة 1(3)). ووفق [الوكالة الاتحادية للشبكات الألمانية Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html) (بالألمانية)، لا يُعد الجهاز المشترى خارج الاتحاد ثم المُدخل إليه مطروحًا في سوق الاتحاد.",
         ],
       },
       howToAsk: {
@@ -1506,6 +1529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "حدّد الجهاز والبيانات التي تريدها، والطرف الثالث إن كانت ستُرسل إليه (المادة 5(1)). الوصول والمشاركة مجانيان بالنسبة لك.",
           "قبل الشراء اسأل عن البيانات التي ينتجها المنتج وأين تُخزَّن وكيف تحصل عليها؛ على البائع ومقدّم الخدمة إبلاغك (المادة 3(2)-(3)).",
           "إذا رُفض الطلب أو أُهمل، يمكنك تقديم شكوى إلى السلطة المختصة في بلدك الأوروبي (المادتان 37 و38) أو اللجوء إلى جهة معتمدة لتسوية النزاعات (المادة 10) أو إلى القضاء.",
+          "لا يجوز للطرف الثالث الذي يتلقى بياناتك استخدامها إلا للأغراض وبالشروط المتفق عليها معك، وعليه محوها عندما لا تعود لازمة لذلك، ما لم تتفقا على غير ذلك بشأن البيانات غير الشخصية (المادة 6(1)). ولا يجوز لحائز البيانات استخدام البيانات غير الشخصية المتاحة بسهولة إلا بناءً على عقد معك (المادة 4(13)).",
         ],
       },
       whatToCheck: {
@@ -1663,6 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '이미 로컬 우선 구성(Home Assistant, 로컬 저장소, 클라우드 의존 없음)을 운영하고 있다면, 데이터가 이미 로컬에 유지되므로 제조사로부터 데이터를 추출하기 위한 이동권이 필요하지 않아 직접적인 혜택이 적을 수 있습니다.',
           '더 관련성이 높은 경우는 대부분 로컬 구성이더라도 여전히 일부 데이터를 제조사 클라우드 서비스에 보고하는 하이브리드 기기입니다 — 이동권은 구체적으로 그 데이터에 관한 것입니다.',
           '이 의무는 2025년 9월 12일부터 법적으로 시행되고 있지만, 이 글은 제조사별 준수 상황을 추적하지 않습니다 — 마감일이 지났다고 해서 업계 전반의 광범위한 변화가 이미 이루어졌다고 가정하지 말고 특정 기기의 현재 문서를 확인하세요.',
+          "음성 비서는 커넥티드 제품이나 관련 서비스와 상호작용하는 범위에서만 적용 대상입니다. 예를 들어 음성으로 기기를 제어하는 경우입니다(제1조 제4항).",
         ],
       },
       newProducts: {
@@ -1689,6 +1714,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "데이터 보유자는 제품 보안을 위해 공유를 제한할 수 있고(제4조 제2항), 영업비밀 보호를 위해 예외적으로 특정 데이터를 거부할 수 있습니다(제4조 제6~8항).",
           "받은 데이터를 경쟁 기기 개발에 사용할 수 없으며(제4조 제10항), 디지털시장법상 게이트키퍼는 이 데이터를 받을 수 없습니다(제5조 제3항).",
           "방문객 등 타인의 개인정보는 GDPR상 적법한 근거가 있을 때만 제공됩니다(제4조 제12항, 제5조 제7항).",
+          "사용자 권리는 EU 시장에 출시된 커넥티드 제품과 EU 내 사용자를 대상으로 하며, 데이터 수령자의 경우 EU 내 수령자가 적용 대상입니다(제1조 제3항). 독일 [Bundesnetzagentur](https://www.bundesnetzagentur.de/DE/Fachthemen/Digitales/DataAct/Hintergrund/1-Daten/artikel.html)(독일어)에 따르면, EU 밖에서 구매해 나중에 반입한 기기는 EU 시장에 출시된 것으로 보지 않습니다.",
         ],
       },
       howToAsk: {
@@ -1701,6 +1727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "어떤 기기의 어떤 데이터를 원하는지, 다른 곳으로 보낼 경우 어느 제3자인지 밝히세요(제5조 제1항). 접근과 공유는 사용자에게 무료입니다.",
           "구매 전에 제품이 어떤 데이터를 만들고 어디에 저장하며 어떻게 받는지 확인하세요. 판매자와 서비스 제공자는 알려야 합니다(제3조 제2~3항).",
           "요청이 거부되거나 무시되면 해당 EU 국가의 관할 당국에 신고하거나(제37조, 제38조), 인증된 분쟁 해결 기관(제10조) 또는 법원을 이용할 수 있습니다.",
+          "데이터를 받는 제3자는 사용자와 합의한 목적과 조건에 따라서만 이용할 수 있고, 그 목적에 더 이상 필요하지 않으면 삭제해야 합니다. 비개인 데이터는 달리 합의할 수 있습니다(제6조 제1항). 데이터 보유자는 쉽게 이용할 수 있는 비개인 데이터를 사용자와의 계약에 근거해서만 이용할 수 있습니다(제4조 제13항).",
         ],
       },
       whatToCheck: {
