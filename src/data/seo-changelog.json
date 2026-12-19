@@ -112288,5 +112288,114 @@
       "period": "2026-09-21..2026-12-19 (DE, 90d)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ff2f0eaf-6ee3-4fc2-9128-175a8a294b36",
+    "slug": "prompt-caching-for-local-llm-explained",
+    "date": "2026-12-19T10:55:55.157Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Prompt Caching for Local LLMs Explained | Prompt Bites",
+        "new": "Local LLM Prompt Caching: llama.cpp, Ollama, LM Studio"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Prompt caching vs KV caching vs prefix caching for local LLMs: how reuse of the KV cache speeds up repeated prompts, and how to structure prompts to benefit.",
+        "new": "Local LLM prompt caching in llama.cpp, Ollama, LM Studio and vLLM: default behavior, how to check for cache hits and how to structure your prompts."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Prompt-Caching für lokale LLMs erklärt | Prompt Bites",
+        "new": "Was ist Prompt-Caching? llama.cpp, Ollama, LM Studio"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Prompt-Caching, KV-Caching und Präfix-Caching bei lokalen LLMs: wie die Wiederverwendung des KV-Caches wiederholte Prompts beschleunigt und wie Sie Prompts dafür strukturieren.",
+        "new": "Prompt-Caching bei lokalen LLMs in llama.cpp, Ollama, LM Studio und vLLM: Standardverhalten, Cache-Treffer prüfen und Prompts richtig aufbauen."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Cache de prompt pour LLM locaux expliqué | Prompt Bites",
+        "new": "Cache de prompt local : llama.cpp, Ollama, LM Studio"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Cache de prompt, cache de préfixe et cache KV pour les LLM locaux : comment la réutilisation du cache KV accélère les prompts répétés et comment structurer vos prompts.",
+        "new": "Cache de prompt pour LLM locaux avec llama.cpp, Ollama, LM Studio et vLLM : comportement par défaut, vérification des hits et structure des prompts."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ローカルLLMのプロンプトキャッシュを解説 | Prompt Bites",
+        "new": "ローカルLLMのプロンプトキャッシュとOllama"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ローカルLLMのプロンプトキャッシュ・プレフィックスキャッシュ・KVキャッシュの違いと、KVキャッシュの再利用が繰り返しのプロンプトをどう高速化するか、構成のコツを解説します。",
+        "new": "llama.cpp、Ollama、LM Studio、vLLMのプロンプトキャッシュを解説。デフォルトの挙動、キャッシュヒットの確認方法、効果が出るプロンプトの組み立て方をまとめます。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "本地LLM提示词缓存详解 | Prompt Bites",
+        "new": "本地LLM提示词缓存：llama.cpp与Ollama设置"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "本地LLM的提示词缓存、前缀缓存与KV缓存有何区别：复用KV缓存如何加速重复提示词，以及如何构建提示词以真正受益。",
+        "new": "本地LLM提示词缓存详解：llama.cpp、Ollama、LM Studio与vLLM的默认行为、如何查看缓存命中，以及如何组织提示词让缓存真正生效。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Caching de Prompts para LLMs Locales Explicado | Prompt Bites",
+        "new": "Caché de prompts local: llama.cpp, Ollama y LM Studio"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Caching de prompts, de prefijos y de KV en LLMs locales: cómo reutilizar la caché KV acelera prompts repetidos y cómo estructurar tus prompts para aprovecharlo.",
+        "new": "Caché de prompts en LLMs locales con llama.cpp, Ollama, LM Studio y vLLM: comportamiento por defecto, cómo ver los aciertos y cómo ordenar tus prompts."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Cache de Prompt para LLMs Locais Explicado | Prompt Bites",
+        "new": "Cache de prompt local: llama.cpp, Ollama e LM Studio"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Cache de prompt, de prefixo e de KV em LLMs locais: como reutilizar o cache KV acelera prompts repetidos e como estruturar seus prompts para se beneficiar.",
+        "new": "Cache de prompt em LLMs locais com llama.cpp, Ollama, LM Studio e vLLM: comportamento padrão, como ver os acertos e como organizar seus prompts."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "شرح التخزين المؤقت للـ Prompt في LLM المحلية | Prompt Bites",
+        "new": "التخزين المؤقت للـ Prompt: llama.cpp وOllama وLM Studio"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "التخزين المؤقت للـ prompt مقابل KV cache والبادئة في نماذج LLM المحلية: كيف تسرّع إعادة استخدام KV cache الطلبات المتكررة وكيف تبني الـ prompt للاستفادة منها.",
+        "new": "التخزين المؤقت للـ prompt في نماذج LLM المحلية مع llama.cpp وOllama وLM Studio وvLLM: السلوك الافتراضي، والتحقق من الإصابات، وترتيب الطلبات."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "로컬 LLM 프롬프트 캐싱 설명 | Prompt Bites",
+        "new": "로컬 LLM 프롬프트 캐싱: llama.cpp·Ollama"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "로컬 LLM의 프롬프트 캐싱·프리픽스 캐싱·KV 캐시 차이와, KV 캐시 재사용이 반복 프롬프트를 어떻게 가속하는지, 프롬프트 구성 방법을 설명합니다.",
+        "new": "llama.cpp, Ollama, LM Studio, vLLM의 프롬프트 캐싱을 설명합니다. 기본 동작, 캐시 적중 확인 방법, 효과를 얻기 위한 프롬프트 구성까지 정리했습니다."
+      }
+    ],
+    "reason": "batch 2 refresh: per-tool caching table, cache-hit checks, new FAQs",
+    "queries": [
+      "lm studio prompt caching; vllm prompt caching; local llm prompt caching"
+    ],
+    "baseline": {
+      "position": 16.7,
+      "impressions": 884,
+      "clicks": 4,
+      "ctr": 0.004524886877828055,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
   }
 ]

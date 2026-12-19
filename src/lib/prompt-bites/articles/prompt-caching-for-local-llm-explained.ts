@@ -7,10 +7,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/prompt-caching-for-local-llm-explained-overview-hero-en.webp',
     title: 'What Is Prompt Caching for Local LLMs?',
-    seoTitle: 'Prompt Caching for Local LLMs Explained | Prompt Bites',
-    metaDescription: "Prompt caching vs KV caching vs prefix caching for local LLMs: how reuse of the KV cache speeds up repeated prompts, and how to structure prompts to benefit.",
+    seoTitle: 'Local LLM Prompt Caching: llama.cpp, Ollama, LM Studio',
+    metaDescription: 'Local LLM prompt caching in llama.cpp, Ollama, LM Studio and vLLM: default behavior, how to check for cache hits and how to structure your prompts.',
     publishDate: '2026-07-15',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-19',
     freshness_tier: 'evergreen',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Developers wanting faster repeated local LLM inference through prompt or context caching',
     siblingBites: ['speculative-decoding-explained', 'how-much-vram-for-local-llm'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Prompt caching stores the intermediate computation (the KV cache) for a prompt\'s prefix so a repeated or extended prompt doesn\'t have to reprocess that prefix from scratch.</strong> It speeds up any workload where requests share a common beginning — a fixed system prompt, a long document reused across questions, or the earlier turns of an ongoing conversation — but does nothing for requests with no shared content.',
+    leadAnswerBlock: '<strong>Prompt caching stores the KV cache computed for a prompt\'s prefix, so a later request with the same beginning skips that work.</strong> It helps with fixed system prompts, reused documents and ongoing conversations, but not with requests that share nothing.',
     quickAnswerTop: {
       en: {
         question: 'What is prompt caching and when does it help local LLM inference?',
@@ -28,7 +28,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Biggest win: long fixed system prompts, reused documents, multi-turn conversations',
           'No benefit for one-off requests with no shared prefix across calls',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -62,7 +62,40 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "<strong>Prompt caching, prefix caching and KV caching are related but not the same thing.</strong> The KV cache is the data structure: the key and value tensors a model computes for each token, which it keeps during generation so earlier tokens are not recomputed at every step. Every transformer inference engine has one, and it exists within a single request.",
           "Prefix caching and prompt caching both mean keeping that KV data and reusing it across separate requests. \"Prefix caching\" names the mechanism (matching a shared token prefix); \"prompt caching\" is the broader, user-facing term. vLLM calls its implementation automatic prefix caching: it caches the KV cache of earlier queries so a new query with the same prefix skips that computation. The llama.cpp server exposes the same idea as a per-request cache_prompt option, enabled by default, so only the part of the prompt that differs is processed.",
-          "In short: KV caching happens inside every generation, while prompt or prefix caching carries the KV cache from one request to the next and depends on your serving tool and on an exact-match prefix. If you use a desktop app such as LM Studio, check that app's own documentation to see whether and how it exposes the setting.",
+          "In short: KV caching happens inside every generation, while prompt or prefix caching carries the KV cache from one request to the next and depends on your serving tool and on an exact-match prefix. The table below shows what each of four common local tools does by default.",
+        ],
+      },
+      toolSettings: {
+        id: 'in-your-tool',
+        title: 'Prompt Caching in llama.cpp, Ollama, LM Studio and vLLM',
+        content: [
+          '<strong>llama.cpp\'s server and vLLM reuse a shared prompt prefix by default, and Ollama requests it for you; what differs is how long the cache survives and what you can change.</strong> The details below come from each project\'s own documentation or source code, not from tests by us.',
+        ],
+        columns: ['Tool', 'Default behavior', 'Setting to check'],
+        rows: [
+          { 'Tool': 'llama.cpp server', 'Default behavior': 'Prompt caching on', 'Setting to check': '--cache-reuse, --cache-ram' },
+          { 'Tool': 'Ollama', 'Default behavior': 'Requested automatically', 'Setting to check': 'keep_alive' },
+          { 'Tool': 'LM Studio (MLX models)', 'Default behavior': 'KV cache checkpoints on disk', 'Setting to check': 'Idle TTL' },
+          { 'Tool': 'vLLM', 'Default behavior': 'Prefix caching on', 'Setting to check': '--no-enable-prefix-caching' },
+        ],
+        items: [
+          '**llama.cpp:** [`--cache-prompt` is enabled by default](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md). `--cache-reuse N` (default 0, off) also tries to reuse later chunks by shifting the KV cache, and `--cache-ram` (default 8192 MiB) keeps earlier prompts in system RAM. `--slot-save-path` lets you save and restore a slot\'s cache to a file. With hybrid or sliding-window models, a prompt that changes before its end can only be reused from a saved checkpoint.',
+          '**Ollama:** for GGUF models Ollama runs llama-server and [sends `cache_prompt: true` itself](https://github.com/ollama/ollama/blob/main/llm/llama_server.go). Models stay loaded for [5 minutes by default](https://docs.ollama.com/faq); change that with `keep_alive` or `OLLAMA_KEEP_ALIVE`, because an unloaded model loses its in-memory cache. For MLX models, Ollama also keeps a conversation cache on disk (`OLLAMA_KV_CACHE_DISK_SIZE`, `OLLAMA_KV_CACHE_DISK_TTL`).',
+          '**LM Studio:** its MLX engine (v1.8.5 or later) [saves KV cache checkpoints to disk](https://lmstudio.ai/blog/mlx-engine-agentic-workloads) in 256-token blocks and restores the longest matching prefix; that disk cache is removed when the model is unloaded. For GGUF models, we found no switch for prompt caching in the LM Studio pages we checked. Models loaded on demand through the API are [unloaded after 60 idle minutes by default](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict).',
+          '**vLLM:** [automatic prefix caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/) is [on by default in the current source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py); `--no-enable-prefix-caching` turns it off. Only full blocks of tokens are reused. On a shared server, a per-request `cache_salt` [limits reuse to requests with the same salt](https://docs.vllm.ai/en/stable/design/prefix_caching/).',
+        ],
+      },
+      checkCache: {
+        id: 'check-cache-hits',
+        title: 'How to Check That the Cache Is Working',
+        content: [
+          '<strong>Send the same long prompt twice and read the cached-token count in the second response.</strong> A count near zero means the start of the request changed or the cached entry is gone.',
+        ],
+        items: [
+          '**llama.cpp:** `timings.cache_n` is the number of prompt tokens reused, `prompt_n` the number processed.',
+          '**Ollama:** `prompt_eval_cached_count` [counts the prompt tokens that came from the cache](https://docs.ollama.com/api/usage).',
+          '**vLLM:** start with `--enable-prompt-tokens-details` and read `usage.prompt_tokens_details.cached_tokens`, or compare the `vllm:prefix_cache_hits` and `vllm:prefix_cache_queries` metrics.',
+          '**If there are no hits:** look for a timestamp or random ID near the start, an edited earlier message, a changed model or a model that was unloaded between the two requests (which clears its in-memory cache).',
         ],
       },
       structuringPrompts: {
@@ -89,7 +122,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'How much VRAM does caching use?',
-            a: 'Cached KV data lives in VRAM alongside the model itself, and its size scales with how much context is being cached and for how many concurrent conversations. Caching many long conversations simultaneously can meaningfully add to VRAM usage — this is a real tradeoff against caching depth on VRAM-constrained hardware.',
+            a: 'Cached KV data for the active context sits in the same memory as the model (VRAM when the model runs on a GPU) and grows with context length and the number of parallel conversations. Some tools also keep older prompts elsewhere: llama-server has a prompt cache in system RAM (`--cache-ram`, default 8192 MiB), and LM Studio\'s MLX engine writes checkpoints to disk.',
           },
           {
             q: 'Does every local serving tool support prompt caching?',
@@ -103,6 +136,34 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: "What is prefix caching?",
             a: "Prefix caching is the mechanism behind prompt caching: the serving engine stores the KV cache for a sequence of tokens and, when a new request starts with exactly the same tokens, reuses it and processes only the remaining suffix. It requires an exact token-for-token match from the start of the prompt, and it speeds up prompt processing only, not token generation.",
           },
+          {
+            q: 'Does Ollama cache prompts?',
+            a: 'Yes, for a shared prefix. For GGUF models Ollama asks llama-server to cache the prompt on its own, and `prompt_eval_cached_count` in the response shows how many tokens were reused. By default the model is unloaded after 5 minutes without requests, which drops the in-memory cache; `keep_alive` changes that.',
+          },
+          {
+            q: 'Does LM Studio cache prompts?',
+            a: 'For MLX models, yes: LM Studio\'s MLX engine saves KV cache checkpoints and reuses the longest matching prefix until the entry is evicted or the model is unloaded. For GGUF models we found no prompt cache switch in the LM Studio pages we checked, so compare the time to first token on a repeated prompt.',
+          },
+          {
+            q: 'Why is my prompt cache not working?',
+            a: 'The usual causes are a change near the start of the request (timestamp, random ID, edited history), a model that was unloaded between requests, or a cache that was evicted to make room. Hybrid and sliding-window models can also need a saved checkpoint to reuse a prefix.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)',
+          '[Ollama FAQ](https://docs.ollama.com/faq)',
+          '[Ollama API usage metrics](https://docs.ollama.com/api/usage)',
+          '[Ollama llama_server.go](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)',
+          '[Ollama envconfig/config.go](https://github.com/ollama/ollama/blob/main/envconfig/config.go)',
+          '[LM Studio MLX engine blog](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)',
+          '[LM Studio Idle TTL docs](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)',
+          '[vLLM Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)',
+          '[vLLM prefix caching design](https://docs.vllm.ai/en/stable/design/prefix_caching/)',
+          '[vLLM cache config source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)',
         ],
       },
     },
@@ -112,10 +173,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/prompt-caching-for-local-llm-explained-overview-hero-de.webp',
     title: 'Was ist Prompt-Caching für lokale LLMs?',
-    seoTitle: 'Prompt-Caching für lokale LLMs erklärt | Prompt Bites',
-    metaDescription: "Prompt-Caching, KV-Caching und Präfix-Caching bei lokalen LLMs: wie die Wiederverwendung des KV-Caches wiederholte Prompts beschleunigt und wie Sie Prompts dafür strukturieren.",
+    seoTitle: 'Was ist Prompt-Caching? llama.cpp, Ollama, LM Studio',
+    metaDescription: 'Prompt-Caching bei lokalen LLMs in llama.cpp, Ollama, LM Studio und vLLM: Standardverhalten, Cache-Treffer prüfen und Prompts richtig aufbauen.',
     publishDate: '2026-07-15',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-19',
     freshness_tier: 'evergreen',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -123,7 +184,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Entwickler, die durch Prompt- oder Kontext-Caching schnellere wiederholte lokale LLM-Inferenz erzielen möchten',
     siblingBites: ['speculative-decoding-explained', 'how-much-vram-for-local-llm'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Prompt-Caching speichert die Zwischenberechnung (den KV-Cache) für das Präfix eines Prompts, sodass ein wiederholter oder erweiterter Prompt dieses Präfix nicht von Grund auf neu verarbeiten muss.</strong> Es beschleunigt jede Aufgabe, bei der Anfragen einen gemeinsamen Anfang teilen — einen festen System-Prompt, ein langes Dokument, das für mehrere Fragen wiederverwendet wird, oder die vorherigen Runden eines laufenden Gesprächs — bringt aber nichts bei Anfragen ohne gemeinsamen Inhalt.',
+    leadAnswerBlock: '<strong>Prompt-Caching speichert den KV-Cache für das Präfix eines Prompts, sodass eine spätere Anfrage mit gleichem Anfang diese Arbeit überspringt.</strong> Das hilft bei festen System-Prompts, wiederverwendeten Dokumenten und laufenden Gesprächen, nicht aber bei Anfragen ohne Gemeinsamkeiten.',
     quickAnswerTop: {
       de: {
         question: 'Was ist Prompt-Caching und wann hilft es bei lokaler LLM-Inferenz?',
@@ -133,7 +194,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Größter Vorteil: lange feste System-Prompts, wiederverwendete Dokumente, mehrstufige Gespräche',
           'Kein Vorteil bei Einzelanfragen ohne gemeinsames Präfix über mehrere Aufrufe hinweg',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -167,7 +228,40 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "<strong>Prompt-Caching, Präfix-Caching und KV-Caching sind verwandt, aber nicht dasselbe.</strong> Der KV-Cache ist die Datenstruktur: die Key- und Value-Tensoren, die ein Modell für jedes Token berechnet und während der Generierung behält, damit frühere Token nicht bei jedem Schritt neu berechnet werden. Jede Transformer-Inferenz-Engine hat einen, und er existiert innerhalb einer einzelnen Anfrage.",
           "Präfix-Caching und Prompt-Caching bedeuten beide, diese KV-Daten aufzubewahren und über getrennte Anfragen hinweg wiederzuverwenden. „Präfix-Caching“ benennt den Mechanismus (Abgleich eines gemeinsamen Token-Präfixes), „Prompt-Caching“ ist der weitere, anwendernahe Begriff. vLLM nennt seine Umsetzung Automatic Prefix Caching: Sie speichert den KV-Cache früherer Anfragen, sodass eine neue Anfrage mit demselben Präfix diese Berechnung überspringt. Der llama.cpp-Server bietet dieselbe Idee als Option cache_prompt pro Anfrage an, standardmäßig aktiviert, sodass nur der abweichende Teil des Prompts verarbeitet wird.",
-          "Kurz gesagt: KV-Caching findet in jeder Generierung statt, während Prompt- oder Präfix-Caching den KV-Cache von einer Anfrage zur nächsten mitnimmt und vom Serving-Tool sowie einem exakt übereinstimmenden Präfix abhängt. Wenn Sie eine Desktop-App wie LM Studio nutzen, prüfen Sie in deren eigener Dokumentation, ob und wie sie die Einstellung bereitstellt.",
+          "Kurz gesagt: KV-Caching findet in jeder Generierung statt, während Prompt- oder Präfix-Caching den KV-Cache von einer Anfrage zur nächsten mitnimmt und vom Serving-Tool sowie einem exakt übereinstimmenden Präfix abhängt. Die folgende Tabelle zeigt, was vier verbreitete lokale Tools standardmäßig tun.",
+        ],
+      },
+      toolSettings: {
+        id: 'in-your-tool',
+        title: 'Prompt-Caching in llama.cpp, Ollama, LM Studio und vLLM',
+        content: [
+          '<strong>Der llama.cpp-Server und vLLM verwenden ein gemeinsames Prompt-Präfix standardmäßig wieder, und Ollama fordert das selbst an; die Unterschiede liegen darin, wie lange der Cache erhalten bleibt und was Sie ändern können.</strong> Die Angaben stammen aus der Dokumentation oder dem Quellcode der jeweiligen Projekte, nicht aus eigenen Tests.',
+        ],
+        columns: ['Tool', 'Standardverhalten', 'Wichtige Einstellung'],
+        rows: [
+          { 'Tool': 'llama.cpp-Server', 'Standardverhalten': 'Prompt-Caching aktiv', 'Wichtige Einstellung': '--cache-reuse, --cache-ram' },
+          { 'Tool': 'Ollama', 'Standardverhalten': 'Wird automatisch angefordert', 'Wichtige Einstellung': 'keep_alive' },
+          { 'Tool': 'LM Studio (MLX-Modelle)', 'Standardverhalten': 'KV-Cache-Checkpoints auf Platte', 'Wichtige Einstellung': 'Idle TTL' },
+          { 'Tool': 'vLLM', 'Standardverhalten': 'Präfix-Caching aktiv', 'Wichtige Einstellung': '--no-enable-prefix-caching' },
+        ],
+        items: [
+          '**llama.cpp:** [`--cache-prompt` ist standardmäßig aktiv](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md). `--cache-reuse N` (Standard 0, aus) versucht zusätzlich, spätere Blöcke durch Verschieben im KV-Cache wiederzuverwenden, und `--cache-ram` (Standard 8192 MiB) hält frühere Prompts im Arbeitsspeicher. Mit `--slot-save-path` können Sie den Cache eines Slots in eine Datei sichern und wiederherstellen. Bei Hybrid- oder Sliding-Window-Modellen lässt sich ein Prompt, der sich vor seinem Ende ändert, nur ab einem gespeicherten Checkpoint wiederverwenden.',
+          '**Ollama:** Für GGUF-Modelle startet Ollama llama-server und [sendet `cache_prompt: true` selbst](https://github.com/ollama/ollama/blob/main/llm/llama_server.go). Modelle bleiben [standardmäßig 5 Minuten geladen](https://docs.ollama.com/faq); ändern Sie das mit `keep_alive` oder `OLLAMA_KEEP_ALIVE`, denn ein entladenes Modell verliert seinen Cache im Speicher. Für MLX-Modelle hält Ollama zusätzlich einen Gesprächs-Cache auf der Platte (`OLLAMA_KV_CACHE_DISK_SIZE`, `OLLAMA_KV_CACHE_DISK_TTL`).',
+          '**LM Studio:** Die MLX-Engine (ab v1.8.5) [speichert KV-Cache-Checkpoints auf der Platte](https://lmstudio.ai/blog/mlx-engine-agentic-workloads) in Blöcken zu 256 Token und stellt das längste passende Präfix wieder her; dieser Platten-Cache wird beim Entladen des Modells gelöscht. Für GGUF-Modelle haben wir in den geprüften LM-Studio-Seiten keinen Schalter für Prompt-Caching gefunden. Über die API bei Bedarf geladene Modelle werden [standardmäßig nach 60 Minuten Leerlauf entladen](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict).',
+          '**vLLM:** [Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/) ist [im aktuellen Quellcode standardmäßig aktiv](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py); `--no-enable-prefix-caching` schaltet es ab. Wiederverwendet werden nur vollständige Token-Blöcke. Auf einem gemeinsam genutzten Server [beschränkt ein `cache_salt` pro Anfrage die Wiederverwendung](https://docs.vllm.ai/en/stable/design/prefix_caching/) auf Anfragen mit demselben Salt.',
+        ],
+      },
+      checkCache: {
+        id: 'check-cache-hits',
+        title: 'So prüfen Sie, ob der Cache greift',
+        content: [
+          '<strong>Senden Sie denselben langen Prompt zweimal und lesen Sie in der zweiten Antwort die Zahl der Cache-Token ab.</strong> Ein Wert nahe null bedeutet, dass sich der Anfang der Anfrage geändert hat oder der Eintrag nicht mehr vorhanden ist.',
+        ],
+        items: [
+          '**llama.cpp:** `timings.cache_n` ist die Zahl der wiederverwendeten Prompt-Token, `prompt_n` die der verarbeiteten.',
+          '**Ollama:** `prompt_eval_cached_count` [gibt an, wie viele Prompt-Token aus dem Cache gelesen wurden](https://docs.ollama.com/api/usage).',
+          '**vLLM:** Starten Sie mit `--enable-prompt-tokens-details` und lesen Sie `usage.prompt_tokens_details.cached_tokens`, oder vergleichen Sie die Metriken `vllm:prefix_cache_hits` und `vllm:prefix_cache_queries`.',
+          '**Keine Treffer?** Suchen Sie nach einem Zeitstempel oder einer Zufalls-ID am Anfang, einer bearbeiteten früheren Nachricht, einem anderen Modell oder einem zwischen den Anfragen entladenen Modell (das Entladen leert den Cache im Speicher).',
         ],
       },
       structuringPrompts: {
@@ -194,7 +288,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Wie viel VRAM benötigt Caching?',
-            a: 'Zwischengespeicherte KV-Daten liegen im VRAM neben dem Modell selbst, und ihre Größe skaliert mit der Menge des zwischengespeicherten Kontexts und der Anzahl gleichzeitiger Gespräche. Das gleichzeitige Zwischenspeichern vieler langer Gespräche kann den VRAM-Verbrauch spürbar erhöhen — ein realer Kompromiss gegenüber der Caching-Tiefe auf VRAM-begrenzter Hardware.',
+            a: 'Die KV-Daten des aktiven Kontexts liegen im selben Speicher wie das Modell (im VRAM, wenn das Modell auf der GPU läuft) und wachsen mit der Kontextlänge und der Zahl paralleler Gespräche. Manche Tools halten ältere Prompts zusätzlich anderswo: llama-server hat einen Prompt-Cache im Arbeitsspeicher (`--cache-ram`, Standard 8192 MiB), und die MLX-Engine von LM Studio schreibt Checkpoints auf die Platte.',
           },
           {
             q: 'Unterstützt jedes lokale Serving-Tool Prompt-Caching?',
@@ -208,6 +302,34 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: "Was ist Präfix-Caching?",
             a: "Präfix-Caching ist der Mechanismus hinter Prompt-Caching: Die Serving-Engine speichert den KV-Cache für eine Token-Folge und verwendet ihn bei einer neuen Anfrage, die mit exakt denselben Token beginnt, wieder und verarbeitet nur den übrigen Rest. Es erfordert eine Token-für-Token-Übereinstimmung ab dem Prompt-Anfang und beschleunigt nur die Prompt-Verarbeitung, nicht die Token-Generierung.",
           },
+          {
+            q: 'Speichert Ollama Prompts im Cache?',
+            a: 'Ja, bei gemeinsamem Präfix. Für GGUF-Modelle fordert Ollama bei llama-server selbst das Prompt-Caching an, und `prompt_eval_cached_count` in der Antwort zeigt, wie viele Token wiederverwendet wurden. Standardmäßig wird das Modell nach 5 Minuten ohne Anfragen entladen, wodurch der Cache im Speicher verloren geht; `keep_alive` ändert das.',
+          },
+          {
+            q: 'Hat LM Studio Prompt-Caching?',
+            a: 'Bei MLX-Modellen ja: Die MLX-Engine speichert KV-Cache-Checkpoints und verwendet das längste passende Präfix wieder, bis der Eintrag verdrängt oder das Modell entladen wird. Für GGUF-Modelle haben wir in den geprüften LM-Studio-Seiten keinen Schalter gefunden; vergleichen Sie daher die Zeit bis zum ersten Token bei einem wiederholten Prompt.',
+          },
+          {
+            q: 'Warum funktioniert mein Prompt-Cache nicht?',
+            a: 'Typische Ursachen sind eine Änderung nahe am Anfang der Anfrage (Zeitstempel, Zufalls-ID, bearbeiteter Verlauf), ein zwischen den Anfragen entladenes Modell oder ein aus Platzgründen verdrängter Eintrag. Hybrid- und Sliding-Window-Modelle brauchen zudem teils einen gespeicherten Checkpoint, um ein Präfix wiederzuverwenden.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          '[llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)',
+          '[Ollama FAQ](https://docs.ollama.com/faq)',
+          '[Ollama API usage metrics](https://docs.ollama.com/api/usage)',
+          '[Ollama llama_server.go](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)',
+          '[Ollama envconfig/config.go](https://github.com/ollama/ollama/blob/main/envconfig/config.go)',
+          '[LM Studio MLX engine blog](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)',
+          '[LM Studio Idle TTL docs](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)',
+          '[vLLM Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)',
+          '[vLLM prefix caching design](https://docs.vllm.ai/en/stable/design/prefix_caching/)',
+          '[vLLM cache config source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)',
         ],
       },
     },
@@ -217,10 +339,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/prompt-caching-for-local-llm-explained-overview-hero-fr.webp',
     title: "Qu'est-ce que le cache de prompt pour les LLM locaux ?",
-    seoTitle: 'Cache de prompt pour LLM locaux expliqué | Prompt Bites',
-    metaDescription: "Cache de prompt, cache de préfixe et cache KV pour les LLM locaux : comment la réutilisation du cache KV accélère les prompts répétés et comment structurer vos prompts.",
+    seoTitle: 'Cache de prompt local : llama.cpp, Ollama, LM Studio',
+    metaDescription: 'Cache de prompt pour LLM locaux avec llama.cpp, Ollama, LM Studio et vLLM : comportement par défaut, vérification des hits et structure des prompts.',
     publishDate: '2026-07-15',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-19',
     freshness_tier: 'evergreen',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -228,7 +350,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: "Développeurs souhaitant accélérer l'inférence LLM locale répétée grâce au cache de prompt ou de contexte",
     siblingBites: ['speculative-decoding-explained', 'how-much-vram-for-local-llm'],
     is_living_page: false,
-    leadAnswerBlock: "<strong>Le cache de prompt stocke le calcul intermédiaire (le cache KV) pour le préfixe d'un prompt, afin qu'un prompt répété ou étendu n'ait pas à retraiter ce préfixe depuis le début.</strong> Il accélère toute tâche où les requêtes partagent un début commun — un prompt système fixe, un long document réutilisé pour plusieurs questions, ou les tours précédents d'une conversation en cours — mais n'apporte rien pour les requêtes sans contenu partagé.",
+    leadAnswerBlock: '<strong>Le cache de prompt stocke le cache KV du préfixe d\'un prompt, afin qu\'une requête au même début évite ce calcul.</strong> Il aide avec les prompts système fixes, les documents réutilisés et les conversations en cours, pas avec des requêtes sans rien en commun.',
     quickAnswerTop: {
       fr: {
         question: "Qu'est-ce que le cache de prompt et quand aide-t-il l'inférence LLM locale ?",
@@ -238,7 +360,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Gain le plus important : longs prompts système fixes, documents réutilisés, conversations à plusieurs tours',
           "Aucun bénéfice pour les requêtes isolées sans préfixe partagé entre les appels",
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -272,7 +394,40 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "<strong>Le cache de prompt, le cache de préfixe et le cache KV sont liés mais ne sont pas la même chose.</strong> Le cache KV est la structure de données : les tenseurs clés et valeurs que le modèle calcule pour chaque token et conserve pendant la génération afin de ne pas recalculer les tokens précédents à chaque étape. Tout moteur d'inférence de type transformer en possède un, et il existe au sein d'une seule requête.",
           "Le cache de préfixe et le cache de prompt désignent tous deux la conservation de ces données KV et leur réutilisation entre requêtes distinctes. « Cache de préfixe » nomme le mécanisme (faire correspondre un préfixe de tokens partagé) ; « cache de prompt » est le terme plus large, orienté utilisateur. vLLM appelle son implémentation automatic prefix caching : elle met en cache le cache KV des requêtes précédentes pour qu'une nouvelle requête au même préfixe évite ce calcul. Le serveur llama.cpp propose la même idée via l'option cache_prompt, par requête et activée par défaut, de sorte que seule la partie différente du prompt est traitée.",
-          "En bref : le cache KV intervient dans chaque génération, tandis que le cache de prompt ou de préfixe transporte le cache KV d'une requête à la suivante et dépend de votre outil de serving et d'un préfixe strictement identique. Si vous utilisez une application de bureau comme LM Studio, consultez sa propre documentation pour savoir si et comment elle expose ce réglage.",
+          "En bref : le cache KV intervient dans chaque génération, tandis que le cache de prompt ou de préfixe transporte le cache KV d'une requête à la suivante et dépend de votre outil de serving et d'un préfixe strictement identique. Le tableau ci-dessous indique ce que font par défaut quatre outils locaux courants.",
+        ],
+      },
+      toolSettings: {
+        id: 'in-your-tool',
+        title: 'Le cache de prompt dans llama.cpp, Ollama, LM Studio et vLLM',
+        content: [
+          '<strong>Le serveur llama.cpp et vLLM réutilisent par défaut un préfixe de prompt partagé, et Ollama le demande pour vous ; la différence porte sur la durée de vie du cache et sur ce que vous pouvez régler.</strong> Ces informations viennent de la documentation ou du code source de chaque projet, et non de nos propres tests.',
+        ],
+        columns: ['Outil', 'Comportement par défaut', 'Réglage à vérifier'],
+        rows: [
+          { 'Outil': 'Serveur llama.cpp', 'Comportement par défaut': 'Cache de prompt activé', 'Réglage à vérifier': '--cache-reuse, --cache-ram' },
+          { 'Outil': 'Ollama', 'Comportement par défaut': 'Demandé automatiquement', 'Réglage à vérifier': 'keep_alive' },
+          { 'Outil': 'LM Studio (modèles MLX)', 'Comportement par défaut': 'Points de contrôle KV sur disque', 'Réglage à vérifier': 'Idle TTL' },
+          { 'Outil': 'vLLM', 'Comportement par défaut': 'Cache de préfixe activé', 'Réglage à vérifier': '--no-enable-prefix-caching' },
+        ],
+        items: [
+          '**llama.cpp :** [`--cache-prompt` est activé par défaut](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md). `--cache-reuse N` (0 par défaut, désactivé) tente aussi de réutiliser des blocs plus loin en décalant le cache KV, et `--cache-ram` (8192 MiB par défaut) conserve d\'anciens prompts en mémoire vive. `--slot-save-path` permet d\'enregistrer et de restaurer le cache d\'un slot dans un fichier. Avec les modèles hybrides ou à fenêtre glissante, un prompt modifié avant sa fin ne peut être réutilisé qu\'à partir d\'un point de contrôle enregistré.',
+          '**Ollama :** pour les modèles GGUF, Ollama lance llama-server et [envoie lui-même `cache_prompt: true`](https://github.com/ollama/ollama/blob/main/llm/llama_server.go). Les modèles restent chargés [5 minutes par défaut](https://docs.ollama.com/faq) ; modifiez-le avec `keep_alive` ou `OLLAMA_KEEP_ALIVE`, car un modèle déchargé perd son cache en mémoire. Pour les modèles MLX, Ollama garde aussi un cache de conversation sur disque (`OLLAMA_KV_CACHE_DISK_SIZE`, `OLLAMA_KV_CACHE_DISK_TTL`).',
+          '**LM Studio :** son moteur MLX (v1.8.5 ou ultérieur) [enregistre des points de contrôle du cache KV sur disque](https://lmstudio.ai/blog/mlx-engine-agentic-workloads) par blocs de 256 tokens et restaure le plus long préfixe correspondant ; ce cache disque est supprimé au déchargement du modèle. Pour les modèles GGUF, nous n\'avons trouvé aucun interrupteur de cache de prompt dans les pages LM Studio consultées. Les modèles chargés à la demande via l\'API sont [déchargés après 60 minutes d\'inactivité par défaut](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict).',
+          '**vLLM :** l\'[automatic prefix caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/) est [activé par défaut dans le code actuel](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py) ; `--no-enable-prefix-caching` le désactive. Seuls des blocs complets de tokens sont réutilisés. Sur un serveur partagé, un `cache_salt` par requête [limite la réutilisation](https://docs.vllm.ai/en/stable/design/prefix_caching/) aux requêtes portant le même sel.',
+        ],
+      },
+      checkCache: {
+        id: 'check-cache-hits',
+        title: 'Vérifier que le cache fonctionne',
+        content: [
+          '<strong>Envoyez deux fois le même long prompt et lisez le nombre de tokens en cache dans la seconde réponse.</strong> Une valeur proche de zéro signifie que le début de la requête a changé ou que l\'entrée n\'existe plus.',
+        ],
+        items: [
+          '**llama.cpp :** `timings.cache_n` est le nombre de tokens de prompt réutilisés, `prompt_n` le nombre traité.',
+          '**Ollama :** `prompt_eval_cached_count` [indique combien de tokens du prompt ont été lus dans le cache](https://docs.ollama.com/api/usage).',
+          '**vLLM :** démarrez avec `--enable-prompt-tokens-details` et lisez `usage.prompt_tokens_details.cached_tokens`, ou comparez les métriques `vllm:prefix_cache_hits` et `vllm:prefix_cache_queries`.',
+          '**Aucun hit ?** Cherchez un horodatage ou un identifiant aléatoire au début, un ancien message modifié, un changement de modèle ou un modèle déchargé entre les deux requêtes (ce qui vide son cache en mémoire).',
         ],
       },
       structuringPrompts: {
@@ -299,7 +454,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quelle quantité de VRAM le cache utilise-t-il ?',
-            a: "Les données KV mises en cache résident en VRAM aux côtés du modèle lui-même, et leur taille dépend de la quantité de contexte mis en cache et du nombre de conversations simultanées. Mettre en cache de nombreuses longues conversations en même temps peut augmenter sensiblement l'utilisation de la VRAM — un compromis réel face à la profondeur du cache sur du matériel limité en VRAM.",
+            a: 'Les données KV du contexte actif occupent la même mémoire que le modèle (la VRAM lorsqu\'il tourne sur un GPU) et augmentent avec la longueur du contexte et le nombre de conversations parallèles. Certains outils conservent aussi d\'anciens prompts ailleurs : llama-server dispose d\'un cache de prompts en mémoire vive (`--cache-ram`, 8192 MiB par défaut) et le moteur MLX de LM Studio écrit des points de contrôle sur disque.',
           },
           {
             q: 'Tous les outils de serving locaux prennent-ils en charge le cache de prompt ?',
@@ -313,6 +468,34 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: "Qu'est-ce que le cache de préfixe ?",
             a: "Le cache de préfixe est le mécanisme qui sous-tend le cache de prompt : le moteur de serving stocke le cache KV d'une séquence de tokens et, lorsqu'une nouvelle requête commence par exactement les mêmes tokens, le réutilise et ne traite que le reste. Il exige une correspondance token par token dès le début du prompt et n'accélère que le traitement du prompt, pas la génération de tokens.",
           },
+          {
+            q: 'Ollama met-il les prompts en cache ?',
+            a: 'Oui, pour un préfixe partagé. Pour les modèles GGUF, Ollama demande lui-même à llama-server de mettre le prompt en cache, et `prompt_eval_cached_count` dans la réponse indique le nombre de tokens réutilisés. Par défaut, le modèle est déchargé après 5 minutes sans requête, ce qui efface le cache en mémoire ; `keep_alive` modifie ce délai.',
+          },
+          {
+            q: 'LM Studio met-il les prompts en cache ?',
+            a: 'Pour les modèles MLX, oui : le moteur MLX enregistre des points de contrôle du cache KV et réutilise le plus long préfixe correspondant jusqu\'à l\'éviction de l\'entrée ou au déchargement du modèle. Pour les modèles GGUF, nous n\'avons trouvé aucun interrupteur dans les pages LM Studio consultées ; comparez donc le délai avant le premier token sur un prompt répété.',
+          },
+          {
+            q: 'Pourquoi mon cache de prompt ne fonctionne-t-il pas ?',
+            a: 'Les causes habituelles sont un changement près du début de la requête (horodatage, identifiant aléatoire, historique modifié), un modèle déchargé entre deux requêtes ou une entrée évincée pour faire de la place. Les modèles hybrides ou à fenêtre glissante peuvent aussi exiger un point de contrôle enregistré.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)',
+          '[Ollama FAQ](https://docs.ollama.com/faq)',
+          '[Ollama API usage metrics](https://docs.ollama.com/api/usage)',
+          '[Ollama llama_server.go](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)',
+          '[Ollama envconfig/config.go](https://github.com/ollama/ollama/blob/main/envconfig/config.go)',
+          '[LM Studio MLX engine blog](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)',
+          '[LM Studio Idle TTL docs](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)',
+          '[vLLM Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)',
+          '[vLLM prefix caching design](https://docs.vllm.ai/en/stable/design/prefix_caching/)',
+          '[vLLM cache config source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)',
         ],
       },
     },
@@ -322,10 +505,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/prompt-caching-for-local-llm-explained-overview-hero-ja.webp',
     title: 'ローカルLLMのプロンプトキャッシュとは？',
-    seoTitle: 'ローカルLLMのプロンプトキャッシュを解説 | Prompt Bites',
-    metaDescription: "ローカルLLMのプロンプトキャッシュ・プレフィックスキャッシュ・KVキャッシュの違いと、KVキャッシュの再利用が繰り返しのプロンプトをどう高速化するか、構成のコツを解説します。",
+    seoTitle: 'ローカルLLMのプロンプトキャッシュとOllama',
+    metaDescription: 'llama.cpp、Ollama、LM Studio、vLLMのプロンプトキャッシュを解説。デフォルトの挙動、キャッシュヒットの確認方法、効果が出るプロンプトの組み立て方をまとめます。',
     publishDate: '2026-07-15',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-19',
     freshness_tier: 'evergreen',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -343,7 +526,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '最大の効果：長い固定システムプロンプト、再利用される文書、複数ターンの会話',
           '呼び出しごとに共有プレフィックスがない単発リクエストには効果なし',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -377,7 +560,40 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "<strong>プロンプトキャッシュ、プレフィックスキャッシュ、KVキャッシュは関連していますが、同じものではありません。</strong>KVキャッシュはデータ構造そのものです。モデルがトークンごとに計算するキーとバリューのテンソルで、生成中に保持することで、各ステップで過去のトークンを再計算せずに済みます。あらゆるTransformer推論エンジンが持っており、1回のリクエストの内部で機能します。",
           "プレフィックスキャッシュとプロンプトキャッシュは、どちらもそのKVデータを保持し、別々のリクエスト間で再利用することを指します。「プレフィックスキャッシュ」は仕組み（共通するトークンの先頭部分を照合すること）を指し、「プロンプトキャッシュ」はより広い、ユーザー向けの呼び方です。vLLMはこの実装をautomatic prefix cachingと呼び、過去のクエリのKVキャッシュを保存して、同じ先頭を持つ新しいクエリがその計算を省略できるようにします。llama.cppサーバーは同じ考え方をリクエスト単位のcache_promptオプション（デフォルトで有効）として提供し、プロンプトのうち異なる部分だけが処理されます。",
-          "要するに、KVキャッシュはすべての生成の内部で働き、プロンプトキャッシュ／プレフィックスキャッシュはKVキャッシュをリクエストからリクエストへ引き継ぐもので、利用するサービングツールと完全に一致する先頭部分に依存します。LM Studioなどのデスクトップアプリを使う場合は、その設定が提供されているか、どう設定するかをアプリ自体のドキュメントで確認してください。",
+          "要するに、KVキャッシュはすべての生成の内部で働き、プロンプトキャッシュ／プレフィックスキャッシュはKVキャッシュをリクエストからリクエストへ引き継ぐもので、利用するサービングツールと完全に一致する先頭部分に依存します。次の表は、代表的な4つのローカルツールのデフォルトの挙動です。",
+        ],
+      },
+      toolSettings: {
+        id: 'in-your-tool',
+        title: 'llama.cpp・Ollama・LM Studio・vLLMのプロンプトキャッシュ',
+        content: [
+          '<strong>llama.cppサーバーとvLLMは共通の先頭部分をデフォルトで再利用し、Ollamaは自動でキャッシュを要求します。違いはキャッシュが残る期間と変更できる設定です。</strong>以下は各プロジェクトのドキュメントまたはソースコードに基づく内容で、当サイトの実測ではありません。',
+        ],
+        columns: ['ツール', 'デフォルトの挙動', '確認する設定'],
+        rows: [
+          { 'ツール': 'llama.cppサーバー', 'デフォルトの挙動': 'プロンプトキャッシュ有効', '確認する設定': '--cache-reuse、--cache-ram' },
+          { 'ツール': 'Ollama', 'デフォルトの挙動': '自動でキャッシュを要求', '確認する設定': 'keep_alive' },
+          { 'ツール': 'LM Studio（MLXモデル）', 'デフォルトの挙動': 'KVキャッシュをディスクに保存', '確認する設定': 'Idle TTL' },
+          { 'ツール': 'vLLM', 'デフォルトの挙動': 'プレフィックスキャッシュ有効', '確認する設定': '--no-enable-prefix-caching' },
+        ],
+        items: [
+          '**llama.cpp：** [`--cache-prompt`はデフォルトで有効](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)です。`--cache-reuse N`（デフォルト0で無効）はKVキャッシュをずらして後ろのブロックも再利用しようとし、`--cache-ram`（デフォルト8192 MiB）は過去のプロンプトをメインメモリに保持します。`--slot-save-path`を使うとスロットのキャッシュをファイルに保存・復元できます。ハイブリッドモデルやスライディングウィンドウ型のモデルでは、末尾より前が変わったプロンプトは保存済みのチェックポイントからしか再利用できません。',
+          '**Ollama：** GGUFモデルではllama-serverを起動し、[`cache_prompt: true`を自分で送ります](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)。モデルは[デフォルトで5分間ロード](https://docs.ollama.com/faq)されたままです。アンロードするとメモリ上のキャッシュは失われるため、`keep_alive`または`OLLAMA_KEEP_ALIVE`で調整します。MLXモデルでは会話キャッシュをディスクにも保持します（`OLLAMA_KV_CACHE_DISK_SIZE`、`OLLAMA_KV_CACHE_DISK_TTL`）。',
+          '**LM Studio：** MLXエンジン（v1.8.5以降）は256トークンのブロック単位で[KVキャッシュのチェックポイントをディスクに保存](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)し、一致する最長の先頭部分を復元します。このディスクキャッシュはモデルをアンロードすると削除されます。GGUFモデルについては、確認したLM Studioのページにプロンプトキャッシュの切り替え設定は見つかりませんでした。API経由でオンデマンドにロードしたモデルは、[デフォルトで60分間アイドルになるとアンロード](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)されます。',
+          '**vLLM：** [automatic prefix caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)は[現在のソースコードではデフォルトで有効](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)で、`--no-enable-prefix-caching`で無効にできます。再利用されるのは満たされたトークンブロックのみです。共有サーバーでは、リクエストごとの`cache_salt`で[同じソルトのリクエストだけに再利用を限定](https://docs.vllm.ai/en/stable/design/prefix_caching/)できます。',
+        ],
+      },
+      checkCache: {
+        id: 'check-cache-hits',
+        title: 'キャッシュが効いているかの確認方法',
+        content: [
+          '<strong>同じ長いプロンプトを2回送り、2回目の応答でキャッシュされたトークン数を確認します。</strong>ほぼ0の場合、リクエストの先頭が変わったか、キャッシュが残っていません。',
+        ],
+        items: [
+          '**llama.cpp：** `timings.cache_n`は再利用されたプロンプトトークン数、`prompt_n`は処理されたトークン数です。',
+          '**Ollama：** `prompt_eval_cached_count`が[キャッシュから読み込んだプロンプトトークン数を返します](https://docs.ollama.com/api/usage)。',
+          '**vLLM：** `--enable-prompt-tokens-details`を付けて起動し、`usage.prompt_tokens_details.cached_tokens`を読むか、`vllm:prefix_cache_hits`と`vllm:prefix_cache_queries`の指標を比べます。',
+          '**ヒットしない場合：** 先頭付近のタイムスタンプやランダムID、編集した過去のメッセージ、モデルの変更、2回の間のアンロード（メモリ上のキャッシュが消えます）を確認します。',
         ],
       },
       structuringPrompts: {
@@ -404,7 +620,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'キャッシュはどれくらいVRAMを使いますか？',
-            a: 'キャッシュされたKVデータはモデル自体と並んでVRAM上に存在し、そのサイズはキャッシュされているコンテキストの量と同時進行の会話数に応じて増減します。長い会話を多数同時にキャッシュすると、VRAM使用量が無視できないほど増加することがあります — VRAMに制約のあるハードウェアでは、キャッシュの深さとの間に実際のトレードオフがあります。',
+            a: 'アクティブなコンテキストのKVデータはモデルと同じメモリ（GPUで動かす場合はVRAM）に置かれ、コンテキスト長と同時進行の会話数に応じて増えます。古いプロンプトを別の場所に保持するツールもあります。llama-serverはメインメモリ上のプロンプトキャッシュ（`--cache-ram`、デフォルト8192 MiB）を持ち、LM StudioのMLXエンジンはチェックポイントをディスクに書き出します。',
           },
           {
             q: 'ローカルのサービングツールはすべてプロンプトキャッシュに対応していますか？',
@@ -418,6 +634,34 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: "プレフィックスキャッシュとは何ですか？",
             a: "プレフィックスキャッシュはプロンプトキャッシュの背後にある仕組みです。サービングエンジンがトークン列のKVキャッシュを保存し、新しいリクエストが完全に同じトークンで始まる場合にそれを再利用して、残りの部分だけを処理します。プロンプトの先頭からトークン単位で完全に一致する必要があり、高速化されるのはプロンプト処理のみで、トークン生成は速くなりません。",
           },
+          {
+            q: 'Ollamaはプロンプトをキャッシュしますか？',
+            a: 'はい、共通する先頭部分が対象です。GGUFモデルではOllamaがllama-serverにキャッシュを自動で指示し、応答の`prompt_eval_cached_count`で再利用されたトークン数を確認できます。デフォルトではリクエストがないまま5分経つとモデルがアンロードされ、メモリ上のキャッシュも消えます。`keep_alive`で変更できます。',
+          },
+          {
+            q: 'LM Studioにプロンプトキャッシュはありますか？',
+            a: 'MLXモデルではあります。MLXエンジンがKVキャッシュのチェックポイントを保存し、エントリが削除されるかモデルをアンロードするまで、一致する最長の先頭部分を再利用します。GGUFモデルは確認したページに切り替え設定がなかったため、同じプロンプトを繰り返して最初のトークンまでの時間を比べてください。',
+          },
+          {
+            q: 'プロンプトキャッシュが効かないのはなぜですか？',
+            a: 'よくある原因は、先頭付近の変化（タイムスタンプ、ランダムID、編集した履歴）、リクエスト間のアンロード、空き確保のためのキャッシュ破棄です。ハイブリッドモデルやスライディングウィンドウ型では、保存済みチェックポイントがないと先頭部分を再利用できない場合もあります。',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '出典',
+        items: [
+          '[llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)',
+          '[Ollama FAQ](https://docs.ollama.com/faq)',
+          '[Ollama API usage metrics](https://docs.ollama.com/api/usage)',
+          '[Ollama llama_server.go](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)',
+          '[Ollama envconfig/config.go](https://github.com/ollama/ollama/blob/main/envconfig/config.go)',
+          '[LM Studio MLX engine blog](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)',
+          '[LM Studio Idle TTL docs](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)',
+          '[vLLM Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)',
+          '[vLLM prefix caching design](https://docs.vllm.ai/en/stable/design/prefix_caching/)',
+          '[vLLM cache config source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)',
         ],
       },
     },
@@ -427,10 +671,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/prompt-caching-for-local-llm-explained-overview-hero-zh.webp',
     title: '什么是本地LLM的提示词缓存？',
-    seoTitle: '本地LLM提示词缓存详解 | Prompt Bites',
-    metaDescription: "本地LLM的提示词缓存、前缀缓存与KV缓存有何区别：复用KV缓存如何加速重复提示词，以及如何构建提示词以真正受益。",
+    seoTitle: '本地LLM提示词缓存：llama.cpp与Ollama设置',
+    metaDescription: '本地LLM提示词缓存详解：llama.cpp、Ollama、LM Studio与vLLM的默认行为、如何查看缓存命中，以及如何组织提示词让缓存真正生效。',
     publishDate: '2026-07-15',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-19',
     freshness_tier: 'evergreen',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -448,7 +692,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '最大收益场景：长而固定的系统提示词、重复使用的文档、多轮对话',
           '各次调用之间没有共享前缀的单次请求不会受益',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -482,7 +726,40 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "<strong>提示词缓存、前缀缓存和KV缓存相互关联，但并不是同一回事。</strong>KV缓存是数据结构本身：模型为每个token计算出的键（key）和值（value）张量，在生成过程中保留下来，这样每一步都不必重新计算之前的token。所有Transformer推理引擎都有它，且它存在于单个请求之内。",
           "前缀缓存和提示词缓存都指保留这些KV数据并在不同请求之间复用。“前缀缓存”指的是机制（匹配共享的token前缀），“提示词缓存”则是更宽泛、面向用户的说法。vLLM将其实现称为automatic prefix caching：缓存之前查询的KV缓存，使具有相同前缀的新查询跳过这部分计算。llama.cpp服务器则以按请求设置的cache_prompt选项提供同样的功能，默认启用，因此只需处理提示词中不同的部分。",
-          "简而言之：KV缓存发生在每一次生成内部，而提示词缓存或前缀缓存把KV缓存从一个请求带到下一个请求，并取决于你使用的服务工具以及完全一致的前缀。如果你使用桌面应用（例如LM Studio），请查阅该应用自身的文档，确认它是否提供以及如何设置该选项。",
+          "简而言之：KV缓存发生在每一次生成内部，而提示词缓存或前缀缓存把KV缓存从一个请求带到下一个请求，并取决于你使用的服务工具以及完全一致的前缀。下表列出四种常见本地工具的默认行为。",
+        ],
+      },
+      toolSettings: {
+        id: 'in-your-tool',
+        title: 'llama.cpp、Ollama、LM Studio与vLLM中的提示词缓存',
+        content: [
+          '<strong>llama.cpp服务器和vLLM默认复用相同的提示词前缀，Ollama会自动请求缓存；区别在于缓存能保留多久以及可以调整哪些设置。</strong>以下内容来自各项目自己的文档或源代码，并非本站实测。',
+        ],
+        columns: ['工具', '默认行为', '需要查看的设置'],
+        rows: [
+          { '工具': 'llama.cpp服务器', '默认行为': '提示词缓存已开启', '需要查看的设置': '--cache-reuse、--cache-ram' },
+          { '工具': 'Ollama', '默认行为': '自动请求缓存', '需要查看的设置': 'keep_alive' },
+          { '工具': 'LM Studio（MLX模型）', '默认行为': 'KV缓存检查点写入磁盘', '需要查看的设置': 'Idle TTL' },
+          { '工具': 'vLLM', '默认行为': '前缀缓存已开启', '需要查看的设置': '--no-enable-prefix-caching' },
+        ],
+        items: [
+          '**llama.cpp：**[`--cache-prompt`默认开启](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)。`--cache-reuse N`（默认0，即关闭）还会尝试通过移动KV缓存复用靠后的片段，`--cache-ram`（默认8192 MiB）把之前的提示词保存在系统内存中。`--slot-save-path`可将某个slot的缓存保存到文件并恢复。对于混合架构或滑动窗口模型，结尾之前发生变化的提示词只能从已保存的检查点处复用。',
+          '**Ollama：**对GGUF模型，Ollama运行llama-server并[自行发送`cache_prompt: true`](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)。模型[默认保持加载5分钟](https://docs.ollama.com/faq)；模型一旦卸载，内存中的缓存就会丢失，可用`keep_alive`或`OLLAMA_KEEP_ALIVE`调整。对MLX模型，Ollama还会在磁盘上保存对话缓存（`OLLAMA_KV_CACHE_DISK_SIZE`、`OLLAMA_KV_CACHE_DISK_TTL`）。',
+          '**LM Studio：**其MLX引擎（v1.8.5或更高版本）按256个token的块[把KV缓存检查点保存到磁盘](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)，并恢复最长的匹配前缀；模型卸载时该磁盘缓存会被删除。对GGUF模型，我们在查阅过的LM Studio页面中没有找到提示词缓存开关。通过API按需加载的模型[默认空闲60分钟后卸载](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)。',
+          '**vLLM：**[automatic prefix caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)[在当前源代码中默认开启](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)，可用`--no-enable-prefix-caching`关闭。只复用完整的token块。在共享服务器上，可通过每个请求的`cache_salt`[将复用限制在相同salt的请求之间](https://docs.vllm.ai/en/stable/design/prefix_caching/)。',
+        ],
+      },
+      checkCache: {
+        id: 'check-cache-hits',
+        title: '如何确认缓存已生效',
+        content: [
+          '<strong>把同一段长提示词发送两次，在第二次的响应中查看缓存token数。</strong>如果接近0，说明请求开头发生了变化，或缓存条目已经不在。',
+        ],
+        items: [
+          '**llama.cpp：**`timings.cache_n`是复用的提示词token数，`prompt_n`是实际处理的数量。',
+          '**Ollama：**`prompt_eval_cached_count`[返回从缓存读取的提示词token数](https://docs.ollama.com/api/usage)。',
+          '**vLLM：**启动时加`--enable-prompt-tokens-details`，读取`usage.prompt_tokens_details.cached_tokens`，或比较`vllm:prefix_cache_hits`与`vllm:prefix_cache_queries`指标。',
+          '**没有命中时：**检查开头附近是否有时间戳或随机ID、是否修改过之前的消息、是否换了模型，或模型是否在两次请求之间被卸载（这会清除其内存缓存）。',
         ],
       },
       structuringPrompts: {
@@ -509,7 +786,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '缓存会占用多少VRAM？',
-            a: '缓存的KV数据与模型本身一同存放在VRAM中，其大小取决于被缓存的上下文量以及并发对话的数量。同时缓存多个长对话可能会明显增加VRAM占用——在VRAM有限的硬件上，这是一个需要权衡缓存深度的实际问题。',
+            a: '当前上下文的KV数据与模型占用同一块内存（模型在GPU上运行时即VRAM），并随上下文长度和并发对话数增长。有些工具还把较早的提示词保存在别处：llama-server在系统内存中有提示词缓存（`--cache-ram`，默认8192 MiB），LM Studio的MLX引擎会把检查点写入磁盘。',
           },
           {
             q: '所有本地服务工具都支持提示词缓存吗？',
@@ -523,6 +800,34 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: "什么是前缀缓存？",
             a: "前缀缓存是提示词缓存背后的机制：服务引擎保存某段token序列的KV缓存，当新请求以完全相同的token开头时直接复用，只处理其余部分。它要求从提示词开头起逐个token完全匹配，并且只加速提示词处理，不加速token生成。",
           },
+          {
+            q: 'Ollama会缓存提示词吗？',
+            a: '会，针对相同的前缀。对GGUF模型，Ollama自行要求llama-server缓存提示词，响应中的`prompt_eval_cached_count`显示复用了多少token。默认情况下，模型在5分钟无请求后卸载，内存中的缓存随之丢失；可用`keep_alive`修改。',
+          },
+          {
+            q: 'LM Studio支持提示词缓存吗？',
+            a: '对MLX模型支持：MLX引擎保存KV缓存检查点，并在条目被淘汰或模型卸载前复用最长的匹配前缀。对GGUF模型，我们在查阅的页面中没有找到开关，因此请用重复提示词比较首个token的时间。',
+          },
+          {
+            q: '为什么我的提示词缓存不起作用？',
+            a: '常见原因是请求开头附近发生变化（时间戳、随机ID、修改过的历史）、模型在两次请求之间被卸载，或缓存为腾出空间被驱逐。混合架构和滑动窗口模型还可能需要已保存的检查点才能复用前缀。',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '参考来源',
+        items: [
+          '[llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)',
+          '[Ollama FAQ](https://docs.ollama.com/faq)',
+          '[Ollama API usage metrics](https://docs.ollama.com/api/usage)',
+          '[Ollama llama_server.go](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)',
+          '[Ollama envconfig/config.go](https://github.com/ollama/ollama/blob/main/envconfig/config.go)',
+          '[LM Studio MLX engine blog](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)',
+          '[LM Studio Idle TTL docs](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)',
+          '[vLLM Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)',
+          '[vLLM prefix caching design](https://docs.vllm.ai/en/stable/design/prefix_caching/)',
+          '[vLLM cache config source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)',
         ],
       },
     },
@@ -532,10 +837,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/prompt-caching-for-local-llm-explained-overview-hero-es.webp',
     title: '¿Qué es el caching de prompts para LLMs locales?',
-    seoTitle: 'Caching de Prompts para LLMs Locales Explicado | Prompt Bites',
-    metaDescription: "Caching de prompts, de prefijos y de KV en LLMs locales: cómo reutilizar la caché KV acelera prompts repetidos y cómo estructurar tus prompts para aprovecharlo.",
+    seoTitle: 'Caché de prompts local: llama.cpp, Ollama y LM Studio',
+    metaDescription: 'Caché de prompts en LLMs locales con llama.cpp, Ollama, LM Studio y vLLM: comportamiento por defecto, cómo ver los aciertos y cómo ordenar tus prompts.',
     publishDate: '2026-07-15',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-19',
     freshness_tier: 'evergreen',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -543,7 +848,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Desarrolladores que buscan una inferencia local de LLM más rápida en solicitudes repetidas mediante el caching de prompts o contexto',
     siblingBites: ['speculative-decoding-explained', 'how-much-vram-for-local-llm'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>El caching de prompts guarda el cálculo intermedio (la caché KV) del prefijo de un prompt, de modo que un prompt repetido o extendido no tenga que reprocesar ese prefijo desde cero.</strong> Acelera cualquier carga de trabajo donde las solicitudes comparten un inicio común — un prompt de sistema fijo, un documento largo reutilizado en varias preguntas, o los turnos anteriores de una conversación en curso — pero no aporta nada en solicitudes sin contenido compartido.',
+    leadAnswerBlock: '<strong>El caching de prompts guarda la caché KV del prefijo de un prompt, para que una solicitud con el mismo comienzo omita ese cálculo.</strong> Ayuda con prompts de sistema fijos, documentos reutilizados y conversaciones en curso, no con solicitudes sin nada en común.',
     quickAnswerTop: {
       es: {
         question: '¿Qué es el caching de prompts y cuándo ayuda a la inferencia de LLM local?',
@@ -553,7 +858,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Mayor beneficio: prompts de sistema largos y fijos, documentos reutilizados, conversaciones de varios turnos',
           'Sin beneficio para solicitudes puntuales sin prefijo compartido entre llamadas',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -587,7 +892,40 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "<strong>El caching de prompts, el caching de prefijos y el caching de KV están relacionados, pero no son lo mismo.</strong> La caché KV es la estructura de datos: los tensores de claves y valores que el modelo calcula para cada token y conserva durante la generación para no recalcular los tokens anteriores en cada paso. Todo motor de inferencia de transformers tiene una, y existe dentro de una sola solicitud.",
           "El caching de prefijos y el de prompts significan conservar esos datos KV y reutilizarlos entre solicitudes distintas. «Caching de prefijos» nombra el mecanismo (coincidir con un prefijo de tokens compartido); «caching de prompts» es el término más amplio, de cara al usuario. vLLM llama a su implementación automatic prefix caching: guarda la caché KV de consultas anteriores para que una nueva consulta con el mismo prefijo omita ese cálculo. El servidor de llama.cpp ofrece la misma idea como opción cache_prompt por solicitud, activada por defecto, de modo que solo se procesa la parte del prompt que difiere.",
-          "En resumen: el caching de KV ocurre dentro de cada generación, mientras que el caching de prompts o de prefijos lleva la caché KV de una solicitud a la siguiente y depende de tu herramienta de serving y de un prefijo exactamente igual. Si usas una aplicación de escritorio como LM Studio, consulta su propia documentación para saber si expone el ajuste y cómo.",
+          "En resumen: el caching de KV ocurre dentro de cada generación, mientras que el caching de prompts o de prefijos lleva la caché KV de una solicitud a la siguiente y depende de tu herramienta de serving y de un prefijo exactamente igual. La tabla siguiente muestra qué hacen por defecto cuatro herramientas locales habituales.",
+        ],
+      },
+      toolSettings: {
+        id: 'in-your-tool',
+        title: 'Caching de prompts en llama.cpp, Ollama, LM Studio y vLLM',
+        content: [
+          '<strong>El servidor de llama.cpp y vLLM reutilizan por defecto un prefijo de prompt compartido, y Ollama lo pide por ti; lo que cambia es cuánto dura la caché y qué puedes ajustar.</strong> Los datos proceden de la documentación o el código fuente de cada proyecto, no de pruebas nuestras.',
+        ],
+        columns: ['Herramienta', 'Comportamiento por defecto', 'Ajuste a revisar'],
+        rows: [
+          { 'Herramienta': 'Servidor llama.cpp', 'Comportamiento por defecto': 'Caching de prompts activo', 'Ajuste a revisar': '--cache-reuse, --cache-ram' },
+          { 'Herramienta': 'Ollama', 'Comportamiento por defecto': 'Se solicita automáticamente', 'Ajuste a revisar': 'keep_alive' },
+          { 'Herramienta': 'LM Studio (modelos MLX)', 'Comportamiento por defecto': 'Puntos de control KV en disco', 'Ajuste a revisar': 'Idle TTL' },
+          { 'Herramienta': 'vLLM', 'Comportamiento por defecto': 'Caching de prefijos activo', 'Ajuste a revisar': '--no-enable-prefix-caching' },
+        ],
+        items: [
+          '**llama.cpp:** [`--cache-prompt` está activado por defecto](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md). `--cache-reuse N` (0 por defecto, desactivado) intenta además reutilizar bloques posteriores desplazando la caché KV, y `--cache-ram` (8192 MiB por defecto) guarda prompts anteriores en la RAM del sistema. Con `--slot-save-path` puedes guardar y restaurar en un archivo la caché de un slot. En modelos híbridos o de ventana deslizante, un prompt que cambia antes del final solo se reutiliza desde un punto de control guardado.',
+          '**Ollama:** para modelos GGUF, Ollama ejecuta llama-server y [envía `cache_prompt: true` por sí mismo](https://github.com/ollama/ollama/blob/main/llm/llama_server.go). Los modelos siguen cargados [5 minutos por defecto](https://docs.ollama.com/faq); cámbialo con `keep_alive` u `OLLAMA_KEEP_ALIVE`, porque un modelo descargado pierde su caché en memoria. Para modelos MLX, Ollama guarda además una caché de conversaciones en disco (`OLLAMA_KV_CACHE_DISK_SIZE`, `OLLAMA_KV_CACHE_DISK_TTL`).',
+          '**LM Studio:** su motor MLX (v1.8.5 o posterior) [guarda puntos de control de la caché KV en disco](https://lmstudio.ai/blog/mlx-engine-agentic-workloads) en bloques de 256 tokens y restaura el prefijo coincidente más largo; esa caché en disco se borra al descargar el modelo. Para modelos GGUF no encontramos ningún interruptor de caching de prompts en las páginas de LM Studio que revisamos. Los modelos cargados bajo demanda por la API se [descargan tras 60 minutos de inactividad por defecto](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict).',
+          '**vLLM:** el [automatic prefix caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/) está [activado por defecto en el código actual](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py); `--no-enable-prefix-caching` lo desactiva. Solo se reutilizan bloques completos de tokens. En un servidor compartido, un `cache_salt` por solicitud [limita la reutilización](https://docs.vllm.ai/en/stable/design/prefix_caching/) a solicitudes con la misma sal.',
+        ],
+      },
+      checkCache: {
+        id: 'check-cache-hits',
+        title: 'Cómo comprobar que la caché funciona',
+        content: [
+          '<strong>Envía dos veces el mismo prompt largo y mira en la segunda respuesta cuántos tokens vinieron de la caché.</strong> Un valor cercano a cero indica que cambió el comienzo de la solicitud o que la entrada ya no existe.',
+        ],
+        items: [
+          '**llama.cpp:** `timings.cache_n` es el número de tokens del prompt reutilizados y `prompt_n` el de procesados.',
+          '**Ollama:** `prompt_eval_cached_count` [indica cuántos tokens del prompt se leyeron de la caché](https://docs.ollama.com/api/usage).',
+          '**vLLM:** arranca con `--enable-prompt-tokens-details` y lee `usage.prompt_tokens_details.cached_tokens`, o compara las métricas `vllm:prefix_cache_hits` y `vllm:prefix_cache_queries`.',
+          '**Si no hay aciertos:** busca una marca de tiempo o un ID aleatorio al principio, un mensaje anterior editado, otro modelo o un modelo descargado entre las dos solicitudes (lo que borra su caché en memoria).',
         ],
       },
       structuringPrompts: {
@@ -614,7 +952,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Cuánta VRAM usa el caching?',
-            a: 'Los datos KV en caché residen en la VRAM junto al propio modelo, y su tamaño escala con la cantidad de contexto que se está cacheando y con el número de conversaciones concurrentes. Cachear muchas conversaciones largas simultáneamente puede aumentar de forma notable el uso de VRAM — es un compromiso real frente a la profundidad de caching en hardware con VRAM limitada.',
+            a: 'Los datos KV del contexto activo ocupan la misma memoria que el modelo (la VRAM si se ejecuta en GPU) y crecen con la longitud del contexto y el número de conversaciones en paralelo. Algunas herramientas guardan además prompts antiguos en otro sitio: llama-server tiene una caché de prompts en la RAM del sistema (`--cache-ram`, 8192 MiB por defecto) y el motor MLX de LM Studio escribe puntos de control en disco.',
           },
           {
             q: '¿Todas las herramientas de serving local admiten el caching de prompts?',
@@ -628,6 +966,34 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: "¿Qué es el caching de prefijos?",
             a: "El caching de prefijos es el mecanismo detrás del caching de prompts: el motor de serving guarda la caché KV de una secuencia de tokens y, cuando una nueva solicitud empieza exactamente con los mismos tokens, la reutiliza y procesa solo el resto. Exige coincidencia token a token desde el inicio del prompt y solo acelera el procesamiento del prompt, no la generación de tokens.",
           },
+          {
+            q: '¿Ollama guarda los prompts en caché?',
+            a: 'Sí, para un prefijo compartido. En modelos GGUF, Ollama pide por sí mismo a llama-server que cachee el prompt, y `prompt_eval_cached_count` en la respuesta muestra cuántos tokens se reutilizaron. Por defecto el modelo se descarga tras 5 minutos sin solicitudes, con lo que se pierde la caché en memoria; `keep_alive` lo cambia.',
+          },
+          {
+            q: '¿LM Studio tiene caché de prompts?',
+            a: 'En modelos MLX, sí: el motor MLX guarda puntos de control de la caché KV y reutiliza el prefijo coincidente más largo hasta que se expulsa la entrada o se descarga el modelo. Para modelos GGUF no encontramos un interruptor en las páginas revisadas, así que compara el tiempo hasta el primer token con un prompt repetido.',
+          },
+          {
+            q: '¿Por qué no funciona mi caché de prompts?',
+            a: 'Las causas habituales son un cambio cerca del comienzo (marca de tiempo, ID aleatorio, historial editado), un modelo descargado entre solicitudes o una entrada descartada para liberar espacio. Los modelos híbridos o de ventana deslizante también pueden necesitar un punto de control guardado.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          '[llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)',
+          '[Ollama FAQ](https://docs.ollama.com/faq)',
+          '[Ollama API usage metrics](https://docs.ollama.com/api/usage)',
+          '[Ollama llama_server.go](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)',
+          '[Ollama envconfig/config.go](https://github.com/ollama/ollama/blob/main/envconfig/config.go)',
+          '[LM Studio MLX engine blog](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)',
+          '[LM Studio Idle TTL docs](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)',
+          '[vLLM Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)',
+          '[vLLM prefix caching design](https://docs.vllm.ai/en/stable/design/prefix_caching/)',
+          '[vLLM cache config source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)',
         ],
       },
     },
@@ -637,10 +1003,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/prompt-caching-for-local-llm-explained-overview-hero-pt.webp',
     title: 'O Que É Cache de Prompt para LLMs Locais?',
-    seoTitle: 'Cache de Prompt para LLMs Locais Explicado | Prompt Bites',
-    metaDescription: "Cache de prompt, de prefixo e de KV em LLMs locais: como reutilizar o cache KV acelera prompts repetidos e como estruturar seus prompts para se beneficiar.",
+    seoTitle: 'Cache de prompt local: llama.cpp, Ollama e LM Studio',
+    metaDescription: 'Cache de prompt em LLMs locais com llama.cpp, Ollama, LM Studio e vLLM: comportamento padrão, como ver os acertos e como organizar seus prompts.',
     publishDate: '2026-07-15',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-19',
     freshness_tier: 'evergreen',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -648,7 +1014,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Desenvolvedores que querem inferência local de LLM mais rápida em solicitações repetidas por meio de cache de prompt ou de contexto',
     siblingBites: ['speculative-decoding-explained', 'how-much-vram-for-local-llm'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>O cache de prompt armazena o cálculo intermediário (o cache KV) do prefixo de um prompt, para que um prompt repetido ou estendido não precise reprocessar esse prefixo do zero.</strong> Ele acelera qualquer carga de trabalho em que as solicitações compartilham um início comum — um prompt de sistema fixo, um documento longo reutilizado em várias perguntas, ou os turnos anteriores de uma conversa em andamento — mas não traz benefício para solicitações sem conteúdo compartilhado.',
+    leadAnswerBlock: '<strong>O cache de prompt guarda o cache KV do prefixo de um prompt, para que uma solicitação com o mesmo início pule esse cálculo.</strong> Ele ajuda com prompts de sistema fixos, documentos reutilizados e conversas em andamento, não com solicitações sem nada em comum.',
     quickAnswerTop: {
       pt: {
         question: 'O que é cache de prompt e quando ele ajuda a inferência local de LLM?',
@@ -658,7 +1024,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Maior ganho: prompts de sistema longos e fixos, documentos reutilizados, conversas de vários turnos',
           'Nenhum benefício para solicitações avulsas sem prefixo compartilhado entre chamadas',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -692,7 +1058,40 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "<strong>O cache de prompt, o cache de prefixo e o cache de KV são relacionados, mas não são a mesma coisa.</strong> O cache KV é a estrutura de dados: os tensores de chaves e valores que o modelo calcula para cada token e mantém durante a geração para não recalcular os tokens anteriores a cada passo. Todo mecanismo de inferência de transformers tem um, e ele existe dentro de uma única requisição.",
           "O cache de prefixo e o cache de prompt significam manter esses dados KV e reutilizá-los entre requisições separadas. “Cache de prefixo” nomeia o mecanismo (casar um prefixo de tokens compartilhado); “cache de prompt” é o termo mais amplo, voltado ao usuário. O vLLM chama sua implementação de automatic prefix caching: ela guarda o cache KV de consultas anteriores para que uma nova consulta com o mesmo prefixo pule esse cálculo. O servidor do llama.cpp oferece a mesma ideia como a opção cache_prompt por requisição, ativada por padrão, de modo que só a parte do prompt que difere é processada.",
-          "Em resumo: o cache KV acontece dentro de cada geração, enquanto o cache de prompt ou de prefixo leva o cache KV de uma requisição para a seguinte e depende da sua ferramenta de serving e de um prefixo exatamente igual. Se você usa um aplicativo de desktop como o LM Studio, consulte a documentação do próprio aplicativo para saber se e como ele expõe essa configuração.",
+          "Em resumo: o cache KV acontece dentro de cada geração, enquanto o cache de prompt ou de prefixo leva o cache KV de uma requisição para a seguinte e depende da sua ferramenta de serving e de um prefixo exatamente igual. A tabela abaixo mostra o que quatro ferramentas locais comuns fazem por padrão.",
+        ],
+      },
+      toolSettings: {
+        id: 'in-your-tool',
+        title: 'Cache de prompt no llama.cpp, Ollama, LM Studio e vLLM',
+        content: [
+          '<strong>O servidor do llama.cpp e o vLLM reutilizam por padrão um prefixo de prompt compartilhado, e o Ollama pede isso por você; o que muda é por quanto tempo o cache dura e o que você pode ajustar.</strong> As informações vêm da documentação ou do código-fonte de cada projeto, não de testes nossos.',
+        ],
+        columns: ['Ferramenta', 'Comportamento padrão', 'Ajuste a conferir'],
+        rows: [
+          { 'Ferramenta': 'Servidor llama.cpp', 'Comportamento padrão': 'Cache de prompt ativado', 'Ajuste a conferir': '--cache-reuse, --cache-ram' },
+          { 'Ferramenta': 'Ollama', 'Comportamento padrão': 'Solicitado automaticamente', 'Ajuste a conferir': 'keep_alive' },
+          { 'Ferramenta': 'LM Studio (modelos MLX)', 'Comportamento padrão': 'Checkpoints de cache KV em disco', 'Ajuste a conferir': 'Idle TTL' },
+          { 'Ferramenta': 'vLLM', 'Comportamento padrão': 'Cache de prefixo ativado', 'Ajuste a conferir': '--no-enable-prefix-caching' },
+        ],
+        items: [
+          '**llama.cpp:** [`--cache-prompt` vem ativado por padrão](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md). `--cache-reuse N` (0 por padrão, desativado) também tenta reaproveitar blocos posteriores deslocando o cache KV, e `--cache-ram` (8192 MiB por padrão) guarda prompts anteriores na RAM do sistema. Com `--slot-save-path` você salva e restaura em arquivo o cache de um slot. Em modelos híbridos ou de janela deslizante, um prompt alterado antes do fim só é reaproveitado a partir de um checkpoint salvo.',
+          '**Ollama:** para modelos GGUF, o Ollama executa o llama-server e [envia `cache_prompt: true` por conta própria](https://github.com/ollama/ollama/blob/main/llm/llama_server.go). Os modelos ficam carregados [por 5 minutos por padrão](https://docs.ollama.com/faq); mude isso com `keep_alive` ou `OLLAMA_KEEP_ALIVE`, porque um modelo descarregado perde o cache em memória. Para modelos MLX, o Ollama também mantém um cache de conversas em disco (`OLLAMA_KV_CACHE_DISK_SIZE`, `OLLAMA_KV_CACHE_DISK_TTL`).',
+          '**LM Studio:** o motor MLX (v1.8.5 ou posterior) [salva checkpoints do cache KV em disco](https://lmstudio.ai/blog/mlx-engine-agentic-workloads) em blocos de 256 tokens e restaura o maior prefixo correspondente; esse cache em disco é apagado quando o modelo é descarregado. Para modelos GGUF, não encontramos nenhuma chave de cache de prompt nas páginas do LM Studio que consultamos. Modelos carregados sob demanda pela API são [descarregados após 60 minutos ociosos por padrão](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict).',
+          '**vLLM:** o [automatic prefix caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/) vem [ativado por padrão no código atual](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py); `--no-enable-prefix-caching` o desativa. Só blocos completos de tokens são reutilizados. Em um servidor compartilhado, um `cache_salt` por requisição [restringe o reaproveitamento](https://docs.vllm.ai/en/stable/design/prefix_caching/) a requisições com o mesmo salt.',
+        ],
+      },
+      checkCache: {
+        id: 'check-cache-hits',
+        title: 'Como verificar se o cache está funcionando',
+        content: [
+          '<strong>Envie o mesmo prompt longo duas vezes e veja na segunda resposta quantos tokens vieram do cache.</strong> Um valor próximo de zero indica que o início da requisição mudou ou que a entrada não existe mais.',
+        ],
+        items: [
+          '**llama.cpp:** `timings.cache_n` é o número de tokens de prompt reutilizados e `prompt_n` o de processados.',
+          '**Ollama:** `prompt_eval_cached_count` [informa quantos tokens do prompt foram lidos do cache](https://docs.ollama.com/api/usage).',
+          '**vLLM:** inicie com `--enable-prompt-tokens-details` e leia `usage.prompt_tokens_details.cached_tokens`, ou compare as métricas `vllm:prefix_cache_hits` e `vllm:prefix_cache_queries`.',
+          '**Sem acertos?** Procure um timestamp ou ID aleatório no começo, uma mensagem anterior editada, outro modelo ou um modelo descarregado entre as duas requisições (o que apaga o cache em memória).',
         ],
       },
       structuringPrompts: {
@@ -719,7 +1118,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quanto de VRAM o cache usa?',
-            a: 'Os dados KV em cache ficam na VRAM junto com o próprio modelo, e seu tamanho cresce conforme a quantidade de contexto em cache e o número de conversas simultâneas. Colocar em cache várias conversas longas ao mesmo tempo pode aumentar consideravelmente o uso de VRAM — uma troca real em relação à profundidade do cache em hardware com VRAM limitada.',
+            a: 'Os dados KV do contexto ativo ocupam a mesma memória do modelo (a VRAM quando ele roda na GPU) e crescem com o tamanho do contexto e o número de conversas em paralelo. Algumas ferramentas também guardam prompts antigos em outro lugar: o llama-server tem um cache de prompts na RAM do sistema (`--cache-ram`, 8192 MiB por padrão) e o motor MLX do LM Studio grava checkpoints em disco.',
           },
           {
             q: 'Toda ferramenta de serving local tem suporte a cache de prompt?',
@@ -733,6 +1132,34 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: "O que é cache de prefixo?",
             a: "O cache de prefixo é o mecanismo por trás do cache de prompt: o mecanismo de serving guarda o cache KV de uma sequência de tokens e, quando uma nova requisição começa exatamente com os mesmos tokens, o reutiliza e processa apenas o restante. Exige correspondência token a token desde o início do prompt e acelera apenas o processamento do prompt, não a geração de tokens.",
           },
+          {
+            q: 'O Ollama faz cache de prompts?',
+            a: 'Sim, para um prefixo compartilhado. Em modelos GGUF, o próprio Ollama pede ao llama-server o cache do prompt, e `prompt_eval_cached_count` na resposta mostra quantos tokens foram reutilizados. Por padrão o modelo é descarregado após 5 minutos sem requisições, o que apaga o cache em memória; `keep_alive` muda isso.',
+          },
+          {
+            q: 'O LM Studio tem cache de prompt?',
+            a: 'Em modelos MLX, sim: o motor MLX salva checkpoints do cache KV e reutiliza o maior prefixo correspondente até a entrada ser removida ou o modelo ser descarregado. Para modelos GGUF não encontramos uma chave nas páginas consultadas, então compare o tempo até o primeiro token com um prompt repetido.',
+          },
+          {
+            q: 'Por que meu cache de prompt não funciona?',
+            a: 'As causas comuns são uma mudança perto do início (timestamp, ID aleatório, histórico editado), um modelo descarregado entre requisições ou uma entrada removida para liberar espaço. Modelos híbridos ou de janela deslizante também podem precisar de um checkpoint salvo.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          '[llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)',
+          '[Ollama FAQ](https://docs.ollama.com/faq)',
+          '[Ollama API usage metrics](https://docs.ollama.com/api/usage)',
+          '[Ollama llama_server.go](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)',
+          '[Ollama envconfig/config.go](https://github.com/ollama/ollama/blob/main/envconfig/config.go)',
+          '[LM Studio MLX engine blog](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)',
+          '[LM Studio Idle TTL docs](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)',
+          '[vLLM Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)',
+          '[vLLM prefix caching design](https://docs.vllm.ai/en/stable/design/prefix_caching/)',
+          '[vLLM cache config source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)',
         ],
       },
     },
@@ -742,10 +1169,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/prompt-caching-for-local-llm-explained-overview-hero-ar.webp',
     title: 'ما هو التخزين المؤقت للـ Prompt في نماذج LLM المحلية؟',
-    seoTitle: 'شرح التخزين المؤقت للـ Prompt في LLM المحلية | Prompt Bites',
-    metaDescription: "التخزين المؤقت للـ prompt مقابل KV cache والبادئة في نماذج LLM المحلية: كيف تسرّع إعادة استخدام KV cache الطلبات المتكررة وكيف تبني الـ prompt للاستفادة منها.",
+    seoTitle: 'التخزين المؤقت للـ Prompt: llama.cpp وOllama وLM Studio',
+    metaDescription: 'التخزين المؤقت للـ prompt في نماذج LLM المحلية مع llama.cpp وOllama وLM Studio وvLLM: السلوك الافتراضي، والتحقق من الإصابات، وترتيب الطلبات.',
     publishDate: '2026-07-15',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-19',
     freshness_tier: 'evergreen',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -753,7 +1180,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'المطورون الذين يريدون استدلالاً محليًا أسرع لنماذج LLM في الطلبات المتكررة عبر التخزين المؤقت للـ prompt أو السياق',
     siblingBites: ['speculative-decoding-explained', 'how-much-vram-for-local-llm'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>يقوم التخزين المؤقت للـ prompt بحفظ نتيجة الحساب الوسيطة (ذاكرة KV المؤقتة) لبادئة الـ prompt، بحيث لا يحتاج طلب متكرر أو ممتد إلى إعادة معالجة تلك البادئة من الصفر.</strong> يُسرّع أي حمل عمل تشترك فيه الطلبات في بداية مشتركة — system prompt ثابت، أو مستند طويل يُعاد استخدامه عبر أسئلة متعددة، أو الأدوار السابقة من محادثة جارية — لكنه لا يقدّم أي فائدة للطلبات التي لا تشترك في أي محتوى.',
+    leadAnswerBlock: '<strong>يحفظ التخزين المؤقت للـ prompt ذاكرة KV لبادئة الـ prompt، فيتخطى الطلب اللاحق ذو البداية نفسها هذا الحساب.</strong> يفيد مع system prompt الثابت والمستندات المعاد استخدامها والمحادثات الجارية، لا مع طلبات لا يجمعها شيء.',
     quickAnswerTop: {
       ar: {
         question: 'ما هو التخزين المؤقت للـ prompt، ومتى يساعد استدلال LLM المحلي؟',
@@ -763,7 +1190,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'أكبر فائدة: أوامر system prompt طويلة وثابتة، مستندات معاد استخدامها، محادثات متعددة الأدوار',
           'لا فائدة للطلبات المنفردة التي لا تشترك في بادئة عبر الاستدعاءات',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -797,7 +1224,40 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "<strong>التخزين المؤقت للـ prompt والتخزين المؤقت للبادئة وKV cache مفاهيم مترابطة لكنها ليست الشيء نفسه.</strong> الـ KV cache هو بنية البيانات نفسها: موترات المفاتيح والقيم (key/value) التي يحسبها النموذج لكل token ويحتفظ بها أثناء التوليد كي لا يعيد حساب الـ tokens السابقة في كل خطوة. يمتلكه كل محرك استدلال يعتمد على transformers، ويوجد داخل طلب واحد.",
           "يعني التخزين المؤقت للبادئة والتخزين المؤقت للـ prompt الاحتفاظ ببيانات KV هذه وإعادة استخدامها بين طلبات منفصلة. «التخزين المؤقت للبادئة» يسمّي الآلية (مطابقة بادئة tokens مشتركة)، أما «التخزين المؤقت للـ prompt» فهو المصطلح الأوسع الموجّه للمستخدم. يسمّي vLLM تنفيذه automatic prefix caching: يخزّن KV cache للاستعلامات السابقة ليتجاوز الاستعلام الجديد ذو البادئة نفسها هذا الحساب. ويوفّر خادم llama.cpp الفكرة نفسها كخيار cache_prompt لكل طلب، وهو مفعّل افتراضيًا، فيُعالَج فقط الجزء المختلف من الـ prompt.",
-          "باختصار: KV cache يحدث داخل كل عملية توليد، بينما ينقل التخزين المؤقت للـ prompt أو للبادئة الـ KV cache من طلب إلى التالي ويعتمد على أداة الخدمة لديك وعلى بادئة مطابقة تمامًا. إذا كنت تستخدم تطبيق سطح مكتب مثل LM Studio، فراجع وثائق التطبيق نفسه لمعرفة ما إذا كان يتيح هذا الإعداد وكيف.",
+          "باختصار: KV cache يحدث داخل كل عملية توليد، بينما ينقل التخزين المؤقت للـ prompt أو للبادئة الـ KV cache من طلب إلى التالي ويعتمد على أداة الخدمة لديك وعلى بادئة مطابقة تمامًا. يوضح الجدول التالي ما تفعله أربع أدوات محلية شائعة افتراضيًا.",
+        ],
+      },
+      toolSettings: {
+        id: 'in-your-tool',
+        title: 'التخزين المؤقت للـ Prompt في llama.cpp وOllama وLM Studio وvLLM',
+        content: [
+          '<strong>يعيد خادم llama.cpp وvLLM استخدام بادئة الـ prompt المشتركة افتراضيًا، ويطلب Ollama ذلك نيابة عنك؛ ويختلفون في مدة بقاء الذاكرة المؤقتة وفيما يمكنك ضبطه.</strong> هذه المعلومات مأخوذة من وثائق كل مشروع أو شيفرته المصدرية، وليست من اختبارات أجريناها.',
+        ],
+        columns: ['الأداة', 'السلوك الافتراضي', 'الإعداد الواجب مراجعته'],
+        rows: [
+          { 'الأداة': 'خادم llama.cpp', 'السلوك الافتراضي': 'التخزين المؤقت مفعّل', 'الإعداد الواجب مراجعته': '--cache-reuse, --cache-ram' },
+          { 'الأداة': 'Ollama', 'السلوك الافتراضي': 'يُطلب تلقائيًا', 'الإعداد الواجب مراجعته': 'keep_alive' },
+          { 'الأداة': 'LM Studio (نماذج MLX)', 'السلوك الافتراضي': 'نقاط حفظ KV cache على القرص', 'الإعداد الواجب مراجعته': 'Idle TTL' },
+          { 'الأداة': 'vLLM', 'السلوك الافتراضي': 'تخزين البادئة مفعّل', 'الإعداد الواجب مراجعته': '--no-enable-prefix-caching' },
+        ],
+        items: [
+          '**llama.cpp:** [الخيار `--cache-prompt` مفعّل افتراضيًا](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md). ويحاول `--cache-reuse N` (القيمة الافتراضية 0 أي معطّل) إعادة استخدام أجزاء لاحقة بإزاحة KV cache، ويحتفظ `--cache-ram` (الافتراضي 8192 MiB) بالطلبات السابقة في ذاكرة النظام RAM. ويتيح `--slot-save-path` حفظ ذاكرة slot في ملف واستعادتها. في النماذج الهجينة أو ذات النافذة المنزلقة، لا يمكن إعادة استخدام prompt تغيّر قبل نهايته إلا من نقطة حفظ محفوظة.',
+          '**Ollama:** في نماذج GGUF يشغّل Ollama الخادم llama-server و[يرسل `cache_prompt: true` بنفسه](https://github.com/ollama/ollama/blob/main/llm/llama_server.go). تبقى النماذج محمّلة [5 دقائق افتراضيًا](https://docs.ollama.com/faq)؛ غيّر ذلك عبر `keep_alive` أو `OLLAMA_KEEP_ALIVE`، لأن النموذج المُفرّغ يفقد ذاكرته المؤقتة. وفي نماذج MLX يحتفظ Ollama أيضًا بذاكرة محادثات على القرص (`OLLAMA_KV_CACHE_DISK_SIZE`، `OLLAMA_KV_CACHE_DISK_TTL`).',
+          '**LM Studio:** [يحفظ محرك MLX نقاط حفظ لـ KV cache على القرص](https://lmstudio.ai/blog/mlx-engine-agentic-workloads) (الإصدار v1.8.5 أو أحدث) في كتل من 256 token ويستعيد أطول بادئة مطابقة، وتُحذف هذه الذاكرة عند تفريغ النموذج. أما نماذج GGUF فلم نجد في صفحات LM Studio التي راجعناها أي مفتاح للتخزين المؤقت للـ prompt. والنماذج المحمّلة عند الطلب عبر API [تُفرّغ بعد 60 دقيقة خمول افتراضيًا](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict).',
+          '**vLLM:** ميزة [automatic prefix caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/) [مفعّلة افتراضيًا في الشيفرة الحالية](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)، ويعطّلها `--no-enable-prefix-caching`. لا يُعاد استخدام إلا كتل tokens المكتملة. وفي الخادم المشترك يمكن لقيمة `cache_salt` في كل طلب أن [تقصر إعادة الاستخدام](https://docs.vllm.ai/en/stable/design/prefix_caching/) على الطلبات ذات القيمة نفسها.',
+        ],
+      },
+      checkCache: {
+        id: 'check-cache-hits',
+        title: 'كيف تتحقق من أن الذاكرة المؤقتة تعمل',
+        content: [
+          '<strong>أرسل الـ prompt الطويل نفسه مرتين واقرأ في الرد الثاني عدد الـ tokens المأخوذة من الذاكرة المؤقتة.</strong> القيمة القريبة من الصفر تعني أن بداية الطلب تغيّرت أو أن المدخل لم يعد موجودًا.',
+        ],
+        items: [
+          '**llama.cpp:** القيمة `timings.cache_n` هي عدد tokens المعاد استخدامها، و`prompt_n` عدد المعالَجة.',
+          '**Ollama:** الحقل `prompt_eval_cached_count` [يبيّن عدد tokens الـ prompt المقروءة من الذاكرة المؤقتة](https://docs.ollama.com/api/usage).',
+          '**vLLM:** شغّله مع `--enable-prompt-tokens-details` واقرأ `usage.prompt_tokens_details.cached_tokens`، أو قارن المقياسين `vllm:prefix_cache_hits` و`vllm:prefix_cache_queries`.',
+          '**إن لم توجد إصابات:** ابحث عن طابع زمني أو معرّف عشوائي قرب البداية، أو رسالة سابقة معدّلة، أو تغيير النموذج، أو تفريغ النموذج بين الطلبين (ما يمسح ذاكرته المؤقتة الموجودة في الذاكرة العشوائية أو VRAM).',
         ],
       },
       structuringPrompts: {
@@ -824,7 +1284,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'كم من VRAM يستخدمه التخزين المؤقت؟',
-            a: 'تقيم بيانات KV المخزّنة مؤقتًا في VRAM جنبًا إلى جنب مع النموذج نفسه، ويتناسب حجمها مع مقدار السياق الذي يجري تخزينه مؤقتًا وعدد المحادثات المتزامنة. تخزين العديد من المحادثات الطويلة في وقت واحد قد يزيد استهلاك VRAM بشكل ملموس — وهذه مفاضلة حقيقية أمام عمق التخزين المؤقت على الأجهزة المحدودة بـ VRAM.',
+            a: 'تقيم بيانات KV للسياق النشط في الذاكرة نفسها التي يشغلها النموذج (VRAM إذا كان يعمل على GPU)، وتزيد مع طول السياق وعدد المحادثات المتوازية. وتحتفظ بعض الأدوات بالطلبات الأقدم في مكان آخر أيضًا: فلدى llama-server ذاكرة prompt في RAM (`--cache-ram`، الافتراضي 8192 MiB)، ويكتب محرك MLX في LM Studio نقاط الحفظ على القرص.',
           },
           {
             q: 'هل تدعم كل أداة serving محلية التخزين المؤقت للـ prompt؟',
@@ -838,6 +1298,34 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: "ما هو التخزين المؤقت للبادئة؟",
             a: "هو الآلية الكامنة وراء التخزين المؤقت للـ prompt: يخزّن محرك الخدمة KV cache لتسلسل من الـ tokens، وعندما يبدأ طلب جديد بالـ tokens نفسها تمامًا يعيد استخدامه ويعالج الجزء المتبقي فقط. يتطلب مطابقة token بـ token من بداية الـ prompt، ويسرّع معالجة الـ prompt فقط لا توليد الـ tokens.",
           },
+          {
+            q: 'هل يخزّن Ollama الـ prompts مؤقتًا؟',
+            a: 'نعم، للبادئة المشتركة. في نماذج GGUF يطلب Ollama بنفسه من llama-server تخزين الـ prompt، ويوضح `prompt_eval_cached_count` في الرد عدد tokens المعاد استخدامها. افتراضيًا يُفرّغ النموذج بعد 5 دقائق بلا طلبات فتضيع الذاكرة المؤقتة؛ ويغيّر `keep_alive` ذلك.',
+          },
+          {
+            q: 'هل يدعم LM Studio التخزين المؤقت للـ prompt؟',
+            a: 'في نماذج MLX نعم: يحفظ محرك MLX نقاط حفظ لـ KV cache ويعيد استخدام أطول بادئة مطابقة حتى تُزال المدخلة أو يُفرّغ النموذج. أما نماذج GGUF فلم نجد مفتاحًا في الصفحات التي راجعناها، لذا قارن زمن أول token عند تكرار الـ prompt.',
+          },
+          {
+            q: 'لماذا لا تعمل ذاكرة الـ prompt المؤقتة لدي؟',
+            a: 'الأسباب المعتادة: تغيّر قرب بداية الطلب (طابع زمني، معرّف عشوائي، سجل معدّل)، أو تفريغ النموذج بين الطلبات، أو إزالة المدخل لتوفير مساحة. وقد تحتاج النماذج الهجينة أو ذات النافذة المنزلقة إلى نقطة حفظ محفوظة.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          '[llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)',
+          '[Ollama FAQ](https://docs.ollama.com/faq)',
+          '[Ollama API usage metrics](https://docs.ollama.com/api/usage)',
+          '[Ollama llama_server.go](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)',
+          '[Ollama envconfig/config.go](https://github.com/ollama/ollama/blob/main/envconfig/config.go)',
+          '[LM Studio MLX engine blog](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)',
+          '[LM Studio Idle TTL docs](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)',
+          '[vLLM Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)',
+          '[vLLM prefix caching design](https://docs.vllm.ai/en/stable/design/prefix_caching/)',
+          '[vLLM cache config source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)',
         ],
       },
     },
@@ -847,10 +1335,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Technique & Concept Explainers',
     heroImage: '/images/prompt-caching-for-local-llm-explained-overview-hero-ko.webp',
     title: '로컬 LLM을 위한 프롬프트 캐싱이란 무엇입니까?',
-    seoTitle: '로컬 LLM 프롬프트 캐싱 설명 | Prompt Bites',
-    metaDescription: "로컬 LLM의 프롬프트 캐싱·프리픽스 캐싱·KV 캐시 차이와, KV 캐시 재사용이 반복 프롬프트를 어떻게 가속하는지, 프롬프트 구성 방법을 설명합니다.",
+    seoTitle: '로컬 LLM 프롬프트 캐싱: llama.cpp·Ollama',
+    metaDescription: 'llama.cpp, Ollama, LM Studio, vLLM의 프롬프트 캐싱을 설명합니다. 기본 동작, 캐시 적중 확인 방법, 효과를 얻기 위한 프롬프트 구성까지 정리했습니다.',
     publishDate: '2026-07-15',
-    dateModified: '2026-10-17',
+    dateModified: '2026-12-19',
     freshness_tier: 'evergreen',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
@@ -868,7 +1356,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '가장 큰 이점: 길고 고정된 system prompt, 재사용되는 문서, 다중 턴 대화',
           '호출 간에 공유되는 접두부가 없는 단발성 요청에는 이점 없음',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -902,7 +1390,40 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           "<strong>프롬프트 캐싱, 프리픽스 캐싱, KV 캐시는 서로 관련되어 있지만 같은 것이 아닙니다.</strong> KV 캐시는 데이터 구조 자체입니다. 모델이 토큰마다 계산하는 키와 값 텐서로, 생성 중에 보관해 두어 매 단계마다 이전 토큰을 다시 계산하지 않게 합니다. 모든 트랜스포머 추론 엔진에 있으며 단일 요청 안에서 존재합니다.",
           "프리픽스 캐싱과 프롬프트 캐싱은 둘 다 그 KV 데이터를 보관해 별개의 요청 사이에서 재사용하는 것을 뜻합니다. '프리픽스 캐싱'은 메커니즘(공유되는 토큰 접두부 매칭)을 가리키고, '프롬프트 캐싱'은 더 넓은 사용자 대상 용어입니다. vLLM은 이 구현을 automatic prefix caching이라 부르며, 이전 쿼리의 KV 캐시를 저장해 같은 접두부를 가진 새 쿼리가 그 계산을 건너뛰게 합니다. llama.cpp 서버는 같은 개념을 요청별 cache_prompt 옵션(기본 활성화)으로 제공하여 프롬프트에서 달라진 부분만 처리합니다.",
-          "요약하면, KV 캐시는 모든 생성 내부에서 작동하는 반면 프롬프트/프리픽스 캐싱은 KV 캐시를 한 요청에서 다음 요청으로 이어 주며, 사용하는 서빙 도구와 정확히 일치하는 접두부에 좌우됩니다. LM Studio 같은 데스크톱 앱을 쓴다면, 해당 설정을 제공하는지와 방법은 앱 자체 문서에서 확인하세요.",
+          "요약하면, KV 캐시는 모든 생성 내부에서 작동하는 반면 프롬프트/프리픽스 캐싱은 KV 캐시를 한 요청에서 다음 요청으로 이어 주며, 사용하는 서빙 도구와 정확히 일치하는 접두부에 좌우됩니다. 아래 표는 널리 쓰이는 네 가지 로컬 도구의 기본 동작을 보여 줍니다.",
+        ],
+      },
+      toolSettings: {
+        id: 'in-your-tool',
+        title: 'llama.cpp·Ollama·LM Studio·vLLM의 프롬프트 캐싱',
+        content: [
+          '<strong>llama.cpp 서버와 vLLM은 공유되는 프롬프트 접두부를 기본으로 재사용하며, Ollama는 캐싱을 자동으로 요청합니다. 차이는 캐시가 유지되는 시간과 바꿀 수 있는 설정입니다.</strong> 아래 내용은 각 프로젝트의 문서 또는 소스 코드를 기준으로 하며, 직접 측정한 결과가 아닙니다.',
+        ],
+        columns: ['도구', '기본 동작', '확인할 설정'],
+        rows: [
+          { '도구': 'llama.cpp 서버', '기본 동작': '프롬프트 캐싱 켜짐', '확인할 설정': '--cache-reuse, --cache-ram' },
+          { '도구': 'Ollama', '기본 동작': '자동으로 요청', '확인할 설정': 'keep_alive' },
+          { '도구': 'LM Studio(MLX 모델)', '기본 동작': 'KV 캐시 체크포인트를 디스크에 저장', '확인할 설정': 'Idle TTL' },
+          { '도구': 'vLLM', '기본 동작': '프리픽스 캐싱 켜짐', '확인할 설정': '--no-enable-prefix-caching' },
+        ],
+        items: [
+          '**llama.cpp:** [`--cache-prompt`는 기본으로 켜져 있습니다](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md). `--cache-reuse N`(기본값 0, 꺼짐)은 KV 캐시를 밀어 뒤쪽 블록까지 재사용하려 시도하며, `--cache-ram`(기본값 8192 MiB)은 이전 프롬프트를 시스템 RAM에 보관합니다. `--slot-save-path`를 쓰면 슬롯의 캐시를 파일로 저장하고 복원할 수 있습니다. 하이브리드 모델이나 슬라이딩 윈도우 모델에서는 끝보다 앞에서 달라진 프롬프트는 저장된 체크포인트에서만 재사용됩니다.',
+          '**Ollama:** GGUF 모델에서는 llama-server를 실행하고 [`cache_prompt: true`를 직접 보냅니다](https://github.com/ollama/ollama/blob/main/llm/llama_server.go). 모델은 [기본 5분 동안 메모리에 남습니다](https://docs.ollama.com/faq). 모델이 내려가면 메모리의 캐시도 사라지므로 `keep_alive` 또는 `OLLAMA_KEEP_ALIVE`로 조정하십시오. MLX 모델의 경우 대화 캐시를 디스크에도 보관합니다(`OLLAMA_KV_CACHE_DISK_SIZE`, `OLLAMA_KV_CACHE_DISK_TTL`).',
+          '**LM Studio:** MLX 엔진(v1.8.5 이상)은 256토큰 블록 단위로 [KV 캐시 체크포인트를 디스크에 저장](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)하고 가장 긴 일치 접두부를 복원하며, 이 디스크 캐시는 모델을 내리면 삭제됩니다. GGUF 모델은 확인한 LM Studio 페이지에서 프롬프트 캐싱 스위치를 찾지 못했습니다. API로 필요할 때 불러온 모델은 [기본적으로 60분 동안 유휴 상태이면 내려갑니다](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict).',
+          '**vLLM:** [automatic prefix caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)은 [현재 소스 코드에서 기본으로 켜져 있으며](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py) `--no-enable-prefix-caching`으로 끕니다. 꽉 찬 토큰 블록만 재사용합니다. 공유 서버에서는 요청별 `cache_salt`로 [같은 salt를 쓰는 요청끼리만 재사용하도록 제한](https://docs.vllm.ai/en/stable/design/prefix_caching/)할 수 있습니다.',
+        ],
+      },
+      checkCache: {
+        id: 'check-cache-hits',
+        title: '캐시가 작동하는지 확인하는 방법',
+        content: [
+          '<strong>같은 긴 프롬프트를 두 번 보내고 두 번째 응답에서 캐시된 토큰 수를 확인하십시오.</strong> 0에 가깝다면 요청의 시작 부분이 바뀌었거나 캐시 항목이 남아 있지 않은 것입니다.',
+        ],
+        items: [
+          '**llama.cpp:** `timings.cache_n`은 재사용된 프롬프트 토큰 수, `prompt_n`은 처리한 토큰 수입니다.',
+          '**Ollama:** `prompt_eval_cached_count`가 [캐시에서 읽은 프롬프트 토큰 수를 알려 줍니다](https://docs.ollama.com/api/usage).',
+          '**vLLM:** `--enable-prompt-tokens-details`로 실행해 `usage.prompt_tokens_details.cached_tokens`를 읽거나, `vllm:prefix_cache_hits`와 `vllm:prefix_cache_queries` 지표를 비교합니다.',
+          '**적중이 없다면:** 시작 부분의 타임스탬프나 무작위 ID, 수정된 이전 메시지, 바뀐 모델, 두 요청 사이에 내려간 모델(메모리의 캐시가 지워집니다)을 확인하십시오.',
         ],
       },
       structuringPrompts: {
@@ -929,7 +1450,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '캐싱은 VRAM을 얼마나 사용합니까?',
-            a: '캐시된 KV 데이터는 모델 자체와 함께 VRAM에 존재하며, 그 크기는 캐시되는 컨텍스트의 양과 동시에 진행되는 대화 수에 비례합니다. 여러 개의 긴 대화를 동시에 캐싱하면 VRAM 사용량이 눈에 띄게 늘어날 수 있습니다 — 이는 VRAM이 제한된 하드웨어에서 캐싱 깊이와 실질적으로 절충해야 하는 부분입니다.',
+            a: '활성 컨텍스트의 KV 데이터는 모델과 같은 메모리(GPU에서 실행하면 VRAM)에 있으며, 컨텍스트 길이와 동시 대화 수에 따라 늘어납니다. 일부 도구는 이전 프롬프트를 다른 곳에도 보관합니다. llama-server는 시스템 RAM에 프롬프트 캐시(`--cache-ram`, 기본값 8192 MiB)를 두고, LM Studio의 MLX 엔진은 체크포인트를 디스크에 씁니다.',
           },
           {
             q: '모든 로컬 서빙 도구가 프롬프트 캐싱을 지원합니까?',
@@ -943,6 +1464,34 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: "프리픽스 캐싱이란 무엇인가요?",
             a: "프리픽스 캐싱은 프롬프트 캐싱의 바탕이 되는 메커니즘입니다. 서빙 엔진이 토큰 시퀀스의 KV 캐시를 저장해 두었다가, 새 요청이 정확히 같은 토큰으로 시작하면 그것을 재사용하고 나머지만 처리합니다. 프롬프트 시작부터 토큰 단위로 정확히 일치해야 하며, 프롬프트 처리만 빨라지고 토큰 생성은 빨라지지 않습니다.",
           },
+          {
+            q: 'Ollama는 프롬프트를 캐싱합니까?',
+            a: '네, 공유되는 접두부가 대상입니다. GGUF 모델에서는 Ollama가 llama-server에 프롬프트 캐싱을 직접 요청하며, 응답의 `prompt_eval_cached_count`에서 재사용된 토큰 수를 확인할 수 있습니다. 기본적으로 요청이 5분간 없으면 모델이 내려가 메모리의 캐시가 사라지며, `keep_alive`로 바꿀 수 있습니다.',
+          },
+          {
+            q: 'LM Studio에도 프롬프트 캐싱이 있습니까?',
+            a: 'MLX 모델에는 있습니다. MLX 엔진이 KV 캐시 체크포인트를 저장하고 항목이 제거되거나 모델을 내리기 전까지 가장 긴 일치 접두부를 재사용합니다. GGUF 모델은 확인한 페이지에서 스위치를 찾지 못했으므로, 같은 프롬프트를 반복해 첫 토큰까지의 시간을 비교하십시오.',
+          },
+          {
+            q: '프롬프트 캐시가 작동하지 않는 이유는 무엇입니까?',
+            a: '흔한 원인은 요청 시작 부분의 변화(타임스탬프, 무작위 ID, 수정한 기록), 요청 사이에 모델이 내려간 경우, 공간 확보를 위해 캐시가 삭제된 경우입니다. 하이브리드 모델과 슬라이딩 윈도우 모델은 저장된 체크포인트가 있어야 접두부를 재사용할 수 있는 경우도 있습니다.',
+          },
+        ],
+      },
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '[llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md)',
+          '[Ollama FAQ](https://docs.ollama.com/faq)',
+          '[Ollama API usage metrics](https://docs.ollama.com/api/usage)',
+          '[Ollama llama_server.go](https://github.com/ollama/ollama/blob/main/llm/llama_server.go)',
+          '[Ollama envconfig/config.go](https://github.com/ollama/ollama/blob/main/envconfig/config.go)',
+          '[LM Studio MLX engine blog](https://lmstudio.ai/blog/mlx-engine-agentic-workloads)',
+          '[LM Studio Idle TTL docs](https://lmstudio.ai/docs/developer/core/ttl-and-auto-evict)',
+          '[vLLM Automatic Prefix Caching](https://docs.vllm.ai/en/stable/features/automatic_prefix_caching/)',
+          '[vLLM prefix caching design](https://docs.vllm.ai/en/stable/design/prefix_caching/)',
+          '[vLLM cache config source](https://github.com/vllm-project/vllm/blob/main/vllm/config/cache.py)',
         ],
       },
     },
