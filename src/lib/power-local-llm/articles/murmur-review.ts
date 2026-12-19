@@ -138,11 +138,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Item': 'Operating system', 'What the sources say': 'iOS or iPadOS 26.0 or later per the App Store and the maker\'s site' },
           { 'Item': 'Model download', 'What the sources say': 'About 2.1 GB on iPhone 15 Pro and newer; about 1.2 GB (Orpheus Small, tracks up to 2 minutes) on older iPhones' },
-          { 'Item': 'Scene suggestions', 'What the sources say': 'Need Apple Intelligence on iPhone 15 Pro or newer with iOS 27; Score still works with presets and prompts elsewhere' },
+          { 'Item': 'Scene suggestions', 'What the sources say': 'Need Apple Intelligence on iPhone 15 Pro or newer with iOS 27; on other iPhones Score uses presets and prompts, from iPhone 12 Pro, 13 Pro, 14 or newer' },
           { 'Item': 'Internet', 'What the sources say': 'Needed once to download the models, not for generating tracks afterwards' },
           { 'Item': 'Live sessions', 'What the sources say': 'Limited to a few minutes because of heat on the phone' },
         ],
-        note: 'iPhones with 4 GB of memory use the older Classic engine, per the maker. Wi-Fi is recommended for the first download.',
+        note: 'iPhones with 4 GB of memory use the older Classic engine, per the maker. Wi-Fi is recommended for the first download. Turning photos and videos into music needs an iPhone 12 Pro, 13 Pro, 14 or newer, per the maker\'s release notes for version 2.2.4.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -178,11 +178,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Score (new in 2.2).** Pick a photo or video, set a feeling such as epic or chill, and get a soundtrack that matches the clip length; you can keep or replace the original sound and retry without losing a take.',
           '**Presets, Moments and Story Worlds.** More than 200 presets with styles from over 30 countries, 31 ready-made Moments such as birthdays and travel, and over 40 searchable cinematic moods.',
-          '**Live mode.** A continuous instrumental set composed second by second, which you steer by fading layers such as beat, bass, keys and strings in and out. Free users get three 90-second sessions; with Pro a session usually runs a few minutes before the phone gets too warm.',
+          '**Live mode.** A continuous instrumental set composed second by second, which you steer by fading layers such as beat, bass, keys and strings in and out. Free users get three 90-second sessions to try; with Pro a session usually runs a few minutes before the phone gets too warm.',
           '**Prompts and languages.** Custom scene prompts in the app\'s 11 interface languages, translated on the device before the music is made.',
           '**Library and export.** Saved tracks can be edited and exported as WAV files, and finished videos can be saved, shared or posted to Instagram in 9:16 or 1:1.',
         ],
-        note: 'The Pro unlock lifts the free-tier limits: tracks up to 6 minutes, all presets, custom prompts, Live mode without the session cap, WAV export and scoring full-length videos without a watermark. The maker\'s release notes also say Pro buyers get its separate song app Lala free (iPhone 15 Pro or newer).',
+        note: 'The Pro unlock lifts the free-tier limits: tracks up to 6 minutes, all presets, custom prompts, Live mode without the session cap, WAV export and scoring full-length videos without a watermark. The maker\'s release notes also say Pro buyers get its separate song app Lala free at the time of checking (iPhone 15 Pro or newer).',
       },
       privacy: {
         id: 'privacy',
@@ -213,7 +213,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Sound quality.** PromptQuorum did not listen to full tracks, so musical quality, variety and loop behaviour are not assessed; the examples on the site are the maker\'s own.',
           '**Licensing and rights.** The maker states that all tracks are royalty-free for commercial use and that the Orpheus model was trained on licensed and Creative Commons audio; PromptQuorum has not checked the engine licences, and this is not legal advice.',
-          '**Free-tier limits.** The maker\'s site lists three tracks a day of up to 30 seconds, one longer trial track, one photo and one video score a day with a small Murmur mark, and three 90-second Live sessions; PromptQuorum has not checked these limits in the app.',
+          '**Free-tier limits.** The maker\'s site lists three tracks a day of up to 30 seconds, one longer trial track, one photo and one video score a day with a small Murmur mark, and three 90-second Live sessions to try (not per day); PromptQuorum has not checked these limits in the app.',
           '**Heat and battery.** The maker says Live sessions are limited by thermals; run time, battery drain and performance on older phones are untested.',
           '**Other devices.** The App Store listing shows iPad, Mac and Vision compatibility that the maker\'s site does not mention.',
         ],
@@ -229,7 +229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Platforms': 'iPhone, iPad', 'Price / license': 'Free + in-app purchase / closed', 'Key difference': 'Text-to-music with MusicGen on the device, instrumental, clips up to 30 seconds; runs on iOS 15 and later' },
           { 'App': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Platforms': 'iPhone, iPad', 'Price / license': 'Free + in-app purchase / closed', 'Key difference': 'Prompt-to-audio on the device, including sound effects, with WAV export; needs iOS 18 or later' },
         ],
-        note: 'Music Kitchen and Folie AI Audio are described from their App Store listings (checked 19 December 2026) and were not tested; Music Kitchen\'s free version shows ads. PromptQuorum has no review of either yet; confirm current price, license and platforms on each listing.',
+        note: 'Music Kitchen and Folie AI Audio are described from their App Store listings (checked 19 December 2026) and were not tested; Music Kitchen\'s free version shows ads. PromptQuorum has no review of either yet; confirm current price, license and platforms on each listing. Both were last updated in March 2026 (Music Kitchen 28 March, Folie AI Audio 27 March), more than three months ago, so check that they are still maintained. Folie\'s WAV export requires an in-app purchase.',
       },
       faq: {
         id: 'faq',
@@ -237,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Can I use the music on YouTube or in a commercial game?',
-            a: 'The maker says every track, free or Pro, is royalty-free and can be used commercially, and that neither Murmur nor its model providers claim rights to your output. It also warns that automated systems such as Content ID can rarely flag a false match, which can be disputed.',
+            a: 'The maker says every track, free or Pro, is royalty-free and can be used commercially, and that neither Murmur nor its model providers claim rights to your output. It also warns that automated systems such as Content ID can rarely flag a false match, which can be disputed. Its terms also give no warranty that output is free of third-party rights and say a track can resemble existing music.',
           },
           {
             q: 'Does Murmur write vocals or lyrics?',
@@ -245,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What do I get without paying?',
-            a: 'Per the maker\'s site: three tracks a day of up to 30 seconds, one longer track to try, one photo and one video score a day of up to 30 seconds with a small "Made with Murmur" mark, and three 90-second Live sessions.',
+            a: 'Per the maker\'s site: three tracks a day of up to 30 seconds, one longer track to try, one photo and one video score a day of up to 30 seconds with a small "Made with Murmur" mark, and three 90-second Live sessions to try (not per day).',
           },
           {
             q: 'What does Pro cost outside the United States?',
@@ -253,11 +253,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Do I own the copyright to a Murmur track?',
-            a: 'Not automatically. The maker\'s terms say neither Murmur nor the model providers claim ownership and no licence fee is owed, but royalty-free does not mean exclusive copyright: music generated mainly from a prompt or preset generally is not protected on its own. The terms also forbid using the tracks to train AI models.',
+            a: 'Not automatically. The maker\'s terms say neither Murmur nor the model providers claim ownership and no licence fee is owed, but royalty-free does not mean exclusive copyright. They also say music generated mainly from a prompt or preset generally is not protected on its own. The terms also forbid using the tracks to train AI models.',
           },
           {
             q: 'Which iPhones does Murmur run on?',
-            a: 'Any iPhone with iOS 26 or later, per the maker. iPhone 15 Pro and newer get the full Orpheus engine, older iPhones get Orpheus Small with tracks up to 2 minutes, and iPhones with 4 GB of memory use the Classic engine.',
+            a: 'Any iPhone with iOS 26 or later, per the maker. iPhone 15 Pro and newer get the full Orpheus engine, older iPhones get Orpheus Small with tracks up to 2 minutes, and iPhones with 4 GB of memory use the Classic engine. Turning photos and videos into music needs an iPhone 12 Pro, 13 Pro, 14 or newer, per the maker\'s release notes for version 2.2.4.',
           },
         ],
       },
@@ -452,11 +452,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Punkt': 'Betriebssystem', 'Angaben der Quellen': 'iOS oder iPadOS 26.0 oder neuer laut App Store und Website des Herstellers' },
           { 'Punkt': 'Modell-Download', 'Angaben der Quellen': 'Etwa 2,1 GB ab iPhone 15 Pro; etwa 1,2 GB (Orpheus Small, Tracks bis 2 Minuten) auf älteren iPhones' },
-          { 'Punkt': 'Szenenvorschläge', 'Angaben der Quellen': 'Benötigen Apple Intelligence auf iPhone 15 Pro oder neuer mit iOS 27; Score funktioniert sonst weiter mit Presets und Prompts' },
+          { 'Punkt': 'Szenenvorschläge', 'Angaben der Quellen': 'Benötigen Apple Intelligence auf iPhone 15 Pro oder neuer mit iOS 27; auf anderen iPhones arbeitet Score mit Presets und Prompts, ab iPhone 12 Pro, 13 Pro, 14 oder neuer' },
           { 'Punkt': 'Internet', 'Angaben der Quellen': 'Einmal nötig für den Modell-Download, danach nicht zum Erzeugen von Tracks' },
           { 'Punkt': 'Live-Sitzungen', 'Angaben der Quellen': 'Wegen der Wärmeentwicklung am Telefon auf wenige Minuten begrenzt' },
         ],
-        note: 'Laut Hersteller nutzen iPhones mit 4 GB Arbeitsspeicher die ältere Classic-Engine. Für den ersten Download wird WLAN empfohlen.',
+        note: 'Laut Hersteller nutzen iPhones mit 4 GB Arbeitsspeicher die ältere Classic-Engine. Für den ersten Download wird WLAN empfohlen. Um Fotos und Videos zu vertonen, braucht es laut den Versionshinweisen zu 2.2.4 ein iPhone 12 Pro, 13 Pro, 14 oder neuer.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -492,11 +492,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Score (Vertonung, neu in 2.2).** Sie wählen ein Foto oder Video, legen eine Stimmung wie episch oder entspannt fest und erhalten einen Soundtrack in der Länge des Clips; den Originalton können Sie behalten oder ersetzen und neue Versuche starten, ohne einen Take zu verlieren.',
           '**Presets, Moments und Story Worlds.** Mehr als 200 Presets mit Stilen aus über 30 Ländern, 31 fertige Moments wie Geburtstage und Reisen sowie über 40 durchsuchbare cineastische Stimmungen.',
-          '**Live-Modus.** Ein durchgehendes Instrumental-Set, Sekunde für Sekunde komponiert, das Sie steuern, indem Sie Ebenen wie Beat, Bass, Keys und Streicher ein- und ausblenden. Kostenlos gibt es drei Sitzungen zu je 90 Sekunden; mit Pro läuft eine Sitzung meist einige Minuten, bis das Telefon zu warm wird.',
+          '**Live-Modus.** Ein durchgehendes Instrumental-Set, Sekunde für Sekunde komponiert, das Sie steuern, indem Sie Ebenen wie Beat, Bass, Keys und Streicher ein- und ausblenden. Kostenlos gibt es drei Sitzungen zu je 90 Sekunden zum Ausprobieren; mit Pro läuft eine Sitzung meist einige Minuten, bis das Telefon zu warm wird.',
           '**Prompts und Sprachen.** Eigene Szenen-Prompts in den 11 Oberflächensprachen der App, die vor dem Komponieren auf dem Gerät übersetzt werden.',
           '**Bibliothek und Export.** Gespeicherte Tracks lassen sich bearbeiten und als WAV-Dateien exportieren, fertige Videos können gespeichert, geteilt oder im Format 9:16 oder 1:1 auf Instagram gepostet werden.',
         ],
-        note: 'Die Pro-Freischaltung hebt die Grenzen der kostenlosen Stufe auf: Tracks bis 6 Minuten, alle Presets, eigene Prompts, Live-Modus ohne Sitzungslimit, WAV-Export und die Vertonung ganzer Videos ohne Wasserzeichen. Laut den Versionshinweisen erhalten Pro-Käufer außerdem die separate Song-App Lala des Herstellers kostenlos (ab iPhone 15 Pro).',
+        note: 'Die Pro-Freischaltung hebt die Grenzen der kostenlosen Stufe auf: Tracks bis 6 Minuten, alle Presets, eigene Prompts, Live-Modus ohne Sitzungslimit, WAV-Export und die Vertonung ganzer Videos ohne Wasserzeichen. Laut den Versionshinweisen erhalten Pro-Käufer außerdem die separate Song-App Lala des Herstellers kostenlos (Stand der Prüfung; ab iPhone 15 Pro).',
       },
       privacy: {
         id: 'privacy',
@@ -527,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Klangqualität.** PromptQuorum hat keine vollständigen Tracks angehört; musikalische Qualität, Abwechslung und Loop-Verhalten werden daher nicht bewertet. Die Beispiele auf der Website stammen vom Hersteller selbst.',
           '**Lizenzen und Rechte.** Der Hersteller gibt an, dass alle Tracks lizenzfrei kommerziell nutzbar sind und das Orpheus-Modell mit lizenziertem und Creative-Commons-Audio trainiert wurde; PromptQuorum hat die Lizenzen der Engines nicht geprüft, und dies ist keine Rechtsberatung.',
-          '**Grenzen der kostenlosen Stufe.** Die Website nennt drei Tracks pro Tag mit bis zu 30 Sekunden, einen längeren Probetrack, je eine Foto- und eine Videovertonung pro Tag mit kleinem Murmur-Hinweis und drei Live-Sitzungen zu 90 Sekunden; PromptQuorum hat diese Grenzen nicht in der App geprüft.',
+          '**Grenzen der kostenlosen Stufe.** Die Website nennt drei Tracks pro Tag mit bis zu 30 Sekunden, einen längeren Probetrack, je eine Foto- und eine Videovertonung pro Tag mit kleinem Murmur-Hinweis und drei Live-Sitzungen zu 90 Sekunden zum Ausprobieren (nicht pro Tag); PromptQuorum hat diese Grenzen nicht in der App geprüft.',
           '**Wärme und Akku.** Laut Hersteller sind Live-Sitzungen durch die Temperatur begrenzt; Laufzeit, Akkuverbrauch und Leistung auf älteren Telefonen sind ungetestet.',
           '**Andere Geräte.** Der App-Store-Eintrag nennt Kompatibilität mit iPad, Mac und Vision, die auf der Website des Herstellers nicht erwähnt wird.',
         ],
@@ -543,7 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Plattformen': 'iPhone, iPad', 'Preis / Lizenz': 'Gratis + In-App-Kauf / proprietär', 'Wichtigster Unterschied': 'Text-zu-Musik mit MusicGen auf dem Gerät, instrumental, Clips bis 30 Sekunden; läuft ab iOS 15' },
           { 'App': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Plattformen': 'iPhone, iPad', 'Preis / Lizenz': 'Gratis + In-App-Kauf / proprietär', 'Wichtigster Unterschied': 'Prompt-zu-Audio auf dem Gerät, auch Soundeffekte, mit WAV-Export; ab iOS 18' },
         ],
-        note: 'Music Kitchen und Folie AI Audio sind nach ihren App-Store-Einträgen beschrieben (geprüft am 19. Dezember 2026) und wurden nicht getestet; die Gratisversion von Music Kitchen zeigt Werbung. Zu beiden gibt es noch keine PromptQuorum-Rezension; prüfen Sie Preis, Lizenz und Plattformen im jeweiligen Eintrag.',
+        note: 'Music Kitchen und Folie AI Audio sind nach ihren App-Store-Einträgen beschrieben (geprüft am 19. Dezember 2026) und wurden nicht getestet; die Gratisversion von Music Kitchen zeigt Werbung. Zu beiden gibt es noch keine PromptQuorum-Rezension; prüfen Sie Preis, Lizenz und Plattformen im jeweiligen Eintrag. Beide wurden zuletzt im März 2026 aktualisiert (Music Kitchen am 28. März, Folie AI Audio am 27. März), also vor mehr als drei Monaten; prüfen Sie daher, ob sie noch gepflegt werden. Der WAV-Export von Folie erfordert einen In-App-Kauf.',
       },
       faq: {
         id: 'faq',
@@ -551,7 +551,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Darf ich die Musik auf YouTube oder in einem kommerziellen Spiel verwenden?',
-            a: 'Laut Hersteller ist jeder Track, ob kostenlos oder Pro, lizenzfrei und kommerziell nutzbar, und weder Murmur noch seine Modellanbieter beanspruchen Rechte an Ihren Ergebnissen. Er weist auch darauf hin, dass automatische Systeme wie Content ID in seltenen Fällen eine falsche Übereinstimmung melden können, gegen die man Einspruch einlegen kann.',
+            a: 'Laut Hersteller ist jeder Track, ob kostenlos oder Pro, lizenzfrei und kommerziell nutzbar, und weder Murmur noch seine Modellanbieter beanspruchen Rechte an Ihren Ergebnissen. Er weist auch darauf hin, dass automatische Systeme wie Content ID in seltenen Fällen eine falsche Übereinstimmung melden können, gegen die man Einspruch einlegen kann. Laut Nutzungsbedingungen gibt es keine Gewähr, dass die Ergebnisse frei von Rechten Dritter sind, und ein Track kann bestehender Musik ähneln.',
           },
           {
             q: 'Erzeugt Murmur Gesang oder Liedtexte?',
@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was bekomme ich, ohne zu bezahlen?',
-            a: 'Laut Website des Herstellers: drei Tracks pro Tag mit bis zu 30 Sekunden, einen längeren Probetrack, je eine Foto- und eine Videovertonung pro Tag bis 30 Sekunden mit kleinem Hinweis „Made with Murmur“ und drei Live-Sitzungen zu 90 Sekunden.',
+            a: 'Laut Website des Herstellers: drei Tracks pro Tag mit bis zu 30 Sekunden, einen längeren Probetrack, je eine Foto- und eine Videovertonung pro Tag bis 30 Sekunden mit kleinem Hinweis „Made with Murmur“ und drei Live-Sitzungen zu 90 Sekunden zum Ausprobieren (nicht pro Tag).',
           },
           {
             q: 'Was kostet Pro außerhalb der USA?',
@@ -567,11 +567,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Gehört mir das Urheberrecht an einem Murmur-Track?',
-            a: 'Nicht automatisch. Laut Nutzungsbedingungen beanspruchen weder Murmur noch die Modellanbieter die Tracks, und es fällt keine Lizenzgebühr an. Lizenzfrei heißt aber nicht exklusives Urheberrecht: Musik, die vorwiegend aus einem Prompt oder Preset entsteht, ist für sich in der Regel nicht geschützt. Die GEMA erwähnen die Bedingungen nicht. Das Training von KI-Modellen mit den Tracks ist untersagt.',
+            a: 'Nicht automatisch. Laut Nutzungsbedingungen beanspruchen weder Murmur noch die Modellanbieter die Tracks, und es fällt keine Lizenzgebühr an. Lizenzfrei heißt aber nicht exklusives Urheberrecht. Die Bedingungen sagen außerdem: Musik, die vorwiegend aus einem Prompt oder Preset entsteht, ist für sich in der Regel nicht geschützt. Zur GEMA sagen die Bedingungen nichts. Das Training von KI-Modellen mit den Tracks ist untersagt.',
           },
           {
             q: 'Auf welchen iPhones läuft Murmur?',
-            a: 'Laut Hersteller auf jedem iPhone ab iOS 26. Ab iPhone 15 Pro gibt es die volle Orpheus-Engine, ältere iPhones nutzen Orpheus Small mit Tracks bis 2 Minuten, und iPhones mit 4 GB Arbeitsspeicher die Classic-Engine.',
+            a: 'Laut Hersteller auf jedem iPhone ab iOS 26. Ab iPhone 15 Pro gibt es die volle Orpheus-Engine, ältere iPhones nutzen Orpheus Small mit Tracks bis 2 Minuten, und iPhones mit 4 GB Arbeitsspeicher die Classic-Engine. Um Fotos und Videos zu vertonen, braucht es laut den Versionshinweisen zu 2.2.4 ein iPhone 12 Pro, 13 Pro, 14 oder neuer.',
           },
         ],
       },
@@ -579,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Murmur ist ein fokussierter, aktiv gepflegter Weg, auf dem iPhone instrumentale Musik für Clips zu erhalten, mit einer kostenlosen Stufe zum Ausprobieren und einem einmaligen Pro-Preis statt eines Abos. Dem stehen gegenüber: Die App ist quellgeschlossen, stammt von einem einzelnen unabhängigen Entwickler, braucht ein aktuelles iOS und einen großen Modell-Download, und keine ihrer Aussagen zum Klang ließ sich hier überprüfen. Sie passt zu Kreativen, die schnelle Hintergrund-Tracks, die laut Hersteller auf dem Telefon entstehen möchten und zuerst die kostenlose Stufe testen können; wer für die erzeugte Musik eine dokumentierte Lizenz braucht, sollte die Bedingungen der Engines und die Erklärung des Herstellers sorgfältig lesen, bevor er Tracks kommerziell nutzt.',
+          'Murmur ist ein fokussierter, aktiv gepflegter Weg, auf dem iPhone instrumentale Musik für Clips zu erhalten, mit einer kostenlosen Stufe zum Ausprobieren und einem einmaligen Pro-Preis statt eines Abos. Dem stehen gegenüber: Die App ist quellgeschlossen, stammt von einem einzelnen unabhängigen Entwickler, braucht ein aktuelles iOS und einen großen Modell-Download, und keine ihrer Aussagen zum Klang ließ sich hier überprüfen. Sie passt zu Kreativen, die schnelle, laut Hersteller auf dem Telefon erzeugte Hintergrund-Tracks möchten und zuerst die kostenlose Stufe testen können; wer für die erzeugte Musik eine dokumentierte Lizenz braucht, sollte die Bedingungen der Engines und die Erklärung des Herstellers sorgfältig lesen, bevor er Tracks kommerziell nutzt.',
       },
       sources: {
         id: 'sources',
@@ -734,11 +734,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'iOS o iPadOS 26.0 o posterior según la App Store y el sitio del creador' },
           { 'Elemento': 'Descarga del modelo', 'Qué dicen las fuentes': 'Unos 2.1 GB en iPhone 15 Pro y posteriores; unos 1.2 GB (Orpheus Small, pistas de hasta 2 minutos) en iPhone más antiguos' },
-          { 'Elemento': 'Sugerencias de escena', 'Qué dicen las fuentes': 'Requieren Apple Intelligence en un iPhone 15 Pro o posterior con iOS 27; en los demás, Score sigue funcionando con presets y prompts' },
+          { 'Elemento': 'Sugerencias de escena', 'Qué dicen las fuentes': 'Requieren Apple Intelligence en un iPhone 15 Pro o posterior con iOS 27; en los demás, Score usa presets y prompts, a partir de iPhone 12 Pro, 13 Pro, 14 o posterior' },
           { 'Elemento': 'Internet', 'Qué dicen las fuentes': 'Necesario una vez para descargar los modelos, no para generar pistas después' },
           { 'Elemento': 'Sesiones Live', 'Qué dicen las fuentes': 'Limitadas a unos pocos minutos por el calor del teléfono' },
         ],
-        note: 'Según el creador, los iPhone con 4 GB de memoria usan el motor Classic, más antiguo. Se recomienda wifi para la primera descarga.',
+        note: 'Según el creador, los iPhone con 4 GB de memoria usan el motor Classic, más antiguo. Se recomienda wifi para la primera descarga. Según las notas de la versión 2.2.4, convertir fotos y vídeos en música requiere un iPhone 12 Pro, 13 Pro, 14 o posterior.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -774,11 +774,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Score (banda sonora, nuevo en la 2.2).** Elige una foto o un vídeo, define un sentimiento como épico o relajado y obtén una banda sonora ajustada a la duración del clip; puedes conservar o sustituir el sonido original y reintentar sin perder ninguna toma.',
           '**Presets, Moments y Story Worlds.** Más de 200 presets con estilos de más de 30 países, 31 Moments listos para usar, como cumpleaños y viajes, y más de 40 ambientes cinematográficos que se pueden buscar.',
-          '**Modo Live.** Un set instrumental continuo compuesto segundo a segundo, que diriges subiendo y bajando capas como ritmo, bajo, teclados y cuerdas. Gratis hay tres sesiones de 90 segundos; con Pro una sesión suele durar unos minutos hasta que el teléfono se calienta demasiado.',
+          '**Modo Live.** Un set instrumental continuo compuesto segundo a segundo, que diriges subiendo y bajando capas como ritmo, bajo, teclados y cuerdas. Gratis hay tres sesiones de prueba de 90 segundos; con Pro una sesión suele durar unos minutos hasta que el teléfono se calienta demasiado.',
           '**Prompts e idiomas.** Prompts de escena personalizados en los 11 idiomas de la interfaz, traducidos en el dispositivo antes de componer.',
           '**Biblioteca y exportación.** Las pistas guardadas se pueden editar y exportar como archivos WAV, y los vídeos terminados se pueden guardar, compartir o publicar en Instagram en 9:16 o 1:1.',
         ],
-        note: 'El desbloqueo Pro elimina los límites del nivel gratuito: pistas de hasta 6 minutos, todos los presets, prompts personalizados, modo Live sin tope de sesión, exportación WAV y bandas sonoras para vídeos completos sin marca de agua. Las notas de versión dicen además que quien compra Pro recibe gratis Lala, la app de canciones del mismo creador (iPhone 15 Pro o posterior).',
+        note: 'El desbloqueo Pro elimina los límites del nivel gratuito: pistas de hasta 6 minutos, todos los presets, prompts personalizados, modo Live sin tope de sesión, exportación WAV y bandas sonoras para vídeos completos sin marca de agua. Las notas de versión dicen además que quien compra Pro recibe gratis Lala, la app de canciones del mismo creador (en el momento de la consulta; iPhone 15 Pro o posterior).',
       },
       privacy: {
         id: 'privacy',
@@ -809,7 +809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Calidad del sonido.** PromptQuorum no escuchó pistas completas, así que no se evalúan la calidad musical, la variedad ni el comportamiento de los loops; los ejemplos del sitio son del propio creador.',
           '**Licencias y derechos.** El creador afirma que todas las pistas son libres de derechos para uso comercial y que el modelo Orpheus se entrenó con audio con licencia y Creative Commons; PromptQuorum no ha revisado las licencias de los motores, y esto no es asesoramiento jurídico.',
-          '**Límites del nivel gratuito.** El sitio del creador indica tres pistas al día de hasta 30 segundos, una pista larga de prueba, una banda sonora para una foto y otra para un vídeo al día con una pequeña marca de Murmur, y tres sesiones Live de 90 segundos; PromptQuorum no ha comprobado estos límites en la app.',
+          '**Límites del nivel gratuito.** El sitio del creador indica tres pistas al día de hasta 30 segundos, una pista larga de prueba, una banda sonora para una foto y otra para un vídeo al día con una pequeña marca de Murmur, y tres sesiones Live de prueba de 90 segundos (no diarias); PromptQuorum no ha comprobado estos límites en la app.',
           '**Calor y batería.** El creador dice que las sesiones Live están limitadas por la temperatura; la duración, el consumo de batería y el rendimiento en teléfonos más antiguos no se han probado.',
           '**Otros dispositivos.** La ficha de la App Store muestra compatibilidad con iPad, Mac y Vision que el sitio del creador no menciona.',
         ],
@@ -825,7 +825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Plataformas': 'iPhone, iPad', 'Precio / licencia': 'Gratis + compra en la app / cerrado', 'Diferencia clave': 'Texto a música con MusicGen en el dispositivo, instrumental, clips de hasta 30 segundos; funciona desde iOS 15' },
           { 'App': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Plataformas': 'iPhone, iPad', 'Precio / licencia': 'Gratis + compra en la app / cerrado', 'Diferencia clave': 'De prompt a audio en el dispositivo, también efectos de sonido, con exportación WAV; requiere iOS 18' },
         ],
-        note: 'Music Kitchen y Folie AI Audio se describen según sus fichas de la App Store (consultadas el 19 de diciembre de 2026) y no se han probado; la versión gratuita de Music Kitchen muestra anuncios. PromptQuorum aún no tiene reseña de ninguna; confirma precio, licencia y plataformas en cada ficha.',
+        note: 'Music Kitchen y Folie AI Audio se describen según sus fichas de la App Store (consultadas el 19 de diciembre de 2026) y no se han probado; la versión gratuita de Music Kitchen muestra anuncios. PromptQuorum aún no tiene reseña de ninguna; confirma precio, licencia y plataformas en cada ficha. Ambas se actualizaron por última vez en marzo de 2026 (Music Kitchen el 28 de marzo, Folie AI Audio el 27), hace más de tres meses, así que comprueba si siguen manteniéndose. La exportación WAV de Folie requiere una compra en la app.',
       },
       faq: {
         id: 'faq',
@@ -833,7 +833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Puedo usar la música en YouTube o en un juego comercial?',
-            a: 'El creador dice que todas las pistas, gratuitas o Pro, son libres de derechos y se pueden usar comercialmente, y que ni Murmur ni sus proveedores de modelos reclaman derechos sobre lo que generas. También advierte de que sistemas automáticos como Content ID pueden, en raras ocasiones, señalar una coincidencia falsa, que se puede impugnar.',
+            a: 'El creador dice que todas las pistas, gratuitas o Pro, son libres de derechos y se pueden usar comercialmente, y que ni Murmur ni sus proveedores de modelos reclaman derechos sobre lo que generas. También advierte de que sistemas automáticos como Content ID pueden, en raras ocasiones, señalar una coincidencia falsa, que se puede impugnar. Sus términos tampoco garantizan que lo generado esté libre de derechos de terceros y señalan que una pista puede parecerse a música existente.',
           },
           {
             q: '¿Murmur genera voces o letras?',
@@ -841,7 +841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué obtengo sin pagar?',
-            a: 'Según el sitio del creador: tres pistas al día de hasta 30 segundos, una pista larga de prueba, una banda sonora para una foto y otra para un vídeo al día de hasta 30 segundos con la marca «Made with Murmur», y tres sesiones Live de 90 segundos.',
+            a: 'Según el sitio del creador: tres pistas al día de hasta 30 segundos, una pista larga de prueba, una banda sonora para una foto y otra para un vídeo al día de hasta 30 segundos con la marca «Made with Murmur», y tres sesiones Live de prueba de 90 segundos (no diarias).',
           },
           {
             q: '¿Cuánto cuesta Pro fuera de Estados Unidos?',
@@ -849,11 +849,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Los derechos de autor de una pista de Murmur son míos?',
-            a: 'No automáticamente. Según los términos del creador, ni Murmur ni los proveedores de modelos reclaman la propiedad y no se debe ninguna tasa de licencia, pero libre de regalías no significa derechos exclusivos: la música generada principalmente a partir de un prompt o preset no suele estar protegida por sí sola. Los términos prohíben además usar las pistas para entrenar modelos de IA.',
+            a: 'No automáticamente. Según los términos del creador, ni Murmur ni los proveedores de modelos reclaman la propiedad y no se debe ninguna tasa de licencia, pero libre de regalías no significa derechos exclusivos. También indican que la música generada principalmente a partir de un prompt o preset no suele estar protegida por sí sola. Los términos prohíben además usar las pistas para entrenar modelos de IA.',
           },
           {
             q: '¿En qué iPhone funciona Murmur?',
-            a: 'Según el creador, en cualquier iPhone con iOS 26 o posterior. El iPhone 15 Pro y posteriores usan el motor Orpheus completo, los más antiguos Orpheus Small con pistas de hasta 2 minutos y los de 4 GB de memoria el motor Classic.',
+            a: 'Según el creador, en cualquier iPhone con iOS 26 o posterior. El iPhone 15 Pro y posteriores usan el motor Orpheus completo, los más antiguos Orpheus Small con pistas de hasta 2 minutos y los de 4 GB de memoria el motor Classic. Según las notas de la versión 2.2.4, convertir fotos y vídeos en música requiere un iPhone 12 Pro, 13 Pro, 14 o posterior.',
           },
         ],
       },
@@ -1016,11 +1016,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Élément': 'Système', 'Ce que disent les sources': 'iOS ou iPadOS 26.0 ou ultérieur selon l’App Store et le site du développeur' },
           { 'Élément': 'Modèles', 'Ce que disent les sources': 'Environ 2.1 GB sur iPhone 15 Pro et plus récents ; environ 1.2 GB (Orpheus Small, morceaux jusqu’à 2 minutes) sur les iPhone plus anciens' },
-          { 'Élément': 'Suggestions de scène', 'Ce que disent les sources': 'Requièrent Apple Intelligence sur iPhone 15 Pro ou plus récent avec iOS 27 ; ailleurs, Score fonctionne avec presets et prompts' },
+          { 'Élément': 'Suggestions de scène', 'Ce que disent les sources': 'Requièrent Apple Intelligence sur iPhone 15 Pro ou plus récent avec iOS 27 ; ailleurs, Score fonctionne avec presets et prompts, à partir de l’iPhone 12 Pro, 13 Pro, 14 ou plus récent' },
           { 'Élément': 'Internet', 'Ce que disent les sources': 'Nécessaire une fois pour télécharger les modèles, pas pour générer ensuite' },
           { 'Élément': 'Sessions Live', 'Ce que disent les sources': 'Limitées à quelques minutes à cause de l’échauffement du téléphone' },
         ],
-        note: 'Selon le développeur, les iPhone dotés de 4 GB de mémoire utilisent l’ancien moteur Classic. Le Wi-Fi est conseillé pour le premier téléchargement.',
+        note: 'Selon le développeur, les iPhone dotés de 4 GB de mémoire utilisent l’ancien moteur Classic. Le Wi-Fi est conseillé pour le premier téléchargement. Selon les notes de la version 2.2.4, mettre des photos et des vidéos en musique exige un iPhone 12 Pro, 13 Pro, 14 ou plus récent.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1056,11 +1056,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Score (nouveau en 2.2).** Choisissez une photo ou une vidéo, fixez une ambiance (épique, détendue…) et obtenez une bande-son de la durée du clip ; vous pouvez garder ou remplacer le son d’origine et relancer sans perdre une prise.',
           '**Presets, Moments et Story Worlds.** Plus de 200 presets avec des styles de plus de 30 pays, 31 Moments prêts à l’emploi comme les anniversaires ou les voyages, et plus de 40 ambiances cinématographiques consultables par recherche.',
-          '**Mode Live.** Un set instrumental continu composé seconde par seconde, que vous pilotez en faisant entrer ou sortir des couches comme le rythme, la basse, les claviers et les cordes. La version gratuite offre trois sessions de 90 secondes ; avec Pro, une session dure généralement quelques minutes avant que le téléphone ne chauffe trop.',
+          '**Mode Live.** Un set instrumental continu composé seconde par seconde, que vous pilotez en faisant entrer ou sortir des couches comme le rythme, la basse, les claviers et les cordes. La version gratuite offre trois sessions d’essai de 90 secondes ; avec Pro, une session dure généralement quelques minutes avant que le téléphone ne chauffe trop.',
           '**Prompts et langues.** Prompts de scène personnalisés dans les 11 langues de l’interface, traduits sur l’appareil avant la composition.',
           '**Bibliothèque et export.** Les morceaux enregistrés peuvent être modifiés et exportés en WAV, et les vidéos finies enregistrées, partagées ou publiées sur Instagram en 9:16 ou 1:1.',
         ],
-        note: 'Le déblocage Pro lève les limites de la version gratuite : morceaux jusqu’à 6 minutes, tous les presets, prompts personnalisés, mode Live sans plafond de session, export WAV et mise en musique de vidéos entières sans filigrane. Les notes de version indiquent aussi que les acheteurs de Pro reçoivent gratuitement Lala, l’application de chansons du même développeur (iPhone 15 Pro ou plus récent).',
+        note: 'Le déblocage Pro lève les limites de la version gratuite : morceaux jusqu’à 6 minutes, tous les presets, prompts personnalisés, mode Live sans plafond de session, export WAV et mise en musique de vidéos entières sans filigrane. Les notes de version indiquent aussi que les acheteurs de Pro reçoivent gratuitement Lala, l’application de chansons du même développeur (au moment de la vérification ; iPhone 15 Pro ou plus récent).',
       },
       privacy: {
         id: 'privacy',
@@ -1091,7 +1091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualité sonore.** PromptQuorum n’a pas écouté de morceaux complets : qualité musicale, variété et comportement des boucles ne sont pas évalués ; les exemples du site proviennent du développeur.',
           '**Licences et droits.** Le développeur affirme que tous les morceaux sont libres de droits pour un usage commercial et que le modèle Orpheus a été entraîné sur de l’audio sous licence et sous Creative Commons ; PromptQuorum n’a pas vérifié les licences des moteurs, et ceci ne constitue pas un conseil juridique.',
-          '**Limites de la version gratuite.** Le site du développeur annonce trois morceaux par jour de 30 secondes maximum, un morceau long à l’essai, une mise en musique de photo et une de vidéo par jour avec une petite mention Murmur, et trois sessions Live de 90 secondes ; PromptQuorum n’a pas vérifié ces limites dans l’application.',
+          '**Limites de la version gratuite.** Le site du développeur annonce trois morceaux par jour de 30 secondes maximum, un morceau long à l’essai, une mise en musique de photo et une de vidéo par jour avec une petite mention Murmur, et trois sessions Live d’essai de 90 secondes (pas par jour) ; PromptQuorum n’a pas vérifié ces limites dans l’application.',
           '**Chauffe et batterie.** Le développeur indique que les sessions Live sont limitées par la température ; autonomie, consommation et performances sur les anciens téléphones ne sont pas testées.',
           '**Autres appareils.** La fiche App Store indique une compatibilité iPad, Mac et Vision que le site du développeur ne mentionne pas.',
         ],
@@ -1107,7 +1107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Application': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Plateformes': 'iPhone, iPad', 'Prix / licence': 'Gratuit + achat intégré / fermé', 'Différence clé': 'Texte vers musique avec MusicGen sur l’appareil, instrumental, extraits jusqu’à 30 secondes ; dès iOS 15' },
           { 'Application': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Plateformes': 'iPhone, iPad', 'Prix / licence': 'Gratuit + achat intégré / fermé', 'Différence clé': 'Du prompt à l’audio sur l’appareil, effets sonores compris, avec export WAV ; iOS 18 requis' },
         ],
-        note: 'Music Kitchen et Folie AI Audio sont décrites d’après leurs fiches App Store (consultées le 19 décembre 2026) et n’ont pas été testées ; la version gratuite de Music Kitchen affiche de la publicité. PromptQuorum n’a encore publié de test pour aucune des deux ; vérifiez prix, licence et plateformes sur chaque fiche.',
+        note: 'Music Kitchen et Folie AI Audio sont décrites d’après leurs fiches App Store (consultées le 19 décembre 2026) et n’ont pas été testées ; la version gratuite de Music Kitchen affiche de la publicité. PromptQuorum n’a encore publié de test pour aucune des deux ; vérifiez prix, licence et plateformes sur chaque fiche. Les deux ont été mises à jour pour la dernière fois en mars 2026 (Music Kitchen le 28 mars, Folie AI Audio le 27 mars), il y a plus de trois mois ; vérifiez qu’elles sont toujours maintenues. L’export WAV de Folie nécessite un achat intégré.',
       },
       faq: {
         id: 'faq',
@@ -1115,7 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Puis-je utiliser la musique sur YouTube ou dans un jeu commercial ?',
-            a: 'Selon le développeur, chaque morceau, gratuit ou Pro, est libre de droits et utilisable commercialement, et ni Murmur ni ses fournisseurs de modèles ne revendiquent de droits sur vos créations. Il prévient aussi que des systèmes automatisés comme Content ID peuvent, rarement, signaler une fausse correspondance, que vous pouvez contester.',
+            a: 'Selon le développeur, chaque morceau, gratuit ou Pro, est libre de droits et utilisable commercialement, et ni Murmur ni ses fournisseurs de modèles ne revendiquent de droits sur vos créations. Il prévient aussi que des systèmes automatisés comme Content ID peuvent, rarement, signaler une fausse correspondance, que vous pouvez contester. Ses conditions ne garantissent pas non plus que les créations soient libres de droits de tiers et précisent qu’un morceau peut ressembler à une musique existante.',
           },
           {
             q: 'Murmur produit-il des voix ou des paroles ?',
@@ -1123,7 +1123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qu’obtient-on sans payer ?',
-            a: 'Selon le site du développeur : trois morceaux par jour de 30 secondes maximum, un morceau long à l’essai, une mise en musique de photo et une de vidéo par jour (30 secondes maximum) avec la mention « Made with Murmur », et trois sessions Live de 90 secondes.',
+            a: 'Selon le site du développeur : trois morceaux par jour de 30 secondes maximum, un morceau long à l’essai, une mise en musique de photo et une de vidéo par jour (30 secondes maximum) avec la mention « Made with Murmur », et trois sessions Live d’essai de 90 secondes (pas par jour).',
           },
           {
             q: 'Combien coûte Pro en dehors des États-Unis ?',
@@ -1131,11 +1131,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Suis-je titulaire des droits d’auteur d’un morceau Murmur ?',
-            a: 'Pas automatiquement. Selon les conditions du développeur, ni Murmur ni les fournisseurs de modèles ne revendiquent la propriété et aucune redevance n’est due, mais libre de droits ne veut pas dire droit d’auteur exclusif : une musique générée surtout à partir d’un prompt ou d’un preset n’est généralement pas protégée en elle-même. Les conditions interdisent aussi d’entraîner des modèles d’IA avec ces morceaux.',
+            a: 'Pas automatiquement. Selon les conditions du développeur, ni Murmur ni les fournisseurs de modèles ne revendiquent la propriété et aucune redevance n’est due, mais libre de droits ne veut pas dire droit d’auteur exclusif. Elles précisent aussi qu’une musique générée surtout à partir d’un prompt ou d’un preset n’est généralement pas protégée en elle-même. Les conditions interdisent aussi d’entraîner des modèles d’IA avec ces morceaux.',
           },
           {
             q: 'Sur quels iPhone Murmur fonctionne-t-il ?',
-            a: 'Selon le développeur, sur tout iPhone sous iOS 26 ou ultérieur. L’iPhone 15 Pro et les suivants utilisent le moteur Orpheus complet, les plus anciens Orpheus Small (morceaux jusqu’à 2 minutes) et ceux à 4 GB de mémoire le moteur Classic.',
+            a: 'Selon le développeur, sur tout iPhone sous iOS 26 ou ultérieur. L’iPhone 15 Pro et les suivants utilisent le moteur Orpheus complet, les plus anciens Orpheus Small (morceaux jusqu’à 2 minutes) et ceux à 4 GB de mémoire le moteur Classic. Selon les notes de la version 2.2.4, mettre des photos et des vidéos en musique exige un iPhone 12 Pro, 13 Pro, 14 ou plus récent.',
           },
         ],
       },
@@ -1298,11 +1298,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '項目': 'OS', '情報源の記載': 'App Storeと開発者サイトによれば、iOSまたはiPadOS 26.0以降' },
           { '項目': 'モデルのダウンロード', '情報源の記載': 'iPhone 15 Pro以降は約2.1 GB。それ以前のiPhoneは約1.2 GB（Orpheus Small、曲は最長2分）' },
-          { '項目': 'シーンの提案', '情報源の記載': 'iPhone 15 Pro以降・iOS 27でApple Intelligenceが必要。それ以外でもScoreはプリセットとプロンプトで使えます' },
+          { '項目': 'シーンの提案', '情報源の記載': 'iPhone 15 Pro以降・iOS 27でApple Intelligenceが必要。それ以外のiPhoneではScoreをプリセットとプロンプトで使います（iPhone 12 Pro・13 Pro・14以降）' },
           { '項目': 'インターネット', '情報源の記載': 'モデルのダウンロード時に一度だけ必要で、その後の曲の生成には不要' },
           { '項目': 'Liveセッション', '情報源の記載': 'iPhoneの発熱のため数分に制限されます' },
         ],
-        note: '開発者によれば、メモリ4 GBのiPhoneは以前からのClassicエンジンを使います。初回のダウンロードはWi-Fi環境が推奨です。',
+        note: '開発者によれば、メモリ4 GBのiPhoneは以前からのClassicエンジンを使います。初回のダウンロードはWi-Fi環境が推奨です。バージョン2.2.4のリリースノートによれば、写真や動画から音楽を作るにはiPhone 12 Pro、13 Pro、14以降が必要です。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1338,11 +1338,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Score（2.2の新機能）。**写真や動画を選び、エピックやチルなどの雰囲気を指定すると、クリップの長さに合ったサウンドトラックが作られます。元の音声は残すことも置き換えることもでき、テイクを失わずに作り直せます。',
           '**Presets・Moments・Story Worlds。**30以上の国のスタイルを含む200以上のプリセット、誕生日や旅行などすぐに使える31のMoments（シーン）、検索できる40以上の映画的なムード（Story Worlds）を用意しています。',
-          '**Liveモード。**1秒ごとに作曲される連続したインストゥルメンタルで、ビート、ベース、キー、ストリングスなどのレイヤーをフェードイン・アウトして操作します。無料では90秒のセッションを3回利用でき、Proでは通常、本体が熱くなるまで数分間続けられます。',
+          '**Liveモード。**1秒ごとに作曲される連続したインストゥルメンタルで、ビート、ベース、キー、ストリングスなどのレイヤーをフェードイン・アウトして操作します。無料ではお試しで90秒のセッションを3回利用でき、Proでは通常、本体が熱くなるまで数分間続けられます。',
           '**プロンプトと言語。**アプリの11のインターフェース言語で独自のシーンプロンプトを書くことができ、作曲前にiPhone上で翻訳されます。',
           '**ライブラリと書き出し。**保存した曲は編集してWAVファイルで書き出せます。完成した動画は保存、共有、または9:16か1:1でInstagramに投稿できます。',
         ],
-        note: 'Pro解放で無料版の制限がなくなります：最長6分の曲、すべてのプリセット、独自プロンプト、回数制限のないLiveモード、WAV書き出し、透かしなしでのフルレングス動画へのScore。リリースノートによれば、Pro購入者は同じ開発者の歌生成アプリLalaも無料で利用できます（iPhone 15 Pro以降）。',
+        note: 'Pro解放で無料版の制限がなくなります：最長6分の曲、すべてのプリセット、独自プロンプト、回数制限のないLiveモード、WAV書き出し、透かしなしでのフルレングス動画へのScore。リリースノートによれば、Pro購入者は同じ開発者の歌生成アプリLalaも無料で利用できます（確認時点。iPhone 15 Pro以降）。',
       },
       privacy: {
         id: 'privacy',
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**音質。**PromptQuorumは曲を通して聴いていないため、音楽的な品質、バリエーション、ループの挙動は評価していません。サイト上のサンプルは開発者自身のものです。',
           '**ライセンスと権利。**開発者は、すべての曲が商用利用可能なロイヤリティフリーであり、Orpheusモデルはライセンス取得済みの音源とクリエイティブ・コモンズの音源で学習されたとしています。PromptQuorumはエンジンのライセンスを確認しておらず、本記事は法的助言ではありません。',
-          '**無料版の制限。**開発者サイトでは、1日3曲（各最長30秒）、お試しの長い曲1曲、写真と動画のScoreが1日1回ずつ（小さなMurmur表示付き）、90秒のLiveセッション3回とされています。PromptQuorumはアプリ内でこの制限を確認していません。',
+          '**無料版の制限。**開発者サイトでは、1日3曲（各最長30秒）、お試しの長い曲1曲、写真と動画のScoreが1日1回ずつ（小さなMurmur表示付き）、90秒のお試しLiveセッション3回（1日ごとではありません）とされています。PromptQuorumはアプリ内でこの制限を確認していません。',
           '**発熱とバッテリー。**開発者はLiveセッションが発熱により制限されるとしています。連続使用時間、バッテリー消費、古い機種での性能はテストされていません。',
           '**その他のデバイス。**App Storeの掲載情報にはiPad、Mac、Visionへの対応が表示されていますが、開発者のサイトでは触れられていません。',
         ],
@@ -1389,7 +1389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'アプリ': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', '対応プラットフォーム': 'iPhone, iPad', '価格／ライセンス': '無料＋App内課金／非公開', '主な違い': '端末内のMusicGenで文章から作曲。インストのみ、最長30秒。iOS 15以降で動作' },
           { 'アプリ': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', '対応プラットフォーム': 'iPhone, iPad', '価格／ライセンス': '無料＋App内課金／非公開', '主な違い': '端末内でプロンプトから音声を生成（効果音も可）。WAV書き出し対応、iOS 18以降' },
         ],
-        note: 'Music KitchenとFolie AI AudioはApp Storeの掲載情報（2026年12月19日確認）に基づく説明で、テストはしていません。Music Kitchenの無料版には広告が表示されます。どちらもPromptQuorumのレビューはまだありません。価格、ライセンス、対応機種は各掲載ページで確認してください。',
+        note: 'Music KitchenとFolie AI AudioはApp Storeの掲載情報（2026年12月19日確認）に基づく説明で、テストはしていません。Music Kitchenの無料版には広告が表示されます。どちらもPromptQuorumのレビューはまだありません。価格、ライセンス、対応機種は各掲載ページで確認してください。両アプリの最終更新は2026年3月（Music Kitchenは3月28日、Folie AI Audioは3月27日）で、3か月以上前のため、現在も保守されているか確認してください。FolieのWAV書き出しにはApp内課金が必要です。',
       },
       faq: {
         id: 'faq',
@@ -1397,7 +1397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '生成した音楽はYouTubeや商用ゲームで使えますか？',
-            a: '開発者によれば、無料版・Proを問わずすべての曲はロイヤリティフリーで商用利用でき、Murmurもモデル提供元も生成物の権利を主張しません。また、Content IDなどの自動システムがまれに誤って一致と判定することがあり、その場合は異議申し立てができると注意を促しています。',
+            a: '開発者によれば、無料版・Proを問わずすべての曲はロイヤリティフリーで商用利用でき、Murmurもモデル提供元も生成物の権利を主張しません。また、Content IDなどの自動システムがまれに誤って一致と判定することがあり、その場合は異議申し立てができると注意を促しています。利用規約はまた、生成物が第三者の権利を侵害しないことを保証せず、曲が既存の音楽に似る可能性があるとしています。',
           },
           {
             q: 'Murmurはボーカルや歌詞を生成しますか？',
@@ -1405,7 +1405,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '無料でどこまで使えますか？',
-            a: '開発者サイトによれば、1日3曲（各最長30秒）、お試しの長い曲1曲、写真と動画のScoreが1日1回ずつ（最長30秒、「Made with Murmur」の表示付き）、90秒のLiveセッション3回です。',
+            a: '開発者サイトによれば、1日3曲（各最長30秒）、お試しの長い曲1曲、写真と動画のScoreが1日1回ずつ（最長30秒、「Made with Murmur」の表示付き）、90秒のお試しLiveセッション3回（1日ごとではありません）です。',
           },
           {
             q: '米国以外ではProの価格はいくらですか？',
@@ -1413,11 +1413,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmurで作った曲の著作権は自分のものになりますか？',
-            a: '自動的にはなりません。開発者の利用規約では、Murmurもモデル提供元も権利を主張せず、ライセンス料も発生しないとしています。ただしロイヤリティフリーは独占的な著作権を意味しません。主にプロンプトやプリセットから生成した音楽は、それだけでは著作権保護の対象にならないのが一般的です。また、生成した曲をAIモデルの学習に使うことは禁止されています。',
+            a: '自動的にはなりません。開発者の利用規約では、Murmurもモデル提供元も権利を主張せず、ライセンス料も発生しないとしています。ただしロイヤリティフリーは独占的な著作権を意味しません。規約はまた、主にプロンプトやプリセットから生成した音楽は、それだけでは著作権保護の対象にならないのが一般的です。また、生成した曲をAIモデルの学習に使うことは禁止されています。',
           },
           {
             q: 'どのiPhoneで使えますか？',
-            a: '開発者によれば、iOS 26以降のiPhoneで使えます。iPhone 15 Pro以降はフル版のOrpheus、それ以前の機種は最長2分のOrpheus Small、メモリ4 GBの機種はClassicエンジンを使います。',
+            a: '開発者によれば、iOS 26以降のiPhoneで使えます。iPhone 15 Pro以降はフル版のOrpheus、それ以前の機種は最長2分のOrpheus Small、メモリ4 GBの機種はClassicエンジンを使います。バージョン2.2.4のリリースノートによれば、写真や動画から音楽を作るにはiPhone 12 Pro、13 Pro、14以降が必要です。',
           },
         ],
       },
@@ -1580,11 +1580,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Item': 'Sistema operacional', 'O que dizem as fontes': 'iOS ou iPadOS 26.0 ou superior segundo a App Store e o site do desenvolvedor' },
           { 'Item': 'Download dos modelos', 'O que dizem as fontes': 'Cerca de 2.1 GB no iPhone 15 Pro e mais novos; cerca de 1.2 GB (Orpheus Small, faixas de até 2 minutos) em iPhones mais antigos' },
-          { 'Item': 'Sugestões de cena', 'O que dizem as fontes': 'Exigem Apple Intelligence no iPhone 15 Pro ou mais novo com iOS 27; nos demais, o Score funciona com presets e prompts' },
+          { 'Item': 'Sugestões de cena', 'O que dizem as fontes': 'Exigem Apple Intelligence no iPhone 15 Pro ou mais novo com iOS 27; nos demais, o Score funciona com presets e prompts, a partir do iPhone 12 Pro, 13 Pro, 14 ou mais novo' },
           { 'Item': 'Internet', 'O que dizem as fontes': 'Necessária uma vez para baixar os modelos, não para gerar faixas depois' },
           { 'Item': 'Sessões Live', 'O que dizem as fontes': 'Limitadas a poucos minutos por causa do aquecimento do celular' },
         ],
-        note: 'Segundo o desenvolvedor, iPhones com 4 GB de memória usam o motor Classic, mais antigo. Recomenda-se Wi-Fi no primeiro download.',
+        note: 'Segundo o desenvolvedor, iPhones com 4 GB de memória usam o motor Classic, mais antigo. Recomenda-se Wi-Fi no primeiro download. Segundo as notas da versão 2.2.4, transformar fotos e vídeos em música exige um iPhone 12 Pro, 13 Pro, 14 ou mais novo.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1620,11 +1620,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Score (trilha sonora, novo na 2.2).** Escolha uma foto ou vídeo, defina um clima como épico ou relaxado e receba uma trilha com a duração do clipe; você pode manter ou substituir o som original e tentar de novo sem perder uma versão.',
           '**Presets, Moments e Story Worlds.** Mais de 200 presets com estilos de mais de 30 países, 31 Moments prontos, como aniversários e viagens, e mais de 40 climas cinematográficos pesquisáveis.',
-          '**Modo Live (ao vivo).** Um set instrumental contínuo composto segundo a segundo, que você conduz ativando e desativando gradualmente camadas como batida, baixo, teclados e cordas. No plano grátis há três sessões de 90 segundos; com o Pro, uma sessão costuma durar alguns minutos até o celular esquentar demais.',
+          '**Modo Live (ao vivo).** Um set instrumental contínuo composto segundo a segundo, que você conduz ativando e desativando gradualmente camadas como batida, baixo, teclados e cordas. No plano grátis há três sessões de 90 segundos para experimentar; com o Pro, uma sessão costuma durar alguns minutos até o celular esquentar demais.',
           '**Prompts e idiomas.** Prompts de cena personalizados nos 11 idiomas da interface, traduzidos no aparelho antes da composição.',
           '**Biblioteca e exportação.** As faixas salvas podem ser editadas e exportadas como arquivos WAV, e os vídeos prontos podem ser salvos, compartilhados ou publicados no Instagram em 9:16 ou 1:1.',
         ],
-        note: 'O desbloqueio Pro remove os limites do plano gratuito: faixas de até 6 minutos, todos os presets, prompts personalizados, modo Live sem limite de sessão, exportação em WAV e trilhas para vídeos completos sem marca d\'água. As notas de versão também dizem que quem compra o Pro ganha o Lala, app de canções do mesmo desenvolvedor (iPhone 15 Pro ou mais novo).',
+        note: 'O desbloqueio Pro remove os limites do plano gratuito: faixas de até 6 minutos, todos os presets, prompts personalizados, modo Live sem limite de sessão, exportação em WAV e trilhas para vídeos completos sem marca d\'água. As notas de versão também dizem que quem compra o Pro ganha o Lala, app de canções do mesmo desenvolvedor (na data da verificação; iPhone 15 Pro ou mais novo).',
       },
       privacy: {
         id: 'privacy',
@@ -1655,7 +1655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qualidade do som.** A PromptQuorum não ouviu faixas completas, então qualidade musical, variedade e comportamento dos loops não foram avaliados; os exemplos do site são do próprio desenvolvedor.',
           '**Licenciamento e direitos.** O desenvolvedor afirma que todas as faixas são livres de royalties para uso comercial e que o modelo Orpheus foi treinado com áudio licenciado e em Creative Commons; a PromptQuorum não verificou as licenças dos motores, e isto não é aconselhamento jurídico.',
-          '**Limites do plano gratuito.** O site do desenvolvedor lista três faixas por dia de até 30 segundos, uma faixa longa de teste, uma trilha para foto e outra para vídeo por dia com uma pequena marca do Murmur e três sessões Live de 90 segundos; a PromptQuorum não conferiu esses limites no app.',
+          '**Limites do plano gratuito.** O site do desenvolvedor lista três faixas por dia de até 30 segundos, uma faixa longa de teste, uma trilha para foto e outra para vídeo por dia com uma pequena marca do Murmur e três sessões Live de 90 segundos para experimentar (não por dia); a PromptQuorum não conferiu esses limites no app.',
           '**Aquecimento e bateria.** O desenvolvedor diz que as sessões Live são limitadas pela temperatura; tempo de uso, consumo de bateria e desempenho em celulares mais antigos não foram testados.',
           '**Outros aparelhos.** A página da App Store indica compatibilidade com iPad, Mac e Vision, que o site do desenvolvedor não menciona.',
         ],
@@ -1671,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'Plataformas': 'iPhone, iPad', 'Preço / licença': 'Grátis + compra no app / fechado', 'Diferença principal': 'Texto para música com MusicGen no aparelho, instrumental, trechos de até 30 segundos; roda a partir do iOS 15' },
           { 'App': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'Plataformas': 'iPhone, iPad', 'Preço / licença': 'Grátis + compra no app / fechado', 'Diferença principal': 'Prompt para áudio no aparelho, inclusive efeitos sonoros, com exportação em WAV; exige iOS 18' },
         ],
-        note: 'Music Kitchen e Folie AI Audio são descritos a partir das páginas na App Store (verificadas em 19 de dezembro de 2026) e não foram testados; a versão gratuita do Music Kitchen mostra anúncios. A PromptQuorum ainda não tem análise de nenhum deles; confirme preço, licença e plataformas em cada página.',
+        note: 'Music Kitchen e Folie AI Audio são descritos a partir das páginas na App Store (verificadas em 19 de dezembro de 2026) e não foram testados; a versão gratuita do Music Kitchen mostra anúncios. A PromptQuorum ainda não tem análise de nenhum deles; confirme preço, licença e plataformas em cada página. Os dois foram atualizados pela última vez em março de 2026 (Music Kitchen em 28 de março, Folie AI Audio em 27 de março), há mais de três meses; confira se ainda são mantidos. A exportação em WAV do Folie exige compra no app.',
       },
       faq: {
         id: 'faq',
@@ -1679,7 +1679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Posso usar a música no YouTube ou em um jogo comercial?',
-            a: 'O desenvolvedor diz que todas as faixas, grátis ou Pro, são livres de royalties e podem ser usadas comercialmente, e que nem o Murmur nem os fornecedores dos modelos reivindicam direitos sobre o que você gera. Ele também alerta que sistemas automáticos como o Content ID podem, raramente, apontar uma correspondência falsa, que pode ser contestada.',
+            a: 'O desenvolvedor diz que todas as faixas, grátis ou Pro, são livres de royalties e podem ser usadas comercialmente, e que nem o Murmur nem os fornecedores dos modelos reivindicam direitos sobre o que você gera. Ele também alerta que sistemas automáticos como o Content ID podem, raramente, apontar uma correspondência falsa, que pode ser contestada. Os termos também não garantem que o material gerado esteja livre de direitos de terceiros e dizem que uma faixa pode se parecer com uma música existente.',
           },
           {
             q: 'O Murmur cria vocais ou letras?',
@@ -1687,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O que recebo sem pagar?',
-            a: 'Segundo o site do desenvolvedor: três faixas por dia de até 30 segundos, uma faixa longa de teste, uma trilha para foto e outra para vídeo por dia (até 30 segundos) com a marca "Made with Murmur" e três sessões Live de 90 segundos.',
+            a: 'Segundo o site do desenvolvedor: três faixas por dia de até 30 segundos, uma faixa longa de teste, uma trilha para foto e outra para vídeo por dia (até 30 segundos) com a marca "Made with Murmur" e três sessões Live de 90 segundos para experimentar (não por dia).',
           },
           {
             q: 'Quanto custa o Pro fora dos Estados Unidos?',
@@ -1695,11 +1695,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Os direitos autorais de uma faixa do Murmur são meus?',
-            a: 'Não automaticamente. Pelos termos do desenvolvedor, nem o Murmur nem os fornecedores dos modelos reivindicam a propriedade e não há taxa de licença, mas livre de royalties não significa direito autoral exclusivo: música gerada principalmente a partir de um prompt ou preset, em geral, não é protegida por si só. Os termos também proíbem usar as faixas para treinar modelos de IA.',
+            a: 'Não automaticamente. Pelos termos do desenvolvedor, nem o Murmur nem os fornecedores dos modelos reivindicam a propriedade e não há taxa de licença, mas livre de royalties não significa direito autoral exclusivo. Eles também dizem que música gerada principalmente a partir de um prompt ou preset, em geral, não é protegida por si só. Os termos também proíbem usar as faixas para treinar modelos de IA.',
           },
           {
             q: 'Em quais iPhones o Murmur funciona?',
-            a: 'Segundo o desenvolvedor, em qualquer iPhone com iOS 26 ou superior. O iPhone 15 Pro e mais novos usam o motor Orpheus completo, os mais antigos o Orpheus Small (faixas de até 2 minutos) e os de 4 GB de memória o motor Classic.',
+            a: 'Segundo o desenvolvedor, em qualquer iPhone com iOS 26 ou superior. O iPhone 15 Pro e mais novos usam o motor Orpheus completo, os mais antigos o Orpheus Small (faixas de até 2 minutos) e os de 4 GB de memória o motor Classic. Segundo as notas da versão 2.2.4, transformar fotos e vídeos em música exige um iPhone 12 Pro, 13 Pro, 14 ou mais novo.',
           },
         ],
       },
@@ -1862,11 +1862,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'البند': 'نظام التشغيل', 'ما تقوله المصادر': 'iOS أو iPadOS 26.0 أو أحدث وفق App Store وموقع المطوّر' },
           { 'البند': 'تنزيل النموذج', 'ما تقوله المصادر': 'نحو 2.1 GB على iPhone 15 Pro وما بعده؛ ونحو 1.2 GB (Orpheus Small بمقطوعات حتى دقيقتين) على أجهزة iPhone الأقدم' },
-          { 'البند': 'اقتراحات المشهد', 'ما تقوله المصادر': 'تتطلب Apple Intelligence على iPhone 15 Pro أو أحدث مع iOS 27؛ ويبقى Score عاملًا بالإعدادات الجاهزة والأوامر النصية على غيرها' },
+          { 'البند': 'اقتراحات المشهد', 'ما تقوله المصادر': 'تتطلب Apple Intelligence على iPhone 15 Pro أو أحدث مع iOS 27؛ وعلى غيرها يعمل Score بالإعدادات الجاهزة والأوامر النصية، ابتداءً من iPhone 12 Pro أو 13 Pro أو 14 أو أحدث' },
           { 'البند': 'الإنترنت', 'ما تقوله المصادر': 'مطلوب مرة واحدة لتنزيل النماذج، لا لتوليد المقطوعات بعد ذلك' },
           { 'البند': 'جلسات Live', 'ما تقوله المصادر': 'محدودة ببضع دقائق بسبب سخونة الهاتف' },
         ],
-        note: 'وفق المطوّر، تستخدم أجهزة iPhone ذات ذاكرة 4 GB محرّك Classic الأقدم. ويُنصح بشبكة Wi-Fi للتنزيل الأول.',
+        note: 'وفق المطوّر، تستخدم أجهزة iPhone ذات ذاكرة 4 GB محرّك Classic الأقدم. ويُنصح بشبكة Wi-Fi للتنزيل الأول. ووفق ملاحظات الإصدار 2.2.4، يتطلب تحويل الصور والفيديوهات إلى موسيقى iPhone 12 Pro أو 13 Pro أو 14 أو أحدث.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1902,11 +1902,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Score (جديد في 2.2).** اختر صورة أو فيديو، وحدد إحساسًا مثل الملحمي أو الهادئ، لتحصل على موسيقى تصويرية بطول المقطع؛ ويمكنك إبقاء الصوت الأصلي أو استبداله، وإعادة المحاولة دون فقدان أي نسخة.',
           '**Presets وMoments وStory Worlds.** أكثر من 200 إعداد جاهز بأنماط من أكثر من 30 بلدًا، و31 من Moments الجاهزة مثل أعياد الميلاد والسفر، وأكثر من 40 حالة مزاجية سينمائية قابلة للبحث.',
-          '**وضع Live.** مقطوعة آلية متواصلة تُؤلَّف ثانية بثانية، توجّهها بإظهار طبقات مثل الإيقاع والباص والمفاتيح والوتريات أو إخفائها تدريجيًا. تتيح الفئة المجانية ثلاث جلسات مدة كل منها 90 ثانية؛ ومع Pro تستمر الجلسة عادة بضع دقائق حتى يسخن الهاتف كثيرًا.',
+          '**وضع Live.** مقطوعة آلية متواصلة تُؤلَّف ثانية بثانية، توجّهها بإظهار طبقات مثل الإيقاع والباص والمفاتيح والوتريات أو إخفائها تدريجيًا. تتيح الفئة المجانية ثلاث جلسات للتجربة مدة كل منها 90 ثانية؛ ومع Pro تستمر الجلسة عادة بضع دقائق حتى يسخن الهاتف كثيرًا.',
           '**الأوامر النصية واللغات.** أوامر مخصصة لوصف المشهد بلغات الواجهة الإحدى عشرة، تُترجم على الجهاز قبل التأليف.',
           '**المكتبة والتصدير.** يمكن تعديل المقطوعات المحفوظة وتصديرها ملفات WAV، ويمكن حفظ الفيديوهات الجاهزة أو مشاركتها أو نشرها على Instagram بنسبة 9:16 أو 1:1.',
         ],
-        note: 'ترفع ترقية Pro حدود الفئة المجانية: مقطوعات حتى 6 دقائق، وجميع الإعدادات الجاهزة، والأوامر المخصصة، ووضع Live بلا حد للجلسات، وتصدير WAV، وتأليف موسيقى لفيديوهات كاملة الطول بلا علامة مائية. وتذكر ملاحظات الإصدار أيضًا أن مشتري Pro يحصلون مجانًا على Lala، تطبيق الأغاني من المطوّر نفسه (iPhone 15 Pro أو أحدث).',
+        note: 'ترفع ترقية Pro حدود الفئة المجانية: مقطوعات حتى 6 دقائق، وجميع الإعدادات الجاهزة، والأوامر المخصصة، ووضع Live بلا حد للجلسات، وتصدير WAV، وتأليف موسيقى لفيديوهات كاملة الطول بلا علامة مائية. وتذكر ملاحظات الإصدار أيضًا أن مشتري Pro يحصلون مجانًا على Lala، تطبيق الأغاني من المطوّر نفسه (وقت التحقق؛ iPhone 15 Pro أو أحدث).',
       },
       privacy: {
         id: 'privacy',
@@ -1937,7 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**جودة الصوت.** لم تستمع PromptQuorum إلى مقطوعات كاملة، لذا لم تُقيَّم الجودة الموسيقية ولا التنوع ولا سلوك التكرار الحلقي؛ والأمثلة المعروضة على الموقع من إعداد المطوّر نفسه.',
           '**الترخيص والحقوق.** يقول المطوّر إن جميع المقطوعات خالية من حقوق الاستخدام للاستخدام التجاري، وإن نموذج Orpheus دُرِّب على صوتيات مرخّصة وأخرى بترخيص Creative Commons؛ ولم تتحقق PromptQuorum من تراخيص المحرّكات، وهذا ليس استشارة قانونية.',
-          '**حدود الفئة المجانية.** يذكر موقع المطوّر ثلاث مقطوعات يوميًا حتى 30 ثانية لكل منها، ومقطوعة طويلة للتجربة، وتأليفًا لصورة واحدة وآخر لفيديو واحد يوميًا مع علامة Murmur صغيرة، وثلاث جلسات Live مدة كل منها 90 ثانية؛ ولم تتحقق PromptQuorum من هذه الحدود داخل التطبيق.',
+          '**حدود الفئة المجانية.** يذكر موقع المطوّر ثلاث مقطوعات يوميًا حتى 30 ثانية لكل منها، ومقطوعة طويلة للتجربة، وتأليفًا لصورة واحدة وآخر لفيديو واحد يوميًا مع علامة Murmur صغيرة، وثلاث جلسات Live للتجربة (ليست يومية) مدة كل منها 90 ثانية؛ ولم تتحقق PromptQuorum من هذه الحدود داخل التطبيق.',
           '**السخونة والبطارية.** يقول المطوّر إن جلسات Live محدودة بسبب الحرارة؛ ولم تُختبر مدة التشغيل ولا استهلاك البطارية ولا الأداء على الهواتف الأقدم.',
           '**الأجهزة الأخرى.** تُظهر صفحة App Store توافقًا مع iPad وMac وVision لا يذكره موقع المطوّر.',
         ],
@@ -1953,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'التطبيق': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', 'المنصات': 'iPhone, iPad', 'السعر / الرخصة': 'مجاني + شراء داخل التطبيق / مغلق', 'الفرق الأبرز': 'تحويل النص إلى موسيقى بنموذج MusicGen على الجهاز، آلية فقط، مقاطع حتى 30 ثانية؛ يعمل من iOS 15' },
           { 'التطبيق': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', 'المنصات': 'iPhone, iPad', 'السعر / الرخصة': 'مجاني + شراء داخل التطبيق / مغلق', 'الفرق الأبرز': 'تحويل الأمر النصي إلى صوت على الجهاز، بما فيه المؤثرات، مع تصدير WAV؛ يتطلب iOS 18' },
         ],
-        note: 'وصف Music Kitchen وFolie AI Audio مأخوذ من صفحتيهما في App Store (رُوجعتا في 19 ديسمبر 2026) ولم يُختبرا؛ وتعرض النسخة المجانية من Music Kitchen إعلانات. لا توجد بعد مراجعة من PromptQuorum لأي منهما؛ تحقّق من السعر والرخصة والمنصات في كل صفحة.',
+        note: 'وصف Music Kitchen وFolie AI Audio مأخوذ من صفحتيهما في App Store (رُوجعتا في 19 ديسمبر 2026) ولم يُختبرا؛ وتعرض النسخة المجانية من Music Kitchen إعلانات. لا توجد بعد مراجعة من PromptQuorum لأي منهما؛ تحقّق من السعر والرخصة والمنصات في كل صفحة. آخر تحديث لكليهما كان في مارس 2026 (Music Kitchen في 28 مارس وFolie AI Audio في 27 مارس)، أي قبل أكثر من ثلاثة أشهر، لذا تحقّق من أنهما ما زالا يحظيان بالصيانة. ويتطلب تصدير WAV في Folie شراءً داخل التطبيق.',
       },
       faq: {
         id: 'faq',
@@ -1961,7 +1961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يمكنني استخدام الموسيقى على YouTube أو في لعبة تجارية؟',
-            a: 'يقول المطوّر إن كل مقطوعة، في الفئة المجانية أو Pro، خالية من حقوق الاستخدام ويمكن استخدامها تجاريًا، وإن Murmur ومزوّدي نماذجه لا يطالبون بأي حقوق في مخرجاتك. ويحذّر أيضًا من أن الأنظمة الآلية مثل Content ID قد تُبلغ في حالات نادرة عن تطابق خاطئ يمكن الاعتراض عليه.',
+            a: 'يقول المطوّر إن كل مقطوعة، في الفئة المجانية أو Pro، خالية من حقوق الاستخدام ويمكن استخدامها تجاريًا، وإن Murmur ومزوّدي نماذجه لا يطالبون بأي حقوق في مخرجاتك. ويحذّر أيضًا من أن الأنظمة الآلية مثل Content ID قد تُبلغ في حالات نادرة عن تطابق خاطئ يمكن الاعتراض عليه. كما لا تقدّم شروطه ضمانًا بأن المخرجات خالية من حقوق الغير، وتذكر أن المقطوعة قد تشبه موسيقى موجودة.',
           },
           {
             q: 'هل يكتب Murmur غناءً أو كلمات أغانٍ؟',
@@ -1969,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ماذا أحصل عليه دون دفع؟',
-            a: 'وفق موقع المطوّر: ثلاث مقطوعات يوميًا حتى 30 ثانية لكل منها، ومقطوعة طويلة للتجربة، وتأليف لصورة واحدة وآخر لفيديو واحد يوميًا (حتى 30 ثانية) مع علامة "Made with Murmur"، وثلاث جلسات Live مدة كل منها 90 ثانية.',
+            a: 'وفق موقع المطوّر: ثلاث مقطوعات يوميًا حتى 30 ثانية لكل منها، ومقطوعة طويلة للتجربة، وتأليف لصورة واحدة وآخر لفيديو واحد يوميًا (حتى 30 ثانية) مع علامة "Made with Murmur"، وثلاث جلسات Live للتجربة (ليست يومية) مدة كل منها 90 ثانية.',
           },
           {
             q: 'كم تكلّف ترقية Pro خارج الولايات المتحدة؟',
@@ -1977,11 +1977,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل أملك حقوق المؤلف لمقطوعة من Murmur؟',
-            a: 'ليس تلقائيًا. تقول شروط المطوّر إن Murmur ومزوّدي النماذج لا يطالبون بالملكية وإنه لا رسوم ترخيص مستحقة، لكن «خالية من حقوق الاستخدام» لا تعني حقوق مؤلف حصرية: فالموسيقى المولَّدة أساسًا من أمر نصي أو إعداد جاهز لا تحظى عادةً بحماية بمفردها. وتحظر الشروط أيضًا استخدام المقطوعات لتدريب نماذج الذكاء الاصطناعي.',
+            a: 'ليس تلقائيًا. تقول شروط المطوّر إن Murmur ومزوّدي النماذج لا يطالبون بالملكية وإنه لا رسوم ترخيص مستحقة، لكن «خالية من حقوق الاستخدام» لا تعني حقوق مؤلف حصرية. وتذكر الشروط أيضًا أن الموسيقى المولَّدة أساسًا من أمر نصي أو إعداد جاهز لا تحظى عادةً بحماية بمفردها. وتحظر الشروط أيضًا استخدام المقطوعات لتدريب نماذج الذكاء الاصطناعي.',
           },
           {
             q: 'على أي أجهزة iPhone يعمل Murmur؟',
-            a: 'وفق المطوّر، على أي iPhone يعمل بنظام iOS 26 أو أحدث. يحصل iPhone 15 Pro وما بعده على محرّك Orpheus الكامل، والأقدم على Orpheus Small بمقطوعات حتى دقيقتين، وأجهزة الذاكرة 4 GB على محرّك Classic.',
+            a: 'وفق المطوّر، على أي iPhone يعمل بنظام iOS 26 أو أحدث. يحصل iPhone 15 Pro وما بعده على محرّك Orpheus الكامل، والأقدم على Orpheus Small بمقطوعات حتى دقيقتين، وأجهزة الذاكرة 4 GB على محرّك Classic. ووفق ملاحظات الإصدار 2.2.4، يتطلب تحويل الصور والفيديوهات إلى موسيقى iPhone 12 Pro أو 13 Pro أو 14 أو أحدث.',
           },
         ],
       },
@@ -2144,11 +2144,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '项目': '操作系统', '来源说明': '据 App Store 和开发者官网，为 iOS 或 iPadOS 26.0 及以上' },
           { '项目': '模型下载', '来源说明': 'iPhone 15 Pro 及更新机型约 2.1 GB；较旧 iPhone 约 1.2 GB（Orpheus Small，曲目最长 2 分钟）' },
-          { '项目': '场景建议', '来源说明': '需在 iPhone 15 Pro 或更新机型上使用 iOS 27 的 Apple Intelligence；其他机型上 Score 仍可用预设和提示词' },
+          { '项目': '场景建议', '来源说明': '需在 iPhone 15 Pro 或更新机型上使用 iOS 27 的 Apple Intelligence；其他机型上 Score 使用预设和提示词（需 iPhone 12 Pro、13 Pro、14 或更新机型）' },
           { '项目': '网络', '来源说明': '仅下载模型时需要一次，之后生成曲目无需联网' },
           { '项目': 'Live 会话', '来源说明': '因手机发热，时长限制在几分钟内' },
         ],
-        note: '据开发者介绍，4 GB 内存的 iPhone 使用较早的 Classic 引擎。首次下载建议使用 Wi-Fi。',
+        note: '据开发者介绍，4 GB 内存的 iPhone 使用较早的 Classic 引擎。首次下载建议使用 Wi-Fi。据 2.2.4 版本说明，将照片和视频配乐需要 iPhone 12 Pro、13 Pro、14 或更新机型。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2184,11 +2184,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Score（2.2 版新增）。**选一张照片或一段视频，设定一种情绪（如史诗或轻松），即可得到与片段时长匹配的配乐；你可以保留或替换原声，重试时也不会丢失已有版本。',
           '**Presets、Moments 和 Story Worlds。**超过 200 个预设，风格来自 30 多个国家；另有 31 个现成的 Moments（如生日、旅行）以及 40 多种可搜索的电影感氛围。',
-          '**Live 模式。**逐秒创作、连续播放的器乐，你可以通过淡入淡出节拍、贝斯、键盘和弦乐等声部来调控。免费版提供 3 次各 90 秒的会话；Pro 版通常可持续几分钟，直到手机过热。',
+          '**Live 模式。**逐秒创作、连续播放的器乐，你可以通过淡入淡出节拍、贝斯、键盘和弦乐等声部来调控。免费版提供 3 次各 90 秒的试用会话；Pro 版通常可持续几分钟，直到手机过热。',
           '**提示词与语言。**可用应用的 11 种界面语言编写场景提示词，作曲前在手机本机翻译。',
           '**曲库与导出。**已保存的曲目可编辑并导出为 WAV 文件，完成的视频可保存、分享，或以 9:16 或 1:1 发布到 Instagram。',
         ],
-        note: 'Pro 解锁会取消免费版限制：曲目最长 6 分钟、全部预设、自定义提示词、无次数限制的 Live 模式、WAV 导出，以及为完整视频配乐且无水印。版本说明还写明，Pro 买家可免费获得同一开发者的歌曲应用 Lala（需 iPhone 15 Pro 或更新机型）。',
+        note: 'Pro 解锁会取消免费版限制：曲目最长 6 分钟、全部预设、自定义提示词、无次数限制的 Live 模式、WAV 导出，以及为完整视频配乐且无水印。版本说明还写明，Pro 买家可免费获得同一开发者的歌曲应用 Lala（以核对时为准；需 iPhone 15 Pro 或更新机型）。',
       },
       privacy: {
         id: 'privacy',
@@ -2219,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**音质。**PromptQuorum 未试听完整曲目，因此不评价音乐质量、多样性和循环表现；官网上的示例均由开发者提供。',
           '**授权与版权。**开发者称所有曲目均免版税、可商用，并称 Orpheus 模型使用已授权及 Creative Commons 音频训练；PromptQuorum 未核查引擎许可证，本文不构成法律建议。',
-          '**免费版限额。**开发者官网列出：每天 3 首、每首最长 30 秒，1 首试用长曲，每天各 1 次照片和视频配乐（带小型 Murmur 标记），以及 3 次 90 秒的 Live 会话；PromptQuorum 未在应用内核实这些限额。',
+          '**免费版限额。**开发者官网列出：每天 3 首、每首最长 30 秒，1 首试用长曲，每天各 1 次照片和视频配乐（带小型 Murmur 标记），以及 3 次 90 秒的试用 Live 会话（并非每天）；PromptQuorum 未在应用内核实这些限额。',
           '**发热与续航。**开发者称 Live 会话受发热限制；运行时长、耗电情况和在旧机型上的表现均未经测试。',
           '**其他设备。**App Store 页面显示兼容 iPad、Mac 和 Vision，但开发者官网未提及。',
         ],
@@ -2235,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '应用': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', '平台': 'iPhone, iPad', '价格 / 许可证': '免费+内购 / 闭源', '主要区别': '本机 MusicGen 文本生成音乐，仅器乐，片段最长 30 秒；iOS 15 起可运行' },
           { '应用': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', '平台': 'iPhone, iPad', '价格 / 许可证': '免费+内购 / 闭源', '主要区别': '本机由提示词生成音频（含音效），支持 WAV 导出；需 iOS 18' },
         ],
-        note: 'Music Kitchen 和 Folie AI Audio 依据其 App Store 页面介绍（2026年12月19日核对），未经测试；Music Kitchen 免费版含广告。PromptQuorum 尚未评测这两款应用；请在各页面核实价格、许可证和支持平台。',
+        note: 'Music Kitchen 和 Folie AI Audio 依据其 App Store 页面介绍（2026年12月19日核对），未经测试；Music Kitchen 免费版含广告。PromptQuorum 尚未评测这两款应用；请在各页面核实价格、许可证和支持平台。两款应用最后一次更新均在 2026年3月（Music Kitchen 为 3月28日，Folie AI Audio 为 3月27日），距今超过三个月，请确认是否仍在维护。Folie 的 WAV 导出需要内购。',
       },
       faq: {
         id: 'faq',
@@ -2243,7 +2243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '生成的音乐能用在 YouTube 或商业游戏中吗？',
-            a: '开发者称，无论免费版还是 Pro 版，每首曲目都免版税、可商用，Murmur 及其模型提供方都不对你的输出主张权利。开发者同时提醒，Content ID 等自动系统偶尔可能误判匹配，可以提出申诉。',
+            a: '开发者称，无论免费版还是 Pro 版，每首曲目都免版税、可商用，Murmur 及其模型提供方都不对你的输出主张权利。开发者同时提醒，Content ID 等自动系统偶尔可能误判匹配，可以提出申诉。其条款也不保证生成内容不涉及第三方权利，并称曲目可能与现有音乐相似。',
           },
           {
             q: 'Murmur 会生成人声或歌词吗？',
@@ -2251,7 +2251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '不付费能用到什么？',
-            a: '据开发者官网：每天 3 首、每首最长 30 秒，1 首试用长曲，每天各 1 次最长 30 秒的照片和视频配乐（带“Made with Murmur”标记），以及 3 次 90 秒的 Live 会话。',
+            a: '据开发者官网：每天 3 首、每首最长 30 秒，1 首试用长曲，每天各 1 次最长 30 秒的照片和视频配乐（带“Made with Murmur”标记），以及 3 次 90 秒的试用 Live 会话（并非每天）。',
           },
           {
             q: 'Pro 在美国以外的价格是多少？',
@@ -2259,11 +2259,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmur 曲目的版权归我吗？',
-            a: '并非自动归你。开发者条款称 Murmur 和模型提供方都不主张所有权，也无需支付许可费；但免版税并不等于拥有独占版权：主要由提示词或预设生成的音乐，本身通常不受版权保护。条款还禁止用这些曲目训练 AI 模型。',
+            a: '并非自动归你。开发者条款称 Murmur 和模型提供方都不主张所有权，也无需支付许可费；但免版税并不等于拥有独占版权。条款还称，主要由提示词或预设生成的音乐，本身通常不受版权保护。条款还禁止用这些曲目训练 AI 模型。',
           },
           {
             q: 'Murmur 支持哪些 iPhone？',
-            a: '据开发者介绍，任何运行 iOS 26 及以上的 iPhone 都可以。iPhone 15 Pro 及更新机型使用完整的 Orpheus 引擎，较旧机型使用 Orpheus Small（曲目最长 2 分钟），4 GB 内存机型使用 Classic 引擎。',
+            a: '据开发者介绍，任何运行 iOS 26 及以上的 iPhone 都可以。iPhone 15 Pro 及更新机型使用完整的 Orpheus 引擎，较旧机型使用 Orpheus Small（曲目最长 2 分钟），4 GB 内存机型使用 Classic 引擎。据 2.2.4 版本说明，将照片和视频配乐需要 iPhone 12 Pro、13 Pro、14 或更新机型。',
           },
         ],
       },
@@ -2426,11 +2426,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '항목': '운영체제', '출처의 설명': 'App Store와 개발자 사이트 기준 iOS/iPadOS 26.0 이상' },
           { '항목': '모델 다운로드', '출처의 설명': 'iPhone 15 Pro 이상은 약 2.1 GB / 이전 iPhone은 약 1.2 GB(Orpheus Small, 트랙 최대 2분)' },
-          { '항목': '장면 제안', '출처의 설명': 'iOS 27을 탑재한 iPhone 15 Pro 이상에서 Apple Intelligence 필요 / 그 밖의 기기에서도 Score는 프리셋과 프롬프트로 작동' },
+          { '항목': '장면 제안', '출처의 설명': 'iOS 27을 탑재한 iPhone 15 Pro 이상에서 Apple Intelligence 필요 / 그 밖의 기기에서는 Score가 프리셋과 프롬프트로 작동(iPhone 12 Pro, 13 Pro, 14 이상)' },
           { '항목': '인터넷', '출처의 설명': '모델 다운로드 시 1회만 필요하며 이후 트랙 생성에는 불필요' },
           { '항목': 'Live 세션', '출처의 설명': '휴대폰 발열 때문에 몇 분으로 제한' },
         ],
-        note: '개발자에 따르면 메모리 4 GB iPhone은 이전 Classic 엔진을 사용합니다. 첫 다운로드에는 Wi-Fi가 권장됩니다.',
+        note: '개발자에 따르면 메모리 4 GB iPhone은 이전 Classic 엔진을 사용합니다. 첫 다운로드에는 Wi-Fi가 권장됩니다. 버전 2.2.4 릴리스 노트에 따르면 사진과 동영상을 음악으로 만들려면 iPhone 12 Pro, 13 Pro, 14 이상이 필요합니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2466,11 +2466,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Score(2.2에서 새로 추가).** 사진이나 동영상을 고르고 웅장함이나 차분함 같은 느낌을 지정하면 클립 길이에 맞는 사운드트랙이 만들어집니다. 원래 소리를 유지하거나 교체할 수 있고, 이전 결과를 잃지 않고 다시 생성할 수 있습니다.',
           '**Presets, Moments, Story Worlds.** 30개 이상 국가의 스타일을 포함한 200개 이상의 프리셋, 생일이나 여행 같은 31개의 기성 Moments, 검색 가능한 40개 이상의 영화적 분위기를 제공합니다.',
-          '**Live 모드.** 1초 단위로 작곡되는 연속 연주곡으로, 비트·베이스·키·스트링 같은 레이어를 페이드 인/아웃하며 조절합니다. 무료 등급은 90초 세션 3회이며, Pro에서는 보통 휴대폰이 뜨거워지기까지 몇 분간 이어집니다.',
+          '**Live 모드.** 1초 단위로 작곡되는 연속 연주곡으로, 비트·베이스·키·스트링 같은 레이어를 페이드 인/아웃하며 조절합니다. 무료 등급은 체험용 90초 세션 3회이며, Pro에서는 보통 휴대폰이 뜨거워지기까지 몇 분간 이어집니다.',
           '**프롬프트와 언어.** 앱의 11개 인터페이스 언어로 장면 프롬프트를 쓸 수 있으며, 작곡 전에 기기에서 번역됩니다.',
           '**라이브러리와 내보내기.** 저장한 트랙은 편집하고 WAV 파일로 내보낼 수 있으며, 완성한 동영상은 저장·공유하거나 9:16 또는 1:1 비율로 Instagram에 게시할 수 있습니다.',
         ],
-        note: 'Pro 잠금 해제는 무료 등급의 제한을 없앱니다. 최대 6분 길이의 트랙, 모든 프리셋, 사용자 지정 프롬프트, 횟수 제한 없는 Live 모드, WAV 내보내기, 워터마크 없는 전체 길이 동영상 스코어링이 가능해집니다. 릴리스 노트에 따르면 Pro 구매자는 같은 개발자의 노래 앱 Lala도 무료로 받습니다(iPhone 15 Pro 이상).',
+        note: 'Pro 잠금 해제는 무료 등급의 제한을 없앱니다. 최대 6분 길이의 트랙, 모든 프리셋, 사용자 지정 프롬프트, 횟수 제한 없는 Live 모드, WAV 내보내기, 워터마크 없는 전체 길이 동영상 스코어링이 가능해집니다. 릴리스 노트에 따르면 Pro 구매자는 같은 개발자의 노래 앱 Lala도 무료로 받습니다(확인 시점 기준, iPhone 15 Pro 이상).',
       },
       privacy: {
         id: 'privacy',
@@ -2501,7 +2501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**음질.** PromptQuorum은 전체 트랙을 들어 보지 않았으므로 음악적 품질, 다양성, 루프 동작은 평가하지 않았습니다. 사이트의 예시는 개발자가 직접 제공한 것입니다.',
           '**라이선스와 권리.** 개발자는 모든 트랙이 상업적 용도로 로열티 프리이며 Orpheus 모델이 라이선스를 받은 오디오와 Creative Commons 오디오로 학습되었다고 밝힙니다. PromptQuorum은 엔진 라이선스를 확인하지 않았으며, 이는 법률 자문이 아닙니다.',
-          '**무료 등급 제한.** 개발자 사이트는 하루 최대 30초 트랙 3개, 체험용 긴 트랙 1개, 하루 사진 1건·동영상 1건 스코어링(작은 Murmur 표시 포함), 90초 Live 세션 3회를 안내합니다. PromptQuorum은 앱에서 이 제한을 확인하지 않았습니다.',
+          '**무료 등급 제한.** 개발자 사이트는 하루 최대 30초 트랙 3개, 체험용 긴 트랙 1개, 하루 사진 1건·동영상 1건 스코어링(작은 Murmur 표시 포함), 체험용 90초 Live 세션 3회(매일 제공 아님)를 안내합니다. PromptQuorum은 앱에서 이 제한을 확인하지 않았습니다.',
           '**발열과 배터리.** 개발자는 Live 세션이 발열로 제한된다고 말합니다. 실행 시간, 배터리 소모, 구형 휴대폰에서의 성능은 테스트되지 않았습니다.',
           '**다른 기기.** App Store 페이지에는 개발자 사이트에서 언급하지 않는 iPad, Mac, Vision 호환이 표시되어 있습니다.',
         ],
@@ -2517,7 +2517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '앱': '[Music Kitchen](https://apps.apple.com/app/id6760976893)', '플랫폼': 'iPhone, iPad', '가격 / 라이선스': '무료+앱 내 구입 / 비공개', '핵심 차이점': '기기에서 MusicGen으로 텍스트를 음악으로 생성, 연주곡, 최대 30초, iOS 15 이상' },
           { '앱': '[Folie AI Audio](https://apps.apple.com/app/id6752224414)', '플랫폼': 'iPhone, iPad', '가격 / 라이선스': '무료+앱 내 구입 / 비공개', '핵심 차이점': '기기에서 프롬프트로 오디오(효과음 포함) 생성, WAV 내보내기, iOS 18 이상' },
         ],
-        note: 'Music Kitchen과 Folie AI Audio는 App Store 페이지(2026년 12월 19일 확인)를 바탕으로 설명했으며 테스트하지 않았습니다. Music Kitchen 무료 버전에는 광고가 표시됩니다. 두 앱 모두 아직 PromptQuorum 리뷰가 없으므로 가격, 라이선스, 플랫폼은 각 페이지에서 확인하십시오.',
+        note: 'Music Kitchen과 Folie AI Audio는 App Store 페이지(2026년 12월 19일 확인)를 바탕으로 설명했으며 테스트하지 않았습니다. Music Kitchen 무료 버전에는 광고가 표시됩니다. 두 앱 모두 아직 PromptQuorum 리뷰가 없으므로 가격, 라이선스, 플랫폼은 각 페이지에서 확인하십시오. 두 앱 모두 마지막 업데이트가 2026년 3월(Music Kitchen 3월 28일, Folie AI Audio 3월 27일)로 3개월이 넘었으므로, 아직 유지 관리되는지 확인하십시오. Folie의 WAV 내보내기에는 앱 내 구입이 필요합니다.',
       },
       faq: {
         id: 'faq',
@@ -2525,7 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'YouTube나 상업용 게임에서 이 음악을 사용할 수 있습니까?',
-            a: '개발자는 무료든 Pro든 모든 트랙이 로열티 프리이고 상업적으로 사용할 수 있으며, Murmur와 모델 제공업체 모두 사용자의 결과물에 권리를 주장하지 않는다고 밝힙니다. 다만 Content ID 같은 자동화 시스템이 드물게 잘못된 일치를 표시할 수 있으며, 이 경우 이의를 제기할 수 있다고도 경고합니다.',
+            a: '개발자는 무료든 Pro든 모든 트랙이 로열티 프리이고 상업적으로 사용할 수 있으며, Murmur와 모델 제공업체 모두 사용자의 결과물에 권리를 주장하지 않는다고 밝힙니다. 다만 Content ID 같은 자동화 시스템이 드물게 잘못된 일치를 표시할 수 있으며, 이 경우 이의를 제기할 수 있다고도 경고합니다. 또한 약관은 생성물에 제3자의 권리가 없다고 보증하지 않으며, 트랙이 기존 음악과 비슷할 수 있다고 밝힙니다.',
           },
           {
             q: 'Murmur는 보컬이나 가사도 만듭니까?',
@@ -2533,7 +2533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '결제하지 않고 무엇을 쓸 수 있습니까?',
-            a: '개발자 사이트에 따르면 하루 최대 30초 트랙 3개, 체험용 긴 트랙 1개, 하루 사진 1건·동영상 1건 스코어링(최대 30초, "Made with Murmur" 표시), 90초 Live 세션 3회입니다.',
+            a: '개발자 사이트에 따르면 하루 최대 30초 트랙 3개, 체험용 긴 트랙 1개, 하루 사진 1건·동영상 1건 스코어링(최대 30초, "Made with Murmur" 표시), 체험용 90초 Live 세션 3회(매일 제공 아님)입니다.',
           },
           {
             q: '미국 외 지역에서 Pro 가격은 얼마입니까?',
@@ -2541,11 +2541,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Murmur로 만든 곡의 저작권은 제 것입니까?',
-            a: '자동으로 그렇게 되지는 않습니다. 개발자의 약관에 따르면 Murmur와 모델 제공업체는 소유권을 주장하지 않고 라이선스 비용도 없습니다. 그러나 로열티 프리는 독점 저작권을 뜻하지 않습니다. 주로 프롬프트나 프리셋으로 생성한 음악은 그 자체로는 저작권 보호를 받지 못하는 것이 일반적입니다. 약관은 이 트랙을 AI 모델 학습에 쓰는 것도 금지합니다.',
+            a: '자동으로 그렇게 되지는 않습니다. 개발자의 약관에 따르면 Murmur와 모델 제공업체는 소유권을 주장하지 않고 라이선스 비용도 없습니다. 그러나 로열티 프리는 독점 저작권을 뜻하지 않습니다. 약관은 또한 주로 프롬프트나 프리셋으로 생성한 음악은 그 자체로는 저작권 보호를 받지 못하는 것이 일반적입니다. 약관은 이 트랙을 AI 모델 학습에 쓰는 것도 금지합니다.',
           },
           {
             q: '어떤 iPhone에서 작동합니까?',
-            a: '개발자에 따르면 iOS 26 이상 iPhone이면 됩니다. iPhone 15 Pro 이상은 전체 Orpheus 엔진, 이전 기종은 최대 2분 트랙의 Orpheus Small, 메모리 4 GB 기종은 Classic 엔진을 사용합니다.',
+            a: '개발자에 따르면 iOS 26 이상 iPhone이면 됩니다. iPhone 15 Pro 이상은 전체 Orpheus 엔진, 이전 기종은 최대 2분 트랙의 Orpheus Small, 메모리 4 GB 기종은 Classic 엔진을 사용합니다. 버전 2.2.4 릴리스 노트에 따르면 사진과 동영상을 음악으로 만들려면 iPhone 12 Pro, 13 Pro, 14 이상이 필요합니다.',
           },
         ],
       },
