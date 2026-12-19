@@ -67,3 +67,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-19,batch2,/power-local-llm/yovoice-review,2928,3298,517,147,17.7,5.0,6,1039725ea,e947c0751
 2026-12-19,batch2,/smart-home/ai-automations-local-llm,1608,1783,479,304,29.8,18.9,5,39cbff749,982301401
 2026-12-19,batch2,/power-local-llm/kernelai-review,2245,2541,366,70,16.3,3.1,5,384eb69c6,fb3852fb6
+2026-12-19,batch2,/power-local-llm/chaterminal-review,2031,2500,796,327,39.2,16.1,5,4f6e734a2,d842251fb
