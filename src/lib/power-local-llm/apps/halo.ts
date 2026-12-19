@@ -2,7 +2,7 @@
 // Added 2026-11-17 from primary sources, not hands-on tested: hello-halo.cc (home, docs: install, set up AI, security/privacy/data flow, contact, changelog),
 // github.com/openkursar/hello-halo (README, LICENSE, SECURITY.md, Releases API, repo API), all read 2026-11-17.
 // Name collision check: no other tile or review called Halo in the directory; the name is shared with unrelated products, so the review says which Halo is meant.
-// - License: MIT (LICENSE file: "Copyright (c) 2024-2025 OpenKursar"; README badge). The GitHub API license field shows NOASSERTION, the LICENSE text itself is MIT.
+// - License: LICENSE file at tag v3.2.1 is the MIT text ("Copyright (c) 2024-2025 OpenKursar") plus "Additional Terms" reserving the copyright holder's right of final interpretation; not plain MIT (GitHub API shows NOASSERTION).
 // - Stars: GitHub API 1941 on 2026-11-17 (articles use starsFor, never a typed number).
 // - Latest release v3.0.5 published 2026-11-01 (assets: Halo-3.0.5-arm64.dmg, Halo-3.0.5-Intel.dmg, Halo-Setup-3.0.5.exe, Halo-3.0.5.AppImage, Halo-3.0.5.apk). Changelog page lists 3.0.4 (2026-10-17) as newest; v3.0.0 is a pre-release tag.
 // - Last upstream update: last commit on the default branch 2026-11-15 (GitHub API; pushed_at 2026-11-17) -> NOT stale (3-month rule).
@@ -23,8 +23,8 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'], // macOS 12+ (Apple silicon + Intel), Windows 10+ x64, Linux x64 AppImage (no AI terminal); Android APK is a remote client only, iOS builds from source
   worksWith: ['Claude Code', 'Codex', 'OpenAI', 'Anthropic', 'GitHub Copilot', 'DeepSeek', 'OpenRouter'],
   engine: 'external', // ships no model of its own; uses Claude Code, Codex, its own Halo SDK engine, or Anthropic/OpenAI-compatible APIs
-  license: 'MIT', // LICENSE file text read 2026-11-17
-  price: 'free', // free, MIT; model usage billed by the user's own provider or account
+  license: 'Custom (MIT text plus an added right-of-final-interpretation clause)', // LICENSE at tag v3.2.1, read 2026-12-19
+  price: 'free', // free; model usage billed by the user's own provider or account
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no hardware figure stated
   stars: 1958, // GitHub API 2026-12-19
   addedDate: '2026-11-17',
