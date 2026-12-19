@@ -627,3 +627,19 @@
 133. "Jan([jan.ai](https://jan.ai))은 Menlo Research가 만든 오픈 소스 데스크톱 앱으로, LLM을 로컬에서 오프라인으로 실행합니다. ..." -- KO: same answer; raw markdown link converted to a real link.
 134. "Bionic은 LM Studio의 별도 에이전트 앱(Mac, Windows)으로, 오픈 모델을 코딩, 리서치, 파일 작업에 활용합니다. 로컬 모델은 LM Stud..." -- KO: said Mac and Windows only; LM Studio serves Linux installers too. Added closed source status and dated plan prices.
 135. "LM Studio는 탐색과 원클릭 다운로드가 가능한 내장 스토어를 제공합니다. Jan은 앱 안에서 Hugging Face의 모델을 내려받습니다. 둘 다 GGUF ..." -- KO: the question asks which library is larger and nothing substantiates "larger"; answer now says what each offers and that GGUF files work in both.
+
+## 2026-12-19 (vs origin/main)
+- [Jan: Sprachauswahl in Version 0.8.8 (Quellcode)](https://github.com/janhq/jan/blob/v0.8.8/web-app/src/containers/LanguageSwitcher.tsx)
+- [LM Studio: Oberflächensprachen](https://lmstudio.ai/docs/app/user-interface/languages)
+- Bionic ist eine eigenständige Agent-App von LM Studio für Mac, Windows und Linux, die offene Modelle für Programmierung, Recherche und Dateiarbeit nutzt. Sie führt lokale Modelle über die LM-Studio-Runtime aus und kann über ein LM-Studio-Konto Cloud-Modelle verwenden. Sie ist nicht als Open Source v
+- Haben Jan und LM Studio eine deutsche Oberfläche?
+- Ja, beide lassen sich auf Deutsch umstellen. In Jan 0.8.8 wählen Sie die Sprache unter Einstellungen > Allgemein > Sprache. In LM Studio öffnen Sie die Einstellungen (Cmd + , unter macOS, Ctrl + , unter Windows und Linux) und nutzen das Menü Preferences > Language; die Übersetzungen dort stammen lau
+- [Janの言語選択（バージョン0.8.8のソースコード）](https://github.com/janhq/jan/blob/v0.8.8/web-app/src/containers/LanguageSwitcher.tsx)
+- [LM Studioの表示言語](https://lmstudio.ai/docs/app/user-interface/languages)
+- BionicはLM Studioの独立したエージェントアプリ（Mac・Windows・Linux対応）で、オープンモデルをコーディング、リサーチ、ファイル作業に使います。ローカルモデルはLM Studioのランタイムで実行し、LM Studioアカウント経由でクラウドモデルも利用できます。オープンソースとしては公開されておらず、LM Studioのチャットアプリの代わりにもなりません。2026年12月19日時点で、LM Studioの料金ページにはFreeプラン、月額20米ドルのBionic+、月額100米ドルのProが掲載されています。
+- はい、どちらも画面表示を日本語に切り替えられます。Jan 0.8.8では「設定」>「全般」>「言語」で日本語を選びます。LM Studioは設定（macOSはCmd + ,、WindowsとLinuxはCtrl + ,）を開き、Preferences > Languageで切り替えます。LM Studioの翻訳はコミュニティの有志によるものです。メニューが日本語でも、回答の日本語の質は選ぶモデルによって変わります（2026年12月19日確認）。
+- [Jan 언어 선택(0.8.8 버전 소스 코드)](https://github.com/janhq/jan/blob/v0.8.8/web-app/src/containers/LanguageSwitcher.tsx)
+- [LM Studio 표시 언어](https://lmstudio.ai/docs/app/user-interface/languages)
+- Bionic은 LM Studio의 별도 에이전트 앱(Mac, Windows, Linux)으로, 오픈 모델을 코딩, 리서치, 파일 작업에 활용합니다. 로컬 모델은 LM Studio 런타임으로 실행하고, LM Studio 계정을 통해 클라우드 모델도 사용할 수 있습니다. 오픈 소스로 공개되지 않았으며 LM Studio 채팅 앱을 대체하지 않습니다. 2026년 12월 19일 기준 LM Studio 요금 페이지에는 Free 플랜, 월 20달러(USD)의 Bionic+, 월 100달러(USD)의 Pro가 안내되어 있습니다.
+- Jan과 LM Studio는 한국어로 사용할 수 있습니까?
+- 예, 두 앱 모두 화면 언어를 한국어로 바꿀 수 있습니다. Jan 0.8.8에서는 ‘설정’ > ‘일반’ > ‘언어’에서 한국어를 선택합니다. LM Studio에서는 설정(macOS는 Cmd + , / Windows와 Linux는 Ctrl + ,)을 연 뒤 Preferences > Language에서 변경합니다. LM Studio의 번역은 커뮤니티 자원봉사자들이 제공합니다. 메뉴가 한국어여도 한국어 답변의 품질은 선택한 모델에 따라 달라집니다(2026년 12월 19일 확인).
