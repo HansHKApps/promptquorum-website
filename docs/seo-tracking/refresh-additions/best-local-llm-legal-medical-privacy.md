@@ -1,0 +1,388 @@
+
+## 2026-12-19 (vs origin/main)
+- Private Local LLM for Law Firms and Medical Data 2026
+- Private local LLM setup for law firms and medical records: hardware, Ollama models and their licences, cloud features off, and the checks you still need.
+- <strong>Run Qwen3 14B in Ollama, cloud features off, on an RTX 4090 workstation or a 32 GB+ Mac Studio.</strong> Documents are then processed on your own machine. That alone does not make you compliant.
+- Best Pick: RTX 4090 Workstation or Mac Studio, with Cloud Features Off
+- Ollama Models and Their Licences
+- Setup and Checks Before Real Data
+- An RTX 4090 24GB workstation or Mac Studio with 32GB+ unified memory, running Qwen3 14B with Ollama cloud features off, is our suggested setup (not tested by us on legal or medical documents) — documents are processed on your own machine. Pair it with encryption and access controls; running locally 
+- Hardware: RTX 4090 24GB workstation or Mac Studio 32GB+ unified memory — either fits a capable 14B model (a 32B-class model needs 48 GB or more on the Mac, because macOS and other apps need memory too).
+- Software: Ollama with cloud features turned off, so prompts are processed on your own machine.
+- Software: Ollama with cloud features turned off, so prompts are processed on your own machine
+- Best Pick: RTX 4090 Workstation or Mac Studio, with Cloud Features Off
+- <strong>For legal and medical document work, the right hardware is either an RTX 4090 24 GB workstation or a Mac Studio with 32 GB or more of unified memory — both fit a capable model like Qwen3 14B (on a Mac, a 32B-class model needs 48 GB or more because macOS and other apps need memory too), run t
+- Apple refreshed the Mac Studio lineup. On [Apple\'s US store](https://www.apple.com/shop/buy-mac/mac-studio), the Mac Studio M5 Max starts at $2,499 and the Mac Studio M5 Ultra at $5,499 (checked 19 December 2026). The M5 Max goes up to 128 GB of unified memory and the M5 Ultra up to 512 GB; the 512
+- An RTX 4090 workstation is generally the faster option for a given model size and has the more mature software ecosystem for tasks like local fine-tuning on your own document set. A Mac Studio is quieter, more power-efficient for always-on use, and its unified memory scales higher (up to 256 GB in t
+- The RTX 4090 is a previous-generation GeForce card; NVIDIA\'s newer [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) has 32 GB of memory against 24 GB on the [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). If you are buying new,
+- Which Ollama Models Suit Legal Assistance or Medical Work, and Under Which Licence?
+- 18 GB in Ollama / fits a 24 GB card
+- Clinical use may need approval
+- Not granted to EU-based users
+- A licence decides whether you may use a model for client or patient work at all, so read it first. MedGemma is released under Google\'s [Health AI Developer Foundations terms](https://developers.google.com/health-ai-developer-foundations/terms), which carry a prohibited-use policy and require regula
+- An open licence says nothing about accuracy. PromptQuorum has not tested any of these models on legal documents or healthcare records, so try each one on your own non-sensitive test files before relying on it.
+- What to Set Up and Check Before Real Client or Patient Data
+- Professional secrecy and health-data rules are set by your country, your bar or medical regulator and your client or patient agreements. Check them before real data goes into any AI tool, local or not.
+- Turn off Ollama\'s cloud features (`OLLAMA_NO_CLOUD=1`). Cloud models and web search send data off the machine ([Ollama FAQ](https://docs.ollama.com/faq)).
+- Keep Ollama on its default address, 127.0.0.1. If colleagues need access, add user accounts and the same per-client or per-patient rights your files already have.
+- If you search whole case files or records, the search layer must respect those access rights too.
+- Check every summary and citation against the source document. A local model can miss a clause or invent a case reference.
+- General technical information, not legal or medical advice. Running a model locally does not by itself make you compliant with GDPR, HIPAA or professional-secrecy rules.
+- What is a good private local LLM for law firms?
+- Qwen3 14B is a small starting point and Qwen3.6 27B is a larger Apache 2.0 option that Ollama lists at about 18 GB. PromptQuorum has not tested either on legal documents, so compare them on your own non-sensitive files and check every output.
+- Does Ollama send data anywhere when it runs locally?
+- Ollama states that it does not see your prompts or data when you run locally. Its cloud models and web search are different, and you can turn them off with OLLAMA_NO_CLOUD=1. The desktop apps still download updates.
+- [Apple: Mac Studio](https://www.apple.com/shop/buy-mac/mac-studio)
+- [45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)
+- [Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)
+- [Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)
+- [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+- [Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)
+- [Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)
+- [Llama 4](https://www.llama.com/llama4/use-policy/)
+- [Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [NVIDIA GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)
+- [Local LLM Licence Comparison](/prompt-bites/best-local-llm-license-comparison) — what each model licence allows
+- محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+ تشغّل Qwen3 14B دون اتصال، تُبقي المستندات القانونية والملفات الطبية بعيدًا عن السحابة.
+- <strong>شغّل Qwen3 14B في Ollama مع إيقاف الميزات السحابية على محطة RTX 4090 أو Mac Studio بذاكرة 32 GB+.</strong> تُعالَج المستندات عندها على جهازك. وهذا وحده لا يجعلك ممتثلًا للأنظمة.
+- أفضل اختيار: محطة عمل RTX 4090 أو Mac Studio، مع إيقاف الميزات السحابية
+- الإعداد والتحقق قبل البيانات الحقيقية
+- محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+، تشغّل Qwen3 14B مع تعطيل ميزات السحابة في Ollama، هي الإعداد الذي نقترحه (لم نختبره على مستندات قانونية أو طبية) — وتُعالَج المستندات على جهازك. اقرنه بالتشفير وضوابط الوصول؛ التشغيل محليًا وحده لا يعني الامتثال تلقائيًا، وفي دول الخليج يجب أي
+- العتاد: محطة عمل RTX 4090 24GB أو Mac Studio بذاكرة موحدة 32GB+ — كلاهما يستوعب نموذجًا قادرًا من فئة 14B (ونموذج من فئة 32B يحتاج إلى 48 GB أو أكثر على جهاز Mac لأن macOS والتطبيقات الأخرى تحتاج إلى ذاكرة أيضًا).
+- البرمجيات: Ollama مع تعطيل ميزات السحابة، فتُعالَج المطالبات على جهازك.
+- البرمجيات: Ollama مع تعطيل ميزات السحابة، فتُعالَج المطالبات على جهازك
+- أفضل اختيار: محطة عمل RTX 4090 أو Mac Studio، مع إيقاف الميزات السحابية
+- <strong>لعمل المستندات القانونية والطبية، العتاد الصحيح هو إما محطة عمل RTX 4090 24 GB أو Mac Studio بذاكرة موحدة 32 GB أو أكثر — كلاهما يستوعب نموذجًا قادرًا مثل Qwen3 14B (وعلى جهاز Mac يحتاج نموذج من فئة 32B إلى 48 GB أو أكثر لأن macOS والتطبيقات الأخرى تحتاج إلى ذاكرة أيضًا)، يعمل عبر Ollama مع 
+- حدّثت Apple تشكيلة Mac Studio. في [متجر Apple الأمريكي](https://www.apple.com/shop/buy-mac/mac-studio) يبدأ Mac Studio M5 Max بسعر $2,499 وMac Studio M5 Ultra بسعر $5,499 (تم التحقق في 19 ديسمبر 2026). تصل الذاكرة الموحدة إلى 128 GB في M5 Max وإلى 512 GB في M5 Ultra، وقد أُعلن عن خيار 512 GB كإضافة 
+- عمومًا تُعد محطة عمل RTX 4090 الخيار الأسرع لحجم نموذج معين ولديها منظومة برمجية أكثر نضجًا لمهام مثل الضبط الدقيق المحلي على مجموعة مستنداتك الخاصة. أما Mac Studio فهو أهدأ، وأكثر كفاءة في استهلاك الطاقة للاستخدام الدائم التشغيل، وتتوسع ذاكرته الموحدة أعلى (حتى 256 GB في طراز Mac Studio M5 Ultra، م
+- بطاقة RTX 4090 من جيل GeForce السابق. تملك [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) الأحدث ذاكرة 32 GB مقابل 24 GB في [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). إذا كنت تشتري جديدًا فقارن السعر والتوفر للبطاقتين قبل
+- أي نماذج Ollama للعمل القانوني أو الطبي، وتحت أي ترخيص
+- 18 GB في Ollama / تناسب بطاقة 24 GB
+- قد يلزم ترخيص للاستخدام السريري
+- لا يُمنح للمقيمين في الاتحاد الأوروبي
+- الترخيص هو ما يحدد إن كان يجوز استخدام نموذج في ملفات العملاء أو المرضى، فاقرأه أولًا. يخضع MedGemma لـ[شروط Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) من Google، وتتضمن سياسة استخدامات محظورة وتشترط ترخيصًا تنظيميًا للاستخدام السريري عند ال
+- الترخيص المفتوح لا يعني الدقة. لم تختبر PromptQuorum أيًا من هذه النماذج على مستندات قانونية أو طبية، فجرّبها أولًا على ملفات اختبار غير حساسة.
+- ما يجب ضبطه والتحقق منه قبل إدخال بيانات حقيقية
+- في دول الخليج تختلف قواعد السرية المهنية وحماية البيانات من دولة إلى أخرى؛ راجع نظام حماية البيانات الشخصية (PDPL) في السعودية أو القانون المعمول به في بلدك وقواعد هيئتك المهنية.
+- عطّل ميزات السحابة في Ollama (`OLLAMA_NO_CLOUD=1`). النماذج السحابية والبحث على الويب يرسلان البيانات خارج الجهاز ([الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq)).
+- أبقِ Ollama على عنوانه الافتراضي 127.0.0.1. وإذا احتاج الزملاء إلى الوصول فأضف حسابات مستخدمين بنفس صلاحيات كل عميل أو مريض المطبقة على الملفات.
+- إذا كنت تبحث في ملفات قضايا أو سجلات كاملة، فيجب أن تلتزم طبقة البحث بالصلاحيات نفسها.
+- راجع كل ملخص وكل استشهاد على المستند الأصلي. قد يغفل النموذج المحلي بندًا أو يختلق مرجعًا قضائيًا.
+- معلومات تقنية عامة، وليست استشارة قانونية أو طبية. تشغيل النموذج محليًا لا يجعلك وحده ممتثلًا لـ GDPR أو HIPAA أو قواعد السرية المهنية.
+- ما النموذج المحلي الخاص المناسب لمكتب محاماة؟
+- Qwen3 14B نقطة انطلاق صغيرة، وQwen3.6 27B خيار أكبر بترخيص Apache 2.0 ويعرضه Ollama بنحو 18 GB. لم تختبر PromptQuorum أيًا منهما على مستندات قانونية: قارنهما على ملفات غير حساسة وتحقق من كل ناتج.
+- هل يرسل Ollama البيانات إلى أي مكان عند تشغيله محليًا؟
+- تقول Ollama إنها لا ترى مطالباتك أو بياناتك عند التشغيل المحلي. أما نماذجها السحابية والبحث على الويب فأمر مختلف ويمكن تعطيلهما عبر OLLAMA_NO_CLOUD=1. وتستمر تطبيقات سطح المكتب في تنزيل التحديثات.
+- [Apple: Mac Studio](https://www.apple.com/shop/buy-mac/mac-studio)
+- [45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)
+- [Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)
+- [Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)
+- [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+- [Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)
+- [Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)
+- [Llama 4](https://www.llama.com/llama4/use-policy/)
+- [Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [NVIDIA GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)
+- [مقارنة تراخيص النماذج المحلية](/prompt-bites/best-local-llm-license-comparison) — ما يسمح به كل ترخيص
+- Lokales LLM für Kanzlei und Praxis: Datenschutz 2026
+- <strong>Qwen3 14B in Ollama ohne Cloud-Funktionen, auf RTX-4090-Workstation oder Mac Studio ab 32 GB.</strong> Die Dokumente bleiben zur Verarbeitung auf Ihrem Rechner. Konform sind Sie damit allein noch nicht.
+- Beste Wahl: RTX-4090-Workstation oder Mac Studio, mit abgeschalteten Cloud-Funktionen
+- Ollama-Modelle und ihre Lizenzen
+- Einrichtung und Prüfungen
+- Eine RTX-4090-24GB-Workstation oder ein Mac Studio mit 32GB+ Unified Memory, auf dem Qwen3 14B mit abgeschalteten Cloud-Funktionen von Ollama läuft, ist unsere vorgeschlagene Konfiguration (von uns nicht an juristischen oder medizinischen Dokumenten getestet) — die Dokumente werden auf Ihrem eigenen
+- Hardware: RTX-4090-24GB-Workstation oder Mac Studio mit 32GB+ Unified Memory — beide fassen ein leistungsfähiges 14B-Modell (ein Modell der 32B-Klasse braucht auf dem Mac 48 GB oder mehr, da auch macOS und andere Programme Speicher brauchen).
+- Software: Ollama mit abgeschalteten Cloud-Funktionen, sodass Prompts auf Ihrem eigenen Rechner verarbeitet werden.
+- Software: Ollama mit abgeschalteten Cloud-Funktionen, sodass Prompts auf Ihrem eigenen Rechner verarbeitet werden
+- Beste Wahl: RTX-4090-Workstation oder Mac Studio, mit abgeschalteten Cloud-Funktionen
+- <strong>Für juristische und medizinische Dokumentenarbeit ist die richtige Hardware entweder eine RTX-4090-24-GB-Workstation oder ein Mac Studio mit 32 GB oder mehr Unified Memory — beide fassen ein leistungsfähiges Modell wie Qwen3 14B (auf dem Mac braucht ein Modell der 32B-Klasse 48 GB oder mehr,
+- Apple hat die Mac-Studio-Reihe aktualisiert. Im [deutschen Apple Store](https://www.apple.com/de/shop/buy-mac/mac-studio) startet der Mac Studio M5 Max bei 2.999 € und der Mac Studio M5 Ultra bei 6.599 € (Stand 19. Dezember 2026). Der M5 Max reicht bis 128 GB Unified Memory, der M5 Ultra bis 512 GB;
+- Eine RTX-4090-Workstation ist bei gegebener Modellgröße im Allgemeinen die schnellere Option und hat das ausgereiftere Software-Ökosystem für Aufgaben wie lokales Fine-Tuning auf dem eigenen Dokumentenbestand. Ein Mac Studio ist leiser, energieeffizienter im Dauerbetrieb, und sein Unified Memory ska
+- Die RTX 4090 ist eine GeForce-Karte der vorherigen Generation. Die neuere [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) von NVIDIA hat 32 GB Speicher, die [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/) 24 GB. Wenn Sie neu kau
+- Welche Ollama-Modelle für Kanzlei und Praxis, und unter welcher Lizenz
+- 18 GB in Ollama / passt auf 24-GB-Karte
+- Google HAI-DEF-Bedingungen
+- Klinik: ggf. Zulassung nötig
+- Nicht für Nutzer mit Sitz in der EU
+- Die Lizenz entscheidet, ob Sie ein Modell überhaupt für Mandanten- oder Patientenarbeit nutzen dürfen – lesen Sie sie zuerst. MedGemma steht unter den [Bedingungen der Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) von Google. Sie enthalten eine
+- Eine offene Lizenz sagt nichts über die Genauigkeit. PromptQuorum hat keines dieser Modelle an juristischen oder medizinischen Dokumenten getestet. Prüfen Sie jedes zuerst mit eigenen, unkritischen Testdateien.
+- Einrichtung und Prüfungen vor echten Mandanten- oder Patientendaten
+- In Deutschland kommt die berufliche Schweigepflicht hinzu: [§ 203 StGB](https://www.gesetze-im-internet.de/stgb/__203.html) erfasst unter anderem Ärzte und Rechtsanwälte, und [§ 43e BRAO](https://www.gesetze-im-internet.de/brao/__43e.html) stellt Anforderungen, sobald ein Dienstleister Zugang zu Man
+- Schalten Sie die Cloud-Funktionen von Ollama ab (`OLLAMA_NO_CLOUD=1`). Cloud-Modelle und Websuche senden Daten vom Rechner weg ([Ollama-FAQ](https://docs.ollama.com/faq)).
+- Belassen Sie Ollama auf der Standardadresse 127.0.0.1. Brauchen Kolleginnen und Kollegen Zugriff, ergänzen Sie Benutzerkonten mit denselben Rechten je Mandat oder Patient wie bei den Akten.
+- Wenn Sie ganze Akten durchsuchen, muss auch die Suchschicht diese Zugriffsrechte einhalten.
+- Prüfen Sie jede Zusammenfassung und jede Fundstelle am Originaldokument. Ein lokales Modell kann eine Klausel übersehen oder ein Aktenzeichen erfinden.
+- Allgemeine technische Information, keine Rechts- oder Medizinberatung. Der lokale Betrieb allein macht Sie nicht konform mit DSGVO, HIPAA oder der beruflichen Schweigepflicht.
+- Welches private lokale LLM eignet sich für eine Anwaltskanzlei?
+- Qwen3 14B ist ein kleiner Einstieg, Qwen3.6 27B eine größere Apache-2.0-Option, die Ollama mit rund 18 GB führt. PromptQuorum hat keines an juristischen Dokumenten getestet. Vergleichen Sie beide mit eigenen unkritischen Dateien und prüfen Sie jede Ausgabe.
+- Sendet Ollama im lokalen Betrieb Daten nach außen?
+- Ollama erklärt, beim lokalen Betrieb weder Prompts noch Daten zu sehen. Cloud-Modelle und Websuche sind davon zu unterscheiden und lassen sich mit OLLAMA_NO_CLOUD=1 abschalten. Die Desktop-Apps laden weiterhin Updates.
+- [Apple: Mac Studio](https://www.apple.com/de/shop/buy-mac/mac-studio)
+- [45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)
+- [Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)
+- [Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)
+- [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+- [Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)
+- [Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)
+- [Llama 4](https://www.llama.com/llama4/use-policy/)
+- [Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [NVIDIA GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)
+- [§ 203 StGB](https://www.gesetze-im-internet.de/stgb/__203.html)
+- [§ 43e BRAO](https://www.gesetze-im-internet.de/brao/__43e.html)
+- [Lokale LLM-Lizenzen im Vergleich](/prompt-bites/best-local-llm-license-comparison) — was die jeweilige Modelllizenz erlaubt
+- LLM local para privacidad legal y médica: guía 2026
+- <strong>Qwen3 14B en Ollama, sin funciones en la nube, en una RTX 4090 o un Mac Studio de 32 GB+.</strong> Los documentos se procesan en su propio equipo. Esto por sí solo no garantiza el cumplimiento.
+- Mejor Opción: Estación de Trabajo RTX 4090 o Mac Studio, con las Funciones en la Nube Desactivadas
+- Modelos de Ollama y sus licencias
+- Configuración y revisiones
+- Una estación de trabajo RTX 4090 24GB o un Mac Studio con 32GB+ de memoria unificada, ejecutando Qwen3 14B con las funciones en la nube de Ollama desactivadas, es la configuración que sugerimos (no la hemos probado con documentos legales o médicos) — los documentos se procesan en tu propio equipo. C
+- Hardware: estación de trabajo RTX 4090 24GB o Mac Studio con 32GB+ de memoria unificada — cualquiera de las dos soporta un modelo capaz de 14B (un modelo de clase 32B necesita 48 GB o más en el Mac, porque macOS y otras aplicaciones también necesitan memoria).
+- Software: Ollama con las funciones en la nube desactivadas, de modo que los prompts se procesan en tu propio equipo.
+- Software: Ollama con las funciones en la nube desactivadas, de modo que los prompts se procesan en tu propio equipo
+- Mejor Opción: Estación de Trabajo RTX 4090 o Mac Studio, con las Funciones en la Nube Desactivadas
+- <strong>Para el trabajo con documentos legales y médicos, el hardware correcto es una estación de trabajo RTX 4090 24 GB o un Mac Studio con 32 GB o más de memoria unificada — ambos soportan un modelo capaz como Qwen3 14B (en un Mac, un modelo de clase 32B necesita 48 GB o más porque macOS y otras a
+- Apple renovó la línea Mac Studio. En la [Apple Store de España](https://www.apple.com/es/shop/buy-mac/mac-studio), el Mac Studio M5 Max parte de 3.029 € y el Mac Studio M5 Ultra de 6.649 € (comprobado el 19 de diciembre de 2026). El M5 Max llega hasta 128 GB de memoria unificada y el M5 Ultra hasta 
+- Una estación de trabajo RTX 4090 es generalmente la opción más rápida para un tamaño de modelo dado y tiene el ecosistema de software más maduro para tareas como el fine-tuning local sobre tu propio conjunto de documentos. Un Mac Studio es más silencioso, más eficiente energéticamente para uso conti
+- La RTX 4090 es una tarjeta GeForce de la generación anterior. La [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), más reciente, tiene 32 GB de memoria frente a los 24 GB de la [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). Si 
+- Qué modelos de Ollama usar en derecho o salud, y con qué licencia
+- 18 GB en Ollama / cabe en 24 GB
+- Uso clínico: quizá autorización
+- No concedida a usuarios de la UE
+- La licencia decide si puedes usar un modelo con datos de clientes o pacientes, así que léela primero. MedGemma se rige por los [términos de Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) de Google, que incluyen una política de usos prohibidos y 
+- Una licencia abierta no dice nada sobre la precisión. PromptQuorum no ha probado ninguno de estos modelos con documentos legales o médicos; pruébalos primero con archivos tuyos que no sean sensibles.
+- Qué configurar y revisar antes de usar datos reales
+- En España y Latinoamérica, el secreto profesional se suma a las normas de protección de datos de cada país. Consulta también las reglas de tu colegio profesional antes de usar datos reales.
+- Desactiva las funciones en la nube de Ollama (`OLLAMA_NO_CLOUD=1`). Los modelos en la nube y la búsqueda web envían datos fuera del equipo ([FAQ de Ollama](https://docs.ollama.com/faq)).
+- Mantén Ollama en su dirección por defecto, 127.0.0.1. Si otras personas necesitan acceso, añade cuentas con los mismos permisos por cliente o paciente que tienen los expedientes.
+- Si buscas en expedientes completos, la capa de búsqueda también debe respetar esos permisos.
+- Comprueba cada resumen y cada cita con el documento original. Un modelo local puede pasar por alto una cláusula o inventar una sentencia.
+- Información técnica general, no asesoramiento legal ni médico. Ejecutar un modelo en local no te hace por sí solo conforme con el RGPD, la HIPAA o el secreto profesional.
+- ¿Qué LLM local privado sirve para un despacho de abogados?
+- Qwen3 14B es un punto de partida pequeño y Qwen3.6 27B una opción mayor con Apache 2.0, que Ollama indica en unos 18 GB. PromptQuorum no ha probado ninguno con documentos legales: compáralos con archivos no sensibles y revisa cada respuesta.
+- ¿Ollama envía datos a alguna parte cuando se ejecuta en local?
+- Ollama afirma que no ve tus prompts ni tus datos en ejecución local. Sus modelos en la nube y la búsqueda web son otra cosa y se desactivan con OLLAMA_NO_CLOUD=1. Las apps de escritorio siguen descargando actualizaciones.
+- [Apple: Mac Studio](https://www.apple.com/es/shop/buy-mac/mac-studio)
+- [45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)
+- [Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)
+- [Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)
+- [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+- [Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)
+- [Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)
+- [Llama 4](https://www.llama.com/llama4/use-policy/)
+- [Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [NVIDIA GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)
+- [Comparativa de licencias de LLM locales](/prompt-bites/best-local-llm-license-comparison) — qué permite cada licencia
+- <strong>Qwen3 14B dans Ollama, cloud désactivé, sur station RTX 4090 ou Mac Studio 32 Go+.</strong> Les documents sont alors traités sur votre propre machine. Cela ne suffit pas à vous rendre conforme.
+- Meilleur choix : station RTX 4090 ou Mac Studio, fonctions cloud désactivées
+- Modèles Ollama et licences
+- Réglages et vérifications
+- Une station RTX 4090 24 Go ou un Mac Studio avec 32 Go+ de mémoire unifiée, exécutant Qwen3 14B avec les fonctions cloud d\'Ollama désactivées, est la configuration que nous suggérons (non testée par nous sur des documents juridiques ou médicaux) — les documents sont traités sur votre propre machine
+- Matériel : station RTX 4090 24 Go ou Mac Studio 32 Go+ de mémoire unifiée — les deux conviennent à un modèle 14B performant (un modèle de classe 32B demande 48 Go ou plus sur le Mac, car macOS et les autres applications utilisent aussi de la mémoire).
+- Logiciel : Ollama avec les fonctions cloud désactivées, les prompts sont traités sur votre propre machine.
+- Logiciel : Ollama avec les fonctions cloud désactivées, les prompts sont traités sur votre propre machine
+- Meilleur choix : station RTX 4090 ou Mac Studio, fonctions cloud désactivées
+- <strong>Pour le travail sur des documents juridiques et médicaux, le bon matériel est soit une station de travail RTX 4090 24 Go, soit un Mac Studio avec 32 Go ou plus de mémoire unifiée — les deux accueillent un modèle performant comme Qwen3 14B (sur un Mac, un modèle de classe 32B demande 48 Go ou
+- Apple a renouvelé la gamme Mac Studio. Sur [l\'Apple Store français](https://www.apple.com/fr/shop/buy-mac/mac-studio), le Mac Studio M5 Max démarre à 2 999 € et le Mac Studio M5 Ultra à 6 599 € (vérifié le 19 décembre 2026). Le M5 Max monte jusqu\'à 128 Go de mémoire unifiée et le M5 Ultra jusqu\'à
+- L\'exécution locale est une étape nécessaire, pas une solution de conformité complète. La loi HIPAA (pour l\'usage médical) et les protections du secret professionnel avocat-client (pour l\'usage juridique) comportent toutes deux des exigences en matière de contrôles d\'accès, de journalisation d\'a
+- Une station RTX 4090 est généralement l\'option la plus rapide pour une taille de modèle donnée et dispose de l\'écosystème logiciel le plus mature pour des tâches comme le fine-tuning local sur votre propre ensemble de documents. Un Mac Studio est plus silencieux, plus économe en énergie pour un us
+- La RTX 4090 est une carte GeForce de la génération précédente. La [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), plus récente, dispose de 32 Go de mémoire contre 24 Go pour la [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). P
+- Quels modèles Ollama pour le droit ou la santé, et sous quelle licence
+- 18 Go dans Ollama / tient sur 24 Go
+- Conditions Google HAI-DEF
+- Usage clinique : autorisation possible
+- Non accordé aux acteurs de l\'UE
+- La licence détermine si vous pouvez utiliser un modèle pour des dossiers clients ou patients : lisez-la d\'abord. MedGemma est soumis aux [conditions Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) de Google, qui comportent une liste d\'usages in
+- Une licence ouverte ne dit rien de la fiabilité. PromptQuorum n\'a testé aucun de ces modèles sur des documents juridiques ou médicaux : essayez-les d\'abord sur vos propres fichiers non sensibles.
+- Réglages et vérifications avant toute donnée client ou patient
+- En France, le secret professionnel s\'ajoute au RGPD. La [CNIL](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative) estime que lorsque des données personnelles ou une documentation sensible sont fournies au système, il semble généralement plus opport
+- Désactivez les fonctions cloud d\'Ollama (`OLLAMA_NO_CLOUD=1`). Les modèles cloud et la recherche web envoient des données hors de la machine ([FAQ Ollama](https://docs.ollama.com/faq)).
+- Laissez Ollama sur son adresse par défaut, 127.0.0.1. Si des collègues doivent y accéder, ajoutez des comptes avec les mêmes droits par client ou par patient que sur les dossiers.
+- Si vous interrogez des dossiers entiers, la couche de recherche doit respecter ces mêmes droits.
+- Vérifiez chaque résumé et chaque référence sur le document source. Un modèle local peut omettre une clause ou inventer une jurisprudence.
+- Information technique générale, ni conseil juridique ni avis médical. L\'exécution locale ne suffit pas à vous rendre conforme au RGPD, à la HIPAA ou au secret professionnel.
+- Quel LLM local privé pour un cabinet d\'avocats ?
+- Qwen3 14B est un petit point de départ, Qwen3.6 27B une option plus grande sous Apache 2.0, indiquée à environ 18 Go par Ollama. PromptQuorum n\'a testé aucun des deux sur des documents juridiques : comparez-les sur vos fichiers non sensibles et vérifiez chaque réponse.
+- Ollama envoie-t-il des données quand il tourne en local ?
+- Ollama indique ne voir ni vos prompts ni vos données en exécution locale. Ses modèles cloud et la recherche web sont à part et peuvent être désactivés avec OLLAMA_NO_CLOUD=1. Les applications de bureau téléchargent toujours les mises à jour.
+- [Apple: Mac Studio](https://www.apple.com/fr/shop/buy-mac/mac-studio)
+- [45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)
+- [Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)
+- [Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)
+- [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+- [Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)
+- [Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)
+- [Llama 4](https://www.llama.com/llama4/use-policy/)
+- [Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [NVIDIA GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)
+- [CNIL](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative)
+- [Comparatif des licences de LLM locaux](/prompt-bites/best-local-llm-license-comparison) — ce que chaque licence autorise
+- 2026年版 法務・医療向けローカルLLM構成ガイド
+- <strong>RTX 4090 24GBワークステーションか、32GB以上の統合メモリを持つMac Studioで、Qwen3 14BのようなモデルをOllamaのクラウド機能を無効にして実行することで、秘匿特権のある法務文書やPHI(保護対象保健情報)を一切のサードパーティ製クラウドAPIから遠ざけられます。</strong>ローカルでの実行はコンプライアンスにとって必要条件ですが十分条件ではありません — 具体的な法的・規制上の義務に見合ったディスク暗号化、アクセス制御、監査ログと組み合わせる必要があります。
+- ベストピック: RTX 4090ワークステーションまたはMac Studio、クラウド機能はオフ
+- RTX 4090 24GBワークステーションか32GB以上の統合メモリを持つMac Studioで、Qwen3 14BをOllamaのクラウド機能を無効にして実行する構成を推奨します（当サイトは法務・医療文書では検証していません）— 文書は自分の端末で処理されます。暗号化とアクセス制御を組み合わせてください。ローカルで実行するだけでは自動的にコンプライアンスを満たすわけではありません。
+- ハードウェア: RTX 4090 24GBワークステーションか32GB以上の統合メモリを持つMac Studio — どちらも14Bクラスの高性能モデルを収めます（macOSや他のアプリもメモリを使うため、32BクラスはMacでは48GB以上が必要です）。
+- ソフトウェア: クラウド機能を無効にしたOllama。プロンプトは自分の端末で処理されます。
+- ソフトウェア: クラウド機能を無効にしたOllama。プロンプトは自分の端末で処理されます
+- ベストピック: RTX 4090ワークステーションまたはMac Studio、クラウド機能はオフ
+- <strong>法務・医療文書作業には、正しいハードウェアはRTX 4090 24GBワークステーションか、32GB以上の統合メモリを持つMac Studioのどちらかです — どちらもQwen3 14Bのような高性能モデルを収め（macOSや他のアプリもメモリを使うため、32BクラスはMacでは48GB以上が必要）、クラウド機能を無効にしたOllamaで実行できます。</strong>推論を完全に自己所有のハードウェア上に保つことで、秘匿特権のある弁護士・依頼者間の通信やPHI(保護対象保健情報)がモデルからサードパーティ製APIへ送られなくなり、これらの専門職種にとってクラウドAIサービス
+- AppleはMac Studioのラインナップを刷新しました。[Apple日本公式ストア](https://www.apple.com/jp/shop/buy-mac/mac-studio)では、Mac Studio M5 Maxは¥419,800から、M5 Ultraは¥949,800からです（2026年12月19日確認）。統合メモリはM5 Maxが最大128GB、M5 Ultraが最大512GBで、512GB構成は後から追加されると発表されたもので、この用途に必要な32GB以上を大きく超えます。PromptQuorumはどちらのチップも直接ベンチマークしていません。
+- RTX 4090ワークステーションは、同じモデルサイズに対して一般により高速で、自分の文書セットでのローカルファインチューニングのようなタスクに対してより成熟したソフトウェアエコシステムを持っています。Mac Studioはより静かで、常時稼働の用途に対して電力効率が高く、非常に大きなモデルを動かす必要がある場合、統合メモリはより高くスケールします(Mac Studio M5 Ultraで最大256GB、512GB構成は後から追加されると発表)。
+- RTX 4090は一世代前のGeForceカードです。後継世代の[RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)はメモリ32GB、[RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)は24GBです。新品を買う場合は、両者の価格と在庫を比べてから選んでください。
+- 依頼者や患者の業務に使えるかどうかはライセンスで決まるため、まず読んでください。MedGemmaはGoogleの[Health AI Developer Foundations利用規約](https://developers.google.com/health-ai-developer-foundations/terms)の対象で、禁止用途ポリシーがあり、臨床利用には該当する場合に規制当局の承認が必要です。Metaの[Llama 4利用ポリシー](https://www.llama.com/llama4/use-policy/)は、マルチモーダルモデルの権利をEUに拠点を置く個人や企業に与えて
+- オープンなライセンスは精度を保証しません。PromptQuorumはこれらのモデルを法務・医療文書で検証していません。まず機密でない自分のテスト用ファイルで試してください。
+- 日本では、弁護士の秘密保持義務（[弁護士法23条](https://laws.e-gov.go.jp/law/324AC1000000205)）や、医師・弁護士などに適用される秘密漏示罪（[刑法134条](https://laws.e-gov.go.jp/law/140AC0000000045)）があります。医療機関は厚生労働省の[医療情報システムの安全管理に関するガイドライン 第7.0版](https://www.mhlw.go.jp/stf/shingi/0000516275_00006.html)も確認してください。
+- Ollamaのクラウド機能を無効にします（`OLLAMA_NO_CLOUD=1`）。クラウドモデルとウェブ検索はデータを端末の外へ送ります（[Ollama FAQ](https://docs.ollama.com/faq)）。
+- Ollamaは既定のアドレス127.0.0.1のままにします。同僚と共有する場合は利用者アカウントを設け、ファイルと同じ依頼者・患者単位の権限をかけます。
+- 記録全体を検索する場合は、検索の仕組みも同じアクセス権限を守る必要があります。
+- 要約や引用は必ず原文と照合します。ローカルモデルは条項を見落としたり、存在しない判例を作ったりすることがあります。
+- 一般的な技術情報であり、法律や医療の助言ではありません。ローカルで実行するだけでは、GDPR、HIPAA、守秘義務への適合にはなりません。
+- 法律事務所向けのプライベートなローカルLLMは何がよいですか?
+- Qwen3 14Bは小さめの出発点で、Qwen3.6 27BはApache 2.0のより大きな選択肢です（Ollamaの表示で約18GB）。PromptQuorumはどちらも法務文書で検証していません。機密でないファイルで比べ、出力は必ず確認してください。
+- Ollamaはローカル実行中にデータを外部へ送りますか?
+- Ollamaは、ローカル実行ではプロンプトやデータを閲覧しないと説明しています。クラウドモデルとウェブ検索は別で、OLLAMA_NO_CLOUD=1で無効化できます。デスクトップアプリは更新を引き続きダウンロードします。
+- [Apple: Mac Studio](https://www.apple.com/jp/shop/buy-mac/mac-studio)
+- [45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)
+- [Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)
+- [Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)
+- [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+- [Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)
+- [Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)
+- [Llama 4](https://www.llama.com/llama4/use-policy/)
+- [Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [NVIDIA GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)
+- [弁護士法](https://laws.e-gov.go.jp/law/324AC1000000205)
+- [刑法](https://laws.e-gov.go.jp/law/140AC0000000045)
+- [医療情報システムの安全管理に関するガイドライン 第7.0版](https://www.mhlw.go.jp/stf/shingi/0000516275_00006.html)
+- [ローカルLLMのライセンス比較](/prompt-bites/best-local-llm-license-comparison) — 各ライセンスで許されること
+- <strong>32GB 이상 통합 메모리를 갖춘 RTX 4090 24GB 워크스테이션이나 Mac Studio에서 Qwen3 14B 같은 모델을 클라우드 기능을 끈 Ollama로 구동하면, 특권이 있는 법률 문서와 PHI(보호되는 건강 정보)가 서드파티 클라우드 API로 전송되지 않습니다.</strong> 로컬 실행은 필요하지만 그 자체로 충분한 규정 준수 조건은 아닙니다 — 구체적인 법률 또는 규제 의무에 맞는 디스크 암호화, 접근 통제, 감사 로깅과 함께 사용해야 합니다.
+- 최적의 선택: RTX 4090 워크스테이션 또는 Mac Studio, 클라우드 기능 끄기
+- 32GB 이상 통합 메모리를 갖춘 RTX 4090 24GB 워크스테이션이나 Mac Studio에서 Qwen3 14B를 Ollama 클라우드 기능을 끄고 구동하는 구성을 권합니다(저희가 법률·의료 문서로 시험하지는 않았습니다) — 문서는 사용자 기기에서 처리됩니다. 암호화와 접근 통제를 함께 사용하십시오. 로컬 실행만으로 자동으로 규정을 준수하는 것은 아닙니다.
+- 하드웨어: RTX 4090 24GB 워크스테이션이나 Mac Studio 32GB 이상 통합 메모리 — 둘 다 유능한 14B 모델에 맞습니다(32B급 모델은 macOS와 다른 앱도 메모리를 쓰므로 Mac에서는 48GB 이상이 필요합니다).
+- 소프트웨어: 클라우드 기능을 끈 Ollama. 프롬프트는 사용자 기기에서 처리됩니다.
+- 소프트웨어: 클라우드 기능을 끈 Ollama. 프롬프트는 사용자 기기에서 처리됩니다
+- 최적의 선택: RTX 4090 워크스테이션 또는 Mac Studio, 클라우드 기능 끄기
+- <strong>법률 및 의료 문서 작업에는 RTX 4090 24GB 워크스테이션이나 32GB 이상 통합 메모리를 갖춘 Mac Studio가 올바른 하드웨어이며, 둘 다 Qwen3 14B 같은 유능한 모델을 수용하며(Mac에서 32B급 모델은 macOS와 다른 앱도 메모리를 쓰므로 48GB 이상이 필요합니다), 클라우드 기능을 끈 Ollama에서 실행됩니다.</strong> 추론을 전적으로 소유한 하드웨어에서 유지하면 특권이 있는 변호사-의뢰인 커뮤니케이션이나 PHI(보호되는 건강 정보)가 모델이 서드파티 API로 전송하지 않게 되어
+- Apple은 Mac Studio 라인업을 새로 출시했습니다. [Apple 한국 스토어](https://www.apple.com/kr/shop/buy-mac/mac-studio) 기준 Mac Studio M5 Max는 ₩4,290,000부터, Mac Studio M5 Ultra는 ₩9,490,000부터입니다(2026년 12월 19일 확인). 통합 메모리는 M5 Max가 최대 128GB, M5 Ultra가 최대 512GB이며, 512GB 구성은 추후 추가되는 구성으로 발표된 것으로 이 용도에 필요한 32GB 이상을 크게 넘습니다. Pr
+- RTX 4090은 이전 세대 GeForce 카드입니다. 최신 [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)은 32GB, [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)은 24GB 메모리를 갖추고 있습니다. 새 제품을 산다면 4090을 고르기 전에 두 카드의 가격과 재고를 비교하십시오.
+- 법률·의료 업무용 Ollama 모델과 라이선스
+- Ollama 18GB / 24GB GPU에 적합
+- 의뢰인이나 환자 업무에 모델을 쓸 수 있는지는 라이선스가 정하므로 먼저 읽어야 합니다. MedGemma는 Google의 [Health AI Developer Foundations 약관](https://developers.google.com/health-ai-developer-foundations/terms)을 따르며, 금지 용도 정책이 있고 임상 사용에는 해당하는 경우 규제 당국의 승인이 필요합니다. Meta의 [Llama 4 사용 정책](https://www.llama.com/llama4/use-policy/)은 EU에 거주하거나
+- 개방형 라이선스는 정확도를 보장하지 않습니다. PromptQuorum은 이 모델들을 법률·의료 문서로 시험하지 않았습니다. 먼저 민감하지 않은 자체 테스트 파일로 확인하십시오.
+- 한국에서는 변호사의 비밀유지의무([변호사법 제26조](https://www.law.go.kr/법령/변호사법)), 의료인의 정보 누설 금지([의료법 제19조](https://www.law.go.kr/법령/의료법)), 건강 정보 등 민감정보의 처리 제한([개인정보 보호법 제23조](https://www.law.go.kr/법령/개인정보보호법))이 함께 적용될 수 있습니다.
+- Ollama의 클라우드 기능을 끄십시오(`OLLAMA_NO_CLOUD=1`). 클라우드 모델과 웹 검색은 데이터를 기기 밖으로 보냅니다([Ollama FAQ](https://docs.ollama.com/faq)).
+- Ollama는 기본 주소인 127.0.0.1을 유지하십시오. 동료와 함께 쓰려면 사용자 계정을 두고, 파일과 같은 의뢰인·환자별 권한을 적용하십시오.
+- 기록 전체를 검색한다면 검색 계층도 같은 접근 권한을 지켜야 합니다.
+- 모든 요약과 인용은 원문과 대조하십시오. 로컬 모델은 조항을 놓치거나 존재하지 않는 판례를 만들어낼 수 있습니다.
+- 일반적인 기술 정보이며 법률 자문이나 의학적 조언이 아닙니다. 로컬 실행만으로는 GDPR, HIPAA, 직업상 비밀유지 의무를 준수하게 되지 않습니다.
+- 로펌에 적합한 프라이빗 로컬 LLM은 무엇입니까?
+- Qwen3 14B는 작은 출발점이고, Qwen3.6 27B는 Apache 2.0의 더 큰 선택지로 Ollama 표기 약 18GB입니다. PromptQuorum은 두 모델 모두 법률 문서로 시험하지 않았습니다. 민감하지 않은 파일로 비교하고 모든 출력을 확인하십시오.
+- Ollama는 로컬에서 실행할 때 데이터를 외부로 보냅니까?
+- Ollama는 로컬 실행 시 프롬프트와 데이터를 보지 않는다고 밝힙니다. 클라우드 모델과 웹 검색은 별개이며 OLLAMA_NO_CLOUD=1로 끌 수 있습니다. 데스크톱 앱은 업데이트를 계속 내려받습니다.
+- [Apple: Mac Studio](https://www.apple.com/kr/shop/buy-mac/mac-studio)
+- [45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)
+- [Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)
+- [Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)
+- [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+- [Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)
+- [Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)
+- [Llama 4](https://www.llama.com/llama4/use-policy/)
+- [Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [NVIDIA GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)
+- [변호사법](https://www.law.go.kr/법령/변호사법)
+- [의료법](https://www.law.go.kr/법령/의료법)
+- [개인정보 보호법](https://www.law.go.kr/법령/개인정보보호법)
+- [로컬 LLM 라이선스 비교](/prompt-bites/best-local-llm-license-comparison) — 라이선스별 허용 범위
+- LLM local para privacidade jurídica e médica 2026
+- <strong>Qwen3 14B no Ollama, sem recursos de nuvem, em uma RTX 4090 ou um Mac Studio de 32 GB+.</strong> Os documentos são processados no seu próprio computador. Isso sozinho não garante conformidade.
+- Melhor Escolha: Workstation RTX 4090 ou Mac Studio, com os Recursos em Nuvem Desativados
+- Modelos do Ollama e licenças
+- Configuração e conferências
+- Uma workstation RTX 4090 24GB ou um Mac Studio com 32GB+ de memória unificada, rodando o Qwen3 14B com os recursos de nuvem do Ollama desativados, é a configuração que sugerimos (não testada por nós com documentos jurídicos ou médicos) — os documentos são processados no seu próprio computador. Combi
+- Hardware: workstation RTX 4090 24GB ou Mac Studio com 32GB+ de memória unificada — ambos comportam um modelo capaz de 14B (um modelo da classe 32B exige 48 GB ou mais no Mac, porque o macOS e outros apps também precisam de memória).
+- Software: Ollama com os recursos de nuvem desativados, para que os prompts sejam processados no seu próprio computador.
+- Software: Ollama com os recursos de nuvem desativados, para que os prompts sejam processados no seu próprio computador
+- Melhor Escolha: Workstation RTX 4090 ou Mac Studio, com os Recursos em Nuvem Desativados
+- <strong>Para trabalho com documentos jurídicos e médicos, o hardware certo é uma workstation RTX 4090 24 GB ou um Mac Studio com 32 GB ou mais de memória unificada — ambos comportam um modelo capaz como o Qwen3 14B (no Mac, um modelo da classe 32B exige 48 GB ou mais, porque o macOS e outros apps ta
+- A Apple renovou a linha Mac Studio. Na [Apple Store Brasil](https://www.apple.com/br/shop/buy-mac/mac-studio), o Mac Studio M5 Max parte de R$ 30.999 e o Mac Studio M5 Ultra de R$ 69.999 (conferido em 19 de dezembro de 2026). O M5 Max vai até 128 GB de memória unificada e o M5 Ultra até 512 GB; a op
+- Uma workstation RTX 4090 é geralmente a opção mais rápida para um determinado tamanho de modelo e tem o ecossistema de software mais maduro para tarefas como fine-tuning local no seu próprio conjunto de documentos. Um Mac Studio é mais silencioso, mais eficiente em energia para uso sempre ligado, e 
+- A RTX 4090 é uma placa de vídeo GeForce da geração anterior. A [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/), mais nova, tem 32 GB de memória contra 24 GB da [RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/). Se for comprar nova
+- Quais modelos do Ollama usar no direito ou na saúde, e sob qual licença
+- 18 GB no Ollama / cabe em 24 GB
+- Uso clínico: pode exigir autorização
+- Não concedida a usuários da UE
+- A licença define se você pode usar um modelo com dados de clientes ou pacientes, então leia-a primeiro. O MedGemma segue os [termos da Health AI Developer Foundations](https://developers.google.com/health-ai-developer-foundations/terms) do Google, que trazem uma política de usos proibidos e exigem a
+- Uma licença aberta não diz nada sobre precisão. A PromptQuorum não testou nenhum desses modelos com documentos jurídicos ou médicos; teste primeiro com arquivos seus que não sejam sensíveis.
+- O que configurar e conferir antes de usar dados reais
+- No Brasil, o sigilo profissional de advogados e médicos se soma à [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm), que trata dados de saúde como dados sensíveis. Verifique também as regras da OAB e do CFM antes de usar dados reais.
+- Desative os recursos de nuvem do Ollama (`OLLAMA_NO_CLOUD=1`). Modelos na nuvem e busca na web enviam dados para fora do computador ([FAQ do Ollama](https://docs.ollama.com/faq)).
+- Mantenha o Ollama no endereço padrão, 127.0.0.1. Se colegas precisarem de acesso, adicione contas com as mesmas permissões por cliente ou paciente que os arquivos já têm.
+- Se você pesquisar processos ou prontuários inteiros, a camada de busca também precisa respeitar essas permissões.
+- Confira cada resumo e cada citação no documento original. Um modelo local pode deixar passar uma cláusula ou inventar uma jurisprudência.
+- Informação técnica geral, não é aconselhamento jurídico nem médico. Rodar um modelo localmente não torna você, por si só, conforme com a LGPD, a HIPAA ou o sigilo profissional.
+- Qual LLM local e privado serve para um escritório de advocacia?
+- O Qwen3 14B é um ponto de partida pequeno e o Qwen3.6 27B uma opção maior com Apache 2.0, listada pelo Ollama com cerca de 18 GB. A PromptQuorum não testou nenhum deles com documentos jurídicos: compare com arquivos não sensíveis e confira cada resposta.
+- O Ollama envia dados para algum lugar quando roda localmente?
+- O Ollama afirma não ver seus prompts nem seus dados na execução local. Os modelos na nuvem e a busca na web são outra coisa e podem ser desativados com OLLAMA_NO_CLOUD=1. Os apps de desktop continuam baixando atualizações.
+- [Apple: Mac Studio](https://www.apple.com/br/shop/buy-mac/mac-studio)
+- [45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)
+- [Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)
+- [Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)
+- [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+- [Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)
+- [Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)
+- [Llama 4](https://www.llama.com/llama4/use-policy/)
+- [Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [NVIDIA GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)
+- [LGPD (Lei 13.709/2018)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
+- [Comparação de licenças de LLM local](/prompt-bites/best-local-llm-license-comparison) — o que cada licença permite
+- <strong>RTX 4090 24 GB 工作站或配备 32 GB 以上统一内存的 Mac Studio，通过关闭云功能的 Ollama 运行 Qwen3 14B 等模型，可使受保护的法律文档和 PHI（受保护健康信息）不接触任何第三方云端 API。</strong>本地运行是合规的必要条件而非充分条件——还必须搭配符合你具体法律或监管义务的磁盘加密、访问控制和审计日志。
+- 最佳选择：RTX 4090 工作站或 Mac Studio，关闭云功能
+- RTX 4090 24GB 工作站或配备 32GB+ 统一内存的 Mac Studio，在关闭 Ollama 云功能的情况下运行 Qwen3 14B，是我们建议的配置（我们未在法律或医疗文档上测试）——文档在你自己的机器上处理。请搭配加密和访问控制；仅仅本地运行并不自动等于合规。
+- 硬件：RTX 4090 24GB 工作站或 Mac Studio 32GB+ 统一内存——两者都能容纳能力强大的 14B 模型（32B 级模型在 Mac 上需要 48 GB 以上，因为 macOS 和其他应用也需要内存）。
+- 软件：关闭云功能的 Ollama，提示词在你自己的机器上处理。
+- 软件：关闭云功能的 Ollama，提示词在你自己的机器上处理
+- 最佳选择：RTX 4090 工作站或 Mac Studio，关闭云功能
+- <strong>对于法律和医疗文档工作，正确的硬件是 RTX 4090 24 GB 工作站或配备 32 GB 以上统一内存的 Mac Studio——两者都能容纳如 Qwen3 14B 这样能力强大的模型（在 Mac 上，32B 级模型需要 48 GB 以上，因为 macOS 和其他应用也需要内存），通过关闭云功能的 Ollama 运行。</strong>将推理完全保留在自有硬件上，意味着受保护的律师-客户通信或 PHI（受保护健康信息）不会被模型发送到第三方 API,解决了云端 AI 服务给这些行业带来的核心「数据是否离开我的掌控」问题。
+- Apple 已于 2026 年 8 月更新 Mac Studio 系列。在 [Apple 美国商店](https://www.apple.com/shop/buy-mac/mac-studio)，Mac Studio M5 Max 起售价 $2,499，M5 Ultra 起售价 $5,499（2026 年 12 月 19 日核对）。M5 Max 最高支持 128 GB 统一内存，M5 Ultra 最高 512 GB；512 GB 选项公布为后续增加的配置，远超本场景所需的 32 GB 以上。PromptQuorum 并未直接对这两款芯片进行基准测试。
+- 对于给定的模型规模，RTX 4090 工作站通常速度更快，并且在本地针对自有文档集进行微调等任务上拥有更成熟的软件生态。Mac Studio 更安静，长期开机使用时能效更高，其统一内存扩展性更高（Mac Studio M5 Ultra 最高可达 256GB，512GB 配置公布为后续增加），适合需要运行超大模型的情况。
+- RTX 4090 是上一代 GeForce 显卡。更新的 [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) 配备 32 GB 显存，[RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/) 为 24 GB。如购买新卡，请先比较两者的价格和货源再决定是否选 4090。
+- Ollama 中 18 GB / 适合 24 GB 显卡
+- 能否把某个模型用于客户或患者业务由许可决定，请先阅读。MedGemma 适用 Google 的 [Health AI Developer Foundations 条款](https://developers.google.com/health-ai-developer-foundations/terms)，其中有禁止用途政策，且在适用情况下临床使用需要监管批准。Meta 的 [Llama 4 使用政策](https://www.llama.com/llama4/use-policy/)不向居住地或主要营业地在欧盟的个人和公司授予其多模态模型的权利。
+- 开放许可并不代表准确。PromptQuorum 未在法律或医疗文档上测试过这些模型，请先用不敏感的自有测试文件试用。
+- 在中国大陆，[《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html)将医疗健康信息列为敏感个人信息；律师和医生另有各自的保密义务。
+- 关闭 Ollama 的云功能（`OLLAMA_NO_CLOUD=1`）。云端模型和网页搜索会把数据发送到本机之外（[Ollama FAQ](https://docs.ollama.com/faq)）。
+- 保持 Ollama 的默认地址 127.0.0.1。如需同事访问，请增加用户账户，并按客户或患者设置与原文件相同的权限。
+- 如果要检索整套案卷或病历，检索层也必须遵守这些访问权限。
+- 每份摘要和引文都要对照原文核对。本地模型可能漏掉条款，也可能编造案例。
+- 本文为一般性技术信息，不构成法律或医疗建议。仅在本地运行并不会让你自动符合 GDPR、HIPAA 或职业保密要求。
+- Qwen3 14B 是较小的起点，Qwen3.6 27B 是更大的 Apache 2.0 选项，Ollama 标示约 18 GB。PromptQuorum 未在法律文档上测试过两者：请用不敏感的文件比较，并核对每一项输出。
+- Ollama 表示本地运行时看不到你的提示词和数据。其云端模型和网页搜索另当别论，可用 OLLAMA_NO_CLOUD=1 关闭。桌面应用仍会下载更新。
+- [Apple: Mac Studio](https://www.apple.com/shop/buy-mac/mac-studio)
+- [45 CFR 164.502(e), HIPAA](https://www.ecfr.gov/current/title-45/section-164.502)
+- [Qwen3 14B](https://huggingface.co/Qwen/Qwen3-14B/blob/main/LICENSE)
+- [Qwen3.6 27B](https://huggingface.co/Qwen/Qwen3.6-27B/blob/main/LICENSE)
+- [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)
+- [Gemma 4](https://ai.google.dev/gemma/docs/gemma_4_license)
+- [Health AI Developer Foundations (MedGemma)](https://developers.google.com/health-ai-developer-foundations/terms)
+- [Llama 4](https://www.llama.com/llama4/use-policy/)
+- [Ollama: Qwen3.6](https://ollama.com/library/qwen3.6/tags)
+- [Ollama FAQ](https://docs.ollama.com/faq)
+- [NVIDIA GeForce RTX 4090](https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/)
+- [NVIDIA GeForce RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/)
+- [《个人信息保护法》](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html)
+- [本地 LLM 许可对比](/prompt-bites/best-local-llm-license-comparison) — 各许可允许什么
