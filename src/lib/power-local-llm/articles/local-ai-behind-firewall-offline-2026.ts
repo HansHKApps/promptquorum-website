@@ -110,10 +110,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'After transferring files to the offline machine:',
         numberedItems: [
           'Copy the model folder (`models`, not the whole `~/.ollama` directory, which also holds your private key) to the offline host.',
-          'Install Ollama on Linux from the archive: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (your `tar` needs zstd support). On macOS and Windows run the installer you transferred.',
+          'Install Ollama on Linux from the archive: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (your `tar` needs zstd support). On macOS and Windows run the installer you transferred. A manual archive install creates no systemd service; add the unit file from the Ollama Linux docs if you want one.',
           'Point Ollama at the files: `export OLLAMA_MODELS=/path/to/models`. For the Linux service use `sudo systemctl edit ollama.service`, add the variable as an `Environment=` line, and give the `ollama` user access to the folder.',
-          'Switch off cloud features with `OLLAMA_NO_CLOUD=1`, or set `"disable_ollama_cloud": true` in `~/.ollama/server.json`. The log then shows "Ollama cloud disabled: true".',
-          'Start the server with `ollama serve` or restart the service. Without that setting the server can try to reach ollama.com for model recommendations, and the macOS and Windows apps check for updates.',
+          'Switch off cloud features with `OLLAMA_NO_CLOUD=1`, or set `"disable_ollama_cloud": true` in `~/.ollama/server.json`. The log then shows "Ollama cloud disabled: true". For the Linux service, add it as an `Environment=` line too; an `export` in your shell does not reach the service.',
+          'Start the server with `ollama serve` or restart the service. Without that setting the server can try to reach ollama.com for model recommendations, and the macOS and Windows apps check for updates. This setting does not stop those update checks; only a firewall block does.',
           'Test with the network unplugged: `ollama list`, then `ollama run qwen3:14b`.',
           'Check connections with `sudo ss -tnp | grep ollama`, and block outbound traffic from the server at the firewall as well.',
           'For LAN access, `OLLAMA_HOST=0.0.0.0:11434 ollama serve` exposes an API with no built-in authentication. Allow only trusted clients through the firewall, or keep the default `127.0.0.1` and use an SSH tunnel: `ssh -L 11434:localhost:11434 user@server`.',
@@ -136,7 +136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nasStorage: {
         id: 'nas-storage',
         title: 'NAS Storage Sizing for Offline Model Libraries',
-        content: 'A small team\'s library usually holds a few models in several sizes. The three Qwen3 models below add up to about 35 GB in Q4_K_M, so capacity is rarely the limit; versions and backups are. Download sizes are from the Ollama library on 19 December 2026; VRAM figures are rough estimates.',
+        content: 'A small team\'s library usually holds a few models in several sizes. The three Qwen3 models below add up to about 35 GB in Q4_K_M, so capacity is rarely the limit; versions and backups are. Download sizes are from the Ollama library on 19 December 2026; VRAM figures are rough estimates. The nomic-embed-text size is the default F16 file.',
         columns: ['Model', 'Q4_K_M Size', 'Q8_0 Size', 'VRAM (estimate)'],
         rows: [
           {
@@ -175,7 +175,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'China Data Security Law and Generative AI Rules',
         content: 'If you operate in China, local inference keeps prompts away from external model providers, but it does not by itself make a deployment compliant. Check your situation with a qualified adviser.',
         items: [
-          '**Data export:** Article 31 of the [Data Security Law](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html) deals with sending important data abroad: critical information infrastructure operators follow the Cybersecurity Law, other handlers follow rules from the CAC and other authorities. It is not a general rule that all data must be stored in China.',
+          '**Data export:** Article 31 of the [Data Security Law](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html) deals with sending important data abroad: critical information infrastructure operators follow the Cybersecurity Law, other handlers follow rules from the CAC and other authorities. It is not a general rule that all data must be stored in China. Critical information infrastructure operators are a separate case: the Cybersecurity Law requires them to store personal information and important data collected in China inside China.',
           '**Internal use:** Article 2 of the [Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) says they do not apply to organisations that develop or use generative AI without offering it to the public in China.',
           '**Public-facing services:** Article 17 requires a security assessment and algorithm filing for services with public-opinion or social-mobilisation capacity.',
           '**Model records:** Write down model name, tag, source and licence for every model you transfer.',
@@ -190,7 +190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '**Embedding model:** pull `ollama pull nomic-embed-text` on the connected machine and transfer it with the rest of the model folder.',
           '**Vector store:** Chroma, Qdrant or SQLite with `sqlite-vec`. Qdrant sends anonymous usage statistics unless you disable them (`QDRANT__TELEMETRY_DISABLED=true` or `--disable-telemetry`); Chroma says it stopped collecting product telemetry in version 1.5.4.',
-          '**Document ingestion:** LangChain or LlamaIndex with wheels installed before going offline. Check which model and embedding settings your framework uses by default, since some defaults point to cloud APIs.',
+          '**Document ingestion:** LangChain or LlamaIndex with wheels installed before going offline. Check which model and embedding settings your framework uses by default, since some defaults point to cloud APIs. The flow is: embed your documents locally, retrieve the closest chunks from the local store and pass them to the local model. Point the loader at local files, not web sources.',
           '**Web interface:** for Open WebUI set `OFFLINE_MODE=true`, which also sets `HF_HUB_OFFLINE=1`, after its embedding model is already on disk.',
           '**Test:** run a full query while `sudo tcpdump -i any -n port 443` is capturing. A silent capture is a spot check, not proof, so keep the firewall block in place.',
         ],
@@ -201,7 +201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Does Ollama make any network calls when running offline?',
-            a: 'It can try to. Ollama\'s server can request model recommendations from ollama.com, and the macOS and Windows apps check for updates. Set `OLLAMA_NO_CLOUD=1` and block outbound traffic at the firewall; a model already on disk does not need a connection to answer.',
+            a: 'It can try to. Ollama\'s server can request model recommendations from ollama.com, and the macOS and Windows apps check for updates. The setting below does not stop those update checks; only the firewall block does. Set `OLLAMA_NO_CLOUD=1` and block outbound traffic at the firewall; a model already on disk does not need a connection to answer.',
           },
           {
             q: 'Why can\'t our firewall catch AI tools running locally on laptops?',
@@ -396,7 +396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Modelldateien**: auf dem verbundenen Rechner mit `ollama pull qwen3:14b` laden.',
           '**Tokenizer und Chat-Template**: GGUF-Dateien enthalten sie in der Regel, und Ollama speichert sein Template mit dem Modell. Senden Sie trotzdem offline einen Testprompt.',
           '**llama.cpp-Build** (falls genutzt): Archiv für Betriebssystem und GPU von der [Release-Seite von llama.cpp](https://github.com/ggml-org/llama.cpp/releases). Die Binärdateien hängen an den Builds mit b-Nummer.',
-          '**Embedding-Modell** (für Offline-RAG): `ollama pull nomic-embed-text`. Wenn Sie Open WebUI nutzen, laden Sie auch dessen Embedding-Modell vorab.',
+          '**Embedding-Modell** (für Offline-RAG): `ollama pull nomic-embed-text` oder `mxbai-embed-large`. Wenn Sie Open WebUI nutzen, laden Sie auch dessen Embedding-Modell vorab.',
           '**Vektorspeicher** (für Offline-RAG): Chroma, Qdrant oder SQLite mit [sqlite-vec](https://github.com/asg017/sqlite-vec). Die ältere Erweiterung sqlite-vss wird nicht mehr aktiv entwickelt.',
           '**Python-Wheels** (bei Python-Werkzeugen): auf einem Rechner mit gleichem Betriebssystem und gleicher Python-Version `pip download -r requirements.txt -d wheels`; offline dann `pip install --no-index --find-links wheels -r requirements.txt`.',
           '**Prüfsummen**: `sha256sum` vor und nach dem Transfer ausführen. Die Blob-Dateinamen von Ollama enthalten den SHA-256-Wert.',
@@ -421,10 +421,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Nach dem Dateitransfer auf die Offline-Maschine:',
         numberedItems: [
           'Den Modellordner (`models`, nicht das ganze Verzeichnis `~/.ollama`, das auch Ihren privaten Schlüssel enthält) auf den Offline-Host kopieren.',
-          'Unter Linux aus dem Archiv installieren: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (`tar` benötigt zstd-Unterstützung). Unter macOS und Windows den übertragenen Installer ausführen.',
+          'Unter Linux aus dem Archiv installieren: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (`tar` benötigt zstd-Unterstützung). Unter macOS und Windows den übertragenen Installer ausführen. Die Archiv-Installation legt keinen systemd-Dienst an; bei Bedarf die Unit-Datei aus der Linux-Dokumentation von Ollama anlegen.',
           'Modellordner angeben: `export OLLAMA_MODELS=/pfad/zu/modellen`. Beim Linux-Dienst `sudo systemctl edit ollama.service` aufrufen, die Variable als `Environment=`-Zeile eintragen und dem Benutzer `ollama` Zugriff auf den Ordner geben.',
-          'Cloud-Funktionen mit `OLLAMA_NO_CLOUD=1` oder `"disable_ollama_cloud": true` in `~/.ollama/server.json` abschalten. Das Log zeigt dann "Ollama cloud disabled: true".',
-          'Server mit `ollama serve` starten oder Dienst neu starten. Ohne diese Einstellung kann der Server bei ollama.com Modellempfehlungen abfragen, und die Apps für macOS und Windows prüfen auf Updates.',
+          'Cloud-Funktionen mit `OLLAMA_NO_CLOUD=1` oder `"disable_ollama_cloud": true` in `~/.ollama/server.json` abschalten. Das Log zeigt dann "Ollama cloud disabled: true". Beim Linux-Dienst die Variable ebenfalls als `Environment=`-Zeile eintragen; ein `export` in der Shell erreicht den Dienst nicht.',
+          'Server mit `ollama serve` starten oder Dienst neu starten. Ohne diese Einstellung kann der Server bei ollama.com Modellempfehlungen abfragen, und die Apps für macOS und Windows prüfen auf Updates. Diese Update-Prüfungen stoppt die Einstellung nicht, das leistet nur die Firewall-Sperre.',
           'Mit getrenntem Netzwerk testen: `ollama list`, danach `ollama run qwen3:14b`.',
           'Verbindungen mit `sudo ss -tnp | grep ollama` prüfen und den Ausgang zusätzlich in der Firewall sperren.',
           'Für LAN-Zugriff öffnet `OLLAMA_HOST=0.0.0.0:11434 ollama serve` eine API ohne eingebaute Anmeldung. Nur vertrauenswürdige Clients durch die Firewall lassen oder bei `127.0.0.1` bleiben und per SSH tunneln: `ssh -L 11434:localhost:11434 user@server`.',
@@ -447,7 +447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nasStorage: {
         id: 'nas-storage',
         title: 'NAS-Speicherdimensionierung für Offline-Modell-Bibliotheken',
-        content: 'Die Bibliothek eines kleinen Teams umfasst meist wenige Modelle in mehreren Größen. Die drei Qwen3-Modelle unten belegen in Q4_K_M zusammen rund 35 GB; knapp wird der Platz eher durch Versionen und Backups. Downloadgrößen laut Ollama-Bibliothek am 19. Dezember 2026; VRAM-Werte sind grobe Schätzungen.',
+        content: 'Die Bibliothek eines kleinen Teams umfasst meist wenige Modelle in mehreren Größen. Die drei Qwen3-Modelle unten belegen in Q4_K_M zusammen rund 35 GB; knapp wird der Platz eher durch Versionen und Backups. Downloadgrößen laut Ollama-Bibliothek am 19. Dezember 2026; VRAM-Werte sind grobe Schätzungen. Bei nomic-embed-text ist die Größe die der F16-Standarddatei.',
         columns: ['Modell', 'Q4_K_M-Größe', 'Q8_0-Größe', 'VRAM (Schätzung)'],
         rows: [
           {
@@ -488,7 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Datenschutzpflichten bleiben:** Rechtsgrundlage, Verzeichnis der Verarbeitungstätigkeiten (Art. 30), technische und organisatorische Maßnahmen (Art. 32) und gegebenenfalls eine Datenschutz-Folgenabschätzung (Art. 35).',
           '**Auftragsverarbeitung:** Das lokale Ausführen eines Modells schaltet keinen Dienstleister ein. Haben Dritte Zugriff, etwa bei Fernwartung oder Hosting, prüfen Sie einen Vertrag nach Art. 28.',
-          '**BSI IT-Grundschutz:** Den Server mit den passenden Bausteinen modellieren (etwa SYS.1.1 Allgemeiner Server, unter Linux SYS.1.3). Die Installation allein belegt keine Umsetzung.',
+          '**BSI IT-Grundschutz:** Den Server mit den passenden Bausteinen modellieren (etwa SYS.1.1 Allgemeiner Server, unter Linux SYS.1.3). Die Installation allein belegt keine Umsetzung. Die Netzisolierung in der Systemdokumentation festhalten.',
           '**Netzsegment und Zugriff:** Inferenzserver in eine eigene Zone oder ein VLAN stellen, Zugriffe auf Konten beschränken und protokollieren.',
           '**Firewall-Regel:** Neue ausgehende Verbindungen des Servers sperren, Loopback und Antworten an LAN-Clients zulassen und den Test dokumentieren.',
           '**Protokollierung:** Benötigen Sie ein Revisionsprotokoll, erfassen Sie Anfragen über eine eigene Anwendung oder einen Proxy und behandeln Sie die Logs als sensible Daten.',
@@ -501,7 +501,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '**Embedding-Modell:** `ollama pull nomic-embed-text` auf dem verbundenen Rechner ausführen und mit dem Modellordner übertragen.',
           '**Vektorspeicher:** Chroma, Qdrant oder SQLite mit `sqlite-vec`. Qdrant sendet anonyme Nutzungsstatistiken, solange Sie diese nicht abschalten (`QDRANT__TELEMETRY_DISABLED=true` oder `--disable-telemetry`); Chroma erhebt laut eigener Angabe seit Version 1.5.4 keine Produkt-Telemetrie mehr.',
-          '**Dokumenten-Ingestion:** LangChain oder LlamaIndex mit vorab installierten Wheels. Prüfen Sie die Standardeinstellungen für Modell und Embeddings, denn manche zeigen auf Cloud-APIs.',
+          '**Dokumenten-Ingestion:** LangChain oder LlamaIndex mit vorab installierten Wheels. Prüfen Sie die Standardeinstellungen für Modell und Embeddings, denn manche zeigen auf Cloud-APIs. Ablauf: Dokumente lokal einbetten, die passendsten Abschnitte aus dem lokalen Speicher holen und an das lokale Modell übergeben. Den Loader auf lokale Dateien richten, nicht auf Webquellen.',
           '**Weboberfläche:** Bei Open WebUI `OFFLINE_MODE=true` setzen (setzt auch `HF_HUB_OFFLINE=1`), nachdem das Embedding-Modell lokal vorliegt.',
           '**Test:** Eine vollständige Anfrage ausführen, während `sudo tcpdump -i any -n port 443` mitschneidet. Ein leerer Mitschnitt ist eine Stichprobe und kein Beweis; die Firewall-Sperre bleibt.',
         ],
@@ -512,7 +512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Macht Ollama Netzwerkaufrufe im Offline-Betrieb?',
-            a: 'Es kann es versuchen. Der Server kann bei ollama.com Modellempfehlungen abfragen, und die Apps für macOS und Windows prüfen auf Updates. Setzen Sie `OLLAMA_NO_CLOUD=1` und sperren Sie den Ausgang in der Firewall; ein lokal vorhandenes Modell braucht zum Antworten keine Verbindung.',
+            a: 'Es kann es versuchen. Der Server kann bei ollama.com Modellempfehlungen abfragen, und die Apps für macOS und Windows prüfen auf Updates. Diese Prüfungen stoppt nur die Firewall-Sperre, nicht die Einstellung. Setzen Sie `OLLAMA_NO_CLOUD=1` und sperren Sie den Ausgang in der Firewall; ein lokal vorhandenes Modell braucht zum Antworten keine Verbindung.',
           },
           {
             q: 'Warum erkennt unsere Firewall lokale KI-Werkzeuge auf Laptops nicht?',
@@ -699,7 +699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Fichiers de modèle** : `ollama pull qwen3:14b` sur la machine connectée.',
           '**Tokeniseur et gabarit de conversation** : les fichiers GGUF les contiennent en général et Ollama enregistre son gabarit avec le modèle. Envoyez tout de même un prompt de test hors ligne.',
           '**Version llama.cpp** (si vous l\'utilisez) : archive pour votre OS et votre GPU sur la [page des versions de llama.cpp](https://github.com/ggml-org/llama.cpp/releases). Les binaires sont joints aux builds numérotés avec un b.',
-          '**Modèle d\'embedding** (RAG hors ligne) : `ollama pull nomic-embed-text`. Avec Open WebUI, téléchargez aussi son modèle d\'embedding avant la coupure.',
+          '**Modèle d\'embedding** (RAG hors ligne) : `ollama pull nomic-embed-text` ou `mxbai-embed-large`. Avec Open WebUI, téléchargez aussi son modèle d\'embedding avant la coupure.',
           '**Base vectorielle** (RAG hors ligne) : Chroma, Qdrant ou SQLite avec [sqlite-vec](https://github.com/asg017/sqlite-vec). L\'ancienne extension sqlite-vss n\'est plus activement développée.',
           '**Paquets Python** : sur une machine avec le même OS et la même version de Python, `pip download -r requirements.txt -d wheels` ; hors ligne, `pip install --no-index --find-links wheels -r requirements.txt`.',
           '**Sommes de contrôle** : `sha256sum` avant et après transfert. Les noms des blobs Ollama contiennent l\'empreinte SHA-256.',
@@ -724,10 +724,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Après transfert des fichiers sur la machine hors ligne :',
         numberedItems: [
           'Copier le dossier des modèles (`models`, pas tout `~/.ollama`, qui contient aussi votre clé privée) sur l\'hôte hors ligne.',
-          'Sous Linux, installer depuis l\'archive : `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (`tar` doit gérer zstd). Sous macOS et Windows, lancer l\'installateur transféré.',
+          'Sous Linux, installer depuis l\'archive : `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (`tar` doit gérer zstd). Sous macOS et Windows, lancer l\'installateur transféré. L’installation par archive ne crée pas de service systemd ; au besoin, ajoutez le fichier d’unité décrit dans la documentation Linux d’Ollama.',
           'Indiquer le dossier : `export OLLAMA_MODELS=/chemin/vers/modèles`. Pour le service Linux, `sudo systemctl edit ollama.service`, ajouter la variable dans une ligne `Environment=` et donner à l\'utilisateur `ollama` l\'accès au dossier.',
-          'Désactiver les fonctions cloud avec `OLLAMA_NO_CLOUD=1` ou `"disable_ollama_cloud": true` dans `~/.ollama/server.json`. Le journal affiche alors "Ollama cloud disabled: true".',
-          'Démarrer avec `ollama serve` ou redémarrer le service. Sans ce réglage, le serveur peut interroger ollama.com pour des recommandations de modèles, et les applications macOS et Windows recherchent des mises à jour.',
+          'Désactiver les fonctions cloud avec `OLLAMA_NO_CLOUD=1` ou `"disable_ollama_cloud": true` dans `~/.ollama/server.json`. Le journal affiche alors "Ollama cloud disabled: true". Pour le service Linux, ajoutez-la aussi dans une ligne `Environment=` ; un `export` dans votre shell n’atteint pas le service.',
+          'Démarrer avec `ollama serve` ou redémarrer le service. Sans ce réglage, le serveur peut interroger ollama.com pour des recommandations de modèles, et les applications macOS et Windows recherchent des mises à jour. Ce réglage n’arrête pas ces recherches de mise à jour ; seul le blocage au pare-feu le fait.',
           'Tester réseau coupé : `ollama list`, puis `ollama run qwen3:14b`.',
           'Contrôler les connexions avec `sudo ss -tnp | grep ollama` et bloquer aussi le trafic sortant au pare-feu.',
           'Pour l\'accès réseau, `OLLAMA_HOST=0.0.0.0:11434 ollama serve` expose une API sans authentification intégrée. N\'autorisez que des clients de confiance, ou restez sur `127.0.0.1` avec un tunnel SSH : `ssh -L 11434:localhost:11434 user@server`.',
@@ -750,7 +750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nasStorage: {
         id: 'nas-storage',
         title: 'Dimensionnement NAS',
-        content: 'La bibliothèque d\'une petite équipe compte souvent quelques modèles en plusieurs tailles. Les trois modèles Qwen3 ci-dessous totalisent environ 35 Go en Q4_K_M ; ce sont surtout les versions et les sauvegardes qui prennent de la place. Tailles selon la bibliothèque Ollama au 19 décembre 2026 ; VRAM à titre indicatif.',
+        content: 'La bibliothèque d\'une petite équipe compte souvent quelques modèles en plusieurs tailles. Les trois modèles Qwen3 ci-dessous totalisent environ 35 Go en Q4_K_M ; ce sont surtout les versions et les sauvegardes qui prennent de la place. Tailles selon la bibliothèque Ollama au 19 décembre 2026 ; VRAM à titre indicatif. Pour nomic-embed-text, la taille est celle du fichier F16 par défaut.',
         columns: ['Modèle', 'Taille Q4_K_M', 'Taille Q8_0', 'VRAM (estimation)'],
         rows: [
           {
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '**Modèle d\'embedding :** `ollama pull nomic-embed-text` sur la machine connectée, puis transfert avec le dossier des modèles.',
           '**Base vectorielle :** Chroma, Qdrant ou SQLite avec `sqlite-vec`. Qdrant envoie des statistiques d\'usage anonymes tant que vous ne les désactivez pas (`QDRANT__TELEMETRY_DISABLED=true` ou `--disable-telemetry`) ; Chroma indique ne plus collecter de télémétrie produit depuis la version 1.5.4.',
-          '**Ingestion des documents :** LangChain ou LlamaIndex avec les paquets installés avant la coupure. Vérifiez les réglages par défaut du modèle et des embeddings, certains visent des API cloud.',
+          '**Ingestion des documents :** LangChain ou LlamaIndex avec les paquets installés avant la coupure. Vérifiez les réglages par défaut du modèle et des embeddings, certains visent des API cloud. Le déroulé : vectoriser les documents localement, extraire les passages les plus proches de la base locale et les transmettre au modèle local. Pointez le chargeur sur des fichiers locaux, pas sur le Web.',
           '**Interface web :** pour Open WebUI, définir `OFFLINE_MODE=true` (ce qui définit aussi `HF_HUB_OFFLINE=1`) une fois le modèle d\'embedding présent sur le disque.',
           '**Test :** lancer une requête complète pendant une capture `sudo tcpdump -i any -n port 443`. Une capture vide est un contrôle ponctuel, pas une preuve : gardez le blocage au pare-feu.',
         ],
@@ -814,7 +814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ollama effectue-t-il des appels réseau en mode hors ligne ?',
-            a: 'Il peut essayer. Le serveur peut demander à ollama.com des recommandations de modèles et les applications macOS et Windows recherchent des mises à jour. Définissez `OLLAMA_NO_CLOUD=1` et bloquez le trafic sortant ; un modèle présent sur le disque n\'a pas besoin de connexion pour répondre.',
+            a: 'Il peut essayer. Le serveur peut demander à ollama.com des recommandations de modèles et les applications macOS et Windows recherchent des mises à jour. Seul le blocage au pare-feu arrête ces recherches, pas le réglage. Définissez `OLLAMA_NO_CLOUD=1` et bloquez le trafic sortant ; un modèle présent sur le disque n\'a pas besoin de connexion pour répondre.',
           },
           {
             q: 'Pourquoi notre pare-feu ne détecte-t-il pas les outils d\'IA locale sur les portables ?',
@@ -992,7 +992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**モデルファイル**：接続マシンで`ollama pull qwen3:14b`を実行。',
           '**トークナイザーとチャットテンプレート**：GGUFには通常含まれ、Ollamaはテンプレートをモデルと一緒に保存します。それでもオフラインで一度テストしてください。',
           '**llama.cppのビルド**（使う場合）：[llama.cppのリリースページ](https://github.com/ggml-org/llama.cpp/releases)でOSとGPUに合うアーカイブを選ぶ。バイナリはbで始まる番号のビルドに添付されています。',
-          '**埋め込みモデル**（オフラインRAG用）：`ollama pull nomic-embed-text`。Open WebUIを使う場合はその埋め込みモデルも先に取得。',
+          '**埋め込みモデル**（オフラインRAG用）：`ollama pull nomic-embed-text`または`mxbai-embed-large`。Open WebUIを使う場合はその埋め込みモデルも先に取得。',
           '**ベクトルストア**（オフラインRAG用）：Chroma、Qdrant、または[sqlite-vec](https://github.com/asg017/sqlite-vec)を使うSQLite。旧拡張sqlite-vssは現在活発には開発されていません。',
           '**Pythonのwheel**：同じOSとPythonバージョンの環境で`pip download -r requirements.txt -d wheels`、オフラインで`pip install --no-index --find-links wheels -r requirements.txt`。',
           '**チェックサム**：転送の前後で`sha256sum`を実行。OllamaのblobファイルはSHA-256値がファイル名に含まれます。',
@@ -1017,10 +1017,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'オフラインマシンへのファイル転送後：',
         numberedItems: [
           'モデルフォルダ（`~/.ollama`全体ではなく`models`。全体には秘密鍵も含まれます）をオフラインホストにコピー。',
-          'Linuxはアーカイブから導入：`sudo tar x -C /usr -f ollama-linux-amd64.tar.zst`（zstd対応の`tar`が必要）。macOSとWindowsは転送したインストーラーを実行。',
+          'Linuxはアーカイブから導入：`sudo tar x -C /usr -f ollama-linux-amd64.tar.zst`（zstd対応の`tar`が必要）。macOSとWindowsは転送したインストーラーを実行。アーカイブからの導入ではsystemdサービスは作られません。必要ならOllamaのLinuxドキュメントのユニットファイルを追加します。',
           'モデルの場所を指定：`export OLLAMA_MODELS=/path/to/models`。Linuxサービスでは`sudo systemctl edit ollama.service`で`Environment=`行を追加し、`ollama`ユーザーにフォルダの権限を付与。',
-          '`OLLAMA_NO_CLOUD=1`、または`~/.ollama/server.json`の`"disable_ollama_cloud": true`でクラウド機能を無効化。ログに"Ollama cloud disabled: true"と出ます。',
-          '`ollama serve`で起動、またはサービスを再起動。この設定がないとサーバーはモデルのおすすめ情報をollama.comに取りに行くことがあり、macOS・Windowsアプリは更新を確認します。',
+          '`OLLAMA_NO_CLOUD=1`、または`~/.ollama/server.json`の`"disable_ollama_cloud": true`でクラウド機能を無効化。ログに"Ollama cloud disabled: true"と出ます。Linuxサービスでは`Environment=`行にも追加します。シェルの`export`はサービスに反映されません。',
+          '`ollama serve`で起動、またはサービスを再起動。この設定がないとサーバーはモデルのおすすめ情報をollama.comに取りに行くことがあり、macOS・Windowsアプリは更新を確認します。この設定では更新確認は止まりません。止めるにはファイアウォールで遮断します。',
           'ネットワークを切断して`ollama list`、続けて`ollama run qwen3:14b`でテスト。',
           '`sudo ss -tnp | grep ollama`で接続を確認し、ファイアウォールでも外向き通信を遮断。',
           'LANから使う場合、`OLLAMA_HOST=0.0.0.0:11434 ollama serve`は認証機能のないAPIを公開します。信頼できる端末だけを許可するか、既定の`127.0.0.1`のままSSHトンネル（`ssh -L 11434:localhost:11434 user@server`）を使います。',
@@ -1043,7 +1043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nasStorage: {
         id: 'nas-storage',
         title: 'NASストレージサイジング',
-        content: '小チームのモデルライブラリは、いくつかのモデルを複数サイズで持つのが一般的です。下のQwen3の3モデルはQ4_K_Mで合計約35 GBで、容量を使うのは主に版の保管とバックアップです。サイズは2026年12月19日時点のOllamaライブラリ、VRAMはおおよその目安です。',
+        content: '小チームのモデルライブラリは、いくつかのモデルを複数サイズで持つのが一般的です。下のQwen3の3モデルはQ4_K_Mで合計約35 GBで、容量を使うのは主に版の保管とバックアップです。サイズは2026年12月19日時点のOllamaライブラリ、VRAMはおおよその目安です。nomic-embed-textのサイズは既定のF16ファイルのものです。',
         columns: ['モデル', 'Q4_K_M サイズ', 'Q8_0 サイズ', 'VRAM（目安）'],
         rows: [
           { 'モデル': 'Qwen3 8B', 'Q4_K_M サイズ': '5.2 GB', 'Q8_0 サイズ': '8.9 GB', 'VRAM（目安）': '~6 GB' },
@@ -1081,7 +1081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '**埋め込みモデル：** 接続マシンで`ollama pull nomic-embed-text`を実行し、モデルフォルダと一緒に転送。',
           '**ベクトルストア：** Chroma、Qdrant、または`sqlite-vec`を使うSQLite。Qdrantは無効化しない限り匿名の利用統計を送ります（`QDRANT__TELEMETRY_DISABLED=true`または`--disable-telemetry`）。Chromaはバージョン1.5.4以降、製品テレメトリを収集しないと説明しています。',
-          '**文書の取り込み：** 事前にwheelを入れたLangChainやLlamaIndex。モデルや埋め込みの初期設定がクラウドAPIを向く場合があるので確認します。',
+          '**文書の取り込み：** 事前にwheelを入れたLangChainやLlamaIndex。モデルや埋め込みの初期設定がクラウドAPIを向く場合があるので確認します。流れは、文書をローカルで埋め込み、ローカルのストアから近い断片を取り出し、ローカルモデルに渡す形です。読み込み元はWebではなくローカルファイルにします。',
           '**Web UI：** Open WebUIは埋め込みモデルを取得したうえで`OFFLINE_MODE=true`を設定（`HF_HUB_OFFLINE=1`も有効になります）。',
           '**テスト：** `sudo tcpdump -i any -n port 443`で記録しながら一連の問い合わせを実行。何も記録されなくても抜き取り確認にすぎないため、ファイアウォールの遮断は維持します。',
         ],
@@ -1092,7 +1092,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'オフライン実行時にOllamaはネットワーク呼び出しをしますか？',
-            a: '試みる場合があります。サーバーはモデルのおすすめ情報をollama.comに取りに行くことがあり、macOS・Windowsアプリは更新を確認します。`OLLAMA_NO_CLOUD=1`を設定し、ファイアウォールで外向き通信を遮断してください。ディスクにあるモデルの応答には接続は不要です。',
+            a: '試みる場合があります。サーバーはモデルのおすすめ情報をollama.comに取りに行くことがあり、macOS・Windowsアプリは更新を確認します。この更新確認は設定では止まらず、ファイアウォールの遮断が必要です。`OLLAMA_NO_CLOUD=1`を設定し、ファイアウォールで外向き通信を遮断してください。ディスクにあるモデルの応答には接続は不要です。',
           },
           {
             q: 'ノートPCで動くローカルAIはなぜファイアウォールで検知できないのですか？',
@@ -1267,7 +1267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**模型文件**：在联网机器上运行`ollama pull qwen3:14b`。',
           '**分词器和聊天模板**：GGUF文件通常自带，Ollama会把模板和模型一起保存。仍建议离线发一条测试提示。',
           '**llama.cpp构建包**（如使用）：在[llama.cpp发布页](https://github.com/ggml-org/llama.cpp/releases)选择对应系统和GPU的压缩包，二进制文件附在以b编号的构建版本下。',
-          '**嵌入模型**（离线RAG用）：`ollama pull nomic-embed-text`。使用Open WebUI时，也要提前下载它的嵌入模型。',
+          '**嵌入模型**（离线RAG用）：`ollama pull nomic-embed-text`或`mxbai-embed-large`。使用Open WebUI时，也要提前下载它的嵌入模型。',
           '**向量存储**（离线RAG用）：Chroma、Qdrant，或带[sqlite-vec](https://github.com/asg017/sqlite-vec)的SQLite。旧扩展sqlite-vss已不再积极开发。',
           '**Python依赖包**：在相同操作系统和Python版本的机器上执行`pip download -r requirements.txt -d wheels`，离线端执行`pip install --no-index --find-links wheels -r requirements.txt`。',
           '**校验和**：传输前后运行`sha256sum`。Ollama的blob文件名包含SHA-256摘要。',
@@ -1292,10 +1292,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '将文件传输到离线机器后：',
         numberedItems: [
           '把模型目录（`models`，不要复制整个`~/.ollama`，其中还有你的私钥）复制到离线主机。',
-          'Linux从压缩包安装：`sudo tar x -C /usr -f ollama-linux-amd64.tar.zst`（需要支持zstd的`tar`）。macOS和Windows运行传过来的安装程序。',
+          'Linux从压缩包安装：`sudo tar x -C /usr -f ollama-linux-amd64.tar.zst`（需要支持zstd的`tar`）。macOS和Windows运行传过来的安装程序。从压缩包安装不会创建systemd服务，如需服务请按Ollama的Linux文档添加单元文件。',
           '指定模型位置：`export OLLAMA_MODELS=/path/to/models`。Linux服务用`sudo systemctl edit ollama.service`添加`Environment=`行，并让`ollama`用户有权访问该目录。',
-          '用`OLLAMA_NO_CLOUD=1`，或在`~/.ollama/server.json`中设置`"disable_ollama_cloud": true`关闭云功能。日志会显示"Ollama cloud disabled: true"。',
-          '运行`ollama serve`或重启服务。如不设置，服务器可能向ollama.com请求模型推荐，macOS和Windows应用还会检查更新。',
+          '用`OLLAMA_NO_CLOUD=1`，或在`~/.ollama/server.json`中设置`"disable_ollama_cloud": true`关闭云功能。日志会显示"Ollama cloud disabled: true"。Linux服务还需把该变量写入`Environment=`行，在终端里`export`对服务无效。',
+          '运行`ollama serve`或重启服务。如不设置，服务器可能向ollama.com请求模型推荐，macOS和Windows应用还会检查更新。该设置不会停止这些更新检查，只能靠防火墙阻断。',
           '断开网络后测试：`ollama list`，再运行`ollama run qwen3:14b`。',
           '用`sudo ss -tnp | grep ollama`检查连接，并同时在防火墙阻断对外流量。',
           '局域网访问时，`OLLAMA_HOST=0.0.0.0:11434 ollama serve`会开放一个没有内置认证的API。只放行可信客户端，或保持默认的`127.0.0.1`并用SSH隧道：`ssh -L 11434:localhost:11434 user@server`。',
@@ -1318,7 +1318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nasStorage: {
         id: 'nas-storage',
         title: 'NAS存储规划',
-        content: '小团队的模型库通常包含几个不同规模的模型。下面三个Qwen3模型的Q4_K_M版本合计约35 GB，占空间的主要是多版本和备份。下载大小取自2026年12月19日的Ollama模型库，显存为粗略估计。',
+        content: '小团队的模型库通常包含几个不同规模的模型。下面三个Qwen3模型的Q4_K_M版本合计约35 GB，占空间的主要是多版本和备份。下载大小取自2026年12月19日的Ollama模型库，显存为粗略估计。nomic-embed-text的大小为默认F16文件。',
         columns: ['模型', 'Q4_K_M大小', 'Q8_0大小', '显存（估计）'],
         rows: [
           { '模型': 'Qwen3 8B', 'Q4_K_M大小': '5.2 GB', 'Q8_0大小': '8.9 GB', '显存（估计）': '~6 GB' },
@@ -1337,7 +1337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '中国《数据安全法》与生成式AI办法',
         content: '本地推理不会把提示词发给外部模型厂商，但仅凭这一点并不代表部署合规。具体情况请咨询合规专业人士。',
         items: [
-          '**数据出境：** [《数据安全法》](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html)第31条规定的是重要数据出境安全管理：关键信息基础设施运营者适用《网络安全法》，其他数据处理者适用网信部门等制定的办法。它并非要求所有数据一律在境内存储。',
+          '**数据出境：** [《数据安全法》](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html)第31条规定的是重要数据出境安全管理：关键信息基础设施运营者适用《网络安全法》，其他数据处理者适用网信部门等制定的办法。它并非要求所有数据一律在境内存储。但关键信息基础设施运营者须按《网络安全法》将在境内收集和产生的个人信息和重要数据存储在境内。',
           '**内部使用：** [《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)第2条规定，研发、应用生成式AI但未向境内公众提供服务的，不适用本办法。',
           '**面向公众的服务：** 第17条要求具有舆论属性或社会动员能力的服务开展安全评估并履行算法备案。',
           '**模型记录：** 记录每个传入模型的名称、标签、来源和许可证。',
@@ -1352,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '**嵌入模型：** 在联网机器上`ollama pull nomic-embed-text`，随模型目录一起传输。',
           '**向量存储：** Chroma、Qdrant或带`sqlite-vec`的SQLite。Qdrant默认发送匿名使用统计，可用`QDRANT__TELEMETRY_DISABLED=true`或`--disable-telemetry`关闭；Chroma称自1.5.4版起不再收集产品遥测。',
-          '**文档摄入：** 使用断网前装好依赖包的LangChain或LlamaIndex。请检查框架默认的模型和嵌入设置，有些默认指向云端API。',
+          '**文档摄入：** 使用断网前装好依赖包的LangChain或LlamaIndex。请检查框架默认的模型和嵌入设置，有些默认指向云端API。流程是：本地嵌入文档，从本地存储取出最相关的片段，再交给本地模型。文档加载器只指向本地文件，不抓取网页。',
           '**网页界面：** Open WebUI在嵌入模型已下载后设置`OFFLINE_MODE=true`（同时设置`HF_HUB_OFFLINE=1`）。',
           '**测试：** 在`sudo tcpdump -i any -n port 443`抓包时执行一次完整查询。没有抓到数据只是抽查，并非证明，防火墙阻断仍需保留。',
         ],
@@ -1363,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ollama在离线运行时是否会产生网络调用？',
-            a: '可能会尝试。服务器可能向ollama.com请求模型推荐，macOS和Windows应用会检查更新。请设置`OLLAMA_NO_CLOUD=1`并在防火墙阻断对外连接；磁盘上已有的模型回答问题无需联网。',
+            a: '可能会尝试。服务器可能向ollama.com请求模型推荐，macOS和Windows应用会检查更新。该设置不会停止更新检查，只能靠防火墙阻断。请设置`OLLAMA_NO_CLOUD=1`并在防火墙阻断对外连接；磁盘上已有的模型回答问题无需联网。',
           },
           {
             q: '为什么防火墙发现不了笔记本上运行的本地AI工具？',
@@ -1574,10 +1574,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Después de transferir los archivos a la máquina offline:',
         numberedItems: [
           'Copia la carpeta de modelos (`models`, no todo `~/.ollama`, que también guarda tu clave privada) al equipo sin conexión.',
-          'En Linux instala desde el archivo: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (tu `tar` necesita soporte zstd). En macOS y Windows ejecuta el instalador transferido.',
+          'En Linux instala desde el archivo: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (tu `tar` necesita soporte zstd). En macOS y Windows ejecuta el instalador transferido. La instalación desde el archivo no crea el servicio systemd; si lo quieres, añade el archivo de unidad de la documentación de Linux de Ollama.',
           'Indica la ruta: `export OLLAMA_MODELS=/ruta/a/modelos`. En el servicio de Linux usa `sudo systemctl edit ollama.service`, añade la variable en una línea `Environment=` y da acceso a la carpeta al usuario `ollama`.',
-          'Apaga las funciones en la nube con `OLLAMA_NO_CLOUD=1` o `"disable_ollama_cloud": true` en `~/.ollama/server.json`. El registro muestra "Ollama cloud disabled: true".',
-          'Inicia `ollama serve` o reinicia el servicio. Sin ese ajuste el servidor puede consultar ollama.com para recomendar modelos, y las apps de macOS y Windows buscan actualizaciones.',
+          'Apaga las funciones en la nube con `OLLAMA_NO_CLOUD=1` o `"disable_ollama_cloud": true` en `~/.ollama/server.json`. El registro muestra "Ollama cloud disabled: true". En el servicio de Linux, añádela también en una línea `Environment=`; un `export` en tu terminal no llega al servicio.',
+          'Inicia `ollama serve` o reinicia el servicio. Sin ese ajuste el servidor puede consultar ollama.com para recomendar modelos, y las apps de macOS y Windows buscan actualizaciones. Este ajuste no detiene esas búsquedas; solo lo hace el bloqueo en el cortafuegos.',
           'Prueba con la red desconectada: `ollama list` y después `ollama run qwen3:14b`.',
           'Comprueba las conexiones con `sudo ss -tnp | grep ollama` y bloquea además la salida en el cortafuegos.',
           'Para acceso por red local, `OLLAMA_HOST=0.0.0.0:11434 ollama serve` expone una API sin autenticación integrada. Permite solo clientes de confianza o mantén `127.0.0.1` y usa un túnel SSH: `ssh -L 11434:localhost:11434 user@server`.',
@@ -1600,7 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nasStorage: {
         id: 'nas-storage',
         title: 'Dimensionamiento de NAS para bibliotecas de modelos offline',
-        content: 'La biblioteca de un equipo pequeño suele tener unos pocos modelos en varios tamaños. Los tres modelos Qwen3 de la tabla suman unos 35 GB en Q4_K_M; lo que ocupa son sobre todo las versiones y las copias. Tamaños según la biblioteca de Ollama a 19 de diciembre de 2026; la VRAM es orientativa.',
+        content: 'La biblioteca de un equipo pequeño suele tener unos pocos modelos en varios tamaños. Los tres modelos Qwen3 de la tabla suman unos 35 GB en Q4_K_M; lo que ocupa son sobre todo las versiones y las copias. Tamaños según la biblioteca de Ollama a 19 de diciembre de 2026; la VRAM es orientativa. El tamaño de nomic-embed-text es el del archivo F16 por defecto.',
         columns: ['Modelo', 'Tamaño Q4_K_M', 'Tamaño Q8_0', 'VRAM (estimada)'],
         rows: [
           {
@@ -1653,7 +1653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '**Modelo de embedding:** ejecuta `ollama pull nomic-embed-text` en la máquina conectada y transfiérelo con la carpeta de modelos.',
           '**Base de datos vectorial:** Chroma, Qdrant o SQLite con `sqlite-vec`. Qdrant envía estadísticas de uso anónimas si no las desactivas (`QDRANT__TELEMETRY_DISABLED=true` o `--disable-telemetry`); Chroma indica que desde la versión 1.5.4 no recoge telemetría de producto.',
-          '**Ingesta de documentos:** LangChain o LlamaIndex con los paquetes instalados antes de desconectar. Revisa los ajustes por defecto de modelo y embeddings, porque algunos apuntan a APIs en la nube.',
+          '**Ingesta de documentos:** LangChain o LlamaIndex con los paquetes instalados antes de desconectar. Revisa los ajustes por defecto de modelo y embeddings, porque algunos apuntan a APIs en la nube. El flujo: genera los embeddings en local, recupera los fragmentos más cercanos del almacén local y pásalos al modelo local. Apunta el cargador a archivos locales, no a la web.',
           '**Interfaz web:** en Open WebUI define `OFFLINE_MODE=true` (también define `HF_HUB_OFFLINE=1`) cuando el modelo de embedding ya esté en disco.',
           '**Prueba:** haz una consulta completa mientras capturas con `sudo tcpdump -i any -n port 443`. Una captura vacía es una comprobación puntual, no una prueba definitiva: mantén el bloqueo.',
         ],
@@ -1664,7 +1664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Ollama realiza llamadas de red cuando se ejecuta sin conexión?',
-            a: 'Puede intentarlo. El servidor puede pedir a ollama.com recomendaciones de modelos y las apps de macOS y Windows buscan actualizaciones. Define `OLLAMA_NO_CLOUD=1` y bloquea la salida en el cortafuegos; un modelo que ya está en disco no necesita conexión para responder.',
+            a: 'Puede intentarlo. El servidor puede pedir a ollama.com recomendaciones de modelos y las apps de macOS y Windows buscan actualizaciones. El ajuste no detiene esas búsquedas, solo el bloqueo en el cortafuegos. Define `OLLAMA_NO_CLOUD=1` y bloquea la salida en el cortafuegos; un modelo que ya está en disco no necesita conexión para responder.',
           },
           {
             q: '¿Por qué nuestro cortafuegos no detecta las herramientas de IA local en los portátiles?',
@@ -1868,10 +1868,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '파일을 오프라인 기기로 전송한 후 다음 절차를 따르십시오.',
         numberedItems: [
           '모델 폴더(`models`)를 오프라인 호스트로 복사합니다. `~/.ollama` 전체에는 개인 키도 있으므로 통째로 복사하지 마십시오.',
-          'Linux는 압축 파일로 설치합니다: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst`(`tar`가 zstd를 지원해야 합니다). macOS와 Windows는 옮긴 설치 프로그램을 실행합니다.',
+          'Linux는 압축 파일로 설치합니다: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst`(`tar`가 zstd를 지원해야 합니다). macOS와 Windows는 옮긴 설치 프로그램을 실행합니다. 압축 파일 설치는 systemd 서비스를 만들지 않으므로, 필요하면 Ollama Linux 문서의 유닛 파일을 추가하십시오.',
           '모델 위치 지정: `export OLLAMA_MODELS=/path/to/models`. Linux 서비스는 `sudo systemctl edit ollama.service`에서 `Environment=` 줄을 추가하고 `ollama` 사용자에게 폴더 권한을 주십시오.',
-          '`OLLAMA_NO_CLOUD=1` 또는 `~/.ollama/server.json`의 `"disable_ollama_cloud": true`로 클라우드 기능을 끕니다. 로그에 "Ollama cloud disabled: true"가 표시됩니다.',
-          '`ollama serve`를 실행하거나 서비스를 재시작합니다. 이 설정이 없으면 서버가 ollama.com에 모델 추천을 요청할 수 있고, macOS·Windows 앱은 업데이트를 확인합니다.',
+          '`OLLAMA_NO_CLOUD=1` 또는 `~/.ollama/server.json`의 `"disable_ollama_cloud": true`로 클라우드 기능을 끕니다. 로그에 "Ollama cloud disabled: true"가 표시됩니다. Linux 서비스에는 `Environment=` 줄에도 추가하십시오. 셸의 `export`는 서비스에 적용되지 않습니다.',
+          '`ollama serve`를 실행하거나 서비스를 재시작합니다. 이 설정이 없으면 서버가 ollama.com에 모델 추천을 요청할 수 있고, macOS·Windows 앱은 업데이트를 확인합니다. 이 설정은 업데이트 확인을 막지 않으며, 방화벽 차단으로만 막을 수 있습니다.',
           '네트워크를 끊고 `ollama list`, 이어서 `ollama run qwen3:14b`로 테스트합니다.',
           '`sudo ss -tnp | grep ollama`로 연결을 확인하고 방화벽에서도 외부 통신을 차단합니다.',
           'LAN에서 쓸 때 `OLLAMA_HOST=0.0.0.0:11434 ollama serve`는 자체 인증이 없는 API를 엽니다. 신뢰하는 클라이언트만 허용하거나 기본값 `127.0.0.1`을 유지하고 SSH 터널을 쓰십시오: `ssh -L 11434:localhost:11434 user@server`.',
@@ -1894,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nasStorage: {
         id: 'nas-storage',
         title: '오프라인 모델 라이브러리를 위한 NAS 용량 계획',
-        content: '소규모 팀의 모델 라이브러리는 보통 몇 개의 모델을 여러 크기로 갖춥니다. 아래 Qwen3 세 모델은 Q4_K_M 기준 합계 약 35 GB이며, 공간을 차지하는 것은 주로 버전 보관과 백업입니다. 다운로드 크기는 2026년 12월 19일 Ollama 라이브러리 기준이고 VRAM은 대략적인 추정치입니다.',
+        content: '소규모 팀의 모델 라이브러리는 보통 몇 개의 모델을 여러 크기로 갖춥니다. 아래 Qwen3 세 모델은 Q4_K_M 기준 합계 약 35 GB이며, 공간을 차지하는 것은 주로 버전 보관과 백업입니다. 다운로드 크기는 2026년 12월 19일 Ollama 라이브러리 기준이고 VRAM은 대략적인 추정치입니다. nomic-embed-text 크기는 기본 F16 파일 기준입니다.',
         columns: ['모델', 'Q4_K_M 크기', 'Q8_0 크기', 'VRAM(추정)'],
         rows: [
           { '모델': 'Qwen3 8B', 'Q4_K_M 크기': '5.2 GB', 'Q8_0 크기': '8.9 GB', 'VRAM(추정)': '~6 GB' },
@@ -1927,7 +1927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '**임베딩 모델:** 연결된 기기에서 `ollama pull nomic-embed-text`를 실행하고 모델 폴더와 함께 옮기십시오.',
           '**벡터 데이터베이스:** Chroma, Qdrant 또는 `sqlite-vec`를 사용하는 SQLite. Qdrant는 끄지 않으면 익명 사용 통계를 보냅니다(`QDRANT__TELEMETRY_DISABLED=true` 또는 `--disable-telemetry`). Chroma는 1.5.4 버전부터 제품 텔레메트리를 수집하지 않는다고 안내합니다.',
-          '**문서 수집:** 연결 해제 전에 패키지를 설치한 LangChain 또는 LlamaIndex를 사용합니다. 모델·임베딩 기본 설정이 클라우드 API를 가리키는지 확인하십시오.',
+          '**문서 수집:** 연결 해제 전에 패키지를 설치한 LangChain 또는 LlamaIndex를 사용합니다. 모델·임베딩 기본 설정이 클라우드 API를 가리키는지 확인하십시오. 흐름은 문서를 로컬에서 임베딩하고, 로컬 저장소에서 가장 가까운 조각을 찾아 로컬 모델에 전달하는 것입니다. 로더는 웹이 아닌 로컬 파일을 가리키게 하십시오.',
           '**웹 UI:** Open WebUI는 임베딩 모델이 디스크에 있는 상태에서 `OFFLINE_MODE=true`를 설정합니다(`HF_HUB_OFFLINE=1`도 설정됩니다).',
           '**테스트:** `sudo tcpdump -i any -n port 443`으로 캡처하면서 질의를 끝까지 실행하십시오. 아무것도 잡히지 않아도 표본 확인일 뿐이므로 방화벽 차단은 유지합니다.',
         ],
@@ -1938,7 +1938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Ollama는 오프라인 실행 시 네트워크 호출을 합니까?',
-            a: '시도할 수 있습니다. 서버가 ollama.com에 모델 추천을 요청할 수 있고 macOS·Windows 앱은 업데이트를 확인합니다. `OLLAMA_NO_CLOUD=1`을 설정하고 방화벽에서 외부 통신을 차단하십시오. 디스크에 있는 모델은 연결 없이 응답합니다.',
+            a: '시도할 수 있습니다. 서버가 ollama.com에 모델 추천을 요청할 수 있고 macOS·Windows 앱은 업데이트를 확인합니다. 이 확인은 설정으로 멈추지 않고 방화벽 차단으로만 막을 수 있습니다. `OLLAMA_NO_CLOUD=1`을 설정하고 방화벽에서 외부 통신을 차단하십시오. 디스크에 있는 모델은 연결 없이 응답합니다.',
           },
           {
             q: '노트북에서 도는 로컬 AI 도구를 방화벽이 왜 잡지 못합니까?',
@@ -2147,10 +2147,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'Depois de transferir os arquivos para a máquina offline:',
         numberedItems: [
           'Copie a pasta de modelos (`models`, não o `~/.ollama` inteiro, que também guarda sua chave privada) para o host offline.',
-          'No Linux, instale a partir do pacote: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (o `tar` precisa de suporte a zstd). No macOS e no Windows, execute o instalador transferido.',
+          'No Linux, instale a partir do pacote: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (o `tar` precisa de suporte a zstd). No macOS e no Windows, execute o instalador transferido. A instalação pelo pacote não cria o serviço systemd; se quiser o serviço, adicione o arquivo de unidade da documentação Linux do Ollama.',
           'Indique o caminho: `export OLLAMA_MODELS=/caminho/para/modelos`. No serviço do Linux use `sudo systemctl edit ollama.service`, adicione a variável em uma linha `Environment=` e dê acesso à pasta ao usuário `ollama`.',
-          'Desligue os recursos de nuvem com `OLLAMA_NO_CLOUD=1` ou `"disable_ollama_cloud": true` em `~/.ollama/server.json`. O log mostra "Ollama cloud disabled: true".',
-          'Inicie `ollama serve` ou reinicie o serviço. Sem esse ajuste, o servidor pode consultar ollama.com para recomendar modelos, e os apps de macOS e Windows procuram atualizações.',
+          'Desligue os recursos de nuvem com `OLLAMA_NO_CLOUD=1` ou `"disable_ollama_cloud": true` em `~/.ollama/server.json`. O log mostra "Ollama cloud disabled: true". No serviço do Linux, adicione-a também em uma linha `Environment=`; um `export` no seu terminal não chega ao serviço.',
+          'Inicie `ollama serve` ou reinicie o serviço. Sem esse ajuste, o servidor pode consultar ollama.com para recomendar modelos, e os apps de macOS e Windows procuram atualizações. Esse ajuste não impede essas buscas; só o bloqueio no firewall impede.',
           'Teste com a rede desligada: `ollama list` e depois `ollama run qwen3:14b`.',
           'Confira as conexões com `sudo ss -tnp | grep ollama` e bloqueie também a saída no firewall.',
           'Para acesso pela rede local, `OLLAMA_HOST=0.0.0.0:11434 ollama serve` expõe uma API sem autenticação própria. Libere só clientes confiáveis ou mantenha `127.0.0.1` e use um túnel SSH: `ssh -L 11434:localhost:11434 user@server`.',
@@ -2173,7 +2173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nasStorage: {
         id: 'nas-storage',
         title: 'Dimensionamento de NAS para bibliotecas de modelos offline',
-        content: 'A biblioteca de um time pequeno costuma ter poucos modelos em vários tamanhos. Os três modelos Qwen3 da tabela somam cerca de 35 GB em Q4_K_M; o que ocupa espaço são as versões e os backups. Tamanhos conforme a biblioteca do Ollama em 19 de dezembro de 2026; a VRAM é aproximada.',
+        content: 'A biblioteca de um time pequeno costuma ter poucos modelos em vários tamanhos. Os três modelos Qwen3 da tabela somam cerca de 35 GB em Q4_K_M; o que ocupa espaço são as versões e os backups. Tamanhos conforme a biblioteca do Ollama em 19 de dezembro de 2026; a VRAM é aproximada. O tamanho do nomic-embed-text é o do arquivo F16 padrão.',
         columns: ['Modelo', 'Tamanho Q4_K_M', 'Tamanho Q8_0', 'VRAM (estimada)'],
         rows: [
           {
@@ -2226,7 +2226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           '**Modelo de embedding:** execute `ollama pull nomic-embed-text` na máquina conectada e transfira com a pasta de modelos.',
           '**Banco de dados vetorial:** Chroma, Qdrant ou SQLite com `sqlite-vec`. O Qdrant envia estatísticas de uso anônimas se não forem desativadas (`QDRANT__TELEMETRY_DISABLED=true` ou `--disable-telemetry`); o Chroma informa que desde a versão 1.5.4 não coleta telemetria de produto.',
-          '**Ingestão de documentos:** LangChain ou LlamaIndex com os pacotes instalados antes de desconectar. Revise os padrões de modelo e embeddings, pois alguns apontam para APIs em nuvem.',
+          '**Ingestão de documentos:** LangChain ou LlamaIndex com os pacotes instalados antes de desconectar. Revise os padrões de modelo e embeddings, pois alguns apontam para APIs em nuvem. O fluxo: gere os embeddings localmente, recupere os trechos mais próximos do armazenamento local e envie-os ao modelo local. Aponte o carregador para arquivos locais, não para a web.',
           '**Interface web:** no Open WebUI defina `OFFLINE_MODE=true` (também define `HF_HUB_OFFLINE=1`) quando o modelo de embedding já estiver no disco.',
           '**Teste:** faça uma consulta completa enquanto captura com `sudo tcpdump -i any -n port 443`. Captura vazia é uma checagem pontual, não uma prova: mantenha o bloqueio.',
         ],
@@ -2237,7 +2237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Ollama faz alguma chamada de rede ao executar offline?',
-            a: 'Pode tentar. O servidor pode pedir recomendações de modelos a ollama.com e os apps de macOS e Windows procuram atualizações. Defina `OLLAMA_NO_CLOUD=1` e bloqueie a saída no firewall; um modelo já no disco não precisa de conexão para responder.',
+            a: 'Pode tentar. O servidor pode pedir recomendações de modelos a ollama.com e os apps de macOS e Windows procuram atualizações. O ajuste não impede essas buscas, só o bloqueio no firewall. Defina `OLLAMA_NO_CLOUD=1` e bloqueie a saída no firewall; um modelo já no disco não precisa de conexão para responder.',
           },
           {
             q: 'Por que nosso firewall não detecta ferramentas de IA local nos notebooks?',
@@ -2446,10 +2446,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'بعد نقل الملفات إلى الجهاز غير المتصل:',
         numberedItems: [
           'انسخ مجلد النماذج (`models`، لا دليل `~/.ollama` كله لأنه يحوي مفتاحك الخاص) إلى الجهاز المعزول.',
-          'على Linux ثبّت من الأرشيف: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (يحتاج `tar` إلى دعم zstd). على macOS وWindows شغّل برنامج التثبيت المنقول.',
+          'على Linux ثبّت من الأرشيف: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (يحتاج `tar` إلى دعم zstd). على macOS وWindows شغّل برنامج التثبيت المنقول. التثبيت من الأرشيف لا ينشئ خدمة systemd؛ أضف ملف الوحدة الوارد في توثيق Ollama لنظام Linux عند الحاجة.',
           'حدّد الموقع: `export OLLAMA_MODELS=/path/to/models`. في خدمة Linux استخدم `sudo systemctl edit ollama.service` وأضف المتغير في سطر `Environment=` وامنح المستخدم `ollama` صلاحية المجلد.',
-          'أوقف الميزات السحابية بـ `OLLAMA_NO_CLOUD=1` أو `"disable_ollama_cloud": true` في `~/.ollama/server.json`. يظهر في السجل "Ollama cloud disabled: true".',
-          'شغّل `ollama serve` أو أعد تشغيل الخدمة. دون هذا الإعداد قد يطلب الخادم توصيات النماذج من ollama.com، وتبحث تطبيقات macOS وWindows عن تحديثات.',
+          'أوقف الميزات السحابية بـ `OLLAMA_NO_CLOUD=1` أو `"disable_ollama_cloud": true` في `~/.ollama/server.json`. يظهر في السجل "Ollama cloud disabled: true". في خدمة Linux أضفه أيضًا في سطر `Environment=`؛ فأمر `export` في الصدفة لا يصل إلى الخدمة.',
+          'شغّل `ollama serve` أو أعد تشغيل الخدمة. دون هذا الإعداد قد يطلب الخادم توصيات النماذج من ollama.com، وتبحث تطبيقات macOS وWindows عن تحديثات. لا يوقف هذا الإعداد فحوصات التحديث هذه؛ يوقفها الحجب في جدار الحماية فقط.',
           'اختبر والشبكة مفصولة: `ollama list` ثم `ollama run qwen3:14b`.',
           'افحص الاتصالات بـ `sudo ss -tnp | grep ollama` واحجب الحركة الصادرة في جدار الحماية أيضًا.',
           'للوصول عبر الشبكة المحلية يفتح `OLLAMA_HOST=0.0.0.0:11434 ollama serve` واجهة برمجية بلا مصادقة مدمجة. اسمح للعملاء الموثوقين فقط، أو أبقِ العنوان `127.0.0.1` واستخدم نفق SSH: `ssh -L 11434:localhost:11434 user@server`.',
@@ -2472,7 +2472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       nasStorage: {
         id: 'nas-storage',
         title: 'تحديد حجم NAS لمكتبات النماذج غير المتصلة',
-        content: 'تضم مكتبة الفريق الصغير عادةً بضعة نماذج بأحجام متعددة. تبلغ نماذج Qwen3 الثلاثة أدناه نحو 35 جيجابايت بصيغة Q4_K_M، وما يستهلك المساحة هو الإصدارات والنسخ الاحتياطية. الأحجام من مكتبة Ollama في 19 ديسمبر 2026، وقيم VRAM تقريبية.',
+        content: 'تضم مكتبة الفريق الصغير عادةً بضعة نماذج بأحجام متعددة. تبلغ نماذج Qwen3 الثلاثة أدناه نحو 35 جيجابايت بصيغة Q4_K_M، وما يستهلك المساحة هو الإصدارات والنسخ الاحتياطية. الأحجام من مكتبة Ollama في 19 ديسمبر 2026، وقيم VRAM تقريبية. وحجم nomic-embed-text هو حجم ملف F16 الافتراضي.',
         columns: ['النموذج', 'حجم Q4_K_M', 'حجم Q8_0', 'VRAM (تقديري)'],
         rows: [
           {
@@ -2524,8 +2524,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'يتطلب نظام RAG (التوليد المعزز بالاسترداد) العمل بالكامل دون إنترنت: نموذج LLM محلي + نموذج تضمين محلي + قاعدة بيانات متجهية محلية.',
         numberedItems: [
           '**نموذج التضمين:** شغّل `ollama pull nomic-embed-text` على الجهاز المتصل وانقله مع مجلد النماذج.',
-          '**قاعدة البيانات المتجهية:** Chroma أو Qdrant أو SQLite مع `sqlite-vec`. يرسل Qdrant إحصاءات استخدام مجهولة ما لم توقفها (`QDRANT__TELEMETRY_DISABLED=true` أو `--disable-telemetry`)؛ وتذكر Chroma أنها لم تعد تجمع بيانات القياس منذ الإصدار 1.5.4.',
-          '**استيعاب الوثائق:** استخدم LangChain أو LlamaIndex بعد تثبيت الحزم قبل الفصل. تحقق من الإعدادات الافتراضية للنموذج والتضمين، فبعضها يشير إلى واجهات سحابية.',
+          '**قاعدة البيانات المتجهية:** Chroma أو Qdrant أو SQLite مع `sqlite-vec`. يرسل Qdrant إحصاءات استخدام مجهولة ما لم توقفها (`QDRANT__TELEMETRY_DISABLED=true` أو `--disable-telemetry`)؛ وتذكر Chroma أنها لم تعد تجمع بيانات قياس المنتج منذ الإصدار 1.5.4.',
+          '**استيعاب الوثائق:** استخدم LangChain أو LlamaIndex بعد تثبيت الحزم قبل الفصل. تحقق من الإعدادات الافتراضية للنموذج والتضمين، فبعضها يشير إلى واجهات سحابية. المسار: ضمّن المستندات محليًا، واسترجع أقرب المقاطع من المخزن المحلي، ثم مرّرها إلى النموذج المحلي. وجّه أداة التحميل إلى ملفات محلية لا إلى الويب.',
           '**واجهة الويب:** في Open WebUI اضبط `OFFLINE_MODE=true` (ويضبط أيضًا `HF_HUB_OFFLINE=1`) بعد وجود نموذج التضمين على القرص.',
           '**الاختبار:** نفّذ استعلامًا كاملًا أثناء التقاط الحركة بـ `sudo tcpdump -i any -n port 443`. خلوّ الالتقاط فحص عيّني لا دليل قاطع، فأبقِ الحجب في جدار الحماية.',
         ],
@@ -2536,7 +2536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل تُجري Ollama أي اتصالات شبكية عند العمل دون إنترنت؟',
-            a: 'قد تحاول. يمكن للخادم طلب توصيات النماذج من ollama.com، وتبحث تطبيقات macOS وWindows عن تحديثات. اضبط `OLLAMA_NO_CLOUD=1` واحجب الحركة الصادرة؛ فالنموذج الموجود على القرص لا يحتاج إلى اتصال ليجيب.',
+            a: 'قد تحاول. يمكن للخادم طلب توصيات النماذج من ollama.com، وتبحث تطبيقات macOS وWindows عن تحديثات. لا يوقف الإعداد هذه الفحوصات، بل الحجب في جدار الحماية. اضبط `OLLAMA_NO_CLOUD=1` واحجب الحركة الصادرة؛ فالنموذج الموجود على القرص لا يحتاج إلى اتصال ليجيب.',
           },
           {
             q: 'لماذا لا يرصد جدار الحماية أدوات الذكاء الاصطناعي المحلية على الحواسيب المحمولة؟',
