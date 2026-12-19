@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "You can ask if you own, rent or lease the device, including as a second-hand owner (Article 2(12)). The data holder may not ask for more information than needed to check that (Article 4(5)).",
           "Say which device you mean, which data you want and, if it should go to someone else, which third party (the right to sharing is in Article 5(1)). Access and sharing are free of charge to you.",
           "Before buying, ask what data the product produces, where it is stored and how you get it; sellers and service providers must tell you (Article 3(2)-(3)).",
-          "If a request is refused or ignored, you can complain to the competent authority in your EU country (Articles 37 and 38), for certain disputes, use a certified dispute settlement body (Article 10) or go to court.",
+          "If a request is refused or ignored, you can complain to the competent authority in your EU country (Articles 37 and 38), use a certified dispute settlement body for certain disputes (Article 10) or go to court.",
           "A third party that receives your data may use it only for the purposes and on the terms agreed with you, and must erase it once it is no longer needed for that purpose, unless you agree otherwise for non-personal data (Article 6(1)). The data holder may use readily available non-personal data only on the basis of a contract with you (Article 4(13)).",
         ],
       },
