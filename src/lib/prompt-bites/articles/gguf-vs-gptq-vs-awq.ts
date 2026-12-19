@@ -1182,7 +1182,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GGUFとは何ですか?',
-            a: 'GGUF(GPT-Generated Unified Format)は、llama.cppの単一ファイルモデル形式です。量子化された重み、トークナイザ、メタデータをまとめて格納し、CPU、GPU、または両方で動作します。旧GGML形式に代わるものです。',
+            a: 'GGUFは、llama.cppの単一ファイルモデル形式です。量子化された重み、トークナイザ、メタデータをまとめて格納し、CPU、GPU、または両方で動作します。旧GGML形式に代わるものです。',
           },
           {
             q: 'GPTQとAWQの違いは何ですか?',
@@ -1386,7 +1386,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'GGUF란 무엇인가요?',
-            a: 'GGUF(GPT-Generated Unified Format)는 llama.cpp의 단일 파일 모델 형식입니다. 양자화된 가중치, 토크나이저, 메타데이터를 함께 저장하며 CPU, GPU 또는 둘 다에서 실행됩니다. 이전의 GGML 형식을 대체했습니다.',
+            a: 'GGUF는 llama.cpp의 단일 파일 모델 형식입니다. 양자화된 가중치, 토크나이저, 메타데이터를 함께 저장하며 CPU, GPU 또는 둘 다에서 실행됩니다. 이전의 GGML 형식을 대체했습니다.',
           },
           {
             q: 'GPTQ와 AWQ의 차이는 무엇인가요?',
