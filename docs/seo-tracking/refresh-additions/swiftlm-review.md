@@ -1,0 +1,904 @@
+
+## 2026-12-19 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) is a free, open-source, native Swift inference server that runs [MLX](https://github.com/ml-explore/mlx) models on Apple Silicon through a strict OpenAI-compatible API, with no Python runtime involved. It is built by SharpAI,
+- SwiftLM review: a free, open-source Swift LLM server for MLX models on Apple Silicon. Install steps, the Mac app, 32 GB results and an Ollama comparison.
+- **SwiftLM is a free, open-source (MIT) inference server written in Swift that runs MLX models on Apple Silicon Macs through an OpenAI-compatible API, with no Python runtime.** SharpAI develops it. It needs macOS 14.0 or newer; there is no Windows, Linux or Intel Mac build.
+- SwiftLM is a free, open-source (MIT license) inference server for Apple Silicon Macs, written natively in Swift instead of Python, that serves MLX-format models through a strict OpenAI-compatible API (`/v1/chat/completions`, `/v1/models`). It is completely free — there is no pricing page, account, o
+- ${st.en('swiftlm')} GitHub stars and 57 forks; latest release b1057, last upstream update ${upd('en')}; repository created March 21, 2026
+- Ships SwiftBuddy, a free, open-source companion app for on-device chat with MLX models on iOS/iPadOS, plus a macOS disk image in GitHub releases
+- SwiftLM is a free, open-source (MIT), native Swift inference server for Apple Silicon that serves MLX models through a strictly OpenAI-compatible API with no Python runtime, and ships a companion app called SwiftBuddy for iOS/iPadOS and macOS.
+- SwiftLM is a command-line program you run on a Mac with Apple Silicon that loads an AI model and lets other apps talk to it the same way they would talk to OpenAI\'s servers — except everything runs on your own machine, compiled directly to native Metal code instead of going through Python. A compan
+- Ships SwiftBuddy, a free, open-source companion app (iOS/iPadOS and macOS) that downloads MLX models from HuggingFace and runs them on-device
+- ${st.en('swiftlm')} GitHub stars and 57 forks; latest release b1057, last upstream update ${upd('en')}; 27 tagged releases between November 19 and December 19, 2026
+- Implementation language: Swift, compiled with Metal kernels for GPU compute — no Python, no Global Interpreter Lock (GIL) to bottleneck concurrent requests, and no extra memory copies
+- Scale: ${st.en('swiftlm')} GitHub stars, 57 forks and 15 contributors as of ${upd('en')}
+- **SwiftLM is a young, fast-moving project: its GitHub repository was created on March 21, 2026, and as of this review\'s publish date it had been shipping tagged releases roughly every one to two days over the preceding weeks.**
+- Repository created: March 21, 2026 — about nine months old as of ${upd('en')}
+- Contributors: 15 as of ${upd('en')}, including credited engineering work on the SSD expert streaming and TurboQuant KV-cache compression features
+- Latest release: b1057, published ${upd('en')} with a command-line archive and a SwiftBuddy macOS disk image; 27 releases were tagged between November 19 and December 19, 2026
+- A fast release cadence on a repository less than a year old is a sign of active development, not necessarily of production stability — check the repository\'s own issue tracker and recent commit history directly before depending on SwiftLM for a production workload.
+- SwiftBuddy desktop app for macOS (.dmg)
+- [Releases page](https://github.com/SharpAI/SwiftLM/releases)
+- Per the repository\'s own Requirements section, SwiftLM needs macOS 14.0+ on Apple Silicon (M1–M5), the Xcode Command Line Tools, and the Metal Toolchain (installable via `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy is not distributed through the App Store as of this review — building
+- Go server with a llama.cpp/GGML backend; on Apple Silicon also an MLX engine (preview announced March 2026, version 0.19)
+- macOS 14+, Apple Silicon only, plus the SwiftBuddy app (iOS, macOS)
+- GGUF via its own model library and Modelfile system, plus MLX builds for some models
+- `OLLAMA_KV_CACHE_TYPE` sets a q8_0 or q4_0 quantized KV cache (needs Flash Attention)
+- Standard OS memory-mapping; no SSD expert-streaming mode documented
+- ${st.en('swiftlm')} GitHub stars, repository created March 2026
+- You want the server itself to be a graphical app — SwiftLM is a command-line server, and its graphical side is the separate SwiftBuddy app, which the README documents mainly for iPhone and iPad
+- SwiftLM itself is a command-line server. The graphical part is SwiftBuddy, a separate app in the same repository: the README documents it as an iPhone and iPad app, and GitHub releases also include a SwiftBuddy disk image for macOS.
+- SwiftBuddy is SwiftLM\'s free, open-source companion app. It downloads MLX models from HuggingFace and runs them directly on-device via MLX Swift. The README documents it as an iPhone and iPad app that you build with Xcode (it is not on the App Store as of this review), and GitHub releases also incl
+- Both serve local models behind an OpenAI-compatible API. Ollama supports macOS, Windows, and Linux with a far larger ecosystem and now also has an MLX engine on Apple Silicon. SwiftLM is Apple-Silicon-only and adds TurboQuant KV compression and SSD expert streaming for oversized MoE models. See the 
+- Is SwiftLM the same as mlx-swift-lm?
+- No. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) is a Swift library from the MLX team (ml-explore) for running language and vision models inside your own code. SwiftLM is SharpAI\'s ready-to-run server. SharpAI also maintains its own fork, `SharpAI/mlx-swift-lm`, which the SwiftLM READ
+- Can other devices reach the SwiftLM server, and is it password-protected?
+- By default the server binds to `127.0.0.1`, so only the same Mac can reach it. The server source also has an `--api-key` option (bearer-token authentication) and a `--cors` option. Without `--api-key` there is no authentication, so set one before you open the server to your network with `--host`.
+- What runs on a 32 GB Mac with SwiftLM?
+- The developer\'s README reports these results on a base Mac mini M6 with 32 GB, at short prompts: gemma-4-26b-a4b-it-4bit (15.3 GB) at 53.9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21.6 GB) at 48.4 tok/s on the GPU or 14.1 tok/s with `--stream-experts`, and the dense Qwen3.8-27B-4bit at 9.5 tok/s. The 8-
+- Can I use SwiftLM with Claude Code?
+- Not directly, as far as the server source shows: it offers OpenAI-style routes (`/v1/models`, `/v1/chat/completions`, `/v1/completions`), and we found no Anthropic-style `/v1/messages` route, which Claude Code uses. You would need a translation proxy, or a server that documents an Anthropic Messages
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLM server source (Server.swift)
+- Command-line options and HTTP routes, including --api-key and --cors.
+- https://docs.ollama.com/faq
+- Ollama\'s documentation of the KV cache type setting.
+- https://ollama.com/blog/mlx
+- Ollama blog: MLX on Apple Silicon
+- Ollama\'s March 2026 announcement of its MLX engine preview.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm on GitHub
+- The Swift library that is often confused with SwiftLM.
+- https://github.com/jundot/omlx
+- README listing an Anthropic Messages API endpoint.
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) ist ein kostenloser, quelloffener, nativ in Swift geschriebener Inferenzserver, der [MLX](https://github.com/ml-explore/mlx)-Modelle auf Apple Silicon über eine strikt OpenAI-kompatible API ausführt – ganz ohne Python-Laufzei
+- SwiftLM Test: kostenloser Swift-LLM-Server für MLX-Modelle auf Apple Silicon. Installation, Mac-App, Werte mit 32 GB und Vergleich mit Ollama.
+- **SwiftLM ist ein kostenloser, quelloffener (MIT) Inferenzserver in Swift, der MLX-Modelle auf Apple-Silicon-Macs über eine OpenAI-kompatible API ausführt, ganz ohne Python.** Entwickelt wird er von SharpAI. Nötig ist macOS 14.0 oder neuer; für Windows, Linux oder Intel-Macs gibt es keinen Build.
+- SwiftLM ist ein kostenloser, quelloffener (MIT-Lizenz) Inferenzserver für Apple-Silicon-Macs, nativ in Swift statt in Python geschrieben, der MLX-Modelle über eine strikt OpenAI-kompatible API bereitstellt (`/v1/chat/completions`, `/v1/models`). Es ist vollständig kostenlos – es gibt keine Preisseit
+- ${st.de('swiftlm')} GitHub-Stars und 57 Forks; neuestes Release b1057, letztes Upstream-Update am ${upd('de')}; Repository erstellt am 21. März 2026
+- Enthält SwiftBuddy, eine kostenlose, quelloffene Begleit-App für geräteinternen Chat mit MLX-Modellen unter iOS/iPadOS; die GitHub-Releases enthalten außerdem ein macOS-Image
+- SwiftLM ist ein kostenloser, quelloffener (MIT) nativer Swift-Inferenzserver für Apple Silicon, der MLX-Modelle über eine strikt OpenAI-kompatible API bereitstellt, ganz ohne Python-Laufzeitumgebung, und mit der Begleit-App SwiftBuddy für iOS/iPadOS und macOS ausgeliefert wird.
+- SwiftLM ist ein Kommandozeilenprogramm, das auf einem Mac mit Apple Silicon läuft, ein KI-Modell lädt und anderen Apps erlaubt, damit genauso zu kommunizieren wie mit den Servern von OpenAI – nur läuft hier alles auf dem eigenen Gerät, direkt zu nativem Metal-Code kompiliert statt über Python. Die B
+- Enthält SwiftBuddy, eine kostenlose, quelloffene Begleit-App (iOS/iPadOS und macOS), die MLX-Modelle von HuggingFace herunterlädt und geräteintern ausführt
+- ${st.de('swiftlm')} GitHub-Stars und 57 Forks; neuestes Release b1057, letztes Upstream-Update am ${upd('de')}; 27 getaggte Releases zwischen dem 19. November und dem 19. Dezember 2026
+- Implementierungssprache: Swift, kompiliert mit Metal-Kerneln für GPU-Berechnungen – kein Python, kein Global Interpreter Lock (GIL), der gleichzeitige Anfragen ausbremst, und keine zusätzlichen Speicherkopien
+- Größe: ${st.de('swiftlm')} GitHub-Stars, 57 Forks und 15 Mitwirkende (Stand ${upd('de')})
+- Repository erstellt: 21. März 2026 – Stand ${upd('de')} rund neun Monate alt
+- Mitwirkende: 15 (Stand ${upd('de')}), darunter ausgewiesene technische Arbeit an SSD-Expertenstreaming und TurboQuant-KV-Cache-Kompression
+- Neuestes Release: b1057, veröffentlicht am ${upd('de')} mit Kommandozeilen-Archiv und SwiftBuddy-Image für macOS; zwischen dem 19. November und dem 19. Dezember 2026 wurden 27 Releases getaggt
+- Eine schnelle Release-Taktung bei einem weniger als ein Jahr alten Repository ist ein Zeichen aktiver Entwicklung, nicht zwangsläufig von Produktionsstabilität – vor einem Produktiveinsatz von SwiftLM sollten der eigene Issue-Tracker und die aktuelle Commit-Historie des Repositorys direkt geprüft we
+- SwiftBuddy-Desktop-App für macOS (.dmg)
+- [Releases-Seite](https://github.com/SharpAI/SwiftLM/releases)
+- Laut dem Requirements-Abschnitt des Repositorys benötigt SwiftLM macOS 14.0+ auf Apple Silicon (M1–M5), die Xcode Command Line Tools und die Metal Toolchain (installierbar über `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy wird zum Zeitpunkt dieser Rezension nicht über den App Store ve
+- Go-Server mit llama.cpp/GGML-Backend; auf Apple Silicon zusätzlich eine MLX-Engine (Vorschau im März 2026 angekündigt, Version 0.19)
+- macOS 14+, nur Apple Silicon, plus App SwiftBuddy (iOS, macOS)
+- GGUF über eigene Modellbibliothek und Modelfile-System, für manche Modelle auch MLX-Builds
+- `OLLAMA_KV_CACHE_TYPE` stellt einen quantisierten KV-Cache ein (q8_0 oder q4_0, mit Flash Attention)
+- Standard-Memory-Mapping des OS; kein SSD-Expertenstreaming dokumentiert
+- ${st.de('swiftlm')} GitHub-Stars, Repository erstellt März 2026
+- Der Server selbst soll eine grafische App sein – SwiftLM ist ein Kommandozeilenserver; die grafische Seite ist die separate App SwiftBuddy, die das README vor allem für iPhone und iPad dokumentiert
+- SwiftLM selbst ist ein Kommandozeilenserver. Die grafische Oberfläche ist SwiftBuddy, eine separate App im selben Repository: Das README beschreibt sie als App für iPhone und iPad, und die GitHub-Releases enthalten zusätzlich ein SwiftBuddy-Image für macOS.
+- SwiftBuddy ist SwiftLMs kostenlose, quelloffene Begleit-App. Sie lädt MLX-Modelle von HuggingFace herunter und führt sie über MLX Swift direkt auf dem Gerät aus. Das README beschreibt sie als App für iPhone und iPad, die man mit Xcode baut (Stand dieser Rezension nicht im App Store); die GitHub-Rele
+- Beide stellen lokale Modelle hinter einer OpenAI-kompatiblen API bereit. Ollama unterstützt macOS, Windows und Linux mit einem deutlich größeren Ökosystem und hat auf Apple Silicon inzwischen ebenfalls eine MLX-Engine. SwiftLM läuft nur auf Apple Silicon und bietet TurboQuant-KV-Kompression sowie SS
+- Ist SwiftLM dasselbe wie mlx-swift-lm?
+- Nein. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) ist eine Swift-Bibliothek des MLX-Teams (ml-explore), mit der man Sprach- und Vision-Modelle im eigenen Code ausführt. SwiftLM ist der fertige Server von SharpAI. SharpAI pflegt zudem einen eigenen Fork, `SharpAI/mlx-swift-lm`, auf den
+- Erreichen andere Geräte den SwiftLM-Server, und ist er passwortgeschützt?
+- Standardmäßig lauscht der Server auf `127.0.0.1`, erreichbar ist er also nur vom selben Mac aus. Im Quellcode gibt es außerdem die Optionen `--api-key` (Bearer-Token-Authentifizierung) und `--cors`. Ohne `--api-key` findet keine Authentifizierung statt – setzen Sie ihn, bevor Sie den Server mit `--h
+- Was läuft mit SwiftLM auf einem Mac mit 32 GB?
+- Das README des Entwicklers nennt für einen Mac mini M6 (Basismodell, 32 GB) bei kurzen Prompts: gemma-4-26b-a4b-it-4bit (15,3 GB) mit 53,9 Tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21,6 GB) mit 48,4 Tok/s auf der GPU bzw. 14,1 Tok/s mit `--stream-experts` und das dichte Qwen3.8-27B-4bit mit 9,5 Tok/s. Der
+- Kann ich SwiftLM mit Claude Code verwenden?
+- Laut Server-Quellcode nicht direkt: Er bietet Routen im OpenAI-Stil (`/v1/models`, `/v1/chat/completions`, `/v1/completions`); eine Route `/v1/messages` im Anthropic-Stil, die Claude Code nutzt, haben wir nicht gefunden. Nötig wäre ein Übersetzungs-Proxy oder ein Server mit dokumentiertem Anthropic-
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLM-Server-Quellcode (Server.swift)
+- Kommandozeilenoptionen und HTTP-Routen, einschließlich --api-key und --cors.
+- https://docs.ollama.com/faq
+- Ollamas Dokumentation zur Einstellung des KV-Cache-Typs.
+- https://ollama.com/blog/mlx
+- Ollama-Blog: MLX auf Apple Silicon
+- Ollamas Ankündigung der MLX-Vorschau vom März 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm auf GitHub
+- Die Swift-Bibliothek, die oft mit SwiftLM verwechselt wird.
+- https://github.com/jundot/omlx
+- README mit einem Anthropic-Messages-API-Endpunkt.
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) est un serveur d\'inférence gratuit, open source et natif en Swift, qui exécute des modèles [MLX](https://github.com/ml-explore/mlx) sur Apple Silicon via une API strictement compatible OpenAI, sans aucun runtime Python. Il e
+- Avis SwiftLM : serveur LLM Swift gratuit pour modèles MLX sur Apple Silicon. Installation, app Mac, résultats avec 32 Go et comparaison avec Ollama.
+- **SwiftLM est un serveur d\'inférence gratuit et open source (MIT), écrit en Swift, qui exécute des modèles MLX sur les Mac Apple Silicon via une API compatible OpenAI, sans Python.** SharpAI le développe. Il faut macOS 14.0 ou ultérieur ; aucune version Windows, Linux ou Mac Intel.
+- SwiftLM est un serveur d\'inférence gratuit et open source (licence MIT) pour les Mac Apple Silicon, écrit nativement en Swift plutôt qu\'en Python, qui sert des modèles au format MLX via une API strictement compatible OpenAI (`/v1/chat/completions`, `/v1/models`). Il est entièrement gratuit — il n\
+- ${st.fr('swiftlm')} étoiles GitHub et 57 forks ; dernière version b1057, dernière mise à jour amont le ${upd('fr')} ; dépôt créé le 21 mars 2026
+- Inclut SwiftBuddy, une application compagnon gratuite et open source pour discuter sur l\'appareil avec des modèles MLX sous iOS/iPadOS ; les versions GitHub incluent aussi une image disque macOS
+- SwiftLM est un serveur d\'inférence natif en Swift, gratuit et open source (MIT), pour Apple Silicon, qui sert des modèles MLX via une API strictement compatible OpenAI sans runtime Python, et fournit une application compagnon nommée SwiftBuddy pour iOS/iPadOS et macOS.
+- SwiftLM est un programme en ligne de commande que l\'on exécute sur un Mac Apple Silicon, qui charge un modèle d\'IA et permet à d\'autres applications de lui parler comme elles parleraient aux serveurs d\'OpenAI — sauf que tout tourne sur votre propre machine, compilé directement en code Metal nati
+- Inclut SwiftBuddy, une application compagnon gratuite et open source (iOS/iPadOS et macOS) qui télécharge des modèles MLX depuis HuggingFace et les exécute sur l\'appareil
+- ${st.fr('swiftlm')} étoiles GitHub et 57 forks ; dernière version b1057, dernière mise à jour amont le ${upd('fr')} ; 27 versions taguées entre le 19 novembre et le 19 décembre 2026
+- Langage d\'implémentation : Swift, compilé avec des noyaux Metal pour le calcul GPU — pas de Python, pas de Global Interpreter Lock (GIL) pour freiner les requêtes concurrentes, et pas de copies mémoire supplémentaires
+- Échelle : ${st.fr('swiftlm')} étoiles GitHub, 57 forks et 15 contributeurs au ${upd('fr')}
+- Dépôt créé : 21 mars 2026 — environ neuf mois au ${upd('fr')}
+- Contributeurs : 15 au ${upd('fr')}, incluant un travail d'ingénierie crédité sur le streaming d'experts depuis SSD et la compression du cache KV TurboQuant
+- Dernière version : b1057, publiée le ${upd('fr')} avec une archive en ligne de commande et une image disque SwiftBuddy pour macOS ; 27 versions ont été taguées entre le 19 novembre et le 19 décembre 2026
+- Une cadence de publication rapide sur un dépôt de moins d\'un an est un signe de développement actif, pas nécessairement de stabilité en production — consultez directement le suivi des problèmes et l\'historique de commits récents du dépôt avant de vous appuyer sur SwiftLM pour une charge de travail
+- App de bureau SwiftBuddy pour macOS (.dmg)
+- [Page Releases](https://github.com/SharpAI/SwiftLM/releases)
+- Selon la propre section Requirements du dépôt, SwiftLM nécessite macOS 14.0+ sur Apple Silicon (M1–M5), les outils en ligne de commande Xcode, et le Metal Toolchain (installable via `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy n\'est pas distribué via l\'App Store au moment de cette r
+- Serveur Go avec un backend llama.cpp/GGML ; sur Apple Silicon, aussi un moteur MLX (aperçu annoncé en mars 2026, version 0.19)
+- macOS 14+, Apple Silicon uniquement, plus l\'app SwiftBuddy (iOS, macOS)
+- GGUF via sa propre bibliothèque de modèles et système Modelfile, et des builds MLX pour certains modèles
+- `OLLAMA_KV_CACHE_TYPE` règle un cache KV quantifié (q8_0 ou q4_0, avec Flash Attention)
+- Mappage mémoire standard de l\'OS ; aucun streaming d\'experts depuis SSD documenté
+- ${st.fr('swiftlm')} étoiles GitHub, dépôt créé en mars 2026
+- Vous voulez que le serveur lui-même soit une application graphique — SwiftLM est un serveur en ligne de commande ; sa partie graphique est l\'application distincte SwiftBuddy, que le README documente surtout pour iPhone et iPad
+- SwiftLM lui-même est un serveur en ligne de commande. La partie graphique est SwiftBuddy, une application distincte du même dépôt : le README la décrit comme une application iPhone et iPad, et les versions publiées sur GitHub incluent aussi une image disque SwiftBuddy pour macOS.
+- SwiftBuddy est l\'application compagnon gratuite et open source de SwiftLM. Elle télécharge des modèles MLX depuis HuggingFace et les exécute directement sur l\'appareil via MLX Swift. Le README la décrit comme une application iPhone et iPad à compiler avec Xcode (absente de l\'App Store au moment d
+- Les deux servent des modèles locaux derrière une API compatible OpenAI. Ollama prend en charge macOS, Windows et Linux avec un écosystème bien plus vaste et dispose désormais aussi d\'un moteur MLX sur Apple Silicon. SwiftLM est exclusif à Apple Silicon et ajoute la compression KV TurboQuant et le s
+- SwiftLM est-il la même chose que mlx-swift-lm ?
+- Non. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) est une bibliothèque Swift de l\'équipe MLX (ml-explore) pour exécuter des modèles de langage et de vision dans votre propre code. SwiftLM est le serveur prêt à l\'emploi de SharpAI. SharpAI maintient aussi son propre fork, `SharpAI/mlx
+- D\'autres appareils peuvent-ils accéder au serveur SwiftLM, et est-il protégé par mot de passe ?
+- Par défaut, le serveur écoute sur `127.0.0.1` : seul le même Mac peut l\'atteindre. Le code source propose aussi les options `--api-key` (authentification par jeton Bearer) et `--cors`. Sans `--api-key`, il n\'y a aucune authentification ; définissez-la avant d\'ouvrir le serveur à votre réseau avec
+- Que peut faire tourner SwiftLM sur un Mac avec 32 Go ?
+- Le README du développeur rapporte ces résultats sur un Mac mini M6 de base avec 32 Go, avec des prompts courts : gemma-4-26b-a4b-it-4bit (15,3 Go) à 53,9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21,6 Go) à 48,4 tok/s sur le GPU ou 14,1 tok/s avec `--stream-experts`, et le modèle dense Qwen3.8-27B-4bit à 
+- Puis-je utiliser SwiftLM avec Claude Code ?
+- Pas directement, d\'après le code du serveur : il propose des routes de style OpenAI (`/v1/models`, `/v1/chat/completions`, `/v1/completions`), et nous n\'avons trouvé aucune route `/v1/messages` de style Anthropic, celle qu\'utilise Claude Code. Il faudrait un proxy de traduction, ou un serveur qui
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- Code source du serveur SwiftLM (Server.swift)
+- Options en ligne de commande et routes HTTP, dont --api-key et --cors.
+- https://docs.ollama.com/faq
+- Documentation d\'Ollama sur le type de cache KV.
+- https://ollama.com/blog/mlx
+- Blog Ollama : MLX sur Apple Silicon
+- Annonce par Ollama de l\'aperçu du moteur MLX en mars 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm sur GitHub
+- La bibliothèque Swift souvent confondue avec SwiftLM.
+- https://github.com/jundot/omlx
+- README mentionnant un point de terminaison Anthropic Messages.
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) es un servidor de inferencia nativo en Swift, gratuito y de código abierto, que ejecuta modelos [MLX](https://github.com/ml-explore/mlx) en Apple Silicon a través de una API estrictamente compatible con OpenAI, sin necesidad 
+- SwiftLM review: servidor LLM en Swift gratuito para modelos MLX en Apple Silicon. Instalación, app para Mac, datos con 32 GB y comparativa con Ollama.
+- **SwiftLM es un servidor de inferencia gratuito y de código abierto (MIT), escrito en Swift, que ejecuta modelos MLX en Mac con Apple Silicon mediante una API compatible con OpenAI, sin Python.** Lo desarrolla SharpAI. Necesita macOS 14.0 o posterior; no hay versión para Windows, Linux ni Mac con In
+- SwiftLM es un servidor de inferencia gratuito y de código abierto (licencia MIT) para Macs con Apple Silicon, escrito nativamente en Swift en lugar de Python, que sirve modelos en formato MLX a través de una API estrictamente compatible con OpenAI (`/v1/chat/completions`, `/v1/models`). Es completam
+- ${st.es('swiftlm')} estrellas y 57 forks en GitHub; última versión b1057, última actualización del proyecto el ${upd('es')}; repositorio creado el 21 de marzo de 2026
+- Incluye SwiftBuddy, una app complementaria gratuita y de código abierto para chatear con modelos MLX en el dispositivo en iOS/iPadOS; las releases de GitHub incluyen además una imagen para macOS
+- SwiftLM es un servidor de inferencia nativo en Swift, gratuito y de código abierto (MIT), para Apple Silicon, que sirve modelos MLX a través de una API estrictamente compatible con OpenAI sin entorno de ejecución Python, y se distribuye con una app complementaria llamada SwiftBuddy para iOS/iPadOS y
+- SwiftLM es un programa de línea de comandos que ejecutas en un Mac con Apple Silicon, que carga un modelo de IA y permite que otras apps se comuniquen con él igual que lo harían con los servidores de OpenAI — solo que todo se ejecuta en tu propia máquina, compilado directamente a código Metal nativo
+- Incluye SwiftBuddy, una app complementaria gratuita y de código abierto (iOS/iPadOS y macOS) que descarga modelos MLX desde HuggingFace y los ejecuta en el dispositivo
+- ${st.es('swiftlm')} estrellas y 57 forks en GitHub; última versión b1057, última actualización del proyecto el ${upd('es')}; 27 versiones etiquetadas entre el 19 de noviembre y el 19 de diciembre de 2026
+- Lenguaje de implementación: Swift, compilado con kernels de Metal para el cómputo en GPU — sin Python, sin Global Interpreter Lock (GIL) que limite las solicitudes concurrentes, y sin copias de memoria adicionales
+- Escala: ${st.es('swiftlm')} estrellas, 57 forks y 15 colaboradores en GitHub a ${upd('es')}
+- Repositorio creado: 21 de marzo de 2026 — unos nueve meses de antigüedad a ${upd('es')}
+- Colaboradores: 15 a ${upd('es')}, incluyendo trabajo de ingeniería reconocido en el streaming de expertos desde SSD y la compresión de caché KV de TurboQuant
+- Última versión: b1057, publicada el ${upd('es')} con un archivo de línea de comandos y una imagen de disco de SwiftBuddy para macOS; entre el 19 de noviembre y el 19 de diciembre de 2026 se etiquetaron 27 versiones
+- Un ritmo de lanzamientos rápido en un repositorio de menos de un año es señal de desarrollo activo, no necesariamente de estabilidad para producción — revisa directamente el propio rastreador de incidencias y el historial de commits recientes del repositorio antes de depender de SwiftLM para una car
+- App de escritorio SwiftBuddy para macOS (.dmg)
+- [Página de Releases](https://github.com/SharpAI/SwiftLM/releases)
+- Según la propia sección de Requisitos del repositorio, SwiftLM necesita macOS 14.0+ en Apple Silicon (M1–M5), las Xcode Command Line Tools y el Metal Toolchain (instalable mediante `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy no se distribuye a través de la App Store al momento de est
+- Servidor en Go con backend llama.cpp/GGML; en Apple Silicon también un motor MLX (vista previa anunciada en marzo de 2026, versión 0.19)
+- macOS 14+, solo Apple Silicon, más la app SwiftBuddy (iOS, macOS)
+- GGUF a través de su propia biblioteca de modelos y sistema Modelfile, y compilaciones MLX para algunos modelos
+- `OLLAMA_KV_CACHE_TYPE` configura una caché KV cuantizada (q8_0 o q4_0, con Flash Attention)
+- Mapeo de memoria estándar del SO; no documenta streaming de expertos desde SSD
+- ${st.es('swiftlm')} estrellas en GitHub, repositorio creado en marzo de 2026
+- Quieres que el propio servidor sea una app gráfica — SwiftLM es un servidor de línea de comandos; su parte gráfica es la app independiente SwiftBuddy, que el README documenta sobre todo para iPhone y iPad
+- SwiftLM en sí es un servidor de línea de comandos. La parte gráfica es SwiftBuddy, una app aparte del mismo repositorio: el README la documenta como app para iPhone y iPad, y las releases de GitHub incluyen además una imagen de disco de SwiftBuddy para macOS.
+- SwiftBuddy es la app complementaria gratuita y de código abierto de SwiftLM. Descarga modelos MLX desde HuggingFace y los ejecuta directamente en el dispositivo mediante MLX Swift. El README la documenta como app para iPhone y iPad que se compila con Xcode (no está en la App Store al momento de esta
+- Ambos sirven modelos locales detrás de una API compatible con OpenAI. Ollama admite macOS, Windows y Linux con un ecosistema mucho más grande y ahora también tiene un motor MLX en Apple Silicon. SwiftLM es exclusivo de Apple Silicon y añade la compresión KV de TurboQuant y el streaming de expertos d
+- ¿SwiftLM es lo mismo que mlx-swift-lm?
+- No. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) es una biblioteca en Swift del equipo de MLX (ml-explore) para ejecutar modelos de lenguaje y visión dentro de tu propio código. SwiftLM es el servidor listo para usar de SharpAI. SharpAI mantiene además su propio fork, `SharpAI/mlx-swif
+- ¿Pueden otros dispositivos acceder al servidor SwiftLM y está protegido con contraseña?
+- Por defecto, el servidor escucha en `127.0.0.1`, así que solo el mismo Mac puede acceder. El código del servidor también tiene las opciones `--api-key` (autenticación con token Bearer) y `--cors`. Sin `--api-key` no hay autenticación, así que configúrala antes de abrir el servidor a tu red con `--ho
+- ¿Qué puede ejecutar SwiftLM en un Mac de 32 GB?
+- El README del desarrollador ofrece estos resultados en un Mac mini M6 básico de 32 GB con prompts cortos: gemma-4-26b-a4b-it-4bit (15,3 GB) a 53,9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21,6 GB) a 48,4 tok/s en la GPU o 14,1 tok/s con `--stream-experts`, y el modelo denso Qwen3.8-27B-4bit a 9,5 tok/s. 
+- ¿Puedo usar SwiftLM con Claude Code?
+- No directamente, según el código del servidor: ofrece rutas estilo OpenAI (`/v1/models`, `/v1/chat/completions`, `/v1/completions`) y no encontramos ninguna ruta `/v1/messages` estilo Anthropic, que es la que usa Claude Code. Necesitarías un proxy de traducción o un servidor que documente un endpoin
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- Código del servidor SwiftLM (Server.swift)
+- Opciones de línea de comandos y rutas HTTP, incluidas --api-key y --cors.
+- https://docs.ollama.com/faq
+- Documentación de Ollama sobre el tipo de caché KV.
+- https://ollama.com/blog/mlx
+- Blog de Ollama: MLX en Apple Silicon
+- Anuncio de Ollama de la vista previa del motor MLX en marzo de 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm en GitHub
+- La biblioteca Swift que suele confundirse con SwiftLM.
+- https://github.com/jundot/omlx
+- README que incluye un endpoint Anthropic Messages.
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) é um servidor de inferência gratuito, de código aberto e nativo em Swift que executa modelos [MLX](https://github.com/ml-explore/mlx) em Apple Silicon por meio de uma API estritamente compatível com a da OpenAI, sem nenhum ru
+- SwiftLM: servidor LLM em Swift gratuito para modelos MLX no Apple Silicon. Instalação, app para Mac, números com 32 GB e comparação com Ollama.
+- **SwiftLM é um servidor de inferência gratuito e de código aberto (MIT), escrito em Swift, que executa modelos MLX em Macs com Apple Silicon por uma API compatível com a da OpenAI, sem Python.** É feito pela SharpAI. Requer macOS 14.0 ou posterior; não há build para Windows, Linux ou Mac Intel.
+- SwiftLM é um servidor de inferência gratuito e de código aberto (licença MIT) para Macs com Apple Silicon, escrito nativamente em Swift em vez de Python, que serve modelos no formato MLX por meio de uma API estritamente compatível com a da OpenAI (`/v1/chat/completions`, `/v1/models`). É totalmente 
+- ${st.pt('swiftlm')} estrelas e 57 forks no GitHub; versão mais recente b1057, última atualização do projeto em ${upd('pt')}; repositório criado em 21 de março de 2026
+- Vem com o SwiftBuddy, um app complementar gratuito e de código aberto para chat on-device com modelos MLX no iOS/iPadOS; as releases no GitHub também incluem uma imagem para macOS
+- SwiftLM é um servidor de inferência gratuito, de código aberto (MIT) e nativo em Swift para Apple Silicon, que serve modelos MLX por meio de uma API estritamente compatível com a da OpenAI, sem runtime Python, e vem com um app complementar chamado SwiftBuddy para iOS/iPadOS e macOS.
+- SwiftLM é um programa de linha de comando que você executa em um Mac com Apple Silicon, que carrega um modelo de IA e permite que outros apps conversem com ele da mesma forma que conversariam com os servidores da OpenAI — exceto que tudo roda na sua própria máquina, compilado diretamente para código
+- Vem com o SwiftBuddy, um app complementar gratuito e de código aberto (iOS/iPadOS e macOS), que baixa modelos MLX do HuggingFace e os executa on-device
+- ${st.pt('swiftlm')} estrelas e 57 forks no GitHub; versão mais recente b1057, última atualização do projeto em ${upd('pt')}; 27 versões marcadas entre 19 de novembro e 19 de dezembro de 2026
+- Linguagem de implementação: Swift, compilado com kernels Metal para computação em GPU — sem Python, sem Global Interpreter Lock (GIL) para gargalar requisições concorrentes, e sem cópias extras de memória
+- Escala: ${st.pt('swiftlm')} estrelas, 57 forks e 15 contribuidores no GitHub em ${upd('pt')}
+- Repositório criado em: 21 de março de 2026 — cerca de nove meses em ${upd('pt')}
+- Contribuidores: 15 em ${upd('pt')}, incluindo trabalho de engenharia creditado no streaming de especialistas via SSD e na compressão de cache KV TurboQuant
+- Versão mais recente: b1057, publicada em ${upd('pt')} com um arquivo de linha de comando e uma imagem de disco do SwiftBuddy para macOS; 27 versões foram marcadas entre 19 de novembro e 19 de dezembro de 2026
+- Um ritmo acelerado de lançamentos em um repositório com menos de um ano é sinal de desenvolvimento ativo, não necessariamente de estabilidade em produção — verifique diretamente o próprio rastreador de issues do repositório e o histórico recente de commits antes de depender do SwiftLM para uma carga
+- App de desktop SwiftBuddy para macOS (.dmg)
+- [Página de Releases](https://github.com/SharpAI/SwiftLM/releases)
+- Segundo a própria seção de Requisitos do repositório, o SwiftLM precisa de macOS 14.0+ em Apple Silicon (M1–M5), das Xcode Command Line Tools e do Metal Toolchain (instalável via `xcodebuild -downloadComponent MetalToolchain`). O SwiftBuddy não é distribuído pela App Store no momento desta análise —
+- Servidor em Go com backend llama.cpp/GGML; no Apple Silicon também um motor MLX (prévia anunciada em março de 2026, versão 0.19)
+- macOS 14+, somente Apple Silicon, mais o app SwiftBuddy (iOS, macOS)
+- GGUF via biblioteca de modelos própria e sistema Modelfile, e builds MLX para alguns modelos
+- `OLLAMA_KV_CACHE_TYPE` configura um cache KV quantizado (q8_0 ou q4_0, com Flash Attention)
+- Mapeamento de memória padrão do SO; sem streaming de especialistas via SSD documentado
+- ${st.pt('swiftlm')} estrelas no GitHub, repositório criado em março de 2026
+- Você quer que o próprio servidor seja um app gráfico — o SwiftLM é um servidor de linha de comando; sua parte gráfica é o app separado SwiftBuddy, que o README documenta principalmente para iPhone e iPad
+- O SwiftLM em si é um servidor de linha de comando. A parte gráfica é o SwiftBuddy, um app separado no mesmo repositório: o README o documenta como app para iPhone e iPad, e as releases no GitHub também incluem uma imagem de disco do SwiftBuddy para macOS.
+- SwiftBuddy é o app complementar gratuito e de código aberto do SwiftLM. Ele baixa modelos MLX do HuggingFace e os executa diretamente on-device via MLX Swift. O README o documenta como app para iPhone e iPad compilado com o Xcode (não está na App Store até o momento desta análise), e as releases no 
+- Ambos servem modelos locais por trás de uma API compatível com a OpenAI. O Ollama suporta macOS, Windows e Linux, com um ecossistema muito maior, e agora também tem um motor MLX no Apple Silicon. O SwiftLM funciona apenas em Apple Silicon e adiciona a compressão de KV do TurboQuant e o streaming de 
+- O SwiftLM é o mesmo que o mlx-swift-lm?
+- Não. O [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) é uma biblioteca Swift da equipe do MLX (ml-explore) para executar modelos de linguagem e visão dentro do seu próprio código. O SwiftLM é o servidor pronto para uso da SharpAI. A SharpAI também mantém seu próprio fork, `SharpAI/mlx-sw
+- Outros dispositivos conseguem acessar o servidor SwiftLM, e ele é protegido por senha?
+- Por padrão, o servidor escuta em `127.0.0.1`, então só o próprio Mac consegue acessá-lo. O código do servidor também tem as opções `--api-key` (autenticação por token Bearer) e `--cors`. Sem `--api-key` não há autenticação, então defina uma antes de abrir o servidor para a sua rede com `--host`.
+- O que roda com o SwiftLM em um Mac de 32 GB?
+- O README do desenvolvedor traz estes resultados em um Mac mini M6 básico com 32 GB, com prompts curtos: gemma-4-26b-a4b-it-4bit (15,3 GB) a 53,9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21,6 GB) a 48,4 tok/s na GPU ou 14,1 tok/s com `--stream-experts`, e o modelo denso Qwen3.8-27B-4bit a 9,5 tok/s. A ver
+- Posso usar o SwiftLM com o Claude Code?
+- Não diretamente, pelo que mostra o código do servidor: ele oferece rotas no estilo OpenAI (`/v1/models`, `/v1/chat/completions`, `/v1/completions`) e não encontramos nenhuma rota `/v1/messages` no estilo Anthropic, que o Claude Code usa. Seria preciso um proxy de tradução ou um servidor que document
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- Código do servidor SwiftLM (Server.swift)
+- Opções de linha de comando e rotas HTTP, incluindo --api-key e --cors.
+- https://docs.ollama.com/faq
+- Documentação do Ollama sobre o tipo de cache KV.
+- https://ollama.com/blog/mlx
+- Blog do Ollama: MLX no Apple Silicon
+- Anúncio do Ollama da prévia do motor MLX em março de 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm no GitHub
+- A biblioteca Swift muitas vezes confundida com o SwiftLM.
+- https://github.com/jundot/omlx
+- README que lista um endpoint Anthropic Messages.
+- SwiftLM（[github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)）は、無料・オープンソースのネイティブSwift推論サーバーで、Python実行環境を一切介さず、厳格にOpenAI互換のAPIを通じてApple Silicon上で[MLX](https://github.com/ml-explore/mlx)モデルを実行します。開発元はSharpAI社で、シリコンバレーに拠点を置き、通常はCCTVおよびNVR監視システムへの機械学習応用で知られる企業です。完全にオンデバイスでチャットできるコンパニオンアプリ「Swi
+- SwiftLMレビュー：Apple SiliconでMLXモデルを動かす無料のSwift製LLMサーバー。導入手順、Mac版アプリ、32GBでの実測値、Ollamaとの比較を解説します。
+- **SwiftLMは、Swiftで書かれた無料・オープンソース（MIT）の推論サーバーで、PythonなしでMLXモデルをApple Silicon Mac上で実行し、OpenAI互換APIで提供します。**開発元はSharpAIです。macOS 14.0以降が必要で、Windows、Linux、Intel Mac版はありません。
+- SwiftLMは、Apple Silicon Mac向けの無料・オープンソース（MITライセンス）の推論サーバーで、PythonではなくネイティブにSwiftで書かれており、厳格にOpenAI互換のAPI（`/v1/chat/completions`、`/v1/models`）を通じてMLX形式のモデルを提供します。完全に無料で、料金ページもアカウントも有料プランもありません。iPhone、iPad、Macでモデルを実行できる無料のコンパニオンアプリ「SwiftBuddy」も同梱されます。
+- GitHubスター${st.ja('swiftlm')}、フォーク57件。最新リリースはb1057、上流の最終更新日は${upd('ja')}。リポジトリは2026年3月21日に作成
+- MLXモデルとオンデバイスでチャットできる無料・オープンソースのコンパニオンアプリ「SwiftBuddy」（iOS/iPadOS）を同梱。GitHubのリリースにはmacOS用ディスクイメージも含まれます
+- SwiftLMは、無料・オープンソース（MIT）のネイティブSwift推論サーバーで、Python実行環境を介さず厳格にOpenAI互換のAPIを通じてApple Silicon上でMLXモデルを提供し、iOS/iPadOSとmacOS向けのコンパニオンアプリ「SwiftBuddy」を同梱する。
+- SwiftLMは、Apple Silicon搭載のMacで動くコマンドラインプログラムで、AIモデルを読み込み、他のアプリがOpenAIのサーバーと話すのと同じ方法でそのモデルと通信できるようにする — ただし全てが自分のマシン上で動作し、Pythonを経由せず直接ネイティブなMetalコードにコンパイルされている点が異なる。コンパニオンアプリ「SwiftBuddy」は、これと同様のことをiPhone、iPad、Mac上で直接行う。
+- HuggingFaceからMLXモデルをダウンロードしてオンデバイスで実行する、無料・オープンソースのコンパニオンアプリ「SwiftBuddy」（iOS/iPadOSとmacOS）を同梱
+- GitHubスター${st.ja('swiftlm')}、フォーク57件。最新リリースはb1057、上流の最終更新日は${upd('ja')}。2026年11月19日から12月19日の間にタグ付きリリースは27件
+- 実装言語：Swift。GPU計算にはMetalカーネルでコンパイルされ、並行リクエストのボトルネックとなるグローバルインタプリタロック（GIL）を持つPythonは使用せず、余分なメモリコピーもない
+- 規模：${upd('ja')}時点でGitHubスター${st.ja('swiftlm')}、フォーク57件、コントリビューター15名
+- リポジトリ作成日：2026年3月21日（${upd('ja')}時点で約9か月）
+- コントリビューター：${upd('ja')}時点で15名。SSDエキスパートストリーミングとTurboQuant KVキャッシュ圧縮へのクレジット付きエンジニアリング貢献を含みます
+- 最新リリース：b1057（${upd('ja')}公開）。コマンドライン版アーカイブとmacOS用SwiftBuddyディスクイメージが含まれます。2026年11月19日から12月19日の間にタグ付けされたリリースは27件
+- 作成から1年未満のリポジトリで速いリリース間隔が続いていることは活発な開発の兆候ですが、必ずしも本番運用の安定性を意味しません。本番ワークロードでSwiftLMに依存する前に、リポジトリのイシュートラッカーと直近のコミット履歴を直接確認してください。
+- macOS向けSwiftBuddyデスクトップアプリ（.dmg）
+- リポジトリ自身のRequirementsセクションによれば、SwiftLMにはmacOS 14.0以降、Apple Silicon（M1〜M5）、Xcode Command Line Tools、Metal Toolchain（`xcodebuild -downloadComponent MetalToolchain`でインストール可能）が必要です。SwiftBuddyは本レビュー時点でApp Storeでは配布されていません。iPhone・iPad版をビルドするには、`.xcodeproj`がgit管理外で`generate_xcodeproj.py`によりローカル生成されるため、Xcode
+- llama.cpp/GGMLバックエンドを持つGo製サーバー。Apple SiliconではMLXエンジンも利用可能（2026年3月にプレビュー発表、バージョン0.19）
+- macOS 14+、Apple Siliconのみ、加えてSwiftBuddyアプリ（iOS、macOS）
+- 独自のモデルライブラリとModelfileシステムによるGGUF。一部モデルはMLXビルドも提供
+- `OLLAMA_KV_CACHE_TYPE`でKVキャッシュをq8_0またはq4_0に量子化（Flash Attentionが必要）
+- 標準的なOSのメモリマッピング。SSDエキスパートストリーミングは文書化されていない
+- GitHubスター${st.ja('swiftlm')}。リポジトリは2026年3月作成
+- サーバー自体がGUIアプリであってほしい場合 — SwiftLMはコマンドラインサーバーで、GUI側は別アプリのSwiftBuddyです（READMEは主にiPhone・iPad向けとして説明しています）
+- 可能な限り大規模な既存のエコシステム（統合、チュートリアル、サードパーティツール）が欲しい — Ollamaやllama.cpp系のツールはより長い実績とはるかに大きな導入基盤を持つ
+- SwiftLM自体はコマンドラインサーバーです。グラフィカルな部分は、同じリポジトリにある別アプリのSwiftBuddyです。READMEではiPhone・iPad向けアプリとして説明されており、GitHubのリリースにはmacOS用のSwiftBuddyディスクイメージも含まれます。
+- SwiftBuddyは、SwiftLMの無料・オープンソースのコンパニオンアプリです。HuggingFaceからMLXモデルをダウンロードし、MLX Swiftを通じてオンデバイスで直接実行します。READMEではXcodeでビルドするiPhone・iPad向けアプリとして説明されており（本レビュー時点でApp Storeでは未配布）、GitHubのリリースにはmacOS用のSwiftBuddyディスクイメージも含まれます。
+- どちらもOpenAI互換API経由でローカルモデルを提供します。OllamaはmacOS、Windows、Linuxに対応してエコシステムもはるかに大きく、現在はApple Silicon向けのMLXエンジンも備えています。SwiftLMはApple Silicon専用で、TurboQuant KV圧縮と巨大MoEモデル向けのSSDエキスパートストリーミングを追加しています。詳しくは上記の[SwiftLM vs. Ollama比較](#swiftlm-vs-ollama)をご覧ください。
+- SwiftLMはmlx-swift-lmと同じものですか？
+- いいえ。[mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm)は、MLXチーム（ml-explore）のSwiftライブラリで、自分のコードの中で言語モデルやビジョンモデルを実行するためのものです。SwiftLMはSharpAIのすぐ使えるサーバーです。SharpAIは独自フォーク`SharpAI/mlx-swift-lm`も保守しており、SwiftLMのREADMEで言及されています。
+- 他の端末からSwiftLMサーバーにアクセスできますか？パスワード保護はありますか？
+- 既定ではサーバーは`127.0.0.1`で待ち受けるため、同じMacからしかアクセスできません。サーバーのソースコードには`--api-key`（Bearerトークン認証）と`--cors`のオプションもあります。`--api-key`を指定しなければ認証はないため、`--host`でネットワークに公開する前に設定してください。
+- 32GBのMacではSwiftLMで何が動きますか？
+- 開発元のREADMEには、32GBの基本構成のMac mini M6で短いプロンプトを使った結果が掲載されています。gemma-4-26b-a4b-it-4bit（15.3GB）は53.9 tok/s、Qwen3.6-35B-A3B-UD-MLX-4bit（21.6GB）はGPUで48.4 tok/s、`--stream-experts`では14.1 tok/s、密モデルのQwen3.8-27B-4bitは9.5 tok/sです。8ビット版GemmaはGPUでスワップが発生しました。いずれもSharpAIの計測値で、当サイトの計測ではありません。
+- SwiftLMはClaude Codeで使えますか？
+- サーバーのソースコードを見る限り、そのままでは使えません。提供されるのはOpenAI形式のルート（`/v1/models`、`/v1/chat/completions`、`/v1/completions`）で、Claude Codeが使うAnthropic形式の`/v1/messages`ルートは確認できませんでした。変換プロキシを挟むか、[oMLX](/ja/power-local-llm/omlx-review)のようにAnthropic Messagesエンドポイントを公開しているサーバーを使う必要があります。
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLMサーバーのソースコード（Server.swift）
+- --api-keyや--corsを含むコマンドラインオプションとHTTPルート。
+- https://docs.ollama.com/faq
+- KVキャッシュ型の設定に関するOllamaのドキュメント。
+- https://ollama.com/blog/mlx
+- Ollama公式ブログ：Apple Silicon上のMLX
+- https://github.com/ml-explore/mlx-swift-lm
+- GitHubのml-explore/mlx-swift-lm
+- SwiftLMとよく混同されるSwiftライブラリ。
+- https://github.com/jundot/omlx
+- Anthropic Messages APIエンドポイントを記載したREADME。
+- SwiftLM（[github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)）是一款免费、开源、原生 Swift 编写的推理服务器，通过严格兼容 OpenAI 的 API，在 Apple Silicon 上运行 [MLX](https://github.com/ml-explore/mlx) 模型，全程不涉及 Python 运行时。它由 SharpAI 开发——这是一家硅谷公司，平时以将机器学习应用于 CCTV 和 NVR 监控系统而闻名——并附带配套应用 SwiftBuddy，用于完全在设备端聊天，支持 iOS/iPadOS
+- SwiftLM 评测：在 Apple Silicon 上运行 MLX 模型的免费 Swift LLM 服务器。安装步骤、Mac 版应用、32 GB 实测数据以及与 Ollama 的对比。
+- **SwiftLM 是一款用 Swift 编写的免费开源（MIT）推理服务器，无需 Python，即可在 Apple Silicon Mac 上运行 MLX 模型，并提供兼容 OpenAI 的 API。**它由 SharpAI 开发，需要 macOS 14.0 或更高版本，没有 Windows、Linux 或 Intel Mac 版本。
+- SwiftLM 是一款面向 Apple Silicon Mac 的免费、开源（MIT 许可）推理服务器，原生使用 Swift 而非 Python 编写，通过严格兼容 OpenAI 的 API（`/v1/chat/completions`、`/v1/models`）提供 MLX 格式的模型服务。它完全免费——没有定价页面、账户或付费套餐——同时附带免费配套应用 SwiftBuddy，可在 iPhone、iPad 和 Mac 上运行模型。
+- GitHub 星标 ${st.zh('swiftlm')}，分叉 57；最新版本为 b1057，上游最近更新于 ${upd('zh')}；仓库创建于 2026 年 3 月 21 日
+- 附带 SwiftBuddy，一款免费开源的配套应用，可在 iOS/iPadOS 设备端与 MLX 模型聊天；GitHub 发布版本中还包含 macOS 磁盘映像
+- SwiftLM 是一款免费、开源（MIT）的原生 Swift 推理服务器，面向 Apple Silicon，通过严格兼容 OpenAI 的 API 提供 MLX 模型服务，不涉及 Python 运行时，并附带名为 SwiftBuddy 的配套应用，支持 iOS/iPadOS 和 macOS。
+- SwiftLM 是一个在搭载 Apple Silicon 的 Mac 上运行的命令行程序，它加载一个 AI 模型，让其他应用能像与 OpenAI 服务器通信一样与它对话——只不过一切都运行在你自己的机器上，直接编译为原生 Metal 代码，而不经过 Python。配套应用 SwiftBuddy 则直接在 iPhone、iPad 或 Mac 上做类似的事情。
+- 附带 SwiftBuddy，一款免费开源的配套应用（iOS/iPadOS 和 macOS），可从 HuggingFace 下载 MLX 模型并在设备端运行
+- GitHub 星标 ${st.zh('swiftlm')}，分叉 57；最新版本为 b1057，上游最近更新于 ${upd('zh')}；2026 年 11 月 19 日至 12 月 19 日期间共发布 27 个带标签版本
+- 实现语言：Swift，使用 Metal 内核编译以进行 GPU 计算——没有 Python，没有会成为并发请求瓶颈的全局解释器锁（GIL），也没有额外的内存拷贝
+- 规模：截至 ${upd('zh')}，GitHub 星标 ${st.zh('swiftlm')}，分叉 57，贡献者 15 位
+- 仓库创建时间：2026 年 3 月 21 日——截至 ${upd('zh')} 约九个月
+- 贡献者：截至 ${upd('zh')} 共 15 位，包括在 SSD 专家流式加载和 TurboQuant KV 缓存压缩方面获得署名的工程工作
+- 最新版本：b1057，发布于 ${upd('zh')}，包含命令行压缩包和 macOS 版 SwiftBuddy 磁盘映像；2026 年 11 月 19 日至 12 月 19 日期间共发布 27 个带标签版本
+- 一个创建不到一年的仓库保持较快的发布节奏，说明开发活跃，但不一定意味着具备生产环境的稳定性——在将生产工作负载依赖于 SwiftLM 之前，请直接查看该仓库自身的 issue 追踪记录和近期提交历史。
+- SwiftBuddy macOS 桌面应用（.dmg）
+- 根据仓库自身的 Requirements 章节，SwiftLM 需要 macOS 14.0 以上、Apple Silicon（M1–M5）、Xcode 命令行工具以及 Metal Toolchain（可通过 `xcodebuild -downloadComponent MetalToolchain` 安装）。截至本评测时，SwiftBuddy 尚未通过 App Store 分发——由于其 `.xcodeproj` 被 git 忽略并通过 `generate_xcodeproj.py` 在本地生成，构建 iPhone 和 iPad 版本需要 Xcode 和你自己的 Apple 开发者账户。Mac
+- 采用 llama.cpp/GGML 后端的 Go 服务器；在 Apple Silicon 上另有 MLX 引擎（2026 年 3 月发布预览，版本 0.19）
+- 仅 macOS 14+、Apple Silicon，另有 SwiftBuddy 应用（iOS、macOS）
+- 通过其自有模型库和 Modelfile 系统使用 GGUF，部分模型另有 MLX 版本
+- `OLLAMA_KV_CACHE_TYPE` 可将 KV 缓存量化为 q8_0 或 q4_0（需启用 Flash Attention）
+- 标准操作系统内存映射；文档中未提及 SSD 专家流式加载
+- GitHub 星标 ${st.zh('swiftlm')}，仓库创建于 2026 年 3 月
+- 你希望服务器本身就是图形应用——SwiftLM 是命令行服务器，图形界面部分是独立应用 SwiftBuddy，README 主要将其说明为 iPhone 和 iPad 应用
+- SwiftLM 本身是一个命令行服务器。图形化部分是同一仓库中的独立应用 SwiftBuddy：README 将它描述为 iPhone 和 iPad 应用，GitHub 发布版本中还包含 macOS 版 SwiftBuddy 磁盘映像。
+- SwiftBuddy 是 SwiftLM 的免费开源配套应用，可从 HuggingFace 下载 MLX 模型，并通过 MLX Swift 直接在设备端运行。README 将它描述为需用 Xcode 构建的 iPhone 和 iPad 应用（截至本评测时未在 App Store 上架），GitHub 发布版本中还包含 macOS 版 SwiftBuddy 磁盘映像。
+- 两者都在兼容 OpenAI 的 API 之后提供本地模型服务。Ollama 支持 macOS、Windows 和 Linux，生态系统庞大得多，现在在 Apple Silicon 上也有 MLX 引擎。SwiftLM 仅限 Apple Silicon，并加入了 TurboQuant KV 压缩和面向超大 MoE 模型的 SSD 专家流式加载。详见上文专门的 [SwiftLM 对比 Ollama](#swiftlm-vs-ollama)。
+- SwiftLM 和 mlx-swift-lm 是同一个东西吗？
+- 不是。[mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) 是 MLX 团队（ml-explore）的 Swift 库，用于在你自己的代码中运行语言和视觉模型。SwiftLM 是 SharpAI 开箱即用的服务器。SharpAI 还维护着自己的分支 `SharpAI/mlx-swift-lm`，SwiftLM 的 README 中有提及。
+- 其他设备能访问 SwiftLM 服务器吗？它有密码保护吗？
+- 服务器默认绑定 `127.0.0.1`，因此只有本机可以访问。服务器源代码还提供 `--api-key`（Bearer 令牌认证）和 `--cors` 选项。不设置 `--api-key` 就没有任何认证，因此在用 `--host` 向网络开放之前请先设置。
+- 32 GB 的 Mac 能用 SwiftLM 运行什么？
+- 开发者的 README 给出了在基础款 32 GB Mac mini M6 上、短提示词下的结果：gemma-4-26b-a4b-it-4bit（15.3 GB）为 53.9 tok/s，Qwen3.6-35B-A3B-UD-MLX-4bit（21.6 GB）在 GPU 上为 48.4 tok/s，使用 `--stream-experts` 时为 14.1 tok/s，稠密模型 Qwen3.8-27B-4bit 为 9.5 tok/s。8 比特版 Gemma 在 GPU 上出现了交换内存。这些是 SharpAI 的测量值，并非我们的测量。
+- SwiftLM 能配合 Claude Code 使用吗？
+- 从服务器源代码看，不能直接使用：它提供的是 OpenAI 风格路由（`/v1/models`、`/v1/chat/completions`、`/v1/completions`），我们没有发现 Claude Code 所用的 Anthropic 风格 `/v1/messages` 路由。你需要一个转换代理，或选择文档中提供 Anthropic Messages 端点的服务器，例如 [oMLX](/zh/power-local-llm/omlx-review)。
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLM 服务器源代码（Server.swift）
+- 命令行选项和 HTTP 路由，包括 --api-key 和 --cors。
+- https://docs.ollama.com/faq
+- https://ollama.com/blog/mlx
+- Ollama 博客：Apple Silicon 上的 MLX
+- Ollama 于 2026 年 3 月发布的 MLX 引擎预览公告。
+- https://github.com/ml-explore/mlx-swift-lm
+- GitHub 上的 ml-explore/mlx-swift-lm
+- https://github.com/jundot/omlx
+- README 中列有 Anthropic Messages API 端点。
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) هو خادم استدلال مجاني ومفتوح المصدر، مكتوب أصلاً بلغة Swift، يشغّل نماذج [MLX](https://github.com/ml-explore/mlx) على أجهزة Apple Silicon عبر واجهة برمجة تطبيقات متوافقة بشكل صارم مع OpenAI، دون أي حاجة إلى بيئة تشغيل Python.
+- مراجعة SwiftLM: خادم LLM مجاني بلغة Swift لنماذج MLX على Apple Silicon. خطوات التثبيت وتطبيق Mac ونتائج على 32 جيجابايت ومقارنة مع Ollama.
+- **SwiftLM خادم استدلال مجاني ومفتوح المصدر (MIT) مكتوب بلغة Swift، يشغّل نماذج MLX على أجهزة Mac بمعالجات Apple Silicon عبر واجهة متوافقة مع OpenAI دون Python.** تطوّره SharpAI. يتطلب macOS 14.0 أو أحدث، ولا يوجد إصدار لأنظمة Windows أو Linux أو Intel Mac.
+- SwiftLM هو خادم استدلال مجاني ومفتوح المصدر (برخصة MIT) لأجهزة Mac ذات معالجات Apple Silicon، مكتوب أصلاً بلغة Swift بدلاً من Python، يقدّم نماذج بصيغة MLX عبر واجهة برمجة تطبيقات متوافقة بشكل صارم مع OpenAI (`/v1/chat/completions`، `/v1/models`). وهو مجاني بالكامل — لا توجد صفحة أسعار ولا حساب ولا 
+- ${st.ar('swiftlm')} نجمة و57 نسخة متفرعة على GitHub؛ أحدث إصدار b1057، وآخر تحديث للمشروع في ${upd('ar')}؛ أُنشئ المستودع في 21 مارس 2026
+- يُوزَّع مع SwiftBuddy، وهو تطبيق مرافق مجاني ومفتوح المصدر للدردشة على الجهاز مع نماذج MLX على iOS/iPadOS، وتتضمن إصدارات GitHub أيضًا صورة قرص لنظام macOS
+- SwiftLM هو خادم استدلال أصلي بلغة Swift، مجاني ومفتوح المصدر (MIT)، لأجهزة Apple Silicon، يقدّم نماذج MLX عبر واجهة برمجة تطبيقات متوافقة بشكل صارم مع OpenAI دون أي بيئة تشغيل Python، ويُوزَّع مع تطبيق مرافق يُسمى SwiftBuddy لأنظمة iOS/iPadOS وmacOS.
+- SwiftLM هو برنامج يعمل من سطر الأوامر على جهاز Mac بمعالج Apple Silicon، يحمّل نموذج ذكاء اصطناعي ويتيح لتطبيقات أخرى التحدث معه بنفس الطريقة التي تتحدث بها مع خوادم OpenAI — إلا أن كل شيء هنا يعمل على جهازك الخاص، ومُترجَم مباشرة إلى كود Metal أصلي بدلاً من المرور عبر Python. ويقوم التطبيق المرافق 
+- يُوزَّع مع SwiftBuddy، وهو تطبيق مرافق مجاني ومفتوح المصدر (iOS/iPadOS وmacOS) يُنزّل نماذج MLX من HuggingFace ويشغّلها على الجهاز مباشرة
+- ${st.ar('swiftlm')} نجمة و57 نسخة متفرعة على GitHub؛ أحدث إصدار b1057، وآخر تحديث للمشروع في ${upd('ar')}؛ صدر 27 إصدارًا موسومًا بين 19 نوفمبر و19 ديسمبر 2026
+- لغة التنفيذ: Swift، مُترجَمة بنواة Metal للحوسبة على وحدة معالجة الرسومات — دون Python، ودون قفل مفسّر عام (GIL) يُبطئ الطلبات المتزامنة، ودون نسخ إضافية للذاكرة
+- الحجم: ${st.ar('swiftlm')} نجمة على GitHub و57 نسخة متفرعة و15 مساهمًا حتى ${upd('ar')}
+- تاريخ إنشاء المستودع: 21 مارس 2026 — أي قرابة تسعة أشهر حتى ${upd('ar')}
+- المساهمون: 15 حتى ${upd('ar')}، من ضمنهم أعمال هندسية موثّقة على ميزتي بث الخبراء من SSD وضغط ذاكرة KV المؤقتة عبر TurboQuant
+- أحدث إصدار: b1057، نُشر في ${upd('ar')} مع أرشيف لسطر الأوامر وصورة قرص لتطبيق SwiftBuddy على macOS؛ وصدر 27 إصدارًا موسومًا بين 19 نوفمبر و19 ديسمبر 2026
+- وتيرة الإصدارات السريعة لمستودع عمره أقل من عام هي علامة على تطوير نشط، وليست بالضرورة دليلاً على استقرار جاهز للإنتاج — يُنصح بمراجعة متتبّع المشكلات الخاص بالمستودع وسجل الالتزامات الأخيرة مباشرة قبل الاعتماد على SwiftLM في عبء عمل إنتاجي.
+- تطبيق SwiftBuddy لسطح المكتب على macOS (.dmg)
+- بحسب قسم المتطلبات الخاص بالمستودع نفسه، يحتاج SwiftLM إلى macOS 14.0 فأحدث على معالجات Apple Silicon (من M1 إلى M5)، وأدوات سطر أوامر Xcode، وMetal Toolchain (القابلة للتثبيت عبر `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy غير متاح عبر App Store حتى وقت كتابة هذه المراجعة — ويتطلب ب
+- خادم Go بخلفية llama.cpp/GGML، وعلى Apple Silicon محرك MLX أيضًا (أُعلنت معاينته في مارس 2026، الإصدار 0.19)
+- macOS 14+، معالجات Apple Silicon فقط، إضافة إلى تطبيق SwiftBuddy (iOS وmacOS)
+- GGUF عبر مكتبة نماذجه الخاصة ونظام Modelfile، مع إصدارات MLX لبعض النماذج
+- يضبط `OLLAMA_KV_CACHE_TYPE` ذاكرة KV مكمّمة (q8_0 أو q4_0، مع Flash Attention)
+- تعيين الذاكرة القياسي لنظام التشغيل؛ لا توثيق لبث الخبراء من SSD
+- ${st.ar('swiftlm')} نجمة على GitHub، والمستودع أُنشئ في مارس 2026
+- أردت أن يكون الخادم نفسه تطبيقًا رسوميًا — SwiftLM خادم يعمل من سطر الأوامر؛ وجانبه الرسومي هو تطبيق SwiftBuddy المنفصل الذي يوثّقه ملف README أساسًا لـ iPhone وiPad
+- SwiftLM نفسه خادم يعمل من سطر الأوامر. أما الجزء الرسومي فهو SwiftBuddy، وهو تطبيق منفصل في المستودع نفسه: يصفه ملف README بأنه تطبيق لـ iPhone وiPad، وتتضمن إصدارات GitHub أيضًا صورة قرص لتطبيق SwiftBuddy على macOS.
+- SwiftBuddy هو تطبيق SwiftLM المرافق المجاني والمفتوح المصدر. ينزّل نماذج MLX من HuggingFace ويشغّلها مباشرة على الجهاز عبر MLX Swift. يصفه ملف README بأنه تطبيق لـ iPhone وiPad يُبنى عبر Xcode (غير متاح في App Store حتى وقت كتابة هذه المراجعة)، وتتضمن إصدارات GitHub أيضًا صورة قرص لتطبيق SwiftBuddy 
+- يقدّم كلاهما نماذج محلية خلف واجهة برمجة تطبيقات متوافقة مع OpenAI. يدعم Ollama أنظمة macOS وWindows وLinux بنظام بيئي أكبر بكثير، وصار لديه أيضًا محرك MLX على Apple Silicon. أما SwiftLM فمقتصر على Apple Silicon ويضيف ضغط KV عبر TurboQuant وبث الخبراء من SSD لنماذج MoE الضخمة. راجع [مقارنة SwiftLM م
+- هل SwiftLM هو نفسه mlx-swift-lm؟
+- لا. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) مكتبة Swift من فريق MLX (ml-explore) لتشغيل نماذج اللغة والرؤية داخل شيفرتك الخاصة. أما SwiftLM فهو خادم SharpAI الجاهز للتشغيل. وتحافظ SharpAI أيضًا على نسختها المتفرعة `SharpAI/mlx-swift-lm` التي يشير إليها ملف README الخاص بـ SwiftLM.
+- هل تستطيع أجهزة أخرى الوصول إلى خادم SwiftLM، وهل هو محمي بكلمة مرور؟
+- يستمع الخادم افتراضيًا على `127.0.0.1`، لذا لا يصل إليه إلا جهاز Mac نفسه. ويوفّر كود الخادم أيضًا الخيارين `--api-key` (مصادقة برمز Bearer) و`--cors`. دون `--api-key` لا توجد أي مصادقة، لذا اضبطه قبل فتح الخادم لشبكتك عبر `--host`.
+- ما الذي يعمل بـ SwiftLM على Mac بذاكرة 32 جيجابايت؟
+- يورد ملف README الخاص بالمطوّر هذه النتائج على Mac mini M6 الأساسي بذاكرة 32 جيجابايت مع مطالبات قصيرة: gemma-4-26b-a4b-it-4bit (15.3 جيجابايت) بسرعة 53.9 رمزًا/ثانية، وQwen3.6-35B-A3B-UD-MLX-4bit (21.6 جيجابايت) بسرعة 48.4 رمزًا/ثانية على وحدة الرسوميات أو 14.1 مع `--stream-experts`، والنموذج الكثي
+- هل يمكنني استخدام SwiftLM مع Claude Code؟
+- ليس مباشرة بحسب كود الخادم: فهو يوفّر مسارات بأسلوب OpenAI (`/v1/models` و`/v1/chat/completions` و`/v1/completions`)، ولم نجد مسار `/v1/messages` بأسلوب Anthropic الذي يستخدمه Claude Code. ستحتاج إلى وسيط تحويل، أو إلى خادم يوثّق نقطة نهاية Anthropic Messages مثل [oMLX](/ar/power-local-llm/omlx-revi
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- كود خادم SwiftLM (Server.swift)
+- خيارات سطر الأوامر ومسارات HTTP، ومنها --api-key و--cors.
+- https://docs.ollama.com/faq
+- الأسئلة الشائعة لـ Ollama
+- توثيق Ollama لإعداد نوع ذاكرة KV المؤقتة.
+- https://ollama.com/blog/mlx
+- مدونة Ollama: ‏MLX على Apple Silicon
+- إعلان Ollama عن معاينة محرك MLX في مارس 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm على GitHub
+- مكتبة Swift التي يُخلط غالبًا بينها وبين SwiftLM.
+- https://github.com/jundot/omlx
+- ملف README يذكر نقطة نهاية Anthropic Messages.
+- SwiftLM([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM))은 무료 오픈소스 네이티브 Swift 추론 서버로, Python 런타임 없이 엄격하게 OpenAI 호환 API를 통해 Apple Silicon에서 [MLX](https://github.com/ml-explore/mlx) 모델을 실행합니다. 개발사는 SharpAI로, 실리콘밸리에 위치한 기업이며 평소에는 CCTV 및 NVR 감시 시스템에 머신러닝을 적용하는 것으로 알려져 있습니다. 완전히 온디바이스로 채팅
+- SwiftLM 리뷰: Apple Silicon에서 MLX 모델을 실행하는 무료 Swift LLM 서버. 설치 방법, Mac 앱, 32GB 실측치, Ollama 비교를 정리했습니다.
+- **SwiftLM은 Swift로 작성된 무료 오픈소스(MIT) 추론 서버로, Python 없이 Apple Silicon Mac에서 MLX 모델을 실행하고 OpenAI 호환 API를 제공합니다.** 개발사는 SharpAI입니다. macOS 14.0 이상이 필요하며 Windows, Linux, Intel Mac용 빌드는 없습니다.
+- SwiftLM은 Apple Silicon Mac을 위한 무료 오픈소스(MIT 라이선스) 추론 서버로, Python이 아닌 네이티브 Swift로 작성되었으며, 엄격하게 OpenAI 호환 API(`/v1/chat/completions`, `/v1/models`)를 통해 MLX 형식의 모델을 제공합니다. 완전히 무료이며 가격 페이지도, 계정도, 유료 등급도 없습니다. 또한 iPhone, iPad, Mac에서 모델을 실행하는 무료 동반 앱 SwiftBuddy도 함께 제공됩니다.
+- GitHub 스타 ${st.ko('swiftlm')}개, 포크 57개; 최신 릴리스 b1057, 업스트림 최종 업데이트 ${upd('ko')}; 저장소는 2026년 3월 21일 생성
+- MLX 모델과 온디바이스로 채팅하는 무료 오픈소스 동반 앱 SwiftBuddy(iOS/iPadOS) 제공, GitHub 릴리스에는 macOS 디스크 이미지도 포함
+- SwiftLM은 무료 오픈소스(MIT) 네이티브 Swift 추론 서버로, Apple Silicon에서 Python 런타임 없이 엄격하게 OpenAI 호환 API를 통해 MLX 모델을 제공하며, iOS/iPadOS 및 macOS용 동반 앱 SwiftBuddy를 함께 제공합니다.
+- SwiftLM은 Apple Silicon을 탑재한 Mac에서 실행되는 명령줄 프로그램으로, AI 모델을 불러와 다른 앱들이 마치 OpenAI 서버와 대화하듯 통신할 수 있게 해줍니다 — 다만 모든 것이 자신의 기기에서 실행되며, Python을 거치지 않고 네이티브 Metal 코드로 직접 컴파일됩니다. 동반 앱 SwiftBuddy는 iPhone, iPad, Mac에서 직접 비슷한 작업을 수행합니다.
+- HuggingFace에서 MLX 모델을 다운로드하여 온디바이스로 실행하는 무료 오픈소스 동반 앱 SwiftBuddy(iOS/iPadOS 및 macOS)를 제공합니다
+- GitHub 스타 ${st.ko('swiftlm')}개, 포크 57개; 최신 릴리스 b1057, 업스트림 최종 업데이트 ${upd('ko')}; 2026년 11월 19일부터 12월 19일까지 태그 릴리스 27개
+- 구현 언어: Swift. GPU 연산을 위해 Metal 커널로 컴파일되며, Python을 사용하지 않아 동시 요청의 병목이 되는 전역 인터프리터 락(GIL)이 없고, 추가 메모리 복사도 없습니다
+- 규모: ${upd('ko')} 기준 GitHub 스타 ${st.ko('swiftlm')}개, 포크 57개, 기여자 15명
+- 저장소 생성일: 2026년 3월 21일 — ${upd('ko')} 기준 약 9개월
+- 기여자: ${upd('ko')} 기준 15명이며, SSD 전문가 스트리밍과 TurboQuant KV 캐시 압축에 대한 명시적인 엔지니어링 기여를 포함합니다
+- 최신 릴리스: b1057(${upd('ko')} 공개). 명령줄 아카이브와 macOS용 SwiftBuddy 디스크 이미지가 포함되며, 2026년 11월 19일부터 12월 19일까지 태그 릴리스가 27개 나왔습니다
+- 생성된 지 1년이 안 된 저장소가 빠른 릴리스 주기를 유지하는 것은 활발한 개발의 신호이지만, 반드시 프로덕션 안정성을 의미하지는 않습니다 — 프로덕션 워크로드에서 SwiftLM에 의존하기 전에 저장소 자체의 이슈 트래커와 최근 커밋 이력을 직접 확인하십시오.
+- macOS용 SwiftBuddy 데스크톱 앱(.dmg)
+- 저장소 자체의 Requirements 섹션에 따르면, SwiftLM에는 macOS 14.0 이상, Apple Silicon(M1~M5), Xcode Command Line Tools, 그리고 Metal Toolchain(`xcodebuild -downloadComponent MetalToolchain`으로 설치 가능)이 필요합니다. SwiftBuddy는 이 리뷰 시점 기준 App Store를 통해 배포되지 않습니다. iPhone·iPad 버전은 `.xcodeproj`가 git에서 제외되어 `generate_xcodeproj.py`로
+- llama.cpp/GGML 백엔드를 쓰는 Go 서버, Apple Silicon에서는 MLX 엔진도 제공(2026년 3월 프리뷰 발표, 버전 0.19)
+- macOS 14+, Apple Silicon 전용, 추가로 SwiftBuddy 앱(iOS, macOS)
+- 자체 모델 라이브러리 및 Modelfile 시스템을 통한 GGUF, 일부 모델은 MLX 빌드 제공
+- `OLLAMA_KV_CACHE_TYPE`으로 KV 캐시를 q8_0 또는 q4_0로 양자화(Flash Attention 필요)
+- 표준 OS 메모리 매핑, SSD 전문가 스트리밍은 문서화되어 있지 않음
+- GitHub 스타 ${st.ko('swiftlm')}개, 저장소는 2026년 3월 생성
+- 서버 자체가 그래픽 앱이길 원하는 경우 — SwiftLM은 명령줄 서버이며, 그래픽 쪽은 별도 앱 SwiftBuddy이고 README는 이를 주로 iPhone·iPad용으로 설명합니다
+- SwiftLM 자체는 명령줄 서버입니다. 그래픽 부분은 같은 저장소의 별도 앱인 SwiftBuddy입니다. README는 이를 iPhone·iPad 앱으로 설명하며, GitHub 릴리스에는 macOS용 SwiftBuddy 디스크 이미지도 포함됩니다.
+- SwiftBuddy는 SwiftLM의 무료 오픈소스 동반 앱으로, HuggingFace에서 MLX 모델을 다운로드해 MLX Swift를 통해 온디바이스에서 직접 실행합니다. README는 이를 Xcode로 빌드하는 iPhone·iPad 앱으로 설명하며(이 리뷰 시점 기준 App Store 미배포), GitHub 릴리스에는 macOS용 SwiftBuddy 디스크 이미지도 포함됩니다.
+- 둘 다 OpenAI 호환 API 뒤에서 로컬 모델을 제공합니다. Ollama는 macOS, Windows, Linux를 지원하고 생태계가 훨씬 크며, 이제 Apple Silicon에서 MLX 엔진도 제공합니다. SwiftLM은 Apple Silicon 전용이며 TurboQuant KV 압축과 초대형 MoE 모델을 위한 SSD 전문가 스트리밍을 추가로 제공합니다. 자세한 내용은 위의 전용 [SwiftLM vs. Ollama 비교](#swiftlm-vs-ollama)를 참고하십시오.
+- SwiftLM은 mlx-swift-lm과 같은 것입니까?
+- 아닙니다. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm)은 MLX 팀(ml-explore)의 Swift 라이브러리로, 자신의 코드 안에서 언어·비전 모델을 실행하는 데 씁니다. SwiftLM은 SharpAI의 바로 쓸 수 있는 서버입니다. SharpAI는 자체 포크 `SharpAI/mlx-swift-lm`도 유지하며 SwiftLM README에서 이를 언급합니다.
+- 다른 기기에서 SwiftLM 서버에 접속할 수 있습니까? 비밀번호 보호가 됩니까?
+- 서버는 기본적으로 `127.0.0.1`에 바인딩되므로 같은 Mac에서만 접속할 수 있습니다. 서버 소스 코드에는 `--api-key`(Bearer 토큰 인증)와 `--cors` 옵션도 있습니다. `--api-key`가 없으면 인증이 없으므로, `--host`로 네트워크에 열기 전에 설정하십시오.
+- 32GB Mac에서 SwiftLM으로 무엇을 실행할 수 있습니까?
+- 개발사 README는 기본형 32GB Mac mini M6에서 짧은 프롬프트로 얻은 결과를 제시합니다. gemma-4-26b-a4b-it-4bit(15.3GB) 53.9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit(21.6GB) GPU 48.4 tok/s, `--stream-experts` 사용 시 14.1 tok/s, 밀집 모델 Qwen3.8-27B-4bit 9.5 tok/s입니다. 8비트 Gemma 빌드는 GPU에서 스왑이 발생했습니다. 모두 SharpAI의 측정값이며 저희 측정이 아닙니다.
+- Claude Code와 함께 SwiftLM을 사용할 수 있습니까?
+- 서버 소스 코드를 보면 바로는 불가능합니다. OpenAI 방식 경로(`/v1/models`, `/v1/chat/completions`, `/v1/completions`)를 제공하며, Claude Code가 사용하는 Anthropic 방식의 `/v1/messages` 경로는 찾지 못했습니다. 변환 프록시를 쓰거나 [oMLX](/ko/power-local-llm/omlx-review)처럼 Anthropic Messages 엔드포인트를 문서화한 서버를 사용해야 합니다.
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLM 서버 소스 코드(Server.swift)
+- --api-key, --cors를 포함한 명령줄 옵션과 HTTP 경로.
+- https://docs.ollama.com/faq
+- KV 캐시 유형 설정에 관한 Ollama 문서.
+- https://ollama.com/blog/mlx
+- Ollama 블로그: Apple Silicon의 MLX
+- 2026년 3월 Ollama의 MLX 엔진 프리뷰 발표.
+- https://github.com/ml-explore/mlx-swift-lm
+- GitHub의 ml-explore/mlx-swift-lm
+- SwiftLM과 자주 혼동되는 Swift 라이브러리.
+- https://github.com/jundot/omlx
+- Anthropic Messages API 엔드포인트를 명시한 README.
+
+## 2026-12-19 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) is a free, open-source, native Swift inference server that runs [MLX](https://github.com/ml-explore/mlx) models on Apple Silicon through a strict OpenAI-compatible API, with no Python runtime involved. It is built by SharpAI,
+- SwiftLM review: a free, open-source Swift LLM server for MLX models on Apple Silicon. Install steps, the Mac app, 32 GB results and an Ollama comparison.
+- **SwiftLM is a free, open-source (MIT) inference server written in Swift that runs MLX models on Apple Silicon Macs through an OpenAI-compatible API, with no Python runtime.** SharpAI develops it. It needs macOS 14.0 or newer; there is no Windows, Linux or Intel Mac build.
+- SwiftLM is a free, open-source (MIT license) inference server for Apple Silicon Macs, written natively in Swift instead of Python, that serves MLX-format models through a strict OpenAI-compatible API (`/v1/chat/completions`, `/v1/models`). It is completely free — there is no pricing page, account, o
+- ${st.en('swiftlm')} GitHub stars and 57 forks; latest release b1057, last upstream update ${upd('en')}; repository created March 21, 2026
+- Ships SwiftBuddy, a free, open-source companion app for on-device chat with MLX models on iOS/iPadOS, plus a macOS disk image in GitHub releases
+- SwiftLM is a free, open-source (MIT), native Swift inference server for Apple Silicon that serves MLX models through a strictly OpenAI-compatible API with no Python runtime, and ships a companion app called SwiftBuddy for iOS/iPadOS and macOS.
+- SwiftLM is a command-line program you run on a Mac with Apple Silicon that loads an AI model and lets other apps talk to it the same way they would talk to OpenAI\'s servers — except everything runs on your own machine, compiled directly to native Metal code instead of going through Python. A compan
+- Ships SwiftBuddy, a free, open-source companion app (iOS/iPadOS and macOS) that downloads MLX models from HuggingFace and runs them on-device
+- ${st.en('swiftlm')} GitHub stars and 57 forks; latest release b1057, last upstream update ${upd('en')}; 27 tagged releases between November 19 and December 19, 2026
+- Implementation language: Swift, compiled with Metal kernels for GPU compute — no Python, no Global Interpreter Lock (GIL) to bottleneck concurrent requests, and no extra memory copies
+- Scale: ${st.en('swiftlm')} GitHub stars, 57 forks and 15 contributors as of ${upd('en')}
+- **SwiftLM is a young, fast-moving project: its GitHub repository was created on March 21, 2026, and as of this review\'s publish date it had been shipping tagged releases roughly every one to two days over the preceding weeks.**
+- Repository created: March 21, 2026 — about nine months old as of ${upd('en')}
+- Contributors: 15 as of ${upd('en')}, including credited engineering work on the SSD expert streaming and TurboQuant KV-cache compression features
+- Latest release: b1057, published ${upd('en')} with a command-line archive and a SwiftBuddy macOS disk image; 27 releases were tagged between November 19 and December 19, 2026
+- A fast release cadence on a repository less than a year old is a sign of active development, not necessarily of production stability — check the repository\'s own issue tracker and recent commit history directly before depending on SwiftLM for a production workload.
+- SwiftBuddy desktop app for macOS (.dmg)
+- [Releases page](https://github.com/SharpAI/SwiftLM/releases)
+- Per the repository\'s own Requirements section, SwiftLM needs macOS 14.0+ on Apple Silicon (M1–M5), the Xcode Command Line Tools, and the Metal Toolchain (installable via `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy is not distributed through the App Store as of this review — building
+- Go server with a llama.cpp/GGML backend; on Apple Silicon also an MLX engine (preview announced March 2026, version 0.19)
+- macOS 14+, Apple Silicon only, plus the SwiftBuddy app (iOS, macOS)
+- GGUF via its own model library and Modelfile system, plus MLX builds for some models
+- `OLLAMA_KV_CACHE_TYPE` sets a q8_0 or q4_0 quantized KV cache (needs Flash Attention)
+- Standard OS memory-mapping; no SSD expert-streaming mode documented
+- ${st.en('swiftlm')} GitHub stars, repository created March 2026
+- You want the server itself to be a graphical app — SwiftLM is a command-line server, and its graphical side is the separate SwiftBuddy app, which the README documents mainly for iPhone and iPad
+- Mistake 3: Confusing the server with the SwiftBuddy app
+- SwiftLM itself is a command-line server. The graphical part is SwiftBuddy, a separate app in the same repository: the README documents it as an iPhone and iPad app, and GitHub releases also include a SwiftBuddy disk image for macOS.
+- SwiftBuddy is SwiftLM\'s free, open-source companion app. It downloads MLX models from HuggingFace and runs them directly on-device via MLX Swift. The README documents it as an iPhone and iPad app that you build with Xcode (it is not on the App Store as of this review), and GitHub releases also incl
+- Both serve local models behind an OpenAI-compatible API. Ollama supports macOS, Windows, and Linux with a far larger ecosystem and now also has an MLX engine on Apple Silicon. SwiftLM is Apple-Silicon-only and adds TurboQuant KV compression and SSD expert streaming for oversized MoE models. See the 
+- Is SwiftLM the same as mlx-swift-lm?
+- No. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) is a Swift library from the MLX team (ml-explore) for running language and vision models inside your own code. SwiftLM is SharpAI\'s ready-to-run server. SharpAI also maintains its own fork, `SharpAI/mlx-swift-lm`, which the SwiftLM READ
+- Can other devices reach the SwiftLM server, and is it password-protected?
+- By default the server binds to `127.0.0.1`, so only the same Mac can reach it. The server source also has an `--api-key` option (bearer-token authentication) and a `--cors` option. Without `--api-key` there is no authentication, so set one before you open the server to your network with `--host`.
+- What runs on a 32 GB Mac with SwiftLM?
+- The developer\'s README reports these results on a base Mac mini M6 with 32 GB, at short prompts: gemma-4-26b-a4b-it-4bit (15.3 GB) at 53.9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21.6 GB) at 48.4 tok/s on the GPU or 14.1 tok/s with `--stream-experts`, and the dense Qwen3.8-27B-4bit at 9.5 tok/s. The 8-
+- Can I use SwiftLM with Claude Code?
+- Not directly, as far as the server source shows: it offers OpenAI-style routes (`/v1/models`, `/v1/chat/completions`, `/v1/completions`), and we found no Anthropic-style `/v1/messages` route, which Claude Code uses. You would need a translation proxy, or a server that documents an Anthropic Messages
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLM server source (Server.swift)
+- Command-line options and HTTP routes, including --api-key and --cors.
+- https://docs.ollama.com/faq
+- Ollama\'s documentation of the KV cache type setting.
+- https://ollama.com/blog/mlx
+- Ollama blog: MLX on Apple Silicon
+- Ollama\'s March 2026 announcement of its MLX engine preview.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm on GitHub
+- The Swift library that is often confused with SwiftLM.
+- https://github.com/jundot/omlx
+- README listing an Anthropic Messages API endpoint.
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) ist ein kostenloser, quelloffener, nativ in Swift geschriebener Inferenzserver, der [MLX](https://github.com/ml-explore/mlx)-Modelle auf Apple Silicon über eine strikt OpenAI-kompatible API ausführt – ganz ohne Python-Laufzei
+- SwiftLM Test: kostenloser Swift-LLM-Server für MLX-Modelle auf Apple Silicon. Installation, Mac-App, Werte mit 32 GB und Vergleich mit Ollama.
+- **SwiftLM ist ein kostenloser, quelloffener (MIT) Inferenzserver in Swift, der MLX-Modelle auf Apple-Silicon-Macs über eine OpenAI-kompatible API ausführt, ganz ohne Python.** Entwickelt wird er von SharpAI. Nötig ist macOS 14.0 oder neuer; für Windows, Linux oder Intel-Macs gibt es keinen Build.
+- SwiftLM ist ein kostenloser, quelloffener (MIT-Lizenz) Inferenzserver für Apple-Silicon-Macs, nativ in Swift statt in Python geschrieben, der MLX-Modelle über eine strikt OpenAI-kompatible API bereitstellt (`/v1/chat/completions`, `/v1/models`). Es ist vollständig kostenlos – es gibt keine Preisseit
+- ${st.de('swiftlm')} GitHub-Stars und 57 Forks; neuestes Release b1057, letztes Upstream-Update am ${upd('de')}; Repository erstellt am 21. März 2026
+- Enthält SwiftBuddy, eine kostenlose, quelloffene Begleit-App für geräteinternen Chat mit MLX-Modellen unter iOS/iPadOS; die GitHub-Releases enthalten außerdem ein macOS-Image
+- SwiftLM ist ein kostenloser, quelloffener (MIT) nativer Swift-Inferenzserver für Apple Silicon, der MLX-Modelle über eine strikt OpenAI-kompatible API bereitstellt, ganz ohne Python-Laufzeitumgebung, und mit der Begleit-App SwiftBuddy für iOS/iPadOS und macOS ausgeliefert wird.
+- SwiftLM ist ein Kommandozeilenprogramm, das auf einem Mac mit Apple Silicon läuft, ein KI-Modell lädt und anderen Apps erlaubt, damit genauso zu kommunizieren wie mit den Servern von OpenAI – nur läuft hier alles auf dem eigenen Gerät, direkt zu nativem Metal-Code kompiliert statt über Python. Die B
+- Enthält SwiftBuddy, eine kostenlose, quelloffene Begleit-App (iOS/iPadOS und macOS), die MLX-Modelle von HuggingFace herunterlädt und geräteintern ausführt
+- ${st.de('swiftlm')} GitHub-Stars und 57 Forks; neuestes Release b1057, letztes Upstream-Update am ${upd('de')}; 27 getaggte Releases zwischen dem 19. November und dem 19. Dezember 2026
+- Implementierungssprache: Swift, kompiliert mit Metal-Kerneln für GPU-Berechnungen – kein Python, kein Global Interpreter Lock (GIL), der gleichzeitige Anfragen ausbremst, und keine zusätzlichen Speicherkopien
+- Größe: ${st.de('swiftlm')} GitHub-Stars, 57 Forks und 15 Mitwirkende (Stand ${upd('de')})
+- Repository erstellt: 21. März 2026 – Stand ${upd('de')} rund neun Monate alt
+- Mitwirkende: 15 (Stand ${upd('de')}), darunter ausgewiesene technische Arbeit an SSD-Expertenstreaming und TurboQuant-KV-Cache-Kompression
+- Neuestes Release: b1057, veröffentlicht am ${upd('de')} mit Kommandozeilen-Archiv und SwiftBuddy-Image für macOS; zwischen dem 19. November und dem 19. Dezember 2026 wurden 27 Releases getaggt
+- Eine schnelle Release-Taktung bei einem weniger als ein Jahr alten Repository ist ein Zeichen aktiver Entwicklung, nicht zwangsläufig von Produktionsstabilität – vor einem Produktiveinsatz von SwiftLM sollten der eigene Issue-Tracker und die aktuelle Commit-Historie des Repositorys direkt geprüft we
+- SwiftBuddy-Desktop-App für macOS (.dmg)
+- [Releases-Seite](https://github.com/SharpAI/SwiftLM/releases)
+- Laut dem Requirements-Abschnitt des Repositorys benötigt SwiftLM macOS 14.0+ auf Apple Silicon (M1–M5), die Xcode Command Line Tools und die Metal Toolchain (installierbar über `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy wird zum Zeitpunkt dieser Rezension nicht über den App Store ve
+- Go-Server mit llama.cpp/GGML-Backend; auf Apple Silicon zusätzlich eine MLX-Engine (Vorschau im März 2026 angekündigt, Version 0.19)
+- macOS 14+, nur Apple Silicon, plus App SwiftBuddy (iOS, macOS)
+- GGUF über eigene Modellbibliothek und Modelfile-System, für manche Modelle auch MLX-Builds
+- `OLLAMA_KV_CACHE_TYPE` stellt einen quantisierten KV-Cache ein (q8_0 oder q4_0, mit Flash Attention)
+- Standard-Memory-Mapping des OS; kein SSD-Expertenstreaming dokumentiert
+- ${st.de('swiftlm')} GitHub-Stars, Repository erstellt März 2026
+- Der Server selbst soll eine grafische App sein – SwiftLM ist ein Kommandozeilenserver; die grafische Seite ist die separate App SwiftBuddy, die das README vor allem für iPhone und iPad dokumentiert
+- SwiftLM selbst ist ein Kommandozeilenserver. Die grafische Oberfläche ist SwiftBuddy, eine separate App im selben Repository: Das README beschreibt sie als App für iPhone und iPad, und die GitHub-Releases enthalten zusätzlich ein SwiftBuddy-Image für macOS.
+- SwiftBuddy ist SwiftLMs kostenlose, quelloffene Begleit-App. Sie lädt MLX-Modelle von HuggingFace herunter und führt sie über MLX Swift direkt auf dem Gerät aus. Das README beschreibt sie als App für iPhone und iPad, die man mit Xcode baut (Stand dieser Rezension nicht im App Store); die GitHub-Rele
+- Beide stellen lokale Modelle hinter einer OpenAI-kompatiblen API bereit. Ollama unterstützt macOS, Windows und Linux mit einem deutlich größeren Ökosystem und hat auf Apple Silicon inzwischen ebenfalls eine MLX-Engine. SwiftLM läuft nur auf Apple Silicon und bietet TurboQuant-KV-Kompression sowie SS
+- Ist SwiftLM dasselbe wie mlx-swift-lm?
+- Nein. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) ist eine Swift-Bibliothek des MLX-Teams (ml-explore), mit der man Sprach- und Vision-Modelle im eigenen Code ausführt. SwiftLM ist der fertige Server von SharpAI. SharpAI pflegt zudem einen eigenen Fork, `SharpAI/mlx-swift-lm`, auf den
+- Erreichen andere Geräte den SwiftLM-Server, und ist er passwortgeschützt?
+- Standardmäßig lauscht der Server auf `127.0.0.1`, erreichbar ist er also nur vom selben Mac aus. Im Quellcode gibt es außerdem die Optionen `--api-key` (Bearer-Token-Authentifizierung) und `--cors`. Ohne `--api-key` findet keine Authentifizierung statt – setzen Sie ihn, bevor Sie den Server mit `--h
+- Was läuft mit SwiftLM auf einem Mac mit 32 GB?
+- Das README des Entwicklers nennt für einen Mac mini M6 (Basismodell, 32 GB) bei kurzen Prompts: gemma-4-26b-a4b-it-4bit (15,3 GB) mit 53,9 Tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21,6 GB) mit 48,4 Tok/s auf der GPU bzw. 14,1 Tok/s mit `--stream-experts` und das dichte Qwen3.8-27B-4bit mit 9,5 Tok/s. Der
+- Kann ich SwiftLM mit Claude Code verwenden?
+- Laut Server-Quellcode nicht direkt: Er bietet Routen im OpenAI-Stil (`/v1/models`, `/v1/chat/completions`, `/v1/completions`); eine Route `/v1/messages` im Anthropic-Stil, die Claude Code nutzt, haben wir nicht gefunden. Nötig wäre ein Übersetzungs-Proxy oder ein Server mit dokumentiertem Anthropic-
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLM-Server-Quellcode (Server.swift)
+- Kommandozeilenoptionen und HTTP-Routen, einschließlich --api-key und --cors.
+- https://docs.ollama.com/faq
+- Ollamas Dokumentation zur Einstellung des KV-Cache-Typs.
+- https://ollama.com/blog/mlx
+- Ollama-Blog: MLX auf Apple Silicon
+- Ollamas Ankündigung der MLX-Vorschau vom März 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm auf GitHub
+- Die Swift-Bibliothek, die oft mit SwiftLM verwechselt wird.
+- https://github.com/jundot/omlx
+- README mit einem Anthropic-Messages-API-Endpunkt.
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) est un serveur d\'inférence gratuit, open source et natif en Swift, qui exécute des modèles [MLX](https://github.com/ml-explore/mlx) sur Apple Silicon via une API strictement compatible OpenAI, sans aucun runtime Python. Il e
+- Avis SwiftLM : serveur LLM Swift gratuit pour modèles MLX sur Apple Silicon. Installation, app Mac, résultats avec 32 Go et comparaison avec Ollama.
+- **SwiftLM est un serveur d\'inférence gratuit et open source (MIT), écrit en Swift, qui exécute des modèles MLX sur les Mac Apple Silicon via une API compatible OpenAI, sans Python.** SharpAI le développe. Il faut macOS 14.0 ou ultérieur ; aucune version Windows, Linux ou Mac Intel.
+- SwiftLM est un serveur d\'inférence gratuit et open source (licence MIT) pour les Mac Apple Silicon, écrit nativement en Swift plutôt qu\'en Python, qui sert des modèles au format MLX via une API strictement compatible OpenAI (`/v1/chat/completions`, `/v1/models`). Il est entièrement gratuit — il n\
+- ${st.fr('swiftlm')} étoiles GitHub et 57 forks ; dernière version b1057, dernière mise à jour amont le ${upd('fr')} ; dépôt créé le 21 mars 2026
+- Inclut SwiftBuddy, une application compagnon gratuite et open source pour discuter sur l\'appareil avec des modèles MLX sous iOS/iPadOS ; les versions GitHub incluent aussi une image disque macOS
+- SwiftLM est un serveur d\'inférence natif en Swift, gratuit et open source (MIT), pour Apple Silicon, qui sert des modèles MLX via une API strictement compatible OpenAI sans runtime Python, et fournit une application compagnon nommée SwiftBuddy pour iOS/iPadOS et macOS.
+- SwiftLM est un programme en ligne de commande que l\'on exécute sur un Mac Apple Silicon, qui charge un modèle d\'IA et permet à d\'autres applications de lui parler comme elles parleraient aux serveurs d\'OpenAI — sauf que tout tourne sur votre propre machine, compilé directement en code Metal nati
+- Inclut SwiftBuddy, une application compagnon gratuite et open source (iOS/iPadOS et macOS) qui télécharge des modèles MLX depuis HuggingFace et les exécute sur l\'appareil
+- ${st.fr('swiftlm')} étoiles GitHub et 57 forks ; dernière version b1057, dernière mise à jour amont le ${upd('fr')} ; 27 versions taguées entre le 19 novembre et le 19 décembre 2026
+- Langage d\'implémentation : Swift, compilé avec des noyaux Metal pour le calcul GPU — pas de Python, pas de Global Interpreter Lock (GIL) pour freiner les requêtes concurrentes, et pas de copies mémoire supplémentaires
+- Échelle : ${st.fr('swiftlm')} étoiles GitHub, 57 forks et 15 contributeurs au ${upd('fr')}
+- Dépôt créé : 21 mars 2026 — environ neuf mois au ${upd('fr')}
+- Contributeurs : 15 au ${upd('fr')}, incluant un travail d'ingénierie crédité sur le streaming d'experts depuis SSD et la compression du cache KV TurboQuant
+- Dernière version : b1057, publiée le ${upd('fr')} avec une archive en ligne de commande et une image disque SwiftBuddy pour macOS ; 27 versions ont été taguées entre le 19 novembre et le 19 décembre 2026
+- Une cadence de publication rapide sur un dépôt de moins d\'un an est un signe de développement actif, pas nécessairement de stabilité en production — consultez directement le suivi des problèmes et l\'historique de commits récents du dépôt avant de vous appuyer sur SwiftLM pour une charge de travail
+- App de bureau SwiftBuddy pour macOS (.dmg)
+- [Page Releases](https://github.com/SharpAI/SwiftLM/releases)
+- Selon la propre section Requirements du dépôt, SwiftLM nécessite macOS 14.0+ sur Apple Silicon (M1–M5), les outils en ligne de commande Xcode, et le Metal Toolchain (installable via `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy n\'est pas distribué via l\'App Store au moment de cette r
+- Serveur Go avec un backend llama.cpp/GGML ; sur Apple Silicon, aussi un moteur MLX (aperçu annoncé en mars 2026, version 0.19)
+- macOS 14+, Apple Silicon uniquement, plus l\'app SwiftBuddy (iOS, macOS)
+- GGUF via sa propre bibliothèque de modèles et système Modelfile, et des builds MLX pour certains modèles
+- `OLLAMA_KV_CACHE_TYPE` règle un cache KV quantifié (q8_0 ou q4_0, avec Flash Attention)
+- Mappage mémoire standard de l\'OS ; aucun streaming d\'experts depuis SSD documenté
+- ${st.fr('swiftlm')} étoiles GitHub, dépôt créé en mars 2026
+- Vous voulez que le serveur lui-même soit une application graphique — SwiftLM est un serveur en ligne de commande ; sa partie graphique est l\'application distincte SwiftBuddy, que le README documente surtout pour iPhone et iPad
+- SwiftLM lui-même est un serveur en ligne de commande. La partie graphique est SwiftBuddy, une application distincte du même dépôt : le README la décrit comme une application iPhone et iPad, et les versions publiées sur GitHub incluent aussi une image disque SwiftBuddy pour macOS.
+- SwiftBuddy est l\'application compagnon gratuite et open source de SwiftLM. Elle télécharge des modèles MLX depuis HuggingFace et les exécute directement sur l\'appareil via MLX Swift. Le README la décrit comme une application iPhone et iPad à compiler avec Xcode (absente de l\'App Store au moment d
+- Les deux servent des modèles locaux derrière une API compatible OpenAI. Ollama prend en charge macOS, Windows et Linux avec un écosystème bien plus vaste et dispose désormais aussi d\'un moteur MLX sur Apple Silicon. SwiftLM est exclusif à Apple Silicon et ajoute la compression KV TurboQuant et le s
+- SwiftLM est-il la même chose que mlx-swift-lm ?
+- Non. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) est une bibliothèque Swift de l\'équipe MLX (ml-explore) pour exécuter des modèles de langage et de vision dans votre propre code. SwiftLM est le serveur prêt à l\'emploi de SharpAI. SharpAI maintient aussi son propre fork, `SharpAI/mlx
+- D\'autres appareils peuvent-ils accéder au serveur SwiftLM, et est-il protégé par mot de passe ?
+- Par défaut, le serveur écoute sur `127.0.0.1` : seul le même Mac peut l\'atteindre. Le code source propose aussi les options `--api-key` (authentification par jeton Bearer) et `--cors`. Sans `--api-key`, il n\'y a aucune authentification ; définissez-la avant d\'ouvrir le serveur à votre réseau avec
+- Que peut faire tourner SwiftLM sur un Mac avec 32 Go ?
+- Le README du développeur rapporte ces résultats sur un Mac mini M6 de base avec 32 Go, avec des prompts courts : gemma-4-26b-a4b-it-4bit (15,3 Go) à 53,9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21,6 Go) à 48,4 tok/s sur le GPU ou 14,1 tok/s avec `--stream-experts`, et le modèle dense Qwen3.8-27B-4bit à 
+- Puis-je utiliser SwiftLM avec Claude Code ?
+- Pas directement, d\'après le code du serveur : il propose des routes de style OpenAI (`/v1/models`, `/v1/chat/completions`, `/v1/completions`), et nous n\'avons trouvé aucune route `/v1/messages` de style Anthropic, celle qu\'utilise Claude Code. Il faudrait un proxy de traduction, ou un serveur qui
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- Code source du serveur SwiftLM (Server.swift)
+- Options en ligne de commande et routes HTTP, dont --api-key et --cors.
+- https://docs.ollama.com/faq
+- Documentation d\'Ollama sur le type de cache KV.
+- https://ollama.com/blog/mlx
+- Blog Ollama : MLX sur Apple Silicon
+- Annonce par Ollama de l\'aperçu du moteur MLX en mars 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm sur GitHub
+- La bibliothèque Swift souvent confondue avec SwiftLM.
+- https://github.com/jundot/omlx
+- README mentionnant un point de terminaison Anthropic Messages.
+- SwiftLM Review: servidor MLX en Swift para Apple Silicon
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) es un servidor de inferencia nativo en Swift, gratuito y de código abierto, que ejecuta modelos [MLX](https://github.com/ml-explore/mlx) en Apple Silicon a través de una API estrictamente compatible con OpenAI, sin necesidad 
+- SwiftLM review: servidor LLM en Swift gratuito para modelos MLX en Apple Silicon. Instalación, app para Mac, datos con 32 GB y comparativa con Ollama.
+- **SwiftLM es un servidor de inferencia gratuito y de código abierto (MIT), escrito en Swift, que ejecuta modelos MLX en Mac con Apple Silicon mediante una API compatible con OpenAI, sin Python.** Lo desarrolla SharpAI. Necesita macOS 14.0 o posterior; no hay versión para Windows, Linux ni Mac con In
+- SwiftLM es un servidor de inferencia gratuito y de código abierto (licencia MIT) para Macs con Apple Silicon, escrito nativamente en Swift en lugar de Python, que sirve modelos en formato MLX a través de una API estrictamente compatible con OpenAI (`/v1/chat/completions`, `/v1/models`). Es completam
+- ${st.es('swiftlm')} estrellas y 57 forks en GitHub; última versión b1057, última actualización del proyecto el ${upd('es')}; repositorio creado el 21 de marzo de 2026
+- Incluye SwiftBuddy, una app complementaria gratuita y de código abierto para chatear con modelos MLX en el dispositivo en iOS/iPadOS; las releases de GitHub incluyen además una imagen para macOS
+- SwiftLM es un servidor de inferencia nativo en Swift, gratuito y de código abierto (MIT), para Apple Silicon, que sirve modelos MLX a través de una API estrictamente compatible con OpenAI sin entorno de ejecución Python, y se distribuye con una app complementaria llamada SwiftBuddy para iOS/iPadOS y
+- SwiftLM es un programa de línea de comandos que ejecutas en un Mac con Apple Silicon, que carga un modelo de IA y permite que otras apps se comuniquen con él igual que lo harían con los servidores de OpenAI — solo que todo se ejecuta en tu propia máquina, compilado directamente a código Metal nativo
+- Incluye SwiftBuddy, una app complementaria gratuita y de código abierto (iOS/iPadOS y macOS) que descarga modelos MLX desde HuggingFace y los ejecuta en el dispositivo
+- ${st.es('swiftlm')} estrellas y 57 forks en GitHub; última versión b1057, última actualización del proyecto el ${upd('es')}; 27 versiones etiquetadas entre el 19 de noviembre y el 19 de diciembre de 2026
+- Lenguaje de implementación: Swift, compilado con kernels de Metal para el cómputo en GPU — sin Python, sin Global Interpreter Lock (GIL) que limite las solicitudes concurrentes, y sin copias de memoria adicionales
+- Escala: ${st.es('swiftlm')} estrellas, 57 forks y 15 colaboradores en GitHub a ${upd('es')}
+- Repositorio creado: 21 de marzo de 2026 — unos nueve meses de antigüedad a ${upd('es')}
+- Colaboradores: 15 a ${upd('es')}, incluyendo trabajo de ingeniería reconocido en el streaming de expertos desde SSD y la compresión de caché KV de TurboQuant
+- Última versión: b1057, publicada el ${upd('es')} con un archivo de línea de comandos y una imagen de disco de SwiftBuddy para macOS; entre el 19 de noviembre y el 19 de diciembre de 2026 se etiquetaron 27 versiones
+- Un ritmo de lanzamientos rápido en un repositorio de menos de un año es señal de desarrollo activo, no necesariamente de estabilidad para producción — revisa directamente el propio rastreador de incidencias y el historial de commits recientes del repositorio antes de depender de SwiftLM para una car
+- App de escritorio SwiftBuddy para macOS (.dmg)
+- [Página de Releases](https://github.com/SharpAI/SwiftLM/releases)
+- Según la propia sección de Requisitos del repositorio, SwiftLM necesita macOS 14.0+ en Apple Silicon (M1–M5), las Xcode Command Line Tools y el Metal Toolchain (instalable mediante `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy no se distribuye a través de la App Store al momento de est
+- Servidor en Go con backend llama.cpp/GGML; en Apple Silicon también un motor MLX (vista previa anunciada en marzo de 2026, versión 0.19)
+- macOS 14+, solo Apple Silicon, más la app SwiftBuddy (iOS, macOS)
+- GGUF a través de su propia biblioteca de modelos y sistema Modelfile, y compilaciones MLX para algunos modelos
+- `OLLAMA_KV_CACHE_TYPE` configura una caché KV cuantizada (q8_0 o q4_0, con Flash Attention)
+- Mapeo de memoria estándar del SO; no documenta streaming de expertos desde SSD
+- ${st.es('swiftlm')} estrellas en GitHub, repositorio creado en marzo de 2026
+- Quieres que el propio servidor sea una app gráfica — SwiftLM es un servidor de línea de comandos; su parte gráfica es la app independiente SwiftBuddy, que el README documenta sobre todo para iPhone y iPad
+- SwiftLM en sí es un servidor de línea de comandos. La parte gráfica es SwiftBuddy, una app aparte del mismo repositorio: el README la documenta como app para iPhone y iPad, y las releases de GitHub incluyen además una imagen de disco de SwiftBuddy para macOS.
+- SwiftBuddy es la app complementaria gratuita y de código abierto de SwiftLM. Descarga modelos MLX desde HuggingFace y los ejecuta directamente en el dispositivo mediante MLX Swift. El README la documenta como app para iPhone y iPad que se compila con Xcode (no está en la App Store al momento de esta
+- Ambos sirven modelos locales detrás de una API compatible con OpenAI. Ollama admite macOS, Windows y Linux con un ecosistema mucho más grande y ahora también tiene un motor MLX en Apple Silicon. SwiftLM es exclusivo de Apple Silicon y añade la compresión KV de TurboQuant y el streaming de expertos d
+- ¿SwiftLM es lo mismo que mlx-swift-lm?
+- No. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) es una biblioteca en Swift del equipo de MLX (ml-explore) para ejecutar modelos de lenguaje y visión dentro de tu propio código. SwiftLM es el servidor listo para usar de SharpAI. SharpAI mantiene además su propio fork, `SharpAI/mlx-swif
+- ¿Pueden otros dispositivos acceder al servidor SwiftLM y está protegido con contraseña?
+- Por defecto, el servidor escucha en `127.0.0.1`, así que solo el mismo Mac puede acceder. El código del servidor también tiene las opciones `--api-key` (autenticación con token Bearer) y `--cors`. Sin `--api-key` no hay autenticación, así que configúrala antes de abrir el servidor a tu red con `--ho
+- ¿Qué puede ejecutar SwiftLM en un Mac de 32 GB?
+- El README del desarrollador ofrece estos resultados en un Mac mini M6 básico de 32 GB con prompts cortos: gemma-4-26b-a4b-it-4bit (15,3 GB) a 53,9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21,6 GB) a 48,4 tok/s en la GPU o 14,1 tok/s con `--stream-experts`, y el modelo denso Qwen3.8-27B-4bit a 9,5 tok/s. 
+- ¿Puedo usar SwiftLM con Claude Code?
+- No directamente, según el código del servidor: ofrece rutas estilo OpenAI (`/v1/models`, `/v1/chat/completions`, `/v1/completions`) y no encontramos ninguna ruta `/v1/messages` estilo Anthropic, que es la que usa Claude Code. Necesitarías un proxy de traducción o un servidor que documente un endpoin
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- Código del servidor SwiftLM (Server.swift)
+- Opciones de línea de comandos y rutas HTTP, incluidas --api-key y --cors.
+- https://docs.ollama.com/faq
+- Documentación de Ollama sobre el tipo de caché KV.
+- https://ollama.com/blog/mlx
+- Blog de Ollama: MLX en Apple Silicon
+- Anuncio de Ollama de la vista previa del motor MLX en marzo de 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm en GitHub
+- La biblioteca Swift que suele confundirse con SwiftLM.
+- https://github.com/jundot/omlx
+- README que incluye un endpoint Anthropic Messages.
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) é um servidor de inferência gratuito, de código aberto e nativo em Swift que executa modelos [MLX](https://github.com/ml-explore/mlx) em Apple Silicon por meio de uma API estritamente compatível com a da OpenAI, sem nenhum ru
+- SwiftLM: servidor LLM em Swift gratuito para modelos MLX no Apple Silicon. Instalação, app para Mac, números com 32 GB e comparação com Ollama.
+- **SwiftLM é um servidor de inferência gratuito e de código aberto (MIT), escrito em Swift, que executa modelos MLX em Macs com Apple Silicon por uma API compatível com OpenAI, sem Python.** Feito pela SharpAI. Requer macOS 14.0 ou posterior; não há build para Windows, Linux ou Mac Intel.
+- SwiftLM é um servidor de inferência gratuito e de código aberto (licença MIT) para Macs com Apple Silicon, escrito nativamente em Swift em vez de Python, que serve modelos no formato MLX por meio de uma API estritamente compatível com a da OpenAI (`/v1/chat/completions`, `/v1/models`). É totalmente 
+- ${st.pt('swiftlm')} estrelas e 57 forks no GitHub; versão mais recente b1057, última atualização do projeto em ${upd('pt')}; repositório criado em 21 de março de 2026
+- Vem com o SwiftBuddy, um app complementar gratuito e de código aberto para chat on-device com modelos MLX no iOS/iPadOS; as releases no GitHub também incluem uma imagem para macOS
+- SwiftLM é um servidor de inferência gratuito, de código aberto (MIT) e nativo em Swift para Apple Silicon, que serve modelos MLX por meio de uma API estritamente compatível com a da OpenAI, sem runtime Python, e vem com um app complementar chamado SwiftBuddy para iOS/iPadOS e macOS.
+- SwiftLM é um programa de linha de comando que você executa em um Mac com Apple Silicon, que carrega um modelo de IA e permite que outros apps conversem com ele da mesma forma que conversariam com os servidores da OpenAI — exceto que tudo roda na sua própria máquina, compilado diretamente para código
+- Vem com o SwiftBuddy, um app complementar gratuito e de código aberto (iOS/iPadOS e macOS), que baixa modelos MLX do HuggingFace e os executa on-device
+- ${st.pt('swiftlm')} estrelas e 57 forks no GitHub; versão mais recente b1057, última atualização do projeto em ${upd('pt')}; 27 versões marcadas entre 19 de novembro e 19 de dezembro de 2026
+- Linguagem de implementação: Swift, compilado com kernels Metal para computação em GPU — sem Python, sem Global Interpreter Lock (GIL) para gargalar requisições concorrentes, e sem cópias extras de memória
+- Escala: ${st.pt('swiftlm')} estrelas, 57 forks e 15 contribuidores no GitHub em ${upd('pt')}
+- Repositório criado em: 21 de março de 2026 — cerca de nove meses em ${upd('pt')}
+- Contribuidores: 15 em ${upd('pt')}, incluindo trabalho de engenharia creditado no streaming de especialistas via SSD e na compressão de cache KV TurboQuant
+- Versão mais recente: b1057, publicada em ${upd('pt')} com um arquivo de linha de comando e uma imagem de disco do SwiftBuddy para macOS; 27 versões foram marcadas entre 19 de novembro e 19 de dezembro de 2026
+- Um ritmo acelerado de lançamentos em um repositório com menos de um ano é sinal de desenvolvimento ativo, não necessariamente de estabilidade em produção — verifique diretamente o próprio rastreador de issues do repositório e o histórico recente de commits antes de depender do SwiftLM para uma carga
+- App de desktop SwiftBuddy para macOS (.dmg)
+- [Página de Releases](https://github.com/SharpAI/SwiftLM/releases)
+- Segundo a própria seção de Requisitos do repositório, o SwiftLM precisa de macOS 14.0+ em Apple Silicon (M1–M5), das Xcode Command Line Tools e do Metal Toolchain (instalável via `xcodebuild -downloadComponent MetalToolchain`). O SwiftBuddy não é distribuído pela App Store no momento desta análise —
+- Servidor em Go com backend llama.cpp/GGML; no Apple Silicon também um motor MLX (prévia anunciada em março de 2026, versão 0.19)
+- macOS 14+, somente Apple Silicon, mais o app SwiftBuddy (iOS, macOS)
+- GGUF via biblioteca de modelos própria e sistema Modelfile, e builds MLX para alguns modelos
+- `OLLAMA_KV_CACHE_TYPE` configura um cache KV quantizado (q8_0 ou q4_0, com Flash Attention)
+- Mapeamento de memória padrão do SO; sem streaming de especialistas via SSD documentado
+- ${st.pt('swiftlm')} estrelas no GitHub, repositório criado em março de 2026
+- Você quer que o próprio servidor seja um app gráfico — o SwiftLM é um servidor de linha de comando; sua parte gráfica é o app separado SwiftBuddy, que o README documenta principalmente para iPhone e iPad
+- O SwiftLM em si é um servidor de linha de comando. A parte gráfica é o SwiftBuddy, um app separado no mesmo repositório: o README o documenta como app para iPhone e iPad, e as releases no GitHub também incluem uma imagem de disco do SwiftBuddy para macOS.
+- SwiftBuddy é o app complementar gratuito e de código aberto do SwiftLM. Ele baixa modelos MLX do HuggingFace e os executa diretamente on-device via MLX Swift. O README o documenta como app para iPhone e iPad compilado com o Xcode (não está na App Store até o momento desta análise), e as releases no 
+- Ambos servem modelos locais por trás de uma API compatível com a OpenAI. O Ollama suporta macOS, Windows e Linux, com um ecossistema muito maior, e agora também tem um motor MLX no Apple Silicon. O SwiftLM funciona apenas em Apple Silicon e adiciona a compressão de KV do TurboQuant e o streaming de 
+- O SwiftLM é o mesmo que o mlx-swift-lm?
+- Não. O [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) é uma biblioteca Swift da equipe do MLX (ml-explore) para executar modelos de linguagem e visão dentro do seu próprio código. O SwiftLM é o servidor pronto para uso da SharpAI. A SharpAI também mantém seu próprio fork, `SharpAI/mlx-sw
+- Outros dispositivos conseguem acessar o servidor SwiftLM, e ele é protegido por senha?
+- Por padrão, o servidor escuta em `127.0.0.1`, então só o próprio Mac consegue acessá-lo. O código do servidor também tem as opções `--api-key` (autenticação por token Bearer) e `--cors`. Sem `--api-key` não há autenticação, então defina uma antes de abrir o servidor para a sua rede com `--host`.
+- O que roda com o SwiftLM em um Mac de 32 GB?
+- O README do desenvolvedor traz estes resultados em um Mac mini M6 básico com 32 GB, com prompts curtos: gemma-4-26b-a4b-it-4bit (15,3 GB) a 53,9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit (21,6 GB) a 48,4 tok/s na GPU ou 14,1 tok/s com `--stream-experts`, e o modelo denso Qwen3.8-27B-4bit a 9,5 tok/s. A ver
+- Posso usar o SwiftLM com o Claude Code?
+- Não diretamente, pelo que mostra o código do servidor: ele oferece rotas no estilo OpenAI (`/v1/models`, `/v1/chat/completions`, `/v1/completions`) e não encontramos nenhuma rota `/v1/messages` no estilo Anthropic, que o Claude Code usa. Seria preciso um proxy de tradução ou um servidor que document
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- Código do servidor SwiftLM (Server.swift)
+- Opções de linha de comando e rotas HTTP, incluindo --api-key e --cors.
+- https://docs.ollama.com/faq
+- Documentação do Ollama sobre o tipo de cache KV.
+- https://ollama.com/blog/mlx
+- Blog do Ollama: MLX no Apple Silicon
+- Anúncio do Ollama da prévia do motor MLX em março de 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm no GitHub
+- A biblioteca Swift muitas vezes confundida com o SwiftLM.
+- https://github.com/jundot/omlx
+- README que lista um endpoint Anthropic Messages.
+- SwiftLMレビュー：Mac向けSwift MLXサーバー
+- SwiftLM（[github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)）は、無料・オープンソースのネイティブSwift推論サーバーで、Python実行環境を一切介さず、厳格にOpenAI互換のAPIを通じてApple Silicon上で[MLX](https://github.com/ml-explore/mlx)モデルを実行します。開発元はSharpAI社で、シリコンバレーに拠点を置き、通常はCCTVおよびNVR監視システムへの機械学習応用で知られる企業です。完全にオンデバイスでチャットできるコンパニオンアプリ「Swi
+- SwiftLMレビュー：Apple SiliconでMLXモデルを動かす無料のSwift製LLMサーバー。導入手順、Mac版アプリ、32GBでの実測値、Ollamaとの比較を解説します。
+- **SwiftLMは、Swiftで書かれた無料・オープンソース（MIT）の推論サーバーで、PythonなしでMLXモデルをApple Silicon Mac上で実行し、OpenAI互換APIで提供します。**開発元はSharpAIです。macOS 14.0以降が必要で、Windows、Linux、Intel Mac版はありません。
+- SwiftLMは、Apple Silicon Mac向けの無料・オープンソース（MITライセンス）の推論サーバーで、PythonではなくネイティブにSwiftで書かれており、厳格にOpenAI互換のAPI（`/v1/chat/completions`、`/v1/models`）を通じてMLX形式のモデルを提供します。完全に無料で、料金ページもアカウントも有料プランもありません。iPhone、iPad、Macでモデルを実行できる無料のコンパニオンアプリ「SwiftBuddy」も同梱されます。
+- GitHubスター${st.ja('swiftlm')}、フォーク57件。最新リリースはb1057、上流の最終更新日は${upd('ja')}。リポジトリは2026年3月21日に作成
+- MLXモデルとオンデバイスでチャットできる無料・オープンソースのコンパニオンアプリ「SwiftBuddy」（iOS/iPadOS）を同梱。GitHubのリリースにはmacOS用ディスクイメージも含まれます
+- SwiftLMは、無料・オープンソース（MIT）のネイティブSwift推論サーバーで、Python実行環境を介さず厳格にOpenAI互換のAPIを通じてApple Silicon上でMLXモデルを提供し、iOS/iPadOSとmacOS向けのコンパニオンアプリ「SwiftBuddy」を同梱する。
+- SwiftLMは、Apple Silicon搭載のMacで動くコマンドラインプログラムで、AIモデルを読み込み、他のアプリがOpenAIのサーバーと話すのと同じ方法でそのモデルと通信できるようにする — ただし全てが自分のマシン上で動作し、Pythonを経由せず直接ネイティブなMetalコードにコンパイルされている点が異なる。コンパニオンアプリ「SwiftBuddy」は、これと同様のことをiPhone、iPad、Mac上で直接行う。
+- HuggingFaceからMLXモデルをダウンロードしてオンデバイスで実行する、無料・オープンソースのコンパニオンアプリ「SwiftBuddy」（iOS/iPadOSとmacOS）を同梱
+- GitHubスター${st.ja('swiftlm')}、フォーク57件。最新リリースはb1057、上流の最終更新日は${upd('ja')}。2026年11月19日から12月19日の間にタグ付きリリースは27件
+- 実装言語：Swift。GPU計算にはMetalカーネルでコンパイルされ、並行リクエストのボトルネックとなるグローバルインタプリタロック（GIL）を持つPythonは使用せず、余分なメモリコピーもない
+- 規模：${upd('ja')}時点でGitHubスター${st.ja('swiftlm')}、フォーク57件、コントリビューター15名
+- リポジトリ作成日：2026年3月21日（${upd('ja')}時点で約9か月）
+- コントリビューター：${upd('ja')}時点で15名。SSDエキスパートストリーミングとTurboQuant KVキャッシュ圧縮へのクレジット付きエンジニアリング貢献を含みます
+- 最新リリース：b1057（${upd('ja')}公開）。コマンドライン版アーカイブとmacOS用SwiftBuddyディスクイメージが含まれます。2026年11月19日から12月19日の間にタグ付けされたリリースは27件
+- 作成から1年未満のリポジトリで速いリリース間隔が続いていることは活発な開発の兆候ですが、必ずしも本番運用の安定性を意味しません。本番ワークロードでSwiftLMに依存する前に、リポジトリのイシュートラッカーと直近のコミット履歴を直接確認してください。
+- macOS向けSwiftBuddyデスクトップアプリ（.dmg）
+- リポジトリ自身のRequirementsセクションによれば、SwiftLMにはmacOS 14.0以降のApple Silicon（M1〜M5）が必要で、加えてMetal Toolchain（`xcodebuild -downloadComponent MetalToolchain`で導入）とXcodeのコマンドラインツールを使います。SwiftBuddyは本レビュー時点でApp Storeでは配布されていません。iPhone・iPad版をビルドするには、`.xcodeproj`がgit管理外で`generate_xcodeproj.py`によりローカル生成されるため、Xcodeと自分のApp
+- llama.cpp/GGMLバックエンドを持つGo製サーバー。Apple SiliconではMLXエンジンも利用可能（2026年3月にプレビュー発表、バージョン0.19）
+- macOS 14+、Apple Siliconのみ、加えてSwiftBuddyアプリ（iOS、macOS）
+- 独自のモデルライブラリとModelfileシステムによるGGUF。一部モデルはMLXビルドも提供
+- `OLLAMA_KV_CACHE_TYPE`でKVキャッシュをq8_0またはq4_0に量子化（Flash Attentionが必要）
+- 標準的なOSのメモリマッピング。SSDエキスパートストリーミングは文書化されていない
+- GitHubスター${st.ja('swiftlm')}。リポジトリは2026年3月作成
+- サーバー自体がGUIアプリであってほしい場合 — SwiftLMはコマンドラインサーバーで、GUI側は別アプリのSwiftBuddyです（READMEは主にiPhone・iPad向けとして説明しています）
+- 可能な限り大規模な既存のエコシステム（統合、チュートリアル、サードパーティツール）が欲しい — Ollamaやllama.cpp系のツールはより長い実績とはるかに大きな導入基盤を持つ
+- SwiftLM自体はコマンドラインサーバーです。グラフィカルな部分は、同じリポジトリにある別アプリのSwiftBuddyです。READMEではiPhone・iPad向けアプリとして説明されており、GitHubのリリースにはmacOS用のSwiftBuddyディスクイメージも含まれます。
+- SwiftBuddyは、SwiftLMの無料・オープンソースのコンパニオンアプリです。HuggingFaceからMLXモデルをダウンロードし、MLX Swiftを通じてオンデバイスで直接実行します。READMEではXcodeでビルドするiPhone・iPad向けアプリとして説明されており（本レビュー時点でApp Storeでは未配布）、GitHubのリリースにはmacOS用のSwiftBuddyディスクイメージも含まれます。
+- どちらもOpenAI互換API経由でローカルモデルを提供します。OllamaはmacOS、Windows、Linuxに対応してエコシステムもはるかに大きく、現在はApple Silicon向けのMLXエンジンも備えています。SwiftLMはApple Silicon専用で、TurboQuant KV圧縮と巨大MoEモデル向けのSSDエキスパートストリーミングを追加しています。詳しくは上記の[SwiftLM vs. Ollama比較](#swiftlm-vs-ollama)をご覧ください。
+- SwiftLMはmlx-swift-lmと同じものですか？
+- いいえ。[mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm)は、MLXチーム（ml-explore）のSwiftライブラリで、自分のコードの中で言語モデルやビジョンモデルを実行するためのものです。SwiftLMはSharpAIのすぐ使えるサーバーです。SharpAIは独自フォーク`SharpAI/mlx-swift-lm`も保守しており、SwiftLMのREADMEで言及されています。
+- 他の端末からSwiftLMサーバーにアクセスできますか？パスワード保護はありますか？
+- 既定ではサーバーは`127.0.0.1`で待ち受けるため、同じMacからしかアクセスできません。サーバーのソースコードには`--api-key`（Bearerトークン認証）と`--cors`のオプションもあります。`--api-key`を指定しなければ認証はないため、`--host`でネットワークに公開する前に設定してください。
+- 32GBのMacではSwiftLMで何が動きますか？
+- 開発元のREADMEには、32GBの基本構成のMac mini M6で短いプロンプトを使った結果が掲載されています。gemma-4-26b-a4b-it-4bit（15.3GB）は53.9 tok/s、Qwen3.6-35B-A3B-UD-MLX-4bit（21.6GB）はGPUで48.4 tok/s、`--stream-experts`では14.1 tok/s、密モデルのQwen3.8-27B-4bitは9.5 tok/sです。8ビット版GemmaはGPUでスワップが発生しました。いずれもSharpAIの計測値で、当サイトの計測ではありません。
+- SwiftLMはClaude Codeで使えますか？
+- サーバーのソースコードを見る限り、そのままでは使えません。提供されるのはOpenAI形式のルート（`/v1/models`、`/v1/chat/completions`、`/v1/completions`）で、Claude Codeが使うAnthropic形式の`/v1/messages`ルートは確認できませんでした。変換プロキシを挟むか、[oMLX](/ja/power-local-llm/omlx-review)のようにAnthropic Messagesエンドポイントを公開しているサーバーを使う必要があります。
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLMサーバーのソースコード（Server.swift）
+- --api-keyや--corsを含むコマンドラインオプションとHTTPルート。
+- https://docs.ollama.com/faq
+- KVキャッシュ型の設定に関するOllamaのドキュメント。
+- https://ollama.com/blog/mlx
+- Ollama公式ブログ：Apple Silicon上のMLX
+- https://github.com/ml-explore/mlx-swift-lm
+- GitHubのml-explore/mlx-swift-lm
+- SwiftLMとよく混同されるSwiftライブラリ。
+- https://github.com/jundot/omlx
+- Anthropic Messages APIエンドポイントを記載したREADME。
+- SwiftLM 评测：Mac 上的 Swift MLX 服务器
+- SwiftLM（[github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)）是一款免费、开源、原生 Swift 编写的推理服务器，通过严格兼容 OpenAI 的 API，在 Apple Silicon 上运行 [MLX](https://github.com/ml-explore/mlx) 模型，全程不涉及 Python 运行时。它由 SharpAI 开发——这是一家硅谷公司，平时以将机器学习应用于 CCTV 和 NVR 监控系统而闻名——并附带配套应用 SwiftBuddy，用于完全在设备端聊天，支持 iOS/iPadOS
+- SwiftLM 评测：在 Apple Silicon 上运行 MLX 模型的免费 Swift LLM 服务器。安装步骤、Mac 版应用、32 GB 实测数据以及与 Ollama 的对比。
+- **SwiftLM 是一款用 Swift 编写的免费开源（MIT）推理服务器，无需 Python，即可在 Apple Silicon Mac 上运行 MLX 模型，并提供兼容 OpenAI 的 API。**它由 SharpAI 开发，需要 macOS 14.0 或更高版本，没有 Windows、Linux 或 Intel Mac 版本。
+- SwiftLM 是一款面向 Apple Silicon Mac 的免费、开源（MIT 许可）推理服务器，原生使用 Swift 而非 Python 编写，通过严格兼容 OpenAI 的 API（`/v1/chat/completions`、`/v1/models`）提供 MLX 格式的模型服务。它完全免费——没有定价页面、账户或付费套餐——同时附带免费配套应用 SwiftBuddy，可在 iPhone、iPad 和 Mac 上运行模型。
+- GitHub 星标 ${st.zh('swiftlm')}，分叉 57；最新版本为 b1057，上游最近更新于 ${upd('zh')}；仓库创建于 2026 年 3 月 21 日
+- 附带 SwiftBuddy，一款免费开源的配套应用，可在 iOS/iPadOS 设备端与 MLX 模型聊天；GitHub 发布版本中还包含 macOS 磁盘映像
+- SwiftLM 是一款免费、开源（MIT）的原生 Swift 推理服务器，面向 Apple Silicon，通过严格兼容 OpenAI 的 API 提供 MLX 模型服务，不涉及 Python 运行时，并附带名为 SwiftBuddy 的配套应用，支持 iOS/iPadOS 和 macOS。
+- SwiftLM 是一个在搭载 Apple Silicon 的 Mac 上运行的命令行程序，它加载一个 AI 模型，让其他应用能像与 OpenAI 服务器通信一样与它对话——只不过一切都运行在你自己的机器上，直接编译为原生 Metal 代码，而不经过 Python。配套应用 SwiftBuddy 则直接在 iPhone、iPad 或 Mac 上做类似的事情。
+- 附带 SwiftBuddy，一款免费开源的配套应用（iOS/iPadOS 和 macOS），可从 HuggingFace 下载 MLX 模型并在设备端运行
+- GitHub 星标 ${st.zh('swiftlm')}，分叉 57；最新版本为 b1057，上游最近更新于 ${upd('zh')}；2026 年 11 月 19 日至 12 月 19 日期间共发布 27 个带标签版本
+- 实现语言：Swift，使用 Metal 内核编译以进行 GPU 计算——没有 Python，没有会成为并发请求瓶颈的全局解释器锁（GIL），也没有额外的内存拷贝
+- 规模：截至 ${upd('zh')}，GitHub 星标 ${st.zh('swiftlm')}，分叉 57，贡献者 15 位
+- 仓库创建时间：2026 年 3 月 21 日——截至 ${upd('zh')} 约九个月
+- 贡献者：截至 ${upd('zh')} 共 15 位，包括在 SSD 专家流式加载和 TurboQuant KV 缓存压缩方面获得署名的工程工作
+- 最新版本：b1057，发布于 ${upd('zh')}，包含命令行压缩包和 macOS 版 SwiftBuddy 磁盘映像；2026 年 11 月 19 日至 12 月 19 日期间共发布 27 个带标签版本
+- 一个创建不到一年的仓库保持较快的发布节奏，说明开发活跃，但不一定意味着具备生产环境的稳定性——在将生产工作负载依赖于 SwiftLM 之前，请直接查看该仓库自身的 issue 追踪记录和近期提交历史。
+- SwiftBuddy macOS 桌面应用（.dmg）
+- 根据仓库自身的 Requirements 章节，SwiftLM 需要 macOS 14.0 以上、Apple Silicon（M1–M5）、Xcode 命令行工具以及 Metal Toolchain（可通过 `xcodebuild -downloadComponent MetalToolchain` 安装）。截至本评测时，SwiftBuddy 尚未通过 App Store 分发——由于其 `.xcodeproj` 被 git 忽略并通过 `generate_xcodeproj.py` 在本地生成，构建 iPhone 和 iPad 版本需要 Xcode 和你自己的 Apple 开发者账户。Mac
+- 采用 llama.cpp/GGML 后端的 Go 服务器；在 Apple Silicon 上另有 MLX 引擎（2026 年 3 月发布预览，版本 0.19）
+- 仅 macOS 14+、Apple Silicon，另有 SwiftBuddy 应用（iOS、macOS）
+- 通过其自有模型库和 Modelfile 系统使用 GGUF，部分模型另有 MLX 版本
+- `OLLAMA_KV_CACHE_TYPE` 可将 KV 缓存量化为 q8_0 或 q4_0（需启用 Flash Attention）
+- 标准操作系统内存映射；文档中未提及 SSD 专家流式加载
+- GitHub 星标 ${st.zh('swiftlm')}，仓库创建于 2026 年 3 月
+- 你希望服务器本身就是图形应用——SwiftLM 是命令行服务器，图形界面部分是独立应用 SwiftBuddy，README 主要将其说明为 iPhone 和 iPad 应用
+- SwiftLM 本身是一个命令行服务器。图形化部分是同一仓库中的独立应用 SwiftBuddy：README 将它描述为 iPhone 和 iPad 应用，GitHub 发布版本中还包含 macOS 版 SwiftBuddy 磁盘映像。
+- SwiftBuddy 是 SwiftLM 的免费开源配套应用，可从 HuggingFace 下载 MLX 模型，并通过 MLX Swift 直接在设备端运行。README 将它描述为需用 Xcode 构建的 iPhone 和 iPad 应用（截至本评测时未在 App Store 上架），GitHub 发布版本中还包含 macOS 版 SwiftBuddy 磁盘映像。
+- 两者都在兼容 OpenAI 的 API 之后提供本地模型服务。Ollama 支持 macOS、Windows 和 Linux，生态系统庞大得多，现在在 Apple Silicon 上也有 MLX 引擎。SwiftLM 仅限 Apple Silicon，并加入了 TurboQuant KV 压缩和面向超大 MoE 模型的 SSD 专家流式加载。详见上文专门的 [SwiftLM 对比 Ollama](#swiftlm-vs-ollama)。
+- SwiftLM 和 mlx-swift-lm 是同一个东西吗？
+- 不是。[mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) 是 MLX 团队（ml-explore）的 Swift 库，用于在你自己的代码中运行语言和视觉模型。SwiftLM 是 SharpAI 开箱即用的服务器。SharpAI 还维护着自己的分支 `SharpAI/mlx-swift-lm`，SwiftLM 的 README 中有提及。
+- 其他设备能访问 SwiftLM 服务器吗？它有密码保护吗？
+- 服务器默认绑定 `127.0.0.1`，因此只有本机可以访问。服务器源代码还提供 `--api-key`（Bearer 令牌认证）和 `--cors` 选项。不设置 `--api-key` 就没有任何认证，因此在用 `--host` 向网络开放之前请先设置。
+- 32 GB 的 Mac 能用 SwiftLM 运行什么？
+- 开发者的 README 给出了在基础款 32 GB Mac mini M6 上、短提示词下的结果：gemma-4-26b-a4b-it-4bit（15.3 GB）为 53.9 tok/s，Qwen3.6-35B-A3B-UD-MLX-4bit（21.6 GB）在 GPU 上为 48.4 tok/s，使用 `--stream-experts` 时为 14.1 tok/s，稠密模型 Qwen3.8-27B-4bit 为 9.5 tok/s。8 比特版 Gemma 在 GPU 上出现了交换内存。这些是 SharpAI 的测量值，并非我们的测量。
+- SwiftLM 能配合 Claude Code 使用吗？
+- 从服务器源代码看，不能直接使用：它提供的是 OpenAI 风格路由（`/v1/models`、`/v1/chat/completions`、`/v1/completions`），我们没有发现 Claude Code 所用的 Anthropic 风格 `/v1/messages` 路由。你需要一个转换代理，或选择文档中提供 Anthropic Messages 端点的服务器，例如 [oMLX](/zh/power-local-llm/omlx-review)。
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLM 服务器源代码（Server.swift）
+- 命令行选项和 HTTP 路由，包括 --api-key 和 --cors。
+- https://docs.ollama.com/faq
+- https://ollama.com/blog/mlx
+- Ollama 博客：Apple Silicon 上的 MLX
+- Ollama 于 2026 年 3 月发布的 MLX 引擎预览公告。
+- https://github.com/ml-explore/mlx-swift-lm
+- GitHub 上的 ml-explore/mlx-swift-lm
+- https://github.com/jundot/omlx
+- README 中列有 Anthropic Messages API 端点。
+- مراجعة SwiftLM: خادم Swift MLX لأجهزة Apple Silicon
+- SwiftLM ([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM)) هو خادم استدلال مجاني ومفتوح المصدر، مكتوب أصلاً بلغة Swift، يشغّل نماذج [MLX](https://github.com/ml-explore/mlx) على أجهزة Apple Silicon عبر واجهة برمجة تطبيقات متوافقة بشكل صارم مع OpenAI، دون أي حاجة إلى بيئة تشغيل Python.
+- مراجعة SwiftLM: خادم LLM مجاني بلغة Swift لنماذج MLX على Apple Silicon. خطوات التثبيت وتطبيق Mac ونتائج على 32 جيجابايت ومقارنة مع Ollama.
+- **SwiftLM خادم استدلال مجاني ومفتوح المصدر (MIT) مكتوب بلغة Swift، يشغّل نماذج MLX على أجهزة Mac بمعالجات Apple Silicon عبر واجهة متوافقة مع OpenAI دون Python.** تطوّره SharpAI. يتطلب macOS 14.0 أو أحدث، ولا يوجد إصدار لأنظمة Windows أو Linux أو Intel Mac.
+- SwiftLM هو خادم استدلال مجاني ومفتوح المصدر (برخصة MIT) لأجهزة Mac ذات معالجات Apple Silicon، مكتوب أصلاً بلغة Swift بدلاً من Python، يقدّم نماذج بصيغة MLX عبر واجهة برمجة تطبيقات متوافقة بشكل صارم مع OpenAI (`/v1/chat/completions`، `/v1/models`). وهو مجاني بالكامل — لا توجد صفحة أسعار ولا حساب ولا 
+- ${st.ar('swiftlm')} نجمة و57 نسخة متفرعة على GitHub؛ أحدث إصدار b1057، وآخر تحديث للمشروع في ${upd('ar')}؛ أُنشئ المستودع في 21 مارس 2026
+- يُوزَّع مع SwiftBuddy، وهو تطبيق مرافق مجاني ومفتوح المصدر للدردشة على الجهاز مع نماذج MLX على iOS/iPadOS، وتتضمن إصدارات GitHub أيضًا صورة قرص لنظام macOS
+- SwiftLM هو خادم استدلال أصلي بلغة Swift، مجاني ومفتوح المصدر (MIT)، لأجهزة Apple Silicon، يقدّم نماذج MLX عبر واجهة برمجة تطبيقات متوافقة بشكل صارم مع OpenAI دون أي بيئة تشغيل Python، ويُوزَّع مع تطبيق مرافق يُسمى SwiftBuddy لأنظمة iOS/iPadOS وmacOS.
+- SwiftLM هو برنامج يعمل من سطر الأوامر على جهاز Mac بمعالج Apple Silicon، يحمّل نموذج ذكاء اصطناعي ويتيح لتطبيقات أخرى التحدث معه بنفس الطريقة التي تتحدث بها مع خوادم OpenAI — إلا أن كل شيء هنا يعمل على جهازك الخاص، ومُترجَم مباشرة إلى كود Metal أصلي بدلاً من المرور عبر Python. ويقوم التطبيق المرافق 
+- يُوزَّع مع SwiftBuddy، وهو تطبيق مرافق مجاني ومفتوح المصدر (iOS/iPadOS وmacOS) يُنزّل نماذج MLX من HuggingFace ويشغّلها على الجهاز مباشرة
+- ${st.ar('swiftlm')} نجمة و57 نسخة متفرعة على GitHub؛ أحدث إصدار b1057، وآخر تحديث للمشروع في ${upd('ar')}؛ صدر 27 إصدارًا موسومًا بين 19 نوفمبر و19 ديسمبر 2026
+- لغة التنفيذ: Swift، مُترجَمة بنواة Metal للحوسبة على وحدة معالجة الرسومات — دون Python، ودون قفل مفسّر عام (GIL) يُبطئ الطلبات المتزامنة، ودون نسخ إضافية للذاكرة
+- الحجم: ${st.ar('swiftlm')} نجمة على GitHub و57 نسخة متفرعة و15 مساهمًا حتى ${upd('ar')}
+- تاريخ إنشاء المستودع: 21 مارس 2026 — أي قرابة تسعة أشهر حتى ${upd('ar')}
+- المساهمون: 15 حتى ${upd('ar')}، من ضمنهم أعمال هندسية موثّقة على ميزتي بث الخبراء من SSD وضغط ذاكرة KV المؤقتة عبر TurboQuant
+- أحدث إصدار: b1057، نُشر في ${upd('ar')} مع أرشيف لسطر الأوامر وصورة قرص لتطبيق SwiftBuddy على macOS؛ وصدر 27 إصدارًا موسومًا بين 19 نوفمبر و19 ديسمبر 2026
+- وتيرة الإصدارات السريعة لمستودع عمره أقل من عام هي علامة على تطوير نشط، وليست بالضرورة دليلاً على استقرار جاهز للإنتاج — يُنصح بمراجعة متتبّع المشكلات الخاص بالمستودع وسجل الالتزامات الأخيرة مباشرة قبل الاعتماد على SwiftLM في عبء عمل إنتاجي.
+- تطبيق SwiftBuddy لسطح المكتب على macOS (.dmg)
+- بحسب قسم المتطلبات الخاص بالمستودع نفسه، يحتاج SwiftLM إلى macOS 14.0 فأحدث على معالجات Apple Silicon (من M1 إلى M5)، وأدوات سطر أوامر Xcode، وMetal Toolchain (القابلة للتثبيت عبر `xcodebuild -downloadComponent MetalToolchain`). SwiftBuddy غير متاح عبر App Store حتى وقت كتابة هذه المراجعة — ويتطلب ب
+- خادم Go بخلفية llama.cpp/GGML، وعلى Apple Silicon محرك MLX أيضًا (أُعلنت معاينته في مارس 2026، الإصدار 0.19)
+- macOS 14+، معالجات Apple Silicon فقط، إضافة إلى تطبيق SwiftBuddy (iOS وmacOS)
+- GGUF عبر مكتبة نماذجه الخاصة ونظام Modelfile، مع إصدارات MLX لبعض النماذج
+- يضبط `OLLAMA_KV_CACHE_TYPE` ذاكرة KV مكمّمة (q8_0 أو q4_0، مع Flash Attention)
+- تعيين الذاكرة القياسي لنظام التشغيل؛ لا توثيق لبث الخبراء من SSD
+- ${st.ar('swiftlm')} نجمة على GitHub، والمستودع أُنشئ في مارس 2026
+- أردت أن يكون الخادم نفسه تطبيقًا رسوميًا — SwiftLM خادم يعمل من سطر الأوامر؛ وجانبه الرسومي هو تطبيق SwiftBuddy المنفصل الذي يوثّقه ملف README أساسًا لـ iPhone وiPad
+- SwiftLM نفسه خادم يعمل من سطر الأوامر. أما الجزء الرسومي فهو SwiftBuddy، وهو تطبيق منفصل في المستودع نفسه: يصفه ملف README بأنه تطبيق لـ iPhone وiPad، وتتضمن إصدارات GitHub أيضًا صورة قرص لتطبيق SwiftBuddy على macOS.
+- SwiftBuddy هو تطبيق SwiftLM المرافق المجاني والمفتوح المصدر. ينزّل نماذج MLX من HuggingFace ويشغّلها مباشرة على الجهاز عبر MLX Swift. يصفه ملف README بأنه تطبيق لـ iPhone وiPad يُبنى عبر Xcode (غير متاح في App Store حتى وقت كتابة هذه المراجعة)، وتتضمن إصدارات GitHub أيضًا صورة قرص لتطبيق SwiftBuddy 
+- يقدّم كلاهما نماذج محلية خلف واجهة برمجة تطبيقات متوافقة مع OpenAI. يدعم Ollama أنظمة macOS وWindows وLinux بنظام بيئي أكبر بكثير، وصار لديه أيضًا محرك MLX على Apple Silicon. أما SwiftLM فمقتصر على Apple Silicon ويضيف ضغط KV عبر TurboQuant وبث الخبراء من SSD لنماذج MoE الضخمة. راجع [مقارنة SwiftLM م
+- هل SwiftLM هو نفسه mlx-swift-lm؟
+- لا. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm) مكتبة Swift من فريق MLX (ml-explore) لتشغيل نماذج اللغة والرؤية داخل شيفرتك الخاصة. أما SwiftLM فهو خادم SharpAI الجاهز للتشغيل. وتحافظ SharpAI أيضًا على نسختها المتفرعة `SharpAI/mlx-swift-lm` التي يشير إليها ملف README الخاص بـ SwiftLM.
+- هل تستطيع أجهزة أخرى الوصول إلى خادم SwiftLM، وهل هو محمي بكلمة مرور؟
+- يستمع الخادم افتراضيًا على `127.0.0.1`، لذا لا يصل إليه إلا جهاز Mac نفسه. ويوفّر كود الخادم أيضًا الخيارين `--api-key` (مصادقة برمز Bearer) و`--cors`. دون `--api-key` لا توجد أي مصادقة، لذا اضبطه قبل فتح الخادم لشبكتك عبر `--host`.
+- ما الذي يعمل بـ SwiftLM على Mac بذاكرة 32 جيجابايت؟
+- يورد ملف README الخاص بالمطوّر هذه النتائج على Mac mini M6 الأساسي بذاكرة 32 جيجابايت مع مطالبات قصيرة: gemma-4-26b-a4b-it-4bit (15.3 جيجابايت) بسرعة 53.9 رمزًا/ثانية، وQwen3.6-35B-A3B-UD-MLX-4bit (21.6 جيجابايت) بسرعة 48.4 رمزًا/ثانية على وحدة الرسوميات أو 14.1 مع `--stream-experts`، والنموذج الكثي
+- هل يمكنني استخدام SwiftLM مع Claude Code؟
+- ليس مباشرة بحسب كود الخادم: فهو يوفّر مسارات بأسلوب OpenAI (`/v1/models` و`/v1/chat/completions` و`/v1/completions`)، ولم نجد مسار `/v1/messages` بأسلوب Anthropic الذي يستخدمه Claude Code. ستحتاج إلى وسيط تحويل، أو إلى خادم يوثّق نقطة نهاية Anthropic Messages مثل [oMLX](/ar/power-local-llm/omlx-revi
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- كود خادم SwiftLM (Server.swift)
+- خيارات سطر الأوامر ومسارات HTTP، ومنها --api-key و--cors.
+- https://docs.ollama.com/faq
+- الأسئلة الشائعة لـ Ollama
+- توثيق Ollama لإعداد نوع ذاكرة KV المؤقتة.
+- https://ollama.com/blog/mlx
+- مدونة Ollama: ‏MLX على Apple Silicon
+- إعلان Ollama عن معاينة محرك MLX في مارس 2026.
+- https://github.com/ml-explore/mlx-swift-lm
+- ml-explore/mlx-swift-lm على GitHub
+- مكتبة Swift التي يُخلط غالبًا بينها وبين SwiftLM.
+- https://github.com/jundot/omlx
+- ملف README يذكر نقطة نهاية Anthropic Messages.
+- SwiftLM 리뷰: Apple Silicon Swift MLX 서버
+- SwiftLM([github.com/SharpAI/SwiftLM](https://github.com/SharpAI/SwiftLM))은 무료 오픈소스 네이티브 Swift 추론 서버로, Python 런타임 없이 엄격하게 OpenAI 호환 API를 통해 Apple Silicon에서 [MLX](https://github.com/ml-explore/mlx) 모델을 실행합니다. 개발사는 SharpAI로, 실리콘밸리에 위치한 기업이며 평소에는 CCTV 및 NVR 감시 시스템에 머신러닝을 적용하는 것으로 알려져 있습니다. 완전히 온디바이스로 채팅
+- SwiftLM 리뷰: Apple Silicon에서 MLX 모델을 실행하는 무료 Swift LLM 서버. 설치 방법, Mac 앱, 32GB 실측치, Ollama 비교를 정리했습니다.
+- **SwiftLM은 Swift로 작성된 무료 오픈소스(MIT) 추론 서버로, Python 없이 Apple Silicon Mac에서 MLX 모델을 실행하고 OpenAI 호환 API를 제공합니다.** 개발사는 SharpAI입니다. macOS 14.0 이상이 필요하며 Windows, Linux, Intel Mac용 빌드는 없습니다.
+- SwiftLM은 Apple Silicon Mac을 위한 무료 오픈소스(MIT 라이선스) 추론 서버로, Python이 아닌 네이티브 Swift로 작성되었으며, 엄격하게 OpenAI 호환 API(`/v1/chat/completions`, `/v1/models`)를 통해 MLX 형식의 모델을 제공합니다. 완전히 무료이며 가격 페이지도, 계정도, 유료 등급도 없습니다. 또한 iPhone, iPad, Mac에서 모델을 실행하는 무료 동반 앱 SwiftBuddy도 함께 제공됩니다.
+- GitHub 스타 ${st.ko('swiftlm')}개, 포크 57개; 최신 릴리스 b1057, 업스트림 최종 업데이트 ${upd('ko')}; 저장소는 2026년 3월 21일 생성
+- MLX 모델과 온디바이스로 채팅하는 무료 오픈소스 동반 앱 SwiftBuddy(iOS/iPadOS) 제공, GitHub 릴리스에는 macOS 디스크 이미지도 포함
+- SwiftLM은 무료 오픈소스(MIT) 네이티브 Swift 추론 서버로, Apple Silicon에서 Python 런타임 없이 엄격하게 OpenAI 호환 API를 통해 MLX 모델을 제공하며, iOS/iPadOS 및 macOS용 동반 앱 SwiftBuddy를 함께 제공합니다.
+- SwiftLM은 Apple Silicon을 탑재한 Mac에서 실행되는 명령줄 프로그램으로, AI 모델을 불러와 다른 앱들이 마치 OpenAI 서버와 대화하듯 통신할 수 있게 해줍니다 — 다만 모든 것이 자신의 기기에서 실행되며, Python을 거치지 않고 네이티브 Metal 코드로 직접 컴파일됩니다. 동반 앱 SwiftBuddy는 iPhone, iPad, Mac에서 직접 비슷한 작업을 수행합니다.
+- HuggingFace에서 MLX 모델을 다운로드하여 온디바이스로 실행하는 무료 오픈소스 동반 앱 SwiftBuddy(iOS/iPadOS 및 macOS)를 제공합니다
+- GitHub 스타 ${st.ko('swiftlm')}개, 포크 57개; 최신 릴리스 b1057, 업스트림 최종 업데이트 ${upd('ko')}; 2026년 11월 19일부터 12월 19일까지 태그 릴리스 27개
+- 구현 언어: Swift. GPU 연산을 위해 Metal 커널로 컴파일되며, Python을 사용하지 않아 동시 요청의 병목이 되는 전역 인터프리터 락(GIL)이 없고, 추가 메모리 복사도 없습니다
+- 규모: ${upd('ko')} 기준 GitHub 스타 ${st.ko('swiftlm')}개, 포크 57개, 기여자 15명
+- 저장소 생성일: 2026년 3월 21일 — ${upd('ko')} 기준 약 9개월
+- 기여자: ${upd('ko')} 기준 15명이며, SSD 전문가 스트리밍과 TurboQuant KV 캐시 압축에 대한 명시적인 엔지니어링 기여를 포함합니다
+- 최신 릴리스: b1057(${upd('ko')} 공개). 명령줄 아카이브와 macOS용 SwiftBuddy 디스크 이미지가 포함되며, 2026년 11월 19일부터 12월 19일까지 태그 릴리스가 27개 나왔습니다
+- 생성된 지 1년이 안 된 저장소가 빠른 릴리스 주기를 유지하는 것은 활발한 개발의 신호이지만, 반드시 프로덕션 안정성을 의미하지는 않습니다 — 프로덕션 워크로드에서 SwiftLM에 의존하기 전에 저장소 자체의 이슈 트래커와 최근 커밋 이력을 직접 확인하십시오.
+- macOS용 SwiftBuddy 데스크톱 앱(.dmg)
+- 저장소 자체의 Requirements 섹션에 따르면, SwiftLM에는 macOS 14.0 이상, Apple Silicon(M1~M5), Xcode Command Line Tools, 그리고 Metal Toolchain(`xcodebuild -downloadComponent MetalToolchain`으로 설치 가능)이 필요합니다. SwiftBuddy는 이 리뷰 시점 기준 App Store를 통해 배포되지 않습니다. iPhone·iPad 버전은 `.xcodeproj`가 git에서 제외되어 `generate_xcodeproj.py`로
+- llama.cpp/GGML 백엔드를 쓰는 Go 서버, Apple Silicon에서는 MLX 엔진도 제공(2026년 3월 프리뷰 발표, 버전 0.19)
+- macOS 14+, Apple Silicon 전용, 추가로 SwiftBuddy 앱(iOS, macOS)
+- 자체 모델 라이브러리 및 Modelfile 시스템을 통한 GGUF, 일부 모델은 MLX 빌드 제공
+- `OLLAMA_KV_CACHE_TYPE`으로 KV 캐시를 q8_0 또는 q4_0로 양자화(Flash Attention 필요)
+- 표준 OS 메모리 매핑, SSD 전문가 스트리밍은 문서화되어 있지 않음
+- GitHub 스타 ${st.ko('swiftlm')}개, 저장소는 2026년 3월 생성
+- 서버 자체가 그래픽 앱이길 원하는 경우 — SwiftLM은 명령줄 서버이며, 그래픽 쪽은 별도 앱 SwiftBuddy이고 README는 이를 주로 iPhone·iPad용으로 설명합니다
+- SwiftLM 자체는 명령줄 서버입니다. 그래픽 부분은 같은 저장소의 별도 앱인 SwiftBuddy입니다. README는 이를 iPhone·iPad 앱으로 설명하며, GitHub 릴리스에는 macOS용 SwiftBuddy 디스크 이미지도 포함됩니다.
+- SwiftBuddy는 SwiftLM의 무료 오픈소스 동반 앱으로, HuggingFace에서 MLX 모델을 다운로드해 MLX Swift를 통해 온디바이스에서 직접 실행합니다. README는 이를 Xcode로 빌드하는 iPhone·iPad 앱으로 설명하며(이 리뷰 시점 기준 App Store 미배포), GitHub 릴리스에는 macOS용 SwiftBuddy 디스크 이미지도 포함됩니다.
+- 둘 다 OpenAI 호환 API 뒤에서 로컬 모델을 제공합니다. Ollama는 macOS, Windows, Linux를 지원하고 생태계가 훨씬 크며, 이제 Apple Silicon에서 MLX 엔진도 제공합니다. SwiftLM은 Apple Silicon 전용이며 TurboQuant KV 압축과 초대형 MoE 모델을 위한 SSD 전문가 스트리밍을 추가로 제공합니다. 자세한 내용은 위의 전용 [SwiftLM vs. Ollama 비교](#swiftlm-vs-ollama)를 참고하십시오.
+- SwiftLM은 mlx-swift-lm과 같은 것입니까?
+- 아닙니다. [mlx-swift-lm](https://github.com/ml-explore/mlx-swift-lm)은 MLX 팀(ml-explore)의 Swift 라이브러리로, 자신의 코드 안에서 언어·비전 모델을 실행하는 데 씁니다. SwiftLM은 SharpAI의 바로 쓸 수 있는 서버입니다. SharpAI는 자체 포크 `SharpAI/mlx-swift-lm`도 유지하며 SwiftLM README에서 이를 언급합니다.
+- 다른 기기에서 SwiftLM 서버에 접속할 수 있습니까? 비밀번호 보호가 됩니까?
+- 서버는 기본적으로 `127.0.0.1`에 바인딩되므로 같은 Mac에서만 접속할 수 있습니다. 서버 소스 코드에는 `--api-key`(Bearer 토큰 인증)와 `--cors` 옵션도 있습니다. `--api-key`가 없으면 인증이 없으므로, `--host`로 네트워크에 열기 전에 설정하십시오.
+- 32GB Mac에서 SwiftLM으로 무엇을 실행할 수 있습니까?
+- 개발사 README는 기본형 32GB Mac mini M6에서 짧은 프롬프트로 얻은 결과를 제시합니다. gemma-4-26b-a4b-it-4bit(15.3GB) 53.9 tok/s, Qwen3.6-35B-A3B-UD-MLX-4bit(21.6GB) GPU 48.4 tok/s, `--stream-experts` 사용 시 14.1 tok/s, 밀집 모델 Qwen3.8-27B-4bit 9.5 tok/s입니다. 8비트 Gemma 빌드는 GPU에서 스왑이 발생했습니다. 모두 SharpAI의 측정값이며 저희 측정이 아닙니다.
+- Claude Code와 함께 SwiftLM을 사용할 수 있습니까?
+- 서버 소스 코드를 보면 바로는 불가능합니다. OpenAI 방식 경로(`/v1/models`, `/v1/chat/completions`, `/v1/completions`)를 제공하며, Claude Code가 사용하는 Anthropic 방식의 `/v1/messages` 경로는 찾지 못했습니다. 변환 프록시를 쓰거나 [oMLX](/ko/power-local-llm/omlx-review)처럼 Anthropic Messages 엔드포인트를 문서화한 서버를 사용해야 합니다.
+- https://github.com/SharpAI/SwiftLM/blob/main/Sources/SwiftLM/Server.swift
+- SwiftLM 서버 소스 코드(Server.swift)
+- --api-key, --cors를 포함한 명령줄 옵션과 HTTP 경로.
+- https://docs.ollama.com/faq
+- KV 캐시 유형 설정에 관한 Ollama 문서.
+- https://ollama.com/blog/mlx
+- Ollama 블로그: Apple Silicon의 MLX
+- 2026년 3월 Ollama의 MLX 엔진 프리뷰 발표.
+- https://github.com/ml-explore/mlx-swift-lm
+- GitHub의 ml-explore/mlx-swift-lm
+- SwiftLM과 자주 혼동되는 Swift 라이브러리.
+- https://github.com/jundot/omlx
+- Anthropic Messages API 엔드포인트를 명시한 README.
