@@ -456,6 +456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Bezugsquelle',
         content: [
           '**Die App wird über den App Store installiert; es gibt weder einen Android-Build noch einen Desktop-Build noch Quellcode.** Der Entwickler hat keine Produktwebsite außer der unten genannten Support-Seite.',
+          'Im deutschen App Store erscheinen Beschreibung und Versionshinweise auf Chinesisch; den englischen Text zeigt der [US-Eintrag](https://apps.apple.com/us/app/id6759458075). Der [deutsche Eintrag](https://apps.apple.com/de/app/id6759458075) vermerkt außerdem, dass sich Changwen Li nicht als Händler für diese App ausgewiesen hat und dass für Verbraucher im Europäischen Wirtschaftsraum die Verbraucherrechte nicht für Verträge mit diesem Anbieter gelten.',
         ],
         columns: ['Plattform', 'Bezugsquelle'],
         rows: [
@@ -538,6 +539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Die Apple-App „Übersetzen“ kann auf dem iPhone ohne Zusatz-App übersetzen, probieren Sie sie also, bevor Sie für Modelle bezahlen.** Laut [Apples Anleitung zu den Einstellungen](https://support.apple.com/de-de/guide/iphone/iphddb6e7264/ios) laden Sie Sprachen unter Einstellungen > Apps > Übersetzen > Sprachen und stellen dann „Auf dem Gerät übersetzen“ auf „Immer“; bei „Automatisch“ können Übersetzungen auf Apple-Servern verarbeitet werden, wenn eine Sprache nicht geladen ist.',
           'On-Device AI Translator bringt zusätzlich die Modelle Hy-MT2, TranslateGemma und Qwen mit. PromptQuorum hat die Übersetzungsqualität nicht mit Apples „Übersetzen“-App verglichen.',
+          'Deutsch steht in Apples [Liste der Funktionsverfügbarkeit](https://www.apple.com/ios/feature-availability/) bei den Sprachen der App „Übersetzen“. Als weitere kostenlose Möglichkeit kann [Google Übersetzer](https://apps.apple.com/de/app/id414706506) [heruntergeladene Sprachen offline übersetzen](https://support.google.com/translate/answer/6142473?hl=de&co=GENIE.Platform%3DiOS). PromptQuorum hat die Qualität dieser Apps nicht verglichen.',
         ],
       },
       whoShouldUse: {
@@ -637,6 +639,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Support-Seite des Entwicklers](https://on-device-ai-application.github.io/translator-site/) — die englische und chinesische Support-Seite des Entwicklers.',
           '[Datenschutzerklärung](https://on-device-ai-application.github.io/translator-site/privacy_en.html) — Datenverarbeitung und Netzwerknutzung, gültig ab 1. Januar 2025.',
           '[Apple: Einstellungen für „Übersetzen“ auf dem iPhone ändern](https://support.apple.com/de-de/guide/iphone/iphddb6e7264/ios) — Sprach-Downloads und die Einstellung „Auf dem Gerät übersetzen“.',
+          '[Apple: Verfügbarkeit von iOS-Funktionen](https://www.apple.com/ios/feature-availability/), [Google Übersetzer im App Store](https://apps.apple.com/de/app/id414706506), [Google-Übersetzer-Hilfe](https://support.google.com/translate/answer/6142473?hl=de&co=GENIE.Platform%3DiOS) — Sprachen und Offline-Übersetzung der Alternativen.',
           'Modellkarten auf Hugging Face: [Hy-MT2 1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B), [TranslateGemma 4B](https://huggingface.co/google/translategemma-4b-it), [Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B) und [Qwen2.5 3B](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) — Lizenzen.',
         ],
       },
@@ -1371,6 +1374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '入手方法',
         content: [
           '**アプリはApp Storeからインストールします。Android版、デスクトップ版、ソースコードは提供されていません。** 開発者には、下記のサポートページ以外に製品サイトはありません。',
+          '日本のApp Storeでは、アプリの説明文とバージョン履歴が中国語で表示されます。英語の説明は[米国のApp Storeの掲載ページ](https://apps.apple.com/us/app/id6759458075)で読めます。',
         ],
         columns: ['プラットフォーム', '入手先'],
         rows: [
@@ -1453,6 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Appleの「翻訳」アプリは追加のアプリなしでiPhone上で翻訳できるので、モデルに課金する前に試してください。** [Appleの設定ガイド](https://support.apple.com/ja-jp/guide/iphone/iphddb6e7264/ios)によると、「設定」＞「アプリ」＞「翻訳」＞「言語」で言語をダウンロードし、「デバイス上で翻訳」を「常に共有」にします（Appleのガイドの表記のままで、翻訳を常にデバイス上で処理する設定です）。「自動」の場合、言語がダウンロードされていなければ、翻訳はAppleのサーバで処理されることがあります。',
           'On-Device AI Translatorでは、これに加えてHy-MT2・TranslateGemma・Qwenのモデルを使えます。PromptQuorumは、Appleの「翻訳」アプリとの翻訳品質の比較はしていません。',
+          '日本語は、Appleの[利用可能な機能の一覧](https://www.apple.com/ios/feature-availability/)で「翻訳」アプリの対応言語に含まれています。ほかの無料の選択肢として、[Google翻訳](https://apps.apple.com/jp/app/id414706506)もあり、[言語をダウンロードすればオフラインで翻訳](https://support.google.com/translate/answer/6142473?hl=ja&co=GENIE.Platform%3DiOS)できます。PromptQuorumは、この2つと本アプリの翻訳品質を比較していません。',
         ],
       },
       whoShouldUse: {
@@ -1552,6 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[開発者のサポートページ](https://on-device-ai-application.github.io/translator-site/) — 英語・中国語の開発者サポートページ。',
           '[プライバシーポリシー](https://on-device-ai-application.github.io/translator-site/privacy_en.html) — データの扱いとネットワーク利用。2025年1月1日施行。',
           '[Apple：iPhoneで翻訳の設定を変更する](https://support.apple.com/ja-jp/guide/iphone/iphddb6e7264/ios) — 言語のダウンロードと「デバイス上で翻訳」の設定。',
+          '[Apple：iOSの利用可能な機能](https://www.apple.com/ios/feature-availability/)、[Google翻訳（App Store）](https://apps.apple.com/jp/app/id414706506)、[Google翻訳ヘルプ](https://support.google.com/translate/answer/6142473?hl=ja&co=GENIE.Platform%3DiOS) — 代替手段の対応言語とオフライン翻訳。',
           'Hugging Faceのモデルカード：[Hy-MT2 1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B)、[TranslateGemma 4B](https://huggingface.co/google/translategemma-4b-it)、[Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B)、[Qwen2.5 3B](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) — ライセンス。',
         ],
       },
@@ -2591,6 +2597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '어디서 받나요?',
         content: [
           '**앱은 App Store에서 설치합니다. Android 빌드, 데스크톱 빌드, 소스 코드는 제공되지 않습니다.** 개발자에게는 아래 지원 페이지 외에 제품 웹사이트가 없습니다.',
+          '한국 App Store에서는 앱 설명문과 버전 기록이 중국어로 표시됩니다. 영어 설명은 [미국 App Store 목록](https://apps.apple.com/us/app/id6759458075)에서 읽을 수 있습니다.',
         ],
         columns: ['플랫폼', '받는 곳'],
         rows: [
@@ -2673,6 +2680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Apple의 번역 앱은 추가 앱 없이 iPhone에서 번역할 수 있으므로, 모델을 결제하기 전에 먼저 써 보시기 바랍니다.** [Apple 설정 안내](https://support.apple.com/ko-kr/guide/iphone/iphddb6e7264/ios)에 따르면 설정 > 앱 > 번역 > 언어에서 언어를 내려받은 뒤 오프라인 번역을 \'항상\'으로 설정합니다. \'자동\'에서는 언어를 내려받지 않은 경우 Apple 서버에서 번역이 처리될 수 있습니다.',
           'On-Device AI Translator는 여기에 Hy-MT2, TranslateGemma, Qwen 모델을 더합니다. PromptQuorum은 Apple의 번역 앱과 번역 품질을 비교하지 않았습니다.',
+          '한국어는 Apple의 [기능 지원 목록](https://www.apple.com/ios/feature-availability/)에서 번역 앱 지원 언어에 포함됩니다. 한국에서는 다른 무료 선택지도 있습니다. [네이버 파파고](https://apps.apple.com/kr/app/id1147874819)는 App Store 설명에서 인터넷 연결 없이 쓰는 텍스트 번역을 안내하고, Google 번역은 [언어를 내려받아 오프라인으로 번역](https://support.google.com/translate/answer/6142473?hl=ko&co=GENIE.Platform%3DiOS)할 수 있습니다. PromptQuorum은 이 앱들의 번역 품질을 비교하지 않았습니다.',
         ],
       },
       whoShouldUse: {
@@ -2772,6 +2780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[개발자 지원 페이지](https://on-device-ai-application.github.io/translator-site/) — 영어와 중국어로 된 개발자 지원 페이지.',
           '[개인정보 처리방침](https://on-device-ai-application.github.io/translator-site/privacy_en.html) — 데이터 처리와 네트워크 사용. 2025년 1월 1일 시행.',
           '[Apple: iPhone에서 번역 설정 변경하기](https://support.apple.com/ko-kr/guide/iphone/iphddb6e7264/ios) — 언어 다운로드와 오프라인 번역 설정.',
+          '[Apple: iOS 기능 지원 목록](https://www.apple.com/ios/feature-availability/), [네이버 파파고(App Store)](https://apps.apple.com/kr/app/id1147874819), [Google 번역 고객센터](https://support.google.com/translate/answer/6142473?hl=ko&co=GENIE.Platform%3DiOS) — 대안 앱의 언어와 오프라인 번역.',
           'Hugging Face 모델 카드: [Hy-MT2 1.8B](https://huggingface.co/tencent/Hy-MT2-1.8B), [TranslateGemma 4B](https://huggingface.co/google/translategemma-4b-it), [Qwen3 0.6B](https://huggingface.co/Qwen/Qwen3-0.6B), [Qwen2.5 3B](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) — 라이선스.',
         ],
       },

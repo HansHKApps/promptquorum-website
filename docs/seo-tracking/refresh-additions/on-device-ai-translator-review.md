@@ -466,3 +466,14 @@
 158. [ko] `이름은 장소에` : storefront sentence kept; Spain and France added (iTunes lookup shows the same Chinese title).
 159. [ar] `تقول صفحة المتجر وسياسة الخصوصية` : paragraph kept; one ungrammatical clause about the unverified privacy label corrected.
 160. [zh] `据政策,会用到网络的只有` : sentence kept; the word "only" was not in the EN original and is removed.
+
+## 2026-12-18 (vs origin/main)
+- Im deutschen App Store erscheinen Beschreibung und Versionshinweise auf Chinesisch; den englischen Text zeigt der [US-Eintrag](https://apps.apple.com/us/app/id6759458075). Der [deutsche Eintrag](https://apps.apple.com/de/app/id6759458075) vermerkt außerdem, dass sich Changwen Li nicht als Händler fü
+- Deutsch steht in Apples [Liste der Funktionsverfügbarkeit](https://www.apple.com/ios/feature-availability/) bei den Sprachen der App „Übersetzen“. Als weitere kostenlose Möglichkeit kann [Google Übersetzer](https://apps.apple.com/de/app/id414706506) [heruntergeladene Sprachen offline übersetzen](htt
+- [Apple: Verfügbarkeit von iOS-Funktionen](https://www.apple.com/ios/feature-availability/), [Google Übersetzer im App Store](https://apps.apple.com/de/app/id414706506), [Google-Übersetzer-Hilfe](https://support.google.com/translate/answer/6142473?hl=de&co=GENIE.Platform%3DiOS) — Sprachen und Offline
+- 日本のApp Storeでは、アプリの説明文とバージョン履歴が中国語で表示されます。英語の説明は[米国のApp Storeの掲載ページ](https://apps.apple.com/us/app/id6759458075)で読めます。
+- 日本語は、Appleの[利用可能な機能の一覧](https://www.apple.com/ios/feature-availability/)で「翻訳」アプリの対応言語に含まれています。ほかの無料の選択肢として、[Google翻訳](https://apps.apple.com/jp/app/id414706506)もあり、[言語をダウンロードすればオフラインで翻訳](https://support.google.com/translate/answer/6142473?hl=ja&co=GENIE.Platform%3DiOS)できます。PromptQuorumは、この2つと本アプリの翻訳
+- [Apple：iOSの利用可能な機能](https://www.apple.com/ios/feature-availability/)、[Google翻訳（App Store）](https://apps.apple.com/jp/app/id414706506)、[Google翻訳ヘルプ](https://support.google.com/translate/answer/6142473?hl=ja&co=GENIE.Platform%3DiOS) — 代替手段の対応言語とオフライン翻訳。
+- 한국 App Store에서는 앱 설명문과 버전 기록이 중국어로 표시됩니다. 영어 설명은 [미국 App Store 목록](https://apps.apple.com/us/app/id6759458075)에서 읽을 수 있습니다.
+- 한국어는 Apple의 [기능 지원 목록](https://www.apple.com/ios/feature-availability/)에서 번역 앱 지원 언어에 포함됩니다. 한국에서는 다른 무료 선택지도 있습니다. [네이버 파파고](https://apps.apple.com/kr/app/id1147874819)는 App Store 설명에서 인터넷 연결 없이 쓰는 텍스트 번역을 안내하고, Google 번역은 [언어를 내려받아 오프라인으로 번역](https://support.google.com/translate/answer/6142473?hl=
+- [Apple: iOS 기능 지원 목록](https://www.apple.com/ios/feature-availability/), [네이버 파파고(App Store)](https://apps.apple.com/kr/app/id1147874819), [Google 번역 고객센터](https://support.google.com/translate/answer/6142473?hl=ko&co=GENIE.Platform%3DiOS) — 대안 앱의 언어와 오프라인 번역.
