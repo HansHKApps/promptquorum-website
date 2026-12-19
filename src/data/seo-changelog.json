@@ -112101,5 +112101,49 @@
       "period": "2026-11-22..2026-12-19 (EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "adde16b2-ed7c-4457-b5db-2772e7a1f551",
+    "slug": "reins-review",
+    "date": "2026-12-19T09:02:16.070Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Reins Review: Ollama and LM Studio Chat App for iPhone",
+        "new": "Reins iOS Review: Ollama and LM Studio Chat App for iPhone"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Reins review: iPhone and iPad chat app for your Ollama or LM Studio server that also runs MLX models on the device. Free, Pro plans; untested.",
+        "new": "Reins review: the iOS app for your Ollama or LM Studio server that also runs MLX models on iPhone and iPad. Free, with Pro plans; not tested."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de Reins : appli de chat iPhone pour Ollama et LM Studio",
+        "new": "Reins : appli de chat iPhone pour Ollama et LM Studio"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de Reins : chat iPhone pour Ollama et LM Studio",
+        "new": "Reins : appli de chat iPhone pour Ollama et LM Studio"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Reins : appli de chat iPhone et iPad pour votre serveur Ollama ou LM Studio, avec modèles MLX sur l’appareil. Gratuite, formules Pro ; non testée.",
+        "new": "Reins : présentation de l’appli de chat iPhone et iPad pour votre serveur Ollama ou LM Studio, avec modèles MLX locaux. Formules Pro ; non testée."
+      }
+    ],
+    "reason": "batch 2 refresh: version 2.4.1, connect setup section, iOS in title",
+    "queries": [
+      "reins ollama; reins ios; reins app"
+    ],
+    "baseline": {
+      "position": 6.21,
+      "impressions": 481,
+      "clicks": 3,
+      "ctr": 0.006237006237006237,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
   }
 ]
