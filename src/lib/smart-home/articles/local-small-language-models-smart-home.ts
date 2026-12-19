@@ -227,7 +227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-16',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/local-small-language-models-smart-home-overview-hero-de.webp',
@@ -349,6 +349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Llama 3.2 1B und 3B, Gemma 3 und Phi-4-mini haben in diesem Leaderboard kein Ergebnis.',
           'Im selben Setup wie hua-1.7b nennt das Leaderboard für das unveränderte Qwen3 1.7B 75,0 % (Small-Home) und 51,5 % (volles Set).',
           '[hua-1.7b](https://github.com/nk3750/hua) läuft über ein eigenes Server-Skript, nicht über die Ollama-Integration.',
+          'Die Werte sagen nichts über deutsche Befehle: Die von uns geprüften [Testsätze](https://github.com/allenporter/home-assistant-datasets/tree/main/datasets/assist-mini) sind englisch. Prüfen Sie die Trefferquote mit Ihren eigenen Gerätenamen und Formulierungen auf Deutsch.',
         ],
       },
       appliances: {
@@ -364,6 +365,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4-mini (3.8B, Microsoft, MIT-Lizenz):** unterstützt Tool Calling; laut [Model Card](https://huggingface.co/microsoft/Phi-4-mini-instruct) kann es gelegentlich Funktionsnamen erfinden.',
           '**Gemma 3 1B und 4B:** Sie können chatten, haben in der Ollama-Bibliothek aber kein Tools-Tag, daher kann die Ollama-Integration von Home Assistant damit keine Geräte steuern. Gemma 4 E2B unterstützt Tools.',
           'Das Modell erhält Text, kein Audio: Ein separater Speech-to-Text-Schritt wandelt den gesprochenen Befehl zuerst in Text um. In der [lokalen Sprach-Pipeline](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) von Home Assistant braucht Speech-to-Phrase auf einem Home Assistant Green oder Raspberry Pi 4 unter einer Sekunde, unterstützt aber nur einen Teil der Befehle; Whisper braucht auf einem Pi 4 etwa 8 Sekunden und auf einem Intel NUC unter einer Sekunde.',
+          'Für deutsche Befehle stehen lokale Bausteine bereit: Home Assistants [Sprachdaten](https://github.com/home-assistant/intents/blob/main/languages.yaml) führen für Deutsch Speech-to-Phrase, Whisper und Piper als lokal unterstützt (Stand: 19.12.2026). [Speech-to-Phrase](https://github.com/OHF-Voice/apps/blob/main/speech-to-phrase/DOCS.md) erkennt allerdings nur vorgegebene oder selbst hinterlegte Sätze. Freie Formulierungen für das Modell brauchen Whisper.',
           'Wenn du ein eigenes Gerät baust, prüfe jede Modellausgabe im Code gegen die erlaubten Aktionen und Wertebereiche, bevor etwas geschaltet wird.',
         ],
       },
@@ -672,7 +674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-16',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/local-small-language-models-smart-home-overview-hero-ja.webp',
@@ -791,6 +793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Llama 3.2 1B・3B、Gemma 3、Phi-4-miniの結果はこのリーダーボードにありません。',
           'hua-1.7bと同じ構成では、未調整のQwen3 1.7Bは小規模住宅セット75.0%、全体セット51.5%と報告されています。',
           '[hua-1.7b](https://github.com/nk3750/hua)はOllama統合ではなく、専用のサーバースクリプトで動作します。',
+          'この数値は日本語の性能ではありません。確認した[テストの指示文](https://github.com/allenporter/home-assistant-datasets/tree/main/datasets/assist-mini)は英語です。日本語の指示での精度は、ご自身の機器名と言い回しで別に確かめてください。',
         ],
       },
       appliances: {
@@ -806,6 +809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4-mini（3.8B、Microsoft、MITライセンス）：** ツール呼び出しに対応します。[モデルカード](https://huggingface.co/microsoft/Phi-4-mini-instruct)は、関数名を作り出してしまうことがあると記しています。',
           '**Gemma 3 1Bと4B：** 会話はできますが、Ollamaライブラリの掲載にtoolsタグがないため、Home AssistantのOllama統合では機器の操作に使えません。Gemma 4 E2Bはツールに対応します。',
           'モデルが受け取るのは音声ではなくテキストです。まず別の音声認識(音声→テキスト)の工程が、話された指示をテキストに変換します。Home Assistantの[ローカル音声パイプライン](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)では、Speech-to-PhraseはHome Assistant GreenやRaspberry Pi 4でも1秒未満ですが、対応する指示は一部だけです。WhisperはPi 4で約8秒、Intel NUCでは1秒未満です。',
+          '日本語で使う場合の注意点です。[Speech-to-Phraseの対応言語](https://github.com/OHF-Voice/apps/blob/main/speech-to-phrase/DOCS.md)に日本語は含まれません（2026-12-19確認）。ローカルで音声認識を行うならWhisperが候補です。速度と認識精度は、ご自宅の機器と実際の言い回しで確認してください。',
           '自作の家電に組み込む場合は、何かを作動させる前に、許可した操作と値の範囲にモデルの出力が収まるかをコードで確認してください。',
         ],
       },
@@ -1767,7 +1771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-07-16',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Advanced Local AI',
     heroImage: '/images/local-small-language-models-smart-home-overview-hero-ko.webp',
@@ -1886,6 +1890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Llama 3.2 1B·3B, Gemma 3, Phi-4-mini는 이 순위표에 결과가 없습니다.',
           'hua-1.7b와 같은 구성에서 원본 Qwen3 1.7B는 소형 주택 세트 75.0%, 전체 세트 51.5%로 보고되었습니다.',
           '[hua-1.7b](https://github.com/nk3750/hua)는 Ollama 통합이 아니라 자체 서버 스크립트로 실행됩니다.',
+          '위 점수는 한국어 성능이 아닙니다. 확인한 [테스트 명령 예시](https://github.com/allenporter/home-assistant-datasets/tree/main/datasets/assist-mini)는 영어 문장이므로, 한국어 명령의 정확도는 내 기기 이름과 표현으로 따로 확인해야 합니다.',
         ],
       },
       appliances: {
@@ -1901,6 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Phi-4-mini (3.8B, Microsoft, MIT 라이선스):** 도구 호출을 지원합니다. [모델 카드](https://huggingface.co/microsoft/Phi-4-mini-instruct)는 가끔 함수 이름을 지어낼 수 있다고 밝힙니다.',
           '**Gemma 3 1B·4B:** 대화는 가능하지만 Ollama 라이브러리 항목에 tools 태그가 없어 Home Assistant의 Ollama 통합으로는 기기를 제어할 수 없습니다. Gemma 4 E2B는 도구를 지원합니다.',
           '모델이 받는 것은 오디오가 아니라 텍스트입니다. 별도의 음성 인식(음성→텍스트) 단계가 먼저 음성 명령을 텍스트로 바꿉니다. Home Assistant의 [로컬 음성 파이프라인](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)에서 Speech-to-Phrase는 Home Assistant Green이나 라즈베리 파이 4에서 1초 미만이지만 일부 명령만 지원하며, Whisper는 Pi 4에서 약 8초, Intel NUC에서 1초 미만입니다.',
+          '한국어로 쓸 때 주의할 점: [Speech-to-Phrase의 지원 언어](https://github.com/OHF-Voice/apps/blob/main/speech-to-phrase/DOCS.md)에는 한국어가 없습니다(2026-12-19 확인). Home Assistant의 [언어 지원 데이터](https://github.com/home-assistant/intents/blob/main/languages.yaml)도 한국어에는 Speech-to-Phrase, Whisper, Piper를 모두 로컬 미지원으로, 클라우드만 지원으로 표시합니다. Whisper 자체는 여러 언어를 받아쓰고 [Piper 음성 목록](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)에는 한국어 음성이 있으므로, 로컬로 구성하려면 먼저 내 명령으로 인식 정확도를 시험하세요.',
           '직접 가전을 만든다면, 무엇을 작동시키기 전에 모델 출력이 허용된 동작과 값 범위에 있는지 코드로 확인하세요.',
         ],
       },
