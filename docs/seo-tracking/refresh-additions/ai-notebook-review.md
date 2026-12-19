@@ -404,3 +404,17 @@
 123. [ar] "يتلقى المزوّدون البعيدون النص المستخدم في الإجابات…": Narrower claim corrected: remote providers can receive documents to embed, not only the text used for answers.
 124. [ar] "المثبّتات غير موقّعة؛ ولم يُعثر على إصدار لنظام Li…": Corrected: the Mac build is ad-hoc signed, so "unsigned" was wrong; the accurate point is the missing paid certificate. The Linux finding stays.
 125. [ar] "التحفظات هي النضج وإمكانية التحقق: إصدار مبكر من م…": Same verdict and caveats; only "unsigned installers" is replaced by "installers without a paid signing certificate".
+
+## 2026-12-19 (vs origin/main)
+- Funktioniert AI Notebook mit deutschen Dokumenten?
+- Die Oberfläche gibt es laut README nur auf Englisch und Tschechisch; die lokale Spracherkennung umfasst Deutsch. Meta führt Deutsch als offiziell unterstützte Sprache von Llama 3.2, der Familie des Standard-Chatmodells. Die Modellkarte von nomic-embed-text v1.5, dem Embedding-Modell hinter der Suche
+- [Modellkarte Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — offiziell unterstützte Sprachen (geprüft am 19. Dezember 2026).
+- [Modellkarte nomic-embed-text v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) — Sprachangabe des Embedding-Modells (geprüft am 19. Dezember 2026).
+- AI Notebookは日本語の文書で使えますか？
+- そのままの設定で十分に使えるかは確認されていません。READMEによると画面は英語とチェコ語のみで、ローカルの言語判定にも日本語は含まれません。既定のチャットモデルが属するLlama 3.2について、Metaが公式サポートする言語に日本語はなく、検索を担う埋め込みモデルnomic-embed-text v1.5のモデルカードの言語表記は英語だけです（いずれも2026年12月19日確認）。READMEには入力欄のモデル切り替えと、別の埋め込みモデルでの再インデックスが記載されています。PromptQuorumは日本語でのテストをしていないため、答えを知っている質問で引用箇所を確認してください。
+- [Llama 3.2モデルカード](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 公式サポート言語（2026年12月19日確認）。
+- [nomic-embed-text v1.5モデルカード](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) — 埋め込みモデルの言語表記（2026年12月19日確認）。
+- AI Notebook을 한국어 문서에 쓸 수 있나요?
+- 기본 설정만으로 충분한지는 확인되지 않았습니다. README에 따르면 인터페이스는 영어와 체코어뿐이며, 로컬 언어 감지 대상에도 한국어는 없습니다. 기본 채팅 모델 계열인 Llama 3.2의 Meta 공식 지원 언어에 한국어는 포함되지 않고, 검색에 쓰이는 임베딩 모델 nomic-embed-text v1.5의 모델 카드에는 언어가 영어로만 표시되어 있습니다(모두 2026년 12월 19일 확인). README에는 입력창의 모델 선택과 다른 임베딩 모델을 사용한 재색인이 안내되어 있습니다. PromptQuorum은 한국어를 테스트하지 
+- [Llama 3.2 모델 카드](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 공식 지원 언어 (2026년 12월 19일 확인).
+- [nomic-embed-text v1.5 모델 카드](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) — 임베딩 모델의 언어 표시 (2026년 12월 19일 확인).
