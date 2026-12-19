@@ -153,6 +153,7 @@ https://www.promptquorum.com/local-llms/lobechat-bigagi-nextchat-pageassist-chat
 https://www.promptquorum.com/local-llms/lobechat-review
 https://www.promptquorum.com/local-llms/local-ai-agents-langgraph-ollama
 https://www.promptquorum.com/local-llms/local-ai-code-review-vs-coderabbit
+https://www.promptquorum.com/local-llms/local-ai-engines-compared
 https://www.promptquorum.com/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark
 https://www.promptquorum.com/local-llms/local-llm-commercial-license-guide-business
 https://www.promptquorum.com/local-llms/local-llm-cost-calculator-build-vs-rent-2026
@@ -375,6 +376,7 @@ https://www.promptquorum.com/power-local-llm/dify-ai-workflow-builder-review
 https://www.promptquorum.com/power-local-llm/digitalocean-vs-aws-cloud-for-ai-companies
 https://www.promptquorum.com/power-local-llm/docker-model-runner-review
 https://www.promptquorum.com/power-local-llm/docling-review
+https://www.promptquorum.com/power-local-llm/docsgpt-review
 https://www.promptquorum.com/power-local-llm/dograh-review
 https://www.promptquorum.com/power-local-llm/draw-things-hands-on-test
 https://www.promptquorum.com/power-local-llm/draw-things-review
@@ -405,12 +407,14 @@ https://www.promptquorum.com/power-local-llm/facet-review
 https://www.promptquorum.com/power-local-llm/farfalle-review
 https://www.promptquorum.com/power-local-llm/faster-whisper-review
 https://www.promptquorum.com/power-local-llm/firecrawl-review
+https://www.promptquorum.com/power-local-llm/fish-speech-review
 https://www.promptquorum.com/power-local-llm/flowise-ai-visual-workflow-builder-review
 https://www.promptquorum.com/power-local-llm/fluidvoice-review
 https://www.promptquorum.com/power-local-llm/fooocus-review
 https://www.promptquorum.com/power-local-llm/foundry-local-review
 https://www.promptquorum.com/power-local-llm/frankly-ai-review
 https://www.promptquorum.com/power-local-llm/friedrichai-review
+https://www.promptquorum.com/power-local-llm/frigate-review
 https://www.promptquorum.com/power-local-llm/fullmoon-review
 https://www.promptquorum.com/power-local-llm/funclip-review
 https://www.promptquorum.com/power-local-llm/genoffice-review
@@ -419,6 +423,7 @@ https://www.promptquorum.com/power-local-llm/github-copilot-cli-review
 https://www.promptquorum.com/power-local-llm/google-ai-edge-gallery-review
 https://www.promptquorum.com/power-local-llm/goose-review
 https://www.promptquorum.com/power-local-llm/gpt-engineer-review
+https://www.promptquorum.com/power-local-llm/gpt-researcher-review
 https://www.promptquorum.com/power-local-llm/gpt4all-review
 https://www.promptquorum.com/power-local-llm/gpu-server-hosting-cudo-cherry-database-mart
 https://www.promptquorum.com/power-local-llm/gpustack-review
@@ -586,6 +591,7 @@ https://www.promptquorum.com/power-local-llm/modly-review
 https://www.promptquorum.com/power-local-llm/msty-go-review
 https://www.promptquorum.com/power-local-llm/msty-hands-on-test
 https://www.promptquorum.com/power-local-llm/msty-review
+https://www.promptquorum.com/power-local-llm/mtplx-review
 https://www.promptquorum.com/power-local-llm/multica-review
 https://www.promptquorum.com/power-local-llm/murmur-review
 https://www.promptquorum.com/power-local-llm/myagents-review
