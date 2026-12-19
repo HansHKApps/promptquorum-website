@@ -74,3 +74,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-19,batch2,/power-local-llm/screenpipe-review,2907,3128,809,588,27.8,20.2,5,313b8f1d4,aabd5a15c
 2026-12-19,batch2,/prompt-bites/lora-vs-full-fine-tuning,1291,1860,635,66,49.2,5.1,4,209d1f98e,619bca018
 2026-12-19,batch2,/smart-home/smart-home-for-beginners-where-to-start,2217,2590,682,309,30.8,13.9,4,481fdf349,487b8e833
+2026-12-19,batch2,/power-local-llm/local-llm-with-logseq-and-joplin,6331,4883,3059,4507,48.3,71.2,4,2f1e19eb1,418a6889c

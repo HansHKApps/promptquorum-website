@@ -32,7 +32,7 @@
   <line x1="24" y1="180" x2="776" y2="180" stroke="#F7F2FA" stroke-width="1.5"/>
 
   <!-- Row 2: Local stack -->
-  <text x="40" y="216" font-size="14" font-weight="700" fill="#34A853">Logseq / Joplin + Ollama — data never leaves your device</text>
+  <text x="40" y="216" font-size="14" font-weight="700" fill="#34A853">Logseq / Joplin + Ollama — the AI step stays on your device</text>
 
   <rect x="40" y="230" width="140" height="58" rx="6" fill="#FFFFFF" stroke="#79747E" stroke-width="1.5"/>
   <text x="110" y="255" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="middle">Your Note</text>
@@ -55,7 +55,7 @@
 
   <rect x="606" y="230" width="150" height="58" rx="6" fill="#FFFFFF" stroke="#79747E" stroke-width="1.5"/>
   <text x="681" y="255" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="middle">AI Response</text>
-  <text x="681" y="272" font-size="10" fill="#49454F" text-anchor="middle">stays on device</text>
+  <text x="681" y="272" font-size="10" fill="#49454F" text-anchor="middle">generated locally</text>
 
-  <text x="400" y="330" font-family="system-ui, sans-serif" font-size="11.5" fill="#49454F" text-anchor="middle">Notion AI sends note content to model providers by design; Logseq and Joplin + Ollama send nothing unless you set a cloud provider.</text>
+  <text x="400" y="330" font-family="system-ui, sans-serif" font-size="11.5" fill="#49454F" text-anchor="middle">Notion AI sends note content to model providers by design; with Logseq or Joplin + Ollama the AI step sends nothing to a cloud unless you set a cloud provider.</text>
 <text x="792" y="395" font-family="system-ui,sans-serif" font-size="9" fill="#BBBBBB" text-anchor="end">promptquorum.com</text></svg>
