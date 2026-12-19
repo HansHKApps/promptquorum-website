@@ -252,7 +252,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'warning',
               label: '⚠️ Warning',
-              text: 'Conversion lift varies by industry. WebFX\'s cross-industry data shows 54.15% vs. 45.23% session conversion, while one e-commerce analysis found AI traffic converting worse than organic. Test your own traffic to confirm the advantage applies to your sector.',
+              text: 'Conversion lift varies by industry. WebFX\'s cross-industry data shows 54.15% vs. 45.23% session conversion, while one e-commerce analysis found ChatGPT referrals converting worse than organic search. Test your own traffic to confirm the advantage applies to your sector.',
             },
           ],
           items: [
@@ -260,7 +260,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'AI-referred visitors converted at a **54.15% session conversion rate** vs. 45.23% for organic search',
             'AI traffic conversions grew **6,432% year-over-year** — faster than session growth, meaning a higher share of visitors are converting',
           ],
-          blockquote: 'The premium is larger in some cases. Ahrefs reported AI search tools converted at 23× the rate of organic search for its own site. SEMrush found AI search traffic converted at 4.4× the organic rate across a study of 500+ digital marketing and SEO topics. However, an analysis of 973 e-commerce websites reported by Practical Ecommerce found ChatGPT referrals (the only AI source it measured) converted worse than organic — the advantage is task- and sector-dependent. WebFX defines session conversion as a measurable action (form submission, download, quote request) within the same session, so the 54.15% and 45.23% figures are not purchase rates. AI citation is also not deterministic: the same question can return different sources from different models, and from the same model on different days.',
+          blockquote: 'The premium is larger in some cases. Ahrefs reported AI search tools converted at 23× the rate of organic search for its own site. SEMrush estimated that the average AI search visitor is worth 4.4× the average organic search visitor, based on conversion rate, in a study of 500+ digital marketing and SEO topics. However, an analysis of 973 e-commerce websites reported by Practical Ecommerce found ChatGPT referrals (the only AI source it measured) converted worse than organic — the advantage is task- and sector-dependent. WebFX defines session conversion as a measurable action (form submission, download, quote request) within the same session, so the 54.15% and 45.23% figures are not purchase rates. AI citation is also not deterministic: the same question can return different sources from different models, and from the same model on different days.',
         },
         technicalFoundations: {
           title: 'What Are the Technical Foundations of GEO?',
@@ -909,7 +909,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'warning',
               label: '⚠️ Warnung',
-              text: 'Der Konversionsvorteil unterscheidet sich je nach Branche. Die branchenübergreifenden Daten von WebFX zeigen 54,15 % gegenüber 45,23 % Session-Konversion, während eine E-Commerce-Analyse KI-Traffic fand, der schlechter konvertierte als organischer. Prüfen Sie mit Ihrem eigenen Traffic, ob der Vorteil für Ihre Branche gilt.',
+              text: 'Der Konversionsvorteil unterscheidet sich je nach Branche. Die branchenübergreifenden Daten von WebFX zeigen 54,15 % gegenüber 45,23 % Session-Konversion, während eine E-Commerce-Analyse ergab, dass von ChatGPT kommende Besucher schlechter konvertierten als organische. Prüfen Sie mit Ihrem eigenen Traffic, ob der Vorteil für Ihre Branche gilt.',
             },
           ],
           items: [
@@ -917,7 +917,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Besucher aus KI erreichten eine **Session-Konversionsrate von 54,15 %** gegenüber 45,23 % bei organischer Suche',
             'Die Konversionen aus KI-Traffic wuchsen im Jahresvergleich um **6.432 %** — schneller als die Sessions, ein höherer Anteil der Besucher konvertiert also',
           ],
-          blockquote: 'In manchen Fällen ist der Vorsprung größer. Ahrefs meldete, dass KI-Suchwerkzeuge auf der eigenen Website mit der 23-fachen Rate der organischen Suche konvertierten. SEMrush fand, dass KI-Such-Traffic in einer Studie über mehr als 500 Themen aus Digitalmarketing und SEO mit der 4,4-fachen organischen Rate konvertierte. Eine von Practical Ecommerce berichtete Analyse von 973 E-Commerce-Websites ergab dagegen, dass von ChatGPT kommende Besucher (nur diese KI-Quelle wurde gemessen) schlechter konvertierten als organische — der Vorteil hängt von Aufgabe und Branche ab. WebFX definiert Session-Konversion als messbare Aktion (Formularversand, Download, Angebotsanfrage) innerhalb derselben Session; die Werte 54,15 % und 45,23 % sind also keine Kaufquoten. KI-Zitate sind zudem nicht deterministisch: Dieselbe Frage kann bei verschiedenen Modellen und beim selben Modell an verschiedenen Tagen unterschiedliche Quellen liefern.',
+          blockquote: 'In manchen Fällen ist der Vorsprung größer. Ahrefs meldete, dass KI-Suchwerkzeuge auf der eigenen Website mit der 23-fachen Rate der organischen Suche konvertierten. SEMrush schätzte in einer Studie über mehr als 500 Themen aus Digitalmarketing und SEO, dass ein durchschnittlicher Besucher aus der KI-Suche, gemessen an der Konversionsrate, 4,4-mal so wertvoll ist wie ein durchschnittlicher Besucher aus der organischen Suche. Eine von Practical Ecommerce berichtete Analyse von 973 E-Commerce-Websites ergab dagegen, dass von ChatGPT kommende Besucher (nur diese KI-Quelle wurde gemessen) schlechter konvertierten als organische — der Vorteil hängt von Aufgabe und Branche ab. WebFX definiert Session-Konversion als messbare Aktion (Formularversand, Download, Angebotsanfrage) innerhalb derselben Session; die Werte 54,15 % und 45,23 % sind also keine Kaufquoten. KI-Zitate sind zudem nicht deterministisch: Dieselbe Frage kann bei verschiedenen Modellen und beim selben Modell an verschiedenen Tagen unterschiedliche Quellen liefern.',
         },
         technicalFoundations: {
           id: 'what-are-the-technical-foundations-of-geo',
@@ -1020,7 +1020,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'what-is-query-fan-out',
           title: 'Was ist Query Fan-out, und auf welche Prompts sollten Sie abzielen?',
           content: [
-            '**In mehreren Datensätzen konvertieren Besucher aus der KI-Suche häufiger als organische Besucher, möglicherweise weil die KI Optionen bereits verglichen hat; E-Commerce-Daten zeigen in die andere Richtung.**',
+            '**Query Fan-out heißt: Eine KI-Suche führt zu einer Frage mehrere verwandte Suchanfragen aus, bevor sie antwortet. Zielen Sie auf nachweislich gestellte Fragen und beantworten Sie diese auf einer starken Seite statt je Formulierung auf einer eigenen.**',
             'Der Google-Leitfaden zu AI Overviews und AI Mode nennt ein Beispiel: Die Frage, wie man einen Rasen voller Unkraut saniert, kann weitere Suchen zu Unkrautvernichtern, zur Entfernung ohne Chemie und zur Vorbeugung auslösen. Derselbe Leitfaden warnt: Eigene Seiten für jede Variante, die vor allem der Manipulation dienen, verstoßen gegen die Spamrichtlinie zum massenhaften Missbrauch von Inhalten.',
             'Hier finden Sie Ihre Ziel-Prompts:',
           ],
@@ -1564,7 +1564,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'warning',
               label: '⚠️ Advertencia',
-              text: 'El aumento de conversión varía según el sector. Los datos multisectoriales de WebFX muestran un 54.15% frente a un 45.23% de conversión por sesión, mientras que un análisis de e-commerce encontró que el tráfico de IA convertía peor que el orgánico. Prueba tu propio tráfico para confirmar que la ventaja aplica a tu sector.',
+              text: 'El aumento de conversión varía según el sector. Los datos multisectoriales de WebFX muestran un 54.15% frente a un 45.23% de conversión por sesión, mientras que un análisis de e-commerce encontró que los visitantes referidos por ChatGPT convertían peor que los orgánicos. Prueba tu propio tráfico para confirmar que la ventaja aplica a tu sector.',
             },
           ],
           items: [
@@ -1572,7 +1572,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Los visitantes referidos por IA convirtieron a una **tasa de conversión por sesión del 54.15%** frente al 45.23% de la búsqueda orgánica',
             'Las conversiones del tráfico de IA crecieron un **6,432% interanual** — más rápido que las sesiones, lo que significa que una mayor proporción de visitantes convierte',
           ],
-          blockquote: 'La diferencia es mayor en algunos casos. Ahrefs informó de que las herramientas de búsqueda con IA convertían a 23× la tasa de la búsqueda orgánica en su propio sitio. SEMrush encontró que el tráfico de búsqueda con IA convertía a 4.4× la tasa orgánica en un estudio de más de 500 temas de marketing digital y SEO. Sin embargo, un análisis de 973 sitios de e-commerce recogido por Practical Ecommerce encontró que los visitantes referidos por ChatGPT (la única fuente de IA medida) convertían peor que los orgánicos — la ventaja depende de la tarea y del sector. WebFX define la conversión por sesión como una acción medible (envío de formulario, descarga, solicitud de presupuesto) dentro de la misma sesión, así que las cifras del 54.15% y el 45.23% no son tasas de compra. Además, la citación de la IA no es determinista: la misma pregunta puede devolver fuentes distintas en modelos distintos, y en el mismo modelo en días distintos.',
+          blockquote: 'La diferencia es mayor en algunos casos. Ahrefs informó de que las herramientas de búsqueda con IA convertían a 23× la tasa de la búsqueda orgánica en su propio sitio. SEMrush estimó, en un estudio de más de 500 temas de marketing digital y SEO, que el visitante medio de la búsqueda con IA vale 4.4× lo que el visitante medio de la búsqueda orgánica, según la tasa de conversión. Sin embargo, un análisis de 973 sitios de e-commerce recogido por Practical Ecommerce encontró que los visitantes referidos por ChatGPT (la única fuente de IA medida) convertían peor que los orgánicos — la ventaja depende de la tarea y del sector. WebFX define la conversión por sesión como una acción medible (envío de formulario, descarga, solicitud de presupuesto) dentro de la misma sesión, así que las cifras del 54.15% y el 45.23% no son tasas de compra. Además, la citación de la IA no es determinista: la misma pregunta puede devolver fuentes distintas en modelos distintos, y en el mismo modelo en días distintos.',
         },
         technicalFoundations: {
           title: '¿Cuáles son los fundamentos técnicos de GEO?',
@@ -2202,7 +2202,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'warning',
               label: '⚠️ تحذير',
-              text: 'يختلف ارتفاع التحويل حسب القطاع. تُظهر بيانات WebFX عبر القطاعات 54.15% مقابل 45.23% في تحويل الجلسات، بينما وجد تحليل واحد للتجارة الإلكترونية أن حركة الذكاء الاصطناعي تتحول بشكل أسوأ من العضوية. اختبر حركة مرورك الخاصة للتأكد من انطباق الميزة على قطاعك.',
+              text: 'يختلف ارتفاع التحويل حسب القطاع. تُظهر بيانات WebFX عبر القطاعات 54.15% مقابل 45.23% في تحويل الجلسات، بينما وجد تحليل واحد للتجارة الإلكترونية أن الزيارات القادمة من ChatGPT تتحول بشكل أسوأ من العضوية. اختبر حركة مرورك الخاصة للتأكد من انطباق الميزة على قطاعك.',
             },
           ],
           items: [
@@ -2210,7 +2210,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'تحول الزوار القادمون من الذكاء الاصطناعي بمعدل **54.15% من الجلسات** مقابل 45.23% للبحث العضوي',
             'نمت تحويلات حركة مرور الذكاء الاصطناعي **6,432% على أساس سنوي** — أسرع من نمو الجلسات، أي أن حصة أكبر من الزوار تُتمّ التحويل',
           ],
-          blockquote: 'العلاوة أكبر في بعض الحالات. أفادت Ahrefs بأن أدوات بحث الذكاء الاصطناعي تحولت بمعدل 23× معدل البحث العضوي لموقعها الخاص. ووجدت SEMrush أن حركة بحث الذكاء الاصطناعي تحولت بمعدل 4.4× المعدل العضوي في دراسة شملت أكثر من 500 موضوع في التسويق الرقمي والسيو. غير أن تحليل لـ 973 موقع تجارة إلكترونية نقلته Practical Ecommerce وجد أن الزوار القادمين من ChatGPT (مصدر الذكاء الاصطناعي الوحيد المقاس) تحولوا بشكل أسوأ من العضويين — فالميزة تعتمد على المهمة والقطاع. وتعرّف WebFX تحويل الجلسة بأنه إجراء قابل للقياس (إرسال نموذج أو تنزيل أو طلب عرض سعر) ضمن الجلسة نفسها، لذا فإن رقمي 54.15% و45.23% ليسا معدلات شراء. كما أن الاستشهاد بالذكاء الاصطناعي ليس حتمياً: فالسؤال نفسه قد يعيد مصادر مختلفة من نماذج مختلفة، ومن النموذج نفسه في أيام مختلفة.',
+          blockquote: 'العلاوة أكبر في بعض الحالات. أفادت Ahrefs بأن أدوات بحث الذكاء الاصطناعي تحولت بمعدل 23× معدل البحث العضوي لموقعها الخاص. وقدّرت SEMrush، في دراسة شملت أكثر من 500 موضوع في التسويق الرقمي والسيو، أن قيمة الزائر العادي من بحث الذكاء الاصطناعي تعادل 4.4× قيمة الزائر العادي من البحث العضوي، استناداً إلى معدل التحويل. غير أن تحليل لـ 973 موقع تجارة إلكترونية نقلته Practical Ecommerce وجد أن الزوار القادمين من ChatGPT (مصدر الذكاء الاصطناعي الوحيد المقاس) تحولوا بشكل أسوأ من العضويين — فالميزة تعتمد على المهمة والقطاع. وتعرّف WebFX تحويل الجلسة بأنه إجراء قابل للقياس (إرسال نموذج أو تنزيل أو طلب عرض سعر) ضمن الجلسة نفسها، لذا فإن رقمي 54.15% و45.23% ليسا معدلات شراء. كما أن الاستشهاد بالذكاء الاصطناعي ليس حتمياً: فالسؤال نفسه قد يعيد مصادر مختلفة من نماذج مختلفة، ومن النموذج نفسه في أيام مختلفة.',
         },
         technicalFoundations: {
           title: 'ما الأسس التقنية لـ GEO؟',
@@ -2840,7 +2840,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'warning',
               label: '⚠️ Atenção',
-              text: 'O ganho de conversão varia por setor. Os dados intersetoriais da WebFX mostram 54.15% vs. 45.23% de conversão por sessão, enquanto uma análise de e-commerce encontrou o tráfego de IA convertendo pior do que o orgânico. Teste o seu próprio tráfego para confirmar se a vantagem vale para o seu setor.',
+              text: 'O ganho de conversão varia por setor. Os dados intersetoriais da WebFX mostram 54.15% vs. 45.23% de conversão por sessão, enquanto uma análise de e-commerce encontrou os visitantes vindos do ChatGPT convertendo pior do que os orgânicos. Teste o seu próprio tráfego para confirmar se a vantagem vale para o seu setor.',
             },
           ],
           items: [
@@ -2848,7 +2848,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Os visitantes vindos de IA converteram a uma **taxa de conversão de sessão de 54.15%** vs. 45.23% da busca orgânica',
             'As conversões do tráfego de IA cresceram **6,432% ano a ano** — mais rápido do que as sessões, o que significa que uma parcela maior dos visitantes está convertendo',
           ],
-          blockquote: 'O prêmio é maior em alguns casos. A Ahrefs relatou que as ferramentas de busca com IA converteram a 23× a taxa da busca orgânica no próprio site. A SEMrush constatou que o tráfego da busca com IA converteu a 4.4× a taxa orgânica em um estudo com mais de 500 tópicos de marketing digital e SEO. Por outro lado, uma análise de 973 sites de e-commerce relatada pela Practical Ecommerce concluiu que os visitantes vindos do ChatGPT (a única fonte de IA medida) converteram pior do que os orgânicos — a vantagem depende da tarefa e do setor. A WebFX define a conversão de sessão como uma ação mensurável (envio de formulário, download, pedido de orçamento) dentro da mesma sessão, então os números de 54.15% e 45.23% não são taxas de compra. A citação por IA também não é determinística: a mesma pergunta pode retornar fontes diferentes de modelos diferentes, e do mesmo modelo em dias diferentes.',
+          blockquote: 'O prêmio é maior em alguns casos. A Ahrefs relatou que as ferramentas de busca com IA converteram a 23× a taxa da busca orgânica no próprio site. A SEMrush estimou, em um estudo com mais de 500 tópicos de marketing digital e SEO, que o visitante médio da busca com IA vale 4.4× o visitante médio da busca orgânica, com base na taxa de conversão. Por outro lado, uma análise de 973 sites de e-commerce relatada pela Practical Ecommerce concluiu que os visitantes vindos do ChatGPT (a única fonte de IA medida) converteram pior do que os orgânicos — a vantagem depende da tarefa e do setor. A WebFX define a conversão de sessão como uma ação mensurável (envio de formulário, download, pedido de orçamento) dentro da mesma sessão, então os números de 54.15% e 45.23% não são taxas de compra. A citação por IA também não é determinística: a mesma pergunta pode retornar fontes diferentes de modelos diferentes, e do mesmo modelo em dias diferentes.',
         },
         technicalFoundations: {
           title: 'Quais são os fundamentos técnicos da GEO?',
@@ -3485,7 +3485,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'warning',
               label: '⚠️ Attention',
-              text: 'L\'avantage de conversion varie selon le secteur. Les données multisectorielles de WebFX donnent 54.15 % contre 45.23 % de conversion par session, alors qu\'une analyse e-commerce a trouvé le trafic IA moins performant que l\'organique. Testez votre propre trafic pour vérifier que l\'avantage s\'applique à votre secteur.',
+              text: 'L\'avantage de conversion varie selon le secteur. Les données multisectorielles de WebFX donnent 54.15 % contre 45.23 % de conversion par session, alors qu\'une analyse e-commerce a trouvé que les visiteurs venus de ChatGPT convertissaient moins bien que l\'organique. Testez votre propre trafic pour vérifier que l\'avantage s\'applique à votre secteur.',
             },
           ],
           items: [
@@ -3493,7 +3493,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Les visiteurs venus de l\'IA ont converti à un **taux de 54.15 % par session** contre 45.23 % pour la recherche organique',
             'Les conversions du trafic IA ont augmenté de **6 432 % sur un an** — plus vite que les sessions, donc une part croissante de visiteurs convertit',
           ],
-          blockquote: 'L\'écart est plus grand dans certains cas. Ahrefs a observé que les outils de recherche IA convertissaient 23× mieux que la recherche organique sur son propre site. SEMrush a trouvé que le trafic de recherche IA convertissait 4.4× mieux que l\'organique sur plus de 500 sujets de marketing digital et de SEO. En revanche, une analyse de 973 sites e-commerce rapportée par Practical Ecommerce montre que les visiteurs venus de ChatGPT (seule source d\'IA mesurée) convertissaient moins bien que l\'organique — l\'avantage dépend de la tâche et du secteur. WebFX définit la conversion de session comme une action mesurable (envoi de formulaire, téléchargement, demande de devis) dans la même session : les 54.15 % et 45.23 % ne sont donc pas des taux d\'achat. La citation par l\'IA n\'est pas non plus déterministe : une même question peut renvoyer des sources différentes selon les modèles, et selon les jours pour un même modèle.',
+          blockquote: 'L\'écart est plus grand dans certains cas. Ahrefs a observé que les outils de recherche IA convertissaient 23× mieux que la recherche organique sur son propre site. SEMrush a estimé, dans une étude portant sur plus de 500 sujets de marketing digital et de SEO, que le visiteur moyen issu de la recherche IA vaut 4.4× le visiteur moyen issu de la recherche organique, sur la base du taux de conversion. En revanche, une analyse de 973 sites e-commerce rapportée par Practical Ecommerce montre que les visiteurs venus de ChatGPT (seule source d\'IA mesurée) convertissaient moins bien que l\'organique — l\'avantage dépend de la tâche et du secteur. WebFX définit la conversion de session comme une action mesurable (envoi de formulaire, téléchargement, demande de devis) dans la même session : les 54.15 % et 45.23 % ne sont donc pas des taux d\'achat. La citation par l\'IA n\'est pas non plus déterministe : une même question peut renvoyer des sources différentes selon les modèles, et selon les jours pour un même modèle.',
         },
         technicalFoundations: {
           title: 'Quels sont les fondamentaux techniques du GEO ?',
@@ -4131,7 +4131,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'warning',
               label: '⚠️ 注意',
-              text: 'コンバージョンの上昇幅は業種によって異なります。WebFXの業種横断データではセッションコンバージョンが54.15%対45.23%でしたが、あるeコマースの分析ではAI経由のトラフィックがオーガニックより低い結果でした。自社のトラフィックで、この優位性が自社の業界に当てはまるかを確かめてください。',
+              text: 'コンバージョンの上昇幅は業種によって異なります。WebFXの業種横断データではセッションコンバージョンが54.15%対45.23%でしたが、あるeコマースの分析ではChatGPT経由のトラフィックがオーガニックより低い結果でした。自社のトラフィックで、この優位性が自社の業界に当てはまるかを確かめてください。',
             },
           ],
           items: [
@@ -4139,7 +4139,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'AI経由の訪問者の**セッションコンバージョン率は54.15%**で、オーガニック検索は45.23%でした',
             'AI経由のトラフィックのコンバージョンは**前年比6,432%**増加しました。セッションの伸びを上回っており、コンバージョンする訪問者の割合が高まっていることを意味します',
           ],
-          blockquote: '一部の事例では、プレミアムはさらに大きくなります。Ahrefsは、自社サイトでAI検索ツールのコンバージョン率がオーガニック検索の23倍だったと報告しました。SEMrushは、デジタルマーケティングとSEOに関する500以上のトピックを対象とした調査で、AI検索経由のトラフィックのコンバージョン率がオーガニックの4.4倍だったとしています。一方、Practical Ecommerceが紹介した973のeコマースサイトの分析では、ChatGPT経由（測定されたAIはChatGPTのみ）の訪問者のコンバージョンはオーガニックより低く、優位性はタスクや業種によって異なります。WebFXはセッションコンバージョンを、同一セッション内で測定可能なアクション（フォーム送信、ダウンロード、見積り依頼）が行われたものと定義しているため、54.15%と45.23%は購入率ではありません。AIによる引用も決定論的ではありません。同じ質問でも、モデルが異なれば、また同じモデルでも日によって、異なるソースが返ることがあります。',
+          blockquote: '一部の事例では、プレミアムはさらに大きくなります。Ahrefsは、自社サイトでAI検索ツールのコンバージョン率がオーガニック検索の23倍だったと報告しました。SEMrushは、デジタルマーケティングとSEOに関する500以上のトピックを対象とした調査で、AI検索経由の平均的な訪問者の価値は、コンバージョン率を基準にすると、オーガニック検索の平均的な訪問者の4.4倍だと推計しています。一方、Practical Ecommerceが紹介した973のeコマースサイトの分析では、ChatGPT経由（測定されたAIはChatGPTのみ）の訪問者のコンバージョンはオーガニックより低く、優位性はタスクや業種によって異なります。WebFXはセッションコンバージョンを、同一セッション内で測定可能なアクション（フォーム送信、ダウンロード、見積り依頼）が行われたものと定義しているため、54.15%と45.23%は購入率ではありません。AIによる引用も決定論的ではありません。同じ質問でも、モデルが異なれば、また同じモデルでも日によって、異なるソースが返ることがあります。',
         },
         technicalFoundations: {
           title: 'GEOの技術的基礎とは？',
@@ -4783,7 +4783,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'warning',
               label: '⚠️ 警告',
-              text: '转化提升幅度因行业而异。WebFX的跨行业数据显示会话转化率为54.15%对45.23%，而一项电商分析发现AI流量的转化率低于自然搜索。请用你自己的流量测试，确认这一优势是否适用于你的行业。',
+              text: '转化提升幅度因行业而异。WebFX的跨行业数据显示会话转化率为54.15%对45.23%，而一项电商分析发现ChatGPT引荐流量的转化率低于自然搜索。请用你自己的流量测试，确认这一优势是否适用于你的行业。',
             },
           ],
           items: [
@@ -4791,7 +4791,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'AI引荐访客的**会话转化率为54.15%**，自然搜索为45.23%',
             'AI流量的转化数同比增长**6,432%**——快于会话增长，说明转化的访客占比更高',
           ],
-          blockquote: '在部分场景中，溢价更大。Ahrefs报告称，其自身网站来自AI搜索工具的转化率是自然搜索的23倍。SEMrush在对500多个数字营销与SEO主题的研究中发现，AI搜索流量的转化率是自然搜索的4.4倍。但Practical Ecommerce报道的对973个电商网站的分析发现，ChatGPT引荐访客（仅测量了这一AI来源）的转化率低于自然搜索——这一优势取决于任务和行业。WebFX把会话转化定义为同一会话内出现的可衡量行动（提交表单、下载、请求报价），因此54.15%和45.23%并不是购买率。AI引用也不是确定性的：同一个问题，不同模型会返回不同的来源，同一模型在不同日子也会如此。',
+          blockquote: '在部分场景中，溢价更大。Ahrefs报告称，其自身网站来自AI搜索工具的转化率是自然搜索的23倍。SEMrush在一项涵盖500多个数字营销与SEO主题的研究中估算，按转化率计算，AI搜索访客的平均价值是自然搜索访客的4.4倍。但Practical Ecommerce报道的对973个电商网站的分析发现，ChatGPT引荐访客（仅测量了这一AI来源）的转化率低于自然搜索——这一优势取决于任务和行业。WebFX把会话转化定义为同一会话内出现的可衡量行动（提交表单、下载、请求报价），因此54.15%和45.23%并不是购买率。AI引用也不是确定性的：同一个问题，不同模型会返回不同的来源，同一模型在不同日子也会如此。',
         },
         technicalFoundations: {
           title: 'GEO的技术基础是什么？',
@@ -5418,7 +5418,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             {
               type: 'warning',
               label: '⚠️ Warning',
-              text: '전환 상승폭은 업종마다 다릅니다. WebFX의 업종 통합 데이터는 세션 전환율 54.15% 대 45.23%를 보여 주지만, 한 이커머스 분석에서는 AI 트래픽이 유기 트래픽보다 전환율이 낮았습니다. 귀사 업종에도 이 우위가 적용되는지 자체 트래픽으로 확인하십시오.',
+              text: '전환 상승폭은 업종마다 다릅니다. WebFX의 업종 통합 데이터는 세션 전환율 54.15% 대 45.23%를 보여 주지만, 한 이커머스 분석에서는 ChatGPT 유입 트래픽이 유기 트래픽보다 전환율이 낮았습니다. 귀사 업종에도 이 우위가 적용되는지 자체 트래픽으로 확인하십시오.',
             },
           ],
           items: [
@@ -5426,7 +5426,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'AI 유입 방문자의 **세션 전환율은 54.15%**로 유기 검색의 45.23%보다 높음',
             'AI 트래픽 전환이 **전년 대비 6,432% 성장** — 세션 증가보다 빠르게 늘어 더 높은 비율의 방문자가 전환되고 있음',
           ],
-          blockquote: '일부 사례에서는 격차가 더 큽니다. Ahrefs는 자사 사이트에서 AI 검색 도구의 전환율이 유기 검색의 23배였다고 보고했습니다. SEMrush는 500개 이상의 디지털 마케팅·SEO 주제를 다룬 연구에서 AI 검색 트래픽의 전환율이 유기 검색의 4.4배라고 밝혔습니다. 그러나 Practical Ecommerce가 소개한 973개 이커머스 웹사이트 분석 결과 ChatGPT 유입 방문자(측정한 AI 출처는 ChatGPT뿐)의 전환율은 유기 검색보다 낮았습니다. 우위는 업무와 업종에 따라 달라집니다. WebFX는 세션 전환을 같은 세션 안에서 이루어진 측정 가능한 행동(양식 제출, 다운로드, 견적 요청)으로 정의하므로, 54.15%와 45.23%는 구매율이 아닙니다. AI 인용 또한 결정론적이지 않습니다. 같은 질문에 모델마다, 그리고 같은 모델도 날마다 다른 출처가 나올 수 있습니다.',
+          blockquote: '일부 사례에서는 격차가 더 큽니다. Ahrefs는 자사 사이트에서 AI 검색 도구의 전환율이 유기 검색의 23배였다고 보고했습니다. SEMrush는 500개 이상의 디지털 마케팅·SEO 주제를 다룬 연구에서, 전환율을 기준으로 AI 검색 방문자 한 명의 평균 가치가 유기 검색 방문자의 4.4배라고 추정했습니다. 그러나 Practical Ecommerce가 소개한 973개 이커머스 웹사이트 분석 결과 ChatGPT 유입 방문자(측정한 AI 출처는 ChatGPT뿐)의 전환율은 유기 검색보다 낮았습니다. 우위는 업무와 업종에 따라 달라집니다. WebFX는 세션 전환을 같은 세션 안에서 이루어진 측정 가능한 행동(양식 제출, 다운로드, 견적 요청)으로 정의하므로, 54.15%와 45.23%는 구매율이 아닙니다. AI 인용 또한 결정론적이지 않습니다. 같은 질문에 모델마다, 그리고 같은 모델도 날마다 다른 출처가 나올 수 있습니다.',
         },
         technicalFoundations: {
           id: 'what-are-the-technical-foundations-of-geo',
