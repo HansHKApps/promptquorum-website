@@ -112017,5 +112017,89 @@
       "period": "2026-11-22..2026-12-19 (EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "23e5588d-0379-431d-ac46-ee58e0e843b7",
+    "slug": "llm-studio-go-review",
+    "date": "2026-12-19T08:33:45.703Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "LLM Studio Go review: free iPhone and iPad app for local chat, voice, images and music, with ads. Prices, tracking labels and what we could not verify.",
+        "new": "LLM Studio Go review: free iPhone and iPad app with ads for local chat, voice, images, music and beta video. Prices, tracking labels, open points."
+      },
+      {
+        "field": "de.title",
+        "old": "LLM Studio Go im Test: Lokale KI mit Chat, Sprache und Musik auf iPhone und iPad",
+        "new": "LLM Studio Go: Überblick – Lokale KI mit Chat, Sprache und Musik auf iPhone und iPad"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "LLM Studio Go im Test: Lokale KI auf iPhone und iPad",
+        "new": "LLM Studio Go Überblick: Lokale KI auf iPhone und iPad"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "LLM Studio Go im Test: kostenlose iPhone- und iPad-App mit Werbung für lokalen Chat, Sprache, Bilder und Musik. Preise, Tracking-Angaben, offene Punkte.",
+        "new": "LLM Studio Go: kostenlose iPhone- und iPad-App mit Werbung für lokalen Chat, Sprache, Bilder, Musik und Beta-Video. Preise, Tracking, offene Punkte."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de LLM Studio Go: app gratuita con anuncios para iPhone y iPad con chat, voz, imágenes y música locales. Precios, rastreo y dudas sin verificar.",
+        "new": "Reseña de LLM Studio Go: app gratis con anuncios para iPhone con chat, voz, imágenes, música y vídeo en beta. Precios, rastreo y dudas pendientes."
+      },
+      {
+        "field": "fr.title",
+        "old": "Test de LLM Studio Go : IA locale avec chat, voix et musique sur iPhone et iPad",
+        "new": "LLM Studio Go : présentation, IA locale avec chat, voix et musique sur iPhone et iPad"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Test de LLM Studio Go : IA locale sur iPhone et iPad",
+        "new": "LLM Studio Go : présentation, IA locale sur iPhone et iPad"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de LLM Studio Go : app gratuite avec publicité pour iPhone et iPad (chat, voix, images, musique en local). Prix, suivi et points non vérifiés.",
+        "new": "LLM Studio Go, présentation : app gratuite avec pub pour iPhone (chat, voix, images, musique et vidéo bêta en local). Prix, suivi, points non vérifiés."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "LLM Studio Goレビュー：チャット、音声、画像、音楽をローカルで動かす無料の広告付きiPhone・iPadアプリ。価格、トラッキング表示、未確認の点を整理。",
+        "new": "LLM Studio Goレビュー：チャット・音声・画像・音楽・動画（ベータ）をローカルで動かす無料の広告付きiPhoneアプリ。LM Studioとは別物。価格と未確認点を整理。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do LLM Studio Go: app gratuito com anúncios para iPhone e iPad com chat, voz, imagens e música locais. Preços, rastreamento e dúvidas em aberto.",
+        "new": "Análise do LLM Studio Go: app grátis com anúncios para iPhone com chat, voz, imagens, música e vídeo em beta. Preços, rastreamento e pendências."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة LLM Studio Go: تطبيق مجاني بإعلانات لأجهزة iPhone وiPad للدردشة والصوت والصور والموسيقى محليًا. الأسعار وتصنيفات التتبع وما لم نتحقق منه.",
+        "new": "مراجعة LLM Studio Go: تطبيق مجاني بإعلانات على iPhone للدردشة والصوت والصور والموسيقى والفيديو التجريبي محليًا. الأسعار والتتبع وما لم نتحقق منه."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "LLM Studio Go 评测：免费、含广告的 iPhone 和 iPad 应用，本地运行聊天、语音、图像和音乐。价格、追踪标签与未能核实的内容。",
+        "new": "LLM Studio Go 评测：免费、含广告的 iPhone 和 iPad 应用，本地运行聊天、语音、图像、音乐和测试版视频。价格、追踪标签与未能核实的内容。"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "LLM Studio Go 리뷰: 채팅, 음성, 이미지, 음악을 로컬로 실행하는 무료 광고 포함 iPhone·iPad 앱. 가격, 추적 표시, 확인하지 못한 내용을 정리했습니다.",
+        "new": "LLM Studio Go 리뷰: 채팅, 음성, 이미지, 음악, 베타 영상을 로컬로 실행하는 무료 광고 포함 iPhone 앱. LM Studio와 별개. 가격과 미확인 사항 정리."
+      }
+    ],
+    "reason": "batch 2 refresh: version 1.3.3, listing facts, ownership of Locally AI",
+    "queries": [
+      "llm studio go"
+    ],
+    "baseline": {
+      "position": 8.06,
+      "impressions": 52,
+      "clicks": 1,
+      "ctr": 0.019230769230769232,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
   }
 ]
