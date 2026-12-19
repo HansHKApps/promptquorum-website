@@ -1644,12 +1644,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-19',
     theme: 'Local AI Agents & Tool Use',
     heroImage: '/images/open-science-desktop-review-hero-zh.webp',
-    title: 'Open Science Desktop 评测：用自己文件工作的免费 AI 研究工作台',
-    seoTitle: 'Open Science Desktop 评测：AI 研究工作台',
+    title: 'Open Science Desktop 介绍：用自己文件工作的免费 AI 研究工作台',
+    seoTitle: 'Open Science Desktop 介绍：AI 研究工作台',
     intro:
       'Open Science Desktop（原名 Open Science）是一款面向 macOS、Windows 和 Linux 的免费桌面应用，采用 MIT 许可证。它把用于研究的智能体工作台整合在一起：文献检索、代码、笔记本、图表和报告，项目文件和运行历史保存在本地文件夹中。您可以使用内置的 OpenCode Zen 云端模型（目前限时免费），添加自己的提供商密钥，或把应用指向 Ollama 之类的本地端点。本评测依据开发方网站、GitHub 仓库、README 和发布页面。PromptQuorum 没有安装或测试过这款应用。',
     metaDescription:
-      'Open Science Desktop 评测：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。免费或自带模型，文件在本地，并说明隐私边界与替代方案。',
+      'Open Science Desktop 介绍：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。免费或自带模型，文件在本地，并说明隐私边界与替代方案。',
     twitterDescription:
       'Open Science Desktop 是免费、MIT 许可的 AI 研究工作台，项目文件在本地，可用免费模型或自己的提供商。安装、隐私边界与替代方案。',
     audience:
@@ -1659,7 +1659,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     affiliateDisclosure: false,
     primaryTerm: 'Open Science Desktop',
     targetKeywords: [
-      'Open Science Desktop 评测',
+      'Open Science Desktop 介绍',
       'Open Science Desktop',
       'AI 研究工作台',
       '开源 AI 研究桌面应用',
@@ -1735,7 +1735,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `该仓库属于 ai4s-research 组织，该组织自称由 APEVON TECHNOLOGIES PTE. LTD.（新加坡）赞助并主要维护。项目于 2026 年 7 月在 GitHub 创建，星标超过 ${ST.zh('open-science-desktop', 'bare')}，此前名为 Open Science。最新版本 v0.7.4 发布于 2026 年 12 月 10 日，代码仓库最近一次推送是 2026 年 12 月 14 日，开发仍在继续，因此不适用停滞项目警告。`,
           '应用基于 Tauri 2 和 React 构建，会在后台启动随附的 OpenCode 运行环境，与您已有的 OpenCode 设置相互独立。README 称它是正在积极开发的可用桌面 MVP，开发方称其为测试版研究工具。',
           '开发方称它是 Claude Science 等研究工作台的开源桌面替代品，README 还声称在 ResearchClawBench 排行榜上排名第一。PromptQuorum 没有与其他工具比较过，也没有核实该排名。',
-          'Synthetic Sciences 的 OpenScience 是另一个项目，是一个独立的 Apache-2.0 命令行工具，会打开浏览器工作区。开发方自己的对比页面说明两者是不同的项目。本评测只涉及 Open Science Desktop。',
+          'Synthetic Sciences 的 OpenScience 是另一个项目，是一个独立的 Apache-2.0 命令行工具，会打开浏览器工作区。开发方自己的对比页面说明两者是不同的项目。本文只涉及 Open Science Desktop。',
         ],
       },
       getIt: {
@@ -1812,7 +1812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '未核实：ResearchClawBench 排名，以及生成的论文、综述和引用的质量。',
           '未核实：操作系统之外的硬件要求、是否需要账号以及遥测情况。',
           '未核实：隐私政策。没有找到，因此这里的隐私说明来自 README。',
-          '未核实：开发方文档仍描述未签名版本的警告和 macOS 变通办法，下载页称 Linux 安装包仅支持 x86_64。GitHub 显示 macOS 版本已签名，v0.7.4 还提供 ARM64 Linux 安装包。本评测以 GitHub 为准。',
+          '未核实：开发方文档仍描述未签名版本的警告和 macOS 变通办法，下载页称 Linux 安装包仅支持 x86_64。GitHub 显示 macOS 版本已签名，v0.7.4 还提供 ARM64 Linux 安装包。本文以 GitHub 为准。',
           '未核实：仓库许可证在 GitHub 上显示为 Other；MIT 文本来自 LICENSE 文件，随附的第三方技能保留各自的许可证。',
         ],
       },

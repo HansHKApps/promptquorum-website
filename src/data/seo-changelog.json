@@ -111899,5 +111899,39 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "269f02bc-d014-4aaa-91f6-99d7825f4eba",
+    "slug": "/power-local-llm/open-science-desktop-review",
+    "date": "2026-12-19T07:52:27.190Z",
+    "fields": [
+      {
+        "field": "zh.title",
+        "old": "Open Science Desktop 评测：用自己文件工作的免费 AI 研究工作台",
+        "new": "Open Science Desktop 介绍：用自己文件工作的免费 AI 研究工作台"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Open Science Desktop 评测：AI 研究工作台",
+        "new": "Open Science Desktop 介绍：AI 研究工作台"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Open Science Desktop 评测：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。免费或自带模型，文件在本地，并说明隐私边界与替代方案。",
+        "new": "Open Science Desktop 介绍：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。免费或自带模型，文件在本地，并说明隐私边界与替代方案。"
+      }
+    ],
+    "reason": "zh: remove test wording",
+    "queries": [
+      "open science desktop"
+    ],
+    "baseline": {
+      "position": 12.5,
+      "impressions": 284,
+      "clicks": 3,
+      "ctr": 0.01056338028169014,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
