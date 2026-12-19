@@ -4,13 +4,19 @@
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { starsFor } from '@/lib/power-local-llm/app-facts'
+
+const st = {
+  en: starsFor('en'), de: starsFor('de'), fr: starsFor('fr'), ja: starsFor('ja'), zh: starsFor('zh'),
+  es: starsFor('es'), pt: starsFor('pt'), ar: starsFor('ar'), ko: starsFor('ko'),
+}
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/transcriptionsuite-review-hero-en.webp',
@@ -52,7 +58,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A searchable audio notebook, global dictation shortcuts and an OpenAI-compatible API.',
           'Free and open source; model weights download on first use, then it works offline.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -93,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'License and price: GPL-3.0 or later per the README; free, with no account.',
           'Platforms: Windows 11 and Linux (x64) and macOS; the server runs in Docker except on Apple silicon Macs.',
           'Standout features: Live Mode, speaker labels, audio notebook, OpenAI-compatible API, webhooks.',
-          'Maturity: about 775 GitHub stars and a single maintainer who calls the project vibe-coded.',
+          `Maturity: about ${st.en('transcriptionsuite')} GitHub stars and a single maintainer who calls the project vibe-coded.`,
         ],
       },
       getItTranscriptionsuite: {
@@ -104,8 +110,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Platform', 'Get It'],
         rows: [
-          { 'Platform': 'macOS, Apple silicon (server included)', 'Get It': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (about 3-5 GB, no Docker)' },
-          { 'Platform': 'macOS, Apple silicon (dashboard only)', 'Get It': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (about 200 MB; server runs elsewhere)' },
+          { 'Platform': 'macOS, Apple silicon (server included)', 'Get It': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB in v1.3.10, although the README says about 3-5 GB; no Docker)' },
+          { 'Platform': 'macOS, Apple silicon (dashboard only)', 'Get It': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB in v1.3.10; server runs elsewhere)' },
           { 'Platform': 'Windows (x64)', 'Get It': '[TranscriptionSuite.Setup.1.3.10.exe](https://github.com/homelab-00/TranscriptionSuite/releases/latest) plus Docker Desktop with WSL 2' },
           { 'Platform': 'Linux (x64)', 'Get It': '[TranscriptionSuite-1.3.10.AppImage](https://github.com/homelab-00/TranscriptionSuite/releases/latest) plus Docker or Podman' },
           { 'Platform': 'Website', 'Get It': '[transcriptionsuite.app](https://transcriptionsuite.app/)' },
@@ -179,6 +185,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Audio Notebook.** Recordings land in a calendar view with full-text search and an AI assistant that talks to any OpenAI-compatible provider.',
           '**Dictation shortcuts.** System-wide start and stop shortcuts and paste-at-cursor.',
           '**Integrations.** An OpenAI-compatible `/v1/audio/transcriptions` endpoint for tools such as Open WebUI and LM Studio, outgoing webhooks, and remote access over Tailscale or a local network.',
+          '**AI summaries.** The website says you can generate a summary of any note or chat about it; the result depends on the AI provider you connect.',
         ],
       },
       modelsHardware: {
@@ -188,6 +195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**You choose the speech model, and the app detects your hardware and greys out incompatible options.** On Docker platforms the choices are WhisperX (faster-whisper models), NVIDIA Parakeet v3 and Canary v2, VibeVoice-ASR, SenseVoice and whisper.cpp; on Apple silicon they are the MLX versions of Whisper, Parakeet, Canary and VibeVoice-ASR.',
           'Language coverage depends on the model: Whisper handles 90+ languages and can translate to English, Parakeet and Canary cover 25 European languages, VibeVoice 51, and SenseVoice five. NeMo models do not run on the CPU runtime, and VibeVoice-ASR is a 9-billion-parameter model of about 16 GB.',
           'The developer claims half an hour of audio is transcribed in under a minute with Whisper on an RTX 3060; this review did not reproduce that figure. The README publishes no minimum RAM or VRAM requirement.',
+          'Three hardware details from the README are easy to miss. On Apple silicon, Live Mode decodes on the CPU rather than the GPU. The whisper.cpp route for AMD and Intel graphics (Vulkan) offers no speaker labels. NVIDIA cards of the GTX 10-series and older need the separate CUDA Legacy server image, which is selected in the Server tab.',
         ],
       },
       privacy: {
@@ -323,6 +331,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Can I run it on one machine and use it from another?',
             a: 'Yes. The README describes remote access over Tailscale or a local network.',
           },
+          {
+            q: 'Which languages can TranscriptionSuite transcribe, including German, Japanese and Korean?',
+            a: 'It depends on the model. Whisper covers more than 90 languages, including German, Japanese and Korean. SenseVoice covers Chinese, English, Cantonese, Japanese and Korean. Parakeet and Canary cover 25 European languages, so they suit German but not Japanese or Korean. This review did not measure accuracy in any language.',
+          },
+          {
+            q: 'Can TranscriptionSuite transcribe Zoom or Teams calls?',
+            a: 'The [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) says it records from a microphone or from system audio. Live Mode adds no speaker labels, so record or import on the Session tab with Speaker Diarization switched on. To capture your own voice and the other side together, one [Japanese write-up on Qiita](https://qiita.com/itlegacy/items/3d06980e48e448069fc9) combines both on Windows with a virtual audio cable. Ask participants for permission and check the recording rules that apply to you.',
+          },
+          {
+            q: 'How long does the first setup take?',
+            a: 'On the Docker platforms the [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) says the first server start downloads several GB and can take 10-20 minutes on reasonable hardware; later starts are fast. The download includes the speech model you choose.',
+          },
+          {
+            q: 'Does it run on older NVIDIA graphics cards?',
+            a: 'Yes, with a switch. The README says GTX 10-series, GTX 900-series and similar older cards need the CUDA Legacy image, chosen in the Server tab, because the default image supports RTX 20-series and newer.',
+          },
         ],
       },
       verdict: {
@@ -360,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/transcriptionsuite-review-hero-de.webp',
@@ -402,7 +426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ein durchsuchbares Audio-Notizbuch, globale Diktier-Kürzel und eine OpenAI-kompatible API.',
           'Kostenlos und quelloffen; Modellgewichte werden beim ersten Einsatz geladen, danach funktioniert es offline.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -443,7 +467,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lizenz und Preis: GPL-3.0 oder neuer laut README; kostenlos, ohne Konto.',
           'Plattformen: Windows 11 und Linux (x64) sowie macOS; der Server läuft in Docker, außer auf Macs mit Apple silicon.',
           'Besondere Funktionen: Live-Modus, Sprecherzuordnung, Audio-Notizbuch, OpenAI-kompatible API, Webhooks.',
-          'Reife: rund 775 GitHub-Sterne und ein einzelner Maintainer, der das Projekt als „vibe-codiert“ bezeichnet.',
+          `Reife: rund ${st.de('transcriptionsuite')} GitHub-Sterne und ein einzelner Maintainer, der das Projekt als „vibe-codiert“ bezeichnet.`,
         ],
       },
       getItTranscriptionsuite: {
@@ -454,8 +478,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plattform', 'Download'],
         rows: [
-          { 'Plattform': 'macOS, Apple silicon (Server enthalten)', 'Download': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (rund 3–5 GB, ohne Docker)' },
-          { 'Plattform': 'macOS, Apple silicon (nur Dashboard)', 'Download': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (rund 200 MB; der Server läuft anderswo)' },
+          { 'Plattform': 'macOS, Apple silicon (Server enthalten)', 'Download': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB in v1.3.10, obwohl das README rund 3–5 GB nennt; ohne Docker)' },
+          { 'Plattform': 'macOS, Apple silicon (nur Dashboard)', 'Download': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB in v1.3.10; der Server läuft anderswo)' },
           { 'Plattform': 'Windows (x64)', 'Download': '[TranscriptionSuite.Setup.1.3.10.exe](https://github.com/homelab-00/TranscriptionSuite/releases/latest) plus Docker Desktop mit WSL 2' },
           { 'Plattform': 'Linux (x64)', 'Download': '[TranscriptionSuite-1.3.10.AppImage](https://github.com/homelab-00/TranscriptionSuite/releases/latest) plus Docker oder Podman' },
           { 'Plattform': 'Website', 'Download': '[transcriptionsuite.app](https://transcriptionsuite.app/)' },
@@ -529,6 +553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Audio-Notizbuch.** Aufnahmen landen in einer Kalenderansicht mit Volltextsuche und einem KI-Assistenten, der mit jedem OpenAI-kompatiblen Anbieter spricht.',
           '**Diktier-Kürzel.** Systemweite Start- und Stopp-Kürzel und Einfügen an der Cursor-Position.',
           '**Integrationen.** Ein OpenAI-kompatibler Endpunkt `/v1/audio/transcriptions` für Werkzeuge wie Open WebUI und LM Studio, ausgehende Webhooks und Fernzugriff über Tailscale oder ein lokales Netzwerk.',
+          '**KI-Zusammenfassungen.** Laut Website lässt sich zu jeder Notiz eine Zusammenfassung erzeugen oder darüber chatten; das Ergebnis hängt vom angebundenen KI-Anbieter ab.',
         ],
       },
       modelsHardware: {
@@ -538,6 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Sie wählen das Sprachmodell, und die App erkennt Ihre Hardware und blendet nicht passende Optionen aus.** Auf Docker-Plattformen stehen WhisperX (faster-whisper-Modelle), NVIDIA Parakeet v3 und Canary v2, VibeVoice-ASR, SenseVoice und whisper.cpp zur Wahl; auf Apple silicon sind es die MLX-Versionen von Whisper, Parakeet, Canary und VibeVoice-ASR.',
           'Die Sprachabdeckung hängt vom Modell ab: Whisper beherrscht über 90 Sprachen und kann ins Englische übersetzen, Parakeet und Canary decken 25 europäische Sprachen ab, VibeVoice 51 und SenseVoice fünf. NeMo-Modelle laufen nicht auf der CPU-Laufzeit, und VibeVoice-ASR ist ein Modell mit 9 Milliarden Parametern und rund 16 GB.',
           'Der Entwickler gibt an, dass eine halbe Stunde Audio mit Whisper auf einer RTX 3060 in unter einer Minute transkribiert wird; diese Angabe hat diese Rezension nicht nachgemessen. Das README nennt keine Mindestanforderung an RAM oder VRAM.',
+          'Drei Hardware-Details aus dem README werden leicht übersehen. Auf Apple silicon rechnet der Live-Modus auf der CPU statt auf der GPU. Der whisper.cpp-Weg für AMD- und Intel-Grafik (Vulkan) bietet keine Sprecherzuordnung. NVIDIA-Karten der GTX-10-Serie und älter brauchen das separate Server-Image „CUDA Legacy“, das Sie im Reiter „Server“ auswählen.',
         ],
       },
       privacy: {
@@ -673,6 +699,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Kann ich es auf einem Rechner betreiben und von einem anderen nutzen?',
             a: 'Ja. Das README beschreibt Fernzugriff über Tailscale oder ein lokales Netzwerk.',
           },
+          {
+            q: 'Welche Sprachen transkribiert TranscriptionSuite, auch Deutsch?',
+            a: 'Das hängt vom Modell ab. Whisper deckt über 90 Sprachen ab, darunter Deutsch. SenseVoice beherrscht Chinesisch, Englisch, Kantonesisch, Japanisch und Koreanisch, also kein Deutsch. Parakeet und Canary decken 25 europäische Sprachen ab. Wie genau die Ergebnisse auf Deutsch sind, hat diese Rezension nicht gemessen.',
+          },
+          {
+            q: 'Kann TranscriptionSuite Zoom- oder Teams-Gespräche transkribieren?',
+            a: 'Laut [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) nimmt die App über Mikrofon oder Systemaudio auf. Der Live-Modus ordnet keine Sprecher zu; nehmen Sie daher im Reiter „Session“ mit eingeschalteter Sprecherzuordnung auf oder importieren Sie die Datei. Um die eigene Stimme und die Gegenseite gemeinsam zu erfassen, verbindet ein [japanischer Qiita-Beitrag](https://qiita.com/itlegacy/items/3d06980e48e448069fc9) beides unter Windows über ein virtuelles Audiokabel. Holen Sie vorher die Einwilligung aller Teilnehmenden ein und prüfen Sie, welche Aufnahmeregeln für Sie gelten.',
+          },
+          {
+            q: 'Wie lange dauert die erste Einrichtung?',
+            a: 'Auf den Docker-Plattformen lädt der erste Serverstart laut [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) mehrere GB herunter und kann auf ordentlicher Hardware 10–20 Minuten dauern; spätere Starts sind schnell. Enthalten ist das Sprachmodell, das Sie wählen.',
+          },
+          {
+            q: 'Läuft die App auf älteren NVIDIA-Grafikkarten?',
+            a: 'Ja, mit einer Umstellung. Laut README brauchen die GTX-10-Serie, die GTX-900-Serie und ähnlich alte Karten das Image „CUDA Legacy“, wählbar im Reiter „Server“, weil das Standard-Image erst ab der RTX-20-Serie funktioniert.',
+          },
         ],
       },
       verdict: {
@@ -710,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/transcriptionsuite-review-hero-fr.webp',
@@ -752,7 +794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Un carnet audio consultable, des raccourcis de dictée globaux et une API compatible OpenAI.',
           'Gratuit et open source ; les poids des modèles se téléchargent à la première utilisation, puis tout fonctionne hors ligne.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -793,7 +835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licence et prix : GPL-3.0 ou ultérieure d’après le README ; gratuit, sans compte.',
           'Plateformes : Windows 11 et Linux (x64) ainsi que macOS ; le serveur tourne dans Docker, sauf sur les Mac Apple silicon.',
           'Points forts : mode direct, étiquettes de locuteurs, carnet audio, API compatible OpenAI, webhooks.',
-          'Maturité : environ 775 étoiles GitHub et un seul mainteneur qui qualifie le projet de « vibe-codé ».',
+          `Maturité : environ ${st.fr('transcriptionsuite')} étoiles GitHub et un seul mainteneur qui qualifie le projet de « vibe-codé ».`,
         ],
       },
       getItTranscriptionsuite: {
@@ -804,8 +846,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plateforme', 'Téléchargement'],
         rows: [
-          { 'Plateforme': 'macOS, Apple silicon (serveur inclus)', 'Téléchargement': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (environ 3 à 5 Go, sans Docker)' },
-          { 'Plateforme': 'macOS, Apple silicon (tableau de bord seul)', 'Téléchargement': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (environ 200 Mo ; le serveur tourne ailleurs)' },
+          { 'Plateforme': 'macOS, Apple silicon (serveur inclus)', 'Téléchargement': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 Mo dans la v1.3.10, alors que le README indique environ 3 à 5 Go ; sans Docker)' },
+          { 'Plateforme': 'macOS, Apple silicon (tableau de bord seul)', 'Téléchargement': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 Mo dans la v1.3.10 ; le serveur tourne ailleurs)' },
           { 'Plateforme': 'Windows (x64)', 'Téléchargement': '[TranscriptionSuite.Setup.1.3.10.exe](https://github.com/homelab-00/TranscriptionSuite/releases/latest) plus Docker Desktop avec WSL 2' },
           { 'Plateforme': 'Linux (x64)', 'Téléchargement': '[TranscriptionSuite-1.3.10.AppImage](https://github.com/homelab-00/TranscriptionSuite/releases/latest) plus Docker ou Podman' },
           { 'Plateforme': 'Site web', 'Téléchargement': '[transcriptionsuite.app](https://transcriptionsuite.app/)' },
@@ -879,6 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Carnet audio.** Les enregistrements arrivent dans une vue calendrier avec recherche plein texte et un assistant IA qui dialogue avec tout fournisseur compatible OpenAI.',
           '**Raccourcis de dictée.** Raccourcis globaux de démarrage et d’arrêt, et collage à la position du curseur.',
           '**Intégrations.** Un point d’accès `/v1/audio/transcriptions` compatible OpenAI pour des outils comme Open WebUI et LM Studio, des webhooks sortants et un accès à distance via Tailscale ou un réseau local.',
+          '**Résumés par IA.** Selon le site, vous pouvez générer un résumé de chaque note ou en discuter ; le résultat dépend du fournisseur d’IA connecté.',
         ],
       },
       modelsHardware: {
@@ -888,6 +931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Vous choisissez le modèle vocal ; l’application détecte votre matériel et grise les options incompatibles.** Sur les plateformes Docker, le choix comprend WhisperX (modèles faster-whisper), NVIDIA Parakeet v3 et Canary v2, VibeVoice-ASR, SenseVoice et whisper.cpp ; sur Apple silicon, ce sont les versions MLX de Whisper, Parakeet, Canary et VibeVoice-ASR.',
           'La couverture linguistique dépend du modèle : Whisper gère plus de 90 langues et peut traduire vers l’anglais, Parakeet et Canary couvrent 25 langues européennes, VibeVoice 51 et SenseVoice cinq. Les modèles NeMo ne tournent pas sur l’environnement CPU, et VibeVoice-ASR est un modèle de 9 milliards de paramètres d’environ 16 Go.',
           'Le développeur affirme qu’une demi-heure d’audio est transcrite en moins d’une minute avec Whisper sur une RTX 3060 ; ce test n’a pas reproduit ce chiffre. Le README ne publie aucune exigence minimale de RAM ou de VRAM.',
+          'Trois détails matériels du README passent facilement inaperçus. Sur Apple silicon, le mode direct calcule sur le processeur et non sur le GPU. La voie whisper.cpp pour les cartes AMD et Intel (Vulkan) ne propose pas d’étiquettes de locuteurs. Les cartes NVIDIA GTX série 10 et antérieures exigent l’image serveur distincte « CUDA Legacy », à choisir dans l’onglet Server.',
         ],
       },
       privacy: {
@@ -1023,6 +1067,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Puis-je l’exécuter sur une machine et l’utiliser depuis une autre ?',
             a: 'Oui. Le README décrit un accès à distance via Tailscale ou un réseau local.',
           },
+          {
+            q: 'Quelles langues TranscriptionSuite transcrit-il, dont le français ?',
+            a: 'Cela dépend du modèle. Whisper couvre plus de 90 langues, dont le français. SenseVoice gère le chinois, l’anglais, le cantonais, le japonais et le coréen, mais pas le français. Parakeet et Canary couvrent 25 langues européennes. Ce test n’a mesuré la précision dans aucune langue.',
+          },
+          {
+            q: 'TranscriptionSuite peut-il transcrire des appels Zoom ou Teams ?',
+            a: 'Selon le [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md), l’application enregistre depuis un microphone ou l’audio système. Le mode direct n’attribue pas de locuteurs : enregistrez ou importez depuis l’onglet Session avec la diarisation activée. Pour capter à la fois votre voix et celle de vos interlocuteurs, un [article japonais sur Qiita](https://qiita.com/itlegacy/items/3d06980e48e448069fc9) combine les deux sous Windows avec un câble audio virtuel. Demandez l’accord des participants et vérifiez les règles d’enregistrement qui vous concernent.',
+          },
+          {
+            q: 'Combien de temps prend la première installation ?',
+            a: 'Sur les plateformes Docker, le [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) indique que le premier démarrage du serveur télécharge plusieurs Go et peut durer 10 à 20 minutes sur un matériel correct ; les suivants sont rapides. Le modèle vocal choisi est compris.',
+          },
+          {
+            q: 'Fonctionne-t-il sur d’anciennes cartes graphiques NVIDIA ?',
+            a: 'Oui, avec un réglage. Selon le README, les GTX série 10, série 900 et cartes comparables exigent l’image « CUDA Legacy », à choisir dans l’onglet Server, car l’image par défaut prend en charge la série RTX 20 et les suivantes.',
+          },
         ],
       },
       verdict: {
@@ -1060,12 +1120,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/transcriptionsuite-review-hero-ja.webp',
     title: 'TranscriptionSuiteレビュー：話者ラベル付きの無料ローカル音声認識アプリ',
-    seoTitle: 'TranscriptionSuiteレビュー：無料のローカル音声認識',
+    seoTitle: 'TranscriptionSuiteレビュー｜ローカル文字起こし',
     intro:
       'TranscriptionSuiteは、自分のパソコン上で音声をテキストに変換する無料のオープンソースのデスクトップアプリです。ライブ文字起こし、話者ラベル、検索できるオーディオノート、選べる音声モデルを備えています。このレビューでは、公式サイト・README・GitHubリリースで確認できる内容と記載のない点、そしてディレクトリ内の他の文字起こしツールとの違いをまとめます。',
     metaDescription:
@@ -1102,7 +1162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '検索できるオーディオノート、グローバルな口述ショートカット、OpenAI互換API。',
           '無料のオープンソース。モデルの重みは初回利用時にダウンロードし、その後はオフラインで動作します。',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1143,7 +1203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ライセンスと価格：READMEによるとGPL-3.0以降。無料でアカウントも不要です。',
           '対応環境：Windows 11とLinux（x64）、macOS。サーバーはApple silicon搭載Mac以外ではDockerで動きます。',
           '主な特長：ライブモード、話者ラベル、オーディオノート、OpenAI互換API、Webhook。',
-          '成熟度：GitHubスターは約775で、メンテナーは1人。作者自身がバイブコーディングと述べています。',
+          `成熟度：GitHubスターは約${st.ja('transcriptionsuite')}で、メンテナーは1人。作者自身がバイブコーディングと述べています。`,
         ],
       },
       getItTranscriptionsuite: {
@@ -1154,8 +1214,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['プラットフォーム', '入手先'],
         rows: [
-          { 'プラットフォーム': 'macOS（Apple silicon、サーバー同梱）', '入手先': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（約3〜5 GB、Docker不要）' },
-          { 'プラットフォーム': 'macOS（Apple silicon、ダッシュボードのみ）', '入手先': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（約200 MB、サーバーは別の場所で実行）' },
+          { 'プラットフォーム': 'macOS（Apple silicon、サーバー同梱）', '入手先': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（v1.3.10では812 MB。READMEの記載は約3〜5 GB。Docker不要）' },
+          { 'プラットフォーム': 'macOS（Apple silicon、ダッシュボードのみ）', '入手先': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（v1.3.10では123 MB、サーバーは別の場所で実行）' },
           { 'プラットフォーム': 'Windows（x64）', '入手先': '[TranscriptionSuite.Setup.1.3.10.exe](https://github.com/homelab-00/TranscriptionSuite/releases/latest)とWSL 2対応のDocker Desktop' },
           { 'プラットフォーム': 'Linux（x64）', '入手先': '[TranscriptionSuite-1.3.10.AppImage](https://github.com/homelab-00/TranscriptionSuite/releases/latest)とDockerまたはPodman' },
           { 'プラットフォーム': '公式サイト', '入手先': '[transcriptionsuite.app](https://transcriptionsuite.app/)' },
@@ -1229,6 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**オーディオノート。** 録音はカレンダー表示、全文検索、任意のOpenAI互換プロバイダーと会話できるAIアシスタントを備えたノートに保存されます。',
           '**口述ショートカット。** システム全体で使える開始・停止ショートカットと、カーソル位置への貼り付け。',
           '**連携。** Open WebUIやLM Studioなどから使えるOpenAI互換の`/v1/audio/transcriptions`エンドポイント、送信Webhook、TailscaleやLAN経由のリモートアクセス。',
+          '**AI要約。** 公式サイトによると、ノートごとに要約を生成したり内容について会話したりできます。結果は接続するAIプロバイダーによって変わります。',
         ],
       },
       modelsHardware: {
@@ -1238,6 +1299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**音声モデルは自分で選びます。アプリがハードウェアを検出し、使えない選択肢はグレーアウトします。** Docker環境ではWhisperX（faster-whisperモデル）、NVIDIA Parakeet v3とCanary v2、VibeVoice-ASR、SenseVoice、whisper.cppから選べます。Apple siliconではWhisper、Parakeet、Canary、VibeVoice-ASRのMLX版です。',
           '対応言語はモデルによって異なります。Whisperは90以上の言語に対応し英語への翻訳もでき、ParakeetとCanaryは25のヨーロッパ言語、VibeVoiceは51言語、SenseVoiceは5言語です。NeMoモデルはCPUランタイムでは動作せず、VibeVoice-ASRは約16 GBの90億パラメータのモデルです。',
           '開発者は、RTX 3060のWhisperで30分の音声を1分未満で文字起こしできると述べていますが、本レビューではこの数値を再現していません。READMEには最小RAMやVRAMの要件が載っていません。',
+          'READMEには見落としやすいハードウェアの注意点が3つあります。Apple siliconのライブモードはGPUではなくCPUで処理します。AMDやIntelのGPU向けのwhisper.cpp（Vulkan）では話者ラベルが使えません。GTX 10シリーズ以前のNVIDIAカードは、Serverタブで選ぶ別のサーバーイメージ「CUDA Legacy」が必要です。',
         ],
       },
       privacy: {
@@ -1373,6 +1435,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '1台で動かして別の端末から使えますか？',
             a: 'はい。READMEには、TailscaleまたはLAN経由のリモートアクセスが記載されています。',
           },
+          {
+            q: 'TranscriptionSuiteは日本語の文字起こしに対応していますか？',
+            a: 'モデルによります。Whisperは日本語を含む90以上の言語に対応し、SenseVoiceは中国語、英語、広東語、日本語、韓国語に対応します。ParakeetとCanaryは25のヨーロッパ言語向けで、日本語には対応しません。本レビューでは日本語の精度を測定していません。',
+          },
+          {
+            q: 'ZoomやTeamsの会議を文字起こしできますか？',
+            a: '[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)によると、マイクまたはシステム音声から録音できます。ライブモードには話者ラベルが付かないため、SessionタブでSpeaker Diarizationをオンにして録音するか、ファイルを取り込んでください。自分の声と相手の声をまとめて拾う方法として、[Qiitaの記事](https://qiita.com/itlegacy/items/3d06980e48e448069fc9)はWindowsで仮想オーディオケーブルを使っています。録音前に参加者の同意を得て、適用されるルールを確認してください。',
+          },
+          {
+            q: '初回のセットアップにはどのくらいかかりますか？',
+            a: '[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)によると、Docker環境では初回のサーバー起動で数GBをダウンロードし、標準的な性能のマシンで10〜20分かかることがあります。2回目以降は速く起動します。ダウンロードには選んだ音声モデルが含まれます。',
+          },
+          {
+            q: '古いNVIDIAのグラフィックカードでも動きますか？',
+            a: '設定を切り替えれば動きます。READMEによると、GTX 10シリーズやGTX 900シリーズなどの古いカードは、標準イメージがRTX 20シリーズ以降向けのため、Serverタブで「CUDA Legacy」イメージを選ぶ必要があります。',
+          },
         ],
       },
       verdict: {
@@ -1410,7 +1488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/transcriptionsuite-review-hero-zh.webp',
@@ -1452,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '可搜索的音频笔记本、全局口述快捷键和OpenAI兼容API。',
           '免费开源；模型权重在首次使用时下载，之后可离线工作。',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1493,7 +1571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '许可证与价格：据README为GPL-3.0或更高版本；免费，无需账号。',
           '平台：Windows 11、Linux（x64）和macOS；除Apple silicon的Mac外，服务器运行在Docker中。',
           '亮点：Live Mode、说话人标注、音频笔记本、OpenAI兼容API、Webhook。',
-          '成熟度：约775个GitHub星标，只有一位维护者，作者自称项目是“氛围编程”的产物。',
+          `成熟度：约${st.zh('transcriptionsuite')}个GitHub星标，只有一位维护者，作者自称项目是“氛围编程”的产物。`,
         ],
       },
       getItTranscriptionsuite: {
@@ -1504,8 +1582,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['平台', '获取方式'],
         rows: [
-          { '平台': 'macOS，Apple silicon（含服务器）', '获取方式': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（约3-5 GB，无需Docker）' },
-          { '平台': 'macOS，Apple silicon（仅仪表盘）', '获取方式': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（约200 MB，服务器在别处运行）' },
+          { '平台': 'macOS，Apple silicon（含服务器）', '获取方式': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（v1.3.10实际为812 MB，README写的是约3-5 GB；无需Docker）' },
+          { '平台': 'macOS，Apple silicon（仅仪表盘）', '获取方式': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest)（v1.3.10为123 MB，服务器在别处运行）' },
           { '平台': 'Windows（x64）', '获取方式': '[TranscriptionSuite.Setup.1.3.10.exe](https://github.com/homelab-00/TranscriptionSuite/releases/latest)，另需启用WSL 2的Docker Desktop' },
           { '平台': 'Linux（x64）', '获取方式': '[TranscriptionSuite-1.3.10.AppImage](https://github.com/homelab-00/TranscriptionSuite/releases/latest)，另需Docker或Podman' },
           { '平台': '官网', '获取方式': '[transcriptionsuite.app](https://transcriptionsuite.app/)' },
@@ -1579,6 +1657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**音频笔记本。** 录音进入带日历视图、全文搜索的笔记本，并有可连接任意OpenAI兼容服务商的AI助手。',
           '**口述快捷键。** 系统级的开始和停止快捷键，以及在光标处粘贴。',
           '**集成。** 供Open WebUI和LM Studio等工具使用的OpenAI兼容`/v1/audio/transcriptions`接口、对外Webhook，以及通过Tailscale或局域网的远程访问。',
+          '**AI摘要。** 官网称可以为任意笔记生成摘要或就内容对话；结果取决于你连接的AI服务商。',
         ],
       },
       modelsHardware: {
@@ -1588,6 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**语音模型由你选择，应用会检测你的硬件，并把不兼容的选项置灰。** 在Docker平台上可选WhisperX（faster-whisper模型）、NVIDIA Parakeet v3和Canary v2、VibeVoice-ASR、SenseVoice和whisper.cpp；在Apple silicon上则是Whisper、Parakeet、Canary和VibeVoice-ASR的MLX版本。',
           '语言覆盖取决于模型：Whisper支持90多种语言并可翻译成英语，Parakeet和Canary覆盖25种欧洲语言，VibeVoice为51种，SenseVoice为5种。NeMo模型无法在CPU运行时中使用，VibeVoice-ASR是约16 GB的90亿参数模型。',
           '开发者称，在RTX 3060上用Whisper转录半小时的音频不到一分钟；本评测未复现这一数字。README没有公布最低RAM或显存要求。',
+          'README中有三个容易忽略的硬件细节。在Apple silicon上，Live Mode用CPU而不是GPU解码。面向AMD和Intel显卡的whisper.cpp（Vulkan）路线不提供说话人标注。GTX 10系列及更早的NVIDIA显卡需要单独的“CUDA Legacy”服务器镜像，在Server标签页中选择。',
         ],
       },
       privacy: {
@@ -1723,6 +1803,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '可以在一台机器上运行、从另一台使用吗？',
             a: '可以。README介绍了通过Tailscale或局域网进行远程访问。',
           },
+          {
+            q: 'TranscriptionSuite支持中文转录吗？',
+            a: '取决于模型。Whisper支持90多种语言，包括中文、日语和韩语；SenseVoice支持中文、英语、粤语、日语和韩语；Parakeet和Canary面向25种欧洲语言，不支持中文。本评测没有测量任何语言的准确率。',
+          },
+          {
+            q: 'TranscriptionSuite能转录Zoom或Teams会议吗？',
+            a: '据[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)，它可从麦克风或系统音频录音。Live Mode不带说话人标注，因此请在Session标签页打开Speaker Diarization后录音或导入文件。若要同时录下自己和对方的声音，一篇[Qiita日文文章](https://qiita.com/itlegacy/items/3d06980e48e448069fc9)在Windows上用虚拟音频线把两路合在一起。录音前请征得参会者同意，并确认适用于你的录音规定。',
+          },
+          {
+            q: '首次设置需要多长时间？',
+            a: '据[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)，在Docker平台上首次启动服务器会下载数GB内容，在配置合理的电脑上可能需要10-20分钟，之后启动很快。下载内容包含你所选的语音模型。',
+          },
+          {
+            q: '较旧的NVIDIA显卡能用吗？',
+            a: '可以，但需要切换。据README，GTX 10系列、GTX 900系列等旧显卡需要在Server标签页选择“CUDA Legacy”镜像，因为默认镜像支持的是RTX 20系列及更新型号。',
+          },
         ],
       },
       verdict: {
@@ -1760,7 +1856,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/transcriptionsuite-review-hero-es.webp',
@@ -1802,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Un cuaderno de audio con búsqueda, atajos de dictado globales y una API compatible con OpenAI.',
           'Gratis y de código abierto; los pesos de los modelos se descargan la primera vez y luego funciona sin conexión.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1843,7 +1939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licencia y precio: GPL-3.0 o posterior según el README; gratis, sin cuenta.',
           'Plataformas: Windows 11 y Linux (x64) y macOS; el servidor se ejecuta en Docker salvo en los Mac con Apple silicon.',
           'Funciones destacadas: modo en vivo, etiquetas de hablante, cuaderno de audio, API compatible con OpenAI, webhooks.',
-          'Madurez: unas 775 estrellas en GitHub y un único mantenedor que califica el proyecto de «vibe-codeado».',
+          `Madurez: unas ${st.es('transcriptionsuite')} estrellas en GitHub y un único mantenedor que califica el proyecto de «vibe-codeado».`,
         ],
       },
       getItTranscriptionsuite: {
@@ -1854,8 +1950,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plataforma', 'Descarga'],
         rows: [
-          { 'Plataforma': 'macOS, Apple silicon (servidor incluido)', 'Descarga': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (unos 3-5 GB, sin Docker)' },
-          { 'Plataforma': 'macOS, Apple silicon (solo el panel)', 'Descarga': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (unos 200 MB; el servidor se ejecuta en otro sitio)' },
+          { 'Plataforma': 'macOS, Apple silicon (servidor incluido)', 'Descarga': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB en la v1.3.10, aunque el README indica unos 3-5 GB; sin Docker)' },
+          { 'Plataforma': 'macOS, Apple silicon (solo el panel)', 'Descarga': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB en la v1.3.10; el servidor se ejecuta en otro sitio)' },
           { 'Plataforma': 'Windows (x64)', 'Descarga': '[TranscriptionSuite.Setup.1.3.10.exe](https://github.com/homelab-00/TranscriptionSuite/releases/latest) más Docker Desktop con WSL 2' },
           { 'Plataforma': 'Linux (x64)', 'Descarga': '[TranscriptionSuite-1.3.10.AppImage](https://github.com/homelab-00/TranscriptionSuite/releases/latest) más Docker o Podman' },
           { 'Plataforma': 'Sitio web', 'Descarga': '[transcriptionsuite.app](https://transcriptionsuite.app/)' },
@@ -1929,6 +2025,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Cuaderno de audio.** Las grabaciones van a una vista de calendario con búsqueda de texto completo y un asistente de IA que habla con cualquier proveedor compatible con OpenAI.',
           '**Atajos de dictado.** Atajos globales de inicio y parada y pegado en la posición del cursor.',
           '**Integraciones.** Un punto `/v1/audio/transcriptions` compatible con OpenAI para herramientas como Open WebUI y LM Studio, webhooks salientes y acceso remoto mediante Tailscale o una red local.',
+          '**Resúmenes con IA.** Según el sitio web, puedes generar un resumen de cualquier nota o conversar sobre ella; el resultado depende del proveedor de IA que conectes.',
         ],
       },
       modelsHardware: {
@@ -1938,6 +2035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tú eliges el modelo de voz; la app detecta tu hardware y atenúa las opciones incompatibles.** En las plataformas con Docker las opciones son WhisperX (modelos faster-whisper), NVIDIA Parakeet v3 y Canary v2, VibeVoice-ASR, SenseVoice y whisper.cpp; en Apple silicon son las versiones MLX de Whisper, Parakeet, Canary y VibeVoice-ASR.',
           'La cobertura de idiomas depende del modelo: Whisper maneja más de 90 idiomas y puede traducir al inglés, Parakeet y Canary cubren 25 idiomas europeos, VibeVoice 51 y SenseVoice cinco. Los modelos NeMo no funcionan en el entorno de CPU, y VibeVoice-ASR es un modelo de 9 000 millones de parámetros de unos 16 GB.',
           'El desarrollador afirma que media hora de audio se transcribe en menos de un minuto con Whisper en una RTX 3060; esta reseña no reprodujo esa cifra. El README no publica ningún requisito mínimo de RAM ni de VRAM.',
+          'Hay tres detalles de hardware del README fáciles de pasar por alto. En Apple silicon, el modo en vivo calcula en la CPU y no en la GPU. La vía whisper.cpp para gráficas AMD e Intel (Vulkan) no ofrece etiquetas de hablante. Las tarjetas NVIDIA GTX serie 10 y anteriores necesitan la imagen de servidor aparte «CUDA Legacy», que se elige en la pestaña Server.',
         ],
       },
       privacy: {
@@ -2073,6 +2171,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Puedo ejecutarlo en una máquina y usarlo desde otra?',
             a: 'Sí. El README describe el acceso remoto mediante Tailscale o una red local.',
           },
+          {
+            q: '¿Qué idiomas transcribe TranscriptionSuite, incluido el español?',
+            a: 'Depende del modelo. Whisper cubre más de 90 idiomas, entre ellos el español. SenseVoice maneja chino, inglés, cantonés, japonés y coreano, pero no español. Parakeet y Canary cubren 25 idiomas europeos. Esta reseña no midió la precisión en ningún idioma.',
+          },
+          {
+            q: '¿Puede TranscriptionSuite transcribir llamadas de Zoom o Teams?',
+            a: 'Según el [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md), graba desde un micrófono o desde el audio del sistema. El modo en vivo no etiqueta hablantes, así que graba o importa desde la pestaña Session con la diarización activada. Para captar a la vez tu voz y la de los demás, un [artículo japonés en Qiita](https://qiita.com/itlegacy/items/3d06980e48e448069fc9) combina ambas en Windows con un cable de audio virtual. Pide permiso a los participantes y comprueba las normas de grabación que te afectan.',
+          },
+          {
+            q: '¿Cuánto tarda la primera configuración?',
+            a: 'En las plataformas con Docker, el [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) dice que el primer arranque del servidor descarga varios GB y puede tardar 10-20 minutos en un equipo razonable; los siguientes son rápidos. Incluye el modelo de voz que elijas.',
+          },
+          {
+            q: '¿Funciona con tarjetas gráficas NVIDIA antiguas?',
+            a: 'Sí, cambiando un ajuste. Según el README, las GTX serie 10, serie 900 y similares necesitan la imagen «CUDA Legacy», que se elige en la pestaña Server, porque la imagen por defecto admite la serie RTX 20 y posteriores.',
+          },
         ],
       },
       verdict: {
@@ -2110,7 +2224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/transcriptionsuite-review-hero-pt.webp',
@@ -2152,7 +2266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Um caderno de áudio pesquisável, atalhos de ditado globais e uma API compatível com OpenAI.',
           'Gratuito e de código aberto; os pesos dos modelos são baixados no primeiro uso e depois funciona offline.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -2193,7 +2307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licença e preço: GPL-3.0 ou posterior segundo o README; gratuito, sem conta.',
           'Plataformas: Windows 11 e Linux (x64) e macOS; o servidor roda no Docker, exceto em Macs com Apple silicon.',
           'Destaques: modo ao vivo, rótulos de falante, caderno de áudio, API compatível com OpenAI, webhooks.',
-          'Maturidade: cerca de 775 estrelas no GitHub e um único mantenedor que chama o projeto de «vibe-codado».',
+          `Maturidade: cerca de ${st.pt('transcriptionsuite')} estrelas no GitHub e um único mantenedor que chama o projeto de «vibe-codado».`,
         ],
       },
       getItTranscriptionsuite: {
@@ -2204,8 +2318,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['Plataforma', 'Download'],
         rows: [
-          { 'Plataforma': 'macOS, Apple silicon (servidor incluído)', 'Download': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (cerca de 3-5 GB, sem Docker)' },
-          { 'Plataforma': 'macOS, Apple silicon (só o painel)', 'Download': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (cerca de 200 MB; o servidor roda em outro lugar)' },
+          { 'Plataforma': 'macOS, Apple silicon (servidor incluído)', 'Download': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB na v1.3.10, embora o README cite cerca de 3-5 GB; sem Docker)' },
+          { 'Plataforma': 'macOS, Apple silicon (só o painel)', 'Download': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB na v1.3.10; o servidor roda em outro lugar)' },
           { 'Plataforma': 'Windows (x64)', 'Download': '[TranscriptionSuite.Setup.1.3.10.exe](https://github.com/homelab-00/TranscriptionSuite/releases/latest) mais Docker Desktop com WSL 2' },
           { 'Plataforma': 'Linux (x64)', 'Download': '[TranscriptionSuite-1.3.10.AppImage](https://github.com/homelab-00/TranscriptionSuite/releases/latest) mais Docker ou Podman' },
           { 'Plataforma': 'Site', 'Download': '[transcriptionsuite.app](https://transcriptionsuite.app/)' },
@@ -2279,6 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Caderno de áudio.** As gravações vão para uma visão de calendário com busca em texto completo e um assistente de IA que conversa com qualquer provedor compatível com OpenAI.',
           '**Atalhos de ditado.** Atalhos globais de início e parada e colagem na posição do cursor.',
           '**Integrações.** Um endpoint `/v1/audio/transcriptions` compatível com OpenAI para ferramentas como Open WebUI e LM Studio, webhooks de saída e acesso remoto por Tailscale ou rede local.',
+          '**Resumos com IA.** Segundo o site, você pode gerar um resumo de qualquer nota ou conversar sobre ela; o resultado depende do provedor de IA conectado.',
         ],
       },
       modelsHardware: {
@@ -2288,6 +2403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Você escolhe o modelo de voz; o app detecta o seu hardware e deixa em cinza as opções incompatíveis.** Nas plataformas com Docker as opções são WhisperX (modelos faster-whisper), NVIDIA Parakeet v3 e Canary v2, VibeVoice-ASR, SenseVoice e whisper.cpp; em Apple silicon são as versões MLX de Whisper, Parakeet, Canary e VibeVoice-ASR.',
           'A cobertura de idiomas depende do modelo: o Whisper lida com mais de 90 idiomas e pode traduzir para o inglês, Parakeet e Canary cobrem 25 idiomas europeus, o VibeVoice 51 e o SenseVoice cinco. Os modelos NeMo não rodam no ambiente de CPU, e o VibeVoice-ASR é um modelo de 9 bilhões de parâmetros de cerca de 16 GB.',
           'O desenvolvedor afirma que meia hora de áudio é transcrita em menos de um minuto com o Whisper em uma RTX 3060; esta análise não reproduziu esse número. O README não publica requisito mínimo de RAM nem de VRAM.',
+          'Três detalhes de hardware do README passam fácil despercebidos. Em Apple silicon, o modo ao vivo processa na CPU, e não na GPU. O caminho whisper.cpp para placas AMD e Intel (Vulkan) não oferece rótulos de falante. Placas NVIDIA GTX da série 10 e anteriores precisam da imagem de servidor separada «CUDA Legacy», escolhida na aba Server.',
         ],
       },
       privacy: {
@@ -2423,6 +2539,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Posso rodá-lo em uma máquina e usá-lo de outra?',
             a: 'Sim. O README descreve o acesso remoto por Tailscale ou rede local.',
           },
+          {
+            q: 'Quais idiomas o TranscriptionSuite transcreve, incluindo o português?',
+            a: 'Depende do modelo. O Whisper cobre mais de 90 idiomas, entre eles o português. O SenseVoice lida com chinês, inglês, cantonês, japonês e coreano, mas não com português. Parakeet e Canary cobrem 25 idiomas europeus. Esta análise não mediu a precisão em nenhum idioma.',
+          },
+          {
+            q: 'O TranscriptionSuite transcreve chamadas do Zoom ou do Teams?',
+            a: 'Segundo o [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md), ele grava pelo microfone ou pelo áudio do sistema. O modo ao vivo não rotula falantes, então grave ou importe na aba Session com a diarização ativada. Para captar sua voz e a dos outros ao mesmo tempo, um [artigo japonês no Qiita](https://qiita.com/itlegacy/items/3d06980e48e448069fc9) junta as duas no Windows com um cabo de áudio virtual. Peça o consentimento dos participantes e confira as regras de gravação que valem para você.',
+          },
+          {
+            q: 'Quanto tempo leva a primeira configuração?',
+            a: 'Nas plataformas com Docker, o [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) diz que a primeira inicialização do servidor baixa vários GB e pode levar 10-20 minutos em um hardware razoável; as seguintes são rápidas. O download inclui o modelo de voz escolhido.',
+          },
+          {
+            q: 'Funciona em placas de vídeo NVIDIA antigas?',
+            a: 'Sim, com uma troca. Segundo o README, GTX série 10, série 900 e similares precisam da imagem «CUDA Legacy», escolhida na aba Server, porque a imagem padrão atende a série RTX 20 e mais novas.',
+          },
         ],
       },
       verdict: {
@@ -2460,7 +2592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/transcriptionsuite-review-hero-ar.webp',
@@ -2502,7 +2634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'دفتر صوتي قابل للبحث واختصارات إملاء عامة وAPI متوافق مع OpenAI.',
           'مجاني ومفتوح المصدر؛ تُنزَّل أوزان النماذج عند أول استخدام ثم يعمل دون اتصال.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -2543,7 +2675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الترخيص والسعر: GPL-3.0 أو أحدث بحسب README؛ مجاني ودون حساب.',
           'المنصات: Windows 11 وLinux (x64) وmacOS؛ ويعمل الخادم في Docker إلا على أجهزة Mac بمعالج Apple silicon.',
           'أبرز الميزات: الوضع المباشر وتمييز المتحدثين والدفتر الصوتي وAPI متوافق مع OpenAI وWebhooks.',
-          'النضج: نحو 775 نجمة على GitHub ومشرف واحد يصف المشروع بأنه مكتوب بأسلوب «vibe coding».',
+          `النضج: نحو ${st.ar('transcriptionsuite')} نجمة على GitHub ومشرف واحد يصف المشروع بأنه مكتوب بأسلوب «vibe coding».`,
         ],
       },
       getItTranscriptionsuite: {
@@ -2554,8 +2686,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['المنصة', 'التنزيل'],
         rows: [
-          { 'المنصة': 'macOS، Apple silicon (الخادم مضمَّن)', 'التنزيل': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (نحو 3-5 GB، دون Docker)' },
-          { 'المنصة': 'macOS، Apple silicon (لوحة التحكم فقط)', 'التنزيل': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (نحو 200 MB؛ ويعمل الخادم في مكان آخر)' },
+          { 'المنصة': 'macOS، Apple silicon (الخادم مضمَّن)', 'التنزيل': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (812 MB في الإصدار 1.3.10 مع أن README يذكر نحو 3-5 GB؛ دون Docker)' },
+          { 'المنصة': 'macOS، Apple silicon (لوحة التحكم فقط)', 'التنزيل': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (123 MB في الإصدار 1.3.10؛ ويعمل الخادم في مكان آخر)' },
           { 'المنصة': 'Windows (x64)', 'التنزيل': '[TranscriptionSuite.Setup.1.3.10.exe](https://github.com/homelab-00/TranscriptionSuite/releases/latest) مع Docker Desktop وWSL 2' },
           { 'المنصة': 'Linux (x64)', 'التنزيل': '[TranscriptionSuite-1.3.10.AppImage](https://github.com/homelab-00/TranscriptionSuite/releases/latest) مع Docker أو Podman' },
           { 'المنصة': 'الموقع الرسمي', 'التنزيل': '[transcriptionsuite.app](https://transcriptionsuite.app/)' },
@@ -2629,6 +2761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الدفتر الصوتي.** تصل التسجيلات إلى عرض تقويم مع بحث في النص الكامل ومساعد ذكاء اصطناعي يتحدث مع أي مزوّد متوافق مع OpenAI.',
           '**اختصارات الإملاء.** اختصارات بدء وإيقاف على مستوى النظام ولصق عند المؤشر.',
           '**التكاملات.** نقطة `/v1/audio/transcriptions` متوافقة مع OpenAI لأدوات مثل Open WebUI وLM Studio، وWebhooks صادرة، ووصول عن بُعد عبر Tailscale أو الشبكة المحلية.',
+          '**ملخصات بالذكاء الاصطناعي.** يقول الموقع إنه يمكنك توليد ملخص لأي ملاحظة أو الدردشة حولها؛ وتتوقف النتيجة على مزوّد الذكاء الاصطناعي الذي تربطه.',
         ],
       },
       modelsHardware: {
@@ -2638,6 +2771,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**أنت تختار النموذج الصوتي، ويكتشف التطبيق عتادك ويُظهر الخيارات غير المتوافقة باهتة.** على منصات Docker الخيارات هي WhisperX (نماذج faster-whisper) وNVIDIA Parakeet v3 وCanary v2 وVibeVoice-ASR وSenseVoice وwhisper.cpp؛ وعلى Apple silicon هي نسخ MLX من Whisper وParakeet وCanary وVibeVoice-ASR.',
           'تتوقف تغطية اللغات على النموذج: يتعامل Whisper مع أكثر من 90 لغة ويترجم إلى الإنجليزية، ويغطي Parakeet وCanary 25 لغة أوروبية، وVibeVoice 51 لغة، وSenseVoice خمس لغات. ولا تعمل نماذج NeMo على بيئة CPU، وVibeVoice-ASR نموذج من 9 مليارات معامل بحجم نحو 16 GB.',
           'يزعم المطوّر أن نصف ساعة من الصوت تُنسخ في أقل من دقيقة باستخدام Whisper على RTX 3060؛ ولم تعِد هذه المراجعة إنتاج هذا الرقم. ولا ينشر README حدًّا أدنى لـ RAM أو VRAM.',
+          'في README ثلاثة تفاصيل عتادية يسهل تفويتها. على Apple silicon يعمل الوضع المباشر على CPU لا على GPU. مسار whisper.cpp لبطاقات AMD وIntel (Vulkan) لا يقدّم تمييز المتحدثين. وتحتاج بطاقات NVIDIA من سلسلة GTX 10 والأقدم إلى صورة خادم منفصلة باسم «CUDA Legacy» تُختار من تبويب Server.',
         ],
       },
       privacy: {
@@ -2773,6 +2907,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل أشغّله على جهاز وأستخدمه من جهاز آخر؟',
             a: 'نعم. يصف README الوصول عن بُعد عبر Tailscale أو الشبكة المحلية.',
           },
+          {
+            q: 'ما اللغات التي ينسخها TranscriptionSuite، ومنها العربية؟',
+            a: 'يتوقف ذلك على النموذج. يغطي Whisper أكثر من 90 لغة، منها العربية. أما SenseVoice فيدعم الصينية والإنجليزية والكانتونية واليابانية والكورية دون العربية، ويغطي Parakeet وCanary 25 لغة أوروبية. لم تقِس هذه المراجعة الدقة بأي لغة.',
+          },
+          {
+            q: 'هل ينسخ TranscriptionSuite مكالمات Zoom أو Teams؟',
+            a: 'بحسب [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) يسجّل من الميكروفون أو من صوت النظام. الوضع المباشر لا يميّز المتحدثين، فسجّل أو استورد من تبويب Session مع تفعيل تمييز المتحدثين. ولالتقاط صوتك وصوت الطرف الآخر معًا، يدمج [مقال ياباني على Qiita](https://qiita.com/itlegacy/items/3d06980e48e448069fc9) المصدرين على Windows بكابل صوت افتراضي. اطلب موافقة المشاركين وتحقق من قواعد التسجيل المطبقة عليك.',
+          },
+          {
+            q: 'كم يستغرق الإعداد الأول؟',
+            a: 'بحسب [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)، ينزّل أول تشغيل للخادم على منصات Docker عدة غيغابايت وقد يستغرق 10-20 دقيقة على عتاد معقول، ثم تصبح مرات التشغيل التالية سريعة. ويشمل التنزيل النموذج الصوتي الذي تختاره.',
+          },
+          {
+            q: 'هل يعمل على بطاقات NVIDIA القديمة؟',
+            a: 'نعم، مع تبديل إعداد. بحسب README تحتاج سلسلتا GTX 10 وGTX 900 وما شابههما إلى صورة «CUDA Legacy» من تبويب Server، لأن الصورة الافتراضية تدعم سلسلة RTX 20 والأحدث.',
+          },
         ],
       },
       verdict: {
@@ -2810,7 +2960,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-18',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-04-18',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/transcriptionsuite-review-hero-ko.webp',
@@ -2852,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '검색 가능한 오디오 노트북, 전역 받아쓰기 단축키, OpenAI 호환 API.',
           '무료 오픈소스입니다. 모델 가중치는 처음 사용할 때 내려받고, 그 뒤에는 오프라인으로 작동합니다.',
         ],
-        updatedDate: '2026-10-18',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -2893,7 +3043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '라이선스와 가격: README 기준 GPL-3.0 이상이며, 무료이고 계정이 필요 없습니다.',
           '플랫폼: Windows 11과 Linux(x64), macOS. Apple silicon Mac을 제외하면 서버는 Docker에서 실행됩니다.',
           '주요 기능: 라이브 모드, 화자 구분, 오디오 노트북, OpenAI 호환 API, 웹훅.',
-          '성숙도: GitHub 별은 약 775개이며, 관리자는 한 명이고 스스로 바이브 코딩이라고 밝힙니다.',
+          `성숙도: GitHub 별은 약 ${st.ko('transcriptionsuite')}개이며, 관리자는 한 명이고 스스로 바이브 코딩이라고 밝힙니다.`,
         ],
       },
       getItTranscriptionsuite: {
@@ -2904,8 +3054,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         columns: ['플랫폼', '받기'],
         rows: [
-          { '플랫폼': 'macOS, Apple silicon(서버 포함)', '받기': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (약 3~5 GB, Docker 불필요)' },
-          { '플랫폼': 'macOS, Apple silicon(대시보드만)', '받기': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (약 200 MB, 서버는 다른 곳에서 실행)' },
+          { '플랫폼': 'macOS, Apple silicon(서버 포함)', '받기': '[TranscriptionSuite-1.3.10-arm64-mac-metal.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (v1.3.10 기준 812 MB이며 README에는 약 3~5 GB로 적혀 있습니다. Docker 불필요)' },
+          { '플랫폼': 'macOS, Apple silicon(대시보드만)', '받기': '[TranscriptionSuite-1.3.10-arm64-mac.dmg](https://github.com/homelab-00/TranscriptionSuite/releases/latest) (v1.3.10 기준 123 MB, 서버는 다른 곳에서 실행)' },
           { '플랫폼': 'Windows(x64)', '받기': '[TranscriptionSuite.Setup.1.3.10.exe](https://github.com/homelab-00/TranscriptionSuite/releases/latest)와 WSL 2를 사용하는 Docker Desktop' },
           { '플랫폼': 'Linux(x64)', '받기': '[TranscriptionSuite-1.3.10.AppImage](https://github.com/homelab-00/TranscriptionSuite/releases/latest)와 Docker 또는 Podman' },
           { '플랫폼': '공식 사이트', '받기': '[transcriptionsuite.app](https://transcriptionsuite.app/)' },
@@ -2979,6 +3129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**오디오 노트북.** 녹음은 캘린더 보기, 전체 텍스트 검색, 모든 OpenAI 호환 제공자와 대화하는 AI 어시스턴트가 있는 노트에 저장됩니다.',
           '**받아쓰기 단축키.** 시스템 전체에서 쓰는 시작·중지 단축키와 커서 위치 붙여넣기.',
           '**연동.** Open WebUI, LM Studio 같은 도구를 위한 OpenAI 호환 `/v1/audio/transcriptions` 엔드포인트, 발신 웹훅, Tailscale 또는 로컬 네트워크를 통한 원격 접속.',
+          '**AI 요약.** 공식 사이트에 따르면 어떤 노트든 요약을 만들거나 내용에 대해 대화할 수 있으며, 결과는 연결한 AI 제공자에 따라 달라집니다.',
         ],
       },
       modelsHardware: {
@@ -2988,6 +3139,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**음성 모델은 직접 고르며, 앱이 하드웨어를 감지해 호환되지 않는 옵션은 흐리게 표시합니다.** Docker 플랫폼에서는 WhisperX(faster-whisper 모델), NVIDIA Parakeet v3와 Canary v2, VibeVoice-ASR, SenseVoice, whisper.cpp 중에서 고르고, Apple silicon에서는 Whisper, Parakeet, Canary, VibeVoice-ASR의 MLX 버전을 씁니다.',
           '지원 언어는 모델에 따라 다릅니다. Whisper는 90개 이상의 언어를 다루고 영어로 번역할 수 있으며, Parakeet과 Canary는 유럽 언어 25개, VibeVoice는 51개, SenseVoice는 5개를 지원합니다. NeMo 모델은 CPU 런타임에서 실행되지 않고, VibeVoice-ASR은 약 16 GB 크기의 90억 파라미터 모델입니다.',
           '개발자는 RTX 3060에서 Whisper로 30분 분량의 오디오를 1분 안에 전사한다고 밝히지만, 이 리뷰는 그 수치를 재현하지 않았습니다. README는 최소 RAM이나 VRAM 요구량을 공개하지 않습니다.',
+          'README에는 놓치기 쉬운 하드웨어 세부 사항이 세 가지 있습니다. Apple silicon에서 라이브 모드는 GPU가 아니라 CPU로 디코딩합니다. AMD·Intel 그래픽용 whisper.cpp(Vulkan) 경로는 화자 구분을 제공하지 않습니다. GTX 10 시리즈 이하의 NVIDIA 카드는 Server 탭에서 선택하는 별도의 “CUDA Legacy” 서버 이미지가 필요합니다.',
         ],
       },
       privacy: {
@@ -3122,6 +3274,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             q: '한 컴퓨터에서 실행하고 다른 기기에서 쓸 수 있나요?',
             a: '예. README는 Tailscale이나 로컬 네트워크를 통한 원격 접속을 설명합니다.',
+          },
+          {
+            q: 'TranscriptionSuite는 한국어 전사를 지원합니까?',
+            a: '모델에 따라 다릅니다. Whisper는 한국어를 포함한 90개 이상의 언어를 지원하고, SenseVoice는 중국어, 영어, 광둥어, 일본어, 한국어를 지원합니다. Parakeet과 Canary는 유럽 언어 25개용이라 한국어에는 맞지 않습니다. 이 리뷰는 한국어 정확도를 측정하지 않았습니다.',
+          },
+          {
+            q: 'Zoom이나 Teams 회의를 전사할 수 있습니까?',
+            a: '[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)에 따르면 마이크나 시스템 오디오로 녹음합니다. 라이브 모드는 화자를 구분하지 않으므로 Session 탭에서 Speaker Diarization을 켜고 녹음하거나 파일을 가져오십시오. 내 목소리와 상대방 목소리를 함께 담는 방법으로, [일본어 Qiita 글](https://qiita.com/itlegacy/items/3d06980e48e448069fc9)은 Windows에서 가상 오디오 케이블을 사용합니다. 녹음 전에 참석자의 동의를 받고 적용되는 녹음 규정을 확인하십시오.',
+          },
+          {
+            q: '첫 설정에는 얼마나 걸립니까?',
+            a: '[README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md)에 따르면 Docker 플랫폼에서는 서버를 처음 시작할 때 수 GB를 내려받으며, 적당한 사양의 컴퓨터에서 10~20분이 걸릴 수 있습니다. 이후에는 빠르게 시작합니다. 선택한 음성 모델도 이때 내려받습니다.',
+          },
+          {
+            q: '오래된 NVIDIA 그래픽 카드에서도 작동합니까?',
+            a: '설정을 바꾸면 작동합니다. README에 따르면 GTX 10 시리즈, GTX 900 시리즈 등 오래된 카드는 기본 이미지가 RTX 20 시리즈 이상용이므로 Server 탭에서 “CUDA Legacy” 이미지를 선택해야 합니다.',
           },
         ],
       },

@@ -16,7 +16,7 @@ export const app: ToolRecord = {
   license: 'GPL-3.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // NVIDIA CUDA, AMD/Intel via Vulkan, Apple Silicon M1+; requirement depends on the model backend chosen, verified 2026-10-17
-  stars: 775, // github.com/homelab-00/TranscriptionSuite, GitHub API read 2026-10-18
+  stars: 832, // github.com/homelab-00/TranscriptionSuite, GitHub API read 2026-12-19
   addedDate: '2026-10-17',
   status: 'listed',
   uses: ['audio', 'docs'],
@@ -40,11 +40,11 @@ export const app: ToolRecord = {
   compare: { realtime: true, speakerLabels: true, apiServer: true, cpuUsable: true }, // cpuUsable: README compatibility matrix lists a CPU Only runtime (NeMo models unavailable on it), read 2026-10-18
   reviewSlug: 'transcriptionsuite-review', // dedicated PromptQuorum review
   pqReview: {
-    date: '2026-10-18', // v1.3.10 = latest stable GitHub release on that date (published 2026-09-24); no newer tag
+    date: '2026-12-19', // v1.3.10 = latest stable GitHub release on that date (published 2026-09-24); no newer tag
     version: '1.3.10',
     versionSourceUrl: 'https://github.com/homelab-00/TranscriptionSuite/releases/latest',
   },
-  lastVerifiedDate: '2026-10-18',
-  lastUpstreamUpdate: '2026-10-04', // GitHub API: newer of latest release (v1.3.10, 2026-09-24) and last push (2026-10-04), read 2026-10-17
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-10-04', // GitHub API: newer of latest release (v1.3.10, 2026-09-24) and last push (2026-10-04), read 2026-12-19 (last push = branch creation)
   lastUpstreamUpdateSource: 'https://github.com/homelab-00/TranscriptionSuite',
 }
