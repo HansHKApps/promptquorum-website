@@ -118,6 +118,7 @@ import { article as a_best_local_llm_stack_use_case } from "./articles/best-loca
 import { article as a_lm_studio_vs_jan_ai } from "./articles/lm-studio-vs-jan-ai";
 import { article as a_open_webui_vs_sillytavern } from "./articles/open-webui-vs-sillytavern";
 import { article as a_llamacpp_vs_ollama_vs_vllm } from "./articles/llamacpp-vs-ollama-vs-vllm";
+import { article as a_local_ai_engines_compared } from "./articles/local-ai-engines-compared";
 import { article as a_local_llm_developer_stack } from "./articles/local-llm-developer-stack";
 import { article as a_best_ai_coding_assistant_local_llm } from "./articles/best-ai-coding-assistant-local-llm";
 import { article as a_best_local_llms_code_review } from "./articles/best-local-llms-code-review";
@@ -271,6 +272,7 @@ export const llmContent: Record<string, Partial<Record<Language, LLMArticle>>> =
   "lm-studio-vs-jan-ai": a_lm_studio_vs_jan_ai,
   "open-webui-vs-sillytavern": a_open_webui_vs_sillytavern,
   "llamacpp-vs-ollama-vs-vllm": a_llamacpp_vs_ollama_vs_vllm,
+  "local-ai-engines-compared": a_local_ai_engines_compared,
   "local-llm-developer-stack": a_local_llm_developer_stack,
   "best-ai-coding-assistant-local-llm": a_best_ai_coding_assistant_local_llm,
   "best-local-llms-code-review": a_best_local_llms_code_review,
