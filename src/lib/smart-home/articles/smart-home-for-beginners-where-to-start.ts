@@ -158,7 +158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Step 3: Add a Few Local-Capable Devices',
         content:
-          '**Add a small number of local-capable devices — Zigbee bulbs, a motion sensor, a plug — rather than many cloud-only gadgets.** This keeps your setup private and expandable.',
+          '**Add a small number of local-capable devices — Zigbee bulbs, a motion sensor, a plug — rather than many cloud-only gadgets.** This helps keep your setup private and expandable.',
         items: [
           'Choose Zigbee, Z-Wave, or Matter devices for local control — see [best smart home devices 2026](/smart-home/best-smart-home-devices-2026).',
           'Add a Zigbee coordinator to your hub for Zigbee devices.',
@@ -433,7 +433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'الخطوة 3: أضف عدة أجهزة ذات قدرة محلية',
         content:
-          '**أضف عددًا صغيرًا من الأجهزة ذات القدرة المحلية — مصابيح Zigbee وحساس حركة وقابس — بدلًا من كثير من الأجهزة السحابية فقط.** هذا يُبقي إعدادك خاصًا وقابلًا للتوسع.',
+          '**أضف عددًا صغيرًا من الأجهزة ذات القدرة المحلية — مصابيح Zigbee وحساس حركة وقابس — بدلًا من كثير من الأجهزة السحابية فقط.** هذا يساعد على إبقاء إعدادك خاصًا وقابلًا للتوسع.',
         items: [
           'اختر أجهزة Zigbee أو Z-Wave أو Matter للتحكم المحلي — راجع [أفضل أجهزة المنزل الذكي 2026](/ar/smart-home/best-smart-home-devices-2026).',
           'أضف منسق Zigbee إلى مركزك للأجهزة العاملة بـ Zigbee.',
@@ -708,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Schritt 3: Ein paar lokal-fähige Geräte hinzufügen',
         content:
-          '**Fügen Sie eine kleine Anzahl lokal-fähiger Geräte hinzu – Zigbee-Leuchtmittel, einen Bewegungssensor, eine Steckdose – statt vieler nur-Cloud-Geräte.** Das hält Ihr Setup privat und erweiterbar.',
+          '**Fügen Sie eine kleine Anzahl lokal-fähiger Geräte hinzu – Zigbee-Leuchtmittel, einen Bewegungssensor, eine Steckdose – statt vieler nur-Cloud-Geräte.** Das hilft, Ihr Setup privat und erweiterbar zu halten.',
         items: [
           'Wählen Sie Zigbee-, Z-Wave- oder Matter-Geräte für lokale Steuerung – siehe [beste Smart-Home-Geräte 2026](/de/smart-home/best-smart-home-devices-2026).',
           'Fügen Sie Ihrem Hub einen Zigbee-Koordinator für Zigbee-Geräte hinzu.',
@@ -983,7 +983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Paso 3: Añade unos pocos dispositivos con capacidad local',
         content:
-          '**Añade un número pequeño de dispositivos con capacidad local —bombillas Zigbee, un sensor de movimiento, un enchufe— en vez de muchos aparatos solo-nube.** Esto mantiene tu configuración privada y ampliable.',
+          '**Añade un número pequeño de dispositivos con capacidad local —bombillas Zigbee, un sensor de movimiento, un enchufe— en vez de muchos aparatos solo-nube.** Esto ayuda a mantener tu configuración privada y ampliable.',
         items: [
           'Elige dispositivos Zigbee, Z-Wave o Matter para control local — consulta [mejores dispositivos de smart home 2026](/es/smart-home/best-smart-home-devices-2026).',
           'Añade un coordinador Zigbee a tu hub para los dispositivos Zigbee.',
@@ -1258,7 +1258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: '3단계: 로컬 지원 기기 몇 가지 추가',
         content:
-          '**클라우드 전용 기기를 많이 구매하는 대신 로컬 지원 기기(Zigbee 전구, 동작 센서, 플러그) 몇 가지를 추가하십시오.** 이렇게 하면 설정이 프라이빗하고 확장 가능하게 유지됩니다.',
+          '**클라우드 전용 기기를 많이 구매하는 대신 로컬 지원 기기(Zigbee 전구, 동작 센서, 플러그) 몇 가지를 추가하십시오.** 이렇게 하면 설정을 프라이빗하고 확장 가능하게 유지하는 데 도움이 됩니다.',
         items: [
           '로컬 제어를 위해 Zigbee, Z-Wave 또는 Matter 기기를 선택하십시오 — [2026 최고의 스마트홈 기기](/ko/smart-home/best-smart-home-devices-2026)를 참조하십시오.',
           'Zigbee 기기를 위해 허브에 Zigbee 코디네이터를 추가하십시오.',
@@ -1533,7 +1533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Étape 3 : Ajouter quelques appareils à capacité locale',
         content:
-          '**Ajoutez un petit nombre d\'appareils à capacité locale — ampoules Zigbee, un capteur de mouvement, une prise — plutôt que beaucoup d\'appareils tout-cloud.** Cela garde votre installation privée et extensible.',
+          '**Ajoutez un petit nombre d\'appareils à capacité locale — ampoules Zigbee, un capteur de mouvement, une prise — plutôt que beaucoup d\'appareils tout-cloud.** Cela aide à garder votre installation privée et extensible.',
         items: [
           'Choisissez des appareils Zigbee, Z-Wave ou Matter pour le contrôle local — voir [meilleurs appareils de maison connectée 2026](/fr/smart-home/best-smart-home-devices-2026).',
           'Ajoutez un coordinateur Zigbee à votre hub pour les appareils Zigbee.',
@@ -1808,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'ステップ3：ローカル対応機器をいくつか追加',
         content:
-          '**多くのクラウド専用機器ではなく、少数のローカル対応機器——Zigbee 電球、人感センサー、プラグ——を追加しましょう。** これで設定をプライベートかつ拡張可能に保てます。',
+          '**多くのクラウド専用機器ではなく、少数のローカル対応機器——Zigbee 電球、人感センサー、プラグ——を追加しましょう。** これで設定をプライベートかつ拡張可能に保ちやすくなります。',
         items: [
           'ローカル制御には Zigbee、Z-Wave、Matter の機器を選ぶ——[最適なスマートホーム機器 2026](/ja/smart-home/best-smart-home-devices-2026)を参照。',
           'Zigbee 機器のためにハブへ Zigbee コーディネーターを追加。',
@@ -2083,7 +2083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Passo 3: Adicione alguns dispositivos com capacidade local',
         content:
-          '**Adicione um número pequeno de dispositivos com capacidade local — lâmpadas Zigbee, um sensor de movimento, uma tomada — em vez de muitos aparelhos só-nuvem.** Isso mantém sua configuração privada e expansível.',
+          '**Adicione um número pequeno de dispositivos com capacidade local — lâmpadas Zigbee, um sensor de movimento, uma tomada — em vez de muitos aparelhos só-nuvem.** Isso ajuda a manter sua configuração privada e expansível.',
         items: [
           'Escolha dispositivos Zigbee, Z-Wave ou Matter para controle local — veja [melhores dispositivos de casa inteligente 2026](/pt/smart-home/best-smart-home-devices-2026).',
           'Adicione um coordenador Zigbee ao seu hub para os dispositivos Zigbee.',
@@ -2358,7 +2358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: '第三步：添加少量支持本地的设备',
         content:
-          '**添加少量支持本地的设备——Zigbee 灯泡、一个人体传感器、一个插座——而不是许多仅限云端的设备。** 这能让你的配置保持私密且可扩展。',
+          '**添加少量支持本地的设备——Zigbee 灯泡、一个人体传感器、一个插座——而不是许多仅限云端的设备。** 这有助于让你的配置保持私密且可扩展。',
         items: [
           '为本地控制选择 Zigbee、Z-Wave 或 Matter 设备——参见[最佳智能家居设备 2026](/zh/smart-home/best-smart-home-devices-2026)。',
           '为 Zigbee 设备给中枢添加一个 Zigbee 协调器。',
