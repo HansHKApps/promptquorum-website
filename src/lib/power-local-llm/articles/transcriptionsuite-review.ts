@@ -195,7 +195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**You choose the speech model, and the app detects your hardware and greys out incompatible options.** On Docker platforms the choices are WhisperX (faster-whisper models), NVIDIA Parakeet v3 and Canary v2, VibeVoice-ASR, SenseVoice and whisper.cpp; on Apple silicon they are the MLX versions of Whisper, Parakeet, Canary and VibeVoice-ASR.',
           'Language coverage depends on the model: Whisper handles 90+ languages and can translate to English, Parakeet and Canary cover 25 European languages, VibeVoice 51, and SenseVoice five. NeMo models do not run on the CPU runtime, and VibeVoice-ASR is a 9-billion-parameter model of about 16 GB.',
           'The developer claims half an hour of audio is transcribed in under a minute with Whisper on an RTX 3060; this review did not reproduce that figure. The README publishes no minimum RAM or VRAM requirement.',
-          'Three hardware details from the README are easy to miss. On Apple silicon, Live Mode decodes on the CPU rather than the GPU. The whisper.cpp route for AMD and Intel graphics (Vulkan) offers no speaker labels. NVIDIA cards of the GTX 10-series and older need the separate CUDA Legacy server image, which is selected in the Server tab.',
+          'Three hardware details from the README are easy to miss. On Apple silicon, the GPU is not used for Live Mode; the CPU does that work. The whisper.cpp route for AMD and Intel graphics (Vulkan) offers no speaker labels. NVIDIA cards of the GTX 10-series and older need the separate CUDA Legacy server image, which is selected in the Server tab.',
         ],
       },
       privacy: {
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Benefit': 'Local transcription',
-            'What it means in real use': 'Audio stays on your machine.',
+            'What it means in real use': 'Per the README, audio stays on your machine.',
             'Limitation / caveat': 'First-use model downloads are large; no accuracy figures are published.',
           },
           {
@@ -341,7 +341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How long does the first setup take?',
-            a: 'On the Docker platforms the [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md) says the first server start downloads several GB and can take 10-20 minutes on reasonable hardware; later starts are fast. The download includes the speech model you choose.',
+            a: 'According to the [README](https://github.com/homelab-00/TranscriptionSuite/blob/main/docs/README.md), expect the initial server launch on Docker platforms to fetch multiple gigabytes, which may take 10 to 20 minutes on a reasonably capable machine. Subsequent launches are quick. The speech model you choose is part of that download.',
           },
           {
             q: 'Does it run on older NVIDIA graphics cards?',
@@ -391,7 +391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'TranscriptionSuite Rezension: Kostenlose lokale Spracherkennung mit Sprecherzuordnung',
     seoTitle: 'TranscriptionSuite Rezension: Lokale Spracherkennung',
     intro:
-      'TranscriptionSuite ist eine kostenlose, quelloffene Desktop-App, die Sprache auf Ihrem eigenen Rechner in Text umwandelt, mit Live-Transkription, Sprecherzuordnung, durchsuchbarem Audio-Notizbuch und frei wählbaren Sprachmodellen. Diese Rezension fasst zusammen, was Website, README und GitHub-Releases dokumentieren, was sie auslassen und wie die App im Vergleich zu anderen Transkriptions-Werkzeugen im Verzeichnis abschneidet.',
+      'TranscriptionSuite ist eine kostenlose, quelloffene Desktop-App, die Sprache auf Ihrem eigenen Rechner in Text umwandelt, mit Live-Transkription, Sprecherzuordnung, durchsuchbarem Audio-Notizbuch und frei wählbaren Sprachmodellen. Diese Rezension fasst zusammen, was Website, README und GitHub-Releases dokumentieren, was sie auslassen und wie sich die App von anderen Transkriptions-Werkzeugen im Verzeichnis unterscheidet.',
     metaDescription:
       'TranscriptionSuite Rezension: kostenlose GPL-3.0-App für Windows, macOS und Linux mit Sprecherzuordnung, Live-Modus und API. Ohne Praxistest.',
     twitterDescription:
@@ -583,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Vorteil': 'Lokale Transkription',
-            'Bedeutung im Alltag': 'Audio bleibt auf Ihrem Rechner.',
+            'Bedeutung im Alltag': 'Laut README bleibt das Audio auf Ihrem Rechner.',
             'Einschränkung / Hinweis': 'Die Modell-Downloads beim ersten Einsatz sind groß; Genauigkeitswerte werden nicht veröffentlicht.',
           },
           {
@@ -951,7 +951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Avantage': 'Transcription locale',
-            'En pratique': 'L’audio reste sur votre machine.',
+            'En pratique': 'Selon le README, l’audio reste sur votre machine.',
             'Limite / réserve': 'Les téléchargements de modèles à la première utilisation sont volumineux ; aucune mesure de précision n’est publiée.',
           },
           {
@@ -1319,7 +1319,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'メリット': 'ローカルでの文字起こし',
-            '実際の使い勝手': '音声はお使いのマシンの外に出ません。',
+            '実際の使い勝手': 'READMEによると、音声はお使いのマシンの外に出ません。',
             '制限・注意点': '初回のモデルダウンロードは大容量で、精度の数値は公開されていません。',
           },
           {
@@ -1687,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '优势': '本地转录',
-            '实际使用中的意义': '音频留在你的电脑上。',
+            '实际使用中的意义': 'README称，音频留在你的电脑上。',
             '限制 / 注意事项': '首次使用时的模型下载很大；未公布准确率数据。',
           },
           {
@@ -2055,7 +2055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Ventaja': 'Transcripción local',
-            'Qué significa en el uso real': 'El audio se queda en tu máquina.',
+            'Qué significa en el uso real': 'Según el README, el audio se queda en tu máquina.',
             'Limitación / salvedad': 'Las descargas de modelos la primera vez son grandes; no se publican cifras de precisión.',
           },
           {
@@ -2423,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'Vantagem': 'Transcrição local',
-            'O que significa no uso real': 'O áudio fica na sua máquina.',
+            'O que significa no uso real': 'Segundo o README, o áudio fica na sua máquina.',
             'Limitação / ressalva': 'Os downloads de modelos no primeiro uso são grandes; não há números de precisão publicados.',
           },
           {
@@ -2791,7 +2791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             'الميزة': 'نسخ محلي',
-            'ما تعنيه في الاستخدام الفعلي': 'يبقى الصوت على جهازك.',
+            'ما تعنيه في الاستخدام الفعلي': 'وفق ملف README، يبقى الصوت على جهازك.',
             'القيد / تنبيه': 'تنزيلات النماذج عند أول استخدام كبيرة؛ ولا تُنشر أرقام للدقة.',
           },
           {
@@ -3159,7 +3159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           {
             '장점': '로컬 전사',
-            '실제 사용에서의 의미': '오디오가 내 컴퓨터에 머뭅니다.',
+            '실제 사용에서의 의미': 'README에 따르면 오디오가 내 컴퓨터에 머뭅니다.',
             '한계 / 유의 사항': '처음 사용할 때 내려받는 모델이 크고, 정확도 수치는 공개되어 있지 않습니다.',
           },
           {
