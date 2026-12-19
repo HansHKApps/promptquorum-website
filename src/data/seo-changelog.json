@@ -112768,5 +112768,74 @@
       "period": "2026-11-22..2026-12-19 (EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "49e49a7a-351e-4ea0-a008-5a5d160c0fdc",
+    "slug": "halo-review",
+    "date": "2026-12-19T13:52:44.947Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "Halo Review: Open-Source AI Workstation and Agents",
+        "new": "Halo AI Review: Open-Source Desktop AI Workstation"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Halo review: free MIT-licensed desktop AI workstation with chat, coding agents, an AI browser and Digital Humans. Install, models, privacy and limits.",
+        "new": "Halo AI review: free open-source desktop app with chat, coding agents, an AI browser and Digital Humans. Install, models, privacy and limits."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Halo-Rezension: kostenlose KI-Arbeitsstation unter MIT-Lizenz mit Chat, Coding-Agenten, KI-Browser und Digital Humans. Modelle, Datenschutz, Grenzen.",
+        "new": "Halo-Rezension: kostenlose Desktop-KI-Arbeitsstation mit Chat, Coding-Agenten, KI-Browser und Digital Humans. Modelle, Datenschutz, Grenzen."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Reseña de Halo: estación de IA gratuita, licencia MIT, con chat, agentes de programación, navegador de IA y Digital Humans. Modelos, privacidad, límites.",
+        "new": "Reseña de Halo: estación de IA de escritorio gratuita con chat, agentes de programación, navegador de IA y Digital Humans. Modelos, privacidad, límites."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Test de Halo : station de travail IA gratuite sous licence MIT, avec chat, agents de code, navigateur IA et Digital Humans. Modèles, confidentialité.",
+        "new": "Test de Halo : station de travail IA de bureau gratuite, avec chat, agents de code, navigateur IA et Digital Humans. Modèles, confidentialité."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Haloのレビュー。チャット、コーディングエージェント、AIブラウザ、Digital Humansを備えたMITライセンスの無料デスクトップAIワークステーション。モデル、プライバシー、制約。",
+        "new": "Haloのレビュー。チャット、コーディングエージェント、AIブラウザ、Digital Humansを備えた無料のデスクトップAIワークステーション。モデル、プライバシー、制約。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Análise do Halo: estação de IA gratuita com licença MIT, com chat, agentes de programação, navegador de IA e Digital Humans. Modelos, privacidade, limites.",
+        "new": "Análise do Halo: estação de IA para desktop gratuita, com chat, agentes de programação, navegador de IA e Digital Humans. Modelos, privacidade, limites."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Halo 评测：MIT 许可的免费桌面 AI 工作站，集聊天、编程智能体、AI 浏览器和 Digital Humans 于一体。模型、隐私与局限一文说清。",
+        "new": "Halo 评测：免费桌面 AI 工作站，集聊天、编程智能体、AI 浏览器和 Digital Humans 于一体。模型、隐私与局限一文说清。"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "مراجعة Halo: محطة عمل ذكاء اصطناعي مجانية بترخيص MIT مع دردشة ووكلاء برمجة ومتصفح ذكي وDigital Humans. النماذج والخصوصية والحدود قبل التثبيت.",
+        "new": "مراجعة Halo: محطة عمل ذكاء اصطناعي مجانية لسطح المكتب مع دردشة ووكلاء برمجة ومتصفح ذكي وDigital Humans. النماذج والخصوصية والحدود قبل التثبيت."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Halo 리뷰: 채팅, 코딩 에이전트, AI 브라우저, Digital Humans를 갖춘 MIT 라이선스 무료 데스크톱 AI 워크스테이션. 모델, 개인정보, 한계를 정리했습니다.",
+        "new": "Halo 리뷰: 채팅, 코딩 에이전트, AI 브라우저, Digital Humans를 갖춘 무료 데스크톱 AI 워크스테이션. 모델, 개인정보, 한계를 정리했습니다."
+      }
+    ],
+    "reason": "batch 2 refresh: version 3.2.1, licence clause, data flow",
+    "queries": [
+      "halo open source; halo ai review"
+    ],
+    "baseline": {
+      "position": 10.22,
+      "impressions": 327,
+      "clicks": 1,
+      "ctr": 0.0030581039755351682,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
   }
 ]
