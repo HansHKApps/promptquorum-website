@@ -343,7 +343,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Docling Review](/power-local-llm/docling-review) — an open-source document parsing library, from the same directory category.",
           "[OpenDataLoader PDF Review](/power-local-llm/opendataloader-pdf-review) — an open-source PDF parser, from the same directory category.",
-          "[The Complete Local LLM Software Directory](/power-local-llm/local-llm-software-directory) — the directory entry for Stirling PDF and related tools."
+          "[The Complete Local LLM Software Directory](/directory) — the directory entry for Stirling PDF and related tools."
         ]
       }
     }
@@ -682,7 +682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Docling Review](/de/power-local-llm/docling-review) — eine quelloffene Bibliothek zum Parsen von Dokumenten, aus derselben Verzeichniskategorie.",
           "[OpenDataLoader PDF Review](/de/power-local-llm/opendataloader-pdf-review) — ein quelloffener PDF-Parser, aus derselben Verzeichniskategorie.",
-          "[Das vollständige Verzeichnis für lokale LLM-Software](/de/power-local-llm/local-llm-software-directory) — der Verzeichniseintrag für Stirling PDF und verwandte Tools."
+          "[Das vollständige Verzeichnis für lokale LLM-Software](/de/directory) — der Verzeichniseintrag für Stirling PDF und verwandte Tools."
         ]
       }
     },
@@ -1022,7 +1022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Avis sur Docling](/fr/power-local-llm/docling-review) — une bibliothèque open source d'analyse de documents, de la même catégorie du répertoire.",
           "[Avis sur OpenDataLoader PDF](/fr/power-local-llm/opendataloader-pdf-review) — un analyseur PDF open source, de la même catégorie du répertoire.",
-          "[Le répertoire complet des logiciels de LLM locaux](/fr/power-local-llm/local-llm-software-directory) — la fiche de Stirling PDF et des outils associés dans le répertoire."
+          "[Le répertoire complet des logiciels de LLM locaux](/fr/directory) — la fiche de Stirling PDF et des outils associés dans le répertoire."
         ]
       }
     },
@@ -1362,7 +1362,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Doclingレビュー](/ja/power-local-llm/docling-review) — 同じディレクトリカテゴリのオープンソースのドキュメント解析ライブラリ。",
           "[OpenDataLoader PDFレビュー](/ja/power-local-llm/opendataloader-pdf-review) — 同じディレクトリカテゴリのオープンソースのPDFパーサー。",
-          "[ローカルLLMソフトウェア完全ディレクトリ](/ja/power-local-llm/local-llm-software-directory) — Stirling PDFと関連ツールのディレクトリ項目。"
+          "[ローカルLLMソフトウェア完全ディレクトリ](/ja/directory) — Stirling PDFと関連ツールのディレクトリ項目。"
         ]
       }
     },
@@ -1702,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Docling 评测](/zh/power-local-llm/docling-review) — 一款开源文档解析库，来自同一目录分类。",
           "[OpenDataLoader PDF 评测](/zh/power-local-llm/opendataloader-pdf-review) — 一款开源 PDF 解析器，来自同一目录分类。",
-          "[完整本地 LLM 软件目录](/zh/power-local-llm/local-llm-software-directory) — Stirling PDF 及相关工具的目录条目。"
+          "[完整本地 LLM 软件目录](/zh/directory) — Stirling PDF 及相关工具的目录条目。"
         ]
       }
     },
@@ -2042,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Reseña de Docling](/es/power-local-llm/docling-review) — una biblioteca de código abierto para analizar documentos, de la misma categoría del directorio.",
           "[Reseña de OpenDataLoader PDF](/es/power-local-llm/opendataloader-pdf-review) — un analizador de PDF de código abierto, de la misma categoría del directorio.",
-          "[El directorio completo de software de LLM local](/es/power-local-llm/local-llm-software-directory) — la entrada del directorio para Stirling PDF y herramientas relacionadas."
+          "[El directorio completo de software de LLM local](/es/directory) — la entrada del directorio para Stirling PDF y herramientas relacionadas."
         ]
       }
     },
@@ -2382,7 +2382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Análise do Docling](/pt/power-local-llm/docling-review) — uma biblioteca de código aberto para análise de documentos, da mesma categoria do diretório.",
           "[Análise do OpenDataLoader PDF](/pt/power-local-llm/opendataloader-pdf-review) — um parser de PDF de código aberto, da mesma categoria do diretório.",
-          "[O diretório completo de software para LLMs locais](/pt/power-local-llm/local-llm-software-directory) — a entrada do diretório para o Stirling PDF e ferramentas relacionadas."
+          "[O diretório completo de software para LLMs locais](/pt/directory) — a entrada do diretório para o Stirling PDF e ferramentas relacionadas."
         ]
       }
     },
@@ -2722,7 +2722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[مراجعة Docling](/ar/power-local-llm/docling-review) — مكتبة مفتوحة المصدر لتحليل المستندات، من فئة الدليل نفسها.",
           "[مراجعة OpenDataLoader PDF](/ar/power-local-llm/opendataloader-pdf-review) — محلل PDF مفتوح المصدر، من فئة الدليل نفسها.",
-          "[دليل برمجيات الذكاء الاصطناعي المحلي الكامل](/ar/power-local-llm/local-llm-software-directory) — إدراج Stirling PDF والأدوات ذات الصلة في الدليل."
+          "[دليل برمجيات الذكاء الاصطناعي المحلي الكامل](/ar/directory) — إدراج Stirling PDF والأدوات ذات الصلة في الدليل."
         ]
       }
     },
@@ -3062,7 +3062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "items": [
           "[Docling 리뷰](/ko/power-local-llm/docling-review) — 같은 디렉터리 카테고리의 오픈소스 문서 파싱 라이브러리입니다.",
           "[OpenDataLoader PDF 리뷰](/ko/power-local-llm/opendataloader-pdf-review) — 같은 디렉터리 카테고리의 오픈소스 PDF 파서입니다.",
-          "[로컬 LLM 소프트웨어 전체 디렉터리](/ko/power-local-llm/local-llm-software-directory) — Stirling PDF와 관련 도구의 디렉터리 항목입니다."
+          "[로컬 LLM 소프트웨어 전체 디렉터리](/ko/directory) — Stirling PDF와 관련 도구의 디렉터리 항목입니다."
         ]
       }
     },

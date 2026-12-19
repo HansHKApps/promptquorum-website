@@ -17,10 +17,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
-    title: 'Local LLM Apps & Software Directory: ' + TOTAL_TOOL_COUNT + ' Tools for Running AI Locally (2026)',
+    title: 'Local LLM Apps & Software Directory: ' + TOTAL_TOOL_COUNT + ' Tools for Running AI Locally',
     seoTitle: 'Local LLM Apps & Software: ' + TOTAL_TOOL_COUNT + ' Tools to Compare (2026)',
     affiliateDisclosure: true,
     affiliatePage: true,
@@ -56,7 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**' + TOTAL_TOOL_COUNT + ' local AI and LLM apps and tools across ' + TOTAL_CATEGORY_GROUP_COUNT + ' categories, with licensing, pricing, platforms, hardware requirements, and use cases.** Search, filter, compare, and find the right software for running AI locally on your Mac, Windows PC, Linux machine, or phone.',
     quickAnswerTop: {
       en: {
-        question: 'What are the best local LLM tools to run AI on my own hardware in 2026?',
+        question: 'What are the best local LLM tools to run AI on my own hardware?',
         answer:
           'Start with a runtime — Ollama is the fastest path for almost everyone, llama.cpp if you want the lowest-level control, vLLM if you need to serve multiple users. Add a desktop app (LM Studio, Jan, GPT4All) or web UI (Open WebUI, LibreChat) on top for chat. Add a coding harness (PearAI, Cline, Aider — Continue.dev is discontinued) if you want autocomplete and chat in your editor or terminal. Add a RAG system (AnythingLLM, PrivateGPT, Open WebUI built-in RAG) if you want to chat with your own documents. Add an agent framework (LangChain, CrewAI) if you need multi-step orchestration. Beyond that the catalogue covers voice/audio, mobile clients, Obsidian/Logseq integrations, and image generation. The full directory below lists ' + TOTAL_TOOL_COUNT + ' projects with licences and primary URLs.',
         bullets: [
@@ -626,16 +626,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
-    title: 'Verzeichnis für LLM-Tools & lokale KI-Software: ' + TOTAL_TOOL_COUNT + ' Apps zum lokalen Ausführen (2026)',
-    seoTitle: 'LLM-Tools für lokale KI: ' + TOTAL_TOOL_COUNT + ' Apps im Vergleich (2026)',
+    title: 'Verzeichnis für LLM-Tools & lokale KI-Software: ' + TOTAL_TOOL_COUNT + ' Apps zum lokalen Ausführen',
+    seoTitle: 'Lokale KI: Software & LLM-Tools – ' + TOTAL_TOOL_COUNT + ' Apps (2026)',
     affiliateDisclosure: true,
     intro:
       '' + TOTAL_TOOL_COUNT + ' lokale KI- und LLM-Apps und -Tools in ' + TOTAL_CATEGORY_GROUP_COUNT + ' Kategorien, mit Lizenz, Preis, Plattformen, Hardware-Anforderungen und Anwendungsfällen. Suchen, filtern, vergleichen und die passende Software finden, um KI lokal auf Mac, Windows-PC, Linux-Rechner oder Smartphone auszuführen.',
     metaDescription:
-      'Vergleichen Sie ' + TOTAL_TOOL_COUNT + ' LLM-Tools, Apps und Software für lokale KI auf Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.',
+      'Lokale KI Software im Vergleich: ' + TOTAL_TOOL_COUNT + ' LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.',
     twitterDescription:
       TOTAL_TOOL_COUNT + ' lokale LLM-Tools über ' + TOTAL_CATEGORY_GROUP_COUNT + ' Kategorien — Run & Serve, Chat & Assistants, Agents & Automation, Code & Development, Documents & Research …. Lizenzen, Links & primäre URLs. Die Übersichtskarte, bevor Sie sich für einen Stack entscheiden.',
     advertiserHighlight: {
@@ -662,7 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**Dieses aktualisierte 2026-Verzeichnis erfasst ' + TOTAL_TOOL_COUNT + ' lokale LLM-Tools, Deployment-Tools, Frameworks und visuelle KI-Systeme in ' + TOTAL_CATEGORY_GROUP_COUNT + ' Kategorien.** Das lokale LLM-Ökosystem 2026 gliedert sich klar in ' + TOTAL_CATEGORY_GROUP_COUNT + ' Kategorien: Ausführen & Bereitstellen (Ollama, llama.cpp, vLLM) führt Token durch das Modell; Chat & Assistenten (LM Studio, Jan, GPT4All, Open WebUI) kapseln eine Laufzeit in einer Chat-Oberfläche, als Desktop-App oder im Browser; Code & Entwicklung (Cline, LangChain, CrewAI) bindet ein lokales Modell in Ihren Code-Editor ein oder verkettet Aufrufe zu mehrstufigen Agenten-Workflows; Wissen & Abruf (AnythingLLM, PrivateGPT) zeigt es auf Ihre eigenen Dokumente; Sprache & Audio (Whisper.cpp, Piper) erweitert es über Text hinaus; Bilder & Video (Stable Diffusion, ComfyUI, Invoke AI) übernimmt visuelle KI-Aufgaben; Training & Betrieb deckt Fine-Tuning, Datensätze, Evaluierung und Observability ab; An der Grenze sammelt neue, noch unerprobte Ideen wie offene Protokolle; Sonstiges & Nischen deckt Apps ohne direkten Konkurrenten ab, etwa im Gesundheitsbereich. Wählen Sie zuerst eine Laufzeitumgebung (Ollama für fast alle), und fügen Sie dann eine oder zwei Kategorien darüber hinzu. Das Verzeichnis unten listet jedes erwähnenswerte Projekt je Kategorie mit seiner Lizenz auf, damit Sie einen Stack planen können, der bei Bedarf von Anfang bis Ende quelloffen ist.**',
     quickAnswerTop: {
       de: {
-        question: 'Welches sind die besten lokalen LLM-Tools, um KI auf eigener Hardware zu betreiben (2026)?',
+        question: 'Welches sind die besten lokalen LLM-Tools, um KI auf eigener Hardware zu betreiben?',
         answer:
           'Beginnen Sie mit einer Laufzeitumgebung — Ollama ist für fast alle der schnellste Einstieg, llama.cpp für maximale Kontrolle auf unterster Ebene, vLLM wenn Sie mehrere Nutzer gleichzeitig bedienen müssen. Fügen Sie eine Desktop-App (LM Studio, Jan, GPT4All) oder ein Web-UI (Open WebUI, LibreChat) als Chat-Oberfläche hinzu. Ergänzen Sie ein Coding-Werkzeug (PearAI, Cline, Aider — Continue.dev ist eingestellt) wenn Sie Autovervollständigung und Chat in Ihrem Editor oder Terminal wünschen. Ergänzen Sie ein RAG-System (AnythingLLM, PrivateGPT, Open WebUI mit integriertem RAG) wenn Sie mit eigenen Dokumenten chatten möchten. Ergänzen Sie ein Agenten-Framework (LangChain, CrewAI), wenn Sie mehrstufige Orchestrierung benötigen. Darüber hinaus deckt der Katalog Sprache/Audio, Mobile-Clients, Obsidian/Logseq-Integrationen und Bildgenerierung ab. Das vollständige Verzeichnis unten listet ' + TOTAL_TOOL_COUNT + ' Projekte mit Lizenzen und primären URLs auf.',
         bullets: [
@@ -1241,10 +1241,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
-    title: 'Répertoire des logiciels et outils LLM locaux : ' + TOTAL_TOOL_COUNT + ' apps pour exécuter l\'IA en local (2026)',
+    title: 'Répertoire des logiciels et outils LLM locaux : ' + TOTAL_TOOL_COUNT + ' apps pour exécuter l\'IA en local',
     seoTitle: 'Logiciels & outils LLM locaux : ' + TOTAL_TOOL_COUNT + ' apps comparées (2026)',
     affiliateDisclosure: true,
     intro:
@@ -1277,7 +1277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**Ce répertoire 2026 mis à jour cartographie ' + TOTAL_TOOL_COUNT + ' outils LLM locaux, outils de déploiement, frameworks et systèmes d\'IA visuelle en ' + TOTAL_CATEGORY_GROUP_COUNT + ' catégories.** L\'écosystème LLM local 2026 se divise clairement en ' + TOTAL_CATEGORY_GROUP_COUNT + ' catégories : Exécution & Hébergement (Ollama, llama.cpp, vLLM) fait circuler les tokens à travers le modèle ; Chat & Assistants (LM Studio, Jan, GPT4All, Open WebUI) encapsulent un runtime dans une interface de chat, en application bureau ou dans le navigateur ; Code & Développement (Cline, LangChain, CrewAI) connecte un modèle local à votre éditeur de code ou enchaîne les appels en workflows multi-étapes ; Connaissances & Recherche (AnythingLLM, PrivateGPT) l\'orientent vers vos documents ; Voix & Audio (Whisper.cpp, Piper) étend le tout au-delà du texte ; Images & Vidéo (Stable Diffusion, ComfyUI, Invoke AI) gère les tâches d\'IA visuelle ; Entraînement & Exploitation couvre le fine-tuning, les jeux de données, l\'évaluation et l\'observabilité ; et À la pointe réunit des idées nouvelles et encore non éprouvées, comme les protocoles ouverts ; et Autres et niches accueille les apps sans concurrent direct, par exemple dans le domaine de la santé. Choisissez d\'abord un runtime (Ollama pour presque tout le monde), puis ajoutez une ou deux catégories au-dessus.**',
     quickAnswerTop: {
       fr: {
-        question: 'Quels sont les meilleurs outils LLM locaux pour faire tourner l\'IA sur son propre matériel en 2026 ?',
+        question: 'Quels sont les meilleurs outils LLM locaux pour faire tourner l\'IA sur son propre matériel ?',
         answer:
           'Commencez par un runtime — Ollama est le chemin le plus rapide pour presque tout le monde, llama.cpp pour un contrôle de bas niveau, vLLM pour servir plusieurs utilisateurs en parallèle. Ajoutez une application bureau (LM Studio, Jan, GPT4All) ou une interface web (Open WebUI, LibreChat) pour le chat. Ajoutez un outil de codage (PearAI, Cline, Aider — Continue.dev est abandonné) pour l\'autocomplétion et le chat dans votre éditeur ou votre terminal. Ajoutez un système RAG (AnythingLLM, PrivateGPT, RAG intégré d\'Open WebUI) pour interroger vos propres documents. Ajoutez un framework d\'agents (LangChain, CrewAI) si vous avez besoin d\'orchestration multi-étapes. Le catalogue couvre aussi la voix/audio, les clients mobiles, les intégrations Obsidian/Logseq et la génération d\'images. Le répertoire complet ci-dessous recense ' + TOTAL_TOOL_COUNT + ' projets avec licences et URLs principales.',
         bullets: [
@@ -1847,10 +1847,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
-    title: 'ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす' + TOTAL_TOOL_COUNT + 'のアプリ＆ツール（2026年版）',
+    title: 'ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす' + TOTAL_TOOL_COUNT + 'のアプリ＆ツール',
     seoTitle: 'ローカルLLMアプリ・ツール' + TOTAL_TOOL_COUNT + '選一覧（2026年）',
     affiliateDisclosure: true,
     intro:
@@ -1883,7 +1883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**この更新版2026年ディレクトリは、' + TOTAL_TOOL_COUNT + 'のローカルLLMツール・デプロイツール・フレームワーク・ビジュアルAIシステムを' + TOTAL_CATEGORY_GROUP_COUNT + 'カテゴリにわたってマッピングしています。** 2026年のローカルLLMエコシステムは明確に' + TOTAL_CATEGORY_GROUP_COUNT + 'のカテゴリに分かれています。実行＆配信（Ollama、llama.cpp、vLLM）はモデルを通じてトークンを処理します。チャット＆アシスタント（LM Studio、Jan、GPT4All、Open WebUI）はランタイムをデスクトップアプリやブラウザのチャットUIでラップします。コード＆開発（Cline、LangChain、CrewAI）はローカルモデルをコードエディタに接続するか、呼び出しをマルチステップのエージェントワークフローに連鎖させます。ナレッジ＆検索（AnythingLLM、PrivateGPT）はドキュメントに向けます。音声＆オーディオ（Whisper.cpp、Piper）はテキスト以外に拡張します。画像＆動画（Stable Diffusion、ComfyUI、Invoke AI）はビジュアルAIタスクを担います。トレーニング＆運用がファインチューニング・データセット・評価・オブザーバビリティをカバーし、最前線がオープンプロトコルなど新しくまだ実績のないアイデアを扱い、その他＆ニッチが健康分野など直接の競合がないアプリを扱います。まずランタイムを選び（ほぼ全員にOllama）、その上に1〜2カテゴリを追加してください。**',
     quickAnswerTop: {
       ja: {
-        question: '2026年に自分のハードウェアでAIを動かすための最良のローカルLLMツールは何ですか？',
+        question: '自分のハードウェアでAIを動かすための最良のローカルLLMツールは何ですか？',
         answer:
           'まずランタイムから始めてください。ほぼ全員にOllamaが最速の選択肢です。低レベル制御が必要ならllama.cpp、複数ユーザーへの提供が必要ならvLLMを選びます。チャット用にデスクトップアプリ（LM Studio、Jan、GPT4All）またはWeb UI（Open WebUI、LibreChat）を追加します。エディタやターミナルでの自動補完やチャットが必要ならコーディングツール（PearAI、Cline、Aider — Continue.devは提供終了）を追加します。自分のドキュメントとチャットしたいならRAGシステム（AnythingLLM、PrivateGPT、Open WebUI内蔵RAG）を追加します。マルチステップのオーケストレーションが必要ならエージェントフレームワーク（LangChain、CrewAI）を追加します。カタログには音声/オーディオ、モバイルクライアント、Obsidian/Logseq統合、画像生成も掲載しています。以下の完全なディレクトリには、ライセンスと主要URL付きで' + TOTAL_TOOL_COUNT + 'のプロジェクトが掲載されています。',
         bullets: [
@@ -2455,16 +2455,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
-    title: '本地AI工具与LLM应用目录：' + TOTAL_TOOL_COUNT + '款软件，在本地运行AI（2026）',
-    seoTitle: '本地AI工具与LLM应用：' + TOTAL_TOOL_COUNT + '款对比（2026）',
+    title: '本地AI工具与LLM应用目录：' + TOTAL_TOOL_COUNT + '款软件，在本地运行AI',
+    seoTitle: '本地AI有哪些工具？' + TOTAL_TOOL_COUNT + '款本地模型部署软件（2026）',
     affiliateDisclosure: true,
     intro:
       '' + TOTAL_TOOL_COUNT + '款本地AI与LLM应用和工具，分为' + TOTAL_CATEGORY_GROUP_COUNT + '大类，附许可证、价格、支持平台、硬件要求与使用场景。可搜索、筛选、对比，找到适合在你的Mac、Windows电脑、Linux设备或手机上本地运行AI的软件。',
     metaDescription:
-      '对比' + TOTAL_TOOL_COUNT + '款适用于Mac、Windows、Linux、iOS和Android的本地AI工具与LLM应用。按用途、许可证、价格和硬件筛选，找到适合你的软件。',
+      '想知道本地AI有哪些工具？对比' + TOTAL_TOOL_COUNT + '款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。',
     twitterDescription:
       '本地LLM工具' + TOTAL_TOOL_COUNT + '款，覆盖' + TOTAL_CATEGORY_GROUP_COUNT + '大类——Run & Serve、Chat & Assistants、Agents & Automation、Code & Development、Documents & Research …。含许可证、链接与主要网址。确定技术栈前的"现有工具"全景图。',
     advertiserHighlight: {
@@ -2491,7 +2491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**这份2026年更新版目录梳理了跨' + TOTAL_CATEGORY_GROUP_COUNT + '大类别的' + TOTAL_TOOL_COUNT + '款本地LLM工具、部署工具、框架与视觉AI系统。**2026年本地LLM生态系统清晰地分为' + TOTAL_CATEGORY_GROUP_COUNT + '大类别：运行与部署（Ollama、llama.cpp、vLLM）将token送入模型；聊天与助手（LM Studio、Jan、GPT4All、Open WebUI）将运行时封装进桌面或浏览器聊天界面；代码与开发（Cline、LangChain、CrewAI）将本地模型接入代码编辑器，或将调用串联成多步骤智能体工作流；知识与检索（AnythingLLM、PrivateGPT）使模型能够回答基于自有文档的问题；语音与音频（Whisper.cpp、Piper）将能力延伸至文本以外；图像与视频（Stable Diffusion、ComfyUI、Invoke AI）负责视觉AI任务；训练与运维涵盖微调、数据集、评估与可观测性；前沿探索则收录开放协议等新颖但尚未经过验证的想法；其他与细分则收录没有直接竞品的应用，例如健康类应用。优先选择运行时（几乎所有人选Ollama），再在上面叠加一到两个类别。下方目录列出了每个类别中所有值得了解的项目及其许可证，方便您规划一个从头到尾完全开源的技术栈（如果这对您很重要）。**',
     quickAnswerTop: {
       zh: {
-        question: '2026年在自有硬件上运行AI的最佳本地LLM工具有哪些？',
+        question: '在自有硬件上运行AI的最佳本地LLM工具有哪些？',
         answer:
           '从运行时开始——Ollama是几乎所有人的最快路径，llama.cpp适合需要最底层控制的场景，vLLM适合需要为多用户提供服务的场景。在上层叠加桌面应用（LM Studio、Jan、GPT4All）或Web界面（Open WebUI、LibreChat）用于聊天。如果需要编辑器或终端内自动补全和聊天，添加编程工具（PearAI、Cline、Aider——Continue.dev已停止维护）。如果需要基于自有文档的问答，添加RAG系统（AnythingLLM、PrivateGPT、Open WebUI内置RAG）。如果需要多步骤编排，添加智能体框架（LangChain、CrewAI）。此外，本目录还覆盖语音与音频、移动端客户端、Obsidian/Logseq集成以及图像生成。完整目录列出了' + TOTAL_TOOL_COUNT + '个项目的许可证和主要链接。',
         bullets: [
@@ -3063,10 +3063,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
-    title: 'Directorio de herramientas y software de LLM local: ' + TOTAL_TOOL_COUNT + ' apps para ejecutar IA en local (2026)',
+    title: 'Directorio de herramientas y software de LLM local: ' + TOTAL_TOOL_COUNT + ' apps para ejecutar IA en local',
     seoTitle: 'Herramientas LLM locales: ' + TOTAL_TOOL_COUNT + ' apps y software (2026)',
     affiliateDisclosure: true,
     intro:
@@ -3099,7 +3099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**Este directorio actualizado de 2026 mapea ' + TOTAL_TOOL_COUNT + ' herramientas LLM local, herramientas de despliegue, frameworks y sistemas de IA visual en ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorías.** El ecosistema de LLM local en 2026 se divide claramente en ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorías: Ejecución y despliegue (Ollama, llama.cpp, vLLM) procesa tokens a través del modelo; Chat y asistentes (LM Studio, Jan, GPT4All, Open WebUI) envuelven un runtime en una interfaz de chat, como app de escritorio o en el navegador; Código y desarrollo (Cline, LangChain, CrewAI) conecta un modelo local a tu editor de código o encadena llamadas en flujos de trabajo de agentes de varios pasos; Conocimiento y recuperación (AnythingLLM, PrivateGPT) lo apunta a tus documentos; Voz y audio (Whisper.cpp, Piper) lo extiende más allá del texto; Imágenes y vídeo (Stable Diffusion, ComfyUI, Invoke AI) gestiona tareas de IA visual; Entrenamiento y operación cubre el ajuste fino, los conjuntos de datos, la evaluación y la observabilidad; y En la frontera reúne ideas nuevas y todavía sin probar, como los protocolos abiertos; y Otros y nichos recoge apps sin competidor directo, por ejemplo en el ámbito de la salud. Elige primero un runtime (Ollama para casi todo el mundo), luego agrega una o dos categorías encima. El directorio a continuación lista cada proyecto que vale la pena conocer en cada categoría junto con su licencia, para que puedas planificar un stack completamente open-source de principio a fin si eso te importa.**',
     quickAnswerTop: {
       es: {
-        question: '¿Cuáles son las mejores herramientas LLM local para ejecutar IA en mi propio hardware en 2026?',
+        question: '¿Cuáles son las mejores herramientas LLM local para ejecutar IA en mi propio hardware?',
         answer:
           'Comienza con un runtime — Ollama es el camino más rápido para casi todo el mundo, llama.cpp si quieres el control más bajo nivel, vLLM si necesitas servir múltiples usuarios. Agrega una app de escritorio (LM Studio, Jan, GPT4All) o interfaz web (Open WebUI, LibreChat) para el chat. Agrega una herramienta de código (PearAI, Cline, Aider — Continue.dev está descontinuado) si quieres autocompletado y chat en tu editor o terminal. Agrega un sistema RAG (AnythingLLM, PrivateGPT, RAG integrado de Open WebUI) si quieres chatear con tus propios documentos. Agrega un framework de agentes (LangChain, CrewAI) si necesitas orquestación de varios pasos. Más allá de eso, el catálogo cubre voz/audio, clientes móviles, integraciones con Obsidian/Logseq y generación de imágenes. El directorio completo a continuación lista ' + TOTAL_TOOL_COUNT + ' proyectos con licencias y URLs principales.',
         bullets: [
@@ -3685,10 +3685,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
-    title: 'O diretório completo de software de IA e LLM local: ' + TOTAL_TOOL_COUNT + ' apps e ferramentas para executar IA localmente (2026)',
+    title: 'O diretório completo de software de IA e LLM local: ' + TOTAL_TOOL_COUNT + ' apps e ferramentas para executar IA localmente',
     seoTitle: 'Software de LLM local: ' + TOTAL_TOOL_COUNT + ' apps e ferramentas (2026)',
     affiliateDisclosure: true,
     intro:
@@ -3721,7 +3721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**Este diretório atualizado de 2026 mapeia ' + TOTAL_TOOL_COUNT + ' ferramentas LLM local, ferramentas de implantação, frameworks e sistemas de IA visual em ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorias.** O ecossistema de LLM local em 2026 se divide claramente em ' + TOTAL_CATEGORY_GROUP_COUNT + ' categorias: Execução e Implantação (Ollama, llama.cpp, vLLM) processa tokens pelo modelo; Chat e Assistentes (LM Studio, Jan, GPT4All, Open WebUI) envolvem um runtime em uma interface de chat, como app de desktop ou no navegador; Código e Desenvolvimento (Cline, LangChain, CrewAI) conecta um modelo local ao seu editor de código ou encadeia chamadas em fluxos de trabalho de agentes com múltiplas etapas; Conhecimento e Busca (AnythingLLM, PrivateGPT) o aponta para seus documentos; Voz e Áudio (Whisper.cpp, Piper) o estende além do texto; Imagens e Vídeo (Stable Diffusion, ComfyUI, Invoke AI) cuida das tarefas de IA visual; Treinamento e Operação cobre fine-tuning, conjuntos de dados, avaliação e observabilidade; e Na fronteira reúne ideias novas e ainda não comprovadas, como protocolos abertos; e Outros e nichos reúne apps sem concorrente direto, por exemplo na área da saúde.**',
     quickAnswerTop: {
       pt: {
-        question: 'Quais são as melhores ferramentas LLM local para executar IA no meu próprio hardware em 2026?',
+        question: 'Quais são as melhores ferramentas LLM local para executar IA no meu próprio hardware?',
         answer:
           'Comece com um runtime — Ollama é o caminho mais rápido para quase todo mundo, llama.cpp se você quer o controle de mais baixo nível, vLLM se precisa servir múltiplos usuários. Adicione um app de desktop (LM Studio, Jan, GPT4All) ou interface web (Open WebUI, LibreChat) para o chat. Adicione uma ferramenta de código (PearAI, Cline, Aider — o Continue.dev foi descontinuado) se quiser autocompletar e chat no seu editor ou terminal. Adicione um sistema RAG (AnythingLLM, PrivateGPT, RAG integrado do Open WebUI) se quiser conversar com seus próprios documentos. Adicione um framework de agentes (LangChain, CrewAI) se precisar de orquestração multietapas. Além disso, o catálogo cobre voz/áudio, clientes mobile, integrações com Obsidian/Logseq e geração de imagens. O diretório completo abaixo lista ' + TOTAL_TOOL_COUNT + ' projetos com licenças e URLs principais.',
         bullets: [
@@ -4306,10 +4306,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
-    title: 'الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: ' + TOTAL_TOOL_COUNT + ' تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً (2026)',
+    title: 'الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: ' + TOTAL_TOOL_COUNT + ' تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً',
     seoTitle: 'دليل برامج LLM المحلية: ⁨' + TOTAL_TOOL_COUNT + '⁩ أداة وتطبيق (2026)',
     affiliateDisclosure: true,
     intro:
@@ -4342,7 +4342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**يرسم هذا الدليل المحدَّث لعام 2026 خريطة لـ' + TOTAL_TOOL_COUNT + ' أداة LLM محلية وأدوات نشر وأطر عمل وأنظمة ذكاء اصطناعي بصري عبر ' + TOTAL_CATEGORY_GROUP_COUNT + ' فئات.** تنقسم منظومة النماذج اللغوية المحلية في 2026 بوضوح إلى ' + TOTAL_CATEGORY_GROUP_COUNT + ' فئات: التشغيل والنشر (Ollama وllama.cpp وvLLM) تعالج الرموز عبر النموذج؛ الدردشة والمساعدون (LM Studio وJan وGPT4All وOpen WebUI) تُغلِّف runtime في واجهة دردشة، سواء تطبيق سطح مكتب أو في المتصفح؛ الكود والتطوير (Cline وLangChain وCrewAI) تربط نموذجاً محلياً بمحرر الكود لديك أو تُسلسِل الاستدعاءات في سير عمل متعدد الخطوات؛ المعرفة والاسترجاع (AnythingLLM وPrivateGPT) تُوجِّه النموذج نحو مستنداتك؛ الصوت والصوتيات (Whisper.cpp وPiper) تمتد بالنموذج خارج النص؛ الصور والفيديو (Stable Diffusion وComfyUI وInvoke AI) تتولى مهام الذكاء الاصطناعي البصري؛ التدريب والتشغيل يغطي الضبط الدقيق ومجموعات البيانات والتقييم وقابلية الملاحظة؛ وعلى الحافة يضم أفكاراً جديدة لم تُثبت بعد، مثل البروتوكولات المفتوحة؛ وأخرى ومجالات متخصصة تضم تطبيقات بلا منافس مباشر، مثل تطبيقات الصحة. اختر runtime أولاً (Ollama لمعظم الجميع)، ثم أضف فئة أو فئتين فوقه.**',
     quickAnswerTop: {
       ar: {
-        question: 'ما أفضل أدوات النماذج اللغوية المحلية لتشغيل الذكاء الاصطناعي على أجهزتي في 2026؟',
+        question: 'ما أفضل أدوات النماذج اللغوية المحلية لتشغيل الذكاء الاصطناعي على أجهزتي؟',
         answer:
           'ابدأ بـruntime — Ollama هو الطريق الأسرع لمعظم الناس، llama.cpp إذا أردت أدنى مستوى من التحكم، vLLM إذا احتجت خدمة مستخدمين متعددين. أضف تطبيق سطح مكتب (LM Studio أو Jan أو GPT4All) أو واجهة ويب (Open WebUI أو LibreChat) للدردشة. أضف أداة كود (PearAI أو Cline أو Aider — علماً بأن Continue.dev متوقف) لإكمال تلقائي ودردشة في المحرر أو الطرفية. أضف نظام RAG (AnythingLLM أو PrivateGPT أو RAG المدمج في Open WebUI) إذا أردت الدردشة مع مستنداتك. أضف إطار عملاء ذكيين (LangChain أو CrewAI) إذا احتجت تنسيقاً متعدد الخطوات. الدليل الكامل أدناه يسرد ' + TOTAL_TOOL_COUNT + ' مشروعاً مع التراخيص وعناوين URL الرئيسية.',
         bullets: [
@@ -4927,16 +4927,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'monthly',
     publishDate: '2026-05-07',
-    dateModified: '2026-12-13',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-01-15',
     theme: 'Overview & Reference',
-    title: '로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 ' + TOTAL_TOOL_COUNT + '개 앱과 도구 (2026)',
-    seoTitle: '로컬 LLM 앱·도구 추천: ' + TOTAL_TOOL_COUNT + '개 비교 (2026)',
+    title: '로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 ' + TOTAL_TOOL_COUNT + '개 앱과 도구',
+    seoTitle: '로컬 LLM 프로그램·앱 추천: ' + TOTAL_TOOL_COUNT + '개 비교 (2026)',
     affiliateDisclosure: true,
     intro:
       '로컬 AI·LLM 앱과 도구 ' + TOTAL_TOOL_COUNT + '개를 ' + TOTAL_CATEGORY_GROUP_COUNT + '개 카테고리로 정리했습니다. 라이선스, 가격, 지원 플랫폼, 하드웨어 요구 사항, 사용 사례를 함께 제공합니다. 검색·필터링·비교로 Mac, Windows PC, Linux 컴퓨터, 스마트폰에서 AI를 로컬로 실행할 알맞은 소프트웨어를 찾아보세요.',
     metaDescription:
-      'Mac·Windows·Linux·iOS·Android에서 쓸 수 있는 로컬 LLM 앱과 도구 ' + TOTAL_TOOL_COUNT + '개. 사용 사례, 라이선스, 가격, 하드웨어로 필터링해 나에게 맞는 소프트웨어를 찾아보세요.',
+      '로컬 LLM 프로그램과 로컬 AI 앱 ' + TOTAL_TOOL_COUNT + '개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.',
     twitterDescription:
       '로컬 LLM 도구 ' + TOTAL_TOOL_COUNT + '개를 ' + TOTAL_CATEGORY_GROUP_COUNT + '개 카테고리로 정리 — Run & Serve, Chat & Assistants, Agents & Automation, Code & Development, Documents & Research …. 라이선스·링크·주요 URL 수록. 스택 선택 전 전체 지도 확인.',
     advertiserHighlight: {
@@ -4963,7 +4963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '**이 2026년 업데이트판 디렉토리는 ' + TOTAL_TOOL_COUNT + '개의 로컬 LLM 도구, 배포 도구, 프레임워크, 시각 AI 시스템을 ' + TOTAL_CATEGORY_GROUP_COUNT + '개 카테고리에 걸쳐 정리합니다.** 2026년 로컬 LLM 생태계는 명확히 ' + TOTAL_CATEGORY_GROUP_COUNT + '개의 카테고리로 나뉩니다. 실행 및 배포(Ollama, llama.cpp, vLLM)는 모델을 통해 토큰을 처리합니다. 채팅 및 어시스턴트(LM Studio, Jan, GPT4All, Open WebUI)는 런타임을 데스크톱 앱이나 브라우저의 채팅 UI로 감쌉니다. 코드 및 개발(Cline, LangChain, CrewAI)은 로컬 모델을 코드 편집기에 연결하거나 호출을 멀티스텝 에이전트 워크플로로 연결합니다. 지식 및 검색(AnythingLLM, PrivateGPT)은 모델이 사용자의 문서를 참조하도록 합니다. 음성 및 오디오(Whisper.cpp, Piper)는 텍스트 이상으로 확장합니다. 이미지 및 비디오(Stable Diffusion, ComfyUI, Invoke AI)는 시각 AI 작업을 담당합니다. 학습 및 운영은 파인튜닝, 데이터셋, 평가, 옵저버빌리티를 다루며, 최전선은 오픈 프로토콜처럼 새롭지만 아직 검증되지 않은 아이디어를 모았고, 기타 및 틈새는 건강 분야처럼 직접적인 경쟁 앱이 없는 앱을 다룹니다. 먼저 런타임을 선택하고(대부분 Ollama), 그 위에 1~2개 카테고리를 추가하십시오.**',
     quickAnswerTop: {
       ko: {
-        question: '2026년에 직접 소유한 하드웨어에서 AI를 실행하기 위한 최고의 로컬 LLM 도구는 무엇입니까?',
+        question: '직접 소유한 하드웨어에서 AI를 실행하기 위한 최고의 로컬 LLM 도구는 무엇입니까?',
         answer:
           '런타임부터 시작하십시오. Ollama는 거의 모든 사람에게 가장 빠른 경로입니다. 낮은 수준의 제어가 필요하다면 llama.cpp, 여러 사용자에게 서비스해야 한다면 vLLM을 선택하십시오. 채팅을 위해 데스크톱 앱(LM Studio, Jan, GPT4All) 또는 웹 UI(Open WebUI, LibreChat)를 추가하십시오. 편집기나 터미널에서 자동 완성 및 채팅이 필요하다면 코딩 도구(PearAI, Cline, Aider — Continue.dev는 단종됨)를 추가하십시오. 자신의 문서와 대화하고 싶다면 RAG 시스템(AnythingLLM, PrivateGPT, Open WebUI 내장 RAG)을 추가하십시오. 멀티스텝 오케스트레이션이 필요하다면 에이전트 프레임워크(LangChain, CrewAI)를 추가하십시오. 카탈로그에는 음성/오디오, 모바일 클라이언트, Obsidian/Logseq 연동, 이미지 생성도 포함되어 있습니다. 아래 전체 디렉토리에는 ' + TOTAL_TOOL_COUNT + '개 프로젝트의 라이선스 및 주요 URL이 수록되어 있습니다.',
         bullets: [

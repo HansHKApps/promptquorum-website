@@ -718,12 +718,12 @@ const nextConfig: NextConfig = {
       {
         source: '/power-local-llm/local-llm-software-directory',
         destination: '/directory',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/power-local-llm/local-llm-software-directory',
         destination: '/:lang/directory',
-        permanent: true,
+        statusCode: 301,
       },
       // Year removed from slug (2026-10-19): no year or month in URLs.
       {

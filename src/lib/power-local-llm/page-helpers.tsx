@@ -31,6 +31,7 @@ import { getPowerLLMGeoEntities } from '@/lib/geo-schema'
 import { toOutputLocale, ogLocale } from '@/lib/i18n/constants'
 import { narrowArticleData } from '@/lib/narrowArticleData'
 import { DirectoryClient } from '@/components/local-ai-directory/DirectoryClient'
+import { AllToolsIndex } from '@/components/local-ai-directory/AllToolsIndex'
 import { resolveAll } from '@/components/local-ai-directory/directory-i18n'
 import { localAiApps } from './apps-barrel'
 import { TOTAL_CATEGORY_GROUP_COUNT } from './apps/categories'
@@ -435,7 +436,7 @@ export async function buildArticlePageElement(slug: string, lang: Lang) {
   // importing the full 9-language DIR_UI object client-side.
   const ui = resolveAll(lang)
   const directorySlot = isLocalAiDirectory
-    ? { sectionKeys: LOCAL_AI_DIRECTORY_TOOL_SECTION_KEYS, element: <DirectoryClient apps={localAiApps} lang={lang} ui={ui} />, toolCount: localAiApps.length }
+    ? { sectionKeys: LOCAL_AI_DIRECTORY_TOOL_SECTION_KEYS, element: <><DirectoryClient apps={localAiApps} lang={lang} ui={ui} /><AllToolsIndex apps={localAiApps} lang={lang} /></>, toolCount: localAiApps.length }
     : undefined
 
   // Surface the same "founder-reviewed" fact-check credit shown on the tool's

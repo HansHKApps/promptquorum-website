@@ -3937,8 +3937,8 @@
       "images": []
     },
     "seo-meets-ai": {
-      "dateModified": "2026-11-02",
-      "lastFactChecked": "2026-11-02 against Google Search Central, OpenAI, Anthropic and Perplexity crawler documentation, SE Ranking (June 2026) and WebFX (March 2026)",
+      "dateModified": "2026-12-19",
+      "lastFactChecked": "2026-12-19 against Google Search Central, OpenAI, Anthropic and Perplexity crawler documentation, SE Ranking (June 2026) and WebFX (March 2026)",
       "publishDate": "2026-03-23",
       "hasSections": true,
       "langs": [
@@ -4405,8 +4405,8 @@
       "images": []
     },
     "prompt-chaining": {
-      "dateModified": "2026-11-06",
-      "lastFactChecked": "2026-11-02 — Anthropic workflow description, Claude prompting guide, LangChain documentation and the Wu et al. and Khattab et al. papers re-checked against the primary sources",
+      "dateModified": "2026-12-19",
+      "lastFactChecked": "2026-12-19 — model IDs, Anthropic workflow guide, Claude prompting guide, LangChain documentation and migration guide, and the Wu et al. abstract checked against the primary sources",
       "publishDate": "2026-03-26",
       "hasSections": true,
       "langs": [
@@ -5753,7 +5753,7 @@
       ]
     },
     "best-local-llm-apps-android-2026": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -6204,7 +6204,7 @@
       "images": []
     },
     "local-llm-software-directory-2026": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6288,7 +6288,7 @@
       ]
     },
     "local-llm-with-logseq-and-joplin": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -6306,11 +6306,11 @@
       "images": [
         {
           "url": "/images/local-llm-logseq-joplin-tool-comparison-en.svg",
-          "title": "Logseq + logseq-copilot vs Joplin + Jarvis: Joplin is the only one with RAG-backed embedding search (nomic-embed-text, mxbai-embed-large), while both lack mobile AI plugin support in 2026."
+          "title": "Local AI in Logseq and Joplin: built-in AI and Jarvis versus an MCP server and plugins."
         },
         {
           "url": "/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg",
-          "title": "Notion AI sends note content to Notion's cloud and its model providers on every request; Logseq + logseq-copilot and Joplin + Jarvis route the same request to Ollama at localhost:11434/v1, so content never leaves the device."
+          "title": "With Ollama on localhost, Logseq or Joplin keep the AI step local; Notion AI uses the cloud."
         }
       ]
     },
@@ -7277,7 +7277,7 @@
       ]
     },
     "local-ai-behind-firewall-offline-2026": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -8758,7 +8758,7 @@
       "images": []
     },
     "us-state-ai-employment-laws-compliance": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -11278,7 +11278,7 @@
       "images": []
     },
     "dayflow-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -11494,7 +11494,7 @@
       "images": []
     },
     "cocoindex-review": {
-      "dateModified": "2026-11-08",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-08",
       "hasSections": true,
@@ -11836,7 +11836,7 @@
       "images": []
     },
     "evershelf-review": {
-      "dateModified": "2026-11-01",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-01",
       "hasSections": true,
@@ -12160,7 +12160,7 @@
       "images": []
     },
     "llm-studio-go-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -12322,7 +12322,7 @@
       "images": []
     },
     "murmur-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -12358,7 +12358,7 @@
       "images": []
     },
     "reins-review": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -12538,7 +12538,7 @@
       "images": []
     },
     "screenpipe-review": {
-      "dateModified": "2026-11-16",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-16",
       "hasSections": true,
@@ -12808,7 +12808,7 @@
       "images": []
     },
     "halo-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -12826,7 +12826,7 @@
       "images": []
     },
     "yovoice-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -12862,7 +12862,7 @@
       "images": []
     },
     "open-science-desktop-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -13492,7 +13492,7 @@
       "images": []
     },
     "kernelai-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13564,7 +13564,7 @@
       "images": []
     },
     "chaterminal-review": {
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-26",
       "hasSections": true,
@@ -13600,7 +13600,7 @@
       "images": []
     },
     "compass-local-ai-review": {
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-26",
       "hasSections": true,
@@ -15472,7 +15472,7 @@
       "images": []
     },
     "swiftlm-review": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -16771,7 +16771,7 @@
       "images": []
     },
     "cursorProVsContinueDev": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -17653,7 +17653,7 @@
       "images": []
     },
     "bestLocalLlmLegalMedicalPrivacy": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -17743,7 +17743,7 @@
       "images": []
     },
     "loraVsFullFineTuning": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -17905,7 +17905,7 @@
       "images": []
     },
     "promptCachingForLocalLlmExplained": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-07-15",
       "hasSections": true,
@@ -18506,7 +18506,7 @@
       ]
     },
     "smart-home-for-beginners-where-to-start": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18677,7 +18677,7 @@
       "images": []
     },
     "migrating-from-cloud-to-local-smart-home": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18803,7 +18803,7 @@
       ]
     },
     "ai-automations-local-llm": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -19235,7 +19235,7 @@
       "images": []
     },
     "eu-data-act-smart-home-2027": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19795,8 +19795,8 @@
       "images": []
     },
     "balcony-solar-south-korea": {
-      "dateModified": "2026-10-18",
-      "lastFactChecked": "2026-10-18",
+      "dateModified": "2026-12-19",
+      "lastFactChecked": "2026-12-19",
       "publishDate": "2026-10-18",
       "hasSections": true,
       "langs": [

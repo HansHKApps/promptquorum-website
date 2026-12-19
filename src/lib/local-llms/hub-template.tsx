@@ -63,6 +63,7 @@ import {
   THEME_LABELS,
 } from './hub-content'
 import type { LLMHubData } from './hub-data'
+import { buildDirectoryLink } from '@/lib/power-local-llm/directory-link'
 import { HUB_PRACTICAL_SECTIONS } from './hub-practical-sections'
 import { DEEPER_SLUGS, HUB_TEMPLATE_COPY, KO_OVERRIDES } from './hub-template-copy'
 import { llmThemes } from './themes'
@@ -347,6 +348,12 @@ export function LocalLlmsHubTemplate({ lang, titlesMap, datesMap, liveSlugs, ext
 
   const footer = (
     <div className="space-y-14 border-t border-border pt-14">
+      <p className="text-sm">
+        <Link href={buildDirectoryLink(lang).href} className="font-medium text-primary underline underline-offset-2 hover:no-underline">
+          {buildDirectoryLink(lang).label}
+        </Link>
+      </p>
+
       {/* Key takeaways (links to specific articles kept) */}
       <section aria-labelledby="ll-takeaways">
         <h2 id="ll-takeaways" className="mb-4 text-2xl font-bold text-text-primary">

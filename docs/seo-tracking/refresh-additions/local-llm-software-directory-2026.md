@@ -24,3 +24,24 @@
 - Espaço de trabalho gratuito e aberto para Claude Code, Codex, Ollama e outras IAs, com aprovações
 - مساحة عمل مجانية مفتوحة المصدر تشغّل Claude Code وCodex وOllama وغيرها معاً مع الموافقات
 - Claude Code, Codex, Ollama 등을 함께 쓰는 무료 오픈소스 작업 공간, 작업 승인 지원
+
+## 2026-12-19 (vs HEAD)
+-  Tools for Running AI Locally
+- What are the best local LLM tools to run AI on my own hardware?
+-  Apps zum lokalen Ausführen
+- Lokale KI: Software & LLM-Tools – 
+- Lokale KI Software im Vergleich: 
+-  LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.
+- Welches sind die besten lokalen LLM-Tools, um KI auf eigener Hardware zu betreiben?
+-  apps pour exécuter l\'IA en local
+- Quels sont les meilleurs outils LLM locaux pour faire tourner l\'IA sur son propre matériel ?
+- 自分のハードウェアでAIを動かすための最良のローカルLLMツールは何ですか？
+- 款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。
+-  apps para ejecutar IA en local
+- ¿Cuáles son las mejores herramientas LLM local para ejecutar IA en mi propio hardware?
+-  apps e ferramentas para executar IA localmente
+- Quais são as melhores ferramentas LLM local para executar IA no meu próprio hardware?
+-  تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً
+- ما أفضل أدوات النماذج اللغوية المحلية لتشغيل الذكاء الاصطناعي على أجهزتي؟
+- 개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.
+- 직접 소유한 하드웨어에서 AI를 실행하기 위한 최고의 로컬 LLM 도구는 무엇입니까?
