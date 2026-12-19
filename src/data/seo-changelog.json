@@ -113632,5 +113632,69 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "d3c3bafe-8d57-409b-a615-c1ab81a39ae3",
+    "slug": "wechat-bot-local-llm-personal-assistant-2026",
+    "date": "2026-12-19T20:08:03.383Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Build a WeChat personal assistant with a local LLM in 2026: WeChatFerry + Ollama on Windows, real current hardware prices, and which Qwen3 model to run. No cloud API.",
+        "new": "Run a WeChat assistant on a local LLM: Tencent\\'s official ClawBot with Ollama, or the archived WeChatFerry hook. Setup, account risks, hardware prices."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "WeChat-Assistent mit lokalem LLM 2026 bauen: WeChatFerry + Ollama unter Windows, aktuelle Hardwarepreise und das richtige Qwen3-Modell. Keine Cloud-API.",
+        "new": "WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Créez un assistant WeChat avec un LLM local en 2026 : WeChatFerry + Ollama sous Windows, prix matériel actuels, quel modèle Qwen3 choisir. Aucune API cloud.",
+        "new": "Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "2026年、ローカルLLMでWeChatパーソナルアシスタントを構築する方法。WeChatFerry＋Ollama（Windows）、現在のハードウェア価格、最適なQwen3モデルを解説。クラウドAPI不使用。",
+        "new": "ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "2026年用本地LLM打造微信个人助手：Windows下的WeChatFerry + Ollama，附真实硬件价格与Qwen3模型选择建议，全程无需云端API。",
+        "new": "用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Crea un asistente personal de WeChat con un LLM local en 2026: WeChatFerry + Ollama en Windows, precios de hardware actuales y qué modelo Qwen3 elegir. Sin API en la nube.",
+        "new": "Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios."
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "2026년 로컬 LLM으로 위챗 개인 비서를 구축하는 방법: Windows에서 WeChatFerry + Ollama, 실제 하드웨어 가격, 최적의 Qwen3 모델까지. 클라우드 API 없음.",
+        "new": "로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Crie um assistente pessoal do WeChat com um LLM local em 2026: WeChatFerry + Ollama no Windows, preços de hardware atuais e qual modelo Qwen3 escolher. Sem API na nuvem.",
+        "new": "Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "بناء مساعد شخصي على WeChat باستخدام نموذج LLM محلي في 2026: WeChatFerry مع Ollama على Windows، أسعار الأجهزة الحالية، وأفضل نموذج Qwen3. بلا أي API سحابي.",
+        "new": "مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة."
+      }
+    ],
+    "reason": "Full refresh: WeChatFerry archived, official ClawBot route, access control, current prices",
+    "queries": [
+      "wechat bot; wechat llm; 个人微信机器人"
+    ],
+    "baseline": {
+      "position": 9.07,
+      "impressions": 511,
+      "clicks": 4,
+      "ctr": 0.007827788649706457,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
