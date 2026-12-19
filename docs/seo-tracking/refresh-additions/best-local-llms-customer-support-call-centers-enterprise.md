@@ -18,7 +18,7 @@
 - Model families like Qwen3.5/Qwen3.8 and Mistral publish broad multi-language training coverage and generally perform well across major European and Asian languages for drafting and classification tasks.
 - Open-weight starting points with broad stated language coverage: [Qwen3.5 4B and 9B](https://huggingface.co/Qwen/Qwen3.5-9B) (201 languages and dialects according to the model card) and [Gemma 4](https://huggingface.co/google/gemma-4-31B-it) (pre-trained on 140+ languages, 35+ supported out of the b
 - Voice-heavy centers can start after the call instead of during it: transcribe the recording locally with a speech-to-text model such as Whisper, let the LLM draft the ticket summary and category, and have the agent correct it before saving. No customer is waiting, so latency limits are loose, but re
-- Published list prices for comparison (vendor pages, 19 December 2026): [Intercom Fin](https://fin.ai/pricing) charges $0.99 per outcome and $1.99 per voice outcome. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) bills AI agents per automated resolution, with an included month
+- Published list prices for comparison (vendor pages, 19 December 2026): [Intercom Fin](https://fin.ai/pricing) charges $0.99 per outcome and $1.99 per voice outcome. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) bills AI agents per automated resolution, and introduced resolut
 - [Intercom Fin pricing](https://fin.ai/pricing) — per-outcome list prices.
 - [Zendesk: about automated resolutions](https://support.zendesk.com/hc/en-us/articles/5352026794010) — billing unit and included allowances.
 - [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) — Digital Omnibus on AI, changes to AI Act application dates.
@@ -69,7 +69,7 @@
 - Des familles de modèles comme Qwen3.5/Qwen3.8 et Mistral publient une large couverture d\'entraînement multilingue et performent généralement bien sur les principales langues européennes et asiatiques pour la rédaction et la classification.
 - Modèles à poids ouverts à large couverture linguistique annoncée pour commencer : [Qwen3.5 4B et 9B](https://huggingface.co/Qwen/Qwen3.5-9B) (201 langues et dialectes selon la fiche) et [Gemma 4](https://huggingface.co/google/gemma-4-31B-it) (pré-entraîné sur plus de 140 langues, plus de 35 prises e
 - Les centres très téléphoniques peuvent commencer après l\'appel plutôt que pendant : transcrire l\'enregistrement en local avec un modèle de reconnaissance vocale tel que Whisper, laisser le LLM rédiger le résumé et la catégorie du ticket, puis faire corriger par l\'agent avant enregistrement. Aucun
-- Tarifs publics pour comparaison, au 19 décembre 2026 : [Intercom Fin](https://fin.ai/pricing) facture 0,99 $ par résultat (outcome) et 1,99 $ par résultat vocal. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) facture ses agents IA par résolution automatisée, avec un quota men
+- Tarifs publics pour comparaison, au 19 décembre 2026 : [Intercom Fin](https://fin.ai/pricing) facture 0,99 $ par résultat (outcome) et 1,99 $ par résultat vocal. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) facture ses agents IA par résolution automatisée, et a introduit de
 - [Tarifs Intercom Fin](https://fin.ai/pricing) — prix publics par résultat.
 - [Zendesk : les résolutions automatisées](https://support.zendesk.com/hc/en-us/articles/5352026794010) — unité de facturation et quotas inclus.
 - [Règlement (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) — omnibus numérique sur l\'IA, nouvelles dates d\'application.
@@ -142,7 +142,7 @@
 - Qwen3.5/Qwen3.8やMistralといったモデルファミリーは広範な多言語トレーニングカバレッジを公開しており、主要な欧州・アジア言語での下書き作成や分類タスクで概ね良好な性能を示します。
 - 対応言語の広さを公表しているオープンウェイトモデルの出発点：[Qwen3.5 4B・9B](https://huggingface.co/Qwen/Qwen3.5-9B)（モデルカードでは201の言語・方言）と[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)（140以上の言語で事前学習、35以上を標準サポート）。いずれも開発元の公表値であり、PromptQuorumの検証結果ではありません。
 - 電話中心のコンタクトセンターは、通話中ではなく通話後の後処理（ACW）から始められます。録音をWhisperなどの音声認識モデルで社内で文字起こしし、LLMが要約と分類の下書きを作成、オペレーターが修正して登録します。顧客を待たせないためレイテンシの制約は緩くなりますが、通話録音には引き続き適切な根拠と告知が必要です。
-- 比較用の公開価格（2026年12月19日時点）：[Intercom Fin](https://fin.ai/pricing)は成果（outcome）1件あたり$0.99、音声の成果は$1.99です。[Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)はAIエージェントを自動解決件数で課金し、プランに応じてエージェント1人あたり月5〜15件が含まれます。最新の公式ページと契約内容をご確認ください。
+- 比較用の公開価格（2026年12月19日時点）：[Intercom Fin](https://fin.ai/pricing)は成果（outcome）1件あたり$0.99、音声の成果は$1.99です。[Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)はAIエージェントを自動解決件数で課金し、2026年5月18日に解決ティア制が導入され、旧プラットフォームのアカウントにはプランに応じてエージェント1人あたり月5〜15件が含まれます。最新の公式ページと契約内容をご確認ください。
 - [Intercom Finの料金](https://fin.ai/pricing) — 成果単位の公開価格。
 - [Zendesk：自動解決について](https://support.zendesk.com/hc/en-us/articles/5352026794010) — 課金単位と含まれる件数。
 - [規則(EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) — AIに関するデジタル・オムニバス。
@@ -166,7 +166,7 @@
 - Qwen3.5/Qwen3.8、Mistral等模型系列公开了广泛的多语言训练覆盖范围，在主要欧洲和亚洲语言的草稿撰写与分类任务上通常表现良好。
 - 公开标明语言覆盖面较广的开放权重模型可作为起点：[Qwen3.5 4B和9B](https://huggingface.co/Qwen/Qwen3.5-9B)（模型卡标注支持201种语言和方言）以及[Gemma 4](https://huggingface.co/google/gemma-4-31B-it)（在140多种语言上预训练，开箱支持35种以上）。以上为开发方说明，并非PromptQuorum的测试结果。
 - 以电话为主的中心可以从通话后而非通话中入手：在本地用Whisper等语音转文字模型转写录音，让LLM起草工单摘要和分类，再由坐席修改后保存。此时没有客户在等待，延迟要求宽松，但通话录音仍需具备合法依据。
-- 供比较的公开标价（截至2026年12月19日）：[Intercom Fin](https://fin.ai/pricing)按结果（outcome）收费，每个$0.99，语音结果$1.99。[Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)按自动解决次数为AI代理计费，视套餐每位坐席每月包含5至15次。请以厂商最新页面和你的合同为准。
+- 供比较的公开标价（截至2026年12月19日）：[Intercom Fin](https://fin.ai/pricing)按结果（outcome）收费，每个$0.99，语音结果$1.99。[Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)按自动解决次数为AI代理计费，2026年5月18日起推出解决层级；仍在旧平台的账户视套餐每位坐席每月包含5至15次。请以厂商最新页面和你的合同为准。
 - [Intercom Fin价格](https://fin.ai/pricing) — 按结果计费的公开标价。
 - [Zendesk：关于自动解决次数](https://support.zendesk.com/hc/en-us/articles/5352026794010) — 计费单位与包含额度。
 - [(EU) 2026/1744号条例](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) — AI数字综合法案，修改适用日期。
@@ -188,7 +188,7 @@
 - Qwen3.5/Qwen3.8, Mistral 같은 모델 계열은 광범위한 다국어 학습 커버리지를 공개하고 있으며, 주요 유럽 및 아시아 언어에서 초안 작성 및 분류 작업에 대체로 좋은 성능을 보입니다.
 - 지원 언어 범위를 폭넓게 명시한 오픈 웨이트 모델부터 검토할 수 있습니다: [Qwen3.5 4B·9B](https://huggingface.co/Qwen/Qwen3.5-9B)(모델 카드 기준 201개 언어·방언)와 [Gemma 4](https://huggingface.co/google/gemma-4-31B-it)(140개 이상 언어로 사전 학습, 35개 이상 기본 지원). 개발사 발표 내용이며 PromptQuorum의 테스트 결과가 아닙니다.
 - 전화 비중이 큰 컨택센터는 통화 중이 아니라 통화 후 처리부터 시작할 수 있습니다. 녹취를 Whisper 같은 음성 인식 모델로 내부에서 전사하고, LLM이 상담 요약과 분류 초안을 작성하면 상담원이 수정해 저장합니다. 기다리는 고객이 없어 지연시간 제약은 느슨하지만, 통화 녹음에는 여전히 법적 근거와 고지가 필요합니다.
-- 비교용 공개 정가(2026년 12월 19일 기준): [Intercom Fin](https://fin.ai/pricing)은 성과(outcome) 1건당 $0.99, 음성 성과는 $1.99입니다. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)는 AI 에이전트를 자동 해결 건수로 과금하며, 요금제에 따라 상담원 1인당 월 5~15건이 포함됩니다. 최신 공급업체 페이지와 계약 조건을 확인하십시오.
+- 비교용 공개 정가(2026년 12월 19일 기준): [Intercom Fin](https://fin.ai/pricing)은 성과(outcome) 1건당 $0.99, 음성 성과는 $1.99입니다. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)는 AI 에이전트를 자동 해결 건수로 과금하며, 2026년 5월 18일 해결 등급제가 도입되었으며, 이전 플랫폼 계정에는 요금제에 따라 상담원 1인당 월 5~15건이 포함됩니다. 최신 공급업체 페이지와 계약 조건을 확
 - [Intercom Fin 요금](https://fin.ai/pricing) — 성과 단위 공개 정가.
 - [Zendesk 자동 해결 안내](https://support.zendesk.com/hc/en-us/articles/5352026794010) — 과금 단위와 포함 건수.
 - [규정(EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) — AI 디지털 옴니버스, 적용일 변경.
@@ -211,7 +211,7 @@
 - تنشر عائلات نماذج مثل Qwen3.5/Qwen3.8 وMistral تغطية تدريب واسعة متعددة اللغات، وتؤدي بوجه عام أداءً جيدًا عبر اللغات الأوروبية والآسيوية الرئيسية في مهام الصياغة والتصنيف.
 - نماذج مفتوحة الأوزان ذات تغطية لغوية واسعة معلنة كنقطة بداية: [Qwen3.5 4B و9B](https://huggingface.co/Qwen/Qwen3.5-9B) (201 لغة ولهجة وفق بطاقة النموذج) و[Gemma 4](https://huggingface.co/google/gemma-4-31B-it) (مدرَّب مسبقاً على أكثر من 140 لغة، ويدعم أكثر من 35 لغة مباشرة). هذه تصريحات المطوّرين ول
 - يمكن للمراكز التي تعتمد على الهاتف أن تبدأ بعد المكالمة لا أثناءها: تفريغ التسجيل محلياً بنموذج تحويل الكلام إلى نص مثل Whisper، ثم يصوغ LLM ملخص التذكرة وتصنيفها، ويصحّحه الموظف قبل الحفظ. لا ينتظر أي عميل، فقيود زمن الاستجابة مرنة، لكن تسجيل المكالمات يبقى بحاجة إلى أساس قانوني.
-- أسعار معلنة للمقارنة حتى 19 ديسمبر 2026: يتقاضى [Intercom Fin](https://fin.ai/pricing) مبلغ $0.99 لكل نتيجة (outcome) و$1.99 لكل نتيجة صوتية. وتحاسب [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) وكلاء الذكاء الاصطناعي لكل حل آلي، مع حصة شهرية مشمولة من 5 إلى 15 لكل موظف حسب 
+- أسعار معلنة للمقارنة حتى 19 ديسمبر 2026: يتقاضى [Intercom Fin](https://fin.ai/pricing) مبلغ $0.99 لكل نتيجة (outcome) و$1.99 لكل نتيجة صوتية. وتحاسب [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) وكلاء الذكاء الاصطناعي لكل حل آلي، وقد أطلقت مستويات للحلول في 18 مايو 2026؛ أما
 - [أسعار Intercom Fin](https://fin.ai/pricing) — الأسعار المعلنة لكل نتيجة.
 - [Zendesk: الحلول الآلية](https://support.zendesk.com/hc/en-us/articles/5352026794010) — وحدة الفوترة والحصص المشمولة.
 - [اللائحة (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) — الحزمة الرقمية للذكاء الاصطناعي وتعديل مواعيد التطبيق.

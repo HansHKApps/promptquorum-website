@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         callouts: [
-          { type: 'note', text: 'Published list prices for comparison (vendor pages, 19 December 2026): [Intercom Fin](https://fin.ai/pricing) charges $0.99 per outcome and $1.99 per voice outcome. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) bills AI agents per automated resolution, with an included monthly allowance of 5 to 15 per agent depending on the plan. Check the current vendor page and your contract.' },
+          { type: 'note', text: 'Published list prices for comparison (vendor pages, 19 December 2026): [Intercom Fin](https://fin.ai/pricing) charges $0.99 per outcome and $1.99 per voice outcome. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) bills AI agents per automated resolution, and introduced resolution tiers on 18 May 2026; accounts still on the earlier platform get a monthly allowance of 5 to 15 per agent depending on the plan. Check the current vendor page and your contract.' },
         ],
       },
       commonMistakes: {
@@ -859,7 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         callouts: [
-          { type: 'note', text: 'Veröffentlichte Listenpreise zum Vergleich, geprüft am 19. Dezember 2026: [Intercom Fin](https://fin.ai/pricing) berechnet 0,99 $ pro Ergebnis (Outcome) und 1,99 $ pro Sprach-Ergebnis. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) rechnet KI-Agenten pro automatisierter Lösung ab; je nach Tarif sind 5 bis 15 pro Agent und Monat enthalten. Prüfen Sie die aktuelle Anbieterseite und Ihren Vertrag.' },
+          { type: 'note', text: 'Veröffentlichte Listenpreise zum Vergleich, geprüft am 19. Dezember 2026: [Intercom Fin](https://fin.ai/pricing) berechnet 0,99 $ pro Ergebnis (Outcome) und 1,99 $ pro Sprach-Ergebnis. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) rechnet KI-Agenten pro automatisierter Lösung ab; seit dem 18. Mai 2026 gibt es Resolution-Stufen; Konten auf der früheren Plattform erhalten je nach Tarif 5 bis 15 pro Agent und Monat. Prüfen Sie die aktuelle Anbieterseite und Ihren Vertrag.' },
         ],
       },
       commonMistakes: {
@@ -1272,7 +1272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         callouts: [
-          { type: 'note', text: 'Tarifs publics pour comparaison, au 19 décembre 2026 : [Intercom Fin](https://fin.ai/pricing) facture 0,99 $ par résultat (outcome) et 1,99 $ par résultat vocal. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) facture ses agents IA par résolution automatisée, avec un quota mensuel inclus de 5 à 15 par agent selon l\'offre. Vérifiez la page actuelle de l\'éditeur et votre contrat.' },
+          { type: 'note', text: 'Tarifs publics pour comparaison, au 19 décembre 2026 : [Intercom Fin](https://fin.ai/pricing) facture 0,99 $ par résultat (outcome) et 1,99 $ par résultat vocal. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) facture ses agents IA par résolution automatisée, et a introduit des paliers de résolution le 18 mai 2026 ; les comptes restés sur l\'ancienne plateforme disposent de 5 à 15 résolutions par agent et par mois selon l\'offre. Vérifiez la page actuelle de l\'éditeur et votre contrat.' },
         ],
       },
       commonMistakes: {
@@ -1597,7 +1597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Criterio': 'Mejor para', 'Arquitectura local autoalojada': 'Volumen alto de tickets, requisitos estrictos de localidad de datos, capacidad ML/IT interna', 'Plataforma de IA CX comercial': 'Valor rápido, capacidad de ingeniería limitada, casos de uso estándar' },
         ],
         callouts: [
-          { type: 'note', text: 'Precios de lista publicados para comparar, a 19 de diciembre de 2026: [Intercom Fin](https://fin.ai/pricing) cobra 0,99 $ por resultado (outcome) y 1,99 $ por resultado de voz. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) factura los agentes de IA por resolución automatizada, con un cupo mensual incluido de 5 a 15 por agente según el plan. Comprueba la página actual del proveedor y tu contrato.' },
+          { type: 'note', text: 'Precios de lista publicados para comparar, a 19 de diciembre de 2026: [Intercom Fin](https://fin.ai/pricing) cobra 0,99 $ por resultado (outcome) y 1,99 $ por resultado de voz. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) factura los agentes de IA por resolución automatizada, e introdujo niveles de resolución el 18 de mayo de 2026; las cuentas en la plataforma anterior incluyen de 5 a 15 por agente y mes según el plan. Comprueba la página actual del proveedor y tu contrato.' },
         ],
       },
       commonMistakes: {
@@ -1898,7 +1898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Critério': 'Melhor para', 'Arquitetura local auto-hospedada': 'Volume alto de tickets, requisitos rígidos de localidade de dados, capacidade interna de ML/TI', 'Plataforma de IA de CX comercial': 'Valor rápido, capacidade de engenharia limitada, casos de uso padrão' },
         ],
         callouts: [
-          { type: 'note', text: 'Preços de tabela publicados para comparação, em 19 de dezembro de 2026: o [Intercom Fin](https://fin.ai/pricing) cobra US$ 0,99 por resultado (outcome) e US$ 1,99 por resultado de voz. A [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) cobra agentes de IA por resolução automatizada, com franquia mensal de 5 a 15 por agente conforme o plano. Confira a página atual do fornecedor e o seu contrato.' },
+          { type: 'note', text: 'Preços de tabela publicados para comparação, em 19 de dezembro de 2026: o [Intercom Fin](https://fin.ai/pricing) cobra US$ 0,99 por resultado (outcome) e US$ 1,99 por resultado de voz. A [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) cobra agentes de IA por resolução automatizada, e introduziu faixas de resolução em 18 de maio de 2026; contas na plataforma anterior têm de 5 a 15 por agente ao mês, conforme o plano. Confira a página atual do fornecedor e o seu contrato.' },
         ],
       },
       commonMistakes: {
@@ -2199,7 +2199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '基準': '最適な用途', 'セルフホスト型ローカルスタック': 'チケット量が多く、データローカリティ要件が厳格で、社内ML/IT能力がある', '商用CX AIプラットフォーム': '迅速な価値提供、限られたエンジニアリング能力、標準的なユースケース' },
         ],
         callouts: [
-          { type: 'note', text: '比較用の公開価格（2026年12月19日時点）：[Intercom Fin](https://fin.ai/pricing)は成果（outcome）1件あたり$0.99、音声の成果は$1.99です。[Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)はAIエージェントを自動解決件数で課金し、プランに応じてエージェント1人あたり月5〜15件が含まれます。最新の公式ページと契約内容をご確認ください。' },
+          { type: 'note', text: '比較用の公開価格（2026年12月19日時点）：[Intercom Fin](https://fin.ai/pricing)は成果（outcome）1件あたり$0.99、音声の成果は$1.99です。[Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)はAIエージェントを自動解決件数で課金し、2026年5月18日に解決ティア制が導入され、旧プラットフォームのアカウントにはプランに応じてエージェント1人あたり月5〜15件が含まれます。最新の公式ページと契約内容をご確認ください。' },
         ],
       },
       commonMistakes: {
@@ -2500,7 +2500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '标准': '最适合', '自托管本地技术栈': '工单量大、数据本地性要求严格、拥有内部ML/IT能力', '商用CX AI平台': '快速见效、工程能力有限、标准用例' },
         ],
         callouts: [
-          { type: 'note', text: '供比较的公开标价（截至2026年12月19日）：[Intercom Fin](https://fin.ai/pricing)按结果（outcome）收费，每个$0.99，语音结果$1.99。[Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)按自动解决次数为AI代理计费，视套餐每位坐席每月包含5至15次。请以厂商最新页面和你的合同为准。' },
+          { type: 'note', text: '供比较的公开标价（截至2026年12月19日）：[Intercom Fin](https://fin.ai/pricing)按结果（outcome）收费，每个$0.99，语音结果$1.99。[Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)按自动解决次数为AI代理计费，2026年5月18日起推出解决层级；仍在旧平台的账户视套餐每位坐席每月包含5至15次。请以厂商最新页面和你的合同为准。' },
         ],
       },
       commonMistakes: {
@@ -2801,7 +2801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '기준': '적합한 경우', '셀프 호스팅 로컬 스택': '높은 티켓 볼륨, 엄격한 데이터 로컬리티 요건, 사내 ML/IT 역량', '상용 CX AI 플랫폼': '빠른 시간 내 가치 실현, 제한된 엔지니어링 역량, 표준 사용 사례' },
         ],
         callouts: [
-          { type: 'note', text: '비교용 공개 정가(2026년 12월 19일 기준): [Intercom Fin](https://fin.ai/pricing)은 성과(outcome) 1건당 $0.99, 음성 성과는 $1.99입니다. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)는 AI 에이전트를 자동 해결 건수로 과금하며, 요금제에 따라 상담원 1인당 월 5~15건이 포함됩니다. 최신 공급업체 페이지와 계약 조건을 확인하십시오.' },
+          { type: 'note', text: '비교용 공개 정가(2026년 12월 19일 기준): [Intercom Fin](https://fin.ai/pricing)은 성과(outcome) 1건당 $0.99, 음성 성과는 $1.99입니다. [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010)는 AI 에이전트를 자동 해결 건수로 과금하며, 2026년 5월 18일 해결 등급제가 도입되었으며, 이전 플랫폼 계정에는 요금제에 따라 상담원 1인당 월 5~15건이 포함됩니다. 최신 공급업체 페이지와 계약 조건을 확인하십시오.' },
         ],
       },
       commonMistakes: {
@@ -3102,7 +3102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'المعيار': 'الأنسب لـ', 'البنية المحلية المستضافة ذاتيًا': 'حجم تذاكر مرتفع، متطلبات صارمة لمحلية البيانات، قدرة داخلية في تقنية المعلومات/التعلم الآلي', 'منصة CX تجارية': 'قيمة سريعة، قدرة هندسية محدودة، حالات استخدام قياسية' },
         ],
         callouts: [
-          { type: 'note', text: 'أسعار معلنة للمقارنة حتى 19 ديسمبر 2026: يتقاضى [Intercom Fin](https://fin.ai/pricing) مبلغ $0.99 لكل نتيجة (outcome) و$1.99 لكل نتيجة صوتية. وتحاسب [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) وكلاء الذكاء الاصطناعي لكل حل آلي، مع حصة شهرية مشمولة من 5 إلى 15 لكل موظف حسب الباقة. تحقّق من صفحة المورّد الحالية ومن عقدك.' },
+          { type: 'note', text: 'أسعار معلنة للمقارنة حتى 19 ديسمبر 2026: يتقاضى [Intercom Fin](https://fin.ai/pricing) مبلغ $0.99 لكل نتيجة (outcome) و$1.99 لكل نتيجة صوتية. وتحاسب [Zendesk](https://support.zendesk.com/hc/en-us/articles/5352026794010) وكلاء الذكاء الاصطناعي لكل حل آلي، وقد أطلقت مستويات للحلول في 18 مايو 2026؛ أما الحسابات الباقية على المنصة السابقة فتشمل من 5 إلى 15 لكل موظف شهرياً حسب الباقة. تحقّق من صفحة المورّد الحالية ومن عقدك.' },
         ],
       },
       commonMistakes: {
