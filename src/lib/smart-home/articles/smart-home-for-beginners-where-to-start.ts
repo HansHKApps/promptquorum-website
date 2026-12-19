@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'How do I start a smart home as a beginner?',
         answer:
-          'Pick one hub, start with a single room, add a few local-capable devices (bulbs, a sensor, a plug), and set up one or two automations. Get that working before expanding. Choosing a local-first hub such as Home Assistant from the start keeps your data private and avoids re-doing everything later.',
+          'Pick one hub, start with a single room, add a few local-capable devices (bulbs, a sensor, a plug), and set up one or two automations. Get that working before expanding. Choosing a local-first hub such as Home Assistant from the start helps keep your data private and can save you re-doing your setup later.',
         bullets: [
           'Step 1: pick a hub (local-first if privacy matters)',
           'Step 2: start with one room',
@@ -111,6 +111,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Standalone devices or a hub:** standalone devices are quick to set up but are often split across several apps. A hub puts them in one place and lets one device\'s sensor switch another on.',
           '**You can start without a hub and add one later.** Matter devices can be added to a compatible controller, so choose Matter or Zigbee if you plan to grow.',
           '**Examples of Thread border routers:** HomePod mini, HomePod (2nd generation), Apple TV 4K (2nd generation, or 3rd generation with Ethernet), Nest Hub (2nd gen), Nest Wifi Pro, Google TV Streamer (4K), and Echo (4th Gen).',
+          '**Mixing brands:** how many controllers you need depends on how your devices connect. [Matter](https://csa-iot.org/all-solutions/matter/) is used on several platforms, including SmartThings, so check for Matter support before you buy.',
         ],
       },
       stepHub: {
@@ -206,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**The biggest mistakes are buying too much at once, choosing cloud-only devices, and skipping the hub decision.** Avoid these and the rest is straightforward.',
         items: [
-          'Cutting power at the wall switch also cuts off a smart bulb. Leave that switch on, or use a smart switch or button instead.',
+          'Cutting power at the wall switch also cuts off a smart bulb. Leave that switch on, or use a smart switch or button instead. Have a qualified electrician install any in-wall switch.',
           'Buying before checking that a device works with your hub and whether any feature needs a paid subscription.',
           'Skipping security basics: install updates, use unique passwords, and turn on two-factor sign-in where offered.',
         ],
@@ -312,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'كيف أبدأ منزلًا ذكيًا كمبتدئ؟',
         answer:
-          'اختر مركزًا، وابدأ بغرفة واحدة، وأضف عدة أجهزة ذات قدرة محلية (مصابيح وحساسًا وقابس)، وأعدّ أتمتة أو اثنتين. اجعل ذلك يعمل قبل التوسع. اختيار مركز محلي أولًا مثل Home Assistant من البداية يُبقي بياناتك خاصة ويتجنب إعادة كل شيء من جديد لاحقًا.',
+          'اختر مركزًا، وابدأ بغرفة واحدة، وأضف عدة أجهزة ذات قدرة محلية (مصابيح وحساسًا وقابس)، وأعدّ أتمتة أو اثنتين. اجعل ذلك يعمل قبل التوسع. اختيار مركز محلي أولًا مثل Home Assistant من البداية يساعد على إبقاء بياناتك خاصة وقد يوفّر عليك إعادة إعداد نظامك لاحقًا.',
         bullets: [
           'الخطوة 1: اختر مركزًا (محلي أولًا إذا كانت الخصوصية تهم)',
           'الخطوة 2: ابدأ بغرفة واحدة',
@@ -385,6 +386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**أجهزة مستقلة أم مركز:** الأجهزة المستقلة سريعة الإعداد لكنها تتوزع غالبًا على عدة تطبيقات. المركز يجمعها ويتيح لمستشعر واحد تشغيل جهاز آخر.',
           '**يمكنك البدء دون مركز وإضافته لاحقًا.** يمكن إضافة أجهزة Matter إلى متحكم متوافق، فاختر Matter أو Zigbee إن كنت ستتوسع.',
           '**أمثلة على موجّهات Thread الحدودية:** HomePod mini وHomePod (الجيل الثاني) وApple TV 4K (الجيل الثاني، أو الثالث بمنفذ Ethernet) وNest Hub (الجيل الثاني) وNest Wifi Pro وGoogle TV Streamer (4K) وEcho (الجيل الرابع).',
+          '**عند خلط العلامات:** يعتمد عدد المتحكمات المطلوبة على طريقة اتصال أجهزتك. يُستخدم [Matter](https://csa-iot.org/all-solutions/matter/) في منصات عدة، منها SmartThings، لذا تحقّق من دعم Matter قبل الشراء.',
         ],
       },
       stepHub: {
@@ -480,7 +482,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**أكبر الأخطاء هي الشراء الزائد دفعة واحدة، واختيار أجهزة سحابية فقط، وتجاهل قرار المركز.** تجنّب هذه الأخطاء والباقي سهل.',
         items: [
-          'قطع الكهرباء من مفتاح الحائط يفصل المصباح الذكي أيضًا. أبقِ المفتاح مشغّلًا أو استخدم مفتاحًا أو زرًا ذكيًا.',
+          'قطع الكهرباء من مفتاح الحائط يفصل المصباح الذكي أيضًا. أبقِ المفتاح مشغّلًا أو استخدم مفتاحًا أو زرًا ذكيًا. يجب أن يتولى كهربائي مؤهل تركيب أي مفتاح داخل الجدار.',
           'الشراء دون التحقق من توافق الجهاز مع مركزك ومن وجود ميزات تتطلب اشتراكًا مدفوعًا.',
           'إهمال أساسيات الأمان: ثبّت التحديثات واستخدم كلمات مرور فريدة وفعّل التحقق بخطوتين إن توفر.',
         ],
@@ -586,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Wie starte ich als Einsteiger ein Smart Home?',
         answer:
-          'Wählen Sie einen Hub, beginnen Sie mit einem einzigen Raum, fügen Sie ein paar lokal-fähige Geräte hinzu (Leuchtmittel, einen Sensor, eine Steckdose) und richten Sie ein oder zwei Automatisierungen ein. Bringen Sie das zum Laufen, bevor Sie erweitern. Einen Local-First-Hub wie Home Assistant von Anfang an zu wählen hält Ihre Daten privat und erspart Ihnen, später alles neu zu machen.',
+          'Wählen Sie einen Hub, beginnen Sie mit einem einzigen Raum, fügen Sie ein paar lokal-fähige Geräte hinzu (Leuchtmittel, einen Sensor, eine Steckdose) und richten Sie ein oder zwei Automatisierungen ein. Bringen Sie das zum Laufen, bevor Sie erweitern. Einen Local-First-Hub wie Home Assistant von Anfang an zu wählen hilft, Ihre Daten privat zu halten, und kann Ihnen eine spätere Neueinrichtung ersparen.',
         bullets: [
           'Schritt 1: einen Hub wählen (Local-First, wenn Datenschutz zählt)',
           'Schritt 2: mit einem Raum beginnen',
@@ -659,6 +661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Einzelgeräte oder Hub:** Einzelgeräte sind schnell eingerichtet, verteilen sich aber oft auf mehrere Apps. Ein Hub bündelt sie, sodass ein Sensor auch ein Gerät anderer Art schalten kann.',
           '**Sie können ohne Hub beginnen und ihn später ergänzen.** Matter-Geräte lassen sich in einen kompatiblen Controller aufnehmen; wählen Sie deshalb Matter oder Zigbee, wenn Sie wachsen möchten.',
           '**Beispiele für Thread Border Router:** HomePod mini, HomePod (2. Generation), Apple TV 4K (2. Generation oder 3. Generation mit Ethernet), Nest Hub (2. Generation), Nest Wifi Pro, Google TV Streamer (4K) und Echo (4. Generation).',
+          '**Marken mischen:** Wie viele Controller Sie brauchen, hängt davon ab, wie Ihre Geräte verbunden sind. [Matter](https://csa-iot.org/all-solutions/matter/) wird auf mehreren Plattformen genutzt, darunter SmartThings; prüfen Sie daher vor dem Kauf die Matter-Unterstützung.',
         ],
       },
       stepHub: {
@@ -754,7 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Die größten Fehler sind, zu viel auf einmal zu kaufen, nur-Cloud-Geräte zu wählen und die Hub-Entscheidung zu überspringen.** Vermeiden Sie diese, und der Rest ist unkompliziert.',
         items: [
-          'Wird die Lampe am Wandschalter stromlos, ist auch die smarte Glühlampe nicht erreichbar. Lassen Sie den Schalter an oder nutzen Sie einen smarten Schalter oder Taster.',
+          'Wird die Lampe am Wandschalter stromlos, ist auch die smarte Glühlampe nicht erreichbar. Lassen Sie den Schalter an oder nutzen Sie einen smarten Schalter oder Taster. Unterputz-Schalter sollte eine Elektrofachkraft einbauen.',
           'Kaufen, ohne zu prüfen, ob das Gerät mit Ihrem Hub funktioniert und ob Funktionen ein kostenpflichtiges Abo erfordern.',
           'Sicherheitsgrundlagen auslassen: Updates einspielen, eigene Passwörter verwenden und, wo angeboten, die Zwei-Faktor-Anmeldung aktivieren.',
         ],
@@ -860,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Cómo empiezo un smart home como principiante?',
         answer:
-          'Elige un hub, empieza con una sola habitación, añade unos pocos dispositivos con capacidad local (bombillas, un sensor, un enchufe) y configura una o dos automatizaciones. Haz que eso funcione antes de ampliar. Elegir un hub local-first como Home Assistant desde el principio mantiene tus datos privados y evita rehacerlo todo después.',
+          'Elige un hub, empieza con una sola habitación, añade unos pocos dispositivos con capacidad local (bombillas, un sensor, un enchufe) y configura una o dos automatizaciones. Haz que eso funcione antes de ampliar. Elegir un hub local-first como Home Assistant desde el principio ayuda a mantener tus datos privados y puede ahorrarte tener que rehacer la configuración después.',
         bullets: [
           'Paso 1: elige un hub (local-first si la privacidad importa)',
           'Paso 2: empieza con una habitación',
@@ -933,6 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dispositivos sueltos o hub:** los sueltos se configuran rápido, pero a menudo quedan repartidos en varias apps. Un hub los reúne y permite que un sensor active otro dispositivo.',
           '**Puedes empezar sin hub y añadirlo después.** Los dispositivos Matter se pueden añadir a un controlador compatible; elige Matter o Zigbee si piensas crecer.',
           '**Ejemplos de routers de borde Thread:** HomePod mini, HomePod (2.ª generación), Apple TV 4K (2.ª generación, o 3.ª con Ethernet), Nest Hub (2.ª generación), Nest Wifi Pro, Google TV Streamer (4K) y Echo (4.ª generación).',
+          '**Si mezclas marcas:** cuántos controladores necesitas depende de cómo se conectan tus dispositivos. [Matter](https://csa-iot.org/all-solutions/matter/) se usa en varias plataformas, incluida SmartThings, así que comprueba la compatibilidad con Matter antes de comprar.',
         ],
       },
       stepHub: {
@@ -1028,7 +1032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Los mayores errores son comprar demasiado a la vez, elegir dispositivos solo-nube y saltarse la decisión del hub.** Evítalos y el resto es sencillo.',
         items: [
-          'Cortar la corriente en el interruptor de la pared deja sin conexión a la bombilla inteligente. Déjalo encendido o usa un interruptor o botón inteligente.',
+          'Cortar la corriente en el interruptor de la pared deja sin conexión a la bombilla inteligente. Déjalo encendido o usa un interruptor o botón inteligente. La instalación de cualquier interruptor empotrado debe hacerla un electricista cualificado.',
           'Comprar sin comprobar que el dispositivo funciona con tu hub y si alguna función exige una suscripción de pago.',
           'Saltarse la seguridad básica: instala actualizaciones, usa contraseñas únicas y activa la verificación en dos pasos cuando exista.',
         ],
@@ -1134,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '초보자로서 스마트홈을 어떻게 시작합니까?',
         answer:
-          '허브를 선택하고, 한 방만 시작하고, 로컬 지원 기기(전구, 센서, 플러그) 몇 가지를 추가하고, 자동화 한두 개를 설정하십시오. 확장하기 전에 그것이 잘 작동하도록 하십시오. 처음부터 Home Assistant와 같은 로컬 우선 허브를 선택하면 데이터가 프라이빗하게 유지되고 나중에 다시 설정하는 일을 피할 수 있습니다.',
+          '허브를 선택하고, 한 방만 시작하고, 로컬 지원 기기(전구, 센서, 플러그) 몇 가지를 추가하고, 자동화 한두 개를 설정하십시오. 확장하기 전에 그것이 잘 작동하도록 하십시오. 처음부터 Home Assistant와 같은 로컬 우선 허브를 선택하면 데이터를 비공개로 유지하는 데 도움이 되고 나중에 다시 설정하는 수고를 덜 수 있습니다.',
         bullets: [
           '1단계: 허브 선택(프라이버시가 중요하다면 로컬 우선)',
           '2단계: 한 방으로 시작',
@@ -1303,7 +1307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**가장 큰 실수는 한꺼번에 너무 많이 구매하고, 클라우드 전용 기기를 선택하고, 허브 결정을 건너뛰는 것입니다.** 이를 피하면 나머지는 간단합니다.',
         items: [
-          '벽 스위치로 전원을 끄면 스마트 전구도 제어할 수 없습니다. 스위치는 켜 두거나 스마트 스위치·버튼을 사용하십시오.',
+          '벽 스위치로 전원을 끄면 스마트 전구도 제어할 수 없습니다. 스위치는 켜 두거나 스마트 스위치·버튼을 사용하십시오. 벽면 매립형 스위치는 자격을 갖춘 전기 기술자에게 설치를 맡기십시오.',
           '보유한 허브와 호환되는지, 유료 구독이 필요한 기능이 있는지 확인하지 않고 구매하는 것.',
           '기본 보안 생략: 업데이트를 설치하고, 고유한 비밀번호를 쓰고, 지원하면 2단계 인증을 켜십시오.',
         ],
@@ -1409,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Comment démarrer une maison connectée en tant que débutant ?',
         answer:
-          'Choisissez un hub, commencez par une seule pièce, ajoutez quelques appareils à capacité locale (ampoules, un capteur, une prise) et configurez une ou deux automatisations. Faites fonctionner cela avant d\'étendre. Choisir un hub local-first comme Home Assistant dès le départ garde vos données privées et évite de tout refaire plus tard.',
+          'Choisissez un hub, commencez par une seule pièce, ajoutez quelques appareils à capacité locale (ampoules, un capteur, une prise) et configurez une ou deux automatisations. Faites fonctionner cela avant d\'étendre. Choisir un hub local-first comme Home Assistant dès le départ aide à garder vos données privées et peut vous éviter de refaire votre installation plus tard.',
         bullets: [
           'Étape 1 : choisir un hub (local-first si la confidentialité compte)',
           'Étape 2 : commencer par une pièce',
@@ -1482,6 +1486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Appareils autonomes ou hub :** les appareils autonomes s\'installent vite mais se répartissent souvent entre plusieurs applications. Un hub les regroupe et permet à un capteur d\'en commander un autre.',
           '**Vous pouvez commencer sans hub et l\'ajouter ensuite.** Les appareils Matter peuvent être ajoutés à un contrôleur compatible : choisissez Matter ou Zigbee si vous comptez agrandir.',
           '**Exemples de routeurs de bordure Thread :** HomePod mini, HomePod (2e génération), Apple TV 4K (2e génération, ou 3e génération avec Ethernet), Nest Hub (2e génération), Nest Wifi Pro, Google TV Streamer (4K) et Echo (4e génération).',
+          '**Mélanger les marques :** le nombre de contrôleurs nécessaires dépend du mode de connexion de vos appareils. [Matter](https://csa-iot.org/all-solutions/matter/) est utilisé sur plusieurs plateformes, dont SmartThings : vérifiez la prise en charge de Matter avant d\'acheter.',
         ],
       },
       stepHub: {
@@ -1577,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Les plus grosses erreurs sont d\'acheter trop d\'un coup, de choisir des appareils tout-cloud et de sauter la décision du hub.** Évitez-les et le reste est simple.',
         items: [
-          'Couper le courant à l\'interrupteur mural rend aussi l\'ampoule connectée injoignable. Laissez l\'interrupteur allumé, ou utilisez un interrupteur ou un bouton connecté.',
+          'Couper le courant à l\'interrupteur mural rend aussi l\'ampoule connectée injoignable. Laissez l\'interrupteur allumé, ou utilisez un interrupteur ou un bouton connecté. Faites installer tout interrupteur encastré par un électricien qualifié.',
           'Acheter sans vérifier que l\'appareil fonctionne avec votre hub et si certaines fonctions exigent un abonnement payant.',
           'Négliger la sécurité de base : installer les mises à jour, utiliser des mots de passe uniques et activer la double authentification quand elle existe.',
         ],
@@ -1683,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: '初心者はどうやってスマートホームを始めればいいですか？',
         answer:
-          'ハブを選び、一部屋から始め、ローカル対応機器をいくつか（電球、センサー、プラグ）追加し、1〜2 個の自動化を設定します。それを動かしてから拡張しましょう。Home Assistant のようなローカルファーストのハブを最初から選べば、データをプライベートに保ち、後ですべてをやり直さずに済みます。',
+          'ハブを選び、一部屋から始め、ローカル対応機器をいくつか（電球、センサー、プラグ）追加し、1〜2 個の自動化を設定します。それを動かしてから拡張しましょう。Home Assistant のようなローカルファーストのハブを最初から選べば、データをプライベートに保ちやすくなり、後で設定をやり直す手間を省ける可能性があります。',
         bullets: [
           'ステップ1：ハブを選ぶ（プライバシー重視ならローカルファースト）',
           'ステップ2：一部屋から始める',
@@ -1756,6 +1761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**単体機器とハブの違い：** 単体機器は設定が簡単ですが、アプリが分かれがちです。ハブでまとめると、あるセンサーをきっかけに別の機器を動かせます。',
           '**ハブなしで始めて、後から追加することもできます。** Matter機器は対応コントローラーに登録できるため、拡張する予定ならMatterかZigbeeを選びましょう。',
           '**Threadボーダールーターの例：** HomePod mini、HomePod（第2世代）、Apple TV 4K（第2世代、または第3世代のEthernetモデル）、Nest Hub（第2世代）、Nest Wifi Pro、Google TV Streamer（4K）、Echo（第4世代）。',
+          '**複数メーカーを組み合わせる場合：** 必要なコントローラーの数は、機器の接続方式によって異なります。[Matter](https://csa-iot.org/all-solutions/matter/)はSmartThingsを含む複数のプラットフォームで使われているため、購入前にMatter対応を確認してください。',
         ],
       },
       stepHub: {
@@ -1851,7 +1857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**最大の失敗は、一度に買いすぎること、クラウド専用機器を選ぶこと、ハブの決定を飛ばすことです。** これらを避ければ、あとは簡単です。',
         items: [
-          '壁のスイッチで電源を切ると、スマート電球は操作できなくなります。スイッチは入れたままにするか、スマートスイッチやボタンを使いましょう。',
+          '壁のスイッチで電源を切ると、スマート電球は操作できなくなります。スイッチは入れたままにするか、スマートスイッチやボタンを使いましょう。壁に埋め込むスイッチの取り付けは、資格のある電気工事士に依頼してください。',
           '手持ちのハブで使えるか、有料サブスクリプションが必要な機能がないかを確認せずに買うこと。',
           '基本のセキュリティを省くこと。更新を適用し、使い回さないパスワードを使い、二段階認証があれば有効にしましょう。',
         ],
@@ -1957,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Como começo uma casa inteligente como iniciante?',
         answer:
-          'Escolha um hub, comece por um único cômodo, adicione alguns dispositivos com capacidade local (lâmpadas, um sensor, uma tomada) e configure uma ou duas automações. Faça isso funcionar antes de expandir. Escolher um hub local-first como o Home Assistant desde o início mantém seus dados privados e evita refazer tudo depois.',
+          'Escolha um hub, comece por um único cômodo, adicione alguns dispositivos com capacidade local (lâmpadas, um sensor, uma tomada) e configure uma ou duas automações. Faça isso funcionar antes de expandir. Escolher um hub local-first como o Home Assistant desde o início ajuda a manter seus dados privados e pode poupar você de refazer a configuração depois.',
         bullets: [
           'Passo 1: escolha um hub (local-first se a privacidade importa)',
           'Passo 2: comece por um cômodo',
@@ -2030,6 +2036,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Aparelhos avulsos ou hub:** os avulsos são rápidos de configurar, mas costumam ficar espalhados em vários apps. Um hub os reúne e permite que um sensor acione outro aparelho.',
           '**Você pode começar sem hub e adicionar depois.** Aparelhos Matter podem ser adicionados a um controlador compatível; prefira Matter ou Zigbee se pretende crescer.',
           '**Exemplos de roteadores de borda Thread:** HomePod mini, HomePod (2ª geração), Apple TV 4K (2ª geração, ou 3ª com Ethernet), Nest Hub (2ª geração), Nest Wifi Pro, Google TV Streamer (4K) e Echo (4ª geração).',
+          '**Misturando marcas:** quantos controladores você precisa depende de como os aparelhos se conectam. O [Matter](https://csa-iot.org/all-solutions/matter/) é usado em várias plataformas, incluindo o SmartThings, então confira o suporte a Matter antes de comprar.',
         ],
       },
       stepHub: {
@@ -2125,7 +2132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Os maiores erros são comprar demais de uma vez, escolher dispositivos só-nuvem e pular a decisão do hub.** Evite-os e o resto é simples.',
         items: [
-          'Cortar a energia no interruptor da parede também desliga a lâmpada inteligente da rede. Deixe-o ligado ou use um interruptor ou botão inteligente.',
+          'Cortar a energia no interruptor da parede também desliga a lâmpada inteligente da rede. Deixe-o ligado ou use um interruptor ou botão inteligente. A instalação de qualquer interruptor embutido na parede deve ser feita por um eletricista qualificado.',
           'Comprar sem conferir se o aparelho funciona com o seu hub e se algum recurso exige assinatura paga.',
           'Pular o básico de segurança: instale atualizações, use senhas únicas e ative a verificação em duas etapas quando houver.',
         ],
@@ -2231,7 +2238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '新手该如何开始智能家居？',
         answer:
-          '选一个中枢，从单个房间起步，添加少量支持本地的设备（灯泡、一个传感器、一个插座），并设置一两条自动化。先把这些跑通再扩展。从一开始就选择像 Home Assistant 这样的本地优先中枢，可让数据保持私密，并避免日后重做。',
+          '选一个中枢，从单个房间起步，添加少量支持本地的设备（灯泡、一个传感器、一个插座），并设置一两条自动化。先把这些跑通再扩展。从一开始就选择像 Home Assistant 这样的本地优先中枢，有助于让数据保持私密，也可能省去日后重新设置的麻烦。',
         bullets: [
           '第一步：选中枢（看重隐私就选本地优先）',
           '第二步：从一个房间开始',
@@ -2304,6 +2311,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**单独设备与中枢的区别：** 单独设备上手快，但常常分散在多个 App 里。中枢把它们集中起来，让一个传感器可以触发另一台设备。',
           '**可以先不买中枢，以后再加。** Matter 设备可以添加到兼容的控制器中，计划扩展时优先选 Matter 或 Zigbee。',
           '**Thread 边界路由器示例：** HomePod mini、HomePod（第 2 代）、Apple TV 4K（第 2 代，或带以太网的第 3 代）、Nest Hub（第 2 代）、Nest Wifi Pro、Google TV Streamer（4K）和 Echo（第 4 代）。',
+          '**混用不同品牌时：** 需要几个控制器取决于设备的连接方式。[Matter](https://csa-iot.org/all-solutions/matter/) 已用于包括 SmartThings 在内的多个平台，购买前请确认是否支持 Matter。',
         ],
       },
       stepHub: {
@@ -2399,7 +2407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**最大的错误是一次买太多、选仅限云端的设备，以及跳过中枢的决定。** 避开这些，其余便很简单。',
         items: [
-          '用墙壁开关断电后，智能灯泡也会离线。请保持开关常开，或改用智能开关、按钮。',
+          '用墙壁开关断电后，智能灯泡也会离线。请保持开关常开，或改用智能开关、按钮。任何墙内开关都应请持证电工安装。',
           '没确认设备能否配合你的中枢、哪些功能需要付费订阅就下单。',
           '忽略基本安全：及时更新、使用不重复的密码，支持时开启两步验证。',
         ],
