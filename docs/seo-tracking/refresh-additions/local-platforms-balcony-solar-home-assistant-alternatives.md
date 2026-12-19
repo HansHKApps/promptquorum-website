@@ -1048,3 +1048,18 @@ DE query coverage: 5 queries, 4 grade A, 1 grade B ("evcc alternative kostenlos"
 - pt L2876: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
 - zh L3013: Risk fix (R3): the takeaway claimed many users find openHAB harder to learn than two named tools, with no source; now it states how openHAB is configured.
 - zh L3250: Risk fix (R3): the FAQ answer ranked how hard named tools are to learn without a source; now it only states that openHAB can be set up in its web UI or in text files.
+
+## 2026-12-19 (vs origin/main)
+- Läuft evcc direkt in Home Assistant?
+- Ja. Laut der evcc-Dokumentation (geprüft am 19.12.2026) lässt sich evcc auch als Home-Assistant-App installieren. Um Messwerte und Einstellungen in Home Assistant zu nutzen, empfiehlt sie die Community-Integration ha-evcc von marq24, installiert über HACS; sie funktioniert auch, wenn evcc auf einem 
+- Ist FHEM eine Alternative fürs Balkonkraftwerk?
+- Möglich, wenn Sie FHEM schon nutzen oder gern in Textform konfigurieren. FHEM ist ein Perl-Server für Hausautomation unter GPL-Lizenz. Die Projektseite nennt MQTT unter den Protokollen, die Modulreferenz führt Modbus-Module; letzte Release-Version ist 6.5 (Stand 24.10.2026, geprüft am 19.12.2026). E
+- [evcc: Home Assistant](https://docs.evcc.io/de/smarthome/home-assistant) — App-Installation, Integration ha-evcc, REST-API und MQTT (geprüft am 19.12.2026)
+- [FHEM](https://fhem.de/) — Projektseite: GPL, Perl, Protokolle, Release 6.5 (Stand 24.10.2026)
+- [FHEM Modulreferenz](https://fhem.de/commandref_modular.html) — Modbus- und MQTT-Module
+- ioBroker は DACH（ドイツ・オーストリア・スイス）ユーザーに多い Home Assistant の代替です — 大規模な Node.js ベースのアダプターエコシステムと専用ドイツ語コミュニティサポートを持ちます。
+- ECHONET Lite対応の太陽光発電や蓄電池は、どのプラットフォームで使えますか？
+- Home Assistantなら、コミュニティ製のカスタム統合が候補です。2026年12月19日時点で、Home Assistant本体の連携一覧にECHONET Liteは見つかりませんでした。[HEMS Echonet Lite](https://github.com/sayurin/hems_echonet_lite)（MIT、v0.10.0、2026年12月5日、Home Assistant 2026.12.2以降）はクラウドなしでローカル通信し、READMEでは住宅用太陽光発電（クラス0x0279）と蓄電池（0x027D）を実機テスト済みとしています。[ECHONETLite Pla
+- [HEMS Echonet Lite（GitHub）](https://github.com/sayurin/hems_echonet_lite) — v0.10.0（2026年12月5日）、MIT、対応クラス一覧（確認日2026年12月19日）
+- [ECHONETLite Platform（GitHub）](https://github.com/scottyphillips/echonetlite_homeassistant) — 4.0.10（2026年12月18日）、保守モードの告知
+- [openHAB EchonetLite Binding](https://www.openhab.org/addons/bindings/echonetlite/) — ドキュメント記載の対応機器
