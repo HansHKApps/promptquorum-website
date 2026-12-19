@@ -109,7 +109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**SwiftLM is a young, fast-moving project: its GitHub repository was created on March 21, 2026, and as of this review\'s publish date it had been shipping tagged releases roughly every one to two days over the preceding weeks.**',
         items: [
           `Repository created: March 21, 2026 — about nine months old as of ${upd('en')}`,
-          'Recent release cadence: tagged builds b703 through b711 shipped between August 27, 2026 and September 5, 2026, an average of about one release every 1.4 days over that span',
+          'Earlier release cadence: tagged builds b703 through b711 shipped between August 27, 2026 and September 5, 2026, an average of about one release every 1.4 days over that span',
           'Organization: [SharpAI](https://github.com/SharpAI), created on GitHub in February 2018, based in Silicon Valley per its GitHub profile',
           'Primary business: per SharpAI\'s own GitHub bio, the organization\'s main focus is "empowering traditional CCTV/NVR and surveillance cameras with machine learning technologies" — SwiftLM itself is not a surveillance product, but a general-purpose inference server SharpAI has open-sourced',
           `Contributors: 15 as of ${upd('en')}, including credited engineering work on the SSD expert streaming and TurboQuant KV-cache compression features`,
@@ -404,7 +404,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: '**SwiftLM ist ein junges, sich schnell entwickelndes Projekt: Das GitHub-Repository wurde am 21. März 2026 erstellt, und bis zum Veröffentlichungsdatum dieser Rezension erschienen in den vorangegangenen Wochen etwa alle ein bis zwei Tage getaggte Releases.**',
           items: [
             `Repository erstellt: 21. März 2026 – Stand ${upd('de')} rund neun Monate alt`,
-            'Aktuelle Release-Taktung: Die getaggten Builds b703 bis b711 erschienen zwischen dem 27. August 2026 und dem 5. September 2026, im Schnitt etwa ein Release alle 1,4 Tage in diesem Zeitraum',
+            'Frühere Release-Taktung: Die getaggten Builds b703 bis b711 erschienen zwischen dem 27. August 2026 und dem 5. September 2026, im Schnitt etwa ein Release alle 1,4 Tage in diesem Zeitraum',
             'Organisation: [SharpAI](https://github.com/SharpAI), im Februar 2018 auf GitHub gegründet, laut eigenem GitHub-Profil mit Sitz im Silicon Valley',
             'Hauptgeschäft: Laut SharpAIs eigenem GitHub-Profil liegt der Hauptfokus der Organisation darin, "traditionelle CCTV/NVR- und Überwachungskameras mit Technologien des maschinellen Lernens auszustatten" – SwiftLM selbst ist kein Überwachungsprodukt, sondern ein universeller Inferenzserver, den SharpAI quelloffen bereitgestellt hat',
             `Mitwirkende: 15 (Stand ${upd('de')}), darunter ausgewiesene technische Arbeit an SSD-Expertenstreaming und TurboQuant-KV-Cache-Kompression`,
@@ -699,7 +699,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: '**SwiftLM est un projet jeune et évoluant rapidement : son dépôt GitHub a été créé le 21 mars 2026, et à la date de publication de cette revue, il avait publié des versions taguées environ tous les un à deux jours au cours des semaines précédentes.**',
           items: [
             `Dépôt créé : 21 mars 2026 — environ neuf mois au ${upd('fr')}`,
-            'Cadence de publication récente : les versions taguées b703 à b711 sont sorties entre le 27 août 2026 et le 5 septembre 2026, soit en moyenne environ une version tous les 1,4 jours sur cette période',
+            'Cadence de publication antérieure : les versions taguées b703 à b711 sont sorties entre le 27 août 2026 et le 5 septembre 2026, soit en moyenne environ une version tous les 1,4 jours sur cette période',
             'Organisation : [SharpAI](https://github.com/SharpAI), créée sur GitHub en février 2018, basée dans la Silicon Valley selon son profil GitHub',
             'Activité principale : selon la propre bio GitHub de SharpAI, l\'organisation se concentre principalement sur « l\'apport de technologies de machine learning aux caméras CCTV/NVR et de vidéosurveillance traditionnelles » — SwiftLM lui-même n\'est pas un produit de vidéosurveillance, mais un serveur d\'inférence généraliste que SharpAI a mis en open source',
             `Contributeurs : 15 au ${upd('fr')}, incluant un travail d'ingénierie crédité sur le streaming d'experts depuis SSD et la compression du cache KV TurboQuant`,
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**SwiftLM es un proyecto joven y de rápido movimiento: su repositorio de GitHub se creó el 21 de marzo de 2026, y en la fecha de publicación de esta reseña había lanzado versiones etiquetadas aproximadamente cada uno o dos días durante las semanas anteriores.**',
         items: [
           `Repositorio creado: 21 de marzo de 2026 — unos nueve meses de antigüedad a ${upd('es')}`,
-          'Ritmo de lanzamientos reciente: las compilaciones etiquetadas b703 a b711 se publicaron entre el 27 de agosto de 2026 y el 5 de septiembre de 2026, un promedio de alrededor de un lanzamiento cada 1,4 días en ese período',
+          'Ritmo de lanzamientos anterior: las compilaciones etiquetadas b703 a b711 se publicaron entre el 27 de agosto de 2026 y el 5 de septiembre de 2026, un promedio de alrededor de un lanzamiento cada 1,4 días en ese período',
           'Organización: [SharpAI](https://github.com/SharpAI), creada en GitHub en febrero de 2018, con sede en Silicon Valley según su perfil de GitHub',
           'Negocio principal: según la propia biografía de SharpAI en GitHub, el enfoque principal de la organización es "empoderar cámaras CCTV/NVR y de videovigilancia tradicionales con tecnologías de machine learning" — SwiftLM en sí no es un producto de videovigilancia, sino un servidor de inferencia de propósito general que SharpAI ha publicado como código abierto',
           `Colaboradores: 15 a ${upd('es')}, incluyendo trabajo de ingeniería reconocido en el streaming de expertos desde SSD y la compresión de caché KV de TurboQuant`,
@@ -1289,7 +1289,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: '**SwiftLM é um projeto jovem e de rápido avanço: seu repositório no GitHub foi criado em 21 de março de 2026, e até a data de publicação desta análise já havia lançado versões marcadas (tags) a cada um ou dois dias, aproximadamente, nas semanas anteriores.**',
           items: [
             `Repositório criado em: 21 de março de 2026 — cerca de nove meses em ${upd('pt')}`,
-            'Ritmo recente de lançamentos: as builds marcadas b703 a b711 foram lançadas entre 27 de agosto de 2026 e 5 de setembro de 2026, uma média de cerca de um lançamento a cada 1,4 dias nesse período',
+            'Ritmo anterior de lançamentos: as builds marcadas b703 a b711 foram lançadas entre 27 de agosto de 2026 e 5 de setembro de 2026, uma média de cerca de um lançamento a cada 1,4 dias nesse período',
             'Organização: [SharpAI](https://github.com/SharpAI), criada no GitHub em fevereiro de 2018, sediada no Vale do Silício segundo seu perfil no GitHub',
             'Negócio principal: segundo a própria bio da SharpAI no GitHub, o foco principal da organização é "capacitar câmeras de vigilância CCTV/NVR tradicionais com tecnologias de aprendizado de máquina" — o SwiftLM em si não é um produto de vigilância, mas um servidor de inferência de propósito geral que a SharpAI disponibilizou como código aberto',
             `Contribuidores: 15 em ${upd('pt')}, incluindo trabalho de engenharia creditado no streaming de especialistas via SSD e na compressão de cache KV TurboQuant`,
@@ -1584,7 +1584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**SwiftLMは若く急速に発展中のプロジェクトである：GitHubリポジトリは2026年3月21日に作成され、本レビューの公開時点までの数週間で、タグ付きリリースがおよそ1〜2日ごとに出荷されていた。**',
         items: [
           `リポジトリ作成日：2026年3月21日（${upd('ja')}時点で約9か月）`,
-          '直近のリリース間隔：タグ付きビルドb703からb711までが2026年8月27日から2026年9月5日の間に出荷され、この期間の平均はおよそ1.4日に1回のリリース',
+          '以前のリリース間隔：タグ付きビルドb703からb711までが2026年8月27日から2026年9月5日の間に出荷され、この期間の平均はおよそ1.4日に1回のリリース',
           '運営組織：[SharpAI](https://github.com/SharpAI)。2018年2月にGitHubで作成され、自身のGitHubプロフィールによればシリコンバレーに拠点を置く',
           '主な事業：SharpAI自身のGitHubプロフィールによれば、組織の主な焦点は「従来型のCCTV/NVRおよび監視カメラに機械学習技術を組み込むこと」である — SwiftLM自体は監視製品ではなく、SharpAIがオープンソース化した汎用推論サーバーである',
           `コントリビューター：${upd('ja')}時点で15名。SSDエキスパートストリーミングとTurboQuant KVキャッシュ圧縮へのクレジット付きエンジニアリング貢献を含みます`,
@@ -1879,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**SwiftLM 是一个年轻、快速发展的项目：其 GitHub 仓库创建于 2026 年 3 月 21 日，截至本评测发布之日，在之前的数周内，带标签的版本大约每一到两天发布一次。**',
         items: [
           `仓库创建时间：2026 年 3 月 21 日——截至 ${upd('zh')} 约九个月`,
-          '近期发布节奏：带标签的构建版本 b703 至 b711 于 2026 年 8 月 27 日至 2026 年 9 月 5 日期间发布，该时间段内平均每约 1.4 天发布一个版本',
+          '此前的发布节奏：带标签的构建版本 b703 至 b711 于 2026 年 8 月 27 日至 2026 年 9 月 5 日期间发布，该时间段内平均每约 1.4 天发布一个版本',
           '组织：[SharpAI](https://github.com/SharpAI)，2018 年 2 月创建于 GitHub，根据其 GitHub 主页信息，总部位于硅谷',
           '主营业务：根据 SharpAI 自身的 GitHub 简介，该组织的主要重心是「用机器学习技术赋能传统 CCTV/NVR 及监控摄像头」——SwiftLM 本身并非监控产品，而是 SharpAI 开源出来的通用推理服务器',
           `贡献者：截至 ${upd('zh')} 共 15 位，包括在 SSD 专家流式加载和 TurboQuant KV 缓存压缩方面获得署名的工程工作`,
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**SwiftLM مشروع فتيّ وسريع التطور: أُنشئ مستودعه على GitHub في 21 مارس 2026، وحتى تاريخ نشر هذه المراجعة كان قد أصدر إصدارات موسومة بمعدل يوم إلى يومين تقريبًا في الأسابيع السابقة.**',
         items: [
           `تاريخ إنشاء المستودع: 21 مارس 2026 — أي قرابة تسعة أشهر حتى ${upd('ar')}`,
-          'وتيرة الإصدارات الأخيرة: صدرت الإصدارات الموسومة من b703 إلى b711 بين 27 أغسطس 2026 و5 سبتمبر 2026، بمعدل إصدار واحد كل 1.4 يوم تقريبًا خلال تلك الفترة',
+          'وتيرة الإصدارات السابقة: صدرت الإصدارات الموسومة من b703 إلى b711 بين 27 أغسطس 2026 و5 سبتمبر 2026، بمعدل إصدار واحد كل 1.4 يوم تقريبًا خلال تلك الفترة',
           'المنظمة: [SharpAI](https://github.com/SharpAI)، أُنشئت على GitHub في فبراير 2018، ومقرها سيليكون فالي بحسب ملفها الشخصي على GitHub',
           'النشاط الأساسي: بحسب نبذة SharpAI الخاصة على GitHub، ينصبّ تركيز المنظمة الأساسي على "تمكين كاميرات CCTV/NVR ومنظومات المراقبة التقليدية بتقنيات التعلم الآلي" — SwiftLM نفسه ليس منتج مراقبة، بل خادم استدلال عام الغرض أتاحته SharpAI كمصدر مفتوح',
           `المساهمون: 15 حتى ${upd('ar')}، من ضمنهم أعمال هندسية موثّقة على ميزتي بث الخبراء من SSD وضغط ذاكرة KV المؤقتة عبر TurboQuant`,
@@ -2469,7 +2469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: '**SwiftLM은 젊고 빠르게 발전하는 프로젝트입니다: GitHub 저장소는 2026년 3월 21일에 생성되었으며, 이 리뷰의 공개일 기준 이전 몇 주 동안 태그가 지정된 릴리스가 약 1~2일마다 출시되었습니다.**',
         items: [
           `저장소 생성일: 2026년 3월 21일 — ${upd('ko')} 기준 약 9개월`,
-          '최근 릴리스 주기: 태그가 지정된 빌드 b703부터 b711까지가 2026년 8월 27일부터 2026년 9월 5일 사이에 출시되었으며, 이 기간 동안 평균 약 1.4일마다 한 번씩 릴리스되었습니다',
+          '이전 릴리스 주기: 태그가 지정된 빌드 b703부터 b711까지가 2026년 8월 27일부터 2026년 9월 5일 사이에 출시되었으며, 이 기간 동안 평균 약 1.4일마다 한 번씩 릴리스되었습니다',
           '조직: [SharpAI](https://github.com/SharpAI). 2018년 2월 GitHub에 생성되었으며, 자체 GitHub 프로필에 따르면 실리콘밸리에 소재합니다',
           '주요 사업: SharpAI 자체 GitHub 소개에 따르면 조직의 주된 초점은 "전통적인 CCTV/NVR 및 감시 카메라에 머신러닝 기술을 접목하는 것"입니다 — SwiftLM 자체는 감시 제품이 아니라 SharpAI가 오픈소스로 공개한 범용 추론 서버입니다',
           `기여자: ${upd('ko')} 기준 15명이며, SSD 전문가 스트리밍과 TurboQuant KV 캐시 압축에 대한 명시적인 엔지니어링 기여를 포함합니다`,
