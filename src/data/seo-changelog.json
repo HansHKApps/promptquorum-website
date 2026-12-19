@@ -112421,5 +112421,114 @@
       "period": "2026-11-22..2026-12-19 (EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "af043a2a-3f3c-4d36-ba6c-c63d8d84e59a",
+    "slug": "eu-data-act-smart-home-2027",
+    "date": "2026-12-19T11:48:31.104Z",
+    "fields": [
+      {
+        "field": "en.seoTitle",
+        "old": "EU Data Act: Smart Home Guide (2026)",
+        "new": "EU Data Act: Smart Home Rights Guide for Owners (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "The EU Data Act's implications for smart home devices in the EU: data portability rights (since Sept 2025) and access-by-design for new devices (Sept 12, 2026), distinct from GDPR.",
+        "new": "EU Data Act for smart home owners: get your device data, share it with a third party, what is excluded, how to ask and what it means for Home Assistant."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "EU Data Act: Smart-Home-Leitfaden (2026)",
+        "new": "EU Data Act im Smart Home: deine Datenrechte (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Die Auswirkungen des EU Data Act auf Smart-Home-Geräte in der EU: Datenportabilitätsrechte (in Kraft seit 12. September 2025), getrennt von der DSGVO.",
+        "new": "EU Data Act und Datenschutz im Smart Home: Gerätedaten auch von Küchengeräten abrufen und an Dritte weitergeben, Ausnahmen, Antrag und Beschwerde."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "EU Data Act : guide maison connectée (2026)",
+        "new": "Data Act UE et maison connectée : vos droits (2026)"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Les implications du règlement européen sur les données pour les appareils de maison connectée dans l'UE : droits de portabilité des données (en vigueur depuis le 12 septembre 2025), distincts du RGPD.",
+        "new": "Data Act et maison connectée : accéder aux données de vos appareils, les partage avec un tiers, limites, demande et réclamation auprès de l'autorité."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "EUデータ法：スマートホームガイド（2026年）",
+        "new": "EUデータ法とスマートホーム：利用者の権利（2026年）"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "EUデータ法がEU内のスマートホーム機器に与える影響：データ移植性の権利（2025年9月12日から施行）、GDPRとは別のもの。",
+        "new": "EUデータ法でスマート家電のデータを取得し第三者へ渡せます。対象外となる範囲、依頼の手順、苦情の申し立て先、日本のメーカーへの影響も解説します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "欧盟数据法案：智能家居指南（2026年）",
+        "new": "欧盟数据法案与智能家居：你的数据权利（2026年）"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "欧盟《数据法案》对欧盟境内智能家居设备的影响：数据可携权（自2025年9月12日起生效），与GDPR不同。",
+        "new": "欧盟《数据法案》让智能家居用户获取设备数据并交给第三方。本文说明哪些数据不在范围内、如何提出请求、向哪里投诉，以及它对本地优先智能家居方案的实际影响。"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "Ley de Datos de la UE: guía para el hogar inteligente (2026)",
+        "new": "Ley de Datos UE y hogar inteligente: tus derechos (2026)"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Las implicaciones de la Ley de Datos de la UE para los dispositivos de hogar inteligente en la UE: derechos de portabilidad de datos (en vigor desde el 12 de septiembre de 2025), distintos del RGPD.",
+        "new": "Ley de Datos de la UE en tu hogar inteligente: accede a los datos de tus aparatos, compártelos con un tercero, límites, cómo pedirlos y cómo reclamar."
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "Lei de Dados da UE: guia para casa inteligente (2026)",
+        "new": "Lei de Dados da UE na casa inteligente: direitos (2026)"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "As implicações da Lei de Dados da UE para dispositivos de casa inteligente na UE: direitos de portabilidade de dados (em vigor desde 12 de setembro de 2025), distintos do RGPD.",
+        "new": "Lei de Dados da UE na casa inteligente: acesse os dados dos aparelhos, envie a um terceiro, veja os limites, como pedir e onde reclamar na União Europeia."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "قانون البيانات الأوروبي: دليل المنزل الذكي (⁨2026⁩)",
+        "new": "قانون البيانات الأوروبي: حقوقك في المنزل الذكي (2026)"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "آثار قانون البيانات الأوروبي على أجهزة المنزل الذكي في الاتحاد الأوروبي: حقوق قابلية نقل البيانات (سارية منذ 12 سبتمبر 2025)، منفصلة عن GDPR.",
+        "new": "قانون البيانات الأوروبي يتيح لمستخدم المنزل الذكي الوصول إلى بيانات أجهزته ومشاركتها مع طرف ثالث. تعرف على الاستثناءات وطريقة الطلب وأين تقدّم الشكوى."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "EU 데이터법: 스마트홈 가이드 (2026년)",
+        "new": "EU 데이터법과 스마트홈: 내 기기 데이터 권리 (2026년)"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "EU 데이터법이 EU 내 스마트홈 기기에 미치는 영향: 데이터 이동권(2025년 9월 12일부터 시행), GDPR과는 별개.",
+        "new": "EU 데이터법으로 스마트홈 기기 데이터를 받아 제3자에게 전달할 수 있습니다. 제외 범위, 요청 방법, 신고 창구와 국내 제조사에 미치는 영향을 설명합니다."
+      }
+    ],
+    "reason": "batch 2 refresh: limits, how to ask, small-firm exemption, new FAQs",
+    "queries": [
+      "smart home industry legislation; eu data act home assistant; data act küchengeräte"
+    ],
+    "baseline": {
+      "position": 9.36,
+      "impressions": 449,
+      "clicks": 1,
+      "ctr": 0.0022271714922048997,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
   }
 ]
