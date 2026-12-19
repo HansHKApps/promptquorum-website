@@ -10,7 +10,7 @@
 // App Store privacy labels (developer-provided): tracking = Identifiers (Device ID); linked to you (third-party advertising) = Coarse Location,
 // Identifiers (Device ID), Usage Data (Product Interaction, Advertising Data); not linked = Diagnostics (third-party advertising, developer's advertising, analytics).
 // Name collision: NOT LM Studio (lmstudio.ai, whose own iPhone app is called "Locally" per lmstudio.ai/changelog/lmstudio-v0.4.16). No affiliation is stated.
-// The developer's site also shows an Android app "LLM Studio" (Google Play com.vans.llmstudio); it is a separate listing and not part of this entry.
+// The developer's site also shows an Android app "LLM Studio Go" (Google Play com.vans.llmstudio); it is a separate listing and not part of this entry.
 // Re-checked 2026-12-19: version 1.3.3 (2026-11-17; 1.3 added beta video generation), 149.3 MB, same IAP prices; privacy labels now also list
 // Browsing History (linked); policy page headed effective 2026-09-26; US store 1 rating (1.0), UA store 3 (5.0).
 // No source repository found; no dedicated product website (vans.wtf is the developer's portfolio, hosting the iOS privacy policy and support page).
