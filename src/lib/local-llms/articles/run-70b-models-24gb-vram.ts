@@ -172,6 +172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           id: 'related-reading',
           title: 'Related Reading',
           items: [
+            "[All eight local AI inference engines compared](/local-llms/local-ai-engines-compared)",
             '[Local LLM Hardware Guide](/local-llms/local-llm-hardware-guide) -- Buy better hardware instead.',
             '[Multi-GPU Local LLMs](/local-llms/multi-gpu-local-llms) -- Use layer splitting instead.',
             '[Best Local LLMs for Coding](/local-llms/best-local-llms-for-coding) -- Smaller models often sufficient.',
@@ -395,6 +396,7 @@ schema: {
           id: 'related-reading',
           title: 'Weiterführendes Material',
           items: [
+            "[Alle acht Inferenz-Engines für lokale KI im Vergleich](/de/local-llms/local-ai-engines-compared)",
             '[Local LLM Hardware Guide](/de/local-llms/local-llm-hardware-guide) -- Kaufen Sie bessere Hardware.',
             '[Multi-GPU Local LLMs](/de/local-llms/multi-gpu-local-llms) -- Verwenden Sie statt dessen Layer-Splitting.',
             '[Best Local LLMs for Coding](/de/local-llms/best-local-llms-for-coding) -- Kleinere Modelle sind oft ausreichend.',
@@ -622,6 +624,7 @@ schema: {
           id: 'related-reading',
           title: 'Lectures connexes',
           items: [
+            "[Les huit moteurs d'inférence d'IA locale comparés](/fr/local-llms/local-ai-engines-compared)",
             '[Local LLM Hardware Guide](/fr/local-llms/local-llm-hardware-guide) -- Achetez du meilleur matériel.',
             '[Multi-GPU Local LLMs](/fr/local-llms/multi-gpu-local-llms) -- Utilisez plutôt la division de couches.',
             '[Best Local LLMs for Coding](/fr/local-llms/best-local-llms-for-coding) -- Les modèles plus petits suffisent souvent.',
@@ -849,6 +852,7 @@ schema: {
           id: 'related-reading',
           title: '関連資料',
           items: [
+            "[ローカルAI推論エンジン8種の比較](/ja/local-llms/local-ai-engines-compared)",
             '[Local LLM Hardware Guide](/ja/local-llms/local-llm-hardware-guide) -- より良いハードウェアを購入。',
             '[Multi-GPU Local LLMs](/ja/local-llms/multi-gpu-local-llms) -- 代わりにレイヤー分割を使用。',
             '[Best Local LLMs for Coding](/ja/local-llms/best-local-llms-for-coding) -- より小さいモデルはしばしば十分。',
@@ -1085,6 +1089,7 @@ schema: {
           id: 'related-reading',
           title: '相关阅读',
           items: [
+            "[8 个本地 AI 推理引擎对比](/zh/local-llms/local-ai-engines-compared)",
             '[Local LLM Hardware Guide](/zh/local-llms/local-llm-hardware-guide) -- 购买更好硬件。',
             '[Multi-GPU Local LLMs](/zh/local-llms/multi-gpu-local-llms) -- 改用层分割。',
             '[Best Local LLMs for Coding](/zh/local-llms/best-local-llms-for-coding) -- 较小模型通常足够。',
@@ -1329,6 +1334,7 @@ schema: {
           id: 'related-reading',
           title: 'Lecturas relacionadas',
           items: [
+            "[Los ocho motores de inferencia de IA local comparados](/es/local-llms/local-ai-engines-compared)",
             '[Guía de hardware para LLM locales](/es/local-llms/local-llm-hardware-guide) -- Compra mejor hardware.',
             '[LLMs locales con múltiples GPU](/es/local-llms/multi-gpu-local-llms) -- Usa la división de capas en su lugar.',
             '[Los mejores LLMs locales para programación](/es/local-llms/best-local-llms-for-coding) -- Los modelos más pequeños suelen ser suficientes.',
@@ -1577,6 +1583,7 @@ schema: {
           id: 'related-reading',
           title: 'قراءات ذات صلة',
           items: [
+            "[مقارنة محركات استدلال الذكاء الاصطناعي المحلي الثمانية](/ar/local-llms/local-ai-engines-compared)",
             '[دليل أجهزة نماذج LLM المحلية](/ar/local-llms/local-llm-hardware-guide) -- اشترِ أجهزة أفضل.',
             '[نماذج LLM المحلية ببطاقات رسوم متعددة](/ar/local-llms/multi-gpu-local-llms) -- استخدم تقسيم الطبقات بدلًا من ذلك.',
             '[أفضل نماذج LLM المحلية للبرمجة](/ar/local-llms/best-local-llms-for-coding) -- النماذج الأصغر غالبًا ما تكون كافية.',
@@ -1825,6 +1832,7 @@ schema: {
           id: 'related-reading',
           title: 'Leitura relacionada',
           items: [
+            "[Os oito motores de inferência de IA local comparados](/pt/local-llms/local-ai-engines-compared)",
             '[Guia de hardware para LLM locais](/pt/local-llms/local-llm-hardware-guide) -- Compre hardware melhor.',
             '[LLMs locais com múltiplas GPUs](/pt/local-llms/multi-gpu-local-llms) -- Use divisão de camadas.',
             '[Melhores LLMs locais para programação](/pt/local-llms/best-local-llms-for-coding) -- Modelos menores frequentemente suficientes.',
@@ -2034,6 +2042,7 @@ schema: {
           id: 'related-reading',
           title: '관련 자료',
           items: [
+            "[로컬 AI 추론 엔진 8종 비교](/ko/local-llms/local-ai-engines-compared)",
             '[로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide) -- 더 나은 하드웨어를 구입하십시오.',
             '[멀티 GPU 로컬 LLM](/ko/local-llms/multi-gpu-local-llms) -- 레이어 분할을 사용하십시오.',
             '[코딩을 위한 최고의 로컬 LLM](/ko/local-llms/best-local-llms-for-coding) -- 소형 모델로도 충분한 경우가 많습니다.',

@@ -4,6 +4,7 @@ import { toOutputLocale } from '@/lib/i18n/constants'
 import { getLocalLLMGeoEntities, type Language } from '@/lib/geo-schema'
 import { buildImageObject } from '@/lib/imageObjectSchema'
 import { buildVideoObjects } from '@/lib/videos/registry'
+import { localeVideoObjects } from '@/lib/videos/locale-videos'
 
 // Validate and fix itemListSchema to ensure all ListItems have a 'name' property
 function ensureItemListSchemaValid(schema: any): any {
@@ -197,6 +198,9 @@ export function LocalLLMArticleJsonLd({ slug, articleKey, lang }: { slug: string
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />}
       {howToSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />}
+      {localeVideoObjects(slug, lang).map((v) => (
+        <script key={`locale-video-${v.contentUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
+      ))}
       {buildVideoObjects(slug).map((v) => (
         <script key={`video-${v.embedUrl}`} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
       ))}

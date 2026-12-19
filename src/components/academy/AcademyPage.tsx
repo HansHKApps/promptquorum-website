@@ -18,6 +18,8 @@ import { OpenAcademyButton } from './OpenAcademyButton'
 import { AcademyReport } from './AcademyReport'
 import { ACADEMY_COPY } from './copy'
 import { VideoBlock } from '@/components/VideoBlock'
+import { LocaleVideos } from '@/components/LocaleVideos'
+import { localeVideos, localeVideoObjects } from '@/lib/videos/locale-videos'
 import { ACADEMY_VIDEOS, videoObjects } from '@/data/site-videos'
 
 const SITE = 'https://www.promptquorum.com'
@@ -102,7 +104,9 @@ export async function AcademyPage({ lang }: { lang: AcademyLang }) {
         </div>
       </section>
 
-      <VideoBlock videos={ACADEMY_VIDEOS} lang={lang} className="mx-auto w-full max-w-[1180px] px-5 pt-12 sm:px-8" />
+      <LocaleVideos videoKey="academy" lang={lang} className="mx-auto w-full max-w-[1180px] px-5 pt-12 sm:px-8" />
+
+      {!localeVideos('academy', lang).length && <VideoBlock videos={ACADEMY_VIDEOS} lang={lang} className="mx-auto w-full max-w-[1180px] px-5 pt-12 sm:px-8" />}
 
       <section aria-labelledby="academy-how" className="mx-auto w-full max-w-[1180px] px-5 py-12 sm:px-8">
         <h2 id="academy-how" className="text-2xl font-bold tracking-tight">
@@ -130,7 +134,10 @@ export async function AcademyPage({ lang }: { lang: AcademyLang }) {
         </p>
       </section>
       <AcademyReport lang={lang} report={report} />
-      {videoObjects(ACADEMY_VIDEOS, 'the PromptQuorum Academy').map((v) => (
+      {localeVideoObjects('academy', lang).map((v) => (
+        <script key={v.contentUrl} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
+      ))}
+      {!localeVideos('academy', lang).length && videoObjects(ACADEMY_VIDEOS, 'the PromptQuorum Academy').map((v) => (
         <script key={v.contentUrl} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(v) }} />
       ))}
       <script

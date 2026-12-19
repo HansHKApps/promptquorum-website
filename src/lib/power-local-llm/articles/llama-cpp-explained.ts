@@ -376,6 +376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
+          "[All eight local AI inference engines compared](/local-llms/local-ai-engines-compared)",
           '[llamafile Explained](/power-local-llm/llamafile-explained) — packages llama.cpp itself, plus a model, into a single cross-platform executable using Cosmopolitan Libc, trading the newest llama.cpp features for zero-install, single-file portability.',
           '[vLLM Explained](/power-local-llm/vllm-explained) — the production-serving engine built around PagedAttention and continuous batching, for high-concurrency GPU deployment rather than single-user local use.',
           '[LocalAI Explained](/power-local-llm/localai-explained) — a self-hosted, OpenAI-API-compatible server that wraps llama.cpp and other backends to add multi-modal endpoints (image, audio, embeddings) on top.',
@@ -767,6 +768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
+          "[Alle acht Inferenz-Engines für lokale KI im Vergleich](/de/local-llms/local-ai-engines-compared)",
           '[llamafile erklärt](/de/power-local-llm/llamafile-explained) — verpackt llama.cpp selbst zusammen mit einem Modell in eine einzige plattformübergreifende ausführbare Datei mittels Cosmopolitan Libc, auf Kosten der neuesten llama.cpp-Funktionen, aber mit installationsfreier Ein-Datei-Portabilität.',
           '[vLLM erklärt](/de/power-local-llm/vllm-explained) — die auf PagedAttention und Continuous Batching aufgebaute Produktions-Serving-Engine für hochparallele GPU-Deployments statt Einzelnutzer-Betrieb.',
           '[LocalAI erklärt](/de/power-local-llm/localai-explained) — ein selbst gehosteter, OpenAI-API-kompatibler Server, der llama.cpp und andere Backends um multimodale Endpunkte (Bild, Audio, Embeddings) erweitert.',
@@ -1155,6 +1157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
+          "[Les huit moteurs d'inférence d'IA locale comparés](/fr/local-llms/local-ai-engines-compared)",
           '[llamafile expliqué](/fr/power-local-llm/llamafile-explained) — regroupe llama.cpp et un modèle dans un seul exécutable multiplateforme grâce à Cosmopolitan Libc, en échangeant les toutes dernières fonctions de llama.cpp contre une portabilité en un fichier, sans installation.',
           '[vLLM expliqué](/fr/power-local-llm/vllm-explained) — le moteur de serving de production bâti autour de PagedAttention et du batching continu, destiné aux déploiements GPU à forte concurrence plutôt qu\'à un usage local individuel.',
           '[LocalAI expliqué](/fr/power-local-llm/localai-explained) — un serveur auto-hébergé compatible avec l\'API OpenAI qui enveloppe llama.cpp et d\'autres backends pour ajouter des points de terminaison multimodaux (image, audio, embeddings).',
@@ -1546,6 +1549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
+          "[ローカルAI推論エンジン8種の比較](/ja/local-llms/local-ai-engines-compared)",
           '[llamafile解説](/ja/power-local-llm/llamafile-explained) — llama.cpp本体とモデルをCosmopolitan Libcで1つのクロスプラットフォーム実行ファイルにまとめます。最新のllama.cpp機能より、インストール不要の単一ファイルという携帯性を優先します。',
           '[vLLM解説](/ja/power-local-llm/vllm-explained) — PagedAttentionと継続的バッチ処理を軸にした本番向けサービングエンジン。個人のローカル利用ではなく、同時アクセスの多いGPU運用向けです。',
           '[LocalAI解説](/ja/power-local-llm/localai-explained) — llama.cppなどのバックエンドを包み、画像・音声・埋め込みのエンドポイントを追加する、OpenAI API互換のセルフホスト型サーバーです。',
@@ -1934,6 +1938,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
+          "[8 个本地 AI 推理引擎对比](/zh/local-llms/local-ai-engines-compared)",
           '[llamafile详解](/zh/power-local-llm/llamafile-explained) — 用Cosmopolitan Libc把llama.cpp和模型打包成一个跨平台可执行文件，以放弃最新llama.cpp功能为代价，换取免安装的单文件便携性。',
           '[vLLM详解](/zh/power-local-llm/vllm-explained) — 以PagedAttention和连续批处理为核心的生产级服务引擎，面向高并发GPU部署，而非单人本地使用。',
           '[LocalAI详解](/zh/power-local-llm/localai-explained) — 自托管的OpenAI API兼容服务器，封装llama.cpp等后端，增加图像、音频、嵌入等多模态端点。',
@@ -2322,6 +2327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
+          "[Los ocho motores de inferencia de IA local comparados](/es/local-llms/local-ai-engines-compared)",
           '[llamafile explicado](/es/power-local-llm/llamafile-explained) — empaqueta llama.cpp y un modelo en un único ejecutable multiplataforma con Cosmopolitan Libc, a cambio de renunciar a las funciones más nuevas de llama.cpp por una portabilidad de un solo archivo sin instalación.',
           '[vLLM explicado](/es/power-local-llm/vllm-explained) — el motor de servicio para producción basado en PagedAttention y batching continuo, pensado para despliegues en GPU de alta concurrencia y no para un único usuario local.',
           '[LocalAI explicado](/es/power-local-llm/localai-explained) — un servidor autoalojado compatible con la API de OpenAI que envuelve llama.cpp y otros backends para añadir endpoints multimodales (imagen, audio, embeddings).',
@@ -2710,6 +2716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
+          "[Os oito motores de inferência de IA local comparados](/pt/local-llms/local-ai-engines-compared)",
           '[llamafile explicado](/pt/power-local-llm/llamafile-explained) — empacota o llama.cpp e um modelo em um único executável multiplataforma com Cosmopolitan Libc, trocando os recursos mais novos do llama.cpp por portabilidade de um só arquivo, sem instalação.',
           '[vLLM explicado](/pt/power-local-llm/vllm-explained) — o mecanismo de serving para produção baseado em PagedAttention e batching contínuo, voltado a implantações em GPU com alta concorrência e não ao uso local individual.',
           '[LocalAI explicado](/pt/power-local-llm/localai-explained) — um servidor auto-hospedado compatível com a API da OpenAI que envolve o llama.cpp e outros backends para adicionar endpoints multimodais (imagem, áudio, embeddings).',
@@ -3098,6 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'مقالات ذات صلة',
         items: [
+          "[مقارنة محركات استدلال الذكاء الاصطناعي المحلي الثمانية](/ar/local-llms/local-ai-engines-compared)",
           '[شرح llamafile](/ar/power-local-llm/llamafile-explained) — يحزم llama.cpp مع نموذج في ملف تنفيذي واحد متعدد المنصات عبر Cosmopolitan Libc، متنازلًا عن أحدث ميزات llama.cpp مقابل قابلية نقل بملف واحد دون تثبيت.',
           '[شرح vLLM](/ar/power-local-llm/vllm-explained) — محرك الخدمة الإنتاجية القائم على PagedAttention والتجميع المستمر، لعمليات النشر على GPU ذات التزامن العالي لا للاستخدام المحلي الفردي.',
           '[شرح LocalAI](/ar/power-local-llm/localai-explained) — خادم ذاتي الاستضافة متوافق مع واجهة OpenAI يغلّف llama.cpp وواجهات خلفية أخرى لإضافة نقاط نهاية متعددة الوسائط (الصور والصوت والتضمينات).',
@@ -3489,6 +3497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
+          "[로컬 AI 추론 엔진 8종 비교](/ko/local-llms/local-ai-engines-compared)",
           '[llamafile 해설](/ko/power-local-llm/llamafile-explained) — Cosmopolitan Libc로 llama.cpp와 모델을 하나의 크로스 플랫폼 실행 파일에 담습니다. 최신 llama.cpp 기능 대신 설치가 필요 없는 단일 파일 휴대성을 택합니다.',
           '[vLLM 해설](/ko/power-local-llm/vllm-explained) — PagedAttention과 연속 배칭을 바탕으로 한 프로덕션 서빙 엔진으로, 개인의 로컬 사용보다 동시 접속이 많은 GPU 배포에 맞습니다.',
           '[LocalAI 해설](/ko/power-local-llm/localai-explained) — llama.cpp 등 여러 백엔드를 감싸 이미지, 오디오, 임베딩 엔드포인트를 더하는 OpenAI API 호환 셀프 호스팅 서버입니다.',

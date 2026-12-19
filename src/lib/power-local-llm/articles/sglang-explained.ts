@@ -312,6 +312,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
+          "[All eight local AI inference engines compared](/local-llms/local-ai-engines-compared)",
           '[vLLM Explained](/power-local-llm/vllm-explained) — the other widely used open-source, GPU-backed serving engine, contrasted with SGLang\'s RadixAttention and structured-output focus.',
           '[llama.cpp Explained](/power-local-llm/llama-cpp-explained) — the CPU/GPU-friendly engine several single-user local-AI tools build on, contrasted with SGLang\'s production-serving focus.',
           '[TensorRT-LLM Explained](/power-local-llm/tensorrt-llm-explained) — NVIDIA\'s ahead-of-time-compiled engine, contrasted with SGLang\'s no-compile-step, more hardware-flexible approach.',
@@ -633,6 +634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
+          "[Alle acht Inferenz-Engines für lokale KI im Vergleich](/de/local-llms/local-ai-engines-compared)",
           '[vLLM erklärt](/de/power-local-llm/vllm-explained) — die andere weit verbreitete quelloffene, GPU-gestützte Serving-Engine, im Kontrast zu SGLangs Fokus auf RadixAttention und Structured Output.',
           '[llama.cpp erklärt](/de/power-local-llm/llama-cpp-explained) — die CPU-/GPU-freundliche Engine, auf der mehrere Einzelnutzer-Local-AI-Tools aufbauen, im Kontrast zu SGLangs Produktions-Serving-Fokus.',
           '[TensorRT-LLM erklärt](/de/power-local-llm/tensorrt-llm-explained) — NVIDIAs vorab kompilierte Engine, im Kontrast zu SGLangs kompilierschrittfreiem, hardware-flexiblerem Ansatz.',
@@ -954,6 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Pour aller plus loin',
         items: [
+          "[Les huit moteurs d'inférence d'IA locale comparés](/fr/local-llms/local-ai-engines-compared)",
           '[vLLM expliqué](/fr/power-local-llm/vllm-explained) — l\'autre moteur de serving open source adossé à des GPU largement utilisé, comparé au focus de SGLang sur RadixAttention et la sortie structurée.',
           '[llama.cpp expliqué](/fr/power-local-llm/llama-cpp-explained) — le moteur adapté au CPU/GPU sur lequel s\'appuient plusieurs outils d\'IA locale mono-utilisateur, comparé au focus de SGLang sur le serving en production.',
           '[TensorRT-LLM expliqué](/fr/power-local-llm/tensorrt-llm-explained) — le moteur compilé à l\'avance de NVIDIA, comparé à l\'approche sans étape de compilation et plus flexible en matériel de SGLang.',
@@ -1275,6 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
+          "[Los ocho motores de inferencia de IA local comparados](/es/local-llms/local-ai-engines-compared)",
           '[vLLM explicado](/es/power-local-llm/vllm-explained) — el otro motor de serving de código abierto respaldado por GPU ampliamente usado, contrastado con el enfoque de SGLang en RadixAttention y la salida estructurada.',
           '[llama.cpp explicado](/es/power-local-llm/llama-cpp-explained) — el motor amigable con CPU/GPU sobre el que se construyen varias herramientas de IA local para un solo usuario, contrastado con el enfoque de SGLang en el serving de producción.',
           '[TensorRT-LLM explicado](/es/power-local-llm/tensorrt-llm-explained) — el motor compilado por adelantado de NVIDIA, contrastado con el enfoque de SGLang sin paso de compilación y más flexible en hardware.',
@@ -1596,6 +1600,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
+          "[Os oito motores de inferência de IA local comparados](/pt/local-llms/local-ai-engines-compared)",
           '[vLLM explicado](/pt/power-local-llm/vllm-explained) — o outro engine de serving de código aberto apoiado em GPU amplamente usado, contrastado com o foco do SGLang em RadixAttention e saída estruturada.',
           '[llama.cpp explicado](/pt/power-local-llm/llama-cpp-explained) — o engine amigável a CPU/GPU sobre o qual várias ferramentas de IA local de usuário único são construídas, contrastado com o foco do SGLang em serving de produção.',
           '[TensorRT-LLM explicado](/pt/power-local-llm/tensorrt-llm-explained) — o engine compilado antecipadamente da NVIDIA, contrastado com a abordagem do SGLang sem etapa de compilação e mais flexível em hardware.',
@@ -1917,6 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
+          "[ローカルAI推論エンジン8種の比較](/ja/local-llms/local-ai-engines-compared)",
           '[vLLM解説](/ja/power-local-llm/vllm-explained) — もう1つの広く使われているオープンソースのGPUベースサービングエンジンで、RadixAttentionと構造化出力に焦点を当てるSGLangと対比される。',
           '[llama.cpp解説](/ja/power-local-llm/llama-cpp-explained) — 複数の単一ユーザー向けローカルAIツールが基盤とする、CPU/GPUフレンドリーなエンジンで、本番サービングに焦点を当てるSGLangと対比される。',
           '[TensorRT-LLM解説](/ja/power-local-llm/tensorrt-llm-explained) — NVIDIAの事前コンパイル型エンジンで、コンパイルステップ不要でハードウェアの柔軟性が高いSGLangのアプローチと対比される。',
@@ -2238,6 +2244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
+          "[8 个本地 AI 推理引擎对比](/zh/local-llms/local-ai-engines-compared)",
           '[vLLM 详解](/zh/power-local-llm/vllm-explained) — 另一个被广泛使用的开源、依赖 GPU 的服务引擎,与 SGLang 侧重 RadixAttention 和结构化输出的定位形成对比。',
           '[llama.cpp 详解](/zh/power-local-llm/llama-cpp-explained) — 多个单用户本地 AI 工具所依赖的 CPU/GPU 友好引擎,与 SGLang 侧重生产服务的定位形成对比。',
           '[TensorRT-LLM 详解](/zh/power-local-llm/tensorrt-llm-explained) — NVIDIA 的预编译引擎,与 SGLang 无需编译步骤、硬件灵活性更高的方式形成对比。',
@@ -2559,6 +2566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
+          "[مقارنة محركات استدلال الذكاء الاصطناعي المحلي الثمانية](/ar/local-llms/local-ai-engines-compared)",
           '[شرح vLLM](/ar/power-local-llm/vllm-explained) — محرك الخدمة الآخر مفتوح المصدر المعتمد على وحدات معالجة الرسوميات واسع الاستخدام، بالمقارنة مع تركيز SGLang على RadixAttention والمخرجات المُهيكلة.',
           '[شرح llama.cpp](/ar/power-local-llm/llama-cpp-explained) — المحرك الملائم للمعالج المركزي/وحدة معالجة الرسوميات الذي تُبنى عليه عدة أدوات ذكاء اصطناعي محلية أحادية المستخدم، بالمقارنة مع تركيز SGLang على الخدمة الإنتاجية.',
           '[شرح TensorRT-LLM](/ar/power-local-llm/tensorrt-llm-explained) — محرك NVIDIA المُجمَّع مسبقًا، بالمقارنة مع نهج SGLang الخالي من خطوة التجميع والأكثر مرونة عتاديًا.',
@@ -2880,6 +2888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
+          "[로컬 AI 추론 엔진 8종 비교](/ko/local-llms/local-ai-engines-compared)",
           '[vLLM 해설](/ko/power-local-llm/vllm-explained) — 널리 사용되는 또 다른 오픈소스 GPU 기반 서빙 엔진으로, RadixAttention과 구조화된 출력에 초점을 맞춘 SGLang과 대비된다.',
           '[llama.cpp 해설](/ko/power-local-llm/llama-cpp-explained) — 여러 단일 사용자용 로컬 AI 도구가 기반으로 하는 CPU/GPU 친화적 엔진으로, 프로덕션 서빙에 초점을 맞춘 SGLang과 대비된다.',
           '[TensorRT-LLM 해설](/ko/power-local-llm/tensorrt-llm-explained) — NVIDIA의 사전 컴파일 엔진으로, 컴파일 단계가 없고 하드웨어 유연성이 더 높은 SGLang의 접근 방식과 대비된다.',

@@ -949,6 +949,16 @@
     "urlSlug": "strata-review",
     "url": "/power-local-llm/strata-review"
   },
+  "basalt": {
+    "cluster": "power-local-llm",
+    "urlSlug": "basalt-review",
+    "url": "/power-local-llm/basalt-review"
+  },
+  "splash": {
+    "cluster": "power-local-llm",
+    "urlSlug": "splash-review",
+    "url": "/power-local-llm/splash-review"
+  },
   "coil": {
     "cluster": "power-local-llm",
     "urlSlug": "coil-review",
