@@ -81,3 +81,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-19,batch2,/prompt-engineering/seo-meets-ai,5902,6968,1495,429,25.3,7.3,4,1d15d5882,70928bd19
 2026-12-19,batch2,/power-local-llm/lastbrowser-review,2641,3239,709,111,26.8,4.2,4,fc49da9a2,612b41fb0
 2026-12-19,batch2,/prompt-bites/gguf-vs-gptq-vs-awq,2051,2508,474,17,23.1,0.8,4,decde0542,1ec07f8c6
+2026-12-19,batch2,/power-local-llm/wechat-bot-local-llm-personal-assistant-2026,4241,5339,1401,303,33.0,7.1,4,b5d55559b,0e491e0d4
