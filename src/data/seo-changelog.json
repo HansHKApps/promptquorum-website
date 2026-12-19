@@ -113588,5 +113588,49 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "3fcba2af-a8ed-4b02-b03f-8c0beeccf45b",
+    "slug": "gguf-vs-gptq-vs-awq",
+    "date": "2026-12-19T19:33:27.853Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "GGUF runs on CPU and GPU via llama.cpp/Ollama; GPTQ and AWQ are GPU-focused formats for vLLM serving. Compare speed, quality, tools and commands.",
+        "new": "GGUF runs on CPU and GPU via llama.cpp/Ollama; AWQ and GPTQ are GPU formats for vLLM. Compare AWQ vs GPTQ, speed, quality, tools and commands."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "GGUF läuft auf CPU und GPU via llama.cpp/Ollama; GPTQ und AWQ sind GPU-orientierte Formate für vLLM. Vergleich von Geschwindigkeit, Qualität, Tools und Befehlen.",
+        "new": "GGUF läuft auf CPU und GPU via llama.cpp/Ollama; GPTQ und AWQ sind GPU-Formate für vLLM. Tempo, Qualität, Tools und Befehle im direkten Vergleich."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "2026年版 GGUF vs GPTQ vs AWQ 量子化 | Prompt Bites",
+        "new": "GGUF vs GPTQ vs AWQ 量子化比較"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "2026년 GGUF 대 GPTQ 대 AWQ 양자화 | Prompt Bites",
+        "new": "GGUF·GPTQ·AWQ 양자화 2026 | Prompt Bites"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "2026 年 GGUF 对比 GPTQ 对比 AWQ 量化 | Prompt Bites",
+        "new": "GGUF vs GPTQ vs AWQ 量化对比"
+      }
+    ],
+    "reason": "Full refresh: AWQ vs GPTQ section, file-size note, format FAQ, meta length fixes",
+    "queries": [
+      "awq vs gptq; gptq vs awq; gguf vs awq"
+    ],
+    "baseline": {
+      "position": 26.64,
+      "impressions": 549,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
