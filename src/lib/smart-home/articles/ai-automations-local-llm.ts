@@ -977,7 +977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Des Automatisations Maison Plus Intelligentes avec un LLM Local (2026)',
     seoTitle: 'Automatisation IA 2026 : LLM Local au-delà d\'IFTTT',
     intro:
-      'Un LLM local permet des automatisations maison conscientes du contexte décrites en langage naturel — au-delà des règles rigides si-ceci-alors-cela. Ce guide explique les limites de l\'automatisation par règles, ce qu\'ajoute un LLM, de vrais exemples d\'automatisations avec leurs prompts, l\'architecture et les garde-fous qui la gardent fiable, avec un modèle tournant en local, sans cloud pour celui-ci.',
+      'Un LLM local permet des automatisations maison conscientes du contexte décrites en langage naturel — au-delà des règles rigides si-ceci-alors-cela. Ce guide explique les limites de l\'automatisation par règles, ce qu\'ajoute un LLM, de vrais exemples d\'automatisations avec leurs prompts, l\'architecture et les garde-fous qui la gardent fiable, avec un modèle local, sans cloud.',
     metaDescription:
       'Automatisations maison IA 2026 : LLM local, règles en langage naturel, exemples avec leurs prompts et garde-fous. Dépasse le si-ceci-alors-cela.',
     twitterDescription:
@@ -994,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'automatisations llm local',
     ],
     leadAnswerBlock:
-      '**Un LLM local vous laisse écrire des automatisations comme des objectifs en langage naturel et raisonner sur le contexte — heure, présence et états de capteurs — au lieu de câbler des déclencheurs rigides.** Il tourne via Ollama et Home Assistant sur votre propre matériel, donc le modèle n\'a besoin d\'aucun cloud.',
+      '**Un LLM local vous laisse écrire des automatisations comme des objectifs en langage naturel et raisonner sur le contexte — heure, présence et états de capteurs — au lieu de câbler des déclencheurs rigides.** Il tourne via Ollama et Home Assistant sur votre propre matériel, sans cloud pour ce modèle.',
     quickAnswerTop: {
       fr: {
         question: 'Comment un LLM local améliore-t-il l\'automatisation de la maison ?',
