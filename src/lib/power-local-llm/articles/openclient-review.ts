@@ -335,7 +335,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-de.webp',
@@ -417,7 +417,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: 'Sie installieren die App wie jede andere und laden dann entweder unter Models ein Modell herunter oder tragen in den Einstellungen die Adresse Ihres Servers ein. Antworten auf dem Gerät entstehen dort; bei Serverantworten kommt es auf Ihren Server und jeden Cloud-Anbieter an, an den er weiterleitet.',
+            text: 'Sie installieren die App wie jede andere und laden dann entweder unter „Modelle“ ein Modell herunter oder tragen in den Einstellungen die Adresse Ihres Servers ein. Antworten auf dem Gerät entstehen dort; bei Serverantworten kommt es auf Ihren Server und jeden Cloud-Anbieter an, an den er weiterleitet.',
           },
         ],
         items: [
@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**Zwei Wege.** Apple Intelligence (die eingebauten Foundation Models von Apple) oder ein heruntergeladenes MLX-Modell auf unterstützten Apple-Chips.',
-          '**Einrichtung.** Unter Models den Bereich On Device öffnen, um Kompatibilität und Downloadgrößen zu sehen; Downloads lassen sich pausieren, fortsetzen und entfernen, ohne Chats zu verlieren.',
+          '**Einrichtung.** Unter „Modelle“ den Bereich „Auf dem Gerät“ öffnen, um Kompatibilität und Downloadgrößen zu sehen; Downloads lassen sich pausieren, fortsetzen und entfernen, ohne Chats zu verlieren.',
           '**Auswahl.** Ein Gerätemodell je Chat wählen oder als Standard setzen; vor dem Wechsel eines Geräte-Chats auf ein Servermodell fragt die App nach.',
           '**Werkzeuge.** Kompatible Modelle können offline Datum und Uhrzeit abfragen und das Gedächtnis nutzen; Server-Werkzeuge sind in Geräte-Chats standardmäßig aus.',
         ],
@@ -592,6 +592,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Was kostet OpenClient?',
             a: 'Die App ist kostenlos, alle Funktionen stehen ohne Zahlung bereit. Trinkgelder und monatliche oder jährliche Unterstützer-Abos sind freiwillig; Ihr Modellanbieter kann Nutzung berechnen.',
           },
+          {
+            q: 'Was tun, wenn das iPhone den Ollama-Server nicht erreicht?',
+            a: 'Ollama lauscht in der Voreinstellung nur auf 127.0.0.1, Port 11434, andere Geräte kommen daher nicht durch. Setzen Sie auf dem Rechner die Umgebungsvariable OLLAMA_HOST auf 0.0.0.0:11434, starten Sie Ollama neu und tragen Sie in der App statt localhost die IP-Adresse des Rechners samt /v1 ein. Damit erreichen auch andere Geräte im selben Netz den Server. Die lokale API verlangt keine Anmeldung: Geben Sie den Port deshalb nicht im Router ins Internet frei, sondern nutzen Sie unterwegs ein VPN wie Tailscale.',
+          },
+          {
+            q: 'Welche Geräte unterstützen Apple Intelligence, auch auf Deutsch?',
+            a: 'Apples Supportseite (geprüft am 19. Dezember 2026) nennt unter anderem iPhone 15 Pro und 15 Pro Max, iPhone Air, iPhone 16 und neuer, iPad mini ab A17 Pro sowie iPads und Macs ab M1; Deutsch gehört zu den unterstützten Sprachen. Die Qualität deutscher Antworten wurde für diese Rezension nicht getestet.',
+          },
         ],
       },
       verdict: {
@@ -608,6 +616,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[OpenClient-Website](https://www.arturocarreterocalvo.com/openclient-llm/) — Modelle auf dem Gerät, unterstützte Server und Preisangabe.',
           '[Datenschutzerklärung](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) und [Nutzungsbedingungen](https://www.arturocarreterocalvo.com/openclient-llm/terms) — Datenverarbeitung, Drittdienste und Käufe; beide Stand 14. Dezember 2026.',
           '[artcc/openclient-llm auf GitHub](https://github.com/artcc/openclient-llm) — README, Lizenz AGPL v3.0, Releases, Roadmap-Link und Mitwirkende.',
+          '[Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) und [API-Authentifizierung](https://docs.ollama.com/api/authentication) — voreingestellte Adresse, OLLAMA_HOST und lokale API ohne Anmeldung, geprüft am 19. Dezember 2026.',
+          '[Apple Support: Apple Intelligence verwenden](https://support.apple.com/de-de/121115) — unterstützte Geräte und Sprachen, geprüft am 19. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -1212,7 +1222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-ja.webp',
@@ -1292,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             type: 'plain-terms',
-            text: '通常のアプリと同じようにインストールし、Models画面でモデルをダウンロードするか、設定でサーバーのアドレスを入力します。端末上の回答は端末で生成され、サーバーの回答はサーバーと、その転送先のクラウド事業者に左右されます。',
+            text: '通常のアプリと同じようにインストールし、「モデル」画面でモデルをダウンロードするか、設定でサーバーのアドレスを入力します。端末上の回答は端末で生成され、サーバーの回答はサーバーと、その転送先のクラウド事業者に左右されます。',
           },
         ],
         items: [
@@ -1353,7 +1363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '**2つの方式。** Apple Intelligence（Apple内蔵のFoundation Models）か、対応するAppleシリコン上のダウンロードしたMLXモデル。',
-          '**設定。** ModelsのOn Deviceで対応状況とダウンロード容量を確認できます。チャットを失わずに一時停止、再開、削除が可能です。',
+          '**設定。** 「モデル」の「デバイス上」で対応状況とダウンロード容量を確認できます。チャットを失わずに一時停止、再開、削除が可能です。',
           '**選択。** チャットごとに端末モデルを選ぶか既定にできます。端末チャットをサーバーモデルに切り替える前には確認が表示されます。',
           '**ツール。** 対応モデルはオフラインで日時の確認とメモリ利用ができます。端末チャットではサーバーツールは初期状態でオフです。',
         ],
@@ -1467,6 +1477,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'OpenClientの料金はいくらですか？',
             a: 'アプリは無料で、支払わずに全機能を使えます。チップと月額・年額の支援サブスクリプションは任意です。モデル提供者が利用料を請求する場合があります。',
           },
+          {
+            q: 'iPhoneからOllamaサーバーに接続できないときは何を確認しますか？',
+            a: 'Ollamaは初期設定では127.0.0.1のポート11434でのみ待ち受けるため、他の端末からは接続できません。パソコン側で環境変数OLLAMA_HOSTを0.0.0.0:11434に設定してOllamaを再起動し、アプリにはlocalhostではなくそのパソコンのIPアドレスと/v1パスを入力してください。この設定では同じネットワーク内の他の端末からも接続できます。ローカルAPIには認証がないため、ルーターのポートをインターネットに開放せず、外出先からはTailscaleなどのVPN経由が安全です。',
+          },
+          {
+            q: 'Apple Intelligenceはどの端末と言語で使えますか？',
+            a: 'Appleのサポートページ（2026年12月19日確認）は、iPhone 15 ProとPro Max、iPhone Air、iPhone 16以降、A17 Pro以降のiPad mini、M1以降のiPadとMacなどを対応端末に挙げ、対応言語には日本語が含まれます。本レビューでは日本語の回答品質は検証していません。',
+          },
         ],
       },
       verdict: {
@@ -1483,6 +1501,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[OpenClient公式サイト](https://www.arturocarreterocalvo.com/openclient-llm/) — 端末上のモデル、対応サーバー、料金の説明。',
           '[プライバシーポリシー](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html)と[利用規約](https://www.arturocarreterocalvo.com/openclient-llm/terms) — データの扱い、外部サービス、購入（いずれも2026年12月14日付）。',
           '[GitHubのartcc/openclient-llm](https://github.com/artcc/openclient-llm) — README、AGPL v3.0ライセンス、リリース、ロードマップ、貢献者。',
+          '[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)と[API認証の説明](https://docs.ollama.com/api/authentication) — 初期の待ち受けアドレス、OLLAMA_HOST、ローカルAPIの認証（2026年12月19日確認）。',
+          '[Appleサポート：Apple Intelligenceを利用する方法](https://support.apple.com/ja-jp/121115) — 対応端末と言語（2026年12月19日確認）。',
         ],
       },
       relatedReading: {
@@ -2377,7 +2397,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-18',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/openclient-review-hero-ko.webp',
@@ -2632,6 +2652,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'OpenClient 비용은 얼마입니까?',
             a: '앱은 무료이며 결제 없이 모든 기능을 사용할 수 있습니다. 팁과 월간·연간 후원 구독은 선택 사항이고, 모델 제공업체가 사용료를 부과할 수 있습니다.',
           },
+          {
+            q: 'iPhone에서 Ollama 서버에 연결되지 않으면 무엇을 확인해야 합니까?',
+            a: 'Ollama는 기본 설정에서 127.0.0.1의 11434번 포트에서만 요청을 받으므로 다른 기기에서는 접속할 수 없습니다. 컴퓨터에서 환경 변수 OLLAMA_HOST를 0.0.0.0:11434로 설정해 Ollama를 다시 시작하고, 앱에는 localhost가 아니라 그 컴퓨터의 IP 주소와 /v1 경로를 입력하십시오. 이렇게 설정하면 같은 네트워크의 다른 기기도 접속할 수 있습니다. 로컬 API에는 인증이 없으므로 공유기 포트를 인터넷에 열지 말고, 외부에서는 Tailscale 같은 VPN을 사용하는 편이 안전합니다.',
+          },
+          {
+            q: 'OpenClient의 Apple Intelligence는 어떤 기기와 언어에서 쓸 수 있습니까?',
+            a: 'Apple 지원 문서(2026년 12월 19일 확인)는 iPhone 15 Pro와 15 Pro Max, iPhone Air, iPhone 16 이후 모델, A17 Pro 이상의 iPad mini, M1 이후 칩의 iPad와 Mac 등을 지원 기기로 안내하며, 지원 언어에는 한국어가 포함됩니다. OpenClient의 화면 언어에는 한국어가 표시되어 있지 않으며, 이 리뷰에서는 한국어 답변 품질을 시험하지 않았습니다.',
+          },
         ],
       },
       verdict: {
@@ -2648,6 +2676,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[OpenClient 웹사이트](https://www.arturocarreterocalvo.com/openclient-llm/) — 기기 내 모델, 지원 서버, 요금 안내.',
           '[개인정보 처리방침](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) 및 [이용 약관](https://www.arturocarreterocalvo.com/openclient-llm/terms) — 데이터 처리, 제3자 서비스, 구매. 모두 2026년 12월 14일자.',
           '[GitHub의 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 라이선스, 릴리스, 로드맵 링크, 기여자.',
+          '[Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) 및 [API 인증 문서](https://docs.ollama.com/api/authentication) — 기본 바인드 주소, OLLAMA_HOST, 로컬 API 인증. 2026년 12월 19일 확인.',
+          '[Apple 지원: Apple Intelligence 사용 방법](https://support.apple.com/ko-kr/121115) — 지원 기기와 언어. 2026년 12월 19일 확인.',
         ],
       },
       relatedReading: {

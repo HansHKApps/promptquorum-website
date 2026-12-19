@@ -859,3 +859,27 @@
 - [개인정보 처리방침](https://www.arturocarreterocalvo.com/openclient-llm/privacy.html) 및 [이용 약관](https://www.arturocarreterocalvo.com/openclient-llm/terms) — 데이터 처리, 제3자 서비스, 구매. 모두 2026년 12월 14일자.
 - [GitHub의 artcc/openclient-llm](https://github.com/artcc/openclient-llm) — README, AGPL v3.0 라이선스, 릴리스, 로드맵 링크, 기여자, 2026년 12월 18일 확인.
 - [Reins 리뷰](/ko/power-local-llm/reins-review) — 서버 모드와 기기 모드를 갖춘 iPhone, iPad, Mac 앱.
+
+## 2026-12-19 (vs origin/main)
+- Sie installieren die App wie jede andere und laden dann entweder unter „Modelle“ ein Modell herunter oder tragen in den Einstellungen die Adresse Ihres Servers ein. Antworten auf dem Gerät entstehen dort; bei Serverantworten kommt es auf Ihren Server und jeden Cloud-Anbieter an, an den er weiterleit
+- **Einrichtung.** Unter „Modelle“ den Bereich „Auf dem Gerät“ öffnen, um Kompatibilität und Downloadgrößen zu sehen; Downloads lassen sich pausieren, fortsetzen und entfernen, ohne Chats zu verlieren.
+- Was tun, wenn das iPhone den Ollama-Server nicht erreicht?
+- Ollama lauscht in der Voreinstellung nur auf 127.0.0.1, Port 11434, andere Geräte kommen daher nicht durch. Setzen Sie auf dem Rechner die Umgebungsvariable OLLAMA_HOST auf 0.0.0.0:11434, starten Sie Ollama neu und tragen Sie in der App statt localhost die IP-Adresse des Rechners samt /v1 ein. Damit
+- Welche Geräte unterstützen Apple Intelligence, auch auf Deutsch?
+- Apples Supportseite (geprüft am 19. Dezember 2026) nennt unter anderem iPhone 15 Pro und 15 Pro Max, iPhone Air, iPhone 16 und neuer, iPad mini ab A17 Pro sowie iPads und Macs ab M1; Deutsch gehört zu den unterstützten Sprachen. Die Qualität deutscher Antworten wurde für diese Rezension nicht getest
+- [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) und [API-Authentifizierung](https://docs.ollama.com/api/authentication) — voreingestellte Adresse, OLLAMA_HOST und lokale API ohne Anmeldung, geprüft am 19. Dezember 2026.
+- [Apple Support: Apple Intelligence verwenden](https://support.apple.com/de-de/121115) — unterstützte Geräte und Sprachen, geprüft am 19. Dezember 2026.
+- 通常のアプリと同じようにインストールし、「モデル」画面でモデルをダウンロードするか、設定でサーバーのアドレスを入力します。端末上の回答は端末で生成され、サーバーの回答はサーバーと、その転送先のクラウド事業者に左右されます。
+- **設定。** 「モデル」の「デバイス上」で対応状況とダウンロード容量を確認できます。チャットを失わずに一時停止、再開、削除が可能です。
+- iPhoneからOllamaサーバーに接続できないときは何を確認しますか？
+- Ollamaは初期設定では127.0.0.1のポート11434でのみ待ち受けるため、他の端末からは接続できません。パソコン側で環境変数OLLAMA_HOSTを0.0.0.0:11434に設定してOllamaを再起動し、アプリにはlocalhostではなくそのパソコンのIPアドレスと/v1パスを入力してください。この設定では同じネットワーク内の他の端末からも接続できます。ローカルAPIには認証がないため、ルーターのポートをインターネットに開放せず、外出先からはTailscaleなどのVPN経由が安全です。
+- Apple Intelligenceはどの端末と言語で使えますか？
+- Appleのサポートページ（2026年12月19日確認）は、iPhone 15 ProとPro Max、iPhone Air、iPhone 16以降、A17 Pro以降のiPad mini、M1以降のiPadとMacなどを対応端末に挙げ、対応言語には日本語が含まれます。本レビューでは日本語の回答品質は検証していません。
+- [OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx)と[API認証の説明](https://docs.ollama.com/api/authentication) — 初期の待ち受けアドレス、OLLAMA_HOST、ローカルAPIの認証（2026年12月19日確認）。
+- [Appleサポート：Apple Intelligenceを利用する方法](https://support.apple.com/ja-jp/121115) — 対応端末と言語（2026年12月19日確認）。
+- iPhone에서 Ollama 서버에 연결되지 않으면 무엇을 확인해야 합니까?
+- Ollama는 기본 설정에서 127.0.0.1의 11434번 포트에서만 요청을 받으므로 다른 기기에서는 접속할 수 없습니다. 컴퓨터에서 환경 변수 OLLAMA_HOST를 0.0.0.0:11434로 설정해 Ollama를 다시 시작하고, 앱에는 localhost가 아니라 그 컴퓨터의 IP 주소와 /v1 경로를 입력하십시오. 이렇게 설정하면 같은 네트워크의 다른 기기도 접속할 수 있습니다. 로컬 API에는 인증이 없으므로 공유기 포트를 인터넷에 열지 말고, 외부에서는 Tailscale 같은 VPN을 사용하는 편이 안전합니다.
+- OpenClient의 Apple Intelligence는 어떤 기기와 언어에서 쓸 수 있습니까?
+- Apple 지원 문서(2026년 12월 19일 확인)는 iPhone 15 Pro와 15 Pro Max, iPhone Air, iPhone 16 이후 모델, A17 Pro 이상의 iPad mini, M1 이후 칩의 iPad와 Mac 등을 지원 기기로 안내하며, 지원 언어에는 한국어가 포함됩니다. OpenClient의 화면 언어에는 한국어가 표시되어 있지 않으며, 이 리뷰에서는 한국어 답변 품질을 시험하지 않았습니다.
+- [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) 및 [API 인증 문서](https://docs.ollama.com/api/authentication) — 기본 바인드 주소, OLLAMA_HOST, 로컬 API 인증. 2026년 12월 19일 확인.
+- [Apple 지원: Apple Intelligence 사용 방법](https://support.apple.com/ko-kr/121115) — 지원 기기와 언어. 2026년 12월 19일 확인.
