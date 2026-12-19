@@ -16,6 +16,8 @@
 // RELEASES: GitHub release v1.1.1 published 2026-11-05; PyPI cocoindex 1.1.1 uploaded 2026-11-05 (requires Python >=3.11); repo pushed 2026-11-08.
 // Docs say Python 3.11 to 3.13 (the GitHub README badge still says 3.10-3.13; PyPI metadata says >=3.11 — docs value used).
 
+// Re-checked 2026-12-19: release v1.4.0 (2026-12-08), pushed_at 2026-12-17, license Apache-2.0, not archived; CocoIndex Plus still has no published price.
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -30,7 +32,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // open-source core; the separate CocoIndex Plus edition needs a license key
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // docs publish no RAM/VRAM floor for the framework; embedding/extraction models you pick decide it
-  stars: 11834, // github.com/cocoindex-io/cocoindex, GitHub API 2026-11-08
+  stars: 12062, // github.com/cocoindex-io/cocoindex, GitHub API 2026-12-19
   addedDate: '2026-11-08',
   status: 'listed',
   uses: ['build', 'docs'],
@@ -54,9 +56,9 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'cocoindex-review',
   pqReview: {
-    date: '2026-11-08',
-    version: '1.1.1',
-    versionSourceUrl: 'https://github.com/cocoindex-io/cocoindex/releases/tag/v1.1.1',
+    date: '2026-12-19',
+    version: '1.4.0',
+    versionSourceUrl: 'https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0',
   },
   // Comparison attributes: each value verified against the project's official docs on 2026-11-08; a missing key = not stated there, never false.
   // visualBuilder false: the docs describe only a declarative Python API and a CLI — no drag-and-drop editor.
@@ -67,7 +69,7 @@ export const app: ToolRecord = {
   //   separate CocoIndex Plus edition.
   compare: { visualBuilder: false, localLlm: true, multiVector: true },
   verdict: 'Best for Python developers who already run RAG or agent pipelines over changing files and want to re-embed only the changed parts, with Ollama or sentence-transformers keeping embeddings on the machine; it is a framework for building pipelines, not a chat app or model runtime, the open-source core needs Python 3.11 to 3.13 and some code, and PromptQuorum has not tested it.',
-  lastVerifiedDate: '2026-11-08',
-  lastUpstreamUpdate: '2026-11-08', // GitHub API: cocoindex-io/cocoindex pushed_at 2026-11-08T08:54Z (latest release v1.1.1 2026-11-05), read 2026-11-08
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-17', // GitHub API: cocoindex-io/cocoindex pushed_at 2026-12-17T13:57Z (latest release v1.4.0 2026-12-08), read 2026-12-19
   lastUpstreamUpdateSource: 'https://github.com/cocoindex-io/cocoindex',
 }
