@@ -12,7 +12,7 @@ export const app: ToolRecord = {
   slug: 'swiftlm',
   name: 'SwiftLM',
   categories: ['inference-engines'],
-  interfaces: ['cli', 'mobile'], // macOS server run from the command line; iOS via the bundled SwiftBuddy companion app, verified 2026-09-18
+  interfaces: ['cli', 'desktop', 'mobile'], // server from the command line; SwiftBuddy app for iOS and a macOS .dmg in Releases, verified 2026-12-19
   exposesApi: true, // seeded 2026-11-01 from the former `api-servers` category (taxonomy v2: API serving is a facet, not a category)
   locality: 'local',
   platforms: ['mac', 'ios'], // README: macOS 14.0+ server, plus an iOS/iPadOS SwiftBuddy app, verified 2026-09-18
@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   license: 'MIT', // verified 2026-09-18
   price: 'free',
   hardware: { ramGb: 6, vramGb: null, cpuOnly: false, variesByModel: true }, // README's smallest tested config is an iPhone 13 Pro with 6 GB RAM running SwiftBuddy; server-side MoE models scale far higher (20-55 GB+ unified memory), verified 2026-09-18
-  stars: 768, // github.com/SharpAI/SwiftLM, verified 2026-09-18
+  stars: 813, // github.com/SharpAI/SwiftLM, verified 2026-12-19
   addedDate: '2026-09-18',
   status: 'listed',
   uses: ['chat', 'serve'],
@@ -42,7 +42,7 @@ export const app: ToolRecord = {
   reviewSlug: 'swiftlm-review', // dedicated PromptQuorum review — added 2026-09-19
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { openaiApi: true, appleSilicon: true },
-  lastVerifiedDate: '2026-09-18',
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-19', // GitHub API (release b1057 / push), read 2026-12-19
   lastUpstreamUpdateSource: 'https://github.com/SharpAI/SwiftLM',
 }

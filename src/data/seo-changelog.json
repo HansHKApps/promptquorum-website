@@ -113336,5 +113336,94 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "3cbf7fe2-2dd0-4782-9d04-e589b749bc74",
+    "slug": "swiftlm-review",
+    "date": "2026-12-19T17:44:27.366Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "SwiftLM is a free, open-source, Python-free Swift MLX inference server for Apple Silicon with an iOS companion app. Verified facts, install steps, and comparisons for 2026.",
+        "new": "SwiftLM review: a free, open-source Swift LLM server for MLX models on Apple Silicon. Install steps, the Mac app, 32 GB results and an Ollama comparison."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "SwiftLM ist ein kostenloser, quelloffener, Python-freier Swift-MLX-Inferenzserver für Apple Silicon mit iOS-Begleit-App. Verifizierte Fakten, Installationsschritte und Vergleiche für 2026.",
+        "new": "SwiftLM Test: kostenloser Swift-LLM-Server für MLX-Modelle auf Apple Silicon. Installation, Mac-App, Werte mit 32 GB und Vergleich mit Ollama."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "SwiftLM est un serveur d\\'inférence MLX gratuit, open source et sans Python pour Apple Silicon, avec une application compagnon iOS. Faits vérifiés, étapes d\\'installation et comparaisons pour 2026.",
+        "new": "Avis SwiftLM : serveur LLM Swift gratuit pour modèles MLX sur Apple Silicon. Installation, app Mac, résultats avec 32 Go et comparaison avec Ollama."
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "SwiftLM Review 2026: Servidor MLX en Swift para Apple Silicon",
+        "new": "SwiftLM Review: servidor MLX en Swift para Apple Silicon"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "SwiftLM es un servidor de inferencia MLX en Swift, gratuito, de código abierto y sin Python, para Apple Silicon, con una app complementaria para iOS. Datos verificados, pasos de instalación y comparativas para 2026.",
+        "new": "SwiftLM review: servidor LLM en Swift gratuito para modelos MLX en Apple Silicon. Instalación, app para Mac, datos con 32 GB y comparativa con Ollama."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "SwiftLM é um servidor de inferência MLX gratuito, de código aberto e sem Python para Apple Silicon, com app complementar para iOS. Fatos verificados, passos de instalação e comparações para 2026.",
+        "new": "SwiftLM: servidor LLM em Swift gratuito para modelos MLX no Apple Silicon. Instalação, app para Mac, números com 32 GB e comparação com Ollama."
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "SwiftLMレビュー2026：Apple Silicon向けSwift MLXサーバー",
+        "new": "SwiftLMレビュー：Mac向けSwift MLXサーバー"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "SwiftLMは無料・オープンソースの、Python不要のSwift MLX推論サーバーで、Apple Silicon向けにiOSコンパニオンアプリを備える。2026年版の検証済み事実、インストール手順、比較を掲載。",
+        "new": "SwiftLMレビュー：Apple SiliconでMLXモデルを動かす無料のSwift製LLMサーバー。導入手順、Mac版アプリ、32GBでの実測値、Ollamaとの比較を解説します。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "SwiftLM 评测 2026：面向 Apple Silicon 的 Swift MLX 服务器",
+        "new": "SwiftLM 评测：Mac 上的 Swift MLX 服务器"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "SwiftLM 是一款免费、开源、无需 Python 的 Swift MLX 推理服务器，面向 Apple Silicon，配备 iOS 配套应用。提供 2026 年版经过核实的事实、安装步骤与对比。",
+        "new": "SwiftLM 评测：在 Apple Silicon 上运行 MLX 模型的免费 Swift LLM 服务器。安装步骤、Mac 版应用、32 GB 实测数据以及与 Ollama 的对比。"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "مراجعة SwiftLM 2026: خادم Swift MLX لأجهزة Apple Silicon",
+        "new": "مراجعة SwiftLM: خادم Swift MLX لأجهزة Apple Silicon"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "SwiftLM خادم استدلال Swift MLX مجاني ومفتوح المصدر وخالٍ من Python لأجهزة Apple Silicon، مع تطبيق مرافق لنظام iOS. حقائق موثّقة وخطوات تثبيت ومقارنات لعام 2026.",
+        "new": "مراجعة SwiftLM: خادم LLM مجاني بلغة Swift لنماذج MLX على Apple Silicon. خطوات التثبيت وتطبيق Mac ونتائج على 32 جيجابايت ومقارنة مع Ollama."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "SwiftLM 리뷰 2026: Apple Silicon용 Swift MLX 서버",
+        "new": "SwiftLM 리뷰: Apple Silicon Swift MLX 서버"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "SwiftLM은 무료 오픈소스이며 Python이 필요 없는 Swift MLX 추론 서버로, Apple Silicon용이며 iOS 동반 앱을 제공합니다. 2026년 기준 검증된 사실, 설치 단계, 비교 정보를 담았습니다.",
+        "new": "SwiftLM 리뷰: Apple Silicon에서 MLX 모델을 실행하는 무료 Swift LLM 서버. 설치 방법, Mac 앱, 32GB 실측치, Ollama 비교를 정리했습니다."
+      }
+    ],
+    "reason": "Full refresh: macOS SwiftBuddy, Ollama corrections, four FAQs, descriptions rewritten, shorter titles",
+    "queries": [
+      "swift llm; mlx-swift-lm; swiftlm"
+    ],
+    "baseline": {
+      "position": 12.19,
+      "impressions": 562,
+      "clicks": 3,
+      "ctr": 0.005338078291814947,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
