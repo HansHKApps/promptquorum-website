@@ -8,11 +8,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/gguf-vs-gptq-vs-awq-overview-hero-en.webp',
     title: 'GGUF vs GPTQ vs AWQ: Differences, Speed and Which to Use',
     seoTitle: 'GGUF vs GPTQ vs AWQ Quantization 2026 | Prompt Bites',
-    metaDescription: 'GGUF runs on CPU and GPU via llama.cpp/Ollama; GPTQ and AWQ are GPU-focused formats for vLLM serving. Compare speed, quality, tools and commands.',
+    metaDescription: 'GGUF runs on CPU and GPU via llama.cpp/Ollama; AWQ and GPTQ are GPU formats for vLLM. Compare AWQ vs GPTQ, speed, quality, tools and commands.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-17',
+    next_refresh_due: '2027-06-19',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
@@ -23,6 +23,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     toc: [
       { label: 'Best Pick: GGUF for Local Use, AWQ for Production Serving', anchor: '#best-pick' },
       { label: 'GGUF vs GPTQ vs AWQ at a Glance', anchor: '#comparison' },
+      { label: "AWQ vs GPTQ: What Actually Differs", anchor: '#gptq-vs-awq' },
       { label: 'How Each Format Works and Who Maintains It', anchor: '#formats' },
       { label: 'Speed and Quality Depend on the Kernel', anchor: '#speed' },
       { label: 'Which Format to Pick for Your Setup', anchor: '#choose' },
@@ -39,7 +40,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'GPTQ: GPU-focused, calibration-based post-training quantization — an early standard for efficient 4-bit serving.',
           'AWQ (Activation-aware Weight Quantization): GPU-focused, generally better quality-per-bit than GPTQ, common in vLLM production serving.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -72,12 +73,30 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Choose GGUF if you\'re running Ollama, LM Studio, or llama.cpp locally — it is the one of the three built for CPU and partial-offload use (GPTQ/AWQ CPU kernels exist, for example in GPTQModel, but are not the common path). Choose GPTQ only if you\'re working with an existing pipeline or tool (like older ExLlama setups) that specifically expects it. Choose AWQ if you\'re deploying to a production GPU-serving stack (vLLM) and want generally more quality per bit among the GPU-focused options.',
           'All three represent the same underlying model at reduced precision — the format determines which tools can load it and how gracefully it handles GPU-memory shortfalls, not the model\'s underlying capability.',
+          "The bit number in a name is not the exact file size. llama.cpp's <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">quantize README</a> lists Llama 3.1 8B at Q4_K_M with 4.89 bits per weight (4.58 GiB), and it quantizes the output layer unless you pass <code>--leave-output-tensor</code>. The llm-compressor AWQ and GPTQ examples keep that output layer (<code>lm_head</code>) unquantized, so compare actual file sizes rather than labels.",
         ],
         columns: ['Format', 'Runs on', 'Typical bits', 'Main tools', 'Best for'],
         rows: [
           { 'Format': 'GGUF', 'Runs on': 'CPU, GPU or both', 'Typical bits': '2–8 bit', 'Main tools': 'llama.cpp, Ollama, LM Studio', 'Best for': 'Local use' },
           { 'Format': 'GPTQ', 'Runs on': 'Mainly GPU', 'Typical bits': '4 bit (3–8)', 'Main tools': 'vLLM, ExLlama', 'Best for': 'Existing GPU pipelines' },
           { 'Format': 'AWQ', 'Runs on': 'Mainly GPU', 'Typical bits': '4 bit', 'Main tools': 'vLLM, Transformers', 'Best for': 'GPU serving' },
+        ],
+      },
+      gptqVsAwq: {
+        id: 'gptq-vs-awq',
+        title: "AWQ vs GPTQ: What Actually Differs",
+        content: [
+          "<strong>AWQ and GPTQ both store weights in 4 bit and both use calibration data; they differ in how they limit the rounding error.</strong> GPTQ works through the model layer by layer and compensates the error as it goes. AWQ first rescales the weights that matter most for activations, then rounds. You can create either with <a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llm-compressor (GPTQ example)</a> or its <a href=\"https://github.com/vllm-project/llm-compressor/tree/main/examples/awq\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">AWQ recipe</a>; GPTQModel is another route for GPTQ.",
+          "On hardware, the <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM compatibility table</a> shows one clear difference: NVIDIA Volta cards can run GPTQ but not AWQ. vLLM reads the method from the model's own configuration, so the <code>--quantization</code> flag in the commands below is optional.",
+        ],
+        columns: ["Point", "GPTQ", "AWQ"],
+        rows: [
+          { "Point": "Method", "GPTQ": "Compensates error per layer", "AWQ": "Rescales salient weights first" },
+          { "Point": "Calibration data", "GPTQ": "Yes", "AWQ": "Yes" },
+          { "Point": "vLLM on NVIDIA Volta", "GPTQ": "Supported", "AWQ": "Not supported" },
+          { "Point": "vLLM on Turing to Hopper", "GPTQ": "Supported", "AWQ": "Supported" },
+          { "Point": "vLLM on AMD GPUs", "GPTQ": "Not supported", "AWQ": "Not supported" },
+          { "Point": "vLLM on x86 CPUs", "GPTQ": "Supported", "AWQ": "Supported" },
         ],
       },
       formats: {
@@ -98,6 +117,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>The same AWQ or GPTQ file can be much slower or faster depending on the GPU kernel that runs it.</strong> One third-party vLLM benchmark (Qwen2.5-32B on an NVIDIA H200) reports AWQ on its default kernel running slower than FP16 and AWQ and GPTQ with the Marlin kernel running faster (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> reports the same kernel gap.',
           'Quality loss at 4 bit is small but measurable, and results differ by model and test. One published HumanEval comparison on Qwen2.5-32B put AWQ at 51.8% against 56.1% for FP16, with GPTQ at 46.3% (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Treat such numbers as directional and test on your own model and task.',
           'GGUF files can be loaded by vLLM, but the <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLM documentation</a> describes that support as highly experimental and under-optimized. For GGUF, use llama.cpp, Ollama or LM Studio.',
+          "vLLM has since moved GGUF support into a separate package, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, which you install before serving a GGUF file.",
         ],
       },
       choose: {
@@ -168,6 +188,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Which format has the lowest latency in production?',
             a: 'On NVIDIA GPUs, AWQ or GPTQ served by vLLM with Marlin kernels is the usual low-latency setup. Latency depends on batch size and hardware, so measure with your own traffic.',
           },
+          {
+            q: "What about EXL2, EXL3, MLX and FP8?",
+            a: "They are further options. EXL2 and EXL3 are GPU formats of the ExLlama project; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> describes EXL3 as based on the QTIP method. MLX is Apple's framework for Apple Silicon, and LM Studio offers MLX models there. FP8 is an 8-bit format that the <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM table</a> lists for NVIDIA Ada and Hopper and for AMD GPUs.",
+          },
         ],
       },
       related: {
@@ -190,9 +214,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'GGUF مقابل GPTQ مقابل AWQ للتكميم 2026 | Prompt Bites',
     metaDescription: 'يعمل GGUF على CPU وGPU عبر llama.cpp/Ollama، أما GPTQ وAWQ فتنسيقان موجَّهان أساسًا لـ GPU لخدمة vLLM. قارن السرعة والجودة والأدوات والأوامر.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-17',
+    next_refresh_due: '2027-06-19',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
@@ -203,6 +227,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     toc: [
       { label: 'أفضل اختيار: GGUF للاستخدام المحلي، وAWQ للتقديم الإنتاجي', anchor: '#best-pick' },
       { label: 'GGUF مقابل GPTQ مقابل AWQ بلمحة', anchor: '#comparison' },
+      { label: "AWQ مقابل GPTQ: ما الفرق فعلياً", anchor: '#gptq-vs-awq' },
       { label: 'كيف يعمل كل تنسيق ومن يصونه', anchor: '#formats' },
       { label: 'السرعة والجودة تعتمدان على النواة', anchor: '#speed' },
       { label: 'أي تنسيق تختار لإعدادك', anchor: '#choose' },
@@ -219,7 +244,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'GPTQ: موجَّه أساسًا لـ GPU، تكميم بعد التدريب يعتمد على المعايرة — معيار مبكر للتقديم الفعال بـ4-بت.',
           'AWQ (تكميم الأوزان الواعي بالتنشيط): موجَّه أساسًا لـ GPU، جودة أفضل عمومًا لكل بت من GPTQ، شائع في تقديم vLLM الإنتاجي.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -252,12 +277,30 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'اختر GGUF إذا كنت تشغّل Ollama أو LM Studio أو llama.cpp محليًا — إنه الأنسب من الثلاثة للتشغيل على CPU والتفريغ الجزئي (توجد نوى CPU لـ GPTQ/AWQ، مثلًا في GPTQModel، لكنها ليست المسار الشائع). اختر GPTQ فقط إذا كنت تعمل مع خط أنابيب أو أداة موجودة (مثل إعدادات ExLlama القديمة) تتوقعه تحديدًا. اختر AWQ إذا كنت تنشر على مكدس تقديم GPU إنتاجي (vLLM) وتريد جودة أعلى عمومًا لكل بت بين الخيارين الموجَّهين لـ GPU.',
           'تمثل الأنواع الثلاثة نفس النموذج الأساسي بدقة مخفضة — التنسيق يحدد أي الأدوات يمكنها تحميله وكيف يتعامل بسلاسة مع نقص ذاكرة GPU، وليس قدرة النموذج الأساسية.',
+          "لا يدل عدد البتات في الاسم على حجم الملف بدقة. يذكر <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ملف README الخاص بالتكميم في llama.cpp</a> أن Llama 3.1 8B بصيغة Q4_K_M يستخدم 4.89 بت لكل وزن (4.58 GiB)، وأن طبقة الإخراج تُكمَّم أيضاً ما لم تمرّر <code>--leave-output-tensor</code>. أما مثالا AWQ وGPTQ في llm-compressor فيتركان طبقة الإخراج (<code>lm_head</code>) دون تكميم، لذا قارن أحجام الملفات الفعلية لا التسميات.",
         ],
         columns: ['التنسيق', 'يعمل على', 'البتات المعتادة', 'الأدوات الرئيسية', 'الأنسب لـ'],
         rows: [
           { 'التنسيق': 'GGUF', 'يعمل على': 'CPU أو GPU أو كلاهما', 'البتات المعتادة': '2–8 بت', 'الأدوات الرئيسية': 'llama.cpp وOllama وLM Studio', 'الأنسب لـ': 'الاستخدام المحلي' },
           { 'التنسيق': 'GPTQ', 'يعمل على': 'غالبًا GPU', 'البتات المعتادة': '4 بت (3–8)', 'الأدوات الرئيسية': 'vLLM وExLlama', 'الأنسب لـ': 'خطوط GPU القائمة' },
           { 'التنسيق': 'AWQ', 'يعمل على': 'غالبًا GPU', 'البتات المعتادة': '4 بت', 'الأدوات الرئيسية': 'vLLM وTransformers', 'الأنسب لـ': 'التقديم على GPU' },
+        ],
+      },
+      gptqVsAwq: {
+        id: 'gptq-vs-awq',
+        title: "AWQ مقابل GPTQ: ما الذي يختلف فعلياً",
+        content: [
+          "<strong>يخزّن كل من AWQ وGPTQ الأوزان بدقة 4 بت ويستخدمان بيانات معايرة، ويختلفان في طريقة الحد من خطأ التقريب.</strong> يعالج GPTQ النموذج طبقة بعد طبقة ويعوّض الخطأ أثناء ذلك. أما AWQ فيعيد أولاً ضبط مقياس الأوزان الأهم للتنشيطات ثم يقرّب. يمكنك إنشاء أي منهما باستخدام llm-compressor (<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">مثال GPTQ</a>، <a href=\"https://github.com/vllm-project/llm-compressor/tree/main/examples/awq\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">وصفة AWQ</a>)، وتُعد GPTQModel طريقة أخرى لإنشاء GPTQ.",
+          "على مستوى العتاد، يُظهر <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">جدول التوافق في vLLM</a> فرقاً واضحاً: بطاقات NVIDIA Volta تشغّل GPTQ لكنها لا تشغّل AWQ. يقرأ vLLM طريقة التكميم من إعدادات النموذج نفسه، لذا فإن الخيار <code>--quantization</code> في الأوامر أدناه اختياري.",
+        ],
+        columns: ["الجانب", "GPTQ", "AWQ"],
+        rows: [
+          { "الجانب": "الطريقة", "GPTQ": "تعويض الخطأ لكل طبقة", "AWQ": "ضبط الأوزان المهمة أولاً" },
+          { "الجانب": "بيانات المعايرة", "GPTQ": "نعم", "AWQ": "نعم" },
+          { "الجانب": "vLLM على NVIDIA Volta", "GPTQ": "مدعوم", "AWQ": "غير مدعوم" },
+          { "الجانب": "vLLM من Turing إلى Hopper", "GPTQ": "مدعوم", "AWQ": "مدعوم" },
+          { "الجانب": "vLLM على معالجات AMD الرسومية", "GPTQ": "غير مدعوم", "AWQ": "غير مدعوم" },
+          { "الجانب": "vLLM على معالجات x86", "GPTQ": "مدعوم", "AWQ": "مدعوم" },
         ],
       },
       formats: {
@@ -278,6 +321,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>قد يكون ملف AWQ أو GPTQ نفسه أبطأ بكثير أو أسرع بحسب نواة GPU التي تشغّله.</strong> يفيد اختبار أداء واحد من جهة خارجية على vLLM (نموذج Qwen2.5-32B على NVIDIA H200) بأن AWQ بالنواة الافتراضية أبطأ من FP16، وبأن AWQ وGPTQ مع نواة Marlin أسرع (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>)؛ وتفيد <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> بالفجوة نفسها بين النواتين.',
           'فقدان الجودة عند 4 بت صغير لكنه قابل للقياس، ويختلف باختلاف النموذج والاختبار. في مقارنة HumanEval منشورة على Qwen2.5-32B سجّلت AWQ نسبة 51.8% مقابل 56.1% لـ FP16، وسجّلت GPTQ نسبة 46.3% (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). تعامل مع هذه الأرقام كمؤشر فقط، واختبر على نموذجك ومهمتك.',
           'يستطيع vLLM تحميل ملفات GGUF، لكن <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">وثائق vLLM</a> تصف هذا الدعم بأنه تجريبي للغاية وغير محسَّن بالكامل. مع GGUF استخدم llama.cpp أو Ollama أو LM Studio.',
+          "نقل vLLM لاحقاً دعم GGUF إلى حزمة منفصلة هي <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>، ويجب تثبيتها قبل تقديم ملف GGUF.",
         ],
       },
       choose: {
@@ -348,6 +392,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'أي تنسيق يمنح أقل زمن استجابة في الإنتاج؟',
             a: 'على وحدات NVIDIA، يُعدّ AWQ أو GPTQ مع vLLM ونوى Marlin الإعداد المعتاد لزمن الاستجابة المنخفض. يعتمد الزمن على حجم الدفعة والعتاد؛ قِس بحركة المرور الخاصة بك.',
           },
+          {
+            q: "ماذا عن EXL2 وEXL3 وMLX وFP8؟",
+            a: "هذه خيارات إضافية. EXL2 وEXL3 صيغتان للمعالجات الرسومية من مشروع ExLlama، ويصف <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> صيغة EXL3 بأنها مبنية على طريقة QTIP. أما MLX فهو إطار عمل من Apple لشرائح Apple Silicon، ويوفّر LM Studio نماذج MLX عليها. وFP8 صيغة بدقة 8 بت يدرجها <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">جدول vLLM</a> لبطاقات NVIDIA Ada وHopper وكذلك لمعالجات AMD الرسومية.",
+          },
         ],
       },
       related: {
@@ -368,11 +416,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/gguf-vs-gptq-vs-awq-overview-hero-de.webp',
     title: 'GGUF vs. GPTQ vs. AWQ: Unterschiede, Geschwindigkeit und Auswahl',
     seoTitle: 'GGUF vs. GPTQ vs. AWQ Quantisierung 2026 | Prompt Bites',
-    metaDescription: 'GGUF läuft auf CPU und GPU via llama.cpp/Ollama; GPTQ und AWQ sind GPU-orientierte Formate für vLLM. Vergleich von Geschwindigkeit, Qualität, Tools und Befehlen.',
+    metaDescription: 'GGUF läuft auf CPU und GPU via llama.cpp/Ollama; GPTQ und AWQ sind GPU-Formate für vLLM. Tempo, Qualität, Tools und Befehle im direkten Vergleich.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-17',
+    next_refresh_due: '2027-06-19',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
@@ -383,6 +431,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     toc: [
       { label: 'Beste Wahl: GGUF für lokale Nutzung, AWQ für Produktions-Serving', anchor: '#best-pick' },
       { label: 'GGUF vs. GPTQ vs. AWQ auf einen Blick', anchor: '#comparison' },
+      { label: "AWQ vs GPTQ: Der eigentliche Unterschied", anchor: '#gptq-vs-awq' },
       { label: 'So funktionieren die Formate und wer sie pflegt', anchor: '#formats' },
       { label: 'Geschwindigkeit und Qualität hängen vom Kernel ab', anchor: '#speed' },
       { label: 'Welches Format zu Ihrem Setup passt', anchor: '#choose' },
@@ -399,7 +448,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'GPTQ: GPU-orientiert, kalibrierungsbasierte Post-Training-Quantisierung — ein früher Standard für effizientes 4-Bit-Serving.',
           'AWQ (Activation-aware Weight Quantization): GPU-orientiert, im Allgemeinen bessere Qualität pro Bit als GPTQ, verbreitet im vLLM-Produktions-Serving.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -432,12 +481,30 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Wählen Sie GGUF, wenn Sie Ollama, LM Studio oder llama.cpp lokal betreiben — es ist das Format der drei, das für CPU-Betrieb und flexibles Teil-Offload ausgelegt ist (CPU-Kernel für GPTQ/AWQ gibt es z. B. in GPTQModel, sie sind aber nicht der übliche Weg). Wählen Sie GPTQ nur, wenn Sie mit einer bestehenden Pipeline oder einem Tool arbeiten (wie älteren ExLlama-Setups), das dies speziell erwartet. Wählen Sie AWQ, wenn Sie auf einen Produktions-GPU-Serving-Stack (vLLM) deployen und im Allgemeinen mehr Qualität pro Bit unter den GPU-orientierten Optionen wollen.',
           'Alle drei repräsentieren dasselbe zugrunde liegende Modell bei reduzierter Präzision — das Format bestimmt, welche Tools es laden können und wie elegant es mit GPU-Speicherengpässen umgeht, nicht die zugrunde liegende Fähigkeit des Modells.',
+          "Die Bitzahl im Namen verrät nicht die genaue Dateigröße. Das <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">Quantisierungs-README von llama.cpp</a> nennt für Llama 3.1 8B in Q4_K_M 4,89 Bit je Gewicht (4,58 GiB), und die Ausgabeschicht wird mitquantisiert, sofern Sie nicht <code>--leave-output-tensor</code> angeben. Die AWQ- und GPTQ-Beispiele von llm-compressor lassen diese Ausgabeschicht (<code>lm_head</code>) unquantisiert. Vergleichen Sie daher die tatsächlichen Dateigrößen, nicht die Bezeichnungen.",
         ],
         columns: ['Format', 'Läuft auf', 'Typische Bits', 'Haupt-Tools', 'Am besten für'],
         rows: [
           { 'Format': 'GGUF', 'Läuft auf': 'CPU, GPU oder beides', 'Typische Bits': '2–8 Bit', 'Haupt-Tools': 'llama.cpp, Ollama, LM Studio', 'Am besten für': 'Lokale Nutzung' },
           { 'Format': 'GPTQ', 'Läuft auf': 'Hauptsächlich GPU', 'Typische Bits': '4 Bit (3–8)', 'Haupt-Tools': 'vLLM, ExLlama', 'Am besten für': 'Bestehende GPU-Pipelines' },
           { 'Format': 'AWQ', 'Läuft auf': 'Hauptsächlich GPU', 'Typische Bits': '4 Bit', 'Haupt-Tools': 'vLLM, Transformers', 'Am besten für': 'GPU-Serving' },
+        ],
+      },
+      gptqVsAwq: {
+        id: 'gptq-vs-awq',
+        title: "AWQ vs GPTQ: Der eigentliche Unterschied",
+        content: [
+          "<strong>AWQ und GPTQ speichern die Gewichte beide in 4 Bit und nutzen beide Kalibrierungsdaten; sie unterscheiden sich darin, wie sie den Rundungsfehler begrenzen.</strong> GPTQ arbeitet das Modell Schicht für Schicht ab und gleicht den Fehler dabei aus. AWQ skaliert zuerst die Gewichte neu, die für die Aktivierungen am wichtigsten sind, und rundet dann. Beide lassen sich mit llm-compressor erzeugen (<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">GPTQ-Beispiel</a>, <a href=\"https://github.com/vllm-project/llm-compressor/tree/main/examples/awq\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">AWQ-Rezept</a>); für GPTQ ist GPTQModel ein weiterer Weg.",
+          "Bei der Hardware zeigt die <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">Kompatibilitätstabelle von vLLM</a> einen klaren Unterschied: NVIDIA-Volta-Karten können GPTQ ausführen, AWQ aber nicht. vLLM liest das Verfahren aus der Konfiguration des Modells, die Option <code>--quantization</code> in den Befehlen unten ist also optional.",
+        ],
+        columns: ["Merkmal", "GPTQ", "AWQ"],
+        rows: [
+          { "Merkmal": "Verfahren", "GPTQ": "Gleicht Fehler je Schicht aus", "AWQ": "Skaliert wichtige Gewichte vorab" },
+          { "Merkmal": "Kalibrierungsdaten", "GPTQ": "Ja", "AWQ": "Ja" },
+          { "Merkmal": "vLLM auf NVIDIA Volta", "GPTQ": "Unterstützt", "AWQ": "Nicht unterstützt" },
+          { "Merkmal": "vLLM auf Turing bis Hopper", "GPTQ": "Unterstützt", "AWQ": "Unterstützt" },
+          { "Merkmal": "vLLM auf AMD-GPUs", "GPTQ": "Nicht unterstützt", "AWQ": "Nicht unterstützt" },
+          { "Merkmal": "vLLM auf x86-CPUs", "GPTQ": "Unterstützt", "AWQ": "Unterstützt" },
         ],
       },
       formats: {
@@ -458,6 +525,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Dieselbe AWQ- oder GPTQ-Datei kann je nach GPU-Kernel deutlich langsamer oder schneller laufen.</strong> Ein Drittanbieter-Benchmark mit vLLM (Qwen2.5-32B auf einer NVIDIA H200) berichtet, dass AWQ mit dem Standard-Kernel langsamer als FP16 läuft, AWQ und GPTQ mit dem Marlin-Kernel dagegen schneller (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> berichtet dieselbe Kernel-Lücke.',
           'Der Qualitätsverlust bei 4 Bit ist klein, aber messbar und hängt von Modell und Test ab. Ein veröffentlichter HumanEval-Vergleich mit Qwen2.5-32B nannte für AWQ 51,8 % gegenüber 56,1 % für FP16, für GPTQ 46,3 % (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Verstehen Sie solche Zahlen als Richtwerte und testen Sie mit Ihrem eigenen Modell und Ihrer Aufgabe.',
           'GGUF-Dateien lassen sich in vLLM laden, doch die <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLM-Dokumentation</a> beschreibt diese Unterstützung als hochgradig experimentell und nicht optimiert. Nutzen Sie für GGUF llama.cpp, Ollama oder LM Studio.',
+          "Inzwischen hat vLLM die GGUF-Unterstützung in ein eigenes Paket ausgelagert, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>. Installieren Sie es, bevor Sie eine GGUF-Datei bereitstellen.",
         ],
       },
       choose: {
@@ -528,6 +596,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Welches Format hat in der Produktion die geringste Latenz?',
             a: 'Auf NVIDIA-GPUs ist AWQ oder GPTQ mit vLLM und Marlin-Kernels das übliche Setup für niedrige Latenz. Die Latenz hängt von Batchgröße und Hardware ab; messen Sie mit Ihrem eigenen Traffic.',
           },
+          {
+            q: "Was ist mit EXL2, EXL3, MLX und FP8?",
+            a: "Das sind weitere Möglichkeiten. EXL2 und EXL3 sind GPU-Formate aus dem ExLlama-Projekt; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> beschreibt EXL3 als auf dem Verfahren QTIP aufbauend. MLX ist Apples Framework für Apple Silicon, und LM Studio bietet dort MLX-Modelle an. FP8 ist ein 8-Bit-Format, das die <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM-Tabelle</a> für NVIDIA Ada und Hopper sowie für AMD-GPUs aufführt.",
+          },
         ],
       },
       related: {
@@ -550,9 +622,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'GGUF vs GPTQ vs AWQ Cuantización 2026 | Prompt Bites',
     metaDescription: 'GGUF corre en CPU y GPU con llama.cpp/Ollama; GPTQ y AWQ son formatos orientados a GPU para vLLM. Compara velocidad, calidad, herramientas y comandos.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-17',
+    next_refresh_due: '2027-06-19',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
@@ -563,6 +635,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     toc: [
       { label: 'Mejor Opción: GGUF para Uso Local, AWQ para Servicio en Producción', anchor: '#best-pick' },
       { label: 'GGUF vs GPTQ vs AWQ de un Vistazo', anchor: '#comparison' },
+      { label: "AWQ vs GPTQ: en qué se diferencian", anchor: '#gptq-vs-awq' },
       { label: 'Cómo funciona cada formato y quién lo mantiene', anchor: '#formats' },
       { label: 'La velocidad y la calidad dependen del kernel', anchor: '#speed' },
       { label: 'Qué formato elegir según tu configuración', anchor: '#choose' },
@@ -579,7 +652,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'GPTQ: orientado a GPU, cuantización post-entrenamiento basada en calibración — un estándar temprano para servicio eficiente en 4 bits.',
           'AWQ (Cuantización de Pesos Consciente de la Activación): orientado a GPU, generalmente mejor calidad por bit que GPTQ, común en servicio de producción vLLM.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -612,12 +685,30 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Elige GGUF si ejecutas Ollama, LM Studio o llama.cpp localmente — es el formato de los tres pensado para CPU y descarga parcial (existen kernels de CPU para GPTQ/AWQ, por ejemplo en GPTQModel, pero no son la vía habitual). Elige GPTQ solo si trabajas con una canalización o herramienta existente (como configuraciones de ExLlama más antiguas) que lo espera específicamente. Elige AWQ si despliegas en una pila de servicio de producción en GPU (vLLM) y quieres, en general, más calidad por bit entre las opciones orientadas a GPU.',
           'Los tres representan el mismo modelo subyacente con precisión reducida — el formato determina qué herramientas pueden cargarlo y cuán elegantemente maneja las carencias de memoria de GPU, no la capacidad subyacente del modelo.',
+          "El número de bits del nombre no indica el tamaño exacto del archivo. El <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">README de cuantización de llama.cpp</a> da para Llama 3.1 8B en Q4_K_M 4,89 bits por peso (4,58 GiB), y también cuantiza la capa de salida salvo que uses <code>--leave-output-tensor</code>. Los ejemplos de AWQ y GPTQ de llm-compressor dejan esa capa (<code>lm_head</code>) sin cuantizar, así que compara los tamaños reales y no las etiquetas.",
         ],
         columns: ['Formato', 'Corre en', 'Bits típicos', 'Herramientas', 'Ideal para'],
         rows: [
           { 'Formato': 'GGUF', 'Corre en': 'CPU, GPU o ambos', 'Bits típicos': '2–8 bits', 'Herramientas': 'llama.cpp, Ollama, LM Studio', 'Ideal para': 'Uso local' },
           { 'Formato': 'GPTQ', 'Corre en': 'Sobre todo GPU', 'Bits típicos': '4 bits (3–8)', 'Herramientas': 'vLLM, ExLlama', 'Ideal para': 'Pipelines GPU existentes' },
           { 'Formato': 'AWQ', 'Corre en': 'Sobre todo GPU', 'Bits típicos': '4 bits', 'Herramientas': 'vLLM, Transformers', 'Ideal para': 'Serving en GPU' },
+        ],
+      },
+      gptqVsAwq: {
+        id: 'gptq-vs-awq',
+        title: "AWQ vs GPTQ: en qué se diferencian de verdad",
+        content: [
+          "<strong>AWQ y GPTQ guardan los pesos en 4 bits y ambos usan datos de calibración; se diferencian en cómo limitan el error de redondeo.</strong> GPTQ recorre el modelo capa por capa y compensa el error sobre la marcha. AWQ primero reescala los pesos más importantes para las activaciones y después redondea. Puedes crear cualquiera de los dos con llm-compressor (<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ejemplo de GPTQ</a>, <a href=\"https://github.com/vllm-project/llm-compressor/tree/main/examples/awq\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">receta de AWQ</a>); GPTQModel es otra vía para GPTQ.",
+          "En cuanto al hardware, la <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tabla de compatibilidad de vLLM</a> muestra una diferencia clara: las tarjetas NVIDIA Volta pueden ejecutar GPTQ, pero no AWQ. vLLM lee el método en la configuración del propio modelo, así que la opción <code>--quantization</code> de los comandos de abajo es opcional.",
+        ],
+        columns: ["Aspecto", "GPTQ", "AWQ"],
+        rows: [
+          { "Aspecto": "Método", "GPTQ": "Compensa el error por capa", "AWQ": "Reescala antes los pesos clave" },
+          { "Aspecto": "Datos de calibración", "GPTQ": "Sí", "AWQ": "Sí" },
+          { "Aspecto": "vLLM en NVIDIA Volta", "GPTQ": "Compatible", "AWQ": "No compatible" },
+          { "Aspecto": "vLLM de Turing a Hopper", "GPTQ": "Compatible", "AWQ": "Compatible" },
+          { "Aspecto": "vLLM en GPU AMD", "GPTQ": "No compatible", "AWQ": "No compatible" },
+          { "Aspecto": "vLLM en CPU x86", "GPTQ": "Compatible", "AWQ": "Compatible" },
         ],
       },
       formats: {
@@ -638,6 +729,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>El mismo archivo AWQ o GPTQ puede ser mucho más lento o más rápido según el kernel de GPU que lo ejecute.</strong> Un benchmark de terceros con vLLM (Qwen2.5-32B en una NVIDIA H200) indica que AWQ con el kernel por defecto va más lento que FP16, y que AWQ y GPTQ con el kernel Marlin van más rápido (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> indica la misma brecha entre kernels.',
           'La pérdida de calidad a 4 bits es pequeña pero medible y varía según el modelo y la prueba. Una comparación HumanEval publicada con Qwen2.5-32B dio 51,8 % a AWQ frente a 56,1 % de FP16, y 46,3 % a GPTQ (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Toma estas cifras como orientativas y prueba con tu modelo y tu tarea.',
           'vLLM puede cargar archivos GGUF, pero la <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">documentación de vLLM</a> describe ese soporte como muy experimental y poco optimizado. Para GGUF usa llama.cpp, Ollama o LM Studio.',
+          "Desde entonces, vLLM ha trasladado el soporte de GGUF a un paquete aparte, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, que debes instalar antes de servir un archivo GGUF.",
         ],
       },
       choose: {
@@ -708,6 +800,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '¿Qué formato tiene menor latencia en producción?',
             a: 'En GPU NVIDIA, AWQ o GPTQ servidos con vLLM y kernels Marlin es la configuración habitual de baja latencia. La latencia depende del tamaño de lote y del hardware; mide con tu propio tráfico.',
           },
+          {
+            q: "¿Y EXL2, EXL3, MLX y FP8?",
+            a: "Son otras opciones. EXL2 y EXL3 son formatos para GPU del proyecto ExLlama; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> describe EXL3 como basado en el método QTIP. MLX es el framework de Apple para Apple Silicon, y LM Studio ofrece ahí modelos MLX. FP8 es un formato de 8 bits que la <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tabla de vLLM</a> recoge para NVIDIA Ada y Hopper y para GPU AMD.",
+          },
         ],
       },
       related: {
@@ -730,9 +826,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'GGUF vs GPTQ vs AWQ : quantification 2026 | Prompt Bites',
     metaDescription: 'GGUF tourne sur CPU et GPU via llama.cpp/Ollama ; GPTQ et AWQ sont des formats orientés GPU pour vLLM. Comparez vitesse, qualité, outils et commandes.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-17',
+    next_refresh_due: '2027-06-19',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
@@ -743,6 +839,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     toc: [
       { label: 'Meilleur choix : GGUF en local, AWQ pour la production', anchor: '#best-pick' },
       { label: 'GGUF vs GPTQ vs AWQ en un coup d\'œil', anchor: '#comparison' },
+      { label: "AWQ vs GPTQ : ce qui diffère vraiment", anchor: '#gptq-vs-awq' },
       { label: 'Fonctionnement des formats et suivi des projets', anchor: '#formats' },
       { label: 'Vitesse et qualité dépendent du noyau', anchor: '#speed' },
       { label: 'Quel format choisir selon votre configuration', anchor: '#choose' },
@@ -759,7 +856,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'GPTQ : orienté GPU, quantification post-entraînement basée sur un calibrage — un des premiers standards pour un déploiement 4-bit efficace.',
           'AWQ (Activation-aware Weight Quantization) : orienté GPU, généralement meilleur rapport qualité/bit que GPTQ, courant dans les déploiements de production vLLM.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -792,12 +889,30 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Choisissez GGUF si vous utilisez Ollama, LM Studio ou llama.cpp en local — c\'est celui des trois conçu pour le CPU et le déchargement partiel (des noyaux CPU pour GPTQ/AWQ existent, par exemple dans GPTQModel, mais ce n\'est pas la voie courante). Choisissez GPTQ uniquement si vous travaillez avec un pipeline ou un outil existant (comme d\'anciennes configurations ExLlama) qui l\'exige spécifiquement. Choisissez AWQ si vous déployez sur une pile de production GPU (vLLM) et souhaitez, en général, plus de qualité par bit parmi les options orientées GPU.',
           'Les trois formats représentent le même modèle sous-jacent à précision réduite — le format détermine quels outils peuvent le charger et la manière dont il gère les manques de mémoire GPU, pas les capacités intrinsèques du modèle.',
+          "Le nombre de bits du nom ne donne pas la taille exacte du fichier. Le <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">README de quantification de llama.cpp</a> indique pour Llama 3.1 8B en Q4_K_M 4,89 bits par poids (4,58 GiB), et la couche de sortie est aussi quantifiée sauf si vous passez <code>--leave-output-tensor</code>. Les exemples AWQ et GPTQ de llm-compressor laissent cette couche (<code>lm_head</code>) non quantifiée : comparez donc les tailles réelles plutôt que les étiquettes.",
         ],
         columns: ['Format', 'Tourne sur', 'Bits typiques', 'Outils principaux', 'Idéal pour'],
         rows: [
           { 'Format': 'GGUF', 'Tourne sur': 'CPU, GPU ou les deux', 'Bits typiques': '2–8 bits', 'Outils principaux': 'llama.cpp, Ollama, LM Studio', 'Idéal pour': 'Usage local' },
           { 'Format': 'GPTQ', 'Tourne sur': 'Surtout GPU', 'Bits typiques': '4 bits (3–8)', 'Outils principaux': 'vLLM, ExLlama', 'Idéal pour': 'Pipelines GPU existants' },
           { 'Format': 'AWQ', 'Tourne sur': 'Surtout GPU', 'Bits typiques': '4 bits', 'Outils principaux': 'vLLM, Transformers', 'Idéal pour': 'Serving GPU' },
+        ],
+      },
+      gptqVsAwq: {
+        id: 'gptq-vs-awq',
+        title: "AWQ vs GPTQ : ce qui diffère vraiment",
+        content: [
+          "<strong>AWQ et GPTQ stockent tous deux les poids sur 4 bits et utilisent des données de calibration ; ils diffèrent par la façon de limiter l'erreur d'arrondi.</strong> GPTQ parcourt le modèle couche par couche et compense l'erreur au fur et à mesure. AWQ redimensionne d'abord les poids les plus importants pour les activations, puis arrondit. Vous pouvez créer l'un ou l'autre avec llm-compressor (<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">exemple GPTQ</a>, <a href=\"https://github.com/vllm-project/llm-compressor/tree/main/examples/awq\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">recette AWQ</a>) ; GPTQModel est une autre voie pour GPTQ.",
+          "Côté matériel, le <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tableau de compatibilité de vLLM</a> montre une différence nette : les cartes NVIDIA Volta exécutent GPTQ, mais pas AWQ. vLLM lit la méthode dans la configuration du modèle, l'option <code>--quantization</code> des commandes ci-dessous est donc facultative.",
+        ],
+        columns: ["Critère", "GPTQ", "AWQ"],
+        rows: [
+          { "Critère": "Méthode", "GPTQ": "Compense l'erreur par couche", "AWQ": "Redimensionne les poids clés" },
+          { "Critère": "Données de calibration", "GPTQ": "Oui", "AWQ": "Oui" },
+          { "Critère": "vLLM sur NVIDIA Volta", "GPTQ": "Pris en charge", "AWQ": "Non pris en charge" },
+          { "Critère": "vLLM de Turing à Hopper", "GPTQ": "Pris en charge", "AWQ": "Pris en charge" },
+          { "Critère": "vLLM sur GPU AMD", "GPTQ": "Non pris en charge", "AWQ": "Non pris en charge" },
+          { "Critère": "vLLM sur CPU x86", "GPTQ": "Pris en charge", "AWQ": "Pris en charge" },
         ],
       },
       formats: {
@@ -818,6 +933,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>Un même fichier AWQ ou GPTQ peut être bien plus lent ou plus rapide selon le noyau GPU qui l\'exécute.</strong> Un benchmark tiers sous vLLM (Qwen2.5-32B sur un NVIDIA H200) indique qu\'AWQ avec le noyau par défaut est plus lent que FP16, alors qu\'AWQ et GPTQ avec le noyau Marlin sont plus rapides (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>) ; <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> signale le même écart entre noyaux.',
           'La perte de qualité à 4 bits est faible mais mesurable, et varie selon le modèle et le test. Une comparaison HumanEval publiée sur Qwen2.5-32B donne 51,8 % pour AWQ contre 56,1 % pour FP16, et 46,3 % pour GPTQ (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Considérez ces chiffres comme indicatifs et testez sur votre modèle et votre tâche.',
           'vLLM peut charger des fichiers GGUF, mais la <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">documentation de vLLM</a> décrit ce support comme très expérimental et peu optimisé. Pour GGUF, utilisez llama.cpp, Ollama ou LM Studio.',
+          "Depuis, vLLM a déplacé la prise en charge de GGUF dans un paquet séparé, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, à installer avant de servir un fichier GGUF.",
         ],
       },
       choose: {
@@ -888,6 +1004,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Quel format offre la latence la plus faible en production ?',
             a: 'Sur GPU NVIDIA, AWQ ou GPTQ servi par vLLM avec noyaux Marlin est la configuration usuelle à faible latence. La latence dépend de la taille de lot et du matériel ; mesurez avec votre propre trafic.',
           },
+          {
+            q: "Et EXL2, EXL3, MLX et FP8 ?",
+            a: "Ce sont d'autres options. EXL2 et EXL3 sont des formats GPU du projet ExLlama ; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> décrit EXL3 comme fondé sur la méthode QTIP. MLX est le framework d'Apple pour Apple Silicon, et LM Studio y propose des modèles MLX. FP8 est un format 8 bits que le <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tableau de vLLM</a> indique pour NVIDIA Ada et Hopper ainsi que pour les GPU AMD.",
+          },
         ],
       },
       related: {
@@ -907,12 +1027,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quantization & VRAM',
     heroImage: '/images/gguf-vs-gptq-vs-awq-overview-hero-ja.webp',
     title: 'GGUF vs GPTQ vs AWQ: 違い・速度・選び方',
-    seoTitle: '2026年版 GGUF vs GPTQ vs AWQ 量子化 | Prompt Bites',
+    seoTitle: 'GGUF vs GPTQ vs AWQ 量子化比較',
     metaDescription: 'GGUFはllama.cpp/OllamaでCPUとGPUの両方で動作。GPTQとAWQはvLLM向けのGPU中心の形式です。速度・品質・ツール・コマンドを比較します。',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-17',
+    next_refresh_due: '2027-06-19',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
@@ -923,6 +1043,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     toc: [
       { label: 'ベストピック: ローカル用にGGUF、本番サービング用にAWQ', anchor: '#best-pick' },
       { label: '一目でわかるGGUF vs GPTQ vs AWQ', anchor: '#comparison' },
+      { label: "AWQとGPTQの違い", anchor: '#gptq-vs-awq' },
       { label: '各フォーマットの仕組みとメンテナンス状況', anchor: '#formats' },
       { label: '速度と品質はカーネルに左右される', anchor: '#speed' },
       { label: '環境別の選び方', anchor: '#choose' },
@@ -939,7 +1060,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'GPTQ: GPU中心、キャリブレーションベースのトレーニング後量子化 — 効率的な4ビットサービングの初期標準。',
           'AWQ(Activation-aware Weight Quantization): GPU中心、一般にGPTQよりビットあたりの品質が優れ、vLLMの本番サービングで一般的。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -972,12 +1093,30 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Ollama、LM Studio、あるいはllama.cppをローカルで動かしているならGGUFを選んでください — 3つの中でCPUでの利用と部分オフロード向けに作られたフォーマットです（GPTQ/AWQ向けのCPUカーネルは、たとえばGPTQModelに存在しますが、一般的な経路ではありません）。既存のパイプラインやツール(古いExLlamaセットアップなど)がそれを特に想定している場合にのみGPTQを選んでください。本番のGPUサービングスタック(vLLM)にデプロイし、GPU中心のオプションの中で一般にビットあたりの品質が高いものが欲しいならAWQを選んでください。',
           '3つとも同じ元のモデルを低精度で表現しており、フォーマットが決めるのはどのツールがそれを読み込めるか、GPUメモリ不足をどれだけうまく扱うかであって、モデル本来の能力ではありません。',
+          "名前のビット数は、ファイルサイズを正確に表すものではありません。<a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llama.cppの量子化README</a>では、Llama 3.1 8BのQ4_K_Mは重みあたり4.89ビット（4.58 GiB）です。また、<code>--leave-output-tensor</code>を指定しない限り出力層も量子化されます。llm-compressorのAWQとGPTQの例では出力層（<code>lm_head</code>）を量子化しないため、ラベルではなく実際のファイルサイズを比べてください。",
         ],
         columns: ['形式', '動作環境', '一般的なビット数', '主なツール', '向いている用途'],
         rows: [
           { '形式': 'GGUF', '動作環境': 'CPU、GPU、または両方', '一般的なビット数': '2〜8ビット', '主なツール': 'llama.cpp、Ollama、LM Studio', '向いている用途': 'ローカル利用' },
           { '形式': 'GPTQ', '動作環境': 'GPU中心', '一般的なビット数': '4ビット(3〜8)', '主なツール': 'vLLM、ExLlama', '向いている用途': '既存のGPUパイプライン' },
           { '形式': 'AWQ', '動作環境': 'GPU中心', '一般的なビット数': '4ビット', '主なツール': 'vLLM、Transformers', '向いている用途': 'GPUサービング' },
+        ],
+      },
+      gptqVsAwq: {
+        id: 'gptq-vs-awq',
+        title: "AWQとGPTQは何が違うのか",
+        content: [
+          "<strong>AWQとGPTQはどちらも重みを4ビットで保存し、キャリブレーションデータを使います。違いは丸め誤差の抑え方です。</strong>GPTQはモデルを層ごとに処理しながら誤差を補正します。AWQは活性化への影響が大きい重みを先にスケーリングしてから丸めます。どちらもllm-compressorで作成できます（<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">GPTQの例</a>、<a href=\"https://github.com/vllm-project/llm-compressor/tree/main/examples/awq\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">AWQのレシピ</a>）。GPTQはGPTQModelでも作成できます。",
+          "ハードウェアでは、<a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLMの対応表</a>にはっきりした違いがあります。NVIDIAのVolta世代はGPTQを実行できますが、AWQは実行できません。vLLMはモデル自体の設定から量子化方式を読み取るため、下のコマンドの<code>--quantization</code>は省略できます。",
+        ],
+        columns: ["項目", "GPTQ", "AWQ"],
+        rows: [
+          { "項目": "方式", "GPTQ": "層ごとに誤差を補正", "AWQ": "重要な重みを先にスケーリング" },
+          { "項目": "キャリブレーションデータ", "GPTQ": "必要", "AWQ": "必要" },
+          { "項目": "NVIDIA VoltaのvLLM", "GPTQ": "対応", "AWQ": "非対応" },
+          { "項目": "Turing〜HopperのvLLM", "GPTQ": "対応", "AWQ": "対応" },
+          { "項目": "AMD GPUのvLLM", "GPTQ": "非対応", "AWQ": "非対応" },
+          { "項目": "x86 CPUのvLLM", "GPTQ": "対応", "AWQ": "対応" },
         ],
       },
       formats: {
@@ -998,6 +1137,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>同じAWQまたはGPTQファイルでも、実行するGPUカーネルによって速度が大きく変わります。</strong>第三者のvLLMベンチマークの1件（NVIDIA H200上のQwen2.5-32B）では、デフォルトカーネルのAWQはFP16より遅く、MarlinカーネルのAWQとGPTQは高速だったと報告されています(<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>)。<a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a>も同じカーネル間の差を報告しています。',
           '4ビットでの品質低下は小さいものの測定可能で、モデルやテストによって異なります。Qwen2.5-32Bで公開されているHumanEvalの比較では、AWQが51.8%、FP16が56.1%、GPTQが46.3%でした(<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>)。こうした数値は目安として扱い、自分のモデルとタスクで検証してください。',
           'vLLMはGGUFファイルを読み込めますが、<a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLMのドキュメント</a>ではそのサポートは非常に実験的で最適化が不十分とされています。GGUFにはllama.cpp、Ollama、LM Studioを使ってください。',
+          "その後、vLLMのGGUF対応は別パッケージの<a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>に移されました。GGUFファイルを配信する前にインストールしてください。",
         ],
       },
       choose: {
@@ -1068,6 +1208,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '本番で最も低レイテンシなのはどの形式ですか?',
             a: 'NVIDIA GPUでは、vLLMとMarlinカーネルで提供するAWQまたはGPTQが一般的な低レイテンシ構成です。レイテンシはバッチサイズとハードウェアに依存するため、自分のトラフィックで測定してください。',
           },
+          {
+            q: "EXL2、EXL3、MLX、FP8はどうですか？",
+            a: "これらも選択肢です。EXL2とEXL3はExLlamaプロジェクトのGPU向け形式で、<a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a>はEXL3をQTIPという手法に基づくと説明しています。MLXはApple Silicon向けのAppleのフレームワークで、LM Studioでは同環境でMLXモデルを利用できます。FP8は8ビット形式で、<a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLMの表</a>ではNVIDIAのAdaとHopper、およびAMD GPUが対応とされています。",
+          },
         ],
       },
       related: {
@@ -1087,12 +1231,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quantization & VRAM',
     heroImage: '/images/gguf-vs-gptq-vs-awq-overview-hero-ko.webp',
     title: 'GGUF 대 GPTQ 대 AWQ: 차이, 속도, 선택 기준',
-    seoTitle: '2026년 GGUF 대 GPTQ 대 AWQ 양자화 | Prompt Bites',
+    seoTitle: 'GGUF·GPTQ·AWQ 양자화 2026 | Prompt Bites',
     metaDescription: 'GGUF는 llama.cpp/Ollama로 CPU와 GPU에서 실행되고, GPTQ와 AWQ는 vLLM용 GPU 중심 형식입니다. 속도, 품질, 도구, 명령어를 비교합니다.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-17',
+    next_refresh_due: '2027-06-19',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
@@ -1103,6 +1247,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     toc: [
       { label: '최적의 선택: 로컬 사용에는 GGUF, 프로덕션 서빙에는 AWQ', anchor: '#best-pick' },
       { label: '한눈에 보는 GGUF 대 GPTQ 대 AWQ', anchor: '#comparison' },
+      { label: "AWQ와 GPTQ의 차이", anchor: '#gptq-vs-awq' },
       { label: '각 형식의 원리와 유지보수 상태', anchor: '#formats' },
       { label: '속도와 품질은 커널에 좌우된다', anchor: '#speed' },
       { label: '환경별 형식 선택', anchor: '#choose' },
@@ -1119,7 +1264,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'GPTQ: GPU 중심, 캘리브레이션 기반 사후 훈련 양자화 — 효율적인 4비트 서빙의 초기 표준입니다.',
           'AWQ(활성화 인식 가중치 양자화): GPU 중심으로 일반적으로 GPTQ보다 비트당 품질이 우수하며 vLLM 프로덕션 서빙에서 흔합니다.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1152,12 +1297,30 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Ollama, LM Studio, 또는 llama.cpp를 로컬로 실행한다면 GGUF를 선택하십시오 — 세 형식 중 CPU 사용과 부분 오프로드를 염두에 두고 만들어진 형식입니다(GPTQ/AWQ용 CPU 커널은 예를 들어 GPTQModel에 있지만 일반적인 경로는 아닙니다). 특별히 이를 기대하는 기존 파이프라인이나 도구(구형 ExLlama 설정 같은)로 작업하는 경우에만 GPTQ를 선택하십시오. 프로덕션 GPU 서빙 스택(vLLM)에 배포하며 GPU 중심 옵션 중 일반적으로 비트당 품질이 더 높은 쪽을 원한다면 AWQ를 선택하십시오.',
           '세 형식 모두 동일한 기본 모델을 감소된 정밀도로 나타냅니다 — 형식이 결정하는 것은 어떤 도구가 이를 로드할 수 있는지와 GPU 메모리 부족을 얼마나 우아하게 처리하는지이지, 모델의 근본적인 성능이 아닙니다.',
+          "이름의 비트 수가 정확한 파일 크기를 뜻하지는 않습니다. <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llama.cpp 양자화 README</a>에 따르면 Llama 3.1 8B의 Q4_K_M은 가중치당 4.89비트(4.58 GiB)이며, <code>--leave-output-tensor</code>를 지정하지 않으면 출력 레이어도 양자화됩니다. llm-compressor의 AWQ·GPTQ 예제는 이 출력 레이어(<code>lm_head</code>)를 양자화하지 않으므로, 표기 대신 실제 파일 크기를 비교하시기 바랍니다.",
         ],
         columns: ['형식', '실행 환경', '일반 비트', '주요 도구', '적합한 용도'],
         rows: [
           { '형식': 'GGUF', '실행 환경': 'CPU, GPU 또는 둘 다', '일반 비트': '2–8비트', '주요 도구': 'llama.cpp, Ollama, LM Studio', '적합한 용도': '로컬 사용' },
           { '형식': 'GPTQ', '실행 환경': '주로 GPU', '일반 비트': '4비트(3–8)', '주요 도구': 'vLLM, ExLlama', '적합한 용도': '기존 GPU 파이프라인' },
           { '형식': 'AWQ', '실행 환경': '주로 GPU', '일반 비트': '4비트', '주요 도구': 'vLLM, Transformers', '적합한 용도': 'GPU 서빙' },
+        ],
+      },
+      gptqVsAwq: {
+        id: 'gptq-vs-awq',
+        title: "AWQ와 GPTQ는 실제로 무엇이 다른가",
+        content: [
+          "<strong>AWQ와 GPTQ는 모두 가중치를 4비트로 저장하고 보정(calibration) 데이터를 사용합니다. 차이는 반올림 오차를 줄이는 방식에 있습니다.</strong> GPTQ는 모델을 레이어별로 처리하면서 오차를 보정합니다. AWQ는 활성화에 가장 중요한 가중치를 먼저 스케일링한 다음 반올림합니다. 두 형식 모두 llm-compressor로 만들 수 있습니다(<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">GPTQ 예제</a>, <a href=\"https://github.com/vllm-project/llm-compressor/tree/main/examples/awq\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">AWQ 레시피</a>). GPTQ는 GPTQModel로도 만들 수 있습니다.",
+          "하드웨어 측면에서는 <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM 호환성 표</a>에 분명한 차이가 있습니다. NVIDIA Volta 카드는 GPTQ를 실행할 수 있지만 AWQ는 실행할 수 없습니다. vLLM은 모델 자체 설정에서 양자화 방식을 읽으므로 아래 명령의 <code>--quantization</code> 옵션은 생략할 수 있습니다.",
+        ],
+        columns: ["항목", "GPTQ", "AWQ"],
+        rows: [
+          { "항목": "방식", "GPTQ": "레이어별 오차 보정", "AWQ": "중요 가중치를 먼저 스케일링" },
+          { "항목": "보정 데이터", "GPTQ": "필요", "AWQ": "필요" },
+          { "항목": "NVIDIA Volta의 vLLM", "GPTQ": "지원", "AWQ": "미지원" },
+          { "항목": "Turing~Hopper의 vLLM", "GPTQ": "지원", "AWQ": "지원" },
+          { "항목": "AMD GPU의 vLLM", "GPTQ": "미지원", "AWQ": "미지원" },
+          { "항목": "x86 CPU의 vLLM", "GPTQ": "지원", "AWQ": "지원" },
         ],
       },
       formats: {
@@ -1178,6 +1341,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>같은 AWQ나 GPTQ 파일도 실행하는 GPU 커널에 따라 속도가 크게 달라질 수 있습니다.</strong> 서드파티 vLLM 벤치마크 한 건(NVIDIA H200의 Qwen2.5-32B)에 따르면 기본 커널의 AWQ는 FP16보다 느렸고, Marlin 커널을 쓴 AWQ와 GPTQ는 더 빨랐다고 합니다(<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a>도 같은 커널 간 차이를 보고합니다.',
           '4비트에서의 품질 손실은 작지만 측정 가능하며, 모델과 테스트에 따라 다릅니다. Qwen2.5-32B에 대한 공개된 HumanEval 비교에서는 AWQ가 51.8%, FP16이 56.1%, GPTQ가 46.3%였습니다(<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). 이런 수치는 참고용으로만 보고, 자신의 모델과 작업으로 테스트하세요.',
           'vLLM은 GGUF 파일을 로드할 수 있지만, <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLM 문서</a>는 그 지원을 매우 실험적이며 최적화가 덜 되어 있다고 설명합니다. GGUF에는 llama.cpp, Ollama, LM Studio를 사용하세요.',
+          "이후 vLLM은 GGUF 지원을 별도 패키지인 <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>으로 옮겼습니다. GGUF 파일을 서빙하기 전에 이 플러그인을 설치해야 합니다.",
         ],
       },
       choose: {
@@ -1248,6 +1412,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: '프로덕션에서 지연 시간이 가장 낮은 형식은 무엇인가요?',
             a: 'NVIDIA GPU에서는 vLLM과 Marlin 커널로 서빙하는 AWQ 또는 GPTQ가 일반적인 저지연 구성입니다. 지연 시간은 배치 크기와 하드웨어에 따라 달라지므로 자신의 트래픽으로 측정하세요.',
           },
+          {
+            q: "EXL2, EXL3, MLX, FP8은 어떻습니까?",
+            a: "이들도 선택지입니다. EXL2와 EXL3는 ExLlama 프로젝트의 GPU용 형식이며, <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a>는 EXL3가 QTIP 방식에 기반한다고 설명합니다. MLX는 Apple Silicon을 위한 Apple의 프레임워크이고, LM Studio는 해당 환경에서 MLX 모델을 제공합니다. FP8은 8비트 형식으로, <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM 표</a>에는 NVIDIA Ada와 Hopper, AMD GPU가 지원 대상으로 올라 있습니다.",
+          },
         ],
       },
       related: {
@@ -1270,9 +1438,9 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'GGUF vs GPTQ vs AWQ Quantização 2026',
     metaDescription: 'GGUF roda em CPU e GPU via llama.cpp/Ollama; GPTQ e AWQ são formatos voltados a GPU para vLLM. Compare velocidade, qualidade, ferramentas e comandos.',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-17',
+    next_refresh_due: '2027-06-19',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
@@ -1283,6 +1451,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     toc: [
       { label: 'Melhor Escolha: GGUF para Uso Local, AWQ para Servir em Produção', anchor: '#best-pick' },
       { label: 'GGUF vs GPTQ vs AWQ em Resumo', anchor: '#comparison' },
+      { label: "AWQ vs GPTQ: o que realmente muda", anchor: '#gptq-vs-awq' },
       { label: 'Como cada formato funciona e quem o mantém', anchor: '#formats' },
       { label: 'Velocidade e qualidade dependem do kernel', anchor: '#speed' },
       { label: 'Qual formato escolher para o seu setup', anchor: '#choose' },
@@ -1299,7 +1468,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'GPTQ: voltado a GPU, quantização pós-treinamento baseada em calibração — um padrão inicial para servir eficiente em 4 bits.',
           'AWQ (Quantização de Peso Consciente da Ativação): voltado a GPU, geralmente melhor qualidade-por-bit que o GPTQ, comum em servir em produção com vLLM.',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1332,12 +1501,30 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           'Escolha GGUF se você está rodando Ollama, LM Studio ou llama.cpp localmente — é o formato dos três pensado para CPU e offload parcial (existem kernels de CPU para GPTQ/AWQ, por exemplo no GPTQModel, mas não são o caminho comum). Escolha GPTQ apenas se você estiver trabalhando com um pipeline ou ferramenta existente (como configurações antigas do ExLlama) que especificamente o exige. Escolha AWQ se você está implantando em uma pilha de servir em produção com GPU (vLLM) e quer, em geral, mais qualidade por bit entre as opções voltadas a GPU.',
           'Os três representam o mesmo modelo subjacente em precisão reduzida — o formato determina quais ferramentas conseguem carregá-lo e quão graciosamente ele lida com déficits de memória de GPU, não a capacidade subjacente do modelo.',
+          "O número de bits no nome não indica o tamanho exato do arquivo. O <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">README de quantização do llama.cpp</a> informa para o Llama 3.1 8B em Q4_K_M 4,89 bits por peso (4,58 GiB), e a camada de saída também é quantizada, a menos que você passe <code>--leave-output-tensor</code>. Os exemplos de AWQ e GPTQ do llm-compressor deixam essa camada (<code>lm_head</code>) sem quantização, portanto compare os tamanhos reais, não os rótulos.",
         ],
         columns: ['Formato', 'Roda em', 'Bits típicos', 'Ferramentas', 'Ideal para'],
         rows: [
           { 'Formato': 'GGUF', 'Roda em': 'CPU, GPU ou ambos', 'Bits típicos': '2–8 bits', 'Ferramentas': 'llama.cpp, Ollama, LM Studio', 'Ideal para': 'Uso local' },
           { 'Formato': 'GPTQ', 'Roda em': 'Principalmente GPU', 'Bits típicos': '4 bits (3–8)', 'Ferramentas': 'vLLM, ExLlama', 'Ideal para': 'Pipelines GPU existentes' },
           { 'Formato': 'AWQ', 'Roda em': 'Principalmente GPU', 'Bits típicos': '4 bits', 'Ferramentas': 'vLLM, Transformers', 'Ideal para': 'Serving em GPU' },
+        ],
+      },
+      gptqVsAwq: {
+        id: 'gptq-vs-awq',
+        title: "AWQ vs GPTQ: o que realmente muda",
+        content: [
+          "<strong>AWQ e GPTQ armazenam os pesos em 4 bits e ambos usam dados de calibração; a diferença está em como limitam o erro de arredondamento.</strong> O GPTQ percorre o modelo camada por camada e compensa o erro ao longo do caminho. O AWQ primeiro reescala os pesos mais importantes para as ativações e depois arredonda. Você pode criar qualquer um dos dois com o llm-compressor (<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">exemplo de GPTQ</a>, <a href=\"https://github.com/vllm-project/llm-compressor/tree/main/examples/awq\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">receita de AWQ</a>); o GPTQModel é outro caminho para GPTQ.",
+          "Em hardware, a <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tabela de compatibilidade do vLLM</a> mostra uma diferença clara: placas NVIDIA Volta executam GPTQ, mas não AWQ. O vLLM lê o método na configuração do próprio modelo, então a opção <code>--quantization</code> nos comandos abaixo é opcional.",
+        ],
+        columns: ["Critério", "GPTQ", "AWQ"],
+        rows: [
+          { "Critério": "Método", "GPTQ": "Compensa o erro por camada", "AWQ": "Reescala antes os pesos-chave" },
+          { "Critério": "Dados de calibração", "GPTQ": "Sim", "AWQ": "Sim" },
+          { "Critério": "vLLM em NVIDIA Volta", "GPTQ": "Compatível", "AWQ": "Não compatível" },
+          { "Critério": "vLLM de Turing a Hopper", "GPTQ": "Compatível", "AWQ": "Compatível" },
+          { "Critério": "vLLM em GPUs AMD", "GPTQ": "Não compatível", "AWQ": "Não compatível" },
+          { "Critério": "vLLM em CPUs x86", "GPTQ": "Compatível", "AWQ": "Compatível" },
         ],
       },
       formats: {
@@ -1358,6 +1545,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>O mesmo arquivo AWQ ou GPTQ pode ser bem mais lento ou mais rápido conforme o kernel de GPU que o executa.</strong> Um benchmark de terceiros com vLLM (Qwen2.5-32B em uma NVIDIA H200) relata que o AWQ com o kernel padrão roda mais devagar que FP16, e que AWQ e GPTQ com o kernel Marlin rodam mais rápido (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>); a <a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> relata a mesma diferença entre kernels.',
           'A perda de qualidade em 4 bits é pequena, mas mensurável, e varia conforme o modelo e o teste. Uma comparação HumanEval publicada com Qwen2.5-32B deu 51,8% para AWQ contra 56,1% do FP16, e 46,3% para GPTQ (<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>). Trate esses números como indicativos e teste com seu modelo e sua tarefa.',
           'O vLLM consegue carregar arquivos GGUF, mas a <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">documentação do vLLM</a> descreve esse suporte como altamente experimental e pouco otimizado. Para GGUF, use llama.cpp, Ollama ou LM Studio.',
+          "Desde então, o vLLM moveu o suporte a GGUF para um pacote separado, o <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, que você instala antes de servir um arquivo GGUF.",
         ],
       },
       choose: {
@@ -1428,6 +1616,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Qual formato tem a menor latência em produção?',
             a: 'Em GPUs NVIDIA, AWQ ou GPTQ servidos pelo vLLM com kernels Marlin é a configuração usual de baixa latência. A latência depende do tamanho do lote e do hardware; meça com o seu próprio tráfego.',
           },
+          {
+            q: "E quanto a EXL2, EXL3, MLX e FP8?",
+            a: "São outras opções. EXL2 e EXL3 são formatos para GPU do projeto ExLlama; o <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> descreve o EXL3 como baseado no método QTIP. MLX é o framework da Apple para Apple Silicon, e o LM Studio oferece modelos MLX nessa plataforma. FP8 é um formato de 8 bits que a <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tabela do vLLM</a> lista para NVIDIA Ada e Hopper e para GPUs AMD.",
+          },
         ],
       },
       related: {
@@ -1447,12 +1639,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Quantization & VRAM',
     heroImage: '/images/gguf-vs-gptq-vs-awq-overview-hero-zh.webp',
     title: 'GGUF 对比 GPTQ 对比 AWQ：差异、速度与选择',
-    seoTitle: '2026 年 GGUF 对比 GPTQ 对比 AWQ 量化 | Prompt Bites',
+    seoTitle: 'GGUF vs GPTQ vs AWQ 量化对比',
     metaDescription: 'GGUF 通过 llama.cpp/Ollama 在 CPU 和 GPU 上运行；GPTQ 和 AWQ 是面向 vLLM、以 GPU 为主的格式。对比速度、质量、工具与命令。',
     publishDate: '2026-07-14',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-19',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-17',
+    next_refresh_due: '2027-06-19',
     current_models_mentioned: [],
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
@@ -1463,6 +1655,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     toc: [
       { label: '最佳选择：本地使用选 GGUF，生产服务选 AWQ', anchor: '#best-pick' },
       { label: 'GGUF 对比 GPTQ 对比 AWQ 一览', anchor: '#comparison' },
+      { label: "AWQ 与 GPTQ 的区别", anchor: '#gptq-vs-awq' },
       { label: '各格式的原理与维护状态', anchor: '#formats' },
       { label: '速度和质量取决于内核', anchor: '#speed' },
       { label: '根据你的环境选择格式', anchor: '#choose' },
@@ -1479,7 +1672,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'GPTQ：以 GPU 为主、基于校准的训练后量化——高效 4 位服务的早期标准。',
           'AWQ（感知激活的权重量化）：以 GPU 为主，通常每位质量优于 GPTQ，常见于 vLLM 生产服务。',
         ],
-        updatedDate: '2026-11',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1512,12 +1705,30 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '如果你在本地运行 Ollama、LM Studio 或 llama.cpp，选择 GGUF——它是三者中专为 CPU 运行和部分卸载设计的格式（GPTQ/AWQ 的 CPU 内核例如在 GPTQModel 中存在，但不是常见路径）。只有在使用特别期望 GPTQ 的现有流程或工具（如较旧的 ExLlama 配置）时才选择 GPTQ。如果部署到生产 GPU 服务栈（vLLM）并希望在以 GPU 为主的选项中通常获得更高的每位质量，选择 AWQ。',
           '三者都以降低精度表示同一底层模型——格式决定的是哪些工具能加载它、以及它如何优雅地应对显存不足，而非模型本身的底层能力。',
+          "名称中的比特数并不代表确切的文件大小。<a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llama.cpp 的量化 README</a> 列出 Llama 3.1 8B 的 Q4_K_M 为每个权重 4.89 比特（4.58 GiB），并且除非传入 <code>--leave-output-tensor</code>，输出层也会被量化。llm-compressor 的 AWQ 和 GPTQ 示例则保留输出层（<code>lm_head</code>）不量化，因此应比较实际文件大小，而不是标签。",
         ],
         columns: ['格式', '运行于', '常见位宽', '主要工具', '最适合'],
         rows: [
           { '格式': 'GGUF', '运行于': 'CPU、GPU 或两者', '常见位宽': '2–8 位', '主要工具': 'llama.cpp、Ollama、LM Studio', '最适合': '本地使用' },
           { '格式': 'GPTQ', '运行于': '主要 GPU', '常见位宽': '4 位（3–8）', '主要工具': 'vLLM、ExLlama', '最适合': '现有 GPU 流水线' },
           { '格式': 'AWQ', '运行于': '主要 GPU', '常见位宽': '4 位', '主要工具': 'vLLM、Transformers', '最适合': 'GPU 服务部署' },
+        ],
+      },
+      gptqVsAwq: {
+        id: 'gptq-vs-awq',
+        title: "AWQ 与 GPTQ 到底有什么不同",
+        content: [
+          "<strong>AWQ 和 GPTQ 都以 4 比特存储权重，也都使用校准数据，区别在于控制舍入误差的方式。</strong>GPTQ 逐层处理模型，并在过程中补偿误差。AWQ 先对影响激活值最大的权重做缩放，再进行舍入。两者都可以用 llm-compressor 生成（<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">GPTQ 示例</a>、<a href=\"https://github.com/vllm-project/llm-compressor/tree/main/examples/awq\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">AWQ 配方</a>）；GPTQ 也可以用 GPTQModel 生成。",
+          "硬件方面，<a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM 兼容性表</a>显示了一个明确的差别：NVIDIA Volta 显卡可以运行 GPTQ，但不能运行 AWQ。vLLM 会从模型自带的配置中读取量化方法，因此下文命令中的 <code>--quantization</code> 参数可以省略。",
+        ],
+        columns: ["项目", "GPTQ", "AWQ"],
+        rows: [
+          { "项目": "方法", "GPTQ": "逐层补偿误差", "AWQ": "先缩放关键权重" },
+          { "项目": "校准数据", "GPTQ": "需要", "AWQ": "需要" },
+          { "项目": "vLLM：NVIDIA Volta", "GPTQ": "支持", "AWQ": "不支持" },
+          { "项目": "vLLM：Turing 至 Hopper", "GPTQ": "支持", "AWQ": "支持" },
+          { "项目": "vLLM：AMD GPU", "GPTQ": "不支持", "AWQ": "不支持" },
+          { "项目": "vLLM：x86 CPU", "GPTQ": "支持", "AWQ": "支持" },
         ],
       },
       formats: {
@@ -1538,6 +1749,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '<strong>同一个 AWQ 或 GPTQ 文件，运行速度可能因 GPU 内核不同而相差很大。</strong>一项第三方 vLLM 基准测试（NVIDIA H200 上的 Qwen2.5-32B）报告称，使用默认内核的 AWQ 比 FP16 慢，而使用 Marlin 内核的 AWQ 和 GPTQ 更快（<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>）；<a href="https://www.spheron.network/blog/gptq-vs-awq-vs-gguf-4-bit-quantization-comparison-2026/" class="text-primary hover:underline" target="_blank" rel="noopener">Spheron</a> 报告了同样的内核差距。',
           '4 位量化的质量损失很小但可测量，且因模型和测试而异。一项基于 Qwen2.5-32B 的已发表 HumanEval 对比中，AWQ 为 51.8%，FP16 为 56.1%，GPTQ 为 46.3%（<a href="https://blog.premai.io/llm-quantization-guide-gguf-vs-awq-vs-gptq-vs-bitsandbytes-compared-2026" class="text-primary hover:underline" target="_blank" rel="noopener">Prem AI</a>）。请将这些数字仅作参考，并用自己的模型和任务测试。',
           'vLLM 可以加载 GGUF 文件，但 <a href="https://docs.vllm.ai/en/latest/features/quantization/gguf.html" class="text-primary hover:underline" target="_blank" rel="noopener">vLLM 文档</a>将该支持描述为高度实验性且尚未充分优化。使用 GGUF 时请选择 llama.cpp、Ollama 或 LM Studio。',
+          "此后 vLLM 已将 GGUF 支持移至单独的软件包 <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>，提供 GGUF 文件服务前需要先安装它。",
         ],
       },
       choose: {
@@ -1607,6 +1819,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: '哪种格式在生产中延迟最低？',
             a: '在 NVIDIA GPU 上，用 vLLM 加 Marlin 内核提供服务的 AWQ 或 GPTQ 是常见的低延迟方案。延迟取决于批大小和硬件，请用你自己的流量测量。',
+          },
+          {
+            q: "EXL2、EXL3、MLX 和 FP8 呢？",
+            a: "它们是另外的选择。EXL2 和 EXL3 是 ExLlama 项目的 GPU 格式；<a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> 说明 EXL3 基于 QTIP 方法。MLX 是 Apple 面向 Apple Silicon 的框架，LM Studio 在该平台上提供 MLX 模型。FP8 是一种 8 比特格式，<a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM 的表格</a>将 NVIDIA Ada、Hopper 以及 AMD GPU 列为支持对象。",
           },
         ],
       },

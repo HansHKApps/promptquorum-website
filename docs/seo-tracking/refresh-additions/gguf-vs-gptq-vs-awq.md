@@ -1,0 +1,163 @@
+
+## 2026-12-19 (vs origin/main)
+- GGUF runs on CPU and GPU via llama.cpp/Ollama; AWQ and GPTQ are GPU formats for vLLM. Compare AWQ vs GPTQ, speed, quality, tools and commands.
+- AWQ vs GPTQ: What Actually Differs
+- The bit number in a name is not the exact file size. llama.cpp's <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">quantize README</a> lists Llama 3.1 8B at Q4_K_M with 4.89 bits per weight (4.58 GiB
+- AWQ vs GPTQ: What Actually Differs
+- <strong>AWQ and GPTQ both store weights in 4 bit and both use calibration data; they differ in how they limit the rounding error.</strong> GPTQ works through the model layer by layer and compensates the error as it goes. AWQ first rescales the weights that matter most for activations, then rounds. Y
+- On hardware, the <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM compatibility table</a> shows one clear difference: NVIDIA Volta cards can run GPTQ but not AWQ. vLLM reads the method from the model's ow
+- Compensates error per layer
+- Rescales salient weights first
+- vLLM has since moved GGUF support into a separate package, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, which you install before serving a GGUF file.
+- What about EXL2, EXL3, MLX and FP8?
+- They are further options. EXL2 and EXL3 are GPU formats of the ExLlama project; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> describes EXL3 as based on the QTIP method. MLX is Apple's framework for Appl
+- AWQ مقابل GPTQ: ما الفرق فعلياً
+- لا يدل عدد البتات في الاسم على حجم الملف بدقة. يذكر <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ملف README الخاص بالتكميم في llama.cpp</a> أن Llama 3.1 8B بصيغة Q4_K_M يستخدم 4.89 بت لكل وزن (4
+- AWQ مقابل GPTQ: ما الذي يختلف فعلياً
+- <strong>يخزّن كل من AWQ وGPTQ الأوزان بدقة 4 بت ويستخدمان بيانات معايرة، ويختلفان في طريقة الحد من خطأ التقريب.</strong> يعالج GPTQ النموذج طبقة بعد طبقة ويعوّض الخطأ أثناء ذلك. أما AWQ فيعيد أولاً ضبط مقياس الأوزان الأهم للتنشيطات ثم يقرّب. يمكنك إنشاء أي منهما باستخدام llm-compressor (<a href=\"ht
+- على مستوى العتاد، يُظهر <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">جدول التوافق في vLLM</a> فرقاً واضحاً: بطاقات NVIDIA Volta تشغّل GPTQ لكنها لا تشغّل AWQ. يقرأ vLLM طريقة التكميم من إعدادات النموذج نفس
+- vLLM من Turing إلى Hopper
+- vLLM على معالجات AMD الرسومية
+- نقل vLLM لاحقاً دعم GGUF إلى حزمة منفصلة هي <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>، ويجب تثبيتها قبل تقديم ملف GGUF.
+- ماذا عن EXL2 وEXL3 وMLX وFP8؟
+- هذه خيارات إضافية. EXL2 وEXL3 صيغتان للمعالجات الرسومية من مشروع ExLlama، ويصف <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> صيغة EXL3 بأنها مبنية على طريقة QTIP. أما MLX فهو إطار عمل من Apple لشرائح App
+- AWQ vs GPTQ: Der eigentliche Unterschied
+- Die Bitzahl im Namen verrät nicht die genaue Dateigröße. Das <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">Quantisierungs-README von llama.cpp</a> nennt für Llama 3.1 8B in Q4_K_M 4,89 Bit je Gew
+- AWQ vs GPTQ: Der eigentliche Unterschied
+- <strong>AWQ und GPTQ speichern die Gewichte beide in 4 Bit und nutzen beide Kalibrierungsdaten; sie unterscheiden sich darin, wie sie den Rundungsfehler begrenzen.</strong> GPTQ arbeitet das Modell Schicht für Schicht ab und gleicht den Fehler dabei aus. AWQ skaliert zuerst die Gewichte neu, die für
+- Bei der Hardware zeigt die <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">Kompatibilitätstabelle von vLLM</a> einen klaren Unterschied: NVIDIA-Volta-Karten können GPTQ ausführen, AWQ aber nicht. vLLM liest d
+- Gleicht Fehler je Schicht aus
+- Skaliert wichtige Gewichte vorab
+- vLLM auf Turing bis Hopper
+- Inzwischen hat vLLM die GGUF-Unterstützung in ein eigenes Paket ausgelagert, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>. Installieren Sie es, bevor Sie eine GGUF-Datei bereitstellen.
+- Was ist mit EXL2, EXL3, MLX und FP8?
+- Das sind weitere Möglichkeiten. EXL2 und EXL3 sind GPU-Formate aus dem ExLlama-Projekt; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> beschreibt EXL3 als auf dem Verfahren QTIP aufbauend. MLX ist Apples 
+- AWQ vs GPTQ: en qué se diferencian
+- El número de bits del nombre no indica el tamaño exacto del archivo. El <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">README de cuantización de llama.cpp</a> da para Llama 3.1 8B en Q4_K_M 4,89 b
+- AWQ vs GPTQ: en qué se diferencian de verdad
+- <strong>AWQ y GPTQ guardan los pesos en 4 bits y ambos usan datos de calibración; se diferencian en cómo limitan el error de redondeo.</strong> GPTQ recorre el modelo capa por capa y compensa el error sobre la marcha. AWQ primero reescala los pesos más importantes para las activaciones y después red
+- En cuanto al hardware, la <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tabla de compatibilidad de vLLM</a> muestra una diferencia clara: las tarjetas NVIDIA Volta pueden ejecutar GPTQ, pero no AWQ. vLLM le
+- Compensa el error por capa
+- Reescala antes los pesos clave
+- Desde entonces, vLLM ha trasladado el soporte de GGUF a un paquete aparte, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, que debes instalar antes de servir un archivo GGUF.
+- ¿Y EXL2, EXL3, MLX y FP8?
+- Son otras opciones. EXL2 y EXL3 son formatos para GPU del proyecto ExLlama; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> describe EXL3 como basado en el método QTIP. MLX es el framework de Apple para Ap
+- AWQ vs GPTQ : ce qui diffère vraiment
+- Le nombre de bits du nom ne donne pas la taille exacte du fichier. Le <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">README de quantification de llama.cpp</a> indique pour Llama 3.1 8B en Q4_K_M 4
+- AWQ vs GPTQ : ce qui diffère vraiment
+- <strong>AWQ et GPTQ stockent tous deux les poids sur 4 bits et utilisent des données de calibration ; ils diffèrent par la façon de limiter l'erreur d'arrondi.</strong> GPTQ parcourt le modèle couche par couche et compense l'erreur au fur et à mesure. AWQ redimensionne d'abord les poids les plus imp
+- Côté matériel, le <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tableau de compatibilité de vLLM</a> montre une différence nette : les cartes NVIDIA Volta exécutent GPTQ, mais pas AWQ. vLLM lit la méthode d
+- Compense l'erreur par couche
+- Redimensionne les poids clés
+- Depuis, vLLM a déplacé la prise en charge de GGUF dans un paquet séparé, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, à installer avant de servir un fichier GGUF.
+- Et EXL2, EXL3, MLX et FP8 ?
+- Ce sont d'autres options. EXL2 et EXL3 sont des formats GPU du projet ExLlama ; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> décrit EXL3 comme fondé sur la méthode QTIP. MLX est le framework d'Apple pou
+- 名前のビット数は、ファイルサイズを正確に表すものではありません。<a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llama.cppの量子化README</a>では、Llama 3.1 8BのQ4_K_Mは重みあたり4.89ビット（4.58 GiB）です。また、<code>--leave-output-tensor</code>を指定しない限り出
+- <strong>AWQとGPTQはどちらも重みを4ビットで保存し、キャリブレーションデータを使います。違いは丸め誤差の抑え方です。</strong>GPTQはモデルを層ごとに処理しながら誤差を補正します。AWQは活性化への影響が大きい重みを先にスケーリングしてから丸めます。どちらもllm-compressorで作成できます（<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary h
+- ハードウェアでは、<a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLMの対応表</a>にはっきりした違いがあります。NVIDIAのVolta世代はGPTQを実行できますが、AWQは実行できません。vLLMはモデル自体の設定から量子化方式を読み取るため、下のコマンドの<code>--quantization</code>は省略できます。
+- その後、vLLMのGGUF対応は別パッケージの<a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>に移されました。GGUFファイルを配信する前にインストールしてください。
+- これらも選択肢です。EXL2とEXL3はExLlamaプロジェクトのGPU向け形式で、<a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a>はEXL3をQTIPという手法に基づくと説明しています。MLXはApple Silicon向けのAppleのフレームワークで、LM Studioでは同環境でMLXモデルを利用できます。FP8は8ビット形式で、<a href=\"h
+- 이름의 비트 수가 정확한 파일 크기를 뜻하지는 않습니다. <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llama.cpp 양자화 README</a>에 따르면 Llama 3.1 8B의 Q4_K_M은 가중치당 4.89비트(4.58 GiB)이며, <code>--leave-output-tensor</code>를 지정하지
+- <strong>AWQ와 GPTQ는 모두 가중치를 4비트로 저장하고 보정(calibration) 데이터를 사용합니다. 차이는 반올림 오차를 줄이는 방식에 있습니다.</strong> GPTQ는 모델을 레이어별로 처리하면서 오차를 보정합니다. AWQ는 활성화에 가장 중요한 가중치를 먼저 스케일링한 다음 반올림합니다. 두 형식 모두 llm-compressor로 만들 수 있습니다(<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4
+- 하드웨어 측면에서는 <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM 호환성 표</a>에 분명한 차이가 있습니다. NVIDIA Volta 카드는 GPTQ를 실행할 수 있지만 AWQ는 실행할 수 없습니다. vLLM은 모델 자체 설정에서 양자화 방식을 읽으므로 아래 명령의 <code>--quantization</code> 옵션은 
+- 이후 vLLM은 GGUF 지원을 별도 패키지인 <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>으로 옮겼습니다. GGUF 파일을 서빙하기 전에 이 플러그인을 설치해야 합니다.
+- EXL2, EXL3, MLX, FP8은 어떻습니까?
+- 이들도 선택지입니다. EXL2와 EXL3는 ExLlama 프로젝트의 GPU용 형식이며, <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a>는 EXL3가 QTIP 방식에 기반한다고 설명합니다. MLX는 Apple Silicon을 위한 Apple의 프레임워크이고, LM Studio는 해당 환경에서 MLX 모델을 제공합니다. FP8은 8
+- AWQ vs GPTQ: o que realmente muda
+- O número de bits no nome não indica o tamanho exato do arquivo. O <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">README de quantização do llama.cpp</a> informa para o Llama 3.1 8B em Q4_K_M 4,89 b
+- AWQ vs GPTQ: o que realmente muda
+- <strong>AWQ e GPTQ armazenam os pesos em 4 bits e ambos usam dados de calibração; a diferença está em como limitam o erro de arredondamento.</strong> O GPTQ percorre o modelo camada por camada e compensa o erro ao longo do caminho. O AWQ primeiro reescala os pesos mais importantes para as ativações 
+- Em hardware, a <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tabela de compatibilidade do vLLM</a> mostra uma diferença clara: placas NVIDIA Volta executam GPTQ, mas não AWQ. O vLLM lê o método na configura
+- Compensa o erro por camada
+- Reescala antes os pesos-chave
+- Desde então, o vLLM moveu o suporte a GGUF para um pacote separado, o <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, que você instala antes de servir um arquivo GGUF.
+- E quanto a EXL2, EXL3, MLX e FP8?
+- São outras opções. EXL2 e EXL3 são formatos para GPU do projeto ExLlama; o <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> descreve o EXL3 como baseado no método QTIP. MLX é o framework da Apple para Apple
+- 名称中的比特数并不代表确切的文件大小。<a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llama.cpp 的量化 README</a> 列出 Llama 3.1 8B 的 Q4_K_M 为每个权重 4.89 比特（4.58 GiB），并且除非传入 <code>--leave-output-tensor</code>，输出层也会被量化。llm-c
+- <strong>AWQ 和 GPTQ 都以 4 比特存储权重，也都使用校准数据，区别在于控制舍入误差的方式。</strong>GPTQ 逐层处理模型，并在过程中补偿误差。AWQ 先对影响激活值最大的权重做缩放，再进行舍入。两者都可以用 llm-compressor 生成（<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_
+- 硬件方面，<a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM 兼容性表</a>显示了一个明确的差别：NVIDIA Volta 显卡可以运行 GPTQ，但不能运行 AWQ。vLLM 会从模型自带的配置中读取量化方法，因此下文命令中的 <code>--quantization</code> 参数可以省略。
+- 此后 vLLM 已将 GGUF 支持移至单独的软件包 <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>，提供 GGUF 文件服务前需要先安装它。
+- 它们是另外的选择。EXL2 和 EXL3 是 ExLlama 项目的 GPU 格式；<a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> 说明 EXL3 基于 QTIP 方法。MLX 是 Apple 面向 Apple Silicon 的框架，LM Studio 在该平台上提供 MLX 模型。FP8 是一种 8 比特格式，<a href=\"https://docs.
+
+## 2026-12-19 (vs origin/main)
+- GGUF runs on CPU and GPU via llama.cpp/Ollama; AWQ and GPTQ are GPU formats for vLLM. Compare AWQ vs GPTQ, speed, quality, tools and commands.
+- AWQ vs GPTQ: What Actually Differs
+- The bit number in a name is not the exact file size. llama.cpp's <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">quantize README</a> lists Llama 3.1 8B at Q4_K_M with 4.89 bits per weight (4.58 GiB
+- AWQ vs GPTQ: What Actually Differs
+- <strong>AWQ and GPTQ both store weights in 4 bit and both use calibration data; they differ in how they limit the rounding error.</strong> GPTQ works through the model layer by layer and compensates the error as it goes. AWQ first rescales the weights that matter most for activations, then rounds. Y
+- On hardware, the <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM compatibility table</a> shows one clear difference: NVIDIA Volta cards can run GPTQ but not AWQ. vLLM reads the method from the model's ow
+- Compensates error per layer
+- Rescales salient weights first
+- vLLM has since moved GGUF support into a separate package, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, which you install before serving a GGUF file.
+- What about EXL2, EXL3, MLX and FP8?
+- They are further options. EXL2 and EXL3 are GPU formats of the ExLlama project; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> describes EXL3 as based on the QTIP method. MLX is Apple's framework for Appl
+- AWQ مقابل GPTQ: ما الفرق فعلياً
+- لا يدل عدد البتات في الاسم على حجم الملف بدقة. يذكر <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ملف README الخاص بالتكميم في llama.cpp</a> أن Llama 3.1 8B بصيغة Q4_K_M يستخدم 4.89 بت لكل وزن (4
+- AWQ مقابل GPTQ: ما الذي يختلف فعلياً
+- <strong>يخزّن كل من AWQ وGPTQ الأوزان بدقة 4 بت ويستخدمان بيانات معايرة، ويختلفان في طريقة الحد من خطأ التقريب.</strong> يعالج GPTQ النموذج طبقة بعد طبقة ويعوّض الخطأ أثناء ذلك. أما AWQ فيعيد أولاً ضبط مقياس الأوزان الأهم للتنشيطات ثم يقرّب. يمكنك إنشاء أي منهما باستخدام llm-compressor (<a href=\"ht
+- على مستوى العتاد، يُظهر <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">جدول التوافق في vLLM</a> فرقاً واضحاً: بطاقات NVIDIA Volta تشغّل GPTQ لكنها لا تشغّل AWQ. يقرأ vLLM طريقة التكميم من إعدادات النموذج نفس
+- vLLM من Turing إلى Hopper
+- vLLM على معالجات AMD الرسومية
+- نقل vLLM لاحقاً دعم GGUF إلى حزمة منفصلة هي <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>، ويجب تثبيتها قبل تقديم ملف GGUF.
+- ماذا عن EXL2 وEXL3 وMLX وFP8؟
+- هذه خيارات إضافية. EXL2 وEXL3 صيغتان للمعالجات الرسومية من مشروع ExLlama، ويصف <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> صيغة EXL3 بأنها مبنية على طريقة QTIP. أما MLX فهو إطار عمل من Apple لشرائح App
+- GGUF läuft auf CPU und GPU via llama.cpp/Ollama; GPTQ und AWQ sind GPU-Formate für vLLM. Tempo, Qualität, Tools und Befehle im direkten Vergleich.
+- AWQ vs GPTQ: Der eigentliche Unterschied
+- Die Bitzahl im Namen verrät nicht die genaue Dateigröße. Das <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">Quantisierungs-README von llama.cpp</a> nennt für Llama 3.1 8B in Q4_K_M 4,89 Bit je Gew
+- AWQ vs GPTQ: Der eigentliche Unterschied
+- <strong>AWQ und GPTQ speichern die Gewichte beide in 4 Bit und nutzen beide Kalibrierungsdaten; sie unterscheiden sich darin, wie sie den Rundungsfehler begrenzen.</strong> GPTQ arbeitet das Modell Schicht für Schicht ab und gleicht den Fehler dabei aus. AWQ skaliert zuerst die Gewichte neu, die für
+- Bei der Hardware zeigt die <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">Kompatibilitätstabelle von vLLM</a> einen klaren Unterschied: NVIDIA-Volta-Karten können GPTQ ausführen, AWQ aber nicht. vLLM liest d
+- Gleicht Fehler je Schicht aus
+- Skaliert wichtige Gewichte vorab
+- vLLM auf Turing bis Hopper
+- Inzwischen hat vLLM die GGUF-Unterstützung in ein eigenes Paket ausgelagert, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>. Installieren Sie es, bevor Sie eine GGUF-Datei bereitstellen.
+- Was ist mit EXL2, EXL3, MLX und FP8?
+- Das sind weitere Möglichkeiten. EXL2 und EXL3 sind GPU-Formate aus dem ExLlama-Projekt; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> beschreibt EXL3 als auf dem Verfahren QTIP aufbauend. MLX ist Apples 
+- AWQ vs GPTQ: en qué se diferencian
+- El número de bits del nombre no indica el tamaño exacto del archivo. El <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">README de cuantización de llama.cpp</a> da para Llama 3.1 8B en Q4_K_M 4,89 b
+- AWQ vs GPTQ: en qué se diferencian de verdad
+- <strong>AWQ y GPTQ guardan los pesos en 4 bits y ambos usan datos de calibración; se diferencian en cómo limitan el error de redondeo.</strong> GPTQ recorre el modelo capa por capa y compensa el error sobre la marcha. AWQ primero reescala los pesos más importantes para las activaciones y después red
+- En cuanto al hardware, la <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tabla de compatibilidad de vLLM</a> muestra una diferencia clara: las tarjetas NVIDIA Volta pueden ejecutar GPTQ, pero no AWQ. vLLM le
+- Compensa el error por capa
+- Reescala antes los pesos clave
+- Desde entonces, vLLM ha trasladado el soporte de GGUF a un paquete aparte, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, que debes instalar antes de servir un archivo GGUF.
+- ¿Y EXL2, EXL3, MLX y FP8?
+- Son otras opciones. EXL2 y EXL3 son formatos para GPU del proyecto ExLlama; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> describe EXL3 como basado en el método QTIP. MLX es el framework de Apple para Ap
+- AWQ vs GPTQ : ce qui diffère vraiment
+- Le nombre de bits du nom ne donne pas la taille exacte du fichier. Le <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">README de quantification de llama.cpp</a> indique pour Llama 3.1 8B en Q4_K_M 4
+- AWQ vs GPTQ : ce qui diffère vraiment
+- <strong>AWQ et GPTQ stockent tous deux les poids sur 4 bits et utilisent des données de calibration ; ils diffèrent par la façon de limiter l'erreur d'arrondi.</strong> GPTQ parcourt le modèle couche par couche et compense l'erreur au fur et à mesure. AWQ redimensionne d'abord les poids les plus imp
+- Côté matériel, le <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tableau de compatibilité de vLLM</a> montre une différence nette : les cartes NVIDIA Volta exécutent GPTQ, mais pas AWQ. vLLM lit la méthode d
+- Compense l'erreur par couche
+- Redimensionne les poids clés
+- Depuis, vLLM a déplacé la prise en charge de GGUF dans un paquet séparé, <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, à installer avant de servir un fichier GGUF.
+- Et EXL2, EXL3, MLX et FP8 ?
+- Ce sont d'autres options. EXL2 et EXL3 sont des formats GPU du projet ExLlama ; <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> décrit EXL3 comme fondé sur la méthode QTIP. MLX est le framework d'Apple pou
+- GGUF vs GPTQ vs AWQ 量子化比較
+- 名前のビット数は、ファイルサイズを正確に表すものではありません。<a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llama.cppの量子化README</a>では、Llama 3.1 8BのQ4_K_Mは重みあたり4.89ビット（4.58 GiB）です。また、<code>--leave-output-tensor</code>を指定しない限り出
+- <strong>AWQとGPTQはどちらも重みを4ビットで保存し、キャリブレーションデータを使います。違いは丸め誤差の抑え方です。</strong>GPTQはモデルを層ごとに処理しながら誤差を補正します。AWQは活性化への影響が大きい重みを先にスケーリングしてから丸めます。どちらもllm-compressorで作成できます（<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary h
+- ハードウェアでは、<a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLMの対応表</a>にはっきりした違いがあります。NVIDIAのVolta世代はGPTQを実行できますが、AWQは実行できません。vLLMはモデル自体の設定から量子化方式を読み取るため、下のコマンドの<code>--quantization</code>は省略できます。
+- その後、vLLMのGGUF対応は別パッケージの<a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>に移されました。GGUFファイルを配信する前にインストールしてください。
+- これらも選択肢です。EXL2とEXL3はExLlamaプロジェクトのGPU向け形式で、<a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a>はEXL3をQTIPという手法に基づくと説明しています。MLXはApple Silicon向けのAppleのフレームワークで、LM Studioでは同環境でMLXモデルを利用できます。FP8は8ビット形式で、<a href=\"h
+- GGUF·GPTQ·AWQ 양자화 2026 | Prompt Bites
+- 이름의 비트 수가 정확한 파일 크기를 뜻하지는 않습니다. <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llama.cpp 양자화 README</a>에 따르면 Llama 3.1 8B의 Q4_K_M은 가중치당 4.89비트(4.58 GiB)이며, <code>--leave-output-tensor</code>를 지정하지
+- <strong>AWQ와 GPTQ는 모두 가중치를 4비트로 저장하고 보정(calibration) 데이터를 사용합니다. 차이는 반올림 오차를 줄이는 방식에 있습니다.</strong> GPTQ는 모델을 레이어별로 처리하면서 오차를 보정합니다. AWQ는 활성화에 가장 중요한 가중치를 먼저 스케일링한 다음 반올림합니다. 두 형식 모두 llm-compressor로 만들 수 있습니다(<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4
+- 하드웨어 측면에서는 <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM 호환성 표</a>에 분명한 차이가 있습니다. NVIDIA Volta 카드는 GPTQ를 실행할 수 있지만 AWQ는 실행할 수 없습니다. vLLM은 모델 자체 설정에서 양자화 방식을 읽으므로 아래 명령의 <code>--quantization</code> 옵션은 
+- 이후 vLLM은 GGUF 지원을 별도 패키지인 <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>으로 옮겼습니다. GGUF 파일을 서빙하기 전에 이 플러그인을 설치해야 합니다.
+- EXL2, EXL3, MLX, FP8은 어떻습니까?
+- 이들도 선택지입니다. EXL2와 EXL3는 ExLlama 프로젝트의 GPU용 형식이며, <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a>는 EXL3가 QTIP 방식에 기반한다고 설명합니다. MLX는 Apple Silicon을 위한 Apple의 프레임워크이고, LM Studio는 해당 환경에서 MLX 모델을 제공합니다. FP8은 8
+- AWQ vs GPTQ: o que realmente muda
+- O número de bits no nome não indica o tamanho exato do arquivo. O <a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">README de quantização do llama.cpp</a> informa para o Llama 3.1 8B em Q4_K_M 4,89 b
+- AWQ vs GPTQ: o que realmente muda
+- <strong>AWQ e GPTQ armazenam os pesos em 4 bits e ambos usam dados de calibração; a diferença está em como limitam o erro de arredondamento.</strong> O GPTQ percorre o modelo camada por camada e compensa o erro ao longo do caminho. O AWQ primeiro reescala os pesos mais importantes para as ativações 
+- Em hardware, a <a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">tabela de compatibilidade do vLLM</a> mostra uma diferença clara: placas NVIDIA Volta executam GPTQ, mas não AWQ. O vLLM lê o método na configura
+- Compensa o erro por camada
+- Reescala antes os pesos-chave
+- Desde então, o vLLM moveu o suporte a GGUF para um pacote separado, o <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>, que você instala antes de servir um arquivo GGUF.
+- E quanto a EXL2, EXL3, MLX e FP8?
+- São outras opções. EXL2 e EXL3 são formatos para GPU do projeto ExLlama; o <a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> descreve o EXL3 como baseado no método QTIP. MLX é o framework da Apple para Apple
+- 名称中的比特数并不代表确切的文件大小。<a href=\"https://github.com/ggml-org/llama.cpp/tree/master/tools/quantize\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">llama.cpp 的量化 README</a> 列出 Llama 3.1 8B 的 Q4_K_M 为每个权重 4.89 比特（4.58 GiB），并且除非传入 <code>--leave-output-tensor</code>，输出层也会被量化。llm-c
+- <strong>AWQ 和 GPTQ 都以 4 比特存储权重，也都使用校准数据，区别在于控制舍入误差的方式。</strong>GPTQ 逐层处理模型，并在过程中补偿误差。AWQ 先对影响激活值最大的权重做缩放，再进行舍入。两者都可以用 llm-compressor 生成（<a href=\"https://github.com/vllm-project/llm-compressor/blob/main/examples/quantization_w4a16/llama3_example.py\" class=\"text-primary hover:underline\" target=\"_
+- 硬件方面，<a href=\"https://docs.vllm.ai/en/latest/features/quantization/\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vLLM 兼容性表</a>显示了一个明确的差别：NVIDIA Volta 显卡可以运行 GPTQ，但不能运行 AWQ。vLLM 会从模型自带的配置中读取量化方法，因此下文命令中的 <code>--quantization</code> 参数可以省略。
+- 此后 vLLM 已将 GGUF 支持移至单独的软件包 <a href=\"https://github.com/vllm-project/vllm-gguf-plugin\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">vllm-gguf-plugin</a>，提供 GGUF 文件服务前需要先安装它。
+- 它们是另外的选择。EXL2 和 EXL3 是 ExLlama 项目的 GPU 格式；<a href=\"https://github.com/turboderp-org/exllamav3\" class=\"text-primary hover:underline\" target=\"_blank\" rel=\"noopener\">ExLlamaV3</a> 说明 EXL3 基于 QTIP 方法。MLX 是 Apple 面向 Apple Silicon 的框架，LM Studio 在该平台上提供 MLX 模型。FP8 是一种 8 比特格式，<a href=\"https://docs.
