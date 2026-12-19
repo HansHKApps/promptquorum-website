@@ -13853,7 +13853,7 @@
   {
     "lang": "en",
     "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
-    "excerpt": "Which local AI engine should you use? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM and SGLang compared by hardware, model size and workload.",
+    "excerpt": "Local AI inference engines compared: llama.cpp vs MLX, vLLM vs SGLang, Strata, Basalt, Splash and oMLX by hardware, model size and workload.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/local-llms/local-ai-engines-compared",
@@ -13862,7 +13862,7 @@
   {
     "lang": "de",
     "title": "Lokale KI-Engines 2026: llama.cpp, MLX, vLLM und mehr",
-    "excerpt": "Welche Engine für lokale KI passt? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM und SGLang im Vergleich nach Hardware, Modellgröße und Einsatz.",
+    "excerpt": "Inferenz-Engines für lokale KI im Vergleich: llama.cpp vs. MLX, vLLM vs. SGLang, Strata, Basalt, Splash und oMLX nach Hardware, Modell und Einsatz.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/de/local-llms/local-ai-engines-compared",
@@ -13871,7 +13871,7 @@
   {
     "lang": "fr",
     "title": "Moteurs d’IA locale 2026 : llama.cpp, MLX, vLLM et plus",
-    "excerpt": "Quel moteur d’IA locale choisir ? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM et SGLang comparés selon le matériel, le modèle et l’usage.",
+    "excerpt": "Moteurs d'inférence d'IA locale comparés : llama.cpp vs MLX, vLLM vs SGLang, Strata, Basalt, Splash et oMLX selon le matériel, le modèle et l'usage.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/fr/local-llms/local-ai-engines-compared",
@@ -13879,8 +13879,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルAIエンジン2026：llama.cpp・MLX・vLLM",
-    "excerpt": "ローカルAIはどのエンジンを使うべきか。llama.cpp、Strata、Basalt、MLX、Splash、oMLX、vLLM、SGLangを、ハードウェア、モデルの大きさ、用途で比較します。",
+    "title": "ローカルAIエンジン2026：llama.cpp・MLXほか",
+    "excerpt": "ローカルAI推論エンジンを比較。llama.cppとMLX、vLLMとSGLang、Strata、Basalt、Splash、oMLXをハードウェア、モデル、用途で解説します。",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/ja/local-llms/local-ai-engines-compared",
@@ -13888,8 +13888,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地AI引擎对比2026：llama.cpp、MLX、vLLM怎么选",
-    "excerpt": "本地AI该用哪个引擎？按硬件、模型大小和使用场景对比llama.cpp、Strata、Basalt、MLX、Splash、oMLX、vLLM和SGLang，说明各自解决什么问题、何时切换。",
+    "title": "本地AI引擎2026：llama.cpp、MLX、vLLM怎么选",
+    "excerpt": "本地 AI 推理引擎对比：llama.cpp 与 MLX、vLLM 与 SGLang，以及 Strata、Basalt、Splash、oMLX，按硬件、模型大小和用途说明如何选择。",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/zh/local-llms/local-ai-engines-compared",
@@ -13898,7 +13898,7 @@
   {
     "lang": "es",
     "title": "Motores de IA local 2026: llama.cpp, MLX, vLLM y más",
-    "excerpt": "¿Qué motor de IA local usar? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM y SGLang comparados por hardware, tamaño de modelo y tipo de uso.",
+    "excerpt": "Motores de inferencia de IA local comparados: llama.cpp vs MLX, vLLM vs SGLang, Strata, Basalt, Splash y oMLX según hardware, modelo y tipo de uso.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/es/local-llms/local-ai-engines-compared",
@@ -13907,7 +13907,7 @@
   {
     "lang": "pt",
     "title": "Motores de IA local 2026: llama.cpp, MLX, vLLM e mais",
-    "excerpt": "Qual motor de IA local usar? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM e SGLang comparados por hardware, tamanho do modelo e tipo de uso.",
+    "excerpt": "Motores de inferência de IA local comparados: llama.cpp vs MLX, vLLM vs SGLang, Strata, Basalt, Splash e oMLX por hardware, modelo e tipo de uso.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/pt/local-llms/local-ai-engines-compared",
@@ -13915,8 +13915,8 @@
   },
   {
     "lang": "ar",
-    "title": "محركات الذكاء الاصطناعي المحلي 2026: llama.cpp وMLX وvLLM",
-    "excerpt": "أي محرك للذكاء الاصطناعي المحلي تختار؟ مقارنة llama.cpp وStrata وBasalt وMLX وSplash وoMLX وvLLM وSGLang حسب العتاد وحجم النموذج وطريقة الاستخدام.",
+    "title": "محركات الذكاء الاصطناعي المحلي 2026: llama.cpp وMLX",
+    "excerpt": "مقارنة محركات استدلال الذكاء الاصطناعي المحلي: llama.cpp وMLX، وvLLM وSGLang، وStrata وBasalt وSplash وoMLX حسب العتاد وحجم النموذج.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/ar/local-llms/local-ai-engines-compared",
@@ -13924,8 +13924,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 AI 엔진 비교 2026: llama.cpp, MLX, vLLM 선택법",
-    "excerpt": "로컬 AI에는 어떤 엔진이 맞을까요? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM, SGLang을 하드웨어, 모델 크기, 용도별로 비교합니다.",
+    "title": "로컬 AI 엔진 2026: llama.cpp, MLX, vLLM",
+    "excerpt": "로컬 AI 추론 엔진 비교: llama.cpp와 MLX, vLLM과 SGLang, Strata, Basalt, Splash, oMLX를 하드웨어, 모델 크기, 용도별로 설명합니다.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/ko/local-llms/local-ai-engines-compared",
@@ -30376,28 +30376,28 @@
   },
   {
     "lang": "en",
-    "title": "Best Local LLM Solutions for Enterprise Customer Support & Call Centers (2026)",
-    "excerpt": "Local LLMs for enterprise support: ticket triage, KB-grounded RAG, multi-language coverage, chat vs async latency budgets, helpdesk integration, and build-vs-buy vs commercial CX AI.",
+    "title": "Best Local LLMs for Customer Support & Call Centers (2026)",
+    "excerpt": "Local LLMs for enterprise support and call centers: real-time multilingual models, ticket triage, KB-grounded RAG, latency budgets and build vs buy.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Lokale LLMs für Enterprise-Kundensupport & Callcenter: Vergleich 2026",
-    "excerpt": "Lokale LLMs für Enterprise-Support: Ticket-Triage, wissensbasiertes RAG, Mehrsprachigkeit, Latenzbudgets Chat vs. asynchron, Helpdesk-Integration und Build-vs-Buy gegen Commercial-CX-KI.",
+    "excerpt": "Lokale LLMs für Support und Callcenter: mehrsprachige Modelle, Ticket-Triage, RAG mit Wissensdatenbank, Latenzbudgets und Build-vs-Buy im Vergleich.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "LLM locaux pour le support client et les centres d'appels en entreprise (guide 2026)",
-    "excerpt": "LLM locaux pour le support en entreprise : triage de tickets, RAG appuyé sur la base de connaissances, multilinguisme, budgets de latence, intégration helpdesk et build-vs-buy face à l'IA CX commerciale.",
+    "excerpt": "LLM locaux pour le support et les centres d'appels : modèles multilingues, triage de tickets, RAG sur base de connaissances, latence et build-vs-buy.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/fr/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
@@ -30406,7 +30406,7 @@
     "title": "エンタープライズ向けカスタマーサポート・コールセンター用ローカルLLM比較（2026年）",
     "excerpt": "エンタープライズサポート向けローカルLLM：チケットトリアージ、ナレッジベース根拠型RAG、多言語対応、チャット/非同期レイテンシ予算、ヘルプデスク統合、商用CX AIとのビルド・バイ比較。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
@@ -30415,34 +30415,34 @@
     "title": "企业客户支持与呼叫中心最佳本地LLM方案（2026年）",
     "excerpt": "企业支持本地LLM：工单分诊、知识库RAG、多语言覆盖、聊天与异步延迟预算、helpdesk集成模式，以及与商用CX AI的build-vs-buy对比。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/zh/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Los Mejores LLM Locales para Soporte al Cliente y Call Centers Empresariales (2026)",
-    "excerpt": "LLM locales para soporte empresarial: triage de tickets, RAG con base de conocimiento, multilingüismo, presupuestos de latencia, integración con helpdesk y build-vs-buy frente a IA CX comercial.",
+    "excerpt": "LLM locales para soporte y call centers: modelos multilingües, triage de tickets, RAG con base de conocimiento, latencia y build-vs-buy frente a CX.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/es/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Os Melhores LLMs Locais para Suporte ao Cliente e Call Centers Corporativos (2026)",
-    "excerpt": "LLMs locais para suporte corporativo: triagem de tickets, RAG com base de conhecimento, multilinguismo, orçamentos de latência, integração com helpdesk e build-vs-buy frente à IA de CX comercial.",
+    "excerpt": "LLMs locais para suporte e call centers: modelos multilíngues, triagem de tickets, RAG com base de conhecimento, latência e build-vs-buy de CX.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/pt/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "أفضل نماذج اللغة المحلية لدعم العملاء ومراكز الاتصال في المؤسسات (2026)",
-    "excerpt": "نماذج LLM محلية لدعم عملاء المؤسسات: تصنيف التذاكر، RAG المرتكز على قاعدة المعرفة، دعم متعدد اللغات، موازنات زمن الاستجابة، تكامل مكتب المساعدة، ومقارنة البناء مقابل الشراء.",
+    "excerpt": "نماذج LLM محلية لدعم العملاء ومراكز الاتصال: نماذج متعددة اللغات، تصنيف التذاكر، RAG على قاعدة المعرفة، زمن الاستجابة، ومقارنة البناء والشراء.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/ar/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
@@ -30451,7 +30451,7 @@
     "title": "엔터프라이즈 고객 지원 및 콜센터를 위한 최고의 로컬 LLM (2026년)",
     "excerpt": "엔터프라이즈 고객 지원용 로컬 LLM: 티켓 분류, 지식 베이스 기반 RAG, 다국어 지원, 채팅/비동기 지연시간 예산, 헬프데스크 통합, 상용 CX AI와의 build-vs-buy 비교.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
@@ -45697,7 +45697,7 @@
     "title": "MinerU Rezension: Dokumenten-Parser mit einsehbarem Quellcode für Markdown, LaTeX und RAG",
     "excerpt": "MinerU Rezension: Dokumenten-Parser unter Apache-2.0-Lizenz mit Zusatzbedingungen, OCR, seitenübergreifenden Tabellen und GPU-Support. pip install mineru.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/mineru-review",
     "cluster": "power-local-llm"
   },
@@ -45715,7 +45715,7 @@
     "title": "MinerUレビュー：Markdown・LaTeX・RAG対応のソース公開文書パーサー",
     "excerpt": "MinerUレビュー：Apache 2.0ベースの独自ライセンスの文書パーサー。OCR・ページをまたぐ表結合・GPU対応。pip install mineru、Python 3.11–3.14。",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/mineru-review",
     "cluster": "power-local-llm"
   },
@@ -45760,7 +45760,7 @@
     "title": "MinerU 리뷰: Markdown·LaTeX·RAG 지원 소스 공개 문서 파서",
     "excerpt": "MinerU 리뷰: Apache 2.0 기반 맞춤 라이선스 문서 파서, OCR·페이지 간 표 병합·GPU 지원. pip install mineru, Python 3.11–3.14.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/mineru-review",
     "cluster": "power-local-llm"
   },
@@ -48208,7 +48208,7 @@
     "title": "OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone und Mac",
     "excerpt": "OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone, iPad und Mac, mit Modellen auf dem Gerät oder eigenem Ollama- oder LM-Studio-Server.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/openclient-review",
     "cluster": "power-local-llm"
   },
@@ -48226,7 +48226,7 @@
     "title": "OpenClientレビュー：iPhoneとMacの無料オープンソースチャットアプリ",
     "excerpt": "OpenClientレビュー：端末上のモデルでも、自分のOllamaやLM Studioサーバーでも使える無料のiPhone・iPad・Mac用OSSチャットアプリ。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/openclient-review",
     "cluster": "power-local-llm"
   },
@@ -48271,7 +48271,7 @@
     "title": "OpenClient 리뷰: iPhone과 Mac용 무료 오픈소스 채팅 앱",
     "excerpt": "OpenClient 리뷰: 기기 내 모델이나 직접 운영하는 Ollama·LM Studio 서버를 쓰는 iPhone·iPad·Mac용 무료 오픈소스 채팅 앱. 개인정보와 한계 정리.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/openclient-review",
     "cluster": "power-local-llm"
   },
@@ -48451,7 +48451,7 @@
     "title": "LocalMCP-Rezension: Ein lokaler MCP-Server für Ihre Mac-Daten",
     "excerpt": "LocalMCP-Rezension: Mac-App mit lokalem MCP-Server für Mail, Kalender und Notizen. Preis, Voraussetzungen, Datenschutz und unbestätigte Punkte.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/localmcp-review",
     "cluster": "power-local-llm"
   },
@@ -48469,7 +48469,7 @@
     "title": "LocalMCPレビュー：Macのデータ向けローカルMCPサーバー",
     "excerpt": "LocalMCPレビュー：メール・カレンダー・メモ用のローカルMCPサーバーを備えたMacアプリ。価格、要件、プライバシー、未確認事項を整理します。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/localmcp-review",
     "cluster": "power-local-llm"
   },
@@ -48514,7 +48514,7 @@
     "title": "LocalMCP 리뷰: Mac 데이터를 위한 로컬 MCP 서버",
     "excerpt": "LocalMCP 리뷰: 메일·캘린더·메모용 로컬 MCP 서버를 갖춘 Mac 앱. 가격, 요구 사항, 개인정보 보호, 확인하지 못한 사항.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/localmcp-review",
     "cluster": "power-local-llm"
   },
@@ -49342,7 +49342,7 @@
     "title": "Hillnote-Rezension: Lokale Markdown-Notizen mit KI auf dem Gerät",
     "excerpt": "Hillnote-Rezension: lokale Markdown-Notizen für Mac, Windows, iPhone und Android mit KI über Ollama, optionalen Cloud-Modellen und Sync. Gratis-Tarif.",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/hillnote-review",
     "cluster": "power-local-llm"
   },
@@ -49360,7 +49360,7 @@
     "title": "Hillnoteレビュー：端末内AIを備えたローカルファーストのMarkdownノート",
     "excerpt": "Hillnoteのレビュー。Mac・Windows・iPhone・Android対応のローカルファーストなMarkdownノート。Ollamaによる端末内AI、任意のクラウドモデルと同期。無料プランあり。",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/hillnote-review",
     "cluster": "power-local-llm"
   },
@@ -49405,7 +49405,7 @@
     "title": "Hillnote 리뷰: 기기 내 AI를 갖춘 로컬 우선 Markdown 노트",
     "excerpt": "Hillnote 리뷰: Mac, Windows, iPhone, Android용 로컬 우선 Markdown 노트. Ollama 기반 기기 내 AI와 선택형 클라우드·동기화. 무료 플랜 있음.",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/hillnote-review",
     "cluster": "power-local-llm"
   },
@@ -53230,7 +53230,7 @@
     "title": "Tolaria-Rezension: Open-Source-Markdown-Notizen mit Git und KI-Agenten",
     "excerpt": "Tolaria-App: kostenlose Markdown-Notizen mit Git, MCP und KI-Agenten. Download für Mac, Windows und Linux, iOS-Beta. Von uns nicht selbst getestet.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/tolaria-review",
     "cluster": "power-local-llm"
   },
@@ -53248,7 +53248,7 @@
     "title": "Tolariaレビュー：GitとAIエージェントに対応したオープンソースのMarkdownノートアプリ",
     "excerpt": "Tolariaレビュー：MarkdownノートをプレーンファイルとしてGit管理のvaultに保存し、AIエージェントやモデルと連携する無料のオープンソースアプリ。未検証。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/tolaria-review",
     "cluster": "power-local-llm"
   },
@@ -53293,7 +53293,7 @@
     "title": "Tolaria 리뷰: Git과 AI 에이전트를 지원하는 오픈소스 Markdown 노트 앱",
     "excerpt": "Tolaria 리뷰: Markdown 노트를 일반 파일로 Git vault에 보관하고 AI 에이전트와 모델을 연결하는 무료 오픈소스 데스크톱 앱입니다. 직접 테스트하지 않았습니다.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/tolaria-review",
     "cluster": "power-local-llm"
   },
@@ -75019,7 +75019,7 @@
     "title": "Local AI Trends 2027, Teil 2 von 10: NPUs sind Standard, doch Speicherpreise bremsen den KI-PC-Absatz",
     "excerpt": "NPUs sind in neuen Windows-Laptop-Chips Standard, doch die PC-Auslieferungen sanken im 3. Quartal 2026 um 20 % (Speicherpreise). Ollama listet keine NPU.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
@@ -75037,7 +75037,7 @@
     "title": "ローカルAIトレンド2027 第2回(全10回):NPUは標準に、だがメモリ価格がAI PCの販売を鈍らせた",
     "excerpt": "新しいWindowsノートPC向けチップではNPUが標準になったが、メモリ高騰で2026年第3四半期のPC出荷は20%減。OllamaはNPU非対応のまま。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
@@ -75082,7 +75082,7 @@
     "title": "로컬 AI 트렌드 2027, 10편 중 2편: NPU는 기본이 됐지만 메모리 가격이 AI PC 판매를 늦췄다",
     "excerpt": "새 Windows 노트북 칩은 NPU가 기본이지만 메모리 가격 탓에 2026년 3분기 PC 출하는 20% 감소했다. Ollama는 NPU를 지원 목록에 올리지 않았다.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
@@ -77692,7 +77692,7 @@
     "title": "Lokale Plattformen für Balkonkraftwerk & Batteriespeicher im Vergleich (2026)",
     "excerpt": "Alternativen zu Home Assistant und EVCC fürs Balkonkraftwerk: ioBroker, openHAB, Node-RED und Solar Assistant im Vergleich – lokal, mit Kosten und Aufwand.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives",
     "cluster": "balcony-solar"
   },
@@ -77710,7 +77710,7 @@
     "title": "バルコニー太陽光・蓄電システム向けローカルプラットフォーム比較（2026年版）",
     "excerpt": "バルコニー太陽光向けに、Home AssistantとEVCCの代替としてioBroker、openHAB、Node-RED、Solar Assistantを比較。ローカル運用、コスト、設定の手間を整理。",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives",
     "cluster": "balcony-solar"
   },
@@ -77935,7 +77935,7 @@
     "title": "Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?",
     "excerpt": "Neue Regelung 2027: Das EEG nimmt Speicher in die Steckersolar-Definition auf, die Norm schließt sie noch aus. Änderungen, Preise und wann es sich lohnt.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/balcony-solar/balcony-solar-battery-storage-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -77953,7 +77953,7 @@
     "title": "2027年のバルコニーソーラー用蓄電池：標準になるのか",
     "excerpt": "ドイツのEEG 2027は蓄電池をプラグイン式ソーラーの定義に加えましたが、安全規格はまだ対象外です。新ルール、登録、価格、蓄電池が元を取れる条件を整理します。",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/balcony-solar/balcony-solar-battery-storage-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -77998,7 +77998,7 @@
     "title": "2027년 발코니 태양광 배터리: 표준이 되고 있습니까?",
     "excerpt": "독일 EEG 2027은 배터리를 플러그인 태양광 정의에 포함했지만 안전 표준은 아직 저장장치를 제외합니다. 새 규정, 등록, 가격, 배터리가 이득이 되는 조건을 정리합니다.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/balcony-solar/balcony-solar-battery-storage-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -83605,7 +83605,7 @@
     "title": "Kleine Sprachmodelle für die Smart-Home-Steuerung (2026)",
     "excerpt": "Welche kleinen lokalen KI-Modelle steuern Smart Home oder Geräte: Tool-Support in Home Assistant, öffentliche Benchmarkwerte, Modellgrößen, Sicherheit.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/smart-home/local-small-language-models-smart-home",
     "cluster": "smart-home"
   },
@@ -83623,7 +83623,7 @@
     "title": "スマートホーム制御のための小規模言語モデル（2026年）",
     "excerpt": "家や家電を操作できる小型のローカルAIモデルはどれか。Home Assistantのツール対応、公開ベンチマークの結果、サイズの目安、安全上の注意をまとめて解説します。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/smart-home/local-small-language-models-smart-home",
     "cluster": "smart-home"
   },
@@ -83668,7 +83668,7 @@
     "title": "스마트홈 제어를 위한 소형 언어 모델 (2026년)",
     "excerpt": "집이나 가전을 제어할 수 있는 소형 로컬 AI 모델은 무엇일까요. Home Assistant의 도구 지원 조건, 공개 벤치마크 점수, 모델 크기, 안전 주의점을 정리합니다.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/smart-home/local-small-language-models-smart-home",
     "cluster": "smart-home"
   },
@@ -83929,7 +83929,7 @@
     "title": "Home Digital Twin (2026): Was Home Assistant schon kann",
     "excerpt": "Ein Home Digital Twin ist ein Live-Modell deines Zuhauses. Was Home Assistant schon mitbringt, wo Grenzen liegen und was du einschränken solltest.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/smart-home/home-digital-twin-explained",
     "cluster": "smart-home"
   },
@@ -83947,7 +83947,7 @@
     "title": "ホームデジタルツインとHome Assistant（2026年）",
     "excerpt": "ホームデジタルツインを解説：オートメーションやローカルLLMが推論に使える、既存のHome Assistantデータをもとにしたライブで統一的な家の状態モデル。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/smart-home/home-digital-twin-explained",
     "cluster": "smart-home"
   },
@@ -83992,7 +83992,7 @@
     "title": "홈 디지털 트윈과 Home Assistant (2026년)",
     "excerpt": "홈 디지털 트윈 해설: 자동화와 로컬 LLM이 추론에 활용할 수 있는, 기존 Home Assistant 데이터를 기반으로 한 실시간 통합 홈 상태 모델.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/smart-home/home-digital-twin-explained",
     "cluster": "smart-home"
   },
