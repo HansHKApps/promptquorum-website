@@ -1,0 +1,600 @@
+
+## 2026-12-19 (vs origin/main)
+- **Dayflow is a free, MIT-licensed Mac app that turns low-frequency screenshots into a work timeline; analysis can run entirely on your Mac through Ollama or LM Studio.** Cloud analysis is optional. Version 2.9.11 dates from 13 December 2026. Based on maker sources, not hands-on testing.
+- Maintenance: version 2.9.11 was released on 13 December 2026 and the repository was updated the same day, so the project is actively developed.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11 fixes timeline processing with ChatGPT (Codex CLI)
+- **Capture settings.** The source code of version 2.9.11 sets one screenshot every 10 seconds by default, with options from 1 to 60 seconds, and 10 GB storage limits each for recordings and timelapses.
+- **Start and stop.** Recording can be started or stopped from the menu bar, or automated through Shortcuts with the `dayflow://start-recording` and `dayflow://stop-recording` links.
+- Connecting AI Assistants to Your Timeline
+- **Dayflow can also hand your timeline to an AI assistant.** The maker documents a built-in MCP connection, set up under Settings → MCP / CLI in Dayflow 2.2.0 or newer. Its [integrations page](https://www.dayflow.so/integrations/) lists Codex and Claude Code as verified, while the Claude Desktop, Cur
+- A connection adds a second data path: an assistant that runs in the cloud receives whatever it retrieves from your timeline, even if Dayflow analyzed your screen locally. Per the [maker\'s data-path page](https://www.dayflow.so/privacy/local-and-cloud-processing/), leaving "Allow edits" off keeps th
+- For local mode, the source code of version 2.9.11 recommends Qwen3-VL 4B (about 5 GB of VRAM, according to the app) and keeps Qwen2.5-VL 3B as the older option. The maker says local results may be slightly less detailed. Its FAQ also says ChatGPT and Claude need a paid subscription, while local mode
+- Version 2.9.11 shipped on 13 December 2026.
+- **Teams that need time-clock records or invoices.** The maker says Dayflow does not create invoices or approve payroll.
+- The code is public under the MIT license, and the privacy policy describes local, own-provider and cloud modes. A screen timeline can contain sensitive material, so a local model is the path that keeps screenshots on the Mac. PromptQuorum has not audited the app or its network traffic.
+- Can I pause Dayflow or remove recorded data?
+- Yes, per the maker: recording starts and stops from the menu bar, and recordings can be deleted from the local Dayflow folder at any time.
+- Dayflow is a good fit if you use a Mac, want an automatic and open-source record of your workday, and are ready to run Ollama or LM Studio so the analysis stays on your machine. It has an MIT license, a free tier and a release on 13 December 2026.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg and the release date of version 2.9.11.
+- [Integrations page](https://www.dayflow.so/integrations/) — MCP setup and tested assistants.
+- [Local and cloud processing](https://www.dayflow.so/privacy/local-and-cloud-processing/) — data paths, including assistant access.
+- [Product details](https://www.dayflow.so/product-details/) — export and what the app does not do.
+- **Dayflow ist eine kostenlose Mac-App unter MIT-Lizenz, die seltene Bildschirmfotos in eine Zeitleiste verwandelt; die Analyse kann über Ollama oder LM Studio ganz auf Ihrem Mac laufen.** Cloud-Analyse ist optional. Version 2.9.11 stammt vom 13. Dezember 2026. Grundlage sind Herstellerangaben, keine
+- Pflege: Version 2.9.11 erschien am 13. Dezember 2026 und das Repository wurde am selben Tag aktualisiert, das Projekt wird also aktiv entwickelt.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11 behebt die Zeitleisten-Verarbeitung mit ChatGPT (Codex CLI)
+- [dayflow.so](https://www.dayflow.so/de/)
+- [Datenschutzerklärung von Dayflow](https://www.dayflow.so/de/privacy/)
+- **Aufnahmeeinstellungen.** Der Quellcode von Version 2.9.11 sieht standardmäßig ein Bildschirmfoto alle 10 Sekunden vor, wählbar von 1 bis 60 Sekunden, sowie Speichergrenzen von je 10 GB für Aufnahmen und Zeitraffer.
+- **Starten und Stoppen.** Die Aufnahme lässt sich über die Menüleiste starten und beenden oder mit Kurzbefehlen über die Links `dayflow://start-recording` und `dayflow://stop-recording` automatisieren.
+- KI-Assistenten mit Ihrer Zeitleiste verbinden
+- **Dayflow kann Ihre Zeitleiste auch an einen KI-Assistenten weitergeben.** Der Hersteller dokumentiert eine eingebaute MCP-Verbindung, die ab Dayflow 2.2.0 unter Settings → MCP / CLI eingerichtet wird. Die [Integrationsseite](https://www.dayflow.so/de/integrations/) nennt Codex und Claude Code als g
+- Eine Verbindung eröffnet einen zweiten Datenweg: Ein Assistent, der in der Cloud läuft, erhält alles, was er aus Ihrer Zeitleiste abruft, auch wenn Dayflow den Bildschirm lokal ausgewertet hat. Laut der [Herstellerseite zu den Datenwegen](https://www.dayflow.so/de/privacy/local-and-cloud-processing/
+- Für den lokalen Betrieb empfiehlt der Quellcode von Version 2.9.11 Qwen3-VL 4B (laut App etwa 5 GB VRAM); Qwen2.5-VL 3B bleibt als ältere Wahl. Der Hersteller schreibt, lokale Ergebnisse könnten etwas weniger detailliert ausfallen. Laut seiner FAQ brauchen ChatGPT und Claude ein kostenpflichtiges Ab
+- Version 2.9.11 erschien am 13. Dezember 2026.
+- **Teams, die eine offizielle Zeiterfassung oder Rechnungen brauchen.** Laut Hersteller erstellt Dayflow keine Rechnungen und gibt keine Lohnabrechnung frei; es ist ein persönliches Arbeitstagebuch, keine Stempeluhr.
+- Der Code ist unter MIT-Lizenz öffentlich, und die Datenschutzerklärung beschreibt lokale, eigene Anbieter- und Cloud-Modi. Eine Bildschirm-Zeitleiste kann Vertrauliches enthalten; mit einem lokalen Modell bleiben die Bildschirmfotos auf dem Mac. PromptQuorum hat weder die App noch ihren Netzwerkverk
+- Kann ich Dayflow pausieren oder Aufnahmen löschen?
+- Ja, laut Hersteller: Die Aufnahme lässt sich über die Menüleiste starten und stoppen, und Aufnahmen können jederzeit im lokalen Dayflow-Ordner gelöscht werden.
+- Dayflow passt, wenn Sie einen Mac nutzen, Ihren Arbeitstag automatisch und quelloffen festhalten möchten und bereit sind, Ollama oder LM Studio zu betreiben, damit die Analyse auf Ihrem Rechner bleibt. Es hat eine MIT-Lizenz, einen kostenlosen Tarif und ein Release vom 13. Dezember 2026.
+- [Dayflow-Website](https://www.dayflow.so/de/) — Funktionen, Voraussetzungen und der Windows-Hinweis.
+- [Preisseite](https://www.dayflow.so/de/pricing/) — Tarife Free, Pro und Enterprise sowie die FAQ zum Datenweg.
+- [Datenschutzerklärung](https://www.dayflow.so/de/privacy/) — lokale, eigene und Cloud-Modi, Analysedaten und Datenverarbeitung.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg und das Veröffentlichungsdatum von Version 2.9.11.
+- [Integrationsseite](https://www.dayflow.so/de/integrations/) — MCP-Einrichtung und geprüfte Assistenten.
+- [Lokale und Cloud-Verarbeitung](https://www.dayflow.so/de/privacy/local-and-cloud-processing/) — Datenwege einschließlich Assistentenzugriff.
+- [Produktdetails](https://www.dayflow.so/de/product-details/) — Export und was die App nicht leistet.
+- **Dayflow est une application Mac gratuite sous licence MIT qui transforme des captures d’écran espacées en chronologie ; l’analyse peut tourner entièrement sur votre Mac via Ollama ou LM Studio.** Le cloud est facultatif. La version 2.9.11 date du 13 décembre 2026. Sources : l’éditeur, sans essai p
+- Connecter des assistants IA
+- Maintenance : la version 2.9.11 est sortie le 13 décembre 2026 et le dépôt a été mis à jour le même jour, le projet est donc activement développé.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la 2.9.11 corrige le traitement avec ChatGPT (Codex CLI)
+- [dayflow.so](https://www.dayflow.so/fr/)
+- [Politique de confidentialité de Dayflow](https://www.dayflow.so/fr/privacy/)
+- **Réglages de capture.** Le code source de la version 2.9.11 prévoit par défaut une capture toutes les 10 secondes, réglable de 1 à 60 secondes, et des limites de stockage de 10 Go pour les enregistrements comme pour les timelapses.
+- **Démarrage et arrêt.** L’enregistrement se lance ou s’arrête depuis la barre des menus, ou s’automatise avec Raccourcis grâce aux liens `dayflow://start-recording` et `dayflow://stop-recording`.
+- Connecter des assistants IA à votre chronologie
+- **Dayflow peut aussi transmettre votre chronologie à un assistant IA.** L’éditeur documente une connexion MCP intégrée, à configurer dans Settings → MCP / CLI avec Dayflow 2.2.0 ou plus récent. Sa [page des intégrations](https://www.dayflow.so/fr/integrations/) indique Codex et Claude Code comme vér
+- Une connexion ajoute un second chemin pour les données : un assistant exécuté dans le cloud reçoit ce qu’il va chercher dans votre chronologie, même si Dayflow a analysé l’écran en local. Selon la [page de l’éditeur sur les flux de données](https://www.dayflow.so/fr/privacy/local-and-cloud-processin
+- En mode local, le code source de la version 2.9.11 recommande Qwen3-VL 4B (environ 5 Go de VRAM selon l’application) et conserve Qwen2.5-VL 3B comme ancienne option. L’éditeur précise que les résultats locaux peuvent être un peu moins détaillés. Selon sa FAQ, ChatGPT et Claude exigent un abonnement 
+- La version 2.9.11 est sortie le 13 décembre 2026.
+- **Équipes qui ont besoin d’un pointage officiel ou de factures.** L’éditeur indique que Dayflow n’établit pas de factures et ne valide pas la paie.
+- Le code est public sous licence MIT et la politique de confidentialité décrit les modes local, fournisseur personnel et cloud. Une chronologie d’écran peut contenir des informations sensibles ; avec un modèle local, les captures restent sur le Mac. PromptQuorum n’a audité ni l’application ni son tra
+- Peut-on mettre Dayflow en pause ou supprimer les données ?
+- Oui, selon l’éditeur : l’enregistrement se démarre et s’arrête depuis la barre des menus, et les enregistrements peuvent être supprimés à tout moment dans le dossier local de Dayflow.
+- Dayflow convient si vous utilisez un Mac, voulez un suivi automatique et open source de votre journée de travail, et êtes prêt à faire tourner Ollama ou LM Studio pour que l’analyse reste sur votre machine. Elle a une licence MIT, une offre gratuite et une version du 13 décembre 2026.
+- [Site de Dayflow](https://www.dayflow.so/fr/) — fonctionnalités, prérequis et mention de Windows.
+- [Page des tarifs](https://www.dayflow.so/fr/pricing/) — offres Free, Pro et Enterprise et FAQ sur le circuit des données.
+- [Politique de confidentialité](https://www.dayflow.so/fr/privacy/) — modes local, fournisseur personnel et cloud, statistiques et traitement des données.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg et date de sortie de la version 2.9.11.
+- [Page des intégrations](https://www.dayflow.so/fr/integrations/) — configuration MCP et assistants vérifiés.
+- [Traitement local et cloud](https://www.dayflow.so/fr/privacy/local-and-cloud-processing/) — flux de données, accès des assistants compris.
+- [Détails du produit](https://www.dayflow.so/fr/product-details/) — export et fonctions absentes.
+- **Dayflowは、低頻度のスクリーンショットから作業タイムラインを作るMac向け無料アプリ（MITライセンス）で、分析はOllamaまたはLM Studio経由で自分のMac上だけで実行できます。** クラウド分析は任意です。バージョン2.9.11は2026年12月13日公開。内容は開発元の情報に基づき、実機テストはしていません。
+- メンテナンス：バージョン2.9.11は2026年12月13日に公開され、リポジトリも同日に更新されたため、活発に開発されています。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11でChatGPT（Codex CLI）利用時の処理を修正
+- [dayflow.so](https://www.dayflow.so/ja/)
+- [Dayflowのプライバシーポリシー](https://www.dayflow.so/ja/privacy/)
+- **記録の設定。** バージョン2.9.11のソースコードでは、初期設定は10秒ごとに1枚のスクリーンショットで、1～60秒から選べます。保存上限は録画とタイムラプスがそれぞれ10GBです。
+- **開始と停止。** 記録はメニューバーから開始・停止できるほか、`dayflow://start-recording` と `dayflow://stop-recording` のリンクを使ってショートカットで自動化できます。
+- **Dayflowはタイムラインを AIアシスタントに渡すこともできます。** 開発元は内蔵のMCP接続を案内しており、Dayflow 2.2.0以降の Settings → MCP / CLI で設定します。[連携ページ](https://www.dayflow.so/ja/integrations/)では CodexとClaude Codeが確認済みとされ、Claude Desktop、Cursor、VS Codeの選択肢は動作確認済みとは記載されていません。
+- 接続するとデータの経路がもう一つ増えます。画面の分析をローカルで行っていても、クラウドで動くアシスタントはタイムラインから取得した内容を受け取ります。[開発元のデータ経路の説明](https://www.dayflow.so/ja/privacy/local-and-cloud-processing/)によると、「Allow edits」をオフのままにすればアシスタントは読み取り専用になります。
+- ローカルモードでは、バージョン2.9.11のソースコードがQwen3-VL 4B（アプリの表示でVRAM約5GB）を推奨し、Qwen2.5-VL 3Bは旧来の選択肢として残されています。開発元は、ローカルの結果はやや詳細さに欠ける場合があるとしています。FAQによると、ChatGPTとClaudeには有料プランが必要で、ローカルモデルやGeminiの無料枠は費用がかかりません。
+- バージョン2.9.11が2026年12月13日に公開されました。
+- **勤怠記録や請求書作成が必要なチーム。** 開発元は、Dayflowは請求書の発行や給与の承認を行わないとしています。
+- コードはMITライセンスで公開され、プライバシーポリシーにはローカル、自分のプロバイダー、クラウドの各モードが説明されています。画面のタイムラインには機密情報が含まれる可能性があり、ローカルモデルならスクリーンショットはMac内に残ります。PromptQuorumはアプリや通信内容を監査していません。
+- 開発元によると可能です。記録はメニューバーから開始・停止でき、録画データはローカルのDayflowフォルダーからいつでも削除できます。
+- Macを使っていて、仕事の一日を自動かつオープンソースで記録したく、分析を手元にとどめるためにOllamaやLM Studioを動かす用意があるなら、Dayflowは向いています。MITライセンス、無料プラン、2026年12月13日のリリースがあります。
+- [Dayflow公式サイト](https://www.dayflow.so/ja/) — 機能、動作要件、Windows版の告知。
+- [料金ページ](https://www.dayflow.so/ja/pricing/) — Free、Pro、Enterpriseの各プランとデータ経路に関するFAQ。
+- [プライバシーポリシー](https://www.dayflow.so/ja/privacy/) — ローカル、自分のプロバイダー、クラウドの各モード、利用分析、データの扱い。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmgとバージョン2.9.11の公開日。
+- [連携ページ](https://www.dayflow.so/ja/integrations/) — MCPの設定と確認済みのアシスタント。
+- [ローカル処理とクラウド処理](https://www.dayflow.so/ja/privacy/local-and-cloud-processing/) — アシスタント接続を含むデータ経路。
+- [製品の詳細](https://www.dayflow.so/ja/product-details/) — 書き出し機能と対応していないこと。
+- **Dayflow是一款免费的Mac应用（MIT许可证），把低频截屏整理成工作时间线，分析可通过Ollama或LM Studio完全在本机运行。** 云端分析为可选项。2.9.11版发布于2026年12月13日。本文依据开发者资料，未做实测。
+- 维护情况：2.9.11版于2026年12月13日发布，仓库当天也有更新，项目仍在积极开发。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11修复了ChatGPT（Codex CLI）时间线处理问题
+- [dayflow.so](https://www.dayflow.so/zh-CN/)
+- [Dayflow隐私政策](https://www.dayflow.so/zh-CN/privacy/)
+- **截屏设置。** 2.9.11版源代码默认每10秒截屏一次，可在1到60秒之间选择；录像和延时影片各有10GB的存储上限。
+- **开始与停止。** 可从菜单栏开始或停止记录，也可以用快捷指令通过 `dayflow://start-recording` 和 `dayflow://stop-recording` 链接实现自动化。
+- **Dayflow还可以把你的时间线提供给AI助手。** 开发者说明了内置的MCP连接，需在Dayflow 2.2.0或更新版本的 Settings → MCP / CLI 中设置。[集成页面](https://www.dayflow.so/zh-CN/integrations/)列出Codex和Claude Code为已验证，Claude Desktop、Cursor和VS Code选项未标明经过测试。
+- 连接后会多出一条数据通道：即使屏幕分析在本地完成，在云端运行的助手仍会收到它从时间线中读取的内容。据[开发者的数据路径说明](https://www.dayflow.so/zh-CN/privacy/local-and-cloud-processing/)，保持“Allow edits”关闭，助手只能读取。
+- 本地模式下，2.9.11版源代码推荐Qwen3-VL 4B（应用标注约需5GB显存），并保留Qwen2.5-VL 3B作为旧选项。开发者称本地结果的细节可能略少。其FAQ还指出，ChatGPT和Claude需要付费订阅，而本地模型或Gemini免费额度无需费用。
+- **需要考勤记录或开具发票的团队。** 开发者表示Dayflow不生成发票，也不审批薪资。
+- 代码以MIT许可证公开，隐私政策说明了本地、自带服务商和云端三种模式。屏幕时间线可能包含敏感内容，使用本地模型时截屏保留在Mac上。PromptQuorum没有审计该应用或其网络流量。
+- 据开发者介绍可以：记录可从菜单栏开始和停止，录制内容可随时在本地的Dayflow文件夹中删除。
+- 如果你用Mac，想要自动且开源的工作日记录，并愿意运行Ollama或LM Studio让分析留在本机，Dayflow就很合适。它有MIT许可证、免费套餐，以及2026年12月13日发布的版本。
+- [Dayflow官网](https://www.dayflow.so/zh-CN/) — 功能、系统要求和Windows版预告。
+- [价格页](https://www.dayflow.so/zh-CN/pricing/) — Free、Pro和Enterprise套餐以及数据路径常见问题。
+- [隐私政策](https://www.dayflow.so/zh-CN/privacy/) — 本地、自带服务商和云端模式、使用数据与数据处理。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg和2.9.11版的发布日期。
+- [集成页面](https://www.dayflow.so/zh-CN/integrations/) — MCP设置与已验证的助手。
+- [本地与云端处理](https://www.dayflow.so/zh-CN/privacy/local-and-cloud-processing/) — 数据路径，包括助手访问。
+- [产品详情](https://www.dayflow.so/zh-CN/product-details/) — 导出功能与不支持的事项。
+- **Dayflow es una app gratuita para Mac con licencia MIT que convierte capturas poco frecuentes en una cronología; el análisis puede hacerse por completo en tu Mac con Ollama o LM Studio.** La nube es opcional. La versión 2.9.11 es del 13 de diciembre de 2026. Fuentes del fabricante, sin pruebas prác
+- Conectar asistentes de IA
+- Mantenimiento: la versión 2.9.11 salió el 13 de diciembre de 2026 y el repositorio se actualizó ese mismo día, así que el proyecto se desarrolla activamente.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la 2.9.11 corrige el procesamiento con ChatGPT (Codex CLI)
+- [dayflow.so](https://www.dayflow.so/es/)
+- [Política de privacidad de Dayflow](https://www.dayflow.so/es/privacy/)
+- **Ajustes de captura.** El código fuente de la versión 2.9.11 fija por defecto una captura cada 10 segundos, ajustable de 1 a 60 segundos, y un límite de almacenamiento de 10 GB para grabaciones y otro para los timelapses.
+- **Iniciar y detener.** La grabación se inicia o detiene desde la barra de menús, o se automatiza con Atajos mediante los enlaces `dayflow://start-recording` y `dayflow://stop-recording`.
+- Conectar asistentes de IA a tu cronología
+- **Dayflow también puede entregar tu cronología a un asistente de IA.** El fabricante documenta una conexión MCP integrada, que se configura en Settings → MCP / CLI con Dayflow 2.2.0 o posterior. Su [página de integraciones](https://www.dayflow.so/es/integrations/) da por verificados Codex y Claude C
+- Una conexión añade una segunda vía para los datos: un asistente que funciona en la nube recibe lo que consulta en tu cronología, aunque Dayflow haya analizado la pantalla en local. Según la [página del fabricante sobre las rutas de datos](https://www.dayflow.so/es/privacy/local-and-cloud-processing/
+- En modo local, el código fuente de la versión 2.9.11 recomienda Qwen3-VL 4B (unos 5 GB de VRAM según la app) y mantiene Qwen2.5-VL 3B como opción anterior. El fabricante señala que los resultados locales pueden ser algo menos detallados. Según su FAQ, ChatGPT y Claude requieren una suscripción de pa
+- La versión 2.9.11 salió el 13 de diciembre de 2026.
+- **Equipos que necesitan control horario oficial o facturas.** El fabricante indica que Dayflow no genera facturas ni aprueba nóminas.
+- El código es público con licencia MIT y la política de privacidad describe los modos local, con proveedor propio y en la nube. Una cronología de pantalla puede contener información sensible; con un modelo local las capturas se quedan en el Mac. PromptQuorum no ha auditado la app ni su tráfico de red
+- ¿Puedo pausar Dayflow o borrar lo grabado?
+- Sí, según el fabricante: la grabación se inicia y detiene desde la barra de menús, y las grabaciones se pueden borrar en cualquier momento de la carpeta local de Dayflow.
+- Dayflow encaja si usas un Mac, quieres un registro automático y de código abierto de tu jornada y estás dispuesto a ejecutar Ollama o LM Studio para que el análisis se quede en tu equipo. Tiene licencia MIT, un plan gratuito y una versión del 13 de diciembre de 2026.
+- [Sitio web de Dayflow](https://www.dayflow.so/es/) — funciones, requisitos y el aviso sobre Windows.
+- [Página de precios](https://www.dayflow.so/es/pricing/) — planes Free, Pro y Enterprise y las preguntas sobre la ruta de los datos.
+- [Política de privacidad](https://www.dayflow.so/es/privacy/) — modos local, proveedor propio y nube, analíticas y tratamiento de datos.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg y la fecha de publicación de la versión 2.9.11.
+- [Página de integraciones](https://www.dayflow.so/es/integrations/) — configuración de MCP y asistentes verificados.
+- [Procesamiento local y en la nube](https://www.dayflow.so/es/privacy/local-and-cloud-processing/) — rutas de datos, incluido el acceso de asistentes.
+- [Detalles del producto](https://www.dayflow.so/es/product-details/) — exportación y lo que la app no hace.
+- **O Dayflow é um app gratuito para Mac, com licença MIT, que transforma capturas pouco frequentes em uma linha do tempo; a análise pode rodar inteiramente no seu Mac com Ollama ou LM Studio.** A nuvem é opcional. A versão 2.9.11 é de 13 de dezembro de 2026. Fontes do fabricante, sem testes práticos.
+- Conectar assistentes de IA
+- Manutenção: a versão 2.9.11 saiu em 13 de dezembro de 2026 e o repositório foi atualizado no mesmo dia, então o projeto está em desenvolvimento ativo.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — a 2.9.11 corrige o processamento com ChatGPT (Codex CLI)
+- **Ajustes de captura.** O código-fonte da versão 2.9.11 define por padrão uma captura a cada 10 segundos, ajustável de 1 a 60 segundos, e limites de armazenamento de 10 GB para gravações e 10 GB para timelapses.
+- **Iniciar e parar.** A gravação é iniciada ou interrompida pela barra de menus, ou automatizada com o app Atalhos pelos links `dayflow://start-recording` e `dayflow://stop-recording`.
+- Como conectar assistentes de IA à sua linha do tempo
+- **O Dayflow também pode entregar a sua linha do tempo a um assistente de IA.** O fabricante documenta uma conexão MCP integrada, configurada em Settings → MCP / CLI no Dayflow 2.2.0 ou mais recente. A [página de integrações](https://www.dayflow.so/integrations/) indica Codex e Claude Code como verif
+- Uma conexão cria um segundo caminho para os dados: um assistente que roda na nuvem recebe o que consultar na sua linha do tempo, mesmo que o Dayflow tenha analisado a tela localmente. Segundo a [página do fabricante sobre os caminhos dos dados](https://www.dayflow.so/privacy/local-and-cloud-processi
+- No modo local, o código-fonte da versão 2.9.11 recomenda o Qwen3-VL 4B (cerca de 5 GB de VRAM, segundo o app) e mantém o Qwen2.5-VL 3B como opção anterior. O fabricante diz que os resultados locais podem ser um pouco menos detalhados. Segundo o FAQ dele, ChatGPT e Claude exigem assinatura paga, enqu
+- A versão 2.9.11 saiu em 13 de dezembro de 2026.
+- **Equipes que precisam de ponto oficial ou notas de cobrança.** O fabricante informa que o Dayflow não gera faturas nem aprova folha de pagamento.
+- O código é público sob licença MIT, e a política de privacidade descreve os modos local, com provedor próprio e na nuvem. Uma linha do tempo da tela pode conter dados sensíveis; com um modelo local, as capturas ficam no Mac. A PromptQuorum não auditou o app nem o tráfego de rede.
+- Posso pausar o Dayflow ou apagar o que foi gravado?
+- Sim, segundo o fabricante: a gravação começa e para pela barra de menus, e as gravações podem ser apagadas a qualquer momento na pasta local do Dayflow.
+- O Dayflow é uma boa opção se você usa um Mac, quer um registro automático e de código aberto do seu dia de trabalho e está disposto a rodar Ollama ou LM Studio para que a análise fique na sua máquina. Tem licença MIT, um plano gratuito e uma versão de 13 de dezembro de 2026.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg e a data de lançamento da versão 2.9.11.
+- [Página de integrações](https://www.dayflow.so/integrations/) — configuração do MCP e assistentes verificados.
+- [Processamento local e na nuvem](https://www.dayflow.so/privacy/local-and-cloud-processing/) — caminhos dos dados, inclusive o acesso de assistentes.
+- [Detalhes do produto](https://www.dayflow.so/product-details/) — exportação e o que o app não faz.
+- **Dayflow تطبيق Mac مجاني بترخيص MIT يحوّل لقطات شاشة متباعدة إلى جدول زمني، ويمكن تشغيل تحليله بالكامل على جهازك عبر Ollama أو LM Studio.** التحليل السحابي اختياري. الإصدار 2.9.11 بتاريخ 13 ديسمبر 2026. المصدر معلومات المطوّر، دون تجربة عملية.
+- ربط مساعدي الذكاء الاصطناعي
+- الصيانة: صدر الإصدار 2.9.11 في 13 ديسمبر 2026 وحُدّث المستودع في اليوم نفسه، لذا فالمشروع قيد التطوير النشط.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — الإصدار 2.9.11 يصلح المعالجة عبر ChatGPT (Codex CLI)
+- **إعدادات الالتقاط.** تضبط الشيفرة المصدرية للإصدار 2.9.11 لقطة كل 10 ثوانٍ افتراضيًا، مع خيارات من ثانية إلى 60 ثانية، وحدّ تخزين 10 غيغابايت للتسجيلات ومثله للفيديوهات المسرّعة.
+- **التشغيل والإيقاف.** يمكن بدء التسجيل أو إيقافه من شريط القوائم، أو أتمتته عبر تطبيق الاختصارات بالرابطين `dayflow://start-recording` و`dayflow://stop-recording`.
+- ربط مساعدي الذكاء الاصطناعي بجدولك الزمني
+- **يستطيع Dayflow أيضًا إتاحة جدولك الزمني لمساعد ذكاء اصطناعي.** توثّق الجهة المطوّرة اتصال MCP مدمجًا يُضبط من Settings → MCP / CLI في Dayflow 2.2.0 أو أحدث. وتذكر [صفحة التكاملات](https://www.dayflow.so/integrations/) أن Codex وClaude Code مُتحقَّق منهما، أما خيارات Claude Desktop وCursor وVS Code
+- يضيف الاتصال مسارًا ثانيًا للبيانات: المساعد الذي يعمل في السحابة يتلقى ما يسترجعه من جدولك الزمني حتى لو حلّل Dayflow الشاشة محليًا. ووفق [صفحة المطوّر عن مسارات البيانات](https://www.dayflow.so/privacy/local-and-cloud-processing/)، يبقى المساعد للقراءة فقط ما دام خيار "Allow edits" متوقفًا.
+- في الوضع المحلي توصي الشيفرة المصدرية للإصدار 2.9.11 بنموذج Qwen3-VL 4B (نحو 5 غيغابايت من ذاكرة VRAM بحسب التطبيق) وتُبقي Qwen2.5-VL 3B خيارًا أقدم. وتقول الجهة المطوّرة إن النتائج المحلية قد تكون أقل تفصيلًا بعض الشيء. وتذكر في الأسئلة الشائعة أن ChatGPT وClaude يتطلبان اشتراكًا مدفوعًا، بينما لا 
+- صدر الإصدار 2.9.11 في 13 ديسمبر 2026.
+- **الفرق التي تحتاج إلى سجلات حضور رسمية أو فواتير.** تقول الجهة المطوّرة إن Dayflow لا يُنشئ فواتير ولا يعتمد الرواتب.
+- الشيفرة منشورة بترخيص MIT، وتصف سياسة الخصوصية الوضع المحلي ووضع مزوّدك الخاص والوضع السحابي. قد يحتوي الجدول الزمني للشاشة على مواد حساسة، ومع نموذج محلي تبقى اللقطات على جهاز Mac. لم تدقّق PromptQuorum التطبيق ولا حركة شبكته.
+- هل يمكنني إيقاف Dayflow مؤقتًا أو حذف التسجيلات؟
+- نعم بحسب الجهة المطوّرة: يبدأ التسجيل ويتوقف من شريط القوائم، ويمكن حذف التسجيلات في أي وقت من مجلد Dayflow المحلي.
+- يناسب Dayflow من يستخدم جهاز Mac ويريد سجلًا تلقائيًا ومفتوح المصدر ليوم عمله ومستعدًا لتشغيل Ollama أو LM Studio كي يبقى التحليل على جهازه. له ترخيص MIT وخطة مجانية وإصدار بتاريخ 13 ديسمبر 2026.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg وتاريخ إصدار النسخة 2.9.11.
+- [صفحة التكاملات](https://www.dayflow.so/integrations/) — إعداد MCP والمساعدون المتحقَّق منهم.
+- [المعالجة المحلية والسحابية](https://www.dayflow.so/privacy/local-and-cloud-processing/) — مسارات البيانات ومنها وصول المساعدين.
+- [تفاصيل المنتج](https://www.dayflow.so/product-details/) — التصدير وما لا يفعله التطبيق.
+- **Dayflow는 드문 간격의 스크린샷을 업무 타임라인으로 만드는 Mac용 무료 앱(MIT 라이선스)이며, 분석은 Ollama나 LM Studio로 내 Mac에서만 실행할 수 있습니다.** 클라우드 분석은 선택입니다. 버전 2.9.11은 2026년 12월 13일에 나왔습니다. 개발사 자료 기준이며 직접 테스트하지 않았습니다.
+- 유지보수: 버전 2.9.11이 2026년 12월 13일에 출시되었고 저장소도 같은 날 업데이트되어 활발히 개발되고 있습니다.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11은 ChatGPT(Codex CLI) 처리 오류를 수정했습니다
+- [dayflow.so](https://www.dayflow.so/ko/)
+- [Dayflow 개인정보 처리방침](https://www.dayflow.so/ko/privacy/)
+- **캡처 설정.** 버전 2.9.11 소스 코드의 기본값은 10초마다 스크린샷 1장이며 1~60초 중에서 고를 수 있습니다. 녹화와 타임랩스의 저장 한도는 각각 10GB입니다.
+- **시작과 중지.** 메뉴 막대에서 기록을 시작하거나 멈출 수 있고, `dayflow://start-recording`과 `dayflow://stop-recording` 링크로 단축어 자동화도 가능합니다.
+- **Dayflow는 타임라인을 AI 어시스턴트에 제공할 수도 있습니다.** 개발사는 내장 MCP 연결을 안내하며, Dayflow 2.2.0 이상의 Settings → MCP / CLI에서 설정합니다. [연동 페이지](https://www.dayflow.so/ko/integrations/)는 Codex와 Claude Code를 확인된 항목으로 소개하고, Claude Desktop, Cursor, VS Code 옵션은 테스트했다고 표시하지 않습니다.
+- 연결하면 데이터가 나가는 경로가 하나 더 생깁니다. 화면 분석을 로컬에서 했더라도 클라우드에서 동작하는 어시스턴트는 타임라인에서 가져간 내용을 받습니다. [개발사의 데이터 경로 설명](https://www.dayflow.so/ko/privacy/local-and-cloud-processing/)에 따르면 "Allow edits"를 꺼 두면 어시스턴트는 읽기만 할 수 있습니다.
+- 로컬 모드에서 버전 2.9.11 소스 코드는 Qwen3-VL 4B(앱 표기 기준 VRAM 약 5GB)를 권장하고, Qwen2.5-VL 3B는 이전 선택지로 남겨 둡니다. 개발사는 로컬 결과가 다소 덜 상세할 수 있다고 밝힙니다. FAQ에 따르면 ChatGPT와 Claude는 유료 구독이 필요하고, 로컬 모델이나 Gemini 무료 등급은 비용이 들지 않습니다.
+- 버전 2.9.11이 2026년 12월 13일에 출시되었습니다.
+- **공식 근태 기록이나 청구서가 필요한 팀.** 개발사에 따르면 Dayflow는 청구서를 만들거나 급여를 승인하지 않습니다.
+- 코드는 MIT 라이선스로 공개되어 있고, 개인정보 처리방침은 로컬, 자체 제공업체, 클라우드 모드를 설명합니다. 화면 타임라인에는 민감한 내용이 담길 수 있으며, 로컬 모델을 쓰면 스크린샷이 Mac에 남습니다. PromptQuorum은 앱이나 네트워크 트래픽을 감사하지 않았습니다.
+- 개발사에 따르면 가능합니다. 메뉴 막대에서 기록을 시작하고 멈출 수 있으며, 녹화 데이터는 로컬 Dayflow 폴더에서 언제든 삭제할 수 있습니다.
+- Mac을 사용하고, 업무일을 자동으로 그리고 오픈소스로 기록하고 싶으며, 분석을 내 기기에 두기 위해 Ollama나 LM Studio를 실행할 준비가 되어 있다면 Dayflow가 잘 맞습니다. MIT 라이선스, 무료 플랜, 2026년 12월 13일의 릴리스가 있습니다.
+- [Dayflow 공식 사이트](https://www.dayflow.so/ko/) — 기능, 요구 사항, Windows 버전 안내.
+- [가격 페이지](https://www.dayflow.so/ko/pricing/) — Free, Pro, Enterprise 플랜과 데이터 경로 FAQ.
+- [개인정보 처리방침](https://www.dayflow.so/ko/privacy/) — 로컬, 내 제공자, 클라우드 모드, 사용 분석, 데이터 처리.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg와 버전 2.9.11의 출시일.
+- [연동 페이지](https://www.dayflow.so/ko/integrations/) — MCP 설정과 확인된 어시스턴트.
+- [로컬 및 클라우드 처리](https://www.dayflow.so/ko/privacy/local-and-cloud-processing/) — 어시스턴트 접근을 포함한 데이터 경로.
+- [제품 상세](https://www.dayflow.so/ko/product-details/) — 내보내기 기능과 지원하지 않는 것.
+
+## 2026-12-19 (vs origin/main)
+- **Dayflow is a free, MIT-licensed Mac app that turns low-frequency screenshots into a work timeline; analysis can run entirely on your Mac through Ollama or LM Studio.** Cloud analysis is optional. Version 2.9.11 dates from 13 December 2026. Based on maker sources, not hands-on testing.
+- Maintenance: version 2.9.11 was released on 13 December 2026 and the repository was updated the same day, so the project is actively developed.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11 fixes timeline processing with ChatGPT (Codex CLI)
+- **Capture settings.** The source code of version 2.9.11 sets one screenshot every 10 seconds by default, with options from 1 to 60 seconds, and 10 GB storage limits each for recordings and timelapses.
+- **Start and stop.** Recording can be started or stopped from the menu bar, or automated through Shortcuts with the `dayflow://start-recording` and `dayflow://stop-recording` links.
+- Connecting AI Assistants to Your Timeline
+- **Dayflow can also hand your timeline to an AI assistant.** The maker documents a built-in MCP connection, set up under Settings → MCP / CLI in Dayflow 2.2.0 or newer. Its [integrations page](https://www.dayflow.so/integrations/) lists Codex and Claude Code as verified, while the Claude Desktop, Cur
+- A connection adds a second data path: an assistant that runs in the cloud receives whatever it retrieves from your timeline, even if Dayflow analyzed your screen locally. Per the [maker\'s data-path page](https://www.dayflow.so/privacy/local-and-cloud-processing/), leaving "Allow edits" off keeps th
+- For local mode, the source code of version 2.9.11 recommends Qwen3-VL 4B (about 5 GB of VRAM, according to the app) and keeps Qwen2.5-VL 3B as the older option. The maker says local results may be slightly less detailed. Its FAQ also says ChatGPT and Claude need a paid subscription, while local mode
+- Version 2.9.11 shipped on 13 December 2026.
+- **Teams that need time-clock records or invoices.** The maker says Dayflow does not create invoices or approve payroll.
+- The code is public under the MIT license, and the privacy policy describes local, own-provider and cloud modes. A screen timeline can contain sensitive material, so a local model is the path that keeps screenshots on the Mac. PromptQuorum has not audited the app or its network traffic.
+- Can I pause Dayflow or remove recorded data?
+- Yes, per the maker: recording starts and stops from the menu bar, and recordings can be deleted from the local Dayflow folder at any time.
+- Dayflow is a good fit if you use a Mac, want an automatic and open-source record of your workday, and are ready to run Ollama or LM Studio so the analysis stays on your machine. It has an MIT license, a free tier and a release on 13 December 2026.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg and the release date of version 2.9.11.
+- [Integrations page](https://www.dayflow.so/integrations/) — MCP setup and tested assistants.
+- [Local and cloud processing](https://www.dayflow.so/privacy/local-and-cloud-processing/) — data paths, including assistant access.
+- [Product details](https://www.dayflow.so/product-details/) — export and what the app does not do.
+- **Dayflow ist eine kostenlose Mac-App unter MIT-Lizenz, die seltene Bildschirmfotos in eine Zeitleiste verwandelt; die Analyse kann über Ollama oder LM Studio ganz auf Ihrem Mac laufen.** Cloud-Analyse ist optional. Version 2.9.11 stammt vom 13. Dezember 2026. Grundlage sind Herstellerangaben, keine
+- Pflege: Version 2.9.11 erschien am 13. Dezember 2026 und das Repository wurde am selben Tag aktualisiert, das Projekt wird also aktiv entwickelt.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11 behebt die Zeitleisten-Verarbeitung mit ChatGPT (Codex CLI)
+- [dayflow.so](https://www.dayflow.so/de/)
+- [Datenschutzerklärung von Dayflow](https://www.dayflow.so/de/privacy/)
+- **Aufnahmeeinstellungen.** Der Quellcode von Version 2.9.11 sieht standardmäßig ein Bildschirmfoto alle 10 Sekunden vor, wählbar von 1 bis 60 Sekunden, sowie Speichergrenzen von je 10 GB für Aufnahmen und Zeitraffer.
+- **Starten und Stoppen.** Die Aufnahme lässt sich über die Menüleiste starten und beenden oder mit Kurzbefehlen über die Links `dayflow://start-recording` und `dayflow://stop-recording` automatisieren.
+- KI-Assistenten mit Ihrer Zeitleiste verbinden
+- **Dayflow kann Ihre Zeitleiste auch an einen KI-Assistenten weitergeben.** Der Hersteller dokumentiert eine eingebaute MCP-Verbindung, die ab Dayflow 2.2.0 unter Settings → MCP / CLI eingerichtet wird. Die [Integrationsseite](https://www.dayflow.so/de/integrations/) nennt Codex und Claude Code als g
+- Eine Verbindung eröffnet einen zweiten Datenweg: Ein Assistent, der in der Cloud läuft, erhält alles, was er aus Ihrer Zeitleiste abruft, auch wenn Dayflow den Bildschirm lokal ausgewertet hat. Laut der [Herstellerseite zu den Datenwegen](https://www.dayflow.so/de/privacy/local-and-cloud-processing/
+- Für den lokalen Betrieb empfiehlt der Quellcode von Version 2.9.11 Qwen3-VL 4B (laut App etwa 5 GB VRAM); Qwen2.5-VL 3B bleibt als ältere Wahl. Der Hersteller schreibt, lokale Ergebnisse könnten etwas weniger detailliert ausfallen. Laut seiner FAQ brauchen ChatGPT und Claude ein kostenpflichtiges Ab
+- Version 2.9.11 erschien am 13. Dezember 2026.
+- **Teams, die eine offizielle Zeiterfassung oder Rechnungen brauchen.** Laut Hersteller erstellt Dayflow keine Rechnungen und gibt keine Lohnabrechnung frei; es ist ein persönliches Arbeitstagebuch, keine Stempeluhr.
+- Der Code ist unter MIT-Lizenz öffentlich, und die Datenschutzerklärung beschreibt lokale, eigene Anbieter- und Cloud-Modi. Eine Bildschirm-Zeitleiste kann Vertrauliches enthalten; mit einem lokalen Modell bleiben die Bildschirmfotos auf dem Mac. PromptQuorum hat weder die App noch ihren Netzwerkverk
+- Kann ich Dayflow pausieren oder Aufnahmen löschen?
+- Ja, laut Hersteller: Die Aufnahme lässt sich über die Menüleiste starten und stoppen, und Aufnahmen können jederzeit im lokalen Dayflow-Ordner gelöscht werden.
+- Dayflow passt, wenn Sie einen Mac nutzen, Ihren Arbeitstag automatisch und quelloffen festhalten möchten und bereit sind, Ollama oder LM Studio zu betreiben, damit die Analyse auf Ihrem Rechner bleibt. Es hat eine MIT-Lizenz, einen kostenlosen Tarif und ein Release vom 13. Dezember 2026.
+- [Dayflow-Website](https://www.dayflow.so/de/) — Funktionen, Voraussetzungen und der Windows-Hinweis.
+- [Preisseite](https://www.dayflow.so/de/pricing/) — Tarife Free, Pro und Enterprise sowie die FAQ zum Datenweg.
+- [Datenschutzerklärung](https://www.dayflow.so/de/privacy/) — lokale, eigene und Cloud-Modi, Analysedaten und Datenverarbeitung.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg und das Veröffentlichungsdatum von Version 2.9.11.
+- [Integrationsseite](https://www.dayflow.so/de/integrations/) — MCP-Einrichtung und geprüfte Assistenten.
+- [Lokale und Cloud-Verarbeitung](https://www.dayflow.so/de/privacy/local-and-cloud-processing/) — Datenwege einschließlich Assistentenzugriff.
+- [Produktdetails](https://www.dayflow.so/de/product-details/) — Export und was die App nicht leistet.
+- **Dayflow est une application Mac gratuite sous licence MIT qui transforme des captures d’écran espacées en chronologie ; l’analyse peut tourner entièrement sur votre Mac via Ollama ou LM Studio.** Le cloud est facultatif. La version 2.9.11 date du 13 décembre 2026. Sources : l’éditeur, sans essai p
+- Connecter des assistants IA
+- Maintenance : la version 2.9.11 est sortie le 13 décembre 2026 et le dépôt a été mis à jour le même jour, le projet est donc activement développé.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la 2.9.11 corrige le traitement avec ChatGPT (Codex CLI)
+- [dayflow.so](https://www.dayflow.so/fr/)
+- [Politique de confidentialité de Dayflow](https://www.dayflow.so/fr/privacy/)
+- **Réglages de capture.** Le code source de la version 2.9.11 prévoit par défaut une capture toutes les 10 secondes, réglable de 1 à 60 secondes, et des limites de stockage de 10 Go pour les enregistrements comme pour les timelapses.
+- **Démarrage et arrêt.** L’enregistrement se lance ou s’arrête depuis la barre des menus, ou s’automatise avec Raccourcis grâce aux liens `dayflow://start-recording` et `dayflow://stop-recording`.
+- Connecter des assistants IA à votre chronologie
+- **Dayflow peut aussi transmettre votre chronologie à un assistant IA.** L’éditeur documente une connexion MCP intégrée, à configurer dans Settings → MCP / CLI avec Dayflow 2.2.0 ou plus récent. Sa [page des intégrations](https://www.dayflow.so/fr/integrations/) indique Codex et Claude Code comme vér
+- Une connexion ajoute un second chemin pour les données : un assistant exécuté dans le cloud reçoit ce qu’il va chercher dans votre chronologie, même si Dayflow a analysé l’écran en local. Selon la [page de l’éditeur sur les flux de données](https://www.dayflow.so/fr/privacy/local-and-cloud-processin
+- En mode local, le code source de la version 2.9.11 recommande Qwen3-VL 4B (environ 5 Go de VRAM selon l’application) et conserve Qwen2.5-VL 3B comme ancienne option. L’éditeur précise que les résultats locaux peuvent être un peu moins détaillés. Selon sa FAQ, ChatGPT et Claude exigent un abonnement 
+- La version 2.9.11 est sortie le 13 décembre 2026.
+- **Équipes qui ont besoin d’un pointage officiel ou de factures.** L’éditeur indique que Dayflow n’établit pas de factures et ne valide pas la paie.
+- Le code est public sous licence MIT et la politique de confidentialité décrit les modes local, fournisseur personnel et cloud. Une chronologie d’écran peut contenir des informations sensibles ; avec un modèle local, les captures restent sur le Mac. PromptQuorum n’a audité ni l’application ni son tra
+- Peut-on mettre Dayflow en pause ou supprimer les données ?
+- Oui, selon l’éditeur : l’enregistrement se démarre et s’arrête depuis la barre des menus, et les enregistrements peuvent être supprimés à tout moment dans le dossier local de Dayflow.
+- Dayflow convient si vous utilisez un Mac, voulez un suivi automatique et open source de votre journée de travail, et êtes prêt à faire tourner Ollama ou LM Studio pour que l’analyse reste sur votre machine. Elle a une licence MIT, une offre gratuite et une version du 13 décembre 2026.
+- [Site de Dayflow](https://www.dayflow.so/fr/) — fonctionnalités, prérequis et mention de Windows.
+- [Page des tarifs](https://www.dayflow.so/fr/pricing/) — offres Free, Pro et Enterprise et FAQ sur le circuit des données.
+- [Politique de confidentialité](https://www.dayflow.so/fr/privacy/) — modes local, fournisseur personnel et cloud, statistiques et traitement des données.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg et date de sortie de la version 2.9.11.
+- [Page des intégrations](https://www.dayflow.so/fr/integrations/) — configuration MCP et assistants vérifiés.
+- [Traitement local et cloud](https://www.dayflow.so/fr/privacy/local-and-cloud-processing/) — flux de données, accès des assistants compris.
+- [Détails du produit](https://www.dayflow.so/fr/product-details/) — export et fonctions absentes.
+- **Dayflowは、低頻度のスクリーンショットから作業タイムラインを作るMac向け無料アプリ（MITライセンス）で、分析はOllamaまたはLM Studio経由で自分のMac上だけで実行できます。** クラウド分析は任意です。バージョン2.9.11は2026年12月13日公開。内容は開発元の情報に基づき、実機テストはしていません。
+- メンテナンス：バージョン2.9.11は2026年12月13日に公開され、リポジトリも同日に更新されたため、活発に開発されています。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11でChatGPT（Codex CLI）利用時の処理を修正
+- [dayflow.so](https://www.dayflow.so/ja/)
+- [Dayflowのプライバシーポリシー](https://www.dayflow.so/ja/privacy/)
+- **記録の設定。** バージョン2.9.11のソースコードでは、初期設定は10秒ごとに1枚のスクリーンショットで、1～60秒から選べます。保存上限は録画とタイムラプスがそれぞれ10GBです。
+- **開始と停止。** 記録はメニューバーから開始・停止できるほか、`dayflow://start-recording` と `dayflow://stop-recording` のリンクを使ってショートカットで自動化できます。
+- **Dayflowはタイムラインを AIアシスタントに渡すこともできます。** 開発元は内蔵のMCP接続を案内しており、Dayflow 2.2.0以降の Settings → MCP / CLI で設定します。[連携ページ](https://www.dayflow.so/ja/integrations/)では CodexとClaude Codeが確認済みとされ、Claude Desktop、Cursor、VS Codeの選択肢は動作確認済みとは記載されていません。
+- 接続するとデータの経路がもう一つ増えます。画面の分析をローカルで行っていても、クラウドで動くアシスタントはタイムラインから取得した内容を受け取ります。[開発元のデータ経路の説明](https://www.dayflow.so/ja/privacy/local-and-cloud-processing/)によると、「Allow edits」をオフのままにすればアシスタントは読み取り専用になります。
+- ローカルモードでは、バージョン2.9.11のソースコードがQwen3-VL 4B（アプリの表示でVRAM約5GB）を推奨し、Qwen2.5-VL 3Bは旧来の選択肢として残されています。開発元は、ローカルの結果はやや詳細さに欠ける場合があるとしています。FAQによると、ChatGPTとClaudeには有料プランが必要で、ローカルモデルやGeminiの無料枠は費用がかかりません。
+- バージョン2.9.11が2026年12月13日に公開されました。
+- **勤怠記録や請求書作成が必要なチーム。** 開発元は、Dayflowは請求書の発行や給与の承認を行わないとしています。
+- コードはMITライセンスで公開され、プライバシーポリシーにはローカル、自分のプロバイダー、クラウドの各モードが説明されています。画面のタイムラインには機密情報が含まれる可能性があり、ローカルモデルならスクリーンショットはMac内に残ります。PromptQuorumはアプリや通信内容を監査していません。
+- 開発元によると可能です。記録はメニューバーから開始・停止でき、録画データはローカルのDayflowフォルダーからいつでも削除できます。
+- Macを使っていて、仕事の一日を自動かつオープンソースで記録したく、分析を手元にとどめるためにOllamaやLM Studioを動かす用意があるなら、Dayflowは向いています。MITライセンス、無料プラン、2026年12月13日のリリースがあります。
+- [Dayflow公式サイト](https://www.dayflow.so/ja/) — 機能、動作要件、Windows版の告知。
+- [料金ページ](https://www.dayflow.so/ja/pricing/) — Free、Pro、Enterpriseの各プランとデータ経路に関するFAQ。
+- [プライバシーポリシー](https://www.dayflow.so/ja/privacy/) — ローカル、自分のプロバイダー、クラウドの各モード、利用分析、データの扱い。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmgとバージョン2.9.11の公開日。
+- [連携ページ](https://www.dayflow.so/ja/integrations/) — MCPの設定と確認済みのアシスタント。
+- [ローカル処理とクラウド処理](https://www.dayflow.so/ja/privacy/local-and-cloud-processing/) — アシスタント接続を含むデータ経路。
+- [製品の詳細](https://www.dayflow.so/ja/product-details/) — 書き出し機能と対応していないこと。
+- **Dayflow是一款免费的Mac应用（MIT许可证），把低频截屏整理成工作时间线，分析可通过Ollama或LM Studio完全在本机运行。** 云端分析为可选项。2.9.11版发布于2026年12月13日。本文依据开发者资料，未做实测。
+- 维护情况：2.9.11版于2026年12月13日发布，仓库当天也有更新，项目仍在积极开发。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11修复了ChatGPT（Codex CLI）时间线处理问题
+- [dayflow.so](https://www.dayflow.so/zh-CN/)
+- [Dayflow隐私政策](https://www.dayflow.so/zh-CN/privacy/)
+- **截屏设置。** 2.9.11版源代码默认每10秒截屏一次，可在1到60秒之间选择；录像和延时影片各有10GB的存储上限。
+- **开始与停止。** 可从菜单栏开始或停止记录，也可以用快捷指令通过 `dayflow://start-recording` 和 `dayflow://stop-recording` 链接实现自动化。
+- **Dayflow还可以把你的时间线提供给AI助手。** 开发者说明了内置的MCP连接，需在Dayflow 2.2.0或更新版本的 Settings → MCP / CLI 中设置。[集成页面](https://www.dayflow.so/zh-CN/integrations/)列出Codex和Claude Code为已验证，Claude Desktop、Cursor和VS Code选项未标明经过测试。
+- 连接后会多出一条数据通道：即使屏幕分析在本地完成，在云端运行的助手仍会收到它从时间线中读取的内容。据[开发者的数据路径说明](https://www.dayflow.so/zh-CN/privacy/local-and-cloud-processing/)，保持“Allow edits”关闭，助手只能读取。
+- 本地模式下，2.9.11版源代码推荐Qwen3-VL 4B（应用标注约需5GB显存），并保留Qwen2.5-VL 3B作为旧选项。开发者称本地结果的细节可能略少。其FAQ还指出，ChatGPT和Claude需要付费订阅，而本地模型或Gemini免费额度无需费用。
+- **需要考勤记录或开具发票的团队。** 开发者表示Dayflow不生成发票，也不审批薪资。
+- 代码以MIT许可证公开，隐私政策说明了本地、自带服务商和云端三种模式。屏幕时间线可能包含敏感内容，使用本地模型时截屏保留在Mac上。PromptQuorum没有审计该应用或其网络流量。
+- 据开发者介绍可以：记录可从菜单栏开始和停止，录制内容可随时在本地的Dayflow文件夹中删除。
+- 如果你用Mac，想要自动且开源的工作日记录，并愿意运行Ollama或LM Studio让分析留在本机，Dayflow就很合适。它有MIT许可证、免费套餐，以及2026年12月13日发布的版本。
+- [Dayflow官网](https://www.dayflow.so/zh-CN/) — 功能、系统要求和Windows版预告。
+- [价格页](https://www.dayflow.so/zh-CN/pricing/) — Free、Pro和Enterprise套餐以及数据路径常见问题。
+- [隐私政策](https://www.dayflow.so/zh-CN/privacy/) — 本地、自带服务商和云端模式、使用数据与数据处理。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg和2.9.11版的发布日期。
+- [集成页面](https://www.dayflow.so/zh-CN/integrations/) — MCP设置与已验证的助手。
+- [本地与云端处理](https://www.dayflow.so/zh-CN/privacy/local-and-cloud-processing/) — 数据路径，包括助手访问。
+- [产品详情](https://www.dayflow.so/zh-CN/product-details/) — 导出功能与不支持的事项。
+- **Dayflow es una app gratuita para Mac con licencia MIT que convierte capturas poco frecuentes en una cronología; el análisis puede hacerse en tu Mac con Ollama o LM Studio.** La nube es opcional. La versión 2.9.11 es del 13 de diciembre de 2026. Fuentes del fabricante, sin pruebas prácticas.
+- Conectar asistentes de IA
+- Mantenimiento: la versión 2.9.11 salió el 13 de diciembre de 2026 y el repositorio se actualizó ese mismo día, así que el proyecto se desarrolla activamente.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la 2.9.11 corrige el procesamiento con ChatGPT (Codex CLI)
+- [dayflow.so](https://www.dayflow.so/es/)
+- [Política de privacidad de Dayflow](https://www.dayflow.so/es/privacy/)
+- **Ajustes de captura.** El código fuente de la versión 2.9.11 fija por defecto una captura cada 10 segundos, ajustable de 1 a 60 segundos, y un límite de almacenamiento de 10 GB para grabaciones y otro para los timelapses.
+- **Iniciar y detener.** La grabación se inicia o detiene desde la barra de menús, o se automatiza con Atajos mediante los enlaces `dayflow://start-recording` y `dayflow://stop-recording`.
+- Conectar asistentes de IA a tu cronología
+- **Dayflow también puede entregar tu cronología a un asistente de IA.** El fabricante documenta una conexión MCP integrada, que se configura en Settings → MCP / CLI con Dayflow 2.2.0 o posterior. Su [página de integraciones](https://www.dayflow.so/es/integrations/) da por verificados Codex y Claude C
+- Una conexión añade una segunda vía para los datos: un asistente que funciona en la nube recibe lo que consulta en tu cronología, aunque Dayflow haya analizado la pantalla en local. Según la [página del fabricante sobre las rutas de datos](https://www.dayflow.so/es/privacy/local-and-cloud-processing/
+- En modo local, el código fuente de la versión 2.9.11 recomienda Qwen3-VL 4B (unos 5 GB de VRAM según la app) y mantiene Qwen2.5-VL 3B como opción anterior. El fabricante señala que los resultados locales pueden ser algo menos detallados. Según su FAQ, ChatGPT y Claude requieren una suscripción de pa
+- La versión 2.9.11 salió el 13 de diciembre de 2026.
+- **Equipos que necesitan control horario oficial o facturas.** El fabricante indica que Dayflow no genera facturas ni aprueba nóminas.
+- El código es público con licencia MIT y la política de privacidad describe los modos local, con proveedor propio y en la nube. Una cronología de pantalla puede contener información sensible; con un modelo local las capturas se quedan en el Mac. PromptQuorum no ha auditado la app ni su tráfico de red
+- ¿Puedo pausar Dayflow o borrar lo grabado?
+- Sí, según el fabricante: la grabación se inicia y detiene desde la barra de menús, y las grabaciones se pueden borrar en cualquier momento de la carpeta local de Dayflow.
+- Dayflow encaja si usas un Mac, quieres un registro automático y de código abierto de tu jornada y estás dispuesto a ejecutar Ollama o LM Studio para que el análisis se quede en tu equipo. Tiene licencia MIT, un plan gratuito y una versión del 13 de diciembre de 2026.
+- [Sitio web de Dayflow](https://www.dayflow.so/es/) — funciones, requisitos y el aviso sobre Windows.
+- [Página de precios](https://www.dayflow.so/es/pricing/) — planes Free, Pro y Enterprise y las preguntas sobre la ruta de los datos.
+- [Política de privacidad](https://www.dayflow.so/es/privacy/) — modos local, proveedor propio y nube, analíticas y tratamiento de datos.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg y la fecha de publicación de la versión 2.9.11.
+- [Página de integraciones](https://www.dayflow.so/es/integrations/) — configuración de MCP y asistentes verificados.
+- [Procesamiento local y en la nube](https://www.dayflow.so/es/privacy/local-and-cloud-processing/) — rutas de datos, incluido el acceso de asistentes.
+- [Detalles del producto](https://www.dayflow.so/es/product-details/) — exportación y lo que la app no hace.
+- **O Dayflow é um app gratuito para Mac, com licença MIT, que transforma capturas pouco frequentes em uma linha do tempo; a análise pode rodar no seu Mac com Ollama ou LM Studio.** A nuvem é opcional. A versão 2.9.11 é de 13 de dezembro de 2026. Sem testes práticos.
+- Conectar assistentes de IA
+- Manutenção: a versão 2.9.11 saiu em 13 de dezembro de 2026 e o repositório foi atualizado no mesmo dia, então o projeto está em desenvolvimento ativo.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — a 2.9.11 corrige o processamento com ChatGPT (Codex CLI)
+- **Ajustes de captura.** O código-fonte da versão 2.9.11 define por padrão uma captura a cada 10 segundos, ajustável de 1 a 60 segundos, e limites de armazenamento de 10 GB para gravações e 10 GB para timelapses.
+- **Iniciar e parar.** A gravação é iniciada ou interrompida pela barra de menus, ou automatizada com o app Atalhos pelos links `dayflow://start-recording` e `dayflow://stop-recording`.
+- Como conectar assistentes de IA à sua linha do tempo
+- **O Dayflow também pode entregar a sua linha do tempo a um assistente de IA.** O fabricante documenta uma conexão MCP integrada, configurada em Settings → MCP / CLI no Dayflow 2.2.0 ou mais recente. A [página de integrações](https://www.dayflow.so/integrations/) indica Codex e Claude Code como verif
+- Uma conexão cria um segundo caminho para os dados: um assistente que roda na nuvem recebe o que consultar na sua linha do tempo, mesmo que o Dayflow tenha analisado a tela localmente. Segundo a [página do fabricante sobre os caminhos dos dados](https://www.dayflow.so/privacy/local-and-cloud-processi
+- No modo local, o código-fonte da versão 2.9.11 recomenda o Qwen3-VL 4B (cerca de 5 GB de VRAM, segundo o app) e mantém o Qwen2.5-VL 3B como opção anterior. O fabricante diz que os resultados locais podem ser um pouco menos detalhados. Segundo o FAQ dele, ChatGPT e Claude exigem assinatura paga, enqu
+- A versão 2.9.11 saiu em 13 de dezembro de 2026.
+- **Equipes que precisam de ponto oficial ou notas de cobrança.** O fabricante informa que o Dayflow não gera faturas nem aprova folha de pagamento.
+- O código é público sob licença MIT, e a política de privacidade descreve os modos local, com provedor próprio e na nuvem. Uma linha do tempo da tela pode conter dados sensíveis; com um modelo local, as capturas ficam no Mac. A PromptQuorum não auditou o app nem o tráfego de rede.
+- Posso pausar o Dayflow ou apagar o que foi gravado?
+- Sim, segundo o fabricante: a gravação começa e para pela barra de menus, e as gravações podem ser apagadas a qualquer momento na pasta local do Dayflow.
+- O Dayflow é uma boa opção se você usa um Mac, quer um registro automático e de código aberto do seu dia de trabalho e está disposto a rodar Ollama ou LM Studio para que a análise fique na sua máquina. Tem licença MIT, um plano gratuito e uma versão de 13 de dezembro de 2026.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg e a data de lançamento da versão 2.9.11.
+- [Página de integrações](https://www.dayflow.so/integrations/) — configuração do MCP e assistentes verificados.
+- [Processamento local e na nuvem](https://www.dayflow.so/privacy/local-and-cloud-processing/) — caminhos dos dados, inclusive o acesso de assistentes.
+- [Detalhes do produto](https://www.dayflow.so/product-details/) — exportação e o que o app não faz.
+- **Dayflow تطبيق Mac مجاني بترخيص MIT يحوّل لقطات شاشة متباعدة إلى جدول زمني، ويمكن تشغيل تحليله بالكامل على جهازك عبر Ollama أو LM Studio.** التحليل السحابي اختياري. الإصدار 2.9.11 بتاريخ 13 ديسمبر 2026. المصدر معلومات المطوّر، دون تجربة عملية.
+- ربط مساعدي الذكاء الاصطناعي
+- الصيانة: صدر الإصدار 2.9.11 في 13 ديسمبر 2026 وحُدّث المستودع في اليوم نفسه، لذا فالمشروع قيد التطوير النشط.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — الإصدار 2.9.11 يصلح المعالجة عبر ChatGPT (Codex CLI)
+- **إعدادات الالتقاط.** تضبط الشيفرة المصدرية للإصدار 2.9.11 لقطة كل 10 ثوانٍ افتراضيًا، مع خيارات من ثانية إلى 60 ثانية، وحدّ تخزين 10 غيغابايت للتسجيلات ومثله للفيديوهات المسرّعة.
+- **التشغيل والإيقاف.** يمكن بدء التسجيل أو إيقافه من شريط القوائم، أو أتمتته عبر تطبيق الاختصارات بالرابطين `dayflow://start-recording` و`dayflow://stop-recording`.
+- ربط مساعدي الذكاء الاصطناعي بجدولك الزمني
+- **يستطيع Dayflow أيضًا إتاحة جدولك الزمني لمساعد ذكاء اصطناعي.** توثّق الجهة المطوّرة اتصال MCP مدمجًا يُضبط من Settings → MCP / CLI في Dayflow 2.2.0 أو أحدث. وتذكر [صفحة التكاملات](https://www.dayflow.so/integrations/) أن Codex وClaude Code مُتحقَّق منهما، أما خيارات Claude Desktop وCursor وVS Code
+- يضيف الاتصال مسارًا ثانيًا للبيانات: المساعد الذي يعمل في السحابة يتلقى ما يسترجعه من جدولك الزمني حتى لو حلّل Dayflow الشاشة محليًا. ووفق [صفحة المطوّر عن مسارات البيانات](https://www.dayflow.so/privacy/local-and-cloud-processing/)، يبقى المساعد للقراءة فقط ما دام خيار "Allow edits" متوقفًا.
+- في الوضع المحلي توصي الشيفرة المصدرية للإصدار 2.9.11 بنموذج Qwen3-VL 4B (نحو 5 غيغابايت من ذاكرة VRAM بحسب التطبيق) وتُبقي Qwen2.5-VL 3B خيارًا أقدم. وتقول الجهة المطوّرة إن النتائج المحلية قد تكون أقل تفصيلًا بعض الشيء. وتذكر في الأسئلة الشائعة أن ChatGPT وClaude يتطلبان اشتراكًا مدفوعًا، بينما لا 
+- صدر الإصدار 2.9.11 في 13 ديسمبر 2026.
+- **الفرق التي تحتاج إلى سجلات حضور رسمية أو فواتير.** تقول الجهة المطوّرة إن Dayflow لا يُنشئ فواتير ولا يعتمد الرواتب.
+- الشيفرة منشورة بترخيص MIT، وتصف سياسة الخصوصية الوضع المحلي ووضع مزوّدك الخاص والوضع السحابي. قد يحتوي الجدول الزمني للشاشة على مواد حساسة، ومع نموذج محلي تبقى اللقطات على جهاز Mac. لم تدقّق PromptQuorum التطبيق ولا حركة شبكته.
+- هل يمكنني إيقاف Dayflow مؤقتًا أو حذف التسجيلات؟
+- نعم بحسب الجهة المطوّرة: يبدأ التسجيل ويتوقف من شريط القوائم، ويمكن حذف التسجيلات في أي وقت من مجلد Dayflow المحلي.
+- يناسب Dayflow من يستخدم جهاز Mac ويريد سجلًا تلقائيًا ومفتوح المصدر ليوم عمله ومستعدًا لتشغيل Ollama أو LM Studio كي يبقى التحليل على جهازه. له ترخيص MIT وخطة مجانية وإصدار بتاريخ 13 ديسمبر 2026.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg وتاريخ إصدار النسخة 2.9.11.
+- [صفحة التكاملات](https://www.dayflow.so/integrations/) — إعداد MCP والمساعدون المتحقَّق منهم.
+- [المعالجة المحلية والسحابية](https://www.dayflow.so/privacy/local-and-cloud-processing/) — مسارات البيانات ومنها وصول المساعدين.
+- [تفاصيل المنتج](https://www.dayflow.so/product-details/) — التصدير وما لا يفعله التطبيق.
+- **Dayflow는 드문 간격의 스크린샷을 업무 타임라인으로 만드는 Mac용 무료 앱(MIT 라이선스)이며, 분석은 Ollama나 LM Studio로 내 Mac에서만 실행할 수 있습니다.** 클라우드 분석은 선택입니다. 버전 2.9.11은 2026년 12월 13일에 나왔습니다. 개발사 자료 기준이며 직접 테스트하지 않았습니다.
+- 유지보수: 버전 2.9.11이 2026년 12월 13일에 출시되었고 저장소도 같은 날 업데이트되어 활발히 개발되고 있습니다.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11은 ChatGPT(Codex CLI) 처리 오류를 수정했습니다
+- [dayflow.so](https://www.dayflow.so/ko/)
+- [Dayflow 개인정보 처리방침](https://www.dayflow.so/ko/privacy/)
+- **캡처 설정.** 버전 2.9.11 소스 코드의 기본값은 10초마다 스크린샷 1장이며 1~60초 중에서 고를 수 있습니다. 녹화와 타임랩스의 저장 한도는 각각 10GB입니다.
+- **시작과 중지.** 메뉴 막대에서 기록을 시작하거나 멈출 수 있고, `dayflow://start-recording`과 `dayflow://stop-recording` 링크로 단축어 자동화도 가능합니다.
+- **Dayflow는 타임라인을 AI 어시스턴트에 제공할 수도 있습니다.** 개발사는 내장 MCP 연결을 안내하며, Dayflow 2.2.0 이상의 Settings → MCP / CLI에서 설정합니다. [연동 페이지](https://www.dayflow.so/ko/integrations/)는 Codex와 Claude Code를 확인된 항목으로 소개하고, Claude Desktop, Cursor, VS Code 옵션은 테스트했다고 표시하지 않습니다.
+- 연결하면 데이터가 나가는 경로가 하나 더 생깁니다. 화면 분석을 로컬에서 했더라도 클라우드에서 동작하는 어시스턴트는 타임라인에서 가져간 내용을 받습니다. [개발사의 데이터 경로 설명](https://www.dayflow.so/ko/privacy/local-and-cloud-processing/)에 따르면 "Allow edits"를 꺼 두면 어시스턴트는 읽기만 할 수 있습니다.
+- 로컬 모드에서 버전 2.9.11 소스 코드는 Qwen3-VL 4B(앱 표기 기준 VRAM 약 5GB)를 권장하고, Qwen2.5-VL 3B는 이전 선택지로 남겨 둡니다. 개발사는 로컬 결과가 다소 덜 상세할 수 있다고 밝힙니다. FAQ에 따르면 ChatGPT와 Claude는 유료 구독이 필요하고, 로컬 모델이나 Gemini 무료 등급은 비용이 들지 않습니다.
+- 버전 2.9.11이 2026년 12월 13일에 출시되었습니다.
+- **공식 근태 기록이나 청구서가 필요한 팀.** 개발사에 따르면 Dayflow는 청구서를 만들거나 급여를 승인하지 않습니다.
+- 코드는 MIT 라이선스로 공개되어 있고, 개인정보 처리방침은 로컬, 자체 제공업체, 클라우드 모드를 설명합니다. 화면 타임라인에는 민감한 내용이 담길 수 있으며, 로컬 모델을 쓰면 스크린샷이 Mac에 남습니다. PromptQuorum은 앱이나 네트워크 트래픽을 감사하지 않았습니다.
+- 개발사에 따르면 가능합니다. 메뉴 막대에서 기록을 시작하고 멈출 수 있으며, 녹화 데이터는 로컬 Dayflow 폴더에서 언제든 삭제할 수 있습니다.
+- Mac을 사용하고, 업무일을 자동으로 그리고 오픈소스로 기록하고 싶으며, 분석을 내 기기에 두기 위해 Ollama나 LM Studio를 실행할 준비가 되어 있다면 Dayflow가 잘 맞습니다. MIT 라이선스, 무료 플랜, 2026년 12월 13일의 릴리스가 있습니다.
+- [Dayflow 공식 사이트](https://www.dayflow.so/ko/) — 기능, 요구 사항, Windows 버전 안내.
+- [가격 페이지](https://www.dayflow.so/ko/pricing/) — Free, Pro, Enterprise 플랜과 데이터 경로 FAQ.
+- [개인정보 처리방침](https://www.dayflow.so/ko/privacy/) — 로컬, 내 제공자, 클라우드 모드, 사용 분석, 데이터 처리.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg와 버전 2.9.11의 출시일.
+- [연동 페이지](https://www.dayflow.so/ko/integrations/) — MCP 설정과 확인된 어시스턴트.
+- [로컬 및 클라우드 처리](https://www.dayflow.so/ko/privacy/local-and-cloud-processing/) — 어시스턴트 접근을 포함한 데이터 경로.
+- [제품 상세](https://www.dayflow.so/ko/product-details/) — 내보내기 기능과 지원하지 않는 것.
+
+## 2026-12-19 (vs origin/main)
+- **Dayflow is a free, MIT-licensed Mac app that turns low-frequency screenshots into a work timeline; analysis can run entirely on your Mac through Ollama or LM Studio.** Cloud analysis is optional. Version 2.9.11 dates from 13 December 2026. Based on maker sources, not hands-on testing.
+- Maintenance: version 2.9.11 was released on 13 December 2026 and the repository was updated the same day, so the project is actively developed.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11 fixes timeline processing with ChatGPT (Codex CLI)
+- **Capture settings.** The source code of version 2.9.11 sets one screenshot every 10 seconds by default, with options from 1 to 60 seconds, and 10 GB storage limits each for recordings and timelapses.
+- **Start and stop.** Recording can be started or stopped from the menu bar, or automated through Shortcuts with the `dayflow://start-recording` and `dayflow://stop-recording` links.
+- Connecting AI Assistants to Your Timeline
+- **Dayflow can also hand your timeline to an AI assistant.** The maker documents a built-in MCP connection, set up under Settings → MCP / CLI in Dayflow 2.2.0 or newer. Its [integrations page](https://www.dayflow.so/integrations/) lists Codex and Claude Code as verified, while the Claude Desktop, Cur
+- A connection adds a second data path: an assistant that runs in the cloud receives whatever it retrieves from your timeline, even if Dayflow analyzed your screen locally. Per the [maker\'s data-path page](https://www.dayflow.so/privacy/local-and-cloud-processing/), leaving "Allow edits" off keeps th
+- For local mode, the source code of version 2.9.11 recommends Qwen3-VL 4B (about 5 GB of VRAM, according to the app) and keeps Qwen2.5-VL 3B as the older option. The maker says local results may be slightly less detailed. Its FAQ also says ChatGPT and Claude need a paid subscription, while local mode
+- Version 2.9.11 shipped on 13 December 2026.
+- **Teams that need time-clock records or invoices.** The maker says Dayflow does not create invoices or approve payroll.
+- The code is public under the MIT license, and the privacy policy describes local, own-provider and cloud modes. A screen timeline can contain sensitive material, so a local model is the path that keeps screenshots on the Mac. PromptQuorum has not audited the app or its network traffic.
+- Can I pause Dayflow or remove recorded data?
+- Yes, per the maker: recording starts and stops from the menu bar, and recordings can be deleted from the local Dayflow folder at any time.
+- Dayflow is a good fit if you use a Mac, want an automatic and open-source record of your workday, and are ready to run Ollama or LM Studio so the analysis stays on your machine. It has an MIT license, a free tier and a release on 13 December 2026.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg and the release date of version 2.9.11.
+- [Integrations page](https://www.dayflow.so/integrations/) — MCP setup and tested assistants.
+- [Local and cloud processing](https://www.dayflow.so/privacy/local-and-cloud-processing/) — data paths, including assistant access.
+- [Product details](https://www.dayflow.so/product-details/) — export and what the app does not do.
+- **Dayflow ist eine kostenlose Mac-App unter MIT-Lizenz, die seltene Bildschirmfotos in eine Zeitleiste verwandelt; die Analyse kann über Ollama oder LM Studio ganz auf Ihrem Mac laufen.** Cloud-Analyse ist optional. Version 2.9.11 stammt vom 13. Dezember 2026. Grundlage sind Herstellerangaben, keine
+- Pflege: Version 2.9.11 erschien am 13. Dezember 2026 und das Repository wurde am selben Tag aktualisiert, das Projekt wird also aktiv entwickelt.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11 behebt die Zeitleisten-Verarbeitung mit ChatGPT (Codex CLI)
+- [dayflow.so](https://www.dayflow.so/de/)
+- [Datenschutzerklärung von Dayflow](https://www.dayflow.so/de/privacy/)
+- **Aufnahmeeinstellungen.** Der Quellcode von Version 2.9.11 sieht standardmäßig ein Bildschirmfoto alle 10 Sekunden vor, wählbar von 1 bis 60 Sekunden, sowie Speichergrenzen von je 10 GB für Aufnahmen und Zeitraffer.
+- **Starten und Stoppen.** Die Aufnahme lässt sich über die Menüleiste starten und beenden oder mit Kurzbefehlen über die Links `dayflow://start-recording` und `dayflow://stop-recording` automatisieren.
+- KI-Assistenten mit Ihrer Zeitleiste verbinden
+- **Dayflow kann Ihre Zeitleiste auch an einen KI-Assistenten weitergeben.** Der Hersteller dokumentiert eine eingebaute MCP-Verbindung, die ab Dayflow 2.2.0 unter Settings → MCP / CLI eingerichtet wird. Die [Integrationsseite](https://www.dayflow.so/de/integrations/) nennt Codex und Claude Code als g
+- Eine Verbindung eröffnet einen zweiten Datenweg: Ein Assistent, der in der Cloud läuft, erhält alles, was er aus Ihrer Zeitleiste abruft, auch wenn Dayflow den Bildschirm lokal ausgewertet hat. Laut der [Herstellerseite zu den Datenwegen](https://www.dayflow.so/de/privacy/local-and-cloud-processing/
+- Für den lokalen Betrieb empfiehlt der Quellcode von Version 2.9.11 Qwen3-VL 4B (laut App etwa 5 GB VRAM); Qwen2.5-VL 3B bleibt als ältere Wahl. Der Hersteller schreibt, lokale Ergebnisse könnten etwas weniger detailliert ausfallen. Laut seiner FAQ brauchen ChatGPT und Claude ein kostenpflichtiges Ab
+- Version 2.9.11 erschien am 13. Dezember 2026.
+- **Teams, die eine offizielle Zeiterfassung oder Rechnungen brauchen.** Laut Hersteller erstellt Dayflow keine Rechnungen und gibt keine Lohnabrechnung frei.
+- Der Code ist unter MIT-Lizenz öffentlich, und die Datenschutzerklärung beschreibt lokale, eigene Anbieter- und Cloud-Modi. Eine Bildschirm-Zeitleiste kann Vertrauliches enthalten; mit einem lokalen Modell bleiben die Bildschirmfotos auf dem Mac. PromptQuorum hat weder die App noch ihren Netzwerkverk
+- Kann ich Dayflow pausieren oder Aufnahmen löschen?
+- Ja, laut Hersteller: Die Aufnahme lässt sich über die Menüleiste starten und stoppen, und Aufnahmen können jederzeit im lokalen Dayflow-Ordner gelöscht werden.
+- Dayflow passt, wenn Sie einen Mac nutzen, Ihren Arbeitstag automatisch und quelloffen festhalten möchten und bereit sind, Ollama oder LM Studio zu betreiben, damit die Analyse auf Ihrem Rechner bleibt. Es hat eine MIT-Lizenz, einen kostenlosen Tarif und ein Release vom 13. Dezember 2026.
+- [Dayflow-Website](https://www.dayflow.so/de/) — Funktionen, Voraussetzungen und der Windows-Hinweis.
+- [Preisseite](https://www.dayflow.so/de/pricing/) — Tarife Free, Pro und Enterprise sowie die FAQ zum Datenweg.
+- [Datenschutzerklärung](https://www.dayflow.so/de/privacy/) — lokale, eigene und Cloud-Modi, Analysedaten und Datenverarbeitung.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg und das Veröffentlichungsdatum von Version 2.9.11.
+- [Integrationsseite](https://www.dayflow.so/de/integrations/) — MCP-Einrichtung und geprüfte Assistenten.
+- [Lokale und Cloud-Verarbeitung](https://www.dayflow.so/de/privacy/local-and-cloud-processing/) — Datenwege einschließlich Assistentenzugriff.
+- [Produktdetails](https://www.dayflow.so/de/product-details/) — Export und was die App nicht leistet.
+- **Dayflow est une application Mac gratuite sous licence MIT qui transforme des captures d’écran espacées en chronologie ; l’analyse peut tourner entièrement sur votre Mac via Ollama ou LM Studio.** Le cloud est facultatif. La version 2.9.11 date du 13 décembre 2026. Sources : l’éditeur, sans essai p
+- Connecter des assistants IA
+- Maintenance : la version 2.9.11 est sortie le 13 décembre 2026 et le dépôt a été mis à jour le même jour, le projet est donc activement développé.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la 2.9.11 corrige le traitement avec ChatGPT (Codex CLI)
+- [dayflow.so](https://www.dayflow.so/fr/)
+- [Politique de confidentialité de Dayflow](https://www.dayflow.so/fr/privacy/)
+- **Réglages de capture.** Le code source de la version 2.9.11 prévoit par défaut une capture toutes les 10 secondes, réglable de 1 à 60 secondes, et des limites de stockage de 10 Go pour les enregistrements comme pour les timelapses.
+- **Démarrage et arrêt.** L’enregistrement se lance ou s’arrête depuis la barre des menus, ou s’automatise avec Raccourcis grâce aux liens `dayflow://start-recording` et `dayflow://stop-recording`.
+- Connecter des assistants IA à votre chronologie
+- **Dayflow peut aussi transmettre votre chronologie à un assistant IA.** L’éditeur documente une connexion MCP intégrée, à configurer dans Settings → MCP / CLI avec Dayflow 2.2.0 ou plus récent. Sa [page des intégrations](https://www.dayflow.so/fr/integrations/) indique Codex et Claude Code comme vér
+- Une connexion ajoute un second chemin pour les données : un assistant exécuté dans le cloud reçoit ce qu’il va chercher dans votre chronologie, même si Dayflow a analysé l’écran en local. Selon la [page de l’éditeur sur les flux de données](https://www.dayflow.so/fr/privacy/local-and-cloud-processin
+- En mode local, le code source de la version 2.9.11 recommande Qwen3-VL 4B (environ 5 Go de VRAM selon l’application) et conserve Qwen2.5-VL 3B comme ancienne option. L’éditeur précise que les résultats locaux peuvent être un peu moins détaillés. Selon sa FAQ, ChatGPT et Claude exigent un abonnement 
+- La version 2.9.11 est sortie le 13 décembre 2026.
+- **Équipes qui ont besoin d’un pointage officiel ou de factures.** L’éditeur indique que Dayflow n’établit pas de factures et ne valide pas la paie.
+- Le code est public sous licence MIT et la politique de confidentialité décrit les modes local, fournisseur personnel et cloud. Une chronologie d’écran peut contenir des informations sensibles ; avec un modèle local, les captures restent sur le Mac. PromptQuorum n’a audité ni l’application ni son tra
+- Peut-on mettre Dayflow en pause ou supprimer les données ?
+- Oui, selon l’éditeur : l’enregistrement se démarre et s’arrête depuis la barre des menus, et les enregistrements peuvent être supprimés à tout moment dans le dossier local de Dayflow.
+- Dayflow convient si vous utilisez un Mac, voulez un suivi automatique et open source de votre journée de travail, et êtes prêt à faire tourner Ollama ou LM Studio pour que l’analyse reste sur votre machine. Elle a une licence MIT, une offre gratuite et une version du 13 décembre 2026.
+- [Site de Dayflow](https://www.dayflow.so/fr/) — fonctionnalités, prérequis et mention de Windows.
+- [Page des tarifs](https://www.dayflow.so/fr/pricing/) — offres Free, Pro et Enterprise et FAQ sur le circuit des données.
+- [Politique de confidentialité](https://www.dayflow.so/fr/privacy/) — modes local, fournisseur personnel et cloud, statistiques et traitement des données.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg et date de sortie de la version 2.9.11.
+- [Page des intégrations](https://www.dayflow.so/fr/integrations/) — configuration MCP et assistants vérifiés.
+- [Traitement local et cloud](https://www.dayflow.so/fr/privacy/local-and-cloud-processing/) — flux de données, accès des assistants compris.
+- [Détails du produit](https://www.dayflow.so/fr/product-details/) — export et fonctions absentes.
+- **Dayflowは、低頻度のスクリーンショットから作業タイムラインを作るMac向け無料アプリ（MITライセンス）で、分析はOllamaまたはLM Studio経由で自分のMac上だけで実行できます。** クラウド分析は任意です。バージョン2.9.11は2026年12月13日公開。内容は開発元の情報に基づき、実機テストはしていません。
+- メンテナンス：バージョン2.9.11は2026年12月13日に公開され、リポジトリも同日に更新されたため、活発に開発されています。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11でChatGPT（Codex CLI）利用時の処理を修正
+- [dayflow.so](https://www.dayflow.so/ja/)
+- [Dayflowのプライバシーポリシー](https://www.dayflow.so/ja/privacy/)
+- **記録の設定。** バージョン2.9.11のソースコードでは、初期設定は10秒ごとに1枚のスクリーンショットで、1～60秒から選べます。保存上限は録画とタイムラプスがそれぞれ10GBです。
+- **開始と停止。** 記録はメニューバーから開始・停止できるほか、`dayflow://start-recording` と `dayflow://stop-recording` のリンクを使ってショートカットで自動化できます。
+- **Dayflowはタイムラインを AIアシスタントに渡すこともできます。** 開発元は内蔵のMCP接続を案内しており、Dayflow 2.2.0以降の Settings → MCP / CLI で設定します。[連携ページ](https://www.dayflow.so/ja/integrations/)では CodexとClaude Codeが確認済みとされ、Claude Desktop、Cursor、VS Codeの選択肢は動作確認済みとは記載されていません。
+- 接続するとデータの経路がもう一つ増えます。画面の分析をローカルで行っていても、クラウドで動くアシスタントはタイムラインから取得した内容を受け取ります。[開発元のデータ経路の説明](https://www.dayflow.so/ja/privacy/local-and-cloud-processing/)によると、「Allow edits」をオフのままにすればアシスタントは読み取り専用になります。
+- ローカルモードでは、バージョン2.9.11のソースコードがQwen3-VL 4B（アプリの表示でVRAM約5GB）を推奨し、Qwen2.5-VL 3Bは旧来の選択肢として残されています。開発元は、ローカルの結果はやや詳細さに欠ける場合があるとしています。FAQによると、ChatGPTとClaudeには有料プランが必要で、ローカルモデルやGeminiの無料枠は費用がかかりません。自分のキーを使う場合は、Geminiの無料枠を含め、スクリーンショットの扱いにはDayflowの「学習に使わせない」という約束ではなく、プロバイダーの規約が適用されます。開発元は、プロバイダーでの扱いは管理できないとして
+- バージョン2.9.11が2026年12月13日に公開されました。
+- **勤怠記録や請求書作成が必要なチーム。** 開発元は、Dayflowは請求書の発行や給与の承認を行わないとしています。
+- コードはMITライセンスで公開され、プライバシーポリシーにはローカル、自分のプロバイダー、クラウドの各モードが説明されています。画面のタイムラインには機密情報が含まれる可能性があり、ローカルモデルならスクリーンショットはMac内に残ります。PromptQuorumはアプリや通信内容を監査していません。
+- 開発元によると可能です。記録はメニューバーから開始・停止でき、録画データはローカルのDayflowフォルダーからいつでも削除できます。
+- Macを使っていて、仕事の一日を自動かつオープンソースで記録したく、分析を手元にとどめるためにOllamaやLM Studioを動かす用意があるなら、Dayflowは向いています。MITライセンス、無料プラン、2026年12月13日のリリースがあります。
+- [Dayflow公式サイト](https://www.dayflow.so/ja/) — 機能、動作要件、Windows版の告知。
+- [料金ページ](https://www.dayflow.so/ja/pricing/) — Free、Pro、Enterpriseの各プランとデータ経路に関するFAQ。
+- [プライバシーポリシー](https://www.dayflow.so/ja/privacy/) — ローカル、自分のプロバイダー、クラウドの各モード、利用分析、データの扱い。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmgとバージョン2.9.11の公開日。
+- [連携ページ](https://www.dayflow.so/ja/integrations/) — MCPの設定と確認済みのアシスタント。
+- [ローカル処理とクラウド処理](https://www.dayflow.so/ja/privacy/local-and-cloud-processing/) — アシスタント接続を含むデータ経路。
+- [製品の詳細](https://www.dayflow.so/ja/product-details/) — 書き出し機能と対応していないこと。
+- **Dayflow是一款免费的Mac应用（MIT许可证），把低频截屏整理成工作时间线，分析可通过Ollama或LM Studio完全在本机运行。** 云端分析为可选项。2.9.11版发布于2026年12月13日。本文依据开发者资料，未做实测。
+- 维护情况：2.9.11版于2026年12月13日发布，仓库当天也有更新，项目仍在积极开发。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11修复了ChatGPT（Codex CLI）时间线处理问题
+- [dayflow.so](https://www.dayflow.so/zh-CN/)
+- [Dayflow隐私政策](https://www.dayflow.so/zh-CN/privacy/)
+- **截屏设置。** 2.9.11版源代码默认每10秒截屏一次，可在1到60秒之间选择；录像和延时影片各有10GB的存储上限。
+- **开始与停止。** 可从菜单栏开始或停止记录，也可以用快捷指令通过 `dayflow://start-recording` 和 `dayflow://stop-recording` 链接实现自动化。
+- **Dayflow还可以把你的时间线提供给AI助手。** 开发者说明了内置的MCP连接，需在Dayflow 2.2.0或更新版本的 Settings → MCP / CLI 中设置。[集成页面](https://www.dayflow.so/zh-CN/integrations/)列出Codex和Claude Code为已验证，Claude Desktop、Cursor和VS Code选项未标明经过测试。
+- 连接后会多出一条数据通道：即使屏幕分析在本地完成，在云端运行的助手仍会收到它从时间线中读取的内容。据[开发者的数据路径说明](https://www.dayflow.so/zh-CN/privacy/local-and-cloud-processing/)，保持“Allow edits”关闭，助手只能读取。
+- 本地模式下，2.9.11版源代码推荐Qwen3-VL 4B（应用标注约需5GB显存），并保留Qwen2.5-VL 3B作为旧选项。开发者称本地结果的细节可能略少。其FAQ还指出，ChatGPT和Claude需要付费订阅，而本地模型或Gemini免费额度无需费用。使用自己的密钥时（包括Gemini免费额度），截屏的使用方式受服务商条款约束，而不适用Dayflow的不用于训练承诺；开发者称无法控制你的服务商如何处理这些数据。
+- **需要考勤记录或开具发票的团队。** 开发者表示Dayflow不生成发票，也不审批薪资。
+- 代码以MIT许可证公开，隐私政策说明了本地、自带服务商和云端三种模式。屏幕时间线可能包含敏感内容，使用本地模型时截屏保留在Mac上。PromptQuorum没有审计该应用或其网络流量。
+- 据开发者介绍可以：记录可从菜单栏开始和停止，录制内容可随时在本地的Dayflow文件夹中删除。
+- 如果你用Mac，想要自动且开源的工作日记录，并愿意运行Ollama或LM Studio让分析留在本机，Dayflow就很合适。它有MIT许可证、免费套餐，以及2026年12月13日发布的版本。
+- [Dayflow官网](https://www.dayflow.so/zh-CN/) — 功能、系统要求和Windows版预告。
+- [价格页](https://www.dayflow.so/zh-CN/pricing/) — Free、Pro和Enterprise套餐以及数据路径常见问题。
+- [隐私政策](https://www.dayflow.so/zh-CN/privacy/) — 本地、自带服务商和云端模式、使用数据与数据处理。
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg和2.9.11版的发布日期。
+- [集成页面](https://www.dayflow.so/zh-CN/integrations/) — MCP设置与已验证的助手。
+- [本地与云端处理](https://www.dayflow.so/zh-CN/privacy/local-and-cloud-processing/) — 数据路径，包括助手访问。
+- [产品详情](https://www.dayflow.so/zh-CN/product-details/) — 导出功能与不支持的事项。
+- **Dayflow es una app gratuita para Mac con licencia MIT que convierte capturas poco frecuentes en una cronología; el análisis puede hacerse en tu Mac con Ollama o LM Studio.** La nube es opcional. La versión 2.9.11 es del 13 de diciembre de 2026. Fuentes del fabricante, sin pruebas prácticas.
+- Conectar asistentes de IA
+- Mantenimiento: la versión 2.9.11 salió el 13 de diciembre de 2026 y el repositorio se actualizó ese mismo día, así que el proyecto se desarrolla activamente.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la 2.9.11 corrige el procesamiento con ChatGPT (Codex CLI)
+- [dayflow.so](https://www.dayflow.so/es/)
+- [Política de privacidad de Dayflow](https://www.dayflow.so/es/privacy/)
+- **Ajustes de captura.** El código fuente de la versión 2.9.11 fija por defecto una captura cada 10 segundos, ajustable de 1 a 60 segundos, y un límite de almacenamiento de 10 GB para grabaciones y otro para los timelapses.
+- **Iniciar y detener.** La grabación se inicia o detiene desde la barra de menús, o se automatiza con Atajos mediante los enlaces `dayflow://start-recording` y `dayflow://stop-recording`.
+- Conectar asistentes de IA a tu cronología
+- **Dayflow también puede entregar tu cronología a un asistente de IA.** El fabricante documenta una conexión MCP integrada, que se configura en Settings → MCP / CLI con Dayflow 2.2.0 o posterior. Su [página de integraciones](https://www.dayflow.so/es/integrations/) da por verificados Codex y Claude C
+- Una conexión añade una segunda vía para los datos: un asistente que funciona en la nube recibe lo que consulta en tu cronología, aunque Dayflow haya analizado la pantalla en local. Según la [página del fabricante sobre las rutas de datos](https://www.dayflow.so/es/privacy/local-and-cloud-processing/
+- En modo local, el código fuente de la versión 2.9.11 recomienda Qwen3-VL 4B (unos 5 GB de VRAM según la app) y mantiene Qwen2.5-VL 3B como opción anterior. El fabricante señala que los resultados locales pueden ser algo menos detallados. Según su FAQ, ChatGPT y Claude requieren una suscripción de pa
+- La versión 2.9.11 salió el 13 de diciembre de 2026.
+- **Equipos que necesitan control horario oficial o facturas.** El fabricante indica que Dayflow no genera facturas ni aprueba nóminas.
+- El código es público con licencia MIT y la política de privacidad describe los modos local, con proveedor propio y en la nube. Una cronología de pantalla puede contener información sensible; con un modelo local las capturas se quedan en el Mac. PromptQuorum no ha auditado la app ni su tráfico de red
+- ¿Puedo pausar Dayflow o borrar lo grabado?
+- Sí, según el fabricante: la grabación se inicia y detiene desde la barra de menús, y las grabaciones se pueden borrar en cualquier momento de la carpeta local de Dayflow.
+- Dayflow encaja si usas un Mac, quieres un registro automático y de código abierto de tu jornada y estás dispuesto a ejecutar Ollama o LM Studio para que el análisis se quede en tu equipo. Tiene licencia MIT, un plan gratuito y una versión del 13 de diciembre de 2026.
+- [Sitio web de Dayflow](https://www.dayflow.so/es/) — funciones, requisitos y el aviso sobre Windows.
+- [Página de precios](https://www.dayflow.so/es/pricing/) — planes Free, Pro y Enterprise y las preguntas sobre la ruta de los datos.
+- [Política de privacidad](https://www.dayflow.so/es/privacy/) — modos local, proveedor propio y nube, analíticas y tratamiento de datos.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg y la fecha de publicación de la versión 2.9.11.
+- [Página de integraciones](https://www.dayflow.so/es/integrations/) — configuración de MCP y asistentes verificados.
+- [Procesamiento local y en la nube](https://www.dayflow.so/es/privacy/local-and-cloud-processing/) — rutas de datos, incluido el acceso de asistentes.
+- [Detalles del producto](https://www.dayflow.so/es/product-details/) — exportación y lo que la app no hace.
+- **O Dayflow é um app gratuito para Mac, com licença MIT, que transforma capturas pouco frequentes em uma linha do tempo; a análise pode rodar no seu Mac com Ollama ou LM Studio.** A nuvem é opcional. A versão 2.9.11 é de 13 de dezembro de 2026. Sem testes práticos.
+- Conectar assistentes de IA
+- Manutenção: a versão 2.9.11 saiu em 13 de dezembro de 2026 e o repositório foi atualizado no mesmo dia, então o projeto está em desenvolvimento ativo.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — a 2.9.11 corrige o processamento com ChatGPT (Codex CLI)
+- **Ajustes de captura.** O código-fonte da versão 2.9.11 define por padrão uma captura a cada 10 segundos, ajustável de 1 a 60 segundos, e limites de armazenamento de 10 GB para gravações e 10 GB para timelapses.
+- **Iniciar e parar.** A gravação é iniciada ou interrompida pela barra de menus, ou automatizada com o app Atalhos pelos links `dayflow://start-recording` e `dayflow://stop-recording`.
+- Como conectar assistentes de IA à sua linha do tempo
+- **O Dayflow também pode entregar a sua linha do tempo a um assistente de IA.** O fabricante documenta uma conexão MCP integrada, configurada em Settings → MCP / CLI no Dayflow 2.2.0 ou mais recente. A [página de integrações](https://www.dayflow.so/integrations/) indica Codex e Claude Code como verif
+- Uma conexão cria um segundo caminho para os dados: um assistente que roda na nuvem recebe o que consultar na sua linha do tempo, mesmo que o Dayflow tenha analisado a tela localmente. Segundo a [página do fabricante sobre os caminhos dos dados](https://www.dayflow.so/privacy/local-and-cloud-processi
+- No modo local, o código-fonte da versão 2.9.11 recomenda o Qwen3-VL 4B (cerca de 5 GB de VRAM, segundo o app) e mantém o Qwen2.5-VL 3B como opção anterior. O fabricante diz que os resultados locais podem ser um pouco menos detalhados. Segundo o FAQ dele, ChatGPT e Claude exigem assinatura paga, enqu
+- A versão 2.9.11 saiu em 13 de dezembro de 2026.
+- **Equipes que precisam de ponto oficial ou notas de cobrança.** O fabricante informa que o Dayflow não gera faturas nem aprova folha de pagamento.
+- O código é público sob licença MIT, e a política de privacidade descreve os modos local, com provedor próprio e na nuvem. Uma linha do tempo da tela pode conter dados sensíveis; com um modelo local, as capturas ficam no Mac. A PromptQuorum não auditou o app nem o tráfego de rede.
+- Posso pausar o Dayflow ou apagar o que foi gravado?
+- Sim, segundo o fabricante: a gravação começa e para pela barra de menus, e as gravações podem ser apagadas a qualquer momento na pasta local do Dayflow.
+- O Dayflow é uma boa opção se você usa um Mac, quer um registro automático e de código aberto do seu dia de trabalho e está disposto a rodar Ollama ou LM Studio para que a análise fique na sua máquina. Tem licença MIT, um plano gratuito e uma versão de 13 de dezembro de 2026.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg e a data de lançamento da versão 2.9.11.
+- [Página de integrações](https://www.dayflow.so/integrations/) — configuração do MCP e assistentes verificados.
+- [Processamento local e na nuvem](https://www.dayflow.so/privacy/local-and-cloud-processing/) — caminhos dos dados, inclusive o acesso de assistentes.
+- [Detalhes do produto](https://www.dayflow.so/product-details/) — exportação e o que o app não faz.
+- **Dayflow تطبيق Mac مجاني بترخيص MIT يحوّل لقطات شاشة متباعدة إلى جدول زمني، ويمكن تشغيل تحليله بالكامل على جهازك عبر Ollama أو LM Studio.** التحليل السحابي اختياري. الإصدار 2.9.11 بتاريخ 13 ديسمبر 2026. المصدر معلومات المطوّر، دون تجربة عملية.
+- ربط مساعدي الذكاء الاصطناعي
+- الصيانة: صدر الإصدار 2.9.11 في 13 ديسمبر 2026 وحُدّث المستودع في اليوم نفسه، لذا فالمشروع قيد التطوير النشط.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — الإصدار 2.9.11 يصلح المعالجة عبر ChatGPT (Codex CLI)
+- **إعدادات الالتقاط.** تضبط الشيفرة المصدرية للإصدار 2.9.11 لقطة كل 10 ثوانٍ افتراضيًا، مع خيارات من ثانية إلى 60 ثانية، وحدّ تخزين 10 غيغابايت للتسجيلات ومثله للفيديوهات المسرّعة.
+- **التشغيل والإيقاف.** يمكن بدء التسجيل أو إيقافه من شريط القوائم، أو أتمتته عبر تطبيق الاختصارات بالرابطين `dayflow://start-recording` و`dayflow://stop-recording`.
+- ربط مساعدي الذكاء الاصطناعي بجدولك الزمني
+- **يستطيع Dayflow أيضًا إتاحة جدولك الزمني لمساعد ذكاء اصطناعي.** توثّق الجهة المطوّرة اتصال MCP مدمجًا يُضبط من Settings → MCP / CLI في Dayflow 2.2.0 أو أحدث. وتذكر [صفحة التكاملات](https://www.dayflow.so/integrations/) أن Codex وClaude Code مُتحقَّق منهما، أما خيارات Claude Desktop وCursor وVS Code
+- يضيف الاتصال مسارًا ثانيًا للبيانات: المساعد الذي يعمل في السحابة يتلقى ما يسترجعه من جدولك الزمني حتى لو حلّل Dayflow الشاشة محليًا. ووفق [صفحة المطوّر عن مسارات البيانات](https://www.dayflow.so/privacy/local-and-cloud-processing/)، يبقى المساعد للقراءة فقط ما دام خيار "Allow edits" متوقفًا.
+- في الوضع المحلي توصي الشيفرة المصدرية للإصدار 2.9.11 بنموذج Qwen3-VL 4B (نحو 5 غيغابايت من ذاكرة VRAM بحسب التطبيق) وتُبقي Qwen2.5-VL 3B خيارًا أقدم. وتقول الجهة المطوّرة إن النتائج المحلية قد تكون أقل تفصيلًا بعض الشيء. وتذكر في الأسئلة الشائعة أن ChatGPT وClaude يتطلبان اشتراكًا مدفوعًا، بينما لا 
+- صدر الإصدار 2.9.11 في 13 ديسمبر 2026.
+- **الفرق التي تحتاج إلى سجلات حضور رسمية أو فواتير.** تقول الجهة المطوّرة إن Dayflow لا يُنشئ فواتير ولا يعتمد الرواتب.
+- الشيفرة منشورة بترخيص MIT، وتصف سياسة الخصوصية الوضع المحلي ووضع مزوّدك الخاص والوضع السحابي. قد يحتوي الجدول الزمني للشاشة على مواد حساسة، ومع نموذج محلي تبقى اللقطات على جهاز Mac. لم تدقّق PromptQuorum التطبيق ولا حركة شبكته.
+- هل يمكنني إيقاف Dayflow مؤقتًا أو حذف التسجيلات؟
+- نعم بحسب الجهة المطوّرة: يبدأ التسجيل ويتوقف من شريط القوائم، ويمكن حذف التسجيلات في أي وقت من مجلد Dayflow المحلي.
+- يناسب Dayflow من يستخدم جهاز Mac ويريد سجلًا تلقائيًا ومفتوح المصدر ليوم عمله ومستعدًا لتشغيل Ollama أو LM Studio كي يبقى التحليل على جهازه. له ترخيص MIT وخطة مجانية وإصدار بتاريخ 13 ديسمبر 2026.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg وتاريخ إصدار النسخة 2.9.11.
+- [صفحة التكاملات](https://www.dayflow.so/integrations/) — إعداد MCP والمساعدون المتحقَّق منهم.
+- [المعالجة المحلية والسحابية](https://www.dayflow.so/privacy/local-and-cloud-processing/) — مسارات البيانات ومنها وصول المساعدين.
+- [تفاصيل المنتج](https://www.dayflow.so/product-details/) — التصدير وما لا يفعله التطبيق.
+- **Dayflow는 드문 간격의 스크린샷을 업무 타임라인으로 만드는 Mac용 무료 앱(MIT 라이선스)이며, 분석은 Ollama나 LM Studio로 내 Mac에서만 실행할 수 있습니다.** 클라우드 분석은 선택입니다. 버전 2.9.11은 2026년 12월 13일에 나왔습니다. 개발사 자료 기준이며 직접 테스트하지 않았습니다.
+- 유지보수: 버전 2.9.11이 2026년 12월 13일에 출시되었고 저장소도 같은 날 업데이트되어 활발히 개발되고 있습니다.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11은 ChatGPT(Codex CLI) 처리 오류를 수정했습니다
+- [dayflow.so](https://www.dayflow.so/ko/)
+- [Dayflow 개인정보 처리방침](https://www.dayflow.so/ko/privacy/)
+- **캡처 설정.** 버전 2.9.11 소스 코드의 기본값은 10초마다 스크린샷 1장이며 1~60초 중에서 고를 수 있습니다. 녹화와 타임랩스의 저장 한도는 각각 10GB입니다.
+- **시작과 중지.** 메뉴 막대에서 기록을 시작하거나 멈출 수 있고, `dayflow://start-recording`과 `dayflow://stop-recording` 링크로 단축어 자동화도 가능합니다.
+- **Dayflow는 타임라인을 AI 어시스턴트에 제공할 수도 있습니다.** 개발사는 내장 MCP 연결을 안내하며, Dayflow 2.2.0 이상의 Settings → MCP / CLI에서 설정합니다. [연동 페이지](https://www.dayflow.so/ko/integrations/)는 Codex와 Claude Code를 확인된 항목으로 소개하고, Claude Desktop, Cursor, VS Code 옵션은 테스트했다고 표시하지 않습니다.
+- 연결하면 데이터가 나가는 경로가 하나 더 생깁니다. 화면 분석을 로컬에서 했더라도 클라우드에서 동작하는 어시스턴트는 타임라인에서 가져간 내용을 받습니다. [개발사의 데이터 경로 설명](https://www.dayflow.so/ko/privacy/local-and-cloud-processing/)에 따르면 "Allow edits"를 꺼 두면 어시스턴트는 읽기만 할 수 있습니다.
+- 로컬 모드에서 버전 2.9.11 소스 코드는 Qwen3-VL 4B(앱 표기 기준 VRAM 약 5GB)를 권장하고, Qwen2.5-VL 3B는 이전 선택지로 남겨 둡니다. 개발사는 로컬 결과가 다소 덜 상세할 수 있다고 밝힙니다. FAQ에 따르면 ChatGPT와 Claude는 유료 구독이 필요하고, 로컬 모델이나 Gemini 무료 등급은 비용이 들지 않습니다. 자체 키를 사용하면 Gemini 무료 등급을 포함해 스크린샷 이용에는 Dayflow의 학습 금지 약속이 아니라 제공업체의 약관이 적용됩니다. 개발사는 제공업체의 처리 방식을 통
+- 버전 2.9.11이 2026년 12월 13일에 출시되었습니다.
+- **공식 근태 기록이나 청구서가 필요한 팀.** 개발사에 따르면 Dayflow는 청구서를 만들거나 급여를 승인하지 않습니다.
+- 코드는 MIT 라이선스로 공개되어 있고, 개인정보 처리방침은 로컬, 자체 제공업체, 클라우드 모드를 설명합니다. 화면 타임라인에는 민감한 내용이 담길 수 있으며, 로컬 모델을 쓰면 스크린샷이 Mac에 남습니다. PromptQuorum은 앱이나 네트워크 트래픽을 감사하지 않았습니다.
+- 개발사에 따르면 가능합니다. 메뉴 막대에서 기록을 시작하고 멈출 수 있으며, 녹화 데이터는 로컬 Dayflow 폴더에서 언제든 삭제할 수 있습니다.
+- Mac을 사용하고, 업무일을 자동으로 그리고 오픈소스로 기록하고 싶으며, 분석을 내 기기에 두기 위해 Ollama나 LM Studio를 실행할 준비가 되어 있다면 Dayflow가 잘 맞습니다. MIT 라이선스, 무료 플랜, 2026년 12월 13일의 릴리스가 있습니다.
+- [Dayflow 공식 사이트](https://www.dayflow.so/ko/) — 기능, 요구 사항, Windows 버전 안내.
+- [가격 페이지](https://www.dayflow.so/ko/pricing/) — Free, Pro, Enterprise 플랜과 데이터 경로 FAQ.
+- [개인정보 처리방침](https://www.dayflow.so/ko/privacy/) — 로컬, 내 제공자, 클라우드 모드, 사용 분석, 데이터 처리.
+- [GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg와 버전 2.9.11의 출시일.
+- [연동 페이지](https://www.dayflow.so/ko/integrations/) — MCP 설정과 확인된 어시스턴트.
+- [로컬 및 클라우드 처리](https://www.dayflow.so/ko/privacy/local-and-cloud-processing/) — 어시스턴트 접근을 포함한 데이터 경로.
+- [제품 상세](https://www.dayflow.so/ko/product-details/) — 내보내기 기능과 지원하지 않는 것.
