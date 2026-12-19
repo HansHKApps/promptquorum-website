@@ -111670,5 +111670,75 @@
       "t14": "2027-01-02",
       "t28": "2027-01-16"
     }
+  },
+  {
+    "id": "e4bf6327-a5e6-41dd-aa06-2774d2572855",
+    "slug": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
+    "date": "2026-12-19T07:19:56.180Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Best Local LLM Solutions for Enterprise Customer Support & Call Centers (2026)",
+        "new": "Best Local LLMs for Customer Support & Call Centers (2026)"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Best Local LLMs for Enterprise Customer Support (2026)",
+        "new": "Best Local LLMs for Customer Support & Call Centers (2026)"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Local LLMs for enterprise support: ticket triage, KB-grounded RAG, multi-language coverage, chat vs async latency budgets, helpdesk integration, and build-vs-buy vs commercial CX AI.",
+        "new": "Local LLMs for enterprise support and call centers: real-time multilingual models, ticket triage, KB-grounded RAG, latency budgets and build vs buy."
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lokale LLMs für Enterprise-Kundensupport (2026)",
+        "new": "Lokale LLMs für Kundensupport & Callcenter (2026)"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lokale LLMs für Enterprise-Support: Ticket-Triage, wissensbasiertes RAG, Mehrsprachigkeit, Latenzbudgets Chat vs. asynchron, Helpdesk-Integration und Build-vs-Buy gegen Commercial-CX-KI.",
+        "new": "Lokale LLMs für Support und Callcenter: mehrsprachige Modelle, Ticket-Triage, RAG mit Wissensdatenbank, Latenzbudgets und Build-vs-Buy im Vergleich."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "LLM locaux pour le support en entreprise : triage de tickets, RAG appuyé sur la base de connaissances, multilinguisme, budgets de latence, intégration helpdesk et build-vs-buy face à l\\'IA CX commerciale.",
+        "new": "LLM locaux pour le support et les centres d\\'appels : modèles multilingues, triage de tickets, RAG sur base de connaissances, latence et build-vs-buy."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "LLM locales para soporte empresarial: triage de tickets, RAG con base de conocimiento, multilingüismo, presupuestos de latencia, integración con helpdesk y build-vs-buy frente a IA CX comercial.",
+        "new": "LLM locales para soporte y call centers: modelos multilingües, triage de tickets, RAG con base de conocimiento, latencia y build-vs-buy frente a CX."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "LLMs locais para suporte corporativo: triagem de tickets, RAG com base de conhecimento, multilinguismo, orçamentos de latência, integração com helpdesk e build-vs-buy frente à IA de CX comercial.",
+        "new": "LLMs locais para suporte e call centers: modelos multilíngues, triagem de tickets, RAG com base de conhecimento, latência e build-vs-buy de CX."
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "企业客户支持本地LLM方案对比（2026年）",
+        "new": "企业客户支持与呼叫中心本地LLM方案对比（2026年）"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "نماذج LLM محلية لدعم عملاء المؤسسات: تصنيف التذاكر، RAG المرتكز على قاعدة المعرفة، دعم متعدد اللغات، موازنات زمن الاستجابة، تكامل مكتب المساعدة، ومقارنة البناء مقابل الشراء.",
+        "new": "نماذج LLM محلية لدعم العملاء ومراكز الاتصال: نماذج متعددة اللغات، تصنيف التذاكر، RAG على قاعدة المعرفة، زمن الاستجابة، ومقارنة البناء والشراء."
+      }
+    ],
+    "reason": "batch 2 full refresh",
+    "queries": [
+      "best llm solutions for real-time multilingual customer support",
+      "local llm enterprise"
+    ],
+    "baseline": {
+      "position": 11.53,
+      "impressions": 510,
+      "clicks": 4,
+      "ctr": 0.00784313725490196,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
