@@ -74,18 +74,18 @@
                     {
                         type: 'title',
                         h1: 'Run AI Behind a Firewall — Offline Setup 2026',
-                        subtitle: 'Complete checklist: models, RAG, TTS/STT, and compliance — zero internet required',
+                        subtitle: 'Checklist: models, RAG and data rules for an offline setup',
                         link: ARTICLE_BASE
                     },
                     {
                         type: 'list',
                         h2: 'Key Takeaways',
                         items: [
-                            '<strong>Fully offline is possible today</strong> — Ollama, llama.cpp, LocalAI all run without any outbound connection',
+                            '<strong>Offline inference is possible</strong> — Ollama and llama.cpp can answer from local files; switch off cloud features and block outbound traffic',
                             '<strong>Pre-flight checklist matters</strong> — download models, embeddings, and configs before disconnecting',
-                            '<strong>NAS as model store</strong> — 2 TB NAS ($120–$200) holds your entire local model library',
-                            '<strong>Offline RAG works</strong> — AnythingLLM + Ollama + nomic-embed-text runs fully air-gapped',
-                            '<strong>China DSL / CAC compliance</strong> — local inference keeps all data inside the perimeter'
+                            '<strong>NAS as model store</strong> — useful for a shared model library; one SSD is enough for a few models',
+                            '<strong>Offline RAG</strong> — a local model, a local embedding model and a local vector store',
+                            '<strong>Data rules still apply</strong> — local inference alone does not make a deployment compliant'
                         ]
                     },
                     {
@@ -103,22 +103,21 @@
                     {
                         type: 'table',
                         h2: 'Model Storage Requirements (Q4_K_M)',
-                        columns: ['Model', 'File Size', 'Min RAM/VRAM', 'Speed (CPU)'],
+                        columns: ['Model', 'File Size', 'Min RAM/VRAM'],
                         rows: [
-                            { 'Model': 'Qwen3 8B',             'File Size': '5.2 GB',   'Min RAM/VRAM': '8 GB',   'Speed (CPU)': '8–15 tok/s' },
-                            { 'Model': 'Qwen3 14B',            'File Size': '9.5 GB',   'Min RAM/VRAM': '12 GB',  'Speed (CPU)': '4–8 tok/s' },
-                            { 'Model': 'Qwen3 32B',            'File Size': '20.5 GB',  'Min RAM/VRAM': '24 GB',  'Speed (CPU)': '2–4 tok/s' },
-                            { 'Model': 'Qwen3-Coder 7B',       'File Size': '5.5 GB',   'Min RAM/VRAM': '8 GB',   'Speed (CPU)': '8–15 tok/s' },
-                            { 'Model': 'nomic-embed-text',        'File Size': '0.27 GB',  'Min RAM/VRAM': '1 GB',   'Speed (CPU)': 'Fast' }
+                            { 'Model': 'Qwen3 8B',             'File Size': '5.2 GB',   'Min RAM/VRAM': '~6 GB' },
+                            { 'Model': 'Qwen3 14B',            'File Size': '9.3 GB',   'Min RAM/VRAM': '12 GB' },
+                            { 'Model': 'Qwen3 32B',            'File Size': '20 GB',  'Min RAM/VRAM': '24 GB' },
+                            { 'Model': 'nomic-embed-text',        'File Size': '0.27 GB',  'Min RAM/VRAM': '1 GB' }
                         ]
                     },
                     {
                         type: 'numbered',
                         h2: 'Ollama Air-Gap Deployment',
                         items: [
-                            '<strong>Copy ~/.ollama/ to offline machine</strong> — USB SSD or internal NAS share',
+                            '<strong>Copy the models folder</strong> — USB SSD or internal share; not the whole ~/.ollama, which holds your private key',
                             '<strong>Set env var:</strong> <code>export OLLAMA_MODELS=/mnt/nas/ollama</code>',
-                            '<strong>Start Ollama server:</strong> <code>ollama serve</code> — no internet check performed',
+                            '<strong>Start Ollama server:</strong> <code>OLLAMA_NO_CLOUD=1 ollama serve</code> — switches off cloud features',
                             '<strong>Verify:</strong> <code>ollama list</code> — all models visible without connection',
                             '<strong>Configure apps</strong> — point Open WebUI or AnythingLLM to <code>http://localhost:11434</code>'
                         ]
@@ -127,21 +126,21 @@
                         type: 'list',
                         h2: 'Offline RAG Setup',
                         items: [
-                            '<strong>Stack:</strong> AnythingLLM + Ollama + nomic-embed-text — all run locally',
+                            '<strong>Documents</strong> — PDF, DOCX, TXT — processed with local models',
                             '<strong>Documents:</strong> PDF, DOCX, TXT — all processed on-device; no cloud API calls',
                             '<strong>Vector store:</strong> LanceDB (bundled with AnythingLLM) — persistent on-disk',
                             '<strong>Query flow:</strong> Question → embed → vector search → context injection → local LLM',
-                            '<strong>No phone-home:</strong> Block outbound traffic at firewall; stack continues to function'
+                            '<strong>Block outbound traffic</strong> — use a firewall rule and check connections'
                         ]
                     },
                     {
                         type: 'faq',
                         h2: 'Frequently Asked Questions',
                         faqs: [
-                            { q: 'Does Ollama check the internet when serving?', a: 'No. Once models are pulled, ollama serve runs entirely offline. No telemetry or update checks occur during inference.' },
-                            { q: 'Can I run offline RAG on a laptop?', a: 'Yes. 16 GB RAM is sufficient for nomic-embed-text + Qwen3 8B Q4_K_M with AnythingLLM.' },
+                            { q: 'Does Ollama check the internet when serving?', a: 'It can try to: model recommendations, and update checks in the macOS and Windows apps. Set OLLAMA_NO_CLOUD=1 and block outbound traffic.' },
+                            { q: 'Can I run offline RAG on a laptop?', a: 'It can work with small models such as nomic-embed-text and Qwen3 8B. Memory needs depend on your documents and context length, so test first.' },
                             { q: 'How do I move models to another machine without internet?', a: 'Copy the entire ~/.ollama/models/ directory. Set OLLAMA_MODELS to the new path on the target machine.' },
-                            { q: 'Does this satisfy China Data Security Law requirements?', a: 'Local inference keeps all data inside your network perimeter. No personal data or prompts are transmitted to foreign servers — meeting key DSL Article 31 and Cybersecurity Law Article 37 requirements for specific data categories.' }
+                            { q: 'Does this satisfy China Data Security Law requirements?', a: 'Not by itself. Local inference keeps prompts off external model providers; other duties can still apply. Ask a qualified adviser.' }
                         ]
                     },
                     {
@@ -160,29 +159,29 @@
                     {
                         type: 'title',
                         h1: 'KI hinter einer Firewall betreiben – Offline-Setup 2026',
-                        subtitle: 'Vollständige Checkliste: Modelle, RAG, TTS/STT und DSGVO-Compliance – ohne Internetverbindung',
+                        subtitle: 'Checkliste: Modelle, RAG und Datenschutz für den Offline-Betrieb',
                         link: ARTICLE_BASE + '?lang=de'
                     },
                     {
                         type: 'list',
                         h2: 'Wichtigste Erkenntnisse',
                         items: [
-                            '<strong>Vollständig offline möglich</strong> — Ollama, llama.cpp und LocalAI benötigen keine ausgehende Verbindung',
+                            '<strong>Offline-Inferenz möglich</strong> — Ollama und llama.cpp antworten aus lokalen Dateien; Cloud-Funktionen abschalten und Ausgang sperren',
                             '<strong>Checkliste vor dem Offline-Betrieb</strong> — Modelle, Embeddings und Konfigurationen vorher herunterladen',
-                            '<strong>NAS als Modell-Speicher</strong> — 2-TB-NAS (ca. 120–200 €) fasst die gesamte Modell-Bibliothek',
-                            '<strong>Offline-RAG funktioniert</strong> — AnythingLLM + Ollama + nomic-embed-text läuft vollständig air-gapped',
-                            '<strong>DSGVO Art. 28 / BSI-Grundschutz</strong> — lokale Inferenz hält alle Daten im eigenen Perimeter'
+                            '<strong>NAS als Modell-Speicher</strong> — sinnvoll für eine gemeinsame Bibliothek; für wenige Modelle reicht eine SSD',
+                            '<strong>Offline-RAG</strong> — lokales Modell, lokales Embedding-Modell und lokaler Vektorspeicher',
+                            '<strong>DSGVO bleibt zu prüfen</strong> — lokale Inferenz allein macht ein Deployment nicht konform'
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'Speicherbedarf der Modelle (Q4_K_M)',
-                        columns: ['Modell', 'Dateigröße', 'Min. RAM/VRAM', 'Geschwindigkeit (CPU)'],
+                        columns: ['Modell', 'Dateigröße', 'Min. RAM/VRAM'],
                         rows: [
-                            { 'Modell': 'Qwen3 8B',       'Dateigröße': '5,2 GB',  'Min. RAM/VRAM': '8 GB',  'Geschwindigkeit (CPU)': '8–15 Tok/s' },
-                            { 'Modell': 'Qwen3 14B',      'Dateigröße': '9,5 GB',  'Min. RAM/VRAM': '12 GB', 'Geschwindigkeit (CPU)': '4–8 Tok/s' },
-                            { 'Modell': 'Qwen3 32B',      'Dateigröße': '20,5 GB', 'Min. RAM/VRAM': '24 GB', 'Geschwindigkeit (CPU)': '2–4 Tok/s' },
-                            { 'Modell': 'nomic-embed-text', 'Dateigröße': '0,27 GB', 'Min. RAM/VRAM': '1 GB',  'Geschwindigkeit (CPU)': 'Schnell' }
+                            { 'Modell': 'Qwen3 8B',       'Dateigröße': '5,2 GB',  'Min. RAM/VRAM': '~6 GB' },
+                            { 'Modell': 'Qwen3 14B',      'Dateigröße': '9,3 GB',  'Min. RAM/VRAM': '12 GB' },
+                            { 'Modell': 'Qwen3 32B',      'Dateigröße': '20 GB', 'Min. RAM/VRAM': '24 GB' },
+                            { 'Modell': 'nomic-embed-text', 'Dateigröße': '0,27 GB', 'Min. RAM/VRAM': '1 GB' }
                         ]
                     },
                     {
@@ -201,29 +200,29 @@
                     {
                         type: 'title',
                         h1: 'IA derrière un pare-feu — Configuration hors ligne 2026',
-                        subtitle: 'Liste complète : modèles, RAG, TTS/STT et conformité RGPD — sans connexion internet',
+                        subtitle: 'Liste : modèles, RAG et protection des données en mode hors ligne',
                         link: ARTICLE_BASE + '?lang=fr'
                     },
                     {
                         type: 'list',
                         h2: 'Points clés',
                         items: [
-                            '<strong>Fonctionnement 100% hors ligne possible</strong> — Ollama, llama.cpp et LocalAI ne nécessitent aucune connexion sortante',
+                            '<strong>Inférence hors ligne possible</strong> — Ollama et llama.cpp répondent à partir de fichiers locaux ; désactivez le cloud et bloquez le trafic sortant',
                             '<strong>Liste de vérification avant déconnexion</strong> — télécharger modèles, embeddings et configurations en avance',
-                            '<strong>NAS comme stockage de modèles</strong> — un NAS 2 To (120–200 €) contient toute la bibliothèque locale',
-                            '<strong>RAG hors ligne opérationnel</strong> — AnythingLLM + Ollama + nomic-embed-text en mode air-gapped',
-                            '<strong>Conformité RGPD / CNIL</strong> — l\'inférence locale maintient toutes les données dans le périmètre'
+                            '<strong>NAS comme stockage de modèles</strong> — utile pour une bibliothèque partagée ; un SSD suffit pour quelques modèles',
+                            '<strong>RAG hors ligne</strong> — modèle local, modèle d\'embedding local et base vectorielle locale',
+                            '<strong>RGPD à vérifier</strong> — l\'inférence locale ne suffit pas à elle seule à la conformité'
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'Besoins de stockage des modèles (Q4_K_M)',
-                        columns: ['Modèle', 'Taille fichier', 'RAM/VRAM min.', 'Vitesse (CPU)'],
+                        columns: ['Modèle', 'Taille fichier', 'RAM/VRAM min.'],
                         rows: [
-                            { 'Modèle': 'Qwen3 8B',       'Taille fichier': '5,2 Go',  'RAM/VRAM min.': '8 Go',  'Vitesse (CPU)': '8–15 tok/s' },
-                            { 'Modèle': 'Qwen3 14B',      'Taille fichier': '9,5 Go',  'RAM/VRAM min.': '12 Go', 'Vitesse (CPU)': '4–8 tok/s' },
-                            { 'Modèle': 'Qwen3 32B',      'Taille fichier': '20,5 Go', 'RAM/VRAM min.': '24 Go', 'Vitesse (CPU)': '2–4 tok/s' },
-                            { 'Modèle': 'nomic-embed-text', 'Taille fichier': '0,27 Go', 'RAM/VRAM min.': '1 Go',  'Vitesse (CPU)': 'Rapide' }
+                            { 'Modèle': 'Qwen3 8B',       'Taille fichier': '5,2 Go',  'RAM/VRAM min.': '~6 Go' },
+                            { 'Modèle': 'Qwen3 14B',      'Taille fichier': '9,3 Go',  'RAM/VRAM min.': '12 Go' },
+                            { 'Modèle': 'Qwen3 32B',      'Taille fichier': '20 Go', 'RAM/VRAM min.': '24 Go' },
+                            { 'Modèle': 'nomic-embed-text', 'Taille fichier': '0,27 Go', 'RAM/VRAM min.': '1 Go' }
                         ]
                     },
                     {
@@ -242,29 +241,29 @@
                     {
                         type: 'title',
                         h1: 'ファイアウォール後方でのAI運用 — オフラインセットアップ 2026',
-                        subtitle: '完全チェックリスト：モデル・RAG・TTS/STT・法令遵守 — インターネット不要',
+                        subtitle: 'チェックリスト：モデル・RAG・データ管理のオフライン運用',
                         link: ARTICLE_BASE + '?lang=ja'
                     },
                     {
                         type: 'list',
                         h2: 'ポイントまとめ',
                         items: [
-                            '<strong>完全オフライン運用が可能</strong> — Ollama・llama.cpp・LocalAIはアウトバウンド接続不要',
+                            '<strong>オフライン推論は可能</strong> — Ollamaとllama.cppはローカルファイルで応答。クラウド機能を無効にし外向き通信を遮断',
                             '<strong>オフライン前チェックリスト必須</strong> — モデル・埋め込み・設定を事前にダウンロード',
-                            '<strong>NASをモデルストレージとして活用</strong> — 2TB NAS（約2.0〜3.0万円）でモデルライブラリ全体を保管',
-                            '<strong>オフラインRAG動作確認済み</strong> — AnythingLLM + Ollama + nomic-embed-textで完全エアギャップ運用',
-                            '<strong>個人情報保護法・METI準拠</strong> — ローカル推論により全データを組織内に保持'
+                            '<strong>NASをモデルストレージに</strong> — 共有ライブラリに便利。数モデルならSSDで十分',
+                            '<strong>オフラインRAG</strong> — ローカルのモデル、埋め込みモデル、ベクトルストアで構成',
+                            '<strong>法令対応は別途確認</strong> — ローカル推論だけで準拠になるわけではない'
                         ]
                     },
                     {
                         type: 'table',
                         h2: 'モデルストレージ要件（Q4_K_M）',
-                        columns: ['モデル', 'ファイルサイズ', '最小RAM/VRAM', 'CPU速度'],
+                        columns: ['モデル', 'ファイルサイズ', '最小RAM/VRAM'],
                         rows: [
-                            { 'モデル': 'Qwen3 8B',       'ファイルサイズ': '5.2 GB',  '最小RAM/VRAM': '8 GB',  'CPU速度': '8–15 トークン/秒' },
-                            { 'モデル': 'Qwen3 14B',      'ファイルサイズ': '9.5 GB',  '最小RAM/VRAM': '12 GB', 'CPU速度': '4–8 トークン/秒' },
-                            { 'モデル': 'Qwen3 32B',      'ファイルサイズ': '20.5 GB', '最小RAM/VRAM': '24 GB', 'CPU速度': '2–4 トークン/秒' },
-                            { 'モデル': 'nomic-embed-text', 'ファイルサイズ': '0.27 GB', '最小RAM/VRAM': '1 GB',  'CPU速度': '高速' }
+                            { 'モデル': 'Qwen3 8B',       'ファイルサイズ': '5.2 GB',  '最小RAM/VRAM': '~6 GB' },
+                            { 'モデル': 'Qwen3 14B',      'ファイルサイズ': '9.3 GB',  '最小RAM/VRAM': '12 GB' },
+                            { 'モデル': 'Qwen3 32B',      'ファイルサイズ': '20 GB', '最小RAM/VRAM': '24 GB' },
+                            { 'モデル': 'nomic-embed-text', 'ファイルサイズ': '0.27 GB', '最小RAM/VRAM': '1 GB' }
                         ]
                     },
                     {
@@ -283,18 +282,18 @@
                     {
                         type: 'title',
                         h1: '防火墙后运行AI — 离线部署完整指南 2026',
-                        subtitle: '完整清单：模型、RAG、TTS/STT与合规——无需联网',
+                        subtitle: '清单：离线运行的模型、RAG与数据合规',
                         link: ARTICLE_BASE + '?lang=zh'
                     },
                     {
                         type: 'list',
                         h2: '核心要点',
                         items: [
-                            '<strong>完全离线运行已成现实</strong> — Ollama、llama.cpp、LocalAI均无需出站连接',
+                            '<strong>可离线推理</strong> — Ollama和llama.cpp使用本地文件应答；关闭云功能并阻断对外连接',
                             '<strong>离线前清单至关重要</strong> — 断网前下载好所有模型、嵌入模型和配置文件',
-                            '<strong>NAS作为模型存储</strong> — 2TB NAS（约800–1400元）可存储全部本地模型库',
-                            '<strong>离线RAG完全可用</strong> — AnythingLLM + Ollama + nomic-embed-text实现全气隙运行',
-                            '<strong>符合《数据安全法》/ CAC要求</strong> — 本地推理确保所有数据不出境、不离开网络边界'
+                            '<strong>NAS作为模型存储</strong> — 适合共享模型库；少量模型一块SSD即可',
+                            '<strong>离线RAG</strong> — 本地模型、本地嵌入模型和本地向量存储',
+                            '<strong>合规需另行确认</strong> — 仅靠本地推理并不代表合规'
                         ]
                     },
                     {
@@ -303,7 +302,7 @@
                         items: [
                             '<strong>拉取所需模型：</strong> <code>ollama pull qwen3:14b</code>（以及其他所需模型）',
                             '<strong>下载嵌入模型：</strong> <code>ollama pull nomic-embed-text</code>（离线RAG必备）',
-                            '<strong>复制模型目录：</strong> 将 <code>~/.ollama/models/</code> 复制到NAS或USB SSD',
+                            '<strong>复制模型目录：</strong> 将 <code>~/.ollama/models/</code> 复制到NAS或USB SSD（不要复制整个~/.ollama）',
                             '<strong>联网状态下安装AnythingLLM或Open WebUI</strong>（节省插件更新流量）',
                             '<strong>设置环境变量：</strong> <code>export OLLAMA_MODELS=/mnt/nas/ollama</code>',
                             '<strong>验证：</strong> <code>ollama list</code> — 断网后仍可看到所有模型'
@@ -312,20 +311,20 @@
                     {
                         type: 'table',
                         h2: '模型存储需求（Q4_K_M量化）',
-                        columns: ['模型', '文件大小', '最低显存/内存', 'CPU推理速度'],
+                        columns: ['模型', '文件大小', '最低显存/内存'],
                         rows: [
-                            { '模型': 'Qwen3 8B',       '文件大小': '5.2 GB',  '最低显存/内存': '8 GB',  'CPU推理速度': '8–15 tok/s' },
-                            { '模型': 'Qwen3 14B',      '文件大小': '9.5 GB',  '最低显存/内存': '12 GB', 'CPU推理速度': '4–8 tok/s' },
-                            { '模型': 'Qwen3 32B',      '文件大小': '20.5 GB', '最低显存/内存': '24 GB', 'CPU推理速度': '2–4 tok/s' },
-                            { '模型': 'nomic-embed-text', '文件大小': '0.27 GB', '最低显存/内存': '1 GB',  'CPU推理速度': '极快' }
+                            { '模型': 'Qwen3 8B',       '文件大小': '5.2 GB',  '最低显存/内存': '~6 GB' },
+                            { '模型': 'Qwen3 14B',      '文件大小': '9.3 GB',  '最低显存/内存': '12 GB' },
+                            { '模型': 'Qwen3 32B',      '文件大小': '20 GB', '最低显存/内存': '24 GB' },
+                            { '模型': 'nomic-embed-text', '文件大小': '0.27 GB', '最低显存/内存': '1 GB' }
                         ]
                     },
                     {
                         type: 'faq',
                         h2: '常见问题解答',
                         faqs: [
-                            { q: 'Ollama推理时会检查互联网吗？', a: '不会。模型拉取完成后，ollama serve完全离线运行，推理过程中不发起任何外部连接或遥测。' },
-                            { q: '本地离线部署如何满足《数据安全法》要求？', a: '本地推理确保所有提示词和数据均不传输至境外服务器，符合《数据安全法》第31条及《网络安全法》第37条对特定数据类别的要求。' },
+                            { q: 'Ollama推理时会检查互联网吗？', a: '可能会尝试：请求模型推荐，macOS和Windows应用还会检查更新。请设置OLLAMA_NO_CLOUD=1并阻断对外连接。' },
+                            { q: '本地离线部署如何满足《数据安全法》要求？', a: '仅靠本地部署并不足够。本地推理使提示词不发给外部模型厂商，其他义务仍可能适用，请咨询专业人士。' },
                             { q: '如何在没有互联网的情况下将模型迁移到另一台机器？', a: '完整复制 ~/.ollama/models/ 目录至目标机器，并在目标机器上将 OLLAMA_MODELS 环境变量指向新路径即可。' }
                         ]
                     },

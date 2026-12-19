@@ -1,0 +1,874 @@
+
+## 2026-12-19 (vs origin/main)
+- Local AI Behind a Firewall: Offline Setup Guide 2026
+- Air-Gapped Local LLM Setup: Offline Ollama Guide 2026
+- Running a local AI behind a corporate firewall or in an air-gapped environment requires downloading every dependency before you lose internet access. One missed item, such as an embedding model, a GPU runtime package or a Python wheel, can stop the setup at the worst moment. This guide gives you a p
+- Air-gapped local LLM setup with Ollama and llama.cpp: what to download, how to block outbound calls, NAS storage sizes and data-law notes for teams.
+- Offline local LLM setup: what to download first, the Ollama settings that stop cloud calls, llama.cpp steps and storage sizes.
+- air gapped local llm setup
+- **Download Ollama (or llama.cpp), your chosen model and every dependency on an internet-connected machine first, then transfer them by USB, SSD or internal network share. On the offline host, set `OLLAMA_NO_CLOUD=1`, block outbound traffic at the firewall and test with the network unplugged.**
+- Download Ollama or a llama.cpp build, your model files and any dependencies on a connected machine. Transfer them to the offline host, point `OLLAMA_MODELS` at the model folder, set `OLLAMA_NO_CLOUD=1` and start `ollama serve`. Inference then runs on local files.
+- Download: Ollama archive or llama.cpp build + model files on a connected machine
+- Run: `OLLAMA_MODELS=/path/to/models OLLAMA_NO_CLOUD=1 ollama serve`
+- Verify: unplug the network, then run `ollama run qwen3:14b`
+- Block outbound traffic at the firewall and check with `ss -tnp`
+- Download Ollama and the model files on a connected machine, transfer them by USB or internal network, then run with cloud features switched off and outbound traffic blocked.
+- An air-gapped local LLM deployment means the model runs on your own hardware with no route to the internet. The main work is collecting every file before you disconnect, then checking that nothing still tries to reach out: model tools can have update checks, cloud features or first-run downloads tha
+- Download everything on a connected machine: Ollama archive or llama.cpp build, model files, and any RAG dependencies
+- Transfer by USB SSD, internal network share or removable media, not through cloud sync
+- Set `OLLAMA_MODELS` to your offline model folder and `OLLAMA_NO_CLOUD=1` to switch off Ollama cloud features
+- Qwen3 14B at Q4_K_M (9.3 GB download) is a sensible offline default if you have about 12 GB of VRAM or more
+- NAS sizing: the Qwen3 8B, 14B and 32B models in Q4_K_M total about 35 GB; keep room for more versions and backups
+- Offline inference keeps prompts off external model providers, but it does not by itself make you compliant with any data law
+- **Ollama install files** for your OS from the [Ollama releases page](https://github.com/ollama/ollama/releases): on Linux `ollama-linux-amd64.tar.zst` (arm64 build and ROCm add-on are separate), installers for macOS and Windows. The latest release we saw on 19 December 2026 was v0.40.24, published 1
+- **Model files**: pull them on the connected machine with `ollama pull qwen3:14b`.
+- **Tokenizer and chat template**: GGUF files normally carry them inside, and Ollama stores its template with the model. Still send one test prompt while offline.
+- **llama.cpp build** (if you use llama.cpp): take the archive for your OS and GPU from the [llama.cpp releases page](https://github.com/ggml-org/llama.cpp/releases). Binaries are attached to the builds numbered with a b prefix.
+- **Embedding model** (for offline RAG): `ollama pull nomic-embed-text` or `mxbai-embed-large`. If you use Open WebUI, download its embedding model too before you disconnect.
+- **Vector store** (for offline RAG): Chroma, Qdrant, or SQLite with [sqlite-vec](https://github.com/asg017/sqlite-vec). The older sqlite-vss extension is no longer actively developed.
+- **Python wheels** (if you use Python tooling): on a machine with the same OS and Python version run `pip download -r requirements.txt -d wheels`; offline, run `pip install --no-index --find-links wheels -r requirements.txt`.
+- **Checksums**: run `sha256sum` before and after transfer. Ollama blob file names contain the SHA-256 digest, so you can compare them directly.
+- `ollama pull qwen3:14b` — 9.3 GB, a good default
+- `ollama pull qwen3:8b` — 5.2 GB, for machines with less VRAM
+- `ollama pull deepseek-r1:7b` — 4.7 GB, if reasoning is the main use case
+- Model folder: `~/.ollama/models` on macOS, `/usr/share/ollama/.ollama/models` for the Linux service, `C:\\Users\\<user>\\.ollama\\models` on Windows
+- For llama.cpp: download the GGUF file, for example from [Qwen/Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF), and verify its SHA256 before transfer
+- Copy the model folder (`models`, not the whole `~/.ollama` directory, which also holds your private key) to the offline host.
+- Install Ollama on Linux from the archive: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (your `tar` needs zstd support). On macOS and Windows run the installer you transferred.
+- Point Ollama at the files: `export OLLAMA_MODELS=/path/to/models`. For the Linux service use `sudo systemctl edit ollama.service`, add the variable as an `Environment=` line, and give the `ollama` user access to the folder.
+- Switch off cloud features with `OLLAMA_NO_CLOUD=1`, or set `"disable_ollama_cloud": true` in `~/.ollama/server.json`. The log then shows "Ollama cloud disabled: true".
+- Start the server with `ollama serve` or restart the service. Without that setting the server can try to reach ollama.com for model recommendations, and the macOS and Windows apps check for updates.
+- Test with the network unplugged: `ollama list`, then `ollama run qwen3:14b`.
+- Check connections with `sudo ss -tnp | grep ollama`, and block outbound traffic from the server at the firewall as well.
+- For LAN access, `OLLAMA_HOST=0.0.0.0:11434 ollama serve` exposes an API with no built-in authentication. Allow only trusted clients through the firewall, or keep the default `127.0.0.1` and use an SSH tunnel: `ssh -L 11434:localhost:11434 user@server`.
+- Only have a GGUF file? Write a `Modelfile` containing `FROM ./model.gguf`, then run `ollama create my-model -f Modelfile`.
+- With the binaries and a GGUF file on disk, llama.cpp needs no download at run time. GPU builds still need the matching driver and runtime libraries.
+- Transfer the pre-built archive and your GGUF file to the offline machine.
+- Run: `./llama-server -m ./Qwen3-14B-Q4_K_M.gguf --port 8080 --offline` (`--offline` forces cache use and prevents network access).
+- The server listens on `127.0.0.1` by default. If you set `--host 0.0.0.0`, add `--api-key` and a firewall rule.
+- GPU offload is automatic by default (`--n-gpu-layers auto`); set a number or `all` only if you need to control it.
+- If the model sits on a network share and loading is unreliable, try `--no-mmap`.
+- An OpenAI-compatible API is available at `http://localhost:8080/v1`.
+- A small team\'s library usually holds a few models in several sizes. The three Qwen3 models below add up to about 35 GB in Q4_K_M, so capacity is rarely the limit; versions and backups are. Download sizes are from the Ollama library on 19 December 2026; VRAM figures are rough estimates.
+- For a model library that also holds documents and backups: a 4-bay NAS such as the Synology DS925+ (successor of the DS923+); four 4 TB drives in RAID 5 give about 12 TB usable
+- For a 2–3 model setup on one machine a 1 TB SSD is enough
+- If you mount the NAS over NFS, set `OLLAMA_MODELS` to the mount path; model loading is then limited by network speed
+- China Data Security Law and Generative AI Rules
+- If you operate in China, local inference keeps prompts away from external model providers, but it does not by itself make a deployment compliant. Check your situation with a qualified adviser.
+- **Data export:** Article 31 of the [Data Security Law](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html) deals with sending important data abroad: critical information infrastructure operators follow the Cybersecurity Law, other handlers follow rules from the CAC and other authoritie
+- **Internal use:** Article 2 of the [Interim Measures for Generative AI Services](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) says they do not apply to organisations that develop or use generative AI without offering it to the public in China.
+- **Public-facing services:** Article 17 requires a security assessment and algorithm filing for services with public-opinion or social-mobilisation capacity.
+- **Model records:** Write down model name, tag, source and licence for every model you transfer.
+- **Network check:** Block outbound connections from the inference server and keep a record of the test.
+- **Audit logs:** If your policy requires them, log requests through your own application or proxy, and treat the logs as sensitive data.
+- **Embedding model:** pull `ollama pull nomic-embed-text` on the connected machine and transfer it with the rest of the model folder.
+- **Vector store:** Chroma, Qdrant or SQLite with `sqlite-vec`. Qdrant sends anonymous usage statistics unless you disable them (`QDRANT__TELEMETRY_DISABLED=true` or `--disable-telemetry`); Chroma says it stopped collecting product telemetry in version 1.5.4.
+- **Document ingestion:** LangChain or LlamaIndex with wheels installed before going offline. Check which model and embedding settings your framework uses by default, since some defaults point to cloud APIs.
+- **Web interface:** for Open WebUI set `OFFLINE_MODE=true`, which also sets `HF_HUB_OFFLINE=1`, after its embedding model is already on disk.
+- **Test:** run a full query while `sudo tcpdump -i any -n port 443` is capturing. A silent capture is a spot check, not proof, so keep the firewall block in place.
+- It can try to. Ollama\'s server can request model recommendations from ollama.com, and the macOS and Windows apps check for updates. Set `OLLAMA_NO_CLOUD=1` and block outbound traffic at the firewall; a model already on disk does not need a connection to answer.
+- Why can\'t our firewall catch AI tools running locally on laptops?
+- A model running on a laptop answers over the loopback interface, so prompts do not cross the network and a network firewall has nothing to inspect. It may see downloads or update checks. To find local AI tools, use endpoint management: software inventory, running processes, listening ports (Ollama u
+- Yes, but expect slower loading because the model file comes over the network. Once it is in GPU or system memory, generation speed depends on the hardware, not on the NAS.
+- Qwen3 8B at Q4_K_M (5.2 GB download) is a reasonable starting point. Test it on your own documents before you rely on it.
+- The CAC Interim Measures do not apply to use that is not offered to the public in China (Article 2). Other rules, such as data protection law, can still apply. Ask a qualified adviser about your case.
+- Not in every case. CPU builds need little beyond the operating system, while CUDA, ROCm or Vulkan builds need the matching driver and runtime libraries. Test the exact archive on a machine set up like the offline host.
+- Download the new model on a connected machine, verify the SHA-256 checksum, transfer it by USB or SSD, then restart the server. Keep the old version until the new one has passed your test prompts.
+- https://docs.ollama.com/faq
+- Cloud features, how to disable them, update behaviour and model paths.
+- https://docs.ollama.com/linux
+- Manual install from the archive and the systemd service.
+- https://docs.ollama.com/import
+- Ollama: Importing a model
+- Creating a model from a GGUF file with a Modelfile.
+- https://github.com/ollama/ollama/releases
+- Release files and version dates.
+- https://ollama.com/library/qwen3/tags
+- Ollama library: qwen3 tags
+- Download sizes of the Qwen3 tags.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- Server flags including `--offline`, `--host`, `--api-key` and `--n-gpu-layers`.
+- https://github.com/ggml-org/llama.cpp/releases
+- https://docs.openwebui.com/tutorials/maintenance/offline-mode/
+- Environment variables for offline operation.
+- https://qdrant.tech/documentation/operations/usage-statistics/
+- What Qdrant collects and how to disable it.
+- https://docs.trychroma.com/docs/overview/oss
+- Chroma telemetry statement.
+- https://github.com/asg017/sqlite-vec
+- The successor to sqlite-vss.
+- http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html
+- Data Security Law of the PRC (NPC)
+- https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm
+- Interim Measures for Generative AI Services (CAC)
+- [On-Prem Air-Gapped Local LLM](/local-llms/on-prem-air-gapped-local-llm) — architecture for isolated server deployments
+- [Secure Offline Local LLM Workflow](/local-llms/secure-offline-local-llm-workflow) — day-to-day handling of an offline model
+- Lokale KI hinter der Firewall: Offline-Guide 2026
+- Lokales LLM offline hinter der Firewall: Guide 2026
+- Lokale KI hinter einer Unternehmens-Firewall oder in einer Air-Gap-Umgebung zu betreiben erfordert, dass alle Abhängigkeiten vor dem Verlust des Internetzugangs heruntergeladen werden. Dieser Leitfaden bietet eine Vorab-Checkliste, einen Schritt-für-Schritt-Offline-Workflow für Ollama und llama.cpp,
+- Lokales LLM offline betreiben: Ollama und llama.cpp ohne Internet einrichten, ausgehende Verbindungen sperren, NAS planen und DSGVO-Pflichten prüfen.
+- Lokales LLM offline einrichten: was Sie vorab herunterladen, wie Sie Cloud-Aufrufe abschalten, llama.cpp-Schritte und Speicherbedarf.
+- lokales llm ohne internet
+- **Laden Sie Ollama (oder llama.cpp), das gewählte Modell und alle Abhängigkeiten auf einem verbundenen Rechner herunter und übertragen Sie sie per USB, SSD oder internes Netzwerk. Setzen Sie auf dem Offline-Host `OLLAMA_NO_CLOUD=1`, sperren Sie ausgehenden Verkehr in der Firewall und testen Sie mit 
+- Wie betreibe ich ein lokales LLM vollständig offline?
+- Laden Sie Ollama oder einen llama.cpp-Build, die Modelldateien und alle Abhängigkeiten auf einem verbundenen Rechner herunter. Übertragen Sie alles auf den Offline-Host, setzen Sie `OLLAMA_MODELS` auf den Modellordner und `OLLAMA_NO_CLOUD=1` und starten Sie `ollama serve`. Die Inferenz läuft dann au
+- Download: Ollama-Archiv oder llama.cpp-Build + Modelldateien auf verbundenem Rechner
+- Transfer: USB/SSD oder internes Netzwerk (keine Cloud)
+- Start: `OLLAMA_MODELS=/pfad/zu/modellen OLLAMA_NO_CLOUD=1 ollama serve`
+- Prüfen: Netzwerk trennen, dann `ollama run qwen3:14b`
+- Ausgehenden Verkehr in der Firewall sperren und mit `ss -tnp` kontrollieren
+- Ollama und die Modelldateien auf einem verbundenen Rechner herunterladen, per USB oder internes Netzwerk übertragen und dann mit abgeschalteten Cloud-Funktionen und gesperrtem Ausgang betreiben.
+- Ein Air-Gap-LLM-Deployment bedeutet, dass das Modell auf eigener Hardware ohne Weg ins Internet läuft. Die Hauptarbeit ist, vor dem Trennen alle Dateien zu sammeln und danach zu prüfen, dass nichts mehr nach außen will: Werkzeuge können Update-Prüfungen, Cloud-Funktionen oder Downloads beim ersten S
+- Alles auf einem verbundenen Rechner herunterladen: Ollama-Archiv oder llama.cpp-Build, Modelldateien und RAG-Abhängigkeiten
+- Per USB-SSD, internes Netzwerk oder Wechseldatenträger übertragen, nicht per Cloud-Sync
+- `OLLAMA_MODELS` auf den Offline-Modellordner und `OLLAMA_NO_CLOUD=1` gegen Ollama-Cloud-Funktionen setzen
+- Qwen3 14B in Q4_K_M (9,3 GB Download) ist ein sinnvoller Offline-Standard ab etwa 12 GB VRAM
+- NAS-Planung: Qwen3 8B, 14B und 32B in Q4_K_M belegen zusammen rund 35 GB; Platz für Versionen und Backups einplanen
+- Lokale Inferenz gibt Prompts nicht an externe Modellanbieter weiter, erfüllt aber allein noch keine DSGVO-Pflicht
+- **Ollama-Installationsdateien** für Ihr Betriebssystem von der [Release-Seite von Ollama](https://github.com/ollama/ollama/releases): unter Linux `ollama-linux-amd64.tar.zst` (arm64 und ROCm-Zusatz separat), für macOS und Windows die Installer. Am 19. Dezember 2026 war v0.40.24 vom 17. Dezember 2026
+- **Modelldateien**: auf dem verbundenen Rechner mit `ollama pull qwen3:14b` laden.
+- **Tokenizer und Chat-Template**: GGUF-Dateien enthalten sie in der Regel, und Ollama speichert sein Template mit dem Modell. Senden Sie trotzdem offline einen Testprompt.
+- **llama.cpp-Build** (falls genutzt): Archiv für Betriebssystem und GPU von der [Release-Seite von llama.cpp](https://github.com/ggml-org/llama.cpp/releases). Die Binärdateien hängen an den Builds mit b-Nummer.
+- **Embedding-Modell** (für Offline-RAG): `ollama pull nomic-embed-text`. Wenn Sie Open WebUI nutzen, laden Sie auch dessen Embedding-Modell vorab.
+- **Vektorspeicher** (für Offline-RAG): Chroma, Qdrant oder SQLite mit [sqlite-vec](https://github.com/asg017/sqlite-vec). Die ältere Erweiterung sqlite-vss wird nicht mehr aktiv entwickelt.
+- **Python-Wheels** (bei Python-Werkzeugen): auf einem Rechner mit gleichem Betriebssystem und gleicher Python-Version `pip download -r requirements.txt -d wheels`; offline dann `pip install --no-index --find-links wheels -r requirements.txt`.
+- **Prüfsummen**: `sha256sum` vor und nach dem Transfer ausführen. Die Blob-Dateinamen von Ollama enthalten den SHA-256-Wert.
+- `ollama pull qwen3:14b` — 9,3 GB, guter Standard
+- `ollama pull qwen3:8b` — 5,2 GB, für Rechner mit weniger VRAM
+- `ollama pull deepseek-r1:7b` — 4,7 GB, wenn logisches Schließen im Vordergrund steht
+- Modellordner: `~/.ollama/models` (macOS), `/usr/share/ollama/.ollama/models` (Linux-Dienst), `C:\\Users\\<Benutzer>\\.ollama\\models` (Windows)
+- Für llama.cpp: GGUF-Datei laden, etwa von [Qwen/Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF), und SHA256 vor dem Transfer prüfen
+- Den Modellordner (`models`, nicht das ganze Verzeichnis `~/.ollama`, das auch Ihren privaten Schlüssel enthält) auf den Offline-Host kopieren.
+- Unter Linux aus dem Archiv installieren: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (`tar` benötigt zstd-Unterstützung). Unter macOS und Windows den übertragenen Installer ausführen.
+- Modellordner angeben: `export OLLAMA_MODELS=/pfad/zu/modellen`. Beim Linux-Dienst `sudo systemctl edit ollama.service` aufrufen, die Variable als `Environment=`-Zeile eintragen und dem Benutzer `ollama` Zugriff auf den Ordner geben.
+- Cloud-Funktionen mit `OLLAMA_NO_CLOUD=1` oder `"disable_ollama_cloud": true` in `~/.ollama/server.json` abschalten. Das Log zeigt dann "Ollama cloud disabled: true".
+- Server mit `ollama serve` starten oder Dienst neu starten. Ohne diese Einstellung kann der Server bei ollama.com Modellempfehlungen abfragen, und die Apps für macOS und Windows prüfen auf Updates.
+- Mit getrenntem Netzwerk testen: `ollama list`, danach `ollama run qwen3:14b`.
+- Verbindungen mit `sudo ss -tnp | grep ollama` prüfen und den Ausgang zusätzlich in der Firewall sperren.
+- Für LAN-Zugriff öffnet `OLLAMA_HOST=0.0.0.0:11434 ollama serve` eine API ohne eingebaute Anmeldung. Nur vertrauenswürdige Clients durch die Firewall lassen oder bei `127.0.0.1` bleiben und per SSH tunneln: `ssh -L 11434:localhost:11434 user@server`.
+- Nur eine GGUF-Datei? Eine `Modelfile` mit `FROM ./model.gguf` anlegen und `ollama create mein-modell -f Modelfile` ausführen.
+- Liegen Binärdateien und GGUF auf der Platte, braucht llama.cpp zur Laufzeit keinen Download. GPU-Builds benötigen weiterhin passende Treiber und Laufzeitbibliotheken.
+- Das fertige Archiv und die GGUF-Datei auf den Offline-Rechner übertragen.
+- Ausführen: `./llama-server -m ./Qwen3-14B-Q4_K_M.gguf --port 8080 --offline` (`--offline` erzwingt den Cache und unterbindet Netzzugriffe).
+- Standardmäßig lauscht der Server auf `127.0.0.1`. Bei `--host 0.0.0.0` zusätzlich `--api-key` und eine Firewall-Regel setzen.
+- Das GPU-Offloading ist standardmäßig automatisch (`--n-gpu-layers auto`); Zahl oder `all` nur bei Bedarf setzen.
+- Liegt das Modell auf einer Netzwerkfreigabe und lädt unzuverlässig, `--no-mmap` probieren.
+- Eine OpenAI-kompatible API steht unter `http://localhost:8080/v1` bereit.
+- Die Bibliothek eines kleinen Teams umfasst meist wenige Modelle in mehreren Größen. Die drei Qwen3-Modelle unten belegen in Q4_K_M zusammen rund 35 GB; knapp wird der Platz eher durch Versionen und Backups. Downloadgrößen laut Ollama-Bibliothek am 19. Dezember 2026; VRAM-Werte sind grobe Schätzungen
+- Wenn auch Dokumente und Backups darauf liegen: ein 4-Bay-NAS wie die Synology DS925+ (Nachfolger der DS923+); vier 4-TB-Platten im RAID 5 ergeben rund 12 TB nutzbar
+- Für 2–3 Modelle auf einem Rechner genügt eine 1-TB-SSD
+- Bei Einbindung per NFS `OLLAMA_MODELS` auf den Mount-Pfad setzen; die Ladezeit hängt dann vom Netzwerk ab
+- Lokale Inferenz vermeidet die Weitergabe an externe Modellanbieter. DSGVO-konform wird ein Deployment dadurch allein nicht; klären Sie Ihren Fall mit Datenschutzbeauftragten oder Rechtsberatung.
+- **Datenschutzpflichten bleiben:** Rechtsgrundlage, Verzeichnis der Verarbeitungstätigkeiten (Art. 30), technische und organisatorische Maßnahmen (Art. 32) und gegebenenfalls eine Datenschutz-Folgenabschätzung (Art. 35).
+- **Auftragsverarbeitung:** Das lokale Ausführen eines Modells schaltet keinen Dienstleister ein. Haben Dritte Zugriff, etwa bei Fernwartung oder Hosting, prüfen Sie einen Vertrag nach Art. 28.
+- **BSI IT-Grundschutz:** Den Server mit den passenden Bausteinen modellieren (etwa SYS.1.1 Allgemeiner Server, unter Linux SYS.1.3). Die Installation allein belegt keine Umsetzung.
+- **Netzsegment und Zugriff:** Inferenzserver in eine eigene Zone oder ein VLAN stellen, Zugriffe auf Konten beschränken und protokollieren.
+- **Firewall-Regel:** Neue ausgehende Verbindungen des Servers sperren, Loopback und Antworten an LAN-Clients zulassen und den Test dokumentieren.
+- **Protokollierung:** Benötigen Sie ein Revisionsprotokoll, erfassen Sie Anfragen über eine eigene Anwendung oder einen Proxy und behandeln Sie die Logs als sensible Daten.
+- **Embedding-Modell:** `ollama pull nomic-embed-text` auf dem verbundenen Rechner ausführen und mit dem Modellordner übertragen.
+- **Vektorspeicher:** Chroma, Qdrant oder SQLite mit `sqlite-vec`. Qdrant sendet anonyme Nutzungsstatistiken, solange Sie diese nicht abschalten (`QDRANT__TELEMETRY_DISABLED=true` oder `--disable-telemetry`); Chroma erhebt laut eigener Angabe seit Version 1.5.4 keine Produkt-Telemetrie mehr.
+- **Dokumenten-Ingestion:** LangChain oder LlamaIndex mit vorab installierten Wheels. Prüfen Sie die Standardeinstellungen für Modell und Embeddings, denn manche zeigen auf Cloud-APIs.
+- **Weboberfläche:** Bei Open WebUI `OFFLINE_MODE=true` setzen (setzt auch `HF_HUB_OFFLINE=1`), nachdem das Embedding-Modell lokal vorliegt.
+- **Test:** Eine vollständige Anfrage ausführen, während `sudo tcpdump -i any -n port 443` mitschneidet. Ein leerer Mitschnitt ist eine Stichprobe und kein Beweis; die Firewall-Sperre bleibt.
+- Es kann es versuchen. Der Server kann bei ollama.com Modellempfehlungen abfragen, und die Apps für macOS und Windows prüfen auf Updates. Setzen Sie `OLLAMA_NO_CLOUD=1` und sperren Sie den Ausgang in der Firewall; ein lokal vorhandenes Modell braucht zum Antworten keine Verbindung.
+- Warum erkennt unsere Firewall lokale KI-Werkzeuge auf Laptops nicht?
+- Ein Modell auf dem Laptop antwortet über die Loopback-Schnittstelle, die Prompts laufen nicht durchs Netz. Die Firewall sieht höchstens Downloads oder Update-Prüfungen. Finden lassen sich solche Werkzeuge über das Endpoint-Management: Softwareinventar, laufende Prozesse, offene Ports (Ollama nutzt s
+- Kann ich Qwen3 32B von einem NAS-Pfad aus betreiben?
+- Ja, das Laden dauert aber länger, weil die Datei über das Netzwerk kommt. Liegt das Modell im GPU- oder Arbeitsspeicher, hängt die Geschwindigkeit von der Hardware ab.
+- Qwen3 8B in Q4_K_M (5,2 GB Download) ist ein sinnvoller Startpunkt. Testen Sie es mit eigenen Dokumenten; für anspruchsvollere Aufgaben Qwen3 14B.
+- Ist ein Offline-Deployment automatisch DSGVO-konform?
+- Nein. Ohne externen Anbieter entfällt eine Übermittlung an diesen, die übrigen Pflichten wie Rechtsgrundlage, Sicherheit der Verarbeitung und Dokumentation gelten weiter. Lassen Sie den konkreten Fall prüfen.
+- Läuft llama.cpp ohne Systemabhängigkeiten?
+- Nicht in jedem Fall. CPU-Builds brauchen wenig über das Betriebssystem hinaus, CUDA-, ROCm- oder Vulkan-Builds passende Treiber und Bibliotheken. Testen Sie genau dieses Archiv auf einem Rechner, der wie der Offline-Host eingerichtet ist.
+- Wie aktualisiere ich Modelle in einer Air-Gap-Umgebung?
+- Neues Modell auf dem verbundenen Rechner laden, SHA-256-Prüfsumme vergleichen, per USB oder SSD übertragen und den Server neu starten. Die alte Version behalten, bis die neue Ihre Testprompts bestanden hat.
+- Lohnt sich ein Offline-LLM für den Mittelstand?
+- Es kann sich lohnen, wenn vertrauliche Daten das Haus nicht verlassen sollen. Rechnen Sie neben Hardware auch den Aufwand für Updates, Zugriffsverwaltung und Dokumentation ein und benennen Sie dafür eine verantwortliche Person.
+- https://docs.ollama.com/faq
+- Cloud-Funktionen und wie man sie abschaltet, Updates, Modellpfade (Englisch).
+- https://docs.ollama.com/linux
+- Manuelle Installation aus dem Archiv und systemd-Dienst (Englisch).
+- https://docs.ollama.com/import
+- Ollama: Importing a model
+- Modell aus GGUF-Datei per Modelfile erzeugen (Englisch).
+- https://github.com/ollama/ollama/releases
+- Release-Dateien und Versionsdaten.
+- https://ollama.com/library/qwen3/tags
+- Ollama library: qwen3 tags
+- Downloadgrößen der Qwen3-Tags.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- Server-Optionen wie `--offline`, `--host`, `--api-key` und `--n-gpu-layers`.
+- https://github.com/ggml-org/llama.cpp/releases
+- https://docs.openwebui.com/tutorials/maintenance/offline-mode/
+- Umgebungsvariablen für den Offline-Betrieb.
+- https://qdrant.tech/documentation/operations/usage-statistics/
+- Was Qdrant erhebt und wie man es abschaltet.
+- https://docs.trychroma.com/docs/overview/oss
+- Angaben von Chroma zur Telemetrie.
+- https://github.com/asg017/sqlite-vec
+- Nachfolger von sqlite-vss.
+- [On-Prem- und Air-Gap-LLM](/de/local-llms/on-prem-air-gapped-local-llm)
+- [Sicherer Offline-Workflow für lokale LLMs](/de/local-llms/secure-offline-local-llm-workflow)
+- IA locale derrière un pare-feu : guide hors ligne 2026
+- LLM local en air gap : installation hors ligne 2026
+- Exécuter une IA locale derrière un pare-feu d\'entreprise nécessite de télécharger toutes les dépendances avant de perdre l\'accès à Internet. Ce guide fournit une liste de contrôle, un déroulé hors ligne pour Ollama et llama.cpp, les réglages qui contrôlent les connexions sortantes, les tailles de 
+- LLM local hors ligne avec Ollama et llama.cpp : fichiers à télécharger, blocage des connexions sortantes, stockage NAS et points RGPD à vérifier.
+- Installer un LLM local hors ligne : quoi télécharger d\'abord, comment couper les appels cloud d\'Ollama, étapes llama.cpp et stockage.
+- **Téléchargez Ollama (ou llama.cpp), le modèle choisi et toutes les dépendances sur une machine connectée, puis transférez-les par USB, SSD ou réseau interne. Sur l\'hôte hors ligne, définissez `OLLAMA_NO_CLOUD=1`, bloquez le trafic sortant au pare-feu et testez câble réseau débranché.**
+- Téléchargez Ollama ou une version compilée de llama.cpp, les fichiers de modèle et les dépendances sur une machine connectée. Transférez-les sur l\'hôte hors ligne, pointez `OLLAMA_MODELS` vers le dossier des modèles, définissez `OLLAMA_NO_CLOUD=1` et lancez `ollama serve`. L\'inférence s\'exécute a
+- Téléchargement : archive Ollama ou llama.cpp + modèles sur machine connectée
+- Transfert : USB/SSD ou réseau interne (pas de cloud)
+- Lancement : `OLLAMA_MODELS=/chemin/vers/modèles OLLAMA_NO_CLOUD=1 ollama serve`
+- Vérification : couper le réseau puis `ollama run qwen3:14b`
+- Bloquer le trafic sortant au pare-feu et contrôler avec `ss -tnp`
+- Téléchargez Ollama et les modèles sur une machine connectée, transférez-les par USB ou réseau interne, puis exécutez-les avec les fonctions cloud désactivées et le trafic sortant bloqué.
+- Un déploiement LLM en air gap signifie que le modèle tourne sur votre matériel sans accès à Internet. Le travail principal consiste à réunir tous les fichiers avant la coupure, puis à vérifier que rien ne tente encore de sortir : des vérifications de mise à jour, des fonctions cloud ou des télécharg
+- Tout télécharger sur une machine connectée : archive Ollama ou llama.cpp, modèles et dépendances RAG
+- Transférer par SSD USB, réseau interne ou support amovible, pas par synchronisation cloud
+- Définir `OLLAMA_MODELS` vers le dossier hors ligne et `OLLAMA_NO_CLOUD=1` pour couper les fonctions cloud d\'Ollama
+- Qwen3 14B en Q4_K_M (9,3 Go à télécharger) est un choix par défaut raisonnable à partir d\'environ 12 Go de VRAM
+- NAS : Qwen3 8B, 14B et 32B en Q4_K_M totalisent environ 35 Go ; prévoir de la place pour les versions et sauvegardes
+- L\'inférence locale évite d\'envoyer les prompts à un fournisseur externe, mais ne suffit pas à elle seule à la conformité RGPD
+- **Fichiers d\'installation d\'Ollama** pour votre OS sur la [page des versions d\'Ollama](https://github.com/ollama/ollama/releases) : sous Linux `ollama-linux-amd64.tar.zst` (arm64 et complément ROCm à part), installateurs pour macOS et Windows. Au 19 décembre 2026, la dernière version était la v0.
+- **Fichiers de modèle** : `ollama pull qwen3:14b` sur la machine connectée.
+- **Tokeniseur et gabarit de conversation** : les fichiers GGUF les contiennent en général et Ollama enregistre son gabarit avec le modèle. Envoyez tout de même un prompt de test hors ligne.
+- **Version llama.cpp** (si vous l\'utilisez) : archive pour votre OS et votre GPU sur la [page des versions de llama.cpp](https://github.com/ggml-org/llama.cpp/releases). Les binaires sont joints aux builds numérotés avec un b.
+- **Modèle d\'embedding** (RAG hors ligne) : `ollama pull nomic-embed-text`. Avec Open WebUI, téléchargez aussi son modèle d\'embedding avant la coupure.
+- **Base vectorielle** (RAG hors ligne) : Chroma, Qdrant ou SQLite avec [sqlite-vec](https://github.com/asg017/sqlite-vec). L\'ancienne extension sqlite-vss n\'est plus activement développée.
+- **Paquets Python** : sur une machine avec le même OS et la même version de Python, `pip download -r requirements.txt -d wheels` ; hors ligne, `pip install --no-index --find-links wheels -r requirements.txt`.
+- **Sommes de contrôle** : `sha256sum` avant et après transfert. Les noms des blobs Ollama contiennent l\'empreinte SHA-256.
+- `ollama pull qwen3:14b` — 9,3 Go, bon choix par défaut
+- `ollama pull qwen3:8b` — 5,2 Go, pour les machines avec moins de VRAM
+- `ollama pull deepseek-r1:7b` — 4,7 Go, si le raisonnement est l\'usage principal
+- Dossier des modèles : `~/.ollama/models` (macOS), `/usr/share/ollama/.ollama/models` (service Linux), `C:\\Users\\<utilisateur>\\.ollama\\models` (Windows)
+- Pour llama.cpp : télécharger le GGUF, par exemple depuis [Qwen/Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF), et vérifier son SHA256 avant transfert
+- Copier le dossier des modèles (`models`, pas tout `~/.ollama`, qui contient aussi votre clé privée) sur l\'hôte hors ligne.
+- Sous Linux, installer depuis l\'archive : `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (`tar` doit gérer zstd). Sous macOS et Windows, lancer l\'installateur transféré.
+- Indiquer le dossier : `export OLLAMA_MODELS=/chemin/vers/modèles`. Pour le service Linux, `sudo systemctl edit ollama.service`, ajouter la variable dans une ligne `Environment=` et donner à l\'utilisateur `ollama` l\'accès au dossier.
+- Désactiver les fonctions cloud avec `OLLAMA_NO_CLOUD=1` ou `"disable_ollama_cloud": true` dans `~/.ollama/server.json`. Le journal affiche alors "Ollama cloud disabled: true".
+- Démarrer avec `ollama serve` ou redémarrer le service. Sans ce réglage, le serveur peut interroger ollama.com pour des recommandations de modèles, et les applications macOS et Windows recherchent des mises à jour.
+- Tester réseau coupé : `ollama list`, puis `ollama run qwen3:14b`.
+- Contrôler les connexions avec `sudo ss -tnp | grep ollama` et bloquer aussi le trafic sortant au pare-feu.
+- Pour l\'accès réseau, `OLLAMA_HOST=0.0.0.0:11434 ollama serve` expose une API sans authentification intégrée. N\'autorisez que des clients de confiance, ou restez sur `127.0.0.1` avec un tunnel SSH : `ssh -L 11434:localhost:11434 user@server`.
+- Vous n\'avez qu\'un fichier GGUF ? Créez un `Modelfile` avec `FROM ./model.gguf`, puis `ollama create mon-modele -f Modelfile`.
+- Avec les binaires et un fichier GGUF sur le disque, llama.cpp n\'a rien à télécharger à l\'exécution. Les versions GPU exigent toujours le pilote et les bibliothèques correspondants.
+- Transférer l\'archive compilée et le fichier GGUF sur la machine hors ligne.
+- Exécuter : `./llama-server -m ./Qwen3-14B-Q4_K_M.gguf --port 8080 --offline` (`--offline` force le cache et empêche l\'accès réseau).
+- Le serveur écoute sur `127.0.0.1` par défaut. Avec `--host 0.0.0.0`, ajoutez `--api-key` et une règle de pare-feu.
+- Le déchargement GPU est automatique par défaut (`--n-gpu-layers auto`) ; ne fixez un nombre ou `all` qu\'au besoin.
+- Si le modèle est sur un partage réseau et se charge mal, essayez `--no-mmap`.
+- Une API compatible OpenAI est disponible sur `http://localhost:8080/v1`.
+- La bibliothèque d\'une petite équipe compte souvent quelques modèles en plusieurs tailles. Les trois modèles Qwen3 ci-dessous totalisent environ 35 Go en Q4_K_M ; ce sont surtout les versions et les sauvegardes qui prennent de la place. Tailles selon la bibliothèque Ollama au 19 décembre 2026 ; VRAM
+- Si le NAS héberge aussi documents et sauvegardes : un modèle 4 baies comme le Synology DS925+ (successeur du DS923+) ; quatre disques de 4 To en RAID 5 donnent environ 12 To utiles
+- Pour 2 à 3 modèles sur une machine, un SSD de 1 To suffit
+- Avec un montage NFS, pointez `OLLAMA_MODELS` vers le chemin monté ; le chargement dépend alors du débit réseau
+- L\'inférence locale évite de transmettre les prompts à un fournisseur de modèle externe. Elle ne rend pas à elle seule un déploiement conforme ; faites valider votre cas par votre DPO ou un juriste.
+- **Les obligations restent :** base légale, registre des traitements (art. 30), mesures de sécurité (art. 32) et, le cas échéant, analyse d\'impact (art. 35).
+- **Sous-traitance :** exécuter un modèle localement n\'implique pas de prestataire. Si un tiers accède au système (télémaintenance, hébergement), vérifiez le contrat prévu à l\'art. 28.
+- **Segmentation et accès :** placer le serveur d\'inférence dans une zone ou un VLAN dédié, limiter les comptes et journaliser les accès.
+- **Pare-feu :** bloquer les nouvelles connexions sortantes du serveur, laisser passer la boucle locale et les réponses aux clients du réseau local, et consigner le test.
+- **Journalisation :** si un journal d\'audit est requis, enregistrez les requêtes via votre propre application ou un proxy et traitez ces journaux comme des données sensibles.
+- **Modèle d\'embedding :** `ollama pull nomic-embed-text` sur la machine connectée, puis transfert avec le dossier des modèles.
+- **Base vectorielle :** Chroma, Qdrant ou SQLite avec `sqlite-vec`. Qdrant envoie des statistiques d\'usage anonymes tant que vous ne les désactivez pas (`QDRANT__TELEMETRY_DISABLED=true` ou `--disable-telemetry`) ; Chroma indique ne plus collecter de télémétrie produit depuis la version 1.5.4.
+- **Ingestion des documents :** LangChain ou LlamaIndex avec les paquets installés avant la coupure. Vérifiez les réglages par défaut du modèle et des embeddings, certains visent des API cloud.
+- **Interface web :** pour Open WebUI, définir `OFFLINE_MODE=true` (ce qui définit aussi `HF_HUB_OFFLINE=1`) une fois le modèle d\'embedding présent sur le disque.
+- **Test :** lancer une requête complète pendant une capture `sudo tcpdump -i any -n port 443`. Une capture vide est un contrôle ponctuel, pas une preuve : gardez le blocage au pare-feu.
+- Il peut essayer. Le serveur peut demander à ollama.com des recommandations de modèles et les applications macOS et Windows recherchent des mises à jour. Définissez `OLLAMA_NO_CLOUD=1` et bloquez le trafic sortant ; un modèle présent sur le disque n\'a pas besoin de connexion pour répondre.
+- Pourquoi notre pare-feu ne détecte-t-il pas les outils d\'IA locale sur les portables ?
+- Un modèle sur un portable répond via l\'interface de boucle locale : les prompts ne traversent pas le réseau. Le pare-feu voit tout au plus des téléchargements ou des recherches de mise à jour. Pour repérer ces outils, utilisez la gestion des postes : inventaire logiciel, processus, ports en écoute 
+- Peut-on exécuter Qwen3 32B depuis un NAS ?
+- Oui, mais le chargement est plus lent car le fichier passe par le réseau. Une fois le modèle en mémoire, la vitesse dépend du matériel.
+- Quel est le plus petit modèle adapté au français hors ligne ?
+- Qwen3 8B en Q4_K_M (5,2 Go à télécharger) est un bon point de départ. Testez-le sur vos propres documents.
+- Ce déploiement est-il automatiquement conforme au RGPD ?
+- Non. Sans fournisseur externe, il n\'y a pas de transmission à ce dernier, mais les autres obligations (base légale, sécurité, documentation) restent. Faites examiner votre cas.
+- llama.cpp fonctionne-t-il sans dépendances système ?
+- Pas toujours. Les versions CPU demandent peu au-delà du système, les versions CUDA, ROCm ou Vulkan exigent pilote et bibliothèques adaptés. Testez l\'archive exacte sur une machine configurée comme l\'hôte hors ligne.
+- Comment mettre à jour les modèles en air gap ?
+- Téléchargez le nouveau modèle sur la machine connectée, vérifiez la somme SHA-256, transférez par USB ou SSD et redémarrez le serveur. Gardez l\'ancienne version tant que la nouvelle n\'a pas passé vos prompts de test.
+- https://docs.ollama.com/faq
+- Fonctions cloud et leur désactivation, mises à jour, chemins des modèles (en anglais).
+- https://docs.ollama.com/linux
+- Installation manuelle depuis l\'archive et service systemd (en anglais).
+- https://docs.ollama.com/import
+- Ollama: Importing a model
+- Créer un modèle depuis un GGUF avec un Modelfile (en anglais).
+- https://github.com/ollama/ollama/releases
+- Fichiers et dates des versions.
+- https://ollama.com/library/qwen3/tags
+- Ollama library: qwen3 tags
+- Tailles de téléchargement des tags Qwen3.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- Options du serveur : `--offline`, `--host`, `--api-key`, `--n-gpu-layers`.
+- https://github.com/ggml-org/llama.cpp/releases
+- https://docs.openwebui.com/tutorials/maintenance/offline-mode/
+- Variables pour le fonctionnement hors ligne.
+- https://qdrant.tech/documentation/operations/usage-statistics/
+- Ce que collecte Qdrant et comment le désactiver.
+- https://docs.trychroma.com/docs/overview/oss
+- Déclaration de Chroma sur la télémétrie.
+- https://github.com/asg017/sqlite-vec
+- Successeur de sqlite-vss.
+- [LLM local sur site et en air gap](/fr/local-llms/on-prem-air-gapped-local-llm)
+- [Flux de travail hors ligne sécurisé](/fr/local-llms/secure-offline-local-llm-workflow)
+- [Guide de déploiement local de Qwen 2026](/fr/local-llms/qwen-local-deployment-guide-2026)
+- ファイアウォール内のローカルAI構築ガイド 2026
+- 閉域網のローカルLLM構築：オフライン導入手順 2026
+- 企業ファイアウォールの背後やエアギャップ環境でローカルAIを運用するには、インターネット接続を失う前にすべての依存関係をダウンロードする必要があります。このガイドでは、事前チェックリスト、Ollamaとllama.cppのオフライン手順、外部通信を抑える設定、小規模なモデルライブラリの容量、日本でのデータ管理の確認点を解説します。
+- 閉域網・エアギャップ環境でOllamaとllama.cppを使う手順。事前ダウンロード、外部通信の遮断と確認、NAS容量、データ管理の注意点を解説します。
+- ローカルLLMのオフライン導入：事前に何を落とすか、Ollamaのクラウド機能の止め方、llama.cppの手順、必要な容量。
+- **まず接続マシンでOllama（またはllama.cpp）、使うモデル、依存ファイルをすべてダウンロードし、USB・SSD・社内ネットワークで転送します。オフライン側では`OLLAMA_NO_CLOUD=1`を設定し、ファイアウォールで外向き通信を遮断して、LANケーブルを抜いた状態でテストします。**
+- 接続マシンでOllamaまたはllama.cppのビルド、モデルファイル、依存ファイルをダウンロードします。オフラインホストに転送し、`OLLAMA_MODELS`でモデルフォルダを指定、`OLLAMA_NO_CLOUD=1`を設定して`ollama serve`を起動します。推論はローカルファイルだけで動きます。
+- ダウンロード：接続マシンでOllamaアーカイブかllama.cpp＋モデル
+- 転送：USB/SSDまたは社内ネットワーク（クラウド不使用）
+- 起動：`OLLAMA_MODELS=/path/to/models OLLAMA_NO_CLOUD=1 ollama serve`
+- 確認：ネットワークを切って`ollama run qwen3:14b`
+- ファイアウォールで外向き通信を遮断し、`ss -tnp`で確認
+- 接続マシンでOllamaとモデルを取得し、USBや社内ネットワークで転送して、クラウド機能を無効にし外向き通信を遮断した状態で動かします。
+- エアギャップのローカルLLMとは、インターネットに出る経路がない自社ハードウェアでモデルを動かすことです。主な作業は切断前に必要なファイルをそろえること、そして切断後に外へ出ようとする通信がないかを確認することです。更新確認、クラウド機能、初回起動時のダウンロードが初期設定で有効な場合があります。
+- 接続マシンですべて取得：Ollamaアーカイブかllama.cpp、モデル、RAG用の依存ファイル
+- USB-SSD・社内ネットワーク・外部媒体で転送し、クラウド同期は使わない
+- `OLLAMA_MODELS`をオフラインのモデルフォルダに、`OLLAMA_NO_CLOUD=1`でOllamaのクラウド機能を無効化
+- VRAMが12 GB程度以上なら、Qwen3 14B（Q4_K_M、ダウンロード9.3 GB）が無難な標準
+- NAS容量：Qwen3 8B・14B・32BのQ4_K_Mは合計約35 GB。版の保管とバックアップ分も確保
+- ローカル推論はプロンプトを外部のモデル提供者に送らないが、それだけで法令対応になるわけではない
+- **Ollamaのインストール用ファイル**を[Ollamaのリリースページ](https://github.com/ollama/ollama/releases)から取得：Linuxは`ollama-linux-amd64.tar.zst`（arm64版とROCm追加分は別）、macOSとWindowsはインストーラー。2026年12月19日時点の最新は12月17日公開のv0.40.24。
+- **モデルファイル**：接続マシンで`ollama pull qwen3:14b`を実行。
+- **トークナイザーとチャットテンプレート**：GGUFには通常含まれ、Ollamaはテンプレートをモデルと一緒に保存します。それでもオフラインで一度テストしてください。
+- **llama.cppのビルド**（使う場合）：[llama.cppのリリースページ](https://github.com/ggml-org/llama.cpp/releases)でOSとGPUに合うアーカイブを選ぶ。バイナリはbで始まる番号のビルドに添付されています。
+- **埋め込みモデル**（オフラインRAG用）：`ollama pull nomic-embed-text`。Open WebUIを使う場合はその埋め込みモデルも先に取得。
+- **ベクトルストア**（オフラインRAG用）：Chroma、Qdrant、または[sqlite-vec](https://github.com/asg017/sqlite-vec)を使うSQLite。旧拡張sqlite-vssは現在活発には開発されていません。
+- **Pythonのwheel**：同じOSとPythonバージョンの環境で`pip download -r requirements.txt -d wheels`、オフラインで`pip install --no-index --find-links wheels -r requirements.txt`。
+- **チェックサム**：転送の前後で`sha256sum`を実行。OllamaのblobファイルはSHA-256値がファイル名に含まれます。
+- `ollama pull qwen3:14b` — 9.3 GB、標準向き
+- `ollama pull qwen3:8b` — 5.2 GB、VRAMが少ないマシン向け
+- `ollama pull deepseek-r1:7b` — 4.7 GB、推論タスクが中心の場合
+- モデルフォルダ：macOSは`~/.ollama/models`、Linuxサービスは`/usr/share/ollama/.ollama/models`、Windowsは`C:\\Users\\<ユーザー名>\\.ollama\\models`
+- llama.cpp用：[Qwen/Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF)などからGGUFを取得し、転送前にSHA256を確認
+- モデルフォルダ（`~/.ollama`全体ではなく`models`。全体には秘密鍵も含まれます）をオフラインホストにコピー。
+- Linuxはアーカイブから導入：`sudo tar x -C /usr -f ollama-linux-amd64.tar.zst`（zstd対応の`tar`が必要）。macOSとWindowsは転送したインストーラーを実行。
+- モデルの場所を指定：`export OLLAMA_MODELS=/path/to/models`。Linuxサービスでは`sudo systemctl edit ollama.service`で`Environment=`行を追加し、`ollama`ユーザーにフォルダの権限を付与。
+- `OLLAMA_NO_CLOUD=1`、または`~/.ollama/server.json`の`"disable_ollama_cloud": true`でクラウド機能を無効化。ログに"Ollama cloud disabled: true"と出ます。
+- `ollama serve`で起動、またはサービスを再起動。この設定がないとサーバーはモデルのおすすめ情報をollama.comに取りに行くことがあり、macOS・Windowsアプリは更新を確認します。
+- ネットワークを切断して`ollama list`、続けて`ollama run qwen3:14b`でテスト。
+- `sudo ss -tnp | grep ollama`で接続を確認し、ファイアウォールでも外向き通信を遮断。
+- LANから使う場合、`OLLAMA_HOST=0.0.0.0:11434 ollama serve`は認証機能のないAPIを公開します。信頼できる端末だけを許可するか、既定の`127.0.0.1`のままSSHトンネル（`ssh -L 11434:localhost:11434 user@server`）を使います。
+- GGUFファイルしかない場合は、`FROM ./model.gguf`と書いた`Modelfile`を用意し、`ollama create my-model -f Modelfile`を実行。
+- バイナリとGGUFがディスクにあれば、llama.cppは実行時のダウンロードを必要としません。GPU版には対応するドライバーとランタイムが必要です。
+- ビルド済みアーカイブとGGUFをオフラインマシンに転送。
+- 実行：`./llama-server -m ./Qwen3-14B-Q4_K_M.gguf --port 8080 --offline`（`--offline`はキャッシュを使い、ネットワークアクセスを防ぎます）。
+- 既定では`127.0.0.1`で待ち受けます。`--host 0.0.0.0`にする場合は`--api-key`とファイアウォール規則を追加。
+- GPUへの割り当ては既定で自動（`--n-gpu-layers auto`）。必要な場合だけ数値や`all`を指定。
+- ネットワーク共有上のモデルが読み込みにくい場合は`--no-mmap`を試す。
+- OpenAI互換APIは`http://localhost:8080/v1`で利用できます。
+- 小チームのモデルライブラリは、いくつかのモデルを複数サイズで持つのが一般的です。下のQwen3の3モデルはQ4_K_Mで合計約35 GBで、容量を使うのは主に版の保管とバックアップです。サイズは2026年12月19日時点のOllamaライブラリ、VRAMはおおよその目安です。
+- 文書やバックアップも置くなら、Synology DS925+（DS923+の後継）などの4ベイNAS。4 TBドライブ4台のRAID 5で実効約12 TB
+- NFSでマウントする場合は`OLLAMA_MODELS`をそのパスに設定。読み込み時間はネットワーク速度に左右されます
+- ローカル推論はプロンプトを外部のモデル提供者に送りませんが、それだけで法令やガイドラインへの対応が完了するわけではありません。自社のケースは専門家に確認してください。
+- **AI事業者ガイドライン：** 経済産業省と総務省の[AI事業者ガイドライン](https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/index.html)は法的拘束力のない指針です。最新版で自社の立場（開発者・提供者・利用者）の項目を確認します。
+- **個人情報：** 社内で処理しても個人情報保護法は適用されます。利用目的と安全管理措置を確認します。
+- **モデル記録：** 転送したモデルの名称、タグ、入手元、ライセンスを記録します。
+- **通信の確認：** 推論サーバーの外向き通信を遮断し、確認結果を残します。
+- **監査ログ：** 必要な場合は自社のアプリやプロキシで記録し、ログは機微情報として扱います。
+- **埋め込みモデル：** 接続マシンで`ollama pull nomic-embed-text`を実行し、モデルフォルダと一緒に転送。
+- **ベクトルストア：** Chroma、Qdrant、または`sqlite-vec`を使うSQLite。Qdrantは無効化しない限り匿名の利用統計を送ります（`QDRANT__TELEMETRY_DISABLED=true`または`--disable-telemetry`）。Chromaはバージョン1.5.4以降、製品テレメトリを収集しないと説明しています。
+- **文書の取り込み：** 事前にwheelを入れたLangChainやLlamaIndex。モデルや埋め込みの初期設定がクラウドAPIを向く場合があるので確認します。
+- **Web UI：** Open WebUIは埋め込みモデルを取得したうえで`OFFLINE_MODE=true`を設定（`HF_HUB_OFFLINE=1`も有効になります）。
+- **テスト：** `sudo tcpdump -i any -n port 443`で記録しながら一連の問い合わせを実行。何も記録されなくても抜き取り確認にすぎないため、ファイアウォールの遮断は維持します。
+- 試みる場合があります。サーバーはモデルのおすすめ情報をollama.comに取りに行くことがあり、macOS・Windowsアプリは更新を確認します。`OLLAMA_NO_CLOUD=1`を設定し、ファイアウォールで外向き通信を遮断してください。ディスクにあるモデルの応答には接続は不要です。
+- ノートPCで動くローカルAIはなぜファイアウォールで検知できないのですか？
+- ノートPC上のモデルはループバック経由で応答するため、プロンプトはネットワークを通りません。見えるのはせいぜいダウンロードや更新確認です。端末管理でソフトウェア一覧、実行中プロセス、待ち受けポート（Ollamaは既定で11434）、`.gguf`などの大きなモデルファイルを確認します。
+- NASのパスからQwen3 32Bを実行できますか？
+- できますが、ファイルをネットワーク越しに読むため読み込みは遅くなります。メモリに載った後の速度はハードウェアで決まります。
+- Qwen3 8B（Q4_K_M、ダウンロード5.2 GB）が出発点になります。自社の文書で日本語の品質を確認し、足りなければ14Bを検討してください。
+- 必要です。個人情報を扱う場合は個人情報保護法が適用され、社内規程も関係します。AI事業者ガイドラインは指針として参照します。具体的には専門家に確認してください。
+- llama.cppはシステム依存なしで動きますか？
+- 必ずしもそうではありません。CPU版はOS以外の要件が少ない一方、CUDA・ROCm・Vulkan版は対応ドライバーとライブラリが必要です。オフラインホストと同じ構成で同じアーカイブを試してください。
+- 接続マシンで新しいモデルを取得し、SHA-256を照合してUSBやSSDで転送し、サーバーを再起動します。テスト用プロンプトを通過するまで旧版は残します。
+- https://docs.ollama.com/faq
+- クラウド機能と無効化、更新、モデルの保存場所（英語）。
+- https://docs.ollama.com/linux
+- アーカイブからの手動導入とsystemdサービス（英語）。
+- https://docs.ollama.com/import
+- Ollama: Importing a model
+- GGUFからModelfileでモデルを作る方法（英語）。
+- https://github.com/ollama/ollama/releases
+- https://ollama.com/library/qwen3/tags
+- Ollama library: qwen3 tags
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- `--offline`、`--host`、`--api-key`、`--n-gpu-layers`などのオプション。
+- https://github.com/ggml-org/llama.cpp/releases
+- https://docs.openwebui.com/tutorials/maintenance/offline-mode/
+- https://qdrant.tech/documentation/operations/usage-statistics/
+- https://docs.trychroma.com/docs/overview/oss
+- https://github.com/asg017/sqlite-vec
+- [オンプレ・エアギャップのローカルLLM](/ja/local-llms/on-prem-air-gapped-local-llm)
+- [安全なオフラインLLMワークフロー](/ja/local-llms/secure-offline-local-llm-workflow)
+- [Qwenローカル展開ガイド 2026](/ja/local-llms/qwen-local-deployment-guide-2026)
+- 防火墙后的本地AI离线部署与内网配置指南 2026
+- 本地LLM内网离线部署指南：Ollama配置 2026
+- 在企业防火墙或隔离网络环境中运行本地AI，需要在断网前下载所有依赖文件。漏掉嵌入模型、GPU运行库或Python依赖包中的任何一项，都可能让部署中途卡住。本指南提供部署前检查清单、Ollama和llama.cpp的离线步骤、控制对外连接的设置、小型模型库的容量规划，以及中国数据相关法规的核查要点。
+- 在内网或隔离环境离线部署本地LLM：用Ollama和llama.cpp提前下载文件、阻断并核查对外连接、规划NAS容量，并了解《数据安全法》与生成式AI办法的适用要点。
+- 离线部署本地LLM：先下载什么、如何关闭Ollama云功能、llama.cpp步骤和所需存储容量。
+- **先在联网机器上下载Ollama（或llama.cpp）、所选模型和全部依赖，再用USB、SSD或内网共享传到离线主机。离线主机上设置`OLLAMA_NO_CLOUD=1`，在防火墙阻断对外连接，并拔掉网线进行测试。**
+- 在联网机器上下载Ollama或llama.cpp构建包、模型文件和依赖。传到离线主机，用`OLLAMA_MODELS`指向模型目录，设置`OLLAMA_NO_CLOUD=1`后启动`ollama serve`，推理即只使用本地文件。
+- 下载：在联网机器上获取Ollama压缩包或llama.cpp及模型文件
+- 启动：`OLLAMA_MODELS=/path/to/models OLLAMA_NO_CLOUD=1 ollama serve`
+- 验证：断网后运行`ollama run qwen3:14b`
+- 在联网机器上下载Ollama和模型文件，通过USB或内网传输，然后在关闭云功能、阻断对外连接的状态下运行。
+- 隔离网络的本地LLM部署，是指模型运行在没有任何通往互联网路径的自有硬件上。主要工作是在断网前备齐文件，断网后确认没有程序仍尝试外联：更新检查、云功能或首次启动下载可能默认开启。
+- 在联网机器上下载全部内容：Ollama压缩包或llama.cpp、模型文件和RAG依赖
+- 通过USB-SSD、内网共享或移动介质传输，不使用云同步
+- 将`OLLAMA_MODELS`指向离线模型目录，用`OLLAMA_NO_CLOUD=1`关闭Ollama云功能
+- 显存约12 GB以上时，Qwen3 14B（Q4_K_M，下载9.3 GB）是稳妥的默认选择
+- NAS规划：Qwen3 8B、14B、32B的Q4_K_M版本合计约35 GB，另需为多版本和备份留空间
+- 本地推理不会把提示词发给外部模型厂商，但仅凭这一点并不代表合规
+- **Ollama安装文件**：从[Ollama发布页](https://github.com/ollama/ollama/releases)下载，Linux为`ollama-linux-amd64.tar.zst`（arm64版和ROCm附加包单独提供），macOS和Windows用安装程序。截至2026年12月19日，最新版本为12月17日发布的v0.40.24。
+- **模型文件**：在联网机器上运行`ollama pull qwen3:14b`。
+- **分词器和聊天模板**：GGUF文件通常自带，Ollama会把模板和模型一起保存。仍建议离线发一条测试提示。
+- **llama.cpp构建包**（如使用）：在[llama.cpp发布页](https://github.com/ggml-org/llama.cpp/releases)选择对应系统和GPU的压缩包，二进制文件附在以b编号的构建版本下。
+- **嵌入模型**（离线RAG用）：`ollama pull nomic-embed-text`。使用Open WebUI时，也要提前下载它的嵌入模型。
+- **向量存储**（离线RAG用）：Chroma、Qdrant，或带[sqlite-vec](https://github.com/asg017/sqlite-vec)的SQLite。旧扩展sqlite-vss已不再积极开发。
+- **Python依赖包**：在相同操作系统和Python版本的机器上执行`pip download -r requirements.txt -d wheels`，离线端执行`pip install --no-index --find-links wheels -r requirements.txt`。
+- **校验和**：传输前后运行`sha256sum`。Ollama的blob文件名包含SHA-256摘要。
+- `ollama pull qwen3:14b` — 9.3 GB，推荐默认
+- `ollama pull qwen3:8b` — 5.2 GB，低显存机器用
+- `ollama pull deepseek-r1:7b` — 4.7 GB，以推理任务为主时使用
+- 模型目录：macOS为`~/.ollama/models`，Linux服务为`/usr/share/ollama/.ollama/models`，Windows为`C:\\Users\\<用户名>\\.ollama\\models`
+- llama.cpp：下载GGUF文件，例如[Qwen/Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF)，传输前核对SHA256
+- 把模型目录（`models`，不要复制整个`~/.ollama`，其中还有你的私钥）复制到离线主机。
+- Linux从压缩包安装：`sudo tar x -C /usr -f ollama-linux-amd64.tar.zst`（需要支持zstd的`tar`）。macOS和Windows运行传过来的安装程序。
+- 指定模型位置：`export OLLAMA_MODELS=/path/to/models`。Linux服务用`sudo systemctl edit ollama.service`添加`Environment=`行，并让`ollama`用户有权访问该目录。
+- 用`OLLAMA_NO_CLOUD=1`，或在`~/.ollama/server.json`中设置`"disable_ollama_cloud": true`关闭云功能。日志会显示"Ollama cloud disabled: true"。
+- 运行`ollama serve`或重启服务。如不设置，服务器可能向ollama.com请求模型推荐，macOS和Windows应用还会检查更新。
+- 断开网络后测试：`ollama list`，再运行`ollama run qwen3:14b`。
+- 用`sudo ss -tnp | grep ollama`检查连接，并同时在防火墙阻断对外流量。
+- 局域网访问时，`OLLAMA_HOST=0.0.0.0:11434 ollama serve`会开放一个没有内置认证的API。只放行可信客户端，或保持默认的`127.0.0.1`并用SSH隧道：`ssh -L 11434:localhost:11434 user@server`。
+- 只有GGUF文件时，编写内容为`FROM ./model.gguf`的`Modelfile`，再运行`ollama create my-model -f Modelfile`。
+- 磁盘上有二进制文件和GGUF文件后，llama.cpp运行时无需下载。GPU版本仍需要匹配的驱动和运行库。
+- 运行：`./llama-server -m ./Qwen3-14B-Q4_K_M.gguf --port 8080 --offline`（`--offline`强制使用缓存并阻止网络访问）。
+- 服务器默认监听`127.0.0.1`。若设置`--host 0.0.0.0`，请加上`--api-key`和防火墙规则。
+- GPU卸载层数默认自动（`--n-gpu-layers auto`），仅在需要时指定数字或`all`。
+- 模型放在网络共享上且加载不稳定时，可尝试`--no-mmap`。
+- OpenAI兼容API位于`http://localhost:8080/v1`。
+- 小团队的模型库通常包含几个不同规模的模型。下面三个Qwen3模型的Q4_K_M版本合计约35 GB，占空间的主要是多版本和备份。下载大小取自2026年12月19日的Ollama模型库，显存为粗略估计。
+- 如果还要存放文档和备份，可选4盘位NAS，例如群晖DS925+（DS923+的后继型号）；4块4 TB硬盘组RAID 5约12 TB可用
+- 通过NFS挂载时，把`OLLAMA_MODELS`设为挂载路径，加载速度受网络带宽限制
+- 本地推理不会把提示词发给外部模型厂商，但仅凭这一点并不代表部署合规。具体情况请咨询合规专业人士。
+- **数据出境：** [《数据安全法》](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html)第31条规定的是重要数据出境安全管理：关键信息基础设施运营者适用《网络安全法》，其他数据处理者适用网信部门等制定的办法。它并非要求所有数据一律在境内存储。
+- **内部使用：** [《生成式人工智能服务管理暂行办法》](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm)第2条规定，研发、应用生成式AI但未向境内公众提供服务的，不适用本办法。
+- **面向公众的服务：** 第17条要求具有舆论属性或社会动员能力的服务开展安全评估并履行算法备案。
+- **模型记录：** 记录每个传入模型的名称、标签、来源和许可证。
+- **网络核查：** 阻断推理服务器的对外连接，并保留测试记录。
+- **审计日志：** 如内部制度要求，通过自有应用或代理记录请求，并将日志视为敏感数据。
+- **嵌入模型：** 在联网机器上`ollama pull nomic-embed-text`，随模型目录一起传输。
+- **向量存储：** Chroma、Qdrant或带`sqlite-vec`的SQLite。Qdrant默认发送匿名使用统计，可用`QDRANT__TELEMETRY_DISABLED=true`或`--disable-telemetry`关闭；Chroma称自1.5.4版起不再收集产品遥测。
+- **文档摄入：** 使用断网前装好依赖包的LangChain或LlamaIndex。请检查框架默认的模型和嵌入设置，有些默认指向云端API。
+- **网页界面：** Open WebUI在嵌入模型已下载后设置`OFFLINE_MODE=true`（同时设置`HF_HUB_OFFLINE=1`）。
+- **测试：** 在`sudo tcpdump -i any -n port 443`抓包时执行一次完整查询。没有抓到数据只是抽查，并非证明，防火墙阻断仍需保留。
+- 可能会尝试。服务器可能向ollama.com请求模型推荐，macOS和Windows应用会检查更新。请设置`OLLAMA_NO_CLOUD=1`并在防火墙阻断对外连接；磁盘上已有的模型回答问题无需联网。
+- 笔记本上的模型通过回环接口应答，提示词不经过网络，防火墙最多看到下载或更新检查。应通过终端管理排查：软件清单、运行进程、监听端口（Ollama默认11434）以及`.gguf`等大型模型文件。
+- 可以，但文件经网络读取，加载较慢。载入内存后，生成速度取决于硬件。
+- Qwen3 8B（Q4_K_M，下载5.2 GB）是合理的起点，请先用自己的文档测试中文效果。
+- 《生成式人工智能服务管理暂行办法》不适用于未向境内公众提供服务的情形（第2条）。数据保护等其他规定仍可能适用，请咨询专业人士。
+- 不一定。CPU版本对系统要求很少，CUDA、ROCm或Vulkan版本需要匹配的驱动和运行库。请在与离线主机配置相同的机器上测试同一个压缩包。
+- 在联网机器上下载新模型，核对SHA-256，通过USB或SSD传输后重启服务器。新版本通过测试提示之前保留旧版本。
+- https://docs.ollama.com/faq
+- https://docs.ollama.com/linux
+- https://docs.ollama.com/import
+- Ollama: Importing a model
+- https://github.com/ollama/ollama/releases
+- https://ollama.com/library/qwen3/tags
+- Ollama library: qwen3 tags
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- `--offline`、`--host`、`--api-key`、`--n-gpu-layers`等参数。
+- https://github.com/ggml-org/llama.cpp/releases
+- https://docs.openwebui.com/tutorials/maintenance/offline-mode/
+- https://qdrant.tech/documentation/operations/usage-statistics/
+- https://docs.trychroma.com/docs/overview/oss
+- https://github.com/asg017/sqlite-vec
+- http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html
+- https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm
+- [本地部署与隔离网络LLM](/zh/local-llms/on-prem-air-gapped-local-llm)
+- [安全的离线本地LLM工作流](/zh/local-llms/secure-offline-local-llm-workflow)
+- IA local tras un cortafuegos: guía sin conexión 2026
+- LLM local air-gapped: instalación sin conexión 2026
+- Ejecutar una IA local detrás de un cortafuegos corporativo o en un entorno air-gapped requiere descargar todas las dependencias antes de perder el acceso a Internet. Si falta un modelo de embedding, un paquete de GPU o una dependencia de Python, la instalación se detiene. Esta guía te ofrece una lis
+- LLM local sin conexión con Ollama y llama.cpp: qué descargar, cómo bloquear conexiones salientes, cuánto NAS reservar y qué revisar sobre datos.
+- Instalar un LLM local sin conexión: qué descargar antes, cómo apagar las funciones en la nube de Ollama, llama.cpp y espacio necesario.
+- **Descarga Ollama (o llama.cpp), el modelo elegido y todas las dependencias en una máquina con Internet y transfiérelos por USB, SSD o red interna. En el equipo sin conexión define `OLLAMA_NO_CLOUD=1`, bloquea el tráfico saliente en el cortafuegos y prueba con el cable de red desconectado.**
+- Descarga Ollama o una compilación de llama.cpp, los archivos del modelo y las dependencias en una máquina con Internet. Transfiérelos, apunta `OLLAMA_MODELS` a la carpeta de modelos, define `OLLAMA_NO_CLOUD=1` e inicia `ollama serve`. La inferencia usa entonces archivos locales.
+- Descarga: archivo de Ollama o llama.cpp + modelos en la máquina conectada
+- Transferencia: USB/SSD o red interna (sin nube)
+- Ejecución: `OLLAMA_MODELS=/ruta/a/modelos OLLAMA_NO_CLOUD=1 ollama serve`
+- Verificación: desconecta la red y ejecuta `ollama run qwen3:14b`
+- Bloquea el tráfico saliente y compruébalo con `ss -tnp`
+- Descarga Ollama y los modelos en una máquina conectada, transfiérelos por USB o red interna y ejecútalos con las funciones en la nube apagadas y la salida bloqueada.
+- Un despliegue air-gapped significa que el modelo se ejecuta en tu hardware sin ningún camino hacia Internet. El trabajo principal es reunir todos los archivos antes de desconectar y comprobar después que nada intente salir: las comprobaciones de actualizaciones, las funciones en la nube o las descar
+- Descarga todo en una máquina conectada: archivo de Ollama o llama.cpp, modelos y dependencias de RAG
+- Transfiere por SSD USB, red interna o soporte extraíble, no mediante sincronización en la nube
+- Apunta `OLLAMA_MODELS` a la carpeta sin conexión y usa `OLLAMA_NO_CLOUD=1` para apagar la nube de Ollama
+- Qwen3 14B en Q4_K_M (9,3 GB de descarga) es una buena opción por defecto a partir de unos 12 GB de VRAM
+- NAS: Qwen3 8B, 14B y 32B en Q4_K_M suman unos 35 GB; reserva sitio para versiones y copias
+- La inferencia local no envía los prompts a un proveedor externo, pero por sí sola no garantiza el cumplimiento normativo
+- **Archivos de instalación de Ollama** desde la [página de versiones de Ollama](https://github.com/ollama/ollama/releases): en Linux `ollama-linux-amd64.tar.zst` (arm64 y el complemento ROCm van aparte), instaladores para macOS y Windows. A 19 de diciembre de 2026 la última versión era la v0.40.24, d
+- **Archivos del modelo**: `ollama pull qwen3:14b` en la máquina conectada.
+- **Tokenizador y plantilla de chat**: los GGUF suelen incluirlos y Ollama guarda su plantilla con el modelo. Aun así, envía un prompt de prueba sin conexión.
+- **Compilación de llama.cpp** (si lo usas): archivo para tu sistema y GPU en la [página de versiones de llama.cpp](https://github.com/ggml-org/llama.cpp/releases). Los binarios van en las compilaciones numeradas con b.
+- **Modelo de embedding** (RAG sin conexión): `ollama pull nomic-embed-text` o `mxbai-embed-large`. Con Open WebUI, descarga también su modelo de embedding antes.
+- **Base vectorial** (RAG sin conexión): Chroma, Qdrant o SQLite con [sqlite-vec](https://github.com/asg017/sqlite-vec). La antigua extensión sqlite-vss ya no se desarrolla activamente.
+- **Paquetes de Python**: en un equipo con el mismo sistema y versión de Python, `pip download -r requirements.txt -d wheels`; sin conexión, `pip install --no-index --find-links wheels -r requirements.txt`.
+- **Sumas de verificación**: ejecuta `sha256sum` antes y después de transferir. Los nombres de los blobs de Ollama contienen el resumen SHA-256.
+- `ollama pull qwen3:14b` — 9,3 GB, buena opción por defecto
+- `ollama pull qwen3:8b` — 5,2 GB, para máquinas con menos VRAM
+- `ollama pull deepseek-r1:7b` — 4,7 GB, si el razonamiento es el uso principal
+- Carpeta de modelos: `~/.ollama/models` en macOS, `/usr/share/ollama/.ollama/models` en el servicio de Linux, `C:\\Users\\<usuario>\\.ollama\\models` en Windows
+- Para llama.cpp: descarga el GGUF, por ejemplo de [Qwen/Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF), y verifica su SHA256 antes de transferirlo
+- Copia la carpeta de modelos (`models`, no todo `~/.ollama`, que también guarda tu clave privada) al equipo sin conexión.
+- En Linux instala desde el archivo: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (tu `tar` necesita soporte zstd). En macOS y Windows ejecuta el instalador transferido.
+- Indica la ruta: `export OLLAMA_MODELS=/ruta/a/modelos`. En el servicio de Linux usa `sudo systemctl edit ollama.service`, añade la variable en una línea `Environment=` y da acceso a la carpeta al usuario `ollama`.
+- Apaga las funciones en la nube con `OLLAMA_NO_CLOUD=1` o `"disable_ollama_cloud": true` en `~/.ollama/server.json`. El registro muestra "Ollama cloud disabled: true".
+- Inicia `ollama serve` o reinicia el servicio. Sin ese ajuste el servidor puede consultar ollama.com para recomendar modelos, y las apps de macOS y Windows buscan actualizaciones.
+- Prueba con la red desconectada: `ollama list` y después `ollama run qwen3:14b`.
+- Comprueba las conexiones con `sudo ss -tnp | grep ollama` y bloquea además la salida en el cortafuegos.
+- Para acceso por red local, `OLLAMA_HOST=0.0.0.0:11434 ollama serve` expone una API sin autenticación integrada. Permite solo clientes de confianza o mantén `127.0.0.1` y usa un túnel SSH: `ssh -L 11434:localhost:11434 user@server`.
+- ¿Solo tienes un GGUF? Crea un `Modelfile` con `FROM ./model.gguf` y ejecuta `ollama create mi-modelo -f Modelfile`.
+- Con los binarios y un GGUF en disco, llama.cpp no necesita descargar nada al ejecutarse. Las versiones GPU siguen necesitando el controlador y las bibliotecas correspondientes.
+- Transfiere el archivo precompilado y tu GGUF a la máquina offline.
+- Ejecuta: `./llama-server -m ./Qwen3-14B-Q4_K_M.gguf --port 8080 --offline` (`--offline` fuerza el uso de caché e impide el acceso a la red).
+- El servidor escucha en `127.0.0.1` por defecto. Si usas `--host 0.0.0.0`, añade `--api-key` y una regla de cortafuegos.
+- La descarga de capas a la GPU es automática (`--n-gpu-layers auto`); fija un número o `all` solo si lo necesitas.
+- Si el modelo está en un recurso de red y carga mal, prueba `--no-mmap`.
+- API compatible con OpenAI disponible en `http://localhost:8080/v1`.
+- La biblioteca de un equipo pequeño suele tener unos pocos modelos en varios tamaños. Los tres modelos Qwen3 de la tabla suman unos 35 GB en Q4_K_M; lo que ocupa son sobre todo las versiones y las copias. Tamaños según la biblioteca de Ollama a 19 de diciembre de 2026; la VRAM es orientativa.
+- Si el NAS también guarda documentos y copias: uno de 4 bahías como el Synology DS925+ (sucesor del DS923+); cuatro discos de 4 TB en RAID 5 dan unos 12 TB útiles
+- Para 2 o 3 modelos en una sola máquina basta un SSD de 1 TB
+- Si montas el NAS por NFS, apunta `OLLAMA_MODELS` a la ruta montada; la carga dependerá de la red
+- La inferencia local evita enviar los prompts a un proveedor de modelos externo. No convierte por sí sola un despliegue en conforme: revisa tu caso con un profesional.
+- **Protección de datos:** en la UE el RGPD sigue aplicándose al tratamiento local (base jurídica, registro, medidas de seguridad). En otros países rige la norma local.
+- **Procedencia del modelo:** anota proveedor, etiqueta, fuente y licencia de cada modelo que transfieras.
+- **Servicios orientados al público:** si usuarios externos acceden al sistema, revisa las obligaciones aplicables en tu jurisdicción.
+- **Verificación del aislamiento de red:** bloquea las conexiones salientes del servidor de inferencia y guarda constancia de la prueba.
+- **Registros de auditoría:** si tu política los exige, regístralos con tu propia aplicación o un proxy, guárdalos localmente y trátalos como datos sensibles.
+- **Modelo de embedding:** ejecuta `ollama pull nomic-embed-text` en la máquina conectada y transfiérelo con la carpeta de modelos.
+- **Base de datos vectorial:** Chroma, Qdrant o SQLite con `sqlite-vec`. Qdrant envía estadísticas de uso anónimas si no las desactivas (`QDRANT__TELEMETRY_DISABLED=true` o `--disable-telemetry`); Chroma indica que desde la versión 1.5.4 no recoge telemetría de producto.
+- **Ingesta de documentos:** LangChain o LlamaIndex con los paquetes instalados antes de desconectar. Revisa los ajustes por defecto de modelo y embeddings, porque algunos apuntan a APIs en la nube.
+- **Interfaz web:** en Open WebUI define `OFFLINE_MODE=true` (también define `HF_HUB_OFFLINE=1`) cuando el modelo de embedding ya esté en disco.
+- **Prueba:** haz una consulta completa mientras capturas con `sudo tcpdump -i any -n port 443`. Una captura vacía es una comprobación puntual, no una prueba definitiva: mantén el bloqueo.
+- Puede intentarlo. El servidor puede pedir a ollama.com recomendaciones de modelos y las apps de macOS y Windows buscan actualizaciones. Define `OLLAMA_NO_CLOUD=1` y bloquea la salida en el cortafuegos; un modelo que ya está en disco no necesita conexión para responder.
+- ¿Por qué nuestro cortafuegos no detecta las herramientas de IA local en los portátiles?
+- Un modelo en un portátil responde por la interfaz de bucle local, así que los prompts no cruzan la red. Como mucho se ven descargas o búsquedas de actualizaciones. Para localizarlas usa la gestión de equipos: inventario de software, procesos, puertos en escucha (Ollama usa 11434 por defecto) y archi
+- Sí, pero la carga es más lenta porque el archivo viaja por la red. Una vez en memoria, la velocidad depende del hardware.
+- Qwen3 8B en Q4_K_M (5,2 GB de descarga) es un buen punto de partida. Pruébalo con tus propios documentos.
+- Depende del país, del sector y de los datos. Un uso interno puede tener menos obligaciones que un servicio público, pero la protección de datos sigue aplicándose. Consulta a un profesional de cumplimiento normativo.
+- No siempre. Las versiones CPU requieren poco más que el sistema operativo; las de CUDA, ROCm o Vulkan necesitan controlador y bibliotecas. Prueba exactamente ese archivo en un equipo configurado como el destino.
+- Descarga el modelo nuevo en la máquina conectada, verifica el SHA-256, transfiérelo por USB o SSD y reinicia el servidor. Conserva la versión anterior hasta que la nueva supere tus pruebas.
+- https://docs.ollama.com/faq
+- Funciones en la nube y cómo apagarlas, actualizaciones y rutas (en inglés).
+- https://docs.ollama.com/linux
+- Instalación manual desde el archivo y servicio systemd (en inglés).
+- https://docs.ollama.com/import
+- Ollama: Importing a model
+- Crear un modelo desde un GGUF con un Modelfile (en inglés).
+- https://github.com/ollama/ollama/releases
+- Archivos y fechas de las versiones.
+- https://ollama.com/library/qwen3/tags
+- Ollama library: qwen3 tags
+- Tamaños de descarga de las etiquetas Qwen3.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- Opciones `--offline`, `--host`, `--api-key` y `--n-gpu-layers`.
+- https://github.com/ggml-org/llama.cpp/releases
+- https://docs.openwebui.com/tutorials/maintenance/offline-mode/
+- Variables para el funcionamiento sin conexión.
+- https://qdrant.tech/documentation/operations/usage-statistics/
+- Qué recoge Qdrant y cómo desactivarlo.
+- https://docs.trychroma.com/docs/overview/oss
+- Declaración de Chroma sobre telemetría.
+- https://github.com/asg017/sqlite-vec
+- [LLM local en instalaciones propias y air-gapped](/es/local-llms/on-prem-air-gapped-local-llm)
+- [Flujo de trabajo offline seguro](/es/local-llms/secure-offline-local-llm-workflow)
+- 폐쇄망 로컬 LLM 구축: Ollama 오프라인 설치 2026
+- 기업 방화벽 뒤 또는 에어갭(air-gapped) 환경에서 로컬 AI를 실행하려면 인터넷 접속이 끊기기 전에 모든 의존성을 다운로드해야 합니다. 임베딩 모델, GPU 런타임, Python 패키지 중 하나라도 빠지면 설치가 중간에 멈춥니다. 이 가이드는 사전 체크리스트, Ollama와 llama.cpp의 오프라인 절차, 외부 연결을 통제하는 설정, 필요한 저장 용량, 데이터 규정 점검 항목을 정리합니다.
+- 폐쇄망·에어갭 환경에서 Ollama와 llama.cpp로 로컬 LLM을 구축하는 방법: 사전 다운로드, 외부 통신 차단과 확인, NAS 용량, 데이터 규정 점검.
+- 로컬 LLM 오프라인 구축: 먼저 받아야 할 파일, Ollama 클라우드 기능 끄기, llama.cpp 절차와 저장 용량.
+- **인터넷이 연결된 기기에서 Ollama(또는 llama.cpp), 사용할 모델, 모든 의존성을 먼저 내려받은 뒤 USB, SSD 또는 내부 네트워크로 옮기십시오. 오프라인 호스트에서는 `OLLAMA_NO_CLOUD=1`을 설정하고 방화벽에서 외부 통신을 차단한 다음 네트워크를 분리한 상태로 테스트하십시오.**
+- 연결된 기기에서 Ollama 또는 llama.cpp 빌드, 모델 파일, 의존성을 내려받습니다. 오프라인 호스트로 옮긴 뒤 `OLLAMA_MODELS`를 모델 폴더로 지정하고 `OLLAMA_NO_CLOUD=1`을 설정해 `ollama serve`를 실행하면 추론은 로컬 파일만 사용합니다.
+- 다운로드: 연결된 기기에서 Ollama 압축 파일 또는 llama.cpp + 모델 파일
+- 전송: USB/SSD 또는 내부 네트워크(클라우드 사용 안 함)
+- 실행: `OLLAMA_MODELS=/path/to/models OLLAMA_NO_CLOUD=1 ollama serve`
+- 확인: 네트워크를 끊고 `ollama run qwen3:14b` 실행
+- 방화벽에서 외부 통신을 차단하고 `ss -tnp`로 점검
+- 연결된 기기에서 Ollama와 모델 파일을 받아 USB나 내부 네트워크로 옮긴 뒤, 클라우드 기능을 끄고 외부 통신을 차단한 상태로 실행합니다.
+- 에어갭 환경의 로컬 LLM 배포는 인터넷으로 나가는 경로가 없는 자체 하드웨어에서 모델을 실행한다는 뜻입니다. 핵심은 연결을 끊기 전에 파일을 모두 모으고, 끊은 뒤에도 외부로 접속하려는 것이 없는지 확인하는 것입니다. 업데이트 확인, 클라우드 기능, 첫 실행 다운로드가 기본으로 켜져 있을 수 있습니다.
+- 연결된 기기에서 모두 다운로드: Ollama 압축 파일 또는 llama.cpp, 모델 파일, RAG 의존성
+- USB SSD, 내부 네트워크, 이동식 저장 장치로 전송하고 클라우드 동기화는 쓰지 않기
+- `OLLAMA_MODELS`를 오프라인 모델 폴더로, `OLLAMA_NO_CLOUD=1`로 Ollama 클라우드 기능 끄기
+- VRAM이 약 12 GB 이상이면 Qwen3 14B Q4_K_M(다운로드 9.3 GB)이 무난한 기본값
+- NAS 용량: Qwen3 8B·14B·32B Q4_K_M 합계 약 35 GB, 버전 보관과 백업 공간 추가
+- 로컬 추론은 프롬프트를 외부 모델 업체에 보내지 않지만 그것만으로 법적 의무가 충족되지는 않음
+- **Ollama 설치 파일**: [Ollama 릴리스 페이지](https://github.com/ollama/ollama/releases)에서 받습니다. Linux는 `ollama-linux-amd64.tar.zst`(arm64판과 ROCm 추가 패키지는 별도), macOS와 Windows는 설치 프로그램입니다. 2026년 12월 19일 기준 최신판은 12월 17일 공개된 v0.40.24였습니다.
+- **모델 파일**: 연결된 기기에서 `ollama pull qwen3:14b`를 실행합니다.
+- **토크나이저와 채팅 템플릿**: GGUF에는 보통 포함되며 Ollama는 템플릿을 모델과 함께 저장합니다. 그래도 오프라인에서 테스트 프롬프트를 한 번 보내십시오.
+- **llama.cpp 빌드**(사용 시): [llama.cpp 릴리스 페이지](https://github.com/ggml-org/llama.cpp/releases)에서 OS와 GPU에 맞는 압축 파일을 받습니다. 바이너리는 b 번호 빌드에 첨부됩니다.
+- **임베딩 모델**(오프라인 RAG용): `ollama pull nomic-embed-text` 또는 `mxbai-embed-large`. Open WebUI를 쓰면 그 임베딩 모델도 미리 받으십시오.
+- **벡터 저장소**(오프라인 RAG용): Chroma, Qdrant 또는 [sqlite-vec](https://github.com/asg017/sqlite-vec)를 사용하는 SQLite. 이전 확장 sqlite-vss는 더 이상 활발히 개발되지 않습니다.
+- **Python 패키지**: 같은 OS와 Python 버전의 기기에서 `pip download -r requirements.txt -d wheels`, 오프라인에서 `pip install --no-index --find-links wheels -r requirements.txt`.
+- **체크섬**: 전송 전후에 `sha256sum`을 실행합니다. Ollama blob 파일 이름에는 SHA-256 값이 들어 있습니다.
+- `ollama pull qwen3:14b` — 9.3 GB, 무난한 기본값
+- `ollama pull qwen3:8b` — 5.2 GB, VRAM이 적은 기기용
+- `ollama pull deepseek-r1:7b` — 4.7 GB, 추론 작업이 중심일 때
+- 모델 폴더: macOS `~/.ollama/models`, Linux 서비스 `/usr/share/ollama/.ollama/models`, Windows `C:\\Users\\<사용자>\\.ollama\\models`
+- llama.cpp 사용 시: [Qwen/Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF) 등에서 GGUF를 받고 전송 전 SHA256을 확인
+- 모델 폴더(`models`)를 오프라인 호스트로 복사합니다. `~/.ollama` 전체에는 개인 키도 있으므로 통째로 복사하지 마십시오.
+- Linux는 압축 파일로 설치합니다: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst`(`tar`가 zstd를 지원해야 합니다). macOS와 Windows는 옮긴 설치 프로그램을 실행합니다.
+- 모델 위치 지정: `export OLLAMA_MODELS=/path/to/models`. Linux 서비스는 `sudo systemctl edit ollama.service`에서 `Environment=` 줄을 추가하고 `ollama` 사용자에게 폴더 권한을 주십시오.
+- `OLLAMA_NO_CLOUD=1` 또는 `~/.ollama/server.json`의 `"disable_ollama_cloud": true`로 클라우드 기능을 끕니다. 로그에 "Ollama cloud disabled: true"가 표시됩니다.
+- `ollama serve`를 실행하거나 서비스를 재시작합니다. 이 설정이 없으면 서버가 ollama.com에 모델 추천을 요청할 수 있고, macOS·Windows 앱은 업데이트를 확인합니다.
+- 네트워크를 끊고 `ollama list`, 이어서 `ollama run qwen3:14b`로 테스트합니다.
+- `sudo ss -tnp | grep ollama`로 연결을 확인하고 방화벽에서도 외부 통신을 차단합니다.
+- LAN에서 쓸 때 `OLLAMA_HOST=0.0.0.0:11434 ollama serve`는 자체 인증이 없는 API를 엽니다. 신뢰하는 클라이언트만 허용하거나 기본값 `127.0.0.1`을 유지하고 SSH 터널을 쓰십시오: `ssh -L 11434:localhost:11434 user@server`.
+- GGUF 파일만 있다면 `FROM ./model.gguf`를 적은 `Modelfile`을 만들고 `ollama create my-model -f Modelfile`을 실행합니다.
+- 바이너리와 GGUF 파일이 디스크에 있으면 llama.cpp는 실행 중 다운로드가 필요하지 않습니다. GPU 빌드는 맞는 드라이버와 런타임 라이브러리가 필요합니다.
+- 사전 컴파일된 압축 파일과 GGUF 파일을 오프라인 기기로 옮기십시오.
+- 실행: `./llama-server -m ./Qwen3-14B-Q4_K_M.gguf --port 8080 --offline` (`--offline`은 캐시를 사용하고 네트워크 접근을 막습니다).
+- 서버는 기본적으로 `127.0.0.1`에서 대기합니다. `--host 0.0.0.0`을 쓰면 `--api-key`와 방화벽 규칙을 추가하십시오.
+- GPU 오프로드는 기본이 자동(`--n-gpu-layers auto`)이며 필요할 때만 숫자나 `all`을 지정합니다.
+- 네트워크 공유의 모델이 잘 로드되지 않으면 `--no-mmap`을 시도하십시오.
+- OpenAI 호환 API는 `http://localhost:8080/v1`에서 제공됩니다.
+- 소규모 팀의 모델 라이브러리는 보통 몇 개의 모델을 여러 크기로 갖춥니다. 아래 Qwen3 세 모델은 Q4_K_M 기준 합계 약 35 GB이며, 공간을 차지하는 것은 주로 버전 보관과 백업입니다. 다운로드 크기는 2026년 12월 19일 Ollama 라이브러리 기준이고 VRAM은 대략적인 추정치입니다.
+- 문서와 백업도 저장한다면 Synology DS925+(DS923+의 후속) 같은 4베이 NAS. 4 TB 드라이브 4개 RAID 5 구성 시 사용 가능 약 12 TB
+- 한 대에서 모델 2~3개라면 1 TB SSD로 충분
+- NFS로 마운트하면 `OLLAMA_MODELS`를 해당 경로로 지정하십시오. 로딩 시간은 네트워크 속도에 좌우됩니다
+- 로컬 추론은 프롬프트를 외부 모델 업체에 보내지 않지만, 그것만으로 배포가 규정을 준수하게 되는 것은 아닙니다. 구체적인 사안은 전문가에게 확인하십시오.
+- **개인정보:** 사내에서 처리해도 개인정보 보호법이 적용됩니다. 처리 목적, 안전 조치, 접근 권한을 점검하십시오.
+- **모델 출처:** 옮긴 모델마다 이름, 태그, 출처, 라이선스를 기록하십시오.
+- **공개 서비스:** 외부 사용자가 접근한다면 적용되는 의무를 확인하십시오.
+- **네트워크 격리 확인:** 추론 서버의 외부 연결을 차단하고 테스트 결과를 남기십시오.
+- **감사 로그:** 정책상 필요하면 자체 애플리케이션이나 프록시로 기록하고, 로그는 민감 정보로 다루어 로컬에 보관하십시오.
+- **임베딩 모델:** 연결된 기기에서 `ollama pull nomic-embed-text`를 실행하고 모델 폴더와 함께 옮기십시오.
+- **벡터 데이터베이스:** Chroma, Qdrant 또는 `sqlite-vec`를 사용하는 SQLite. Qdrant는 끄지 않으면 익명 사용 통계를 보냅니다(`QDRANT__TELEMETRY_DISABLED=true` 또는 `--disable-telemetry`). Chroma는 1.5.4 버전부터 제품 텔레메트리를 수집하지 않는다고 안내합니다.
+- **문서 수집:** 연결 해제 전에 패키지를 설치한 LangChain 또는 LlamaIndex를 사용합니다. 모델·임베딩 기본 설정이 클라우드 API를 가리키는지 확인하십시오.
+- **웹 UI:** Open WebUI는 임베딩 모델이 디스크에 있는 상태에서 `OFFLINE_MODE=true`를 설정합니다(`HF_HUB_OFFLINE=1`도 설정됩니다).
+- **테스트:** `sudo tcpdump -i any -n port 443`으로 캡처하면서 질의를 끝까지 실행하십시오. 아무것도 잡히지 않아도 표본 확인일 뿐이므로 방화벽 차단은 유지합니다.
+- 시도할 수 있습니다. 서버가 ollama.com에 모델 추천을 요청할 수 있고 macOS·Windows 앱은 업데이트를 확인합니다. `OLLAMA_NO_CLOUD=1`을 설정하고 방화벽에서 외부 통신을 차단하십시오. 디스크에 있는 모델은 연결 없이 응답합니다.
+- 노트북에서 도는 로컬 AI 도구를 방화벽이 왜 잡지 못합니까?
+- 노트북의 모델은 루프백 인터페이스로 응답하므로 프롬프트가 네트워크를 지나지 않습니다. 방화벽에는 다운로드나 업데이트 확인 정도만 보입니다. 단말 관리로 소프트웨어 목록, 실행 프로세스, 열린 포트(Ollama 기본 11434), `.gguf` 같은 큰 모델 파일을 확인하십시오.
+- 가능하지만 파일을 네트워크로 읽기 때문에 로딩이 느립니다. 메모리에 올라간 뒤의 속도는 하드웨어에 달려 있습니다.
+- Qwen3 8B Q4_K_M(다운로드 5.2 GB)이 출발점으로 적당합니다. 자체 문서로 한국어 품질을 먼저 시험하십시오.
+- 내부 오프라인 배포에도 규정 검토가 필요합니까?
+- 필요할 수 있습니다. 개인정보를 처리하면 개인정보 보호법이 적용되며 업종 규정과 사내 정책도 관련됩니다. 컴플라이언스 전문가에게 확인하십시오.
+- 항상 그렇지는 않습니다. CPU 빌드는 운영체제 외 요구 사항이 적지만 CUDA, ROCm, Vulkan 빌드는 드라이버와 라이브러리가 필요합니다. 오프라인 호스트와 같은 구성에서 같은 압축 파일을 시험하십시오.
+- 연결된 기기에서 새 모델을 받아 SHA-256을 확인하고 USB나 SSD로 옮긴 뒤 서버를 재시작합니다. 새 버전이 테스트 프롬프트를 통과할 때까지 이전 버전을 보관하십시오.
+- https://docs.ollama.com/faq
+- 클라우드 기능과 끄는 방법, 업데이트, 모델 경로(영문).
+- https://docs.ollama.com/linux
+- 압축 파일 수동 설치와 systemd 서비스(영문).
+- https://docs.ollama.com/import
+- Ollama: Importing a model
+- Modelfile로 GGUF 모델 만들기(영문).
+- https://github.com/ollama/ollama/releases
+- https://ollama.com/library/qwen3/tags
+- Ollama library: qwen3 tags
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- `--offline`, `--host`, `--api-key`, `--n-gpu-layers` 옵션.
+- https://github.com/ggml-org/llama.cpp/releases
+- https://docs.openwebui.com/tutorials/maintenance/offline-mode/
+- https://qdrant.tech/documentation/operations/usage-statistics/
+- https://docs.trychroma.com/docs/overview/oss
+- https://github.com/asg017/sqlite-vec
+- [온프레미스·에어갭 로컬 LLM](/ko/local-llms/on-prem-air-gapped-local-llm)
+- [안전한 오프라인 로컬 LLM 워크플로](/ko/local-llms/secure-offline-local-llm-workflow)
+- IA local atrás de um firewall: guia offline 2026
+- LLM local air-gapped: instalação offline em 2026
+- Executar uma IA local atrás de um firewall corporativo ou em um ambiente air-gapped exige baixar todas as dependências antes de perder o acesso à Internet. Se faltar um modelo de embedding, um pacote de GPU ou uma dependência Python, a instalação para. Este guia oferece a você uma lista de verificaç
+- LLM local offline com Ollama e llama.cpp: o que baixar, como bloquear conexões de saída, quanto NAS reservar e o que revisar quanto à LGPD na empresa.
+- Instalar um LLM local offline: o que baixar antes, como desligar os recursos de nuvem do Ollama, passos do llama.cpp e espaço.
+- **Baixe o Ollama (ou o llama.cpp), o modelo escolhido e todas as dependências em uma máquina com Internet e transfira por USB, SSD ou rede interna. No host offline, defina `OLLAMA_NO_CLOUD=1`, bloqueie o tráfego de saída no firewall e teste com o cabo de rede desconectado.**
+- Baixe o Ollama ou uma versão compilada do llama.cpp, os arquivos do modelo e as dependências em uma máquina conectada. Transfira, aponte `OLLAMA_MODELS` para a pasta de modelos, defina `OLLAMA_NO_CLOUD=1` e inicie `ollama serve`. A inferência passa a usar arquivos locais.
+- Download: pacote do Ollama ou llama.cpp + modelos na máquina conectada
+- Transferência: USB/SSD ou rede interna (sem nuvem)
+- Execução: `OLLAMA_MODELS=/caminho/para/modelos OLLAMA_NO_CLOUD=1 ollama serve`
+- Verificação: desligue a rede e rode `ollama run qwen3:14b`
+- Bloqueie a saída no firewall e confira com `ss -tnp`
+- Baixe o Ollama e os modelos em uma máquina conectada, transfira por USB ou rede interna e execute com os recursos de nuvem desligados e a saída bloqueada.
+- Uma implantação air-gapped significa que o modelo roda no seu hardware sem nenhum caminho para a Internet. O trabalho principal é reunir os arquivos antes de desconectar e depois conferir se nada tenta sair: verificações de atualização, recursos de nuvem ou downloads na primeira execução podem estar
+- Baixe tudo em uma máquina conectada: pacote do Ollama ou llama.cpp, modelos e dependências de RAG
+- Transfira por SSD USB, rede interna ou mídia removível, não por sincronização em nuvem
+- Aponte `OLLAMA_MODELS` para a pasta offline e use `OLLAMA_NO_CLOUD=1` para desligar a nuvem do Ollama
+- O Qwen3 14B em Q4_K_M (download de 9,3 GB) é um bom padrão a partir de cerca de 12 GB de VRAM
+- NAS: Qwen3 8B, 14B e 32B em Q4_K_M somam cerca de 35 GB; reserve espaço para versões e backups
+- A inferência local não envia prompts a um fornecedor externo, mas sozinha não garante conformidade com a LGPD
+- **Arquivos de instalação do Ollama** na [página de versões do Ollama](https://github.com/ollama/ollama/releases): no Linux `ollama-linux-amd64.tar.zst` (arm64 e o complemento ROCm são separados), instaladores para macOS e Windows. Em 19 de dezembro de 2026, a versão mais recente era a v0.40.24, de 1
+- **Arquivos do modelo**: `ollama pull qwen3:14b` na máquina conectada.
+- **Tokenizador e template de chat**: os GGUF normalmente os incluem e o Ollama guarda o template com o modelo. Mesmo assim, envie um prompt de teste offline.
+- **Versão do llama.cpp** (se usar): pacote para seu sistema e GPU na [página de versões do llama.cpp](https://github.com/ggml-org/llama.cpp/releases). Os binários ficam nas compilações numeradas com b.
+- **Modelo de embedding** (RAG offline): `ollama pull nomic-embed-text` ou `mxbai-embed-large`. Com o Open WebUI, baixe antes também o modelo de embedding dele.
+- **Banco vetorial** (RAG offline): Chroma, Qdrant ou SQLite com [sqlite-vec](https://github.com/asg017/sqlite-vec). A antiga extensão sqlite-vss não está mais em desenvolvimento ativo.
+- **Pacotes Python**: em uma máquina com o mesmo sistema e versão do Python, `pip download -r requirements.txt -d wheels`; offline, `pip install --no-index --find-links wheels -r requirements.txt`.
+- **Somas de verificação**: rode `sha256sum` antes e depois da transferência. Os nomes dos blobs do Ollama trazem o resumo SHA-256.
+- `ollama pull qwen3:14b` — 9,3 GB, bom padrão
+- `ollama pull qwen3:8b` — 5,2 GB, para máquinas com menos VRAM
+- `ollama pull deepseek-r1:7b` — 4,7 GB, se o raciocínio for o uso principal
+- Pasta de modelos: `~/.ollama/models` no macOS, `/usr/share/ollama/.ollama/models` no serviço do Linux, `C:\\Users\\<usuário>\\.ollama\\models` no Windows
+- Para llama.cpp: baixe o GGUF, por exemplo de [Qwen/Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF), e verifique o SHA256 antes de transferir
+- Copie a pasta de modelos (`models`, não o `~/.ollama` inteiro, que também guarda sua chave privada) para o host offline.
+- No Linux, instale a partir do pacote: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (o `tar` precisa de suporte a zstd). No macOS e no Windows, execute o instalador transferido.
+- Indique o caminho: `export OLLAMA_MODELS=/caminho/para/modelos`. No serviço do Linux use `sudo systemctl edit ollama.service`, adicione a variável em uma linha `Environment=` e dê acesso à pasta ao usuário `ollama`.
+- Desligue os recursos de nuvem com `OLLAMA_NO_CLOUD=1` ou `"disable_ollama_cloud": true` em `~/.ollama/server.json`. O log mostra "Ollama cloud disabled: true".
+- Inicie `ollama serve` ou reinicie o serviço. Sem esse ajuste, o servidor pode consultar ollama.com para recomendar modelos, e os apps de macOS e Windows procuram atualizações.
+- Teste com a rede desligada: `ollama list` e depois `ollama run qwen3:14b`.
+- Confira as conexões com `sudo ss -tnp | grep ollama` e bloqueie também a saída no firewall.
+- Para acesso pela rede local, `OLLAMA_HOST=0.0.0.0:11434 ollama serve` expõe uma API sem autenticação própria. Libere só clientes confiáveis ou mantenha `127.0.0.1` e use um túnel SSH: `ssh -L 11434:localhost:11434 user@server`.
+- Só tem um GGUF? Crie um `Modelfile` com `FROM ./model.gguf` e rode `ollama create meu-modelo -f Modelfile`.
+- Com os binários e um GGUF no disco, o llama.cpp não precisa baixar nada para executar. As versões com GPU ainda exigem o driver e as bibliotecas correspondentes.
+- Transfira o pacote pré-compilado e o seu arquivo GGUF para a máquina offline.
+- Execute: `./llama-server -m ./Qwen3-14B-Q4_K_M.gguf --port 8080 --offline` (`--offline` força o uso do cache e impede acesso à rede).
+- O servidor escuta em `127.0.0.1` por padrão. Com `--host 0.0.0.0`, adicione `--api-key` e uma regra de firewall.
+- O envio de camadas para a GPU é automático (`--n-gpu-layers auto`); defina um número ou `all` só se precisar.
+- Se o modelo estiver em um compartilhamento e carregar mal, teste `--no-mmap`.
+- API compatível com OpenAI disponível em `http://localhost:8080/v1`.
+- A biblioteca de um time pequeno costuma ter poucos modelos em vários tamanhos. Os três modelos Qwen3 da tabela somam cerca de 35 GB em Q4_K_M; o que ocupa espaço são as versões e os backups. Tamanhos conforme a biblioteca do Ollama em 19 de dezembro de 2026; a VRAM é aproximada.
+- Se o NAS também guardar documentos e backups: um de 4 baias como o Synology DS925+ (sucessor do DS923+); quatro discos de 4 TB em RAID 5 dão cerca de 12 TB úteis
+- Para 2 ou 3 modelos em uma máquina, um SSD de 1 TB basta
+- Montando o NAS por NFS, aponte `OLLAMA_MODELS` para o caminho; o carregamento depende da rede
+- No Brasil, a Lei Geral de Proteção de Dados (LGPD) e a Autoridade Nacional de Proteção de Dados (ANPD) regem o tratamento de dados pessoais. A inferência local evita enviar prompts a um fornecedor externo, mas não torna a implantação conforme por si só.
+- **Obrigações continuam:** base legal, registro das operações de tratamento e medidas de segurança valem também para o processamento local.
+- **Procedência do modelo:** anote fornecedor, tag, fonte e licença de cada modelo transferido.
+- **Serviços voltados ao público:** se usuários externos acessarem o sistema, verifique as obrigações aplicáveis sob a LGPD.
+- **Isolamento de rede:** bloqueie as conexões de saída do servidor de inferência e registre o teste.
+- **Registros de auditoria:** se a política exigir, registre pela sua própria aplicação ou proxy, guarde localmente e trate como dados sensíveis.
+- **Modelo de embedding:** execute `ollama pull nomic-embed-text` na máquina conectada e transfira com a pasta de modelos.
+- **Banco de dados vetorial:** Chroma, Qdrant ou SQLite com `sqlite-vec`. O Qdrant envia estatísticas de uso anônimas se não forem desativadas (`QDRANT__TELEMETRY_DISABLED=true` ou `--disable-telemetry`); o Chroma informa que desde a versão 1.5.4 não coleta telemetria de produto.
+- **Ingestão de documentos:** LangChain ou LlamaIndex com os pacotes instalados antes de desconectar. Revise os padrões de modelo e embeddings, pois alguns apontam para APIs em nuvem.
+- **Interface web:** no Open WebUI defina `OFFLINE_MODE=true` (também define `HF_HUB_OFFLINE=1`) quando o modelo de embedding já estiver no disco.
+- **Teste:** faça uma consulta completa enquanto captura com `sudo tcpdump -i any -n port 443`. Captura vazia é uma checagem pontual, não uma prova: mantenha o bloqueio.
+- Pode tentar. O servidor pode pedir recomendações de modelos a ollama.com e os apps de macOS e Windows procuram atualizações. Defina `OLLAMA_NO_CLOUD=1` e bloqueie a saída no firewall; um modelo já no disco não precisa de conexão para responder.
+- Por que nosso firewall não detecta ferramentas de IA local nos notebooks?
+- Um modelo no notebook responde pela interface de loopback, então os prompts não passam pela rede. No máximo aparecem downloads ou buscas de atualização. Para encontrá-las, use a gestão de endpoints: inventário de software, processos, portas em escuta (o Ollama usa 11434 por padrão) e arquivos grande
+- Sim, mas o carregamento é mais lento porque o arquivo vem pela rede. Depois de na memória, a velocidade depende do hardware.
+- O Qwen3 8B em Q4_K_M (download de 5,2 GB) é um bom ponto de partida. Teste com seus próprios documentos.
+- Uma implantação offline interna está automaticamente de acordo com a LGPD?
+- Não. Sem fornecedor externo não há envio a ele, mas base legal, segurança e documentação continuam necessárias. Consulte um profissional de conformidade.
+- Nem sempre. Versões para CPU pedem pouco além do sistema; CUDA, ROCm ou Vulkan exigem driver e bibliotecas. Teste o mesmo pacote em uma máquina configurada como o host offline.
+- Baixe o novo modelo na máquina conectada, confira o SHA-256, transfira por USB ou SSD e reinicie o servidor. Mantenha a versão antiga até a nova passar nos seus testes.
+- https://docs.ollama.com/faq
+- Recursos de nuvem e como desligar, atualizações e caminhos (em inglês).
+- https://docs.ollama.com/linux
+- Instalação manual pelo pacote e serviço systemd (em inglês).
+- https://docs.ollama.com/import
+- Ollama: Importing a model
+- Criar modelo a partir de GGUF com Modelfile (em inglês).
+- https://github.com/ollama/ollama/releases
+- Arquivos e datas das versões.
+- https://ollama.com/library/qwen3/tags
+- Ollama library: qwen3 tags
+- Tamanhos de download das tags Qwen3.
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- Opções `--offline`, `--host`, `--api-key` e `--n-gpu-layers`.
+- https://github.com/ggml-org/llama.cpp/releases
+- https://docs.openwebui.com/tutorials/maintenance/offline-mode/
+- Variáveis para operação offline.
+- https://qdrant.tech/documentation/operations/usage-statistics/
+- O que o Qdrant coleta e como desativar.
+- https://docs.trychroma.com/docs/overview/oss
+- Declaração do Chroma sobre telemetria.
+- https://github.com/asg017/sqlite-vec
+- [LLM local on-premise e air-gapped](/pt/local-llms/on-prem-air-gapped-local-llm)
+- [Fluxo de trabalho offline seguro](/pt/local-llms/secure-offline-local-llm-workflow)
+- الذكاء الاصطناعي المحلي خلف جدار الحماية: دليل ⁨2026⁩
+- نشر ⁨LLM⁩ محلي دون إنترنت خلف جدار الحماية ⁨2026⁩
+- تشغيل نموذج ذكاء اصطناعي محلي خلف جدار حماية مؤسسي أو في بيئة معزولة تمامًا يستلزم تنزيل جميع التبعيات قبل فقدان الاتصال بالإنترنت. نقص نموذج التضمين أو حزمة تشغيل المعالج الرسومي أو إحدى حزم Python قد يوقف الإعداد. يقدّم هذا الدليل قائمة تحقق، وخطوات العمل دون إنترنت مع Ollama وllama.cpp، والإعدادا
+- إعداد نموذج محلي دون إنترنت باستخدام Ollama وllama.cpp: ما يجب تنزيله مسبقًا، وكيفية حجب الاتصالات الصادرة، وحجم NAS، ونقاط حماية البيانات.
+- نشر LLM محلي دون إنترنت: ما تنزّله أولًا، وكيف توقف ميزات Ollama السحابية، وخطوات llama.cpp وسعة التخزين.
+- **نزّل أولًا Ollama (أو llama.cpp) والنموذج المختار وكل التبعيات على جهاز متصل، ثم انقلها عبر USB أو SSD أو الشبكة الداخلية. على الجهاز المعزول اضبط `OLLAMA_NO_CLOUD=1`، واحجب حركة البيانات الصادرة في جدار الحماية، واختبر بعد فصل كابل الشبكة.**
+- نزّل Ollama أو إصدار llama.cpp وملفات النموذج والتبعيات على جهاز متصل. انقلها إلى الجهاز المعزول، ووجّه `OLLAMA_MODELS` إلى مجلد النماذج، واضبط `OLLAMA_NO_CLOUD=1`، ثم شغّل `ollama serve`. يعمل الاستدلال عندها على ملفات محلية.
+- التنزيل: أرشيف Ollama أو llama.cpp وملفات النماذج على الجهاز المتصل
+- النقل: USB/SSD أو شبكة داخلية (بدون سحابة)
+- التشغيل: `OLLAMA_MODELS=/path/to/models OLLAMA_NO_CLOUD=1 ollama serve`
+- التحقق: افصل الشبكة ثم شغّل `ollama run qwen3:14b`
+- احجب الاتصالات الصادرة في جدار الحماية وافحصها بالأمر `ss -tnp`
+- نزّل Ollama وملفات النموذج على جهاز متصل، وانقلها عبر USB أو الشبكة الداخلية، ثم شغّلها مع إيقاف الميزات السحابية وحجب الاتصالات الصادرة.
+- النشر المعزول يعني أن النموذج يعمل على أجهزتك دون أي طريق إلى الإنترنت. العمل الأساسي هو جمع الملفات قبل الفصل، ثم التأكد من أن لا شيء يحاول الاتصال بالخارج: فقد تكون فحوصات التحديث أو الميزات السحابية أو التنزيلات عند أول تشغيل مفعّلة افتراضيًا.
+- نزّل كل شيء على جهاز متصل: أرشيف Ollama أو llama.cpp وملفات النماذج وتبعيات RAG
+- انقل عبر SSD بمنفذ USB أو الشبكة الداخلية أو وسيط قابل للإزالة، لا عبر المزامنة السحابية
+- وجّه `OLLAMA_MODELS` إلى مجلد النماذج المعزول واستخدم `OLLAMA_NO_CLOUD=1` لإيقاف ميزات Ollama السحابية
+- يُعدّ Qwen3 14B بصيغة Q4_K_M (تنزيل بحجم 9.3 جيجابايت) خيارًا معقولًا إذا توفّر نحو 12 جيجابايت VRAM أو أكثر
+- التخزين: تبلغ نماذج Qwen3 8B و14B و32B بصيغة Q4_K_M مجتمعةً نحو 35 جيجابايت؛ اترك مساحة للإصدارات والنسخ الاحتياطية
+- الاستدلال المحلي لا يرسل المطالبات إلى مزوّد خارجي، لكنه وحده لا يكفي للامتثال
+- **ملفات تثبيت Ollama** من [صفحة إصدارات Ollama](https://github.com/ollama/ollama/releases): على Linux الملف `ollama-linux-amd64.tar.zst` (نسخة arm64 وإضافة ROCm منفصلتان)، وبرامج تثبيت لـ macOS وWindows. في 19 ديسمبر 2026 كان أحدث إصدار v0.40.24 المنشور في 17 ديسمبر 2026.
+- **ملفات النموذج**: شغّل `ollama pull qwen3:14b` على الجهاز المتصل.
+- **المُرمِّز وقالب المحادثة**: تتضمنهما ملفات GGUF عادةً، ويحفظ Ollama قالبه مع النموذج. أرسل مع ذلك مطالبة اختبار دون اتصال.
+- **إصدار llama.cpp** (إن استخدمته): الأرشيف المناسب لنظامك ومعالجك الرسومي من [صفحة إصدارات llama.cpp](https://github.com/ggml-org/llama.cpp/releases). الملفات التنفيذية مرفقة بالإصدارات المرقمة بالحرف b.
+- **نموذج التضمين** (لـ RAG دون اتصال): `ollama pull nomic-embed-text` أو `mxbai-embed-large`. إن استخدمت Open WebUI فنزّل نموذج التضمين الخاص به مسبقًا.
+- **مخزن المتجهات** (لـ RAG دون اتصال): Chroma أو Qdrant أو SQLite مع [sqlite-vec](https://github.com/asg017/sqlite-vec). الامتداد القديم sqlite-vss لم يعد قيد التطوير النشط.
+- **حزم Python**: على جهاز بالنظام وإصدار Python نفسيهما `pip download -r requirements.txt -d wheels`، ثم دون اتصال `pip install --no-index --find-links wheels -r requirements.txt`.
+- **مجاميع التحقق**: شغّل `sha256sum` قبل النقل وبعده. أسماء ملفات blob في Ollama تتضمن بصمة SHA-256.
+- `ollama pull qwen3:14b` — 9.3 جيجابايت، خيار افتراضي جيد
+- `ollama pull qwen3:8b` — 5.2 جيجابايت، للأجهزة ذات VRAM الأقل
+- `ollama pull nomic-embed-text` — 274 ميجابايت، لتضمينات RAG دون اتصال
+- `ollama pull deepseek-r1:7b` — 4.7 جيجابايت، إذا كان الاستدلال المنطقي هو الاستخدام الرئيسي
+- مجلد النماذج: `~/.ollama/models` على macOS، و`/usr/share/ollama/.ollama/models` لخدمة Linux، و`C:\\Users\\<user>\\.ollama\\models` على Windows
+- لـ llama.cpp: نزّل ملف GGUF، مثلًا من [Qwen/Qwen3-14B-GGUF](https://huggingface.co/Qwen/Qwen3-14B-GGUF)، وتحقق من SHA256 قبل النقل
+- انسخ مجلد النماذج (`models`، لا دليل `~/.ollama` كله لأنه يحوي مفتاحك الخاص) إلى الجهاز المعزول.
+- على Linux ثبّت من الأرشيف: `sudo tar x -C /usr -f ollama-linux-amd64.tar.zst` (يحتاج `tar` إلى دعم zstd). على macOS وWindows شغّل برنامج التثبيت المنقول.
+- حدّد الموقع: `export OLLAMA_MODELS=/path/to/models`. في خدمة Linux استخدم `sudo systemctl edit ollama.service` وأضف المتغير في سطر `Environment=` وامنح المستخدم `ollama` صلاحية المجلد.
+- أوقف الميزات السحابية بـ `OLLAMA_NO_CLOUD=1` أو `"disable_ollama_cloud": true` في `~/.ollama/server.json`. يظهر في السجل "Ollama cloud disabled: true".
+- شغّل `ollama serve` أو أعد تشغيل الخدمة. دون هذا الإعداد قد يطلب الخادم توصيات النماذج من ollama.com، وتبحث تطبيقات macOS وWindows عن تحديثات.
+- اختبر والشبكة مفصولة: `ollama list` ثم `ollama run qwen3:14b`.
+- افحص الاتصالات بـ `sudo ss -tnp | grep ollama` واحجب الحركة الصادرة في جدار الحماية أيضًا.
+- للوصول عبر الشبكة المحلية يفتح `OLLAMA_HOST=0.0.0.0:11434 ollama serve` واجهة برمجية بلا مصادقة مدمجة. اسمح للعملاء الموثوقين فقط، أو أبقِ العنوان `127.0.0.1` واستخدم نفق SSH: `ssh -L 11434:localhost:11434 user@server`.
+- لديك ملف GGUF فقط؟ أنشئ `Modelfile` يحوي `FROM ./model.gguf` ثم شغّل `ollama create my-model -f Modelfile`.
+- بوجود الملفات التنفيذية وملف GGUF على القرص لا تحتاج llama.cpp إلى تنزيل أثناء التشغيل. تبقى إصدارات المعالج الرسومي بحاجة إلى التعريف والمكتبات المناسبة.
+- انقل الأرشيف المبني مسبقًا وملف GGUF إلى الجهاز غير المتصل.
+- شغّل: `./llama-server -m ./Qwen3-14B-Q4_K_M.gguf --port 8080 --offline` (الخيار `--offline` يفرض استخدام الذاكرة المؤقتة ويمنع الوصول إلى الشبكة).
+- يستمع الخادم على `127.0.0.1` افتراضيًا. إذا استخدمت `--host 0.0.0.0` فأضف `--api-key` وقاعدة في جدار الحماية.
+- توزيع الطبقات على المعالج الرسومي تلقائي (`--n-gpu-layers auto`)؛ حدّد رقمًا أو `all` عند الحاجة فقط.
+- إذا كان النموذج على مشاركة شبكية وتعثّر تحميله فجرّب `--no-mmap`.
+- واجهة متوافقة مع OpenAI متاحة على `http://localhost:8080/v1`.
+- تضم مكتبة الفريق الصغير عادةً بضعة نماذج بأحجام متعددة. تبلغ نماذج Qwen3 الثلاثة أدناه نحو 35 جيجابايت بصيغة Q4_K_M، وما يستهلك المساحة هو الإصدارات والنسخ الاحتياطية. الأحجام من مكتبة Ollama في 19 ديسمبر 2026، وقيم VRAM تقريبية.
+- إذا خزّن الجهاز المستندات والنسخ الاحتياطية أيضًا: NAS بأربع فتحات مثل Synology DS925+ (خليفة DS923+)؛ أربعة أقراص بسعة 4 تيرابايت في RAID 5 تعطي نحو 12 تيرابايت متاحة
+- لنموذجين أو ثلاثة على جهاز واحد يكفي SSD بسعة 1 تيرابايت
+- عند ربط NAS عبر NFS وجّه `OLLAMA_MODELS` إلى مسار الربط؛ يتحدد زمن التحميل بسرعة الشبكة
+- الاستدلال المحلي يتجنب إرسال المطالبات إلى مزوّد نماذج خارجي، لكنه لا يجعل النشر ممتثلًا وحده. راجع حالتك مع مختص.
+- **حماية البيانات:** تبقى قوانين حماية البيانات المحلية سارية على المعالجة داخل المؤسسة؛ راجع الغرض وإجراءات الأمان وصلاحيات الوصول.
+- **مصدر النموذج:** دوّن المزوّد والوسم والمصدر والترخيص لكل نموذج تنقله.
+- **الخدمات الموجهة للعموم:** إذا وصل مستخدمون خارجيون إلى النظام فتحقق من الالتزامات المعمول بها.
+- **عزل الشبكة:** احجب الاتصالات الصادرة من خادم الاستدلال واحتفظ بسجل للاختبار.
+- **سجلات التدقيق:** إن اشترطتها سياستك فسجّل الطلبات عبر تطبيقك أو وسيط، واحفظها محليًا وعاملها بوصفها بيانات حساسة.
+- **نموذج التضمين:** شغّل `ollama pull nomic-embed-text` على الجهاز المتصل وانقله مع مجلد النماذج.
+- **قاعدة البيانات المتجهية:** Chroma أو Qdrant أو SQLite مع `sqlite-vec`. يرسل Qdrant إحصاءات استخدام مجهولة ما لم توقفها (`QDRANT__TELEMETRY_DISABLED=true` أو `--disable-telemetry`)؛ وتذكر Chroma أنها لم تعد تجمع بيانات القياس منذ الإصدار 1.5.4.
+- **استيعاب الوثائق:** استخدم LangChain أو LlamaIndex بعد تثبيت الحزم قبل الفصل. تحقق من الإعدادات الافتراضية للنموذج والتضمين، فبعضها يشير إلى واجهات سحابية.
+- **واجهة الويب:** في Open WebUI اضبط `OFFLINE_MODE=true` (ويضبط أيضًا `HF_HUB_OFFLINE=1`) بعد وجود نموذج التضمين على القرص.
+- **الاختبار:** نفّذ استعلامًا كاملًا أثناء التقاط الحركة بـ `sudo tcpdump -i any -n port 443`. خلوّ الالتقاط فحص عيّني لا دليل قاطع، فأبقِ الحجب في جدار الحماية.
+- قد تحاول. يمكن للخادم طلب توصيات النماذج من ollama.com، وتبحث تطبيقات macOS وWindows عن تحديثات. اضبط `OLLAMA_NO_CLOUD=1` واحجب الحركة الصادرة؛ فالنموذج الموجود على القرص لا يحتاج إلى اتصال ليجيب.
+- لماذا لا يرصد جدار الحماية أدوات الذكاء الاصطناعي المحلية على الحواسيب المحمولة؟
+- يجيب النموذج على الحاسوب المحمول عبر واجهة الاسترجاع المحلية، فلا تمر المطالبات بالشبكة، ولا يرى الجدار إلا التنزيلات أو فحوصات التحديث. استخدم إدارة الأجهزة: جرد البرامج والعمليات والمنافذ المفتوحة (يستخدم Ollama المنفذ 11434 افتراضيًا) وملفات النماذج الكبيرة مثل `.gguf`.
+- نعم، لكن التحميل أبطأ لأن الملف يُقرأ عبر الشبكة. بعد تحميله في الذاكرة تعتمد السرعة على العتاد.
+- يمثّل Qwen3 8B بصيغة Q4_K_M (تنزيل 5.2 جيجابايت) نقطة بداية معقولة. اختبر جودة العربية على مستنداتك قبل الاعتماد عليه.
+- يعتمد ذلك على البلد والقطاع ونوع البيانات. قد تقل التزامات الاستخدام الداخلي عن الخدمة العامة، لكن حماية البيانات تبقى سارية. استشر متخصصًا في الامتثال.
+- ليس دائمًا. إصدارات المعالج المركزي تحتاج القليل فوق نظام التشغيل، أما CUDA وROCm وVulkan فتحتاج تعريفات ومكتبات مناسبة. اختبر الأرشيف نفسه على جهاز مطابق للجهاز المعزول.
+- نزّل النموذج الجديد على الجهاز المتصل وتحقق من SHA-256 وانقله عبر USB أو SSD ثم أعد تشغيل الخادم. احتفظ بالإصدار السابق حتى يجتاز الجديد مطالبات الاختبار.
+- https://docs.ollama.com/faq
+- الميزات السحابية وإيقافها والتحديثات ومسارات النماذج (بالإنجليزية).
+- https://docs.ollama.com/linux
+- التثبيت اليدوي من الأرشيف وخدمة systemd (بالإنجليزية).
+- https://docs.ollama.com/import
+- Ollama: Importing a model
+- إنشاء نموذج من ملف GGUF عبر Modelfile (بالإنجليزية).
+- https://github.com/ollama/ollama/releases
+- ملفات الإصدارات وتواريخها.
+- https://ollama.com/library/qwen3/tags
+- Ollama library: qwen3 tags
+- https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md
+- خيارات `--offline` و`--host` و`--api-key` و`--n-gpu-layers`.
+- https://github.com/ggml-org/llama.cpp/releases
+- الأرشيفات المبنية مسبقًا.
+- https://docs.openwebui.com/tutorials/maintenance/offline-mode/
+- متغيرات التشغيل دون اتصال.
+- https://qdrant.tech/documentation/operations/usage-statistics/
+- ما يجمعه Qdrant وكيفية إيقافه.
+- https://docs.trychroma.com/docs/overview/oss
+- بيان Chroma حول القياس عن بُعد.
+- https://github.com/asg017/sqlite-vec
+- [نماذج LLM محلية معزولة داخل المؤسسة](/ar/local-llms/on-prem-air-gapped-local-llm)
+- [سير عمل آمن دون اتصال](/ar/local-llms/secure-offline-local-llm-workflow)
