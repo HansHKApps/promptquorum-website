@@ -13853,7 +13853,7 @@
   {
     "lang": "en",
     "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
-    "excerpt": "Which local AI engine should you use? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM and SGLang compared by hardware, model size and workload.",
+    "excerpt": "Local AI inference engines compared: llama.cpp vs MLX, vLLM vs SGLang, Strata, Basalt, Splash and oMLX by hardware, model size and workload.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/local-llms/local-ai-engines-compared",
@@ -13862,7 +13862,7 @@
   {
     "lang": "de",
     "title": "Lokale KI-Engines 2026: llama.cpp, MLX, vLLM und mehr",
-    "excerpt": "Welche Engine für lokale KI passt? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM und SGLang im Vergleich nach Hardware, Modellgröße und Einsatz.",
+    "excerpt": "Inferenz-Engines für lokale KI im Vergleich: llama.cpp vs. MLX, vLLM vs. SGLang, Strata, Basalt, Splash und oMLX nach Hardware, Modell und Einsatz.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/de/local-llms/local-ai-engines-compared",
@@ -13871,7 +13871,7 @@
   {
     "lang": "fr",
     "title": "Moteurs d’IA locale 2026 : llama.cpp, MLX, vLLM et plus",
-    "excerpt": "Quel moteur d’IA locale choisir ? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM et SGLang comparés selon le matériel, le modèle et l’usage.",
+    "excerpt": "Moteurs d'inférence d'IA locale comparés : llama.cpp vs MLX, vLLM vs SGLang, Strata, Basalt, Splash et oMLX selon le matériel, le modèle et l'usage.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/fr/local-llms/local-ai-engines-compared",
@@ -13879,8 +13879,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルAIエンジン2026：llama.cpp・MLX・vLLM",
-    "excerpt": "ローカルAIはどのエンジンを使うべきか。llama.cpp、Strata、Basalt、MLX、Splash、oMLX、vLLM、SGLangを、ハードウェア、モデルの大きさ、用途で比較します。",
+    "title": "ローカルAIエンジン2026：llama.cpp・MLXほか",
+    "excerpt": "ローカルAI推論エンジンを比較。llama.cppとMLX、vLLMとSGLang、Strata、Basalt、Splash、oMLXをハードウェア、モデル、用途で解説します。",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/ja/local-llms/local-ai-engines-compared",
@@ -13888,8 +13888,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地AI引擎对比2026：llama.cpp、MLX、vLLM怎么选",
-    "excerpt": "本地AI该用哪个引擎？按硬件、模型大小和使用场景对比llama.cpp、Strata、Basalt、MLX、Splash、oMLX、vLLM和SGLang，说明各自解决什么问题、何时切换。",
+    "title": "本地AI引擎2026：llama.cpp、MLX、vLLM怎么选",
+    "excerpt": "本地 AI 推理引擎对比：llama.cpp 与 MLX、vLLM 与 SGLang，以及 Strata、Basalt、Splash、oMLX，按硬件、模型大小和用途说明如何选择。",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/zh/local-llms/local-ai-engines-compared",
@@ -13898,7 +13898,7 @@
   {
     "lang": "es",
     "title": "Motores de IA local 2026: llama.cpp, MLX, vLLM y más",
-    "excerpt": "¿Qué motor de IA local usar? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM y SGLang comparados por hardware, tamaño de modelo y tipo de uso.",
+    "excerpt": "Motores de inferencia de IA local comparados: llama.cpp vs MLX, vLLM vs SGLang, Strata, Basalt, Splash y oMLX según hardware, modelo y tipo de uso.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/es/local-llms/local-ai-engines-compared",
@@ -13907,7 +13907,7 @@
   {
     "lang": "pt",
     "title": "Motores de IA local 2026: llama.cpp, MLX, vLLM e mais",
-    "excerpt": "Qual motor de IA local usar? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM e SGLang comparados por hardware, tamanho do modelo e tipo de uso.",
+    "excerpt": "Motores de inferência de IA local comparados: llama.cpp vs MLX, vLLM vs SGLang, Strata, Basalt, Splash e oMLX por hardware, modelo e tipo de uso.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/pt/local-llms/local-ai-engines-compared",
@@ -13915,8 +13915,8 @@
   },
   {
     "lang": "ar",
-    "title": "محركات الذكاء الاصطناعي المحلي 2026: llama.cpp وMLX وvLLM",
-    "excerpt": "أي محرك للذكاء الاصطناعي المحلي تختار؟ مقارنة llama.cpp وStrata وBasalt وMLX وSplash وoMLX وvLLM وSGLang حسب العتاد وحجم النموذج وطريقة الاستخدام.",
+    "title": "محركات الذكاء الاصطناعي المحلي 2026: llama.cpp وMLX",
+    "excerpt": "مقارنة محركات استدلال الذكاء الاصطناعي المحلي: llama.cpp وMLX، وvLLM وSGLang، وStrata وBasalt وSplash وoMLX حسب العتاد وحجم النموذج.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/ar/local-llms/local-ai-engines-compared",
@@ -13924,8 +13924,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 AI 엔진 비교 2026: llama.cpp, MLX, vLLM 선택법",
-    "excerpt": "로컬 AI에는 어떤 엔진이 맞을까요? llama.cpp, Strata, Basalt, MLX, Splash, oMLX, vLLM, SGLang을 하드웨어, 모델 크기, 용도별로 비교합니다.",
+    "title": "로컬 AI 엔진 2026: llama.cpp, MLX, vLLM",
+    "excerpt": "로컬 AI 추론 엔진 비교: llama.cpp와 MLX, vLLM과 SGLang, Strata, Basalt, Splash, oMLX를 하드웨어, 모델 크기, 용도별로 설명합니다.",
     "publishDate": "2026-12-19",
     "dateModified": "2026-12-19",
     "url": "/ko/local-llms/local-ai-engines-compared",
@@ -22924,8 +22924,8 @@
   },
   {
     "lang": "en",
-    "title": "Local LLM Apps & Software Directory: 456 Tools for Running AI Locally (2026)",
-    "excerpt": "Compare 456 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
+    "title": "Local LLM Apps & Software Directory: 458 Tools for Running AI Locally (2026)",
+    "excerpt": "Compare 458 local LLM apps and software for Mac, Windows, Linux, iOS and Android: chat clients, runtimes, coding tools. Filter by license, price, hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-18",
     "url": "/directory",
@@ -22933,8 +22933,8 @@
   },
   {
     "lang": "de",
-    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 456 Apps zum lokalen Ausführen (2026)",
-    "excerpt": "Vergleichen Sie 456 LLM-Tools, Apps und Software für lokale KI auf Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
+    "title": "Verzeichnis für LLM-Tools & lokale KI-Software: 458 Apps zum lokalen Ausführen (2026)",
+    "excerpt": "Vergleichen Sie 458 LLM-Tools, Apps und Software für lokale KI auf Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-18",
     "url": "/de/directory",
@@ -22942,8 +22942,8 @@
   },
   {
     "lang": "fr",
-    "title": "Répertoire des logiciels et outils LLM locaux : 456 apps pour exécuter l'IA en local (2026)",
-    "excerpt": "Comparez 456 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
+    "title": "Répertoire des logiciels et outils LLM locaux : 458 apps pour exécuter l'IA en local (2026)",
+    "excerpt": "Comparez 458 logiciels, outils et apps LLM locaux pour Mac, Windows, Linux, iOS et Android. Filtrez par licence, prix et matériel pour choisir.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-18",
     "url": "/fr/directory",
@@ -22951,8 +22951,8 @@
   },
   {
     "lang": "ja",
-    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす456のアプリ＆ツール（2026年版）",
-    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを456件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
+    "title": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす458のアプリ＆ツール（2026年版）",
+    "excerpt": "Mac・Windows・Linux・iOS・Android対応のローカルLLMアプリとツールを458件掲載。用途、ライセンス、価格、ハードウェアで絞り込み、自分に合うソフトを探せます。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-18",
     "url": "/ja/directory",
@@ -22960,8 +22960,8 @@
   },
   {
     "lang": "zh",
-    "title": "本地AI工具与LLM应用目录：456款软件，在本地运行AI（2026）",
-    "excerpt": "对比456款适用于Mac、Windows、Linux、iOS和Android的本地AI工具与LLM应用。按用途、许可证、价格和硬件筛选，找到适合你的软件。",
+    "title": "本地AI工具与LLM应用目录：458款软件，在本地运行AI（2026）",
+    "excerpt": "对比458款适用于Mac、Windows、Linux、iOS和Android的本地AI工具与LLM应用。按用途、许可证、价格和硬件筛选，找到适合你的软件。",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-18",
     "url": "/zh/directory",
@@ -22969,8 +22969,8 @@
   },
   {
     "lang": "es",
-    "title": "Directorio de herramientas y software de LLM local: 456 apps para ejecutar IA en local (2026)",
-    "excerpt": "Compara 456 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
+    "title": "Directorio de herramientas y software de LLM local: 458 apps para ejecutar IA en local (2026)",
+    "excerpt": "Compara 458 herramientas, apps y software de LLM local para Mac, Windows, Linux, iOS y Android. Filtra por licencia, precio y hardware y elige.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-18",
     "url": "/es/directory",
@@ -22978,8 +22978,8 @@
   },
   {
     "lang": "pt",
-    "title": "O diretório completo de software de IA e LLM local: 456 apps e ferramentas para executar IA localmente (2026)",
-    "excerpt": "Explore 456 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
+    "title": "O diretório completo de software de IA e LLM local: 458 apps e ferramentas para executar IA localmente (2026)",
+    "excerpt": "Explore 458 apps e ferramentas de LLM local para Mac, Windows, Linux, iOS e Android. Filtre por uso, licença, preço e hardware e encontre o software certo.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-18",
     "url": "/pt/directory",
@@ -22987,8 +22987,8 @@
   },
   {
     "lang": "ar",
-    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 456 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً (2026)",
-    "excerpt": "تصفّح 456 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
+    "title": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 458 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً (2026)",
+    "excerpt": "تصفّح 458 تطبيقاً وأداة للنماذج اللغوية المحلية على Mac وWindows وLinux وiOS وAndroid. صفِّ حسب الاستخدام والترخيص والسعر والعتاد لتجد البرنامج المناسب.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-18",
     "url": "/ar/directory",
@@ -22996,8 +22996,8 @@
   },
   {
     "lang": "ko",
-    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 456개 앱과 도구 (2026)",
-    "excerpt": "Mac·Windows·Linux·iOS·Android에서 쓸 수 있는 로컬 LLM 앱과 도구 456개. 사용 사례, 라이선스, 가격, 하드웨어로 필터링해 나에게 맞는 소프트웨어를 찾아보세요.",
+    "title": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 458개 앱과 도구 (2026)",
+    "excerpt": "Mac·Windows·Linux·iOS·Android에서 쓸 수 있는 로컬 LLM 앱과 도구 458개. 사용 사례, 라이선스, 가격, 하드웨어로 필터링해 나에게 맞는 소프트웨어를 찾아보세요.",
     "publishDate": "2026-05-07",
     "dateModified": "2026-12-18",
     "url": "/ko/directory",
@@ -30376,28 +30376,28 @@
   },
   {
     "lang": "en",
-    "title": "Best Local LLM Solutions for Enterprise Customer Support & Call Centers (2026)",
-    "excerpt": "Local LLMs for enterprise support: ticket triage, KB-grounded RAG, multi-language coverage, chat vs async latency budgets, helpdesk integration, and build-vs-buy vs commercial CX AI.",
+    "title": "Best Local LLMs for Customer Support & Call Centers (2026)",
+    "excerpt": "Local LLMs for enterprise support and call centers: real-time multilingual models, ticket triage, KB-grounded RAG, latency budgets and build vs buy.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Lokale LLMs für Enterprise-Kundensupport & Callcenter: Vergleich 2026",
-    "excerpt": "Lokale LLMs für Enterprise-Support: Ticket-Triage, wissensbasiertes RAG, Mehrsprachigkeit, Latenzbudgets Chat vs. asynchron, Helpdesk-Integration und Build-vs-Buy gegen Commercial-CX-KI.",
+    "excerpt": "Lokale LLMs für Support und Callcenter: mehrsprachige Modelle, Ticket-Triage, RAG mit Wissensdatenbank, Latenzbudgets und Build-vs-Buy im Vergleich.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "LLM locaux pour le support client et les centres d'appels en entreprise (guide 2026)",
-    "excerpt": "LLM locaux pour le support en entreprise : triage de tickets, RAG appuyé sur la base de connaissances, multilinguisme, budgets de latence, intégration helpdesk et build-vs-buy face à l'IA CX commerciale.",
+    "excerpt": "LLM locaux pour le support et les centres d'appels : modèles multilingues, triage de tickets, RAG sur base de connaissances, latence et build-vs-buy.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/fr/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
@@ -30406,7 +30406,7 @@
     "title": "エンタープライズ向けカスタマーサポート・コールセンター用ローカルLLM比較（2026年）",
     "excerpt": "エンタープライズサポート向けローカルLLM：チケットトリアージ、ナレッジベース根拠型RAG、多言語対応、チャット/非同期レイテンシ予算、ヘルプデスク統合、商用CX AIとのビルド・バイ比較。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
@@ -30415,34 +30415,34 @@
     "title": "企业客户支持与呼叫中心最佳本地LLM方案（2026年）",
     "excerpt": "企业支持本地LLM：工单分诊、知识库RAG、多语言覆盖、聊天与异步延迟预算、helpdesk集成模式，以及与商用CX AI的build-vs-buy对比。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/zh/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Los Mejores LLM Locales para Soporte al Cliente y Call Centers Empresariales (2026)",
-    "excerpt": "LLM locales para soporte empresarial: triage de tickets, RAG con base de conocimiento, multilingüismo, presupuestos de latencia, integración con helpdesk y build-vs-buy frente a IA CX comercial.",
+    "excerpt": "LLM locales para soporte y call centers: modelos multilingües, triage de tickets, RAG con base de conocimiento, latencia y build-vs-buy frente a CX.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/es/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Os Melhores LLMs Locais para Suporte ao Cliente e Call Centers Corporativos (2026)",
-    "excerpt": "LLMs locais para suporte corporativo: triagem de tickets, RAG com base de conhecimento, multilinguismo, orçamentos de latência, integração com helpdesk e build-vs-buy frente à IA de CX comercial.",
+    "excerpt": "LLMs locais para suporte e call centers: modelos multilíngues, triagem de tickets, RAG com base de conhecimento, latência e build-vs-buy de CX.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/pt/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "أفضل نماذج اللغة المحلية لدعم العملاء ومراكز الاتصال في المؤسسات (2026)",
-    "excerpt": "نماذج LLM محلية لدعم عملاء المؤسسات: تصنيف التذاكر، RAG المرتكز على قاعدة المعرفة، دعم متعدد اللغات، موازنات زمن الاستجابة، تكامل مكتب المساعدة، ومقارنة البناء مقابل الشراء.",
+    "excerpt": "نماذج LLM محلية لدعم العملاء ومراكز الاتصال: نماذج متعددة اللغات، تصنيف التذاكر، RAG على قاعدة المعرفة، زمن الاستجابة، ومقارنة البناء والشراء.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/ar/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
@@ -30451,7 +30451,7 @@
     "title": "엔터프라이즈 고객 지원 및 콜센터를 위한 최고의 로컬 LLM (2026년)",
     "excerpt": "엔터프라이즈 고객 지원용 로컬 LLM: 티켓 분류, 지식 베이스 기반 RAG, 다국어 지원, 채팅/비동기 지연시간 예산, 헬프데스크 통합, 상용 CX AI와의 build-vs-buy 비교.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/best-local-llms-customer-support-call-centers-enterprise",
     "cluster": "power-local-llm"
   },
@@ -35318,7 +35318,7 @@
   {
     "lang": "en",
     "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
-    "excerpt": "Compare 61 tools for running models locally: inference engines (llama.cpp, vLLM, SGLang, MLX and more), runtimes and managers (Ollama, LM Studio, Jan) and gateways. Licenses, GPU support, OpenAI-compatible APIs, from official documentation.",
+    "excerpt": "Compare 63 tools for running models locally: inference engines (llama.cpp, vLLM, SGLang, MLX and more), runtimes and managers (Ollama, LM Studio, Jan) and gateways. Licenses, GPU support, OpenAI-compatible APIs, from official documentation.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-12",
     "url": "/power-local-llm/local-llm-run-serve-compared",
@@ -35327,7 +35327,7 @@
   {
     "lang": "de",
     "title": "Lokale Inferenz-Engines, Runtimes & Gateways im Vergleich (2026): Modelle ausführen und bereitstellen",
-    "excerpt": "Vergleich von 61 Werkzeugen für den lokalen Modellbetrieb: Inferenz-Engines (llama.cpp, vLLM, SGLang, MLX u. a.), Runtimes und Manager (Ollama, LM Studio, Jan) sowie Gateways. Lizenzen, GPU-Unterstützung, OpenAI-kompatible APIs laut offizieller Dokumentation.",
+    "excerpt": "Vergleich von 63 Werkzeugen für den lokalen Modellbetrieb: Inferenz-Engines (llama.cpp, vLLM, SGLang, MLX u. a.), Runtimes und Manager (Ollama, LM Studio, Jan) sowie Gateways. Lizenzen, GPU-Unterstützung, OpenAI-kompatible APIs laut offizieller Dokumentation.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-12",
     "url": "/de/power-local-llm/local-llm-run-serve-compared",
@@ -35336,7 +35336,7 @@
   {
     "lang": "fr",
     "title": "Moteurs d'inférence, runtimes et passerelles locaux : comparatif (2026) pour exécuter et servir des modèles",
-    "excerpt": "Comparatif de 61 outils pour exécuter des modèles en local : moteurs d'inférence, runtimes (Ollama, LM Studio, Jan) et passerelles. Licences, GPU, API compatibles OpenAI.",
+    "excerpt": "Comparatif de 63 outils pour exécuter des modèles en local : moteurs d'inférence, runtimes (Ollama, LM Studio, Jan) et passerelles. Licences, GPU, API compatibles OpenAI.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-12",
     "url": "/fr/power-local-llm/local-llm-run-serve-compared",
@@ -35345,7 +35345,7 @@
   {
     "lang": "ja",
     "title": "ローカル推論エンジン・ランタイム・ゲートウェイ比較(2026):モデルの実行とサーブ",
-    "excerpt": "ローカルでモデルを動かす61ツールを比較:推論エンジン(llama.cpp、vLLM、SGLang、MLXなど)、ランタイム・マネージャー(Ollama、LM Studio、Jan)、ゲートウェイ。ライセンス、GPU対応、OpenAI互換APIを公式ドキュメントに基づいて整理。",
+    "excerpt": "ローカルでモデルを動かす63ツールを比較:推論エンジン(llama.cpp、vLLM、SGLang、MLXなど)、ランタイム・マネージャー(Ollama、LM Studio、Jan)、ゲートウェイ。ライセンス、GPU対応、OpenAI互換APIを公式ドキュメントに基づいて整理。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-12",
     "url": "/ja/power-local-llm/local-llm-run-serve-compared",
@@ -35354,7 +35354,7 @@
   {
     "lang": "zh",
     "title": "本地推理引擎、运行时与网关对比(2026):运行和部署模型",
-    "excerpt": "对比61款本地运行模型的工具:推理引擎(llama.cpp、vLLM、SGLang、MLX等)、运行时与管理器(Ollama、LM Studio、Jan)以及网关。许可证、GPU支持、OpenAI兼容API,均来自官方文档。",
+    "excerpt": "对比63款本地运行模型的工具:推理引擎(llama.cpp、vLLM、SGLang、MLX等)、运行时与管理器(Ollama、LM Studio、Jan)以及网关。许可证、GPU支持、OpenAI兼容API,均来自官方文档。",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-12",
     "url": "/zh/power-local-llm/local-llm-run-serve-compared",
@@ -35363,7 +35363,7 @@
   {
     "lang": "es",
     "title": "Motores de inferencia, runtimes y gateways locales: comparativa (2026) para ejecutar y servir modelos",
-    "excerpt": "Compara 61 herramientas para ejecutar modelos en local: motores de inferencia (llama.cpp, vLLM, SGLang, MLX y más), runtimes y gestores (Ollama, LM Studio, Jan) y gateways. Licencias, GPU y API compatibles con OpenAI, según la documentación oficial.",
+    "excerpt": "Compara 63 herramientas para ejecutar modelos en local: motores de inferencia (llama.cpp, vLLM, SGLang, MLX y más), runtimes y gestores (Ollama, LM Studio, Jan) y gateways. Licencias, GPU y API compatibles con OpenAI, según la documentación oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-12",
     "url": "/es/power-local-llm/local-llm-run-serve-compared",
@@ -35372,7 +35372,7 @@
   {
     "lang": "pt",
     "title": "Mecanismos de inferência, runtimes e gateways locais comparados (2026): executar e servir modelos",
-    "excerpt": "Compare 61 ferramentas para executar modelos localmente: mecanismos de inferência (llama.cpp, vLLM, SGLang, MLX e outros), runtimes e gerenciadores (Ollama, LM Studio, Jan) e gateways. Licenças, suporte a GPU, APIs compatíveis com OpenAI, segundo a documentação oficial.",
+    "excerpt": "Compare 63 ferramentas para executar modelos localmente: mecanismos de inferência (llama.cpp, vLLM, SGLang, MLX e outros), runtimes e gerenciadores (Ollama, LM Studio, Jan) e gateways. Licenças, suporte a GPU, APIs compatíveis com OpenAI, segundo a documentação oficial.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-12",
     "url": "/pt/power-local-llm/local-llm-run-serve-compared",
@@ -35381,7 +35381,7 @@
   {
     "lang": "ar",
     "title": "مقارنة محركات الاستدلال وبيئات التشغيل والبوابات المحلية (2026): تشغيل النماذج وتقديمها",
-    "excerpt": "قارن 61 أداة لتشغيل النماذج محليًا: محركات استدلال مثل llama.cpp وvLLM، وبيئات تشغيل مثل Ollama وLM Studio، وبوابات. الرخص ودعم GPU وواجهات OpenAI من التوثيق الرسمي.",
+    "excerpt": "قارن 63 أداة لتشغيل النماذج محليًا: محركات استدلال مثل llama.cpp وvLLM، وبيئات تشغيل مثل Ollama وLM Studio، وبوابات. الرخص ودعم GPU وواجهات OpenAI من التوثيق الرسمي.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-12",
     "url": "/ar/power-local-llm/local-llm-run-serve-compared",
@@ -35390,7 +35390,7 @@
   {
     "lang": "ko",
     "title": "로컬 추론 엔진·런타임·게이트웨이 비교(2026): 모델 실행과 서빙",
-    "excerpt": "로컬 모델 실행 도구 61개 비교: 추론 엔진(llama.cpp, vLLM, SGLang, MLX 등), 런타임·매니저(Ollama, LM Studio, Jan), 게이트웨이. 라이선스, GPU 지원, OpenAI 호환 API를 공식 문서 기준으로 정리했습니다.",
+    "excerpt": "로컬 모델 실행 도구 63개 비교: 추론 엔진(llama.cpp, vLLM, SGLang, MLX 등), 런타임·매니저(Ollama, LM Studio, Jan), 게이트웨이. 라이선스, GPU 지원, OpenAI 호환 API를 공식 문서 기준으로 정리했습니다.",
     "publishDate": "2026-09-20",
     "dateModified": "2026-12-12",
     "url": "/ko/power-local-llm/local-llm-run-serve-compared",
@@ -45697,7 +45697,7 @@
     "title": "MinerU Rezension: Dokumenten-Parser mit einsehbarem Quellcode für Markdown, LaTeX und RAG",
     "excerpt": "MinerU Rezension: Dokumenten-Parser unter Apache-2.0-Lizenz mit Zusatzbedingungen, OCR, seitenübergreifenden Tabellen und GPU-Support. pip install mineru.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/mineru-review",
     "cluster": "power-local-llm"
   },
@@ -45715,7 +45715,7 @@
     "title": "MinerUレビュー：Markdown・LaTeX・RAG対応のソース公開文書パーサー",
     "excerpt": "MinerUレビュー：Apache 2.0ベースの独自ライセンスの文書パーサー。OCR・ページをまたぐ表結合・GPU対応。pip install mineru、Python 3.11–3.14。",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/mineru-review",
     "cluster": "power-local-llm"
   },
@@ -45760,7 +45760,7 @@
     "title": "MinerU 리뷰: Markdown·LaTeX·RAG 지원 소스 공개 문서 파서",
     "excerpt": "MinerU 리뷰: Apache 2.0 기반 맞춤 라이선스 문서 파서, OCR·페이지 간 표 병합·GPU 지원. pip install mineru, Python 3.11–3.14.",
     "publishDate": "2026-11-15",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/mineru-review",
     "cluster": "power-local-llm"
   },
@@ -47791,6 +47791,168 @@
   },
   {
     "lang": "en",
+    "title": "Basalt Review: Local AI Engine for Nvidia Blackwell",
+    "excerpt": "Basalt is a free, open-source local AI engine for Nvidia Blackwell GPUs on Linux and Windows. Setup, requirements, supported models and limits.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/power-local-llm/basalt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Basalt im Test: Lokale KI-Engine für Nvidia Blackwell",
+    "excerpt": "Basalt ist eine kostenlose, quelloffene Engine für lokale KI auf Nvidia-Blackwell-GPUs unter Linux und Windows. Einrichtung, Modelle und Grenzen.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/de/power-local-llm/basalt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Basalt : IA locale pour Nvidia Blackwell",
+    "excerpt": "Basalt est un moteur d'IA locale gratuit et open source pour les GPU Nvidia Blackwell sous Linux et Windows. Installation, modèles et limites.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/fr/power-local-llm/basalt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Basaltレビュー：Blackwell向けエンジン",
+    "excerpt": "BasaltはNvidia Blackwell GPU向けの無料オープンソースのローカルAIエンジンです。LinuxとWindowsでの導入、要件、対応モデル、制限を解説します。",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ja/power-local-llm/basalt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Basalt 评测：面向 Blackwell 显卡的引擎",
+    "excerpt": "Basalt 是一款免费开源的本地 AI 引擎，专为 Nvidia Blackwell GPU 设计，支持 Linux 和 Windows。本文介绍安装、要求、支持模型和限制。",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/zh/power-local-llm/basalt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Basalt, reseña: motor de IA local para Nvidia Blackwell",
+    "excerpt": "Basalt es un motor de IA local gratuito y de código abierto para GPU Nvidia Blackwell en Linux y Windows. Instalación, modelos y límites.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/es/power-local-llm/basalt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Basalt: IA local para Nvidia Blackwell",
+    "excerpt": "O Basalt é um motor de IA local gratuito e de código aberto para GPUs Nvidia Blackwell no Linux e Windows. Instalação, modelos e limites.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/pt/power-local-llm/basalt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Basalt: محرك لبطاقات Nvidia Blackwell",
+    "excerpt": "Basalt محرك ذكاء اصطناعي محلي مجاني ومفتوح المصدر لبطاقات Nvidia Blackwell على Linux وWindows. التثبيت والنماذج المدعومة والقيود.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ar/power-local-llm/basalt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Basalt 리뷰: Nvidia Blackwell용 로컬 AI 엔진",
+    "excerpt": "Basalt는 Nvidia Blackwell GPU용 무료 오픈 소스 로컬 AI 엔진입니다. Linux와 Windows 설치, 요구 사항, 지원 모델, 한계를 정리합니다.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ko/power-local-llm/basalt-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
+    "title": "Splash Review: Fast Local AI Engine for Apple Silicon",
+    "excerpt": "Splash by Inco is a free, open-source local AI engine for M3 or newer Macs. Install, requirements, supported models, speed claims and limits.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/power-local-llm/splash-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "de",
+    "title": "Splash im Test: Schnelle lokale KI auf Apple Silicon",
+    "excerpt": "Splash von Inco ist eine kostenlose, quelloffene Engine für lokale KI auf Macs ab M3. Installation, Voraussetzungen, Modelle, Tempo und Grenzen.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/de/power-local-llm/splash-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "fr",
+    "title": "Test de Splash : une IA locale rapide sur Apple Silicon",
+    "excerpt": "Splash, d'Inco, est un moteur d'IA locale gratuit et open source pour Mac M3 ou plus récent. Installation, prérequis, modèles et limites.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/fr/power-local-llm/splash-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ja",
+    "title": "Splashレビュー：Apple Siliconの高速エンジン",
+    "excerpt": "IncoのSplashはM3以降のMac向けの無料オープンソースのローカルAIエンジンです。導入方法、要件、対応モデル、速度の公称値、制限を解説します。",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ja/power-local-llm/splash-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "zh",
+    "title": "Splash 评测：Apple Silicon 上的快速引擎",
+    "excerpt": "Inco 的 Splash 是一款免费开源的本地 AI 引擎，适用于 M3 及以上 Mac。本文介绍安装方法、运行要求、支持模型、速度数据和限制。",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/zh/power-local-llm/splash-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "es",
+    "title": "Splash, reseña: IA local rápida en Apple Silicon",
+    "excerpt": "Splash, de Inco, es un motor de IA local gratuito y de código abierto para Mac M3 o posterior. Instalación, requisitos, modelos y límites.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/es/power-local-llm/splash-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "pt",
+    "title": "Análise do Splash: IA local rápida no Apple Silicon",
+    "excerpt": "O Splash, da Inco, é um motor de IA local gratuito e de código aberto para Macs M3 ou mais novos. Instalação, requisitos, modelos e limites.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/pt/power-local-llm/splash-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ar",
+    "title": "مراجعة Splash: محرك سريع على Apple Silicon",
+    "excerpt": "Splash من Inco محرك ذكاء اصطناعي محلي مجاني ومفتوح المصدر لأجهزة Mac بمعالج M3 أو أحدث. التثبيت والمتطلبات والنماذج والقيود.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ar/power-local-llm/splash-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "ko",
+    "title": "Splash 리뷰: Apple Silicon용 빠른 로컬 AI 엔진",
+    "excerpt": "Inco의 Splash는 M3 이상 Mac용 무료 오픈 소스 로컬 AI 엔진입니다. 설치, 요구 사항, 지원 모델, 속도 수치와 한계를 정리합니다.",
+    "publishDate": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "url": "/ko/power-local-llm/splash-review",
+    "cluster": "power-local-llm"
+  },
+  {
+    "lang": "en",
     "title": "Coil Review: A Mac Agent Harness That Shows Which Model Answered",
     "excerpt": "Coil review: Mac-only on-device agent app with router and worker models, routing receipts and approval-gated folder tools. Price, needs and open questions.",
     "publishDate": "2026-10-24",
@@ -48208,7 +48370,7 @@
     "title": "OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone und Mac",
     "excerpt": "OpenClient-Rezension: kostenlose Open-Source-Chat-App für iPhone, iPad und Mac, mit Modellen auf dem Gerät oder eigenem Ollama- oder LM-Studio-Server.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/openclient-review",
     "cluster": "power-local-llm"
   },
@@ -48226,7 +48388,7 @@
     "title": "OpenClientレビュー：iPhoneとMacの無料オープンソースチャットアプリ",
     "excerpt": "OpenClientレビュー：端末上のモデルでも、自分のOllamaやLM Studioサーバーでも使える無料のiPhone・iPad・Mac用OSSチャットアプリ。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/openclient-review",
     "cluster": "power-local-llm"
   },
@@ -48271,7 +48433,7 @@
     "title": "OpenClient 리뷰: iPhone과 Mac용 무료 오픈소스 채팅 앱",
     "excerpt": "OpenClient 리뷰: 기기 내 모델이나 직접 운영하는 Ollama·LM Studio 서버를 쓰는 iPhone·iPad·Mac용 무료 오픈소스 채팅 앱. 개인정보와 한계 정리.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/openclient-review",
     "cluster": "power-local-llm"
   },
@@ -48451,7 +48613,7 @@
     "title": "LocalMCP-Rezension: Ein lokaler MCP-Server für Ihre Mac-Daten",
     "excerpt": "LocalMCP-Rezension: Mac-App mit lokalem MCP-Server für Mail, Kalender und Notizen. Preis, Voraussetzungen, Datenschutz und unbestätigte Punkte.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/localmcp-review",
     "cluster": "power-local-llm"
   },
@@ -48469,7 +48631,7 @@
     "title": "LocalMCPレビュー：Macのデータ向けローカルMCPサーバー",
     "excerpt": "LocalMCPレビュー：メール・カレンダー・メモ用のローカルMCPサーバーを備えたMacアプリ。価格、要件、プライバシー、未確認事項を整理します。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/localmcp-review",
     "cluster": "power-local-llm"
   },
@@ -48514,7 +48676,7 @@
     "title": "LocalMCP 리뷰: Mac 데이터를 위한 로컬 MCP 서버",
     "excerpt": "LocalMCP 리뷰: 메일·캘린더·메모용 로컬 MCP 서버를 갖춘 Mac 앱. 가격, 요구 사항, 개인정보 보호, 확인하지 못한 사항.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/localmcp-review",
     "cluster": "power-local-llm"
   },
@@ -49342,7 +49504,7 @@
     "title": "Hillnote-Rezension: Lokale Markdown-Notizen mit KI auf dem Gerät",
     "excerpt": "Hillnote-Rezension: lokale Markdown-Notizen für Mac, Windows, iPhone und Android mit KI über Ollama, optionalen Cloud-Modellen und Sync. Gratis-Tarif.",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/hillnote-review",
     "cluster": "power-local-llm"
   },
@@ -49360,7 +49522,7 @@
     "title": "Hillnoteレビュー：端末内AIを備えたローカルファーストのMarkdownノート",
     "excerpt": "Hillnoteのレビュー。Mac・Windows・iPhone・Android対応のローカルファーストなMarkdownノート。Ollamaによる端末内AI、任意のクラウドモデルと同期。無料プランあり。",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/hillnote-review",
     "cluster": "power-local-llm"
   },
@@ -49405,7 +49567,7 @@
     "title": "Hillnote 리뷰: 기기 내 AI를 갖춘 로컬 우선 Markdown 노트",
     "excerpt": "Hillnote 리뷰: Mac, Windows, iPhone, Android용 로컬 우선 Markdown 노트. Ollama 기반 기기 내 AI와 선택형 클라우드·동기화. 무료 플랜 있음.",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/hillnote-review",
     "cluster": "power-local-llm"
   },
@@ -53230,7 +53392,7 @@
     "title": "Tolaria-Rezension: Open-Source-Markdown-Notizen mit Git und KI-Agenten",
     "excerpt": "Tolaria-App: kostenlose Markdown-Notizen mit Git, MCP und KI-Agenten. Download für Mac, Windows und Linux, iOS-Beta. Von uns nicht selbst getestet.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/power-local-llm/tolaria-review",
     "cluster": "power-local-llm"
   },
@@ -53248,7 +53410,7 @@
     "title": "Tolariaレビュー：GitとAIエージェントに対応したオープンソースのMarkdownノートアプリ",
     "excerpt": "Tolariaレビュー：MarkdownノートをプレーンファイルとしてGit管理のvaultに保存し、AIエージェントやモデルと連携する無料のオープンソースアプリ。未検証。",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/power-local-llm/tolaria-review",
     "cluster": "power-local-llm"
   },
@@ -53293,7 +53455,7 @@
     "title": "Tolaria 리뷰: Git과 AI 에이전트를 지원하는 오픈소스 Markdown 노트 앱",
     "excerpt": "Tolaria 리뷰: Markdown 노트를 일반 파일로 Git vault에 보관하고 AI 에이전트와 모델을 연결하는 무료 오픈소스 데스크톱 앱입니다. 직접 테스트하지 않았습니다.",
     "publishDate": "2026-10-24",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/power-local-llm/tolaria-review",
     "cluster": "power-local-llm"
   },
@@ -75019,7 +75181,7 @@
     "title": "Local AI Trends 2027, Teil 2 von 10: NPUs sind Standard, doch Speicherpreise bremsen den KI-PC-Absatz",
     "excerpt": "NPUs sind in neuen Windows-Laptop-Chips Standard, doch die PC-Auslieferungen sanken im 3. Quartal 2026 um 20 % (Speicherpreise). Ollama listet keine NPU.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
@@ -75037,7 +75199,7 @@
     "title": "ローカルAIトレンド2027 第2回(全10回):NPUは標準に、だがメモリ価格がAI PCの販売を鈍らせた",
     "excerpt": "新しいWindowsノートPC向けチップではNPUが標準になったが、メモリ高騰で2026年第3四半期のPC出荷は20%減。OllamaはNPU非対応のまま。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
@@ -75082,7 +75244,7 @@
     "title": "로컬 AI 트렌드 2027, 10편 중 2편: NPU는 기본이 됐지만 메모리 가격이 AI PC 판매를 늦췄다",
     "excerpt": "새 Windows 노트북 칩은 NPU가 기본이지만 메모리 가격 탓에 2026년 3분기 PC 출하는 20% 감소했다. Ollama는 NPU를 지원 목록에 올리지 않았다.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/prompt-bites/local-ai-trend-2027-ai-pc-npu-normalization",
     "cluster": "prompt-bites"
   },
@@ -77692,7 +77854,7 @@
     "title": "Lokale Plattformen für Balkonkraftwerk & Batteriespeicher im Vergleich (2026)",
     "excerpt": "Alternativen zu Home Assistant und EVCC fürs Balkonkraftwerk: ioBroker, openHAB, Node-RED und Solar Assistant im Vergleich – lokal, mit Kosten und Aufwand.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives",
     "cluster": "balcony-solar"
   },
@@ -77710,7 +77872,7 @@
     "title": "バルコニー太陽光・蓄電システム向けローカルプラットフォーム比較（2026年版）",
     "excerpt": "バルコニー太陽光向けに、Home AssistantとEVCCの代替としてioBroker、openHAB、Node-RED、Solar Assistantを比較。ローカル運用、コスト、設定の手間を整理。",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/balcony-solar/local-platforms-balcony-solar-home-assistant-alternatives",
     "cluster": "balcony-solar"
   },
@@ -77935,7 +78097,7 @@
     "title": "Batteriespeicher für Balkonkraftwerke 2027: Wird er zum Standard?",
     "excerpt": "Neue Regelung 2027: Das EEG nimmt Speicher in die Steckersolar-Definition auf, die Norm schließt sie noch aus. Änderungen, Preise und wann es sich lohnt.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/balcony-solar/balcony-solar-battery-storage-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -77953,7 +78115,7 @@
     "title": "2027年のバルコニーソーラー用蓄電池：標準になるのか",
     "excerpt": "ドイツのEEG 2027は蓄電池をプラグイン式ソーラーの定義に加えましたが、安全規格はまだ対象外です。新ルール、登録、価格、蓄電池が元を取れる条件を整理します。",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/balcony-solar/balcony-solar-battery-storage-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -77998,7 +78160,7 @@
     "title": "2027년 발코니 태양광 배터리: 표준이 되고 있습니까?",
     "excerpt": "독일 EEG 2027은 배터리를 플러그인 태양광 정의에 포함했지만 안전 표준은 아직 저장장치를 제외합니다. 새 규정, 등록, 가격, 배터리가 이득이 되는 조건을 정리합니다.",
     "publishDate": "2026-07-18",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/balcony-solar/balcony-solar-battery-storage-standard-2027",
     "cluster": "balcony-solar"
   },
@@ -83605,7 +83767,7 @@
     "title": "Kleine Sprachmodelle für die Smart-Home-Steuerung (2026)",
     "excerpt": "Welche kleinen lokalen KI-Modelle steuern Smart Home oder Geräte: Tool-Support in Home Assistant, öffentliche Benchmarkwerte, Modellgrößen, Sicherheit.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/smart-home/local-small-language-models-smart-home",
     "cluster": "smart-home"
   },
@@ -83623,7 +83785,7 @@
     "title": "スマートホーム制御のための小規模言語モデル（2026年）",
     "excerpt": "家や家電を操作できる小型のローカルAIモデルはどれか。Home Assistantのツール対応、公開ベンチマークの結果、サイズの目安、安全上の注意をまとめて解説します。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/smart-home/local-small-language-models-smart-home",
     "cluster": "smart-home"
   },
@@ -83668,7 +83830,7 @@
     "title": "스마트홈 제어를 위한 소형 언어 모델 (2026년)",
     "excerpt": "집이나 가전을 제어할 수 있는 소형 로컬 AI 모델은 무엇일까요. Home Assistant의 도구 지원 조건, 공개 벤치마크 점수, 모델 크기, 안전 주의점을 정리합니다.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/smart-home/local-small-language-models-smart-home",
     "cluster": "smart-home"
   },
@@ -83929,7 +84091,7 @@
     "title": "Home Digital Twin (2026): Was Home Assistant schon kann",
     "excerpt": "Ein Home Digital Twin ist ein Live-Modell deines Zuhauses. Was Home Assistant schon mitbringt, wo Grenzen liegen und was du einschränken solltest.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/de/smart-home/home-digital-twin-explained",
     "cluster": "smart-home"
   },
@@ -83947,7 +84109,7 @@
     "title": "ホームデジタルツインとHome Assistant（2026年）",
     "excerpt": "ホームデジタルツインを解説：オートメーションやローカルLLMが推論に使える、既存のHome Assistantデータをもとにしたライブで統一的な家の状態モデル。",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ja/smart-home/home-digital-twin-explained",
     "cluster": "smart-home"
   },
@@ -83992,7 +84154,7 @@
     "title": "홈 디지털 트윈과 Home Assistant (2026년)",
     "excerpt": "홈 디지털 트윈 해설: 자동화와 로컬 LLM이 추론에 활용할 수 있는, 기존 Home Assistant 데이터를 기반으로 한 실시간 통합 홈 상태 모델.",
     "publishDate": "2026-07-16",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "url": "/ko/smart-home/home-digital-twin-explained",
     "cluster": "smart-home"
   },

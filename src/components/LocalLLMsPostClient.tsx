@@ -1,6 +1,7 @@
 'use client'
 
 import { YouTubeEmbed } from '@/components/YouTubeEmbed'
+import { LocaleVideos } from '@/components/LocaleVideos'
 import { TrackedYouTubeIframe } from '@/components/TrackedYouTubeIframe'
 import { withCodeSpans } from '@/lib/withCodeSpans'
 import { whyItMattersLabel } from '@/lib/whyItMattersLabel'
@@ -1071,6 +1072,7 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
         {videosFor(slug, 'afterIntro', lang).map((v) => (
           <YouTubeEmbed key={v.id} id={v.id} title={v.title} durationIso={v.durationIso} aspect={v.aspect} lang={lang} slot={v.slot} caption={v.caption} topic={article.title} />
         ))}
+        <LocaleVideos videoKey={slug} lang={lang} />
 
         {/* Quick Answer Block — Top of page for featured snippet */}
         {(() => {

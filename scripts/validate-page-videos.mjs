@@ -46,5 +46,21 @@ for (const [slug, v] of Object.entries(data)) {
   }
   if (Array.isArray(v.shorts)) for (const sh of v.shorts) if (!/^[A-Za-z0-9_-]{11}$/.test(sh.id || '')) errors.push(`${slug}.shorts: malformed id ${JSON.stringify(sh.id)}`)
 }
+// Page-language videos (src/data/locale-videos.json)
+const localeData = JSON.parse(fs.readFileSync('src/data/locale-videos.json', 'utf8'))
+for (const [key, langs] of Object.entries(localeData)) {
+  if (key.startsWith('_')) continue
+  if (!['academy', 'directory'].includes(key) && !CLUSTERS.some((c) => fs.existsSync(`src/lib/${c}/articles/${key}.ts`))) errors.push(`locale-videos ${key}: no article file`)
+  for (const [lang, list] of Object.entries(langs)) for (const e of list) {
+    const tag = `locale-videos ${key}.${lang}.${e.id}`
+    if (!/^[A-Za-z0-9_-]{11}$/.test(e.id || '')) errors.push(`${tag}: malformed id`)
+    else if (seen.has(e.id)) errors.push(`${tag}: duplicate id (also ${seen.get(e.id)})`)
+    else if (!fs.existsSync(path.join('public/video-thumbs', `${e.id}.jpg`))) errors.push(`${tag}: thumbnail missing`)
+    seen.set(e.id, tag)
+    if (!e.title || !e.description) errors.push(`${tag}: title/description missing`)
+    if (Number.isNaN(Date.parse(e.uploadDate))) errors.push(`${tag}: uploadDate not ISO 8601`)
+    if (!Number.isInteger(e.seconds) || e.seconds <= 0) errors.push(`${tag}: seconds must be a positive integer`)
+  }
+}
 if (errors.length) { console.error(`validate-page-videos: ${errors.length} problem(s)\n - ` + errors.join('\n - ')); process.exit(1) }
 console.log(`validate-page-videos: OK (${seen.size} videos)`)

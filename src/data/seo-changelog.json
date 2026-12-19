@@ -111899,5 +111899,123 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "269f02bc-d014-4aaa-91f6-99d7825f4eba",
+    "slug": "/power-local-llm/open-science-desktop-review",
+    "date": "2026-12-19T07:52:27.190Z",
+    "fields": [
+      {
+        "field": "zh.title",
+        "old": "Open Science Desktop 评测：用自己文件工作的免费 AI 研究工作台",
+        "new": "Open Science Desktop 介绍：用自己文件工作的免费 AI 研究工作台"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "Open Science Desktop 评测：AI 研究工作台",
+        "new": "Open Science Desktop 介绍：AI 研究工作台"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Open Science Desktop 评测：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。免费或自带模型，文件在本地，并说明隐私边界与替代方案。",
+        "new": "Open Science Desktop 介绍：免费、MIT 许可的 AI 研究工作台，支持 macOS、Windows 和 Linux。免费或自带模型，文件在本地，并说明隐私边界与替代方案。"
+      }
+    ],
+    "reason": "zh: remove test wording",
+    "queries": [
+      "open science desktop"
+    ],
+    "baseline": {
+      "position": 12.5,
+      "impressions": 284,
+      "clicks": 3,
+      "ctr": 0.01056338028169014,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "2549f027-f5ea-45f4-85d0-68eb48979bbc",
+    "slug": "balcony-solar-south-korea",
+    "date": "2026-12-19T08:31:56.144Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Balcony solar in South Korea: a May 2026 national plan targets 2 million apartments and Jeju pays 80% of installation. KEPCO notification rules are unconfirmed.",
+        "new": "Balcony solar in South Korea: a plan for 2 million apartments by 2035, a grant of up to 400,000 won, railing consent rules and open KEPCO questions."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Balkonkraftwerk in Südkorea: Der Plan vom Mai 2026 zielt auf 2 Mio. Wohnungen, Jeju zahlt 80 % der Installation. Regeln zur KEPCO-Meldung sind unbestätigt.",
+        "new": "Balkonkraftwerk in Südkorea: Ziel 2 Mio. Wohnungen bis 2035, bis zu 400.000 Won Zuschuss, Zustimmung am Geländer nötig, KEPCO-Regeln weiter offen."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Solaire de balcon en Corée du Sud : le plan de mai 2026 vise 2 millions de logements, Jeju finance 80 %. Les règles de déclaration à KEPCO sont non confirmées.",
+        "new": "Solaire de balcon en Corée du Sud : objectif de 2 millions de logements d\\'ici 2035, aide jusqu\\'à 400 000 wons, accord requis et KEPCO non confirmé."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "韓国のバルコニーソーラー：2026年5月の国の計画は200万世帯を目標、済州島は設置費の80％を負担。韓国電力への届出ルールは未確認。",
+        "new": "韓国のベランダ太陽光：2035年までに200万世帯、国の補助は最大40万ウォン。手すり設置には管理側の同意が必要で、韓国電力への届出は未確認。"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "韩国阳台光伏2026：计划、补贴与规则",
+        "new": "韩国阳台光伏补贴2026：国家计划、地方补贴与安装规则"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "韩国阳台光伏：2026年5月国家计划目标200万户，济州承担80%安装费用。向韩国电力公社申报的规则尚未得到确认。",
+        "new": "韩国阳台光伏：2035年目标200万户公寓，国家补贴最高40万韩元，公寓栏杆安装需管理方同意，是否需向韩国电力公社申报仍未确认，附2026年补贴批次情况。"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Solar de balcón en Corea del Sur: el plan de mayo de 2026 apunta a 2 millones de viviendas y Jeju paga el 80 %. Las normas de aviso a KEPCO no están confirmadas.",
+        "new": "Solar de balcón en Corea del Sur: meta de 2 millones de viviendas en 2035, ayuda de hasta 400 000 wones, permiso en la barandilla y KEPCO sin confirmar."
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Solar de varanda na Coreia do Sul: o plano de maio de 2026 mira 2 milhões de apartamentos e Jeju paga 80 %. As regras de aviso à KEPCO não estão confirmadas.",
+        "new": "Solar de varanda na Coreia do Sul: meta de 2 milhões de apartamentos até 2035, subsídio de até 400 mil wones, aval no guarda-corpo e KEPCO sem resposta."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "الطاقة الشمسية للشرفة في كوريا الجنوبية 2026: الخطة والدعم",
+        "new": "طاقة الشرفة الشمسية في كوريا 2026: الخطة والدعم"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "الطاقة الشمسية للشرفة في كوريا الجنوبية: خطة وطنية في مايو 2026 تستهدف مليوني شقة، وجيجو تدفع 80% من التركيب. قواعد إبلاغ KEPCO غير مؤكدة.",
+        "new": "الطاقة الشمسية للشرفة في كوريا: هدف مليوني شقة بحلول 2035، ومنحة حتى 400 ألف وون، وموافقة للتثبيت على الدرابزين، وإبلاغ KEPCO غير مؤكد."
+      },
+      {
+        "field": "ko.title",
+        "old": "한국 베란다 태양광 2026: 정부 계획, 지자체 보조금, 아직 답이 없는 계통 규정",
+        "new": "베란다 태양광 보조금 2026: 국가 지원, 지자체 신청, 관리 동의와 한전 신고 확인"
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "한국 베란다 태양광 2026: 계획·보조금·규정",
+        "new": "베란다 태양광 보조금 2026: 국가 지원·신청·규정"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "한국 베란다 태양광: 2026년 5월 국가 계획은 200만 가구가 목표이고 제주는 설치비 80%를 지원합니다. 한전 신고 규정은 확인되지 않았습니다.",
+        "new": "아파트 베란다 태양광 설치 보조금: 국비 최대 40만 원, 2035년 200만 가구 목표. 난간 설치는 관리주체 동의가 필요하고 한전 신고 규정은 미확인입니다."
+      }
+    ],
+    "reason": "batch 2 refresh: national grant, consent rule, closed Jeju round",
+    "queries": [
+      "South Korea balcony solar; 베란다 태양광 보조금"
+    ],
+    "baseline": {
+      "position": 5.22,
+      "impressions": 157,
+      "clicks": 5,
+      "ctr": 0.03184713375796178,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
   }
 ]

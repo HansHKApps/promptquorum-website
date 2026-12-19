@@ -1,0 +1,931 @@
+{
+  "_comment": "Korean and Japanese videos (PromptQuorum channel), shown near the top of the matching /ko/ and /ja/ pages. Key = article slug, 'academy' or 'directory'. title = YouTube oEmbed title; uploadDate and seconds from the YouTube watch page. Thumbnails: public/video-thumbs/<id>.jpg.",
+  "academy": {
+    "ko": [
+      {
+        "id": "ZuXBveImy4U",
+        "kind": "long",
+        "title": "로컬 AI 배우기: PromptQuorum Academy 전체 가이드 (7단계)",
+        "description": "로컬 AI 배우기: PromptQuorum Academy 전체 가이드 (7단계). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-16T09:24:30-08:00",
+        "seconds": 406
+      },
+      {
+        "id": "4iBKhQchMLU",
+        "kind": "twoMin",
+        "title": "학습자들은 실제로 무엇을 고를까? PromptQuorum Academy 이용 현황 (한국어)",
+        "description": "학습자들은 실제로 무엇을 고를까? PromptQuorum Academy 이용 현황 (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-15T08:22:42-08:00",
+        "seconds": 100
+      },
+      {
+        "id": "-2OFzY1WLNk",
+        "kind": "twoMin",
+        "title": "7단계로 배우는 로컬 AI 학습 가이드 — PromptQuorum Academy (한국어)",
+        "description": "7단계로 배우는 로컬 AI 학습 가이드 — PromptQuorum Academy (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-15T02:29:25-08:00",
+        "seconds": 122
+      },
+      {
+        "id": "te_MNEM5v9E",
+        "kind": "short",
+        "title": "7단계로 배우는 로컬 AI — PromptQuorum Academy (한국어) #Shorts",
+        "description": "7단계로 배우는 로컬 AI — PromptQuorum Academy (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:10-08:00",
+        "seconds": 35
+      },
+      {
+        "id": "4vB-02tpdig",
+        "kind": "short",
+        "title": "Academy, 정말 무료일까요? — PromptQuorum Academy (한국어) #Shorts",
+        "description": "Academy, 정말 무료일까요? — PromptQuorum Academy (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 22
+      },
+      {
+        "id": "G2cu0mEOBVg",
+        "kind": "short",
+        "title": "Academy 수료증 받는 방법 — PromptQuorum Academy (한국어) #Shorts",
+        "description": "Academy 수료증 받는 방법 — PromptQuorum Academy (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:57-08:00",
+        "seconds": 21
+      },
+      {
+        "id": "kSo6viEWZAM",
+        "kind": "short",
+        "title": "내 언어로 Academy에서 배울 수 있을까요? — PromptQuorum Academy (한국어) #Shorts",
+        "description": "내 언어로 Academy에서 배울 수 있을까요? — PromptQuorum Academy (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:06-08:00",
+        "seconds": 23
+      },
+      {
+        "id": "VysADpcTSHc",
+        "kind": "short",
+        "title": "막힐 때는 AI 튜터에게 — PromptQuorum Academy (한국어) #Shorts",
+        "description": "막힐 때는 AI 튜터에게 — PromptQuorum Academy (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 20
+      },
+      {
+        "id": "CN0uBc127AY",
+        "kind": "short",
+        "title": "시간은 얼마나 있나요? — PromptQuorum Academy (한국어) #Shorts",
+        "description": "시간은 얼마나 있나요? — PromptQuorum Academy (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 22
+      }
+    ],
+    "ja": [
+      {
+        "id": "067qtmwqEmk",
+        "kind": "long",
+        "title": "ローカルAIを学ぶ：PromptQuorum Academy 完全ガイド（7ステップ）",
+        "description": "ローカルAIを学ぶ：PromptQuorum Academy 完全ガイド（7ステップ）。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-16T09:24:26-08:00",
+        "seconds": 406
+      },
+      {
+        "id": "vEMxcExAA7Y",
+        "kind": "twoMin",
+        "title": "学習者は実際に何を選ぶ？ PromptQuorum Academy 利用状況 (日本語)",
+        "description": "学習者は実際に何を選ぶ？ PromptQuorum Academy 利用状況 (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-15T08:22:42-08:00",
+        "seconds": 100
+      },
+      {
+        "id": "2wj2BCVb70Y",
+        "kind": "twoMin",
+        "title": "7ステップで学ぶローカルAI学習ガイド — PromptQuorum Academy (日本語)",
+        "description": "7ステップで学ぶローカルAI学習ガイド — PromptQuorum Academy (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-15T02:28:45-08:00",
+        "seconds": 122
+      },
+      {
+        "id": "GFfP38-Liaw",
+        "kind": "short",
+        "title": "7ステップで学ぶローカルAI — PromptQuorum Academy (日本語) #Shorts",
+        "description": "7ステップで学ぶローカルAI — PromptQuorum Academy (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:57-08:00",
+        "seconds": 35
+      },
+      {
+        "id": "kagAkRrg9CE",
+        "kind": "short",
+        "title": "Academyは本当に無料？ — PromptQuorum Academy (日本語) #Shorts",
+        "description": "Academyは本当に無料？ — PromptQuorum Academy (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:06-08:00",
+        "seconds": 23
+      },
+      {
+        "id": "DuA4wXJJ-H0",
+        "kind": "short",
+        "title": "Academy修了証のもらい方 — PromptQuorum Academy (日本語) #Shorts",
+        "description": "Academy修了証のもらい方 — PromptQuorum Academy (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:57-08:00",
+        "seconds": 22
+      },
+      {
+        "id": "LET8C7pIW2o",
+        "kind": "short",
+        "title": "Academyは、自分の言語で学べる？ — PromptQuorum Academy (日本語) #Shorts",
+        "description": "Academyは、自分の言語で学べる？ — PromptQuorum Academy (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:57-08:00",
+        "seconds": 23
+      },
+      {
+        "id": "bKqoL_CcsOw",
+        "kind": "short",
+        "title": "つまずいたら、AIチューターに — PromptQuorum Academy (日本語) #Shorts",
+        "description": "つまずいたら、AIチューターに — PromptQuorum Academy (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 20
+      },
+      {
+        "id": "gfLk6DDyan4",
+        "kind": "short",
+        "title": "時間はどれくらい？ — PromptQuorum Academy (日本語) #Shorts",
+        "description": "時間はどれくらい？ — PromptQuorum Academy (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 22
+      }
+    ]
+  },
+  "directory": {
+    "ko": [
+      {
+        "id": "vJW_ST6Sar0",
+        "kind": "long",
+        "title": "로컬 AI 디렉터리 전체 투어: 앱 441개, 14개 카테고리",
+        "description": "로컬 AI 디렉터리 전체 투어: 앱 441개, 14개 카테고리. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:12:07-08:00",
+        "seconds": 599
+      },
+      {
+        "id": "IHWz02y4L0A",
+        "kind": "twoMin",
+        "title": "로컬 AI 도구 441개에서 고르는 2분 가이드 — PromptQuorum Directory (한국어)",
+        "description": "로컬 AI 도구 441개에서 고르는 2분 가이드 — PromptQuorum Directory (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-15T02:29:37-08:00",
+        "seconds": 114
+      },
+      {
+        "id": "y9A5V-aoqnk",
+        "kind": "twoMin",
+        "title": "로컬인지 하이브리드인지 클라우드인지: 라벨로 고르는 2분 가이드 — PromptQuorum Directory (한국어)",
+        "description": "로컬인지 하이브리드인지 클라우드인지: 라벨로 고르는 2분 가이드 — PromptQuorum Directory (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-15T02:29:37-08:00",
+        "seconds": 103
+      },
+      {
+        "id": "_aUXVIuIKEU",
+        "kind": "twoMin",
+        "title": "클라우드 AI 앱을 로컬로 바꾸는 2분 가이드 — PromptQuorum Directory (한국어)",
+        "description": "클라우드 AI 앱을 로컬로 바꾸는 2분 가이드 — PromptQuorum Directory (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-15T02:29:36-08:00",
+        "seconds": 100
+      },
+      {
+        "id": "qbmnypIRT-A",
+        "kind": "short",
+        "title": "로컬 AI 도구 441개, 필요한 건 두 개 — PromptQuorum Directory (한국어) #Shorts",
+        "description": "로컬 AI 도구 441개, 필요한 건 두 개 — PromptQuorum Directory (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:10-08:00",
+        "seconds": 24
+      },
+      {
+        "id": "vuAVNqfGisQ",
+        "kind": "short",
+        "title": "로컬 AI 앱, 업데이트 날짜를 한눈에 — PromptQuorum Directory (한국어) #Shorts",
+        "description": "로컬 AI 앱, 업데이트 날짜를 한눈에 — PromptQuorum Directory (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:10-08:00",
+        "seconds": 29
+      },
+      {
+        "id": "20JP_pQqxOg",
+        "kind": "short",
+        "title": "그래픽 카드 없이도 로컬 AI 채팅 — PromptQuorum Directory (한국어) #Shorts",
+        "description": "그래픽 카드 없이도 로컬 AI 채팅 — PromptQuorum Directory (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 24
+      },
+      {
+        "id": "10uUS3CIZ0Y",
+        "kind": "short",
+        "title": "무료 로컬 AI에도 라이선스가 있어요 — PromptQuorum Directory (한국어) #Shorts",
+        "description": "무료 로컬 AI에도 라이선스가 있어요 — PromptQuorum Directory (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 26
+      },
+      {
+        "id": "pVeDqyjz6OA",
+        "kind": "short",
+        "title": "ChatGPT 이미지 생성, 내 PC에서 대체할 수 있을까? — PromptQuorum Directory (한국어) #Shorts",
+        "description": "ChatGPT 이미지 생성, 내 PC에서 대체할 수 있을까? — PromptQuorum Directory (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:07-08:00",
+        "seconds": 26
+      },
+      {
+        "id": "1YS4abxyEr8",
+        "kind": "short",
+        "title": "로컬 AI 앱, 모두 완전 로컬일까요? — PromptQuorum Directory (한국어) #Shorts",
+        "description": "로컬 AI 앱, 모두 완전 로컬일까요? — PromptQuorum Directory (한국어). PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 23
+      }
+    ],
+    "ja": [
+      {
+        "id": "P-J0a83Lc0M",
+        "kind": "long",
+        "title": "ローカルAIディレクトリ 全体ツアー：アプリ441個・14カテゴリ",
+        "description": "ローカルAIディレクトリ 全体ツアー：アプリ441個・14カテゴリ。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:12:08-08:00",
+        "seconds": 599
+      },
+      {
+        "id": "tdUhxpT6B5w",
+        "kind": "twoMin",
+        "title": "ローカルAIツール441個から選ぶ2分ガイド — PromptQuorum Directory (日本語)",
+        "description": "ローカルAIツール441個から選ぶ2分ガイド — PromptQuorum Directory (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-15T02:29:37-08:00",
+        "seconds": 114
+      },
+      {
+        "id": "84tvTSQx7W4",
+        "kind": "twoMin",
+        "title": "ローカル、ハイブリッド、クラウド:ラベルで選ぶ2分ガイド — PromptQuorum Directory (日本語)",
+        "description": "ローカル、ハイブリッド、クラウド:ラベルで選ぶ2分ガイド — PromptQuorum Directory (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-15T02:29:36-08:00",
+        "seconds": 103
+      },
+      {
+        "id": "mD9qniT_T3c",
+        "kind": "twoMin",
+        "title": "クラウドAIアプリをローカルに置き換える2分ガイド — PromptQuorum Directory (日本語)",
+        "description": "クラウドAIアプリをローカルに置き換える2分ガイド — PromptQuorum Directory (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-15T02:29:27-08:00",
+        "seconds": 100
+      },
+      {
+        "id": "FWBQs4LnCkM",
+        "kind": "short",
+        "title": "ローカルAIツール441個、必要なのは二つ — PromptQuorum Directory (日本語) #Shorts",
+        "description": "ローカルAIツール441個、必要なのは二つ — PromptQuorum Directory (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:57-08:00",
+        "seconds": 26
+      },
+      {
+        "id": "AeHXYgEsIP0",
+        "kind": "short",
+        "title": "ローカルAIアプリ、更新日を一目で — PromptQuorum Directory (日本語) #Shorts",
+        "description": "ローカルAIアプリ、更新日を一目で — PromptQuorum Directory (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 28
+      },
+      {
+        "id": "-0sFYceBlH4",
+        "kind": "short",
+        "title": "グラボなしでもローカルAIとチャット — PromptQuorum Directory (日本語) #Shorts",
+        "description": "グラボなしでもローカルAIとチャット — PromptQuorum Directory (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 25
+      },
+      {
+        "id": "lfzJgMWfXTo",
+        "kind": "short",
+        "title": "無料のローカルAIにもライセンスがあります — PromptQuorum Directory (日本語) #Shorts",
+        "description": "無料のローカルAIにもライセンスがあります — PromptQuorum Directory (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:06-08:00",
+        "seconds": 27
+      },
+      {
+        "id": "oTedRtINJDk",
+        "kind": "short",
+        "title": "ChatGPTの画像生成を自分のPCで置き換えられる? — PromptQuorum Directory (日本語) #Shorts",
+        "description": "ChatGPTの画像生成を自分のPCで置き換えられる? — PromptQuorum Directory (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:06-08:00",
+        "seconds": 27
+      },
+      {
+        "id": "m6br0SrF-70",
+        "kind": "short",
+        "title": "ローカルAIアプリ、すべて完全ローカル？ — PromptQuorum Directory (日本語) #Shorts",
+        "description": "ローカルAIアプリ、すべて完全ローカル？ — PromptQuorum Directory (日本語)。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:06-08:00",
+        "seconds": 25
+      }
+    ]
+  },
+  "local-ai-on-android-guide": {
+    "ko": [
+      {
+        "id": "Xu7HQMJJO9M",
+        "kind": "long",
+        "title": "안드로이드 로컬 AI 완전 가이드 2026: RAM별 모델, NPU, 속도 계산",
+        "description": "안드로이드 로컬 AI 완전 가이드 2026: RAM별 모델, NPU, 속도 계산. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 175
+      },
+      {
+        "id": "TedPAEyheH0",
+        "kind": "twoMin",
+        "title": "안드로이드 로컬 AI 가이드: RAM별 추천 모델과 속도 계산",
+        "description": "안드로이드 로컬 AI 가이드: RAM별 추천 모델과 속도 계산. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 118
+      },
+      {
+        "id": "CRdXFZku1hc",
+        "kind": "short",
+        "title": "안드로이드 로컬 AI 가이드: RAM별 추천 모델 #Shorts",
+        "description": "안드로이드 로컬 AI 가이드: RAM별 추천 모델. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:39-08:00",
+        "seconds": 45
+      },
+      {
+        "id": "2SjcsA_-EdU",
+        "kind": "short",
+        "title": "오프라인 안드로이드 AI 시작점 3가지 #Shorts",
+        "description": "오프라인 안드로이드 AI 시작점 3가지. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:39-08:00",
+        "seconds": 44
+      }
+    ],
+    "ja": [
+      {
+        "id": "AmApb6OT870",
+        "kind": "long",
+        "title": "AndroidローカルAI完全ガイド2026：RAM別モデル、NPU、速度の計算",
+        "description": "AndroidローカルAI完全ガイド2026：RAM別モデル、NPU、速度の計算。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 185
+      },
+      {
+        "id": "JVAeUSApaXs",
+        "kind": "twoMin",
+        "title": "AndroidローカルAIガイド：RAM別のおすすめモデルと速度の計算",
+        "description": "AndroidローカルAIガイド：RAM別のおすすめモデルと速度の計算。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 128
+      },
+      {
+        "id": "zQfLJRKvdoY",
+        "kind": "short",
+        "title": "AndroidローカルAIガイド：RAM別のおすすめモデル #Shorts",
+        "description": "AndroidローカルAIガイド：RAM別のおすすめモデル。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:40:03-08:00",
+        "seconds": 49
+      },
+      {
+        "id": "CvQEf1YBQ0k",
+        "kind": "short",
+        "title": "オフラインで使うAndroid向けAI、始め方は3つ #Shorts",
+        "description": "オフラインで使うAndroid向けAI、始め方は3つ。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:39-08:00",
+        "seconds": 46
+      }
+    ]
+  },
+  "local-vision-models-llava-ollama-2026": {
+    "ko": [
+      {
+        "id": "HQwFHI2feuQ",
+        "kind": "long",
+        "title": "로컬 비전 모델 2026 완전 가이드: Gemma 4, Qwen3-VL, MiniCPM-V",
+        "description": "로컬 비전 모델 2026 완전 가이드: Gemma 4, Qwen3-VL, MiniCPM-V. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 173
+      },
+      {
+        "id": "_586_5GPvew",
+        "kind": "twoMin",
+        "title": "로컬 비전 모델 2026: 비디오 메모리별 선택 가이드",
+        "description": "로컬 비전 모델 2026: 비디오 메모리별 선택 가이드. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 108
+      },
+      {
+        "id": "2ULipED5pi4",
+        "kind": "short",
+        "title": "로컬 비전 모델 2026: Gemma 4, Qwen3-VL 한눈에 #Shorts",
+        "description": "로컬 비전 모델 2026: Gemma 4, Qwen3-VL 한눈에. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:39-08:00",
+        "seconds": 43
+      },
+      {
+        "id": "snaSCNjSLEU",
+        "kind": "short",
+        "title": "로컬 비전 모델 2026: 모델별 특징 정리 #Shorts",
+        "description": "로컬 비전 모델 2026: 모델별 특징 정리. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:40:00-08:00",
+        "seconds": 46
+      }
+    ],
+    "ja": [
+      {
+        "id": "4e364i4UvWk",
+        "kind": "long",
+        "title": "ローカルビジョンモデル2026 完全ガイド：Gemma 4、Qwen3-VL、MiniCPM-V",
+        "description": "ローカルビジョンモデル2026 完全ガイド：Gemma 4、Qwen3-VL、MiniCPM-V。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 176
+      },
+      {
+        "id": "0NKCDcKESjY",
+        "kind": "twoMin",
+        "title": "ローカルビジョンモデル2026：ビデオメモリ別の選び方",
+        "description": "ローカルビジョンモデル2026：ビデオメモリ別の選び方。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 115
+      },
+      {
+        "id": "85wMsIeVDeU",
+        "kind": "short",
+        "title": "ローカルビジョンモデル2026：Gemma 4とQwen3-VLの選び方 #Shorts",
+        "description": "ローカルビジョンモデル2026：Gemma 4とQwen3-VLの選び方。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:39-08:00",
+        "seconds": 45
+      },
+      {
+        "id": "6UHNX3Bpa18",
+        "kind": "short",
+        "title": "ローカルビジョンモデル2026：モデル別の特徴まとめ #Shorts",
+        "description": "ローカルビジョンモデル2026：モデル別の特徴まとめ。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:39-08:00",
+        "seconds": 49
+      }
+    ]
+  },
+  "secret-ai-review": {
+    "ko": [
+      {
+        "id": "RTMpDTAdrts",
+        "kind": "twoMin",
+        "title": "Secret AI 리뷰: 온디바이스 프라이빗 채팅 앱 한눈에 보기",
+        "description": "Secret AI 리뷰: 온디바이스 프라이빗 채팅 앱 한눈에 보기. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 87
+      },
+      {
+        "id": "u_tgqlJd6TY",
+        "kind": "short",
+        "title": "Secret AI 리뷰: 온디바이스 프라이빗 채팅 앱 #Shorts",
+        "description": "Secret AI 리뷰: 온디바이스 프라이빗 채팅 앱. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:40:00-08:00",
+        "seconds": 39
+      },
+      {
+        "id": "NEM7fzwwIlc",
+        "kind": "short",
+        "title": "Secret AI 확인 포인트: 스토어 정보와 민감한 대화 #Shorts",
+        "description": "Secret AI 확인 포인트: 스토어 정보와 민감한 대화. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:53-08:00",
+        "seconds": 47
+      }
+    ],
+    "ja": [
+      {
+        "id": "nvW3Aq6S5Po",
+        "kind": "twoMin",
+        "title": "Secret AIレビュー：オンデバイスのプライベートチャットアプリ紹介",
+        "description": "Secret AIレビュー：オンデバイスのプライベートチャットアプリ紹介。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:41:54-08:00",
+        "seconds": 98
+      },
+      {
+        "id": "7Z1ZzE9aDXY",
+        "kind": "short",
+        "title": "Secret AIレビュー：端末上で動くプライベートチャットアプリ #Shorts",
+        "description": "Secret AIレビュー：端末上で動くプライベートチャットアプリ。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:44-08:00",
+        "seconds": 43
+      },
+      {
+        "id": "1wKaVy_1Bmo",
+        "kind": "short",
+        "title": "Secret AIの確認ポイント：ストア情報と機密性の高い会話 #Shorts",
+        "description": "Secret AIの確認ポイント：ストア情報と機密性の高い会話。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:40-08:00",
+        "seconds": 50
+      }
+    ]
+  },
+  "apple-silicon-m5-local-llm": {
+    "ko": [
+      {
+        "id": "Z-Nq2BEdKrs",
+        "kind": "short",
+        "title": "어떤 Mac이 로컬 AI를 가장 빠르게 돌릴까요? 코어 수가 아닙니다 #Shorts",
+        "description": "어떤 Mac이 로컬 AI를 가장 빠르게 돌릴까요? 코어 수가 아닙니다. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 34
+      },
+      {
+        "id": "sII-4H3wTME",
+        "kind": "short",
+        "title": "Mac은 24GB 그래픽카드로 못 돌리는 AI 모델도 올립니다 #Shorts",
+        "description": "Mac은 24GB 그래픽카드로 못 돌리는 AI 모델도 올립니다. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:10-08:00",
+        "seconds": 36
+      }
+    ],
+    "ja": [
+      {
+        "id": "GzLhiO776BI",
+        "kind": "short",
+        "title": "ローカルAIが一番速いMacはどれ？コア数では決まりません #Shorts",
+        "description": "ローカルAIが一番速いMacはどれ？コア数では決まりません。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:57-08:00",
+        "seconds": 34
+      },
+      {
+        "id": "MF0ysXvnxmc",
+        "kind": "short",
+        "title": "24GBのGPUで動かせないAIモデルも、Macなら動く #Shorts",
+        "description": "24GBのGPUで動かせないAIモデルも、Macなら動く。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:41:02-08:00",
+        "seconds": 40
+      }
+    ]
+  },
+  "nvidia-dgx-spark-local-ai-workstation": {
+    "ko": [
+      {
+        "id": "6kst0Vvl2WQ",
+        "kind": "short",
+        "title": "NVIDIA DGX Spark: 128GB 메모리, 초당 273GB, CUDA 전용 설계 #Shorts",
+        "description": "NVIDIA DGX Spark: 128GB 메모리, 초당 273GB, CUDA 전용 설계. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 31
+      },
+      {
+        "id": "PgsPCcqUFB0",
+        "kind": "short",
+        "title": "NVIDIA DGX Spark: Linux 전용, 두 대를 200Gbit로 연결 #Shorts",
+        "description": "NVIDIA DGX Spark: Linux 전용, 두 대를 200Gbit로 연결. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:57-08:00",
+        "seconds": 29
+      }
+    ],
+    "ja": [
+      {
+        "id": "xWT8GoZqax8",
+        "kind": "short",
+        "title": "NVIDIA DGX Spark：128GBメモリ、毎秒273GB、CUDA向け設計 #Shorts",
+        "description": "NVIDIA DGX Spark：128GBメモリ、毎秒273GB、CUDA向け設計。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:10-08:00",
+        "seconds": 32
+      },
+      {
+        "id": "mq4vmu0Hbms",
+        "kind": "short",
+        "title": "NVIDIA DGX Spark：Linux専用、2台を200Gbitで接続 #Shorts",
+        "description": "NVIDIA DGX Spark：Linux専用、2台を200Gbitで接続。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:06-08:00",
+        "seconds": 31
+      }
+    ]
+  },
+  "strata-review": {
+    "ko": [
+      {
+        "id": "g5ZrJPyZr1c",
+        "kind": "short",
+        "title": "Strata: 게이밍 PC에서 1,250억 파라미터 모델을 실행 #Shorts",
+        "description": "Strata: 게이밍 PC에서 1,250억 파라미터 모델을 실행. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:53-08:00",
+        "seconds": 32
+      },
+      {
+        "id": "deDvWtlb_gk",
+        "kind": "short",
+        "title": "Strata: Windows·Linux·macOS 모두에서 실행 #Shorts",
+        "description": "Strata: Windows·Linux·macOS 모두에서 실행. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:41:02-08:00",
+        "seconds": 31
+      }
+    ],
+    "ja": [
+      {
+        "id": "GbmWOzetZ5c",
+        "kind": "short",
+        "title": "Strata：ゲーミングPCで1250億パラメータのモデルを動かす #Shorts",
+        "description": "Strata：ゲーミングPCで1250億パラメータのモデルを動かす。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:52-08:00",
+        "seconds": 32
+      },
+      {
+        "id": "sMNZHYj8-CY",
+        "kind": "short",
+        "title": "Strata：Windows・Linux・macOSで動く #Shorts",
+        "description": "Strata：Windows・Linux・macOSで動く。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:41:02-08:00",
+        "seconds": 32
+      }
+    ]
+  },
+  "small-local-llm-models": {
+    "ko": [
+      {
+        "id": "QFujMbH9oTA",
+        "kind": "short",
+        "title": "내 PC에 맞는 소형 로컬 LLM 고르는 법 #Shorts",
+        "description": "내 PC에 맞는 소형 로컬 LLM 고르는 법. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:52-08:00",
+        "seconds": 29
+      },
+      {
+        "id": "5VrnLy7DpuA",
+        "kind": "short",
+        "title": "Qwen 3.5 0.8B: 쓸 만한 가장 작은 로컬 LLM #Shorts",
+        "description": "Qwen 3.5 0.8B: 쓸 만한 가장 작은 로컬 LLM. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:39-08:00",
+        "seconds": 30
+      }
+    ],
+    "ja": [
+      {
+        "id": "zyJhCChoHNE",
+        "kind": "short",
+        "title": "自分のPCに合う小型ローカルLLMの選び方 #Shorts",
+        "description": "自分のPCに合う小型ローカルLLMの選び方。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:40:00-08:00",
+        "seconds": 29
+      },
+      {
+        "id": "tQoyNX9g_xg",
+        "kind": "short",
+        "title": "Qwen 3.5 0.8B：実用的な最小のローカルLLM #Shorts",
+        "description": "Qwen 3.5 0.8B：実用的な最小のローカルLLM。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:40:00-08:00",
+        "seconds": 30
+      }
+    ]
+  },
+  "best-amd-gpus-local-llm": {
+    "ko": [
+      {
+        "id": "SQIqm6L8-Jc",
+        "kind": "short",
+        "title": "로컬 LLM용 최고의 AMD GPU: RX 7900 XTX #Shorts",
+        "description": "로컬 LLM용 최고의 AMD GPU: RX 7900 XTX. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:53-08:00",
+        "seconds": 39
+      },
+      {
+        "id": "mcpwInyL-qE",
+        "kind": "short",
+        "title": "Windows에서 AMD GPU로 Ollama 실행하기 #Shorts",
+        "description": "Windows에서 AMD GPU로 Ollama 실행하기. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:40:00-08:00",
+        "seconds": 28
+      }
+    ],
+    "ja": [
+      {
+        "id": "Pj5D4CrOS74",
+        "kind": "short",
+        "title": "ローカルLLM向けAMD GPU：RX 7900 XTX #Shorts",
+        "description": "ローカルLLM向けAMD GPU：RX 7900 XTX。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:52-08:00",
+        "seconds": 40
+      },
+      {
+        "id": "wTaKY_Xhc_0",
+        "kind": "short",
+        "title": "WindowsでAMD GPUにOllamaを使う方法 #Shorts",
+        "description": "WindowsでAMD GPUにOllamaを使う方法。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:40:01-08:00",
+        "seconds": 30
+      }
+    ]
+  },
+  "best-local-llm-apps-android-2026": {
+    "ko": [
+      {
+        "id": "1dYI-PqylIM",
+        "kind": "short",
+        "title": "안드로이드에서 가장 빠른 로컬 AI 앱: MLC Chat #Shorts",
+        "description": "안드로이드에서 가장 빠른 로컬 AI 앱: MLC Chat. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:40-08:00",
+        "seconds": 36
+      },
+      {
+        "id": "Xxrgk1U8ft8",
+        "kind": "short",
+        "title": "안드로이드 로컬 AI 앱 추천: PocketPal AI #Shorts",
+        "description": "안드로이드 로컬 AI 앱 추천: PocketPal AI. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:39:53-08:00",
+        "seconds": 34
+      }
+    ],
+    "ja": [
+      {
+        "id": "d9HVYI_8Hoo",
+        "kind": "short",
+        "title": "Android向けローカルAIアプリ最速はMLC Chat #Shorts",
+        "description": "Android向けローカルAIアプリ最速はMLC Chat。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:52-08:00",
+        "seconds": 38
+      },
+      {
+        "id": "_caTBBpc_Ew",
+        "kind": "short",
+        "title": "AndroidのローカルAIアプリならPocketPal AI #Shorts",
+        "description": "AndroidのローカルAIアプリならPocketPal AI。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:52-08:00",
+        "seconds": 34
+      }
+    ]
+  },
+  "swerve-ai-review": {
+    "ko": [
+      {
+        "id": "uyFQcyhJJx0",
+        "kind": "short",
+        "title": "Swerve AI 리뷰: 아이폰 캐릭터 채팅 앱 #Shorts",
+        "description": "Swerve AI 리뷰: 아이폰 캐릭터 채팅 앱. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:40:00-08:00",
+        "seconds": 41
+      },
+      {
+        "id": "iDOnW7dlMHc",
+        "kind": "short",
+        "title": "Swerve 가입 전에 확인할 것: 개인정보 처리방침 #Shorts",
+        "description": "Swerve 가입 전에 확인할 것: 개인정보 처리방침. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-18T07:40:00-08:00",
+        "seconds": 39
+      }
+    ],
+    "ja": [
+      {
+        "id": "xlHjX0G0K1c",
+        "kind": "short",
+        "title": "SwerveレビューiPhone向けAIキャラチャットアプリ #Shorts",
+        "description": "SwerveレビューiPhone向けAIキャラチャットアプリ。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:40:04-08:00",
+        "seconds": 43
+      },
+      {
+        "id": "PjzSj7owuew",
+        "kind": "short",
+        "title": "Swerve登録前に確認したいプライバシー通知 #Shorts",
+        "description": "Swerve登録前に確認したいプライバシー通知。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-18T07:39:52-08:00",
+        "seconds": 41
+      }
+    ]
+  },
+  "best-laptop-for-local-llm": {
+    "ko": [
+      {
+        "id": "2t3sygASleo",
+        "kind": "short",
+        "title": "로컬 AI용 노트북, GPU보다 메모리를 먼저 보세요 #Shorts",
+        "description": "로컬 AI용 노트북, GPU보다 메모리를 먼저 보세요. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 37
+      },
+      {
+        "id": "jVGlWmMvTc4",
+        "kind": "short",
+        "title": "로컬 AI용 노트북은 통합 메모리가 큰 맥북 프로 #Shorts",
+        "description": "로컬 AI용 노트북은 통합 메모리가 큰 맥북 프로. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:06-08:00",
+        "seconds": 29
+      }
+    ],
+    "ja": [
+      {
+        "id": "EfriyEoysTg",
+        "kind": "short",
+        "title": "ローカルAI用ノートPCは、GPUよりメモリを先に確認 #Shorts",
+        "description": "ローカルAI用ノートPCは、GPUよりメモリを先に確認。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:57-08:00",
+        "seconds": 39
+      },
+      {
+        "id": "ZETMVqgdS4E",
+        "kind": "short",
+        "title": "ローカルAI用ノートPCは、大容量メモリのMacBook Pro #Shorts",
+        "description": "ローカルAI用ノートPCは、大容量メモリのMacBook Pro。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 30
+      }
+    ]
+  },
+  "run-ai-on-tablet-ipad-android": {
+    "ko": [
+      {
+        "id": "f-PiuIfxSfA",
+        "kind": "short",
+        "title": "태블릿에서 로컬 AI 쓰기: 아이패드에서도 Ollama를 사용할 수 있습니다 #Shorts",
+        "description": "태블릿에서 로컬 AI 쓰기: 아이패드에서도 Ollama를 사용할 수 있습니다. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 34
+      },
+      {
+        "id": "A7UIj0Pd1eA",
+        "kind": "short",
+        "title": "로컬 AI용 최고의 태블릿: M5 칩이 들어간 아이패드 프로 #Shorts",
+        "description": "로컬 AI용 최고의 태블릿: M5 칩이 들어간 아이패드 프로. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:10:53-08:00",
+        "seconds": 26
+      }
+    ],
+    "ja": [
+      {
+        "id": "LenRqhBsRGA",
+        "kind": "short",
+        "title": "タブレットでローカルAI：iPadでもOllamaが使えます #Shorts",
+        "description": "タブレットでローカルAI：iPadでもOllamaが使えます。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:57-08:00",
+        "seconds": 35
+      },
+      {
+        "id": "qUpsDDywJmE",
+        "kind": "short",
+        "title": "ローカルAI向けの最高のタブレットは、M5チップ搭載のiPad Pro #Shorts",
+        "description": "ローカルAI向けの最高のタブレットは、M5チップ搭載のiPad Pro。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:09-08:00",
+        "seconds": 27
+      }
+    ]
+  },
+  "best-local-ai-app-low-end-pc": {
+    "ko": [
+      {
+        "id": "ojryHJ4c6hA",
+        "kind": "short",
+        "title": "오래된 노트북에서도 로컬 AI: RAM 8GB면 충분합니다 #Shorts",
+        "description": "오래된 노트북에서도 로컬 AI: RAM 8GB면 충분합니다. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:06-08:00",
+        "seconds": 33
+      },
+      {
+        "id": "eZv_y-B2pkk",
+        "kind": "short",
+        "title": "저사양 PC 로컬 AI: Ollama + Phi-4 Mini와 컨텍스트 창 설정 #Shorts",
+        "description": "저사양 PC 로컬 AI: Ollama + Phi-4 Mini와 컨텍스트 창 설정. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 26
+      }
+    ],
+    "ja": [
+      {
+        "id": "aOjB0PD0ylg",
+        "kind": "short",
+        "title": "古いノートPCでもローカルAI：メモリ8GBで大丈夫 #Shorts",
+        "description": "古いノートPCでもローカルAI：メモリ8GBで大丈夫。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 33
+      },
+      {
+        "id": "FVcohgZ4Bj4",
+        "kind": "short",
+        "title": "低スペックPCのローカルAI：OllamaとPhi-4 Mini、コンテキスト設定のコツ #Shorts",
+        "description": "低スペックPCのローカルAI：OllamaとPhi-4 Mini、コンテキスト設定のコツ。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:10:59-08:00",
+        "seconds": 25
+      }
+    ]
+  },
+  "local-ai-on-iphone-guide": {
+    "ko": [
+      {
+        "id": "fXer3ulenhM",
+        "kind": "short",
+        "title": "아이폰에서 로컬 AI 돌리기: 15분 오프라인 테스트 #Shorts",
+        "description": "아이폰에서 로컬 AI 돌리기: 15분 오프라인 테스트. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 31
+      },
+      {
+        "id": "XAT7ysTXbIw",
+        "kind": "short",
+        "title": "아이폰 로컬 AI: 칩 이름이 아니라 RAM이 모델 크기를 정합니다 #Shorts",
+        "description": "아이폰 로컬 AI: 칩 이름이 아니라 RAM이 모델 크기를 정합니다. PromptQuorum 동영상입니다.",
+        "uploadDate": "2026-12-17T04:11:01-08:00",
+        "seconds": 29
+      }
+    ],
+    "ja": [
+      {
+        "id": "ugY6FqGyWrg",
+        "kind": "short",
+        "title": "iPhoneでローカルAI：機内モードで試す15分テスト #Shorts",
+        "description": "iPhoneでローカルAI：機内モードで試す15分テスト。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:10-08:00",
+        "seconds": 34
+      },
+      {
+        "id": "kV800sEgQ7Q",
+        "kind": "short",
+        "title": "iPhoneのローカルAI：チップ名ではなくRAMでモデルサイズが決まる #Shorts",
+        "description": "iPhoneのローカルAI：チップ名ではなくRAMでモデルサイズが決まる。PromptQuorumの動画です。",
+        "uploadDate": "2026-12-17T04:11:06-08:00",
+        "seconds": 32
+      }
+    ]
+  }
+}
