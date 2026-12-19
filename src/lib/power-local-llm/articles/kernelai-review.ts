@@ -3,7 +3,8 @@
 // Companion to: locally-ai-review, pocketpal-ai-review, private-llm-review, off-grid-ai-review
 // Sources: kernelai.app (home, models catalog, FAQ, privacy policy updated 2026-08-16, terms updated 2026-01-05), the App Store listing
 // (id6757350731, iTunes lookup API: v2.2.0, released 2026-10-15, first release 2026-01-17, seller Anes Khadiri, free, iOS 16.4+, 17+) and the
-// Google Play listing (com.kernelai.app, updated 2026-10-15; version number not readable), all checked 2026-10-24 — no hands-on testing.
+// Google Play listing (com.kernelai.app, updated 2026-10-15; version number not readable), all checked 2026-10-24 and again 2026-12-19 — no hands-on testing.
+// 2026-12-19: iOS 2.2.1 (27 Nov 2026), Google Play updated 27 Nov 2026; store privacy labels and Android description read; age rating 16+.
 // The app is free in every storefront checked (US/DE/FR/ES/JP/KR/BR), so no per-storefront price differs; only the store titles do.
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -14,17 +15,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/kernelai-review-hero-en.webp',
     title: 'KernelAI Review: Free Offline AI Chat for iPhone and Android',
     seoTitle: 'KernelAI Review: Free Offline AI Chat for iPhone & Android',
-    intro: 'KernelAI is a free app for iPhone, iPad and Android that downloads open-weight language models onto the phone and runs them there through llama.cpp, so chat keeps working without a connection once a model is stored. It has been on the App Store since January 2026 and comes from a single publisher, so this review sticks to what its website, store listings and privacy policy say, as checked on 24 October 2026.',
+    intro: 'KernelAI is a free app for iPhone, iPad and Android that downloads open-weight language models onto the phone and runs them there through llama.cpp, so chat keeps working without a connection once a model is stored. It has been on the App Store since January 2026 and comes from a single publisher, so this review sticks to what its website, store listings and privacy policy say, as checked on 19 December 2026.',
     metaDescription: 'KernelAI review: free offline AI chat for iPhone, iPad and Android with 53 downloadable open models. Documents, vision, data flow and open questions.',
     twitterDescription: 'KernelAI review: a free on-device AI chat app for iPhone, iPad and Android. Models, documents, data flow and what the sources leave unconfirmed.',
     audience: 'iPhone, iPad and Android users deciding whether to try a free app that runs open models on the phone, who need to know what it requires, what leaves the device and what the sources do not confirm.',
-    readTime: '6 min read',
+    readTime: '7 min read',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'KernelAI review',
@@ -37,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'kernelai app store',
     ],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
-    leadAnswerBlock: '**KernelAI (iOS version 2.2.0, updated 15 October 2026) is a free chat app that runs 53 downloadable open models, from 112 MB to 3.11 GB, on the phone itself.** It is closed source, so its claims rest on the developer\'s own pages. PromptQuorum has not installed or tested it; every statement here comes from [kernelai.app](https://kernelai.app), the store listings and the privacy policy.',
+    leadAnswerBlock: '**KernelAI (iOS version 2.2.1, updated 27 November 2026) is a free chat app that runs 53 downloadable open models, from 112 MB to 3.11 GB, on the phone itself.** It is closed source. PromptQuorum has not tested it; sources are [kernelai.app](https://kernelai.app), the store listings and the privacy policy.',
     quickAnswerTop: {
       en: {
         question: 'Does KernelAI really run on the phone?',
@@ -48,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Two Shortcuts actions let Siri or an automation ask the app or extract text from a document.',
           'Web search is off by default and needs your own Tavily or Exa API key.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -83,7 +84,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: iOS version 2.2.0 was released on 15 October 2026 and Google Play shows the same update date, so no stale-project warning applies.',
+          'Maintenance: iOS version 2.2.1 was released on 27 November 2026 and Google Play shows the same update date, so no stale-project warning applies.',
           'Cost: free with no account or subscription; optional tips unlock no features.',
           'Devices: iOS or iPadOS 16.4 or later, and Android 7.0 or later; the app disables models your device cannot run.',
           'Models: 53 open models from 15 labs, including Qwen, Llama, Gemma, Phi, DeepSeek and Mistral.',
@@ -92,7 +93,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'This review is based on the website, the App Store and Google Play listings and the privacy policy, checked on 24 October 2026. PromptQuorum has not installed, tested or benchmarked the app.',
+            text: 'This review is based on the website, the App Store and Google Play listings and the privacy policy, checked on 19 December 2026. PromptQuorum has not installed, tested or benchmarked the app.',
           },
         ],
       },
@@ -120,7 +121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Item: 'Privacy policy', Details: '[KernelAI privacy policy](https://kernelai.app/privacy)' },
           { Item: 'License', Details: 'Closed source; no repository found' },
         ],
-        note: 'Version reviewed: 2.2.0 on iOS, released on 15 October 2026 per the [App Store listing](https://apps.apple.com/us/app/id6757350731); the first release was on 17 January 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app) shows an update on 15 October 2026, but its version number could not be read. The store title differs by country, for example "KernelAI - Offline-KI-Chat" in Germany and "KernelAI - オフラインAIチャット" in Japan.',
+        note: 'Version reviewed: 2.2.1 on iOS, released on 27 November 2026 per the [App Store listing](https://apps.apple.com/us/app/id6757350731); the first release was on 17 January 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app) shows an update on 27 November 2026, but its version number could not be read. The store title differs by country, for example "KernelAI - Offline-KI-Chat" in Germany and "KernelAI - オフラインAIチャット" in Japan.',
       },
       requirements: {
         id: 'requirements',
@@ -134,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Item: 'App size', 'What the sources say': 'About 90 MB on iOS before any model download' },
           { Item: 'Model storage', 'What the sources say': '112 MB to 3.11 GB per model' },
           { Item: 'Memory', 'What the sources say': 'No RAM figure published; the app disables models the device cannot run' },
-          { Item: 'Age rating', 'What the sources say': '17+ on the US App Store listing' },
+          { Item: 'Age rating', 'What the sources say': '16+ on the US App Store listing' },
         ],
         note: 'The sources name no list of supported phones, so which devices can run the larger downloads is not stated.',
       },
@@ -165,7 +166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Models.** 53 catalog models filterable by provider, use case (coding, vision, thinking, large context, roleplay, web search) and size.',
           '**Documents and vision.** PDF, DOCX, CSV, Markdown and text files, plus photos, screenshots and charts with a compatible vision model.',
-          '**Voice.** Dictation uses the iPhone\'s own on-device speech recognition, and replies can be read aloud with the system voices.',
+          '**Voice.** Dictation uses the iPhone\'s own on-device speech recognition, and replies can be read aloud with the system voices. On Android, voice input needs Android 13 or later, per Google Play.',
           '**Control.** A system prompt and generation parameters per model, tokens per second, context use and the thinking output of reasoning models.',
           '**Organization.** Folders, history search, chat branching, message editing and regeneration, export, a Share Sheet entry and a Home Screen widget on iOS.',
           '**Own models.** GGUF files can be imported from Files, a URL or a server on your own network and are marked experimental.',
@@ -177,6 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Per the privacy policy (updated 16 August 2026), chats, prompts, attached files, images and transcriptions stay on the device, and the developer says it does not upload them to a server of its own.** Models are downloaded from Hugging Face, which, per the policy, sees connection data such as your IP address but not your chats.',
           'According to the policy, web search is off by default; when you turn it on with your own Tavily or Exa key, a short model-generated query goes to that provider, and the key is kept in secure device storage. Source icons load directly from the websites, which then see your IP address. In the production app, limited diagnostics go to Sentry: error type, stack trace, app version, device model, OS version, locale, memory status and sampled performance timings, with IP-based location disabled and prompts, conversations and attachments not intentionally included. The policy says this data is not used for advertising or behavioral analytics.',
+          'The developer also fills in privacy labels in both stores, and they list data types such as approximate location and search history. The policy text does not go through them one by one; see the FAQ below.',
         ],
         callouts: [
           {
@@ -199,7 +201,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What We Could Not Verify',
         items: [
           '**Hands-on quality.** PromptQuorum did not run the app, so answer quality, speed, battery use and which phones can run which models are not assessed.',
-          '**Android parity.** The sources describe iOS features such as Siri, Shortcuts, the widget and on-device dictation; which of them exist on Android is not stated.',
+          '**Android parity.** The Google Play description lists documents, vision, voice input and web search, but not Siri, Shortcuts or the widget; how the Android version behaves was not tried.',
           '**Independent checks.** The app has no source code and no third-party review of its network traffic.',
           '**Licensing limits.** The terms (updated 5 January 2026) grant a personal, non-commercial licence and say each model stays under its creator\'s own licence, so business use needs a separate check.',
         ],
@@ -230,9 +232,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Off Grid AI](/power-local-llm/off-grid-ai-review)',
-            Platforms: 'iOS, Android, macOS, Windows',
-            'Price / license': 'Freemium / MIT',
-            'Key difference': 'Open-source and also available on desktop',
+            Platforms: 'iOS, Android, macOS, Windows, Linux',
+            'Price / license': 'Freemium / MIT, AGPL (desktop)',
+            'Key difference': 'Open-source core (Pro is closed) and also on desktop',
           },
         ],
         note: 'Competitor details change often; confirm each app\'s current price, license and platforms on its own listing.',
@@ -243,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Which languages does the app support?',
-            a: 'The App Store release notes name ten app languages: English, French, German, Spanish, Russian, Brazilian Portuguese, Japanese, Korean, Traditional Chinese and Arabic, the last with a right-to-left interface. The website\'s language menu also lists Simplified Chinese and Hindi, which the store text does not name.',
+            a: 'The App Store description names ten app languages: English, French, German, Spanish, Russian, Brazilian Portuguese, Japanese, Korean, Traditional Chinese and Arabic, the last with a right-to-left interface. The website\'s language menu also lists Simplified Chinese and Hindi, which the store text does not name.',
           },
           {
             q: 'Can it use Apple\'s built-in model?',
@@ -257,22 +259,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'What happens to my data if I delete the app?',
             a: 'The policy says conversations and models live in app storage, deleting the app removes what it kept, and the developer holds no server-side copy to delete.',
           },
+          { q: 'What do the store privacy labels say?', a: 'Both labels are filled in by the developer. Apple says it has not verified its label, which lists location, search history, identifiers, usage data and diagnostics as linked to you. Google Play lists crash logs, diagnostics, device IDs, approximate location (optional), app interactions and search history (optional), no sharing with third parties and encryption in transit. The privacy policy of 16 August 2026 describes Sentry diagnostics with IP-based location switched off and says they are not tied to an identity. PromptQuorum could not check what the app sends.' },
+          { q: 'What does the Android version offer?', a: 'The Google Play description names offline chat, document chat (PDF, DOCX, CSV, Markdown and text; scanned PDFs are not supported), questions about images, GGUF import in preview, custom instructions, folders, export as Markdown or JSON without attachments and optional web search. Voice input needs Android 13 or later with a compatible speech recognizer and language pack. Siri, Shortcuts and the Home Screen widget are not mentioned for Android.' },
+          { q: 'Which model should an older phone start with?', a: 'The publisher\'s [model catalog](https://kernelai.app/models) says 18 of the 53 models are under 1 GB and suggests starting at the small end on an older iPhone; bigger files generally answer better and generate more slowly. The app checks memory and disables models that will not fit. The [terms](https://kernelai.app/terms) warn that a model can be confidently wrong.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'KernelAI is a free, account-free chat app that, by its developer\'s account, runs 53 open models entirely on iPhone, iPad and Android phones, with documents, vision and Shortcuts on top. Against that, it is closed source, comes from a single publisher, grants only a personal, non-commercial licence, and PromptQuorum could not check its quality, its Android feature set or its network behavior. It suits curious users who want a large model catalog without an account; readers who want open source can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review), and those who want a Mac version can look at [Locally AI](/power-local-llm/locally-ai-review).',
+        content: 'KernelAI is a free, account-free chat app that, by its developer\'s account, runs 53 open models entirely on iPhone, iPad and Android phones, with documents and vision, plus Shortcuts on iOS. Against that, it is closed source, comes from a single publisher, grants only a personal, non-commercial licence, and PromptQuorum could not check its quality, its behavior on Android or its network traffic; its store privacy labels list data such as approximate location and search history. It suits curious users who want a large model catalog without an account; readers who want open source can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review), and those who want a Mac version can look at [Locally AI](/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[kernelai.app](https://kernelai.app) — home page, model catalog and FAQ, checked 24 October 2026.',
+          '[kernelai.app](https://kernelai.app) — home page, model catalog and FAQ, checked 19 December 2026.',
           '[KernelAI privacy policy](https://kernelai.app/privacy) — data handling, network use and diagnostics, updated 16 August 2026.',
           '[KernelAI terms and conditions](https://kernelai.app/terms) — licence and model terms, updated 5 January 2026.',
-          '[KernelAI on the App Store](https://apps.apple.com/us/app/id6757350731) — description, version 2.2.0 and release notes, checked 24 October 2026.',
-          '[KernelAI on Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app) — listing and update date, checked 24 October 2026.',
+          '[KernelAI on the App Store](https://apps.apple.com/us/app/id6757350731) — description, version 2.2.1 and release notes, checked 19 December 2026.',
+          '[KernelAI on Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app) — listing and update date, checked 19 December 2026.',
         ],
       },
       relatedReading: {
@@ -295,7 +300,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/kernelai-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: '2026-10-24',
+      dateModified: '2026-12-19',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -338,17 +343,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/kernelai-review-hero-de.webp',
     title: 'KernelAI-Rezension: Kostenloser Offline-KI-Chat für iPhone und Android',
     seoTitle: 'KernelAI-Rezension: Offline-KI-Chat für iPhone & Android',
-    intro: 'KernelAI ist eine kostenlose App für iPhone, iPad und Android, die offene Sprachmodelle auf das Telefon lädt und dort über llama.cpp ausführt, sodass der Chat ohne Verbindung funktioniert, sobald ein Modell gespeichert ist. Sie ist seit Januar 2026 im App Store und stammt von einem einzelnen Herausgeber; diese Rezension beschränkt sich daher auf das, was Website, Store-Einträge und Datenschutzerklärung aussagen, geprüft am 24. Oktober 2026.',
+    intro: 'KernelAI ist eine kostenlose App für iPhone, iPad und Android, die offene Sprachmodelle auf das Telefon lädt und dort über llama.cpp ausführt, sodass der Chat ohne Verbindung funktioniert, sobald ein Modell gespeichert ist. Sie ist seit Januar 2026 im App Store und stammt von einem einzelnen Herausgeber; diese Rezension beschränkt sich daher auf das, was Website, Store-Einträge und Datenschutzerklärung aussagen, geprüft am 19. Dezember 2026.',
     metaDescription: 'KernelAI-Rezension: kostenloser Offline-KI-Chat für iPhone, iPad und Android mit 53 ladbaren offenen Modellen. Dokumente, Bilder und Datenfluss.',
     twitterDescription: 'KernelAI-Rezension: eine kostenlose On-Device-KI-Chat-App für iPhone, iPad und Android. Modelle, Dokumente, Datenfluss und was die Quellen offenlassen.',
     audience: 'iPhone-, iPad- und Android-Nutzer, die entscheiden wollen, ob sie eine kostenlose App ausprobieren, die offene Modelle auf dem Telefon ausführt, und wissen müssen, was sie verlangt, was das Gerät verlässt und was die Quellen nicht bestätigen.',
-    readTime: '6 Min. Lesezeit',
+    readTime: '7 Min. Lesezeit',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'KernelAI Rezension',
@@ -361,7 +366,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'kernelai app store',
     ],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
-    leadAnswerBlock: '**KernelAI (iOS-Version 2.2.0, aktualisiert am 15. Oktober 2026) ist eine kostenlose Chat-App, die 53 ladbare offene Modelle von 112 MB bis 3,11 GB direkt auf dem Telefon ausführt.** Sie ist nicht quelloffen; ihre Aussagen stützen sich daher auf die eigenen Seiten des Entwicklers. PromptQuorum hat sie weder installiert noch getestet; jede Angabe stammt von [kernelai.app](https://kernelai.app), aus den Store-Einträgen und der Datenschutzerklärung.',
+    leadAnswerBlock: '**KernelAI (iOS-Version 2.2.1, Stand 27. November 2026) ist eine kostenlose Chat-App, die 53 ladbare offene Modelle von 112 MB bis 3,11 GB direkt auf dem Telefon ausführt.** Sie ist nicht quelloffen. PromptQuorum hat sie nicht getestet; Quellen sind [kernelai.app](https://kernelai.app), die Store-Einträge und die Datenschutzerklärung.',
     quickAnswerTop: {
       de: {
         question: 'Läuft KernelAI wirklich auf dem Telefon?',
@@ -372,7 +377,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Zwei Kurzbefehl-Aktionen erlauben es Siri oder einer Automation, die App zu fragen oder Text aus einem Dokument zu extrahieren.',
           'Die Websuche ist standardmäßig aus und braucht Ihren eigenen Tavily- oder Exa-API-Schlüssel.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -407,7 +412,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Die iOS-Version 2.2.0 erschien am 15. Oktober 2026, und Google Play zeigt dasselbe Update-Datum; ein Warnhinweis für veraltete Projekte entfällt daher.',
+          'Pflege: Die iOS-Version 2.2.1 erschien am 27. November 2026, und Google Play zeigt dasselbe Update-Datum; ein Warnhinweis für veraltete Projekte entfällt daher.',
           'Kosten: kostenlos ohne Konto und Abo; optionale Trinkgelder schalten keine Funktionen frei.',
           'Geräte: iOS oder iPadOS 16.4 oder neuer sowie Android 7.0 oder neuer; die App sperrt Modelle, die Ihr Gerät nicht ausführen kann.',
           'Modelle: 53 offene Modelle von 15 Labors, darunter Qwen, Llama, Gemma, Phi, DeepSeek und Mistral.',
@@ -416,7 +421,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Diese Rezension basiert auf der Website, den Einträgen im App Store und bei Google Play sowie der Datenschutzerklärung, geprüft am 24. Oktober 2026. PromptQuorum hat die App weder installiert noch getestet oder einem Benchmark unterzogen.',
+            text: 'Diese Rezension basiert auf der Website, den Einträgen im App Store und bei Google Play sowie der Datenschutzerklärung, geprüft am 19. Dezember 2026. PromptQuorum hat die App weder installiert noch getestet oder einem Benchmark unterzogen.',
           },
         ],
       },
@@ -444,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Punkt: 'Datenschutzerklärung', Details: '[Datenschutzerklärung von KernelAI](https://kernelai.app/privacy)' },
           { Punkt: 'Lizenz', Details: 'Closed Source; kein Repository gefunden' },
         ],
-        note: 'Geprüfte Version: 2.2.0 unter iOS, laut [App-Store-Eintrag](https://apps.apple.com/us/app/id6757350731) am 15. Oktober 2026 veröffentlicht; die Erstveröffentlichung war am 17. Januar 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=de) zeigt ein Update vom 15. Oktober 2026, die Versionsnummer ließ sich jedoch nicht auslesen. Der Store-Titel unterscheidet sich je nach Land, etwa „KernelAI - Offline-KI-Chat“ in Deutschland und „KernelAI - オフラインAIチャット“ in Japan.',
+        note: 'Geprüfte Version: 2.2.1 unter iOS, laut [App-Store-Eintrag](https://apps.apple.com/us/app/id6757350731) am 27. November 2026 veröffentlicht; die Erstveröffentlichung war am 17. Januar 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=de) zeigt ein Update vom 27. November 2026, die Versionsnummer ließ sich jedoch nicht auslesen. Der Store-Titel unterscheidet sich je nach Land, etwa „KernelAI - Offline-KI-Chat“ in Deutschland und „KernelAI - オフラインAIチャット“ in Japan.',
       },
       requirements: {
         id: 'requirements',
@@ -458,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Punkt: 'App-Größe', 'Laut Quellen': 'Etwa 90 MB unter iOS vor jedem Modell-Download' },
           { Punkt: 'Modellspeicher', 'Laut Quellen': '112 MB bis 3,11 GB je Modell' },
           { Punkt: 'Arbeitsspeicher', 'Laut Quellen': 'Kein RAM-Wert genannt; die App sperrt Modelle, die das Gerät nicht ausführen kann' },
-          { Punkt: 'Altersfreigabe', 'Laut Quellen': '17+ laut US-App-Store-Eintrag' },
+          { Punkt: 'Altersfreigabe', 'Laut Quellen': '16+ laut US-App-Store-Eintrag' },
         ],
         note: 'Die Quellen nennen keine Liste unterstützter Telefone; welche Geräte die größeren Downloads ausführen können, ist daher nicht angegeben.',
       },
@@ -501,7 +506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modelle.** 53 Katalogmodelle, filterbar nach Anbieter, Einsatzzweck (Coding, Vision, Denken, großer Kontext, Rollenspiel, Websuche) und Größe.',
           '**Dokumente und Vision.** PDF-, DOCX-, CSV-, Markdown- und Textdateien sowie Fotos, Screenshots und Diagramme mit einem kompatiblen Vision-Modell.',
-          '**Sprache.** Die Diktierfunktion nutzt die geräteeigene Spracherkennung des iPhones, und Antworten lassen sich mit den Systemstimmen vorlesen.',
+          '**Sprache.** Die Diktierfunktion nutzt die geräteeigene Spracherkennung des iPhones, und Antworten lassen sich mit den Systemstimmen vorlesen. Unter Android braucht die Spracheingabe laut Google Play Android 13 oder neuer.',
           '**Steuerung.** Ein System-Prompt und Generierungsparameter je Modell, Tokens pro Sekunde, Kontextnutzung und die Denkausgabe von Reasoning-Modellen.',
           '**Organisation.** Ordner, Verlaufssuche, Verzweigen von Chats, Bearbeiten und Neu-Generieren von Nachrichten, Export, ein Eintrag im Teilen-Menü und ein Home-Bildschirm-Widget unter iOS.',
           '**Eigene Modelle.** GGUF-Dateien lassen sich aus Dateien, per URL oder von einem Server im eigenen Netzwerk importieren und sind als experimentell gekennzeichnet.',
@@ -513,6 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Laut Datenschutzerklärung (Stand 16. August 2026) bleiben Chats, Prompts, angehängte Dateien, Bilder und Transkriptionen auf dem Gerät, und der Entwickler sagt, er lade sie nicht auf einen eigenen Server hoch.** Modelle werden von Hugging Face geladen, das laut Erklärung Verbindungsdaten wie Ihre IP-Adresse sieht, nicht aber Ihre Chats.',
           'Laut Erklärung ist die Websuche standardmäßig aus; schalten Sie sie mit Ihrem eigenen Tavily- oder Exa-Schlüssel ein, geht eine kurze, vom Modell erzeugte Anfrage an diesen Anbieter, und der Schlüssel liegt im sicheren Gerätespeicher. Quellensymbole werden direkt von den Websites geladen, die dann Ihre IP-Adresse sehen. In der Produktiv-App gehen begrenzte Diagnosedaten an Sentry: Fehlertyp, Stack-Trace, App-Version, Gerätemodell, OS-Version, Sprache, Speicherstatus und stichprobenartige Leistungsmessungen; die IP-basierte Standortermittlung ist deaktiviert, und Prompts, Gespräche und Anhänge sind nicht absichtlich enthalten. Laut Erklärung werden diese Daten nicht für Werbung oder Verhaltensanalysen genutzt.',
+          'Der Entwickler füllt außerdem in beiden Stores Datenschutzangaben aus. Darin stehen Datenarten wie ungefährer Standort und Suchverlauf. Der Text der Datenschutzerklärung geht nicht Punkt für Punkt darauf ein; Näheres in den häufigen Fragen unten.',
         ],
         callouts: [
           {
@@ -535,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was wir nicht überprüfen konnten',
         items: [
           '**Praxisqualität.** PromptQuorum hat die App nicht ausgeführt; Antwortqualität, Geschwindigkeit, Akkuverbrauch und welche Telefone welche Modelle ausführen, sind daher nicht bewertet.',
-          '**Android-Gleichstand.** Die Quellen beschreiben iOS-Funktionen wie Siri, Kurzbefehle, das Widget und die Diktierfunktion auf dem Gerät; welche davon es unter Android gibt, ist nicht angegeben.',
+          '**Android-Gleichstand.** Die Beschreibung bei Google Play nennt Dokumente, Vision, Spracheingabe und Websuche, aber weder Siri noch Kurzbefehle oder das Widget; wie sich die Android-Version verhält, wurde nicht ausprobiert.',
           '**Unabhängige Prüfungen.** Die App hat keinen Quellcode und keine unabhängige Prüfung ihres Netzwerkverkehrs.',
           '**Lizenzgrenzen.** Die Nutzungsbedingungen (Stand 5. Januar 2026) gewähren eine persönliche, nicht kommerzielle Lizenz und besagen, dass jedes Modell unter der Lizenz seines Urhebers bleibt; für geschäftliche Nutzung ist daher eine gesonderte Prüfung nötig.',
         ],
@@ -566,9 +572,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Off Grid AI](/de/power-local-llm/off-grid-ai-review)',
-            Plattformen: 'iOS, Android, macOS, Windows',
-            'Preis / Lizenz': 'Freemium / MIT',
-            'Wichtigster Unterschied': 'Quelloffen und auch für den Desktop verfügbar',
+            Plattformen: 'iOS, Android, macOS, Windows, Linux',
+            'Preis / Lizenz': 'Freemium / MIT, AGPL (Desktop)',
+            'Wichtigster Unterschied': 'Quelloffener Kern (Pro nicht offen), auch für Desktop',
           },
         ],
         note: 'Details der Mitbewerber ändern sich häufig; prüfen Sie aktuellen Preis, Lizenz und Plattformen im jeweiligen Eintrag.',
@@ -579,7 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Welche Sprachen unterstützt die App?',
-            a: 'Die Versionshinweise im App Store nennen zehn App-Sprachen: Englisch, Französisch, Deutsch, Spanisch, Russisch, brasilianisches Portugiesisch, Japanisch, Koreanisch, traditionelles Chinesisch und Arabisch, Letzteres mit Oberfläche von rechts nach links. Das Sprachmenü der Website führt zusätzlich vereinfachtes Chinesisch und Hindi auf, die der Store-Text nicht nennt.',
+            a: 'Die Beschreibung im App Store nennt zehn App-Sprachen: Englisch, Französisch, Deutsch, Spanisch, Russisch, brasilianisches Portugiesisch, Japanisch, Koreanisch, traditionelles Chinesisch und Arabisch, Letzteres mit Oberfläche von rechts nach links. Das Sprachmenü der Website führt zusätzlich vereinfachtes Chinesisch und Hindi auf, die der Store-Text nicht nennt.',
           },
           {
             q: 'Kann sie Apples integriertes Modell nutzen?',
@@ -593,22 +599,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Was geschieht mit meinen Daten, wenn ich die App lösche?',
             a: 'Laut Erklärung liegen Gespräche und Modelle im App-Speicher, das Löschen der App entfernt, was sie gespeichert hat, und der Entwickler hält keine serverseitige Kopie, die zu löschen wäre.',
           },
+          { q: 'Was steht in den Datenschutzangaben der Stores?', a: 'Beide Angaben stammen vom Entwickler. Apple erklärt, sie nicht geprüft zu haben; dort gelten Standort, Suchverlauf, Kennungen, Nutzungsdaten und Diagnosedaten als mit Ihnen verknüpft. Google Play nennt Absturzprotokolle, Diagnosedaten, Geräte-IDs, ungefähren Standort (optional), App-Interaktionen und Suchverlauf (optional), keine Weitergabe an Dritte und verschlüsselte Übertragung. Die Datenschutzerklärung vom 16. August 2026 beschreibt Diagnosedaten an Sentry bei abgeschalteter IP-Standortermittlung, die keiner Identität zugeordnet seien. PromptQuorum konnte nicht prüfen, was die App sendet.' },
+          { q: 'Was bietet die Android-Version?', a: 'Die Beschreibung bei Google Play nennt Offline-Chat, Chat mit Dokumenten (PDF, DOCX, CSV, Markdown und Text; gescannte PDFs werden nicht unterstützt), Fragen zu Bildern, GGUF-Import als Vorschaufunktion, eigene Anweisungen, Ordner, Export als Markdown oder JSON ohne Anhänge und optionale Websuche. Die Spracheingabe braucht Android 13 oder neuer mit kompatibler Spracherkennung und Sprachpaket. Siri, Kurzbefehle und das Widget werden für Android nicht genannt.' },
+          { q: 'Mit welchem Modell sollte ein älteres Telefon beginnen?', a: 'Laut [Modellkatalog](https://kernelai.app/models) des Herausgebers sind 18 der 53 Modelle kleiner als 1 GB; auf einem älteren iPhone empfiehlt er den Einstieg bei den kleinen. Größere Dateien antworten meist besser und erzeugen Text langsamer. Die App prüft den Arbeitsspeicher und sperrt Modelle, die nicht passen. Die [Nutzungsbedingungen](https://kernelai.app/terms) warnen, dass ein Modell überzeugt falsch liegen kann.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
-        content: 'KernelAI ist eine kostenlose Chat-App ohne Konto, die nach Darstellung ihres Entwicklers 53 offene Modelle vollständig auf iPhone, iPad und Android-Telefonen ausführt, dazu mit Dokumenten, Vision und Kurzbefehlen. Dagegen spricht: Sie ist nicht quelloffen, stammt von einem einzelnen Herausgeber, gewährt nur eine persönliche, nicht kommerzielle Lizenz, und PromptQuorum konnte weder Qualität noch Android-Funktionsumfang noch Netzwerkverhalten überprüfen. Sie passt zu neugierigen Nutzern, die einen großen Modellkatalog ohne Konto wollen; wer offenen Quellcode möchte, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen, und wer eine Mac-Version sucht, [Locally AI](/de/power-local-llm/locally-ai-review).',
+        content: 'KernelAI ist eine kostenlose Chat-App ohne Konto, die nach Darstellung ihres Entwicklers 53 offene Modelle vollständig auf iPhone, iPad und Android-Telefonen ausführt, dazu mit Dokumenten und Vision, unter iOS außerdem mit Kurzbefehlen. Dagegen spricht: Sie ist nicht quelloffen, stammt von einem einzelnen Herausgeber, gewährt nur eine persönliche, nicht kommerzielle Lizenz, und PromptQuorum konnte weder Qualität noch Verhalten unter Android noch Netzwerkverkehr überprüfen; die Datenschutzangaben in den Stores nennen Daten wie ungefähren Standort und Suchverlauf. Sie passt zu neugierigen Nutzern, die einen großen Modellkatalog ohne Konto wollen; wer offenen Quellcode möchte, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen, und wer eine Mac-Version sucht, [Locally AI](/de/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[kernelai.app](https://kernelai.app) — Startseite, Modellkatalog und FAQ, geprüft am 24. Oktober 2026.',
+          '[kernelai.app](https://kernelai.app) — Startseite, Modellkatalog und FAQ, geprüft am 19. Dezember 2026.',
           '[Datenschutzerklärung von KernelAI](https://kernelai.app/privacy) — Datenverarbeitung, Netzwerknutzung und Diagnosen, Stand 16. August 2026.',
           '[Nutzungsbedingungen von KernelAI](https://kernelai.app/terms) — Lizenz und Modellbedingungen, Stand 5. Januar 2026.',
-          '[KernelAI im App Store](https://apps.apple.com/us/app/id6757350731) — Beschreibung, Version 2.2.0 und Versionshinweise, geprüft am 24. Oktober 2026.',
-          '[KernelAI bei Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=de) — Eintrag und Update-Datum, geprüft am 24. Oktober 2026.',
+          '[KernelAI im App Store](https://apps.apple.com/us/app/id6757350731) — Beschreibung, Version 2.2.1 und Versionshinweise, geprüft am 19. Dezember 2026.',
+          '[KernelAI bei Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=de) — Eintrag und Update-Datum, geprüft am 19. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -628,17 +637,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/kernelai-review-hero-es.webp',
     title: 'Reseña de KernelAI: chat de IA sin conexión gratis para iPhone y Android',
     seoTitle: 'Reseña de KernelAI: chat de IA offline, iPhone y Android',
-    intro: 'KernelAI es una app gratuita para iPhone, iPad y Android que descarga modelos de lenguaje abiertos al teléfono y los ejecuta ahí mediante llama.cpp, de modo que el chat sigue funcionando sin conexión una vez guardado un modelo. Está en la App Store desde enero de 2026 y procede de un único editor, así que esta reseña se limita a lo que dicen su sitio web, sus fichas de las tiendas y su política de privacidad, consultados el 24 de octubre de 2026.',
+    intro: 'KernelAI es una app gratuita para iPhone, iPad y Android que descarga modelos de lenguaje abiertos al teléfono y los ejecuta ahí mediante llama.cpp, de modo que el chat sigue funcionando sin conexión una vez guardado un modelo. Está en la App Store desde enero de 2026 y procede de un único editor, así que esta reseña se limita a lo que dicen su sitio web, sus fichas de las tiendas y su política de privacidad, consultados el 19 de diciembre de 2026.',
     metaDescription: 'Reseña de KernelAI: chat de IA sin conexión gratis para iPhone, iPad y Android con 53 modelos abiertos descargables. Documentos, visión, flujo de datos.',
     twitterDescription: 'Reseña de KernelAI: app gratuita de chat con IA en el dispositivo para iPhone, iPad y Android. Modelos, documentos, flujo de datos y dudas abiertas.',
     audience: 'Usuarios de iPhone, iPad y Android que deciden si probar una app gratuita que ejecuta modelos abiertos en el teléfono y necesitan saber qué requiere, qué sale del dispositivo y qué no confirman las fuentes.',
-    readTime: '6 min de lectura',
+    readTime: '7 min de lectura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'reseña de KernelAI',
@@ -651,7 +660,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'kernelai app store',
     ],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
-    leadAnswerBlock: '**KernelAI (versión 2.2.0 en iOS, actualizada el 15 de octubre de 2026) es una app de chat gratuita que ejecuta en el propio teléfono 53 modelos abiertos descargables, de 112 MB a 3,11 GB.** Es de código cerrado, así que sus afirmaciones se apoyan en las páginas del propio desarrollador. PromptQuorum no la ha instalado ni probado; todo lo que se dice aquí procede de [kernelai.app](https://kernelai.app), las fichas de las tiendas y la política de privacidad.',
+    leadAnswerBlock: '**KernelAI (versión 2.2.1 en iOS, del 27 de noviembre de 2026) es una app de chat gratuita que ejecuta en el teléfono 53 modelos abiertos descargables, de 112 MB a 3,11 GB.** Es de código cerrado. PromptQuorum no la ha probado; fuentes: [kernelai.app](https://kernelai.app), tiendas y política de privacidad.',
     quickAnswerTop: {
       es: {
         question: '¿KernelAI se ejecuta de verdad en el teléfono?',
@@ -662,7 +671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Dos acciones de Atajos permiten que Siri o una automatización consulten la app o extraigan texto de un documento.',
           'La búsqueda web viene desactivada y requiere tu propia clave de API de Tavily o Exa.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -697,7 +706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: la versión 2.2.0 de iOS salió el 15 de octubre de 2026 y Google Play muestra la misma fecha de actualización, así que no se aplica la advertencia de proyecto abandonado.',
+          'Mantenimiento: la versión 2.2.1 de iOS salió el 27 de noviembre de 2026 y Google Play muestra la misma fecha de actualización, así que no se aplica la advertencia de proyecto abandonado.',
           'Coste: gratuita, sin cuenta ni suscripción; las propinas opcionales no desbloquean funciones.',
           'Dispositivos: iOS o iPadOS 16.4 o posterior y Android 7.0 o posterior; la app desactiva los modelos que tu dispositivo no puede ejecutar.',
           'Modelos: 53 modelos abiertos de 15 laboratorios, entre ellos Qwen, Llama, Gemma, Phi, DeepSeek y Mistral.',
@@ -706,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta reseña se basa en el sitio web, las fichas de la App Store y Google Play y la política de privacidad, consultados el 24 de octubre de 2026. PromptQuorum no ha instalado, probado ni medido la app.',
+            text: 'Esta reseña se basa en el sitio web, las fichas de la App Store y Google Play y la política de privacidad, consultados el 19 de diciembre de 2026. PromptQuorum no ha instalado, probado ni medido la app.',
           },
         ],
       },
@@ -734,7 +743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Elemento: 'Política de privacidad', Detalles: '[Política de privacidad de KernelAI](https://kernelai.app/privacy)' },
           { Elemento: 'Licencia', Detalles: 'Código cerrado; no se encontró repositorio' },
         ],
-        note: 'Versión revisada: 2.2.0 en iOS, publicada el 15 de octubre de 2026 según la [ficha de la App Store](https://apps.apple.com/us/app/id6757350731); el primer lanzamiento fue el 17 de enero de 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=es) muestra una actualización del 15 de octubre de 2026, pero no se pudo leer su número de versión. El título en la tienda cambia según el país, por ejemplo «KernelAI - Offline-KI-Chat» en Alemania y «KernelAI - オフラインAIチャット» en Japón.',
+        note: 'Versión revisada: 2.2.1 en iOS, publicada el 27 de noviembre de 2026 según la [ficha de la App Store](https://apps.apple.com/us/app/id6757350731); el primer lanzamiento fue el 17 de enero de 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=es) muestra una actualización del 27 de noviembre de 2026, pero no se pudo leer su número de versión. El título en la tienda cambia según el país, por ejemplo «KernelAI - Offline-KI-Chat» en Alemania y «KernelAI - オフラインAIチャット» en Japón.',
       },
       requirements: {
         id: 'requirements',
@@ -748,7 +757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Elemento: 'Tamaño de la app', 'Lo que dicen las fuentes': 'Unos 90 MB en iOS antes de descargar ningún modelo' },
           { Elemento: 'Almacenamiento de modelos', 'Lo que dicen las fuentes': 'De 112 MB a 3,11 GB por modelo' },
           { Elemento: 'Memoria', 'Lo que dicen las fuentes': 'Sin cifra de RAM; la app desactiva los modelos que el dispositivo no puede ejecutar' },
-          { Elemento: 'Clasificación por edad', 'Lo que dicen las fuentes': '17+ en la ficha de la App Store de EE. UU.' },
+          { Elemento: 'Clasificación por edad', 'Lo que dicen las fuentes': '16+ en la ficha de la App Store de EE. UU.' },
         ],
         note: 'Las fuentes no incluyen una lista de teléfonos compatibles, así que no se indica qué dispositivos pueden ejecutar las descargas más grandes.',
       },
@@ -782,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modelos.** 53 modelos de catálogo que se filtran por proveedor, uso (programación, visión, razonamiento, contexto largo, juego de rol, búsqueda web) y tamaño.',
           '**Documentos y visión.** Archivos PDF, DOCX, CSV, Markdown y de texto, además de fotos, capturas y gráficos con un modelo de visión compatible.',
-          '**Voz.** El dictado usa el reconocimiento de voz del propio iPhone en el dispositivo, y las respuestas pueden leerse en voz alta con las voces del sistema.',
+          '**Voz.** El dictado usa el reconocimiento de voz del propio iPhone en el dispositivo, y las respuestas pueden leerse en voz alta con las voces del sistema. En Android, la entrada por voz requiere Android 13 o posterior, según Google Play.',
           '**Control.** Un prompt de sistema y parámetros de generación por modelo, tokens por segundo, uso de contexto y la salida de razonamiento de los modelos que razonan.',
           '**Organización.** Carpetas, búsqueda en el historial, ramificación de chats, edición y regeneración de mensajes, exportación, una entrada en el menú Compartir y un widget de pantalla de inicio en iOS.',
           '**Modelos propios.** Los archivos GGUF se pueden importar desde Archivos, una URL o un servidor de tu propia red y llevan la etiqueta de experimental.',
@@ -794,6 +803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Según la política de privacidad (actualizada el 16 de agosto de 2026), los chats, prompts, archivos adjuntos, imágenes y transcripciones permanecen en el dispositivo, y el desarrollador afirma que no los sube a un servidor propio.** Los modelos se descargan de Hugging Face, que, según la política, ve datos de conexión como tu dirección IP, pero no tus chats.',
           'Según la política, la búsqueda web viene desactivada; si la activas con tu propia clave de Tavily o Exa, una consulta corta generada por el modelo va a ese proveedor, y la clave se guarda en el almacenamiento seguro del dispositivo. Los iconos de las fuentes se cargan directamente desde los sitios web, que entonces ven tu dirección IP. En la app de producción se envían diagnósticos limitados a Sentry: tipo de error, traza de pila, versión de la app, modelo del dispositivo, versión del sistema, idioma, estado de la memoria y mediciones de rendimiento por muestreo; la ubicación basada en IP está desactivada y los prompts, conversaciones y adjuntos no se incluyen de forma intencionada. La política dice que estos datos no se usan para publicidad ni para análisis de comportamiento.',
+          'El desarrollador también rellena las etiquetas de privacidad de ambas tiendas, que mencionan datos como la ubicación aproximada y el historial de búsqueda. El texto de la política no las repasa una por una; consulta las preguntas frecuentes.',
         ],
         callouts: [
           {
@@ -816,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lo que no pudimos verificar',
         items: [
           '**Calidad en uso real.** PromptQuorum no ejecutó la app, así que no se evalúan la calidad de las respuestas, la velocidad, el consumo de batería ni qué teléfonos pueden ejecutar qué modelos.',
-          '**Paridad en Android.** Las fuentes describen funciones de iOS como Siri, Atajos, el widget y el dictado en el dispositivo; no se indica cuáles existen en Android.',
+          '**Paridad en Android.** La descripción de Google Play enumera documentos, visión, entrada por voz y búsqueda web, pero no Siri, Atajos ni el widget; no se ha probado cómo se comporta la versión de Android.',
           '**Comprobaciones independientes.** La app no tiene código fuente ni una revisión independiente de su tráfico de red.',
           '**Límites de licencia.** Los términos (actualizados el 5 de enero de 2026) otorgan una licencia personal y no comercial y dicen que cada modelo sigue bajo la licencia de su creador, por lo que el uso empresarial requiere una comprobación aparte.',
         ],
@@ -847,9 +857,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Off Grid AI](/es/power-local-llm/off-grid-ai-review)',
-            Plataformas: 'iOS, Android, macOS, Windows',
-            'Precio / licencia': 'Freemium / MIT',
-            'Diferencia clave': 'De código abierto y disponible también en escritorio',
+            Plataformas: 'iOS, Android, macOS, Windows, Linux',
+            'Precio / licencia': 'Freemium / MIT, AGPL (escritorio)',
+            'Diferencia clave': 'Núcleo abierto (Pro cerrado) y también en escritorio',
           },
         ],
         note: 'Los detalles de los competidores cambian a menudo; confirma el precio, la licencia y las plataformas actuales en la ficha de cada app.',
@@ -860,7 +870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Qué idiomas admite la app?',
-            a: 'Las notas de versión de la App Store nombran diez idiomas de la app: inglés, francés, alemán, español, ruso, portugués de Brasil, japonés, coreano, chino tradicional y árabe, este último con interfaz de derecha a izquierda. El menú de idiomas del sitio web añade chino simplificado e hindi, que el texto de la tienda no nombra.',
+            a: 'La descripción de la App Store nombra diez idiomas de la app: inglés, francés, alemán, español, ruso, portugués de Brasil, japonés, coreano, chino tradicional y árabe, este último con interfaz de derecha a izquierda. El menú de idiomas del sitio web añade chino simplificado e hindi, que el texto de la tienda no nombra.',
           },
           {
             q: '¿Puede usar el modelo integrado de Apple?',
@@ -874,22 +884,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Qué pasa con mis datos si borro la app?',
             a: 'La política dice que las conversaciones y los modelos viven en el almacenamiento de la app, que borrarla elimina lo que guardó y que el desarrollador no tiene ninguna copia en servidor que borrar.',
           },
+          { q: '¿Qué dicen las etiquetas de privacidad de las tiendas?', a: 'Ambas las rellena el desarrollador. Apple indica que no ha verificado la suya, que señala ubicación, historial de búsqueda, identificadores, datos de uso y diagnósticos como vinculados a ti. Google Play enumera registros de fallos, diagnósticos, identificadores del dispositivo, ubicación aproximada (opcional), interacciones con la app e historial de búsqueda (opcional), sin compartir con terceros y con cifrado en tránsito. La política del 16 de agosto de 2026 describe diagnósticos enviados a Sentry, con la ubicación por IP desactivada y sin vincularlos a una identidad. PromptQuorum no pudo comprobar qué envía la app.' },
+          { q: '¿Qué ofrece la versión de Android?', a: 'La descripción de Google Play menciona chat sin conexión, chat con documentos (PDF, DOCX, CSV, Markdown y texto; no admite PDF escaneados), preguntas sobre imágenes, importación de GGUF en fase preliminar, instrucciones personalizadas, carpetas, exportación en Markdown o JSON sin adjuntos y búsqueda web opcional. La entrada por voz requiere Android 13 o posterior con un reconocedor de voz y un paquete de idioma compatibles. No menciona Siri, Atajos ni el widget para Android.' },
+          { q: '¿Con qué modelo conviene empezar en un teléfono antiguo?', a: 'El [catálogo de modelos](https://kernelai.app/models) del editor indica que 18 de los 53 pesan menos de 1 GB y sugiere empezar por los pequeños en un iPhone antiguo; los archivos grandes suelen responder mejor y generar más despacio. La app comprueba la memoria y desactiva los modelos que no caben. Los [términos](https://kernelai.app/terms) advierten que un modelo puede equivocarse con total seguridad.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
-        content: 'KernelAI es una app de chat gratuita y sin cuenta que, según su desarrollador, ejecuta 53 modelos abiertos por completo en iPhone, iPad y teléfonos Android, con documentos, visión y Atajos además. En contra, es de código cerrado, procede de un único editor, solo concede una licencia personal y no comercial, y PromptQuorum no pudo comprobar su calidad, su conjunto de funciones en Android ni su comportamiento de red. Encaja con usuarios curiosos que quieren un gran catálogo de modelos sin cuenta; quien prefiera código abierto puede comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), y quien busque una versión para Mac puede mirar [Locally AI](/es/power-local-llm/locally-ai-review).',
+        content: 'KernelAI es una app de chat gratuita y sin cuenta que, según su desarrollador, ejecuta 53 modelos abiertos por completo en iPhone, iPad y teléfonos Android, con documentos y visión, además de Atajos en iOS. En contra, es de código cerrado, procede de un único editor, solo concede una licencia personal y no comercial, y PromptQuorum no pudo comprobar su calidad, su comportamiento en Android ni su tráfico de red; sus etiquetas de privacidad en las tiendas citan datos como la ubicación aproximada y el historial de búsqueda. Encaja con usuarios curiosos que quieren un gran catálogo de modelos sin cuenta; quien prefiera código abierto puede comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), y quien busque una versión para Mac puede mirar [Locally AI](/es/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[kernelai.app](https://kernelai.app) — página de inicio, catálogo de modelos y preguntas frecuentes, consultados el 24 de octubre de 2026.',
+          '[kernelai.app](https://kernelai.app) — página de inicio, catálogo de modelos y preguntas frecuentes, consultados el 19 de diciembre de 2026.',
           '[Política de privacidad de KernelAI](https://kernelai.app/privacy) — tratamiento de datos, uso de la red y diagnósticos, actualizada el 16 de agosto de 2026.',
           '[Términos y condiciones de KernelAI](https://kernelai.app/terms) — licencia y términos de los modelos, actualizados el 5 de enero de 2026.',
-          '[KernelAI en la App Store](https://apps.apple.com/us/app/id6757350731) — descripción, versión 2.2.0 y notas de versión, consultadas el 24 de octubre de 2026.',
-          '[KernelAI en Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=es) — ficha y fecha de actualización, consultadas el 24 de octubre de 2026.',
+          '[KernelAI en la App Store](https://apps.apple.com/us/app/id6757350731) — descripción, versión 2.2.1 y notas de versión, consultadas el 19 de diciembre de 2026.',
+          '[KernelAI en Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=es) — ficha y fecha de actualización, consultadas el 19 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -909,17 +922,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/kernelai-review-hero-fr.webp',
     title: 'Test de KernelAI : chat IA gratuit hors ligne pour iPhone et Android',
     seoTitle: 'Test de KernelAI : chat IA hors ligne, iPhone et Android',
-    intro: 'KernelAI est une application gratuite pour iPhone, iPad et Android qui télécharge des modèles de langage ouverts sur le téléphone et les exécute sur place via llama.cpp, de sorte que le chat continue de fonctionner sans connexion dès qu\'un modèle est stocké. Elle est sur l\'App Store depuis janvier 2026 et provient d\'un éditeur unique ; ce test se limite donc à ce que disent son site web, ses fiches de boutique et sa politique de confidentialité, consultés le 24 octobre 2026.',
+    intro: 'KernelAI est une application gratuite pour iPhone, iPad et Android qui télécharge des modèles de langage ouverts sur le téléphone et les exécute sur place via llama.cpp, de sorte que le chat continue de fonctionner sans connexion dès qu\'un modèle est stocké. Elle est sur l\'App Store depuis janvier 2026 et provient d\'un éditeur unique ; ce test se limite donc à ce que disent son site web, ses fiches de boutique et sa politique de confidentialité, consultés le 19 décembre 2026.',
     metaDescription: 'Test de KernelAI : chat IA gratuit hors ligne pour iPhone, iPad et Android avec 53 modèles ouverts téléchargeables. Documents, vision, flux de données.',
     twitterDescription: 'Test de KernelAI : application gratuite de chat IA sur l\'appareil pour iPhone, iPad et Android. Modèles, documents, flux de données et zones d\'ombre.',
     audience: 'Utilisateurs d\'iPhone, d\'iPad et d\'Android qui hésitent à essayer une application gratuite exécutant des modèles ouverts sur le téléphone et veulent savoir ce qu\'elle exige, ce qui quitte l\'appareil et ce que les sources ne confirment pas.',
-    readTime: '6 min de lecture',
+    readTime: '7 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'test de KernelAI',
@@ -932,7 +945,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'kernelai app store',
     ],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
-    leadAnswerBlock: '**KernelAI (version 2.2.0 sur iOS, mise à jour le 15 octobre 2026) est une application de chat gratuite qui exécute sur le téléphone lui-même 53 modèles ouverts téléchargeables, de 112 Mo à 3,11 Go.** Elle est à code fermé ; ses affirmations reposent donc sur les pages de son développeur. PromptQuorum ne l\'a ni installée ni testée ; tout ce qui suit provient de [kernelai.app](https://kernelai.app), des fiches de boutique et de la politique de confidentialité.',
+    leadAnswerBlock: '**KernelAI (version 2.2.1 sur iOS, du 27 novembre 2026) est une application de chat gratuite qui exécute sur le téléphone 53 modèles ouverts téléchargeables, de 112 Mo à 3,11 Go.** Son code est fermé. Non testée par PromptQuorum ; sources : [kernelai.app](https://kernelai.app), boutiques et politique de confidentialité.',
     quickAnswerTop: {
       fr: {
         question: 'KernelAI fonctionne-t-elle vraiment sur le téléphone ?',
@@ -943,7 +956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Deux actions Raccourcis permettent à Siri ou à une automatisation d\'interroger l\'application ou d\'extraire le texte d\'un document.',
           'La recherche web est désactivée par défaut et exige votre propre clé d\'API Tavily ou Exa.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -978,7 +991,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : la version 2.2.0 pour iOS est sortie le 15 octobre 2026 et Google Play affiche la même date de mise à jour ; aucun avertissement de projet abandonné ne s\'applique.',
+          'Maintenance : la version 2.2.1 pour iOS est sortie le 27 novembre 2026 et Google Play affiche la même date de mise à jour ; aucun avertissement de projet abandonné ne s\'applique.',
           'Coût : gratuite, sans compte ni abonnement ; les pourboires facultatifs ne débloquent aucune fonction.',
           'Appareils : iOS ou iPadOS 16.4 ou ultérieur, et Android 7.0 ou ultérieur ; l\'application désactive les modèles que votre appareil ne peut pas exécuter.',
           'Modèles : 53 modèles ouverts issus de 15 laboratoires, dont Qwen, Llama, Gemma, Phi, DeepSeek et Mistral.',
@@ -987,7 +1000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Ce test s\'appuie sur le site web, les fiches de l\'App Store et de Google Play et la politique de confidentialité, consultés le 24 octobre 2026. PromptQuorum n\'a ni installé, ni testé, ni évalué l\'application.',
+            text: 'Ce test s\'appuie sur le site web, les fiches de l\'App Store et de Google Play et la politique de confidentialité, consultés le 19 décembre 2026. PromptQuorum n\'a ni installé, ni testé, ni évalué l\'application.',
           },
         ],
       },
@@ -1015,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'Politique de confidentialité', 'Détails': '[Politique de confidentialité de KernelAI](https://kernelai.app/privacy)' },
           { 'Élément': 'Licence', 'Détails': 'Code fermé ; aucun dépôt trouvé' },
         ],
-        note: 'Version testée : 2.2.0 sur iOS, publiée le 15 octobre 2026 d\'après la [fiche de l\'App Store](https://apps.apple.com/us/app/id6757350731) ; la première version date du 17 janvier 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=fr) affiche une mise à jour du 15 octobre 2026, mais son numéro de version n\'a pas pu être lu. Le titre en boutique varie selon le pays, par exemple « KernelAI - Offline-KI-Chat » en Allemagne et « KernelAI - オフラインAIチャット » au Japon.',
+        note: 'Version testée : 2.2.1 sur iOS, publiée le 27 novembre 2026 d\'après la [fiche de l\'App Store](https://apps.apple.com/us/app/id6757350731) ; la première version date du 17 janvier 2026. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=fr) affiche une mise à jour du 27 novembre 2026, mais son numéro de version n\'a pas pu être lu. Le titre en boutique varie selon le pays, par exemple « KernelAI - Offline-KI-Chat » en Allemagne et « KernelAI - オフラインAIチャット » au Japon.',
       },
       requirements: {
         id: 'requirements',
@@ -1029,7 +1042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'Taille de l\'application', 'Ce que disent les sources': 'Environ 90 Mo sur iOS avant tout téléchargement de modèle' },
           { 'Élément': 'Stockage des modèles', 'Ce que disent les sources': 'De 112 Mo à 3,11 Go par modèle' },
           { 'Élément': 'Mémoire', 'Ce que disent les sources': 'Aucune valeur de RAM ; l\'application désactive les modèles que l\'appareil ne peut pas exécuter' },
-          { 'Élément': 'Classification d\'âge', 'Ce que disent les sources': '17+ sur la fiche américaine de l\'App Store' },
+          { 'Élément': 'Classification d\'âge', 'Ce que disent les sources': '16+ sur la fiche américaine de l\'App Store' },
         ],
         note: 'Les sources ne donnent pas de liste de téléphones compatibles ; les appareils capables d\'exécuter les plus gros téléchargements ne sont donc pas indiqués.',
       },
@@ -1069,7 +1082,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modèles.** 53 modèles au catalogue, filtrables par fournisseur, usage (programmation, vision, raisonnement, grand contexte, jeu de rôle, recherche web) et taille.',
           '**Documents et vision.** Fichiers PDF, DOCX, CSV, Markdown et texte, ainsi que photos, captures d\'écran et graphiques avec un modèle de vision compatible.',
-          '**Voix.** La dictée utilise la reconnaissance vocale intégrée à l\'iPhone, sur l\'appareil, et les réponses peuvent être lues à voix haute avec les voix du système.',
+          '**Voix.** La dictée utilise la reconnaissance vocale intégrée à l\'iPhone, sur l\'appareil, et les réponses peuvent être lues à voix haute avec les voix du système. Sur Android, la saisie vocale exige Android 13 ou ultérieur, d\'après Google Play.',
           '**Contrôle.** Un prompt système et des paramètres de génération par modèle, les tokens par seconde, l\'usage du contexte et la sortie de réflexion des modèles de raisonnement.',
           '**Organisation.** Dossiers, recherche dans l\'historique, ramification des chats, modification et régénération des messages, export, une entrée dans le menu Partager et un widget d\'écran d\'accueil sur iOS.',
           '**Modèles personnels.** Les fichiers GGUF peuvent être importés depuis Fichiers, une URL ou un serveur de votre propre réseau, avec la mention expérimental.',
@@ -1081,6 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Selon la politique de confidentialité (mise à jour le 16 août 2026), les chats, prompts, fichiers joints, images et transcriptions restent sur l\'appareil, et le développeur affirme ne pas les envoyer vers un serveur à lui.** Les modèles sont téléchargés depuis Hugging Face, qui, selon la politique, voit des données de connexion comme votre adresse IP, mais pas vos chats.',
           'Selon la politique, la recherche web est désactivée par défaut ; si vous l\'activez avec votre propre clé Tavily ou Exa, une courte requête générée par le modèle part vers ce fournisseur, et la clé est conservée dans le stockage sécurisé de l\'appareil. Les icônes des sources se chargent directement depuis les sites, qui voient alors votre adresse IP. Dans l\'application de production, des diagnostics limités vont à Sentry : type d\'erreur, trace de pile, version de l\'application, modèle d\'appareil, version du système, langue, état de la mémoire et mesures de performance échantillonnées ; la localisation par IP est désactivée et les prompts, conversations et pièces jointes ne sont pas inclus intentionnellement. La politique indique que ces données ne servent ni à la publicité ni à l\'analyse comportementale.',
+          'Le développeur remplit aussi les fiches de confidentialité des deux boutiques, qui mentionnent des données comme la position approximative et l\'historique de recherche. Le texte de la politique ne les reprend pas une à une ; voir les questions fréquentes.',
         ],
         callouts: [
           {
@@ -1103,7 +1117,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Ce que nous n\'avons pas pu vérifier',
         items: [
           '**Qualité à l\'usage.** PromptQuorum n\'a pas exécuté l\'application ; la qualité des réponses, la vitesse, la consommation de batterie et les téléphones capables d\'exécuter chaque modèle ne sont donc pas évalués.',
-          '**Équivalence sur Android.** Les sources décrivent des fonctions iOS comme Siri, Raccourcis, le widget et la dictée sur l\'appareil ; celles qui existent sur Android ne sont pas indiquées.',
+          '**Équivalence sur Android.** La description sur Google Play cite les documents, la vision, la saisie vocale et la recherche web, mais ni Siri, ni Raccourcis, ni le widget ; le comportement de la version Android n\'a pas été essayé.',
           '**Vérifications indépendantes.** L\'application n\'a ni code source ni examen indépendant de son trafic réseau.',
           '**Limites de licence.** Les conditions (mises à jour le 5 janvier 2026) accordent une licence personnelle et non commerciale et précisent que chaque modèle reste sous la licence de son créateur ; un usage professionnel demande donc une vérification à part.',
         ],
@@ -1134,9 +1148,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Application: '[Off Grid AI](/fr/power-local-llm/off-grid-ai-review)',
-            Plateformes: 'iOS, Android, macOS, Windows',
-            'Prix / licence': 'Freemium / MIT',
-            'Différence clé': 'Open source et disponible aussi sur ordinateur',
+            Plateformes: 'iOS, Android, macOS, Windows, Linux',
+            'Prix / licence': 'Freemium / MIT, AGPL (ordinateur)',
+            'Différence clé': 'Cœur open source (Pro fermé), aussi sur ordinateur',
           },
         ],
         note: 'Les détails des concurrents changent souvent ; vérifiez le prix, la licence et les plateformes actuels sur la fiche de chaque application.',
@@ -1147,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quelles langues l\'application prend-elle en charge ?',
-            a: 'Les notes de version de l\'App Store citent dix langues : anglais, français, allemand, espagnol, russe, portugais du Brésil, japonais, coréen, chinois traditionnel et arabe, ce dernier avec une interface de droite à gauche. Le menu de langues du site ajoute le chinois simplifié et l\'hindi, que le texte de la boutique ne cite pas.',
+            a: 'La description de l\'App Store cite dix langues : anglais, français, allemand, espagnol, russe, portugais du Brésil, japonais, coréen, chinois traditionnel et arabe, ce dernier avec une interface de droite à gauche. Le menu de langues du site ajoute le chinois simplifié et l\'hindi, que le texte de la boutique ne cite pas.',
           },
           {
             q: 'Peut-elle utiliser le modèle intégré d\'Apple ?',
@@ -1161,22 +1175,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Que deviennent mes données si je supprime l\'application ?',
             a: 'La politique indique que les conversations et les modèles résident dans le stockage de l\'application, que la supprimer efface ce qu\'elle a conservé et que le développeur ne détient aucune copie côté serveur à supprimer.',
           },
+          { q: 'Que disent les fiches de confidentialité des boutiques ?', a: 'Les deux sont remplies par le développeur. Apple précise ne pas avoir vérifié la sienne, qui indique la position, l\'historique de recherche, les identifiants, les données d\'utilisation et les diagnostics comme liés à vous. Google Play cite les journaux de plantage, les diagnostics, les identifiants d\'appareil, la position approximative (facultative), les interactions et l\'historique de recherche (facultatif), aucun partage avec des tiers et un chiffrement en transit. La politique du 16 août 2026 décrit des diagnostics envoyés à Sentry, localisation par IP désactivée, non rattachés à une identité. PromptQuorum n\'a pas pu vérifier ce que l\'application envoie.' },
+          { q: 'Que propose la version Android ?', a: 'La description sur Google Play cite le chat hors ligne, le chat avec des documents (PDF, DOCX, CSV, Markdown et texte ; les PDF numérisés ne sont pas pris en charge), les questions sur des images, l\'import GGUF en version préliminaire, des consignes personnalisées, des dossiers, l\'export en Markdown ou JSON sans pièces jointes et la recherche web facultative. La saisie vocale exige Android 13 ou ultérieur avec une reconnaissance vocale et un pack de langue compatibles. Siri, Raccourcis et le widget ne sont pas mentionnés pour Android.' },
+          { q: 'Par quel modèle commencer sur un téléphone ancien ?', a: 'Le [catalogue de modèles](https://kernelai.app/models) de l\'éditeur indique que 18 des 53 modèles pèsent moins de 1 Go et conseille de commencer par les petits sur un iPhone ancien ; les gros fichiers répondent en général mieux et génèrent plus lentement. L\'application vérifie la mémoire et désactive les modèles trop lourds. Les [conditions](https://kernelai.app/terms) préviennent qu\'un modèle peut se tromper avec assurance.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'KernelAI est une application de chat gratuite et sans compte qui, selon son développeur, exécute 53 modèles ouverts entièrement sur iPhone, iPad et téléphones Android, avec documents, vision et Raccourcis en plus. En revanche, elle est à code fermé, vient d\'un éditeur unique, n\'accorde qu\'une licence personnelle et non commerciale, et PromptQuorum n\'a pu vérifier ni sa qualité, ni ses fonctions sous Android, ni son comportement réseau. Elle convient aux utilisateurs curieux qui veulent un grand catalogue de modèles sans compte ; qui préfère l\'open source peut comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), et qui cherche une version Mac peut regarder [Locally AI](/fr/power-local-llm/locally-ai-review).',
+        content: 'KernelAI est une application de chat gratuite et sans compte qui, selon son développeur, exécute 53 modèles ouverts entièrement sur iPhone, iPad et téléphones Android, avec documents et vision, plus Raccourcis sur iOS. En revanche, elle est à code fermé, vient d\'un éditeur unique, n\'accorde qu\'une licence personnelle et non commerciale, et PromptQuorum n\'a pu vérifier ni sa qualité, ni son comportement sous Android, ni son trafic réseau ; ses fiches de confidentialité citent des données comme la position approximative et l\'historique de recherche. Elle convient aux utilisateurs curieux qui veulent un grand catalogue de modèles sans compte ; qui préfère l\'open source peut comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), et qui cherche une version Mac peut regarder [Locally AI](/fr/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[kernelai.app](https://kernelai.app) — page d\'accueil, catalogue de modèles et FAQ, consultés le 24 octobre 2026.',
+          '[kernelai.app](https://kernelai.app) — page d\'accueil, catalogue de modèles et FAQ, consultés le 19 décembre 2026.',
           '[Politique de confidentialité de KernelAI](https://kernelai.app/privacy) — traitement des données, usage du réseau et diagnostics, mise à jour le 16 août 2026.',
           '[Conditions d\'utilisation de KernelAI](https://kernelai.app/terms) — licence et conditions relatives aux modèles, mises à jour le 5 janvier 2026.',
-          '[KernelAI sur l\'App Store](https://apps.apple.com/us/app/id6757350731) — description, version 2.2.0 et notes de version, consultées le 24 octobre 2026.',
-          '[KernelAI sur Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=fr) — fiche et date de mise à jour, consultées le 24 octobre 2026.',
+          '[KernelAI sur l\'App Store](https://apps.apple.com/us/app/id6757350731) — description, version 2.2.1 et notes de version, consultées le 19 décembre 2026.',
+          '[KernelAI sur Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=fr) — fiche et date de mise à jour, consultées le 19 décembre 2026.',
         ],
       },
       relatedReading: {
@@ -1196,17 +1213,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/kernelai-review-hero-ja.webp',
     title: 'KernelAIレビュー：iPhone・Androidで使える無料オフラインAIチャット',
     seoTitle: 'KernelAIレビュー｜無料のオフラインAIチャットアプリ',
-    intro: 'KernelAIは、オープンウェイトの言語モデルをスマートフォンにダウンロードし、llama.cppで端末内実行する、iPhone・iPad・Android向けの無料アプリです。モデルを保存すれば、通信なしでもチャットを続けられます。2026年1月からApp Storeで公開されている単独の発行元のアプリのため、このレビューは公式サイト、各ストアの掲載情報、プライバシーポリシー（2026年10月24日確認）の記載の範囲にとどめています。',
+    intro: 'KernelAIは、オープンウェイトの言語モデルをスマートフォンにダウンロードし、llama.cppで端末内実行する、iPhone・iPad・Android向けの無料アプリです。モデルを保存すれば、通信なしでもチャットを続けられます。2026年1月からApp Storeで公開されている単独の発行元のアプリのため、このレビューは公式サイト、各ストアの掲載情報、プライバシーポリシー（2026年12月19日確認）の記載の範囲にとどめています。',
     metaDescription: 'KernelAIレビュー：iPhone・iPad・Androidで使える無料のオフラインAIチャット。ダウンロード可能な53のオープンモデル、資料の読み取り、画像入力、データの流れと未確認事項。',
     twitterDescription: 'KernelAIレビュー：iPhone・iPad・Android向けの無料オンデバイスAIチャット。モデル、資料、データの流れ、情報源が確認していない点。',
     audience: 'オープンモデルを端末内で動かす無料アプリを試すか迷っているiPhone・iPad・Androidユーザーで、必要な環境、端末の外に出る情報、情報源が確認していない点を知りたい方。',
-    readTime: '6分で読める',
+    readTime: '7分で読める',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'KernelAI レビュー',
@@ -1219,7 +1236,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'kernelai app store',
     ],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
-    leadAnswerBlock: '**KernelAI（iOS版バージョン2.2.0、2026年10月15日更新）は、112 MBから3.11 GBまでの53のオープンモデルをダウンロードし、スマートフォン上で実行する無料のチャットアプリです。** クローズドソースのため、主張の根拠は開発者自身のページです。PromptQuorumはインストールも検証も行っておらず、ここでの記述はすべて[kernelai.app](https://kernelai.app)、各ストアの掲載情報、プライバシーポリシーに基づきます。',
+    leadAnswerBlock: '**KernelAI（iOS版2.2.1、2026年11月27日更新）は、53のオープンモデル（112 MB〜3.11 GB）をスマートフォン上で実行する無料のチャットアプリです。** クローズドソースです。PromptQuorumは検証しておらず、根拠は[kernelai.app](https://kernelai.app)、ストア掲載情報、プライバシーポリシーです。',
     quickAnswerTop: {
       ja: {
         question: 'KernelAIは本当にスマートフォン内で動作しますか？',
@@ -1230,7 +1247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ショートカットの2つのアクションにより、Siriや自動化からアプリへの質問や文書のテキスト抽出ができます。',
           'ウェブ検索は初期状態でオフで、ご自身のTavilyまたはExaのAPIキーが必要です。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1259,14 +1276,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'App StoreまたはGoogle Playからインストールし、使いたいモデルをWi-Fiで一度ダウンロードすれば、資料や写真を添付してオフラインで会話できます。' },
         ],
         items: [
-          '保守状況：iOS版バージョン2.2.0は2026年10月15日に公開され、Google Playも同じ更新日を示しているため、放置プロジェクトの警告は該当しません。',
+          '保守状況：iOS版バージョン2.2.1は2026年11月27日に公開され、Google Playも同じ更新日を示しているため、放置プロジェクトの警告は該当しません。',
           '費用：アカウントもサブスクリプションも不要の無料。任意の応援（チップ）で解放される機能はありません。',
           '対応端末：iOS／iPadOS 16.4以降、Android 7.0以降。端末で動かせないモデルはアプリ側で無効になります。',
           'モデル：15の研究機関による53のオープンモデル（Qwen、Llama、Gemma、Phi、DeepSeek、Mistralなど）。',
           '透明性：クローズドソースで発行元は単独、リポジトリは見つかっていません。',
         ],
         callouts: [
-          { type: 'note', text: 'このレビューは、公式サイト、App StoreとGoogle Playの掲載情報、プライバシーポリシー（2026年10月24日確認）に基づきます。PromptQuorumはアプリをインストール・検証・ベンチマークしていません。' },
+          { type: 'note', text: 'このレビューは、公式サイト、App StoreとGoogle Playの掲載情報、プライバシーポリシー（2026年12月19日確認）に基づきます。PromptQuorumはアプリをインストール・検証・ベンチマークしていません。' },
         ],
       },
       overview: {
@@ -1293,7 +1310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'プライバシーポリシー', '詳細': '[KernelAIのプライバシーポリシー](https://kernelai.app/privacy)' },
           { '項目': 'ライセンス', '詳細': 'クローズドソース。リポジトリは見つかっていません' },
         ],
-        note: '確認したバージョン：iOS版2.2.0。[App Storeの掲載情報](https://apps.apple.com/us/app/id6757350731)では2026年10月15日公開、初公開は2026年1月17日です。[Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ja)も2026年10月15日の更新を示していますが、バージョン番号は読み取れませんでした。ストア上の名称は国によって異なり、たとえばドイツでは「KernelAI - Offline-KI-Chat」、日本では「KernelAI - オフラインAIチャット」です。',
+        note: '確認したバージョン：iOS版2.2.1。[App Storeの掲載情報](https://apps.apple.com/us/app/id6757350731)では2026年11月27日公開、初公開は2026年1月17日です。[Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ja)も2026年11月27日の更新を示していますが、バージョン番号は読み取れませんでした。ストア上の名称は国によって異なり、たとえばドイツでは「KernelAI - Offline-KI-Chat」、日本では「KernelAI - オフラインAIチャット」です。',
       },
       requirements: {
         id: 'requirements',
@@ -1307,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'アプリサイズ', '情報源の記載': 'iOS版でモデル追加前は約90 MB' },
           { '項目': 'モデル容量', '情報源の記載': '1モデルあたり112 MB〜3.11 GB' },
           { '項目': 'メモリ', '情報源の記載': 'RAMの値は未公開。アプリがメモリを確認し、動かせないモデルを無効にします' },
-          { '項目': '年齢区分', '情報源の記載': '米国App Storeの掲載情報で17+' },
+          { '項目': '年齢区分', '情報源の記載': '米国App Storeの掲載情報で16+' },
         ],
         note: '対応機種の一覧は情報源にないため、大きなモデルをどの端末で動かせるかは示されていません。',
       },
@@ -1331,7 +1348,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**モデル。** カタログの53モデルを、提供元、用途（コーディング、画像、思考、長文脈、ロールプレイ、ウェブ検索）、サイズで絞り込めます。',
           '**資料と画像。** PDF、DOCX、CSV、Markdown、テキストに加え、対応する画像モデルで写真、スクリーンショット、グラフを読み取れます。',
-          '**音声。** 音声入力はiPhone標準の端末内音声認識を使い、返信はシステム音声で読み上げられます。',
+          '**音声。** 音声入力はiPhone標準の端末内音声認識を使い、返信はシステム音声で読み上げられます。Google Playによると、Androidの音声入力にはAndroid 13以降が必要です。',
           '**制御。** モデルごとのシステムプロンプトと生成パラメータ、毎秒トークン数、コンテキスト使用量、推論モデルの思考出力を確認できます。',
           '**整理。** フォルダ、履歴検索、チャットの分岐、メッセージの編集・再生成、書き出し、共有シートからの呼び出し、iOSのホーム画面ウィジェットがあります。',
           '**独自モデル。** GGUFファイルを「ファイル」、URL、自宅ネットワーク内のサーバーから取り込め、実験的扱いと表示されます。',
@@ -1343,6 +1360,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**プライバシーポリシー（2026年8月16日更新）によれば、チャット、プロンプト、添付ファイル、画像、文字起こしは端末内にとどまり、自社サーバーへはアップロードしないと開発者は述べています。** モデルはHugging Faceからダウンロードされ、ポリシーによれば、IPアドレスなどの接続情報は見えますが、チャットは見えません。',
           'ポリシーによれば、ウェブ検索は初期状態でオフです。ご自身のTavilyまたはExaのキーでオンにすると、モデルが作る短い検索クエリがそのプロバイダに送られ、キーは端末の安全な領域に保管されます。情報源のアイコンは各サイトから直接読み込まれ、サイト側にIPアドレスが見えます。製品版アプリでは、エラーの種類、スタックトレース、アプリのバージョン、端末モデル、OSバージョン、ロケール、メモリ状態、サンプリングした性能計測といった限定的な診断情報がSentryに送られ、IPによる位置推定は無効で、プロンプト・会話・添付ファイルは意図的に含まれません。ポリシーは、このデータを広告や行動分析には使わないとしています。',
+          '開発者は両ストアのプライバシー表示にも回答しており、そこにはおおよその位置情報や検索履歴などのデータ種別が並びます。ポリシー本文はこれらを一つずつ説明していません。下のよくある質問をご覧ください。',
         ],
         callouts: [
           { type: 'note', text: 'これらは開発者自身の説明です。PromptQuorumはアプリの通信を監査しておらず、他に何も端末外へ出ないことを確認していません。' },
@@ -1362,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '確認できなかった点',
         items: [
           '**実際の品質。** PromptQuorumはアプリを実行していないため、回答の質、速度、バッテリー消費、どの機種でどのモデルが動くかは評価していません。',
-          '**Androidとの機能差。** 情報源が述べるSiri、ショートカット、ウィジェット、端末内音声入力はiOSの機能で、Androidにどれがあるかは示されていません。',
+          '**Androidとの機能差。** Google Playの説明には文書、画像、音声入力、ウェブ検索がありますが、Siri、ショートカット、ウィジェットはありません。Android版の動作は試していません。',
           '**独立した検証。** ソースコードはなく、通信を第三者が検証した記録もありません。',
           '**ライセンス上の制約。** 利用規約（2026年1月5日更新）は個人・非商用の利用許諾で、各モデルは作成者のライセンスに従うとしています。業務利用は別途確認が必要です。',
         ],
@@ -1383,9 +1401,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'アプリ': '[Private LLM](/ja/power-local-llm/private-llm-review)', '対応環境': 'iPhone、iPad、Mac', '価格／ライセンス': '有料／クローズドソース', '主な違い': '無料ではなく有料のAppleデバイス向けアプリ' },
           {
             'アプリ': '[Off Grid AI](/ja/power-local-llm/off-grid-ai-review)',
-            '対応環境': 'iOS、Android、macOS、Windows',
-            '価格／ライセンス': 'フリーミアム／MIT',
-            '主な違い': 'オープンソースで、デスクトップにも対応',
+            '対応環境': 'iOS、Android、macOS、Windows、Linux',
+            '価格／ライセンス': 'フリーミアム／MIT, AGPL （デスクトップ）',
+            '主な違い': 'コアはオープンソース（Proは非公開）で、デスクトップにも対応',
           },
         ],
         note: '競合アプリの情報は変わりやすいため、各アプリの掲載ページで最新の価格・ライセンス・対応環境をご確認ください。',
@@ -1396,27 +1414,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '対応言語は？',
-            a: 'App Storeのリリースノートは、英語、フランス語、ドイツ語、スペイン語、ロシア語、ブラジルポルトガル語、日本語、韓国語、繁体字中国語、アラビア語（右から左の表示）の10言語を挙げています。公式サイトの言語メニューには、ストアの記載にない簡体字中国語とヒンディー語もあります。',
+            a: 'App Storeの説明文は、英語、フランス語、ドイツ語、スペイン語、ロシア語、ブラジルポルトガル語、日本語、韓国語、繁体字中国語、アラビア語（右から左の表示）の10言語を挙げています。公式サイトの言語メニューには、ストアの記載にない簡体字中国語とヒンディー語もあります。',
           },
           { q: 'Appleの内蔵モデルは使えますか？', a: 'App Storeの説明によれば、対応するiOS 26端末ではAppleの内蔵オンデバイスモデルがバックグラウンドで回答でき、ダウンロードしたモデルは実行中にKernelAIを開くことがあります。' },
           { q: 'ウェブ検索は有料ですか？', a: 'KernelAI側の料金はありませんが、ご自身のTavilyまたはExaのキーが必要で、App Storeの説明はプロバイダ側の料金がかかる場合があると記しています。' },
           { q: 'アプリを削除するとデータはどうなりますか？', a: 'ポリシーによれば、会話とモデルはアプリの保存領域にあり、アプリを削除すると保存されたものも消え、開発者側に削除すべきサーバー上のコピーはありません。' },
+          { q: 'ストアのプライバシー表示には何が書かれていますか？', a: 'どちらも開発者の申告です。Appleは検証していないと明記しており、位置情報、検索履歴、識別子、使用状況データ、診断情報がユーザーに関連付けられるとしています。Google Playは、クラッシュログ、診断、端末ID、おおよその位置情報（任意）、アプリ内の操作、検索履歴（任意）を挙げ、第三者と共有せず、通信は暗号化されるとしています。2026年8月16日付のポリシーは、IPによる位置推定を無効にしたSentryへの診断送信を説明し、個人には結び付かないとしています。アプリが実際に何を送るかは、PromptQuorumは確認できていません。' },
+          { q: 'Android版では何ができますか？', a: 'Google Playの説明には、オフラインチャット、文書との対話（PDF、DOCX、CSV、Markdown、テキスト。スキャンしたPDFは非対応）、画像への質問、GGUFの取り込み（プレビュー）、カスタム指示、フォルダ、添付を除くMarkdown・JSON書き出し、任意のウェブ検索があります。音声入力にはAndroid 13以降と、対応する音声認識および言語パックが必要です。Siri、ショートカット、ウィジェットはAndroid版の説明にありません。' },
+          { q: '古いスマートフォンではどのモデルから始めるべきですか？', a: '発行元の[モデル一覧](https://kernelai.app/models)によると53のうち18は1 GB未満で、古いiPhoneでは小さいものから始めることを勧めています。大きいファイルほど回答は良くなる傾向がありますが、生成は遅くなります。アプリはメモリを確認し、収まらないモデルを無効にします。[利用規約](https://kernelai.app/terms)は、モデルが自信を持って誤ることがあると注意しています。' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '結論',
-        content: 'KernelAIは、開発者の説明では53のオープンモデルをiPhone・iPad・Androidの端末内だけで動かす、アカウント不要の無料チャットアプリで、資料の読み取り、画像入力、ショートカット連携も備えます。一方で、クローズドソースで発行元は単独、許諾は個人・非商用に限られ、PromptQuorumは品質、Androidでの機能、通信の挙動を確認できていません。アカウントなしで多くのモデルを試したい好奇心のある方向けです。オープンソースを望む方は[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、Mac版を探す方は[Locally AI](/ja/power-local-llm/locally-ai-review)も比較してください。',
+        content: 'KernelAIは、開発者の説明では53のオープンモデルをiPhone・iPad・Androidの端末内だけで動かす、アカウント不要の無料チャットアプリで、資料の読み取りと画像入力を備え、iOSではショートカット連携も使えます。一方で、クローズドソースで発行元は単独、許諾は個人・非商用に限られ、PromptQuorumは品質、Androidでの挙動、通信内容を確認できていません。ストアのプライバシー表示には、おおよその位置情報や検索履歴などが挙がっています。アカウントなしで多くのモデルを試したい好奇心のある方向けです。オープンソースを望む方は[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、Mac版を探す方は[Locally AI](/ja/power-local-llm/locally-ai-review)も比較してください。',
       },
       sources: {
         id: 'sources',
         title: '情報源',
         items: [
-          '[kernelai.app](https://kernelai.app) — トップページ、モデルカタログ、FAQ（2026年10月24日確認）。',
+          '[kernelai.app](https://kernelai.app) — トップページ、モデルカタログ、FAQ（2026年12月19日確認）。',
           '[KernelAIのプライバシーポリシー](https://kernelai.app/privacy) — データの扱い、通信の利用、診断情報（2026年8月16日更新）。',
           '[KernelAIの利用規約](https://kernelai.app/terms) — ライセンスとモデルに関する条件（2026年1月5日更新）。',
-          '[App StoreのKernelAI](https://apps.apple.com/us/app/id6757350731) — 説明、バージョン2.2.0、リリースノート（2026年10月24日確認）。',
-          '[Google PlayのKernelAI](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ja) — 掲載情報と更新日（2026年10月24日確認）。',
+          '[App StoreのKernelAI](https://apps.apple.com/us/app/id6757350731) — 説明、バージョン2.2.1、リリースノート（2026年12月19日確認）。',
+          '[Google PlayのKernelAI](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ja) — 掲載情報と更新日（2026年12月19日確認）。',
         ],
       },
       relatedReading: {
@@ -1436,17 +1457,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/kernelai-review-hero-pt.webp',
     title: 'Análise do KernelAI: chat de IA offline gratuito para iPhone e Android',
     seoTitle: 'Análise do KernelAI: chat de IA offline, iPhone e Android',
-    intro: 'O KernelAI é um app gratuito para iPhone, iPad e Android que baixa modelos de linguagem abertos para o celular e os executa ali com o llama.cpp, de modo que o chat continua funcionando sem conexão depois que um modelo está salvo. Ele está na App Store desde janeiro de 2026 e vem de um único publicador; por isso esta análise se limita ao que dizem o site, as páginas das lojas e a política de privacidade, consultados em 24 de outubro de 2026.',
+    intro: 'O KernelAI é um app gratuito para iPhone, iPad e Android que baixa modelos de linguagem abertos para o celular e os executa ali com o llama.cpp, de modo que o chat continua funcionando sem conexão depois que um modelo está salvo. Ele está na App Store desde janeiro de 2026 e vem de um único publicador; por isso esta análise se limita ao que dizem o site, as páginas das lojas e a política de privacidade, consultados em 19 de dezembro de 2026.',
     metaDescription: 'Análise do KernelAI: chat de IA offline gratuito para iPhone, iPad e Android com 53 modelos abertos para baixar. Documentos, visão e fluxo de dados.',
     twitterDescription: 'Análise do KernelAI: app gratuito de chat com IA no aparelho para iPhone, iPad e Android. Modelos, documentos, fluxo de dados e pontos em aberto.',
     audience: 'Usuários de iPhone, iPad e Android que decidem se vão testar um app gratuito que executa modelos abertos no celular e precisam saber o que ele exige, o que sai do aparelho e o que as fontes não confirmam.',
-    readTime: '6 min de leitura',
+    readTime: '7 min de leitura',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'análise do KernelAI',
@@ -1459,7 +1480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'kernelai app store',
     ],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
-    leadAnswerBlock: '**O KernelAI (versão 2.2.0 no iOS, atualizada em 15 de outubro de 2026) é um app de chat gratuito que executa no próprio celular 53 modelos abertos para baixar, de 112 MB a 3,11 GB.** Ele é de código fechado, então suas afirmações dependem das páginas do próprio desenvolvedor. A PromptQuorum não o instalou nem testou; tudo aqui vem de [kernelai.app](https://kernelai.app), das páginas das lojas e da política de privacidade.',
+    leadAnswerBlock: '**O KernelAI (versão 2.2.1 no iOS, de 27 de novembro de 2026) é um app de chat gratuito que executa no celular 53 modelos abertos para baixar, de 112 MB a 3,11 GB.** É de código fechado. Não testado pela PromptQuorum; fontes: [kernelai.app](https://kernelai.app), lojas e política de privacidade.',
     quickAnswerTop: {
       pt: {
         question: 'O KernelAI realmente roda no celular?',
@@ -1470,7 +1491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Duas ações de Atalhos permitem que a Siri ou uma automação consulte o app ou extraia texto de um documento.',
           'A busca na web vem desativada e exige sua própria chave de API da Tavily ou da Exa.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1505,7 +1526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: a versão 2.2.0 para iOS saiu em 15 de outubro de 2026 e o Google Play mostra a mesma data de atualização; por isso não há aviso de projeto abandonado.',
+          'Manutenção: a versão 2.2.1 para iOS saiu em 27 de novembro de 2026 e o Google Play mostra a mesma data de atualização; por isso não há aviso de projeto abandonado.',
           'Custo: gratuito, sem conta nem assinatura; gorjetas opcionais não liberam recursos.',
           'Aparelhos: iOS ou iPadOS 16.4 ou posterior e Android 7.0 ou posterior; o app desativa os modelos que seu aparelho não consegue executar.',
           'Modelos: 53 modelos abertos de 15 laboratórios, entre eles Qwen, Llama, Gemma, Phi, DeepSeek e Mistral.',
@@ -1514,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'Esta análise se baseia no site, nas páginas da App Store e do Google Play e na política de privacidade, consultados em 24 de outubro de 2026. A PromptQuorum não instalou, testou nem mediu o desempenho do app.',
+            text: 'Esta análise se baseia no site, nas páginas da App Store e do Google Play e na política de privacidade, consultados em 19 de dezembro de 2026. A PromptQuorum não instalou, testou nem mediu o desempenho do app.',
           },
         ],
       },
@@ -1542,7 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Item: 'Política de privacidade', Detalhes: '[Política de privacidade do KernelAI](https://kernelai.app/privacy)' },
           { Item: 'Licença', Detalhes: 'Código fechado; nenhum repositório encontrado' },
         ],
-        note: 'Versão analisada: 2.2.0 no iOS, publicada em 15 de outubro de 2026 segundo a [página da App Store](https://apps.apple.com/us/app/id6757350731); o primeiro lançamento foi em 17 de janeiro de 2026. O [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=pt-BR) mostra uma atualização de 15 de outubro de 2026, mas o número da versão não pôde ser lido. O título na loja varia conforme o país, por exemplo "KernelAI - Offline-KI-Chat" na Alemanha e "KernelAI - オフラインAIチャット" no Japão.',
+        note: 'Versão analisada: 2.2.1 no iOS, publicada em 27 de novembro de 2026 segundo a [página da App Store](https://apps.apple.com/us/app/id6757350731); o primeiro lançamento foi em 17 de janeiro de 2026. O [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=pt-BR) mostra uma atualização de 27 de novembro de 2026, mas o número da versão não pôde ser lido. O título na loja varia conforme o país, por exemplo "KernelAI - Offline-KI-Chat" na Alemanha e "KernelAI - オフラインAIチャット" no Japão.',
       },
       requirements: {
         id: 'requirements',
@@ -1556,7 +1577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { Item: 'Tamanho do app', 'O que dizem as fontes': 'Cerca de 90 MB no iOS antes de qualquer download de modelo' },
           { Item: 'Armazenamento de modelos', 'O que dizem as fontes': 'De 112 MB a 3,11 GB por modelo' },
           { Item: 'Memória', 'O que dizem as fontes': 'Sem valor de RAM; o app desativa os modelos que o aparelho não consegue executar' },
-          { Item: 'Classificação etária', 'O que dizem as fontes': '17+ na página americana da App Store' },
+          { Item: 'Classificação etária', 'O que dizem as fontes': '16+ na página americana da App Store' },
         ],
         note: 'As fontes não trazem uma lista de celulares compatíveis, então não se sabe quais aparelhos executam os downloads maiores.',
       },
@@ -1593,7 +1614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Modelos.** 53 modelos no catálogo, filtráveis por provedor, uso (programação, visão, raciocínio, contexto longo, roleplay, busca na web) e tamanho.',
           '**Documentos e visão.** Arquivos PDF, DOCX, CSV, Markdown e de texto, além de fotos, capturas de tela e gráficos com um modelo de visão compatível.',
-          '**Voz.** O ditado usa o reconhecimento de fala do próprio iPhone, no aparelho, e as respostas podem ser lidas em voz alta com as vozes do sistema.',
+          '**Voz.** O ditado usa o reconhecimento de fala do próprio iPhone, no aparelho, e as respostas podem ser lidas em voz alta com as vozes do sistema. No Android, a entrada de voz exige Android 13 ou posterior, segundo o Google Play.',
           '**Controle.** Um prompt de sistema e parâmetros de geração por modelo, tokens por segundo, uso de contexto e a saída de raciocínio dos modelos que raciocinam.',
           '**Organização.** Pastas, busca no histórico, ramificação de chats, edição e regeneração de mensagens, exportação, uma entrada no menu Compartilhar e um widget na tela de início no iOS.',
           '**Modelos próprios.** Arquivos GGUF podem ser importados de Arquivos, de uma URL ou de um servidor da sua própria rede e são marcados como experimentais.',
@@ -1605,6 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Segundo a política de privacidade (atualizada em 16 de agosto de 2026), chats, prompts, arquivos anexados, imagens e transcrições ficam no aparelho, e o desenvolvedor diz que não os envia a um servidor próprio.** Os modelos são baixados do Hugging Face, que, segundo a política, vê dados de conexão como seu endereço IP, mas não seus chats.',
           'Segundo a política, a busca na web vem desativada; se você a ativar com sua própria chave da Tavily ou da Exa, uma consulta curta gerada pelo modelo vai para esse provedor, e a chave fica no armazenamento seguro do aparelho. Os ícones das fontes são carregados direto dos sites, que então veem seu endereço IP. No app de produção, diagnósticos limitados vão para a Sentry: tipo de erro, rastreamento de pilha, versão do app, modelo do aparelho, versão do sistema, idioma, estado da memória e medições de desempenho por amostragem; a localização por IP está desativada e prompts, conversas e anexos não são incluídos intencionalmente. A política diz que esses dados não são usados para publicidade nem para análise comportamental.',
+          'O desenvolvedor também preenche os rótulos de privacidade das duas lojas, que citam dados como localização aproximada e histórico de busca. O texto da política não os trata um a um; veja as perguntas frequentes.',
         ],
         callouts: [
           {
@@ -1627,7 +1649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que não conseguimos verificar',
         items: [
           '**Qualidade no uso real.** A PromptQuorum não executou o app; por isso qualidade das respostas, velocidade, consumo de bateria e quais celulares executam quais modelos não foram avaliados.',
-          '**Paridade no Android.** As fontes descrevem recursos do iOS, como Siri, Atalhos, o widget e o ditado no aparelho; não se diz quais deles existem no Android.',
+          '**Paridade no Android.** A descrição no Google Play lista documentos, visão, entrada de voz e busca na web, mas não Siri, Atalhos nem o widget; o comportamento da versão Android não foi testado.',
           '**Verificações independentes.** O app não tem código-fonte nem revisão independente do seu tráfego de rede.',
           '**Limites de licença.** Os termos (atualizados em 5 de janeiro de 2026) concedem uma licença pessoal e não comercial e dizem que cada modelo continua sob a licença do seu criador; o uso profissional exige, portanto, uma verificação à parte.',
         ],
@@ -1658,9 +1680,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             App: '[Off Grid AI](/pt/power-local-llm/off-grid-ai-review)',
-            Plataformas: 'iOS, Android, macOS, Windows',
-            'Preço / licença': 'Freemium / MIT',
-            'Diferença principal': 'Código aberto e também disponível no desktop',
+            Plataformas: 'iOS, Android, macOS, Windows, Linux',
+            'Preço / licença': 'Freemium / MIT, AGPL (desktop)',
+            'Diferença principal': 'Núcleo aberto (Pro fechado) e também no desktop',
           },
         ],
         note: 'Os detalhes dos concorrentes mudam com frequência; confirme preço, licença e plataformas atuais na página de cada app.',
@@ -1671,7 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quais idiomas o app suporta?',
-            a: 'As notas de versão da App Store citam dez idiomas do app: inglês, francês, alemão, espanhol, russo, português do Brasil, japonês, coreano, chinês tradicional e árabe, este último com interface da direita para a esquerda. O menu de idiomas do site acrescenta chinês simplificado e híndi, que o texto da loja não cita.',
+            a: 'A descrição na App Store cita dez idiomas do app: inglês, francês, alemão, espanhol, russo, português do Brasil, japonês, coreano, chinês tradicional e árabe, este último com interface da direita para a esquerda. O menu de idiomas do site acrescenta chinês simplificado e híndi, que o texto da loja não cita.',
           },
           {
             q: 'Ele pode usar o modelo integrado da Apple?',
@@ -1685,22 +1707,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'O que acontece com meus dados se eu apagar o app?',
             a: 'A política diz que as conversas e os modelos ficam no armazenamento do app, que apagá-lo remove o que ele guardou e que o desenvolvedor não mantém nenhuma cópia em servidor para excluir.',
           },
+          { q: 'O que dizem os rótulos de privacidade das lojas?', a: 'Os dois são preenchidos pelo desenvolvedor. A Apple informa que não verificou o seu, que aponta localização, histórico de busca, identificadores, dados de uso e diagnósticos como vinculados a você. O Google Play lista registros de falhas, diagnósticos, IDs do aparelho, localização aproximada (opcional), interações no app e histórico de busca (opcional), sem compartilhamento com terceiros e com criptografia em trânsito. A política de 16 de agosto de 2026 descreve diagnósticos enviados à Sentry, com localização por IP desativada e sem vínculo com uma identidade. A PromptQuorum não conseguiu verificar o que o app envia.' },
+          { q: 'O que a versão para Android oferece?', a: 'A descrição no Google Play cita chat offline, conversa com documentos (PDF, DOCX, CSV, Markdown e texto; PDFs digitalizados não são aceitos), perguntas sobre imagens, importação de GGUF em prévia, instruções personalizadas, pastas, exportação em Markdown ou JSON sem anexos e busca na web opcional. A entrada de voz exige Android 13 ou posterior, com reconhecimento de fala e pacote de idioma compatíveis. Siri, Atalhos e o widget não são citados para Android.' },
+          { q: 'Com qual modelo começar em um celular mais antigo?', a: 'O [catálogo de modelos](https://kernelai.app/models) do publicador informa que 18 dos 53 têm menos de 1 GB e sugere começar pelos pequenos em um iPhone antigo; arquivos maiores costumam responder melhor e gerar mais devagar. O app verifica a memória e desativa os modelos que não cabem. Os [termos](https://kernelai.app/terms) avisam que um modelo pode errar com toda a segurança.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredito',
-        content: 'O KernelAI é um app de chat gratuito e sem conta que, segundo o desenvolvedor, executa 53 modelos abertos inteiramente em iPhone, iPad e celulares Android, com documentos, visão e Atalhos de quebra. Em contrapartida, é de código fechado, vem de um único publicador, concede apenas uma licença pessoal e não comercial, e a PromptQuorum não conseguiu verificar sua qualidade, seus recursos no Android nem seu comportamento de rede. Serve a usuários curiosos que querem um grande catálogo de modelos sem conta; quem prefere código aberto pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), e quem busca uma versão para Mac pode ver o [Locally AI](/pt/power-local-llm/locally-ai-review).',
+        content: 'O KernelAI é um app de chat gratuito e sem conta que, segundo o desenvolvedor, executa 53 modelos abertos inteiramente em iPhone, iPad e celulares Android, com documentos e visão, além de Atalhos no iOS. Em contrapartida, é de código fechado, vem de um único publicador, concede apenas uma licença pessoal e não comercial, e a PromptQuorum não conseguiu verificar sua qualidade, seu comportamento no Android nem seu tráfego de rede; os rótulos de privacidade nas lojas citam dados como localização aproximada e histórico de busca. Serve a usuários curiosos que querem um grande catálogo de modelos sem conta; quem prefere código aberto pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), e quem busca uma versão para Mac pode ver o [Locally AI](/pt/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[kernelai.app](https://kernelai.app) — página inicial, catálogo de modelos e perguntas frequentes, consultados em 24 de outubro de 2026.',
+          '[kernelai.app](https://kernelai.app) — página inicial, catálogo de modelos e perguntas frequentes, consultados em 19 de dezembro de 2026.',
           '[Política de privacidade do KernelAI](https://kernelai.app/privacy) — tratamento de dados, uso da rede e diagnósticos, atualizada em 16 de agosto de 2026.',
           '[Termos e condições do KernelAI](https://kernelai.app/terms) — licença e termos dos modelos, atualizados em 5 de janeiro de 2026.',
-          '[KernelAI na App Store](https://apps.apple.com/us/app/id6757350731) — descrição, versão 2.2.0 e notas de versão, consultadas em 24 de outubro de 2026.',
-          '[KernelAI no Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=pt-BR) — página e data de atualização, consultadas em 24 de outubro de 2026.',
+          '[KernelAI na App Store](https://apps.apple.com/us/app/id6757350731) — descrição, versão 2.2.1 e notas de versão, consultadas em 19 de dezembro de 2026.',
+          '[KernelAI no Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=pt-BR) — página e data de atualização, consultadas em 19 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -1720,17 +1745,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/kernelai-review-hero-ar.webp',
     title: 'مراجعة KernelAI: دردشة ذكاء اصطناعي مجانية بلا إنترنت لـ iPhone و Android',
     seoTitle: 'مراجعة KernelAI: دردشة ذكاء اصطناعي دون اتصال لـ iPhone',
-    intro: 'KernelAI تطبيق مجاني لأجهزة iPhone وiPad وAndroid ينزّل نماذج لغوية مفتوحة الأوزان إلى الهاتف ويشغّلها عليه عبر llama.cpp، فتستمر الدردشة بلا اتصال بمجرد حفظ نموذج. التطبيق متاح في App Store منذ يناير 2026 وهو من ناشر واحد، لذلك تقتصر هذه المراجعة على ما يقوله موقعه وصفحاته في المتجرين وسياسة الخصوصية، وقد تحققنا منها في 24 أكتوبر 2026.',
+    intro: 'KernelAI تطبيق مجاني لأجهزة iPhone وiPad وAndroid ينزّل نماذج لغوية مفتوحة الأوزان إلى الهاتف ويشغّلها عليه عبر llama.cpp، فتستمر الدردشة بلا اتصال بمجرد حفظ نموذج. التطبيق متاح في App Store منذ يناير 2026 وهو من ناشر واحد، لذلك تقتصر هذه المراجعة على ما يقوله موقعه وصفحاته في المتجرين وسياسة الخصوصية، وقد تحققنا منها في 19 ديسمبر 2026.',
     metaDescription: 'مراجعة KernelAI: دردشة ذكاء اصطناعي مجانية بلا إنترنت لـ iPhone وiPad وAndroid مع 53 نموذجًا مفتوحًا قابلًا للتنزيل. المستندات والرؤية وتدفق البيانات.',
     twitterDescription: 'مراجعة KernelAI: تطبيق دردشة مجاني بالذكاء الاصطناعي على الجهاز لـ iPhone وiPad وAndroid. النماذج والمستندات وتدفق البيانات وما لم تؤكده المصادر.',
     audience: 'مستخدمو iPhone وiPad وAndroid الذين يقرّرون تجربة تطبيق مجاني يشغّل نماذج مفتوحة على الهاتف، ويحتاجون إلى معرفة متطلباته وما يغادر الجهاز وما لا تؤكده المصادر.',
-    readTime: '6 دقائق للقراءة',
+    readTime: '7 دقائق للقراءة',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'مراجعة KernelAI',
@@ -1743,7 +1768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'kernelai app store',
     ],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
-    leadAnswerBlock: '**KernelAI (إصدار iOS ‏2.2.0، حُدّث في 15 أكتوبر 2026) تطبيق دردشة مجاني يشغّل على الهاتف نفسه 53 نموذجًا مفتوحًا قابلًا للتنزيل، من 112 MB إلى 3.11 GB.** وهو مغلق المصدر، لذا تعتمد ادعاءاته على صفحات مطوّره. لم تثبّته PromptQuorum ولم تختبره؛ كل ما ورد هنا مصدره [kernelai.app](https://kernelai.app) وصفحات المتجرين وسياسة الخصوصية.',
+    leadAnswerBlock: '**KernelAI (إصدار iOS ‏2.2.1، بتاريخ 27 نوفمبر 2026) تطبيق دردشة مجاني يشغّل على الهاتف نفسه 53 نموذجًا مفتوحًا قابلًا للتنزيل، من 112 MB إلى 3.11 GB.** وهو مغلق المصدر. لم تختبره PromptQuorum؛ المصادر هي [kernelai.app](https://kernelai.app) وصفحتا المتجرين وسياسة الخصوصية.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل KernelAI فعلًا على الهاتف؟',
@@ -1754,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يتيح إجراءان في «الاختصارات» لـ Siri أو لأتمتة ما أن تسأل التطبيق أو تستخرج النص من مستند.',
           'البحث على الويب متوقف افتراضيًا ويتطلب مفتاح API خاصًا بك من Tavily أو Exa.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1789,7 +1814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: صدر إصدار iOS ‏2.2.0 في 15 أكتوبر 2026 ويعرض Google Play تاريخ التحديث نفسه، لذا لا ينطبق تحذير المشروع المهجور.',
+          'الصيانة: صدر إصدار iOS ‏2.2.1 في 27 نوفمبر 2026 ويعرض Google Play تاريخ التحديث نفسه، لذا لا ينطبق تحذير المشروع المهجور.',
           'التكلفة: مجاني بلا حساب أو اشتراك؛ والبقشيش الاختياري لا يفتح أي ميزة.',
           'الأجهزة: iOS أو iPadOS ‏16.4 أو أحدث، وAndroid ‏7.0 أو أحدث؛ ويعطّل التطبيق النماذج التي لا يستطيع جهازك تشغيلها.',
           'النماذج: 53 نموذجًا مفتوحًا من 15 مختبرًا، منها Qwen وLlama وGemma وPhi وDeepSeek وMistral.',
@@ -1798,7 +1823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'تستند هذه المراجعة إلى الموقع وصفحتي App Store وGoogle Play وسياسة الخصوصية، وقد تحققنا منها في 24 أكتوبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تُجرِ عليه قياسات أداء.',
+            text: 'تستند هذه المراجعة إلى الموقع وصفحتي App Store وGoogle Play وسياسة الخصوصية، وقد تحققنا منها في 19 ديسمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تختبره ولم تُجرِ عليه قياسات أداء.',
           },
         ],
       },
@@ -1826,7 +1851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'البند': 'سياسة الخصوصية', 'التفاصيل': '[سياسة الخصوصية لـ KernelAI](https://kernelai.app/privacy)' },
           { 'البند': 'الترخيص', 'التفاصيل': 'مغلق المصدر؛ لم يُعثر على مستودع' },
         ],
-        note: 'الإصدار الذي رُوجع: 2.2.0 على iOS، صدر في 15 أكتوبر 2026 بحسب [صفحة App Store](https://apps.apple.com/us/app/id6757350731)، وكان الإطلاق الأول في 17 يناير 2026. يعرض [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ar) تحديثًا في 15 أكتوبر 2026، لكن تعذّرت قراءة رقم إصداره. يختلف عنوان المتجر باختلاف البلد، مثل «KernelAI - Offline-KI-Chat» في ألمانيا و«KernelAI - オフラインAIチャット» في اليابان.',
+        note: 'الإصدار الذي رُوجع: 2.2.1 على iOS، صدر في 27 نوفمبر 2026 بحسب [صفحة App Store](https://apps.apple.com/us/app/id6757350731)، وكان الإطلاق الأول في 17 يناير 2026. يعرض [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ar) تحديثًا في 27 نوفمبر 2026، لكن تعذّرت قراءة رقم إصداره. يختلف عنوان المتجر باختلاف البلد، مثل «KernelAI - Offline-KI-Chat» في ألمانيا و«KernelAI - オフラインAIチャット» في اليابان.',
       },
       requirements: {
         id: 'requirements',
@@ -1840,7 +1865,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'البند': 'حجم التطبيق', 'ما تقوله المصادر': 'نحو 90 MB على iOS قبل تنزيل أي نموذج' },
           { 'البند': 'مساحة النماذج', 'ما تقوله المصادر': 'من 112 MB إلى 3.11 GB لكل نموذج' },
           { 'البند': 'الذاكرة', 'ما تقوله المصادر': 'لا يُنشر رقم RAM؛ يفحص التطبيق الذاكرة ويعطّل النماذج التي لا يستطيع الجهاز تشغيلها' },
-          { 'البند': 'التصنيف العمري', 'ما تقوله المصادر': '17+ في صفحة App Store الأمريكية' },
+          { 'البند': 'التصنيف العمري', 'ما تقوله المصادر': '16+ في صفحة App Store الأمريكية' },
         ],
         note: 'لا تذكر المصادر قائمة بالهواتف المدعومة، لذا لا يُعرف أي الأجهزة تشغّل التنزيلات الأكبر.',
       },
@@ -1869,7 +1894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**النماذج.** 53 نموذجًا في الكتالوج يمكن تصفيتها حسب المزوّد والاستخدام (برمجة، رؤية، تفكير، سياق طويل، لعب أدوار، بحث على الويب) والحجم.',
           '**المستندات والرؤية.** ملفات PDF وDOCX وCSV وMarkdown والنصوص، إضافة إلى الصور ولقطات الشاشة والمخططات مع نموذج رؤية متوافق.',
-          '**الصوت.** يستخدم الإملاء التعرف على الكلام المدمج في iPhone على الجهاز، ويمكن قراءة الردود بصوت عالٍ بأصوات النظام.',
+          '**الصوت.** يستخدم الإملاء التعرف على الكلام المدمج في iPhone على الجهاز، ويمكن قراءة الردود بصوت عالٍ بأصوات النظام. وعلى Android يتطلب الإدخال الصوتي Android ‏13 أو أحدث بحسب Google Play.',
           '**التحكم.** موجّه نظام ومعاملات توليد لكل نموذج، وعدد الرموز في الثانية، واستخدام السياق، ومخرجات التفكير في نماذج الاستدلال.',
           '**التنظيم.** مجلدات، وبحث في السجل، وتفريع المحادثات، وتعديل الرسائل وإعادة توليدها، وتصدير، ومدخل في قائمة المشاركة، وأداة على الشاشة الرئيسية في iOS.',
           '**النماذج الخاصة.** يمكن استيراد ملفات GGUF من «الملفات» أو من رابط أو من خادم في شبكتك، وتُوسَم بأنها تجريبية.',
@@ -1881,6 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**بحسب سياسة الخصوصية (حُدّثت في 16 أغسطس 2026)، تبقى المحادثات والموجّهات والملفات المرفقة والصور والنصوص المفرّغة على الجهاز، ويقول المطوّر إنه لا يرفعها إلى خادم خاص به.** تُنزَّل النماذج من Hugging Face التي ترى، بحسب السياسة، بيانات الاتصال مثل عنوان IP لكنها لا ترى محادثاتك.',
           'بحسب السياسة، البحث على الويب متوقف افتراضيًا؛ وعند تشغيله بمفتاح Tavily أو Exa الخاص بك يُرسَل استعلام قصير يولّده النموذج إلى ذلك المزوّد، ويُحفظ المفتاح في مخزن الجهاز الآمن. تُحمَّل أيقونات المصادر مباشرة من المواقع التي ترى حينها عنوان IP الخاص بك. وفي النسخة الإنتاجية تُرسَل تشخيصات محدودة إلى Sentry: نوع الخطأ، وتتبع المكدس، وإصدار التطبيق، وطراز الجهاز، وإصدار النظام، واللغة، وحالة الذاكرة، وقياسات أداء مأخوذة بالعينة؛ وتحديد الموقع عبر IP معطّل، ولا تُدرَج الموجّهات والمحادثات والمرفقات عمدًا. وتقول السياسة إن هذه البيانات لا تُستخدم للإعلانات أو لتحليل السلوك.',
+          'يملأ المطوّر أيضًا بطاقات الخصوصية في المتجرين، وهي تذكر أنواع بيانات مثل الموقع التقريبي وسجل البحث. ولا يتناولها نص السياسة واحدًا واحدًا؛ انظر الأسئلة الشائعة أدناه.',
         ],
         callouts: [
           { type: 'note', text: 'هذه تصريحات المطوّر نفسه؛ لم تدقق PromptQuorum حركة الشبكة للتطبيق ولم تؤكد أنه لا يغادر الجهاز شيء آخر.' },
@@ -1900,7 +1926,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما لم نتمكن من التحقق منه',
         items: [
           '**الجودة في الاستخدام الفعلي.** لم تشغّل PromptQuorum التطبيق، لذا لم تُقيَّم جودة الإجابات ولا السرعة ولا استهلاك البطارية ولا أي الهواتف تشغّل أي النماذج.',
-          '**التكافؤ على Android.** تصف المصادر ميزات iOS مثل Siri و«الاختصارات» والأداة والإملاء على الجهاز؛ ولا يُذكر أيّها موجود على Android.',
+          '**التكافؤ على Android.** يذكر وصف Google Play المستندات والرؤية والإدخال الصوتي والبحث على الويب، لكنه لا يذكر Siri أو «الاختصارات» أو الأداة؛ ولم يُجرَّب سلوك نسخة Android.',
           '**الفحوص المستقلة.** لا يملك التطبيق شيفرة مصدرية ولا مراجعة مستقلة من جهة خارجية لحركة شبكته.',
           '**حدود الترخيص.** تمنح الشروط (حُدّثت في 5 يناير 2026) ترخيصًا شخصيًا غير تجاري وتقول إن كل نموذج يبقى خاضعًا لترخيص صانعه، لذا يحتاج الاستخدام التجاري إلى تحقق منفصل.',
         ],
@@ -1931,9 +1957,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'التطبيق': '[Off Grid AI](/ar/power-local-llm/off-grid-ai-review)',
-            'المنصات': 'iOS وAndroid وmacOS وWindows',
-            'السعر / الترخيص': 'فريميوم / MIT',
-            'الفرق الأهم': 'مفتوح المصدر ومتاح أيضًا على سطح المكتب',
+            'المنصات': 'iOS وAndroid وmacOS وWindows وLinux',
+            'السعر / الترخيص': 'فريميوم / MIT, AGPL (سطح المكتب)',
+            'الفرق الأهم': 'نواة مفتوحة المصدر (Pro مغلق) ومتاح على سطح المكتب',
           },
         ],
         note: 'تتغير تفاصيل المنافسين كثيرًا؛ تأكد من السعر والترخيص والمنصات الحالية في صفحة كل تطبيق.',
@@ -1944,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما اللغات التي يدعمها التطبيق؟',
-            a: 'تذكر ملاحظات الإصدار في App Store عشر لغات للتطبيق: الإنجليزية والفرنسية والألمانية والإسبانية والروسية والبرتغالية البرازيلية واليابانية والكورية والصينية التقليدية والعربية، وهذه الأخيرة بواجهة من اليمين إلى اليسار. وتضيف قائمة اللغات في الموقع الصينية المبسّطة والهندية اللتين لا يذكرهما نص المتجر.',
+            a: 'يذكر وصف App Store عشر لغات للتطبيق: الإنجليزية والفرنسية والألمانية والإسبانية والروسية والبرتغالية البرازيلية واليابانية والكورية والصينية التقليدية والعربية، وهذه الأخيرة بواجهة من اليمين إلى اليسار. وتضيف قائمة اللغات في الموقع الصينية المبسّطة والهندية اللتين لا يذكرهما نص المتجر.',
           },
           {
             q: 'هل يستطيع استخدام نموذج Apple المدمج؟',
@@ -1958,22 +1984,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'ماذا يحدث لبياناتي إذا حذفت التطبيق؟',
             a: 'تقول السياسة إن المحادثات والنماذج موجودة في تخزين التطبيق، وإن حذف التطبيق يزيل ما خزّنه، وإن المطوّر لا يحتفظ بنسخة على الخادم لحذفها.',
           },
+          { q: 'ماذا تقول بطاقات الخصوصية في المتجرين؟', a: 'يملأ المطوّر البطاقتين بنفسه. وتقول Apple إنها لم تتحقق من بطاقتها التي تذكر الموقع وسجل البحث والمعرّفات وبيانات الاستخدام والتشخيصات على أنها مرتبطة بك. ويذكر Google Play سجلات الأعطال والتشخيصات ومعرّفات الجهاز والموقع التقريبي (اختياري) والتفاعل مع التطبيق وسجل البحث (اختياري)، دون مشاركة مع أطراف ثالثة ومع تشفير أثناء النقل. وتصف سياسة 16 أغسطس 2026 تشخيصات تُرسل إلى Sentry مع تعطيل تحديد الموقع عبر IP ودون ربطها بهوية. ولم تستطع PromptQuorum التحقق مما يرسله التطبيق.' },
+          { q: 'ماذا تقدّم نسخة Android؟', a: 'يذكر وصف Google Play الدردشة بلا إنترنت، والدردشة مع المستندات (PDF وDOCX وCSV وMarkdown والنصوص؛ ولا يدعم ملفات PDF الممسوحة ضوئيًا)، والأسئلة عن الصور، واستيراد GGUF كميزة تجريبية، والتعليمات المخصصة، والمجلدات، والتصدير بصيغة Markdown أو JSON دون المرفقات، والبحث الاختياري على الويب. ويتطلب الإدخال الصوتي Android ‏13 أو أحدث مع أداة تعرّف على الكلام وحزمة لغة متوافقتين. ولا يُذكر Siri أو «الاختصارات» أو الأداة على Android.' },
+          { q: 'بأي نموذج يبدأ هاتف قديم؟', a: 'يقول [كتالوج النماذج](https://kernelai.app/models) لدى الناشر إن 18 من 53 نموذجًا أصغر من 1 GB، وينصح بالبدء بالصغيرة على iPhone قديم؛ والملفات الأكبر تجيب عادةً بشكل أفضل وتولّد النص أبطأ. ويفحص التطبيق الذاكرة ويعطّل النماذج التي لا تتسع لها. وتنبّه [الشروط](https://kernelai.app/terms) إلى أن النموذج قد يخطئ بثقة.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
-        content: 'KernelAI تطبيق دردشة مجاني بلا حساب يشغّل، بحسب مطوّره، 53 نموذجًا مفتوحًا بالكامل على iPhone وiPad وهواتف Android، مع المستندات والرؤية و«الاختصارات». في المقابل هو مغلق المصدر، ومن ناشر واحد، ويمنح ترخيصًا شخصيًا غير تجاري فقط، ولم تستطع PromptQuorum التحقق من جودته أو من ميزاته على Android أو من سلوك شبكته. يناسب المستخدمين الفضوليين الذين يريدون كتالوجًا كبيرًا من النماذج بلا حساب؛ ومن يفضّل المصدر المفتوح يمكنه مقارنة [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)، ومن يريد نسخة Mac يمكنه الاطلاع على [Locally AI](/ar/power-local-llm/locally-ai-review).',
+        content: 'KernelAI تطبيق دردشة مجاني بلا حساب يشغّل، بحسب مطوّره، 53 نموذجًا مفتوحًا بالكامل على iPhone وiPad وهواتف Android، مع المستندات والرؤية، إضافة إلى «الاختصارات» على iOS. في المقابل هو مغلق المصدر، ومن ناشر واحد، ويمنح ترخيصًا شخصيًا غير تجاري فقط، ولم تستطع PromptQuorum التحقق من جودته أو من سلوكه على Android أو من حركة شبكته؛ وتذكر بطاقات الخصوصية في المتجرين بيانات مثل الموقع التقريبي وسجل البحث. يناسب المستخدمين الفضوليين الذين يريدون كتالوجًا كبيرًا من النماذج بلا حساب؛ ومن يفضّل المصدر المفتوح يمكنه مقارنة [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)، ومن يريد نسخة Mac يمكنه الاطلاع على [Locally AI](/ar/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[kernelai.app](https://kernelai.app) — الصفحة الرئيسية وكتالوج النماذج والأسئلة الشائعة، تم التحقق في 24 أكتوبر 2026.',
+          '[kernelai.app](https://kernelai.app) — الصفحة الرئيسية وكتالوج النماذج والأسئلة الشائعة، تم التحقق في 19 ديسمبر 2026.',
           '[سياسة الخصوصية لـ KernelAI](https://kernelai.app/privacy) — معالجة البيانات واستخدام الشبكة والتشخيصات، حُدّثت في 16 أغسطس 2026.',
           '[شروط وأحكام KernelAI](https://kernelai.app/terms) — الترخيص وشروط النماذج، حُدّثت في 5 يناير 2026.',
-          '[KernelAI على App Store](https://apps.apple.com/us/app/id6757350731) — الوصف والإصدار 2.2.0 وملاحظات الإصدار، تم التحقق في 24 أكتوبر 2026.',
-          '[KernelAI على Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ar) — الصفحة وتاريخ التحديث، تم التحقق في 24 أكتوبر 2026.',
+          '[KernelAI على App Store](https://apps.apple.com/us/app/id6757350731) — الوصف والإصدار 2.2.1 وملاحظات الإصدار، تم التحقق في 19 ديسمبر 2026.',
+          '[KernelAI على Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ar) — الصفحة وتاريخ التحديث، تم التحقق في 19 ديسمبر 2026.',
         ],
       },
       relatedReading: {
@@ -1993,17 +2022,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/kernelai-review-hero-zh.webp',
     title: 'KernelAI 评测：适用于 iPhone 和 Android 的免费离线 AI 聊天',
     seoTitle: 'KernelAI 评测：iPhone/安卓离线 AI 聊天',
-    intro: 'KernelAI 是一款适用于 iPhone、iPad 和 Android 的免费应用，它把开放权重语言模型下载到手机上，并通过 llama.cpp 在本机运行，模型存好后无需联网即可聊天。它自 2026 年 1 月起在 App Store 上架，发布者为单一主体，因此本评测仅限于官网、各应用商店页面和隐私政策中的说法（2026 年 10 月 24 日核对）。',
+    intro: 'KernelAI 是一款适用于 iPhone、iPad 和 Android 的免费应用，它把开放权重语言模型下载到手机上，并通过 llama.cpp 在本机运行，模型存好后无需联网即可聊天。它自 2026 年 1 月起在 App Store 上架，发布者为单一主体，因此本评测仅限于官网、各应用商店页面和隐私政策中的说法（2026 年 12 月 19 日核对）。',
     metaDescription: 'KernelAI 评测：适用于 iPhone、iPad 和 Android 的免费离线 AI 聊天，可下载 53 个开放模型。文档、图像输入、数据流向与尚未核实的问题。',
     twitterDescription: 'KernelAI 评测：适用于 iPhone、iPad 和 Android 的免费设备端 AI 聊天应用。模型、文档、数据流向，以及资料未能确认的内容。',
     audience: '正在考虑是否试用这款在手机上运行开放模型的免费应用的 iPhone、iPad 和 Android 用户，他们需要了解它的要求、哪些数据会离开设备，以及资料未能确认的部分。',
-    readTime: '阅读约6分钟',
+    readTime: '阅读约7分钟',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'KernelAI 评测',
@@ -2016,7 +2045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'kernelai app store',
     ],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
-    leadAnswerBlock: '**KernelAI（iOS 版本 2.2.0，2026 年 10 月 15 日更新）是一款免费聊天应用，可在手机上运行 53 个可下载的开放模型，大小从 112 MB 到 3.11 GB。** 它是闭源的，因此其说法依据的是开发者自己的页面。PromptQuorum 没有安装或测试过它；这里的所有内容都来自 [kernelai.app](https://kernelai.app)、各应用商店页面和隐私政策。',
+    leadAnswerBlock: '**KernelAI（iOS 版 2.2.1，2026 年 11 月 27 日更新）是一款免费聊天应用，在手机本机运行 53 个可下载的开放模型（112 MB 至 3.11 GB）。** 它是闭源的。PromptQuorum 未做测试；资料来自 [kernelai.app](https://kernelai.app)、应用商店页面和隐私政策。',
     quickAnswerTop: {
       zh: {
         question: 'KernelAI 真的在手机本机运行吗？',
@@ -2027,7 +2056,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '两个“快捷指令”操作让 Siri 或自动化可以向应用提问，或从文档中提取文字。',
           '网页搜索默认关闭，需要你自己的 Tavily 或 Exa API 密钥。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2056,14 +2085,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '从 App Store 或 Google Play 安装，用 Wi-Fi 一次性下载想要的模型，之后即可离线聊天，也可以附加文档或照片。' },
         ],
         items: [
-          '维护情况：iOS 版本 2.2.0 于 2026 年 10 月 15 日发布，Google Play 显示相同的更新日期，因此不适用“长期未更新”警告。',
+          '维护情况：iOS 版本 2.2.1 于 2026 年 11 月 27 日发布，Google Play 显示相同的更新日期，因此不适用“长期未更新”警告。',
           '费用：免费，无需账号或订阅；可选打赏不会解锁任何功能。',
           '设备：iOS 或 iPadOS 16.4 及以上，Android 7.0 及以上；应用会禁用你的设备无法运行的模型。',
           '模型：来自 15 家实验室的 53 个开放模型，包括 Qwen、Llama、Gemma、Phi、DeepSeek 和 Mistral。',
           '透明度：闭源，发布者为单一主体，未找到代码仓库。',
         ],
         callouts: [
-          { type: 'note', text: '本评测基于官网、App Store 与 Google Play 页面以及隐私政策（2026 年 10 月 24 日核对）。PromptQuorum 没有安装、测试或对该应用做基准测试。' },
+          { type: 'note', text: '本评测基于官网、App Store 与 Google Play 页面以及隐私政策（2026 年 12 月 19 日核对）。PromptQuorum 没有安装、测试或对该应用做基准测试。' },
         ],
       },
       overview: {
@@ -2090,7 +2119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': '隐私政策', '详情': '[KernelAI 隐私政策](https://kernelai.app/privacy)' },
           { '项目': '许可', '详情': '闭源；未找到代码仓库' },
         ],
-        note: '评测版本：iOS 版 2.2.0，据 [App Store 页面](https://apps.apple.com/us/app/id6757350731)于 2026 年 10 月 15 日发布；首次发布是在 2026 年 1 月 17 日。[Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=zh-CN) 显示 2026 年 10 月 15 日有更新，但未能读取其版本号。商店名称因国家而异，例如德国为“KernelAI - Offline-KI-Chat”，日本为“KernelAI - オフラインAIチャット”。',
+        note: '评测版本：iOS 版 2.2.1，据 [App Store 页面](https://apps.apple.com/us/app/id6757350731)于 2026 年 11 月 27 日发布；首次发布是在 2026 年 1 月 17 日。[Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=zh-CN) 显示 2026 年 11 月 27 日有更新，但未能读取其版本号。商店名称因国家而异，例如德国为“KernelAI - Offline-KI-Chat”，日本为“KernelAI - オフラインAIチャット”。',
       },
       requirements: {
         id: 'requirements',
@@ -2104,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '项目': '应用大小', '资料中的说法': 'iOS 版下载模型前约 90 MB' },
           { '项目': '模型存储', '资料中的说法': '每个模型 112 MB 至 3.11 GB' },
           { '项目': '内存', '资料中的说法': '未公布 RAM 数值；应用会检查内存并禁用设备无法运行的模型' },
-          { '项目': '年龄分级', '资料中的说法': '美国 App Store 页面为 17+' },
+          { '项目': '年龄分级', '资料中的说法': '美国 App Store 页面为 16+' },
         ],
         note: '资料没有给出支持的手机列表，因此哪些设备能运行较大的模型并未说明。',
       },
@@ -2128,7 +2157,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**模型。** 目录中的 53 个模型可按提供方、用途（编程、视觉、思考、长上下文、角色扮演、网页搜索）和大小筛选。',
           '**文档与视觉。** 支持 PDF、DOCX、CSV、Markdown 和文本文件，并可借助兼容的视觉模型读取照片、截图和图表。',
-          '**语音。** 听写使用 iPhone 自带的设备端语音识别，回复可用系统语音朗读。',
+          '**语音。** 听写使用 iPhone 自带的设备端语音识别，回复可用系统语音朗读。据 Google Play，Android 上的语音输入需要 Android 13 及以上。',
           '**控制。** 每个模型可设置系统提示词和生成参数，并显示每秒 token 数、上下文用量以及推理模型的思考输出。',
           '**整理。** 文件夹、历史搜索、对话分支、消息编辑与重新生成、导出，以及 iOS 上的共享菜单入口和主屏幕小组件。',
           '**自有模型。** 可从“文件”、URL 或自己网络中的服务器导入 GGUF 文件，并标记为实验性。',
@@ -2140,6 +2169,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**据隐私政策（2026 年 8 月 16 日更新），聊天、提示词、附加文件、图像和语音转写都留在设备上，开发者称不会将其上传到自己的服务器。** 模型从 Hugging Face 下载，据政策，对方能看到 IP 地址等连接信息，但看不到你的聊天内容。',
           '据政策，网页搜索默认关闭；用你自己的 Tavily 或 Exa 密钥开启后，模型生成的简短查询会发送给该服务商，密钥保存在设备的安全存储中。来源图标直接从各网站加载，这些网站因此能看到你的 IP 地址。在正式版应用中，有限的诊断信息会发送给 Sentry：错误类型、堆栈跟踪、应用版本、设备型号、系统版本、区域设置、内存状态和抽样的性能计时；基于 IP 的位置推断已关闭，提示词、对话和附件不会被有意包含。政策称这些数据不用于广告或行为分析。',
+          '开发者还填写了两家应用商店的隐私标签，其中列出了大致位置和搜索记录等数据类型。政策正文没有逐项说明，详见下方常见问题。',
         ],
         callouts: [
           { type: 'note', text: '这些是开发者自己的说法；PromptQuorum 没有审计该应用的网络流量，也无法确认没有其他数据离开设备。' },
@@ -2159,7 +2189,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '我们无法核实的内容',
         items: [
           '**实际使用质量。** PromptQuorum 没有运行该应用，因此回答质量、速度、耗电量以及哪些手机能运行哪些模型均未评估。',
-          '**Android 功能对等。** 资料描述的 Siri、快捷指令、小组件和设备端听写是 iOS 功能；哪些在 Android 上可用并未说明。',
+          '**Android 功能对等。** Google Play 说明列出了文档、视觉、语音输入和网页搜索，但没有 Siri、快捷指令或小组件；Android 版的实际表现未经试用。',
           '**独立核查。** 该应用没有源代码，也没有第三方对其网络流量的审查。',
           '**许可限制。** 条款（2026 年 1 月 5 日更新）仅授予个人、非商业许可，并称每个模型仍受其作者许可约束，商业使用需另行核实。',
         ],
@@ -2173,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '应用': '[Locally AI](/zh/power-local-llm/locally-ai-review)', '平台': 'iPhone、iPad、Mac', '价格 / 许可': '免费 / 闭源', '主要区别': '通过 MLX 在 Apple 设备上运行开放模型；无 Android 版' },
           { '应用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)', '平台': 'iOS、Android', '价格 / 许可': '免费 / MIT', '主要区别': '开源客户端，有公开仓库，覆盖两大手机平台' },
           { '应用': '[Private LLM](/zh/power-local-llm/private-llm-review)', '平台': 'iPhone、iPad、Mac', '价格 / 许可': '付费 / 闭源', '主要区别': '面向 Apple 设备的付费应用，而非免费应用' },
-          { '应用': '[Off Grid AI](/zh/power-local-llm/off-grid-ai-review)', '平台': 'iOS、Android、macOS、Windows', '价格 / 许可': '免费增值 / MIT', '主要区别': '开源，并提供桌面版' },
+          { '应用': '[Off Grid AI](/zh/power-local-llm/off-grid-ai-review)', '平台': 'iOS、Android、macOS、Windows、Linux', '价格 / 许可': '免费增值 / MIT, AGPL （桌面版）', '主要区别': '核心开源（Pro 闭源），并提供桌面版' },
         ],
         note: '竞品信息经常变化；请在各应用自己的页面确认当前价格、许可和平台。',
       },
@@ -2181,26 +2211,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '应用支持哪些语言？', a: 'App Store 更新说明列出十种应用语言：英语、法语、德语、西班牙语、俄语、巴西葡萄牙语、日语、韩语、繁体中文和阿拉伯语（界面从右向左）。官网的语言菜单还包含简体中文和印地语，商店文字中没有提到。' },
+          { q: '应用支持哪些语言？', a: 'App Store 应用说明列出十种应用语言：英语、法语、德语、西班牙语、俄语、巴西葡萄牙语、日语、韩语、繁体中文和阿拉伯语（界面从右向左）。官网的语言菜单还包含简体中文和印地语，商店文字中没有提到。' },
           { q: '它能使用 Apple 内置模型吗？', a: 'App Store 说明称，在受支持的 iOS 26 设备上，Apple 内置的设备端模型可在后台作答，而下载的模型运行时可能会打开 KernelAI。' },
           { q: '网页搜索要花钱吗？', a: 'KernelAI 本身不收费，但你必须提供自己的 Tavily 或 Exa 密钥，App Store 说明提示服务商可能收取费用。' },
           { q: '删除应用后我的数据会怎样？', a: '政策称对话和模型存放在应用存储中，删除应用即移除它保存的内容，开发者没有需要删除的服务器端副本。' },
+          { q: '应用商店的隐私标签写了什么？', a: '两份标签都由开发者填写。Apple 说明未对其进行核实，标签称位置、搜索记录、标识符、使用数据和诊断信息会与你关联。Google Play 列出崩溃日志、诊断信息、设备 ID、大致位置（可选）、应用内互动和搜索记录（可选），称不与第三方共享，传输过程加密。2026 年 8 月 16 日的隐私政策描述了发送给 Sentry 的诊断信息，基于 IP 的位置推断已关闭，且不与身份关联。PromptQuorum 无法核实应用实际发送了什么。' },
+          { q: 'Android 版有哪些功能？', a: 'Google Play 说明列出离线聊天、文档对话（PDF、DOCX、CSV、Markdown 和文本；不支持扫描版 PDF）、图片提问、预览版 GGUF 导入、自定义指令、文件夹、导出为 Markdown 或 JSON（不含附件）以及可选的网页搜索。语音输入需要 Android 13 及以上，并配有兼容的语音识别器和语言包。说明中没有提到 Android 上的 Siri、快捷指令或小组件。' },
+          { q: '旧手机应该从哪个模型开始？', a: '发布者的[模型目录](https://kernelai.app/models)称 53 个模型中有 18 个小于 1 GB，并建议旧 iPhone 从小模型开始；文件越大通常回答越好，生成也越慢。应用会检查内存，禁用装不下的模型。[使用条款](https://kernelai.app/terms)提醒，模型可能自信地给出错误答案。' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
-        content: 'KernelAI 是一款免费、无需账号的聊天应用，据开发者称可在 iPhone、iPad 和 Android 手机上完全本地运行 53 个开放模型，并提供文档、视觉和快捷指令支持。但它闭源、发布者为单一主体、仅授予个人非商业许可，而且 PromptQuorum 无法核实其质量、Android 功能和网络行为。它适合想不注册账号就体验大量模型的好奇用户；偏好开源的读者可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)，需要 Mac 版本的读者可看看 [Locally AI](/zh/power-local-llm/locally-ai-review)。',
+        content: 'KernelAI 是一款免费、无需账号的聊天应用，据开发者称可在 iPhone、iPad 和 Android 手机上完全本地运行 53 个开放模型，并支持文档和视觉功能，iOS 上还支持快捷指令。但它闭源、发布者为单一主体、仅授予个人非商业许可，而且 PromptQuorum 无法核实其质量、在 Android 上的表现和网络流量；应用商店的隐私标签列有大致位置和搜索记录等数据。它适合想不注册账号就体验大量模型的好奇用户；偏好开源的读者可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)，需要 Mac 版本的读者可看看 [Locally AI](/zh/power-local-llm/locally-ai-review)。',
       },
       sources: {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[kernelai.app](https://kernelai.app) — 首页、模型目录和常见问题（2026 年 10 月 24 日核对）。',
+          '[kernelai.app](https://kernelai.app) — 首页、模型目录和常见问题（2026 年 12 月 19 日核对）。',
           '[KernelAI 隐私政策](https://kernelai.app/privacy) — 数据处理、网络使用和诊断信息（2026 年 8 月 16 日更新）。',
           '[KernelAI 条款与条件](https://kernelai.app/terms) — 许可与模型条款（2026 年 1 月 5 日更新）。',
-          '[App Store 上的 KernelAI](https://apps.apple.com/us/app/id6757350731) — 说明、版本 2.2.0 和更新说明（2026 年 10 月 24 日核对）。',
-          '[Google Play 上的 KernelAI](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=zh-CN) — 商店页面和更新日期（2026 年 10 月 24 日核对）。',
+          '[App Store 上的 KernelAI](https://apps.apple.com/us/app/id6757350731) — 说明、版本 2.2.1 和更新说明（2026 年 12 月 19 日核对）。',
+          '[Google Play 上的 KernelAI](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=zh-CN) — 商店页面和更新日期（2026 年 12 月 19 日核对）。',
         ],
       },
       relatedReading: {
@@ -2220,17 +2253,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/kernelai-review-hero-ko.webp',
     title: 'KernelAI 리뷰: iPhone·Android용 무료 오프라인 AI 채팅',
     seoTitle: 'KernelAI 리뷰: 무료 오프라인 AI 채팅 앱',
-    intro: 'KernelAI는 오픈 웨이트 언어 모델을 휴대폰에 내려받아 llama.cpp로 기기에서 직접 실행하는 iPhone·iPad·Android용 무료 앱으로, 모델을 저장해 두면 연결 없이도 채팅할 수 있습니다. 2026년 1월부터 App Store에 올라와 있고 단일 게시자가 낸 앱이므로, 이 리뷰는 공식 웹사이트와 각 스토어 페이지, 개인정보 처리방침의 설명(2026년 10월 24일 확인)에 한정합니다.',
+    intro: 'KernelAI는 오픈 웨이트 언어 모델을 휴대폰에 내려받아 llama.cpp로 기기에서 직접 실행하는 iPhone·iPad·Android용 무료 앱으로, 모델을 저장해 두면 연결 없이도 채팅할 수 있습니다. 2026년 1월부터 App Store에 올라와 있고 단일 게시자가 낸 앱이므로, 이 리뷰는 공식 웹사이트와 각 스토어 페이지, 개인정보 처리방침의 설명(2026년 12월 19일 확인)에 한정합니다.',
     metaDescription: 'KernelAI 리뷰: iPhone·iPad·Android용 무료 오프라인 AI 채팅. 내려받을 수 있는 오픈 모델 53개, 문서와 이미지 입력, 데이터 흐름, 확인하지 못한 점.',
     twitterDescription: 'KernelAI 리뷰: iPhone·iPad·Android용 무료 온디바이스 AI 채팅 앱. 모델, 문서, 데이터 흐름, 출처가 확인하지 못한 점.',
     audience: '휴대폰에서 오픈 모델을 실행하는 무료 앱을 써 볼지 고민하는 iPhone·iPad·Android 사용자로, 요구 사항과 기기 밖으로 나가는 정보, 출처가 확인하지 못한 점을 알고 싶은 분.',
-    readTime: '6분 읽기',
+    readTime: '7분 읽기',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
     primaryTerm: 'KernelAI 리뷰',
@@ -2243,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'kernelai app store',
     ],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Android'],
-    leadAnswerBlock: '**KernelAI(iOS 버전 2.2.0, 2026년 10월 15일 업데이트)는 112 MB에서 3.11 GB까지 내려받을 수 있는 오픈 모델 53개를 휴대폰에서 직접 실행하는 무료 채팅 앱입니다.** 비공개 소스이므로 주장의 근거는 개발자 자신의 페이지입니다. PromptQuorum은 설치나 테스트를 하지 않았으며, 여기에 쓴 내용은 모두 [kernelai.app](https://kernelai.app), 각 스토어 페이지, 개인정보 처리방침에서 가져왔습니다.',
+    leadAnswerBlock: '**KernelAI(iOS 버전 2.2.1, 2026년 11월 27일 업데이트)는 112 MB~3.11 GB의 오픈 모델 53개를 휴대폰에서 직접 실행하는 무료 채팅 앱입니다.** 비공개 소스입니다. PromptQuorum은 테스트하지 않았으며, 근거는 [kernelai.app](https://kernelai.app), 스토어 페이지, 개인정보 처리방침입니다.',
     quickAnswerTop: {
       ko: {
         question: 'KernelAI는 정말 휴대폰에서 실행됩니까?',
@@ -2254,7 +2287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '단축어의 두 가지 동작으로 Siri나 자동화에서 앱에 질문하거나 문서의 텍스트를 추출할 수 있습니다.',
           '웹 검색은 기본적으로 꺼져 있으며 본인의 Tavily 또는 Exa API 키가 필요합니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2283,14 +2316,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'App Store나 Google Play에서 설치하고 원하는 모델을 Wi-Fi로 한 번 내려받으면, 문서나 사진을 첨부해 오프라인으로 대화할 수 있습니다.' },
         ],
         items: [
-          '유지 관리: iOS 버전 2.2.0은 2026년 10월 15일에 공개되었고 Google Play도 같은 업데이트 날짜를 표시하므로, 방치된 프로젝트 경고는 해당되지 않습니다.',
+          '유지 관리: iOS 버전 2.2.1은 2026년 11월 27일에 공개되었고 Google Play도 같은 업데이트 날짜를 표시하므로, 방치된 프로젝트 경고는 해당되지 않습니다.',
           '비용: 계정과 구독 없이 무료이며, 선택 사항인 후원으로 열리는 기능은 없습니다.',
           '기기: iOS·iPadOS 16.4 이상, Android 7.0 이상. 기기에서 실행할 수 없는 모델은 앱이 비활성화합니다.',
           '모델: 15개 연구 기관의 오픈 모델 53개(Qwen, Llama, Gemma, Phi, DeepSeek, Mistral 등).',
           '투명성: 비공개 소스이며 게시자는 단일 주체이고, 저장소는 찾지 못했습니다.',
         ],
         callouts: [
-          { type: 'note', text: '이 리뷰는 공식 웹사이트, App Store·Google Play 페이지, 개인정보 처리방침(2026년 10월 24일 확인)에 근거합니다. PromptQuorum은 앱을 설치·테스트·벤치마크하지 않았습니다.' },
+          { type: 'note', text: '이 리뷰는 공식 웹사이트, App Store·Google Play 페이지, 개인정보 처리방침(2026년 12월 19일 확인)에 근거합니다. PromptQuorum은 앱을 설치·테스트·벤치마크하지 않았습니다.' },
         ],
       },
       overview: {
@@ -2317,7 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '개인정보 처리방침', '세부 내용': '[KernelAI 개인정보 처리방침](https://kernelai.app/privacy)' },
           { '항목': '라이선스', '세부 내용': '비공개 소스. 저장소는 찾지 못했습니다' },
         ],
-        note: '확인한 버전: iOS 2.2.0. [App Store 페이지](https://apps.apple.com/us/app/id6757350731)에 따르면 2026년 10월 15일에 공개되었고 최초 공개는 2026년 1월 17일입니다. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ko)도 2026년 10월 15일 업데이트를 표시하지만 버전 번호는 읽지 못했습니다. 스토어 이름은 국가마다 달라서, 예를 들어 독일에서는 \'KernelAI - Offline-KI-Chat\', 일본에서는 \'KernelAI - オフラインAIチャット\'입니다.',
+        note: '확인한 버전: iOS 2.2.1. [App Store 페이지](https://apps.apple.com/us/app/id6757350731)에 따르면 2026년 11월 27일에 공개되었고 최초 공개는 2026년 1월 17일입니다. [Google Play](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ko)도 2026년 11월 27일 업데이트를 표시하지만 버전 번호는 읽지 못했습니다. 스토어 이름은 국가마다 달라서, 예를 들어 독일에서는 \'KernelAI - Offline-KI-Chat\', 일본에서는 \'KernelAI - オフラインAIチャット\'입니다.',
       },
       requirements: {
         id: 'requirements',
@@ -2331,7 +2364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '앱 크기', '출처의 설명': 'iOS 기준 모델을 내려받기 전 약 90 MB' },
           { '항목': '모델 저장 공간', '출처의 설명': '모델당 112 MB~3.11 GB' },
           { '항목': '메모리', '출처의 설명': 'RAM 수치는 공개되지 않음. 앱이 메모리를 확인해 기기에서 실행할 수 없는 모델을 비활성화합니다' },
-          { '항목': '연령 등급', '출처의 설명': '미국 App Store 페이지 기준 17+' },
+          { '항목': '연령 등급', '출처의 설명': '미국 App Store 페이지 기준 16+' },
         ],
         note: '출처에 지원 기기 목록이 없으므로 어떤 기기가 큰 모델을 실행할 수 있는지는 나와 있지 않습니다.',
       },
@@ -2357,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**모델.** 카탈로그의 53개 모델을 제공사, 용도(코딩, 비전, 사고, 긴 컨텍스트, 롤플레이, 웹 검색), 크기로 걸러 볼 수 있습니다.',
           '**문서와 비전.** PDF, DOCX, CSV, Markdown, 텍스트 파일을 지원하고, 호환되는 비전 모델로 사진·스크린샷·차트를 읽을 수 있습니다.',
-          '**음성.** 받아쓰기는 iPhone 자체의 온디바이스 음성 인식을 사용하며, 답변은 시스템 음성으로 읽어 줄 수 있습니다.',
+          '**음성.** 받아쓰기는 iPhone 자체의 온디바이스 음성 인식을 사용하며, 답변은 시스템 음성으로 읽어 줄 수 있습니다. Google Play에 따르면 Android의 음성 입력에는 Android 13 이상이 필요합니다.',
           '**제어.** 모델별 시스템 프롬프트와 생성 매개변수, 초당 토큰 수, 컨텍스트 사용량, 추론 모델의 사고 출력을 볼 수 있습니다.',
           '**정리.** 폴더, 기록 검색, 채팅 분기, 메시지 편집과 다시 생성, 내보내기, 공유 시트 항목, iOS 홈 화면 위젯이 있습니다.',
           '**내 모델.** GGUF 파일을 \'파일\', URL, 같은 네트워크의 서버에서 가져올 수 있으며 실험적 기능으로 표시됩니다.',
@@ -2369,6 +2402,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**개인정보 처리방침(2026년 8월 16일 갱신)에 따르면 채팅, 프롬프트, 첨부 파일, 이미지, 음성 전사는 기기에 머물며, 개발자는 이를 자체 서버에 업로드하지 않는다고 밝힙니다.** 모델은 Hugging Face에서 내려받으며, 방침에 따르면 그쪽에서는 IP 주소 같은 연결 정보는 보이지만 채팅은 보이지 않습니다.',
           '방침에 따르면 웹 검색은 기본적으로 꺼져 있습니다. 본인의 Tavily 또는 Exa 키로 켜면 모델이 만든 짧은 검색어가 해당 제공사로 전송되고, 키는 기기의 보안 저장소에 보관됩니다. 출처 아이콘은 각 웹사이트에서 직접 불러오므로 해당 사이트에 IP 주소가 보입니다. 정식 앱에서는 오류 유형, 스택 트레이스, 앱 버전, 기기 모델, OS 버전, 로캘, 메모리 상태, 샘플링한 성능 측정값 같은 제한된 진단 정보가 Sentry로 전송되며, IP 기반 위치 추정은 꺼져 있고 프롬프트·대화·첨부 파일은 의도적으로 포함되지 않습니다. 방침은 이 데이터를 광고나 행동 분석에 쓰지 않는다고 밝힙니다.',
+          '개발자는 두 스토어의 개인정보 표시도 직접 작성했으며, 여기에는 대략적인 위치와 검색 기록 같은 데이터 유형이 올라 있습니다. 처리방침 본문은 이를 하나씩 설명하지 않으니 아래 자주 묻는 질문을 참고하세요.',
         ],
         callouts: [
           { type: 'note', text: '이는 개발자 자신의 설명입니다. PromptQuorum은 앱의 네트워크 트래픽을 감사하지 않았고 그 밖의 정보가 기기 밖으로 나가지 않는다는 점도 확인하지 못했습니다.' },
@@ -2388,7 +2422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '확인하지 못한 점',
         items: [
           '**실사용 품질.** PromptQuorum은 앱을 실행해 보지 않았으므로 답변 품질, 속도, 배터리 소모, 어떤 기기가 어떤 모델을 실행하는지는 평가하지 않았습니다.',
-          '**Android 기능 동등성.** 출처가 설명하는 Siri, 단축어, 위젯, 온디바이스 받아쓰기는 iOS 기능이며, Android에 무엇이 있는지는 나와 있지 않습니다.',
+          '**Android 기능 동등성.** Google Play 설명에는 문서, 비전, 음성 입력, 웹 검색이 있지만 Siri, 단축어, 위젯은 없습니다. Android 버전의 동작은 직접 써 보지 않았습니다.',
           '**독립적 검증.** 소스 코드가 없고 네트워크 트래픽에 대한 제3자 검토도 없습니다.',
           '**라이선스 제한.** 약관(2026년 1월 5일 갱신)은 개인·비상업적 사용 허가를 부여하고 각 모델은 제작자의 라이선스를 따른다고 밝히므로, 업무용 사용은 별도 확인이 필요합니다.',
         ],
@@ -2414,9 +2448,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '앱': '[Private LLM](/ko/power-local-llm/private-llm-review)', '플랫폼': 'iPhone, iPad, Mac', '가격 / 라이선스': '유료 / 비공개 소스', '주요 차이': '무료가 아닌 Apple 기기용 유료 앱' },
           {
             '앱': '[Off Grid AI](/ko/power-local-llm/off-grid-ai-review)',
-            '플랫폼': 'iOS, Android, macOS, Windows',
-            '가격 / 라이선스': '프리미엄 / MIT',
-            '주요 차이': '오픈 소스이며 데스크톱에서도 사용 가능',
+            '플랫폼': 'iOS, Android, macOS, Windows, Linux',
+            '가격 / 라이선스': '프리미엄 / MIT, AGPL (데스크톱)',
+            '주요 차이': '코어는 오픈 소스(Pro는 비공개)이며 데스크톱 지원',
           },
         ],
         note: '경쟁 앱 정보는 자주 바뀌므로 각 앱의 스토어 페이지에서 현재 가격, 라이선스, 플랫폼을 확인하세요.',
@@ -2427,27 +2461,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '어떤 언어를 지원합니까?',
-            a: 'App Store 릴리스 노트는 영어, 프랑스어, 독일어, 스페인어, 러시아어, 브라질 포르투갈어, 일본어, 한국어, 번체 중국어, 아랍어(오른쪽에서 왼쪽 인터페이스)의 10개 앱 언어를 명시합니다. 웹사이트의 언어 메뉴에는 스토어 문구에 없는 간체 중국어와 힌디어도 있습니다.',
+            a: 'App Store 설명은 영어, 프랑스어, 독일어, 스페인어, 러시아어, 브라질 포르투갈어, 일본어, 한국어, 번체 중국어, 아랍어(오른쪽에서 왼쪽 인터페이스)의 10개 앱 언어를 명시합니다. 웹사이트의 언어 메뉴에는 스토어 문구에 없는 간체 중국어와 힌디어도 있습니다.',
           },
           { q: 'Apple 내장 모델을 쓸 수 있습니까?', a: 'App Store 설명에 따르면 지원되는 iOS 26 기기에서는 Apple의 내장 온디바이스 모델이 백그라운드에서 답할 수 있고, 내려받은 모델은 실행되는 동안 KernelAI를 열 수 있습니다.' },
           { q: '웹 검색은 비용이 듭니까?', a: 'KernelAI는 요금을 받지 않지만 본인의 Tavily 또는 Exa 키가 필요하며, App Store 설명은 제공사 요금이 부과될 수 있다고 안내합니다.' },
           { q: '앱을 삭제하면 데이터는 어떻게 됩니까?', a: '방침에 따르면 대화와 모델은 앱 저장소에 있고, 앱을 삭제하면 저장된 내용이 제거되며, 개발자에게는 삭제할 서버 측 사본이 없습니다.' },
+          { q: '스토어의 개인정보 표시에는 무엇이 적혀 있습니까?', a: '두 표시 모두 개발자가 작성합니다. Apple은 검증하지 않았다고 밝히며, 위치, 검색 기록, 식별자, 사용 데이터, 진단 정보가 사용자와 연결된다고 되어 있습니다. Google Play에는 비정상 종료 로그, 진단, 기기 ID, 대략적인 위치(선택), 앱 상호작용, 검색 기록(선택)이 올라 있고, 제3자와 공유하지 않으며 전송 중 암호화한다고 되어 있습니다. 2026년 8월 16일자 처리방침은 IP 위치 추정을 끈 채 Sentry로 보내는 진단 정보를 설명하며 신원과 연결되지 않는다고 합니다. 앱이 실제로 무엇을 보내는지는 PromptQuorum이 확인하지 못했습니다.' },
+          { q: 'Android 버전은 무엇을 제공합니까?', a: 'Google Play 설명에는 오프라인 채팅, 문서 채팅(PDF, DOCX, CSV, Markdown, 텍스트. 스캔한 PDF는 지원하지 않음), 이미지 질문, 미리보기 단계의 GGUF 가져오기, 맞춤 지침, 폴더, 첨부를 제외한 Markdown·JSON 내보내기, 선택형 웹 검색이 있습니다. 음성 입력은 Android 13 이상과 호환되는 음성 인식기, 언어 팩이 필요합니다. Android 설명에는 Siri, 단축어, 위젯이 없습니다.' },
+          { q: '오래된 휴대폰은 어떤 모델부터 시작하면 좋습니까?', a: '게시자의 [모델 카탈로그](https://kernelai.app/models)는 53개 중 18개가 1 GB 미만이라고 밝히며, 오래된 iPhone에서는 작은 모델부터 시작하라고 안내합니다. 파일이 클수록 대체로 답이 좋아지지만 생성은 느려집니다. 앱은 메모리를 확인해 들어가지 않는 모델을 비활성화합니다. [이용 약관](https://kernelai.app/terms)은 모델이 확신에 차서 틀릴 수 있다고 경고합니다.' },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
-        content: 'KernelAI는 개발자의 설명에 따르면 오픈 모델 53개를 iPhone·iPad·Android 휴대폰에서 전부 로컬로 실행하는 계정 불필요 무료 채팅 앱이며, 문서·비전·단축어도 지원합니다. 반면 비공개 소스이고 게시자가 단일 주체이며 개인·비상업적 사용만 허용하고, PromptQuorum은 품질, Android 기능, 네트워크 동작을 확인하지 못했습니다. 계정 없이 많은 모델을 써 보고 싶은 호기심 많은 사용자에게 어울리며, 오픈 소스를 원하면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), Mac 버전을 찾는다면 [Locally AI](/ko/power-local-llm/locally-ai-review)를 비교해 보세요.',
+        content: 'KernelAI는 개발자의 설명에 따르면 오픈 모델 53개를 iPhone·iPad·Android 휴대폰에서 전부 로컬로 실행하는 계정 불필요 무료 채팅 앱이며, 문서·비전을 지원하며, iOS에서는 단축어도 지원합니다. 반면 비공개 소스이고 게시자가 단일 주체이며 개인·비상업적 사용만 허용하고, PromptQuorum은 품질, Android에서의 동작, 네트워크 트래픽을 확인하지 못했습니다. 스토어의 개인정보 표시에는 대략적인 위치와 검색 기록 같은 데이터가 올라 있습니다. 계정 없이 많은 모델을 써 보고 싶은 호기심 많은 사용자에게 어울리며, 오픈 소스를 원하면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), Mac 버전을 찾는다면 [Locally AI](/ko/power-local-llm/locally-ai-review)를 비교해 보세요.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[kernelai.app](https://kernelai.app) — 홈페이지, 모델 카탈로그, FAQ(2026년 10월 24일 확인).',
+          '[kernelai.app](https://kernelai.app) — 홈페이지, 모델 카탈로그, FAQ(2026년 12월 19일 확인).',
           '[KernelAI 개인정보 처리방침](https://kernelai.app/privacy) — 데이터 처리, 네트워크 사용, 진단 정보(2026년 8월 16일 갱신).',
           '[KernelAI 이용 약관](https://kernelai.app/terms) — 라이선스와 모델 조건(2026년 1월 5일 갱신).',
-          '[App Store의 KernelAI](https://apps.apple.com/us/app/id6757350731) — 설명, 버전 2.2.0, 릴리스 노트(2026년 10월 24일 확인).',
-          '[Google Play의 KernelAI](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ko) — 스토어 페이지와 업데이트 날짜(2026년 10월 24일 확인).',
+          '[App Store의 KernelAI](https://apps.apple.com/us/app/id6757350731) — 설명, 버전 2.2.1, 릴리스 노트(2026년 12월 19일 확인).',
+          '[Google Play의 KernelAI](https://play.google.com/store/apps/details?id=com.kernelai.app&hl=ko) — 스토어 페이지와 업데이트 날짜(2026년 12월 19일 확인).',
         ],
       },
       relatedReading: {
