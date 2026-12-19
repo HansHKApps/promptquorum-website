@@ -182,42 +182,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            Engine: "llama.cpp",
+            Engine: "[llama.cpp](/power-local-llm/llama-cpp-explained)",
             "Runs on": "Windows, Linux, Mac",
             Solves: "Runs almost anywhere"
           },
           {
-            Engine: "Strata",
+            Engine: "[Strata](/power-local-llm/strata-review)",
             "Runs on": "Windows, Linux, Mac",
             Solves: "Large MoE model, small GPU"
           },
           {
-            Engine: "Basalt",
+            Engine: "[Basalt](/power-local-llm/basalt-review)",
             "Runs on": "Nvidia Blackwell only",
             Solves: "Speed on Blackwell"
           },
           {
-            Engine: "MLX / MLX LM",
+            Engine: "[MLX / MLX LM](/power-local-llm/mlx-lm-explained)",
             "Runs on": "Apple Silicon",
             Solves: "Native Mac performance"
           },
           {
-            Engine: "Splash",
+            Engine: "[Splash](/power-local-llm/splash-review)",
             "Runs on": "Mac M3 or newer",
             Solves: "Faster writing"
           },
           {
-            Engine: "oMLX",
+            Engine: "[oMLX](/power-local-llm/omlx-review)",
             "Runs on": "Apple Silicon, macOS 15+",
             Solves: "Agents and repeated context"
           },
           {
-            Engine: "vLLM",
+            Engine: "[vLLM](/power-local-llm/vllm-explained)",
             "Runs on": "Linux (Nvidia, AMD, Intel, CPU); Mac via plugin",
             Solves: "Many requests at once"
           },
           {
-            Engine: "SGLang",
+            Engine: "[SGLang](/power-local-llm/sglang-explained)",
             "Runs on": "Nvidia, AMD, Intel, Apple and more",
             Solves: "Many requests at once"
           }
@@ -237,7 +237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       basalt: {
         id: "basalt",
         title: "Basalt: Built for Nvidia Blackwell",
-        content: "[Basalt](https://github.com/jesdga95/basalt) is an open-source engine for Nvidia Blackwell GPUs on Linux and Windows, including DGX Spark and RTX Spark machines. It needs CUDA 13. It runs its own model packs, for example in the NVFP4 format, and can park expert weights in system RAM, which is much faster to reach than an SSD.\n\nDo not use it for older RTX or AMD cards. A separate Mac project has the same name. It supports a listed set of models and serves OpenAI- and Anthropic-compatible APIs."
+        content: "[Basalt](https://github.com/jesdga95/basalt) is an open-source engine for Nvidia Blackwell GPUs on Linux and Windows, including DGX Spark and RTX Spark machines. It needs CUDA 13. It runs its own model packs, for example in the NVFP4 format, and can park expert weights in system RAM, which is much faster to reach than an SSD.\n\nDo not use it for older RTX or AMD cards. A separate Mac project has the same name. It supports a listed set of models and serves OpenAI- and Anthropic-compatible APIs. More in our [Basalt review](/power-local-llm/basalt-review)."
       },
       mlx: {
         id: "mlx",
@@ -247,7 +247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       splash: {
         id: "splash",
         title: "Splash: Faster Writing by Guessing Ahead",
-        content: "Normal engines produce one token at a time. With **speculative decoding**, a small draft model guesses the next several tokens and the large model checks them in one pass. Wrong guesses are thrown away, so the check protects quality.\n\n[Splash](https://github.com/incoai/splash) pairs a target model with a DFlash 2 drafter. It needs an Apple M3 or newer and macOS 26.4 or later. A related method, multi-token prediction (MTP), is trained into the model itself and is also available outside the Mac, for example in llama.cpp. It supports a listed set of model families, offers OpenAI- and Anthropic-compatible APIs and also batches concurrent requests.",
+        content: "Normal engines produce one token at a time. With **speculative decoding**, a small draft model guesses the next several tokens and the large model checks them in one pass. Wrong guesses are thrown away, so the check protects quality.\n\n[Splash](https://github.com/incoai/splash) pairs a target model with a DFlash 2 drafter. It needs an Apple M3 or newer and macOS 26.4 or later. A related method, multi-token prediction (MTP), is trained into the model itself and is also available outside the Mac, for example in llama.cpp. It supports a listed set of model families, offers OpenAI- and Anthropic-compatible APIs and also batches concurrent requests. More in our [Splash review](/power-local-llm/splash-review).",
         note: "Guessing does not help every prompt. In the video, drafting made a long-document answer faster but a creative short story slightly slower."
       },
       omlx: {
@@ -435,6 +435,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related",
         title: "Related Local AI Guides and Reviews",
         items: [
+          "[Basalt Review: Local AI Engine for Nvidia Blackwell](/power-local-llm/basalt-review)",
+          "[Splash Review: Fast Local AI Engine for Apple Silicon](/power-local-llm/splash-review)",
           "[llama.cpp vs Ollama vs vLLM](/local-llms/llamacpp-vs-ollama-vs-vllm)",
           "[How much VRAM a local LLM needs](/local-llms/how-much-vram-local-llm)",
           "[LLM quantization in plain terms](/local-llms/llm-quantization-explained)",
@@ -675,42 +677,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            Engine: "llama.cpp",
+            Engine: "[llama.cpp](/de/power-local-llm/llama-cpp-explained)",
             "Läuft auf": "Windows, Linux, macOS",
             "Löst": "Läuft fast überall"
           },
           {
-            Engine: "Strata",
+            Engine: "[Strata](/de/power-local-llm/strata-review)",
             "Läuft auf": "Windows, Linux, macOS",
             "Löst": "Großes MoE-Modell, kleine GPU"
           },
           {
-            Engine: "Basalt",
+            Engine: "[Basalt](/de/power-local-llm/basalt-review)",
             "Läuft auf": "Nur Nvidia Blackwell",
             "Löst": "Tempo auf Blackwell"
           },
           {
-            Engine: "MLX / MLX LM",
+            Engine: "[MLX / MLX LM](/de/power-local-llm/mlx-lm-explained)",
             "Läuft auf": "Apple Silicon",
             "Löst": "Native Mac-Leistung"
           },
           {
-            Engine: "Splash",
+            Engine: "[Splash](/de/power-local-llm/splash-review)",
             "Läuft auf": "Mac ab M3",
             "Löst": "Schnelleres Schreiben"
           },
           {
-            Engine: "oMLX",
+            Engine: "[oMLX](/de/power-local-llm/omlx-review)",
             "Läuft auf": "Apple Silicon, macOS 15+",
             "Löst": "Agenten und Wiederholungen"
           },
           {
-            Engine: "vLLM",
+            Engine: "[vLLM](/de/power-local-llm/vllm-explained)",
             "Läuft auf": "Linux (Nvidia, AMD, Intel, CPU); Mac per Plugin",
             "Löst": "Viele Anfragen zugleich"
           },
           {
-            Engine: "SGLang",
+            Engine: "[SGLang](/de/power-local-llm/sglang-explained)",
             "Läuft auf": "Nvidia, AMD, Intel, Apple u. a.",
             "Löst": "Viele Anfragen zugleich"
           }
@@ -730,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       basalt: {
         id: "basalt",
         title: "Basalt: gebaut für Nvidia Blackwell",
-        content: "[Basalt](https://github.com/jesdga95/basalt) ist eine quelloffene Engine für Nvidia-Blackwell-GPUs unter Linux und Windows, auch für DGX Spark und RTX Spark. Sie benötigt CUDA 13. Sie führt eigene Modellpakete aus, etwa im Format NVFP4, und kann Experten-Gewichte im Arbeitsspeicher ablegen, der viel schneller erreichbar ist als eine SSD.\n\nFür ältere RTX- oder AMD-Karten ist sie nicht gedacht. Ein anderes Mac-Projekt trägt denselben Namen. Sie unterstützt eine festgelegte Liste von Modellen und stellt OpenAI- und Anthropic-kompatible APIs bereit."
+        content: "[Basalt](https://github.com/jesdga95/basalt) ist eine quelloffene Engine für Nvidia-Blackwell-GPUs unter Linux und Windows, auch für DGX Spark und RTX Spark. Sie benötigt CUDA 13. Sie führt eigene Modellpakete aus, etwa im Format NVFP4, und kann Experten-Gewichte im Arbeitsspeicher ablegen, der viel schneller erreichbar ist als eine SSD.\n\nFür ältere RTX- oder AMD-Karten ist sie nicht gedacht. Ein anderes Mac-Projekt trägt denselben Namen. Sie unterstützt eine festgelegte Liste von Modellen und stellt OpenAI- und Anthropic-kompatible APIs bereit. Mehr in unserem [Basalt-Test](/de/power-local-llm/basalt-review)."
       },
       mlx: {
         id: "mlx",
@@ -740,7 +742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       splash: {
         id: "splash",
         title: "Splash: schneller schreiben durch Vorausraten",
-        content: "Normale Engines erzeugen ein Token nach dem anderen. Beim **Speculative Decoding** rät ein kleines Entwurfsmodell die nächsten Tokens, und das große Modell prüft sie in einem Durchgang. Falsche Vorschläge werden verworfen, die Prüfung schützt also die Qualität.\n\n[Splash](https://github.com/incoai/splash) kombiniert ein Zielmodell mit einem DFlash-2-Entwurfsmodell. Nötig sind ein Apple M3 oder neuer und macOS 26.4 oder neuer. Verwandt ist Multi-Token Prediction (MTP): Sie ist ins Modell selbst hineintrainiert und auch außerhalb des Macs verfügbar, etwa in llama.cpp. Sie unterstützt eine festgelegte Liste von Modellfamilien, bietet OpenAI- und Anthropic-kompatible APIs und bündelt auch gleichzeitige Anfragen.",
+        content: "Normale Engines erzeugen ein Token nach dem anderen. Beim **Speculative Decoding** rät ein kleines Entwurfsmodell die nächsten Tokens, und das große Modell prüft sie in einem Durchgang. Falsche Vorschläge werden verworfen, die Prüfung schützt also die Qualität.\n\n[Splash](https://github.com/incoai/splash) kombiniert ein Zielmodell mit einem DFlash-2-Entwurfsmodell. Nötig sind ein Apple M3 oder neuer und macOS 26.4 oder neuer. Verwandt ist Multi-Token Prediction (MTP): Sie ist ins Modell selbst hineintrainiert und auch außerhalb des Macs verfügbar, etwa in llama.cpp. Sie unterstützt eine festgelegte Liste von Modellfamilien, bietet OpenAI- und Anthropic-kompatible APIs und bündelt auch gleichzeitige Anfragen. Mehr in unserem [Splash-Test](/de/power-local-llm/splash-review).",
         note: "Raten hilft nicht bei jeder Eingabe. Im Video wurde die Antwort zu einem langen Dokument schneller, eine kreative Kurzgeschichte aber etwas langsamer."
       },
       omlx: {
@@ -928,6 +930,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related",
         title: "Passende Ratgeber und Tests zu lokaler KI",
         items: [
+          "[Basalt im Test: Lokale KI-Engine für Nvidia Blackwell](/de/power-local-llm/basalt-review)",
+          "[Splash im Test: Schnelle lokale KI auf Apple Silicon](/de/power-local-llm/splash-review)",
           "[llama.cpp vs. Ollama vs. vLLM](/de/local-llms/llamacpp-vs-ollama-vs-vllm)",
           "[Wie viel VRAM ein lokales LLM braucht](/de/local-llms/how-much-vram-local-llm)",
           "[LLM-Quantisierung verständlich erklärt](/de/local-llms/llm-quantization-explained)",
@@ -1168,42 +1172,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            Motor: "llama.cpp",
+            Motor: "[llama.cpp](/es/power-local-llm/llama-cpp-explained)",
             "Funciona en": "Windows, Linux, Mac",
             Resuelve: "Funciona casi en todas partes"
           },
           {
-            Motor: "Strata",
+            Motor: "[Strata](/es/power-local-llm/strata-review)",
             "Funciona en": "Windows, Linux, Mac",
             Resuelve: "Modelo MoE grande, GPU pequeña"
           },
           {
-            Motor: "Basalt",
+            Motor: "[Basalt](/es/power-local-llm/basalt-review)",
             "Funciona en": "Solo Nvidia Blackwell",
             Resuelve: "Velocidad en Blackwell"
           },
           {
-            Motor: "MLX / MLX LM",
+            Motor: "[MLX / MLX LM](/es/power-local-llm/mlx-lm-explained)",
             "Funciona en": "Apple Silicon",
             Resuelve: "Rendimiento nativo en Mac"
           },
           {
-            Motor: "Splash",
+            Motor: "[Splash](/es/power-local-llm/splash-review)",
             "Funciona en": "Mac M3 o posterior",
             Resuelve: "Escritura más rápida"
           },
           {
-            Motor: "oMLX",
+            Motor: "[oMLX](/es/power-local-llm/omlx-review)",
             "Funciona en": "Apple Silicon, macOS 15+",
             Resuelve: "Agentes y contexto repetido"
           },
           {
-            Motor: "vLLM",
+            Motor: "[vLLM](/es/power-local-llm/vllm-explained)",
             "Funciona en": "Linux (Nvidia, AMD, Intel, CPU); Mac con plugin",
             Resuelve: "Muchas peticiones a la vez"
           },
           {
-            Motor: "SGLang",
+            Motor: "[SGLang](/es/power-local-llm/sglang-explained)",
             "Funciona en": "Nvidia, AMD, Intel, Apple y más",
             Resuelve: "Muchas peticiones a la vez"
           }
@@ -1223,7 +1227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       basalt: {
         id: "basalt",
         title: "Basalt: hecho para Nvidia Blackwell",
-        content: "[Basalt](https://github.com/jesdga95/basalt) es un motor de código abierto para GPU Nvidia Blackwell en Linux y Windows, incluidos DGX Spark y RTX Spark. Requiere CUDA 13. Ejecuta sus propios paquetes de modelos, por ejemplo en formato NVFP4, y puede guardar pesos de expertos en la RAM, mucho más rápida de alcanzar que un SSD.\n\nNo sirve para tarjetas RTX antiguas ni AMD. Hay otro proyecto para Mac con el mismo nombre. Admite una lista concreta de modelos y ofrece API compatibles con OpenAI y Anthropic."
+        content: "[Basalt](https://github.com/jesdga95/basalt) es un motor de código abierto para GPU Nvidia Blackwell en Linux y Windows, incluidos DGX Spark y RTX Spark. Requiere CUDA 13. Ejecuta sus propios paquetes de modelos, por ejemplo en formato NVFP4, y puede guardar pesos de expertos en la RAM, mucho más rápida de alcanzar que un SSD.\n\nNo sirve para tarjetas RTX antiguas ni AMD. Hay otro proyecto para Mac con el mismo nombre. Admite una lista concreta de modelos y ofrece API compatibles con OpenAI y Anthropic. Más en nuestra [reseña de Basalt](/es/power-local-llm/basalt-review)."
       },
       mlx: {
         id: "mlx",
@@ -1233,7 +1237,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       splash: {
         id: "splash",
         title: "Splash: escribir más rápido anticipando",
-        content: "Los motores normales generan un token cada vez. Con la **decodificación especulativa**, un modelo borrador pequeño adivina los siguientes tokens y el grande los comprueba en una sola pasada. Los errores se descartan, así que la comprobación protege la calidad.\n\n[Splash](https://github.com/incoai/splash) combina un modelo principal con un borrador DFlash 2. Necesita un Apple M3 o posterior y macOS 26.4 o posterior. Un método afín, la predicción multitoken (MTP), viene entrenado en el propio modelo y también existe fuera del Mac, por ejemplo en llama.cpp. Admite una lista concreta de familias de modelos, ofrece API compatibles con OpenAI y Anthropic y también agrupa peticiones simultáneas.",
+        content: "Los motores normales generan un token cada vez. Con la **decodificación especulativa**, un modelo borrador pequeño adivina los siguientes tokens y el grande los comprueba en una sola pasada. Los errores se descartan, así que la comprobación protege la calidad.\n\n[Splash](https://github.com/incoai/splash) combina un modelo principal con un borrador DFlash 2. Necesita un Apple M3 o posterior y macOS 26.4 o posterior. Un método afín, la predicción multitoken (MTP), viene entrenado en el propio modelo y también existe fuera del Mac, por ejemplo en llama.cpp. Admite una lista concreta de familias de modelos, ofrece API compatibles con OpenAI y Anthropic y también agrupa peticiones simultáneas. Más en nuestra [reseña de Splash](/es/power-local-llm/splash-review).",
         note: "Adivinar no ayuda con todos los prompts. En el video, el borrador aceleró una respuesta sobre un documento largo, pero ralentizó un poco un relato creativo."
       },
       omlx: {
@@ -1421,6 +1425,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related",
         title: "Guías y reseñas de IA local relacionadas",
         items: [
+          "[Basalt, reseña: motor de IA local para Nvidia Blackwell](/es/power-local-llm/basalt-review)",
+          "[Splash, reseña: IA local rápida en Apple Silicon](/es/power-local-llm/splash-review)",
           "[llama.cpp vs Ollama vs vLLM](/es/local-llms/llamacpp-vs-ollama-vs-vllm)",
           "[Cuánta VRAM necesita un LLM local](/es/local-llms/how-much-vram-local-llm)",
           "[La cuantización de LLM en palabras sencillas](/es/local-llms/llm-quantization-explained)",
@@ -1661,42 +1667,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            Moteur: "llama.cpp",
+            Moteur: "[llama.cpp](/fr/power-local-llm/llama-cpp-explained)",
             "Fonctionne sur": "Windows, Linux, Mac",
             "Résout": "Fonctionne presque partout"
           },
           {
-            Moteur: "Strata",
+            Moteur: "[Strata](/fr/power-local-llm/strata-review)",
             "Fonctionne sur": "Windows, Linux, Mac",
             "Résout": "Gros modèle MoE, petit GPU"
           },
           {
-            Moteur: "Basalt",
+            Moteur: "[Basalt](/fr/power-local-llm/basalt-review)",
             "Fonctionne sur": "Nvidia Blackwell seulement",
             "Résout": "Vitesse sur Blackwell"
           },
           {
-            Moteur: "MLX / MLX LM",
+            Moteur: "[MLX / MLX LM](/fr/power-local-llm/mlx-lm-explained)",
             "Fonctionne sur": "Apple Silicon",
             "Résout": "Performance native sur Mac"
           },
           {
-            Moteur: "Splash",
+            Moteur: "[Splash](/fr/power-local-llm/splash-review)",
             "Fonctionne sur": "Mac M3 ou plus récent",
             "Résout": "Écriture plus rapide"
           },
           {
-            Moteur: "oMLX",
+            Moteur: "[oMLX](/fr/power-local-llm/omlx-review)",
             "Fonctionne sur": "Apple Silicon, macOS 15+",
             "Résout": "Agents et contexte répété"
           },
           {
-            Moteur: "vLLM",
+            Moteur: "[vLLM](/fr/power-local-llm/vllm-explained)",
             "Fonctionne sur": "Linux (Nvidia, AMD, Intel, CPU) ; Mac via extension",
             "Résout": "Nombreuses requêtes"
           },
           {
-            Moteur: "SGLang",
+            Moteur: "[SGLang](/fr/power-local-llm/sglang-explained)",
             "Fonctionne sur": "Nvidia, AMD, Intel, Apple et autres",
             "Résout": "Nombreuses requêtes"
           }
@@ -1716,7 +1722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       basalt: {
         id: "basalt",
         title: "Basalt : conçu pour Nvidia Blackwell",
-        content: "[Basalt](https://github.com/jesdga95/basalt) est un moteur open source pour les GPU Nvidia Blackwell sous Linux et Windows, y compris DGX Spark et RTX Spark. Il exige CUDA 13. Il exécute ses propres paquets de modèles, par exemple au format NVFP4, et peut placer des poids d’experts en RAM, bien plus rapide à atteindre qu’un SSD.\n\nIl ne convient pas aux anciennes cartes RTX ni aux cartes AMD. Un projet Mac distinct porte le même nom. Il prend en charge une liste définie de modèles et propose des API compatibles avec OpenAI et Anthropic."
+        content: "[Basalt](https://github.com/jesdga95/basalt) est un moteur open source pour les GPU Nvidia Blackwell sous Linux et Windows, y compris DGX Spark et RTX Spark. Il exige CUDA 13. Il exécute ses propres paquets de modèles, par exemple au format NVFP4, et peut placer des poids d’experts en RAM, bien plus rapide à atteindre qu’un SSD.\n\nIl ne convient pas aux anciennes cartes RTX ni aux cartes AMD. Un projet Mac distinct porte le même nom. Il prend en charge une liste définie de modèles et propose des API compatibles avec OpenAI et Anthropic. Plus dans notre [test de Basalt](/fr/power-local-llm/basalt-review)."
       },
       mlx: {
         id: "mlx",
@@ -1726,7 +1732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       splash: {
         id: "splash",
         title: "Splash : écrire plus vite en devinant",
-        content: "Un moteur classique produit un token à la fois. Avec le **décodage spéculatif**, un petit modèle brouillon devine les tokens suivants et le grand modèle les vérifie en une passe. Les erreurs sont rejetées : la vérification protège la qualité.\n\n[Splash](https://github.com/incoai/splash) associe un modèle cible à un brouillon DFlash 2. Il faut un Apple M3 ou plus récent et macOS 26.4 ou plus récent. Une méthode voisine, la prédiction multi-token (MTP), est intégrée au modèle lui-même et existe aussi hors Mac, par exemple dans llama.cpp. Il prend en charge une liste définie de familles de modèles, propose des API compatibles avec OpenAI et Anthropic et regroupe aussi les requêtes simultanées.",
+        content: "Un moteur classique produit un token à la fois. Avec le **décodage spéculatif**, un petit modèle brouillon devine les tokens suivants et le grand modèle les vérifie en une passe. Les erreurs sont rejetées : la vérification protège la qualité.\n\n[Splash](https://github.com/incoai/splash) associe un modèle cible à un brouillon DFlash 2. Il faut un Apple M3 ou plus récent et macOS 26.4 ou plus récent. Une méthode voisine, la prédiction multi-token (MTP), est intégrée au modèle lui-même et existe aussi hors Mac, par exemple dans llama.cpp. Il prend en charge une liste définie de familles de modèles, propose des API compatibles avec OpenAI et Anthropic et regroupe aussi les requêtes simultanées. Plus dans notre [test de Splash](/fr/power-local-llm/splash-review).",
         note: "Deviner n’aide pas tous les prompts. Dans la vidéo, le brouillon a accéléré une réponse sur un long document, mais légèrement ralenti une nouvelle créative."
       },
       omlx: {
@@ -1914,6 +1920,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related",
         title: "Guides et tests d'IA locale associés",
         items: [
+          "[Test de Basalt : IA locale pour Nvidia Blackwell](/fr/power-local-llm/basalt-review)",
+          "[Test de Splash : une IA locale rapide sur Apple Silicon](/fr/power-local-llm/splash-review)",
           "[llama.cpp vs Ollama vs vLLM](/fr/local-llms/llamacpp-vs-ollama-vs-vllm)",
           "[Combien de VRAM pour un LLM local](/fr/local-llms/how-much-vram-local-llm)",
           "[La quantification des LLM expliquée simplement](/fr/local-llms/llm-quantization-explained)",
@@ -2154,42 +2162,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            "エンジン": "llama.cpp",
+            "エンジン": "[llama.cpp](/ja/power-local-llm/llama-cpp-explained)",
             "動作環境": "Windows・Linux・Mac",
             "解決すること": "ほぼどこでも動く"
           },
           {
-            "エンジン": "Strata",
+            "エンジン": "[Strata](/ja/power-local-llm/strata-review)",
             "動作環境": "Windows・Linux・Mac",
             "解決すること": "大きいMoEモデルを小さいGPUで"
           },
           {
-            "エンジン": "Basalt",
+            "エンジン": "[Basalt](/ja/power-local-llm/basalt-review)",
             "動作環境": "Nvidia Blackwellのみ",
             "解決すること": "Blackwellでの速度"
           },
           {
-            "エンジン": "MLX / MLX LM",
+            "エンジン": "[MLX / MLX LM](/ja/power-local-llm/mlx-lm-explained)",
             "動作環境": "Apple Silicon",
             "解決すること": "Macのネイティブ性能"
           },
           {
-            "エンジン": "Splash",
+            "エンジン": "[Splash](/ja/power-local-llm/splash-review)",
             "動作環境": "M3以降のMac",
             "解決すること": "生成の高速化"
           },
           {
-            "エンジン": "oMLX",
+            "エンジン": "[oMLX](/ja/power-local-llm/omlx-review)",
             "動作環境": "Apple Silicon、macOS 15以降",
             "解決すること": "エージェントと繰り返し文脈"
           },
           {
-            "エンジン": "vLLM",
+            "エンジン": "[vLLM](/ja/power-local-llm/vllm-explained)",
             "動作環境": "Linux（Nvidia、AMD、Intel、CPU）、Macはプラグイン",
             "解決すること": "多数の同時リクエスト"
           },
           {
-            "エンジン": "SGLang",
+            "エンジン": "[SGLang](/ja/power-local-llm/sglang-explained)",
             "動作環境": "Nvidia、AMD、Intel、Appleほか",
             "解決すること": "多数の同時リクエスト"
           }
@@ -2209,7 +2217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       basalt: {
         id: "basalt",
         title: "Basalt：Nvidia Blackwell専用",
-        content: "[Basalt](https://github.com/jesdga95/basalt)は、LinuxとWindowsのNvidia Blackwell GPU向けオープンソースエンジンで、DGX SparkとRTX Sparkにも対応します。CUDA 13が必要です。NVFP4などの専用モデルパックを実行し、エキスパートの重みをSSDよりずっと速いRAMに置けます。\n\n古いRTXやAMDのカードは対象外です。Mac向けの同名の別プロジェクトがあります。 対応モデルは決まっており、OpenAI互換とAnthropic互換のAPIを提供します。"
+        content: "[Basalt](https://github.com/jesdga95/basalt)は、LinuxとWindowsのNvidia Blackwell GPU向けオープンソースエンジンで、DGX SparkとRTX Sparkにも対応します。CUDA 13が必要です。NVFP4などの専用モデルパックを実行し、エキスパートの重みをSSDよりずっと速いRAMに置けます。\n\n古いRTXやAMDのカードは対象外です。Mac向けの同名の別プロジェクトがあります。 対応モデルは決まっており、OpenAI互換とAnthropic互換のAPIを提供します。詳しくは[Basaltレビュー](/ja/power-local-llm/basalt-review)へ。"
       },
       mlx: {
         id: "mlx",
@@ -2219,7 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       splash: {
         id: "splash",
         title: "Splash：先読みで生成を高速化",
-        content: "通常のエンジンは1トークンずつ生成します。**speculative decoding**では、小さなドラフトモデルが先の数トークンを予測し、大きなモデルが一度にまとめて検証します。外れた予測は捨てるため、品質は検証で守られます。\n\n[Splash](https://github.com/incoai/splash)は本体モデルとDFlash 2ドラフターを組み合わせます。Apple M3以降とmacOS 26.4以降が必要です。近い手法のmulti-token prediction（MTP）はモデル自体に学習させるもので、llama.cppなどMac以外でも使えます。 対応するモデルファミリーは決まっていて、OpenAI互換とAnthropic互換のAPIを提供し、同時リクエストもまとめて処理します。",
+        content: "通常のエンジンは1トークンずつ生成します。**speculative decoding**では、小さなドラフトモデルが先の数トークンを予測し、大きなモデルが一度にまとめて検証します。外れた予測は捨てるため、品質は検証で守られます。\n\n[Splash](https://github.com/incoai/splash)は本体モデルとDFlash 2ドラフターを組み合わせます。Apple M3以降とmacOS 26.4以降が必要です。近い手法のmulti-token prediction（MTP）はモデル自体に学習させるもので、llama.cppなどMac以外でも使えます。 対応するモデルファミリーは決まっていて、OpenAI互換とAnthropic互換のAPIを提供し、同時リクエストもまとめて処理します。詳しくは[Splashレビュー](/ja/power-local-llm/splash-review)へ。",
         note: "予測がどのプロンプトでも効くわけではありません。動画では、長い文書への回答は速くなりましたが、創作の短編は少し遅くなりました。"
       },
       omlx: {
@@ -2407,6 +2415,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related",
         title: "関連するローカルAIガイドとレビュー",
         items: [
+          "[Basaltレビュー：Blackwell向けエンジン](/ja/power-local-llm/basalt-review)",
+          "[Splashレビュー：Apple Siliconの高速エンジン](/ja/power-local-llm/splash-review)",
           "[llama.cpp・Ollama・vLLMの比較](/ja/local-llms/llamacpp-vs-ollama-vs-vllm)",
           "[ローカルLLMに必要なVRAM](/ja/local-llms/how-much-vram-local-llm)",
           "[LLM量子化の基本](/ja/local-llms/llm-quantization-explained)",
@@ -2647,42 +2657,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            "引擎": "llama.cpp",
+            "引擎": "[llama.cpp](/zh/power-local-llm/llama-cpp-explained)",
             "运行环境": "Windows、Linux、Mac",
             "解决的问题": "几乎哪里都能跑"
           },
           {
-            "引擎": "Strata",
+            "引擎": "[Strata](/zh/power-local-llm/strata-review)",
             "运行环境": "Windows、Linux、Mac",
             "解决的问题": "大型 MoE 模型配小显卡"
           },
           {
-            "引擎": "Basalt",
+            "引擎": "[Basalt](/zh/power-local-llm/basalt-review)",
             "运行环境": "仅 Nvidia Blackwell",
             "解决的问题": "Blackwell 上的速度"
           },
           {
-            "引擎": "MLX / MLX LM",
+            "引擎": "[MLX / MLX LM](/zh/power-local-llm/mlx-lm-explained)",
             "运行环境": "Apple Silicon",
             "解决的问题": "Mac 原生性能"
           },
           {
-            "引擎": "Splash",
+            "引擎": "[Splash](/zh/power-local-llm/splash-review)",
             "运行环境": "M3 及以上 Mac",
             "解决的问题": "生成更快"
           },
           {
-            "引擎": "oMLX",
+            "引擎": "[oMLX](/zh/power-local-llm/omlx-review)",
             "运行环境": "Apple Silicon，macOS 15+",
             "解决的问题": "代理与重复上下文"
           },
           {
-            "引擎": "vLLM",
+            "引擎": "[vLLM](/zh/power-local-llm/vllm-explained)",
             "运行环境": "Linux（Nvidia、AMD、Intel、CPU）；Mac 需插件",
             "解决的问题": "大量并发请求"
           },
           {
-            "引擎": "SGLang",
+            "引擎": "[SGLang](/zh/power-local-llm/sglang-explained)",
             "运行环境": "Nvidia、AMD、Intel、Apple 等",
             "解决的问题": "大量并发请求"
           }
@@ -2702,7 +2712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       basalt: {
         id: "basalt",
         title: "Basalt：专为 Nvidia Blackwell 打造",
-        content: "[Basalt](https://github.com/jesdga95/basalt) 是面向 Linux 和 Windows 上 Nvidia Blackwell GPU 的开源引擎，也支持 DGX Spark 和 RTX Spark。需要 CUDA 13。它运行自己的模型包（例如 NVFP4 格式），并可把专家权重放在内存里，访问速度远快于 SSD。\n\n它不适用于旧款 RTX 或 AMD 显卡。另有一个同名的 Mac 项目，请注意区分。 它支持一份固定的模型清单，并提供兼容 OpenAI 和 Anthropic 的 API。"
+        content: "[Basalt](https://github.com/jesdga95/basalt) 是面向 Linux 和 Windows 上 Nvidia Blackwell GPU 的开源引擎，也支持 DGX Spark 和 RTX Spark。需要 CUDA 13。它运行自己的模型包（例如 NVFP4 格式），并可把专家权重放在内存里，访问速度远快于 SSD。\n\n它不适用于旧款 RTX 或 AMD 显卡。另有一个同名的 Mac 项目，请注意区分。 它支持一份固定的模型清单，并提供兼容 OpenAI 和 Anthropic 的 API。详见我们的 [Basalt 评测](/zh/power-local-llm/basalt-review)。"
       },
       mlx: {
         id: "mlx",
@@ -2712,7 +2722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       splash: {
         id: "splash",
         title: "Splash：提前猜测让生成更快",
-        content: "普通引擎一次生成一个 token。**推测解码**让一个小的草稿模型先猜后面几个 token，再由大模型一次性核对。猜错的部分丢弃，所以核对步骤保证了质量。\n\n[Splash](https://github.com/incoai/splash) 把目标模型与 DFlash 2 草稿模型配对，需要 Apple M3 或更新芯片以及 macOS 26.4 或更高版本。相近的方法 MTP（多 token 预测）是直接训练进模型里的，在 Mac 之外也能用，例如 llama.cpp。 它支持固定的几类模型系列，提供兼容 OpenAI 和 Anthropic 的 API，也能对并发请求做批处理。",
+        content: "普通引擎一次生成一个 token。**推测解码**让一个小的草稿模型先猜后面几个 token，再由大模型一次性核对。猜错的部分丢弃，所以核对步骤保证了质量。\n\n[Splash](https://github.com/incoai/splash) 把目标模型与 DFlash 2 草稿模型配对，需要 Apple M3 或更新芯片以及 macOS 26.4 或更高版本。相近的方法 MTP（多 token 预测）是直接训练进模型里的，在 Mac 之外也能用，例如 llama.cpp。 它支持固定的几类模型系列，提供兼容 OpenAI 和 Anthropic 的 API，也能对并发请求做批处理。详见我们的 [Splash 评测](/zh/power-local-llm/splash-review)。",
         note: "猜测并非对所有提示都有帮助。视频中，长文档问答因此变快，创意短篇反而略慢。"
       },
       omlx: {
@@ -2900,6 +2910,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related",
         title: "相关本地 AI 指南与评测",
         items: [
+          "[Basalt 评测：面向 Blackwell 显卡的引擎](/zh/power-local-llm/basalt-review)",
+          "[Splash 评测：Apple Silicon 上的快速引擎](/zh/power-local-llm/splash-review)",
           "[llama.cpp、Ollama 与 vLLM 对比](/zh/local-llms/llamacpp-vs-ollama-vs-vllm)",
           "[本地大模型需要多少显存](/zh/local-llms/how-much-vram-local-llm)",
           "[通俗理解大模型量化](/zh/local-llms/llm-quantization-explained)",
@@ -3140,42 +3152,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            Motor: "llama.cpp",
+            Motor: "[llama.cpp](/pt/power-local-llm/llama-cpp-explained)",
             "Roda em": "Windows, Linux, Mac",
             Resolve: "Roda quase em qualquer lugar"
           },
           {
-            Motor: "Strata",
+            Motor: "[Strata](/pt/power-local-llm/strata-review)",
             "Roda em": "Windows, Linux, Mac",
             Resolve: "Modelo MoE grande, GPU pequena"
           },
           {
-            Motor: "Basalt",
+            Motor: "[Basalt](/pt/power-local-llm/basalt-review)",
             "Roda em": "Só Nvidia Blackwell",
             Resolve: "Velocidade em Blackwell"
           },
           {
-            Motor: "MLX / MLX LM",
+            Motor: "[MLX / MLX LM](/pt/power-local-llm/mlx-lm-explained)",
             "Roda em": "Apple Silicon",
             Resolve: "Desempenho nativo no Mac"
           },
           {
-            Motor: "Splash",
+            Motor: "[Splash](/pt/power-local-llm/splash-review)",
             "Roda em": "Mac M3 ou mais novo",
             Resolve: "Escrita mais rápida"
           },
           {
-            Motor: "oMLX",
+            Motor: "[oMLX](/pt/power-local-llm/omlx-review)",
             "Roda em": "Apple Silicon, macOS 15+",
             Resolve: "Agentes e contexto repetido"
           },
           {
-            Motor: "vLLM",
+            Motor: "[vLLM](/pt/power-local-llm/vllm-explained)",
             "Roda em": "Linux (Nvidia, AMD, Intel, CPU); Mac via plugin",
             Resolve: "Muitas requisições"
           },
           {
-            Motor: "SGLang",
+            Motor: "[SGLang](/pt/power-local-llm/sglang-explained)",
             "Roda em": "Nvidia, AMD, Intel, Apple e outros",
             Resolve: "Muitas requisições"
           }
@@ -3195,7 +3207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       basalt: {
         id: "basalt",
         title: "Basalt: feito para Nvidia Blackwell",
-        content: "O [Basalt](https://github.com/jesdga95/basalt) é um motor de código aberto para GPUs Nvidia Blackwell em Linux e Windows, incluindo DGX Spark e RTX Spark. Exige CUDA 13. Roda pacotes próprios de modelos, por exemplo no formato NVFP4, e pode guardar pesos de especialistas na RAM, muito mais rápida de acessar que um SSD.\n\nNão serve para placas RTX antigas nem AMD. Existe outro projeto para Mac com o mesmo nome. Ele aceita uma lista definida de modelos e oferece APIs compatíveis com OpenAI e Anthropic."
+        content: "O [Basalt](https://github.com/jesdga95/basalt) é um motor de código aberto para GPUs Nvidia Blackwell em Linux e Windows, incluindo DGX Spark e RTX Spark. Exige CUDA 13. Roda pacotes próprios de modelos, por exemplo no formato NVFP4, e pode guardar pesos de especialistas na RAM, muito mais rápida de acessar que um SSD.\n\nNão serve para placas RTX antigas nem AMD. Existe outro projeto para Mac com o mesmo nome. Ele aceita uma lista definida de modelos e oferece APIs compatíveis com OpenAI e Anthropic. Mais na nossa [análise do Basalt](/pt/power-local-llm/basalt-review)."
       },
       mlx: {
         id: "mlx",
@@ -3205,7 +3217,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       splash: {
         id: "splash",
         title: "Splash: escrever mais rápido antecipando",
-        content: "Motores comuns geram um token por vez. Na **decodificação especulativa**, um pequeno modelo rascunho adivinha os próximos tokens e o modelo grande confere tudo em uma passada. Os erros são descartados, então a conferência protege a qualidade.\n\nO [Splash](https://github.com/incoai/splash) combina um modelo principal com um rascunho DFlash 2. Exige Apple M3 ou mais novo e macOS 26.4 ou mais novo. Um método parecido, a predição multitoken (MTP), é treinado no próprio modelo e também existe fora do Mac, por exemplo no llama.cpp. Ele aceita uma lista definida de famílias de modelos, oferece APIs compatíveis com OpenAI e Anthropic e também agrupa requisições simultâneas.",
+        content: "Motores comuns geram um token por vez. Na **decodificação especulativa**, um pequeno modelo rascunho adivinha os próximos tokens e o modelo grande confere tudo em uma passada. Os erros são descartados, então a conferência protege a qualidade.\n\nO [Splash](https://github.com/incoai/splash) combina um modelo principal com um rascunho DFlash 2. Exige Apple M3 ou mais novo e macOS 26.4 ou mais novo. Um método parecido, a predição multitoken (MTP), é treinado no próprio modelo e também existe fora do Mac, por exemplo no llama.cpp. Ele aceita uma lista definida de famílias de modelos, oferece APIs compatíveis com OpenAI e Anthropic e também agrupa requisições simultâneas. Mais na nossa [análise do Splash](/pt/power-local-llm/splash-review).",
         note: "Adivinhar não ajuda em todo prompt. No vídeo, o rascunho acelerou uma resposta sobre um documento longo, mas deixou um conto criativo um pouco mais lento."
       },
       omlx: {
@@ -3393,6 +3405,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related",
         title: "Guias e análises de IA local relacionados",
         items: [
+          "[Análise do Basalt: IA local para Nvidia Blackwell](/pt/power-local-llm/basalt-review)",
+          "[Análise do Splash: IA local rápida no Apple Silicon](/pt/power-local-llm/splash-review)",
           "[llama.cpp vs Ollama vs vLLM](/pt/local-llms/llamacpp-vs-ollama-vs-vllm)",
           "[Quanta VRAM um LLM local precisa](/pt/local-llms/how-much-vram-local-llm)",
           "[Quantização de LLM em termos simples](/pt/local-llms/llm-quantization-explained)",
@@ -3633,42 +3647,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            "المحرك": "llama.cpp",
+            "المحرك": "[llama.cpp](/ar/power-local-llm/llama-cpp-explained)",
             "يعمل على": "Windows وLinux وMac",
             "ما يحله": "يعمل في كل مكان تقريباً"
           },
           {
-            "المحرك": "Strata",
+            "المحرك": "[Strata](/ar/power-local-llm/strata-review)",
             "يعمل على": "Windows وLinux وMac",
             "ما يحله": "نموذج MoE كبير وبطاقة صغيرة"
           },
           {
-            "المحرك": "Basalt",
+            "المحرك": "[Basalt](/ar/power-local-llm/basalt-review)",
             "يعمل على": "Nvidia Blackwell فقط",
             "ما يحله": "السرعة على Blackwell"
           },
           {
-            "المحرك": "MLX / MLX LM",
+            "المحرك": "[MLX / MLX LM](/ar/power-local-llm/mlx-lm-explained)",
             "يعمل على": "Apple Silicon",
             "ما يحله": "أداء أصلي على Mac"
           },
           {
-            "المحرك": "Splash",
+            "المحرك": "[Splash](/ar/power-local-llm/splash-review)",
             "يعمل على": "Mac بشريحة M3 أو أحدث",
             "ما يحله": "كتابة أسرع"
           },
           {
-            "المحرك": "oMLX",
+            "المحرك": "[oMLX](/ar/power-local-llm/omlx-review)",
             "يعمل على": "Apple Silicon مع macOS 15+",
             "ما يحله": "الوكلاء والسياق المكرر"
           },
           {
-            "المحرك": "vLLM",
+            "المحرك": "[vLLM](/ar/power-local-llm/vllm-explained)",
             "يعمل على": "Linux (‏Nvidia وAMD وIntel وCPU)؛ وMac عبر إضافة",
             "ما يحله": "طلبات كثيرة معاً"
           },
           {
-            "المحرك": "SGLang",
+            "المحرك": "[SGLang](/ar/power-local-llm/sglang-explained)",
             "يعمل على": "Nvidia وAMD وIntel وApple وغيرها",
             "ما يحله": "طلبات كثيرة معاً"
           }
@@ -3688,7 +3702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       basalt: {
         id: "basalt",
         title: "Basalt: مصمم لشرائح Nvidia Blackwell",
-        content: "[Basalt](https://github.com/jesdga95/basalt) محرك مفتوح المصدر لمعالجات Nvidia Blackwell على Linux وWindows، ويشمل DGX Spark وRTX Spark. يتطلب CUDA 13. يشغّل حزم نماذج خاصة به، بصيغة NVFP4 مثلاً، ويمكنه وضع أوزان الخبراء في RAM الأسرع وصولاً بكثير من SSD.\n\nلا يناسب بطاقات RTX الأقدم ولا بطاقات AMD. وهناك مشروع آخر لنظام Mac يحمل الاسم نفسه. يدعم قائمة محددة من النماذج ويوفّر واجهات متوافقة مع OpenAI وAnthropic."
+        content: "[Basalt](https://github.com/jesdga95/basalt) محرك مفتوح المصدر لمعالجات Nvidia Blackwell على Linux وWindows، ويشمل DGX Spark وRTX Spark. يتطلب CUDA 13. يشغّل حزم نماذج خاصة به، بصيغة NVFP4 مثلاً، ويمكنه وضع أوزان الخبراء في RAM الأسرع وصولاً بكثير من SSD.\n\nلا يناسب بطاقات RTX الأقدم ولا بطاقات AMD. وهناك مشروع آخر لنظام Mac يحمل الاسم نفسه. يدعم قائمة محددة من النماذج ويوفّر واجهات متوافقة مع OpenAI وAnthropic. المزيد في [مراجعة Basalt](/ar/power-local-llm/basalt-review)."
       },
       mlx: {
         id: "mlx",
@@ -3698,7 +3712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       splash: {
         id: "splash",
         title: "Splash: كتابة أسرع بالتخمين المسبق",
-        content: "تنتج المحركات العادية رمزاً (token) واحداً في كل مرة. في **فك الترميز التخميني** يخمّن نموذج مسودة صغير الرموز التالية ويتحقق منها النموذج الكبير دفعة واحدة. تُستبعد التخمينات الخاطئة، فيحمي التحقق الجودة.\n\nيقرن [Splash](https://github.com/incoai/splash) النموذج المستهدف بمسودة DFlash 2. يتطلب Apple M3 أو أحدث وmacOS 26.4 أو أحدث. وهناك أسلوب قريب هو التنبؤ متعدد الرموز (MTP)، يُدرَّب داخل النموذج نفسه ويتوفر خارج Mac أيضاً، مثلاً في llama.cpp. يدعم عائلات نماذج محددة، ويوفّر واجهات متوافقة مع OpenAI وAnthropic، ويجمّع الطلبات المتزامنة أيضًا.",
+        content: "تنتج المحركات العادية رمزاً (token) واحداً في كل مرة. في **فك الترميز التخميني** يخمّن نموذج مسودة صغير الرموز التالية ويتحقق منها النموذج الكبير دفعة واحدة. تُستبعد التخمينات الخاطئة، فيحمي التحقق الجودة.\n\nيقرن [Splash](https://github.com/incoai/splash) النموذج المستهدف بمسودة DFlash 2. يتطلب Apple M3 أو أحدث وmacOS 26.4 أو أحدث. وهناك أسلوب قريب هو التنبؤ متعدد الرموز (MTP)، يُدرَّب داخل النموذج نفسه ويتوفر خارج Mac أيضاً، مثلاً في llama.cpp. يدعم عائلات نماذج محددة، ويوفّر واجهات متوافقة مع OpenAI وAnthropic، ويجمّع الطلبات المتزامنة أيضًا. المزيد في [مراجعة Splash](/ar/power-local-llm/splash-review).",
         note: "لا يفيد التخمين كل الطلبات. في الفيديو تسارعت الإجابة عن مستند طويل، بينما تباطأت قصة قصيرة إبداعية قليلاً."
       },
       omlx: {
@@ -3886,6 +3900,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related",
         title: "أدلة ومراجعات ذات صلة بالذكاء الاصطناعي المحلي",
         items: [
+          "[مراجعة Basalt: محرك لبطاقات Nvidia Blackwell](/ar/power-local-llm/basalt-review)",
+          "[مراجعة Splash: محرك سريع على Apple Silicon](/ar/power-local-llm/splash-review)",
           "[llama.cpp مقابل Ollama مقابل vLLM](/ar/local-llms/llamacpp-vs-ollama-vs-vllm)",
           "[كم من VRAM يحتاج النموذج المحلي](/ar/local-llms/how-much-vram-local-llm)",
           "[تكميم النماذج اللغوية ببساطة](/ar/local-llms/llm-quantization-explained)",
@@ -4126,42 +4142,42 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         rows: [
           {
-            "엔진": "llama.cpp",
+            "엔진": "[llama.cpp](/ko/power-local-llm/llama-cpp-explained)",
             "실행 환경": "Windows, Linux, Mac",
             "해결하는 문제": "거의 어디서나 실행"
           },
           {
-            "엔진": "Strata",
+            "엔진": "[Strata](/ko/power-local-llm/strata-review)",
             "실행 환경": "Windows, Linux, Mac",
             "해결하는 문제": "큰 MoE 모델을 작은 GPU로"
           },
           {
-            "엔진": "Basalt",
+            "엔진": "[Basalt](/ko/power-local-llm/basalt-review)",
             "실행 환경": "Nvidia Blackwell 전용",
             "해결하는 문제": "Blackwell에서의 속도"
           },
           {
-            "엔진": "MLX / MLX LM",
+            "엔진": "[MLX / MLX LM](/ko/power-local-llm/mlx-lm-explained)",
             "실행 환경": "Apple Silicon",
             "해결하는 문제": "Mac 네이티브 성능"
           },
           {
-            "엔진": "Splash",
+            "엔진": "[Splash](/ko/power-local-llm/splash-review)",
             "실행 환경": "M3 이상 Mac",
             "해결하는 문제": "더 빠른 생성"
           },
           {
-            "엔진": "oMLX",
+            "엔진": "[oMLX](/ko/power-local-llm/omlx-review)",
             "실행 환경": "Apple Silicon, macOS 15+",
             "해결하는 문제": "에이전트와 반복 문맥"
           },
           {
-            "엔진": "vLLM",
+            "엔진": "[vLLM](/ko/power-local-llm/vllm-explained)",
             "실행 환경": "Linux(Nvidia, AMD, Intel, CPU), Mac은 플러그인",
             "해결하는 문제": "많은 동시 요청"
           },
           {
-            "엔진": "SGLang",
+            "엔진": "[SGLang](/ko/power-local-llm/sglang-explained)",
             "실행 환경": "Nvidia, AMD, Intel, Apple 등",
             "해결하는 문제": "많은 동시 요청"
           }
@@ -4181,7 +4197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       basalt: {
         id: "basalt",
         title: "Basalt: Nvidia Blackwell 전용",
-        content: "[Basalt](https://github.com/jesdga95/basalt)는 Linux와 Windows의 Nvidia Blackwell GPU용 오픈 소스 엔진으로 DGX Spark와 RTX Spark도 지원합니다. CUDA 13이 필요합니다. NVFP4 형식 같은 전용 모델 팩을 실행하며, 전문가 가중치를 SSD보다 훨씬 빠르게 접근할 수 있는 RAM에 둘 수 있습니다.\n\n구형 RTX나 AMD 카드용이 아닙니다. 같은 이름의 별도 Mac 프로젝트가 있습니다. 지원 모델 목록이 정해져 있으며 OpenAI 및 Anthropic 호환 API를 제공합니다."
+        content: "[Basalt](https://github.com/jesdga95/basalt)는 Linux와 Windows의 Nvidia Blackwell GPU용 오픈 소스 엔진으로 DGX Spark와 RTX Spark도 지원합니다. CUDA 13이 필요합니다. NVFP4 형식 같은 전용 모델 팩을 실행하며, 전문가 가중치를 SSD보다 훨씬 빠르게 접근할 수 있는 RAM에 둘 수 있습니다.\n\n구형 RTX나 AMD 카드용이 아닙니다. 같은 이름의 별도 Mac 프로젝트가 있습니다. 지원 모델 목록이 정해져 있으며 OpenAI 및 Anthropic 호환 API를 제공합니다. 자세한 내용은 [Basalt 리뷰](/ko/power-local-llm/basalt-review)를 참고하세요."
       },
       mlx: {
         id: "mlx",
@@ -4191,7 +4207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       splash: {
         id: "splash",
         title: "Splash: 미리 추측해 더 빠르게 쓰기",
-        content: "일반 엔진은 토큰을 하나씩 생성합니다. **speculative decoding**에서는 작은 초안 모델이 다음 토큰 몇 개를 추측하고 큰 모델이 한 번에 검증합니다. 틀린 추측은 버리므로 검증이 품질을 지켜 줍니다.\n\n[Splash](https://github.com/incoai/splash)는 대상 모델과 DFlash 2 초안 모델을 짝짓습니다. Apple M3 이상과 macOS 26.4 이상이 필요합니다. 비슷한 방식인 multi-token prediction(MTP)은 모델 자체에 학습된 기능이며 llama.cpp처럼 Mac 밖에서도 쓸 수 있습니다. 지원하는 모델 계열이 정해져 있고 OpenAI 및 Anthropic 호환 API를 제공하며 동시 요청도 묶어 처리합니다.",
+        content: "일반 엔진은 토큰을 하나씩 생성합니다. **speculative decoding**에서는 작은 초안 모델이 다음 토큰 몇 개를 추측하고 큰 모델이 한 번에 검증합니다. 틀린 추측은 버리므로 검증이 품질을 지켜 줍니다.\n\n[Splash](https://github.com/incoai/splash)는 대상 모델과 DFlash 2 초안 모델을 짝짓습니다. Apple M3 이상과 macOS 26.4 이상이 필요합니다. 비슷한 방식인 multi-token prediction(MTP)은 모델 자체에 학습된 기능이며 llama.cpp처럼 Mac 밖에서도 쓸 수 있습니다. 지원하는 모델 계열이 정해져 있고 OpenAI 및 Anthropic 호환 API를 제공하며 동시 요청도 묶어 처리합니다. 자세한 내용은 [Splash 리뷰](/ko/power-local-llm/splash-review)를 참고하세요.",
         note: "추측이 모든 프롬프트에 도움이 되지는 않습니다. 영상에서는 긴 문서에 대한 답변은 빨라졌지만 창작 단편은 약간 느려졌습니다."
       },
       omlx: {
@@ -4379,6 +4395,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: "related",
         title: "관련 로컬 AI 가이드와 리뷰",
         items: [
+          "[Basalt 리뷰: Nvidia Blackwell용 로컬 AI 엔진](/ko/power-local-llm/basalt-review)",
+          "[Splash 리뷰: Apple Silicon용 빠른 로컬 AI 엔진](/ko/power-local-llm/splash-review)",
           "[llama.cpp, Ollama, vLLM 비교](/ko/local-llms/llamacpp-vs-ollama-vs-vllm)",
           "[로컬 LLM에 필요한 VRAM](/ko/local-llms/how-much-vram-local-llm)",
           "[쉽게 설명하는 LLM 양자화](/ko/local-llms/llm-quantization-explained)",

@@ -332,6 +332,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
+          "[All eight local AI inference engines compared](/local-llms/local-ai-engines-compared)",
+          "[Basalt Review: Local AI Engine for Nvidia Blackwell](/power-local-llm/basalt-review)",
           '[Ollama Review](/power-local-llm/ollama-review) — a one-command local runtime with a large model library.',
           '[llama.cpp Explained](/power-local-llm/llama-cpp-explained) — the C++ inference engine behind many local tools.',
           '[KoboldCpp Review](/power-local-llm/koboldcpp-review) — a single-file llama.cpp wrapper with a built-in web UI.',
@@ -695,6 +697,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
+          "[Alle acht Inferenz-Engines für lokale KI im Vergleich](/de/local-llms/local-ai-engines-compared)",
+          "[Basalt im Test: Lokale KI-Engine für Nvidia Blackwell](/de/power-local-llm/basalt-review)",
           '[Ollama-Rezension](/de/power-local-llm/ollama-review) — eine lokale Laufzeitumgebung mit einem Befehl und großer Modellbibliothek.',
           '[llama.cpp erklärt](/de/power-local-llm/llama-cpp-explained) — die C++-Inferenz-Engine hinter vielen lokalen Werkzeugen.',
           '[KoboldCpp-Rezension](/de/power-local-llm/koboldcpp-review) — ein llama.cpp-Wrapper in einer einzelnen Datei mit eingebauter Web-Oberfläche.',
@@ -1026,6 +1030,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
+          "[Los ocho motores de inferencia de IA local comparados](/es/local-llms/local-ai-engines-compared)",
+          "[Basalt, reseña: motor de IA local para Nvidia Blackwell](/es/power-local-llm/basalt-review)",
           '[Reseña de Ollama](/es/power-local-llm/ollama-review) — un entorno local con un solo comando y una gran biblioteca de modelos.',
           '[llama.cpp explicado](/es/power-local-llm/llama-cpp-explained) — el motor de inferencia en C++ detrás de muchas herramientas locales.',
           '[Reseña de KoboldCpp](/es/power-local-llm/koboldcpp-review) — un envoltorio de llama.cpp en un solo archivo con interfaz web integrada.',
@@ -1357,6 +1363,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
+          "[Les huit moteurs d'inférence d'IA locale comparés](/fr/local-llms/local-ai-engines-compared)",
+          "[Test de Basalt : IA locale pour Nvidia Blackwell](/fr/power-local-llm/basalt-review)",
           '[Test d’Ollama](/fr/power-local-llm/ollama-review) — un environnement local en une commande avec une grande bibliothèque de modèles.',
           '[llama.cpp expliqué](/fr/power-local-llm/llama-cpp-explained) — le moteur d’inférence C++ derrière de nombreux outils locaux.',
           '[Test de KoboldCpp](/fr/power-local-llm/koboldcpp-review) — une surcouche de llama.cpp en un seul fichier avec interface web intégrée.',
@@ -1688,6 +1696,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
+          "[ローカルAI推論エンジン8種の比較](/ja/local-llms/local-ai-engines-compared)",
+          "[Basaltレビュー：Blackwell向けエンジン](/ja/power-local-llm/basalt-review)",
           '[Ollamaレビュー](/ja/power-local-llm/ollama-review)：1コマンドで使え、モデルライブラリが豊富なローカルランタイム。',
           '[llama.cpp解説](/ja/power-local-llm/llama-cpp-explained)：多くのローカルツールの土台となるC++推論エンジン。',
           '[KoboldCppレビュー](/ja/power-local-llm/koboldcpp-review)：Web UI内蔵の、単一ファイルのllama.cppラッパー。',
@@ -2019,6 +2029,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
+          "[Os oito motores de inferência de IA local comparados](/pt/local-llms/local-ai-engines-compared)",
+          "[Análise do Basalt: IA local para Nvidia Blackwell](/pt/power-local-llm/basalt-review)",
           '[Análise do Ollama](/pt/power-local-llm/ollama-review) — um runtime local com um comando e uma grande biblioteca de modelos.',
           '[llama.cpp explicado](/pt/power-local-llm/llama-cpp-explained) — o mecanismo de inferência em C++ por trás de muitas ferramentas locais.',
           '[Análise do KoboldCpp](/pt/power-local-llm/koboldcpp-review) — um wrapper do llama.cpp em arquivo único com interface web integrada.',
@@ -2350,6 +2362,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
+          "[مقارنة محركات استدلال الذكاء الاصطناعي المحلي الثمانية](/ar/local-llms/local-ai-engines-compared)",
+          "[مراجعة Basalt: محرك لبطاقات Nvidia Blackwell](/ar/power-local-llm/basalt-review)",
           '[مراجعة Ollama](/ar/power-local-llm/ollama-review) — بيئة تشغيل محلية بأمر واحد مع مكتبة نماذج كبيرة.',
           '[شرح llama.cpp](/ar/power-local-llm/llama-cpp-explained) — محرك الاستدلال بلغة C++ وراء أدوات محلية كثيرة.',
           '[مراجعة KoboldCpp](/ar/power-local-llm/koboldcpp-review) — غلاف أحادي الملف لـ llama.cpp مع واجهة ويب مدمجة.',
@@ -2681,6 +2695,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
+          "[8 个本地 AI 推理引擎对比](/zh/local-llms/local-ai-engines-compared)",
+          "[Basalt 评测：面向 Blackwell 显卡的引擎](/zh/power-local-llm/basalt-review)",
           '[Ollama 评测](/zh/power-local-llm/ollama-review)：一条命令即可使用、模型库庞大的本地运行时。',
           '[llama.cpp 详解](/zh/power-local-llm/llama-cpp-explained)：众多本地工具背后的 C++ 推理引擎。',
           '[KoboldCpp 评测](/zh/power-local-llm/koboldcpp-review)：内置网页界面的单文件 llama.cpp 封装。',
@@ -3012,6 +3028,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 글',
         items: [
+          "[로컬 AI 추론 엔진 8종 비교](/ko/local-llms/local-ai-engines-compared)",
+          "[Basalt 리뷰: Nvidia Blackwell용 로컬 AI 엔진](/ko/power-local-llm/basalt-review)",
           '[Ollama 리뷰](/ko/power-local-llm/ollama-review) — 모델 라이브러리가 방대한 명령 한 줄짜리 로컬 런타임.',
           '[llama.cpp 설명](/ko/power-local-llm/llama-cpp-explained) — 많은 로컬 도구의 기반이 되는 C++ 추론 엔진.',
           '[KoboldCpp 리뷰](/ko/power-local-llm/koboldcpp-review) — 웹 UI를 내장한 단일 파일 llama.cpp 래퍼.',

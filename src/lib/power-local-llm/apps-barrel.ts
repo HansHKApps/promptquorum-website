@@ -301,6 +301,8 @@ import { app as app_xberg } from './apps/xberg'
 import { app as app_blinko } from './apps/blinko'
 import { app as app_surfsense } from './apps/surfsense'
 import { app as app_strata } from './apps/strata'
+import { app as app_basalt } from './apps/basalt'
+import { app as app_splash } from './apps/splash'
 import { app as app_coil } from './apps/coil'
 import { app as app_phone_harness } from './apps/phone-harness'
 import { app as app_kruvo } from './apps/kruvo'
@@ -660,6 +662,8 @@ export const localAiApps: ToolRecord[] = [
   app_blinko,
   app_surfsense,
   app_strata,
+  app_basalt,
+  app_splash,
   app_coil,
   app_phone_harness,
   app_kruvo,
