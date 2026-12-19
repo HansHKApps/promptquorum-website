@@ -1,0 +1,534 @@
+
+## 2026-12-19 (vs origin/main)
+- Screenpipe Review: Privacy, Pricing, Local Recording, MCP
+- Screenpipe is a desktop app that records what appears on your screen and what you say and hear. It stores the history on your computer by default and lets you or an AI agent search it. This review is based on the maker\'s pages, the GitHub repository, the pricing and install pages and published cove
+- Is Screenpipe safe? It records screen and audio to your computer, with analytics on by default. Plans, license, privacy settings, MCP and limits.
+- **Screenpipe is a source-available desktop app for macOS, Windows and Linux that records your screen and audio into a searchable local history, with a timeline, REST API and MCP server.** Free plan; paid from $21/month billed yearly. Check consent and telemetry settings before you record.
+- Price: free plan; Personal $250/year (shown as $21/month); Business $500/seat/year.
+- Free plan at $0 for one device with search of recent activity; Personal (formerly Basic) is $250 a year, shown as $21/month.
+- The README states about 5-20% CPU and 0.5-3 GB of RAM for capture. Disk use depends on your activity and retention settings.
+- Product analytics is on by default, per the README, and can be switched off under Settings → Privacy → Analytics.
+- The app is made by Negentropy Labs, Inc. (doing business as Screenpipe). The README places the company in San Francisco, CA, and the maker\'s homepage and README state Y Combinator backing (S26). Version 2.7.221, released on 18 December 2026, is the latest GitHub release. The repository had a commit
+- The feature that separates it from a plain screen recorder is agent access. Screenpipe provides a local REST API and an MCP server, so AI agents and assistants that support these interfaces can query your history. The README shows adding it to an MCP-capable assistant with an npx command. The README
+- [macOS](https://screenpipe.com/how-to-install)
+- [Windows](https://screenpipe.com/how-to-install)
+- [Linux](https://screenpipe.com/how-to-install)
+- The README says the core application works without any sign-up. The maker\'s docs say downloading the installer does not activate a free desktop plan and that some trial offers require payment details, so read the checkout terms.
+- **Screenpipe\'s RAM and CPU use depends on your settings, and its disk use depends on what you capture and keep.**
+- The RAM and CPU figures come from the README. The maker gives no fixed disk figure and advises measuring a normal workday before you pick a retention window. No GPU requirement is stated. On Linux, capture behavior depends on the distribution, desktop environment and permissions, and the sources giv
+- README: about 0.5-3 GB for capture
+- Varies with activity; measure a workday (maker)
+- Japanese or English (default), per maker docs
+- Questions about your work are answered by a model that depends on the plan: automatic selection (Free), efficient models (Personal), frontier Claude and GPT models (Business) and custom (Enterprise), per the pricing page.
+- Transcription runs locally with Whisper, or in the cloud with Deepgram; AI questions can use a local model through Ollama (README).
+- The maker\'s AI memory privacy checklist says cloud AI, transcription, sync, integrations and managed team storage are separate data paths. It tells users to check their selected transcription and AI settings rather than assume defaults. The changelog entry for v2.7.153 (23 November 2026) says the m
+- One reviewer on Medium says the PII scrubbing is good but not bulletproof, and that users must handle backups and disk encryption themselves. A blog post by LUCI, a competing product, reported in August 2026 that the incognito-window skip only checked the focused window. GitHub shows that issue (#61
+- The README says product analytics through PostHog is enabled by default, uses a stable installation identifier and, when you sign in, may link your email with app, hostname, operating-system and hardware data. Sentry receives crash and error diagnostics while telemetry is on. You can disable both un
+- The [privacy policy](https://screenpipe.com/privacy) (last updated 10 October 2026) says content stays on the device in local-only mode. The [terms](https://screenpipe.com/terms) say the maker does not train models on your content or personal information without your written agreement, but may use d
+- Not a fit: machines that cannot spare about 0.5-3 GB of RAM for capture (README; 8 GB system RAM recommended) or a growing data folder.
+- Not a fit: teams that need workflow discovery, SSO or MDM below the Enterprise tier. The pricing page lists shared team recordings under Business, while the README says shared context across teammates is not included there; confirm with the maker.
+- Conflicting: whether an account is needed. The README says no sign-up is required for the core application; the docs say the installer download does not activate a free desktop plan.
+- Unverified: any GPU requirement, and the exact limits of the free plan. The pricing page gives no numbers for its recent-activity search and limited workflows.
+- Partly verified: company history. The maker\'s security page names Mediar, Inc. as the former company name; sources differ on the founding year.
+- Not tested: the fix for the incognito-window issue, daily disk growth, and search quality.
+- Not found: app store listings, so there are no store ratings.
+- Open-source (AGPLv3); last commit September 2025
+- Only in part. The $0 tier covers a single device, searches recent activity and caps scheduled workflows. Personal, formerly Basic, is $250 a year (shown as $21 a month; paying monthly costs $25). Business is $500 per seat a year (shown as $42 a month), and Enterprise is custom-priced. The pricing pa
+- Raw capture history is stored locally by default. Cloud AI, transcription, sync, integrations and managed team storage can send context off the device, depending on your settings. Product analytics is also on by default and can be switched off in the privacy settings.
+- The code is source-available under the Screenpipe Commercial License, which is not an OSI open-source license. The license lets you use the source at no charge for private non-commercial work, non-profits, teaching and research, and for a 7-day trial run; commercial source builds require Enterprise.
+- It depends on your settings. History is stored locally by default, and you can exclude apps, windows and URLs and turn on encryption at rest. Product analytics is on by default, cloud features send data off the device, and the recording can include other people. Switch off analytics, set exclusions 
+- On paper it covers a lot: local storage by default, a timeline, a REST API, an MCP server, exclusion and redaction controls, optional encryption at rest, and a free plan to start on one device. Development is ongoing, with a release on 18 December 2026 and a commit on 19 December 2026.
+- The trade-offs are real. The license is a commercial source-available one rather than open source, and history search depends on the plan. Disk use grows with what you record. Cloud features and default-on analytics mean it is not fully local out of the box. PromptQuorum has not tested the app. Try 
+- [Screenpipe website](https://screenpipe.com) — maker\'s description of recording, timeline, REST API, MCP server and Enterprise workspace, checked 19 December 2026.
+- [Screenpipe GitHub repository](https://github.com/screenpipe/screenpipe) — repository, last commit and project description, checked 19 December 2026.
+- [Screenpipe README](https://github.com/screenpipe/screenpipe#readme) — capture method, resource figures, telemetry, accounts, CLI and MCP setup command, checked 19 December 2026.
+- [LICENSE.md](https://github.com/screenpipe/screenpipe/blob/HEAD/LICENSE.md) — commercial license, free-use terms and MIT note, checked 19 December 2026.
+- [Release app-v2.7.221](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221) — latest release version and date, checked 19 December 2026.
+- [Install page](https://screenpipe.com/how-to-install) — per-OS downloads and permissions, checked 19 December 2026.
+- [Pricing page](https://screenpipe.com/onboarding) — plans, prices and plan limits, checked 19 December 2026.
+- [AI memory privacy checklist](https://screenpipe.com/blog/ai-memory-privacy-checklist) — maker\'s description of local and cloud data paths, checked 19 December 2026.
+- [Changelog](https://screenpipe.com/changelog) — model additions to the AI gateway, checked 19 December 2026.
+- [Security page](https://screenpipe.com/security) — former company name and certificates, checked 19 December 2026.
+- [Privacy policy](https://screenpipe.com/privacy) — data handling in local and cloud modes, checked 19 December 2026.
+- [Terms of service](https://screenpipe.com/terms) — model-training and de-identified data terms, checked 19 December 2026.
+- [Screenpipe docs: FAQ](https://docs.screenpipe.com/faq) — accounts and desktop interface language, checked 19 December 2026.
+- [Screenpipe docs: storage and retention](https://docs.screenpipe.com/storage-and-retention) — disk use and data directory, checked 19 December 2026.
+- [GitHub issue #6198](https://github.com/screenpipe/screenpipe/issues/6198) — issue status (closed as completed on 21 August 2026), checked 19 December 2026.
+- [Launch HN: Screenpipe](https://news.ycombinator.com/item?id=49024620) — founder post and commenter concerns about consent, the local API and compliance, checked 19 December 2026.
+- [Earlier Hacker News thread](https://news.ycombinator.com/item?id=41695840) — 2024 commenter privacy concern, checked 19 December 2026.
+- [LUCI blog post](https://luci.memories.ai/blog/fix-screenpipe-recording-incognito) — report on the incognito-window issue from a competing product\'s blog, checked 19 December 2026.
+- Screenpipe-Test: Datenschutz, Preise, lokale Aufnahme, MCP
+- Screenpipe ist eine Desktop-App, die aufzeichnet, was auf Ihrem Bildschirm erscheint und was Sie sagen und hören. Sie speichert den Verlauf standardmäßig auf Ihrem Computer und lässt Sie oder einen KI-Agenten darin suchen. Diese Rezension stützt sich auf die Seiten des Herstellers, das GitHub-Reposi
+- Ist Screenpipe sicher? Es zeichnet Bildschirm und Audio lokal auf, Analyse ist voreingestellt. Tarife, Lizenz, Datenschutz-Einstellungen und MCP.
+- **Screenpipe ist eine Source-available-Desktop-App für macOS, Windows und Linux, die Bildschirm und Audio in einen durchsuchbaren lokalen Verlauf schreibt, mit Zeitleiste, REST-API und MCP-Server.** Kostenloser Tarif; bezahlt ab $21 monatlich bei Jahreszahlung. Prüfen Sie vorher Einwilligung und Tel
+- Preis: Gratis-Tarif; Personal $250/Jahr (angezeigt als $21/Monat); Business $500/Platz/Jahr.
+- Kostenloser Tarif für $0 auf einem Gerät mit Suche in der jüngsten Aktivität; Personal (früher Basic) kostet $250 im Jahr, angezeigt als $21 pro Monat.
+- Die README nennt für die Aufnahme etwa 5-20 % CPU und 0,5-3 GB RAM. Der Speicherbedarf hängt von Ihrer Aktivität und der Aufbewahrung ab.
+- Laut README ist die Produktanalyse voreingestellt aktiv und lässt sich unter Settings → Privacy → Analytics abschalten.
+- Die App stammt von Negentropy Labs, Inc. (Geschäftsname Screenpipe). Laut README sitzt das Unternehmen in San Francisco, Kalifornien; Startseite und README nennen eine Förderung durch Y Combinator (S26). Version 2.7.221 vom 18. Dezember 2026 ist das neueste GitHub-Release. Im Repository gab es am 19
+- Von einem einfachen Bildschirmrekorder unterscheidet sich Screenpipe durch den Zugriff für Agenten: Eine lokale REST-API und ein MCP-Server lassen KI-Agenten und Assistenten, die diese Schnittstellen unterstützen, Ihren Verlauf abfragen. Die README zeigt die Einbindung in einen MCP-fähigen Assistent
+- [macOS](https://screenpipe.com/how-to-install)
+- [Windows](https://screenpipe.com/how-to-install)
+- [Linux](https://screenpipe.com/how-to-install)
+- Laut README funktioniert die Kernanwendung ohne Registrierung. In der Dokumentation des Anbieters heißt es, dass der Download des Installers keinen kostenlosen Desktop-Tarif freischaltet und manche Testangebote Zahlungsdaten verlangen. Lesen Sie die Bedingungen an der Kasse.
+- **RAM- und CPU-Bedarf hängen von Ihren Einstellungen ab, der Speicherbedarf davon, was Sie aufzeichnen und behalten.**
+- Die RAM- und CPU-Werte stammen aus der README. Einen festen Speicherwert nennt der Anbieter nicht; er rät, einen normalen Arbeitstag zu messen, bevor Sie die Aufbewahrungsdauer festlegen. Eine GPU-Anforderung wird nicht genannt. Unter Linux hängt die Aufnahme von Distribution, Desktop-Umgebung und B
+- README: etwa 0,5-3 GB für die Aufnahme
+- Je nach Aktivität; Arbeitstag messen (Anbieter)
+- Japanisch oder Englisch (Standard), laut Anbieter
+- Welches Modell Fragen zu Ihrer Arbeit beantwortet, hängt laut Preisseite vom Tarif ab: automatische Auswahl (Free), effiziente Modelle (Personal), Frontier-Modelle von Claude und GPT (Business) und individuell (Enterprise).
+- Die Transkription läuft lokal mit Whisper oder in der Cloud mit Deepgram; KI-Fragen können laut README ein lokales Modell über Ollama nutzen.
+- Die Datenschutz-Checkliste des Anbieters zum KI-Gedächtnis nennt Cloud-KI, Transkription, Synchronisierung, Integrationen und verwalteten Team-Speicher als getrennte Datenwege. Sie rät, die gewählten Einstellungen für Transkription und KI zu prüfen, statt Voreinstellungen anzunehmen. Laut Changelog 
+- Im Launch-HN-Beitrag schreibt der Gründer, die nützlichste Kritik habe Einwilligung bei Aufnahmen, lokale Sicherheit, CPU-Last und das Verhältnis von Signal zu Rauschen betroffen. Kommentierende befürchteten, ein kompromittierter Agent könne den gesamten Verlauf über die lokale API auf Port 3030 abf
+- Ein Autor auf Medium hält die Entfernung personenbezogener Daten für gut, aber nicht wasserdicht; um Backups und Festplattenverschlüsselung müsse man sich selbst kümmern. Ein Blogbeitrag von LUCI, einem Konkurrenzprodukt, berichtete im August 2026, dass das Ausblenden von Inkognito-Fenstern nur das 
+- Laut README ist die Produktanalyse über PostHog voreingestellt aktiv, nutzt eine feste Installationskennung und kann bei angemeldeten Nutzern E-Mail-Adresse mit App-, Hostnamen-, Betriebssystem- und Hardwaredaten verknüpfen. Sentry erhält Absturz- und Fehlerdaten, solange die Telemetrie aktiv ist. B
+- Die [Datenschutzerklärung](https://screenpipe.com/privacy) (Stand 10. Oktober 2026) sagt, im rein lokalen Modus bleiben Inhalte auf dem Gerät. Laut [Nutzungsbedingungen](https://screenpipe.com/terms) trainiert der Anbieter ohne Ihre schriftliche Zustimmung keine Modelle mit Ihren Inhalten oder perso
+- Nicht geeignet: Rechner, die für die Aufnahme nicht etwa 0,5-3 GB RAM (README; 8 GB System-RAM empfohlen) oder keinen wachsenden Datenordner erübrigen können.
+- Nicht geeignet: Teams, die Workflow-Erkennung, SSO oder MDM unterhalb von Enterprise brauchen. Die Preisseite führt geteilte Team-Aufnahmen unter Business auf, die README dagegen sagt, geteilter Kontext zwischen Teammitgliedern sei dort nicht enthalten. Fragen Sie beim Anbieter nach.
+- Widersprüchlich: ob ein Konto nötig ist. Laut README braucht die Kernanwendung keine Registrierung; laut Dokumentation schaltet der Installer-Download keinen kostenlosen Desktop-Tarif frei.
+- Nicht verifiziert: eine GPU-Anforderung und die genauen Grenzen des Gratis-Tarifs. Für die Suche in jüngster Aktivität und die begrenzten Workflows nennt die Preisseite keine Zahlen.
+- Teilweise verifiziert: Firmengeschichte. Die Sicherheitsseite des Anbieters nennt Mediar, Inc. als früheren Firmennamen; beim Gründungsjahr weichen die Quellen ab.
+- Nicht verifiziert: Die Kundenlogos auf der Startseite sind Angaben des Anbieters. Den Launch-HN-Beitrag hat der Gründer geschrieben, deshalb gilt nur der Kommentarbereich als unabhängige Stimme.
+- Nicht getestet: die Behebung des Inkognito-Problems, der tägliche Speicherzuwachs und die Suchqualität.
+- Nicht gefunden: Einträge in App-Stores, es gibt also keine Store-Bewertungen.
+- Open Source (AGPLv3); letzter Commit September 2025
+- Teilweise. Es gibt einen Gratis-Tarif für $0 auf einem Gerät mit Suche in der jüngsten Aktivität und begrenzten geplanten Workflows. Personal, früher Basic, kostet $250 im Jahr (angezeigt als $21 pro Monat; monatliche Zahlung $25). Business kostet $500 pro Platz und Jahr (angezeigt als $42 pro Monat
+- Die Rohaufnahmen werden standardmäßig lokal gespeichert. Cloud-KI, Transkription, Synchronisierung, Integrationen und verwalteter Team-Speicher können je nach Einstellung Kontext vom Gerät senden. Auch die Produktanalyse ist voreingestellt aktiv und lässt sich in den Datenschutzeinstellungen abschal
+- Der Code ist unter der Screenpipe Commercial License einsehbar (source-available), keiner von der OSI anerkannten Open-Source-Lizenz. Die Nutzung des Quellcodes ist für private nicht kommerzielle, gemeinnützige, Bildungs- und Forschungszwecke sowie zur 7-tägigen Evaluierung kostenlos; kommerzielle S
+- Das hängt von Ihren Einstellungen ab. Der Verlauf liegt standardmäßig lokal, Apps, Fenster und URLs lassen sich ausschließen und die Verschlüsselung im Ruhezustand einschalten. Die Produktanalyse ist voreingestellt aktiv, Cloudfunktionen senden Daten nach außen, und die Aufnahme kann andere Personen
+- Auf dem Papier bietet die App viel: standardmäßig lokale Speicherung, Zeitleiste, REST-API, MCP-Server, Ausschluss- und Schwärzungsfunktionen, optionale Verschlüsselung im Ruhezustand und einen Gratis-Tarif für den Einstieg auf einem Gerät. Die Entwicklung läuft, mit einem Release am 18. Dezember 20
+- Die Abstriche sind real. Die Lizenz ist eine kommerzielle Source-available-Lizenz, keine Open-Source-Lizenz, und die Suche im Verlauf hängt vom Tarif ab. Der Speicherbedarf wächst mit der Aufzeichnung. Cloudfunktionen und voreingestellte Analyse bedeuten, dass sie ab Werk nicht vollständig lokal arb
+- [Screenpipe-Website](https://screenpipe.com) — Beschreibung von Aufnahme, Zeitleiste, REST-API, MCP-Server und Enterprise-Arbeitsbereich durch den Anbieter, geprüft am 19. Dezember 2026.
+- [Screenpipe-GitHub-Repository](https://github.com/screenpipe/screenpipe) — Repository, letzter Commit und Projektbeschreibung, geprüft am 19. Dezember 2026.
+- [Screenpipe-README](https://github.com/screenpipe/screenpipe#readme) — Aufnahmemethode, Ressourcenangaben, Telemetrie, Konten, CLI- und MCP-Befehl, geprüft am 19. Dezember 2026.
+- [LICENSE.md](https://github.com/screenpipe/screenpipe/blob/HEAD/LICENSE.md) — kommerzielle Lizenz, Bedingungen der kostenlosen Nutzung und MIT-Hinweis, geprüft am 19. Dezember 2026.
+- [Release app-v2.7.221](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221) — neueste Release-Version und Datum, geprüft am 19. Dezember 2026.
+- [Installationsseite](https://screenpipe.com/how-to-install) — Downloads je Betriebssystem und Berechtigungen, geprüft am 19. Dezember 2026.
+- [Preisseite](https://screenpipe.com/onboarding) — Tarife, Preise und Tarifgrenzen, geprüft am 19. Dezember 2026.
+- [Datenschutz-Checkliste zum KI-Gedächtnis](https://screenpipe.com/blog/ai-memory-privacy-checklist) — lokale und Cloud-Datenwege laut Anbieter, geprüft am 19. Dezember 2026.
+- [Changelog](https://screenpipe.com/changelog) — neue Modelle im KI-Gateway, geprüft am 19. Dezember 2026.
+- [Sicherheitsseite](https://screenpipe.com/security) — früherer Firmenname und Zertifikate, geprüft am 19. Dezember 2026.
+- [Datenschutzerklärung](https://screenpipe.com/privacy) — Datenverarbeitung im lokalen und im Cloud-Modus, geprüft am 19. Dezember 2026.
+- [Nutzungsbedingungen](https://screenpipe.com/terms) — Regeln zu Modelltraining und de-identifizierten Daten, geprüft am 19. Dezember 2026.
+- [Screenpipe-Doku: FAQ](https://docs.screenpipe.com/faq) — Konten und Sprache der Desktop-Oberfläche, geprüft am 19. Dezember 2026.
+- [Screenpipe-Doku: Speicher und Aufbewahrung](https://docs.screenpipe.com/storage-and-retention) — Speicherbedarf und Datenverzeichnis, geprüft am 19. Dezember 2026.
+- [GitHub-Issue #6198](https://github.com/screenpipe/screenpipe/issues/6198) — Status des Issues (am 21. August 2026 als erledigt geschlossen), geprüft am 19. Dezember 2026.
+- [aicoolies-Testbericht](https://aicoolies.com/reviews/screenpipe-review) — Einordnung der Lizenz durch Dritte, geprüft am 16. November 2026.
+- [Technische Analyse auf Medium](https://medium.com/@trelvek/screenpipe-review-2026-a-technical-teardown-of-always-on-desktop-memory-afefe1851c56) — Anmerkungen zu PII-Entfernung, Backups und Verschlüsselung, geprüft am 16. November 2026.
+- [Launch HN: Screenpipe](https://news.ycombinator.com/item?id=49024620) — Gründerbeitrag und Bedenken zu Einwilligung, lokaler API und Compliance, geprüft am 19. Dezember 2026.
+- [Älterer Hacker-News-Thread](https://news.ycombinator.com/item?id=41695840) — Datenschutzbedenken eines Kommentars von 2024, geprüft am 19. Dezember 2026.
+- [LUCI-Blogbeitrag](https://luci.memories.ai/blog/fix-screenpipe-recording-incognito) — Bericht zum Inkognito-Problem aus dem Blog eines Konkurrenzprodukts, geprüft am 19. Dezember 2026.
+- Reseña de Screenpipe: privacidad, precio y grabación local
+- Screenpipe es una app de escritorio que graba lo que aparece en tu pantalla y lo que dices y oyes. Guarda el historial en tu ordenador de forma predeterminada y permite que tú o un agente de IA busquéis en él. Esta reseña se basa en las páginas del fabricante, el repositorio de GitHub, las páginas d
+- ¿Es seguro Screenpipe? Graba pantalla y audio en local, con analítica activada por defecto. Planes, licencia, ajustes de privacidad, MCP y límites.
+- **Screenpipe es una app de escritorio con código disponible para macOS, Windows y Linux que guarda pantalla y audio en un historial local con búsqueda, línea de tiempo, API REST y servidor MCP.** Plan gratis; de pago desde $21/mes con facturación anual. Revisa consentimiento y telemetría antes.
+- Precio: plan gratis; Personal $250/año (se muestra como $21/mes); Business $500/puesto/año.
+- Plan gratuito de $0 para un dispositivo con búsqueda en la actividad reciente; Personal (antes Basic) cuesta $250 al año, mostrado como $21 al mes.
+- El README indica para la captura en torno al 5-20 % de CPU y 0.5-3 GB de RAM. El uso de disco depende de tu actividad y de la retención.
+- Según el README, la analítica del producto viene activada y se puede desactivar en Settings → Privacy → Analytics.
+- La app la desarrolla Negentropy Labs, Inc. (que opera como Screenpipe). El README sitúa la empresa en San Francisco, CA, y la web y el README indican respaldo de Y Combinator (S26). La versión 2.7.221, publicada el 18 de diciembre de 2026, es la última en GitHub. El repositorio tuvo un commit el 19 
+- Lo que la distingue de un grabador de pantalla corriente es el acceso para agentes. Screenpipe ofrece una API REST local y un servidor MCP, de modo que los agentes y asistentes de IA compatibles pueden consultar tu historial. El README muestra cómo añadirlo a un asistente compatible con MCP con un c
+- [macOS](https://screenpipe.com/how-to-install)
+- [Windows](https://screenpipe.com/how-to-install)
+- [Linux](https://screenpipe.com/how-to-install)
+- El README dice que la aplicación básica funciona sin registro. La documentación del desarrollador dice que descargar el instalador no activa un plan de escritorio gratuito y que algunas ofertas de prueba piden datos de pago, así que lee las condiciones de compra.
+- **El uso de RAM y CPU depende de tus ajustes, y el de disco de lo que captures y conserves.**
+- Las cifras de RAM y CPU proceden del README. El desarrollador no da una cifra fija de disco y aconseja medir una jornada normal antes de elegir la retención. No se indica requisito de GPU. En Linux, la captura depende de la distribución, el entorno de escritorio y los permisos, y las fuentes no dan 
+- README: aprox. 0.5-3 GB para la captura
+- Varía según la actividad; mide una jornada
+- Japonés o inglés (por defecto), según el fabricante
+- El modelo que responde preguntas sobre tu trabajo depende del plan, según la página de precios: selección automática (Free), modelos eficientes (Personal), modelos avanzados Claude y GPT (Business) y a medida (Enterprise).
+- La transcripción se hace en local con Whisper o en la nube con Deepgram; las preguntas de IA pueden usar un modelo local mediante Ollama (README).
+- La lista de comprobación de privacidad del desarrollador dice que la IA en la nube, la transcripción, la sincronización, las integraciones y el almacenamiento de equipo gestionado son rutas de datos separadas. Recomienda revisar los ajustes de transcripción e IA en vez de dar por hechos los valores 
+- En la publicación Launch HN, el fundador dice que las críticas más útiles trataron el consentimiento de grabación, la seguridad local, el uso de CPU y la relación señal-ruido. En el hilo se planteó que un agente comprometido podría consultar todo el historial por la API local en el puerto 3030, y qu
+- Un autor en Medium dice que la eliminación de datos personales es buena pero no infalible, y que copias de seguridad y cifrado de disco son cosa del usuario. Un artículo del blog de LUCI, un producto competidor, informó en agosto de 2026 de que la omisión de ventanas de incógnito solo revisaba la ve
+- Según el README, la analítica del producto con PostHog está activada por defecto, usa un identificador de instalación estable y, si inicias sesión, puede vincular tu correo con datos de la app, el nombre del equipo, el sistema operativo y el hardware. Sentry recibe diagnósticos de fallos y errores m
+- La [política de privacidad](https://screenpipe.com/privacy) (actualizada el 10 de octubre de 2026) dice que en modo solo local el contenido permanece en el dispositivo. Las [condiciones](https://screenpipe.com/terms) dicen que el desarrollador no entrena modelos con tu contenido ni tus datos persona
+- No es adecuada para: equipos que no puedan dedicar unos 0.5-3 GB de RAM a la captura (README; se recomiendan 8 GB) ni una carpeta de datos que crece.
+- No es adecuada para: equipos que necesiten descubrimiento de flujos, SSO o MDM por debajo del plan Enterprise. La página de precios incluye grabaciones compartidas de equipo en Business, pero el README dice que allí no se incluye contexto compartido; confírmalo con el desarrollador.
+- Contradictorio: si hace falta una cuenta. El README dice que la aplicación básica no exige registro; la documentación dice que descargar el instalador no activa un plan de escritorio gratuito.
+- Sin verificar: un requisito de GPU y los límites exactos del plan gratuito. La página de precios no da cifras sobre la búsqueda de actividad reciente ni los flujos limitados.
+- Verificado en parte: la historia de la empresa. La página de seguridad nombra Mediar, Inc. como razón social anterior; las fuentes difieren en el año de fundación.
+- Sin verificar: los logotipos de clientes de la web son afirmación del desarrollador. La publicación Launch HN la escribió el fundador, así que solo el hilo de comentarios cuenta como tercero.
+- No probado: la corrección del problema de incógnito, el crecimiento diario de disco y la calidad de la búsqueda.
+- No encontrado: fichas en tiendas de aplicaciones, así que no hay valoraciones de tienda.
+- Código abierto (AGPLv3); último commit septiembre 2025
+- En parte. Hay un plan gratuito de $0 para un dispositivo con búsqueda en la actividad reciente y flujos programados limitados. Personal, antes Basic, cuesta $250 al año (mostrado como $21 al mes; pagando mes a mes son $25). Business cuesta $500 por puesto al año (mostrado como $42 al mes) y Enterpri
+- El historial bruto se guarda en local por defecto. La IA en la nube, la transcripción, la sincronización, las integraciones y el almacenamiento de equipo pueden sacar contexto del dispositivo según tus ajustes. La analítica del producto también viene activada y se puede desactivar en los ajustes de 
+- El código está disponible bajo Screenpipe Commercial License, que no es una licencia de código abierto aprobada por la OSI. El uso del código es gratuito para fines personales no comerciales, sin ánimo de lucro, educativos y de investigación, más una evaluación de 7 días; las compilaciones comercial
+- Depende de tus ajustes. El historial se guarda en local por defecto y puedes excluir apps, ventanas y URL y activar el cifrado en reposo. La analítica viene activada, las funciones en la nube envían datos fuera y la grabación puede incluir a otras personas. Desactiva la analítica, define exclusiones
+- Sobre el papel cubre mucho: almacenamiento local por defecto, línea de tiempo, API REST, servidor MCP, controles de exclusión y censura, cifrado en reposo opcional y un plan gratuito para empezar en un dispositivo. El desarrollo sigue activo, con una versión el 18 de diciembre de 2026 y un commit el
+- Las contrapartidas son reales. La licencia es comercial con código disponible, no de código abierto, y la búsqueda del historial depende del plan. El uso de disco crece con lo que grabas. Las funciones en la nube y la analítica activada hacen que no sea totalmente local de fábrica. PromptQuorum no l
+- [Web de Screenpipe](https://screenpipe.com) — descripción del fabricante de la grabación, línea de tiempo, API REST, servidor MCP y espacio Enterprise, consultado el 19 de diciembre de 2026.
+- [Repositorio de Screenpipe en GitHub](https://github.com/screenpipe/screenpipe) — repositorio, último commit y descripción del proyecto, consultado el 19 de diciembre de 2026.
+- [README de Screenpipe](https://github.com/screenpipe/screenpipe#readme) — método de captura, recursos, telemetría, cuentas y comando de CLI y MCP, consultado el 19 de diciembre de 2026.
+- [LICENSE.md](https://github.com/screenpipe/screenpipe/blob/HEAD/LICENSE.md) — licencia comercial, condiciones de uso gratuito y nota MIT, consultado el 19 de diciembre de 2026.
+- [Versión app-v2.7.221](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221) — última versión publicada y su fecha, consultado el 19 de diciembre de 2026.
+- [Página de instalación](https://screenpipe.com/how-to-install) — descargas por sistema y permisos, consultado el 19 de diciembre de 2026.
+- [Página de precios](https://screenpipe.com/onboarding) — planes, precios y límites, consultado el 19 de diciembre de 2026.
+- [Lista de privacidad de memoria con IA](https://screenpipe.com/blog/ai-memory-privacy-checklist) — rutas de datos locales y en la nube según el fabricante, consultado el 19 de diciembre de 2026.
+- [Registro de cambios](https://screenpipe.com/changelog) — modelos añadidos a la pasarela de IA, consultado el 19 de diciembre de 2026.
+- [Página de seguridad](https://screenpipe.com/security) — antigua razón social y certificados, consultado el 19 de diciembre de 2026.
+- [Política de privacidad](https://screenpipe.com/privacy) — tratamiento de datos en modo local y en la nube, consultado el 19 de diciembre de 2026.
+- [Condiciones del servicio](https://screenpipe.com/terms) — condiciones sobre entrenamiento y datos anonimizados, consultado el 19 de diciembre de 2026.
+- [Documentación: preguntas frecuentes](https://docs.screenpipe.com/faq) — cuentas e idioma de la interfaz, consultado el 19 de diciembre de 2026.
+- [Documentación: almacenamiento y retención](https://docs.screenpipe.com/storage-and-retention) — uso de disco y carpeta de datos, consultado el 19 de diciembre de 2026.
+- [Incidencia #6198 en GitHub](https://github.com/screenpipe/screenpipe/issues/6198) — estado de la incidencia (cerrada como completada el 21 de agosto de 2026), consultado el 19 de diciembre de 2026.
+- [Análisis técnico en Medium](https://medium.com/@trelvek/screenpipe-review-2026-a-technical-teardown-of-always-on-desktop-memory-afefe1851c56) — comentarios sobre eliminación de datos, copias y cifrado, consultado el 16 de noviembre de 2026.
+- [Launch HN: Screenpipe](https://news.ycombinator.com/item?id=49024620) — publicación del fundador y preocupaciones sobre consentimiento, API local y cumplimiento, consultado el 19 de diciembre de 2026.
+- [Hilo anterior de Hacker News](https://news.ycombinator.com/item?id=41695840) — preocupación de privacidad de un comentario de 2024, consultado el 19 de diciembre de 2026.
+- [Artículo del blog de LUCI](https://luci.memories.ai/blog/fix-screenpipe-recording-incognito) — informe sobre el problema de incógnito en el blog de un competidor, consultado el 19 de diciembre de 2026.
+- Test de Screenpipe : confidentialité, prix, local et MCP
+- Screenpipe est une application de bureau qui enregistre ce qui s'affiche à l'écran ainsi que ce que vous dites et entendez. Elle conserve l'historique sur votre ordinateur par défaut et permet à vous ou à un agent IA d'y faire des recherches. Ce test s'appuie sur les pages de l'éditeur, le dépôt Git
+- Screenpipe est-il sûr ? Il enregistre écran et audio en local, analyse activée par défaut. Offres, licence, réglages de confidentialité et MCP.
+- **Screenpipe est une application de bureau à code disponible pour macOS, Windows et Linux qui conserve écran et audio dans un historique local consultable, avec chronologie, API REST et serveur MCP.** Offre gratuite ; payant dès $21/mois en annuel. Vérifiez consentement et télémétrie.
+- Prix : gratuit ; Personal $250/an (affiché $21/mois) ; Business $500/poste/an.
+- Offre gratuite à $0 pour un appareil avec recherche dans l\'activité récente ; Personal (ex-Basic) coûte $250 par an, affiché $21 par mois.
+- Le README indique pour la capture environ 5-20 % de CPU et 0,5-3 Go de RAM. L\'espace disque dépend de votre activité et de la rétention.
+- Selon le README, l\'analyse produit est activée par défaut et se désactive dans Settings → Privacy → Analytics.
+- L\'application est éditée par Negentropy Labs, Inc. (sous le nom Screenpipe). Le README situe l\'entreprise à San Francisco, en Californie ; le site et le README mentionnent le soutien de Y Combinator (S26). La version 2.7.221, publiée le 18 décembre 2026, est la dernière sur GitHub. Le dépôt a reçu
+- Ce qui la distingue d\'un simple enregistreur d\'écran, c\'est l\'accès pour les agents. Screenpipe fournit une API REST locale et un serveur MCP, pour que les agents et assistants IA compatibles interrogent votre historique. Le README montre comment l\'ajouter à un assistant compatible MCP avec une
+- [macOS](https://screenpipe.com/how-to-install)
+- [Windows](https://screenpipe.com/how-to-install)
+- [Linux](https://screenpipe.com/how-to-install)
+- Le README indique que l\'application de base fonctionne sans inscription. La documentation de l\'éditeur précise que le téléchargement de l\'installateur n\'active pas d\'offre de bureau gratuite et que certaines offres d\'essai demandent un moyen de paiement : lisez les conditions au moment de la c
+- **La RAM et le CPU dépendent de vos réglages, et l\'espace disque de ce que vous capturez et conservez.**
+- Les chiffres de RAM et de CPU viennent du README. L\'éditeur ne donne pas de valeur fixe pour le disque et conseille de mesurer une journée de travail avant de choisir la rétention. Aucune exigence de GPU n\'est indiquée. Sous Linux, la capture dépend de la distribution, de l\'environnement de burea
+- README : environ 0,5-3 Go pour la capture
+- Selon l\'activité ; mesurez une journée (éditeur)
+- Japonais ou anglais (défaut), selon l\'éditeur
+- Le modèle qui répond à vos questions dépend de l\'offre, selon la page tarifs : sélection automatique (Free), modèles efficients (Personal), modèles de pointe Claude et GPT (Business) et sur mesure (Enterprise).
+- La transcription se fait en local avec Whisper ou dans le cloud avec Deepgram ; les questions à l\'IA peuvent passer par un modèle local via Ollama (README).
+- La liste de contrôle de l\'éditeur sur la mémoire IA indique que l\'IA cloud, la transcription, la synchronisation, les intégrations et le stockage d\'équipe géré sont des flux de données distincts. Elle conseille de vérifier vos réglages de transcription et d\'IA plutôt que de supposer les valeurs 
+- Dans le billet Launch HN, le fondateur dit que les critiques les plus utiles portaient sur le consentement à l\'enregistrement, la sécurité locale, la charge CPU et le rapport signal/bruit. Dans le fil, certains craignaient qu\'un agent compromis puisse interroger tout l\'historique via l\'API local
+- Un auteur sur Medium juge le nettoyage des données personnelles bon mais pas infaillible ; sauvegardes et chiffrement du disque restent à la charge de l\'utilisateur. Un article du blog de LUCI, un produit concurrent, signalait en août 2026 que l\'exclusion des fenêtres de navigation privée ne contr
+- Selon le README, l\'analyse produit via PostHog est activée par défaut, utilise un identifiant d\'installation stable et, une fois connecté, peut relier votre e-mail à des données sur l\'application, le nom de la machine, le système et le matériel. Sentry reçoit les diagnostics de plantage et d\'err
+- La [politique de confidentialité](https://screenpipe.com/privacy) (mise à jour le 10 octobre 2026) indique qu\'en mode strictement local le contenu reste sur l\'appareil. Les [conditions](https://screenpipe.com/terms) disent que l\'éditeur n\'entraîne pas de modèles avec votre contenu ou vos données
+- Ne convient pas : les machines qui ne peuvent pas consacrer environ 0,5-3 Go de RAM à la capture (README ; 8 Go recommandés) ni un dossier de données qui grossit.
+- Ne convient pas : les équipes qui ont besoin de découverte de workflows, de SSO ou de MDM sans l\'offre Enterprise. La page tarifs place les enregistrements d\'équipe partagés dans Business, tandis que le README dit que le contexte partagé n\'y est pas inclus ; vérifiez auprès de l\'éditeur.
+- Contradictoire : la nécessité d\'un compte. Selon le README, l\'application de base ne demande pas d\'inscription ; selon la documentation, télécharger l\'installateur n\'active pas d\'offre de bureau gratuite.
+- Non vérifié : une exigence de GPU et les limites exactes de l\'offre gratuite. La page tarifs ne chiffre ni la recherche d\'activité récente ni les workflows limités.
+- Vérifié en partie : l\'histoire de l\'entreprise. La page sécurité de l\'éditeur cite Mediar, Inc. comme ancienne raison sociale ; les sources divergent sur l\'année de création.
+- Non vérifié : les logos clients de la page d\'accueil relèvent de l\'éditeur. Le billet Launch HN a été écrit par le fondateur ; seul le fil de commentaires compte comme avis tiers.
+- Non testé : la correction du problème de navigation privée, la croissance quotidienne du disque et la qualité de la recherche.
+- Non trouvé : des fiches dans des boutiques d\'applications ; il n\'y a donc pas de notes de boutique.
+- Open source (AGPLv3) ; dernier commit septembre 2025
+- En partie. Une offre gratuite à $0 pour un appareil permet de chercher dans l\'activité récente, avec des workflows programmés limités. Personal, ex-Basic, coûte $250 par an (affiché $21 par mois ; $25 en paiement mensuel). Business coûte $500 par poste et par an (affiché $42 par mois) et Enterprise
+- Les captures brutes sont stockées en local par défaut. L\'IA cloud, la transcription, la synchronisation, les intégrations et le stockage d\'équipe peuvent envoyer du contexte hors de l\'appareil selon vos réglages. L\'analyse produit est aussi activée par défaut et se désactive dans les réglages de
+- Le code est disponible sous Screenpipe Commercial License, qui n\'est pas une licence open source agréée par l\'OSI. L\'usage du code est gratuit pour un usage personnel non commercial, à but non lucratif, éducatif ou de recherche, plus 7 jours d\'évaluation ; les compilations commerciales exigent E
+- Cela dépend de vos réglages. L\'historique est local par défaut, et vous pouvez exclure des applications, fenêtres et URL et activer le chiffrement au repos. L\'analyse est activée par défaut, les fonctions cloud envoient des données à l\'extérieur et l\'enregistrement peut capter d\'autres personne
+- Sur le papier, l\'offre est large : stockage local par défaut, chronologie, API REST, serveur MCP, exclusion et masquage, chiffrement au repos en option et offre gratuite pour démarrer sur un appareil. Le développement se poursuit, avec une version le 18 décembre 2026 et un commit le 19 décembre 202
+- Les compromis sont réels. La licence est commerciale à code disponible, pas open source, et la recherche dans l\'historique dépend de l\'offre. L\'espace disque augmente avec ce que vous enregistrez. Les fonctions cloud et l\'analyse activée par défaut font qu\'elle n\'est pas entièrement locale d\'
+- [Site de Screenpipe](https://screenpipe.com) — description par l\'éditeur de l\'enregistrement, de la chronologie, de l\'API REST, du serveur MCP et de l\'espace Enterprise, consulté le 19 décembre 2026.
+- [Dépôt GitHub de Screenpipe](https://github.com/screenpipe/screenpipe) — dépôt, dernier commit et description du projet, consulté le 19 décembre 2026.
+- [README de Screenpipe](https://github.com/screenpipe/screenpipe#readme) — méthode de capture, ressources, télémétrie, comptes et commande CLI et MCP, consulté le 19 décembre 2026.
+- [LICENSE.md](https://github.com/screenpipe/screenpipe/blob/HEAD/LICENSE.md) — licence commerciale, usage gratuit et mention MIT, consulté le 19 décembre 2026.
+- [Version app-v2.7.221](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221) — dernière version publiée et sa date, consulté le 19 décembre 2026.
+- [Page d\'installation](https://screenpipe.com/how-to-install) — téléchargements par système et permissions, consulté le 19 décembre 2026.
+- [Page tarifs](https://screenpipe.com/onboarding) — offres, prix et limites, consulté le 19 décembre 2026.
+- [Liste de contrôle sur la mémoire IA](https://screenpipe.com/blog/ai-memory-privacy-checklist) — flux de données locaux et cloud selon l\'éditeur, consulté le 19 décembre 2026.
+- [Journal des modifications](https://screenpipe.com/changelog) — modèles ajoutés à la passerelle IA, consulté le 19 décembre 2026.
+- [Page sécurité](https://screenpipe.com/security) — ancienne raison sociale et certificats, consulté le 19 décembre 2026.
+- [Politique de confidentialité](https://screenpipe.com/privacy) — traitement des données en mode local et cloud, consulté le 19 décembre 2026.
+- [Conditions d\'utilisation](https://screenpipe.com/terms) — conditions sur l\'entraînement et les données désidentifiées, consulté le 19 décembre 2026.
+- [Documentation : FAQ](https://docs.screenpipe.com/faq) — comptes et langue de l\'interface, consulté le 19 décembre 2026.
+- [Documentation : stockage et rétention](https://docs.screenpipe.com/storage-and-retention) — espace disque et dossier de données, consulté le 19 décembre 2026.
+- [Ticket GitHub #6198](https://github.com/screenpipe/screenpipe/issues/6198) — statut du ticket (fermé comme terminé le 21 août 2026), consulté le 19 décembre 2026.
+- [Avis aicoolies](https://aicoolies.com/reviews/screenpipe-review) — commentaire tiers sur la licence, consulté le 16 novembre 2026.
+- [Analyse technique sur Medium](https://medium.com/@trelvek/screenpipe-review-2026-a-technical-teardown-of-always-on-desktop-memory-afefe1851c56) — remarques sur le nettoyage des données, les sauvegardes et le chiffrement, consulté le 16 novembre 2026.
+- [Launch HN: Screenpipe](https://news.ycombinator.com/item?id=49024620) — billet du fondateur et inquiétudes sur le consentement, l\'API locale et la conformité, consulté le 19 décembre 2026.
+- [Ancien fil Hacker News](https://news.ycombinator.com/item?id=41695840) — inquiétude d\'un commentaire de 2024 sur la vie privée, consulté le 19 décembre 2026.
+- [Article du blog LUCI](https://luci.memories.ai/blog/fix-screenpipe-recording-incognito) — signalement du problème de navigation privée sur le blog d\'un concurrent, consulté le 19 décembre 2026.
+- Screenpipeレビュー：安全性・料金・ローカル記録とMCP
+- Screenpipeは、画面に表示された内容と、あなたが話した内容や聞いた内容を記録するデスクトップアプリです。履歴は既定でお使いのコンピューターに保存され、あなたまたはAIエージェントが検索できます。このレビューは、開発元のページ、GitHubリポジトリ、料金ページとインストールページ、公開されている報道に基づき、2026年12月19日に確認しました。PromptQuorumはこのアプリを実際には試していません。
+- Screenpipeは安全？画面と音声をPC内に記録しますが、利用状況分析は初期設定で有効です。料金プラン、ライセンス、プライバシー設定、MCPを解説。
+- **Screenpipeは、画面と音声を検索できるローカル履歴として残すmacOS・Windows・Linux向けのソース公開型アプリで、タイムライン、REST API、MCPサーバーを備えます。** 無料プランあり、有料は年払いで月$21相当から。記録前に同意とテレメトリー設定を確認してください。
+- 料金：無料プランあり。Personalは年$250（月$21と表示）、Businessは1席年$500。
+- 無料プランは1台まで$0で、直近の活動を検索できます。Personal（旧Basic）は年$250で、月$21と表示されます（価格は開発元の米ドル表記）。
+- READMEによると、記録時のCPU使用率は約5-20%、RAMは約0.5-3 GBです。ディスク使用量は利用状況と保持設定で変わります。
+- READMEによると、製品の利用状況分析は初期設定で有効で、Settings → Privacy → Analyticsで無効にできます。
+- 開発元はNegentropy Labs, Inc.（屋号Screenpipe）です。READMEは同社をカリフォルニア州サンフランシスコとし、公式サイトとREADMEはY Combinator（S26）の支援を記載しています。GitHubの最新版は2026年12月18日公開のバージョン2.7.221です。2026年12月19日にもコミットがあり、開発は継続中のため、放置プロジェクトの警告は不要です。
+- 単なる画面録画ソフトと違うのは、エージェントからアクセスできる点です。ローカルのREST APIとMCPサーバーにより、対応するAIエージェントやアシスタントが履歴を検索できます。READMEには、npxコマンドでMCP対応アシスタントに追加する方法があります。現在のREADMEは、記録から繰り返し作業を見つけてエージェントに任せることを前面に出しており、開発元はEnterprise向けワークスペースも案内しています。
+- [macOS](https://screenpipe.com/how-to-install)
+- [Windows](https://screenpipe.com/how-to-install)
+- [Linux](https://screenpipe.com/how-to-install)
+- READMEは、本体はサインアップなしで使えるとしています。一方、開発元のドキュメントは、インストーラーをダウンロードしても無料のデスクトッププランは有効にならず、試用の一部は支払い情報が必要だとしています。購入画面の条件を確認してください。
+- **RAMとCPUの使用量は設定次第で、ディスク使用量は何を記録して残すかで決まります。**
+- RAMとCPUの数値はREADMEによるものです。ディスクの固定値は示されておらず、開発元は保持期間を決める前に普段の1日を計測するよう勧めています。GPUの要件は示されていません。Linuxでの記録はディストリビューション、デスクトップ環境、権限に左右され、対応ディストリビューションの一覧は情報源にありません。
+- 作業についての質問に答えるモデルはプランで異なります（料金ページ）。Freeは自動選択、Personalは効率重視のモデル、BusinessはClaudeとGPTの最上位モデル、Enterpriseは個別構成です。
+- 文字起こしはWhisperでローカル実行するか、Deepgramでクラウド実行します。AIへの質問はOllama経由のローカルモデルも使えます（README）。
+- 開発元のプライバシーチェックリストは、クラウドAI、文字起こし、同期、連携、管理型のチームストレージを別々のデータ経路としています。初期設定を前提にせず、文字起こしとAIの設定を確認するよう勧めています。変更履歴のv2.7.153（2026年11月23日）には、開発元のAIゲートウェイにGPT-6.2とGemini 4のモデルを登録したとあります。ローカルだけで動くと考える前に、自分のプランがどのAI経路を使うか確認してください。
+- Launch HNの投稿で創業者は、特に役立った指摘は録音・録画の同意、ローカルの安全性、CPU使用率、情報の精度だったと述べています。コメント欄では、侵害されたエージェントがポート3030のローカルAPIから全履歴を読める懸念や、ローカル保存だけでもチームではコンプライアンスの議論になるという指摘がありました。2024年のHNのスレッドでも、プライバシー面で大きな問題を招くという意見がありました。
+- Mediumの筆者は、個人情報の除去は良いが完全ではなく、バックアップとディスク暗号化は利用者の責任だと述べています。競合製品LUCIのブログは2026年8月に、シークレットウィンドウの除外が前面のウィンドウしか確認しないと報告しました。GitHubではこのIssue（#6198）が2026年8月21日に完了として閉じられています。PromptQuorumは再検証していません。
+- READMEによると、PostHogによる製品分析は初期設定で有効で、固定のインストールIDを使い、サインインするとメールアドレスがアプリ、ホスト名、OS、ハードウェアの情報と結び付く場合があります。テレメトリー有効中は、クラッシュとエラーの情報がSentryに送られます。どちらもSettings → Privacy → Analyticsで無効にできます。
+- [プライバシーポリシー](https://screenpipe.com/privacy)（2026年10月10日更新）は、ローカル専用モードでは内容が端末内にとどまるとしています。[利用規約](https://screenpipe.com/terms)は、書面の同意なしに利用者のコンテンツや個人情報でモデルを学習しないとする一方、匿名化データと分析データはモデルの改善と学習に使う場合があるとしています。
+- 向かない端末：記録用にRAM約0.5-3 GB（README。システムは8 GB推奨）や、増え続けるデータ領域を確保できないPC。
+- 向かないチーム：Enterprise未満のプランでワークフロー検出、SSO、MDMが必要な場合。料金ページはチームの記録共有をBusinessに含める一方、READMEはメンバー間の共有コンテキストは含まないとしています。開発元に確認してください。
+- 情報に食い違い：アカウントが必要かどうか。READMEは本体のサインアップは不要とし、ドキュメントはインストーラーのダウンロードだけでは無料プランが有効にならないとしています。
+- 未確認：GPUの要件と無料プランの正確な上限。料金ページは、直近の活動検索と制限付きワークフローの数値を示していません。
+- 一部確認：会社の沿革。開発元のセキュリティページは旧社名をMediar, Inc.としています。設立年は情報源によって異なります。
+- 未確認：公式サイトの顧客ロゴは開発元の主張です。Launch HNの投稿は創業者本人のため、第三者の声はコメント欄だけです。
+- 未検証：シークレットウィンドウ問題の修正、1日あたりのディスク増加量、検索の品質。
+- 未発見：アプリストアの掲載はなく、ストアの評価もありません。
+- オープンソース（AGPLv3）。最終コミットは2025年9月
+- 一部は無料です。無料プランは1台まで$0で、直近の活動の検索と、回数に制限のある定期ワークフローが使えます。Personal（旧Basic）は年$250（月$21と表示、月払いは$25）、Businessは1席年$500（月$42と表示）、Enterpriseは個別見積もりです。料金ページによると、学生・研究者・教員は初月50%割引です。
+- 記録の生データは初期設定ではPC内に保存されます。クラウドAI、文字起こし、同期、連携、チームストレージは、設定次第で情報を端末外に送ります。製品分析も初期設定で有効で、プライバシー設定で無効にできます。
+- コードはScreenpipe Commercial Licenseで公開されており、OSI承認のオープンソースではありません。個人の非商用、非営利、教育、研究目的と7日間の評価は無料で、ソースからの商用ビルドにはEnterpriseが必要です。公式ビルドはサブスクリプションの規約に従います。以前MITで公開された版はMITのままで、本体は2026年6月10日にMITから変更されました。
+- 設定次第です。履歴は初期設定でPC内に保存され、アプリ、ウィンドウ、URLの除外や保存時の暗号化も使えます。一方、製品分析は初期設定で有効で、クラウド機能はデータを外部に送り、記録には他の人の声や画面が入ることがあります。分析を無効にし、先に除外設定を行い、同意のルールを確認してください。PromptQuorumは監査していません。
+- 機能面は充実しています。初期設定でのローカル保存、タイムライン、REST API、MCPサーバー、除外と伏せ字の機能、任意の保存時暗号化、1台から試せる無料プランがあります。2026年12月18日のリリースと12月19日のコミットがあり、開発は継続中です。
+- 注意点もあります。ライセンスはオープンソースではなく商用のソース公開型で、履歴の検索範囲はプランで変わります。ディスク使用量は記録量に応じて増えます。クラウド機能と初期設定で有効な分析があるため、そのままでは完全なローカル動作ではありません。PromptQuorumは未検証です。機密情報のないPCで試し、必要なら分析を無効にして、保持と除外のルールを決め、AIと同期の設定を確認してください。
+- [Screenpipe公式サイト](https://screenpipe.com) — 記録、タイムライン、REST API、MCPサーバー、Enterpriseワークスペースの開発元説明、2026年12月19日確認。
+- [ScreenpipeのGitHubリポジトリ](https://github.com/screenpipe/screenpipe) — リポジトリ、最新コミット、プロジェクト説明、2026年12月19日確認。
+- [ScreenpipeのREADME](https://github.com/screenpipe/screenpipe#readme) — 記録方式、必要リソース、テレメトリー、アカウント、CLIとMCPのコマンド、2026年12月19日確認。
+- [LICENSE.md](https://github.com/screenpipe/screenpipe/blob/HEAD/LICENSE.md) — 商用ライセンス、無料利用の条件、MITの注記、2026年12月19日確認。
+- [リリースapp-v2.7.221](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221) — 最新リリースの版と日付、2026年12月19日確認。
+- [インストールページ](https://screenpipe.com/how-to-install) — OS別のダウンロードと権限、2026年12月19日確認。
+- [料金ページ](https://screenpipe.com/onboarding) — プラン、価格、制限、2026年12月19日確認。
+- [AIメモリーのプライバシーチェックリスト](https://screenpipe.com/blog/ai-memory-privacy-checklist) — ローカルとクラウドのデータ経路（開発元）、2026年12月19日確認。
+- [変更履歴](https://screenpipe.com/changelog) — AIゲートウェイへのモデル追加、2026年12月19日確認。
+- [セキュリティページ](https://screenpipe.com/security) — 旧社名と認証、2026年12月19日確認。
+- [プライバシーポリシー](https://screenpipe.com/privacy) — ローカルとクラウドでのデータの扱い、2026年12月19日確認。
+- [利用規約](https://screenpipe.com/terms) — モデル学習と匿名化データの条件、2026年12月19日確認。
+- [ドキュメント：よくある質問](https://docs.screenpipe.com/faq) — アカウントと画面の表示言語、2026年12月19日確認。
+- [ドキュメント：保存容量と保持](https://docs.screenpipe.com/storage-and-retention) — ディスク使用量とデータの保存先、2026年12月19日確認。
+- [GitHub Issue #6198](https://github.com/screenpipe/screenpipe/issues/6198) — Issueの状態（2026年8月21日に完了として終了）、2026年12月19日確認。
+- [aicooliesのレビュー](https://aicoolies.com/reviews/screenpipe-review) — 第三者によるライセンスの解説、2026年11月16日確認。
+- [Mediumの技術解説](https://medium.com/@trelvek/screenpipe-review-2026-a-technical-teardown-of-always-on-desktop-memory-afefe1851c56) — 個人情報除去、バックアップ、暗号化の指摘、2026年11月16日確認。
+- [Launch HN: Screenpipe](https://news.ycombinator.com/item?id=49024620) — 創業者の投稿と、同意・ローカルAPI・コンプライアンスの懸念、2026年12月19日確認。
+- [過去のHacker Newsスレッド](https://news.ycombinator.com/item?id=41695840) — 2024年のコメントのプライバシー懸念、2026年12月19日確認。
+- [LUCIのブログ記事](https://luci.memories.ai/blog/fix-screenpipe-recording-incognito) — 競合製品ブログによるシークレットウィンドウ問題の報告、2026年12月19日確認。
+- Análise do Screenpipe: privacidade, preço e gravação local
+- O Screenpipe é um app de desktop que grava o que aparece na sua tela e o que você fala e ouve. Ele guarda o histórico no seu computador por padrão e permite que você ou um agente de IA pesquisem nele. Esta análise se baseia nas páginas do fabricante, no repositório do GitHub, nas páginas de preços e
+- O Screenpipe é seguro? Ele grava tela e áudio no seu computador, com análise ativa por padrão. Planos, licença, ajustes de privacidade e MCP.
+- **O Screenpipe é um app de desktop com código disponível para macOS, Windows e Linux que grava tela e áudio num histórico local pesquisável, com linha do tempo, API REST e servidor MCP.** Plano grátis; pago a partir de $21/mês no anual. Confira consentimento e telemetria antes.
+- Preço: plano grátis; Personal $250/ano (exibido como $21/mês); Business $500/licença/ano.
+- Plano gratuito de $0 para um dispositivo, com busca na atividade recente; o Personal (antes Basic) custa $250 por ano, exibido como $21 por mês.
+- O README indica para a captura cerca de 5-20% de CPU e 0.5-3 GB de RAM. O uso de disco depende da sua atividade e da retenção.
+- Segundo o README, a análise de produto vem ativada e pode ser desligada em Settings → Privacy → Analytics.
+- O app é da Negentropy Labs, Inc. (que opera como Screenpipe). O README situa a empresa em San Francisco, CA, e o site e o README citam apoio da Y Combinator (S26). A versão 2.7.221, lançada em 18 de dezembro de 2026, é a mais recente no GitHub. O repositório teve um commit em 19 de dezembro de 2026,
+- O que o diferencia de um gravador de tela comum é o acesso para agentes. O Screenpipe oferece uma API REST local e um servidor MCP, para que agentes e assistentes de IA compatíveis consultem seu histórico. O README mostra como adicioná-lo a um assistente com MCP por um comando npx. O README agora de
+- [macOS](https://screenpipe.com/how-to-install)
+- [Windows](https://screenpipe.com/how-to-install)
+- [Linux](https://screenpipe.com/how-to-install)
+- O README diz que o aplicativo principal funciona sem cadastro. A documentação do desenvolvedor diz que baixar o instalador não ativa um plano gratuito de desktop e que algumas ofertas de teste exigem dados de pagamento; leia as condições na compra.
+- **O uso de RAM e CPU depende das suas configurações, e o de disco do que você captura e guarda.**
+- Os números de RAM e CPU vêm do README. O desenvolvedor não informa um valor fixo de disco e recomenda medir um dia normal de trabalho antes de escolher a retenção. Não há requisito de GPU informado. No Linux, a captura depende da distribuição, do ambiente de desktop e das permissões, e as fontes não
+- README: cerca de 0.5-3 GB para a captura
+- Varia com a atividade; meça um dia de trabalho
+- Japonês ou inglês (padrão), segundo o fabricante
+- O modelo que responde perguntas sobre seu trabalho depende do plano, segundo a página de preços: seleção automática (Free), modelos eficientes (Personal), modelos avançados Claude e GPT (Business) e sob medida (Enterprise).
+- A transcrição roda localmente com Whisper ou na nuvem com Deepgram; perguntas à IA podem usar um modelo local pelo Ollama (README).
+- A lista de verificação de privacidade do desenvolvedor diz que IA na nuvem, transcrição, sincronização, integrações e armazenamento gerenciado de equipe são caminhos de dados separados. Ela orienta conferir as configurações de transcrição e IA em vez de presumir os padrões. O changelog v2.7.153 (23 
+- No post Launch HN, o fundador diz que as críticas mais úteis trataram de consentimento de gravação, segurança local, uso de CPU e relação sinal-ruído. No tópico, houve quem temesse que um agente comprometido consultasse todo o histórico pela API local na porta 3030, e quem lembrasse que até o armaze
+- Um autor no Medium diz que a remoção de dados pessoais é boa, mas não infalível, e que backup e criptografia de disco ficam com o usuário. Um post do blog do LUCI, produto concorrente, relatou em agosto de 2026 que a exclusão de janelas anônimas só verificava a janela em foco. O GitHub mostra essa i
+- Segundo o README, a análise de produto via PostHog vem ativada, usa um identificador de instalação estável e, com login, pode ligar seu e-mail a dados do app, nome do computador, sistema operacional e hardware. O Sentry recebe diagnósticos de falhas e erros enquanto a telemetria está ativa. Os dois 
+- A [política de privacidade](https://screenpipe.com/privacy) (atualizada em 10 de outubro de 2026) diz que no modo só local o conteúdo fica no dispositivo. Os [termos](https://screenpipe.com/terms) dizem que o desenvolvedor não treina modelos com seu conteúdo ou dados pessoais sem sua concordância po
+- Não serve para: máquinas que não conseguem reservar cerca de 0.5-3 GB de RAM para a captura (README; 8 GB recomendados) nem uma pasta de dados que cresce.
+- Não serve para: equipes que precisam de descoberta de fluxos, SSO ou MDM abaixo do plano Enterprise. A página de preços coloca gravações compartilhadas de equipe no Business, mas o README diz que contexto compartilhado não está incluído ali; confirme com o desenvolvedor.
+- Contraditório: se é preciso ter conta. O README diz que o aplicativo principal não exige cadastro; a documentação diz que baixar o instalador não ativa um plano gratuito de desktop.
+- Não verificado: um requisito de GPU e os limites exatos do plano gratuito. A página de preços não dá números sobre a busca de atividade recente nem sobre os fluxos limitados.
+- Verificado em parte: a história da empresa. A página de segurança do desenvolvedor cita Mediar, Inc. como o nome anterior; as fontes divergem no ano de fundação.
+- Não verificado: os logotipos de clientes no site são afirmação do desenvolvedor. O post Launch HN foi escrito pelo fundador, então só o tópico de comentários conta como terceiro.
+- Não testado: a correção do problema de janela anônima, o crescimento diário de disco e a qualidade da busca.
+- Não encontrado: páginas em lojas de aplicativos, portanto não há avaliações de loja.
+- Código aberto (AGPLv3); último commit setembro 2025
+- Em parte. Há um plano gratuito de $0 para um dispositivo, com busca na atividade recente e fluxos agendados limitados. O Personal, antes Basic, custa $250 por ano (exibido como $21 por mês; pagando mensalmente são $25). O Business custa $500 por licença ao ano (exibido como $42 por mês) e o Enterpri
+- O histórico bruto fica no computador por padrão. IA na nuvem, transcrição, sincronização, integrações e armazenamento de equipe podem enviar contexto para fora do dispositivo, conforme suas configurações. A análise de produto também vem ativada e pode ser desligada nos ajustes de privacidade.
+- O código está disponível sob a Screenpipe Commercial License, que não é uma licença de código aberto aprovada pela OSI. O uso do código é gratuito para fins pessoais não comerciais, sem fins lucrativos, educacionais e de pesquisa, além de 7 dias de avaliação; builds comerciais exigem Enterprise. As 
+- Depende das suas configurações. O histórico é local por padrão, e você pode excluir apps, janelas e URLs e ativar a criptografia em repouso. A análise vem ativada, recursos de nuvem enviam dados para fora e a gravação pode incluir outras pessoas. Desligue a análise, defina exclusões antes e verifiqu
+- No papel ele cobre bastante: armazenamento local por padrão, linha do tempo, API REST, servidor MCP, controles de exclusão e ocultação, criptografia em repouso opcional e um plano gratuito para começar em um dispositivo. O desenvolvimento continua, com uma versão em 18 de dezembro de 2026 e um commi
+- Há concessões reais. A licença é comercial com código disponível, não de código aberto, e a busca no histórico depende do plano. O disco cresce com o que você grava. Recursos de nuvem e análise ativada fazem com que ele não seja totalmente local de fábrica. O PromptQuorum não testou o app. Experimen
+- [Site do Screenpipe](https://screenpipe.com) — descrição do fabricante sobre gravação, linha do tempo, API REST, servidor MCP e espaço Enterprise, consultado em 19 de dezembro de 2026.
+- [Repositório do Screenpipe no GitHub](https://github.com/screenpipe/screenpipe) — repositório, último commit e descrição do projeto, consultado em 19 de dezembro de 2026.
+- [README do Screenpipe](https://github.com/screenpipe/screenpipe#readme) — método de captura, recursos, telemetria, contas e comando de CLI e MCP, consultado em 19 de dezembro de 2026.
+- [LICENSE.md](https://github.com/screenpipe/screenpipe/blob/HEAD/LICENSE.md) — licença comercial, uso gratuito e nota sobre MIT, consultado em 19 de dezembro de 2026.
+- [Versão app-v2.7.221](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221) — versão mais recente e data, consultado em 19 de dezembro de 2026.
+- [Página de instalação](https://screenpipe.com/how-to-install) — downloads por sistema e permissões, consultado em 19 de dezembro de 2026.
+- [Página de preços](https://screenpipe.com/onboarding) — planos, preços e limites, consultado em 19 de dezembro de 2026.
+- [Lista de privacidade de memória com IA](https://screenpipe.com/blog/ai-memory-privacy-checklist) — caminhos de dados locais e na nuvem segundo o fabricante, consultado em 19 de dezembro de 2026.
+- [Changelog](https://screenpipe.com/changelog) — modelos adicionados ao gateway de IA, consultado em 19 de dezembro de 2026.
+- [Página de segurança](https://screenpipe.com/security) — nome anterior da empresa e certificados, consultado em 19 de dezembro de 2026.
+- [Política de privacidade](https://screenpipe.com/privacy) — tratamento de dados nos modos local e nuvem, consultado em 19 de dezembro de 2026.
+- [Termos de serviço](https://screenpipe.com/terms) — regras sobre treinamento e dados desidentificados, consultado em 19 de dezembro de 2026.
+- [Documentação: perguntas frequentes](https://docs.screenpipe.com/faq) — contas e idioma da interface, consultado em 19 de dezembro de 2026.
+- [Documentação: armazenamento e retenção](https://docs.screenpipe.com/storage-and-retention) — uso de disco e pasta de dados, consultado em 19 de dezembro de 2026.
+- [Issue #6198 no GitHub](https://github.com/screenpipe/screenpipe/issues/6198) — status da issue (fechada como concluída em 21 de agosto de 2026), consultado em 19 de dezembro de 2026.
+- [Análise técnica no Medium](https://medium.com/@trelvek/screenpipe-review-2026-a-technical-teardown-of-always-on-desktop-memory-afefe1851c56) — comentários sobre remoção de dados, backups e criptografia, consultado em 16 de novembro de 2026.
+- [Launch HN: Screenpipe](https://news.ycombinator.com/item?id=49024620) — post do fundador e preocupações com consentimento, API local e conformidade, consultado em 19 de dezembro de 2026.
+- [Tópico antigo do Hacker News](https://news.ycombinator.com/item?id=41695840) — preocupação de privacidade de um comentário de 2024, consultado em 19 de dezembro de 2026.
+- [Post do blog do LUCI](https://luci.memories.ai/blog/fix-screenpipe-recording-incognito) — relato do problema de janela anônima no blog de um concorrente, consultado em 19 de dezembro de 2026.
+- Screenpipe 评测：安全性、价格、本地录制与 MCP
+- Screenpipe 是一款桌面应用，会记录屏幕上出现的内容，以及你说的话和听到的声音。它默认把历史记录保存在你的电脑上，你或 AI 智能体都可以检索。本评测依据开发者的页面、GitHub 仓库、定价页和安装页以及已发布的报道，核对于 2026 年 12 月 19 日。PromptQuorum 没有实际测试过这款应用。
+- Screenpipe 安全吗？它把屏幕和音频记录在你的电脑上，但产品分析默认开启。本文依据公开资料介绍套餐与价格、源码许可证、隐私与遥测设置、MCP 接入方式以及主要使用限制。
+- **Screenpipe 是面向 macOS、Windows 和 Linux 的源码可见桌面应用，把屏幕和音频保存为可检索的本地历史，并提供时间线、REST API 和 MCP 服务器。** 有免费方案，付费按年约 $21/月起。录制前请检查同意与遥测设置。
+- 价格：有免费方案；Personal 每年 $250（显示为 $21/月）；Business 每席每年 $500。
+- 免费方案一台设备 $0，可搜索近期活动；Personal（原 Basic）每年 $250，页面显示为每月 $21（价格为开发者的美元价格）。
+- README 称采集时约占 5-20% CPU、0.5-3 GB 内存。磁盘占用取决于你的使用量和保留设置。
+- 据 README，产品分析默认开启，可在 Settings → Privacy → Analytics 中关闭。
+- 该应用由 Negentropy Labs, Inc.（以 Screenpipe 名义经营）开发。README 称公司位于加州旧金山，官网和 README 称获得 Y Combinator（S26）支持。GitHub 上的最新版本是 2026年12月18日发布的 2.7.221。仓库在 2026年12月19日仍有提交，开发在继续，因此不适用停更警告。
+- 它区别于普通录屏软件之处在于智能体访问。Screenpipe 提供本地 REST API 和 MCP 服务器，支持这些接口的 AI 智能体和助手可以查询你的历史。README 展示了用 npx 命令把它接入支持 MCP 的助手。README 现在首推从记录中找出可重复的工作并交给智能体处理，开发者还介绍了 Enterprise 工作区。
+- [macOS](https://screenpipe.com/how-to-install)
+- [Windows](https://screenpipe.com/how-to-install)
+- [Linux](https://screenpipe.com/how-to-install)
+- README 称核心应用无需注册。开发者文档则称下载安装包并不会激活免费桌面方案，部分试用还要求填写支付信息，请阅读结账页条款。
+- **内存和 CPU 占用取决于设置，磁盘占用取决于你录什么、保留多久。**
+- 内存和 CPU 数字来自 README。开发者没有给出固定的磁盘数字，建议先测量一个普通工作日，再决定保留期限。未说明 GPU 要求。在 Linux 上，采集行为取决于发行版、桌面环境和权限，资料中没有发行版清单。
+- 回答工作相关问题的模型取决于套餐（见定价页）：Free 自动选择，Personal 用高效模型，Business 用 Claude 和 GPT 前沿模型，Enterprise 按需定制。
+- 转写可用本地 Whisper，或使用云端 Deepgram；向 AI 提问可通过 Ollama 使用本地模型（README）。
+- 开发者的 AI 记忆隐私清单指出，云端 AI、转写、同步、集成和托管的团队存储是彼此独立的数据路径，建议用户检查实际选择的转写和 AI 设置，而不是假定默认值。更新日志 v2.7.153（2026年11月23日）称开发者的 AI 网关登记了 GPT-6.2 和 Gemini 4 模型。在认定它只在本地运行之前，请确认你的套餐走哪条 AI 路径。
+- 创始人在 Launch HN 帖子中说，最有价值的批评涉及录制同意、本地安全、CPU 占用和信噪比。评论者担心被攻破的智能体可能通过 3030 端口的本地 API 读取全部历史，也指出即便只存本地，团队中仍可能引发合规讨论。2024 年的一则 HN 评论认为它在隐私方面会惹出很大麻烦。
+- 一位 Medium 作者认为个人信息清除功能不错但并非万无一失，备份和磁盘加密要靠用户自己。竞品 LUCI 的博客在 2026年8月称，无痕窗口排除只检查当前焦点窗口。GitHub 显示该问题（#6198）已于 2026年8月21日按完成关闭。PromptQuorum 未复测。
+- 据 README，通过 PostHog 的产品分析默认开启，使用固定的安装标识；登录后可能把邮箱与应用、主机名、操作系统和硬件信息关联起来。遥测开启时，崩溃和错误诊断会发送给 Sentry。两者都可在 Settings → Privacy → Analytics 中关闭。
+- [隐私政策](https://screenpipe.com/privacy)（2026年10月10日更新）称纯本地模式下内容留在设备上。[服务条款](https://screenpipe.com/terms)称未经你书面同意，不会用你的内容或个人信息训练模型，但可能使用去标识化数据和分析数据来改进和训练模型。
+- 不适合：无法为采集腾出约 0.5-3 GB 内存（README；建议系统内存 8 GB）或容纳不断增长的数据目录的电脑。
+- 不适合：在 Enterprise 以下套餐就需要工作流发现、SSO 或 MDM 的团队。定价页把团队共享记录列在 Business 中，而 README 称该套餐不含成员间共享上下文，请向开发者确认。
+- 说法不一：是否需要账号。README 称核心应用无需注册；文档称下载安装包不会激活免费桌面方案。
+- 未核实：GPU 要求和免费方案的确切上限。定价页没有给出近期活动搜索和受限工作流的具体数字。
+- 部分核实：公司沿革。开发者的安全页面写明旧公司名为 Mediar, Inc.；各来源对成立年份说法不一。
+- 未核实：官网上的客户标志是开发者自己的说法。Launch HN 帖子由创始人撰写，只有评论区算第三方意见。
+- 未测试：无痕窗口问题的修复、每天的磁盘增长量和搜索质量。
+- 部分免费。免费方案一台设备 $0，可搜索近期活动，定时工作流数量受限。Personal（原 Basic）每年 $250（显示为每月 $21，按月付为 $25），Business 每席每年 $500（显示为每月 $42），Enterprise 单独报价。据定价页，学生、研究人员和教师首月五折。
+- 原始记录默认保存在本地。云端 AI、转写、同步、集成和团队存储可能按你的设置把内容发出设备。产品分析也默认开启，可在隐私设置中关闭。
+- 代码以 Screenpipe Commercial License 公开，并非 OSI 认可的开源许可证。个人非商业、非营利、教育和研究用途以及 7 天评估可免费使用源码；商业源码构建需要 Enterprise。官方桌面版按订阅条款执行。此前按 MIT 发布的版本仍为 MIT；核心代码于 2026年6月10日改用新许可证。
+- 取决于你的设置。历史默认存在本地，可排除应用、窗口和网址，并开启静态加密。但产品分析默认开启，云端功能会把数据发出设备，记录里还可能包含他人。请先关闭分析、设好排除项并确认同意规则。PromptQuorum 未对该应用做过审计。
+- 从资料看功能很全：默认本地存储、时间线、REST API、MCP 服务器、排除与脱敏控制、可选静态加密，以及可在一台设备上起步的免费方案。开发仍在继续，2026年12月18日有版本发布，12月19日有代码提交。
+- 代价也很明确。许可证是商业性质的源码可见许可，而非开源；历史搜索范围取决于套餐。磁盘占用随录制内容增加。云端功能和默认开启的分析意味着它开箱并非完全本地。PromptQuorum 未测试该应用。请先在不含敏感内容的电脑上试用，不需要分析就关掉，设定保留与排除规则，并检查 AI 和同步设置。
+- [Screenpipe 官网](https://screenpipe.com) — 开发者对录制、时间线、REST API、MCP 服务器和 Enterprise 工作区的介绍，2026年12月19日查阅。
+- [Screenpipe GitHub 仓库](https://github.com/screenpipe/screenpipe) — 代码仓库、最近提交和项目简介，2026年12月19日查阅。
+- [Screenpipe README](https://github.com/screenpipe/screenpipe#readme) — 采集方式、资源数字、遥测、账号以及 CLI 与 MCP 命令，2026年12月19日查阅。
+- [LICENSE.md](https://github.com/screenpipe/screenpipe/blob/HEAD/LICENSE.md) — 商业许可证、免费使用条件和 MIT 说明，2026年12月19日查阅。
+- [版本 app-v2.7.221](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221) — 最新版本号和日期，2026年12月19日查阅。
+- [安装页面](https://screenpipe.com/how-to-install) — 各系统下载和权限，2026年12月19日查阅。
+- [定价页面](https://screenpipe.com/onboarding) — 套餐、价格和限制，2026年12月19日查阅。
+- [AI 记忆隐私清单](https://screenpipe.com/blog/ai-memory-privacy-checklist) — 开发者对本地与云端数据路径的说明，2026年12月19日查阅。
+- [更新日志](https://screenpipe.com/changelog) — AI 网关新增模型，2026年12月19日查阅。
+- [安全页面](https://screenpipe.com/security) — 旧公司名和认证，2026年12月19日查阅。
+- [隐私政策](https://screenpipe.com/privacy) — 本地与云端模式下的数据处理，2026年12月19日查阅。
+- [服务条款](https://screenpipe.com/terms) — 模型训练和去标识化数据条款，2026年12月19日查阅。
+- [Screenpipe 文档：常见问题](https://docs.screenpipe.com/faq) — 账号与界面语言，2026年12月19日查阅。
+- [Screenpipe 文档：存储与保留](https://docs.screenpipe.com/storage-and-retention) — 磁盘占用和数据目录，2026年12月19日查阅。
+- [GitHub Issue #6198](https://github.com/screenpipe/screenpipe/issues/6198) — 问题状态（2026年8月21日按完成关闭），2026年12月19日查阅。
+- [aicoolies 评测](https://aicoolies.com/reviews/screenpipe-review) — 第三方对许可证的评论，2026年11月16日查阅。
+- [Medium 技术拆解](https://medium.com/@trelvek/screenpipe-review-2026-a-technical-teardown-of-always-on-desktop-memory-afefe1851c56) — 关于个人信息清除、备份和加密的评论，2026年11月16日查阅。
+- [Launch HN: Screenpipe](https://news.ycombinator.com/item?id=49024620) — 创始人帖子以及对同意、本地 API 和合规的担忧，2026年12月19日查阅。
+- [更早的 Hacker News 讨论](https://news.ycombinator.com/item?id=41695840) — 2024 年评论者的隐私担忧，2026年12月19日查阅。
+- [LUCI 博客文章](https://luci.memories.ai/blog/fix-screenpipe-recording-incognito) — 竞品博客对无痕窗口问题的报告，2026年12月19日查阅。
+- مراجعة Screenpipe: الخصوصية والأسعار والتسجيل المحلي
+- Screenpipe تطبيق لسطح المكتب يسجّل ما يظهر على شاشتك وما تقوله وتسمعه. يحفظ السجل على حاسوبك افتراضيًا ويتيح لك أو لوكيل ذكاء اصطناعي البحث فيه. تستند هذه المراجعة إلى صفحات الجهة المطوّرة ومستودع GitHub وصفحتي الأسعار والتثبيت وما نُشر من تغطية، وقد روجعت في 19 ديسمبر 2026. لم تختبر PromptQuorum ال
+- هل Screenpipe آمن؟ يسجّل الشاشة والصوت على حاسوبك، لكن تحليلات المنتج مفعّلة افتراضيًا. تعرّف على الخطط والترخيص وإعدادات الخصوصية وMCP.
+- **Screenpipe تطبيق سطح مكتب متاح الشيفرة المصدرية لأنظمة macOS وWindows وLinux يحفظ الشاشة والصوت في سجل محلي قابل للبحث، مع خط زمني وREST API وخادم MCP.** توجد خطة مجانية، والمدفوعة من $21 شهريًا بدفع سنوي. راجع الموافقة والقياس عن بُعد قبل التسجيل.
+- السعر: خطة مجانية؛ Personal بسعر $250 سنويًا (يُعرض $21 شهريًا)؛ Business بسعر $500 للمقعد سنويًا.
+- خطة مجانية بسعر $0 لجهاز واحد مع البحث في النشاط الحديث؛ وخطة Personal (Basic سابقًا) بسعر $250 سنويًا، وتُعرض بسعر $21 شهريًا.
+- يذكر ملف README أن الالتقاط يستهلك نحو 5-20% من CPU و0.5-3 GB من RAM. ويتوقف استهلاك القرص على نشاطك ومدة الاحتفاظ.
+- وفق README، تحليلات المنتج مفعّلة افتراضيًا ويمكن إيقافها من Settings → Privacy → Analytics.
+- التطبيق من إنتاج Negentropy Labs, Inc. (باسمها التجاري Screenpipe). يذكر README أن الشركة في سان فرانسيسكو بكاليفورنيا، ويذكر الموقع وREADME دعم Y Combinator (S26). الإصدار 2.7.221 المنشور في 18 ديسمبر 2026 هو الأحدث على GitHub. وشهد المستودع إيداعًا في 19 ديسمبر 2026، أي أن التطوير مستمر ولا ينطبق 
+- ما يميزه عن مسجل الشاشة العادي هو وصول الوكلاء. يوفر Screenpipe واجهة REST API محلية وخادم MCP، فيستطيع وكلاء الذكاء الاصطناعي والمساعدون المتوافقون الاستعلام من سجلك. ويوضح README إضافته إلى مساعد يدعم MCP بأمر npx. ويقدّم README الآن فكرة العثور على الأعمال المتكررة في التسجيل وإسنادها إلى وكيل، ك
+- [macOS](https://screenpipe.com/how-to-install)
+- [Windows](https://screenpipe.com/how-to-install)
+- [Linux](https://screenpipe.com/how-to-install)
+- يقول README إن التطبيق الأساسي يعمل دون تسجيل. أما وثائق المطوّر فتقول إن تنزيل المثبّت لا يفعّل خطة سطح مكتب مجانية، وإن بعض العروض التجريبية تتطلب بيانات دفع، فاقرأ شروط الدفع.
+- **يعتمد استهلاك RAM وCPU على إعداداتك، ويعتمد استهلاك القرص على ما تسجّله وتحتفظ به.**
+- أرقام RAM وCPU مأخوذة من README. لا يعطي المطوّر رقمًا ثابتًا للقرص وينصح بقياس يوم عمل عادي قبل تحديد مدة الاحتفاظ. ولا يُذكر أي اشتراط لـ GPU. وفي Linux يعتمد الالتقاط على التوزيعة وبيئة سطح المكتب والأذونات، ولا تقدّم المصادر قائمة بالتوزيعات.
+- README: نحو 0.5-3 GB للالتقاط
+- يختلف حسب النشاط؛ قِس يوم عمل (المطوّر)
+- الإنجليزية (افتراضيًا) أو اليابانية، حسب المطوّر
+- يعتمد النموذج الذي يجيب عن أسئلتك على الخطة وفق صفحة الأسعار: اختيار تلقائي (Free)، ونماذج اقتصادية (Personal)، ونماذج Claude وGPT المتقدمة (Business)، وإعداد مخصص (Enterprise).
+- يجري التفريغ النصي محليًا بواسطة Whisper أو سحابيًا عبر Deepgram، ويمكن لأسئلة الذكاء الاصطناعي استخدام نموذج محلي عبر Ollama (README).
+- تقول قائمة التحقق من خصوصية ذاكرة الذكاء الاصطناعي لدى المطوّر إن الذكاء الاصطناعي السحابي والتفريغ والمزامنة والتكاملات والتخزين المُدار للفريق مسارات بيانات منفصلة، وتنصح بمراجعة إعدادات التفريغ والذكاء الاصطناعي بدل افتراض القيم الافتراضية. ويذكر سجل التغييرات للإصدار v2.7.153 (23 نوفمبر 2026) أن
+- يقول المؤسس في منشور Launch HN إن أنفع الانتقادات تعلقت بالموافقة على التسجيل والأمن المحلي واستهلاك المعالج ونسبة الإشارة إلى الضجيج. وأبدى معلّقون قلقهم من أن يتمكن وكيل مخترق من الاستعلام عن السجل كله عبر الواجهة المحلية على المنفذ 3030، وأشاروا إلى أن التخزين المحلي وحده قد يفتح نقاش امتثال داخل
+- يرى كاتب على Medium أن إزالة البيانات الشخصية جيدة لكنها ليست محكمة، وأن النسخ الاحتياطي وتشفير القرص على المستخدم. وذكرت مدونة LUCI، وهو منتج منافس، في أغسطس 2026 أن استثناء نوافذ التصفح الخفي لا يفحص إلا النافذة النشطة. ويعرض GitHub هذه المشكلة (#6198) مغلقة على أنها منجزة في 21 أغسطس 2026. ولم يع
+- وفق README، تحليلات المنتج عبر PostHog مفعّلة افتراضيًا، وتستخدم معرّف تثبيت ثابتًا، وقد تربط بريدك الإلكتروني عند تسجيل الدخول ببيانات التطبيق واسم الجهاز ونظام التشغيل والعتاد. وتتلقى Sentry تشخيصات الأعطال والأخطاء ما دام القياس عن بُعد مفعّلًا. ويمكن إيقافهما من Settings → Privacy → Analytics.
+- تقول [سياسة الخصوصية](https://screenpipe.com/privacy) (المحدّثة في 10 أكتوبر 2026) إن المحتوى يبقى على الجهاز في الوضع المحلي فقط. وتقول [الشروط](https://screenpipe.com/terms) إن المطوّر لا يدرّب النماذج على محتواك أو بياناتك الشخصية دون موافقتك الكتابية، لكنه قد يستخدم البيانات منزوعة الهوية وبيانا
+- لا يناسب: الأجهزة التي لا تستطيع تخصيص نحو 0.5-3 GB من RAM للالتقاط (README؛ يوصى بـ 8 GB) أو استيعاب مجلد بيانات متزايد.
+- لا يناسب: الفرق التي تحتاج إلى اكتشاف سير العمل أو SSO أو MDM دون خطة Enterprise. تدرج صفحة الأسعار التسجيلات المشتركة للفريق ضمن Business، بينما يقول README إن السياق المشترك غير مشمول فيها؛ تأكد من المطوّر.
+- معلومات متعارضة: هل الحساب مطلوب. يقول README إن التطبيق الأساسي لا يتطلب تسجيلًا، وتقول الوثائق إن تنزيل المثبّت لا يفعّل خطة سطح مكتب مجانية.
+- غير متحقق منه: أي اشتراط لـ GPU والحدود الدقيقة للخطة المجانية. لا تعطي صفحة الأسعار أرقامًا للبحث في النشاط الحديث ولا لسير العمل المحدود.
+- متحقق منه جزئيًا: تاريخ الشركة. تذكر صفحة الأمان لدى المطوّر أن Mediar, Inc. هو الاسم السابق للشركة، وتختلف المصادر في سنة التأسيس.
+- غير متحقق منه: شعارات العملاء في الموقع ادعاء من المطوّر. منشور Launch HN كتبه المؤسس، فلا يُعد رأيًا من طرف ثالث إلا التعليقات.
+- لم يُختبر: إصلاح مشكلة نوافذ التصفح الخفي، ونمو القرص اليومي، وجودة البحث.
+- لم يُعثر عليه: صفحات في متاجر التطبيقات، فلا توجد تقييمات متاجر.
+- مفتوح المصدر (AGPLv3)؛ آخر إيداع سبتمبر 2025
+- جزئيًا. توجد خطة مجانية بسعر $0 لجهاز واحد مع البحث في النشاط الحديث وعدد محدود من سير العمل المجدول. خطة Personal (Basic سابقًا) بسعر $250 سنويًا (تُعرض $21 شهريًا، والدفع الشهري $25)، وBusiness بسعر $500 للمقعد سنويًا (تُعرض $42 شهريًا)، وEnterprise بسعر مخصص. ووفق صفحة الأسعار يحصل الطلاب والباحث
+- يُخزَّن السجل الخام محليًا افتراضيًا. وقد يرسل الذكاء الاصطناعي السحابي والتفريغ والمزامنة والتكاملات وتخزين الفريق السياق خارج الجهاز بحسب إعداداتك. كما أن تحليلات المنتج مفعّلة افتراضيًا ويمكن إيقافها من إعدادات الخصوصية.
+- الشيفرة متاحة بموجب Screenpipe Commercial License، وهي ليست رخصة مفتوحة المصدر معتمدة من OSI. استخدام الشيفرة مجاني للأغراض الشخصية غير التجارية وغير الربحية والتعليمية والبحثية، مع تقييم لمدة 7 أيام، أما البناء التجاري من المصدر فيتطلب Enterprise. وتخضع الإصدارات الرسمية لشروط الاشتراك. وتبقى الإصد
+- يتوقف ذلك على إعداداتك. يُحفظ السجل محليًا افتراضيًا، ويمكنك استثناء التطبيقات والنوافذ والروابط وتفعيل التشفير عند التخزين. لكن تحليلات المنتج مفعّلة افتراضيًا، والميزات السحابية ترسل البيانات خارج الجهاز، وقد يشمل التسجيل أشخاصًا آخرين. أوقف التحليلات، واضبط الاستثناءات أولًا، وتحقق من قواعد الموا
+- على الورق يغطي الكثير: تخزين محلي افتراضيًا، وخط زمني، وREST API، وخادم MCP، وأدوات استثناء وإخفاء، وتشفير اختياري عند التخزين، وخطة مجانية للبدء على جهاز واحد. والتطوير مستمر، مع إصدار في 18 ديسمبر 2026 وإيداع في 19 ديسمبر 2026.
+- المقايضات حقيقية. الرخصة تجارية متاحة المصدر وليست مفتوحة المصدر، ونطاق البحث في السجل يعتمد على الخطة. ويزداد استهلاك القرص بازدياد ما تسجّله. والميزات السحابية والتحليلات المفعّلة تعني أنه ليس محليًا بالكامل عند التثبيت. لم يختبر PromptQuorum التطبيق. جرّبه على جهاز لا يحوي بيانات حساسة، وأوقف الت
+- [موقع Screenpipe](https://screenpipe.com) — وصف المطوّر للتسجيل والخط الزمني وREST API وخادم MCP ومساحة Enterprise، تم التحقق في 19 ديسمبر 2026.
+- [مستودع Screenpipe على GitHub](https://github.com/screenpipe/screenpipe) — المستودع وآخر إيداع ووصف المشروع، تم التحقق في 19 ديسمبر 2026.
+- [ملف README الخاص بـ Screenpipe](https://github.com/screenpipe/screenpipe#readme) — طريقة الالتقاط وأرقام الموارد والقياس عن بُعد والحسابات وأوامر CLI وMCP، تم التحقق في 19 ديسمبر 2026.
+- [LICENSE.md](https://github.com/screenpipe/screenpipe/blob/HEAD/LICENSE.md) — الرخصة التجارية وشروط الاستخدام المجاني وملاحظة MIT، تم التحقق في 19 ديسمبر 2026.
+- [الإصدار app-v2.7.221](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221) — أحدث إصدار وتاريخه، تم التحقق في 19 ديسمبر 2026.
+- [صفحة التثبيت](https://screenpipe.com/how-to-install) — التنزيلات حسب النظام والأذونات، تم التحقق في 19 ديسمبر 2026.
+- [صفحة الأسعار](https://screenpipe.com/onboarding) — الخطط والأسعار والحدود، تم التحقق في 19 ديسمبر 2026.
+- [قائمة خصوصية ذاكرة الذكاء الاصطناعي](https://screenpipe.com/blog/ai-memory-privacy-checklist) — مسارات البيانات المحلية والسحابية وفق المطوّر، تم التحقق في 19 ديسمبر 2026.
+- [سجل التغييرات](https://screenpipe.com/changelog) — النماذج المضافة إلى بوابة الذكاء الاصطناعي، تم التحقق في 19 ديسمبر 2026.
+- [صفحة الأمان](https://screenpipe.com/security) — الاسم السابق للشركة والشهادات، تم التحقق في 19 ديسمبر 2026.
+- [سياسة الخصوصية](https://screenpipe.com/privacy) — معالجة البيانات في الوضعين المحلي والسحابي، تم التحقق في 19 ديسمبر 2026.
+- [شروط الخدمة](https://screenpipe.com/terms) — شروط تدريب النماذج والبيانات منزوعة الهوية، تم التحقق في 19 ديسمبر 2026.
+- [وثائق Screenpipe: الأسئلة الشائعة](https://docs.screenpipe.com/faq) — الحسابات ولغة الواجهة، تم التحقق في 19 ديسمبر 2026.
+- [وثائق Screenpipe: التخزين والاحتفاظ](https://docs.screenpipe.com/storage-and-retention) — استهلاك القرص ومجلد البيانات، تم التحقق في 19 ديسمبر 2026.
+- [مشكلة GitHub رقم #6198](https://github.com/screenpipe/screenpipe/issues/6198) — حالة المشكلة (أُغلقت على أنها منجزة في 21 أغسطس 2026)، تم التحقق في 19 ديسمبر 2026.
+- [مراجعة aicoolies](https://aicoolies.com/reviews/screenpipe-review) — تعليق طرف ثالث على الرخصة، تم التحقق في 16 نوفمبر 2026.
+- [تحليل تقني على Medium](https://medium.com/@trelvek/screenpipe-review-2026-a-technical-teardown-of-always-on-desktop-memory-afefe1851c56) — ملاحظات حول إزالة البيانات والنسخ الاحتياطي والتشفير، تم التحقق في 16 نوفمبر 2026.
+- [Launch HN: Screenpipe](https://news.ycombinator.com/item?id=49024620) — منشور المؤسس ومخاوف الموافقة والواجهة المحلية والامتثال، تم التحقق في 19 ديسمبر 2026.
+- [نقاش أقدم على Hacker News](https://news.ycombinator.com/item?id=41695840) — قلق معلّق حول الخصوصية عام 2024، تم التحقق في 19 ديسمبر 2026.
+- [منشور مدونة LUCI](https://luci.memories.ai/blog/fix-screenpipe-recording-incognito) — تقرير عن مشكلة التصفح الخفي من مدونة منتج منافس، تم التحقق في 19 ديسمبر 2026.
+- Screenpipe 리뷰: 안전성·가격·로컬 녹화·MCP
+- Screenpipe는 화면에 나타나는 내용과 사용자가 말하고 듣는 내용을 기록하는 데스크톱 앱입니다. 기록은 기본적으로 사용자의 컴퓨터에 저장되며, 사용자나 AI 에이전트가 검색할 수 있습니다. 이 리뷰는 제작사의 페이지, GitHub 저장소, 가격 및 설치 페이지, 공개된 보도를 바탕으로 2026년 12월 19일에 확인했습니다. PromptQuorum은 이 앱을 직접 사용해 보지 않았습니다.
+- Screenpipe는 안전할까요? 화면과 오디오를 내 PC에 기록하지만 제품 분석이 기본으로 켜져 있습니다. 요금제, 라이선스, 개인정보 설정, MCP를 정리합니다.
+- **Screenpipe는 화면과 오디오를 검색 가능한 로컬 기록으로 남기는 macOS·Windows·Linux용 소스 공개 데스크톱 앱으로, 타임라인·REST API·MCP 서버를 제공합니다.** 무료 요금제가 있고 유료는 연 결제 기준 월 $21부터입니다. 녹화 전에 동의와 텔레메트리 설정을 확인하세요.
+- 가격: 무료 요금제, Personal 연 $250(월 $21로 표시), Business 좌석당 연 $500.
+- 무료 요금제는 기기 1대에 $0이며 최근 활동을 검색할 수 있습니다. Personal(이전 Basic)은 연 $250이고 월 $21로 표시됩니다(제작사의 미국 달러 가격).
+- README에 따르면 캡처 시 CPU 약 5-20%, RAM 약 0.5-3 GB를 씁니다. 디스크 사용량은 활동량과 보관 설정에 따라 달라집니다.
+- README에 따르면 제품 분석은 기본으로 켜져 있으며 Settings → Privacy → Analytics에서 끌 수 있습니다.
+- 개발사는 Negentropy Labs, Inc.(상호 Screenpipe)입니다. README는 회사 소재지를 캘리포니아 샌프란시스코로 밝히며, 홈페이지와 README는 Y Combinator(S26) 투자를 명시합니다. GitHub 최신 릴리스는 2026년 12월 18일의 2.7.221입니다. 2026년 12월 19일에도 커밋이 있어 개발이 계속되고 있으므로 방치 프로젝트 경고는 해당하지 않습니다.
+- 단순 화면 녹화기와 다른 점은 에이전트 접근입니다. 로컬 REST API와 MCP 서버를 제공하므로 이를 지원하는 AI 에이전트와 어시스턴트가 기록을 조회할 수 있습니다. README는 npx 명령으로 MCP 지원 어시스턴트에 추가하는 방법을 보여 줍니다. 현재 README는 기록에서 반복 업무를 찾아 에이전트에 맡기는 것을 앞세우며, 제작사는 Enterprise 워크스페이스도 소개합니다.
+- [macOS](https://screenpipe.com/how-to-install)
+- [Windows](https://screenpipe.com/how-to-install)
+- [Linux](https://screenpipe.com/how-to-install)
+- README는 핵심 애플리케이션은 가입 없이 동작한다고 밝힙니다. 반면 제작사 문서는 설치 파일을 내려받는다고 무료 데스크톱 요금제가 활성화되지는 않으며 일부 체험 상품은 결제 정보가 필요하다고 안내합니다. 결제 화면의 조건을 확인하세요.
+- **RAM과 CPU 사용량은 설정에 따라, 디스크 사용량은 무엇을 기록하고 보관하는지에 따라 달라집니다.**
+- RAM과 CPU 수치는 README에서 가져왔습니다. 제작사는 고정된 디스크 수치를 제시하지 않으며, 보관 기간을 정하기 전에 평소 하루를 측정해 보라고 권합니다. GPU 요구 사항은 명시되어 있지 않습니다. Linux에서는 배포판, 데스크톱 환경, 권한에 따라 캡처 동작이 달라지며 배포판 목록은 자료에 없습니다.
+- 작업에 대한 질문에 답하는 모델은 요금 페이지 기준 요금제마다 다릅니다. Free는 자동 선택, Personal은 효율형 모델, Business는 Claude와 GPT 최상위 모델, Enterprise는 맞춤 구성입니다.
+- 전사는 Whisper로 로컬에서 하거나 Deepgram으로 클라우드에서 처리하며, AI 질문에는 Ollama를 통한 로컬 모델도 쓸 수 있습니다(README).
+- 제작사의 AI 메모리 개인정보 체크리스트는 클라우드 AI, 전사, 동기화, 연동, 관리형 팀 저장소를 서로 다른 데이터 경로로 구분합니다. 기본값을 가정하지 말고 선택한 전사와 AI 설정을 확인하라고 안내합니다. 변경 기록 v2.7.153(2026년 11월 23일)에는 제작사의 AI 게이트웨이에 GPT-6.2와 Gemini 4 모델을 등록했다고 나옵니다. 로컬에서만 동작한다고 믿기 전에 내 요금제가 어떤 AI 경로를 쓰는지 확인하세요.
+- 창업자는 Launch HN 글에서 가장 도움이 된 지적이 녹화 동의, 로컬 보안, CPU 사용량, 신호 대 잡음비였다고 밝혔습니다. 댓글에서는 침해된 에이전트가 3030 포트의 로컬 API로 전체 기록을 조회할 수 있다는 우려와, 로컬 저장만으로도 팀에서는 규정 준수 논의가 생길 수 있다는 지적이 나왔습니다. 2024년 HN 스레드의 한 댓글은 개인정보 면에서 큰 문제를 여는 도구라고 평했습니다.
+- Medium의 한 필자는 개인정보 제거 기능이 좋지만 완벽하지는 않으며 백업과 디스크 암호화는 사용자 몫이라고 말합니다. 경쟁 제품 LUCI의 블로그는 2026년 8월에 시크릿 창 제외가 활성 창만 확인한다고 보고했습니다. GitHub에서 해당 이슈(#6198)는 2026년 8월 21일 완료로 종료되어 있습니다. PromptQuorum은 다시 시험하지 않았습니다.
+- README에 따르면 PostHog 제품 분석은 기본으로 켜져 있고 고정 설치 식별자를 사용하며, 로그인하면 이메일이 앱, 호스트 이름, 운영체제, 하드웨어 정보와 연결될 수 있습니다. 텔레메트리가 켜져 있으면 Sentry가 충돌과 오류 진단 정보를 받습니다. 둘 다 Settings → Privacy → Analytics에서 끌 수 있습니다.
+- [개인정보처리방침](https://screenpipe.com/privacy)(2026년 10월 10일 갱신)은 로컬 전용 모드에서 콘텐츠가 기기에 남는다고 밝힙니다. [이용약관](https://screenpipe.com/terms)은 서면 동의 없이는 사용자 콘텐츠나 개인정보로 모델을 학습하지 않지만, 비식별 데이터와 분석 데이터는 모델 개선과 학습에 쓸 수 있다고 밝힙니다.
+- 맞지 않음: 캡처용 RAM 약 0.5-3 GB(README, 시스템 RAM 8 GB 권장)나 계속 커지는 데이터 폴더를 감당하기 어려운 PC.
+- 맞지 않음: Enterprise 미만에서 워크플로 발견, SSO, MDM이 필요한 팀. 요금 페이지는 팀 녹화 공유를 Business에 넣는 반면 README는 팀원 간 공유 컨텍스트가 포함되지 않는다고 하므로 제작사에 확인하세요.
+- 설명이 엇갈림: 계정 필요 여부. README는 핵심 앱에 가입이 필요 없다고 하고, 문서는 설치 파일 다운로드만으로 무료 데스크톱 요금제가 활성화되지 않는다고 합니다.
+- 미확인: GPU 요구 사항과 무료 요금제의 정확한 한도. 요금 페이지는 최근 활동 검색과 제한된 워크플로의 수치를 밝히지 않습니다.
+- 부분 확인: 회사 연혁. 제작사의 보안 페이지는 이전 회사명을 Mediar, Inc.로 밝히며, 설립 연도는 출처마다 다릅니다.
+- 미확인: 홈페이지의 고객사 로고는 제작사의 주장입니다. Launch HN 글은 창업자가 썼으므로 댓글만 제3자 의견으로 볼 수 있습니다.
+- 미시험: 시크릿 창 문제의 수정, 하루 디스크 증가량, 검색 품질.
+- 찾지 못함: 앱 스토어 등록 정보가 없어 스토어 평점이 없습니다.
+- 오픈소스(AGPLv3), 마지막 커밋 2025년 9월
+- 일부 무료입니다. 무료 요금제는 기기 1대에 $0이며 최근 활동 검색과 제한된 예약 워크플로를 제공합니다. Personal(이전 Basic)은 연 $250(월 $21로 표시, 월 결제 시 $25), Business는 좌석당 연 $500(월 $42로 표시), Enterprise는 별도 견적입니다. 요금 페이지에 따르면 학생·연구자·교수는 첫 달 50% 할인을 받습니다.
+- 원본 기록은 기본적으로 내 기기에 저장됩니다. 클라우드 AI, 전사, 동기화, 연동, 팀 저장소는 설정에 따라 정보를 기기 밖으로 보낼 수 있습니다. 제품 분석도 기본으로 켜져 있으며 개인정보 설정에서 끌 수 있습니다.
+- 코드는 Screenpipe Commercial License로 공개되어 있으며 OSI가 승인한 오픈소스 라이선스가 아닙니다. 개인 비상업, 비영리, 교육, 연구 목적과 7일 평가는 소스를 무료로 쓸 수 있고, 상업용 소스 빌드는 Enterprise가 필요합니다. 공식 데스크톱 빌드는 구독 약관을 따릅니다. 이전에 MIT로 배포된 버전은 MIT로 유지되며, 핵심 코드는 2026년 6월 10일에 MIT에서 바뀌었습니다.
+- 설정에 달려 있습니다. 기록은 기본적으로 로컬에 저장되고 앱, 창, URL을 제외하거나 저장 데이터 암호화를 켤 수 있습니다. 다만 제품 분석이 기본으로 켜져 있고 클라우드 기능은 데이터를 밖으로 보내며 녹화에 다른 사람이 담길 수 있습니다. 분석을 끄고 제외 항목을 먼저 설정하고 동의 규칙을 확인하세요. PromptQuorum은 앱을 감사하지 않았습니다.
+- 기능 구성은 넓습니다. 기본 로컬 저장, 타임라인, REST API, MCP 서버, 제외와 가림 기능, 선택적 저장 암호화, 기기 1대에서 시작할 수 있는 무료 요금제가 있습니다. 2026년 12월 18일 릴리스와 12월 19일 커밋으로 개발이 이어지고 있습니다.
+- 감수할 점도 분명합니다. 라이선스는 오픈소스가 아닌 상업용 소스 공개 방식이고, 기록 검색 범위는 요금제에 따라 다릅니다. 디스크 사용량은 녹화량에 따라 늘어납니다. 클라우드 기능과 기본 켜짐 분석 때문에 설치 직후부터 완전히 로컬은 아닙니다. PromptQuorum은 앱을 시험하지 않았습니다. 민감하지 않은 PC에서 먼저 써 보고, 원치 않으면 분석을 끄고, 보관·제외 규칙을 정하고, AI와 동기화 설정을 확인하세요.
+- [Screenpipe 웹사이트](https://screenpipe.com) — 녹화, 타임라인, REST API, MCP 서버, Enterprise 워크스페이스에 대한 제작사 설명, 2026년 12월 19일 확인.
+- [Screenpipe GitHub 저장소](https://github.com/screenpipe/screenpipe) — 저장소, 최근 커밋, 프로젝트 소개, 2026년 12월 19일 확인.
+- [Screenpipe README](https://github.com/screenpipe/screenpipe#readme) — 캡처 방식, 자원 수치, 텔레메트리, 계정, CLI·MCP 명령, 2026년 12월 19일 확인.
+- [LICENSE.md](https://github.com/screenpipe/screenpipe/blob/HEAD/LICENSE.md) — 상업용 라이선스, 무료 사용 조건, MIT 안내, 2026년 12월 19일 확인.
+- [릴리스 app-v2.7.221](https://github.com/screenpipe/screenpipe/releases/tag/app-v2.7.221) — 최신 릴리스 버전과 날짜, 2026년 12월 19일 확인.
+- [설치 페이지](https://screenpipe.com/how-to-install) — 운영체제별 다운로드와 권한, 2026년 12월 19일 확인.
+- [요금 페이지](https://screenpipe.com/onboarding) — 요금제, 가격, 한도, 2026년 12월 19일 확인.
+- [AI 메모리 개인정보 체크리스트](https://screenpipe.com/blog/ai-memory-privacy-checklist) — 제작사가 설명한 로컬·클라우드 데이터 경로, 2026년 12월 19일 확인.
+- [변경 기록](https://screenpipe.com/changelog) — AI 게이트웨이에 추가된 모델, 2026년 12월 19일 확인.
+- [보안 페이지](https://screenpipe.com/security) — 이전 회사명과 인증, 2026년 12월 19일 확인.
+- [개인정보처리방침](https://screenpipe.com/privacy) — 로컬·클라우드 모드의 데이터 처리, 2026년 12월 19일 확인.
+- [이용약관](https://screenpipe.com/terms) — 모델 학습과 비식별 데이터 조항, 2026년 12월 19일 확인.
+- [Screenpipe 문서: FAQ](https://docs.screenpipe.com/faq) — 계정과 인터페이스 언어, 2026년 12월 19일 확인.
+- [Screenpipe 문서: 저장 공간과 보관](https://docs.screenpipe.com/storage-and-retention) — 디스크 사용량과 데이터 폴더, 2026년 12월 19일 확인.
+- [GitHub 이슈 #6198](https://github.com/screenpipe/screenpipe/issues/6198) — 이슈 상태(2026년 8월 21일 완료로 종료), 2026년 12월 19일 확인.
+- [aicoolies 리뷰](https://aicoolies.com/reviews/screenpipe-review) — 라이선스에 대한 제3자 해설, 2026년 11월 16일 확인.
+- [Medium 기술 분석](https://medium.com/@trelvek/screenpipe-review-2026-a-technical-teardown-of-always-on-desktop-memory-afefe1851c56) — 개인정보 제거, 백업, 암호화에 대한 의견, 2026년 11월 16일 확인.
+- [Launch HN: Screenpipe](https://news.ycombinator.com/item?id=49024620) — 창업자 글과 동의·로컬 API·규정 준수 우려, 2026년 12월 19일 확인.
+- [이전 Hacker News 스레드](https://news.ycombinator.com/item?id=41695840) — 2024년 댓글의 개인정보 우려, 2026년 12월 19일 확인.
+- [LUCI 블로그 글](https://luci.memories.ai/blog/fix-screenpipe-recording-incognito) — 경쟁 제품 블로그의 시크릿 창 문제 보고, 2026년 12월 19일 확인.
