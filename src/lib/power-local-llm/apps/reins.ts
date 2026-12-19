@@ -36,7 +36,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/ibrahimcetin/reins',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store listing id6739738501 checked 2026-12-19: free download, iOS 17.0+, 81.5 MB, v2.4.1 released 2026-12-19; connected mode needs your own Ollama / LM Studio server, on-device models download from Hugging Face. GitHub Releases hold only the old v1.3.0 Android APK and macOS DMG (2025-03-10), not the current line',
+  installEvidence: 'App Store listing id6739738501 checked 2026-12-19: free download, iOS 17.0+, 81.5 MB, v2.4.1 released 2026-12-19; connected mode needs your own Ollama / LM Studio server, on-device models download from Hugging Face. the newest Android and macOS downloads found on GitHub Releases are version 1.3.0 (APK and DMG, 2025-03-10), not the current line',
   tagline: {
     en: 'iPhone and iPad chat app for your own Ollama or LM Studio server that can also run MLX models on the device, with tools and web search',
     de: 'Chat-App für iPhone und iPad für Ihren eigenen Ollama- oder LM-Studio-Server, die auch MLX-Modelle auf dem Gerät ausführen kann, mit Tools und Websuche',
@@ -60,6 +60,6 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for iPhone and iPad owners who already run Ollama or LM Studio at home and want a free, login-free chat client that can also run MLX models offline, if they accept that the v2 app is closed source and that what the paid Pro tier unlocks is not documented.',
   lastVerifiedDate: '2026-12-19',
-  lastUpstreamUpdate: '2026-12-19', // App Store currentVersionReleaseDate of 2.4.1 (es/fr/br storefronts; US lookup still 2.4.0), read 2026-12-19
+  lastUpstreamUpdate: '2026-12-19', // App Store currentVersionReleaseDate of 2.4.1 (US, DE, JP, KR, ES and FR lookups), read 2026-12-19
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/id6739738501',
 }

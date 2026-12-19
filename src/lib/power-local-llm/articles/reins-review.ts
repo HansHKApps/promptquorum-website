@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Server mode only works once your computer accepts connections from the phone.** The steps below come from the Ollama and LM Studio documentation; PromptQuorum has not run them with Reins."
         ],
         "items": [
-          "**Ollama.** By default it listens only on the computer itself (127.0.0.1, port 11434). Set the `OLLAMA_HOST` variable to `0.0.0.0:11434` and restart Ollama, as the [Ollama FAQ](https://docs.ollama.com/faq) describes.",
+          "**Ollama.** By default it listens only on the computer itself (127.0.0.1, port 11434). Set the `OLLAMA_HOST` variable to `0.0.0.0:11434` and restart Ollama, as the [Ollama FAQ](https://docs.ollama.com/faq) describes. Ollama has no password, so anyone on the same network can then use it; do this only on a network you trust.",
           "**LM Studio.** Turn on [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) in the server settings; LM Studio recommends enabling authentication when you do, and Reins can store an API key.",
           "**In Reins.** Enter the computer's network address and port, not `localhost`, and keep the phone on the same network.",
           "**Away from home.** Do not open the server port to the internet. A private VPN such as Tailscale or WireGuard keeps it reachable only for your own devices."
@@ -322,7 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Pro features.** The sources do not list what Reins Pro unlocks or what the free version limits.",
           "**Web search.** The service behind the built-in search and where those queries go are not stated.",
           "**Open-source status.** The repository carries a GPL-3.0 licence file, but its README says it holds the source only up to version 1.3.4 while the Terms of Use forbid copying, modifying and reverse engineering the current app.",
-          "**Other platforms.** The site speaks of \"Mobile\" and \"Desktop\"; the only Android and macOS downloads found are version 1.3.0 files from March 2025 on GitHub, and the Mac build of version 2 is not described."
+          "**Other platforms.** The site speaks of \"Mobile\" and \"Desktop\"; the newest Android and macOS downloads found are version 1.3.0 files from March 2025 on GitHub, and the Mac build of version 2 is not described."
         ]
       },
       "vsAlternatives": {
@@ -369,7 +369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Is there an Android or Windows version of Reins?",
-            "a": "The current App Store line is for Apple devices. GitHub Releases hold an Android APK and a macOS DMG, but they are version 1.3.0 from March 2025 and the README says the repository covers code only up to 1.3.4."
+            "a": "The current App Store line is for Apple devices. The newest Android and macOS downloads found are version 1.3.0 from March 2025 (an APK and a DMG on GitHub Releases), and the README says the repository covers code only up to 1.3.4."
           },
           {
             "q": "Which models can Reins run on the phone?",
@@ -389,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Why does Reins not find my Ollama or LM Studio server?",
-            "a": "A frequent cause is that the server only accepts local connections. Set OLLAMA_HOST for Ollama or turn on Serve on Local Network in LM Studio, enter the computer's network address rather than localhost, and check that the phone is on the same network or VPN."
+            "a": "A frequent cause is that the server only accepts local connections. Set OLLAMA_HOST for Ollama or turn on Serve on Local Network in LM Studio, enter the computer's network address rather than localhost, and check that the phone is on the same network or VPN. Ollama has no password, so anyone on the same network can then use it; do this only on a network you trust."
           },
           {
             "q": "Does Reins work with Siri and Apple Shortcuts?",
@@ -764,7 +764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Der Server-Modus funktioniert erst, wenn Ihr Rechner Verbindungen vom Telefon annimmt.** Die Schritte stammen aus der Dokumentation von Ollama und LM Studio; PromptQuorum hat sie nicht mit Reins ausgeführt."
         ],
         "items": [
-          "**Ollama.** Standardmäßig lauscht es nur auf dem Rechner selbst (127.0.0.1, Port 11434). Setzen Sie die Variable `OLLAMA_HOST` auf `0.0.0.0:11434` und starten Sie Ollama neu, wie in der [Ollama-FAQ](https://docs.ollama.com/faq) beschrieben.",
+          "**Ollama.** Standardmäßig lauscht es nur auf dem Rechner selbst (127.0.0.1, Port 11434). Setzen Sie die Variable `OLLAMA_HOST` auf `0.0.0.0:11434` und starten Sie Ollama neu, wie in der [Ollama-FAQ](https://docs.ollama.com/faq) beschrieben. Ollama hat keinen Passwortschutz, sodass dann jeder im selben Netzwerk darauf zugreifen kann; tun Sie das nur in einem vertrauenswürdigen Netz.",
           "**LM Studio.** Aktivieren Sie in den Servereinstellungen [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network); LM Studio empfiehlt dabei eine Authentifizierung, und Reins kann einen API-Schlüssel speichern.",
           "**In Reins.** Tragen Sie die Netzwerkadresse des Rechners mit Port ein, nicht `localhost`, und lassen Sie das Telefon im selben Netzwerk.",
           "**Unterwegs.** Geben Sie den Server-Port nicht ins Internet frei. Ein privates VPN wie Tailscale oder WireGuard hält den Server nur für Ihre eigenen Geräte erreichbar."
@@ -820,7 +820,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Pro-Funktionen.** Die Quellen listen nicht auf, was Reins Pro freischaltet oder was die kostenlose Version begrenzt.",
           "**Websuche.** Der Dienst hinter der eingebauten Suche und das Ziel dieser Anfragen sind nicht genannt.",
           "**Open-Source-Status.** Das Repository enthält eine GPL-3.0-Lizenzdatei, doch seine README sagt, es führe den Quellcode nur bis Version 1.3.4, während die Nutzungsbedingungen Kopieren, Ändern und Reverse Engineering der aktuellen App untersagen.",
-          "**Andere Plattformen.** Die Website spricht von „Mobile“ und „Desktop“; die einzigen gefundenen Android- und macOS-Downloads sind Dateien der Version 1.3.0 vom März 2025 auf GitHub, und die Mac-Version von Version 2 wird nicht beschrieben."
+          "**Andere Plattformen.** Die Website spricht von „Mobile“ und „Desktop“; die neuesten gefundenen Android- und macOS-Downloads sind Dateien der Version 1.3.0 vom März 2025 auf GitHub, und die Mac-Version von Version 2 wird nicht beschrieben."
         ]
       },
       "vsAlternatives": {
@@ -867,7 +867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Gibt es Reins für Android oder Windows?",
-            "a": "Die aktuelle App-Store-Linie richtet sich an Apple-Geräte. Unter GitHub Releases liegen ein Android-APK und ein macOS-DMG, doch das ist Version 1.3.0 vom März 2025, und die README sagt, das Repository decke Code nur bis 1.3.4 ab."
+            "a": "Die aktuelle App-Store-Linie richtet sich an Apple-Geräte. Die neuesten gefundenen Android- und macOS-Downloads sind Version 1.3.0 vom März 2025 (APK und DMG unter GitHub Releases), und die README sagt, das Repository decke Code nur bis 1.3.4 ab."
           },
           {
             "q": "Welche Modelle kann Reins auf dem Telefon ausführen?",
@@ -887,7 +887,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Warum findet Reins meinen Ollama- oder LM-Studio-Server nicht?",
-            "a": "Häufig nimmt der Server nur lokale Verbindungen an. Setzen Sie bei Ollama OLLAMA_HOST oder aktivieren Sie in LM Studio Serve on Local Network, geben Sie die Netzwerkadresse des Rechners statt localhost ein und prüfen Sie, ob das Telefon im selben Netz oder VPN ist."
+            "a": "Häufig nimmt der Server nur lokale Verbindungen an. Setzen Sie bei Ollama OLLAMA_HOST oder aktivieren Sie in LM Studio Serve on Local Network, geben Sie die Netzwerkadresse des Rechners statt localhost ein und prüfen Sie, ob das Telefon im selben Netz oder VPN ist. Ollama hat keinen Passwortschutz, sodass dann jeder im selben Netzwerk darauf zugreifen kann; tun Sie das nur in einem vertrauenswürdigen Netz."
           },
           {
             "q": "Funktioniert Reins mit Siri und Apple-Kurzbefehlen?",
@@ -1190,7 +1190,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**El modo servidor solo funciona cuando tu ordenador acepta conexiones del teléfono.** Los pasos proceden de la documentación de Ollama y LM Studio; PromptQuorum no los ha probado con Reins."
         ],
         "items": [
-          "**Ollama.** De forma predeterminada solo escucha en el propio ordenador (127.0.0.1, puerto 11434). Pon la variable `OLLAMA_HOST` en `0.0.0.0:11434` y reinicia Ollama, como explican las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq).",
+          "**Ollama.** De forma predeterminada solo escucha en el propio ordenador (127.0.0.1, puerto 11434). Pon la variable `OLLAMA_HOST` en `0.0.0.0:11434` y reinicia Ollama, como explican las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq). Ollama no tiene contraseña, así que cualquiera en la misma red podrá usarlo; hazlo solo en una red de confianza.",
           "**LM Studio.** Activa [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) en los ajustes del servidor; LM Studio recomienda exigir autenticación y Reins puede guardar una clave de API.",
           "**En Reins.** Introduce la dirección de red del ordenador y el puerto, no `localhost`, y mantén el teléfono en la misma red.",
           "**Fuera de casa.** No abras el puerto del servidor a internet. Una VPN privada como Tailscale o WireGuard lo deja accesible solo para tus dispositivos."
@@ -1246,7 +1246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Funciones Pro.** Las fuentes no enumeran qué desbloquea Reins Pro ni qué limita la versión gratuita.",
           "**Búsqueda web.** No se indica el servicio detrás de la búsqueda integrada ni adónde van esas consultas.",
           "**Estado de código abierto.** El repositorio incluye un archivo de licencia GPL-3.0, pero su README dice que contiene el código solo hasta la versión 1.3.4, mientras que las condiciones de uso prohíben copiar, modificar y aplicar ingeniería inversa a la app actual.",
-          "**Otras plataformas.** El sitio habla de «Mobile» y «Desktop»; las únicas descargas de Android y macOS que se encontraron son archivos de la versión 1.3.0 de marzo de 2025 en GitHub, y la versión para Mac de la versión 2 no se describe."
+          "**Otras plataformas.** El sitio habla de «Mobile» y «Desktop»; las descargas de Android y macOS más recientes que se encontraron son archivos de la versión 1.3.0 de marzo de 2025 en GitHub, y la versión para Mac de la versión 2 no se describe."
         ]
       },
       "vsAlternatives": {
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Hay una versión de Reins para Android o Windows?",
-            "a": "La línea actual de la App Store es para dispositivos Apple. GitHub Releases contiene un APK de Android y un DMG de macOS, pero son de la versión 1.3.0 de marzo de 2025, y el README dice que el repositorio cubre el código solo hasta la 1.3.4."
+            "a": "La línea actual de la App Store es para dispositivos Apple. Las descargas de Android y macOS más recientes que se encontraron son de la versión 1.3.0 de marzo de 2025 (un APK y un DMG en GitHub Releases), y el README dice que el repositorio cubre el código solo hasta la 1.3.4."
           },
           {
             "q": "¿Qué modelos puede ejecutar Reins en el teléfono?",
@@ -1313,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Por qué Reins no encuentra mi servidor Ollama o LM Studio?",
-            "a": "Una causa habitual es que el servidor solo acepta conexiones locales. Define OLLAMA_HOST en Ollama o activa Serve on Local Network en LM Studio, escribe la dirección de red del ordenador en lugar de localhost y comprueba que el teléfono está en la misma red o VPN."
+            "a": "Una causa habitual es que el servidor solo acepta conexiones locales. Define OLLAMA_HOST en Ollama o activa Serve on Local Network en LM Studio, escribe la dirección de red del ordenador en lugar de localhost y comprueba que el teléfono está en la misma red o VPN. Ollama no tiene contraseña, así que cualquiera en la misma red podrá usarlo; hazlo solo en una red de confianza."
           },
           {
             "q": "¿Reins funciona con Siri y los Atajos de Apple?",
@@ -1367,18 +1367,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "next_refresh_due": "2027-04-30",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-fr.webp",
-    "title": "Test de Reins : appli de chat iPhone pour Ollama et LM Studio",
-    "seoTitle": "Test de Reins : chat iPhone pour Ollama et LM Studio",
-    "intro": "Reins est une appli de chat pour iPhone et iPad du développeur indépendant İbrahim Çetin qui se connecte à votre propre serveur Ollama, LM Studio ou compatible OpenAI et, depuis la version 2.3, peut aussi exécuter des modèles MLX sur l’appareil. Le téléchargement est gratuit, avec des formules payantes Reins Pro. Ce test s’appuie sur la [fiche de l’App Store](https://apps.apple.com/app/id6739738501), le [site web](https://getreins.app) du développeur, sa politique de confidentialité et son dépôt GitHub, consultés le 19 décembre 2026 ; PromptQuorum n’a pas testé l’appli en conditions réelles.",
-    "metaDescription": "Test de Reins : appli de chat iPhone et iPad pour votre serveur Ollama ou LM Studio, avec modèles MLX sur l’appareil. Gratuite, formules Pro ; non testée.",
-    "twitterDescription": "Test de Reins : un client de chat pour votre propre serveur Ollama ou LM Studio, avec des modèles MLX sur l’appareil depuis la v2.3. Gratuit avec formules Pro ; ce que les sources confirment ou non.",
+    "title": "Reins : appli de chat iPhone pour Ollama et LM Studio",
+    "seoTitle": "Reins : appli de chat iPhone pour Ollama et LM Studio",
+    "intro": "Reins est une appli de chat pour iPhone et iPad du développeur indépendant İbrahim Çetin qui se connecte à votre propre serveur Ollama, LM Studio ou compatible OpenAI et, depuis la version 2.3, peut aussi exécuter des modèles MLX sur l’appareil. Le téléchargement est gratuit, avec des formules payantes Reins Pro. Cette présentation s’appuie sur la [fiche de l’App Store](https://apps.apple.com/app/id6739738501), le [site web](https://getreins.app) du développeur, sa politique de confidentialité et son dépôt GitHub, consultés le 19 décembre 2026 ; PromptQuorum n’a pas testé l’appli en conditions réelles.",
+    "metaDescription": "Reins : présentation de l’appli de chat iPhone et iPad pour votre serveur Ollama ou LM Studio, avec modèles MLX locaux. Formules Pro ; non testée.",
+    "twitterDescription": "Reins : présentation d’un client de chat pour votre propre serveur Ollama ou LM Studio, avec des modèles MLX sur l’appareil depuis la v2.3. Gratuit avec formules Pro ; ce que les sources confirment ou non.",
     "audience": "Utilisateurs d’iPhone et d’iPad qui font tourner Ollama ou LM Studio chez eux et veulent savoir ce que fait Reins, ce qu’il coûte et quelles affirmations les sources laissent sans confirmation.",
     "readTime": "6 min de lecture",
     "educationalLevel": "Beginner",
     "affiliateDisclosure": false,
-    "primaryTerm": "test Reins",
+    "primaryTerm": "appli Reins",
     "targetKeywords": [
-      "test reins",
+      "appli reins",
       "reins ollama appli ios",
       "client ollama iphone",
       "appli lm studio iphone",
@@ -1499,7 +1499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "callouts": [
           {
             "type": "note",
-            "text": "Ce test s’appuie sur la fiche de l’App Store, le site web, la politique de confidentialité, les conditions d’utilisation et le dépôt GitHub du développeur, consultés le 19 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli ; la vitesse et la qualité des réponses ne sont donc pas évaluées."
+            "text": "Cette présentation s’appuie sur la fiche de l’App Store, le site web, la politique de confidentialité, les conditions d’utilisation et le dépôt GitHub du développeur, consultés le 19 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli ; la vitesse et la qualité des réponses ne sont donc pas évaluées."
           }
         ]
       },
@@ -1616,7 +1616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Le mode serveur ne fonctionne que si votre ordinateur accepte les connexions du téléphone.** Les étapes viennent de la documentation d’Ollama et de LM Studio ; PromptQuorum ne les a pas testées avec Reins."
         ],
         "items": [
-          "**Ollama.** Par défaut, il n’écoute que sur l’ordinateur lui-même (127.0.0.1, port 11434). Réglez la variable `OLLAMA_HOST` sur `0.0.0.0:11434` puis redémarrez Ollama, comme l’explique la [FAQ d’Ollama](https://docs.ollama.com/faq).",
+          "**Ollama.** Par défaut, il n’écoute que sur l’ordinateur lui-même (127.0.0.1, port 11434). Réglez la variable `OLLAMA_HOST` sur `0.0.0.0:11434` puis redémarrez Ollama, comme l’explique la [FAQ d’Ollama](https://docs.ollama.com/faq). Ollama n’a pas de mot de passe : toute personne sur le même réseau peut alors l’utiliser ; ne le faites que sur un réseau de confiance.",
           "**LM Studio.** Activez [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) dans les réglages du serveur ; LM Studio conseille alors d’exiger une authentification, et Reins peut enregistrer une clé d’API.",
           "**Dans Reins.** Saisissez l’adresse réseau de l’ordinateur avec le port, pas `localhost`, et gardez le téléphone sur le même réseau.",
           "**Hors de chez vous.** N’ouvrez pas le port du serveur sur internet. Un VPN privé comme Tailscale ou WireGuard le réserve à vos propres appareils."
@@ -1672,7 +1672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Fonctions Pro.** Les sources n’énumèrent pas ce que Reins Pro débloque ni ce que la version gratuite limite.",
           "**Recherche web.** Le service derrière la recherche intégrée et la destination de ces requêtes ne sont pas indiqués.",
           "**Statut open source.** Le dépôt contient un fichier de licence GPL-3.0, mais son README dit qu’il ne contient le code que jusqu’à la version 1.3.4, tandis que les conditions d’utilisation interdisent de copier, modifier et décompiler l’appli actuelle.",
-          "**Autres plateformes.** Le site parle de « Mobile » et « Desktop » ; les seuls téléchargements Android et macOS trouvés sont des fichiers de la version 1.3.0 de mars 2025 sur GitHub, et la version Mac de la version 2 n’est pas décrite."
+          "**Autres plateformes.** Le site parle de « Mobile » et « Desktop » ; les téléchargements Android et macOS les plus récents trouvés sont des fichiers de la version 1.3.0 de mars 2025 sur GitHub, et la version Mac de la version 2 n’est pas décrite."
         ]
       },
       "vsAlternatives": {
@@ -1719,7 +1719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Existe-t-il une version de Reins pour Android ou Windows ?",
-            "a": "La branche actuelle de l’App Store vise les appareils Apple. GitHub Releases contient un APK Android et un DMG macOS, mais ils datent de la version 1.3.0 de mars 2025, et le README dit que le dépôt ne couvre le code que jusqu’à la 1.3.4."
+            "a": "La branche actuelle de l’App Store vise les appareils Apple. Les téléchargements Android et macOS les plus récents trouvés sont en version 1.3.0 de mars 2025 (un APK et un DMG dans GitHub Releases), et le README dit que le dépôt ne couvre le code que jusqu’à la 1.3.4."
           },
           {
             "q": "Quels modèles Reins peut-il exécuter sur le téléphone ?",
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Pourquoi Reins ne trouve-t-il pas mon serveur Ollama ou LM Studio ?",
-            "a": "Souvent, le serveur n’accepte que les connexions locales. Définissez OLLAMA_HOST pour Ollama ou activez Serve on Local Network dans LM Studio, saisissez l’adresse réseau de l’ordinateur plutôt que localhost et vérifiez que le téléphone est sur le même réseau ou VPN."
+            "a": "Souvent, le serveur n’accepte que les connexions locales. Définissez OLLAMA_HOST pour Ollama ou activez Serve on Local Network dans LM Studio, saisissez l’adresse réseau de l’ordinateur plutôt que localhost et vérifiez que le téléphone est sur le même réseau ou VPN. Ollama n’a pas de mot de passe : toute personne sur le même réseau peut alors l’utiliser ; ne le faites que sur un réseau de confiance."
           },
           {
             "q": "Reins fonctionne-t-il avec Siri et les Raccourcis d’Apple ?",
@@ -1778,7 +1778,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Test de LM Mini](/fr/power-local-llm/lm-mini-review) — une appli de chat pour iPhone et iPad avec modèles sur l’appareil et connexion à votre propre serveur.",
           "[Test d’Enchanted](/fr/power-local-llm/enchanted-review) — un client Ollama gratuit sous licence Apache 2.0 pour iPhone et Mac.",
           "[Test de PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) — un client de chat gratuit et open source sur l’appareil pour iOS et Android.",
-          "[Meilleures applis LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le comparatif auquel appartient ce test.",
+          "[Meilleures applis LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le comparatif auquel appartient cette présentation.",
           "[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.",
           "[Avis Phantasm](/fr/power-local-llm/phantasm-review) — un client de chat gratuit pour iPhone destiné à votre propre serveur Ollama, vLLM ou llama.cpp, sans compte selon le développeur."
         ]
@@ -2042,7 +2042,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**サーバーモードは、パソコン側がスマートフォンからの接続を受け付けて初めて使えます。**以下の手順はOllamaとLM Studioの公式ドキュメントに基づくもので、PromptQuorumはReinsで試していません。"
         ],
         "items": [
-          "**Ollama。**初期設定ではパソコン自身（127.0.0.1、ポート11434）からの接続しか受け付けません。[OllamaのFAQ](https://docs.ollama.com/faq)のとおり、環境変数`OLLAMA_HOST`を`0.0.0.0:11434`にして再起動します。",
+          "**Ollama。**初期設定ではパソコン自身（127.0.0.1、ポート11434）からの接続しか受け付けません。[OllamaのFAQ](https://docs.ollama.com/faq)のとおり、環境変数`OLLAMA_HOST`を`0.0.0.0:11434`にして再起動します。Ollamaにはパスワード認証がないため、同じネットワーク上の誰でも利用できるようになります。信頼できるネットワークでのみ設定してください。",
           "**LM Studio。**サーバー設定で[Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)をオンにします。LM Studioはこの場合の認証有効化を推奨しており、ReinsにはAPIキーを登録できます。",
           "**Reins側。**`localhost`ではなくパソコンのネットワークアドレスとポートを入力し、スマートフォンを同じネットワークに接続します。",
           "**外出先から使う場合。**サーバーのポートをインターネットに公開しないでください。TailscaleやWireGuardなどのプライベートVPNなら、自分の端末だけがアクセスできます。"
@@ -2098,7 +2098,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Pro機能。**Reins Proで何が使えるようになるか、無料版で何が制限されるかは情報源に記載がありません。",
           "**Web検索。**内蔵検索の背後にあるサービスと、クエリの送信先は記載されていません。",
           "**オープンソースの状況。**リポジトリにはGPL-3.0のライセンスファイルがありますが、READMEはバージョン1.3.4までのソースしか含まないとしており、利用規約は現行アプリのコピー、改変、リバースエンジニアリングを禁じています。",
-          "**他のプラットフォーム。**公式サイトは「Mobile」と「Desktop」に触れていますが、見つかったAndroid版とmacOS版のダウンロードは2025年3月のバージョン1.3.0のGitHub上のファイルのみで、バージョン2のMac版の説明はありません。"
+          "**他のプラットフォーム。**公式サイトは「Mobile」と「Desktop」に触れていますが、見つかったなかで最新のAndroid版とmacOS版のダウンロードは、2025年3月のバージョン1.3.0のGitHub上のファイルで、バージョン2のMac版の説明はありません。"
         ]
       },
       "vsAlternatives": {
@@ -2145,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "ReinsにAndroid版やWindows版はありますか。",
-            "a": "App Storeの現行版はAppleデバイス向けです。GitHub ReleasesにはAndroid用APKとmacOS用DMGがありますが、2025年3月のバージョン1.3.0で、READMEはリポジトリのコードが1.3.4までだと述べています。"
+            "a": "App Storeの現行版はAppleデバイス向けです。見つかったなかで最新のAndroid版とmacOS版は2025年3月のバージョン1.3.0（GitHub ReleasesのAPKとDMG）で、READMEはリポジトリのコードが1.3.4までだと述べています。"
           },
           {
             "q": "Reinsはスマートフォン上でどのモデルを実行できますか。",
@@ -2165,7 +2165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ReinsがOllamaやLM Studioのサーバーを見つけられないのはなぜですか。",
-            "a": "サーバーがローカル接続しか受け付けていないことがよくある原因です。OllamaはOLLAMA_HOSTを設定し、LM StudioはServe on Local Networkをオンにして、localhostではなくパソコンのアドレスを入力し、同じネットワークかVPNにあるか確認してください。"
+            "a": "サーバーがローカル接続しか受け付けていないことがよくある原因です。OllamaはOLLAMA_HOSTを設定し、LM StudioはServe on Local Networkをオンにして、localhostではなくパソコンのアドレスを入力し、同じネットワークかVPNにあるか確認してください。Ollamaにはパスワード認証がないため、同じネットワーク上の誰でも利用できるようになります。信頼できるネットワークでのみ設定してください。"
           },
           {
             "q": "ReinsはSiriやAppleのショートカットに対応していますか。",
@@ -2468,7 +2468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**O modo servidor só funciona quando o seu computador aceita conexões do celular.** Os passos vêm da documentação do Ollama e do LM Studio; a PromptQuorum não os testou com o Reins."
         ],
         "items": [
-          "**Ollama.** Por padrão, ele só escuta no próprio computador (127.0.0.1, porta 11434). Defina a variável `OLLAMA_HOST` como `0.0.0.0:11434` e reinicie o Ollama, conforme as [perguntas frequentes do Ollama](https://docs.ollama.com/faq).",
+          "**Ollama.** Por padrão, ele só escuta no próprio computador (127.0.0.1, porta 11434). Defina a variável `OLLAMA_HOST` como `0.0.0.0:11434` e reinicie o Ollama, conforme as [perguntas frequentes do Ollama](https://docs.ollama.com/faq). O Ollama não tem senha, então qualquer pessoa na mesma rede poderá usá-lo; faça isso apenas em uma rede confiável.",
           "**LM Studio.** Ative [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) nas configurações do servidor; o LM Studio recomenda exigir autenticação, e o Reins pode guardar uma chave de API.",
           "**No Reins.** Informe o endereço de rede do computador e a porta, não `localhost`, e mantenha o celular na mesma rede.",
           "**Fora de casa.** Não exponha a porta do servidor à internet. Uma VPN privada, como Tailscale ou WireGuard, mantém o acesso só para os seus aparelhos."
@@ -2524,7 +2524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Recursos Pro.** As fontes não listam o que o Reins Pro libera nem o que a versão gratuita limita.",
           "**Busca na web.** O serviço por trás da busca integrada e o destino dessas consultas não são informados.",
           "**Situação de código aberto.** O repositório tem um arquivo de licença GPL-3.0, mas o README diz que ele contém o código apenas até a versão 1.3.4, enquanto os termos de uso proíbem copiar, modificar e fazer engenharia reversa do app atual.",
-          "**Outras plataformas.** O site fala em “Mobile” e “Desktop”; os únicos downloads de Android e macOS encontrados são arquivos da versão 1.3.0 de março de 2025 no GitHub, e a versão para Mac da versão 2 não é descrita."
+          "**Outras plataformas.** O site fala em “Mobile” e “Desktop”; os downloads de Android e macOS mais recentes encontrados são arquivos da versão 1.3.0 de março de 2025 no GitHub, e a versão para Mac da versão 2 não é descrita."
         ]
       },
       "vsAlternatives": {
@@ -2571,7 +2571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Existe uma versão do Reins para Android ou Windows?",
-            "a": "A linha atual da App Store é para aparelhos Apple. O GitHub Releases guarda um APK de Android e um DMG de macOS, mas são da versão 1.3.0 de março de 2025, e o README diz que o repositório cobre o código apenas até a 1.3.4."
+            "a": "A linha atual da App Store é para aparelhos Apple. Os downloads de Android e macOS mais recentes encontrados são da versão 1.3.0 de março de 2025 (um APK e um DMG no GitHub Releases), e o README diz que o repositório cobre o código apenas até a 1.3.4."
           },
           {
             "q": "Quais modelos o Reins consegue executar no celular?",
@@ -2591,7 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Por que o Reins não encontra o meu servidor Ollama ou LM Studio?",
-            "a": "Uma causa comum é o servidor aceitar só conexões locais. Defina OLLAMA_HOST no Ollama ou ative Serve on Local Network no LM Studio, digite o endereço de rede do computador em vez de localhost e confira se o celular está na mesma rede ou VPN."
+            "a": "Uma causa comum é o servidor aceitar só conexões locais. Defina OLLAMA_HOST no Ollama ou ative Serve on Local Network no LM Studio, digite o endereço de rede do computador em vez de localhost e confira se o celular está na mesma rede ou VPN. O Ollama não tem senha, então qualquer pessoa na mesma rede poderá usá-lo; faça isso apenas em uma rede confiável."
           },
           {
             "q": "O Reins funciona com a Siri e os Atalhos da Apple?",
@@ -2894,7 +2894,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**لا يعمل وضع الخادم إلا عندما يقبل حاسوبك الاتصال من الهاتف.** الخطوات أدناه من وثائق Ollama وLM Studio؛ ولم تجرّبها PromptQuorum مع Reins."
         ],
         "items": [
-          "**Ollama.** يستمع افتراضيًا على الحاسوب نفسه فقط (127.0.0.1، المنفذ 11434). اضبط المتغير `OLLAMA_HOST` على `0.0.0.0:11434` ثم أعد تشغيل Ollama كما توضّح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq).",
+          "**Ollama.** يستمع افتراضيًا على الحاسوب نفسه فقط (127.0.0.1، المنفذ 11434). اضبط المتغير `OLLAMA_HOST` على `0.0.0.0:11434` ثم أعد تشغيل Ollama كما توضّح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq). لا يملك Ollama كلمة مرور، لذا يستطيع أي شخص على الشبكة نفسها استخدامه حينئذ؛ افعل ذلك على شبكة موثوقة فقط.",
           "**LM Studio.** فعّل [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) في إعدادات الخادم؛ ويوصي LM Studio بتفعيل المصادقة حينئذ، ويستطيع Reins حفظ مفتاح API.",
           "**في Reins.** أدخل عنوان الحاسوب على الشبكة مع المنفذ، لا `localhost`، وأبقِ الهاتف على الشبكة نفسها.",
           "**خارج المنزل.** لا تفتح منفذ الخادم على الإنترنت. شبكة VPN خاصة مثل Tailscale أو WireGuard تجعل الوصول إليه مقتصرًا على أجهزتك."
@@ -2950,7 +2950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**ميزات Pro.** لا تسرد المصادر ما يفتحه Reins Pro أو ما تقيّده النسخة المجانية.",
           "**البحث على الويب.** لا تُذكر الخدمة وراء البحث المدمج ولا وجهة هذه الاستعلامات.",
           "**وضع المصدر المفتوح.** يضم المستودع ملف ترخيص GPL-3.0 لكن README يقول إنه يحتوي المصدر حتى الإصدار 1.3.4 فقط، بينما تحظر شروط الاستخدام نسخ التطبيق الحالي وتعديله وهندسته العكسية.",
-          "**منصات أخرى.** يذكر الموقع “Mobile” و“Desktop”؛ وكل ما وجدناه من تنزيلات Android وmacOS هو ملفات الإصدار 1.3.0 من مارس 2025 على GitHub، ولا توصف نسخة Mac للإصدار 2."
+          "**منصات أخرى.** يذكر الموقع “Mobile” و“Desktop”؛ وأحدث ما وجدناه من تنزيلات Android وmacOS هو ملفات الإصدار 1.3.0 من مارس 2025 على GitHub، ولا توصف نسخة Mac للإصدار 2."
         ]
       },
       "vsAlternatives": {
@@ -2997,7 +2997,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "هل توجد نسخة من Reins لـ Android أو Windows؟",
-            "a": "الخط الحالي في App Store لأجهزة Apple. تضم إصدارات GitHub ملف APK لـ Android وملف DMG لـ macOS، لكنها من الإصدار 1.3.0 في مارس 2025، ويقول README إن المستودع يغطي الشيفرة حتى 1.3.4 فقط."
+            "a": "الخط الحالي في App Store لأجهزة Apple. أحدث ما وجدناه من تنزيلات Android وmacOS هو الإصدار 1.3.0 من مارس 2025 (ملف APK وملف DMG في إصدارات GitHub)، ويقول README إن المستودع يغطي الشيفرة حتى 1.3.4 فقط."
           },
           {
             "q": "ما النماذج التي يستطيع Reins تشغيلها على الهاتف؟",
@@ -3017,7 +3017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "لماذا لا يجد Reins خادم Ollama أو LM Studio الخاص بي؟",
-            "a": "من الأسباب الشائعة أن الخادم يقبل الاتصالات المحلية فقط. اضبط OLLAMA_HOST في Ollama أو فعّل Serve on Local Network في LM Studio، وأدخل عنوان الحاسوب على الشبكة بدل localhost، وتأكد من أن الهاتف على الشبكة أو VPN نفسها."
+            "a": "من الأسباب الشائعة أن الخادم يقبل الاتصالات المحلية فقط. اضبط OLLAMA_HOST في Ollama أو فعّل Serve on Local Network في LM Studio، وأدخل عنوان الحاسوب على الشبكة بدل localhost، وتأكد من أن الهاتف على الشبكة أو VPN نفسها. لا يملك Ollama كلمة مرور، لذا يستطيع أي شخص على الشبكة نفسها استخدامه حينئذ؛ افعل ذلك على شبكة موثوقة فقط."
           },
           {
             "q": "هل يعمل Reins مع Siri واختصارات Apple؟",
@@ -3320,7 +3320,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**只有当电脑接受来自手机的连接时，服务器模式才能使用。**以下步骤依据 Ollama 和 LM Studio 的官方文档，PromptQuorum 未用 Reins 实际操作。"
         ],
         "items": [
-          "**Ollama。**默认只监听本机（127.0.0.1，端口 11434）。按照 [Ollama 常见问题](https://docs.ollama.com/faq)把环境变量 `OLLAMA_HOST` 设为 `0.0.0.0:11434`，然后重启 Ollama。",
+          "**Ollama。**默认只监听本机（127.0.0.1，端口 11434）。按照 [Ollama 常见问题](https://docs.ollama.com/faq)把环境变量 `OLLAMA_HOST` 设为 `0.0.0.0:11434`，然后重启 Ollama。Ollama 没有密码保护，开启后同一网络中的任何人都能使用；请只在可信网络中这样设置。",
           "**LM Studio。**在服务器设置中开启 [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)；LM Studio 建议同时启用身份验证，Reins 可以保存 API 密钥。",
           "**在 Reins 中。**填写电脑的局域网地址和端口，而不是 `localhost`，并让手机处于同一网络。",
           "**在外使用。**不要把服务器端口暴露到公网。Tailscale 或 WireGuard 等私有 VPN 能让服务器只对你自己的设备开放。"
@@ -3376,7 +3376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Pro 功能。**资料没有列出 Reins Pro 解锁什么，也没有说明免费版有哪些限制。",
           "**网页搜索。**内置搜索背后的服务以及这些查询发往何处均未说明。",
           "**开源状态。**仓库带有 GPL-3.0 许可证文件，但其 README 称只包含截至 1.3.4 版的源代码，而使用条款禁止复制、修改和逆向工程当前版本的应用。",
-          "**其他平台。**官网提到“Mobile”和“Desktop”；找到的 Android 和 macOS 下载仅是 GitHub 上 2025 年 3 月的 1.3.0 版文件，第 2 版的 Mac 版本没有说明。"
+          "**其他平台。**官网提到“Mobile”和“Desktop”；找到的最新 Android 和 macOS 下载是 GitHub 上 2025 年 3 月的 1.3.0 版文件，第 2 版的 Mac 版本没有说明。"
         ]
       },
       "vsAlternatives": {
@@ -3423,7 +3423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Reins 有 Android 或 Windows 版本吗？",
-            "a": "App Store 当前版本面向 Apple 设备。GitHub Releases 中有 Android APK 和 macOS DMG，但它们是 2025 年 3 月的 1.3.0 版，且 README 称仓库只涵盖截至 1.3.4 的代码。"
+            "a": "App Store 当前版本面向 Apple 设备。找到的最新 Android 和 macOS 下载是 2025 年 3 月的 1.3.0 版（GitHub Releases 中的 APK 和 DMG），且 README 称仓库只涵盖截至 1.3.4 的代码。"
           },
           {
             "q": "Reins 能在手机上运行哪些模型？",
@@ -3435,7 +3435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "在美国以外，Reins Pro 多少钱？",
-            "a": "在 2026 年 12 月 19 日核查的 App Store 地区，月付、年付和买断价格依次为：德国 7,99 €、44,99 €、99,99 €；西班牙 5,99 €、34,99 €、99,99 €；法国 7,99 €、39,99 €、99,99 €；日本 ¥1,000、¥5,000、¥15,000；韩国 ₩8,800、₩44,000、₩149,000；巴西 R$ 19,90、R$ 119,90、R$ 599,90。美国为 $6.99、$39.99 和 $99.99。"
+            "a": "在 2026 年 12 月 19 日核查的 App Store 地区，月付、年付和买断价格依次为：德国 7,99 €、44,99 €、99,99 €；西班牙 5,99 €、34,99 €、99,99 €；法国 7,99 €、39,99 €、99,99 €；日本 ¥1,000、¥5,000、¥15,000；韩国 ₩8,800、₩44,000、₩149,000；巴西 R$ 19,90、R$ 119,90、R$ 599,90。美国为 $6.99、$39.99 和 $99.99；中国大陆为 ¥22、¥128 和 ¥698。"
           },
           {
             "q": "Reins 免费吗？有一次性买断吗？",
@@ -3443,7 +3443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "为什么 Reins 找不到我的 Ollama 或 LM Studio 服务器？",
-            "a": "常见原因是服务器只接受本机连接。请为 Ollama 设置 OLLAMA_HOST，或在 LM Studio 中开启 Serve on Local Network，填写电脑的局域网地址而不是 localhost，并确认手机在同一网络或 VPN 中。"
+            "a": "常见原因是服务器只接受本机连接。请为 Ollama 设置 OLLAMA_HOST，或在 LM Studio 中开启 Serve on Local Network，填写电脑的局域网地址而不是 localhost，并确认手机在同一网络或 VPN 中。Ollama 没有密码保护，开启后同一网络中的任何人都能使用；请只在可信网络中这样设置。"
           },
           {
             "q": "Reins 支持 Siri 和苹果快捷指令吗？",
@@ -3746,7 +3746,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**서버 모드는 컴퓨터가 휴대폰의 연결을 받아들여야 작동합니다.** 아래 단계는 Ollama와 LM Studio의 공식 문서를 따른 것이며, PromptQuorum이 Reins로 직접 해 보지는 않았습니다."
         ],
         "items": [
-          "**Ollama.** 기본 설정에서는 해당 컴퓨터 자체(127.0.0.1, 포트 11434)에서만 접속을 받습니다. [Ollama FAQ](https://docs.ollama.com/faq)에 따라 `OLLAMA_HOST` 변수를 `0.0.0.0:11434`로 설정하고 Ollama를 다시 시작합니다.",
+          "**Ollama.** 기본 설정에서는 해당 컴퓨터 자체(127.0.0.1, 포트 11434)에서만 접속을 받습니다. [Ollama FAQ](https://docs.ollama.com/faq)에 따라 `OLLAMA_HOST` 변수를 `0.0.0.0:11434`로 설정하고 Ollama를 다시 시작합니다. Ollama에는 비밀번호 보호가 없어 같은 네트워크의 누구나 사용할 수 있게 됩니다. 신뢰할 수 있는 네트워크에서만 설정하십시오.",
           "**LM Studio.** 서버 설정에서 [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)를 켭니다. LM Studio는 이때 인증을 켜도록 권장하며, Reins에는 API 키를 저장할 수 있습니다.",
           "**Reins에서.** `localhost`가 아니라 컴퓨터의 네트워크 주소와 포트를 입력하고, 휴대폰을 같은 네트워크에 둡니다.",
           "**집 밖에서.** 서버 포트를 인터넷에 열지 마십시오. Tailscale이나 WireGuard 같은 사설 VPN을 쓰면 본인 기기만 접속할 수 있습니다."
@@ -3802,7 +3802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Pro 기능.** 출처에는 Reins Pro가 무엇을 열어 주는지, 무료 버전이 무엇을 제한하는지 나와 있지 않습니다.",
           "**웹 검색.** 내장 검색의 뒤에 있는 서비스와 그 쿼리가 전송되는 곳은 기재되어 있지 않습니다.",
           "**오픈소스 여부.** 저장소에는 GPL-3.0 라이선스 파일이 있지만 README는 버전 1.3.4까지의 소스만 담고 있다고 밝히고, 이용 약관은 현재 앱의 복사, 수정, 리버스 엔지니어링을 금지합니다.",
-          "**다른 플랫폼.** 웹사이트는 “Mobile”과 “Desktop”을 언급하지만, 찾을 수 있었던 Android와 macOS 다운로드는 GitHub의 2025년 3월 버전 1.3.0 파일뿐이며 버전 2의 Mac 빌드는 설명되어 있지 않습니다."
+          "**다른 플랫폼.** 웹사이트는 “Mobile”과 “Desktop”을 언급하지만, 찾을 수 있었던 Android와 macOS 가장 최신 다운로드는 GitHub의 2025년 3월 버전 1.3.0 파일이며 버전 2의 Mac 빌드는 설명되어 있지 않습니다."
         ]
       },
       "vsAlternatives": {
@@ -3849,7 +3849,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Reins에 Android나 Windows 버전이 있나요?",
-            "a": "App Store의 현재 버전은 Apple 기기용입니다. GitHub Releases에는 Android APK와 macOS DMG가 있지만 2025년 3월의 버전 1.3.0이며, README는 저장소가 1.3.4까지의 코드만 다룬다고 밝힙니다."
+            "a": "App Store의 현재 버전은 Apple 기기용입니다. 찾을 수 있었던 가장 최신 Android와 macOS 다운로드는 2025년 3월의 버전 1.3.0(GitHub Releases의 APK와 DMG)이며, README는 저장소가 1.3.4까지의 코드만 다룬다고 밝힙니다."
           },
           {
             "q": "Reins는 휴대폰에서 어떤 모델을 실행할 수 있나요?",
@@ -3869,7 +3869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Reins가 제 Ollama나 LM Studio 서버를 찾지 못하는 이유는 무엇인가요?",
-            "a": "서버가 로컬 연결만 받는 경우가 흔한 원인입니다. Ollama는 OLLAMA_HOST를 설정하고 LM Studio는 Serve on Local Network를 켠 뒤, localhost 대신 컴퓨터의 네트워크 주소를 입력하고 휴대폰이 같은 네트워크나 VPN에 있는지 확인하십시오."
+            "a": "서버가 로컬 연결만 받는 경우가 흔한 원인입니다. Ollama는 OLLAMA_HOST를 설정하고 LM Studio는 Serve on Local Network를 켠 뒤, localhost 대신 컴퓨터의 네트워크 주소를 입력하고 휴대폰이 같은 네트워크나 VPN에 있는지 확인하십시오. Ollama에는 비밀번호 보호가 없어 같은 네트워크의 누구나 사용할 수 있게 됩니다. 신뢰할 수 있는 네트워크에서만 설정하십시오."
           },
           {
             "q": "Reins는 Siri와 Apple 단축어를 지원하나요?",

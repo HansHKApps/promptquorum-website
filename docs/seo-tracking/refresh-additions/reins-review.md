@@ -1,5 +1,6 @@
 
 ## 2026-12-19 (vs origin/main)
+- Reins iOS Review: Ollama and LM Studio Chat App for iPhone
 - Reins is a chat app for iPhone and iPad by the independent developer İbrahim Çetin that connects to your own Ollama, LM Studio or OpenAI-compatible server and, since version 2.3, can also run MLX models on the device. It is free to download, with paid Reins Pro plans. This review is based on the [Ap
 - Reins review: the iOS app for your Ollama or LM Studio server that also runs MLX models on iPhone and iPad. Free, with Pro plans; not tested.
 - Reins review: a chat client for a self-hosted Ollama or LM Studio setup, with on-device MLX models since v2.3. Free with Pro plans; what the sources confirm and what they do not.
@@ -11,7 +12,7 @@
 - The App Store lists English only
 - How to Connect Reins to Ollama or LM Studio
 - **Server mode only works once your computer accepts connections from the phone.** The steps below come from the Ollama and LM Studio documentation; PromptQuorum has not run them with Reins.
-- **Ollama.** By default it listens only on the computer itself (127.0.0.1, port 11434). Set the `OLLAMA_HOST` variable to `0.0.0.0:11434` and restart Ollama, as the [Ollama FAQ](https://docs.ollama.com/faq) describes.
+- **Ollama.** By default it listens only on the computer itself (127.0.0.1, port 11434). Set the `OLLAMA_HOST` variable to `0.0.0.0:11434` and restart Ollama, as the [Ollama FAQ](https://docs.ollama.com/faq) describes. Ollama has no password, so anyone on the same network can then use it; do this only
 - **LM Studio.** Turn on [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) in the server settings; LM Studio recommends enabling authentication when you do, and Reins can store an API key.
 - **In Reins.** Enter the computer's network address and port, not `localhost`, and keep the phone on the same network.
 - **Away from home.** Do not open the server port to the internet. A private VPN such as Tailscale or WireGuard keeps it reachable only for your own devices.
@@ -19,13 +20,15 @@
 - **More server types.** The version history names llama.cpp, vLLM and oMLX through the OpenAI-compatible connection and Docker Model Runner through the Ollama-compatible one.
 - **Chat view and statistics.** Version 2.4.1 shows thinking steps, tool calls and the answer as one reply; an earlier update added statistics such as tokens per second.
 - **Announced, not shipped.** The developer says MCP support is planned for a future update; version 2.4.1 notes do not include it.
+- **Other platforms.** The site speaks of \"Mobile\" and \"Desktop\"; the newest Android and macOS downloads found are version 1.3.0 files from March 2025 on GitHub, and the Mac build of version 2 is not described.
 - [Locally AI](/power-local-llm/locally-ai-review)
 - LM Studio's own mobile app; reaches your computer through LM Link
+- The current App Store line is for Apple devices. The newest Android and macOS downloads found are version 1.3.0 from March 2025 (an APK and a DMG on GitHub Releases), and the README says the repository covers code only up to 1.3.4.
 - On the App Store storefronts checked on 19 December 2026, monthly, yearly and lifetime were 7,99 €, 44,99 € and 99,99 € in Germany; 5,99 €, 34,99 € and 99,99 € in Spain; 7,99 €, 39,99 € and 99,99 € in France; ¥1,000, ¥5,000 and ¥15,000 in Japan; ₩8,800, ₩44,000 and ₩149,000 in South Korea; and R$ 19
 - Is Reins free, or is there a one-time purchase?
 - The download is free. Reins Pro is sold monthly, yearly or as a one-time lifetime purchase, which is $99.99 on the US storefront. The sources do not list which features need it.
 - Why does Reins not find my Ollama or LM Studio server?
-- A frequent cause is that the server only accepts local connections. Set OLLAMA_HOST for Ollama or turn on Serve on Local Network in LM Studio, enter the computer's network address rather than localhost, and check that the phone is on the same network or VPN.
+- A frequent cause is that the server only accepts local connections. Set OLLAMA_HOST for Ollama or turn on Serve on Local Network in LM Studio, enter the computer's network address rather than localhost, and check that the phone is on the same network or VPN. Ollama has no password, so anyone on the 
 - Does Reins work with Siri and Apple Shortcuts?
 - Yes, according to the developer: version 2.4.0 added Shortcuts actions, including Ask Reins, which you can start through Siri.
 - Is the Reins interface available in other languages?
@@ -48,7 +51,7 @@
 - Der App Store nennt nur Englisch
 - So verbinden Sie Reins mit Ollama oder LM Studio
 - **Der Server-Modus funktioniert erst, wenn Ihr Rechner Verbindungen vom Telefon annimmt.** Die Schritte stammen aus der Dokumentation von Ollama und LM Studio; PromptQuorum hat sie nicht mit Reins ausgeführt.
-- **Ollama.** Standardmäßig lauscht es nur auf dem Rechner selbst (127.0.0.1, Port 11434). Setzen Sie die Variable `OLLAMA_HOST` auf `0.0.0.0:11434` und starten Sie Ollama neu, wie in der [Ollama-FAQ](https://docs.ollama.com/faq) beschrieben.
+- **Ollama.** Standardmäßig lauscht es nur auf dem Rechner selbst (127.0.0.1, Port 11434). Setzen Sie die Variable `OLLAMA_HOST` auf `0.0.0.0:11434` und starten Sie Ollama neu, wie in der [Ollama-FAQ](https://docs.ollama.com/faq) beschrieben. Ollama hat keinen Passwortschutz, sodass dann jeder im selb
 - **LM Studio.** Aktivieren Sie in den Servereinstellungen [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network); LM Studio empfiehlt dabei eine Authentifizierung, und Reins kann einen API-Schlüssel speichern.
 - **In Reins.** Tragen Sie die Netzwerkadresse des Rechners mit Port ein, nicht `localhost`, und lassen Sie das Telefon im selben Netzwerk.
 - **Unterwegs.** Geben Sie den Server-Port nicht ins Internet frei. Ein privates VPN wie Tailscale oder WireGuard hält den Server nur für Ihre eigenen Geräte erreichbar.
@@ -56,13 +59,15 @@
 - **Weitere Servertypen.** Der Versionsverlauf nennt llama.cpp, vLLM und oMLX über die OpenAI-kompatible Verbindung sowie Docker Model Runner über die Ollama-kompatible.
 - **Chat-Ansicht und Statistik.** Version 2.4.1 zeigt Denkschritte, Tool-Aufrufe und Antwort als eine Nachricht; ein früheres Update brachte Werte wie Tokens pro Sekunde.
 - **Angekündigt, nicht enthalten.** Laut Entwickler ist MCP-Unterstützung für ein künftiges Update geplant; die Hinweise zu 2.4.1 enthalten sie nicht.
+- **Andere Plattformen.** Die Website spricht von „Mobile“ und „Desktop“; die neuesten gefundenen Android- und macOS-Downloads sind Dateien der Version 1.3.0 vom März 2025 auf GitHub, und die Mac-Version von Version 2 wird nicht beschrieben.
 - [Locally AI](/de/power-local-llm/locally-ai-review)
 - Die mobile App von LM Studio; erreicht Ihren Rechner über LM Link
+- Die aktuelle App-Store-Linie richtet sich an Apple-Geräte. Die neuesten gefundenen Android- und macOS-Downloads sind Version 1.3.0 vom März 2025 (APK und DMG unter GitHub Releases), und die README sagt, das Repository decke Code nur bis 1.3.4 ab.
 - In den am 19. Dezember 2026 geprüften App-Store-Ländern kosteten monatlich, jährlich und Lifetime in Deutschland 7,99 €, 44,99 € und 99,99 €; in Spanien 5,99 €, 34,99 € und 99,99 €; in Frankreich 7,99 €, 39,99 € und 99,99 €; in Japan 1.000 ¥, 5.000 ¥ und 15.000 ¥; in Südkorea 8.800 ₩, 44.000 ₩ und 1
 - Ist Reins kostenlos, oder gibt es einen Einmalkauf?
 - Der Download ist kostenlos. Reins Pro gibt es monatlich, jährlich oder als einmaligen Lifetime-Kauf, im deutschen Store für 99,99 €. Welche Funktionen Pro erfordern, nennen die Quellen nicht.
 - Warum findet Reins meinen Ollama- oder LM-Studio-Server nicht?
-- Häufig nimmt der Server nur lokale Verbindungen an. Setzen Sie bei Ollama OLLAMA_HOST oder aktivieren Sie in LM Studio Serve on Local Network, geben Sie die Netzwerkadresse des Rechners statt localhost ein und prüfen Sie, ob das Telefon im selben Netz oder VPN ist.
+- Häufig nimmt der Server nur lokale Verbindungen an. Setzen Sie bei Ollama OLLAMA_HOST oder aktivieren Sie in LM Studio Serve on Local Network, geben Sie die Netzwerkadresse des Rechners statt localhost ein und prüfen Sie, ob das Telefon im selben Netz oder VPN ist. Ollama hat keinen Passwortschutz, 
 - Funktioniert Reins mit Siri und Apple-Kurzbefehlen?
 - Laut Entwickler ja: Version 2.4.0 brachte Kurzbefehl-Aktionen, darunter „Ask Reins“, das sich über Siri starten lässt.
 - Gibt es die Reins-Oberfläche auf Deutsch?
@@ -85,7 +90,7 @@
 - La App Store solo indica inglés
 - Cómo conectar Reins con Ollama o LM Studio
 - **El modo servidor solo funciona cuando tu ordenador acepta conexiones del teléfono.** Los pasos proceden de la documentación de Ollama y LM Studio; PromptQuorum no los ha probado con Reins.
-- **Ollama.** De forma predeterminada solo escucha en el propio ordenador (127.0.0.1, puerto 11434). Pon la variable `OLLAMA_HOST` en `0.0.0.0:11434` y reinicia Ollama, como explican las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq).
+- **Ollama.** De forma predeterminada solo escucha en el propio ordenador (127.0.0.1, puerto 11434). Pon la variable `OLLAMA_HOST` en `0.0.0.0:11434` y reinicia Ollama, como explican las [preguntas frecuentes de Ollama](https://docs.ollama.com/faq). Ollama no tiene contraseña, así que cualquiera en la
 - **LM Studio.** Activa [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) en los ajustes del servidor; LM Studio recomienda exigir autenticación y Reins puede guardar una clave de API.
 - **En Reins.** Introduce la dirección de red del ordenador y el puerto, no `localhost`, y mantén el teléfono en la misma red.
 - **Fuera de casa.** No abras el puerto del servidor a internet. Una VPN privada como Tailscale o WireGuard lo deja accesible solo para tus dispositivos.
@@ -93,13 +98,15 @@
 - **Más tipos de servidor.** El historial de versiones menciona llama.cpp, vLLM y oMLX mediante la conexión compatible con OpenAI y Docker Model Runner mediante la compatible con Ollama.
 - **Vista del chat y estadísticas.** La versión 2.4.1 muestra razonamiento, llamadas a herramientas y respuesta como un único mensaje; una actualización anterior añadió datos como tokens por segundo.
 - **Anunciado, no incluido.** El desarrollador dice que la compatibilidad con MCP está prevista para una actualización futura; las notas de la 2.4.1 no la incluyen.
+- **Otras plataformas.** El sitio habla de «Mobile» y «Desktop»; las descargas de Android y macOS más recientes que se encontraron son archivos de la versión 1.3.0 de marzo de 2025 en GitHub, y la versión para Mac de la versión 2 no se describe.
 - [Locally AI](/es/power-local-llm/locally-ai-review)
 - App móvil de LM Studio; llega a tu ordenador mediante LM Link
+- La línea actual de la App Store es para dispositivos Apple. Las descargas de Android y macOS más recientes que se encontraron son de la versión 1.3.0 de marzo de 2025 (un APK y un DMG en GitHub Releases), y el README dice que el repositorio cubre el código solo hasta la 1.3.4.
 - En las tiendas de la App Store consultadas el 19 de diciembre de 2026, mensual, anual y de por vida costaban 7,99 €, 44,99 € y 99,99 € en Alemania; 5,99 €, 34,99 € y 99,99 € en España; 7,99 €, 39,99 € y 99,99 € en Francia; ¥1,000, ¥5,000 y ¥15,000 en Japón; ₩8,800, ₩44,000 y ₩149,000 en Corea del Su
 - ¿Reins es gratis o tiene un pago único?
 - La descarga es gratuita. Reins Pro se vende por mes, por año o como compra única de por vida, por 99,99 € en la tienda española. Las fuentes no indican qué funciones lo requieren.
 - ¿Por qué Reins no encuentra mi servidor Ollama o LM Studio?
-- Una causa habitual es que el servidor solo acepta conexiones locales. Define OLLAMA_HOST en Ollama o activa Serve on Local Network en LM Studio, escribe la dirección de red del ordenador en lugar de localhost y comprueba que el teléfono está en la misma red o VPN.
+- Una causa habitual es que el servidor solo acepta conexiones locales. Define OLLAMA_HOST en Ollama o activa Serve on Local Network en LM Studio, escribe la dirección de red del ordenador en lugar de localhost y comprueba que el teléfono está en la misma red o VPN. Ollama no tiene contraseña, así que
 - ¿Reins funciona con Siri y los Atajos de Apple?
 - Según el desarrollador, sí: la versión 2.4.0 añadió acciones para Atajos, entre ellas Ask Reins, que puedes iniciar con Siri.
 - ¿La interfaz de Reins está en español?
@@ -112,18 +119,21 @@
 - [Preguntas frecuentes de Ollama](https://docs.ollama.com/faq) — dirección de escucha y OLLAMA_HOST, comprobado el 19 de diciembre de 2026.
 - [LM Studio: Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — acceso en red y recomendación de autenticación, comprobado el 19 de diciembre de 2026.
 - [LM Studio: Locally con LM Link](https://lmstudio.ai/blog/locally-lm-link) — app móvil de LM Studio, comprobado el 19 de diciembre de 2026.
+- Reins : appli de chat iPhone pour Ollama et LM Studio
+- Reins : appli de chat iPhone pour Ollama et LM Studio
 - Reins est une appli de chat pour iPhone et iPad du développeur indépendant İbrahim Çetin qui se connecte à votre propre serveur Ollama, LM Studio ou compatible OpenAI et, depuis la version 2.3, peut aussi exécuter des modèles MLX sur l’appareil. Le téléchargement est gratuit, avec des formules payan
-- Test de Reins : un client de chat pour votre propre serveur Ollama ou LM Studio, avec des modèles MLX sur l’appareil depuis la v2.3. Gratuit avec formules Pro ; ce que les sources confirment ou non.
+- Reins : présentation de l’appli de chat iPhone et iPad pour votre serveur Ollama ou LM Studio, avec modèles MLX locaux. Formules Pro ; non testée.
+- Reins : présentation d’un client de chat pour votre propre serveur Ollama ou LM Studio, avec des modèles MLX sur l’appareil depuis la v2.3. Gratuit avec formules Pro ; ce que les sources confirment ou non.
 - **Reins (version 2.4.1, mise à jour le 19 décembre 2026) est une appli de chat iPhone et iPad pour votre serveur Ollama, LM Studio ou compatible OpenAI, qui exécute aussi des modèles MLX sur l’appareil.** Gratuite, formules Reins Pro facultatives.
 - Maintenance : la version 2.4.1 est sortie le 19 décembre 2026 et le dépôt GitHub a été mis à jour pour la dernière fois le 14 octobre 2026 ; aucun avertissement de projet délaissé ne s’applique.
-- Ce test s’appuie sur la fiche de l’App Store, le site web, la politique de confidentialité, les conditions d’utilisation et le dépôt GitHub du développeur, consultés le 19 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli ; la vitesse et la qualité des réponses ne sont donc 
+- Cette présentation s’appuie sur la fiche de l’App Store, le site web, la politique de confidentialité, les conditions d’utilisation et le dépôt GitHub du développeur, consultés le 19 décembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli ; la vitesse et la qualité des réponses ne
 - **Reins est un client de chat pour iPhone et iPad qui se connecte à un serveur Ollama, LM Studio ou autre serveur compatible OpenAI que vous hébergez et qui, depuis la version 2.3, peut aussi exécuter des modèles sur l’appareil.** L’App Store la présente comme « Reins: for Ollama & LM Studio » dans 
 - Version testée : 2.4.1, publiée le 19 décembre 2026 d’après l’App Store ; l’appli pèse 81,5 Mo avant tout téléchargement de modèle. La fiche indique aussi une compatibilité macOS et le README du dépôt cite le Mac, mais la fiche ne précise pas s’il s’agit d’une version Mac native. Les prix viennent d
 - Ce que disent les sources
 - L’App Store n’indique que l’anglais
 - Comment connecter Reins à Ollama ou LM Studio
 - **Le mode serveur ne fonctionne que si votre ordinateur accepte les connexions du téléphone.** Les étapes viennent de la documentation d’Ollama et de LM Studio ; PromptQuorum ne les a pas testées avec Reins.
-- **Ollama.** Par défaut, il n’écoute que sur l’ordinateur lui-même (127.0.0.1, port 11434). Réglez la variable `OLLAMA_HOST` sur `0.0.0.0:11434` puis redémarrez Ollama, comme l’explique la [FAQ d’Ollama](https://docs.ollama.com/faq).
+- **Ollama.** Par défaut, il n’écoute que sur l’ordinateur lui-même (127.0.0.1, port 11434). Réglez la variable `OLLAMA_HOST` sur `0.0.0.0:11434` puis redémarrez Ollama, comme l’explique la [FAQ d’Ollama](https://docs.ollama.com/faq). Ollama n’a pas de mot de passe : toute personne sur le même réseau 
 - **LM Studio.** Activez [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) dans les réglages du serveur ; LM Studio conseille alors d’exiger une authentification, et Reins peut enregistrer une clé d’API.
 - **Dans Reins.** Saisissez l’adresse réseau de l’ordinateur avec le port, pas `localhost`, et gardez le téléphone sur le même réseau.
 - **Hors de chez vous.** N’ouvrez pas le port du serveur sur internet. Un VPN privé comme Tailscale ou WireGuard le réserve à vos propres appareils.
@@ -131,13 +141,15 @@
 - **Autres types de serveurs.** L’historique des versions cite llama.cpp, vLLM et oMLX via la connexion compatible OpenAI, et Docker Model Runner via la connexion compatible Ollama.
 - **Affichage et statistiques.** La version 2.4.1 réunit réflexion, appels d’outils et réponse dans un seul message ; une mise à jour antérieure a ajouté des mesures comme les jetons par seconde.
 - **Annoncé, pas encore livré.** Le développeur dit prévoir la prise en charge de MCP dans une prochaine mise à jour ; les notes de la 2.4.1 ne l’incluent pas.
+- **Autres plateformes.** Le site parle de « Mobile » et « Desktop » ; les téléchargements Android et macOS les plus récents trouvés sont des fichiers de la version 1.3.0 de mars 2025 sur GitHub, et la version Mac de la version 2 n’est pas décrite.
 - [Locally AI](/fr/power-local-llm/locally-ai-review)
 - L’appli mobile de LM Studio ; rejoint votre ordinateur via LM Link
+- La branche actuelle de l’App Store vise les appareils Apple. Les téléchargements Android et macOS les plus récents trouvés sont en version 1.3.0 de mars 2025 (un APK et un DMG dans GitHub Releases), et le README dit que le dépôt ne couvre le code que jusqu’à la 1.3.4.
 - Dans les App Store consultés le 19 décembre 2026, mensuel, annuel et à vie coûtaient 7,99 €, 44,99 € et 99,99 € en Allemagne ; 5,99 €, 34,99 € et 99,99 € en Espagne ; 7,99 €, 39,99 € et 99,99 € en France ; 1 000 ¥, 5 000 ¥ et 15 000 ¥ au Japon ; 8 800 ₩, 44 000 ₩ et 149 000 ₩ en Corée du Sud ; et 19
 - Reins est-il gratuit ou propose-t-il un achat unique ?
 - Le téléchargement est gratuit. Reins Pro existe au mois, à l’année ou en achat unique à vie, à 99,99 € sur l’App Store français. Les sources ne disent pas quelles fonctions l’exigent.
 - Pourquoi Reins ne trouve-t-il pas mon serveur Ollama ou LM Studio ?
-- Souvent, le serveur n’accepte que les connexions locales. Définissez OLLAMA_HOST pour Ollama ou activez Serve on Local Network dans LM Studio, saisissez l’adresse réseau de l’ordinateur plutôt que localhost et vérifiez que le téléphone est sur le même réseau ou VPN.
+- Souvent, le serveur n’accepte que les connexions locales. Définissez OLLAMA_HOST pour Ollama ou activez Serve on Local Network dans LM Studio, saisissez l’adresse réseau de l’ordinateur plutôt que localhost et vérifiez que le téléphone est sur le même réseau ou VPN. Ollama n’a pas de mot de passe : 
 - Reins fonctionne-t-il avec Siri et les Raccourcis d’Apple ?
 - Oui, selon le développeur : la version 2.4.0 a ajouté des actions Raccourcis, dont Ask Reins, que l’on peut lancer avec Siri.
 - L’interface de Reins est-elle en français ?
@@ -150,6 +162,7 @@
 - [FAQ d’Ollama](https://docs.ollama.com/faq) — adresse d’écoute et OLLAMA_HOST, consultée le 19 décembre 2026.
 - [LM Studio : Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) — accès réseau et conseil d’authentification, consulté le 19 décembre 2026.
 - [LM Studio : Locally avec LM Link](https://lmstudio.ai/blog/locally-lm-link) — appli mobile de LM Studio, consultée le 19 décembre 2026.
+- [Meilleures applis LLM locales pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le comparatif auquel appartient cette présentation.
 - Reinsは、個人開発者のİbrahim Çetinが手がけるiPhone・iPad向けチャットアプリです。自分で運用するOllama、LM Studio、OpenAI互換サーバーに接続でき、バージョン2.3からは端末上でMLXモデルを実行することもできます。ダウンロードは無料で、有料のReins Proプランがあります。このレビューは[App Storeの掲載情報](https://apps.apple.com/app/id6739738501)、開発者の[公式サイト](https://getreins.app)、プライバシーポリシー、GitHubリポジトリに基づき、2026年12月19日に
 - Reinsレビュー：自分のOllamaやLM Studioサーバー向けのチャットクライアント。v2.3から端末上のMLXモデルにも対応。無料でProプランあり。情報源が確認していること、していないこと。
 - **Reins（バージョン2.4.1、2026年12月19日更新）は、自分で運用するOllama、LM Studio、OpenAI互換サーバーと通信し、端末上でMLXモデルも実行できるiPhone・iPad向けチャットアプリです。**ダウンロードは無料で、任意のReins Proプランがあります。開発者はログイン不要でデータ収集もないと説明しており、ここでの記述はすべてApp Storeの掲載情報、開発者の公式サイト、ポリシー文書に基づきます。
@@ -159,7 +172,7 @@
 - レビュー対象のバージョンは2.4.1で、App Storeによれば2026年12月19日に公開されました。モデルをダウンロードする前のアプリサイズは81.5 MBです。掲載情報にはmacOS対応も表示され、リポジトリのREADMEもMacに触れていますが、ネイティブのMac版かどうかは書かれていません。価格は日本のApp Storeのもので、国によって異なります。
 - ReinsをOllamaやLM Studioに接続する方法
 - **サーバーモードは、パソコン側がスマートフォンからの接続を受け付けて初めて使えます。**以下の手順はOllamaとLM Studioの公式ドキュメントに基づくもので、PromptQuorumはReinsで試していません。
-- **Ollama。**初期設定ではパソコン自身（127.0.0.1、ポート11434）からの接続しか受け付けません。[OllamaのFAQ](https://docs.ollama.com/faq)のとおり、環境変数`OLLAMA_HOST`を`0.0.0.0:11434`にして再起動します。
+- **Ollama。**初期設定ではパソコン自身（127.0.0.1、ポート11434）からの接続しか受け付けません。[OllamaのFAQ](https://docs.ollama.com/faq)のとおり、環境変数`OLLAMA_HOST`を`0.0.0.0:11434`にして再起動します。Ollamaにはパスワード認証がないため、同じネットワーク上の誰でも利用できるようになります。信頼できるネットワークでのみ設定してください。
 - **LM Studio。**サーバー設定で[Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)をオンにします。LM Studioはこの場合の認証有効化を推奨しており、ReinsにはAPIキーを登録できます。
 - **Reins側。**`localhost`ではなくパソコンのネットワークアドレスとポートを入力し、スマートフォンを同じネットワークに接続します。
 - **外出先から使う場合。**サーバーのポートをインターネットに公開しないでください。TailscaleやWireGuardなどのプライベートVPNなら、自分の端末だけがアクセスできます。
@@ -167,12 +180,14 @@
 - **その他のサーバー。**バージョン履歴には、OpenAI互換接続でのllama.cpp、vLLM、oMLXと、Ollama互換接続でのDocker Model Runnerが挙げられています。
 - **チャット画面と統計。**バージョン2.4.1では思考、ツール呼び出し、回答が1つの返信にまとまります。以前の更新で1秒あたりのトークン数などの表示が追加されました。
 - **予告のみで未搭載。**開発者は今後の更新でMCPに対応する予定としていますが、2.4.1の更新情報には含まれていません。
+- **他のプラットフォーム。**公式サイトは「Mobile」と「Desktop」に触れていますが、見つかったなかで最新のAndroid版とmacOS版のダウンロードは、2025年3月のバージョン1.3.0のGitHub上のファイルで、バージョン2のMac版の説明はありません。
 - [Locally AI](/ja/power-local-llm/locally-ai-review)
 - LM Studio公式のモバイルアプリ。LM Linkでパソコンに接続
+- App Storeの現行版はAppleデバイス向けです。見つかったなかで最新のAndroid版とmacOS版は2025年3月のバージョン1.3.0（GitHub ReleasesのAPKとDMG）で、READMEはリポジトリのコードが1.3.4までだと述べています。
 - 2026年12月19日に確認したApp Storeでは、月額・年額・買い切りの順に、ドイツは7,99 €・44,99 €・99,99 €、スペインは5,99 €・34,99 €・99,99 €、フランスは7,99 €・39,99 €・99,99 €、日本は¥1,000・¥5,000・¥15,000、韓国は₩8,800・₩44,000・₩149,000、ブラジルはR$ 19,90・R$ 119,90・R$ 599,90でした。米国は$6.99・$39.99・$99.99です。
 - ダウンロードは無料です。Reins Proは月額、年額、買い切りがあり、日本のApp Storeでの買い切りは¥15,000です。どの機能にProが必要かは情報源に記載がありません。
 - ReinsがOllamaやLM Studioのサーバーを見つけられないのはなぜですか。
-- サーバーがローカル接続しか受け付けていないことがよくある原因です。OllamaはOLLAMA_HOSTを設定し、LM StudioはServe on Local Networkをオンにして、localhostではなくパソコンのアドレスを入力し、同じネットワークかVPNにあるか確認してください。
+- サーバーがローカル接続しか受け付けていないことがよくある原因です。OllamaはOLLAMA_HOSTを設定し、LM StudioはServe on Local Networkをオンにして、localhostではなくパソコンのアドレスを入力し、同じネットワークかVPNにあるか確認してください。Ollamaにはパスワード認証がないため、同じネットワーク上の誰でも利用できるようになります。信頼できるネットワークでのみ設定してください。
 - ReinsはSiriやAppleのショートカットに対応していますか。
 - 開発者によれば対応しています。バージョン2.4.0でショートカットのアクションが追加され、「Ask Reins」はSiriから呼び出せます。
 - App Storeに記載されているアプリの言語は英語のみです。これはメニューやボタンの話で、回答の言語は使うモデルによります。
@@ -193,7 +208,7 @@
 - A App Store indica apenas inglês
 - Como conectar o Reins ao Ollama ou ao LM Studio
 - **O modo servidor só funciona quando o seu computador aceita conexões do celular.** Os passos vêm da documentação do Ollama e do LM Studio; a PromptQuorum não os testou com o Reins.
-- **Ollama.** Por padrão, ele só escuta no próprio computador (127.0.0.1, porta 11434). Defina a variável `OLLAMA_HOST` como `0.0.0.0:11434` e reinicie o Ollama, conforme as [perguntas frequentes do Ollama](https://docs.ollama.com/faq).
+- **Ollama.** Por padrão, ele só escuta no próprio computador (127.0.0.1, porta 11434). Defina a variável `OLLAMA_HOST` como `0.0.0.0:11434` e reinicie o Ollama, conforme as [perguntas frequentes do Ollama](https://docs.ollama.com/faq). O Ollama não tem senha, então qualquer pessoa na mesma rede poder
 - **LM Studio.** Ative [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) nas configurações do servidor; o LM Studio recomenda exigir autenticação, e o Reins pode guardar uma chave de API.
 - **No Reins.** Informe o endereço de rede do computador e a porta, não `localhost`, e mantenha o celular na mesma rede.
 - **Fora de casa.** Não exponha a porta do servidor à internet. Uma VPN privada, como Tailscale ou WireGuard, mantém o acesso só para os seus aparelhos.
@@ -201,13 +216,15 @@
 - **Mais tipos de servidor.** O histórico de versões cita llama.cpp, vLLM e oMLX pela conexão compatível com OpenAI e o Docker Model Runner pela conexão compatível com Ollama.
 - **Tela do chat e estatísticas.** A versão 2.4.1 mostra raciocínio, chamadas de ferramentas e resposta como uma só mensagem; uma atualização anterior trouxe dados como tokens por segundo.
 - **Anunciado, ainda não lançado.** O desenvolvedor diz que o suporte a MCP está previsto para uma atualização futura; as notas da 2.4.1 não o incluem.
+- **Outras plataformas.** O site fala em “Mobile” e “Desktop”; os downloads de Android e macOS mais recentes encontrados são arquivos da versão 1.3.0 de março de 2025 no GitHub, e a versão para Mac da versão 2 não é descrita.
 - [Locally AI](/pt/power-local-llm/locally-ai-review)
 - App móvel do LM Studio; acessa o seu computador pelo LM Link
+- A linha atual da App Store é para aparelhos Apple. Os downloads de Android e macOS mais recentes encontrados são da versão 1.3.0 de março de 2025 (um APK e um DMG no GitHub Releases), e o README diz que o repositório cobre o código apenas até a 1.3.4.
 - Nas lojas da App Store verificadas em 19 de dezembro de 2026, mensal, anual e vitalício custavam 7,99 €, 44,99 € e 99,99 € na Alemanha; 5,99 €, 34,99 € e 99,99 € na Espanha; 7,99 €, 39,99 € e 99,99 € na França; ¥1.000, ¥5.000 e ¥15.000 no Japão; ₩8.800, ₩44.000 e ₩149.000 na Coreia do Sul; e R$ 19,9
 - O Reins é grátis ou tem pagamento único?
 - O download é gratuito. O Reins Pro é vendido por mês, por ano ou em compra única vitalícia, por R$ 599,90 na App Store brasileira. As fontes não informam quais recursos exigem o Pro.
 - Por que o Reins não encontra o meu servidor Ollama ou LM Studio?
-- Uma causa comum é o servidor aceitar só conexões locais. Defina OLLAMA_HOST no Ollama ou ative Serve on Local Network no LM Studio, digite o endereço de rede do computador em vez de localhost e confira se o celular está na mesma rede ou VPN.
+- Uma causa comum é o servidor aceitar só conexões locais. Defina OLLAMA_HOST no Ollama ou ative Serve on Local Network no LM Studio, digite o endereço de rede do computador em vez de localhost e confira se o celular está na mesma rede ou VPN. O Ollama não tem senha, então qualquer pessoa na mesma red
 - O Reins funciona com a Siri e os Atalhos da Apple?
 - Segundo o desenvolvedor, sim: a versão 2.4.0 adicionou ações para Atalhos, entre elas Ask Reins, que pode ser iniciada pela Siri.
 - A interface do Reins está em português?
@@ -230,7 +247,7 @@
 - يذكر App Store الإنجليزية فقط
 - كيف تربط Reins بخادم Ollama أو LM Studio
 - **لا يعمل وضع الخادم إلا عندما يقبل حاسوبك الاتصال من الهاتف.** الخطوات أدناه من وثائق Ollama وLM Studio؛ ولم تجرّبها PromptQuorum مع Reins.
-- **Ollama.** يستمع افتراضيًا على الحاسوب نفسه فقط (127.0.0.1، المنفذ 11434). اضبط المتغير `OLLAMA_HOST` على `0.0.0.0:11434` ثم أعد تشغيل Ollama كما توضّح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq).
+- **Ollama.** يستمع افتراضيًا على الحاسوب نفسه فقط (127.0.0.1، المنفذ 11434). اضبط المتغير `OLLAMA_HOST` على `0.0.0.0:11434` ثم أعد تشغيل Ollama كما توضّح [الأسئلة الشائعة لـ Ollama](https://docs.ollama.com/faq). لا يملك Ollama كلمة مرور، لذا يستطيع أي شخص على الشبكة نفسها استخدامه حينئذ؛ افعل ذلك على
 - **LM Studio.** فعّل [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network) في إعدادات الخادم؛ ويوصي LM Studio بتفعيل المصادقة حينئذ، ويستطيع Reins حفظ مفتاح API.
 - **في Reins.** أدخل عنوان الحاسوب على الشبكة مع المنفذ، لا `localhost`، وأبقِ الهاتف على الشبكة نفسها.
 - **خارج المنزل.** لا تفتح منفذ الخادم على الإنترنت. شبكة VPN خاصة مثل Tailscale أو WireGuard تجعل الوصول إليه مقتصرًا على أجهزتك.
@@ -238,13 +255,15 @@
 - **أنواع خوادم أكثر.** يذكر سجل الإصدارات llama.cpp وvLLM وoMLX عبر الاتصال المتوافق مع OpenAI، وDocker Model Runner عبر الاتصال المتوافق مع Ollama.
 - **عرض المحادثة والإحصاءات.** يعرض الإصدار 2.4.1 التفكير واستدعاءات الأدوات والإجابة في رد واحد؛ وأضاف تحديث سابق بيانات مثل عدد الرموز في الثانية.
 - **مُعلن ولم يصدر بعد.** يقول المطوّر إن دعم MCP مخطط لتحديث لاحق؛ ولا تتضمنه ملاحظات الإصدار 2.4.1.
+- **منصات أخرى.** يذكر الموقع “Mobile” و“Desktop”؛ وأحدث ما وجدناه من تنزيلات Android وmacOS هو ملفات الإصدار 1.3.0 من مارس 2025 على GitHub، ولا توصف نسخة Mac للإصدار 2.
 - [Locally AI](/ar/power-local-llm/locally-ai-review)
 - تطبيق LM Studio للهواتف؛ يصل إلى حاسوبك عبر LM Link
+- الخط الحالي في App Store لأجهزة Apple. أحدث ما وجدناه من تنزيلات Android وmacOS هو الإصدار 1.3.0 من مارس 2025 (ملف APK وملف DMG في إصدارات GitHub)، ويقول README إن المستودع يغطي الشيفرة حتى 1.3.4 فقط.
 - في متاجر App Store التي روجعت في 19 ديسمبر 2026، كانت أسعار الشهري والسنوي ومدى الحياة على الترتيب: ألمانيا 7,99 € و44,99 € و99,99 €؛ إسبانيا 5,99 € و34,99 € و99,99 €؛ فرنسا 7,99 € و39,99 € و99,99 €؛ اليابان ¥1,000 و¥5,000 و¥15,000؛ كوريا الجنوبية ₩8,800 و₩44,000 و₩149,000؛ البرازيل R$ 19,90 وR$ 119
 - هل Reins مجاني، وهل يوجد شراء لمرة واحدة؟
 - التنزيل مجاني. يُباع Reins Pro شهريًا أو سنويًا أو بشراء لمرة واحدة مدى الحياة بسعر $99.99 في المتجر الأمريكي. ولا تذكر المصادر أي الميزات تتطلبه.
 - لماذا لا يجد Reins خادم Ollama أو LM Studio الخاص بي؟
-- من الأسباب الشائعة أن الخادم يقبل الاتصالات المحلية فقط. اضبط OLLAMA_HOST في Ollama أو فعّل Serve on Local Network في LM Studio، وأدخل عنوان الحاسوب على الشبكة بدل localhost، وتأكد من أن الهاتف على الشبكة أو VPN نفسها.
+- من الأسباب الشائعة أن الخادم يقبل الاتصالات المحلية فقط. اضبط OLLAMA_HOST في Ollama أو فعّل Serve on Local Network في LM Studio، وأدخل عنوان الحاسوب على الشبكة بدل localhost، وتأكد من أن الهاتف على الشبكة أو VPN نفسها. لا يملك Ollama كلمة مرور، لذا يستطيع أي شخص على الشبكة نفسها استخدامه حينئذ؛ افعل
 - هل يعمل Reins مع Siri واختصارات Apple؟
 - نعم بحسب المطوّر: أضاف الإصدار 2.4.0 إجراءات للاختصارات منها Ask Reins التي يمكن تشغيلها عبر Siri.
 - هل واجهة Reins متاحة بالعربية؟
@@ -266,7 +285,7 @@
 - 评测版本：2.4.1，据 App Store 于 2026 年 12 月 19 日发布；下载任何模型前应用大小为 81.5 MB。页面还显示支持 macOS，仓库 README 也提到 Mac，但页面没有说明是否为原生 Mac 版本。价格取自美国区，各国家和地区有所不同。
 - 如何把 Reins 连接到 Ollama 或 LM Studio
 - **只有当电脑接受来自手机的连接时，服务器模式才能使用。**以下步骤依据 Ollama 和 LM Studio 的官方文档，PromptQuorum 未用 Reins 实际操作。
-- **Ollama。**默认只监听本机（127.0.0.1，端口 11434）。按照 [Ollama 常见问题](https://docs.ollama.com/faq)把环境变量 `OLLAMA_HOST` 设为 `0.0.0.0:11434`，然后重启 Ollama。
+- **Ollama。**默认只监听本机（127.0.0.1，端口 11434）。按照 [Ollama 常见问题](https://docs.ollama.com/faq)把环境变量 `OLLAMA_HOST` 设为 `0.0.0.0:11434`，然后重启 Ollama。Ollama 没有密码保护，开启后同一网络中的任何人都能使用；请只在可信网络中这样设置。
 - **LM Studio。**在服务器设置中开启 [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)；LM Studio 建议同时启用身份验证，Reins 可以保存 API 密钥。
 - **在 Reins 中。**填写电脑的局域网地址和端口，而不是 `localhost`，并让手机处于同一网络。
 - **在外使用。**不要把服务器端口暴露到公网。Tailscale 或 WireGuard 等私有 VPN 能让服务器只对你自己的设备开放。
@@ -274,12 +293,14 @@
 - **更多服务器类型。**版本记录提到可通过兼容 OpenAI 的连接使用 llama.cpp、vLLM、oMLX，通过兼容 Ollama 的连接使用 Docker Model Runner。
 - **聊天界面与统计。**2.4.1 版把思考过程、工具调用和回答合并为一条回复；此前的更新还加入了每秒 token 数等统计。
 - **已预告、尚未发布。**开发者称计划在后续更新中支持 MCP；2.4.1 的更新说明中不包含此功能。
+- **其他平台。**官网提到“Mobile”和“Desktop”；找到的最新 Android 和 macOS 下载是 GitHub 上 2025 年 3 月的 1.3.0 版文件，第 2 版的 Mac 版本没有说明。
 - [Locally AI](/zh/power-local-llm/locally-ai-review)
 - LM Studio 的官方移动应用，通过 LM Link 连接电脑
-- 在 2026 年 12 月 19 日核查的 App Store 地区，月付、年付和买断价格依次为：德国 7,99 €、44,99 €、99,99 €；西班牙 5,99 €、34,99 €、99,99 €；法国 7,99 €、39,99 €、99,99 €；日本 ¥1,000、¥5,000、¥15,000；韩国 ₩8,800、₩44,000、₩149,000；巴西 R$ 19,90、R$ 119,90、R$ 599,90。美国为 $6.99、$39.99 和 $99.99。
+- App Store 当前版本面向 Apple 设备。找到的最新 Android 和 macOS 下载是 2025 年 3 月的 1.3.0 版（GitHub Releases 中的 APK 和 DMG），且 README 称仓库只涵盖截至 1.3.4 的代码。
+- 在 2026 年 12 月 19 日核查的 App Store 地区，月付、年付和买断价格依次为：德国 7,99 €、44,99 €、99,99 €；西班牙 5,99 €、34,99 €、99,99 €；法国 7,99 €、39,99 €、99,99 €；日本 ¥1,000、¥5,000、¥15,000；韩国 ₩8,800、₩44,000、₩149,000；巴西 R$ 19,90、R$ 119,90、R$ 599,90。美国为 $6.99、$39.99 和 $99.99；中国大陆为 ¥22、¥128 和 ¥698。
 - 下载免费。Reins Pro 有月付、年付和一次性买断三种，美国区买断价为 $99.99。资料没有说明哪些功能需要 Pro。
 - 为什么 Reins 找不到我的 Ollama 或 LM Studio 服务器？
-- 常见原因是服务器只接受本机连接。请为 Ollama 设置 OLLAMA_HOST，或在 LM Studio 中开启 Serve on Local Network，填写电脑的局域网地址而不是 localhost，并确认手机在同一网络或 VPN 中。
+- 常见原因是服务器只接受本机连接。请为 Ollama 设置 OLLAMA_HOST，或在 LM Studio 中开启 Serve on Local Network，填写电脑的局域网地址而不是 localhost，并确认手机在同一网络或 VPN 中。Ollama 没有密码保护，开启后同一网络中的任何人都能使用；请只在可信网络中这样设置。
 - 据开发者称支持：2.4.0 版加入了快捷指令操作，其中 Ask Reins 可通过 Siri 启动。
 - App Store 列出的应用语言只有英语。这指的是菜单和按钮；回答使用什么语言取决于你所用的模型。
 - [App Store 上的 Reins](https://apps.apple.com/app/id6739738501) — 描述、版本历史、系统要求以及各地区应用内购买价格，核查于 2026 年 12 月 19 日。
@@ -299,7 +320,7 @@
 - 리뷰한 버전은 2.4.1으로 App Store에 따르면 2026년 12월 19일에 출시되었으며, 모델을 내려받기 전 앱 크기는 81.5 MB입니다. 페이지에는 macOS 호환도 표시되고 저장소 README도 Mac을 언급하지만, 네이티브 Mac 버전인지는 나와 있지 않습니다. 가격은 한국 스토어 기준이며 국가마다 다릅니다.
 - Reins를 Ollama 또는 LM Studio에 연결하는 방법
 - **서버 모드는 컴퓨터가 휴대폰의 연결을 받아들여야 작동합니다.** 아래 단계는 Ollama와 LM Studio의 공식 문서를 따른 것이며, PromptQuorum이 Reins로 직접 해 보지는 않았습니다.
-- **Ollama.** 기본 설정에서는 해당 컴퓨터 자체(127.0.0.1, 포트 11434)에서만 접속을 받습니다. [Ollama FAQ](https://docs.ollama.com/faq)에 따라 `OLLAMA_HOST` 변수를 `0.0.0.0:11434`로 설정하고 Ollama를 다시 시작합니다.
+- **Ollama.** 기본 설정에서는 해당 컴퓨터 자체(127.0.0.1, 포트 11434)에서만 접속을 받습니다. [Ollama FAQ](https://docs.ollama.com/faq)에 따라 `OLLAMA_HOST` 변수를 `0.0.0.0:11434`로 설정하고 Ollama를 다시 시작합니다. Ollama에는 비밀번호 보호가 없어 같은 네트워크의 누구나 사용할 수 있게 됩니다. 신뢰할 수 있는 네트워크에서만 설정하십시오.
 - **LM Studio.** 서버 설정에서 [Serve on Local Network](https://lmstudio.ai/docs/developer/core/server/serve-on-network)를 켭니다. LM Studio는 이때 인증을 켜도록 권장하며, Reins에는 API 키를 저장할 수 있습니다.
 - **Reins에서.** `localhost`가 아니라 컴퓨터의 네트워크 주소와 포트를 입력하고, 휴대폰을 같은 네트워크에 둡니다.
 - **집 밖에서.** 서버 포트를 인터넷에 열지 마십시오. Tailscale이나 WireGuard 같은 사설 VPN을 쓰면 본인 기기만 접속할 수 있습니다.
@@ -307,13 +328,15 @@
 - **더 많은 서버 유형.** 버전 기록에는 OpenAI 호환 연결을 통한 llama.cpp, vLLM, oMLX와 Ollama 호환 연결을 통한 Docker Model Runner가 언급됩니다.
 - **채팅 화면과 통계.** 버전 2.4.1은 사고 과정, 도구 호출, 답변을 하나의 응답으로 보여 주며, 이전 업데이트에서 초당 토큰 수 같은 통계가 추가되었습니다.
 - **예고만 된 기능.** 개발자는 MCP 지원을 향후 업데이트에 넣을 계획이라고 밝혔으며, 2.4.1 업데이트 노트에는 없습니다.
+- **다른 플랫폼.** 웹사이트는 “Mobile”과 “Desktop”을 언급하지만, 찾을 수 있었던 Android와 macOS 가장 최신 다운로드는 GitHub의 2025년 3월 버전 1.3.0 파일이며 버전 2의 Mac 빌드는 설명되어 있지 않습니다.
 - [Locally AI](/ko/power-local-llm/locally-ai-review)
 - LM Studio의 모바일 앱으로, LM Link로 컴퓨터에 연결
+- App Store의 현재 버전은 Apple 기기용입니다. 찾을 수 있었던 가장 최신 Android와 macOS 다운로드는 2025년 3월의 버전 1.3.0(GitHub Releases의 APK와 DMG)이며, README는 저장소가 1.3.4까지의 코드만 다룬다고 밝힙니다.
 - 2026년 12월 19일에 확인한 App Store에서 월간·연간·평생 가격은 독일 7,99 €·44,99 €·99,99 €, 스페인 5,99 €·34,99 €·99,99 €, 프랑스 7,99 €·39,99 €·99,99 €, 일본 ¥1,000·¥5,000·¥15,000, 한국 ₩8,800·₩44,000·₩149,000, 브라질 R$ 19,90·R$ 119,90·R$ 599,90이었습니다. 미국은 $6.99·$39.99·$99.99입니다.
 - Reins는 무료인가요? 평생 이용 결제가 있나요?
 - 다운로드는 무료입니다. Reins Pro는 월간, 연간, 그리고 한 번만 결제하는 평생 요금제로 판매되며 한국 스토어의 평생 가격은 ₩149,000입니다. 어떤 기능에 Pro가 필요한지는 출처에 나와 있지 않습니다.
 - Reins가 제 Ollama나 LM Studio 서버를 찾지 못하는 이유는 무엇인가요?
-- 서버가 로컬 연결만 받는 경우가 흔한 원인입니다. Ollama는 OLLAMA_HOST를 설정하고 LM Studio는 Serve on Local Network를 켠 뒤, localhost 대신 컴퓨터의 네트워크 주소를 입력하고 휴대폰이 같은 네트워크나 VPN에 있는지 확인하십시오.
+- 서버가 로컬 연결만 받는 경우가 흔한 원인입니다. Ollama는 OLLAMA_HOST를 설정하고 LM Studio는 Serve on Local Network를 켠 뒤, localhost 대신 컴퓨터의 네트워크 주소를 입력하고 휴대폰이 같은 네트워크나 VPN에 있는지 확인하십시오. Ollama에는 비밀번호 보호가 없어 같은 네트워크의 누구나 사용할 수 있게 됩니다. 신뢰할 수 있는 네트워크에서만 설정하십시오.
 - Reins는 Siri와 Apple 단축어를 지원하나요?
 - 개발자에 따르면 지원합니다. 버전 2.4.0에서 단축어 동작이 추가되었고, Ask Reins는 Siri로 시작할 수 있습니다.
 - App Store에 표시된 앱 언어는 영어뿐입니다. 이는 메뉴와 버튼에 해당하며, 답변의 언어는 사용하는 모델에 달려 있습니다.
