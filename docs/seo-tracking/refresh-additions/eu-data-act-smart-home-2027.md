@@ -1,0 +1,313 @@
+
+## 2026-12-19 (vs origin/main)
+- EU Data Act: Smart Home Rights Guide for Owners (2026)
+- The EU Data Act (Regulation (EU) 2023/2854) gives users of connected devices rights to access and share the data their devices generate (Chapter II), alongside GDPR's rules on personal data. Its main obligations have applied since 12 September 2025, and the European Commission names smart-home devic
+- EU Data Act for smart home owners: get your device data, share it with a third party, what is excluded, how to ask and what it means for Home Assistant.
+- **Under the EU Data Act you can access your connected devices' data and have it shared with a third party you choose.** The right has applied since 12 September 2025; small makers are generally exempt.
+- Since 12 September 2025, the EU Data Act has let users of connected devices access the data those devices generate and have it passed to a third party they choose, for example a competing energy-management service instead of only the manufacturer's own. The right covers data that is readily availabl
+- In force since 12 September 2025; the Commission names smart-home devices as connected products (small makers are generally exempt)
+- Main obligations have applied since 12 September 2025; the European Commission lists smart-home devices as examples of \"connected products\", alongside connected cars and health monitors
+- The right has limits: micro and small manufacturers are generally exempt, and trade secrets, security rules, inferred data and content can restrict what you get
+- Where you are also the data subject, the Data Act adds to your GDPR rights of access and portability (Articles 15 and 20); if the two conflict, data-protection law prevails (Article 1(5)).
+- **Connected products placed on the EU market after 12 September 2026 must be designed so their data is accessible to the user by default: easily, securely, free of charge, in a structured, machine-readable format and, where relevant and technically feasible, directly (Article 3(1)).**
+- Changes to the Data Act proposed in the Digital Omnibus are not law: on 19 December 2026 the European Parliament's [procedure file](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) still showed a committee decision pending.
+- What the Right Does Not Cover
+- **The Data Act does not hand you everything a device or its maker knows: it covers data that the data holder can obtain without disproportionate effort, with several exceptions.**
+- Micro and small manufacturers: the Chapter II duties generally do not apply to products of micro or small enterprises, unless they are linked to larger firms or made under subcontract. Some medium-sized enterprises get a one-year grace period (Article 7(1)).
+- Inferred or derived data, such as insights produced by proprietary algorithms, is outside the scope (recital 15).
+- Content such as video, audio or films you record, play or transmit is generally not covered (recital 16).
+- Data holders can restrict sharing to protect product security (Article 4(2)) and can protect trade secrets, in exceptional cases by refusing specific data (Article 4(6)-(8)).
+- You may not use the data to build a competing device (Article 4(10)), and companies designated as gatekeepers under the Digital Markets Act cannot receive it (Article 5(3)).
+- Personal data about other people, for example guests in your home, is shared only with a valid GDPR legal basis (Articles 4(12) and 5(7)).
+- **Start with the maker's app, website or privacy settings; if you cannot get the data there, send the data holder a request, electronically where that is possible (Article 4(1)).**
+- You can ask if you own, rent or lease the device, including as a second-hand owner (Article 2(12)). The data holder may not ask for more information than needed to check that (Article 4(5)).
+- Say which device you mean, which data you want and, if it should go to someone else, which third party (Article 5(1)). Access and sharing are free of charge to you.
+- Before buying, ask what data the product produces, where it is stored and how you get it; sellers and service providers must tell you (Article 3(2)-(3)).
+- If a request is refused or ignored, you can complain to the competent authority in your EU country (Articles 37 and 38), use a certified dispute settlement body (Article 10) or go to court.
+- Main obligations have applied since 12 September 2025 (per the European Commission's own Data Act pages). One related step is still ahead: from 12 January 2027, providers of cloud and other data-processing services may no longer charge switching fees (Article 29).
+- It can apply to companies outside the EU: the Data Act covers makers of connected products placed on the EU market and providers of related services, wherever they are established (Article 1(3)). The user rights are for users in the EU. A company based in Japan, Korea, the US or elsewhere that sells
+- Can I force my smart thermostat maker to share my data with a competitor?
+- In principle yes. Since 12 September 2025 you can ask the data holder to pass readily available device data to a third party you choose, including a competing energy service (Article 5). The third party may not use it to build a competing device, gatekeeper companies under the Digital Markets Act ca
+- What changed on 12 September 2026?
+- Connected products placed on the EU market after that date must be designed so users can access the data they generate by default, directly where relevant and technically feasible (Article 3(1)). Products sold earlier fall under the access-on-request rights that have applied since 12 September 2025.
+- Are smart kitchen appliances covered by the Data Act?
+- Usually, if they are connected products: the Regulation refers to home equipment and consumer goods (recital 14), and a fridge, washing machine or coffee machine that collects usage data and can transmit it can qualify. Products of micro and small manufacturers are generally exempt, and inferred dat
+- [Regulation (EU) 2023/2854 (Data Act), official text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)
+- [European Commission: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)
+- [European Parliament: Digital Omnibus procedure file 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))
+- What the EU Data Act gives smart home owners: access to device data, sharing with third parties, limits and how to ask.
+- EU Data Act im Smart Home: deine Datenrechte (2026)
+- Der EU Data Act (Verordnung (EU) 2023/2854) gibt Nutzern vernetzter Geräte in Kapitel II das Recht, auf die erzeugten Daten zuzugreifen und sie weitergeben zu lassen, neben den Regeln der DSGVO zu personenbezogenen Daten. Die Hauptpflichten gelten seit dem 12. September 2025, und die Europäische Kom
+- EU Data Act und Datenschutz im Smart Home: Gerätedaten auch von Küchengeräten abrufen und an Dritte weitergeben, Ausnahmen, Antrag und Beschwerde.
+- **Mit dem EU Data Act kannst du Daten vernetzter Geräte abrufen und an Dritte deiner Wahl weitergeben lassen.** Das gilt seit dem 12. September 2025; kleine Hersteller sind meist ausgenommen.
+- Seit dem 12. September 2025 können Nutzer vernetzter Geräte nach dem EU Data Act auf die erzeugten Daten zugreifen und sie an einen Dritten ihrer Wahl weitergeben lassen, etwa an einen konkurrierenden Energiedienst statt nur an den des Herstellers. Das Recht erfasst Daten, die beim Dateninhaber ohne
+- In Kraft seit dem 12. September 2025; die Kommission nennt Smart-Home-Geräte als vernetzte Produkte (kleine Hersteller sind grundsätzlich ausgenommen)
+- Die Hauptpflichten gelten seit dem 12. September 2025; die Europäische Kommission führt Smart-Home-Geräte neben vernetzten Autos und Gesundheitsmonitoren als Beispiele für „vernetzte Produkte\" auf
+- Das Recht hat Grenzen: Kleinst- und Kleinunternehmen sind grundsätzlich ausgenommen, und Geschäftsgeheimnisse, Sicherheitsvorgaben, abgeleitete Daten und Inhalte können einschränken, was du bekommst
+- Bist du zugleich betroffene Person, ergänzt der Data Act deine Auskunfts- und Portabilitätsrechte aus der DSGVO (Artikel 15 und 20); bei Konflikten hat das Datenschutzrecht Vorrang (Artikel 1 Absatz 5).
+- **Vernetzte Produkte, die nach dem 12. September 2026 in der EU in Verkehr gebracht werden, müssen so konzipiert sein, dass ihre Daten für den Nutzer standardmäßig zugänglich sind: einfach, sicher, kostenlos, strukturiert und maschinenlesbar sowie, soweit relevant und technisch machbar, direkt (Arti
+- Die im Digital Omnibus vorgeschlagenen Änderungen am Data Act sind kein geltendes Recht: Mit Stand 19. Dezember 2026 weist die [Verfahrensakte](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) des Europäischen Parlaments noch eine ausstehende Ausschussentscheidung aus
+- Was das Recht nicht abdeckt
+- **Der Data Act liefert dir nicht alles, was ein Gerät oder sein Hersteller weiß: Er erfasst Daten, die der Dateninhaber ohne unverhältnismäßigen Aufwand bekommen kann, mit mehreren Ausnahmen.**
+- Kleinst- und Kleinunternehmen: Die Pflichten aus Kapitel II gelten für deren Produkte grundsätzlich nicht, außer bei Verflechtung mit größeren Firmen oder bei Auftragsfertigung. Für manche mittlere Unternehmen gilt eine Schonfrist von einem Jahr (Artikel 7 Absatz 1).
+- Abgeleitete Daten, etwa Erkenntnisse aus proprietären Algorithmen, fallen nicht darunter (Erwägungsgrund 15).
+- Inhalte wie Video, Audio oder Filme, die du aufnimmst, abspielst oder überträgst, sind grundsätzlich nicht erfasst (Erwägungsgrund 16).
+- Dateninhaber können die Weitergabe zum Schutz der Produktsicherheit einschränken (Artikel 4 Absatz 2) und Geschäftsgeheimnisse schützen, in Ausnahmefällen durch Ablehnung bestimmter Daten (Artikel 4 Absätze 6–8).
+- Du darfst die Daten nicht nutzen, um ein konkurrierendes Gerät zu entwickeln (Artikel 4 Absatz 10), und Torwächter nach dem Digital Markets Act dürfen sie nicht erhalten (Artikel 5 Absatz 3).
+- Personenbezogene Daten anderer, etwa von Gästen, werden nur mit gültiger Rechtsgrundlage nach DSGVO weitergegeben (Artikel 4 Absatz 12 und Artikel 5 Absatz 7).
+- So forderst du deine Daten an
+- **Beginne in der App, auf der Website oder in den Datenschutzeinstellungen des Herstellers; kommst du dort nicht an die Daten, stelle beim Dateninhaber einen Antrag, soweit möglich elektronisch (Artikel 4 Absatz 1).**
+- Anfragen darfst du als Eigentümer, Mieter oder Leasingnehmer, auch als Zweitbesitzer (Artikel 2 Nummer 12). Der Dateninhaber darf nicht mehr Angaben verlangen als zur Prüfung nötig (Artikel 4 Absatz 5).
+- Nenne das Gerät, die gewünschten Daten und, falls sie an jemand anderen gehen sollen, den Dritten (Artikel 5 Absatz 1). Zugang und Weitergabe sind für dich kostenlos.
+- Frage vor dem Kauf, welche Daten das Produkt erzeugt, wo sie gespeichert werden und wie du sie bekommst; Verkäufer und Diensteanbieter müssen dich informieren (Artikel 3 Absätze 2–3).
+- Wird ein Antrag abgelehnt oder ignoriert, kannst du dich bei der zuständigen Behörde beschweren (Artikel 37 und 38), eine zugelassene Streitbeilegungsstelle nutzen (Artikel 10) oder klagen. In Deutschland ist seit dem 30. Mai 2026 die [Bundesnetzagentur](https://www.bundesnetzagentur.de/SharedDocs/P
+- Die Hauptpflichten gelten seit dem 12. September 2025 (laut den Data-Act-Seiten der Europäischen Kommission). Ein verwandter Schritt steht noch an: Ab dem 12. Januar 2027 dürfen Anbieter von Cloud- und anderen Datenverarbeitungsdiensten keine Wechselentgelte mehr verlangen (Artikel 29).
+- Er kann auch Unternehmen außerhalb der EU treffen: Erfasst sind Hersteller vernetzter Produkte, die in der EU in Verkehr gebracht werden, und Anbieter verbundener Dienste, egal wo sie niedergelassen sind (Artikel 1 Absatz 3). Die Nutzerrechte gelten für Nutzer in der EU. Ein Anbieter aus den USA, Ja
+- Kann ich meinen Thermostat-Hersteller zwingen, meine Daten mit einem Wettbewerber zu teilen?
+- Grundsätzlich ja. Seit dem 12. September 2025 kannst du verlangen, dass der Dateninhaber ohne Weiteres verfügbare Gerätedaten an einen Dritten deiner Wahl weitergibt, auch an einen konkurrierenden Energiedienst (Artikel 5). Der Dritte darf damit kein Konkurrenzgerät entwickeln, Torwächter nach dem D
+- Vernetzte Produkte, die nach diesem Datum in der EU in Verkehr gebracht werden, müssen so konzipiert sein, dass Nutzer die erzeugten Daten standardmäßig abrufen können, soweit relevant und technisch machbar auch direkt (Artikel 3 Absatz 1). Für früher verkaufte Produkte gelten die Zugangsrechte auf 
+- Gilt der Data Act auch für vernetzte Küchengeräte?
+- In der Regel ja, wenn sie vernetzte Produkte sind: Die Verordnung nennt Haushaltsgeräte und Konsumgüter (Erwägungsgrund 14), und ein Kühlschrank, eine Waschmaschine oder eine Kaffeemaschine, die Nutzungsdaten erfasst und übermitteln kann, kann darunterfallen. Produkte von Kleinst- und Kleinunternehm
+- [Verordnung (EU) 2023/2854 (Data Act), amtlicher Text](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)
+- [Europäische Kommission: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)
+- [Europäisches Parlament: Verfahrensakte 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))
+- [Bundesnetzagentur: zuständige Behörde für den Data Act](https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260530_DA.html)
+- Was der EU Data Act Smart-Home-Nutzern gibt: Zugang zu Gerätedaten, Weitergabe an Dritte, Grenzen und Antrag.
+- Data Act UE et maison connectée : vos droits (2026)
+- Le règlement européen sur les données (Data Act, règlement (UE) 2023/2854) donne aux utilisateurs d'appareils connectés, au chapitre II, des droits d'accès et de partage des données que ces appareils génèrent, à côté des règles du RGPD sur les données personnelles. Ses principales obligations s'appl
+- Data Act et maison connectée : accéder aux données de vos appareils, les partage avec un tiers, limites, demande et réclamation auprès de l'autorité.
+- **Le Data Act permet d'accéder aux données de vos appareils connectés et de les faire transmettre à un tiers choisi.** Ce droit s'applique depuis le 12 septembre 2025, sauf en principe pour les petits fabricants.
+- Depuis le 12 septembre 2025, le Data Act permet aux utilisateurs d'appareils connectés d'accéder aux données que ces appareils génèrent et de les faire transmettre à un tiers de leur choix, par exemple un service concurrent de gestion de l'énergie plutôt que le seul service du fabricant. Le droit po
+- En vigueur depuis le 12 septembre 2025 ; la Commission cite la maison connectée parmi les produits connectés (petits fabricants en principe exemptés)
+- Les principales obligations s'appliquent depuis le 12 septembre 2025 ; la Commission européenne cite les appareils de maison connectée comme exemples de « produits connectés », aux côtés des voitures connectées et des moniteurs de santé
+- Le droit a des limites : micro et petites entreprises en principe exemptées ; secrets d'affaires, sécurité, données déduites et contenus peuvent restreindre ce que vous obtenez
+- Lorsque vous êtes aussi la personne concernée, le Data Act complète vos droits d'accès et de portabilité du RGPD (articles 15 et 20) ; en cas de conflit, le droit de la protection des données prévaut (article 1, paragraphe 5).
+- **Les produits connectés mis sur le marché de l'UE après le 12 septembre 2026 doivent être conçus pour que leurs données soient accessibles à l'utilisateur par défaut : de manière simple, sécurisée, gratuite, structurée, lisible par machine et, lorsque c'est pertinent et techniquement réalisable, di
+- Les modifications du Data Act proposées dans le Digital Omnibus ne sont pas du droit en vigueur : au 19 décembre 2026, le [dossier de procédure](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) du Parlement européen indique toujours une décision en commission en atten
+- Ce que ce droit ne couvre pas
+- **Le Data Act ne vous remet pas tout ce qu'un appareil ou son fabricant sait : il vise les données que le détenteur peut obtenir sans effort disproportionné, avec plusieurs exceptions.**
+- Micro et petites entreprises : les obligations du chapitre II ne s'appliquent en principe pas à leurs produits, sauf lien avec des entreprises plus grandes ou fabrication en sous-traitance. Certaines entreprises moyennes bénéficient d'un délai d'un an (article 7, paragraphe 1).
+- Les données déduites ou dérivées, par exemple les analyses issues d'algorithmes propriétaires, sont hors champ (considérant 15).
+- Les contenus (vidéo, audio, films) que vous enregistrez, lisez ou transmettez ne sont en principe pas couverts (considérant 16).
+- Le détenteur peut restreindre le partage pour la sécurité du produit (article 4, paragraphe 2) et protéger ses secrets d'affaires, en refusant exceptionnellement certaines données (article 4, paragraphes 6 à 8).
+- Vous ne pouvez pas utiliser les données pour créer un appareil concurrent (article 4, paragraphe 10), et les contrôleurs d'accès au titre du Digital Markets Act ne peuvent pas les recevoir (article 5, paragraphe 3).
+- Les données personnelles d'autres personnes, par exemple vos invités, ne sont partagées qu'avec une base légale RGPD valable (article 4, paragraphe 12, et article 5, paragraphe 7).
+- Comment demander vos données
+- **Commencez par l'application, le site ou les réglages de confidentialité du fabricant ; si les données n'y sont pas, adressez une demande au détenteur, par voie électronique lorsque c'est possible (article 4, paragraphe 1).**
+- Vous pouvez demander si vous possédez, louez ou prenez en leasing l'appareil, y compris d'occasion (article 2, point 12). Le détenteur ne peut exiger plus d'informations que nécessaire pour le vérifier (article 4, paragraphe 5).
+- Indiquez l'appareil, les données voulues et, s'il faut les transmettre, le tiers destinataire (article 5, paragraphe 1). L'accès et le partage sont gratuits pour vous.
+- Avant d'acheter, demandez quelles données le produit génère, où elles sont stockées et comment les obtenir : vendeurs et prestataires doivent vous l'indiquer (article 3, paragraphes 2 et 3).
+- En cas de refus ou de silence, vous pouvez saisir l'autorité compétente de votre pays (articles 37 et 38), un organisme de règlement des litiges certifié (article 10) ou un tribunal.
+- Les principales obligations s'appliquent depuis le 12 septembre 2025 (selon les pages Data Act de la Commission européenne). Une étape connexe reste à venir : à partir du 12 janvier 2027, les fournisseurs de services cloud et de traitement de données ne pourront plus facturer de frais de changement 
+- Il peut s'appliquer à des entreprises hors UE : il vise les fabricants de produits connectés mis sur le marché de l'UE et les fournisseurs de services connexes, où qu'ils soient établis (article 1, paragraphe 3). Les droits des utilisateurs concernent les utilisateurs dans l'UE. Une entreprise améri
+- Puis-je forcer le fabricant de mon thermostat connecté à partager mes données avec un concurrent ?
+- En principe oui. Depuis le 12 septembre 2025, vous pouvez demander au détenteur de transmettre les données facilement disponibles de l'appareil à un tiers de votre choix, y compris un service d'énergie concurrent (article 5). Ce tiers ne peut pas s'en servir pour créer un appareil concurrent, les co
+- Les produits connectés mis sur le marché de l'UE après cette date doivent être conçus pour que les utilisateurs accèdent par défaut aux données qu'ils génèrent, directement lorsque c'est pertinent et techniquement réalisable (article 3, paragraphe 1). Les produits vendus avant relèvent du droit d'ac
+- Les appareils de cuisine connectés sont-ils concernés ?
+- En général oui s'il s'agit de produits connectés : le règlement mentionne l'équipement de la maison et les biens de consommation (considérant 14), et un réfrigérateur, un lave-linge ou une machine à café qui collecte des données d'usage et peut les transmettre peut être concerné. Les produits des mi
+- [Règlement (UE) 2023/2854 (Data Act), texte officiel](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)
+- [Commission européenne : Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)
+- [Parlement européen : dossier 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))
+- Ce que le Data Act apporte aux propriétaires de maison connectée : accès aux données, partage avec des tiers, limites et démarche.
+- EUデータ法とスマートホーム：利用者の権利（2026年）
+- EUデータ法（規則(EU) 2023/2854）は第II章で、接続機器の利用者に、機器が生成するデータへのアクセスと第三者への提供を求める権利を与えます。個人データに関するGDPRのルールと併存します。主な義務は2025年9月12日から適用されており、欧州委員会はスマートホーム機器をコネクテッド製品の例に挙げています。この記事では、何を請求できるのか、何が対象外か、GDPRとの違いを説明します。
+- EUデータ法でスマート家電のデータを取得し第三者へ渡せます。対象外となる範囲、依頼の手順、苦情の申し立て先、日本のメーカーへの影響も解説します。
+- **EUデータ法（第II章、第3〜5条）は、接続機器の利用者に、機器が生成するデータへアクセスし、選んだ第三者へ渡してもらう権利を与えます。個人データの扱いを定めるGDPRを補完するものです。** 主な義務は2025年9月12日から適用されています。欧州委員会はスマートホーム機器をコネクテッド製品の例に挙げています。零細・小規模企業の製品は原則として対象外です。
+- 2025年9月12日から、EUデータ法により、接続機器の利用者は機器が生成するデータにアクセスし、自分が選んだ第三者へ渡してもらえます。たとえばメーカー自身のサービスだけでなく、競合するエネルギー管理サービスに提供することもできます。対象はデータ保有者が容易に入手できるデータに限られ、零細・小規模企業の製品は原則対象外で、推定データやコンテンツは含まれません。個人データの処理を定めるGDPRとは別の制度です。欧州委員会はスマートホーム機器をコネクテッド製品の例に挙げています。
+- 2025年9月12日から適用。欧州委員会はスマートホーム機器を接続製品の例に挙げています（零細・小規模メーカーは原則対象外）
+- 主な義務は2025年9月12日から適用されています。欧州委員会は、コネクテッドカーや健康モニターと並んでスマートホーム機器を「接続製品」の例に挙げています
+- 権利には限界があります。零細・小規模企業は原則対象外で、営業秘密、安全上の制限、推定データ、コンテンツによって取得できる範囲が狭まることがあります
+- あなたがデータ主体でもある場合、データ法はGDPRのアクセス権とポータビリティ権（第15条・第20条）を補完します。両者が抵触する場合はデータ保護法が優先します（第1条第5項）。
+- **2026年9月12日より後にEU市場に投入されるコネクテッド製品は、データがデフォルトで利用者に、容易・安全・無料で、構造化された機械可読形式により提供され、関連性があり技術的に可能な場合は直接アクセスできるよう設計する必要があります(第3条第1項)。**
+- Digital Omnibusで提案されたData Actの改正は現行法ではありません。2026年12月19日時点で、欧州議会の[手続きファイル](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))では委員会の決定がまだ出ていません。
+- **データ法は、機器やメーカーが知るすべてを渡すものではありません。データ保有者が過度な労力なしに入手できるデータが対象で、いくつかの例外があります。**
+- 零細・小規模企業：第II章の義務は、原則としてその製品には適用されません。大企業との資本関係がある場合や下請けで製造する場合は除きます。一部の中規模企業には1年の猶予があります(第7条第1項)。
+- 独自アルゴリズムによる分析結果などの推定・派生データは対象外です(前文15)。
+- 録画・再生・送信する映像、音声、映画などのコンテンツは原則として対象外です(前文16)。
+- データ保有者は製品の安全のために共有を制限でき(第4条第2項)、営業秘密を守るため例外的に特定データを拒否できます(第4条第6項〜第8項)。
+- 取得したデータを競合機器の開発に使うことはできません(第4条第10項)。デジタル市場法の「ゲートキーパー」はこのデータを受け取れません(第5条第3項)。
+- 来客など他人の個人データは、GDPR上の適法な根拠がある場合のみ提供されます(第4条第12項、第5条第7項)。
+- **まずメーカーのアプリ、ウェブサイト、プライバシー設定を確認し、そこで取得できない場合はデータ保有者に請求します。可能な場合は電子的な方法で行えます(第4条第1項)。**
+- 所有者、賃借人、リース利用者が請求できます。中古で入手した所有者も含まれます(第2条第12号)。データ保有者は、確認に必要な範囲を超える情報を求められません(第4条第5項)。
+- 対象の機器、欲しいデータ、他者に渡す場合はその第三者を伝えます(第5条第1項)。アクセスと共有は利用者には無料です。
+- 購入前に、製品がどんなデータを生成し、どこに保存され、どう取得するかを確認してください。販売者やサービス提供者には説明義務があります(第3条第2項・第3項)。
+- 請求が拒否または無視された場合は、居住国などの所管当局に苦情を申し立てる(第37条・第38条)、認定された紛争解決機関を利用する(第10条)、裁判所に訴える方法があります。
+- 主な義務は2025年9月12日から適用されています（欧州委員会のデータ法ページによる）。関連する予定が一つ残っています。2027年1月12日以降、クラウドなどのデータ処理サービス事業者は切り替え料金を請求できなくなります(第29条)。
+- EU域外の企業にも適用され得ます。EU市場に投入されるコネクテッド製品の製造者と関連サービス提供者は、所在地を問わず対象です(第1条第3項)。利用者の権利はEU内の利用者向けです。日本のメーカーがEUで接続機器を販売する場合も、小規模企業の例外に当たらなければ対象になります。
+- スマートサーモスタットのメーカーに、競合他社へのデータ提供を求められますか？
+- 原則として可能です。2025年9月12日以降、データ保有者に対し、容易に入手できる機器データを自分が選んだ第三者へ渡すよう求められます(第5条)。競合するエネルギーサービスも含まれます。ただし第三者は競合機器の開発に使えず、デジタル市場法のゲートキーパーは受け取れません。営業秘密や安全上の制限があり得ます。権利の対象はデータであり、サーモスタットの操作権ではないため、メーカーが実際に提供する内容を確認してください。
+- 同日より後にEU市場に投入されるコネクテッド製品は、利用者がデフォルトで生成データにアクセスでき、関連性があり技術的に可能な場合は直接アクセスできる設計が必要です(第3条第1項)。それ以前に販売された製品には、2025年9月12日からの請求ベースのアクセス権が適用されます。
+- 接続製品であれば通常は対象です。規則は家庭用機器や消費財を挙げています(前文14)。利用データを収集して送信できる冷蔵庫、洗濯機、コーヒーメーカーなどが該当し得ます。零細・小規模企業の製品は原則対象外で、推定データやコンテンツは含まれません。
+- [規則(EU) 2023/2854（データ法）公式テキスト](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)
+- [欧州委員会：Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)
+- [欧州議会：手続き2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))
+- EUデータ法がスマートホーム利用者に与える権利：データへのアクセス、第三者への提供、限界、依頼方法。
+- 欧盟数据法案与智能家居：你的数据权利（2026年）
+- 欧盟《数据法案》（(EU) 2023/2854号法规）第二章赋予联网设备用户访问设备生成数据并要求共享给第三方的权利，与GDPR关于个人数据的规则并行。其主要义务自2025年9月12日起适用，欧盟委员会将智能家居设备列为联网产品的示例。本文说明你可以要求什么、哪些不在范围内，以及它与GDPR的区别。
+- 欧盟《数据法案》让智能家居用户获取设备数据并交给第三方。本文说明哪些数据不在范围内、如何提出请求、向哪里投诉，以及它对本地优先智能家居方案的实际影响。
+- **欧盟《数据法案》（第二章，第3至5条）赋予联网设备用户访问设备生成数据、并要求提供给自己选择的第三方的权利。它是对规范个人数据处理的GDPR的补充。** 主要义务自2025年9月12日起适用；欧盟委员会将智能家居设备列为联网产品示例。微型和小型企业的产品原则上豁免。
+- 自2025年9月12日起，《数据法案》允许联网设备用户访问设备生成的数据，并要求将其交给自己选择的第三方，例如交给竞争性的能源管理服务，而不只是制造商自己的服务。该权利限于数据持有者可轻易获得的数据，并有例外：微型和小型企业的产品原则上豁免，推断数据和内容不在范围内。它与规范个人数据处理的GDPR不同。欧盟委员会将智能家居设备列为联网产品示例。
+- 自2025年9月12日起生效；欧盟委员会将智能家居设备列为联网产品示例（小型制造商原则上豁免）
+- 主要义务自2025年9月12日起适用；欧盟委员会将智能家居设备与联网汽车、健康监测设备一起列为\"联网产品\"示例
+- 该权利有限制：微型和小型企业原则上豁免，商业秘密、安全要求、推断数据和内容可能缩小你能拿到的范围
+- 当你同时是数据主体时，《数据法案》补充GDPR的访问权和可携权（第15条和第20条）；两者冲突时，以数据保护法为准（第1条第5款）。
+- **2026年9月12日之后投放欧盟市场的联网产品,必须设计为默认让用户便捷、安全、免费地获取数据,采用结构化、机器可读格式,并在相关且技术可行时可直接访问(第3条第1款)。**
+- Digital Omnibus 中提出的《数据法案》修订尚不是现行法律:截至2026年12月19日,欧洲议会的[程序档案](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))仍显示委员会决定待定。
+- **《数据法案》并不会把设备或制造商掌握的一切交给你:它涵盖数据持有者无需付出不成比例的努力即可获得的数据,并设有若干例外。**
+- 微型和小型企业:第二章的义务原则上不适用于其产品,但与较大企业有关联或以分包方式生产的除外。部分中型企业有一年宽限期(第7条第1款)。
+- 由专有算法得出的推断或衍生数据不在范围内(序言第15段)。
+- 你录制、播放或传输的视频、音频、影片等内容原则上不在范围内(序言第16段)。
+- 数据持有者可为产品安全限制共享(第4条第2款),并可保护商业秘密,在例外情况下拒绝提供特定数据(第4条第6至8款)。
+- 不得用这些数据开发竞争性设备(第4条第10款);《数字市场法案》下的\"守门人\"企业不得接收(第5条第3款)。
+- 其他人的个人数据(例如访客),仅在具备GDPR合法依据时才会提供(第4条第12款、第5条第7款)。
+- **先查看制造商的应用、网站或隐私设置;若无法获取,向数据持有者提出请求,在可行时可以电子方式进行(第4条第1款)。**
+- 设备所有者、承租人或租赁使用者均可提出,二手设备所有者也包括在内(第2条第12项)。数据持有者索要的信息不得超过核实所需(第4条第5款)。
+- 说明是哪台设备、需要哪些数据;如需交给他人,指明第三方(第5条第1款)。访问和共享对你免费。
+- 购买前询问产品会产生哪些数据、存储在哪里、如何获取;销售方和服务提供方必须告知(第3条第2至3款)。
+- 若请求被拒绝或无人理会,可向所在欧盟国家的主管机关投诉(第37条、第38条),选择经认证的争议解决机构(第10条),或向法院起诉。
+- 主要义务自2025年9月12日起适用（依据欧盟委员会的数据法案页面）。还有一项相关节点:自2027年1月12日起,云服务等数据处理服务商不得再收取转换费用(第29条)。
+- 它可能适用于欧盟以外的企业:向欧盟市场投放联网产品的制造商和相关服务提供方,无论设立在何处都在范围内(第1条第3款)。用户权利面向欧盟境内的用户。中国、美国、日本或韩国企业在欧盟销售联网设备,除非属于小型企业豁免,也在范围内。
+- 原则上可以。自2025年9月12日起,你可以要求数据持有者将可轻易获得的设备数据交给你选择的第三方,包括竞争性能源服务(第5条)。第三方不得用其开发竞争性设备,《数字市场法案》下的守门人企业不得接收,并可能有商业秘密或安全限制。该权利针对的是数据,不是温控器的控制权,请确认制造商实际提供什么。
+- 在该日期之后投放欧盟市场的联网产品,必须设计为让用户默认可获取所产生的数据,并在相关且技术可行时可直接访问(第3条第1款)。此前售出的产品适用自2025年9月12日起生效的按请求获取权。
+- 如果属于联网产品,通常适用:法规提及家居设备和消费品(序言第14段),能够收集使用数据并传输的冰箱、洗衣机或咖啡机可能在范围内。微型和小型企业的产品原则上豁免,推断数据和内容不在权利范围内。
+- [(EU) 2023/2854号法规（数据法案）官方文本](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)
+- [欧盟委员会：Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)
+- [欧洲议会：程序 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))
+- 《数据法案》赋予智能家居用户的权利：获取数据、共享给第三方、限制与申请方式。
+- Ley de Datos UE y hogar inteligente: tus derechos (2026)
+- La Ley de Datos de la UE (Reglamento (UE) 2023/2854) otorga en su Capítulo II a los usuarios de dispositivos conectados derechos de acceso y uso compartido de los datos que generan, junto a las reglas del RGPD sobre datos personales. Sus principales obligaciones se aplican desde el 12 de septiembre 
+- Ley de Datos de la UE en tu hogar inteligente: accede a los datos de tus aparatos, compártelos con un tercero, límites, cómo pedirlos y cómo reclamar.
+- **La Ley de Datos permite acceder a los datos de tus aparatos y enviarlos a un tercero que elijas.** Rige desde el 12 de septiembre de 2025; los fabricantes pequeños suelen quedar exentos.
+- Desde el 12 de septiembre de 2025, la Ley de Datos permite a los usuarios de dispositivos conectados acceder a los datos que generan y pedir que se envíen a un tercero de su elección, por ejemplo un servicio de gestión energética competidor en lugar de solo el del fabricante. El derecho abarca datos
+- En vigor desde el 12 de septiembre de 2025; la Comisión cita el hogar inteligente entre los productos conectados (los fabricantes pequeños quedan en general exentos)
+- Las principales obligaciones se aplican desde el 12 de septiembre de 2025; la Comisión Europea cita los dispositivos de hogar inteligente como ejemplos de \"productos conectados\", junto con coches conectados y monitores de salud
+- El derecho tiene límites: microempresas y pequeñas empresas quedan en general exentas, y los secretos comerciales, la seguridad, los datos inferidos y los contenidos pueden restringir lo que obtienes
+- Cuando además eres el interesado, la Ley de Datos se suma a tus derechos de acceso y portabilidad del RGPD (artículos 15 y 20); en caso de conflicto, prevalece la normativa de protección de datos (artículo 1, apartado 5).
+- **Los productos conectados introducidos en el mercado de la UE después del 12 de septiembre de 2026 deben diseñarse para que sus datos sean accesibles al usuario por defecto: de forma sencilla, segura, gratuita, estructurada, legible por máquina y, cuando sea pertinente y técnicamente viable, direct
+- Los cambios a la Ley de Datos propuestos en el Digital Omnibus no son derecho vigente: a 19 de diciembre de 2026, el [expediente de procedimiento](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) del Parlamento Europeo sigue mostrando pendiente la decisión en comisión
+- Lo que el derecho no cubre
+- **La Ley de Datos no te entrega todo lo que sabe un aparato o su fabricante: abarca los datos que el titular puede obtener sin un esfuerzo desproporcionado, con varias excepciones.**
+- Microempresas y pequeñas empresas: las obligaciones del Capítulo II en general no se aplican a sus productos, salvo vínculos con empresas mayores o fabricación subcontratada. Algunas medianas empresas tienen un año de margen (artículo 7, apartado 1).
+- Los datos inferidos o derivados, como conclusiones de algoritmos propios, quedan fuera (considerando 15).
+- Los contenidos como vídeo, audio o películas que grabas, reproduces o transmites en general no están cubiertos (considerando 16).
+- El titular puede restringir el uso compartido por la seguridad del producto (artículo 4, apartado 2) y proteger secretos comerciales, en casos excepcionales negando datos concretos (artículo 4, apartados 6 a 8).
+- No puedes usar los datos para desarrollar un aparato competidor (artículo 4, apartado 10), y los guardianes de acceso del Reglamento de Mercados Digitales no pueden recibirlos (artículo 5, apartado 3).
+- Los datos personales de otras personas, como tus invitados, solo se comparten con una base jurídica válida del RGPD (artículo 4, apartado 12, y artículo 5, apartado 7).
+- **Empieza por la app, la web o los ajustes de privacidad del fabricante; si allí no puedes obtener los datos, envía una solicitud al titular de los datos, por vía electrónica cuando sea posible (artículo 4, apartado 1).**
+- Puedes pedirlos si eres propietario, arrendatario o usas el aparato en leasing, también si es de segunda mano (artículo 2, punto 12). El titular no puede exigir más información de la necesaria para comprobarlo (artículo 4, apartado 5).
+- Indica el aparato, los datos que quieres y, si deben ir a otra parte, el tercero (artículo 5, apartado 1). El acceso y el envío son gratuitos para ti.
+- Antes de comprar, pregunta qué datos genera el producto, dónde se guardan y cómo obtenerlos; vendedores y proveedores de servicios deben informarte (artículo 3, apartados 2 y 3).
+- Si deniegan o ignoran tu solicitud, puedes reclamar ante la autoridad competente de tu país (artículos 37 y 38), acudir a un órgano de resolución de litigios certificado (artículo 10) o a los tribunales.
+- Las principales obligaciones se aplican desde el 12 de septiembre de 2025 (según las páginas de la Ley de Datos de la Comisión Europea). Queda un paso relacionado: a partir del 12 de enero de 2027, los proveedores de servicios en la nube y de tratamiento de datos no podrán cobrar cargos por cambio d
+- Puede aplicarse a empresas de fuera de la UE: abarca a los fabricantes de productos conectados introducidos en el mercado de la UE y a los proveedores de servicios relacionados, estén donde estén (artículo 1, apartado 3). Los derechos son para usuarios de la UE. Una empresa de EE. UU., Japón o Corea
+- ¿Es legal que un tercero gestione mi termostato para ahorrarme dinero?
+- La Ley de Datos te permite pedir que los datos fácilmente disponibles de tu termostato se envíen a un tercero que elijas, como un servicio de ahorro energético (artículo 5). Ese derecho cubre los datos, no el control del aparato: que el tercero pueda manejarlo depende de lo que permita el fabricante
+- Los productos conectados introducidos en el mercado de la UE después de esa fecha deben diseñarse para que los usuarios accedan por defecto a los datos que generan, directamente cuando sea pertinente y técnicamente viable (artículo 3, apartado 1). Los productos vendidos antes se rigen por el acceso 
+- ¿Están cubiertos los electrodomésticos de cocina conectados?
+- Por lo general sí, si son productos conectados: el Reglamento menciona el equipamiento del hogar y los bienes de consumo (considerando 14), y un frigorífico, una lavadora o una cafetera que recoge datos de uso y puede transmitirlos puede entrar. Los productos de microempresas y pequeñas empresas que
+- [Reglamento (UE) 2023/2854 (Ley de Datos), texto oficial](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)
+- [Comisión Europea: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)
+- [Parlamento Europeo: expediente 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))
+- Qué da la Ley de Datos al hogar inteligente: acceso a los datos, envío a terceros, límites y cómo pedirlos.
+- Lei de Dados da UE na casa inteligente: direitos (2026)
+- A Lei de Dados da UE (Regulamento (UE) 2023/2854) dá, no Capítulo II, aos usuários de dispositivos conectados direitos de acesso e compartilhamento dos dados que eles geram, ao lado das regras do RGPD sobre dados pessoais. Suas principais obrigações se aplicam desde 12 de setembro de 2025, e a Comis
+- Lei de Dados da UE na casa inteligente: acesse os dados dos aparelhos, envie a um terceiro, veja os limites, como pedir e onde reclamar na União Europeia.
+- **A Lei de Dados permite acessar os dados dos seus aparelhos e enviá-los a um terceiro que você escolher.** Vale desde 12 de setembro de 2025; fabricantes pequenos costumam ficar isentos.
+- Desde 12 de setembro de 2025, a Lei de Dados permite que usuários de dispositivos conectados acessem os dados gerados e peçam o envio a um terceiro de sua escolha, por exemplo um serviço concorrente de gestão de energia em vez de apenas o do fabricante. O direito abrange dados prontamente disponívei
+- Em vigor desde 12 de setembro de 2025; a Comissão cita a casa inteligente entre os produtos conectados (fabricantes pequenos ficam, em regra, isentos)
+- As principais obrigações se aplicam desde 12 de setembro de 2025; a Comissão Europeia cita dispositivos de casa inteligente como exemplos de \"produtos conectados\", ao lado de carros conectados e monitores de saúde
+- O direito tem limites: micro e pequenas empresas ficam, em regra, isentas, e segredos comerciais, segurança, dados inferidos e conteúdos podem restringir o que você recebe
+- Quando você também é o titular dos dados, a Lei de Dados soma-se aos seus direitos de acesso e portabilidade do RGPD (artigos 15 e 20); em caso de conflito, prevalece a legislação de proteção de dados (artigo 1, item 5).
+- **Produtos conectados colocados no mercado da UE depois de 12 de setembro de 2026 devem ser projetados para que seus dados sejam acessíveis ao usuário por padrão: de forma simples, segura, gratuita, estruturada, legível por máquina e, quando relevante e tecnicamente viável, direta (artigo 3, item 1)
+- As mudanças na Lei de Dados propostas no Digital Omnibus não são lei em vigor: em 19 de dezembro de 2026, o [dossiê do processo](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) no Parlamento Europeu ainda indica decisão de comissão pendente.
+- O que o direito não cobre
+- **A Lei de Dados não entrega tudo o que um aparelho ou seu fabricante sabe: ela abrange os dados que o detentor consegue obter sem esforço desproporcional, com várias exceções.**
+- Micro e pequenas empresas: as obrigações do Capítulo II em regra não se aplicam a seus produtos, salvo vínculo com empresas maiores ou fabricação sob subcontratação. Algumas empresas médias têm um ano de prazo (artigo 7, item 1).
+- Dados inferidos ou derivados, como conclusões de algoritmos proprietários, ficam fora do escopo (considerando 15).
+- Conteúdos como vídeo, áudio ou filmes que você grava, reproduz ou transmite em regra não estão cobertos (considerando 16).
+- O detentor pode restringir o compartilhamento pela segurança do produto (artigo 4, item 2) e proteger segredos comerciais, em casos excepcionais recusando dados específicos (artigo 4, itens 6 a 8).
+- Você não pode usar os dados para criar um aparelho concorrente (artigo 4, item 10), e os controladores de acesso do Digital Markets Act não podem recebê-los (artigo 5, item 3).
+- Dados pessoais de outras pessoas, como visitantes, só são compartilhados com base legal válida do RGPD (artigo 4, item 12, e artigo 5, item 7).
+- **Comece pelo app, site ou configurações de privacidade do fabricante; se não conseguir os dados ali, envie um pedido ao detentor, por meio eletrônico quando possível (artigo 4, item 1).**
+- Você pode pedir se é dono, locatário ou usa o aparelho em leasing, inclusive como segundo dono (artigo 2, item 12). O detentor não pode exigir mais informações do que o necessário para conferir (artigo 4, item 5).
+- Diga qual é o aparelho, quais dados quer e, se forem para outra parte, qual terceiro (artigo 5, item 1). O acesso e o envio são gratuitos para você.
+- Antes de comprar, pergunte que dados o produto gera, onde ficam e como obtê-los; vendedores e provedores de serviços precisam informar (artigo 3, itens 2 e 3).
+- Se o pedido for recusado ou ignorado, você pode reclamar à autoridade competente do país da UE (artigos 37 e 38), recorrer a um órgão certificado de solução de disputas (artigo 10) ou à Justiça.
+- As principais obrigações se aplicam desde 12 de setembro de 2025 (segundo as páginas da Lei de Dados da Comissão Europeia). Falta uma etapa relacionada: a partir de 12 de janeiro de 2027, provedores de serviços de nuvem e de processamento de dados não poderão cobrar taxas de troca (artigo 29).
+- Pode se aplicar a empresas de fora da UE: abrange fabricantes de produtos conectados colocados no mercado da UE e prestadores de serviços relacionados, estejam onde estiverem (artigo 1, item 3). Os direitos são para usuários na UE. Uma empresa dos EUA, do Japão ou da Coreia que venda aparelhos conec
+- Posso obrigar o fabricante do meu termostato inteligente a compartilhar meus dados com um concorrente?
+- Em princípio, sim. Desde 12 de setembro de 2025 você pode pedir que o detentor envie dados prontamente disponíveis do aparelho a um terceiro de sua escolha, inclusive um serviço de energia concorrente (artigo 5). Esse terceiro não pode usá-los para criar um aparelho concorrente, controladores de ace
+- Produtos conectados colocados no mercado da UE depois dessa data devem ser projetados para que os usuários acessem por padrão os dados que geram, diretamente quando relevante e tecnicamente viável (artigo 3, item 1). Produtos vendidos antes seguem o acesso mediante solicitação, em vigor desde 12 de 
+- Eletrodomésticos de cozinha conectados estão cobertos?
+- Em geral sim, se forem produtos conectados: o Regulamento cita equipamentos domésticos e bens de consumo (considerando 14), e uma geladeira, máquina de lavar ou cafeteira que coleta dados de uso e consegue transmiti-los pode se enquadrar. Produtos de micro e pequenas empresas ficam, em regra, isento
+- [Regulamento (UE) 2023/2854 (Lei de Dados), texto oficial](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)
+- [Comissão Europeia: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)
+- [Parlamento Europeu: processo 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))
+- O que a Lei de Dados dá à casa inteligente: acesso aos dados, envio a terceiros, limites e como pedir.
+- قانون البيانات الأوروبي: حقوقك في المنزل الذكي (2026)
+- يمنح قانون البيانات الأوروبي (اللائحة (الاتحاد الأوروبي) 2023/2854) في فصله الثاني مستخدمي الأجهزة المتصلة حق الوصول إلى البيانات التي تولّدها أجهزتهم ومشاركتها، إلى جانب قواعد GDPR الخاصة بالبيانات الشخصية. تُطبَّق التزاماته الرئيسية منذ 12 سبتمبر 2025، وتذكر المفوضية الأوروبية أجهزة المنزل الذكي م
+- قانون البيانات الأوروبي يتيح لمستخدم المنزل الذكي الوصول إلى بيانات أجهزته ومشاركتها مع طرف ثالث. تعرف على الاستثناءات وطريقة الطلب وأين تقدّم الشكوى.
+- **يتيح لك قانون البيانات الأوروبي الوصول إلى بيانات أجهزتك المتصلة ومشاركتها مع طرف ثالث تختاره.** يسري هذا الحق منذ 12 سبتمبر 2025، ويُعفى صغار المصنّعين غالبًا.
+- منذ 12 سبتمبر 2025 يتيح قانون البيانات لمستخدمي الأجهزة المتصلة الوصول إلى البيانات التي تولّدها أجهزتهم وطلب إرسالها إلى طرف ثالث يختارونه، مثل خدمة منافسة لإدارة الطاقة بدلاً من خدمة الشركة المصنّعة وحدها. يشمل الحق البيانات المتاحة بسهولة لدى حائز البيانات وله حدود: منتجات المؤسسات متناهية الصغر 
+- ساري منذ 12 سبتمبر 2025؛ تذكر المفوضية أجهزة المنزل الذكي ضمن المنتجات المتصلة (صغار المصنّعين معفيون من حيث المبدأ)
+- تُطبَّق الالتزامات الرئيسية منذ 12 سبتمبر 2025؛ وتذكر المفوضية الأوروبية أجهزة المنزل الذكي مثالاً على \"المنتجات المتصلة\" إلى جانب السيارات المتصلة وأجهزة مراقبة الصحة
+- للحق حدود: المؤسسات متناهية الصغر والصغيرة معفاة من حيث المبدأ، وقد تقيّد الأسرار التجارية ومتطلبات الأمن والبيانات المستنتجة والمحتوى ما تحصل عليه
+- عندما تكون أنت أيضاً صاحب البيانات، يضاف قانون البيانات إلى حقّي الوصول وقابلية النقل في GDPR (المادتان 15 و20)، وعند التعارض تسود قوانين حماية البيانات (المادة 1(5)).
+- **يجب تصميم المنتجات المتصلة المطروحة في سوق الاتحاد الأوروبي بعد 12 سبتمبر 2026 بحيث تكون بياناتها متاحة للمستخدم افتراضيًا بسهولة وأمان ومجانًا وبصيغة منظمة مقروءة آليًا، ومباشرةً متى كان ذلك ملائمًا وممكنًا تقنيًا (المادة 3(1)).**
+- التعديلات المقترحة على Data Act ضمن Digital Omnibus ليست قانونًا نافذًا: حتى 19 ديسمبر 2026 يُظهر [ملف الإجراء](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)) في البرلمان الأوروبي أن قرار اللجنة لم يصدر بعد.
+- **لا يسلّمك قانون البيانات كل ما يعرفه الجهاز أو مصنّعه: فهو يشمل البيانات التي يستطيع حائزها الحصول عليها دون جهد غير متناسب، مع عدة استثناءات.**
+- المؤسسات متناهية الصغر والصغيرة: لا تنطبق التزامات الفصل الثاني على منتجاتها من حيث المبدأ، إلا إذا ارتبطت بمؤسسات أكبر أو صُنعت بالتعاقد من الباطن. ولبعض المؤسسات المتوسطة مهلة سنة (المادة 7(1)).
+- البيانات المستنتجة أو المشتقة، مثل نتائج الخوارزميات الخاصة، خارج النطاق (الحيثية 15).
+- المحتوى كالفيديو والصوت والأفلام الذي تسجله أو تشغله أو ترسله غير مشمول من حيث المبدأ (الحيثية 16).
+- يمكن لحائز البيانات تقييد المشاركة لأمن المنتج (المادة 4(2)) وحماية الأسرار التجارية، وفي حالات استثنائية رفض بيانات محددة (المادة 4(6)-(8)).
+- لا يجوز استخدام البيانات لتطوير جهاز منافس (المادة 4(10))، ولا يجوز لـ\"حراس البوابة\" بموجب قانون الأسواق الرقمية استلامها (المادة 5(3)).
+- البيانات الشخصية لغيرك، كالضيوف، لا تُشارك إلا بأساس قانوني صحيح وفق GDPR (المادتان 4(12) و5(7)).
+- **ابدأ بتطبيق المصنّع أو موقعه أو إعدادات الخصوصية؛ وإذا لم تجد البيانات هناك فأرسل طلبًا إلى حائز البيانات، إلكترونيًا متى أمكن (المادة 4(1)).**
+- يمكنك الطلب إذا كنت مالك الجهاز أو مستأجره أو تستخدمه بالتأجير التمويلي، بما يشمل المالك الثاني (المادة 2(12)). ولا يجوز لحائز البيانات طلب معلومات تزيد عما يلزم للتحقق (المادة 4(5)).
+- حدّد الجهاز والبيانات التي تريدها، والطرف الثالث إن كانت ستُرسل إليه (المادة 5(1)). الوصول والمشاركة مجانيان بالنسبة لك.
+- قبل الشراء اسأل عن البيانات التي ينتجها المنتج وأين تُخزَّن وكيف تحصل عليها؛ على البائع ومقدّم الخدمة إبلاغك (المادة 3(2)-(3)).
+- إذا رُفض الطلب أو أُهمل، يمكنك تقديم شكوى إلى السلطة المختصة في بلدك الأوروبي (المادتان 37 و38) أو اللجوء إلى جهة معتمدة لتسوية النزاعات (المادة 10) أو إلى القضاء.
+- تُطبَّق الالتزامات الرئيسية منذ 12 سبتمبر 2025 (وفق صفحات المفوضية الأوروبية). وتبقى خطوة ذات صلة: بدءًا من 12 يناير 2027 لا يجوز لمزوّدي الخدمات السحابية ومعالجة البيانات فرض رسوم تبديل (المادة 29).
+- قد ينطبق على شركات خارج الاتحاد الأوروبي: فهو يشمل مصنّعي المنتجات المتصلة المطروحة في سوق الاتحاد ومزوّدي الخدمات ذات الصلة أينما كانوا (المادة 1(3)). أما حقوق المستخدم فهي للمستخدمين داخل الاتحاد. فالشركة التي تبيع أجهزة متصلة في الاتحاد من أي بلد، ومنها دول الخليج، تدخل في النطاق ما لم يشملها إعف
+- هل يمكنني إلزام مصنّع منظّم الحرارة الذكي بمشاركة بياناتي مع منافس؟
+- من حيث المبدأ نعم. منذ 12 سبتمبر 2025 يمكنك أن تطلب من حائز البيانات إرسال بيانات الجهاز المتاحة بسهولة إلى طرف ثالث تختاره، بما في ذلك خدمة طاقة منافسة (المادة 5). لا يجوز للطرف الثالث استخدامها لتطوير جهاز منافس، ولا يستلمها \"حراس البوابة\" بموجب قانون الأسواق الرقمية، وقد تنطبق قيود الأسرار التج
+- يجب تصميم المنتجات المتصلة المطروحة في سوق الاتحاد الأوروبي بعد هذا التاريخ بحيث يصل المستخدمون افتراضيًا إلى البيانات التي تنتجها، ومباشرةً متى كان ذلك ملائمًا وممكنًا تقنيًا (المادة 3(1)). أما المنتجات المباعة قبله فتخضع لحق الوصول عند الطلب الساري منذ 12 سبتمبر 2025.
+- هل تشمل اللائحة أجهزة المطبخ المتصلة؟
+- غالبًا نعم إذا كانت منتجات متصلة: تذكر اللائحة المعدات المنزلية والسلع الاستهلاكية (الحيثية 14)، وقد تدخل ثلاجة أو غسالة أو آلة قهوة تجمع بيانات الاستخدام وتستطيع إرسالها. منتجات المؤسسات متناهية الصغر والصغيرة معفاة من حيث المبدأ، ولا يشمل الحق البيانات المستنتجة والمحتوى.
+- [اللائحة (الاتحاد الأوروبي) 2023/2854 (قانون البيانات)، النص الرسمي](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)
+- [المفوضية الأوروبية: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)
+- [البرلمان الأوروبي: ملف الإجراء 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))
+- ما يمنحه قانون البيانات لمستخدمي المنزل الذكي: الوصول إلى البيانات ومشاركتها وحدود الحق وطريقة الطلب.
+- EU 데이터법과 스마트홈: 내 기기 데이터 권리 (2026년)
+- EU 데이터법(규정 (EU) 2023/2854)은 제2장에서 연결 기기 사용자에게 기기가 생성한 데이터에 접근하고 제3자와 공유하게 할 권리를 부여하며, 개인정보에 관한 GDPR 규칙과 함께 적용됩니다. 주요 의무는 2025년 9월 12일부터 적용되고 있으며, 유럽위원회는 스마트홈 기기를 연결 제품의 예로 들고 있습니다. 이 글은 무엇을 요청할 수 있는지, 무엇이 제외되는지, GDPR과 어떻게 다른지 설명합니다.
+- EU 데이터법으로 스마트홈 기기 데이터를 받아 제3자에게 전달할 수 있습니다. 제외 범위, 요청 방법, 신고 창구와 국내 제조사에 미치는 영향을 설명합니다.
+- **EU 데이터법(제2장, 제3~5조)은 연결 기기 사용자에게 기기가 생성하는 데이터에 접근하고, 선택한 제3자에게 제공하게 할 권리를 부여합니다. 개인정보 처리를 규율하는 GDPR을 보완합니다.** 주요 의무는 2025년 9월 12일부터 적용되며, 유럽위원회는 스마트홈 기기를 연결 제품의 예로 들고 있습니다. 소기업·영세기업 제품은 원칙적으로 제외됩니다.
+- 2025년 9월 12일부터 EU 데이터법에 따라 연결 기기 사용자는 기기가 생성한 데이터에 접근하고, 자신이 고른 제3자에게 전달하도록 요청할 수 있습니다. 예를 들어 제조사 서비스뿐 아니라 경쟁 에너지 관리 서비스에 줄 수 있습니다. 대상은 데이터 보유자가 쉽게 얻을 수 있는 데이터이며 한계도 있습니다. 소기업·영세기업 제품은 원칙적으로 제외되고, 추론 데이터와 콘텐츠는 포함되지 않습니다. 개인정보 처리를 다루는 GDPR과는 별개입니다. 유럽위원회는 스마트홈 기기를 연결 제품의 예로 들고 있습니다.
+- 2025년 9월 12일부터 적용; 유럽위원회는 스마트홈 기기를 연결 제품의 예로 제시(소규모 제조사는 원칙적 제외)
+- 주요 의무는 2025년 9월 12일부터 적용되며, 유럽위원회는 커넥티드 카, 건강 모니터와 함께 스마트홈 기기를 \"연결 제품\"의 예로 들고 있습니다
+- 권리에는 한계가 있습니다. 소기업·영세기업은 원칙적으로 제외되며, 영업비밀, 보안 요건, 추론 데이터, 콘텐츠 때문에 받을 수 있는 범위가 줄 수 있습니다
+- 본인이 정보주체이기도 한 경우 데이터법은 GDPR의 열람권과 이동권(제15조, 제20조)을 보완하며, 충돌할 때에는 개인정보 보호법이 우선합니다(제1조 제5항).
+- **2026년 9월 12일 이후 EU 시장에 출시되는 연결 제품은 데이터를 기본적으로 쉽고 안전하게, 무료로, 구조화된 기계 판독 형식으로, 그리고 관련성이 있고 기술적으로 가능하면 직접 이용할 수 있도록 설계되어야 합니다(제3조 제1항).**
+- Digital Omnibus로 제안된 데이터법 개정안은 현행법이 아닙니다. 2026년 12월 19일 현재 유럽의회의 [절차 문서](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))에는 위원회 결정이 아직 남아 있습니다.
+- **데이터법이 기기나 제조사가 아는 모든 것을 넘겨주는 것은 아닙니다. 데이터 보유자가 과도한 노력 없이 얻을 수 있는 데이터가 대상이며 여러 예외가 있습니다.**
+- 소기업·영세기업: 제2장의 의무는 원칙적으로 이들의 제품에는 적용되지 않습니다. 더 큰 기업과 연결되어 있거나 하청 생산인 경우는 예외이며, 일부 중견기업에는 1년 유예가 있습니다(제7조 제1항).
+- 자체 알고리즘으로 도출한 분석 결과 같은 추론·파생 데이터는 제외됩니다(전문 15항).
+- 녹화·재생·전송하는 영상, 음성, 영화 같은 콘텐츠는 원칙적으로 대상이 아닙니다(전문 16항).
+- 데이터 보유자는 제품 보안을 위해 공유를 제한할 수 있고(제4조 제2항), 영업비밀 보호를 위해 예외적으로 특정 데이터를 거부할 수 있습니다(제4조 제6~8항).
+- 받은 데이터를 경쟁 기기 개발에 사용할 수 없으며(제4조 제10항), 디지털시장법상 게이트키퍼는 이 데이터를 받을 수 없습니다(제5조 제3항).
+- 방문객 등 타인의 개인정보는 GDPR상 적법한 근거가 있을 때만 제공됩니다(제4조 제12항, 제5조 제7항).
+- **먼저 제조사의 앱, 웹사이트, 개인정보 설정을 확인하고, 그곳에서 받을 수 없으면 데이터 보유자에게 요청하세요. 가능한 경우 전자적으로 할 수 있습니다(제4조 제1항).**
+- 소유자, 임차인, 리스 이용자가 요청할 수 있으며 중고 소유자도 포함됩니다(제2조 제12호). 데이터 보유자는 확인에 필요한 것 이상의 정보를 요구할 수 없습니다(제4조 제5항).
+- 어떤 기기의 어떤 데이터를 원하는지, 다른 곳으로 보낼 경우 어느 제3자인지 밝히세요(제5조 제1항). 접근과 공유는 사용자에게 무료입니다.
+- 구매 전에 제품이 어떤 데이터를 만들고 어디에 저장하며 어떻게 받는지 확인하세요. 판매자와 서비스 제공자는 알려야 합니다(제3조 제2~3항).
+- 요청이 거부되거나 무시되면 해당 EU 국가의 관할 당국에 신고하거나(제37조, 제38조), 인증된 분쟁 해결 기관(제10조) 또는 법원을 이용할 수 있습니다.
+- 주요 의무는 2025년 9월 12일부터 적용됩니다(유럽위원회 데이터법 페이지 기준). 관련 일정 하나가 남아 있습니다. 2027년 1월 12일부터 클라우드 등 데이터 처리 서비스 제공자는 전환 수수료를 부과할 수 없습니다(제29조).
+- EU 밖의 기업에도 적용될 수 있습니다. EU 시장에 출시되는 연결 제품의 제조사와 관련 서비스 제공자는 사업장 위치와 관계없이 대상입니다(제1조 제3항). 사용자 권리는 EU 내 사용자에게 주어집니다. 국내 제조사가 EU에서 연결 기기를 판매하는 경우에도 소기업 예외에 해당하지 않으면 대상이 됩니다.
+- 스마트 온도조절기 제조사에 제 데이터를 경쟁사와 공유하라고 요구할 수 있나요?
+- 원칙적으로 가능합니다. 2025년 9월 12일부터 데이터 보유자에게 쉽게 얻을 수 있는 기기 데이터를 선택한 제3자(경쟁 에너지 서비스 포함)에게 전달하도록 요청할 수 있습니다(제5조). 제3자는 이를 경쟁 기기 개발에 쓸 수 없고, 디지털시장법상 게이트키퍼는 받을 수 없으며, 영업비밀이나 보안 제한이 있을 수 있습니다. 권리는 데이터에 관한 것이지 온도조절기 제어권이 아니므로 제조사가 실제로 제공하는 내용을 확인하세요.
+- 이 날짜 이후 EU 시장에 출시되는 연결 제품은 사용자가 생성 데이터에 기본적으로 접근할 수 있고, 관련성이 있고 기술적으로 가능하면 직접 접근할 수 있도록 설계되어야 합니다(제3조 제1항). 그 전에 판매된 제품에는 2025년 9월 12일부터 적용되는 요청 기반 접근권이 적용됩니다.
+- 연결 제품이면 일반적으로 그렇습니다. 규정은 가정용 기기와 소비재를 언급합니다(전문 14항). 사용 데이터를 수집해 전송할 수 있는 냉장고, 세탁기, 커피머신은 해당될 수 있습니다. 소기업·영세기업 제품은 원칙적으로 제외되며, 추론 데이터와 콘텐츠는 권리 대상이 아닙니다.
+- [규정 (EU) 2023/2854(데이터법) 공식 원문](https://eur-lex.europa.eu/eli/reg/2023/2854/oj)
+- [유럽위원회: Data Act explained](https://digital-strategy.ec.europa.eu/en/factpages/data-act-explained)
+- [유럽의회: 절차 2025/0360(COD)](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD))
+- EU 데이터법이 스마트홈 사용자에게 주는 권리: 데이터 접근, 제3자 공유, 한계와 요청 방법.
