@@ -207,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow offers three analysis paths, and only the first keeps screenshots on the Mac.** The privacy policy lists Local processing, where screenshots never leave the machine; Bring your own AI provider, where screenshots go straight to the provider you configure; and Dayflow cloud for Pro, where screenshots are processed on the maker\'s servers and deleted afterward. It labels the first two "default" and names no single default.',
           'Local processing runs through Ollama or LM Studio, which you install separately. The README also lists ChatGPT and Claude through their local command-line tools; those tools call the vendors\' cloud models, so this path is not on-device inference. The README and the pricing page place recordings and the database on the Mac in every mode.',
-          'For local mode, the source code of version 2.9.11 recommends Qwen3-VL 4B (about 5 GB of VRAM, according to the app) and keeps Qwen2.5-VL 3B as the older option. The maker says local results may be slightly less detailed. Its FAQ also says ChatGPT and Claude need a paid subscription, while local models or the Gemini free tier cost nothing.',
+          'For local mode, the source code of version 2.9.11 recommends Qwen3-VL 4B (about 5 GB of VRAM, according to the app) and keeps Qwen2.5-VL 3B as the older option. The maker says local results may be slightly less detailed. Its FAQ also says ChatGPT and Claude need a paid subscription, while local models or the Gemini free tier cost nothing. With your own key, including the Gemini free tier, the provider\'s terms govern how screenshots are used, not Dayflow\'s no-training promise; the maker says it has no control over how your provider handles them.',
         ],
       },
       privacy: {
@@ -581,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow bietet drei Analysewege, und nur der erste hält die Bildschirmfotos auf dem Mac.** Die Datenschutzerklärung nennt die lokale Verarbeitung, bei der Bildschirmfotos den Rechner nie verlassen; „Eigener KI-Anbieter“, bei dem die Bildschirmfotos direkt an den von Ihnen eingerichteten Anbieter gehen; und die Dayflow-Cloud für Pro, bei der sie auf den Servern des Herstellers verarbeitet und danach gelöscht werden. Die ersten beiden sind dort als „Standard“ gekennzeichnet, ein einzelner Standard wird nicht genannt.',
           'Die lokale Verarbeitung läuft über Ollama oder LM Studio, die Sie separat installieren. Das README nennt außerdem ChatGPT und Claude über deren lokale Kommandozeilen-Werkzeuge; diese rufen die Cloud-Modelle der Anbieter auf, dieser Weg ist also keine Inferenz auf dem Gerät. Laut README und Preisseite liegen Aufnahmen und Datenbank in jedem Modus auf dem Mac.',
-          'Für den lokalen Betrieb empfiehlt der Quellcode von Version 2.9.11 Qwen3-VL 4B (laut App etwa 5 GB VRAM); Qwen2.5-VL 3B bleibt als ältere Wahl. Der Hersteller schreibt, lokale Ergebnisse könnten etwas weniger detailliert ausfallen. Laut seiner FAQ brauchen ChatGPT und Claude ein kostenpflichtiges Abo, während lokale Modelle oder das Gratiskontingent von Gemini nichts kosten.',
+          'Für den lokalen Betrieb empfiehlt der Quellcode von Version 2.9.11 Qwen3-VL 4B (laut App etwa 5 GB VRAM); Qwen2.5-VL 3B bleibt als ältere Wahl. Der Hersteller schreibt, lokale Ergebnisse könnten etwas weniger detailliert ausfallen. Laut seiner FAQ brauchen ChatGPT und Claude ein kostenpflichtiges Abo, während lokale Modelle oder das Gratiskontingent von Gemini nichts kosten. Mit eigenem Schlüssel, auch im Gratiskontingent von Gemini, gelten für die Bildschirmfotos die Bedingungen des Anbieters, nicht die Zusage von Dayflow zum Training; laut Hersteller hat er keinen Einfluss darauf, wie Ihr Anbieter damit umgeht.',
         ],
       },
       privacy: {
@@ -683,7 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Macs mit älterem macOS als 14.** Das README verlangt macOS 14 oder neuer.',
           '**Alle, die kein lokales Modell betreiben möchten.** Ohne Ollama oder LM Studio nutzt die Analyse einen Cloud-Anbieter.',
           '**Alle, die ihren Bildschirm nicht aufzeichnen dürfen.** Regeln von Arbeitgeber oder Kunden können regelmäßige Bildschirmfotos verbieten.',
-          '**Teams, die eine offizielle Zeiterfassung oder Rechnungen brauchen.** Laut Hersteller erstellt Dayflow keine Rechnungen und gibt keine Lohnabrechnung frei; es ist ein persönliches Arbeitstagebuch, keine Stempeluhr.',
+          '**Teams, die eine offizielle Zeiterfassung oder Rechnungen brauchen.** Laut Hersteller erstellt Dayflow keine Rechnungen und gibt keine Lohnabrechnung frei.',
         ],
       },
       faq: {
@@ -955,7 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow propose trois voies d’analyse, et seule la première garde les captures sur le Mac.** La politique de confidentialité décrit le traitement local, où les captures ne quittent jamais la machine ; « votre propre fournisseur d’IA », où elles partent directement chez le fournisseur que vous configurez ; et le cloud Dayflow pour Pro, où elles sont traitées sur les serveurs de l’éditeur puis supprimées. Elle qualifie les deux premières de « par défaut » sans désigner un défaut unique.',
           'Le traitement local passe par Ollama ou LM Studio, que vous installez séparément. Le README cite aussi ChatGPT et Claude via leurs outils en ligne de commande locaux ; ces outils appellent les modèles cloud des fournisseurs, cette voie n’est donc pas de l’inférence sur l’appareil. D’après le README et la page des tarifs, les enregistrements et la base de données restent sur le Mac dans tous les modes.',
-          'En mode local, le code source de la version 2.9.11 recommande Qwen3-VL 4B (environ 5 Go de VRAM selon l’application) et conserve Qwen2.5-VL 3B comme ancienne option. L’éditeur précise que les résultats locaux peuvent être un peu moins détaillés. Selon sa FAQ, ChatGPT et Claude exigent un abonnement payant, tandis que les modèles locaux ou l’offre gratuite de Gemini ne coûtent rien.',
+          'En mode local, le code source de la version 2.9.11 recommande Qwen3-VL 4B (environ 5 Go de VRAM selon l’application) et conserve Qwen2.5-VL 3B comme ancienne option. L’éditeur précise que les résultats locaux peuvent être un peu moins détaillés. Selon sa FAQ, ChatGPT et Claude exigent un abonnement payant, tandis que les modèles locaux ou l’offre gratuite de Gemini ne coûtent rien. Avec votre propre clé, y compris dans l’offre gratuite de Gemini, ce sont les conditions du fournisseur qui régissent l’usage des captures, et non l’engagement de Dayflow sur l’entraînement ; l’éditeur dit n’avoir aucun contrôle sur leur traitement par votre fournisseur.',
         ],
       },
       privacy: {
@@ -1329,7 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflowの分析経路は3つあり、スクリーンショットがMacにとどまるのは最初の1つだけです。** プライバシーポリシーは、スクリーンショットが端末の外に出ないローカル処理、設定したプロバイダーに直接送られる「自分のAIプロバイダー」、開発元のサーバーで処理後に削除されるPro向けのDayflowクラウドを挙げています。最初の2つは「デフォルト」と表示され、単一のデフォルトは示されていません。',
           'ローカル処理は別途インストールするOllamaまたはLM Studioで動きます。READMEにはローカルのコマンドラインツール経由のChatGPTとClaudeも挙げられていますが、これらはベンダーのクラウドモデルを呼び出すため、この経路はオンデバイス推論ではありません。READMEと料金ページによれば、どのモードでも録画とデータベースはMac上にあります。',
-          'ローカルモードでは、バージョン2.9.11のソースコードがQwen3-VL 4B（アプリの表示でVRAM約5GB）を推奨し、Qwen2.5-VL 3Bは旧来の選択肢として残されています。開発元は、ローカルの結果はやや詳細さに欠ける場合があるとしています。FAQによると、ChatGPTとClaudeには有料プランが必要で、ローカルモデルやGeminiの無料枠は費用がかかりません。',
+          'ローカルモードでは、バージョン2.9.11のソースコードがQwen3-VL 4B（アプリの表示でVRAM約5GB）を推奨し、Qwen2.5-VL 3Bは旧来の選択肢として残されています。開発元は、ローカルの結果はやや詳細さに欠ける場合があるとしています。FAQによると、ChatGPTとClaudeには有料プランが必要で、ローカルモデルやGeminiの無料枠は費用がかかりません。自分のキーを使う場合は、Geminiの無料枠を含め、スクリーンショットの扱いにはDayflowの「学習に使わせない」という約束ではなく、プロバイダーの規約が適用されます。開発元は、プロバイダーでの扱いは管理できないとしています。',
         ],
       },
       privacy: {
@@ -1703,7 +1703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow有三条分析路径，只有第一条能让截图留在Mac上。** 隐私政策列出了：本地处理，截图不会离开设备；“自带AI服务商”，截图直接发送给你配置的服务商；以及Pro使用的Dayflow云端，截图在开发方服务器上处理后删除。前两种都标为“默认”，没有指明唯一的默认项。',
           '本地处理通过单独安装的Ollama或LM Studio运行。README还列出了通过本地命令行工具使用ChatGPT和Claude；这些工具会调用厂商的云端模型，所以这条路径不属于设备端推理。根据README和价格页，无论哪种模式，录制内容和数据库都在Mac上。',
-          '本地模式下，2.9.11版源代码推荐Qwen3-VL 4B（应用标注约需5GB显存），并保留Qwen2.5-VL 3B作为旧选项。开发者称本地结果的细节可能略少。其FAQ还指出，ChatGPT和Claude需要付费订阅，而本地模型或Gemini免费额度无需费用。',
+          '本地模式下，2.9.11版源代码推荐Qwen3-VL 4B（应用标注约需5GB显存），并保留Qwen2.5-VL 3B作为旧选项。开发者称本地结果的细节可能略少。其FAQ还指出，ChatGPT和Claude需要付费订阅，而本地模型或Gemini免费额度无需费用。使用自己的密钥时（包括Gemini免费额度），截屏的使用方式受服务商条款约束，而不适用Dayflow的不用于训练承诺；开发者称无法控制你的服务商如何处理这些数据。',
         ],
       },
       privacy: {
@@ -2077,7 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow ofrece tres rutas de análisis, y solo la primera mantiene las capturas en el Mac.** La política de privacidad enumera el procesamiento local, donde las capturas nunca salen del equipo; «tu propio proveedor de IA», donde las capturas van directamente al proveedor que configures; y la nube de Dayflow para Pro, donde se procesan en los servidores del fabricante y se borran después. Marca las dos primeras como «predeterminadas» y no nombra un único valor predeterminado.',
           'El procesamiento local funciona con Ollama o LM Studio, que instalas por separado. El README también menciona ChatGPT y Claude mediante sus herramientas locales de línea de comandos; esas herramientas llaman a los modelos en la nube de los proveedores, así que esta ruta no es inferencia en el dispositivo. Según el README y la página de precios, las grabaciones y la base de datos están en el Mac en todos los modos.',
-          'En modo local, el código fuente de la versión 2.9.11 recomienda Qwen3-VL 4B (unos 5 GB de VRAM según la app) y mantiene Qwen2.5-VL 3B como opción anterior. El fabricante señala que los resultados locales pueden ser algo menos detallados. Según su FAQ, ChatGPT y Claude requieren una suscripción de pago, mientras que los modelos locales o el nivel gratuito de Gemini no cuestan nada.',
+          'En modo local, el código fuente de la versión 2.9.11 recomienda Qwen3-VL 4B (unos 5 GB de VRAM según la app) y mantiene Qwen2.5-VL 3B como opción anterior. El fabricante señala que los resultados locales pueden ser algo menos detallados. Según su FAQ, ChatGPT y Claude requieren una suscripción de pago, mientras que los modelos locales o el nivel gratuito de Gemini no cuestan nada. Con tu propia clave, incluido el nivel gratuito de Gemini, el uso de las capturas se rige por las condiciones del proveedor, no por el compromiso de Dayflow sobre el entrenamiento; el fabricante dice que no tiene control sobre cómo las trata tu proveedor.',
         ],
       },
       privacy: {
@@ -2451,7 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O Dayflow oferece três caminhos de análise, e só o primeiro mantém as capturas no Mac.** A política de privacidade lista o processamento local, em que as capturas nunca saem da máquina; "seu próprio provedor de IA", em que as capturas vão direto ao provedor que você configurar; e a nuvem do Dayflow para o Pro, em que elas são processadas nos servidores do fabricante e apagadas depois. Os dois primeiros aparecem como "padrão", sem que um único padrão seja indicado.',
           'O processamento local roda por Ollama ou LM Studio, que você instala à parte. O README também lista ChatGPT e Claude por meio das ferramentas locais de linha de comando deles; essas ferramentas chamam os modelos em nuvem dos provedores, então esse caminho não é inferência no dispositivo. Segundo o README e a página de preços, as gravações e o banco de dados ficam no Mac em todos os modos.',
-          'No modo local, o código-fonte da versão 2.9.11 recomenda o Qwen3-VL 4B (cerca de 5 GB de VRAM, segundo o app) e mantém o Qwen2.5-VL 3B como opção anterior. O fabricante diz que os resultados locais podem ser um pouco menos detalhados. Segundo o FAQ dele, ChatGPT e Claude exigem assinatura paga, enquanto modelos locais ou a camada gratuita do Gemini não custam nada.',
+          'No modo local, o código-fonte da versão 2.9.11 recomenda o Qwen3-VL 4B (cerca de 5 GB de VRAM, segundo o app) e mantém o Qwen2.5-VL 3B como opção anterior. O fabricante diz que os resultados locais podem ser um pouco menos detalhados. Segundo o FAQ dele, ChatGPT e Claude exigem assinatura paga, enquanto modelos locais ou a camada gratuita do Gemini não custam nada. Com a sua própria chave, inclusive na camada gratuita do Gemini, valem para as capturas os termos do provedor, não a promessa do Dayflow sobre treinamento; o fabricante diz não ter controle sobre como o seu provedor as trata.',
         ],
       },
       privacy: {
@@ -2825,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يوفّر Dayflow ثلاثة مسارات للتحليل، والأول وحده يُبقي لقطات الشاشة على جهاز Mac.** تذكر سياسة الخصوصية المعالجة المحلية حيث لا تغادر لقطات الشاشة الجهاز؛ و"مزوّد الذكاء الاصطناعي الخاص بك" حيث تُرسل اللقطات مباشرة إلى المزوّد الذي تضبطه؛ وسحابة Dayflow لمشتركي Pro حيث تُعالج على خوادم الجهة المطوّرة ثم تُحذف. وتصف الأولين بأنهما "افتراضيان" دون تحديد افتراضي واحد.',
           'تعمل المعالجة المحلية عبر Ollama أو LM Studio، وتثبّتهما بشكل منفصل. ويذكر README أيضًا ChatGPT وClaude عبر أدوات سطر الأوامر المحلية الخاصة بهما؛ وهذه الأدوات تستدعي النماذج السحابية للشركات، لذا فهذا المسار ليس استدلالًا على الجهاز. بحسب README وصفحة الأسعار، تبقى التسجيلات وقاعدة البيانات على جهاز Mac في كل الأوضاع.',
-          'في الوضع المحلي توصي الشيفرة المصدرية للإصدار 2.9.11 بنموذج Qwen3-VL 4B (نحو 5 غيغابايت من ذاكرة VRAM بحسب التطبيق) وتُبقي Qwen2.5-VL 3B خيارًا أقدم. وتقول الجهة المطوّرة إن النتائج المحلية قد تكون أقل تفصيلًا بعض الشيء. وتذكر في الأسئلة الشائعة أن ChatGPT وClaude يتطلبان اشتراكًا مدفوعًا، بينما لا تكلّف النماذج المحلية أو الفئة المجانية من Gemini شيئًا.',
+          'في الوضع المحلي توصي الشيفرة المصدرية للإصدار 2.9.11 بنموذج Qwen3-VL 4B (نحو 5 غيغابايت من ذاكرة VRAM بحسب التطبيق) وتُبقي Qwen2.5-VL 3B خيارًا أقدم. وتقول الجهة المطوّرة إن النتائج المحلية قد تكون أقل تفصيلًا بعض الشيء. وتذكر في الأسئلة الشائعة أن ChatGPT وClaude يتطلبان اشتراكًا مدفوعًا، بينما لا تكلّف النماذج المحلية أو الفئة المجانية من Gemini شيئًا. عند استخدام مفتاحك الخاص، بما في ذلك الفئة المجانية من Gemini، تحكم شروطُ المزوّد طريقةَ استخدام لقطات الشاشة، لا تعهّدُ Dayflow بشأن التدريب؛ وتقول الجهة المطوّرة إنها لا تتحكم في طريقة تعامل مزوّدك معها.',
         ],
       },
       privacy: {
@@ -3199,7 +3199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow의 분석 경로는 세 가지이며, 스크린샷이 Mac에 머무는 것은 첫 번째뿐입니다.** 개인정보 처리방침은 스크린샷이 기기를 떠나지 않는 로컬 처리, 설정한 제공자에게 스크린샷을 바로 보내는 "내 AI 제공자", 개발사 서버에서 처리한 뒤 삭제하는 Pro용 Dayflow 클라우드를 나열합니다. 앞의 두 가지는 "기본값"으로 표시되어 있으며 단일 기본값은 명시되지 않습니다.',
           '로컬 처리는 별도로 설치하는 Ollama나 LM Studio로 실행됩니다. README에는 로컬 명령줄 도구를 통한 ChatGPT와 Claude도 나와 있는데, 이 도구들은 각 업체의 클라우드 모델을 호출하므로 이 경로는 온디바이스 추론이 아닙니다. README와 가격 페이지에 따르면 어떤 모드에서든 녹화 파일과 데이터베이스는 Mac에 있습니다.',
-          '로컬 모드에서 버전 2.9.11 소스 코드는 Qwen3-VL 4B(앱 표기 기준 VRAM 약 5GB)를 권장하고, Qwen2.5-VL 3B는 이전 선택지로 남겨 둡니다. 개발사는 로컬 결과가 다소 덜 상세할 수 있다고 밝힙니다. FAQ에 따르면 ChatGPT와 Claude는 유료 구독이 필요하고, 로컬 모델이나 Gemini 무료 등급은 비용이 들지 않습니다.',
+          '로컬 모드에서 버전 2.9.11 소스 코드는 Qwen3-VL 4B(앱 표기 기준 VRAM 약 5GB)를 권장하고, Qwen2.5-VL 3B는 이전 선택지로 남겨 둡니다. 개발사는 로컬 결과가 다소 덜 상세할 수 있다고 밝힙니다. FAQ에 따르면 ChatGPT와 Claude는 유료 구독이 필요하고, 로컬 모델이나 Gemini 무료 등급은 비용이 들지 않습니다. 자체 키를 사용하면 Gemini 무료 등급을 포함해 스크린샷 이용에는 Dayflow의 학습 금지 약속이 아니라 제공업체의 약관이 적용됩니다. 개발사는 제공업체의 처리 방식을 통제할 수 없다고 밝힙니다.',
         ],
       },
       privacy: {
