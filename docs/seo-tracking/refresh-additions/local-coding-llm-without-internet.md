@@ -2584,3 +2584,22 @@ EN reasons were written per line from the old text. For the other 8 locales ever
 - All locales, added: Aider environment variable and model flag, how to raise the Ollama context window, macOS launchctl command and Ollama auto-update note, poppler and pandoc prerequisite, npm cache step.
 - Deck: same row rename and note, Verdaccio and rga sentences, step 11, two Japanese parity sentences restored.
 - src/generated/content-metadata.json: only this article's entry regenerated (removes the five deleted SVG references).
+
+## 2026-12-19 (vs origin/main)
+- **Um vollständig offline zu programmieren, brauchen Sie vor dem Trennen fünf Dinge auf der Festplatte: ein lokales Modell wie Qwen3-Coder 30B (etwa 19 GB in Ollama), ein Editor-Werkzeug (Cline oder Aider), Offline-Dokumentation, einen Paketcache und eine lokale Codesuche.**
+- Verdaccio mit vorgewärmtem Cache und `npm install --prefer-offline`
+- 事前にキャッシュしたVerdaccioと`npm install --prefer-offline`
+- 依存関係は`cargo vendor`、`~/.cargo/registry`をキャッシュ
+- `--mirror`で事前にクローンしたリポジトリ、またはローカルGitea
+- ローカルのレジストリミラー、または事前に取得したイメージ
+- 自宅で「停電」リハーサルをしてください。Wi-Fiを切り、テザリングも無効にして、普段どおり90分作業してみます。高度1万メートルの機内で気づく前に、キャッシュの穴が見つかります。よくある発見は、`@types`から取得するTypeScriptの型だけのインポート、npmキャッシュを経由しない`pnpm install`、事前に取得していないDockerのベースイメージです。
+- プロジェクトのテストスイートを一度実行します。高度1万メートルの圏外に出る前に、足りないビルド成果物(コンパイル済みTypeScript、生成されたPrismaクライアント)を見つけられます。
+- **OpenCodeはターミナルで使うオープンソース(MITライセンス)のコーディングエージェントです。** Ollama公式ドキュメントによると`ollama launch opencode`でローカルモデルを指定して起動でき、コンテキスト長は64k以上が必要です(2026年12月19日確認)。ローカルで使うにはクラウドではなくローカルモデルを選び、接続を切った状態で一度試してから出発してください。
+- [OllamaのOpenCode連携](https://docs.ollama.com/integrations/opencode):起動方法と必要なコンテキスト長(2026年12月19日確認)。
+- [OpenCodeのLICENSE](https://github.com/anomalyco/opencode/blob/dev/LICENSE):MITライセンス(2026年12月19日確認)。
+- 미리 예열한 Verdaccio 캐시와 `npm install --prefer-offline`
+- **최종 결과:** 기능 하나 배포, 버그 두 개 수정, 새 테스트 11개 작성, 자랑스러운 커밋 세 개. 생산적인 시간: 14시간 중 약 11시간(나머지는 식사, 수면, 6시간째의 의존성 문제 처리). 이 설정은 그 비행에서 본전을 찾았습니다.
+- 프로젝트에서 테스트 스위트를 한 번 실행하십시오. 10,000미터 상공에서 오프라인이 되어서야 발견하지 않도록, 누락된 빌드 아티팩트(컴파일된 TypeScript, 생성된 Prisma 클라이언트)를 미리 찾으십시오.
+- 이미 32 GB의 M3 또는 M4 MacBook Pro가 있다면 업그레이드할 필요가 없습니다. 7B 모델은 16 GB Mac에서 실행되며(macOS 사용분을 빼면 약 8 GB가 남으므로 컨텍스트를 짧게 유지) 일상적인 자동 완성을 잘 처리합니다. 64 GB 권장은 오프라인 코딩 전용으로 새로 사는 경우입니다. 장비가 있다면 7B부터 써 보세요.
+- **Qwen2.5-Coder 7B Q4_K_M(약 5 GB): 가벼운 대안.** 16 GB Mac(macOS 사용분을 빼면 약 8 GB) 또는 VRAM 8 GB에서 실행됩니다. 일상 작업에는 충분하며 여러 단계의 리팩터링과 긴 컨텍스트 추론은 30B가 앞섭니다.
+- **Devdocs는 네이티브 팀 모드가 없지만 정적 폴더로 간단히 공유할 수 있습니다.** 한 번 빌드하고 `http://docs.team.local`에 호스팅하여 모두가 북마크하십시오. 여행 시 개발자들은 `localhost`에서 개별 인스턴스를 실행합니다.
