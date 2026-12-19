@@ -5,9 +5,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-18',
-    last_full_refresh: '2026-10-18',
-    next_refresh_due: '2027-04-18',
+    dateModified: '2026-12-19',
+    last_full_refresh: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Smart Home Foundations',
     heroImage: '/images/smart-home-for-beginners-where-to-start-overview-hero-en.webp',
     title: 'Smart Home for Beginners: Where to Start in 2026',
@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'The reliable way to start a smart home in 2026 is to pick one hub, set up one room, add a few local-capable devices, and automate a couple of routines before expanding. This beginner\'s guide gives a step-by-step path, recommends a local-first approach for privacy, and flags the mistakes that lead to a drawer of incompatible gadgets.',
     metaDescription:
-      'New to smart homes? See what you need, how to choose a hub, and how to set up one room with local-capable devices and simple automations.',
+      'New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations.',
     twitterDescription:
       'New to smart homes? What you need, how to pick a hub, and a one-room starter setup with local-capable devices and a couple of automations.',
     readTime: '8 min read',
@@ -38,7 +38,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       en: {
         question: 'How do I start a smart home as a beginner?',
         answer:
-          'Pick one hub, start with a single room, add a few local-capable devices (bulbs, a sensor, a plug), and set up one or two automations. Get that working before expanding. Choosing a local-first hub such as Home Assistant from the start keeps your data private and avoids re-doing everything later.',
+          'Pick one hub, start with a single room, add a few local-capable devices (bulbs, a sensor, a plug), and set up one or two automations. Get that working before expanding. Choosing a local-first hub such as Home Assistant from the start helps keep your data private and can save you re-doing your setup later.',
         bullets: [
           'Step 1: pick a hub (local-first if privacy matters)',
           'Step 2: start with one room',
@@ -46,12 +46,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Step 4: create one or two automations',
           'Step 5: add voice/AI later, then expand',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'TL;DR', anchor: 'tldr' },
       { label: 'What You Need', anchor: 'what-you-need' },
+      { label: 'Do You Need a Hub?', anchor: 'need-hub' },
       { label: 'Step 1: Pick a Hub', anchor: 'step-hub' },
       { label: 'Which Hub to Buy', anchor: 'hub-choice' },
       { label: 'Step 2: One Room', anchor: 'step-room' },
@@ -64,7 +65,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Start a smart home by picking one hub, setting up one room with a few local-capable devices, automating a routine, then expanding.' },
-      { type: 'plain-terms', content: 'The biggest beginner mistake is buying lots of devices at once. Instead, pick a hub, get one room working with a couple of local devices, set up a simple automation, and grow from there. Starting local-first keeps your data private and avoids redoing your setup later.' },
+      { type: 'plain-terms', content: 'The biggest beginner mistake is buying lots of devices at once. Instead, pick a hub, get one room working with a couple of local devices, set up a simple automation, and grow from there. Starting local-first helps keep your data private and can save redoing your setup later.' },
     ],
     sections: {
       tldr: {
@@ -93,6 +94,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A phone app, and optionally voice control — voice can wait until the basics work (see Step 5).',
         ],
       },
+      needHub: {
+        id: 'need-hub',
+        title: 'Do You Need a Smart Home Hub?',
+        content:
+          '**Not always: a Wi-Fi device can run from its maker\'s app, while Zigbee devices need a coordinator and Thread devices need a border router.** A hub pays off once you want devices from several brands to work together in one app and one set of automations.',
+        columns: ['Device type', 'Extra hardware', 'What it means'],
+        rows: [
+          { 'Device type': 'Wi-Fi', 'Extra hardware': 'No separate hub', 'What it means': 'Often controlled through the maker\'s app' },
+          { 'Device type': 'Matter over Wi-Fi', 'Extra hardware': 'A Matter controller', 'What it means': 'A smart speaker or hub adds it to one app' },
+          { 'Device type': 'Zigbee', 'Extra hardware': 'Zigbee coordinator', 'What it means': 'Built into many hubs, or a USB stick' },
+          { 'Device type': 'Thread (incl. Matter)', 'Extra hardware': 'Thread border router', 'What it means': 'Some speakers, TV boxes and hubs have one' },
+          { 'Device type': 'Infrared TV or AC', 'Extra hardware': 'Infrared (IR) hub', 'What it means': 'Stands in for the appliance\'s remote' },
+        ],
+        items: [
+          '**Standalone devices or a hub:** standalone devices are quick to set up but are often split across several apps. A hub puts them in one place and lets one device\'s sensor switch another on.',
+          '**You can start without a hub and add one later.** Matter devices can be added to a compatible controller, so choose Matter or Zigbee if you plan to grow.',
+          '**Examples of Thread border routers:** HomePod mini, HomePod (2nd generation), Apple TV 4K (2nd generation, or 3rd generation with Ethernet), Nest Hub (2nd gen), Nest Wifi Pro, Google TV Streamer (4K), and Echo (4th Gen).',
+          '**Mixing brands:** how many controllers you need depends on how your devices connect. [Matter](https://csa-iot.org/all-solutions/matter/) is used on several platforms, including SmartThings, so check for Matter support before you buy.',
+        ],
+      },
       stepHub: {
         id: 'step-hub',
         title: 'Step 1: Pick a Hub',
@@ -102,6 +123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Use Home Assistant for full local control — see [Home Assistant getting started](/smart-home/home-assistant-getting-started).',
           'Run it on a Raspberry Pi for basics, or a mini PC if you want local AI later.',
           'If you only want plug-and-play convenience, a cloud ecosystem is the easier start.',
+          '[Home Assistant Green](https://www.home-assistant.io/green/) has a recommended price of US$199 before tax or €179 including tax (checked December 19, 2026); a Zigbee or Thread adapter is extra. The optional Home Assistant Link subscription is recommended for Google or Alexa voice control.',
         ],
       },
       hubChoice: {
@@ -136,11 +158,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Step 3: Add a Few Local-Capable Devices',
         content:
-          '**Add a small number of local-capable devices — Zigbee bulbs, a motion sensor, a plug — rather than many cloud-only gadgets.** This keeps your setup private and expandable.',
+          '**Add a small number of local-capable devices — Zigbee bulbs, a motion sensor, a plug — rather than many cloud-only gadgets.** This helps keep your setup private and expandable.',
         items: [
           'Choose Zigbee, Z-Wave, or Matter devices for local control — see [best smart home devices 2026](/smart-home/best-smart-home-devices-2026).',
           'Add a Zigbee coordinator to your hub for Zigbee devices.',
           'Avoid devices that need a cloud account for basic control.',
+          'A smart plug is an easy first device: it needs no wiring and makes an existing lamp switchable.',
+          'Before buying a Wi-Fi device, check which Wi-Fi band it needs, and keep the Matter setup code that comes with a Matter device.',
         ],
       },
       smallApartment: {
@@ -182,6 +206,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Common Beginner Mistakes',
         content:
           '**The biggest mistakes are buying too much at once, choosing cloud-only devices, and skipping the hub decision.** Avoid these and the rest is straightforward.',
+        items: [
+          'Cutting power at the wall switch also cuts off a smart bulb. Leave that switch on, or use a smart switch or button instead. Have a qualified electrician install any in-wall switch.',
+          'Buying before checking that a device works with your hub and whether any feature needs a paid subscription.',
+          'Skipping security basics: install updates, use unique passwords, and turn on two-factor sign-in where offered.',
+        ],
         columns: ['Stage', 'What to buy', 'Relative cost'],
         rows: [
           { 'Stage': 'Hub', 'What to buy': 'Local hub + Zigbee coordinator', 'Relative cost': 'Low–medium' },
@@ -200,7 +229,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'How do I choose a smart home hub as a beginner?', a: 'Choose by priority. For privacy and offline control, start with Home Assistant. For the simplest start, use the Alexa, Google Home, or Apple Home hub you already own with Matter devices. If you mostly buy IKEA, the DIRIGERA hub is a low-cost entry. Matter devices can usually move between compatible controllers later.' },
           { q: 'What do I need to start a smart home?', a: 'A hub or controller, two or three starter devices such as a bulb or plug and a sensor, a stable home network, and a phone app. Zigbee or Thread devices also need a coordinator or border router, which many hubs already include.' },
           { q: 'What is the best smart home setup for a small apartment?', a: 'One hub near the router, two or three bulbs or plugs, one motion sensor, and one door sensor. Renters should prefer plug-in devices over in-wall switches and add automations such as a night-time hallway light before expanding.' },
-          { q: 'Cloud or local for beginners?', a: 'Cloud ecosystems are easier to start with, but a local-first hub keeps your data private and works offline. If privacy matters to you, starting local-first avoids a harder migration later, and it is still beginner-friendly.' },
+          { q: 'Cloud or local for beginners?', a: 'Cloud ecosystems are easier to start with, but a local-first hub helps keep your data private and works offline. If privacy matters to you, starting local-first can save you a harder migration later, and it is still beginner-friendly.' },
+          { q: 'Do I need a smart home hub?', a: 'Not for every device. Wi-Fi devices often work with their own app, but Zigbee devices need a coordinator, Thread devices need a border router, and a hub is what joins different brands into shared automations.' },
+          { q: 'Is there a smart home starter kit for beginners?', a: 'Some brands sell kits, but you can assemble your own: a hub, one smart plug or bulb, and one sensor. Before buying a kit, check that its devices use Matter or Zigbee and work with the hub you chose.' },
+          { q: 'Can I control my TV and air conditioner too?', a: 'If they have an infrared remote, an IR hub such as SwitchBot Hub Mini can send the remote\'s commands. Check that your model is supported before buying.' },
         ],
       },
       relatedReading: {
@@ -214,52 +246,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[What Is a Smart Home?](/smart-home/what-is-a-smart-home) — the basics first',
         ],
       },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Home Assistant Green](https://www.home-assistant.io/green/): price and add-on radios',
+          '[Home Assistant Zigbee (ZHA) documentation](https://www.home-assistant.io/integrations/zha/): Zigbee coordinators',
+          '[Apple Support: Thread border routers](https://support.apple.com/en-us/102078)',
+          '[Google Nest Help: Thread](https://support.google.com/googlenest/answer/9249088?hl=en)',
+          '[Amazon Developer: Thread support](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)',
+          '[Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)',
+          '[SwitchBot API documentation](https://github.com/OpenWonderLabs/SwitchBotAPI): infrared remote devices',
+        ],
+      },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Smart Home for Beginners: Where to Start in 2026',
-      description: 'New to smart homes? See what you need, how to choose a hub, and how to set up one room with local-capable devices and simple automations.',
+      description: 'New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations.',
       url: 'https://www.promptquorum.com/smart-home/smart-home-for-beginners-where-to-start',
       inLanguage: 'en',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-18',
+      dateModified: '2026-12-19',
       about: [{ '@type': 'Thing', name: 'Smart home setup' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'en',
-      mainEntity: [
-        { '@type': 'Question', name: 'What should I buy first for a smart home?', acceptedAnswer: { '@type': 'Answer', text: 'A hub first, ideally a local-first one like Home Assistant, plus a Zigbee coordinator and a couple of Zigbee bulbs or a sensor. The hub determines what works together.' } },
-        { '@type': 'Question', name: 'Is it expensive to start a smart home?', acceptedAnswer: { '@type': 'Answer', text: 'No, if you start small. A local hub and a few Zigbee devices in one room is inexpensive, and you expand gradually.' } },
-        { '@type': 'Question', name: 'Do I need to code to set up a smart home?', acceptedAnswer: { '@type': 'Answer', text: 'No. Common setups and automations are configured through a graphical interface. YAML is optional for advanced automations.' } },
-        { '@type': 'Question', name: 'How do I choose a smart home hub as a beginner?', acceptedAnswer: { '@type': 'Answer', text: 'Choose by priority: Home Assistant for privacy and offline control, your existing Alexa, Google Home, or Apple Home hub for the simplest start, IKEA DIRIGERA if you mostly buy IKEA. Matter devices can usually move between compatible controllers later.' } },
-        { '@type': 'Question', name: 'What do I need to start a smart home?', acceptedAnswer: { '@type': 'Answer', text: 'A hub or controller, two or three starter devices, a stable home network, and a phone app. Zigbee or Thread devices also need a coordinator or border router, which many hubs include.' } },
-        { '@type': 'Question', name: 'What is the best smart home setup for a small apartment?', acceptedAnswer: { '@type': 'Answer', text: 'One hub near the router, two or three bulbs or plugs, one motion sensor, and one door sensor. Renters should prefer plug-in devices over in-wall switches.' } },
-        { '@type': 'Question', name: 'Cloud or local for beginners?', acceptedAnswer: { '@type': 'Answer', text: 'Cloud is easier to start, but a local-first hub keeps data private and works offline. If privacy matters, starting local-first avoids a harder migration later.' } },
-      ],
     },
   },
 
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-18',
-    last_full_refresh: '2026-10-18',
-    next_refresh_due: '2027-04-18',
+    dateModified: '2026-12-19',
+    last_full_refresh: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Smart Home Foundations',
     heroImage: '/images/smart-home-for-beginners-where-to-start-overview-hero-ar.webp',
     title: 'المنزل الذكي للمبتدئين: من أين تبدأ في ⁨2026⁩',
-    seoTitle: 'المنزل الذكي للمبتدئين ⁨2026⁩: أي مركز تختار ومن أين تبدأ',
+    seoTitle: 'المنزل الذكي للمبتدئين ⁨2026⁩: أي مركز ومن أين تبدأ',
     intro:
       'الطريقة الموثوقة لبدء منزل ذكي في 2026 هي اختيار مركز واحد، وإعداد غرفة واحدة، وإضافة عدد قليل من الأجهزة ذات القدرة المحلية، وأتمتة بضع روتينات قبل التوسع. يقدم هذا الدليل للمبتدئين مسارًا خطوة بخطوة، ويوصي بنهج محلي أولًا للخصوصية، ويُشير إلى الأخطاء التي تؤدي إلى درج مليء بأجهزة غير متوافقة.',
     metaDescription:
-      'جديد على المنازل الذكية؟ تعرّف على ما تحتاجه، وكيف تختار مركزًا، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة. دليل عملي للمبتدئين.',
+      'جديد على المنازل الذكية؟ ماذا تشتري أولًا، وهل تحتاج إلى مركز، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة خطوة بخطوة.',
     twitterDescription:
       'جديد على المنازل الذكية؟ ما تحتاجه، وكيف تختار المركز، وإعداد غرفة واحدة بأجهزة ذات قدرة محلية وبضع أتمتات.',
     readTime: '8 دقائق للقراءة',
@@ -282,7 +313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'كيف أبدأ منزلًا ذكيًا كمبتدئ؟',
         answer:
-          'اختر مركزًا، وابدأ بغرفة واحدة، وأضف عدة أجهزة ذات قدرة محلية (مصابيح وحساسًا وقابس)، وأعدّ أتمتة أو اثنتين. اجعل ذلك يعمل قبل التوسع. اختيار مركز محلي أولًا مثل Home Assistant من البداية يُبقي بياناتك خاصة ويتجنب إعادة كل شيء من جديد لاحقًا.',
+          'اختر مركزًا، وابدأ بغرفة واحدة، وأضف عدة أجهزة ذات قدرة محلية (مصابيح وحساسًا وقابس)، وأعدّ أتمتة أو اثنتين. اجعل ذلك يعمل قبل التوسع. اختيار مركز محلي أولًا مثل Home Assistant من البداية يساعد على إبقاء بياناتك خاصة وقد يوفّر عليك إعادة إعداد نظامك لاحقًا.',
         bullets: [
           'الخطوة 1: اختر مركزًا (محلي أولًا إذا كانت الخصوصية تهم)',
           'الخطوة 2: ابدأ بغرفة واحدة',
@@ -290,12 +321,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الخطوة 4: أنشئ أتمتة أو اثنتين',
           'الخطوة 5: أضف الصوت/الذكاء الاصطناعي لاحقًا، ثم وسّع',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'ملخص سريع', anchor: 'tldr' },
       { label: 'ما الذي تحتاجه', anchor: 'what-you-need' },
+      { label: 'هل تحتاج إلى مركز؟', anchor: 'need-hub' },
       { label: 'الخطوة 1: اختر مركزًا', anchor: 'step-hub' },
       { label: 'أي مركز تشتري', anchor: 'hub-choice' },
       { label: 'الخطوة 2: غرفة واحدة', anchor: 'step-room' },
@@ -308,7 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'ابدأ منزلًا ذكيًا باختيار مركز، وإعداد غرفة ببضعة أجهزة محلية، وأتمتة روتين، ثم التوسع.' },
-      { type: 'plain-terms', content: 'أكبر خطأ للمبتدئ هو شراء الكثير من الأجهزة دفعة واحدة. بدلًا من ذلك، اختر مركزًا، وجهّز غرفة ببضعة أجهزة محلية، وأعدّ أتمتة بسيطة، ثم انمُ من هناك. البدء محليًا أولًا يُبقي بياناتك خاصة ويتجنب إعادة الإعداد لاحقًا.' },
+      { type: 'plain-terms', content: 'أكبر خطأ للمبتدئ هو شراء الكثير من الأجهزة دفعة واحدة. بدلًا من ذلك، اختر مركزًا، وجهّز غرفة ببضعة أجهزة محلية، وأعدّ أتمتة بسيطة، ثم انمُ من هناك. البدء محليًا أولًا يساعد على إبقاء بياناتك خاصة وقد يوفّر عليك إعادة الإعداد لاحقًا.' },
     ],
     sections: {
       tldr: {
@@ -337,6 +369,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تطبيق على الهاتف، ويمكن اختياريًا التحكم الصوتي — يمكن تأجيل الصوت حتى تعمل الأساسيات (راجع الخطوة 5).',
         ],
       },
+      needHub: {
+        id: 'need-hub',
+        title: 'هل تحتاج إلى مركز للمنزل الذكي؟',
+        content:
+          '**ليس دائمًا: كثير من أجهزة Wi-Fi يعمل بتطبيق الشركة المصنّعة، أما أجهزة Zigbee فتحتاج إلى منسّق، وأجهزة Thread إلى موجّه حدودي.** يفيدك المركز عندما تريد أن تعمل علامات مختلفة معًا في تطبيق واحد وأتمتات مشتركة.',
+        columns: ['نوع الجهاز', 'عتاد إضافي', 'ماذا يعني'],
+        rows: [
+          { 'نوع الجهاز': 'Wi-Fi', 'عتاد إضافي': 'لا يحتاج مركزًا منفصلًا', 'ماذا يعني': 'يُتحكم به غالبًا بتطبيق الشركة' },
+          { 'نوع الجهاز': 'Matter عبر Wi-Fi', 'عتاد إضافي': 'متحكم Matter', 'ماذا يعني': 'سماعة ذكية أو مركز يضيفه إلى تطبيق واحد' },
+          { 'نوع الجهاز': 'Zigbee', 'عتاد إضافي': 'منسّق Zigbee', 'ماذا يعني': 'مدمج في مراكز كثيرة أو قطعة USB' },
+          { 'نوع الجهاز': 'Thread (ومنه Matter)', 'عتاد إضافي': 'موجّه حدودي Thread', 'ماذا يعني': 'مدمج في بعض السماعات وأجهزة التلفاز والمراكز' },
+          { 'نوع الجهاز': 'تلفاز أو مكيف بالأشعة', 'عتاد إضافي': 'مركز أشعة تحت الحمراء', 'ماذا يعني': 'يحل محل جهاز التحكم عن بُعد' },
+        ],
+        items: [
+          '**أجهزة مستقلة أم مركز:** الأجهزة المستقلة سريعة الإعداد لكنها تتوزع غالبًا على عدة تطبيقات. المركز يجمعها ويتيح لمستشعر واحد تشغيل جهاز آخر.',
+          '**يمكنك البدء دون مركز وإضافته لاحقًا.** يمكن إضافة أجهزة Matter إلى متحكم متوافق، فاختر Matter أو Zigbee إن كنت ستتوسع.',
+          '**أمثلة على موجّهات Thread الحدودية:** HomePod mini وHomePod (الجيل الثاني) وApple TV 4K (الجيل الثاني، أو الثالث بمنفذ Ethernet) وNest Hub (الجيل الثاني) وNest Wifi Pro وGoogle TV Streamer (4K) وEcho (الجيل الرابع).',
+          '**عند خلط العلامات:** يعتمد عدد المتحكمات المطلوبة على طريقة اتصال أجهزتك. يُستخدم [Matter](https://csa-iot.org/all-solutions/matter/) في منصات عدة، منها SmartThings، لذا تحقّق من دعم Matter قبل الشراء.',
+        ],
+      },
       stepHub: {
         id: 'step-hub',
         title: 'الخطوة 1: اختر مركزًا',
@@ -346,6 +398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'استخدم Home Assistant للتحكم المحلي الكامل — راجع [Home Assistant: دليل البدء](/ar/smart-home/home-assistant-getting-started).',
           'شغّله على Raspberry Pi للأساسيات، أو على mini PC إذا أردت ذكاءً اصطناعيًا محليًا لاحقًا.',
           'إذا أردت مجرد سهولة التوصيل والتشغيل، فالمنظومة السحابية هي البداية الأسهل.',
+          'السعر الموصى به لجهاز [Home Assistant Green](https://www.home-assistant.io/green/) هو 199 دولارًا أمريكيًا قبل الضريبة (تم التحقق في 19 ديسمبر 2026)؛ ومحوّل Zigbee أو Thread يُشترى منفصلًا، وقد تختلف الأسعار المحلية. يُوصى بالاشتراك الاختياري Home Assistant Link للتحكم الصوتي عبر Google أو Alexa.',
         ],
       },
       hubChoice: {
@@ -380,11 +433,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'الخطوة 3: أضف عدة أجهزة ذات قدرة محلية',
         content:
-          '**أضف عددًا صغيرًا من الأجهزة ذات القدرة المحلية — مصابيح Zigbee وحساس حركة وقابس — بدلًا من كثير من الأجهزة السحابية فقط.** هذا يُبقي إعدادك خاصًا وقابلًا للتوسع.',
+          '**أضف عددًا صغيرًا من الأجهزة ذات القدرة المحلية — مصابيح Zigbee وحساس حركة وقابس — بدلًا من كثير من الأجهزة السحابية فقط.** هذا يساعد على إبقاء إعدادك خاصًا وقابلًا للتوسع.',
         items: [
           'اختر أجهزة Zigbee أو Z-Wave أو Matter للتحكم المحلي — راجع [أفضل أجهزة المنزل الذكي 2026](/ar/smart-home/best-smart-home-devices-2026).',
           'أضف منسق Zigbee إلى مركزك للأجهزة العاملة بـ Zigbee.',
           'تجنب الأجهزة التي تحتاج حسابًا سحابيًا للتحكم الأساسي.',
+          'القابس الذكي جهاز أول سهل: لا يحتاج إلى تمديدات ويجعل مصباحك الحالي قابلًا للتحكم.',
+          'قبل شراء جهاز Wi-Fi تحقّق من نطاق Wi-Fi الذي يحتاجه، واحتفظ برمز الإعداد لأجهزة Matter.',
         ],
       },
       smallApartment: {
@@ -426,6 +481,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأخطاء الشائعة للمبتدئين',
         content:
           '**أكبر الأخطاء هي الشراء الزائد دفعة واحدة، واختيار أجهزة سحابية فقط، وتجاهل قرار المركز.** تجنّب هذه الأخطاء والباقي سهل.',
+        items: [
+          'قطع الكهرباء من مفتاح الحائط يفصل المصباح الذكي أيضًا. أبقِ المفتاح مشغّلًا أو استخدم مفتاحًا أو زرًا ذكيًا. يجب أن يتولى كهربائي مؤهل تركيب أي مفتاح داخل الجدار.',
+          'الشراء دون التحقق من توافق الجهاز مع مركزك ومن وجود ميزات تتطلب اشتراكًا مدفوعًا.',
+          'إهمال أساسيات الأمان: ثبّت التحديثات واستخدم كلمات مرور فريدة وفعّل التحقق بخطوتين إن توفر.',
+        ],
         columns: ['المرحلة', 'ما تشتريه', 'التكلفة النسبية'],
         rows: [
           { 'المرحلة': 'المركز', 'ما تشتريه': 'مركز محلي + منسق Zigbee', 'التكلفة النسبية': 'منخفضة–متوسطة' },
@@ -444,7 +504,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'كيف أختار مركز منزل ذكي كمبتدئ؟', a: 'اختر بحسب الأولوية. للخصوصية والتحكم دون اتصال، ابدأ بـ Home Assistant. لأبسط بداية، استخدم مركز Alexa أو Google Home أو Apple Home الذي تملكه بالفعل مع أجهزة Matter. وإذا كنت تشتري في الغالب من IKEA، فمركز DIRIGERA مدخل منخفض التكلفة. ويمكن عادةً نقل أجهزة Matter لاحقًا بين وحدات التحكم المتوافقة.' },
           { q: 'ماذا أحتاج لبدء منزل ذكي؟', a: 'مركز أو وحدة تحكم، وجهازان أو ثلاثة للبدء مثل مصباح أو قابس وحساس، وشبكة منزلية مستقرة، وتطبيق على الهاتف. تحتاج أجهزة Zigbee أو Thread أيضًا إلى منسق أو جهاز توجيه حدودي، وتتضمنه مراكز كثيرة بالفعل.' },
           { q: 'ما أفضل إعداد منزل ذكي لشقة صغيرة؟', a: 'مركز واحد قرب الراتر، ومصباحان أو ثلاثة أو قابسان، وحساس حركة واحد، وحساس باب واحد. ويُفضَّل للمستأجرين الأجهزة التي توصَل بالمقبس بدلًا من مفاتيح الجدار، مع إضافة أتمتات مثل ضوء ممر ليلي قبل التوسع.' },
-          { q: 'سحابة أم محلي للمبتدئين؟', a: 'المنظومات السحابية أسهل للبدء، لكن المركز المحلي أولًا يُبقي بياناتك خاصة ويعمل بدون اتصال. إذا كانت الخصوصية تهمك، فإن البدء محليًا أولًا يتجنب ترحيلًا أصعب لاحقًا، ولا يزال مناسبًا للمبتدئين.' },
+          { q: 'سحابة أم محلي للمبتدئين؟', a: 'المنظومات السحابية أسهل للبدء، لكن المركز المحلي أولًا يساعد على إبقاء بياناتك خاصة ويعمل بدون اتصال. إذا كانت الخصوصية تهمك، فإن البدء محليًا أولًا قد يوفّر عليك ترحيلًا أصعب لاحقًا، ولا يزال مناسبًا للمبتدئين.' },
+          { q: 'هل أحتاج إلى مركز للمنزل الذكي؟', a: 'ليس لكل جهاز. أجهزة Wi-Fi تعمل غالبًا بتطبيقها، لكن Zigbee يحتاج إلى منسّق وThread إلى موجّه حدودي، والمركز هو ما يجمع العلامات المختلفة في أتمتات مشتركة.' },
+          { q: 'هل يوجد طقم منزل ذكي للمبتدئين؟', a: 'تبيع بعض العلامات أطقمًا، ويمكنك تجميع طقمك: مركز وقابس أو مصباح ذكي ومستشعر. قبل شراء طقم تأكد أن أجهزته تدعم Matter أو Zigbee وتعمل مع مركزك.' },
+          { q: 'هل يمكنني التحكم بالتلفاز والمكيف أيضًا؟', a: 'إذا كانا يعملان بجهاز تحكم بالأشعة تحت الحمراء، فيمكن لمركز مثل SwitchBot Hub Mini إرسال أوامره. تأكد من دعم طرازك قبل الشراء.' },
         ],
       },
       relatedReading: {
@@ -458,44 +521,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ما هو المنزل الذكي؟](/ar/smart-home/what-is-a-smart-home) — الأساسيات أولًا',
         ],
       },
+      sources: {
+        id: 'sources',
+        title: 'المصادر',
+        items: [
+          '[Home Assistant Green](https://www.home-assistant.io/green/): السعر ومحوّلات الراديو',
+          '[توثيق Zigbee (ZHA) في Home Assistant](https://www.home-assistant.io/integrations/zha/): منسّقات Zigbee',
+          '[دعم Apple: موجّهات Thread الحدودية](https://support.apple.com/en-us/102078) (بالإنجليزية)',
+          '[مساعدة Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=ar)',
+          '[Amazon Developer: دعم Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html) (بالإنجليزية)',
+          '[Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)',
+          '[توثيق واجهة SwitchBot البرمجية](https://github.com/OpenWonderLabs/SwitchBotAPI): أجهزة الأشعة تحت الحمراء',
+        ],
+      },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'المنزل الذكي للمبتدئين: من أين تبدأ في 2026',
-      description: 'جديد على المنازل الذكية؟ تعرّف على ما تحتاجه، وكيف تختار مركزًا، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة. دليل عملي للمبتدئين.',
+      description: 'جديد على المنازل الذكية؟ ماذا تشتري أولًا، وهل تحتاج إلى مركز، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة خطوة بخطوة.',
       url: 'https://www.promptquorum.com/ar/smart-home/smart-home-for-beginners-where-to-start',
       inLanguage: 'ar',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-18',
+      dateModified: '2026-12-19',
       about: [{ '@type': 'Thing', name: 'إعداد المنزل الذكي' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ar',
-      mainEntity: [
-        { '@type': 'Question', name: 'ما الذي يجب أن أشتريه أولًا للمنزل الذكي؟', acceptedAnswer: { '@type': 'Answer', text: 'مركز أولًا، ويُفضَّل محليًا أولًا مثل Home Assistant، إضافةً إلى منسق Zigbee وبضعة مصابيح أو حساس. المركز يحدد ما يعمل معًا.' } },
-        { '@type': 'Question', name: 'هل بدء منزل ذكي مكلف؟', acceptedAnswer: { '@type': 'Answer', text: 'لا، إذا بدأت بصغير. مركز محلي وبضعة أجهزة Zigbee في غرفة واحدة غير مكلف، وتتوسع تدريجيًا.' } },
-        { '@type': 'Question', name: 'هل أحتاج إلى برمجة لإعداد منزل ذكي؟', acceptedAnswer: { '@type': 'Answer', text: 'لا. تُهيَّأ الإعدادات والأتمتات الشائعة عبر واجهة رسومية. YAML اختياري للأتمتات المتقدمة.' } },
-        { '@type': 'Question', name: 'كيف أختار مركز منزل ذكي كمبتدئ؟', acceptedAnswer: { '@type': 'Answer', text: 'اختر بحسب الأولوية: Home Assistant للخصوصية والتحكم دون اتصال، أو مركز Alexa أو Google Home أو Apple Home الموجود لديك لأبسط بداية، أو IKEA DIRIGERA إذا كنت تشتري في الغالب من IKEA. ويمكن عادةً نقل أجهزة Matter لاحقًا بين وحدات التحكم المتوافقة.' } },
-        { '@type': 'Question', name: 'ماذا أحتاج لبدء منزل ذكي؟', acceptedAnswer: { '@type': 'Answer', text: 'مركز أو وحدة تحكم، وجهازان أو ثلاثة للبدء، وشبكة منزلية مستقرة، وتطبيق على الهاتف. تحتاج أجهزة Zigbee أو Thread أيضًا إلى منسق أو جهاز توجيه حدودي، وتتضمنه مراكز كثيرة.' } },
-        { '@type': 'Question', name: 'ما أفضل إعداد منزل ذكي لشقة صغيرة؟', acceptedAnswer: { '@type': 'Answer', text: 'مركز واحد قرب الراتر، ومصباحان أو ثلاثة أو قابسان، وحساس حركة واحد، وحساس باب واحد. ويُفضَّل للمستأجرين الأجهزة التي توصَل بالمقبس بدلًا من مفاتيح الجدار.' } },
-        { '@type': 'Question', name: 'سحابة أم محلي للمبتدئين؟', acceptedAnswer: { '@type': 'Answer', text: 'السحابة أسهل للبدء، لكن المركز المحلي أولًا يُبقي البيانات خاصة ويعمل بدون اتصال. إذا كانت الخصوصية تهم، فالبدء محليًا أولًا يتجنب ترحيلًا أصعب لاحقًا.' } },
-      ],
     },
   },
 
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-18',
-    last_full_refresh: '2026-10-18',
-    next_refresh_due: '2027-04-18',
+    dateModified: '2026-12-19',
+    last_full_refresh: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Smart Home Foundations',
     heroImage: '/images/smart-home-for-beginners-where-to-start-overview-hero-de.webp',
     title: 'Smart Home für Einsteiger: Wo Sie 2026 starten',
@@ -503,7 +565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Der zuverlässige Weg, 2026 ein Smart Home zu starten, ist: einen Hub wählen, einen Raum einrichten, ein paar lokal-fähige Geräte hinzufügen und ein paar Routinen automatisieren, bevor Sie erweitern. Dieser Einsteiger-Leitfaden gibt einen Schritt-für-Schritt-Weg, empfiehlt für den Datenschutz einen Local-First-Ansatz und benennt die Fehler, die zu einer Schublade voller inkompatibler Geräte führen.',
     metaDescription:
-      'Neu im Smart Home? Was Sie brauchen, wie Sie einen Hub wählen und einen Raum mit lokal-fähigen Geräten und einfachen Automatisierungen einrichten.',
+      'Smart Home für Anfänger: Brauchen Sie einen Hub, was kaufen Sie zuerst und wie richten Sie den ersten Raum ein? Schritt für Schritt mit lokalen Geräten.',
     twitterDescription:
       'Neu im Smart Home? Was Sie brauchen, wie Sie einen Hub wählen und ein Starter-Setup für einen Raum mit lokal-fähigen Geräten und ein paar Automatisierungen.',
     readTime: '8 Min. Lesezeit',
@@ -526,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       de: {
         question: 'Wie starte ich als Einsteiger ein Smart Home?',
         answer:
-          'Wählen Sie einen Hub, beginnen Sie mit einem einzigen Raum, fügen Sie ein paar lokal-fähige Geräte hinzu (Leuchtmittel, einen Sensor, eine Steckdose) und richten Sie ein oder zwei Automatisierungen ein. Bringen Sie das zum Laufen, bevor Sie erweitern. Einen Local-First-Hub wie Home Assistant von Anfang an zu wählen hält Ihre Daten privat und erspart Ihnen, später alles neu zu machen.',
+          'Wählen Sie einen Hub, beginnen Sie mit einem einzigen Raum, fügen Sie ein paar lokal-fähige Geräte hinzu (Leuchtmittel, einen Sensor, eine Steckdose) und richten Sie ein oder zwei Automatisierungen ein. Bringen Sie das zum Laufen, bevor Sie erweitern. Einen Local-First-Hub wie Home Assistant von Anfang an zu wählen hilft, Ihre Daten privat zu halten, und kann Ihnen eine spätere Neueinrichtung ersparen.',
         bullets: [
           'Schritt 1: einen Hub wählen (Local-First, wenn Datenschutz zählt)',
           'Schritt 2: mit einem Raum beginnen',
@@ -534,12 +596,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Schritt 4: ein oder zwei Automatisierungen erstellen',
           'Schritt 5: Sprache/KI später hinzufügen, dann erweitern',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Kurzfassung', anchor: 'tldr' },
       { label: 'Was Sie brauchen', anchor: 'what-you-need' },
+      { label: 'Brauchen Sie einen Hub?', anchor: 'need-hub' },
       { label: 'Schritt 1: Einen Hub wählen', anchor: 'step-hub' },
       { label: 'Welchen Hub kaufen', anchor: 'hub-choice' },
       { label: 'Schritt 2: Ein Raum', anchor: 'step-room' },
@@ -552,7 +615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Starten Sie ein Smart Home, indem Sie einen Hub wählen, einen Raum mit ein paar lokal-fähigen Geräten einrichten, eine Routine automatisieren und dann erweitern.' },
-      { type: 'plain-terms', content: 'Der größte Einsteigerfehler ist, viele Geräte auf einmal zu kaufen. Wählen Sie stattdessen einen Hub, bringen Sie einen Raum mit ein paar lokalen Geräten zum Laufen, richten Sie eine einfache Automatisierung ein und wachsen Sie von dort. Local-First zu starten hält Ihre Daten privat und erspart Ihnen, Ihr Setup später neu zu machen.' },
+      { type: 'plain-terms', content: 'Der größte Einsteigerfehler ist, viele Geräte auf einmal zu kaufen. Wählen Sie stattdessen einen Hub, bringen Sie einen Raum mit ein paar lokalen Geräten zum Laufen, richten Sie eine einfache Automatisierung ein und wachsen Sie von dort. Local-First zu starten hilft, Ihre Daten privat zu halten, und kann Ihnen ersparen, Ihr Setup später neu zu machen.' },
     ],
     sections: {
       tldr: {
@@ -581,6 +644,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Eine Smartphone-App und optional Sprachsteuerung – Sprache kann warten, bis die Grundlagen funktionieren (siehe Schritt 5).',
         ],
       },
+      needHub: {
+        id: 'need-hub',
+        title: 'Brauchen Sie einen Smart-Home-Hub?',
+        content:
+          '**Nicht immer: Ein WLAN-Gerät läuft oft über die App des Herstellers, Zigbee-Geräte brauchen dagegen einen Koordinator und Thread-Geräte einen Border Router.** Ein Hub lohnt sich, sobald Geräte mehrerer Marken in einer App und in gemeinsamen Automatisierungen zusammenarbeiten sollen.',
+        columns: ['Gerätetyp', 'Zusätzliche Hardware', 'Bedeutung'],
+        rows: [
+          { 'Gerätetyp': 'WLAN', 'Zusätzliche Hardware': 'Kein eigener Hub', 'Bedeutung': 'Oft über die Hersteller-App steuerbar' },
+          { 'Gerätetyp': 'Matter über WLAN', 'Zusätzliche Hardware': 'Ein Matter-Controller', 'Bedeutung': 'Lautsprecher oder Hub bindet es in eine App ein' },
+          { 'Gerätetyp': 'Zigbee', 'Zusätzliche Hardware': 'Zigbee-Koordinator', 'Bedeutung': 'In vielen Hubs enthalten oder als USB-Stick' },
+          { 'Gerätetyp': 'Thread (auch Matter)', 'Zusätzliche Hardware': 'Thread Border Router', 'Bedeutung': 'In manchen Lautsprechern, TV-Boxen und Hubs' },
+          { 'Gerätetyp': 'Infrarot-TV/-Klima', 'Zusätzliche Hardware': 'Infrarot-Hub', 'Bedeutung': 'Ersetzt die Fernbedienung des Geräts' },
+        ],
+        items: [
+          '**Einzelgeräte oder Hub:** Einzelgeräte sind schnell eingerichtet, verteilen sich aber oft auf mehrere Apps. Ein Hub bündelt sie, sodass ein Sensor auch ein Gerät anderer Art schalten kann.',
+          '**Sie können ohne Hub beginnen und ihn später ergänzen.** Matter-Geräte lassen sich in einen kompatiblen Controller aufnehmen; wählen Sie deshalb Matter oder Zigbee, wenn Sie wachsen möchten.',
+          '**Beispiele für Thread Border Router:** HomePod mini, HomePod (2. Generation), Apple TV 4K (2. Generation oder 3. Generation mit Ethernet), Nest Hub (2. Generation), Nest Wifi Pro, Google TV Streamer (4K) und Echo (4. Generation).',
+          '**Marken mischen:** Wie viele Controller Sie brauchen, hängt davon ab, wie Ihre Geräte verbunden sind. [Matter](https://csa-iot.org/all-solutions/matter/) wird auf mehreren Plattformen genutzt, darunter SmartThings; prüfen Sie daher vor dem Kauf die Matter-Unterstützung.',
+        ],
+      },
       stepHub: {
         id: 'step-hub',
         title: 'Schritt 1: Einen Hub wählen',
@@ -590,6 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nutzen Sie Home Assistant für volle lokale Steuerung – siehe [Home Assistant: Erste Schritte](/de/smart-home/home-assistant-getting-started).',
           'Betreiben Sie ihn für die Grundlagen auf einem Raspberry Pi oder auf einem Mini-PC, wenn Sie später lokale KI wollen.',
           'Wenn Sie nur Plug-and-Play-Komfort wollen, ist ein Cloud-Ökosystem der einfachere Start.',
+          '[Home Assistant Green](https://www.home-assistant.io/green/) hat eine unverbindliche Preisempfehlung von 179 € inklusive Steuern (Stand 19. Dezember 2026); ein Zigbee- oder Thread-Adapter kostet extra. Das optionale Abo Home Assistant Link wird für die Sprachsteuerung über Google oder Alexa empfohlen.',
         ],
       },
       hubChoice: {
@@ -624,11 +708,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Schritt 3: Ein paar lokal-fähige Geräte hinzufügen',
         content:
-          '**Fügen Sie eine kleine Anzahl lokal-fähiger Geräte hinzu – Zigbee-Leuchtmittel, einen Bewegungssensor, eine Steckdose – statt vieler nur-Cloud-Geräte.** Das hält Ihr Setup privat und erweiterbar.',
+          '**Fügen Sie eine kleine Anzahl lokal-fähiger Geräte hinzu – Zigbee-Leuchtmittel, einen Bewegungssensor, eine Steckdose – statt vieler nur-Cloud-Geräte.** Das hilft, Ihr Setup privat und erweiterbar zu halten.',
         items: [
           'Wählen Sie Zigbee-, Z-Wave- oder Matter-Geräte für lokale Steuerung – siehe [beste Smart-Home-Geräte 2026](/de/smart-home/best-smart-home-devices-2026).',
           'Fügen Sie Ihrem Hub einen Zigbee-Koordinator für Zigbee-Geräte hinzu.',
           'Vermeiden Sie Geräte, die für die Grundsteuerung ein Cloud-Konto brauchen.',
+          'Eine smarte Steckdose ist ein einfaches erstes Gerät: Sie braucht keine Verkabelung und macht eine vorhandene Lampe schaltbar.',
+          'Prüfen Sie vor dem Kauf eines WLAN-Geräts, welches WLAN-Band es benötigt, und bewahren Sie bei Matter-Geräten den Einrichtungscode auf.',
         ],
       },
       smallApartment: {
@@ -670,6 +756,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufige Einsteigerfehler',
         content:
           '**Die größten Fehler sind, zu viel auf einmal zu kaufen, nur-Cloud-Geräte zu wählen und die Hub-Entscheidung zu überspringen.** Vermeiden Sie diese, und der Rest ist unkompliziert.',
+        items: [
+          'Wird die Lampe am Wandschalter stromlos, ist auch die smarte Glühlampe nicht erreichbar. Lassen Sie den Schalter an oder nutzen Sie einen smarten Schalter oder Taster. Unterputz-Schalter sollte eine Elektrofachkraft einbauen.',
+          'Kaufen, ohne zu prüfen, ob das Gerät mit Ihrem Hub funktioniert und ob Funktionen ein kostenpflichtiges Abo erfordern.',
+          'Sicherheitsgrundlagen auslassen: Updates einspielen, eigene Passwörter verwenden und, wo angeboten, die Zwei-Faktor-Anmeldung aktivieren.',
+        ],
         columns: ['Phase', 'Was kaufen', 'Relative Kosten'],
         rows: [
           { 'Phase': 'Hub', 'Was kaufen': 'Lokaler Hub + Zigbee-Koordinator', 'Relative Kosten': 'Niedrig–mittel' },
@@ -688,7 +779,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Wie wähle ich als Einsteiger einen Smart-Home-Hub?', a: 'Wählen Sie nach Priorität. Für Datenschutz und Offline-Steuerung starten Sie mit Home Assistant. Für den einfachsten Start nutzen Sie den Alexa-, Google-Home- oder Apple-Home-Hub, den Sie bereits besitzen, mit Matter-Geräten. Wenn Sie überwiegend IKEA kaufen, ist der DIRIGERA-Hub ein günstiger Einstieg. Matter-Geräte können später in der Regel zwischen kompatiblen Controllern wechseln.' },
           { q: 'Was brauche ich, um ein Smart Home zu starten?', a: 'Einen Hub oder Controller, zwei oder drei Starter-Geräte wie ein Leuchtmittel oder eine Steckdose und einen Sensor, ein stabiles Heimnetzwerk und eine Smartphone-App. Zigbee- oder Thread-Geräte brauchen zusätzlich einen Koordinator oder Border Router, den viele Hubs bereits enthalten.' },
           { q: 'Was ist das beste Smart-Home-Setup für eine kleine Wohnung?', a: 'Ein Hub in der Nähe des Routers, zwei oder drei Leuchtmittel oder Steckdosen, ein Bewegungssensor und ein Türsensor. Mieter sollten Zwischenstecker-Geräte gegenüber Wandschaltern bevorzugen und Automatisierungen wie ein nächtliches Flurlicht einrichten, bevor sie erweitern.' },
-          { q: 'Cloud oder lokal für Einsteiger?', a: 'Cloud-Ökosysteme sind einfacher zu starten, aber ein Local-First-Hub hält Ihre Daten privat und funktioniert offline. Wenn Datenschutz für Sie zählt, vermeidet ein Local-First-Start eine spätere, aufwendigere Migration – und er ist trotzdem einsteigerfreundlich.' },
+          { q: 'Cloud oder lokal für Einsteiger?', a: 'Cloud-Ökosysteme sind einfacher zu starten, aber ein Local-First-Hub hilft, Ihre Daten privat zu halten, und funktioniert offline. Wenn Datenschutz für Sie zählt, kann Ihnen ein Local-First-Start eine spätere, aufwendigere Migration ersparen – und er ist trotzdem einsteigerfreundlich.' },
+          { q: 'Brauche ich einen Smart-Home-Hub?', a: 'Nicht für jedes Gerät. WLAN-Geräte funktionieren oft mit eigener App, Zigbee-Geräte brauchen aber einen Koordinator und Thread-Geräte einen Border Router. Erst ein Hub verbindet verschiedene Marken in gemeinsamen Automatisierungen.' },
+          { q: 'Gibt es ein Smart-Home-Starterset für Einsteiger?', a: 'Manche Marken verkaufen Sets, Sie können aber selbst zusammenstellen: Hub, eine smarte Steckdose oder Lampe und ein Sensor. Prüfen Sie vor dem Kauf eines Sets, ob die Geräte Matter oder Zigbee nutzen und mit Ihrem Hub funktionieren.' },
+          { q: 'Kann ich auch Fernseher und Klimagerät steuern?', a: 'Wenn sie eine Infrarot-Fernbedienung haben, kann ein IR-Hub wie der SwitchBot Hub Mini deren Befehle senden. Prüfen Sie vor dem Kauf, ob Ihr Modell unterstützt wird.' },
         ],
       },
       relatedReading: {
@@ -702,44 +796,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Was ist ein Smart Home?](/de/smart-home/what-is-a-smart-home) – zuerst die Grundlagen',
         ],
       },
+      sources: {
+        id: 'sources',
+        title: 'Quellen',
+        items: [
+          '[Home Assistant Green](https://www.home-assistant.io/green/): Preis und Funkadapter',
+          '[Home-Assistant-Dokumentation zu Zigbee (ZHA)](https://www.home-assistant.io/integrations/zha/): Zigbee-Koordinatoren',
+          '[Apple Support: Thread Border Router](https://support.apple.com/de-de/102078)',
+          '[Google-Nest-Hilfe: Thread](https://support.google.com/googlenest/answer/9249088?hl=de)',
+          '[Amazon Developer: Thread-Unterstützung](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)',
+          '[Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)',
+          '[SwitchBot-API-Dokumentation](https://github.com/OpenWonderLabs/SwitchBotAPI): Infrarot-Geräte',
+        ],
+      },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Smart Home für Einsteiger: Wo Sie 2026 starten',
-      description: 'Neu im Smart Home? Was Sie brauchen, wie Sie einen Hub wählen und einen Raum mit lokal-fähigen Geräten und einfachen Automatisierungen einrichten.',
+      description: 'Smart Home für Anfänger: Brauchen Sie einen Hub, was kaufen Sie zuerst und wie richten Sie den ersten Raum ein? Schritt für Schritt mit lokalen Geräten.',
       url: 'https://www.promptquorum.com/de/smart-home/smart-home-for-beginners-where-to-start',
       inLanguage: 'de',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-18',
+      dateModified: '2026-12-19',
       about: [{ '@type': 'Thing', name: 'Smart-Home-Einrichtung' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'de',
-      mainEntity: [
-        { '@type': 'Question', name: 'Was sollte ich zuerst für ein Smart Home kaufen?', acceptedAnswer: { '@type': 'Answer', text: 'Zuerst einen Hub, idealerweise einen Local-First-Hub wie Home Assistant, plus einen Zigbee-Koordinator und ein paar Zigbee-Leuchtmittel oder einen Sensor. Der Hub bestimmt, was zusammenarbeitet.' } },
-        { '@type': 'Question', name: 'Ist es teuer, ein Smart Home zu starten?', acceptedAnswer: { '@type': 'Answer', text: 'Nein, wenn Sie klein anfangen. Ein lokaler Hub und ein paar Zigbee-Geräte in einem Raum sind günstig, und Sie erweitern schrittweise.' } },
-        { '@type': 'Question', name: 'Muss ich programmieren, um ein Smart Home einzurichten?', acceptedAnswer: { '@type': 'Answer', text: 'Nein. Übliche Setups und Automatisierungen werden über eine grafische Oberfläche konfiguriert. YAML ist für fortgeschrittene Automatisierungen optional.' } },
-        { '@type': 'Question', name: 'Wie wähle ich als Einsteiger einen Smart-Home-Hub?', acceptedAnswer: { '@type': 'Answer', text: 'Nach Priorität: Home Assistant für Datenschutz und Offline-Steuerung, Ihr vorhandener Alexa-, Google-Home- oder Apple-Home-Hub für den einfachsten Start, IKEA DIRIGERA, wenn Sie überwiegend IKEA kaufen. Matter-Geräte können später in der Regel zwischen kompatiblen Controllern wechseln.' } },
-        { '@type': 'Question', name: 'Was brauche ich, um ein Smart Home zu starten?', acceptedAnswer: { '@type': 'Answer', text: 'Einen Hub oder Controller, zwei oder drei Starter-Geräte, ein stabiles Heimnetzwerk und eine Smartphone-App. Zigbee- oder Thread-Geräte brauchen zusätzlich einen Koordinator oder Border Router, den viele Hubs enthalten.' } },
-        { '@type': 'Question', name: 'Was ist das beste Smart-Home-Setup für eine kleine Wohnung?', acceptedAnswer: { '@type': 'Answer', text: 'Ein Hub in der Nähe des Routers, zwei oder drei Leuchtmittel oder Steckdosen, ein Bewegungssensor und ein Türsensor. Mieter sollten Zwischenstecker-Geräte gegenüber Wandschaltern bevorzugen.' } },
-        { '@type': 'Question', name: 'Cloud oder lokal für Einsteiger?', acceptedAnswer: { '@type': 'Answer', text: 'Cloud ist einfacher zu starten, aber ein Local-First-Hub hält Daten privat und funktioniert offline. Wenn Datenschutz zählt, vermeidet ein Local-First-Start eine spätere Migration.' } },
-      ],
     },
   },
 
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-18',
-    last_full_refresh: '2026-10-18',
-    next_refresh_due: '2027-04-18',
+    dateModified: '2026-12-19',
+    last_full_refresh: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Smart Home Foundations',
     heroImage: '/images/smart-home-for-beginners-where-to-start-overview-hero-es.webp',
     title: 'Smart Home para Principiantes: Por Dónde Empezar en 2026',
@@ -747,7 +840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'La forma fiable de empezar un smart home en 2026 es: elegir un hub, montar una habitación, añadir unos pocos dispositivos con capacidad local y automatizar un par de rutinas antes de ampliar. Esta guía para principiantes da un camino paso a paso, recomienda un enfoque local-first por la privacidad y señala los errores que llevan a un cajón de dispositivos incompatibles.',
     metaDescription:
-      '¿Nuevo en smart home? Descubre qué necesitas, cómo elegir un hub y cómo montar una habitación con dispositivos locales y automatizaciones simples.',
+      '¿Nuevo en smart home? Qué comprar primero, si necesitas un hub y cómo montar una habitación con dispositivos locales y automatizaciones sencillas.',
     twitterDescription:
       '¿Nuevo en smart home? Qué necesitas, cómo elegir un hub y una configuración inicial de una habitación con dispositivos con capacidad local y un par de automatizaciones.',
     readTime: '8 min de lectura',
@@ -770,7 +863,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       es: {
         question: '¿Cómo empiezo un smart home como principiante?',
         answer:
-          'Elige un hub, empieza con una sola habitación, añade unos pocos dispositivos con capacidad local (bombillas, un sensor, un enchufe) y configura una o dos automatizaciones. Haz que eso funcione antes de ampliar. Elegir un hub local-first como Home Assistant desde el principio mantiene tus datos privados y evita rehacerlo todo después.',
+          'Elige un hub, empieza con una sola habitación, añade unos pocos dispositivos con capacidad local (bombillas, un sensor, un enchufe) y configura una o dos automatizaciones. Haz que eso funcione antes de ampliar. Elegir un hub local-first como Home Assistant desde el principio ayuda a mantener tus datos privados y puede ahorrarte tener que rehacer la configuración después.',
         bullets: [
           'Paso 1: elige un hub (local-first si la privacidad importa)',
           'Paso 2: empieza con una habitación',
@@ -778,12 +871,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Paso 4: crea una o dos automatizaciones',
           'Paso 5: añade voz/IA después, luego amplía',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Resumen', anchor: 'tldr' },
       { label: 'Qué necesitas', anchor: 'what-you-need' },
+      { label: '¿Necesitas un hub?', anchor: 'need-hub' },
       { label: 'Paso 1: Elige un hub', anchor: 'step-hub' },
       { label: 'Qué hub comprar', anchor: 'hub-choice' },
       { label: 'Paso 2: Una habitación', anchor: 'step-room' },
@@ -796,7 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Empieza un smart home eligiendo un hub, montando una habitación con unos pocos dispositivos con capacidad local, automatizando una rutina y luego ampliando.' },
-      { type: 'plain-terms', content: 'El mayor error de principiante es comprar muchos dispositivos a la vez. En su lugar, elige un hub, haz funcionar una habitación con un par de dispositivos locales, configura una automatización simple y crece desde ahí. Empezar local-first mantiene tus datos privados y evita rehacer tu configuración después.' },
+      { type: 'plain-terms', content: 'El mayor error de principiante es comprar muchos dispositivos a la vez. En su lugar, elige un hub, haz funcionar una habitación con un par de dispositivos locales, configura una automatización simple y crece desde ahí. Empezar local-first ayuda a mantener tus datos privados y puede ahorrarte rehacer tu configuración después.' },
     ],
     sections: {
       tldr: {
@@ -825,6 +919,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Una app en el móvil y, opcionalmente, control por voz: la voz puede esperar hasta que lo básico funcione (consulta el Paso 5).',
         ],
       },
+      needHub: {
+        id: 'need-hub',
+        title: '¿Necesitas un hub de smart home?',
+        content:
+          '**No siempre: un dispositivo Wi-Fi suele funcionar con la app de su fabricante, mientras que Zigbee necesita un coordinador y Thread un router de borde.** Un hub compensa cuando quieres que varias marcas funcionen juntas en una sola app y con automatizaciones comunes.',
+        columns: ['Tipo de dispositivo', 'Hardware extra', 'Qué implica'],
+        rows: [
+          { 'Tipo de dispositivo': 'Wi-Fi', 'Hardware extra': 'Sin hub aparte', 'Qué implica': 'Suele controlarse con la app del fabricante' },
+          { 'Tipo de dispositivo': 'Matter por Wi-Fi', 'Hardware extra': 'Un controlador Matter', 'Qué implica': 'Un altavoz o hub lo añade a una sola app' },
+          { 'Tipo de dispositivo': 'Zigbee', 'Hardware extra': 'Coordinador Zigbee', 'Qué implica': 'Incluido en muchos hubs, o en memoria USB' },
+          { 'Tipo de dispositivo': 'Thread (incl. Matter)', 'Hardware extra': 'Router de borde Thread', 'Qué implica': 'Lo traen algunos altavoces, TV boxes y hubs' },
+          { 'Tipo de dispositivo': 'TV o aire infrarrojo', 'Hardware extra': 'Hub de infrarrojos (IR)', 'Qué implica': 'Sustituye al mando del aparato' },
+        ],
+        items: [
+          '**Dispositivos sueltos o hub:** los sueltos se configuran rápido, pero a menudo quedan repartidos en varias apps. Un hub los reúne y permite que un sensor active otro dispositivo.',
+          '**Puedes empezar sin hub y añadirlo después.** Los dispositivos Matter se pueden añadir a un controlador compatible; elige Matter o Zigbee si piensas crecer.',
+          '**Ejemplos de routers de borde Thread:** HomePod mini, HomePod (2.ª generación), Apple TV 4K (2.ª generación, o 3.ª con Ethernet), Nest Hub (2.ª generación), Nest Wifi Pro, Google TV Streamer (4K) y Echo (4.ª generación).',
+          '**Si mezclas marcas:** cuántos controladores necesitas depende de cómo se conectan tus dispositivos. [Matter](https://csa-iot.org/all-solutions/matter/) se usa en varias plataformas, incluida SmartThings, así que comprueba la compatibilidad con Matter antes de comprar.',
+        ],
+      },
       stepHub: {
         id: 'step-hub',
         title: 'Paso 1: Elige un hub',
@@ -834,6 +948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Usa Home Assistant para control local total — consulta [Home Assistant: primeros pasos](/es/smart-home/home-assistant-getting-started).',
           'Ejecútalo en una Raspberry Pi para lo básico, o en un mini PC si quieres IA local más adelante.',
           'Si solo quieres comodidad plug-and-play, un ecosistema en la nube es el arranque más fácil.',
+          '[Home Assistant Green](https://www.home-assistant.io/green/) tiene un precio recomendado de 179 € con impuestos o 199 US$ sin ellos (comprobado el 19 de diciembre de 2026); el adaptador Zigbee o Thread va aparte. La suscripción opcional Home Assistant Link se recomienda para el control por voz con Google o Alexa.',
         ],
       },
       hubChoice: {
@@ -868,11 +983,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Paso 3: Añade unos pocos dispositivos con capacidad local',
         content:
-          '**Añade un número pequeño de dispositivos con capacidad local —bombillas Zigbee, un sensor de movimiento, un enchufe— en vez de muchos aparatos solo-nube.** Esto mantiene tu configuración privada y ampliable.',
+          '**Añade un número pequeño de dispositivos con capacidad local —bombillas Zigbee, un sensor de movimiento, un enchufe— en vez de muchos aparatos solo-nube.** Esto ayuda a mantener tu configuración privada y ampliable.',
         items: [
           'Elige dispositivos Zigbee, Z-Wave o Matter para control local — consulta [mejores dispositivos de smart home 2026](/es/smart-home/best-smart-home-devices-2026).',
           'Añade un coordinador Zigbee a tu hub para los dispositivos Zigbee.',
           'Evita dispositivos que necesiten una cuenta en la nube para el control básico.',
+          'Un enchufe inteligente es un buen primer dispositivo: no necesita cableado y permite controlar una lámpara que ya tienes.',
+          'Antes de comprar un dispositivo Wi-Fi, comprueba qué banda Wi-Fi necesita y guarda el código de configuración de los dispositivos Matter.',
         ],
       },
       smallApartment: {
@@ -914,6 +1031,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Errores comunes de principiante',
         content:
           '**Los mayores errores son comprar demasiado a la vez, elegir dispositivos solo-nube y saltarse la decisión del hub.** Evítalos y el resto es sencillo.',
+        items: [
+          'Cortar la corriente en el interruptor de la pared deja sin conexión a la bombilla inteligente. Déjalo encendido o usa un interruptor o botón inteligente. La instalación de cualquier interruptor empotrado debe hacerla un electricista cualificado.',
+          'Comprar sin comprobar que el dispositivo funciona con tu hub y si alguna función exige una suscripción de pago.',
+          'Saltarse la seguridad básica: instala actualizaciones, usa contraseñas únicas y activa la verificación en dos pasos cuando exista.',
+        ],
         columns: ['Etapa', 'Qué comprar', 'Coste relativo'],
         rows: [
           { 'Etapa': 'Hub', 'Qué comprar': 'Hub local + coordinador Zigbee', 'Coste relativo': 'Bajo–medio' },
@@ -932,7 +1054,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Cómo elijo un hub de smart home siendo principiante?', a: 'Elige según tu prioridad. Para privacidad y control sin conexión, empieza con Home Assistant. Para el arranque más sencillo, usa el hub de Alexa, Google Home o Apple Home que ya tengas con dispositivos Matter. Si compras sobre todo IKEA, el hub DIRIGERA es una entrada económica. Los dispositivos Matter normalmente se pueden mover después entre controladores compatibles.' },
           { q: '¿Qué necesito para empezar un smart home?', a: 'Un hub o controlador, dos o tres dispositivos iniciales como una bombilla o enchufe y un sensor, una red doméstica estable y una app en el móvil. Los dispositivos Zigbee o Thread también necesitan un coordinador o border router, que muchos hubs ya incluyen.' },
           { q: '¿Cuál es la mejor configuración de smart home para un piso pequeño?', a: 'Un hub cerca del router, dos o tres bombillas o enchufes, un sensor de movimiento y un sensor de puerta. Quien vive de alquiler debería preferir dispositivos enchufables a interruptores empotrados y añadir automatizaciones como una luz de pasillo nocturna antes de ampliar.' },
-          { q: '¿Nube o local para principiantes?', a: 'Los ecosistemas en la nube son más fáciles de empezar, pero un hub local-first mantiene tus datos privados y funciona sin conexión. Si la privacidad te importa, empezar local-first evita una migración más difícil después, y sigue siendo apto para principiantes.' },
+          { q: '¿Nube o local para principiantes?', a: 'Los ecosistemas en la nube son más fáciles de empezar, pero un hub local-first ayuda a mantener tus datos privados y funciona sin conexión. Si la privacidad te importa, empezar local-first puede ahorrarte una migración más difícil después, y sigue siendo apto para principiantes.' },
+          { q: '¿Necesito un hub de smart home?', a: 'No para todos los dispositivos. Los Wi-Fi suelen funcionar con su propia app, pero Zigbee necesita un coordinador y Thread un router de borde; el hub une marcas distintas en automatizaciones comunes.' },
+          { q: '¿Hay kits de inicio de smart home para principiantes?', a: 'Algunas marcas venden kits, pero puedes montar el tuyo: un hub, un enchufe o bombilla y un sensor. Antes de comprar un kit, comprueba que sus dispositivos usan Matter o Zigbee y funcionan con tu hub.' },
+          { q: '¿Puedo controlar también la tele y el aire acondicionado?', a: 'Si tienen mando por infrarrojos, un hub IR como SwitchBot Hub Mini puede enviar sus órdenes. Comprueba que tu modelo es compatible antes de comprar.' },
         ],
       },
       relatedReading: {
@@ -946,52 +1071,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[¿Qué es un smart home?](/es/smart-home/what-is-a-smart-home) — primero lo básico',
         ],
       },
+      sources: {
+        id: 'sources',
+        title: 'Fuentes',
+        items: [
+          '[Home Assistant Green](https://www.home-assistant.io/green/): precio y adaptadores de radio',
+          '[Documentación de Zigbee (ZHA) de Home Assistant](https://www.home-assistant.io/integrations/zha/): coordinadores Zigbee',
+          '[Soporte de Apple: routers de borde Thread](https://support.apple.com/es-es/102078)',
+          '[Ayuda de Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=es)',
+          '[Amazon Developer: compatibilidad con Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)',
+          '[Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)',
+          '[Documentación de la API de SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI): dispositivos infrarrojos',
+        ],
+      },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Smart Home para Principiantes: Por Dónde Empezar en 2026',
-      description: '¿Nuevo en smart home? Descubre qué necesitas, cómo elegir un hub y cómo montar una habitación con dispositivos locales y automatizaciones simples.',
+      description: '¿Nuevo en smart home? Qué comprar primero, si necesitas un hub y cómo montar una habitación con dispositivos locales y automatizaciones sencillas.',
       url: 'https://www.promptquorum.com/es/smart-home/smart-home-for-beginners-where-to-start',
       inLanguage: 'es',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-18',
+      dateModified: '2026-12-19',
       about: [{ '@type': 'Thing', name: 'Configuración de smart home' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'es',
-      mainEntity: [
-        { '@type': 'Question', name: '¿Qué debería comprar primero para un smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Primero un hub, idealmente uno local-first como Home Assistant, más un coordinador Zigbee y un par de bombillas o un sensor Zigbee. El hub determina qué funciona junto.' } },
-        { '@type': 'Question', name: '¿Es caro empezar un smart home?', acceptedAnswer: { '@type': 'Answer', text: 'No, si empiezas en pequeño. Un hub local y unos pocos dispositivos Zigbee en una habitación es barato, y amplías poco a poco.' } },
-        { '@type': 'Question', name: '¿Necesito programar para montar un smart home?', acceptedAnswer: { '@type': 'Answer', text: 'No. Las configuraciones y automatizaciones comunes se configuran mediante una interfaz gráfica. YAML es opcional para automatizaciones avanzadas.' } },
-        { '@type': 'Question', name: '¿Cómo elijo un hub de smart home siendo principiante?', acceptedAnswer: { '@type': 'Answer', text: 'Elige según tu prioridad: Home Assistant para privacidad y control sin conexión, tu hub actual de Alexa, Google Home o Apple Home para el arranque más sencillo, IKEA DIRIGERA si compras sobre todo IKEA. Los dispositivos Matter normalmente se pueden mover después entre controladores compatibles.' } },
-        { '@type': 'Question', name: '¿Qué necesito para empezar un smart home?', acceptedAnswer: { '@type': 'Answer', text: 'Un hub o controlador, dos o tres dispositivos iniciales, una red doméstica estable y una app en el móvil. Los dispositivos Zigbee o Thread también necesitan un coordinador o border router, que muchos hubs incluyen.' } },
-        { '@type': 'Question', name: '¿Cuál es la mejor configuración de smart home para un piso pequeño?', acceptedAnswer: { '@type': 'Answer', text: 'Un hub cerca del router, dos o tres bombillas o enchufes, un sensor de movimiento y un sensor de puerta. Quien vive de alquiler debería preferir dispositivos enchufables a interruptores empotrados.' } },
-        { '@type': 'Question', name: '¿Nube o local para principiantes?', acceptedAnswer: { '@type': 'Answer', text: 'La nube es más fácil de empezar, pero un hub local-first mantiene tus datos privados y funciona sin conexión. Si la privacidad importa, empezar local-first evita una migración más difícil después.' } },
-      ],
     },
   },
 
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-18',
-    last_full_refresh: '2026-10-18',
-    next_refresh_due: '2027-04-18',
+    dateModified: '2026-12-19',
+    last_full_refresh: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Smart Home Foundations',
     heroImage: '/images/smart-home-for-beginners-where-to-start-overview-hero-ko.webp',
     title: '스마트홈 입문: 2026년 시작 방법 완전 가이드',
-    seoTitle: '스마트홈 입문 2026: 어떤 허브를 사고 어디서 시작할까',
+    seoTitle: '스마트홈 입문 2026: 원룸 최소 구성과 허브 고르기',
     intro:
       '2026년 스마트홈을 시작하는 안정적인 방법은 허브를 선택하고, 한 방을 구성하고, 로컬 지원 기기 몇 가지를 추가하고, 확장하기 전에 루틴 자동화 한두 개를 설정하는 것입니다. 이 입문 가이드는 단계별 경로를 제공하고, 프라이버시를 위한 로컬 우선 접근 방식을 추천하며, 호환되지 않는 기기 서랍으로 이어지는 실수를 짚어줍니다.',
     metaDescription:
-      '스마트홈이 처음이라면? 필요한 준비물, 허브 고르는 법, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.',
+      '스마트홈이 처음이라면? 원룸에서 먼저 살 것, 허브가 필요한 경우, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.',
     twitterDescription:
       '스마트홈이 처음이라면? 필요한 준비물, 허브 선택법, 로컬 지원 기기와 자동화 몇 가지로 한 방을 구성하는 방법.',
     readTime: '8분 분량',
@@ -1014,7 +1138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ko: {
         question: '초보자로서 스마트홈을 어떻게 시작합니까?',
         answer:
-          '허브를 선택하고, 한 방만 시작하고, 로컬 지원 기기(전구, 센서, 플러그) 몇 가지를 추가하고, 자동화 한두 개를 설정하십시오. 확장하기 전에 그것이 잘 작동하도록 하십시오. 처음부터 Home Assistant와 같은 로컬 우선 허브를 선택하면 데이터가 프라이빗하게 유지되고 나중에 다시 설정하는 일을 피할 수 있습니다.',
+          '허브를 선택하고, 한 방만 시작하고, 로컬 지원 기기(전구, 센서, 플러그) 몇 가지를 추가하고, 자동화 한두 개를 설정하십시오. 확장하기 전에 그것이 잘 작동하도록 하십시오. 처음부터 Home Assistant와 같은 로컬 우선 허브를 선택하면 데이터를 비공개로 유지하는 데 도움이 되고 나중에 다시 설정하는 수고를 덜 수 있습니다.',
         bullets: [
           '1단계: 허브 선택(프라이버시가 중요하다면 로컬 우선)',
           '2단계: 한 방으로 시작',
@@ -1022,12 +1146,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '4단계: 자동화 한두 개 만들기',
           '5단계: 이후 음성/AI 추가, 그 다음 확장',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '요약', anchor: 'tldr' },
       { label: '필요한 준비물', anchor: 'what-you-need' },
+      { label: '허브가 꼭 필요할까?', anchor: 'need-hub' },
       { label: '1단계: 허브 선택', anchor: 'step-hub' },
       { label: '어떤 허브를 살까', anchor: 'hub-choice' },
       { label: '2단계: 한 방으로 시작', anchor: 'step-room' },
@@ -1040,7 +1165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: '허브를 선택하고, 로컬 지원 기기 몇 가지로 한 방을 구성하고, 루틴 자동화 하나를 설정한 뒤 확장하는 것으로 스마트홈을 시작하십시오.' },
-      { type: 'plain-terms', content: '초보자의 가장 큰 실수는 한꺼번에 기기를 많이 구매하는 것입니다. 대신 허브를 선택하고, 로컬 기기 한두 개로 한 방을 작동시키고, 간단한 자동화를 설정한 뒤 거기서부터 성장하십시오. 로컬 우선으로 시작하면 데이터가 프라이빗하게 유지되고 나중에 설정을 다시 하지 않아도 됩니다.' },
+      { type: 'plain-terms', content: '초보자의 가장 큰 실수는 한꺼번에 기기를 많이 구매하는 것입니다. 대신 허브를 선택하고, 로컬 기기 한두 개로 한 방을 작동시키고, 간단한 자동화를 설정한 뒤 거기서부터 성장하십시오. 로컬 우선으로 시작하면 데이터를 비공개로 유지하는 데 도움이 되고 나중에 설정을 다시 하는 수고를 덜 수 있습니다.' },
     ],
     sections: {
       tldr: {
@@ -1069,6 +1194,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '스마트폰 앱, 그리고 선택 사항으로 음성 제어 — 음성은 기본이 작동할 때까지 미뤄도 됩니다(5단계 참조).',
         ],
       },
+      needHub: {
+        id: 'need-hub',
+        title: '스마트홈 허브가 꼭 필요합니까?',
+        content:
+          '**항상 필요한 것은 아닙니다. Wi-Fi 기기는 제조사 앱으로 쓰는 경우가 많지만, Zigbee 기기에는 코디네이터가, Thread 기기에는 보더 라우터가 필요합니다.** 여러 브랜드 기기를 하나의 앱과 공통 자동화로 묶고 싶을 때 허브가 유용합니다.',
+        columns: ['기기 유형', '추가 하드웨어', '의미'],
+        rows: [
+          { '기기 유형': 'Wi-Fi', '추가 하드웨어': '별도 허브 불필요', '의미': '제조사 앱으로 제어하는 경우가 많음' },
+          { '기기 유형': 'Wi-Fi 방식 Matter', '추가 하드웨어': 'Matter 컨트롤러', '의미': '스피커나 허브로 한 앱에 추가' },
+          { '기기 유형': 'Zigbee', '추가 하드웨어': 'Zigbee 코디네이터', '의미': '여러 허브에 내장, 또는 USB 동글' },
+          { '기기 유형': 'Thread(Matter 포함)', '추가 하드웨어': 'Thread 보더 라우터', '의미': '일부 스피커, TV 박스, 허브에 내장' },
+          { '기기 유형': '적외선 TV·에어컨', '추가 하드웨어': '적외선(IR) 허브', '의미': '가전 리모컨 역할을 대신함' },
+        ],
+        items: [
+          '**단독 기기와 허브의 차이:** 단독 기기는 설정이 빠르지만 앱이 여러 개로 나뉘기 쉽습니다. 허브로 묶으면 한 센서가 다른 기기를 작동시킬 수 있습니다.',
+          '**허브 없이 시작한 뒤 나중에 추가할 수 있습니다.** Matter 기기는 호환 컨트롤러에 추가할 수 있으므로, 확장 계획이 있다면 Matter나 Zigbee를 고르십시오.',
+          '**Thread 보더 라우터 예시:** HomePod mini, HomePod(2세대), Apple TV 4K(2세대, 또는 3세대 이더넷 모델), Nest Hub(2세대), Nest Wifi Pro, Google TV Streamer(4K), Echo(4세대).',
+          '**여러 브랜드를 섞을 때:** 필요한 컨트롤러 수는 기기의 통신 방식에 따라 다릅니다. [Matter](https://csa-iot.org/all-solutions/matter/)는 SmartThings를 포함한 여러 플랫폼에서 사용되므로, 구매 전 Matter 지원 여부를 확인하십시오.',
+        ],
+      },
       stepHub: {
         id: 'step-hub',
         title: '1단계: 허브 선택',
@@ -1078,6 +1223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '완전한 로컬 제어를 위해 Home Assistant를 사용하십시오 — [Home Assistant 시작 가이드](/ko/smart-home/home-assistant-getting-started)를 참조하십시오.',
           '기본 사양에는 Raspberry Pi, 나중에 로컬 AI를 원한다면 미니 PC에서 실행하십시오.',
           '플러그-앤-플레이 편의성만 원한다면 클라우드 에코시스템이 가장 쉬운 출발점입니다.',
+          '[Home Assistant Green](https://www.home-assistant.io/green/)의 권장 소비자가는 세금 별도 199달러입니다(2026년 12월 19일 확인). Zigbee·Thread 어댑터는 별도이며 국내 판매가는 다를 수 있습니다. Google이나 Alexa 음성 제어에는 선택형 구독 서비스 Home Assistant Link가 권장됩니다.',
         ],
       },
       hubChoice: {
@@ -1112,11 +1258,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: '3단계: 로컬 지원 기기 몇 가지 추가',
         content:
-          '**클라우드 전용 기기를 많이 구매하는 대신 로컬 지원 기기(Zigbee 전구, 동작 센서, 플러그) 몇 가지를 추가하십시오.** 이렇게 하면 설정이 프라이빗하고 확장 가능하게 유지됩니다.',
+          '**클라우드 전용 기기를 많이 구매하는 대신 로컬 지원 기기(Zigbee 전구, 동작 센서, 플러그) 몇 가지를 추가하십시오.** 이렇게 하면 설정을 프라이빗하고 확장 가능하게 유지하는 데 도움이 됩니다.',
         items: [
           '로컬 제어를 위해 Zigbee, Z-Wave 또는 Matter 기기를 선택하십시오 — [2026 최고의 스마트홈 기기](/ko/smart-home/best-smart-home-devices-2026)를 참조하십시오.',
           'Zigbee 기기를 위해 허브에 Zigbee 코디네이터를 추가하십시오.',
           '기본 제어에 클라우드 계정이 필요한 기기는 피하십시오.',
+          '첫 기기로는 스마트 플러그가 간편합니다. 배선 작업 없이 기존 조명을 켜고 끌 수 있습니다.',
+          'Wi-Fi 기기를 사기 전에 필요한 Wi-Fi 주파수 대역을 확인하고, Matter 기기의 설정 코드는 보관하십시오.',
         ],
       },
       smallApartment: {
@@ -1158,6 +1306,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '흔한 초보자 실수',
         content:
           '**가장 큰 실수는 한꺼번에 너무 많이 구매하고, 클라우드 전용 기기를 선택하고, 허브 결정을 건너뛰는 것입니다.** 이를 피하면 나머지는 간단합니다.',
+        items: [
+          '벽 스위치로 전원을 끄면 스마트 전구도 제어할 수 없습니다. 스위치는 켜 두거나 스마트 스위치·버튼을 사용하십시오. 벽면 매립형 스위치는 자격을 갖춘 전기 기술자에게 설치를 맡기십시오.',
+          '보유한 허브와 호환되는지, 유료 구독이 필요한 기능이 있는지 확인하지 않고 구매하는 것.',
+          '기본 보안 생략: 업데이트를 설치하고, 고유한 비밀번호를 쓰고, 지원하면 2단계 인증을 켜십시오.',
+        ],
         columns: ['단계', '구매 항목', '상대적 비용'],
         rows: [
           { '단계': '허브', '구매 항목': '로컬 허브 + Zigbee 코디네이터', '상대적 비용': '저~중' },
@@ -1176,7 +1329,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '초보자는 스마트홈 허브를 어떻게 고릅니까?', a: '우선순위에 따라 고르십시오. 프라이버시와 오프라인 제어가 중요하다면 Home Assistant로 시작하십시오. 가장 간단한 시작을 원한다면 이미 가진 Alexa, Google Home 또는 Apple Home 허브에 Matter 기기를 연결하십시오. 주로 IKEA 제품을 산다면 DIRIGERA 허브가 저렴한 진입점입니다. Matter 기기는 보통 나중에 호환되는 컨트롤러 사이에서 옮길 수 있습니다.' },
           { q: '스마트홈을 시작하려면 무엇이 필요합니까?', a: '허브 또는 컨트롤러, 전구나 플러그와 센서 같은 입문용 기기 두세 개, 안정적인 가정 네트워크, 스마트폰 앱이 필요합니다. Zigbee 또는 Thread 기기에는 코디네이터나 보더 라우터도 필요한데, 많은 허브에 이미 포함되어 있습니다.' },
           { q: '작은 집에 가장 좋은 스마트홈 구성은 무엇입니까?', a: '공유기 근처의 허브 하나, 전구나 플러그 두세 개, 동작 센서 하나, 도어 센서 하나입니다. 월세 거주자는 벽 스위치보다 콘센트에 꽂는 기기를 선택하고, 확장하기 전에 밤에 복도 조명을 켜는 것 같은 자동화를 추가하는 것이 좋습니다.' },
-          { q: '초보자에게는 클라우드가 낫습니까, 로컬이 낫습니까?', a: '클라우드 에코시스템이 시작하기 더 쉽지만 로컬 우선 허브는 데이터를 프라이빗하게 유지하고 오프라인에서도 작동합니다. 프라이버시가 중요하다면 로컬 우선으로 시작하면 나중에 더 어려운 마이그레이션을 피할 수 있으며 여전히 초보자에게도 적합합니다.' },
+          { q: '초보자에게는 클라우드가 낫습니까, 로컬이 낫습니까?', a: '클라우드 에코시스템이 시작하기 더 쉽지만 로컬 우선 허브는 데이터를 비공개로 유지하는 데 도움이 되고 오프라인에서도 작동합니다. 프라이버시가 중요하다면 로컬 우선으로 시작하면 나중에 더 어려운 마이그레이션을 덜 수 있으며 여전히 초보자에게도 적합합니다.' },
+          { q: '스마트홈 허브가 꼭 필요합니까?', a: '모든 기기에 필요한 것은 아닙니다. Wi-Fi 기기는 전용 앱으로 쓰는 경우가 많지만 Zigbee는 코디네이터, Thread는 보더 라우터가 필요합니다. 여러 브랜드를 함께 자동화할 때 허브가 유용합니다.' },
+          { q: '원룸 스마트홈 스타터 키트가 필요합니까, 뭘 먼저 사야 합니까?', a: '키트가 꼭 필요하지는 않습니다. 브랜드별 키트도 있지만 허브, 스마트 플러그나 전구, 센서 하나로 직접 구성할 수 있습니다. 키트를 사기 전에 Matter나 Zigbee를 지원하고 허브와 호환되는지 확인하십시오.' },
+          { q: 'TV와 에어컨도 제어할 수 있습니까?', a: '적외선 리모컨을 쓰는 가전이라면 SwitchBot Hub Mini 같은 적외선 허브가 리모컨 신호를 보낼 수 있습니다. 구매 전에 지원 여부를 확인하십시오.' },
         ],
       },
       relatedReading: {
@@ -1190,52 +1346,51 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[스마트홈이란?](/ko/smart-home/what-is-a-smart-home) — 기초부터',
         ],
       },
+      sources: {
+        id: 'sources',
+        title: '출처',
+        items: [
+          '[Home Assistant Green](https://www.home-assistant.io/green/): 가격 및 무선 어댑터',
+          '[Home Assistant Zigbee(ZHA) 문서](https://www.home-assistant.io/integrations/zha/): Zigbee 코디네이터',
+          '[Apple 지원: Thread 보더 라우터](https://support.apple.com/en-us/102078) (영문)',
+          '[Google Nest 고객센터: Thread](https://support.google.com/googlenest/answer/9249088?hl=ko)',
+          '[Amazon Developer: Thread 지원](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html) (영문)',
+          '[Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)',
+          '[SwitchBot API 문서](https://github.com/OpenWonderLabs/SwitchBotAPI): 적외선 가전',
+        ],
+      },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '스마트홈 입문: 2026년 시작 방법 완전 가이드',
-      description: '스마트홈이 처음이라면? 필요한 준비물, 허브 고르는 법, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.',
+      description: '스마트홈이 처음이라면? 원룸에서 먼저 살 것, 허브가 필요한 경우, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.',
       url: 'https://www.promptquorum.com/ko/smart-home/smart-home-for-beginners-where-to-start',
       inLanguage: 'ko',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-18',
+      dateModified: '2026-12-19',
       about: [{ '@type': 'Thing', name: '스마트홈 설정' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ko',
-      mainEntity: [
-        { '@type': 'Question', name: '스마트홈을 위해 무엇을 먼저 구매해야 합니까?', acceptedAnswer: { '@type': 'Answer', text: '먼저 허브를 구매하십시오. 이상적으로는 Home Assistant와 같은 로컬 우선 허브, Zigbee 코디네이터, Zigbee 전구나 센서 한두 개입니다. 허브가 무엇이 함께 작동하는지 결정합니다.' } },
-        { '@type': 'Question', name: '스마트홈 시작이 비쌉니까?', acceptedAnswer: { '@type': 'Answer', text: '작게 시작하면 그렇지 않습니다. 로컬 허브와 한 방의 Zigbee 기기는 저렴하며 점진적으로 확장할 수 있습니다.' } },
-        { '@type': 'Question', name: '스마트홈 구성에 프로그래밍이 필요합니까?', acceptedAnswer: { '@type': 'Answer', text: '아닙니다. 일반적인 설정과 자동화는 그래픽 인터페이스를 통해 구성됩니다. YAML은 고급 자동화에 선택 사항입니다.' } },
-        { '@type': 'Question', name: '초보자는 스마트홈 허브를 어떻게 고릅니까?', acceptedAnswer: { '@type': 'Answer', text: '우선순위에 따라 고르십시오. 프라이버시와 오프라인 제어는 Home Assistant, 가장 간단한 시작은 이미 가진 Alexa, Google Home 또는 Apple Home 허브, 주로 IKEA 제품을 산다면 IKEA DIRIGERA입니다. Matter 기기는 보통 나중에 호환되는 컨트롤러 사이에서 옮길 수 있습니다.' } },
-        { '@type': 'Question', name: '스마트홈을 시작하려면 무엇이 필요합니까?', acceptedAnswer: { '@type': 'Answer', text: '허브 또는 컨트롤러, 입문용 기기 두세 개, 안정적인 가정 네트워크, 스마트폰 앱이 필요합니다. Zigbee 또는 Thread 기기에는 코디네이터나 보더 라우터도 필요하며, 많은 허브에 포함되어 있습니다.' } },
-        { '@type': 'Question', name: '작은 집에 가장 좋은 스마트홈 구성은 무엇입니까?', acceptedAnswer: { '@type': 'Answer', text: '공유기 근처의 허브 하나, 전구나 플러그 두세 개, 동작 센서 하나, 도어 센서 하나입니다. 월세 거주자는 벽 스위치보다 콘센트에 꽂는 기기를 선택하는 것이 좋습니다.' } },
-        { '@type': 'Question', name: '초보자에게는 클라우드가 낫습니까, 로컬이 낫습니까?', acceptedAnswer: { '@type': 'Answer', text: '클라우드가 더 쉽지만 로컬 우선 허브는 데이터를 프라이빗하게 유지하고 오프라인에서도 작동합니다. 프라이버시가 중요하다면 로컬 우선으로 시작하면 나중에 마이그레이션을 피할 수 있습니다.' } },
-      ],
     },
   },
 
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-18',
-    last_full_refresh: '2026-10-18',
-    next_refresh_due: '2027-04-18',
+    dateModified: '2026-12-19',
+    last_full_refresh: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Smart Home Foundations',
     heroImage: '/images/smart-home-for-beginners-where-to-start-overview-hero-fr.webp',
     title: 'Maison Connectée pour Débutants : Par Où Commencer en 2026',
-    seoTitle: 'Maison Connectée Débutant 2026 : Quel Hub, Par Où Commencer',
+    seoTitle: 'Maison Connectée Débutant 2026 : Quel Hub, Où Commencer',
     intro:
       'La façon fiable de démarrer une maison connectée en 2026 est : choisir un hub, configurer une pièce, ajouter quelques appareils à capacité locale et automatiser quelques routines avant d\'étendre. Ce guide débutant donne un parcours pas à pas, recommande une approche local-first pour la confidentialité et signale les erreurs qui mènent à un tiroir d\'appareils incompatibles.',
     metaDescription:
-      'Débutant en maison connectée ? Ce qu\'il faut, comment choisir un hub et configurer une pièce avec des appareils locaux et des automatisations simples.',
+      'Maison connectée pour débutant : quoi acheter en premier, faut-il un hub et comment démarrer sans abonnement obligatoire, pièce par pièce, en local.',
     twitterDescription:
       'Nouveau dans la maison connectée ? Ce qu\'il faut, comment choisir un hub et une installation de départ pour une pièce avec des appareils à capacité locale et quelques automatisations.',
     readTime: '8 min de lecture',
@@ -1258,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       fr: {
         question: 'Comment démarrer une maison connectée en tant que débutant ?',
         answer:
-          'Choisissez un hub, commencez par une seule pièce, ajoutez quelques appareils à capacité locale (ampoules, un capteur, une prise) et configurez une ou deux automatisations. Faites fonctionner cela avant d\'étendre. Choisir un hub local-first comme Home Assistant dès le départ garde vos données privées et évite de tout refaire plus tard.',
+          'Choisissez un hub, commencez par une seule pièce, ajoutez quelques appareils à capacité locale (ampoules, un capteur, une prise) et configurez une ou deux automatisations. Faites fonctionner cela avant d\'étendre. Choisir un hub local-first comme Home Assistant dès le départ aide à garder vos données privées et peut vous éviter de refaire votre installation plus tard.',
         bullets: [
           'Étape 1 : choisir un hub (local-first si la confidentialité compte)',
           'Étape 2 : commencer par une pièce',
@@ -1266,12 +1421,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Étape 4 : créer une ou deux automatisations',
           'Étape 5 : ajouter voix/IA plus tard, puis étendre',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'En bref', anchor: 'tldr' },
       { label: 'Ce qu\'il vous faut', anchor: 'what-you-need' },
+      { label: 'Faut-il un hub ?', anchor: 'need-hub' },
       { label: 'Étape 1 : Choisir un hub', anchor: 'step-hub' },
       { label: 'Quel hub acheter', anchor: 'hub-choice' },
       { label: 'Étape 2 : Une pièce', anchor: 'step-room' },
@@ -1284,7 +1440,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Démarrez une maison connectée en choisissant un hub, en configurant une pièce avec quelques appareils à capacité locale, en automatisant une routine, puis en étendant.' },
-      { type: 'plain-terms', content: 'La plus grosse erreur de débutant est d\'acheter beaucoup d\'appareils d\'un coup. Choisissez plutôt un hub, faites fonctionner une pièce avec deux ou trois appareils locaux, configurez une automatisation simple et grandissez à partir de là. Démarrer en local-first garde vos données privées et évite de refaire votre installation plus tard.' },
+      { type: 'plain-terms', content: 'La plus grosse erreur de débutant est d\'acheter beaucoup d\'appareils d\'un coup. Choisissez plutôt un hub, faites fonctionner une pièce avec deux ou trois appareils locaux, configurez une automatisation simple et grandissez à partir de là. Démarrer en local-first aide à garder vos données privées et peut vous éviter de refaire votre installation plus tard.' },
     ],
     sections: {
       tldr: {
@@ -1313,6 +1469,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Une application mobile, et éventuellement la commande vocale — la voix peut attendre que les bases fonctionnent (voir l\'étape 5).',
         ],
       },
+      needHub: {
+        id: 'need-hub',
+        title: 'Faut-il un hub pour une maison connectée ?',
+        content:
+          '**Pas toujours : un appareil Wi-Fi fonctionne souvent avec l\'application de son fabricant, alors que Zigbee exige un coordinateur et Thread un routeur de bordure.** Un hub devient utile quand vous voulez réunir plusieurs marques dans une application et des automatisations communes.',
+        columns: ['Type d\'appareil', 'Matériel en plus', 'Ce que cela change'],
+        rows: [
+          { 'Type d\'appareil': 'Wi-Fi', 'Matériel en plus': 'Pas de hub séparé', 'Ce que cela change': 'Souvent piloté par l\'application du fabricant' },
+          { 'Type d\'appareil': 'Matter sur Wi-Fi', 'Matériel en plus': 'Un contrôleur Matter', 'Ce que cela change': 'Une enceinte ou un hub l\'ajoute à une application' },
+          { 'Type d\'appareil': 'Zigbee', 'Matériel en plus': 'Coordinateur Zigbee', 'Ce que cela change': 'Intégré à de nombreux hubs, ou clé USB' },
+          { 'Type d\'appareil': 'Thread (dont Matter)', 'Matériel en plus': 'Routeur de bordure Thread', 'Ce que cela change': 'Présent dans certaines enceintes, box et hubs' },
+          { 'Type d\'appareil': 'TV/clim infrarouge', 'Matériel en plus': 'Hub infrarouge', 'Ce que cela change': 'Remplace la télécommande de l\'appareil' },
+        ],
+        items: [
+          '**Appareils autonomes ou hub :** les appareils autonomes s\'installent vite mais se répartissent souvent entre plusieurs applications. Un hub les regroupe et permet à un capteur d\'en commander un autre.',
+          '**Vous pouvez commencer sans hub et l\'ajouter ensuite.** Les appareils Matter peuvent être ajoutés à un contrôleur compatible : choisissez Matter ou Zigbee si vous comptez agrandir.',
+          '**Exemples de routeurs de bordure Thread :** HomePod mini, HomePod (2e génération), Apple TV 4K (2e génération, ou 3e génération avec Ethernet), Nest Hub (2e génération), Nest Wifi Pro, Google TV Streamer (4K) et Echo (4e génération).',
+          '**Mélanger les marques :** le nombre de contrôleurs nécessaires dépend du mode de connexion de vos appareils. [Matter](https://csa-iot.org/all-solutions/matter/) est utilisé sur plusieurs plateformes, dont SmartThings : vérifiez la prise en charge de Matter avant d\'acheter.',
+        ],
+      },
       stepHub: {
         id: 'step-hub',
         title: 'Étape 1 : Choisir un hub',
@@ -1322,6 +1498,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Utilisez Home Assistant pour un contrôle local complet — voir [Home Assistant : premiers pas](/fr/smart-home/home-assistant-getting-started).',
           'Exécutez-le sur une Raspberry Pi pour les bases, ou sur un mini-PC si vous voulez de l\'IA locale plus tard.',
           'Si vous voulez juste la commodité prête à l\'emploi, un écosystème cloud est le démarrage le plus facile.',
+          '[Home Assistant Green](https://www.home-assistant.io/green/) a un prix public conseillé de 179 € taxes comprises (vérifié le 19 décembre 2026) ; un adaptateur Zigbee ou Thread est en plus. L\'abonnement facultatif Home Assistant Link est recommandé pour la commande vocale Google ou Alexa.',
         ],
       },
       hubChoice: {
@@ -1356,11 +1533,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Étape 3 : Ajouter quelques appareils à capacité locale',
         content:
-          '**Ajoutez un petit nombre d\'appareils à capacité locale — ampoules Zigbee, un capteur de mouvement, une prise — plutôt que beaucoup d\'appareils tout-cloud.** Cela garde votre installation privée et extensible.',
+          '**Ajoutez un petit nombre d\'appareils à capacité locale — ampoules Zigbee, un capteur de mouvement, une prise — plutôt que beaucoup d\'appareils tout-cloud.** Cela aide à garder votre installation privée et extensible.',
         items: [
           'Choisissez des appareils Zigbee, Z-Wave ou Matter pour le contrôle local — voir [meilleurs appareils de maison connectée 2026](/fr/smart-home/best-smart-home-devices-2026).',
           'Ajoutez un coordinateur Zigbee à votre hub pour les appareils Zigbee.',
           'Évitez les appareils qui nécessitent un compte cloud pour le contrôle de base.',
+          'Une prise connectée est un premier appareil facile : aucun câblage, et une lampe existante devient pilotable.',
+          'Avant d\'acheter un appareil Wi-Fi, vérifiez la bande Wi-Fi qu\'il demande et conservez le code de configuration des appareils Matter.',
         ],
       },
       smallApartment: {
@@ -1402,6 +1581,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erreurs fréquentes de débutant',
         content:
           '**Les plus grosses erreurs sont d\'acheter trop d\'un coup, de choisir des appareils tout-cloud et de sauter la décision du hub.** Évitez-les et le reste est simple.',
+        items: [
+          'Couper le courant à l\'interrupteur mural rend aussi l\'ampoule connectée injoignable. Laissez l\'interrupteur allumé, ou utilisez un interrupteur ou un bouton connecté. Faites installer tout interrupteur encastré par un électricien qualifié.',
+          'Acheter sans vérifier que l\'appareil fonctionne avec votre hub et si certaines fonctions exigent un abonnement payant.',
+          'Négliger la sécurité de base : installer les mises à jour, utiliser des mots de passe uniques et activer la double authentification quand elle existe.',
+        ],
         columns: ['Étape', 'Quoi acheter', 'Coût relatif'],
         rows: [
           { 'Étape': 'Hub', 'Quoi acheter': 'Hub local + coordinateur Zigbee', 'Coût relatif': 'Faible–moyen' },
@@ -1420,7 +1604,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Comment choisir un hub de maison connectée quand on débute ?', a: 'Choisissez selon votre priorité. Pour la confidentialité et le contrôle hors ligne, commencez avec Home Assistant. Pour le démarrage le plus simple, utilisez le hub Alexa, Google Home ou Apple Home que vous possédez déjà avec des appareils Matter. Si vous achetez surtout IKEA, le hub DIRIGERA est une entrée peu coûteuse. Les appareils Matter peuvent généralement passer plus tard d\'un contrôleur compatible à un autre.' },
           { q: 'De quoi ai-je besoin pour démarrer une maison connectée ?', a: 'D\'un hub ou contrôleur, de deux ou trois appareils de départ comme une ampoule ou une prise et un capteur, d\'un réseau domestique stable et d\'une application mobile. Les appareils Zigbee ou Thread demandent aussi un coordinateur ou un routeur de bordure, que de nombreux hubs intègrent déjà.' },
           { q: 'Quelle est la meilleure installation de maison connectée pour un petit appartement ?', a: 'Un hub près du routeur, deux ou trois ampoules ou prises, un capteur de mouvement et un capteur de porte. Les locataires devraient privilégier les appareils à brancher plutôt que les interrupteurs encastrés et ajouter des automatisations comme une lumière de couloir nocturne avant d\'étendre.' },
-          { q: 'Cloud ou local pour les débutants ?', a: 'Les écosystèmes cloud sont plus faciles à démarrer, mais un hub local-first garde vos données privées et fonctionne hors ligne. Si la confidentialité vous importe, démarrer en local-first évite une migration plus difficile plus tard, et reste adapté aux débutants.' },
+          { q: 'Cloud ou local pour les débutants ?', a: 'Les écosystèmes cloud sont plus faciles à démarrer, mais un hub local-first aide à garder vos données privées et fonctionne hors ligne. Si la confidentialité vous importe, démarrer en local-first peut vous épargner une migration plus difficile plus tard, et reste adapté aux débutants.' },
+          { q: 'Ai-je besoin d\'un hub de maison connectée ?', a: 'Pas pour chaque appareil. Les appareils Wi-Fi fonctionnent souvent avec leur propre application, mais Zigbee exige un coordinateur et Thread un routeur de bordure ; le hub réunit les marques dans des automatisations communes.' },
+          { q: 'Existe-t-il un kit de démarrage pour débutants ?', a: 'Certaines marques vendent des kits, mais vous pouvez composer le vôtre : un hub, une prise ou une ampoule connectée et un capteur. Avant d\'acheter un kit, vérifiez que ses appareils utilisent Matter ou Zigbee et fonctionnent avec votre hub.' },
+          { q: 'Puis-je aussi piloter la télévision et la climatisation ?', a: 'Si elles ont une télécommande infrarouge, un hub IR comme le SwitchBot Hub Mini peut envoyer ses commandes. Vérifiez que votre modèle est pris en charge avant d\'acheter.' },
         ],
       },
       relatedReading: {
@@ -1434,44 +1621,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Qu\'est-ce qu\'une maison connectée ?](/fr/smart-home/what-is-a-smart-home) — d\'abord les bases',
         ],
       },
+      sources: {
+        id: 'sources',
+        title: 'Sources',
+        items: [
+          '[Home Assistant Green](https://www.home-assistant.io/green/) : prix et adaptateurs radio',
+          '[Documentation Zigbee (ZHA) de Home Assistant](https://www.home-assistant.io/integrations/zha/) : coordinateurs Zigbee',
+          '[Assistance Apple : routeurs de bordure Thread](https://support.apple.com/en-us/102078) (en anglais)',
+          '[Aide Google Nest : Thread](https://support.google.com/googlenest/answer/9249088?hl=fr)',
+          '[Amazon Developer : prise en charge de Thread](https://developer.amazon.com/fr-FR/docs/alexa/smarthome/thread-support.html)',
+          '[Connectivity Standards Alliance : Matter](https://csa-iot.org/all-solutions/matter/)',
+          '[Documentation API SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI) : appareils infrarouges',
+        ],
+      },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Maison Connectée pour Débutants : Par Où Commencer en 2026',
-      description: 'Débutant en maison connectée ? Ce qu\'il faut, comment choisir un hub et configurer une pièce avec des appareils locaux et des automatisations simples.',
+      description: 'Maison connectée pour débutant : quoi acheter en premier, faut-il un hub et comment démarrer sans abonnement obligatoire, pièce par pièce, en local.',
       url: 'https://www.promptquorum.com/fr/smart-home/smart-home-for-beginners-where-to-start',
       inLanguage: 'fr',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-18',
+      dateModified: '2026-12-19',
       about: [{ '@type': 'Thing', name: 'Configuration de maison connectée' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'fr',
-      mainEntity: [
-        { '@type': 'Question', name: 'Que devrais-je acheter en premier pour une maison connectée ?', acceptedAnswer: { '@type': 'Answer', text: 'D\'abord un hub, idéalement un hub local-first comme Home Assistant, plus un coordinateur Zigbee et deux ou trois ampoules ou un capteur Zigbee. Le hub détermine ce qui fonctionne ensemble.' } },
-        { '@type': 'Question', name: 'Est-ce cher de démarrer une maison connectée ?', acceptedAnswer: { '@type': 'Answer', text: 'Non, si vous commencez petit. Un hub local et quelques appareils Zigbee dans une pièce sont peu coûteux, et vous étendez progressivement.' } },
-        { '@type': 'Question', name: 'Dois-je programmer pour monter une maison connectée ?', acceptedAnswer: { '@type': 'Answer', text: 'Non. Les configurations et automatisations courantes se configurent via une interface graphique. Le YAML est optionnel pour les automatisations avancées.' } },
-        { '@type': 'Question', name: 'Comment choisir un hub de maison connectée quand on débute ?', acceptedAnswer: { '@type': 'Answer', text: 'Selon la priorité : Home Assistant pour la confidentialité et le contrôle hors ligne, votre hub Alexa, Google Home ou Apple Home existant pour le démarrage le plus simple, IKEA DIRIGERA si vous achetez surtout IKEA. Les appareils Matter peuvent généralement passer plus tard d\'un contrôleur compatible à un autre.' } },
-        { '@type': 'Question', name: 'De quoi ai-je besoin pour démarrer une maison connectée ?', acceptedAnswer: { '@type': 'Answer', text: 'D\'un hub ou contrôleur, de deux ou trois appareils de départ, d\'un réseau domestique stable et d\'une application mobile. Les appareils Zigbee ou Thread demandent aussi un coordinateur ou un routeur de bordure, que de nombreux hubs intègrent.' } },
-        { '@type': 'Question', name: 'Quelle est la meilleure installation de maison connectée pour un petit appartement ?', acceptedAnswer: { '@type': 'Answer', text: 'Un hub près du routeur, deux ou trois ampoules ou prises, un capteur de mouvement et un capteur de porte. Les locataires devraient privilégier les appareils à brancher plutôt que les interrupteurs encastrés.' } },
-        { '@type': 'Question', name: 'Cloud ou local pour les débutants ?', acceptedAnswer: { '@type': 'Answer', text: 'Le cloud est plus facile à démarrer, mais un hub local-first garde vos données privées et fonctionne hors ligne. Si la confidentialité compte, démarrer en local-first évite une migration plus difficile.' } },
-      ],
     },
   },
 
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-18',
-    last_full_refresh: '2026-10-18',
-    next_refresh_due: '2027-04-18',
+    dateModified: '2026-12-19',
+    last_full_refresh: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Smart Home Foundations',
     heroImage: '/images/smart-home-for-beginners-where-to-start-overview-hero-ja.webp',
     title: 'スマートホーム初心者：2026年 どこから始めるか',
@@ -1479,7 +1665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '2026年にスマートホームを始める確実な方法は、ハブを選び、一部屋を整え、ローカル対応機器をいくつか追加し、拡張する前にいくつかのルーティンを自動化することです。本初心者ガイドは手順を示し、プライバシーのためにローカルファーストのアプローチを勧め、非互換機器でいっぱいの引き出しにつながる失敗を指摘します。',
     metaDescription:
-      'スマートホーム初心者向けに、必要なもの、ハブの選び方、ローカル対応機器を使った一部屋のセットアップと簡単な自動化の始め方を解説します。',
+      'スマートホーム初心者向けに、最初に買うもの、ハブが必要なケース、ローカル対応機器を使った一部屋の整え方と簡単な自動化を、順を追って解説します。',
     twitterDescription:
       'スマートホーム初心者？ 必要なもの、ハブの選び方、ローカル対応機器と少数の自動化で始める一部屋のスターター構成を紹介。',
     readTime: '8分で読める',
@@ -1502,7 +1688,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ja: {
         question: '初心者はどうやってスマートホームを始めればいいですか？',
         answer:
-          'ハブを選び、一部屋から始め、ローカル対応機器をいくつか（電球、センサー、プラグ）追加し、1〜2 個の自動化を設定します。それを動かしてから拡張しましょう。Home Assistant のようなローカルファーストのハブを最初から選べば、データをプライベートに保ち、後ですべてをやり直さずに済みます。',
+          'ハブを選び、一部屋から始め、ローカル対応機器をいくつか（電球、センサー、プラグ）追加し、1〜2 個の自動化を設定します。それを動かしてから拡張しましょう。Home Assistant のようなローカルファーストのハブを最初から選べば、データをプライベートに保ちやすくなり、後で設定をやり直す手間を省ける可能性があります。',
         bullets: [
           'ステップ1：ハブを選ぶ（プライバシー重視ならローカルファースト）',
           'ステップ2：一部屋から始める',
@@ -1510,12 +1696,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ステップ4：1〜2 個の自動化を作る',
           'ステップ5：音声/AI は後で追加し、それから拡張',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '要点まとめ', anchor: 'tldr' },
       { label: '必要なもの', anchor: 'what-you-need' },
+      { label: 'ハブは必要？', anchor: 'need-hub' },
       { label: 'ステップ1：ハブを選ぶ', anchor: 'step-hub' },
       { label: 'どのハブを買うか', anchor: 'hub-choice' },
       { label: 'ステップ2：一部屋', anchor: 'step-room' },
@@ -1528,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'ハブを選び、ローカル対応機器をいくつか入れた一部屋を整え、ルーティンを自動化し、それから拡張することでスマートホームを始めます。' },
-      { type: 'plain-terms', content: '最大の初心者の失敗は、機器を一度にたくさん買うことです。代わりにハブを選び、ローカル機器を2〜3 個入れた一部屋を動かし、簡単な自動化を設定し、そこから育てましょう。ローカルファーストで始めればデータをプライベートに保ち、後で設定をやり直さずに済みます。' },
+      { type: 'plain-terms', content: '最大の初心者の失敗は、機器を一度にたくさん買うことです。代わりにハブを選び、ローカル機器を2〜3 個入れた一部屋を動かし、簡単な自動化を設定し、そこから育てましょう。ローカルファーストで始めればデータをプライベートに保ちやすくなり、後で設定をやり直す手間を省ける可能性があります。' },
     ],
     sections: {
       tldr: {
@@ -1557,6 +1744,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'スマホアプリ、必要なら音声操作——音声は基本が動いてからで構いません（ステップ5を参照）。',
         ],
       },
+      needHub: {
+        id: 'need-hub',
+        title: 'スマートホームにハブは必要ですか？',
+        content:
+          '**必ずしも必要ではありません。Wi-Fi機器はメーカーのアプリで使えることが多い一方、Zigbee機器にはコーディネーター、Thread機器にはボーダールーターが必要です。** 複数メーカーの機器を一つのアプリと共通の自動化でまとめたいときに、ハブが役立ちます。',
+        columns: ['機器の種類', '追加で必要なもの', 'ポイント'],
+        rows: [
+          { '機器の種類': 'Wi-Fi', '追加で必要なもの': '専用ハブは不要', 'ポイント': 'メーカーのアプリで操作することが多い' },
+          { '機器の種類': 'Matter（Wi-Fi接続）', '追加で必要なもの': 'Matterコントローラー', 'ポイント': 'スピーカーやハブで一つのアプリに追加' },
+          { '機器の種類': 'Zigbee', '追加で必要なもの': 'Zigbeeコーディネーター', 'ポイント': '多くのハブに内蔵、またはUSBスティック' },
+          { '機器の種類': 'Thread（Matter含む）', '追加で必要なもの': 'Threadボーダールーター', 'ポイント': '一部のスピーカーやTV機器、ハブに内蔵' },
+          { '機器の種類': '赤外線のテレビ・エアコン', '追加で必要なもの': '赤外線（IR）ハブ', 'ポイント': '家電のリモコンの代わりになる' },
+        ],
+        items: [
+          '**単体機器とハブの違い：** 単体機器は設定が簡単ですが、アプリが分かれがちです。ハブでまとめると、あるセンサーをきっかけに別の機器を動かせます。',
+          '**ハブなしで始めて、後から追加することもできます。** Matter機器は対応コントローラーに登録できるため、拡張する予定ならMatterかZigbeeを選びましょう。',
+          '**Threadボーダールーターの例：** HomePod mini、HomePod（第2世代）、Apple TV 4K（第2世代、または第3世代のEthernetモデル）、Nest Hub（第2世代）、Nest Wifi Pro、Google TV Streamer（4K）、Echo（第4世代）。',
+          '**複数メーカーを組み合わせる場合：** 必要なコントローラーの数は、機器の接続方式によって異なります。[Matter](https://csa-iot.org/all-solutions/matter/)はSmartThingsを含む複数のプラットフォームで使われているため、購入前にMatter対応を確認してください。',
+        ],
+      },
       stepHub: {
         id: 'step-hub',
         title: 'ステップ1：ハブを選ぶ',
@@ -1566,6 +1773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '完全なローカル制御には Home Assistant を使う——[Home Assistant 入門](/ja/smart-home/home-assistant-getting-started)を参照。',
           '基本なら Raspberry Pi、後でローカル AI も欲しいならミニPCで動かす。',
           '手軽さだけが目的なら、クラウドエコシステムの方が始めやすいです。',
+          '[Home Assistant Green](https://www.home-assistant.io/green/) の希望小売価格は税抜199米ドルです（2026年12月19日確認）。ZigbeeやThreadのアダプターは別売りで、日本での販売価格は異なる場合があります。GoogleやAlexaで音声操作するには、任意の有料サービスHome Assistant Linkが推奨されています。',
         ],
       },
       hubChoice: {
@@ -1600,11 +1808,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'ステップ3：ローカル対応機器をいくつか追加',
         content:
-          '**多くのクラウド専用機器ではなく、少数のローカル対応機器——Zigbee 電球、人感センサー、プラグ——を追加しましょう。** これで設定をプライベートかつ拡張可能に保てます。',
+          '**多くのクラウド専用機器ではなく、少数のローカル対応機器——Zigbee 電球、人感センサー、プラグ——を追加しましょう。** これで設定をプライベートかつ拡張可能に保ちやすくなります。',
         items: [
           'ローカル制御には Zigbee、Z-Wave、Matter の機器を選ぶ——[最適なスマートホーム機器 2026](/ja/smart-home/best-smart-home-devices-2026)を参照。',
           'Zigbee 機器のためにハブへ Zigbee コーディネーターを追加。',
           '基本制御にクラウドアカウントを要する機器は避ける。',
+          '最初の機器にはスマートプラグが手軽です。配線工事なしで、今ある照明をオン・オフできるようになります。',
+          'Wi-Fi機器を買う前に必要なWi-Fiの周波数帯を確認し、Matter機器の設定コードは保管しておきましょう。',
         ],
       },
       smallApartment: {
@@ -1646,6 +1856,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある初心者の失敗',
         content:
           '**最大の失敗は、一度に買いすぎること、クラウド専用機器を選ぶこと、ハブの決定を飛ばすことです。** これらを避ければ、あとは簡単です。',
+        items: [
+          '壁のスイッチで電源を切ると、スマート電球は操作できなくなります。スイッチは入れたままにするか、スマートスイッチやボタンを使いましょう。壁に埋め込むスイッチの取り付けは、資格のある電気工事士に依頼してください。',
+          '手持ちのハブで使えるか、有料サブスクリプションが必要な機能がないかを確認せずに買うこと。',
+          '基本のセキュリティを省くこと。更新を適用し、使い回さないパスワードを使い、二段階認証があれば有効にしましょう。',
+        ],
         columns: ['段階', '何を買うか', '相対コスト'],
         rows: [
           { '段階': 'ハブ', '何を買うか': 'ローカルハブ + Zigbee コーディネーター', '相対コスト': '低〜中' },
@@ -1664,7 +1879,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '初心者はスマートホームハブをどう選べばいいですか？', a: '優先事項で選びましょう。プライバシーとオフライン制御なら Home Assistant から。最も簡単に始めるなら、すでに持っている Alexa、Google Home、Apple Home のハブと Matter 機器を使います。主に IKEA 製品を買うなら、DIRIGERA ハブが低コストな入り口です。Matter 機器は通常、後から対応する別のコントローラーに移せます。' },
           { q: 'スマートホームを始めるのに何が必要ですか？', a: 'ハブ（コントローラー）、電球やプラグとセンサーなどのスターター機器2〜3個、安定した家庭内ネットワーク、スマホアプリです。Zigbee や Thread の機器にはコーディネーターやボーダールーターも必要ですが、多くのハブにはすでに含まれています。' },
           { q: '小さな部屋に最適なスマートホーム構成は？', a: 'ルーターの近くにハブ1台、電球かプラグ2〜3個、人感センサー1つ、ドアセンサー1つです。賃貸の方は壁スイッチよりプラグ式の機器を選び、夜間の廊下灯などの自動化を足してから拡張しましょう。' },
-          { q: '初心者はクラウドとローカルのどちらが良いですか？', a:  'クラウドエコシステムは始めやすいですが、ローカルファーストのハブはデータをプライベートに保ち、オフラインで動きます。プライバシーが重要なら、ローカルファーストで始めると後の面倒な移行を避けられ、それでも初心者向けです。' },
+          { q: '初心者はクラウドとローカルのどちらが良いですか？', a:  'クラウドエコシステムは始めやすいですが、ローカルファーストのハブはデータをプライベートに保ちやすく、オフラインで動きます。プライバシーが重要なら、ローカルファーストで始めると後の面倒な移行を避けられる可能性があり、それでも初心者向けです。' },
+          { q: 'スマートホームにハブは必要ですか？', a: 'すべての機器に必要なわけではありません。Wi-Fi機器は専用アプリで使えることが多いですが、Zigbeeはコーディネーター、Threadはボーダールーターが必要です。メーカーをまたぐ自動化にはハブが役立ちます。' },
+          { q: '初心者向けのスターターキットはありますか？', a: 'メーカー各社のセットもありますが、ハブ、スマートプラグか電球、センサー1個で自分でも組めます。キットを買う前に、MatterかZigbee対応で手持ちのハブで使えるか確認してください。' },
+          { q: 'テレビやエアコンも操作できますか？', a: '赤外線リモコン対応の家電なら、SwitchBot Hub Miniなどの赤外線ハブでリモコン信号を送れます。購入前に対応を確認してください。' },
         ],
       },
       relatedReading: {
@@ -1678,44 +1896,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[スマートホームとは？](/ja/smart-home/what-is-a-smart-home) — まず基本',
         ],
       },
+      sources: {
+        id: 'sources',
+        title: '出典',
+        items: [
+          '[Home Assistant Green](https://www.home-assistant.io/green/)：価格と無線アダプター',
+          '[Home AssistantのZigbee（ZHA）ドキュメント](https://www.home-assistant.io/integrations/zha/)：Zigbeeコーディネーター',
+          '[Appleサポート：Threadボーダールーター](https://support.apple.com/ja-jp/102078)',
+          '[Google Nestヘルプ：Thread](https://support.google.com/googlenest/answer/9249088?hl=ja)',
+          '[Amazon Developer：Thread対応](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)',
+          '[Connectivity Standards Alliance：Matter](https://csa-iot.org/all-solutions/matter/)',
+          '[SwitchBot APIドキュメント](https://github.com/OpenWonderLabs/SwitchBotAPI)：赤外線家電',
+        ],
+      },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'スマートホーム初心者：2026年 どこから始めるか',
-      description: 'スマートホーム初心者向けに、必要なもの、ハブの選び方、ローカル対応機器を使った一部屋のセットアップと簡単な自動化の始め方を解説します。',
+      description: 'スマートホーム初心者向けに、最初に買うもの、ハブが必要なケース、ローカル対応機器を使った一部屋の整え方と簡単な自動化を、順を追って解説します。',
       url: 'https://www.promptquorum.com/ja/smart-home/smart-home-for-beginners-where-to-start',
       inLanguage: 'ja',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-18',
+      dateModified: '2026-12-19',
       about: [{ '@type': 'Thing', name: 'スマートホームの設定' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ja',
-      mainEntity: [
-        { '@type': 'Question', name: 'スマートホームに最初に何を買うべきですか？', acceptedAnswer: { '@type': 'Answer', text: 'まずハブ、できれば Home Assistant のようなローカルファーストのもの、それに Zigbee コーディネーターと Zigbee の電球かセンサーをいくつか。ハブが何を連携させるかを決めます。' } },
-        { '@type': 'Question', name: 'スマートホームを始めるのは高いですか？', acceptedAnswer: { '@type': 'Answer', text: '小さく始めれば高くありません。ローカルハブと一部屋分の Zigbee 機器なら安価で、少しずつ拡張します。' } },
-        { '@type': 'Question', name: 'スマートホームの設定にプログラミングは必要ですか？', acceptedAnswer: { '@type': 'Answer', text: 'いいえ。一般的な設定と自動化はグラフィカルな画面で行います。高度な自動化に YAML は任意です。' } },
-        { '@type': 'Question', name: '初心者はスマートホームハブをどう選べばいいですか？', acceptedAnswer: { '@type': 'Answer', text: '優先事項で選びます。プライバシーとオフライン制御なら Home Assistant、最も簡単に始めるなら手持ちの Alexa、Google Home、Apple Home のハブ、主に IKEA 製品なら IKEA DIRIGERA。Matter 機器は通常、後から対応する別のコントローラーに移せます。' } },
-        { '@type': 'Question', name: 'スマートホームを始めるのに何が必要ですか？', acceptedAnswer: { '@type': 'Answer', text: 'ハブ（コントローラー）、スターター機器2〜3個、安定した家庭内ネットワーク、スマホアプリです。Zigbee や Thread の機器にはコーディネーターやボーダールーターも必要ですが、多くのハブに含まれています。' } },
-        { '@type': 'Question', name: '小さな部屋に最適なスマートホーム構成は？', acceptedAnswer: { '@type': 'Answer', text: 'ルーターの近くにハブ1台、電球かプラグ2〜3個、人感センサー1つ、ドアセンサー1つです。賃貸の方は壁スイッチよりプラグ式の機器を選びましょう。' } },
-        { '@type': 'Question', name: '初心者はクラウドとローカルのどちらが良いですか？', acceptedAnswer: { '@type': 'Answer', text: 'クラウドは始めやすいですが、ローカルファーストのハブはデータをプライベートに保ち、オフラインで動きます。プライバシーが重要ならローカルファーストで始めると後の移行を避けられます。' } },
-      ],
     },
   },
 
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-18',
-    last_full_refresh: '2026-10-18',
-    next_refresh_due: '2027-04-18',
+    dateModified: '2026-12-19',
+    last_full_refresh: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Smart Home Foundations',
     heroImage: '/images/smart-home-for-beginners-where-to-start-overview-hero-pt.webp',
     title: 'Casa Inteligente para Iniciantes: Por Onde Começar em 2026',
@@ -1723,7 +1940,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'A forma confiável de começar uma casa inteligente em 2026 é: escolher um hub, montar um cômodo, adicionar alguns dispositivos com capacidade local e automatizar algumas rotinas antes de expandir. Este guia para iniciantes dá um caminho passo a passo, recomenda uma abordagem local-first pela privacidade e aponta os erros que levam a uma gaveta de dispositivos incompatíveis.',
     metaDescription:
-      'Novo em casa inteligente? Veja o que você precisa, como escolher um hub e como montar um cômodo com dispositivos locais e automações simples.',
+      'Novo em casa inteligente? O que comprar primeiro, se você precisa de um hub e como montar um cômodo com dispositivos locais e automações simples.',
     twitterDescription:
       'Novo em casa inteligente? O que você precisa, como escolher um hub e uma configuração inicial de um cômodo com dispositivos com capacidade local e algumas automações.',
     readTime: '8 min de leitura',
@@ -1746,7 +1963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       pt: {
         question: 'Como começo uma casa inteligente como iniciante?',
         answer:
-          'Escolha um hub, comece por um único cômodo, adicione alguns dispositivos com capacidade local (lâmpadas, um sensor, uma tomada) e configure uma ou duas automações. Faça isso funcionar antes de expandir. Escolher um hub local-first como o Home Assistant desde o início mantém seus dados privados e evita refazer tudo depois.',
+          'Escolha um hub, comece por um único cômodo, adicione alguns dispositivos com capacidade local (lâmpadas, um sensor, uma tomada) e configure uma ou duas automações. Faça isso funcionar antes de expandir. Escolher um hub local-first como o Home Assistant desde o início ajuda a manter seus dados privados e pode poupar você de refazer a configuração depois.',
         bullets: [
           'Passo 1: escolha um hub (local-first se a privacidade importa)',
           'Passo 2: comece por um cômodo',
@@ -1754,12 +1971,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Passo 4: crie uma ou duas automações',
           'Passo 5: adicione voz/IA depois, então expanda',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: 'Resumo', anchor: 'tldr' },
       { label: 'O que você precisa', anchor: 'what-you-need' },
+      { label: 'Precisa de um hub?', anchor: 'need-hub' },
       { label: 'Passo 1: Escolha um hub', anchor: 'step-hub' },
       { label: 'Qual hub comprar', anchor: 'hub-choice' },
       { label: 'Passo 2: Um cômodo', anchor: 'step-room' },
@@ -1772,7 +1990,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: 'Comece uma casa inteligente escolhendo um hub, montando um cômodo com alguns dispositivos com capacidade local, automatizando uma rotina e depois expandindo.' },
-      { type: 'plain-terms', content: 'O maior erro de iniciante é comprar muitos dispositivos de uma vez. Em vez disso, escolha um hub, faça um cômodo funcionar com dois ou três dispositivos locais, configure uma automação simples e cresça a partir daí. Começar local-first mantém seus dados privados e evita refazer sua configuração depois.' },
+      { type: 'plain-terms', content: 'O maior erro de iniciante é comprar muitos dispositivos de uma vez. Em vez disso, escolha um hub, faça um cômodo funcionar com dois ou três dispositivos locais, configure uma automação simples e cresça a partir daí. Começar local-first ajuda a manter seus dados privados e pode poupar você de refazer a configuração depois.' },
     ],
     sections: {
       tldr: {
@@ -1801,6 +2019,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Um app no celular e, opcionalmente, controle por voz: a voz pode esperar até o básico funcionar (veja o Passo 5).',
         ],
       },
+      needHub: {
+        id: 'need-hub',
+        title: 'Você precisa de um hub de casa inteligente?',
+        content:
+          '**Nem sempre: um aparelho Wi-Fi costuma funcionar pelo app do fabricante, enquanto Zigbee precisa de um coordenador e Thread de um roteador de borda.** Um hub compensa quando você quer várias marcas em um só app e com automações em comum.',
+        columns: ['Tipo de aparelho', 'Hardware extra', 'O que significa'],
+        rows: [
+          { 'Tipo de aparelho': 'Wi-Fi', 'Hardware extra': 'Sem hub separado', 'O que significa': 'Muitas vezes controlado pelo app do fabricante' },
+          { 'Tipo de aparelho': 'Matter por Wi-Fi', 'Hardware extra': 'Um controlador Matter', 'O que significa': 'Alto-falante ou hub o coloca em um só app' },
+          { 'Tipo de aparelho': 'Zigbee', 'Hardware extra': 'Coordenador Zigbee', 'O que significa': 'Embutido em muitos hubs ou em um pendrive USB' },
+          { 'Tipo de aparelho': 'Thread (inclui Matter)', 'Hardware extra': 'Roteador de borda Thread', 'O que significa': 'Presente em certos alto-falantes, TV boxes e hubs' },
+          { 'Tipo de aparelho': 'TV ou ar infravermelho', 'Hardware extra': 'Hub infravermelho (IR)', 'O que significa': 'Faz o papel do controle remoto' },
+        ],
+        items: [
+          '**Aparelhos avulsos ou hub:** os avulsos são rápidos de configurar, mas costumam ficar espalhados em vários apps. Um hub os reúne e permite que um sensor acione outro aparelho.',
+          '**Você pode começar sem hub e adicionar depois.** Aparelhos Matter podem ser adicionados a um controlador compatível; prefira Matter ou Zigbee se pretende crescer.',
+          '**Exemplos de roteadores de borda Thread:** HomePod mini, HomePod (2ª geração), Apple TV 4K (2ª geração, ou 3ª com Ethernet), Nest Hub (2ª geração), Nest Wifi Pro, Google TV Streamer (4K) e Echo (4ª geração).',
+          '**Misturando marcas:** quantos controladores você precisa depende de como os aparelhos se conectam. O [Matter](https://csa-iot.org/all-solutions/matter/) é usado em várias plataformas, incluindo o SmartThings, então confira o suporte a Matter antes de comprar.',
+        ],
+      },
       stepHub: {
         id: 'step-hub',
         title: 'Passo 1: Escolha um hub',
@@ -1810,6 +2048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Use o Home Assistant para controle local total — veja [Home Assistant: primeiros passos](/pt/smart-home/home-assistant-getting-started).',
           'Rode-o em uma Raspberry Pi para o básico, ou em um mini PC se quiser IA local mais tarde.',
           'Se você só quer comodidade plug-and-play, um ecossistema na nuvem é o começo mais fácil.',
+          'O [Home Assistant Green](https://www.home-assistant.io/green/) tem preço sugerido de US$ 199 sem impostos (verificado em 19 de dezembro de 2026); o adaptador Zigbee ou Thread é à parte, e o preço no Brasil pode variar bastante por causa dos impostos de importação. A assinatura opcional Home Assistant Link é recomendada para controle por voz com Google ou Alexa.',
         ],
       },
       hubChoice: {
@@ -1844,11 +2083,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: 'Passo 3: Adicione alguns dispositivos com capacidade local',
         content:
-          '**Adicione um número pequeno de dispositivos com capacidade local — lâmpadas Zigbee, um sensor de movimento, uma tomada — em vez de muitos aparelhos só-nuvem.** Isso mantém sua configuração privada e expansível.',
+          '**Adicione um número pequeno de dispositivos com capacidade local — lâmpadas Zigbee, um sensor de movimento, uma tomada — em vez de muitos aparelhos só-nuvem.** Isso ajuda a manter sua configuração privada e expansível.',
         items: [
           'Escolha dispositivos Zigbee, Z-Wave ou Matter para controle local — veja [melhores dispositivos de casa inteligente 2026](/pt/smart-home/best-smart-home-devices-2026).',
           'Adicione um coordenador Zigbee ao seu hub para os dispositivos Zigbee.',
           'Evite dispositivos que precisam de uma conta na nuvem para o controle básico.',
+          'Uma tomada inteligente é um bom primeiro aparelho: não exige fiação e permite controlar um abajur que você já tem.',
+          'Antes de comprar um aparelho Wi-Fi, veja qual banda de Wi-Fi ele exige e guarde o código de configuração dos aparelhos Matter.',
         ],
       },
       smallApartment: {
@@ -1890,6 +2131,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Erros comuns de iniciante',
         content:
           '**Os maiores erros são comprar demais de uma vez, escolher dispositivos só-nuvem e pular a decisão do hub.** Evite-os e o resto é simples.',
+        items: [
+          'Cortar a energia no interruptor da parede também desliga a lâmpada inteligente da rede. Deixe-o ligado ou use um interruptor ou botão inteligente. A instalação de qualquer interruptor embutido na parede deve ser feita por um eletricista qualificado.',
+          'Comprar sem conferir se o aparelho funciona com o seu hub e se algum recurso exige assinatura paga.',
+          'Pular o básico de segurança: instale atualizações, use senhas únicas e ative a verificação em duas etapas quando houver.',
+        ],
         columns: ['Etapa', 'O que comprar', 'Custo relativo'],
         rows: [
           { 'Etapa': 'Hub', 'O que comprar': 'Hub local + coordenador Zigbee', 'Custo relativo': 'Baixo–médio' },
@@ -1908,7 +2154,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Como escolho um hub de casa inteligente sendo iniciante?', a: 'Escolha pela sua prioridade. Para privacidade e controle offline, comece com o Home Assistant. Para o começo mais simples, use o hub de Alexa, Google Home ou Apple Home que você já tem com dispositivos Matter. Se você compra principalmente IKEA, o hub DIRIGERA é uma entrada de baixo custo. Os dispositivos Matter normalmente podem ser movidos depois entre controladores compatíveis.' },
           { q: 'O que preciso para começar uma casa inteligente?', a: 'Um hub ou controlador, dois ou três dispositivos iniciais, como uma lâmpada ou tomada e um sensor, uma rede doméstica estável e um app no celular. Dispositivos Zigbee ou Thread também precisam de um coordenador ou border router, que muitos hubs já incluem.' },
           { q: 'Qual é a melhor configuração de casa inteligente para um apartamento pequeno?', a: 'Um hub perto do roteador, duas ou três lâmpadas ou tomadas, um sensor de movimento e um sensor de porta. Quem mora de aluguel deve preferir dispositivos de encaixe a interruptores embutidos e adicionar automações, como uma luz de corredor noturna, antes de expandir.' },
-          { q: 'Nuvem ou local para iniciantes?', a: 'Ecossistemas na nuvem são mais fáceis de começar, mas um hub local-first mantém seus dados privados e funciona offline. Se a privacidade importa, começar local-first evita uma migração mais difícil depois, e ainda é amigável para iniciantes.' },
+          { q: 'Nuvem ou local para iniciantes?', a: 'Ecossistemas na nuvem são mais fáceis de começar, mas um hub local-first ajuda a manter seus dados privados e funciona offline. Se a privacidade importa, começar local-first pode poupar você de uma migração mais difícil depois, e ainda é amigável para iniciantes.' },
+          { q: 'Preciso de um hub de casa inteligente?', a: 'Não para todo aparelho. Os de Wi-Fi costumam funcionar com o próprio app, mas Zigbee precisa de um coordenador e Thread de um roteador de borda; o hub une marcas diferentes em automações em comum.' },
+          { q: 'Existe kit inicial de casa inteligente para iniciantes?', a: 'Algumas marcas vendem kits, mas você pode montar o seu: um hub, uma tomada ou lâmpada e um sensor. Antes de comprar um kit, confira se os aparelhos usam Matter ou Zigbee e funcionam com o seu hub.' },
+          { q: 'Dá para controlar também a TV e o ar-condicionado?', a: 'Se eles têm controle por infravermelho, um hub IR como o SwitchBot Hub Mini pode enviar os comandos. Confirme se o seu modelo é compatível antes de comprar.' },
         ],
       },
       relatedReading: {
@@ -1922,44 +2171,43 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[O que é uma casa inteligente?](/pt/smart-home/what-is-a-smart-home) — primeiro o básico',
         ],
       },
+      sources: {
+        id: 'sources',
+        title: 'Fontes',
+        items: [
+          '[Home Assistant Green](https://www.home-assistant.io/green/): preço e adaptadores de rádio',
+          '[Documentação de Zigbee (ZHA) do Home Assistant](https://www.home-assistant.io/integrations/zha/): coordenadores Zigbee',
+          '[Suporte da Apple: roteadores de borda Thread](https://support.apple.com/pt-br/102078)',
+          '[Ajuda do Google Nest: Thread](https://support.google.com/googlenest/answer/9249088?hl=pt-BR)',
+          '[Amazon Developer: suporte a Thread](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)',
+          '[Connectivity Standards Alliance: Matter](https://csa-iot.org/all-solutions/matter/)',
+          '[Documentação da API SwitchBot](https://github.com/OpenWonderLabs/SwitchBotAPI): aparelhos infravermelhos',
+        ],
+      },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Casa Inteligente para Iniciantes: Por Onde Começar em 2026',
-      description: 'Novo em casa inteligente? Veja o que você precisa, como escolher um hub e como montar um cômodo com dispositivos locais e automações simples.',
+      description: 'Novo em casa inteligente? O que comprar primeiro, se você precisa de um hub e como montar um cômodo com dispositivos locais e automações simples.',
       url: 'https://www.promptquorum.com/pt/smart-home/smart-home-for-beginners-where-to-start',
       inLanguage: 'pt-BR',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-18',
+      dateModified: '2026-12-19',
       about: [{ '@type': 'Thing', name: 'Configuração de casa inteligente' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'pt-BR',
-      mainEntity: [
-        { '@type': 'Question', name: 'O que devo comprar primeiro para uma casa inteligente?', acceptedAnswer: { '@type': 'Answer', text: 'Primeiro um hub, idealmente um local-first como o Home Assistant, mais um coordenador Zigbee e algumas lâmpadas ou um sensor Zigbee. O hub determina o que funciona junto.' } },
-        { '@type': 'Question', name: 'É caro começar uma casa inteligente?', acceptedAnswer: { '@type': 'Answer', text: 'Não, se você começar pequeno. Um hub local e alguns dispositivos Zigbee em um cômodo é barato, e você expande aos poucos.' } },
-        { '@type': 'Question', name: 'Preciso programar para montar uma casa inteligente?', acceptedAnswer: { '@type': 'Answer', text: 'Não. As configurações e automações comuns são configuradas por uma interface gráfica. O YAML é opcional para automações avançadas.' } },
-        { '@type': 'Question', name: 'Como escolho um hub de casa inteligente sendo iniciante?', acceptedAnswer: { '@type': 'Answer', text: 'Escolha pela prioridade: Home Assistant para privacidade e controle offline, seu hub atual de Alexa, Google Home ou Apple Home para o começo mais simples, IKEA DIRIGERA se você compra principalmente IKEA. Os dispositivos Matter normalmente podem ser movidos depois entre controladores compatíveis.' } },
-        { '@type': 'Question', name: 'O que preciso para começar uma casa inteligente?', acceptedAnswer: { '@type': 'Answer', text: 'Um hub ou controlador, dois ou três dispositivos iniciais, uma rede doméstica estável e um app no celular. Dispositivos Zigbee ou Thread também precisam de um coordenador ou border router, que muitos hubs incluem.' } },
-        { '@type': 'Question', name: 'Qual é a melhor configuração de casa inteligente para um apartamento pequeno?', acceptedAnswer: { '@type': 'Answer', text: 'Um hub perto do roteador, duas ou três lâmpadas ou tomadas, um sensor de movimento e um sensor de porta. Quem mora de aluguel deve preferir dispositivos de encaixe a interruptores embutidos.' } },
-        { '@type': 'Question', name: 'Nuvem ou local para iniciantes?', acceptedAnswer: { '@type': 'Answer', text: 'A nuvem é mais fácil de começar, mas um hub local-first mantém seus dados privados e funciona offline. Se a privacidade importa, começar local-first evita uma migração mais difícil.' } },
-      ],
     },
   },
 
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-06-04',
-    dateModified: '2026-10-18',
-    last_full_refresh: '2026-10-18',
-    next_refresh_due: '2027-04-18',
+    dateModified: '2026-12-19',
+    last_full_refresh: '2026-12-19',
+    next_refresh_due: '2027-06-19',
     theme: 'Smart Home Foundations',
     heroImage: '/images/smart-home-for-beginners-where-to-start-overview-hero-zh.webp',
     title: '智能家居新手：2026 从何处开始',
@@ -1967,7 +2215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '2026 年开始智能家居的可靠方法是：选一个中枢、布置一个房间、添加少量支持本地的设备，并在扩展前自动化几条日常。本新手指南给出分步路径，出于隐私推荐本地优先的方式，并指出会导致一抽屉互不兼容设备的错误。',
     metaDescription:
-      '智能家居新手入门：了解需要准备什么、如何选择中枢，以及如何用支持本地的设备和简单自动化搭建第一个房间。',
+      '智能家居新手入门：先买什么、是否需要中枢，如何用支持本地控制的设备和简单自动化一步步搭建第一个房间，并避开布线、订阅和兼容性方面的常见错误。',
     twitterDescription:
       '智能家居新手？需要准备什么、如何选中枢，以及用支持本地的设备和几条自动化搭建一个房间的入门方案。',
     readTime: '阅读约8分钟',
@@ -1990,7 +2238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       zh: {
         question: '新手该如何开始智能家居？',
         answer:
-          '选一个中枢，从单个房间起步，添加少量支持本地的设备（灯泡、一个传感器、一个插座），并设置一两条自动化。先把这些跑通再扩展。从一开始就选择像 Home Assistant 这样的本地优先中枢，可让数据保持私密，并避免日后重做。',
+          '选一个中枢，从单个房间起步，添加少量支持本地的设备（灯泡、一个传感器、一个插座），并设置一两条自动化。先把这些跑通再扩展。从一开始就选择像 Home Assistant 这样的本地优先中枢，有助于让数据保持私密，也可能省去日后重新设置的麻烦。',
         bullets: [
           '第一步：选中枢（看重隐私就选本地优先）',
           '第二步：从一个房间开始',
@@ -1998,12 +2246,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '第四步：创建一两条自动化',
           '第五步：以后再加语音/AI，然后扩展',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
       { label: '要点速览', anchor: 'tldr' },
       { label: '需要准备什么', anchor: 'what-you-need' },
+      { label: '需要中枢吗？', anchor: 'need-hub' },
       { label: '第一步：选一个中枢', anchor: 'step-hub' },
       { label: '该买哪种中枢', anchor: 'hub-choice' },
       { label: '第二步：一个房间', anchor: 'step-room' },
@@ -2016,7 +2265,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     snippetBlocks: [
       { type: 'one-sentence', content: '通过选一个中枢、布置一个带少量支持本地设备的房间、自动化一条日常，然后扩展，来开始智能家居。' },
-      { type: 'plain-terms', content: '最大的新手错误是一次买太多设备。相反，先选一个中枢，用两三件本地设备把一个房间跑通，设置一条简单自动化，再从那里成长。本地优先起步能让数据保持私密，并避免日后重做配置。' },
+      { type: 'plain-terms', content: '最大的新手错误是一次买太多设备。相反，先选一个中枢，用两三件本地设备把一个房间跑通，设置一条简单自动化，再从那里成长。本地优先起步有助于让数据保持私密，也可能省去日后重做配置的麻烦。' },
     ],
     sections: {
       tldr: {
@@ -2045,6 +2294,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '手机 App，以及可选的语音控制——语音可以等基础跑通后再加（参见第五步）。',
         ],
       },
+      needHub: {
+        id: 'need-hub',
+        title: '智能家居一定需要中枢吗？',
+        content:
+          '**不一定：Wi-Fi 设备通常可以用厂商自己的 App，而 Zigbee 设备需要协调器，Thread 设备需要边界路由器。** 当你想让多个品牌在同一个 App 里联动时，中枢才真正有价值。',
+        columns: ['设备类型', '额外硬件', '说明'],
+        rows: [
+          { '设备类型': 'Wi-Fi', '额外硬件': '无需单独中枢', '说明': '多数通过厂商 App 控制' },
+          { '设备类型': '基于 Wi-Fi 的 Matter', '额外硬件': 'Matter 控制器', '说明': '用智能音箱或中枢加入同一个 App' },
+          { '设备类型': 'Zigbee', '额外硬件': 'Zigbee 协调器', '说明': '许多中枢内置，或用 USB 适配器' },
+          { '设备类型': 'Thread（含 Matter）', '额外硬件': 'Thread 边界路由器', '说明': '部分音箱、电视盒子和中枢内置' },
+          { '设备类型': '红外电视或空调', '额外硬件': '红外（IR）中枢', '说明': '代替电器遥控器' },
+        ],
+        items: [
+          '**单独设备与中枢的区别：** 单独设备上手快，但常常分散在多个 App 里。中枢把它们集中起来，让一个传感器可以触发另一台设备。',
+          '**可以先不买中枢，以后再加。** Matter 设备可以添加到兼容的控制器中，计划扩展时优先选 Matter 或 Zigbee。',
+          '**Thread 边界路由器示例：** HomePod mini、HomePod（第 2 代）、Apple TV 4K（第 2 代，或带以太网的第 3 代）、Nest Hub（第 2 代）、Nest Wifi Pro、Google TV Streamer（4K）和 Echo（第 4 代）。',
+          '**混用不同品牌时：** 需要几个控制器取决于设备的连接方式。[Matter](https://csa-iot.org/all-solutions/matter/) 已用于包括 SmartThings 在内的多个平台，购买前请确认是否支持 Matter。',
+        ],
+      },
       stepHub: {
         id: 'step-hub',
         title: '第一步：选一个中枢',
@@ -2054,6 +2323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '要完全本地控制就用 Home Assistant——参见[Home Assistant 入门](/zh/smart-home/home-assistant-getting-started)。',
           '基础用途用 Raspberry Pi；若日后还想要本地 AI，就用迷你 PC。',
           '若只想要即插即用的便利，云端生态起步更容易。',
+          '[Home Assistant Green](https://www.home-assistant.io/green/) 的建议零售价为 199 美元（不含税，2026 年 12 月 19 日核对）；Zigbee 或 Thread 适配器另购。用 Google 或 Alexa 语音控制时，建议订阅可选服务 Home Assistant Link。',
         ],
       },
       hubChoice: {
@@ -2088,11 +2358,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'step-devices',
         title: '第三步：添加少量支持本地的设备',
         content:
-          '**添加少量支持本地的设备——Zigbee 灯泡、一个人体传感器、一个插座——而不是许多仅限云端的设备。** 这能让你的配置保持私密且可扩展。',
+          '**添加少量支持本地的设备——Zigbee 灯泡、一个人体传感器、一个插座——而不是许多仅限云端的设备。** 这有助于让你的配置保持私密且可扩展。',
         items: [
           '为本地控制选择 Zigbee、Z-Wave 或 Matter 设备——参见[最佳智能家居设备 2026](/zh/smart-home/best-smart-home-devices-2026)。',
           '为 Zigbee 设备给中枢添加一个 Zigbee 协调器。',
           '避免基础控制就要求云端账户的设备。',
+          '智能插座是很好的第一件设备：无需布线，就能让现有台灯可控。',
+          '购买 Wi-Fi 设备前先确认它需要哪个 Wi-Fi 频段，Matter 设备的设置码请保存好。',
         ],
       },
       smallApartment: {
@@ -2134,6 +2406,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见新手错误',
         content:
           '**最大的错误是一次买太多、选仅限云端的设备，以及跳过中枢的决定。** 避开这些，其余便很简单。',
+        items: [
+          '用墙壁开关断电后，智能灯泡也会离线。请保持开关常开，或改用智能开关、按钮。任何墙内开关都应请持证电工安装。',
+          '没确认设备能否配合你的中枢、哪些功能需要付费订阅就下单。',
+          '忽略基本安全：及时更新、使用不重复的密码，支持时开启两步验证。',
+        ],
         columns: ['阶段', '买什么', '相对成本'],
         rows: [
           { '阶段': '中枢', '买什么': '本地中枢 + Zigbee 协调器', '相对成本': '低–中' },
@@ -2152,7 +2429,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '新手如何选择智能家居中枢？', a: '按优先级选择。看重隐私和离线控制，就从 Home Assistant 开始；想要最简单的起步，就用你已有的 Alexa、Google Home 或 Apple Home 中枢搭配 Matter 设备；如果主要买 IKEA，DIRIGERA 中枢是成本较低的入门选择。Matter 设备通常之后可以迁移到兼容的其他控制器。' },
           { q: '开始智能家居需要准备什么？', a: '一个中枢或控制器、两三件入门设备（例如灯泡或插座加一个传感器）、稳定的家庭网络和一个手机 App。Zigbee 或 Thread 设备还需要协调器或边界路由器，许多中枢已经内置。' },
           { q: '小户型最适合什么样的智能家居方案？', a: '路由器附近放一个中枢，两三只灯泡或插座，一个人体传感器和一个门窗传感器。租房者应优先选择插入式设备而不是墙内开关，并在扩展前先加上夜间走廊灯之类的自动化。' },
-          { q: '新手该选云端还是本地？', a:  '云端生态更易上手，但本地优先中枢能让数据保持私密并离线工作。如果你看重隐私，从本地优先起步可避免日后更困难的迁移，而且对新手依然友好。' },
+          { q: '新手该选云端还是本地？', a:  '云端生态更易上手，但本地优先中枢有助于让数据保持私密，并可离线工作。如果你看重隐私，从本地优先起步也可能省去日后更困难的迁移，而且对新手依然友好。' },
+          { q: '智能家居需要中枢吗？', a: '并非每台设备都需要。Wi-Fi 设备常可用自带 App，但 Zigbee 需要协调器，Thread 需要边界路由器；跨品牌联动则要靠中枢。' },
+          { q: '有适合新手的智能家居入门套装吗？', a: '部分品牌有套装，也可以自己搭：一个中枢、一个智能插座或灯泡、一个传感器。买套装前先确认设备支持 Matter 或 Zigbee，并能配合你的中枢。' },
+          { q: '电视和空调也能控制吗？', a: '如果它们使用红外遥控器，SwitchBot Hub Mini 这类红外中枢可以发送遥控指令。购买前请确认型号是否支持。' },
         ],
       },
       relatedReading: {
@@ -2166,35 +2446,34 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[什么是智能家居？](/zh/smart-home/what-is-a-smart-home) — 先打基础',
         ],
       },
+      sources: {
+        id: 'sources',
+        title: '资料来源',
+        items: [
+          '[Home Assistant Green](https://www.home-assistant.io/green/)：价格与无线适配器',
+          '[Home Assistant Zigbee（ZHA）文档](https://www.home-assistant.io/integrations/zha/)：Zigbee 协调器',
+          '[Apple 支持：Thread 边界路由器](https://support.apple.com/en-us/102078)（英文）',
+          '[Google Nest 帮助：Thread](https://support.google.com/googlenest/answer/9249088?hl=zh-Hans)',
+          '[Amazon Developer：Thread 支持](https://developer.amazon.com/en-US/docs/alexa/smarthome/thread-support.html)',
+          '[Connectivity Standards Alliance：Matter](https://csa-iot.org/all-solutions/matter/)',
+          '[SwitchBot API 文档](https://github.com/OpenWonderLabs/SwitchBotAPI)：红外家电',
+        ],
+      },
     },
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '智能家居新手：2026 从何处开始',
-      description: '智能家居新手入门：了解需要准备什么、如何选择中枢，以及如何用支持本地的设备和简单自动化搭建第一个房间。',
+      description: '智能家居新手入门：先买什么、是否需要中枢，如何用支持本地控制的设备和简单自动化一步步搭建第一个房间，并避开布线、订阅和兼容性方面的常见错误。',
       url: 'https://www.promptquorum.com/zh/smart-home/smart-home-for-beginners-where-to-start',
       inLanguage: 'zh',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-06-04',
-      dateModified: '2026-10-18',
+      dateModified: '2026-12-19',
       about: [{ '@type': 'Thing', name: '智能家居配置' }, { '@type': 'Thing', name: 'Home Assistant' }],
       'proficiencyLevel': 'Beginner',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro', '.key-takeaways'] },
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'zh',
-      mainEntity: [
-        { '@type': 'Question', name: '智能家居该先买什么？', acceptedAnswer: { '@type': 'Answer', text: '先买一个中枢，最好是像 Home Assistant 这样的本地优先中枢，再加一个 Zigbee 协调器和几只 Zigbee 灯泡或一个传感器。中枢决定什么能协同工作。' } },
-        { '@type': 'Question', name: '开始智能家居贵吗？', acceptedAnswer: { '@type': 'Answer', text: '小步起步就不贵。一个本地中枢加一个房间的若干 Zigbee 设备很便宜，再逐步扩展。' } },
-        { '@type': 'Question', name: '搭建智能家居需要编程吗？', acceptedAnswer: { '@type': 'Answer', text: '不需要。常见的配置与自动化都通过图形界面完成。高级自动化可用 YAML，但属可选。' } },
-        { '@type': 'Question', name: '新手如何选择智能家居中枢？', acceptedAnswer: { '@type': 'Answer', text: '按优先级选择：看重隐私和离线控制选 Home Assistant，想要最简单的起步就用已有的 Alexa、Google Home 或 Apple Home 中枢，主要买 IKEA 则选 IKEA DIRIGERA。Matter 设备通常之后可以迁移到兼容的其他控制器。' } },
-        { '@type': 'Question', name: '开始智能家居需要准备什么？', acceptedAnswer: { '@type': 'Answer', text: '一个中枢或控制器、两三件入门设备、稳定的家庭网络和一个手机 App。Zigbee 或 Thread 设备还需要协调器或边界路由器，许多中枢已内置。' } },
-        { '@type': 'Question', name: '小户型最适合什么样的智能家居方案？', acceptedAnswer: { '@type': 'Answer', text: '路由器附近放一个中枢，两三只灯泡或插座，一个人体传感器和一个门窗传感器。租房者应优先选择插入式设备而不是墙内开关。' } },
-        { '@type': 'Question', name: '新手该选云端还是本地？', acceptedAnswer: { '@type': 'Answer', text: '云端更易上手，但本地优先中枢能让数据保持私密并离线工作。看重隐私就从本地优先起步，可避免日后更困难的迁移。' } },
-      ],
     },
   },
 }

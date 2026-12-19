@@ -113148,5 +113148,84 @@
       "period": "2026-11-22..2026-12-19"
     },
     "deployedAt": null
+  },
+  {
+    "id": "9aca66c3-c936-4cad-b4ba-ed2a73e90a1d",
+    "slug": "smart-home-for-beginners-where-to-start",
+    "date": "2026-12-19T16:52:15.118Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "New to smart homes? See what you need, how to choose a hub, and how to set up one room with local-capable devices and simple automations.",
+        "new": "New to smart homes? What to buy first, whether you need a hub, and how to set up one room with local-capable devices and simple automations."
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "المنزل الذكي للمبتدئين ⁨2026⁩: أي مركز تختار ومن أين تبدأ",
+        "new": "المنزل الذكي للمبتدئين ⁨2026⁩: أي مركز ومن أين تبدأ"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "جديد على المنازل الذكية؟ تعرّف على ما تحتاجه، وكيف تختار مركزًا، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة. دليل عملي للمبتدئين.",
+        "new": "جديد على المنازل الذكية؟ ماذا تشتري أولًا، وهل تحتاج إلى مركز، وكيف تجهّز غرفة واحدة بأجهزة ذات قدرة محلية وأتمتات بسيطة خطوة بخطوة."
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Neu im Smart Home? Was Sie brauchen, wie Sie einen Hub wählen und einen Raum mit lokal-fähigen Geräten und einfachen Automatisierungen einrichten.",
+        "new": "Smart Home für Anfänger: Brauchen Sie einen Hub, was kaufen Sie zuerst und wie richten Sie den ersten Raum ein? Schritt für Schritt mit lokalen Geräten."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "¿Nuevo en smart home? Descubre qué necesitas, cómo elegir un hub y cómo montar una habitación con dispositivos locales y automatizaciones simples.",
+        "new": "¿Nuevo en smart home? Qué comprar primero, si necesitas un hub y cómo montar una habitación con dispositivos locales y automatizaciones sencillas."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "스마트홈 입문 2026: 어떤 허브를 사고 어디서 시작할까",
+        "new": "스마트홈 입문 2026: 원룸 최소 구성과 허브 고르기"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "스마트홈이 처음이라면? 필요한 준비물, 허브 고르는 법, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다.",
+        "new": "스마트홈이 처음이라면? 원룸에서 먼저 살 것, 허브가 필요한 경우, 로컬 지원 기기와 간단한 자동화로 한 방을 구성하는 방법을 안내합니다."
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "Maison Connectée Débutant 2026 : Quel Hub, Par Où Commencer",
+        "new": "Maison Connectée Débutant 2026 : Quel Hub, Où Commencer"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Débutant en maison connectée ? Ce qu\\'il faut, comment choisir un hub et configurer une pièce avec des appareils locaux et des automatisations simples.",
+        "new": "Maison connectée pour débutant : quoi acheter en premier, faut-il un hub et comment démarrer sans abonnement obligatoire, pièce par pièce, en local."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "スマートホーム初心者向けに、必要なもの、ハブの選び方、ローカル対応機器を使った一部屋のセットアップと簡単な自動化の始め方を解説します。",
+        "new": "スマートホーム初心者向けに、最初に買うもの、ハブが必要なケース、ローカル対応機器を使った一部屋の整え方と簡単な自動化を、順を追って解説します。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Novo em casa inteligente? Veja o que você precisa, como escolher um hub e como montar um cômodo com dispositivos locais e automações simples.",
+        "new": "Novo em casa inteligente? O que comprar primeiro, se você precisa de um hub e como montar um cômodo com dispositivos locais e automações simples."
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "智能家居新手入门：了解需要准备什么、如何选择中枢，以及如何用支持本地的设备和简单自动化搭建第一个房间。",
+        "new": "智能家居新手入门：先买什么、是否需要中枢，如何用支持本地控制的设备和简单自动化一步步搭建第一个房间，并避开布线、订阅和兼容性方面的常见错误。"
+      }
+    ],
+    "reason": "Full refresh: hub-or-not section, mistakes list, three FAQs, sources; descriptions rewritten",
+    "queries": [
+      "what smart home devices should i start with; smart home beginner; smart home for beginners"
+    ],
+    "baseline": {
+      "position": 11.3,
+      "impressions": 286,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-11-22..2026-12-19"
+    },
+    "deployedAt": null
   }
 ]
