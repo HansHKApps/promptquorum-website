@@ -112397,5 +112397,29 @@
       "period": "2026-11-22..2026-12-19 (EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "1ec8425c-5c24-47ee-bb22-65a1239b8897",
+    "slug": "transcriptionsuite-review",
+    "date": "2026-12-19T11:13:11.553Z",
+    "fields": [
+      {
+        "field": "ja.seoTitle",
+        "old": "TranscriptionSuiteレビュー：無料のローカル音声認識",
+        "new": "TranscriptionSuiteレビュー｜ローカル文字起こし"
+      }
+    ],
+    "reason": "batch 2 refresh: download sizes, summaries, new FAQs",
+    "queries": [
+      "transcriptionsuite; transcription suite"
+    ],
+    "baseline": {
+      "position": 21.22,
+      "impressions": 408,
+      "clicks": 3,
+      "ctr": 0.007352941176470588,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
   }
 ]
