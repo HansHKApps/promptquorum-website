@@ -11,6 +11,8 @@
 // "Backed by Y Combinator" (maker claim, not verified here). Maker: Teleport Labs Inc. (footer / privacy page). Not checked: accuracy of summaries, battery/CPU
 // cost, network traffic, how well local models perform. No hands-on testing by PromptQuorum.
 
+// Re-checked 2026-12-19: release v2.9.11 (2026-12-13, Dayflow.dmg), 7,602 stars, MIT, not archived; Pro still $20/month on the pricing page.
+
 import type { ToolRecord } from './types'
 
 export const app: ToolRecord = {
@@ -25,7 +27,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'freemium', // Free $0 (local model or own API key), Pro $20/month managed AI, Enterprise on request
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // homepage: recorder ~100 MB RAM, under 1% CPU (maker claim); local inference needs the hardware of whichever model you load ("more demanding on your GPU and battery")
-  stars: 7436, // GitHub API read 2026-11-13
+  stars: 7602, // GitHub API read 2026-12-19
   addedDate: '2026-11-13',
   status: 'listed',
   uses: ['docs', 'chat'],
@@ -35,7 +37,7 @@ export const app: ToolRecord = {
     web: 'https://www.dayflow.so',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases v2.9.3 (2026-11-13) checked 2026-11-14: asset Dayflow.dmg (README: open the DMG, drag to Applications, grant Screen & System Audio Recording permission); README also lists `brew install --cask dayflow` and a build from source in Xcode',
+  installEvidence: 'GitHub Releases v2.9.11 (2026-12-13) checked 2026-12-19: asset Dayflow.dmg (README: open the DMG, drag to Applications, grant Screen & System Audio Recording permission); README also lists `brew install --cask dayflow` and a build from source in Xcode',
   tagline: {
     en: 'Free, MIT-licensed Mac app that turns low-frequency screenshots into a timeline of your workday and can run the analysis on your own Mac through Ollama or LM Studio',
     de: 'Kostenlose Mac-App unter MIT-Lizenz, die seltene Bildschirmfotos in eine Zeitleiste Ihres Arbeitstags verwandelt und die Analyse über Ollama oder LM Studio auf Ihrem eigenen Mac ausführen kann',
@@ -51,12 +53,12 @@ export const app: ToolRecord = {
   compare: { localLlm: true },
   reviewSlug: 'dayflow-review',
   pqReview: {
-    date: '2026-11-13',
-    version: '2.9.3',
+    date: '2026-12-19',
+    version: '2.9.11',
     versionSourceUrl: 'https://github.com/JerryZLiu/Dayflow/releases/latest',
   },
   verdict: 'Best for Mac users who want an automatic, open-source work journal and are willing to run Ollama or LM Studio to keep screen analysis on their own machine; limited by macOS 14+ only, a separate local-model setup, cloud analysis paths that send screenshots to a provider, and privacy and accuracy claims PromptQuorum did not test.',
-  lastVerifiedDate: '2026-11-14',
-  lastUpstreamUpdate: '2026-11-13', // GitHub: release v2.9.3 (2026-11-13T11:45:17Z) and last push to main (2026-11-13T11:45:18Z); read 2026-11-14
+  lastVerifiedDate: '2026-12-19',
+  lastUpstreamUpdate: '2026-12-13', // GitHub: release v2.9.11 (2026-12-13T15:40:43Z) and last push (2026-12-13T15:40:47Z); read 2026-12-19
   lastUpstreamUpdateSource: 'https://github.com/JerryZLiu/Dayflow',
 }
