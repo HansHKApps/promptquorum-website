@@ -112209,5 +112209,84 @@
       "period": "2026-09-21..2026-12-19 (EN, 90d)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "611c2284-dd6a-4113-b2fb-5e04f89a7d90",
+    "slug": "cursor-pro-vs-continue-dev",
+    "date": "2026-12-19T10:32:47.809Z",
+    "fields": [
+      {
+        "field": "en.metaDescription",
+        "old": "Cursor acquired Continue.dev in 2026 and the product is discontinued. See what to use instead: Cursor plans from $8/month or free open-source Cline.",
+        "new": "Cursor acquired Continue.dev in 2026 and it is discontinued. Alternatives: Cursor (now Grok Build) from $8/month, or open-source Cline and Kilo Code."
+      },
+      {
+        "field": "de.title",
+        "old": "Continue.dev von Cursor übernommen: Einstellung und Alternativen",
+        "new": "Continue.dev von Cursor übernommen: Alternativen und Cursor Pro"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Continue.dev von Cursor übernommen: Alternativen 2026",
+        "new": "Continue.dev & Cursor Pro: Preise, Alternativen 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Cursor hat Continue.dev 2026 übernommen, das Produkt ist eingestellt. Alternativen: Cursor-Pläne ab 8 $/Monat oder das kostenlose Open-Source-Tool Cline.",
+        "new": "Cursor Pro ist für Neukunden geschlossen, Continue.dev eingestellt. Neue Preise: Plus 8 $, Premium 30 $. Kostenlose Alternativen: Cline und Kilo Code."
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Cursor a racheté Continue.dev en 2026 et le produit est arrêté. Alternatives : forfaits Cursor dès 8 $/mois ou Cline, open source et gratuit.",
+        "new": "Cursor a racheté Continue.dev en 2026, le produit est arrêté. Alternatives : Cursor (désormais Grok Build) dès 8 $/mois, ou Cline et Kilo Code."
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "Cursorは2026年にContinue.devを買収し、製品は終了しました。代わりに使うなら月額$8からのCursorプランか、無料のオープンソースClineです。",
+        "new": "Continue.devはCursorに買収され終了しました。代替は月額$8からのCursor（現Grok Build）か、無料オープンソースのClineとKilo Codeです。"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "Cursor于2026年收购Continue.dev，该产品已停止维护。替代选择：月费$8起的Cursor套餐，或免费开源的Cline。",
+        "new": "Cursor于2026年收购Continue.dev，该产品已停止。替代：月费$8起的Cursor（现名Grok Build），或免费开源的Cline与Kilo Code。"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "A Cursor adquiriu o Continue.dev em 2026 e o produto foi descontinuado. Alternativas: planos da Cursor a partir de $8/mês ou o Cline, gratuito e open source.",
+        "new": "A Cursor adquiriu o Continue.dev em 2026, e ele foi descontinuado. Alternativas: Cursor (agora Grok Build) a partir de $8/mês, ou Cline e Kilo Code."
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Cursor adquirió Continue.dev en 2026 y el producto está descontinuado. Qué usar ahora: planes de Cursor desde $8/mes o Cline, gratuito y de código abierto.",
+        "new": "Cursor adquirió Continue.dev en 2026 y el producto está descontinuado. Opciones: Cursor (ahora Grok Build) desde $8/mes, o Cline y Kilo Code, gratis."
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "استحوذت Cursor على Continue.dev في 2026 وتوقف المنتج. تعرّف على البديل: خطط Cursor من 8 دولارات شهريًا أو Cline المجاني مفتوح المصدر.",
+        "new": "استحوذت Cursor على Continue.dev في 2026 وتوقف المنتج. البدائل: Cursor (باسم Grok Build) من 8 دولارات شهريًا، أو Cline وKilo Code المجانيان."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "Continue.dev Cursor 인수: 대안 2026",
+        "new": "Continue.dev Cursor 인수: 대안과 요금 2026"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "Cursor가 2026년 Continue.dev를 인수했고 제품은 종료되었습니다. 월 $8부터의 Cursor 요금제 또는 무료 오픈소스 Cline을 대안으로 확인하세요.",
+        "new": "Cursor가 Continue.dev를 인수해 제품이 종료되었습니다. 대안: 월 $8부터의 Cursor(현 Grok Build) 또는 무료 오픈소스 Cline과 Kilo Code."
+      }
+    ],
+    "reason": "batch 2 refresh: Cursor renamed Grok Build, Cline joining Replit, plans updated",
+    "queries": [
+      "cursor pro; continue.dev alternative"
+    ],
+    "baseline": {
+      "position": 5.45,
+      "impressions": 415,
+      "clicks": 2,
+      "ctr": 0.004819277108433735,
+      "period": "2026-09-21..2026-12-19 (DE, 90d)"
+    },
+    "deployedAt": null
   }
 ]
