@@ -1,8 +1,8 @@
 // Dayflow Review: open-source automatic work journal for Mac with an on-device AI option
 // Slug: dayflow-review
 // Companion to: perfect-memory-review, khoj-ai-second-brain-review, hyperlink-nexa-review, ollama-review, lm-studio-review
-// Facts verified 2026-11-14 against dayflow.so (home, pricing, privacy) and GitHub JerryZLiu/Dayflow (README, API, Releases v2.9.3 of 2026-11-13).
-// Not hands-on tested. Stale-project warning is OFF (3 days since the last update on 2026-11-13).
+// Facts verified 2026-12-19 against dayflow.so (home, pricing, privacy) and GitHub JerryZLiu/Dayflow (README, API, Releases v2.9.11 of 2026-12-13).
+// Not hands-on tested. Stale-project warning is OFF (last upstream update 2026-12-13).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/dayflow-review-hero-en.webp',
@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'macOS 14',
     ],
-    leadAnswerBlock: "**Dayflow is a free, MIT-licensed Mac app that records your screen at low frequency and uses AI to turn it into a timeline, and its analysis can run entirely on your own Mac through Ollama or LM Studio.** Cloud analysis is a choice, not a requirement. The newest release is version 2.9.3 from 13 November 2026. This review rests on the maker's website and GitHub repository, not on hands-on testing.",
+    leadAnswerBlock: '**Dayflow is a free, MIT-licensed Mac app that turns low-frequency screenshots into a work timeline; analysis can run entirely on your Mac through Ollama or LM Studio.** Cloud analysis is optional. Version 2.9.11 dates from 13 December 2026. Based on maker sources, not hands-on testing.',
     quickAnswerTop: {
       en: {
         question: 'Is Dayflow a local app?',
@@ -51,7 +51,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac only, macOS 14 or newer; the homepage lists a Windows version as coming.',
           'Anonymous analytics are sent to the maker unless you switch them off in settings.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -61,6 +61,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'What Dayflow Is', anchor: 'what-is-dayflow' },
       { label: 'How to Get Started', anchor: 'how-to-get-started' },
       { label: 'Features', anchor: 'features' },
+      { label: 'Connecting AI Assistants', anchor: 'assistant-access' },
       { label: 'Local vs. Cloud: Where Screenshots Go', anchor: 'local-vs-cloud' },
       { label: 'Privacy, License and Cost', anchor: 'privacy' },
       { label: 'Trade-Offs: Benefits vs. Limitations', anchor: 'tradeoffs' },
@@ -91,7 +92,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Local claim: capture, recordings and the database stay on the Mac; analysis is local only if you connect Ollama or LM Studio.',
           'License and maker: MIT, open code, published by Teleport Labs Inc. per the privacy page.',
           'Price: free with a local model or your own key; managed AI is the paid Pro plan.',
-          'Maintenance: version 2.9.3 was released on 13 November 2026 and the repository was updated the same day, so the project is actively developed.',
+          'Maintenance: version 2.9.11 was released on 13 December 2026 and the repository was updated the same day, so the project is actively developed.',
           'Gaps: macOS 14 or newer only, no bundled model, and cloud paths send screenshots to a provider.',
         ],
       },
@@ -109,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Platform: 'Release notes',
-            'Get It': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — the 2.9.3 release has no written notes',
+            'Get It': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11 fixes timeline processing with ChatGPT (Codex CLI)',
           },
           {
             Platform: 'Website',
@@ -188,6 +189,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Weekly review.** Focus patterns, categories and app usage across the week, with distraction tracking.',
           '**Chat with your journal.** Natural-language questions answered from your own timeline.',
           '**Export and cleanup.** Markdown export for any date range and automatic purging of old recordings against a storage limit.',
+          '**Capture settings.** The source code of version 2.9.11 sets one screenshot every 10 seconds by default, with options from 1 to 60 seconds, and 10 GB storage limits each for recordings and timelapses.',
+          '**Start and stop.** Recording can be started or stopped from the menu bar, or automated through Shortcuts with the `dayflow://start-recording` and `dayflow://stop-recording` links.',
+        ],
+      },
+      assistantAccess: {
+        id: 'assistant-access',
+        title: 'Connecting AI Assistants to Your Timeline',
+        content: [
+          '**Dayflow can also hand your timeline to an AI assistant.** The maker documents a built-in MCP connection, set up under Settings → MCP / CLI in Dayflow 2.2.0 or newer. Its [integrations page](https://www.dayflow.so/integrations/) lists Codex and Claude Code as verified, while the Claude Desktop, Cursor and VS Code options are not marked as tested.',
+          'A connection adds a second data path: an assistant that runs in the cloud receives whatever it retrieves from your timeline, even if Dayflow analyzed your screen locally. Per the [maker\'s data-path page](https://www.dayflow.so/privacy/local-and-cloud-processing/), leaving "Allow edits" off keeps the assistant read-only.',
         ],
       },
       localVsCloud: {
@@ -196,6 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow offers three analysis paths, and only the first keeps screenshots on the Mac.** The privacy policy lists Local processing, where screenshots never leave the machine; Bring your own AI provider, where screenshots go straight to the provider you configure; and Dayflow cloud for Pro, where screenshots are processed on the maker\'s servers and deleted afterward. It labels the first two "default" and names no single default.',
           'Local processing runs through Ollama or LM Studio, which you install separately. The README also lists ChatGPT and Claude through their local command-line tools; those tools call the vendors\' cloud models, so this path is not on-device inference. The README and the pricing page place recordings and the database on the Mac in every mode.',
+          'For local mode, the source code of version 2.9.11 recommends Qwen3-VL 4B (about 5 GB of VRAM, according to the app) and keeps Qwen2.5-VL 3B as the older option. The maker says local results may be slightly less detailed. Its FAQ also says ChatGPT and Claude need a paid subscription, while local models or the Gemini free tier cost nothing.',
         ],
       },
       privacy: {
@@ -234,7 +246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Benefit: 'Active development',
-            'What it means in real use': 'Version 2.9.3 shipped on 13 November 2026.',
+            'What it means in real use': 'Version 2.9.11 shipped on 13 December 2026.',
             'Limitation / caveat': 'Mac only, macOS 14 or newer; Windows is only announced.',
           },
         ],
@@ -297,6 +309,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Macs older than macOS 14.** The README requires macOS 14 or newer.',
           '**Anyone unwilling to run a local model.** Without Ollama or LM Studio, analysis uses a cloud provider.',
           '**Anyone who cannot record their screen.** Employer or client rules may forbid periodic screenshots.',
+          '**Teams that need time-clock records or invoices.** The maker says Dayflow does not create invoices or approve payroll.',
         ],
       },
       faq: {
@@ -323,13 +336,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Is there a Windows version?',
             a: 'Not yet: the homepage says Dayflow for Windows is coming and offers a waitlist, and no Windows build was found.',
           },
+          {
+            q: 'Is Dayflow safe to use?',
+            a: 'The code is public under the MIT license, and the privacy policy describes local, own-provider and cloud modes. A screen timeline can contain sensitive material, so a local model is the path that keeps screenshots on the Mac. PromptQuorum has not audited the app or its network traffic.',
+          },
+          {
+            q: 'Can I pause Dayflow or remove recorded data?',
+            a: 'Yes, per the maker: recording starts and stops from the menu bar, and recordings can be deleted from the local Dayflow folder at any time.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'Dayflow is a good fit if you use a Mac, want an automatic and open-source record of your workday, and are ready to run Ollama or LM Studio so the analysis stays on your machine. It has an MIT license, a free tier and a release on 13 November 2026.',
+          'Dayflow is a good fit if you use a Mac, want an automatic and open-source record of your workday, and are ready to run Ollama or LM Studio so the analysis stays on your machine. It has an MIT license, a free tier and a release on 13 December 2026.',
           'The caveats are scope and verifiability: Mac only, a separate local-model setup, cloud paths that send screenshots away, and privacy and accuracy claims that PromptQuorum could not check. Try the free local setup before considering Pro.',
         ],
       },
@@ -341,7 +362,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Pricing page](https://www.dayflow.so/pricing/) — Free, Pro and Enterprise plans and the data-path FAQ.',
           '[Privacy policy](https://www.dayflow.so/privacy/) — local, own-provider and cloud modes, analytics and data handling.',
           '[GitHub repository](https://github.com/JerryZLiu/Dayflow) — README, MIT license and source code.',
-          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg and the release date of version 2.9.3.',
+          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg and the release date of version 2.9.11.',
+          '[Integrations page](https://www.dayflow.so/integrations/) — MCP setup and tested assistants.',
+          '[Local and cloud processing](https://www.dayflow.so/privacy/local-and-cloud-processing/) — data paths, including assistant access.',
+          '[Product details](https://www.dayflow.so/product-details/) — export and what the app does not do.',
         ],
       },
       relatedReading: {
@@ -362,7 +386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/dayflow-review-hero-de.webp',
@@ -389,7 +413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'macOS 14',
     ],
-    leadAnswerBlock: '**Dayflow ist eine kostenlose, MIT-lizenzierte Mac-App, die Ihren Bildschirm in großen Abständen aufzeichnet und per KI in eine Zeitleiste verwandelt; die Analyse kann vollständig auf Ihrem eigenen Mac über Ollama oder LM Studio laufen.** Cloud-Analyse ist eine Wahlmöglichkeit, keine Pflicht. Die neueste Version ist 2.9.3 vom 13. November 2026. Diese Rezension stützt sich auf Website und GitHub-Repository des Herstellers, nicht auf eigene Tests.',
+    leadAnswerBlock: '**Dayflow ist eine kostenlose Mac-App unter MIT-Lizenz, die seltene Bildschirmfotos in eine Zeitleiste verwandelt; die Analyse kann über Ollama oder LM Studio ganz auf Ihrem Mac laufen.** Cloud-Analyse ist optional. Version 2.9.11 stammt vom 13. Dezember 2026. Grundlage sind Herstellerangaben, keine eigenen Tests.',
     quickAnswerTop: {
       de: {
         question: 'Ist Dayflow eine lokale App?',
@@ -401,7 +425,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Nur Mac mit macOS 14 oder neuer; die Startseite kündigt eine Windows-Version als kommend an.',
           'Anonyme Analysedaten gehen an den Hersteller, solange Sie sie nicht in den Einstellungen abschalten.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -411,6 +435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Was Dayflow ist', anchor: 'what-is-dayflow' },
       { label: 'Erste Schritte', anchor: 'how-to-get-started' },
       { label: 'Funktionen', anchor: 'features' },
+      { label: 'KI-Assistenten verbinden', anchor: 'assistant-access' },
       { label: 'Lokal oder Cloud: Wohin die Bildschirmfotos gehen', anchor: 'local-vs-cloud' },
       { label: 'Datenschutz, Lizenz und Kosten', anchor: 'privacy' },
       { label: 'Abwägungen: Vorteile und Einschränkungen', anchor: 'tradeoffs' },
@@ -441,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Lokale Aussage: Aufnahme, Aufzeichnungen und Datenbank bleiben auf dem Mac; die Analyse ist nur lokal, wenn Sie Ollama oder LM Studio anbinden.',
           'Lizenz und Hersteller: MIT, offener Code, laut Datenschutzerklärung von Teleport Labs Inc. veröffentlicht.',
           'Preis: kostenlos mit lokalem Modell oder eigenem Schlüssel; verwaltete KI ist der kostenpflichtige Pro-Tarif.',
-          'Pflege: Version 2.9.3 erschien am 13. November 2026 und das Repository wurde am selben Tag aktualisiert, das Projekt wird also aktiv entwickelt.',
+          'Pflege: Version 2.9.11 erschien am 13. Dezember 2026 und das Repository wurde am selben Tag aktualisiert, das Projekt wird also aktiv entwickelt.',
           'Lücken: nur macOS 14 oder neuer, kein mitgeliefertes Modell, und Cloud-Wege senden Bildschirmfotos an einen Anbieter.',
         ],
       },
@@ -459,15 +484,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plattform: 'Versionshinweise',
-            'Bezugsquelle': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — zur Version 2.9.3 gibt es keine Release-Notizen',
+            'Bezugsquelle': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11 behebt die Zeitleisten-Verarbeitung mit ChatGPT (Codex CLI)',
           },
           {
             Plattform: 'Website',
-            'Bezugsquelle': '[dayflow.so](https://www.dayflow.so/)',
+            'Bezugsquelle': '[dayflow.so](https://www.dayflow.so/de/)',
           },
           {
             Plattform: 'Datenschutzerklärung',
-            'Bezugsquelle': '[Datenschutzerklärung von Dayflow](https://www.dayflow.so/privacy/)',
+            'Bezugsquelle': '[Datenschutzerklärung von Dayflow](https://www.dayflow.so/de/privacy/)',
           },
           {
             Plattform: 'Quellcode',
@@ -538,6 +563,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Wochenübersicht.** Fokusmuster, Kategorien und App-Nutzung über die Woche, mit Erfassung von Ablenkungen.',
           '**Chat mit Ihrem Journal.** Fragen in natürlicher Sprache, beantwortet aus Ihrer eigenen Zeitleiste.',
           '**Export und Bereinigung.** Markdown-Export für jeden Zeitraum und automatisches Löschen alter Aufnahmen anhand eines Speicherlimits.',
+          '**Aufnahmeeinstellungen.** Der Quellcode von Version 2.9.11 sieht standardmäßig ein Bildschirmfoto alle 10 Sekunden vor, wählbar von 1 bis 60 Sekunden, sowie Speichergrenzen von je 10 GB für Aufnahmen und Zeitraffer.',
+          '**Starten und Stoppen.** Die Aufnahme lässt sich über die Menüleiste starten und beenden oder mit Kurzbefehlen über die Links `dayflow://start-recording` und `dayflow://stop-recording` automatisieren.',
+        ],
+      },
+      assistantAccess: {
+        id: 'assistant-access',
+        title: 'KI-Assistenten mit Ihrer Zeitleiste verbinden',
+        content: [
+          '**Dayflow kann Ihre Zeitleiste auch an einen KI-Assistenten weitergeben.** Der Hersteller dokumentiert eine eingebaute MCP-Verbindung, die ab Dayflow 2.2.0 unter Settings → MCP / CLI eingerichtet wird. Die [Integrationsseite](https://www.dayflow.so/de/integrations/) nennt Codex und Claude Code als geprüft; die Optionen für Claude Desktop, Cursor und VS Code sind nicht als getestet ausgewiesen.',
+          'Eine Verbindung eröffnet einen zweiten Datenweg: Ein Assistent, der in der Cloud läuft, erhält alles, was er aus Ihrer Zeitleiste abruft, auch wenn Dayflow den Bildschirm lokal ausgewertet hat. Laut der [Herstellerseite zu den Datenwegen](https://www.dayflow.so/de/privacy/local-and-cloud-processing/) bleibt der Assistent beim Lesen, solange „Allow edits“ ausgeschaltet ist.',
         ],
       },
       localVsCloud: {
@@ -546,6 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow bietet drei Analysewege, und nur der erste hält die Bildschirmfotos auf dem Mac.** Die Datenschutzerklärung nennt die lokale Verarbeitung, bei der Bildschirmfotos den Rechner nie verlassen; „Eigener KI-Anbieter“, bei dem die Bildschirmfotos direkt an den von Ihnen eingerichteten Anbieter gehen; und die Dayflow-Cloud für Pro, bei der sie auf den Servern des Herstellers verarbeitet und danach gelöscht werden. Die ersten beiden sind dort als „Standard“ gekennzeichnet, ein einzelner Standard wird nicht genannt.',
           'Die lokale Verarbeitung läuft über Ollama oder LM Studio, die Sie separat installieren. Das README nennt außerdem ChatGPT und Claude über deren lokale Kommandozeilen-Werkzeuge; diese rufen die Cloud-Modelle der Anbieter auf, dieser Weg ist also keine Inferenz auf dem Gerät. Laut README und Preisseite liegen Aufnahmen und Datenbank in jedem Modus auf dem Mac.',
+          'Für den lokalen Betrieb empfiehlt der Quellcode von Version 2.9.11 Qwen3-VL 4B (laut App etwa 5 GB VRAM); Qwen2.5-VL 3B bleibt als ältere Wahl. Der Hersteller schreibt, lokale Ergebnisse könnten etwas weniger detailliert ausfallen. Laut seiner FAQ brauchen ChatGPT und Claude ein kostenpflichtiges Abo, während lokale Modelle oder das Gratiskontingent von Gemini nichts kosten.',
         ],
       },
       privacy: {
@@ -584,7 +620,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vorteil: 'Aktive Entwicklung',
-            'Was das im Alltag bedeutet': 'Version 2.9.3 erschien am 13. November 2026.',
+            'Was das im Alltag bedeutet': 'Version 2.9.11 erschien am 13. Dezember 2026.',
             'Einschränkung / Hinweis': 'Nur Mac mit macOS 14 oder neuer; Windows ist nur angekündigt.',
           },
         ],
@@ -647,6 +683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Macs mit älterem macOS als 14.** Das README verlangt macOS 14 oder neuer.',
           '**Alle, die kein lokales Modell betreiben möchten.** Ohne Ollama oder LM Studio nutzt die Analyse einen Cloud-Anbieter.',
           '**Alle, die ihren Bildschirm nicht aufzeichnen dürfen.** Regeln von Arbeitgeber oder Kunden können regelmäßige Bildschirmfotos verbieten.',
+          '**Teams, die eine offizielle Zeiterfassung oder Rechnungen brauchen.** Laut Hersteller erstellt Dayflow keine Rechnungen und gibt keine Lohnabrechnung frei; es ist ein persönliches Arbeitstagebuch, keine Stempeluhr.',
         ],
       },
       faq: {
@@ -673,13 +710,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Gibt es eine Windows-Version?',
             a: 'Noch nicht: Die Startseite sagt, Dayflow für Windows komme, und bietet eine Warteliste an; ein Windows-Build wurde nicht gefunden.',
           },
+          {
+            q: 'Ist Dayflow sicher?',
+            a: 'Der Code ist unter MIT-Lizenz öffentlich, und die Datenschutzerklärung beschreibt lokale, eigene Anbieter- und Cloud-Modi. Eine Bildschirm-Zeitleiste kann Vertrauliches enthalten; mit einem lokalen Modell bleiben die Bildschirmfotos auf dem Mac. PromptQuorum hat weder die App noch ihren Netzwerkverkehr geprüft.',
+          },
+          {
+            q: 'Kann ich Dayflow pausieren oder Aufnahmen löschen?',
+            a: 'Ja, laut Hersteller: Die Aufnahme lässt sich über die Menüleiste starten und stoppen, und Aufnahmen können jederzeit im lokalen Dayflow-Ordner gelöscht werden.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Fazit',
         content: [
-          'Dayflow passt, wenn Sie einen Mac nutzen, Ihren Arbeitstag automatisch und quelloffen festhalten möchten und bereit sind, Ollama oder LM Studio zu betreiben, damit die Analyse auf Ihrem Rechner bleibt. Es hat eine MIT-Lizenz, einen kostenlosen Tarif und ein Release vom 13. November 2026.',
+          'Dayflow passt, wenn Sie einen Mac nutzen, Ihren Arbeitstag automatisch und quelloffen festhalten möchten und bereit sind, Ollama oder LM Studio zu betreiben, damit die Analyse auf Ihrem Rechner bleibt. Es hat eine MIT-Lizenz, einen kostenlosen Tarif und ein Release vom 13. Dezember 2026.',
           'Die Vorbehalte sind Umfang und Überprüfbarkeit: nur Mac, eine separate Einrichtung des lokalen Modells, Cloud-Wege, die Bildschirmfotos versenden, und Datenschutz- und Genauigkeitsangaben, die PromptQuorum nicht prüfen konnte. Probieren Sie die kostenlose lokale Einrichtung, bevor Sie Pro erwägen.',
         ],
       },
@@ -687,11 +732,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Dayflow-Website](https://www.dayflow.so/) — Funktionen, Voraussetzungen und der Windows-Hinweis.',
-          '[Preisseite](https://www.dayflow.so/pricing/) — Tarife Free, Pro und Enterprise sowie die FAQ zum Datenweg.',
-          '[Datenschutzerklärung](https://www.dayflow.so/privacy/) — lokale, eigene und Cloud-Modi, Analysedaten und Datenverarbeitung.',
+          '[Dayflow-Website](https://www.dayflow.so/de/) — Funktionen, Voraussetzungen und der Windows-Hinweis.',
+          '[Preisseite](https://www.dayflow.so/de/pricing/) — Tarife Free, Pro und Enterprise sowie die FAQ zum Datenweg.',
+          '[Datenschutzerklärung](https://www.dayflow.so/de/privacy/) — lokale, eigene und Cloud-Modi, Analysedaten und Datenverarbeitung.',
           '[GitHub-Repository](https://github.com/JerryZLiu/Dayflow) — README, MIT-Lizenz und Quellcode.',
-          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg und das Veröffentlichungsdatum von Version 2.9.3.',
+          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg und das Veröffentlichungsdatum von Version 2.9.11.',
+          '[Integrationsseite](https://www.dayflow.so/de/integrations/) — MCP-Einrichtung und geprüfte Assistenten.',
+          '[Lokale und Cloud-Verarbeitung](https://www.dayflow.so/de/privacy/local-and-cloud-processing/) — Datenwege einschließlich Assistentenzugriff.',
+          '[Produktdetails](https://www.dayflow.so/de/product-details/) — Export und was die App nicht leistet.',
         ],
       },
       relatedReading: {
@@ -712,7 +760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/dayflow-review-hero-fr.webp',
@@ -739,7 +787,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'macOS 14',
     ],
-    leadAnswerBlock: '**Dayflow est une application Mac gratuite sous licence MIT qui enregistre votre écran à basse fréquence et le transforme en chronologie grâce à l’IA ; l’analyse peut tourner entièrement sur votre propre Mac via Ollama ou LM Studio.** L’analyse dans le cloud est un choix, pas une obligation. La version la plus récente est la 2.9.3 du 13 novembre 2026. Ce test repose sur le site et le dépôt GitHub de l’éditeur, pas sur des essais pratiques.',
+    leadAnswerBlock: '**Dayflow est une application Mac gratuite sous licence MIT qui transforme des captures d’écran espacées en chronologie ; l’analyse peut tourner entièrement sur votre Mac via Ollama ou LM Studio.** Le cloud est facultatif. La version 2.9.11 date du 13 décembre 2026. Sources : l’éditeur, sans essai pratique.',
     quickAnswerTop: {
       fr: {
         question: 'Dayflow est-elle une application locale ?',
@@ -751,7 +799,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac uniquement, macOS 14 ou plus récent ; la page d’accueil annonce une version Windows à venir.',
           'Des statistiques anonymes sont envoyées à l’éditeur, sauf si vous les désactivez dans les réglages.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -761,6 +809,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Ce qu’est Dayflow', anchor: 'what-is-dayflow' },
       { label: 'Premiers pas', anchor: 'how-to-get-started' },
       { label: 'Fonctionnalités', anchor: 'features' },
+      { label: 'Connecter des assistants IA', anchor: 'assistant-access' },
       { label: 'Local ou cloud : où vont les captures', anchor: 'local-vs-cloud' },
       { label: 'Confidentialité, licence et coût', anchor: 'privacy' },
       { label: 'Compromis : avantages et limites', anchor: 'tradeoffs' },
@@ -791,7 +840,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Affirmation locale : la capture, les enregistrements et la base de données restent sur le Mac ; l’analyse n’est locale que si vous connectez Ollama ou LM Studio.',
           'Licence et éditeur : MIT, code ouvert, publié par Teleport Labs Inc. selon la politique de confidentialité.',
           'Prix : gratuit avec un modèle local ou votre propre clé ; l’IA gérée correspond à l’offre payante Pro.',
-          'Maintenance : la version 2.9.3 est sortie le 13 novembre 2026 et le dépôt a été mis à jour le même jour, le projet est donc activement développé.',
+          'Maintenance : la version 2.9.11 est sortie le 13 décembre 2026 et le dépôt a été mis à jour le même jour, le projet est donc activement développé.',
           'Lacunes : macOS 14 ou plus récent uniquement, aucun modèle fourni, et les voies cloud envoient les captures à un fournisseur.',
         ],
       },
@@ -809,15 +858,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plateforme: 'Notes de version',
-            'Où la trouver': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la version 2.9.3 n’a pas de notes rédigées',
+            'Où la trouver': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la 2.9.11 corrige le traitement avec ChatGPT (Codex CLI)',
           },
           {
             Plateforme: 'Site web',
-            'Où la trouver': '[dayflow.so](https://www.dayflow.so/)',
+            'Où la trouver': '[dayflow.so](https://www.dayflow.so/fr/)',
           },
           {
             Plateforme: 'Politique de confidentialité',
-            'Où la trouver': '[Politique de confidentialité de Dayflow](https://www.dayflow.so/privacy/)',
+            'Où la trouver': '[Politique de confidentialité de Dayflow](https://www.dayflow.so/fr/privacy/)',
           },
           {
             Plateforme: 'Code source',
@@ -888,6 +937,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Bilan hebdomadaire.** Schémas de concentration, catégories et usage des applications sur la semaine, avec suivi des distractions.',
           '**Chat avec votre journal.** Des questions en langage naturel, avec des réponses tirées de votre propre chronologie.',
           '**Export et nettoyage.** Export Markdown pour n’importe quelle période et suppression automatique des anciens enregistrements selon une limite de stockage.',
+          '**Réglages de capture.** Le code source de la version 2.9.11 prévoit par défaut une capture toutes les 10 secondes, réglable de 1 à 60 secondes, et des limites de stockage de 10 Go pour les enregistrements comme pour les timelapses.',
+          '**Démarrage et arrêt.** L’enregistrement se lance ou s’arrête depuis la barre des menus, ou s’automatise avec Raccourcis grâce aux liens `dayflow://start-recording` et `dayflow://stop-recording`.',
+        ],
+      },
+      assistantAccess: {
+        id: 'assistant-access',
+        title: 'Connecter des assistants IA à votre chronologie',
+        content: [
+          '**Dayflow peut aussi transmettre votre chronologie à un assistant IA.** L’éditeur documente une connexion MCP intégrée, à configurer dans Settings → MCP / CLI avec Dayflow 2.2.0 ou plus récent. Sa [page des intégrations](https://www.dayflow.so/fr/integrations/) indique Codex et Claude Code comme vérifiés ; les options Claude Desktop, Cursor et VS Code ne sont pas signalées comme testées.',
+          'Une connexion ajoute un second chemin pour les données : un assistant exécuté dans le cloud reçoit ce qu’il va chercher dans votre chronologie, même si Dayflow a analysé l’écran en local. Selon la [page de l’éditeur sur les flux de données](https://www.dayflow.so/fr/privacy/local-and-cloud-processing/), laisser « Allow edits » désactivé limite l’assistant à la lecture.',
         ],
       },
       localVsCloud: {
@@ -896,6 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow propose trois voies d’analyse, et seule la première garde les captures sur le Mac.** La politique de confidentialité décrit le traitement local, où les captures ne quittent jamais la machine ; « votre propre fournisseur d’IA », où elles partent directement chez le fournisseur que vous configurez ; et le cloud Dayflow pour Pro, où elles sont traitées sur les serveurs de l’éditeur puis supprimées. Elle qualifie les deux premières de « par défaut » sans désigner un défaut unique.',
           'Le traitement local passe par Ollama ou LM Studio, que vous installez séparément. Le README cite aussi ChatGPT et Claude via leurs outils en ligne de commande locaux ; ces outils appellent les modèles cloud des fournisseurs, cette voie n’est donc pas de l’inférence sur l’appareil. D’après le README et la page des tarifs, les enregistrements et la base de données restent sur le Mac dans tous les modes.',
+          'En mode local, le code source de la version 2.9.11 recommande Qwen3-VL 4B (environ 5 Go de VRAM selon l’application) et conserve Qwen2.5-VL 3B comme ancienne option. L’éditeur précise que les résultats locaux peuvent être un peu moins détaillés. Selon sa FAQ, ChatGPT et Claude exigent un abonnement payant, tandis que les modèles locaux ou l’offre gratuite de Gemini ne coûtent rien.',
         ],
       },
       privacy: {
@@ -934,7 +994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Avantage: 'Développement actif',
-            'Ce que cela donne à l’usage': 'La version 2.9.3 est sortie le 13 novembre 2026.',
+            'Ce que cela donne à l’usage': 'La version 2.9.11 est sortie le 13 décembre 2026.',
             'Limite / réserve': 'Mac uniquement, macOS 14 ou plus récent ; Windows n’est qu’annoncé.',
           },
         ],
@@ -997,6 +1057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Macs antérieurs à macOS 14.** Le README exige macOS 14 ou plus récent.',
           '**Ceux qui ne veulent pas faire tourner un modèle local.** Sans Ollama ou LM Studio, l’analyse passe par un fournisseur cloud.',
           '**Ceux qui n’ont pas le droit d’enregistrer leur écran.** Les règles d’un employeur ou d’un client peuvent interdire des captures périodiques.',
+          '**Équipes qui ont besoin d’un pointage officiel ou de factures.** L’éditeur indique que Dayflow n’établit pas de factures et ne valide pas la paie.',
         ],
       },
       faq: {
@@ -1023,13 +1084,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Existe-t-il une version Windows ?',
             a: 'Pas encore : la page d’accueil indique que Dayflow pour Windows arrive et propose une liste d’attente ; aucune version Windows n’a été trouvée.',
           },
+          {
+            q: 'Dayflow est-il sûr ?',
+            a: 'Le code est public sous licence MIT et la politique de confidentialité décrit les modes local, fournisseur personnel et cloud. Une chronologie d’écran peut contenir des informations sensibles ; avec un modèle local, les captures restent sur le Mac. PromptQuorum n’a audité ni l’application ni son trafic réseau.',
+          },
+          {
+            q: 'Peut-on mettre Dayflow en pause ou supprimer les données ?',
+            a: 'Oui, selon l’éditeur : l’enregistrement se démarre et s’arrête depuis la barre des menus, et les enregistrements peuvent être supprimés à tout moment dans le dossier local de Dayflow.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'Dayflow convient si vous utilisez un Mac, voulez un suivi automatique et open source de votre journée de travail, et êtes prêt à faire tourner Ollama ou LM Studio pour que l’analyse reste sur votre machine. Elle a une licence MIT, une offre gratuite et une version du 13 novembre 2026.',
+          'Dayflow convient si vous utilisez un Mac, voulez un suivi automatique et open source de votre journée de travail, et êtes prêt à faire tourner Ollama ou LM Studio pour que l’analyse reste sur votre machine. Elle a une licence MIT, une offre gratuite et une version du 13 décembre 2026.',
           'Les réserves tiennent à la portée et à la vérifiabilité : Mac uniquement, une configuration de modèle local à part, des voies cloud qui envoient les captures ailleurs, et des affirmations de confidentialité et de précision que PromptQuorum n’a pas pu vérifier. Essayez la configuration locale gratuite avant d’envisager Pro.',
         ],
       },
@@ -1037,11 +1106,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Site de Dayflow](https://www.dayflow.so/) — fonctionnalités, prérequis et mention de Windows.',
-          '[Page des tarifs](https://www.dayflow.so/pricing/) — offres Free, Pro et Enterprise et FAQ sur le circuit des données.',
-          '[Politique de confidentialité](https://www.dayflow.so/privacy/) — modes local, fournisseur personnel et cloud, statistiques et traitement des données.',
+          '[Site de Dayflow](https://www.dayflow.so/fr/) — fonctionnalités, prérequis et mention de Windows.',
+          '[Page des tarifs](https://www.dayflow.so/fr/pricing/) — offres Free, Pro et Enterprise et FAQ sur le circuit des données.',
+          '[Politique de confidentialité](https://www.dayflow.so/fr/privacy/) — modes local, fournisseur personnel et cloud, statistiques et traitement des données.',
           '[Dépôt GitHub](https://github.com/JerryZLiu/Dayflow) — README, licence MIT et code source.',
-          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg et date de sortie de la version 2.9.3.',
+          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg et date de sortie de la version 2.9.11.',
+          '[Page des intégrations](https://www.dayflow.so/fr/integrations/) — configuration MCP et assistants vérifiés.',
+          '[Traitement local et cloud](https://www.dayflow.so/fr/privacy/local-and-cloud-processing/) — flux de données, accès des assistants compris.',
+          '[Détails du produit](https://www.dayflow.so/fr/product-details/) — export et fonctions absentes.',
         ],
       },
       relatedReading: {
@@ -1062,7 +1134,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/dayflow-review-hero-ja.webp',
@@ -1089,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'macOS 14',
     ],
-    leadAnswerBlock: '**Dayflowは、画面を低頻度で記録し、AIで時系列のタイムラインにまとめるMac向けの無料アプリ（MITライセンス）で、分析はOllamaまたはLM Studio経由で自分のMac上だけで実行できます。** クラウド分析は選択肢であり、必須ではありません。最新版は2026年11月13日公開のバージョン2.9.3です。このレビューは公式サイトとGitHubリポジトリの記載に基づいており、実機テストはしていません。',
+    leadAnswerBlock: '**Dayflowは、低頻度のスクリーンショットから作業タイムラインを作るMac向け無料アプリ（MITライセンス）で、分析はOllamaまたはLM Studio経由で自分のMac上だけで実行できます。** クラウド分析は任意です。バージョン2.9.11は2026年12月13日公開。内容は開発元の情報に基づき、実機テストはしていません。',
     quickAnswerTop: {
       ja: {
         question: 'Dayflowはローカルで動くアプリですか？',
@@ -1101,7 +1173,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac専用でmacOS 14以降。トップページではWindows版を「近日対応」としています。',
           '設定でオフにしない限り、匿名の利用分析が開発元に送られます。',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1111,6 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Dayflowとは', anchor: 'what-is-dayflow' },
       { label: 'はじめ方', anchor: 'how-to-get-started' },
       { label: '機能', anchor: 'features' },
+      { label: 'AIアシスタントとの連携', anchor: 'assistant-access' },
       { label: 'ローカルかクラウドか：スクリーンショットの行き先', anchor: 'local-vs-cloud' },
       { label: 'プライバシー・ライセンス・費用', anchor: 'privacy' },
       { label: 'メリットと制限', anchor: 'tradeoffs' },
@@ -1141,7 +1214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ローカルに関する記載：キャプチャ、録画、データベースはMacに残ります。分析がローカルになるのは、OllamaまたはLM Studioを接続した場合だけです。',
           'ライセンスと開発元：MIT、コードは公開。プライバシーポリシーによればTeleport Labs Inc.が公開しています。',
           '価格：ローカルモデルまたは自分のキーなら無料。マネージドAIは有料のProプランです。',
-          'メンテナンス：バージョン2.9.3は2026年11月13日に公開され、リポジトリも同日に更新されたため、活発に開発されています。',
+          'メンテナンス：バージョン2.9.11は2026年12月13日に公開され、リポジトリも同日に更新されたため、活発に開発されています。',
           '制約：macOS 14以降のみ、モデルは同梱されず、クラウド経路ではスクリーンショットがプロバイダーに送られます。',
         ],
       },
@@ -1159,15 +1232,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'プラットフォーム': 'リリースノート',
-            '入手先': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — バージョン2.9.3にはリリースノートの記載がありません',
+            '入手先': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11でChatGPT（Codex CLI）利用時の処理を修正',
           },
           {
             'プラットフォーム': '公式サイト',
-            '入手先': '[dayflow.so](https://www.dayflow.so/)',
+            '入手先': '[dayflow.so](https://www.dayflow.so/ja/)',
           },
           {
             'プラットフォーム': 'プライバシーポリシー',
-            '入手先': '[Dayflowのプライバシーポリシー](https://www.dayflow.so/privacy/)',
+            '入手先': '[Dayflowのプライバシーポリシー](https://www.dayflow.so/ja/privacy/)',
           },
           {
             'プラットフォーム': 'ソースコード',
@@ -1238,6 +1311,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**週次レビュー。** 1週間の集中パターン、カテゴリ、アプリ使用状況を、脱線の記録とあわせて表示します。',
           '**日誌とのチャット。** 自分のタイムラインを根拠に、自然言語の質問へ回答します。',
           '**エクスポートと自動削除。** 任意の期間をMarkdownで書き出せ、保存容量の上限に合わせて古い録画を自動で削除します。',
+          '**記録の設定。** バージョン2.9.11のソースコードでは、初期設定は10秒ごとに1枚のスクリーンショットで、1～60秒から選べます。保存上限は録画とタイムラプスがそれぞれ10GBです。',
+          '**開始と停止。** 記録はメニューバーから開始・停止できるほか、`dayflow://start-recording` と `dayflow://stop-recording` のリンクを使ってショートカットで自動化できます。',
+        ],
+      },
+      assistantAccess: {
+        id: 'assistant-access',
+        title: 'タイムラインをAIアシスタントと連携する',
+        content: [
+          '**Dayflowはタイムラインを AIアシスタントに渡すこともできます。** 開発元は内蔵のMCP接続を案内しており、Dayflow 2.2.0以降の Settings → MCP / CLI で設定します。[連携ページ](https://www.dayflow.so/ja/integrations/)では CodexとClaude Codeが確認済みとされ、Claude Desktop、Cursor、VS Codeの選択肢は動作確認済みとは記載されていません。',
+          '接続するとデータの経路がもう一つ増えます。画面の分析をローカルで行っていても、クラウドで動くアシスタントはタイムラインから取得した内容を受け取ります。[開発元のデータ経路の説明](https://www.dayflow.so/ja/privacy/local-and-cloud-processing/)によると、「Allow edits」をオフのままにすればアシスタントは読み取り専用になります。',
         ],
       },
       localVsCloud: {
@@ -1246,6 +1329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflowの分析経路は3つあり、スクリーンショットがMacにとどまるのは最初の1つだけです。** プライバシーポリシーは、スクリーンショットが端末の外に出ないローカル処理、設定したプロバイダーに直接送られる「自分のAIプロバイダー」、開発元のサーバーで処理後に削除されるPro向けのDayflowクラウドを挙げています。最初の2つは「デフォルト」と表示され、単一のデフォルトは示されていません。',
           'ローカル処理は別途インストールするOllamaまたはLM Studioで動きます。READMEにはローカルのコマンドラインツール経由のChatGPTとClaudeも挙げられていますが、これらはベンダーのクラウドモデルを呼び出すため、この経路はオンデバイス推論ではありません。READMEと料金ページによれば、どのモードでも録画とデータベースはMac上にあります。',
+          'ローカルモードでは、バージョン2.9.11のソースコードがQwen3-VL 4B（アプリの表示でVRAM約5GB）を推奨し、Qwen2.5-VL 3Bは旧来の選択肢として残されています。開発元は、ローカルの結果はやや詳細さに欠ける場合があるとしています。FAQによると、ChatGPTとClaudeには有料プランが必要で、ローカルモデルやGeminiの無料枠は費用がかかりません。',
         ],
       },
       privacy: {
@@ -1284,7 +1368,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メリット': '活発な開発',
-            '実際の使い勝手': 'バージョン2.9.3が2026年11月13日に公開されました。',
+            '実際の使い勝手': 'バージョン2.9.11が2026年12月13日に公開されました。',
             '制限・注意点': 'Mac専用でmacOS 14以降。Windowsは発表のみです。',
           },
         ],
@@ -1347,6 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**macOS 14より古いMac。** READMEはmacOS 14以降を求めています。',
           '**ローカルモデルを動かしたくない人。** OllamaやLM Studioがなければ、分析はクラウドプロバイダーを使います。',
           '**画面を記録できない人。** 勤務先や顧客の規則で、定期的なスクリーンショットが禁じられている場合があります。',
+          '**勤怠記録や請求書作成が必要なチーム。** 開発元は、Dayflowは請求書の発行や給与の承認を行わないとしています。',
         ],
       },
       faq: {
@@ -1373,13 +1458,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Windows版はありますか？',
             a: 'まだありません。トップページはWindows版が近日登場すると述べてウェイトリストを案内していますが、Windows向けのビルドは見つかりませんでした。',
           },
+          {
+            q: 'Dayflowは安全ですか？',
+            a: 'コードはMITライセンスで公開され、プライバシーポリシーにはローカル、自分のプロバイダー、クラウドの各モードが説明されています。画面のタイムラインには機密情報が含まれる可能性があり、ローカルモデルならスクリーンショットはMac内に残ります。PromptQuorumはアプリや通信内容を監査していません。',
+          },
+          {
+            q: '記録の一時停止や削除はできますか？',
+            a: '開発元によると可能です。記録はメニューバーから開始・停止でき、録画データはローカルのDayflowフォルダーからいつでも削除できます。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '結論',
         content: [
-          'Macを使っていて、仕事の一日を自動かつオープンソースで記録したく、分析を手元にとどめるためにOllamaやLM Studioを動かす用意があるなら、Dayflowは向いています。MITライセンス、無料プラン、2026年11月13日のリリースがあります。',
+          'Macを使っていて、仕事の一日を自動かつオープンソースで記録したく、分析を手元にとどめるためにOllamaやLM Studioを動かす用意があるなら、Dayflowは向いています。MITライセンス、無料プラン、2026年12月13日のリリースがあります。',
           '注意点は、対象範囲と検証のしにくさです。Mac専用であること、ローカルモデルを別途用意する必要があること、クラウド経路ではスクリーンショットが外部に送られること、そしてPromptQuorumが確認できなかったプライバシーと精度に関する記載です。Proを検討する前に、無料のローカル構成を試してください。',
         ],
       },
@@ -1387,11 +1480,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '情報源',
         items: [
-          '[Dayflow公式サイト](https://www.dayflow.so/) — 機能、動作要件、Windows版の告知。',
-          '[料金ページ](https://www.dayflow.so/pricing/) — Free、Pro、Enterpriseの各プランとデータ経路に関するFAQ。',
-          '[プライバシーポリシー](https://www.dayflow.so/privacy/) — ローカル、自分のプロバイダー、クラウドの各モード、利用分析、データの扱い。',
+          '[Dayflow公式サイト](https://www.dayflow.so/ja/) — 機能、動作要件、Windows版の告知。',
+          '[料金ページ](https://www.dayflow.so/ja/pricing/) — Free、Pro、Enterpriseの各プランとデータ経路に関するFAQ。',
+          '[プライバシーポリシー](https://www.dayflow.so/ja/privacy/) — ローカル、自分のプロバイダー、クラウドの各モード、利用分析、データの扱い。',
           '[GitHubリポジトリ](https://github.com/JerryZLiu/Dayflow) — README、MITライセンス、ソースコード。',
-          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmgとバージョン2.9.3の公開日。',
+          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmgとバージョン2.9.11の公開日。',
+          '[連携ページ](https://www.dayflow.so/ja/integrations/) — MCPの設定と確認済みのアシスタント。',
+          '[ローカル処理とクラウド処理](https://www.dayflow.so/ja/privacy/local-and-cloud-processing/) — アシスタント接続を含むデータ経路。',
+          '[製品の詳細](https://www.dayflow.so/ja/product-details/) — 書き出し機能と対応していないこと。',
         ],
       },
       relatedReading: {
@@ -1412,7 +1508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/dayflow-review-hero-zh.webp',
@@ -1439,7 +1535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'macOS 14',
     ],
-    leadAnswerBlock: '**Dayflow是一款免费的Mac应用（MIT许可证），以较低频率记录屏幕并用AI整理成时间线，分析可以通过Ollama或LM Studio完全在你自己的Mac上运行。** 云端分析是可选项，并非必需。最新版本是2026年11月13日发布的2.9.3。本评测依据官网和GitHub仓库的说明，没有做实际测试。',
+    leadAnswerBlock: '**Dayflow是一款免费的Mac应用（MIT许可证），把低频截屏整理成工作时间线，分析可通过Ollama或LM Studio完全在本机运行。** 云端分析为可选项。2.9.11版发布于2026年12月13日。本文依据开发者资料，未做实测。',
     quickAnswerTop: {
       zh: {
         question: 'Dayflow是本地应用吗？',
@@ -1451,7 +1547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '仅支持Mac，需要macOS 14或更高版本；官网首页称Windows版即将推出。',
           '除非在设置中关闭，否则会向开发者发送匿名使用数据。',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1461,6 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Dayflow是什么', anchor: 'what-is-dayflow' },
       { label: '入门步骤', anchor: 'how-to-get-started' },
       { label: '功能', anchor: 'features' },
+      { label: '连接AI助手', anchor: 'assistant-access' },
       { label: '本地还是云端：截图去哪了', anchor: 'local-vs-cloud' },
       { label: '隐私、许可与费用', anchor: 'privacy' },
       { label: '优势与局限', anchor: 'tradeoffs' },
@@ -1491,7 +1588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '本地说法：截取、录制内容和数据库保留在Mac上；只有连接Ollama或LM Studio时，分析才是本地的。',
           '许可与开发方：MIT许可证，代码公开；隐私政策显示发布方为Teleport Labs Inc.。',
           '价格：使用本地模型或自己的密钥时免费；托管AI是付费的Pro套餐。',
-          '维护情况：2.9.3版于2026年11月13日发布，仓库当天也有更新，项目仍在积极开发。',
+          '维护情况：2.9.11版于2026年12月13日发布，仓库当天也有更新，项目仍在积极开发。',
           '缺口：仅限macOS 14或更高版本，不附带模型，云端路径会把截图发送给服务商。',
         ],
       },
@@ -1509,15 +1606,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '平台': '发布说明',
-            '获取方式': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.3版没有书面发布说明',
+            '获取方式': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11修复了ChatGPT（Codex CLI）时间线处理问题',
           },
           {
             '平台': '官网',
-            '获取方式': '[dayflow.so](https://www.dayflow.so/)',
+            '获取方式': '[dayflow.so](https://www.dayflow.so/zh-CN/)',
           },
           {
             '平台': '隐私政策',
-            '获取方式': '[Dayflow隐私政策](https://www.dayflow.so/privacy/)',
+            '获取方式': '[Dayflow隐私政策](https://www.dayflow.so/zh-CN/privacy/)',
           },
           {
             '平台': '源代码',
@@ -1588,6 +1685,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**每周回顾。** 一周内的专注模式、类别和应用使用情况，并记录分心时段。',
           '**与日志聊天。** 用自然语言提问，答案取自你自己的时间线。',
           '**导出与清理。** 可把任意日期范围导出为Markdown，并按存储上限自动清除旧录制内容。',
+          '**截屏设置。** 2.9.11版源代码默认每10秒截屏一次，可在1到60秒之间选择；录像和延时影片各有10GB的存储上限。',
+          '**开始与停止。** 可从菜单栏开始或停止记录，也可以用快捷指令通过 `dayflow://start-recording` 和 `dayflow://stop-recording` 链接实现自动化。',
+        ],
+      },
+      assistantAccess: {
+        id: 'assistant-access',
+        title: '把时间线连接到AI助手',
+        content: [
+          '**Dayflow还可以把你的时间线提供给AI助手。** 开发者说明了内置的MCP连接，需在Dayflow 2.2.0或更新版本的 Settings → MCP / CLI 中设置。[集成页面](https://www.dayflow.so/zh-CN/integrations/)列出Codex和Claude Code为已验证，Claude Desktop、Cursor和VS Code选项未标明经过测试。',
+          '连接后会多出一条数据通道：即使屏幕分析在本地完成，在云端运行的助手仍会收到它从时间线中读取的内容。据[开发者的数据路径说明](https://www.dayflow.so/zh-CN/privacy/local-and-cloud-processing/)，保持“Allow edits”关闭，助手只能读取。',
         ],
       },
       localVsCloud: {
@@ -1596,6 +1703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow有三条分析路径，只有第一条能让截图留在Mac上。** 隐私政策列出了：本地处理，截图不会离开设备；“自带AI服务商”，截图直接发送给你配置的服务商；以及Pro使用的Dayflow云端，截图在开发方服务器上处理后删除。前两种都标为“默认”，没有指明唯一的默认项。',
           '本地处理通过单独安装的Ollama或LM Studio运行。README还列出了通过本地命令行工具使用ChatGPT和Claude；这些工具会调用厂商的云端模型，所以这条路径不属于设备端推理。根据README和价格页，无论哪种模式，录制内容和数据库都在Mac上。',
+          '本地模式下，2.9.11版源代码推荐Qwen3-VL 4B（应用标注约需5GB显存），并保留Qwen2.5-VL 3B作为旧选项。开发者称本地结果的细节可能略少。其FAQ还指出，ChatGPT和Claude需要付费订阅，而本地模型或Gemini免费额度无需费用。',
         ],
       },
       privacy: {
@@ -1634,7 +1742,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优势': '积极开发',
-            '实际使用中的意义': '2.9.3版于2026年11月13日发布。',
+            '实际使用中的意义': '2.9.11版于2026年12月13日发布。',
             '局限 / 注意事项': '仅支持Mac，需要macOS 14或更高版本；Windows版仅为预告。',
           },
         ],
@@ -1697,6 +1805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**macOS版本低于14的Mac。** README要求macOS 14或更高版本。',
           '**不愿运行本地模型的人。** 没有Ollama或LM Studio时，分析会使用云端服务商。',
           '**不能录制屏幕的人。** 雇主或客户的规定可能禁止定期截屏。',
+          '**需要考勤记录或开具发票的团队。** 开发者表示Dayflow不生成发票，也不审批薪资。',
         ],
       },
       faq: {
@@ -1723,13 +1832,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '有Windows版吗？',
             a: '还没有：官网首页称Windows版即将推出并提供候补名单，但没有找到Windows版本。',
           },
+          {
+            q: '使用Dayflow安全吗？',
+            a: '代码以MIT许可证公开，隐私政策说明了本地、自带服务商和云端三种模式。屏幕时间线可能包含敏感内容，使用本地模型时截屏保留在Mac上。PromptQuorum没有审计该应用或其网络流量。',
+          },
+          {
+            q: '可以暂停记录或删除数据吗？',
+            a: '据开发者介绍可以：记录可从菜单栏开始和停止，录制内容可随时在本地的Dayflow文件夹中删除。',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '结论',
         content: [
-          '如果你用Mac，想要自动且开源的工作日记录，并愿意运行Ollama或LM Studio让分析留在本机，Dayflow就很合适。它有MIT许可证、免费套餐，以及2026年11月13日发布的版本。',
+          '如果你用Mac，想要自动且开源的工作日记录，并愿意运行Ollama或LM Studio让分析留在本机，Dayflow就很合适。它有MIT许可证、免费套餐，以及2026年12月13日发布的版本。',
           '需要留意的是适用范围和可验证性：仅限Mac，需要另行配置本地模型，云端路径会把截图发送出去，以及PromptQuorum无法核实的隐私和准确性说法。考虑Pro之前，先试试免费的本地方案。',
         ],
       },
@@ -1737,11 +1854,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '资料来源',
         items: [
-          '[Dayflow官网](https://www.dayflow.so/) — 功能、系统要求和Windows版预告。',
-          '[价格页](https://www.dayflow.so/pricing/) — Free、Pro和Enterprise套餐以及数据路径常见问题。',
-          '[隐私政策](https://www.dayflow.so/privacy/) — 本地、自带服务商和云端模式、使用数据与数据处理。',
+          '[Dayflow官网](https://www.dayflow.so/zh-CN/) — 功能、系统要求和Windows版预告。',
+          '[价格页](https://www.dayflow.so/zh-CN/pricing/) — Free、Pro和Enterprise套餐以及数据路径常见问题。',
+          '[隐私政策](https://www.dayflow.so/zh-CN/privacy/) — 本地、自带服务商和云端模式、使用数据与数据处理。',
           '[GitHub仓库](https://github.com/JerryZLiu/Dayflow) — README、MIT许可证和源代码。',
-          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg和2.9.3版的发布日期。',
+          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg和2.9.11版的发布日期。',
+          '[集成页面](https://www.dayflow.so/zh-CN/integrations/) — MCP设置与已验证的助手。',
+          '[本地与云端处理](https://www.dayflow.so/zh-CN/privacy/local-and-cloud-processing/) — 数据路径，包括助手访问。',
+          '[产品详情](https://www.dayflow.so/zh-CN/product-details/) — 导出功能与不支持的事项。',
         ],
       },
       relatedReading: {
@@ -1762,7 +1882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/dayflow-review-hero-es.webp',
@@ -1789,7 +1909,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'macOS 14',
     ],
-    leadAnswerBlock: '**Dayflow es una app gratuita para Mac con licencia MIT que graba tu pantalla con poca frecuencia y usa IA para convertirla en una cronología; el análisis puede ejecutarse por completo en tu propio Mac con Ollama o LM Studio.** El análisis en la nube es una opción, no un requisito. La versión más reciente es la 2.9.3, del 13 de noviembre de 2026. Esta reseña se basa en el sitio web y el repositorio de GitHub del fabricante, no en pruebas prácticas.',
+    leadAnswerBlock: '**Dayflow es una app gratuita para Mac con licencia MIT que convierte capturas poco frecuentes en una cronología; el análisis puede hacerse en tu Mac con Ollama o LM Studio.** La nube es opcional. La versión 2.9.11 es del 13 de diciembre de 2026. Fuentes del fabricante, sin pruebas prácticas.',
     quickAnswerTop: {
       es: {
         question: '¿Es Dayflow una app local?',
@@ -1801,7 +1921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Solo Mac con macOS 14 o posterior; la página de inicio anuncia una versión para Windows como próxima.',
           'Se envían analíticas anónimas al fabricante salvo que las desactives en los ajustes.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1811,6 +1931,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Qué es Dayflow', anchor: 'what-is-dayflow' },
       { label: 'Primeros pasos', anchor: 'how-to-get-started' },
       { label: 'Funciones', anchor: 'features' },
+      { label: 'Conectar asistentes de IA', anchor: 'assistant-access' },
       { label: 'Local o nube: adónde van las capturas', anchor: 'local-vs-cloud' },
       { label: 'Privacidad, licencia y coste', anchor: 'privacy' },
       { label: 'Equilibrio: ventajas y limitaciones', anchor: 'tradeoffs' },
@@ -1841,7 +1962,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Afirmación local: la captura, las grabaciones y la base de datos se quedan en el Mac; el análisis solo es local si conectas Ollama o LM Studio.',
           'Licencia y fabricante: MIT, código abierto, publicado por Teleport Labs Inc. según la política de privacidad.',
           'Precio: gratis con un modelo local o tu propia clave; la IA gestionada es el plan de pago Pro.',
-          'Mantenimiento: la versión 2.9.3 salió el 13 de noviembre de 2026 y el repositorio se actualizó ese mismo día, así que el proyecto se desarrolla activamente.',
+          'Mantenimiento: la versión 2.9.11 salió el 13 de diciembre de 2026 y el repositorio se actualizó ese mismo día, así que el proyecto se desarrolla activamente.',
           'Carencias: solo macOS 14 o posterior, ningún modelo incluido, y las rutas en la nube envían las capturas a un proveedor.',
         ],
       },
@@ -1859,15 +1980,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Notas de versión',
-            'Dónde conseguirla': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la versión 2.9.3 no tiene notas escritas',
+            'Dónde conseguirla': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — la 2.9.11 corrige el procesamiento con ChatGPT (Codex CLI)',
           },
           {
             Plataforma: 'Sitio web',
-            'Dónde conseguirla': '[dayflow.so](https://www.dayflow.so/)',
+            'Dónde conseguirla': '[dayflow.so](https://www.dayflow.so/es/)',
           },
           {
             Plataforma: 'Política de privacidad',
-            'Dónde conseguirla': '[Política de privacidad de Dayflow](https://www.dayflow.so/privacy/)',
+            'Dónde conseguirla': '[Política de privacidad de Dayflow](https://www.dayflow.so/es/privacy/)',
           },
           {
             Plataforma: 'Código fuente',
@@ -1938,6 +2059,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Repaso semanal.** Patrones de concentración, categorías y uso de apps a lo largo de la semana, con seguimiento de distracciones.',
           '**Chat con tu diario.** Preguntas en lenguaje natural respondidas a partir de tu propia cronología.',
           '**Exportación y limpieza.** Exportación a Markdown de cualquier intervalo y borrado automático de grabaciones antiguas según un límite de almacenamiento.',
+          '**Ajustes de captura.** El código fuente de la versión 2.9.11 fija por defecto una captura cada 10 segundos, ajustable de 1 a 60 segundos, y un límite de almacenamiento de 10 GB para grabaciones y otro para los timelapses.',
+          '**Iniciar y detener.** La grabación se inicia o detiene desde la barra de menús, o se automatiza con Atajos mediante los enlaces `dayflow://start-recording` y `dayflow://stop-recording`.',
+        ],
+      },
+      assistantAccess: {
+        id: 'assistant-access',
+        title: 'Conectar asistentes de IA a tu cronología',
+        content: [
+          '**Dayflow también puede entregar tu cronología a un asistente de IA.** El fabricante documenta una conexión MCP integrada, que se configura en Settings → MCP / CLI con Dayflow 2.2.0 o posterior. Su [página de integraciones](https://www.dayflow.so/es/integrations/) da por verificados Codex y Claude Code; las opciones de Claude Desktop, Cursor y VS Code no figuran como probadas.',
+          'Una conexión añade una segunda vía para los datos: un asistente que funciona en la nube recibe lo que consulta en tu cronología, aunque Dayflow haya analizado la pantalla en local. Según la [página del fabricante sobre las rutas de datos](https://www.dayflow.so/es/privacy/local-and-cloud-processing/), si dejas «Allow edits» desactivado el asistente solo puede leer.',
         ],
       },
       localVsCloud: {
@@ -1946,6 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow ofrece tres rutas de análisis, y solo la primera mantiene las capturas en el Mac.** La política de privacidad enumera el procesamiento local, donde las capturas nunca salen del equipo; «tu propio proveedor de IA», donde las capturas van directamente al proveedor que configures; y la nube de Dayflow para Pro, donde se procesan en los servidores del fabricante y se borran después. Marca las dos primeras como «predeterminadas» y no nombra un único valor predeterminado.',
           'El procesamiento local funciona con Ollama o LM Studio, que instalas por separado. El README también menciona ChatGPT y Claude mediante sus herramientas locales de línea de comandos; esas herramientas llaman a los modelos en la nube de los proveedores, así que esta ruta no es inferencia en el dispositivo. Según el README y la página de precios, las grabaciones y la base de datos están en el Mac en todos los modos.',
+          'En modo local, el código fuente de la versión 2.9.11 recomienda Qwen3-VL 4B (unos 5 GB de VRAM según la app) y mantiene Qwen2.5-VL 3B como opción anterior. El fabricante señala que los resultados locales pueden ser algo menos detallados. Según su FAQ, ChatGPT y Claude requieren una suscripción de pago, mientras que los modelos locales o el nivel gratuito de Gemini no cuestan nada.',
         ],
       },
       privacy: {
@@ -1984,7 +2116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Ventaja: 'Desarrollo activo',
-            'Qué significa en el uso real': 'La versión 2.9.3 salió el 13 de noviembre de 2026.',
+            'Qué significa en el uso real': 'La versión 2.9.11 salió el 13 de diciembre de 2026.',
             'Limitación / advertencia': 'Solo Mac con macOS 14 o posterior; Windows solo está anunciado.',
           },
         ],
@@ -2047,6 +2179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Macs anteriores a macOS 14.** El README exige macOS 14 o posterior.',
           '**Quien no quiera ejecutar un modelo local.** Sin Ollama o LM Studio, el análisis usa un proveedor en la nube.',
           '**Quien no pueda grabar su pantalla.** Las normas de un empleador o cliente pueden prohibir las capturas periódicas.',
+          '**Equipos que necesitan control horario oficial o facturas.** El fabricante indica que Dayflow no genera facturas ni aprueba nóminas.',
         ],
       },
       faq: {
@@ -2073,13 +2206,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: '¿Hay una versión para Windows?',
             a: 'Todavía no: la página de inicio dice que Dayflow para Windows llegará y ofrece una lista de espera; no se encontró ninguna compilación para Windows.',
           },
+          {
+            q: '¿Es seguro usar Dayflow?',
+            a: 'El código es público con licencia MIT y la política de privacidad describe los modos local, con proveedor propio y en la nube. Una cronología de pantalla puede contener información sensible; con un modelo local las capturas se quedan en el Mac. PromptQuorum no ha auditado la app ni su tráfico de red.',
+          },
+          {
+            q: '¿Puedo pausar Dayflow o borrar lo grabado?',
+            a: 'Sí, según el fabricante: la grabación se inicia y detiene desde la barra de menús, y las grabaciones se pueden borrar en cualquier momento de la carpeta local de Dayflow.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
         content: [
-          'Dayflow encaja si usas un Mac, quieres un registro automático y de código abierto de tu jornada y estás dispuesto a ejecutar Ollama o LM Studio para que el análisis se quede en tu equipo. Tiene licencia MIT, un plan gratuito y una versión del 13 de noviembre de 2026.',
+          'Dayflow encaja si usas un Mac, quieres un registro automático y de código abierto de tu jornada y estás dispuesto a ejecutar Ollama o LM Studio para que el análisis se quede en tu equipo. Tiene licencia MIT, un plan gratuito y una versión del 13 de diciembre de 2026.',
           'Las reservas son el alcance y la verificabilidad: solo Mac, una configuración aparte del modelo local, rutas en la nube que envían las capturas fuera y afirmaciones de privacidad y precisión que PromptQuorum no pudo comprobar. Prueba la configuración local gratuita antes de plantearte Pro.',
         ],
       },
@@ -2087,11 +2228,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Sitio web de Dayflow](https://www.dayflow.so/) — funciones, requisitos y el aviso sobre Windows.',
-          '[Página de precios](https://www.dayflow.so/pricing/) — planes Free, Pro y Enterprise y las preguntas sobre la ruta de los datos.',
-          '[Política de privacidad](https://www.dayflow.so/privacy/) — modos local, proveedor propio y nube, analíticas y tratamiento de datos.',
+          '[Sitio web de Dayflow](https://www.dayflow.so/es/) — funciones, requisitos y el aviso sobre Windows.',
+          '[Página de precios](https://www.dayflow.so/es/pricing/) — planes Free, Pro y Enterprise y las preguntas sobre la ruta de los datos.',
+          '[Política de privacidad](https://www.dayflow.so/es/privacy/) — modos local, proveedor propio y nube, analíticas y tratamiento de datos.',
           '[Repositorio de GitHub](https://github.com/JerryZLiu/Dayflow) — README, licencia MIT y código fuente.',
-          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg y la fecha de publicación de la versión 2.9.3.',
+          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg y la fecha de publicación de la versión 2.9.11.',
+          '[Página de integraciones](https://www.dayflow.so/es/integrations/) — configuración de MCP y asistentes verificados.',
+          '[Procesamiento local y en la nube](https://www.dayflow.so/es/privacy/local-and-cloud-processing/) — rutas de datos, incluido el acceso de asistentes.',
+          '[Detalles del producto](https://www.dayflow.so/es/product-details/) — exportación y lo que la app no hace.',
         ],
       },
       relatedReading: {
@@ -2112,7 +2256,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/dayflow-review-hero-pt.webp',
@@ -2139,7 +2283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'macOS 14',
     ],
-    leadAnswerBlock: '**O Dayflow é um app gratuito para Mac, com licença MIT, que grava a sua tela com pouca frequência e usa IA para transformá-la em uma linha do tempo; a análise pode rodar inteiramente no seu próprio Mac com Ollama ou LM Studio.** A análise na nuvem é uma escolha, não uma exigência. A versão mais recente é a 2.9.3, de 13 de novembro de 2026. Esta análise se baseia no site e no repositório do GitHub do fabricante, não em testes práticos.',
+    leadAnswerBlock: '**O Dayflow é um app gratuito para Mac, com licença MIT, que transforma capturas pouco frequentes em uma linha do tempo; a análise pode rodar no seu Mac com Ollama ou LM Studio.** A nuvem é opcional. A versão 2.9.11 é de 13 de dezembro de 2026. Sem testes práticos.',
     quickAnswerTop: {
       pt: {
         question: 'O Dayflow é um app local?',
@@ -2151,7 +2295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Só Mac, com macOS 14 ou mais recente; a página inicial anuncia uma versão para Windows como futura.',
           'Análises anônimas de uso são enviadas ao fabricante, a menos que você as desative nas configurações.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -2161,6 +2305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'O que é o Dayflow', anchor: 'what-is-dayflow' },
       { label: 'Primeiros passos', anchor: 'how-to-get-started' },
       { label: 'Recursos', anchor: 'features' },
+      { label: 'Conectar assistentes de IA', anchor: 'assistant-access' },
       { label: 'Local ou nuvem: para onde vão as capturas', anchor: 'local-vs-cloud' },
       { label: 'Privacidade, licença e custo', anchor: 'privacy' },
       { label: 'Prós e contras', anchor: 'tradeoffs' },
@@ -2191,7 +2336,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Afirmação local: a captura, as gravações e o banco de dados ficam no Mac; a análise só é local se você conectar Ollama ou LM Studio.',
           'Licença e fabricante: MIT, código aberto, publicado pela Teleport Labs Inc. segundo a política de privacidade.',
           'Preço: grátis com um modelo local ou a sua própria chave; a IA gerenciada é o plano pago Pro.',
-          'Manutenção: a versão 2.9.3 saiu em 13 de novembro de 2026 e o repositório foi atualizado no mesmo dia, então o projeto está em desenvolvimento ativo.',
+          'Manutenção: a versão 2.9.11 saiu em 13 de dezembro de 2026 e o repositório foi atualizado no mesmo dia, então o projeto está em desenvolvimento ativo.',
           'Lacunas: só macOS 14 ou mais recente, nenhum modelo incluído, e os caminhos na nuvem enviam as capturas a um provedor.',
         ],
       },
@@ -2209,7 +2354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Plataforma: 'Notas de versão',
-            'Onde obter': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — a versão 2.9.3 não tem notas escritas',
+            'Onde obter': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — a 2.9.11 corrige o processamento com ChatGPT (Codex CLI)',
           },
           {
             Plataforma: 'Site',
@@ -2288,6 +2433,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Revisão semanal.** Padrões de foco, categorias e uso de apps ao longo da semana, com acompanhamento de distrações.',
           '**Chat com o seu diário.** Perguntas em linguagem natural respondidas a partir da sua própria linha do tempo.',
           '**Exportação e limpeza.** Exportação em Markdown de qualquer intervalo e remoção automática de gravações antigas conforme um limite de armazenamento.',
+          '**Ajustes de captura.** O código-fonte da versão 2.9.11 define por padrão uma captura a cada 10 segundos, ajustável de 1 a 60 segundos, e limites de armazenamento de 10 GB para gravações e 10 GB para timelapses.',
+          '**Iniciar e parar.** A gravação é iniciada ou interrompida pela barra de menus, ou automatizada com o app Atalhos pelos links `dayflow://start-recording` e `dayflow://stop-recording`.',
+        ],
+      },
+      assistantAccess: {
+        id: 'assistant-access',
+        title: 'Como conectar assistentes de IA à sua linha do tempo',
+        content: [
+          '**O Dayflow também pode entregar a sua linha do tempo a um assistente de IA.** O fabricante documenta uma conexão MCP integrada, configurada em Settings → MCP / CLI no Dayflow 2.2.0 ou mais recente. A [página de integrações](https://www.dayflow.so/integrations/) indica Codex e Claude Code como verificados; as opções Claude Desktop, Cursor e VS Code não aparecem como testadas.',
+          'Uma conexão cria um segundo caminho para os dados: um assistente que roda na nuvem recebe o que consultar na sua linha do tempo, mesmo que o Dayflow tenha analisado a tela localmente. Segundo a [página do fabricante sobre os caminhos dos dados](https://www.dayflow.so/privacy/local-and-cloud-processing/), com "Allow edits" desligado o assistente só lê.',
         ],
       },
       localVsCloud: {
@@ -2296,6 +2451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O Dayflow oferece três caminhos de análise, e só o primeiro mantém as capturas no Mac.** A política de privacidade lista o processamento local, em que as capturas nunca saem da máquina; "seu próprio provedor de IA", em que as capturas vão direto ao provedor que você configurar; e a nuvem do Dayflow para o Pro, em que elas são processadas nos servidores do fabricante e apagadas depois. Os dois primeiros aparecem como "padrão", sem que um único padrão seja indicado.',
           'O processamento local roda por Ollama ou LM Studio, que você instala à parte. O README também lista ChatGPT e Claude por meio das ferramentas locais de linha de comando deles; essas ferramentas chamam os modelos em nuvem dos provedores, então esse caminho não é inferência no dispositivo. Segundo o README e a página de preços, as gravações e o banco de dados ficam no Mac em todos os modos.',
+          'No modo local, o código-fonte da versão 2.9.11 recomenda o Qwen3-VL 4B (cerca de 5 GB de VRAM, segundo o app) e mantém o Qwen2.5-VL 3B como opção anterior. O fabricante diz que os resultados locais podem ser um pouco menos detalhados. Segundo o FAQ dele, ChatGPT e Claude exigem assinatura paga, enquanto modelos locais ou a camada gratuita do Gemini não custam nada.',
         ],
       },
       privacy: {
@@ -2334,7 +2490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vantagem: 'Desenvolvimento ativo',
-            'O que significa na prática': 'A versão 2.9.3 saiu em 13 de novembro de 2026.',
+            'O que significa na prática': 'A versão 2.9.11 saiu em 13 de dezembro de 2026.',
             'Limitação / ressalva': 'Só Mac, com macOS 14 ou mais recente; o Windows é apenas anunciado.',
           },
         ],
@@ -2397,6 +2553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Macs com macOS anterior ao 14.** O README exige macOS 14 ou mais recente.',
           '**Quem não quer rodar um modelo local.** Sem Ollama ou LM Studio, a análise usa um provedor na nuvem.',
           '**Quem não pode gravar a tela.** Regras de empregador ou cliente podem proibir capturas periódicas.',
+          '**Equipes que precisam de ponto oficial ou notas de cobrança.** O fabricante informa que o Dayflow não gera faturas nem aprova folha de pagamento.',
         ],
       },
       faq: {
@@ -2423,13 +2580,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Existe uma versão para Windows?',
             a: 'Ainda não: a página inicial diz que o Dayflow para Windows está chegando e oferece uma lista de espera; nenhuma versão para Windows foi encontrada.',
           },
+          {
+            q: 'É seguro usar o Dayflow?',
+            a: 'O código é público sob licença MIT, e a política de privacidade descreve os modos local, com provedor próprio e na nuvem. Uma linha do tempo da tela pode conter dados sensíveis; com um modelo local, as capturas ficam no Mac. A PromptQuorum não auditou o app nem o tráfego de rede.',
+          },
+          {
+            q: 'Posso pausar o Dayflow ou apagar o que foi gravado?',
+            a: 'Sim, segundo o fabricante: a gravação começa e para pela barra de menus, e as gravações podem ser apagadas a qualquer momento na pasta local do Dayflow.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          'O Dayflow é uma boa opção se você usa um Mac, quer um registro automático e de código aberto do seu dia de trabalho e está disposto a rodar Ollama ou LM Studio para que a análise fique na sua máquina. Tem licença MIT, um plano gratuito e uma versão de 13 de novembro de 2026.',
+          'O Dayflow é uma boa opção se você usa um Mac, quer um registro automático e de código aberto do seu dia de trabalho e está disposto a rodar Ollama ou LM Studio para que a análise fique na sua máquina. Tem licença MIT, um plano gratuito e uma versão de 13 de dezembro de 2026.',
           'As ressalvas são o escopo e a verificabilidade: só Mac, uma configuração à parte do modelo local, caminhos na nuvem que enviam as capturas para fora e afirmações de privacidade e de precisão que o PromptQuorum não pôde verificar. Experimente a configuração local gratuita antes de considerar o Pro.',
         ],
       },
@@ -2441,7 +2606,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Página de preços](https://www.dayflow.so/pricing/) — planos Free, Pro e Enterprise e as perguntas sobre o caminho dos dados.',
           '[Política de privacidade](https://www.dayflow.so/privacy/) — modos local, provedor próprio e nuvem, análises e tratamento de dados.',
           '[Repositório no GitHub](https://github.com/JerryZLiu/Dayflow) — README, licença MIT e código-fonte.',
-          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg e a data de lançamento da versão 2.9.3.',
+          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg e a data de lançamento da versão 2.9.11.',
+          '[Página de integrações](https://www.dayflow.so/integrations/) — configuração do MCP e assistentes verificados.',
+          '[Processamento local e na nuvem](https://www.dayflow.so/privacy/local-and-cloud-processing/) — caminhos dos dados, inclusive o acesso de assistentes.',
+          '[Detalhes do produto](https://www.dayflow.so/product-details/) — exportação e o que o app não faz.',
         ],
       },
       relatedReading: {
@@ -2462,7 +2630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/dayflow-review-hero-ar.webp',
@@ -2489,7 +2657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'macOS 14',
     ],
-    leadAnswerBlock: '**Dayflow تطبيق Mac مجاني بترخيص MIT يسجّل شاشتك بوتيرة منخفضة ويستخدم الذكاء الاصطناعي لتحويلها إلى جدول زمني، ويمكن تشغيل تحليله بالكامل على جهاز Mac الخاص بك عبر Ollama أو LM Studio.** التحليل السحابي خيار وليس شرطًا. أحدث إصدار هو 2.9.3 الصادر في 13 نوفمبر 2026. تستند هذه المراجعة إلى موقع الجهة المطوّرة ومستودع GitHub، لا إلى تجربة عملية.',
+    leadAnswerBlock: '**Dayflow تطبيق Mac مجاني بترخيص MIT يحوّل لقطات شاشة متباعدة إلى جدول زمني، ويمكن تشغيل تحليله بالكامل على جهازك عبر Ollama أو LM Studio.** التحليل السحابي اختياري. الإصدار 2.9.11 بتاريخ 13 ديسمبر 2026. المصدر معلومات المطوّر، دون تجربة عملية.',
     quickAnswerTop: {
       ar: {
         question: 'هل Dayflow تطبيق محلي؟',
@@ -2501,7 +2669,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'لأجهزة Mac فقط بنظام macOS 14 أو أحدث؛ وتذكر الصفحة الرئيسية أن إصدار Windows قادم.',
           'تُرسل تحليلات مجهولة الهوية إلى الجهة المطوّرة ما لم توقفها من الإعدادات.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -2511,6 +2679,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'ما هو Dayflow', anchor: 'what-is-dayflow' },
       { label: 'البدء', anchor: 'how-to-get-started' },
       { label: 'الميزات', anchor: 'features' },
+      { label: 'ربط مساعدي الذكاء الاصطناعي', anchor: 'assistant-access' },
       { label: 'محلي أم سحابي: إلى أين تذهب لقطات الشاشة', anchor: 'local-vs-cloud' },
       { label: 'الخصوصية والترخيص والتكلفة', anchor: 'privacy' },
       { label: 'المزايا والقيود', anchor: 'tradeoffs' },
@@ -2541,7 +2710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الادعاء المحلي: يبقى الالتقاط والتسجيلات وقاعدة البيانات على جهاز Mac؛ ويكون التحليل محليًا فقط إذا ربطت Ollama أو LM Studio.',
           'الترخيص والجهة المطوّرة: MIT، وشيفرة مفتوحة، ونشرتها Teleport Labs Inc. بحسب سياسة الخصوصية.',
           'السعر: مجاني مع نموذج محلي أو مفتاحك الخاص؛ والذكاء الاصطناعي المُدار هو خطة Pro المدفوعة.',
-          'الصيانة: صدر الإصدار 2.9.3 في 13 نوفمبر 2026 وحُدّث المستودع في اليوم نفسه، لذا فالمشروع قيد التطوير النشط.',
+          'الصيانة: صدر الإصدار 2.9.11 في 13 ديسمبر 2026 وحُدّث المستودع في اليوم نفسه، لذا فالمشروع قيد التطوير النشط.',
           'الثغرات: macOS 14 أو أحدث فقط، ولا يوجد نموذج مرفق، والمسارات السحابية ترسل لقطات الشاشة إلى مزوّد.',
         ],
       },
@@ -2559,7 +2728,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'المنصة': 'ملاحظات الإصدار',
-            'مصدر الحصول': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — لا توجد ملاحظات مكتوبة للإصدار 2.9.3',
+            'مصدر الحصول': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — الإصدار 2.9.11 يصلح المعالجة عبر ChatGPT (Codex CLI)',
           },
           {
             'المنصة': 'الموقع',
@@ -2638,6 +2807,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مراجعة أسبوعية.** أنماط التركيز والفئات واستخدام التطبيقات على مدار الأسبوع، مع تتبع مصادر التشتت.',
           '**محادثة مع سجلك.** أسئلة بلغة طبيعية تُجاب من جدولك الزمني الخاص.',
           '**التصدير والتنظيف.** تصدير إلى Markdown لأي نطاق زمني وحذف تلقائي للتسجيلات القديمة وفق حد للتخزين.',
+          '**إعدادات الالتقاط.** تضبط الشيفرة المصدرية للإصدار 2.9.11 لقطة كل 10 ثوانٍ افتراضيًا، مع خيارات من ثانية إلى 60 ثانية، وحدّ تخزين 10 غيغابايت للتسجيلات ومثله للفيديوهات المسرّعة.',
+          '**التشغيل والإيقاف.** يمكن بدء التسجيل أو إيقافه من شريط القوائم، أو أتمتته عبر تطبيق الاختصارات بالرابطين `dayflow://start-recording` و`dayflow://stop-recording`.',
+        ],
+      },
+      assistantAccess: {
+        id: 'assistant-access',
+        title: 'ربط مساعدي الذكاء الاصطناعي بجدولك الزمني',
+        content: [
+          '**يستطيع Dayflow أيضًا إتاحة جدولك الزمني لمساعد ذكاء اصطناعي.** توثّق الجهة المطوّرة اتصال MCP مدمجًا يُضبط من Settings → MCP / CLI في Dayflow 2.2.0 أو أحدث. وتذكر [صفحة التكاملات](https://www.dayflow.so/integrations/) أن Codex وClaude Code مُتحقَّق منهما، أما خيارات Claude Desktop وCursor وVS Code فلا توصف بأنها مختبرة.',
+          'يضيف الاتصال مسارًا ثانيًا للبيانات: المساعد الذي يعمل في السحابة يتلقى ما يسترجعه من جدولك الزمني حتى لو حلّل Dayflow الشاشة محليًا. ووفق [صفحة المطوّر عن مسارات البيانات](https://www.dayflow.so/privacy/local-and-cloud-processing/)، يبقى المساعد للقراءة فقط ما دام خيار "Allow edits" متوقفًا.',
         ],
       },
       localVsCloud: {
@@ -2646,6 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**يوفّر Dayflow ثلاثة مسارات للتحليل، والأول وحده يُبقي لقطات الشاشة على جهاز Mac.** تذكر سياسة الخصوصية المعالجة المحلية حيث لا تغادر لقطات الشاشة الجهاز؛ و"مزوّد الذكاء الاصطناعي الخاص بك" حيث تُرسل اللقطات مباشرة إلى المزوّد الذي تضبطه؛ وسحابة Dayflow لمشتركي Pro حيث تُعالج على خوادم الجهة المطوّرة ثم تُحذف. وتصف الأولين بأنهما "افتراضيان" دون تحديد افتراضي واحد.',
           'تعمل المعالجة المحلية عبر Ollama أو LM Studio، وتثبّتهما بشكل منفصل. ويذكر README أيضًا ChatGPT وClaude عبر أدوات سطر الأوامر المحلية الخاصة بهما؛ وهذه الأدوات تستدعي النماذج السحابية للشركات، لذا فهذا المسار ليس استدلالًا على الجهاز. بحسب README وصفحة الأسعار، تبقى التسجيلات وقاعدة البيانات على جهاز Mac في كل الأوضاع.',
+          'في الوضع المحلي توصي الشيفرة المصدرية للإصدار 2.9.11 بنموذج Qwen3-VL 4B (نحو 5 غيغابايت من ذاكرة VRAM بحسب التطبيق) وتُبقي Qwen2.5-VL 3B خيارًا أقدم. وتقول الجهة المطوّرة إن النتائج المحلية قد تكون أقل تفصيلًا بعض الشيء. وتذكر في الأسئلة الشائعة أن ChatGPT وClaude يتطلبان اشتراكًا مدفوعًا، بينما لا تكلّف النماذج المحلية أو الفئة المجانية من Gemini شيئًا.',
         ],
       },
       privacy: {
@@ -2684,7 +2864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'تطوير نشط',
-            'ما تعنيه في الاستخدام الفعلي': 'صدر الإصدار 2.9.3 في 13 نوفمبر 2026.',
+            'ما تعنيه في الاستخدام الفعلي': 'صدر الإصدار 2.9.11 في 13 ديسمبر 2026.',
             'القيد / تنبيه': 'لأجهزة Mac فقط بنظام macOS 14 أو أحدث؛ وWindows مُعلن عنه فقط.',
           },
         ],
@@ -2747,6 +2927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**أجهزة Mac الأقدم من macOS 14.** يشترط README نظام macOS 14 أو أحدث.',
           '**من لا يريد تشغيل نموذج محلي.** دون Ollama أو LM Studio يستخدم التحليل مزوّدًا سحابيًا.',
           '**من لا يستطيع تسجيل شاشته.** قد تمنع قواعد جهة العمل أو العميل لقطات الشاشة الدورية.',
+          '**الفرق التي تحتاج إلى سجلات حضور رسمية أو فواتير.** تقول الجهة المطوّرة إن Dayflow لا يُنشئ فواتير ولا يعتمد الرواتب.',
         ],
       },
       faq: {
@@ -2773,13 +2954,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'هل يوجد إصدار لـ Windows؟',
             a: 'ليس بعد: تقول الصفحة الرئيسية إن Dayflow لنظام Windows قادم وتعرض قائمة انتظار، ولم يُعثر على إصدار لـ Windows.',
           },
+          {
+            q: 'هل استخدام Dayflow آمن؟',
+            a: 'الشيفرة منشورة بترخيص MIT، وتصف سياسة الخصوصية الوضع المحلي ووضع مزوّدك الخاص والوضع السحابي. قد يحتوي الجدول الزمني للشاشة على مواد حساسة، ومع نموذج محلي تبقى اللقطات على جهاز Mac. لم تدقّق PromptQuorum التطبيق ولا حركة شبكته.',
+          },
+          {
+            q: 'هل يمكنني إيقاف Dayflow مؤقتًا أو حذف التسجيلات؟',
+            a: 'نعم بحسب الجهة المطوّرة: يبدأ التسجيل ويتوقف من شريط القوائم، ويمكن حذف التسجيلات في أي وقت من مجلد Dayflow المحلي.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
         content: [
-          'يناسب Dayflow من يستخدم جهاز Mac ويريد سجلًا تلقائيًا ومفتوح المصدر ليوم عمله ومستعدًا لتشغيل Ollama أو LM Studio كي يبقى التحليل على جهازه. له ترخيص MIT وخطة مجانية وإصدار بتاريخ 13 نوفمبر 2026.',
+          'يناسب Dayflow من يستخدم جهاز Mac ويريد سجلًا تلقائيًا ومفتوح المصدر ليوم عمله ومستعدًا لتشغيل Ollama أو LM Studio كي يبقى التحليل على جهازه. له ترخيص MIT وخطة مجانية وإصدار بتاريخ 13 ديسمبر 2026.',
           'التحفظات تتعلق بالنطاق وإمكانية التحقق: لأجهزة Mac فقط، وإعداد منفصل للنموذج المحلي، ومسارات سحابية ترسل لقطات الشاشة إلى الخارج، وادعاءات خصوصية ودقة لم تستطع PromptQuorum التحقق منها. جرّب الإعداد المحلي المجاني قبل التفكير في Pro.',
         ],
       },
@@ -2791,7 +2980,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[صفحة الأسعار](https://www.dayflow.so/pricing/) — خطط Free وPro وEnterprise وأسئلة مسار البيانات.',
           '[سياسة الخصوصية](https://www.dayflow.so/privacy/) — الأوضاع المحلية ومزوّدك الخاص والسحابية، والتحليلات ومعالجة البيانات.',
           '[مستودع GitHub](https://github.com/JerryZLiu/Dayflow) — README وترخيص MIT والشيفرة المصدرية.',
-          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg وتاريخ إصدار النسخة 2.9.3.',
+          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg وتاريخ إصدار النسخة 2.9.11.',
+          '[صفحة التكاملات](https://www.dayflow.so/integrations/) — إعداد MCP والمساعدون المتحقَّق منهم.',
+          '[المعالجة المحلية والسحابية](https://www.dayflow.so/privacy/local-and-cloud-processing/) — مسارات البيانات ومنها وصول المساعدين.',
+          '[تفاصيل المنتج](https://www.dayflow.so/product-details/) — التصدير وما لا يفعله التطبيق.',
         ],
       },
       relatedReading: {
@@ -2812,7 +3004,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-11-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-05-13',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/dayflow-review-hero-ko.webp',
@@ -2839,7 +3031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'macOS 14',
     ],
-    leadAnswerBlock: '**Dayflow는 화면을 드문 간격으로 기록하고 AI로 타임라인을 만드는 Mac용 무료 앱(MIT 라이선스)이며, 분석은 Ollama나 LM Studio를 통해 내 Mac에서만 실행할 수 있습니다.** 클라우드 분석은 선택 사항이며 필수가 아닙니다. 최신 버전은 2026년 11월 13일에 나온 2.9.3입니다. 이 리뷰는 공식 사이트와 GitHub 저장소의 설명에 근거하며 직접 테스트하지 않았습니다.',
+    leadAnswerBlock: '**Dayflow는 드문 간격의 스크린샷을 업무 타임라인으로 만드는 Mac용 무료 앱(MIT 라이선스)이며, 분석은 Ollama나 LM Studio로 내 Mac에서만 실행할 수 있습니다.** 클라우드 분석은 선택입니다. 버전 2.9.11은 2026년 12월 13일에 나왔습니다. 개발사 자료 기준이며 직접 테스트하지 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Dayflow는 로컬 앱입니까?',
@@ -2851,7 +3043,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Mac 전용이며 macOS 14 이상이 필요합니다. 홈페이지는 Windows 버전을 출시 예정으로 안내합니다.',
           '설정에서 끄지 않는 한 익명 사용 분석 데이터가 개발사로 전송됩니다.',
         ],
-        updatedDate: '2026-11-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -2861,6 +3053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Dayflow란', anchor: 'what-is-dayflow' },
       { label: '시작하는 방법', anchor: 'how-to-get-started' },
       { label: '기능', anchor: 'features' },
+      { label: 'AI 어시스턴트 연결', anchor: 'assistant-access' },
       { label: '로컬 vs 클라우드: 스크린샷이 가는 곳', anchor: 'local-vs-cloud' },
       { label: '개인정보 보호, 라이선스, 비용', anchor: 'privacy' },
       { label: '장점과 한계', anchor: 'tradeoffs' },
@@ -2891,7 +3084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '로컬 관련 설명: 캡처, 녹화 파일, 데이터베이스는 Mac에 남습니다. 분석은 Ollama나 LM Studio를 연결할 때만 로컬입니다.',
           '라이선스와 개발사: MIT, 공개 코드이며 개인정보 처리방침에 따르면 Teleport Labs Inc.가 공개했습니다.',
           '가격: 로컬 모델이나 내 키를 쓰면 무료이고, 관리형 AI는 유료 Pro 플랜입니다.',
-          '유지보수: 버전 2.9.3이 2026년 11월 13일에 출시되었고 저장소도 같은 날 업데이트되어 활발히 개발되고 있습니다.',
+          '유지보수: 버전 2.9.11이 2026년 12월 13일에 출시되었고 저장소도 같은 날 업데이트되어 활발히 개발되고 있습니다.',
           '한계: macOS 14 이상만 지원하고, 모델이 포함되어 있지 않으며, 클라우드 경로에서는 스크린샷이 제공자에게 전송됩니다.',
         ],
       },
@@ -2909,15 +3102,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '플랫폼': '릴리스 노트',
-            '받는 곳': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 버전 2.9.3에는 릴리스 노트가 없습니다',
+            '받는 곳': '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — 2.9.11은 ChatGPT(Codex CLI) 처리 오류를 수정했습니다',
           },
           {
             '플랫폼': '공식 사이트',
-            '받는 곳': '[dayflow.so](https://www.dayflow.so/)',
+            '받는 곳': '[dayflow.so](https://www.dayflow.so/ko/)',
           },
           {
             '플랫폼': '개인정보 처리방침',
-            '받는 곳': '[Dayflow 개인정보 처리방침](https://www.dayflow.so/privacy/)',
+            '받는 곳': '[Dayflow 개인정보 처리방침](https://www.dayflow.so/ko/privacy/)',
           },
           {
             '플랫폼': '소스 코드',
@@ -2988,6 +3181,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**주간 리뷰.** 한 주 동안의 집중 패턴, 카테고리, 앱 사용 현황을 방해 요소 추적과 함께 보여 줍니다.',
           '**일지와의 채팅.** 내 타임라인을 근거로 자연어 질문에 답합니다.',
           '**내보내기와 정리.** 원하는 기간을 Markdown으로 내보낼 수 있고, 저장 용량 한도에 맞춰 오래된 녹화를 자동으로 삭제합니다.',
+          '**캡처 설정.** 버전 2.9.11 소스 코드의 기본값은 10초마다 스크린샷 1장이며 1~60초 중에서 고를 수 있습니다. 녹화와 타임랩스의 저장 한도는 각각 10GB입니다.',
+          '**시작과 중지.** 메뉴 막대에서 기록을 시작하거나 멈출 수 있고, `dayflow://start-recording`과 `dayflow://stop-recording` 링크로 단축어 자동화도 가능합니다.',
+        ],
+      },
+      assistantAccess: {
+        id: 'assistant-access',
+        title: '타임라인을 AI 어시스턴트에 연결하기',
+        content: [
+          '**Dayflow는 타임라인을 AI 어시스턴트에 제공할 수도 있습니다.** 개발사는 내장 MCP 연결을 안내하며, Dayflow 2.2.0 이상의 Settings → MCP / CLI에서 설정합니다. [연동 페이지](https://www.dayflow.so/ko/integrations/)는 Codex와 Claude Code를 확인된 항목으로 소개하고, Claude Desktop, Cursor, VS Code 옵션은 테스트했다고 표시하지 않습니다.',
+          '연결하면 데이터가 나가는 경로가 하나 더 생깁니다. 화면 분석을 로컬에서 했더라도 클라우드에서 동작하는 어시스턴트는 타임라인에서 가져간 내용을 받습니다. [개발사의 데이터 경로 설명](https://www.dayflow.so/ko/privacy/local-and-cloud-processing/)에 따르면 "Allow edits"를 꺼 두면 어시스턴트는 읽기만 할 수 있습니다.',
         ],
       },
       localVsCloud: {
@@ -2996,6 +3199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Dayflow의 분석 경로는 세 가지이며, 스크린샷이 Mac에 머무는 것은 첫 번째뿐입니다.** 개인정보 처리방침은 스크린샷이 기기를 떠나지 않는 로컬 처리, 설정한 제공자에게 스크린샷을 바로 보내는 "내 AI 제공자", 개발사 서버에서 처리한 뒤 삭제하는 Pro용 Dayflow 클라우드를 나열합니다. 앞의 두 가지는 "기본값"으로 표시되어 있으며 단일 기본값은 명시되지 않습니다.',
           '로컬 처리는 별도로 설치하는 Ollama나 LM Studio로 실행됩니다. README에는 로컬 명령줄 도구를 통한 ChatGPT와 Claude도 나와 있는데, 이 도구들은 각 업체의 클라우드 모델을 호출하므로 이 경로는 온디바이스 추론이 아닙니다. README와 가격 페이지에 따르면 어떤 모드에서든 녹화 파일과 데이터베이스는 Mac에 있습니다.',
+          '로컬 모드에서 버전 2.9.11 소스 코드는 Qwen3-VL 4B(앱 표기 기준 VRAM 약 5GB)를 권장하고, Qwen2.5-VL 3B는 이전 선택지로 남겨 둡니다. 개발사는 로컬 결과가 다소 덜 상세할 수 있다고 밝힙니다. FAQ에 따르면 ChatGPT와 Claude는 유료 구독이 필요하고, 로컬 모델이나 Gemini 무료 등급은 비용이 들지 않습니다.',
         ],
       },
       privacy: {
@@ -3034,7 +3238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '장점': '활발한 개발',
-            '실제 사용에서의 의미': '버전 2.9.3이 2026년 11월 13일에 출시되었습니다.',
+            '실제 사용에서의 의미': '버전 2.9.11이 2026년 12월 13일에 출시되었습니다.',
             '한계 / 주의점': 'Mac 전용이며 macOS 14 이상이 필요합니다. Windows는 발표만 되었습니다.',
           },
         ],
@@ -3097,6 +3301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**macOS 14보다 오래된 Mac.** README는 macOS 14 이상을 요구합니다.',
           '**로컬 모델을 실행하고 싶지 않은 사람.** Ollama나 LM Studio가 없으면 분석에 클라우드 제공자를 사용합니다.',
           '**화면을 녹화할 수 없는 사람.** 고용주나 고객의 규정이 주기적인 스크린샷을 금지할 수 있습니다.',
+          '**공식 근태 기록이나 청구서가 필요한 팀.** 개발사에 따르면 Dayflow는 청구서를 만들거나 급여를 승인하지 않습니다.',
         ],
       },
       faq: {
@@ -3123,13 +3328,21 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             q: 'Windows 버전이 있습니까?',
             a: '아직 없습니다. 홈페이지는 Windows용 Dayflow가 곧 나온다고 하며 대기자 명단을 안내하지만, Windows 빌드는 찾지 못했습니다.',
           },
+          {
+            q: 'Dayflow는 안전한가요?',
+            a: '코드는 MIT 라이선스로 공개되어 있고, 개인정보 처리방침은 로컬, 자체 제공업체, 클라우드 모드를 설명합니다. 화면 타임라인에는 민감한 내용이 담길 수 있으며, 로컬 모델을 쓰면 스크린샷이 Mac에 남습니다. PromptQuorum은 앱이나 네트워크 트래픽을 감사하지 않았습니다.',
+          },
+          {
+            q: '기록을 일시 중지하거나 삭제할 수 있나요?',
+            a: '개발사에 따르면 가능합니다. 메뉴 막대에서 기록을 시작하고 멈출 수 있으며, 녹화 데이터는 로컬 Dayflow 폴더에서 언제든 삭제할 수 있습니다.',
+          },
         ],
       },
       verdict: {
         id: 'verdict',
         title: '결론',
         content: [
-          'Mac을 사용하고, 업무일을 자동으로 그리고 오픈소스로 기록하고 싶으며, 분석을 내 기기에 두기 위해 Ollama나 LM Studio를 실행할 준비가 되어 있다면 Dayflow가 잘 맞습니다. MIT 라이선스, 무료 플랜, 2026년 11월 13일의 릴리스가 있습니다.',
+          'Mac을 사용하고, 업무일을 자동으로 그리고 오픈소스로 기록하고 싶으며, 분석을 내 기기에 두기 위해 Ollama나 LM Studio를 실행할 준비가 되어 있다면 Dayflow가 잘 맞습니다. MIT 라이선스, 무료 플랜, 2026년 12월 13일의 릴리스가 있습니다.',
           '주의할 점은 범위와 검증 가능성입니다. Mac 전용이고, 로컬 모델을 따로 설정해야 하며, 클라우드 경로에서는 스크린샷이 외부로 전송되고, PromptQuorum이 확인하지 못한 개인정보 보호와 정확도에 관한 주장이 있습니다. Pro를 고려하기 전에 무료 로컬 구성을 먼저 사용해 보십시오.',
         ],
       },
@@ -3137,11 +3350,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sources',
         title: '출처',
         items: [
-          '[Dayflow 공식 사이트](https://www.dayflow.so/) — 기능, 요구 사항, Windows 버전 안내.',
-          '[가격 페이지](https://www.dayflow.so/pricing/) — Free, Pro, Enterprise 플랜과 데이터 경로 FAQ.',
-          '[개인정보 처리방침](https://www.dayflow.so/privacy/) — 로컬, 내 제공자, 클라우드 모드, 사용 분석, 데이터 처리.',
+          '[Dayflow 공식 사이트](https://www.dayflow.so/ko/) — 기능, 요구 사항, Windows 버전 안내.',
+          '[가격 페이지](https://www.dayflow.so/ko/pricing/) — Free, Pro, Enterprise 플랜과 데이터 경로 FAQ.',
+          '[개인정보 처리방침](https://www.dayflow.so/ko/privacy/) — 로컬, 내 제공자, 클라우드 모드, 사용 분석, 데이터 처리.',
           '[GitHub 저장소](https://github.com/JerryZLiu/Dayflow) — README, MIT 라이선스, 소스 코드.',
-          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg와 버전 2.9.3의 출시일.',
+          '[GitHub Releases](https://github.com/JerryZLiu/Dayflow/releases) — Dayflow.dmg와 버전 2.9.11의 출시일.',
+          '[연동 페이지](https://www.dayflow.so/ko/integrations/) — MCP 설정과 확인된 어시스턴트.',
+          '[로컬 및 클라우드 처리](https://www.dayflow.so/ko/privacy/local-and-cloud-processing/) — 어시스턴트 접근을 포함한 데이터 경로.',
+          '[제품 상세](https://www.dayflow.so/ko/product-details/) — 내보내기 기능과 지원하지 않는 것.',
         ],
       },
       relatedReading: {
