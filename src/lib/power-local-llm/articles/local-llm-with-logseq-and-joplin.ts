@@ -394,7 +394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Article 44 (International transfers):** depending on which providers Notion uses for a request, Notion AI may involve transfers outside the EU that need Standard Contractual Clauses and a transfer assessment — check Notion\'s DPA and subprocessor list. Local Ollama processing avoids the transfer for the AI step.',
           '**BSI IT-Grundschutz (DACH):** check which modules apply to your cloud use and your local systems.',
           '**Right to erasure (Article 17):** with Notion AI, deleted content may remain with AI providers for a retention period (Notion states up to 30 days on non-Enterprise plans). With local Ollama, deletion is deletion on your own filesystem, including any backups and sync copies you control.',
-          '**Auditability:** local stacks are easier to audit. Run a packet capture once, verify zero outbound traffic during AI use, document the result. Cloud AI services require relying on the vendor\'s SOC 2 / ISO 27001 reports.',
+          '**Auditability:** local stacks are easier to audit. Run a packet capture once, check that no request sends note content to a cloud service, and document the result. Cloud AI services require relying on the vendor\'s SOC 2 / ISO 27001 reports.',
           '**EU-friendly hosting (when sync involves a server):** a self-hosted Joplin Server can run on EU infrastructure (for example Hetzner, OVH or IONOS). Check where any hosted sync service, including Joplin Cloud and Logseq Sync, stores data before relying on it.',
         ],
         callouts: [
