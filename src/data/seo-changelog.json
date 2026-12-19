@@ -112619,5 +112619,154 @@
       "period": "2026-11-22..2026-12-19 (EN)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "222ffd9d-ea13-4656-bb3f-6322be3a645f",
+    "slug": "local-ai-behind-firewall-offline-2026",
+    "date": "2026-12-19T13:01:41.168Z",
+    "fields": [
+      {
+        "field": "en.title",
+        "old": "Run Local AI Behind a Firewall: Offline Deployment Guide 2026",
+        "new": "Local AI Behind a Firewall: Offline Setup Guide 2026"
+      },
+      {
+        "field": "en.seoTitle",
+        "old": "Local AI Behind Firewall 2026: Offline Setup Guide",
+        "new": "Air-Gapped Local LLM Setup: Offline Ollama Guide 2026"
+      },
+      {
+        "field": "en.metaDescription",
+        "old": "Deploy local LLMs offline behind a firewall: complete checklist, Ollama and llama.cpp air-gap workflow, NAS storage sizing, and China DSL compliance notes.",
+        "new": "Air-gapped local LLM setup with Ollama and llama.cpp: what to download, how to block outbound calls, NAS storage sizes and data-law notes for teams."
+      },
+      {
+        "field": "de.title",
+        "old": "Lokale KI hinter der Firewall: Offline-Deployment-Guide 2026",
+        "new": "Lokale KI hinter der Firewall: Offline-Guide 2026"
+      },
+      {
+        "field": "de.seoTitle",
+        "old": "Lokale KI offline hinter Firewall 2026: Deployment-Guide",
+        "new": "Lokales LLM offline hinter der Firewall: Guide 2026"
+      },
+      {
+        "field": "de.metaDescription",
+        "old": "Lokale LLMs offline hinter Firewall betreiben: vollständige Checkliste, Ollama Air-Gap-Workflow, NAS-Speicherbedarf und DSGVO-Hinweise für Deutschland.",
+        "new": "Lokales LLM offline betreiben: Ollama und llama.cpp ohne Internet einrichten, ausgehende Verbindungen sperren, NAS planen und DSGVO-Pflichten prüfen."
+      },
+      {
+        "field": "fr.title",
+        "old": "IA locale derrière un pare-feu : Guide de déploiement hors ligne 2026",
+        "new": "IA locale derrière un pare-feu : guide hors ligne 2026"
+      },
+      {
+        "field": "fr.seoTitle",
+        "old": "IA locale hors ligne derrière pare-feu 2026 : Guide",
+        "new": "LLM local en air gap : installation hors ligne 2026"
+      },
+      {
+        "field": "fr.metaDescription",
+        "old": "Déployer des LLM locaux hors ligne derrière un pare-feu : liste de contrôle, workflow Ollama air-gap, dimensionnement NAS et conformité RGPD.",
+        "new": "LLM local hors ligne avec Ollama et llama.cpp : fichiers à télécharger, blocage des connexions sortantes, stockage NAS et points RGPD à vérifier."
+      },
+      {
+        "field": "ja.title",
+        "old": "ファイアウォール背後でのローカルAI：オフライン展開ガイド 2026",
+        "new": "ファイアウォール内のローカルAI構築ガイド 2026"
+      },
+      {
+        "field": "ja.seoTitle",
+        "old": "ファイアウォール背後のローカルAI 2026 | Ollama air-gapセットアップ完全ガイド",
+        "new": "閉域網のローカルLLM構築：オフライン導入手順 2026"
+      },
+      {
+        "field": "ja.metaDescription",
+        "old": "ファイアウォール背後でのローカルLLMオフライン展開：事前チェックリスト、Ollama air-gapワークフロー、NASストレージサイジング、METIガイドライン対応。",
+        "new": "閉域網・エアギャップ環境でOllamaとllama.cppを使う手順。事前ダウンロード、外部通信の遮断と確認、NAS容量、データ管理の注意点を解説します。"
+      },
+      {
+        "field": "zh.title",
+        "old": "防火墙后的本地AI：离线部署指南 2026",
+        "new": "防火墙后的本地AI离线部署与内网配置指南 2026"
+      },
+      {
+        "field": "zh.seoTitle",
+        "old": "防火墙内本地LLM离线部署 2026：Ollama air-gap配置与合规指南",
+        "new": "本地LLM内网离线部署指南：Ollama配置 2026"
+      },
+      {
+        "field": "zh.metaDescription",
+        "old": "在防火墙内完整离线（air-gap）部署本地LLM实操指南：Ollama网络隔离初始化步骤、预装模型与依赖包清单、NAS共享存储容量规划，以及中国《数据安全法》与CAC网络安全等级保护合规要点，适合金融、医疗、政府等数据敏感行业内网场景。",
+        "new": "在内网或隔离环境离线部署本地LLM：用Ollama和llama.cpp提前下载文件、阻断并核查对外连接、规划NAS容量，并了解《数据安全法》与生成式AI办法的适用要点。"
+      },
+      {
+        "field": "es.title",
+        "old": "IA local detrás de un cortafuegos: Guía de despliegue sin conexión 2026",
+        "new": "IA local tras un cortafuegos: guía sin conexión 2026"
+      },
+      {
+        "field": "es.seoTitle",
+        "old": "IA local offline tras cortafuegos 2026: configuración",
+        "new": "LLM local air-gapped: instalación sin conexión 2026"
+      },
+      {
+        "field": "es.metaDescription",
+        "old": "Despliega LLMs locales sin conexión tras un cortafuegos: lista completa, flujo air-gap con Ollama y llama.cpp, dimensionamiento de NAS y notas de cumplimiento.",
+        "new": "LLM local sin conexión con Ollama y llama.cpp: qué descargar, cómo bloquear conexiones salientes, cuánto NAS reservar y qué revisar sobre datos."
+      },
+      {
+        "field": "ko.seoTitle",
+        "old": "방화벽·에어갭 환경 LLM 오프라인 배포 2026",
+        "new": "폐쇄망 로컬 LLM 구축: Ollama 오프라인 설치 2026"
+      },
+      {
+        "field": "ko.metaDescription",
+        "old": "방화벽 뒤 로컬 LLM 오프라인 배포: 전체 체크리스트, Ollama·llama.cpp 에어갭 워크플로, NAS 용량 계획, 컴플라이언스 참고 사항.",
+        "new": "폐쇄망·에어갭 환경에서 Ollama와 llama.cpp로 로컬 LLM을 구축하는 방법: 사전 다운로드, 외부 통신 차단과 확인, NAS 용량, 데이터 규정 점검."
+      },
+      {
+        "field": "pt.title",
+        "old": "IA local atrás de um firewall: guia de implantação offline 2026",
+        "new": "IA local atrás de um firewall: guia offline 2026"
+      },
+      {
+        "field": "pt.seoTitle",
+        "old": "IA local offline atrás de firewall 2026: configuração",
+        "new": "LLM local air-gapped: instalação offline em 2026"
+      },
+      {
+        "field": "pt.metaDescription",
+        "old": "Implante LLMs locais offline atrás de um firewall: lista completa, fluxo air-gap com Ollama e llama.cpp, dimensionamento de NAS e notas de conformidade.",
+        "new": "LLM local offline com Ollama e llama.cpp: o que baixar, como bloquear conexões de saída, quanto NAS reservar e o que revisar quanto à LGPD na empresa."
+      },
+      {
+        "field": "ar.title",
+        "old": "الذكاء الاصطناعي المحلي خلف جدار الحماية: دليل النشر دون اتصال ⁨2026⁩",
+        "new": "الذكاء الاصطناعي المحلي خلف جدار الحماية: دليل ⁨2026⁩"
+      },
+      {
+        "field": "ar.seoTitle",
+        "old": "⁨LLM⁩ محلي خلف جدار الحماية ⁨2026⁩: نشر ⁨air-gap⁩ بـ⁨Ollama⁩",
+        "new": "نشر ⁨LLM⁩ محلي دون إنترنت خلف جدار الحماية ⁨2026⁩"
+      },
+      {
+        "field": "ar.metaDescription",
+        "old": "نشر نماذج LLM بلا إنترنت خلف جدار الحماية: سير عمل air-gap مع Ollama وllama.cpp، قائمة تحقق التبعيات، تحديد حجم NAS، وملاحظات الامتثال التنظيمي.",
+        "new": "إعداد نموذج محلي دون إنترنت باستخدام Ollama وllama.cpp: ما يجب تنزيله مسبقًا، وكيفية حجب الاتصالات الصادرة، وحجم NAS، ونقاط حماية البيانات."
+      }
+    ],
+    "reason": "batch 2 refresh: offline claims corrected, air-gap steps, deck and heroes",
+    "queries": [
+      "air gapped local llm setup; why can't our firewall catch ai tools running locally on laptops"
+    ],
+    "baseline": {
+      "position": 12.58,
+      "impressions": 420,
+      "clicks": 4,
+      "ctr": 0.009523809523809525,
+      "period": "2026-11-22..2026-12-19 (EN)"
+    },
+    "deployedAt": null
   }
 ]
