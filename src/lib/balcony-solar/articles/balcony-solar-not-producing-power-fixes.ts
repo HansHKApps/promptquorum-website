@@ -409,6 +409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Was bedeutet ein rotes Licht am Mikrowechselrichter?', a: 'Das hängt vom Modell ab. Laut Anleitung des Hoymiles HMS-2WB steht rotes Blinken mit 1 Sekunde Abstand für einen AC-Netzfehler und Dauerrot für einen Hardwarefehler. Laut Anleitung des APsystems EZ1 steht langsames rotes Blinken für Schutzmodus oder fehlendes Netz und Dauerrot für einen Erdschluss.' },
           { q: 'Darf ich das Balkonkraftwerk zum Neustart aus- und wieder einstecken?', a: 'Sie können den AC-Stecker ziehen, einige Minuten warten und ihn wieder einstecken, wenn Stecker, Kabel und Steckdose trocken und unbeschädigt sind. Rechnen Sie dann mit der Wiederanlaufzeit. Ziehen Sie für einen Neustart keine DC-Stecker und brechen Sie ab, wenn der Fehler wiederkommt.' },
           { q: 'Wann brauche ich für das Balkonkraftwerk eine Elektrofachkraft?', a: 'Rufen Sie sie, wenn ein Sicherungsautomat oder FI-Schutzschalter erneut auslöst, Steckdose oder Stecker heiß oder verfärbt sind, ein Netzkabel beschädigt ist oder an der festen Installation gearbeitet werden muss. Bei Fehlern im Wechselrichter selbst wenden Sie sich an den Hersteller oder einen autorisierten Installateur.' },
+          { q: 'Wechselrichter defekt: Was gilt bei Gewährleistung?', a: 'Gegenüber dem Verkäufer verjähren Mängelansprüche bei neu gekaufter Ware nach § 438 BGB in der Regel zwei Jahre nach Lieferung. Beim Kauf als Verbraucher von einem Unternehmer wird nach § 477 BGB vermutet, dass ein Mangel, der sich innerhalb eines Jahres zeigt, schon bei Übergabe vorlag, sofern das zur Art der Ware und des Mangels passt. Eine Herstellergarantie ist davon getrennt und richtet sich nach ihren Bedingungen. Halten Sie Rechnung, Fotos und Fehlercode bereit und öffnen Sie das Gerät nicht. Dies ist keine Rechtsberatung.' },
         ],
       },
       sources: {
@@ -419,6 +420,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Benutzerhandbuch APsystems EZ1, EMEA (deutsch)](https://emea.apsystems.com/document/ez1-m-ez1-h-series-user-manual-bc01-de/): LED-Zustände, Warnungen zu DC-Steckern',
           '[Schneider Electric Support zu IEEE 1547 (englisch)](https://www.se.com/us/en/faqs/FA308830): 300 Sekunden Wiederzuschaltverzögerung',
           '[Verbraucherzentrale: Steckersolar](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715): ein Gerät pro Steckdose, keine Mehrfachsteckdosen',
+          '[§ 438 BGB: Verjährung der Mängelansprüche](https://www.gesetze-im-internet.de/bgb/__438.html) und [§ 477 BGB: Beweislastumkehr](https://www.gesetze-im-internet.de/bgb/__477.html), geprüft am 18.12.2026',
         ],
       },
       relatedReading: {
@@ -1225,6 +1227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ベランダ太陽光は、一方に商用電源の電圧、もう一方にパネルの直流電圧があり、高所作業を伴うこともあります。** 始める前に次のルールを読んでください。',
         ],
         items: [
+          '日本でのコンセント接続：自然エネルギー財団の2026年6月の報告書によると、現行制度は太陽光発電を家庭用コンセントに直接接続する形を想定しておらず、専用配線と電気工事士による施工が前提です。電力会社との系統連系の手続きをしていない機器をコンセントに挿している場合は、プラグを抜いたままにし、再接続する前に電力会社と電気工事士に相談してください（[日本の制度の現状](/ja/balcony-solar/balcony-solar-japan-status-2027)）。',
           '交流側：まずインバーターの電源プラグを抜きます。インバーター、コンセント、分電盤は開けないでください。',
           '直流側：見るだけで、引き抜かないでください。交流プラグを抜いていても、光が当たる間はパネルに電圧があります。Hoymilesの説明書は、パネルに日が当たっている状態で直流コネクタを外さないよう指示しています。取り外しは有資格の施工業者に任せてください。',
           '残留電圧：Hoymilesは、切り離した後もマイクロインバーターに危険な電圧が残る場合があると警告し、保守作業者には少なくとも5分待つよう指示しています。',
@@ -1281,7 +1284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'コンセントやプラグが熱い、変色、濡れている、焦げ臭い場合は使わず、電気工事士に連絡してください。ブレーカーを入れ直す前やコンセントを試す前に、インバーターを抜いてください。',
           '**マイクロインバーターが接続されているコンセントが実際に機能しており、ブレーカーが落ちていないかを確認してください。パネル側から見ると、機能していないコンセントはインバーターの故障と全く同じに見えます。** 不安な場合は、太陽光ハードウェアが原因だと決めつける前に、別の機器でコンセントをテストしてください。',
           '分電盤はカバーを開けずに確認します。ブレーカーや漏電遮断器（RCD）が落ちていた場合、熱を持つ、濡れている、傷んでいる、焦げ臭いといった異常がない場合に限り、一度だけ入れ直してください。再び落ちる場合は切ったままにし、インバーターのプラグを抜いた状態で電気工事士に連絡してください。',
-          'インバーターはテーブルタップではなく、適した壁のコンセントに直接差してください。ドイツの消費者団体Verbraucherzentraleは、プラグ式太陽光でのテーブルタップ使用は危険で、規格でも認められていないとしています。',
+          '接続の手続きと工事が済んだ構成でも、テーブルタップは使わないでください。ドイツの消費者団体Verbraucherzentraleは、プラグ式太陽光でのテーブルタップ使用は危険で、規格でも認められていないとしています。',
         ],
       },
       monitoringVsPower: {
@@ -1331,8 +1334,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '出力がパネルの定格出力を大きく下回るのはなぜですか？', a: 'パネルは、理想的な試験条件を外れると、定格どおりの電力をほとんど出せません。角度、温度、雲、もやなどによって出力は下がります。また、多くのシステムでは出力がインバーターの上限で頭打ちになるほか、ゼロフィードインが有効な場合は家庭の消費電力に合わせて抑えられます。晴れた日に出力が低くてもゼロでなければ、通常は正常です。故障を疑うべきなのは、出力がゼロの場合です。' },
           { q: 'インバーターのランプは緑に点滅しているのに、発電が表示されません。どうすればよいですか？', a: 'Hoymiles HMS-2WBとAPsystems EZ1では、緑の点滅はインバーターが発電中であることを示します。アプリとWi-Fiの接続、逆潮流ゼロや出力制限の設定、家庭の現在の使用量を確認してください。ほかの機種ではランプの意味が異なる場合があります。' },
           { q: 'マイクロインバーターの赤いランプは何を意味しますか？', a: '機種によって異なります。Hoymiles HMS-2WBの説明書では、1秒間隔の赤の点滅は交流系統の異常、赤の点灯はハードウェア故障です。APsystems EZ1の説明書では、ゆっくりした赤の点滅は保護状態または系統なし、赤の点灯は地絡を示します。' },
-          { q: '再起動のためにプラグを抜き差ししてもよいですか？', a: 'プラグ、ケーブル、コンセントが乾いていて損傷がなければ、交流側のプラグを抜き、数分待ってから差し直せます。その後は再起動の待ち時間を見込んでください。再起動のために直流コネクタを外さず、不具合が再発したら作業を中止してください。' },
+          { q: '再起動のためにプラグを抜き差ししてもよいですか？', a: '系統連系の手続きが済んだ構成で、プラグ、ケーブル、コンセントが乾いていて損傷がなければ、交流側のプラグを抜き、数分待ってから差し直せます。その後は再起動の待ち時間を見込んでください。再起動のために直流コネクタを外さず、不具合が再発したら作業を中止してください。' },
           { q: 'ベランダ太陽光で電気工事士が必要なのはどんなときですか？', a: 'ブレーカーや漏電遮断器が再び落ちる、コンセントやプラグが熱い・変色している、電源ケーブルが傷んでいる、固定配線の作業が必要な場合は依頼してください。インバーター本体の異常はメーカーか認定施工業者に連絡します。' },
+          { q: 'ポータブル電源につないだソーラーパネルで充電できないときは？', a: 'コンセントにつながない構成では、まずケーブルの抜けや緩み、パネルに直射日光が当たっているか、影や汚れがないかを確認します。次に、パネルとポータブル電源が組み合わせて使えるか、入力の仕様を両方の説明書で確認してください。EcoFlowの日本向け解説は、同じメーカーでも機種によって互換性がない場合があるとしています。濡れや損傷がある機器は使わず、メーカーに問い合わせてください。' },
         ],
       },
       sources: {
@@ -1343,6 +1347,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[APsystems EZ1シリーズ ユーザーマニュアル（EMEA版・英語）](https://emea.apsystems.com/document/ez1-m-ez1-h-series-user-manual-bc01/)：ランプ表示、直流コネクタの警告',
           '[Schneider ElectricのIEEE 1547に関するサポート回答（英語）](https://www.se.com/us/en/faqs/FA308830)：再接続の遅延300秒',
           '[Verbraucherzentrale：プラグ式太陽光（ドイツ語）](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715)：コンセント1口に1台、テーブルタップは使わない',
+          '[自然エネルギー財団：日本におけるプラグインソーラー導入への道筋（2026年6月）](https://www.renewable-ei.org/pdfdownload/activities/REI_Japan_PlugInSolar_Roadmap_20260601.pdf)：コンセント接続の現行制度上の扱い、2026年12月18日確認',
+          '[EcoFlow：ポータブル電源がソーラーパネルで充電できない原因](https://www.ecoflow.com/jp/blog/portable-power-solar-charging-issues)：互換性、日射、ケーブルの確認、2026年12月18日確認',
         ],
       },
       relatedReading: {
@@ -2005,6 +2011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**연결을 확인하고, 그늘과 날씨를 배제하고, 인버터 상태를 확인하고, 콘센트가 작동하는지 확인했는데도 — 시스템이 여전히 발전하지 않는다면, 직접 유닛을 열거나 수리하지 말고 제조사 고객 지원팀에 문의하세요.** 마이크로인버터를 절대 직접 열지 마세요. [설치 안전 가이드](/ko/balcony-solar/how-to-install-balcony-solar)에 따라 밀봉되어 자가 수리가 불가능한 유닛으로 취급하세요.',
           '차단기나 누전차단기가 다시 내려가거나, 플러그나 콘센트가 뜨겁거나 녹았거나 변색되었거나 탄 냄새가 나거나, 전원 케이블이 손상되었거나, 고정 실내 배선 작업이 필요하면 제조사뿐 아니라 전기 기술자에게도 연락하십시오. 손상된 부분을 만지지 않고 뽑을 수 있을 때만 플러그를 뽑고, 그렇지 않으면 분전반에서 해당 회로를 차단하십시오.',
+          '정부지원사업으로 설치한 설비라면 먼저 명판에 적힌 시공기업에 A/S를 요청하십시오. 시공기업과 연락이 어려우면 [한국에너지공단 고장접수지원센터](https://www.knrec.or.kr/biz/faq/faq_list02.do?depth_1=A050000&depth_2=A050600)(1544-0940)에서 A/S 업체를 연결해 줍니다. 지방자치단체 사업 등으로 설치해 대상인지 불분명하면 해당 지자체 담당 부서에도 확인하십시오.',
         ],
       },
       faqSection: {
@@ -2026,6 +2033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '마이크로인버터의 빨간 불은 무엇을 뜻합니까?', a: '모델에 따라 다릅니다. Hoymiles HMS-2WB 설명서에서 1초 간격의 적색 점멸은 AC 계통 이상, 적색 점등은 하드웨어 고장입니다. APsystems EZ1 설명서에서 느린 적색 점멸은 보호 상태 또는 계통 없음, 적색 점등은 지락을 뜻합니다.' },
           { q: '다시 시작하려고 플러그를 뽑았다가 꽂아도 됩니까?', a: '플러그, 케이블, 콘센트가 마른 상태이고 손상이 없으면 AC 플러그를 뽑고 몇 분 기다린 뒤 다시 꽂을 수 있습니다. 이후 재가동 대기 시간을 고려하십시오. 재시작을 위해 DC 커넥터를 분리하지 말고, 이상이 다시 나타나면 중단하십시오.' },
           { q: '베란다 태양광에서 전기 기술자가 필요한 때는 언제입니까?', a: '차단기나 누전차단기가 다시 내려가거나, 콘센트나 플러그가 뜨겁거나 변색되었거나, 전원 케이블이 손상되었거나, 고정 배선 작업이 필요하면 부르십시오. 인버터 자체의 고장은 제조사나 공인 설치업체에 문의하십시오.' },
+          { q: '설치업체와 연락이 되지 않으면 A/S는 어디에 문의합니까?', a: '정부지원을 받은 설비는 시공기업 A/S가 우선이며, 연락이 어려우면 한국에너지공단 고장접수지원센터(1544-0940)에 연락하면 A/S 업체를 연결해 준다고 공단 FAQ가 안내합니다. 연락 전에 설치계약서, 명판의 시공기업과 모델명, 오류 표시 사진을 준비하십시오. 수리 비용과 보증 조건은 업체에 확인해야 합니다.' },
         ],
       },
       sources: {
@@ -2036,6 +2044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[APsystems EZ1 시리즈 사용 설명서, EMEA판(영문)](https://emea.apsystems.com/document/ez1-m-ez1-h-series-user-manual-bc01/): 표시등 상태, DC 커넥터 경고',
           '[IEEE 1547에 관한 Schneider Electric 지원 답변(영문)](https://www.se.com/us/en/faqs/FA308830): 300초 재연결 지연',
           '[Verbraucherzentrale: 플러그인 태양광(독일어)](https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-44715): 콘센트 하나에 장치 하나, 멀티탭 사용 금지',
+          '[한국에너지공단 재생에너지센터 FAQ](https://www.knrec.or.kr/biz/faq/faq_list02.do?depth_1=A050000&depth_2=A050600): 정부지원 설비의 A/S 연락 순서와 고장접수지원센터, 2026년 12월 18일 확인',
         ],
       },
       relatedReading: {
