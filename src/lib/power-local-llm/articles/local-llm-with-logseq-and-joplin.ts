@@ -277,7 +277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-logseq-joplin-tool-comparison-en.svg',
-        imageCaption: 'Local AI in Logseq and Joplin: Joplin has built-in AI and the Jarvis plugin; Logseq offers an MCP server and community plugins.',
+        imageCaption: 'Local AI in Logseq and Joplin: built-in AI and Jarvis versus an MCP server and plugins.',
         callouts: [
           {
             type: 'tip',
@@ -338,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Subprocessor risk:** Notion AI relies on the model providers listed on Notion\'s subprocessor page, each of which is a further party to review. Logseq and Joplin + Ollama have no subprocessors for the AI layer.',
         ],
         image: '/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg',
-        imageCaption: 'Notion AI sends note content to Notion\'s cloud and its model providers on every request; Logseq or Joplin pointed at Ollama on localhost keep that AI step on your own machine.',
+        imageCaption: 'With Ollama on localhost, Logseq or Joplin keep the AI step local; Notion AI uses the cloud.',
         callouts: [
           {
             type: 'tip',
@@ -807,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-logseq-joplin-tool-comparison-en.svg',
-        imageCaption: 'IA local en Logseq y Joplin: Joplin tiene IA integrada y el complemento Jarvis; Logseq ofrece un servidor MCP y complementos de la comunidad.',
+        imageCaption: 'IA local en Logseq y Joplin: IA integrada y Jarvis frente a servidor MCP y complementos.',
         callouts: [
           {
             type: 'tip',
@@ -868,7 +868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Riesgo de subprocesadores:** Notion AI depende de los proveedores de modelos que figuran en la página de subencargados de Notion, cada uno de los cuales es un tercero adicional que debe revisarse. Logseq y Joplin + Ollama no tienen subprocesadores para la capa de IA.',
         ],
         image: '/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg',
-        imageCaption: 'Notion AI envía el contenido de las notas a la nube de Notion y a sus proveedores de modelos en cada petición; Logseq o Joplin apuntando a Ollama en localhost mantienen ese paso de IA en tu equipo.',
+        imageCaption: 'Con Ollama en localhost, Logseq o Joplin procesan la IA en tu equipo; Notion AI usa la nube.',
         callouts: [
           {
             type: 'tip',
@@ -1350,7 +1350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-logseq-joplin-tool-comparison-en.svg',
-        imageCaption: 'IA local no Logseq e no Joplin: o Joplin tem IA integrada e o plugin Jarvis; o Logseq oferece servidor MCP e plugins da comunidade.',
+        imageCaption: 'IA local no Logseq e no Joplin: IA integrada e Jarvis frente a servidor MCP e plugins.',
         callouts: [
           {
             type: 'tip',
@@ -1411,7 +1411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Risco de subprocessadores:** o Notion AI depende dos provedores de modelos listados na página de subprocessadores do Notion, e cada um deles é mais uma parte a ser avaliada. O Logseq e o Joplin + Ollama não têm subprocessadores para a camada de IA.',
         ],
         image: '/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg',
-        imageCaption: 'O Notion AI envia o conteúdo das notas à nuvem do Notion e a seus provedores de modelos a cada pedido; Logseq ou Joplin apontados para o Ollama em localhost mantêm essa etapa de IA na sua máquina.',
+        imageCaption: 'Com o Ollama em localhost, Logseq ou Joplin processam a IA localmente; Notion AI usa a nuvem.',
         callouts: [
           {
             type: 'tip',
@@ -1892,7 +1892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-logseq-joplin-tool-comparison-en.svg',
-        imageCaption: 'Lokale KI in Logseq und Joplin: Joplin hat eingebaute KI und das Jarvis-Plugin; Logseq bietet einen MCP-Server und Community-Plugins.',
+        imageCaption: 'Lokale KI in Logseq und Joplin: eingebaute KI und Jarvis gegenüber MCP-Server und Plugins.',
         callouts: [
           {
             type: 'tip',
@@ -1953,7 +1953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Unterauftragsverarbeiter-Risiko:** Notion AI stützt sich auf die Modellanbieter, die auf der Subprozessor-Seite von Notion aufgeführt sind; jeder von ihnen ist eine weitere Partei, die geprüft werden muss. Logseq und Joplin + Ollama haben keine Unterauftragsverarbeiter für die KI-Schicht.',
         ],
         image: '/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg',
-        imageCaption: 'Notion AI sendet Notizinhalte bei jeder Anfrage an die Cloud von Notion und deren Modellanbieter; zeigen Logseq oder Joplin auf Ollama unter localhost, bleibt dieser KI-Schritt auf Ihrem Rechner.',
+        imageCaption: 'Mit Ollama auf localhost bleibt der KI-Schritt lokal; Notion AI nutzt die Cloud.',
         callouts: [
           {
             type: 'tip',
@@ -2429,7 +2429,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-logseq-joplin-tool-comparison-en.svg',
-        imageCaption: 'IA locale dans Logseq et Joplin : Joplin a une IA intégrée et le plugin Jarvis ; Logseq propose un serveur MCP et des plugins communautaires.',
+        imageCaption: 'IA locale dans Logseq et Joplin : IA intégrée et Jarvis face au serveur MCP et aux plugins.',
         callouts: [
           {
             type: 'tip',
@@ -2490,7 +2490,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Risque sous-traitant :** Notion AI s\'appuie sur les fournisseurs de modèles listés sur la page des sous-traitants de Notion, chacun constituant une partie supplémentaire à examiner. Logseq et Joplin + Ollama n\'ont aucun sous-traitant pour la couche IA.',
         ],
         image: '/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg',
-        imageCaption: 'Notion AI envoie le contenu des notes au cloud de Notion et à ses fournisseurs de modèles à chaque requête ; Logseq ou Joplin pointés vers Ollama sur localhost gardent cette étape IA sur votre machine.',
+        imageCaption: 'Avec Ollama sur localhost, l\'IA de Logseq ou Joplin reste locale ; Notion AI passe par le cloud.',
         callouts: [
           {
             type: 'tip',
@@ -2951,7 +2951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-logseq-joplin-tool-comparison-en.svg',
-        imageCaption: 'LogseqとJoplinのローカルAI。Joplinは内蔵AIとJarvis、LogseqはMCPサーバーとコミュニティプラグイン。',
+        imageCaption: 'LogseqとJoplinのローカルAI。内蔵AIとJarvis、MCPサーバーとプラグインの違い。',
         callouts: [
           {
             type: 'tip',
@@ -3012,7 +3012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**副処理者リスク：** Notion AI は Notion のサブプロセッサーページに掲載されたモデルプロバイダーに依存しており、それぞれが追加で確認すべき当事者となります。Logseq と Joplin + Ollama は、AI 層に副処理者がありません。',
         ],
         image: '/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg',
-        imageCaption: 'Notion AIはリクエストのたびにノート内容をNotionのクラウドとモデル提供元に送ります。LogseqやJoplinをlocalhostのOllamaに向ければ、そのAI処理は端末内にとどまります。',
+        imageCaption: 'localhostのOllamaならAI処理は端末内で完結し、Notion AIはクラウドを使います。',
         callouts: [
           {
             type: 'tip',
@@ -3470,7 +3470,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-logseq-joplin-tool-comparison-en.svg',
-        imageCaption: 'Logseq与Joplin的本地AI：Joplin有内置AI和Jarvis插件；Logseq提供MCP服务器和社区插件。',
+        imageCaption: 'Logseq与Joplin的本地AI：内置AI和Jarvis，对比MCP服务器和插件。',
         callouts: [
           {
             type: 'tip',
@@ -3531,7 +3531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**子处理方风险：** Notion AI 依赖 Notion 子处理方页面列出的模型提供商，每一家都是需要额外审查的第三方。Logseq 和 Joplin + Ollama 在 AI 层没有子处理方。',
         ],
         image: '/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg',
-        imageCaption: 'Notion AI每次请求都会把笔记内容发送到Notion的云端及其模型提供商；让Logseq或Joplin指向localhost上的Ollama，这一步AI处理就留在本机。',
+        imageCaption: 'Logseq与Joplin连接本地Ollama时，AI处理留在本机；Notion AI使用云端。',
         callouts: [
           {
             type: 'tip',
@@ -3996,7 +3996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-logseq-joplin-tool-comparison-en.svg',
-        imageCaption: 'الذكاء الاصطناعي المحلي في Logseq وJoplin: لدى Joplin ميزات مدمجة وملحق Jarvis، ولدى Logseq خادم MCP وملحقات المجتمع.',
+        imageCaption: 'الذكاء المحلي في Logseq وJoplin: ميزات مدمجة وJarvis مقابل خادم MCP وملحقات.',
         callouts: [
           {
             type: 'tip',
@@ -4057,7 +4057,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**مخاطر المعالجين الفرعيين:** يعتمد Notion AI على موفري النماذج المدرجين في صفحة المعالجين الفرعيين لدى Notion، وكل منهم طرف إضافي تجب مراجعته. لا يوجد لدى Logseq وJoplin + Ollama أي معالجين فرعيين لطبقة الذكاء الاصطناعي.',
         ],
         image: '/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg',
-        imageCaption: 'يرسل Notion AI محتوى الملاحظات إلى سحابة Notion ومزودي نماذجه مع كل طلب، أما Logseq أو Joplin الموجَّهان إلى Ollama على localhost فتبقى خطوة الذكاء على جهازك.',
+        imageCaption: 'مع Ollama على localhost تبقى المعالجة على جهازك، أما Notion AI فيستخدم السحابة.',
         callouts: [
           {
             type: 'tip',
@@ -4257,7 +4257,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Logseq وJoplin مع نماذج اللغة المحلية: ملاحظات ذكية بدون مزامنة سحابية (2026)',
+      headline: '⁨Logseq⁩ و⁨Joplin⁩ مع نماذج اللغة المحلية: ملاحظات ذكية بدون مزامنة سحابية (⁨2026⁩)',
       description: '⁨Logseq⁩ مع ⁨Ollama⁩ كنموذج لغوي محلي: ملحق ⁨logseq-copilot⁩، وحدود ⁨RAG⁩ مقارنة بـ ⁨Joplin⁩ + ⁨Jarvis⁩، ومزامنة بلا سحابة، ومقارنة بـ ⁨Obsidian⁩. 2026.',
       url: 'https://www.promptquorum.com/ar/power-local-llm/local-llm-with-logseq-and-joplin',
       inLanguage: 'ar',
@@ -4531,7 +4531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         image: '/images/local-llm-logseq-joplin-tool-comparison-en.svg',
-        imageCaption: 'Logseq와 Joplin의 로컬 AI: Joplin은 내장 AI와 Jarvis, Logseq는 MCP 서버와 커뮤니티 플러그인을 제공합니다.',
+        imageCaption: 'Logseq와 Joplin의 로컬 AI: 내장 AI와 Jarvis, MCP 서버와 플러그인 비교.',
         callouts: [
           {
             type: 'tip',
@@ -4592,7 +4592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**하위 처리자 위험:** Notion AI는 Notion의 하위 처리자 페이지에 나열된 모델 공급자에 의존하며, 각 공급자는 추가로 검토해야 할 당사자입니다. Logseq와 Joplin + Ollama는 AI 계층에 대한 하위 처리자가 없습니다.',
         ],
         image: '/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg',
-        imageCaption: 'Notion AI는 요청마다 노트 내용을 Notion 클라우드와 모델 공급자에게 보냅니다. Logseq나 Joplin을 localhost의 Ollama에 연결하면 AI 처리는 내 기기에 남습니다.',
+        imageCaption: 'localhost의 Ollama를 쓰면 AI 처리는 내 기기에 남고 Notion AI는 클라우드를 씁니다.',
         callouts: [
           {
             type: 'tip',
