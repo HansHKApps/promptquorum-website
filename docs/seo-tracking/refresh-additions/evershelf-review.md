@@ -1,0 +1,458 @@
+
+## 2026-12-19 (vs origin/main)
+- EverShelf is a free, open-source pantry manager you host yourself, with barcode scanning, expiry tracking and shopping lists; its AI features are optional and run through Gemini, OpenAI or your own Llama server. It is not a chat or LLM app. This review reflects its website, GitHub repository, wiki, 
+- **EverShelf 2.3.5 (16 December 2026) is a free, MIT-licensed pantry manager you host yourself; AI is optional. With a local Llama server, photo features need a vision model: the default, llama3.2, is text-only.** This rests on the project\'s files and code, not a test.
+- Your inventory does, according to the project: it sits in a SQLite database on your server. The AI is separate: with Gemini or OpenAI, requests go to those companies. Only the Llama option points at a server you run, and then photo features need a vision-capable model. PromptQuorum has not inspected
+- Server via Docker Compose; the app opens in any browser and can be added to the home screen (the wiki calls for HTTPS to use a phone camera).
+- Not a general LLM app: the AI recognises products, reads expiry dates, plans meals and suggests recipes.
+- What Is the EverShelf App?
+- Maintenance: version 2.3.5 was released on 16 December 2026, the same day as the last repository change, so no stale-project warning applies; the project started in March 2026.
+- Operator: the MIT licence names Stimpfl Daniel as author; the code is on GitHub and has a few outside contributors.
+- Cost: free; the project asks for optional donations and lists no premium tier.
+- Local AI catch: the default Llama model in the example file, llama3.2, is text-only, so photo features need a vision model.
+- This review is based on the project\'s website, README, wiki, example configuration, parts of the source code and GitHub activity, checked on 19 December 2026. PromptQuorum has not installed EverShelf, so scanning accuracy, AI quality and speed are not assessed.
+- What Is the EverShelf Self-Hosted Pantry Management App?
+- The MIT licence names one author, Stimpfl Daniel (GitHub: dadaloop82), and a few others have contributed code. Version 2.0.0 (12 November 2026) rebuilt the settings and added an idle-screen dashboard, a medicine cabinet and stocktaking. The project website says an unrelated iOS App Store app by Josh
+- [evershelf-kiosk.apk](https://github.com/dadaloop82/EverShelf/releases/download/kiosk-latest/evershelf-kiosk.apk) (version 1.7.39, Android 7.0 or later)
+- [evershelf.site/demo](https://evershelf.site/demo): sample data, reset daily; AI generation is switched off in demo mode
+- Version reviewed: 2.3.5, published on 16 December 2026 per the GitHub release, the same day as the repository\'s last change. Installing needs a terminal, Docker and a hand-edited .env file, so this is a developer-style setup rather than a double-click install. The Android kiosk APK has its own rele
+- **The wiki gives 256 MB of RAM as the minimum and 512 MB or more with AI features; that is for the EverShelf server, not for running a language model.**
+- Docker with Compose, or PHP with a writable data/ folder; the wiki says 8.2+ in one place and 8.0+ in another
+- Wiki: 256 MB minimum, 512 MB+ with AI features; no CPU figure
+- Browser camera (QuaggaJS, per the wiki); on phones the wiki calls for HTTPS
+- A Gemini or OpenAI key, or an OpenAI-compatible server such as Ollama; photos need a vision model
+- Trusted home network; for internet access, your own authentication layer (SECURITY.md)
+- These items come from the README, wiki and SECURITY.md; PromptQuorum did not measure resource use. A local model needs far more memory than the EverShelf server itself.
+- Run docker compose up -d and open http://localhost:8080 (set up HTTPS to scan from a phone); to update later, run docker compose pull, then docker compose up -d.
+- By default the first start creates an access token; new devices pair with a one-time code, valid for 30 minutes, shown under Settings, System, Security on a paired device or in the server log.
+- **Cooking.** Step-by-step recipes with spoken instructions, timers and zero-waste tips; since 2.3.0 a seven-day lunch and dinner planner with household profiles for allergies, diets and dislikes.
+- **Integrations.** A REST API, an MCP server, a Home Assistant integration in a separate repository, a Telegram bot, a Health Bridge with Fuel Mode, and the Android kiosk with a Bluetooth scale gateway.
+- **Cabinet and stocktake.** Version 2 adds an optional medicine cabinet, stocktaking, lists and a monthly report that prints to PDF.
+- The README is in English and quotes some interface text in Italian.
+- **Product recognition.** AI identifies a product from a camera photo and can be asked about barcodes that other lookups miss (the example file mentions a Gemini key for this).
+- **Expiry dates.** A barcode does not carry the date. EverShelf first reads a photo of the label with local Tesseract OCR and asks the AI provider only if that finds no date.
+- **Recipes, planning and chat.** AI writes recipes and weekly plans from the pantry and offers a chat; the project says chat recipes are checked against live stock. Recipes can also come from a connected Mealie instance.
+- **Providers.** Gemini is the default; OpenAI has a changeable base URL and model; the Llama option covers Ollama, llama.cpp or vLLM. Per the source code, photos go to the Llama server too, so it needs a vision model: Ollama lists [llama3.2](https://ollama.com/library/llama3.2), the default, as text-
+- **Cost controls.** The example file sets a daily cap of 40 Gemini classification calls and can estimate token costs.
+- These points come from the project\'s files and source code. PromptQuorum did not run EverShelf or any local model with it.
+- Outside requests named in the sources: the AI provider you pick (Gemini or OpenAI, unless you use the Llama option), Open Food Facts for barcodes, Open Prices for price estimates, a weather service, and optional services such as Bring!, ntfy, Telegram, Google Drive backup and a PayPal donation link.
+- These are the project\'s declarations plus a reading of parts of its code, not audit results. PromptQuorum has not inspected network traffic.
+- **AI quality.** Product recognition, expiry reading and recipe quality were not tested, with any provider or local model.
+- **Maturity.** The project began in March 2026, has one main author and made a large 2.0 change in November 2026; PromptQuorum did not assess its stability or security.
+- **Security documentation.** SECURITY.md still lists 1.7.x as the supported line, although the current release is 2.3.5.
+- **Hardware needs.** The wiki\'s RAM figures were not measured, and speed on a small device such as a Raspberry Pi was not checked.
+- Settings has a backup button and a daily backup runs, but the wiki says the built-in backup stays inside the data volume, so copy it off yourself.
+- It opens in a browser and can be added to the home screen (the camera needs HTTPS), and the Android kiosk app is meant for wall-mounted tablets. The site and README link no App Store or Google Play listing.
+- The README lists Italian, English, German, French, Spanish and Chinese, and a link such as ?lang=de opens that language; contributors add one by translating translations/en.json.
+- Which local model can EverShelf use for photos?
+- One that accepts images. The example file defaults to llama3.2, which Ollama lists as text-only; set LLAMA_MODEL to a vision model such as llama3.2-vision (11B, about 7.8 GB on Ollama) and check that your machine can run it.
+- EverShelf is a free, actively updated way to track a pantry, expiry dates and shopping on a server you control, with optional AI. Against that, setup needs Docker and a hand-edited .env file, the AI is Gemini unless you change it, local photo features need a vision model, the project is under a year
+- [EverShelf website](https://evershelf.site): features, FAQ and privacy statement, checked 19 December 2026.
+- [EverShelf on GitHub](https://github.com/dadaloop82/EverShelf): README, changelog, releases, example configuration, security policy and source code, checked 19 December 2026.
+- [EverShelf wiki pages in the repository](https://github.com/dadaloop82/EverShelf/tree/main/docs/wiki): features, installation and AI providers, checked 19 December 2026.
+- [EverShelf Android kiosk README](https://github.com/dadaloop82/EverShelf/blob/main/evershelf-kiosk/README.md): minimum Android level and download, checked 19 December 2026.
+- Ollama library, [llama3.2](https://ollama.com/library/llama3.2) and [llama3.2-vision](https://ollama.com/library/llama3.2-vision): accepted input types, checked 19 December 2026.
+- EverShelf ist ein kostenloser Open-Source-Vorratsmanager zum Selbsthosten mit Barcode-Scan, Haltbarkeitsüberwachung und Einkaufslisten; die KI-Funktionen sind optional und laufen über Gemini, OpenAI oder Ihren eigenen Llama-Server. Es ist keine Chat- oder LLM-App. Dieser Testbericht stützt sich auf 
+- **EverShelf 2.3.5 (16. Dezember 2026) ist ein kostenloser Vorratsmanager zum Selbsthosten unter MIT-Lizenz; KI ist optional. Mit lokalem Llama-Server brauchen die Fotofunktionen ein Vision-Modell: Die Vorgabe llama3.2 verarbeitet nur Text.** Grundlage sind Projektdateien und Code, kein Test.
+- Ihr Bestand ja, laut Projekt: Er liegt in einer SQLite-Datenbank auf Ihrem Server. Die KI ist davon getrennt: Bei Gemini oder OpenAI gehen Anfragen an diese Firmen. Nur die Llama-Option zeigt auf einen Server, den Sie selbst betreiben, und dann brauchen die Fotofunktionen ein bildfähiges Modell. Pro
+- Server per Docker Compose; die App läuft in jedem Browser und lässt sich zum Startbildschirm hinzufügen (für die Handykamera verlangt das Wiki HTTPS).
+- Keine allgemeine LLM-App: Die KI erkennt Produkte, liest Haltbarkeitsdaten, plant Mahlzeiten und schlägt Rezepte vor.
+- Pflege: Version 2.3.5 erschien am 16. Dezember 2026, am selben Tag wie die letzte Änderung im Repository; eine Warnung wegen Stillstands gilt daher nicht. Das Projekt begann im März 2026.
+- Betreiber: Die MIT-Lizenz nennt Stimpfl Daniel als Autor; der Code liegt auf GitHub und hat einige weitere Mitwirkende.
+- Einrichtung: Docker Compose laut README plus eine von Hand bearbeitete .env-Datei; die KI braucht einen Anbieterschlüssel oder die Adresse eines Llama-Servers.
+- Kosten: kostenlos; das Projekt bittet um freiwillige Spenden und nennt keine Premium-Stufe.
+- Haken bei lokaler KI: Das voreingestellte Llama-Modell llama3.2 verarbeitet nur Text, Fotofunktionen brauchen also ein Vision-Modell.
+- Dieser Testbericht stützt sich auf Website, README, Wiki, Beispielkonfiguration, Teile des Quellcodes und die GitHub-Aktivität, Stand 19. Dezember 2026. PromptQuorum hat EverShelf nicht installiert; Scan-Genauigkeit, KI-Qualität und Tempo sind daher nicht bewertet.
+- Die MIT-Lizenz nennt einen Autor, Stimpfl Daniel (GitHub: dadaloop82); einige weitere Personen haben Code beigetragen. Version 2.0.0 (12. November 2026) hat die Einstellungen neu aufgebaut und ein Ruhebildschirm-Dashboard, eine Hausapotheke und die Inventur ergänzt. Laut Projektwebsite trägt eine un
+- [evershelf-kiosk.apk](https://github.com/dadaloop82/EverShelf/releases/download/kiosk-latest/evershelf-kiosk.apk) (Version 1.7.39, Android 7.0 oder neuer)
+- [evershelf.site/demo](https://evershelf.site/demo): Beispieldaten, täglich zurückgesetzt; KI-Generierung ist im Demomodus abgeschaltet
+- Geprüfte Version: 2.3.5, laut GitHub-Release am 16. Dezember 2026 veröffentlicht, am selben Tag wie die letzte Änderung im Repository. Die Installation braucht Terminal, Docker und eine von Hand bearbeitete .env-Datei – also eine Entwickler-Einrichtung statt Doppelklick. Die Android-Kiosk-APK hat ei
+- **Das Wiki nennt mindestens 256 MB RAM und ab 512 MB mit KI-Funktionen; das gilt für den EverShelf-Server, nicht für den Betrieb eines Sprachmodells.**
+- Docker mit Compose oder PHP mit beschreibbarem data/-Ordner; das Wiki nennt einmal 8.2+, einmal 8.0+
+- Wiki: mindestens 256 MB, 512 MB+ mit KI; keine CPU-Angabe
+- Browserkamera (QuaggaJS laut Wiki); am Handy verlangt das Wiki HTTPS
+- Gemini- oder OpenAI-Schlüssel oder OpenAI-kompatibler Server wie Ollama; Fotos brauchen ein Vision-Modell
+- Vertrauenswürdiges Heimnetz; für Internetzugriff eine eigene Authentifizierung (SECURITY.md)
+- Die Angaben stammen aus README, Wiki und SECURITY.md; PromptQuorum hat den Ressourcenbedarf nicht gemessen. Ein lokales Modell braucht weit mehr Speicher als der EverShelf-Server selbst.
+- Führen Sie docker compose up -d aus und öffnen Sie http://localhost:8080 (zum Scannen am Handy HTTPS einrichten); für Updates docker compose pull, danach docker compose up -d.
+- Standardmäßig erzeugt der erste Start ein Zugriffstoken; neue Geräte koppeln Sie mit einem 30 Minuten gültigen Einmalcode, zu finden unter Einstellungen, System, Sicherheit auf einem gekoppelten Gerät oder im Serverprotokoll.
+- **Kochen.** Rezepte Schritt für Schritt mit Sprachausgabe, Timern und Zero-Waste-Tipps; seit 2.3.0 ein Sieben-Tage-Plan für Mittag- und Abendessen mit Haushaltsprofilen für Allergien, Ernährungsweisen und Abneigungen.
+- **Integrationen.** REST-API, MCP-Server, eine Home-Assistant-Integration in einem eigenen Repository, ein Telegram-Bot, eine Health Bridge mit Fuel Mode und der Android-Kiosk mit Gateway für eine Bluetooth-Waage.
+- **Hausapotheke und Inventur.** Version 2 ergänzt eine optionale Hausapotheke, die Inventur, Listen und einen Monatsbericht zum Drucken als PDF.
+- Die README ist auf Englisch und zitiert einige Oberflächentexte auf Italienisch.
+- **Produkterkennung.** Die KI erkennt ein Produkt auf einem Kamerafoto und lässt sich zu Barcodes befragen, die andere Abfragen nicht finden (die Beispieldatei nennt dafür einen Gemini-Schlüssel).
+- **Haltbarkeitsdaten.** Ein Barcode enthält kein Mindesthaltbarkeitsdatum. EverShelf liest das Foto des Etiketts zuerst mit lokaler Tesseract-Texterkennung und fragt den KI-Anbieter nur, wenn dabei kein Datum gefunden wird.
+- **Rezepte, Planung und Chat.** Die KI schreibt aus dem Vorrat Rezepte und Wochenpläne und bietet einen Chat; laut Projekt werden Chat-Rezepte gegen den aktuellen Bestand geprüft. Rezepte können auch aus einer verbundenen Mealie-Instanz kommen.
+- **Anbieter.** Gemini ist voreingestellt; bei OpenAI lassen sich Basis-URL und Modell ändern; die Llama-Option deckt Ollama, llama.cpp und vLLM ab. Laut Quellcode gehen auch Fotos an den Llama-Server, er braucht also ein Vision-Modell: Ollama führt [llama3.2](https://ollama.com/library/llama3.2), die
+- **Kostenbremsen.** Die Beispieldatei begrenzt die Gemini-Klassifizierung auf 40 Aufrufe pro Tag und kann Token-Kosten schätzen.
+- Diese Punkte stammen aus den Projektdateien und dem Quellcode. PromptQuorum hat weder EverShelf noch ein lokales Modell damit ausgeführt.
+- In den Quellen genannte Anfragen nach außen: der gewählte KI-Anbieter (Gemini oder OpenAI, außer bei der Llama-Option), Open Food Facts für Barcodes, Open Prices für Preisschätzungen, ein Wetterdienst sowie optionale Dienste wie Bring!, ntfy, Telegram, Google-Drive-Backup und ein PayPal-Spendenlink.
+- Dies sind Angaben des Projekts und eine Durchsicht von Teilen des Codes, keine Prüfergebnisse. PromptQuorum hat den Netzwerkverkehr nicht untersucht.
+- **KI-Qualität.** Produkterkennung, Datumserkennung und Rezeptqualität wurden nicht getestet, weder mit einem Anbieter noch mit einem lokalen Modell.
+- **Reife.** Das Projekt begann im März 2026, hat einen Hauptautor und wurde im November 2026 mit Version 2.0 stark umgebaut; Stabilität und Sicherheit hat PromptQuorum nicht bewertet.
+- **Sicherheitsdokumentation.** SECURITY.md nennt noch 1.7.x als unterstützte Linie, obwohl die aktuelle Version 2.3.5 ist.
+- **Hardwarebedarf.** Die RAM-Angaben des Wikis wurden nicht nachgemessen, und das Tempo auf kleinen Geräten wie einem Raspberry Pi wurde nicht geprüft.
+- In den Einstellungen gibt es eine Backup-Schaltfläche und ein tägliches Backup läuft; laut Wiki bleibt das eingebaute Backup aber im Datenvolume, kopieren Sie es also selbst heraus.
+- Es läuft im Browser und lässt sich zum Startbildschirm hinzufügen (die Kamera braucht HTTPS); die Android-Kiosk-App ist für Wandtablets gedacht. Website und README verlinken keinen App-Store- oder Google-Play-Eintrag.
+- Die README nennt Italienisch, Englisch, Deutsch, Französisch, Spanisch und Chinesisch; ein Link wie ?lang=de öffnet die jeweilige Sprache. Neue Sprachen entstehen durch Übersetzen von translations/en.json.
+- Welches lokale Modell kann EverShelf für Fotos nutzen?
+- Eines, das Bilder verarbeitet. Die Beispieldatei gibt llama3.2 vor, das Ollama als reines Textmodell führt; setzen Sie LLAMA_MODEL auf ein Vision-Modell wie llama3.2-vision (11B, bei Ollama rund 7,8 GB) und prüfen Sie, ob Ihr Rechner es ausführen kann.
+- EverShelf ist ein kostenloser, aktiv gepflegter Weg, Vorräte, Haltbarkeit und Einkäufe auf einem eigenen Server zu verwalten, mit optionaler KI. Dagegen stehen: Docker und eine von Hand bearbeitete .env-Datei, Gemini als Vorgabe, ein nötiges Vision-Modell für lokale Fotofunktionen, ein Projekt, das 
+- [EverShelf-Website](https://evershelf.site): Funktionen, FAQ und Datenschutzerklärung, Stand 19. Dezember 2026.
+- [EverShelf auf GitHub](https://github.com/dadaloop82/EverShelf): README, Changelog, Releases, Beispielkonfiguration, Sicherheitsrichtlinie und Quellcode, Stand 19. Dezember 2026.
+- [Wiki-Seiten im EverShelf-Repository](https://github.com/dadaloop82/EverShelf/tree/main/docs/wiki): Funktionen, Installation und KI-Anbieter, Stand 19. Dezember 2026.
+- [README der Android-Kiosk-App](https://github.com/dadaloop82/EverShelf/blob/main/evershelf-kiosk/README.md): Mindestversion von Android und Download, Stand 19. Dezember 2026.
+- Ollama-Bibliothek, [llama3.2](https://ollama.com/library/llama3.2) und [llama3.2-vision](https://ollama.com/library/llama3.2-vision): unterstützte Eingabearten, Stand 19. Dezember 2026.
+- EverShelf es un gestor de despensa gratuito y de código abierto que alojas tú mismo, con escaneo de códigos de barras, control de caducidades y listas de la compra; las funciones de IA son opcionales y usan Gemini, OpenAI o tu propio servidor Llama. No es una app de chat ni un LLM. Este análisis se 
+- **EverShelf 2.3.5 (16 de diciembre de 2026) es un gestor de despensa gratuito con licencia MIT que alojas tú; la IA es opcional. Con un servidor Llama local, las funciones con fotos exigen un modelo de visión: el predeterminado, llama3.2, solo admite texto.** Sin pruebas propias.
+- El inventario sí, según el proyecto: está en una base SQLite de tu servidor. La IA va aparte: con Gemini u OpenAI, las peticiones van a esas empresas. Solo la opción Llama apunta a un servidor tuyo, y entonces las funciones con fotos necesitan un modelo con visión. PromptQuorum no ha inspeccionado e
+- Servidor con Docker Compose; la app se abre en cualquier navegador y se puede añadir a la pantalla de inicio (la wiki pide HTTPS para usar la cámara del móvil).
+- No es una app LLM general: la IA reconoce productos, lee fechas de caducidad, planifica comidas y propone recetas.
+- Mantenimiento: la versión 2.3.5 salió el 16 de diciembre de 2026, el mismo día del último cambio del repositorio, así que no procede aviso de proyecto parado; el proyecto empezó en marzo de 2026.
+- Responsable: la licencia MIT nombra como autor a Stimpfl Daniel; el código está en GitHub y tiene algunos colaboradores externos.
+- Instalación: Docker Compose según el README y un archivo .env editado a mano; la IA necesita una clave de proveedor o la dirección de un servidor Llama.
+- Coste: gratis; el proyecto pide donativos voluntarios y no anuncia ningún plan premium.
+- Pega de la IA local: el modelo Llama predeterminado, llama3.2, solo admite texto, así que las fotos necesitan un modelo de visión.
+- Este análisis se basa en la web del proyecto, el README, la wiki, la configuración de ejemplo, partes del código fuente y la actividad en GitHub, revisados el 19 de diciembre de 2026. PromptQuorum no ha instalado EverShelf, por lo que no evalúa la precisión del escaneo, la calidad de la IA ni la vel
+- La licencia MIT nombra a un autor, Stimpfl Daniel (GitHub: dadaloop82), y otras pocas personas han aportado código. La versión 2.0.0 (12 de noviembre de 2026) rehízo los ajustes y añadió un panel en pantalla de reposo, un botiquín y el recuento de existencias. La web del proyecto indica que una app 
+- [evershelf-kiosk.apk](https://github.com/dadaloop82/EverShelf/releases/download/kiosk-latest/evershelf-kiosk.apk) (versión 1.7.39, Android 7.0 o posterior)
+- [evershelf.site/demo](https://evershelf.site/demo): datos de ejemplo, se reinician a diario; la IA generativa está desactivada en la demo
+- Versión analizada: 2.3.5, publicada el 16 de diciembre de 2026 según la versión de GitHub, el mismo día del último cambio del repositorio. Instalarlo exige terminal, Docker y un archivo .env editado a mano: es una puesta en marcha de desarrollador, no de doble clic. El APK de quiosco para Android ti
+- **La wiki indica 256 MB de RAM como mínimo y 512 MB o más con funciones de IA; se refiere al servidor EverShelf, no a ejecutar un modelo de lenguaje.**
+- Docker con Compose, o PHP con la carpeta data/ escribible; la wiki dice 8.2+ en un sitio y 8.0+ en otro
+- Wiki: mínimo 256 MB, 512 MB+ con IA; sin cifra de CPU
+- Cámara del navegador (QuaggaJS, según la wiki); en el móvil la wiki pide HTTPS
+- Clave de Gemini u OpenAI, o servidor compatible con OpenAI como Ollama; las fotos piden visión
+- Red doméstica de confianza; para acceso por internet, tu propia autenticación (SECURITY.md)
+- Estos datos salen del README, la wiki y SECURITY.md; PromptQuorum no midió el consumo de recursos. Un modelo local necesita mucha más memoria que el propio servidor EverShelf.
+- Ejecuta docker compose up -d y abre http://localhost:8080 (configura HTTPS para escanear desde el móvil); para actualizar, docker compose pull y después docker compose up -d.
+- Por defecto, el primer arranque crea un token de acceso; los dispositivos nuevos se emparejan con un código de un solo uso, válido 30 minutos, visible en Ajustes, Sistema, Seguridad de un dispositivo emparejado o en el registro del servidor.
+- **Cocina.** Recetas paso a paso con instrucciones habladas, temporizadores y trucos para no desperdiciar; desde la 2.3.0, un plan de comidas y cenas de siete días con perfiles del hogar para alergias, dietas y alimentos que no gustan.
+- **Integraciones.** API REST, servidor MCP, una integración de Home Assistant en un repositorio aparte, un bot de Telegram, Health Bridge con Fuel Mode y el quiosco Android con pasarela para báscula Bluetooth.
+- **Botiquín y recuento.** La versión 2 añade un botiquín opcional, recuento de existencias, listas y un informe mensual que se imprime a PDF.
+- El README está en inglés y cita algunos textos de la interfaz en italiano.
+- **Reconocimiento de productos.** La IA identifica un producto a partir de una foto y se le puede preguntar por códigos de barras que otras búsquedas no encuentran (el archivo de ejemplo menciona para ello una clave de Gemini).
+- **Fechas de caducidad.** El código de barras no lleva la fecha. EverShelf lee primero la foto de la etiqueta con el OCR local Tesseract y solo consulta al proveedor de IA si no encuentra ninguna fecha.
+- **Recetas, planificación y chat.** La IA escribe recetas y planes semanales a partir de la despensa y ofrece un chat; según el proyecto, las recetas del chat se comprueban contra las existencias. También pueden venir de una instancia Mealie conectada.
+- **Proveedores.** Gemini es el predeterminado; en OpenAI se pueden cambiar la URL base y el modelo; la opción Llama abarca Ollama, llama.cpp o vLLM. Según el código fuente, las fotos también van al servidor Llama, así que hace falta un modelo de visión: Ollama lista [llama3.2](https://ollama.com/libr
+- **Control de costes.** El archivo de ejemplo limita a 40 al día las llamadas de clasificación a Gemini y puede estimar el coste en tokens.
+- Estos puntos salen de los archivos y el código del proyecto. PromptQuorum no ha ejecutado EverShelf ni ningún modelo local con él.
+- Peticiones externas que citan las fuentes: el proveedor de IA elegido (Gemini u OpenAI, salvo con la opción Llama), Open Food Facts para códigos de barras, Open Prices para estimar precios, un servicio meteorológico y servicios opcionales como Bring!, ntfy, Telegram, copia en Google Drive y un enlac
+- Son declaraciones del proyecto y una lectura de partes del código, no resultados de una auditoría. PromptQuorum no ha inspeccionado el tráfico de red.
+- **Calidad de la IA.** No se han probado el reconocimiento de productos, la lectura de fechas ni las recetas, con ningún proveedor o modelo local.
+- **Madurez.** El proyecto empezó en marzo de 2026, tiene un autor principal y cambió mucho con la 2.0 en noviembre de 2026; PromptQuorum no evaluó su estabilidad ni su seguridad.
+- **Documentación de seguridad.** SECURITY.md aún indica 1.7.x como línea con soporte, aunque la versión actual es la 2.3.5.
+- **Hardware.** Las cifras de RAM de la wiki no se han medido ni se ha comprobado la velocidad en equipos pequeños como una Raspberry Pi.
+- Los ajustes tienen un botón de copia y se hace una copia diaria, pero la wiki dice que la copia integrada se queda en el volumen de datos: sácala tú.
+- Se abre en el navegador y se puede añadir a la pantalla de inicio (la cámara necesita HTTPS); la app de quiosco Android está pensada para tabletas en la pared. Ni la web ni el README enlazan fichas en App Store o Google Play.
+- El README cita italiano, inglés, alemán, francés, español y chino; un enlace como ?lang=es abre ese idioma. Se añaden idiomas traduciendo translations/en.json.
+- ¿Qué modelo local puede usar EverShelf con fotos?
+- Uno que acepte imágenes. El archivo de ejemplo usa por defecto llama3.2, que Ollama lista solo con texto; define LLAMA_MODEL con un modelo de visión como llama3.2-vision (11B, unos 7,8 GB en Ollama) y comprueba que tu equipo pueda ejecutarlo.
+- EverShelf es una forma gratuita y con desarrollo activo de controlar la despensa, las caducidades y la compra en un servidor propio, con IA opcional. En contra: requiere Docker y editar un archivo .env, la IA es Gemini salvo que la cambies, las fotos en local piden un modelo de visión, el proyecto t
+- [Web de EverShelf](https://evershelf.site): funciones, preguntas frecuentes y declaración de privacidad, revisada el 19 de diciembre de 2026.
+- [EverShelf en GitHub](https://github.com/dadaloop82/EverShelf): README, registro de cambios, versiones, configuración de ejemplo, política de seguridad y código fuente, revisados el 19 de diciembre de 2026.
+- [Wiki del repositorio de EverShelf](https://github.com/dadaloop82/EverShelf/tree/main/docs/wiki): funciones, instalación y proveedores de IA, revisada el 19 de diciembre de 2026.
+- [README del quiosco Android](https://github.com/dadaloop82/EverShelf/blob/main/evershelf-kiosk/README.md): versión mínima de Android y descarga, revisado el 19 de diciembre de 2026.
+- Biblioteca de Ollama, [llama3.2](https://ollama.com/library/llama3.2) y [llama3.2-vision](https://ollama.com/library/llama3.2-vision): tipos de entrada admitidos, revisados el 19 de diciembre de 2026.
+- EverShelf est un gestionnaire de garde-manger gratuit et open source que vous hébergez vous-même, avec lecture de codes-barres, suivi des péremptions et listes de courses ; les fonctions d’IA sont facultatives et passent par Gemini, OpenAI ou votre propre serveur Llama. Ce n’est ni un chat ni une ap
+- **EverShelf 2.3.5 (16 décembre 2026) est un gestionnaire de garde-manger gratuit sous licence MIT, auto-hébergé ; l’IA est facultative. Avec un serveur Llama local, les photos exigent un modèle de vision : celui par défaut, llama3.2, ne lit que du texte.** Sans test.
+- L’inventaire oui, selon le projet : il est dans une base SQLite sur votre serveur. L’IA est à part : avec Gemini ou OpenAI, les requêtes partent chez ces entreprises. Seule l’option Llama vise un serveur à vous, et les photos demandent alors un modèle de vision. PromptQuorum n’a pas inspecté le traf
+- Serveur via Docker Compose ; l’application s’ouvre dans tout navigateur et s’ajoute à l’écran d’accueil (le wiki demande HTTPS pour l’appareil photo du téléphone).
+- Pas une application LLM généraliste : l’IA reconnaît les produits, lit les dates, planifie les repas et propose des recettes.
+- Maintenance : la version 2.3.5 est sortie le 16 décembre 2026, le jour du dernier changement du dépôt ; aucun avertissement de projet à l’arrêt ne s’applique. Le projet a débuté en mars 2026.
+- Éditeur : la licence MIT désigne Stimpfl Daniel comme auteur ; le code est sur GitHub et compte quelques contributeurs externes.
+- Installation : Docker Compose selon le README et un fichier .env à modifier ; l’IA demande une clé de fournisseur ou l’adresse d’un serveur Llama.
+- Coût : gratuit ; le projet sollicite des dons facultatifs et ne propose aucune formule premium.
+- Piège de l’IA locale : le modèle Llama par défaut, llama3.2, ne traite que du texte ; les photos demandent un modèle de vision.
+- Cet avis s’appuie sur le site du projet, le README, le wiki, la configuration d’exemple, une partie du code source et l’activité GitHub, consultés le 19 décembre 2026. PromptQuorum n’a pas installé EverShelf : la précision du scan, la qualité de l’IA et la vitesse ne sont pas évaluées.
+- La licence MIT désigne un auteur, Stimpfl Daniel (GitHub : dadaloop82), et quelques autres personnes ont apporté du code. La version 2.0.0 (12 novembre 2026) a refondu les réglages et ajouté un tableau de bord de veille, une armoire à pharmacie et l’inventaire. Selon le site du projet, une applicati
+- [evershelf-kiosk.apk](https://github.com/dadaloop82/EverShelf/releases/download/kiosk-latest/evershelf-kiosk.apk) (version 1.7.39, Android 7.0 ou plus)
+- [evershelf.site/demo](https://evershelf.site/demo) : données fictives réinitialisées chaque jour ; la génération par IA y est désactivée
+- Version examinée : 2.3.5, publiée le 16 décembre 2026 selon la version GitHub, le jour du dernier changement du dépôt. L’installation demande un terminal, Docker et un fichier .env à modifier : c’est une mise en place de développeur, pas un double-clic. L’APK kiosque Android a sa propre numérotation
+- **Le wiki indique 256 Mo de RAM au minimum et 512 Mo ou plus avec l’IA ; cela vaut pour le serveur EverShelf, pas pour faire tourner un modèle de langage.**
+- Docker avec Compose, ou PHP avec un dossier data/ inscriptible ; le wiki dit 8.2+ puis 8.0+
+- Wiki : 256 Mo minimum, 512 Mo+ avec l’IA ; aucun chiffre CPU
+- Caméra du navigateur (QuaggaJS, selon le wiki) ; sur téléphone, HTTPS demandé
+- Clé Gemini ou OpenAI, ou serveur compatible OpenAI comme Ollama ; photos : modèle de vision
+- Réseau domestique de confiance ; par internet, votre propre authentification (SECURITY.md)
+- Ces éléments viennent du README, du wiki et de SECURITY.md ; PromptQuorum n’a pas mesuré la consommation. Un modèle local demande bien plus de mémoire que le serveur EverShelf.
+- Lancez docker compose up -d et ouvrez http://localhost:8080 (configurez HTTPS pour scanner au téléphone) ; pour mettre à jour, docker compose pull puis docker compose up -d.
+- Par défaut, le premier démarrage crée un jeton d’accès ; les nouveaux appareils s’associent avec un code à usage unique, valable 30 minutes, visible dans Réglages, Système, Sécurité d’un appareil associé ou dans le journal du serveur.
+- **Cuisine.** Recettes pas à pas avec consignes vocales, minuteurs et astuces anti-gaspillage ; depuis la 2.3.0, un planning de déjeuners et dîners sur sept jours avec profils du foyer (allergies, régimes, aliments non appréciés).
+- **Intégrations.** API REST, serveur MCP, intégration Home Assistant dans un dépôt séparé, bot Telegram, Health Bridge avec Fuel Mode et kiosque Android avec passerelle pour balance Bluetooth.
+- **Pharmacie et inventaire.** La version 2 ajoute une armoire à pharmacie facultative, l’inventaire, des listes et un rapport mensuel imprimable en PDF.
+- Le README est en anglais et cite certains textes de l’interface en italien.
+- **Reconnaissance des produits.** L’IA identifie un produit sur une photo et peut être interrogée sur les codes-barres introuvables ailleurs (le fichier d’exemple mentionne pour cela une clé Gemini).
+- **Dates de péremption.** Le code-barres ne contient pas la date. EverShelf lit d’abord la photo de l’étiquette avec l’OCR local Tesseract et n’interroge le fournisseur d’IA que si aucune date n’est trouvée.
+- **Recettes, planification et chat.** L’IA rédige recettes et menus de la semaine à partir du stock et propose un chat ; selon le projet, les recettes du chat sont vérifiées par rapport au stock réel. Elles peuvent aussi venir d’une instance Mealie connectée.
+- **Fournisseurs.** Gemini est le choix par défaut ; pour OpenAI, l’URL de base et le modèle sont modifiables ; l’option Llama couvre Ollama, llama.cpp ou vLLM. D’après le code source, les photos partent aussi vers le serveur Llama, qui a donc besoin d’un modèle de vision : Ollama liste [llama3.2](htt
+- **Maîtrise des coûts.** Le fichier d’exemple plafonne à 40 par jour les appels de classification Gemini et peut estimer le coût en tokens.
+- Ces points viennent des fichiers et du code source du projet. PromptQuorum n’a fait tourner ni EverShelf ni un modèle local avec lui.
+- Requêtes externes citées par les sources : le fournisseur d’IA choisi (Gemini ou OpenAI, sauf avec l’option Llama), Open Food Facts pour les codes-barres, Open Prices pour estimer les prix, un service météo et des services facultatifs comme Bring!, ntfy, Telegram, la sauvegarde Google Drive et un li
+- Il s’agit des déclarations du projet et d’une lecture partielle du code, pas d’un audit. PromptQuorum n’a pas inspecté le trafic réseau.
+- **Qualité de l’IA.** La reconnaissance des produits, la lecture des dates et les recettes n’ont pas été testées, avec aucun fournisseur ni modèle local.
+- **Maturité.** Le projet a débuté en mars 2026, a un auteur principal et a beaucoup changé avec la 2.0 en novembre 2026 ; PromptQuorum n’a évalué ni sa stabilité ni sa sécurité.
+- **Documentation de sécurité.** SECURITY.md indique encore 1.7.x comme branche prise en charge, alors que la version actuelle est la 2.3.5.
+- **Matériel.** Les chiffres de RAM du wiki n’ont pas été mesurés, ni la vitesse sur un petit appareil comme un Raspberry Pi.
+- Les réglages proposent un bouton de sauvegarde et une sauvegarde quotidienne tourne, mais le wiki précise qu’elle reste dans le volume de données : copiez-la ailleurs.
+- Il s’ouvre dans un navigateur et s’ajoute à l’écran d’accueil (l’appareil photo exige HTTPS) ; l’application kiosque Android vise les tablettes murales. Ni le site ni le README ne renvoient vers l’App Store ou Google Play.
+- Le README cite l’italien, l’anglais, l’allemand, le français, l’espagnol et le chinois ; un lien comme ?lang=fr ouvre la langue voulue. On ajoute une langue en traduisant translations/en.json.
+- Quel modèle local EverShelf peut-il utiliser pour les photos ?
+- Un modèle qui accepte les images. Le fichier d’exemple prévoit llama3.2, qu’Ollama liste en texte seul ; réglez LLAMA_MODEL sur un modèle de vision comme llama3.2-vision (11B, environ 7,8 Go sur Ollama) et vérifiez que votre machine peut l’exécuter.
+- EverShelf est un moyen gratuit et activement maintenu de suivre garde-manger, péremptions et courses sur un serveur à vous, avec une IA facultative. En revanche, il faut Docker et un fichier .env à modifier, l’IA est Gemini tant que vous ne la changez pas, les photos en local demandent un modèle de 
+- [Site d’EverShelf](https://evershelf.site) : fonctions, FAQ et déclaration de confidentialité, consulté le 19 décembre 2026.
+- [EverShelf sur GitHub](https://github.com/dadaloop82/EverShelf) : README, journal des changements, versions, configuration d’exemple, politique de sécurité et code source, consultés le 19 décembre 2026.
+- [Pages wiki du dépôt EverShelf](https://github.com/dadaloop82/EverShelf/tree/main/docs/wiki) : fonctions, installation et fournisseurs d’IA, consultées le 19 décembre 2026.
+- [README du kiosque Android](https://github.com/dadaloop82/EverShelf/blob/main/evershelf-kiosk/README.md) : version minimale d’Android et téléchargement, consulté le 19 décembre 2026.
+- Bibliothèque Ollama, [llama3.2](https://ollama.com/library/llama3.2) et [llama3.2-vision](https://ollama.com/library/llama3.2-vision) : types d’entrée acceptés, consultés le 19 décembre 2026.
+- EverShelf は、自分でホストする無料のオープンソース在庫管理ツールです。バーコード読み取り、期限の管理、買い物リストを備え、AI 機能は任意で Gemini、OpenAI、または自分の Llama サーバーを使います。チャットや LLM のアプリではありません。本レビューは、公式サイト、GitHub リポジトリ、Wiki、設定ファイル、ソースコードの一部を 2026年12月19日に確認した内容に基づきます。
+- **EverShelf 2.3.5（2026年12月16日公開）は、自分でホストする MIT ライセンスの無料の食品在庫管理ツールで、AI は任意です。ローカルの Llama サーバーで写真機能を使うには画像対応モデルが必要です。既定の llama3.2 はテキスト専用です。** 実機テストはしていません。
+- プロジェクトによれば、在庫データは自分のサーバーの SQLite データベースに保存されます。AI は別の話で、Gemini や OpenAI を選ぶとリクエストはその会社に送られます。自分のサーバーに向くのは Llama の設定だけで、その場合、写真機能には画像対応モデルが必要です。PromptQuorum は通信内容を確認していません。
+- サーバーは Docker Compose で構築します。どのブラウザでも開け、ホーム画面に追加できます（スマホのカメラ利用には、Wiki が HTTPS を求めています）。
+- 汎用の LLM アプリではありません。AI は商品の認識、期限の読み取り、献立作成、レシピ提案を行います。
+- 開発状況：バージョン 2.3.5 は 2026年12月16日に公開され、リポジトリの最終更新も同日のため、更新停止の警告は該当しません。開発は 2026年3月に始まりました。
+- 運営者：MIT ライセンスには作者として Stimpfl Daniel の名があります。コードは GitHub にあり、外部の貢献者も数名います。
+- 導入：README の Docker Compose 手順と、手で編集する .env ファイルが必要です。AI には提供元のキーか Llama サーバーのアドレスが要ります。
+- 料金：無料です。任意の寄付を募っており、有料プランはありません。
+- ローカル AI の落とし穴：設定例の既定モデル llama3.2 はテキスト専用のため、写真機能には画像対応モデルが必要です。
+- 本レビューは、公式サイト、README、Wiki、設定例、ソースコードの一部、GitHub の活動を 2026年12月19日に確認した内容に基づきます。PromptQuorum は EverShelf をインストールしていないため、読み取り精度、AI の品質、速度は評価していません。
+- MIT ライセンスに記された作者は Stimpfl Daniel（GitHub：dadaloop82）で、ほかにも数名がコードを提供しています。バージョン 2.0.0（2026年11月12日）で設定画面が作り直され、待機画面のダッシュボード、常備薬の管理、棚卸しが追加されました。公式サイトによると、App Store にある Joshumi の同名 iOS アプリは無関係です。
+- [evershelf-kiosk.apk](https://github.com/dadaloop82/EverShelf/releases/download/kiosk-latest/evershelf-kiosk.apk)（バージョン 1.7.39、Android 7.0 以降）
+- [evershelf.site/demo](https://evershelf.site/demo)：架空データで毎日リセット。デモでは AI 生成は無効です
+- 確認したバージョン：2.3.5（GitHub リリースによると 2026年12月16日公開、リポジトリの最終更新と同日）。導入には端末操作、Docker、.env の手動編集が必要で、ダブルクリックで入るアプリではなく開発者向けの構成です。Android キオスク APK は別の版番号（1.7.39）です。
+- **Wiki は最低 RAM 256 MB、AI 機能を使うなら 512 MB 以上としています。これは EverShelf サーバー分で、言語モデルを動かす分は含みません。**
+- Docker と Compose、または書き込み可能な data/ を持つ PHP（Wiki の記載は 8.2 以上と 8.0 以上の両方）
+- Wiki：最低 256 MB、AI 利用時 512 MB 以上。CPU の記載なし
+- ブラウザのカメラ（Wiki によると QuaggaJS）。スマホでは HTTPS が必要
+- Gemini か OpenAI のキー、または Ollama などの OpenAI 互換サーバー。写真には画像対応モデル
+- 信頼できる家庭内ネットワーク向け。外部公開には独自の認証（SECURITY.md）
+- これらは README、Wiki、SECURITY.md の記載で、PromptQuorum はリソース使用量を計測していません。ローカルモデルには EverShelf サーバー本体よりずっと多くのメモリが必要です。
+- docker compose up -d を実行して http://localhost:8080 を開きます（スマホで読み取るには HTTPS を設定）。更新は docker compose pull のあと docker compose up -d です。
+- 既定では初回起動時にアクセストークンが作られます。新しい端末は 30 分有効のワンタイムコードでペアリングします。コードはペアリング済み端末の「設定」「システム」「セキュリティ」かサーバーログに表示されます。
+- **料理。** 音声読み上げ付きの手順レシピ、タイマー、食品ロス対策のヒント。2.3.0 からは、アレルギー・食事制限・苦手な食材を登録する家族プロフィール対応の7日間の昼食・夕食プランも使えます。
+- **連携。** REST API、MCP サーバー、別リポジトリの Home Assistant 連携、Telegram ボット、Fuel Mode 付き Health Bridge、Bluetooth はかりの中継に対応した Android キオスク。
+- **常備薬と棚卸し。** バージョン 2 では、任意の常備薬管理、棚卸し、リスト、PDF に印刷できる月次レポートが追加されました。
+- README は英語で、画面の文言の一部をイタリア語のまま引用しています。
+- **商品の認識。** AI がカメラ写真から商品を判別し、ほかの検索で見つからないバーコードについても問い合わせできます（設定例ではこの機能に Gemini のキーが挙げられています）。
+- **期限の読み取り。** バーコードに期限は入っていません。EverShelf はまずラベル写真をローカルの Tesseract OCR で読み、日付が見つからない場合だけ AI 提供元に問い合わせます。
+- **レシピ・献立・チャット。** AI が在庫からレシピと週の献立を作り、チャットもできます。プロジェクトによると、チャットのレシピは実際の在庫と照合されます。接続した Mealie からレシピを取り込むこともできます。
+- **提供元。** 既定は Gemini です。OpenAI はベース URL とモデルを変更でき、Llama の設定は Ollama、llama.cpp、vLLM に対応します。ソースコードによると写真も Llama サーバーに送られるため、画像対応モデルが必要です。Ollama の一覧では既定の [llama3.2](https://ollama.com/library/llama3.2) はテキストのみ、[llama3.2-vision](https://ollama.com/library/llama3.2-vision) はテキストと画像に対応します。
+- **コスト管理。** 設定例では Gemini の分類呼び出しを 1 日 40 回に制限し、トークン費用の見積もりもできます。
+- 以上はプロジェクトのファイルとソースコードに基づきます。PromptQuorum は EverShelf も、それと組み合わせたローカルモデルも動かしていません。
+- 情報源に挙がる外部通信は、選んだ AI 提供元（Llama 設定を使わなければ Gemini か OpenAI）、バーコード用の Open Food Facts、価格目安の Open Prices、天気サービス、任意の Bring!、ntfy、Telegram、Google ドライブへのバックアップ、PayPal の寄付リンクです。コードによると、分類用の小さなモデルが同梱されていない場合、ブラウザが Hugging Face から取得することがあります。エラー報告は個人情報を伏せたローカルログに残り、GitHub への送信は任意で有効化します。広告は表示しないとされ、寄付の画面では寄付か後で
+- 以上はプロジェクト側の説明とコードの一部の確認であり、監査結果ではありません。PromptQuorum は通信内容を調べていません。
+- **AI の品質。** 商品認識、期限の読み取り、レシピの質は、どの提供元やローカルモデルでも試していません。
+- **成熟度。** 2026年3月に始まった主作者一人のプロジェクトで、2026年11月の 2.0 で大きく変わりました。安定性と安全性は評価していません。
+- **セキュリティ文書。** SECURITY.md はいまも 1.7.x を対応版としていますが、現在の最新版は 2.3.5 です。
+- **必要なハードウェア。** Wiki の RAM の数値は実測しておらず、Raspberry Pi のような小型機での速度も確認していません。
+- 設定画面にバックアップのボタンがあり、毎日の自動バックアップもあります。ただし Wiki によると内蔵バックアップはデータボリューム内に残るため、外へコピーしてください。
+- ブラウザで開き、ホーム画面に追加できます（カメラには HTTPS が必要）。Android のキオスクアプリは壁掛けタブレット向けです。公式サイトと README に App Store や Google Play へのリンクはありません。
+- README にはイタリア語、英語、ドイツ語、フランス語、スペイン語、中国語が挙げられ、日本語の画面はありません。?lang=de のようなリンクで言語を指定でき、translations/en.json を翻訳すれば言語を追加できます。
+- 画像を入力できるモデルです。設定例の既定は llama3.2 ですが、Ollama ではテキスト専用とされています。LLAMA_MODEL を llama3.2-vision（11B、Ollama で約 7.8 GB）などの画像対応モデルにし、自分のマシンで動くか確認してください。
+- EverShelf は、食品の在庫、期限、買い物を自分のサーバーで管理できる、開発が続いている無料の手段です。AI は任意です。一方で、Docker と .env の手動編集が必要で、AI は変更しなければ Gemini、ローカルで写真機能を使うには画像対応モデルが要り、開発開始から1年未満で、AI もプライバシーの説明も PromptQuorum は検証していません。すでにセルフホストしている家庭に向きます。ダブルクリックで使えるアプリや言語モデルのアシスタントを求める人には向きません。
+- [EverShelf 公式サイト](https://evershelf.site)：機能、FAQ、プライバシーの説明（2026年12月19日確認）。
+- [EverShelf の GitHub](https://github.com/dadaloop82/EverShelf)：README、変更履歴、リリース、設定例、セキュリティ方針、ソースコード（2026年12月19日確認）。
+- [リポジトリの Wiki](https://github.com/dadaloop82/EverShelf/tree/main/docs/wiki)：機能、インストール、AI 提供元（2026年12月19日確認）。
+- [Android キオスクの README](https://github.com/dadaloop82/EverShelf/blob/main/evershelf-kiosk/README.md)：必要な Android の版とダウンロード（2026年12月19日確認）。
+- Ollama ライブラリ [llama3.2](https://ollama.com/library/llama3.2) と [llama3.2-vision](https://ollama.com/library/llama3.2-vision)：対応する入力形式（2026年12月19日確認）。
+- O EverShelf é um gerenciador de despensa gratuito e de código aberto que você hospeda por conta própria, com leitura de código de barras, controle de validade e listas de compras; os recursos de IA são opcionais e usam Gemini, OpenAI ou o seu próprio servidor Llama. Não é um app de chat nem um LLM. 
+- **O EverShelf 2.3.5 (16 de dezembro de 2026) é um gerenciador de despensa gratuito sob licença MIT que você hospeda; a IA é opcional. Com um servidor Llama local, os recursos com fotos exigem um modelo de visão: o padrão, llama3.2, aceita só texto.** Sem teste.
+- O inventário sim, segundo o projeto: ele fica num banco SQLite no seu servidor. A IA é outra coisa: com Gemini ou OpenAI, os pedidos vão para essas empresas. Só a opção Llama aponta para um servidor seu, e aí os recursos com fotos precisam de um modelo com visão. O PromptQuorum não inspecionou o trá
+- Servidor com Docker Compose; o app abre em qualquer navegador e pode ser adicionado à tela inicial (a wiki pede HTTPS para usar a câmera do celular).
+- Não é um app de LLM genérico: a IA reconhece produtos, lê validades, planeja refeições e sugere receitas.
+- Manutenção: a versão 2.3.5 saiu em 16 de dezembro de 2026, mesmo dia da última mudança no repositório, portanto não cabe aviso de projeto parado; o projeto começou em março de 2026.
+- Responsável: a licença MIT cita Stimpfl Daniel como autor; o código está no GitHub e tem alguns colaboradores externos.
+- Instalação: Docker Compose conforme o README e um arquivo .env editado à mão; a IA precisa de uma chave de provedor ou do endereço de um servidor Llama.
+- Custo: gratuito; o projeto pede doações opcionais e não lista plano premium.
+- Ressalva da IA local: o modelo Llama padrão, llama3.2, aceita só texto, então fotos exigem um modelo de visão.
+- Esta análise se baseia no site do projeto, no README, na wiki, na configuração de exemplo, em partes do código-fonte e na atividade no GitHub, conferidos em 19 de dezembro de 2026. O PromptQuorum não instalou o EverShelf, por isso não avalia a precisão da leitura, a qualidade da IA nem a velocidade.
+- A licença MIT cita um autor, Stimpfl Daniel (GitHub: dadaloop82), e algumas outras pessoas contribuíram com código. A versão 2.0.0 (12 de novembro de 2026) refez as configurações e adicionou um painel na tela de descanso, uma farmácia doméstica e o balanço de estoque. O site do projeto informa que u
+- [evershelf-kiosk.apk](https://github.com/dadaloop82/EverShelf/releases/download/kiosk-latest/evershelf-kiosk.apk) (versão 1.7.39, Android 7.0 ou superior)
+- [evershelf.site/demo](https://evershelf.site/demo): dados de exemplo, reiniciados diariamente; a geração por IA fica desligada na demo
+- Versão analisada: 2.3.5, publicada em 16 de dezembro de 2026 segundo o release do GitHub, mesmo dia da última mudança no repositório. A instalação exige terminal, Docker e um arquivo .env editado à mão: é uma configuração de desenvolvedor, não de duplo clique. O APK de quiosque Android tem numeração
+- **A wiki indica 256 MB de RAM no mínimo e 512 MB ou mais com recursos de IA; isso vale para o servidor EverShelf, não para rodar um modelo de linguagem.**
+- Docker com Compose, ou PHP com a pasta data/ gravável; a wiki cita 8.2+ num ponto e 8.0+ noutro
+- Wiki: mínimo 256 MB, 512 MB+ com IA; sem número de CPU
+- Câmera do navegador (QuaggaJS, segundo a wiki); no celular a wiki pede HTTPS
+- Chave Gemini ou OpenAI, ou servidor compatível com OpenAI como o Ollama; fotos pedem visão
+- Rede doméstica confiável; para acesso pela internet, sua própria autenticação (SECURITY.md)
+- Esses itens vêm do README, da wiki e do SECURITY.md; o PromptQuorum não mediu o consumo de recursos. Um modelo local precisa de muito mais memória que o próprio servidor EverShelf.
+- Execute docker compose up -d e abra http://localhost:8080 (configure HTTPS para escanear pelo celular); para atualizar, docker compose pull e depois docker compose up -d.
+- Por padrão, a primeira inicialização cria um token de acesso; novos aparelhos são pareados com um código de uso único, válido por 30 minutos, exibido em Configurações, Sistema, Segurança de um aparelho pareado ou no log do servidor.
+- **Cozinha.** Receitas passo a passo com instruções faladas, temporizadores e dicas contra o desperdício; desde a 2.3.0, um plano de almoços e jantares para sete dias com perfis da casa para alergias, dietas e alimentos rejeitados.
+- **Integrações.** API REST, servidor MCP, integração com Home Assistant em repositório separado, bot do Telegram, Health Bridge com Fuel Mode e o quiosque Android com gateway para balança Bluetooth.
+- **Farmácia e balanço.** A versão 2 adiciona uma farmácia doméstica opcional, balanço de estoque, listas e um relatório mensal que pode ser impresso em PDF.
+- O README está em inglês e cita alguns textos da interface em italiano.
+- **Reconhecimento de produtos.** A IA identifica um produto por foto e pode ser consultada sobre códigos de barras que outras buscas não encontram (o arquivo de exemplo menciona uma chave Gemini para isso).
+- **Datas de validade.** O código de barras não traz a data. O EverShelf lê primeiro a foto do rótulo com o OCR local Tesseract e só consulta o provedor de IA se não achar data.
+- **Receitas, planejamento e chat.** A IA cria receitas e planos semanais a partir da despensa e oferece um chat; segundo o projeto, as receitas do chat são conferidas com o estoque atual. Elas também podem vir de uma instância Mealie conectada.
+- **Provedores.** O Gemini é o padrão; na OpenAI dá para mudar a URL base e o modelo; a opção Llama abrange Ollama, llama.cpp ou vLLM. Pelo código-fonte, as fotos também vão ao servidor Llama, que precisa de um modelo de visão: o Ollama lista o [llama3.2](https://ollama.com/library/llama3.2), o padrão
+- **Controle de custos.** O arquivo de exemplo limita a 40 por dia as chamadas de classificação ao Gemini e pode estimar o custo em tokens.
+- Esses pontos vêm dos arquivos e do código do projeto. O PromptQuorum não executou o EverShelf nem um modelo local com ele.
+- Pedidos externos citados nas fontes: o provedor de IA escolhido (Gemini ou OpenAI, salvo na opção Llama), Open Food Facts para códigos de barras, Open Prices para estimar preços, um serviço de clima e serviços opcionais como Bring!, ntfy, Telegram, backup no Google Drive e um link de doação via PayP
+- São declarações do projeto e uma leitura de partes do código, não resultados de auditoria. O PromptQuorum não inspecionou o tráfego de rede.
+- **Qualidade da IA.** Reconhecimento de produtos, leitura de validades e receitas não foram testados, com nenhum provedor ou modelo local.
+- **Maturidade.** O projeto começou em março de 2026, tem um autor principal e mudou muito com a 2.0 em novembro de 2026; o PromptQuorum não avaliou estabilidade nem segurança.
+- **Documentação de segurança.** O SECURITY.md ainda lista 1.7.x como linha suportada, embora a versão atual seja a 2.3.5.
+- **Hardware.** Os números de RAM da wiki não foram medidos, nem a velocidade num aparelho pequeno como um Raspberry Pi.
+- As configurações têm um botão de backup e há um backup diário, mas a wiki diz que o backup interno fica no volume de dados: copie-o para fora.
+- Abre no navegador e pode ir para a tela inicial (a câmera exige HTTPS); o app de quiosque Android é pensado para tablets na parede. O site e o README não têm link para App Store ou Google Play.
+- O README cita italiano, inglês, alemão, francês, espanhol e chinês; não há português. Um link como ?lang=es abre o idioma, e novos idiomas são criados traduzindo translations/en.json.
+- Que modelo local o EverShelf pode usar para fotos?
+- Um que aceite imagens. O arquivo de exemplo usa llama3.2 por padrão, que o Ollama lista só com texto; defina LLAMA_MODEL com um modelo de visão como llama3.2-vision (11B, cerca de 7,8 GB no Ollama) e confira se sua máquina consegue rodá-lo.
+- O EverShelf é uma forma gratuita e ativamente mantida de controlar despensa, validades e compras num servidor seu, com IA opcional. Em contrapartida, exige Docker e um arquivo .env editado à mão, a IA é o Gemini a menos que você mude, fotos em modo local pedem um modelo de visão, o projeto tem menos
+- [Site do EverShelf](https://evershelf.site): recursos, perguntas frequentes e declaração de privacidade, conferido em 19 de dezembro de 2026.
+- [EverShelf no GitHub](https://github.com/dadaloop82/EverShelf): README, changelog, releases, configuração de exemplo, política de segurança e código-fonte, conferidos em 19 de dezembro de 2026.
+- [Wiki no repositório do EverShelf](https://github.com/dadaloop82/EverShelf/tree/main/docs/wiki): recursos, instalação e provedores de IA, conferida em 19 de dezembro de 2026.
+- [README do quiosque Android](https://github.com/dadaloop82/EverShelf/blob/main/evershelf-kiosk/README.md): versão mínima do Android e download, conferido em 19 de dezembro de 2026.
+- Biblioteca do Ollama, [llama3.2](https://ollama.com/library/llama3.2) e [llama3.2-vision](https://ollama.com/library/llama3.2-vision): tipos de entrada aceitos, conferidos em 19 de dezembro de 2026.
+- EverShelf مدير مخزون مطبخ مجاني مفتوح المصدر تستضيفه بنفسك، مع مسح الرموز الشريطية وتتبع تواريخ الانتهاء وقوائم التسوق؛ ميزات الذكاء الاصطناعي اختيارية وتعمل عبر Gemini أو OpenAI أو خادم Llama خاص بك. وهو ليس تطبيق دردشة ولا تطبيق LLM. تستند هذه المراجعة إلى الموقع ومستودع GitHub والويكي وملفات الإع
+- **EverShelf 2.3.5 (16 ديسمبر 2026) مدير مؤن مجاني برخصة MIT تستضيفه بنفسك، والذكاء الاصطناعي اختياري. مع خادم Llama محلي تحتاج ميزات الصور إلى نموذج يدعم الرؤية: النموذج الافتراضي llama3.2 نصي فقط.** لم نختبره.
+- المخزون نعم، بحسب المشروع: فهو في قاعدة SQLite على خادمك. أما الذكاء الاصطناعي فمنفصل: مع Gemini أو OpenAI تذهب الطلبات إلى هاتين الشركتين. خيار Llama وحده يشير إلى خادم تديره أنت، وحينها تحتاج ميزات الصور إلى نموذج يدعم الرؤية. لم يفحص PromptQuorum حركة الشبكة.
+- الخادم عبر Docker Compose؛ يعمل التطبيق في أي متصفح ويمكن إضافته إلى الشاشة الرئيسية (يشترط الويكي HTTPS لاستخدام كاميرا الهاتف).
+- ليس تطبيق LLM عامًا: يتعرف الذكاء الاصطناعي على المنتجات ويقرأ تواريخ الانتهاء ويخطط الوجبات ويقترح الوصفات.
+- الصيانة: صدر الإصدار 2.3.5 في 16 ديسمبر 2026، وهو يوم آخر تغيير في المستودع، فلا ينطبق تحذير توقف المشروع؛ بدأ المشروع في مارس 2026.
+- المشغّل: تذكر رخصة MIT اسم Stimpfl Daniel مؤلفًا؛ الشيفرة على GitHub ولها بضعة مساهمين من خارجه.
+- الإعداد: Docker Compose وفق ملف README مع ملف .env يُعدَّل يدويًا؛ ويحتاج الذكاء الاصطناعي إلى مفتاح مزود أو عنوان خادم Llama.
+- التكلفة: مجاني؛ يطلب المشروع تبرعات اختيارية ولا يعرض فئة مدفوعة.
+- عقبة الذكاء المحلي: نموذج Llama الافتراضي llama3.2 نصي فقط، لذا تحتاج ميزات الصور إلى نموذج رؤية.
+- تستند هذه المراجعة إلى موقع المشروع وملف README والويكي وملف الإعداد النموذجي وأجزاء من الشيفرة ونشاط GitHub، كما فُحصت في 19 ديسمبر 2026. لم يثبّت PromptQuorum برنامج EverShelf، لذا لم تُقيَّم دقة المسح ولا جودة الذكاء الاصطناعي ولا السرعة.
+- تذكر رخصة MIT مؤلفًا واحدًا هو Stimpfl Daniel (على GitHub: ‏dadaloop82)، وساهم بضعة آخرين بالشيفرة. أعاد الإصدار 2.0.0 (12 نوفمبر 2026) بناء الإعدادات وأضاف لوحة على شاشة الخمول وخزانة أدوية وجرد المخزون. ويذكر موقع المشروع أن تطبيق iOS من Joshumi في App Store يحمل الاسم نفسه ولا صلة له به.
+- [evershelf-kiosk.apk](https://github.com/dadaloop82/EverShelf/releases/download/kiosk-latest/evershelf-kiosk.apk) (الإصدار 1.7.39، Android 7.0 أو أحدث)
+- [evershelf.site/demo](https://evershelf.site/demo): بيانات تجريبية تُعاد يوميًا؛ التوليد بالذكاء الاصطناعي معطّل في وضع العرض
+- الإصدار المراجَع: 2.3.5، نُشر في 16 ديسمبر 2026 بحسب إصدار GitHub، وهو يوم آخر تغيير في المستودع. يتطلب التثبيت طرفية وDocker وتعديل ملف .env يدويًا، فهو إعداد للمطورين لا تثبيت بنقرة مزدوجة. لملف APK الخاص بكشك Android ترقيم مستقل (1.7.39).
+- **يذكر الويكي 256 ميغابايت من الذاكرة حدًا أدنى و512 أو أكثر مع ميزات الذكاء الاصطناعي؛ وهذا لخادم EverShelf لا لتشغيل نموذج لغوي.**
+- Docker مع Compose أو PHP مع مجلد data/ قابل للكتابة؛ الويكي يذكر 8.2+ و8.0+
+- الويكي: 256 MB حدًا أدنى و512+ مع الذكاء؛ لا رقم للمعالج
+- كاميرا المتصفح (QuaggaJS بحسب الويكي)؛ على الهاتف يشترط HTTPS
+- مفتاح Gemini أو OpenAI، أو خادم متوافق مع OpenAI مثل Ollama؛ الصور تحتاج نموذج رؤية
+- شبكة منزلية موثوقة؛ وللوصول عبر الإنترنت مصادقة خاصة بك (SECURITY.md)
+- هذه البنود من README والويكي وSECURITY.md؛ ولم يقِس PromptQuorum استهلاك الموارد. يحتاج النموذج المحلي ذاكرة أكبر بكثير من خادم EverShelf نفسه.
+- شغّل docker compose up -d وافتح http://localhost:8080 (اضبط HTTPS للمسح من الهاتف)؛ وللتحديث نفّذ docker compose pull ثم docker compose up -d.
+- افتراضيًا ينشئ أول تشغيل رمز وصول؛ وتُقرن الأجهزة الجديدة برمز لمرة واحدة صالح 30 دقيقة، يظهر في الإعدادات ثم النظام ثم الأمان على جهاز مقترن أو في سجل الخادم.
+- **الطبخ.** وصفات خطوة بخطوة بتعليمات منطوقة ومؤقتات ونصائح لتقليل الهدر؛ ومنذ 2.3.0 خطة غداء وعشاء لسبعة أيام مع ملفات لأفراد الأسرة (الحساسية والحمية وما لا يحبونه).
+- **عمليات التكامل.** واجهة REST وخادم MCP وتكامل Home Assistant في مستودع منفصل وبوت Telegram وHealth Bridge مع Fuel Mode وكشك Android مع بوابة لميزان Bluetooth.
+- **خزانة الأدوية والجرد.** يضيف الإصدار 2 خزانة أدوية اختيارية وجرد المخزون وقوائم وتقريرًا شهريًا يمكن طباعته بصيغة PDF.
+- ملف README بالإنجليزية ويقتبس بعض نصوص الواجهة بالإيطالية.
+- **التعرف على المنتجات.** يحدد الذكاء الاصطناعي المنتج من صورة، ويمكن سؤاله عن رموز شريطية لا تجدها عمليات البحث الأخرى (يذكر الملف النموذجي مفتاح Gemini لهذا).
+- **تواريخ الانتهاء.** الرمز الشريطي لا يحمل التاريخ. يقرأ EverShelf صورة الملصق أولًا بمحرك Tesseract المحلي، ولا يسأل مزود الذكاء الاصطناعي إلا إذا لم يجد تاريخًا.
+- **الوصفات والتخطيط والدردشة.** يكتب الذكاء الاصطناعي وصفات وخططًا أسبوعية من المخزون ويوفر دردشة؛ ويقول المشروع إن وصفات الدردشة تُفحص مقابل المخزون الفعلي. ويمكن جلب الوصفات من نسخة Mealie متصلة.
+- **المزودون.** Gemini هو الافتراضي؛ وفي OpenAI يمكن تغيير عنوان الأساس والنموذج؛ وخيار Llama يشمل Ollama وllama.cpp وvLLM. بحسب الشيفرة تُرسل الصور أيضًا إلى خادم Llama، لذا يلزمه نموذج رؤية: يدرج Ollama النموذج الافتراضي [llama3.2](https://ollama.com/library/llama3.2) للنص فقط و[llama3.2-vision](htt
+- **ضبط التكلفة.** يحدد الملف النموذجي سقفًا يوميًا قدره 40 استدعاء تصنيف من Gemini ويمكنه تقدير تكلفة الرموز.
+- هذه النقاط من ملفات المشروع وشيفرته. لم يشغّل PromptQuorum برنامج EverShelf ولا أي نموذج محلي معه.
+- الطلبات الخارجية المذكورة في المصادر: مزود الذكاء الاصطناعي المختار (Gemini أو OpenAI ما لم تستخدم خيار Llama)، وOpen Food Facts للرموز الشريطية، وOpen Prices لتقدير الأسعار، وخدمة طقس، وخدمات اختيارية مثل Bring! وntfy وTelegram والنسخ إلى Google Drive ورابط تبرع عبر PayPal. وبحسب الشيفرة قد يحمّل ا
+- هذه تصريحات المشروع مع قراءة لأجزاء من الشيفرة، وليست نتائج تدقيق. لم يفحص PromptQuorum حركة الشبكة.
+- **جودة الذكاء الاصطناعي.** لم يُختبر التعرف على المنتجات ولا قراءة التواريخ ولا الوصفات، مع أي مزود أو نموذج محلي.
+- **النضج.** بدأ المشروع في مارس 2026 وله مؤلف رئيسي واحد وتغير كثيرًا مع 2.0 في نوفمبر 2026؛ ولم يقيّم PromptQuorum استقراره أو أمانه.
+- **وثائق الأمان.** ما زال SECURITY.md يذكر 1.7.x خطًا مدعومًا، مع أن الإصدار الحالي 2.3.5.
+- **العتاد.** لم تُقس أرقام الذاكرة في الويكي، ولم تُفحص السرعة على جهاز صغير مثل Raspberry Pi.
+- في الإعدادات زر للنسخ الاحتياطي ويعمل نسخ يومي، لكن الويكي يذكر أن النسخة المدمجة تبقى داخل وحدة البيانات، فانسخها خارجها بنفسك.
+- يعمل في المتصفح ويمكن إضافته إلى الشاشة الرئيسية (تحتاج الكاميرا إلى HTTPS)؛ وتطبيق الكشك على Android مخصص للأجهزة اللوحية المثبتة على الحائط. لا يربط الموقع ولا README بمتجر App Store أو Google Play.
+- يذكر README الإيطالية والإنجليزية والألمانية والفرنسية والإسبانية والصينية، ولا توجد واجهة عربية. رابط مثل ?lang=de يفتح اللغة المطلوبة، وتضاف اللغات بترجمة translations/en.json.
+- ما النموذج المحلي الذي يمكن أن يستخدمه EverShelf للصور؟
+- نموذج يقبل الصور. الملف النموذجي يعتمد llama3.2 افتراضيًا وOllama يدرجه للنص فقط؛ اضبط LLAMA_MODEL على نموذج رؤية مثل llama3.2-vision (بحجم 11B ونحو 7.8 GB على Ollama) وتأكد من أن جهازك يقدر على تشغيله.
+- EverShelf وسيلة مجانية يجري تطويرها بنشاط لتتبع المؤن وتواريخ الانتهاء والتسوق على خادم تتحكم فيه، مع ذكاء اصطناعي اختياري. في المقابل يتطلب Docker وتعديل ملف .env، والذكاء هو Gemini ما لم تغيّره، وميزات الصور المحلية تحتاج نموذج رؤية، وعمر المشروع أقل من عام، ولم يختبر PromptQuorum الذكاء الاصطناعي
+- [موقع EverShelf](https://evershelf.site): الميزات والأسئلة الشائعة وبيان الخصوصية، فُحص في 19 ديسمبر 2026.
+- [EverShelf على GitHub](https://github.com/dadaloop82/EverShelf): ملف README وسجل التغييرات والإصدارات والإعداد النموذجي وسياسة الأمان والشيفرة، فُحصت في 19 ديسمبر 2026.
+- [صفحات الويكي في المستودع](https://github.com/dadaloop82/EverShelf/tree/main/docs/wiki): الميزات والتثبيت ومزودو الذكاء الاصطناعي، فُحصت في 19 ديسمبر 2026.
+- [ملف README لكشك Android](https://github.com/dadaloop82/EverShelf/blob/main/evershelf-kiosk/README.md): الحد الأدنى لإصدار Android والتنزيل، فُحص في 19 ديسمبر 2026.
+- مكتبة Ollama‏، [llama3.2](https://ollama.com/library/llama3.2) و[llama3.2-vision](https://ollama.com/library/llama3.2-vision): أنواع المدخلات المقبولة، فُحصت في 19 ديسمبر 2026.
+- EverShelf 是一款免费开源、需自行托管的食品库存管理工具，支持条码扫描、保质期追踪和购物清单；AI 功能为可选项，可使用 Gemini、OpenAI 或你自己的 Llama 服务器。它不是聊天或 LLM 应用。本评测依据其官网、GitHub 仓库、Wiki、配置文件及部分源代码，核查日期为 2026年12月19日。
+- **EverShelf 2.3.5（2026年12月16日发布）是一款免费、MIT 许可、自行托管的食品库存管理工具，AI 为可选项。使用本地 Llama 服务器时，拍照功能需要视觉模型：默认的 llama3.2 只支持文本。** 本文未做实机测试。
+- 库存数据按项目说明保存在你服务器的 SQLite 数据库中。AI 则另当别论：使用 Gemini 或 OpenAI 时，请求会发送给这些公司。只有 Llama 选项指向你自己运行的服务器，这时拍照功能需要支持视觉的模型。PromptQuorum 未检查网络流量。
+- 服务器用 Docker Compose 搭建；任何浏览器都能打开，并可添加到主屏幕（Wiki 要求使用 HTTPS 才能调用手机摄像头）。
+- 并非通用 LLM 应用：AI 用于识别商品、读取保质期、安排餐食和推荐菜谱。
+- 维护情况：2.3.5 版于 2026年12月16日发布，仓库最后一次改动也在同一天，因此不适用停更警告；项目始于 2026年3月。
+- 运营者：MIT 许可证署名作者为 Stimpfl Daniel；代码托管在 GitHub，另有少数外部贡献者。
+- 本地 AI 的坑：示例文件默认的 Llama 模型 llama3.2 只支持文本，拍照功能需要视觉模型。
+- 本评测依据项目官网、README、Wiki、示例配置、部分源代码和 GitHub 活动，核查日期为 2026年12月19日。PromptQuorum 未安装 EverShelf，因此未评估扫描准确度、AI 质量和速度。
+- MIT 许可证署名的作者是 Stimpfl Daniel（GitHub：dadaloop82），另有几人贡献过代码。2.0.0 版（2026年11月12日）重做了设置界面，并新增待机画面仪表板、家庭药箱和库存盘点。项目官网称，App Store 中 Joshumi 的同名 iOS 应用与本项目无关。
+- [evershelf-kiosk.apk](https://github.com/dadaloop82/EverShelf/releases/download/kiosk-latest/evershelf-kiosk.apk)（版本 1.7.39，Android 7.0 及以上）
+- [evershelf.site/demo](https://evershelf.site/demo)：示例数据，每天重置；演示模式下关闭 AI 生成
+- 评测版本：2.3.5，GitHub 发布页显示发布于 2026年12月16日，与仓库最后改动同日。安装需要终端、Docker 和手动编辑 .env 文件，属于面向开发者的部署方式，而非双击安装。Android 看板 APK 使用独立版本号（1.7.39）。
+- **Wiki 给出的内存下限为 256 MB，使用 AI 功能时建议 512 MB 以上；这是 EverShelf 服务器本身的需求，不含运行语言模型。**
+- Docker 与 Compose，或 PHP 加可写的 data/ 目录；Wiki 两处分别写 8.2+ 和 8.0+
+- Wiki：最低 256 MB，用 AI 时 512 MB 以上；未给 CPU 要求
+- 浏览器摄像头（Wiki 称使用 QuaggaJS）；手机端需 HTTPS
+- Gemini 或 OpenAI 密钥，或 Ollama 等 OpenAI 兼容服务器；拍照需视觉模型
+- 面向可信的家庭网络；公网访问需自行加认证层（SECURITY.md）
+- 以上内容来自 README、Wiki 和 SECURITY.md；PromptQuorum 未测量资源占用。本地模型所需内存远多于 EverShelf 服务器本身。
+- 运行 docker compose up -d 并打开 http://localhost:8080（用手机扫码需配置 HTTPS）；日后更新依次运行 docker compose pull 和 docker compose up -d。
+- 默认情况下首次启动会生成访问令牌；新设备用 30 分钟内有效的一次性配对码配对，可在已配对设备的“设置、系统、安全”中或服务器日志里查看。
+- **烹饪。** 带语音朗读的分步菜谱、计时器和减少浪费的提示；自 2.3.0 起提供七天午晚餐计划，可为家庭成员设置过敏、饮食方式和不爱吃的食材。
+- **集成。** REST API、MCP 服务器、独立仓库中的 Home Assistant 集成、Telegram 机器人、带 Fuel Mode 的 Health Bridge，以及带蓝牙秤网关的 Android 看板应用。
+- **药箱与盘点。** 2.x 版新增可选的家庭药箱、库存盘点、清单以及可打印为 PDF 的月度报告。
+- README 为英文，其中部分界面文字以意大利语引用。
+- **商品识别。** AI 根据照片识别商品，其他查询找不到的条码也可询问 AI（示例文件为此提到了 Gemini 密钥）。
+- **保质期读取。** 条码里不含日期。EverShelf 先用本地 Tesseract OCR 读取标签照片，只有找不到日期时才询问 AI 服务商。
+- **菜谱、计划与聊天。** AI 根据库存生成菜谱和周计划并提供聊天；项目称聊天给出的菜谱会对照实时库存核对。菜谱也可来自已连接的 Mealie 实例。
+- **服务商。** 默认使用 Gemini；OpenAI 可更改接口地址和模型；Llama 选项支持 Ollama、llama.cpp 或 vLLM。源代码显示照片同样会发给 Llama 服务器，因此需要视觉模型：Ollama 将默认的 [llama3.2](https://ollama.com/library/llama3.2) 列为仅文本，[llama3.2-vision](https://ollama.com/library/llama3.2-vision) 支持文本和图像。
+- **费用控制。** 示例文件将 Gemini 分类调用上限设为每天 40 次，并可估算 token 费用。
+- 以上内容来自项目文件和源代码。PromptQuorum 未运行 EverShelf，也未用它搭配任何本地模型。
+- 资料中列出的对外请求：所选 AI 服务商（未使用 Llama 选项时为 Gemini 或 OpenAI）、查询条码的 Open Food Facts、估价用的 Open Prices、天气服务，以及可选的 Bring!、ntfy、Telegram、Google Drive 备份和 PayPal 捐赠链接。代码显示，若分类小模型文件未随附，浏览器可能从 Hugging Face 下载。错误报告写入本地脱敏日志，发送到 GitHub 需主动开启。项目称不展示广告，捐赠弹窗只提供“捐赠”或“以后再说”。
+- 以上是项目方声明和对部分代码的阅读，并非审计结果。PromptQuorum 未检查网络流量。
+- **AI 质量。** 商品识别、日期读取和菜谱质量均未测试，无论使用哪家服务商或本地模型。
+- **成熟度。** 项目始于 2026年3月，主要作者一人，2026年11月的 2.0 版改动很大；PromptQuorum 未评估其稳定性和安全性。
+- **安全文档。** SECURITY.md 仍将 1.7.x 列为受支持版本，而当前版本是 2.3.5。
+- **硬件需求。** Wiki 中的内存数字未经实测，在树莓派等小型设备上的速度也未检查。
+- 设置中有备份按钮，并会每日自动备份；但 Wiki 说明内置备份仍保存在数据卷内，请自行复制到别处。
+- 可在浏览器中使用并添加到主屏幕（摄像头需要 HTTPS），Android 看板应用适合挂墙平板。官网和 README 均未链接 App Store 或 Google Play 页面。
+- README 列出意大利语、英语、德语、法语、西班牙语和中文；用 ?lang=zh 这类链接即可打开对应语言，翻译 translations/en.json 可新增语言。
+- 需要能输入图片的模型。示例文件默认 llama3.2，而 Ollama 将其列为仅文本；请把 LLAMA_MODEL 设为 llama3.2-vision（11B，在 Ollama 上约 7.8 GB）等视觉模型，并确认你的机器跑得动。
+- EverShelf 是在自己的服务器上管理食品库存、保质期和购物的免费工具，开发活跃，AI 可选。代价是：需要 Docker 并手动编辑 .env 文件，不改设置时 AI 使用 Gemini，本地拍照功能需要视觉模型，项目不满一年，且 AI 与隐私声明 PromptQuorum 均未测试。它适合已经在自行托管的家庭；想要双击即用的应用或语言模型助手的人应另寻他选。
+- [EverShelf 官网](https://evershelf.site)：功能、常见问题和隐私声明，核查于 2026年12月19日。
+- [EverShelf 的 GitHub 仓库](https://github.com/dadaloop82/EverShelf)：README、更新日志、版本发布、示例配置、安全政策和源代码，核查于 2026年12月19日。
+- [仓库中的 Wiki 页面](https://github.com/dadaloop82/EverShelf/tree/main/docs/wiki)：功能、安装和 AI 服务商，核查于 2026年12月19日。
+- [Android 看板应用 README](https://github.com/dadaloop82/EverShelf/blob/main/evershelf-kiosk/README.md)：最低 Android 版本和下载，核查于 2026年12月19日。
+- Ollama 模型库 [llama3.2](https://ollama.com/library/llama3.2) 与 [llama3.2-vision](https://ollama.com/library/llama3.2-vision)：支持的输入类型，核查于 2026年12月19日。
+- EverShelf는 직접 호스팅하는 무료 오픈 소스 식료품 재고 관리 도구로, 바코드 스캔, 유통기한(소비기한) 추적, 장보기 목록을 제공합니다. AI 기능은 선택 사항이며 Gemini, OpenAI 또는 직접 운영하는 Llama 서버를 사용합니다. 채팅 앱이나 LLM 앱이 아닙니다. 이 리뷰는 2026년 12월 19일에 확인한 공식 사이트, GitHub 저장소, 위키, 설정 파일, 소스 코드 일부를 바탕으로 합니다.
+- **EverShelf 2.3.5(2026년 12월 16일)는 직접 호스팅하는 MIT 라이선스의 무료 식료품 재고 관리 도구이며 AI는 선택입니다. 로컬 Llama 서버에서 사진 기능을 쓰려면 비전 모델이 필요합니다. 기본값 llama3.2는 텍스트 전용입니다.** 직접 테스트하지는 않았습니다.
+- 프로젝트 설명에 따르면 재고 데이터는 사용자 서버의 SQLite 데이터베이스에 저장됩니다. AI는 별개입니다. Gemini나 OpenAI를 쓰면 요청이 해당 회사로 전송됩니다. 직접 운영하는 서버를 가리키는 것은 Llama 옵션뿐이며, 이때 사진 기능에는 비전 모델이 필요합니다. PromptQuorum은 트래픽을 검사하지 않았습니다.
+- 서버는 Docker Compose로 구축합니다. 어느 브라우저에서나 열리고 홈 화면에 추가할 수 있습니다(휴대폰 카메라를 쓰려면 위키는 HTTPS를 요구합니다).
+- 범용 LLM 앱이 아닙니다. AI는 상품 인식, 기한 읽기, 식단 계획, 레시피 제안을 담당합니다.
+- 유지 관리: 2.3.5 버전이 2026년 12월 16일에 출시되었고 저장소의 마지막 변경도 같은 날이어서 개발 중단 경고는 해당하지 않습니다. 프로젝트는 2026년 3월에 시작했습니다.
+- 운영자: MIT 라이선스에 저작자로 Stimpfl Daniel이 적혀 있습니다. 코드는 GitHub에 있으며 외부 기여자도 몇 명 있습니다.
+- 설치: README의 Docker Compose 절차와 직접 수정하는 .env 파일이 필요합니다. AI에는 제공업체 키나 Llama 서버 주소가 필요합니다.
+- 비용: 무료입니다. 선택적 후원을 요청하며 유료 요금제는 없습니다.
+- 로컬 AI의 함정: 예시 파일의 기본 Llama 모델 llama3.2는 텍스트 전용이라 사진 기능에는 비전 모델이 필요합니다.
+- 이 리뷰는 2026년 12월 19일에 확인한 프로젝트 사이트, README, 위키, 예시 설정, 소스 코드 일부, GitHub 활동을 바탕으로 합니다. PromptQuorum은 EverShelf를 설치하지 않았으므로 스캔 정확도, AI 품질, 속도는 평가하지 않았습니다.
+- MIT 라이선스에 적힌 저작자는 Stimpfl Daniel(GitHub: dadaloop82)이며, 다른 몇 명도 코드를 기여했습니다. 2.0.0 버전(2026년 11월 12일)은 설정 화면을 새로 만들고 대기 화면 대시보드, 가정 상비약 관리, 재고 실사를 추가했습니다. 프로젝트 사이트에 따르면 App Store의 Joshumi 동명 iOS 앱은 이 프로젝트와 무관합니다.
+- [evershelf-kiosk.apk](https://github.com/dadaloop82/EverShelf/releases/download/kiosk-latest/evershelf-kiosk.apk) (버전 1.7.39, Android 7.0 이상)
+- [evershelf.site/demo](https://evershelf.site/demo): 예시 데이터이며 매일 초기화됩니다. 데모에서는 AI 생성이 꺼져 있습니다
+- 검토 버전: 2.3.5. GitHub 릴리스 기준 2026년 12월 16일 공개이며 저장소의 마지막 변경과 같은 날입니다. 설치에는 터미널, Docker, .env 파일 직접 수정이 필요해 더블클릭 설치가 아닌 개발자형 구성입니다. Android 키오스크 APK는 별도 버전 번호(1.7.39)를 씁니다.
+- **위키는 최소 RAM 256 MB, AI 기능 사용 시 512 MB 이상을 제시합니다. 이는 EverShelf 서버 기준이며 언어 모델 실행분은 포함하지 않습니다.**
+- Docker와 Compose, 또는 쓰기 가능한 data/ 폴더가 있는 PHP(위키에 8.2+와 8.0+가 혼재)
+- 위키: 최소 256 MB, AI 사용 시 512 MB+; CPU 수치 없음
+- 브라우저 카메라(위키 기준 QuaggaJS); 휴대폰은 HTTPS 필요
+- Gemini·OpenAI 키 또는 Ollama 등 OpenAI 호환 서버; 사진은 비전 모델 필요
+- 신뢰할 수 있는 가정 네트워크용; 외부 접속은 별도 인증(SECURITY.md)
+- 위 내용은 README, 위키, SECURITY.md에 근거하며 PromptQuorum은 자원 사용량을 측정하지 않았습니다. 로컬 모델은 EverShelf 서버 자체보다 훨씬 많은 메모리가 필요합니다.
+- docker compose up -d를 실행하고 http://localhost:8080을 엽니다(휴대폰으로 스캔하려면 HTTPS 설정). 업데이트는 docker compose pull 후 docker compose up -d를 실행합니다.
+- 기본적으로 첫 실행 때 접근 토큰이 생성됩니다. 새 기기는 30분 동안 유효한 일회용 코드로 페어링하며, 코드는 페어링된 기기의 설정, 시스템, 보안 메뉴나 서버 로그에서 확인합니다.
+- **요리.** 음성 안내가 있는 단계별 레시피, 타이머, 음식물 낭비를 줄이는 팁. 2.3.0부터는 알레르기, 식단, 싫어하는 재료를 반영하는 가족 프로필과 7일 점심·저녁 계획을 제공합니다.
+- **연동.** REST API, MCP 서버, 별도 저장소의 Home Assistant 연동, Telegram 봇, Fuel Mode를 지원하는 Health Bridge, 블루투스 저울 게이트웨이를 갖춘 Android 키오스크.
+- **상비약과 재고 실사.** 2.x 버전은 선택형 상비약 관리, 재고 실사, 목록, PDF로 인쇄할 수 있는 월간 보고서를 추가했습니다.
+- README는 영어이며 일부 화면 문구를 이탈리아어 그대로 인용합니다.
+- **상품 인식.** AI가 카메라 사진으로 상품을 식별하며, 다른 검색에서 찾지 못한 바코드도 물어볼 수 있습니다(예시 파일은 이 기능에 Gemini 키를 언급합니다).
+- **기한 읽기.** 바코드에는 날짜가 들어 있지 않습니다. EverShelf는 먼저 라벨 사진을 로컬 Tesseract OCR로 읽고, 날짜를 찾지 못할 때만 AI 제공업체에 요청합니다.
+- **레시피·식단·채팅.** AI가 보유 재료로 레시피와 주간 식단을 만들고 채팅도 제공합니다. 프로젝트에 따르면 채팅 레시피는 실제 재고와 대조합니다. 연결한 Mealie에서 레시피를 가져올 수도 있습니다.
+- **제공업체.** 기본값은 Gemini입니다. OpenAI는 기본 URL과 모델을 바꿀 수 있고, Llama 옵션은 Ollama, llama.cpp, vLLM을 지원합니다. 소스 코드상 사진도 Llama 서버로 전송되므로 비전 모델이 필요합니다. Ollama는 기본값 [llama3.2](https://ollama.com/library/llama3.2)를 텍스트 전용으로, [llama3.2-vision](https://ollama.com/library/llama3.2-vision)를 텍스트·이미지 지원으로 표시합니다.
+- **비용 관리.** 예시 파일은 Gemini 분류 호출을 하루 40회로 제한하며 토큰 비용도 추정할 수 있습니다.
+- 위 항목은 프로젝트 파일과 소스 코드에 근거합니다. PromptQuorum은 EverShelf도, 이를 연결한 로컬 모델도 실행하지 않았습니다.
+- 자료에 나오는 외부 요청은 선택한 AI 제공업체(Llama 옵션이 아니면 Gemini 또는 OpenAI), 바코드 조회용 Open Food Facts, 가격 추정용 Open Prices, 날씨 서비스, 그리고 선택 사항인 Bring!, ntfy, Telegram, Google Drive 백업, PayPal 후원 링크입니다. 코드상 분류용 소형 모델 파일이 포함되지 않은 경우 브라우저가 Hugging Face에서 내려받을 수 있습니다. 오류 보고는 민감 정보를 가린 로컬 로그에 남고 GitHub 전송은 직접 켜야 합니다. 프로젝트는 
+- 이는 프로젝트의 설명과 코드 일부를 읽은 결과이며 감사 결과가 아닙니다. PromptQuorum은 네트워크 트래픽을 검사하지 않았습니다.
+- **AI 품질.** 상품 인식, 기한 읽기, 레시피 품질은 어떤 제공업체나 로컬 모델로도 테스트하지 않았습니다.
+- **성숙도.** 2026년 3월에 시작해 주 저작자가 한 명이며 2026년 11월 2.0에서 크게 바뀌었습니다. 안정성과 보안은 평가하지 않았습니다.
+- **보안 문서.** SECURITY.md는 아직 1.7.x를 지원 버전으로 적고 있지만 현재 버전은 2.3.5입니다.
+- **하드웨어.** 위키의 RAM 수치는 측정하지 않았고, 라즈베리 파이 같은 소형 기기에서의 속도도 확인하지 않았습니다.
+- 설정에 백업 버튼이 있고 매일 백업이 실행됩니다. 다만 위키에 따르면 내장 백업은 데이터 볼륨 안에 남으므로 따로 복사해 두세요.
+- 브라우저에서 열고 홈 화면에 추가할 수 있으며(카메라는 HTTPS 필요), Android 키오스크 앱은 벽걸이 태블릿용입니다. 공식 사이트와 README에는 App Store나 Google Play 링크가 없습니다.
+- README에는 이탈리아어, 영어, 독일어, 프랑스어, 스페인어, 중국어가 있으며 한국어 화면은 없습니다. ?lang=de 같은 링크로 언어를 지정하고, translations/en.json을 번역해 언어를 추가할 수 있습니다.
+- EverShelf 사진 기능에는 어떤 로컬 모델을 쓸 수 있나요?
+- 이미지를 입력받는 모델이어야 합니다. 예시 파일의 기본값 llama3.2는 Ollama에 텍스트 전용으로 올라 있습니다. LLAMA_MODEL을 llama3.2-vision(11B, Ollama 기준 약 7.8 GB) 같은 비전 모델로 바꾸고 내 컴퓨터에서 실행되는지 확인하세요.
+- EverShelf는 식료품 재고, 유통기한, 장보기를 직접 관리하는 서버에서 처리하는 무료 도구로, 개발이 활발하며 AI는 선택입니다. 반면 Docker와 .env 파일 수정이 필요하고, 바꾸지 않으면 AI는 Gemini이며, 로컬 사진 기능에는 비전 모델이 필요합니다. 프로젝트는 1년이 되지 않았고 PromptQuorum은 AI와 개인정보 보호 설명을 테스트하지 않았습니다. 이미 셀프 호스팅을 하는 가정에 맞으며, 더블클릭 앱이나 언어 모델 비서를 원한다면 다른 것을 찾는 편이 낫습니다.
+- [EverShelf 공식 사이트](https://evershelf.site): 기능, FAQ, 개인정보 설명, 2026년 12월 19일 확인.
+- [EverShelf GitHub](https://github.com/dadaloop82/EverShelf): README, 변경 기록, 릴리스, 예시 설정, 보안 정책, 소스 코드, 2026년 12월 19일 확인.
+- [저장소의 위키 문서](https://github.com/dadaloop82/EverShelf/tree/main/docs/wiki): 기능, 설치, AI 제공업체, 2026년 12월 19일 확인.
+- [Android 키오스크 README](https://github.com/dadaloop82/EverShelf/blob/main/evershelf-kiosk/README.md): 최소 Android 버전과 다운로드, 2026년 12월 19일 확인.
+- Ollama 라이브러리 [llama3.2](https://ollama.com/library/llama3.2), [llama3.2-vision](https://ollama.com/library/llama3.2-vision): 지원 입력 형식, 2026년 12월 19일 확인.
