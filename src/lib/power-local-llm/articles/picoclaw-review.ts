@@ -427,7 +427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[PicoClaw releases](https://github.com/sipeed/picoclaw/releases) — version 0.3.1 of 3 July 2026 and its file list.",
           "[PicoClaw documentation](https://docs.picoclaw.io) — chat channels, Android installation and configuration guides.",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — the CVE records named above.",
-          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — report that the command filter can still be bypassed, open when.",
+          "[Pull request 3500](https://github.com/sipeed/picoclaw/pull/3500) — open report that the command filter can still be bypassed.",
           "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — the reload code for approval hooks."
         ]
       },
@@ -519,7 +519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-04-01",
     "theme": "Local AI Agents & Tool Use",
     "heroImage": "/images/picoclaw-review-hero-de.webp",
@@ -915,6 +915,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "Funktioniert PicoClaw ohne Internetverbindung?",
             "a": "Nicht vollständig. Mit Ollama im eigenen Netz bleiben die Modellanfragen lokal, aber Chat-Dienste wie Telegram und die Websuche brauchen das Internet, und die Website nennt eine Verbindung für den Modellzugriff unter den Anforderungen."
+          },
+          {
+            "q": "Wie richte ich PicoClaw mit Ollama ein?",
+            "a": "Führen Sie picoclaw onboard aus und ergänzen Sie in ~/.picoclaw/config.json unter model_list einen Eintrag mit model_name (etwa local-llama), model ollama/llama3.1:8b und api_base http://localhost:11434/v1; tragen Sie denselben model_name als Standardmodell unter agents.defaults ein. Ein API-Schlüssel ist laut README nicht nötig. Läuft Ollama auf einem anderen Rechner, ersetzen Sie localhost durch dessen Adresse und setzen dort OLLAMA_HOST, weil Ollama standardmäßig nur auf 127.0.0.1 lauscht; tun Sie das nur in einem vertrauenswürdigen Netz."
           }
         ]
       },
@@ -934,7 +938,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[PicoClaw-Dokumentation](https://docs.picoclaw.io) — Chat-Kanäle, Android-Installation und Konfigurationsanleitungen.",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — die oben genannten CVE-Einträge.",
           "[Pull Request 3500](https://github.com/sipeed/picoclaw/pull/3500) — Meldung, dass sich der Befehlsfilter weiterhin umgehen lässt, bei der Prüfung am 18. Dezember 2026 offen.",
-          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — der Code zum Neuladen der Freigabe-Hooks."
+          "[agent.go in PicoClaw 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — der Code zum Neuladen der Freigabe-Hooks.",
+          "[PicoClaw-README zu Version 0.3.1](https://github.com/sipeed/picoclaw/blob/v0.3.1/README.md) und [Ollama-FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — Einrichtung mit Ollama und Netzwerkadresse."
         ]
       },
       "relatedReading": {
@@ -1819,7 +1824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-04-01",
     "theme": "Local AI Agents & Tool Use",
     "heroImage": "/images/picoclaw-review-hero-ja.webp",
@@ -2214,6 +2219,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "PicoClawはインターネット接続なしで使えますか？",
             "a": "完全には使えません。自分のネットワーク内のOllamaならモデルへのリクエストはローカルに留まりますが、Telegramなどのチャットサービスやウェブ検索にはインターネットが必要で、公式サイトもモデルへの接続回線を要件に挙げています。"
+          },
+          {
+            "q": "PicoClawをOllamaで使うにはどう設定しますか？",
+            "a": "picoclaw onboardを実行し、~/.picoclaw/config.jsonのmodel_listに、model_name（例：local-llama）、model「ollama/llama3.1:8b」、api_base「http://localhost:11434/v1」の項目を追加します。同じmodel_nameをagents.defaultsの既定モデルに指定します。READMEによれば、APIキーは不要です。Ollamaが別のマシンで動いている場合は、localhostをそのマシンのアドレスに置き換えます。Ollamaは初期設定では127.0.0.1でしか待ち受けないため、そのマシン側でOLLAMA_HOSTも設定してください。この設定は信頼できるネットワーク内に限ってください。"
           }
         ]
       },
@@ -2233,7 +2242,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[PicoClawのドキュメント](https://docs.picoclaw.io) — チャットチャンネル、Androidへのインストール、設定ガイド。",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 上記のCVE項目。",
           "[プルリクエスト3500](https://github.com/sipeed/picoclaw/pull/3500) — コマンドフィルターがまだ回避できるという報告。2026年12月18日の確認時点で未マージ。",
-          "[PicoClaw 0.3.1のagent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 承認フックの再読み込みコード。"
+          "[PicoClaw 0.3.1のagent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 承認フックの再読み込みコード。",
+          "[PicoClaw 0.3.1のREADME](https://github.com/sipeed/picoclaw/blob/v0.3.1/README.md)と[OllamaのFAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — Ollamaでの設定とネットワークアドレス。"
         ]
       },
       "relatedReading": {
@@ -3552,7 +3562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-01",
-    "dateModified": "2026-12-18",
+    "dateModified": "2026-12-19",
     "next_refresh_due": "2027-04-01",
     "theme": "Local AI Agents & Tool Use",
     "heroImage": "/images/picoclaw-review-hero-ko.webp",
@@ -3948,6 +3958,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "q": "PicoClaw는 인터넷 연결 없이 작동하나요?",
             "a": "완전히는 아닙니다. 내 네트워크의 Ollama를 쓰면 모델 요청은 로컬에 남지만, Telegram 같은 채팅 서비스와 웹 검색에는 인터넷이 필요하며, 웹사이트도 모델에 접속하기 위한 연결을 요구 사항으로 적고 있습니다."
+          },
+          {
+            "q": "PicoClaw를 Ollama와 함께 사용하려면 어떻게 설정합니까?",
+            "a": "picoclaw onboard를 실행한 뒤 ~/.picoclaw/config.json의 model_list에 model_name(예: local-llama), model \"ollama/llama3.1:8b\", api_base \"http://localhost:11434/v1\" 항목을 추가합니다. 같은 model_name을 agents.defaults의 기본 모델로 지정합니다. README에 따르면 API 키는 필요하지 않습니다. Ollama가 다른 컴퓨터에서 실행 중이면 localhost를 그 컴퓨터의 주소로 바꿉니다. Ollama는 기본적으로 127.0.0.1에서만 연결을 받으므로 해당 컴퓨터에서 OLLAMA_HOST도 설정해야 하며, 신뢰할 수 있는 네트워크에서만 그렇게 하십시오."
           }
         ]
       },
@@ -3967,7 +3981,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[PicoClaw 문서](https://docs.picoclaw.io) — 채팅 채널, Android 설치, 설정 가이드.",
           "[National Vulnerability Database](https://nvd.nist.gov/vuln/detail/CVE-2026-36045) — 위에서 언급한 CVE 항목.",
           "[풀 리퀘스트 3500](https://github.com/sipeed/picoclaw/pull/3500) — 명령 필터를 여전히 우회할 수 있다는 보고. 2026년 12월 18일 확인 시점에 열려 있음.",
-          "[PicoClaw 0.3.1의 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 승인 훅 다시 불러오기 코드."
+          "[PicoClaw 0.3.1의 agent.go](https://github.com/sipeed/picoclaw/blob/v0.3.1/pkg/agent/agent.go) — 승인 훅 다시 불러오기 코드.",
+          "[PicoClaw 0.3.1 README](https://github.com/sipeed/picoclaw/blob/v0.3.1/README.md)와 [Ollama FAQ](https://github.com/ollama/ollama/blob/main/docs/faq.mdx) — Ollama 설정과 네트워크 주소."
         ]
       },
       "relatedReading": {
