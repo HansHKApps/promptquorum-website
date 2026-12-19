@@ -234,7 +234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Off Grid AI](/power-local-llm/off-grid-ai-review)',
             Platforms: 'iOS, Android, macOS, Windows, Linux',
             'Price / license': 'Freemium / MIT, AGPL (desktop)',
-            'Key difference': 'Open-source and also available on desktop',
+            'Key difference': 'Open-source core (Pro is closed) and also on desktop',
           },
         ],
         note: 'Competitor details change often; confirm each app\'s current price, license and platforms on its own listing.',
@@ -245,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Which languages does the app support?',
-            a: 'The App Store release notes name ten app languages: English, French, German, Spanish, Russian, Brazilian Portuguese, Japanese, Korean, Traditional Chinese and Arabic, the last with a right-to-left interface. The website\'s language menu also lists Simplified Chinese and Hindi, which the store text does not name.',
+            a: 'The App Store description names ten app languages: English, French, German, Spanish, Russian, Brazilian Portuguese, Japanese, Korean, Traditional Chinese and Arabic, the last with a right-to-left interface. The website\'s language menu also lists Simplified Chinese and Hindi, which the store text does not name.',
           },
           {
             q: 'Can it use Apple\'s built-in model?',
@@ -267,7 +267,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'KernelAI is a free, account-free chat app that, by its developer\'s account, runs 53 open models entirely on iPhone, iPad and Android phones, with documents, vision and Shortcuts on top. Against that, it is closed source, comes from a single publisher, grants only a personal, non-commercial licence, and PromptQuorum could not check its quality, its behavior on Android or its network traffic; its store privacy labels list data such as approximate location and search history. It suits curious users who want a large model catalog without an account; readers who want open source can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review), and those who want a Mac version can look at [Locally AI](/power-local-llm/locally-ai-review).',
+        content: 'KernelAI is a free, account-free chat app that, by its developer\'s account, runs 53 open models entirely on iPhone, iPad and Android phones, with documents and vision, plus Shortcuts on iOS. Against that, it is closed source, comes from a single publisher, grants only a personal, non-commercial licence, and PromptQuorum could not check its quality, its behavior on Android or its network traffic; its store privacy labels list data such as approximate location and search history. It suits curious users who want a large model catalog without an account; readers who want open source can compare [PocketPal AI](/power-local-llm/pocketpal-ai-review), and those who want a Mac version can look at [Locally AI](/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -574,7 +574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Off Grid AI](/de/power-local-llm/off-grid-ai-review)',
             Plattformen: 'iOS, Android, macOS, Windows, Linux',
             'Preis / Lizenz': 'Freemium / MIT, AGPL (Desktop)',
-            'Wichtigster Unterschied': 'Quelloffen und auch für den Desktop verfügbar',
+            'Wichtigster Unterschied': 'Quelloffener Kern (Pro nicht offen), auch für Desktop',
           },
         ],
         note: 'Details der Mitbewerber ändern sich häufig; prüfen Sie aktuellen Preis, Lizenz und Plattformen im jeweiligen Eintrag.',
@@ -585,7 +585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Welche Sprachen unterstützt die App?',
-            a: 'Die Versionshinweise im App Store nennen zehn App-Sprachen: Englisch, Französisch, Deutsch, Spanisch, Russisch, brasilianisches Portugiesisch, Japanisch, Koreanisch, traditionelles Chinesisch und Arabisch, Letzteres mit Oberfläche von rechts nach links. Das Sprachmenü der Website führt zusätzlich vereinfachtes Chinesisch und Hindi auf, die der Store-Text nicht nennt.',
+            a: 'Die Beschreibung im App Store nennt zehn App-Sprachen: Englisch, Französisch, Deutsch, Spanisch, Russisch, brasilianisches Portugiesisch, Japanisch, Koreanisch, traditionelles Chinesisch und Arabisch, Letzteres mit Oberfläche von rechts nach links. Das Sprachmenü der Website führt zusätzlich vereinfachtes Chinesisch und Hindi auf, die der Store-Text nicht nennt.',
           },
           {
             q: 'Kann sie Apples integriertes Modell nutzen?',
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Fazit',
-        content: 'KernelAI ist eine kostenlose Chat-App ohne Konto, die nach Darstellung ihres Entwicklers 53 offene Modelle vollständig auf iPhone, iPad und Android-Telefonen ausführt, dazu mit Dokumenten, Vision und Kurzbefehlen. Dagegen spricht: Sie ist nicht quelloffen, stammt von einem einzelnen Herausgeber, gewährt nur eine persönliche, nicht kommerzielle Lizenz, und PromptQuorum konnte weder Qualität noch Verhalten unter Android noch Netzwerkverkehr überprüfen; die Datenschutzangaben in den Stores nennen Daten wie ungefähren Standort und Suchverlauf. Sie passt zu neugierigen Nutzern, die einen großen Modellkatalog ohne Konto wollen; wer offenen Quellcode möchte, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen, und wer eine Mac-Version sucht, [Locally AI](/de/power-local-llm/locally-ai-review).',
+        content: 'KernelAI ist eine kostenlose Chat-App ohne Konto, die nach Darstellung ihres Entwicklers 53 offene Modelle vollständig auf iPhone, iPad und Android-Telefonen ausführt, dazu mit Dokumenten und Vision, unter iOS außerdem mit Kurzbefehlen. Dagegen spricht: Sie ist nicht quelloffen, stammt von einem einzelnen Herausgeber, gewährt nur eine persönliche, nicht kommerzielle Lizenz, und PromptQuorum konnte weder Qualität noch Verhalten unter Android noch Netzwerkverkehr überprüfen; die Datenschutzangaben in den Stores nennen Daten wie ungefähren Standort und Suchverlauf. Sie passt zu neugierigen Nutzern, die einen großen Modellkatalog ohne Konto wollen; wer offenen Quellcode möchte, kann [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) vergleichen, und wer eine Mac-Version sucht, [Locally AI](/de/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -859,7 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Off Grid AI](/es/power-local-llm/off-grid-ai-review)',
             Plataformas: 'iOS, Android, macOS, Windows, Linux',
             'Precio / licencia': 'Freemium / MIT, AGPL (escritorio)',
-            'Diferencia clave': 'De código abierto y disponible también en escritorio',
+            'Diferencia clave': 'Núcleo abierto (Pro cerrado) y también en escritorio',
           },
         ],
         note: 'Los detalles de los competidores cambian a menudo; confirma el precio, la licencia y las plataformas actuales en la ficha de cada app.',
@@ -870,7 +870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Qué idiomas admite la app?',
-            a: 'Las notas de versión de la App Store nombran diez idiomas de la app: inglés, francés, alemán, español, ruso, portugués de Brasil, japonés, coreano, chino tradicional y árabe, este último con interfaz de derecha a izquierda. El menú de idiomas del sitio web añade chino simplificado e hindi, que el texto de la tienda no nombra.',
+            a: 'La descripción de la App Store nombra diez idiomas de la app: inglés, francés, alemán, español, ruso, portugués de Brasil, japonés, coreano, chino tradicional y árabe, este último con interfaz de derecha a izquierda. El menú de idiomas del sitio web añade chino simplificado e hindi, que el texto de la tienda no nombra.',
           },
           {
             q: '¿Puede usar el modelo integrado de Apple?',
@@ -892,7 +892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Veredicto',
-        content: 'KernelAI es una app de chat gratuita y sin cuenta que, según su desarrollador, ejecuta 53 modelos abiertos por completo en iPhone, iPad y teléfonos Android, con documentos, visión y Atajos además. En contra, es de código cerrado, procede de un único editor, solo concede una licencia personal y no comercial, y PromptQuorum no pudo comprobar su calidad, su comportamiento en Android ni su tráfico de red; sus etiquetas de privacidad en las tiendas citan datos como la ubicación aproximada y el historial de búsqueda. Encaja con usuarios curiosos que quieren un gran catálogo de modelos sin cuenta; quien prefiera código abierto puede comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), y quien busque una versión para Mac puede mirar [Locally AI](/es/power-local-llm/locally-ai-review).',
+        content: 'KernelAI es una app de chat gratuita y sin cuenta que, según su desarrollador, ejecuta 53 modelos abiertos por completo en iPhone, iPad y teléfonos Android, con documentos y visión, además de Atajos en iOS. En contra, es de código cerrado, procede de un único editor, solo concede una licencia personal y no comercial, y PromptQuorum no pudo comprobar su calidad, su comportamiento en Android ni su tráfico de red; sus etiquetas de privacidad en las tiendas citan datos como la ubicación aproximada y el historial de búsqueda. Encaja con usuarios curiosos que quieren un gran catálogo de modelos sin cuenta; quien prefiera código abierto puede comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review), y quien busque una versión para Mac puede mirar [Locally AI](/es/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -1150,7 +1150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Application: '[Off Grid AI](/fr/power-local-llm/off-grid-ai-review)',
             Plateformes: 'iOS, Android, macOS, Windows, Linux',
             'Prix / licence': 'Freemium / MIT, AGPL (ordinateur)',
-            'Différence clé': 'Open source et disponible aussi sur ordinateur',
+            'Différence clé': 'Cœur open source (Pro fermé), aussi sur ordinateur',
           },
         ],
         note: 'Les détails des concurrents changent souvent ; vérifiez le prix, la licence et les plateformes actuels sur la fiche de chaque application.',
@@ -1161,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quelles langues l\'application prend-elle en charge ?',
-            a: 'Les notes de version de l\'App Store citent dix langues : anglais, français, allemand, espagnol, russe, portugais du Brésil, japonais, coréen, chinois traditionnel et arabe, ce dernier avec une interface de droite à gauche. Le menu de langues du site ajoute le chinois simplifié et l\'hindi, que le texte de la boutique ne cite pas.',
+            a: 'La description de l\'App Store cite dix langues : anglais, français, allemand, espagnol, russe, portugais du Brésil, japonais, coréen, chinois traditionnel et arabe, ce dernier avec une interface de droite à gauche. Le menu de langues du site ajoute le chinois simplifié et l\'hindi, que le texte de la boutique ne cite pas.',
           },
           {
             q: 'Peut-elle utiliser le modèle intégré d\'Apple ?',
@@ -1183,7 +1183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Verdict',
-        content: 'KernelAI est une application de chat gratuite et sans compte qui, selon son développeur, exécute 53 modèles ouverts entièrement sur iPhone, iPad et téléphones Android, avec documents, vision et Raccourcis en plus. En revanche, elle est à code fermé, vient d\'un éditeur unique, n\'accorde qu\'une licence personnelle et non commerciale, et PromptQuorum n\'a pu vérifier ni sa qualité, ni son comportement sous Android, ni son trafic réseau ; ses fiches de confidentialité citent des données comme la position approximative et l\'historique de recherche. Elle convient aux utilisateurs curieux qui veulent un grand catalogue de modèles sans compte ; qui préfère l\'open source peut comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), et qui cherche une version Mac peut regarder [Locally AI](/fr/power-local-llm/locally-ai-review).',
+        content: 'KernelAI est une application de chat gratuite et sans compte qui, selon son développeur, exécute 53 modèles ouverts entièrement sur iPhone, iPad et téléphones Android, avec documents et vision, plus Raccourcis sur iOS. En revanche, elle est à code fermé, vient d\'un éditeur unique, n\'accorde qu\'une licence personnelle et non commerciale, et PromptQuorum n\'a pu vérifier ni sa qualité, ni son comportement sous Android, ni son trafic réseau ; ses fiches de confidentialité citent des données comme la position approximative et l\'historique de recherche. Elle convient aux utilisateurs curieux qui veulent un grand catalogue de modèles sans compte ; qui préfère l\'open source peut comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review), et qui cherche une version Mac peut regarder [Locally AI](/fr/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -1403,7 +1403,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'アプリ': '[Off Grid AI](/ja/power-local-llm/off-grid-ai-review)',
             '対応環境': 'iOS、Android、macOS、Windows、Linux',
             '価格／ライセンス': 'フリーミアム／MIT, AGPL （デスクトップ）',
-            '主な違い': 'オープンソースで、デスクトップにも対応',
+            '主な違い': 'コアはオープンソース（Proは非公開）で、デスクトップにも対応',
           },
         ],
         note: '競合アプリの情報は変わりやすいため、各アプリの掲載ページで最新の価格・ライセンス・対応環境をご確認ください。',
@@ -1414,7 +1414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '対応言語は？',
-            a: 'App Storeのリリースノートは、英語、フランス語、ドイツ語、スペイン語、ロシア語、ブラジルポルトガル語、日本語、韓国語、繁体字中国語、アラビア語（右から左の表示）の10言語を挙げています。公式サイトの言語メニューには、ストアの記載にない簡体字中国語とヒンディー語もあります。',
+            a: 'App Storeの説明文は、英語、フランス語、ドイツ語、スペイン語、ロシア語、ブラジルポルトガル語、日本語、韓国語、繁体字中国語、アラビア語（右から左の表示）の10言語を挙げています。公式サイトの言語メニューには、ストアの記載にない簡体字中国語とヒンディー語もあります。',
           },
           { q: 'Appleの内蔵モデルは使えますか？', a: 'App Storeの説明によれば、対応するiOS 26端末ではAppleの内蔵オンデバイスモデルがバックグラウンドで回答でき、ダウンロードしたモデルは実行中にKernelAIを開くことがあります。' },
           { q: 'ウェブ検索は有料ですか？', a: 'KernelAI側の料金はありませんが、ご自身のTavilyまたはExaのキーが必要で、App Storeの説明はプロバイダ側の料金がかかる場合があると記しています。' },
@@ -1427,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '結論',
-        content: 'KernelAIは、開発者の説明では53のオープンモデルをiPhone・iPad・Androidの端末内だけで動かす、アカウント不要の無料チャットアプリで、資料の読み取り、画像入力、ショートカット連携も備えます。一方で、クローズドソースで発行元は単独、許諾は個人・非商用に限られ、PromptQuorumは品質、Androidでの挙動、通信内容を確認できていません。ストアのプライバシー表示には、おおよその位置情報や検索履歴などが挙がっています。アカウントなしで多くのモデルを試したい好奇心のある方向けです。オープンソースを望む方は[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、Mac版を探す方は[Locally AI](/ja/power-local-llm/locally-ai-review)も比較してください。',
+        content: 'KernelAIは、開発者の説明では53のオープンモデルをiPhone・iPad・Androidの端末内だけで動かす、アカウント不要の無料チャットアプリで、資料の読み取りと画像入力を備え、iOSではショートカット連携も使えます。一方で、クローズドソースで発行元は単独、許諾は個人・非商用に限られ、PromptQuorumは品質、Androidでの挙動、通信内容を確認できていません。ストアのプライバシー表示には、おおよその位置情報や検索履歴などが挙がっています。アカウントなしで多くのモデルを試したい好奇心のある方向けです。オープンソースを望む方は[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)、Mac版を探す方は[Locally AI](/ja/power-local-llm/locally-ai-review)も比較してください。',
       },
       sources: {
         id: 'sources',
@@ -1682,7 +1682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             App: '[Off Grid AI](/pt/power-local-llm/off-grid-ai-review)',
             Plataformas: 'iOS, Android, macOS, Windows, Linux',
             'Preço / licença': 'Freemium / MIT, AGPL (desktop)',
-            'Diferença principal': 'Código aberto e também disponível no desktop',
+            'Diferença principal': 'Núcleo aberto (Pro fechado) e também no desktop',
           },
         ],
         note: 'Os detalhes dos concorrentes mudam com frequência; confirme preço, licença e plataformas atuais na página de cada app.',
@@ -1693,7 +1693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Quais idiomas o app suporta?',
-            a: 'As notas de versão da App Store citam dez idiomas do app: inglês, francês, alemão, espanhol, russo, português do Brasil, japonês, coreano, chinês tradicional e árabe, este último com interface da direita para a esquerda. O menu de idiomas do site acrescenta chinês simplificado e híndi, que o texto da loja não cita.',
+            a: 'A descrição na App Store cita dez idiomas do app: inglês, francês, alemão, espanhol, russo, português do Brasil, japonês, coreano, chinês tradicional e árabe, este último com interface da direita para a esquerda. O menu de idiomas do site acrescenta chinês simplificado e híndi, que o texto da loja não cita.',
           },
           {
             q: 'Ele pode usar o modelo integrado da Apple?',
@@ -1715,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'Veredito',
-        content: 'O KernelAI é um app de chat gratuito e sem conta que, segundo o desenvolvedor, executa 53 modelos abertos inteiramente em iPhone, iPad e celulares Android, com documentos, visão e Atalhos de quebra. Em contrapartida, é de código fechado, vem de um único publicador, concede apenas uma licença pessoal e não comercial, e a PromptQuorum não conseguiu verificar sua qualidade, seu comportamento no Android nem seu tráfego de rede; os rótulos de privacidade nas lojas citam dados como localização aproximada e histórico de busca. Serve a usuários curiosos que querem um grande catálogo de modelos sem conta; quem prefere código aberto pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), e quem busca uma versão para Mac pode ver o [Locally AI](/pt/power-local-llm/locally-ai-review).',
+        content: 'O KernelAI é um app de chat gratuito e sem conta que, segundo o desenvolvedor, executa 53 modelos abertos inteiramente em iPhone, iPad e celulares Android, com documentos e visão, além de Atalhos no iOS. Em contrapartida, é de código fechado, vem de um único publicador, concede apenas uma licença pessoal e não comercial, e a PromptQuorum não conseguiu verificar sua qualidade, seu comportamento no Android nem seu tráfego de rede; os rótulos de privacidade nas lojas citam dados como localização aproximada e histórico de busca. Serve a usuários curiosos que querem um grande catálogo de modelos sem conta; quem prefere código aberto pode comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review), e quem busca uma versão para Mac pode ver o [Locally AI](/pt/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -1959,7 +1959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'التطبيق': '[Off Grid AI](/ar/power-local-llm/off-grid-ai-review)',
             'المنصات': 'iOS وAndroid وmacOS وWindows وLinux',
             'السعر / الترخيص': 'فريميوم / MIT, AGPL (سطح المكتب)',
-            'الفرق الأهم': 'مفتوح المصدر ومتاح أيضًا على سطح المكتب',
+            'الفرق الأهم': 'نواة مفتوحة المصدر (Pro مغلق) ومتاح على سطح المكتب',
           },
         ],
         note: 'تتغير تفاصيل المنافسين كثيرًا؛ تأكد من السعر والترخيص والمنصات الحالية في صفحة كل تطبيق.',
@@ -1970,7 +1970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'ما اللغات التي يدعمها التطبيق؟',
-            a: 'تذكر ملاحظات الإصدار في App Store عشر لغات للتطبيق: الإنجليزية والفرنسية والألمانية والإسبانية والروسية والبرتغالية البرازيلية واليابانية والكورية والصينية التقليدية والعربية، وهذه الأخيرة بواجهة من اليمين إلى اليسار. وتضيف قائمة اللغات في الموقع الصينية المبسّطة والهندية اللتين لا يذكرهما نص المتجر.',
+            a: 'يذكر وصف App Store عشر لغات للتطبيق: الإنجليزية والفرنسية والألمانية والإسبانية والروسية والبرتغالية البرازيلية واليابانية والكورية والصينية التقليدية والعربية، وهذه الأخيرة بواجهة من اليمين إلى اليسار. وتضيف قائمة اللغات في الموقع الصينية المبسّطة والهندية اللتين لا يذكرهما نص المتجر.',
           },
           {
             q: 'هل يستطيع استخدام نموذج Apple المدمج؟',
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: 'الخلاصة',
-        content: 'KernelAI تطبيق دردشة مجاني بلا حساب يشغّل، بحسب مطوّره، 53 نموذجًا مفتوحًا بالكامل على iPhone وiPad وهواتف Android، مع المستندات والرؤية و«الاختصارات». في المقابل هو مغلق المصدر، ومن ناشر واحد، ويمنح ترخيصًا شخصيًا غير تجاري فقط، ولم تستطع PromptQuorum التحقق من جودته أو من سلوكه على Android أو من حركة شبكته؛ وتذكر بطاقات الخصوصية في المتجرين بيانات مثل الموقع التقريبي وسجل البحث. يناسب المستخدمين الفضوليين الذين يريدون كتالوجًا كبيرًا من النماذج بلا حساب؛ ومن يفضّل المصدر المفتوح يمكنه مقارنة [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)، ومن يريد نسخة Mac يمكنه الاطلاع على [Locally AI](/ar/power-local-llm/locally-ai-review).',
+        content: 'KernelAI تطبيق دردشة مجاني بلا حساب يشغّل، بحسب مطوّره، 53 نموذجًا مفتوحًا بالكامل على iPhone وiPad وهواتف Android، مع المستندات والرؤية، إضافة إلى «الاختصارات» على iOS. في المقابل هو مغلق المصدر، ومن ناشر واحد، ويمنح ترخيصًا شخصيًا غير تجاري فقط، ولم تستطع PromptQuorum التحقق من جودته أو من سلوكه على Android أو من حركة شبكته؛ وتذكر بطاقات الخصوصية في المتجرين بيانات مثل الموقع التقريبي وسجل البحث. يناسب المستخدمين الفضوليين الذين يريدون كتالوجًا كبيرًا من النماذج بلا حساب؛ ومن يفضّل المصدر المفتوح يمكنه مقارنة [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)، ومن يريد نسخة Mac يمكنه الاطلاع على [Locally AI](/ar/power-local-llm/locally-ai-review).',
       },
       sources: {
         id: 'sources',
@@ -2203,7 +2203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '应用': '[Locally AI](/zh/power-local-llm/locally-ai-review)', '平台': 'iPhone、iPad、Mac', '价格 / 许可': '免费 / 闭源', '主要区别': '通过 MLX 在 Apple 设备上运行开放模型；无 Android 版' },
           { '应用': '[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)', '平台': 'iOS、Android', '价格 / 许可': '免费 / MIT', '主要区别': '开源客户端，有公开仓库，覆盖两大手机平台' },
           { '应用': '[Private LLM](/zh/power-local-llm/private-llm-review)', '平台': 'iPhone、iPad、Mac', '价格 / 许可': '付费 / 闭源', '主要区别': '面向 Apple 设备的付费应用，而非免费应用' },
-          { '应用': '[Off Grid AI](/zh/power-local-llm/off-grid-ai-review)', '平台': 'iOS、Android、macOS、Windows、Linux', '价格 / 许可': '免费增值 / MIT, AGPL （桌面版）', '主要区别': '开源，并提供桌面版' },
+          { '应用': '[Off Grid AI](/zh/power-local-llm/off-grid-ai-review)', '平台': 'iOS、Android、macOS、Windows、Linux', '价格 / 许可': '免费增值 / MIT, AGPL （桌面版）', '主要区别': '核心开源（Pro 闭源），并提供桌面版' },
         ],
         note: '竞品信息经常变化；请在各应用自己的页面确认当前价格、许可和平台。',
       },
@@ -2211,7 +2211,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '应用支持哪些语言？', a: 'App Store 更新说明列出十种应用语言：英语、法语、德语、西班牙语、俄语、巴西葡萄牙语、日语、韩语、繁体中文和阿拉伯语（界面从右向左）。官网的语言菜单还包含简体中文和印地语，商店文字中没有提到。' },
+          { q: '应用支持哪些语言？', a: 'App Store 应用说明列出十种应用语言：英语、法语、德语、西班牙语、俄语、巴西葡萄牙语、日语、韩语、繁体中文和阿拉伯语（界面从右向左）。官网的语言菜单还包含简体中文和印地语，商店文字中没有提到。' },
           { q: '它能使用 Apple 内置模型吗？', a: 'App Store 说明称，在受支持的 iOS 26 设备上，Apple 内置的设备端模型可在后台作答，而下载的模型运行时可能会打开 KernelAI。' },
           { q: '网页搜索要花钱吗？', a: 'KernelAI 本身不收费，但你必须提供自己的 Tavily 或 Exa 密钥，App Store 说明提示服务商可能收取费用。' },
           { q: '删除应用后我的数据会怎样？', a: '政策称对话和模型存放在应用存储中，删除应用即移除它保存的内容，开发者没有需要删除的服务器端副本。' },
@@ -2223,7 +2223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '结论',
-        content: 'KernelAI 是一款免费、无需账号的聊天应用，据开发者称可在 iPhone、iPad 和 Android 手机上完全本地运行 53 个开放模型，并提供文档、视觉和快捷指令支持。但它闭源、发布者为单一主体、仅授予个人非商业许可，而且 PromptQuorum 无法核实其质量、在 Android 上的表现和网络流量；应用商店的隐私标签列有大致位置和搜索记录等数据。它适合想不注册账号就体验大量模型的好奇用户；偏好开源的读者可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)，需要 Mac 版本的读者可看看 [Locally AI](/zh/power-local-llm/locally-ai-review)。',
+        content: 'KernelAI 是一款免费、无需账号的聊天应用，据开发者称可在 iPhone、iPad 和 Android 手机上完全本地运行 53 个开放模型，并支持文档和视觉功能，iOS 上还支持快捷指令。但它闭源、发布者为单一主体、仅授予个人非商业许可，而且 PromptQuorum 无法核实其质量、在 Android 上的表现和网络流量；应用商店的隐私标签列有大致位置和搜索记录等数据。它适合想不注册账号就体验大量模型的好奇用户；偏好开源的读者可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)，需要 Mac 版本的读者可看看 [Locally AI](/zh/power-local-llm/locally-ai-review)。',
       },
       sources: {
         id: 'sources',
@@ -2450,7 +2450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '앱': '[Off Grid AI](/ko/power-local-llm/off-grid-ai-review)',
             '플랫폼': 'iOS, Android, macOS, Windows, Linux',
             '가격 / 라이선스': '프리미엄 / MIT, AGPL (데스크톱)',
-            '주요 차이': '오픈 소스이며 데스크톱에서도 사용 가능',
+            '주요 차이': '코어는 오픈 소스(Pro는 비공개)이며 데스크톱 지원',
           },
         ],
         note: '경쟁 앱 정보는 자주 바뀌므로 각 앱의 스토어 페이지에서 현재 가격, 라이선스, 플랫폼을 확인하세요.',
@@ -2461,7 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '어떤 언어를 지원합니까?',
-            a: 'App Store 릴리스 노트는 영어, 프랑스어, 독일어, 스페인어, 러시아어, 브라질 포르투갈어, 일본어, 한국어, 번체 중국어, 아랍어(오른쪽에서 왼쪽 인터페이스)의 10개 앱 언어를 명시합니다. 웹사이트의 언어 메뉴에는 스토어 문구에 없는 간체 중국어와 힌디어도 있습니다.',
+            a: 'App Store 설명은 영어, 프랑스어, 독일어, 스페인어, 러시아어, 브라질 포르투갈어, 일본어, 한국어, 번체 중국어, 아랍어(오른쪽에서 왼쪽 인터페이스)의 10개 앱 언어를 명시합니다. 웹사이트의 언어 메뉴에는 스토어 문구에 없는 간체 중국어와 힌디어도 있습니다.',
           },
           { q: 'Apple 내장 모델을 쓸 수 있습니까?', a: 'App Store 설명에 따르면 지원되는 iOS 26 기기에서는 Apple의 내장 온디바이스 모델이 백그라운드에서 답할 수 있고, 내려받은 모델은 실행되는 동안 KernelAI를 열 수 있습니다.' },
           { q: '웹 검색은 비용이 듭니까?', a: 'KernelAI는 요금을 받지 않지만 본인의 Tavily 또는 Exa 키가 필요하며, App Store 설명은 제공사 요금이 부과될 수 있다고 안내합니다.' },
@@ -2474,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       verdict: {
         id: 'verdict',
         title: '결론',
-        content: 'KernelAI는 개발자의 설명에 따르면 오픈 모델 53개를 iPhone·iPad·Android 휴대폰에서 전부 로컬로 실행하는 계정 불필요 무료 채팅 앱이며, 문서·비전·단축어도 지원합니다. 반면 비공개 소스이고 게시자가 단일 주체이며 개인·비상업적 사용만 허용하고, PromptQuorum은 품질, Android에서의 동작, 네트워크 트래픽을 확인하지 못했습니다. 스토어의 개인정보 표시에는 대략적인 위치와 검색 기록 같은 데이터가 올라 있습니다. 계정 없이 많은 모델을 써 보고 싶은 호기심 많은 사용자에게 어울리며, 오픈 소스를 원하면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), Mac 버전을 찾는다면 [Locally AI](/ko/power-local-llm/locally-ai-review)를 비교해 보세요.',
+        content: 'KernelAI는 개발자의 설명에 따르면 오픈 모델 53개를 iPhone·iPad·Android 휴대폰에서 전부 로컬로 실행하는 계정 불필요 무료 채팅 앱이며, 문서·비전을 지원하며, iOS에서는 단축어도 지원합니다. 반면 비공개 소스이고 게시자가 단일 주체이며 개인·비상업적 사용만 허용하고, PromptQuorum은 품질, Android에서의 동작, 네트워크 트래픽을 확인하지 못했습니다. 스토어의 개인정보 표시에는 대략적인 위치와 검색 기록 같은 데이터가 올라 있습니다. 계정 없이 많은 모델을 써 보고 싶은 호기심 많은 사용자에게 어울리며, 오픈 소스를 원하면 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review), Mac 버전을 찾는다면 [Locally AI](/ko/power-local-llm/locally-ai-review)를 비교해 보세요.',
       },
       sources: {
         id: 'sources',
