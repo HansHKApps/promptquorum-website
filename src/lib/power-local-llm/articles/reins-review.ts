@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/reins-review-hero-en.webp",
     "title": "Reins Review: iPhone Chat App for Ollama and LM Studio",
-    "seoTitle": "Reins Review: Ollama and LM Studio Chat App for iPhone",
+    "seoTitle": "Reins iOS Review: Ollama and LM Studio Chat App for iPhone",
     "intro": "Reins is a chat app for iPhone and iPad by the independent developer İbrahim Çetin that connects to your own Ollama, LM Studio or OpenAI-compatible server and, since version 2.3, can also run MLX models on the device. It is free to download, with paid Reins Pro plans. This review is based on the [App Store listing](https://apps.apple.com/app/id6739738501), the maker's [website](https://getreins.app), its privacy policy and its GitHub repository, checked on 19 December 2026; PromptQuorum has not tested the app hands-on.",
     "metaDescription": "Reins review: the iOS app for your Ollama or LM Studio server that also runs MLX models on iPhone and iPad. Free, with Pro plans; not tested.",
     "twitterDescription": "Reins review: a chat client for a self-hosted Ollama or LM Studio setup, with on-device MLX models since v2.3. Free with Pro plans; what the sources confirm and what they do not.",
