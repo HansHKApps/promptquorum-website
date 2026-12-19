@@ -303,7 +303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-rights',
         title: 'Voice Cloning, Consent and Model Licenses',
         content: [
-          '**Cloning needs only a reference recording, and the README and documentation pages we read describe no check that the voice belongs to the user, so consent is your responsibility.** The maker\'s community terms forbid sharing a real person\'s voice without consent, including clones of public figures, actors and singers, and impersonation; those terms govern the community, not private use of the app.',
+          '**Cloning needs a reference recording, and the README and documentation pages we read describe no check that the voice belongs to the user, so consent is your responsibility.** The maker\'s community terms forbid sharing a real person\'s voice without consent, including clones of public figures, actors and singers, and impersonation; those terms govern the community, not private use of the app.',
         ],
         items: [
           '**Consent and law.** Whether cloning a voice is lawful depends on the person, the purpose and the country; this review is not legal advice, and PromptQuorum has not assessed any jurisdiction.',
@@ -791,7 +791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-rights',
         title: 'Stimmklonen, Einwilligung und Modelllizenzen',
         content: [
-          '**Zum Klonen genügt eine Referenzaufnahme, und README sowie die gelesenen Dokumentationsseiten beschreiben keine Prüfung, ob die Stimme dem Nutzer gehört; die Einwilligung liegt daher in Ihrer Verantwortung.** Die Community-Bedingungen des Herstellers verbieten das Teilen der Stimme einer realen Person ohne deren Einwilligung, einschließlich Klonen von Personen des öffentlichen Lebens, Schauspielern und Sängern, sowie Identitätstäuschung; diese Bedingungen gelten für die Community, nicht für die private Nutzung der App.',
+          '**Zum Klonen braucht es eine Referenzaufnahme, und README sowie die gelesenen Dokumentationsseiten beschreiben keine Prüfung, ob die Stimme dem Nutzer gehört; die Einwilligung liegt daher in Ihrer Verantwortung.** Die Community-Bedingungen des Herstellers verbieten das Teilen der Stimme einer realen Person ohne deren Einwilligung, einschließlich Klonen von Personen des öffentlichen Lebens, Schauspielern und Sängern, sowie Identitätstäuschung; diese Bedingungen gelten für die Community, nicht für die private Nutzung der App.',
         ],
         items: [
           '**Einwilligung und Recht.** Ob das Klonen einer Stimme zulässig ist, hängt von der Person, dem Zweck und dem Land ab; diese Rezension ist keine Rechtsberatung, und PromptQuorum hat keine Rechtsordnung geprüft.',
@@ -1207,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-rights',
         title: 'Clonación de voz, consentimiento y licencias de modelos',
         content: [
-          '**Clonar solo requiere una grabación de referencia, y el README y las páginas de documentación que leímos no describen ninguna comprobación de que la voz pertenezca al usuario, así que el consentimiento es responsabilidad tuya.** Los términos de la comunidad del creador prohíben compartir la voz de una persona real sin su consentimiento, incluidos clones de personajes públicos, actores y cantantes, así como la suplantación; esos términos rigen la comunidad, no el uso privado de la app.',
+          '**Clonar requiere una grabación de referencia, y el README y las páginas de documentación que leímos no describen ninguna comprobación de que la voz pertenezca al usuario, así que el consentimiento es responsabilidad tuya.** Los términos de la comunidad del creador prohíben compartir la voz de una persona real sin su consentimiento, incluidos clones de personajes públicos, actores y cantantes, así como la suplantación; esos términos rigen la comunidad, no el uso privado de la app.',
         ],
         items: [
           '**Consentimiento y ley.** Que clonar una voz sea lícito depende de la persona, de la finalidad y del país; esta reseña no es asesoramiento jurídico y PromptQuorum no ha evaluado ninguna jurisdicción.',
@@ -1623,7 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-rights',
         title: 'Clonage vocal, consentement et licences des modèles',
         content: [
-          '**Le clonage ne demande qu’un enregistrement de référence, et le README et les pages de documentation lues ne décrivent aucune vérification que la voix appartient à l’utilisateur ; le consentement relève donc de votre responsabilité.** Les conditions de la communauté de l’auteur interdisent de partager la voix d’une personne réelle sans son consentement, y compris des clones de personnalités publiques, d’acteurs et de chanteurs, ainsi que l’usurpation d’identité ; ces conditions régissent la communauté, pas l’usage privé de l’application.',
+          '**Le clonage demande un enregistrement de référence, et le README et les pages de documentation lues ne décrivent aucune vérification que la voix appartient à l’utilisateur ; le consentement relève donc de votre responsabilité.** Les conditions de la communauté de l’auteur interdisent de partager la voix d’une personne réelle sans son consentement, y compris des clones de personnalités publiques, d’acteurs et de chanteurs, ainsi que l’usurpation d’identité ; ces conditions régissent la communauté, pas l’usage privé de l’application.',
         ],
         items: [
           '**Consentement et droit.** La licéité du clonage d’une voix dépend de la personne, de la finalité et du pays ; ce test n’est pas un conseil juridique, et PromptQuorum n’a évalué aucune juridiction.',
@@ -2039,7 +2039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-rights',
         title: '声のクローン、同意、モデルライセンス',
         content: [
-          '**クローンに必要なのはリファレンス録音だけで、READMEと確認したドキュメントのページには、その声が利用者本人のものかを確かめる仕組みの記載がないため、同意の確認はご自身の責任になります。** 開発者のコミュニティ規約は、実在の人物の声を本人の同意なく共有すること（著名人、俳優、歌手のクローンを含む）となりすましを禁じています。この規約が適用されるのはコミュニティであり、アプリの私的な利用ではありません。',
+          '**クローンにはリファレンス録音が必要で、READMEと確認したドキュメントのページには、その声が利用者本人のものかを確かめる仕組みの記載がないため、同意の確認はご自身の責任になります。** 開発者のコミュニティ規約は、実在の人物の声を本人の同意なく共有すること（著名人、俳優、歌手のクローンを含む）となりすましを禁じています。この規約が適用されるのはコミュニティであり、アプリの私的な利用ではありません。',
         ],
         items: [
           '**同意と法律。** 声をクローンすることが適法かどうかは、本人、目的、国によって異なります。このレビューは法的助言ではなく、PromptQuorumはいかなる法域も評価していません。',
@@ -2172,7 +2172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do YoVoice: estúdio local de clonagem de voz e música',
     seoTitle: 'Análise do YoVoice: clonagem de voz local e gratuita',
     intro: 'O YoVoice (escrito «yovoice» pelo seu criador) é um estúdio de desktop de código aberto que gera voz, clona e cria vozes, e compõe músicas e partituras com modelos executados no seu próprio computador. Ele também oferece uma linha de comando, uma API HTTP e um servidor MCP para agentes de IA, e o app é gratuito sob a licença Apache-2.0. Esta análise se baseia no site, no repositório do GitHub, na documentação e na página de versões, consultados em 19 de dezembro de 2026; a PromptQuorum não testou o app na prática.',
-    metaDescription: 'Análise do YoVoice: estúdio local gratuito (Apache-2.0) de texto em fala, clonagem de voz e música com IA no Mac, Windows e Linux, com CLI e MCP.',
+    metaDescription: 'Análise do YoVoice: estúdio local gratuito (Apache-2.0) de texto em fala, clonagem de voz e música com IA no Mac, Windows e Linux. Não testado.',
     twitterDescription: 'Voz, clonagem de voz e música com IA em um estúdio de desktop gratuito com Apache-2.0 que roda no seu computador, mais CLI e servidor MCP. O que as fontes confirmam sobre privacidade, licenças de modelos e maturidade, e o que não confirmam.',
     audience: 'Criadores, desenvolvedores e construtores de agentes que querem texto em fala, clonagem de voz e música com IA localmente e precisam saber o que as fontes confirmam, o que o app baixa e onde as licenças dos modelos limitam o uso.',
     readTime: '7 min de leitura',
@@ -2455,7 +2455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-rights',
         title: 'Clonagem de voz, consentimento e licenças de modelos',
         content: [
-          '**A clonagem exige apenas uma gravação de referência, e o README e as páginas de documentação que lemos não descrevem nenhuma verificação de que a voz pertence ao usuário, então o consentimento é responsabilidade sua.** Os termos da comunidade do criador proíbem compartilhar a voz de uma pessoa real sem o consentimento dela, incluindo clones de figuras públicas, atores e cantores, e a falsa identidade; esses termos regem a comunidade, não o uso privado do app.',
+          '**A clonagem exige uma gravação de referência, e o README e as páginas de documentação que lemos não descrevem nenhuma verificação de que a voz pertence ao usuário, então o consentimento é responsabilidade sua.** Os termos da comunidade do criador proíbem compartilhar a voz de uma pessoa real sem o consentimento dela, incluindo clones de figuras públicas, atores e cantores, e a falsa identidade; esses termos regem a comunidade, não o uso privado do app.',
         ],
         items: [
           '**Consentimento e lei.** Se clonar uma voz é lícito depende da pessoa, da finalidade e do país; esta análise não é aconselhamento jurídico, e a PromptQuorum não avaliou nenhuma jurisdição.',
@@ -2871,7 +2871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-rights',
         title: 'استنساخ الصوت والموافقة وتراخيص النماذج',
         content: [
-          '**يكفي للاستنساخ تسجيل مرجعي واحد، ولا يصف README ولا صفحات التوثيق التي قرأناها أي تحقق من أن الصوت يعود للمستخدم، لذا فالموافقة مسؤوليتك.** وتحظر شروط المجتمع لدى المطوّر مشاركة صوت شخص حقيقي دون موافقته، بما في ذلك نسخ أصوات الشخصيات العامة والممثلين والمغنين، وكذلك انتحال الهوية؛ وتحكم هذه الشروط المجتمع لا الاستخدام الخاص للتطبيق.',
+          '**يتطلب الاستنساخ تسجيلًا مرجعيًا، ولا يصف README ولا صفحات التوثيق التي قرأناها أي تحقق من أن الصوت يعود للمستخدم، لذا فالموافقة مسؤوليتك.** وتحظر شروط المجتمع لدى المطوّر مشاركة صوت شخص حقيقي دون موافقته، بما في ذلك نسخ أصوات الشخصيات العامة والممثلين والمغنين، وكذلك انتحال الهوية؛ وتحكم هذه الشروط المجتمع لا الاستخدام الخاص للتطبيق.',
         ],
         items: [
           '**الموافقة والقانون.** تعتمد مشروعية استنساخ صوت على الشخص والغرض والبلد؛ وهذه المراجعة ليست استشارة قانونية، ولم تقيّم PromptQuorum أي ولاية قضائية.',
@@ -3287,7 +3287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-rights',
         title: '声音克隆、同意与模型许可证',
         content: [
-          '**克隆只需要一段参考录音，而我们阅读的 README 和文档页面没有描述任何核实声音是否属于用户的机制，因此同意问题由您自己负责。** 开发者的社区条款禁止未经同意分享真实人物的声音，包括公众人物、演员和歌手的克隆声音，也禁止冒充；这些条款约束的是社区，而不是应用的个人使用。',
+          '**克隆需要一段参考录音，而我们阅读的 README 和文档页面没有描述任何核实声音是否属于用户的机制，因此同意问题由您自己负责。** 开发者的社区条款禁止未经同意分享真实人物的声音，包括公众人物、演员和歌手的克隆声音，也禁止冒充；这些条款约束的是社区，而不是应用的个人使用。',
         ],
         items: [
           '**同意与法律。** 克隆声音是否合法取决于当事人、用途和所在国家；本评测不构成法律意见，PromptQuorum 也没有评估任何法域。',
@@ -3703,7 +3703,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-rights',
         title: '음성 복제, 동의, 모델 라이선스',
         content: [
-          '**복제에는 참조 녹음 하나면 충분하며, 우리가 읽은 README와 문서 페이지에는 그 목소리가 사용자 본인의 것인지 확인하는 절차가 설명되어 있지 않으므로 동의 확인은 사용자의 책임입니다.** 개발자의 커뮤니티 약관은 실존 인물의 목소리를 본인 동의 없이 공유하는 것(유명인, 배우, 가수의 복제 포함)과 사칭을 금지합니다. 이 약관은 커뮤니티에 적용되며 앱의 개인적 사용에는 적용되지 않습니다.',
+          '**복제에는 참조 녹음이 필요하며, 우리가 읽은 README와 문서 페이지에는 그 목소리가 사용자 본인의 것인지 확인하는 절차가 설명되어 있지 않으므로 동의 확인은 사용자의 책임입니다.** 개발자의 커뮤니티 약관은 실존 인물의 목소리를 본인 동의 없이 공유하는 것(유명인, 배우, 가수의 복제 포함)과 사칭을 금지합니다. 이 약관은 커뮤니티에 적용되며 앱의 개인적 사용에는 적용되지 않습니다.',
         ],
         items: [
           '**동의와 법률.** 목소리 복제가 적법한지는 당사자, 목적, 국가에 따라 달라집니다. 이 리뷰는 법률 자문이 아니며 PromptQuorum은 어떤 법적 관할도 평가하지 않았습니다.',
