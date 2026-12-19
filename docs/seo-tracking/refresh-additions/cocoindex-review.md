@@ -1,0 +1,321 @@
+
+## 2026-12-19 (vs origin/main)
+- CocoIndex is a Python framework, released as open source and built on a Rust engine, that keeps vector indexes, tables and knowledge graphs in sync with changing source data by reprocessing only what changed. It is not a chat app or a model runtime: it is the pipeline layer that feeds a RAG system o
+- **CocoIndex 1.4.0 (8 December 2026) is a free, open-source (Apache 2.0) Python framework that keeps vector indexes and AI data stores current by reprocessing only changed inputs.** It builds the data pipeline behind RAG and agents; it does not chat or ship a model.
+- Maintenance: the latest release, 1.4.0, is from 8 December 2026 and the repository was last pushed to on 17 December 2026, so no stale-project warning applies.
+- This review is based on the CocoIndex website, the documentation, the GitHub repository and PyPI, checked on 19 December 2026. PromptQuorum has not installed or run CocoIndex, so speed, memory use and result quality are not assessed.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/), last updated on 9 November 2026 according to the page
+- Version reviewed: 1.4.0, released on 8 December 2026. A terminal and a Python environment are required; there is no graphical installer. The team-oriented CocoIndex Plus edition is installed separately with a license key.
+- 3.11 to 3.13 in the installation guide; PyPI requires 3.11 or newer and also lists 3.14
+- Run cocoindex update main.py, change a source file and run it again; the documentation says only the affected files are reprocessed. To keep watching the sources instead, run cocoindex update -L main.py (live mode) with a source that has live watching enabled.
+- **Connectors.** Sources and targets listed in the documentation include local files, Amazon S3, Azure Blob, Google Drive, Kafka, PostgreSQL, SQLite, LanceDB, Qdrant, Neo4j, Snowflake and BigQuery. The 1.2 and 1.3 releases added a Discord source and an experimental Google Docs target.
+- What Changed Between 1.1.1 and 1.4.0?
+- **Releases 1.2.0 to 1.4.0 add partial updates, new connectors and a few behaviour changes that matter when you upgrade.** The points below come from the maker’s release notes and changelog.
+- **Partial updates (1.3.0).** A new --select option limits a run to chosen parts of the pipeline, which helps when debugging one step while leaving the others untouched.
+- **Re-chunking on upgrade (1.2.1).** The text splitter cuts at different points than before. Expect the first run on the new version to split affected files again and to recompute everything built from those chunks.
+- **Failed runs are visible (1.2.1).** Scheduled jobs can now notice a problem: outside live mode, the update command returns exit status 1 if an error is left unhandled.
+- **SQLite search (1.4.0).** SQLite table targets can declare full-text (FTS5) and ordinary indexes.
+- **Live folders (1.4.0).** A watched file is processed after a short quiet period (100 milliseconds by default), and changed files run side by side.
+- Some new features, such as the Google Docs connector and the personal Google Drive sign-in, are marked experimental by the maker and may change or be removed.
+- The company’s privacy policy, updated on 9 November 2026, says the data you process in your own pipelines does not reach CocoIndex Inc. An optional Google Drive connector reads files with a sign-in you set up yourself.
+- What are the alternatives to CocoIndex?
+- It depends on the job. [LlamaIndex](/power-local-llm/llamaindex-rag-framework-review) and [Haystack](/power-local-llm/haystack-deepset-rag-framework-review) are broader RAG frameworks with query-time features, [txtai](/power-local-llm/txtai-embedded-vector-database-review) bundles an embeddings data
+- How do I keep the index updating continuously?
+- A plain cocoindex update processes what changed and then stops, so you schedule it. Live mode, started with cocoindex update -L, stays running and applies changes, provided the source in your pipeline is set up to watch for them.
+- I found a tutorial that uses flow_def. Is it still valid?
+- flow_def belongs to the version 0 API, whose documentation is now separate. Version 1 was redesigned, so check an older tutorial against the current documentation before copying code from it.
+- Is CocoIndex worth it for documents that rarely change?
+- Probably less so. Its main benefit is skipping unchanged work on later runs. For a small folder that you index once, a short script or a ready-made chat-with-files app needs less setup.
+- [CocoIndex website](https://cocoindex.io) — product overview and edition comparison, checked 19 December 2026.
+- [CocoIndex documentation](https://cocoindex.io/docs) — overview, installation, quickstart, database path, embedding and connector pages, checked 19 December 2026.
+- [CocoIndex telemetry page](https://cocoindex.io/docs/about/telemetry/) — what anonymous events are sent and how to opt out, checked 19 December 2026.
+- [CocoIndex on GitHub](https://github.com/cocoindex-io/cocoindex) — license, README and release 1.4.0, checked 19 December 2026.
+- [cocoindex on PyPI](https://pypi.org/project/cocoindex/) — package version 1.4.0 and Python requirement, checked 19 December 2026.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/) — company privacy terms, last updated 9 November 2026.
+- [CocoIndex 1.2 and 1.3 changelog](https://cocoindex.io/blogs/changelog-111-131/) — maker’s notes on partial updates, connectors and upgrade effects, checked 19 December 2026.
+- [Release 1.4.0 on GitHub](https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0) — SQLite indexes and live file watching, checked 19 December 2026.
+- [Live mode documentation](https://cocoindex.io/docs/programming_guide/live_mode/) — catch-up and live runs, checked 19 December 2026.
+- [Version 0 documentation: flow definition](https://cocoindex.io/docs-v0/core/flow_def/) — the older API, checked 19 December 2026.
+- CocoIndex ist ein quelloffenes Python-Framework mit einer Rust-Engine darunter. Es hält Vektorindizes, Tabellen und Wissensgraphen mit sich ändernden Quelldaten synchron, indem es nur neu verarbeitet, was sich geändert hat. Es ist weder eine Chat-App noch eine Modell-Laufzeitumgebung, sondern die Pi
+- **CocoIndex (Version 1.4.0, veröffentlicht am 8. Dezember 2026) ist ein kostenloses, quelloffenes (Apache 2.0) Python-Framework, das Vektorindizes und andere KI-Datenspeicher aktuell hält, indem es nur geänderte Eingaben neu verarbeitet.** Es baut die Datenpipeline hinter RAG und Agenten; es chattet
+- Pflege: Das aktuelle Release 1.4.0 stammt vom 8. Dezember 2026, und zuletzt wurde am 17. Dezember 2026 in das Repository gepusht; eine Warnung vor einem verwaisten Projekt entfällt.
+- Diese Rezension stützt sich auf die CocoIndex-Website, die Dokumentation, das GitHub-Repository und PyPI, geprüft am 19. Dezember 2026. PromptQuorum hat CocoIndex weder installiert noch ausgeführt; Geschwindigkeit, Speicherbedarf und Ergebnisqualität wurden daher nicht bewertet.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/), laut Seite zuletzt am 9. November 2026 aktualisiert
+- Geprüfte Version: 1.4.0, veröffentlicht am 8. Dezember 2026. Erforderlich sind ein Terminal und eine Python-Umgebung; einen grafischen Installer gibt es nicht. Die teamorientierte Edition CocoIndex Plus wird separat mit einem Lizenzschlüssel installiert.
+- 3.11 bis 3.13 laut Installationsanleitung; PyPI verlangt 3.11 oder neuer und führt auch 3.14 auf
+- Führen Sie cocoindex update main.py aus, ändern Sie eine Quelldatei und starten Sie erneut; laut Dokumentation werden nur die betroffenen Dateien neu verarbeitet. Um die Quellen stattdessen fortlaufend zu beobachten, starten Sie cocoindex update -L main.py (Live-Modus) mit einer Quelle, bei der die 
+- **Konnektoren.** Die Dokumentation nennt als Quellen und Ziele unter anderem lokale Dateien, Amazon S3, Azure Blob, Google Drive, Kafka, PostgreSQL, SQLite, LanceDB, Qdrant, Neo4j, Snowflake und BigQuery. Mit den Releases 1.2 und 1.3 kamen eine Discord-Quelle und ein experimentelles Google-Docs-Ziel
+- Was hat sich zwischen 1.1.1 und 1.4.0 geändert?
+- **Die Releases 1.2.0 bis 1.4.0 bringen Teilaktualisierungen, neue Konnektoren und einige Verhaltensänderungen, die beim Upgrade wichtig sind.** Die folgenden Punkte stammen aus den Release Notes und dem Changelog des Herstellers.
+- **Teilaktualisierungen (1.3.0).** cocoindex update --select führt nur die benannten Komponenten aus, sodass Sie einen Teil der Pipeline untersuchen können, ohne den Rest zu verarbeiten.
+- **Neues Chunking beim Upgrade (1.2.1).** Der Textsplitter setzt Chunk-Grenzen jetzt anders; der erste Lauf nach dem Upgrade zerlegt die betroffenen Dateien neu und wiederholt die davon abhängige Arbeit.
+- **Fehlgeschlagene Läufe werden sichtbar (1.2.1).** Ein cocoindex update ohne Live-Modus endet nun mit Status 1, wenn ein Fehler unbehandelt bleibt – wichtig für Cron- und CI-Jobs.
+- **Suche in SQLite (1.4.0).** SQLite-Tabellenziele können Volltextindizes (FTS5) und gewöhnliche Indizes deklarieren.
+- **Überwachte Ordner (1.4.0).** Eine überwachte Datei wird nach einer kurzen Ruhephase (standardmäßig 100 Millisekunden) verarbeitet, und geänderte Dateien laufen parallel.
+- Einige neue Funktionen, etwa der Google-Docs-Konnektor und die persönliche Google-Drive-Anmeldung, kennzeichnet der Hersteller als experimentell; sie können sich ändern oder entfallen.
+- Laut der am 9. November 2026 aktualisierten Datenschutzerklärung des Unternehmens gelangen die Daten, die Sie in eigenen Pipelines verarbeiten, nicht zu CocoIndex Inc. Ein optionaler Google-Drive-Konnektor liest Dateien mit einer Anmeldung, die Sie selbst einrichten.
+- Welche Alternativen zu CocoIndex gibt es?
+- Das hängt von der Aufgabe ab. [LlamaIndex](/de/power-local-llm/llamaindex-rag-framework-review) und [Haystack](/de/power-local-llm/haystack-deepset-rag-framework-review) sind breiter angelegte RAG-Frameworks mit Funktionen zur Abfragezeit, [txtai](/de/power-local-llm/txtai-embedded-vector-database-r
+- Wie bleibt der Index fortlaufend aktuell?
+- Ein einfaches cocoindex update verarbeitet die Änderungen und endet dann; Sie planen die Läufe also selbst. Der Live-Modus, gestartet mit cocoindex update -L, läuft weiter und übernimmt Änderungen, sofern die Quelle in Ihrer Pipeline zur Überwachung eingerichtet ist.
+- Ich habe eine Anleitung mit flow_def gefunden. Gilt sie noch?
+- flow_def gehört zur API der Version 0, deren Dokumentation inzwischen getrennt geführt wird. Version 1 wurde neu entworfen; prüfen Sie ältere Anleitungen daher gegen die aktuelle Dokumentation, bevor Sie Code übernehmen.
+- Lohnt sich CocoIndex bei Dokumenten, die sich selten ändern?
+- Eher weniger. Der Hauptnutzen liegt darin, bei späteren Läufen Unverändertes zu überspringen. Für einen kleinen Ordner, den Sie nur einmal indexieren, braucht ein kurzes Skript oder eine fertige App zum Chatten mit Dateien weniger Einrichtung.
+- [CocoIndex-Website](https://cocoindex.io) — Produktüberblick und Editionsvergleich, geprüft am 19. Dezember 2026.
+- [CocoIndex-Dokumentation](https://cocoindex.io/docs) — Überblick, Installation, Schnellstart, Datenbankpfad sowie Seiten zu Embeddings und Konnektoren, geprüft am 19. Dezember 2026.
+- [CocoIndex-Telemetrie-Seite](https://cocoindex.io/docs/about/telemetry/) — welche anonymen Ereignisse gesendet werden und wie man widerspricht, geprüft am 19. Dezember 2026.
+- [CocoIndex auf GitHub](https://github.com/cocoindex-io/cocoindex) — Lizenz, README und Release 1.4.0, geprüft am 19. Dezember 2026.
+- [cocoindex auf PyPI](https://pypi.org/project/cocoindex/) — Paketversion 1.4.0 und Python-Anforderung, geprüft am 19. Dezember 2026.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/) — Datenschutzbedingungen des Unternehmens, zuletzt aktualisiert am 9. November 2026.
+- [Changelog zu CocoIndex 1.2 und 1.3](https://cocoindex.io/blogs/changelog-111-131/) — Angaben des Herstellers zu Teilaktualisierungen, Konnektoren und Folgen beim Upgrade, geprüft am 19. Dezember 2026.
+- [Release 1.4.0 auf GitHub](https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0) — SQLite-Indizes und Überwachung von Dateien, geprüft am 19. Dezember 2026.
+- [Dokumentation zum Live-Modus](https://cocoindex.io/docs/programming_guide/live_mode/) — Nachhol- und Live-Läufe, geprüft am 19. Dezember 2026.
+- [Dokumentation zur Version 0: Flow-Definition](https://cocoindex.io/docs-v0/core/flow_def/) — die ältere API, geprüft am 19. Dezember 2026.
+- CocoIndex est un framework Python open source, avec un moteur Rust en dessous, qui garde les index vectoriels, les tables et les graphes de connaissances synchronisés avec des données sources changeantes en ne retraitant que ce qui a changé. Ce n’est ni une appli de chat ni un environnement d’exécut
+- **CocoIndex 1.4.0 (8 décembre 2026) est un framework Python libre (Apache 2.0) qui tient à jour les index vectoriels et données IA en ne retraitant que ce qui change.** Il construit le pipeline derrière le RAG et les agents, sans chat ni modèle.
+- Nouveautés depuis la 1.1.1
+- Maintenance : la dernière version, 1.4.0, date du 8 décembre 2026 et le dernier envoi vers le dépôt du 17 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.
+- Ce test s’appuie sur le site de CocoIndex, la documentation, le dépôt GitHub et PyPI, consultés le 19 décembre 2026. PromptQuorum n’a ni installé ni exécuté CocoIndex ; la vitesse, la consommation de mémoire et la qualité des résultats ne sont donc pas évaluées.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/), mise à jour pour la dernière fois le 9 novembre 2026 selon la page
+- Version examinée : 1.4.0, publiée le 8 décembre 2026. Un terminal et un environnement Python sont requis ; il n’y a pas d’installateur graphique. L’édition CocoIndex Plus, destinée aux équipes, s’installe séparément avec une clé de licence.
+- 3.11 à 3.13 dans le guide d’installation ; PyPI exige 3.11 ou plus et liste aussi 3.14
+- Lancez cocoindex update main.py, modifiez un fichier source et relancez ; la documentation indique que seuls les fichiers concernés sont retraités. Pour surveiller les sources en continu, lancez plutôt cocoindex update -L main.py (mode live) avec une source dont la surveillance est activée.
+- **Connecteurs.** Les sources et cibles listées dans la documentation incluent les fichiers locaux, Amazon S3, Azure Blob, Google Drive, Kafka, PostgreSQL, SQLite, LanceDB, Qdrant, Neo4j, Snowflake et BigQuery. Les versions 1.2 et 1.3 ont ajouté une source Discord et une cible Google Docs expérimenta
+- Qu’est-ce qui a changé entre les versions 1.1.1 et 1.4.0 ?
+- **Les versions 1.2.0 à 1.4.0 ajoutent des mises à jour partielles, de nouveaux connecteurs et quelques changements de comportement à connaître avant de mettre à niveau.** Les points ci-dessous viennent des notes de version et du journal des changements de l’éditeur.
+- **Mises à jour partielles (1.3.0).** cocoindex update --select n’exécute que les composants désignés : vous pouvez déboguer une partie du pipeline sans traiter le reste.
+- **Redécoupage à la mise à niveau (1.2.1).** Le découpeur de texte place désormais les limites des segments autrement ; la première exécution après la mise à niveau redécoupe les fichiers concernés et refait le travail qui en dépend.
+- **Échecs visibles (1.2.1).** Un cocoindex update hors mode live se termine désormais avec le statut 1 si un échec n’est pas géré, ce qui compte pour les tâches cron et CI.
+- **Recherche SQLite (1.4.0).** Les cibles de tables SQLite peuvent déclarer des index plein texte (FTS5) et des index ordinaires.
+- **Dossiers surveillés (1.4.0).** Un fichier surveillé est traité après un court délai sans modification (100 millisecondes par défaut), et les fichiers modifiés sont traités en parallèle.
+- Certaines nouveautés, comme le connecteur Google Docs et la connexion personnelle à Google Drive, sont signalées comme expérimentales par l’éditeur et peuvent changer ou disparaître.
+- D’après la politique de confidentialité de la société, mise à jour le 9 novembre 2026, les données que vous traitez dans vos propres pipelines ne parviennent pas à CocoIndex Inc. Un connecteur Google Drive facultatif lit des fichiers avec une connexion que vous configurez vous-même.
+- Quelles sont les alternatives à CocoIndex ?
+- Cela dépend du besoin. [LlamaIndex](/fr/power-local-llm/llamaindex-rag-framework-review) et [Haystack](/fr/power-local-llm/haystack-deepset-rag-framework-review) sont des frameworks RAG plus larges, avec des fonctions au moment de la requête ; [txtai](/fr/power-local-llm/txtai-embedded-vector-databa
+- Comment garder l’index à jour en continu ?
+- Un simple cocoindex update traite les changements puis s’arrête : c’est à vous de le planifier. Le mode live, lancé avec cocoindex update -L, reste actif et applique les changements, à condition que la source de votre pipeline soit configurée pour les surveiller.
+- J’ai trouvé un tutoriel qui utilise flow_def. Est-il encore valable ?
+- flow_def appartient à l’API de la version 0, dont la documentation est désormais séparée. La version 1 a été repensée : comparez un ancien tutoriel avec la documentation actuelle avant d’en copier le code.
+- CocoIndex vaut-il la peine pour des documents qui changent rarement ?
+- Sans doute moins. Son principal intérêt est d’ignorer ce qui n’a pas changé lors des exécutions suivantes. Pour un petit dossier indexé une seule fois, un court script ou une application prête à l’emploi pour discuter avec vos fichiers demande moins de configuration.
+- [Site web de CocoIndex](https://cocoindex.io) — présentation du produit et comparaison des éditions, consulté le 19 décembre 2026.
+- [Documentation de CocoIndex](https://cocoindex.io/docs) — présentation, installation, démarrage rapide, chemin de la base, pages sur les embeddings et les connecteurs, consultée le 19 décembre 2026.
+- [Page de télémétrie de CocoIndex](https://cocoindex.io/docs/about/telemetry/) — quels événements anonymes sont envoyés et comment les désactiver, consultée le 19 décembre 2026.
+- [CocoIndex sur GitHub](https://github.com/cocoindex-io/cocoindex) — licence, README et version 1.4.0, consultés le 19 décembre 2026.
+- [cocoindex sur PyPI](https://pypi.org/project/cocoindex/) — version 1.4.0 du paquet et version de Python requise, consultés le 19 décembre 2026.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/) — conditions de confidentialité de la société, mises à jour pour la dernière fois le 9 novembre 2026.
+- [Journal des changements CocoIndex 1.2 et 1.3](https://cocoindex.io/blogs/changelog-111-131/) — notes de l’éditeur sur les mises à jour partielles, les connecteurs et les effets de mise à niveau, consulté le 19 décembre 2026.
+- [Version 1.4.0 sur GitHub](https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0) — index SQLite et surveillance de fichiers, consultée le 19 décembre 2026.
+- [Documentation du mode live](https://cocoindex.io/docs/programming_guide/live_mode/) — exécutions de rattrapage et en continu, consultée le 19 décembre 2026.
+- [Documentation de la version 0 : définition de flux](https://cocoindex.io/docs-v0/core/flow_def/) — l’ancienne API, consultée le 19 décembre 2026.
+- CocoIndex es un framework de código abierto en Python, con un motor en Rust por debajo, que mantiene sincronizados índices vectoriales, tablas y grafos de conocimiento con datos de origen que cambian, reprocesando solo lo que ha cambiado. No es una app de chat ni un runtime de modelos: es la capa de
+- **CocoIndex 1.4.0 (8 de diciembre de 2026) es un framework Python libre (Apache 2.0) que mantiene al día índices vectoriales y datos de IA reprocesando solo lo que cambia.** Crea el pipeline detrás de RAG y agentes; no conversa ni incluye modelos.
+- Mantenimiento: la última versión, la 1.4.0, es del 8 de diciembre de 2026 y el último envío al repositorio, del 17 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Esta reseña se basa en el sitio web de CocoIndex, la documentación, el repositorio de GitHub y PyPI, consultados el 19 de diciembre de 2026. PromptQuorum no ha instalado ni ejecutado CocoIndex, así que no se evalúan la velocidad, el uso de memoria ni la calidad de los resultados.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/), actualizada por última vez el 9 de noviembre de 2026 según la página
+- Versión revisada: 1.4.0, publicada el 8 de diciembre de 2026. Hacen falta un terminal y un entorno de Python; no hay instalador gráfico. La edición CocoIndex Plus, orientada a equipos, se instala por separado con una clave de licencia.
+- 3.11 a 3.13 en la guía de instalación; PyPI exige 3.11 o superior y también incluye 3.14
+- Ejecuta cocoindex update main.py, cambia un archivo de origen y vuelve a ejecutarlo; según la documentación, solo se reprocesan los archivos afectados. Si prefieres que siga vigilando las fuentes, ejecuta cocoindex update -L main.py (modo en vivo) con una fuente que tenga la vigilancia activada.
+- **Conectores.** Entre las fuentes y los destinos que lista la documentación están archivos locales, Amazon S3, Azure Blob, Google Drive, Kafka, PostgreSQL, SQLite, LanceDB, Qdrant, Neo4j, Snowflake y BigQuery. Las versiones 1.2 y 1.3 añadieron una fuente de Discord y un destino experimental de Googl
+- ¿Qué ha cambiado entre la 1.1.1 y la 1.4.0?
+- **Las versiones 1.2.0 a 1.4.0 añaden actualizaciones parciales, nuevos conectores y algunos cambios de comportamiento que conviene conocer antes de actualizar.** Los puntos siguientes salen de las notas de versión y el registro de cambios del fabricante.
+- **Actualizaciones parciales (1.3.0).** cocoindex update --select ejecuta solo los componentes que indiques, así puedes depurar una parte del pipeline sin procesar el resto.
+- **Nueva fragmentación al actualizar (1.2.1).** El divisor de texto coloca ahora de otra forma los límites de los fragmentos; la primera ejecución tras actualizar vuelve a fragmentar los archivos afectados y repite el trabajo que depende de ellos.
+- **Fallos visibles (1.2.1).** Un cocoindex update sin modo en vivo termina ahora con estado 1 si queda un fallo sin gestionar, algo importante en tareas cron y de CI.
+- **Búsqueda en SQLite (1.4.0).** Los destinos de tabla de SQLite pueden declarar índices de texto completo (FTS5) e índices normales.
+- **Carpetas vigiladas (1.4.0).** Un archivo vigilado se procesa tras un breve periodo sin cambios (100 milisegundos por defecto) y los archivos modificados se procesan en paralelo.
+- El fabricante marca como experimentales algunas novedades, como el conector de Google Docs y el inicio de sesión personal en Google Drive; pueden cambiar o desaparecer.
+- Según la política de privacidad de la empresa, actualizada el 9 de noviembre de 2026, los datos que procesas en tus propios pipelines no llegan a CocoIndex Inc. Un conector opcional de Google Drive lee archivos con un inicio de sesión que configuras tú.
+- ¿Qué alternativas hay a CocoIndex?
+- Depende de la tarea. [LlamaIndex](/es/power-local-llm/llamaindex-rag-framework-review) y [Haystack](/es/power-local-llm/haystack-deepset-rag-framework-review) son frameworks RAG más amplios, con funciones en el momento de la consulta; [txtai](/es/power-local-llm/txtai-embedded-vector-database-review
+- ¿Cómo mantengo el índice actualizado de forma continua?
+- Un cocoindex update normal procesa los cambios y termina, así que lo programas tú. El modo en vivo, iniciado con cocoindex update -L, sigue en marcha y aplica los cambios, siempre que la fuente de tu pipeline esté configurada para vigilarlos.
+- He encontrado un tutorial que usa flow_def. ¿Sigue siendo válido?
+- flow_def pertenece a la API de la versión 0, cuya documentación está ahora aparte. La versión 1 se rediseñó, así que contrasta un tutorial antiguo con la documentación actual antes de copiar su código.
+- ¿Merece la pena CocoIndex para documentos que casi no cambian?
+- Probablemente menos. Su principal ventaja es omitir lo que no ha cambiado en ejecuciones posteriores. Para una carpeta pequeña que indexas una sola vez, un script corto o una app lista para chatear con tus archivos requiere menos configuración.
+- [Sitio web de CocoIndex](https://cocoindex.io) — resumen del producto y comparación de ediciones, consultado el 19 de diciembre de 2026.
+- [Documentación de CocoIndex](https://cocoindex.io/docs) — páginas de resumen, instalación, inicio rápido, ruta de la base de datos, embeddings y conectores, consultada el 19 de diciembre de 2026.
+- [Página de telemetría de CocoIndex](https://cocoindex.io/docs/about/telemetry/) — qué eventos anónimos se envían y cómo excluirse, consultada el 19 de diciembre de 2026.
+- [CocoIndex en GitHub](https://github.com/cocoindex-io/cocoindex) — licencia, README y versión 1.4.0, consultados el 19 de diciembre de 2026.
+- [cocoindex en PyPI](https://pypi.org/project/cocoindex/) — versión 1.4.0 del paquete y requisito de Python, consultados el 19 de diciembre de 2026.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/) — condiciones de privacidad de la empresa, actualizada por última vez el 9 de noviembre de 2026.
+- [Registro de cambios de CocoIndex 1.2 y 1.3](https://cocoindex.io/blogs/changelog-111-131/) — notas del fabricante sobre actualizaciones parciales, conectores y efectos al actualizar, consultado el 19 de diciembre de 2026.
+- [Versión 1.4.0 en GitHub](https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0) — índices de SQLite y vigilancia de archivos, consultada el 19 de diciembre de 2026.
+- [Documentación del modo en vivo](https://cocoindex.io/docs/programming_guide/live_mode/) — ejecuciones de puesta al día y en vivo, consultada el 19 de diciembre de 2026.
+- [Documentación de la versión 0: definición de flujo](https://cocoindex.io/docs-v0/core/flow_def/) — la API anterior, consultada el 19 de diciembre de 2026.
+- O CocoIndex é um framework Python de código aberto, com um motor em Rust por baixo, que mantém índices vetoriais, tabelas e grafos de conhecimento sincronizados com dados de origem em mudança, reprocessando apenas o que mudou. Não é um app de chat nem um runtime de modelos: é a camada de pipeline qu
+- **O CocoIndex 1.4.0 (8 de dezembro de 2026) é um framework Python livre (Apache 2.0) que mantém índices vetoriais e dados de IA em dia reprocessando só o que muda.** Ele monta o pipeline por trás de RAG e agentes, sem chat nem modelo.
+- Manutenção: a versão mais recente, 1.4.0, é de 8 de dezembro de 2026, e o último envio ao repositório foi em 17 de dezembro de 2026, então não se aplica aviso de projeto abandonado.
+- Esta análise se baseia no site do CocoIndex, na documentação, no repositório do GitHub e no PyPI, consultados em 19 de dezembro de 2026. A PromptQuorum não instalou nem executou o CocoIndex, então velocidade, uso de memória e qualidade dos resultados não foram avaliados.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/), atualizada pela última vez em 9 de novembro de 2026, segundo a página
+- Versão analisada: 1.4.0, lançada em 8 de dezembro de 2026. São necessários um terminal e um ambiente Python; não há instalador gráfico. A edição CocoIndex Plus, voltada a equipes, é instalada separadamente com uma chave de licença.
+- 3.11 a 3.13 no guia de instalação; o PyPI exige 3.11 ou mais recente e também lista 3.14
+- Execute cocoindex update main.py, altere um arquivo de origem e execute de novo; segundo a documentação, apenas os arquivos afetados são reprocessados. Para continuar observando as origens, execute cocoindex update -L main.py (modo ao vivo) com uma origem que tenha o monitoramento ativado.
+- **Conectores.** As origens e os destinos listados na documentação incluem arquivos locais, Amazon S3, Azure Blob, Google Drive, Kafka, PostgreSQL, SQLite, LanceDB, Qdrant, Neo4j, Snowflake e BigQuery. As versões 1.2 e 1.3 adicionaram uma origem Discord e um destino experimental do Google Docs.
+- O que mudou entre a 1.1.1 e a 1.4.0?
+- **As versões 1.2.0 a 1.4.0 trazem atualizações parciais, novos conectores e algumas mudanças de comportamento que importam na hora de atualizar.** Os pontos abaixo vêm das notas de versão e do registro de mudanças do fabricante.
+- **Atualizações parciais (1.3.0).** cocoindex update --select executa só os componentes que você indicar, para depurar parte do pipeline sem processar o resto.
+- **Novo particionamento ao atualizar (1.2.1).** O divisor de texto agora posiciona os limites dos trechos de outra forma; a primeira execução depois da atualização redivide os arquivos afetados e refaz o trabalho que depende deles.
+- **Falhas ficam visíveis (1.2.1).** Um cocoindex update fora do modo ao vivo agora termina com status 1 quando uma falha não é tratada, o que importa em tarefas cron e de CI.
+- **Busca no SQLite (1.4.0).** Destinos de tabela no SQLite podem declarar índices de texto completo (FTS5) e índices comuns.
+- **Pastas monitoradas (1.4.0).** Um arquivo monitorado é processado após um curto período sem alterações (100 milissegundos por padrão), e os arquivos alterados são processados em paralelo.
+- O fabricante marca algumas novidades como experimentais, como o conector do Google Docs e o login pessoal no Google Drive; elas podem mudar ou ser removidas.
+- Segundo a política de privacidade da empresa, atualizada em 9 de novembro de 2026, os dados que você processa nos seus próprios pipelines não chegam à CocoIndex Inc. Um conector opcional do Google Drive lê arquivos com um login que você mesmo configura.
+- Quais são as alternativas ao CocoIndex?
+- Depende da tarefa. [LlamaIndex](/pt/power-local-llm/llamaindex-rag-framework-review) e [Haystack](/pt/power-local-llm/haystack-deepset-rag-framework-review) são frameworks de RAG mais amplos, com recursos no momento da consulta; [txtai](/pt/power-local-llm/txtai-embedded-vector-database-review) reún
+- Como manter o índice atualizado continuamente?
+- Um cocoindex update comum processa o que mudou e encerra, então o agendamento fica por sua conta. O modo ao vivo, iniciado com cocoindex update -L, continua rodando e aplica as mudanças, desde que a origem do pipeline esteja configurada para monitorá-las.
+- Achei um tutorial que usa flow_def. Ele ainda vale?
+- flow_def pertence à API da versão 0, cuja documentação agora é separada. A versão 1 foi redesenhada, então confira um tutorial antigo na documentação atual antes de copiar o código.
+- Vale a pena usar o CocoIndex com documentos que quase não mudam?
+- Provavelmente menos. A principal vantagem é pular o que não mudou nas execuções seguintes. Para uma pasta pequena indexada uma única vez, um script curto ou um app pronto para conversar com arquivos exige menos configuração.
+- [Site do CocoIndex](https://cocoindex.io) — visão geral do produto e comparação de edições, consultado em 19 de dezembro de 2026.
+- [Documentação do CocoIndex](https://cocoindex.io/docs) — visão geral, instalação, início rápido, caminho do banco, páginas de embedding e de conectores, consultada em 19 de dezembro de 2026.
+- [Página de telemetria do CocoIndex](https://cocoindex.io/docs/about/telemetry/) — quais eventos anônimos são enviados e como desativá-los, consultada em 19 de dezembro de 2026.
+- [CocoIndex no GitHub](https://github.com/cocoindex-io/cocoindex) — licença, README e versão 1.4.0, consultados em 19 de dezembro de 2026.
+- [cocoindex no PyPI](https://pypi.org/project/cocoindex/) — versão 1.4.0 do pacote e requisito de Python, consultados em 19 de dezembro de 2026.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/) — termos de privacidade da empresa, atualizados pela última vez em 9 de novembro de 2026.
+- [Registro de mudanças do CocoIndex 1.2 e 1.3](https://cocoindex.io/blogs/changelog-111-131/) — notas do fabricante sobre atualizações parciais, conectores e efeitos da atualização, consultado em 19 de dezembro de 2026.
+- [Versão 1.4.0 no GitHub](https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0) — índices do SQLite e monitoramento de arquivos, consultada em 19 de dezembro de 2026.
+- [Documentação do modo ao vivo](https://cocoindex.io/docs/programming_guide/live_mode/) — execuções de atualização e ao vivo, consultada em 19 de dezembro de 2026.
+- [Documentação da versão 0: definição de fluxo](https://cocoindex.io/docs-v0/core/flow_def/) — a API anterior, consultada em 19 de dezembro de 2026.
+- CocoIndexは、内部にRustエンジンを持つオープンソースのPythonフレームワークで、ベクトルインデックス、テーブル、ナレッジグラフを、元データの変化に合わせて、変更があった部分だけを再処理して最新に保ちます。チャットアプリやモデルの実行環境ではなく、RAGシステムやAIエージェントにデータを供給するパイプライン層です。ローカルモデルの面では、埋め込みや情報抽出をOllamaやsentence-transformers経由で自分のマシン上で実行できます。本レビューは[cocoindex.io](https://cocoindex.io)、[ドキュメント](https://cocoin
+- **CocoIndex（バージョン1.4.0、2026年12月8日公開）は、変更された入力だけを再処理してベクトルインデックスなどのAIデータストアを最新に保つ、無料のオープンソース（Apache 2.0）Pythonフレームワークです。** RAGやエージェントの裏側にあるデータパイプラインを構築するもので、チャット機能はなく、モデルも同梱されていません。
+- 保守状況：最新リリース1.4.0は2026年12月8日公開で、リポジトリへの最後のプッシュは2026年12月17日です。放置プロジェクトの警告は該当しません。
+- 本レビューは、CocoIndexのウェブサイト、ドキュメント、GitHubリポジトリ、PyPIを2026年12月19日に確認した内容に基づいています。PromptQuorumはCocoIndexをインストールも実行もしていないため、速度、メモリ使用量、結果の品質は評価していません。
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/)（ページによると最終更新は2026年11月9日）
+- 確認したバージョン：1.4.0（2026年12月8日公開）。ターミナルとPython環境が必要で、グラフィカルなインストーラーはありません。チーム向けのCocoIndex Plusは、ライセンスキーを使って別途インストールします。
+- インストールガイドでは3.11から3.13。PyPIは3.11以降を要求し、3.14も記載しています
+- cocoindex update main.py を実行し、ソースファイルを変更してもう一度実行します。ドキュメントによると、影響を受けたファイルだけが再処理されます。ソースを監視し続けたい場合は、監視を有効にしたソースを用意して cocoindex update -L main.py（ライブモード）を実行します。
+- **コネクター。** ドキュメントに載っているソースと出力先には、ローカルファイル、Amazon S3、Azure Blob、Google Drive、Kafka、PostgreSQL、SQLite、LanceDB、Qdrant、Neo4j、Snowflake、BigQueryがあります。リリース1.2と1.3では、Discordのソースと実験的なGoogle Docs出力先が追加されました。
+- **リリース1.2.0から1.4.0では、部分更新、新しいコネクター、そしてアップグレード時に注意が必要な動作変更がいくつか加わりました。** 以下は提供元のリリースノートと変更履歴に基づきます。
+- **部分更新（1.3.0）。** cocoindex update --select は指定したコンポーネントだけを実行するため、残りを処理せずにパイプラインの一部を調べられます。
+- **アップグレード時の再分割（1.2.1）。** テキスト分割の区切り位置が変わったため、アップグレード後の最初の実行では対象ファイルが分割し直され、それに依存する処理も再実行されます。
+- **失敗の検知（1.2.1）。** ライブモード以外の cocoindex update は、処理されない失敗があると終了ステータス1を返します。cronやCIのジョブで重要です。
+- **SQLiteの検索（1.4.0）。** SQLiteのテーブル出力先で、全文検索（FTS5）インデックスと通常のインデックスを宣言できます。
+- **監視フォルダー（1.4.0）。** 監視中のファイルは短い静止時間（既定で100ミリ秒）の後に処理され、変更されたファイルは並行して処理されます。
+- Google Docsコネクターや個人アカウントでのGoogle Driveサインインなど、一部の新機能は提供元が実験的としており、変更や削除の可能性があります。
+- 2026年11月9日更新の同社プライバシーポリシーによると、利用者自身のパイプラインで処理するデータがCocoIndex Incに届くことはありません。任意で使うGoogle Driveコネクターは、利用者が自分で設定したサインインでファイルを読み取ります。
+- CocoIndexの代わりになるものはありますか？
+- 目的によります。[LlamaIndex](/ja/power-local-llm/llamaindex-rag-framework-review)と[Haystack](/ja/power-local-llm/haystack-deepset-rag-framework-review)はクエリ時の機能を備えた、より幅広いRAGフレームワークです。[txtai](/ja/power-local-llm/txtai-embedded-vector-database-review)は埋め込みデータベースと独自のストレージをまとめ、[Cognee](/ja/power-local-llm/cognee
+- インデックスを継続的に更新するにはどうすればよいですか？
+- 通常の cocoindex update は変更分を処理して終了するため、実行の予定は自分で組みます。cocoindex update -L で始めるライブモードは動き続けて変更を反映しますが、パイプラインのソースが監視するように設定されている必要があります。
+- flow_defを使うチュートリアルを見つけました。今も有効ですか？
+- flow_defはバージョン0のAPIで、そのドキュメントは現在別に公開されています。バージョン1は再設計されているため、古い記事のコードを使う前に最新のドキュメントと照らし合わせてください。
+- あまり更新されない文書にもCocoIndexは向いていますか？
+- 恩恵は小さいと考えられます。主な利点は、2回目以降の実行で変更のない処理を省けることです。一度だけ索引化する小さなフォルダーなら、短いスクリプトや、ファイルとチャットできる既製のアプリのほうが準備は少なく済みます。
+- [CocoIndexウェブサイト](https://cocoindex.io) — 製品概要とエディションの比較（2026年12月19日確認）。
+- [CocoIndexドキュメント](https://cocoindex.io/docs) — 概要、インストール、クイックスタート、データベースのパス、埋め込みとコネクターのページ（2026年12月19日確認）。
+- [CocoIndexテレメトリのページ](https://cocoindex.io/docs/about/telemetry/) — 送信される匿名イベントとオプトアウトの方法（2026年12月19日確認）。
+- [GitHubのCocoIndex](https://github.com/cocoindex-io/cocoindex) — ライセンス、README、リリース1.4.0（2026年12月19日確認）。
+- [PyPIのcocoindex](https://pypi.org/project/cocoindex/) — パッケージのバージョン1.4.0とPythonの要件（2026年12月19日確認）。
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/) — 会社のプライバシー条件（最終更新は2026年11月9日）。
+- [CocoIndex 1.2と1.3の変更履歴](https://cocoindex.io/blogs/changelog-111-131/) — 部分更新、コネクター、アップグレードの影響に関する提供元の説明（2026年12月19日確認）。
+- [GitHubのリリース1.4.0](https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0) — SQLiteのインデックスとファイル監視（2026年12月19日確認）。
+- [ライブモードのドキュメント](https://cocoindex.io/docs/programming_guide/live_mode/) — 追いつき実行とライブ実行（2026年12月19日確認）。
+- [バージョン0のドキュメント：フロー定義](https://cocoindex.io/docs-v0/core/flow_def/) — 旧API（2026年12月19日確認）。
+- CocoIndex 是一个开源 Python 框架，底层引擎用 Rust 编写，通过只重新处理发生变化的部分，让向量索引、数据表和知识图谱与不断变化的源数据保持同步。它不是聊天应用，也不是模型运行时，而是为 RAG 系统或 AI 智能体供数的管道层。它的本地模型特点是：嵌入和信息提取可以通过 Ollama 或 sentence-transformers 在你自己的机器上运行。本评测基于 [cocoindex.io](https://cocoindex.io)、[官方文档](https://cocoindex.io/docs) 和 [GitHub 仓库](https://github.com/c
+- **CocoIndex（版本 1.4.0，2026 年 12 月 8 日发布）是一个免费、开源（Apache 2.0）的 Python 框架，只重新处理发生变化的输入，从而让向量索引和其他 AI 数据存储保持最新。** 它构建的是 RAG 和智能体背后的数据管道；它不提供聊天功能，也不附带任何模型。
+- 维护情况：最新版本 1.4.0 发布于 2026 年 12 月 8 日，仓库最近一次推送是 2026 年 12 月 17 日，因此不适用项目停更警告。
+- 本评测基于 CocoIndex 网站、官方文档、GitHub 仓库和 PyPI，均于 2026 年 12 月 19 日查阅。PromptQuorum 没有安装或运行过 CocoIndex，因此未评估速度、内存占用和结果质量。
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/)，页面显示最后更新于 2026 年 11 月 9 日
+- 评测版本：1.4.0，2026 年 12 月 8 日发布。需要终端和 Python 环境，没有图形化安装程序。面向团队的 CocoIndex Plus 版本需另行安装，并使用许可证密钥。
+- 安装指南为 3.11 到 3.13；PyPI 要求 3.11 或更高版本，并列出了 3.14
+- 运行 cocoindex update main.py，修改一个源文件后再运行一次；据文档，只有受影响的文件会被重新处理。若希望持续监视数据源，可对启用了监视的数据源运行 cocoindex update -L main.py（实时模式）。
+- **连接器。** 文档列出的数据源和目标包括本地文件、Amazon S3、Azure Blob、Google Drive、Kafka、PostgreSQL、SQLite、LanceDB、Qdrant、Neo4j、Snowflake 和 BigQuery。1.2 和 1.3 版本新增了 Discord 数据源和实验性的 Google Docs 目标。
+- **1.2.0 到 1.4.0 版本增加了局部更新、新的连接器，以及升级时需要留意的几处行为变化。** 以下内容来自开发方的发布说明和更新日志。
+- **局部更新（1.3.0）。** cocoindex update --select 只运行你指定的组件，可在不处理其余部分的情况下调试管道。
+- **升级后重新分块（1.2.1）。** 文本分割器现在以不同方式划分块边界，升级后的首次运行会对相关文件重新分块，并重做依赖它们的工作。
+- **失败可被发现（1.2.1）。** 非实时模式的 cocoindex update 在出现未处理的失败时以状态码 1 退出，这对 cron 和 CI 任务很重要。
+- **SQLite 搜索（1.4.0）。** SQLite 表目标可以声明全文索引（FTS5）和普通索引。
+- **监视文件夹（1.4.0）。** 被监视的文件在短暂静止后（默认 100 毫秒）才处理，发生变化的文件会并行处理。
+- 开发方将部分新功能标记为实验性，例如 Google Docs 连接器和个人账号登录 Google Drive，这些功能可能更改或移除。
+- 根据该公司 2026 年 11 月 9 日更新的隐私政策，你在自己管道中处理的数据不会传到 CocoIndex Inc。可选的 Google Drive 连接器使用你自行设置的登录来读取文件。
+- 取决于用途。[LlamaIndex](/zh/power-local-llm/llamaindex-rag-framework-review) 和 [Haystack](/zh/power-local-llm/haystack-deepset-rag-framework-review) 是功能更广的 RAG 框架，带有查询时功能；[txtai](/zh/power-local-llm/txtai-embedded-vector-database-review) 把嵌入数据库和自带存储整合在一起；[Cognee](/zh/power-local-llm/cognee-review) 为智能体构建
+- 普通的 cocoindex update 处理完变化就结束，需要你自行安排运行时间。用 cocoindex update -L 启动的实时模式会持续运行并应用变化，前提是管道中的数据源已设置为监视变化。
+- 我看到一篇使用 flow_def 的教程，现在还能用吗？
+- flow_def 属于 0 版 API，其文档现在单独存放。1 版经过重新设计，复制旧教程的代码前请先对照当前文档。
+- 文档很少变化时，还值得用 CocoIndex 吗？
+- 意义可能较小。它的主要好处是在之后的运行中跳过未变化的工作。如果只是给一个小文件夹建一次索引，写个简短脚本或使用现成的文件对话应用，配置更少。
+- [CocoIndex 网站](https://cocoindex.io) — 产品概览和版本对比，2026 年 12 月 19 日查阅。
+- [CocoIndex 文档](https://cocoindex.io/docs) — 概览、安装、快速入门、数据库路径、嵌入和连接器页面，2026 年 12 月 19 日查阅。
+- [CocoIndex 遥测页面](https://cocoindex.io/docs/about/telemetry/) — 发送哪些匿名事件以及如何选择退出，2026 年 12 月 19 日查阅。
+- [GitHub 上的 CocoIndex](https://github.com/cocoindex-io/cocoindex) — 许可证、README 和 1.4.0 版本，2026 年 12 月 19 日查阅。
+- [PyPI 上的 cocoindex](https://pypi.org/project/cocoindex/) — 包版本 1.4.0 和 Python 版本要求，2026 年 12 月 19 日查阅。
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/) — 公司隐私条款，最后更新于 2026 年 11 月 9 日。
+- [CocoIndex 1.2 和 1.3 更新日志](https://cocoindex.io/blogs/changelog-111-131/) — 开发方关于局部更新、连接器和升级影响的说明，2026 年 12 月 19 日查阅。
+- [GitHub 上的 1.4.0 版本](https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0) — SQLite 索引和文件监视，2026 年 12 月 19 日查阅。
+- [实时模式文档](https://cocoindex.io/docs/programming_guide/live_mode/) — 追赶运行与实时运行，2026 年 12 月 19 日查阅。
+- [0 版文档：流程定义](https://cocoindex.io/docs-v0/core/flow_def/) — 旧版 API，2026 年 12 月 19 日查阅。
+- CocoIndex إطار عمل مفتوح المصدر بلغة Python، بمحرك Rust في الأسفل، يُبقي فهارس المتجهات والجداول ورسوم المعرفة متزامنة مع بيانات المصدر المتغيرة بإعادة معالجة ما تغيّر فقط. وهو ليس تطبيق دردشة ولا بيئة تشغيل نماذج: إنه طبقة خطوط المعالجة التي تغذي نظام RAG أو وكيل ذكاء اصطناعي. وجانبه المحلي أن التض
+- **CocoIndex (الإصدار 1.4.0، الصادر في 8 ديسمبر 2026) إطار عمل مجاني ومفتوح المصدر (Apache 2.0) بلغة Python يُبقي فهارس المتجهات ومخازن بيانات الذكاء الاصطناعي الأخرى محدّثة بإعادة معالجة المدخلات المتغيرة فقط.** يبني خط البيانات الذي يقف خلف RAG والوكلاء؛ ولا يدردش ولا يأتي مع أي نموذج.
+- الصيانة: أحدث إصدار، 1.4.0، بتاريخ 8 ديسمبر 2026، وآخر دفع إلى المستودع في 17 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.
+- تستند هذه المراجعة إلى موقع CocoIndex والتوثيق ومستودع GitHub وPyPI، وقد روجعت في 19 ديسمبر 2026. لم تثبّت PromptQuorum برنامج CocoIndex ولم تشغّله، لذا لم تُقيَّم السرعة ولا استهلاك الذاكرة ولا جودة النتائج.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/)، وآخر تحديث لها في 9 نوفمبر 2026 وفق الصفحة
+- الإصدار الذي رُوجع: 1.4.0، الصادر في 8 ديسمبر 2026. يلزم طرفية وبيئة Python؛ ولا يوجد مثبّت رسومي. وتُثبَّت نسخة CocoIndex Plus الموجهة للفرق بشكل منفصل بمفتاح ترخيص.
+- من 3.11 إلى 3.13 في دليل التثبيت؛ وتشترط PyPI الإصدار 3.11 أو أحدث وتذكر 3.14 أيضًا
+- شغّل cocoindex update main.py، ثم غيّر ملف مصدر وشغّله مرة أخرى؛ ويذكر التوثيق أن الملفات المتأثرة فقط تُعاد معالجتها. ولمواصلة مراقبة المصادر، شغّل cocoindex update -L main.py (الوضع المباشر) مع مصدر فُعِّلت فيه المراقبة.
+- **الموصلات.** تشمل المصادر والوجهات المذكورة في التوثيق الملفات المحلية وAmazon S3 وAzure Blob وGoogle Drive وKafka وPostgreSQL وSQLite وLanceDB وQdrant وNeo4j وSnowflake وBigQuery. وأضاف الإصداران 1.2 و1.3 مصدر Discord ووجهة Google Docs تجريبية.
+- ما الذي تغيّر بين 1.1.1 و1.4.0؟
+- **تضيف الإصدارات من 1.2.0 إلى 1.4.0 التحديث الجزئي وموصلات جديدة وبعض التغييرات في السلوك التي تهمّك عند الترقية.** النقاط التالية مأخوذة من ملاحظات الإصدار وسجل التغييرات لدى المطوّر.
+- **التحديث الجزئي (1.3.0).** يشغّل cocoindex update --select المكوّنات التي تحددها فقط، فتفحص جزءًا من خط المعالجة دون معالجة الباقي.
+- **إعادة التقطيع عند الترقية (1.2.1).** صار مقسّم النص يضع حدود المقاطع بطريقة مختلفة، فيعيد أول تشغيل بعد الترقية تقطيع الملفات المعنية ويكرر العمل المعتمد عليها.
+- **ظهور حالات الإخفاق (1.2.1).** ينتهي cocoindex update خارج الوضع المباشر الآن برمز 1 عند وجود إخفاق غير معالَج، وهذا مهم لمهام cron وCI.
+- **البحث في SQLite (1.4.0).** يمكن لوجهات جداول SQLite التصريح بفهارس نص كامل (FTS5) وفهارس عادية.
+- **المجلدات المراقَبة (1.4.0).** يُعالَج الملف المراقَب بعد فترة هدوء قصيرة (100 ملي ثانية افتراضيًا)، وتُعالَج الملفات المتغيرة بالتوازي.
+- يصنّف المطوّر بعض الميزات الجديدة على أنها تجريبية، مثل موصل Google Docs وتسجيل الدخول الشخصي إلى Google Drive، وقد تتغير أو تُزال.
+- تقول سياسة الخصوصية لدى الشركة، المحدَّثة في 9 نوفمبر 2026، إن البيانات التي تعالجها في خطوطك الخاصة لا تصل إلى CocoIndex Inc. ويقرأ موصل Google Drive الاختياري الملفات بتسجيل دخول تهيّئه أنت.
+- يتوقف ذلك على المهمة. [LlamaIndex](/ar/power-local-llm/llamaindex-rag-framework-review) و[Haystack](/ar/power-local-llm/haystack-deepset-rag-framework-review) إطارا RAG أوسع يقدمان ميزات وقت الاستعلام، ويجمع [txtai](/ar/power-local-llm/txtai-embedded-vector-database-review) قاعدة تضمينات مع تخزين خا
+- كيف أبقي الفهرس محدّثًا باستمرار؟
+- يعالج cocoindex update العادي ما تغيّر ثم يتوقف، لذا تجدول تشغيله بنفسك. أما الوضع المباشر، الذي يبدأ بالأمر cocoindex update -L، فيبقى قيد التشغيل ويطبق التغييرات، بشرط أن يكون المصدر في خطك مهيأً لمراقبتها.
+- وجدت شرحًا يستخدم flow_def، فهل ما زال صالحًا؟
+- ينتمي flow_def إلى واجهة الإصدار 0 التي صار توثيقها منفصلًا. أُعيد تصميم الإصدار 1، لذا قارن الشرح القديم بالتوثيق الحالي قبل نسخ شيفرته.
+- هل يستحق CocoIndex الاستخدام مع مستندات نادرًا ما تتغير؟
+- غالبًا بدرجة أقل. فائدته الأساسية تخطي العمل غير المتغير في التشغيلات اللاحقة. ولمجلد صغير تفهرسه مرة واحدة، يتطلب سكربت قصير أو تطبيق جاهز للدردشة مع ملفاتك إعدادًا أقل.
+- [موقع CocoIndex](https://cocoindex.io) — نظرة عامة على المنتج ومقارنة النسخ، روجع في 19 ديسمبر 2026.
+- [توثيق CocoIndex](https://cocoindex.io/docs) — صفحات النظرة العامة والتثبيت والبدء السريع ومسار قاعدة البيانات والتضمين والموصلات، روجعت في 19 ديسمبر 2026.
+- [صفحة القياس عن بُعد في CocoIndex](https://cocoindex.io/docs/about/telemetry/) — الأحداث المجهولة التي تُرسل وكيفية إيقافها، روجعت في 19 ديسمبر 2026.
+- [CocoIndex على GitHub](https://github.com/cocoindex-io/cocoindex) — الترخيص وملف README والإصدار 1.4.0، روجع في 19 ديسمبر 2026.
+- [cocoindex على PyPI](https://pypi.org/project/cocoindex/) — إصدار الحزمة 1.4.0 ومتطلب Python، روجع في 19 ديسمبر 2026.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/) — شروط الخصوصية لدى الشركة، آخر تحديث في 9 نوفمبر 2026.
+- [سجل تغييرات CocoIndex 1.2 و1.3](https://cocoindex.io/blogs/changelog-111-131/) — ملاحظات المطوّر عن التحديث الجزئي والموصلات وآثار الترقية، روجع في 19 ديسمبر 2026.
+- [الإصدار 1.4.0 على GitHub](https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0) — فهارس SQLite ومراقبة الملفات، روجع في 19 ديسمبر 2026.
+- [توثيق الوضع المباشر](https://cocoindex.io/docs/programming_guide/live_mode/) — تشغيل اللحاق والتشغيل المباشر، روجع في 19 ديسمبر 2026.
+- [توثيق الإصدار 0: تعريف التدفق](https://cocoindex.io/docs-v0/core/flow_def/) — الواجهة القديمة، روجع في 19 ديسمبر 2026.
+- CocoIndex는 Rust 엔진 위에서 동작하는 오픈소스 Python 프레임워크로, 변경된 부분만 다시 처리해 벡터 인덱스, 테이블, 지식 그래프를 원본 데이터와 동기화합니다. 채팅 앱이나 모델 런타임이 아니라 RAG 시스템과 AI 에이전트에 데이터를 공급하는 파이프라인 계층입니다. 로컬 모델 측면에서는 임베딩과 추출을 Ollama 또는 sentence-transformers로 사용자 기기에서 실행할 수 있습니다. 이 리뷰는 [cocoindex.io](https://cocoindex.io), [공식 문서](https://cocoi
+- **CocoIndex(버전 1.4.0, 2026년 12월 8일 출시)는 변경된 입력만 다시 처리해 벡터 인덱스와 기타 AI 데이터 저장소를 최신 상태로 유지하는 무료 오픈소스(Apache 2.0) Python 프레임워크입니다.** RAG와 에이전트 뒤에서 데이터 파이프라인을 구성하며, 대화 기능이나 모델은 제공하지 않습니다.
+- 유지보수: 최신 릴리스 1.4.0은 2026년 12월 8일에 나왔고 저장소의 마지막 푸시는 2026년 12월 17일이므로 방치된 프로젝트 경고는 해당하지 않습니다.
+- 이 리뷰는 CocoIndex 웹사이트, 문서, GitHub 저장소, PyPI를 2026년 12월 19일에 확인한 내용을 바탕으로 합니다. PromptQuorum은 CocoIndex를 설치하거나 실행하지 않았으므로 속도, 메모리 사용량, 결과 품질은 평가하지 않았습니다.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/), 페이지에 따르면 최종 업데이트는 2026년 11월 9일
+- 확인한 버전: 1.4.0(2026년 12월 8일 출시). 터미널과 Python 환경이 필요하며 그래픽 설치 프로그램은 없습니다. 팀용 CocoIndex Plus 에디션은 라이선스 키로 별도 설치합니다.
+- 설치 가이드에는 3.11에서 3.13까지, PyPI는 3.11 이상을 요구하며 3.14도 표시합니다
+- cocoindex update main.py를 실행하고 원본 파일을 수정한 뒤 다시 실행합니다. 문서에 따르면 영향을 받은 파일만 다시 처리됩니다. 원본을 계속 감시하려면 감시를 켠 원본을 두고 cocoindex update -L main.py(라이브 모드)를 실행합니다.
+- **커넥터.** 문서에 나열된 원본과 대상에는 로컬 파일, Amazon S3, Azure Blob, Google Drive, Kafka, PostgreSQL, SQLite, LanceDB, Qdrant, Neo4j, Snowflake, BigQuery가 있습니다. 1.2와 1.3 릴리스에서 Discord 원본과 실험적인 Google Docs 대상이 추가되었습니다.
+- 1.1.1에서 1.4.0까지 무엇이 달라졌습니까?
+- **1.2.0에서 1.4.0까지의 릴리스는 부분 업데이트, 새 커넥터, 업그레이드할 때 알아야 할 동작 변경을 추가했습니다.** 아래 내용은 제작사의 릴리스 노트와 변경 기록을 바탕으로 합니다.
+- **부분 업데이트(1.3.0).** cocoindex update --select는 지정한 컴포넌트만 실행하므로 나머지를 처리하지 않고 파이프라인 일부를 점검할 수 있습니다.
+- **업그레이드 시 재분할(1.2.1).** 텍스트 분할기의 청크 경계가 달라져, 업그레이드 후 첫 실행에서 해당 파일을 다시 분할하고 그에 의존하는 작업을 다시 수행합니다.
+- **실패 감지(1.2.1).** 라이브 모드가 아닌 cocoindex update는 처리되지 않은 실패가 있으면 종료 상태 1을 반환합니다. cron과 CI 작업에서 중요합니다.
+- **SQLite 검색(1.4.0).** SQLite 테이블 대상에 전문 검색(FTS5) 인덱스와 일반 인덱스를 선언할 수 있습니다.
+- **감시 폴더(1.4.0).** 감시 중인 파일은 잠시 변경이 없을 때(기본 100밀리초) 처리되며, 변경된 파일은 나란히 처리됩니다.
+- Google Docs 커넥터와 개인 계정 Google Drive 로그인 등 일부 새 기능은 제작사가 실험적이라고 표시하므로 바뀌거나 제거될 수 있습니다.
+- 2026년 11월 9일에 갱신된 회사의 개인정보처리방침에 따르면 사용자가 자체 파이프라인에서 처리하는 데이터는 CocoIndex Inc에 전달되지 않습니다. 선택 사항인 Google Drive 커넥터는 사용자가 직접 설정한 로그인으로 파일을 읽습니다.
+- 목적에 따라 다릅니다. [LlamaIndex](/ko/power-local-llm/llamaindex-rag-framework-review)와 [Haystack](/ko/power-local-llm/haystack-deepset-rag-framework-review)은 질의 시점 기능을 갖춘 더 폭넓은 RAG 프레임워크이고, [txtai](/ko/power-local-llm/txtai-embedded-vector-database-review)는 임베딩 데이터베이스와 자체 저장소를 함께 제공하며, [Cognee](/ko/power-l
+- 인덱스를 계속 최신으로 유지하려면 어떻게 합니까?
+- 일반 cocoindex update는 변경분을 처리하고 종료하므로 실행 일정은 직접 정해야 합니다. cocoindex update -L로 시작하는 라이브 모드는 계속 실행되며 변경을 반영하지만, 파이프라인의 원본이 변경을 감시하도록 설정되어 있어야 합니다.
+- flow_def를 쓰는 예제를 찾았습니다. 지금도 유효합니까?
+- flow_def는 버전 0 API에 속하며 해당 문서는 현재 따로 제공됩니다. 버전 1은 다시 설계되었으므로 예전 예제의 코드를 복사하기 전에 최신 문서와 대조하세요.
+- 잘 바뀌지 않는 문서에도 CocoIndex를 쓸 만합니까?
+- 효과는 적을 수 있습니다. 주된 장점은 이후 실행에서 바뀌지 않은 작업을 건너뛰는 것입니다. 한 번만 인덱싱하는 작은 폴더라면 짧은 스크립트나 파일과 대화하는 완성형 앱이 설정이 더 적습니다.
+- [CocoIndex 웹사이트](https://cocoindex.io) — 제품 개요와 에디션 비교, 2026년 12월 19일 확인.
+- [CocoIndex 문서](https://cocoindex.io/docs) — 개요, 설치, 퀵스타트, 데이터베이스 경로, 임베딩과 커넥터 페이지, 2026년 12월 19일 확인.
+- [CocoIndex 텔레메트리 페이지](https://cocoindex.io/docs/about/telemetry/) — 전송되는 익명 이벤트와 거부 방법, 2026년 12월 19일 확인.
+- [GitHub의 CocoIndex](https://github.com/cocoindex-io/cocoindex) — 라이선스, README, 릴리스 1.4.0, 2026년 12월 19일 확인.
+- [PyPI의 cocoindex](https://pypi.org/project/cocoindex/) — 패키지 버전 1.4.0과 Python 요구 사항, 2026년 12월 19일 확인.
+- [CocoIndex Privacy Policy](https://cocoindex.io/privacy-policy/) — 회사의 개인정보 조건, 2026년 11월 9일 최종 업데이트.
+- [CocoIndex 1.2·1.3 변경 기록](https://cocoindex.io/blogs/changelog-111-131/) — 부분 업데이트, 커넥터, 업그레이드 영향에 대한 제작사 설명, 2026년 12월 19일 확인.
+- [GitHub의 릴리스 1.4.0](https://github.com/cocoindex-io/cocoindex/releases/tag/v1.4.0) — SQLite 인덱스와 파일 감시, 2026년 12월 19일 확인.
+- [라이브 모드 문서](https://cocoindex.io/docs/programming_guide/live_mode/) — 따라잡기 실행과 라이브 실행, 2026년 12월 19일 확인.
+- [버전 0 문서: 플로우 정의](https://cocoindex.io/docs-v0/core/flow_def/) — 이전 API, 2026년 12월 19일 확인.
