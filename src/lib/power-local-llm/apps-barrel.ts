@@ -185,6 +185,7 @@ import { app as app_llm_radar } from './apps/llm-radar'
 import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_deepchat } from './apps/deepchat'
 import { app as app_open_notebook } from './apps/open-notebook'
+import { app as app_librephotos } from './apps/librephotos'
 import { app as app_frigate } from './apps/frigate'
 import { app as app_gpt_researcher } from './apps/gpt-researcher'
 import { app as app_fish_speech } from './apps/fish-speech'
@@ -891,6 +892,7 @@ export const localAiApps: ToolRecord[] = [
   app_docsgpt,
   app_deepchat,
   app_open_notebook,
+  app_librephotos,
   app_frigate,
   app_gpt_researcher,
   app_fish_speech,

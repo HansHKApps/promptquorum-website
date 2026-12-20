@@ -1400,6 +1400,7 @@ const HUB_THEMES: Array<{
       'pixlstash-review',
       'photoprism-review',
       'photoview-review',
+      'librephotos-review',
       'ente-photos-review',
       'immich-review',
       'facet-review',
