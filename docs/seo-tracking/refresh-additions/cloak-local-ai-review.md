@@ -1,0 +1,421 @@
+
+## 2026-12-20 (vs origin/main)
+- Cloak AI Review: Polyaura Cloak, Offline AI on iPhone
+- Cloak AI Review: Polyaura Cloak, Offline AI on iPhone
+- Polyaura Cloak: Offline AI, formerly listed as Cloak: Local AI, is a paid-once chat app for iPhone and iPad from Polyaura LLC. According to the developer, the AI runs on the device after a one-time model download, with no account. This review reflects the App Store listing, Polyaura\'s website and i
+- Polyaura Cloak (formerly Cloak: Local AI) review: a paid-once offline AI chat app for iPhone and iPad. Price, privacy, version and open questions.
+- Cloak AI review: what Polyaura Cloak runs on iPhone and iPad, what it costs, what the privacy policy says it sends out and what is unverified.
+- iPhone and iPad owners who want to know what Polyaura Cloak runs on the device, what it sends to the developer and what the sources confirm and do not.
+- **Polyaura Cloak: Offline AI (formerly Cloak: Local AI) is a paid-once iPhone and iPad chat app that, according to its developer, runs the AI on the device.** **It costs $19.99 in the US store, and the privacy policy says Polyaura never receives your conversations.**
+- According to the developer, yes: after a one-time model download the AI runs on the device and Polyaura never receives conversations. This review did not try the app or inspect its network traffic.
+- One-time purchase of $19.99 in the US [App Store](https://apps.apple.com/us/app/polyaura-cloak-offline-ai/id6781878402), with no subscription (checked 20 December 2026).
+- The listing shows English as the only language.
+- Polyaura Cloak: Offline AI is a paid-once iPhone and iPad chat app that, according to its developer, answers on the device without an account once its model has downloaded.
+- You buy the app once, open it and chat; there is no model to pick. To test the claim, turn on airplane mode after the model has downloaded and send a message.
+- Developer: Polyaura LLC publishes the app, and its website structured data names Alex Sahinidis as founder.
+- Requirements: iOS or iPadOS 18.0 or later. The listing is rated 18+.
+- Updates: version 1.2.17 was released on 17 December 2026.
+- Code: closed source, so the privacy claims cannot be checked in code.
+- This review is based on the App Store listing, Apple\'s lookup data, Polyaura\'s website and its privacy policy, checked on 20 December 2026. It involved no hands-on use, network inspection or benchmarking.
+- **Polyaura Cloak: Offline AI is a chat assistant with the subtitle "Unmetered AI you own."** You open the app, a recommended model is prepared for you and you chat, without picking a model or setting anything up. It also offers Voice Memos and a weekly look back called Recap.
+- The developer\'s story starts with a trip to a Greek island without phone coverage, which led to the idea of an AI that works offline. Other products share the Cloak name; this review covers only the app published by Polyaura.
+- **Chat.** Once the model is on the device, the policy says the AI works without an internet connection. The app description says that on devices with Apple Intelligence you can start without downloading a separate AI model.
+- A separate Mac version, Cloak: Local AI Chat, was not found in the App Store on 20 December 2026, and Polyaura\'s former Mac page forwards to the iPhone page.
+- [App Store](https://apps.apple.com/us/app/polyaura-cloak-offline-ai/id6781878402) ("Polyaura Cloak: Offline AI", paid download, iOS or iPadOS 18.0 or later)
+- [polyaura.com/cloak](https://polyaura.com/cloak/) (official product page, plus the [changelog](https://polyaura.com/changelog/))
+- [Polyaura privacy policy](https://polyaura.com/privacy) (covers iPhone and iPad; last updated 19 December 2026)
+- Version reviewed: 1.2.17 of 17 December 2026 (release note "Bug fixes and improvements"). The app is a one-time purchase of $19.99 in the US store, with no subscription and no in-app purchases according to Polyaura. Version 1.1 (30 September 2026) added Voice Memos and removed message and memo limit
+- **No setup.** No account and no model picking; the recommended model is downloaded and prepared automatically.
+- The app sends Polyaura two optional things. One is an answer to a setup question ("What will you use Cloak for?"), with an optional text of up to 300 characters and a random ID per answer. The other, only if you switch on "Share feature-use counts" (off by default, with confirmation that you are 18 
+- **iPhone or iPad owners** who want a simple, paid-once chat app with no account and no model to choose.
+- **People who want voice memos or a weekly look back processed on the phone itself.**
+- **Network traffic.** The policy and privacy label are the developer\'s statements; neither was compared with the app\'s actual requests.
+- **A Mac version.** No Mac listing was found on 20 December 2026, and the sources give no reason.
+- **Reputation.** The listing showed only four ratings at the time of checking.
+- $4.99 once / Closed source
+- None of the sources name it. The privacy policy says Cloak downloads its models from Hugging Face, and Polyaura\'s own app comparison says there is one recommended model, chosen by Cloak.
+- Is there a Mac version of Cloak?
+- Not found. On 20 December 2026 the App Store had no listing for Cloak: Local AI Chat for Mac, Polyaura\'s Mac page forwarded to the iPhone page and the privacy policy covered iPhone and iPad only.
+- No. The listing and Polyaura\'s site cover iPhone and iPad.
+- Polyaura\'s product page says Cloak answers in airplane mode after a one-time model download. Turn on airplane mode after the download and send a message. This review did not run that test.
+- Is there a cheaper or free alternative to Cloak?
+- Yes. Locally AI is free in the App Store, and Private LLM is a one-time purchase of $4.99 in the US store, against $19.99 for Cloak (checked 20 December 2026).
+- Which languages does Cloak support?
+- The App Store listing shows English only. The sources do not say how well the model answers in other languages. Locally AI lists several languages in its listing.
+- Polyaura Cloak: Offline AI is a small, paid-once chat app that, according to its developer, prepares one recommended model and answers on the device, with Voice Memos and Recap. Its privacy policy is specific about what is sent, but the model is not named, the code is closed and nothing was tested h
+- [Polyaura Cloak: Offline AI on the App Store](https://apps.apple.com/us/app/polyaura-cloak-offline-ai/id6781878402) — description, price, privacy label, requirements and ratings, checked 20 December 2026.
+- [Apple lookup data for Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — version, release dates, price and file size, checked 20 December 2026.
+- [Polyaura: Cloak](https://polyaura.com/cloak/) and its [changelog](https://polyaura.com/changelog/) — product page, feature list and release history, checked 20 December 2026.
+- [Polyaura privacy policy](https://polyaura.com/privacy) — data flow, survey, feature-use counts and processors, last updated 19 December 2026.
+- [Polyaura\'s offline app comparison](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — the maker\'s own statements on the model and cloud use, checked 20 December 2026.
+- [Polyaura\'s former Mac page](https://polyaura.com/cloak/mac/) — forwards to the iPhone page, checked 20 December 2026.
+- [Compass - Local AI Review](/power-local-llm/compass-local-ai-review) — a free iPhone chat app that used Apple Intelligence; no longer in the App Store (checked 20 December 2026).
+- Cloak AI Review: Polyaura Cloak, Offline AI on iPhone
+- Cloak AI review: what Polyaura Cloak runs on iPhone and iPad, what it costs, what the privacy policy says it sends out and what is unverified.
+- iPhone and iPad users evaluating an offline AI chat app
+- Polyaura Cloak: Offline AI
+- Cloak AI Test: Polyaura Cloak, Offline-KI auf dem iPhone
+- Cloak AI Test: Polyaura Cloak, Offline-KI auf dem iPhone
+- Polyaura Cloak: Offline AI, zuvor als Cloak: Local AI gelistet, ist eine Chat-App zum Einmalkauf für iPhone und iPad von Polyaura LLC. Laut Entwickler läuft die KI nach einem einmaligen Modell-Download auf dem Gerät, ohne Konto. Dieser Test stützt sich auf den App-Store-Eintrag, die Website von Poly
+- Polyaura Cloak (ehemals Cloak: Local AI) im Test: Offline-KI-Chat für iPhone und iPad zum Einmalkauf. Preis, Datenschutz, Version und offene Fragen.
+- Cloak AI Test: was Polyaura Cloak auf iPhone und iPad ausführt, was es kostet, was laut Datenschutzerklärung gesendet wird und was unbelegt ist.
+- Menschen mit iPhone oder iPad, die wissen wollen, was Polyaura Cloak auf dem Gerät ausführt, was es an den Entwickler sendet und was die Quellen belegen und was nicht.
+- **Polyaura Cloak: Offline AI (ehemals Cloak: Local AI) ist eine Chat-App zum Einmalkauf für iPhone und iPad, die laut Entwickler die KI auf dem Gerät ausführt.** **Sie kostet 22,99 € im deutschen Store, und laut Datenschutzerklärung erhält Polyaura Ihre Gespräche nie.**
+- Laut Entwickler ja: Nach einem einmaligen Modell-Download läuft die KI auf dem Gerät, und Polyaura erhält nie Gespräche. Dieser Test hat die App weder ausprobiert noch ihren Netzwerkverkehr untersucht.
+- Einmalkauf für 22,99 € im deutschen [App Store](https://apps.apple.com/de/app/polyaura-cloak-offline-ai/id6781878402), ohne Abo (geprüft am 20. Dezember 2026).
+- Der Eintrag nennt Englisch als einzige Sprache.
+- Polyaura Cloak: Offline AI ist eine Chat-App zum Einmalkauf für iPhone und iPad, die laut Entwickler nach dem Modell-Download ohne Konto auf dem Gerät antwortet.
+- Sie kaufen die App einmal, öffnen sie und chatten; ein Modell müssen Sie nicht wählen. Zum Prüfen der Aussage aktivieren Sie nach dem Modell-Download den Flugmodus und senden eine Nachricht.
+- Entwickler: Polyaura LLC veröffentlicht die App; die strukturierten Daten der Website nennen Alex Sahinidis als Gründer.
+- Voraussetzungen: iOS oder iPadOS 18.0 oder neuer. Der Eintrag ist ab 18 Jahren freigegeben.
+- Updates: Version 1.2.17 erschien am 17. Dezember 2026.
+- Code: Closed Source, die Datenschutzaussagen lassen sich also nicht im Code prüfen.
+- Dieser Test beruht auf dem App-Store-Eintrag, den Lookup-Daten von Apple, der Website von Polyaura und der Datenschutzerklärung, geprüft am 20. Dezember 2026. Es gab keine praktische Nutzung, keine Netzwerkanalyse und keinen Benchmark.
+- **Polyaura Cloak: Offline AI ist ein Chat-Assistent mit dem Untertitel „Unmetered AI you own.“** Sie öffnen die App, ein empfohlenes Modell wird für Sie vorbereitet, und Sie chatten, ohne ein Modell zu wählen oder etwas einzurichten. Dazu kommen Sprachmemos und ein Wochenrückblick namens Recap.
+- Die Geschichte des Entwicklers beginnt mit einer Reise auf eine griechische Insel ohne Mobilfunk, aus der die Idee einer offline nutzbaren KI entstand. Auch andere Produkte heißen Cloak; dieser Test behandelt nur die App von Polyaura.
+- **Chat.** Ist das Modell auf dem Gerät, funktioniert die KI laut Richtlinie ohne Internetverbindung. Laut App-Beschreibung können Sie auf Geräten mit Apple Intelligence loslegen, ohne ein separates KI-Modell zu laden.
+- Eine separate Mac-Version, Cloak: Local AI Chat, wurde am 20. Dezember 2026 im App Store nicht gefunden, und die frühere Mac-Seite von Polyaura leitet auf die iPhone-Seite weiter.
+- [App Store](https://apps.apple.com/de/app/polyaura-cloak-offline-ai/id6781878402) („Polyaura Cloak: Offline AI“, kostenpflichtiger Download, ab iOS oder iPadOS 18.0)
+- [polyaura.com/cloak](https://polyaura.com/cloak/) (offizielle Produktseite, dazu das [Changelog](https://polyaura.com/changelog/))
+- [Datenschutzerklärung von Polyaura](https://polyaura.com/privacy) (gilt für iPhone und iPad; zuletzt aktualisiert am 19. Dezember 2026)
+- Geprüfte Version: 1.2.17 vom 17. Dezember 2026 (Versionshinweis „Bug fixes and improvements“). Die App ist ein Einmalkauf für 22,99 € im deutschen Store, laut Polyaura ohne Abo und ohne In-App-Käufe. Version 1.1 (30. September 2026) brachte Sprachmemos und hob die Grenzen für Nachrichten und Memos a
+- Die App sendet Polyaura zwei optionale Dinge. Erstens die Antwort auf eine Frage bei der Einrichtung („What will you use Cloak for?“), auf Wunsch mit Text von bis zu 300 Zeichen und einer zufälligen Kennung je Antwort. Zweitens, nur wenn Sie „Share feature-use counts“ einschalten (standardmäßig aus,
+- **Besitzer von iPhone oder iPad,** die eine einfache Chat-App zum Einmalkauf ohne Konto und ohne Modellauswahl möchten.
+- **Menschen, die Sprachmemos oder einen Wochenrückblick auf dem Telefon selbst verarbeiten möchten.**
+- **Netzwerkverkehr.** Richtlinie und Datenschutzlabel sind Aussagen des Entwicklers; keine wurde mit den tatsächlichen Anfragen der App verglichen.
+- **Eine Mac-Version.** Am 20. Dezember 2026 wurde kein Mac-Eintrag gefunden, und die Quellen nennen keinen Grund.
+- **Reputation.** Der Eintrag zeigte zum Prüfzeitpunkt nur vier Bewertungen.
+- 5,99 € einmalig / Closed Source
+- Keine der Quellen nennt es. Laut Datenschutzerklärung lädt Cloak seine Modelle von Hugging Face, und der App-Vergleich von Polyaura spricht von einem empfohlenen Modell, das Cloak auswählt.
+- Gibt es eine Mac-Version von Cloak?
+- Nicht gefunden. Am 20. Dezember 2026 gab es im App Store keinen Eintrag für Cloak: Local AI Chat für den Mac, die Mac-Seite von Polyaura leitete auf die iPhone-Seite weiter, und die Datenschutzerklärung nannte nur iPhone und iPad.
+- Nein. Der Eintrag und die Website von Polyaura decken iPhone und iPad ab.
+- Laut Produktseite von Polyaura antwortet Cloak nach einem einmaligen Modell-Download auch im Flugmodus. Aktivieren Sie nach dem Download den Flugmodus und senden Sie eine Nachricht. Dieser Test hat das nicht durchgeführt.
+- Gibt es eine günstigere oder kostenlose Alternative zu Cloak?
+- Ja. Locally AI ist im App Store kostenlos, und Private LLM kostet einmalig 5,99 € im deutschen Store, Cloak dagegen 22,99 € (geprüft am 20. Dezember 2026).
+- Der App-Store-Eintrag nennt nur Englisch. Wie gut das Modell auf Deutsch antwortet, sagen die Quellen nicht. Locally AI führt in seinem Eintrag auch Deutsch auf.
+- Polyaura Cloak: Offline AI ist eine kleine Chat-App zum Einmalkauf, die laut Entwickler ein empfohlenes Modell vorbereitet und auf dem Gerät antwortet, mit Sprachmemos und Recap. Die Datenschutzerklärung ist konkret darin, was gesendet wird, doch das Modell wird nicht genannt, der Code ist geschloss
+- [Polyaura Cloak: Offline AI im App Store](https://apps.apple.com/de/app/polyaura-cloak-offline-ai/id6781878402) — Beschreibung, Preis, Datenschutzlabel, Voraussetzungen und Bewertungen, geprüft am 20. Dezember 2026.
+- [Apple-Lookup-Daten zu Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — Version, Veröffentlichungsdaten, Preis und Dateigröße, geprüft am 20. Dezember 2026.
+- [Polyaura: Cloak](https://polyaura.com/cloak/) und das [Changelog](https://polyaura.com/changelog/) — Produktseite, Funktionsliste und Versionsverlauf, geprüft am 20. Dezember 2026.
+- [Datenschutzerklärung von Polyaura](https://polyaura.com/privacy) — Datenfluss, Umfrage, Nutzungszähler und Auftragsverarbeiter, zuletzt aktualisiert am 19. Dezember 2026.
+- [App-Vergleich von Polyaura](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — Angaben des Herstellers zu Modell und Cloud-Nutzung, geprüft am 20. Dezember 2026.
+- [Frühere Mac-Seite von Polyaura](https://polyaura.com/cloak/mac/) — leitet auf die iPhone-Seite weiter, geprüft am 20. Dezember 2026.
+- [Compass-Local-AI-Test](/de/power-local-llm/compass-local-ai-review) — eine kostenlose iPhone-Chat-App, die Apple Intelligence nutzte; nicht mehr im App Store (geprüft am 20. Dezember 2026).
+- Reseña de Cloak AI: IA sin conexión de Polyaura en iPhone
+- Reseña de Cloak AI: IA sin conexión de Polyaura en iPhone
+- Polyaura Cloak: Offline AI, antes publicada como Cloak: Local AI, es una app de chat de pago único para iPhone y iPad de Polyaura LLC. Según el desarrollador, la IA se ejecuta en el dispositivo tras una única descarga del modelo, sin cuenta. Esta reseña refleja la ficha de la App Store, el sitio web
+- Reseña de Polyaura Cloak (antes Cloak: Local AI): chat de IA sin conexión de pago único para iPhone y iPad. Precio, privacidad, versión y dudas.
+- Reseña de Cloak AI: qué ejecuta Polyaura Cloak en iPhone y iPad, cuánto cuesta, qué envía según la política de privacidad y qué está sin verificar.
+- Personas con iPhone o iPad que quieren saber qué ejecuta Polyaura Cloak en el dispositivo, qué envía al desarrollador y qué confirman y qué no confirman las fuentes.
+- **Polyaura Cloak: Offline AI (antes Cloak: Local AI) es una app de chat de pago único para iPhone y iPad que, según su desarrollador, ejecuta la IA en el dispositivo.** **Cuesta 22,99 € en la tienda de España y la política de privacidad dice que Polyaura nunca recibe tus conversaciones.**
+- Según el desarrollador, sí: tras una única descarga del modelo, la IA se ejecuta en el dispositivo y Polyaura nunca recibe las conversaciones. Esta reseña no probó la app ni inspeccionó su tráfico de red.
+- Compra única de 22,99 € en la [App Store](https://apps.apple.com/es/app/polyaura-cloak-offline-ai/id6781878402) de España, sin suscripción (comprobado el 20 de diciembre de 2026).
+- La ficha muestra el inglés como único idioma.
+- Polyaura Cloak: Offline AI es una app de chat de pago único para iPhone y iPad que, según su desarrollador, responde en el dispositivo y sin cuenta una vez descargado el modelo.
+- Compras la app una vez, la abres y chateas; no hay que elegir un modelo. Para comprobar la afirmación, activa el modo avión tras descargar el modelo y envía un mensaje.
+- Desarrollador: Polyaura LLC publica la app, y los datos estructurados de su web nombran a Alex Sahinidis como fundador.
+- Requisitos: iOS o iPadOS 18.0 o posterior. La ficha tiene clasificación 18+.
+- Actualizaciones: la versión 1.2.17 se publicó el 17 de diciembre de 2026.
+- Código: cerrado, así que las afirmaciones de privacidad no se pueden comprobar en el código.
+- Esta reseña se basa en la ficha de la App Store, los datos de consulta de Apple, el sitio web de Polyaura y su política de privacidad, comprobados el 20 de diciembre de 2026. No hubo uso práctico, inspección de red ni pruebas de rendimiento.
+- **Polyaura Cloak: Offline AI es un asistente de chat con el subtítulo «Unmetered AI you own.»** Abres la app, se prepara un modelo recomendado y chateas, sin elegir modelo ni configurar nada. También ofrece notas de voz y un resumen semanal llamado Recap.
+- La historia del desarrollador parte de un viaje a una isla griega sin cobertura móvil, que le llevó a la idea de una IA que funcione sin conexión. Otros productos comparten el nombre Cloak; esta reseña trata solo la app publicada por Polyaura.
+- **Chat.** Cuando el modelo está en el dispositivo, la política dice que la IA funciona sin conexión a internet. La descripción de la app indica que en dispositivos con Apple Intelligence puedes empezar sin descargar un modelo de IA aparte.
+- El 20 de diciembre de 2026 no se encontró en la App Store una versión aparte para Mac, Cloak: Local AI Chat, y la antigua página de Mac de Polyaura redirige a la de iPhone.
+- [App Store](https://apps.apple.com/es/app/polyaura-cloak-offline-ai/id6781878402) («Polyaura Cloak: Offline AI», descarga de pago, iOS o iPadOS 18.0 o posterior)
+- [polyaura.com/cloak](https://polyaura.com/cloak/) (página oficial del producto y [registro de cambios](https://polyaura.com/changelog/))
+- [Política de privacidad de Polyaura](https://polyaura.com/privacy) (cubre iPhone y iPad; última actualización el 19 de diciembre de 2026)
+- Versión revisada: 1.2.17, del 17 de diciembre de 2026 (nota de versión «Bug fixes and improvements»). La app es una compra única de 22,99 € en la tienda de España, sin suscripción ni compras dentro de la app según Polyaura. La versión 1.1 (30 de septiembre de 2026) añadió Notas de voz y eliminó los 
+- La app envía a Polyaura dos elementos opcionales. Uno es la respuesta a una pregunta de configuración («What will you use Cloak for?»), con un texto opcional de hasta 300 caracteres y un identificador aleatorio por respuesta. El otro, solo si activas «Share feature-use counts» (desactivado por defec
+- **Personas con iPhone o iPad** que quieren una app de chat sencilla de pago único, sin cuenta y sin modelo que elegir.
+- **Quienes quieren procesar notas de voz o un resumen semanal en el propio teléfono.**
+- **Tráfico de red.** La política y la etiqueta de privacidad son declaraciones del desarrollador; ninguna se contrastó con las solicitudes reales de la app.
+- **Una versión de Mac.** El 20 de diciembre de 2026 no se encontró ninguna ficha para Mac y las fuentes no dan ningún motivo.
+- **Reputación.** La ficha mostraba solo cuatro valoraciones en el momento de la comprobación.
+- 5,99 € una vez / Código cerrado
+- Ninguna fuente lo nombra. La política de privacidad dice que Cloak descarga sus modelos de Hugging Face, y la comparativa de apps de Polyaura habla de un modelo recomendado que elige Cloak.
+- ¿Hay una versión de Cloak para Mac?
+- No se encontró. El 20 de diciembre de 2026 la App Store no tenía ficha de Cloak: Local AI Chat para Mac, la página de Mac de Polyaura redirigía a la de iPhone y la política de privacidad solo cubría iPhone y iPad.
+- No. La ficha y el sitio de Polyaura cubren iPhone y iPad.
+- ¿Cómo puedo comprobar yo mismo que funciona sin conexión?
+- La página del producto de Polyaura dice que Cloak responde en modo avión tras una única descarga del modelo. Activa el modo avión después de la descarga y envía un mensaje. Esta reseña no hizo esa prueba.
+- ¿Hay una alternativa más barata o gratuita a Cloak?
+- Sí. Locally AI es gratis en la App Store y Private LLM cuesta 5,99 € en un pago único en la tienda de España, frente a los 22,99 € de Cloak (comprobado el 20 de diciembre de 2026).
+- ¿Cloak funciona en español?
+- La ficha de la App Store solo indica inglés. Las fuentes no dicen qué tal responde el modelo en español. Locally AI incluye el español en su ficha.
+- Polyaura Cloak: Offline AI es una app de chat pequeña y de pago único que, según su desarrollador, prepara un modelo recomendado y responde en el dispositivo, con Notas de voz y Recap. Su política de privacidad es concreta sobre lo que se envía, pero el modelo no se nombra, el código es cerrado y aq
+- [Polyaura Cloak: Offline AI en la App Store](https://apps.apple.com/es/app/polyaura-cloak-offline-ai/id6781878402) — descripción, precio, etiqueta de privacidad, requisitos y valoraciones, comprobados el 20 de diciembre de 2026.
+- [Datos de consulta de Apple sobre Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — versión, fechas de lanzamiento, precio y tamaño del archivo, comprobados el 20 de diciembre de 2026.
+- [Polyaura: Cloak](https://polyaura.com/cloak/) y su [registro de cambios](https://polyaura.com/changelog/) — página del producto, funciones e historial de versiones, comprobados el 20 de diciembre de 2026.
+- [Política de privacidad de Polyaura](https://polyaura.com/privacy) — flujo de datos, encuesta, recuentos de uso y encargados del tratamiento, última actualización el 19 de diciembre de 2026.
+- [Comparativa de apps de Polyaura](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — declaraciones del fabricante sobre el modelo y el uso de la nube, comprobadas el 20 de diciembre de 2026.
+- [Antigua página de Mac de Polyaura](https://polyaura.com/cloak/mac/) — redirige a la página de iPhone, comprobado el 20 de diciembre de 2026.
+- [Reseña de Compass - Local AI](/es/power-local-llm/compass-local-ai-review) — una app de chat gratuita para iPhone que usaba Apple Intelligence; ya no está en la App Store (comprobado el 20 de diciembre de 2026).
+- Test de Cloak AI : l’IA hors ligne de Polyaura sur iPhone
+- Test de Cloak AI : l’IA hors ligne de Polyaura sur iPhone
+- Polyaura Cloak: Offline AI, auparavant publiée sous le nom Cloak: Local AI, est une application de chat à achat unique pour iPhone et iPad, éditée par Polyaura LLC. Selon le développeur, l’IA tourne sur l’appareil après un seul téléchargement du modèle, sans compte. Ce test reflète la fiche de l’App
+- Test de Polyaura Cloak (ex-Cloak: Local AI) : chat IA hors ligne à achat unique sur iPhone et iPad. Prix, confidentialité, version et questions.
+- Test de Cloak AI : ce que Polyaura Cloak exécute sur iPhone et iPad, son prix, ce qu’il envoie selon la politique de confidentialité et ce qui reste à vérifier.
+- Les utilisateurs d’iPhone ou d’iPad qui veulent savoir ce que Polyaura Cloak exécute sur l’appareil, ce qu’il envoie au développeur, et ce que les sources confirment ou non.
+- **Polyaura Cloak: Offline AI (ex-Cloak: Local AI) est une appli de chat à achat unique pour iPhone et iPad qui, selon son développeur, exécute l’IA sur l’appareil.** **Elle coûte 22,99 € sur l’App Store français et, selon sa politique, Polyaura ne reçoit jamais vos conversations.**
+- Selon le développeur, oui : après un téléchargement unique du modèle, l’IA tourne sur l’appareil et Polyaura ne reçoit jamais les conversations. Ce test n’a ni essayé l’appli ni inspecté son trafic réseau.
+- Achat unique à 22,99 € sur l’[App Store](https://apps.apple.com/fr/app/polyaura-cloak-offline-ai/id6781878402) français, sans abonnement (vérifié le 20 décembre 2026).
+- La fiche indique l’anglais comme seule langue.
+- Polyaura Cloak: Offline AI est une appli de chat à achat unique pour iPhone et iPad qui, selon son développeur, répond sur l’appareil sans compte une fois le modèle téléchargé.
+- Vous achetez l’appli une fois, vous l’ouvrez et vous discutez ; aucun modèle à choisir. Pour vérifier l’affirmation, activez le mode avion après le téléchargement du modèle et envoyez un message.
+- Éditeur : Polyaura LLC publie l’appli, et les données structurées de son site nomment Alex Sahinidis comme fondateur.
+- Prérequis : iOS ou iPadOS 18.0 ou version ultérieure. La fiche est classée 18+.
+- Mises à jour : la version 1.2.17 est sortie le 17 décembre 2026.
+- Ce test repose sur la fiche de l’App Store, les données de recherche d’Apple, le site de Polyaura et sa politique de confidentialité, consultés le 20 décembre 2026. Il n’y a eu ni utilisation pratique, ni inspection du réseau, ni mesure de performances.
+- **Polyaura Cloak: Offline AI est un assistant de chat sous-titré « Unmetered AI you own. »** Vous ouvrez l’appli, un modèle recommandé est préparé et vous discutez, sans choisir de modèle ni rien configurer. Elle propose aussi des mémos vocaux et un récapitulatif hebdomadaire nommé Recap.
+- L’histoire du développeur part d’un séjour sur une île grecque sans réseau mobile, qui lui a donné l’idée d’une IA fonctionnant hors ligne. D’autres produits portent le nom Cloak ; ce test ne traite que l’appli publiée par Polyaura.
+- **Chat.** Une fois le modèle sur l’appareil, la politique indique que l’IA fonctionne sans connexion internet. La description de l’appli précise que, sur les appareils avec Apple Intelligence, vous pouvez commencer sans télécharger de modèle d’IA séparé.
+- Le 20 décembre 2026, aucune version Mac distincte, Cloak: Local AI Chat, n’a été trouvée sur l’App Store, et l’ancienne page Mac de Polyaura renvoie vers la page iPhone.
+- [App Store](https://apps.apple.com/fr/app/polyaura-cloak-offline-ai/id6781878402) (« Polyaura Cloak: Offline AI », téléchargement payant, iOS ou iPadOS 18.0 ou version ultérieure)
+- [polyaura.com/cloak](https://polyaura.com/cloak/) (page produit officielle et [journal des modifications](https://polyaura.com/changelog/))
+- [Politique de confidentialité de Polyaura](https://polyaura.com/privacy) (iPhone et iPad ; dernière mise à jour le 19 décembre 2026)
+- Version examinée : 1.2.17 du 17 décembre 2026 (note de version « Bug fixes and improvements »). L’appli est un achat unique à 22,99 € sur l’App Store français, sans abonnement ni achat intégré selon Polyaura. La version 1.1 (30 septembre 2026) a ajouté les mémos vocaux et supprimé les limites de mes
+- L’appli envoie à Polyaura deux éléments facultatifs. D’abord la réponse à une question de configuration (« What will you use Cloak for? »), avec un texte facultatif de 300 caractères au plus et un identifiant aléatoire par réponse. Ensuite, uniquement si vous activez « Share feature-use counts » (dé
+- **Les possesseurs d’iPhone ou d’iPad** qui veulent une appli de chat simple, à achat unique, sans compte ni modèle à choisir.
+- **Ceux qui veulent traiter des mémos vocaux ou un récapitulatif hebdomadaire sur le téléphone lui-même.**
+- **Trafic réseau.** La politique et l’étiquette de confidentialité sont des déclarations du développeur ; aucune n’a été comparée aux requêtes réelles de l’appli.
+- **Une version Mac.** Aucune fiche Mac n’a été trouvée le 20 décembre 2026, et les sources n’en donnent pas la raison.
+- **Réputation.** La fiche n’affichait que quatre évaluations au moment de la vérification.
+- 5,99 € une fois / Source fermée
+- Aucune source ne le nomme. La politique de confidentialité indique que Cloak télécharge ses modèles depuis Hugging Face, et le comparatif d’applis de Polyaura évoque un modèle recommandé, choisi par Cloak.
+- Existe-t-il une version Mac de Cloak ?
+- Aucune n’a été trouvée. Le 20 décembre 2026, l’App Store n’avait pas de fiche Cloak: Local AI Chat pour Mac, la page Mac de Polyaura renvoyait vers la page iPhone et la politique de confidentialité ne couvrait que l’iPhone et l’iPad.
+- Non. La fiche et le site de Polyaura couvrent l’iPhone et l’iPad.
+- La page produit de Polyaura indique que Cloak répond en mode avion après un téléchargement unique du modèle. Activez le mode avion après le téléchargement puis envoyez un message. Ce test n’a pas été réalisé ici.
+- Existe-t-il une alternative moins chère ou gratuite à Cloak ?
+- Oui. Locally AI est gratuit sur l’App Store et Private LLM coûte 5,99 € en une fois sur l’App Store français, contre 22,99 € pour Cloak (vérifié le 20 décembre 2026).
+- Cloak parle-t-il français ?
+- La fiche de l’App Store n’indique que l’anglais. Les sources ne disent pas si le modèle répond bien en français. Locally AI mentionne le français dans sa fiche.
+- Polyaura Cloak: Offline AI est une petite appli de chat à achat unique qui, selon son développeur, prépare un modèle recommandé et répond sur l’appareil, avec les mémos vocaux et Recap. Sa politique de confidentialité est précise sur ce qui est envoyé, mais le modèle n’est pas nommé, le code est fer
+- [Polyaura Cloak: Offline AI sur l’App Store](https://apps.apple.com/fr/app/polyaura-cloak-offline-ai/id6781878402) — description, prix, étiquette de confidentialité, prérequis et évaluations, consultés le 20 décembre 2026.
+- [Données de recherche d’Apple sur Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — version, dates de sortie, prix et taille du fichier, consultés le 20 décembre 2026.
+- [Polyaura : Cloak](https://polyaura.com/cloak/) et son [journal des modifications](https://polyaura.com/changelog/) — page produit, fonctions et historique des versions, consultés le 20 décembre 2026.
+- [Politique de confidentialité de Polyaura](https://polyaura.com/privacy) — flux de données, sondage, compteurs d’usage et sous-traitants, dernière mise à jour le 19 décembre 2026.
+- [Comparatif d’applis de Polyaura](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — déclarations de l’éditeur sur le modèle et le cloud, consultées le 20 décembre 2026.
+- [Ancienne page Mac de Polyaura](https://polyaura.com/cloak/mac/) — renvoie vers la page iPhone, vérifié le 20 décembre 2026.
+- [Test de Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) — une appli de chat gratuite pour iPhone qui utilisait Apple Intelligence ; elle n’est plus sur l’App Store (vérifié le 20 décembre 2026).
+- Cloak AIレビュー：iPhone向けオフラインAI
+- Cloak AIレビュー：iPhone向けオフラインAI
+- Polyaura Cloak: Offline AI（旧掲載名Cloak: Local AI）は、Polyaura LLCが提供する買い切り型のiPhone・iPad向けチャットアプリです。開発者によれば、モデルを一度ダウンロードした後はAIが端末上で動作し、アカウントは不要です。このレビューは、2026年12月20日に確認したApp Storeの掲載情報、Polyauraの公式サイト、プライバシーポリシーに基づきます。
+- Cloak AI（Polyaura Cloak、旧Cloak: Local AI）のレビュー。買い切りのiPhone・iPad向けオフラインAIチャットアプリの価格、プライバシー、最新版、未確認の点を整理しました。
+- Cloak AIのレビュー。Polyaura CloakがiPhone・iPadで何を実行するか、価格、ポリシー上の送信情報、未確認の点をまとめました。
+- Polyaura Cloakが端末上で何を実行し、開発者に何を送るのか、情報源が何を確認していて何を確認していないのかを知りたいiPhone・iPadユーザー。
+- **Polyaura Cloak: Offline AI（旧Cloak: Local AI）は、開発者によればAIを端末上で実行する、買い切り型のiPhone・iPad向けチャットアプリです。** **日本のストアでの価格は¥3,000で、ポリシーによればPolyauraが会話を受け取ることはありません。**
+- 日本の[App Store](https://apps.apple.com/jp/app/polyaura-cloak-offline-ai/id6781878402)では¥3,000の買い切りで、サブスクリプションはありません（2026年12月20日確認）。
+- Polyaura Cloak: Offline AIは、開発者によればモデルをダウンロードした後、アカウントなしで端末上で回答する、買い切り型のiPhone・iPad向けチャットアプリです。
+- アプリを一度購入して開き、そのままチャットします。モデルを選ぶ必要はありません。主張を確かめるには、モデルのダウンロード後に機内モードをオンにしてメッセージを送ります。
+- 開発元：Polyaura LLCが公開しており、サイトの構造化データは創業者としてAlex Sahinidisの名前を挙げています。
+- 動作条件：iOS／iPadOS 18.0以降。掲載ページの年齢区分は18+です。
+- 更新：バージョン1.2.17は2026年12月17日にリリースされました。
+- このレビューは、2026年12月20日に確認したApp Storeの掲載情報、Appleのルックアップデータ、Polyauraの公式サイト、プライバシーポリシーに基づきます。実機での使用、通信の検査、ベンチマークは行っていません。
+- **Polyaura Cloak: Offline AIは、「Unmetered AI you own.」というサブタイトルを持つチャットアシスタントです。** アプリを開くと推奨モデルが準備され、モデルを選んだり設定したりせずにチャットできます。ボイスメモと、Recapという週次の振り返りもあります。
+- **チャット。** モデルが端末に入った後は、ポリシー上、AIはインターネット接続なしで動作します。アプリの説明によると、Apple Intelligence対応端末では、別のAIモデルをダウンロードしなくても使い始められます。
+- Mac向けの別アプリCloak: Local AI Chatは、2026年12月20日の時点でApp Storeに見つからず、PolyauraのかつてのMac向けページはiPhone向けページに転送されます。
+- [App Store](https://apps.apple.com/jp/app/polyaura-cloak-offline-ai/id6781878402)（「Polyaura Cloak: Offline AI」、有料ダウンロード、iOS／iPadOS 18.0以降）
+- [polyaura.com/cloak](https://polyaura.com/cloak/)（公式製品ページと[更新履歴](https://polyaura.com/changelog/)）
+- [Polyauraのプライバシーポリシー](https://polyaura.com/privacy)（iPhoneとiPadが対象。最終更新は2026年12月19日）
+- 確認したバージョンは2026年12月17日の1.2.17です（リリースノートは「Bug fixes and improvements」）。日本のストアでは¥3,000の買い切りで、Polyauraによればサブスクリプションもアプリ内課金もありません。バージョン1.1（2026年9月30日）でボイスメモが加わりメッセージとメモの上限がなくなり、バージョン1.2（2026年10月5日）でRecapが加わりました。
+- アプリがPolyauraに送るのは任意の2点です。1つは初期設定の質問（「What will you use Cloak for?」）への回答で、任意の300字以内の文章と回答ごとのランダムなIDが付きます。もう1つは、「Share feature-use counts」をオンにした場合のみ（初期状態はオフで、18歳以上であることの確認が必要）送られる、オンボーディング開始やRecap開始など6種類のイベントの日次カウントです。ポリシーによれば、どちらにも端末識別子は含まれません。App Storeのプライバシーラベルは開発者自身の記入で、Appleは検証していません。そこではAnalytic
+- **iPhoneやiPadをお持ちで、** アカウント不要・モデル選択不要の買い切り型チャットアプリを求める人。
+- **ボイスメモや週次の振り返りを端末内で処理したい人。**
+- **Mac版。** 2026年12月20日の時点でMac向けの掲載は見つからず、情報源は理由を示していません。
+- **評判。** 確認時点で、掲載ページの評価は4件だけでした。
+- どの情報源もモデル名を挙げていません。プライバシーポリシーによればCloakはHugging Faceからモデルをダウンロードし、Polyauraのアプリ比較ページは、Cloakが選ぶ推奨モデルが1つあるとしています。
+- 見つかりませんでした。2026年12月20日の時点で、App StoreにMac向けCloak: Local AI Chatの掲載はなく、PolyauraのMac向けページはiPhone向けページに転送され、プライバシーポリシーの対象はiPhoneとiPadだけでした。
+- いいえ。掲載ページもPolyauraのサイトも、対象はiPhoneとiPadです。
+- Polyauraの製品ページは、モデルを一度ダウンロードすれば機内モードでも回答するとしています。ダウンロード後に機内モードをオンにしてメッセージを送ってください。このレビューではそのテストを行っていません。
+- Cloakより安い、または無料の代替アプリはありますか？
+- あります。Locally AIはApp Storeで無料、Private LLMは日本のストアで¥800の買い切りです。Cloakは¥3,000です（2026年12月20日確認）。
+- App Storeの掲載ページにある言語は英語のみです。モデルが日本語でどの程度回答できるかは、情報源に記載がありません。Locally AIの掲載ページには日本語が含まれます。
+- Polyaura Cloak: Offline AIは、開発者によれば推奨モデルを準備して端末上で回答する小さな買い切り型チャットアプリで、ボイスメモとRecapもあります。プライバシーポリシーは何が送られるかを具体的に書いていますが、モデル名は示されず、コードは非公開で、ここでは何もテストしていません。設定不要の端末内チャットを求め、¥3,000を支払える人に向いています。無料アプリを探している人やモデルを自分で選びたい人は、[Locally AI](/ja/power-local-llm/locally-ai-review)や[PocketPal AI](/ja/power-local-l
+- [App StoreのPolyaura Cloak: Offline AI](https://apps.apple.com/jp/app/polyaura-cloak-offline-ai/id6781878402) — 説明、価格、プライバシーラベル、動作条件、評価。2026年12月20日確認。
+- [CloakのAppleルックアップデータ](https://itunes.apple.com/lookup?id=6781878402&country=us) — バージョン、リリース日、価格、ファイルサイズ。2026年12月20日確認。
+- [Polyaura: Cloak](https://polyaura.com/cloak/)と[更新履歴](https://polyaura.com/changelog/) — 製品ページ、機能一覧、リリース履歴。2026年12月20日確認。
+- [Polyauraのプライバシーポリシー](https://polyaura.com/privacy) — データの流れ、アンケート、機能利用カウント、委託先。最終更新は2026年12月19日。
+- [Polyauraのアプリ比較ページ](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — モデルとクラウド利用に関する開発元の記述。2026年12月20日確認。
+- [Polyauraの旧Mac向けページ](https://polyaura.com/cloak/mac/) — iPhone向けページに転送されます。2026年12月20日確認。
+- [Compass - Local AIレビュー](/ja/power-local-llm/compass-local-ai-review) — Apple Intelligenceを使っていた無料のiPhoneチャットアプリ。現在はApp Storeにありません（2026年12月20日確認）。
+- Análise do Cloak AI: IA offline da Polyaura no iPhone
+- Análise do Cloak AI: IA offline da Polyaura no iPhone
+- O Polyaura Cloak: Offline AI, antes listado como Cloak: Local AI, é um app de chat de pagamento único para iPhone e iPad, da Polyaura LLC. Segundo o desenvolvedor, a IA roda no aparelho depois de um único download do modelo, sem conta. Esta análise reflete a página da App Store, o site da Polyaura e
+- Análise do Polyaura Cloak (antes Cloak: Local AI): chat de IA offline de pagamento único no iPhone e iPad. Preço, privacidade, versão e dúvidas.
+- Análise do Cloak AI: o que o Polyaura Cloak executa no iPhone e no iPad, quanto custa, o que envia segundo a política de privacidade e o que falta verificar.
+- Quem tem iPhone ou iPad e quer saber o que o Polyaura Cloak executa no aparelho, o que envia ao desenvolvedor e o que as fontes confirmam e não confirmam.
+- **O Polyaura Cloak: Offline AI (antes Cloak: Local AI) é um app de chat de pagamento único para iPhone e iPad que, segundo o desenvolvedor, executa a IA no aparelho.** **Custa R$ 129,90 na loja brasileira, e a política diz que a Polyaura nunca recebe suas conversas.**
+- Segundo o desenvolvedor, sim: depois de um único download do modelo, a IA roda no aparelho e a Polyaura nunca recebe as conversas. Esta análise não testou o app nem inspecionou o tráfego de rede dele.
+- Compra única de R$ 129,90 na [App Store](https://apps.apple.com/br/app/polyaura-cloak-offline-ai/id6781878402) do Brasil, sem assinatura (verificado em 20 de dezembro de 2026).
+- A página mostra o inglês como único idioma.
+- O Polyaura Cloak: Offline AI é um app de chat de pagamento único para iPhone e iPad que, segundo o desenvolvedor, responde no aparelho e sem conta depois de baixar o modelo.
+- Você compra o app uma vez, abre e conversa; não há modelo para escolher. Para testar a afirmação, ative o modo avião depois de baixar o modelo e envie uma mensagem.
+- Desenvolvedor: a Polyaura LLC publica o app, e os dados estruturados do site citam Alex Sahinidis como fundador.
+- Requisitos: iOS ou iPadOS 18.0 ou posterior. A página tem classificação 18+.
+- Atualizações: a versão 1.2.17 saiu em 17 de dezembro de 2026.
+- Código: fechado, então as afirmações de privacidade não podem ser conferidas no código.
+- Esta análise se baseia na página da App Store, nos dados de consulta da Apple, no site da Polyaura e na política de privacidade, verificados em 20 de dezembro de 2026. Não houve uso prático, inspeção de rede nem benchmark.
+- **O Polyaura Cloak: Offline AI é um assistente de chat com o subtítulo "Unmetered AI you own."** Você abre o app, um modelo recomendado é preparado e você conversa, sem escolher modelo nem configurar nada. Ele também oferece Notas de Voz e um resumo semanal chamado Recap.
+- A história do desenvolvedor começa com uma viagem a uma ilha grega sem sinal de celular, que o levou à ideia de uma IA que funcione offline. Outros produtos usam o nome Cloak; esta análise trata apenas do app publicado pela Polyaura.
+- **Chat.** Com o modelo no aparelho, a política diz que a IA funciona sem conexão com a internet. A descrição do app informa que, em aparelhos com Apple Intelligence, dá para começar sem baixar um modelo de IA separado.
+- Em 20 de dezembro de 2026, uma versão separada para Mac, Cloak: Local AI Chat, não foi encontrada na App Store, e a antiga página do Mac da Polyaura redireciona para a do iPhone.
+- [App Store](https://apps.apple.com/br/app/polyaura-cloak-offline-ai/id6781878402) ("Polyaura Cloak: Offline AI", download pago, iOS ou iPadOS 18.0 ou posterior)
+- [polyaura.com/cloak](https://polyaura.com/cloak/) (página oficial do produto e [registro de alterações](https://polyaura.com/changelog/))
+- [Política de privacidade da Polyaura](https://polyaura.com/privacy) (cobre iPhone e iPad; última atualização em 19 de dezembro de 2026)
+- Versão analisada: 1.2.17, de 17 de dezembro de 2026 (nota de versão "Bug fixes and improvements"). O app é uma compra única de R$ 129,90 na loja brasileira, sem assinatura nem compras dentro do app segundo a Polyaura. A versão 1.1 (30 de setembro de 2026) trouxe as Notas de Voz e removeu os limites 
+- O app envia à Polyaura dois itens opcionais. Um é a resposta a uma pergunta de configuração ("What will you use Cloak for?"), com um texto opcional de até 300 caracteres e um identificador aleatório por resposta. O outro, só se você ativar "Share feature-use counts" (desativado por padrão, com confi
+- **Donos de iPhone ou iPad** que querem um app de chat simples, de compra única, sem conta e sem modelo para escolher.
+- **Quem quer tratar notas de voz ou um resumo semanal no próprio celular.**
+- **Tráfego de rede.** A política e o selo de privacidade são declarações do desenvolvedor; nenhum foi comparado com as requisições reais do app.
+- **Uma versão para Mac.** Em 20 de dezembro de 2026 não foi encontrada página para Mac, e as fontes não dão o motivo.
+- **Reputação.** A página mostrava só quatro avaliações no momento da verificação.
+- R$ 29,90 uma vez / Código fechado
+- Nenhuma das fontes o nomeia. A política de privacidade diz que o Cloak baixa seus modelos do Hugging Face, e o comparativo de apps da Polyaura fala de um modelo recomendado, escolhido pelo Cloak.
+- Existe uma versão do Cloak para Mac?
+- Não foi encontrada. Em 20 de dezembro de 2026, a App Store não tinha página do Cloak: Local AI Chat para Mac, a página do Mac da Polyaura redirecionava para a do iPhone e a política de privacidade cobria só iPhone e iPad.
+- Não. A página e o site da Polyaura cobrem iPhone e iPad.
+- A página do produto da Polyaura diz que o Cloak responde em modo avião depois de um único download do modelo. Ative o modo avião após o download e envie uma mensagem. Esta análise não fez esse teste.
+- Há uma alternativa mais barata ou gratuita ao Cloak?
+- Sim. O Locally AI é gratuito na App Store, e o Private LLM custa R$ 29,90 em pagamento único na loja brasileira, contra R$ 129,90 do Cloak (verificado em 20 de dezembro de 2026).
+- O Cloak funciona em português?
+- A página da App Store indica apenas inglês. As fontes não dizem como o modelo responde em português. O Locally AI inclui o português na página dele.
+- O Polyaura Cloak: Offline AI é um app de chat pequeno e de pagamento único que, segundo o desenvolvedor, prepara um modelo recomendado e responde no aparelho, com Notas de Voz e Recap. A política de privacidade é específica sobre o que é enviado, mas o modelo não é nomeado, o código é fechado e nada
+- [Polyaura Cloak: Offline AI na App Store](https://apps.apple.com/br/app/polyaura-cloak-offline-ai/id6781878402) — descrição, preço, selo de privacidade, requisitos e avaliações, verificados em 20 de dezembro de 2026.
+- [Dados de consulta da Apple sobre o Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — versão, datas de lançamento, preço e tamanho do arquivo, verificados em 20 de dezembro de 2026.
+- [Polyaura: Cloak](https://polyaura.com/cloak/) e o [registro de alterações](https://polyaura.com/changelog/) — página do produto, recursos e histórico de versões, verificados em 20 de dezembro de 2026.
+- [Política de privacidade da Polyaura](https://polyaura.com/privacy) — fluxo de dados, pesquisa, contagens de uso e operadores, última atualização em 19 de dezembro de 2026.
+- [Comparativo de apps da Polyaura](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — declarações do fabricante sobre o modelo e o uso da nuvem, verificadas em 20 de dezembro de 2026.
+- [Antiga página do Mac da Polyaura](https://polyaura.com/cloak/mac/) — redireciona para a página do iPhone, verificado em 20 de dezembro de 2026.
+- [Análise do Compass - Local AI](/pt/power-local-llm/compass-local-ai-review) — um app de chat gratuito para iPhone que usava o Apple Intelligence; não está mais na App Store (verificado em 20 de dezembro de 2026).
+- مراجعة Cloak AI: دردشة دون اتصال على iPhone
+- مراجعة Cloak AI: دردشة دون اتصال على iPhone
+- Polyaura Cloak: Offline AI، الذي كان معروضًا سابقًا باسم Cloak: Local AI، تطبيق دردشة يُشترى مرة واحدة لأجهزة iPhone وiPad من Polyaura LLC. بحسب المطوّر، يعمل الذكاء الاصطناعي على الجهاز بعد تنزيل النموذج مرة واحدة دون حساب. تستند هذه المراجعة إلى صفحة App Store وموقع Polyaura وسياسة الخصوصية، وقد ر
+- مراجعة Polyaura Cloak (سابقًا Cloak: Local AI): دردشة دون اتصال بشراء لمرة واحدة على iPhone وiPad. السعر والخصوصية والإصدار وما لم يُتحقق منه.
+- مراجعة Cloak AI: ما الذي يشغّله Polyaura Cloak على iPhone وiPad، وكم يكلّف، وما الذي يرسله بحسب سياسة الخصوصية، وما الذي لم يُتحقق منه.
+- مستخدمو iPhone وiPad الذين يريدون معرفة ما يشغّله Polyaura Cloak على الجهاز، وما يرسله إلى المطوّر، وما تؤكده المصادر وما لا تؤكده.
+- **Polyaura Cloak: Offline AI (سابقًا Cloak: Local AI) تطبيق دردشة لأجهزة iPhone وiPad يُشترى مرة واحدة، ويشغّل بحسب مطوّره الذكاء الاصطناعي على الجهاز.** **سعره $19.99 في المتجر الأمريكي، وتقول سياسة الخصوصية إن Polyaura لا تتلقى محادثاتك أبدًا.**
+- بحسب المطوّر، نعم: بعد تنزيل النموذج مرة واحدة يعمل الذكاء الاصطناعي على الجهاز ولا تتلقى Polyaura المحادثات أبدًا. لم تجرّب هذه المراجعة التطبيق ولم تفحص حركة الشبكة الخاصة به.
+- شراء لمرة واحدة بسعر $19.99 في [App Store](https://apps.apple.com/us/app/polyaura-cloak-offline-ai/id6781878402) الأمريكي دون اشتراك (رُوجع في 20 ديسمبر 2026).
+- تعرض الصفحة اللغة الإنجليزية لغةً وحيدة.
+- Polyaura Cloak: Offline AI تطبيق دردشة يُشترى مرة واحدة لأجهزة iPhone وiPad، ويجيب بحسب مطوّره على الجهاز دون حساب بعد تنزيل النموذج.
+- تشتري التطبيق مرة واحدة ثم تفتحه وتبدأ الدردشة؛ لا يوجد نموذج تختاره. لاختبار الادعاء، فعّل وضع الطيران بعد تنزيل النموذج ثم أرسل رسالة.
+- المطوّر: تنشر Polyaura LLC التطبيق، وتذكر البيانات المنظّمة في موقعها Alex Sahinidis مؤسسًا.
+- المتطلبات: iOS أو iPadOS 18.0 أو أحدث. التصنيف العمري في الصفحة 18+.
+- التحديثات: صدرت النسخة 1.2.17 في 17 ديسمبر 2026.
+- تستند هذه المراجعة إلى صفحة App Store وبيانات البحث من Apple وموقع Polyaura وسياسة الخصوصية، وقد رُوجعت في 20 ديسمبر 2026. لم يُجرَ استخدام عملي ولا فحص للشبكة ولا اختبارات أداء.
+- **Polyaura Cloak: Offline AI مساعد دردشة عنوانه الفرعي "Unmetered AI you own."** تفتح التطبيق فيُجهَّز نموذج موصى به وتبدأ الدردشة دون اختيار نموذج أو ضبط أي شيء. ويقدّم أيضًا المذكرات الصوتية وملخصًا أسبوعيًا باسم Recap.
+- تبدأ قصة المطوّر برحلة إلى جزيرة يونانية بلا تغطية للهاتف، دفعته إلى فكرة ذكاء اصطناعي يعمل دون اتصال. وتحمل منتجات أخرى اسم Cloak؛ وتتناول هذه المراجعة التطبيق الذي تنشره Polyaura وحده.
+- **الدردشة.** بعد وصول النموذج إلى الجهاز، تقول السياسة إن الذكاء الاصطناعي يعمل دون اتصال بالإنترنت. ويذكر وصف التطبيق أنه يمكنك على الأجهزة المزودة بـ Apple Intelligence البدء دون تنزيل نموذج منفصل.
+- لم يُعثر في 20 ديسمبر 2026 في App Store على نسخة منفصلة لـ Mac باسم Cloak: Local AI Chat، وصفحة Mac السابقة لدى Polyaura تحوّل إلى صفحة iPhone.
+- [App Store](https://apps.apple.com/us/app/polyaura-cloak-offline-ai/id6781878402) ("Polyaura Cloak: Offline AI"، تنزيل مدفوع، iOS أو iPadOS 18.0 أو أحدث)
+- [polyaura.com/cloak](https://polyaura.com/cloak/) (صفحة المنتج الرسمية، إضافة إلى [سجل التغييرات](https://polyaura.com/changelog/))
+- [سياسة خصوصية Polyaura](https://polyaura.com/privacy) (تشمل iPhone وiPad؛ آخر تحديث في 19 ديسمبر 2026)
+- النسخة التي رُوجعت: 1.2.17 بتاريخ 17 ديسمبر 2026 (ملاحظة الإصدار "Bug fixes and improvements"). يُشترى التطبيق مرة واحدة بسعر $19.99 في المتجر الأمريكي، دون اشتراك أو مشتريات داخل التطبيق بحسب Polyaura. أضافت النسخة 1.1 (30 سبتمبر 2026) المذكرات الصوتية وأزالت حدود الرسائل والمذكرات، وأضافت النسخة 1
+- يرسل التطبيق إلى Polyaura عنصرين اختياريين. الأول إجابة عن سؤال أثناء الإعداد ("What will you use Cloak for?")، مع نص اختياري لا يتجاوز 300 حرف ومعرّف عشوائي لكل إجابة. والثاني، فقط إذا فعّلت "Share feature-use counts" (معطّل افتراضيًا، مع تأكيد أن عمرك 18 عامًا أو أكثر)، عدّادات يومية لستة أحداث، م
+- **أصحاب iPhone أو iPad** الذين يريدون تطبيق دردشة بسيطًا يُشترى مرة واحدة، بلا حساب وبلا نموذج يختارونه.
+- **من يريدون معالجة المذكرات الصوتية أو ملخص أسبوعي على الهاتف نفسه.**
+- **حركة الشبكة.** السياسة وبطاقة الخصوصية إفادات من المطوّر؛ ولم تُقارن أي منهما بالطلبات الفعلية للتطبيق.
+- **نسخة Mac.** لم يُعثر على صفحة لـ Mac في 20 ديسمبر 2026، ولا تذكر المصادر سببًا.
+- **السمعة.** لم تعرض الصفحة وقت الفحص سوى أربعة تقييمات.
+- $4.99 مرة واحدة / مغلق المصدر
+- لا يسمّيه أي من المصادر. تقول سياسة الخصوصية إن Cloak ينزّل نماذجه من Hugging Face، وتتحدث مقارنة التطبيقات لدى Polyaura عن نموذج موصى به يختاره Cloak.
+- هل توجد نسخة Cloak لـ Mac؟
+- لم يُعثر عليها. في 20 ديسمبر 2026 لم تكن في App Store صفحة لتطبيق Cloak: Local AI Chat لـ Mac، وكانت صفحة Mac لدى Polyaura تحوّل إلى صفحة iPhone، ولم تشمل سياسة الخصوصية سوى iPhone وiPad.
+- لا. تغطي الصفحة وموقع Polyaura أجهزة iPhone وiPad.
+- تقول صفحة المنتج لدى Polyaura إن Cloak يجيب في وضع الطيران بعد تنزيل النموذج مرة واحدة. فعّل وضع الطيران بعد التنزيل ثم أرسل رسالة. لم تُجرِ هذه المراجعة ذلك الاختبار.
+- هل يوجد بديل أرخص أو مجاني لتطبيق Cloak؟
+- نعم. Locally AI مجاني في App Store، وPrivate LLM يُشترى مرة واحدة بسعر $4.99 في المتجر الأمريكي، مقابل $19.99 لتطبيق Cloak (رُوجع في 20 ديسمبر 2026).
+- هل يدعم Cloak اللغة العربية؟
+- لا تعرض صفحة App Store سوى الإنجليزية. ولا تذكر المصادر مدى جودة إجابات النموذج بالعربية.
+- Polyaura Cloak: Offline AI تطبيق دردشة صغير يُشترى مرة واحدة، يجهّز بحسب مطوّره نموذجًا موصى به ويجيب على الجهاز، مع المذكرات الصوتية وRecap. وسياسة خصوصيته محددة فيما يُرسل، لكن النموذج غير مسمّى والشيفرة مغلقة ولم يُختبر شيء هنا. يناسب من يريدون دردشة على الجهاز بلا إعداد ويقبلون دفع $19.99؛ ومن ي
+- [Polyaura Cloak: Offline AI على App Store](https://apps.apple.com/us/app/polyaura-cloak-offline-ai/id6781878402) — الوصف والسعر وبطاقة الخصوصية والمتطلبات والتقييمات، رُوجعت في 20 ديسمبر 2026.
+- [بيانات البحث من Apple عن Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — النسخة وتواريخ الإصدار والسعر وحجم الملف، رُوجعت في 20 ديسمبر 2026.
+- [Polyaura: Cloak](https://polyaura.com/cloak/) و[سجل التغييرات](https://polyaura.com/changelog/) — صفحة المنتج وقائمة الميزات وتاريخ الإصدارات، رُوجعت في 20 ديسمبر 2026.
+- [سياسة خصوصية Polyaura](https://polyaura.com/privacy) — تدفق البيانات والاستبيان وعدّادات الاستخدام ومزوّدو الخدمة، آخر تحديث في 19 ديسمبر 2026.
+- [مقارنة التطبيقات لدى Polyaura](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — إفادات المطوّر عن النموذج واستخدام السحابة، رُوجعت في 20 ديسمبر 2026.
+- [صفحة Mac السابقة لدى Polyaura](https://polyaura.com/cloak/mac/) — تحوّل إلى صفحة iPhone، رُوجعت في 20 ديسمبر 2026.
+- [مراجعة Compass - Local AI](/ar/power-local-llm/compass-local-ai-review) — تطبيق دردشة مجاني لـ iPhone كان يستخدم Apple Intelligence؛ لم يعد في App Store (رُوجع في 20 ديسمبر 2026).
+- Cloak AI 评测：iPhone 离线 AI 聊天应用
+- Cloak AI 评测：iPhone 离线 AI 聊天应用
+- Polyaura Cloak: Offline AI（此前的商店名称为 Cloak: Local AI）是 Polyaura LLC 推出的一次性付费 iPhone 和 iPad 聊天应用。据开发者介绍，模型一次性下载完成后，AI 在设备上运行，无需账号。本评测基于 2026年12月20日核对的 App Store 页面、Polyaura 官网及其隐私政策。
+- Cloak AI（Polyaura Cloak，原 Cloak: Local AI）评测：一次性付费的 iPhone 和 iPad 离线 AI 聊天应用。整理价格、隐私政策、最新版本，以及尚未验证的内容。
+- Cloak AI 评测：Polyaura Cloak 在 iPhone 和 iPad 上运行什么、售价多少、按隐私政策会发送什么，以及哪些内容尚未验证。
+- 想了解 Polyaura Cloak 在设备上运行什么、会向开发者发送什么，以及资料来源哪些已确认、哪些未确认的 iPhone 和 iPad 用户。
+- **Polyaura Cloak: Offline AI（原 Cloak: Local AI）是一款一次性付费的 iPhone 和 iPad 聊天应用，据开发者介绍，AI 在设备上运行。** **它在美国商店售价 $19.99，隐私政策称 Polyaura 从不接收你的对话。**
+- 据开发者介绍，会：一次性下载模型后，AI 在设备上运行，Polyaura 不会收到对话内容。本评测没有试用该应用，也没有检查它的网络流量。
+- 在美国 [App Store](https://apps.apple.com/us/app/polyaura-cloak-offline-ai/id6781878402) 中一次性购买 $19.99，没有订阅（2026年12月20日核对）。
+- Polyaura Cloak: Offline AI 是一款一次性付费的 iPhone 和 iPad 聊天应用，据开发者介绍，模型下载后即在设备上作答，无需账号。
+- 购买一次，打开就能聊天，不用挑选模型。要验证这一说法，可在模型下载完成后开启飞行模式，再发送一条消息。
+- 开发者：应用由 Polyaura LLC 发布，官网的结构化数据将 Alex Sahinidis 列为创始人。
+- 系统要求：iOS 或 iPadOS 18.0 及以上。商店页面的年龄分级为 18+。
+- 更新：版本 1.2.17 于 2026年12月17日发布。
+- 本评测基于 2026年12月20日核对的 App Store 页面、Apple 查询数据、Polyaura 官网及其隐私政策，没有实际上手使用、网络流量检查或基准测试。
+- **Polyaura Cloak: Offline AI 是一款副标题为“Unmetered AI you own.”的聊天助手。** 打开应用后，推荐模型会为你准备好，你可以直接聊天，无需选择模型或做任何配置。它还提供语音备忘录和名为 Recap 的每周回顾。
+- **聊天。** 模型到设备后，政策称 AI 无需联网即可运行。应用描述称，在支持 Apple Intelligence 的设备上，无需另外下载 AI 模型即可开始使用。
+- 2026年12月20日在 App Store 中未找到单独的 Mac 版 Cloak: Local AI Chat，Polyaura 原来的 Mac 页面会跳转到 iPhone 页面。
+- [App Store](https://apps.apple.com/us/app/polyaura-cloak-offline-ai/id6781878402)（“Polyaura Cloak: Offline AI”，付费下载，iOS 或 iPadOS 18.0 及以上）
+- [polyaura.com/cloak](https://polyaura.com/cloak/)（官方产品页，另有[更新日志](https://polyaura.com/changelog/)）
+- [Polyaura 隐私政策](https://polyaura.com/privacy)（涵盖 iPhone 和 iPad；最后更新于 2026年12月19日）
+- 评测版本：2026年12月17日发布的 1.2.17（版本说明为“Bug fixes and improvements”）。在美国商店为一次性购买 $19.99，据 Polyaura 介绍没有订阅，也没有应用内购买。版本 1.1（2026年9月30日）加入语音备忘录并取消了消息和备忘录数量限制，版本 1.2（2026年10月5日）加入 Recap。
+- 应用会向 Polyaura 发送两项可选内容。一是设置时问题（“What will you use Cloak for?”）的回答，可附加不超过 300 个字符的文字，每条回答带一个随机 ID。二是仅在你开启“Share feature-use counts”后（默认关闭，需确认你已年满 18 岁）发送的六类事件每日计数，例如引导开始或 Recap 开始。政策称两者都不含设备标识符。App Store 的隐私标签由开发者自行填写，未经 Apple 验证，其中将 Analytics、User Content 和 Usage Data 列为“未与你关联的数据”。
+- **拥有 iPhone 或 iPad 的用户**，想要一款无需账号、无需挑选模型、一次性购买的简单聊天应用。
+- **想在手机本机处理语音备忘录或每周回顾的人。**
+- **Mac 版。** 2026年12月20日未找到 Mac 版商店页面，资料来源也没有说明原因。
+- 资料来源都没有给出模型名称。隐私政策称 Cloak 从 Hugging Face 下载模型，Polyaura 的应用对比页称有一个由 Cloak 选定的推荐模型。
+- 未找到。2026年12月20日，App Store 中没有面向 Mac 的 Cloak: Local AI Chat 页面，Polyaura 的 Mac 页面跳转到 iPhone 页面，隐私政策也只涵盖 iPhone 和 iPad。
+- 不能。商店页面和 Polyaura 官网只涉及 iPhone 和 iPad。
+- Polyaura 的产品页称，模型一次性下载后，Cloak 在飞行模式下也能作答。下载完成后开启飞行模式并发送一条消息即可。本评测没有做这项测试。
+- 有。Locally AI 在 App Store 免费，Private LLM 在美国商店一次性购买 $4.99，而 Cloak 为 $19.99（2026年12月20日核对）。
+- App Store 页面只列出英语。资料来源没有说明模型用中文回答的效果。Locally AI 的商店页面列出了中文。
+- Polyaura Cloak: Offline AI 是一款小巧的一次性付费聊天应用，据开发者介绍，它准备一个推荐模型并在设备上作答，带有语音备忘录和 Recap。其隐私政策对发送的内容写得很具体，但模型没有公开名称，代码闭源，本评测也没有实际测试。它适合想要免设置的设备端聊天、并愿意支付 $19.99 的读者；想找免费应用或自己选择模型的用户，可以对比 [Locally AI](/zh/power-local-llm/locally-ai-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。
+- [App Store 上的 Polyaura Cloak: Offline AI](https://apps.apple.com/us/app/polyaura-cloak-offline-ai/id6781878402) — 描述、价格、隐私标签、系统要求和评分，2026年12月20日核对。
+- [Apple 对 Cloak 的查询数据](https://itunes.apple.com/lookup?id=6781878402&country=us) — 版本、发布日期、价格和文件大小，2026年12月20日核对。
+- [Polyaura：Cloak](https://polyaura.com/cloak/) 及其[更新日志](https://polyaura.com/changelog/) — 产品页、功能列表和发布历史，2026年12月20日核对。
+- [Polyaura 隐私政策](https://polyaura.com/privacy) — 数据流向、问卷、功能使用计数和服务提供方，最后更新于 2026年12月19日。
+- [Polyaura 的应用对比页](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — 开发者关于模型和云端使用的说法，2026年12月20日核对。
+- [Polyaura 原 Mac 页面](https://polyaura.com/cloak/mac/) — 跳转到 iPhone 页面，2026年12月20日核对。
+- [Compass - Local AI 评测](/zh/power-local-llm/compass-local-ai-review) — 一款曾使用 Apple Intelligence 的免费 iPhone 聊天应用，现已不在 App Store（2026年12月20日核对）。
+- Cloak AI 리뷰: iPhone용 오프라인 AI 채팅 앱
+- Cloak AI 리뷰: iPhone용 오프라인 AI 채팅 앱
+- Polyaura Cloak: Offline AI(이전 등록명 Cloak: Local AI)는 Polyaura LLC가 만든 1회 구매형 iPhone·iPad 채팅 앱입니다. 개발자에 따르면 모델을 한 번 내려받은 뒤에는 AI가 기기에서 실행되며 계정이 필요 없습니다. 이 리뷰는 2026년 12월 20일에 확인한 App Store 페이지, Polyaura 웹사이트, 개인정보 처리방침을 바탕으로 합니다.
+- Cloak AI(구 Cloak: Local AI) 리뷰. 1회 구매형 iPhone·iPad 오프라인 AI 채팅 앱의 가격, 개인정보 처리방침, 최신 버전과 확인하지 못한 점.
+- Cloak AI 리뷰. Polyaura Cloak가 iPhone·iPad에서 무엇을 실행하는지, 가격, 방침상 전송하는 정보, 확인하지 못한 점을 정리했습니다.
+- Polyaura Cloak가 기기에서 무엇을 실행하는지, 개발자에게 무엇을 보내는지, 출처가 무엇을 확인해 주고 무엇을 확인해 주지 않는지 알고 싶은 iPhone·iPad 사용자.
+- **Polyaura Cloak: Offline AI(구 Cloak: Local AI)는 개발자에 따르면 AI를 기기에서 실행하는 1회 구매형 iPhone·iPad 채팅 앱입니다.** **한국 스토어 가격은 ₩33,000이며, 방침에 따르면 Polyaura는 대화를 받지 않습니다.**
+- 한국 [App Store](https://apps.apple.com/kr/app/polyaura-cloak-offline-ai/id6781878402)에서 ₩33,000의 1회 구매이며 구독은 없습니다(2026년 12월 20일 확인).
+- Polyaura Cloak: Offline AI는 개발자에 따르면 모델을 내려받은 뒤 계정 없이 기기에서 답하는 1회 구매형 iPhone·iPad 채팅 앱입니다.
+- 앱을 한 번 구매해 열고 바로 채팅하면 되며, 모델을 고를 필요가 없습니다. 주장을 확인하려면 모델을 내려받은 뒤 비행기 모드를 켜고 메시지를 보내 보십시오.
+- 개발사: Polyaura LLC가 앱을 공개하며, 웹사이트의 구조화 데이터는 Alex Sahinidis를 창업자로 명시합니다.
+- 요구 사항: iOS 또는 iPadOS 18.0 이상. 페이지의 연령 등급은 18+입니다.
+- 업데이트: 버전 1.2.17은 2026년 12월 17일에 출시되었습니다.
+- 이 리뷰는 2026년 12월 20일에 확인한 App Store 페이지, Apple 조회 데이터, Polyaura 웹사이트, 개인정보 처리방침을 바탕으로 합니다. 직접 사용, 네트워크 검사, 벤치마크는 하지 않았습니다.
+- **Polyaura Cloak: Offline AI는 "Unmetered AI you own."이라는 부제를 단 채팅 어시스턴트입니다.** 앱을 열면 추천 모델이 준비되고, 모델을 고르거나 설정하지 않고도 채팅할 수 있습니다. 음성 메모와 Recap이라는 주간 리캡도 제공합니다.
+- **채팅.** 모델이 기기에 들어온 뒤에는 방침상 AI가 인터넷 연결 없이 작동합니다. 앱 설명에 따르면 Apple Intelligence를 지원하는 기기에서는 별도의 AI 모델을 내려받지 않고도 시작할 수 있습니다.
+- Mac용 별도 앱인 Cloak: Local AI Chat은 2026년 12월 20일 App Store에서 찾을 수 없었고, Polyaura의 이전 Mac 페이지는 iPhone 페이지로 연결됩니다.
+- [App Store](https://apps.apple.com/kr/app/polyaura-cloak-offline-ai/id6781878402) ("Polyaura Cloak: Offline AI", 유료 다운로드, iOS 또는 iPadOS 18.0 이상)
+- [polyaura.com/cloak](https://polyaura.com/cloak/) (공식 제품 페이지와 [변경 내역](https://polyaura.com/changelog/))
+- [Polyaura 개인정보 처리방침](https://polyaura.com/privacy) (iPhone, iPad 적용, 마지막 업데이트 2026년 12월 19일)
+- 확인한 버전은 2026년 12월 17일의 1.2.17입니다(릴리스 노트 "Bug fixes and improvements"). 한국 스토어에서 ₩33,000의 1회 구매이며, Polyaura에 따르면 구독과 앱 내 구입이 없습니다. 버전 1.1(2026년 9월 30일)에서 음성 메모가 추가되고 메시지와 메모 제한이 사라졌으며, 버전 1.2(2026년 10월 5일)에서 Recap이 추가되었습니다.
+- 앱은 Polyaura에 선택 사항 두 가지를 보냅니다. 하나는 초기 설정 질문("What will you use Cloak for?")에 대한 응답으로, 선택적으로 300자 이내의 글을 덧붙일 수 있고 응답마다 무작위 ID가 붙습니다. 다른 하나는 "Share feature-use counts"를 켠 경우에만(기본값은 꺼짐, 18세 이상 확인 필요) 보내는, 온보딩 시작이나 리캡 시작 같은 이벤트 여섯 가지의 일별 횟수입니다. 방침에 따르면 둘 다 기기 식별자를 포함하지 않습니다. App Store 개인정보 라벨은 개발자가 직접 작
+- **iPhone이나 iPad 사용자 중** 계정과 모델 선택 없이 쓸 수 있는 간단한 1회 구매형 채팅 앱을 원하는 분.
+- **음성 메모나 주간 요약을 휴대전화 안에서 처리하고 싶은 분.**
+- **Mac 버전.** 2026년 12월 20일에 Mac용 페이지를 찾을 수 없었고, 출처에는 이유가 나와 있지 않습니다.
+- **평판.** 확인 시점에 페이지의 평점은 4개뿐이었습니다.
+- 어떤 출처도 모델 이름을 밝히지 않습니다. 개인정보 처리방침에 따르면 Cloak는 Hugging Face에서 모델을 내려받으며, Polyaura의 앱 비교 페이지는 Cloak가 고른 추천 모델 하나가 있다고 설명합니다.
+- 찾지 못했습니다. 2026년 12월 20일 App Store에는 Mac용 Cloak: Local AI Chat 페이지가 없었고, Polyaura의 Mac 페이지는 iPhone 페이지로 연결되었으며, 개인정보 처리방침은 iPhone과 iPad만 다루었습니다.
+- 아니요. 페이지와 Polyaura 사이트는 iPhone과 iPad만 다룹니다.
+- Polyaura 제품 페이지는 모델을 한 번 내려받으면 비행기 모드에서도 답한다고 설명합니다. 내려받은 뒤 비행기 모드를 켜고 메시지를 보내 보십시오. 이 리뷰는 그 테스트를 하지 않았습니다.
+- Cloak보다 저렴하거나 무료인 대안이 있나요?
+- 있습니다. Locally AI는 App Store에서 무료이고 Private LLM은 한국 스토어에서 ₩7,700의 1회 구매이며, Cloak는 ₩33,000입니다(2026년 12월 20일 확인).
+- App Store 페이지에는 영어만 표시되어 있습니다. 모델이 한국어로 얼마나 잘 답하는지는 출처에 나와 있지 않습니다. Locally AI 페이지에는 한국어가 포함되어 있습니다.
+- Polyaura Cloak: Offline AI는 개발자에 따르면 추천 모델을 준비해 기기에서 답하는 작은 1회 구매형 채팅 앱으로, 음성 메모와 Recap이 있습니다. 개인정보 처리방침은 무엇이 전송되는지 구체적으로 밝히지만, 모델은 공개되지 않았고 코드는 비공개이며 여기서는 아무것도 테스트하지 않았습니다. 설정 없는 기기 내 채팅을 원하고 ₩33,000을 낼 수 있는 분께 맞습니다. 무료 앱을 찾거나 모델을 직접 고르고 싶다면 [Locally AI](/ko/power-local-llm/locally-ai-review)나 [Poc
+- [App Store의 Polyaura Cloak: Offline AI](https://apps.apple.com/kr/app/polyaura-cloak-offline-ai/id6781878402) — 설명, 가격, 개인정보 라벨, 요구 사항, 평점. 2026년 12월 20일 확인.
+- [Cloak의 Apple 조회 데이터](https://itunes.apple.com/lookup?id=6781878402&country=us) — 버전, 출시일, 가격, 파일 크기. 2026년 12월 20일 확인.
+- [Polyaura: Cloak](https://polyaura.com/cloak/)과 [변경 내역](https://polyaura.com/changelog/) — 제품 페이지, 기능 목록, 릴리스 이력. 2026년 12월 20일 확인.
+- [Polyaura 개인정보 처리방침](https://polyaura.com/privacy) — 데이터 흐름, 설문, 기능 사용 횟수, 수탁 업체. 마지막 업데이트 2026년 12월 19일.
+- [Polyaura의 앱 비교 페이지](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — 모델과 클라우드 사용에 관한 개발사의 설명. 2026년 12월 20일 확인.
+- [Polyaura의 이전 Mac 페이지](https://polyaura.com/cloak/mac/) — iPhone 페이지로 연결됩니다. 2026년 12월 20일 확인.
+- [Compass - Local AI 리뷰](/ko/power-local-llm/compass-local-ai-review) — Apple Intelligence를 사용하던 무료 iPhone 채팅 앱으로, 현재는 App Store에 없습니다(2026년 12월 20일 확인).
