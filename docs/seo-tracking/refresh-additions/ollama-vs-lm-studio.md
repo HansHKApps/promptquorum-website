@@ -1,0 +1,931 @@
+
+## 2026-12-20 (vs origin/main)
+- Ollama vs LM Studio (2026): Which Local Tool to Pick?
+- Ollama vs LM Studio compared: terminal and API or desktop app, ports 11434 and 1234, licences, Mac support, document chat and which one fits your work.
+- Choose Ollama if you work in a terminal or connect your own code to a local model. Choose LM Studio if you want to find, download and chat with models in one window. Running models on your own computer is free in both.
+- Both run on Windows, Linux and Mac (LM Studio needs Apple Silicon on a Mac)
+- Both tools run GGUF models on llama.cpp, so the model itself behaves much the same. The choice is workflow, and the gap is narrower than it used to be: Ollama now ships a desktop app, and LM Studio ships a CLI and a headless daemon. The table below maps ten practical points.
+- Closed source; free at home and work
+- Apple Silicon; Intel Macs on CPU only
+- Latest release (checked 20 Dec 2026)
+- Ollama is a local model runner built around a command line and an API, while LM Studio is a desktop app for finding, downloading and chatting with local models.
+- With Ollama you type one command and other programs can talk to the model. With LM Studio you click through a window. In both, once a model is downloaded, you can chat with it on your own computer without an internet connection.
+- Running local models on your own machine costs nothing in either. Cloud models are separate and paid: on 20 December 2026, [Ollama](https://ollama.com/pricing) listed pay-per-token use plus Pro at $20 and Max at $100 a month, and [LM Studio](https://lmstudio.ai/pricing) listed Bionic+ at $20 and Pro
+- What is Ollama, and what is LM Studio?
+- Both are programs that run language models on your own computer. Ollama is open-source (MIT) and is driven by commands, a desktop app and a local API. LM Studio is a closed-source desktop app with a built-in model browser, chat window and local server.
+- Can I use Ollama or LM Studio at work?
+- Yes for internal use. Ollama is MIT-licensed. LM Studio has been free for work since 8 July 2025; its [app terms](https://lmstudio.ai/app-terms) allow personal and internal business use and exclude offering it to others as a service. Each model you download has its own licence, so check that too.
+- Is the local API protected by a password?
+- Not by default. Ollama listens only on 127.0.0.1 unless you change `OLLAMA_HOST`, and its [local API needs no authentication](https://docs.ollama.com/api/authentication). LM Studio can require [API tokens](https://lmstudio.ai/docs/developer/core/authentication), which is off until you switch it on. 
+- Do both work with coding tools such as OpenCode or Claude Code?
+- Both offer OpenAI-compatible and Anthropic-compatible endpoints, so tools that accept a custom base URL can use them. Ollama also has a shortcut, `ollama launch opencode`. Whether a tool works well depends on the model and its context length, so test it first.
+- Which is better for chatting with my own documents?
+- LM Studio lets you [attach .docx, .pdf and .txt files](https://lmstudio.ai/docs/app/basics/rag) to a chat. The [Ollama app for macOS and Windows](https://ollama.com/blog/new-app) also accepts dragged-in text and PDF files. For very long documents, check that the context length is large enough.
+- Can I use the same model file in both?
+- Often yes, if it is a GGUF file. Ollama imports it with a `Modelfile` containing `FROM ./model.gguf` and `ollama create`. LM Studio uses `lms import ./model.gguf --copy`; without `--copy` the file is moved. Not every architecture or chat template carries over cleanly.
+- [Ollama vs LM Studio in-depth comparison](/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/prompt-bites/jan-vs-lm-studio)
+- [Best frontend for Ollama](/prompt-bites/best-frontend-for-ollama)
+- [Ollama releases](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ: port, network and cloud settings](https://docs.ollama.com/faq)
+- [Ollama pricing](https://ollama.com/pricing)
+- [LM Studio changelog](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studio system requirements](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studio pricing](https://lmstudio.ai/pricing)
+- [LM Studio free for work](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs. LM Studio 2026: Welches lokale KI-Tool?
+- Ollama oder LM Studio? Terminal und API oder Desktop-App, Ports 11434 und 1234, Lizenzen, Mac-Unterstützung, Dokumenten-Chat und wann welches Tool passt.
+- Wählen Sie Ollama, wenn Sie im Terminal arbeiten oder eigenen Code an ein lokales Modell anbinden. Wählen Sie LM Studio, wenn Sie Modelle in einem Fenster suchen, laden und nutzen möchten. Lokal ausgeführt sind beide kostenlos.
+- Beide laufen auf Windows, Linux und Mac (LM Studio braucht am Mac Apple Silicon)
+- Beide Tools führen GGUF-Modelle mit llama.cpp aus, daher verhält sich das Modell selbst ähnlich. Die Wahl ist eine Workflow-Frage, und der Abstand ist kleiner als früher: Ollama bringt inzwischen eine Desktop-App mit, LM Studio eine CLI und einen headless Daemon. Die folgende Tabelle ordnet zehn pra
+- Closed Source; privat und beruflich gratis
+- Apple Silicon; Intel-Macs nur per CPU
+- Letzte Version (Stand 20.12.2026)
+- Ollama ist eine lokale Modell-Laufzeit rund um Befehlszeile und API, LM Studio ist eine Desktop-App zum Suchen, Herunterladen und Chatten mit lokalen Modellen.
+- Bei Ollama tippen Sie einen Befehl, und andere Programme können mit dem Modell sprechen. Bei LM Studio klicken Sie sich durch ein Fenster. Bei beiden gilt: Ist das Modell einmal geladen, können Sie auf Ihrem Rechner ohne Internetverbindung chatten.
+- Lokale Modelle auf dem eigenen Rechner kosten bei beiden nichts. Cloud-Modelle sind separat und kostenpflichtig: Am 20.12.2026 nannte [Ollama](https://ollama.com/pricing) Abrechnung pro Token sowie Pro für 20 US-Dollar und Max für 100 US-Dollar im Monat, [LM Studio](https://lmstudio.ai/pricing) Bion
+- Was ist Ollama und was ist LM Studio?
+- Beide Programme führen Sprachmodelle auf Ihrem eigenen Rechner aus. Ollama ist Open Source (MIT) und wird über Befehle, eine Desktop-App und eine lokale API genutzt. LM Studio ist eine Desktop-App ohne offenen Quellcode mit Modellbrowser, Chatfenster und lokalem Server.
+- Ist LM Studio Open Source und darf ich es in der Firma nutzen?
+- LM Studio ist nicht Open Source; nur die `lms`-CLI steht unter MIT. Seit dem 8. Juli 2025 ist die App auch für die Arbeit kostenlos. Die [Nutzungsbedingungen](https://lmstudio.ai/app-terms) erlauben private und interne geschäftliche Nutzung, aber kein Angebot als Dienst für Dritte. Ollama steht unte
+- Ist die lokale API durch ein Passwort geschützt?
+- Standardmäßig nicht. Ollama lauscht nur auf 127.0.0.1, solange Sie `OLLAMA_HOST` nicht ändern, und die [lokale API verlangt keine Anmeldung](https://docs.ollama.com/api/authentication). LM Studio kann [API-Tokens](https://lmstudio.ai/docs/developer/core/authentication) verlangen; diese Option ist zu
+- Funktionieren beide mit Coding-Tools wie OpenCode oder Claude Code?
+- Beide bieten OpenAI- und Anthropic-kompatible Endpunkte, sodass Tools mit frei wählbarer Basis-URL sie nutzen können. Ollama hat zusätzlich die Abkürzung `ollama launch opencode`. Wie gut ein Tool arbeitet, hängt von Modell und Kontextlänge ab; testen Sie es vorher.
+- Was eignet sich besser für Chats mit eigenen Dokumenten?
+- In LM Studio können Sie [.docx-, .pdf- und .txt-Dateien](https://lmstudio.ai/docs/app/basics/rag) an einen Chat anhängen. Die [Ollama-App für macOS und Windows](https://ollama.com/blog/new-app) nimmt ebenfalls Text- und PDF-Dateien per Drag-and-Drop an. Bei sehr langen Dokumenten sollte die Kontextl
+- Kann ich dieselbe Modelldatei in beiden nutzen?
+- Oft ja, wenn es eine GGUF-Datei ist. Ollama importiert sie über ein `Modelfile` mit `FROM ./model.gguf` und `ollama create`. LM Studio nutzt `lms import ./model.gguf --copy`; ohne `--copy` wird die Datei verschoben. Nicht jede Architektur und Chat-Vorlage lässt sich sauber übernehmen.
+- [Ausführlicher Vergleich Ollama vs. LM Studio](/de/local-llms/ollama-vs-lm-studio)
+- [Jan vs. LM Studio](/de/prompt-bites/jan-vs-lm-studio)
+- [Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama)
+- [Ollama-Releases](https://github.com/ollama/ollama/releases)
+- [Ollama-FAQ: Port, Netzwerk und Cloud](https://docs.ollama.com/faq)
+- [Ollama-Preise](https://ollama.com/pricing)
+- [LM-Studio-Changelog](https://lmstudio.ai/changelog/lmstudio)
+- [LM-Studio-Systemanforderungen](https://lmstudio.ai/docs/app/system-requirements)
+- [LM-Studio-Preise](https://lmstudio.ai/pricing)
+- [LM Studio: kostenlos für die Arbeit](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026 : quel outil local choisir ?
+- Ollama ou LM Studio ? Terminal et API ou application de bureau, ports 11434 et 1234, licences, compatibilité Mac, chat sur vos documents : le bon choix.
+- Choisissez Ollama si vous travaillez au terminal ou reliez votre propre code à un modèle local. Choisissez LM Studio pour chercher, télécharger et utiliser des modèles dans une seule fenêtre. En local, les deux sont gratuits.
+- Les deux tournent sous Windows, Linux et Mac (LM Studio exige Apple Silicon sur Mac)
+- Les deux outils exécutent des modèles GGUF avec llama.cpp, le modèle se comporte donc à peu près de la même façon. Le choix porte sur le flux de travail, et l\'écart est plus faible qu\'avant : Ollama propose désormais une application de bureau, et LM Studio une CLI et un démon sans interface. Le ta
+- Code fermé ; gratuit à domicile et au travail
+- Apple Silicon ; Mac Intel sur CPU seul
+- Dernière version (au 20/12/2026)
+- Ollama est un moteur de modèles local centré sur la ligne de commande et une API, tandis que LM Studio est une application de bureau pour chercher, télécharger et utiliser des modèles locaux.
+- Avec Ollama, vous tapez une commande et d\'autres programmes peuvent parler au modèle. Avec LM Studio, tout se fait en cliquant dans une fenêtre. Dans les deux cas, une fois le modèle téléchargé, vous pouvez discuter sur votre ordinateur sans connexion internet.
+- Exécuter des modèles locaux sur votre machine ne coûte rien avec les deux. Les modèles cloud sont distincts et payants : au 20/12/2026, [Ollama](https://ollama.com/pricing) affichait la facturation au token ainsi que Pro à 20 $ et Max à 100 $ par mois, et [LM Studio](https://lmstudio.ai/pricing) Bio
+- Qu\'est-ce qu\'Ollama, et qu\'est-ce que LM Studio ?
+- Ce sont deux programmes qui exécutent des modèles de langage sur votre ordinateur. Ollama est open source (MIT) et se pilote par commandes, application de bureau et API locale. LM Studio est une application de bureau à code fermé avec navigateur de modèles, fenêtre de chat et serveur local.
+- Peut-on utiliser Ollama ou LM Studio au travail ?
+- Oui pour un usage interne. Ollama est sous licence MIT. LM Studio est gratuit au travail depuis le 8 juillet 2025 ; ses [conditions d\'utilisation](https://lmstudio.ai/app-terms) autorisent l\'usage personnel et interne à l\'entreprise, mais excluent de le proposer comme service à des tiers. Chaque 
+- L\'API locale est-elle protégée par un mot de passe ?
+- Pas par défaut. Ollama n\'écoute que sur 127.0.0.1 tant que vous ne changez pas `OLLAMA_HOST`, et son [API locale ne demande aucune authentification](https://docs.ollama.com/api/authentication). LM Studio peut exiger des [jetons d\'API](https://lmstudio.ai/docs/developer/core/authentication), option
+- Fonctionnent-ils avec des outils de code comme OpenCode ou Claude Code ?
+- Les deux proposent des points de terminaison compatibles OpenAI et Anthropic : les outils acceptant une URL de base personnalisée peuvent les utiliser. Ollama ajoute le raccourci `ollama launch opencode`. Le résultat dépend du modèle et de la longueur de contexte : testez d\'abord.
+- Lequel choisir pour discuter avec mes documents ?
+- LM Studio permet de [joindre des fichiers .docx, .pdf et .txt](https://lmstudio.ai/docs/app/basics/rag) à un chat. L\'[application Ollama pour macOS et Windows](https://ollama.com/blog/new-app) accepte aussi des fichiers texte et PDF glissés-déposés. Pour de très longs documents, vérifiez que la lon
+- Peut-on utiliser le même fichier de modèle dans les deux ?
+- Souvent oui s\'il s\'agit d\'un fichier GGUF. Ollama l\'importe avec un `Modelfile` contenant `FROM ./model.gguf` puis `ollama create`. LM Studio utilise `lms import ./model.gguf --copy` ; sans `--copy`, le fichier est déplacé. Toutes les architectures et tous les gabarits de chat ne se transfèrent 
+- [Comparatif détaillé Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/fr/prompt-bites/jan-vs-lm-studio)
+- [Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama)
+- [Versions d\'Ollama](https://github.com/ollama/ollama/releases)
+- [FAQ Ollama : port, réseau et cloud](https://docs.ollama.com/faq)
+- [Tarifs Ollama](https://ollama.com/pricing)
+- [Journal des versions de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Configuration requise de LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [Tarifs LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio gratuit au travail](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026：違いと選び方
+- OllamaとLM Studioの違いを比較。CLIとAPIかGUIアプリか、ポート11434と1234、ライセンス、Mac対応、文書チャット、用途別の選び方を解説します。
+- ターミナルで作業する、または自作コードからローカルモデルを使うならOllamaです。1つの画面でモデルを探してダウンロードし会話したいならLM Studioです。自分のPCで動かす利用はどちらも無料です。
+- 両方ともWindows、Linux、Macで動作（MacではLM StudioはApple Silicon必須）
+- 両ツールともllama.cppでGGUFモデルを実行するため、モデル自体の挙動はほぼ同じです。選択はワークフローの問題であり、その差は以前より小さくなっています：Ollamaはデスクトップアプリを提供し、LM StudioはCLIとヘッドレスデーモンを提供します。下の表は10個の実用的な観点を整理したものです。
+- Apple Silicon。Intel MacはCPUのみ
+- OllamaはコマンドラインとAPIを軸にしたローカルモデル実行ツール、LM Studioはモデルの検索・ダウンロード・チャットを行うデスクトップアプリです。
+- Ollamaはコマンドを1行打てば、ほかのプログラムからもモデルを使えます。LM Studioは画面をクリックして操作します。どちらもモデルを一度ダウンロードすれば、インターネットなしでも自分のPC上で会話できます。
+- 自分のPCでローカルモデルを動かす利用はどちらも無料です。クラウドモデルは別の有料サービスで、2026年12月20日時点で[Ollama](https://ollama.com/pricing)はトークン従量課金とPro月20ドル、Max月100ドルを、[LM Studio](https://lmstudio.ai/pricing)はエージェントアプリBionic向けにBionic+月20ドル、Pro月100ドルを掲載しています。
+- どちらも自分のPCで言語モデルを動かすソフトです。Ollamaはオープンソース（MIT）で、コマンド、デスクトップアプリ、ローカルAPIから使います。LM Studioはソース非公開のデスクトップアプリで、モデルブラウザ、チャット画面、ローカルサーバーを備えます。
+- 社内利用なら可能です。OllamaはMITライセンスです。LM Studioは2025年7月8日から業務利用も無料で、[利用規約](https://lmstudio.ai/app-terms)は個人利用と社内業務利用を認める一方、第三者向けサービスとしての提供は認めていません。モデルごとのライセンスも確認してください。
+- 初期状態では保護されません。Ollamaは`OLLAMA_HOST`を変えない限り127.0.0.1のみで待ち受け、[ローカルAPIに認証はありません](https://docs.ollama.com/api/authentication)。LM Studioは[APIトークン](https://lmstudio.ai/docs/developer/core/authentication)を必須にできますが、初期状態はオフです。ファイアウォールやVPN、認証付きプロキシなしでインターネットに公開しないでください。
+- OpenCodeやClaude Codeなどのコーディングツールで使えますか？
+- どちらもOpenAI互換とAnthropic互換のエンドポイントを提供するため、ベースURLを指定できるツールから利用できます。Ollamaには`ollama launch opencode`という近道もあります。使い勝手はモデルとコンテキスト長に左右されるので、先に試してください。
+- LM Studioはチャットに[.docx、.pdf、.txtファイルを添付](https://lmstudio.ai/docs/app/basics/rag)できます。[macOS・Windows版のOllamaアプリ](https://ollama.com/blog/new-app)もテキストやPDFのドラッグ＆ドロップに対応します。長い文書ではコンテキスト長が足りるか確認してください。
+- GGUFファイルなら多くの場合使えます。Ollamaは`FROM ./model.gguf`と書いた`Modelfile`と`ollama create`で取り込みます。LM Studioは`lms import ./model.gguf --copy`を使います。`--copy`がないとファイルは移動されます。すべての構造やチャットテンプレートが正しく引き継がれるとは限りません。
+- [Ollama vs LM Studio 詳細比較](/ja/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/ja/prompt-bites/jan-vs-lm-studio)
+- [Ollamaに最適なフロントエンド](/ja/prompt-bites/best-frontend-for-ollama)
+- [Ollamaのリリース](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ：ポート、ネットワーク、クラウド](https://docs.ollama.com/faq)
+- [Ollamaの料金](https://ollama.com/pricing)
+- [LM Studioの変更履歴](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studioの動作要件](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studioの料金](https://lmstudio.ai/pricing)
+- [LM Studioの業務利用無料化](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026：区别与选择指南
+- Ollama 与 LM Studio 对比：终端与 API 还是桌面图形应用，端口 11434 和 1234，许可证、Mac 支持、文档对话，帮您按用途选择合适的本地工具。
+- 如果您在终端工作，或要用自己的代码调用本地模型，请选 Ollama。如果您想在一个窗口里搜索、下载模型并聊天，请选 LM Studio。在自己电脑上运行模型，两者都免费。
+- 两者都支持 Windows、Linux 和 Mac（在 Mac 上 LM Studio 需要 Apple Silicon）
+- 两款工具都用 llama.cpp 运行 GGUF 模型，因此模型本身的表现大致相同。选择取决于工作流，而且差距比以前小：Ollama 现在提供桌面应用，LM Studio 提供 CLI 和无界面守护进程。下表梳理了十个实用要点。
+- Apple Silicon；Intel Mac 仅用 CPU
+- Ollama 是以命令行和 API 为核心的本地模型运行工具，LM Studio 是用于搜索、下载本地模型并与之聊天的桌面应用。
+- 用 Ollama，输入一条命令，其他程序就能调用模型。用 LM Studio，在窗口里点击操作。两者在模型下载完成后，都可以在自己的电脑上离线聊天。
+- 在自己的电脑上运行本地模型，两者都不收费。云端模型是单独的付费服务：2026年12月20日，[Ollama](https://ollama.com/pricing) 列出按令牌计费以及每月 $20 的 Pro 和 $100 的 Max，[LM Studio](https://lmstudio.ai/pricing) 为其智能体应用 Bionic 列出每月 $20 的 Bionic+ 和 $100 的 Pro。
+- Ollama 和 LM Studio 分别是什么？
+- 两者都是在您自己的电脑上运行语言模型的软件。Ollama 开源（MIT），通过命令、桌面应用和本地 API 使用。LM Studio 是闭源的桌面应用，带模型浏览器、聊天窗口和本地服务器。
+- 工作中可以使用 Ollama 或 LM Studio 吗？
+- 内部使用可以。Ollama 采用 MIT 许可证。LM Studio 自 2025年7月8日起工作使用也免费；其[应用条款](https://lmstudio.ai/app-terms)允许个人和企业内部使用，但不允许作为服务提供给第三方。下载的每个模型还有自己的许可证。
+- 默认没有。只要您不修改 `OLLAMA_HOST`，Ollama 只监听 127.0.0.1，其[本地 API 无需身份验证](https://docs.ollama.com/api/authentication)。LM Studio 可以要求 [API 令牌](https://lmstudio.ai/docs/developer/core/authentication)，但默认关闭。没有防火墙、VPN 或带认证的代理时，不要把任一端口开放到互联网。
+- 能配合 OpenCode 或 Claude Code 等编程工具吗？
+- 两者都提供 OpenAI 兼容和 Anthropic 兼容端点，可自定义基础 URL 的工具都能接入。Ollama 还有快捷命令 `ollama launch opencode`。实际效果取决于模型和上下文长度，请先测试。
+- LM Studio 支持在聊天中[附加 .docx、.pdf 和 .txt 文件](https://lmstudio.ai/docs/app/basics/rag)。[macOS 和 Windows 版 Ollama 应用](https://ollama.com/blog/new-app)也支持拖入文本和 PDF 文件。文档很长时，请确认上下文长度足够。
+- 如果是 GGUF 文件，通常可以。Ollama 用包含 `FROM ./model.gguf` 的 `Modelfile` 和 `ollama create` 导入。LM Studio 使用 `lms import ./model.gguf --copy`；不加 `--copy` 时文件会被移动。并非所有架构和聊天模板都能顺利迁移。
+- [Ollama vs LM Studio 深度对比](/zh/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/zh/prompt-bites/jan-vs-lm-studio)
+- [Ollama 最佳前端](/zh/prompt-bites/best-frontend-for-ollama)
+- [Ollama 版本发布](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ：端口、网络与云端](https://docs.ollama.com/faq)
+- [Ollama 价格](https://ollama.com/pricing)
+- [LM Studio 更新日志](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studio 系统要求](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studio 价格](https://lmstudio.ai/pricing)
+- [LM Studio 工作使用免费](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026: qual ferramenta local usar?
+- O que é Ollama, o que é LM Studio e qual escolher: terminal e API ou app desktop, portas 11434 e 1234, licenças, suporte a Mac e chat com documentos.
+- Escolha o Ollama se você trabalha no terminal ou conecta seu próprio código a um modelo local. Escolha o LM Studio para buscar, baixar e conversar com modelos em uma única janela. Rodar no seu computador é grátis nos dois.
+- Ambos rodam no Windows, Linux e Mac (no Mac, o LM Studio exige Apple Silicon)
+- Ambas as ferramentas executam modelos GGUF com llama.cpp, então o modelo em si se comporta de forma parecida. A escolha é de fluxo de trabalho, e a diferença é menor do que já foi: o Ollama agora traz um aplicativo desktop, e o LM Studio traz uma CLI e um daemon headless. A tabela abaixo cobre dez p
+- Código fechado; grátis em casa e no trabalho
+- Apple Silicon; Mac Intel só com CPU
+- Última versão (em 20/12/2026)
+- O Ollama é um executor local de modelos baseado em linha de comando e API, enquanto o LM Studio é um aplicativo de desktop para buscar, baixar e conversar com modelos locais.
+- No Ollama você digita um comando e outros programas podem falar com o modelo. No LM Studio você clica em uma janela. Nos dois, depois de baixar o modelo, dá para conversar no seu computador sem internet.
+- Rodar modelos locais na sua máquina não custa nada em nenhum dos dois. Modelos em nuvem são à parte e pagos: em 20/12/2026, o [Ollama](https://ollama.com/pricing) listava cobrança por token e os planos Pro por US$ 20 e Max por US$ 100 ao mês, e o [LM Studio](https://lmstudio.ai/pricing) listava Bion
+- O que é o Ollama e o que é o LM Studio?
+- São dois programas que rodam modelos de linguagem no seu próprio computador. O Ollama é um programa de código aberto (MIT) usado por comandos, aplicativo de desktop e API local. O LM Studio é um aplicativo de desktop de código fechado com navegador de modelos, chat e servidor local.
+- Posso usar o Ollama ou o LM Studio no trabalho?
+- Sim, para uso interno. O Ollama tem licença MIT. O LM Studio é gratuito no trabalho desde 8 de julho de 2025; os [termos do app](https://lmstudio.ai/app-terms) permitem uso pessoal e interno da empresa, mas não oferecê-lo como serviço a terceiros. Cada modelo também tem a própria licença.
+- A API local é protegida por senha?
+- Por padrão, não. O Ollama só escuta em 127.0.0.1 enquanto você não mudar `OLLAMA_HOST`, e a [API local não exige autenticação](https://docs.ollama.com/api/authentication). O LM Studio pode exigir [tokens de API](https://lmstudio.ai/docs/developer/core/authentication), opção que vem desligada. Não ab
+- Posso usar o OpenCode ou o Claude Code com eles?
+- Os dois oferecem endpoints compatíveis com OpenAI e Anthropic, então ferramentas que aceitam uma URL base própria conseguem usá-los. O Ollama ainda tem o atalho `ollama launch opencode`. O resultado depende do modelo e do tamanho do contexto: teste antes.
+- Qual é melhor para conversar com meus documentos?
+- O LM Studio permite [anexar arquivos .docx, .pdf e .txt](https://lmstudio.ai/docs/app/basics/rag) ao chat. O [aplicativo do Ollama para macOS e Windows](https://ollama.com/blog/new-app) também aceita arrastar arquivos de texto e PDF. Em documentos muito longos, confira se o contexto é suficiente.
+- Posso usar o mesmo arquivo de modelo nos dois?
+- Muitas vezes sim, se for um arquivo GGUF. O Ollama importa com um `Modelfile` contendo `FROM ./model.gguf` e `ollama create`. O LM Studio usa `lms import ./model.gguf --copy`; sem `--copy`, o arquivo é movido. Nem toda arquitetura ou modelo de chat é transferido corretamente.
+- [Comparação detalhada Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/pt/prompt-bites/jan-vs-lm-studio)
+- [Melhor interface para o Ollama](/pt/prompt-bites/best-frontend-for-ollama)
+- [Versões do Ollama](https://github.com/ollama/ollama/releases)
+- [FAQ do Ollama: porta, rede e nuvem](https://docs.ollama.com/faq)
+- [Preços do Ollama](https://ollama.com/pricing)
+- [Changelog do LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Requisitos do LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [Preços do LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio grátis no trabalho](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026: ¿qué herramienta local elegir?
+- ¿Ollama o LM Studio? Terminal y API o aplicación de escritorio, puertos 11434 y 1234, licencias, compatibilidad con Mac, chat con documentos y cuál elegir.
+- Elige Ollama si trabajas en la terminal o conectas tu propio código a un modelo local. Elige LM Studio si quieres buscar, descargar y chatear con modelos en una sola ventana. Ejecutarlos en tu equipo es gratis en ambos.
+- Ambos funcionan en Windows, Linux y Mac (en Mac, LM Studio requiere Apple Silicon)
+- Ambas herramientas ejecutan modelos GGUF con llama.cpp, así que el modelo en sí se comporta de forma parecida. La elección es de flujo de trabajo, y la diferencia es menor que antes: Ollama ahora incluye una aplicación de escritorio, y LM Studio incluye una CLI y un daemon sin interfaz. La tabla sig
+- Código cerrado; gratis en casa y trabajo
+- Apple Silicon; Mac Intel solo con CPU
+- Última versión (a 20/12/2026)
+- Ollama es un motor de modelos local basado en la línea de comandos y una API, mientras que LM Studio es una aplicación de escritorio para buscar, descargar y chatear con modelos locales.
+- Con Ollama escribes un comando y otros programas pueden hablar con el modelo. Con LM Studio haces clic en una ventana. En ambos, una vez descargado el modelo, puedes chatear en tu ordenador sin conexión a internet.
+- Ejecutar modelos locales en tu equipo no cuesta nada en ninguno. Los modelos en la nube son aparte y de pago: el 20/12/2026, [Ollama](https://ollama.com/pricing) indicaba pago por token y los planes Pro a 20 USD y Max a 100 USD al mes, y [LM Studio](https://lmstudio.ai/pricing) Bionic+ a 20 USD y Pr
+- ¿Qué es Ollama y qué es LM Studio?
+- Son dos programas que ejecutan modelos de lenguaje en tu propio ordenador. Ollama es de código abierto (MIT) y se usa mediante comandos, una aplicación de escritorio y una API local. LM Studio es una aplicación de escritorio de código cerrado con explorador de modelos, chat y servidor local.
+- ¿Puedo usar Ollama o LM Studio en el trabajo?
+- Sí para uso interno. Ollama tiene licencia MIT. LM Studio es gratis en el trabajo desde el 8 de julio de 2025; sus [condiciones](https://lmstudio.ai/app-terms) permiten el uso personal e interno de la empresa, pero no ofrecerlo como servicio a terceros. Cada modelo tiene además su propia licencia.
+- ¿La API local está protegida con contraseña?
+- Por defecto no. Ollama solo escucha en 127.0.0.1 mientras no cambies `OLLAMA_HOST`, y su [API local no exige autenticación](https://docs.ollama.com/api/authentication). LM Studio puede exigir [tokens de API](https://lmstudio.ai/docs/developer/core/authentication), opción desactivada de inicio. No ab
+- ¿Funcionan con herramientas de código como OpenCode o Claude Code?
+- Ambos ofrecen endpoints compatibles con OpenAI y con Anthropic, así que las herramientas que admiten una URL base propia pueden usarlos. Ollama añade el atajo `ollama launch opencode`. El resultado depende del modelo y de la longitud de contexto: pruébalo antes.
+- ¿Cuál es mejor para chatear con mis documentos?
+- LM Studio permite [adjuntar archivos .docx, .pdf y .txt](https://lmstudio.ai/docs/app/basics/rag) a un chat. La [aplicación de Ollama para macOS y Windows](https://ollama.com/blog/new-app) también admite arrastrar archivos de texto y PDF. Con documentos muy largos, comprueba que la longitud de conte
+- ¿Puedo usar el mismo archivo de modelo en los dos?
+- A menudo sí, si es un archivo GGUF. Ollama lo importa con un `Modelfile` que contiene `FROM ./model.gguf` y `ollama create`. LM Studio usa `lms import ./model.gguf --copy`; sin `--copy`, el archivo se mueve. No todas las arquitecturas ni plantillas de chat se trasladan bien.
+- [Comparación detallada de Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/es/prompt-bites/jan-vs-lm-studio)
+- [La mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama)
+- [Versiones de Ollama](https://github.com/ollama/ollama/releases)
+- [FAQ de Ollama: puerto, red y nube](https://docs.ollama.com/faq)
+- [Precios de Ollama](https://ollama.com/pricing)
+- [Registro de cambios de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Requisitos de LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [Precios de LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio gratis para el trabajo](https://lmstudio.ai/blog/free-for-work)
+- ⁨Ollama⁩ مقابل ⁨LM Studio 2026⁩: أيهما تختار؟
+- مقارنة ⁨Ollama⁩ و⁨LM Studio⁩: الطرفية والواجهة البرمجية أم تطبيق رسومي، المنفذان ⁨11434⁩ و⁨1234⁩، التراخيص، دعم ⁨Mac⁩، والدردشة مع المستندات.
+- اختر Ollama إذا كنت تعمل في الطرفية أو تربط شيفرتك بنموذج محلي. واختر LM Studio إذا أردت البحث عن النماذج وتنزيلها والدردشة معها في نافذة واحدة. تشغيل النماذج على جهازك مجاني في كليهما.
+- كلاهما يعمل على Windows وLinux وMac (ويتطلب LM Studio على Mac معالج Apple Silicon)
+- تشغّل الأداتان نماذج GGUF عبر llama.cpp، لذا يتصرف النموذج نفسه بشكل متشابه. الاختيار مسألة سير عمل، والفجوة أصغر مما كانت: يأتي Ollama الآن بتطبيق سطح مكتب، ويأتي LM Studio بأداة CLI وخدمة بلا واجهة. يغطي الجدول أدناه عشر نقاط عملية.
+- مغلق المصدر؛ مجاني للمنزل والعمل
+- Apple Silicon؛ وIntel Mac بالمعالج فقط
+- أحدث إصدار (تم التحقق 20/12/2026)
+- v0.40.25 بتاريخ 19/12/2026
+- Ollama أداة لتشغيل النماذج محليًا تقوم على سطر الأوامر وواجهة برمجية، أما LM Studio فتطبيق سطح مكتب للبحث عن النماذج المحلية وتنزيلها والدردشة معها.
+- مع Ollama تكتب أمرًا واحدًا فتستطيع برامج أخرى مخاطبة النموذج. ومع LM Studio تعمل بالنقر داخل نافذة. وفي كليهما، بعد تنزيل النموذج يمكنك الدردشة على جهازك دون اتصال بالإنترنت.
+- تشغيل النماذج المحلية على جهازك لا يكلّف شيئًا في كليهما. أما النماذج السحابية فخدمة مدفوعة منفصلة: في 20/12/2026 عرضت [Ollama](https://ollama.com/pricing) الدفع بحسب الرموز وخطة Pro بسعر 20 دولارًا وخطة Max بسعر 100 دولار شهريًا، وعرضت [LM Studio](https://lmstudio.ai/pricing) خطة Bionic+ بسعر 20 دو
+- ما هو Ollama وما هو LM Studio؟
+- كلاهما برنامج يشغّل نماذج اللغة على جهازك. Ollama مفتوح المصدر (MIT) ويُستخدم عبر الأوامر وتطبيق سطح مكتب وواجهة برمجية محلية. أما LM Studio فتطبيق سطح مكتب مغلق المصدر يضم متصفح نماذج ونافذة دردشة وخادمًا محليًا.
+- هل يمكنني استخدامهما في العمل؟
+- نعم للاستخدام الداخلي. Ollama مرخّص برخصة MIT. وLM Studio مجاني للعمل منذ 8 يوليو 2025؛ وتسمح [شروط التطبيق](https://lmstudio.ai/app-terms) بالاستخدام الشخصي والداخلي في المؤسسة دون تقديمه خدمةً للغير. ولكل نموذج تنزّله ترخيصه الخاص.
+- هل الواجهة البرمجية المحلية محمية بكلمة مرور؟
+- ليس افتراضيًا. يستمع Ollama على 127.0.0.1 فقط ما لم تغيّر `OLLAMA_HOST`، و[واجهته المحلية لا تتطلب مصادقة](https://docs.ollama.com/api/authentication). ويمكن أن يطلب LM Studio [رموز API](https://lmstudio.ai/docs/developer/core/authentication)، وهذا الخيار معطّل في البداية. لا تفتح أيًّا من المنفذين 
+- هل يعملان مع أدوات البرمجة مثل OpenCode أو Claude Code؟
+- يوفر كلاهما نقاط وصول متوافقة مع OpenAI ومع Anthropic، فتستطيع الأدوات التي تقبل عنوانًا أساسيًا مخصصًا استخدامهما. ولدى Ollama اختصار `ollama launch opencode`. تعتمد النتيجة على النموذج وطول السياق، فجرّبه أولًا.
+- أيهما أنسب للدردشة مع مستنداتي؟
+- يتيح LM Studio [إرفاق ملفات .docx و.pdf و.txt](https://lmstudio.ai/docs/app/basics/rag) بالمحادثة. ويقبل [تطبيق Ollama لنظامي macOS وWindows](https://ollama.com/blog/new-app) أيضًا سحب ملفات النص وPDF وإفلاتها. في المستندات الطويلة جدًا تأكد من كفاية طول السياق.
+- هل يمكن استخدام ملف النموذج نفسه في الأداتين؟
+- غالبًا نعم إذا كان ملف GGUF. يستورده Ollama بملف `Modelfile` يحوي `FROM ./model.gguf` ثم `ollama create`. ويستخدم LM Studio الأمر `lms import ./model.gguf --copy`؛ ومن دون `--copy` يُنقل الملف. لا تنتقل كل البنى وقوالب الدردشة بسلاسة.
+- [المقارنة المعمّقة بين Ollama وLM Studio](/ar/local-llms/ollama-vs-lm-studio)
+- [Jan مقابل LM Studio](/ar/prompt-bites/jan-vs-lm-studio)
+- [أفضل واجهة أمامية لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama)
+- [إصدارات Ollama](https://github.com/ollama/ollama/releases)
+- [أسئلة Ollama الشائعة: المنفذ والشبكة والسحابة](https://docs.ollama.com/faq)
+- [أسعار Ollama](https://ollama.com/pricing)
+- [سجل تغييرات LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [متطلبات LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [أسعار LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio مجاني للعمل](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026: 올라마 차이와 선택
+- 올라마(Ollama)와 LM Studio 비교: 터미널·API 방식과 데스크톱 앱, 포트 11434와 1234, 라이선스, Mac 지원, 문서 채팅, 용도별 선택법을 정리했습니다.
+- 터미널에서 작업하거나 직접 만든 코드에서 로컬 모델을 호출한다면 Ollama를 선택하십시오. 한 창에서 모델을 찾아 내려받고 채팅하려면 LM Studio가 맞습니다. 내 컴퓨터에서 실행하는 것은 둘 다 무료입니다.
+- 두 도구 모두 Windows, Linux, Mac에서 실행됩니다 (Mac의 LM Studio는 Apple Silicon 필요)
+- 두 도구 모두 llama.cpp로 GGUF 모델을 실행하므로 모델 자체의 동작은 거의 같습니다. 선택은 워크플로우의 문제이며, 그 차이는 예전보다 줄었습니다: Ollama는 이제 데스크톱 앱을 제공하고, LM Studio는 CLI와 헤드리스 데몬을 제공합니다. 다음 표는 열 가지 실용적인 항목을 정리한 것입니다.
+- Apple Silicon; Intel Mac은 CPU만
+- Ollama는 명령줄과 API를 중심으로 한 로컬 모델 실행 도구이고, LM Studio는 모델 검색·다운로드·채팅을 위한 데스크톱 앱입니다.
+- Ollama는 명령 한 줄을 입력하면 다른 프로그램에서도 모델을 사용할 수 있습니다. LM Studio는 창에서 클릭해 사용합니다. 두 도구 모두 모델을 한 번 내려받으면 인터넷 연결 없이 내 컴퓨터에서 채팅할 수 있습니다.
+- 내 컴퓨터에서 로컬 모델을 실행하는 것은 둘 다 무료입니다. 클라우드 모델은 별도의 유료 서비스입니다. 2026년 12월 20일 기준 [Ollama](https://ollama.com/pricing)는 토큰 종량제와 월 $20 Pro, 월 $100 Max를, [LM Studio](https://lmstudio.ai/pricing)는 에이전트 앱 Bionic용 월 $20 Bionic+와 월 $100 Pro를 안내합니다.
+- 올라마(Ollama)와 LM Studio는 무엇입니까?
+- 둘 다 언어 모델을 내 컴퓨터에서 실행하는 프로그램입니다. Ollama는 오픈 소스(MIT)이며 명령어, 데스크톱 앱, 로컬 API로 사용합니다. LM Studio는 소스가 공개되지 않은 데스크톱 앱으로 모델 브라우저, 채팅 창, 로컬 서버를 제공합니다.
+- 내부 용도라면 가능합니다. Ollama는 MIT 라이선스입니다. LM Studio는 2025년 7월 8일부터 업무용도 무료이며, [앱 이용 약관](https://lmstudio.ai/app-terms)은 개인 및 사내 업무 사용을 허용하지만 제3자에게 서비스로 제공하는 것은 허용하지 않습니다. 내려받는 모델의 라이선스도 각각 확인하십시오.
+- 기본적으로는 아닙니다. Ollama는 `OLLAMA_HOST`를 바꾸지 않으면 127.0.0.1에서만 대기하며 [로컬 API에는 인증이 없습니다](https://docs.ollama.com/api/authentication). LM Studio는 [API 토큰](https://lmstudio.ai/docs/developer/core/authentication)을 요구하도록 설정할 수 있으나 처음에는 꺼져 있습니다. 방화벽, VPN, 인증 프록시 없이 인터넷에 포트를 열지 마십시오.
+- OpenCode나 Claude Code 같은 코딩 도구와 함께 쓸 수 있습니까?
+- 두 도구 모두 OpenAI 호환 및 Anthropic 호환 엔드포인트를 제공하므로 기본 URL을 지정할 수 있는 도구에서 사용할 수 있습니다. Ollama에는 `ollama launch opencode`라는 바로가기도 있습니다. 결과는 모델과 컨텍스트 길이에 따라 달라지므로 먼저 시험해 보십시오.
+- LM Studio는 채팅에 [.docx, .pdf, .txt 파일을 첨부](https://lmstudio.ai/docs/app/basics/rag)할 수 있습니다. [macOS·Windows용 Ollama 앱](https://ollama.com/blog/new-app)도 텍스트와 PDF 파일을 끌어다 놓을 수 있습니다. 긴 문서는 컨텍스트 길이가 충분한지 확인하십시오.
+- 같은 모델 파일을 두 도구에서 쓸 수 있습니까?
+- GGUF 파일이면 대체로 가능합니다. Ollama는 `FROM ./model.gguf`를 적은 `Modelfile`과 `ollama create`로 가져옵니다. LM Studio는 `lms import ./model.gguf --copy`를 사용하며, `--copy`가 없으면 파일이 이동됩니다. 모든 아키텍처와 채팅 템플릿이 그대로 옮겨지지는 않습니다.
+- [Ollama 릴리스](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ: 포트, 네트워크, 클라우드](https://docs.ollama.com/faq)
+- [Ollama 요금](https://ollama.com/pricing)
+- [LM Studio 변경 내역](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studio 시스템 요구 사항](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studio 요금](https://lmstudio.ai/pricing)
+- [LM Studio 업무용 무료 안내](https://lmstudio.ai/blog/free-for-work)
+
+## 2026-12-20 (vs origin/main)
+- Ollama vs LM Studio (2026): Which Local Tool to Pick?
+- Ollama vs LM Studio compared: terminal and API or desktop app, ports 11434 and 1234, licences, Mac support, document chat and which one fits your work.
+- Choose Ollama if you work in a terminal or connect your own code to a local model. Choose LM Studio if you want to find, download and chat with models in one window. Running models on your own computer is free in both.
+- Both run on Windows, Linux and Mac (LM Studio needs Apple Silicon on a Mac)
+- Both tools run GGUF models on llama.cpp, so the model itself behaves much the same. The choice is workflow, and the gap is narrower than it used to be: Ollama now ships a desktop app, and LM Studio ships a CLI and a headless daemon. The table below maps ten practical points.
+- Closed source; free at home and work
+- Apple Silicon; Intel Macs on CPU only
+- Latest release (checked 20 Dec 2026)
+- Ollama is a local model runner built around a command line and an API, while LM Studio is a desktop app for finding, downloading and chatting with local models.
+- With Ollama you type one command and other programs can talk to the model. With LM Studio you click through a window. In both, once a model is downloaded, you can chat with it on your own computer without an internet connection.
+- Running local models on your own machine costs nothing in either. Cloud models are separate and paid: on 20 December 2026, [Ollama](https://ollama.com/pricing) listed pay-per-token use plus Pro at $20 and Max at $100 a month, and [LM Studio](https://lmstudio.ai/pricing) listed Bionic+ at $20 and Pro
+- What is Ollama, and what is LM Studio?
+- Both are programs that run language models on your own computer. Ollama is open-source (MIT) and is driven by commands, a desktop app and a local API. LM Studio is a closed-source desktop app with a built-in model browser, chat window and local server.
+- Can I use Ollama or LM Studio at work?
+- Yes for internal use. Ollama is MIT-licensed. Since 8 July 2025, companies have not needed a separate licence to use LM Studio at work; its [app terms](https://lmstudio.ai/app-terms) allow personal and internal business use and exclude offering it to others as a service. Each model you download has 
+- Is the local API protected by a password?
+- Not by default. Ollama listens only on 127.0.0.1 unless you change `OLLAMA_HOST`, and its [local API needs no authentication](https://docs.ollama.com/api/authentication). LM Studio can require [API tokens](https://lmstudio.ai/docs/developer/core/authentication), which is off until you switch it on. 
+- Do both work with coding tools such as OpenCode or Claude Code?
+- Both offer OpenAI-compatible and Anthropic-compatible endpoints, so tools that accept a custom base URL can use them. Ollama also has a shortcut, `ollama launch opencode`. Whether a tool works well depends on the model and its context length, so test it first.
+- Which is better for chatting with my own documents?
+- LM Studio lets you [attach .docx, .pdf and .txt files](https://lmstudio.ai/docs/app/basics/rag) to a chat. The [Ollama app for macOS and Windows](https://ollama.com/blog/new-app) also accepts dragged-in text and PDF files. For very long documents, check that the context length is large enough.
+- Can I use the same model file in both?
+- Often yes, if it is a GGUF file. Ollama imports it with a `Modelfile` containing `FROM ./model.gguf` and `ollama create`. LM Studio uses `lms import ./model.gguf --copy`; without `--copy` the file is moved. Not every architecture or chat template carries over cleanly.
+- [Ollama vs LM Studio in-depth comparison](/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/prompt-bites/jan-vs-lm-studio)
+- [Best frontend for Ollama](/prompt-bites/best-frontend-for-ollama)
+- [Ollama releases](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ: port, network and cloud settings](https://docs.ollama.com/faq)
+- [Ollama pricing](https://ollama.com/pricing)
+- [LM Studio changelog](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studio system requirements](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studio pricing](https://lmstudio.ai/pricing)
+- [LM Studio free for work](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs. LM Studio 2026: Welches lokale KI-Tool?
+- Ollama oder LM Studio? Terminal und API oder Desktop-App, Ports 11434 und 1234, Lizenzen, Mac-Unterstützung, Dokumenten-Chat und wann welches Tool passt.
+- Wählen Sie Ollama, wenn Sie im Terminal arbeiten oder eigenen Code an ein lokales Modell anbinden. Wählen Sie LM Studio, wenn Sie Modelle in einem Fenster suchen, laden und nutzen möchten. Lokal ausgeführt sind beide kostenlos.
+- Beide laufen auf Windows, Linux und Mac (LM Studio braucht am Mac Apple Silicon)
+- Beide Tools führen GGUF-Modelle mit llama.cpp aus, daher verhält sich das Modell selbst ähnlich. Die Wahl ist eine Workflow-Frage, und der Abstand ist kleiner als früher: Ollama bringt inzwischen eine Desktop-App mit, LM Studio eine CLI und einen headless Daemon. Die folgende Tabelle ordnet zehn pra
+- Closed Source; privat und beruflich gratis
+- Apple Silicon; Intel-Macs nur per CPU
+- Letzte Version (Stand 20.12.2026)
+- Ollama ist eine lokale Modell-Laufzeit rund um Befehlszeile und API, LM Studio ist eine Desktop-App zum Suchen, Herunterladen und Chatten mit lokalen Modellen.
+- Bei Ollama tippen Sie einen Befehl, und andere Programme können mit dem Modell sprechen. Bei LM Studio klicken Sie sich durch ein Fenster. Bei beiden gilt: Ist das Modell einmal geladen, können Sie auf Ihrem Rechner ohne Internetverbindung chatten.
+- Lokale Modelle auf dem eigenen Rechner kosten bei beiden nichts. Cloud-Modelle sind separat und kostenpflichtig: Am 20.12.2026 nannte [Ollama](https://ollama.com/pricing) Abrechnung pro Token sowie Pro für 20 US-Dollar und Max für 100 US-Dollar im Monat, [LM Studio](https://lmstudio.ai/pricing) Bion
+- Was ist Ollama und was ist LM Studio?
+- Beide Programme führen Sprachmodelle auf Ihrem eigenen Rechner aus. Ollama ist Open Source (MIT) und wird über Befehle, eine Desktop-App und eine lokale API genutzt. LM Studio ist eine Desktop-App ohne offenen Quellcode mit Modellbrowser, Chatfenster und lokalem Server.
+- Ist LM Studio Open Source und darf ich es in der Firma nutzen?
+- LM Studio ist nicht Open Source; nur die `lms`-CLI steht unter MIT. Seit dem 8. Juli 2025 ist die App auch für die Arbeit kostenlos. Die [Nutzungsbedingungen](https://lmstudio.ai/app-terms) erlauben private und interne geschäftliche Nutzung, aber kein Angebot als Dienst für Dritte. Ollama steht unte
+- Ist die lokale API durch ein Passwort geschützt?
+- Standardmäßig nicht. Ollama lauscht nur auf 127.0.0.1, solange Sie `OLLAMA_HOST` nicht ändern, und die [lokale API verlangt keine Anmeldung](https://docs.ollama.com/api/authentication). LM Studio kann [API-Tokens](https://lmstudio.ai/docs/developer/core/authentication) verlangen; diese Option ist zu
+- Funktionieren beide mit Coding-Tools wie OpenCode oder Claude Code?
+- Beide bieten OpenAI- und Anthropic-kompatible Endpunkte, sodass Tools mit frei wählbarer Basis-URL sie nutzen können. Ollama hat zusätzlich die Abkürzung `ollama launch opencode`. Wie gut ein Tool arbeitet, hängt von Modell und Kontextlänge ab; testen Sie es vorher.
+- Was eignet sich besser für Chats mit eigenen Dokumenten?
+- In LM Studio können Sie [.docx-, .pdf- und .txt-Dateien](https://lmstudio.ai/docs/app/basics/rag) an einen Chat anhängen. Die [Ollama-App für macOS und Windows](https://ollama.com/blog/new-app) nimmt ebenfalls Text- und PDF-Dateien per Drag-and-Drop an. Bei sehr langen Dokumenten sollte die Kontextl
+- Kann ich dieselbe Modelldatei in beiden nutzen?
+- Oft ja, wenn es eine GGUF-Datei ist. Ollama importiert sie über ein `Modelfile` mit `FROM ./model.gguf` und `ollama create`. LM Studio nutzt `lms import ./model.gguf --copy`; ohne `--copy` wird die Datei verschoben. Nicht jede Architektur und Chat-Vorlage lässt sich sauber übernehmen.
+- [Ausführlicher Vergleich Ollama vs. LM Studio](/de/local-llms/ollama-vs-lm-studio)
+- [Jan vs. LM Studio](/de/prompt-bites/jan-vs-lm-studio)
+- [Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama)
+- [Ollama-Releases](https://github.com/ollama/ollama/releases)
+- [Ollama-FAQ: Port, Netzwerk und Cloud](https://docs.ollama.com/faq)
+- [Ollama-Preise](https://ollama.com/pricing)
+- [LM-Studio-Changelog](https://lmstudio.ai/changelog/lmstudio)
+- [LM-Studio-Systemanforderungen](https://lmstudio.ai/docs/app/system-requirements)
+- [LM-Studio-Preise](https://lmstudio.ai/pricing)
+- [LM Studio: kostenlos für die Arbeit](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026 : quel outil local choisir ?
+- Ollama ou LM Studio ? Terminal et API ou application de bureau, ports 11434 et 1234, licences, compatibilité Mac, chat sur vos documents : le bon choix.
+- Choisissez Ollama si vous travaillez au terminal ou reliez votre propre code à un modèle local. Choisissez LM Studio pour chercher, télécharger et utiliser des modèles dans une seule fenêtre. En local, les deux sont gratuits.
+- Les deux tournent sous Windows, Linux et Mac (LM Studio exige Apple Silicon sur Mac)
+- Les deux outils exécutent des modèles GGUF avec llama.cpp, le modèle se comporte donc à peu près de la même façon. Le choix porte sur le flux de travail, et l\'écart est plus faible qu\'avant : Ollama propose désormais une application de bureau, et LM Studio une CLI et un démon sans interface. Le ta
+- Code fermé ; gratuit à domicile et au travail
+- Apple Silicon ; Mac Intel sur CPU seul
+- Dernière version (au 20/12/2026)
+- Ollama est un moteur de modèles local centré sur la ligne de commande et une API, tandis que LM Studio est une application de bureau pour chercher, télécharger et utiliser des modèles locaux.
+- Avec Ollama, vous tapez une commande et d\'autres programmes peuvent parler au modèle. Avec LM Studio, tout se fait en cliquant dans une fenêtre. Dans les deux cas, une fois le modèle téléchargé, vous pouvez discuter sur votre ordinateur sans connexion internet.
+- Exécuter des modèles locaux sur votre machine ne coûte rien avec les deux. Les modèles cloud sont distincts et payants : au 20/12/2026, [Ollama](https://ollama.com/pricing) affichait la facturation au token ainsi que Pro à 20 $ et Max à 100 $ par mois, et [LM Studio](https://lmstudio.ai/pricing) Bio
+- Qu\'est-ce qu\'Ollama, et qu\'est-ce que LM Studio ?
+- Ce sont deux programmes qui exécutent des modèles de langage sur votre ordinateur. Ollama est open source (MIT) et se pilote par commandes, application de bureau et API locale. LM Studio est une application de bureau à code fermé avec navigateur de modèles, fenêtre de chat et serveur local.
+- Peut-on utiliser Ollama ou LM Studio au travail ?
+- Oui pour un usage interne. Ollama est sous licence MIT. LM Studio est gratuit au travail depuis le 8 juillet 2025 ; ses [conditions d\'utilisation](https://lmstudio.ai/app-terms) autorisent l\'usage personnel et interne à l\'entreprise, mais excluent de le proposer comme service à des tiers. Chaque 
+- L\'API locale est-elle protégée par un mot de passe ?
+- Pas par défaut. Ollama n\'écoute que sur 127.0.0.1 tant que vous ne changez pas `OLLAMA_HOST`, et son [API locale ne demande aucune authentification](https://docs.ollama.com/api/authentication). LM Studio peut exiger des [jetons d\'API](https://lmstudio.ai/docs/developer/core/authentication), option
+- Fonctionnent-ils avec des outils de code comme OpenCode ou Claude Code ?
+- Les deux proposent des points de terminaison compatibles OpenAI et Anthropic : les outils acceptant une URL de base personnalisée peuvent les utiliser. Ollama ajoute le raccourci `ollama launch opencode`. Le résultat dépend du modèle et de la longueur de contexte : testez d\'abord.
+- Lequel choisir pour discuter avec mes documents ?
+- LM Studio permet de [joindre des fichiers .docx, .pdf et .txt](https://lmstudio.ai/docs/app/basics/rag) à un chat. L\'[application Ollama pour macOS et Windows](https://ollama.com/blog/new-app) accepte aussi des fichiers texte et PDF glissés-déposés. Pour de très longs documents, vérifiez que la lon
+- Peut-on utiliser le même fichier de modèle dans les deux ?
+- Souvent oui s\'il s\'agit d\'un fichier GGUF. Ollama l\'importe avec un `Modelfile` contenant `FROM ./model.gguf` puis `ollama create`. LM Studio utilise `lms import ./model.gguf --copy` ; sans `--copy`, le fichier est déplacé. Toutes les architectures et tous les gabarits de chat ne se transfèrent 
+- [Comparatif détaillé Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/fr/prompt-bites/jan-vs-lm-studio)
+- [Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama)
+- [Versions d\'Ollama](https://github.com/ollama/ollama/releases)
+- [FAQ Ollama : port, réseau et cloud](https://docs.ollama.com/faq)
+- [Tarifs Ollama](https://ollama.com/pricing)
+- [Journal des versions de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Configuration requise de LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [Tarifs LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio gratuit au travail](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026：違いと選び方
+- OllamaとLM Studioの違いを比較。CLIとAPIかGUIアプリか、ポート11434と1234、ライセンス、Mac対応、文書チャット、用途別の選び方を解説します。
+- ターミナルで作業する、または自作コードからローカルモデルを使うならOllamaです。1つの画面でモデルを探してダウンロードし会話したいならLM Studioです。自分のPCで動かす利用はどちらも無料です。
+- 両方ともWindows、Linux、Macで動作（MacではLM StudioはApple Silicon必須）
+- 両ツールともllama.cppでGGUFモデルを実行するため、モデル自体の挙動はほぼ同じです。選択はワークフローの問題であり、その差は以前より小さくなっています：Ollamaはデスクトップアプリを提供し、LM StudioはCLIとヘッドレスデーモンを提供します。下の表は10個の実用的な観点を整理したものです。
+- Apple Silicon。Intel MacはCPUのみ
+- OllamaはコマンドラインとAPIを軸にしたローカルモデル実行ツール、LM Studioはモデルの検索・ダウンロード・チャットを行うデスクトップアプリです。
+- Ollamaはコマンドを1行打てば、ほかのプログラムからもモデルを使えます。LM Studioは画面をクリックして操作します。どちらもモデルを一度ダウンロードすれば、インターネットなしでも自分のPC上で会話できます。
+- 自分のPCでローカルモデルを動かす利用はどちらも無料です。クラウドモデルは別の有料サービスで、2026年12月20日時点で[Ollama](https://ollama.com/pricing)はトークン従量課金とPro月20ドル、Max月100ドルを、[LM Studio](https://lmstudio.ai/pricing)はエージェントアプリBionic向けにBionic+月20ドル、Pro月100ドルを掲載しています。
+- どちらも自分のPCで言語モデルを動かすソフトです。Ollamaはオープンソース（MIT）で、コマンド、デスクトップアプリ、ローカルAPIから使います。LM Studioはソース非公開のデスクトップアプリで、モデルブラウザ、チャット画面、ローカルサーバーを備えます。
+- 社内利用なら可能です。OllamaはMITライセンスです。LM Studioは2025年7月8日から業務利用も無料で、[利用規約](https://lmstudio.ai/app-terms)は個人利用と社内業務利用を認める一方、第三者向けサービスとしての提供は認めていません。モデルごとのライセンスも確認してください。
+- 初期状態では保護されません。Ollamaは`OLLAMA_HOST`を変えない限り127.0.0.1のみで待ち受け、[ローカルAPIに認証はありません](https://docs.ollama.com/api/authentication)。LM Studioは[APIトークン](https://lmstudio.ai/docs/developer/core/authentication)を必須にできますが、初期状態はオフです。ファイアウォールやVPN、認証付きプロキシなしでインターネットに公開しないでください。
+- OpenCodeやClaude Codeなどのコーディングツールで使えますか？
+- どちらもOpenAI互換とAnthropic互換のエンドポイントを提供するため、ベースURLを指定できるツールから利用できます。Ollamaには`ollama launch opencode`という近道もあります。使い勝手はモデルとコンテキスト長に左右されるので、先に試してください。
+- LM Studioはチャットに[.docx、.pdf、.txtファイルを添付](https://lmstudio.ai/docs/app/basics/rag)できます。[macOS・Windows版のOllamaアプリ](https://ollama.com/blog/new-app)もテキストやPDFのドラッグ＆ドロップに対応します。長い文書ではコンテキスト長が足りるか確認してください。
+- GGUFファイルなら多くの場合使えます。Ollamaは`FROM ./model.gguf`と書いた`Modelfile`と`ollama create`で取り込みます。LM Studioは`lms import ./model.gguf --copy`を使います。`--copy`がないとファイルは移動されます。すべての構造やチャットテンプレートが正しく引き継がれるとは限りません。
+- [Ollama vs LM Studio 詳細比較](/ja/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/ja/prompt-bites/jan-vs-lm-studio)
+- [Ollamaに最適なフロントエンド](/ja/prompt-bites/best-frontend-for-ollama)
+- [Ollamaのリリース](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ：ポート、ネットワーク、クラウド](https://docs.ollama.com/faq)
+- [Ollamaの料金](https://ollama.com/pricing)
+- [LM Studioの変更履歴](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studioの動作要件](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studioの料金](https://lmstudio.ai/pricing)
+- [LM Studioの業務利用無料化](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026：区别与选择指南
+- Ollama 与 LM Studio 对比：终端与 API 还是桌面图形应用，端口 11434 和 1234，许可证、Mac 支持、文档对话，帮您按用途选择合适的本地工具。
+- 如果您在终端工作，或要用自己的代码调用本地模型，请选 Ollama。如果您想在一个窗口里搜索、下载模型并聊天，请选 LM Studio。在自己电脑上运行模型，两者都免费。
+- 两者都支持 Windows、Linux 和 Mac（在 Mac 上 LM Studio 需要 Apple Silicon）
+- 两款工具都用 llama.cpp 运行 GGUF 模型，因此模型本身的表现大致相同。选择取决于工作流，而且差距比以前小：Ollama 现在提供桌面应用，LM Studio 提供 CLI 和无界面守护进程。下表梳理了十个实用要点。
+- Apple Silicon；Intel Mac 仅用 CPU
+- Ollama 是以命令行和 API 为核心的本地模型运行工具，LM Studio 是用于搜索、下载本地模型并与之聊天的桌面应用。
+- 用 Ollama，输入一条命令，其他程序就能调用模型。用 LM Studio，在窗口里点击操作。两者在模型下载完成后，都可以在自己的电脑上离线聊天。
+- 在自己的电脑上运行本地模型，两者都不收费。云端模型是单独的付费服务：2026年12月20日，[Ollama](https://ollama.com/pricing) 列出按令牌计费以及每月 $20 的 Pro 和 $100 的 Max，[LM Studio](https://lmstudio.ai/pricing) 为其智能体应用 Bionic 列出每月 $20 的 Bionic+ 和 $100 的 Pro。
+- Ollama 和 LM Studio 分别是什么？
+- 两者都是在您自己的电脑上运行语言模型的软件。Ollama 开源（MIT），通过命令、桌面应用和本地 API 使用。LM Studio 是闭源的桌面应用，带模型浏览器、聊天窗口和本地服务器。
+- 工作中可以使用 Ollama 或 LM Studio 吗？
+- 内部使用可以。Ollama 采用 MIT 许可证。LM Studio 自 2025年7月8日起工作使用也免费；其[应用条款](https://lmstudio.ai/app-terms)允许个人和企业内部使用，但不允许作为服务提供给第三方。下载的每个模型还有自己的许可证。
+- 默认没有。只要您不修改 `OLLAMA_HOST`，Ollama 只监听 127.0.0.1，其[本地 API 无需身份验证](https://docs.ollama.com/api/authentication)。LM Studio 可以要求 [API 令牌](https://lmstudio.ai/docs/developer/core/authentication)，但默认关闭。没有防火墙、VPN 或带认证的代理时，不要把任一端口开放到互联网。
+- 能配合 OpenCode 或 Claude Code 等编程工具吗？
+- 两者都提供 OpenAI 兼容和 Anthropic 兼容端点，可自定义基础 URL 的工具都能接入。Ollama 还有快捷命令 `ollama launch opencode`。实际效果取决于模型和上下文长度，请先测试。
+- LM Studio 支持在聊天中[附加 .docx、.pdf 和 .txt 文件](https://lmstudio.ai/docs/app/basics/rag)。[macOS 和 Windows 版 Ollama 应用](https://ollama.com/blog/new-app)也支持拖入文本和 PDF 文件。文档很长时，请确认上下文长度足够。
+- 如果是 GGUF 文件，通常可以。Ollama 用包含 `FROM ./model.gguf` 的 `Modelfile` 和 `ollama create` 导入。LM Studio 使用 `lms import ./model.gguf --copy`；不加 `--copy` 时文件会被移动。并非所有架构和聊天模板都能顺利迁移。
+- [Ollama vs LM Studio 深度对比](/zh/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/zh/prompt-bites/jan-vs-lm-studio)
+- [Ollama 最佳前端](/zh/prompt-bites/best-frontend-for-ollama)
+- [Ollama 版本发布](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ：端口、网络与云端](https://docs.ollama.com/faq)
+- [Ollama 价格](https://ollama.com/pricing)
+- [LM Studio 更新日志](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studio 系统要求](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studio 价格](https://lmstudio.ai/pricing)
+- [LM Studio 工作使用免费](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026: qual ferramenta local usar?
+- O que é Ollama, o que é LM Studio e qual escolher: terminal e API ou app desktop, portas 11434 e 1234, licenças, suporte a Mac e chat com documentos.
+- Escolha o Ollama se você trabalha no terminal ou conecta seu próprio código a um modelo local. Escolha o LM Studio para buscar, baixar e conversar com modelos em uma única janela. Rodar no seu computador é grátis nos dois.
+- Ambos rodam no Windows, Linux e Mac (no Mac, o LM Studio exige Apple Silicon)
+- Ambas as ferramentas executam modelos GGUF com llama.cpp, então o modelo em si se comporta de forma parecida. A escolha é de fluxo de trabalho, e a diferença é menor do que já foi: o Ollama agora traz um aplicativo desktop, e o LM Studio traz uma CLI e um daemon headless. A tabela abaixo cobre dez p
+- Código fechado; grátis em casa e no trabalho
+- Apple Silicon; Mac Intel só com CPU
+- Última versão (em 20/12/2026)
+- O Ollama é um executor local de modelos baseado em linha de comando e API, enquanto o LM Studio é um aplicativo de desktop para buscar, baixar e conversar com modelos locais.
+- No Ollama você digita um comando e outros programas podem falar com o modelo. No LM Studio você clica em uma janela. Nos dois, depois de baixar o modelo, dá para conversar no seu computador sem internet.
+- Rodar modelos locais na sua máquina não custa nada em nenhum dos dois. Modelos em nuvem são à parte e pagos: em 20/12/2026, o [Ollama](https://ollama.com/pricing) listava cobrança por token e os planos Pro por US$ 20 e Max por US$ 100 ao mês, e o [LM Studio](https://lmstudio.ai/pricing) listava Bion
+- O que é o Ollama e o que é o LM Studio?
+- São dois programas que rodam modelos de linguagem no seu próprio computador. O Ollama é um programa de código aberto (MIT) usado por comandos, aplicativo de desktop e API local. O LM Studio é um aplicativo de desktop de código fechado com navegador de modelos, chat e servidor local.
+- Posso usar o Ollama ou o LM Studio no trabalho?
+- Sim, para uso interno. O Ollama tem licença MIT. O LM Studio é gratuito no trabalho desde 8 de julho de 2025; os [termos do app](https://lmstudio.ai/app-terms) permitem uso pessoal e interno da empresa, mas não oferecê-lo como serviço a terceiros. Cada modelo também tem a própria licença.
+- A API local é protegida por senha?
+- Por padrão, não. O Ollama só escuta em 127.0.0.1 enquanto você não mudar `OLLAMA_HOST`, e a [API local não exige autenticação](https://docs.ollama.com/api/authentication). O LM Studio pode exigir [tokens de API](https://lmstudio.ai/docs/developer/core/authentication), opção que vem desligada. Não ab
+- Posso usar o OpenCode ou o Claude Code com eles?
+- Os dois oferecem endpoints compatíveis com OpenAI e Anthropic, então ferramentas que aceitam uma URL base própria conseguem usá-los. O Ollama ainda tem o atalho `ollama launch opencode`. O resultado depende do modelo e do tamanho do contexto: teste antes.
+- Qual é melhor para conversar com meus documentos?
+- O LM Studio permite [anexar arquivos .docx, .pdf e .txt](https://lmstudio.ai/docs/app/basics/rag) ao chat. O [aplicativo do Ollama para macOS e Windows](https://ollama.com/blog/new-app) também aceita arrastar arquivos de texto e PDF. Em documentos muito longos, confira se o contexto é suficiente.
+- Posso usar o mesmo arquivo de modelo nos dois?
+- Muitas vezes sim, se for um arquivo GGUF. O Ollama importa com um `Modelfile` contendo `FROM ./model.gguf` e `ollama create`. O LM Studio usa `lms import ./model.gguf --copy`; sem `--copy`, o arquivo é movido. Nem toda arquitetura ou modelo de chat é transferido corretamente.
+- [Comparação detalhada Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/pt/prompt-bites/jan-vs-lm-studio)
+- [Melhor interface para o Ollama](/pt/prompt-bites/best-frontend-for-ollama)
+- [Versões do Ollama](https://github.com/ollama/ollama/releases)
+- [FAQ do Ollama: porta, rede e nuvem](https://docs.ollama.com/faq)
+- [Preços do Ollama](https://ollama.com/pricing)
+- [Changelog do LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Requisitos do LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [Preços do LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio grátis no trabalho](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026: ¿qué herramienta local elegir?
+- ¿Ollama o LM Studio? Terminal y API o aplicación de escritorio, puertos 11434 y 1234, licencias, compatibilidad con Mac, chat con documentos y cuál elegir.
+- Elige Ollama si trabajas en la terminal o conectas tu propio código a un modelo local. Elige LM Studio si quieres buscar, descargar y chatear con modelos en una sola ventana. Ejecutarlos en tu equipo es gratis en ambos.
+- Ambos funcionan en Windows, Linux y Mac (en Mac, LM Studio requiere Apple Silicon)
+- Ambas herramientas ejecutan modelos GGUF con llama.cpp, así que el modelo en sí se comporta de forma parecida. La elección es de flujo de trabajo, y la diferencia es menor que antes: Ollama ahora incluye una aplicación de escritorio, y LM Studio incluye una CLI y un daemon sin interfaz. La tabla sig
+- Código cerrado; gratis en casa y trabajo
+- Apple Silicon; Mac Intel solo con CPU
+- Última versión (a 20/12/2026)
+- Ollama es un motor de modelos local basado en la línea de comandos y una API, mientras que LM Studio es una aplicación de escritorio para buscar, descargar y chatear con modelos locales.
+- Con Ollama escribes un comando y otros programas pueden hablar con el modelo. Con LM Studio haces clic en una ventana. En ambos, una vez descargado el modelo, puedes chatear en tu ordenador sin conexión a internet.
+- Ejecutar modelos locales en tu equipo no cuesta nada en ninguno. Los modelos en la nube son aparte y de pago: el 20/12/2026, [Ollama](https://ollama.com/pricing) indicaba pago por token y los planes Pro a 20 USD y Max a 100 USD al mes, y [LM Studio](https://lmstudio.ai/pricing) Bionic+ a 20 USD y Pr
+- ¿Qué es Ollama y qué es LM Studio?
+- Son dos programas que ejecutan modelos de lenguaje en tu propio ordenador. Ollama es de código abierto (MIT) y se usa mediante comandos, una aplicación de escritorio y una API local. LM Studio es una aplicación de escritorio de código cerrado con explorador de modelos, chat y servidor local.
+- ¿Puedo usar Ollama o LM Studio en el trabajo?
+- Sí para uso interno. Ollama tiene licencia MIT. LM Studio es gratis en el trabajo desde el 8 de julio de 2025; sus [condiciones](https://lmstudio.ai/app-terms) permiten el uso personal e interno de la empresa, pero no ofrecerlo como servicio a terceros. Cada modelo tiene además su propia licencia.
+- ¿La API local está protegida con contraseña?
+- Por defecto no. Ollama solo escucha en 127.0.0.1 mientras no cambies `OLLAMA_HOST`, y su [API local no exige autenticación](https://docs.ollama.com/api/authentication). LM Studio puede exigir [tokens de API](https://lmstudio.ai/docs/developer/core/authentication), opción desactivada de inicio. No ab
+- ¿Funcionan con herramientas de código como OpenCode o Claude Code?
+- Ambos ofrecen endpoints compatibles con OpenAI y con Anthropic, así que las herramientas que admiten una URL base propia pueden usarlos. Ollama añade el atajo `ollama launch opencode`. El resultado depende del modelo y de la longitud de contexto: pruébalo antes.
+- ¿Cuál es mejor para chatear con mis documentos?
+- LM Studio permite [adjuntar archivos .docx, .pdf y .txt](https://lmstudio.ai/docs/app/basics/rag) a un chat. La [aplicación de Ollama para macOS y Windows](https://ollama.com/blog/new-app) también admite arrastrar archivos de texto y PDF. Con documentos muy largos, comprueba que la longitud de conte
+- ¿Puedo usar el mismo archivo de modelo en los dos?
+- A menudo sí, si es un archivo GGUF. Ollama lo importa con un `Modelfile` que contiene `FROM ./model.gguf` y `ollama create`. LM Studio usa `lms import ./model.gguf --copy`; sin `--copy`, el archivo se mueve. No todas las arquitecturas ni plantillas de chat se trasladan bien.
+- [Comparación detallada de Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/es/prompt-bites/jan-vs-lm-studio)
+- [La mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama)
+- [Versiones de Ollama](https://github.com/ollama/ollama/releases)
+- [FAQ de Ollama: puerto, red y nube](https://docs.ollama.com/faq)
+- [Precios de Ollama](https://ollama.com/pricing)
+- [Registro de cambios de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Requisitos de LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [Precios de LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio gratis para el trabajo](https://lmstudio.ai/blog/free-for-work)
+- ⁨Ollama⁩ مقابل ⁨LM Studio 2026⁩: أيهما تختار؟
+- مقارنة ⁨Ollama⁩ و⁨LM Studio⁩: الطرفية والواجهة البرمجية أم تطبيق رسومي، المنفذان ⁨11434⁩ و⁨1234⁩، التراخيص، دعم ⁨Mac⁩، والدردشة مع المستندات.
+- اختر Ollama إذا كنت تعمل في الطرفية أو تربط شيفرتك بنموذج محلي. واختر LM Studio إذا أردت البحث عن النماذج وتنزيلها والدردشة معها في نافذة واحدة. تشغيل النماذج على جهازك مجاني في كليهما.
+- كلاهما يعمل على Windows وLinux وMac (ويتطلب LM Studio على Mac معالج Apple Silicon)
+- تشغّل الأداتان نماذج GGUF عبر llama.cpp، لذا يتصرف النموذج نفسه بشكل متشابه. الاختيار مسألة سير عمل، والفجوة أصغر مما كانت: يأتي Ollama الآن بتطبيق سطح مكتب، ويأتي LM Studio بأداة CLI وخدمة بلا واجهة. يغطي الجدول أدناه عشر نقاط عملية.
+- مغلق المصدر؛ مجاني للمنزل والعمل
+- Apple Silicon؛ وIntel Mac بالمعالج فقط
+- أحدث إصدار (تم التحقق 20/12/2026)
+- v0.40.25 بتاريخ 19/12/2026
+- Ollama أداة لتشغيل النماذج محليًا تقوم على سطر الأوامر وواجهة برمجية، أما LM Studio فتطبيق سطح مكتب للبحث عن النماذج المحلية وتنزيلها والدردشة معها.
+- مع Ollama تكتب أمرًا واحدًا فتستطيع برامج أخرى مخاطبة النموذج. ومع LM Studio تعمل بالنقر داخل نافذة. وفي كليهما، بعد تنزيل النموذج يمكنك الدردشة على جهازك دون اتصال بالإنترنت.
+- تشغيل النماذج المحلية على جهازك لا يكلّف شيئًا في كليهما. أما النماذج السحابية فخدمة مدفوعة منفصلة: في 20/12/2026 عرضت [Ollama](https://ollama.com/pricing) الدفع بحسب الرموز وخطة Pro بسعر 20 دولارًا وخطة Max بسعر 100 دولار شهريًا، وعرضت [LM Studio](https://lmstudio.ai/pricing) خطة Bionic+ بسعر 20 دو
+- ما هو Ollama وما هو LM Studio؟
+- كلاهما برنامج يشغّل نماذج اللغة على جهازك. Ollama مفتوح المصدر (MIT) ويُستخدم عبر الأوامر وتطبيق سطح مكتب وواجهة برمجية محلية. أما LM Studio فتطبيق سطح مكتب مغلق المصدر يضم متصفح نماذج ونافذة دردشة وخادمًا محليًا.
+- هل يمكنني استخدامهما في العمل؟
+- نعم للاستخدام الداخلي. Ollama مرخّص برخصة MIT. وLM Studio مجاني للعمل منذ 8 يوليو 2025؛ وتسمح [شروط التطبيق](https://lmstudio.ai/app-terms) بالاستخدام الشخصي والداخلي في المؤسسة دون تقديمه خدمةً للغير. ولكل نموذج تنزّله ترخيصه الخاص.
+- هل الواجهة البرمجية المحلية محمية بكلمة مرور؟
+- ليس افتراضيًا. يستمع Ollama على 127.0.0.1 فقط ما لم تغيّر `OLLAMA_HOST`، و[واجهته المحلية لا تتطلب مصادقة](https://docs.ollama.com/api/authentication). ويمكن أن يطلب LM Studio [رموز API](https://lmstudio.ai/docs/developer/core/authentication)، وهذا الخيار معطّل في البداية. لا تفتح أيًّا من المنفذين 
+- هل يعملان مع أدوات البرمجة مثل OpenCode أو Claude Code؟
+- يوفر كلاهما نقاط وصول متوافقة مع OpenAI ومع Anthropic، فتستطيع الأدوات التي تقبل عنوانًا أساسيًا مخصصًا استخدامهما. ولدى Ollama اختصار `ollama launch opencode`. تعتمد النتيجة على النموذج وطول السياق، فجرّبه أولًا.
+- أيهما أنسب للدردشة مع مستنداتي؟
+- يتيح LM Studio [إرفاق ملفات .docx و.pdf و.txt](https://lmstudio.ai/docs/app/basics/rag) بالمحادثة. ويقبل [تطبيق Ollama لنظامي macOS وWindows](https://ollama.com/blog/new-app) أيضًا سحب ملفات النص وPDF وإفلاتها. في المستندات الطويلة جدًا تأكد من كفاية طول السياق.
+- هل يمكن استخدام ملف النموذج نفسه في الأداتين؟
+- غالبًا نعم إذا كان ملف GGUF. يستورده Ollama بملف `Modelfile` يحوي `FROM ./model.gguf` ثم `ollama create`. ويستخدم LM Studio الأمر `lms import ./model.gguf --copy`؛ ومن دون `--copy` يُنقل الملف. لا تنتقل كل البنى وقوالب الدردشة بسلاسة.
+- [المقارنة المعمّقة بين Ollama وLM Studio](/ar/local-llms/ollama-vs-lm-studio)
+- [Jan مقابل LM Studio](/ar/prompt-bites/jan-vs-lm-studio)
+- [أفضل واجهة أمامية لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama)
+- [إصدارات Ollama](https://github.com/ollama/ollama/releases)
+- [أسئلة Ollama الشائعة: المنفذ والشبكة والسحابة](https://docs.ollama.com/faq)
+- [أسعار Ollama](https://ollama.com/pricing)
+- [سجل تغييرات LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [متطلبات LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [أسعار LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio مجاني للعمل](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026: 올라마 차이와 선택
+- 올라마(Ollama)와 LM Studio 비교: 터미널·API 방식과 데스크톱 앱, 포트 11434와 1234, 라이선스, Mac 지원, 문서 채팅, 용도별 선택법을 정리했습니다.
+- 터미널에서 작업하거나 직접 만든 코드에서 로컬 모델을 호출한다면 Ollama를 선택하십시오. 한 창에서 모델을 찾아 내려받고 채팅하려면 LM Studio가 맞습니다. 내 컴퓨터에서 실행하는 것은 둘 다 무료입니다.
+- 두 도구 모두 Windows, Linux, Mac에서 실행됩니다 (Mac의 LM Studio는 Apple Silicon 필요)
+- 두 도구 모두 llama.cpp로 GGUF 모델을 실행하므로 모델 자체의 동작은 거의 같습니다. 선택은 워크플로우의 문제이며, 그 차이는 예전보다 줄었습니다: Ollama는 이제 데스크톱 앱을 제공하고, LM Studio는 CLI와 헤드리스 데몬을 제공합니다. 다음 표는 열 가지 실용적인 항목을 정리한 것입니다.
+- Apple Silicon; Intel Mac은 CPU만
+- Ollama는 명령줄과 API를 중심으로 한 로컬 모델 실행 도구이고, LM Studio는 모델 검색·다운로드·채팅을 위한 데스크톱 앱입니다.
+- Ollama는 명령 한 줄을 입력하면 다른 프로그램에서도 모델을 사용할 수 있습니다. LM Studio는 창에서 클릭해 사용합니다. 두 도구 모두 모델을 한 번 내려받으면 인터넷 연결 없이 내 컴퓨터에서 채팅할 수 있습니다.
+- 내 컴퓨터에서 로컬 모델을 실행하는 것은 둘 다 무료입니다. 클라우드 모델은 별도의 유료 서비스입니다. 2026년 12월 20일 기준 [Ollama](https://ollama.com/pricing)는 토큰 종량제와 월 $20 Pro, 월 $100 Max를, [LM Studio](https://lmstudio.ai/pricing)는 에이전트 앱 Bionic용 월 $20 Bionic+와 월 $100 Pro를 안내합니다.
+- 올라마(Ollama)와 LM Studio는 무엇입니까?
+- 둘 다 언어 모델을 내 컴퓨터에서 실행하는 프로그램입니다. Ollama는 오픈 소스(MIT)이며 명령어, 데스크톱 앱, 로컬 API로 사용합니다. LM Studio는 소스가 공개되지 않은 데스크톱 앱으로 모델 브라우저, 채팅 창, 로컬 서버를 제공합니다.
+- 내부 용도라면 가능합니다. Ollama는 MIT 라이선스입니다. LM Studio는 2025년 7월 8일부터 업무용도 무료이며, [앱 이용 약관](https://lmstudio.ai/app-terms)은 개인 및 사내 업무 사용을 허용하지만 제3자에게 서비스로 제공하는 것은 허용하지 않습니다. 내려받는 모델의 라이선스도 각각 확인하십시오.
+- 기본적으로는 아닙니다. Ollama는 `OLLAMA_HOST`를 바꾸지 않으면 127.0.0.1에서만 대기하며 [로컬 API에는 인증이 없습니다](https://docs.ollama.com/api/authentication). LM Studio는 [API 토큰](https://lmstudio.ai/docs/developer/core/authentication)을 요구하도록 설정할 수 있으나 처음에는 꺼져 있습니다. 방화벽, VPN, 인증 프록시 없이 인터넷에 포트를 열지 마십시오.
+- OpenCode나 Claude Code 같은 코딩 도구와 함께 쓸 수 있습니까?
+- 두 도구 모두 OpenAI 호환 및 Anthropic 호환 엔드포인트를 제공하므로 기본 URL을 지정할 수 있는 도구에서 사용할 수 있습니다. Ollama에는 `ollama launch opencode`라는 바로가기도 있습니다. 결과는 모델과 컨텍스트 길이에 따라 달라지므로 먼저 시험해 보십시오.
+- LM Studio는 채팅에 [.docx, .pdf, .txt 파일을 첨부](https://lmstudio.ai/docs/app/basics/rag)할 수 있습니다. [macOS·Windows용 Ollama 앱](https://ollama.com/blog/new-app)도 텍스트와 PDF 파일을 끌어다 놓을 수 있습니다. 긴 문서는 컨텍스트 길이가 충분한지 확인하십시오.
+- 같은 모델 파일을 두 도구에서 쓸 수 있습니까?
+- GGUF 파일이면 대체로 가능합니다. Ollama는 `FROM ./model.gguf`를 적은 `Modelfile`과 `ollama create`로 가져옵니다. LM Studio는 `lms import ./model.gguf --copy`를 사용하며, `--copy`가 없으면 파일이 이동됩니다. 모든 아키텍처와 채팅 템플릿이 그대로 옮겨지지는 않습니다.
+- [Ollama 릴리스](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ: 포트, 네트워크, 클라우드](https://docs.ollama.com/faq)
+- [Ollama 요금](https://ollama.com/pricing)
+- [LM Studio 변경 내역](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studio 시스템 요구 사항](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studio 요금](https://lmstudio.ai/pricing)
+- [LM Studio 업무용 무료 안내](https://lmstudio.ai/blog/free-for-work)
+
+## 2026-12-20 (vs origin/main)
+- Ollama vs LM Studio (2026): Which Local Tool to Pick?
+- Ollama vs LM Studio compared: terminal and API or desktop app, ports 11434 and 1234, licences, Mac support, document chat and which one fits your work.
+- Choose Ollama if you work in a terminal or connect your own code to a local model. Choose LM Studio if you want to find, download and chat with models in one window. Running models on your own computer is free in both.
+- Both run on Windows, Linux and Mac (LM Studio needs Apple Silicon on a Mac)
+- Ollama installs as a desktop app and background service on port 11434 — the <code>ollama</code> CLI pulls and runs models, and any OpenAI-compatible client can query it
+- LM Studio is a desktop GUI app from lmstudio.ai with a model browser and built-in chat, and it also ships the <code>lms</code> CLI and a headless <code>llmster</code> daemon
+- Both tools run GGUF models on llama.cpp, so the model itself behaves much the same. The choice is workflow, and the gap is narrower than it used to be: Ollama now ships a desktop app, and LM Studio ships a CLI and a headless daemon. The table below maps ten practical points.
+- App installer or CLI (<code>brew install ollama</code>)
+- GUI installer (includes <code>lms</code> CLI)
+- Desktop app + terminal (<code>ollama run</code>)
+- Built-in GUI + <code>lms chat</code>
+- <code>ollama pull &lt;model&gt;</code>
+- Yes, <code>llmster</code> daemon (<code>lms daemon up</code>)
+- Closed source; free at home and work
+- Apple Silicon; Intel Macs on CPU only
+- Latest release (checked 20 Dec 2026)
+- Because both expose OpenAI-compatible endpoints, switching a client between them usually means changing only the base URL: <code>http://localhost:11434/v1</code> for Ollama or <code>http://localhost:1234/v1</code> for LM Studio.
+- Ollama is a local model runner built around a command line and an API, while LM Studio is a desktop app for finding, downloading and chatting with local models.
+- With Ollama you type one command and other programs can talk to the model. With LM Studio you click through a window. In both, once a model is downloaded, you can chat with it on your own computer without an internet connection.
+- Yes. The <code>lms</code> CLI ships with LM Studio and is open source (MIT). It can chat, download and load models, and start the local server. For servers without a screen, the <code>llmster</code> daemon runs LM Studio headless (<code>lms daemon up</code>). Ollama is still the more CLI-centric of 
+- Running local models on your own machine costs nothing in either. Cloud models are separate and paid: on 20 December 2026, <a href="https://ollama.com/pricing" class="text-primary hover:underline">Ollama</a> listed pay-per-token use plus Pro at $20 and Max at $100 a month, and <a href="https://lmstu
+- What is Ollama, and what is LM Studio?
+- Both are programs that run language models on your own computer. Ollama is open-source (MIT) and is driven by commands, a desktop app and a local API. LM Studio is a closed-source desktop app with a built-in model browser, chat window and local server.
+- Can I use Ollama or LM Studio at work?
+- Yes for internal use. Ollama is MIT-licensed. Since 8 July 2025, companies have not needed a separate licence to use LM Studio at work; its <a href="https://lmstudio.ai/app-terms" class="text-primary hover:underline">app terms</a> allow personal and internal business use and exclude offering it to o
+- Is the local API protected by a password?
+- Not by default. Ollama listens only on 127.0.0.1 unless you change <code>OLLAMA_HOST</code>, and its <a href="https://docs.ollama.com/api/authentication" class="text-primary hover:underline">local API needs no authentication</a>. LM Studio can require <a href="https://lmstudio.ai/docs/developer/core
+- Do both work with coding tools such as OpenCode or Claude Code?
+- Both offer OpenAI-compatible and Anthropic-compatible endpoints, so tools that accept a custom base URL can use them. Ollama also has a shortcut, <code>ollama launch opencode</code>. Whether a tool works well depends on the model and its context length, so test it first.
+- Which is better for chatting with my own documents?
+- LM Studio lets you <a href="https://lmstudio.ai/docs/app/basics/rag" class="text-primary hover:underline">attach .docx, .pdf and .txt files</a> to a chat. The <a href="https://ollama.com/blog/new-app" class="text-primary hover:underline">Ollama app for macOS and Windows</a> also accepts dragged-in t
+- Can I use the same model file in both?
+- Often yes, if it is a GGUF file. Ollama imports it with a <code>Modelfile</code> containing <code>FROM ./model.gguf</code> and <code>ollama create</code>. LM Studio uses <code>lms import ./model.gguf --copy</code>; without <code>--copy</code> the file is moved. Not every architecture or chat templat
+- [Ollama vs LM Studio in-depth comparison](/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/prompt-bites/jan-vs-lm-studio)
+- [Best frontend for Ollama](/prompt-bites/best-frontend-for-ollama)
+- [Ollama releases](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ: port, network and cloud settings](https://docs.ollama.com/faq)
+- [Ollama pricing](https://ollama.com/pricing)
+- [LM Studio changelog](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studio system requirements](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studio pricing](https://lmstudio.ai/pricing)
+- [LM Studio free for work](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs. LM Studio 2026: Welches lokale KI-Tool?
+- Ollama oder LM Studio? Terminal und API oder Desktop-App, Ports 11434 und 1234, Lizenzen, Mac-Unterstützung, Dokumenten-Chat und wann welches Tool passt.
+- Wählen Sie Ollama, wenn Sie im Terminal arbeiten oder eigenen Code an ein lokales Modell anbinden. Wählen Sie LM Studio, wenn Sie Modelle in einem Fenster suchen, laden und nutzen möchten. Lokal ausgeführt sind beide kostenlos.
+- Beide laufen auf Windows, Linux und Mac (LM Studio braucht am Mac Apple Silicon)
+- Ollama wird als Desktop-App und Hintergrunddienst auf Port 11434 installiert — die <code>ollama</code>-CLI lädt und startet Modelle, und jeder OpenAI-kompatible Client kann den Dienst abfragen
+- LM Studio ist eine Desktop-GUI-App von lmstudio.ai mit Modellbrowser und integriertem Chat und liefert zusätzlich die <code>lms</code>-CLI und einen headless <code>llmster</code>-Daemon mit
+- Beide Tools führen GGUF-Modelle mit llama.cpp aus, daher verhält sich das Modell selbst ähnlich. Die Wahl ist eine Workflow-Frage, und der Abstand ist kleiner als früher: Ollama bringt inzwischen eine Desktop-App mit, LM Studio eine CLI und einen headless Daemon. Die folgende Tabelle ordnet zehn pra
+- App-Installer oder CLI (<code>brew install ollama</code>)
+- GUI-Installer (inkl. <code>lms</code>-CLI)
+- Desktop-App + Terminal (<code>ollama run</code>)
+- Integrierte GUI + <code>lms chat</code>
+- <code>ollama pull &lt;model&gt;</code>
+- Ja, <code>llmster</code>-Daemon (<code>lms daemon up</code>)
+- Closed Source; privat und beruflich gratis
+- Apple Silicon; Intel-Macs nur per CPU
+- Letzte Version (Stand 20.12.2026)
+- Da beide OpenAI-kompatible Endpunkte bereitstellen, genügt zum Wechseln eines Clients meist die Änderung der Basis-URL: <code>http://localhost:11434/v1</code> für Ollama oder <code>http://localhost:1234/v1</code> für LM Studio.
+- Ollama ist eine lokale Modell-Laufzeit rund um Befehlszeile und API, LM Studio ist eine Desktop-App zum Suchen, Herunterladen und Chatten mit lokalen Modellen.
+- Bei Ollama tippen Sie einen Befehl, und andere Programme können mit dem Modell sprechen. Bei LM Studio klicken Sie sich durch ein Fenster. Bei beiden gilt: Ist das Modell einmal geladen, können Sie auf Ihrem Rechner ohne Internetverbindung chatten.
+- Ja. Die <code>lms</code>-CLI wird mit LM Studio ausgeliefert und ist Open Source (MIT). Sie kann chatten, Modelle herunterladen und laden und den lokalen Server starten. Für Server ohne Bildschirm führt der <code>llmster</code>-Daemon LM Studio headless aus (<code>lms daemon up</code>). Ollama bleib
+- Lokale Modelle auf dem eigenen Rechner kosten bei beiden nichts. Cloud-Modelle sind separat und kostenpflichtig: Am 20.12.2026 nannte <a href="https://ollama.com/pricing" class="text-primary hover:underline">Ollama</a> Abrechnung pro Token sowie Pro für 20 US-Dollar und Max für 100 US-Dollar im Mona
+- Was ist Ollama und was ist LM Studio?
+- Beide Programme führen Sprachmodelle auf Ihrem eigenen Rechner aus. Ollama ist Open Source (MIT) und wird über Befehle, eine Desktop-App und eine lokale API genutzt. LM Studio ist eine Desktop-App ohne offenen Quellcode mit Modellbrowser, Chatfenster und lokalem Server.
+- Ist LM Studio Open Source und darf ich es in der Firma nutzen?
+- LM Studio ist nicht Open Source; nur die <code>lms</code>-CLI steht unter MIT. Seit dem 8. Juli 2025 ist die App auch für die Arbeit kostenlos. Die <a href="https://lmstudio.ai/app-terms" class="text-primary hover:underline">Nutzungsbedingungen</a> erlauben private und interne geschäftliche Nutzung,
+- Ist die lokale API durch ein Passwort geschützt?
+- Standardmäßig nicht. Ollama lauscht nur auf 127.0.0.1, solange Sie <code>OLLAMA_HOST</code> nicht ändern, und die <a href="https://docs.ollama.com/api/authentication" class="text-primary hover:underline">lokale API verlangt keine Anmeldung</a>. LM Studio kann <a href="https://lmstudio.ai/docs/develo
+- Funktionieren beide mit Coding-Tools wie OpenCode oder Claude Code?
+- Beide bieten OpenAI- und Anthropic-kompatible Endpunkte, sodass Tools mit frei wählbarer Basis-URL sie nutzen können. Ollama hat zusätzlich die Abkürzung <code>ollama launch opencode</code>. Wie gut ein Tool arbeitet, hängt von Modell und Kontextlänge ab; testen Sie es vorher.
+- Was eignet sich besser für Chats mit eigenen Dokumenten?
+- In LM Studio können Sie <a href="https://lmstudio.ai/docs/app/basics/rag" class="text-primary hover:underline">.docx-, .pdf- und .txt-Dateien</a> an einen Chat anhängen. Die <a href="https://ollama.com/blog/new-app" class="text-primary hover:underline">Ollama-App für macOS und Windows</a> nimmt eben
+- Kann ich dieselbe Modelldatei in beiden nutzen?
+- Oft ja, wenn es eine GGUF-Datei ist. Ollama importiert sie über ein <code>Modelfile</code> mit <code>FROM ./model.gguf</code> und <code>ollama create</code>. LM Studio nutzt <code>lms import ./model.gguf --copy</code>; ohne <code>--copy</code> wird die Datei verschoben. Nicht jede Architektur und Ch
+- [Ausführlicher Vergleich Ollama vs. LM Studio](/de/local-llms/ollama-vs-lm-studio)
+- [Jan vs. LM Studio](/de/prompt-bites/jan-vs-lm-studio)
+- [Bestes Frontend für Ollama](/de/prompt-bites/best-frontend-for-ollama)
+- [Ollama-Releases](https://github.com/ollama/ollama/releases)
+- [Ollama-FAQ: Port, Netzwerk und Cloud](https://docs.ollama.com/faq)
+- [Ollama-Preise](https://ollama.com/pricing)
+- [LM-Studio-Changelog](https://lmstudio.ai/changelog/lmstudio)
+- [LM-Studio-Systemanforderungen](https://lmstudio.ai/docs/app/system-requirements)
+- [LM-Studio-Preise](https://lmstudio.ai/pricing)
+- [LM Studio: kostenlos für die Arbeit](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026 : quel outil local choisir ?
+- Ollama ou LM Studio ? Terminal et API ou application de bureau, ports 11434 et 1234, licences, compatibilité Mac, chat sur vos documents : le bon choix.
+- Choisissez Ollama si vous travaillez au terminal ou reliez votre propre code à un modèle local. Choisissez LM Studio pour chercher, télécharger et utiliser des modèles dans une seule fenêtre. En local, les deux sont gratuits.
+- Les deux tournent sous Windows, Linux et Mac (LM Studio exige Apple Silicon sur Mac)
+- Ollama s\'installe comme application de bureau et service en arrière-plan sur le port 11434 — la CLI <code>ollama</code> télécharge et exécute les modèles, et tout client compatible OpenAI peut l\'interroger
+- LM Studio est une application de bureau de lmstudio.ai avec navigateur de modèles et chat intégré, et fournit aussi la CLI <code>lms</code> et un démon <code>llmster</code> sans interface
+- Les deux outils exécutent des modèles GGUF avec llama.cpp, le modèle se comporte donc à peu près de la même façon. Le choix porte sur le flux de travail, et l\'écart est plus faible qu\'avant : Ollama propose désormais une application de bureau, et LM Studio une CLI et un démon sans interface. Le ta
+- Installateur d\'application ou CLI (<code>brew install ollama</code>)
+- Installateur graphique (CLI <code>lms</code> incluse)
+- Application de bureau + terminal (<code>ollama run</code>)
+- Interface intégrée + <code>lms chat</code>
+- <code>ollama pull &lt;model&gt;</code>
+- Oui, démon <code>llmster</code> (<code>lms daemon up</code>)
+- Code fermé ; gratuit à domicile et au travail
+- Apple Silicon ; Mac Intel sur CPU seul
+- Dernière version (au 20/12/2026)
+- Comme les deux exposent des points de terminaison compatibles OpenAI, passer un client de l\'un à l\'autre revient généralement à changer l\'URL de base : <code>http://localhost:11434/v1</code> pour Ollama ou <code>http://localhost:1234/v1</code> pour LM Studio.
+- Ollama est un moteur de modèles local centré sur la ligne de commande et une API, tandis que LM Studio est une application de bureau pour chercher, télécharger et utiliser des modèles locaux.
+- Avec Ollama, vous tapez une commande et d\'autres programmes peuvent parler au modèle. Avec LM Studio, tout se fait en cliquant dans une fenêtre. Dans les deux cas, une fois le modèle téléchargé, vous pouvez discuter sur votre ordinateur sans connexion internet.
+- Oui. La CLI <code>lms</code> est fournie avec LM Studio et est open source (MIT). Elle permet de discuter, de télécharger et charger des modèles et de démarrer le serveur local. Pour les serveurs sans écran, le démon <code>llmster</code> exécute LM Studio sans interface (<code>lms daemon up</code>).
+- Exécuter des modèles locaux sur votre machine ne coûte rien avec les deux. Les modèles cloud sont distincts et payants : au 20/12/2026, <a href="https://ollama.com/pricing" class="text-primary hover:underline">Ollama</a> affichait la facturation au token ainsi que Pro à 20 $ et Max à 100 $ par mois,
+- Qu\'est-ce qu\'Ollama, et qu\'est-ce que LM Studio ?
+- Ce sont deux programmes qui exécutent des modèles de langage sur votre ordinateur. Ollama est open source (MIT) et se pilote par commandes, application de bureau et API locale. LM Studio est une application de bureau à code fermé avec navigateur de modèles, fenêtre de chat et serveur local.
+- Peut-on utiliser Ollama ou LM Studio au travail ?
+- Oui pour un usage interne. Ollama est sous licence MIT. LM Studio est gratuit au travail depuis le 8 juillet 2025 ; ses <a href="https://lmstudio.ai/app-terms" class="text-primary hover:underline">conditions d\'utilisation</a> autorisent l\'usage personnel et interne à l\'entreprise, mais excluent d
+- L\'API locale est-elle protégée par un mot de passe ?
+- Pas par défaut. Ollama n\'écoute que sur 127.0.0.1 tant que vous ne changez pas <code>OLLAMA_HOST</code>, et son <a href="https://docs.ollama.com/api/authentication" class="text-primary hover:underline">API locale ne demande aucune authentification</a>. LM Studio peut exiger des <a href="https://lms
+- Fonctionnent-ils avec des outils de code comme OpenCode ou Claude Code ?
+- Les deux proposent des points de terminaison compatibles OpenAI et Anthropic : les outils acceptant une URL de base personnalisée peuvent les utiliser. Ollama ajoute le raccourci <code>ollama launch opencode</code>. Le résultat dépend du modèle et de la longueur de contexte : testez d\'abord.
+- Lequel choisir pour discuter avec mes documents ?
+- LM Studio permet de <a href="https://lmstudio.ai/docs/app/basics/rag" class="text-primary hover:underline">joindre des fichiers .docx, .pdf et .txt</a> à un chat. L\'<a href="https://ollama.com/blog/new-app" class="text-primary hover:underline">application Ollama pour macOS et Windows</a> accepte au
+- Peut-on utiliser le même fichier de modèle dans les deux ?
+- Souvent oui s\'il s\'agit d\'un fichier GGUF. Ollama l\'importe avec un <code>Modelfile</code> contenant <code>FROM ./model.gguf</code> puis <code>ollama create</code>. LM Studio utilise <code>lms import ./model.gguf --copy</code> ; sans <code>--copy</code>, le fichier est déplacé. Toutes les archit
+- [Comparatif détaillé Ollama vs LM Studio](/fr/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/fr/prompt-bites/jan-vs-lm-studio)
+- [Meilleure interface pour Ollama](/fr/prompt-bites/best-frontend-for-ollama)
+- [Versions d\'Ollama](https://github.com/ollama/ollama/releases)
+- [FAQ Ollama : port, réseau et cloud](https://docs.ollama.com/faq)
+- [Tarifs Ollama](https://ollama.com/pricing)
+- [Journal des versions de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Configuration requise de LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [Tarifs LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio gratuit au travail](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026：違いと選び方
+- OllamaとLM Studioの違いを比較。CLIとAPIかGUIアプリか、ポート11434と1234、ライセンス、Mac対応、文書チャット、用途別の選び方を解説します。
+- ターミナルで作業する、または自作コードからローカルモデルを使うならOllamaです。1つの画面でモデルを探してダウンロードし会話したいならLM Studioです。自分のPCで動かす利用はどちらも無料です。
+- LM Studio：モデルブラウザ付きデスクトップGUI、さらにlms CLIとヘッドレスのllmster
+- 両方ともWindows、Linux、Macで動作（MacではLM StudioはApple Silicon必須）
+- Ollamaはデスクトップアプリ兼バックグラウンドサービスとしてポート11434にインストールされます — <code>ollama</code> CLIでモデルを取得・実行し、OpenAI互換クライアントから問い合わせできます
+- LM Studioはlmstudio.aiのデスクトップGUIアプリで、モデルブラウザと内蔵チャットを備え、<code>lms</code> CLIとヘッドレスの<code>llmster</code>デーモンも付属します
+- 両ツールともllama.cppでGGUFモデルを実行するため、モデル自体の挙動はほぼ同じです。選択はワークフローの問題であり、その差は以前より小さくなっています：Ollamaはデスクトップアプリを提供し、LM StudioはCLIとヘッドレスデーモンを提供します。下の表は10個の実用的な観点を整理したものです。
+- アプリインストーラーまたはCLI（<code>brew install ollama</code>）
+- GUIインストーラー（<code>lms</code> CLI付属）
+- デスクトップアプリ＋ターミナル（<code>ollama run</code>）
+- 内蔵GUI＋<code>lms chat</code>
+- <code>ollama pull &lt;model&gt;</code>
+- 可、<code>llmster</code>デーモン（<code>lms daemon up</code>）
+- Apple Silicon。Intel MacはCPUのみ
+- 両方ともOpenAI互換エンドポイントを提供するため、クライアントを切り替えるには通常ベースURLを変えるだけです：Ollamaは<code>http://localhost:11434/v1</code>、LM Studioは<code>http://localhost:1234/v1</code>です。
+- OllamaはコマンドラインとAPIを軸にしたローカルモデル実行ツール、LM Studioはモデルの検索・ダウンロード・チャットを行うデスクトップアプリです。
+- Ollamaはコマンドを1行打てば、ほかのプログラムからもモデルを使えます。LM Studioは画面をクリックして操作します。どちらもモデルを一度ダウンロードすれば、インターネットなしでも自分のPC上で会話できます。
+- あります。<code>lms</code> CLIはLM Studioに付属し、オープンソース（MIT）です。チャット、モデルのダウンロードとロード、ローカルサーバーの起動ができます。画面のないサーバーでは、<code>llmster</code>デーモンがLM Studioをヘッドレスで実行します（<code>lms daemon up</code>）。ただしOllamaの方がCLI中心です。
+- 自分のPCでローカルモデルを動かす利用はどちらも無料です。クラウドモデルは別の有料サービスで、2026年12月20日時点で<a href="https://ollama.com/pricing" class="text-primary hover:underline">Ollama</a>はトークン従量課金とPro月20ドル、Max月100ドルを、<a href="https://lmstudio.ai/pricing" class="text-primary hover:underline">LM Studio</a>はエージェントアプリBionic向けにBionic+月20ドル、Pro月1
+- どちらも自分のPCで言語モデルを動かすソフトです。Ollamaはオープンソース（MIT）で、コマンド、デスクトップアプリ、ローカルAPIから使います。LM Studioはソース非公開のデスクトップアプリで、モデルブラウザ、チャット画面、ローカルサーバーを備えます。
+- 社内利用なら可能です。OllamaはMITライセンスです。LM Studioは2025年7月8日から業務利用も無料で、<a href="https://lmstudio.ai/app-terms" class="text-primary hover:underline">利用規約</a>は個人利用と社内業務利用を認める一方、第三者向けサービスとしての提供は認めていません。モデルごとのライセンスも確認してください。
+- 初期状態では保護されません。Ollamaは<code>OLLAMA_HOST</code>を変えない限り127.0.0.1のみで待ち受け、<a href="https://docs.ollama.com/api/authentication" class="text-primary hover:underline">ローカルAPIに認証はありません</a>。LM Studioは<a href="https://lmstudio.ai/docs/developer/core/authentication" class="text-primary hover:underline">APIトークン<
+- OpenCodeやClaude Codeなどのコーディングツールで使えますか？
+- どちらもOpenAI互換とAnthropic互換のエンドポイントを提供するため、ベースURLを指定できるツールから利用できます。Ollamaには<code>ollama launch opencode</code>という近道もあります。使い勝手はモデルとコンテキスト長に左右されるので、先に試してください。
+- LM Studioはチャットに<a href="https://lmstudio.ai/docs/app/basics/rag" class="text-primary hover:underline">.docx、.pdf、.txtファイルを添付</a>できます。<a href="https://ollama.com/blog/new-app" class="text-primary hover:underline">macOS・Windows版のOllamaアプリ</a>もテキストやPDFのドラッグ＆ドロップに対応します。長い文書ではコンテキスト長が足りるか確認してください。
+- GGUFファイルなら多くの場合使えます。Ollamaは<code>FROM ./model.gguf</code>と書いた<code>Modelfile</code>と<code>ollama create</code>で取り込みます。LM Studioは<code>lms import ./model.gguf --copy</code>を使います。<code>--copy</code>がないとファイルは移動されます。すべての構造やチャットテンプレートが正しく引き継がれるとは限りません。
+- [Ollama vs LM Studio 詳細比較](/ja/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/ja/prompt-bites/jan-vs-lm-studio)
+- [Ollamaに最適なフロントエンド](/ja/prompt-bites/best-frontend-for-ollama)
+- [Ollamaのリリース](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ：ポート、ネットワーク、クラウド](https://docs.ollama.com/faq)
+- [Ollamaの料金](https://ollama.com/pricing)
+- [LM Studioの変更履歴](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studioの動作要件](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studioの料金](https://lmstudio.ai/pricing)
+- [LM Studioの業務利用無料化](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026：区别与选择指南
+- Ollama 与 LM Studio 对比：终端与 API 还是桌面图形应用，端口 11434 和 1234，许可证、Mac 支持、文档对话，帮您按用途选择合适的本地工具。
+- 如果您在终端工作，或要用自己的代码调用本地模型，请选 Ollama。如果您想在一个窗口里搜索、下载模型并聊天，请选 LM Studio。在自己电脑上运行模型，两者都免费。
+- 两者都支持 Windows、Linux 和 Mac（在 Mac 上 LM Studio 需要 Apple Silicon）
+- Ollama 以桌面应用和后台服务的形式安装，监听端口 11434 — 用 <code>ollama</code> CLI 拉取并运行模型，任何 OpenAI 兼容客户端都可以查询
+- LM Studio 是来自 lmstudio.ai 的桌面图形界面应用，带模型浏览器和内置聊天，同时附带 <code>lms</code> CLI 和无界面的 <code>llmster</code> 守护进程
+- 两款工具都用 llama.cpp 运行 GGUF 模型，因此模型本身的表现大致相同。选择取决于工作流，而且差距比以前小：Ollama 现在提供桌面应用，LM Studio 提供 CLI 和无界面守护进程。下表梳理了十个实用要点。
+- 应用安装包或 CLI（<code>brew install ollama</code>）
+- 图形界面安装包（含 <code>lms</code> CLI）
+- 桌面应用 + 终端（<code>ollama run</code>）
+- 内置图形界面 + <code>lms chat</code>
+- <code>ollama pull &lt;model&gt;</code>
+- 是，<code>llmster</code> 守护进程（<code>lms daemon up</code>）
+- Apple Silicon；Intel Mac 仅用 CPU
+- 由于两者都提供 OpenAI 兼容端点，在它们之间切换客户端通常只需更改基础 URL：Ollama 为 <code>http://localhost:11434/v1</code>，LM Studio 为 <code>http://localhost:1234/v1</code>。
+- Ollama 是以命令行和 API 为核心的本地模型运行工具，LM Studio 是用于搜索、下载本地模型并与之聊天的桌面应用。
+- 用 Ollama，输入一条命令，其他程序就能调用模型。用 LM Studio，在窗口里点击操作。两者在模型下载完成后，都可以在自己的电脑上离线聊天。
+- 有。<code>lms</code> CLI 随 LM Studio 一起提供，并且是开源的（MIT）。它可以聊天、下载和加载模型，以及启动本地服务器。对于没有屏幕的服务器，<code>llmster</code> 守护进程可无界面运行 LM Studio（<code>lms daemon up</code>）。不过 Ollama 仍然更偏向 CLI。
+- 在自己的电脑上运行本地模型，两者都不收费。云端模型是单独的付费服务：2026年12月20日，<a href="https://ollama.com/pricing" class="text-primary hover:underline">Ollama</a> 列出按令牌计费以及每月 $20 的 Pro 和 $100 的 Max，<a href="https://lmstudio.ai/pricing" class="text-primary hover:underline">LM Studio</a> 为其智能体应用 Bionic 列出每月 $20 的 Bionic+ 和 $100 的 Pr
+- Ollama 和 LM Studio 分别是什么？
+- 两者都是在您自己的电脑上运行语言模型的软件。Ollama 开源（MIT），通过命令、桌面应用和本地 API 使用。LM Studio 是闭源的桌面应用，带模型浏览器、聊天窗口和本地服务器。
+- 工作中可以使用 Ollama 或 LM Studio 吗？
+- 内部使用可以。Ollama 采用 MIT 许可证。LM Studio 自 2025年7月8日起工作使用也免费；其<a href="https://lmstudio.ai/app-terms" class="text-primary hover:underline">应用条款</a>允许个人和企业内部使用，但不允许作为服务提供给第三方。下载的每个模型还有自己的许可证。
+- 默认没有。只要您不修改 <code>OLLAMA_HOST</code>，Ollama 只监听 127.0.0.1，其<a href="https://docs.ollama.com/api/authentication" class="text-primary hover:underline">本地 API 无需身份验证</a>。LM Studio 可以要求 <a href="https://lmstudio.ai/docs/developer/core/authentication" class="text-primary hover:underline">API 令牌</a>，但默认关闭
+- 能配合 OpenCode 或 Claude Code 等编程工具吗？
+- 两者都提供 OpenAI 兼容和 Anthropic 兼容端点，可自定义基础 URL 的工具都能接入。Ollama 还有快捷命令 <code>ollama launch opencode</code>。实际效果取决于模型和上下文长度，请先测试。
+- LM Studio 支持在聊天中<a href="https://lmstudio.ai/docs/app/basics/rag" class="text-primary hover:underline">附加 .docx、.pdf 和 .txt 文件</a>。<a href="https://ollama.com/blog/new-app" class="text-primary hover:underline">macOS 和 Windows 版 Ollama 应用</a>也支持拖入文本和 PDF 文件。文档很长时，请确认上下文长度足够。
+- 如果是 GGUF 文件，通常可以。Ollama 用包含 <code>FROM ./model.gguf</code> 的 <code>Modelfile</code> 和 <code>ollama create</code> 导入。LM Studio 使用 <code>lms import ./model.gguf --copy</code>；不加 <code>--copy</code> 时文件会被移动。并非所有架构和聊天模板都能顺利迁移。
+- [Ollama vs LM Studio 深度对比](/zh/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/zh/prompt-bites/jan-vs-lm-studio)
+- [Ollama 最佳前端](/zh/prompt-bites/best-frontend-for-ollama)
+- [Ollama 版本发布](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ：端口、网络与云端](https://docs.ollama.com/faq)
+- [Ollama 价格](https://ollama.com/pricing)
+- [LM Studio 更新日志](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studio 系统要求](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studio 价格](https://lmstudio.ai/pricing)
+- [LM Studio 工作使用免费](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026: qual ferramenta local usar?
+- O que é Ollama, o que é LM Studio e qual escolher: terminal e API ou app desktop, portas 11434 e 1234, licenças, suporte a Mac e chat com documentos.
+- Escolha o Ollama se você trabalha no terminal ou conecta seu próprio código a um modelo local. Escolha o LM Studio para buscar, baixar e conversar com modelos em uma única janela. Rodar no seu computador é grátis nos dois.
+- Ambos rodam no Windows, Linux e Mac (no Mac, o LM Studio exige Apple Silicon)
+- Ollama é instalado como aplicativo desktop e serviço em segundo plano na porta 11434 — a CLI <code>ollama</code> baixa e executa modelos, e qualquer cliente compatível com OpenAI pode consultá-lo
+- LM Studio é um aplicativo GUI desktop de lmstudio.ai com navegador de modelos e chat integrado, e também traz a CLI <code>lms</code> e um daemon <code>llmster</code> headless
+- Ambas as ferramentas executam modelos GGUF com llama.cpp, então o modelo em si se comporta de forma parecida. A escolha é de fluxo de trabalho, e a diferença é menor do que já foi: o Ollama agora traz um aplicativo desktop, e o LM Studio traz uma CLI e um daemon headless. A tabela abaixo cobre dez p
+- Instalador de aplicativo ou CLI (<code>brew install ollama</code>)
+- Instalador GUI (inclui CLI <code>lms</code>)
+- Aplicativo desktop + terminal (<code>ollama run</code>)
+- GUI integrada + <code>lms chat</code>
+- <code>ollama pull &lt;model&gt;</code>
+- Sim, daemon <code>llmster</code> (<code>lms daemon up</code>)
+- Código fechado; grátis em casa e no trabalho
+- Apple Silicon; Mac Intel só com CPU
+- Última versão (em 20/12/2026)
+- Como ambos expõem endpoints compatíveis com OpenAI, trocar um cliente entre eles geralmente significa alterar apenas a URL base: <code>http://localhost:11434/v1</code> para o Ollama ou <code>http://localhost:1234/v1</code> para o LM Studio.
+- O Ollama é um executor local de modelos baseado em linha de comando e API, enquanto o LM Studio é um aplicativo de desktop para buscar, baixar e conversar com modelos locais.
+- No Ollama você digita um comando e outros programas podem falar com o modelo. No LM Studio você clica em uma janela. Nos dois, depois de baixar o modelo, dá para conversar no seu computador sem internet.
+- Sim. A CLI <code>lms</code> acompanha o LM Studio e é de código aberto (MIT). Ela pode conversar, baixar e carregar modelos e iniciar o servidor local. Para servidores sem tela, o daemon <code>llmster</code> executa o LM Studio em modo headless (<code>lms daemon up</code>). O Ollama continua sendo o
+- Rodar modelos locais na sua máquina não custa nada em nenhum dos dois. Modelos em nuvem são à parte e pagos: em 20/12/2026, o <a href="https://ollama.com/pricing" class="text-primary hover:underline">Ollama</a> listava cobrança por token e os planos Pro por US$ 20 e Max por US$ 100 ao mês, e o <a hr
+- O que é o Ollama e o que é o LM Studio?
+- São dois programas que rodam modelos de linguagem no seu próprio computador. O Ollama é um programa de código aberto (MIT) usado por comandos, aplicativo de desktop e API local. O LM Studio é um aplicativo de desktop de código fechado com navegador de modelos, chat e servidor local.
+- Posso usar o Ollama ou o LM Studio no trabalho?
+- Sim, para uso interno. O Ollama tem licença MIT. O LM Studio é gratuito no trabalho desde 8 de julho de 2025; os <a href="https://lmstudio.ai/app-terms" class="text-primary hover:underline">termos do app</a> permitem uso pessoal e interno da empresa, mas não oferecê-lo como serviço a terceiros. Cada
+- A API local é protegida por senha?
+- Por padrão, não. O Ollama só escuta em 127.0.0.1 enquanto você não mudar <code>OLLAMA_HOST</code>, e a <a href="https://docs.ollama.com/api/authentication" class="text-primary hover:underline">API local não exige autenticação</a>. O LM Studio pode exigir <a href="https://lmstudio.ai/docs/developer/c
+- Posso usar o OpenCode ou o Claude Code com eles?
+- Os dois oferecem endpoints compatíveis com OpenAI e Anthropic, então ferramentas que aceitam uma URL base própria conseguem usá-los. O Ollama ainda tem o atalho <code>ollama launch opencode</code>. O resultado depende do modelo e do tamanho do contexto: teste antes.
+- Qual é melhor para conversar com meus documentos?
+- O LM Studio permite <a href="https://lmstudio.ai/docs/app/basics/rag" class="text-primary hover:underline">anexar arquivos .docx, .pdf e .txt</a> ao chat. O <a href="https://ollama.com/blog/new-app" class="text-primary hover:underline">aplicativo do Ollama para macOS e Windows</a> também aceita arra
+- Posso usar o mesmo arquivo de modelo nos dois?
+- Muitas vezes sim, se for um arquivo GGUF. O Ollama importa com um <code>Modelfile</code> contendo <code>FROM ./model.gguf</code> e <code>ollama create</code>. O LM Studio usa <code>lms import ./model.gguf --copy</code>; sem <code>--copy</code>, o arquivo é movido. Nem toda arquitetura ou modelo de c
+- [Comparação detalhada Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/pt/prompt-bites/jan-vs-lm-studio)
+- [Melhor interface para o Ollama](/pt/prompt-bites/best-frontend-for-ollama)
+- [Versões do Ollama](https://github.com/ollama/ollama/releases)
+- [FAQ do Ollama: porta, rede e nuvem](https://docs.ollama.com/faq)
+- [Preços do Ollama](https://ollama.com/pricing)
+- [Changelog do LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Requisitos do LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [Preços do LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio grátis no trabalho](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026: ¿qué herramienta local elegir?
+- ¿Ollama o LM Studio? Terminal y API o aplicación de escritorio, puertos 11434 y 1234, licencias, compatibilidad con Mac, chat con documentos y cuál elegir.
+- Elige Ollama si trabajas en la terminal o conectas tu propio código a un modelo local. Elige LM Studio si quieres buscar, descargar y chatear con modelos en una sola ventana. Ejecutarlos en tu equipo es gratis en ambos.
+- Ambos funcionan en Windows, Linux y Mac (en Mac, LM Studio requiere Apple Silicon)
+- Ollama se instala como aplicación de escritorio y servicio en segundo plano en el puerto 11434 — la CLI <code>ollama</code> descarga y ejecuta modelos, y cualquier cliente compatible con OpenAI puede consultarlo
+- LM Studio es una aplicación GUI de escritorio de lmstudio.ai con explorador de modelos y chat integrado, y también incluye la CLI <code>lms</code> y un daemon <code>llmster</code> sin interfaz
+- Ambas herramientas ejecutan modelos GGUF con llama.cpp, así que el modelo en sí se comporta de forma parecida. La elección es de flujo de trabajo, y la diferencia es menor que antes: Ollama ahora incluye una aplicación de escritorio, y LM Studio incluye una CLI y un daemon sin interfaz. La tabla sig
+- Instalador de la aplicación o CLI (<code>brew install ollama</code>)
+- Instalador GUI (incluye la CLI <code>lms</code>)
+- Aplicación de escritorio + terminal (<code>ollama run</code>)
+- GUI integrada + <code>lms chat</code>
+- <code>ollama pull &lt;model&gt;</code>
+- Sí, daemon <code>llmster</code> (<code>lms daemon up</code>)
+- Código cerrado; gratis en casa y trabajo
+- Apple Silicon; Mac Intel solo con CPU
+- Última versión (a 20/12/2026)
+- Como ambos exponen endpoints compatibles con OpenAI, cambiar un cliente de uno a otro suele implicar solo modificar la URL base: <code>http://localhost:11434/v1</code> para Ollama o <code>http://localhost:1234/v1</code> para LM Studio.
+- Ollama es un motor de modelos local basado en la línea de comandos y una API, mientras que LM Studio es una aplicación de escritorio para buscar, descargar y chatear con modelos locales.
+- Con Ollama escribes un comando y otros programas pueden hablar con el modelo. Con LM Studio haces clic en una ventana. En ambos, una vez descargado el modelo, puedes chatear en tu ordenador sin conexión a internet.
+- Sí. La CLI <code>lms</code> se incluye con LM Studio y es de código abierto (MIT). Puede chatear, descargar y cargar modelos e iniciar el servidor local. Para servidores sin pantalla, el daemon <code>llmster</code> ejecuta LM Studio sin interfaz (<code>lms daemon up</code>). Ollama sigue siendo el m
+- Ejecutar modelos locales en tu equipo no cuesta nada en ninguno. Los modelos en la nube son aparte y de pago: el 20/12/2026, <a href="https://ollama.com/pricing" class="text-primary hover:underline">Ollama</a> indicaba pago por token y los planes Pro a 20 USD y Max a 100 USD al mes, y <a href="https
+- ¿Qué es Ollama y qué es LM Studio?
+- Son dos programas que ejecutan modelos de lenguaje en tu propio ordenador. Ollama es de código abierto (MIT) y se usa mediante comandos, una aplicación de escritorio y una API local. LM Studio es una aplicación de escritorio de código cerrado con explorador de modelos, chat y servidor local.
+- ¿Puedo usar Ollama o LM Studio en el trabajo?
+- Sí para uso interno. Ollama tiene licencia MIT. LM Studio es gratis en el trabajo desde el 8 de julio de 2025; sus <a href="https://lmstudio.ai/app-terms" class="text-primary hover:underline">condiciones</a> permiten el uso personal e interno de la empresa, pero no ofrecerlo como servicio a terceros
+- ¿La API local está protegida con contraseña?
+- Por defecto no. Ollama solo escucha en 127.0.0.1 mientras no cambies <code>OLLAMA_HOST</code>, y su <a href="https://docs.ollama.com/api/authentication" class="text-primary hover:underline">API local no exige autenticación</a>. LM Studio puede exigir <a href="https://lmstudio.ai/docs/developer/core/
+- ¿Funcionan con herramientas de código como OpenCode o Claude Code?
+- Ambos ofrecen endpoints compatibles con OpenAI y con Anthropic, así que las herramientas que admiten una URL base propia pueden usarlos. Ollama añade el atajo <code>ollama launch opencode</code>. El resultado depende del modelo y de la longitud de contexto: pruébalo antes.
+- ¿Cuál es mejor para chatear con mis documentos?
+- LM Studio permite <a href="https://lmstudio.ai/docs/app/basics/rag" class="text-primary hover:underline">adjuntar archivos .docx, .pdf y .txt</a> a un chat. La <a href="https://ollama.com/blog/new-app" class="text-primary hover:underline">aplicación de Ollama para macOS y Windows</a> también admite 
+- ¿Puedo usar el mismo archivo de modelo en los dos?
+- A menudo sí, si es un archivo GGUF. Ollama lo importa con un <code>Modelfile</code> que contiene <code>FROM ./model.gguf</code> y <code>ollama create</code>. LM Studio usa <code>lms import ./model.gguf --copy</code>; sin <code>--copy</code>, el archivo se mueve. No todas las arquitecturas ni plantil
+- [Comparación detallada de Ollama vs LM Studio](/es/local-llms/ollama-vs-lm-studio)
+- [Jan vs LM Studio](/es/prompt-bites/jan-vs-lm-studio)
+- [La mejor interfaz para Ollama](/es/prompt-bites/best-frontend-for-ollama)
+- [Versiones de Ollama](https://github.com/ollama/ollama/releases)
+- [FAQ de Ollama: puerto, red y nube](https://docs.ollama.com/faq)
+- [Precios de Ollama](https://ollama.com/pricing)
+- [Registro de cambios de LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [Requisitos de LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [Precios de LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio gratis para el trabajo](https://lmstudio.ai/blog/free-for-work)
+- ⁨Ollama⁩ مقابل ⁨LM Studio 2026⁩: أيهما تختار؟
+- مقارنة ⁨Ollama⁩ و⁨LM Studio⁩: الطرفية والواجهة البرمجية أم تطبيق رسومي، المنفذان ⁨11434⁩ و⁨1234⁩، التراخيص، دعم ⁨Mac⁩، والدردشة مع المستندات.
+- اختر Ollama إذا كنت تعمل في الطرفية أو تربط شيفرتك بنموذج محلي. واختر LM Studio إذا أردت البحث عن النماذج وتنزيلها والدردشة معها في نافذة واحدة. تشغيل النماذج على جهازك مجاني في كليهما.
+- كلاهما يعمل على Windows وLinux وMac (ويتطلب LM Studio على Mac معالج Apple Silicon)
+- يُثبَّت Ollama كتطبيق سطح مكتب وخدمة خلفية على المنفذ 11434 — تقوم أداة <code>ollama</code> CLI بتنزيل النماذج وتشغيلها، ويمكن لأي عميل متوافق مع OpenAI الاستعلام عنها
+- LM Studio تطبيق واجهة رسومية لسطح المكتب من lmstudio.ai مع متصفح نماذج ودردشة مدمجة، ويتضمن أيضًا أداة <code>lms</code> CLI وخدمة <code>llmster</code> بلا واجهة
+- تشغّل الأداتان نماذج GGUF عبر llama.cpp، لذا يتصرف النموذج نفسه بشكل متشابه. الاختيار مسألة سير عمل، والفجوة أصغر مما كانت: يأتي Ollama الآن بتطبيق سطح مكتب، ويأتي LM Studio بأداة CLI وخدمة بلا واجهة. يغطي الجدول أدناه عشر نقاط عملية.
+- مثبّت التطبيق أو CLI (<code>brew install ollama</code>)
+- مثبّت بواجهة رسومية (يتضمن <code>lms</code> CLI)
+- تطبيق سطح مكتب + طرفية (<code>ollama run</code>)
+- واجهة رسومية مدمجة + <code>lms chat</code>
+- <code>ollama pull &lt;model&gt;</code>
+- نعم، خدمة <code>llmster</code> (<code>lms daemon up</code>)
+- مغلق المصدر؛ مجاني للمنزل والعمل
+- Apple Silicon؛ وIntel Mac بالمعالج فقط
+- أحدث إصدار (تم التحقق 20/12/2026)
+- v0.40.25 بتاريخ 19/12/2026
+- بما أن كليهما يوفر نقاط وصول متوافقة مع OpenAI، فإن تبديل العميل بينهما يعني عادةً تغيير عنوان URL الأساسي فقط: <code>http://localhost:11434/v1</code> لـ Ollama أو <code>http://localhost:1234/v1</code> لـ LM Studio.
+- Ollama أداة لتشغيل النماذج محليًا تقوم على سطر الأوامر وواجهة برمجية، أما LM Studio فتطبيق سطح مكتب للبحث عن النماذج المحلية وتنزيلها والدردشة معها.
+- مع Ollama تكتب أمرًا واحدًا فتستطيع برامج أخرى مخاطبة النموذج. ومع LM Studio تعمل بالنقر داخل نافذة. وفي كليهما، بعد تنزيل النموذج يمكنك الدردشة على جهازك دون اتصال بالإنترنت.
+- نعم. تأتي أداة <code>lms</code> CLI مع LM Studio وهي مفتوحة المصدر (MIT). يمكنها الدردشة وتنزيل النماذج وتحميلها وتشغيل الخادم المحلي. وللخوادم بلا شاشة، تشغّل خدمة <code>llmster</code> برنامج LM Studio بلا واجهة (<code>lms daemon up</code>). ويبقى Ollama الأكثر اعتمادًا على CLI بين الاثنين.
+- تشغيل النماذج المحلية على جهازك لا يكلّف شيئًا في كليهما. أما النماذج السحابية فخدمة مدفوعة منفصلة: في 20/12/2026 عرضت <a href="https://ollama.com/pricing" class="text-primary hover:underline">Ollama</a> الدفع بحسب الرموز وخطة Pro بسعر 20 دولارًا وخطة Max بسعر 100 دولار شهريًا، وعرضت <a href="https:
+- ما هو Ollama وما هو LM Studio؟
+- كلاهما برنامج يشغّل نماذج اللغة على جهازك. Ollama مفتوح المصدر (MIT) ويُستخدم عبر الأوامر وتطبيق سطح مكتب وواجهة برمجية محلية. أما LM Studio فتطبيق سطح مكتب مغلق المصدر يضم متصفح نماذج ونافذة دردشة وخادمًا محليًا.
+- هل يمكنني استخدامهما في العمل؟
+- نعم للاستخدام الداخلي. Ollama مرخّص برخصة MIT. وLM Studio مجاني للعمل منذ 8 يوليو 2025؛ وتسمح <a href="https://lmstudio.ai/app-terms" class="text-primary hover:underline">شروط التطبيق</a> بالاستخدام الشخصي والداخلي في المؤسسة دون تقديمه خدمةً للغير. ولكل نموذج تنزّله ترخيصه الخاص.
+- هل الواجهة البرمجية المحلية محمية بكلمة مرور؟
+- ليس افتراضيًا. يستمع Ollama على 127.0.0.1 فقط ما لم تغيّر <code>OLLAMA_HOST</code>، و<a href="https://docs.ollama.com/api/authentication" class="text-primary hover:underline">واجهته المحلية لا تتطلب مصادقة</a>. ويمكن أن يطلب LM Studio <a href="https://lmstudio.ai/docs/developer/core/authentication" 
+- هل يعملان مع أدوات البرمجة مثل OpenCode أو Claude Code؟
+- يوفر كلاهما نقاط وصول متوافقة مع OpenAI ومع Anthropic، فتستطيع الأدوات التي تقبل عنوانًا أساسيًا مخصصًا استخدامهما. ولدى Ollama اختصار <code>ollama launch opencode</code>. تعتمد النتيجة على النموذج وطول السياق، فجرّبه أولًا.
+- أيهما أنسب للدردشة مع مستنداتي؟
+- يتيح LM Studio <a href="https://lmstudio.ai/docs/app/basics/rag" class="text-primary hover:underline">إرفاق ملفات .docx و.pdf و.txt</a> بالمحادثة. ويقبل <a href="https://ollama.com/blog/new-app" class="text-primary hover:underline">تطبيق Ollama لنظامي macOS وWindows</a> أيضًا سحب ملفات النص وPDF وإف
+- هل يمكن استخدام ملف النموذج نفسه في الأداتين؟
+- غالبًا نعم إذا كان ملف GGUF. يستورده Ollama بملف <code>Modelfile</code> يحوي <code>FROM ./model.gguf</code> ثم <code>ollama create</code>. ويستخدم LM Studio الأمر <code>lms import ./model.gguf --copy</code>؛ ومن دون <code>--copy</code> يُنقل الملف. لا تنتقل كل البنى وقوالب الدردشة بسلاسة.
+- [المقارنة المعمّقة بين Ollama وLM Studio](/ar/local-llms/ollama-vs-lm-studio)
+- [Jan مقابل LM Studio](/ar/prompt-bites/jan-vs-lm-studio)
+- [أفضل واجهة أمامية لـ Ollama](/ar/prompt-bites/best-frontend-for-ollama)
+- [إصدارات Ollama](https://github.com/ollama/ollama/releases)
+- [أسئلة Ollama الشائعة: المنفذ والشبكة والسحابة](https://docs.ollama.com/faq)
+- [أسعار Ollama](https://ollama.com/pricing)
+- [سجل تغييرات LM Studio](https://lmstudio.ai/changelog/lmstudio)
+- [متطلبات LM Studio](https://lmstudio.ai/docs/app/system-requirements)
+- [أسعار LM Studio](https://lmstudio.ai/pricing)
+- [LM Studio مجاني للعمل](https://lmstudio.ai/blog/free-for-work)
+- Ollama vs LM Studio 2026: 올라마 차이와 선택
+- 올라마(Ollama)와 LM Studio 비교: 터미널·API 방식과 데스크톱 앱, 포트 11434와 1234, 라이선스, Mac 지원, 문서 채팅, 용도별 선택법을 정리했습니다.
+- 터미널에서 작업하거나 직접 만든 코드에서 로컬 모델을 호출한다면 Ollama를 선택하십시오. 한 창에서 모델을 찾아 내려받고 채팅하려면 LM Studio가 맞습니다. 내 컴퓨터에서 실행하는 것은 둘 다 무료입니다.
+- 두 도구 모두 Windows, Linux, Mac에서 실행됩니다 (Mac의 LM Studio는 Apple Silicon 필요)
+- Ollama는 데스크톱 앱과 백그라운드 서비스로 설치되어 포트 11434에서 실행됩니다 — <code>ollama</code> CLI로 모델을 받아 실행하고, OpenAI 호환 클라이언트로 쿼리할 수 있습니다
+- LM Studio는 lmstudio.ai의 데스크톱 GUI 앱으로 모델 브라우저와 내장 채팅을 제공하며, <code>lms</code> CLI와 헤드리스 <code>llmster</code> 데몬도 함께 제공합니다
+- 두 도구 모두 llama.cpp로 GGUF 모델을 실행하므로 모델 자체의 동작은 거의 같습니다. 선택은 워크플로우의 문제이며, 그 차이는 예전보다 줄었습니다: Ollama는 이제 데스크톱 앱을 제공하고, LM Studio는 CLI와 헤드리스 데몬을 제공합니다. 다음 표는 열 가지 실용적인 항목을 정리한 것입니다.
+- 앱 설치 프로그램 또는 CLI (<code>brew install ollama</code>)
+- GUI 설치 프로그램 (<code>lms</code> CLI 포함)
+- 데스크톱 앱 + 터미널 (<code>ollama run</code>)
+- 내장 GUI + <code>lms chat</code>
+- <code>ollama pull &lt;model&gt;</code>
+- 예, <code>llmster</code> 데몬 (<code>lms daemon up</code>)
+- Apple Silicon; Intel Mac은 CPU만
+- 두 도구 모두 OpenAI 호환 엔드포인트를 제공하므로, 클라이언트를 전환할 때는 보통 기본 URL만 바꾸면 됩니다: Ollama는 <code>http://localhost:11434/v1</code>, LM Studio는 <code>http://localhost:1234/v1</code>입니다.
+- Ollama는 명령줄과 API를 중심으로 한 로컬 모델 실행 도구이고, LM Studio는 모델 검색·다운로드·채팅을 위한 데스크톱 앱입니다.
+- Ollama는 명령 한 줄을 입력하면 다른 프로그램에서도 모델을 사용할 수 있습니다. LM Studio는 창에서 클릭해 사용합니다. 두 도구 모두 모델을 한 번 내려받으면 인터넷 연결 없이 내 컴퓨터에서 채팅할 수 있습니다.
+- 네. <code>lms</code> CLI는 LM Studio에 포함되어 있으며 오픈 소스(MIT)입니다. 채팅, 모델 다운로드 및 로드, 로컬 서버 시작이 가능합니다. 화면이 없는 서버에서는 <code>llmster</code> 데몬이 LM Studio를 헤드리스로 실행합니다(<code>lms daemon up</code>). 다만 Ollama가 두 도구 중 더 CLI 중심입니다.
+- 내 컴퓨터에서 로컬 모델을 실행하는 것은 둘 다 무료입니다. 클라우드 모델은 별도의 유료 서비스입니다. 2026년 12월 20일 기준 <a href="https://ollama.com/pricing" class="text-primary hover:underline">Ollama</a>는 토큰 종량제와 월 $20 Pro, 월 $100 Max를, <a href="https://lmstudio.ai/pricing" class="text-primary hover:underline">LM Studio</a>는 에이전트 앱 Bionic용 월 
+- 올라마(Ollama)와 LM Studio는 무엇입니까?
+- 둘 다 언어 모델을 내 컴퓨터에서 실행하는 프로그램입니다. Ollama는 오픈 소스(MIT)이며 명령어, 데스크톱 앱, 로컬 API로 사용합니다. LM Studio는 소스가 공개되지 않은 데스크톱 앱으로 모델 브라우저, 채팅 창, 로컬 서버를 제공합니다.
+- 내부 용도라면 가능합니다. Ollama는 MIT 라이선스입니다. LM Studio는 2025년 7월 8일부터 업무용도 무료이며, <a href="https://lmstudio.ai/app-terms" class="text-primary hover:underline">앱 이용 약관</a>은 개인 및 사내 업무 사용을 허용하지만 제3자에게 서비스로 제공하는 것은 허용하지 않습니다. 내려받는 모델의 라이선스도 각각 확인하십시오.
+- 기본적으로는 아닙니다. Ollama는 <code>OLLAMA_HOST</code>를 바꾸지 않으면 127.0.0.1에서만 대기하며 <a href="https://docs.ollama.com/api/authentication" class="text-primary hover:underline">로컬 API에는 인증이 없습니다</a>. LM Studio는 <a href="https://lmstudio.ai/docs/developer/core/authentication" class="text-primary hover:underline">A
+- OpenCode나 Claude Code 같은 코딩 도구와 함께 쓸 수 있습니까?
+- 두 도구 모두 OpenAI 호환 및 Anthropic 호환 엔드포인트를 제공하므로 기본 URL을 지정할 수 있는 도구에서 사용할 수 있습니다. Ollama에는 <code>ollama launch opencode</code>라는 바로가기도 있습니다. 결과는 모델과 컨텍스트 길이에 따라 달라지므로 먼저 시험해 보십시오.
+- LM Studio는 채팅에 <a href="https://lmstudio.ai/docs/app/basics/rag" class="text-primary hover:underline">.docx, .pdf, .txt 파일을 첨부</a>할 수 있습니다. <a href="https://ollama.com/blog/new-app" class="text-primary hover:underline">macOS·Windows용 Ollama 앱</a>도 텍스트와 PDF 파일을 끌어다 놓을 수 있습니다. 긴 문서는 컨텍스트 길이가 충분한지 확인하십
+- 같은 모델 파일을 두 도구에서 쓸 수 있습니까?
+- GGUF 파일이면 대체로 가능합니다. Ollama는 <code>FROM ./model.gguf</code>를 적은 <code>Modelfile</code>과 <code>ollama create</code>로 가져옵니다. LM Studio는 <code>lms import ./model.gguf --copy</code>를 사용하며, <code>--copy</code>가 없으면 파일이 이동됩니다. 모든 아키텍처와 채팅 템플릿이 그대로 옮겨지지는 않습니다.
+- [Ollama 릴리스](https://github.com/ollama/ollama/releases)
+- [Ollama FAQ: 포트, 네트워크, 클라우드](https://docs.ollama.com/faq)
+- [Ollama 요금](https://ollama.com/pricing)
+- [LM Studio 변경 내역](https://lmstudio.ai/changelog/lmstudio)
+- [LM Studio 시스템 요구 사항](https://lmstudio.ai/docs/app/system-requirements)
+- [LM Studio 요금](https://lmstudio.ai/pricing)
+- [LM Studio 업무용 무료 안내](https://lmstudio.ai/blog/free-for-work)
