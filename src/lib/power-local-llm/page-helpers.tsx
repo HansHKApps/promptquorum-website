@@ -975,6 +975,7 @@ const HUB_THEMES: Array<{
       'longmemory-review',
       'return-editor-review',
       'surfsense-review',
+      'open-notebook-review',
       'papersgpt-review',
       'open-paper-review',
       'openrag-review',

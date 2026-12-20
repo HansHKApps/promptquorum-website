@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 430,
+    "totalCount": 431,
     "capped": true
   },
   "llama.cpp": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 213,
+    "totalCount": 214,
     "capped": true
   },
   "Atomic Chat": {
@@ -17823,6 +17823,44 @@
     "totalCount": 2,
     "capped": false
   },
+  "Open Notebook": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "open-notebook-review",
+        "title": "Open Notebook Review: Self-Hosted Research Notebook",
+        "url": "/power-local-llm/open-notebook-review",
+        "dateModified": "2026-12-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ai-notebook-review",
+        "title": "AI Notebook Review: Free Open-Source NotebookLM Alternative",
+        "url": "/power-local-llm/ai-notebook-review",
+        "dateModified": "2026-12-18",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 4,
+    "capped": false
+  },
   "Frigate": {
     "articles": [
       {
@@ -18035,6 +18073,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "open-notebook-review",
+        "title": "Open Notebook Review: Self-Hosted Research Notebook",
+        "url": "/power-local-llm/open-notebook-review",
+        "dateModified": "2026-12-20",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-chat-assistants-compared",
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
@@ -18050,7 +18096,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "Univocal": {
