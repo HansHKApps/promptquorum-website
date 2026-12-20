@@ -98,3 +98,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-20,batch2,/power-local-llm/unstructured-review,2142,2808,796,130,37.2,6.1,3,6461d9229,3b2f4b9dd
 2026-12-20,batch2,/prompt-bites/ollama-vs-lm-studio,1074,1787,772,59,71.9,5.5,2,097b21945,9bed7a950
 2026-12-20,batch2,/power-local-llm/best-ai-courses-certifications-2026,4798,5093,317,22,6.6,0.5,2,cd3d87879,62756ba8a
+2026-12-20,2,/prompt-bites/local-ai-trend-2027-no-code-fine-tuning,1820,2102,492,210,27.0,11.5,2,f0ec0fb89,f866a7cf1
