@@ -8,7 +8,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -732,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**These apps cover narrower needs: one-time-price chat, Apple-model-only chat, personas, open-source privacy projects and hybrids that mix on-device and cloud.** Check the hybrid warnings in particular, because a hybrid app is only local while you stay on its on-device mode.',
         items: [
-          '[Cloak: Local AI](/power-local-llm/cloak-local-ai-review): paid once ($1.99 in the US store), downloads one recommended model, adds Voice Memos and a weekly Recap built from Photos, Location and Voice Memos on iPhone. Limit: no model picker and the model name is not published.',
+          '[Cloak: Local AI](/power-local-llm/cloak-local-ai-review): paid once ($19.99 in the US store), downloads one recommended model, adds Voice Memos and a weekly Recap built from Photos, Location and Voice Memos on iPhone. Limit: no model picker and the model name is not published.',
           '[Compass - Local AI](/power-local-llm/compass-local-ai-review): free, answers with Apple Intelligence on the device and reads screenshots with on-device OCR; needs iOS or iPadOS 26. Limit: web search is optional and sends your query to DuckDuckGo or Brave when switched on.',
           '[AI on Device](/power-local-llm/ai-on-device-review): $4.99 once, a 3B model quantized to 2 bits, requires iOS 26 and an Apple Intelligence-compatible device. Limit: no update since 13 October 2025, so treat it as quiet.',
           '[Haplo AI](/power-local-llm/haplo-ai-review): downloads open models such as Qwen and Phi for chat, image input and image generation, no account. Limit: paid app; our review rests on public sources.',
@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -2114,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Diese Apps decken engere Bedürfnisse ab: Chat zum Einmalpreis, Chat nur mit Apple-Modell, Personas, Open-Source-Datenschutzprojekte und Hybride, die On-Device und Cloud mischen.** Achten Sie besonders auf die Hybrid-Warnungen, denn eine Hybrid-App ist nur lokal, solange Sie im On-Device-Modus bleiben.',
         items: [
-          '[Cloak: Local AI](/de/power-local-llm/cloak-local-ai-review): einmalig bezahlt (1,99 $ im US-Store), lädt ein empfohlenes Modell herunter, ergänzt Sprachmemos und eine wöchentliche Zusammenfassung aus Fotos, Standort und Sprachmemos auf dem iPhone. Grenze: keine Modellauswahl, und der Modellname ist nicht veröffentlicht.',
+          '[Cloak: Local AI](/de/power-local-llm/cloak-local-ai-review): einmalig bezahlt (19,99 $ im US-Store), lädt ein empfohlenes Modell herunter, ergänzt Sprachmemos und eine wöchentliche Zusammenfassung aus Fotos, Standort und Sprachmemos auf dem iPhone. Grenze: keine Modellauswahl, und der Modellname ist nicht veröffentlicht.',
           '[Compass - Local AI](/de/power-local-llm/compass-local-ai-review): kostenlos, antwortet mit Apple Intelligence auf dem Gerät und liest Screenshots mit OCR auf dem Gerät; erfordert iOS oder iPadOS 26. Grenze: Die Websuche ist optional und sendet Ihre Anfrage an DuckDuckGo oder Brave, wenn sie eingeschaltet ist.',
           '[AI on Device](/de/power-local-llm/ai-on-device-review): 4,99 $ einmalig, ein 3B-Modell mit 2 Bit quantisiert, erfordert iOS 26 und ein mit Apple Intelligence kompatibles Gerät. Grenze: kein Update seit dem 13. Oktober 2025, behandeln Sie sie daher als ruhend.',
           '[Haplo AI](/de/power-local-llm/haplo-ai-review): lädt offene Modelle wie Qwen und Phi herunter für Chat, Bildeingabe und Bilderzeugung, kein Konto. Grenze: kostenpflichtige App; unser Review beruht auf öffentlichen Quellen.',
@@ -2772,7 +2772,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -3496,7 +3496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Ces applications répondent à des besoins plus étroits : conversation à prix unique, conversation avec le seul modèle d\'Apple, personnages, projets open source axés sur la confidentialité et hybrides mêlant sur l\'appareil et cloud.** Lisez en particulier les avertissements sur les hybrides, car une application hybride n\'est locale que tant que vous restez dans son mode sur l\'appareil.',
         items: [
-          '[Cloak: Local AI](/fr/power-local-llm/cloak-local-ai-review) : payant une fois ($1.99 sur le store américain), télécharge un modèle recommandé, ajoute Notes vocales et un Récap hebdomadaire construit à partir de Photos, Localisation et Notes vocales sur iPhone. Limite : pas de sélecteur de modèle et le nom du modèle n\'est pas publié.',
+          '[Cloak: Local AI](/fr/power-local-llm/cloak-local-ai-review) : payant une fois ($19.99 sur le store américain), télécharge un modèle recommandé, ajoute Notes vocales et un Récap hebdomadaire construit à partir de Photos, Localisation et Notes vocales sur iPhone. Limite : pas de sélecteur de modèle et le nom du modèle n\'est pas publié.',
           '[Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) : gratuit, répond avec Apple Intelligence sur l\'appareil et lit les captures d\'écran par OCR sur l\'appareil ; exige iOS ou iPadOS 26. Limite : la recherche web est optionnelle et envoie votre requête à DuckDuckGo ou Brave lorsqu\'elle est activée.',
           '[AI on Device](/fr/power-local-llm/ai-on-device-review) : $4.99 une fois, un modèle de 3B quantifié sur 2 bits, exige iOS 26 et un appareil compatible Apple Intelligence. Limite : aucune mise à jour depuis le 13 octobre 2025, considérez-la donc comme peu active.',
           '[Haplo AI](/fr/power-local-llm/haplo-ai-review) : télécharge des modèles ouverts comme Qwen et Phi pour la conversation, l\'entrée d\'images et la génération d\'images, sans compte. Limite : application payante ; notre analyse repose sur des sources publiques.',
@@ -4154,7 +4154,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -4878,7 +4878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**これらのアプリは、より限られたニーズをカバーします。買い切りのチャット、Appleのモデルだけを使うチャット、ペルソナ、オープンソースのプライバシー重視プロジェクト、そしてオンデバイスとクラウドを混ぜたハイブリッド型です。** ハイブリッド型は、オンデバイスのモードにとどまっている間だけローカルなので、特にその警告を確認してください。',
         items: [
-          '[Cloak: Local AI](/ja/power-local-llm/cloak-local-ai-review)：買い切り（米国ストアで$1.99）、推奨モデルを1つダウンロードし、iPhoneで、ボイスメモと、写真・位置情報・ボイスメモから作る週次の振り返りを追加します。制限：モデルの選択機能はなく、モデル名は非公開です。',
+          '[Cloak: Local AI](/ja/power-local-llm/cloak-local-ai-review)：買い切り（米国ストアで$19.99）、推奨モデルを1つダウンロードし、iPhoneで、ボイスメモと、写真・位置情報・ボイスメモから作る週次の振り返りを追加します。制限：モデルの選択機能はなく、モデル名は非公開です。',
           '[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)：無料で、デバイス上のApple Intelligenceで回答し、オンデバイスOCRでスクリーンショットを読み取ります。iOSまたはiPadOS 26が必要です。制限：Web検索は任意で、オンにするとクエリがDuckDuckGoまたはBraveに送信されます。',
           '[AI on Device](/ja/power-local-llm/ai-on-device-review)：買い切り$4.99、2ビットに量子化した3Bモデルで、iOS 26とApple Intelligence対応デバイスが必要です。制限：2025年10月13日以降の更新がないため、更新が止まっているものとして扱ってください。',
           '[Haplo AI](/ja/power-local-llm/haplo-ai-review)：QwenやPhiなどのオープンモデルをダウンロードして、チャット、画像入力、画像生成に使え、アカウント不要です。制限：有料アプリで、当サイトのレビューは公開情報に基づいています。',
@@ -5536,7 +5536,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -5977,7 +5977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**这些应用满足的是更窄的需求：一次性付费的聊天、仅使用Apple模型的聊天、人设、开源隐私项目，以及混合设备端与云端的混合型应用。** 请特别留意混合型应用的警告，因为只有停留在其设备端模式时，混合型应用才算本地运行。',
         items: [
-          '[Cloak: Local AI](/zh/power-local-llm/cloak-local-ai-review)：一次性付费（美国商店$1.99），下载一个推荐模型，在iPhone上增加语音备忘录，以及由照片、位置和语音备忘录生成的每周回顾。局限：没有模型选择器，且模型名称未公布。',
+          '[Cloak: Local AI](/zh/power-local-llm/cloak-local-ai-review)：一次性付费（美国商店$19.99），下载一个推荐模型，在iPhone上增加语音备忘录，以及由照片、位置和语音备忘录生成的每周回顾。局限：没有模型选择器，且模型名称未公布。',
           '[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)：免费，在设备上用Apple Intelligence作答，并用设备端OCR读取截图；需要iOS或iPadOS 26。局限：网页搜索为可选项，开启后会把你的查询发送给DuckDuckGo或Brave。',
           '[AI on Device](/zh/power-local-llm/ai-on-device-review)：一次性付费$4.99，一个量化到2比特的3B模型，需要iOS 26和兼容Apple Intelligence的设备。局限：自2025年10月13日起没有更新，因此应视为久未更新。',
           '[Haplo AI](/zh/power-local-llm/haplo-ai-review)：下载Qwen和Phi等开放模型，用于聊天、图像输入和图像生成，无需账户。局限：付费应用；我们的评测依据公开资料。',
@@ -6476,7 +6476,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -7200,7 +7200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Estas apps cubren necesidades más concretas: chat de precio único, chat solo con el modelo de Apple, personajes, proyectos de privacidad de código abierto e híbridas que mezclan el dispositivo y la nube.** Fíjate sobre todo en los avisos de las híbridas, porque una app híbrida solo es local mientras te quedes en su modo en el dispositivo.',
         items: [
-          '[Cloak: Local AI](/es/power-local-llm/cloak-local-ai-review): de pago único ($1.99 en la tienda de EE. UU.), descarga un modelo recomendado, añade Notas de voz y un Recap semanal creado a partir de Fotos, Ubicación y Notas de voz en el iPhone. Límite: sin selector de modelo y el nombre del modelo no se publica.',
+          '[Cloak: Local AI](/es/power-local-llm/cloak-local-ai-review): de pago único ($19.99 en la tienda de EE. UU.), descarga un modelo recomendado, añade Notas de voz y un Recap semanal creado a partir de Fotos, Ubicación y Notas de voz en el iPhone. Límite: sin selector de modelo y el nombre del modelo no se publica.',
           '[Compass - Local AI](/es/power-local-llm/compass-local-ai-review): gratuita, responde con Apple Intelligence en el dispositivo y lee capturas de pantalla con OCR en el dispositivo; requiere iOS o iPadOS 26. Límite: la búsqueda web es opcional y envía tu consulta a DuckDuckGo o Brave cuando se activa.',
           '[AI on Device](/es/power-local-llm/ai-on-device-review): $4.99 una sola vez, un modelo de 3B cuantizado a 2 bits, requiere iOS 26 y un dispositivo compatible con Apple Intelligence. Límite: sin actualización desde el 13 de octubre de 2025, así que considérala inactiva.',
           '[Haplo AI](/es/power-local-llm/haplo-ai-review): descarga modelos abiertos como Qwen y Phi para chat, entrada de imagen y generación de imágenes, sin cuenta. Límite: app de pago; nuestra reseña se basa en fuentes públicas.',
@@ -7858,7 +7858,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -8582,7 +8582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Estes apps atendem necessidades mais restritas: chat com preço único, chat só com o modelo da Apple, personas, projetos de privacidade de código aberto e híbridos que misturam dispositivo e nuvem.** Preste atenção especial aos avisos sobre híbridos, porque um app híbrido só é local enquanto você fica no modo no dispositivo.',
         items: [
-          '[Cloak: Local AI](/pt/power-local-llm/cloak-local-ai-review): pago uma vez (US$ 1,99 na loja dos EUA), baixa um modelo recomendado, adiciona Gravações de Voz e um Recap semanal feito a partir de Fotos, Localização e Gravações de Voz no iPhone. Limite: sem seletor de modelo e o nome do modelo não é publicado.',
+          '[Cloak: Local AI](/pt/power-local-llm/cloak-local-ai-review): pago uma vez (US$ 19,99 na loja dos EUA), baixa um modelo recomendado, adiciona Gravações de Voz e um Recap semanal feito a partir de Fotos, Localização e Gravações de Voz no iPhone. Limite: sem seletor de modelo e o nome do modelo não é publicado.',
           '[Compass - Local AI](/pt/power-local-llm/compass-local-ai-review): gratuito, responde com o Apple Intelligence no dispositivo e lê capturas de tela com OCR no dispositivo; exige iOS ou iPadOS 26. Limite: a busca na web é opcional e, quando ativada, envia a sua consulta ao DuckDuckGo ou ao Brave.',
           '[AI on Device](/pt/power-local-llm/ai-on-device-review): US$ 4,99 uma vez, um modelo de 3B quantizado em 2 bits, exige iOS 26 e um dispositivo compatível com o Apple Intelligence. Limite: sem atualização desde 13 de outubro de 2025, então trate-o como parado.',
           '[Haplo AI](/pt/power-local-llm/haplo-ai-review): baixa modelos abertos como Qwen e Phi para chat, entrada de imagem e geração de imagens, sem conta. Limite: app pago; a nossa análise se baseia em fontes públicas.',
@@ -9240,7 +9240,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -9964,7 +9964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**تغطي هذه التطبيقات احتياجات أضيق: دردشة بسعر لمرة واحدة، ودردشة بنموذج Apple فقط، والشخصيات، ومشاريع الخصوصية مفتوحة المصدر، والتطبيقات الهجينة التي تمزج بين الجهاز والسحابة.** انتبه خصوصاً إلى تحذيرات التطبيقات الهجينة، فالتطبيق الهجين لا يكون محلياً إلا ما دمت في وضعه الذي يعمل على الجهاز.',
         items: [
-          '[Cloak: Local AI](/ar/power-local-llm/cloak-local-ai-review): مدفوع مرة واحدة (1.99 دولار في المتجر الأمريكي)، ينزّل نموذجاً واحداً موصى به، ويضيف Voice Memos وملخصاً أسبوعياً مبنياً على Photos وLocation وVoice Memos على iPhone. القيد: لا منتقي للنماذج واسم النموذج غير منشور.',
+          '[Cloak: Local AI](/ar/power-local-llm/cloak-local-ai-review): مدفوع مرة واحدة (19.99 دولاراً في المتجر الأمريكي)، ينزّل نموذجاً واحداً موصى به، ويضيف Voice Memos وملخصاً أسبوعياً مبنياً على Photos وLocation وVoice Memos على iPhone. القيد: لا منتقي للنماذج واسم النموذج غير منشور.',
           '[Compass - Local AI](/ar/power-local-llm/compass-local-ai-review): مجاني، يجيب عبر Apple Intelligence على الجهاز ويقرأ لقطات الشاشة بـ OCR على الجهاز؛ ويتطلب iOS أو iPadOS 26. القيد: البحث على الويب اختياري ويرسل استعلامك إلى DuckDuckGo أو Brave عند تفعيله.',
           '[AI on Device](/ar/power-local-llm/ai-on-device-review): 4.99 دولار مرة واحدة، نموذج 3B مكمَّم بدقة 2 بت، ويتطلب iOS 26 وجهازاً متوافقاً مع Apple Intelligence. القيد: لا تحديث منذ 13 أكتوبر 2025، لذا اعتبره هادئاً.',
           '[Haplo AI](/ar/power-local-llm/haplo-ai-review): ينزّل نماذج مفتوحة مثل Qwen وPhi للدردشة وإدخال الصور وتوليد الصور، بلا حساب. القيد: تطبيق مدفوع؛ ومراجعتنا تستند إلى مصادر عامة.',
@@ -10622,7 +10622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-11-13',
-    dateModified: '2026-12-18',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-13',
     next_refresh_due: '2027-05-13',
     theme: 'Mobile & Edge LLMs',
@@ -11346,7 +11346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**이 앱들은 더 좁은 필요를 채웁니다. 1회 결제 채팅, Apple 모델 전용 채팅, 페르소나, 오픈소스 프라이버시 프로젝트, 온디바이스와 클라우드를 섞은 하이브리드입니다.** 하이브리드 앱은 온디바이스 모드에 머무는 동안에만 로컬이므로 하이브리드 관련 경고를 특히 확인하십시오.',
         items: [
-          '[Cloak: Local AI](/ko/power-local-llm/cloak-local-ai-review): 한 번 결제(미국 스토어 $1.99), 추천 모델 하나를 내려받고, iPhone에서 음성 메모와 사진, 위치, 음성 메모로 만든 주간 요약을 추가합니다. 한계: 모델 선택기가 없고 모델 이름이 공개되어 있지 않습니다.',
+          '[Cloak: Local AI](/ko/power-local-llm/cloak-local-ai-review): 한 번 결제(미국 스토어 $19.99), 추천 모델 하나를 내려받고, iPhone에서 음성 메모와 사진, 위치, 음성 메모로 만든 주간 요약을 추가합니다. 한계: 모델 선택기가 없고 모델 이름이 공개되어 있지 않습니다.',
           '[Compass - Local AI](/ko/power-local-llm/compass-local-ai-review): 무료, 기기에서 Apple Intelligence로 답하고 온디바이스 OCR로 스크린샷을 읽으며, iOS 또는 iPadOS 26이 필요합니다. 한계: 웹 검색은 선택 사항이며, 켜면 질의를 DuckDuckGo 또는 Brave로 보냅니다.',
           '[AI on Device](/ko/power-local-llm/ai-on-device-review): 한 번 $4.99, 2비트로 양자화한 3B 모델, iOS 26과 Apple Intelligence 호환 기기가 필요합니다. 한계: 2025년 10월 13일 이후 업데이트가 없으므로 업데이트가 뜸한 앱으로 보십시오.',
           '[Haplo AI](/ko/power-local-llm/haplo-ai-review): Qwen, Phi 같은 오픈 모델을 내려받아 채팅, 이미지 입력, 이미지 생성을 하며 계정이 필요 없습니다. 한계: 유료 앱이며, 우리 리뷰는 공개 자료에 근거합니다.',
