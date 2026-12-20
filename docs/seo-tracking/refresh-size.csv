@@ -86,3 +86,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-20,batch2,/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b,2202,2677,1029,554,46.7,25.2,3,e56a67921,39e9aba4b
 2026-12-20,batch2,/prompt-bites/local-ai-trend-2027-private-rag,2029,2397,528,160,26.0,7.9,3,95b1c8466,6bf1f69a6
 2026-12-20,batch2,/balcony-solar/balcony-solar-gulf-mena,2042,2118,1261,1185,61.8,58.0,3,f751f4f18,33eaa5111
+2026-12-20,batch2,/prompt-bites/ollama-128k-context-models,1246,1532,1178,892,94.5,71.6,3,4374d81b1,9ca8c924b
