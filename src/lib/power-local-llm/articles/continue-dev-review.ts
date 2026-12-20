@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Continue.dev',
     title: 'Continue.dev Review: Why the Open-Source Coding Assistant Shut Down',
     seoTitle: 'Continue.dev Review 2026: What Happened & What to Use Now',
-    intro: 'Continue.dev ([continue.dev](https://continue.dev)) was a free, open-source AI coding assistant for VS Code, JetBrains IDEs, and the terminal, built by Continue Dev, Inc. from 2023 onward. Cursor acquired the company in June 2026, and Continue is no longer an actively maintained product — this review covers its full history, what it did, why it shut down, and what to use in its place. Update: on December 16, 2026 Cline announced that it [is joining Replit](https://cline.bot/announcement). New account sign-ups are closed, existing Cline credits and ClinePass can be used until January 15, 2027, and the extension stays open source under Apache 2.0.',
+    intro: '**Its maker then stopped active development.** The last release shipped June 19, 2026, its hosted "Hub" service was shut down July 15, 2026, and its GitHub repository is now marked read-only — but the Apache 2.0-licensed extension code still installs and runs today. Continue.dev ([continue.dev](https://continue.dev)) was a free, open-source AI coding assistant for VS Code, JetBrains IDEs, and the terminal, built by Continue Dev, Inc. from 2023 onward. Cursor acquired the company in June 2026, and Continue is no longer an actively maintained product — this review covers its full history, what it did, why it shut down, and what to use in its place. Update: on December 16, 2026 Cline announced that it [is joining Replit](https://cline.bot/announcement). New account sign-ups are closed, existing Cline credits and ClinePass can be used until January 15, 2027, and the extension stays open source under Apache 2.0.',
     metaDescription: 'Continue.dev shut down in June 2026 after Cursor acquired Continue Dev, Inc. Here is what it did, why it ended, and what to use now.',
     readTime: '9 min read',
     targetKeywords: [
@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Continue.dev alternative',
       'is Continue.dev still available',
     ],
-    leadAnswerBlock: '⚠️ **No commit to the main branch since 21 July 2026: Continue.dev is discontinued, so check the project before relying on it.** **Continue.dev was a free, open-source AI coding assistant (VS Code + JetBrains extension, plus a CLI) that Cursor acquired in June 2026, after which its maker stopped active development.** The last release shipped June 19, 2026, its hosted "Hub" service was shut down July 15, 2026, and its GitHub repository is now marked read-only — but the Apache 2.0-licensed extension code still installs and runs today.',
+    leadAnswerBlock: '⚠️ **No commit to the main branch since 21 July 2026: Continue.dev is discontinued, so check the project before relying on it.** **Continue.dev was a free, open-source AI coding assistant (VS Code + JetBrains extension, plus a CLI) that Cursor acquired in June 2026.**',
     quickAnswerTop: {
       en: {
         question: 'Is Continue.dev still available and should I install it in 2026?',
@@ -285,7 +285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Continue.dev',
     title: 'Continue.dev Review: Warum der Open-Source-Coding-Assistent eingestellt wurde',
     seoTitle: 'Continue.dev Review 2026: Was geschah & was jetzt nutzen?',
-    intro: 'Continue.dev ([continue.dev](https://continue.dev)) war ein kostenloser, quelloffener KI-Coding-Assistent für VS Code, JetBrains-IDEs und das Terminal, entwickelt von Continue Dev, Inc. ab 2023. Cursor übernahm das Unternehmen im Juni 2026, und Continue wird nicht mehr aktiv weiterentwickelt — diese Review behandelt die vollständige Geschichte, was das Tool konnte, warum es eingestellt wurde, und was als Alternative genutzt werden kann. Update: Am 16. Dezember 2026 hat Cline angekündigt, [zu Replit zu wechseln](https://cline.bot/announcement). Neue Konten können nicht mehr angelegt werden, vorhandene Cline-Guthaben und ClinePass sind bis zum 15. Januar 2027 nutzbar, und die Erweiterung bleibt Open Source unter Apache 2.0.',
+    intro: '**Woraufhin der Hersteller die aktive Weiterentwicklung einstellte.** Das letzte Release erschien am 19. Juni 2026, der gehostete „Hub"-Dienst wurde am 15. Juli 2026 abgeschaltet, und das GitHub-Repository ist mittlerweile als nur lesbar markiert — aber der unter Apache 2.0 lizenzierte Erweiterungscode lässt sich weiterhin installieren und ausführen. Continue.dev ([continue.dev](https://continue.dev)) war ein kostenloser, quelloffener KI-Coding-Assistent für VS Code, JetBrains-IDEs und das Terminal, entwickelt von Continue Dev, Inc. ab 2023. Cursor übernahm das Unternehmen im Juni 2026, und Continue wird nicht mehr aktiv weiterentwickelt — diese Review behandelt die vollständige Geschichte, was das Tool konnte, warum es eingestellt wurde, und was als Alternative genutzt werden kann. Update: Am 16. Dezember 2026 hat Cline angekündigt, [zu Replit zu wechseln](https://cline.bot/announcement). Neue Konten können nicht mehr angelegt werden, vorhandene Cline-Guthaben und ClinePass sind bis zum 15. Januar 2027 nutzbar, und die Erweiterung bleibt Open Source unter Apache 2.0.',
     metaDescription: 'Continue.dev wurde im Juni 2026 eingestellt, nachdem Cursor den Hersteller übernommen hatte. Was das Tool konnte, warum es endete und was Sie jetzt nutzen.',
     readTime: '9 Min. Lesezeit',
     targetKeywords: [
@@ -295,7 +295,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Continue.dev Alternative',
       'ist Continue.dev noch verfügbar',
     ],
-    leadAnswerBlock: '⚠️ **Seit dem 21. Juli 2026 kein Commit im main-Branch: Continue.dev ist eingestellt – prüfen Sie das Projekt, bevor Sie sich darauf verlassen.** **Continue.dev war ein kostenloser, quelloffener KI-Coding-Assistent (Erweiterung für VS Code + JetBrains, plus eine CLI), den Cursor im Juni 2026 übernahm, woraufhin der Hersteller die aktive Weiterentwicklung einstellte.** Das letzte Release erschien am 19. Juni 2026, der gehostete „Hub"-Dienst wurde am 15. Juli 2026 abgeschaltet, und das GitHub-Repository ist mittlerweile als nur lesbar markiert — aber der unter Apache 2.0 lizenzierte Erweiterungscode lässt sich weiterhin installieren und ausführen.',
+    leadAnswerBlock: '⚠️ **Seit dem 21. Juli 2026 kein Commit im main-Branch: Continue.dev ist eingestellt – prüfen Sie das Projekt, bevor Sie sich darauf verlassen.** **Continue.dev war ein kostenloser, quelloffener KI-Coding-Assistent (Erweiterung für VS Code + JetBrains, plus eine CLI), den Cursor im Juni 2026 übernahm.**',
     quickAnswerTop: {
       de: {
         question: 'Ist Continue.dev noch verfügbar, und sollte ich es 2026 installieren?',
@@ -549,7 +549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Continue.dev',
     title: 'Continue.dev Review : pourquoi l\'assistant de code open source a fermé',
     seoTitle: 'Continue.dev Review 2026 : que s\'est-il passé et par quoi le remplacer ?',
-    intro: 'Continue.dev ([continue.dev](https://continue.dev)) était un assistant de code IA gratuit et open source pour VS Code, les IDE JetBrains et le terminal, développé par Continue Dev, Inc. à partir de 2023. Cursor a racheté l\'entreprise en juin 2026, et Continue n\'est plus un produit activement maintenu — cette review couvre son histoire complète, ce qu\'il faisait, pourquoi il a fermé, et par quoi le remplacer. Mise à jour : le 16 décembre 2026, Cline a annoncé qu\'il [rejoint Replit](https://cline.bot/announcement). Les nouvelles inscriptions sont fermées, les crédits Cline et ClinePass existants restent utilisables jusqu\'au 15 janvier 2027, et l\'extension reste open source sous Apache 2.0.',
+    intro: '**Son éditeur a ensuite arrêté le développement actif.** La dernière version est sortie le 19 juin 2026, son service cloud hébergé « Hub » a fermé le 15 juillet 2026, et son dépôt GitHub est désormais marqué en lecture seule — mais le code de l\'extension, sous licence Apache 2.0, s\'installe et fonctionne toujours aujourd\'hui. Continue.dev ([continue.dev](https://continue.dev)) était un assistant de code IA gratuit et open source pour VS Code, les IDE JetBrains et le terminal, développé par Continue Dev, Inc. à partir de 2023. Cursor a racheté l\'entreprise en juin 2026, et Continue n\'est plus un produit activement maintenu — cette review couvre son histoire complète, ce qu\'il faisait, pourquoi il a fermé, et par quoi le remplacer. Mise à jour : le 16 décembre 2026, Cline a annoncé qu\'il [rejoint Replit](https://cline.bot/announcement). Les nouvelles inscriptions sont fermées, les crédits Cline et ClinePass existants restent utilisables jusqu\'au 15 janvier 2027, et l\'extension reste open source sous Apache 2.0.',
     metaDescription: 'Continue.dev a fermé en juin 2026 après son rachat par Cursor. Ce que faisait l\'outil, pourquoi il s\'est arrêté et quoi utiliser désormais à la place.',
     readTime: '9 min de lecture',
     targetKeywords: [
@@ -559,7 +559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'alternative à Continue.dev',
       'Continue.dev est-il toujours disponible',
     ],
-    leadAnswerBlock: '⚠️ **Aucun commit sur la branche principale depuis le 21 juillet 2026 : Continue.dev est abandonné, vérifiez le projet avant de vous y fier.** **Continue.dev était un assistant de code IA gratuit et open source (extension VS Code + JetBrains, plus une CLI) que Cursor a racheté en juin 2026, après quoi son éditeur a arrêté le développement actif.** La dernière version est sortie le 19 juin 2026, son service cloud hébergé « Hub » a fermé le 15 juillet 2026, et son dépôt GitHub est désormais marqué en lecture seule — mais le code de l\'extension, sous licence Apache 2.0, s\'installe et fonctionne toujours aujourd\'hui.',
+    leadAnswerBlock: '⚠️ **Aucun commit sur la branche principale depuis le 21 juillet 2026 : Continue.dev est abandonné, vérifiez le projet avant de vous y fier.** **Continue.dev était un assistant de code IA gratuit et open source (extension VS Code + JetBrains, plus une CLI) que Cursor a racheté en juin 2026.**',
     quickAnswerTop: {
       fr: {
         question: 'Continue.dev est-il encore disponible et faut-il l\'installer en 2026 ?',
@@ -813,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Continue.dev',
     title: 'Continue.devレビュー：オープンソースのコーディングアシスタントが終了した理由',
     seoTitle: 'Continue.devレビュー2026：何が起きたか・今後の代替は',
-    intro: 'Continue.dev（[continue.dev](https://continue.dev)）は、VS Code、JetBrains系IDE、ターミナル向けの無料・オープンソースAIコーディングアシスタントで、Continue Dev, Inc.が2023年から開発していました。2026年6月にCursorが同社を買収し、Continueは積極的な開発が行われなくなりました。本レビューでは、その全体像、機能、終了の経緯、そして今後の代替について解説します。更新：2026年12月16日、Clineは[Replitへの合流](https://cline.bot/announcement)を発表しました。新規アカウント登録は停止され、既存のClineクレジットとClinePassは2027年1月15日まで利用できます。拡張機能はApache 2.0のオープンソースのままです。',
+    intro: '**Continue.devは、VS Code＋JetBrains用拡張機能とCLIを備えた無料・オープンソースのAIコーディングアシスタントで、2026年6月にCursorが買収した後、開発元は積極的な開発を停止しました。** 最終リリースは2026年6月19日に公開され、ホスト型「Hub」サービスは2026年7月15日に停止、GitHubリポジトリは現在読み取り専用となっていますが、Apache 2.0ライセンスの拡張機能コードは今も導入・実行できます。Continue.dev（[continue.dev](https://continue.dev)）は、VS Code、JetBrains系IDE、ターミナル向けの無料・オープンソースAIコーディングアシスタントで、Continue Dev, Inc.が2023年から開発していました。2026年6月にCursorが同社を買収し、Continueは積極的な開発が行われなくなりました。本レビューでは、その全体像、機能、終了の経緯、そして今後の代替について解説します。更新：2026年12月16日、Clineは[Replitへの合流](https://cline.bot/announcement)を発表しました。新規アカウント登録は停止され、既存のClineクレジットとClinePassは2027年1月15日まで利用できます。拡張機能はApache 2.0のオープンソースのままです。',
     metaDescription: 'Continue.devは、CursorがContinue Dev, Inc.を買収した後、2026年6月に終了しました。何ができたのか、なぜ終了したのか、今は何を使うべきかをまとめます。',
     readTime: '9分で読める',
     targetKeywords: [
@@ -823,7 +823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Continue.dev 代替',
       'Continue.dev はまだ使えるか',
     ],
-    leadAnswerBlock: '⚠️ **2026年7月21日以降、mainブランチへのコミットはありません。Continue.devは開発終了しているため、利用する前にプロジェクトの状況を確認してください。** **Continue.devは、VS Code＋JetBrains用拡張機能とCLIを備えた無料・オープンソースのAIコーディングアシスタントで、2026年6月にCursorが買収した後、開発元は積極的な開発を停止しました。** 最終リリースは2026年6月19日に公開され、ホスト型「Hub」サービスは2026年7月15日に停止、GitHubリポジトリは現在読み取り専用となっていますが、Apache 2.0ライセンスの拡張機能コードは今も導入・実行できます。',
+    leadAnswerBlock: '⚠️ **2026年7月21日以降、mainブランチへのコミットはありません。Continue.devは開発終了しているため、利用する前にプロジェクトの状況を確認してください。**',
     quickAnswerTop: {
       ja: {
         question: 'Continue.devは今も使えますか？2026年に導入すべきですか？',
@@ -1341,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Continue.dev',
     title: 'Continue.dev Review: por qué cerró el asistente de código open source',
     seoTitle: 'Continue.dev Review 2026: qué pasó y qué usar ahora',
-    intro: 'Continue.dev ([continue.dev](https://continue.dev)) era un asistente de código con IA gratuito y de código abierto para VS Code, IDEs de JetBrains y la terminal, creado por Continue Dev, Inc. desde 2023. Cursor adquirió la empresa en junio de 2026, y Continue ya no es un producto activamente mantenido — esta review cubre su historia completa, qué hacía, por qué cerró y qué usar en su lugar. Actualización: el 16 de diciembre de 2026 Cline anunció que [se une a Replit](https://cline.bot/announcement). Ya no se admiten cuentas nuevas, los créditos de Cline y ClinePass existentes se pueden usar hasta el 15 de enero de 2027 y la extensión sigue siendo de código abierto bajo Apache 2.0.',
+    intro: '**Continue.dev era un asistente de código con IA gratuito y de código abierto (extensión para VS Code + JetBrains, más una CLI) que Cursor adquirió en junio de 2026, tras lo cual su creador dejó de desarrollarlo activamente.** La última versión salió el 19 de junio de 2026, su servicio en la nube "Hub" se cerró el 15 de julio de 2026, y su repositorio de GitHub está ahora marcado como de solo lectura — pero el código de la extensión, con licencia Apache 2.0, todavía se instala y funciona hoy. Continue.dev ([continue.dev](https://continue.dev)) era un asistente de código con IA gratuito y de código abierto para VS Code, IDEs de JetBrains y la terminal, creado por Continue Dev, Inc. desde 2023. Cursor adquirió la empresa en junio de 2026, y Continue ya no es un producto activamente mantenido — esta review cubre su historia completa, qué hacía, por qué cerró y qué usar en su lugar. Actualización: el 16 de diciembre de 2026 Cline anunció que [se une a Replit](https://cline.bot/announcement). Ya no se admiten cuentas nuevas, los créditos de Cline y ClinePass existentes se pueden usar hasta el 15 de enero de 2027 y la extensión sigue siendo de código abierto bajo Apache 2.0.',
     metaDescription: 'Continue.dev cerró en junio de 2026 después de que Cursor adquiriera Continue Dev, Inc. Qué hacía la herramienta, por qué terminó y qué usar ahora.',
     readTime: '9 min de lectura',
     targetKeywords: [
@@ -1351,7 +1351,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'alternativa a Continue.dev',
       'Continue.dev sigue disponible',
     ],
-    leadAnswerBlock: '⚠️ **Sin commits en la rama principal desde el 21 de julio de 2026: Continue.dev está descontinuado; revisa el proyecto antes de depender de él.** **Continue.dev era un asistente de código con IA gratuito y de código abierto (extensión para VS Code + JetBrains, más una CLI) que Cursor adquirió en junio de 2026, tras lo cual su creador dejó de desarrollarlo activamente.** La última versión salió el 19 de junio de 2026, su servicio en la nube "Hub" se cerró el 15 de julio de 2026, y su repositorio de GitHub está ahora marcado como de solo lectura — pero el código de la extensión, con licencia Apache 2.0, todavía se instala y funciona hoy.',
+    leadAnswerBlock: '⚠️ **Sin commits en la rama principal desde el 21 de julio de 2026: Continue.dev está descontinuado; revisa el proyecto antes de depender de él.**',
     quickAnswerTop: {
       es: {
         question: '¿Continue.dev sigue disponible y debería instalarlo en 2026?',
@@ -1605,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Continue.dev',
     title: 'Continue.dev Review: por que o assistente de código open source encerrou',
     seoTitle: 'Continue.dev Review 2026: o que aconteceu e o que usar agora',
-    intro: 'O Continue.dev ([continue.dev](https://continue.dev)) era um assistente de código de IA gratuito e de código aberto para VS Code, IDEs JetBrains e o terminal, criado pela Continue Dev, Inc. desde 2023. A Cursor adquiriu a empresa em junho de 2026, e o Continue não é mais um produto ativamente mantido — esta review cobre sua história completa, o que ele fazia, por que encerrou e o que usar no lugar. Atualização: em 16 de dezembro de 2026, a Cline anunciou que [vai integrar a Replit](https://cline.bot/announcement). Novos cadastros estão encerrados, os créditos Cline e o ClinePass existentes podem ser usados até 15 de janeiro de 2027 e a extensão continua de código aberto sob Apache 2.0.',
+    intro: '**O Continue.dev era um assistente de código de IA gratuito e de código aberto (extensão para VS Code + JetBrains, além de uma CLI) que a Cursor adquiriu em junho de 2026.** **Depois disso, seu criador parou o desenvolvimento ativo.** O último lançamento saiu em 19 de junho de 2026, seu serviço hospedado "Hub" foi desativado em 15 de julho de 2026, e seu repositório no GitHub agora está marcado como somente leitura — mas o código da extensão, sob licença Apache 2.0, ainda pode ser instalado e executado hoje. O Continue.dev ([continue.dev](https://continue.dev)) era um assistente de código de IA gratuito e de código aberto para VS Code, IDEs JetBrains e o terminal, criado pela Continue Dev, Inc. desde 2023. A Cursor adquiriu a empresa em junho de 2026, e o Continue não é mais um produto ativamente mantido — esta review cobre sua história completa, o que ele fazia, por que encerrou e o que usar no lugar. Atualização: em 16 de dezembro de 2026, a Cline anunciou que [vai integrar a Replit](https://cline.bot/announcement). Novos cadastros estão encerrados, os créditos Cline e o ClinePass existentes podem ser usados até 15 de janeiro de 2027 e a extensão continua de código aberto sob Apache 2.0.',
     metaDescription: 'O Continue.dev encerrou em junho de 2026, após a Cursor adquirir a Continue Dev, Inc. Veja o que a ferramenta fazia, por que terminou e o que usar agora.',
     readTime: '9 min de leitura',
     targetKeywords: [
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'alternativa ao Continue.dev',
       'Continue.dev ainda está disponível',
     ],
-    leadAnswerBlock: '⚠️ **Sem commits na branch principal desde 21 de julho de 2026: o Continue.dev foi descontinuado; verifique o projeto antes de depender dele.** **O Continue.dev era um assistente de código de IA gratuito e de código aberto (extensão para VS Code + JetBrains, além de uma CLI) que a Cursor adquiriu em junho de 2026, após o que seu criador parou o desenvolvimento ativo.** O último lançamento saiu em 19 de junho de 2026, seu serviço hospedado "Hub" foi desativado em 15 de julho de 2026, e seu repositório no GitHub agora está marcado como somente leitura — mas o código da extensão, sob licença Apache 2.0, ainda pode ser instalado e executado hoje.',
+    leadAnswerBlock: '⚠️ **Sem commits na branch principal desde 21 de julho de 2026: o Continue.dev foi descontinuado; verifique o projeto antes de depender dele.** **O Continue.dev era um assistente de código com IA.**',
     quickAnswerTop: {
       pt: {
         question: 'O Continue.dev ainda está disponível e devo instalá-lo em 2026?',
@@ -1653,8 +1653,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'O Continue.dev permitia conectar seu próprio modelo de IA (Claude, GPT-4o, ou um modelo local via Ollama) ao seu editor de código para autocompletar, chat e edição em várias etapas, de graça, sem assinatura. A Cursor comprou a empresa que o criou em meados de 2026, e agora ninguém está construindo ativamente novos recursos — mas a extensão gratuita e seu código continuam on-line caso você queira instalá-los e usá-los por conta própria.' },
         ],
         items: [
-          'O Continue.dev ([continue.dev](https://continue.dev)) foi lançado em 2023 como uma alternativa open source ao GitHub Copilot',
           'Fundado por Ty Dunn (CEO) e Nate Sesti (CTO) através da turma de verão de 2023 (Summer 2023) da Y Combinator',
+          'O Continue.dev ([continue.dev](https://continue.dev)) foi lançado em 2023 como uma alternativa open source ao GitHub Copilot',
           'Extensão gratuita sob Apache 2.0 com sua própria chave de API; o Hub hospedado também tinha planos pagos Team e Enterprise',
           'A Cursor adquiriu a Continue em junho de 2026; a última versão estável (v2.0.0 para VS Code) saiu em 19 de junho de 2026',
           'O serviço de nuvem hospedado "Hub" para compartilhar assistentes personalizados foi desativado após um prazo de exportação de dados em 15 de julho de 2026',
@@ -1869,7 +1869,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Continue.dev',
     title: 'مراجعة Continue.dev: لماذا توقف مساعد البرمجة مفتوح المصدر',
     seoTitle: 'مراجعة Continue.dev 2026: ماذا حدث وماذا نستخدم الآن',
-    intro: 'كان Continue.dev ([continue.dev](https://continue.dev)) مساعد برمجة مجاني ومفتوح المصدر يعمل بالذكاء الاصطناعي لـ VS Code وبيئات JetBrains والطرفية (terminal)، طورته شركة Continue Dev, Inc. منذ عام 2023. استحوذت Cursor على الشركة في يونيو 2026، ولم يعد Continue منتجًا يُطوَّر بنشاط — تستعرض هذه المراجعة تاريخه الكامل، وما كان يفعله، وسبب توقفه، وما يمكن استخدامه بدلاً منه. تحديث: في 16 ديسمبر 2026 أعلنت Cline أنها [تنضم إلى Replit](https://cline.bot/announcement). أُغلق التسجيل للحسابات الجديدة، ويمكن استخدام أرصدة Cline وClinePass الحالية حتى 15 يناير 2027، وتبقى الإضافة مفتوحة المصدر بترخيص Apache 2.0.',
+    intro: '**وبعدها توقفت الشركة المنتجة له عن التطوير النشط.** صدر آخر إصدار في 19 يونيو 2026، وتم إيقاف خدمة "Hub" المستضافة في 15 يوليو 2026، وأصبح مستودع GitHub الخاص به الآن معلَّمًا للقراءة فقط — لكن كود الإضافة المرخّص بموجب Apache 2.0 لا يزال يُثبَّت ويعمل حتى اليوم. كان Continue.dev ([continue.dev](https://continue.dev)) مساعد برمجة مجاني ومفتوح المصدر يعمل بالذكاء الاصطناعي لـ VS Code وبيئات JetBrains والطرفية (terminal)، طورته شركة Continue Dev, Inc. منذ عام 2023. استحوذت Cursor على الشركة في يونيو 2026، ولم يعد Continue منتجًا يُطوَّر بنشاط — تستعرض هذه المراجعة تاريخه الكامل، وما كان يفعله، وسبب توقفه، وما يمكن استخدامه بدلاً منه. تحديث: في 16 ديسمبر 2026 أعلنت Cline أنها [تنضم إلى Replit](https://cline.bot/announcement). أُغلق التسجيل للحسابات الجديدة، ويمكن استخدام أرصدة Cline وClinePass الحالية حتى 15 يناير 2027، وتبقى الإضافة مفتوحة المصدر بترخيص Apache 2.0.',
     metaDescription: 'توقف Continue.dev في يونيو 2026 بعد استحواذ Cursor على شركة Continue Dev, Inc. إليك ما كانت تفعله الأداة، ولماذا انتهت، وما الذي يمكن استخدامه الآن.',
     readTime: '9 دقائق للقراءة',
     targetKeywords: [
@@ -1879,7 +1879,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'بديل Continue.dev',
       'هل Continue.dev لا يزال متاحًا',
     ],
-    leadAnswerBlock: '⚠️ **لا يوجد أي commit على الفرع الرئيسي منذ 21 يوليو 2026: توقف تطوير Continue.dev، فتحقق من المشروع قبل الاعتماد عليه.** **كان Continue.dev مساعد برمجة مجاني ومفتوح المصدر يعمل بالذكاء الاصطناعي (إضافة لـ VS Code + JetBrains، إضافة إلى واجهة سطر أوامر CLI)، استحوذت عليه Cursor في يونيو 2026، وبعدها توقفت الشركة المنتجة له عن التطوير النشط.** صدر آخر إصدار في 19 يونيو 2026، وتم إيقاف خدمة "Hub" المستضافة في 15 يوليو 2026، وأصبح مستودع GitHub الخاص به الآن معلَّمًا للقراءة فقط — لكن كود الإضافة المرخّص بموجب Apache 2.0 لا يزال يُثبَّت ويعمل حتى اليوم.',
+    leadAnswerBlock: '⚠️ **لا يوجد أي commit على الفرع الرئيسي منذ 21 يوليو 2026: توقف تطوير Continue.dev، فتحقق من المشروع قبل الاعتماد عليه.** **كان Continue.dev مساعد برمجة مجاني ومفتوح المصدر يعمل بالذكاء الاصطناعي (إضافة لـ VS Code + JetBrains، إضافة إلى واجهة سطر أوامر CLI)، استحوذت عليه Cursor في يونيو 2026.**',
     quickAnswerTop: {
       ar: {
         question: 'هل Continue.dev لا يزال متاحًا، وهل يجب تثبيته في 2026؟',
@@ -2133,7 +2133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Continue.dev',
     title: 'Continue.dev 리뷰: 오픈소스 코딩 어시스턴트가 종료된 이유',
     seoTitle: 'Continue.dev 리뷰 2026: 무슨 일이 있었고 지금은 무엇을 써야 하나',
-    intro: 'Continue.dev([continue.dev](https://continue.dev))는 VS Code, JetBrains 계열 IDE, 터미널용 무료 오픈소스 AI 코딩 어시스턴트로, Continue Dev, Inc.가 2023년부터 개발했습니다. 2026년 6월 Cursor가 이 회사를 인수했고, Continue는 더 이상 적극적으로 유지보수되는 제품이 아닙니다 — 본 리뷰는 이 제품의 전체 역사, 실제 기능, 종료 배경, 그리고 대체 수단을 다룹니다. 업데이트: 2026년 12월 16일 Cline은 [Replit에 합류한다](https://cline.bot/announcement)고 발표했습니다. 신규 계정 가입은 중단되었고 기존 Cline 크레딧과 ClinePass는 2027년 1월 15일까지 사용할 수 있으며, 확장 프로그램은 Apache 2.0 오픈소스로 유지됩니다.',
+    intro: '마지막 릴리스는 2026년 6월 19일에 출시되었고, 호스팅형 "Hub" 서비스는 2026년 7월 15일에 종료되었으며, GitHub 저장소는 현재 읽기 전용으로 표시되어 있습니다 — 하지만 Apache 2.0 라이선스로 배포된 확장 프로그램 코드는 오늘날에도 여전히 설치하고 실행할 수 있습니다. Continue.dev([continue.dev](https://continue.dev))는 VS Code, JetBrains 계열 IDE, 터미널용 무료 오픈소스 AI 코딩 어시스턴트로, Continue Dev, Inc.가 2023년부터 개발했습니다. 2026년 6월 Cursor가 이 회사를 인수했고, Continue는 더 이상 적극적으로 유지보수되는 제품이 아닙니다 — 본 리뷰는 이 제품의 전체 역사, 실제 기능, 종료 배경, 그리고 대체 수단을 다룹니다. 업데이트: 2026년 12월 16일 Cline은 [Replit에 합류한다](https://cline.bot/announcement)고 발표했습니다. 신규 계정 가입은 중단되었고 기존 Cline 크레딧과 ClinePass는 2027년 1월 15일까지 사용할 수 있으며, 확장 프로그램은 Apache 2.0 오픈소스로 유지됩니다.',
     metaDescription: 'Cursor가 Continue Dev, Inc.를 인수한 뒤 Continue.dev는 2026년 6월 종료되었습니다. 이 도구가 무엇을 했고 왜 끝났는지, 지금은 무엇을 쓰면 되는지 정리했습니다.',
     readTime: '9분 읽기',
     targetKeywords: [
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Continue.dev 대안',
       'Continue.dev 아직 사용 가능',
     ],
-    leadAnswerBlock: '⚠️ **2026년 7월 21일 이후 main 브랜치에 커밋이 없습니다. Continue.dev는 개발이 중단되었으니 의존하기 전에 프로젝트 상태를 확인하세요.** **Continue.dev는 무료 오픈소스 AI 코딩 어시스턴트(VS Code + JetBrains 확장 프로그램, 그리고 CLI)였으며, 2026년 6월 Cursor가 이를 인수한 뒤 개발사는 적극적인 개발을 중단했습니다.** 마지막 릴리스는 2026년 6월 19일에 출시되었고, 호스팅형 "Hub" 서비스는 2026년 7월 15일에 종료되었으며, GitHub 저장소는 현재 읽기 전용으로 표시되어 있습니다 — 하지만 Apache 2.0 라이선스로 배포된 확장 프로그램 코드는 오늘날에도 여전히 설치하고 실행할 수 있습니다.',
+    leadAnswerBlock: '⚠️ **2026년 7월 21일 이후 main 브랜치에 커밋이 없습니다. Continue.dev는 개발이 중단되었으니 의존하기 전에 프로젝트 상태를 확인하세요.** **Continue.dev는 무료 오픈소스 AI 코딩 어시스턴트(VS Code + JetBrains 확장 프로그램, 그리고 CLI)였으며, 2026년 6월 Cursor가 이를 인수한 뒤 개발사는 적극적인 개발을 중단했습니다.**',
     quickAnswerTop: {
       ko: {
         question: 'Continue.dev는 아직 사용 가능한가요? 2026년에 설치해도 될까요?',

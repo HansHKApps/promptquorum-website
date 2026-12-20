@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover',
     seoTitle: 'Local AI on iPhone 2026: What Works, What Does Not',
     intro:
-      'A recent iPhone can run a useful language model offline once the model is downloaded, but only small ones: about 1-4 billion parameters on 6-8 GB of RAM. This guide maps what local AI on iPhone can do, what is partly possible and what is not possible at all, explains Apple Intelligence, the Foundation Models framework and App Store rules, and links the iPhone apps we cover in the PromptQuorum directory to the job they fit. App facts come from PromptQuorum\'s reviews, which are based on public sources unless a review says it was hands-on tested; this guide did not re-test any app.',
+      'Apple Intelligence adds a built-in model on iPhone 15 Pro and newer, and there is no Ollama or Docker server on the iPhone. A recent iPhone can run a useful language model offline once the model is downloaded, but only small ones: about 1-4 billion parameters on 6-8 GB of RAM. This guide maps what local AI on iPhone can do, what is partly possible and what is not possible at all, explains Apple Intelligence, the Foundation Models framework and App Store rules, and links the iPhone apps we cover in the PromptQuorum directory to the job they fit. App facts come from PromptQuorum\'s reviews, which are based on public sources unless a review says it was hands-on tested; this guide did not re-test any app.',
     metaDescription:
       'What local AI on iPhone can and cannot do in 2026: chip and RAM limits, Apple Intelligence, App Store rules, and the iPhone apps we cover by use case.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-en.webp',
@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'what can local ai do on iphone',
     ],
     leadAnswerBlock:
-      '**A recent iPhone can run a small language model (about 1-4 billion parameters on 6-8 GB of RAM) offline after a one-time download, covering chat, summaries, translation, dictation, document Q&A and small image tasks; it cannot run 30B+ models, replace Siri, or run background agents.** Apple Intelligence adds a built-in model on iPhone 15 Pro and newer, and there is no Ollama or Docker server on the iPhone.',
+      '**A recent iPhone can run a small language model (about 1-4 billion parameters on 6-8 GB of RAM) offline after a one-time download, covering chat, summaries, translation, dictation, document Q&A and small image tasks; it cannot run 30B+ models, replace Siri, or run background agents.**',
     quickAnswerTop: {
       en: {
         question: 'What can local AI do on an iPhone?',
@@ -222,6 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Start small:** install one app, download one 1-2 GB model on Wi-Fi, switch to Airplane Mode and ask a question. If that works, you have verified the whole offline path in under 15 minutes.',
           '**A recent iPhone can run a useful language model with no connection once the model is downloaded.** The realistic ceiling is a 1B-4B parameter model on 6-8 GB of RAM; 7B-8B models in low-bit form only fit on the 12 GB iPhones and stay slow. Expect good drafting, summaries, translation and Q&A, and weaker reasoning, code and world knowledge than ChatGPT-class cloud models.',
           '**RAM, not the chip name, sets the model size.** Apple does not publish iPhone RAM; the figures in this guide are widely reported specs. A 4 GB iPhone is below the practical floor, 6 GB means 1-2B models, 8 GB means 3-4B, 12 GB adds headroom.',
           '**Apple Intelligence and the Foundation Models framework are a second, separate route.** Apple\'s own on-device model is already on the phone (iPhone 15 Pro and newer), needs no download and can be used by third-party apps. It is not a general chat app on its own, and language and region limits apply.',
@@ -229,7 +230,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Most of what the owner of an iPhone wants has a reviewed app in our directory:** chat, camera questions, dictation and transcription, document chat, translation, image generation, photo search, notes, health questions, roleplay, smart-home control and remote access to a home server. This guide links most iPhone apps in our directory to the capability they fit.',
           '**Several things are not possible or only partly possible:** 30B+ models, frontier-quality reasoning, always-on background agents, replacing Siri with your own model, fine-tuning on the phone, and a guarantee of privacy from an App Store label alone.',
           '**"Zero telemetry" needs checking, not trusting.** Several apps that say they keep chat on the device still send crash reports, usage events or optional web requests; the privacy chapter shows how to verify with Airplane Mode and the App Privacy Report.',
-          '**Start small:** install one app, download one 1-2 GB model on Wi-Fi, switch to Airplane Mode and ask a question. If that works, you have verified the whole offline path in under 15 minutes.',
         ],
       },
       startHere: {
@@ -1396,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Lokale KI auf dem iPhone 2026: Was möglich ist, was nicht und welche iPhone-Apps wir behandeln',
     seoTitle: 'Lokale KI auf dem iPhone 2026: Was geht, was nicht',
     intro:
-      'Ein aktuelles iPhone kann ein nützliches Sprachmodell offline ausführen, sobald das Modell heruntergeladen ist, aber nur kleine Modelle: etwa 1–4 Milliarden Parameter bei 6–8 GB RAM. Dieser Leitfaden zeigt, was lokale KI auf dem iPhone leisten kann, was nur teilweise möglich ist und was gar nicht geht, erklärt Apple Intelligence, das Foundation-Models-Framework und die App-Store-Regeln und ordnet die iPhone-Apps, die wir im PromptQuorum-Verzeichnis behandeln, der Aufgabe zu, für die sie passen. Die App-Angaben stammen aus den Reviews von PromptQuorum, die auf öffentlichen Quellen beruhen, sofern ein Review nicht angibt, praktisch getestet worden zu sein; dieser Leitfaden hat keine App erneut getestet.',
+      '**Es kann keine Modelle ab 30B ausführen, Siri nicht ersetzen und keine Hintergrund-Agenten betreiben.** Apple Intelligence bringt ab dem iPhone 15 Pro ein eingebautes Modell mit, und auf dem iPhone gibt es keinen Ollama- oder Docker-Server. Ein aktuelles iPhone kann ein nützliches Sprachmodell offline ausführen, sobald das Modell heruntergeladen ist, aber nur kleine Modelle: etwa 1–4 Milliarden Parameter bei 6–8 GB RAM. Dieser Leitfaden zeigt, was lokale KI auf dem iPhone leisten kann, was nur teilweise möglich ist und was gar nicht geht, erklärt Apple Intelligence, das Foundation-Models-Framework und die App-Store-Regeln und ordnet die iPhone-Apps, die wir im PromptQuorum-Verzeichnis behandeln, der Aufgabe zu, für die sie passen. Die App-Angaben stammen aus den Reviews von PromptQuorum, die auf öffentlichen Quellen beruhen, sofern ein Review nicht angibt, praktisch getestet worden zu sein; dieser Leitfaden hat keine App erneut getestet.',
     metaDescription:
       'Was lokale KI auf dem iPhone 2026 kann und was nicht: Chip- und RAM-Grenzen, Apple Intelligence, App-Store-Regeln und iPhone-Apps nach Einsatzzweck.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-de.webp',
@@ -1434,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'was kann lokale ki auf dem iphone',
     ],
     leadAnswerBlock:
-      '**Ein aktuelles iPhone kann nach einem einmaligen Download ein kleines Sprachmodell (etwa 1–4 Milliarden Parameter bei 6–8 GB RAM) offline ausführen und deckt Chat, Zusammenfassungen, Übersetzung, Diktat, Fragen zu Dokumenten und kleine Bildaufgaben ab; es kann keine Modelle ab 30B ausführen, Siri nicht ersetzen und keine Hintergrund-Agenten betreiben.** Apple Intelligence bringt ab dem iPhone 15 Pro ein eingebautes Modell mit, und auf dem iPhone gibt es keinen Ollama- oder Docker-Server.',
+      '**Ein aktuelles iPhone kann nach einem einmaligen Download ein kleines Sprachmodell (etwa 1–4 Milliarden Parameter bei 6–8 GB RAM) offline ausführen und deckt Chat, Zusammenfassungen, Übersetzung, Diktat, Fragen zu Dokumenten und kleine Bildaufgaben ab.**',
     quickAnswerTop: {
       de: {
         question: 'Was kann lokale KI auf einem iPhone leisten?',
@@ -1602,6 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Fangen Sie klein an:** Installieren Sie eine App, laden Sie ein 1–2 GB großes Modell per WLAN herunter, schalten Sie den Flugmodus ein und stellen Sie eine Frage. Wenn das klappt, haben Sie den gesamten Offline-Weg in weniger als 15 Minuten überprüft.',
           '**Ein aktuelles iPhone kann ein nützliches Sprachmodell ohne Verbindung ausführen, sobald das Modell heruntergeladen ist.** Die realistische Obergrenze ist ein Modell mit 1B–4B Parametern bei 6–8 GB RAM; Modelle mit 7B–8B in Low-Bit-Form passen nur auf die iPhones mit 12 GB und bleiben langsam. Zu erwarten sind gute Entwürfe, Zusammenfassungen, Übersetzungen und Antworten auf Fragen, aber schwächeres Schlussfolgern, schwächerer Code und weniger Weltwissen als bei Cloud-Modellen der ChatGPT-Klasse.',
           '**Der RAM, nicht der Chipname, bestimmt die Modellgröße.** Apple veröffentlicht den iPhone-RAM nicht; die Angaben in diesem Leitfaden sind weithin berichtete Spezifikationen. Ein iPhone mit 4 GB liegt unter der praktischen Untergrenze, 6 GB bedeuten Modelle mit 1–2B, 8 GB bedeuten 3–4B, 12 GB bringen zusätzlichen Spielraum.',
           '**Apple Intelligence und das Foundation-Models-Framework sind ein zweiter, getrennter Weg.** Apples eigenes On-Device-Modell ist bereits auf dem Telefon (ab iPhone 15 Pro), braucht keinen Download und kann von Drittanbieter-Apps genutzt werden. Es ist allein keine allgemeine Chat-App, und es gelten Sprach- und Regionsgrenzen.',
@@ -1609,7 +1610,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Für das meiste, was iPhone-Besitzer wollen, gibt es in unserem Verzeichnis eine geprüfte App:** Chat, Fragen zur Kamera, Diktat und Transkription, Dokumenten-Chat, Übersetzung, Bilderzeugung, Fotosuche, Notizen, Gesundheitsfragen, Rollenspiel, Smart-Home-Steuerung und Fernzugriff auf einen Heimserver. Dieser Leitfaden verlinkt die meisten iPhone-Apps unseres Verzeichnisses mit der Fähigkeit, zu der sie passen.',
           '**Einiges ist nicht oder nur teilweise möglich:** Modelle ab 30B, Schlussfolgern in Frontier-Qualität, dauerhaft aktive Hintergrund-Agenten, Siri durch ein eigenes Modell zu ersetzen, Fine-Tuning auf dem Telefon und eine Datenschutzgarantie allein durch ein App-Store-Label.',
           '**„Zero Telemetry“ muss man prüfen, nicht glauben.** Mehrere Apps, die angeben, den Chat auf dem Gerät zu halten, senden dennoch Absturzberichte, Nutzungsereignisse oder optionale Webanfragen; das Datenschutzkapitel zeigt, wie Sie das mit dem Flugmodus und dem App-Datenschutzbericht überprüfen.',
-          '**Fangen Sie klein an:** Installieren Sie eine App, laden Sie ein 1–2 GB großes Modell per WLAN herunter, schalten Sie den Flugmodus ein und stellen Sie eine Frage. Wenn das klappt, haben Sie den gesamten Offline-Weg in weniger als 15 Minuten überprüft.',
         ],
       },
       startHere: {
@@ -2776,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'IA locale sur iPhone en 2026 : ce qui est possible, ce qui ne l\'est pas, et les applications iPhone que nous couvrons',
     seoTitle: 'IA locale sur iPhone en 2026 : possibilités et limites',
     intro:
-      'Un iPhone récent peut exécuter un modèle de langage utile hors ligne une fois le modèle téléchargé, mais seulement des modèles de petite taille : environ 1 à 4 milliards de paramètres avec 6 à 8 GB de RAM. Ce guide décrit ce que l\'IA locale sur iPhone peut faire, ce qui n\'est possible qu\'en partie et ce qui est tout simplement impossible, explique Apple Intelligence, le framework Foundation Models et les règles de l\'App Store, et associe les applications iPhone que nous couvrons dans le répertoire PromptQuorum à l\'usage qui leur correspond. Les informations sur les applications proviennent des analyses de PromptQuorum, fondées sur des sources publiques sauf mention contraire d\'un test pratique dans l\'article concerné ; ce guide n\'a re-testé aucune application.',
+      '**Il ne peut ni exécuter des modèles de 30B et plus, ni remplacer Siri, ni faire tourner des agents en arrière-plan.** Apple Intelligence ajoute un modèle intégré sur l\'iPhone 15 Pro et les modèles plus récents, et il n\'existe ni serveur Ollama ni Docker sur l\'iPhone. Un iPhone récent peut exécuter un modèle de langage utile hors ligne une fois le modèle téléchargé, mais seulement des modèles de petite taille : environ 1 à 4 milliards de paramètres avec 6 à 8 GB de RAM. Ce guide décrit ce que l\'IA locale sur iPhone peut faire, ce qui n\'est possible qu\'en partie et ce qui est tout simplement impossible, explique Apple Intelligence, le framework Foundation Models et les règles de l\'App Store, et associe les applications iPhone que nous couvrons dans le répertoire PromptQuorum à l\'usage qui leur correspond. Les informations sur les applications proviennent des analyses de PromptQuorum, fondées sur des sources publiques sauf mention contraire d\'un test pratique dans l\'article concerné ; ce guide n\'a re-testé aucune application.',
     metaDescription:
       'Ce que l\'IA locale sur iPhone peut et ne peut pas faire en 2026 : limites de puce et de RAM, Apple Intelligence, règles App Store et apps par usage.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-fr.webp',
@@ -2814,7 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'what can local ai do on iphone',
     ],
     leadAnswerBlock:
-      '**Un iPhone récent peut exécuter hors ligne un petit modèle de langage (environ 1 à 4 milliards de paramètres avec 6 à 8 GB de RAM) après un téléchargement unique : conversation, résumés, traduction, dictée, questions sur des documents et petites tâches d\'image ; il ne peut ni exécuter des modèles de 30B et plus, ni remplacer Siri, ni faire tourner des agents en arrière-plan.** Apple Intelligence ajoute un modèle intégré sur l\'iPhone 15 Pro et les modèles plus récents, et il n\'existe ni serveur Ollama ni Docker sur l\'iPhone.',
+      '**Un iPhone récent peut exécuter hors ligne un petit modèle de langage (environ 1 à 4 milliards de paramètres avec 6 à 8 GB de RAM) après un téléchargement unique : conversation, résumés, traduction, dictée, questions sur des documents et petites tâches d\'image.**',
     quickAnswerTop: {
       fr: {
         question: 'Que peut faire l\'IA locale sur un iPhone ?',
@@ -2982,6 +2982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Commencez petit :** installez une application, téléchargez un modèle de 1 à 2 GB en Wi-Fi, passez en mode Avion et posez une question. Si cela fonctionne, vous avez vérifié tout le parcours hors ligne en moins de 15 minutes.',
           '**Un iPhone récent peut exécuter un modèle de langage utile sans connexion, une fois le modèle téléchargé.** Le plafond réaliste est un modèle de 1B à 4B de paramètres avec 6 à 8 GB de RAM ; les modèles de 7B-8B en basse précision ne tiennent que sur les iPhone de 12 GB et restent lents. Attendez-vous à de bons résultats pour la rédaction, les résumés, la traduction et les questions-réponses, et à un raisonnement, un code et des connaissances du monde plus faibles qu\'avec les modèles cloud de type ChatGPT.',
           '**La RAM, et non le nom de la puce, détermine la taille du modèle.** Apple ne publie pas la RAM des iPhone ; les chiffres de ce guide sont des caractéristiques largement rapportées. Un iPhone de 4 GB est en dessous du seuil pratique, 6 GB permettent des modèles de 1-2B, 8 GB des modèles de 3-4B, 12 GB offrent une marge supplémentaire.',
           '**Apple Intelligence et le framework Foundation Models forment une seconde voie, distincte.** Le modèle embarqué d\'Apple est déjà sur le téléphone (iPhone 15 Pro et plus récents), ne demande aucun téléchargement et peut être utilisé par des applications tierces. Ce n\'est pas une application de conversation générale à lui seul, et des limites de langue et de région s\'appliquent.',
@@ -2989,7 +2990,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La plupart des besoins d\'un propriétaire d\'iPhone ont une application analysée dans notre répertoire :** conversation, questions sur l\'appareil photo, dictée et transcription, dialogue avec des documents, traduction, génération d\'images, recherche de photos, notes, questions de santé, jeu de rôle, contrôle de la maison connectée et accès distant à un serveur domestique. Ce guide associe la plupart des applications iPhone de notre répertoire à la capacité qui leur correspond.',
           '**Plusieurs choses sont impossibles ou seulement partiellement possibles :** les modèles de 30B et plus, le raisonnement de qualité « frontière », les agents permanents en arrière-plan, le remplacement de Siri par votre propre modèle, l\'affinage (fine-tuning) sur le téléphone, et une garantie de confidentialité fondée sur la seule étiquette de l\'App Store.',
           '**« Zéro télémétrie » se vérifie, il ne se croit pas sur parole.** Plusieurs applications qui affirment garder la conversation sur l\'appareil envoient tout de même des rapports de plantage, des événements d\'usage ou des requêtes web optionnelles ; le chapitre sur la confidentialité montre comment vérifier avec le mode Avion et le Rapport de confidentialité des apps.',
-          '**Commencez petit :** installez une application, téléchargez un modèle de 1 à 2 GB en Wi-Fi, passez en mode Avion et posez une question. Si cela fonctionne, vous avez vérifié tout le parcours hors ligne en moins de 15 minutes.',
         ],
       },
       startHere: {
@@ -4156,7 +4156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026年のiPhoneローカルAI：できること、できないこと、当サイトが扱うiPhoneアプリ',
     seoTitle: 'iPhoneのローカルAI 2026年：できること・できないこと',
     intro:
-      '最近のiPhoneは、モデルをダウンロードしておけばオフラインで実用的な言語モデルを動かせますが、動くのは小型のものだけです。RAM 6〜8 GBで、パラメータ数は約1〜4Bが目安です。このガイドでは、iPhoneのローカルAIでできること、一部だけできること、まったくできないことを整理し、Apple Intelligence、Foundation Modelsフレームワーク、App Storeの規則を解説します。さらに、PromptQuorumディレクトリで当サイトが扱うiPhoneアプリを、向いている用途ごとに紹介します。アプリに関する事実はPromptQuorumのレビューに基づいており、レビューが実機テストを行ったと明記している場合を除き、公開情報が出典です。このガイドではどのアプリも再テストしていません。',
+      '**一方で、30B以上のモデルの実行、Siriの置き換え、バックグラウンドでのエージェント常駐はできません。 Apple Intelligenceは、iPhone 15 Pro以降に内蔵モデルを追加します。iPhoneにはOllamaやDockerのサーバーはありません。最近のiPhoneは、モデルをダウンロードしておけばオフラインで実用的な言語モデルを動かせますが、動くのは小型のものだけです。RAM 6〜8 GBで、パラメータ数は約1〜4Bが目安です。このガイドでは、iPhoneのローカルAIでできること、一部だけできること、まったくできないことを整理し、Apple Intelligence、Foundation Modelsフレームワーク、App Storeの規則を解説します。さらに、PromptQuorumディレクトリで当サイトが扱うiPhoneアプリを、向いている用途ごとに紹介します。アプリに関する事実はPromptQuorumのレビューに基づいており、レビューが実機テストを行ったと明記している場合を除き、公開情報が出典です。このガイドではどのアプリも再テストしていません。',
     metaDescription:
       'iPhoneのローカルAIでできること・できないことを2026年版で解説。チップとRAMの限界、Apple Intelligence、App Storeの規則、用途別のiPhoneアプリを紹介します。',
     heroImage: '/images/local-ai-on-iphone-guide-hero-ja.webp',
@@ -4194,7 +4194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'what can local ai do on iphone',
     ],
     leadAnswerBlock:
-      '**最近のiPhoneは、一度ダウンロードすれば小型の言語モデル（RAM 6〜8 GBでパラメータ数約1〜4B）をオフラインで動かせ、チャット、要約、翻訳、音声入力、ドキュメントへの質問、小さな画像タスクをこなせます。一方で、30B以上のモデルの実行、Siriの置き換え、バックグラウンドでのエージェント常駐はできません。** Apple Intelligenceは、iPhone 15 Pro以降に内蔵モデルを追加します。iPhoneにはOllamaやDockerのサーバーはありません。',
+      '**最近のiPhoneは、一度ダウンロードすれば小型の言語モデル（RAM 6〜8 GBでパラメータ数約1〜4B）をオフラインで動かせ、チャット、要約、翻訳、音声入力、ドキュメントへの質問、小さな画像タスクをこなせます。**',
     quickAnswerTop: {
       ja: {
         question: 'iPhoneのローカルAIでは何ができますか？',
@@ -6474,7 +6474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'IA local en iPhone en 2026: qué es posible, qué no y las apps de iPhone que cubrimos',
     seoTitle: 'IA local en iPhone 2026: qué funciona y qué no funciona',
     intro:
-      'Un iPhone reciente puede ejecutar un modelo de lenguaje útil sin conexión una vez descargado el modelo, pero solo modelos pequeños: de 1 a 4 mil millones de parámetros con 6-8 GB de RAM. Esta guía recoge qué puede hacer la IA local en iPhone, qué es posible solo en parte y qué no es posible, explica Apple Intelligence, el framework Foundation Models y las reglas de la App Store, y enlaza las apps de iPhone que cubrimos en el directorio de PromptQuorum con la tarea para la que sirven. Los datos de las apps proceden de las reseñas de PromptQuorum, basadas en fuentes públicas salvo que una reseña indique que se probó en la práctica; esta guía no volvió a probar ninguna app.',
+      '**No puede ejecutar modelos de 30B o más, sustituir a Siri ni ejecutar agentes en segundo plano.** Apple Intelligence añade un modelo integrado en el iPhone 15 Pro y posteriores, y en el iPhone no hay un servidor Ollama ni Docker. Un iPhone reciente puede ejecutar un modelo de lenguaje útil sin conexión una vez descargado el modelo, pero solo modelos pequeños: de 1 a 4 mil millones de parámetros con 6-8 GB de RAM. Esta guía recoge qué puede hacer la IA local en iPhone, qué es posible solo en parte y qué no es posible, explica Apple Intelligence, el framework Foundation Models y las reglas de la App Store, y enlaza las apps de iPhone que cubrimos en el directorio de PromptQuorum con la tarea para la que sirven. Los datos de las apps proceden de las reseñas de PromptQuorum, basadas en fuentes públicas salvo que una reseña indique que se probó en la práctica; esta guía no volvió a probar ninguna app.',
     metaDescription:
       'Qué puede y qué no puede hacer la IA local en iPhone en 2026: límites de chip y RAM, Apple Intelligence, reglas de la App Store y apps según el uso.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-es.webp',
@@ -6512,7 +6512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'what can local ai do on iphone',
     ],
     leadAnswerBlock:
-      '**Un iPhone reciente puede ejecutar un modelo de lenguaje pequeño (de 1 a 4 mil millones de parámetros con 6-8 GB de RAM) sin conexión tras una única descarga, y cubre chat, resúmenes, traducción, dictado, preguntas sobre documentos y tareas de imagen pequeñas; no puede ejecutar modelos de 30B o más, sustituir a Siri ni ejecutar agentes en segundo plano.** Apple Intelligence añade un modelo integrado en el iPhone 15 Pro y posteriores, y en el iPhone no hay un servidor Ollama ni Docker.',
+      '**Un iPhone reciente puede ejecutar un modelo de lenguaje pequeño (de 1 a 4 mil millones de parámetros con 6-8 GB de RAM) sin conexión tras una única descarga, y cubre chat, resúmenes, traducción, dictado, preguntas sobre documentos y tareas de imagen pequeñas.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué puede hacer la IA local en un iPhone?',
@@ -6680,6 +6680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Empieza poco a poco:** instala una app, descarga un modelo de 1-2 GB con Wi-Fi, activa el modo avión y haz una pregunta. Si funciona, has verificado toda la ruta sin conexión en menos de 15 minutos.',
           '**Un iPhone reciente puede ejecutar un modelo de lenguaje útil sin conexión una vez descargado el modelo.** El techo realista es un modelo de 1B-4B parámetros con 6-8 GB de RAM; los modelos de 7B-8B en formato de pocos bits solo caben en los iPhone de 12 GB y siguen siendo lentos. Espera buenos borradores, resúmenes, traducciones y respuestas a preguntas, y un razonamiento, un código y un conocimiento del mundo más débiles que los de los modelos en la nube de la clase de ChatGPT.',
           '**La RAM, no el nombre del chip, fija el tamaño del modelo.** Apple no publica la RAM de los iPhone; las cifras de esta guía son especificaciones ampliamente difundidas. Un iPhone de 4 GB está por debajo del mínimo práctico, 6 GB significa modelos de 1-2B, 8 GB significa 3-4B y 12 GB añade margen.',
           '**Apple Intelligence y el framework Foundation Models son una segunda vía, independiente.** El modelo propio de Apple ya está en el teléfono (iPhone 15 Pro y posteriores), no requiere descarga y pueden usarlo apps de terceros. Por sí solo no es una app de chat general, y se aplican límites de idioma y región.',
@@ -6687,7 +6688,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Gran parte de lo que quiere el propietario de un iPhone tiene una app reseñada en nuestro directorio:** chat, preguntas con la cámara, dictado y transcripción, chat con documentos, traducción, generación de imágenes, búsqueda de fotos, notas, preguntas de salud, roleplay, control del hogar inteligente y acceso remoto a un servidor doméstico. Esta guía enlaza la mayoría de las apps de iPhone de nuestro directorio con la capacidad para la que sirven.',
           '**Varias cosas no son posibles o solo lo son en parte:** modelos de 30B o más, razonamiento de calidad frontier, agentes siempre activos en segundo plano, sustituir a Siri por un modelo propio, el ajuste fino (fine-tuning) en el teléfono y una garantía de privacidad basada solo en una etiqueta de la App Store.',
           '**"Cero telemetría" hay que comprobarlo, no darlo por bueno.** Varias apps que dicen mantener el chat en el dispositivo siguen enviando informes de fallos, eventos de uso o solicitudes web opcionales; el capítulo de privacidad muestra cómo verificarlo con el modo avión y el Informe de privacidad de apps.',
-          '**Empieza poco a poco:** instala una app, descarga un modelo de 1-2 GB con Wi-Fi, activa el modo avión y haz una pregunta. Si funciona, has verificado toda la ruta sin conexión en menos de 15 minutos.',
         ],
       },
       startHere: {
@@ -7854,7 +7854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'IA local no iPhone em 2026: o que é possível, o que não é e os apps de iPhone que cobrimos',
     seoTitle: 'IA local no iPhone 2026: o que funciona e o que não',
     intro:
-      'Um iPhone recente consegue executar um modelo de linguagem útil offline depois que o modelo é baixado, mas apenas modelos pequenos: cerca de 1-4 bilhões de parâmetros com 6-8 GB de RAM. Este guia mapeia o que a IA local no iPhone pode fazer, o que é possível só em parte e o que não é possível, explica o Apple Intelligence, o framework Foundation Models e as regras da App Store, e liga os apps de iPhone que cobrimos no diretório do PromptQuorum à tarefa em que cada um se encaixa. Os fatos sobre os apps vêm das análises do PromptQuorum, baseadas em fontes públicas, a menos que a análise diga que o app foi testado na prática; este guia não voltou a testar nenhum app.',
+      '**Ele não executa modelos de 30B+, não substitui a Siri e não roda agentes em segundo plano.** O Apple Intelligence adiciona um modelo embutido no iPhone 15 Pro e nos mais novos, e não existe servidor Ollama nem Docker no iPhone. Um iPhone recente consegue executar um modelo de linguagem útil offline depois que o modelo é baixado, mas apenas modelos pequenos: cerca de 1-4 bilhões de parâmetros com 6-8 GB de RAM. Este guia mapeia o que a IA local no iPhone pode fazer, o que é possível só em parte e o que não é possível, explica o Apple Intelligence, o framework Foundation Models e as regras da App Store, e liga os apps de iPhone que cobrimos no diretório do PromptQuorum à tarefa em que cada um se encaixa. Os fatos sobre os apps vêm das análises do PromptQuorum, baseadas em fontes públicas, a menos que a análise diga que o app foi testado na prática; este guia não voltou a testar nenhum app.',
     metaDescription:
       'O que a IA local no iPhone faz e não faz em 2026: limites de chip e RAM, Apple Intelligence, regras da App Store e os apps de iPhone por caso de uso.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-pt.webp',
@@ -7892,7 +7892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'o que a ia local faz no iphone',
     ],
     leadAnswerBlock:
-      '**Um iPhone recente consegue executar um modelo de linguagem pequeno (cerca de 1-4 bilhões de parâmetros com 6-8 GB de RAM) offline depois de um download único, cobrindo chat, resumos, tradução, ditado, perguntas sobre documentos e tarefas pequenas com imagens; ele não executa modelos de 30B+, não substitui a Siri e não roda agentes em segundo plano.** O Apple Intelligence adiciona um modelo embutido no iPhone 15 Pro e nos mais novos, e não existe servidor Ollama nem Docker no iPhone.',
+      '**Um iPhone recente consegue executar um modelo de linguagem pequeno (cerca de 1-4 bilhões de parâmetros com 6-8 GB de RAM) offline depois de um download único, cobrindo chat, resumos, tradução, ditado, perguntas sobre documentos e tarefas pequenas com imagens.**',
     quickAnswerTop: {
       pt: {
         question: 'O que a IA local pode fazer em um iPhone?',
@@ -8060,6 +8060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Comece pequeno:** instale um app, baixe um modelo de 1-2 GB no Wi-Fi, ative o Modo Avião e faça uma pergunta. Se funcionar, você verificou todo o caminho offline em menos de 15 minutos.',
           '**Um iPhone recente consegue executar um modelo de linguagem útil sem conexão depois que o modelo é baixado.** O teto realista é um modelo de 1B-4B parâmetros com 6-8 GB de RAM; modelos de 7B-8B em forma de poucos bits só cabem nos iPhones de 12 GB e continuam lentos. Espere bons rascunhos, resumos, traduções e respostas a perguntas, e raciocínio, código e conhecimento de mundo mais fracos do que nos modelos de nuvem da classe do ChatGPT.',
           '**A RAM, e não o nome do chip, define o tamanho do modelo.** A Apple não divulga a RAM dos iPhones; os números deste guia são especificações amplamente relatadas. Um iPhone de 4 GB está abaixo do piso prático, 6 GB significam modelos de 1-2B, 8 GB significam 3-4B, 12 GB dão mais folga.',
           '**O Apple Intelligence e o framework Foundation Models são um segundo caminho, separado.** O modelo próprio da Apple no dispositivo já está no celular (iPhone 15 Pro e mais novos), não exige download e pode ser usado por apps de terceiros. Ele não é um app de chat geral por si só, e valem limites de idioma e de região.',
@@ -8067,7 +8068,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A maior parte do que o dono de um iPhone quer tem um app analisado no nosso diretório:** chat, perguntas pela câmera, ditado e transcrição, chat com documentos, tradução, geração de imagens, busca de fotos, notas, perguntas sobre saúde, roleplay, controle da casa inteligente e acesso remoto a um servidor doméstico. Este guia liga a maioria dos apps de iPhone do nosso diretório à capacidade em que cada um se encaixa.',
           '**Várias coisas não são possíveis ou só são possíveis em parte:** modelos de 30B+, raciocínio de qualidade de ponta, agentes sempre ativos em segundo plano, substituir a Siri pelo seu próprio modelo, fazer fine-tuning no celular e uma garantia de privacidade apenas por um rótulo da App Store.',
           '**"Zero telemetria" precisa ser verificado, não aceito na confiança.** Vários apps que dizem manter o chat no dispositivo ainda enviam relatórios de falhas, eventos de uso ou requisições opcionais à web; o capítulo de privacidade mostra como verificar com o Modo Avião e o Relatório de Privacidade dos Apps.',
-          '**Comece pequeno:** instale um app, baixe um modelo de 1-2 GB no Wi-Fi, ative o Modo Avião e faça uma pergunta. Se funcionar, você verificou todo o caminho offline em menos de 15 minutos.',
         ],
       },
       startHere: {
@@ -9234,7 +9234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'الذكاء الاصطناعي المحلي على iPhone في 2026: ما الممكن وما غير الممكن وتطبيقات iPhone التي نغطيها',
     seoTitle: 'ذكاء اصطناعي محلي على iPhone 2026: ما يعمل وما لا يعمل',
     intro:
-      'يستطيع هاتف iPhone حديث تشغيل نموذج لغوي مفيد دون اتصال بالإنترنت بعد تنزيل النموذج، لكن النماذج الصغيرة فقط: نحو 1-4 مليارات معامل على ذاكرة RAM بسعة 6-8 غيغابايت. يوضّح هذا الدليل ما يستطيع الذكاء الاصطناعي المحلي على iPhone فعله، وما هو ممكن جزئياً، وما هو غير ممكن إطلاقاً، ويشرح Apple Intelligence وإطار Foundation Models وقواعد App Store، ويربط تطبيقات iPhone التي نغطيها في دليل PromptQuorum بالمهمة التي تناسبها. تستند معلومات التطبيقات إلى مراجعات PromptQuorum المبنية على مصادر عامة ما لم تذكر المراجعة أنها اختُبرت عملياً؛ ولم يُعِد هذا الدليل اختبار أي تطبيق.',
+      'يضيف Apple Intelligence نموذجاً مدمجاً على iPhone 15 Pro وما بعده، ولا يوجد خادم Ollama أو Docker على iPhone. يستطيع هاتف iPhone حديث تشغيل نموذج لغوي مفيد دون اتصال بالإنترنت بعد تنزيل النموذج، لكن النماذج الصغيرة فقط: نحو 1-4 مليارات معامل على ذاكرة RAM بسعة 6-8 غيغابايت. يوضّح هذا الدليل ما يستطيع الذكاء الاصطناعي المحلي على iPhone فعله، وما هو ممكن جزئياً، وما هو غير ممكن إطلاقاً، ويشرح Apple Intelligence وإطار Foundation Models وقواعد App Store، ويربط تطبيقات iPhone التي نغطيها في دليل PromptQuorum بالمهمة التي تناسبها. تستند معلومات التطبيقات إلى مراجعات PromptQuorum المبنية على مصادر عامة ما لم تذكر المراجعة أنها اختُبرت عملياً؛ ولم يُعِد هذا الدليل اختبار أي تطبيق.',
     metaDescription:
       'ما يمكن للذكاء الاصطناعي المحلي على iPhone فعله وما لا يمكنه في 2026: حدود الشريحة وRAM وApple Intelligence وقواعد App Store وتطبيقات حسب الاستخدام.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-ar.webp',
@@ -9272,7 +9272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ماذا يستطيع الذكاء الاصطناعي المحلي فعله على iPhone',
     ],
     leadAnswerBlock:
-      '**يستطيع هاتف iPhone حديث تشغيل نموذج لغوي صغير (نحو 1-4 مليارات معامل على ذاكرة RAM بسعة 6-8 غيغابايت) دون اتصال بعد تنزيل لمرة واحدة، ويغطي الدردشة والتلخيص والترجمة والإملاء والأسئلة عن المستندات ومهام الصور الصغيرة؛ ولا يستطيع تشغيل نماذج 30B فأكثر أو استبدال Siri أو تشغيل وكلاء في الخلفية.** يضيف Apple Intelligence نموذجاً مدمجاً على iPhone 15 Pro وما بعده، ولا يوجد خادم Ollama أو Docker على iPhone.',
+      '**يستطيع هاتف iPhone حديث تشغيل نموذج لغوي صغير (نحو 1-4 مليارات معامل على ذاكرة RAM بسعة 6-8 غيغابايت) دون اتصال بعد تنزيل لمرة واحدة، ويغطي الدردشة والتلخيص والترجمة والإملاء والأسئلة عن المستندات ومهام الصور الصغيرة؛ ولا يستطيع تشغيل نماذج 30B فأكثر أو استبدال Siri أو تشغيل وكلاء في الخلفية.**',
     quickAnswerTop: {
       ar: {
         question: 'ماذا يستطيع الذكاء الاصطناعي المحلي فعله على iPhone؟',
