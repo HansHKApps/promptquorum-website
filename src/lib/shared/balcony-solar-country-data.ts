@@ -383,10 +383,10 @@ export const COUNTRY_DATA: CountryEntry[] = [
     code: 'gulf-mena',
     legalStatus: 'Unregulated / nascent — no explicit permission or prohibition',
     legalStatusNote:
-      'Nascent regulation — label immature/uncertain areas as such (per original brief note for BSOL-16). UAE: no dedicated framework and no wattage carve-out at all — any grid-tied system, any size, requires utility NOC (DEWA in Dubai, ADDC/AADC in Abu Dhabi/Al Ain, SEWA in Sharjah, which is still "developing legislation"), so small plug-in units sit in a de facto restricted gray zone under the general rule, with fines up to AED 20,000 for unauthorized connection. Saudi Arabia: ECRA\'s net-metering framework sets an explicit 1kW regulatory floor — sub-1kW plug-in devices fall in a genuine gap below the regulatory net (neither permitted nor banned), while ≥1kW follows the full SEC/Shams registration process.',
-    powerLimitW: 1000,
-    powerLimitNote: 'Saudi ECRA floor is 1kW (below this, unaddressed). UAE has no wattage threshold at all — treat differently per country in article prose, do not conflate.',
-    registrationRequired: 'UAE: utility NOC (DEWA/ADDC/AADC/SEWA) before any connection, no exemption tier. Saudi: SEC via Shams platform for ≥1kW only; sub-1kW has no stated registration path either way.',
+      'Neither country has a dedicated plug-in solar rule. UAE: secondary guides report that utility approval is required before any grid connection, with no documented exemption for small plug-in units; a legal database copy of Cabinet Resolution No. 103 of 2022 lists fines of AED 3,000 to 30,000 for not following connection requirements. Saudi Arabia: the SERA Renewable Energy Regulation for Self-Consumption (November 2026) covers 1 kW to 50 MW and sets no rule either way below 1 kW.',
+    powerLimitW: null,
+    powerLimitNote: 'No plug-in limit set; the Saudi self-consumption rule starts at 1 kW',
+    registrationRequired: 'UAE: utility approval before connection (DEWA, TAQA Distribution, SEWA, EtihadWE). Saudi Arabia: 1 to 11 kW is notified to the service provider; below 1 kW not addressed by the SERA regulation.',
     certification: {
       standard: 'No Gulf-specific plug-in standard identified (no UL 3700 equivalent) in either UAE or Saudi Arabia',
       available: false,
@@ -396,12 +396,12 @@ export const COUNTRY_DATA: CountryEntry[] = [
     typicalPrice: 'UNCERTAIN — no dedicated small plug-in-kit AED/SAR pricing found in either market. General panel-only pricing: AED 2.50–4.00/watt (UAE); SAR 20,000–60,000 general residential system (Saudi). This segment does not yet appear commercially established with published Gulf-market pricing.',
     typicalPriceVerified: false,
     sourceUrls: [
+      'https://www.uqn.gov.sa/decisions-and-regulations/4002394',
+      'https://lexaidxb.com/en/legislations/uae-1573',
+      'https://www.surgepv.com/solar-compliance/uae',
       'https://www.dewa.gov.ae/en/consumer/solar-community/shams-dubai/shams-dubai-faq',
-      'https://www.dewa.gov.ae/en/builder/electricity-network-services/apply-for-solar-pv-connections',
-      'https://www.cleantech.sa/small-scale-solar-pv-systems-regulations/',
-      'https://rise.esmap.org/sites/default/files/library/saudi-arabia/Renewable%20Energy/Kingdom%20of%20Saudi%20Arabia_Regulatory%20Framework%20for%20Small-%20Scale%20Solar%20PV%20Systems.pdf',
     ],
-    lastVerified: '2026-07-02',
+    lastVerified: '2026-12-20',
   },
 ];
 
