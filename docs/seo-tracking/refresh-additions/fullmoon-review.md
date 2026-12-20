@@ -1,0 +1,233 @@
+
+## 2026-12-20 (vs origin/main)
+- fullmoon is a free chat app from [Mainframe Computer, Inc.](https://mainframe.inc) that runs small language models on an iPhone, iPad or Mac through Apple\'s MLX framework and says it works fully offline. Its source code is published under the MIT license on [GitHub](https://github.com/mainframecomp
+- fullmoon app review: free, MIT-licensed offline AI chat for iPhone, iPad and Mac on Apple MLX. No release since early 2025, so check before relying on it.
+- **Warning: fullmoon has had no release since 28 January 2025 and no code change since 5 May 2025, so it may be unmaintained — check it on your device first.** It is a free chat app running small language models on iPhone, iPad or Mac.
+- Does the fullmoon app really run AI chat offline on an iPhone?
+- Devices: the App Store requires iOS/iPadOS 17.6 or later on iPhone and iPad, macOS 14.0 on Mac, visionOS 2.0 on Vision Pro.
+- This review is based on the website, the App Store listing, the privacy policy and the public repository, checked on 20 December 2026. PromptQuorum has not installed or benchmarked the app, so answer quality and speed are not assessed.
+- Version reviewed: 1.2.0, released on 28 January 2025 per the App Store; the app is 31.6 MB before any model download, needs iOS 17.6 or later, is rated 18+ on the US store page and is listed in English only. GitHub shows releases up to 1.2.3 dated 27 January 2025, a day before the App Store date, so
+- **Model list.** The website names Llama 3.2 1B (0.7 GB), Llama 3.2 3B (1.8 GB), plus the 1.5B DeepSeek-R1 distill of Qwen at 4-bit (1.0 GB) or 8-bit (1.9 GB). The repository\'s main branch also lists Qwen3 4B and 8B in 4-bit; whether the 1.2.0 App Store build includes them is not stated. The reposit
+- **Where models come from.** The app downloads the model you pick before first use, so that step needs a connection; the model IDs in the code point to the mlx-community collection on Hugging Face.
+- The App Store privacy label says “Data Not Collected”; Apple states that it has not verified the developer’s declaration.
+- **Maintenance status.** The warning at the top of the page applies; PromptQuorum found no statement from the maker on whether development continues. A [GitHub issue asking whether the app is still maintained](https://github.com/mainframecomputer/fullmoon-ios/issues/109) has been open since April 202
+- [Locally AI](/power-local-llm/locally-ai-review)
+- Also built on Apple MLX, with a release on 4 November 2026
+- PocketPal AI, Private Mind and MLC Chat also run on Android; fullmoon and Locally AI do not. Confirm each app’s current price, license and platforms on its own listing.
+- On the App Store storefronts checked on 20 December 2026 (Germany, France, Spain, Japan, South Korea, Brazil, China and Saudi Arabia) it was free and showed the same version, 1.2.0.
+- Which iPhones can run fullmoon?
+- The website names Apple silicon and Metal 3 in its specifications, and the code shows a “device not supported” screen on hardware without Metal 3. Users [report on GitHub](https://github.com/mainframecomputer/fullmoon-ios/issues/101) seeing that message on an iPhone SE (2nd generation) and an iPhone
+- Which languages can fullmoon answer in?
+- The App Store lists the app in English only. Meta’s [Llama 3.2 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) officially supports English, German, French, Italian, Portuguese, Hindi, Spanish and Thai for text; other languages may work less well.
+- Can fullmoon read files, make images or search the web?
+- The maker’s feature list names none of these. A [t3n write-up from March 2025](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) (in German) found no file upload, image generation, speech output or web search.
+- [fullmoon website](https://fullmoon.app) — feature list, model sizes, platforms and download links, checked 20 December 2026.
+- [fullmoon on the App Store](https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156) — version, release date, size, requirements and storefront prices, checked 20 December 2026.
+- [fullmoon-ios on GitHub](https://github.com/mainframecomputer/fullmoon-ios) — README, MIT license file, releases and commit history, checked 20 December 2026.
+- [Llama 3.2 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — officially supported languages.
+- [fullmoon-ios issues](https://github.com/mainframecomputer/fullmoon-ios/issues/101) — user reports on device support and [maintenance](https://github.com/mainframecomputer/fullmoon-ios/issues/109), checked 20 December 2026.
+- [t3n: KI-Chatbot-App Fullmoon](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) — third-party write-up in German, 4 March 2025.
+- [Locally AI Review](/power-local-llm/locally-ai-review) — another MLX-based on-device chat app for iPhone and Mac.
+- fullmoon ist eine kostenlose Chat-App von [Mainframe Computer, Inc.](https://mainframe.inc), die kleine Sprachmodelle über Apples MLX-Framework auf dem iPhone, iPad oder Mac ausführt und laut Hersteller vollständig offline funktioniert. Der Quellcode steht unter der MIT-Lizenz auf [GitHub](https://g
+- **Warnung: fullmoon hat seit dem 28. Januar 2025 kein Release und seit dem 5. Mai 2025 keine Codeänderung mehr erhalten und wird möglicherweise nicht mehr gepflegt – testen Sie es zuerst.** Die Gratis-Chat-App führt kleine Sprachmodelle auf iPhone, iPad oder Mac aus.
+- Geräte: laut App Store iOS bzw. iPadOS 17.6, macOS 14.0 oder visionOS 2.0 oder neuer.
+- Diese Rezension stützt sich auf die Website, den App-Store-Eintrag, die Datenschutzerklärung und das öffentliche Repository, geprüft am 20. Dezember 2026. PromptQuorum hat die App weder installiert noch gemessen; Antwortqualität und Geschwindigkeit werden daher nicht bewertet.
+- Geprüfte Version: 1.2.0, laut App Store veröffentlicht am 28. Januar 2025; die App ist vor dem Modell-Download 31,6 MB groß, benötigt iOS 17.6 oder neuer, ist im US-Store ab 18 Jahren eingestuft und nur auf Englisch gelistet. GitHub zeigt Releases bis 1.2.3 vom 27. Januar 2025, einen Tag vor dem App
+- **Modellliste.** Die Website nennt Llama 3.2 1B (0,7 GB) und 3B (1,8 GB) sowie DeepSeek-R1-Distill-Qwen-1.5B in 4-Bit (1,0 GB) und 8-Bit (1,9 GB). Im Haupt-Branch des Repositorys stehen zusätzlich Qwen3 4B und 8B in 4-Bit; ob der App-Store-Build 1.2.0 sie enthält, ist nicht angegeben. Laut Code im R
+- **Herkunft der Modelle.** Die App lädt das gewählte Modell vor der ersten Nutzung herunter, dafür ist also eine Verbindung nötig; die Modell-IDs im Code verweisen auf die mlx-community-Sammlung auf Hugging Face.
+- Das Datenschutz-Label im App Store lautet „Keine Daten erfasst“; Apple weist darauf hin, die Angabe des Entwicklers nicht geprüft zu haben.
+- **Pflegestatus.** Die Warnung am Seitenanfang gilt; PromptQuorum fand keine Aussage des Herstellers, ob die Entwicklung weitergeht. Eine [GitHub-Anfrage, ob die App noch gepflegt wird](https://github.com/mainframecomputer/fullmoon-ios/issues/109), ist seit April 2025 offen und ohne Antwort der Maint
+- [Locally AI](/de/power-local-llm/locally-ai-review)
+- Baut ebenfalls auf Apple MLX auf; Release am 4. November 2026
+- PocketPal AI, Private Mind und MLC Chat laufen auch unter Android, fullmoon und Locally AI nicht. Prüfen Sie Preis, Lizenz und Plattformen jeder App im jeweiligen Store-Eintrag.
+- In den am 20. Dezember 2026 geprüften App-Store-Ländern (Deutschland, Frankreich, Spanien, Japan, Südkorea, Brasilien, China und Saudi-Arabien) war sie kostenlos und zeigte dieselbe Version 1.2.0.
+- Auf welchen iPhones läuft fullmoon?
+- Die Website nennt in den technischen Daten Apple Silicon und Metal 3, und der Code zeigt auf Geräten ohne Metal 3 den Hinweis „device not supported“. Nutzer [berichten auf GitHub](https://github.com/mainframecomputer/fullmoon-ios/issues/101), diese Meldung auf einem iPhone SE (2. Generation) und ein
+- Antwortet fullmoon auch auf Deutsch?
+- Der App Store führt die App nur auf Englisch, doch Metas [Model Card zu Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) nennt Deutsch als offiziell unterstützte Sprache. Die Tests von [t3n](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) und [appgef
+- Kann fullmoon Dateien lesen, Bilder erzeugen oder im Web suchen?
+- Die Funktionsliste des Herstellers nennt nichts davon. [t3n](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) fand im März 2025 weder Datei-Upload noch Bilderzeugung, Sprachausgabe oder Websuche.
+- [fullmoon-Website](https://fullmoon.app) — Funktionsliste, Modellgrößen, Plattformen und Download-Links, geprüft am 20. Dezember 2026.
+- [fullmoon im App Store](https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156) — Version, Veröffentlichungsdatum, Größe, Anforderungen und Preise je Land, geprüft am 20. Dezember 2026.
+- [fullmoon-ios auf GitHub](https://github.com/mainframecomputer/fullmoon-ios) — README, MIT-Lizenzdatei, Releases und Commit-Verlauf, geprüft am 20. Dezember 2026.
+- [Model Card zu Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — offiziell unterstützte Sprachen.
+- [Issues zu fullmoon-ios](https://github.com/mainframecomputer/fullmoon-ios/issues/101) — Nutzerberichte zur Geräteunterstützung und zur [Pflege](https://github.com/mainframecomputer/fullmoon-ios/issues/109), geprüft am 20. Dezember 2026.
+- [t3n: KI-Chatbot-App Fullmoon](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) — Bericht Dritter vom 4. März 2025.
+- [Locally-AI-Rezension](/de/power-local-llm/locally-ai-review) — eine weitere MLX-basierte Chat-App auf dem Gerät für iPhone und Mac.
+- fullmoon est une application de chat gratuite de [Mainframe Computer, Inc.](https://mainframe.inc) qui exécute de petits modèles de langage sur iPhone, iPad ou Mac grâce au framework MLX d’Apple et, selon l’éditeur, fonctionne entièrement hors ligne. Son code source est publié sous licence MIT sur [
+- **Avertissement : fullmoon n’a reçu aucune version depuis le 28 janvier 2025 ni modification du code depuis le 5 mai 2025 et n’est peut-être plus maintenue — testez-la d’abord.** Ce chat gratuit exécute de petits modèles sur iPhone, iPad ou Mac.
+- Appareils : iOS ou iPadOS 17.6, macOS 14.0 ou visionOS 2.0 ou plus récent, d’après l’App Store.
+- Ce test s’appuie sur le site, la fiche App Store, la politique de confidentialité et le dépôt public, consultés le 20 décembre 2026. PromptQuorum n’a ni installé ni mesuré l’application : la qualité des réponses et la vitesse ne sont donc pas évaluées.
+- Version testée : 1.2.0, publiée le 28 janvier 2025 d’après l’App Store ; l’application pèse 31.6 MB avant tout téléchargement de modèle, exige iOS 17.6 ou plus récent, est classée 18+ sur la boutique américaine et n’est listée qu’en anglais. GitHub affiche des versions jusqu’à 1.2.3 datée du 27 janv
+- **Liste des modèles.** Le site cite Llama 3.2 1B (0.7 GB) et 3B (1.8 GB), ainsi que DeepSeek-R1-Distill-Qwen-1.5B en 4 bits (1.0 GB) et en 8 bits (1.9 GB). La branche principale du dépôt liste aussi Qwen3 4B et 8B en 4 bits ; on ignore si la version 1.2.0 de l’App Store les inclut. D’après le code d
+- **Origine des modèles.** L’application télécharge le modèle choisi avant la première utilisation, cette étape exige donc une connexion ; les identifiants de modèles dans le code pointent vers la collection mlx-community sur Hugging Face.
+- L’étiquette de confidentialité de l’App Store indique « Données non collectées » ; Apple précise ne pas avoir vérifié la déclaration du développeur.
+- **État de la maintenance.** L’avertissement en haut de page s’applique ; PromptQuorum n’a trouvé aucune déclaration de l’éditeur sur la poursuite du développement. Une [question GitHub sur la poursuite de la maintenance](https://github.com/mainframecomputer/fullmoon-ios/issues/109) reste ouverte dep
+- [Locally AI](/fr/power-local-llm/locally-ai-review)
+- Repose aussi sur Apple MLX ; version publiée le 4 novembre 2026
+- PocketPal AI, Private Mind et MLC Chat existent aussi sur Android, pas fullmoon ni Locally AI. Vérifiez le prix, la licence et les plateformes de chacune sur sa propre fiche.
+- Dans les boutiques App Store consultées le 20 décembre 2026 (Allemagne, France, Espagne, Japon, Corée du Sud, Brésil, Chine et Arabie saoudite), elle était gratuite et affichait la même version, 1.2.0.
+- Quels iPhone peuvent faire tourner fullmoon ?
+- Le site cite les puces Apple et Metal 3 dans ses caractéristiques, et le code affiche « device not supported » sur le matériel sans Metal 3. Des utilisateurs [signalent sur GitHub](https://github.com/mainframecomputer/fullmoon-ios/issues/101) ce message sur un iPhone SE (2e génération) et un iPhone 
+- fullmoon répond-elle en français ?
+- L’App Store ne liste l’application qu’en anglais, mais la [fiche du modèle Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) de Meta compte le français parmi les langues officiellement prises en charge. PromptQuorum n’a pas testé la qualité des réponses.
+- fullmoon lit-elle des fichiers, crée-t-elle des images ou cherche-t-elle sur le web ?
+- La liste des fonctions de l’éditeur n’en mentionne aucune. Un [article de t3n de mars 2025](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) (en allemand) n’a trouvé ni envoi de fichiers, ni génération d’images, ni sortie vocale, ni recherche web.
+- [Site de fullmoon](https://fullmoon.app) — liste des fonctions, tailles des modèles, plateformes et liens de téléchargement, consulté le 20 décembre 2026.
+- [fullmoon sur l’App Store](https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156) — version, date de sortie, taille, prérequis et prix par boutique, consultés le 20 décembre 2026.
+- [fullmoon-ios sur GitHub](https://github.com/mainframecomputer/fullmoon-ios) — README, fichier de licence MIT, versions et historique des commits, consultés le 20 décembre 2026.
+- [Fiche du modèle Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — langues officiellement prises en charge.
+- [Tickets de fullmoon-ios](https://github.com/mainframecomputer/fullmoon-ios/issues/101) — signalements d’utilisateurs sur la compatibilité et la [maintenance](https://github.com/mainframecomputer/fullmoon-ios/issues/109), consultés le 20 décembre 2026.
+- [t3n : KI-Chatbot-App Fullmoon](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) — article tiers en allemand, 4 mars 2025.
+- [Test de Locally AI](/fr/power-local-llm/locally-ai-review) — une autre appli de chat sur l’appareil basée sur MLX, pour iPhone et Mac.
+- fullmoon es una app de chat gratuita de [Mainframe Computer, Inc.](https://mainframe.inc) que ejecuta modelos de lenguaje pequeños en iPhone, iPad o Mac con el framework MLX de Apple y, según el fabricante, funciona totalmente sin conexión. Su código fuente está publicado con licencia MIT en [GitHub
+- **Aviso: fullmoon no recibe versiones desde el 28 de enero de 2025 ni cambios de código desde el 5 de mayo de 2025 y puede que ya no tenga mantenimiento; pruébala antes.** Es un chat gratuito con modelos pequeños en iPhone, iPad o Mac.
+- Dispositivos: iOS o iPadOS 17.6, macOS 14.0 o visionOS 2.0 o posterior, según la App Store.
+- Esta reseña se basa en el sitio web, la ficha de la App Store, la política de privacidad y el repositorio público, consultados el 20 de diciembre de 2026. PromptQuorum no ha instalado ni medido la app, así que no se valora la calidad de las respuestas ni la velocidad.
+- Versión revisada: 1.2.0, publicada el 28 de enero de 2025 según la App Store; la app ocupa 31.6 MB antes de descargar ningún modelo, requiere iOS 17.6 o posterior, tiene clasificación 18+ en la tienda de EE. UU. y está listada solo en inglés. GitHub muestra versiones hasta la 1.2.3, fechada el 27 de
+- **Lista de modelos.** El sitio nombra Llama 3.2 1B (0.7 GB) y 3B (1.8 GB) y DeepSeek-R1-Distill-Qwen-1.5B en 4 bits (1.0 GB) y 8 bits (1.9 GB). La rama principal del repositorio lista además Qwen3 4B y 8B en 4 bits; no se indica si la versión 1.2.0 de la App Store los incluye. Según el código del re
+- **De dónde vienen los modelos.** La app descarga el modelo que elijas antes del primer uso, así que ese paso necesita conexión; los identificadores de modelo del código apuntan a la colección mlx-community de Hugging Face.
+- La etiqueta de privacidad de la App Store dice «No se recopilan datos»; Apple indica que no ha verificado la declaración del desarrollador.
+- **Estado del mantenimiento.** Se aplica el aviso de arriba de la página; PromptQuorum no encontró ninguna declaración del fabricante sobre si el desarrollo continúa. Una [pregunta en GitHub sobre si la app sigue mantenida](https://github.com/mainframecomputer/fullmoon-ios/issues/109) está abierta de
+- [Locally AI](/es/power-local-llm/locally-ai-review)
+- También usa Apple MLX; con versión del 4 de noviembre de 2026
+- PocketPal AI, Private Mind y MLC Chat también funcionan en Android; fullmoon y Locally AI no. Comprueba el precio, la licencia y las plataformas de cada app en su propia ficha.
+- En las tiendas de la App Store consultadas el 20 de diciembre de 2026 (Alemania, Francia, España, Japón, Corea del Sur, Brasil, China y Arabia Saudí) era gratuita y mostraba la misma versión, 1.2.0.
+- ¿En qué iPhone funciona fullmoon?
+- El sitio web cita Apple silicon y Metal 3 en sus especificaciones, y el código muestra «device not supported» en equipos sin Metal 3. Algunos usuarios [indican en GitHub](https://github.com/mainframecomputer/fullmoon-ios/issues/101) que vieron ese mensaje en un iPhone SE (2.ª generación) y un iPhone
+- ¿Responde fullmoon en español?
+- La App Store lista la app solo en inglés, pero la [ficha del modelo Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) de Meta incluye el español entre los idiomas con soporte oficial. PromptQuorum no ha probado la calidad de las respuestas.
+- ¿Puede fullmoon leer archivos, crear imágenes o buscar en la web?
+- La lista de funciones del fabricante no menciona nada de eso. Un [artículo de t3n de marzo de 2025](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) (en alemán) no encontró subida de archivos, generación de imágenes, salida de voz ni búsqueda web.
+- [Sitio web de fullmoon](https://fullmoon.app) — lista de funciones, tamaños de modelo, plataformas y enlaces de descarga, consultado el 20 de diciembre de 2026.
+- [fullmoon en la App Store](https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156) — versión, fecha de publicación, tamaño, requisitos y precios por tienda, consultados el 20 de diciembre de 2026.
+- [fullmoon-ios en GitHub](https://github.com/mainframecomputer/fullmoon-ios) — README, archivo de licencia MIT, versiones e historial de commits, consultados el 20 de diciembre de 2026.
+- [Ficha del modelo Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — idiomas con soporte oficial.
+- [Incidencias de fullmoon-ios](https://github.com/mainframecomputer/fullmoon-ios/issues/101) — avisos de usuarios sobre compatibilidad y [mantenimiento](https://github.com/mainframecomputer/fullmoon-ios/issues/109), consultados el 20 de diciembre de 2026.
+- [t3n: KI-Chatbot-App Fullmoon](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) — artículo de terceros en alemán, 4 de marzo de 2025.
+- [Reseña de Locally AI](/es/power-local-llm/locally-ai-review) — otra app de chat en el dispositivo basada en MLX para iPhone y Mac.
+- O fullmoon é um app de chat gratuito da [Mainframe Computer, Inc.](https://mainframe.inc) que executa modelos de linguagem pequenos no iPhone, iPad ou Mac com o framework MLX da Apple e, segundo o fabricante, funciona totalmente offline. O código-fonte é publicado sob licença MIT no [GitHub](https:/
+- **Aviso: o fullmoon não recebe versões desde 28 de janeiro de 2025 nem alterações de código desde 5 de maio de 2025 e pode estar sem manutenção — teste antes.** É um chat gratuito com modelos pequenos no iPhone, iPad ou Mac.
+- Dispositivos: iOS ou iPadOS 17.6, macOS 14.0 ou visionOS 2.0 ou posterior, segundo a App Store.
+- Esta análise se baseia no site, na página da App Store, na política de privacidade e no repositório público, consultados em 20 de dezembro de 2026. O PromptQuorum não instalou nem mediu o app, por isso a qualidade das respostas e a velocidade não são avaliadas.
+- Versão analisada: 1.2.0, lançada em 28 de janeiro de 2025 segundo a App Store; o app tem 31.6 MB antes de qualquer download de modelo, exige iOS 17.6 ou posterior, tem classificação 18+ na loja dos EUA e está listado somente em inglês. O GitHub mostra versões até a 1.2.3, datada de 27 de janeiro de 
+- **Lista de modelos.** O site cita Llama 3.2 1B (0.7 GB) e 3B (1.8 GB) e DeepSeek-R1-Distill-Qwen-1.5B em 4 bits (1.0 GB) e 8 bits (1.9 GB). O branch principal do repositório lista ainda Qwen3 4B e 8B em 4 bits; não se informa se a versão 1.2.0 da App Store os inclui. Segundo o código do repositório,
+- **De onde vêm os modelos.** O app baixa o modelo escolhido antes do primeiro uso, então essa etapa exige conexão; os identificadores de modelo no código apontam para a coleção mlx-community no Hugging Face.
+- O rótulo de privacidade da App Store diz «Dados não coletados»; a Apple informa que não verificou a declaração do desenvolvedor.
+- **Situação da manutenção.** Vale o aviso no topo da página; o PromptQuorum não encontrou nenhuma declaração do fabricante sobre a continuidade do desenvolvimento. Uma [pergunta no GitHub sobre se o app ainda tem manutenção](https://github.com/mainframecomputer/fullmoon-ios/issues/109) está aberta de
+- [Locally AI](/pt/power-local-llm/locally-ai-review)
+- Também usa o Apple MLX; com versão de 4 de novembro de 2026
+- PocketPal AI, Private Mind e MLC Chat também rodam no Android; fullmoon e Locally AI, não. Confira preço, licença e plataformas de cada app na própria página.
+- Nas lojas da App Store consultadas em 20 de dezembro de 2026 (Alemanha, França, Espanha, Japão, Coreia do Sul, Brasil, China e Arábia Saudita), era gratuito e mostrava a mesma versão, 1.2.0.
+- Em quais iPhones o fullmoon roda?
+- O site cita Apple silicon e Metal 3 nas especificações, e o código mostra «device not supported» em aparelhos sem Metal 3. Usuários [relatam no GitHub](https://github.com/mainframecomputer/fullmoon-ios/issues/101) essa mensagem em um iPhone SE (2ª geração) e em um iPhone 11.
+- O fullmoon responde em português?
+- A App Store lista o app somente em inglês, mas o [model card do Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) da Meta inclui o português entre os idiomas com suporte oficial. O PromptQuorum não testou a qualidade das respostas.
+- O fullmoon lê arquivos, cria imagens ou pesquisa na web?
+- A lista de recursos do fabricante não cita nada disso. Um [texto do t3n de março de 2025](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) (em alemão) não encontrou envio de arquivos, geração de imagens, saída de voz nem busca na web.
+- [Site do fullmoon](https://fullmoon.app) — lista de recursos, tamanhos dos modelos, plataformas e links de download, consultado em 20 de dezembro de 2026.
+- [fullmoon na App Store](https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156) — versão, data de lançamento, tamanho, requisitos e preços por loja, consultados em 20 de dezembro de 2026.
+- [fullmoon-ios no GitHub](https://github.com/mainframecomputer/fullmoon-ios) — README, arquivo da licença MIT, versões e histórico de commits, consultados em 20 de dezembro de 2026.
+- [Model card do Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — idiomas com suporte oficial.
+- [Issues do fullmoon-ios](https://github.com/mainframecomputer/fullmoon-ios/issues/101) — relatos de usuários sobre compatibilidade e [manutenção](https://github.com/mainframecomputer/fullmoon-ios/issues/109), consultados em 20 de dezembro de 2026.
+- [t3n: KI-Chatbot-App Fullmoon](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) — texto de terceiros em alemão, 4 de março de 2025.
+- [Análise do Locally AI](/pt/power-local-llm/locally-ai-review) — outro app de chat no dispositivo baseado em MLX para iPhone e Mac.
+- fullmoon تطبيق دردشة مجاني من [Mainframe Computer, Inc.](https://mainframe.inc) يشغّل نماذج لغوية صغيرة على iPhone أو iPad أو Mac عبر إطار MLX من Apple، ويقول مطوّره إنه يعمل دون اتصال بالكامل. شيفرته المصدرية منشورة على [GitHub](https://github.com/mainframecomputer/fullmoon-ios) بترخيص MIT. تستند ه
+- **تحذير: لم يتلقَّ fullmoon أي إصدار منذ 28 يناير 2025 ولا أي تغيير في الشيفرة منذ 5 مايو 2025، وقد يكون توقف الاهتمام به — تأكّد من عمله على جهازك قبل الاعتماد عليه.** هو تطبيق دردشة مجاني يشغّل نماذج لغوية صغيرة على iPhone أو iPad أو Mac.
+- الأجهزة: iOS أو iPadOS 17.6 أو macOS 14.0 أو visionOS 2.0 أو أحدث، بحسب App Store.
+- تستند هذه المراجعة إلى الموقع وصفحة App Store وسياسة الخصوصية والمستودع العام، وقد جرى الاطلاع عليها في 20 ديسمبر 2026. لم يثبّت PromptQuorum التطبيق ولم يقِس أداءه، ولذلك لا تُقيَّم جودة الإجابات ولا السرعة.
+- الإصدار الذي رُوجع: 1.2.0، صدر في 28 يناير 2025 بحسب App Store؛ يبلغ حجم التطبيق 31.6 MB قبل تنزيل أي نموذج، ويتطلب iOS 17.6 أو أحدث، وتصنيفه العمري +18 في المتجر الأمريكي، وهو مدرج بالإنجليزية فقط. يعرض GitHub إصدارات حتى 1.2.3 بتاريخ 27 يناير 2025، أي قبل تاريخ App Store بيوم، فلا يتطابق رقما الإص
+- **قائمة النماذج.** يذكر الموقع Llama 3.2 1B (0.7 GB) و3B (1.8 GB) وDeepSeek-R1-Distill-Qwen-1.5B بدقة 4 بت (1.0 GB) و8 بت (1.9 GB). ويدرج الفرع الرئيسي للمستودع أيضًا Qwen3 4B و8B بدقة 4 بت؛ ولا يُذكر ما إذا كان إصدار App Store 1.2.0 يتضمنها. وبحسب شيفرة المستودع يبلغ حجم Qwen3 4B نحو 2.3 GB و8B نحو
+- **مصدر النماذج.** ينزّل التطبيق النموذج الذي تختاره قبل الاستخدام الأول، ولذلك تحتاج هذه الخطوة إلى اتصال؛ وتشير معرّفات النماذج في الشيفرة إلى مجموعة mlx-community على Hugging Face.
+- تقول بطاقة الخصوصية في App Store إن البيانات «لا تُجمع»؛ وتوضّح Apple أنها لم تتحقق من إفادة المطوّر.
+- **حالة الصيانة.** ينطبق التحذير في أعلى الصفحة؛ ولم يجد PromptQuorum أي بيان من المطوّر عن استمرار التطوير. ولا يزال [سؤال على GitHub عن استمرار صيانة التطبيق](https://github.com/mainframecomputer/fullmoon-ios/issues/109) مفتوحًا منذ أبريل 2025 دون رد من القائمين عليه.
+- [Locally AI](/ar/power-local-llm/locally-ai-review)
+- مبني أيضًا على Apple MLX، وصدر له إصدار في 4 نوفمبر 2026
+- يعمل PocketPal AI وPrivate Mind وMLC Chat على Android أيضًا، بخلاف fullmoon وLocally AI. تحقق من السعر والرخصة والمنصات لكل تطبيق في صفحته الخاصة.
+- في متاجر App Store التي جرى الاطلاع عليها في 20 ديسمبر 2026 (ألمانيا وفرنسا وإسبانيا واليابان وكوريا الجنوبية والبرازيل والصين والسعودية) كان مجانيًا ويعرض الإصدار نفسه 1.2.0.
+- ما أجهزة iPhone التي تشغّل fullmoon؟
+- يذكر الموقع في المواصفات Apple silicon وMetal 3، وتعرض الشيفرة رسالة «device not supported» على الأجهزة التي لا تدعم Metal 3. وأفاد مستخدمون [على GitHub](https://github.com/mainframecomputer/fullmoon-ios/issues/101) بظهور هذه الرسالة على iPhone SE (الجيل الثاني) وiPhone 11.
+- هل يجيب fullmoon بالعربية؟
+- يدرج App Store التطبيق بالإنجليزية فقط، و[بطاقة نموذج Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) من Meta لا تضم العربية ضمن اللغات المدعومة رسميًا (الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاندية). لم يختبر P
+- هل يقرأ fullmoon الملفات أو ينشئ الصور أو يبحث في الويب؟
+- لا تذكر قائمة ميزات المطوّر أيًّا من ذلك. ولم يجد [تقرير t3n المنشور في مارس 2025](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) (بالألمانية) رفع ملفات أو توليد صور أو إخراجًا صوتيًا أو بحثًا في الويب.
+- [موقع fullmoon](https://fullmoon.app) — قائمة الميزات وأحجام النماذج والمنصات وروابط التنزيل، جرى الاطلاع عليه في 20 ديسمبر 2026.
+- [fullmoon على App Store](https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156) — الإصدار وتاريخ الصدور والحجم والمتطلبات وأسعار المتاجر، جرى الاطلاع عليها في 20 ديسمبر 2026.
+- [fullmoon-ios على GitHub](https://github.com/mainframecomputer/fullmoon-ios) — ملف README وملف ترخيص MIT والإصدارات وسجل الالتزامات، جرى الاطلاع عليها في 20 ديسمبر 2026.
+- [بطاقة نموذج Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — اللغات المدعومة رسميًا.
+- [بلاغات fullmoon-ios](https://github.com/mainframecomputer/fullmoon-ios/issues/101) — تقارير مستخدمين عن توافق الأجهزة و[الصيانة](https://github.com/mainframecomputer/fullmoon-ios/issues/109)، جرى الاطلاع عليها في 20 ديسمبر 2026.
+- [t3n: KI-Chatbot-App Fullmoon](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) — تقرير طرف ثالث بالألمانية، 4 مارس 2025.
+- [مراجعة Locally AI](/ar/power-local-llm/locally-ai-review) — تطبيق دردشة آخر على الجهاز مبني على MLX لـ iPhone وMac.
+- fullmoonは[Mainframe Computer, Inc.](https://mainframe.inc)が提供する無料のチャットアプリで、AppleのMLXフレームワークを使って小型の言語モデルをiPhone・iPad・Macで実行し、完全オフラインで動作するとしています。ソースコードは[GitHub](https://github.com/mainframecomputer/fullmoon-ios)でMITライセンスのもとに公開されています。本レビューは、提供元のWebサイト、App Storeの掲載情報、プライバシーポリシー、リポジトリを2026年12月20日に確認した内容に
+- **警告：fullmoonは2025年1月28日以降リリースがなく、2025年5月5日以降コードの変更もないため、メンテナンスが終了している可能性があります。頼る前にお使いのデバイスで動作するかご確認ください。** 小型の言語モデルをiPhone・iPad・Macで実行する無料のチャットアプリです。
+- 対応端末：App Storeによれば、iOS／iPadOS 17.6、macOS 14.0、visionOS 2.0以降です。
+- 本レビューは、Webサイト、App Storeの掲載情報、プライバシーポリシー、公開リポジトリを2026年12月20日に確認した内容に基づいています。PromptQuorumはアプリをインストールも計測もしていないため、回答品質と速度は評価していません。
+- 確認したバージョン：1.2.0（App Storeによれば2025年1月28日リリース）。アプリのサイズはモデルをダウンロードする前で31.6 MB、iOS 17.6以降が必要で、年齢区分は米国と日本のストアで18+、掲載言語は英語のみです。GitHubには2025年1月27日付けの1.2.3までのリリースが表示され、App Storeの日付より1日早いため、2つのバージョン番号は一致しません。本レビューはApp Storeのバージョンを採用しています。
+- **モデル一覧。** Webサイトに記載されているのは、Llama 3.2 1B（0.7 GB）と3B（1.8 GB）、4ビットのDeepSeek-R1-Distill-Qwen-1.5B（1.0 GB）と8ビット版（1.9 GB）です。リポジトリのmainブランチにはさらに4ビットのQwen3 4Bと8Bが載っていますが、App Storeの1.2.0に含まれるかは不明です。リポジトリのコードではQwen3 4Bは2.3 GB、8Bは4.7 GBで、2025年5月以降のmainブランチは端末メモリの60%未満のモデルだけを表示します。これは1.2.0のリリース後の変更です。
+- **モデルの入手元。** 初回利用の前に、選んだモデルをアプリがダウンロードするため、この手順には通信が必要です。コード内のモデルIDはHugging Faceのmlx-communityコレクションを指しています。
+- App Storeのプライバシー表示は「データの収集なし」です。Appleは開発者の申告を検証していないとしています。
+- **メンテナンスの状況。** ページ冒頭の警告が当てはまります。開発が続くかどうかについて、提供元の声明はPromptQuorumでは見つかりませんでした。「まだメンテナンスされているか」を問う[GitHubのIssue](https://github.com/mainframecomputer/fullmoon-ios/issues/109)は、2025年4月からメンテナーの返答がないまま開いています。
+- [Locally AI](/ja/power-local-llm/locally-ai-review)
+- 同じくApple MLXベース。2026年11月4日にもリリースあり
+- PocketPal AI、Private Mind、MLC ChatはAndroidでも使えますが、fullmoonとLocally AIは対応していません。各アプリの最新の価格、ライセンス、対応プラットフォームは掲載ページで確認してください。
+- 2026年12月20日に確認したApp Storeの各ストア（ドイツ、フランス、スペイン、日本、韓国、ブラジル、中国、サウジアラビア）では、無料で同じ1.2.0が表示されていました。
+- Webサイトの仕様にはAppleシリコンとMetal 3が挙げられ、コードにはMetal 3非対応端末向けの「device not supported」画面があります。iPhone SE（第2世代）やiPhone 11でこの表示が出たという[利用者の報告](https://github.com/mainframecomputer/fullmoon-ios/issues/101)がGitHubにあります。
+- App Storeの対応言語は英語のみです。Metaの[Llama 3.2モデルカード](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md)が公式に対応するとしている言語（英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語）に日本語は含まれません。PromptQuorumは日本語の回答品質を検証していません。
+- ファイルの読み込み、画像生成、Web検索はできますか？
+- 提供元の機能一覧にはいずれも記載がありません。2025年3月の[t3nの記事](https://t3n.de/news/chat-ki-iphone-gratis-1668526/)（ドイツ語）でも、ファイルのアップロード、画像生成、音声出力、Web検索は見当たらないとされています。
+- [fullmoon公式サイト](https://fullmoon.app) — 機能一覧、モデルサイズ、対応プラットフォーム、ダウンロードリンク（2026年12月20日確認）。
+- [App Storeのfullmoon](https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156) — バージョン、リリース日、サイズ、動作要件、各ストアの価格（2026年12月20日確認）。
+- [GitHubのfullmoon-ios](https://github.com/mainframecomputer/fullmoon-ios) — README、MITライセンスファイル、リリース、コミット履歴（2026年12月20日確認）。
+- [Llama 3.2モデルカード](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 公式対応言語。
+- [fullmoon-iosのIssue](https://github.com/mainframecomputer/fullmoon-ios/issues/101) — 対応端末と[メンテナンス](https://github.com/mainframecomputer/fullmoon-ios/issues/109)に関する利用者の投稿（2026年12月20日確認）。
+- [t3n: KI-Chatbot-App Fullmoon](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) — ドイツ語の第三者記事（2025年3月4日）。
+- [Locally AIレビュー](/ja/power-local-llm/locally-ai-review) — iPhoneとMac向けの、MLXベースの端末内チャットアプリ。
+- fullmoon 是 [Mainframe Computer, Inc.](https://mainframe.inc) 推出的免费聊天应用，借助苹果的 MLX 框架在 iPhone、iPad 或 Mac 上运行小型语言模型，并称可完全离线使用。源代码以 MIT 许可证发布在 [GitHub](https://github.com/mainframecomputer/fullmoon-ios)。本评测基于开发者网站、App Store 页面、隐私政策和代码仓库，核查日期为2026年12月20日；PromptQuorum 未对该应用做实际测试。
+- **警告：fullmoon 自2025年1月28日起未再发布新版本，自2025年5月5日起代码也无更改，可能已无人维护——请先确认它能在你的设备上运行，再决定是否依赖。** 这是一款免费聊天应用，可在 iPhone、iPad 或 Mac 上运行小型语言模型。
+- 设备：据 App Store，需要 iOS 或 iPadOS 17.6、macOS 14.0 或 visionOS 2.0 及以上版本。
+- 本评测基于官网、App Store 页面、隐私政策和公开代码仓库，核查日期为2026年12月20日。PromptQuorum 未安装也未实测该应用，因此不评价回答质量和速度。
+- 评测版本：1.2.0，据 App Store 发布于2025年1月28日；下载模型之前应用大小为 31.6 MB，需要 iOS 17.6 或更高版本，美国区商店的年龄分级为 18+，仅提供英文页面。GitHub 显示的版本最高为 1.2.3，日期为2025年1月27日，比 App Store 的日期早一天，两个版本号对不上，因此本评测采用 App Store 的版本。
+- **模型列表。** 官网列出 Llama 3.2 1B（0.7 GB）和 3B（1.8 GB），以及 4 位（1.0 GB）和 8 位（1.9 GB）的 DeepSeek-R1-Distill-Qwen-1.5B。仓库主分支还列出 4 位的 Qwen3 4B 和 8B；App Store 的 1.2.0 版是否包含它们并未说明。按仓库代码，Qwen3 4B 为 2.3 GB、8B 为 4.7 GB；自 2025 年 5 月起，主分支只提供小于设备内存 60% 的模型，这一改动晚于 1.2.0 版。
+- **模型来源。** 首次使用前，应用会下载你选择的模型，因此这一步需要联网；代码中的模型 ID 指向 Hugging Face 上的 mlx-community 集合。
+- App Store 的隐私标签为“未收集数据”；Apple 表示未核实开发者的这一声明。
+- **维护状态。** 页面顶部的警告适用；PromptQuorum 没有找到开发者关于是否继续开发的任何声明。GitHub 上一个[询问应用是否仍在维护的问题](https://github.com/mainframecomputer/fullmoon-ios/issues/109)自 2025 年 4 月起一直未获维护者回复。
+- [Locally AI](/zh/power-local-llm/locally-ai-review)
+- 同样基于 Apple MLX，2026 年 11 月 4 日仍有版本发布
+- PocketPal AI、Private Mind 和 MLC Chat 也支持 Android，fullmoon 和 Locally AI 则不支持。请在各应用自己的页面上确认最新的价格、许可证和平台。
+- 在2026年12月20日核查的 App Store 各地区商店（德国、法国、西班牙、日本、韩国、巴西、中国和沙特阿拉伯）中，它均为免费，且显示同一版本 1.2.0。
+- 官网的技术规格列出 Apple 芯片和 Metal 3，代码中对不支持 Metal 3 的硬件会显示“device not supported”。有用户[在 GitHub 上反馈](https://github.com/mainframecomputer/fullmoon-ios/issues/101)称在 iPhone SE（第二代）和 iPhone 11 上看到了该提示。
+- App Store 列出的语言只有英语。Meta 的 [Llama 3.2 模型卡](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md)所列官方支持语言（英、德、法、意、葡、印地、西、泰语）不包括中文。PromptQuorum 未测试中文回答质量。
+- fullmoon 能读取文件、生成图片或联网搜索吗？
+- 开发者的功能列表没有提到其中任何一项。[t3n 2025 年 3 月的文章](https://t3n.de/news/chat-ki-iphone-gratis-1668526/)（德语）也未发现文件上传、图片生成、语音输出或网页搜索功能。
+- [fullmoon 官网](https://fullmoon.app) — 功能列表、模型大小、平台和下载链接，核查于2026年12月20日。
+- [App Store 上的 fullmoon](https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156) — 版本、发布日期、大小、运行要求和各地区商店价格，核查于2026年12月20日。
+- [GitHub 上的 fullmoon-ios](https://github.com/mainframecomputer/fullmoon-ios) — README、MIT 许可证文件、发布版本和提交历史，核查于2026年12月20日。
+- [Llama 3.2 模型卡](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 官方支持的语言。
+- [fullmoon-ios 问题列表](https://github.com/mainframecomputer/fullmoon-ios/issues/101) — 用户关于设备支持和[维护状态](https://github.com/mainframecomputer/fullmoon-ios/issues/109)的反馈，核查于2026年12月20日。
+- [t3n: KI-Chatbot-App Fullmoon](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) — 第三方德语文章，2025年3月4日。
+- [Locally AI 评测](/zh/power-local-llm/locally-ai-review) — 另一款基于 MLX、面向 iPhone 和 Mac 的设备端聊天应用。
+- fullmoon은 [Mainframe Computer, Inc.](https://mainframe.inc)가 만든 무료 채팅 앱으로, Apple의 MLX 프레임워크로 소형 언어 모델을 iPhone, iPad, Mac에서 실행하며 완전한 오프라인 동작을 내세웁니다. 소스 코드는 [GitHub](https://github.com/mainframecomputer/fullmoon-ios)에 MIT 라이선스로 공개되어 있습니다. 이 리뷰는 개발사 웹사이트, App Store 페이지, 개인정보 처리방침, 저장소를 2026년 12월 20일에 확
+- **경고: fullmoon은 2025년 1월 28일 이후 릴리스가 없고 2025년 5월 5일 이후 코드 변경도 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 사용 중인 기기에서 작동하는지 확인하십시오.** 소형 언어 모델을 iPhone, iPad, Mac에서 실행하는 무료 채팅 앱입니다.
+- 기기: App Store 기준 iOS·iPadOS 17.6, macOS 14.0, visionOS 2.0 이상입니다.
+- 이 리뷰는 웹사이트, App Store 페이지, 개인정보 처리방침, 공개 저장소를 2026년 12월 20일에 확인한 내용을 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 측정하지 않았으므로 답변 품질과 속도는 평가하지 않습니다.
+- 확인한 버전: 1.2.0(App Store 기준 2025년 1월 28일 출시). 앱 크기는 모델을 내려받기 전 31.6 MB이고, iOS 17.6 이상이 필요하며, 연령 등급은 한국 스토어에서 19+(미국 스토어 18+)이고, 영어로만 등록되어 있습니다. GitHub에는 2025년 1월 27일 자 1.2.3까지의 릴리스가 보이는데 이는 App Store 날짜보다 하루 앞서므로 두 버전 번호는 맞지 않으며, 이 리뷰는 App Store 버전을 따릅니다.
+- **모델 목록.** 웹사이트에는 Llama 3.2 1B(0.7 GB)와 3B(1.8 GB), 4비트(1.0 GB) 및 8비트(1.9 GB) DeepSeek-R1-Distill-Qwen-1.5B가 나와 있습니다. 저장소 main 브랜치에는 4비트 Qwen3 4B와 8B도 있으나, App Store 1.2.0 빌드에 포함되는지는 밝혀져 있지 않습니다. 저장소 코드 기준 Qwen3 4B는 2.3 GB, 8B는 4.7 GB이며, 2025년 5월부터 main 브랜치는 기기 메모리의 60%보다 작은 모델만 보여 줍니다. 1.2.0 릴리스 이후
+- **모델 출처.** 앱은 처음 사용하기 전에 선택한 모델을 내려받으므로 이 단계에는 인터넷 연결이 필요합니다. 코드의 모델 ID는 Hugging Face의 mlx-community 컬렉션을 가리킵니다.
+- App Store의 개인정보 표시에는 "데이터가 수집되지 않음"이라고 되어 있으며, Apple은 개발자의 신고를 검증하지 않았다고 밝힙니다.
+- **유지보수 상태.** 페이지 상단의 경고가 적용됩니다. 개발이 계속되는지에 대한 개발사의 공식 입장은 PromptQuorum이 찾지 못했습니다. 앱이 아직 유지보수되는지 묻는 [GitHub 이슈](https://github.com/mainframecomputer/fullmoon-ios/issues/109)는 2025년 4월부터 관리자의 답변 없이 열려 있습니다.
+- [Locally AI](/ko/power-local-llm/locally-ai-review)
+- 역시 Apple MLX 기반이며 2026년 11월 4일에도 릴리스
+- PocketPal AI, Private Mind, MLC Chat은 Android에서도 작동하지만 fullmoon과 Locally AI는 지원하지 않습니다. 각 앱의 최신 가격, 라이선스, 플랫폼은 해당 앱 페이지에서 확인하십시오.
+- 2026년 12월 20일에 확인한 App Store 스토어(독일, 프랑스, 스페인, 일본, 대한민국, 브라질, 중국, 사우디아라비아)에서는 모두 무료였고 같은 버전 1.2.0이 표시되었습니다.
+- 어떤 iPhone에서 fullmoon을 쓸 수 있습니까?
+- 웹사이트 사양에는 Apple 실리콘과 Metal 3가 적혀 있고, 코드에는 Metal 3를 지원하지 않는 기기에 "device not supported" 화면이 있습니다. iPhone SE(2세대)와 iPhone 11에서 이 메시지를 봤다는 [사용자 보고](https://github.com/mainframecomputer/fullmoon-ios/issues/101)가 GitHub에 있습니다.
+- App Store의 지원 언어는 영어뿐입니다. Meta의 [Llama 3.2 모델 카드](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md)가 공식 지원하는 언어(영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어)에 한국어는 없습니다. PromptQuorum은 한국어 답변 품질을 테스트하지 않았습니다.
+- 파일 읽기, 이미지 생성, 웹 검색이 됩니까?
+- 개발사의 기능 목록에는 이 중 어느 것도 없습니다. 2025년 3월 [t3n 기사](https://t3n.de/news/chat-ki-iphone-gratis-1668526/)(독일어)도 파일 업로드, 이미지 생성, 음성 출력, 웹 검색 기능을 찾지 못했다고 전합니다.
+- [fullmoon 웹사이트](https://fullmoon.app) — 기능 목록, 모델 크기, 플랫폼, 다운로드 링크(2026년 12월 20일 확인).
+- [App Store의 fullmoon](https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156) — 버전, 출시일, 크기, 요구 사항, 스토어별 가격(2026년 12월 20일 확인).
+- [GitHub의 fullmoon-ios](https://github.com/mainframecomputer/fullmoon-ios) — README, MIT 라이선스 파일, 릴리스, 커밋 기록(2026년 12월 20일 확인).
+- [Llama 3.2 모델 카드](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) — 공식 지원 언어.
+- [fullmoon-ios 이슈](https://github.com/mainframecomputer/fullmoon-ios/issues/101) — 기기 지원과 [유지보수](https://github.com/mainframecomputer/fullmoon-ios/issues/109)에 관한 사용자 글(2026년 12월 20일 확인).
+- [t3n: KI-Chatbot-App Fullmoon](https://t3n.de/news/chat-ki-iphone-gratis-1668526/) — 독일어 제3자 기사(2025년 3월 4일).
+- [Locally AI 리뷰](/ko/power-local-llm/locally-ai-review) — iPhone과 Mac용 MLX 기반 온디바이스 채팅 앱.
