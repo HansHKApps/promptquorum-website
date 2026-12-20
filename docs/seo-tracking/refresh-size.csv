@@ -91,3 +91,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-20,batch2,/prompt-engineering/prompt-review-workflow-for-teams,3617,4021,472,68,13.0,1.9,3,e79a03bb1,ea967c7fe
 2026-12-20,batch2,/power-local-llm/fullmoon-review,1891,2219,415,87,21.9,4.6,3,c82e85013,d28509c5c
 2026-12-20,batch2,/power-local-llm/cloak-local-ai-review,2288,2285,532,535,23.3,23.4,3,f644eb81d,cf7d88066
+2026-12-20,batch2,/balcony-solar/balcony-solar-japan-status-2027,1968,2699,1020,289,51.8,14.7,3,6b6672ede,526dec527
