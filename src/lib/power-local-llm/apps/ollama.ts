@@ -37,7 +37,7 @@ export const app: ToolRecord = {
   reviewSlug: 'ollama-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { modelLibrary: true },
-  lastVerifiedDate: '2026-12-15',
-  lastUpstreamUpdate: '2026-12-15', // GitHub API (latest release v0.40.22 on 2026-12-05; last push 2026-12-15T15:30Z), read 2026-12-15
+  lastVerifiedDate: '2026-12-20',
+  lastUpstreamUpdate: '2026-12-19', // GitHub API latest release published 2026-12-19, read 2026-12-20
   lastUpstreamUpdateSource: 'https://github.com/ollama/ollama',
 }
