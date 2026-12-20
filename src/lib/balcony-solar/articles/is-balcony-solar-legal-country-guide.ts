@@ -424,7 +424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Potenciais compradores de energia solar de varanda que precisam confirmar o status legal antes de comprar',
     primaryTerm: 'energia solar de varanda é legal',
     targetKeywords: ['energia solar de varanda é legal', 'status legal da energia solar de varanda por país', 'legalidade do solar plug-in', 'onde a energia solar de varanda é legal'],
-    leadAnswerBlock: '**O status legal da energia solar de varanda depende do país: Portugal e Alemanha têm regimes simplificados, nos EUA cada estado decide, Brasil e México não têm isenção para sistemas pequenos e no Golfo não há caminho confirmado.** Confirme seu país ou estado antes de comprar.',
+    leadAnswerBlock: '**O status legal da energia solar de varanda depende do país: Portugal e Alemanha têm regimes simplificados, nos EUA cada estado decide, Brasil e México não têm isenção para sistemas pequenos e no Golfo não há caminho confirmado para aparelhos de tomada.** Confirme seu país ou estado antes de comprar.',
     quickAnswerTop: {
       pt: {
         question: 'A energia solar de varanda é legal onde eu moro?',
