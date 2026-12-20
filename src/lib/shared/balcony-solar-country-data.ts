@@ -381,7 +381,7 @@ export const COUNTRY_DATA: CountryEntry[] = [
   {
     country: 'Gulf / MENA (UAE + Saudi Arabia)',
     code: 'gulf-mena',
-    legalStatus: 'UAE: utility approval before grid connection; Saudi Arabia: not addressed below 1 kW',
+    legalStatus: 'Unregulated / nascent — no explicit permission or prohibition',
     legalStatusNote:
       'Neither country has a dedicated plug-in solar rule. UAE: secondary guides report that utility approval is required before any grid connection, with no documented exemption for small plug-in units; a legal database copy of Cabinet Resolution No. 103 of 2022 lists fines of AED 3,000 to 30,000 for not following connection requirements. Saudi Arabia: the SERA Renewable Energy Regulation for Self-Consumption (November 2026) covers 1 kW to 50 MW and sets no rule either way below 1 kW.',
     powerLimitW: null,
