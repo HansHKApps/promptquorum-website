@@ -1,0 +1,122 @@
+
+## 2026-12-20 (vs origin/main)
+- Free, paid and exam-based AI courses and certifications compared for 2026: AWS, Microsoft AI-901, Google Gen AI Leader and prompt courses. Pick by goal.
+- **Pick by goal, not brand.**
+- **Preview before you pay.** Most paid platforms let you sample some course material before purchase. Use that to confirm the level and teaching style fit before committing money.
+- **Exams for developers (issuer pages, checked 2026-12-20):** [Microsoft Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) (exam AI-103, 100 minutes, price set by country; role-based Microsoft cert
+- **Check the exam language before you book:** AWS states that the Italian and German versions of the [AI Practitioner exam](https://aws.amazon.com/certification/certified-ai-practitioner/) are retired after 15 October 2026, and Google lists Generative AI Leader in English, Japanese and Spanish. Also 
+- **Preview first:** most platforms let you sample material before buying. Use that to confirm the teaching style and depth fit before committing money.
+- **DeepLearning.AI:** focused AI and machine learning courses, short courses (the catalog lists more than 100) and professional certificates, including prompt engineering, with Pro and Team membership plans — check each listing and the membership page for access terms and prices. On 20 December 2026 
+- **Paying for a certificate before previewing the course.** Most platforms let you preview some of the material. Confirm the level and teaching style fit before you spend anything.
+- **Skipping free material and overpaying.** Some of the best-regarded AI fundamentals content is free. Try the free option before assuming a paid course is better.
+- [Microsoft Learn: AI-103](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) — exam facts.
+- [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) — exam facts.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) — exam facts.
+- [Google Cloud: Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) — exam facts.
+- KI-Lernwege 2026 im Vergleich: kostenlos, bezahlt und prüfungsbasiert, mit Microsoft AI-901, AWS AI Practitioner und Google Gen AI Leader. Wahl nach Ziel.
+- **Ziel vor Marke wählen.**
+- **Sehen Sie sich eine Vorschau an, bevor Sie zahlen.** Die meisten kostenpflichtigen Plattformen erlauben es, einen Teil des Kursmaterials vor dem Kauf anzusehen. Nutzen Sie das, um Niveau und Lehrstil zu bestätigen, bevor Sie Geld investieren.
+- **Prüfungen für Entwickler (Seiten der Anbieter, geprüft am 20. Dezember 2026):** [Microsoft Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) (Prüfung AI-103, 100 Minuten, Preis je nach Land; rol
+- **Prüfungssprache vor der Buchung prüfen:** Laut AWS wird die deutsche (und die italienische) Fassung der [AI-Practitioner-Prüfung](https://aws.amazon.com/certification/certified-ai-practitioner/) nach dem 15. Oktober 2026 eingestellt – planen Sie also eine andere Sprache ein. Google führt Generativ
+- **Nutzen Sie zuerst die Vorschau:** die meisten Plattformen erlauben es, Material vor dem Kauf zu testen. Nutzen Sie das, um Lehrstil und Tiefe zu bestätigen, bevor Sie Geld investieren.
+- **DeepLearning.AI:** fokussierte KI- und Machine-Learning-Kurse, Kurzkurse (der Katalog listet mehr als 100) und professionelle Zertifikate, einschließlich Prompt Engineering, mit den Mitgliedschaftsplänen Pro und Team – Zugangsbedingungen und Preise stehen beim jeweiligen Kurs und auf der Mitglieds
+- **Für ein Zertifikat zahlen, bevor man die Kursvorschau angesehen hat.** Die meisten Plattformen erlauben eine Vorschau eines Teils des Materials. Bestätigen Sie, dass Niveau und Lehrstil passen, bevor Sie etwas ausgeben.
+- **Kostenloses Material überspringen und zu viel zahlen.** Ein Teil des am besten angesehenen KI-Grundlageninhalts ist kostenlos. Testen Sie die kostenlose Option, bevor Sie annehmen, ein kostenpflichtiger Kurs sei besser.
+- [Microsoft Learn: AI-103](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) — Angaben zur Prüfung.
+- [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) — Angaben zur Prüfung.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) — Angaben zur Prüfung.
+- [Google Cloud: Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) — Angaben zur Prüfung.
+- [KI-Campus](https://ki-campus.org/) — kostenlose KI-Lernangebote.
+- [Bundesagentur für Arbeit: Bildungsgutschein](https://www.arbeitsagentur.de/karriere-und-weiterbildung/bildungsgutschein) — Voraussetzungen der Förderung.
+- [Europäische Kommission: Fragen zur KI-Kompetenz](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers) — Artikel 4 der KI-Verordnung (englisch).
+- Welche KI-Weiterbildungsangebote gibt es in Deutschland, und muss mein Betrieb ein Zertifikat nachweisen?
+- Der [KI-Campus](https://ki-campus.org/) bietet kostenlose Online-Kurse mit Leistungsnachweis. Für Arbeitsuchende oder von Arbeitslosigkeit Bedrohte kann ein [Bildungsgutschein](https://www.arbeitsagentur.de/karriere-und-weiterbildung/bildungsgutschein) infrage kommen: Die Agentur für Arbeit oder das
+- Parcours IA 2026 comparés : gratuits, payants et par examen, avec Microsoft AI-901, AWS AI Practitioner et Google Gen AI Leader. Selon l\'objectif.
+- **Choisissez selon l\'objectif.**
+- **Prévisualisez avant de payer.** La plupart des plateformes payantes permettent de consulter une partie du contenu avant l\'achat. Utilisez cela pour confirmer que le niveau et le style d\'enseignement conviennent avant d\'engager de l\'argent.
+- **Examens pour développeurs (pages des éditeurs, vérifiées le 20 décembre 2026) :** [Microsoft Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) (examen AI-103, 100 minutes, prix selon le pays ; l
+- **Vérifiez la langue de l\'examen avant de réserver :** AWS indique que les versions italienne et allemande de l\'[examen AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) sont retirées après le 15 octobre 2026, et Google propose Generative AI Leader en anglais, japon
+- **Prévisualisez d\'abord :** la plupart des plateformes permettent d\'échantillonner le contenu avant l\'achat. Utilisez cela pour confirmer que le style d\'enseignement et la profondeur conviennent avant d\'engager de l\'argent.
+- **DeepLearning.AI :** cours d\'IA et de machine learning ciblés, cours courts (le catalogue en liste plus de 100) et certificats professionnels, y compris le prompt engineering, avec les formules d\'abonnement Pro et Team — consultez chaque fiche et la page d\'abonnement pour les conditions d\'accès
+- **Payer un certificat avant d\'avoir prévisualisé le cours.** La plupart des plateformes permettent de consulter une partie du contenu. Confirmez que le niveau et le style d\'enseignement conviennent avant de dépenser quoi que ce soit.
+- **Sauter le matériel gratuit et trop payer.** Une partie du meilleur contenu de fondamentaux en IA est gratuite. Essayez l\'option gratuite avant de supposer qu\'un cours payant est meilleur.
+- [Microsoft Learn: AI-103](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) — informations sur l\'examen.
+- [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) — informations sur l\'examen.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) — informations sur l\'examen.
+- [Google Cloud: Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) — informations sur l\'examen.
+- **支払う前にプレビューしましょう。** 有料プラットフォームの多くは、購入前にコース教材の一部を確認できます。これを使って、お金を投じる前に水準と指導スタイルが合うかを確認してください。
+- **開発者向けの試験（各社ページを2026年12月20日に確認）：** [Microsoft Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/)（試験AI-103、100分、料金は国ごと。役割ベースのMicrosoft認定は、無料のオンライン評価で更新しないと失効します）、[AWS Certified Machine Learning Eng
+- **予約前に試験の言語を確認：** AWSによると、[AI Practitioner試験](https://aws.amazon.com/certification/certified-ai-practitioner/)のイタリア語版とドイツ語版は2026年10月15日より後に廃止されます。GoogleのGenerative AI Leaderは英語・日本語・スペイン語で掲載されています。コースの修了証は受講の証明であり、資格認定は別に行われる監督付き試験です。MicrosoftのAI-901のページはPythonの構文に慣れていることも想定しています。
+- **まずプレビューする：** 多くのプラットフォームは購入前に教材の一部を試せます。これを使って、お金を投じる前に指導スタイルと深さが合うかを確認してください。
+- **DeepLearning.AI：** prompt engineeringを含む、的を絞ったAIおよび機械学習のコース、短期コース（カタログには100以上が掲載）、専門資格。ProとTeamの会員プランがあり、利用条件と料金は各コースのページと会員ページで確認してください。2026年12月20日時点で、コースページのProは年払いで月25米ドル、月払いで月30米ドル（税が別途かかる場合あり）です。採点課題と証明書にはProが必要です。
+- **コースをプレビューする前に証明書に支払う。** 多くのプラットフォームは教材の一部を確認できます。何かに支出する前に、水準と指導スタイルが合うことを確認してください。
+- **無料教材を飛ばして払いすぎる。** 最も高く評価されているAIの基礎コンテンツの一部は無料です。有料コースの方がよいと決めつける前に、無料の選択肢を試してください。
+- [Microsoft Learn: AI-103](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) — 試験の情報.
+- [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) — 試験の情報.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) — 試験の情報.
+- [Google Cloud: Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) — 試験の情報.
+- [JDLA G検定](https://www.jdla.org/certificate/general/) — 受験料と試験形式。
+- [JDLA E資格](https://www.jdla.org/certificate/engineer/) — 受験料と受験条件。
+- [GUGA 生成AIパスポート](https://guga.or.jp/generativeaiexam/) — 受験料と試験日程。
+- 日本で受けられるAI関連の資格には何がありますか？
+- 日本ディープラーニング協会（JDLA）の[G検定](https://www.jdla.org/certificate/general/)は受験料が一般13,200円・学生5,500円で、受験資格はありません。同協会の[E資格](https://www.jdla.org/certificate/engineer/)は33,000円（学生22,000円、会員27,500円）で、過去2年以内にJDLA認定プログラムを修了していることが必要です。[生成AIパスポート](https://guga.or.jp/generativeaiexam/)（GUGA）は11,000円（学生5,500円）、オンライン
+- **付费之前先预览。** 大多数付费平台允许在购买前试看部分课程材料。利用这一点,在投入资金之前确认难度和教学风格是否合适。
+- **面向开发者的考试（以发证方页面为准，2026年12月20日核对）：** [Microsoft Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/)（考试 AI-103，100 分钟，价格因国家而异；Microsoft 的角色类认证需通过免费在线评估续期，否则会过期）、[AWS Certified Machine Learning Engin
+- **预约前先确认考试语言：** AWS 说明 [AI Practitioner 考试](https://aws.amazon.com/certification/certified-ai-practitioner/)的意大利语和德语版本在 2026 年 10 月 15 日之后停用；Google 列出的 Generative AI Leader 考试语言为英语、日语和西班牙语。课程结业证书只证明你学完了课程，认证考试是单独的监考测试。Microsoft 的 AI-901 页面还要求熟悉 Python 语法。
+- **先预览再决定:** 大多数平台允许在购买前试看部分材料。利用这一点,在投入资金之前确认教学风格和深度是否合适。
+- **DeepLearning.AI:** 聚焦的 AI 与机器学习课程、短课程(目录列出 100 多门)和专业证书,包括 prompt engineering,设有 Pro 和 Team 会员方案——访问条件和价格请看各课程页面与会员页面。截至 2026 年 12 月 20 日，课程页面列出的 Pro 价格为按年付费每月 25 美元、按月付费每月 30 美元（税费另计）；评分作业和证书需要 Pro。
+- **在预览课程之前就为证书付费。** 大多数平台允许试看部分材料。在花任何钱之前,先确认难度和教学风格是否合适。
+- **跳过免费材料而多花钱。** 一些口碑最好的 AI 基础内容是免费的。在断定付费课程更好之前,先试试免费的选项。
+- [Microsoft Learn: AI-103](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) — 考试信息.
+- [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) — 考试信息.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) — 考试信息.
+- [Google Cloud: Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) — 考试信息.
+- **Previsualiza antes de pagar.** La mayoría de las plataformas de pago te permiten ver parte del material del curso antes de comprarlo. Úsalo para confirmar que el nivel y el estilo de enseñanza encajan antes de comprometer dinero.
+- **Haz un curso gratuito si** eres nuevo en IA, exploras un cambio de carrera, o quieres confirmar que el tema encaja antes de comprometer dinero o tiempo.
+- **Exámenes para desarrolladores (páginas de los emisores, revisadas el 20 de diciembre de 2026):** [Microsoft Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) (examen AI-103, 100 minutos, precio 
+- **Comprueba el idioma del examen antes de reservar:** AWS indica que las versiones en italiano y alemán del [examen AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) se retiran después del 15 de octubre de 2026, y Google ofrece Generative AI Leader en inglés, japonés 
+- **Previsualiza primero:** la mayoría de las plataformas te permiten probar el material antes de comprar. Úsalo para confirmar que el estilo de enseñanza y la profundidad encajan antes de comprometer dinero.
+- **DeepLearning.AI:** cursos enfocados de IA y machine learning, cursos cortos (el catálogo lista más de 100) y certificados profesionales, incluyendo prompt engineering, con planes de membresía Pro y Team — consulta cada ficha y la página de membresía para ver condiciones de acceso y precios. A 20 d
+- **Pagar por un certificado antes de previsualizar el curso.** La mayoría de las plataformas te permiten ver parte del material. Confirma que el nivel y el estilo de enseñanza encajan antes de gastar nada.
+- **Saltarte el material gratuito y pagar de más.** Parte del mejor contenido de fundamentos de IA es gratuito. Prueba la opción gratuita antes de asumir que un curso de pago es mejor.
+- [Microsoft Learn: AI-103](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) — datos del examen.
+- [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) — datos del examen.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) — datos del examen.
+- [Google Cloud: Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) — datos del examen.
+- **Escolha pelo objetivo.**
+- **Veja uma prévia antes de pagar.** A maioria das plataformas pagas permite ver parte do material do curso antes de comprá-lo. Use isso para confirmar que o nível e o estilo de ensino combinam antes de comprometer dinheiro.
+- **Exames para desenvolvedores (páginas dos emissores, verificadas em 20 de dezembro de 2026):** [Microsoft Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) (exame AI-103, 100 minutos, preço confo
+- **Confira o idioma do exame antes de agendar:** a AWS informa que as versões em italiano e alemão do [exame AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) são descontinuadas depois de 15 de outubro de 2026, e o Google oferece o Generative AI Leader em inglês, japon
+- **Veja a prévia primeiro:** a maioria das plataformas permite testar o material antes de comprar. Use isso para confirmar que o estilo de ensino e a profundidade combinam antes de comprometer dinheiro.
+- **DeepLearning.AI:** cursos focados de IA e machine learning, cursos curtos (o catálogo lista mais de 100) e certificados profissionais, incluindo prompt engineering, com planos de assinatura Pro e Team — confira em cada página e na página de assinatura as condições de acesso e os preços. Em 20 de d
+- **Pagar por um certificado antes de ver a prévia do curso.** A maioria das plataformas permite ver parte do material. Confirme que o nível e o estilo de ensino combinam antes de gastar qualquer coisa.
+- **Pular o material gratuito e pagar a mais.** Parte do melhor conteúdo de fundamentos de IA é gratuito. Teste a opção gratuita antes de presumir que um curso pago é melhor.
+- [Microsoft Learn: AI-103](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) — dados do exame.
+- [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) — dados do exame.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) — dados do exame.
+- [Google Cloud: Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) — dados do exame.
+- **عاين قبل أن تدفع.** تتيح معظم المنصات المدفوعة معاينة جزء من مادة الدورة قبل الشراء. استخدم هذا للتأكد من أن المستوى وأسلوب التدريس مناسبان قبل الالتزام بالمال.
+- **اختبارات للمطوّرين (صفحات الجهات المُصدِرة، دُقّقت في 20 ديسمبر 2026):** ‏[Microsoft Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) (الاختبار AI-103، مدته 100 دقيقة، والسعر حسب الدولة؛ تنتهي 
+- **تحقق من لغة الاختبار قبل الحجز:** تذكر AWS أن النسختين الإيطالية والألمانية من [اختبار AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/) تتوقفان بعد 15 أكتوبر 2026، وتعرض Google اختبار Generative AI Leader بالإنجليزية واليابانية والإسبانية. شهادة إتمام الدورة تُثبت 
+- **DeepLearning.AI:** دورات مُركَّزة في الذكاء الاصطناعي والتعلّم الآلي، ودورات قصيرة (يُدرج الكتالوج أكثر من 100) وشهادات مهنية، بما فيها هندسة الأوامر، مع خطتَي عضوية Pro وTeam — راجع صفحة كل دورة وصفحة العضوية لمعرفة شروط الوصول والأسعار. في 20 ديسمبر 2026 كانت صفحة الدورة تعرض خطة Pro بسعر 25 دول
+- **الدفع مقابل شهادة قبل معاينة الدورة.** تتيح معظم المنصات معاينة جزء من المادة. تأكد من أن المستوى وأسلوب التدريس مناسبان قبل إنفاق أي شيء.
+- [Microsoft Learn: AI-103](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) — بيانات الاختبار.
+- [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) — بيانات الاختبار.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) — بيانات الاختبار.
+- [Google Cloud: Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) — بيانات الاختبار.
+- **지불 전에 미리 보십시오.** 대부분의 유료 플랫폼에서는 구매 전에 강좌 자료 일부를 확인할 수 있습니다. 비용을 지불하기 전에 수준과 교육 방식이 맞는지 확인하십시오.
+- **개발자용 시험(발급 기관 페이지, 2026년 12월 20일 확인):** [Microsoft Azure AI Apps and Agents Developer Associate](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/)(시험 AI-103, 100분, 가격은 국가별로 다름. Microsoft의 역할 기반 자격증은 무료 온라인 평가로 갱신하지 않으면 만료됨), [AWS Certified 
+- **예약 전에 시험 언어를 확인하십시오:** AWS는 [AI Practitioner 시험](https://aws.amazon.com/certification/certified-ai-practitioner/)의 이탈리아어와 독일어 버전이 2026년 10월 15일 이후 종료된다고 안내하며, Google은 Generative AI Leader를 영어·일본어·스페인어로 제공한다고 안내합니다. 강좌 수료증은 강좌를 마쳤다는 증명이고, 자격증은 별도의 감독 시험입니다. Microsoft의 AI-901 페이지는 Python 문법에 익숙할 것도 
+- **먼저 미리 보십시오:** 대부분의 플랫폼에서는 구매 전에 자료 일부를 체험할 수 있습니다. 비용을 지불하기 전에 교육 방식과 깊이가 맞는지 확인하십시오.
+- **DeepLearning.AI:** prompt engineering을 포함한 집중적인 AI 및 머신러닝 강좌, 단기 강좌(카탈로그에 100개 이상 등재), 전문 수료증을 제공하며 Pro와 Team 멤버십 플랜이 있습니다 — 이용 조건과 가격은 각 강좌 페이지와 멤버십 페이지에서 확인하십시오. 2026년 12월 20일 기준 강좌 페이지의 Pro 요금은 연간 결제 시 월 25 USD, 월간 결제 시 월 30 USD(세금 별도 가능)이며, 평가 과제와 수료증에는 Pro가 필요합니다.
+- **강좌를 미리 보기 전에 수료증 비용을 지불하는 것.** 대부분의 플랫폼에서는 자료 일부를 확인할 수 있습니다. 아무것도 지출하기 전에 수준과 교육 방식이 맞는지 확인하십시오.
+- **무료 자료를 건너뛰고 더 많이 지불하는 것.** 최고의 AI 기초 콘텐츠 중 일부는 무료입니다. 유료 강좌가 더 좋다고 가정하기 전에 무료 옵션을 이용해 보십시오.
+- [Microsoft Learn: AI-103](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/) — 시험 정보.
+- [AWS Certified Machine Learning Engineer – Associate](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) — 시험 정보.
+- [AWS Certified Generative AI Developer – Professional](https://aws.amazon.com/certification/certified-generative-ai-developer-professional/) — 시험 정보.
+- [Google Cloud: Professional Machine Learning Engineer](https://cloud.google.com/learn/certification/machine-learning-engineer) — 시험 정보.
+- [AICE](https://aice.study/info/aice) — KT·한국경제신문 AI 자격 안내.
+- [한국데이터산업진흥원 ADsP](https://www.dataq.or.kr/www/sub/a_06.do) — 문항 수와 시험 시간.
+- [K-MOOC](https://www.kmooc.kr/) — 온라인 공개강좌와 이수증.
+- 국내에서 준비할 수 있는 AI·데이터 자격과 무료 강좌에는 무엇이 있습니까?
+- [AICE](https://aice.study/info/aice)는 KT와 한국경제신문이 운영하는 AI 자격으로, 공식 사이트에서 국가공인 자격이라고 안내합니다. 공인 적용 등급과 응시료는 접수 전에 공식 사이트에서 확인하십시오. 데이터 분석 입문 자격인 [ADsP](https://www.dataq.or.kr/www/sub/a_06.do)는 한국데이터산업진흥원이 시행하며 객관식 50문항, 90분입니다. 강좌는 [K-MOOC](https://www.kmooc.kr/)에서 온라인으로 수강할 수 있고, 일부 강좌는 이수증을 발급합니다(이
