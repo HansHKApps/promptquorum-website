@@ -117,7 +117,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         callouts: [
           { type: 'Warning', label: 'Silent Failures', text: 'Prompts fail silently — they return plausible-sounding wrong answers instead of throwing errors. Your error logs won\'t catch these.' },
-          { type: 'Did You Know', label: 'Hallucination Trigger', text: 'Asking a model for factual claims (statistics, names, dates) without providing source data invites invented answers; putting the source text in the prompt removes the need to guess.' },
+          { type: 'Did You Know', label: 'Hallucination Trigger', text: 'Asking a model for factual claims (statistics, names, dates) without providing source data invites invented answers; putting the source text in the prompt reduces the need to guess.' },
         ],
       },
 
@@ -2535,7 +2535,7 @@ require_code_owner_reviews: true`,
           },
           {
             q: 'Quels outils aident à automatiser la revue de prompts ?',
-            a: 'PromptLayer propose des flux d\'approbation sur les labels de version protégés, et Braintrust lance des évaluations en CI. GitHub Actions et GitLab CI appliquent les policies. Les outils de security scanning (détection injection regex) et hallucinations (flagging affirmations) s\'intègrent en pipeline CI. PromptQuorum supporte la comparaison multi-modèle qui aide les reviewers : lancez contre 3+ modèles et comparez les sorties pour détecte les divergences.'
+            a: 'PromptLayer propose des flux d\'approbation sur les labels de version protégés, et Braintrust lance des évaluations en CI. GitHub Actions et GitLab CI appliquent les policies. Les outils de security scanning (détection injection regex) et hallucinations (flagging affirmations) s\'intègrent en pipeline CI. PromptQuorum supporte la comparaison multi-modèle qui aide les reviewers : lancez contre 3+ modèles et comparez les sorties pour détecter les divergences.'
           },
           {
             q: 'Un seul reviewer peut-il approuver un prompt ?',
@@ -2901,6 +2901,7 @@ require_code_owner_reviews: true`,
         id: 'regional-considerations',
         title: '地域別コンプライアンスとプロンプトレビュー',
         content: [
+          '本セクションは一般的な情報であり、法的助言ではありません。',
           '**日本（AI事業者ガイドライン）：** 経済産業省（METI）と総務省は「AI事業者ガイドライン」を公表しており、説明責任と透明性を重視しています。Gitのコミット履歴にレビューコメントと承認理由を残すと、この方針を裏付ける記録になりますが、ガイドラインへの適合を保証するものではありません。適用される版は両省のサイトで確認してください。ローカル推論（LM Studio、Ollama）はデータの外部送信を減らせますが、適合は構成全体で判断されます。',
           '**東アジア（データ主権）：** マレーシア（PDPA）、シンガポール（PDPA）、韓国（PIPA）などは、個人データの越境移転に関する規則を設けています。共通点は、機密データを国外に送る際に注意が必要なことです。プロンプトレビューのセキュリティチェック項目に「このプロンプトは機密データを国外のAPIに送信するか？」を含めることは、一つの対応策になります。具体的な要件は各国の法令と専門家の助言で確認してください。',
           '**グローバル対応：** 日本を拠点に国際展開するチームは、EU（GDPR・AI Act）など各地域の要件を踏まえた統合チェックリスト項目を検討できます。バージョン管理されたレビュー記録は監査対応の助けになりますが、各規制の要件を自動的に満たすものではありません。テストスイートをローカルで実行すれば、機密データが外部APIに送信される機会を減らせます。',
