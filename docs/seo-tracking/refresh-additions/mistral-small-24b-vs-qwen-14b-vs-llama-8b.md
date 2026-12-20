@@ -1,0 +1,419 @@
+
+## 2026-12-20 (vs origin/main)
+- Mistral 24B vs Qwen 14B vs Llama 8B: 2026 Benchmarks
+- Benchmarks, tool calling and reasoning compared: Llama 3.1 8B (4.9 GB), Qwen3 14B (9.3 GB), Mistral Small 24B (14 GB). Pick by your GPU\'s VRAM.
+- On 12 GB of VRAM run Qwen3 14B; on 6–8 GB, Llama 3.1 8B; on 16 GB or more, Mistral Small 24B is the larger-model option.
+- Pick by VRAM: Llama 3.1 8B (4.9 GB) for 6–8 GB cards, Qwen3 14B (9.3 GB) for 12 GB, Mistral Small 24B (14 GB) for 16 GB or more. Qwen3 14B and Mistral Small 3 are effectively tied on base-model MMLU (81.1 vs 80.7).
+- Llama 3.1 8B Q4_K_M: 4.9 GB, ~96 tok/s on RTX 4090 (Database Mart test), MMLU 66.7% — for 6–8 GB cards
+- Qwen3 14B Q4_K_M: 9.3 GB, ~62 tok/s on RTX 4080 16 GB (Glukhov test), MMLU 81.1% — for 12 GB cards
+- Mistral Small 3 24B Q4_K_M: 14 GB, MMLU 80.7% — for 16 GB cards and up, with limited context at 16 GB
+- Wählen Sie nach VRAM: Llama 3.1 8B (4,9 GB) für 6–8 GB, Qwen3 14B (9,3 GB) für 12 GB, Mistral Small 24B (14 GB) ab 16 GB. Qwen3 14B und Mistral Small 3 liegen beim MMLU der Basismodelle praktisch gleichauf (81,1 vs. 80,7).
+- Llama 3.1 8B Q4_K_M: 4,9 GB, ~96 tok/s auf RTX 4090 (Test von Database Mart), MMLU 66,7 % — für 6–8-GB-Karten
+- Qwen3 14B Q4_K_M: 9,3 GB, ~62 tok/s auf RTX 4080 16 GB (Test von Glukhov), MMLU 81,1 % — für 12-GB-Karten
+- Mistral Small 3 24B Q4_K_M: 14 GB, MMLU 80,7 % — ab 16 GB, bei 16 GB mit begrenztem Kontext
+- Choisissez selon la VRAM : Llama 3.1 8B (4,9 Go) pour 6–8 Go, Qwen3 14B (9,3 Go) pour 12 Go, Mistral Small 24B (14 Go) à partir de 16 Go. Qwen3 14B et Mistral Small 3 sont à égalité au MMLU des modèles de base (81,1 contre 80,7).
+- Llama 3.1 8B Q4_K_M : 4,9 Go, ~96 tok/s sur RTX 4090 (test Database Mart), MMLU 66,7 % — pour cartes 6–8 Go
+- Qwen3 14B Q4_K_M : 9,3 Go, ~62 tok/s sur RTX 4080 16 Go (test Glukhov), MMLU 81,1 % — pour cartes 12 Go
+- Mistral Small 3 24B Q4_K_M : 14 Go, MMLU 80,7 % — à partir de 16 Go, avec un contexte limité à 16 Go
+- VRAMで選びます。6〜8 GBならLlama 3.1 8B（4.9 GB）、12 GBならQwen3 14B（9.3 GB）、16 GB以上ならMistral Small 24B（14 GB）です。ベースモデルのMMLUはQwen3 14BとMistral Small 3がほぼ同等です（81.1対80.7）。
+- Llama 3.1 8B Q4_K_M：4.9 GB、RTX 4090で約96 tok/s（Database Martの測定）、MMLU 66.7% — 6〜8 GBカード向け
+- Qwen3 14B Q4_K_M：9.3 GB、RTX 4080 16 GBで約62 tok/s（Glukhov氏の測定）、MMLU 81.1% — 12 GBカード向け
+- Mistral Small 3 24B Q4_K_M：14 GB、MMLU 80.7% — 16 GB以上向け。16 GBではコンテキストに制約があります
+- 按显存选择：6–8 GB 用 Llama 3.1 8B（4.9 GB），12 GB 用 Qwen3 14B（9.3 GB），16 GB 以上用 Mistral Small 24B（14 GB）。基础模型的 MMLU 上，Qwen3 14B 与 Mistral Small 3 基本持平（81.1 对 80.7）。
+- Llama 3.1 8B Q4_K_M：4.9 GB，RTX 4090 上约 96 tok/s（Database Mart 测试），MMLU 66.7%——适合 6–8 GB 显卡
+- Qwen3 14B Q4_K_M：9.3 GB，RTX 4080 16 GB 上约 62 tok/s（Glukhov 测试），MMLU 81.1%——适合 12 GB 显卡
+- Mistral Small 3 24B Q4_K_M：14 GB，MMLU 80.7%——需要 16 GB 以上，16 GB 时上下文受限
+- Llama 3.1 8B at Q4_K_M is a 4.9 GB download and reached ~96 tok/s on an RTX 4090 in a Database Mart test — the only model in this group for 6 GB cards
+- Qwen3 14B at Q4_K_M is 9.3 GB and scores 81.1% MMLU (base model) — the fit for 12 GB cards such as the RTX 3060 12 GB or RTX 4070
+- Mistral Small 3 24B at Q4_K_M is 14 GB and reaches 80.7% MMLU (base model) — it needs 16 GB or more; Mistral Small 3.1 and 3.2 are 15 GB
+- The choice between these three models is primarily a VRAM decision. At Q4_K_M, the Ollama downloads are 4.9 GB for Llama 3.1 8B, 9.3 GB for Qwen3 14B and 14 GB for Mistral Small 3 24B (the mistral-small:24b tag; 3.1 and 3.2 are 15 GB). Context memory comes on top, so the tiers are 6–8 GB cards (Llam
+- Published speeds are not like-for-like. Database Mart measured 95.51 tok/s for llama3.1:8b on an RTX 4090. Rost Glukhov measured 61.85 tok/s for qwen3:14b and 18.51 tok/s for mistral-small3.2:24b on an RTX 4080 16 GB with 19,000 tokens of context, where the Mistral model ran 18% on the CPU. PromptQu
+- The MMLU spread is narrower than the VRAM spread. In vendor-reported base-model numbers, Qwen3 14B scores 81.1 and Mistral Small 3 24B 80.7, both about 14 points above Llama 3.1 8B at 66.7. The figures come from different reports and evaluation setups, so treat the 0.4-point difference as a tie.
+- Context length can change which card is enough. Ollama defaults to 4k tokens below 24 GiB of VRAM and recommends at least 64,000 for agents and coding tools. At 19,000 tokens, qwen3:14b used 12 GB in Glukhov\'s test, so run ollama ps and check that the PROCESSOR column reads 100% GPU.
+- 3.2: ~19 tok/s (4080, part CPU)
+- <strong>Llama 3.1 8B wins on VRAM efficiency.</strong> At 4.9 GB Q4_K_M it is the only model in this group that fits a 6 GB card with headroom for a 4k token context window. It scores 66.7% on MMLU and ran at about 96 tok/s on an RTX 4090 in Database Mart\'s test. For chat, quick coding queries and 
+- <strong>Mistral Small 24B is the larger-model option for 16 GB cards.</strong> The Mistral Small 3 base model scores 80.7 on MMLU, level with Qwen3 14B on that benchmark, from a 14 GB download instead of 9.3 GB. The extra size is the reason to consider it, not a measured MMLU lead, so test both on y
+- <strong>Tool calling.</strong> Mistral Small 3.2 ships a more robust function-calling template and, per its model card, scores 69.06% on MMLU Pro and 92.90% on HumanEval Plus (Pass@5). Ollama\'s mistral-small:24b tag is Mistral Small 3 (14 GB); 3.2 is the separate mistral-small3.2 tag (15 GB). In th
+- <strong>A separate test.</strong> Docker published a tool-selection evaluation in June 2025, run on a MacBook Pro M4 Max: qwen3:14b Q4_K_M reached an F1 score of 0.971 and llama3.1:8b Q4_K_M 0.793, with no Mistral Small result reported. Qwen3 14B averaged about 142 seconds per interaction there, so 
+- <strong>Newer releases.</strong> Mistral Small 4 (2026) is a 119B mixture-of-experts model with 6.5B parameters activated per token and weights of about 121 GB, so it is not a successor for a single consumer GPU. In the 12 GB class, Ollama now lists Ministral 3 14B (9.1 GB, Apache 2.0, tools, 256K c
+- Mistral Small 3 at Q4_K_M (14 GB) loads on a 16 GB card, but only about 2 GB remain for context. In Glukhov\'s test, the 15 GB Mistral Small 3.2 at 19,000 tokens of context needed 19 GB and ran 18% on the CPU. On MMLU the base models are level (80.7 vs 81.1), so keep the context short or use Qwen3 1
+- For tool calling on 12 GB of VRAM, use Qwen3 14B: it scores highest of the three in the Berkeley BFCL data (41.03 FC mode, against 37.15 for Mistral-Small-2506 and 25.83 for Llama 3.1 8B in prompt mode) and reached 0.971 F1 in Docker\'s test. With 16 GB or more, Mistral Small 3.2 is the larger optio
+- Qwen3 14B, unless you specifically need Qwen2.5-Coder. Qwen3 14B is the newer model, adds a switchable thinking mode, and its model card states it outperforms Qwen2.5-Instruct in non-thinking mode on math, code and commonsense reasoning. It runs at 9.3 GB in Q4_K_M, so the 12 GB VRAM guidance on thi
+- Yes. Mistral Small 3.2 (mid-2025) improves instruction following and function calling over 3.1 at the same 24B size, with Apache-2.0 weights. Mistral Small 4 (2026) is a 119B mixture-of-experts model with about 121 GB of weights, so it does not fit a 16 GB card.
+- Is there a Qwen 24B model?
+- No Qwen library on Ollama offered one on 20 December 2026. Qwen3 comes in 0.6B, 1.7B, 4B, 8B, 14B, 30B and 32B (plus 235B), and Qwen3.6 starts at 27B. The 24B model in this comparison is Mistral Small; the nearest Qwen choices are 14B for 12 GB cards and 30B (19 GB) for 24 GB cards.
+- Which of these models handle languages other than English?
+- Llama 3.1 officially supports eight languages: English, German, French, Italian, Portuguese, Hindi, Spanish and Thai. Qwen3 states support for 100+ languages. The Mistral Small 3 base model card reports MMLU of 78.86 for Spanish, 78.03 for French, 77.69 for German, 74.46 for Japanese, 70.35 for Chin
+- [Qwen3 Technical Report, Table 5 (arXiv 2505.09388)](https://arxiv.org/abs/2505.09388)
+- [The Llama 3 Herd of Models (arXiv 2407.21783)](https://arxiv.org/abs/2407.21783)
+- [Mistral-Small-24B-Base-2501 model card](https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501)
+- [Mistral-Small-3.2-24B-Instruct-2506 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)
+- [Mistral-Small-4-119B-2603 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Llama-3.1-8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B)
+- [Berkeley Function Calling Leaderboard data](https://gorilla.cs.berkeley.edu/data_overall.csv)
+- [Docker blog: local LLM tool-calling evaluation](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)
+- [Database Mart: Ollama benchmark on RTX 4090](https://www.databasemart.com/blog/ollama-gpu-benchmark-rtx4090)
+- [Rost Glukhov: LLMs on a 16 GB GPU with Ollama](https://www.glukhov.org/llm-performance/benchmarks/choosing-best-llm-for-ollama-on-16gb-vram-gpu/)
+- [Ollama docs: context length](https://docs.ollama.com/context-length)
+- [Ollama: mistral-small](https://ollama.com/library/mistral-small)
+- [Ollama: llama3.1](https://ollama.com/library/llama3.1)
+- [Ollama: qwen3](https://ollama.com/library/qwen3)
+- [Ollama: ministral-3](https://ollama.com/library/ministral-3)
+- [Ollama: qwen3.5](https://ollama.com/library/qwen3.5)
+- [Ollama: gemma4](https://ollama.com/library/gemma4)
+- Mistral 24B vs Qwen 14B vs Llama 8B: Benchmarks 2026
+- Benchmarks, Tool Calling und Reasoning im Vergleich: Llama 3.1 8B (4,9 GB), Qwen3 14B (9,3 GB), Mistral Small 24B (14 GB). Wählen Sie nach VRAM.
+- Mit 12 GB VRAM nehmen Sie Qwen3 14B, mit 6–8 GB Llama 3.1 8B; ab 16 GB ist Mistral Small 24B die Option mit dem größeren Modell.
+- Wählen Sie nach VRAM: Llama 3.1 8B (4,9 GB) für 6–8 GB, Qwen3 14B (9,3 GB) für 12 GB, Mistral Small 24B (14 GB) ab 16 GB. Qwen3 14B und Mistral Small 3 liegen beim MMLU der Basismodelle praktisch gleichauf (81,1 vs. 80,7).
+- Llama 3.1 8B Q4_K_M: 4,9 GB, ~96 tok/s auf RTX 4090 (Test von Database Mart), MMLU 66,7 % — für 6–8-GB-Karten
+- Qwen3 14B Q4_K_M: 9,3 GB, ~62 tok/s auf RTX 4080 16 GB (Test von Glukhov), MMLU 81,1 % — für 12-GB-Karten
+- Mistral Small 3 24B Q4_K_M: 14 GB, MMLU 80,7 % — ab 16 GB, bei 16 GB mit begrenztem Kontext
+- Llama 3.1 8B in Q4_K_M ist ein 4,9-GB-Download und erreichte im Test von Database Mart ~96 tok/s auf einer RTX 4090 — das einzige Modell der Gruppe für 6-GB-Karten
+- Qwen3 14B in Q4_K_M hat 9,3 GB und erzielt 81,1 % MMLU (Basismodell) — passend für 12-GB-Karten wie RTX 3060 12 GB oder RTX 4070
+- Mistral Small 3 24B in Q4_K_M hat 14 GB und erreicht 80,7 % MMLU (Basismodell) — braucht 16 GB oder mehr; Mistral Small 3.1 und 3.2 haben 15 GB
+- Die Wahl zwischen diesen drei Modellen ist vor allem eine VRAM-Entscheidung. In Q4_K_M sind die Ollama-Downloads 4,9 GB für Llama 3.1 8B, 9,3 GB für Qwen3 14B und 14 GB für Mistral Small 3 24B (Tag mistral-small:24b; 3.1 und 3.2 haben 15 GB). Der Kontextspeicher kommt hinzu; daraus ergeben sich 6–8-
+- Die veröffentlichten Geschwindigkeiten sind nicht direkt vergleichbar. Database Mart maß für llama3.1:8b 95,51 tok/s auf einer RTX 4090. Rost Glukhov maß auf einer RTX 4080 16 GB bei 19.000 Tokens Kontext 61,85 tok/s für qwen3:14b und 18,51 tok/s für mistral-small3.2:24b, wobei das Mistral-Modell zu
+- Der MMLU-Abstand ist kleiner als der VRAM-Abstand. Nach den vom Hersteller berichteten Basismodell-Werten erzielt Qwen3 14B 81,1 und Mistral Small 3 24B 80,7, beide rund 14 Punkte über Llama 3.1 8B mit 66,7. Die Werte stammen aus verschiedenen Berichten und Auswertungen; die Differenz von 0,4 Punkte
+- Die Kontextlänge kann entscheiden, welche Karte reicht. Ollama nutzt unter 24 GiB VRAM standardmäßig 4k Tokens und empfiehlt für Agenten und Coding-Tools mindestens 64.000. Bei 19.000 Tokens belegte qwen3:14b im Test von Glukhov 12 GB; prüfen Sie daher mit ollama ps, ob in der Spalte PROCESSOR 100% 
+- 3.2: ~19 tok/s (4080, teils CPU)
+- <strong>Llama 3.1 8B gewinnt bei der VRAM-Effizienz.</strong> Mit 4,9 GB in Q4_K_M ist es das einzige Modell dieser Gruppe, das auf eine 6-GB-Karte passt und Platz für ein 4k-Token-Kontextfenster lässt. Es erzielt 66,7 % auf MMLU und lief im Test von Database Mart mit rund 96 tok/s auf einer RTX 409
+- <strong>Mistral Small 24B ist die Option mit dem größeren Modell für 16-GB-Karten.</strong> Das Basismodell von Mistral Small 3 erzielt 80,7 auf MMLU, gleichauf mit Qwen3 14B, bei 14 GB Download statt 9,3 GB. Die zusätzliche Größe ist der Grund, es in Betracht zu ziehen, kein gemessener MMLU-Vorspru
+- <strong>Tool Calling.</strong> Mistral Small 3.2 bringt ein robusteres Function-Calling-Template und erzielt laut Model Card 69,06 % auf MMLU Pro sowie 92,90 % auf HumanEval Plus (Pass@5). Das Ollama-Tag mistral-small:24b ist Mistral Small 3 (14 GB); 3.2 hat das eigene Tag mistral-small3.2 (15 GB). 
+- <strong>Ein weiterer Test.</strong> Docker veröffentlichte im Juni 2025 eine Auswertung zur Tool-Auswahl auf einem MacBook Pro M4 Max: qwen3:14b Q4_K_M erreichte einen F1-Wert von 0,971 und llama3.1:8b Q4_K_M 0,793; für Mistral Small wird kein Ergebnis genannt. Qwen3 14B brauchte dort im Schnitt run
+- <strong>Neuere Releases.</strong> Mistral Small 4 (2026) ist ein Mixture-of-Experts-Modell mit 119B Parametern, von denen 6,5B je Token aktiv sind, und rund 121 GB Gewichten – kein Nachfolger für eine einzelne Consumer-GPU. In der 12-GB-Klasse listet Ollama inzwischen Ministral 3 14B (9,1 GB, Apache
+- Mistral Small 3 in Q4_K_M (14 GB) lädt auf einer 16-GB-Karte, für den Kontext bleiben aber nur etwa 2 GB. Im Test von Glukhov brauchte das 15 GB große Mistral Small 3.2 bei 19.000 Tokens Kontext 19 GB und lief zu 18 % auf der CPU. Beim MMLU liegen die Basismodelle gleichauf (80,7 vs. 81,1); halten S
+- Für Tool Calling mit 12 GB VRAM nehmen Sie Qwen3 14B: Es hat in den Berkeley-BFCL-Daten den höchsten Wert der drei (41,03 im FC-Modus gegenüber 37,15 für Mistral-Small-2506 und 25,83 für Llama 3.1 8B im Prompt-Modus) und erreichte im Docker-Test einen F1-Wert von 0,971. Ab 16 GB ist Mistral Small 3.
+- Qwen3 14B, sofern Sie nicht gezielt Qwen2.5-Coder benötigen. Qwen3 14B ist das neuere Modell, bietet einen schaltbaren Denkmodus, und laut Model Card übertrifft es Qwen2.5-Instruct im Nicht-Denkmodus bei Mathematik, Code und Alltagslogik. Es läuft mit 9,3 GB in Q4_K_M, sodass die 12-GB-VRAM-Empfehlu
+- Ja. Mistral Small 3.2 (Mitte 2025) verbessert gegenüber 3.1 Instruktionsbefolgung und Function Calling bei gleicher Größe von 24B, mit Apache-2.0-Gewichten. Mistral Small 4 (2026) ist ein Mixture-of-Experts-Modell mit 119B Parametern und etwa 121 GB Gewichten und passt daher nicht auf eine 16-GB-Kar
+- Gibt es ein Qwen-Modell mit 24B?
+- In den am 20. Dezember 2026 geprüften Qwen-Bibliotheken auf Ollama nicht. Qwen3 gibt es in 0,6B, 1,7B, 4B, 8B, 14B, 30B und 32B (dazu 235B), und Qwen3.6 beginnt bei 27B. Das 24B-Modell in diesem Vergleich ist Mistral Small; die nächstliegenden Qwen-Optionen sind 14B für 12-GB-Karten und 30B (19 GB) 
+- Welches der Modelle eignet sich für Deutsch?
+- Llama 3.1 unterstützt offiziell acht Sprachen, darunter Deutsch. Qwen3 gibt Unterstützung für über 100 Sprachen an. Die Model Card des Mistral-Small-3-Basismodells nennt für deutsches MMLU 77,69 Punkte; testen Sie alle drei mit Ihren eigenen deutschen Texten.
+- [Qwen3 Technical Report, Table 5 (arXiv 2505.09388)](https://arxiv.org/abs/2505.09388)
+- [The Llama 3 Herd of Models (arXiv 2407.21783)](https://arxiv.org/abs/2407.21783)
+- [Mistral-Small-24B-Base-2501 model card](https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501)
+- [Mistral-Small-3.2-24B-Instruct-2506 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)
+- [Mistral-Small-4-119B-2603 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Llama-3.1-8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B)
+- [Berkeley Function Calling Leaderboard data](https://gorilla.cs.berkeley.edu/data_overall.csv)
+- [Docker blog: local LLM tool-calling evaluation](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)
+- [Database Mart: Ollama benchmark on RTX 4090](https://www.databasemart.com/blog/ollama-gpu-benchmark-rtx4090)
+- [Rost Glukhov: LLMs on a 16 GB GPU with Ollama](https://www.glukhov.org/llm-performance/benchmarks/choosing-best-llm-for-ollama-on-16gb-vram-gpu/)
+- [Ollama docs: context length](https://docs.ollama.com/context-length)
+- [Ollama: mistral-small](https://ollama.com/library/mistral-small)
+- [Ollama: llama3.1](https://ollama.com/library/llama3.1)
+- [Ollama: qwen3](https://ollama.com/library/qwen3)
+- [Ollama: ministral-3](https://ollama.com/library/ministral-3)
+- [Ollama: qwen3.5](https://ollama.com/library/qwen3.5)
+- [Ollama: gemma4](https://ollama.com/library/gemma4)
+- Mistral 24B vs Qwen 14B vs Llama 8B : benchmarks 2026
+- Benchmarks, appel d\'outils et raisonnement comparés : Llama 3.1 8B (4,9 Go), Qwen3 14B (9,3 Go), Mistral Small 24B (14 Go). Choisissez selon la VRAM.
+- Avec 12 Go de VRAM, prenez Qwen3 14B ; avec 6–8 Go, Llama 3.1 8B ; à partir de 16 Go, Mistral Small 24B est l\'option plus grande.
+- Choisissez selon la VRAM : Llama 3.1 8B (4,9 Go) pour 6–8 Go, Qwen3 14B (9,3 Go) pour 12 Go, Mistral Small 24B (14 Go) à partir de 16 Go. Qwen3 14B et Mistral Small 3 sont à égalité au MMLU des modèles de base (81,1 contre 80,7).
+- Llama 3.1 8B Q4_K_M : 4,9 Go, ~96 tok/s sur RTX 4090 (test Database Mart), MMLU 66,7 % — pour cartes 6–8 Go
+- Qwen3 14B Q4_K_M : 9,3 Go, ~62 tok/s sur RTX 4080 16 Go (test Glukhov), MMLU 81,1 % — pour cartes 12 Go
+- Mistral Small 3 24B Q4_K_M : 14 Go, MMLU 80,7 % — à partir de 16 Go, avec un contexte limité à 16 Go
+- Llama 3.1 8B en Q4_K_M pèse 4,9 Go et a atteint ~96 tok/s sur RTX 4090 dans un test de Database Mart — le seul modèle du groupe pour les cartes 6 Go
+- Qwen3 14B en Q4_K_M pèse 9,3 Go et obtient 81,1 % au MMLU (modèle de base) — adapté aux cartes 12 Go comme la RTX 3060 12 Go ou la RTX 4070
+- Mistral Small 3 24B en Q4_K_M pèse 14 Go et atteint 80,7 % au MMLU (modèle de base) — il faut 16 Go ou plus ; Mistral Small 3.1 et 3.2 pèsent 15 Go
+- Le choix entre ces trois modèles est avant tout une question de VRAM. En Q4_K_M, les téléchargements Ollama font 4,9 Go pour Llama 3.1 8B, 9,3 Go pour Qwen3 14B et 14 Go pour Mistral Small 3 24B (tag mistral-small:24b ; les 3.1 et 3.2 font 15 Go). La mémoire du contexte s\'ajoute : cartes 6–8 Go (Ll
+- Les vitesses publiées ne sont pas directement comparables. Database Mart a mesuré 95,51 tok/s pour llama3.1:8b sur une RTX 4090. Rost Glukhov a mesuré, sur une RTX 4080 16 Go avec 19 000 tokens de contexte, 61,85 tok/s pour qwen3:14b et 18,51 tok/s pour mistral-small3.2:24b, ce dernier tournant à 18
+- L\'écart de MMLU est plus étroit que l\'écart de VRAM. Selon les chiffres de modèles de base publiés par les éditeurs, Qwen3 14B obtient 81,1 et Mistral Small 3 24B 80,7, soit environ 14 points au-dessus de Llama 3.1 8B (66,7). Ces chiffres viennent de rapports et de protocoles différents : l\'écart
+- La longueur du contexte peut décider de la carte nécessaire. Sous 24 GiB de VRAM, Ollama utilise par défaut 4k tokens et recommande au moins 64 000 pour les agents et les outils de code. À 19 000 tokens, qwen3:14b occupait 12 Go dans le test de Glukhov ; vérifiez avec ollama ps que la colonne PROCES
+- 3.2 : ~19 tok/s (4080, part CPU)
+- <strong>Llama 3.1 8B gagne en efficacité VRAM.</strong> Avec 4,9 Go en Q4_K_M, c\'est le seul modèle de ce groupe qui tient sur une carte 6 Go avec de la marge pour une fenêtre de 4k tokens. Il obtient 66,7 % au MMLU et a tourné à environ 96 tok/s sur RTX 4090 dans le test de Database Mart. Pour le 
+- <strong>Mistral Small 24B est l\'option du plus grand modèle pour les cartes 16 Go.</strong> Le modèle de base Mistral Small 3 obtient 80,7 au MMLU, au niveau de Qwen3 14B, pour 14 Go à télécharger au lieu de 9,3 Go. La taille supplémentaire est la raison de l\'envisager, pas une avance mesurée au M
+- <strong>Appel d\'outils.</strong> Mistral Small 3.2 fournit un modèle d\'appel de fonctions plus robuste et, selon sa fiche, obtient 69,06 % au MMLU Pro et 92,90 % sur HumanEval Plus (Pass@5). Le tag mistral-small:24b d\'Ollama correspond à Mistral Small 3 (14 Go) ; la 3.2 a son propre tag mistral-s
+- <strong>Un autre test.</strong> Docker a publié en juin 2025 une évaluation du choix d\'outils sur un MacBook Pro M4 Max : qwen3:14b Q4_K_M atteint un score F1 de 0,971 et llama3.1:8b Q4_K_M 0,793, sans résultat indiqué pour Mistral Small. Qwen3 14B y mettait en moyenne environ 142 secondes par inte
+- <strong>Versions plus récentes.</strong> Mistral Small 4 (2026) est un modèle à mélange d\'experts de 119B de paramètres, dont 6,5B activés par token, avec environ 121 Go de poids : ce n\'est pas un successeur pour une seule carte grand public. Dans la classe 12 Go, Ollama propose désormais Ministra
+- Mistral Small 3 en Q4_K_M (14 Go) se charge sur une carte 16 Go, mais il ne reste qu\'environ 2 Go pour le contexte. Dans le test de Glukhov, Mistral Small 3.2 (15 Go) avec 19 000 tokens de contexte demandait 19 Go et tournait à 18 % sur le processeur. Au MMLU, les modèles de base sont à égalité (80
+- Pour l\'appel d\'outils avec 12 Go de VRAM, prenez Qwen3 14B : c\'est le mieux classé des trois dans les données BFCL de Berkeley (41,03 en mode FC, contre 37,15 pour Mistral-Small-2506 et 25,83 pour Llama 3.1 8B en mode prompt) et il a atteint 0,971 en F1 dans le test de Docker. À partir de 16 Go, 
+- Qwen3 14B, sauf si vous avez précisément besoin de Qwen2.5-Coder. Qwen3 14B est le modèle plus récent, ajoute un mode de réflexion activable, et sa fiche indique qu\'il surpasse Qwen2.5-Instruct en mode sans réflexion en mathématiques, code et raisonnement de bon sens. Il tient en 9,3 Go en Q4_K_M :
+- Oui. Mistral Small 3.2 (mi-2025) améliore le suivi des instructions et l\'appel de fonctions par rapport à la 3.1, à taille identique de 24B, avec des poids sous licence Apache 2.0. Mistral Small 4 (2026) est un modèle à mélange d\'experts de 119B de paramètres, avec environ 121 Go de poids : il ne 
+- Existe-t-il un modèle Qwen 24B ?
+- Pas dans les bibliothèques Qwen d\'Ollama consultées le 20 décembre 2026. Qwen3 existe en 0,6B, 1,7B, 4B, 8B, 14B, 30B et 32B (plus 235B), et Qwen3.6 commence à 27B. Le modèle 24B de ce comparatif est Mistral Small ; les choix Qwen les plus proches sont le 14B pour les cartes 12 Go et le 30B (19 Go)
+- Lequel de ces modèles gère bien le français ?
+- Llama 3.1 prend officiellement en charge huit langues, dont le français. Qwen3 annonce plus de 100 langues. La fiche du modèle de base Mistral Small 3 indique 78,03 au MMLU en français ; testez les trois sur vos propres textes.
+- [Qwen3 Technical Report, Table 5 (arXiv 2505.09388)](https://arxiv.org/abs/2505.09388)
+- [The Llama 3 Herd of Models (arXiv 2407.21783)](https://arxiv.org/abs/2407.21783)
+- [Mistral-Small-24B-Base-2501 model card](https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501)
+- [Mistral-Small-3.2-24B-Instruct-2506 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)
+- [Mistral-Small-4-119B-2603 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Llama-3.1-8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B)
+- [Berkeley Function Calling Leaderboard data](https://gorilla.cs.berkeley.edu/data_overall.csv)
+- [Docker blog: local LLM tool-calling evaluation](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)
+- [Database Mart: Ollama benchmark on RTX 4090](https://www.databasemart.com/blog/ollama-gpu-benchmark-rtx4090)
+- [Rost Glukhov: LLMs on a 16 GB GPU with Ollama](https://www.glukhov.org/llm-performance/benchmarks/choosing-best-llm-for-ollama-on-16gb-vram-gpu/)
+- [Ollama docs: context length](https://docs.ollama.com/context-length)
+- [Ollama: mistral-small](https://ollama.com/library/mistral-small)
+- [Ollama: llama3.1](https://ollama.com/library/llama3.1)
+- [Ollama: qwen3](https://ollama.com/library/qwen3)
+- [Ollama: ministral-3](https://ollama.com/library/ministral-3)
+- [Ollama: qwen3.5](https://ollama.com/library/qwen3.5)
+- [Ollama: gemma4](https://ollama.com/library/gemma4)
+- Mistral・Qwen 14B・Llama 8B比較2026
+- ベンチマーク・ツール呼び出し・推論を比較。Llama 3.1 8Bは4.9 GB、Qwen3 14Bは9.3 GB、Mistral Small 24Bは14 GB。VRAMで選びます。
+- VRAM 12 GBならQwen3 14B、6〜8 GBならLlama 3.1 8Bです。16 GB以上では、より大きなMistral Small 24Bが選択肢になります。
+- VRAMで選びます。6〜8 GBならLlama 3.1 8B（4.9 GB）、12 GBならQwen3 14B（9.3 GB）、16 GB以上ならMistral Small 24B（14 GB）です。ベースモデルのMMLUはQwen3 14BとMistral Small 3がほぼ同等です（81.1対80.7）。
+- Llama 3.1 8B Q4_K_M：4.9 GB、RTX 4090で約96 tok/s（Database Martの測定）、MMLU 66.7% — 6〜8 GBカード向け
+- Qwen3 14B Q4_K_M：9.3 GB、RTX 4080 16 GBで約62 tok/s（Glukhov氏の測定）、MMLU 81.1% — 12 GBカード向け
+- Mistral Small 3 24B Q4_K_M：14 GB、MMLU 80.7% — 16 GB以上向け。16 GBではコンテキストに制約があります
+- Llama 3.1 8B（Q4_K_M）はダウンロード4.9 GBで、Database Martの測定ではRTX 4090で約96 tok/sでした。このグループで6 GBカードに使える唯一のモデルです
+- Qwen3 14B（Q4_K_M）は9.3 GBで、MMLUは81.1%（ベースモデル）です。RTX 3060 12 GBやRTX 4070などの12 GBカードに合います
+- Mistral Small 3 24B（Q4_K_M）は14 GBで、MMLUは80.7%（ベースモデル）です。16 GB以上が必要で、Mistral Small 3.1と3.2は15 GBです
+- この3モデルの選択は、主にVRAMで決まります。Q4_K_MのOllamaダウンロードは、Llama 3.1 8Bが4.9 GB、Qwen3 14Bが9.3 GB、Mistral Small 3 24B（mistral-small:24bタグ）が14 GBで、3.1と3.2は15 GBです。コンテキスト用のメモリが別に必要なため、目安は6〜8 GB（Llama 3.1 8B）、10〜12 GB（Qwen3 14B）、16 GB以上（Mistral Small）です。
+- 公開されている速度は条件がそろっていません。Database MartはRTX 4090でllama3.1:8bを95.51 tok/sと測定しています。Rost Glukhov氏はRTX 4080 16 GB、コンテキスト19,000トークンで、qwen3:14bが61.85 tok/s、mistral-small3.2:24bが18.51 tok/s（18%がCPU処理）と報告しています。PromptQuorumはこれらのテストを実施していません。RTX 3060 12 GBに収まるのはLlama 3.1 8BとQwen3 14Bのみで、Mistral SmallはCPU RAMへのあふれ
+- MMLUの差はVRAMの差より小さくなります。各社公表のベースモデル値では、Qwen3 14Bが81.1、Mistral Small 3 24Bが80.7で、どちらもLlama 3.1 8Bの66.7を約14ポイント上回ります。数値は異なるレポートと評価条件によるため、0.4ポイントの差は同等とみなしてください。
+- コンテキスト長によって必要なカードが変わります。OllamaはVRAM 24 GiB未満では既定で4kトークンを使い、エージェントやコーディングツールには64,000以上を推奨しています。Glukhov氏の測定では19,000トークンでqwen3:14bが12 GBを使用したため、ollama psのPROCESSOR列が100% GPUになっているか確認してください。
+- 3.2：約19 tok/s（4080、一部CPU）
+- <strong>VRAM効率ではLlama 3.1 8Bが有利です。</strong>Q4_K_Mで4.9 GBと、4kトークンのコンテキストウィンドウの余裕を残して6 GBカードに収まる唯一のモデルです。MMLUは66.7%で、Database Martの測定ではRTX 4090で約96 tok/sでした。限られたハードウェアでのチャット、簡単なコーディング質問、日常利用に適しています。
+- <strong>Mistral Small 24Bは、16 GBカード向けの大きなモデルの選択肢です。</strong>Mistral Small 3のベースモデルはMMLU 80.7でQwen3 14Bと同水準ですが、ダウンロードは9.3 GBではなく14 GBです。検討する理由はサイズの大きさであり、測定されたMMLUの優位ではないため、16 GBカードを割り当てる前に自分のプロンプトで両方を試してください。RTX 4090 24 GBなら、より高ビットの量子化でも収まります。
+- <strong>ツール呼び出し。</strong>Mistral Small 3.2はより堅牢な関数呼び出しテンプレートを備え、モデルカードによればMMLU Proで69.06%、HumanEval Plus（Pass@5）で92.90%です。Ollamaのmistral-small:24bタグはMistral Small 3（14 GB）で、3.2はmistral-small3.2という別タグ（15 GB）です。Berkeley Function Calling Leaderboardのデータファイル（V4、2026年12月20日確認）では、FCモードでQwen3-14Bが41.03、Mis
+- <strong>別のテスト。</strong>Dockerは2025年6月に、MacBook Pro M4 Maxでのツール選択評価を公開しました。F1スコアはqwen3:14b Q4_K_Mが0.971、llama3.1:8b Q4_K_Mが0.793で、Mistral Smallの結果は示されていません。同テストでQwen3 14Bは1回のやり取りに平均約142秒かかり、精度の代わりに待ち時間が増えています。リーダーボードの版や採点は変わります。PromptQuorumはどちらのテストも実施していません。
+- <strong>新しいリリース。</strong>Mistral Small 4（2026年）は119Bパラメータ（1トークンあたりの有効分は6.5B）のMixture-of-Expertsモデルで、重みは約121 GBあり、一般向けGPU1枚の後継にはなりません。12 GBクラスでは、OllamaにMinistral 3 14B（9.1 GB、Apache 2.0、ツール対応、256Kコンテキスト）、Qwen3.5 9B（6.6 GB、ツールと思考に対応）、Gemma 4 12B（7.7 GB）が掲載されています。Qwen3.5に14Bサイズはなく、Qwen3.6は27B（18 GB）からで
+- Mistral Small 3のQ4_K_M（14 GB）は16 GBカードに読み込めますが、コンテキスト用は約2 GBしか残りません。Glukhov氏の測定では、15 GBのMistral Small 3.2は19,000トークンで19 GBを必要とし、18%がCPU処理になりました。MMLUはベースモデルで同等（80.7対81.1）なので、コンテキストを短く保つかQwen3 14Bを使ってください。
+- VRAM 12 GBでのツール呼び出しはQwen3 14Bを選びます。BerkeleyのBFCLデータで3モデル中最も高く（FCモードで41.03。Mistral-Small-2506は37.15、Llama 3.1 8Bはプロンプトモードで25.83）、DockerのテストではF1 0.971でした。16 GB以上ならMistral Small 3.2がより大きな選択肢です。スコアに頼る前に、自分のツールスキーマで試してください。
+- Qwen2.5-Coderが特に必要な場合を除き、Qwen3 14Bです。Qwen3 14Bはより新しいモデルで、切り替え可能な思考モードを備え、モデルカードでは非思考モードでも数学・コード・常識推論でQwen2.5-Instructを上回るとされています。Q4_K_Mで9.3 GBなので、このページの12 GB VRAMの目安がそのまま当てはまります。Qwen2.5 14BもOllamaで引き続き配布されており、ダウンロードは9.0 GB、コンテキストウィンドウは32Kです。
+- はい。Mistral Small 3.2（2025年中頃）は、同じ24Bサイズで3.1より指示追従と関数呼び出しが改善され、重みはApache 2.0です。Mistral Small 4（2026年）は119BのMixture-of-Expertsモデルで重みは約121 GBあり、16 GBカードには収まりません。
+- 2026年12月20日に確認したOllamaのQwenライブラリにはありません。Qwen3は0.6B、1.7B、4B、8B、14B、30B、32B（ほかに235B）で、Qwen3.6は27Bからです。この比較の24BはMistral Smallです。近いQwenは、12 GBカードなら14B、24 GBカードなら30B（19 GB）です。
+- Llama 3.1の公式対応言語は8つ（英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語）で、日本語は含まれません。Qwen3は100以上の言語への対応を掲げています。Mistral Small 3のベースモデルカードでは日本語MMLUが74.46です。自分の日本語の文章で試して選んでください。
+- [Qwen3 Technical Report, Table 5 (arXiv 2505.09388)](https://arxiv.org/abs/2505.09388)
+- [The Llama 3 Herd of Models (arXiv 2407.21783)](https://arxiv.org/abs/2407.21783)
+- [Mistral-Small-24B-Base-2501 model card](https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501)
+- [Mistral-Small-3.2-24B-Instruct-2506 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)
+- [Mistral-Small-4-119B-2603 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Llama-3.1-8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B)
+- [Berkeley Function Calling Leaderboard data](https://gorilla.cs.berkeley.edu/data_overall.csv)
+- [Docker blog: local LLM tool-calling evaluation](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)
+- [Database Mart: Ollama benchmark on RTX 4090](https://www.databasemart.com/blog/ollama-gpu-benchmark-rtx4090)
+- [Rost Glukhov: LLMs on a 16 GB GPU with Ollama](https://www.glukhov.org/llm-performance/benchmarks/choosing-best-llm-for-ollama-on-16gb-vram-gpu/)
+- [Ollama docs: context length](https://docs.ollama.com/context-length)
+- [Ollama: mistral-small](https://ollama.com/library/mistral-small)
+- [Ollama: llama3.1](https://ollama.com/library/llama3.1)
+- [Ollama: qwen3](https://ollama.com/library/qwen3)
+- [Ollama: ministral-3](https://ollama.com/library/ministral-3)
+- [Ollama: qwen3.5](https://ollama.com/library/qwen3.5)
+- [Ollama: gemma4](https://ollama.com/library/gemma4)
+- Mistral、Qwen 14B、Llama 8B对比2026
+- 对比基准测试、工具调用与推理：Llama 3.1 8B 为 4.9 GB，Qwen3 14B 为 9.3 GB，Mistral Small 24B 为 14 GB。按显存选择适合你的模型。
+- 12 GB 显存选 Qwen3 14B，6–8 GB 选 Llama 3.1 8B；16 GB 及以上可选体量更大的 Mistral Small 24B。
+- 按显存选择：6–8 GB 用 Llama 3.1 8B（4.9 GB），12 GB 用 Qwen3 14B（9.3 GB），16 GB 以上用 Mistral Small 24B（14 GB）。基础模型的 MMLU 上，Qwen3 14B 与 Mistral Small 3 基本持平（81.1 对 80.7）。
+- Llama 3.1 8B Q4_K_M：4.9 GB，RTX 4090 上约 96 tok/s（Database Mart 测试），MMLU 66.7%——适合 6–8 GB 显卡
+- Qwen3 14B Q4_K_M：9.3 GB，RTX 4080 16 GB 上约 62 tok/s（Glukhov 测试），MMLU 81.1%——适合 12 GB 显卡
+- Mistral Small 3 24B Q4_K_M：14 GB，MMLU 80.7%——需要 16 GB 以上，16 GB 时上下文受限
+- Llama 3.1 8B（Q4_K_M）下载为 4.9 GB，在 Database Mart 的测试中于 RTX 4090 上约 96 tok/s——该组中唯一适合 6 GB 显卡的模型
+- Qwen3 14B（Q4_K_M）为 9.3 GB，MMLU 81.1%（基础模型）——适合 RTX 3060 12 GB、RTX 4070 等 12 GB 显卡
+- Mistral Small 3 24B（Q4_K_M）为 14 GB，MMLU 80.7%（基础模型）——需要 16 GB 或以上；Mistral Small 3.1 和 3.2 为 15 GB
+- 这三个模型之间的选择主要取决于显存。Q4_K_M 下的 Ollama 下载大小为：Llama 3.1 8B 4.9 GB，Qwen3 14B 9.3 GB，Mistral Small 3 24B（mistral-small:24b 标签）14 GB，3.1 和 3.2 为 15 GB。上下文还需额外显存，因此大致对应 6–8 GB（Llama 3.1 8B）、10–12 GB（Qwen3 14B）和 16 GB 以上（Mistral Small）。
+- 公开的速度数据测试条件并不一致。Database Mart 在 RTX 4090 上测得 llama3.1:8b 为 95.51 tok/s。Rost Glukhov 在 RTX 4080 16 GB、19,000 token 上下文下测得 qwen3:14b 为 61.85 tok/s，mistral-small3.2:24b 为 18.51 tok/s，且后者有 18% 在 CPU 上运行。PromptQuorum 并未运行这些测试。RTX 3060 12 GB 上只能放下 Llama 3.1 8B 和 Qwen3 14B；Mistral Small 需要 16 GB 显卡以避免溢出到 C
+- MMLU 的差距小于显存的差距。按厂商公布的基础模型数据，Qwen3 14B 为 81.1，Mistral Small 3 24B 为 80.7，都比 Llama 3.1 8B 的 66.7 高约 14 分。这些数字来自不同的报告和评测设置，因此 0.4 分的差异应视为持平。
+- 上下文长度会影响需要哪张显卡。显存低于 24 GiB 时，Ollama 默认使用 4k token，并建议智能体和编程工具至少设为 64,000。在 Glukhov 的测试中，19,000 token 时 qwen3:14b 占用 12 GB，请用 ollama ps 确认 PROCESSOR 列显示 100% GPU。
+- 3.2：约 19 tok/s（4080，部分 CPU）
+- <strong>Llama 3.1 8B 在显存效率上胜出。</strong>Q4_K_M 下仅 4.9 GB，是该组中唯一能装入 6 GB 显卡并为 4k token 上下文窗口留出余量的模型。MMLU 为 66.7%，在 Database Mart 的测试中于 RTX 4090 上约 96 tok/s。适合在受限硬件上聊天、处理简单编程问题和日常使用。
+- <strong>Mistral Small 24B 是 16 GB 显卡上更大模型的选择。</strong>Mistral Small 3 基础模型的 MMLU 为 80.7，与 Qwen3 14B 持平，但下载为 14 GB 而非 9.3 GB。考虑它的理由是体量更大，而不是实测的 MMLU 领先，因此在投入 16 GB 显卡之前，请用你自己的提示词测试两者。在 RTX 4090 24 GB 上，它也可使用更高位数的量化。
+- <strong>工具调用。</strong>Mistral Small 3.2 带来更稳健的函数调用模板，据其模型卡，MMLU Pro 为 69.06%，HumanEval Plus（Pass@5）为 92.90%。Ollama 的 mistral-small:24b 标签是 Mistral Small 3（14 GB），3.2 使用单独的 mistral-small3.2 标签（15 GB）。在 Berkeley Function Calling Leaderboard 的数据文件中（V4，2026 年 12 月 20 日查阅），FC 模式下 Qwen3-14B 为 41.03、Mistra
+- <strong>另一项测试。</strong>Docker 于 2025 年 6 月发布了在 MacBook Pro M4 Max 上进行的工具选择评测：qwen3:14b Q4_K_M 的 F1 为 0.971，llama3.1:8b Q4_K_M 为 0.793，未给出 Mistral Small 的结果。该测试中 Qwen3 14B 平均每次交互约需 142 秒，准确度是以延迟换来的。榜单版本和评分会变化，且 PromptQuorum 并未运行这两项测试。
+- <strong>较新的发布。</strong>Mistral Small 4（2026 年）是 119B 参数的混合专家模型，每个 token 激活 6.5B，权重约 121 GB，因此不是单张消费级显卡的后继。12 GB 档方面，Ollama 现已列出 Ministral 3 14B（9.1 GB，Apache 2.0，支持工具，256K 上下文）、Qwen3.5 9B（6.6 GB，支持工具和思考）和 Gemma 4 12B（7.7 GB）。Qwen3.5 没有 14B 规格，Qwen3.6 从 27B（18 GB）起步。
+- Mistral Small 3 的 Q4_K_M（14 GB）能在 16 GB 显卡上加载，但留给上下文的只有约 2 GB。在 Glukhov 的测试中，15 GB 的 Mistral Small 3.2 在 19,000 token 上下文下需要 19 GB，有 18% 在 CPU 上运行。基础模型的 MMLU 持平（80.7 对 81.1），因此请缩短上下文或改用 Qwen3 14B。
+- 12 GB 显存做工具调用请用 Qwen3 14B：在 Berkeley BFCL 数据中它是三者最高（FC 模式 41.03；Mistral-Small-2506 为 37.15，Llama 3.1 8B 提示模式为 25.83），在 Docker 的测试中 F1 达 0.971。16 GB 以上，Mistral Small 3.2 是更大的选择。依赖任何分数之前，请先用自己的工具模式测试。
+- 选 Qwen3 14B，除非你明确需要 Qwen2.5-Coder。Qwen3 14B 是较新的模型，带有可切换的思考模式，其模型卡称在非思考模式下于数学、代码和常识推理上优于 Qwen2.5-Instruct。它在 Q4_K_M 下占 9.3 GB，因此本页针对 12 GB 显存的建议同样适用。Qwen2.5 14B 仍在 Ollama 上提供，下载 9.0 GB，上下文窗口 32K。
+- 有。Mistral Small 3.2（2025 年中）在同为 24B 的规模下，指令遵循和函数调用优于 3.1，权重采用 Apache 2.0 许可。Mistral Small 4（2026 年）是 119B 混合专家模型，权重约 121 GB，无法放入 16 GB 显卡。
+- 2026 年 12 月 20 日查阅的 Ollama Qwen 模型库中没有。Qwen3 提供 0.6B、1.7B、4B、8B、14B、30B 和 32B（另有 235B），Qwen3.6 从 27B 起步。本对比中的 24B 模型是 Mistral Small；最接近的 Qwen 选择是 12 GB 显卡用 14B，24 GB 显卡用 30B（19 GB）。
+- Llama 3.1 官方支持八种语言（英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语、泰语），不包括中文。Qwen3 称支持 100 多种语言。Mistral Small 3 基础模型卡给出的中文 MMLU 为 70.35。请用自己的中文内容测试后再选。
+- [Qwen3 Technical Report, Table 5 (arXiv 2505.09388)](https://arxiv.org/abs/2505.09388)
+- [The Llama 3 Herd of Models (arXiv 2407.21783)](https://arxiv.org/abs/2407.21783)
+- [Mistral-Small-24B-Base-2501 model card](https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501)
+- [Mistral-Small-3.2-24B-Instruct-2506 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)
+- [Mistral-Small-4-119B-2603 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Llama-3.1-8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B)
+- [Berkeley Function Calling Leaderboard data](https://gorilla.cs.berkeley.edu/data_overall.csv)
+- [Docker blog: local LLM tool-calling evaluation](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)
+- [Database Mart: Ollama benchmark on RTX 4090](https://www.databasemart.com/blog/ollama-gpu-benchmark-rtx4090)
+- [Rost Glukhov: LLMs on a 16 GB GPU with Ollama](https://www.glukhov.org/llm-performance/benchmarks/choosing-best-llm-for-ollama-on-16gb-vram-gpu/)
+- [Ollama docs: context length](https://docs.ollama.com/context-length)
+- [Ollama: mistral-small](https://ollama.com/library/mistral-small)
+- [Ollama: llama3.1](https://ollama.com/library/llama3.1)
+- [Ollama: qwen3](https://ollama.com/library/qwen3)
+- [Ollama: ministral-3](https://ollama.com/library/ministral-3)
+- [Ollama: qwen3.5](https://ollama.com/library/qwen3.5)
+- [Ollama: gemma4](https://ollama.com/library/gemma4)
+- Mistral 24B vs Qwen 14B vs Llama 8B: benchmarks 2026
+- Benchmarks, tool calling e raciocínio comparados: Llama 3.1 8B (4,9 GB), Qwen3 14B (9,3 GB), Mistral Small 24B (14 GB). Escolha pela sua VRAM.
+- Com 12 GB de VRAM, use o Qwen3 14B; com 6–8 GB, o Llama 3.1 8B; a partir de 16 GB, o Mistral Small 24B é a opção maior.
+- Escolha pela VRAM: Llama 3.1 8B (4,9 GB) para 6–8 GB, Qwen3 14B (9,3 GB) para 12 GB e Mistral Small 24B (14 GB) a partir de 16 GB. Qwen3 14B e Mistral Small 3 empatam na prática no MMLU de modelo base (81,1 contra 80,7).
+- Llama 3.1 8B Q4_K_M: 4,9 GB, ~96 tok/s na RTX 4090 (teste da Database Mart), MMLU 66,7% — para placas de 6–8 GB
+- Qwen3 14B Q4_K_M: 9,3 GB, ~62 tok/s na RTX 4080 16 GB (teste de Glukhov), MMLU 81,1% — para placas de 12 GB
+- Mistral Small 3 24B Q4_K_M: 14 GB, MMLU 80,7% — a partir de 16 GB, com contexto limitado em 16 GB
+- Llama 3.1 8B em Q4_K_M é um download de 4,9 GB e chegou a ~96 tok/s em uma RTX 4090 em um teste da Database Mart — o único modelo do grupo para placas de 6 GB
+- Qwen3 14B em Q4_K_M ocupa 9,3 GB e marca 81,1% no MMLU (modelo base) — adequado a placas de 12 GB como RTX 3060 12 GB ou RTX 4070
+- Mistral Small 3 24B em Q4_K_M ocupa 14 GB e alcança 80,7% no MMLU (modelo base) — exige 16 GB ou mais; Mistral Small 3.1 e 3.2 ocupam 15 GB
+- A escolha entre esses três modelos é principalmente uma questão de VRAM. Em Q4_K_M, os downloads do Ollama são 4,9 GB para o Llama 3.1 8B, 9,3 GB para o Qwen3 14B e 14 GB para o Mistral Small 3 24B (tag mistral-small:24b; 3.1 e 3.2 ocupam 15 GB). A memória do contexto vem por cima: placas de 6–8 GB 
+- As velocidades publicadas não são diretamente comparáveis. A Database Mart mediu 95,51 tok/s para llama3.1:8b em uma RTX 4090. Rost Glukhov mediu, em uma RTX 4080 de 16 GB com 19.000 tokens de contexto, 61,85 tok/s para qwen3:14b e 18,51 tok/s para mistral-small3.2:24b, que rodou 18% na CPU. A Promp
+- A diferença no MMLU é menor que a diferença de VRAM. Nos números de modelos base divulgados pelos fabricantes, o Qwen3 14B marca 81,1 e o Mistral Small 3 24B 80,7, ambos cerca de 14 pontos acima do Llama 3.1 8B (66,7). Os números vêm de relatórios e protocolos diferentes, então a diferença de 0,4 po
+- O tamanho do contexto pode decidir qual placa basta. Abaixo de 24 GiB de VRAM, o Ollama usa 4k tokens por padrão e recomenda pelo menos 64.000 para agentes e ferramentas de programação. Com 19.000 tokens, o qwen3:14b usou 12 GB no teste de Glukhov; confira com ollama ps se a coluna PROCESSOR mostra 
+- 3.2: ~19 tok/s (4080, parte CPU)
+- <strong>O Llama 3.1 8B vence em eficiência de VRAM.</strong> Com 4,9 GB em Q4_K_M, é o único modelo deste grupo que cabe em uma placa de 6 GB com margem para uma janela de contexto de 4k tokens. Marca 66,7% no MMLU e rodou a cerca de 96 tok/s em uma RTX 4090 no teste da Database Mart. Para chat, ped
+- <strong>O Mistral Small 24B é a opção do modelo maior para placas de 16 GB.</strong> O modelo base Mistral Small 3 marca 80,7 no MMLU, no mesmo nível do Qwen3 14B, com download de 14 GB em vez de 9,3 GB. O tamanho extra é o motivo para considerá-lo, não uma vantagem medida no MMLU; teste os dois com
+- <strong>Tool calling.</strong> O Mistral Small 3.2 traz um template de function calling mais robusto e, segundo seu model card, marca 69,06% no MMLU Pro e 92,90% no HumanEval Plus (Pass@5). A tag mistral-small:24b do Ollama é o Mistral Small 3 (14 GB); a 3.2 tem tag própria, mistral-small3.2 (15 GB)
+- <strong>Outro teste.</strong> A Docker publicou em junho de 2025 uma avaliação de escolha de ferramentas em um MacBook Pro M4 Max: o qwen3:14b Q4_K_M chegou a F1 de 0,971 e o llama3.1:8b Q4_K_M a 0,793, sem resultado informado para o Mistral Small. Ali o Qwen3 14B levou em média cerca de 142 segundo
+- <strong>Lançamentos mais recentes.</strong> O Mistral Small 4 (2026) é um modelo de mistura de especialistas com 119B parâmetros, 6,5B ativados por token e cerca de 121 GB de pesos, portanto não é um sucessor para uma única GPU de consumo. Na classe de 12 GB, o Ollama agora lista o Ministral 3 14B (
+- O Mistral Small 3 em Q4_K_M (14 GB) carrega em uma placa de 16 GB, mas sobram apenas cerca de 2 GB para o contexto. No teste de Glukhov, o Mistral Small 3.2 (15 GB) com 19.000 tokens de contexto precisou de 19 GB e rodou 18% na CPU. No MMLU os modelos base empatam (80,7 contra 81,1); mantenha o cont
+- Para tool calling com 12 GB de VRAM, use o Qwen3 14B: é o mais bem pontuado dos três nos dados BFCL de Berkeley (41,03 no modo FC, contra 37,15 do Mistral-Small-2506 e 25,83 do Llama 3.1 8B no modo prompt) e chegou a F1 de 0,971 no teste da Docker. A partir de 16 GB, o Mistral Small 3.2 é a opção ma
+- O Qwen3 14B, a menos que você precise especificamente do Qwen2.5-Coder. O Qwen3 14B é o modelo mais novo, traz um modo de pensamento alternável e seu model card afirma que supera o Qwen2.5-Instruct no modo sem pensamento em matemática, código e raciocínio de senso comum. Ele usa 9,3 GB em Q4_K_M, en
+- Sim. O Mistral Small 3.2 (meados de 2025) melhora o seguimento de instruções e o function calling em relação ao 3.1, no mesmo tamanho de 24B e com pesos Apache 2.0. O Mistral Small 4 (2026) é um modelo de mistura de especialistas com 119B parâmetros e cerca de 121 GB de pesos, portanto não cabe em u
+- Existe um modelo Qwen de 24B?
+- Não nas bibliotecas Qwen do Ollama consultadas em 20 de dezembro de 2026. O Qwen3 vem em 0,6B, 1,7B, 4B, 8B, 14B, 30B e 32B (além de 235B), e o Qwen3.6 começa em 27B. O modelo de 24B desta comparação é o Mistral Small; as opções Qwen mais próximas são 14B para placas de 12 GB e 30B (19 GB) para plac
+- Qual desses modelos serve para português?
+- O Llama 3.1 oferece suporte oficial a oito idiomas, entre eles o português. O Qwen3 declara mais de 100 idiomas. O model card do Mistral Small 3 cita o português entre os idiomas suportados, mas não traz um MMLU em português; teste os três com seus próprios textos.
+- [Qwen3 Technical Report, Table 5 (arXiv 2505.09388)](https://arxiv.org/abs/2505.09388)
+- [The Llama 3 Herd of Models (arXiv 2407.21783)](https://arxiv.org/abs/2407.21783)
+- [Mistral-Small-24B-Base-2501 model card](https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501)
+- [Mistral-Small-3.2-24B-Instruct-2506 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)
+- [Mistral-Small-4-119B-2603 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Llama-3.1-8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B)
+- [Berkeley Function Calling Leaderboard data](https://gorilla.cs.berkeley.edu/data_overall.csv)
+- [Docker blog: local LLM tool-calling evaluation](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)
+- [Database Mart: Ollama benchmark on RTX 4090](https://www.databasemart.com/blog/ollama-gpu-benchmark-rtx4090)
+- [Rost Glukhov: LLMs on a 16 GB GPU with Ollama](https://www.glukhov.org/llm-performance/benchmarks/choosing-best-llm-for-ollama-on-16gb-vram-gpu/)
+- [Ollama docs: context length](https://docs.ollama.com/context-length)
+- [Ollama: mistral-small](https://ollama.com/library/mistral-small)
+- [Ollama: llama3.1](https://ollama.com/library/llama3.1)
+- [Ollama: qwen3](https://ollama.com/library/qwen3)
+- [Ollama: ministral-3](https://ollama.com/library/ministral-3)
+- [Ollama: qwen3.5](https://ollama.com/library/qwen3.5)
+- [Ollama: gemma4](https://ollama.com/library/gemma4)
+- Mistral 24B vs Qwen 14B vs Llama 8B: benchmarks 2026
+- Benchmarks, tool calling y razonamiento comparados: Llama 3.1 8B (4,9 GB), Qwen3 14B (9,3 GB), Mistral Small 24B (14 GB). Elige según tu VRAM.
+- Con 12 GB de VRAM usa Qwen3 14B; con 6–8 GB, Llama 3.1 8B; desde 16 GB, Mistral Small 24B es la opción del modelo más grande.
+- Elige por VRAM: Llama 3.1 8B (4,9 GB) para 6–8 GB, Qwen3 14B (9,3 GB) para 12 GB y Mistral Small 24B (14 GB) desde 16 GB. Qwen3 14B y Mistral Small 3 empatan en la práctica en MMLU de modelo base (81,1 frente a 80,7).
+- Llama 3.1 8B Q4_K_M: 4,9 GB, ~96 tok/s en RTX 4090 (prueba de Database Mart), MMLU 66,7% — para tarjetas de 6–8 GB
+- Qwen3 14B Q4_K_M: 9,3 GB, ~62 tok/s en RTX 4080 16 GB (prueba de Glukhov), MMLU 81,1% — para tarjetas de 12 GB
+- Mistral Small 3 24B Q4_K_M: 14 GB, MMLU 80,7% — desde 16 GB, con contexto limitado en 16 GB
+- Llama 3.1 8B en Q4_K_M es una descarga de 4,9 GB y alcanzó ~96 tok/s en una RTX 4090 en una prueba de Database Mart — el único modelo del grupo para tarjetas de 6 GB
+- Qwen3 14B en Q4_K_M ocupa 9,3 GB y obtiene 81,1% en MMLU (modelo base) — encaja en tarjetas de 12 GB como la RTX 3060 12 GB o la RTX 4070
+- Mistral Small 3 24B en Q4_K_M ocupa 14 GB y alcanza 80,7% en MMLU (modelo base) — necesita 16 GB o más; Mistral Small 3.1 y 3.2 ocupan 15 GB
+- La elección entre estos tres modelos es sobre todo una cuestión de VRAM. En Q4_K_M, las descargas de Ollama son 4,9 GB para Llama 3.1 8B, 9,3 GB para Qwen3 14B y 14 GB para Mistral Small 3 24B (etiqueta mistral-small:24b; 3.1 y 3.2 ocupan 15 GB). La memoria del contexto va aparte: tarjetas de 6–8 GB
+- Las velocidades publicadas no son directamente comparables. Database Mart midió 95,51 tok/s para llama3.1:8b en una RTX 4090. Rost Glukhov midió en una RTX 4080 de 16 GB con 19.000 tokens de contexto 61,85 tok/s para qwen3:14b y 18,51 tok/s para mistral-small3.2:24b, que se ejecutó en un 18% en la C
+- La diferencia en MMLU es menor que la diferencia en VRAM. Según las cifras de modelos base publicadas por los fabricantes, Qwen3 14B obtiene 81,1 y Mistral Small 3 24B 80,7, ambos unos 14 puntos por encima de Llama 3.1 8B (66,7). Las cifras proceden de informes y protocolos distintos, así que la dif
+- La longitud del contexto puede decidir qué tarjeta basta. Con menos de 24 GiB de VRAM, Ollama usa por defecto 4k tokens y recomienda al menos 64.000 para agentes y herramientas de programación. Con 19.000 tokens, qwen3:14b ocupó 12 GB en la prueba de Glukhov; comprueba con ollama ps que la columna P
+- 3.2: ~19 tok/s (4080, parte CPU)
+- <strong>Llama 3.1 8B gana en eficiencia de VRAM.</strong> Con 4,9 GB en Q4_K_M es el único modelo de este grupo que cabe en una tarjeta de 6 GB con margen para una ventana de contexto de 4k tokens. Obtiene 66,7% en MMLU y funcionó a unos 96 tok/s en una RTX 4090 en la prueba de Database Mart. Para c
+- <strong>Mistral Small 24B es la opción del modelo más grande para tarjetas de 16 GB.</strong> El modelo base Mistral Small 3 obtiene 80,7 en MMLU, al nivel de Qwen3 14B, con una descarga de 14 GB en lugar de 9,3 GB. El tamaño extra es la razón para considerarlo, no una ventaja medida en MMLU; prueba
+- <strong>Tool calling.</strong> Mistral Small 3.2 incluye una plantilla de function calling más robusta y, según su ficha de modelo, obtiene 69,06% en MMLU Pro y 92,90% en HumanEval Plus (Pass@5). La etiqueta mistral-small:24b de Ollama es Mistral Small 3 (14 GB); la 3.2 tiene su propia etiqueta mist
+- <strong>Otra prueba.</strong> Docker publicó en junio de 2025 una evaluación de selección de herramientas en un MacBook Pro M4 Max: qwen3:14b Q4_K_M alcanzó un F1 de 0,971 y llama3.1:8b Q4_K_M 0,793, sin resultado para Mistral Small. Allí Qwen3 14B tardó de media unos 142 segundos por interacción, a
+- <strong>Lanzamientos más recientes.</strong> Mistral Small 4 (2026) es un modelo de mezcla de expertos de 119B parámetros, con 6,5B activados por token y unos 121 GB de pesos, así que no es un sucesor para una sola GPU de consumo. En la clase de 12 GB, Ollama ofrece ahora Ministral 3 14B (9,1 GB, Ap
+- Mistral Small 3 en Q4_K_M (14 GB) se carga en una tarjeta de 16 GB, pero solo quedan unos 2 GB para el contexto. En la prueba de Glukhov, Mistral Small 3.2 (15 GB) con 19.000 tokens de contexto necesitó 19 GB y se ejecutó en un 18% en la CPU. En MMLU los modelos base empatan (80,7 frente a 81,1), as
+- Para tool calling con 12 GB de VRAM usa Qwen3 14B: es el mejor puntuado de los tres en los datos BFCL de Berkeley (41,03 en modo FC, frente a 37,15 de Mistral-Small-2506 y 25,83 de Llama 3.1 8B en modo prompt) y alcanzó un F1 de 0,971 en la prueba de Docker. Desde 16 GB, Mistral Small 3.2 es la opci
+- Qwen3 14B, salvo que necesites específicamente Qwen2.5-Coder. Qwen3 14B es el modelo más reciente, añade un modo de pensamiento activable y su ficha indica que supera a Qwen2.5-Instruct en modo sin pensamiento en matemáticas, código y razonamiento de sentido común. Ocupa 9,3 GB en Q4_K_M, por lo que
+- Sí. Mistral Small 3.2 (mediados de 2025) mejora el seguimiento de instrucciones y el function calling respecto a la 3.1 con el mismo tamaño de 24B y pesos Apache 2.0. Mistral Small 4 (2026) es un modelo de mezcla de expertos de 119B parámetros con unos 121 GB de pesos, así que no cabe en una tarjeta
+- ¿Existe un modelo Qwen de 24B?
+- No en las bibliotecas Qwen de Ollama consultadas el 20 de diciembre de 2026. Qwen3 viene en 0,6B, 1,7B, 4B, 8B, 14B, 30B y 32B (además de 235B), y Qwen3.6 empieza en 27B. El modelo de 24B de esta comparativa es Mistral Small; las opciones Qwen más cercanas son 14B para tarjetas de 12 GB y 30B (19 GB
+- ¿Cuál de estos modelos sirve para español?
+- Llama 3.1 admite oficialmente ocho idiomas, entre ellos el español. Qwen3 declara más de 100 idiomas. La ficha del modelo base Mistral Small 3 indica 78,86 en MMLU en español; prueba los tres con tus propios textos.
+- [Qwen3 Technical Report, Table 5 (arXiv 2505.09388)](https://arxiv.org/abs/2505.09388)
+- [The Llama 3 Herd of Models (arXiv 2407.21783)](https://arxiv.org/abs/2407.21783)
+- [Mistral-Small-24B-Base-2501 model card](https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501)
+- [Mistral-Small-3.2-24B-Instruct-2506 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)
+- [Mistral-Small-4-119B-2603 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Llama-3.1-8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B)
+- [Berkeley Function Calling Leaderboard data](https://gorilla.cs.berkeley.edu/data_overall.csv)
+- [Docker blog: local LLM tool-calling evaluation](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)
+- [Database Mart: Ollama benchmark on RTX 4090](https://www.databasemart.com/blog/ollama-gpu-benchmark-rtx4090)
+- [Rost Glukhov: LLMs on a 16 GB GPU with Ollama](https://www.glukhov.org/llm-performance/benchmarks/choosing-best-llm-for-ollama-on-16gb-vram-gpu/)
+- [Ollama docs: context length](https://docs.ollama.com/context-length)
+- [Ollama: mistral-small](https://ollama.com/library/mistral-small)
+- [Ollama: llama3.1](https://ollama.com/library/llama3.1)
+- [Ollama: qwen3](https://ollama.com/library/qwen3)
+- [Ollama: ministral-3](https://ollama.com/library/ministral-3)
+- [Ollama: qwen3.5](https://ollama.com/library/qwen3.5)
+- [Ollama: gemma4](https://ollama.com/library/gemma4)
+- Mistral 24B وQwen 14B وLlama 8B: مقارنة 2026
+- مقارنة المقاييس واستدعاء الأدوات والاستدلال: ⁨Llama 3.1 8B⁩ بحجم ⁨4.9 GB⁩، و⁨Qwen3 14B⁩ بحجم ⁨9.3 GB⁩، و⁨Mistral Small 24B⁩ بحجم ⁨14 GB⁩. اختر بـVRAM.
+- مع 12 GB من VRAM شغّل Qwen3 14B، ومع 6–8 GB شغّل Llama 3.1 8B، ومن 16 GB فأكثر يكون Mistral Small 24B خيار النموذج الأكبر.
+- اختر بحسب VRAM: ‏Llama 3.1 8B (‏4.9 GB) لبطاقات 6–8 GB، وQwen3 14B (‏9.3 GB) لبطاقات 12 GB، وMistral Small 24B (‏14 GB) من 16 GB فأكثر. ويتعادل Qwen3 14B وMistral Small 3 عمليًا في MMLU للنماذج الأساسية (81.1 مقابل 80.7).
+- Llama 3.1 8B Q4_K_M: ‏4.9 GB، نحو 96 توكن/ث على RTX 4090 (اختبار Database Mart)، ‏MMLU 66.7% — لبطاقات 6–8 GB
+- Qwen3 14B Q4_K_M: ‏9.3 GB، نحو 62 توكن/ث على RTX 4080 16 GB (اختبار Glukhov)، ‏MMLU 81.1% — لبطاقات 12 GB
+- Mistral Small 3 24B Q4_K_M: ‏14 GB، ‏MMLU 80.7% — من 16 GB فأكثر، مع سياق محدود عند 16 GB
+- Llama 3.1 8B بتكميم Q4_K_M تنزيله 4.9 GB وبلغ نحو 96 توكن/ث على RTX 4090 في اختبار Database Mart — النموذج الوحيد من المجموعة لبطاقات 6 GB
+- Qwen3 14B بتكميم Q4_K_M حجمه 9.3 GB ويحقق 81.1% في MMLU (النموذج الأساسي) — يناسب بطاقات 12 GB مثل RTX 3060 12 GB أو RTX 4070
+- Mistral Small 3 24B بتكميم Q4_K_M حجمه 14 GB ويحقق 80.7% في MMLU (النموذج الأساسي) — يحتاج 16 GB أو أكثر؛ أما Mistral Small 3.1 و3.2 فحجمهما 15 GB
+- الاختيار بين هذه النماذج الثلاثة هو في الأساس قرار VRAM. عند Q4_K_M تبلغ تنزيلات Ollama ‏4.9 GB لـ Llama 3.1 8B و9.3 GB لـ Qwen3 14B و14 GB لـ Mistral Small 3 24B (وسم mistral-small:24b؛ أما 3.1 و3.2 فحجمهما 15 GB). وتُضاف إليها ذاكرة السياق: بطاقات 6–8 GB (Llama 3.1 8B) و10–12 GB (Qwen3 14B) و16 GB
+- السرعات المنشورة غير متماثلة الظروف. قاست Database Mart ‏95.51 توكن/ث لـ llama3.1:8b على RTX 4090. وقاس Rost Glukhov على RTX 4080 16 GB بسياق 19,000 توكن ‏61.85 توكن/ث لـ qwen3:14b و18.51 توكن/ث لـ mistral-small3.2:24b الذي عمل 18% منه على المعالج. لم تُجرِ PromptQuorum هذه الاختبارات. على RTX 3060 
+- فارق MMLU أضيق من فارق VRAM. وفق أرقام النماذج الأساسية التي أعلنتها الشركات، يسجّل Qwen3 14B نسبة 81.1 وMistral Small 3 24B نسبة 80.7، وكلاهما أعلى بنحو 14 نقطة من Llama 3.1 8B (‏66.7). الأرقام من تقارير وإعدادات تقييم مختلفة، لذا يُعدّ فارق 0.4 نقطة تعادلًا.
+- قد يحدد طول السياق البطاقة الكافية. عند أقل من 24 GiB من VRAM يستخدم Ollama افتراضيًا 4k توكن، ويوصي بما لا يقل عن 64,000 للوكلاء وأدوات البرمجة. وعند 19,000 توكن استهلك qwen3:14b نحو 12 GB في اختبار Glukhov، فتحقق عبر ollama ps من أن عمود PROCESSOR يعرض 100% GPU.
+- 3.2: ~19 توكن/ث (4080، جزئيًا CPU)
+- <strong>Llama 3.1 8B يتفوق في كفاءة VRAM.</strong> بحجم 4.9 GB بتكميم Q4_K_M هو النموذج الوحيد من هذه المجموعة الذي يتسع في بطاقة 6 GB مع هامش لنافذة سياق 4k توكن. يحقق 66.7% في MMLU وعمل بنحو 96 توكن/ث على RTX 4090 في اختبار Database Mart. للمحادثة وأسئلة البرمجة السريعة والاستخدام اليومي على أجهزة
+- <strong>Mistral Small 24B هو خيار النموذج الأكبر لبطاقات 16 GB.</strong> يسجّل النموذج الأساسي Mistral Small 3 ‏80.7 في MMLU بمستوى Qwen3 14B، بتنزيل 14 GB بدلًا من 9.3 GB. الحجم الإضافي هو سبب النظر فيه وليس تفوقًا مقيسًا في MMLU، فاختبر الاثنين بموجّهاتك قبل تخصيص بطاقة 16 GB. وعلى RTX 4090 بسعة 2
+- <strong>استدعاء الأدوات.</strong> يأتي Mistral Small 3.2 بقالب استدعاء دوال أكثر متانة، وبحسب بطاقة نموذجه يحقق 69.06% في MMLU Pro و92.90% في HumanEval Plus (Pass@5). وسم mistral-small:24b في Ollama هو Mistral Small 3 (14 GB)، أما 3.2 فله وسم مستقل mistral-small3.2 (15 GB). وفي ملف بيانات Berkeley F
+- <strong>اختبار آخر.</strong> نشرت Docker في يونيو 2025 تقييمًا لاختيار الأدوات على MacBook Pro M4 Max: حقق qwen3:14b Q4_K_M قيمة F1 قدرها 0.971 وllama3.1:8b Q4_K_M قيمة 0.793، دون نتيجة مذكورة لـ Mistral Small. واستغرق Qwen3 14B هناك نحو 142 ثانية للتفاعل الواحد في المتوسط، أي أن الدقة جاءت مقابل زم
+- <strong>إصدارات أحدث.</strong> Mistral Small 4 (2026) نموذج مزيج خبراء بـ 119B معاملًا يُفعَّل منها 6.5B لكل توكن، وأوزانه نحو 121 GB، فليس خليفة لبطاقة رسومية استهلاكية واحدة. وفي فئة 12 GB يدرج Ollama الآن Ministral 3 14B (‏9.1 GB، ‏Apache 2.0، أدوات، سياق 256K) وQwen3.5 9B (‏6.6 GB، أدوات وتفكير)
+- يُحمَّل Mistral Small 3 بتكميم Q4_K_M (‏14 GB) على بطاقة 16 GB، لكن لا يبقى للسياق سوى نحو 2 GB. وفي اختبار Glukhov احتاج Mistral Small 3.2 (‏15 GB) عند سياق 19,000 توكن إلى 19 GB وعمل 18% منه على المعالج. والنماذج الأساسية متعادلة في MMLU (‏80.7 مقابل 81.1)، فأبقِ السياق قصيرًا أو استخدم Qwen3 14B.
+- لاستدعاء الأدوات مع 12 GB من VRAM استخدم Qwen3 14B: فهو الأعلى بين الثلاثة في بيانات BFCL من Berkeley (‏41.03 في وضع FC، مقابل 37.15 لـ Mistral-Small-2506 و25.83 لـ Llama 3.1 8B في وضع الموجّه) وحقق F1 قدره 0.971 في اختبار Docker. ومن 16 GB فأكثر يكون Mistral Small 3.2 الخيار الأكبر. اختبر مخططات أد
+- استخدم Qwen3 14B ما لم تكن بحاجة تحديداً إلى Qwen2.5-Coder. Qwen3 14B هو الأحدث، ويضيف وضع تفكير قابلاً للتبديل، وتذكر بطاقة نموذجه أنه يتفوق على Qwen2.5-Instruct في وضع عدم التفكير في الرياضيات والبرمجة والاستدلال العام. يستهلك 9.3 GB بتكميم Q4_K_M، لذا تنطبق إرشادات VRAM بسعة 12 GB في هذه الصفحة. 
+- نعم. يحسّن Mistral Small 3.2 (منتصف 2025) اتباع التعليمات واستدعاء الدوال مقارنة بـ 3.1 بالحجم نفسه 24B، مع أوزان Apache 2.0. أما Mistral Small 4 (2026) فهو نموذج مزيج خبراء بـ 119B معاملًا وأوزان بنحو 121 GB، فلا يتسع في بطاقة 16 GB.
+- هل يوجد نموذج Qwen بحجم 24B؟
+- ليس في مكتبات Qwen على Ollama التي اطّلعنا عليها في 20 ديسمبر 2026. يأتي Qwen3 بأحجام 0.6B و1.7B و4B و8B و14B و30B و32B (إضافة إلى 235B)، ويبدأ Qwen3.6 من 27B. نموذج 24B في هذه المقارنة هو Mistral Small؛ وأقرب خيارات Qwen هي 14B لبطاقات 12 GB و30B (‏19 GB) لبطاقات 24 GB.
+- أي هذه النماذج يناسب العربية؟
+- يدعم Llama 3.1 رسميًا ثماني لغات (الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاندية) وليست العربية بينها. ويذكر Qwen3 دعم أكثر من 100 لغة. ولا تورد بطاقة النموذج الأساسي Mistral Small 3 نتيجة MMLU للعربية. اختبر النماذج بنصوصك العربية قبل الاختيار.
+- [Qwen3 Technical Report, Table 5 (arXiv 2505.09388)](https://arxiv.org/abs/2505.09388)
+- [The Llama 3 Herd of Models (arXiv 2407.21783)](https://arxiv.org/abs/2407.21783)
+- [Mistral-Small-24B-Base-2501 model card](https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501)
+- [Mistral-Small-3.2-24B-Instruct-2506 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)
+- [Mistral-Small-4-119B-2603 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Llama-3.1-8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B)
+- [Berkeley Function Calling Leaderboard data](https://gorilla.cs.berkeley.edu/data_overall.csv)
+- [Docker blog: local LLM tool-calling evaluation](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)
+- [Database Mart: Ollama benchmark on RTX 4090](https://www.databasemart.com/blog/ollama-gpu-benchmark-rtx4090)
+- [Rost Glukhov: LLMs on a 16 GB GPU with Ollama](https://www.glukhov.org/llm-performance/benchmarks/choosing-best-llm-for-ollama-on-16gb-vram-gpu/)
+- [Ollama docs: context length](https://docs.ollama.com/context-length)
+- [Ollama: mistral-small](https://ollama.com/library/mistral-small)
+- [Ollama: llama3.1](https://ollama.com/library/llama3.1)
+- [Ollama: qwen3](https://ollama.com/library/qwen3)
+- [Ollama: ministral-3](https://ollama.com/library/ministral-3)
+- [Ollama: qwen3.5](https://ollama.com/library/qwen3.5)
+- [Ollama: gemma4](https://ollama.com/library/gemma4)
+- Mistral·Qwen 14B·Llama 8B 비교 2026
+- 벤치마크·도구 호출·추론 비교: Llama 3.1 8B는 4.9 GB, Qwen3 14B는 9.3 GB, Mistral Small 24B는 14 GB입니다. VRAM에 맞춰 고르세요.
+- VRAM 12 GB라면 Qwen3 14B, 6~8 GB라면 Llama 3.1 8B를 쓰세요. 16 GB 이상에서는 더 큰 Mistral Small 24B가 선택지입니다.
+- VRAM으로 고르세요. 6~8 GB는 Llama 3.1 8B(4.9 GB), 12 GB는 Qwen3 14B(9.3 GB), 16 GB 이상은 Mistral Small 24B(14 GB)입니다. 베이스 모델 MMLU에서 Qwen3 14B와 Mistral Small 3는 사실상 동률입니다(81.1 대 80.7).
+- Llama 3.1 8B Q4_K_M: 4.9 GB, RTX 4090에서 약 96 tok/s(Database Mart 측정), MMLU 66.7% — 6~8 GB 카드용
+- Qwen3 14B Q4_K_M: 9.3 GB, RTX 4080 16 GB에서 약 62 tok/s(Glukhov 측정), MMLU 81.1% — 12 GB 카드용
+- Mistral Small 3 24B Q4_K_M: 14 GB, MMLU 80.7% — 16 GB 이상용, 16 GB에서는 컨텍스트가 제한됩니다
+- Llama 3.1 8B(Q4_K_M)는 4.9 GB 다운로드이며 Database Mart 측정에서 RTX 4090 기준 약 96 tok/s였습니다. 이 그룹에서 6 GB 카드에 쓸 수 있는 유일한 모델입니다.
+- Qwen3 14B(Q4_K_M)는 9.3 GB이고 MMLU 81.1%(베이스 모델)입니다. RTX 3060 12 GB나 RTX 4070 같은 12 GB 카드에 맞습니다.
+- Mistral Small 3 24B(Q4_K_M)는 14 GB이고 MMLU 80.7%(베이스 모델)입니다. 16 GB 이상이 필요하며, Mistral Small 3.1과 3.2는 15 GB입니다.
+- 세 모델의 선택은 주로 VRAM 문제입니다. Q4_K_M 기준 Ollama 다운로드 크기는 Llama 3.1 8B 4.9 GB, Qwen3 14B 9.3 GB, Mistral Small 3 24B(mistral-small:24b 태그) 14 GB이며, 3.1과 3.2는 15 GB입니다. 컨텍스트 메모리가 추가로 필요하므로 6~8 GB(Llama 3.1 8B), 10~12 GB(Qwen3 14B), 16 GB 이상(Mistral Small)으로 나뉩니다.
+- 공개된 속도는 측정 조건이 서로 다릅니다. Database Mart는 RTX 4090에서 llama3.1:8b를 95.51 tok/s로 측정했습니다. Rost Glukhov는 RTX 4080 16 GB, 컨텍스트 19,000 토큰에서 qwen3:14b 61.85 tok/s, mistral-small3.2:24b 18.51 tok/s(18%는 CPU 처리)를 보고했습니다. PromptQuorum이 직접 수행한 테스트는 아닙니다. RTX 3060 12 GB에는 Llama 3.1 8B와 Qwen3 14B만 올라갑니다. Mistral Sm
+- MMLU 격차는 VRAM 격차보다 작습니다. 제조사 발표 베이스 모델 수치에서 Qwen3 14B는 81.1, Mistral Small 3 24B는 80.7로, 둘 다 Llama 3.1 8B의 66.7보다 약 14점 높습니다. 서로 다른 보고서와 평가 설정에서 나온 수치이므로 0.4점 차이는 동률로 봐야 합니다.
+- 컨텍스트 길이에 따라 필요한 카드가 달라집니다. Ollama는 VRAM 24 GiB 미만에서 기본 4k 토큰을 사용하며, 에이전트와 코딩 도구에는 최소 64,000을 권장합니다. Glukhov 측정에서 19,000 토큰일 때 qwen3:14b는 12 GB를 사용했으므로 ollama ps의 PROCESSOR 열이 100% GPU인지 확인하세요.
+- Q4_K_M 기준 Ollama 다운로드 크기는 Llama 3.1 8B 4.9 GB, Qwen3 14B 9.3 GB, Mistral Small 3 24B 14 GB입니다.
+- VRAM 6~8 GB는 Llama 3.1 8B, 12 GB는 Qwen3 14B, 16 GB 이상은 더 큰 Mistral Small 24B가 선택지입니다.
+- 3.2: 약 19 tok/s (4080, 일부 CPU)
+- <strong>VRAM 효율에서는 Llama 3.1 8B가 유리합니다.</strong> Q4_K_M 기준 4.9 GB로, 4k 토큰 컨텍스트 창의 여유를 두고 6 GB 카드에 올라가는 이 그룹의 유일한 모델입니다. MMLU는 66.7%이고 Database Mart 측정에서는 RTX 4090 기준 약 96 tok/s였습니다. 제한된 하드웨어에서의 채팅, 간단한 코딩 질문, 일상 사용에 적합합니다.
+- <strong>Mistral Small 24B는 16 GB 카드를 위한 더 큰 모델 선택지입니다.</strong> Mistral Small 3 베이스 모델의 MMLU는 80.7로 Qwen3 14B와 동급이지만 다운로드는 9.3 GB가 아닌 14 GB입니다. 고려할 이유는 더 큰 크기이지 측정된 MMLU 우위가 아니므로, 16 GB 카드를 배정하기 전에 직접 만든 프롬프트로 두 모델을 시험하세요. RTX 4090 24 GB에서는 더 높은 비트의 양자화로도 올라갑니다.
+- <strong>도구 호출.</strong> Mistral Small 3.2는 더 견고한 함수 호출 템플릿을 제공하며, 모델 카드에 따르면 MMLU Pro 69.06%, HumanEval Plus(Pass@5) 92.90%입니다. Ollama의 mistral-small:24b 태그는 Mistral Small 3(14 GB)이고 3.2는 별도의 mistral-small3.2 태그(15 GB)입니다. Berkeley Function Calling Leaderboard 데이터 파일(V4, 2026년 12월 20일 확인)에서는 FC 모드로 
+- <strong>또 다른 테스트.</strong> Docker는 2025년 6월 MacBook Pro M4 Max에서 실행한 도구 선택 평가를 공개했습니다. F1 점수는 qwen3:14b Q4_K_M 0.971, llama3.1:8b Q4_K_M 0.793이며 Mistral Small 결과는 제시되지 않았습니다. 이 테스트에서 Qwen3 14B는 상호작용당 평균 약 142초가 걸려, 정확도만큼 지연이 컸습니다. 리더보드 버전과 채점은 바뀌며 PromptQuorum은 두 테스트 모두 수행하지 않았습니다.
+- <strong>최신 릴리스.</strong> Mistral Small 4(2026)는 119B 파라미터(토큰당 6.5B 활성)의 전문가 혼합 모델이고 가중치가 약 121 GB여서 소비자용 GPU 한 장의 후속 모델은 아닙니다. 12 GB급에서는 Ollama에 Ministral 3 14B(9.1 GB, Apache 2.0, 도구 지원, 256K 컨텍스트), Qwen3.5 9B(6.6 GB, 도구와 사고 지원), Gemma 4 12B(7.7 GB)가 올라와 있습니다. Qwen3.5에는 14B 크기가 없고 Qwen3.6은 27B(18 G
+- Mistral Small 3의 Q4_K_M(14 GB)은 16 GB 카드에 올라가지만 컨텍스트에는 약 2 GB만 남습니다. Glukhov 측정에서 15 GB인 Mistral Small 3.2는 19,000 토큰에서 19 GB가 필요해 18%가 CPU에서 처리됐습니다. 베이스 모델 MMLU는 동급(80.7 대 81.1)이므로 컨텍스트를 짧게 유지하거나 Qwen3 14B를 쓰세요.
+- VRAM 12 GB에서 도구 호출에는 Qwen3 14B를 쓰세요. Berkeley BFCL 데이터에서 세 모델 중 가장 높고(FC 모드 41.03, Mistral-Small-2506 37.15, Llama 3.1 8B는 프롬프트 모드 25.83), Docker 테스트에서는 F1 0.971이었습니다. 16 GB 이상이면 Mistral Small 3.2가 더 큰 선택지입니다. 점수를 믿기 전에 직접 만든 도구 스키마로 시험하세요.
+- Qwen2.5-Coder가 꼭 필요한 경우가 아니라면 Qwen3 14B입니다. Qwen3 14B는 더 최신 모델이고 전환 가능한 사고 모드가 있으며, 모델 카드는 비사고 모드에서도 수학·코드·상식 추론에서 Qwen2.5-Instruct를 능가한다고 밝힙니다. Q4_K_M에서 9.3 GB이므로 이 페이지의 12 GB VRAM 가이드가 그대로 적용됩니다. Qwen2.5 14B도 Ollama에서 계속 제공되며 다운로드는 9.0 GB, 컨텍스트 창은 32K입니다.
+- 네. Mistral Small 3.2(2025년 중반)는 같은 24B 크기에서 3.1보다 지시 따르기와 함수 호출이 개선되었고 가중치는 Apache 2.0입니다. Mistral Small 4(2026)는 119B 전문가 혼합 모델로 가중치가 약 121 GB여서 16 GB 카드에는 들어가지 않습니다.
+- 2026년 12월 20일에 확인한 Ollama의 Qwen 라이브러리에는 없습니다. Qwen3는 0.6B, 1.7B, 4B, 8B, 14B, 30B, 32B(및 235B)이고 Qwen3.6은 27B부터입니다. 이 비교의 24B 모델은 Mistral Small입니다. 가장 가까운 Qwen은 12 GB 카드라면 14B, 24 GB 카드라면 30B(19 GB)입니다.
+- Llama 3.1의 공식 지원 언어는 8개(영어, 독일어, 스페인어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 태국어)이며 한국어는 없습니다. Qwen3는 100개 이상의 언어 지원을 밝히고 있습니다. Mistral Small 3 베이스 모델 카드의 한국어 MMLU는 56.42로 일본어(74.46)나 중국어(70.35)보다 낮습니다. 직접 쓰는 한국어 문장으로 시험해 고르세요.
+- [Qwen3 Technical Report, Table 5 (arXiv 2505.09388)](https://arxiv.org/abs/2505.09388)
+- [The Llama 3 Herd of Models (arXiv 2407.21783)](https://arxiv.org/abs/2407.21783)
+- [Mistral-Small-24B-Base-2501 model card](https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501)
+- [Mistral-Small-3.2-24B-Instruct-2506 model card](https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506)
+- [Mistral-Small-4-119B-2603 model card](https://huggingface.co/mistralai/Mistral-Small-4-119B-2603)
+- [Llama-3.1-8B model card](https://huggingface.co/meta-llama/Llama-3.1-8B)
+- [Berkeley Function Calling Leaderboard data](https://gorilla.cs.berkeley.edu/data_overall.csv)
+- [Docker blog: local LLM tool-calling evaluation](https://www.docker.com/blog/local-llm-tool-calling-a-practical-evaluation/)
+- [Database Mart: Ollama benchmark on RTX 4090](https://www.databasemart.com/blog/ollama-gpu-benchmark-rtx4090)
+- [Rost Glukhov: LLMs on a 16 GB GPU with Ollama](https://www.glukhov.org/llm-performance/benchmarks/choosing-best-llm-for-ollama-on-16gb-vram-gpu/)
+- [Ollama docs: context length](https://docs.ollama.com/context-length)
+- [Ollama: mistral-small](https://ollama.com/library/mistral-small)
+- [Ollama: llama3.1](https://ollama.com/library/llama3.1)
+- [Ollama: qwen3](https://ollama.com/library/qwen3)
+- [Ollama: ministral-3](https://ollama.com/library/ministral-3)
+- [Ollama: qwen3.5](https://ollama.com/library/qwen3.5)
+- [Ollama: gemma4](https://ollama.com/library/gemma4)
