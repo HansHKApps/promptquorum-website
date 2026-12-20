@@ -11,18 +11,18 @@
 // LOCALITY = hybrid: core library fully local; optional cloud Transform API available.
 // HARDWARE: no RAM/VRAM figure stated in README; not stated.
 // PLATFORMS: Python only; Docker or native Python; Linux/Mac/Windows supported; README 2026-11-15.
-// RELEASES: 0.27.37 published 2026-11-06 (GitHub Releases + PyPI, requires_python >=3.11,<3.14); repo pushed 2026-11-17 (GitHub API, read 2026-11-17).
+// RELEASES: 0.27.39 published 2026-12-02 (GitHub Releases + PyPI, requires_python >=3.11,<3.15); repo pushed 2026-12-20 (GitHub API, read 2026-12-20).
 // HQ FLAG: hqCountry 'US' — Unstructured Technologies, Inc., 901 H St, Ste 120, Sacramento CA 95814; the privacy policy says "We are headquartered in the United States",
 // the website terms (unstructured.io/terms-and-conditions) are governed by California law (re-read 2026-11-17; no imprint page exists, no conflicting country anywhere).
 // compare (re-verified 2026-11-17 against the raw README + docs.unstructured.io; unstated or qualified => key omitted, never "no"):
 //   inputFormats  'PDF, DOCX, PPTX, HTML, emails, images +more'  <- README: "PDFs, HTML, Word docs, and many more"; `unstructured[docx,pptx]`; "Emails"
-//   outputFormats 'JSON'   <- docs overview: "Transforms source documents into Unstructured's canonical JSON schema" (plain-text output is not stated, so not listed)
+//   outputFormats 'JSON', 'Markdown'   <- docs overview (canonical JSON schema); `elements_to_md` in unstructured/staging/base.py (tag 0.27.39, read 2026-12-20)
 //   ocr true       <- README system dependency `tesseract-ocr` (images and PDFs); docs list an "OCR Languages" option
 //   tableExtraction true <- docs file-type table: "Table Support" Yes for PDF/images + "Infer Table Structure" option
 //   boundingBoxes  omitted <- docs say only "Some document types support location data ... usually ... bounding boxes" (qualified)
 //   languageBindings 1   <- README: "Install the Python SDK"
 //   mcp omitted    <- only the hosted Transform MCP server is documented
-// verdict: omitted (the review carries the verdict). Stars: GitHub API 2026-11-15 (see `stars`); never typed into article text (starsFor).
+// verdict: omitted (the review carries the verdict). Stars: GitHub API 2026-12-20 (see `stars`); never typed into article text (starsFor).
 
 import type { ToolRecord } from './types'
 
@@ -38,7 +38,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // GitHub API spdx_id + LICENSE, 2026-11-15
   price: 'freemium', // local library free; cloud Transform API is paid
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // not stated in README
-  stars: 15759, // github.com/Unstructured-IO/unstructured, GitHub API 2026-11-17
+  stars: 15995, // github.com/Unstructured-IO/unstructured, GitHub API 2026-12-20
   addedDate: '2026-11-15',
   status: 'listed',
   uses: ['build', 'docs'],
@@ -62,14 +62,14 @@ export const app: ToolRecord = {
     ar: 'مكتبة ETL مفتوحة المصدر تُقسّم PDF وDOCX وHTML والبريد الإلكتروني والصور إلى عناصر JSON منظمة مع OCR واستخراج الجداول؛ تعمل محليًا مجانًا مع API سحابي اختياري مدفوع',
     ko: 'PDF·DOCX·HTML·이메일·이미지를 구조화 JSON 요소로 분할하는 오픈소스 ETL 라이브러리; OCR 및 표 추출 지원, 로컬 무료 실행, 선택적 유료 클라우드 API 제공',
   },
-  compare: { inputFormats: 'PDF, DOCX, PPTX, HTML, emails, images +more', outputFormats: ['JSON'], ocr: true, tableExtraction: true, languageBindings: 1 }, // re-verified 2026-11-17 from README + docs, see header, see header
+  compare: { inputFormats: 'PDF, DOCX, PPTX, HTML, emails, images +more', outputFormats: ['JSON', 'Markdown'], ocr: true, tableExtraction: true, languageBindings: 1 }, // re-verified 2026-11-17 from README + docs, see header, see header
   reviewSlug: 'unstructured-review',
   pqReview: {
-    date: '2026-11-17',
-    version: '0.27.37',
-    versionSourceUrl: 'https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.37',
+    date: '2026-12-20',
+    version: '0.27.39',
+    versionSourceUrl: 'https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39',
   },
-  lastVerifiedDate: '2026-11-17',
-  lastUpstreamUpdate: '2026-12-18', // GitHub API pushed_at, read 2026-12-18
+  lastVerifiedDate: '2026-12-20',
+  lastUpstreamUpdate: '2026-12-20', // GitHub API pushed_at, read 2026-12-20
   lastUpstreamUpdateSource: 'https://github.com/Unstructured-IO/unstructured',
 }
