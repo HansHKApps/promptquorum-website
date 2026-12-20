@@ -2,7 +2,7 @@
 // Slug: lyonesse-review
 // Companion to: whisper-notes-review, macwhisper-review, meetily-review, local-llm-voice-audio-compared
 // Sources: the App Store listing (apps.apple.com/us/app/id6754086711, iTunes lookup API, per-storefront in-app prices), lyonesse.app, lyonesse.app/privacy.html
-// (last updated 2026-10-09), lyonesse.app/terms.html (last updated 2025-10-28) and the maker's two measurement posts, all checked 2026-10-26 — no hands-on testing.
+// (last updated 2026-11-10), lyonesse.app/terms.html (last updated 2026-10-26) and the maker's measurement posts, all checked 2026-12-20 — no hands-on testing.
 // In-app prices are per-storefront App Store prices (US $7.99 / $29.99 / $59.99, DE/ES/FR 8,99 / 34,99 / 69,99 EUR, JP JPY 1,300 / 5,000 / 10,000,
 // KR KRW 12,000 / 49,000 / 99,000, BR R$ 49,90 / 199,90 / 399,90), never converted.
 
@@ -14,14 +14,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
-    next_refresh_due: '2027-04-26',
+    dateModified: '2026-12-20',
+    next_refresh_due: '2027-06-20',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/lyonesse-review-hero-en.webp',
     title: 'Lyonesse Review: Offline AI Transcription and Meeting Notes for iPhone and Mac',
     seoTitle: 'Lyonesse Review: Offline AI Transcription for iPhone, Mac',
     intro:
-      'Lyonesse is an iPhone, iPad and Mac app that transcribes recordings, summarises meetings and answers questions about your notes and documents, and says all of it runs on the device with no account. It is free to download with one recording included, then sold as a subscription or a one-time lifetime purchase. This review is based on the App Store listing and the maker\'s [website](https://lyonesse.app), privacy policy, terms and two measurement posts, checked on 26 October 2026; PromptQuorum has not tested the app hands-on.',
+      'Lyonesse is an iPhone, iPad and Mac app that transcribes recordings, summarises meetings and answers questions about your notes and documents, and says all of it runs on the device with no account. It is free to download with one recording included, then sold as a subscription or a one-time lifetime purchase. This review is based on the App Store listing and the maker\'s [website](https://lyonesse.app), privacy policy, terms and two measurement posts, checked on 20 December 2026; PromptQuorum has not tested the app hands-on.',
     metaDescription:
       'Lyonesse review: iPhone, iPad and Mac app for offline AI transcription, meeting notes and document chat. Free first recording, lifetime option; untested.',
     twitterDescription:
@@ -44,20 +44,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Speech', 'NVIDIA Parakeet', 'Apple Intelligence', 'Qwen3', 'Qwen2-VL', 'FluidAudio'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Watch', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Lyonesse (version 2.0.7, updated on 23 October 2026) is an iPhone, iPad and Mac app for offline transcription, meeting notes and chat with your own documents, and its Apple Watch app records on its own, without the iPhone nearby.** The maker says audio, transcripts and documents are processed on the device and that no account is needed. A recording made on the watch transfers to the iPhone when the watch is back in range, and the iPhone does the transcription and summaries. Every statement here comes from the App Store listing, the maker\'s own pages or the maker\'s review of this page.',
+      '**Lyonesse (version 2.0.26, updated 19 December 2026) is an offline AI transcription and meeting-notes app for iPhone, iPad, Mac and Apple Watch.** The maker says recordings and documents are processed on the device, and no account is needed.',
     quickAnswerTop: {
       en: {
         question: 'Does Lyonesse really work offline on iPhone and Mac?',
         answer:
-          'Per the maker, yes: after the speech and AI models download once, recording, transcription, summaries and questions work in airplane mode. The privacy policy adds that audio never leaves the device, while anonymized usage and crash data are collected.',
+          'Per the maker, yes: once the speech and AI models have downloaded, recording, transcription, summaries and questions work in airplane mode. One exception is an optional setting, off by default, that lets Apple’s servers transcribe a language with no on-device model.',
         bullets: [
           'Records on an Apple Watch on its own, with the iPhone out of range; the audio file transfers to the iPhone later, and the iPhone does the transcription and summaries.',
-          'Live transcription with speaker labels in 15 languages, using Apple Speech or NVIDIA Parakeet.',
+          'Live transcription with speaker labels in 15 languages; European languages use NVIDIA Parakeet by default, others use Apple’s speech engine (maker).',
           'Summaries, key points and an Action Center that lists tasks, owners and due dates.',
           'Ask Lyonesse answers questions across notes, transcripts, PDFs and images, with citations.',
           'On the Mac it records microphone and system audio, so no meeting bot joins the call.',
         ],
-        updatedDate: '2026-10-26',
+        updatedDate: '2026-12-20',
       },
     },
     toc: [
@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Apple Watch: records on its own, so the iPhone does not need to be nearby; when the watch is back in range the audio transfers to the iPhone, which transcribes and summarises it (maker).',
-          'Maintenance: version 2.0.7 was released on 23 October 2026 after eight releases since 27 August, so no stale-project warning applies.',
+          'Maintenance: version 2.0.26 was released on 19 December 2026 after frequent updates, so no stale-project warning applies.',
           'Cost: free with one recording; after that a monthly or yearly subscription or a one-time lifetime purchase.',
           'Requirements: iOS, iPadOS or macOS 26.0 or later; the on-device AI works best on recent Apple hardware.',
           'Maker: an independent developer, with no published source code; the App Store seller also sells [Castmates](/power-local-llm/castmates-review).',
@@ -114,8 +114,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-lyonesse',
         title: 'What Is Lyonesse?',
         content: [
-          '**Lyonesse is an Apple-platform app that records or imports audio, transcribes it, summarises it and lets you ask questions about your notes, PDFs, Office files and photos, all described as running on the device.** The App Store lists it as "Lyonesse: AI Transcript & Chat" in Productivity, from the seller Josip Markovic (copyright "Markovic Software, obrt za usluge"); the website, privacy policy and terms name no person or company. The listing first appeared on 31 October 2025, and version 2.0.1 on 3 September 2026 renamed the app from Inscribe to Lyonesse.',
-          'The App Store title varies by storefront, for example "Lyonesse: KI Transkript & Chat" in Germany and "Lyonesse: AI文字起こし・チャット" in Japan; all refer to the same app.',
+          '**Lyonesse is an Apple-platform app that records or imports audio, transcribes it, summarises it and lets you ask questions about your notes, PDFs, Office files and photos, all described as running on the device.** The US App Store lists it as "Transcribe Offline: Lyonesse" in Productivity, from the seller Josip Markovic (copyright "Markovic Software, obrt za usluge"); the website, privacy policy and terms name no person or company. The listing first appeared on 31 October 2025, and version 2.0.1 on 3 September 2026 renamed the app from Inscribe to Lyonesse.',
+          'The App Store title differs by storefront, for example "KI Transkription: Lyonesse" in Germany and "オフライン文字起こし: Lyonesse" in Japan; both are the same app.',
         ],
       },
       getIt: {
@@ -123,20 +123,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Get It',
         content: [
-          '**Lyonesse is an App Store download for iPhone, iPad and Mac; no Android, Windows or web version is listed.**',
+          '**Lyonesse is an App Store download for iPhone, iPad and Mac; no Android or Windows version of the app is listed.**',
         ],
         columns: ['Option', 'How to get it'],
         rows: [
           { 'Option': 'iPhone and iPad', 'How to get it': '[Lyonesse on the App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711), free with in-app purchases' },
           { 'Option': 'Mac', 'How to get it': 'Same App Store entry, macOS 26.0 or later per the listing' },
-          { 'Option': 'Apple Watch', 'How to get it': 'Recorder app, watchOS 11.0 or later; records on its own without the iPhone nearby and transfers the audio to the iPhone when back in range; added in version 2.0.5' },
+          { 'Option': 'Apple Watch', 'How to get it': 'Recorder app, watchOS 11.0 or later; records on its own without the iPhone nearby and transfers the audio to the iPhone when back in range; added in version 2.0.6' },
           { 'Option': 'Paid options', 'How to get it': 'Monthly $7.99, yearly $29.99 or lifetime $59.99 (US store)' },
           { 'Option': 'Website', 'How to get it': '[lyonesse.app](https://lyonesse.app)' },
           { 'Option': 'Privacy policy', 'How to get it': '[lyonesse.app/privacy](https://lyonesse.app/privacy.html)' },
           { 'Option': 'Terms', 'How to get it': '[lyonesse.app/terms](https://lyonesse.app/terms.html)' },
           { 'Option': 'Source code', 'How to get it': 'Not published' },
         ],
-        note: 'Version reviewed: 2.0.7, released on 23 October 2026 per the App Store; the app is 68.9 MB before its model downloads. The free download includes one recording with all features. Prices are from the US storefront and vary by country. PromptQuorum did not install the Mac or Watch builds.',
+        note: 'Version reviewed: 2.0.26, released on 19 December 2026 per the App Store; the app is 78.2 MB before model downloads. The free download includes one recording with every feature. Prices are US-store figures, unchanged when checked on 20 December 2026, and vary by country. PromptQuorum did not install the Mac or Watch versions.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -167,9 +167,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Item': 'Operating system', 'What the sources say': 'iOS, iPadOS, macOS and visionOS 26.0 or later; watchOS 11.0 for the Watch recorder (App Store)' },
           { 'Item': 'Best hardware', 'What the sources say': 'iPhone 15 Pro or later, iPad with an M-series chip, Mac with Apple silicon (maker\'s site)' },
-          { 'Item': 'AI engines', 'What the sources say': 'Transcription: Apple SpeechAnalyzer where the language is supported, otherwise NVIDIA Parakeet TDT 0.6B v3, an open model from Hugging Face run through FluidAudio as CoreML. Speaker labels: FluidAudio\'s open diarization models. Summaries and chat: Apple Intelligence where the device has it, otherwise an open Qwen3 model (0.6B, 1.7B or 4B, 4-bit, from the mlx-community repositories on Hugging Face) running on MLX. Image understanding: Qwen2-VL 2B the same way (maker)' },
-          { 'Item': 'Apple Intelligence', 'What the sources say': 'Not required, per the maker: without it, summaries and chat use the downloadable local model; the terms, last updated on 28 October 2025, still say otherwise' },
-          { 'Item': 'Model download', 'What the sources say': 'Needed once, over a network, started from Settings; the maker puts the Parakeet model at about 485 MB and the speaker-label models at about 18 MB' },
+          { 'Item': 'AI engines', 'What the sources say': 'Transcription: since version 2.0.18 or 2.0.19 (the maker’s post and release notes differ), NVIDIA Parakeet Ultra is the default for the 25 European languages it covers; other languages, including Japanese, Korean and Chinese, use Apple’s speech recognition, which is also the fallback. Speaker labels: FluidAudio’s open diarization models. Summaries and chat: Apple Intelligence where the device has it, otherwise an open Qwen3 model (0.6B, 1.7B or 4B, 4-bit, from the mlx-community repositories on Hugging Face) running on MLX. Image understanding: Qwen2-VL 2B the same way (maker)' },
+          { 'Item': 'Apple Intelligence', 'What the sources say': 'Not required: without it, summaries and chat use the downloadable local model (maker; the terms, last updated on 26 October 2026, say the same)' },
+          { 'Item': 'Model download', 'What the sources say': 'Needed once, downloaded in the background; the maker puts the speech model at about 470 MB and the speaker-label models at about 18 MB. Until it is ready, Apple’s recognition is used' },
           { 'Item': 'Memory', 'What the sources say': 'No RAM figure is stated anywhere' },
         ],
         note: 'The App Store entry decides whether the app installs; the maker\'s site lists no operating-system version.',
@@ -206,21 +206,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Every item below comes from the App Store description, its version history or the maker\'s website; none has been independently tested.**',
         ],
         items: [
-          '**Recording on the Apple Watch.** The Watch app records on its own, so the iPhone does not need to be nearby while you record. When the watch is back in range, the audio file transfers to the iPhone, which does the transcription and summaries (maker; version 2.0.5; PromptQuorum did not test the Watch app).',
-          '**Transcription.** Live transcription with speaker labels in 15 languages; version 2.0.4 added live translated captions, custom vocabulary and a clean verbatim view.',
+          '**Recording on the Apple Watch.** The Watch app records on its own, so the iPhone does not need to be nearby while you record. When the watch is back in range, the audio file transfers to the iPhone, which does the transcription and summaries (maker; version 2.0.6; PromptQuorum did not test the Watch app).',
+          '**Transcription.** Live transcription with speaker labels in 15 languages; the version 2.0.5 notes list translated live captions, custom vocabulary and a clean verbatim view. The maker says live captions take about 7 seconds to start.',
           '**Summaries and tasks.** AI summaries, key points and decisions, plus an Action Center that extracts tasks, owners and due dates.',
-          '**Ask Lyonesse and document chat.** Questions across notes, transcripts, PDFs, Word, Excel, PowerPoint and images, with citations and on-device OCR; Projects group recordings and documents.',
+          '**Ask Lyonesse and document chat.** Questions across notes, transcripts, PDFs, Word, Excel, PowerPoint and images, with citations and on-device OCR; Folders (formerly Projects) group recordings and documents.',
           '**Meeting assistant.** Calendar linking, live captions, name-mention alerts, AI-drafted minutes and action items sent to Apple Reminders; on the Mac it records the microphone and system audio, so no bot joins the call.',
-          '**Apple ecosystem.** Widgets, Siri and Shortcuts support (version 2.0.1) and iCloud sync, which the maker says is on by default.',
+          '**Apple ecosystem.** Widgets, Siri and Shortcuts support (version 2.0.1) and iCloud sync, which is on by default and can be switched off.',
+          '**Planning and recovery.** Versions 2.0.16 to 2.0.18 added a Today screen, Quick Add with reminders, an email recap draft, per-folder auto-clearing, an off-the-record mode, a consent log and recovery of recordings if the app closes before you save (release notes).',
         ],
-        note: 'Version 2.0.6 reorganised the app into Notes, Tasks and Folders tabs plus Search, with meetings now inside Notes.',
+        note: 'Subfolders, a default summary format per folder and one-off instructions for a note, which the maker announced below, arrived in version 2.0.9.',
       },
       makerMeasurements: {
         id: 'maker-measurements',
         title: 'The Maker\'s Own Measurements',
         content: [
-          '**Lyonesse links two measurement posts from its home page; both were run by the maker and neither has been reproduced by PromptQuorum.**',
-          'In the speech benchmark, published on 15 July 2026, the maker compared eight engines on the English LibriSpeech corpus on one Apple M2 Pro. It reports word error rates on clean and noisier speech of 2.12% and 4.56% for Apple SpeechAnalyzer and 2.51% and 4.28% for Parakeet TDT v3. It also reports that version 1.8.9 dropped Whisper and that the automatic mode prefers Apple SpeechAnalyzer where a language is supported. The post states that it covers English only, read audiobook speech rather than meetings, and one machine.',
+          '**The maker publishes measurement posts; the three used here are all his own, and PromptQuorum reproduced none of them.**',
+          'In the speech benchmark, published on 15 July 2026, the maker compared eight engines on the English LibriSpeech corpus on one Apple M2 Pro. It reports word error rates on clean and noisier speech of 2.12% and 4.56% for Apple SpeechAnalyzer and 2.51% and 4.28% for Parakeet TDT v3. It also reports that version 1.8.9 dropped Whisper. The post states that it covers English only, read audiobook speech rather than meetings, and one machine.',
+          'A later [real-meetings post](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html) dated 20 November 2026 compared the two engines on six English meeting recordings (3.5 hours) on one M2 Pro: a word error rate of 17.1% for Parakeet Ultra against 20.9% for Apple’s engine. The result covers English only.',
           'In the upload measurement, the maker played a 10-minute meeting clip on one Mac and logged network bytes per process. It reports that Lyonesse 2.0.4 sent 0.02 MB while recording, against 115.7 MB for Notion AI Meeting Notes 7.39.0. The post calls itself a vendor self-test of one network on one day, with two of five planned apps, bytes only and no security audit, and notes that Lyonesse also downloaded about 18 MB of speaker-detection models once and synced about 0.4 MB of note text through iCloud.',
         ],
       },
@@ -228,8 +230,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Data Flow and Privacy',
         content: [
-          '**The privacy policy, last updated on 9 October 2026, says audio recordings never leave the device and that transcription, summaries and document analysis run on it, with no data sent to external servers for processing.** No account is needed, and the policy states that Lyonesse does not collect recordings, transcripts, documents, names, emails, location or contacts. Its line saying that no third-party analytics are integrated is out of date, according to the maker, who is correcting it.',
-          'Some data does move. The maker says the app sends anonymous usage events to Mixpanel and that RevenueCat handles subscriptions, never audio, transcripts or notes. The policy describes anonymized usage statistics (app opens, feature use, device type, system and app version) and crash reports; the App Store privacy labels list device ID, product interaction and crash data as collected and not linked to you. Transcripts and summaries sync between your own devices through iCloud, which the maker says is on by default, and device backups include app data. The maker says it runs no sync servers and cannot see iCloud data. Apple Intelligence, the App Store, iCloud and backups fall under Apple\'s own policies.',
+          '**The privacy policy, last updated on 10 November 2026, says processing happens on the device and audio leaves it only if you switch on "Allow Apple servers" for a language with no on-device model.** That setting is off by default; Apple’s speech service then processes the audio under Apple’s policy. No account is needed.',
+          'Some data does move. The policy says usage events (app opens, feature use, that a recording finished and how long it was, errors, device type, system, language and app version) and crash reports go to Mixpanel on EU servers under a random identifier, never with content; Mixpanel uses the IP address to estimate country and city. RevenueCat checks purchases, and models download from Hugging Face. The App Store privacy label lists Device ID, Product Interaction and Crash Data as collected and not linked to you. Transcripts and summaries sync through iCloud by default (audio does not), which you can switch off; the maker says he cannot see that data. The policy states there is no advertising or cross-app tracking.',
         ],
         callouts: [
           {
@@ -261,10 +263,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What We Could Not Verify',
         items: [
           '**Accuracy in practice.** PromptQuorum did not record or transcribe anything, so transcript quality, speaker-label accuracy, summary quality and coverage of all 15 languages are not assessed.',
-          '**Sync default.** The maker confirms that iCloud sync is on by default, as the privacy policy says; the App Store description, which says it is off, is wrong and he plans to fix it in the next release. PromptQuorum did not check the setting.',
-          '**"Nothing leaves your device."** The site says nothing is uploaded, while the maker says the app sends anonymous usage events to Mixpanel and the policy line about third-party analytics is being corrected. PromptQuorum has not inspected network traffic.',
-          '**Hardware requirement.** The terms, last updated on 28 October 2025, still say the app requires Apple Intelligence-capable hardware; the maker says that is outdated and that a downloadable local model takes over without it.',
-          '**Track record.** The App Store showed only a handful of ratings when checked, and the app carried the name Inscribe until 3 September 2026.',
+          '**Recording reliability.** Release notes describe fixes for recordings lost or split when the app closed. PromptQuorum did not test long or interrupted recordings.',
+          '**"Nothing leaves your device."** Usage and crash data do leave it, and the optional Apple-servers setting sends audio; the terms still say recordings never leave the device. PromptQuorum has not inspected network traffic.',
+          '**Hardware fit.** The terms say the on-device models work best on an iPhone 15 Pro or later, an M-series iPad or an Apple silicon Mac; speed on older devices was not checked.',
+          '**Track record.** The App Store showed 7 US ratings averaging 3.6 on 20 December 2026, and the app carried the name Inscribe until 3 September 2026.',
           '**Regulated use.** Suitability for medical, legal or other regulated recording was not assessed.',
         ],
       },
@@ -274,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competitors and Alternatives',
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
-          { 'App': '[Whisper Notes](/power-local-llm/whisper-notes-review)', 'Platforms': 'iPhone, iPad, Mac', 'Price / license': 'One-time / closed source', 'Key difference': 'Offline transcription with speaker labels, but no meeting assistant or document chat; text appears after you stop recording' },
+          { 'App': '[Whisper Notes](/power-local-llm/whisper-notes-review)', 'Platforms': 'iPhone, iPad, Mac', 'Price / license': 'One-time / closed source', 'Key difference': 'Offline transcription with speaker labels, live text in 25 European languages; one-time purchase instead of a subscription' },
           { 'App': '[MacWhisper](/power-local-llm/macwhisper-review)', 'Platforms': 'macOS', 'Price / license': 'Freemium / proprietary', 'Key difference': 'One-time-purchase Mac app for local Whisper and Parakeet transcription; no iPhone version' },
           { 'App': '[Meetily](/power-local-llm/meetily-review)', 'Platforms': 'macOS, Windows', 'Price / license': 'Freemium / MIT', 'Key difference': 'Open-source meeting notes with local transcription and Ollama summaries; runs on Windows too' },
         ],
@@ -290,7 +292,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What does Lyonesse cost outside the United States?',
-            a: 'On the App Store storefronts checked on 26 October 2026, Monthly / Annual / lifetime Unlimited cost 8,99 € / 34,99 € / 69,99 € in Germany, Spain and France, ¥1,300 / ¥5,000 / ¥10,000 in Japan, ₩12,000 / ₩49,000 / ₩99,000 in South Korea and R$ 49,90 / R$ 199,90 / R$ 399,90 in Brazil.',
+            a: 'In the App Store storefronts checked on 20 December 2026, Monthly / Annual / lifetime Unlimited were €8.99 / €34.99 / €69.99 in Germany, Spain and France, ¥1,300 / ¥5,000 / ¥10,000 in Japan, ₩12,000 / ₩49,000 / ₩99,000 in South Korea, R$49.90 / R$199.90 / R$399.90 in Brazil, ¥58 / ¥198 / ¥398 in China and SAR 34.99 / 129.99 / 249.99 in Saudi Arabia.',
+          },
+          {
+            q: 'Does it transcribe Japanese, Korean or Chinese?',
+            a: 'Yes, per the maker, but with Apple’s speech recognition rather than the newer Parakeet model, so his English accuracy figures do not apply to them.',
           },
           {
             q: 'Do I need permission to record a meeting?',
@@ -302,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is there a Windows or Android version?',
-            a: 'None is listed: the App Store entry covers Apple platforms only, and the maker\'s site names no other platform.',
+            a: 'None is listed. The maker also offers a separate free [web transcriber](https://transcribeoffline.app) that runs Whisper in the browser; it is not the Lyonesse app.',
           },
         ],
       },
@@ -310,17 +316,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Lyonesse is a broad, actively updated way to get transcripts, meeting notes and document chat on an iPhone or Mac, and its Apple Watch app can record on its own, with the iPhone doing the transcription later. A free recording lets you try it, and a lifetime-purchase option sits next to the subscriptions. Against that, it is closed-source, comes from one independent developer, needs a 26-series operating system, rests its privacy and speed claims on the maker\'s own measurements, and still carries outdated wording in its terms, privacy policy and App Store text, which the maker says he is correcting. It suits people with recent Apple hardware who want account-free notes and can test the free recording first; anyone recording sensitive or regulated material should read the privacy policy and the sync setting themselves before relying on it.',
+          'Lyonesse is a broad, actively updated way to get transcripts, meeting notes and document chat on an iPhone or Mac, and its Apple Watch app can record on its own, with the iPhone doing the transcription later. A free recording lets you try it, and a lifetime-purchase option sits next to the subscriptions. Against that, it is closed-source, comes from one independent developer, needs a 26-series operating system, rests its privacy and speed claims on the maker\'s own measurements. It suits people with recent Apple hardware who want account-free notes and can test the free recording first; anyone recording sensitive or regulated material should read the privacy policy and check the sync and Apple-servers settings before relying on it.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Lyonesse on the App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — description, version history, requirements, privacy labels and in-app purchase prices per storefront, checked 26 October 2026.',
-          '[Lyonesse website](https://lyonesse.app) — feature list, pricing text and comparison table, checked 26 October 2026.',
-          '[Lyonesse privacy policy](https://lyonesse.app/privacy.html) — data collection and sync, last updated 9 October 2026.',
-          '[Lyonesse terms](https://lyonesse.app/terms.html) — subscriptions, refunds and recording consent, last updated 28 October 2025.',
-          '[Speech benchmark post](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html) and [upload measurement post](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — the maker\'s own measurements.',
+          '[Lyonesse on the App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — description, version history, requirements, privacy labels and in-app purchase prices per storefront, checked 20 December 2026.',
+          '[Lyonesse website](https://lyonesse.app) — feature list, pricing text and comparison table, checked 20 December 2026.',
+          '[Lyonesse privacy policy](https://lyonesse.app/privacy.html) — data collection and sync, last updated 10 November 2026.',
+          '[Lyonesse terms](https://lyonesse.app/terms.html) — subscriptions, refunds and recording consent, last updated 26 October 2026.',
+          '[Speech benchmark post](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html), [real-meetings post](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html) and [upload measurement post](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — the maker’s own measurements.',
           'Email from the developer to PromptQuorum, 26 October 2026 — corrections on languages, models, the Watch recorder, sync, analytics and requirements, plus the maker note; not independently verified.',
         ],
       },
@@ -347,7 +353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/lyonesse-review',
       inLanguage: 'en',
       datePublished: '2026-10-26',
-      dateModified: '2026-10-26',
+      dateModified: '2026-12-20',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -375,14 +381,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
-    next_refresh_due: '2027-04-26',
+    dateModified: '2026-12-20',
+    next_refresh_due: '2027-06-20',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/lyonesse-review-hero-de.webp',
     title: 'Lyonesse-Rezension: Offline-KI-Transkription und Meeting-Notizen für iPhone und Mac',
     seoTitle: 'Lyonesse-Rezension: Offline-Transkription für iPhone, Mac',
     intro:
-      'Lyonesse ist eine App für iPhone, iPad und Mac, die Aufnahmen transkribiert, Meetings zusammenfasst und Fragen zu Ihren Notizen und Dokumenten beantwortet; laut Hersteller läuft alles auf dem Gerät und ohne Konto. Der Download ist kostenlos und enthält eine Aufnahme, danach gibt es ein Abo oder einen einmaligen Lifetime-Kauf. Diese Rezension stützt sich auf den App-Store-Eintrag sowie auf [Website](https://lyonesse.app), Datenschutzerklärung, Nutzungsbedingungen und zwei Messberichte des Herstellers, geprüft am 26. Oktober 2026; PromptQuorum hat die App nicht selbst getestet.',
+      'Lyonesse ist eine App für iPhone, iPad und Mac, die Aufnahmen transkribiert, Meetings zusammenfasst und Fragen zu Ihren Notizen und Dokumenten beantwortet; laut Hersteller läuft alles auf dem Gerät und ohne Konto. Der Download ist kostenlos und enthält eine Aufnahme, danach gibt es ein Abo oder einen einmaligen Lifetime-Kauf. Diese Rezension stützt sich auf den App-Store-Eintrag sowie auf [Website](https://lyonesse.app/de/), Datenschutzerklärung, Nutzungsbedingungen und zwei Messberichte des Herstellers, geprüft am 20. Dezember 2026; PromptQuorum hat die App nicht selbst getestet.',
     metaDescription:
       'Lyonesse-Rezension: iPhone-, iPad- und Mac-App für Offline-KI-Transkription, Meeting-Notizen und Dokument-Chat. Erste Aufnahme gratis; ungetestet.',
     twitterDescription:
@@ -405,20 +411,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Speech', 'NVIDIA Parakeet', 'Apple Intelligence', 'Qwen3', 'Qwen2-VL', 'FluidAudio'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Watch', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Lyonesse (Version 2.0.7, aktualisiert am 23. Oktober 2026) ist eine App für iPhone, iPad und Mac für Offline-Transkription, Meeting-Notizen und den Chat mit Ihren eigenen Dokumenten, und ihre Apple-Watch-App nimmt eigenständig auf, ohne dass das iPhone in der Nähe sein muss.** Laut Hersteller werden Audio, Transkripte und Dokumente auf dem Gerät verarbeitet, und ein Konto ist nicht nötig. Eine auf der Watch gemachte Aufnahme wird auf das iPhone übertragen, sobald die Watch wieder in Reichweite ist, und das iPhone übernimmt die Transkription und die Zusammenfassungen. Jede Aussage hier stammt aus dem App-Store-Eintrag, den eigenen Seiten des Herstellers oder der Durchsicht dieser Seite durch den Hersteller.',
+      '**Lyonesse (Version 2.0.26, aktualisiert am 19. Dezember 2026) ist eine Offline-KI-App für Transkription und Meeting-Notizen auf iPhone, iPad, Mac und Apple Watch.** Laut Hersteller werden Aufnahmen und Dokumente auf dem Gerät verarbeitet, ein Konto ist nicht nötig.',
     quickAnswerTop: {
       de: {
         question: 'Funktioniert Lyonesse auf iPhone und Mac wirklich offline?',
         answer:
-          'Laut Hersteller ja: Nachdem die Sprach- und KI-Modelle einmalig heruntergeladen wurden, funktionieren Aufnahme, Transkription, Zusammenfassungen und Fragen im Flugmodus. Die Datenschutzerklärung ergänzt, dass Audio das Gerät nie verlässt, anonymisierte Nutzungs- und Absturzdaten jedoch erfasst werden.',
+          'Laut Hersteller ja: Sobald die Sprach- und KI-Modelle geladen sind, funktionieren Aufnahme, Transkription, Zusammenfassungen und Fragen im Flugmodus. Ausnahme ist eine standardmäßig ausgeschaltete Einstellung, mit der Apples Server Sprachen ohne Modell auf dem Gerät transkribieren.',
         bullets: [
           'Nimmt auf einer Apple Watch eigenständig auf, auch wenn das iPhone außer Reichweite ist; die Audiodatei wird später auf das iPhone übertragen, und das iPhone übernimmt die Transkription und die Zusammenfassungen.',
-          'Live-Transkription mit Sprecherkennzeichnung in 15 Sprachen, mit Apple Speech oder NVIDIA Parakeet.',
+          'Live-Transkription mit Sprecherkennzeichnung in 15 Sprachen; für europäische Sprachen ist NVIDIA Parakeet voreingestellt, andere nutzen Apples Spracherkennung (Hersteller).',
           'Zusammenfassungen, Kernpunkte und ein Action Center, das Aufgaben, Verantwortliche und Fristen auflistet.',
           'Ask Lyonesse beantwortet Fragen zu Notizen, Transkripten, PDFs und Bildern, mit Quellenangaben.',
           'Auf dem Mac nimmt die App Mikrofon und Systemton auf, sodass kein Meeting-Bot dem Gespräch beitritt.',
         ],
-        updatedDate: '2026-10-26',
+        updatedDate: '2026-12-20',
       },
     },
     toc: [
@@ -457,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Apple Watch: nimmt eigenständig auf, das iPhone muss also nicht in der Nähe sein; sobald die Watch wieder in Reichweite ist, wird das Audio auf das iPhone übertragen, das es transkribiert und zusammenfasst (Hersteller).',
-          'Pflege: Version 2.0.7 erschien am 23. Oktober 2026 nach acht Releases seit dem 27. August; ein Warnhinweis für veraltete Projekte entfällt daher.',
+          'Pflege: Version 2.0.26 erschien am 19. Dezember 2026 nach häufigen Updates; ein Warnhinweis für veraltete Projekte entfällt daher.',
           'Kosten: kostenlos mit einer Aufnahme; danach ein Monats- oder Jahresabo oder ein einmaliger Lifetime-Kauf.',
           'Anforderungen: iOS, iPadOS oder macOS 26.0 oder neuer; die KI auf dem Gerät arbeitet am besten auf aktueller Apple-Hardware.',
           'Hersteller: ein unabhängiger Entwickler, ohne veröffentlichten Quellcode; der App-Store-Anbieter verkauft auch [Castmates](/de/power-local-llm/castmates-review).',
@@ -475,8 +481,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-lyonesse',
         title: 'Was ist Lyonesse?',
         content: [
-          '**Lyonesse ist eine App für Apple-Plattformen, die Audio aufnimmt oder importiert, transkribiert, zusammenfasst und Fragen zu Ihren Notizen, PDFs, Office-Dateien und Fotos beantwortet; all das soll laut Beschreibung auf dem Gerät laufen.** Der App Store führt die App als „Lyonesse: AI Transcript & Chat“ in der Kategorie Produktivität, Anbieter ist Josip Markovic (Copyright „Markovic Software, obrt za usluge“); Website, Datenschutzerklärung und Nutzungsbedingungen nennen weder eine Person noch ein Unternehmen. Der Eintrag erschien erstmals am 31. Oktober 2025, und Version 2.0.1 benannte die App am 3. September 2026 von Inscribe in Lyonesse um.',
-          'Der Titel im App Store unterscheidet sich je nach Land, etwa „Lyonesse: KI Transkript & Chat“ in Deutschland und „Lyonesse: AI文字起こし・チャット“ in Japan; gemeint ist jeweils dieselbe App.',
+          '**Lyonesse ist eine App für Apple-Plattformen, die Audio aufnimmt oder importiert, transkribiert, zusammenfasst und Fragen zu Ihren Notizen, PDFs, Office-Dateien und Fotos beantwortet; all das soll laut Beschreibung auf dem Gerät laufen.** Der deutsche App Store führt die App als „KI Transkription: Lyonesse“ in der Kategorie Produktivität, Anbieter ist Josip Markovic (Copyright „Markovic Software, obrt za usluge“); Website, Datenschutzerklärung und Nutzungsbedingungen nennen weder eine Person noch ein Unternehmen. Der Eintrag erschien erstmals am 31. Oktober 2025, und Version 2.0.1 benannte die App am 3. September 2026 von Inscribe in Lyonesse um.',
+          'Der Titel im App Store unterscheidet sich je nach Land, etwa „Transcribe Offline: Lyonesse“ in den USA und „オフライン文字起こし: Lyonesse“ in Japan; gemeint ist dieselbe App.',
         ],
       },
       getIt: {
@@ -484,20 +490,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Bezugsquelle',
         content: [
-          '**Lyonesse gibt es als Download im App Store für iPhone, iPad und Mac; eine Android-, Windows- oder Web-Version ist nicht gelistet.**',
+          '**Lyonesse gibt es als Download im App Store für iPhone, iPad und Mac; eine Android- oder Windows-Version der App ist nicht gelistet.**',
         ],
         columns: ['Option', 'Bezug'],
         rows: [
-          { 'Option': 'iPhone und iPad', 'Bezug': '[Lyonesse im App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711), kostenlos mit In-App-Käufen' },
+          { 'Option': 'iPhone und iPad', 'Bezug': '[Lyonesse im App Store](https://apps.apple.com/de/app/id6754086711), kostenlos mit In-App-Käufen' },
           { 'Option': 'Mac', 'Bezug': 'Derselbe App-Store-Eintrag, laut Eintrag macOS 26.0 oder neuer' },
-          { 'Option': 'Apple Watch', 'Bezug': 'Recorder-App, watchOS 11.0 oder neuer; nimmt eigenständig ohne iPhone in der Nähe auf und überträgt das Audio auf das iPhone, sobald die Watch wieder in Reichweite ist; mit Version 2.0.5 hinzugekommen' },
+          { 'Option': 'Apple Watch', 'Bezug': 'Recorder-App, watchOS 11.0 oder neuer; nimmt eigenständig ohne iPhone in der Nähe auf und überträgt das Audio auf das iPhone, sobald die Watch wieder in Reichweite ist; mit Version 2.0.6 hinzugekommen' },
           { 'Option': 'Bezahloptionen', 'Bezug': 'Monatlich 8,99 €, jährlich 34,99 € oder Lifetime 69,99 € (deutscher Store)' },
-          { 'Option': 'Website', 'Bezug': '[lyonesse.app](https://lyonesse.app)' },
+          { 'Option': 'Website', 'Bezug': '[lyonesse.app](https://lyonesse.app/de/)' },
           { 'Option': 'Datenschutzerklärung', 'Bezug': '[lyonesse.app/privacy](https://lyonesse.app/privacy.html)' },
           { 'Option': 'Nutzungsbedingungen', 'Bezug': '[lyonesse.app/terms](https://lyonesse.app/terms.html)' },
           { 'Option': 'Quellcode', 'Bezug': 'Nicht veröffentlicht' },
         ],
-        note: 'Geprüfte Version: 2.0.7, laut App Store am 23. Oktober 2026 veröffentlicht; die App ist vor den Modell-Downloads 68,9 MB groß. Der kostenlose Download enthält eine Aufnahme mit allen Funktionen. Die Preise stammen aus dem deutschen App Store und variieren je nach Land. PromptQuorum hat die Mac- und Watch-Versionen nicht installiert.',
+        note: 'Geprüfte Version: 2.0.26, laut App Store am 19. Dezember 2026 veröffentlicht; die App ist vor den Modell-Downloads 78,2 MB groß. Der kostenlose Download enthält eine Aufnahme mit allen Funktionen. Die Preise stammen aus dem deutschen App Store, waren bei der Prüfung am 20. Dezember 2026 unverändert und variieren je nach Land. PromptQuorum hat die Mac- und Watch-Versionen nicht installiert.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -528,9 +534,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Punkt': 'Betriebssystem', 'Angaben der Quellen': 'iOS, iPadOS, macOS und visionOS 26.0 oder neuer; watchOS 11.0 für den Watch-Recorder (App Store)' },
           { 'Punkt': 'Beste Hardware', 'Angaben der Quellen': 'iPhone 15 Pro oder neuer, iPad mit M-Chip, Mac mit Apple Silicon (Website des Herstellers)' },
-          { 'Punkt': 'KI-Engines', 'Angaben der Quellen': 'Transkription: Apple SpeechAnalyzer, wo die Sprache unterstützt wird, andernfalls NVIDIA Parakeet TDT 0.6B v3, ein offenes Modell von Hugging Face, das über FluidAudio als CoreML ausgeführt wird. Sprecherkennzeichnung: die offenen Diarisierungsmodelle von FluidAudio. Zusammenfassungen und Chat: Apple Intelligence, wo das Gerät sie bietet, andernfalls ein offenes Qwen3-Modell (0.6B, 1.7B oder 4B, 4 Bit, aus den mlx-community-Repositories auf Hugging Face), das auf MLX läuft. Bildverständnis: Qwen2-VL 2B auf dieselbe Weise (Hersteller)' },
-          { 'Punkt': 'Apple Intelligence', 'Angaben der Quellen': 'Laut Hersteller nicht erforderlich: Ohne sie nutzen Zusammenfassungen und Chat das herunterladbare lokale Modell; die Nutzungsbedingungen, zuletzt aktualisiert am 28. Oktober 2025, sagen weiterhin etwas anderes' },
-          { 'Punkt': 'Modell-Download', 'Angaben der Quellen': 'Einmalig nötig, über ein Netzwerk, gestartet in den Einstellungen; der Hersteller beziffert das Parakeet-Modell auf etwa 485 MB und die Modelle für die Sprecherkennzeichnung auf etwa 18 MB' },
+          { 'Punkt': 'KI-Engines', 'Angaben der Quellen': 'Transkription: Seit Version 2.0.18 oder 2.0.19 (Beitrag und Versionshinweise des Herstellers weichen ab) ist NVIDIA Parakeet Ultra der Standard für die 25 europäischen Sprachen, die es abdeckt; andere Sprachen, darunter Japanisch, Koreanisch und Chinesisch, nutzen Apples Spracherkennung, die auch als Rückfall dient. Sprecherkennzeichnung: die offenen Diarisierungsmodelle von FluidAudio. Zusammenfassungen und Chat: Apple Intelligence, wo das Gerät sie bietet, andernfalls ein offenes Qwen3-Modell (0.6B, 1.7B oder 4B, 4 Bit, aus den mlx-community-Repositories auf Hugging Face), das auf MLX läuft. Bildverständnis: Qwen2-VL 2B auf dieselbe Weise (Hersteller)' },
+          { 'Punkt': 'Apple Intelligence', 'Angaben der Quellen': 'Nicht erforderlich: Ohne sie nutzen Zusammenfassungen und Chat das herunterladbare lokale Modell (Hersteller; die Nutzungsbedingungen vom 26. Oktober 2026 sagen dasselbe)' },
+          { 'Punkt': 'Modell-Download', 'Angaben der Quellen': 'Einmalig nötig, Download im Hintergrund; der Hersteller beziffert das Sprachmodell auf etwa 470 MB und die Modelle für die Sprecherkennzeichnung auf etwa 18 MB. Bis dahin wird Apples Erkennung genutzt' },
           { 'Punkt': 'Arbeitsspeicher', 'Angaben der Quellen': 'Nirgends wird ein RAM-Wert genannt' },
         ],
         note: 'Maßgeblich dafür, ob die App installiert werden kann, ist der App-Store-Eintrag; die Website des Herstellers nennt keine Betriebssystemversion.',
@@ -567,21 +573,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Jeder Punkt unten stammt aus der App-Store-Beschreibung, ihrem Versionsverlauf oder von der Website des Herstellers; keiner wurde unabhängig getestet.**',
         ],
         items: [
-          '**Aufnahme auf der Apple Watch.** Die Watch-App nimmt eigenständig auf, das iPhone muss also während der Aufnahme nicht in der Nähe sein. Sobald die Watch wieder in Reichweite ist, wird die Audiodatei auf das iPhone übertragen, das die Transkription und die Zusammenfassungen übernimmt (Hersteller; Version 2.0.5; PromptQuorum hat die Watch-App nicht getestet).',
-          '**Transkription.** Live-Transkription mit Sprecherkennzeichnung in 15 Sprachen; Version 2.0.4 brachte übersetzte Live-Untertitel, ein eigenes Vokabular und eine bereinigte Wortlaut-Ansicht.',
+          '**Aufnahme auf der Apple Watch.** Die Watch-App nimmt eigenständig auf, das iPhone muss also während der Aufnahme nicht in der Nähe sein. Sobald die Watch wieder in Reichweite ist, wird die Audiodatei auf das iPhone übertragen, das die Transkription und die Zusammenfassungen übernimmt (Hersteller; Version 2.0.6; PromptQuorum hat die Watch-App nicht getestet).',
+          '**Transkription.** Live-Transkription mit Sprecherkennzeichnung in 15 Sprachen; die Versionshinweise zu 2.0.5 nennen übersetzte Live-Untertitel, ein eigenes Vokabular und eine bereinigte Wortlaut-Ansicht. Laut Hersteller starten Live-Untertitel nach etwa 7 Sekunden.',
           '**Zusammenfassungen und Aufgaben.** KI-Zusammenfassungen, Kernpunkte und Entscheidungen sowie ein Action Center, das Aufgaben, Verantwortliche und Fristen extrahiert.',
-          '**Ask Lyonesse und Dokument-Chat.** Fragen zu Notizen, Transkripten, PDFs, Word, Excel, PowerPoint und Bildern, mit Quellenangaben und OCR auf dem Gerät; Projekte bündeln Aufnahmen und Dokumente.',
+          '**Ask Lyonesse und Dokument-Chat.** Fragen zu Notizen, Transkripten, PDFs, Word, Excel, PowerPoint und Bildern, mit Quellenangaben und OCR auf dem Gerät; Ordner (früher Projekte) bündeln Aufnahmen und Dokumente.',
           '**Meeting-Assistent.** Kalenderverknüpfung, Live-Untertitel, Hinweise bei Namensnennung, von der KI entworfene Protokolle und Aufgaben, die an Apple Erinnerungen gesendet werden; auf dem Mac nimmt die App Mikrofon und Systemton auf, sodass kein Bot dem Gespräch beitritt.',
-          '**Apple-Umfeld.** Widgets, Siri- und Kurzbefehle-Unterstützung (Version 2.0.1) sowie iCloud-Synchronisierung, die laut Hersteller standardmäßig aktiviert ist.',
+          '**Apple-Umfeld.** Widgets, Siri- und Kurzbefehle-Unterstützung (Version 2.0.1) sowie iCloud-Synchronisierung, die standardmäßig aktiviert ist und sich abschalten lässt.',
+          '**Planung und Wiederherstellung.** Die Versionen 2.0.16 bis 2.0.18 brachten eine Heute-Ansicht, Schnelleingabe mit Erinnerungen, einen E-Mail-Rückblick, automatisches Löschen je Ordner, einen Off-the-record-Modus, ein Einwilligungsprotokoll und die Wiederherstellung von Aufnahmen, wenn die App vor dem Speichern schließt (Versionshinweise).',
         ],
-        note: 'Version 2.0.6 ordnete die App neu in die Tabs Notizen, Aufgaben und Ordner plus Suche; Meetings liegen nun in den Notizen.',
+        note: 'Unterordner, ein Standard-Notizformat je Ordner und einmalige Anweisungen zu einer Notiz, die der Hersteller unten ankündigt, kamen mit Version 2.0.9.',
       },
       makerMeasurements: {
         id: 'maker-measurements',
         title: 'Die eigenen Messungen des Herstellers',
         content: [
-          '**Lyonesse verlinkt auf der Startseite zwei Messberichte; beide stammen vom Hersteller, und PromptQuorum hat keinen davon nachgebildet.**',
-          'Im Sprach-Benchmark, veröffentlicht am 15. Juli 2026, verglich der Hersteller acht Engines auf dem englischen LibriSpeech-Korpus auf einem Apple M2 Pro. Er nennt Wortfehlerraten bei klarer und schwierigerer Sprache von 2,12 % und 4,56 % für Apple SpeechAnalyzer sowie 2,51 % und 4,28 % für Parakeet TDT v3. Außerdem gibt er an, dass Version 1.8.9 Whisper entfernte und der Automatikmodus Apple SpeechAnalyzer bevorzugt, wo eine Sprache unterstützt wird. Der Beitrag selbst betont, dass er nur Englisch, vorgelesene Hörbuchsprache statt Meetings und eine einzelne Maschine abdeckt.',
+          '**Der Hersteller veröffentlicht Messberichte; die drei hier verwendeten stammen alle von ihm, und PromptQuorum hat keinen nachgebildet.**',
+          'Im Sprach-Benchmark, veröffentlicht am 15. Juli 2026, verglich der Hersteller acht Engines auf dem englischen LibriSpeech-Korpus auf einem Apple M2 Pro. Er nennt Wortfehlerraten bei klarer und schwierigerer Sprache von 2,12 % und 4,56 % für Apple SpeechAnalyzer sowie 2,51 % und 4,28 % für Parakeet TDT v3. Außerdem gibt er an, dass Version 1.8.9 Whisper entfernte. Der Beitrag selbst betont, dass er nur Englisch, vorgelesene Hörbuchsprache statt Meetings und eine einzelne Maschine abdeckt.',
+          'Ein späterer [Beitrag zu echten Meetings](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html) vom 20. November 2026 verglich beide Engines an sechs englischen Meeting-Aufnahmen (3,5 Stunden) auf einem M2 Pro: 17,1 % Wortfehlerrate für Parakeet Ultra gegenüber 20,9 % für Apples Engine. Das Ergebnis gilt nur für Englisch.',
           'In der Upload-Messung spielte der Hersteller einen 10-minütigen Meeting-Clip auf einem Mac ab und protokollierte die Netzwerk-Bytes je Prozess. Er gibt an, dass Lyonesse 2.0.4 während der Aufnahme 0,02 MB sendete, gegenüber 115,7 MB bei Notion AI Meeting Notes 7.39.0. Der Beitrag bezeichnet sich als Selbsttest des Herstellers in einem Netzwerk an einem Tag, mit zwei von fünf geplanten Apps, nur Bytes und ohne Sicherheitsprüfung, und vermerkt, dass Lyonesse außerdem einmalig etwa 18 MB Modelle zur Sprechererkennung lud und etwa 0,4 MB Notiztext über iCloud synchronisierte.',
         ],
       },
@@ -589,8 +597,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenfluss und Datenschutz',
         content: [
-          '**Laut Datenschutzerklärung, zuletzt aktualisiert am 9. Oktober 2026, verlassen Audioaufnahmen das Gerät nie, und Transkription, Zusammenfassungen und Dokumentanalyse laufen darauf, ohne dass Daten zur Verarbeitung an externe Server gehen.** Ein Konto ist nicht nötig, und die Erklärung gibt an, dass Lyonesse weder Aufnahmen, Transkripte, Dokumente, Namen, E-Mail-Adressen, Standort noch Kontakte erfasst. Der Satz, dass keine Analysedienste von Drittanbietern eingebunden sind, ist laut Hersteller veraltet; er korrigiert ihn gerade.',
-          'Einige Daten werden dennoch übertragen. Der Hersteller sagt, dass die App anonyme Nutzungsereignisse an Mixpanel sendet und dass RevenueCat die Abonnements abwickelt, nie jedoch Audio, Transkripte oder Notizen. Die Erklärung beschreibt anonymisierte Nutzungsstatistiken (App-Starts, Funktionsnutzung, Gerätetyp, System- und App-Version) und Absturzberichte; die Datenschutzangaben im App Store führen Geräte-ID, Produktinteraktion und Absturzdaten als erfasst und nicht mit Ihnen verknüpft auf. Transkripte und Zusammenfassungen werden über iCloud zwischen Ihren eigenen Geräten synchronisiert, was laut Hersteller standardmäßig aktiviert ist, und Geräte-Backups enthalten App-Daten. Der Hersteller sagt, er betreibe keine Synchronisierungsserver und könne iCloud-Daten nicht einsehen. Apple Intelligence, der App Store, iCloud und Backups unterliegen den eigenen Richtlinien von Apple.',
+          '**Laut Datenschutzerklärung, zuletzt aktualisiert am 10. November 2026, läuft die Verarbeitung auf dem Gerät, und Audio verlässt es nur, wenn Sie „Allow Apple servers“ für eine Sprache ohne Modell auf dem Gerät einschalten.** Die Einstellung ist standardmäßig aus; dann verarbeitet Apples Spracherkennungsdienst das Audio nach Apples Richtlinie. Ein Konto ist nicht nötig.',
+          'Einige Daten werden dennoch übertragen. Laut Erklärung gehen Nutzungsereignisse (App-Starts, Funktionsnutzung, dass eine Aufnahme beendet wurde und wie lang sie war, Fehler, Gerätetyp, System, Sprache und App-Version) und Absturzberichte unter einer zufälligen Kennung an Mixpanel auf EU-Servern, nie mit Inhalten; Mixpanel nutzt die IP-Adresse, um Land und Stadt zu schätzen. RevenueCat prüft Käufe, Modelle kommen von Hugging Face. Die Datenschutzangaben im App Store führen Geräte-ID, Produktinteraktion und Absturzdaten als erfasst und nicht mit Ihnen verknüpft auf. Transkripte und Zusammenfassungen werden standardmäßig über iCloud synchronisiert (Audio nicht), was sich abschalten lässt; der Hersteller sagt, er könne diese Daten nicht einsehen. Laut Erklärung gibt es keine Werbung und kein App-übergreifendes Tracking.',
         ],
         callouts: [
           {
@@ -622,10 +630,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was wir nicht überprüfen konnten',
         items: [
           '**Genauigkeit in der Praxis.** PromptQuorum hat nichts aufgenommen oder transkribiert; Qualität des Transkripts, Genauigkeit der Sprecherkennzeichnung, Qualität der Zusammenfassungen und die Abdeckung aller 15 Sprachen werden daher nicht bewertet.',
-          '**Standard der Synchronisierung.** Der Hersteller bestätigt, dass die iCloud-Synchronisierung standardmäßig aktiviert ist, wie es die Datenschutzerklärung sagt; die Beschreibung im App Store, die das Gegenteil angibt, ist falsch, und er plant, sie mit der nächsten Version zu korrigieren. PromptQuorum hat die Einstellung nicht geprüft.',
-          '**„Nichts verlässt Ihr Gerät.“** Die Website sagt, es werde nichts hochgeladen, während der Hersteller angibt, dass die App anonyme Nutzungsereignisse an Mixpanel sendet und der Satz der Erklärung zu Analysediensten von Drittanbietern gerade korrigiert wird. PromptQuorum hat den Netzwerkverkehr nicht untersucht.',
-          '**Hardware-Anforderung.** Die Nutzungsbedingungen, zuletzt aktualisiert am 28. Oktober 2025, sagen weiterhin, die App setze Hardware mit Apple-Intelligence-Unterstützung voraus; der Hersteller sagt, das sei veraltet und ein herunterladbares lokales Modell übernehme ohne sie.',
-          '**Erfahrungswerte.** Der App Store zeigte bei der Prüfung nur wenige Bewertungen, und die App hieß bis zum 3. September 2026 Inscribe.',
+          '**Zuverlässigkeit der Aufnahme.** Die Versionshinweise nennen Korrekturen für Aufnahmen, die beim Schließen der App verloren gingen oder geteilt wurden. PromptQuorum hat lange oder unterbrochene Aufnahmen nicht getestet.',
+          '**„Nichts verlässt Ihr Gerät.“** Nutzungs- und Absturzdaten verlassen es, und die optionale Apple-Server-Einstellung sendet Audio; die Nutzungsbedingungen sagen weiterhin, Aufnahmen verließen das Gerät nie. PromptQuorum hat den Netzwerkverkehr nicht untersucht.',
+          '**Hardware.** Laut Bedingungen arbeiten die Modelle am besten auf einem iPhone 15 Pro oder neuer, einem iPad mit M-Chip oder einem Mac mit Apple Silicon; das Tempo auf älteren Geräten wurde nicht geprüft.',
+          '**Erfahrungswerte.** Der App Store zeigte am 20. Dezember 2026 in den USA 7 Bewertungen mit durchschnittlich 3,6, und die App hieß bis zum 3. September 2026 Inscribe.',
           '**Regulierter Einsatz.** Die Eignung für medizinische, juristische oder andere regulierte Aufnahmen wurde nicht bewertet.',
         ],
       },
@@ -635,7 +643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wettbewerber und Alternativen',
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Wichtigster Unterschied'],
         rows: [
-          { 'App': '[Whisper Notes](/de/power-local-llm/whisper-notes-review)', 'Plattformen': 'iPhone, iPad, Mac', 'Preis / Lizenz': 'Einmalkauf / quellgeschlossen', 'Wichtigster Unterschied': 'Offline-Transkription mit Sprecherkennzeichnung, aber ohne Meeting-Assistent und Dokument-Chat; der Text erscheint, nachdem Sie die Aufnahme beenden' },
+          { 'App': '[Whisper Notes](/de/power-local-llm/whisper-notes-review)', 'Plattformen': 'iPhone, iPad, Mac', 'Preis / Lizenz': 'Einmalkauf / quellgeschlossen', 'Wichtigster Unterschied': 'Offline-Transkription mit Sprecherkennzeichnung, Live-Text in 25 europäischen Sprachen; Einmalkauf statt Abo' },
           { 'App': '[MacWhisper](/de/power-local-llm/macwhisper-review)', 'Plattformen': 'macOS', 'Preis / Lizenz': 'Freemium / proprietär', 'Wichtigster Unterschied': 'Mac-App im Einmalkauf für lokale Whisper- und Parakeet-Transkription; keine iPhone-Version' },
           { 'App': '[Meetily](/de/power-local-llm/meetily-review)', 'Plattformen': 'macOS, Windows', 'Preis / Lizenz': 'Freemium / MIT', 'Wichtigster Unterschied': 'Quelloffene Meeting-Notizen mit lokaler Transkription und Zusammenfassungen über Ollama; läuft auch unter Windows' },
         ],
@@ -651,7 +659,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was kostet Lyonesse außerhalb der USA?',
-            a: 'In den am 26. Oktober 2026 geprüften App-Store-Ländern kosteten Monthly / Annual / lebenslanges Unlimited 8,99 € / 34,99 € / 69,99 € in Deutschland, Spanien und Frankreich, 1.300 ¥ / 5.000 ¥ / 10.000 ¥ in Japan, 12.000 ₩ / 49.000 ₩ / 99.000 ₩ in Südkorea und R$ 49,90 / R$ 199,90 / R$ 399,90 in Brasilien.',
+            a: 'In den am 20. Dezember 2026 geprüften App-Store-Ländern kosteten Monats-, Jahresabo und Lifetime-Unlimited 8,99 € / 34,99 € / 69,99 € in Deutschland, Spanien und Frankreich, 1.300 ¥ / 5.000 ¥ / 10.000 ¥ in Japan, 12.000 ₩ / 49.000 ₩ / 99.000 ₩ in Südkorea, R$ 49,90 / R$ 199,90 / R$ 399,90 in Brasilien, 58 ¥ / 198 ¥ / 398 ¥ in China und 34,99 / 129,99 / 249,99 SAR in Saudi-Arabien.',
+          },
+          {
+            q: 'Transkribiert die App Japanisch, Koreanisch oder Chinesisch?',
+            a: 'Ja, laut Hersteller, aber mit Apples Spracherkennung statt mit dem neueren Parakeet-Modell; seine Genauigkeitswerte für Englisch gelten dafür nicht.',
           },
           {
             q: 'Brauche ich eine Erlaubnis, um ein Meeting aufzunehmen?',
@@ -663,7 +675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Gibt es eine Windows- oder Android-Version?',
-            a: 'Keine ist gelistet: Der App-Store-Eintrag deckt nur Apple-Plattformen ab, und die Website des Herstellers nennt keine andere Plattform.',
+            a: 'Keine ist gelistet. Der Hersteller bietet außerdem einen separaten kostenlosen [Web-Transkriptor](https://transcribeoffline.app) an, der Whisper im Browser ausführt; das ist nicht die Lyonesse-App.',
           },
         ],
       },
@@ -671,17 +683,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Lyonesse ist ein breit angelegter, aktiv gepflegter Weg, auf dem iPhone oder Mac Transkripte, Meeting-Notizen und Dokument-Chat zu erhalten, und die Apple-Watch-App kann eigenständig aufnehmen, wobei das iPhone die Transkription später übernimmt. Eine kostenlose Aufnahme erlaubt das Ausprobieren, und neben den Abos gibt es einen einmaligen Lifetime-Kauf. Dem stehen gegenüber: Die App ist quellgeschlossen, stammt von einem einzelnen unabhängigen Entwickler, erfordert ein Betriebssystem der Version 26, stützt ihre Aussagen zu Datenschutz und Geschwindigkeit auf die eigenen Messungen des Herstellers und enthält in Nutzungsbedingungen, Datenschutzerklärung und App-Store-Text weiterhin veraltete Formulierungen, die der Hersteller nach eigener Aussage korrigiert. Sie eignet sich für Menschen mit aktueller Apple-Hardware, die Notizen ohne Konto wünschen und die kostenlose Aufnahme zuerst testen können; wer sensible oder regulierte Inhalte aufnimmt, sollte die Datenschutzerklärung und die Synchronisierungseinstellung selbst lesen, bevor er sich darauf verlässt.',
+          'Lyonesse ist ein breit angelegter, aktiv gepflegter Weg, auf dem iPhone oder Mac Transkripte, Meeting-Notizen und Dokument-Chat zu erhalten, und die Apple-Watch-App kann eigenständig aufnehmen, wobei das iPhone die Transkription später übernimmt. Eine kostenlose Aufnahme erlaubt das Ausprobieren, und neben den Abos gibt es einen einmaligen Lifetime-Kauf. Dem stehen gegenüber: Die App ist quellgeschlossen, stammt von einem einzelnen unabhängigen Entwickler, erfordert ein Betriebssystem der Version 26, stützt ihre Aussagen zu Datenschutz und Geschwindigkeit auf die eigenen Messungen des Herstellers. Sie eignet sich für Menschen mit aktueller Apple-Hardware, die Notizen ohne Konto wünschen und die kostenlose Aufnahme zuerst testen können; wer sensible oder regulierte Inhalte aufnimmt, sollte die Datenschutzerklärung lesen und die Einstellungen zu Synchronisierung und Apple-Servern prüfen, bevor er sich darauf verlässt.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Lyonesse im App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — Beschreibung, Versionsverlauf, Anforderungen, Datenschutzangaben und In-App-Kaufpreise je Land, geprüft am 26. Oktober 2026.',
-          '[Website von Lyonesse](https://lyonesse.app) — Funktionsliste, Preistext und Vergleichstabelle, geprüft am 26. Oktober 2026.',
-          '[Datenschutzerklärung von Lyonesse](https://lyonesse.app/privacy.html) — Datenerhebung und Synchronisierung, zuletzt aktualisiert am 9. Oktober 2026.',
-          '[Nutzungsbedingungen von Lyonesse](https://lyonesse.app/terms.html) — Abos, Erstattungen und Aufnahmeeinwilligung, zuletzt aktualisiert am 28. Oktober 2025.',
-          '[Sprach-Benchmark](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html) und [Upload-Messung](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — die eigenen Messungen des Herstellers.',
+          '[Lyonesse im App Store](https://apps.apple.com/de/app/id6754086711) — Beschreibung, Versionsverlauf, Anforderungen, Datenschutzangaben und In-App-Kaufpreise je Land, geprüft am 20. Dezember 2026.',
+          '[Website von Lyonesse](https://lyonesse.app/de/) — Funktionsliste, Preistext und Vergleichstabelle, geprüft am 20. Dezember 2026.',
+          '[Datenschutzerklärung von Lyonesse](https://lyonesse.app/privacy.html) — Datenerhebung und Synchronisierung, zuletzt aktualisiert am 10. November 2026.',
+          '[Nutzungsbedingungen von Lyonesse](https://lyonesse.app/terms.html) — Abos, Erstattungen und Aufnahmeeinwilligung, zuletzt aktualisiert am 26. Oktober 2026.',
+          '[Sprach-Benchmark](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html), [Beitrag zu echten Meetings](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html) und [Upload-Messung](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — die eigenen Messungen des Herstellers.',
           'E-Mail des Entwicklers an PromptQuorum, 26. Oktober 2026 — Korrekturen zu Sprachen, Modellen, dem Watch-Recorder, der Synchronisierung, den Analysediensten und den Anforderungen sowie die Anmerkung des Herstellers; nicht unabhängig überprüft.',
         ],
       },
@@ -704,14 +716,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
-    next_refresh_due: '2027-04-26',
+    dateModified: '2026-12-20',
+    next_refresh_due: '2027-06-20',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/lyonesse-review-hero-es.webp',
     title: 'Reseña de Lyonesse: transcripción con IA y notas de reuniones en iPhone y Mac',
     seoTitle: 'Reseña de Lyonesse: transcripción con IA sin conexión',
     intro:
-      'Lyonesse es una app para iPhone, iPad y Mac que transcribe grabaciones, resume reuniones y responde preguntas sobre tus notas y documentos, y según su creador todo ello se ejecuta en el dispositivo y sin cuenta. Se descarga gratis con una grabación incluida y después se vende como suscripción o como compra única vitalicia. Esta reseña se basa en la ficha de la App Store y en el [sitio web](https://lyonesse.app), la política de privacidad, los términos y dos publicaciones de mediciones del creador, comprobados el 26 de octubre de 2026; PromptQuorum no ha probado la app.',
+      'Lyonesse es una app para iPhone, iPad y Mac que transcribe grabaciones, resume reuniones y responde preguntas sobre tus notas y documentos, y según su creador todo ello se ejecuta en el dispositivo y sin cuenta. Se descarga gratis con una grabación incluida y después se vende como suscripción o como compra única vitalicia. Esta reseña se basa en la ficha de la App Store y en el [sitio web](https://lyonesse.app/es/), la política de privacidad, los términos y dos publicaciones de mediciones del creador, comprobados el 20 de diciembre de 2026; PromptQuorum no ha probado la app.',
     metaDescription:
       'Reseña de Lyonesse: app de iPhone, iPad y Mac para transcripción con IA sin conexión, notas de reuniones y chat con documentos. Primera grabación gratis.',
     twitterDescription:
@@ -734,20 +746,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Speech', 'NVIDIA Parakeet', 'Apple Intelligence', 'Qwen3', 'Qwen2-VL', 'FluidAudio'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Watch', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Lyonesse (versión 2.0.7, actualizada el 23 de octubre de 2026) es una app para iPhone, iPad y Mac de transcripción sin conexión, notas de reuniones y chat con tus propios documentos, y su app para Apple Watch graba por sí sola, sin el iPhone cerca.** Según el creador, el audio, las transcripciones y los documentos se procesan en el dispositivo y no hace falta cuenta. Una grabación hecha en el reloj se transfiere al iPhone cuando el reloj vuelve a estar a su alcance, y es el iPhone quien hace la transcripción y los resúmenes. Todo lo que se afirma aquí procede de la ficha de la App Store, de las páginas del propio creador o de la revisión que el creador hizo de esta página.',
+      '**Lyonesse (versión 2.0.26, actualizada el 19 de diciembre de 2026) es una app de IA sin conexión para transcripción y notas de reuniones en iPhone, iPad, Mac y Apple Watch.** Según el creador, las grabaciones y los documentos se procesan en el dispositivo y no hace falta cuenta.',
     quickAnswerTop: {
       es: {
         question: '¿Lyonesse funciona de verdad sin conexión en iPhone y Mac?',
         answer:
-          'Según el creador, sí: tras descargar una sola vez los modelos de voz y de IA, la grabación, la transcripción, los resúmenes y las preguntas funcionan en modo avión. La política de privacidad añade que el audio nunca sale del dispositivo, aunque se recopilan datos anónimos de uso y de fallos.',
+          'Según el creador, sí: una vez descargados los modelos de voz y de IA, la grabación, la transcripción, los resúmenes y las preguntas funcionan en modo avión. La excepción es un ajuste opcional, desactivado por defecto, para que los servidores de Apple transcriban idiomas sin modelo local.',
         bullets: [
           'Graba por sí solo en un Apple Watch, con el iPhone fuera de alcance; el archivo de audio se transfiere después al iPhone, que hace la transcripción y los resúmenes.',
-          'Transcripción en directo con etiquetas de hablante en 15 idiomas, con Apple Speech o NVIDIA Parakeet.',
+          'Transcripción en directo con etiquetas de hablante en 15 idiomas; los idiomas europeos usan NVIDIA Parakeet por defecto y los demás, el reconocimiento de Apple (creador).',
           'Resúmenes, puntos clave y un Action Center que lista tareas, responsables y fechas límite.',
           'Ask Lyonesse responde preguntas sobre notas, transcripciones, PDF e imágenes, con citas.',
           'En el Mac graba el micrófono y el audio del sistema, así que ningún bot se une a la llamada.',
         ],
-        updatedDate: '2026-10-26',
+        updatedDate: '2026-12-20',
       },
     },
     toc: [
@@ -786,7 +798,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Apple Watch: graba por sí solo, así que el iPhone no tiene que estar cerca; cuando el reloj vuelve a estar a su alcance, el audio se transfiere al iPhone, que lo transcribe y lo resume (creador).',
-          'Mantenimiento: la versión 2.0.7 se publicó el 23 de octubre de 2026 tras ocho versiones desde el 27 de agosto, así que no se aplica ninguna advertencia de proyecto abandonado.',
+          'Mantenimiento: la versión 2.0.26 se publicó el 19 de diciembre de 2026 tras actualizaciones frecuentes, así que no se aplica ninguna advertencia de proyecto abandonado.',
           'Coste: gratis con una grabación; después, suscripción mensual o anual, o compra única vitalicia.',
           'Requisitos: iOS, iPadOS o macOS 26.0 o posterior; la IA en el dispositivo funciona mejor con hardware Apple reciente.',
           'Creador: un desarrollador independiente, sin código fuente publicado; el vendedor de la App Store también vende [Castmates](/es/power-local-llm/castmates-review).',
@@ -804,8 +816,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-lyonesse',
         title: '¿Qué es Lyonesse?',
         content: [
-          '**Lyonesse es una app para plataformas Apple que graba o importa audio, lo transcribe, lo resume y te permite hacer preguntas sobre tus notas, PDF, archivos de Office y fotos, todo ello descrito como ejecutado en el dispositivo.** La App Store la muestra como "Lyonesse: AI Transcript & Chat" en Productividad, con Josip Markovic como vendedor (copyright "Markovic Software, obrt za usluge"); el sitio web, la política de privacidad y los términos no nombran a ninguna persona ni empresa. La ficha apareció por primera vez el 31 de octubre de 2025, y la versión 2.0.1, del 3 de septiembre de 2026, cambió el nombre de la app de Inscribe a Lyonesse.',
-          'El título en la App Store cambia según la tienda de cada país, por ejemplo "Lyonesse: KI Transkript & Chat" en Alemania y "Lyonesse: AI文字起こし・チャット" en Japón; todos se refieren a la misma app.',
+          '**Lyonesse es una app para plataformas Apple que graba o importa audio, lo transcribe, lo resume y te permite hacer preguntas sobre tus notas, PDF, archivos de Office y fotos, todo ello descrito como ejecutado en el dispositivo.** La App Store española la muestra como "Transcripción IA: Lyonesse" en Productividad, con Josip Markovic como vendedor (copyright "Markovic Software, obrt za usluge"); el sitio web, la política de privacidad y los términos no nombran a ninguna persona ni empresa. La ficha apareció por primera vez el 31 de octubre de 2025, y la versión 2.0.1, del 3 de septiembre de 2026, cambió el nombre de la app de Inscribe a Lyonesse.',
+          'El título en la App Store cambia según el país, por ejemplo "Transcribe Offline: Lyonesse" en Estados Unidos y "オフライン文字起こし: Lyonesse" en Japón; es la misma app.',
         ],
       },
       getIt: {
@@ -813,20 +825,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Dónde conseguirlo',
         content: [
-          '**Lyonesse se descarga desde la App Store para iPhone, iPad y Mac; no figura ninguna versión para Android, Windows ni web.**',
+          '**Lyonesse se descarga desde la App Store para iPhone, iPad y Mac; no figura ninguna versión de la app para Android ni Windows.**',
         ],
         columns: ['Opción', 'Cómo conseguirlo'],
         rows: [
-          { 'Opción': 'iPhone y iPad', 'Cómo conseguirlo': '[Lyonesse en la App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711), gratis con compras dentro de la app' },
+          { 'Opción': 'iPhone y iPad', 'Cómo conseguirlo': '[Lyonesse en la App Store](https://apps.apple.com/es/app/id6754086711), gratis con compras dentro de la app' },
           { 'Opción': 'Mac', 'Cómo conseguirlo': 'Misma ficha de la App Store, macOS 26.0 o posterior según la ficha' },
-          { 'Opción': 'Apple Watch', 'Cómo conseguirlo': 'App de grabación, watchOS 11.0 o posterior; graba por sí sola sin el iPhone cerca y transfiere el audio al iPhone cuando vuelve a estar a su alcance; añadida en la versión 2.0.5' },
+          { 'Opción': 'Apple Watch', 'Cómo conseguirlo': 'App de grabación, watchOS 11.0 o posterior; graba por sí sola sin el iPhone cerca y transfiere el audio al iPhone cuando vuelve a estar a su alcance; añadida en la versión 2.0.6' },
           { 'Opción': 'Opciones de pago', 'Cómo conseguirlo': 'Mensual 8,99 €, anual 34,99 € o vitalicia 69,99 € (tienda española)' },
-          { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[lyonesse.app](https://lyonesse.app)' },
+          { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[lyonesse.app](https://lyonesse.app/es/)' },
           { 'Opción': 'Política de privacidad', 'Cómo conseguirlo': '[lyonesse.app/privacy](https://lyonesse.app/privacy.html)' },
           { 'Opción': 'Términos', 'Cómo conseguirlo': '[lyonesse.app/terms](https://lyonesse.app/terms.html)' },
           { 'Opción': 'Código fuente', 'Cómo conseguirlo': 'No publicado' },
         ],
-        note: 'Versión revisada: 2.0.7, publicada el 23 de octubre de 2026 según la App Store; la app ocupa 68.9 MB antes de descargar los modelos. La descarga gratuita incluye una grabación con todas las funciones. Los precios son los de la tienda española de la App Store y varían según el país. PromptQuorum no instaló las versiones para Mac ni para Watch.',
+        note: 'Versión revisada: 2.0.26, publicada el 19 de diciembre de 2026 según la App Store; la app ocupa 78,2 MB antes de descargar los modelos. La descarga gratuita incluye una grabación con todas las funciones. Los precios son los de la tienda española, sin cambios al comprobarlos el 20 de diciembre de 2026, y varían según el país. PromptQuorum no instaló las versiones para Mac ni para Watch.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -857,9 +869,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'iOS, iPadOS, macOS y visionOS 26.0 o posterior; watchOS 11.0 para la app de grabación del Watch (App Store)' },
           { 'Elemento': 'Mejor hardware', 'Qué dicen las fuentes': 'iPhone 15 Pro o posterior, iPad con chip de la serie M, Mac con Apple silicon (sitio del creador)' },
-          { 'Elemento': 'Motores de IA', 'Qué dicen las fuentes': 'Transcripción: Apple SpeechAnalyzer cuando se admite el idioma; si no, NVIDIA Parakeet TDT 0.6B v3, un modelo abierto de Hugging Face que se ejecuta con FluidAudio como CoreML. Etiquetas de hablante: los modelos abiertos de diarización de FluidAudio. Resúmenes y chat: Apple Intelligence cuando el dispositivo la tiene; si no, un modelo abierto Qwen3 (0.6B, 1.7B o 4B, a 4 bits, de los repositorios mlx-community en Hugging Face) que se ejecuta en MLX. Comprensión de imágenes: Qwen2-VL 2B de la misma manera (creador)' },
-          { 'Elemento': 'Apple Intelligence', 'Qué dicen las fuentes': 'No es obligatoria, según el creador: sin ella, los resúmenes y el chat usan el modelo local descargable; los términos, actualizados por última vez el 28 de octubre de 2025, siguen diciendo lo contrario' },
-          { 'Elemento': 'Descarga de modelos', 'Qué dicen las fuentes': 'Necesaria una vez, con conexión, iniciada desde Ajustes; el creador calcula el modelo Parakeet en unos 485 MB y los modelos de etiquetas de hablante en unos 18 MB' },
+          { 'Elemento': 'Motores de IA', 'Qué dicen las fuentes': 'Transcripción: desde la versión 2.0.18 o 2.0.19 (la publicación y las notas de versión del creador difieren), NVIDIA Parakeet Ultra es el motor por defecto para los 25 idiomas europeos que cubre; los demás, incluidos japonés, coreano y chino, usan el reconocimiento de voz de Apple, que también sirve de respaldo. Etiquetas de hablante: los modelos abiertos de diarización de FluidAudio. Resúmenes y chat: Apple Intelligence cuando el dispositivo la tiene; si no, un modelo abierto Qwen3 (0.6B, 1.7B o 4B, a 4 bits, de los repositorios mlx-community en Hugging Face) que se ejecuta en MLX. Comprensión de imágenes: Qwen2-VL 2B de la misma manera (creador)' },
+          { 'Elemento': 'Apple Intelligence', 'Qué dicen las fuentes': 'No es obligatoria: sin ella, los resúmenes y el chat usan el modelo local descargable (creador; los términos del 26 de octubre de 2026 dicen lo mismo)' },
+          { 'Elemento': 'Descarga de modelos', 'Qué dicen las fuentes': 'Necesaria una vez, en segundo plano; el creador calcula el modelo de voz en unos 470 MB y los de etiquetas de hablante en unos 18 MB. Hasta entonces se usa el reconocimiento de Apple' },
           { 'Elemento': 'Memoria', 'Qué dicen las fuentes': 'No se indica ninguna cifra de RAM en ninguna fuente' },
         ],
         note: 'La ficha de la App Store es la que decide si la app se instala; el sitio del creador no indica ninguna versión del sistema operativo.',
@@ -896,21 +908,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Cada punto de esta lista procede de la descripción de la App Store, de su historial de versiones o del sitio web del creador; ninguno se ha probado de forma independiente.**',
         ],
         items: [
-          '**Grabación en el Apple Watch.** La app del Watch graba por sí sola, así que el iPhone no tiene que estar cerca mientras grabas. Cuando el reloj vuelve a estar a su alcance, el archivo de audio se transfiere al iPhone, que hace la transcripción y los resúmenes (creador; versión 2.0.5; PromptQuorum no probó la app del Watch).',
-          '**Transcripción.** Transcripción en directo con etiquetas de hablante en 15 idiomas; la versión 2.0.4 añadió subtítulos traducidos en directo, vocabulario personalizado y una vista literal limpia.',
+          '**Grabación en el Apple Watch.** La app del Watch graba por sí sola, así que el iPhone no tiene que estar cerca mientras grabas. Cuando el reloj vuelve a estar a su alcance, el archivo de audio se transfiere al iPhone, que hace la transcripción y los resúmenes (creador; versión 2.0.6; PromptQuorum no probó la app del Watch).',
+          '**Transcripción.** Transcripción en directo con etiquetas de hablante en 15 idiomas; las notas de la versión 2.0.5 mencionan subtítulos traducidos en directo, vocabulario personalizado y una vista literal limpia. Según el creador, los subtítulos en directo tardan unos 7 segundos en empezar.',
           '**Resúmenes y tareas.** Resúmenes con IA, puntos clave y decisiones, además de un Action Center que extrae tareas, responsables y fechas límite.',
-          '**Ask Lyonesse y chat con documentos.** Preguntas sobre notas, transcripciones, PDF, Word, Excel, PowerPoint e imágenes, con citas y OCR en el dispositivo; los Projects agrupan grabaciones y documentos.',
+          '**Ask Lyonesse y chat con documentos.** Preguntas sobre notas, transcripciones, PDF, Word, Excel, PowerPoint e imágenes, con citas y OCR en el dispositivo; las Carpetas (antes Projects) agrupan grabaciones y documentos.',
           '**Asistente de reuniones.** Vinculación con el calendario, subtítulos en directo, avisos cuando se menciona tu nombre, actas redactadas con IA y tareas enviadas a Recordatorios de Apple; en el Mac graba el micrófono y el audio del sistema, así que ningún bot se une a la llamada.',
-          '**Ecosistema Apple.** Widgets, compatibilidad con Siri y Atajos (versión 2.0.1) y sincronización con iCloud, que según el creador está activada por defecto.',
+          '**Ecosistema Apple.** Widgets, compatibilidad con Siri y Atajos (versión 2.0.1) y sincronización con iCloud, activada por defecto y que puedes desactivar.',
+          '**Planificación y recuperación.** Las versiones 2.0.16 a 2.0.18 añadieron una vista Hoy, entrada rápida con recordatorios, un borrador de correo resumen, borrado automático por carpeta, un modo fuera de registro, un registro de consentimiento y la recuperación de grabaciones si la app se cierra antes de guardar (notas de versión).',
         ],
-        note: 'La versión 2.0.6 reorganizó la app en las pestañas Notas, Tareas y Carpetas más Búsqueda, y las reuniones pasaron a estar dentro de Notas.',
+        note: 'Las subcarpetas, el formato de nota por carpeta y las instrucciones puntuales que el creador anuncia más abajo llegaron en la versión 2.0.9.',
       },
       makerMeasurements: {
         id: 'maker-measurements',
         title: 'Las mediciones del propio creador',
         content: [
-          '**Lyonesse enlaza desde su página de inicio dos publicaciones de mediciones; ambas las realizó el creador y PromptQuorum no ha reproducido ninguna.**',
-          'En la prueba de reconocimiento de voz, publicada el 15 de julio de 2026, el creador comparó ocho motores con el corpus inglés LibriSpeech en un Apple M2 Pro. Informa de tasas de error de palabras en voz limpia y en voz con más ruido de 2.12% y 4.56% para Apple SpeechAnalyzer y de 2.51% y 4.28% para Parakeet TDT v3. También indica que la versión 1.8.9 eliminó Whisper y que el modo automático prefiere Apple SpeechAnalyzer cuando se admite el idioma. La publicación aclara que cubre solo inglés, voz leída de audiolibros en lugar de reuniones, y una sola máquina.',
+          '**El creador publica mediciones; las tres que se usan aquí son suyas y PromptQuorum no ha reproducido ninguna.**',
+          'En la prueba de reconocimiento de voz, publicada el 15 de julio de 2026, el creador comparó ocho motores con el corpus inglés LibriSpeech en un Apple M2 Pro. Informa de tasas de error de palabras en voz limpia y en voz con más ruido de 2.12% y 4.56% para Apple SpeechAnalyzer y de 2.51% y 4.28% para Parakeet TDT v3. También indica que la versión 1.8.9 eliminó Whisper. La publicación aclara que cubre solo inglés, voz leída de audiolibros en lugar de reuniones, y una sola máquina.',
+          'Una [publicación posterior sobre reuniones reales](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html), del 20 de noviembre de 2026, comparó ambos motores con seis grabaciones de reuniones en inglés (3,5 horas) en un M2 Pro: 17,1 % de error de palabras para Parakeet Ultra frente a 20,9 % del motor de Apple. El resultado solo cubre el inglés.',
           'En la medición de subida de datos, el creador reprodujo un clip de reunión de 10 minutos en un Mac y registró los bytes de red por proceso. Informa de que Lyonesse 2.0.4 envió 0.02 MB durante la grabación, frente a 115.7 MB de Notion AI Meeting Notes 7.39.0. La publicación se define como una autoprueba del fabricante, con una red en un solo día, dos de las cinco apps previstas, solo bytes y sin auditoría de seguridad, y señala que Lyonesse también descargó una vez unos 18 MB de modelos de detección de hablantes y sincronizó unos 0.4 MB de texto de notas a través de iCloud.',
         ],
       },
@@ -918,8 +932,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flujo de datos y privacidad',
         content: [
-          '**La política de privacidad, actualizada por última vez el 9 de octubre de 2026, dice que las grabaciones de audio nunca salen del dispositivo y que la transcripción, los resúmenes y el análisis de documentos se ejecutan en él, sin enviar datos a servidores externos para su procesamiento.** No hace falta cuenta, y la política afirma que Lyonesse no recopila grabaciones, transcripciones, documentos, nombres, correos electrónicos, ubicación ni contactos. Su línea que dice que no se integra ninguna analítica de terceros está desactualizada, según el creador, que la está corrigiendo.',
-          'Algunos datos sí se mueven. El creador dice que la app envía eventos de uso anónimos a Mixpanel y que RevenueCat gestiona las suscripciones, nunca el audio, las transcripciones ni las notas. La política describe estadísticas de uso anonimizadas (aperturas de la app, uso de funciones, tipo de dispositivo, versión del sistema y de la app) e informes de fallos; las etiquetas de privacidad de la App Store indican que se recopilan el identificador del dispositivo, la interacción con el producto y los datos de fallos, sin vincularlos a ti. Las transcripciones y los resúmenes se sincronizan entre tus propios dispositivos a través de iCloud, que según el creador está activada por defecto, y las copias de seguridad del dispositivo incluyen los datos de la app. El creador dice que no gestiona servidores de sincronización y que no puede ver los datos de iCloud. Apple Intelligence, la App Store, iCloud y las copias de seguridad se rigen por las políticas de Apple.',
+          '**Según la política de privacidad, actualizada por última vez el 10 de noviembre de 2026, el procesamiento se hace en el dispositivo y el audio solo sale de él si activas "Allow Apple servers" para un idioma sin modelo local.** El ajuste está desactivado por defecto; con él, el servicio de voz de Apple procesa el audio según la política de Apple. No hace falta cuenta.',
+          'Algunos datos sí se mueven. Según la política, los eventos de uso (aperturas, uso de funciones, que una grabación terminó y cuánto duró, errores, tipo de dispositivo, sistema, idioma y versión) y los informes de fallos van a Mixpanel, en servidores de la UE, con un identificador aleatorio y nunca con contenido; Mixpanel usa la IP para estimar país y ciudad. RevenueCat verifica las compras y los modelos se descargan de Hugging Face. Las etiquetas de privacidad de la App Store indican identificador del dispositivo, interacción con el producto y datos de fallos como recopilados y no vinculados a ti. Las transcripciones y los resúmenes se sincronizan por iCloud por defecto (el audio no), y puedes desactivarlo; el creador dice que no puede ver esos datos. La política afirma que no hay publicidad ni seguimiento entre apps.',
         ],
         callouts: [
           {
@@ -951,10 +965,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Lo que no pudimos verificar',
         items: [
           '**Precisión en la práctica.** PromptQuorum no grabó ni transcribió nada, así que no se evalúan la calidad de las transcripciones, la precisión de las etiquetas de hablante, la calidad de los resúmenes ni la cobertura de los 15 idiomas.',
-          '**Sincronización por defecto.** El creador confirma que la sincronización con iCloud está activada por defecto, como dice la política de privacidad; la descripción de la App Store, que dice que está desactivada, es incorrecta y piensa corregirla en la próxima versión. PromptQuorum no comprobó el ajuste.',
-          '**"Nada sale de tu dispositivo".** El sitio dice que no se sube nada, mientras que el creador dice que la app envía eventos de uso anónimos a Mixpanel y que la línea de la política sobre analítica de terceros se está corrigiendo. PromptQuorum no ha inspeccionado el tráfico de red.',
-          '**Requisito de hardware.** Los términos, actualizados por última vez el 28 de octubre de 2025, siguen diciendo que la app requiere hardware compatible con Apple Intelligence; el creador dice que eso está desactualizado y que, sin ella, toma el relevo un modelo local descargable.',
-          '**Trayectoria.** La App Store mostraba solo un puñado de valoraciones al consultarla, y la app se llamó Inscribe hasta el 3 de septiembre de 2026.',
+          '**Fiabilidad de la grabación.** Las notas de versión describen correcciones de grabaciones perdidas o divididas al cerrarse la app. PromptQuorum no probó grabaciones largas ni interrumpidas.',
+          '**"Nada sale de tu dispositivo".** Los datos de uso y de fallos sí salen, y el ajuste opcional de servidores de Apple envía audio; los términos siguen diciendo que las grabaciones nunca salen del dispositivo. PromptQuorum no ha inspeccionado el tráfico de red.',
+          '**Hardware.** Según los términos, los modelos funcionan mejor en un iPhone 15 Pro o posterior, un iPad con chip M o un Mac con Apple silicon; no se comprobó la velocidad en equipos anteriores.',
+          '**Trayectoria.** La App Store mostraba en Estados Unidos 7 valoraciones con una media de 3,6 el 20 de diciembre de 2026, y la app se llamó Inscribe hasta el 3 de septiembre de 2026.',
           '**Uso regulado.** No se evaluó su idoneidad para grabaciones médicas, jurídicas u otras reguladas.',
         ],
       },
@@ -964,7 +978,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competidores y alternativas',
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
-          { 'App': '[Whisper Notes](/es/power-local-llm/whisper-notes-review)', 'Plataformas': 'iPhone, iPad, Mac', 'Precio / licencia': 'Pago único / código cerrado', 'Diferencia clave': 'Transcripción sin conexión con etiquetas de hablante, pero sin asistente de reuniones ni chat con documentos; el texto aparece al dejar de grabar' },
+          { 'App': '[Whisper Notes](/es/power-local-llm/whisper-notes-review)', 'Plataformas': 'iPhone, iPad, Mac', 'Precio / licencia': 'Pago único / código cerrado', 'Diferencia clave': 'Transcripción sin conexión con etiquetas de hablante, texto en directo en 25 idiomas europeos; pago único en vez de suscripción' },
           { 'App': '[MacWhisper](/es/power-local-llm/macwhisper-review)', 'Plataformas': 'macOS', 'Precio / licencia': 'Freemium / propietaria', 'Diferencia clave': 'App de Mac de pago único para transcripción local con Whisper y Parakeet; sin versión para iPhone' },
           { 'App': '[Meetily](/es/power-local-llm/meetily-review)', 'Plataformas': 'macOS, Windows', 'Precio / licencia': 'Freemium / MIT', 'Diferencia clave': 'Notas de reuniones de código abierto con transcripción local y resúmenes con Ollama; también funciona en Windows' },
         ],
@@ -980,7 +994,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuánto cuesta Lyonesse fuera de Estados Unidos?',
-            a: 'En las tiendas de la App Store consultadas el 26 de octubre de 2026, los planes mensual, anual y vitalicio Unlimited costaban 8,99 € / 34,99 € / 69,99 € en Alemania, España y Francia, ¥1,300 / ¥5,000 / ¥10,000 en Japón, ₩12,000 / ₩49,000 / ₩99,000 en Corea del Sur y R$ 49,90 / R$ 199,90 / R$ 399,90 en Brasil.',
+            a: 'En las tiendas de la App Store consultadas el 20 de diciembre de 2026, los planes mensual, anual y vitalicio Unlimited costaban 8,99 € / 34,99 € / 69,99 € en Alemania, España y Francia, 1300 ¥ / 5000 ¥ / 10 000 ¥ en Japón, 12 000 ₩ / 49 000 ₩ / 99 000 ₩ en Corea del Sur, R$ 49,90 / R$ 199,90 / R$ 399,90 en Brasil, 58 ¥ / 198 ¥ / 398 ¥ en China y 34,99 / 129,99 / 249,99 SAR en Arabia Saudí.',
+          },
+          {
+            q: '¿Transcribe japonés, coreano o chino?',
+            a: 'Sí, según el creador, pero con el reconocimiento de voz de Apple y no con el modelo Parakeet más nuevo; sus cifras de precisión en inglés no se aplican a esos idiomas.',
           },
           {
             q: '¿Necesito permiso para grabar una reunión?',
@@ -992,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Hay una versión para Windows o Android?',
-            a: 'No figura ninguna: la ficha de la App Store cubre solo plataformas Apple, y el sitio del creador no nombra ninguna otra plataforma.',
+            a: 'No figura ninguna. El creador ofrece además un [transcriptor web](https://transcribeoffline.app) gratuito e independiente que ejecuta Whisper en el navegador; no es la app Lyonesse.',
           },
         ],
       },
@@ -1000,17 +1018,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Lyonesse es una forma amplia y activamente actualizada de obtener transcripciones, notas de reuniones y chat con documentos en un iPhone o un Mac, y su app para Apple Watch puede grabar por sí sola, mientras el iPhone hace la transcripción más tarde. Una grabación gratuita permite probarla, y junto a las suscripciones hay una opción de compra única vitalicia. En contra, es de código cerrado, procede de un único desarrollador independiente, requiere un sistema operativo de la serie 26, basa sus afirmaciones de privacidad y velocidad en las mediciones del propio creador y todavía conserva redacción desactualizada en sus términos, su política de privacidad y el texto de la App Store, que según el creador está corrigiendo. Encaja con quienes tienen hardware Apple reciente, quieren notas sin cuenta y pueden probar antes la grabación gratuita; quien grabe material sensible o regulado debería leer por su cuenta la política de privacidad y el ajuste de sincronización antes de depender de ella.',
+          'Lyonesse es una forma amplia y activamente actualizada de obtener transcripciones, notas de reuniones y chat con documentos en un iPhone o un Mac, y su app para Apple Watch puede grabar por sí sola, mientras el iPhone hace la transcripción más tarde. Una grabación gratuita permite probarla, y junto a las suscripciones hay una opción de compra única vitalicia. En contra, es de código cerrado, procede de un único desarrollador independiente, requiere un sistema operativo de la serie 26, basa sus afirmaciones de privacidad y velocidad en las mediciones del propio creador. Encaja con quienes tienen hardware Apple reciente, quieren notas sin cuenta y pueden probar antes la grabación gratuita; quien grabe material sensible o regulado debería leer la política de privacidad y revisar los ajustes de sincronización y de servidores de Apple antes de depender de ella.',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Lyonesse en la App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — descripción, historial de versiones, requisitos, etiquetas de privacidad y precios de compras dentro de la app por tienda, comprobado el 26 de octubre de 2026.',
-          '[Sitio web de Lyonesse](https://lyonesse.app) — lista de funciones, texto de precios y tabla comparativa, comprobado el 26 de octubre de 2026.',
-          '[Política de privacidad de Lyonesse](https://lyonesse.app/privacy.html) — recopilación de datos y sincronización, actualizada por última vez el 9 de octubre de 2026.',
-          '[Términos de Lyonesse](https://lyonesse.app/terms.html) — suscripciones, reembolsos y consentimiento para grabar, actualizados por última vez el 28 de octubre de 2025.',
-          '[Publicación de la prueba de voz](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html) y [publicación de la medición de subida de datos](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — las mediciones del propio creador.',
+          '[Lyonesse en la App Store](https://apps.apple.com/es/app/id6754086711) — descripción, historial de versiones, requisitos, etiquetas de privacidad y precios de compras dentro de la app por tienda, comprobado el 20 de diciembre de 2026.',
+          '[Sitio web de Lyonesse](https://lyonesse.app/es/) — lista de funciones, texto de precios y tabla comparativa, comprobado el 20 de diciembre de 2026.',
+          '[Política de privacidad de Lyonesse](https://lyonesse.app/privacy.html) — recopilación de datos y sincronización, actualizada por última vez el 10 de noviembre de 2026.',
+          '[Términos de Lyonesse](https://lyonesse.app/terms.html) — suscripciones, reembolsos y consentimiento para grabar, actualizados por última vez el 26 de octubre de 2026.',
+          '[Publicación de la prueba de voz](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html), [publicación sobre reuniones reales](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html) y [publicación de la medición de subida de datos](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — las mediciones del propio creador.',
           'Correo del desarrollador a PromptQuorum, 26 de octubre de 2026 — correcciones sobre idiomas, modelos, la grabadora del Watch, la sincronización, la analítica y los requisitos, más la nota del creador; no verificado de forma independiente.',
         ],
       },
@@ -1033,14 +1051,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
-    next_refresh_due: '2027-04-26',
+    dateModified: '2026-12-20',
+    next_refresh_due: '2027-06-20',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/lyonesse-review-hero-fr.webp',
     title: 'Test de Lyonesse : transcription IA hors ligne et notes de réunion pour iPhone et Mac',
     seoTitle: 'Test de Lyonesse : transcription IA hors ligne, iPhone/Mac',
     intro:
-      'Lyonesse est une application pour iPhone, iPad et Mac qui transcrit des enregistrements, résume des réunions et répond à des questions sur vos notes et documents ; selon son développeur, tout s’exécute sur l’appareil, sans compte. Le téléchargement est gratuit avec un enregistrement inclus, puis l’application se vend par abonnement ou en achat unique à vie. Ce test repose sur la fiche App Store et sur le [site](https://lyonesse.app), la politique de confidentialité, les conditions d’utilisation et deux articles de mesure du développeur, consultés le 26 octobre 2026 ; PromptQuorum n’a pas testé l’application en conditions réelles.',
+      'Lyonesse est une application pour iPhone, iPad et Mac qui transcrit des enregistrements, résume des réunions et répond à des questions sur vos notes et documents ; selon son développeur, tout s’exécute sur l’appareil, sans compte. Le téléchargement est gratuit avec un enregistrement inclus, puis l’application se vend par abonnement ou en achat unique à vie. Ce test repose sur la fiche App Store et sur le [site](https://lyonesse.app/fr/), la politique de confidentialité, les conditions d’utilisation et deux articles de mesure du développeur, consultés le 20 décembre 2026 ; PromptQuorum n’a pas testé l’application en conditions réelles.',
     metaDescription:
       'Test de Lyonesse : app iPhone, iPad et Mac de transcription IA hors ligne, notes de réunion, chat de documents. 1er enregistrement gratuit ; non testée.',
     twitterDescription:
@@ -1063,20 +1081,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Speech', 'NVIDIA Parakeet', 'Apple Intelligence', 'Qwen3', 'Qwen2-VL', 'FluidAudio'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Watch', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Lyonesse (version 2.0.7, mise à jour le 23 octobre 2026) est une application iPhone, iPad et Mac de transcription hors ligne, de notes de réunion et de chat avec vos propres documents, et son app Apple Watch enregistre de façon autonome, sans iPhone à proximité.** Selon le développeur, l’audio, les transcriptions et les documents sont traités sur l’appareil et aucun compte n’est nécessaire. Un enregistrement réalisé sur la montre est transféré vers l’iPhone dès que la montre est de nouveau à portée, et c’est l’iPhone qui assure la transcription et les résumés. Chaque affirmation ici provient de la fiche App Store, des pages du développeur ou de sa relecture de cette page.',
+      '**Lyonesse (version 2.0.26, mise à jour le 19 décembre 2026) est une application d’IA hors ligne de transcription et de notes de réunion pour iPhone, iPad, Mac et Apple Watch.** Selon le développeur, les enregistrements et documents sont traités sur l’appareil, sans compte.',
     quickAnswerTop: {
       fr: {
         question: 'Lyonesse fonctionne-t-elle vraiment hors ligne sur iPhone et Mac ?',
         answer:
-          'Selon le développeur, oui : une fois les modèles de reconnaissance vocale et d’IA téléchargés, l’enregistrement, la transcription, les résumés et les questions fonctionnent en mode avion. La politique de confidentialité précise que l’audio ne quitte jamais l’appareil, mais que des données d’usage anonymisées et des rapports de plantage sont collectés.',
+          'Selon le développeur, oui : une fois les modèles de voix et d’IA téléchargés, l’enregistrement, la transcription, les résumés et les questions fonctionnent en mode avion. Exception : un réglage facultatif, désactivé par défaut, confie aux serveurs d’Apple les langues sans modèle local.',
         bullets: [
           'Enregistre sur une Apple Watch de façon autonome, iPhone hors de portée ; le fichier audio est transféré plus tard vers l’iPhone, qui assure la transcription et les résumés.',
-          'Transcription en direct avec étiquettes de locuteurs dans 15 langues, via Apple Speech ou NVIDIA Parakeet.',
+          'Transcription en direct avec étiquettes de locuteurs dans 15 langues ; les langues européennes utilisent NVIDIA Parakeet par défaut, les autres la reconnaissance d’Apple (développeur).',
           'Résumés, points clés et un Action Center qui liste tâches, responsables et échéances.',
           'Ask Lyonesse répond à des questions sur les notes, transcriptions, PDF et images, avec citations.',
           'Sur Mac, elle enregistre le micro et l’audio système : aucun bot de réunion ne rejoint l’appel.',
         ],
-        updatedDate: '2026-10-26',
+        updatedDate: '2026-12-20',
       },
     },
     toc: [
@@ -1115,7 +1133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Apple Watch : enregistre de façon autonome, sans que l’iPhone ait besoin d’être à proximité ; lorsque la montre est de nouveau à portée, l’audio est transféré vers l’iPhone, qui le transcrit et le résume (développeur).',
-          'Maintenance : la version 2.0.7 est sortie le 23 octobre 2026, après huit versions depuis le 27 août ; aucun avertissement de projet délaissé ne s’applique.',
+          'Maintenance : la version 2.0.26 est sortie le 19 décembre 2026 après des mises à jour fréquentes ; aucun avertissement de projet délaissé ne s’applique.',
           'Coût : gratuite avec un enregistrement ; ensuite, abonnement mensuel ou annuel, ou achat unique à vie.',
           'Prérequis : iOS, iPadOS ou macOS 26.0 ou ultérieur ; l’IA sur l’appareil fonctionne mieux sur du matériel Apple récent.',
           'Éditeur : un développeur indépendant, sans code source publié ; le vendeur App Store propose aussi [Castmates](/fr/power-local-llm/castmates-review).',
@@ -1133,8 +1151,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-lyonesse',
         title: 'Qu’est-ce que Lyonesse ?',
         content: [
-          '**Lyonesse est une application pour les plateformes Apple qui enregistre ou importe de l’audio, le transcrit, le résume et permet de poser des questions sur vos notes, PDF, fichiers Office et photos, le tout présenté comme exécuté sur l’appareil.** L’App Store la référence sous le nom « Lyonesse: AI Transcript & Chat » dans la catégorie Productivité, vendue par Josip Markovic (copyright « Markovic Software, obrt za usluge ») ; le site, la politique de confidentialité et les conditions n’indiquent ni personne ni société. La fiche est apparue le 31 octobre 2025, et la version 2.0.1, le 3 septembre 2026, a rebaptisé l’application d’Inscribe en Lyonesse.',
-          'Le titre sur l’App Store varie selon le pays, par exemple « Lyonesse: KI Transkript & Chat » en Allemagne et « Lyonesse: AI文字起こし・チャット » au Japon ; il s’agit toujours de la même application.',
+          '**Lyonesse est une application pour les plateformes Apple qui enregistre ou importe de l’audio, le transcrit, le résume et permet de poser des questions sur vos notes, PDF, fichiers Office et photos, le tout présenté comme exécuté sur l’appareil.** L’App Store français la référence sous le nom « Transcription IA: Lyonesse » dans la catégorie Productivité, vendue par Josip Markovic (copyright « Markovic Software, obrt za usluge ») ; le site, la politique de confidentialité et les conditions n’indiquent ni personne ni société. La fiche est apparue le 31 octobre 2025, et la version 2.0.1, le 3 septembre 2026, a rebaptisé l’application d’Inscribe en Lyonesse.',
+          'Le titre sur l’App Store varie selon le pays, par exemple « Transcribe Offline: Lyonesse » aux États-Unis et « オフライン文字起こし: Lyonesse » au Japon ; il s’agit de la même application.',
         ],
       },
       getIt: {
@@ -1142,20 +1160,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Où l’obtenir',
         content: [
-          '**Lyonesse se télécharge sur l’App Store pour iPhone, iPad et Mac ; aucune version Android, Windows ou web n’est proposée.**',
+          '**Lyonesse se télécharge sur l’App Store pour iPhone, iPad et Mac ; aucune version Android ou Windows de l’application n’est proposée.**',
         ],
         columns: ['Option', 'Comment l’obtenir'],
         rows: [
-          { 'Option': 'iPhone et iPad', 'Comment l’obtenir': '[Lyonesse sur l’App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711), gratuite avec achats intégrés' },
+          { 'Option': 'iPhone et iPad', 'Comment l’obtenir': '[Lyonesse sur l’App Store](https://apps.apple.com/fr/app/id6754086711), gratuite avec achats intégrés' },
           { 'Option': 'Mac', 'Comment l’obtenir': 'Même fiche App Store, macOS 26.0 ou ultérieur selon la fiche' },
-          { 'Option': 'Apple Watch', 'Comment l’obtenir': 'App d’enregistrement, watchOS 11.0 ou ultérieur ; enregistre de façon autonome sans iPhone à proximité et transfère l’audio vers l’iPhone lorsque la montre est de nouveau à portée ; ajoutée en version 2.0.5' },
+          { 'Option': 'Apple Watch', 'Comment l’obtenir': 'App d’enregistrement, watchOS 11.0 ou ultérieur ; enregistre de façon autonome sans iPhone à proximité et transfère l’audio vers l’iPhone lorsque la montre est de nouveau à portée ; ajoutée en version 2.0.6' },
           { 'Option': 'Options payantes', 'Comment l’obtenir': 'Mensuel 8,99 €, annuel 34,99 € ou à vie 69,99 € (App Store français)' },
-          { 'Option': 'Site web', 'Comment l’obtenir': '[lyonesse.app](https://lyonesse.app)' },
+          { 'Option': 'Site web', 'Comment l’obtenir': '[lyonesse.app](https://lyonesse.app/fr/)' },
           { 'Option': 'Confidentialité', 'Comment l’obtenir': '[lyonesse.app/privacy](https://lyonesse.app/privacy.html)' },
           { 'Option': 'Conditions', 'Comment l’obtenir': '[lyonesse.app/terms](https://lyonesse.app/terms.html)' },
           { 'Option': 'Code source', 'Comment l’obtenir': 'Non publié' },
         ],
-        note: 'Version testée : 2.0.7, publiée le 23 octobre 2026 selon l’App Store ; l’application pèse 68.9 MB avant le téléchargement des modèles. Le téléchargement gratuit inclut un enregistrement avec toutes les fonctions. Les prix proviennent de l’App Store français et varient selon le pays. PromptQuorum n’a pas installé les versions Mac et Watch.',
+        note: 'Version testée : 2.0.26, publiée le 19 décembre 2026 selon l’App Store ; l’application pèse 78,2 Mo avant le téléchargement des modèles. Le téléchargement gratuit inclut un enregistrement avec toutes les fonctions. Les prix proviennent de l’App Store français, inchangés à la vérification du 20 décembre 2026, et varient selon le pays. PromptQuorum n’a pas installé les versions Mac et Watch.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1186,9 +1204,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Élément': 'Système', 'Ce que disent les sources': 'iOS, iPadOS, macOS et visionOS 26.0 ou ultérieur ; watchOS 11.0 pour l’app Watch (App Store)' },
           { 'Élément': 'Meilleur matériel', 'Ce que disent les sources': 'iPhone 15 Pro ou plus récent, iPad avec puce M, Mac à puce Apple (site du développeur)' },
-          { 'Élément': 'Moteurs d’IA', 'Ce que disent les sources': 'Transcription : Apple SpeechAnalyzer lorsque la langue est prise en charge, sinon NVIDIA Parakeet TDT 0.6B v3, un modèle ouvert de Hugging Face exécuté via FluidAudio au format CoreML. Étiquettes de locuteurs : les modèles ouverts de diarisation de FluidAudio. Résumés et chat : Apple Intelligence lorsque l’appareil en dispose, sinon un modèle ouvert Qwen3 (0.6B, 1.7B ou 4B, 4 bits, issu des dépôts mlx-community sur Hugging Face) exécuté sur MLX. Compréhension d’images : Qwen2-VL 2B, de la même manière (développeur)' },
-          { 'Élément': 'Apple Intelligence', 'Ce que disent les sources': 'Non requise, selon le développeur : sans elle, les résumés et le chat utilisent le modèle local téléchargeable ; les conditions, mises à jour le 28 octobre 2025, disent encore le contraire' },
-          { 'Élément': 'Téléchargement des modèles', 'Ce que disent les sources': 'Nécessaire une fois, via le réseau, lancé depuis les Réglages ; le développeur situe le modèle Parakeet à environ 485 MB et les modèles d’étiquettes de locuteurs à environ 18 MB' },
+          { 'Élément': 'Moteurs d’IA', 'Ce que disent les sources': 'Transcription : depuis la version 2.0.18 ou 2.0.19 (l’article et les notes de version du développeur divergent), NVIDIA Parakeet Ultra est le moteur par défaut pour les 25 langues européennes couvertes ; les autres, dont le japonais, le coréen et le chinois, utilisent la reconnaissance vocale d’Apple, qui sert aussi de repli. Étiquettes de locuteurs : les modèles ouverts de diarisation de FluidAudio. Résumés et chat : Apple Intelligence lorsque l’appareil en dispose, sinon un modèle ouvert Qwen3 (0.6B, 1.7B ou 4B, 4 bits, issu des dépôts mlx-community sur Hugging Face) exécuté sur MLX. Compréhension d’images : Qwen2-VL 2B, de la même manière (développeur)' },
+          { 'Élément': 'Apple Intelligence', 'Ce que disent les sources': 'Non requise : sans elle, les résumés et le chat utilisent le modèle local téléchargeable (développeur ; les conditions du 26 octobre 2026 disent de même)' },
+          { 'Élément': 'Téléchargement des modèles', 'Ce que disent les sources': 'Nécessaire une fois, en arrière-plan ; le développeur situe le modèle vocal à environ 470 Mo et les modèles de locuteurs à environ 18 Mo. En attendant, la reconnaissance d’Apple est utilisée' },
           { 'Élément': 'Mémoire', 'Ce que disent les sources': 'Aucune valeur de RAM n’est indiquée nulle part' },
         ],
         note: 'C’est la fiche App Store qui détermine si l’application s’installe ; le site du développeur n’indique aucune version du système.',
@@ -1225,21 +1243,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Chaque point ci-dessous provient de la description App Store, de son historique des versions ou du site du développeur ; aucun n’a été testé de manière indépendante.**',
         ],
         items: [
-          '**Enregistrement sur l’Apple Watch.** L’app Watch enregistre de façon autonome : l’iPhone n’a pas besoin d’être à proximité pendant l’enregistrement. Lorsque la montre est de nouveau à portée, le fichier audio est transféré vers l’iPhone, qui assure la transcription et les résumés (développeur ; version 2.0.5 ; PromptQuorum n’a pas testé l’app Watch).',
-          '**Transcription.** Transcription en direct avec étiquettes de locuteurs dans 15 langues ; la version 2.0.4 a ajouté les sous-titres traduits en direct, le vocabulaire personnalisé et un affichage verbatim propre.',
+          '**Enregistrement sur l’Apple Watch.** L’app Watch enregistre de façon autonome : l’iPhone n’a pas besoin d’être à proximité pendant l’enregistrement. Lorsque la montre est de nouveau à portée, le fichier audio est transféré vers l’iPhone, qui assure la transcription et les résumés (développeur ; version 2.0.6 ; PromptQuorum n’a pas testé l’app Watch).',
+          '**Transcription.** Transcription en direct avec étiquettes de locuteurs dans 15 langues ; les notes de la version 2.0.5 citent les sous-titres traduits en direct, le vocabulaire personnalisé et un affichage verbatim propre. Selon le développeur, les sous-titres en direct mettent environ 7 secondes à démarrer.',
           '**Résumés et tâches.** Résumés IA, points clés et décisions, plus un Action Center qui extrait tâches, responsables et échéances.',
-          '**Ask Lyonesse et chat de documents.** Questions sur les notes, transcriptions, PDF, fichiers Word, Excel, PowerPoint et images, avec citations et OCR sur l’appareil ; les Projets regroupent enregistrements et documents.',
+          '**Ask Lyonesse et chat de documents.** Questions sur les notes, transcriptions, PDF, fichiers Word, Excel, PowerPoint et images, avec citations et OCR sur l’appareil ; les Dossiers (ex-Projets) regroupent enregistrements et documents.',
           '**Assistant de réunion.** Liaison au calendrier, sous-titres en direct, alertes de mention de votre nom, comptes rendus rédigés par l’IA et actions envoyées à Rappels d’Apple ; sur Mac, elle enregistre le micro et l’audio système, sans bot dans l’appel.',
-          '**Écosystème Apple.** Widgets, prise en charge de Siri et des Raccourcis (version 2.0.1) et synchronisation iCloud, qui est activée par défaut selon le développeur.',
+          '**Écosystème Apple.** Widgets, prise en charge de Siri et des Raccourcis (version 2.0.1) et synchronisation iCloud, activée par défaut et désactivable.',
+          '**Organisation et récupération.** Les versions 2.0.16 à 2.0.18 ont ajouté une vue Aujourd’hui, la saisie rapide avec rappels, un brouillon d’e-mail récapitulatif, l’effacement automatique par dossier, un mode hors enregistrement, un journal des consentements et la récupération des enregistrements si l’application se ferme avant la sauvegarde (notes de version).',
         ],
-        note: 'La version 2.0.6 a réorganisé l’application en onglets Notes, Tâches et Dossiers, plus la recherche, les réunions étant désormais dans Notes.',
+        note: 'Les sous-dossiers, le format de note par dossier et les instructions ponctuelles annoncés plus bas par le développeur sont arrivés avec la version 2.0.9.',
       },
       makerMeasurements: {
         id: 'maker-measurements',
         title: 'Les mesures du développeur',
         content: [
-          '**Lyonesse renvoie depuis sa page d’accueil vers deux articles de mesure ; tous deux ont été réalisés par le développeur et aucun n’a été reproduit par PromptQuorum.**',
-          'Dans le benchmark vocal, publié le 15 juillet 2026, le développeur a comparé huit moteurs sur le corpus anglais LibriSpeech, sur un seul Apple M2 Pro. Il indique des taux d’erreur de mots sur parole claire et plus bruitée de 2.12 % et 4.56 % pour Apple SpeechAnalyzer, et de 2.51 % et 4.28 % pour Parakeet TDT v3. Il précise aussi que la version 1.8.9 a abandonné Whisper et que le mode automatique privilégie Apple SpeechAnalyzer lorsqu’une langue est prise en charge. L’article indique qu’il ne couvre que l’anglais, de la parole lue issue de livres audio plutôt que des réunions, et une seule machine.',
+          '**Le développeur publie des mesures ; les trois utilisées ici sont les siennes et PromptQuorum n’en a reproduit aucune.**',
+          'Dans le benchmark vocal, publié le 15 juillet 2026, le développeur a comparé huit moteurs sur le corpus anglais LibriSpeech, sur un seul Apple M2 Pro. Il indique des taux d’erreur de mots sur parole claire et plus bruitée de 2.12 % et 4.56 % pour Apple SpeechAnalyzer, et de 2.51 % et 4.28 % pour Parakeet TDT v3. Il précise aussi que la version 1.8.9 a abandonné Whisper. L’article indique qu’il ne couvre que l’anglais, de la parole lue issue de livres audio plutôt que des réunions, et une seule machine.',
+          'Un [article ultérieur sur des réunions réelles](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html), daté du 20 novembre 2026, a comparé les deux moteurs sur six enregistrements de réunions en anglais (3,5 heures) sur un M2 Pro : 17,1 % d’erreurs de mots pour Parakeet Ultra contre 20,9 % pour le moteur d’Apple. Le résultat ne vaut que pour l’anglais.',
           'Dans la mesure d’envoi de données, le développeur a diffusé un extrait de réunion de 10 minutes sur un seul Mac et relevé les octets réseau par processus. Il indique que Lyonesse 2.0.4 a envoyé 0.02 MB pendant l’enregistrement, contre 115.7 MB pour Notion AI Meeting Notes 7.39.0. L’article se présente comme un autotest du fournisseur, sur un réseau et un jour, avec deux applications sur cinq prévues, mesurant uniquement les octets et sans audit de sécurité ; il note aussi que Lyonesse a téléchargé une fois environ 18 MB de modèles de détection des locuteurs et synchronisé environ 0.4 MB de texte de notes via iCloud.',
         ],
       },
@@ -1247,8 +1267,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flux de données et confidentialité',
         content: [
-          '**Selon la politique de confidentialité, mise à jour le 9 octobre 2026, les enregistrements audio ne quittent jamais l’appareil, et la transcription, les résumés et l’analyse de documents s’y exécutent, sans envoi de données à des serveurs externes pour le traitement.** Aucun compte n’est requis, et la politique indique que Lyonesse ne collecte ni enregistrements, ni transcriptions, ni documents, ni noms, ni e-mails, ni localisation, ni contacts. Sa mention selon laquelle aucun service tiers d’analyse n’est intégré est obsolète, d’après le développeur, qui la corrige.',
-          'Certaines données circulent toutefois. Le développeur indique que l’application envoie des événements d’usage anonymes à Mixpanel et que RevenueCat gère les abonnements, jamais l’audio, les transcriptions ni les notes. La politique décrit des statistiques d’usage anonymisées (ouvertures de l’app, utilisation des fonctions, type d’appareil, versions du système et de l’app) et des rapports de plantage ; les étiquettes de confidentialité de l’App Store listent l’identifiant de l’appareil, l’interaction avec le produit et les données de plantage comme collectés et non liés à vous. Transcriptions et résumés se synchronisent entre vos propres appareils via iCloud, qui est activé par défaut selon le développeur, et les sauvegardes de l’appareil incluent les données de l’app. Le développeur indique ne pas exploiter de serveurs de synchronisation et ne pas pouvoir voir les données iCloud. Apple Intelligence, l’App Store, iCloud et les sauvegardes relèvent des politiques propres à Apple.',
+          '**Selon la politique de confidentialité, mise à jour le 10 novembre 2026, le traitement se fait sur l’appareil et l’audio n’en sort que si vous activez « Allow Apple servers » pour une langue sans modèle local.** Ce réglage est désactivé par défaut ; le service vocal d’Apple traite alors l’audio selon la politique d’Apple. Aucun compte n’est requis.',
+          'Certaines données circulent toutefois. Selon la politique, les événements d’usage (ouvertures, fonctions utilisées, fin d’un enregistrement et sa durée, erreurs, type d’appareil, système, langue et version) et les rapports de plantage sont envoyés à Mixpanel, sur des serveurs de l’UE, sous un identifiant aléatoire et jamais avec le contenu ; Mixpanel utilise l’adresse IP pour estimer le pays et la ville. RevenueCat vérifie les achats et les modèles proviennent de Hugging Face. Les étiquettes de confidentialité de l’App Store indiquent identifiant de l’appareil, interaction avec le produit et données de plantage comme collectés et non liés à vous. Transcriptions et résumés se synchronisent par défaut via iCloud (pas l’audio), ce qui peut être désactivé ; le développeur dit ne pas pouvoir voir ces données. La politique indique qu’il n’y a ni publicité ni suivi entre applications.',
         ],
         callouts: [
           {
@@ -1280,10 +1300,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Ce que nous n’avons pas pu vérifier',
         items: [
           '**Précision en pratique.** PromptQuorum n’a rien enregistré ni transcrit : qualité des transcriptions, exactitude des étiquettes de locuteurs, qualité des résumés et couverture des 15 langues ne sont pas évaluées.',
-          '**Synchronisation par défaut.** Le développeur confirme que la synchronisation iCloud est activée par défaut, comme l’indique la politique de confidentialité ; la description App Store, qui dit qu’elle est désactivée, est erronée et il prévoit de la corriger dans la prochaine version. PromptQuorum n’a pas vérifié ce réglage.',
-          '**« Rien ne quitte votre appareil. »** Le site indique que rien n’est envoyé, alors que le développeur affirme que l’application envoie des événements d’usage anonymes à Mixpanel et que la mention de la politique sur les services tiers d’analyse est en cours de correction. PromptQuorum n’a pas inspecté le trafic réseau.',
-          '**Matériel requis.** Les conditions, mises à jour le 28 octobre 2025, indiquent encore que l’application exige un matériel compatible Apple Intelligence ; le développeur affirme que c’est obsolète et qu’un modèle local téléchargeable prend le relais sans elle.',
-          '**Historique.** L’App Store n’affichait que quelques notes lors de la consultation, et l’application s’appelait Inscribe jusqu’au 3 septembre 2026.',
+          '**Fiabilité de l’enregistrement.** Les notes de version décrivent des correctifs pour des enregistrements perdus ou scindés à la fermeture de l’application. PromptQuorum n’a pas testé d’enregistrements longs ou interrompus.',
+          '**« Rien ne quitte votre appareil. »** Les données d’usage et de plantage en sortent, et le réglage facultatif des serveurs Apple envoie de l’audio ; les conditions affirment toujours que les enregistrements ne quittent jamais l’appareil. PromptQuorum n’a pas inspecté le trafic réseau.',
+          '**Matériel.** Selon les conditions, les modèles fonctionnent mieux sur un iPhone 15 Pro ou plus récent, un iPad à puce M ou un Mac à puce Apple ; la vitesse sur des appareils plus anciens n’a pas été vérifiée.',
+          '**Historique.** L’App Store affichait aux États-Unis 7 notes, avec une moyenne de 3,6, le 20 décembre 2026, et l’application s’appelait Inscribe jusqu’au 3 septembre 2026.',
           '**Usage réglementé.** L’adéquation à des enregistrements médicaux, juridiques ou autrement réglementés n’a pas été évaluée.',
         ],
       },
@@ -1293,7 +1313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concurrents et alternatives',
         columns: ['Application', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
-          { 'Application': '[Whisper Notes](/fr/power-local-llm/whisper-notes-review)', 'Plateformes': 'iPhone, iPad, Mac', 'Prix / licence': 'Achat unique / code fermé', 'Différence clé': 'Transcription hors ligne avec étiquettes de locuteurs, mais sans assistant de réunion ni chat de documents ; le texte apparaît après l’arrêt de l’enregistrement' },
+          { 'Application': '[Whisper Notes](/fr/power-local-llm/whisper-notes-review)', 'Plateformes': 'iPhone, iPad, Mac', 'Prix / licence': 'Achat unique / code fermé', 'Différence clé': 'Transcription hors ligne avec étiquettes de locuteurs, texte en direct dans 25 langues européennes ; achat unique sans abonnement' },
           { 'Application': '[MacWhisper](/fr/power-local-llm/macwhisper-review)', 'Plateformes': 'macOS', 'Prix / licence': 'Freemium / propriétaire', 'Différence clé': 'Application Mac en achat unique pour une transcription locale avec Whisper et Parakeet ; pas de version iPhone' },
           { 'Application': '[Meetily](/fr/power-local-llm/meetily-review)', 'Plateformes': 'macOS, Windows', 'Prix / licence': 'Freemium / MIT', 'Différence clé': 'Notes de réunion open source avec transcription locale et résumés via Ollama ; fonctionne aussi sous Windows' },
         ],
@@ -1309,7 +1329,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Combien coûte Lyonesse en dehors des États-Unis ?',
-            a: 'Sur les App Store consultés le 26 octobre 2026, les formules mensuelle, annuelle et à vie (Unlimited) coûtaient 8,99 € / 34,99 € / 69,99 € en Allemagne, en Espagne et en France, 1 300 ¥ / 5 000 ¥ / 10 000 ¥ au Japon, 12 000 ₩ / 49 000 ₩ / 99 000 ₩ en Corée du Sud et 49,90 R$ / 199,90 R$ / 399,90 R$ au Brésil.',
+            a: 'Sur les App Store consultés le 20 décembre 2026, les formules mensuelle, annuelle et à vie (Unlimited) coûtaient 8,99 € / 34,99 € / 69,99 € en Allemagne, en Espagne et en France, 1 300 ¥ / 5 000 ¥ / 10 000 ¥ au Japon, 12 000 ₩ / 49 000 ₩ / 99 000 ₩ en Corée du Sud, 49,90 R$ / 199,90 R$ / 399,90 R$ au Brésil, 58 ¥ / 198 ¥ / 398 ¥ en Chine et 34,99 / 129,99 / 249,99 SAR en Arabie saoudite.',
+          },
+          {
+            q: 'Transcrit-elle le japonais, le coréen ou le chinois ?',
+            a: 'Oui, selon le développeur, mais avec la reconnaissance vocale d’Apple et non avec le modèle Parakeet plus récent ; ses chiffres de précision en anglais ne s’appliquent pas à ces langues.',
           },
           {
             q: 'Ai-je besoin d’une autorisation pour enregistrer une réunion ?',
@@ -1321,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe-t-il une version Windows ou Android ?',
-            a: 'Aucune n’est indiquée : la fiche App Store ne couvre que les plateformes Apple, et le site du développeur ne mentionne aucune autre plateforme.',
+            a: 'Aucune n’est indiquée. Le développeur propose aussi un [transcripteur web](https://transcribeoffline.app) gratuit et distinct qui exécute Whisper dans le navigateur ; ce n’est pas l’application Lyonesse.',
           },
         ],
       },
@@ -1329,17 +1353,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Lyonesse est un moyen large et activement mis à jour d’obtenir transcriptions, notes de réunion et chat de documents sur un iPhone ou un Mac, et son app Apple Watch peut enregistrer de façon autonome, l’iPhone se chargeant ensuite de la transcription. Un enregistrement gratuit permet de l’essayer, et une option d’achat à vie côtoie les abonnements. En contrepartie, son code est fermé, il provient d’un seul développeur indépendant, exige un système de la série 26, appuie ses affirmations de confidentialité et de vitesse sur les propres mesures du développeur, et comporte encore des formulations obsolètes dans ses conditions, sa politique de confidentialité et son texte App Store, que le développeur dit corriger. Elle convient aux personnes disposant d’un matériel Apple récent qui veulent des notes sans compte et peuvent d’abord essayer l’enregistrement gratuit ; quiconque enregistre des contenus sensibles ou réglementés devrait lire lui-même la politique de confidentialité et vérifier le réglage de synchronisation avant de s’y fier.',
+          'Lyonesse est un moyen large et activement mis à jour d’obtenir transcriptions, notes de réunion et chat de documents sur un iPhone ou un Mac, et son app Apple Watch peut enregistrer de façon autonome, l’iPhone se chargeant ensuite de la transcription. Un enregistrement gratuit permet de l’essayer, et une option d’achat à vie côtoie les abonnements. En contrepartie, son code est fermé, il provient d’un seul développeur indépendant, exige un système de la série 26, appuie ses affirmations de confidentialité et de vitesse sur les propres mesures du développeur. Elle convient aux personnes disposant d’un matériel Apple récent qui veulent des notes sans compte et peuvent d’abord essayer l’enregistrement gratuit ; quiconque enregistre des contenus sensibles ou réglementés devrait lire la politique de confidentialité et vérifier les réglages de synchronisation et des serveurs Apple avant de s’y fier.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Lyonesse sur l’App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — description, historique des versions, prérequis, étiquettes de confidentialité et prix des achats intégrés par pays, consultés le 26 octobre 2026.',
-          '[Site de Lyonesse](https://lyonesse.app) — liste des fonctions, texte tarifaire et tableau comparatif, consultés le 26 octobre 2026.',
-          '[Politique de confidentialité de Lyonesse](https://lyonesse.app/privacy.html) — collecte de données et synchronisation, mise à jour le 9 octobre 2026.',
-          '[Conditions d’utilisation de Lyonesse](https://lyonesse.app/terms.html) — abonnements, remboursements et consentement à l’enregistrement, mises à jour le 28 octobre 2025.',
-          '[Article de benchmark vocal](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html) et [article de mesure des envois](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — les mesures du développeur.',
+          '[Lyonesse sur l’App Store](https://apps.apple.com/fr/app/id6754086711) — description, historique des versions, prérequis, étiquettes de confidentialité et prix des achats intégrés par pays, consultés le 20 décembre 2026.',
+          '[Site de Lyonesse](https://lyonesse.app/fr/) — liste des fonctions, texte tarifaire et tableau comparatif, consultés le 20 décembre 2026.',
+          '[Politique de confidentialité de Lyonesse](https://lyonesse.app/privacy.html) — collecte de données et synchronisation, mise à jour le 10 novembre 2026.',
+          '[Conditions d’utilisation de Lyonesse](https://lyonesse.app/terms.html) — abonnements, remboursements et consentement à l’enregistrement, mises à jour le 26 octobre 2026.',
+          '[Article de benchmark vocal](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html), [article sur des réunions réelles](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html) et [article de mesure des envois](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — les mesures du développeur.',
           'E-mail du développeur à PromptQuorum, 26 octobre 2026 — corrections sur les langues, les modèles, l’enregistreur Watch, la synchronisation, les analyses d’usage et les prérequis, ainsi que la note du développeur ; non vérifié de manière indépendante.',
         ],
       },
@@ -1362,14 +1386,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
-    next_refresh_due: '2027-04-26',
+    dateModified: '2026-12-20',
+    next_refresh_due: '2027-06-20',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/lyonesse-review-hero-ja.webp',
     title: 'Lyonesseレビュー：iPhone・Mac向けオフラインAI文字起こしと会議メモ',
     seoTitle: 'Lyonesseレビュー：オフラインAI文字起こしアプリ',
     intro:
-      'Lyonesseは、録音の文字起こし、会議の要約、メモやドキュメントに関する質問への回答を行うiPhone・iPad・Mac向けのアプリです。開発者によれば、すべてアカウント不要で端末上で動作します。ダウンロードは無料で、最初の1回の録音が付属し、その後はサブスクリプションまたは買い切りで利用します。このレビューは、2026年10月26日に確認したApp Storeの掲載情報と、開発者の[公式サイト](https://lyonesse.app)、プライバシーポリシー、利用規約、2本の計測記事に基づきます。PromptQuorumは実機でのテストを行っていません。',
+      'Lyonesseは、録音の文字起こし、会議の要約、メモやドキュメントに関する質問への回答を行うiPhone・iPad・Mac向けのアプリです。開発者によれば、すべてアカウント不要で端末上で動作します。ダウンロードは無料で、最初の1回の録音が付属し、その後はサブスクリプションまたは買い切りで利用します。このレビューは、2026年12月20日に確認したApp Storeの掲載情報と、開発者の[公式サイト](https://lyonesse.app/ja/)、プライバシーポリシー、利用規約、2本の計測記事に基づきます。PromptQuorumは実機でのテストを行っていません。',
     metaDescription:
       'Lyonesseレビュー：iPhone・iPad・Mac向けのオフラインAI文字起こし・会議メモ・ドキュメントチャットアプリ。最初の1回は無料で、買い切りも選べます。未検証の点も解説。',
     twitterDescription:
@@ -1392,20 +1416,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Speech', 'NVIDIA Parakeet', 'Apple Intelligence', 'Qwen3', 'Qwen2-VL', 'FluidAudio'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Watch', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Lyonesse（バージョン2.0.7、2026年10月23日更新）は、オフラインでの文字起こし、会議メモ、自分のドキュメントとのチャットに対応したiPhone・iPad・Mac向けアプリで、そのApple Watchアプリは、iPhoneが近くになくても単独で録音できます。**開発者によれば、音声、文字起こし、ドキュメントは端末上で処理され、アカウントは不要です。Watchで録音した音声は、Watchが再び通信範囲に入るとiPhoneに転送され、文字起こしと要約はiPhoneが行います。本記事の記載はすべて、App Storeの掲載情報、開発者自身のページ、または開発者によるこのページのレビューに基づきます。',
+      '**Lyonesse（バージョン2.0.26、2026年12月19日更新）は、iPhone・iPad・Mac・Apple Watch向けのオフラインAI文字起こし・会議メモアプリです。**開発者によれば、録音とドキュメントは端末上で処理され、アカウントは不要です。',
     quickAnswerTop: {
       ja: {
         question: 'LyonesseはiPhoneやMacで本当にオフラインで使えますか？',
         answer:
-          '開発者によれば可能です。音声モデルとAIモデルを一度ダウンロードした後は、録音、文字起こし、要約、質問を機内モードでも利用できます。プライバシーポリシーでは、音声が端末の外に出ることはない一方、匿名化された利用データとクラッシュデータは収集されるとしています。',
+          '開発者によれば可能です。音声モデルとAIモデルをダウンロードした後は、録音、文字起こし、要約、質問を機内モードで使えます。例外は、端末内モデルがない言語をAppleのサーバーで文字起こしする任意の設定（初期状態はオフ）です。',
         bullets: [
           'Apple Watchで単独で録音でき、iPhoneが通信範囲外でも使えます。音声ファイルは後からiPhoneに転送され、文字起こしと要約はiPhoneが行います。',
-          '15言語に対応し、話者ラベル付きのライブ文字起こしをApple SpeechまたはNVIDIA Parakeetで行います。',
+          '15言語の話者ラベル付きライブ文字起こし。欧州言語は標準でNVIDIA Parakeet、日本語などその他の言語はAppleの音声認識を使います（開発者）。',
           '要約、要点、タスク・担当者・期限を一覧にするAction Centerを備えます。',
           'Ask Lyonesseは、メモ、文字起こし、PDF、画像をまたいで引用付きで質問に答えます。',
           'Macではマイクとシステム音声を録音するため、会議にボットが参加しません。',
         ],
-        updatedDate: '2026-10-26',
+        updatedDate: '2026-12-20',
       },
     },
     toc: [
@@ -1444,7 +1468,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Apple Watch：単独で録音するため、iPhoneが近くになくても使えます。Watchが再び通信範囲に入ると音声がiPhoneに転送され、iPhoneが文字起こしと要約を行います（開発者）。',
-          'メンテナンス：バージョン2.0.7は2026年10月23日に公開され、8月27日以降に8回のリリースがあるため、更新停止の警告は対象外です。',
+          'メンテナンス：バージョン2.0.26は2026年12月19日に公開され、更新が続いているため、更新停止の警告は対象外です。',
           '費用：最初の1回の録音は無料で、その後は月額または年額のサブスクリプション、もしくは買い切りです。',
           '動作要件：iOS、iPadOS、macOS 26.0以降。オンデバイスAIは新しめのApple製ハードウェアで最もよく動作します。',
           '開発元：独立系の開発者で、ソースコードは公開されていません。App Storeの販売元は[Castmates](/ja/power-local-llm/castmates-review)も販売しています。',
@@ -1454,7 +1478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: 'このレビューは、2026年10月26日に確認したApp Storeの掲載情報と、開発者のサイト、プライバシーポリシー、利用規約、計測記事に基づきます。PromptQuorumはアプリのインストール、録音、ベンチマークを行っていないため、文字起こしや要約の品質は評価していません。',
+            text: 'このレビューは、2026年12月20日に確認したApp Storeの掲載情報と、開発者のサイト、プライバシーポリシー、利用規約、計測記事に基づきます。PromptQuorumはアプリのインストール、録音、ベンチマークを行っていないため、文字起こしや要約の品質は評価していません。',
           },
         ],
       },
@@ -1462,8 +1486,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-lyonesse',
         title: 'Lyonesseとは',
         content: [
-          '**Lyonesseは、音声を録音または取り込んで文字起こしと要約を行い、メモ、PDF、Officeファイル、写真について質問できる、Appleプラットフォーム向けのアプリです。いずれも端末上で動作すると説明されています。**App Storeでは「Lyonesse: AI Transcript & Chat」として「仕事効率化」カテゴリに掲載され、販売元はJosip Markovic（著作権表示は「Markovic Software, obrt za usluge」）です。公式サイト、プライバシーポリシー、利用規約には個人名も会社名も記載されていません。掲載が初めて確認できるのは2025年10月31日で、2026年9月3日のバージョン2.0.1でアプリ名がInscribeからLyonesseに変更されました。',
-          'App Storeのタイトルはストアごとに異なり、たとえばドイツでは「Lyonesse: KI Transkript & Chat」、日本では「Lyonesse: AI文字起こし・チャット」ですが、いずれも同じアプリです。',
+          '**Lyonesseは、音声を録音または取り込んで文字起こしと要約を行い、メモ、PDF、Officeファイル、写真について質問できる、Appleプラットフォーム向けのアプリです。いずれも端末上で動作すると説明されています。**日本のApp Storeでは「オフライン文字起こし: Lyonesse」として「仕事効率化」カテゴリに掲載され、販売元はJosip Markovic（著作権表示は「Markovic Software, obrt za usluge」）です。公式サイト、プライバシーポリシー、利用規約には個人名も会社名も記載されていません。掲載が初めて確認できるのは2025年10月31日で、2026年9月3日のバージョン2.0.1でアプリ名がInscribeからLyonesseに変更されました。',
+          'App Storeのタイトルはストアごとに異なり、たとえば米国では「Transcribe Offline: Lyonesse」、ドイツでは「KI Transkription: Lyonesse」ですが、同じアプリです。',
         ],
       },
       getIt: {
@@ -1471,20 +1495,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '入手方法',
         content: [
-          '**LyonesseはiPhone、iPad、Mac向けにApp Storeから入手します。Android版、Windows版、Web版は掲載されていません。**',
+          '**LyonesseはiPhone、iPad、Mac向けにApp Storeから入手します。このアプリのAndroid版とWindows版は掲載されていません。**',
         ],
         columns: ['項目', '入手方法'],
         rows: [
-          { '項目': 'iPhoneとiPad', '入手方法': '[App StoreのLyonesse](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711)、無料（App内課金あり）' },
+          { '項目': 'iPhoneとiPad', '入手方法': '[App StoreのLyonesse](https://apps.apple.com/jp/app/id6754086711)、無料（App内課金あり）' },
           { '項目': 'Mac', '入手方法': '同じApp Storeの掲載ページ。掲載情報ではmacOS 26.0以降' },
-          { '項目': 'Apple Watch', '入手方法': 'レコーダーアプリ、watchOS 11.0以降。iPhoneが近くになくても単独で録音し、通信範囲に戻ると音声をiPhoneに転送します。バージョン2.0.5で追加' },
+          { '項目': 'Apple Watch', '入手方法': 'レコーダーアプリ、watchOS 11.0以降。iPhoneが近くになくても単独で録音し、通信範囲に戻ると音声をiPhoneに転送します。バージョン2.0.6で追加' },
           { '項目': '有料オプション', '入手方法': '月額¥1,300、年額¥5,000、買い切り¥10,000（日本のApp Store）' },
-          { '項目': '公式サイト', '入手方法': '[lyonesse.app](https://lyonesse.app)' },
+          { '項目': '公式サイト', '入手方法': '[lyonesse.app](https://lyonesse.app/ja/)' },
           { '項目': 'プライバシーポリシー', '入手方法': '[lyonesse.app/privacy](https://lyonesse.app/privacy.html)' },
           { '項目': '利用規約', '入手方法': '[lyonesse.app/terms](https://lyonesse.app/terms.html)' },
           { '項目': 'ソースコード', '入手方法': '非公開' },
         ],
-        note: 'レビュー対象のバージョン：2.0.7（App Storeによれば2026年10月23日公開）。モデルのダウンロード前のアプリサイズは68.9 MBです。無料版には、すべての機能を使える録音1回分が含まれます。価格は国や地域のストアによって異なります。PromptQuorumはMac版とWatch版をインストールしていません。',
+        note: 'レビュー対象のバージョン：2.0.26（App Storeによれば2026年12月19日公開）。モデルのダウンロード前のアプリサイズは78.2 MBです。無料版には、すべての機能を使える録音1回分が含まれます。価格は日本のApp Storeのもので、2026年12月20日の確認時点で変更はなく、ストアによって異なります。PromptQuorumはMac版とWatch版をインストールしていません。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1515,9 +1539,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '項目': 'OS', '情報源の記載': 'iOS、iPadOS、macOS、visionOS 26.0以降。WatchレコーダーはwatchOS 11.0（App Store）' },
           { '項目': '推奨ハードウェア', '情報源の記載': 'iPhone 15 Pro以降、Mシリーズ搭載のiPad、AppleシリコンのMac（開発者のサイト）' },
-          { '項目': 'AIエンジン', '情報源の記載': '文字起こし：言語が対応している場合はApple SpeechAnalyzer、それ以外はHugging Faceで公開されているオープンモデルのNVIDIA Parakeet TDT 0.6B v3をFluidAudio経由でCoreMLとして実行。話者ラベル：FluidAudioのオープンな話者分離モデル。要約とチャット：端末が対応していればApple Intelligence、それ以外はHugging Faceのmlx-communityリポジトリにあるオープンなQwen3モデル（0.6B、1.7B、4B、4ビット）をMLXで実行。画像の理解：同じ方法でQwen2-VL 2Bを使用（開発者）' },
-          { '項目': 'Apple Intelligence', '情報源の記載': '開発者によれば必須ではありません。なくても、要約とチャットにはダウンロード型のローカルモデルが使われます。2025年10月28日に最終更新された利用規約は、今も異なる記載のままです' },
-          { '項目': 'モデルのダウンロード', '情報源の記載': 'ネットワーク経由で一度だけ必要で、設定から開始します。開発者によれば、Parakeetモデルは約485 MB、話者ラベルのモデルは約18 MBです' },
+          { '項目': 'AIエンジン', '情報源の記載': '文字起こし：バージョン2.0.18または2.0.19から（開発者の記事とリリースノートで異なります）、対応する欧州25言語ではNVIDIA Parakeet Ultraが標準です。日本語、韓国語、中国語を含むその他の言語はAppleの音声認識を使い、これは予備の役割も担います。話者ラベル：FluidAudioのオープンな話者分離モデル。要約とチャット：端末が対応していればApple Intelligence、それ以外はHugging Faceのmlx-communityリポジトリにあるオープンなQwen3モデル（0.6B、1.7B、4B、4ビット）をMLXで実行。画像の理解：同じ方法でQwen2-VL 2Bを使用（開発者）' },
+          { '項目': 'Apple Intelligence', '情報源の記載': '必須ではありません。ない場合、要約とチャットにはダウンロード型のローカルモデルが使われます（開発者。2026年10月26日更新の利用規約も同じ記載です）' },
+          { '項目': 'モデルのダウンロード', '情報源の記載': '一度だけ必要で、バックグラウンドでダウンロードされます。開発者によれば音声モデルは約470 MB、話者ラベルのモデルは約18 MBです。完了まではAppleの認識を使います' },
           { '項目': 'メモリ', '情報源の記載': 'RAMの数値はどこにも記載されていません' },
         ],
         note: 'アプリをインストールできるかどうかを決めるのはApp Storeの記載です。開発者のサイトにはOSのバージョンの記載がありません。',
@@ -1554,21 +1578,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**以下の項目はすべてApp Storeの説明文、バージョン履歴、または開発者のサイトによるもので、独自のテストは行っていません。**',
         ],
         items: [
-          '**Apple Watchでの録音。**Watchアプリは単独で録音するため、録音中にiPhoneが近くになくても使えます。Watchが再び通信範囲に入ると、音声ファイルがiPhoneに転送され、iPhoneが文字起こしと要約を行います（開発者、バージョン2.0.5。PromptQuorumはWatchアプリをテストしていません）。',
-          '**文字起こし。**15言語で話者ラベル付きのライブ文字起こしに対応。バージョン2.0.4でライブ翻訳キャプション、カスタム語彙、クリーンな逐語表示が追加されました。',
+          '**Apple Watchでの録音。**Watchアプリは単独で録音するため、録音中にiPhoneが近くになくても使えます。Watchが再び通信範囲に入ると、音声ファイルがiPhoneに転送され、iPhoneが文字起こしと要約を行います（開発者、バージョン2.0.6。PromptQuorumはWatchアプリをテストしていません）。',
+          '**文字起こし。**15言語で話者ラベル付きのライブ文字起こしに対応。バージョン2.0.5のリリースノートには、ライブ翻訳キャプション、カスタム語彙、クリーンな逐語表示が挙げられています。開発者によれば、ライブキャプションの表示開始まで約7秒かかります。',
           '**要約とタスク。**AIによる要約、要点、決定事項に加え、タスク、担当者、期限を抽出するAction Centerがあります。',
-          '**Ask Lyonesseとドキュメントチャット。**メモ、文字起こし、PDF、Word、Excel、PowerPoint、画像をまたいで、引用付きで質問できます。オンデバイスOCRにも対応し、Projectsで録音とドキュメントをまとめられます。',
+          '**Ask Lyonesseとドキュメントチャット。**メモ、文字起こし、PDF、Word、Excel、PowerPoint、画像をまたいで、引用付きで質問できます。オンデバイスOCRにも対応し、フォルダ（旧Projects）で録音とドキュメントをまとめられます。',
           '**会議アシスタント。**カレンダー連携、ライブキャプション、名前呼びかけの通知、AIによる議事録の下書き、Apple リマインダーへのアクションアイテム送信に対応します。Macではマイクとシステム音声を録音するため、ボットが会議に参加しません。',
-          '**Appleのエコシステム。**ウィジェット、Siriとショートカットのサポート（バージョン2.0.1）、そして開発者によれば初期状態でオンになっているiCloud同期に対応します。',
+          '**Appleのエコシステム。**ウィジェット、Siriとショートカット（バージョン2.0.1）、初期状態でオンで、オフにもできるiCloud同期に対応します。',
+          '**予定管理と復元。**バージョン2.0.16～2.0.18で、「今日」画面、リマインダー付きのクイック追加、メール要約の下書き、フォルダごとの自動削除、オフレコモード、同意の記録、保存前にアプリが終了した録音の復元が追加されました（リリースノート）。',
         ],
-        note: 'バージョン2.0.6で、アプリはメモ、タスク、フォルダの3つのタブと検索に整理され、会議はメモの中に含まれるようになりました。',
+        note: '下で開発者が予告しているサブフォルダ、フォルダごとのメモ形式、一回限りの指示は、バージョン2.0.9で追加されました。',
       },
       makerMeasurements: {
         id: 'maker-measurements',
         title: '開発者自身の計測',
         content: [
-          '**Lyonesseはホームページから2本の計測記事にリンクしています。どちらも開発者自身が実施したもので、PromptQuorumによる再現は行っていません。**',
-          '2026年7月15日公開の音声認識ベンチマークでは、開発者が英語のLibriSpeechコーパスで8つのエンジンを、Apple M2 Pro 1台で比較しています。クリーンな音声とノイズの多い音声での単語誤り率は、Apple SpeechAnalyzerが2.12%と4.56%、Parakeet TDT v3が2.51%と4.28%と報告されています。また、バージョン1.8.9でWhisperを廃止し、言語が対応している場合は自動モードがApple SpeechAnalyzerを優先するとしています。記事自体が、対象は英語のみで、会議ではなく朗読音声であり、マシンは1台だけだと明記しています。',
+          '**開発者は計測記事を公開しています。ここで使う3本はすべて開発者自身のもので、PromptQuorumは再現していません。**',
+          '2026年7月15日公開の音声認識ベンチマークでは、開発者が英語のLibriSpeechコーパスで8つのエンジンを、Apple M2 Pro 1台で比較しています。クリーンな音声とノイズの多い音声での単語誤り率は、Apple SpeechAnalyzerが2.12%と4.56%、Parakeet TDT v3が2.51%と4.28%と報告されています。また、バージョン1.8.9でWhisperを廃止したとしています。記事自体が、対象は英語のみで、会議ではなく朗読音声であり、マシンは1台だけだと明記しています。',
+          '2026年11月20日の[実際の会議を使った記事](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html)では、英語の会議録音6本（3.5時間）をM2 Pro 1台で比較し、単語誤り率はParakeet Ultraが17.1%、Appleのエンジンが20.9%でした。結果は英語のみが対象で、日本語には当てはまりません。',
           '送信量の計測では、開発者が10分間の会議クリップをMac 1台で再生し、プロセスごとのネットワークバイト数を記録しています。録音中に送信したのは、Lyonesse 2.0.4が0.02 MB、Notion AI Meeting Notes 7.39.0が115.7 MBと報告されています。この記事は、1日・1つのネットワークでのベンダー自身のテストで、予定した5アプリのうち2つのみ、バイト数だけで、セキュリティ監査ではないと自ら説明しています。また、Lyonesseは話者検出モデル約18 MBを一度ダウンロードし、メモのテキスト約0.4 MBをiCloudで同期したとも記しています。',
         ],
       },
@@ -1576,8 +1602,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'データの流れとプライバシー',
         content: [
-          '**2026年10月9日に最終更新されたプライバシーポリシーによれば、音声の録音が端末の外に出ることはなく、文字起こし、要約、ドキュメント解析は端末上で実行され、処理のために外部サーバーへデータが送られることはありません。**アカウントは不要で、ポリシーでは、Lyonesseは録音、文字起こし、ドキュメント、氏名、メールアドレス、位置情報、連絡先を収集しないとしています。サードパーティのアナリティクスは組み込まれていないという記載は古く、開発者が訂正中だとしています。',
-          '一方で、一部のデータは移動します。開発者によれば、アプリは匿名の利用イベントをMixpanelに送信し、RevenueCatはサブスクリプションを処理しますが、音声、文字起こし、メモは扱いません。ポリシーには、匿名化された利用統計（アプリの起動、機能の利用、端末の種類、システムとアプリのバージョン）とクラッシュレポートが記載されています。App Storeのプライバシーラベルでは、デバイスID、製品の操作、クラッシュデータが収集され、ユーザーには紐づけられないと記載されています。文字起こしと要約は、お持ちのデバイス間でiCloud経由で同期され、開発者によればこの同期は初期状態でオンです。デバイスのバックアップにはアプリのデータが含まれます。開発者は、同期用のサーバーを運用しておらず、iCloudのデータを見ることはできないとしています。Apple Intelligence、App Store、iCloud、バックアップにはAppleのポリシーが適用されます。',
+          '**2026年11月10日に最終更新されたプライバシーポリシーによれば、処理は端末上で行われ、音声が端末の外に出るのは、端末内モデルがない言語向けに「Allow Apple servers」をオンにした場合だけです。**この設定は初期状態でオフで、オンにするとAppleの音声認識サービスがAppleのポリシーに基づいて処理します。アカウントは不要です。',
+          '一方で、一部のデータは移動します。ポリシーによれば、利用イベント（起動、機能の利用、録音の完了と長さ、エラー、端末の種類、システム、言語、アプリのバージョン）とクラッシュレポートは、ランダムな識別子を付けてEU内のサーバーのMixpanelに送られ、内容は含まれません。MixpanelはIPアドレスから国と都市を推定します。RevenueCatが購入を確認し、モデルはHugging Faceから取得します。App Storeのプライバシーラベルでは、デバイスID、製品の操作、クラッシュデータが収集され、ユーザーに紐づけられないとされています。文字起こしと要約は初期状態でiCloud同期され（音声は同期されません）、オフにできます。開発者はそのデータを見られないとしています。ポリシーには、広告もアプリをまたぐ追跡もないとあります。',
         ],
         callouts: [
           {
@@ -1609,10 +1635,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '確認できなかった点',
         items: [
           '**実際の精度。**PromptQuorumは録音も文字起こしも行っていないため、文字起こしの品質、話者ラベルの精度、要約の品質、15言語すべての対応状況は評価していません。',
-          '**同期の初期設定。**開発者は、プライバシーポリシーのとおりiCloud同期が初期状態でオンであることを認めています。オフとしているApp Storeの説明文は誤りで、次のリリースで修正する予定です。PromptQuorumはこの設定を確認していません。',
-          '**「データは端末の外に出ません」。**サイトでは何もアップロードされないとされていますが、開発者は、アプリが匿名の利用イベントをMixpanelに送信していると述べており、サードパーティのアナリティクスに関するポリシーの記載は訂正中です。PromptQuorumはネットワーク通信を調べていません。',
-          '**ハードウェア要件。**2025年10月28日に最終更新された利用規約では、アプリにはApple Intelligence対応のハードウェアが必要とされたままですが、開発者はそれが古い記載であり、なくてもダウンロード型のローカルモデルが代わりに使われると述べています。',
-          '**実績。**確認時点でApp Storeの評価は少数にとどまり、アプリは2026年9月3日までInscribeという名前でした。',
+          '**録音の信頼性。**リリースノートには、アプリ終了時に録音が失われたり分割されたりする問題の修正が記載されています。PromptQuorumは長時間の録音や中断のある録音をテストしていません。',
+          '**「データは端末の外に出ません」。**利用データとクラッシュデータは端末の外に出ますし、任意のAppleサーバー設定は音声を送信します。利用規約は今も、録音は端末の外に出ないとしています。PromptQuorumはネットワーク通信を調べていません。',
+          '**ハードウェア。**利用規約によれば、モデルはiPhone 15 Pro以降、Mシリーズ搭載のiPad、AppleシリコンのMacで最もよく動作します。古い端末での速度は確認していません。',
+          '**実績。**2026年12月20日時点の米国App Storeの評価は7件（平均3.6）で、アプリは2026年9月3日までInscribeという名前でした。',
           '**規制対象の用途。**医療、法律などの規制対象となる録音への適合性は評価していません。',
         ],
       },
@@ -1622,7 +1648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '競合と代替ツール',
         columns: ['アプリ', '対応プラットフォーム', '価格／ライセンス', '主な違い'],
         rows: [
-          { 'アプリ': '[Whisper Notes](/ja/power-local-llm/whisper-notes-review)', '対応プラットフォーム': 'iPhone、iPad、Mac', '価格／ライセンス': '買い切り／クローズドソース', '主な違い': '話者ラベル付きのオフライン文字起こし。会議アシスタントやドキュメントチャットはなく、録音を止めた後にテキストが表示される' },
+          { 'アプリ': '[Whisper Notes](/ja/power-local-llm/whisper-notes-review)', '対応プラットフォーム': 'iPhone、iPad、Mac', '価格／ライセンス': '買い切り／クローズドソース', '主な違い': '話者ラベル付きのオフライン文字起こし。欧州25言語はライブで文字が表示される。サブスクではなく買い切り' },
           { 'アプリ': '[MacWhisper](/ja/power-local-llm/macwhisper-review)', '対応プラットフォーム': 'macOS', '価格／ライセンス': 'フリーミアム／プロプライエタリ', '主な違い': 'ローカルのWhisperとParakeetで文字起こしする買い切りのMacアプリ。iPhone版はなし' },
           { 'アプリ': '[Meetily](/ja/power-local-llm/meetily-review)', '対応プラットフォーム': 'macOS、Windows', '価格／ライセンス': 'フリーミアム／MIT', '主な違い': 'ローカル文字起こしとOllamaによる要約に対応したオープンソースの会議メモ。Windowsでも動作する' },
         ],
@@ -1638,7 +1664,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '米国以外ではLyonesseの料金はいくらですか？',
-            a: '2026年10月26日に確認したApp Storeの各ストアでは、月額／年額／買い切り（Unlimited）は、ドイツ・スペイン・フランスで€8.99／€34.99／€69.99、日本で¥1,300／¥5,000／¥10,000、韓国で₩12,000／₩49,000／₩99,000、ブラジルでR$49.90／R$199.90／R$399.90でした。',
+            a: '2026年12月20日に確認したApp Storeの各ストアでは、月額／年額／買い切り（Unlimited）は、ドイツ・スペイン・フランスで€8.99／€34.99／€69.99、日本で¥1,300／¥5,000／¥10,000、韓国で₩12,000／₩49,000／₩99,000、ブラジルでR$49.90／R$199.90／R$399.90、中国で58元／198元／398元、サウジアラビアで34.99／129.99／249.99 SARでした。',
+          },
+          {
+            q: '日本語の文字起こしに対応していますか？',
+            a: '開発者によれば対応していますが、新しいParakeetモデルではなくAppleの音声認識を使います。開発者が公表する英語の精度の数値は日本語には当てはまりません。',
           },
           {
             q: '会議を録音するのに許可は必要ですか？',
@@ -1650,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'WindowsやAndroid版はありますか？',
-            a: '掲載されていません。App Storeの掲載ページはAppleプラットフォームのみが対象で、開発者のサイトにも他のプラットフォームの記載はありません。',
+            a: '掲載されていません。開発者は別に、ブラウザでWhisperを動かす無料の[Web文字起こしツール](https://transcribeoffline.app)も提供していますが、Lyonesseアプリとは別物です。',
           },
         ],
       },
@@ -1658,17 +1688,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'Lyonesseは、iPhoneやMacで文字起こし、会議メモ、ドキュメントチャットを手に入れるための、幅広く活発に更新されているアプリで、Apple Watchアプリは単独で録音でき、文字起こしは後からiPhoneが行います。試せる無料の録音があり、サブスクリプションと並んで買い切りの選択肢もあります。一方で、クローズドソースで、開発者は独立系の1人であり、26系のOSが必要で、プライバシーと速度に関する主張は開発者自身の計測に基づき、利用規約、プライバシーポリシー、App Storeの説明文には古い記載が残っていて、開発者はそれを訂正中だとしています。新しめのApple製ハードウェアを使い、アカウント不要のメモを求め、先に無料の録音を試せる方に向いています。機密性の高い内容や規制対象の内容を録音する方は、利用する前にプライバシーポリシーと同期設定をご自身で確認してください。',
+          'Lyonesseは、iPhoneやMacで文字起こし、会議メモ、ドキュメントチャットを手に入れるための、幅広く活発に更新されているアプリで、Apple Watchアプリは単独で録音でき、文字起こしは後からiPhoneが行います。試せる無料の録音があり、サブスクリプションと並んで買い切りの選択肢もあります。一方で、クローズドソースで、開発者は独立系の1人であり、26系のOSが必要で、プライバシーと速度に関する主張は開発者自身の計測に基づき。新しめのApple製ハードウェアを使い、アカウント不要のメモを求め、先に無料の録音を試せる方に向いています。機密性の高い内容や規制対象の内容を録音する方は、利用する前にプライバシーポリシーを読み、同期とAppleサーバーの設定をご自身で確認してください。',
       },
       sources: {
         id: 'sources',
         title: '情報源',
         items: [
-          '[App StoreのLyonesse](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — 説明文、バージョン履歴、動作要件、プライバシーラベル、ストアごとのApp内課金価格（2026年10月26日確認）。',
-          '[Lyonesse公式サイト](https://lyonesse.app) — 機能一覧、料金の説明、比較表（2026年10月26日確認）。',
-          '[Lyonesseプライバシーポリシー](https://lyonesse.app/privacy.html) — データ収集と同期（2026年10月9日最終更新）。',
-          '[Lyonesse利用規約](https://lyonesse.app/terms.html) — サブスクリプション、返金、録音の同意（2025年10月28日最終更新）。',
-          '[音声認識ベンチマーク記事](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html)と[送信量の計測記事](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — 開発者自身による計測。',
+          '[App StoreのLyonesse](https://apps.apple.com/jp/app/id6754086711) — 説明文、バージョン履歴、動作要件、プライバシーラベル、ストアごとのApp内課金価格（2026年12月20日確認）。',
+          '[Lyonesse公式サイト](https://lyonesse.app/ja/) — 機能一覧、料金の説明、比較表（2026年12月20日確認）。',
+          '[Lyonesseプライバシーポリシー](https://lyonesse.app/privacy.html) — データ収集と同期（2026年11月10日最終更新）。',
+          '[Lyonesse利用規約](https://lyonesse.app/terms.html) — サブスクリプション、返金、録音の同意（2026年10月26日最終更新）。',
+          '[音声認識ベンチマーク記事](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html)、[実際の会議の記事](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html)、[送信量の計測記事](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — 開発者自身による計測。',
           '開発者からPromptQuorumへのメール（2026年10月26日）— 言語、モデル、Watchレコーダー、同期、アナリティクス、要件に関する訂正と、開発者の一言コメント。独立した検証はしていません。',
         ],
       },
@@ -1691,14 +1721,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
-    next_refresh_due: '2027-04-26',
+    dateModified: '2026-12-20',
+    next_refresh_due: '2027-06-20',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/lyonesse-review-hero-pt.webp',
     title: 'Análise do Lyonesse: transcrição e notas de reunião com IA offline para iPhone e Mac',
     seoTitle: 'Análise do Lyonesse: transcrição com IA offline no iPhone',
     intro:
-      'O Lyonesse é um app para iPhone, iPad e Mac que transcreve gravações, resume reuniões e responde a perguntas sobre suas notas e seus documentos e, segundo o desenvolvedor, faz tudo isso no próprio aparelho, sem conta. O download é gratuito e inclui uma gravação; depois, o app é vendido por assinatura ou por uma compra vitalícia única. Esta análise se baseia na página da App Store e no [site](https://lyonesse.app), na política de privacidade, nos termos e em duas publicações de medição do desenvolvedor, verificados em 26 de outubro de 2026; a PromptQuorum não testou o app na prática.',
+      'O Lyonesse é um app para iPhone, iPad e Mac que transcreve gravações, resume reuniões e responde a perguntas sobre suas notas e seus documentos e, segundo o desenvolvedor, faz tudo isso no próprio aparelho, sem conta. O download é gratuito e inclui uma gravação; depois, o app é vendido por assinatura ou por uma compra vitalícia única. Esta análise se baseia na página da App Store e no [site](https://lyonesse.app), na política de privacidade, nos termos e em duas publicações de medição do desenvolvedor, verificados em 20 de dezembro de 2026; a PromptQuorum não testou o app na prática.',
     metaDescription:
       'Análise do Lyonesse: app para iPhone, iPad e Mac de transcrição com IA offline, notas de reunião e chat com documentos. 1ª gravação grátis; sem teste.',
     twitterDescription:
@@ -1721,20 +1751,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Speech', 'NVIDIA Parakeet', 'Apple Intelligence', 'Qwen3', 'Qwen2-VL', 'FluidAudio'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Watch', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**O Lyonesse (versão 2.0.7, atualizada em 23 de outubro de 2026) é um app para iPhone, iPad e Mac de transcrição offline, notas de reunião e chat com seus próprios documentos, e o app para Apple Watch grava sozinho, sem o iPhone por perto.** O desenvolvedor afirma que áudio, transcrições e documentos são processados no aparelho e que não é preciso criar conta. Uma gravação feita no relógio é transferida para o iPhone quando o relógio volta ao alcance, e o iPhone faz a transcrição e os resumos. Tudo o que consta aqui vem da página da App Store, das páginas do próprio desenvolvedor ou da revisão do desenvolvedor sobre esta página.',
+      '**O Lyonesse (versão 2.0.26, atualizada em 19 de dezembro de 2026) é um app de IA offline para transcrição e notas de reunião no iPhone, iPad, Mac e Apple Watch.** Segundo o desenvolvedor, gravações e documentos são processados no aparelho, sem conta.',
     quickAnswerTop: {
       pt: {
         question: 'O Lyonesse realmente funciona offline no iPhone e no Mac?',
         answer:
-          'Segundo o desenvolvedor, sim: depois de um download único dos modelos de fala e de IA, gravação, transcrição, resumos e perguntas funcionam no modo avião. A política de privacidade acrescenta que o áudio nunca sai do aparelho, enquanto dados anônimos de uso e de falhas são coletados.',
+          'Segundo o desenvolvedor, sim: depois de baixados os modelos de voz e de IA, gravação, transcrição, resumos e perguntas funcionam no modo avião. A exceção é um ajuste opcional, desativado por padrão, para os servidores da Apple transcreverem idiomas sem modelo local.',
         bullets: [
           'Grava no Apple Watch por conta própria, com o iPhone fora de alcance; o arquivo de áudio é transferido depois para o iPhone, que faz a transcrição e os resumos.',
-          'Transcrição ao vivo com rótulos de falante em 15 idiomas, com Apple Speech ou NVIDIA Parakeet.',
+          'Transcrição ao vivo com rótulos de falante em 15 idiomas; os idiomas europeus usam NVIDIA Parakeet por padrão e os demais, o reconhecimento da Apple (desenvolvedor).',
           'Resumos, pontos-chave e uma Central de ações que lista tarefas, responsáveis e prazos.',
           'O Ask Lyonesse responde a perguntas sobre notas, transcrições, PDFs e imagens, com citações.',
           'No Mac, ele grava o microfone e o áudio do sistema, então nenhum bot entra na chamada.',
         ],
-        updatedDate: '2026-10-26',
+        updatedDate: '2026-12-20',
       },
     },
     toc: [
@@ -1773,7 +1803,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Apple Watch: grava sozinho, então o iPhone não precisa estar por perto; quando o relógio volta ao alcance, o áudio é transferido para o iPhone, que o transcreve e resume (desenvolvedor).',
-          'Manutenção: a versão 2.0.7 foi lançada em 23 de outubro de 2026, após oito versões desde 27 de agosto, então não se aplica nenhum aviso de projeto parado.',
+          'Manutenção: a versão 2.0.26 foi lançada em 19 de dezembro de 2026 após atualizações frequentes, então não se aplica nenhum aviso de projeto parado.',
           'Custo: grátis com uma gravação; depois, assinatura mensal ou anual ou uma compra vitalícia única.',
           'Requisitos: iOS, iPadOS ou macOS 26.0 ou posterior; a IA no aparelho funciona melhor em hardware Apple recente.',
           'Desenvolvedor: independente, sem código-fonte publicado; o vendedor na App Store também vende o [Castmates](/pt/power-local-llm/castmates-review).',
@@ -1791,8 +1821,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-lyonesse',
         title: 'O que é o Lyonesse?',
         content: [
-          '**O Lyonesse é um app para plataformas Apple que grava ou importa áudio, transcreve, resume e permite fazer perguntas sobre suas notas, PDFs, arquivos do Office e fotos, tudo descrito como executado no aparelho.** A App Store o lista como "Lyonesse: AI Transcript & Chat" na categoria Produtividade, do vendedor Josip Markovic (copyright "Markovic Software, obrt za usluge"); o site, a política de privacidade e os termos não citam nenhuma pessoa nem empresa. A página apareceu pela primeira vez em 31 de outubro de 2025, e a versão 2.0.1, de 3 de setembro de 2026, mudou o nome do app de Inscribe para Lyonesse.',
-          'O título na App Store varia conforme a loja, por exemplo "Lyonesse: KI Transkript & Chat" na Alemanha e "Lyonesse: AI文字起こし・チャット" no Japão; todos se referem ao mesmo app.',
+          '**O Lyonesse é um app para plataformas Apple que grava ou importa áudio, transcreve, resume e permite fazer perguntas sobre suas notas, PDFs, arquivos do Office e fotos, tudo descrito como executado no aparelho.** A App Store brasileira o lista como "Transcrição com IA: Lyonesse" na categoria Produtividade, do vendedor Josip Markovic (copyright "Markovic Software, obrt za usluge"); o site, a política de privacidade e os termos não citam nenhuma pessoa nem empresa. A página apareceu pela primeira vez em 31 de outubro de 2025, e a versão 2.0.1, de 3 de setembro de 2026, mudou o nome do app de Inscribe para Lyonesse.',
+          'O título na App Store varia conforme a loja, por exemplo "Transcribe Offline: Lyonesse" nos Estados Unidos e "オフライン文字起こし: Lyonesse" no Japão; é o mesmo app.',
         ],
       },
       getIt: {
@@ -1800,20 +1830,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'Onde obter',
         content: [
-          '**O Lyonesse é baixado pela App Store para iPhone, iPad e Mac; não há versão listada para Android, Windows ou web.**',
+          '**O Lyonesse é baixado pela App Store para iPhone, iPad e Mac; não há versão do app listada para Android ou Windows.**',
         ],
         columns: ['Opção', 'Onde obter'],
         rows: [
-          { 'Opção': 'iPhone e iPad', 'Onde obter': '[Lyonesse na App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711), grátis com compras no app' },
+          { 'Opção': 'iPhone e iPad', 'Onde obter': '[Lyonesse na App Store](https://apps.apple.com/br/app/id6754086711), grátis com compras no app' },
           { 'Opção': 'Mac', 'Onde obter': 'Mesma página da App Store, macOS 26.0 ou posterior segundo a página' },
-          { 'Opção': 'Apple Watch', 'Onde obter': 'App gravador, watchOS 11.0 ou posterior; grava sozinho sem o iPhone por perto e transfere o áudio para o iPhone quando volta ao alcance; adicionado na versão 2.0.5' },
+          { 'Opção': 'Apple Watch', 'Onde obter': 'App gravador, watchOS 11.0 ou posterior; grava sozinho sem o iPhone por perto e transfere o áudio para o iPhone quando volta ao alcance; adicionado na versão 2.0.6' },
           { 'Opção': 'Opções pagas', 'Onde obter': 'Mensal R$ 49,90, anual R$ 199,90 ou vitalícia R$ 399,90 (loja brasileira)' },
           { 'Opção': 'Site', 'Onde obter': '[lyonesse.app](https://lyonesse.app)' },
           { 'Opção': 'Política de privacidade', 'Onde obter': '[lyonesse.app/privacy](https://lyonesse.app/privacy.html)' },
           { 'Opção': 'Termos', 'Onde obter': '[lyonesse.app/terms](https://lyonesse.app/terms.html)' },
           { 'Opção': 'Código-fonte', 'Onde obter': 'Não publicado' },
         ],
-        note: 'Versão analisada: 2.0.7, lançada em 23 de outubro de 2026 segundo a App Store; o app tem 68.9 MB antes do download dos modelos. O download gratuito inclui uma gravação com todos os recursos. Os preços são da loja brasileira e variam conforme o país. A PromptQuorum não instalou as versões para Mac e Watch.',
+        note: 'Versão analisada: 2.0.26, lançada em 19 de dezembro de 2026 segundo a App Store; o app tem 78,2 MB antes do download dos modelos. O download gratuito inclui uma gravação com todos os recursos. Os preços são da loja brasileira, sem mudança na conferência de 20 de dezembro de 2026, e variam conforme o país. A PromptQuorum não instalou as versões para Mac e Watch.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -1844,9 +1874,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Item': 'Sistema operacional', 'O que as fontes dizem': 'iOS, iPadOS, macOS e visionOS 26.0 ou posterior; watchOS 11.0 para o gravador do Watch (App Store)' },
           { 'Item': 'Melhor hardware', 'O que as fontes dizem': 'iPhone 15 Pro ou posterior, iPad com chip da série M, Mac com Apple silicon (site do desenvolvedor)' },
-          { 'Item': 'Mecanismos de IA', 'O que as fontes dizem': 'Transcrição: Apple SpeechAnalyzer quando o idioma é compatível; caso contrário, NVIDIA Parakeet TDT 0.6B v3, um modelo aberto do Hugging Face executado pelo FluidAudio como CoreML. Rótulos de falante: os modelos abertos de diarização do FluidAudio. Resumos e chat: Apple Intelligence quando o aparelho a tem; caso contrário, um modelo Qwen3 aberto (0.6B, 1.7B ou 4B, 4 bits, dos repositórios mlx-community no Hugging Face) executado no MLX. Compreensão de imagens: Qwen2-VL 2B da mesma forma (desenvolvedor)' },
-          { 'Item': 'Apple Intelligence', 'O que as fontes dizem': 'Não é obrigatória, segundo o desenvolvedor: sem ela, os resumos e o chat usam o modelo local baixável; os termos, atualizados pela última vez em 28 de outubro de 2025, ainda dizem o contrário' },
-          { 'Item': 'Download dos modelos', 'O que as fontes dizem': 'Necessário uma vez, pela rede, iniciado em Ajustes; o desenvolvedor estima o modelo Parakeet em cerca de 485 MB e os modelos de rótulos de falante em cerca de 18 MB' },
+          { 'Item': 'Mecanismos de IA', 'O que as fontes dizem': 'Transcrição: desde a versão 2.0.18 ou 2.0.19 (a publicação e as notas de versão do desenvolvedor divergem), o NVIDIA Parakeet Ultra é o mecanismo padrão nos 25 idiomas europeus que cobre; os demais, incluindo japonês, coreano e chinês, usam o reconhecimento de fala da Apple, que também serve de reserva. Rótulos de falante: os modelos abertos de diarização do FluidAudio. Resumos e chat: Apple Intelligence quando o aparelho a tem; caso contrário, um modelo Qwen3 aberto (0.6B, 1.7B ou 4B, 4 bits, dos repositórios mlx-community no Hugging Face) executado no MLX. Compreensão de imagens: Qwen2-VL 2B da mesma forma (desenvolvedor)' },
+          { 'Item': 'Apple Intelligence', 'O que as fontes dizem': 'Não é obrigatória: sem ela, os resumos e o chat usam o modelo local baixável (desenvolvedor; os termos de 26 de outubro de 2026 dizem o mesmo)' },
+          { 'Item': 'Download dos modelos', 'O que as fontes dizem': 'Necessário uma vez, em segundo plano; o desenvolvedor estima o modelo de fala em cerca de 470 MB e os de rótulos de falante em cerca de 18 MB. Até lá, usa o reconhecimento da Apple' },
           { 'Item': 'Memória', 'O que as fontes dizem': 'Nenhuma fonte informa a quantidade de RAM' },
         ],
         note: 'Quem decide se o app é instalado é a página da App Store; o site do desenvolvedor não indica nenhuma versão do sistema operacional.',
@@ -1883,21 +1913,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tudo o que está abaixo vem da descrição na App Store, do histórico de versões ou do site do desenvolvedor; nada foi testado de forma independente.**',
         ],
         items: [
-          '**Gravação no Apple Watch.** O app do Watch grava sozinho, então o iPhone não precisa estar por perto enquanto você grava. Quando o relógio volta ao alcance, o arquivo de áudio é transferido para o iPhone, que faz a transcrição e os resumos (desenvolvedor; versão 2.0.5; a PromptQuorum não testou o app do Watch).',
-          '**Transcrição.** Transcrição ao vivo com rótulos de falante em 15 idiomas; a versão 2.0.4 acrescentou legendas traduzidas ao vivo, vocabulário personalizado e uma visualização literal limpa.',
+          '**Gravação no Apple Watch.** O app do Watch grava sozinho, então o iPhone não precisa estar por perto enquanto você grava. Quando o relógio volta ao alcance, o arquivo de áudio é transferido para o iPhone, que faz a transcrição e os resumos (desenvolvedor; versão 2.0.6; a PromptQuorum não testou o app do Watch).',
+          '**Transcrição.** Transcrição ao vivo com rótulos de falante em 15 idiomas; as notas da versão 2.0.5 citam legendas traduzidas ao vivo, vocabulário personalizado e uma visualização literal limpa. Segundo o desenvolvedor, as legendas ao vivo levam cerca de 7 segundos para começar.',
           '**Resumos e tarefas.** Resumos com IA, pontos-chave e decisões, além de uma Central de ações que extrai tarefas, responsáveis e prazos.',
-          '**Ask Lyonesse e chat com documentos.** Perguntas sobre notas, transcrições, PDFs, Word, Excel, PowerPoint e imagens, com citações e OCR no aparelho; os Projetos agrupam gravações e documentos.',
+          '**Ask Lyonesse e chat com documentos.** Perguntas sobre notas, transcrições, PDFs, Word, Excel, PowerPoint e imagens, com citações e OCR no aparelho; as Pastas (antes Projetos) agrupam gravações e documentos.',
           '**Assistente de reuniões.** Vínculo com o calendário, legendas ao vivo, alertas de menção ao seu nome, atas redigidas por IA e ações enviadas ao app Lembretes da Apple; no Mac, grava o microfone e o áudio do sistema, então nenhum bot entra na chamada.',
-          '**Ecossistema Apple.** Widgets, suporte a Siri e Atalhos (versão 2.0.1) e sincronização pelo iCloud, que o desenvolvedor diz vir ativada por padrão.',
+          '**Ecossistema Apple.** Widgets, suporte a Siri e Atalhos (versão 2.0.1) e sincronização pelo iCloud, ativada por padrão e que pode ser desligada.',
+          '**Planejamento e recuperação.** As versões 2.0.16 a 2.0.18 acrescentaram uma tela Hoje, adição rápida com lembretes, rascunho de e-mail de resumo, limpeza automática por pasta, modo fora do registro, registro de consentimento e recuperação de gravações se o app fechar antes de salvar (notas de versão).',
         ],
-        note: 'A versão 2.0.6 reorganizou o app em abas Notas, Tarefas e Pastas mais Busca, com as reuniões agora dentro de Notas.',
+        note: 'Subpastas, formato de nota por pasta e instruções pontuais, anunciados abaixo pelo desenvolvedor, chegaram na versão 2.0.9.',
       },
       makerMeasurements: {
         id: 'maker-measurements',
         title: 'As medições do próprio desenvolvedor',
         content: [
-          '**A página inicial do Lyonesse aponta para duas publicações de medição; ambas foram feitas pelo próprio desenvolvedor e nenhuma foi reproduzida pela PromptQuorum.**',
-          'No benchmark de fala, publicado em 15 de julho de 2026, o desenvolvedor comparou oito mecanismos no corpus inglês LibriSpeech, em um único Apple M2 Pro. Ele informa taxas de erro de palavras em fala limpa e mais ruidosa de 2.12% e 4.56% para o Apple SpeechAnalyzer e de 2.51% e 4.28% para o Parakeet TDT v3. Informa também que a versão 1.8.9 removeu o Whisper e que o modo automático prefere o Apple SpeechAnalyzer quando o idioma é compatível. A publicação afirma que cobre apenas inglês, fala lida de audiolivros e não reuniões, e uma só máquina.',
+          '**O desenvolvedor publica medições; as três usadas aqui são dele, e a PromptQuorum não reproduziu nenhuma.**',
+          'No benchmark de fala, publicado em 15 de julho de 2026, o desenvolvedor comparou oito mecanismos no corpus inglês LibriSpeech, em um único Apple M2 Pro. Ele informa taxas de erro de palavras em fala limpa e mais ruidosa de 2.12% e 4.56% para o Apple SpeechAnalyzer e de 2.51% e 4.28% para o Parakeet TDT v3. Informa também que a versão 1.8.9 removeu o Whisper. A publicação afirma que cobre apenas inglês, fala lida de audiolivros e não reuniões, e uma só máquina.',
+          'Uma [publicação posterior com reuniões reais](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html), de 20 de novembro de 2026, comparou os dois mecanismos em seis gravações de reuniões em inglês (3,5 horas) em um M2 Pro: 17,1% de erro de palavras no Parakeet Ultra contra 20,9% no mecanismo da Apple. O resultado vale só para o inglês.',
           'Na medição de envio de dados, o desenvolvedor reproduziu um trecho de reunião de 10 minutos em um Mac e registrou os bytes de rede por processo. Ele informa que o Lyonesse 2.0.4 enviou 0.02 MB durante a gravação, contra 115.7 MB do Notion AI Meeting Notes 7.39.0. A publicação se descreve como um autoteste do fabricante, em uma rede e em um dia, com dois de cinco apps planejados, só bytes e sem auditoria de segurança, e observa que o Lyonesse também baixou uma vez cerca de 18 MB de modelos de detecção de falantes e sincronizou cerca de 0.4 MB de texto de notas pelo iCloud.',
         ],
       },
@@ -1905,8 +1937,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Fluxo de dados e privacidade',
         content: [
-          '**A política de privacidade, atualizada pela última vez em 9 de outubro de 2026, diz que as gravações de áudio nunca saem do aparelho e que a transcrição, os resumos e a análise de documentos são executados nele, sem envio de dados a servidores externos para processamento.** Não é preciso conta, e a política afirma que o Lyonesse não coleta gravações, transcrições, documentos, nomes, e-mails, localização nem contatos. A linha que diz que nenhuma ferramenta de análise de terceiros está integrada está desatualizada, segundo o desenvolvedor, que está corrigindo isso.',
-          'Alguns dados, porém, se movem. O desenvolvedor diz que o app envia eventos de uso anônimos ao Mixpanel e que o RevenueCat cuida das assinaturas, nunca de áudio, transcrições ou notas. A política descreve estatísticas de uso anonimizadas (aberturas do app, uso de recursos, tipo de aparelho, versão do sistema e do app) e relatórios de falhas; os rótulos de privacidade da App Store listam ID do dispositivo, interação com o produto e dados de falhas como coletados e não vinculados a você. Transcrições e resumos são sincronizados entre os seus próprios aparelhos pelo iCloud, que o desenvolvedor diz vir ativado por padrão, e os backups do aparelho incluem os dados do app. O desenvolvedor diz que não mantém servidores de sincronização e não vê os dados do iCloud. Apple Intelligence, App Store, iCloud e backups seguem as políticas da própria Apple.',
+          '**Segundo a política de privacidade, atualizada em 10 de novembro de 2026, o processamento é feito no aparelho e o áudio só sai dele se você ativar "Allow Apple servers" para um idioma sem modelo local.** O ajuste vem desativado; com ele, o serviço de fala da Apple processa o áudio segundo a política da Apple. Não é preciso conta.',
+          'Alguns dados, porém, se movem. Segundo a política, eventos de uso (aberturas, uso de recursos, que uma gravação terminou e sua duração, erros, tipo de aparelho, sistema, idioma e versão) e relatórios de falhas vão para o Mixpanel, em servidores na UE, com um identificador aleatório e nunca com conteúdo; o Mixpanel usa o IP para estimar país e cidade. O RevenueCat confere as compras e os modelos são baixados do Hugging Face. Os rótulos de privacidade da App Store listam ID do dispositivo, interação com o produto e dados de falhas como coletados e não vinculados a você. Transcrições e resumos são sincronizados pelo iCloud por padrão (o áudio não), e isso pode ser desligado; o desenvolvedor diz que não vê esses dados. A política afirma que não há publicidade nem rastreamento entre apps.',
         ],
         callouts: [
           {
@@ -1938,10 +1970,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que não conseguimos verificar',
         items: [
           '**Precisão na prática.** A PromptQuorum não gravou nem transcreveu nada, então a qualidade da transcrição, a precisão dos rótulos de falante, a qualidade dos resumos e a cobertura dos 15 idiomas não são avaliadas.',
-          '**Padrão da sincronização.** O desenvolvedor confirma que a sincronização pelo iCloud vem ativada por padrão, como diz a política de privacidade; a descrição na App Store, que diz que ela vem desativada, está errada, e ele pretende corrigi-la na próxima versão. A PromptQuorum não conferiu a configuração.',
-          '**"Nada sai do seu aparelho."** O site diz que nada é enviado, enquanto o desenvolvedor diz que o app envia eventos de uso anônimos ao Mixpanel e que a linha da política sobre ferramentas de análise de terceiros está sendo corrigida. A PromptQuorum não inspecionou o tráfego de rede.',
-          '**Requisito de hardware.** Os termos, atualizados pela última vez em 28 de outubro de 2025, ainda dizem que o app exige hardware compatível com a Apple Intelligence; o desenvolvedor diz que isso está desatualizado e que um modelo local baixável assume o lugar dela.',
-          '**Histórico.** A App Store mostrava apenas algumas avaliações quando conferimos, e o app se chamou Inscribe até 3 de setembro de 2026.',
+          '**Confiabilidade da gravação.** As notas de versão descrevem correções de gravações perdidas ou divididas quando o app fechava. A PromptQuorum não testou gravações longas ou interrompidas.',
+          '**"Nada sai do seu aparelho."** Dados de uso e de falhas saem, e o ajuste opcional dos servidores da Apple envia áudio; os termos ainda dizem que as gravações nunca saem do aparelho. A PromptQuorum não inspecionou o tráfego de rede.',
+          '**Hardware.** Segundo os termos, os modelos funcionam melhor em um iPhone 15 Pro ou posterior, iPad com chip M ou Mac com Apple silicon; a velocidade em aparelhos mais antigos não foi conferida.',
+          '**Histórico.** A App Store mostrava nos EUA 7 avaliações, com média 3,6, em 20 de dezembro de 2026, e o app se chamou Inscribe até 3 de setembro de 2026.',
           '**Uso regulamentado.** A adequação para gravações médicas, jurídicas ou de outras áreas regulamentadas não foi avaliada.',
         ],
       },
@@ -1951,7 +1983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concorrentes e alternativas',
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
         rows: [
-          { 'App': '[Whisper Notes](/pt/power-local-llm/whisper-notes-review)', 'Plataformas': 'iPhone, iPad, Mac', 'Preço / licença': 'Pagamento único / código fechado', 'Diferença principal': 'Transcrição offline com rótulos de falante, mas sem assistente de reuniões nem chat com documentos; o texto aparece depois que você para de gravar' },
+          { 'App': '[Whisper Notes](/pt/power-local-llm/whisper-notes-review)', 'Plataformas': 'iPhone, iPad, Mac', 'Preço / licença': 'Pagamento único / código fechado', 'Diferença principal': 'Transcrição offline com rótulos de falante, texto ao vivo em 25 idiomas europeus; pagamento único em vez de assinatura' },
           { 'App': '[MacWhisper](/pt/power-local-llm/macwhisper-review)', 'Plataformas': 'macOS', 'Preço / licença': 'Freemium / proprietário', 'Diferença principal': 'App para Mac de pagamento único para transcrição local com Whisper e Parakeet; sem versão para iPhone' },
           { 'App': '[Meetily](/pt/power-local-llm/meetily-review)', 'Plataformas': 'macOS, Windows', 'Preço / licença': 'Freemium / MIT', 'Diferença principal': 'Notas de reunião de código aberto com transcrição local e resumos pelo Ollama; também roda no Windows' },
         ],
@@ -1967,7 +1999,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quanto o Lyonesse custa fora dos Estados Unidos?',
-            a: 'Nas lojas da App Store conferidas em 26 de outubro de 2026, os planos Mensal / Anual / Unlimited vitalício custavam 8,99 € / 34,99 € / 69,99 € na Alemanha, Espanha e França, ¥1,300 / ¥5,000 / ¥10,000 no Japão, ₩12,000 / ₩49,000 / ₩99,000 na Coreia do Sul e R$ 49,90 / R$ 199,90 / R$ 399,90 no Brasil.',
+            a: 'Nas lojas da App Store conferidas em 20 de dezembro de 2026, os planos Mensal / Anual / Unlimited vitalício custavam 8,99 € / 34,99 € / 69,99 € na Alemanha, Espanha e França, ¥1.300 / ¥5.000 / ¥10.000 no Japão, ₩12.000 / ₩49.000 / ₩99.000 na Coreia do Sul, R$ 49,90 / R$ 199,90 / R$ 399,90 no Brasil, ¥58 / ¥198 / ¥398 na China e 34,99 / 129,99 / 249,99 SAR na Arábia Saudita.',
+          },
+          {
+            q: 'Ele transcreve japonês, coreano ou chinês?',
+            a: 'Sim, segundo o desenvolvedor, mas com o reconhecimento de fala da Apple, e não com o modelo Parakeet mais novo; os números de precisão dele em inglês não valem para esses idiomas.',
           },
           {
             q: 'Preciso de permissão para gravar uma reunião?',
@@ -1979,7 +2015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe versão para Windows ou Android?',
-            a: 'Nenhuma é listada: a página da App Store cobre apenas plataformas Apple, e o site do desenvolvedor não cita nenhuma outra plataforma.',
+            a: 'Nenhuma é listada. O desenvolvedor também oferece um [transcritor web](https://transcribeoffline.app) gratuito e separado, que roda o Whisper no navegador; não é o app Lyonesse.',
           },
         ],
       },
@@ -1987,17 +2023,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O Lyonesse é uma forma ampla e ativamente atualizada de ter transcrições, notas de reunião e chat com documentos no iPhone ou no Mac, e o app para Apple Watch pode gravar sozinho, com o iPhone fazendo a transcrição depois. Uma gravação gratuita permite testá-lo, e há uma compra vitalícia ao lado das assinaturas. Em contrapartida, tem código fechado, vem de um único desenvolvedor independente, exige um sistema operacional da série 26, baseia as afirmações de privacidade e velocidade nas medições do próprio desenvolvedor e ainda traz trechos desatualizados nos termos, na política de privacidade e no texto da App Store, que o desenvolvedor diz estar corrigindo. Serve para quem tem hardware Apple recente, quer notas sem conta e pode testar primeiro a gravação gratuita; quem grava material sensível ou regulamentado deve ler a política de privacidade e conferir a configuração de sincronização por conta própria antes de confiar no app.',
+          'O Lyonesse é uma forma ampla e ativamente atualizada de ter transcrições, notas de reunião e chat com documentos no iPhone ou no Mac, e o app para Apple Watch pode gravar sozinho, com o iPhone fazendo a transcrição depois. Uma gravação gratuita permite testá-lo, e há uma compra vitalícia ao lado das assinaturas. Em contrapartida, tem código fechado, vem de um único desenvolvedor independente, exige um sistema operacional da série 26, baseia as afirmações de privacidade e velocidade nas medições do próprio desenvolvedor. Serve para quem tem hardware Apple recente, quer notas sem conta e pode testar primeiro a gravação gratuita; quem grava material sensível ou regulamentado deve ler a política de privacidade e conferir os ajustes de sincronização e dos servidores da Apple antes de confiar no app.',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Lyonesse na App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — descrição, histórico de versões, requisitos, rótulos de privacidade e preços das compras no app por loja, conferidos em 26 de outubro de 2026.',
-          '[Site do Lyonesse](https://lyonesse.app) — lista de recursos, texto de preços e tabela comparativa, conferidos em 26 de outubro de 2026.',
-          '[Política de privacidade do Lyonesse](https://lyonesse.app/privacy.html) — coleta de dados e sincronização, atualizada pela última vez em 9 de outubro de 2026.',
-          '[Termos do Lyonesse](https://lyonesse.app/terms.html) — assinaturas, reembolsos e consentimento para gravação, atualizados pela última vez em 28 de outubro de 2025.',
-          '[Publicação do benchmark de fala](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html) e [publicação da medição de envio de dados](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — as medições do próprio desenvolvedor.',
+          '[Lyonesse na App Store](https://apps.apple.com/br/app/id6754086711) — descrição, histórico de versões, requisitos, rótulos de privacidade e preços das compras no app por loja, conferidos em 20 de dezembro de 2026.',
+          '[Site do Lyonesse](https://lyonesse.app) — lista de recursos, texto de preços e tabela comparativa, conferidos em 20 de dezembro de 2026.',
+          '[Política de privacidade do Lyonesse](https://lyonesse.app/privacy.html) — coleta de dados e sincronização, atualizada pela última vez em 10 de novembro de 2026.',
+          '[Termos do Lyonesse](https://lyonesse.app/terms.html) — assinaturas, reembolsos e consentimento para gravação, atualizados pela última vez em 26 de outubro de 2026.',
+          '[Publicação do benchmark de fala](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html), [publicação sobre reuniões reais](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html) e [publicação da medição de envio de dados](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — as medições do próprio desenvolvedor.',
           'E-mail do desenvolvedor à PromptQuorum, 26 de outubro de 2026 — correções sobre idiomas, modelos, o gravador do Watch, sincronização, análise de uso e requisitos, além da nota do desenvolvedor; não verificado de forma independente.',
         ],
       },
@@ -2020,14 +2056,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
-    next_refresh_due: '2027-04-26',
+    dateModified: '2026-12-20',
+    next_refresh_due: '2027-06-20',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/lyonesse-review-hero-ar.webp',
     title: 'مراجعة Lyonesse: تفريغ صوتي ومحاضر اجتماعات بالذكاء الاصطناعي دون اتصال على أجهزة Apple',
     seoTitle: 'مراجعة Lyonesse: تفريغ صوتي دون اتصال على iPhone وMac',
     intro:
-      'Lyonesse تطبيق لأجهزة iPhone وiPad وMac يفرّغ التسجيلات صوتيًا ويلخّص الاجتماعات ويجيب عن الأسئلة حول ملاحظاتك ومستنداتك، ويقول المطوّر إن كل ذلك يعمل على الجهاز نفسه دون حساب. تنزيله مجاني مع تسجيل واحد مشمول، ثم يُباع باشتراك أو بشراء دائم لمرة واحدة. تستند هذه المراجعة إلى صفحة التطبيق في App Store و[موقع](https://lyonesse.app) المطوّر وسياسة الخصوصية والشروط ومنشورَي قياس، وقد رُوجعت في 26 أكتوبر 2026؛ ولم تختبر PromptQuorum التطبيق عمليًا.',
+      'Lyonesse تطبيق لأجهزة iPhone وiPad وMac يفرّغ التسجيلات صوتيًا ويلخّص الاجتماعات ويجيب عن الأسئلة حول ملاحظاتك ومستنداتك، ويقول المطوّر إن كل ذلك يعمل على الجهاز نفسه دون حساب. تنزيله مجاني مع تسجيل واحد مشمول، ثم يُباع باشتراك أو بشراء دائم لمرة واحدة. تستند هذه المراجعة إلى صفحة التطبيق في App Store و[موقع](https://lyonesse.app) المطوّر وسياسة الخصوصية والشروط ومنشورَي قياس، وقد رُوجعت في 20 ديسمبر 2026؛ ولم تختبر PromptQuorum التطبيق عمليًا.',
     metaDescription:
       'مراجعة Lyonesse: تطبيق لـ iPhone وiPad وMac للتفريغ الصوتي ومحاضر الاجتماعات والدردشة مع المستندات دون اتصال. أول تسجيل مجاني وشراء دائم؛ لم نختبره.',
     twitterDescription:
@@ -2050,20 +2086,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Speech', 'NVIDIA Parakeet', 'Apple Intelligence', 'Qwen3', 'Qwen2-VL', 'FluidAudio'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Watch', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Lyonesse (الإصدار 2.0.7، حُدِّث في 23 أكتوبر 2026) تطبيق لأجهزة iPhone وiPad وMac للتفريغ الصوتي دون اتصال ومحاضر الاجتماعات والدردشة مع مستنداتك، ويسجّل تطبيقه على Apple Watch بمفرده دون الحاجة إلى وجود iPhone بالقرب منه.** يقول المطوّر إن الصوت والنصوص المفرَّغة والمستندات تُعالَج على الجهاز وإنه لا يلزم حساب. ينتقل التسجيل الذي يُنجز على الساعة إلى iPhone عندما تعود الساعة إلى النطاق، ويتولى iPhone التفريغ الصوتي والملخصات. كل ما يرد هنا مصدره صفحة App Store وصفحات المطوّر نفسه ومراجعة المطوّر لهذه الصفحة.',
+      '**Lyonesse (الإصدار 2.0.26، حُدِّث في 19 ديسمبر 2026) تطبيق ذكاء اصطناعي دون اتصال للتفريغ الصوتي ومحاضر الاجتماعات على iPhone وiPad وMac وApple Watch.** يقول المطوّر إن التسجيلات والمستندات تُعالَج على الجهاز دون حساب.',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل Lyonesse فعلًا دون اتصال على iPhone وMac؟',
         answer:
-          'وفق المطوّر، نعم: بعد تنزيل نماذج الكلام والذكاء الاصطناعي مرة واحدة، تعمل التسجيلات والتفريغ والملخصات والأسئلة في وضع الطيران. وتضيف سياسة الخصوصية أن الصوت لا يغادر الجهاز أبدًا، بينما تُجمع بيانات استخدام مجهولة وبيانات أعطال.',
+          'وفق المطوّر، نعم: بعد تنزيل نماذج الكلام والذكاء الاصطناعي تعمل التسجيلات والتفريغ والملخصات والأسئلة في وضع الطيران. والاستثناء إعداد اختياري متوقف افتراضيًا يتيح لخوادم Apple تفريغ اللغات التي لا يتوفر لها نموذج على الجهاز.',
         bullets: [
           'يسجّل على Apple Watch بمفرده، وiPhone خارج النطاق؛ ينتقل ملف الصوت إلى iPhone لاحقًا، ويتولى iPhone التفريغ الصوتي والملخصات.',
-          'تفريغ صوتي مباشر مع تسمية المتحدثين بـ 15 لغة، باستخدام Apple Speech أو NVIDIA Parakeet.',
+          'تفريغ مباشر مع تسمية المتحدثين بـ 15 لغة؛ تستخدم اللغات الأوروبية NVIDIA Parakeet افتراضيًا، وغيرها تعرّف الكلام من Apple (المطوّر).',
           'ملخصات ونقاط رئيسية ومركز إجراءات (Action Center) يسرد المهام ومسؤوليها ومواعيدها.',
           'يجيب Ask Lyonesse عن الأسئلة عبر الملاحظات والنصوص المفرَّغة وملفات PDF والصور مع الاستشهاد بالمصادر.',
           'على Mac يسجّل الميكروفون وصوت النظام، فلا ينضم أي بوت اجتماعات إلى المكالمة.',
         ],
-        updatedDate: '2026-10-26',
+        updatedDate: '2026-12-20',
       },
     },
     toc: [
@@ -2102,7 +2138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Apple Watch: يسجّل بمفرده، فلا يلزم وجود iPhone بالقرب منه؛ وعندما تعود الساعة إلى النطاق ينتقل الصوت إلى iPhone الذي يفرّغه ويلخّصه (المطوّر).',
-          'الصيانة: صدر الإصدار 2.0.7 في 23 أكتوبر 2026 بعد ثمانية إصدارات منذ 27 أغسطس، لذا لا ينطبق تحذير المشروع المتوقف.',
+          'الصيانة: صدر الإصدار 2.0.26 في 19 ديسمبر 2026 بعد تحديثات متكررة، لذا لا ينطبق تحذير المشروع المتوقف.',
           'التكلفة: مجاني مع تسجيل واحد؛ وبعده اشتراك شهري أو سنوي أو شراء دائم لمرة واحدة.',
           'المتطلبات: iOS أو iPadOS أو macOS الإصدار 26.0 أو أحدث؛ ويعمل الذكاء الاصطناعي على الجهاز بأفضل صورة على عتاد Apple الحديث.',
           'المطوّر: مطوّر مستقل، وبلا شيفرة مصدرية منشورة؛ والبائع نفسه في App Store يبيع أيضًا [Castmates](/ar/power-local-llm/castmates-review).',
@@ -2120,8 +2156,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-lyonesse',
         title: 'ما هو Lyonesse؟',
         content: [
-          '**Lyonesse تطبيق لمنصات Apple يسجّل الصوت أو يستورده ويفرّغه ويلخّصه ويتيح لك طرح أسئلة حول ملاحظاتك وملفات PDF وملفات Office والصور، وكل ذلك موصوف بأنه يعمل على الجهاز.** يدرجه App Store باسم "Lyonesse: AI Transcript & Chat" ضمن فئة الإنتاجية، والبائع Josip Markovic (حقوق النشر "Markovic Software, obrt za usluge")؛ ولا يذكر الموقع ولا سياسة الخصوصية ولا الشروط أي شخص أو شركة. ظهرت صفحة التطبيق لأول مرة في 31 أكتوبر 2025، وغيّر الإصدار 2.0.1 في 3 سبتمبر 2026 اسم التطبيق من Inscribe إلى Lyonesse.',
-          'يختلف اسم التطبيق في App Store من متجر لآخر، فهو مثلًا "Lyonesse: KI Transkript & Chat" في ألمانيا و"Lyonesse: AI文字起こし・チャット" في اليابان؛ وكلها تشير إلى التطبيق نفسه.',
+          '**Lyonesse تطبيق لمنصات Apple يسجّل الصوت أو يستورده ويفرّغه ويلخّصه ويتيح لك طرح أسئلة حول ملاحظاتك وملفات PDF وملفات Office والصور، وكل ذلك موصوف بأنه يعمل على الجهاز.** يدرجه متجر App Store الأمريكي باسم "Transcribe Offline: Lyonesse" ضمن فئة الإنتاجية، والبائع Josip Markovic (حقوق النشر "Markovic Software, obrt za usluge")؛ ولا يذكر الموقع ولا سياسة الخصوصية ولا الشروط أي شخص أو شركة. ظهرت صفحة التطبيق لأول مرة في 31 أكتوبر 2025، وغيّر الإصدار 2.0.1 في 3 سبتمبر 2026 اسم التطبيق من Inscribe إلى Lyonesse.',
+          'يختلف اسم التطبيق في App Store من متجر لآخر، فهو مثلًا "KI Transkription: Lyonesse" في ألمانيا و"オフライン文字起こし: Lyonesse" في اليابان؛ وهو التطبيق نفسه.',
         ],
       },
       getIt: {
@@ -2129,20 +2165,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: 'كيف تحصل عليه',
         content: [
-          '**Lyonesse متاح للتنزيل من App Store على iPhone وiPad وMac؛ ولا توجد نسخة مدرجة لـ Android أو Windows أو للويب.**',
+          '**Lyonesse متاح للتنزيل من App Store على iPhone وiPad وMac؛ ولا توجد نسخة مدرجة من التطبيق لـ Android أو Windows.**',
         ],
         columns: ['الخيار', 'مصدر الحصول عليه'],
         rows: [
-          { 'الخيار': 'iPhone وiPad', 'مصدر الحصول عليه': '[Lyonesse على App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711)، مجاني مع شراء داخل التطبيق' },
+          { 'الخيار': 'iPhone وiPad', 'مصدر الحصول عليه': '[Lyonesse على App Store](https://apps.apple.com/sa/app/id6754086711)، مجاني مع شراء داخل التطبيق' },
           { 'الخيار': 'Mac', 'مصدر الحصول عليه': 'صفحة App Store نفسها، macOS 26.0 أو أحدث وفق الصفحة' },
-          { 'الخيار': 'Apple Watch', 'مصدر الحصول عليه': 'تطبيق تسجيل، watchOS 11.0 أو أحدث؛ يسجّل بمفرده دون الحاجة إلى وجود iPhone بالقرب منه، وينقل الصوت إلى iPhone عند العودة إلى النطاق؛ أُضيف في الإصدار 2.0.5' },
+          { 'الخيار': 'Apple Watch', 'مصدر الحصول عليه': 'تطبيق تسجيل، watchOS 11.0 أو أحدث؛ يسجّل بمفرده دون الحاجة إلى وجود iPhone بالقرب منه، وينقل الصوت إلى iPhone عند العودة إلى النطاق؛ أُضيف في الإصدار 2.0.6' },
           { 'الخيار': 'الخيارات المدفوعة', 'مصدر الحصول عليه': 'شهري $7.99 أو سنوي $29.99 أو دائم $59.99 (المتجر الأمريكي)' },
           { 'الخيار': 'الموقع', 'مصدر الحصول عليه': '[lyonesse.app](https://lyonesse.app)' },
           { 'الخيار': 'سياسة الخصوصية', 'مصدر الحصول عليه': '[lyonesse.app/privacy](https://lyonesse.app/privacy.html)' },
           { 'الخيار': 'الشروط', 'مصدر الحصول عليه': '[lyonesse.app/terms](https://lyonesse.app/terms.html)' },
           { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': 'غير منشورة' },
         ],
-        note: 'الإصدار الذي رُوجع: 2.0.7، صدر في 23 أكتوبر 2026 وفق App Store؛ وحجم التطبيق 68.9 MB قبل تنزيل النماذج. يشمل التنزيل المجاني تسجيلًا واحدًا بجميع الميزات. الأسعار من المتجر الأمريكي وتختلف حسب البلد. لم تثبّت PromptQuorum نسختي Mac وWatch.',
+        note: 'الإصدار الذي رُوجع: 2.0.26، صدر في 19 ديسمبر 2026 وفق App Store؛ وحجم التطبيق 78.2 MB قبل تنزيل النماذج. يشمل التنزيل المجاني تسجيلًا واحدًا بجميع الميزات. الأسعار من المتجر الأمريكي ولم تتغير عند التحقق في 20 ديسمبر 2026 وتختلف حسب البلد. لم تثبّت PromptQuorum نسختي Mac وWatch.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2173,9 +2209,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'البند': 'نظام التشغيل', 'ما تقوله المصادر': 'iOS وiPadOS وmacOS وvisionOS الإصدار 26.0 أو أحدث؛ وwatchOS 11.0 لتطبيق Watch (App Store)' },
           { 'البند': 'أفضل عتاد', 'ما تقوله المصادر': 'iPhone 15 Pro أو أحدث، وiPad بمعالج من سلسلة M، وMac بمعالج Apple silicon (موقع المطوّر)' },
-          { 'البند': 'محرّكات الذكاء الاصطناعي', 'ما تقوله المصادر': 'التفريغ الصوتي: Apple SpeechAnalyzer حيث تكون اللغة مدعومة، وإلا NVIDIA Parakeet TDT 0.6B v3، وهو نموذج مفتوح من Hugging Face يعمل عبر FluidAudio بصيغة CoreML. تسمية المتحدثين: نماذج تمييز المتحدثين المفتوحة في FluidAudio. الملخصات والدردشة: Apple Intelligence حيث يتوفر على الجهاز، وإلا نموذج Qwen3 مفتوح (0.6B أو 1.7B أو 4B، بدقة 4-bit، من مستودعات mlx-community على Hugging Face) يعمل على MLX. فهم الصور: Qwen2-VL 2B بالطريقة نفسها (المطوّر)' },
-          { 'البند': 'Apple Intelligence', 'ما تقوله المصادر': 'غير مطلوب وفق المطوّر: ففي غيابه تستخدم الملخصات والدردشة النموذج المحلي القابل للتنزيل؛ غير أن الشروط، المحدَّثة آخر مرة في 28 أكتوبر 2025، ما زالت تقول خلاف ذلك' },
-          { 'البند': 'تنزيل النماذج', 'ما تقوله المصادر': 'مطلوب مرة واحدة عبر الشبكة، ويُبدأ من الإعدادات؛ ويقدّر المطوّر حجم نموذج Parakeet بنحو 485 MB ونماذج تسمية المتحدثين بنحو 18 MB' },
+          { 'البند': 'محرّكات الذكاء الاصطناعي', 'ما تقوله المصادر': 'التفريغ الصوتي: منذ الإصدار 2.0.18 أو 2.0.19 (يختلف منشور المطوّر عن ملاحظات الإصدار) أصبح NVIDIA Parakeet Ultra المحرّك الافتراضي للغات الأوروبية الـ 25 التي يغطيها؛ أما غيرها، ومنها اليابانية والكورية والصينية، فتستخدم تعرّف الكلام من Apple، وهو أيضًا الخيار الاحتياطي. تسمية المتحدثين: نماذج تمييز المتحدثين المفتوحة في FluidAudio. الملخصات والدردشة: Apple Intelligence حيث يتوفر، وإلا نموذج Qwen3 مفتوح (0.6B أو 1.7B أو 4B، بدقة 4-bit، من مستودعات mlx-community على Hugging Face) يعمل على MLX. فهم الصور: Qwen2-VL 2B بالطريقة نفسها (المطوّر)' },
+          { 'البند': 'Apple Intelligence', 'ما تقوله المصادر': 'غير مطلوب: ففي غيابه تستخدم الملخصات والدردشة النموذج المحلي القابل للتنزيل (المطوّر؛ وتقول الشروط المحدَّثة في 26 أكتوبر 2026 الأمر نفسه)' },
+          { 'البند': 'تنزيل النماذج', 'ما تقوله المصادر': 'مطلوب مرة واحدة ويُنزَّل في الخلفية؛ يقدّر المطوّر حجم نموذج الكلام بنحو 470 MB ونماذج تسمية المتحدثين بنحو 18 MB. وحتى ذلك يُستخدم تعرّف Apple' },
           { 'البند': 'الذاكرة', 'ما تقوله المصادر': 'لا يرد أي رقم لذاكرة RAM في أي مصدر' },
         ],
         note: 'صفحة App Store هي التي تحدد إن كان التطبيق سيُثبَّت؛ ولا يذكر موقع المطوّر أي إصدار لنظام التشغيل.',
@@ -2212,21 +2248,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**كل بند أدناه مصدره وصف App Store أو سجل إصداراته أو موقع المطوّر؛ ولم يُختبر أي منها اختبارًا مستقلًا.**',
         ],
         items: [
-          '**التسجيل على Apple Watch.** يسجّل تطبيق Watch بمفرده، فلا يلزم وجود iPhone بالقرب منك أثناء التسجيل. وعندما تعود الساعة إلى النطاق ينتقل ملف الصوت إلى iPhone الذي يتولى التفريغ الصوتي والملخصات (المطوّر؛ الإصدار 2.0.5؛ ولم تختبر PromptQuorum تطبيق Watch).',
-          '**التفريغ الصوتي.** تفريغ مباشر مع تسمية المتحدثين بـ 15 لغة؛ وأضاف الإصدار 2.0.4 ترجمة نصية مباشرة ومفردات مخصصة وعرضًا حرفيًا نظيفًا.',
+          '**التسجيل على Apple Watch.** يسجّل تطبيق Watch بمفرده، فلا يلزم وجود iPhone بالقرب منك أثناء التسجيل. وعندما تعود الساعة إلى النطاق ينتقل ملف الصوت إلى iPhone الذي يتولى التفريغ الصوتي والملخصات (المطوّر؛ الإصدار 2.0.6؛ ولم تختبر PromptQuorum تطبيق Watch).',
+          '**التفريغ الصوتي.** تفريغ مباشر مع تسمية المتحدثين بـ 15 لغة؛ وتذكر ملاحظات الإصدار 2.0.5 الترجمة النصية المباشرة والمفردات المخصصة والعرض الحرفي النظيف. ويقول المطوّر إن الترجمة المباشرة تبدأ بعد نحو 7 ثوانٍ.',
           '**الملخصات والمهام.** ملخصات بالذكاء الاصطناعي ونقاط رئيسية وقرارات، إضافة إلى Action Center الذي يستخرج المهام ومسؤوليها ومواعيدها.',
-          '**Ask Lyonesse والدردشة مع المستندات.** أسئلة عبر الملاحظات والنصوص المفرَّغة وملفات PDF وWord وExcel وPowerPoint والصور، مع استشهادات وتعرّف ضوئي على الحروف (OCR) على الجهاز؛ وتجمع Projects التسجيلات والمستندات.',
+          '**Ask Lyonesse والدردشة مع المستندات.** أسئلة عبر الملاحظات والنصوص المفرَّغة وملفات PDF وWord وExcel وPowerPoint والصور، مع استشهادات وتعرّف ضوئي على الحروف (OCR) على الجهاز؛ وتجمع المجلدات (Projects سابقًا) التسجيلات والمستندات.',
           '**مساعد الاجتماعات.** ربط بالتقويم وترجمة نصية مباشرة وتنبيهات عند ذكر اسمك ومحاضر مصوغة بالذكاء الاصطناعي وبنود إجراءات تُرسل إلى Apple Reminders؛ وعلى Mac يسجّل الميكروفون وصوت النظام، فلا ينضم أي بوت إلى المكالمة.',
-          '**منظومة Apple.** أدوات (Widgets) ودعم Siri وShortcuts (الإصدار 2.0.1) ومزامنة iCloud التي يقول المطوّر إنها مفعّلة افتراضيًا.',
+          '**منظومة Apple.** أدوات (Widgets) ودعم Siri وShortcuts (الإصدار 2.0.1) ومزامنة iCloud المفعّلة افتراضيًا والقابلة للإيقاف.',
+          '**التخطيط والاستعادة.** أضافت الإصدارات من 2.0.16 إلى 2.0.18 شاشة اليوم وإضافة سريعة مع تذكيرات ومسودة بريد ملخِّصة ومسحًا تلقائيًا لكل مجلد ووضعًا خارج التسجيل وسجل موافقات واستعادة التسجيلات إذا أُغلق التطبيق قبل الحفظ (ملاحظات الإصدار).',
         ],
-        note: 'أعاد الإصدار 2.0.6 تنظيم التطبيق في تبويبات Notes وTasks وFolders إضافة إلى Search، وأصبحت الاجتماعات داخل Notes.',
+        note: 'وصلت المجلدات الفرعية وصيغة الملاحظة لكل مجلد والتعليمات لمرة واحدة، التي يعلن عنها المطوّر أدناه، في الإصدار 2.0.9.',
       },
       makerMeasurements: {
         id: 'maker-measurements',
         title: 'قياسات المطوّر نفسه',
         content: [
-          '**يربط Lyonesse من صفحته الرئيسية منشورَي قياس؛ أجرى المطوّر كليهما، ولم تعد PromptQuorum إنتاج أي منهما.**',
-          'في اختبار الكلام المنشور في 15 يوليو 2026، قارن المطوّر ثمانية محرّكات على مجموعة LibriSpeech الإنجليزية على جهاز Apple M2 Pro واحد. ويورد معدلات خطأ الكلمات على الكلام النظيف والأكثر ضجيجًا: 2.12% و4.56% لـ Apple SpeechAnalyzer، و2.51% و4.28% لـ Parakeet TDT v3. ويذكر أيضًا أن الإصدار 1.8.9 أزال Whisper وأن الوضع التلقائي يفضّل Apple SpeechAnalyzer حيثما تكون اللغة مدعومة. وينص المنشور على أنه يغطي الإنجليزية فقط، وكلامًا مقروءًا من كتب صوتية لا اجتماعات، وجهازًا واحدًا.',
+          '**ينشر المطوّر قياساته؛ والثلاثة المستخدمة هنا من إعداده، ولم تعد PromptQuorum إنتاج أي منها.**',
+          'في اختبار الكلام المنشور في 15 يوليو 2026، قارن المطوّر ثمانية محرّكات على مجموعة LibriSpeech الإنجليزية على جهاز Apple M2 Pro واحد. ويورد معدلات خطأ الكلمات على الكلام النظيف والأكثر ضجيجًا: 2.12% و4.56% لـ Apple SpeechAnalyzer، و2.51% و4.28% لـ Parakeet TDT v3. ويذكر أيضًا أن الإصدار 1.8.9 أزال Whisper. وينص المنشور على أنه يغطي الإنجليزية فقط، وكلامًا مقروءًا من كتب صوتية لا اجتماعات، وجهازًا واحدًا.',
+          'قارن [منشور لاحق عن اجتماعات حقيقية](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html) بتاريخ 20 نوفمبر 2026 المحرّكين على ستة تسجيلات اجتماعات بالإنجليزية (3.5 ساعات) على جهاز M2 Pro: معدل خطأ الكلمات 17.1% لـ Parakeet Ultra مقابل 20.9% لمحرّك Apple. النتيجة تخص الإنجليزية فقط.',
           'في قياس الرفع، شغّل المطوّر مقطع اجتماع مدته 10 دقائق على جهاز Mac واحد وسجّل بايتات الشبكة لكل عملية. ويورد أن Lyonesse 2.0.4 أرسل 0.02 MB أثناء التسجيل، مقابل 115.7 MB لـ Notion AI Meeting Notes 7.39.0. ويصف المنشور نفسه بأنه اختبار ذاتي من المطوّر على شبكة واحدة في يوم واحد، مع تطبيقين من خمسة مخططة، وللبايتات فقط ودون تدقيق أمني، ويشير إلى أن Lyonesse نزّل أيضًا نحو 18 MB من نماذج اكتشاف المتحدثين مرة واحدة وزامن نحو 0.4 MB من نص الملاحظات عبر iCloud.',
         ],
       },
@@ -2234,8 +2272,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'تدفق البيانات والخصوصية',
         content: [
-          '**تقول سياسة الخصوصية، المحدَّثة آخر مرة في 9 أكتوبر 2026، إن التسجيلات الصوتية لا تغادر الجهاز أبدًا وإن التفريغ والملخصات وتحليل المستندات تعمل عليه، دون إرسال بيانات إلى خوادم خارجية للمعالجة.** لا يلزم حساب، وتنص السياسة على أن Lyonesse لا يجمع التسجيلات ولا النصوص المفرَّغة ولا المستندات ولا الأسماء ولا عناوين البريد الإلكتروني ولا الموقع ولا جهات الاتصال. أما سطرها القائل إنه لا تُدمج أي خدمات تحليلات تابعة لجهات خارجية فقد أصبح قديمًا بحسب المطوّر، وهو بصدد تصحيحه.',
-          'لكن بعض البيانات تنتقل. يقول المطوّر إن التطبيق يرسل أحداث استخدام مجهولة إلى Mixpanel وإن RevenueCat يتولى الاشتراكات، ولا يتلقى أبدًا الصوت ولا النصوص المفرَّغة ولا الملاحظات. وتصف السياسة إحصاءات استخدام مجهولة (مرات فتح التطبيق واستخدام الميزات ونوع الجهاز وإصدار النظام والتطبيق) وتقارير أعطال؛ وتدرج ملصقات الخصوصية في App Store معرّف الجهاز والتفاعل مع المنتج وبيانات الأعطال بوصفها بيانات تُجمع وغير مرتبطة بك. تُزامَن النصوص المفرَّغة والملخصات بين أجهزتك عبر iCloud الذي يقول المطوّر إنه مفعّل افتراضيًا، وتشمل النسخ الاحتياطية للجهاز بيانات التطبيق. ويقول المطوّر إنه لا يشغّل خوادم مزامنة ولا يستطيع الاطلاع على بيانات iCloud. وتخضع Apple Intelligence وApp Store وiCloud والنسخ الاحتياطية لسياسات Apple نفسها.',
+          '**تقول سياسة الخصوصية، المحدَّثة آخر مرة في 10 نوفمبر 2026، إن المعالجة تتم على الجهاز وإن الصوت لا يغادره إلا إذا فعّلت "Allow Apple servers" للغة لا يتوفر لها نموذج على الجهاز.** الإعداد متوقف افتراضيًا، وعند تفعيله تعالج خدمة الكلام من Apple الصوت وفق سياسة Apple. لا يلزم حساب.',
+          'لكن بعض البيانات تنتقل. وفق السياسة، تُرسل أحداث الاستخدام (مرات الفتح واستخدام الميزات وانتهاء تسجيل ومدته والأخطاء ونوع الجهاز والنظام واللغة وإصدار التطبيق) وتقارير الأعطال إلى Mixpanel على خوادم في الاتحاد الأوروبي بمعرّف عشوائي دون أي محتوى؛ ويستخدم Mixpanel عنوان IP لتقدير البلد والمدينة. يتحقق RevenueCat من المشتريات، وتُنزَّل النماذج من Hugging Face. وتدرج ملصقات الخصوصية في App Store معرّف الجهاز والتفاعل مع المنتج وبيانات الأعطال بوصفها تُجمع وغير مرتبطة بك. تُزامَن النصوص المفرَّغة والملخصات عبر iCloud افتراضيًا (دون الصوت) ويمكن إيقاف ذلك؛ ويقول المطوّر إنه لا يستطيع الاطلاع على هذه البيانات. وتنص السياسة على عدم وجود إعلانات أو تتبّع عبر التطبيقات.',
         ],
         callouts: [
           {
@@ -2267,10 +2305,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما لم نتمكن من التحقق منه',
         items: [
           '**الدقة عمليًا.** لم تسجّل PromptQuorum أو تفرّغ أي شيء، لذا لم تُقيَّم جودة النص المفرَّغ ولا دقة تسمية المتحدثين ولا جودة الملخصات ولا تغطية اللغات الخمس عشرة كلها.',
-          '**الإعداد الافتراضي للمزامنة.** يؤكد المطوّر أن مزامنة iCloud مفعّلة افتراضيًا، كما تقول سياسة الخصوصية؛ أما وصف App Store الذي يقول إنها متوقفة فهو خاطئ، وينوي تصحيحه في الإصدار القادم. ولم تتحقق PromptQuorum من هذا الإعداد.',
-          '**«لا شيء يغادر جهازك».** يقول الموقع إن لا شيء يُرفع، بينما يقول المطوّر إن التطبيق يرسل أحداث استخدام مجهولة إلى Mixpanel، ويجري تصحيح سطر السياسة المتعلق بالتحليلات التابعة لجهات خارجية. ولم تفحص PromptQuorum حركة الشبكة.',
-          '**متطلب العتاد.** ما زالت الشروط، المحدَّثة آخر مرة في 28 أكتوبر 2025، تقول إن التطبيق يتطلب عتادًا يدعم Apple Intelligence؛ ويقول المطوّر إن ذلك قديم وإن نموذجًا محليًا قابلًا للتنزيل يحل محلها في غيابها.',
-          '**السجل العملي.** أظهر App Store عددًا قليلًا فقط من التقييمات عند المراجعة، وحمل التطبيق اسم Inscribe حتى 3 سبتمبر 2026.',
+          '**موثوقية التسجيل.** تذكر ملاحظات الإصدار إصلاحات لتسجيلات ضاعت أو انقسمت عند إغلاق التطبيق. ولم تختبر PromptQuorum التسجيلات الطويلة أو المتقطعة.',
+          '**«لا شيء يغادر جهازك».** بيانات الاستخدام والأعطال تغادره، وإعداد خوادم Apple الاختياري يرسل الصوت؛ وما زالت الشروط تقول إن التسجيلات لا تغادر الجهاز. ولم تفحص PromptQuorum حركة الشبكة.',
+          '**العتاد.** وفق الشروط تعمل النماذج بأفضل صورة على iPhone 15 Pro أو أحدث أو iPad بمعالج M أو Mac بمعالج Apple silicon؛ ولم تُفحص السرعة على الأجهزة الأقدم.',
+          '**السجل العملي.** أظهر App Store الأمريكي في 20 ديسمبر 2026 سبعة تقييمات بمتوسط 3.6، وحمل التطبيق اسم Inscribe حتى 3 سبتمبر 2026.',
           '**الاستخدام المنظَّم.** لم تُقيَّم مدى ملاءمته للتسجيل الطبي أو القانوني أو غيره من المجالات المنظَّمة.',
         ],
       },
@@ -2280,7 +2318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المنافسون والبدائل',
         columns: ['التطبيق', 'المنصات', 'السعر / الرخصة', 'الفرق الأبرز'],
         rows: [
-          { 'التطبيق': '[Whisper Notes](/ar/power-local-llm/whisper-notes-review)', 'المنصات': 'iPhone وiPad وMac', 'السعر / الرخصة': 'دفعة واحدة / مغلق المصدر', 'الفرق الأبرز': 'تفريغ صوتي دون اتصال مع تسمية المتحدثين، لكن بلا مساعد اجتماعات ولا دردشة مع المستندات؛ ويظهر النص بعد إيقاف التسجيل' },
+          { 'التطبيق': '[Whisper Notes](/ar/power-local-llm/whisper-notes-review)', 'المنصات': 'iPhone وiPad وMac', 'السعر / الرخصة': 'دفعة واحدة / مغلق المصدر', 'الفرق الأبرز': 'تفريغ صوتي دون اتصال مع تسمية المتحدثين، نص مباشر بـ 25 لغة أوروبية؛ شراء لمرة واحدة بدل الاشتراك' },
           { 'التطبيق': '[MacWhisper](/ar/power-local-llm/macwhisper-review)', 'المنصات': 'macOS', 'السعر / الرخصة': 'مجاني جزئيًا / ملكية خاصة', 'الفرق الأبرز': 'تطبيق Mac بشراء لمرة واحدة للتفريغ المحلي عبر Whisper وParakeet؛ بلا نسخة لـ iPhone' },
           { 'التطبيق': '[Meetily](/ar/power-local-llm/meetily-review)', 'المنصات': 'macOS وWindows', 'السعر / الرخصة': 'مجاني جزئيًا / MIT', 'الفرق الأبرز': 'محاضر اجتماعات مفتوحة المصدر بتفريغ محلي وملخصات عبر Ollama؛ ويعمل على Windows أيضًا' },
         ],
@@ -2296,7 +2334,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كم يكلّف Lyonesse خارج الولايات المتحدة؟',
-            a: 'في متاجر App Store التي رُوجعت في 26 أكتوبر 2026، كانت أسعار الاشتراك الشهري / السنوي / Unlimited الدائم 8.99 € / 34.99 € / 69.99 € في ألمانيا وإسبانيا وفرنسا، و¥1,300 / ¥5,000 / ¥10,000 في اليابان، و₩12,000 / ₩49,000 / ₩99,000 في كوريا الجنوبية، وR$ 49.90 / R$ 199.90 / R$ 399.90 في البرازيل.',
+            a: 'في متاجر App Store التي رُوجعت في 20 ديسمبر 2026، كانت أسعار الاشتراك الشهري / السنوي / Unlimited الدائم 8.99 € / 34.99 € / 69.99 € في ألمانيا وإسبانيا وفرنسا، و¥1,300 / ¥5,000 / ¥10,000 في اليابان، و₩12,000 / ₩49,000 / ₩99,000 في كوريا الجنوبية، وR$ 49.90 / R$ 199.90 / R$ 399.90 في البرازيل، و¥58 / ¥198 / ¥398 في الصين، و34.99 / 129.99 / 249.99 SAR في السعودية.',
+          },
+          {
+            q: 'هل يفرّغ اليابانية أو الكورية أو الصينية؟',
+            a: 'نعم وفق المطوّر، لكن بتعرّف الكلام من Apple لا بنموذج Parakeet الأحدث؛ ولا تنطبق أرقام دقته بالإنجليزية على هذه اللغات.',
           },
           {
             q: 'هل أحتاج إلى إذن لتسجيل اجتماع؟',
@@ -2308,7 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل توجد نسخة لـ Windows أو Android؟',
-            a: 'لا توجد نسخة مدرجة: صفحة App Store تغطي منصات Apple فقط، ولا يذكر موقع المطوّر أي منصة أخرى.',
+            a: 'لا توجد نسخة مدرجة. ويقدّم المطوّر أيضًا [أداة تفريغ على الويب](https://transcribeoffline.app) مجانية ومنفصلة تشغّل Whisper في المتصفح؛ وهي ليست تطبيق Lyonesse.',
           },
         ],
       },
@@ -2316,17 +2358,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Lyonesse وسيلة واسعة ومحدَّثة باستمرار للحصول على نصوص مفرَّغة ومحاضر اجتماعات ودردشة مع المستندات على iPhone أو Mac، ويستطيع تطبيقه على Apple Watch التسجيل بمفرده على أن يتولى iPhone التفريغ الصوتي لاحقًا. يتيح لك تسجيل مجاني تجربته، ويوجد خيار شراء دائم إلى جانب الاشتراكات. في المقابل، هو مغلق المصدر، ويأتي من مطوّر مستقل واحد، ويتطلب نظام تشغيل من سلسلة 26، ويقيم ادعاءاته عن الخصوصية والسرعة على قياسات المطوّر نفسه، وما زال يحمل صياغات قديمة في الشروط وسياسة الخصوصية ونص App Store، يقول المطوّر إنه يعمل على تصحيحها. يناسب من يملكون عتاد Apple حديثًا ويريدون ملاحظات دون حساب ويمكنهم تجربة التسجيل المجاني أولًا؛ أما من يسجّلون مواد حساسة أو خاضعة للتنظيم فعليهم قراءة سياسة الخصوصية وإعداد المزامنة بأنفسهم قبل الاعتماد عليه.',
+          'Lyonesse وسيلة واسعة ومحدَّثة باستمرار للحصول على نصوص مفرَّغة ومحاضر اجتماعات ودردشة مع المستندات على iPhone أو Mac، ويستطيع تطبيقه على Apple Watch التسجيل بمفرده على أن يتولى iPhone التفريغ الصوتي لاحقًا. يتيح لك تسجيل مجاني تجربته، ويوجد خيار شراء دائم إلى جانب الاشتراكات. في المقابل، هو مغلق المصدر، ويأتي من مطوّر مستقل واحد، ويتطلب نظام تشغيل من سلسلة 26، ويقيم ادعاءاته عن الخصوصية والسرعة على قياسات المطوّر نفسه. يناسب من يملكون عتاد Apple حديثًا ويريدون ملاحظات دون حساب ويمكنهم تجربة التسجيل المجاني أولًا؛ أما من يسجّلون مواد حساسة أو خاضعة للتنظيم فعليهم قراءة سياسة الخصوصية والتحقق من إعدادي المزامنة وخوادم Apple قبل الاعتماد عليه.',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Lyonesse على App Store](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — الوصف وسجل الإصدارات والمتطلبات وملصقات الخصوصية وأسعار الشراء داخل التطبيق لكل متجر، رُوجعت في 26 أكتوبر 2026.',
-          '[موقع Lyonesse](https://lyonesse.app) — قائمة الميزات ونص التسعير وجدول المقارنة، رُوجع في 26 أكتوبر 2026.',
-          '[سياسة خصوصية Lyonesse](https://lyonesse.app/privacy.html) — جمع البيانات والمزامنة، آخر تحديث في 9 أكتوبر 2026.',
-          '[شروط Lyonesse](https://lyonesse.app/terms.html) — الاشتراكات واسترداد المبالغ وموافقة التسجيل، آخر تحديث في 28 أكتوبر 2025.',
-          '[منشور اختبار الكلام](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html) و[منشور قياس الرفع](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — قياسات المطوّر نفسه.',
+          '[Lyonesse على App Store](https://apps.apple.com/sa/app/id6754086711) — الوصف وسجل الإصدارات والمتطلبات وملصقات الخصوصية وأسعار الشراء داخل التطبيق لكل متجر، رُوجعت في 20 ديسمبر 2026.',
+          '[موقع Lyonesse](https://lyonesse.app) — قائمة الميزات ونص التسعير وجدول المقارنة، رُوجع في 20 ديسمبر 2026.',
+          '[سياسة خصوصية Lyonesse](https://lyonesse.app/privacy.html) — جمع البيانات والمزامنة، آخر تحديث في 10 نوفمبر 2026.',
+          '[شروط Lyonesse](https://lyonesse.app/terms.html) — الاشتراكات واسترداد المبالغ وموافقة التسجيل، آخر تحديث في 26 أكتوبر 2026.',
+          '[منشور اختبار الكلام](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html) و[منشور الاجتماعات الحقيقية](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html) و[منشور قياس الرفع](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — قياسات المطوّر نفسه.',
           'رسالة بريد إلكتروني من المطوّر إلى PromptQuorum، 26 أكتوبر 2026 — تصحيحات بشأن اللغات والنماذج وتطبيق التسجيل على Watch والمزامنة والتحليلات والمتطلبات، إضافة إلى ملاحظة المطوّر؛ لم يجرِ التحقق منها بصورة مستقلة.',
         ],
       },
@@ -2349,14 +2391,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
-    next_refresh_due: '2027-04-26',
+    dateModified: '2026-12-20',
+    next_refresh_due: '2027-06-20',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/lyonesse-review-hero-zh.webp',
     title: 'Lyonesse 评测：适用于 iPhone 和 Mac 的离线 AI 转录与会议笔记应用',
     seoTitle: 'Lyonesse 评测：iPhone/Mac 离线 AI 转录',
     intro:
-      'Lyonesse 是一款适用于 iPhone、iPad 和 Mac 的应用，可转录录音、总结会议，并回答关于你的笔记和文档的问题；开发者表示这一切都在设备本机运行，无需账号。应用可免费下载并含一次录音，之后可订阅，也可一次性买断终身使用。本评测基于 2026年10月26日核对的 App Store 页面，以及开发者的[官网](https://lyonesse.app)、隐私政策、服务条款和两篇测量文章；PromptQuorum 未上手实测该应用。',
+      'Lyonesse 是一款适用于 iPhone、iPad 和 Mac 的应用，可转录录音、总结会议，并回答关于你的笔记和文档的问题；开发者表示这一切都在设备本机运行，无需账号。应用可免费下载并含一次录音，之后可订阅，也可一次性买断终身使用。本评测基于 2026年12月20日核对的 App Store 页面，以及开发者的[官网](https://lyonesse.app)、隐私政策、服务条款和两篇测量文章；PromptQuorum 未上手实测该应用。',
     metaDescription:
       'Lyonesse 评测：适用于 iPhone、iPad 和 Mac 的离线 AI 转录、会议笔记与文档对话应用。首次录音免费，可选终身买断；PromptQuorum 未实测。',
     twitterDescription:
@@ -2379,20 +2421,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Speech', 'NVIDIA Parakeet', 'Apple Intelligence', 'Qwen3', 'Qwen2-VL', 'FluidAudio'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Watch', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Lyonesse（版本 2.0.7，2026年10月23日更新）是一款适用于 iPhone、iPad 和 Mac 的应用，提供离线转录、会议笔记以及与你自己的文档对话的功能；其 Apple Watch 应用可独立录音，无需 iPhone 在身边。**开发者表示，音频、转录文本和文档都在设备本机处理，且无需账号。在手表上录制的内容会在手表回到连接范围后传输到 iPhone，由 iPhone 完成转录和摘要。本文所有说法均来自 App Store 页面、开发者自己的网页或开发者对本页的审阅。',
+      '**Lyonesse（版本 2.0.26，2026年12月19日更新）是一款适用于 iPhone、iPad、Mac 和 Apple Watch 的离线 AI 转录与会议笔记应用。**开发者表示，录音和文档在设备本机处理，无需账号。',
     quickAnswerTop: {
       zh: {
         question: 'Lyonesse 真的能在 iPhone 和 Mac 上离线使用吗？',
         answer:
-          '按开发者的说法，可以：语音和 AI 模型一次性下载后，录音、转录、摘要和提问在飞行模式下也能使用。隐私政策还说明，音频不会离开设备，但会收集匿名的使用数据和崩溃数据。',
+          '按开发者的说法，可以：语音和 AI 模型下载完成后，录音、转录、摘要和提问在飞行模式下也能使用。例外是一个默认关闭的可选设置：对没有本机模型的语言，可让 Apple 服务器转录。',
         bullets: [
           '可在 Apple Watch 上独立录音，iPhone 不在连接范围内也行；音频文件稍后传输到 iPhone，由 iPhone 完成转录和摘要。',
-          '实时转录并标注说话人，支持 15 种语言，使用 Apple Speech 或 NVIDIA Parakeet。',
+          '实时转录并标注说话人，支持 15 种语言；欧洲语言默认使用 NVIDIA Parakeet，中文等其他语言使用 Apple 语音识别（开发者）。',
           '生成摘要、要点，并通过 Action Center 列出任务、负责人和截止日期。',
           'Ask Lyonesse 可跨笔记、转录文本、PDF 和图片回答问题，并附带引用。',
           '在 Mac 上可录制麦克风和系统音频，因此无需会议机器人加入通话。',
         ],
-        updatedDate: '2026-10-26',
+        updatedDate: '2026-12-20',
       },
     },
     toc: [
@@ -2431,7 +2473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Apple Watch：可独立录音，因此 iPhone 不必在身边；手表回到连接范围后，音频会传输到 iPhone，由 iPhone 转录并生成摘要（开发者）。',
-          '维护状态：版本 2.0.7 于 2026年10月23日发布，自 8 月 27 日以来已发布八个版本，因此无需显示项目停更警告。',
+          '维护状态：版本 2.0.26 于 2026年12月19日发布，更新频繁，因此无需显示项目停更警告。',
           '费用：免费下载并含一次录音；之后可选月付或年付订阅，或一次性买断终身使用。',
           '运行要求：iOS、iPadOS 或 macOS 26.0 及以上；端侧 AI 在较新的 Apple 硬件上效果最好。',
           '开发者：一位独立开发者，未公开源代码；该 App Store 销售者还发布了 [Castmates](/zh/power-local-llm/castmates-review)。',
@@ -2449,8 +2491,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-lyonesse',
         title: 'Lyonesse 是什么？',
         content: [
-          '**Lyonesse 是一款苹果平台应用，可录制或导入音频，对其转录和总结，并让你就笔记、PDF、Office 文件和照片提问，据称这一切都在设备本机运行。**它在 App Store 上的名称为“Lyonesse: AI Transcript & Chat”，归入“效率”类别，销售者为 Josip Markovic（版权信息为“Markovic Software, obrt za usluge”）；官网、隐私政策和服务条款都没有列出任何个人或公司名称。该应用于 2025年10月31日首次上架，2026年9月3日发布的 2.0.1 版将应用名称从 Inscribe 改为 Lyonesse。',
-          'App Store 上的应用名称因地区而异，例如德国为“Lyonesse: KI Transkript & Chat”，日本为“Lyonesse: AI文字起こし・チャット”；它们都是同一款应用。',
+          '**Lyonesse 是一款苹果平台应用，可录制或导入音频，对其转录和总结，并让你就笔记、PDF、Office 文件和照片提问，据称这一切都在设备本机运行。**它在中国区 App Store 上的名称为“离线录音转文字·AI 笔记：Lyonesse”，归入“效率”类别，销售者为 Josip Markovic（版权信息为“Markovic Software, obrt za usluge”）；官网、隐私政策和服务条款都没有列出任何个人或公司名称。该应用于 2025年10月31日首次上架，2026年9月3日发布的 2.0.1 版将应用名称从 Inscribe 改为 Lyonesse。',
+          'App Store 上的应用名称因地区而异，例如美国为“Transcribe Offline: Lyonesse”，日本为“オフライン文字起こし: Lyonesse”；它们是同一款应用。',
         ],
       },
       getIt: {
@@ -2458,20 +2500,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '获取方式',
         content: [
-          '**Lyonesse 通过 App Store 下载，适用于 iPhone、iPad 和 Mac；未列出 Android、Windows 或网页版本。**',
+          '**Lyonesse 通过 App Store 下载，适用于 iPhone、iPad 和 Mac；该应用未列出 Android 或 Windows 版本。**',
         ],
         columns: ['选项', '获取方式'],
         rows: [
-          { '选项': 'iPhone 和 iPad', '获取方式': '[App Store 上的 Lyonesse](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711)，免费下载，含 App 内购买' },
+          { '选项': 'iPhone 和 iPad', '获取方式': '[App Store 上的 Lyonesse](https://apps.apple.com/cn/app/id6754086711)，免费下载，含 App 内购买' },
           { '选项': 'Mac', '获取方式': '同一个 App Store 条目，据页面标注需 macOS 26.0 及以上' },
-          { '选项': 'Apple Watch', '获取方式': '录音应用，需 watchOS 11.0 及以上；无需 iPhone 在身边即可独立录音，手表回到连接范围后将音频传输到 iPhone；2.0.5 版新增' },
+          { '选项': 'Apple Watch', '获取方式': '录音应用，需 watchOS 11.0 及以上；无需 iPhone 在身边即可独立录音，手表回到连接范围后将音频传输到 iPhone；2.0.6 版新增' },
           { '选项': '付费选项', '获取方式': '月付 $7.99、年付 $29.99 或终身 $59.99（美国商店）' },
           { '选项': '官网', '获取方式': '[lyonesse.app](https://lyonesse.app)' },
           { '选项': '隐私政策', '获取方式': '[lyonesse.app/privacy](https://lyonesse.app/privacy.html)' },
           { '选项': '服务条款', '获取方式': '[lyonesse.app/terms](https://lyonesse.app/terms.html)' },
           { '选项': '源代码', '获取方式': '未公开' },
         ],
-        note: '本次评测版本：2.0.7，据 App Store 于 2026年10月23日发布；下载模型前应用大小为 68.9 MB。免费下载包含一次可使用全部功能的录音。价格取自美国区，各国/地区有所不同。PromptQuorum 未安装 Mac 和 Watch 版本。',
+        note: '本次评测版本：2.0.26，据 App Store 于 2026年12月19日发布；下载模型前应用大小为 78.2 MB。免费下载包含一次可使用全部功能的录音。价格取自美国区，2026年12月20日核对时未变化，各国/地区有所不同。PromptQuorum 未安装 Mac 和 Watch 版本。',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2502,9 +2544,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '项目': '操作系统', '来源说明': 'iOS、iPadOS、macOS 和 visionOS 26.0 及以上；Watch 录音应用需 watchOS 11.0（App Store）' },
           { '项目': '推荐硬件', '来源说明': 'iPhone 15 Pro 或更新机型、搭载 M 系列芯片的 iPad、搭载 Apple 芯片的 Mac（开发者官网）' },
-          { '项目': 'AI 引擎', '来源说明': '转录：在支持该语言时使用 Apple SpeechAnalyzer，否则使用 NVIDIA Parakeet TDT 0.6B v3，这是 Hugging Face 上的开放模型，通过 FluidAudio 以 CoreML 方式运行。说话人标签：FluidAudio 的开放说话人分离模型。摘要和对话：设备支持时使用 Apple Intelligence，否则使用在 MLX 上运行的开放 Qwen3 模型（0.6B、1.7B 或 4B，4 位量化，来自 Hugging Face 上的 mlx-community 仓库）。图像理解：以同样方式运行 Qwen2-VL 2B（开发者）' },
-          { '项目': 'Apple Intelligence', '来源说明': '按开发者的说法并非必需：没有它时，摘要和对话使用可下载的本地模型；2025年10月28日最后更新的服务条款仍然写的是相反的内容' },
-          { '项目': '模型下载', '来源说明': '需要联网下载一次，在“设置”中启动；开发者称 Parakeet 模型约 485 MB，说话人标签模型约 18 MB' },
+          { '项目': 'AI 引擎', '来源说明': '转录：自 2.0.18 或 2.0.19 版起（开发者的文章与版本说明不一致），对其覆盖的 25 种欧洲语言默认使用 NVIDIA Parakeet Ultra；包括中文、日语和韩语在内的其他语言使用 Apple 语音识别，它也作为后备。说话人标签：FluidAudio 的开放说话人分离模型。摘要和对话：设备支持时使用 Apple Intelligence，否则使用在 MLX 上运行的开放 Qwen3 模型（0.6B、1.7B 或 4B，4 位量化，来自 Hugging Face 上的 mlx-community 仓库）。图像理解：以同样方式运行 Qwen2-VL 2B（开发者）' },
+          { '项目': 'Apple Intelligence', '来源说明': '并非必需：没有它时，摘要和对话使用可下载的本地模型（开发者；2026年10月26日的服务条款也如此说明）' },
+          { '项目': '模型下载', '来源说明': '只需下载一次，在后台进行；开发者称语音模型约 470 MB，说话人标签模型约 18 MB。下载完成前使用 Apple 的识别' },
           { '项目': '内存', '来源说明': '各处均未给出内存（RAM）要求' },
         ],
         note: '能否安装以 App Store 条目为准；开发者官网没有列出操作系统版本。',
@@ -2541,21 +2583,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**以下各项均来自 App Store 描述、版本历史或开发者官网，均未经独立测试。**',
         ],
         items: [
-          '**在 Apple Watch 上录音。**Watch 应用可独立录音，因此录音时 iPhone 不必在身边。手表回到连接范围后，音频文件会传输到 iPhone，由 iPhone 完成转录和摘要（开发者；2.0.5 版；PromptQuorum 未测试 Watch 应用）。',
-          '**转录。**实时转录并标注说话人，支持 15 种语言；2.0.4 版新增实时翻译字幕、自定义词汇和纯净逐字视图。',
+          '**在 Apple Watch 上录音。**Watch 应用可独立录音，因此录音时 iPhone 不必在身边。手表回到连接范围后，音频文件会传输到 iPhone，由 iPhone 完成转录和摘要（开发者；2.0.6 版；PromptQuorum 未测试 Watch 应用）。',
+          '**转录。**实时转录并标注说话人，支持 15 种语言；2.0.5 版说明列出了实时翻译字幕、自定义词汇和纯净逐字视图。开发者称实时字幕约需 7 秒才开始显示。',
           '**摘要与任务。**AI 摘要、要点和决定，外加可提取任务、负责人和截止日期的 Action Center。',
-          '**Ask Lyonesse 与文档对话。**可跨笔记、转录文本、PDF、Word、Excel、PowerPoint 和图片提问，附带引用和端侧 OCR；Projects 可把录音和文档归类到一起。',
+          '**Ask Lyonesse 与文档对话。**可跨笔记、转录文本、PDF、Word、Excel、PowerPoint 和图片提问，附带引用和端侧 OCR；文件夹（原 Projects）可把录音和文档归类到一起。',
           '**会议助手。**关联日历、实时字幕、被点名提醒、AI 起草的会议纪要，以及发送到 Apple“提醒事项”的待办事项；在 Mac 上可录制麦克风和系统音频，因此无需机器人加入通话。',
-          '**Apple 生态。**小组件、Siri 和快捷指令支持（2.0.1 版），以及 iCloud 同步，开发者称该同步默认开启。',
+          '**Apple 生态。**小组件、Siri 和快捷指令支持（2.0.1 版），以及默认开启、可以关闭的 iCloud 同步。',
+          '**计划与恢复。**2.0.16 至 2.0.18 版新增“今天”页面、带提醒的快速添加、邮件摘要草稿、按文件夹自动清理、不记录模式、同意记录，以及应用在保存前关闭时恢复录音（版本说明）。',
         ],
-        note: '2.0.6 版把应用重新整理为“笔记”“任务”“文件夹”三个标签页外加搜索，会议现在归入“笔记”。',
+        note: '开发者在下文预告的子文件夹、按文件夹设置的笔记格式和单次指令，已在 2.0.9 版推出。',
       },
       makerMeasurements: {
         id: 'maker-measurements',
         title: '开发者自己的测量',
         content: [
-          '**Lyonesse 在首页链接了两篇测量文章；两篇都由开发者自己完成，PromptQuorum 均未复现。**',
-          '在 2026年7月15日发布的语音基准测试中，开发者在一台 Apple M2 Pro 上用英语 LibriSpeech 语料比较了八个引擎。它报告的干净语音和较嘈杂语音词错误率分别为：Apple SpeechAnalyzer 为 2.12% 和 4.56%，Parakeet TDT v3 为 2.51% 和 4.28%。文章还称 1.8.9 版移除了 Whisper，且自动模式在语言受支持时优先使用 Apple SpeechAnalyzer。文章自己说明，测试只涵盖英语、朗读的有声书语音（而非会议）以及一台机器。',
+          '**开发者发布了测量文章；本文使用的三篇均出自开发者，PromptQuorum 一篇也未复现。**',
+          '在 2026年7月15日发布的语音基准测试中，开发者在一台 Apple M2 Pro 上用英语 LibriSpeech 语料比较了八个引擎。它报告的干净语音和较嘈杂语音词错误率分别为：Apple SpeechAnalyzer 为 2.12% 和 4.56%，Parakeet TDT v3 为 2.51% 和 4.28%。文章还称 1.8.9 版移除了 Whisper。文章自己说明，测试只涵盖英语、朗读的有声书语音（而非会议）以及一台机器。',
+          '开发者 2026年11月20日发布的[真实会议测试文章](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html)在一台 M2 Pro 上用六段英语会议录音（共 3.5 小时）比较了两个引擎：Parakeet Ultra 的词错误率为 17.1%，Apple 引擎为 20.9%。结果只适用于英语，不代表中文。',
           '在上传量测量中，开发者在一台 Mac 上播放一段 10 分钟的会议片段，并按进程记录网络字节数。它报告称，Lyonesse 2.0.4 在录音期间发送了 0.02 MB，而 Notion AI Meeting Notes 7.39.0 为 115.7 MB。文章自称这是厂商自测：一个网络、一天、五个计划测试的应用中只测了两个，只统计字节数，也不是安全审计；同时说明 Lyonesse 还一次性下载了约 18 MB 的说话人检测模型，并通过 iCloud 同步了约 0.4 MB 的笔记文本。',
         ],
       },
@@ -2563,8 +2607,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '数据流向与隐私',
         content: [
-          '**隐私政策（最后更新于 2026年10月9日）称，音频录音绝不会离开设备，转录、摘要和文档分析都在设备上运行，不会把数据发送到外部服务器进行处理。**无需账号；政策声明 Lyonesse 不收集录音、转录文本、文档、姓名、邮箱、位置或联系人。据开发者称，政策中“未集成任何第三方分析”这一句已经过时，他正在更正。',
-          '部分数据确实会流出。开发者称，应用会把匿名的使用事件发送到 Mixpanel，RevenueCat 负责处理订阅，从不接触音频、转录文本或笔记。政策描述了匿名的使用统计（应用打开次数、功能使用情况、设备类型、系统和应用版本）以及崩溃报告；App Store 隐私标签则把设备 ID、产品交互和崩溃数据列为“已收集但未与你关联”。转录文本和摘要通过 iCloud 在你自己的设备之间同步，开发者称该同步默认开启，设备备份也包含应用数据。开发者称自己不运行同步服务器，也看不到 iCloud 数据。Apple Intelligence、App Store、iCloud 和备份适用 Apple 自己的政策。',
+          '**隐私政策（最后更新于 2026年11月10日）称处理在设备本机完成，只有当你为没有本机模型的语言开启“Allow Apple servers”时，音频才会离开设备。**该设置默认关闭；开启后由 Apple 的语音服务按 Apple 政策处理。无需账号。',
+          '部分数据确实会流出。政策称，使用事件（打开应用、功能使用、录音完成及时长、错误、设备类型、系统、语言和应用版本）和崩溃报告会以随机标识符发送到 Mixpanel 的欧盟服务器，从不包含内容；Mixpanel 根据 IP 地址推断国家和城市。RevenueCat 核验购买，模型从 Hugging Face 下载。App Store 隐私标签把设备 ID、产品交互和崩溃数据列为已收集但未与你关联。转录文本和摘要默认通过 iCloud 同步（音频不同步），可以关闭；开发者称自己看不到这些数据。政策声明没有广告，也不做跨应用跟踪。',
         ],
         callouts: [
           {
@@ -2596,10 +2640,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '我们未能核实的内容',
         items: [
           '**实际准确度。**PromptQuorum 没有录制或转录任何内容，因此不评价转录质量、说话人标签的准确度、摘要质量，以及全部 15 种语言的覆盖情况。',
-          '**同步默认设置。**开发者确认 iCloud 同步默认开启，与隐私政策一致；App Store 描述称其默认关闭，这是错误的，他计划在下一个版本中修正。PromptQuorum 未核对该设置。',
-          '**“没有任何内容离开你的设备。”**官网称不会上传任何内容，而开发者称应用会把匿名的使用事件发送到 Mixpanel，政策中关于第三方分析的那一句正在更正。PromptQuorum 未检查网络流量。',
-          '**硬件要求。**2025年10月28日最后更新的服务条款仍写明该应用需要支持 Apple Intelligence 的硬件；开发者称这已经过时，没有它时会由可下载的本地模型接替。',
-          '**过往记录。**核对时 App Store 上只有寥寥几条评分，且该应用在 2026年9月3日之前一直叫 Inscribe。',
+          '**录音可靠性。**版本说明记载了对应用关闭时录音丢失或被拆分问题的修复。PromptQuorum 未测试长时间或中断的录音。',
+          '**“没有任何内容离开你的设备。”**使用数据和崩溃数据会离开设备，可选的 Apple 服务器设置会发送音频；服务条款仍称录音绝不离开设备。PromptQuorum 未检查网络流量。',
+          '**硬件。**条款称模型在 iPhone 15 Pro 或更新机型、M 系列 iPad 或 Apple 芯片 Mac 上效果最好；未核对旧设备上的速度。',
+          '**过往记录。**2026年12月20日美国区 App Store 有 7 条评分，平均 3.6，且该应用在 2026年9月3日之前一直叫 Inscribe。',
           '**受监管场景。**未评估其是否适用于医疗、法律或其他受监管的录音场景。',
         ],
       },
@@ -2609,7 +2653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '竞品与替代方案',
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
-          { '应用': '[Whisper Notes](/zh/power-local-llm/whisper-notes-review)', '平台': 'iPhone、iPad、Mac', '价格 / 许可证': '一次性买断 / 闭源', '主要区别': '离线转录并标注说话人，但没有会议助手或文档对话；文字在停止录音后才出现' },
+          { '应用': '[Whisper Notes](/zh/power-local-llm/whisper-notes-review)', '平台': 'iPhone、iPad、Mac', '价格 / 许可证': '一次性买断 / 闭源', '主要区别': '离线转录并标注说话人，25 种欧洲语言可实时显示文字；一次性买断而非订阅' },
           { '应用': '[MacWhisper](/zh/power-local-llm/macwhisper-review)', '平台': 'macOS', '价格 / 许可证': '免费增值 / 专有', '主要区别': '一次性买断的 Mac 应用，用于本地 Whisper 和 Parakeet 转录；没有 iPhone 版本' },
           { '应用': '[Meetily](/zh/power-local-llm/meetily-review)', '平台': 'macOS、Windows', '价格 / 许可证': '免费增值 / MIT', '主要区别': '开源会议笔记，本地转录并用 Ollama 生成摘要；也可在 Windows 上运行' },
         ],
@@ -2625,7 +2669,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Lyonesse 在美国以外的价格是多少？',
-            a: '在 2026年10月26日核对的各地区 App Store 中，月付 / 年付 / 终身 Unlimited 的价格在德国、西班牙和法国为 €8.99 / €34.99 / €69.99，日本为 ¥1,300 / ¥5,000 / ¥10,000（日元），韩国为 ₩12,000 / ₩49,000 / ₩99,000，巴西为 R$49.90 / R$199.90 / R$399.90。',
+            a: '在 2026年12月20日核对的各地区 App Store 中，月付 / 年付 / 终身 Unlimited 的价格在德国、西班牙和法国为 €8.99 / €34.99 / €69.99，日本为 ¥1,300 / ¥5,000 / ¥10,000（日元），韩国为 ₩12,000 / ₩49,000 / ₩99,000，巴西为 R$49.90 / R$199.90 / R$399.90，中国为 ¥58 / ¥198 / ¥398（人民币），沙特为 34.99 / 129.99 / 249.99 SAR。',
+          },
+          {
+            q: '能转录中文、日语或韩语吗？',
+            a: '开发者称可以，但使用的是 Apple 语音识别，而不是较新的 Parakeet 模型；开发者公布的英语准确率数据不适用于这些语言。',
           },
           {
             q: '录制会议需要获得许可吗？',
@@ -2637,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '有 Windows 或 Android 版本吗？',
-            a: '没有列出：App Store 条目只涵盖苹果平台，开发者官网也没有提及其他平台。',
+            a: '没有列出。开发者另外提供一个免费的[网页转录工具](https://transcribeoffline.app)，在浏览器中运行 Whisper；它并不是 Lyonesse 应用。',
           },
         ],
       },
@@ -2645,17 +2693,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'Lyonesse 覆盖面广、更新活跃，可在 iPhone 或 Mac 上获得转录文本、会议笔记和文档对话，其 Apple Watch 应用可独立录音，之后由 iPhone 完成转录。它提供一次免费录音供试用，并在订阅之外提供终身买断选项。另一方面，它闭源、出自一位独立开发者、需要 26 系列操作系统，其隐私和速度方面的说法依赖开发者自己的测量，而且服务条款、隐私政策和 App Store 文字中仍有过时的表述，开发者称正在更正。它适合使用较新 Apple 硬件、想要无需账号的笔记并能先试用免费录音的用户；录制敏感或受监管内容的用户，在依赖它之前应自行阅读隐私政策并确认同步设置。',
+          'Lyonesse 覆盖面广、更新活跃，可在 iPhone 或 Mac 上获得转录文本、会议笔记和文档对话，其 Apple Watch 应用可独立录音，之后由 iPhone 完成转录。它提供一次免费录音供试用，并在订阅之外提供终身买断选项。另一方面，它闭源、出自一位独立开发者、需要 26 系列操作系统，其隐私和速度方面的说法依赖开发者自己的测量。它适合使用较新 Apple 硬件、想要无需账号的笔记并能先试用免费录音的用户；录制敏感或受监管内容的用户，在依赖它之前应阅读隐私政策并核对同步和 Apple 服务器设置。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store 上的 Lyonesse](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — 描述、版本历史、运行要求、隐私标签及各地区 App 内购买价格，核对于 2026年10月26日。',
-          '[Lyonesse 官网](https://lyonesse.app) — 功能列表、定价说明和对比表，核对于 2026年10月26日。',
-          '[Lyonesse 隐私政策](https://lyonesse.app/privacy.html) — 数据收集与同步，最后更新于 2026年10月9日。',
-          '[Lyonesse 服务条款](https://lyonesse.app/terms.html) — 订阅、退款和录音同意，最后更新于 2025年10月28日。',
-          '[语音基准测试文章](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html)和[上传量测量文章](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — 开发者自己的测量。',
+          '[App Store 上的 Lyonesse](https://apps.apple.com/cn/app/id6754086711) — 描述、版本历史、运行要求、隐私标签及各地区 App 内购买价格，核对于 2026年12月20日。',
+          '[Lyonesse 官网](https://lyonesse.app) — 功能列表、定价说明和对比表，核对于 2026年12月20日。',
+          '[Lyonesse 隐私政策](https://lyonesse.app/privacy.html) — 数据收集与同步，最后更新于 2026年11月10日。',
+          '[Lyonesse 服务条款](https://lyonesse.app/terms.html) — 订阅、退款和录音同意，最后更新于 2026年10月26日。',
+          '[语音基准测试文章](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html)、[真实会议测试文章](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html)和[上传量测量文章](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — 开发者自己的测量。',
           '开发者致 PromptQuorum 的邮件，2026年10月26日 — 对语言、模型、Watch 录音应用、同步、分析工具和运行要求的更正，以及开发者说明；未经独立验证。',
         ],
       },
@@ -2678,14 +2726,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-10-26',
-    next_refresh_due: '2027-04-26',
+    dateModified: '2026-12-20',
+    next_refresh_due: '2027-06-20',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/lyonesse-review-hero-ko.webp',
     title: 'Lyonesse 리뷰: iPhone·Mac용 오프라인 AI 받아쓰기와 회의 노트',
     seoTitle: 'Lyonesse 리뷰: iPhone·Mac 오프라인 AI 받아쓰기',
     intro:
-      'Lyonesse는 녹음을 텍스트로 옮기고, 회의를 요약하고, 노트와 문서에 대한 질문에 답하는 iPhone·iPad·Mac 앱으로, 이 모든 작업이 계정 없이 기기에서 실행된다고 밝히고 있습니다. 다운로드는 무료이며 녹음 1건이 포함되어 있고, 이후에는 구독 또는 1회 평생 구매로 판매합니다. 이 리뷰는 2026년 10월 26일에 확인한 App Store 페이지와 개발자의 [웹사이트](https://lyonesse.app), 개인정보 처리방침, 이용 약관, 측정 게시물 2건을 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
+      'Lyonesse는 녹음을 텍스트로 옮기고, 회의를 요약하고, 노트와 문서에 대한 질문에 답하는 iPhone·iPad·Mac 앱으로, 이 모든 작업이 계정 없이 기기에서 실행된다고 밝히고 있습니다. 다운로드는 무료이며 녹음 1건이 포함되어 있고, 이후에는 구독 또는 1회 평생 구매로 판매합니다. 이 리뷰는 2026년 12월 20일에 확인한 App Store 페이지와 개발자의 [웹사이트](https://lyonesse.app), 개인정보 처리방침, 이용 약관, 측정 게시물 2건을 바탕으로 하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
     metaDescription:
       'Lyonesse 리뷰: 오프라인 AI 받아쓰기, 회의 노트, 문서 채팅을 제공하는 iPhone·iPad·Mac 앱입니다. 첫 녹음 무료, 평생 구매 옵션이 있으며 직접 테스트하지는 않았습니다.',
     twitterDescription:
@@ -2708,20 +2756,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['Apple Speech', 'NVIDIA Parakeet', 'Apple Intelligence', 'Qwen3', 'Qwen2-VL', 'FluidAudio'],
     current_hardware_mentioned: ['iPhone', 'iPad', 'Mac', 'Apple Watch', 'iPhone 15 Pro'],
     leadAnswerBlock:
-      '**Lyonesse(버전 2.0.7, 2026년 10월 23일 업데이트)는 오프라인 받아쓰기, 회의 노트, 내 문서와의 채팅을 제공하는 iPhone·iPad·Mac 앱이며, Apple Watch 앱은 iPhone이 근처에 없어도 단독으로 녹음합니다.** 개발자는 오디오, 대화 내용, 문서가 기기에서 처리되며 계정이 필요 없다고 밝힙니다. 워치에서 한 녹음은 워치가 다시 연결 범위에 들어오면 iPhone으로 전송되고, 받아쓰기와 요약은 iPhone이 수행합니다. 이 글의 모든 내용은 App Store 페이지, 개발자의 자체 페이지 또는 이 페이지에 대한 개발자의 검토에 근거합니다.',
+      '**Lyonesse(버전 2.0.26, 2026년 12월 19일 업데이트)는 iPhone·iPad·Mac·Apple Watch용 오프라인 AI 받아쓰기·회의 노트 앱입니다.** 개발자는 녹음과 문서가 기기에서 처리되며 계정이 필요 없다고 밝힙니다.',
     quickAnswerTop: {
       ko: {
         question: 'Lyonesse는 정말 iPhone과 Mac에서 오프라인으로 작동합니까?',
         answer:
-          '개발자에 따르면 그렇습니다. 음성 모델과 AI 모델을 한 번 내려받은 뒤에는 녹음, 받아쓰기, 요약, 질문이 비행기 모드에서도 작동합니다. 개인정보 처리방침은 오디오가 기기를 떠나지 않는다고 덧붙이며, 익명 처리된 사용 데이터와 충돌 데이터는 수집됩니다.',
+          '개발자에 따르면 그렇습니다. 음성 모델과 AI 모델을 내려받은 뒤에는 녹음, 받아쓰기, 요약, 질문이 비행기 모드에서도 작동합니다. 예외는 기본으로 꺼져 있는 선택 설정으로, 기기 내 모델이 없는 언어를 Apple 서버가 받아쓰게 합니다.',
         bullets: [
           'Apple Watch에서 iPhone이 범위 밖에 있어도 단독으로 녹음하며, 오디오 파일은 나중에 iPhone으로 전송되고 받아쓰기와 요약은 iPhone이 수행합니다.',
-          'Apple Speech 또는 NVIDIA Parakeet을 사용해 15개 언어로 화자 구분과 함께 실시간 받아쓰기를 제공합니다.',
+          '15개 언어의 화자 구분 실시간 받아쓰기를 제공합니다. 유럽 언어는 기본으로 NVIDIA Parakeet, 한국어 등 그 밖의 언어는 Apple 음성 인식을 사용합니다(개발자).',
           '요약, 핵심 포인트, 작업·담당자·기한을 정리하는 Action Center를 제공합니다.',
           'Ask Lyonesse는 노트, 대화 내용, PDF, 이미지 전반에 걸친 질문에 출처 표시와 함께 답합니다.',
           'Mac에서는 마이크와 시스템 오디오를 녹음하므로 회의 봇이 통화에 참여하지 않습니다.',
         ],
-        updatedDate: '2026-10-26',
+        updatedDate: '2026-12-20',
       },
     },
     toc: [
@@ -2760,7 +2808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Apple Watch: 단독으로 녹음하므로 iPhone이 근처에 있을 필요가 없으며, 워치가 다시 연결 범위에 들어오면 오디오가 iPhone으로 전송되어 받아쓰기와 요약이 이루어집니다(개발자).',
-          '유지 관리: 8월 27일 이후 여덟 차례 릴리스된 끝에 버전 2.0.7이 2026년 10월 23일에 출시되었으므로, 업데이트 중단 경고는 해당하지 않습니다.',
+          '유지 관리: 버전 2.0.26이 2026년 12월 19일에 출시되었고 업데이트가 잦으므로 업데이트 중단 경고는 해당하지 않습니다.',
           '비용: 녹음 1건은 무료이며, 이후에는 월간 또는 연간 구독이나 1회 평생 구매로 이용합니다.',
           '요구 사항: iOS, iPadOS 또는 macOS 26.0 이상이며, 온디바이스 AI는 최신 Apple 기기에서 가장 잘 작동합니다.',
           '개발자: 독립 개발자 1인이 만들며 공개된 소스 코드는 없습니다. App Store 판매자는 [Castmates](/ko/power-local-llm/castmates-review)도 판매합니다.',
@@ -2778,8 +2826,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-lyonesse',
         title: 'Lyonesse란?',
         content: [
-          '**Lyonesse는 오디오를 녹음하거나 가져와 받아쓰기와 요약을 하고, 노트·PDF·Office 파일·사진에 대해 질문할 수 있게 해 주는 Apple 플랫폼 앱이며, 이 모든 작업이 기기에서 실행된다고 설명됩니다.** App Store에는 판매자 Josip Markovic(저작권 표기 "Markovic Software, obrt za usluge")의 "Lyonesse: AI Transcript & Chat"으로 생산성 카테고리에 등록되어 있으며, 웹사이트, 개인정보 처리방침, 이용 약관에는 개인이나 회사 이름이 나오지 않습니다. 이 앱은 2025년 10월 31일에 처음 등록되었고, 2026년 9월 3일의 버전 2.0.1에서 이름이 Inscribe에서 Lyonesse로 바뀌었습니다.',
-          'App Store의 앱 이름은 국가별 스토어마다 달라서 독일에서는 "Lyonesse: KI Transkript & Chat", 일본에서는 "Lyonesse: AI文字起こし・チャット"로 표시되지만 모두 같은 앱입니다.',
+          '**Lyonesse는 오디오를 녹음하거나 가져와 받아쓰기와 요약을 하고, 노트·PDF·Office 파일·사진에 대해 질문할 수 있게 해 주는 Apple 플랫폼 앱이며, 이 모든 작업이 기기에서 실행된다고 설명됩니다.** App Store에는 판매자 Josip Markovic(저작권 표기 "Markovic Software, obrt za usluge")의 "오프라인 받아쓰기·AI 노트: Lyonesse"라는 이름으로 생산성 카테고리에 등록되어 있으며, 웹사이트, 개인정보 처리방침, 이용 약관에는 개인이나 회사 이름이 나오지 않습니다. 이 앱은 2025년 10월 31일에 처음 등록되었고, 2026년 9월 3일의 버전 2.0.1에서 이름이 Inscribe에서 Lyonesse로 바뀌었습니다.',
+          'App Store의 앱 이름은 국가별 스토어마다 달라서 미국에서는 "Transcribe Offline: Lyonesse", 일본에서는 "オフライン文字起こし: Lyonesse"로 표시되지만 같은 앱입니다.',
         ],
       },
       getIt: {
@@ -2787,20 +2835,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         itemHeadings: true,
         title: '입수 방법',
         content: [
-          '**Lyonesse는 App Store에서 내려받는 iPhone·iPad·Mac 앱이며, Android, Windows, 웹 버전은 등록되어 있지 않습니다.**',
+          '**Lyonesse는 App Store에서 내려받는 iPhone·iPad·Mac 앱이며, 앱의 Android·Windows 버전은 등록되어 있지 않습니다.**',
         ],
         columns: ['옵션', '입수 방법'],
         rows: [
-          { '옵션': 'iPhone 및 iPad', '입수 방법': '[App Store의 Lyonesse](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711), 무료 다운로드, 앱 내 구입 있음' },
+          { '옵션': 'iPhone 및 iPad', '입수 방법': '[App Store의 Lyonesse](https://apps.apple.com/kr/app/id6754086711), 무료 다운로드, 앱 내 구입 있음' },
           { '옵션': 'Mac', '입수 방법': 'App Store 페이지 기준 같은 항목, macOS 26.0 이상' },
-          { '옵션': 'Apple Watch', '입수 방법': '레코더 앱, watchOS 11.0 이상. iPhone이 근처에 없어도 단독으로 녹음하고 다시 연결 범위에 들어오면 오디오를 iPhone으로 전송함. 버전 2.0.5에서 추가' },
+          { '옵션': 'Apple Watch', '입수 방법': '레코더 앱, watchOS 11.0 이상. iPhone이 근처에 없어도 단독으로 녹음하고 다시 연결 범위에 들어오면 오디오를 iPhone으로 전송함. 버전 2.0.6에서 추가' },
           { '옵션': '유료 옵션', '입수 방법': '월 ₩12,000, 연 ₩49,000, 평생 ₩99,000(한국 스토어)' },
           { '옵션': '웹사이트', '입수 방법': '[lyonesse.app](https://lyonesse.app)' },
           { '옵션': '개인정보 처리방침', '입수 방법': '[lyonesse.app/privacy](https://lyonesse.app/privacy.html)' },
           { '옵션': '이용 약관', '입수 방법': '[lyonesse.app/terms](https://lyonesse.app/terms.html)' },
           { '옵션': '소스 코드', '입수 방법': '공개되지 않음' },
         ],
-        note: '리뷰 대상 버전: App Store 기준 2026년 10월 23일에 출시된 2.0.7이며, 앱 크기는 모델 다운로드 전 68.9 MB입니다. 무료 다운로드에는 모든 기능을 쓸 수 있는 녹음 1건이 포함됩니다. 가격은 한국 스토어 기준이며 국가마다 다릅니다(미국 스토어는 월 $7.99, 연 $29.99, 평생 $59.99). PromptQuorum은 Mac 및 Watch 버전을 설치하지 않았습니다.',
+        note: '리뷰 대상 버전: App Store 기준 2026년 12월 19일에 출시된 2.0.26이며, 앱 크기는 모델 다운로드 전 78.2 MB입니다. 무료 다운로드에는 모든 기능을 쓸 수 있는 녹음 1건이 포함됩니다. 가격은 한국 스토어 기준이고 2026년 12월 20일 확인 시 변동이 없었으며 국가마다 다릅니다(미국 스토어는 월 $7.99, 연 $29.99, 평생 $59.99). PromptQuorum은 Mac 및 Watch 버전을 설치하지 않았습니다.',
       },
       atAGlance: {
         id: 'at-a-glance',
@@ -2831,9 +2879,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { '항목': '운영체제', '출처의 설명': 'iOS, iPadOS, macOS, visionOS 26.0 이상 / Watch 레코더는 watchOS 11.0(App Store)' },
           { '항목': '권장 하드웨어', '출처의 설명': 'iPhone 15 Pro 이상, M 시리즈 칩 탑재 iPad, Apple silicon Mac(개발자 사이트)' },
-          { '항목': 'AI 엔진', '출처의 설명': '받아쓰기: 언어가 지원되면 Apple SpeechAnalyzer, 그렇지 않으면 Hugging Face의 오픈 모델인 NVIDIA Parakeet TDT 0.6B v3를 FluidAudio를 통해 CoreML로 실행. 화자 구분: FluidAudio의 오픈 화자 구분 모델. 요약과 채팅: 기기가 지원하면 Apple Intelligence, 그렇지 않으면 Hugging Face의 mlx-community 저장소에서 받는 오픈 Qwen3 모델(0.6B, 1.7B 또는 4B, 4비트)을 MLX로 실행. 이미지 이해: 같은 방식으로 Qwen2-VL 2B 실행(개발자)' },
-          { '항목': 'Apple Intelligence', '출처의 설명': '개발자에 따르면 필수가 아님: 없으면 요약과 채팅에 내려받는 로컬 모델을 사용함. 2025년 10월 28일에 마지막으로 업데이트된 약관에는 아직 다르게 적혀 있음' },
-          { '항목': '모델 다운로드', '출처의 설명': '네트워크를 통해 1회 필요하며 설정에서 시작함. 개발자는 Parakeet 모델을 약 485 MB, 화자 구분 모델을 약 18 MB로 표기함' },
+          { '항목': 'AI 엔진', '출처의 설명': '받아쓰기: 버전 2.0.18 또는 2.0.19부터(개발자의 글과 릴리스 노트가 다름) 지원하는 유럽 언어 25개에는 NVIDIA Parakeet Ultra가 기본입니다. 한국어, 일본어, 중국어를 포함한 그 밖의 언어는 Apple 음성 인식을 사용하며 이는 대체 수단이기도 합니다. 화자 구분: FluidAudio의 오픈 화자 구분 모델. 요약과 채팅: 기기가 지원하면 Apple Intelligence, 그렇지 않으면 Hugging Face의 mlx-community 저장소에서 받는 오픈 Qwen3 모델(0.6B, 1.7B 또는 4B, 4비트)을 MLX로 실행. 이미지 이해: 같은 방식으로 Qwen2-VL 2B 실행(개발자)' },
+          { '항목': 'Apple Intelligence', '출처의 설명': '필수가 아님: 없으면 요약과 채팅에 내려받는 로컬 모델을 사용함(개발자. 2026년 10월 26일 업데이트된 약관도 같은 내용)' },
+          { '항목': '모델 다운로드', '출처의 설명': '1회 필요하며 백그라운드에서 내려받음. 개발자는 음성 모델을 약 470 MB, 화자 구분 모델을 약 18 MB로 표기함. 완료 전에는 Apple 인식을 사용' },
           { '항목': '메모리', '출처의 설명': 'RAM 수치는 어디에도 명시되어 있지 않음' },
         ],
         note: '앱 설치 가능 여부를 결정하는 것은 App Store 항목이며, 개발자 사이트에는 운영체제 버전이 표기되어 있지 않습니다.',
@@ -2870,21 +2918,23 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**아래 항목은 모두 App Store 설명, 버전 기록 또는 개발자 웹사이트에 근거하며, 독립적으로 테스트한 것은 없습니다.**',
         ],
         items: [
-          '**Apple Watch 녹음.** Watch 앱은 단독으로 녹음하므로 녹음하는 동안 iPhone이 근처에 있을 필요가 없습니다. 워치가 다시 연결 범위에 들어오면 오디오 파일이 iPhone으로 전송되고, iPhone이 받아쓰기와 요약을 수행합니다(개발자, 버전 2.0.5. PromptQuorum은 Watch 앱을 테스트하지 않았습니다).',
-          '**받아쓰기.** 15개 언어로 화자 구분과 함께 실시간 받아쓰기를 제공하며, 버전 2.0.4에서 실시간 번역 자막, 사용자 지정 어휘, 깔끔한 원문 보기가 추가되었습니다.',
+          '**Apple Watch 녹음.** Watch 앱은 단독으로 녹음하므로 녹음하는 동안 iPhone이 근처에 있을 필요가 없습니다. 워치가 다시 연결 범위에 들어오면 오디오 파일이 iPhone으로 전송되고, iPhone이 받아쓰기와 요약을 수행합니다(개발자, 버전 2.0.6. PromptQuorum은 Watch 앱을 테스트하지 않았습니다).',
+          '**받아쓰기.** 15개 언어로 화자 구분과 함께 실시간 받아쓰기를 제공하며, 버전 2.0.5 릴리스 노트에는 실시간 번역 자막, 사용자 지정 어휘, 깔끔한 원문 보기가 나와 있습니다. 개발자에 따르면 실시간 자막은 시작까지 약 7초가 걸립니다.',
           '**요약과 작업.** AI 요약, 핵심 포인트, 결정 사항과 함께 작업, 담당자, 기한을 추출하는 Action Center를 제공합니다.',
-          '**Ask Lyonesse와 문서 채팅.** 노트, 대화 내용, PDF, Word, Excel, PowerPoint, 이미지 전반에 걸친 질문에 출처 표시와 온디바이스 OCR로 답하며, Projects로 녹음과 문서를 묶을 수 있습니다.',
+          '**Ask Lyonesse와 문서 채팅.** 노트, 대화 내용, PDF, Word, Excel, PowerPoint, 이미지 전반에 걸친 질문에 출처 표시와 온디바이스 OCR로 답하며, 폴더(이전 이름 Projects)로 녹음과 문서를 묶을 수 있습니다.',
           '**회의 어시스턴트.** 캘린더 연동, 실시간 자막, 이름 언급 알림, AI가 작성한 회의록, Apple 미리 알림으로 보내는 실행 항목을 제공합니다. Mac에서는 마이크와 시스템 오디오를 녹음하므로 봇이 통화에 참여하지 않습니다.',
-          '**Apple 생태계.** 위젯, Siri 및 단축어 지원(버전 2.0.1)과 iCloud 동기화를 제공하며, 개발자에 따르면 iCloud 동기화는 기본으로 켜져 있습니다.',
+          '**Apple 생태계.** 위젯, Siri 및 단축어 지원(버전 2.0.1)과 기본으로 켜져 있고 끌 수 있는 iCloud 동기화를 제공합니다.',
+          '**일정 관리와 복구.** 버전 2.0.16~2.0.18에서 오늘 화면, 알림이 있는 빠른 추가, 요약 이메일 초안, 폴더별 자동 삭제, 기록 제외 모드, 동의 기록, 저장 전에 앱이 종료된 녹음의 복구가 추가되었습니다(릴리스 노트).',
         ],
-        note: '버전 2.0.6에서 앱이 노트, 작업, 폴더 탭과 검색으로 재구성되었으며, 회의는 이제 노트 안에 포함됩니다.',
+        note: '개발자가 아래에서 예고한 하위 폴더, 폴더별 노트 형식, 일회성 지시는 버전 2.0.9에서 추가되었습니다.',
       },
       makerMeasurements: {
         id: 'maker-measurements',
         title: '개발자 자체 측정 결과',
         content: [
-          '**Lyonesse는 홈페이지에서 측정 게시물 2건을 링크하고 있으며, 두 건 모두 개발자가 직접 수행한 것이고 PromptQuorum은 재현하지 않았습니다.**',
-          '2026년 7월 15일에 게시된 음성 벤치마크에서 개발자는 Apple M2 Pro 한 대에서 영어 LibriSpeech 코퍼스로 엔진 8종을 비교했습니다. 깨끗한 음성과 잡음이 있는 음성에서의 단어 오류율은 Apple SpeechAnalyzer가 2.12%와 4.56%, Parakeet TDT v3가 2.51%와 4.28%라고 보고합니다. 또한 버전 1.8.9에서 Whisper를 제거했으며, 언어가 지원되는 경우 자동 모드가 Apple SpeechAnalyzer를 우선한다고 밝힙니다. 이 게시물은 영어만 다루고, 회의가 아닌 낭독 오디오북 음성이며, 기기 한 대에서 측정했다고 명시합니다.',
+          '**개발자는 측정 게시물을 공개합니다. 여기서 사용한 3건은 모두 개발자의 것이며 PromptQuorum은 하나도 재현하지 않았습니다.**',
+          '2026년 7월 15일에 게시된 음성 벤치마크에서 개발자는 Apple M2 Pro 한 대에서 영어 LibriSpeech 코퍼스로 엔진 8종을 비교했습니다. 깨끗한 음성과 잡음이 있는 음성에서의 단어 오류율은 Apple SpeechAnalyzer가 2.12%와 4.56%, Parakeet TDT v3가 2.51%와 4.28%라고 보고합니다. 또한 버전 1.8.9에서 Whisper를 제거했다고 밝힙니다. 이 게시물은 영어만 다루고, 회의가 아닌 낭독 오디오북 음성이며, 기기 한 대에서 측정했다고 명시합니다.',
+          '2026년 11월 20일의 [실제 회의 측정 게시물](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html)은 M2 Pro 한 대에서 영어 회의 녹음 6건(3.5시간)으로 두 엔진을 비교했으며, 단어 오류율은 Parakeet Ultra 17.1%, Apple 엔진 20.9%였습니다. 영어만 다룬 결과이며 한국어에는 적용되지 않습니다.',
           '업로드 측정에서 개발자는 Mac 한 대에서 10분짜리 회의 클립을 재생하고 프로세스별 네트워크 바이트를 기록했습니다. Lyonesse 2.0.4는 녹음 중 0.02 MB를 전송한 반면 Notion AI Meeting Notes 7.39.0은 115.7 MB를 전송했다고 보고합니다. 이 게시물은 스스로를 하루 동안 한 네트워크에서 계획된 앱 5개 중 2개만 대상으로 한, 바이트만 본 개발자 자체 테스트이며 보안 감사가 아니라고 밝히고, Lyonesse가 화자 감지 모델 약 18 MB를 한 번 내려받고 노트 텍스트 약 0.4 MB를 iCloud로 동기화했다고도 덧붙입니다.',
         ],
       },
@@ -2892,8 +2942,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '데이터 흐름과 개인정보',
         content: [
-          '**2026년 10월 9일에 마지막으로 업데이트된 개인정보 처리방침에 따르면 오디오 녹음은 기기를 떠나지 않으며, 받아쓰기, 요약, 문서 분석은 기기에서 실행되고 처리를 위해 외부 서버로 전송되는 데이터는 없습니다.** 계정이 필요 없으며, 처리방침은 Lyonesse가 녹음, 대화 내용, 문서, 이름, 이메일, 위치, 연락처를 수집하지 않는다고 명시합니다. 제3자 분석 도구를 연동하지 않는다는 문구는 개발자에 따르면 더 이상 맞지 않으며, 개발자가 이를 정정하고 있습니다.',
-          '이동하는 데이터도 있습니다. 개발자는 앱이 익명 사용 이벤트를 Mixpanel로 전송하며 RevenueCat이 구독을 처리하되 오디오, 대화 내용, 노트는 처리하지 않는다고 밝힙니다. 처리방침은 익명 처리된 사용 통계(앱 실행, 기능 사용, 기기 유형, 시스템 및 앱 버전)와 충돌 보고서를 설명하며, App Store 개인정보 레이블에는 기기 ID, 제품 상호작용, 충돌 데이터가 수집되며 사용자에게 연결되지 않는 항목으로 표시되어 있습니다. 대화 내용과 요약은 iCloud를 통해 사용자의 기기 간에 동기화되며 개발자에 따르면 이 동기화는 기본으로 켜져 있고, 기기 백업에는 앱 데이터가 포함됩니다. 개발자는 자체 동기화 서버를 운영하지 않으며 iCloud 데이터를 볼 수 없다고 밝힙니다. Apple Intelligence, App Store, iCloud, 백업에는 Apple의 자체 정책이 적용됩니다.',
+          '**2026년 11월 10일에 마지막으로 업데이트된 개인정보 처리방침에 따르면 처리는 기기에서 이루어지며, 기기 내 모델이 없는 언어에 "Allow Apple servers"를 켠 경우에만 오디오가 기기를 떠납니다.** 이 설정은 기본으로 꺼져 있고, 켜면 Apple의 음성 서비스가 Apple 정책에 따라 처리합니다. 계정은 필요 없습니다.',
+          '이동하는 데이터도 있습니다. 처리방침에 따르면 사용 이벤트(앱 실행, 기능 사용, 녹음 완료와 길이, 오류, 기기 유형, 시스템, 언어, 앱 버전)와 충돌 보고서는 임의 식별자를 붙여 EU 서버의 Mixpanel로 전송되며 콘텐츠는 포함되지 않습니다. Mixpanel은 IP 주소로 국가와 도시를 추정합니다. RevenueCat은 구매를 확인하고 모델은 Hugging Face에서 내려받습니다. App Store 개인정보 레이블에는 기기 ID, 제품 상호작용, 충돌 데이터가 수집되며 사용자에게 연결되지 않는 항목으로 표시됩니다. 대화 내용과 요약은 기본으로 iCloud 동기화되며(오디오는 제외) 끌 수 있고, 개발자는 이 데이터를 볼 수 없다고 밝힙니다. 처리방침은 광고나 앱 간 추적이 없다고 명시합니다.',
         ],
         callouts: [
           {
@@ -2925,10 +2975,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '확인하지 못한 사항',
         items: [
           '**실제 정확도.** PromptQuorum은 녹음이나 받아쓰기를 해 보지 않았으므로 대화 내용의 품질, 화자 구분의 정확도, 요약의 품질, 15개 언어 전체의 지원 수준은 평가하지 않았습니다.',
-          '**동기화 기본값.** 개발자는 개인정보 처리방침에 적힌 대로 iCloud 동기화가 기본으로 켜져 있음을 확인했으며, 꺼져 있다고 설명하는 App Store 설명은 잘못되었으므로 다음 릴리스에서 고칠 예정이라고 밝혔습니다. PromptQuorum은 이 설정을 확인하지 않았습니다.',
-          '**"기기 밖으로 나가는 것은 없습니다."** 사이트는 아무것도 업로드되지 않는다고 말하지만, 개발자는 앱이 익명 사용 이벤트를 Mixpanel로 전송한다고 밝히며 제3자 분석에 관한 처리방침 문구는 정정 중입니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다.',
-          '**하드웨어 요구 사항.** 2025년 10월 28일에 마지막으로 업데이트된 약관에는 앱이 Apple Intelligence를 지원하는 하드웨어를 필요로 한다고 아직 적혀 있습니다. 개발자는 이것이 오래된 내용이며 그 경우에는 내려받는 로컬 모델이 대신한다고 밝힙니다.',
-          '**실적.** 확인 시점에 App Store의 평점 수는 얼마 되지 않았으며, 앱은 2026년 9월 3일까지 Inscribe라는 이름이었습니다.',
+          '**녹음 안정성.** 릴리스 노트에는 앱이 종료될 때 녹음이 사라지거나 나뉘던 문제의 수정이 나와 있습니다. PromptQuorum은 긴 녹음이나 중단된 녹음을 테스트하지 않았습니다.',
+          '**"기기 밖으로 나가는 것은 없습니다."** 사용 데이터와 충돌 데이터는 기기를 벗어나며, 선택 사항인 Apple 서버 설정은 오디오를 전송합니다. 약관에는 여전히 녹음이 기기를 떠나지 않는다고 적혀 있습니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다.',
+          '**하드웨어.** 약관에 따르면 모델은 iPhone 15 Pro 이상, M 시리즈 iPad, Apple silicon Mac에서 가장 잘 작동합니다. 구형 기기의 속도는 확인하지 않았습니다.',
+          '**실적.** 2026년 12월 20일 미국 App Store 평점은 7건, 평균 3.6이며, 앱은 2026년 9월 3일까지 Inscribe라는 이름이었습니다.',
           '**규제 대상 용도.** 의료, 법률 등 규제 대상 녹음에 대한 적합성은 평가하지 않았습니다.',
         ],
       },
@@ -2938,7 +2988,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '경쟁 제품과 대안',
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이점'],
         rows: [
-          { '앱': '[Whisper Notes](/ko/power-local-llm/whisper-notes-review)', '플랫폼': 'iPhone, iPad, Mac', '가격 / 라이선스': '1회 구매 / 비공개 소스', '핵심 차이점': '화자 구분이 있는 오프라인 받아쓰기이지만 회의 어시스턴트와 문서 채팅은 없으며, 녹음을 멈춘 뒤에 텍스트가 나타납니다' },
+          { '앱': '[Whisper Notes](/ko/power-local-llm/whisper-notes-review)', '플랫폼': 'iPhone, iPad, Mac', '가격 / 라이선스': '1회 구매 / 비공개 소스', '핵심 차이점': '화자 구분이 있는 오프라인 받아쓰기이지만 유럽 언어 25개는 실시간으로 텍스트가 표시되고, 구독이 아닌 1회 구매입니다' },
           { '앱': '[MacWhisper](/ko/power-local-llm/macwhisper-review)', '플랫폼': 'macOS', '가격 / 라이선스': '프리미엄 / 독점', '핵심 차이점': '로컬 Whisper 및 Parakeet 받아쓰기를 위한 1회 구매형 Mac 앱이며, iPhone 버전은 없습니다' },
           { '앱': '[Meetily](/ko/power-local-llm/meetily-review)', '플랫폼': 'macOS, Windows', '가격 / 라이선스': '프리미엄 / MIT', '핵심 차이점': '로컬 받아쓰기와 Ollama 요약을 쓰는 오픈소스 회의 노트이며, Windows에서도 실행됩니다' },
         ],
@@ -2954,7 +3004,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '미국 외 지역에서 Lyonesse 가격은 얼마입니까?',
-            a: '2026년 10월 26일에 확인한 App Store 스토어별 월간 / 연간 / 평생(Unlimited) 가격은 독일·스페인·프랑스 €8.99 / €34.99 / €69.99, 일본 ¥1,300 / ¥5,000 / ¥10,000, 한국 ₩12,000 / ₩49,000 / ₩99,000, 브라질 R$49.90 / R$199.90 / R$399.90이었습니다.',
+            a: '2026년 12월 20일에 확인한 App Store 스토어별 월간 / 연간 / 평생(Unlimited) 가격은 독일·스페인·프랑스 €8.99 / €34.99 / €69.99, 일본 ¥1,300 / ¥5,000 / ¥10,000, 한국 ₩12,000 / ₩49,000 / ₩99,000, 브라질 R$49.90 / R$199.90 / R$399.90, 중국 ¥58 / ¥198 / ¥398, 사우디아라비아 34.99 / 129.99 / 249.99 SAR이었습니다.',
+          },
+          {
+            q: '한국어, 일본어, 중국어도 받아쓰기가 됩니까?',
+            a: '개발자에 따르면 됩니다. 다만 최신 Parakeet 모델이 아니라 Apple 음성 인식을 사용하며, 개발자의 영어 정확도 수치는 이 언어들에 적용되지 않습니다.',
           },
           {
             q: '회의를 녹음하려면 허락이 필요합니까?',
@@ -2966,7 +3020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Windows나 Android 버전이 있습니까?',
-            a: '등록된 것은 없습니다. App Store 항목은 Apple 플랫폼만 다루며, 개발자 사이트에도 다른 플랫폼은 나와 있지 않습니다.',
+            a: '등록된 것은 없습니다. 개발자는 브라우저에서 Whisper를 실행하는 별도의 무료 [웹 받아쓰기 도구](https://transcribeoffline.app)도 제공하지만 Lyonesse 앱은 아닙니다.',
           },
         ],
       },
@@ -2974,17 +3028,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Lyonesse는 iPhone이나 Mac에서 대화 내용, 회의 노트, 문서 채팅을 얻을 수 있는, 폭넓고 활발히 업데이트되는 앱이며, Apple Watch 앱은 단독으로 녹음하고 받아쓰기는 나중에 iPhone이 수행합니다. 체험용 무료 녹음이 있고 구독 옆에 평생 구매 옵션이 있습니다. 반면 비공개 소스이고 독립 개발자 1인이 만들며, 26 계열 운영체제가 필요하고, 개인정보 보호와 속도에 관한 주장이 개발자 자체 측정 결과에 의존하며, 약관, 개인정보 처리방침, App Store 문구에 아직 오래된 표현이 남아 있어 개발자가 이를 정정하고 있다고 밝힙니다. 최신 Apple 기기를 사용하며 계정 없이 노트를 원하고 무료 녹음을 먼저 시험해 볼 수 있는 분에게 적합하며, 민감하거나 규제 대상인 자료를 녹음하는 분은 의존하기 전에 개인정보 처리방침과 동기화 설정을 직접 확인하십시오.',
+          'Lyonesse는 iPhone이나 Mac에서 대화 내용, 회의 노트, 문서 채팅을 얻을 수 있는, 폭넓고 활발히 업데이트되는 앱이며, Apple Watch 앱은 단독으로 녹음하고 받아쓰기는 나중에 iPhone이 수행합니다. 체험용 무료 녹음이 있고 구독 옆에 평생 구매 옵션이 있습니다. 반면 비공개 소스이고 독립 개발자 1인이 만들며, 26 계열 운영체제가 필요하고, 개인정보 보호와 속도에 관한 주장이 개발자 자체 측정 결과에 의존하며. 최신 Apple 기기를 사용하며 계정 없이 노트를 원하고 무료 녹음을 먼저 시험해 볼 수 있는 분에게 적합하며, 민감하거나 규제 대상인 자료를 녹음하는 분은 의존하기 전에 개인정보 처리방침을 읽고 동기화와 Apple 서버 설정을 확인하십시오.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[App Store의 Lyonesse](https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711) — 설명, 버전 기록, 요구 사항, 개인정보 레이블, 스토어별 앱 내 구입 가격, 2026년 10월 26일 확인.',
-          '[Lyonesse 웹사이트](https://lyonesse.app) — 기능 목록, 가격 안내 문구, 비교표, 2026년 10월 26일 확인.',
-          '[Lyonesse 개인정보 처리방침](https://lyonesse.app/privacy.html) — 데이터 수집과 동기화, 2026년 10월 9일 최종 업데이트.',
-          '[Lyonesse 이용 약관](https://lyonesse.app/terms.html) — 구독, 환불, 녹음 동의, 2025년 10월 28일 최종 업데이트.',
-          '[음성 벤치마크 게시물](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html)과 [업로드 측정 게시물](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — 개발자 자체 측정 결과.',
+          '[App Store의 Lyonesse](https://apps.apple.com/kr/app/id6754086711) — 설명, 버전 기록, 요구 사항, 개인정보 레이블, 스토어별 앱 내 구입 가격, 2026년 12월 20일 확인.',
+          '[Lyonesse 웹사이트](https://lyonesse.app) — 기능 목록, 가격 안내 문구, 비교표, 2026년 12월 20일 확인.',
+          '[Lyonesse 개인정보 처리방침](https://lyonesse.app/privacy.html) — 데이터 수집과 동기화, 2026년 11월 10일 최종 업데이트.',
+          '[Lyonesse 이용 약관](https://lyonesse.app/terms.html) — 구독, 환불, 녹음 동의, 2026년 10월 26일 최종 업데이트.',
+          '[음성 벤치마크 게시물](https://lyonesse.app/blog/parakeet-moss-apple-speech-benchmark.html), [실제 회의 측정 게시물](https://lyonesse.app/blog/parakeet-apple-speech-real-meetings.html), [업로드 측정 게시물](https://lyonesse.app/blog/meeting-notes-upload-measured.html) — 개발자 자체 측정 결과.',
           '개발자가 PromptQuorum에 보낸 이메일, 2026년 10월 26일 — 언어, 모델, Watch 레코더, 동기화, 분석, 요구 사항에 관한 정정 사항과 개발자 메모. 독립적으로 검증되지 않음.',
         ],
       },

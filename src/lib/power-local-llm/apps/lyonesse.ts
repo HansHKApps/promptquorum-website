@@ -6,11 +6,12 @@
 // (blog/meeting-notes-upload-measured.html, blog/parakeet-moss-apple-speech-benchmark.html — vendor self-tests, not independent).
 // Per-storefront in-app prices read from the App Store pages 2026-10-26 (Monthly / Annual / Unlimited lifetime): US $7.99 / $29.99 / $59.99,
 // DE/ES/FR 8,99 / 34,99 / 69,99 EUR, JP JPY 1,300 / 5,000 / 10,000, KR KRW 12,000 / 49,000 / 99,000, BR R$ 49,90 / 199,90 / 399,90.
-// Storefront titles differ: "Lyonesse: KI Transkript & Chat" (DE), "Lyonesse: AI文字起こし・チャット" (JP), "Lyonesse: AI 받아쓰기, 노트, 챗" (KR),
-// "Lyonesse: Transcrição, Chat IA" (BR), "Lyonesse: Transcribir, Chat IA" (ES), "Lyonesse: Transcrire & Chat IA" (FR). Renamed from "Inscribe" in v2.0.1.
-// No source repository, so licence is closed source and `engine` builtin. Conflicts stated in the review, not resolved: the privacy policy says iCloud sync
-// is on by default while the App Store text says it is off by default; the terms (2025-10-28) say the app requires Apple Intelligence-capable hardware
-// while the site offers a downloadable local model.
+// Re-verified 2026-12-20 (App Store, iTunes lookup, privacy page updated 2026-11-10, terms updated 2026-10-26, the maker's posts): v2.0.26 released
+// 2026-12-19, 78.2 MB, 7 US ratings avg 3.6; in-app prices unchanged, CN ¥58 / ¥198 / ¥398 and SAR 34.99 / 129.99 / 249.99 added. Store titles:
+// "Transcribe Offline: Lyonesse" (US), "KI Transkription: Lyonesse" (DE), "オフライン文字起こし: Lyonesse" (JP), "오프라인 받아쓰기·AI 노트: Lyonesse" (KR),
+// "Transcrição com IA: Lyonesse" (BR), "Transcripción IA: Lyonesse" (ES), "Transcription IA: Lyonesse" (FR). Renamed from "Inscribe" in v2.0.1.
+// No source repository, so licence is closed source and `engine` builtin. The earlier sync-default and hardware conflicts are resolved in the
+// current policy and terms; the terms still say recordings never leave the device although the policy describes an optional Apple-servers setting.
 
 import type { ToolRecord } from './types'
 
@@ -36,7 +37,7 @@ export const app: ToolRecord = {
     web: 'https://lyonesse.app',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store listing id6754086711 (free, iOS/iPadOS/macOS 26.0+, 68.9 MB, speech and AI models download once on first use per the maker), read 2026-10-26; no terminal step',
+  installEvidence: 'App Store listing id6754086711 (free, iOS/iPadOS/macOS 26.0+, 78.2 MB, speech and AI models download once on first use per the maker), read 2026-12-20; no terminal step',
   tagline: {
     en: 'Offline transcription, meeting notes and document chat for iPhone, iPad and Mac, with no account and a lifetime-purchase option',
     de: 'Offline-Transkription, Meeting-Notizen und Dokument-Chat für iPhone, iPad und Mac, ohne Konto und mit Einmalkauf-Option',
@@ -53,13 +54,13 @@ export const app: ToolRecord = {
   // and App Store text. cpuUsable (Apple-silicon/Neural Engine app) and apiServer are not stated, so they stay unset (never false).
   compare: { languages: 15, realtime: true, speakerLabels: true },
   pqReview: {
-    date: '2026-10-26',
-    version: '2.0.7',
+    date: '2026-12-20',
+    version: '2.0.26',
     versionSourceUrl: 'https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711',
   },
-  verdict: 'Best for iPhone and Mac owners with recent Apple hardware who want account-free transcription, meeting notes and document chat with a lifetime-purchase option; limited by closed source, an iOS/macOS 26 minimum, a one-person developer, privacy and benchmark claims that rest on the maker\'s own statements and conflicting sync-default wording.',
-  lastVerifiedDate: '2026-10-26',
-  lastUpstreamUpdate: '2026-10-23', // App Store version 2.0.7, currentVersionReleaseDate 2026-10-23T20:17:04Z via the iTunes lookup, read 2026-10-26
+  verdict: 'Best for iPhone and Mac owners with recent Apple hardware who want account-free transcription, meeting notes and document chat with a lifetime-purchase option; limited by closed source, an iOS/macOS 26 minimum, a one-person developer, privacy and benchmark claims that rest on the maker\'s own statements.',
+  lastVerifiedDate: '2026-12-20',
+  lastUpstreamUpdate: '2026-12-19', // App Store version 2.0.26, currentVersionReleaseDate 2026-12-19T00:13:09Z via the iTunes lookup, read 2026-12-20
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/lyonesse-ai-transcript-chat/id6754086711',
   founderReviewedDate: '2026-10-26', // Josip Markovic (developer) reviewed the finished review draft and supplied corrections plus a maker note by email on 2026-10-26; drives the Founder-reviewed banner + star
   founder: {
