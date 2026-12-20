@@ -6204,7 +6204,7 @@
       "images": []
     },
     "local-llm-software-directory-2026": {
-      "dateModified": "2026-12-19",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6230,7 +6230,7 @@
         },
         {
           "url": "/images/local-llm-software-directory-2026-coding-patterns-en.svg",
-          "title": "IDE integrations: Twinny for inline autocomplete in VS Code, Cline for autonomous agent file edits, PearAI and Windsurf for full AI-first IDE environments — all connect to Ollama via the OpenAI-compatible API."
+          "title": "IDE integrations: Twinny for inline autocomplete in VS Code, Cline for autonomous agent file edits, PearAI and Windsurf for full AI-first IDE environments — most can connect to Ollama via the OpenAI-compatible API."
         },
         {
           "url": "/images/local-llm-software-directory-2026-rag-systems-en.svg",

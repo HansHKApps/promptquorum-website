@@ -45,3 +45,547 @@
 - ما أفضل أدوات النماذج اللغوية المحلية لتشغيل الذكاء الاصطناعي على أجهزتي؟
 - 개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다.
 - 직접 소유한 하드웨어에서 AI를 실행하기 위한 최고의 로컬 LLM 도구는 무엇입니까?
+
+## 2026-12-20 (vs HEAD)
+- Pick a runtime first — Ollama (one-command install), llama.cpp (foundational), or vLLM (multi-user serving) cover most use cases.
+- For RAG: AnythingLLM (built-in document chat), PrivateGPT (offline-leaning), Open WebUI (built-in RAG inside the chat UI).
+- **Licence matters for commercial use.** Many projects use MIT or Apache 2.0. AGPL appears on a handful of UIs (text-generation-webui, KoboldCpp, SillyTavern) — fine for personal use, more deliberate for commercial deployments. The "License" column below names every one explicitly; see [AI & open-sou
+- **Multi-tool stacks are normal.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion is a single-machine setup that covers chat, RAG, coding, and image generation. The "Common Real-World Stacks" table below names the recipes people use in 2026.
+- **A runtime is the engine that loads model weights into memory and turns prompts into tokens.** It is the first decision in a local-LLM stack and the one that constrains everything above it — every desktop app, web UI, and coding harness ultimately calls a runtime. Ollama is a common starting point 
+- One-command install, OpenAI-compatible API, large model library
+- **Desktop apps wrap a runtime in a chat interface and a model browser.** They are where most non-technical users start because there is no terminal step — download, click, chat. LM Studio, Jan, and GPT4All are well-known options; AnythingLLM doubles as a desktop app and a RAG layer; Open Interpreter
+- GUI with built-in HuggingFace model browser and server mode
+- **Web UIs are self-hosted ChatGPT clones — same conversational surface, but you point them at a runtime running on your own machine or LAN.** They are the natural choice when you want multi-device access (laptop, phone, tablet hitting one server) or team usage. Open WebUI is a common choice for self
+- Self-hosted ChatGPT-like UI with built-in RAG
+- LobeHub Community License
+- AI code assistant; Free and Pro plans ended July 2025
+- **Terminal and CLI tools connect a local LLM to your shell and command-line workflows.** Aider is built for git-native code editing at the terminal; ShellGPT, aichat, and tgpt wrap local LLMs for command generation and chat; Blackbox AI extends the pattern. All work against OpenAI-compatible APIs — 
+- All-in-one personal RAG with workspaces
+- macOS voice assistant, offline per maker, using Llama 3.2 3B via Metal, Whisper, and Kokoro
+- iPhone/iPad/Mac local AI assistant, offline per maker
+- **Image generation and visual AI systems create images, video, and visual content entirely on your own hardware.** Stable Diffusion is the foundation; ComfyUI and AUTOMATIC1111 WebUI are widely used UIs; Invoke AI focuses on user experience; Fooocus and StableSwarmUI streamline workflow; ControlNet 
+- Web UI for Stable Diffusion — no release since 2025 (19+ months)
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — community-maintained inventory used as a sanity check for project inclusion.
+- A handful: LM Studio, Msty, Layla, and Cursor are closed-source — generally free to use but not redistributable, and commercial terms vary. Private LLM is paid. AGPL-licensed tools (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) allow commercial use, but if you modify the
+- GPT4All installs with one click and runs on 8 GB RAM, though its own updates have slowed recently. LM Studio and Jan work without a terminal, and Jan is designed to run models locally. For document chat without command-line work, AnythingLLM has this built in. All four are listed in the Desktop GUI 
+- Wählen Sie zuerst eine Laufzeitumgebung — Ollama (Installation mit einem Befehl), llama.cpp (grundlegend) oder vLLM (Multi-User-Serving) decken die meisten Anwendungsfälle ab.
+- Für RAG: AnythingLLM (Dokumenten-Chat integriert), PrivateGPT (offline-fokussiert), Open WebUI (integriertes RAG in der Chat-Oberfläche).
+- **Lizenzen sind relevant für den kommerziellen Einsatz.** Viele Projekte nutzen MIT oder Apache 2.0. AGPL findet sich bei einigen UIs (text-generation-webui, KoboldCpp, SillyTavern) — für den Privatgebrauch unproblematisch, bei kommerziellen Deployments sorgfältig prüfen. Die Spalte „Lizenz" unten b
+- **Multi-Tool-Stacks sind die Norm.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion ist ein Single-Machine-Setup, das Chat, RAG, Coding und Bildgenerierung abdeckt. Die Tabelle „Praktische Einsatz-Stacks" unten nennt die Rezepte, die 2026 genutzt werden.
+- **Eine Laufzeitumgebung ist die Engine, die Modellgewichte in den Speicher lädt und Eingaben in Token umwandelt.** Sie ist die erste Entscheidung in einem lokalen LLM-Stack und schränkt alles darüber ein — jede Desktop-App, jedes Web-UI und jede Coding-Integration ruft letztlich eine Laufzeitumgebun
+- Installation mit einem Befehl, OpenAI-kompatible API, große Modellbibliothek
+- **Desktop-Apps kapseln eine Laufzeitumgebung in einer Chat-Oberfläche und einem Modell-Browser.** Hier steigen die meisten nicht-technischen Anwenderinnen und Anwender ein, weil kein Terminal-Schritt nötig ist — herunterladen, klicken, chatten. LM Studio, Jan und GPT4All sind bekannte Optionen; Anyt
+- GUI mit integriertem HuggingFace-Modell-Browser und Server-Modus
+- **Web-UIs sind selbst gehostete ChatGPT-Klone — gleiche Konversationsoberfläche, aber Sie richten sie auf eine Laufzeitumgebung auf Ihrem eigenen Rechner oder LAN.** Sie sind die natürliche Wahl, wenn Sie Multi-Geräte-Zugriff (Laptop, Smartphone, Tablet auf einem Server) oder Team-Nutzung wünschen. 
+- Selbst gehostetes ChatGPT-ähnliches UI mit integriertem RAG
+- LobeHub Community License
+- KI-Code-Assistent; Free- und Pro-Tarif seit Juli 2025 eingestellt
+- **Terminal- und CLI-Tools verbinden ein lokales LLM mit Ihrer Shell und Kommandozeilen-Workflows.** Aider ist auf git-natives Code-Editing im Terminal ausgelegt; ShellGPT, aichat und tgpt kapseln lokale LLMs für Befehlsgenerierung und Chat; Blackbox AI erweitert das Muster. Alle funktionieren mit Op
+- All-in-One-Personal-RAG mit Arbeitsbereichen
+- macOS-Sprachassistent, laut Hersteller offline, mit Llama 3.2 3B über Metal, Whisper und Kokoro
+- Lokaler KI-Assistent für iPhone/iPad/Mac, laut Hersteller offline
+- **Bildgenerierungs- und Visuelle-KI-Systeme erstellen Bilder, Video und visuelle Inhalte vollständig auf Ihrer eigenen Hardware.** Stable Diffusion ist die Grundlage; ComfyUI und AUTOMATIC1111 WebUI sind weit verbreitete UIs; Invoke AI setzt auf Benutzerfreundlichkeit; Fooocus und StableSwarmUI vere
+- Web-UI für Stable Diffusion — kein Release seit 2025 (19+ Monaten)
+- [awesome-local-ai GitHub-Liste](https://github.com/janhq/awesome-local-ai) — Community-gepflegtes Inventar, das als Plausibilitätsprüfung für die Projektaufnahme dient.
+- Eine Handvoll: LM Studio, Msty, Layla und Cursor sind proprietär — in der Regel kostenlos nutzbar, aber nicht weiterverteilbar; kommerzielle Konditionen variieren je Anbieter. Private LLM ist kostenpflichtig. AGPL-lizenzierte Tools (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Ob
+- GPT4All lässt sich mit einem Klick installieren und läuft ab 8 GB RAM, auch wenn die eigenen Updates zuletzt seltener geworden sind. LM Studio und Jan kommen ohne Terminal aus, und Jan ist für die lokale Ausführung von Modellen ausgelegt. Für Dokumenten-Chat ohne Kommandozeile bringt AnythingLLM die
+- Choisissez d\'abord un runtime — Ollama (installation en une commande), llama.cpp (fondamental) ou vLLM (multi-utilisateurs) couvrent la plupart des cas.
+- Pour le RAG : AnythingLLM (chat sur documents intégré), PrivateGPT (hors ligne), Open WebUI (RAG intégré dans l\'interface de chat).
+- **La licence compte pour un usage commercial.** De nombreux projets utilisent MIT ou Apache 2.0. AGPL apparaît sur quelques interfaces (text-generation-webui, KoboldCpp, SillyTavern) — acceptable pour un usage personnel, à examiner avec soin pour un déploiement commercial.
+- **Les stacks multi-outils sont la norme.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion couvre le chat, le RAG, le codage et la génération d\'images sur une seule machine. Le tableau « Stacks courants en production » ci-dessous liste les combinaisons utilisées en 2026.
+- **Un runtime est le moteur qui charge les poids du modèle en mémoire et transforme les invites en tokens.** C\'est le premier choix d\'une stack LLM locale et celui qui conditionne tout ce qui se trouve au-dessus. Ollama est un point de départ courant en 2026 grâce à son API compatible OpenAI et son
+- Installation en une commande, API compatible OpenAI, vaste bibliothèque de modèles
+- **Les applications bureau encapsulent un runtime dans une interface de chat et un navigateur de modèles.** C\'est le point d\'entrée pour la plupart des utilisateurs non techniques — télécharger, cliquer, discuter. LM Studio, Jan et GPT4All sont des options connues ; AnythingLLM fait office d\'appli
+- Interface graphique, navigateur HuggingFace intégré, mode serveur
+- **Les interfaces web sont des clones ChatGPT auto-hébergés — même surface conversationnelle, mais pointant vers un runtime sur votre propre machine ou réseau local.** Elles conviennent particulièrement pour un accès multi-appareils ou un usage en équipe. Open WebUI est un choix courant pour l\'auto-
+- Interface auto-hébergée de style ChatGPT avec RAG intégré
+- LobeHub Community License
+- Assistant de code IA ; offres Free et Pro arrêtées en juillet 2025
+- **Les outils terminal et CLI connectent un LLM local à votre shell et à vos workflows en ligne de commande.** Aider est conçu pour l\'édition de code native git en terminal ; ShellGPT, aichat et tgpt encapsulent des LLM locaux pour la génération de commandes et le chat ; Blackbox AI prolonge ce modè
+- RAG personnel tout-en-un avec espaces de travail
+- Assistant vocal macOS, hors ligne selon l\'éditeur, utilisant Llama 3.2 3B via Metal, Whisper et Kokoro
+- Assistant IA local pour iPhone/iPad/Mac, hors ligne selon l\'éditeur
+- **Les systèmes de génération d\'images et d\'IA visuelle créent des images, des vidéos et du contenu visuel entièrement sur votre propre matériel.** Stable Diffusion est la base ; ComfyUI et AUTOMATIC1111 WebUI sont des interfaces très utilisées ; Invoke AI privilégie l\'expérience utilisateur ; Foo
+- Interface web pour Stable Diffusion
+- [awesome-local-ai GitHub](https://github.com/janhq/awesome-local-ai) — Inventaire communautaire utilisé comme vérification de l\'inclusion des projets.
+- Quelques-uns : LM Studio, Msty, Layla et Cursor sont propriétaires — généralement gratuits à l\'usage mais non redistribuables, et les conditions commerciales varient. Private LLM est payant. Les outils sous licence AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) aut
+- GPT4All s\'installe en un clic et fonctionne avec 8 Go de RAM, même si ses propres mises à jour ont ralenti récemment. LM Studio et Jan s\'utilisent sans terminal, et Jan est conçu pour exécuter les modèles en local. Pour discuter avec vos documents sans ligne de commande, AnythingLLM intègre cette 
+- まずランタイムを選ぶ — Ollama（コマンド1つで導入）、llama.cpp（基盤）、vLLM（マルチユーザーサービング）でほとんどのユースケースをカバー。
+- RAG用：AnythingLLM（ドキュメントチャット内蔵）、PrivateGPT（オフライン重視）、Open WebUI（チャットUIにRAG内蔵）。
+- **ライセンスは商用利用で重要。** 多くのプロジェクトがMITまたはApache 2.0を採用しています。AGPLは一部のUI（text-generation-webui、KoboldCpp、SillyTavern）に見られます — 個人利用は問題なし、商用デプロイは要確認。
+- **マルチツールスタックが標準的。** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusionは1台のマシンでチャット・RAG・コーディング・画像生成をカバーします。下の「実用的なスタック構成」テーブルに2026年に使われている組み合わせを掲載しています。
+- **ランタイムはモデルの重みをメモリに読み込み、プロンプトをトークンに変換するエンジンです。** ローカルLLMスタックの最初の選択肢であり、その上のすべて（デスクトップアプリ、Web UI、コーディング統合）を制約します。OllamaはOpenAI互換APIとコマンド1つのインストールを備え、2026年によく使われる入り口です。llama.cppは他の多くのツールの基盤C++エンジン。vLLMはGPU上で複数ユーザーの同時リクエストを処理する場合の選択肢です。 自前のハードウェアでランタイムを動かす代わりにGPUを借りたい場合は、[クラウドGPUプロバイダー](/ja/power-local
+- コマンド1つでインストール、OpenAI互換API、豊富なモデルライブラリ
+- **デスクトップアプリはランタイムをチャットインターフェースとモデルブラウザでラップします。** ターミナル操作不要でダウンロード・クリック・チャットができるため、ほとんどの非技術系ユーザーの出発点です。LM Studio、Jan、GPT4Allはよく知られた選択肢です。AnythingLLMはデスクトップアプリとRAG層を兼ねています。Open Interpreterは特殊なケースで、OpenAIのCodexから派生したRustベースのコーディングエージェントであり、単一のホスト型APIではなくオープンモデル向けに作られています。
+- HuggingFaceモデルブラウザ内蔵のGUI。サーバーモード対応
+- **Web UIはセルフホスト型ChatGPTクローンです** — 同じ会話インターフェースを、自分のマシンまたはLAN上のランタイムに向けます。マルチデバイスアクセスやチームでの利用に最適です。Open WebUIはセルフホストでよく使われる選択肢で、LibreChatがチーム機能の代替、SillyTavernが専用のロールプレイUIです。
+- LobeHub Community License
+- AIコーディングアシスタント。FreeとProプランは2025年7月に終了
+- **ターミナル・CLIツールは、ローカルLLMをシェルとコマンドライン作業に接続します。** Aiderはターミナルでのgitネイティブなコード編集向けに作られています。ShellGPT、aichat、tgptはコマンド生成とチャット用にローカルLLMをラップします。Blackbox AIが同じパターンを拡張します。すべてOpenAI互換APIで動作します — ローカルで動くOllamaを指定してください。
+- macOS音声アシスタント（開発元によればオフライン動作）。Metal経由のLlama 3.2 3B、Whisper、Kokoroを使用
+- iPhone/iPad/Mac向けローカルAIアシスタント（開発元によればオフライン動作）
+- **画像生成・ビジュアルAIシステムは自分のハードウェアだけで画像・動画・ビジュアルコンテンツを生成します。** Stable Diffusionが基盤です。ComfyUIとAUTOMATIC1111 WebUIは広く使われているUIです。Invoke AIはユーザー体験を重視しています。FooocusとStableSwarmUIはワークフローを簡略化します。ControlNetは精密な制御を追加します。Real-ESRGANはアップスケーリングを担当します。AnimateDiffは動画を生成します。すべてVRAM 6〜24GBのコンシューマーGPUで動作します。
+- Stable Diffusion向けWeb UI — 2025年以降リリースなし（19か月以上）
+- [awesome-local-ai GitHubリスト](https://github.com/janhq/awesome-local-ai) — プロジェクト掲載の健全性チェックに使用するコミュニティ管理インベントリ。
+- 一部あります：LM Studio、Msty、Layla、Cursorはプロプライエタリ — 通常は無料使用可能ですが再配布不可で、商用条件はベンダーによって異なります。Private LLMは有料です。AGPLライセンスのツール（KoboldCpp、text-generation-webui、SillyTavern、Khoj、Copilot for Obsidian）は商用利用が可能ですが、改変してネットワーク経由で他者に提供する場合は、改変後のソースコードを公開する必要があります。Apache 2.0とMITのプロジェクト（大多数）は、著作権表示とライセンス表示を保持すれば商用利用できます。
+- GPT4Allはワンクリックでインストールでき、8GB RAMで動作しますが、最近は独自のアップデート頻度が落ちています。LM StudioとJanはターミナル不要で使え、Janはモデルをローカルで実行する設計です。コマンドラインを使わずにドキュメントチャットをするなら、AnythingLLMにはその機能が内蔵されています。4つすべてが上のデスクトップGUIアプリカテゴリに掲載されています。
+- 优先选择运行时——Ollama（一条命令安装）、llama.cpp（基础引擎）或vLLM（多用户服务）覆盖大多数使用场景。
+- 文档问答：AnythingLLM（内置文档问答）、PrivateGPT（偏离线）、Open WebUI（聊天界面内置RAG）。
+- **商业使用时许可证至关重要。**许多项目采用MIT或Apache 2.0许可证。少数Web界面（text-generation-webui、KoboldCpp、SillyTavern）采用AGPL——个人使用无碍，商业部署前需仔细评估。下方"许可证"列已明确列出每个项目的许可证。
+- **多工具组合技术栈是常态。**Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion在单台机器上即可同时覆盖聊天、RAG、编程和图像生成需求。下方"常见实用技术栈"表格列出了2026年常见的组合方式。
+- **运行时是将模型权重加载到内存、将提示词转换为token的核心引擎。**它是本地LLM技术栈的第一个决策，也制约着上层所有组件——每个桌面应用、Web界面和编程助手最终都会调用某个运行时。Ollama是2026年常见的入门选择，原因在于它提供OpenAI兼容API并支持一条命令安装；llama.cpp是大多数其他工具底层的C++引擎；vLLM是在真实GPU上为多用户提供并发服务的首选。 如果想租用GPU,而不是在自己的硬件上运行运行时,请参阅[云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers);[Runpod GPU云评测](/zh/
+- 一条命令安装，OpenAI兼容API，庞大的模型库
+- **桌面应用将运行时封装成聊天界面和模型浏览器。**它们是大多数非技术用户的起点，因为无需命令行操作——下载、点击、开始聊天。LM Studio、Jan和GPT4All是知名的选择；AnythingLLM兼具桌面应用和RAG层的双重功能；Open Interpreter是个特例——它是从OpenAI的Codex分叉而来的Rust编码代理，面向开源模型打造，而非单一托管API。
+- 图形界面，内置HuggingFace模型浏览器，支持服务器模式
+- **Web界面是自托管的ChatGPT替代方案——相同的对话界面，但指向运行在本地机器或局域网上的运行时。**当需要多设备访问（笔记本、手机、平板同时连接一台服务器）或团队共用时，它们是自然之选。Open WebUI是常见的自托管选择，LibreChat是团队功能替代方案，SillyTavern专注角色扮演场景。
+- LobeHub Community License
+- AI编程助手；Free和Pro套餐已于2025年7月停止
+- **终端与CLI工具将本地LLM接入您的Shell和命令行工作流。**Aider专为终端中的git原生代码编辑而设计；ShellGPT、aichat和tgpt封装本地LLM用于命令生成和聊天；Blackbox AI延续了同样的模式。均可与OpenAI兼容API配合使用——指向本地运行的Ollama即可。
+- macOS语音助手（开发方称可离线运行），通过Metal运行Llama 3.2 3B，配合Whisper和Kokoro
+- iPhone/iPad/Mac本地AI助手（开发方称可离线运行）
+- **图像生成与视觉AI系统完全在自有硬件上生成图像、视频等视觉内容。**Stable Diffusion是基础模型；ComfyUI和AUTOMATIC1111 WebUI是广泛使用的两款UI；Invoke AI专注于用户体验；Fooocus和StableSwarmUI简化了工作流程；ControlNet增加了精确控制能力；Real-ESRGAN负责图像放大；AnimateDiff用于生成视频。以上工具均可在配备6-24 GB显存的消费级GPU上运行。
+- Stable Diffusion的Web UI——自2025年起无新版本发布（19+个月）
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — 用于验证项目纳入范围的社区维护清单。
+- 部分工具有限制：LM Studio、Msty、Layla和Cursor是闭源软件——通常免费使用但不可再分发，商业条款各异。Private LLM需付费。AGPL许可的工具（KoboldCpp、text-generation-webui、SillyTavern、Khoj、Copilot for Obsidian）允许商业使用，但如果修改后通过网络向他人提供服务，必须公开修改后的源代码。Apache 2.0和MIT项目（占多数）允许商业使用，前提是保留版权和许可声明。Open WebUI、LobeChat等部分项目采用带附加条件的自有许可证，请查看各项目的许可证文件。
+- GPT4All一键即可安装，8 GB内存就能运行，不过其自身的更新节奏近期有所放缓。LM Studio和Jan无需使用终端，Jan按本地运行模型的方式设计。如果想不用命令行做文档问答，AnythingLLM内置了这一功能。以上四款均列于上方桌面图形界面应用类别中。
+- Elige primero un runtime — Ollama (instalación con un comando), llama.cpp (fundamental) o vLLM (serving multiusuario) cubren la mayoría de los casos de uso.
+- Para RAG: AnythingLLM (chat de documentos integrado), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro de la interfaz de chat).
+- **La licencia importa para el uso comercial.** Muchos proyectos usan MIT o Apache 2.0. AGPL aparece en algunas interfaces (text-generation-webui, KoboldCpp, SillyTavern) — perfecto para uso personal, más deliberado para despliegues comerciales. La columna "Licencia" a continuación nombra cada una ex
+- **Los stacks multiherramienta son la norma.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion es una configuración de una sola máquina que cubre chat, RAG, código y generación de imágenes. La tabla "Stacks comunes en producción" a continuación nombra las combinaciones que se usan en 202
+- **Un runtime es el motor que carga los pesos del modelo en memoria y convierte prompts en tokens.** Es la primera decisión en un stack LLM local y la que condiciona todo lo que está por encima — cada app de escritorio, interfaz web y asistente de código llama en última instancia a un runtime. Ollama
+- Instalación con un comando, API compatible con OpenAI, gran biblioteca de modelos
+- **Las apps de escritorio envuelven un runtime en una interfaz de chat y un explorador de modelos.** Son donde la mayoría de los usuarios no técnicos comienzan porque no hay paso de terminal — descargar, hacer clic, chatear. LM Studio, Jan y GPT4All son opciones conocidas; AnythingLLM también funcion
+- GUI con explorador de modelos de HuggingFace integrado y modo servidor
+- **Las interfaces web son clones de ChatGPT autoalojados — la misma superficie conversacional, pero apuntando a un runtime que corre en tu propia máquina o LAN.** Son la opción natural cuando quieres acceso multidispositivo (laptop, teléfono, tablet apuntando a un servidor) o uso en equipo. Open WebU
+- Interfaz autoalojada estilo ChatGPT con RAG integrado
+- LobeHub Community License
+- Asistente de código IA; planes Free y Pro cerrados en julio de 2025
+- **Las herramientas de terminal y CLI conectan un LLM local a tu shell y a tus flujos de trabajo de línea de comandos.** Aider está diseñado para la edición de código nativa de git en terminal; ShellGPT, aichat y tgpt envuelven LLMs locales para generación de comandos y chat; Blackbox AI extiende el 
+- RAG personal todo en uno con espacios de trabajo
+- Asistente de voz para macOS, offline según su desarrollador, usando Llama 3.2 3B vía Metal, Whisper y Kokoro
+- Asistente de IA local para iPhone/iPad/Mac, offline según su desarrollador
+- **Los sistemas de generación de imágenes e IA visual crean imágenes, video y contenido visual enteramente en tu propio hardware.** Stable Diffusion es la base; ComfyUI y AUTOMATIC1111 WebUI son interfaces muy utilizadas; Invoke AI se centra en la experiencia de usuario; Fooocus y StableSwarmUI simpl
+- Interfaz web para Stable Diffusion — sin lanzamientos desde 2025 (19+ meses)
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — inventario mantenido por la comunidad usado como verificación de la inclusión de proyectos.
+- Algunas: LM Studio, Msty, Layla y Cursor son de código cerrado — generalmente gratuitas para usar pero no redistribuibles, y los términos comerciales varían. Private LLM es de pago. Las herramientas con licencia AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) permite
+- GPT4All se instala con un clic y funciona con 8 GB de RAM, aunque sus propias actualizaciones se han ralentizado últimamente. LM Studio y Jan se usan sin terminal, y Jan está diseñado para ejecutar los modelos en local. Para chatear con documentos sin línea de comandos, AnythingLLM trae esa función 
+- Escolha primeiro um runtime — Ollama (instalação com um comando), llama.cpp (fundamental) ou vLLM (serving multiusuário) cobrem a maioria dos casos de uso.
+- Para RAG: AnythingLLM (chat de documentos integrado), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro da interface de chat).
+- **A licença importa para uso comercial.** Muitos projetos usam MIT ou Apache 2.0. AGPL aparece em algumas interfaces (text-generation-webui, KoboldCpp, SillyTavern) — perfeito para uso pessoal, mais deliberado para implantações comerciais.
+- **Os stacks de múltiplas ferramentas são a norma.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion é uma configuração de uma única máquina que cobre chat, RAG, código e geração de imagens.
+- **Um runtime é o motor que carrega os pesos do modelo na memória e converte prompts em tokens.** É a primeira decisão em um stack LLM local e a que condiciona tudo que está acima — cada app de desktop, interface web e assistente de código chama em última instância um runtime. O Ollama é um ponto de 
+- Instalação com um comando, API compatível com OpenAI, grande biblioteca de modelos
+- **Os apps de desktop envolvem um runtime em uma interface de chat e um explorador de modelos.** São onde a maioria dos usuários não técnicos começa porque não há etapa de terminal — baixar, clicar, conversar. LM Studio, Jan e GPT4All são opções conhecidas.
+- GUI com explorador de modelos do HuggingFace integrado e modo servidor
+- **As interfaces web são clones do ChatGPT auto-hospedados — a mesma superfície conversacional, mas apontando para um runtime que roda na sua própria máquina ou LAN.** O Open WebUI é uma escolha comum para self-hosting, com LibreChat como alternativa de recursos de equipe e SillyTavern como a interfa
+- Interface auto-hospedada estilo ChatGPT com RAG integrado
+- LobeHub Community License
+- Assistente de código IA; planos Free e Pro encerrados em julho de 2025
+- **As ferramentas de terminal e CLI conectam um LLM local ao seu shell e fluxos de trabalho de linha de comando.** O Aider foi projetado para edição de código nativa de git no terminal; ShellGPT, aichat e tgpt envolvem LLMs locais para geração de comandos e chat; Blackbox AI estende o padrão. Todos f
+- RAG pessoal tudo-em-um com espaços de trabalho
+- Assistente de voz para macOS, offline segundo o desenvolvedor, usando Llama 3.2 3B via Metal, Whisper e Kokoro
+- Assistente de IA local para iPhone/iPad/Mac, offline segundo o desenvolvedor
+- **Os sistemas de geração de imagens e IA visual criam imagens, vídeos e conteúdo visual inteiramente no seu próprio hardware.** O Stable Diffusion é a base; ComfyUI e AUTOMATIC1111 WebUI são interfaces muito usadas; Invoke AI foca na experiência do usuário; Fooocus e StableSwarmUI simplificam o flux
+- Interface web para o Stable Diffusion — sem lançamento desde 2025 (19+ meses)
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — inventário mantido pela comunidade usado como verificação da inclusão de projetos.
+- Algumas: LM Studio, Msty, Layla e Cursor são de código fechado — geralmente gratuitas para usar mas não redistribuíveis, e os termos comerciais variam. Private LLM é pago. As ferramentas com licença AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) permitem uso comerci
+- O GPT4All se instala com um clique e funciona com 8 GB de RAM, embora suas próprias atualizações tenham desacelerado recentemente. LM Studio e Jan funcionam sem terminal, e o Jan foi projetado para rodar os modelos localmente. Para conversar com documentos sem linha de comando, o AnythingLLM já traz
+- اختر runtime أولاً — Ollama (تثبيت بأمر واحد) أو llama.cpp (الأساسي) أو vLLM (serving متعدد المستخدمين) تغطي معظم حالات الاستخدام.
+- لـRAG: AnythingLLM (دردشة مستندات مدمجة)، PrivateGPT (موجَّه للعمل دون اتصال)، Open WebUI (RAG مدمج داخل واجهة الدردشة).
+- **الترخيص مهم للاستخدام التجاري.** تستخدم مشاريع كثيرة رخصة MIT أو Apache 2.0. AGPL يظهر في بعض الواجهات (text-generation-webui وKoboldCpp وSillyTavern) — مثالي للاستخدام الشخصي، يتطلب تأملاً أكثر للنشر التجاري.
+- **الـstacks متعددة الأدوات هي القاعدة.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion هو إعداد جهاز واحد يغطي الدردشة وRAG والكود وتوليد الصور.
+- **الـruntime هو المحرك الذي يحمِّل أوزان النموذج في الذاكرة ويحوِّل الأوامر إلى رموز.** هو القرار الأول في stack النماذج اللغوية المحلية والذي يُحدِّد كل ما فوقه — كل تطبيق سطح مكتب وواجهة ويب ومساعد كود يستدعي في النهاية runtime. يُعد Ollama نقطة انطلاق شائعة في 2026 لأنه يتضمن API متوافقة مع OpenA
+- تثبيت بأمر واحد وAPI متوافقة مع OpenAI ومكتبة نماذج كبيرة
+- **تُغلِّف تطبيقات سطح المكتب runtime في واجهة دردشة ومستعرض نماذج.** هي حيث يبدأ معظم المستخدمين غير التقنيين لأنه لا يوجد خطوة طرفية — تنزيل ونقر ودردشة. LM Studio وJan وGPT4All خيارات معروفة؛ AnythingLLM يعمل أيضاً كتطبيق سطح مكتب وطبقة RAG.
+- واجهة رسومية مع مستعرض نماذج HuggingFace مدمج ووضع خادم
+- **واجهات الويب هي استنساخات ChatGPT مستضافة ذاتياً — نفس السطح المحادثاتي، لكنها موجَّهة نحو runtime يعمل على جهازك أو شبكتك المحلية.** هي الخيار الطبيعي عند الرغبة في وصول متعدد الأجهزة أو الاستخدام الجماعي. يُعد Open WebUI خياراً شائعاً للاستضافة الذاتية، مع LibreChat كبديل لميزات الفريق وSillyTav
+- واجهة مستضافة ذاتياً بطراز ChatGPT مع RAG مدمج
+- LobeHub Community License
+- مساعد كود بالذكاء الاصطناعي؛ أُوقفت خطتا Free وPro في يوليو 2025
+- **تربط أدوات الطرفية وCLI نموذجاً لغوياً محلياً بصدفتك (shell) وسير عمل سطر الأوامر.** صُمِّم Aider لتحرير الكود المتوافق أصلياً مع git في الطرفية؛ ShellGPT وaichat وtgpt تُغلِّف النماذج اللغوية المحلية لتوليد الأوامر والدردشة؛ Blackbox AI يوسِّع النمط نفسه. تعمل جميعها مع APIs متوافقة مع OpenAI — و
+- RAG شخصي متكامل مع مساحات عمل
+- مساعد صوتي لـmacOS يعمل دون اتصال بحسب مطوّره، باستخدام Llama 3.2 3B عبر Metal وWhisper وKokoro
+- مساعد ذكاء اصطناعي محلي لأجهزة iPhone/iPad/Mac، يعمل بلا اتصال بحسب مطوّره
+- **تُنشئ أنظمة توليد الصور والذكاء الاصطناعي البصري صوراً وفيديو ومحتوى بصرياً بالكامل على أجهزتك الخاصة.** Stable Diffusion هو الأساس؛ ComfyUI وAUTOMATIC1111 WebUI واجهتان واسعتا الاستخدام؛ يركز Invoke AI على تجربة المستخدم؛ يبسِّط Fooocus وStableSwarmUI سير العمل؛ يضيف ControlNet تحكماً دقيقاً؛ يتو
+- واجهة ويب لـStable Diffusion — لا إصدار منذ 2025 (19+ شهراً)
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — مخزون يحتفظ به المجتمع يُستخدم كتحقق من إدراج المشاريع.
+- بعضها: LM Studio وMsty وLayla وCursor هي مغلقة المصدر — مجانية للاستخدام عموماً لكن غير قابلة لإعادة التوزيع. Private LLM مدفوعة. تسمح الأدوات المرخّصة بـAGPL (KoboldCpp وtext-generation-webui وSillyTavern وKhoj وCopilot for Obsidian) بالاستخدام التجاري، لكن إذا عدّلتها وقدّمتها للآخرين عبر شبكة فعل
+- يُثبَّت GPT4All بنقرة واحدة ويعمل بذاكرة 8 GB RAM، وإن كانت وتيرة تحديثاته قد تباطأت مؤخراً. يعمل LM Studio وJan دون الحاجة إلى الطرفية، وقد صُمِّم Jan لتشغيل النماذج محلياً. وللدردشة مع المستندات دون سطر الأوامر، تأتي هذه الميزة مدمجة في AnythingLLM. الأربعة مدرجة في فئة تطبيقات سطح المكتب أعلاه.
+- [مركز Power Local LLM](/ar/power-local-llm) — مكتبة كاملة من الأدلة لجميع الفئات.
+- 먼저 런타임 선택 — Ollama(명령 한 줄 설치), llama.cpp(기반), vLLM(멀티유저 서비스)으로 대부분의 사용 사례를 커버합니다.
+- RAG용: AnythingLLM(문서 채팅 내장), PrivateGPT(오프라인 중심), Open WebUI(채팅 UI 내 RAG 내장).
+- **상업적 사용 시 라이선스가 중요합니다.** 많은 프로젝트가 MIT 또는 Apache 2.0을 사용합니다. AGPL은 일부 인터페이스(text-generation-webui, KoboldCpp, SillyTavern)에 적용됩니다 — 개인 사용에는 적합하지만 상업적 배포 시에는 더 신중하게 검토해야 합니다.
+- **멀티툴 스택이 일반적입니다.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion은 채팅, RAG, 코딩, 이미지 생성을 커버하는 단일 머신 구성입니다. 아래의 "실제 사용 스택" 표에 2026년에 쓰이는 조합가 나열되어 있습니다.
+- **런타임은 모델 가중치를 메모리에 로드하고 프롬프트를 토큰으로 변환하는 엔진입니다.** 로컬 LLM 스택에서 첫 번째 결정이며 그 위의 모든 것을 결정합니다 — 데스크톱 앱, 웹 UI, 코딩 어시스턴트는 모두 결국 런타임을 호출합니다. Ollama는 2026년에 흔히 선택되는 시작점입니다. OpenAI 호환 API와 단일 명령 설치를 제공하기 때문입니다. llama.cpp는 대부분의 다른 도구 기반에 있는 C++ 엔진이며, vLLM은 실제 GPU에서 동시 사용자를 서비스해야 할 때 적합한 선택입니다. 자체 하드웨어에서 런타임을 실
+- 명령 한 줄 설치, OpenAI 호환 API, 방대한 모델 라이브러리
+- **데스크톱 앱은 런타임을 채팅 인터페이스와 모델 탐색기로 감쌉니다.** 터미널 단계가 없기 때문에 대부분의 비기술적 사용자가 시작하는 곳입니다 — 다운로드, 클릭, 채팅. LM Studio, Jan, GPT4All은 잘 알려진 선택지입니다. AnythingLLM은 데스크톱 앱이자 RAG 레이어로도 기능하며, Open Interpreter는 특수한 경우로, OpenAI의 Codex에서 파생된 Rust 기반 코딩 에이전트이며 단일 호스팅 API가 아니라 오픈 모델을 위해 만들어졌습니다.
+- HuggingFace 모델 탐색기가 내장된 GUI, 서버 모드
+- **웹 UI는 셀프호스팅 ChatGPT 클론입니다 — 동일한 대화 인터페이스지만, 직접 소유한 머신이나 LAN에서 실행되는 런타임을 가리킵니다.** 랩톱, 폰, 태블릿이 서버를 가리키는 멀티디바이스 접근이나 팀 사용에 자연스러운 선택입니다. Open WebUI는 셀프호스팅에서 흔히 선택되며, LibreChat은 팀 기능 대안, SillyTavern은 전용 롤플레이 인터페이스입니다.
+- RAG가 내장된 ChatGPT 스타일 셀프호스팅 인터페이스
+- LobeHub Community License
+- AI 코드 어시스턴트. Free·Pro 요금제는 2025년 7월 종료
+- **터미널 및 CLI 도구는 로컬 LLM을 셸과 명령줄 워크플로에 연결합니다.** Aider는 터미널에서의 git 네이티브 코드 편집을 위해 만들어졌습니다. ShellGPT, aichat, tgpt는 로컬 LLM을 명령어 생성 및 채팅용으로 감쌉니다. Blackbox AI가 이 패턴을 확장합니다. 모두 OpenAI 호환 API에서 작동합니다 — 로컬에서 실행 중인 Ollama를 가리키십시오.
+- Metal 기반 Llama 3.2 3B, Whisper, Kokoro를 사용하는 macOS 음성 어시스턴트(개발사에 따르면 오프라인 작동)
+- iPhone/iPad/Mac용 로컬 AI 어시스턴트(개발사에 따르면 오프라인 작동)
+- **이미지 생성 및 시각 AI 시스템은 직접 소유한 하드웨어에서 완전히 이미지, 영상 및 시각 콘텐츠를 생성합니다.** Stable Diffusion이 기반이며, ComfyUI와 AUTOMATIC1111 WebUI가 널리 쓰이는 UI입니다. Invoke AI는 사용자 경험에 중점을 두고, Fooocus와 StableSwarmUI는 워크플로를 간소화하며, ControlNet은 정밀 제어를 추가하고, Real-ESRGAN은 업스케일링을 담당하며, AnimateDiff는 영상을 생성합니다. 모두 6-24 GB VRAM의 소비자용 GPU에
+- Stable Diffusion용 웹 UI — 2025년 이후 릴리스 없음(19개월 이상)
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — 프로젝트 포함 확인에 사용된 커뮤니티 유지 인벤토리.
+- 일부 있습니다: LM Studio, Msty, Layla, Cursor는 비공개 소스 — 일반적으로 사용하기 무료이지만 재배포할 수 없으며 상업적 약관은 다릅니다. Private LLM은 유료입니다. AGPL 라이선스 도구(KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian)는 상업적 사용이 가능하지만, 수정해 네트워크를 통해 다른 사람에게 제공하면 수정한 소스 코드를 공개해야 합니다. Apache 2.0 및 MIT 프로젝트(대부분)는 저작권 및 라이선
+- GPT4All은 원클릭으로 설치되고 8 GB RAM에서 작동하지만, 최근 자체 업데이트 속도는 느려졌습니다. LM Studio와 Jan은 터미널 없이 사용할 수 있으며, Jan은 모델을 로컬에서 실행하도록 설계되었습니다. 명령줄 작업 없이 문서 채팅을 원한다면 AnythingLLM에 이 기능이 내장되어 있습니다. 네 가지 모두 위의 데스크톱 앱(GUI) 카테고리에 나열되어 있습니다.
+
+## 2026-12-20 (vs HEAD)
+- Start with a runtime — Ollama is a quick way to start for most people, llama.cpp if you want the lowest-level control, vLLM if you need to serve multiple users. Add a desktop app (LM Studio, Jan, GPT4All) or web UI (Open WebUI, LibreChat) on top for chat. Add a coding harness (PearAI, Cline, Aider —
+- Pick a runtime first — Ollama (one-command install), llama.cpp (foundational), or vLLM (multi-user serving) cover most use cases.
+- For RAG: AnythingLLM (built-in document chat), PrivateGPT (offline-leaning), Open WebUI (built-in RAG inside the chat UI).
+- For mobile: PocketPal AI on Android, Private LLM on iOS — all run actually-useful 2-4B models on flagship phones.
+- **Licence matters for commercial use.** Many projects use MIT or Apache 2.0. AGPL appears on a handful of UIs (text-generation-webui, KoboldCpp, SillyTavern) — fine for personal use, more deliberate for commercial deployments. The "License" column below names every one explicitly; see [AI & open-sou
+- **Multi-tool stacks are normal.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion is a single-machine setup that covers chat, RAG, coding, and image generation. The "Common Real-World Stacks" table below names the recipes for 2026.
+- **A runtime is the engine that loads model weights into memory and turns prompts into tokens.** It is the first decision in a local-LLM stack and the one that constrains everything above it — every desktop app, web UI, and coding harness ultimately calls a runtime. Ollama is a common starting point 
+- One-command install, OpenAI-compatible API, large model library
+- **Desktop apps wrap a runtime in a chat interface and a model browser.** They are where most non-technical users start because there is no terminal step — download, click, chat. LM Studio, Jan, and GPT4All are well-known options; AnythingLLM doubles as a desktop app and a RAG layer; Open Interpreter
+- GUI with built-in HuggingFace model browser and server mode
+- **Web UIs are self-hosted ChatGPT clones — same conversational surface, but you point them at a runtime running on your own machine or LAN.** They are the natural choice when you want multi-device access (laptop, phone, tablet hitting one server) or team usage. Open WebUI is a common choice for self
+- Self-hosted ChatGPT-like UI with built-in RAG
+- LobeHub Community License
+- **IDE integrations and AI-first code editors connect a local LLM to your editor via OpenAI-compatible APIs.** The choice depends on workflow: autocomplete-in-editor (Twinny — Continue.dev filled this role until it was discontinued in 2026), autonomous agent edits (Cline, OpenHands), or full IDE envi
+- AI-first code editor — local model support is limited and requests may pass through vendor servers
+- AI code assistant; Free and Pro plans ended July 2025
+- AI-first code editor — local model support is limited and requests may pass through vendor servers
+- IDE integrations: Twinny for inline autocomplete in VS Code, Cline for autonomous agent file edits, PearAI and Windsurf for full AI-first IDE environments — most can connect to Ollama via the OpenAI-compatible API.
+- **Terminal and CLI tools connect a local LLM to your shell and command-line workflows.** Aider is built for git-native code editing at the terminal; ShellGPT, aichat, and tgpt wrap local LLMs for command generation and chat; Blackbox AI extends the pattern. All work against OpenAI-compatible APIs — 
+- **[RAG (Retrieval-Augmented Generation)](/prompt-engineering/rag-explained) systems combine a local LLM with an embedding model and a vector store so the model can answer from your own documents.** The split is between turn-key apps (AnythingLLM, PrivateGPT, Khoj) that "just work" and framework libr
+- All-in-one personal RAG with workspaces
+- **Agent frameworks turn one-shot LLM calls into multi-step workflows — plan, act, observe, repeat.** LangChain remains the general-purpose default; CrewAI and AutoGen specialise in role-based multi-agent setups; LangGraph is the right pick when state management matters across long-running flows. GPT
+- **Speech-to-text systems convert audio input to text using local models with no cloud dependency.** Whisper.cpp and faster-whisper are widely used for local STT; both are based on OpenAI\'s Whisper but optimized for CPU/GPU efficiency. These form the input half of fully-offline voice assistants.
+- macOS voice assistant, offline per maker, using Llama 3.2 3B via Metal, Whisper, and Kokoro
+- **Mobile clients run a quantised model directly on the phone using Apple Neural Engine, Qualcomm NPU, or pure CPU inference.** The MLC LLM project is the foundational layer; consumer apps (PocketPal AI, Private LLM, LLM Farm, Layla) wrap it with a chat UI. Flagship phones in 2026 run 2-4B models at 
+- iPhone/iPad/Mac local AI assistant, offline per maker
+- **Image generation and visual AI systems create images, video, and visual content entirely on your own hardware.** Stable Diffusion is the foundation; ComfyUI and AUTOMATIC1111 WebUI are widely used UIs; Invoke AI focuses on user experience; Fooocus and StableSwarmUI streamline workflow; ControlNet 
+- Foundational open-weights image generation model
+- Web UI for Stable Diffusion — no release since 2025 (19+ months)
+- [github.com/mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
+- Official Stability AI UI with multi-model support — development continues as SwarmUI
+- [LM Studio Documentation](https://lmstudio.ai/docs) — feature reference for LM Studio.
+- [Open WebUI Documentation](https://docs.openwebui.com/) — feature reference for Open WebUI.
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — community-maintained inventory used as a sanity check for project inclusion.
+- Yes — most stacks combine 2-4 tools. A common setup: Ollama as the runtime, Open WebUI for chat, AnythingLLM for document chat, and Cline for coding — all four run against the same Ollama instance on a single machine. The "Common Real-World Stacks" table above lists example combinations.
+- A handful: LM Studio, Msty, Layla, and Cursor are closed-source — generally free to use but not redistributable, and commercial terms vary. Private LLM is paid. AGPL-licensed tools (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) allow commercial use, but if you modify the
+- GGUF is the native format for llama.cpp and any tool that wraps it (Ollama, LM Studio, Jan, GPT4All, KoboldCpp, Llamafile). vLLM loads Hugging Face weights directly (including AWQ); TensorRT-LLM, ExLlamaV2 and MLX-LM use their own converted formats. ExLlamaV2 uses EXL2 quantisation. MLX-LM uses MLX-
+- GPT4All installs with one click and runs on 8 GB RAM, though its own updates have slowed recently. LM Studio and Jan work without a terminal, and Jan is designed to run models locally. For document chat without command-line work, AnythingLLM has this built in. All four are listed in the Desktop GUI 
+- Stable Diffusion, ComfyUI, Invoke AI and AUTOMATIC1111 WebUI can run on local hardware. Some other tools in the category also use cloud services (OpenShorts uses Gemini by default). Stable Diffusion needs 6+ GB VRAM (RTX 3060, RTX 4060, or equivalent); Fooocus and other optimized UIs can run on card
+- PocketPal AI (MIT) runs on iOS and Android, and AnythingLLM Mobile (GPL-3.0) is offered for Android; both are free and open source. Private LLM (paid) and Locally AI (free) cover iPhone and Mac, and Layla (freemium) is available for Android and iOS.0). Enchanted (free, Apache 2.0), Private LLM (paid
+- [Best Affiliate Tools for AI Developers: Earn While You Build (2026)](/power-local-llm/best-affiliate-tools-ai-developers-2026) -- a guide to affiliate programmes; earnings are not guaranteed
+-  Kategorien: Ausführen & Bereitstellen (Ollama, llama.cpp, vLLM) führt Token durch das Modell; Chat & Assistenten (LM Studio, Jan, GPT4All, Open WebUI) kapseln eine Laufzeit in einer Chat-Oberfläche, als Desktop-App oder im Browser; Code & Entwicklung (Cline, LangChain, CrewAI) bindet ein lokales Mo
+- Beginnen Sie mit einer Laufzeitumgebung — Ollama ist für die meisten ein schneller Einstieg, llama.cpp für maximale Kontrolle auf unterster Ebene, vLLM wenn Sie mehrere Nutzer gleichzeitig bedienen müssen. Fügen Sie eine Desktop-App (LM Studio, Jan, GPT4All) oder ein Web-UI (Open WebUI, LibreChat) a
+- Wählen Sie zuerst eine Laufzeitumgebung — Ollama (Installation mit einem Befehl), llama.cpp (grundlegend) oder vLLM (Multi-User-Serving) decken die meisten Anwendungsfälle ab.
+- Für RAG: AnythingLLM (Dokumenten-Chat integriert), PrivateGPT (offline-fokussiert), Open WebUI (integriertes RAG in der Chat-Oberfläche).
+- Für Mobile: PocketPal AI auf Android, Private LLM auf iOS — alle führen praxistaugliche 2-4B-Modelle auf aktuellen Smartphones aus.
+- **Lizenzen sind relevant für den kommerziellen Einsatz.** Viele Projekte nutzen MIT oder Apache 2.0. AGPL findet sich bei einigen UIs (text-generation-webui, KoboldCpp, SillyTavern) — für den Privatgebrauch unproblematisch, bei kommerziellen Deployments sorgfältig prüfen. Die Spalte „Lizenz" unten b
+- **Multi-Tool-Stacks sind die Norm.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion ist ein Single-Machine-Setup, das Chat, RAG, Coding und Bildgenerierung abdeckt. Die Tabelle „Praktische Einsatz-Stacks" unten nennt die Rezepte, für 2026.
+- **Eine Laufzeitumgebung ist die Engine, die Modellgewichte in den Speicher lädt und Eingaben in Token umwandelt.** Sie ist die erste Entscheidung in einem lokalen LLM-Stack und schränkt alles darüber ein — jede Desktop-App, jedes Web-UI und jede Coding-Integration ruft letztlich eine Laufzeitumgebun
+- Installation mit einem Befehl, OpenAI-kompatible API, große Modellbibliothek
+- **Desktop-Apps kapseln eine Laufzeitumgebung in einer Chat-Oberfläche und einem Modell-Browser.** Hier steigen die meisten nicht-technischen Anwenderinnen und Anwender ein, weil kein Terminal-Schritt nötig ist — herunterladen, klicken, chatten. LM Studio, Jan und GPT4All sind bekannte Optionen; Anyt
+- GUI mit integriertem HuggingFace-Modell-Browser und Server-Modus
+- **Web-UIs sind selbst gehostete ChatGPT-Klone — gleiche Konversationsoberfläche, aber Sie richten sie auf eine Laufzeitumgebung auf Ihrem eigenen Rechner oder LAN.** Sie sind die natürliche Wahl, wenn Sie Multi-Geräte-Zugriff (Laptop, Smartphone, Tablet auf einem Server) oder Team-Nutzung wünschen. 
+- Selbst gehostetes ChatGPT-ähnliches UI mit integriertem RAG
+- LobeHub Community License
+- **IDE-Integrationen und KI-first Code-Editoren verbinden ein lokales LLM über OpenAI-kompatible APIs mit Ihrem Editor.** Die Wahl hängt vom Arbeitsablauf ab: Autovervollständigung im Editor (Twinny), autonome Agenten-Edits (Cline, OpenHands) oder vollständige IDE-Umgebungen (PearAI, Windsurf). Die m
+- KI-first Code-Editor — Unterstützung lokaler Modelle eingeschränkt, Anfragen ggf. über Anbieterserver
+- KI-Code-Assistent; Free- und Pro-Tarif seit Juli 2025 eingestellt
+- KI-first Code-Editor — Unterstützung lokaler Modelle eingeschränkt, Anfragen ggf. über Anbieterserver
+- IDE-Integrationen: Twinny für Inline-Autovervollständigung in VS Code, Cline für autonome Agenten-Dateibearbeitung, PearAI und Windsurf für vollständige KI-first IDE-Umgebungen — die meisten lassen sich über die OpenAI-kompatible API mit Ollama verbinden.
+- **Terminal- und CLI-Tools verbinden ein lokales LLM mit Ihrer Shell und Kommandozeilen-Workflows.** Aider ist auf git-natives Code-Editing im Terminal ausgelegt; ShellGPT, aichat und tgpt kapseln lokale LLMs für Befehlsgenerierung und Chat; Blackbox AI erweitert das Muster. Alle funktionieren mit Op
+- **[RAG (Retrieval-Augmented Generation)](/de/prompt-engineering/rag-explained)-Systeme verbinden ein lokales LLM mit einem Embedding-Modell und einem Vektorspeicher, damit das Modell aus Ihren eigenen Dokumenten antworten kann.** Die Unterscheidung liegt zwischen schlüsselfertigen Apps (AnythingLLM,
+- All-in-One-Personal-RAG mit Arbeitsbereichen
+- **Agenten-Frameworks verwandeln One-Shot-LLM-Aufrufe in mehrstufige Workflows — planen, handeln, beobachten, wiederholen.** LangChain bleibt der allgemeine Standard; CrewAI und AutoGen sind auf rollenbasierte Multi-Agenten-Setups spezialisiert; LangGraph ist die richtige Wahl, wenn Zustandsverwaltun
+- **Sprache-zu-Text-Systeme wandeln Audioeingaben mit lokalen Modellen ohne Cloud-Abhängigkeit in Text um.** Whisper.cpp und faster-whisper sind für lokales STT weit verbreitet; beide basieren auf OpenAIs Whisper, sind aber auf CPU-/GPU-Effizienz optimiert. Sie bilden die Eingabeseite vollständig offl
+- macOS-Sprachassistent, laut Hersteller offline, mit Llama 3.2 3B über Metal, Whisper und Kokoro
+- **Mobile-Clients führen ein quantisiertes Modell direkt auf dem Smartphone aus — über Apple Neural Engine, Qualcomm NPU oder reine CPU-Inferenz.** Das MLC LLM-Projekt ist die grundlegende Schicht; Consumer-Apps (PocketPal AI, Private LLM, LLM Farm, Layla) kapseln sie in einer Chat-Oberfläche. Aktuel
+- Lokaler KI-Assistent für iPhone/iPad/Mac, laut Hersteller offline
+- **Bildgenerierungs- und Visuelle-KI-Systeme erstellen Bilder, Video und visuelle Inhalte vollständig auf Ihrer eigenen Hardware.** Stable Diffusion ist die Grundlage; ComfyUI und AUTOMATIC1111 WebUI sind weit verbreitete UIs; Invoke AI setzt auf Benutzerfreundlichkeit; Fooocus und StableSwarmUI vere
+- Grundlegendes Open-Weights-Bildgenerierungsmodell
+- Web-UI für Stable Diffusion — kein Release seit 2025 (19+ Monaten)
+- [github.com/mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
+- Offizielles Stability-AI-UI mit Multi-Modell-Unterstützung — wird als SwarmUI weiterentwickelt
+- 9 Beispiel-Stacks nach Anwendungsziel: von LM Studio standalone (16 GB RAM, ohne GPU) bis vLLM + Open WebUI für Teams (32 GB RAM + Multi-GPU), mit Ollama + Open WebUI als empfohlenem Standardsetup mit 16 GB RAM.
+- [LM Studio Documentation](https://lmstudio.ai/docs) — Funktionsreferenz für LM Studio.
+- [Open WebUI Documentation](https://docs.openwebui.com/) — Funktionsreferenz für Open WebUI.
+- [awesome-local-ai GitHub-Liste](https://github.com/janhq/awesome-local-ai) — Community-gepflegtes Inventar, das als Plausibilitätsprüfung für die Projektaufnahme dient.
+- Eine Handvoll: LM Studio, Msty, Layla und Cursor sind proprietär — in der Regel kostenlos nutzbar, aber nicht weiterverteilbar; kommerzielle Konditionen variieren je Anbieter. Private LLM ist kostenpflichtig. AGPL-lizenzierte Tools (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Ob
+- GGUF ist das native Format für llama.cpp und alle Tools, die darauf aufbauen (Ollama, LM Studio, Jan, GPT4All, KoboldCpp, Llamafile). vLLM lädt Hugging-Face-Gewichte direkt (auch AWQ); TensorRT-LLM, ExLlamaV2 und MLX-LM nutzen eigene konvertierte Formate. ExLlamaV2 nutzt EXL2-Quantisierung. MLX-LM v
+- GPT4All lässt sich mit einem Klick installieren und läuft ab 8 GB RAM, auch wenn die eigenen Updates zuletzt seltener geworden sind. LM Studio und Jan kommen ohne Terminal aus, und Jan ist für die lokale Ausführung von Modellen ausgelegt. Für Dokumenten-Chat ohne Kommandozeile bringt AnythingLLM die
+- Stable Diffusion, ComfyUI, Invoke AI und AUTOMATIC1111 WebUI können auf lokaler Hardware laufen. Einige andere Tools der Kategorie nutzen auch Cloud-Dienste (OpenShorts standardmäßig Gemini). Stable Diffusion benötigt mindestens 6 GB VRAM (RTX 3060, RTX 4060 oder vergleichbar); Fooocus und andere op
+- Das hängt davon ab, welche Daten Sie verarbeiten. Lokale Inferenz — d. h. Modell und Daten verbleiben auf Ihrem eigenen System — ist datenschutzrechtlich grundsätzlich vorteilhaft, weil bei rein lokaler Einrichtung die Eingaben nicht an externe KI-Anbieter übertragen werden. Verarbeiten Sie dennoch 
+- Ja — für mittelständische Unternehmen in Deutschland, Österreich und der Schweiz bieten lokale LLM-Stacks konkrete Vorteile: Datensouveränität (bei rein lokaler Einrichtung keine Cloud-Abhängigkeit und keine Übermittlung der Eingaben an Cloud-Anbieter), planbare Kosten (keine token-basierten Nutzung
+- PocketPal AI (MIT) läuft auf iOS und Android, AnythingLLM Mobile (GPL-3.0) wird für Android angeboten; beide sind kostenlos und Open Source. Private LLM (kostenpflichtig) und Locally AI (kostenlos) decken iPhone und Mac ab, Layla (Freemium) gibt es für Android und iOS.0). Enchanted (kostenlos, Apach
+- [Beste Affiliate-Programme für KI-Entwickler: Nebeneinkommen beim Entwickeln (2026)](/de/power-local-llm/best-affiliate-tools-ai-developers-2026) -- Leitfaden zu Affiliate-Programmen; Einnahmen sind nicht garantiert
+- Commencez par un runtime — Ollama est un moyen rapide de démarrer pour la plupart, llama.cpp pour un contrôle de bas niveau, vLLM pour servir plusieurs utilisateurs en parallèle. Ajoutez une application bureau (LM Studio, Jan, GPT4All) ou une interface web (Open WebUI, LibreChat) pour le chat. Ajout
+- Choisissez d\'abord un runtime — Ollama (installation en une commande), llama.cpp (fondamental) ou vLLM (multi-utilisateurs) couvrent la plupart des cas.
+- Pour le RAG : AnythingLLM (chat sur documents intégré), PrivateGPT (hors ligne), Open WebUI (RAG intégré dans l\'interface de chat).
+- Sur mobile : PocketPal AI sur Android, Private LLM sur iOS — tous exécutent des modèles 2-4B utilisables sur les téléphones haut de gamme.
+- **La licence compte pour un usage commercial.** De nombreux projets utilisent MIT ou Apache 2.0. AGPL apparaît sur quelques interfaces (text-generation-webui, KoboldCpp, SillyTavern) — acceptable pour un usage personnel, à examiner avec soin pour un déploiement commercial.
+- **Les stacks multi-outils sont la norme.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion couvre le chat, le RAG, le codage et la génération d\'images sur une seule machine. Le tableau « Stacks courants en production » ci-dessous liste des exemples de combinaisons.
+- **Un runtime est le moteur qui charge les poids du modèle en mémoire et transforme les invites en tokens.** C\'est le premier choix d\'une stack LLM locale et celui qui conditionne tout ce qui se trouve au-dessus. Ollama est un point de départ courant en 2026 grâce à son API compatible OpenAI et son
+- Installation en une commande, API compatible OpenAI, vaste bibliothèque de modèles
+- **Les applications bureau encapsulent un runtime dans une interface de chat et un navigateur de modèles.** C\'est le point d\'entrée pour la plupart des utilisateurs non techniques — télécharger, cliquer, discuter. LM Studio, Jan et GPT4All sont des options connues ; AnythingLLM fait office d\'appli
+- Interface graphique, navigateur HuggingFace intégré, mode serveur
+- **Les interfaces web sont des clones ChatGPT auto-hébergés — même surface conversationnelle, mais pointant vers un runtime sur votre propre machine ou réseau local.** Elles conviennent particulièrement pour un accès multi-appareils ou un usage en équipe. Open WebUI est un choix courant pour l\'auto-
+- Interface auto-hébergée de style ChatGPT avec RAG intégré
+- LobeHub Community License
+- **Les intégrations IDE et les éditeurs de code IA-first connectent un LLM local à votre éditeur via des API compatibles OpenAI.** Le choix dépend du workflow : autocomplétion dans l\'éditeur (Twinny), éditions autonomes par agent (Cline, OpenHands) ou environnements IDE complets (PearAI, Windsurf). 
+- Éditeur de code IA-first — prise en charge locale limitée, requêtes pouvant passer par les serveurs de l\'éditeur
+- Assistant de code IA ; offres Free et Pro arrêtées en juillet 2025
+- Éditeur de code IA-first — prise en charge locale limitée, requêtes pouvant passer par les serveurs de l\'éditeur
+- Intégrations IDE : Twinny pour l\'autocomplétion inline dans VS Code, Cline pour les modifications autonomes par agent, PearAI et Windsurf pour des environnements IDE complets IA-first — la plupart pouvant se connecter à Ollama via l\'API compatible OpenAI.
+- **Les outils terminal et CLI connectent un LLM local à votre shell et à vos workflows en ligne de commande.** Aider est conçu pour l\'édition de code native git en terminal ; ShellGPT, aichat et tgpt encapsulent des LLM locaux pour la génération de commandes et le chat ; Blackbox AI prolonge ce modè
+- **Les systèmes [RAG (Retrieval-Augmented Generation)](/fr/prompt-engineering/rag-explained) combinent un LLM local avec un modèle d\'embedding et un store vectoriel pour que le modèle puisse répondre à partir de vos propres documents.** La distinction est entre les applications clés en main (Anythin
+- RAG personnel tout-en-un avec espaces de travail
+- **Les frameworks d\'agents transforment les appels LLM en une seule passe en workflows multi-étapes — planifier, agir, observer, répéter.** LangChain reste la valeur par défaut généraliste ; CrewAI et AutoGen se spécialisent dans les setups multi-agents basés sur les rôles ; LangGraph est le bon cho
+- **Les systèmes de reconnaissance vocale (STT) convertissent l\'audio en texte avec des modèles locaux, sans dépendance au cloud.** Whisper.cpp et faster-whisper sont très utilisés pour la STT locale ; tous deux dérivent de Whisper d\'OpenAI mais sont optimisés pour l\'efficacité CPU/GPU. Ils forment
+- Assistant vocal macOS, hors ligne selon l\'éditeur, utilisant Llama 3.2 3B via Metal, Whisper et Kokoro
+- **Les clients mobiles exécutent un modèle quantifié directement sur le téléphone via Apple Neural Engine, Qualcomm NPU ou inférence CPU pure.** Le projet MLC LLM est la couche fondatrice ; les applications grand public (PocketPal AI, Private LLM, LLM Farm, Layla) l\'encapsulent dans une interface de
+- Assistant IA local pour iPhone/iPad/Mac, hors ligne selon l\'éditeur
+- **Les systèmes de génération d\'images et d\'IA visuelle créent des images, des vidéos et du contenu visuel entièrement sur votre propre matériel.** Stable Diffusion est la base ; ComfyUI et AUTOMATIC1111 WebUI sont des interfaces très utilisées ; Invoke AI privilégie l\'expérience utilisateur ; Foo
+- Modèle fondateur à poids ouverts de génération d\'images
+- Interface web pour Stable Diffusion
+- [github.com/mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
+- Interface officielle Stability AI avec support multi-modèles — le développement continue sous le nom SwarmUI
+- [LM Studio Documentation](https://lmstudio.ai/docs) — Référence des fonctionnalités de LM Studio.
+- [Open WebUI Documentation](https://docs.openwebui.com/) — Référence des fonctionnalités d\'Open WebUI.
+- [awesome-local-ai GitHub](https://github.com/janhq/awesome-local-ai) — Inventaire communautaire utilisé comme vérification de l\'inclusion des projets.
+- Oui — la plupart des stacks combinent 2 à 4 outils. Une configuration courante : Ollama comme runtime, Open WebUI pour le chat, AnythingLLM pour le chat sur documents et Cline pour le codage — les quatre s\'appuient sur la même instance Ollama sur une seule machine. Le tableau « Stacks courants en p
+- Quelques-uns : LM Studio, Msty, Layla et Cursor sont propriétaires — généralement gratuits à l\'usage mais non redistribuables, et les conditions commerciales varient. Private LLM est payant. Les outils sous licence AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) aut
+- GGUF est le format natif de llama.cpp et tout outil qui s\'appuie dessus (Ollama, LM Studio, Jan, GPT4All, KoboldCpp, Llamafile). vLLM charge directement les poids Hugging Face (y compris AWQ) ; TensorRT-LLM, ExLlamaV2 et MLX-LM utilisent leurs propres formats convertis. ExLlamaV2 utilise la quantif
+- GPT4All s\'installe en un clic et fonctionne avec 8 Go de RAM, même si ses propres mises à jour ont ralenti récemment. LM Studio et Jan s\'utilisent sans terminal, et Jan est conçu pour exécuter les modèles en local. Pour discuter avec vos documents sans ligne de commande, AnythingLLM intègre cette 
+- Stable Diffusion, ComfyUI, Invoke AI et AUTOMATIC1111 WebUI peuvent fonctionner sur votre matériel local. D\'autres outils de la catégorie utilisent aussi des services cloud (OpenShorts utilise Gemini par défaut). Stable Diffusion nécessite 6+ Go de VRAM (RTX 3060, RTX 4060 ou équivalent) ; Fooocus 
+- PocketPal AI (MIT) fonctionne sur iOS et Android, AnythingLLM Mobile (GPL-3.0) est proposé pour Android ; les deux sont gratuits et open source. Private LLM (payant) et Locally AI (gratuit) couvrent iPhone et Mac, et Layla (freemium) est disponible sur Android et iOS.0). Enchanted (gratuit, Apache 2
+- [Meilleurs programmes d'affiliation pour développeurs IA : gagnez en construisant (2026)](/fr/power-local-llm/best-affiliate-tools-ai-developers-2026) -- guide des programmes d\'affiliation ; revenus non garantis
+- まずランタイムから始めてください。多くの人にはOllamaが手早く始められる選択肢です。低レベル制御が必要ならllama.cpp、複数ユーザーへの提供が必要ならvLLMを選びます。チャット用にデスクトップアプリ（LM Studio、Jan、GPT4All）またはWeb UI（Open WebUI、LibreChat）を追加します。エディタやターミナルでの自動補完やチャットが必要ならコーディングツール（PearAI、Cline、Aider — Continue.devは提供終了）を追加します。自分のドキュメントとチャットしたいならRAGシステム（AnythingLLM、PrivateGPT、Op
+- まずランタイムを選ぶ — Ollama（コマンド1つで導入）、llama.cpp（基盤）、vLLM（マルチユーザーサービング）でほとんどのユースケースをカバー。
+- RAG用：AnythingLLM（ドキュメントチャット内蔵）、PrivateGPT（オフライン重視）、Open WebUI（チャットUIにRAG内蔵）。
+- モバイル用：AndroidはPocketPal AI、iOSはPrivate LLM — いずれもフラッグシップ機で実用的な2-4Bモデルを動作。
+- **ライセンスは商用利用で重要。** 多くのプロジェクトがMITまたはApache 2.0を採用しています。AGPLは一部のUI（text-generation-webui、KoboldCpp、SillyTavern）に見られます — 個人利用は問題なし、商用デプロイは要確認。
+- **マルチツールスタックが標準的。** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusionは1台のマシンでチャット・RAG・コーディング・画像生成をカバーします。下の「実用的なスタック構成」テーブルに組み合わせの例を掲載しています。
+- **ランタイムはモデルの重みをメモリに読み込み、プロンプトをトークンに変換するエンジンです。** ローカルLLMスタックの最初の選択肢であり、その上のすべて（デスクトップアプリ、Web UI、コーディング統合）を制約します。OllamaはOpenAI互換APIとコマンド1つのインストールを備え、2026年によく使われる入り口です。llama.cppは他の多くのツールの基盤C++エンジン。vLLMはGPU上で複数ユーザーの同時リクエストを処理する場合の選択肢です。 自前のハードウェアでランタイムを動かす代わりにGPUを借りたい場合は、[クラウドGPUプロバイダー](/ja/power-local
+- コマンド1つでインストール、OpenAI互換API、豊富なモデルライブラリ
+- **デスクトップアプリはランタイムをチャットインターフェースとモデルブラウザでラップします。** ターミナル操作不要でダウンロード・クリック・チャットができるため、ほとんどの非技術系ユーザーの出発点です。LM Studio、Jan、GPT4Allはよく知られた選択肢です。AnythingLLMはデスクトップアプリとRAG層を兼ねています。Open Interpreterは特殊なケースで、OpenAIのCodexから派生したRustベースのコーディングエージェントであり、単一のホスト型APIではなくオープンモデル向けに作られています。
+- HuggingFaceモデルブラウザ内蔵のGUI。サーバーモード対応
+- **Web UIはセルフホスト型ChatGPTクローンです** — 同じ会話インターフェースを、自分のマシンまたはLAN上のランタイムに向けます。マルチデバイスアクセスやチームでの利用に最適です。Open WebUIはセルフホストでよく使われる選択肢で、LibreChatがチーム機能の代替、SillyTavernが専用のロールプレイUIです。
+- LobeHub Community License
+- **IDE統合とAIファーストのコードエディターは、OpenAI互換APIを介してローカルLLMをエディタに接続します。** 選択はワークフロー次第です：エディタ内自動補完（Twinny）、自律エージェント編集（Cline、OpenHands）、完全なIDE環境（PearAI、Windsurf）。多くはOpenAI Chat Completionsプロトコルに対応するランタイムで動作します。2026年最も一般的なバックエンドはOllamaです。
+- AIファーストのコードエディター — ローカルモデル対応は限定的で、リクエストが提供元サーバーを経由する場合あり
+- AIコーディングアシスタント。FreeとProプランは2025年7月に終了
+- AIファーストのコードエディター — ローカルモデル対応は限定的で、リクエストが提供元サーバーを経由する場合あり
+- IDE統合：TwinnyはVS Codeでのインライン自動補完、Clineは自律エージェントによるファイル編集、PearAIとWindsurfは完全なAIファーストIDE環境を提供 — 多くはOllamaのOpenAI互換APIで接続可能。
+- **ターミナル・CLIツールは、ローカルLLMをシェルとコマンドライン作業に接続します。** Aiderはターミナルでのgitネイティブなコード編集向けに作られています。ShellGPT、aichat、tgptはコマンド生成とチャット用にローカルLLMをラップします。Blackbox AIが同じパターンを拡張します。すべてOpenAI互換APIで動作します — ローカルで動くOllamaを指定してください。
+- **[RAG（Retrieval-Augmented Generation）](/ja/prompt-engineering/rag-explained)システムはローカルLLMをembeddingモデルとベクターストアと組み合わせ、自分のドキュメントから回答できるようにします。** ターンキーアプリ（AnythingLLM、PrivateGPT、Khoj）とフレームワークライブラリ（LlamaIndex、Haystack、txtai）に分かれます。RAGFlowは、引用精度が求められる文書の検索に重点を置いています。
+- **エージェントフレームワークはワンショットLLM呼び出しをマルチステップワークフローに変換します** — 計画・実行・観察・繰り返し。LangChainが汎用デフォルトとして残っています。CrewAIとAutoGenはロールベースのマルチエージェントセットアップに特化。LangGraphは長時間フロー全体でのステート管理が重要な場合に適しています。以下のフレームワークの多くはローカルのOllamaバックエンドを利用できます。各プロジェクトのドキュメントを確認してください。
+- **音声認識（STT）システムは、クラウド接続なしでローカルモデルを使って音声入力をテキストに変換します。** Whisper.cppとfaster-whisperはローカルSTTで広く使われています。どちらもOpenAIのWhisperをベースに、CPU/GPU効率向けに最適化されています。この層が完全オフライン音声アシスタントの入力側を構成します。
+- macOS音声アシスタント（開発元によればオフライン動作）。Metal経由のLlama 3.2 3B、Whisper、Kokoroを使用
+- **モバイルクライアントはApple Neural Engine、Qualcomm NPU、またはCPU推論を使って量子化モデルをスマートフォン上で直接実行します。** MLC LLMプロジェクトが基盤層です。コンシューマーアプリ（PocketPal AI、Private LLM、LLM Farm、Layla）がチャットUIでラップしています。2026年のフラッグシップ機は2-4Bモデルを実用的な速度（8〜15トークン/秒、目安。端末と量子化により異なる）で実行します。7Bはハイエンド機でギリギリ実行可能な範囲です。
+- iPhone/iPad/Mac向けローカルAIアシスタント（開発元によればオフライン動作）
+- **画像生成・ビジュアルAIシステムは自分のハードウェアだけで画像・動画・ビジュアルコンテンツを生成します。** Stable Diffusionが基盤です。ComfyUIとAUTOMATIC1111 WebUIは広く使われているUIです。Invoke AIはユーザー体験を重視しています。FooocusとStableSwarmUIはワークフローを簡略化します。ControlNetは精密な制御を追加します。Real-ESRGANはアップスケーリングを担当します。AnimateDiffは動画を生成します。すべてVRAM 6〜24GBのコンシューマーGPUで動作します。
+- Stable Diffusion向けWeb UI — 2025年以降リリースなし（19か月以上）
+- [github.com/mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
+- マルチモデル対応の公式Stability AI UI — 開発はSwarmUIとして継続
+- [awesome-local-ai GitHubリスト](https://github.com/janhq/awesome-local-ai) — プロジェクト掲載の健全性チェックに使用するコミュニティ管理インベントリ。
+- はい — ほとんどのスタックは2〜4つのツールを組み合わせます。一般的な構成：Ollamaをランタイムに、Open WebUIをチャットに、AnythingLLMをドキュメントチャットに、Clineをコーディングに — 4つすべてが1台のマシン上の同じOllamaインスタンスを使います。「実用的なスタック構成」テーブルに組み合わせの例を掲載しています。
+- 一部あります：LM Studio、Msty、Layla、Cursorはプロプライエタリ — 通常は無料使用可能ですが再配布不可で、商用条件はベンダーによって異なります。Private LLMは有料です。AGPLライセンスのツール（KoboldCpp、text-generation-webui、SillyTavern、Khoj、Copilot for Obsidian）は商用利用が可能ですが、改変してネットワーク経由で他者に提供する場合は、改変後のソースコードを公開する必要があります。Apache 2.0とMITのプロジェクト（大多数）は、著作権表示とライセンス表示を保持すれば商用利用できます。
+- GGUFはllama.cppとそれをラップするツール（Ollama、LM Studio、Jan、GPT4All、KoboldCpp、Llamafile）のネイティブ形式です。vLLMはHugging Faceの重みを直接読み込めます（AWQ対応）。TensorRT-LLM、ExLlamaV2、MLX-LMは独自の変換形式を使用します。ExLlamaV2はEXL2量子化を使用。MLX-LMはMLX変換済み重みを使用します。
+- GPT4Allはワンクリックでインストールでき、8GB RAMで動作しますが、最近は独自のアップデート頻度が落ちています。LM StudioとJanはターミナル不要で使え、Janはモデルをローカルで実行する設計です。コマンドラインを使わずにドキュメントチャットをするなら、AnythingLLMにはその機能が内蔵されています。4つすべてが上のデスクトップGUIアプリカテゴリに掲載されています。
+- Stable Diffusion、ComfyUI、Invoke AI、AUTOMATIC1111 WebUIはローカルハードウェアで実行できます。同カテゴリの一部のツールはクラウドサービスも使用します（OpenShortsは標準でGeminiを使用）。Stable Diffusionには6GB以上のVRAM（RTX 3060、RTX 4060など）が必要です。Fooocusなどの最適化UIは4〜6GBのカードでも動作します。Real-ESRGANは生成画像をアップスケールし、ControlNetは空間的な制御（エッジ・ポーズ・深度マップ）を追加、AnimateDiffはテキストから動画を生成し
+- PocketPal AI（MIT）はiOSとAndroidで動作し、AnythingLLM Mobile（GPL-3.0）はAndroid向けに提供されています。どちらも無料のオープンソースです。Private LLM（有料）とLocally AI（無料）はiPhoneとMacに対応し、Layla（フリーミアム）はAndroidとiOSで利用できます。0）です。Enchanted（無料、Apache 2.0）、Private LLM（有料）、Locally AI（フリーミアム）はiPhoneとMacに対応し、Layla（フリーミアム）はAndroid専用です。ハイエンドのスマートフォンでは、2
+- [AIデベロッパー向けアフィリエイトプログラム完全ガイド：開発しながら稼ぐ（2026年）](/ja/power-local-llm/best-affiliate-tools-ai-developers-2026) -- アフィリエイトプログラムの解説。収益は保証されません
+- 大类别：运行与部署（Ollama、llama.cpp、vLLM）将token送入模型；聊天与助手（LM Studio、Jan、GPT4All、Open WebUI）将运行时封装进桌面或浏览器聊天界面；代码与开发（Cline、LangChain、CrewAI）将本地模型接入代码编辑器，或将调用串联成多步骤智能体工作流；知识与检索（AnythingLLM、PrivateGPT）使模型能够回答基于自有文档的问题；语音与音频（Whisper.cpp、Piper）将能力延伸至文本以外；图像与视频（Stable Diffusion、ComfyUI、Invoke AI）负责视觉AI任务；训练与运维涵盖微调、
+- 从运行时开始——对大多数人来说，Ollama是快速上手的方式，llama.cpp适合需要最底层控制的场景，vLLM适合需要为多用户提供服务的场景。在上层叠加桌面应用（LM Studio、Jan、GPT4All）或Web界面（Open WebUI、LibreChat）用于聊天。如果需要编辑器或终端内自动补全和聊天，添加编程工具（PearAI、Cline、Aider——Continue.dev已停止维护）。如果需要基于自有文档的问答，添加RAG系统（AnythingLLM、PrivateGPT、Open WebUI内置RAG）。如果需要多步骤编排，添加智能体框架（LangChain、CrewAI）
+- 优先选择运行时——Ollama（一条命令安装）、llama.cpp（基础引擎）或vLLM（多用户服务）覆盖大多数使用场景。
+- 文档问答：AnythingLLM（内置文档问答）、PrivateGPT（偏离线）、Open WebUI（聊天界面内置RAG）。
+- 移动端：Android选PocketPal AI，iOS选Private LLM——均可在旗舰手机上实际运行2-4B模型。
+- **商业使用时许可证至关重要。**许多项目采用MIT或Apache 2.0许可证。少数Web界面（text-generation-webui、KoboldCpp、SillyTavern）采用AGPL——个人使用无碍，商业部署前需仔细评估。下方"许可证"列已明确列出每个项目的许可证。
+- **多工具组合技术栈是常态。**Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion在单台机器上即可同时覆盖聊天、RAG、编程和图像生成需求。下方"常见实用技术栈"表格列出了组合示例。
+- **运行时是将模型权重加载到内存、将提示词转换为token的核心引擎。**它是本地LLM技术栈的第一个决策，也制约着上层所有组件——每个桌面应用、Web界面和编程助手最终都会调用某个运行时。Ollama是2026年常见的入门选择，原因在于它提供OpenAI兼容API并支持一条命令安装；llama.cpp是大多数其他工具底层的C++引擎；vLLM是在真实GPU上为多用户提供并发服务的首选。 如果想租用GPU,而不是在自己的硬件上运行运行时,请参阅[云GPU提供商](/zh/power-local-llm/best-cloud-gpu-providers);[Runpod GPU云评测](/zh/
+- 一条命令安装，OpenAI兼容API，庞大的模型库
+- **桌面应用将运行时封装成聊天界面和模型浏览器。**它们是大多数非技术用户的起点，因为无需命令行操作——下载、点击、开始聊天。LM Studio、Jan和GPT4All是知名的选择；AnythingLLM兼具桌面应用和RAG层的双重功能；Open Interpreter是个特例——它是从OpenAI的Codex分叉而来的Rust编码代理，面向开源模型打造，而非单一托管API。
+- 图形界面，内置HuggingFace模型浏览器，支持服务器模式
+- **Web界面是自托管的ChatGPT替代方案——相同的对话界面，但指向运行在本地机器或局域网上的运行时。**当需要多设备访问（笔记本、手机、平板同时连接一台服务器）或团队共用时，它们是自然之选。Open WebUI是常见的自托管选择，LibreChat是团队功能替代方案，SillyTavern专注角色扮演场景。
+- LobeHub Community License
+- **IDE集成与AI优先代码编辑器通过OpenAI兼容API将本地LLM接入编辑器。**具体选择取决于工作流：编辑器内自动补全（Twinny）、自主智能体编辑（Cline、OpenHands），或完整IDE环境（PearAI、Windsurf）。大多可与支持OpenAI Chat Completions协议的运行时配合使用——Ollama是2026年最常见的后端。
+- AI优先代码编辑器 — 本地模型支持有限，请求可能经过厂商服务器
+- AI编程助手；Free和Pro套餐已于2025年7月停止
+- AI优先代码编辑器 — 本地模型支持有限，请求可能经过厂商服务器
+- IDE集成对比：Twinny用于VS Code行内自动补全，Cline用于自主智能体文件编辑，PearAI和Windsurf提供完整的AI优先IDE环境——大多可通过OpenAI兼容API连接Ollama。
+- **终端与CLI工具将本地LLM接入您的Shell和命令行工作流。**Aider专为终端中的git原生代码编辑而设计；ShellGPT、aichat和tgpt封装本地LLM用于命令生成和聊天；Blackbox AI延续了同样的模式。均可与OpenAI兼容API配合使用——指向本地运行的Ollama即可。
+- **[RAG（检索增强生成）](/zh/prompt-engineering/rag-explained)系统将本地LLM与嵌入模型和向量数据库结合，使模型能够基于自有文档进行问答。**主要分为两类：开箱即用的应用（AnythingLLM、PrivateGPT、Khoj）和可二次开发的框架库（LlamaIndex、Haystack、txtai）。RAGFlow专注于需要引用级精确检索的文档。
+- **智能体框架将单次LLM调用转变为多步骤工作流——计划、行动、观察、循环。**LangChain仍是通用默认选择；CrewAI和AutoGen专注于基于角色的多智能体场景；LangGraph在长时运行流程中的状态管理方面表现更优。以下许多框架可配置使用本地Ollama后端；请查阅各项目文档。
+- **语音转文字系统使用本地模型将音频输入转换为文本，无需依赖云端。**Whisper.cpp和faster-whisper是常用的本地STT工具；两者均基于OpenAI的Whisper，但针对CPU/GPU效率做了优化。二者构成全离线语音助手的输入端。
+- macOS语音助手（开发方称可离线运行），通过Metal运行Llama 3.2 3B，配合Whisper和Kokoro
+- **移动端客户端使用Apple Neural Engine、高通NPU或纯CPU推理直接在手机上运行量化模型。**MLC LLM是基础层；消费级应用（PocketPal AI、Private LLM、LLM Farm、Layla）在其上封装了聊天界面。2026年旗舰手机以实用速度（8-15 tokens/秒，约值，因设备和量化而异）运行2-4B模型；7B模型对顶级硬件来说处于可行性边缘。
+- iPhone/iPad/Mac本地AI助手（开发方称可离线运行）
+- **图像生成与视觉AI系统完全在自有硬件上生成图像、视频等视觉内容。**Stable Diffusion是基础模型；ComfyUI和AUTOMATIC1111 WebUI是广泛使用的两款UI；Invoke AI专注于用户体验；Fooocus和StableSwarmUI简化了工作流程；ControlNet增加了精确控制能力；Real-ESRGAN负责图像放大；AnimateDiff用于生成视频。以上工具均可在配备6-24 GB显存的消费级GPU上运行。
+- Stable Diffusion的Web UI——自2025年起无新版本发布（19+个月）
+- [github.com/mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
+- Stability AI官方UI，支持多模型——以SwarmUI之名继续开发
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — 用于验证项目纳入范围的社区维护清单。
+- 可以——大多数技术栈会组合2-4个工具。常见配置：Ollama作为运行时，Open WebUI用于聊天，AnythingLLM用于文档问答，Cline用于编程——这四个工具可在单台机器上同时运行，共享同一个Ollama实例。上方"常见实用技术栈"表格列出了组合示例。
+- 部分工具有限制：LM Studio、Msty、Layla和Cursor是闭源软件——通常免费使用但不可再分发，商业条款各异。Private LLM需付费。AGPL许可的工具（KoboldCpp、text-generation-webui、SillyTavern、Khoj、Copilot for Obsidian）允许商业使用，但如果修改后通过网络向他人提供服务，必须公开修改后的源代码。Apache 2.0和MIT项目（占多数）允许商业使用，前提是保留版权和许可声明。Open WebUI、LobeChat等部分项目采用带附加条件的自有许可证，请查看各项目的许可证文件。
+- GGUF是llama.cpp及所有基于它的工具（Ollama、LM Studio、Jan、GPT4All、KoboldCpp、Llamafile）的原生格式。vLLM可直接加载Hugging Face权重（含AWQ）；TensorRT-LLM、ExLlamaV2和MLX-LM使用各自的转换格式。ExLlamaV2使用EXL2量化。MLX-LM使用MLX转换后的权重。
+- GPT4All一键即可安装，8 GB内存就能运行，不过其自身的更新节奏近期有所放缓。LM Studio和Jan无需使用终端，Jan按本地运行模型的方式设计。如果想不用命令行做文档问答，AnythingLLM内置了这一功能。以上四款均列于上方桌面图形界面应用类别中。
+- Stable Diffusion、ComfyUI、Invoke AI和AUTOMATIC1111 WebUI可在本地硬件上运行。该类别中的部分其他工具也使用云服务（OpenShorts默认使用Gemini）。Stable Diffusion需要6 GB以上显存（RTX 3060、RTX 4060或同等级别）；Fooocus等优化后的UI可在4-6 GB显存的显卡上运行。Real-ESRGAN用于放大生成的图像；ControlNet提供空间控制（边缘、姿态、深度图）；AnimateDiff可根据文本生成视频。图像生成在您自己的硬件上运行。不过应用仍可能联网下载模型、检查更新或提供可选的在线功能，
+- PocketPal AI（MIT）支持iOS和Android，AnythingLLM Mobile（GPL-3.0）提供Android版，两者均免费开源。Private LLM（付费）和Locally AI（免费）支持iPhone和Mac，Layla（免费增值）支持Android和iOS。0）。Enchanted（免费，Apache 2.0）、Private LLM（付费）和Locally AI（免费增值）支持iPhone和Mac，Layla（免费增值）仅支持Android。在旗舰手机上，2–4B参数的模型可以达到可用的速度。
+- [AI开发者最佳联盟计划：边开发边赚钱（2026）](/zh/power-local-llm/best-affiliate-tools-ai-developers-2026) -- 联盟计划指南；收益不作保证
+-  categorías: Ejecución y despliegue (Ollama, llama.cpp, vLLM) procesa tokens a través del modelo; Chat y asistentes (LM Studio, Jan, GPT4All, Open WebUI) envuelven un runtime en una interfaz de chat, como app de escritorio o en el navegador; Código y desarrollo (Cline, LangChain, CrewAI) conecta un 
+- Comienza con un runtime — Ollama es una forma rápida de empezar para la mayoría, llama.cpp si quieres el control más bajo nivel, vLLM si necesitas servir múltiples usuarios. Agrega una app de escritorio (LM Studio, Jan, GPT4All) o interfaz web (Open WebUI, LibreChat) para el chat. Agrega una herrami
+- Elige primero un runtime — Ollama (instalación con un comando), llama.cpp (fundamental) o vLLM (serving multiusuario) cubren la mayoría de los casos de uso.
+- Para RAG: AnythingLLM (chat de documentos integrado), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro de la interfaz de chat).
+- Para móvil: PocketPal AI en Android, Private LLM en iOS — todos ejecutan modelos 2-4B realmente útiles en teléfonos de gama alta.
+- **La licencia importa para el uso comercial.** Muchos proyectos usan MIT o Apache 2.0. AGPL aparece en algunas interfaces (text-generation-webui, KoboldCpp, SillyTavern) — perfecto para uso personal, más deliberado para despliegues comerciales. La columna "Licencia" a continuación nombra cada una ex
+- **Los stacks multiherramienta son la norma.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion es una configuración de una sola máquina que cubre chat, RAG, código y generación de imágenes. La tabla "Stacks comunes en producción" a continuación nombra las combinaciones que se usan en 202
+- **Un runtime es el motor que carga los pesos del modelo en memoria y convierte prompts en tokens.** Es la primera decisión en un stack LLM local y la que condiciona todo lo que está por encima — cada app de escritorio, interfaz web y asistente de código llama en última instancia a un runtime. Ollama
+- Instalación con un comando, API compatible con OpenAI, gran biblioteca de modelos
+- **Las apps de escritorio envuelven un runtime en una interfaz de chat y un explorador de modelos.** Son donde la mayoría de los usuarios no técnicos comienzan porque no hay paso de terminal — descargar, hacer clic, chatear. LM Studio, Jan y GPT4All son opciones conocidas; AnythingLLM también funcion
+- GUI con explorador de modelos de HuggingFace integrado y modo servidor
+- **Las interfaces web son clones de ChatGPT autoalojados — la misma superficie conversacional, pero apuntando a un runtime que corre en tu propia máquina o LAN.** Son la opción natural cuando quieres acceso multidispositivo (laptop, teléfono, tablet apuntando a un servidor) o uso en equipo. Open WebU
+- Interfaz autoalojada estilo ChatGPT con RAG integrado
+- LobeHub Community License
+- **Las integraciones IDE y los editores de código con IA nativa conectan un LLM local a tu editor mediante APIs compatibles con OpenAI.** La elección depende del flujo de trabajo: autocompletado en el editor (Twinny), ediciones de agente autónomo (Cline, OpenHands) o entornos IDE completos (PearAI, W
+- Editor de código con IA nativa — soporte local limitado; las solicitudes pueden pasar por servidores del proveedor
+- Asistente de código IA; planes Free y Pro cerrados en julio de 2025
+- Editor de código con IA nativa — soporte local limitado; las solicitudes pueden pasar por servidores del proveedor
+- Integraciones IDE: Twinny para autocompletado inline en VS Code, Cline para ediciones autónomas de agente, PearAI y Windsurf para entornos IDE completos centrados en IA — la mayoría puede conectarse a Ollama mediante la API compatible con OpenAI.
+- **Las herramientas de terminal y CLI conectan un LLM local a tu shell y a tus flujos de trabajo de línea de comandos.** Aider está diseñado para la edición de código nativa de git en terminal; ShellGPT, aichat y tgpt envuelven LLMs locales para generación de comandos y chat; Blackbox AI extiende el 
+- **Los sistemas [RAG (Retrieval-Augmented Generation)](/es/prompt-engineering/rag-explained) combinan un LLM local con un modelo de embeddings y un almacén vectorial para que el modelo pueda responder desde tus propios documentos.** La división es entre apps llave en mano (AnythingLLM, PrivateGPT, Kh
+- RAG personal todo en uno con espacios de trabajo
+- **Los frameworks de agentes convierten las llamadas de un solo paso a un LLM en flujos de trabajo de varios pasos — planificar, actuar, observar, repetir.** LangChain sigue siendo el estándar de propósito general; CrewAI y AutoGen se especializan en configuraciones multiagente basadas en roles; Lang
+- **Los sistemas de voz a texto convierten audio en texto usando modelos locales sin dependencia de la nube.** Whisper.cpp y faster-whisper son muy usados para STT local; ambos se basan en Whisper de OpenAI pero optimizados para eficiencia en CPU/GPU. Forman la mitad de entrada de los asistentes de vo
+- Asistente de voz para macOS, offline según su desarrollador, usando Llama 3.2 3B vía Metal, Whisper y Kokoro
+- **Los clientes móviles ejecutan un modelo cuantizado directamente en el teléfono usando Apple Neural Engine, Qualcomm NPU o inferencia pura de CPU.** El proyecto MLC LLM es la capa fundamental; las apps de consumo (PocketPal AI, Private LLM, LLM Farm, Layla) lo envuelven con una interfaz de chat. Lo
+- Asistente de IA local para iPhone/iPad/Mac, offline según su desarrollador
+- **Los sistemas de generación de imágenes e IA visual crean imágenes, video y contenido visual enteramente en tu propio hardware.** Stable Diffusion es la base; ComfyUI y AUTOMATIC1111 WebUI son interfaces muy utilizadas; Invoke AI se centra en la experiencia de usuario; Fooocus y StableSwarmUI simpl
+- Modelo fundacional de pesos abiertos de generación de imágenes
+- Interfaz web para Stable Diffusion — sin lanzamientos desde 2025 (19+ meses)
+- [github.com/mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
+- Interfaz oficial de Stability AI con soporte multimodelo — el desarrollo continúa como SwarmUI
+- [LM Studio Documentation](https://lmstudio.ai/docs) — referencia de funciones de LM Studio.
+- [Open WebUI Documentation](https://docs.openwebui.com/) — referencia de funciones de Open WebUI.
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — inventario mantenido por la comunidad usado como verificación de la inclusión de proyectos.
+- Sí — la mayoría de los stacks combinan 2-4 herramientas. Una configuración común: Ollama como runtime, Open WebUI para chat, AnythingLLM para chat de documentos y Cline para código — las cuatro funcionan con la misma instancia de Ollama en una sola máquina. La tabla "Stacks comunes en producción" ar
+- Algunas: LM Studio, Msty, Layla y Cursor son de código cerrado — generalmente gratuitas para usar pero no redistribuibles, y los términos comerciales varían. Private LLM es de pago. Las herramientas con licencia AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) permite
+- GGUF es el formato nativo de llama.cpp y cualquier herramienta que lo envuelva (Ollama, LM Studio, Jan, GPT4All, KoboldCpp, Llamafile). vLLM carga directamente los pesos de Hugging Face (incluido AWQ); TensorRT-LLM, ExLlamaV2 y MLX-LM usan sus propios formatos convertidos. ExLlamaV2 usa cuantización
+- GPT4All se instala con un clic y funciona con 8 GB de RAM, aunque sus propias actualizaciones se han ralentizado últimamente. LM Studio y Jan se usan sin terminal, y Jan está diseñado para ejecutar los modelos en local. Para chatear con documentos sin línea de comandos, AnythingLLM trae esa función 
+- Stable Diffusion, ComfyUI, Invoke AI y AUTOMATIC1111 WebUI pueden funcionar en hardware local. Otras herramientas de la categoría también usan servicios en la nube (OpenShorts usa Gemini por defecto). Stable Diffusion necesita 6+ GB VRAM (RTX 3060, RTX 4060 o equivalente); Fooocus y otras interfaces
+- PocketPal AI (MIT) funciona en iOS y Android, y AnythingLLM Mobile (GPL-3.0) se ofrece para Android; ambas son gratuitas y de código abierto. Private LLM (de pago) y Locally AI (gratis) cubren iPhone y Mac, y Layla (freemium) está disponible para Android e iOS.0). Enchanted (gratuita, Apache 2.0), P
+- [Mejores programas de afiliados para desarrolladores de IA: gana mientras construyes (2026)](/es/power-local-llm/best-affiliate-tools-ai-developers-2026) -- guía de programas de afiliados; ingresos no garantizados
+- Comece com um runtime — Ollama é uma forma rápida de começar para a maioria, llama.cpp se você quer o controle de mais baixo nível, vLLM se precisa servir múltiplos usuários. Adicione um app de desktop (LM Studio, Jan, GPT4All) ou interface web (Open WebUI, LibreChat) para o chat. Adicione uma ferra
+- Escolha primeiro um runtime — Ollama (instalação com um comando), llama.cpp (fundamental) ou vLLM (serving multiusuário) cobrem a maioria dos casos de uso.
+- Para RAG: AnythingLLM (chat de documentos integrado), PrivateGPT (orientado a offline), Open WebUI (RAG integrado dentro da interface de chat).
+- Para mobile: PocketPal AI no Android, Private LLM no iOS — todos executam modelos 2–4B realmente úteis em telefones de alta gama.
+- **A licença importa para uso comercial.** Muitos projetos usam MIT ou Apache 2.0. AGPL aparece em algumas interfaces (text-generation-webui, KoboldCpp, SillyTavern) — perfeito para uso pessoal, mais deliberado para implantações comerciais.
+- **Os stacks de múltiplas ferramentas são a norma.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion é uma configuração de uma única máquina que cobre chat, RAG, código e geração de imagens.
+- **Um runtime é o motor que carrega os pesos do modelo na memória e converte prompts em tokens.** É a primeira decisão em um stack LLM local e a que condiciona tudo que está acima — cada app de desktop, interface web e assistente de código chama em última instância um runtime. O Ollama é um ponto de 
+- Instalação com um comando, API compatível com OpenAI, grande biblioteca de modelos
+- **Os apps de desktop envolvem um runtime em uma interface de chat e um explorador de modelos.** São onde a maioria dos usuários não técnicos começa porque não há etapa de terminal — baixar, clicar, conversar. LM Studio, Jan e GPT4All são opções conhecidas.
+- GUI com explorador de modelos do HuggingFace integrado e modo servidor
+- **As interfaces web são clones do ChatGPT auto-hospedados — a mesma superfície conversacional, mas apontando para um runtime que roda na sua própria máquina ou LAN.** O Open WebUI é uma escolha comum para self-hosting, com LibreChat como alternativa de recursos de equipe e SillyTavern como a interfa
+- Interface auto-hospedada estilo ChatGPT com RAG integrado
+- LobeHub Community License
+- **As integrações IDE e os editores de código com IA conectam um LLM local ao seu editor via APIs compatíveis com OpenAI.** A escolha depende do fluxo de trabalho: autocompletar no editor (Twinny), edições de agente autônomo (Cline, OpenHands) ou ambientes IDE completos (PearAI, Windsurf). A maioria 
+- Editor de código com IA — suporte local limitado; solicitações podem passar por servidores do fornecedor
+- Assistente de código IA; planos Free e Pro encerrados em julho de 2025
+- Editor de código com IA — suporte local limitado; solicitações podem passar por servidores do fornecedor
+- Integrações IDE: Twinny para autocompletar inline no VS Code, Cline para edições autônomas de agente, PearAI e Windsurf para ambientes IDE completos focados em IA — a maioria pode se conectar ao Ollama via API compatível com OpenAI.
+- **As ferramentas de terminal e CLI conectam um LLM local ao seu shell e fluxos de trabalho de linha de comando.** O Aider foi projetado para edição de código nativa de git no terminal; ShellGPT, aichat e tgpt envolvem LLMs locais para geração de comandos e chat; Blackbox AI estende o padrão. Todos f
+- RAG pessoal tudo-em-um com espaços de trabalho
+- **Os sistemas de voz para texto convertem áudio em texto usando modelos locais sem dependência da nuvem.** Whisper.cpp e faster-whisper são muito usados para STT local; ambos são baseados no Whisper da OpenAI, mas otimizados para eficiência em CPU/GPU. Formam a metade de entrada dos assistentes de v
+- Assistente de voz para macOS, offline segundo o desenvolvedor, usando Llama 3.2 3B via Metal, Whisper e Kokoro
+- **Os clientes móveis executam um modelo quantizado diretamente no telefone usando Apple Neural Engine, Qualcomm NPU ou inferência pura de CPU.** O projeto MLC LLM é a camada fundamental; os apps de consumo (PocketPal AI, Private LLM, LLM Farm, Layla) o envolvem com uma interface de chat. Telefones d
+- Assistente de IA local para iPhone/iPad/Mac, offline segundo o desenvolvedor
+- **Os sistemas de geração de imagens e IA visual criam imagens, vídeos e conteúdo visual inteiramente no seu próprio hardware.** O Stable Diffusion é a base; ComfyUI e AUTOMATIC1111 WebUI são interfaces muito usadas; Invoke AI foca na experiência do usuário; Fooocus e StableSwarmUI simplificam o flux
+- Modelo fundacional de pesos abertos de geração de imagens
+- Interface web para o Stable Diffusion — sem lançamento desde 2025 (19+ meses)
+- [github.com/mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
+- Interface oficial da Stability AI com suporte a múltiplos modelos — o desenvolvimento continua como SwarmUI
+- [LM Studio Documentation](https://lmstudio.ai/docs) — referência de recursos do LM Studio.
+- [Open WebUI Documentation](https://docs.openwebui.com/) — referência de recursos do Open WebUI.
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — inventário mantido pela comunidade usado como verificação da inclusão de projetos.
+- Sim — a maioria dos stacks combina 2–4 ferramentas. Uma configuração comum: Ollama como runtime, Open WebUI para chat, AnythingLLM para chat de documentos e Cline para código — as quatro funcionam com a mesma instância do Ollama em uma única máquina. A tabela "Stacks comuns em produção" acima mostra
+- Algumas: LM Studio, Msty, Layla e Cursor são de código fechado — geralmente gratuitas para usar mas não redistribuíveis, e os termos comerciais variam. Private LLM é pago. As ferramentas com licença AGPL (KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian) permitem uso comerci
+- GGUF é o formato nativo do llama.cpp e qualquer ferramenta que o envolva (Ollama, LM Studio, Jan, GPT4All, KoboldCpp, Llamafile). O vLLM carrega diretamente os pesos do Hugging Face (incluindo AWQ); TensorRT-LLM, ExLlamaV2 e MLX-LM usam seus próprios formatos convertidos. ExLlamaV2 usa quantização E
+- O GPT4All se instala com um clique e funciona com 8 GB de RAM, embora suas próprias atualizações tenham desacelerado recentemente. LM Studio e Jan funcionam sem terminal, e o Jan foi projetado para rodar os modelos localmente. Para conversar com documentos sem linha de comando, o AnythingLLM já traz
+- Stable Diffusion, ComfyUI, Invoke AI e AUTOMATIC1111 WebUI podem rodar em hardware local. Outras ferramentas da categoria também usam serviços em nuvem (o OpenShorts usa Gemini por padrão). O Stable Diffusion precisa de 6+ GB de VRAM (RTX 3060, RTX 4060 ou equivalente); o Fooocus e outras interfaces
+- O PocketPal AI (MIT) funciona em iOS e Android, e o AnythingLLM Mobile (GPL-3.0) é oferecido para Android; ambos são gratuitos e de código aberto. Private LLM (pago) e Locally AI (gratuito) cobrem iPhone e Mac, e o Layla (freemium) está disponível para Android e iOS.0). Enchanted (gratuito, Apache 2
+- [Melhores programas de afiliados para desenvolvedores de IA: ganhe enquanto constrói (2026)](/pt/power-local-llm/best-affiliate-tools-ai-developers-2026) -- guia de programas de afiliados; ganhos não garantidos
+- ابدأ بـruntime — Ollama هو طريقة سريعة للبدء لمعظم الناس، llama.cpp إذا أردت أدنى مستوى من التحكم، vLLM إذا احتجت خدمة مستخدمين متعددين. أضف تطبيق سطح مكتب (LM Studio أو Jan أو GPT4All) أو واجهة ويب (Open WebUI أو LibreChat) للدردشة. أضف أداة كود (PearAI أو Cline أو Aider — علماً بأن Continue.dev مت
+- اختر runtime أولاً — Ollama (تثبيت بأمر واحد) أو llama.cpp (الأساسي) أو vLLM (serving متعدد المستخدمين) تغطي معظم حالات الاستخدام.
+- لـRAG: AnythingLLM (دردشة مستندات مدمجة)، PrivateGPT (موجَّه للعمل دون اتصال)، Open WebUI (RAG مدمج داخل واجهة الدردشة).
+- للمحمول: PocketPal AI على Android، Private LLM على iOS — كلها تشغِّل نماذج 2-4B مفيدة فعلاً على الهواتف الراقية.
+- **الترخيص مهم للاستخدام التجاري.** تستخدم مشاريع كثيرة رخصة MIT أو Apache 2.0. AGPL يظهر في بعض الواجهات (text-generation-webui وKoboldCpp وSillyTavern) — مثالي للاستخدام الشخصي، يتطلب تأملاً أكثر للنشر التجاري.
+- **الـstacks متعددة الأدوات هي القاعدة.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion هو إعداد جهاز واحد يغطي الدردشة وRAG والكود وتوليد الصور.
+- **الـruntime هو المحرك الذي يحمِّل أوزان النموذج في الذاكرة ويحوِّل الأوامر إلى رموز.** هو القرار الأول في stack النماذج اللغوية المحلية والذي يُحدِّد كل ما فوقه — كل تطبيق سطح مكتب وواجهة ويب ومساعد كود يستدعي في النهاية runtime. يُعد Ollama نقطة انطلاق شائعة في 2026 لأنه يتضمن API متوافقة مع OpenA
+- تثبيت بأمر واحد وAPI متوافقة مع OpenAI ومكتبة نماذج كبيرة
+- **تُغلِّف تطبيقات سطح المكتب runtime في واجهة دردشة ومستعرض نماذج.** هي حيث يبدأ معظم المستخدمين غير التقنيين لأنه لا يوجد خطوة طرفية — تنزيل ونقر ودردشة. LM Studio وJan وGPT4All خيارات معروفة؛ AnythingLLM يعمل أيضاً كتطبيق سطح مكتب وطبقة RAG.
+- واجهة رسومية مع مستعرض نماذج HuggingFace مدمج ووضع خادم
+- **واجهات الويب هي استنساخات ChatGPT مستضافة ذاتياً — نفس السطح المحادثاتي، لكنها موجَّهة نحو runtime يعمل على جهازك أو شبكتك المحلية.** هي الخيار الطبيعي عند الرغبة في وصول متعدد الأجهزة أو الاستخدام الجماعي. يُعد Open WebUI خياراً شائعاً للاستضافة الذاتية، مع LibreChat كبديل لميزات الفريق وSillyTav
+- واجهة مستضافة ذاتياً بطراز ChatGPT مع RAG مدمج
+- LobeHub Community License
+- **تربط تكاملات IDE ومحررات الكود القائمة على الذكاء الاصطناعي نموذجاً لغوياً محلياً بمحررك عبر APIs متوافقة مع OpenAI.** يعتمد الاختيار على سير العمل: الإكمال التلقائي في المحرر (Twinny)، أو تعديلات العميل الذكي المستقل (Cline وOpenHands)، أو بيئات IDE كاملة (PearAI وWindsurf). يعمل معظمها مع أي run
+- محرر كود قائم على الذكاء الاصطناعي — الدعم المحلي محدود وقد تمر الطلبات عبر خوادم المزوّد
+- مساعد كود بالذكاء الاصطناعي؛ أُوقفت خطتا Free وPro في يوليو 2025
+- محرر كود قائم على الذكاء الاصطناعي — الدعم المحلي محدود وقد تمر الطلبات عبر خوادم المزوّد
+- تكاملات IDE: Twinny للإكمال التلقائي المضمَّن في VS Code، Cline لتعديلات الملفات بواسطة عميل ذكي مستقل، وPearAI وWindsurf لبيئات IDE كاملة تركز على الذكاء الاصطناعي — يمكن لمعظمها الاتصال بـOllama عبر API متوافقة مع OpenAI.
+- **تربط أدوات الطرفية وCLI نموذجاً لغوياً محلياً بصدفتك (shell) وسير عمل سطر الأوامر.** صُمِّم Aider لتحرير الكود المتوافق أصلياً مع git في الطرفية؛ ShellGPT وaichat وtgpt تُغلِّف النماذج اللغوية المحلية لتوليد الأوامر والدردشة؛ Blackbox AI يوسِّع النمط نفسه. تعمل جميعها مع APIs متوافقة مع OpenAI — و
+- RAG شخصي متكامل مع مساحات عمل
+- **تُحوِّل أنظمة تحويل الصوت إلى نص إدخال الصوت إلى نص باستخدام نماذج محلية دون اعتماد على السحابة.** يُستخدم Whisper.cpp وfaster-whisper على نطاق واسع في STT المحلي؛ كلاهما مبني على Whisper من OpenAI لكن محسَّن لكفاءة CPU/GPU. يشكِّلان النصف الخاص بالإدخال من المساعدات الصوتية العاملة بدون اتصال بال
+- مساعد صوتي لـmacOS يعمل دون اتصال بحسب مطوّره، باستخدام Llama 3.2 3B عبر Metal وWhisper وKokoro
+- **تُشغِّل العملاء المحمولة نموذجاً مُكمَّماً مباشرة على الهاتف باستخدام Apple Neural Engine أو Qualcomm NPU أو استدلال CPU خالص.** مشروع MLC LLM هو الطبقة الأساسية؛ تطبيقات المستهلكين (PocketPal AI وPrivate LLM وLLM Farm وLayla) تُغلِّفه بواجهة دردشة. الهواتف الراقية في 2026 تشغِّل نماذج 2-4B بسرعات
+- مساعد ذكاء اصطناعي محلي لأجهزة iPhone/iPad/Mac، يعمل بلا اتصال بحسب مطوّره
+- **تُنشئ أنظمة توليد الصور والذكاء الاصطناعي البصري صوراً وفيديو ومحتوى بصرياً بالكامل على أجهزتك الخاصة.** Stable Diffusion هو الأساس؛ ComfyUI وAUTOMATIC1111 WebUI واجهتان واسعتا الاستخدام؛ يركز Invoke AI على تجربة المستخدم؛ يبسِّط Fooocus وStableSwarmUI سير العمل؛ يضيف ControlNet تحكماً دقيقاً؛ يتو
+- نموذج توليد صور تأسيسي بأوزان مفتوحة
+- واجهة ويب لـStable Diffusion — لا إصدار منذ 2025 (19+ شهراً)
+- [github.com/mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
+- واجهة Stability AI الرسمية بدعم نماذج متعددة — يستمر التطوير باسم SwarmUI
+- [LM Studio Documentation](https://lmstudio.ai/docs) — مرجع ميزات LM Studio.
+- [Open WebUI Documentation](https://docs.openwebui.com/) — مرجع ميزات Open WebUI.
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — مخزون يحتفظ به المجتمع يُستخدم كتحقق من إدراج المشاريع.
+- بعضها: LM Studio وMsty وLayla وCursor هي مغلقة المصدر — مجانية للاستخدام عموماً لكن غير قابلة لإعادة التوزيع. Private LLM مدفوعة. تسمح الأدوات المرخّصة بـAGPL (KoboldCpp وtext-generation-webui وSillyTavern وKhoj وCopilot for Obsidian) بالاستخدام التجاري، لكن إذا عدّلتها وقدّمتها للآخرين عبر شبكة فعل
+- يُثبَّت GPT4All بنقرة واحدة ويعمل بذاكرة 8 GB RAM، وإن كانت وتيرة تحديثاته قد تباطأت مؤخراً. يعمل LM Studio وJan دون الحاجة إلى الطرفية، وقد صُمِّم Jan لتشغيل النماذج محلياً. وللدردشة مع المستندات دون سطر الأوامر، تأتي هذه الميزة مدمجة في AnythingLLM. الأربعة مدرجة في فئة تطبيقات سطح المكتب أعلاه.
+- يمكن تشغيل Stable Diffusion وComfyUI وInvoke AI وAUTOMATIC1111 WebUI على أجهزتك المحلية. وتستخدم بعض الأدوات الأخرى في الفئة خدمات سحابية أيضاً (يستخدم OpenShorts نموذج Gemini افتراضياً). يحتاج Stable Diffusion إلى 6+ GB VRAM (RTX 3060 أو RTX 4060 أو ما يعادلها)؛ يمكن لـFooocus وواجهات محسَّنة أخرى 
+- يعمل PocketPal AI (MIT) على iOS وAndroid، ويتوفر AnythingLLM Mobile (GPL-3.0) لنظام Android، وكلاهما مجاني ومفتوح المصدر. يغطي Private LLM (مدفوع) وLocally AI (مجاني) أجهزة iPhone وMac، ويتوفر Layla (مجاني جزئياً) على Android وiOS.0). أما Enchanted (مجاني، Apache 2.0) وPrivate LLM (مدفوع) وLocally A
+- [مركز Power Local LLM](/ar/power-local-llm) — مكتبة كاملة من الأدلة لجميع الفئات.
+- [أفضل برامج الشراكة لمطوّري الذكاء الاصطناعي: اكسب وأنت تبني (2026)](/ar/power-local-llm/best-affiliate-tools-ai-developers-2026) -- دليل لبرامج الشراكة؛ الأرباح غير مضمونة
+- 런타임부터 시작하십시오. Ollama는 대부분의 사람이 빠르게 시작할 수 있는 방법입니다. 낮은 수준의 제어가 필요하다면 llama.cpp, 여러 사용자에게 서비스해야 한다면 vLLM을 선택하십시오. 채팅을 위해 데스크톱 앱(LM Studio, Jan, GPT4All) 또는 웹 UI(Open WebUI, LibreChat)를 추가하십시오. 편집기나 터미널에서 자동 완성 및 채팅이 필요하다면 코딩 도구(PearAI, Cline, Aider — Continue.dev는 단종됨)를 추가하십시오. 자신의 문서와 대화하고 싶다면 RAG 시스
+- 먼저 런타임 선택 — Ollama(명령 한 줄 설치), llama.cpp(기반), vLLM(멀티유저 서비스)으로 대부분의 사용 사례를 커버합니다.
+- RAG용: AnythingLLM(문서 채팅 내장), PrivateGPT(오프라인 중심), Open WebUI(채팅 UI 내 RAG 내장).
+- 모바일용: Android는 PocketPal AI, iOS는 Private LLM — 모두 플래그십 폰에서 실용적인 2-4B 모델 실행 가능.
+- **상업적 사용 시 라이선스가 중요합니다.** 많은 프로젝트가 MIT 또는 Apache 2.0을 사용합니다. AGPL은 일부 인터페이스(text-generation-webui, KoboldCpp, SillyTavern)에 적용됩니다 — 개인 사용에는 적합하지만 상업적 배포 시에는 더 신중하게 검토해야 합니다.
+- **멀티툴 스택이 일반적입니다.** Ollama + Open WebUI + AnythingLLM + Cline + Stable Diffusion은 채팅, RAG, 코딩, 이미지 생성을 커버하는 단일 머신 구성입니다. 아래의 "실제 사용 스택" 표에 2026년에 쓰이는 조합가 나열되어 있습니다.
+- **런타임은 모델 가중치를 메모리에 로드하고 프롬프트를 토큰으로 변환하는 엔진입니다.** 로컬 LLM 스택에서 첫 번째 결정이며 그 위의 모든 것을 결정합니다 — 데스크톱 앱, 웹 UI, 코딩 어시스턴트는 모두 결국 런타임을 호출합니다. Ollama는 2026년에 흔히 선택되는 시작점입니다. OpenAI 호환 API와 단일 명령 설치를 제공하기 때문입니다. llama.cpp는 대부분의 다른 도구 기반에 있는 C++ 엔진이며, vLLM은 실제 GPU에서 동시 사용자를 서비스해야 할 때 적합한 선택입니다. 자체 하드웨어에서 런타임을 실
+- 명령 한 줄 설치, OpenAI 호환 API, 방대한 모델 라이브러리
+- **데스크톱 앱은 런타임을 채팅 인터페이스와 모델 탐색기로 감쌉니다.** 터미널 단계가 없기 때문에 대부분의 비기술적 사용자가 시작하는 곳입니다 — 다운로드, 클릭, 채팅. LM Studio, Jan, GPT4All은 잘 알려진 선택지입니다. AnythingLLM은 데스크톱 앱이자 RAG 레이어로도 기능하며, Open Interpreter는 특수한 경우로, OpenAI의 Codex에서 파생된 Rust 기반 코딩 에이전트이며 단일 호스팅 API가 아니라 오픈 모델을 위해 만들어졌습니다.
+- HuggingFace 모델 탐색기가 내장된 GUI, 서버 모드
+- **웹 UI는 셀프호스팅 ChatGPT 클론입니다 — 동일한 대화 인터페이스지만, 직접 소유한 머신이나 LAN에서 실행되는 런타임을 가리킵니다.** 랩톱, 폰, 태블릿이 서버를 가리키는 멀티디바이스 접근이나 팀 사용에 자연스러운 선택입니다. Open WebUI는 셀프호스팅에서 흔히 선택되며, LibreChat은 팀 기능 대안, SillyTavern은 전용 롤플레이 인터페이스입니다.
+- RAG가 내장된 ChatGPT 스타일 셀프호스팅 인터페이스
+- LobeHub Community License
+- **IDE 연동 및 AI 우선 코드 편집기는 OpenAI 호환 API를 통해 로컬 LLM을 편집기에 연결합니다.** 선택은 워크플로에 따라 달라집니다: 편집기 내 자동 완성(Twinny), 자율 에이전트 편집(Cline, OpenHands), 또는 완전한 IDE 환경(PearAI, Windsurf). 대부분 OpenAI Chat Completions 프로토콜을 지원하는 런타임에서 작동합니다 — 2026년에는 Ollama가 가장 일반적인 백엔드입니다.
+- AI 우선 코드 편집기 — 로컬 모델 지원은 제한적이며 요청이 공급업체 서버를 거칠 수 있음
+- AI 코드 어시스턴트. Free·Pro 요금제는 2025년 7월 종료
+- AI 우선 코드 편집기 — 로컬 모델 지원은 제한적이며 요청이 공급업체 서버를 거칠 수 있음
+- IDE 연동: VS Code에서 인라인 자동 완성을 위한 Twinny, 자율 에이전트 파일 편집을 위한 Cline, 완전한 AI 우선 IDE 환경을 위한 PearAI와 Windsurf — 대부분 OpenAI 호환 API를 통해 Ollama에 연결할 수 있습니다.
+- **터미널 및 CLI 도구는 로컬 LLM을 셸과 명령줄 워크플로에 연결합니다.** Aider는 터미널에서의 git 네이티브 코드 편집을 위해 만들어졌습니다. ShellGPT, aichat, tgpt는 로컬 LLM을 명령어 생성 및 채팅용으로 감쌉니다. Blackbox AI가 이 패턴을 확장합니다. 모두 OpenAI 호환 API에서 작동합니다 — 로컬에서 실행 중인 Ollama를 가리키십시오.
+- **[RAG (Retrieval-Augmented Generation)](/ko/prompt-engineering/rag-explained) 시스템은 로컬 LLM을 임베딩 모델 및 벡터 저장소와 결합하여 모델이 사용자 자신의 문서에서 답변할 수 있게 합니다.** "그냥 작동하는" 턴키 앱(AnythingLLM, PrivateGPT, Khoj)과 구축의 기반이 되는 프레임워크 라이브러리(LlamaIndex, Haystack, txtai)로 나뉩니다. RAGFlow는 정확한 인용 추출이 필요한 문서에 중점을 둡니다.
+- **에이전트 프레임워크는 LLM에 대한 단일 단계 호출을 멀티스텝 워크플로(계획, 행동, 관찰, 반복)로 전환합니다.** LangChain은 여전히 범용 표준입니다. CrewAI와 AutoGen은 역할 기반 멀티에이전트 설정에 특화되어 있습니다. LangGraph는 장기 실행 흐름에서 상태 관리가 중요할 때 올바른 선택입니다. 아래 프레임워크 중 다수는 로컬 Ollama 백엔드를 사용하도록 설정할 수 있습니다. 각 프로젝트 문서를 확인하세요.
+- **음성 인식 시스템은 클라우드 의존 없이 로컬 모델을 사용해 오디오 입력을 텍스트로 변환합니다.** Whisper.cpp와 faster-whisper는 로컬 STT에 널리 사용됩니다. 둘 다 OpenAI의 Whisper를 기반으로 하지만 CPU/GPU 효율을 위해 최적화되어 있습니다. 이 두 도구는 완전 오프라인 음성 어시스턴트의 입력 절반을 담당합니다.
+- Metal 기반 Llama 3.2 3B, Whisper, Kokoro를 사용하는 macOS 음성 어시스턴트(개발사에 따르면 오프라인 작동)
+- **모바일 클라이언트는 Apple Neural Engine, Qualcomm NPU 또는 순수 CPU 추론을 사용하여 양자화된 모델을 스마트폰에서 직접 실행합니다.** MLC LLM 프로젝트가 기반 레이어이며, 소비자 앱(PocketPal AI, Private LLM, LLM Farm, Layla)이 채팅 인터페이스로 감쌉니다. 2026년 플래그십 폰은 실용적인 속도(8-15 토큰/초, 대략적인 값, 기기와 양자화에 따라 다름)로 2-4B 모델을 실행합니다. 7B는 최고급 하드웨어에서 가능합니다.
+- iPhone/iPad/Mac용 로컬 AI 어시스턴트(개발사에 따르면 오프라인 작동)
+- **이미지 생성 및 시각 AI 시스템은 직접 소유한 하드웨어에서 완전히 이미지, 영상 및 시각 콘텐츠를 생성합니다.** Stable Diffusion이 기반이며, ComfyUI와 AUTOMATIC1111 WebUI가 널리 쓰이는 UI입니다. Invoke AI는 사용자 경험에 중점을 두고, Fooocus와 StableSwarmUI는 워크플로를 간소화하며, ControlNet은 정밀 제어를 추가하고, Real-ESRGAN은 업스케일링을 담당하며, AnimateDiff는 영상을 생성합니다. 모두 6-24 GB VRAM의 소비자용 GPU에
+- Stable Diffusion용 웹 UI — 2025년 이후 릴리스 없음(19개월 이상)
+- [github.com/mcmonkeyprojects/SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)
+- 멀티 모델을 지원하는 공식 Stability AI UI — SwarmUI로 개발이 계속됨
+- [awesome-local-ai GitHub list](https://github.com/janhq/awesome-local-ai) — 프로젝트 포함 확인에 사용된 커뮤니티 유지 인벤토리.
+- 네 — 대부분의 스택은 2-4개의 도구를 결합합니다. 일반적인 구성: Ollama를 런타임으로, Open WebUI를 채팅용으로, AnythingLLM을 문서 채팅용으로, Cline를 코딩용으로 — 4개 모두 단일 머신의 동일한 Ollama 인스턴스와 함께 작동합니다. 위의 "실제 사용 스택" 표에는 예시 조합가 나열되어 있습니다.
+- 일부 있습니다: LM Studio, Msty, Layla, Cursor는 비공개 소스 — 일반적으로 사용하기 무료이지만 재배포할 수 없으며 상업적 약관은 다릅니다. Private LLM은 유료입니다. AGPL 라이선스 도구(KoboldCpp, text-generation-webui, SillyTavern, Khoj, Copilot for Obsidian)는 상업적 사용이 가능하지만, 수정해 네트워크를 통해 다른 사람에게 제공하면 수정한 소스 코드를 공개해야 합니다. Apache 2.0 및 MIT 프로젝트(대부분)는 저작권 및 라이선
+- GGUF는 llama.cpp와 이를 감싸는 모든 도구(Ollama, LM Studio, Jan, GPT4All, KoboldCpp, Llamafile)의 네이티브 형식입니다. vLLM은 Hugging Face 가중치를 직접 불러옵니다(AWQ 포함). TensorRT-LLM, ExLlamaV2, MLX-LM은 자체 변환 형식을 사용합니다. ExLlamaV2는 EXL2 양자화를 사용합니다. MLX-LM은 MLX로 변환된 가중치를 사용합니다. 나열된 대부분의 도구는 GGUF를 허용합니다.
+- GPT4All은 원클릭으로 설치되고 8 GB RAM에서 작동하지만, 최근 자체 업데이트 속도는 느려졌습니다. LM Studio와 Jan은 터미널 없이 사용할 수 있으며, Jan은 모델을 로컬에서 실행하도록 설계되었습니다. 명령줄 작업 없이 문서 채팅을 원한다면 AnythingLLM에 이 기능이 내장되어 있습니다. 네 가지 모두 위의 데스크톱 앱(GUI) 카테고리에 나열되어 있습니다.
+- Stable Diffusion, ComfyUI, Invoke AI, AUTOMATIC1111 WebUI는 로컬 하드웨어에서 실행할 수 있습니다. 같은 카테고리의 일부 다른 도구는 클라우드 서비스도 사용합니다(OpenShorts는 기본적으로 Gemini 사용). Stable Diffusion은 6 GB 이상의 VRAM(RTX 3060, RTX 4060 또는 동급)이 필요하며, Fooocus를 비롯한 최적화된 UI는 4-6 GB급 카드에서도 동작합니다. Real-ESRGAN은 생성된 이미지를 업스케일하고, ControlNet은 공간적 
+- PocketPal AI(MIT)는 iOS와 Android를 지원하고, AnythingLLM Mobile(GPL-3.0)은 Android용으로 제공되며, 둘 다 무료 오픈소스입니다. Private LLM(유료)과 Locally AI(무료)는 iPhone과 Mac을 지원하고, Layla(프리미엄)는 Android와 iOS에서 사용할 수 있습니다.0)입니다. Enchanted(무료, Apache 2.0), Private LLM(유료), Locally AI(프리미엄)는 iPhone과 Mac을 지원하고, Layla(프리미엄)는 Android
+- [AI 개발자를 위한 최고의 제휴 프로그램: 개발하면서 수익 창출하기 (2026)](/ko/power-local-llm/best-affiliate-tools-ai-developers-2026) -- 제휴 프로그램 안내. 수익은 보장되지 않습니다
