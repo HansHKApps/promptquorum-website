@@ -109,7 +109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-aquavoice',
         title: 'What Is AquaVoice?',
-        content: "AquaVoice (Aqua Voice), branded Aqua, is a dictation app at [aquavoice.com](https://aquavoice.com/). Its site describes it as turning your voice into clear text in real time, \"for everything from AI prompts to essays\", using its own speech model called Avalon. To start dictating you hold Fn on a Mac or Alt on Windows; on iOS you switch to the Aqua keyboard and tap the microphone, and on Android you tap the Aqua button. The text then appears in the app you are using, including editors and AI tools such as Claude, Cursor and ChatGPT, plus messaging apps.",
+        content: "AquaVoice (Aqua Voice), branded Aqua, is a dictation app at [aquavoice.com](https://aquavoice.com/). Its site describes it as turning your voice into clear text in real time, \"for everything from AI prompts to essays\", using its own speech model called Avalon. To start dictating you hold Fn on a Mac or Right Alt on Windows; on iOS you switch to the Aqua keyboard and tap the microphone, and on Android you tap the Aqua button. The text then appears in the app you are using, including editors and AI tools such as Claude, Cursor and ChatGPT, plus messaging apps.",
         items: [
           'Real-time dictation: speech becomes text as you talk, inserted into the active app',
           "Languages: the vendor lists 50 dictation languages",
@@ -162,7 +162,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'aquavoice-pricing',
         itemHeadings: true,
         title: 'How Much Does AquaVoice Cost?',
-        content: "**AquaVoice's [pricing page](https://aquavoice.com/pricing) lists a free tier and three paid options in US dollars: Pro at $10 per month billed annually, Max at $19 per month billed annually, and Business at $19 per seat per month billed annually.** Monthly billing costs more ($12 for Pro, $24 for Max), and the iOS App Store charges its own in-app prices. The page shows no regional pricing or VAT information, and on 2026-10-03 the author saw the same US-dollar prices from Germany.",
+        content: "**AquaVoice's [pricing page](https://aquavoice.com/pricing) lists a free tier and three paid options in US dollars: Pro at $10 per month billed annually, Max at $19 per month billed annually, and Business at $19 per seat per month billed annually.** Monthly billing costs more ($12 for Pro, $24 for Max), and the iOS App Store charges its own in-app prices. The page shows no regional pricing or VAT information, and on 2026-10-03 the author saw US-dollar prices from Germany.",
         columns: ['Tier', 'Price and what is included'],
         rows: [
           { 'Tier': 'Free', 'Price and what is included': "$0: 2,000 free words and your first 3 Notetaker meetings, Deep Context, MCP/CLI, Avalon 1.5, no credit card required" },
@@ -276,7 +276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Is my dictated data sent to the cloud, and where is it hosted?', a: 'Yes, it is sent to AquaVoice\'s servers; the hosting location is not published and EU hosting is not stated, so review confidential use individually first.' },
           { q: 'Can I dictate confidential data with AquaVoice?', a: 'Not by default: assess it individually first, including its data-processing terms, hosting location and sub-processors, and enable Privacy Mode.' },
           { q: 'Was this review paid for?', a: 'AquaVoice gave PromptQuorum free access to the product; PromptQuorum receives no payment and no commission.' },
-          { q: "Does AquaVoice work offline or on Linux?", a: "No offline mode: the vendor says audio is processed in the cloud. There is no Linux dictation app either; only the command-line tool runs on Linux." },
+          { q: "Does AquaVoice work offline or on Linux?", a: "The vendor says cloud dictation needs an internet connection, and that offline availability varies by platform, app version and mode; check with support. Its download page, however, says there is no offline mode. PromptQuorum did not test offline use. There is no Linux dictation app either; only the command-line tool runs on Linux." },
           { q: "Does AquaVoice support MCP?", a: "Yes, per the vendor: an MCP server, included on the free plan, lets AI apps such as Claude read your dictations and change settings like your dictionary. PromptQuorum did not test it." },
         ],
       },
@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-aquavoice',
         title: 'Was ist AquaVoice?',
-        content: "AquaVoice (Aqua Voice), Markenname Aqua, ist eine Diktier-App von [aquavoice.com](https://aquavoice.com/). Laut Website macht sie aus Ihrer Stimme in Echtzeit klaren Text, von KI-Prompts bis zu Aufsätzen, mit einem eigenen Sprachmodell namens Avalon. Zum Diktieren halten Sie auf dem Mac die Fn-Taste oder unter Windows die Alt-Taste; unter iOS wechseln Sie zur Aqua-Tastatur und tippen auf das Mikrofon, unter Android tippen Sie auf den Aqua-Button. Der Text erscheint dann in der App, die Sie gerade nutzen, etwa in Editoren, in KI-Tools wie Claude, Cursor und ChatGPT sowie in Messengern.",
+        content: "AquaVoice (Aqua Voice), Markenname Aqua, ist eine Diktier-App von [aquavoice.com](https://aquavoice.com/). Laut Website macht sie aus Ihrer Stimme in Echtzeit klaren Text, von KI-Prompts bis zu Aufsätzen, mit einem eigenen Sprachmodell namens Avalon. Zum Diktieren halten Sie auf dem Mac die Fn-Taste oder unter Windows die rechte Alt-Taste; unter iOS wechseln Sie zur Aqua-Tastatur und tippen auf das Mikrofon, unter Android tippen Sie auf den Aqua-Button. Der Text erscheint dann in der App, die Sie gerade nutzen, etwa in Editoren, in KI-Tools wie Claude, Cursor und ChatGPT sowie in Messengern.",
         items: [
           'Diktat in Echtzeit: Sprache wird beim Sprechen zu Text und in die aktive App eingefügt',
           "Sprachen: Der Anbieter nennt 50 Diktiersprachen",
@@ -441,7 +441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'aquavoice-pricing',
         itemHeadings: true,
         title: 'Was kostet AquaVoice?',
-        content: "**Die [Preisseite](https://aquavoice.com/pricing) von AquaVoice nennt einen kostenlosen Tarif und drei Bezahloptionen in US-Dollar: Pro für 10 $ pro Monat bei jährlicher Zahlung, Max für 19 $ pro Monat bei jährlicher Zahlung und Business für 19 $ pro Platz und Monat bei jährlicher Zahlung.** Bei monatlicher Zahlung kostet es mehr (12 $ für Pro, 24 $ für Max), und der iOS App Store hat eigene In-App-Preise. Die Seite zeigt weder regionale Preise noch Angaben zur Mehrwertsteuer; am 2026-10-03 sah der Autor von Deutschland aus dieselben Dollarpreise.",
+        content: "**Die [Preisseite](https://aquavoice.com/pricing) von AquaVoice nennt einen kostenlosen Tarif und drei Bezahloptionen in US-Dollar: Pro für 10 $ pro Monat bei jährlicher Zahlung, Max für 19 $ pro Monat bei jährlicher Zahlung und Business für 19 $ pro Platz und Monat bei jährlicher Zahlung.** Bei monatlicher Zahlung kostet es mehr (12 $ für Pro, 24 $ für Max), und der iOS App Store hat eigene In-App-Preise. Die Seite zeigt weder regionale Preise noch Angaben zur Mehrwertsteuer; am 2026-10-03 sah der Autor von Deutschland aus Dollarpreise.",
         columns: ['Stufe', 'Preis und Umfang'],
         rows: [
           { 'Stufe': 'Free', 'Preis und Umfang': "0 $: 2.000 kostenlose Wörter und die ersten 3 Notetaker-Meetings, Deep Context, MCP/CLI, Avalon 1.5, keine Kreditkarte nötig" },
@@ -555,7 +555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Werden meine diktierten Daten in die Cloud gesendet, und wo werden sie gehostet?', a: 'Ja, sie werden an die Server von AquaVoice gesendet; der Hosting-Standort ist nicht veröffentlicht und EU-Hosting wird nicht genannt, daher sollte vertrauliche Nutzung zuerst individuell geprüft werden.' },
           { q: 'Kann ich vertrauliche Daten mit AquaVoice diktieren?', a: 'Nicht ohne Weiteres: Prüfen Sie es zuerst individuell, einschließlich der Bedingungen zur Datenverarbeitung, des Hosting-Standorts und der Unterauftragsverarbeiter, und aktivieren Sie den Privacy Mode.' },
           { q: 'Wurde diese Rezension bezahlt?', a: 'AquaVoice hat PromptQuorum kostenlosen Zugang zum Produkt gewährt; PromptQuorum erhält weder eine Zahlung noch eine Provision.' },
-          { q: "Funktioniert AquaVoice offline oder unter Linux?", a: "Einen Offline-Modus gibt es nicht: Laut Anbieter wird das Audio in der Cloud verarbeitet. Auch eine Linux-Diktier-App fehlt; nur das Kommandozeilen-Tool läuft unter Linux." },
+          { q: "Funktioniert AquaVoice offline oder unter Linux?", a: "Laut Anbieter braucht das Cloud-Diktat eine Internetverbindung, und die Offline-Verfügbarkeit hängt von Plattform, App-Version und Modus ab; fragen Sie beim Support nach. Die Download-Seite sagt dagegen, es gebe keinen Offline-Modus. PromptQuorum hat die Offline-Nutzung nicht getestet. Auch eine Linux-Diktier-App fehlt; nur das Kommandozeilen-Tool läuft unter Linux." },
           { q: "Unterstützt AquaVoice MCP?", a: "Laut Anbieter ja: Ein MCP-Server, auch im kostenlosen Tarif, lässt KI-Apps wie Claude Ihre Diktate lesen und Einstellungen wie das Wörterbuch ändern. PromptQuorum hat das nicht getestet." },
         ],
       },
@@ -667,7 +667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-aquavoice',
         title: 'Qu’est-ce qu’AquaVoice ?',
-        content: "AquaVoice (Aqua Voice), sous la marque Aqua, est une application de dictée de [aquavoice.com](https://aquavoice.com/). Son site dit transformer votre voix en texte clair en temps réel, des prompts IA aux dissertations, avec son propre modèle vocal, Avalon. Pour dicter, vous maintenez Fn sur Mac ou Alt sous Windows ; sur iOS, vous passez au clavier Aqua et touchez le micro, et sur Android vous touchez le bouton Aqua. Le texte apparaît dans l'application utilisée : éditeurs, outils d'IA comme Claude, Cursor et ChatGPT, ou messageries.",
+        content: "AquaVoice (Aqua Voice), sous la marque Aqua, est une application de dictée de [aquavoice.com](https://aquavoice.com/). Son site dit transformer votre voix en texte clair en temps réel, des prompts IA aux dissertations, avec son propre modèle vocal, Avalon. Pour dicter, vous maintenez Fn sur Mac ou Alt droite sous Windows ; sur iOS, vous passez au clavier Aqua et touchez le micro, et sur Android vous touchez le bouton Aqua. Le texte apparaît dans l'application utilisée : éditeurs, outils d'IA comme Claude, Cursor et ChatGPT, ou messageries.",
         items: [
           'Dictée en temps réel : la parole devient du texte pendant que vous parlez, inséré dans l’application active',
           "Langues : l'éditeur annonce 50 langues de dictée",
@@ -720,7 +720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'aquavoice-pricing',
         itemHeadings: true,
         title: 'Combien coûte AquaVoice ?',
-        content: "**La [page tarifs](https://aquavoice.com/pricing) d'AquaVoice présente une offre gratuite et trois offres payantes en dollars américains : Pro à 10 $ par mois en annuel, Max à 19 $ par mois en annuel et Business à 19 $ par siège et par mois en annuel.** Au mois, c'est plus cher (12 $ pour Pro, 24 $ pour Max), et l'App Store iOS applique ses propres prix. La page n'indique ni prix régionaux ni TVA ; le 2026-10-03, l'auteur voyait les mêmes prix en dollars depuis l'Allemagne.",
+        content: "**La [page tarifs](https://aquavoice.com/pricing) d'AquaVoice présente une offre gratuite et trois offres payantes en dollars américains : Pro à 10 $ par mois en annuel, Max à 19 $ par mois en annuel et Business à 19 $ par siège et par mois en annuel.** Au mois, c'est plus cher (12 $ pour Pro, 24 $ pour Max), et l'App Store iOS applique ses propres prix. La page n'indique ni prix régionaux ni TVA ; le 2026-10-03, l'auteur voyait des prix en dollars depuis l'Allemagne.",
         columns: ['Offre', 'Prix et contenu'],
         rows: [
           { 'Offre': 'Free', 'Prix et contenu': "0 $ : 2 000 mots offerts et les 3 premières réunions Notetaker, Deep Context, MCP/CLI, Avalon 1.5, sans carte bancaire" },
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Mes données dictées sont-elles envoyées dans le cloud, et où sont-elles hébergées ?', a: 'Oui, elles sont envoyées aux serveurs d’AquaVoice ; le lieu d’hébergement n’est pas publié et l’hébergement dans l’UE n’est pas mentionné, donc examinez d’abord au cas par cas tout usage confidentiel.' },
           { q: 'Puis-je dicter des données confidentielles avec AquaVoice ?', a: 'Pas par défaut : évaluez-le d’abord au cas par cas, y compris ses conditions de traitement des données, son lieu d’hébergement et ses sous-traitants, et activez le Privacy Mode.' },
           { q: 'Cet avis a-t-il été rémunéré ?', a: 'AquaVoice a donné à PromptQuorum un accès gratuit au produit ; PromptQuorum ne reçoit ni paiement ni commission.' },
-          { q: "AquaVoice fonctionne-t-il hors ligne ou sous Linux ?", a: "Pas de mode hors ligne : selon l'éditeur, l'audio est traité dans le cloud. Pas d'app de dictée Linux non plus ; seul l'outil en ligne de commande fonctionne sous Linux." },
+          { q: "AquaVoice fonctionne-t-il hors ligne ou sous Linux ?", a: "Selon l'éditeur, la dictée cloud nécessite une connexion internet, et la disponibilité hors ligne varie selon la plateforme, la version de l'app et le mode ; renseignez-vous auprès du support. Sa page de téléchargement indique en revanche qu'il n'y a pas de mode hors ligne. PromptQuorum n'a pas testé l'usage hors ligne. Pas d'app de dictée Linux non plus ; seul l'outil en ligne de commande fonctionne sous Linux." },
           { q: "AquaVoice prend-il en charge MCP ?", a: "Oui, selon l'éditeur : un serveur MCP, inclus dans l'offre gratuite, permet à des apps d'IA comme Claude de lire vos dictées et de modifier des réglages comme le dictionnaire. PromptQuorum ne l'a pas testé." },
         ],
       },
@@ -946,7 +946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-aquavoice',
         title: '¿Qué es AquaVoice?',
-        content: "AquaVoice (Aqua Voice), con la marca Aqua, es una app de dictado de [aquavoice.com](https://aquavoice.com/). Su web dice que convierte tu voz en texto claro en tiempo real, desde prompts de IA hasta ensayos, con su propio modelo de voz, Avalon. Para dictar mantienes pulsada la tecla Fn en Mac o Alt en Windows; en iOS cambias al teclado de Aqua y tocas el micrófono, y en Android tocas el botón de Aqua. El texto aparece en la app que estés usando: editores, herramientas de IA como Claude, Cursor y ChatGPT, o apps de mensajería.",
+        content: "AquaVoice (Aqua Voice), con la marca Aqua, es una app de dictado de [aquavoice.com](https://aquavoice.com/). Su web dice que convierte tu voz en texto claro en tiempo real, desde prompts de IA hasta ensayos, con su propio modelo de voz, Avalon. Para dictar mantienes pulsada la tecla Fn en Mac o Alt derecha en Windows; en iOS cambias al teclado de Aqua y tocas el micrófono, y en Android tocas el botón de Aqua. El texto aparece en la app que estés usando: editores, herramientas de IA como Claude, Cursor y ChatGPT, o apps de mensajería.",
         items: [
           'Dictado en tiempo real: el habla se convierte en texto mientras hablas y se inserta en la app activa',
           "Idiomas: el fabricante indica 50 idiomas de dictado",
@@ -999,7 +999,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'aquavoice-pricing',
         itemHeadings: true,
         title: '¿Cuánto cuesta AquaVoice?',
-        content: "**La [página de precios](https://aquavoice.com/pricing) de AquaVoice muestra un plan gratuito y tres de pago en dólares: Pro por 10 $ al mes con pago anual, Max por 19 $ al mes con pago anual y Business por 19 $ por puesto y mes con pago anual.** Con pago mensual cuesta más (12 $ Pro, 24 $ Max) y el App Store de iOS cobra sus propios precios. La página no indica precios regionales ni IVA; el 2026-10-03 el autor vio los mismos precios en dólares desde Alemania.",
+        content: "**La [página de precios](https://aquavoice.com/pricing) de AquaVoice muestra un plan gratuito y tres de pago en dólares: Pro por 10 $ al mes con pago anual, Max por 19 $ al mes con pago anual y Business por 19 $ por puesto y mes con pago anual.** Con pago mensual cuesta más (12 $ Pro, 24 $ Max) y el App Store de iOS cobra sus propios precios. La página no indica precios regionales ni IVA; el 2026-10-03 el autor vio precios en dólares desde Alemania.",
         columns: ['Plan', 'Precio y qué incluye'],
         rows: [
           { 'Plan': 'Free', 'Precio y qué incluye': "0 $: 2.000 palabras gratis y tus 3 primeras reuniones de Notetaker, Deep Context, MCP/CLI, Avalon 1.5, sin tarjeta" },
@@ -1113,7 +1113,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '¿Mis datos dictados se envían a la nube y dónde se alojan?', a: 'Sí, se envían a los servidores de AquaVoice; no se publica la ubicación del alojamiento y no se indica alojamiento en la UE, así que revisa individualmente el uso confidencial antes.' },
           { q: '¿Puedo dictar datos confidenciales con AquaVoice?', a: 'No por defecto: evalúalo individualmente antes, incluidos sus términos de tratamiento de datos, la ubicación del alojamiento y los subencargados, y activa Privacy Mode.' },
           { q: '¿Esta reseña fue pagada?', a: 'AquaVoice dio a PromptQuorum acceso gratuito al producto; PromptQuorum no recibe ningún pago ni comisión.' },
-          { q: "¿AquaVoice funciona sin conexión o en Linux?", a: "No hay modo sin conexión: según el fabricante, el audio se procesa en la nube. Tampoco hay app de dictado para Linux; solo la línea de comandos funciona allí." },
+          { q: "¿AquaVoice funciona sin conexión o en Linux?", a: "Según el fabricante, el dictado en la nube necesita conexión a internet y la disponibilidad sin conexión varía según la plataforma, la versión de la app y el modo; consúltalo con soporte. En cambio, su página de descarga dice que no hay modo sin conexión. PromptQuorum no probó el uso sin conexión. Tampoco hay app de dictado para Linux; solo la línea de comandos funciona allí." },
           { q: "¿AquaVoice es compatible con MCP?", a: "Sí, según el fabricante: un servidor MCP, incluido en el plan gratuito, permite que apps de IA como Claude lean tus dictados y cambien ajustes como el diccionario. PromptQuorum no lo probó." },
         ],
       },
@@ -1225,7 +1225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-aquavoice',
         title: 'O que é o AquaVoice?',
-        content: "O AquaVoice (Aqua Voice), da marca Aqua, é um app de ditado de [aquavoice.com](https://aquavoice.com/). O site diz que transforma sua voz em texto claro em tempo real, de prompts de IA a redações, com um modelo de voz próprio chamado Avalon. Para ditar, você segura Fn no Mac ou Alt no Windows; no iOS, muda para o teclado Aqua e toca no microfone, e no Android toca no botão Aqua. O texto aparece no app que você está usando: editores, ferramentas de IA como Claude, Cursor e ChatGPT ou apps de mensagem.",
+        content: "O AquaVoice (Aqua Voice), da marca Aqua, é um app de ditado de [aquavoice.com](https://aquavoice.com/). O site diz que transforma sua voz em texto claro em tempo real, de prompts de IA a redações, com um modelo de voz próprio chamado Avalon. Para ditar, você segura Fn no Mac ou Alt direita no Windows; no iOS, muda para o teclado Aqua e toca no microfone, e no Android toca no botão Aqua. O texto aparece no app que você está usando: editores, ferramentas de IA como Claude, Cursor e ChatGPT ou apps de mensagem.",
         items: [
           'Ditado em tempo real: a fala vira texto enquanto você fala e é inserida no app ativo',
           "Idiomas: a fabricante informa 50 idiomas de ditado",
@@ -1278,7 +1278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'aquavoice-pricing',
         itemHeadings: true,
         title: 'Quanto custa o AquaVoice?',
-        content: "**A [página de preços](https://aquavoice.com/pricing) do AquaVoice traz um plano gratuito e três pagos em dólares: Pro por US$ 10 por mês no anual, Max por US$ 19 por mês no anual e Business por US$ 19 por assento por mês no anual.** No mensal é mais caro (US$ 12 no Pro, US$ 24 no Max), e a App Store do iOS tem preços próprios. A página não mostra preços regionais nem impostos; em 2026-10-03 o autor viu os mesmos preços em dólar a partir da Alemanha.",
+        content: "**A [página de preços](https://aquavoice.com/pricing) do AquaVoice traz um plano gratuito e três pagos em dólares: Pro por US$ 10 por mês no anual, Max por US$ 19 por mês no anual e Business por US$ 19 por assento por mês no anual.** No mensal é mais caro (US$ 12 no Pro, US$ 24 no Max), e a App Store do iOS tem preços próprios. A página não mostra preços regionais nem impostos; em 2026-10-03 o autor viu preços em dólar a partir da Alemanha.",
         columns: ['Plano', 'Preço e o que inclui'],
         rows: [
           { 'Plano': 'Free', 'Preço e o que inclui': "US$ 0: 2.000 palavras grátis e suas 3 primeiras reuniões do Notetaker, Deep Context, MCP/CLI, Avalon 1.5, sem cartão de crédito" },
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Meus dados ditados são enviados para a nuvem e onde ficam hospedados?', a: 'Sim, são enviados aos servidores da AquaVoice; o local de hospedagem não é divulgado e não há indicação de hospedagem na UE, então avalie individualmente o uso confidencial antes.' },
           { q: 'Posso ditar dados confidenciais com o AquaVoice?', a: 'Não por padrão: avalie individualmente antes, incluindo os termos de tratamento de dados, o local de hospedagem e os subprocessadores, e ative o Privacy Mode.' },
           { q: 'Esta análise foi paga?', a: 'A AquaVoice deu à PromptQuorum acesso gratuito ao produto; a PromptQuorum não recebe nenhum pagamento nem comissão.' },
-          { q: "O AquaVoice funciona offline ou no Linux?", a: "Não há modo offline: segundo a fabricante, o áudio é processado na nuvem. Também não há app de ditado para Linux; só a linha de comando roda lá." },
+          { q: "O AquaVoice funciona offline ou no Linux?", a: "Segundo a fabricante, o ditado na nuvem precisa de conexão com a internet, e a disponibilidade offline varia conforme a plataforma, a versão do app e o modo; confirme com o suporte. Já a página de download diz que não há modo offline. O PromptQuorum não testou o uso offline. Também não há app de ditado para Linux; só a linha de comando roda lá." },
           { q: "O AquaVoice tem suporte a MCP?", a: "Sim, segundo a fabricante: um servidor MCP, incluído no plano gratuito, permite que apps de IA como o Claude leiam seus ditados e mudem ajustes como o dicionário. O PromptQuorum não testou." },
         ],
       },
@@ -1504,7 +1504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-aquavoice',
         title: 'AquaVoiceとは',
-        content: "AquaVoice（Aqua Voice、ブランド名はAqua）は[aquavoice.com](https://aquavoice.com/)の音声入力アプリです。公式サイトは、独自の音声モデルAvalonを使い、AIプロンプトから長文まで声をリアルタイムで整った文章にすると説明しています。音声入力は、MacではFnキー、WindowsではAltキーを押したまま話します。iOSではAquaキーボードに切り替えてマイクをタップし、AndroidではAquaのボタンをタップします。文章は使用中のアプリ（エディタ、Claude・Cursor・ChatGPTなどのAIツール、メッセージアプリ）に入力されます。",
+        content: "AquaVoice（Aqua Voice、ブランド名はAqua）は[aquavoice.com](https://aquavoice.com/)の音声入力アプリです。公式サイトは、独自の音声モデルAvalonを使い、AIプロンプトから長文まで声をリアルタイムで整った文章にすると説明しています。音声入力は、MacではFnキー、Windowsでは右Altキーを押したまま話します。iOSではAquaキーボードに切り替えてマイクをタップし、AndroidではAquaのボタンをタップします。文章は使用中のアプリ（エディタ、Claude・Cursor・ChatGPTなどのAIツール、メッセージアプリ）に入力されます。",
         items: [
           'リアルタイムのディクテーション:話すそばからテキストになり、アクティブなアプリに入力される',
           "言語：提供元は音声入力50言語を掲げています",
@@ -1557,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'aquavoice-pricing',
         itemHeadings: true,
         title: 'AquaVoiceの料金はいくらですか?',
-        content: "**AquaVoiceの[料金ページ](https://aquavoice.com/pricing)には、無料プランと米ドル建ての有料プランが3つあります。Proは年払いで月10ドル、Maxは年払いで月19ドル、Businessは年払いで1席あたり月19ドルです。** 月払いは割高で（Pro 12ドル、Max 24ドル）、iOSのApp Storeは独自の価格です。地域別価格や付加価値税の記載はなく、2026-10-03にドイツから見ても同じ米ドル価格でした。",
+        content: "**AquaVoiceの[料金ページ](https://aquavoice.com/pricing)には、無料プランと米ドル建ての有料プランが3つあります。Proは年払いで月10ドル、Maxは年払いで月19ドル、Businessは年払いで1席あたり月19ドルです。** 月払いは割高で（Pro 12ドル、Max 24ドル）、iOSのApp Storeは独自の価格です。地域別価格や付加価値税の記載はなく、2026-10-03にドイツから見た価格は米ドル表示でした。",
         columns: ['プラン', '価格と含まれる内容'],
         rows: [
           { 'プラン': 'Free', '価格と含まれる内容': "0ドル：2,000語の無料枠とNotetakerの最初の3会議、Deep Context、MCP/CLI、Avalon 1.5、クレジットカード不要" },
@@ -1671,7 +1671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '音声入力したデータはクラウドに送信されますか。ホスティング場所はどこですか?', a: 'はい、AquaVoiceのサーバーに送信されます。ホスティング場所は公開されておらず、EUホスティングの記載もないため、機密性の高い用途は事前に個別に確認してください。' },
           { q: 'AquaVoiceで機密データをディクテーションできますか?', a: 'デフォルトでは推奨できません。データ処理条件、ホスティング場所、サブプロセッサーなどを含めて事前に個別に評価し、プライバシーモードを有効にしてください。' },
           { q: 'このレビューは有償ですか?', a: 'AquaVoiceはPromptQuorumに製品への無料アクセスを提供しました。PromptQuorumは報酬も手数料も受け取っていません。' },
-          { q: "AquaVoiceはオフラインやLinuxで使えますか？", a: "オフラインモードはありません。提供元によると音声はクラウドで処理されます。Linux版の音声入力アプリもなく、Linuxで動くのはコマンドラインツールだけです。" },
+          { q: "AquaVoiceはオフラインやLinuxで使えますか？", a: "提供元によると、クラウド音声入力にはインターネット接続が必要で、オフラインで使えるかはプラットフォーム、アプリのバージョン、モードによって異なります（サポートに確認してください）。一方、ダウンロードページにはオフラインモードはないと書かれています。PromptQuorumはオフラインでの利用を試していません。Linux版の音声入力アプリもなく、Linuxで動くのはコマンドラインツールだけです。" },
           { q: "AquaVoiceはMCPに対応していますか？", a: "提供元によると対応しています。無料プランにも含まれるMCPサーバーで、ClaudeなどのAIアプリが入力履歴の読み取りや辞書などの設定変更を行えます。PromptQuorumは未検証です。" },
         ],
       },
@@ -1783,7 +1783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-aquavoice',
         title: 'AquaVoice 是什么？',
-        content: "AquaVoice（Aqua Voice，品牌名 Aqua）是 [aquavoice.com](https://aquavoice.com/) 推出的语音输入应用。官网称它用自研语音模型 Avalon，实时把语音转成清晰的文字，从 AI 提示词到长文都适用。在 Mac 上按住 Fn 键、在 Windows 上按住 Alt 键即可听写；在 iOS 上切换到 Aqua 键盘并点按麦克风，在 Android 上点按 Aqua 按钮。文字会出现在你正在使用的应用中，包括编辑器、Claude、Cursor、ChatGPT 等 AI 工具以及聊天应用。",
+        content: "AquaVoice（Aqua Voice，品牌名 Aqua）是 [aquavoice.com](https://aquavoice.com/) 推出的语音输入应用。官网称它用自研语音模型 Avalon，实时把语音转成清晰的文字，从 AI 提示词到长文都适用。在 Mac 上按住 Fn 键、在 Windows 上按住右 Alt 键即可听写；在 iOS 上切换到 Aqua 键盘并点按麦克风，在 Android 上点按 Aqua 按钮。文字会出现在你正在使用的应用中，包括编辑器、Claude、Cursor、ChatGPT 等 AI 工具以及聊天应用。",
         items: [
           '实时听写：边说边转成文字，并输入到当前活动的应用',
           "语言：厂商称支持 50 种听写语言",
@@ -1836,7 +1836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'aquavoice-pricing',
         itemHeadings: true,
         title: 'AquaVoice 的价格是多少？',
-        content: "**AquaVoice 的[定价页](https://aquavoice.com/pricing)列出一个免费套餐和三个美元计价的付费套餐：Pro 年付每月 10 美元，Max 年付每月 19 美元，Business 年付每席每月 19 美元。** 月付更贵（Pro 12 美元、Max 24 美元），iOS App Store 另有应用内价格。页面未列地区价格或增值税信息；2026-10-03 作者在德国看到的也是同样的美元价格。",
+        content: "**AquaVoice 的[定价页](https://aquavoice.com/pricing)列出一个免费套餐和三个美元计价的付费套餐：Pro 年付每月 10 美元，Max 年付每月 19 美元，Business 年付每席每月 19 美元。** 月付更贵（Pro 12 美元、Max 24 美元），iOS App Store 另有应用内价格。页面未列地区价格或增值税信息；2026-10-03 作者在德国看到的是美元价格。",
         columns: ['档位', '价格与包含内容'],
         rows: [
           { '档位': 'Free', '价格与包含内容': "0 美元：2,000 词免费额度和前 3 次 Notetaker 会议、Deep Context、MCP/CLI、Avalon 1.5，无需信用卡" },
@@ -1950,7 +1950,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '我口述的数据会发送到云端吗？托管在哪里？', a: '会，数据会发送到 AquaVoice 的服务器；托管位置未公布，也没有说明欧盟托管，因此涉及机密内容的使用请先个别评估。' },
           { q: '我可以用 AquaVoice 口述机密数据吗？', a: '默认不建议：请先个别评估，包括其数据处理条款、托管位置和子处理方，并开启隐私模式。' },
           { q: '这篇评测是付费的吗？', a: 'AquaVoice 向 PromptQuorum 提供了产品的免费使用权限；PromptQuorum 未获得任何报酬或佣金。' },
-          { q: "AquaVoice 能离线使用或在 Linux 上使用吗？", a: "没有离线模式：厂商称音频在云端处理。也没有 Linux 版听写应用，Linux 上只能运行命令行工具。" },
+          { q: "AquaVoice 能离线使用或在 Linux 上使用吗？", a: "厂商称云端听写需要联网，离线是否可用取决于平台、应用版本和模式，请向客服确认。但其下载页面称没有离线模式。PromptQuorum 未测试离线使用。也没有 Linux 版听写应用，Linux 上只能运行命令行工具。" },
           { q: "AquaVoice 支持 MCP 吗？", a: "厂商称支持：免费套餐也包含 MCP 服务器，可让 Claude 等 AI 应用读取听写记录并修改词典等设置。PromptQuorum 未测试。" },
         ],
       },
@@ -2062,7 +2062,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-aquavoice',
         title: 'ما هو AquaVoice؟',
-        content: "AquaVoice (Aqua Voice)، بالعلامة التجارية Aqua، تطبيق إملاء من [aquavoice.com](https://aquavoice.com/). يقول موقعه إنه يحوّل صوتك إلى نص واضح فورياً، من موجّهات الذكاء الاصطناعي إلى المقالات، بنموذج صوتي خاص اسمه Avalon. للإملاء تضغط باستمرار على مفتاح Fn في Mac أو Alt في Windows؛ وفي iOS تنتقل إلى لوحة مفاتيح Aqua وتلمس الميكروفون، وفي Android تلمس زر Aqua. يظهر النص في التطبيق الذي تستخدمه: المحرّرات وأدوات الذكاء الاصطناعي مثل Claude وCursor وChatGPT وتطبيقات المراسلة.",
+        content: "AquaVoice (Aqua Voice)، بالعلامة التجارية Aqua، تطبيق إملاء من [aquavoice.com](https://aquavoice.com/). يقول موقعه إنه يحوّل صوتك إلى نص واضح فورياً، من موجّهات الذكاء الاصطناعي إلى المقالات، بنموذج صوتي خاص اسمه Avalon. للإملاء تضغط باستمرار على مفتاح Fn في Mac أو Alt الأيمن في Windows؛ وفي iOS تنتقل إلى لوحة مفاتيح Aqua وتلمس الميكروفون، وفي Android تلمس زر Aqua. يظهر النص في التطبيق الذي تستخدمه: المحرّرات وأدوات الذكاء الاصطناعي مثل Claude وCursor وChatGPT وتطبيقات المراسلة.",
         items: [
           'إملاء فوري: يتحول الكلام إلى نص أثناء حديثك ويُدرج في التطبيق النشط',
           "اللغات: يذكر المطوّر 50 لغة إملاء",
@@ -2115,7 +2115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'aquavoice-pricing',
         itemHeadings: true,
         title: 'كم تبلغ تكلفة AquaVoice؟',
-        content: "**تعرض [صفحة الأسعار](https://aquavoice.com/pricing) في AquaVoice خطة مجانية وثلاث خطط مدفوعة بالدولار الأمريكي: Pro بـ10 دولارات شهرياً بالدفع السنوي، وMax بـ19 دولاراً شهرياً بالدفع السنوي، وBusiness بـ19 دولاراً للمقعد شهرياً بالدفع السنوي.** الدفع الشهري أغلى (12 دولاراً لـPro و24 لـMax)، ولمتجر iOS أسعاره الخاصة. لا تعرض الصفحة أسعاراً إقليمية ولا معلومات ضريبية، وفي 2026-10-03 رأى الكاتب الأسعار نفسها بالدولار من ألمانيا.",
+        content: "**تعرض [صفحة الأسعار](https://aquavoice.com/pricing) في AquaVoice خطة مجانية وثلاث خطط مدفوعة بالدولار الأمريكي: Pro بـ10 دولارات شهرياً بالدفع السنوي، وMax بـ19 دولاراً شهرياً بالدفع السنوي، وBusiness بـ19 دولاراً للمقعد شهرياً بالدفع السنوي.** الدفع الشهري أغلى (12 دولاراً لـPro و24 لـMax)، ولمتجر iOS أسعاره الخاصة. لا تعرض الصفحة أسعاراً إقليمية ولا معلومات ضريبية، وفي 2026-10-03 رأى الكاتب الأسعار بالدولار من ألمانيا.",
         columns: ['الباقة', 'السعر وما تشمله'],
         rows: [
           { 'الباقة': 'Free', 'السعر وما تشمله': "0 دولار: 2,000 كلمة مجانية وأول 3 اجتماعات في Notetaker، وDeep Context وMCP/CLI وAvalon 1.5، دون بطاقة ائتمان" },
@@ -2229,7 +2229,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل تُرسل بياناتي المُملاة إلى السحابة، وأين تُستضاف؟', a: 'نعم، تُرسل إلى خوادم AquaVoice؛ وموقع الاستضافة غير منشور ولا تُذكر استضافة في الاتحاد الأوروبي، لذا راجع الاستخدام السري بصورة فردية أولًا.' },
           { q: 'هل يمكنني إملاء بيانات سرية باستخدام AquaVoice؟', a: 'ليس افتراضيًا: قيّم الأمر بصورة فردية أولًا، بما في ذلك شروط معالجة البيانات وموقع الاستضافة والجهات الفرعية المعالجة، وفعّل وضع الخصوصية.' },
           { q: 'هل كانت هذه المراجعة مدفوعة؟', a: 'منحت AquaVoice شركة PromptQuorum وصولًا مجانيًا إلى المنتج؛ ولا تتلقى PromptQuorum أي مبلغ ولا أي عمولة.' },
-          { q: "هل يعمل AquaVoice دون اتصال أو على Linux؟", a: "لا يوجد وضع دون اتصال: يقول المطوّر إن الصوت يُعالَج في السحابة. ولا يوجد تطبيق إملاء لـLinux؛ تعمل عليه أداة سطر الأوامر فقط." },
+          { q: "هل يعمل AquaVoice دون اتصال أو على Linux؟", a: "يقول المطوّر إن الإملاء السحابي يحتاج إلى اتصال بالإنترنت، وإن توفر العمل دون اتصال يختلف حسب المنصة وإصدار التطبيق والوضع؛ تحقق من الدعم. غير أن صفحة التنزيل تقول إنه لا يوجد وضع دون اتصال. لم يختبر PromptQuorum الاستخدام دون اتصال. ولا يوجد تطبيق إملاء لـLinux؛ تعمل عليه أداة سطر الأوامر فقط." },
           { q: "هل يدعم AquaVoice بروتوكول MCP؟", a: "نعم بحسب المطوّر: خادم MCP، مشمول في الخطة المجانية، يتيح لتطبيقات مثل Claude قراءة إملاءاتك وتغيير إعدادات مثل القاموس. لم يختبره PromptQuorum." },
         ],
       },
@@ -2341,7 +2341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       overview: {
         id: 'what-is-aquavoice',
         title: 'AquaVoice란?',
-        content: "AquaVoice(Aqua Voice, 브랜드명 Aqua)는 [aquavoice.com](https://aquavoice.com/)의 받아쓰기 앱입니다. 공식 사이트는 자체 음성 모델 Avalon으로 AI 프롬프트부터 긴 글까지 음성을 실시간으로 깔끔한 텍스트로 바꾼다고 설명합니다. 받아쓰기는 Mac에서는 Fn 키, Windows에서는 Alt 키를 누른 채 말합니다. iOS에서는 Aqua 키보드로 전환해 마이크를 누르고, Android에서는 Aqua 버튼을 누릅니다. 텍스트는 편집기, Claude·Cursor·ChatGPT 같은 AI 도구, 메신저 등 사용 중인 앱에 입력됩니다.",
+        content: "AquaVoice(Aqua Voice, 브랜드명 Aqua)는 [aquavoice.com](https://aquavoice.com/)의 받아쓰기 앱입니다. 공식 사이트는 자체 음성 모델 Avalon으로 AI 프롬프트부터 긴 글까지 음성을 실시간으로 깔끔한 텍스트로 바꾼다고 설명합니다. 받아쓰기는 Mac에서는 Fn 키, Windows에서는 오른쪽 Alt 키를 누른 채 말합니다. iOS에서는 Aqua 키보드로 전환해 마이크를 누르고, Android에서는 Aqua 버튼을 누릅니다. 텍스트는 편집기, Claude·Cursor·ChatGPT 같은 AI 도구, 메신저 등 사용 중인 앱에 입력됩니다.",
         items: [
           '실시간 받아쓰기: 말하는 동안 음성이 텍스트로 바뀌어 활성화된 앱에 입력됨',
           "언어: 제공사는 받아쓰기 50개 언어를 안내합니다",
@@ -2394,7 +2394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'aquavoice-pricing',
         itemHeadings: true,
         title: 'AquaVoice의 요금은 얼마인가요?',
-        content: "**AquaVoice의 [요금 페이지](https://aquavoice.com/pricing)에는 무료 요금제와 미국 달러 유료 옵션 세 가지가 있습니다. Pro는 연간 결제 시 월 10달러, Max는 월 19달러, Business는 좌석당 월 19달러입니다.** 월간 결제는 더 비싸며(Pro 12달러, Max 24달러) iOS App Store에는 별도의 인앱 가격이 있습니다. 지역별 가격이나 부가가치세 안내는 없으며, 2026-10-03에 저자가 독일에서 확인한 가격도 같은 달러였습니다.",
+        content: "**AquaVoice의 [요금 페이지](https://aquavoice.com/pricing)에는 무료 요금제와 미국 달러 유료 옵션 세 가지가 있습니다. Pro는 연간 결제 시 월 10달러, Max는 월 19달러, Business는 좌석당 월 19달러입니다.** 월간 결제는 더 비싸며(Pro 12달러, Max 24달러) iOS App Store에는 별도의 인앱 가격이 있습니다. 지역별 가격이나 부가가치세 안내는 없으며, 2026-10-03에 저자가 독일에서 확인한 가격은 달러 표시였습니다.",
         columns: ['요금제', '가격 및 포함 내용'],
         rows: [
           { '요금제': 'Free', '가격 및 포함 내용': "0달러: 무료 2,000단어와 Notetaker 첫 회의 3회, Deep Context, MCP/CLI, Avalon 1.5, 신용카드 불필요" },
@@ -2508,7 +2508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: '받아쓴 데이터가 클라우드로 전송되나요? 어디에서 호스팅되나요?', a: '예, AquaVoice 서버로 전송됩니다. 호스팅 위치는 공개되어 있지 않고 EU 호스팅도 명시되어 있지 않으므로, 기밀 용도는 먼저 개별적으로 검토하십시오.' },
           { q: 'AquaVoice로 기밀 데이터를 받아쓰기해도 되나요?', a: '기본적으로는 권장하지 않습니다. 먼저 데이터 처리 약관, 호스팅 위치, 하위 처리자를 포함해 개별적으로 평가하고, 개인정보 보호 모드를 켜십시오.' },
           { q: '이 리뷰는 대가를 받고 작성되었나요?', a: 'AquaVoice는 PromptQuorum에 제품을 무료로 사용할 수 있게 제공했습니다. PromptQuorum은 어떠한 대가나 수수료도 받지 않습니다.' },
-          { q: "AquaVoice는 오프라인이나 Linux에서 쓸 수 있나요?", a: "오프라인 모드는 없습니다. 제공사에 따르면 음성은 클라우드에서 처리됩니다. Linux용 받아쓰기 앱도 없으며 명령줄 도구만 Linux에서 동작합니다." },
+          { q: "AquaVoice는 오프라인이나 Linux에서 쓸 수 있나요?", a: "제공사에 따르면 클라우드 받아쓰기에는 인터넷 연결이 필요하며, 오프라인 사용 가능 여부는 플랫폼, 앱 버전, 모드에 따라 다르므로 지원팀에 확인해야 합니다. 다만 다운로드 페이지에는 오프라인 모드가 없다고 나와 있습니다. PromptQuorum은 오프라인 사용을 시험하지 않았습니다. Linux용 받아쓰기 앱도 없으며 명령줄 도구만 Linux에서 동작합니다." },
           { q: "AquaVoice는 MCP를 지원하나요?", a: "제공사에 따르면 지원합니다. 무료 요금제에도 포함된 MCP 서버로 Claude 같은 AI 앱이 받아쓰기 기록을 읽고 사전 등의 설정을 바꿀 수 있습니다. PromptQuorum은 시험하지 않았습니다." },
         ],
       },
