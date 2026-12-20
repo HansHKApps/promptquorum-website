@@ -1383,6 +1383,7 @@ const HUB_THEMES: Array<{
       'willow-inference-server-review',
       'ultimate-vocal-remover-review',
       'pyvideotrans-review',
+      'videolingo-review',
     ],
   },
   {

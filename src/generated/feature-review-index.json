@@ -2288,5 +2288,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "pyvideotrans-review",
     "url": "/power-local-llm/pyvideotrans-review"
+  },
+  "videolingo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "videolingo-review",
+    "url": "/power-local-llm/videolingo-review"
   }
 }
