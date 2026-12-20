@@ -1,0 +1,382 @@
+
+## 2026-12-20 (vs origin/main)
+- Languages: German and English used regularly; French and Russian tried and understood; the vendor lists 50 dictation languages
+- Pricing: Free (2,000 words), Pro $10 per month billed annually ($12 monthly), Max $19 per month billed annually ($24 monthly), in US dollars on the [pricing page](https://aquavoice.com/pricing)
+- Pricing in US dollars: Free (2,000 words), Pro $10 per month billed annually ($12 monthly), Max $19 per month billed annually ($24 monthly)
+- AquaVoice (Aqua Voice), branded Aqua, is a dictation app at [aquavoice.com](https://aquavoice.com/). Its site describes it as turning your voice into clear text in real time, \"for everything from AI prompts to essays\", using its own speech model called Avalon. To start dictating you hold Fn on a M
+- Languages: the vendor lists 50 dictation languages
+- Tiers: Free (2,000 words and the first 3 Notetaker meetings, Deep Context, MCP/CLI, Avalon 1.5), Pro (unlimited words, custom instructions), Max (adds Realtime Mode and voice commands), Business (team plans)
+- Latest update: the iOS app is at version 1.1.22, dated December 17, 2026 on the [App Store](https://apps.apple.com/app/id6759074969); the [official changelog](https://aquavoice.com/changelog) lists a Mac and Windows entry on December 15, 2026, and its latest numbered desktop release is 0.21.51 (Nove
+- Beyond dictation: the vendor also lists Edit Mode (rewrite selected text by voice), a Notetaker for meetings, a command-line tool and an MCP server that lets AI apps read your dictations. The command-line tool also runs on Linux; there is no Linux dictation app
+- Requirements per the vendor: macOS 12.4 or later (Apple silicon or Intel), Windows 10 or 11, iOS 26 or later, Android 10 or later
+- Feature list taken from [aquavoice.com](https://aquavoice.com/) on 2026-12-20. The author used only the basic dictation function; Realtime Mode, voice commands, custom instructions, Edit Mode and Notetaker were not tested for this review.
+- $0: 2,000 free words and your first 3 Notetaker meetings, Deep Context, MCP/CLI, Avalon 1.5, no credit card required
+- $10 per month billed annually or $12 monthly: unlimited words, Custom Instructions, Personal Dictionary, 3 Notetaker meetings a month
+- $19 per month billed annually or $24 monthly: everything in Pro plus unlimited meetings, Realtime Mode, the \"Send it\" voice command and early access to new features
+- $19 a seat each month on annual billing, or $24 month to month, minimum 2 seats: everything in Max plus team billing, SSO, SCIM, usage reporting, shared dictionaries and Zero Data Retention; for more than 20 users the page asks you to contact sales
+- A school email cuts Pro and Max by 70%: Pro $3 per month billed annually ($3.60 monthly), Max $5.70 ($7.20)
+- Pro $12.99 monthly or $119 per year; Max $29.99 monthly or $300 per year; both higher than on the website
+- Prices from the [pricing page](https://aquavoice.com/pricing) and the US iOS App Store listing, checked on 2026-12-20; both are in US dollars and may change. Taxes such as VAT are not mentioned on the page, so the final price in your country may differ. Check the checkout before you buy.
+- **AquaVoice lists macOS, iOS, Android and Windows, and it is a service that sends your voice data to its servers, so treat confidential content with care.** The author runs it on a MacBook under macOS, where it works perfectly. The company is Aqua Voice, Inc.; its terms of service place disputes in 
+- The terms say content is not used to train, or allowed to be used by third parties to train, AI models unless you explicitly agree. The privacy policy says that with Privacy Mode off, dictation audio and transcripts are stored to provide and improve the services
+- With it enabled, dictation audio and transcripts are not stored, except when you attach a dictation to feedback; session metadata may still be collected. Notetaker transcripts, notes, speaker names and screenshots are stored even with it on. Turn it on under Settings; the default is not stated
+- What else does the app report?
+- Per the privacy policy: advertising and install measurement, and a Leaderboard that is on by default where available and reports the app in the foreground and running coding agents (turn it off under Settings → Stats). The policy says audio and transcripts are never shared with ad platforms
+- Based on [aquavoice.com](https://aquavoice.com/), its privacy policy (effective 2026-11-13), its terms of service, its Privacy Mode guide and its iOS App Store listing, checked on 2026-12-20. For confidential, client, health or personal data, do not assume it is safe to use: review it individually b
+- In the author's use it handled German and English well and understood French and Russian; the vendor lists 50 dictation languages.
+- There is a free tier with 2,000 words; Pro is $10 per month billed annually ($12 monthly) and Max is $19 per month billed annually ($24 monthly), in US dollars. Students get 70% off Pro and Max.
+- Yes. The App Store dates iOS version 1.1.22 to December 17, 2026, and the official [changelog](https://aquavoice.com/changelog) has a Mac and Windows entry of December 15, 2026. Versions differ by platform, so check the one you use.
+- Does AquaVoice work offline or on Linux?
+- No offline mode: the vendor says audio is processed in the cloud. There is no Linux dictation app either; only the command-line tool runs on Linux.
+- Does AquaVoice support MCP?
+- Yes, per the vendor: an MCP server, included on the free plan, lets AI apps such as Claude read your dictations and change settings like your dictionary. PromptQuorum did not test it.
+- Privacy Mode, data storage, measurement and Leaderboard; effective November 13, 2026.
+- Arbitration venue and the statement on AI training; last updated November 18, 2026.
+- https://aquavoice.com/guide/privacy-mode
+- AquaVoice Privacy Mode guide
+- What Privacy Mode stores and does not store, and how to turn it on.
+- Sprachen: Deutsch und Englisch regelmäßig genutzt; Französisch und Russisch ausprobiert und verstanden; der Anbieter nennt 50 Diktiersprachen
+- Preise: Free (2.000 Wörter), Pro 10 $ pro Monat bei jährlicher Zahlung (12 $ monatlich), Max 19 $ pro Monat bei jährlicher Zahlung (24 $ monatlich), in US-Dollar auf der [Preisseite](https://aquavoice.com/pricing)
+- Kernidee: Sprechen geht schneller als Tippen, so enthält jede KI-Anfrage mehr Kontext und liefert bessere Ergebnisse
+- Preise in US-Dollar: Free (2.000 Wörter), Pro 10 $ pro Monat bei jährlicher Zahlung (12 $ monatlich), Max 19 $ pro Monat bei jährlicher Zahlung (24 $ monatlich)
+- AquaVoice hat PromptQuorum für diese Rezension kostenlosen Zugang gewährt und zahlt darüber hinaus nichts. Wenn Sie eine vollständig lokale Spracherkennung bevorzugen, lesen Sie die [MacWhisper-Rezension](/de/power-local-llm/macwhisper-review).
+- AquaVoice (Aqua Voice), Markenname Aqua, ist eine Diktier-App von [aquavoice.com](https://aquavoice.com/). Laut Website macht sie aus Ihrer Stimme in Echtzeit klaren Text, von KI-Prompts bis zu Aufsätzen, mit einem eigenen Sprachmodell namens Avalon. Zum Diktieren halten Sie auf dem Mac die Fn-Taste
+- Sprachen: Der Anbieter nennt 50 Diktiersprachen
+- Tarife: Free (2.000 Wörter und die ersten 3 Notetaker-Meetings, Deep Context, MCP/CLI, Avalon 1.5), Pro (unbegrenzte Wörter, eigene Anweisungen), Max (zusätzlich Realtime Mode und Sprachbefehle), Business (Teamtarife)
+- Letzte Aktualisierung: Die iOS-App hat Version 1.1.22, im [App Store](https://apps.apple.com/app/id6759074969) auf den 17. Dezember 2026 datiert; das [offizielle Änderungsprotokoll](https://aquavoice.com/changelog) führt am 15. Dezember 2026 einen Eintrag für Mac und Windows, die neueste nummerierte
+- Über das Diktieren hinaus nennt der Anbieter den Edit Mode (markierten Text per Sprache umschreiben), einen Notetaker für Meetings, ein Kommandozeilen-Tool und einen MCP-Server, über den KI-Apps Ihre Diktate lesen können. Das Kommandozeilen-Tool läuft auch unter Linux; eine Linux-Diktier-App gibt es
+- Voraussetzungen laut Anbieter: macOS 12.4 oder neuer (Apple Silicon oder Intel), Windows 10 oder 11, iOS 26 oder neuer, Android 10 oder neuer
+- Funktionsliste von [aquavoice.com](https://aquavoice.com/), Stand 2026-12-20. Der Autor hat nur die einfache Diktierfunktion genutzt; Realtime Mode, Sprachbefehle, eigene Anweisungen, Edit Mode und Notetaker wurden für diesen Test nicht geprüft.
+- **Die [Preisseite](https://aquavoice.com/pricing) von AquaVoice nennt einen kostenlosen Tarif und drei Bezahloptionen in US-Dollar: Pro für 10 $ pro Monat bei jährlicher Zahlung, Max für 19 $ pro Monat bei jährlicher Zahlung und Business für 19 $ pro Platz und Monat bei jährlicher Zahlung.** Bei mon
+- 0 $: 2.000 kostenlose Wörter und die ersten 3 Notetaker-Meetings, Deep Context, MCP/CLI, Avalon 1.5, keine Kreditkarte nötig
+- 10 $ pro Monat bei jährlicher Zahlung oder 12 $ monatlich: unbegrenzte Wörter, eigene Anweisungen, persönliches Wörterbuch, 3 Notetaker-Meetings pro Monat
+- 19 $ pro Monat bei jährlicher Zahlung oder 24 $ monatlich: alles aus Pro plus unbegrenzte Meetings, Realtime Mode, der Sprachbefehl „Send it“ und früher Zugang zu neuen Funktionen
+- 19 $ pro Platz und Monat bei jährlicher Zahlung oder 24 $ monatlich, mindestens 2 Plätze: alles aus Max plus Teamabrechnung, SSO, SCIM, Nutzungsberichte, geteilte Wörterbücher und Zero Data Retention; ab mehr als 20 Nutzern bittet die Seite um Kontakt zum Vertrieb
+- 70 % Rabatt auf Pro und Max mit Schul- oder Hochschul-E-Mail: Pro 3 $ pro Monat bei jährlicher Zahlung (3,60 $ monatlich), Max 5,70 $ (7,20 $)
+- Pro 12,99 $ monatlich oder 119 $ pro Jahr; Max 29,99 $ monatlich oder 300 $ pro Jahr; beides teurer als auf der Website (US-Store)
+- Preise von der [Preisseite](https://aquavoice.com/pricing) und aus dem US-amerikanischen iOS App Store, geprüft am 2026-12-20; beide in US-Dollar, Änderungen möglich. Steuern wie die Mehrwertsteuer werden auf der Seite nicht erwähnt, der Endpreis in Ihrem Land kann also abweichen. Prüfen Sie vor dem
+- **AquaVoice nennt macOS, iOS, Android und Windows und ist ein Dienst, der Ihre Sprachdaten an seine Server sendet; gehen Sie mit vertraulichen Inhalten also vorsichtig um.** Der Autor nutzt es auf einem MacBook unter macOS, wo es einwandfrei funktioniert. Anbieter ist Aqua Voice, Inc.; die Nutzungsb
+- Laut Nutzungsbedingungen werden Inhalte ohne Ihre ausdrückliche Zustimmung weder selbst noch durch Dritte zum Training von KI-Modellen genutzt. Laut Datenschutzerklärung werden bei ausgeschaltetem Privacy Mode Diktat-Audio und Transkripte gespeichert, um die Dienste zu erbringen und zu verbessern
+- Ist er aktiv, werden Diktat-Audio und Transkripte nicht gespeichert, außer Sie hängen ein Diktat an Feedback an; Sitzungsmetadaten können weiter erfasst werden. Transkripte, Notizen, Sprechernamen und Screenshots des Notetakers werden trotzdem gespeichert. Aktivierung in den Einstellungen; die Vorei
+- Was meldet die App sonst noch?
+- Laut Datenschutzerklärung: Werbe- und Installationsmessung sowie ein Leaderboard, das dort, wo verfügbar, standardmäßig an ist und die App im Vordergrund und laufende Coding-Agenten meldet (abschaltbar unter Settings → Stats). Laut Erklärung gehen Audio und Transkripte nie an Werbeplattformen
+- Grundlage: [aquavoice.com](https://aquavoice.com/), Datenschutzerklärung (gültig ab 2026-11-13), Nutzungsbedingungen, Anleitung zum Privacy Mode und Eintrag im iOS App Store, geprüft am 2026-12-20. Gehen Sie bei vertraulichen, Kunden-, Gesundheits- oder personenbezogenen Daten nicht davon aus, dass 
+- [MacWhisper](/de/power-local-llm/macwhisper-review)
+- [whisper.cpp](/de/power-local-llm/whisper-cpp-review)
+- [faster-whisper](/de/power-local-llm/faster-whisper-review)
+- In der Nutzung des Autors kam es mit Deutsch und Englisch gut zurecht und verstand Französisch und Russisch; der Anbieter nennt 50 Diktiersprachen.
+- Es gibt einen kostenlosen Tarif mit 2.000 Wörtern; Pro kostet 10 $ pro Monat bei jährlicher Zahlung (12 $ monatlich), Max 19 $ (24 $), in US-Dollar. Studierende erhalten 70 % Rabatt auf Pro und Max.
+- Ja. Der App Store datiert die iOS-Version 1.1.22 auf den 17. Dezember 2026, und das offizielle [Änderungsprotokoll](https://aquavoice.com/changelog) enthält einen Mac- und Windows-Eintrag vom 15. Dezember 2026. Die Versionen unterscheiden sich je nach Plattform.
+- Funktioniert AquaVoice offline oder unter Linux?
+- Einen Offline-Modus gibt es nicht: Laut Anbieter wird das Audio in der Cloud verarbeitet. Auch eine Linux-Diktier-App fehlt; nur das Kommandozeilen-Tool läuft unter Linux.
+- Unterstützt AquaVoice MCP?
+- Laut Anbieter ja: Ein MCP-Server, auch im kostenlosen Tarif, lässt KI-Apps wie Claude Ihre Diktate lesen und Einstellungen wie das Wörterbuch ändern. PromptQuorum hat das nicht getestet.
+- Privacy Mode, Datenspeicherung, Messung und Leaderboard; gültig ab 13. November 2026.
+- Schiedsort und Aussage zum KI-Training; zuletzt aktualisiert am 18. November 2026.
+- https://aquavoice.com/guide/privacy-mode
+- AquaVoice-Anleitung zum Privacy Mode
+- Was der Privacy Mode speichert und was nicht, und wie man ihn aktiviert.
+- [MacWhisper Review: Lokale Sprache-zu-Text-App für Mac](/de/power-local-llm/macwhisper-review) — vollständig lokale Transkription und Diktat auf dem Mac.
+- [Whisper.cpp-Rezension](/de/power-local-llm/whisper-cpp-review) — kostenlose, quelloffene Spracherkennung für Entwickler.
+- [faster-whisper-Rezension](/de/power-local-llm/faster-whisper-review) — eine Python-Bibliothek für Spracherkennung.
+- Langues : allemand et anglais utilisés régulièrement ; français et russe essayés et compris ; l'éditeur annonce 50 langues de dictée
+- Tarifs : Free (2 000 mots), Pro 10 $ par mois en annuel (12 $ au mois), Max 19 $ par mois en annuel (24 $ au mois), en dollars américains sur la [page tarifs](https://aquavoice.com/pricing)
+- Idée centrale : parler va plus vite que taper, donc chaque demande à l’IA porte plus de contexte et un meilleur résultat
+- Tarifs en dollars américains : Free (2 000 mots), Pro 10 $ par mois en annuel (12 $ au mois), Max 19 $ par mois en annuel (24 $ au mois)
+- AquaVoice a donné à PromptQuorum un accès gratuit pour cet avis et ne verse rien d’autre. Si vous préférez une reconnaissance vocale entièrement locale, consultez l’[avis sur MacWhisper](/fr/power-local-llm/macwhisper-review).
+- AquaVoice (Aqua Voice), sous la marque Aqua, est une application de dictée de [aquavoice.com](https://aquavoice.com/). Son site dit transformer votre voix en texte clair en temps réel, des prompts IA aux dissertations, avec son propre modèle vocal, Avalon. Pour dicter, vous maintenez Fn sur Mac ou A
+- Langues : l'éditeur annonce 50 langues de dictée
+- Offres : Free (2 000 mots et les 3 premières réunions Notetaker, Deep Context, MCP/CLI, Avalon 1.5), Pro (mots illimités, instructions personnalisées), Max (ajoute Realtime Mode et commandes vocales), Business (équipes)
+- Dernière mise à jour : l'app iOS est en version 1.1.22, datée du 17 décembre 2026 sur l'[App Store](https://apps.apple.com/app/id6759074969) ; le [journal officiel des versions](https://aquavoice.com/changelog) liste une entrée Mac et Windows le 15 décembre 2026, et la dernière version de bureau num
+- Au-delà de la dictée, l'éditeur annonce Edit Mode (réécrire à la voix un texte sélectionné), un Notetaker pour les réunions, un outil en ligne de commande et un serveur MCP permettant aux apps d'IA de lire vos dictées. L'outil en ligne de commande fonctionne aussi sous Linux ; il n'y a pas d'app de 
+- Configuration requise selon l'éditeur : macOS 12.4 ou plus (Apple silicon ou Intel), Windows 10 ou 11, iOS 26 ou plus, Android 10 ou plus
+- Liste des fonctions tirée de [aquavoice.com](https://aquavoice.com/) le 2026-12-20. L'auteur n'a utilisé que la dictée de base ; Realtime Mode, commandes vocales, instructions personnalisées, Edit Mode et Notetaker n'ont pas été testés.
+- **La [page tarifs](https://aquavoice.com/pricing) d'AquaVoice présente une offre gratuite et trois offres payantes en dollars américains : Pro à 10 $ par mois en annuel, Max à 19 $ par mois en annuel et Business à 19 $ par siège et par mois en annuel.** Au mois, c'est plus cher (12 $ pour Pro, 24 $ 
+- 0 $ : 2 000 mots offerts et les 3 premières réunions Notetaker, Deep Context, MCP/CLI, Avalon 1.5, sans carte bancaire
+- 10 $ par mois en annuel ou 12 $ au mois : mots illimités, instructions personnalisées, dictionnaire personnel, 3 réunions Notetaker par mois
+- 19 $ par mois en annuel ou 24 $ au mois : tout Pro, plus réunions illimitées, Realtime Mode, la commande « Send it » et l'accès anticipé aux nouveautés
+- 19 $ par siège et par mois en annuel ou 24 $ au mois, 2 sièges minimum : tout Max, plus facturation d'équipe, SSO, SCIM, rapports d'usage, dictionnaires partagés et Zero Data Retention ; au-delà de 20 utilisateurs, la page invite à contacter les ventes
+- 70 % de remise sur Pro et Max avec une adresse e-mail scolaire : Pro 3 $ par mois en annuel (3,60 $ au mois), Max 5,70 $ (7,20 $)
+- Pro 12,99 $ au mois ou 119 $ par an ; Max 29,99 $ au mois ou 300 $ par an ; plus cher que sur le site (boutique américaine)
+- Prix issus de la [page tarifs](https://aquavoice.com/pricing) et de la fiche de l'App Store iOS américain, vérifiés le 2026-12-20 ; en dollars américains et susceptibles de changer. La page ne mentionne pas la TVA : le prix final dans votre pays peut différer. Vérifiez au moment du paiement.
+- **AquaVoice annonce macOS, iOS, Android et Windows, et c'est un service qui envoie vos données vocales à ses serveurs : traitez les contenus confidentiels avec prudence.** L'auteur l'utilise sur un MacBook sous macOS, où il fonctionne parfaitement. L'éditeur est Aqua Voice, Inc. ; ses conditions pré
+- Selon les conditions, les contenus ne servent pas à entraîner des modèles d'IA, ni par l'éditeur ni par des tiers, sans votre accord explicite. Selon la politique de confidentialité, avec Privacy Mode désactivé, l'audio et les transcriptions de dictée sont conservés pour fournir et améliorer les ser
+- Activé, l'audio et les transcriptions de dictée ne sont pas conservés, sauf si vous joignez une dictée à un retour ; des métadonnées de session peuvent être collectées. Les transcriptions, notes, noms d'intervenants et captures du Notetaker restent stockés. À activer dans les réglages ; l'état par d
+- Que transmet encore l'app ?
+- Selon la politique de confidentialité : mesure publicitaire et des installations, et un classement (Leaderboard) activé par défaut là où il existe, qui signale l'app au premier plan et les agents de code en cours (désactivable dans Settings → Stats). Selon elle, audio et transcriptions ne sont jamai
+- Sources : [aquavoice.com](https://aquavoice.com/), politique de confidentialité (en vigueur le 2026-11-13), conditions d'utilisation, guide Privacy Mode et fiche App Store iOS, consultés le 2026-12-20. Pour des données confidentielles, de clients, de santé ou personnelles, ne présumez pas que l'usag
+- [MacWhisper](/fr/power-local-llm/macwhisper-review)
+- [whisper.cpp](/fr/power-local-llm/whisper-cpp-review)
+- [faster-whisper](/fr/power-local-llm/faster-whisper-review)
+- Dans l'usage de l'auteur, il a bien géré l'allemand et l'anglais et compris le français et le russe ; l'éditeur annonce 50 langues de dictée.
+- Une offre gratuite comprend 2 000 mots ; Pro coûte 10 $ par mois en annuel (12 $ au mois) et Max 19 $ (24 $), en dollars américains. Les étudiants ont 70 % de remise sur Pro et Max.
+- Oui. L'App Store date la version iOS 1.1.22 du 17 décembre 2026, et le [journal des versions](https://aquavoice.com/changelog) officiel comporte une entrée Mac et Windows du 15 décembre 2026. Les versions diffèrent selon la plateforme.
+- AquaVoice fonctionne-t-il hors ligne ou sous Linux ?
+- Pas de mode hors ligne : selon l'éditeur, l'audio est traité dans le cloud. Pas d'app de dictée Linux non plus ; seul l'outil en ligne de commande fonctionne sous Linux.
+- AquaVoice prend-il en charge MCP ?
+- Oui, selon l'éditeur : un serveur MCP, inclus dans l'offre gratuite, permet à des apps d'IA comme Claude de lire vos dictées et de modifier des réglages comme le dictionnaire. PromptQuorum ne l'a pas testé.
+- Privacy Mode, stockage des données, mesure et classement ; en vigueur le 13 novembre 2026.
+- Lieu d'arbitrage et mention sur l'entraînement de l'IA ; mis à jour le 18 novembre 2026.
+- https://aquavoice.com/guide/privacy-mode
+- Guide Privacy Mode d'AquaVoice
+- Ce que Privacy Mode conserve ou non, et comment l'activer.
+- [Avis sur MacWhisper : reconnaissance vocale locale pour Mac](/fr/power-local-llm/macwhisper-review) — transcription et dictée entièrement locales sur Mac.
+- [Avis sur Whisper.cpp](/fr/power-local-llm/whisper-cpp-review) — reconnaissance vocale gratuite et open source pour développeurs.
+- [Avis sur faster-whisper](/fr/power-local-llm/faster-whisper-review) — une bibliothèque Python de reconnaissance vocale.
+- Idiomas: alemán e inglés usados con regularidad; francés y ruso probados y entendidos; el fabricante indica 50 idiomas de dictado
+- Precios: Free (2.000 palabras), Pro 10 $ al mes con pago anual (12 $ mensual), Max 19 $ al mes con pago anual (24 $ mensual), en dólares en la [página de precios](https://aquavoice.com/pricing)
+- Precios en dólares: Free (2.000 palabras), Pro 10 $ al mes con pago anual (12 $ mensual), Max 19 $ al mes con pago anual (24 $ mensual)
+- AquaVoice dio a PromptQuorum acceso gratuito para esta reseña y no paga nada más. Si prefieres un sistema de voz a texto totalmente local, consulta la [reseña de MacWhisper](/es/power-local-llm/macwhisper-review).
+- AquaVoice (Aqua Voice), con la marca Aqua, es una app de dictado de [aquavoice.com](https://aquavoice.com/). Su web dice que convierte tu voz en texto claro en tiempo real, desde prompts de IA hasta ensayos, con su propio modelo de voz, Avalon. Para dictar mantienes pulsada la tecla Fn en Mac o Alt 
+- Idiomas: el fabricante indica 50 idiomas de dictado
+- Planes: Free (2.000 palabras y las 3 primeras reuniones de Notetaker, Deep Context, MCP/CLI, Avalon 1.5), Pro (palabras ilimitadas, instrucciones personalizadas), Max (añade Realtime Mode y comandos de voz), Business (equipos)
+- Última actualización: la app de iOS está en la versión 1.1.22, fechada el 17 de diciembre de 2026 en el [App Store](https://apps.apple.com/app/id6759074969); el [registro oficial de cambios](https://aquavoice.com/changelog) incluye una entrada de Mac y Windows del 15 de diciembre de 2026, y la últim
+- Además del dictado, el fabricante anuncia Edit Mode (reescribir con la voz un texto seleccionado), un Notetaker para reuniones, una herramienta de línea de comandos y un servidor MCP con el que las apps de IA leen tus dictados. La línea de comandos también funciona en Linux; no hay app de dictado pa
+- Requisitos según el fabricante: macOS 12.4 o posterior (Apple silicon o Intel), Windows 10 u 11, iOS 26 o posterior, Android 10 o posterior
+- Lista de funciones tomada de [aquavoice.com](https://aquavoice.com/) el 2026-12-20. El autor solo usó el dictado básico; Realtime Mode, comandos de voz, instrucciones personalizadas, Edit Mode y Notetaker no se probaron.
+- **La [página de precios](https://aquavoice.com/pricing) de AquaVoice muestra un plan gratuito y tres de pago en dólares: Pro por 10 $ al mes con pago anual, Max por 19 $ al mes con pago anual y Business por 19 $ por puesto y mes con pago anual.** Con pago mensual cuesta más (12 $ Pro, 24 $ Max) y el
+- 0 $: 2.000 palabras gratis y tus 3 primeras reuniones de Notetaker, Deep Context, MCP/CLI, Avalon 1.5, sin tarjeta
+- 10 $ al mes con pago anual o 12 $ mensual: palabras ilimitadas, instrucciones personalizadas, diccionario personal, 3 reuniones de Notetaker al mes
+- 19 $ al mes con pago anual o 24 $ mensual: todo lo de Pro más reuniones ilimitadas, Realtime Mode, el comando «Send it» y acceso anticipado a novedades
+- 19 $ por puesto y mes con pago anual o 24 $ mensual, mínimo 2 puestos: todo lo de Max más facturación de equipo, SSO, SCIM, informes de uso, diccionarios compartidos y Zero Data Retention; para más de 20 usuarios la página pide contactar con ventas
+- 70 % de descuento en Pro y Max con correo académico: Pro 3 $ al mes con pago anual (3,60 $ mensual), Max 5,70 $ (7,20 $)
+- Pro 12,99 $ al mes o 119 $ al año; Max 29,99 $ al mes o 300 $ al año; más caro que en la web (tienda de EE. UU.)
+- Precios de la [página de precios](https://aquavoice.com/pricing) y de la ficha del App Store de iOS de EE. UU., comprobados el 2026-12-20; en dólares y sujetos a cambios. La página no menciona impuestos como el IVA, así que el precio final en tu país puede variar. Revisa el pago antes de comprar.
+- **AquaVoice indica macOS, iOS, Android y Windows, y es un servicio que envía tus datos de voz a sus servidores: trata con cuidado el contenido confidencial.** El autor lo usa en un MacBook con macOS, donde funciona perfectamente. La empresa es Aqua Voice, Inc.; sus condiciones prevén arbitraje vincu
+- Según las condiciones, el contenido no se usa, ni por la empresa ni por terceros, para entrenar modelos de IA sin tu consentimiento expreso. Según la política de privacidad, con Privacy Mode desactivado se guardan el audio y las transcripciones del dictado para prestar y mejorar los servicios
+- Activado, no se guardan el audio ni las transcripciones del dictado, salvo que adjuntes un dictado a un comentario; pueden recogerse metadatos de sesión. Transcripciones, notas, nombres de hablantes y capturas de Notetaker se guardan igualmente. Se activa en Ajustes; no se indica el valor por defect
+- Según la política de privacidad: medición publicitaria y de instalaciones, y un Leaderboard activado por defecto donde está disponible, que informa de la app en primer plano y de los agentes de código en ejecución (se desactiva en Settings → Stats). Según ella, audio y transcripciones nunca se compa
+- Basado en [aquavoice.com](https://aquavoice.com/), su política de privacidad (vigente desde 2026-11-13), sus condiciones, la guía de Privacy Mode y la ficha del App Store, consultados el 2026-12-20. Con datos confidenciales, de clientes, de salud o personales, no des por hecho que es seguro: evalúal
+- [MacWhisper](/es/power-local-llm/macwhisper-review)
+- [whisper.cpp](/es/power-local-llm/whisper-cpp-review)
+- [faster-whisper](/es/power-local-llm/faster-whisper-review)
+- En el uso del autor manejó bien el alemán y el inglés y entendió el francés y el ruso; el fabricante indica 50 idiomas de dictado.
+- Hay un plan gratuito con 2.000 palabras; Pro cuesta 10 $ al mes con pago anual (12 $ mensual) y Max 19 $ (24 $), en dólares. Los estudiantes tienen un 70 % de descuento en Pro y Max.
+- Sí. El App Store fecha la versión 1.1.22 de iOS el 17 de diciembre de 2026, y el [registro de cambios](https://aquavoice.com/changelog) oficial tiene una entrada de Mac y Windows del 15 de diciembre de 2026. Las versiones varían según la plataforma.
+- ¿AquaVoice funciona sin conexión o en Linux?
+- No hay modo sin conexión: según el fabricante, el audio se procesa en la nube. Tampoco hay app de dictado para Linux; solo la línea de comandos funciona allí.
+- ¿AquaVoice es compatible con MCP?
+- Sí, según el fabricante: un servidor MCP, incluido en el plan gratuito, permite que apps de IA como Claude lean tus dictados y cambien ajustes como el diccionario. PromptQuorum no lo probó.
+- Privacy Mode, almacenamiento, medición y Leaderboard; vigente desde el 13 de noviembre de 2026.
+- Sede del arbitraje y declaración sobre entrenamiento de IA; actualizado el 18 de noviembre de 2026.
+- https://aquavoice.com/guide/privacy-mode
+- Guía de Privacy Mode de AquaVoice
+- Qué guarda y qué no guarda Privacy Mode y cómo activarlo.
+- [Reseña de MacWhisper: voz a texto local para Mac](/es/power-local-llm/macwhisper-review) — transcripción y dictado totalmente locales en Mac.
+- [Reseña de Whisper.cpp](/es/power-local-llm/whisper-cpp-review) — voz a texto gratuito y de código abierto para desarrolladores.
+- [Reseña de faster-whisper](/es/power-local-llm/faster-whisper-review) — una biblioteca de voz a texto en Python.
+- Idiomas: alemão e inglês usados com regularidade; francês e russo testados e compreendidos; a fabricante informa 50 idiomas de ditado
+- Preços: Free (2.000 palavras), Pro US$ 10 por mês no plano anual (US$ 12 mensal), Max US$ 19 por mês no anual (US$ 24 mensal), em dólares na [página de preços](https://aquavoice.com/pricing)
+- Preços em dólares: Free (2.000 palavras), Pro US$ 10 por mês no plano anual (US$ 12 mensal), Max US$ 19 por mês no anual (US$ 24 mensal)
+- A AquaVoice deu à PromptQuorum acesso gratuito para esta análise e não paga nada além disso. Se você prefere uma transcrição de fala totalmente local, veja a [análise do MacWhisper](/pt/power-local-llm/macwhisper-review).
+- O AquaVoice (Aqua Voice), da marca Aqua, é um app de ditado de [aquavoice.com](https://aquavoice.com/). O site diz que transforma sua voz em texto claro em tempo real, de prompts de IA a redações, com um modelo de voz próprio chamado Avalon. Para ditar, você segura Fn no Mac ou Alt no Windows; no iO
+- Idiomas: a fabricante informa 50 idiomas de ditado
+- Planos: Free (2.000 palavras e as 3 primeiras reuniões do Notetaker, Deep Context, MCP/CLI, Avalon 1.5), Pro (palavras ilimitadas, instruções personalizadas), Max (inclui Realtime Mode e comandos de voz), Business (equipes)
+- Última atualização: o app para iOS está na versão 1.1.22, datada de 17 de dezembro de 2026 na [App Store](https://apps.apple.com/app/id6759074969); o [registro oficial de mudanças](https://aquavoice.com/changelog) traz uma entrada de Mac e Windows em 15 de dezembro de 2026, e a última versão de desk
+- Além do ditado, a fabricante anuncia o Edit Mode (reescrever por voz um texto selecionado), um Notetaker para reuniões, uma ferramenta de linha de comando e um servidor MCP que permite a apps de IA ler seus ditados. A linha de comando também roda no Linux; não há app de ditado para Linux
+- Requisitos segundo a fabricante: macOS 12.4 ou posterior (Apple silicon ou Intel), Windows 10 ou 11, iOS 26 ou posterior, Android 10 ou posterior
+- Lista de recursos obtida em [aquavoice.com](https://aquavoice.com/) em 2026-12-20. O autor usou apenas o ditado básico; Realtime Mode, comandos de voz, instruções personalizadas, Edit Mode e Notetaker não foram testados.
+- **A [página de preços](https://aquavoice.com/pricing) do AquaVoice traz um plano gratuito e três pagos em dólares: Pro por US$ 10 por mês no anual, Max por US$ 19 por mês no anual e Business por US$ 19 por assento por mês no anual.** No mensal é mais caro (US$ 12 no Pro, US$ 24 no Max), e a App Stor
+- US$ 0: 2.000 palavras grátis e suas 3 primeiras reuniões do Notetaker, Deep Context, MCP/CLI, Avalon 1.5, sem cartão de crédito
+- US$ 10 por mês no anual ou US$ 12 mensal: palavras ilimitadas, instruções personalizadas, dicionário pessoal, 3 reuniões do Notetaker por mês
+- US$ 19 por mês no anual ou US$ 24 mensal: tudo do Pro mais reuniões ilimitadas, Realtime Mode, o comando “Send it” e acesso antecipado a novidades
+- US$ 19 por assento por mês no anual ou US$ 24 mensal, mínimo de 2 assentos: tudo do Max mais cobrança por equipe, SSO, SCIM, relatórios de uso, dicionários compartilhados e Zero Data Retention; acima de 20 usuários a página pede contato com vendas
+- 70% de desconto no Pro e no Max com e-mail escolar: Pro US$ 3 por mês no anual (US$ 3,60 mensal), Max US$ 5,70 (US$ 7,20)
+- Pro US$ 12,99 por mês ou US$ 119 por ano; Max US$ 29,99 por mês ou US$ 300 por ano; mais caro que no site (loja dos EUA)
+- Preços da [página de preços](https://aquavoice.com/pricing) e da listagem da App Store do iOS nos EUA, conferidos em 2026-12-20; em dólares e sujeitos a mudança. A página não menciona impostos, então o preço final no seu país pode ser diferente. Confira no pagamento antes de comprar.
+- **O AquaVoice lista macOS, iOS, Android e Windows e é um serviço que envia seus dados de voz aos servidores dele, então trate conteúdo confidencial com cuidado.** O autor o usa em um MacBook com macOS, onde funciona perfeitamente. A empresa é a Aqua Voice, Inc.; os termos preveem arbitragem vinculan
+- Segundo os termos, o conteúdo não é usado, nem pela empresa nem por terceiros, para treinar modelos de IA sem seu consentimento expresso. Segundo a política de privacidade, com o Privacy Mode desligado, o áudio e as transcrições do ditado são armazenados para prestar e melhorar os serviços
+- Ligado, o áudio e as transcrições do ditado não são armazenados, salvo se você anexar um ditado a um feedback; metadados de sessão ainda podem ser coletados. Transcrições, notas, nomes dos falantes e capturas do Notetaker são armazenados mesmo assim. Ative nas configurações; o padrão não é informado
+- O que mais o app informa?
+- Segundo a política de privacidade: medição de publicidade e de instalações e um Leaderboard ligado por padrão onde disponível, que informa o app em primeiro plano e os agentes de código em execução (desative em Settings → Stats). Segundo ela, áudio e transcrições nunca são compartilhados com platafo
+- Com base em [aquavoice.com](https://aquavoice.com/), na política de privacidade (vigente desde 2026-11-13), nos termos, no guia do Privacy Mode e na listagem da App Store, consultados em 2026-12-20. Para dados confidenciais, de clientes, de saúde ou pessoais, não presuma que o uso é seguro: avalie c
+- [MacWhisper](/pt/power-local-llm/macwhisper-review)
+- [whisper.cpp](/pt/power-local-llm/whisper-cpp-review)
+- [faster-whisper](/pt/power-local-llm/faster-whisper-review)
+- No uso do autor, lidou bem com alemão e inglês e entendeu francês e russo; a fabricante informa 50 idiomas de ditado.
+- Há um plano gratuito com 2.000 palavras; o Pro custa US$ 10 por mês no anual (US$ 12 mensal) e o Max US$ 19 (US$ 24), em dólares. Estudantes têm 70% de desconto no Pro e no Max.
+- Sim. A App Store data a versão 1.1.22 do iOS em 17 de dezembro de 2026, e o [registro de mudanças](https://aquavoice.com/changelog) oficial tem uma entrada de Mac e Windows de 15 de dezembro de 2026. As versões variam por plataforma.
+- O AquaVoice funciona offline ou no Linux?
+- Não há modo offline: segundo a fabricante, o áudio é processado na nuvem. Também não há app de ditado para Linux; só a linha de comando roda lá.
+- O AquaVoice tem suporte a MCP?
+- Sim, segundo a fabricante: um servidor MCP, incluído no plano gratuito, permite que apps de IA como o Claude leiam seus ditados e mudem ajustes como o dicionário. O PromptQuorum não testou.
+- Privacy Mode, armazenamento, medição e Leaderboard; vigente desde 13 de novembro de 2026.
+- Foro de arbitragem e declaração sobre treinamento de IA; atualizado em 18 de novembro de 2026.
+- https://aquavoice.com/guide/privacy-mode
+- Guia do Privacy Mode do AquaVoice
+- O que o Privacy Mode armazena ou não e como ativá-lo.
+- [Análise do MacWhisper: fala para texto local no Mac](/pt/power-local-llm/macwhisper-review) — transcrição e ditado totalmente locais no Mac.
+- [Análise do Whisper.cpp](/pt/power-local-llm/whisper-cpp-review) — fala para texto gratuito e de código aberto para desenvolvedores.
+- [Análise do faster-whisper](/pt/power-local-llm/faster-whisper-review) — uma biblioteca de fala para texto em Python.
+- AquaVoiceレビュー：料金とプライバシー、音声入力
+- AquaVoiceレビュー。現行の料金プラン、公式ページが示すプライバシーとデータの扱い、対応OS、AIへのプロンプトを音声入力する日常の使い方をまとめます。
+- **AquaVoiceは、話した言葉を使用中のアプリに入力する音声入力アプリで、AI作業ではタイピングより多くの文脈を伝えられるのが価値です。** 著者のMacBookでは安定して動作しました。入力先のウィンドウを前面にする必要があります。
+- 言語：ドイツ語と英語は日常的に使用し、フランス語とロシア語も試して認識を確認。提供元は音声入力50言語を掲げています
+- 料金：Free（2,000語）、Pro 年払いで月10ドル（月払い12ドル）、Max 年払いで月19ドル（月払い24ドル）。米ドル表示の[料金ページ](https://aquavoice.com/pricing)より
+- 料金（米ドル）：Free（2,000語）、Pro 年払いで月10ドル（月払い12ドル）、Max 年払いで月19ドル（月払い24ドル）
+- AquaVoiceは本レビューのためにPromptQuorumへ無料アクセスを提供しており、それ以外の支払いはありません。完全にローカルで動く音声文字起こしをお探しの場合は、[MacWhisperレビュー](/ja/power-local-llm/macwhisper-review)をご覧ください。
+- AquaVoice（Aqua Voice、ブランド名はAqua）は[aquavoice.com](https://aquavoice.com/)の音声入力アプリです。公式サイトは、独自の音声モデルAvalonを使い、AIプロンプトから長文まで声をリアルタイムで整った文章にすると説明しています。音声入力は、MacではFnキー、WindowsではAltキーを押したまま話します。iOSではAquaキーボードに切り替えてマイクをタップし、AndroidではAquaのボタンをタップします。文章は使用中のアプリ（エディタ、Claude・Cursor・ChatGPTなどのAIツール、メッセージアプリ）に入力
+- プラン：Free（2,000語とNotetakerの最初の3会議、Deep Context、MCP/CLI、Avalon 1.5）、Pro（語数無制限、カスタム指示）、Max（Realtime Modeと音声コマンドを追加）、Business（チーム向け）
+- 最新の更新：iOSアプリはバージョン1.1.22で、[App Store](https://apps.apple.com/app/id6759074969)の日付は2026年12月17日です。[公式の変更履歴](https://aquavoice.com/changelog)には2026年12月15日のMac・Windows向け項目があり、番号付きの最新デスクトップ版は0.21.51（2026年11月14日）です
+- 音声入力以外にも、選択した文章を声で書き換えるEdit Mode、会議用のNotetaker、コマンドラインツール、AIアプリが入力履歴を読めるMCPサーバーを提供元は挙げています。コマンドラインツールはLinuxでも動きますが、Linux版の音声入力アプリはありません
+- 提供元による動作要件：macOS 12.4以降（AppleシリコンまたはIntel）、Windows 10または11、iOS 26以降、Android 10以降
+- 機能一覧は2026-12-20時点の[aquavoice.com](https://aquavoice.com/)に基づきます。著者が使ったのは基本の音声入力のみで、Realtime Mode、音声コマンド、カスタム指示、Edit Mode、Notetakerはこのレビューでは試していません。
+- **AquaVoiceの[料金ページ](https://aquavoice.com/pricing)には、無料プランと米ドル建ての有料プランが3つあります。Proは年払いで月10ドル、Maxは年払いで月19ドル、Businessは年払いで1席あたり月19ドルです。** 月払いは割高で（Pro 12ドル、Max 24ドル）、iOSのApp Storeは独自の価格です。地域別価格や付加価値税の記載はなく、2026-10-03にドイツから見ても同じ米ドル価格でした。
+- 0ドル：2,000語の無料枠とNotetakerの最初の3会議、Deep Context、MCP/CLI、Avalon 1.5、クレジットカード不要
+- 年払いで月10ドル、月払い12ドル：語数無制限、カスタム指示、個人辞書、Notetaker月3会議
+- 年払いで月19ドル、月払い24ドル：Proの全機能に加え、会議無制限、Realtime Mode、音声コマンド「Send it」、新機能の先行利用
+- 年払いで1席月19ドル、月払い24ドル、2席以上：Maxの全機能に加え、チーム請求、SSO、SCIM、利用レポート、共有辞書、Zero Data Retention。20人を超える場合は営業への問い合わせが案内されています
+- 学校のメールアドレスでProとMaxが70%オフ：Proは年払いで月3ドル（月払い3.60ドル）、Maxは5.70ドル（7.20ドル）
+- Proは月12.99ドルまたは年119ドル、Maxは月29.99ドルまたは年300ドル（米国ストア）。いずれもウェブより高額です
+- 価格は[料金ページ](https://aquavoice.com/pricing)と米国のiOS App Storeで2026-12-20に確認しました。米ドル建てで変更される可能性があります。ページに消費税などの記載はなく、お住まいの国の最終価格は異なる場合があります。購入前に決済画面を確認してください。
+- **AquaVoiceはmacOS、iOS、Android、Windowsに対応し、音声データを自社サーバーへ送るサービスです。機密情報の扱いには注意が必要です。** 著者はmacOSのMacBookで問題なく使っています。運営会社はAqua Voice, Inc.で、利用規約は米国デラウェア州での拘束力ある仲裁を定め、公開の企業情報では拠点はサンフランシスコとされています。確認したAquaVoiceのページには、サーバーの所在地や音声・文字起こしの処理場所の記載がなく、EU内ホスティングの選択肢もありません。再委託先についてはTrust Centerを参照する形で、PromptQuorumは
+- 利用規約では、明示的な同意がない限り、自社でも第三者にもAIモデルの学習に使わせないとされています。一方、プライバシーポリシーは、Privacy Modeがオフの場合、入力音声と文字起こしをサービスの提供と改善のために保存するとしています
+- 有効にすると、フィードバックに添付した場合を除き、入力音声と文字起こしは保存されません。セッションのメタデータは収集される場合があります。Notetakerの文字起こし、メモ、話者名、スクリーンショットは有効でも保存されます。設定画面でオンにできます。初期値の記載はありません
+- プライバシーポリシーによると、広告とインストールの効果測定に加え、利用可能な場合は初期状態でオンのLeaderboardが、前面のアプリや実行中のコーディングエージェントを送信します（Settings → Statsでオフ）。音声と文字起こしを広告事業者に共有しないとしています
+- [aquavoice.com](https://aquavoice.com/)、プライバシーポリシー（2026-11-13施行）、利用規約、Privacy Modeガイド、iOS App Storeの掲載情報に基づき、2026-12-20に確認しました。機密情報、顧客情報、健康情報、個人情報については安全と決めつけず、個別に確認してください。データ処理条件、ホスティング場所、再委託先一覧、国際移転の保護措置をAquaVoiceに問い合わせ、必要に応じて個人情報保護の担当者に相談し、Privacy Modeを有効にしてください。本記事は法的助言ではありません。完全にローカルで文字起こしするには[
+- [MacWhisper](/ja/power-local-llm/macwhisper-review)
+- [whisper.cpp](/ja/power-local-llm/whisper-cpp-review)
+- [faster-whisper](/ja/power-local-llm/faster-whisper-review)
+- 著者の利用ではドイツ語と英語をうまく処理し、フランス語とロシア語も認識しました。提供元は音声入力50言語を掲げています。
+- 2,000語の無料プランがあります。Proは年払いで月10ドル（月払い12ドル）、Maxは19ドル（24ドル）で、米ドル建てです。学生はProとMaxが70%オフです。
+- はい。App StoreではiOS版1.1.22が2026年12月17日付で、公式の[変更履歴](https://aquavoice.com/changelog)には2026年12月15日のMac・Windows向け項目があります。バージョンはプラットフォームごとに異なります。
+- AquaVoiceはオフラインやLinuxで使えますか？
+- オフラインモードはありません。提供元によると音声はクラウドで処理されます。Linux版の音声入力アプリもなく、Linuxで動くのはコマンドラインツールだけです。
+- 提供元によると対応しています。無料プランにも含まれるMCPサーバーで、ClaudeなどのAIアプリが入力履歴の読み取りや辞書などの設定変更を行えます。PromptQuorumは未検証です。
+- Privacy Mode、データ保存、効果測定、Leaderboard。2026年11月13日施行。
+- 仲裁地とAI学習に関する記載。2026年11月18日更新。
+- https://aquavoice.com/guide/privacy-mode
+- AquaVoiceのPrivacy Modeガイド
+- Privacy Modeで保存されるもの・されないものと、有効化の方法。
+- [MacWhisperレビュー:Mac向けローカル音声文字起こし](/ja/power-local-llm/macwhisper-review) — Mac上で完結するローカルの文字起こしとディクテーション。
+- [Whisper.cppレビュー](/ja/power-local-llm/whisper-cpp-review) — 開発者向けの無料オープンソース音声認識。
+- [faster-whisperレビュー](/ja/power-local-llm/faster-whisper-review) — Python向けの音声認識ライブラリ。
+- AquaVoice 评测：价格、隐私与 AI 语音输入
+- AquaVoice 评测：当前套餐与价格、官方页面关于隐私和数据的说明、支持的平台，以及用语音向 AI 输入提示词的日常使用体验，帮你判断是否适合自己的工作方式。
+- **AquaVoice 是一款语音输入应用，把你说的话输入到当前应用；做 AI 工作时，它的价值在于能比打字提供多得多的上下文。** 在作者的 MacBook 上运行稳定，但目标窗口必须处于活动状态。
+- 语言：日常使用德语和英语；试过法语和俄语，均能识别；厂商称支持 50 种听写语言
+- 价格：Free（2,000 词），Pro 年付每月 10 美元（月付 12 美元），Max 年付每月 19 美元（月付 24 美元），见美元计价的[定价页](https://aquavoice.com/pricing)
+- 美元价格：Free（2,000 词），Pro 年付每月 10 美元（月付 12 美元），Max 年付每月 19 美元（月付 24 美元）
+- AquaVoice 为本次评测向 PromptQuorum 提供了免费使用权限，除此之外没有任何付费。如果你更倾向于完全本地运行的语音转文字，请参阅 [MacWhisper 评测](/zh/power-local-llm/macwhisper-review)。
+- AquaVoice（Aqua Voice，品牌名 Aqua）是 [aquavoice.com](https://aquavoice.com/) 推出的语音输入应用。官网称它用自研语音模型 Avalon，实时把语音转成清晰的文字，从 AI 提示词到长文都适用。在 Mac 上按住 Fn 键、在 Windows 上按住 Alt 键即可听写；在 iOS 上切换到 Aqua 键盘并点按麦克风，在 Android 上点按 Aqua 按钮。文字会出现在你正在使用的应用中，包括编辑器、Claude、Cursor、ChatGPT 等 AI 工具以及聊天应用。
+- 套餐：Free（2,000 词和前 3 次 Notetaker 会议、Deep Context、MCP/CLI、Avalon 1.5）、Pro（词数不限、自定义指令）、Max（增加 Realtime Mode 和语音命令）、Business（团队版）
+- 最近更新：iOS 应用版本为 1.1.22，[App Store](https://apps.apple.com/app/id6759074969) 标注日期为 2026 年 12 月 17 日；[官方更新日志](https://aquavoice.com/changelog)在 2026 年 12 月 15 日列有 Mac 和 Windows 条目，最新带版本号的桌面版是 0.21.51（2026 年 11 月 14 日）
+- 除听写外，厂商还列出 Edit Mode（用语音改写选中文字）、会议记录工具 Notetaker、命令行工具，以及让 AI 应用读取听写记录的 MCP 服务器。命令行工具也能在 Linux 上运行，但没有 Linux 版听写应用
+- 厂商给出的系统要求：macOS 12.4 及以上（Apple 芯片或 Intel）、Windows 10 或 11、iOS 26 及以上、Android 10 及以上
+- 功能列表取自 2026-12-20 的 [aquavoice.com](https://aquavoice.com/)。作者只使用了基本听写功能；本评测未测试 Realtime Mode、语音命令、自定义指令、Edit Mode 和 Notetaker。
+- **AquaVoice 的[定价页](https://aquavoice.com/pricing)列出一个免费套餐和三个美元计价的付费套餐：Pro 年付每月 10 美元，Max 年付每月 19 美元，Business 年付每席每月 19 美元。** 月付更贵（Pro 12 美元、Max 24 美元），iOS App Store 另有应用内价格。页面未列地区价格或增值税信息；2026-10-03 作者在德国看到的也是同样的美元价格。
+- 0 美元：2,000 词免费额度和前 3 次 Notetaker 会议、Deep Context、MCP/CLI、Avalon 1.5，无需信用卡
+- 年付每月 10 美元或月付 12 美元：词数不限、自定义指令、个人词典、每月 3 次 Notetaker 会议
+- 年付每月 19 美元或月付 24 美元：包含 Pro 全部功能，另有会议次数不限、Realtime Mode、语音命令“Send it”和新功能抢先体验
+- 年付每席每月 19 美元或月付 24 美元，至少 2 席：包含 Max 全部功能，另有团队账单、SSO、SCIM、使用报告、共享词典和 Zero Data Retention；超过 20 名用户时页面要求联系销售
+- 用学校邮箱可享 Pro 和 Max 三折（70% 优惠）：Pro 年付每月 3 美元（月付 3.60 美元），Max 5.70 美元（7.20 美元）
+- Pro 每月 12.99 美元或每年 119 美元；Max 每月 29.99 美元或每年 300 美元（美国区）；均高于官网价格
+- 价格来自[定价页](https://aquavoice.com/pricing)和美国区 iOS App Store，核对日期 2026-12-20；均为美元，可能变动。页面未提及增值税等税费，你所在国家的实际价格可能不同，购买前请查看结算页。
+- **AquaVoice 支持 macOS、iOS、Android 和 Windows，它会把你的语音数据发送到其服务器，因此处理机密内容要谨慎。** 作者在运行 macOS 的 MacBook 上使用，运行良好。运营公司为 Aqua Voice, Inc.；服务条款约定在美国特拉华州进行有约束力的仲裁，公开的公司资料显示其位于旧金山。所查阅的 AquaVoice 页面未说明服务器位置或音频与转写文本的处理地点，也未提及欧盟托管或数据驻留选项。关于分处理方，网站指向其 Trust Center，PromptQuorum 未查阅。
+- 服务条款称，未经你明确同意，内容不会被其自身或第三方用于训练 AI 模型。隐私政策则称，Privacy Mode 关闭时，会存储听写音频和转写文本，用于提供和改进服务
+- 开启后不存储听写音频和转写文本（将听写附在反馈中时除外）；会话元数据仍可能被收集。即使开启，Notetaker 的会议转写、笔记、发言人姓名和截图仍会存储。可在设置中开启；默认状态未说明
+- 据隐私政策：广告与安装效果衡量，以及在可用地区默认开启的 Leaderboard，它会上报前台应用和正在运行的编程代理（可在 Settings → Stats 关闭）。政策称音频和转写文本从不分享给广告平台
+- 依据 [aquavoice.com](https://aquavoice.com/)、隐私政策（2026-11-13 生效）、服务条款、Privacy Mode 指南和 iOS App Store 页面，核对日期 2026-12-20。对机密、客户、健康或个人数据，不要默认可以安全使用，应逐一评估。请向 AquaVoice 索取数据处理条款、托管地点、分处理方清单和跨境传输保障措施，在适用个人信息保护法规时让数据保护负责人参与，并开启 Privacy Mode。本文不构成法律意见。如需完全本地转写，请看 [MacWhisper](/zh/power-local-llm/macwhisper-r
+- [MacWhisper](/zh/power-local-llm/macwhisper-review)
+- [whisper.cpp](/zh/power-local-llm/whisper-cpp-review)
+- [faster-whisper](/zh/power-local-llm/faster-whisper-review)
+- 在作者的使用中，德语和英语处理良好，也能识别法语和俄语；厂商称支持 50 种听写语言。
+- 有 2,000 词的免费套餐；Pro 年付每月 10 美元（月付 12 美元），Max 为 19 美元（24 美元），均为美元。学生购买 Pro 和 Max 可优惠 70%。
+- 是的。App Store 显示 iOS 版 1.1.22 的日期为 2026 年 12 月 17 日，官方[更新日志](https://aquavoice.com/changelog)在 2026 年 12 月 15 日有 Mac 和 Windows 条目。各平台版本号不同。
+- AquaVoice 能离线使用或在 Linux 上使用吗？
+- 没有离线模式：厂商称音频在云端处理。也没有 Linux 版听写应用，Linux 上只能运行命令行工具。
+- 厂商称支持：免费套餐也包含 MCP 服务器，可让 Claude 等 AI 应用读取听写记录并修改词典等设置。PromptQuorum 未测试。
+- Privacy Mode、数据存储、效果衡量和 Leaderboard；2026 年 11 月 13 日生效。
+- 仲裁地点及关于 AI 训练的说明；2026 年 11 月 18 日更新。
+- https://aquavoice.com/guide/privacy-mode
+- AquaVoice Privacy Mode 指南
+- Privacy Mode 存储与不存储的内容，以及开启方法。
+- [MacWhisper 评测：Mac 上的本地语音转文字](/zh/power-local-llm/macwhisper-review) — 在 Mac 上完全本地的转录和听写。
+- [Whisper.cpp 评测](/zh/power-local-llm/whisper-cpp-review) — 面向开发者的免费开源语音转文字工具。
+- [faster-whisper 评测](/zh/power-local-llm/faster-whisper-review) — 一个 Python 语音转文字库。
+- اللغات: الألمانية والإنجليزية مستخدمتان بانتظام، وجُرّبت الفرنسية والروسية وتم فهمهما؛ ويذكر المطوّر 50 لغة إملاء
+- الأسعار: Free (2,000 كلمة)، وPro بـ10 دولارات شهرياً بالدفع السنوي (12 دولاراً شهرياً)، وMax بـ19 دولاراً بالدفع السنوي (24 دولاراً شهرياً)، بالدولار الأمريكي في [صفحة الأسعار](https://aquavoice.com/pricing)
+- الأسعار بالدولار الأمريكي: Free (2,000 كلمة)، وPro بـ10 دولارات شهرياً بالدفع السنوي (12 دولاراً شهرياً)، وMax بـ19 دولاراً بالدفع السنوي (24 دولاراً شهرياً)
+- منحت AquaVoice شركة PromptQuorum وصولًا مجانيًا لأغراض هذه المراجعة ولا تدفع لها أي شيء آخر. وإذا كنت تفضّل تحويل الكلام إلى نص محليًا بالكامل، فراجع [مراجعة MacWhisper](/ar/power-local-llm/macwhisper-review).
+- AquaVoice (Aqua Voice)، بالعلامة التجارية Aqua، تطبيق إملاء من [aquavoice.com](https://aquavoice.com/). يقول موقعه إنه يحوّل صوتك إلى نص واضح فورياً، من موجّهات الذكاء الاصطناعي إلى المقالات، بنموذج صوتي خاص اسمه Avalon. للإملاء تضغط باستمرار على مفتاح Fn في Mac أو Alt في Windows؛ وفي iOS تنتقل إلى 
+- اللغات: يذكر المطوّر 50 لغة إملاء
+- الخطط: Free (2,000 كلمة وأول 3 اجتماعات في Notetaker، وDeep Context وMCP/CLI وAvalon 1.5)، وPro (كلمات غير محدودة وتعليمات مخصصة)، وMax (تضيف Realtime Mode والأوامر الصوتية)، وBusiness (للفرق)
+- آخر تحديث: تطبيق iOS بالإصدار 1.1.22 بتاريخ 17 ديسمبر 2026 في [App Store](https://apps.apple.com/app/id6759074969)؛ ويورد [سجل التغييرات الرسمي](https://aquavoice.com/changelog) مدخلاً لـMac وWindows بتاريخ 15 ديسمبر 2026، وأحدث إصدار مكتبي مرقّم هو 0.21.51 (14 نوفمبر 2026)
+- إضافة إلى الإملاء يذكر المطوّر Edit Mode (إعادة صياغة النص المحدد بالصوت)، وNotetaker للاجتماعات، وأداة سطر أوامر، وخادم MCP يتيح لتطبيقات الذكاء الاصطناعي قراءة إملاءاتك. تعمل أداة سطر الأوامر على Linux أيضاً، لكن لا يوجد تطبيق إملاء لـLinux
+- المتطلبات بحسب المطوّر: macOS 12.4 أو أحدث (Apple silicon أو Intel)، وWindows 10 أو 11، وiOS 26 أو أحدث، وAndroid 10 أو أحدث
+- قائمة الميزات مأخوذة من [aquavoice.com](https://aquavoice.com/) بتاريخ 2026-12-20. استخدم الكاتب الإملاء الأساسي فقط؛ ولم تُختبر في هذه المراجعة Realtime Mode أو الأوامر الصوتية أو التعليمات المخصصة أو Edit Mode أو Notetaker.
+- **تعرض [صفحة الأسعار](https://aquavoice.com/pricing) في AquaVoice خطة مجانية وثلاث خطط مدفوعة بالدولار الأمريكي: Pro بـ10 دولارات شهرياً بالدفع السنوي، وMax بـ19 دولاراً شهرياً بالدفع السنوي، وBusiness بـ19 دولاراً للمقعد شهرياً بالدفع السنوي.** الدفع الشهري أغلى (12 دولاراً لـPro و24 لـMax)، ولمتجر
+- 0 دولار: 2,000 كلمة مجانية وأول 3 اجتماعات في Notetaker، وDeep Context وMCP/CLI وAvalon 1.5، دون بطاقة ائتمان
+- 10 دولارات شهرياً بالدفع السنوي أو 12 شهرياً: كلمات غير محدودة، وتعليمات مخصصة، وقاموس شخصي، و3 اجتماعات Notetaker شهرياً
+- 19 دولاراً شهرياً بالدفع السنوي أو 24 شهرياً: كل ما في Pro مع اجتماعات غير محدودة وRealtime Mode وأمر «Send it» ووصول مبكر للميزات الجديدة
+- 19 دولاراً للمقعد شهرياً بالدفع السنوي أو 24 شهرياً، بحد أدنى مقعدين: كل ما في Max مع فوترة الفريق وSSO وSCIM وتقارير الاستخدام وقواميس مشتركة وZero Data Retention؛ ولأكثر من 20 مستخدماً تطلب الصفحة التواصل مع المبيعات
+- خصم 70% على Pro وMax ببريد مدرسي أو جامعي: Pro بـ3 دولارات شهرياً بالدفع السنوي (3.60 شهرياً)، وMax بـ5.70 (7.20)
+- Pro بـ12.99 دولاراً شهرياً أو 119 سنوياً؛ وMax بـ29.99 شهرياً أو 300 سنوياً (المتجر الأمريكي)؛ وكلاهما أغلى من الموقع
+- الأسعار من [صفحة الأسعار](https://aquavoice.com/pricing) ومن متجر iOS الأمريكي، تم التحقق منها في 2026-12-20؛ وهي بالدولار الأمريكي وقابلة للتغيير. لا تذكر الصفحة ضرائب مثل ضريبة القيمة المضافة، لذا قد يختلف السعر النهائي في بلدك. تحقق من صفحة الدفع قبل الشراء.
+- **يدعم AquaVoice أنظمة macOS وiOS وAndroid وWindows، وهو خدمة ترسل بياناتك الصوتية إلى خوادمها، فتعامل مع المحتوى السري بحذر.** يستخدمه الكاتب على MacBook بنظام macOS ويعمل بشكل ممتاز. الشركة هي Aqua Voice, Inc.، وتنص شروطها على تحكيم ملزم في ولاية ديلاوير الأمريكية، وتذكر ملفات عامة أن مقرها سان فر
+- تقول الشروط إن المحتوى لا يُستخدم، منها أو من أطراف ثالثة، لتدريب نماذج الذكاء الاصطناعي دون موافقتك الصريحة. وتقول سياسة الخصوصية إنه عند إيقاف Privacy Mode يُخزَّن صوت الإملاء ونصه لتقديم الخدمات وتحسينها
+- عند تفعيله لا يُخزَّن صوت الإملاء ولا نصه، إلا إذا أرفقت إملاءً مع ملاحظة؛ وقد تُجمع بيانات وصفية للجلسة. أما نصوص Notetaker وملاحظاته وأسماء المتحدثين ولقطات الشاشة فتُخزَّن حتى مع تفعيله. يُفعَّل من الإعدادات؛ ولم يُذكر الوضع الافتراضي
+- بحسب سياسة الخصوصية: قياس الإعلانات والتثبيت، ولوحة متصدرين (Leaderboard) مفعّلة افتراضياً حيثما توفرت، ترسل التطبيق الظاهر ووكلاء البرمجة العاملين (أوقفها من Settings → Stats). وتقول السياسة إن الصوت والنصوص لا تُشارك أبداً مع منصات الإعلان
+- استناداً إلى [aquavoice.com](https://aquavoice.com/) وسياسة الخصوصية (سارية من 2026-11-13) وشروط الخدمة ودليل Privacy Mode وصفحة متجر iOS، بتاريخ 2026-12-20. لا تفترض أن الاستخدام آمن مع البيانات السرية أو بيانات العملاء أو الصحة أو البيانات الشخصية، بل قيّم كل حالة. اطلب من AquaVoice شروط معالجة ال
+- [MacWhisper](/ar/power-local-llm/macwhisper-review)
+- [whisper.cpp](/ar/power-local-llm/whisper-cpp-review)
+- [faster-whisper](/ar/power-local-llm/faster-whisper-review)
+- في استخدام الكاتب تعامل جيداً مع الألمانية والإنجليزية وفهم الفرنسية والروسية؛ ويذكر المطوّر 50 لغة إملاء.
+- توجد خطة مجانية بـ2,000 كلمة؛ وPro بـ10 دولارات شهرياً بالدفع السنوي (12 شهرياً) وMax بـ19 (24)، بالدولار الأمريكي. ويحصل الطلاب على خصم 70% على Pro وMax.
+- نعم. يؤرّخ App Store إصدار iOS رقم 1.1.22 بـ17 ديسمبر 2026، ويتضمن [سجل التغييرات](https://aquavoice.com/changelog) الرسمي مدخلاً لـMac وWindows بتاريخ 15 ديسمبر 2026. تختلف الإصدارات حسب المنصة.
+- هل يعمل AquaVoice دون اتصال أو على Linux؟
+- لا يوجد وضع دون اتصال: يقول المطوّر إن الصوت يُعالَج في السحابة. ولا يوجد تطبيق إملاء لـLinux؛ تعمل عليه أداة سطر الأوامر فقط.
+- هل يدعم AquaVoice بروتوكول MCP؟
+- نعم بحسب المطوّر: خادم MCP، مشمول في الخطة المجانية، يتيح لتطبيقات مثل Claude قراءة إملاءاتك وتغيير إعدادات مثل القاموس. لم يختبره PromptQuorum.
+- Privacy Mode وتخزين البيانات والقياس وLeaderboard؛ سارية من 13 نوفمبر 2026.
+- مكان التحكيم والبيان المتعلق بتدريب الذكاء الاصطناعي؛ آخر تحديث 18 نوفمبر 2026.
+- https://aquavoice.com/guide/privacy-mode
+- دليل Privacy Mode في AquaVoice
+- ما يخزنه Privacy Mode وما لا يخزنه، وكيفية تفعيله.
+- [مراجعة MacWhisper: تحويل الكلام إلى نص محليًا على Mac](/ar/power-local-llm/macwhisper-review) — نسخ وإملاء محليان بالكامل على Mac.
+- [مراجعة Whisper.cpp](/ar/power-local-llm/whisper-cpp-review) — تحويل مجاني ومفتوح المصدر للكلام إلى نص للمطورين.
+- [مراجعة faster-whisper](/ar/power-local-llm/faster-whisper-review) — مكتبة Python لتحويل الكلام إلى نص.
+- AquaVoice 리뷰: 요금, 개인정보 보호, AI 음성 입력
+- AquaVoice 리뷰입니다. 현재 요금제와 가격, 공식 페이지가 밝힌 개인정보·데이터 처리, 지원 플랫폼, AI 프롬프트를 음성으로 입력하는 일상 사용 경험을 정리합니다.
+- **AquaVoice는 말한 내용을 사용 중인 앱에 입력하는 음성 받아쓰기 앱이며, AI 작업에서는 타이핑보다 훨씬 많은 맥락을 전달할 수 있다는 점이 핵심입니다.** 저자의 MacBook에서는 안정적이었으며, 입력할 창이 활성 상태여야 합니다.
+- 언어: 독일어와 영어를 정기적으로 사용하고 프랑스어와 러시아어도 시험해 인식됨을 확인했습니다. 제공사는 받아쓰기 50개 언어를 안내합니다
+- 요금: Free(2,000단어), Pro 연간 결제 시 월 10달러(월간 12달러), Max 연간 결제 시 월 19달러(월간 24달러). 달러 표시 [요금 페이지](https://aquavoice.com/pricing) 기준입니다
+- 요금(미국 달러): Free(2,000단어), Pro 연간 결제 시 월 10달러(월간 12달러), Max 연간 결제 시 월 19달러(월간 24달러)
+- AquaVoice는 이 리뷰를 위해 PromptQuorum에 무료 사용 권한을 제공했으며, 그 외에는 아무것도 지급하지 않습니다. 완전히 로컬에서 동작하는 음성 텍스트 변환을 선호한다면 [MacWhisper 리뷰](/ko/power-local-llm/macwhisper-review)를 참고하십시오.
+- AquaVoice(Aqua Voice, 브랜드명 Aqua)는 [aquavoice.com](https://aquavoice.com/)의 받아쓰기 앱입니다. 공식 사이트는 자체 음성 모델 Avalon으로 AI 프롬프트부터 긴 글까지 음성을 실시간으로 깔끔한 텍스트로 바꾼다고 설명합니다. 받아쓰기는 Mac에서는 Fn 키, Windows에서는 Alt 키를 누른 채 말합니다. iOS에서는 Aqua 키보드로 전환해 마이크를 누르고, Android에서는 Aqua 버튼을 누릅니다. 텍스트는 편집기, Claude·Cursor·ChatGPT 같은 A
+- 언어: 제공사는 받아쓰기 50개 언어를 안내합니다
+- 요금제: Free(2,000단어와 Notetaker 첫 회의 3회, Deep Context, MCP/CLI, Avalon 1.5), Pro(단어 무제한, 맞춤 지침), Max(Realtime Mode와 음성 명령 추가), Business(팀용)
+- 최근 업데이트: iOS 앱은 1.1.22 버전이며 [App Store](https://apps.apple.com/app/id6759074969) 날짜는 2026년 12월 17일입니다. [공식 변경 기록](https://aquavoice.com/changelog)에는 2026년 12월 15일자 Mac·Windows 항목이 있고, 번호가 붙은 최신 데스크톱 버전은 0.21.51(2026년 11월 14일)입니다
+- 받아쓰기 외에도 제공사는 선택한 텍스트를 음성으로 고치는 Edit Mode, 회의용 Notetaker, 명령줄 도구, AI 앱이 받아쓰기 기록을 읽을 수 있는 MCP 서버를 안내합니다. 명령줄 도구는 Linux에서도 동작하지만 Linux용 받아쓰기 앱은 없습니다
+- 제공사가 밝힌 요구 사항: macOS 12.4 이상(Apple 실리콘 또는 Intel), Windows 10 또는 11, iOS 26 이상, Android 10 이상
+- 기능 목록은 2026-12-20 기준 [aquavoice.com](https://aquavoice.com/)에서 가져왔습니다. 저자는 기본 받아쓰기만 사용했으며 Realtime Mode, 음성 명령, 맞춤 지침, Edit Mode, Notetaker는 이 리뷰에서 시험하지 않았습니다.
+- **AquaVoice의 [요금 페이지](https://aquavoice.com/pricing)에는 무료 요금제와 미국 달러 유료 옵션 세 가지가 있습니다. Pro는 연간 결제 시 월 10달러, Max는 월 19달러, Business는 좌석당 월 19달러입니다.** 월간 결제는 더 비싸며(Pro 12달러, Max 24달러) iOS App Store에는 별도의 인앱 가격이 있습니다. 지역별 가격이나 부가가치세 안내는 없으며, 2026-10-03에 저자가 독일에서 확인한 가격도 같은 달러였습니다.
+- 0달러: 무료 2,000단어와 Notetaker 첫 회의 3회, Deep Context, MCP/CLI, Avalon 1.5, 신용카드 불필요
+- 연간 결제 시 월 10달러 또는 월간 12달러: 단어 무제한, 맞춤 지침, 개인 사전, Notetaker 월 3회
+- 연간 결제 시 월 19달러 또는 월간 24달러: Pro의 모든 기능에 더해 회의 무제한, Realtime Mode, 음성 명령 “Send it”, 신기능 우선 이용
+- 연간 결제 시 좌석당 월 19달러 또는 월간 24달러, 최소 2석: Max의 모든 기능에 더해 팀 결제, SSO, SCIM, 사용 보고서, 공유 사전, Zero Data Retention. 20명을 넘으면 영업팀에 문의하라고 안내합니다
+- 학교 이메일로 Pro와 Max 70% 할인: Pro는 연간 결제 시 월 3달러(월간 3.60달러), Max는 5.70달러(7.20달러)
+- Pro 월 12.99달러 또는 연 119달러, Max 월 29.99달러 또는 연 300달러(미국 스토어). 둘 다 웹보다 비쌉니다
+- 가격은 [요금 페이지](https://aquavoice.com/pricing)와 미국 iOS App Store에서 2026-12-20에 확인했습니다. 모두 미국 달러이며 변동될 수 있습니다. 페이지에 부가가치세 등 세금 안내가 없어 국가별 최종 가격은 다를 수 있으니 결제 전에 확인하십시오.
+- **AquaVoice는 macOS, iOS, Android, Windows를 지원하며 음성 데이터를 자사 서버로 보내는 서비스이므로 기밀 내용은 주의해서 다루어야 합니다.** 저자는 macOS가 설치된 MacBook에서 문제없이 사용하고 있습니다. 운영사는 Aqua Voice, Inc.이며 이용약관은 미국 델라웨어주의 구속력 있는 중재를 정하고 있고, 공개 기업 정보에는 소재지가 샌프란시스코로 나옵니다. 확인한 AquaVoice 페이지에는 서버 위치나 음성·전사 텍스트 처리 장소가 없고, EU 호스팅 옵션도 언급되지 않습니다. 하위
+- 이용약관은 명시적으로 동의하지 않는 한 자사도 제3자도 AI 모델 학습에 사용하지 않는다고 합니다. 개인정보 처리방침은 Privacy Mode를 끄면 받아쓰기 음성과 전사 텍스트를 서비스 제공과 개선을 위해 저장한다고 밝힙니다
+- 켜면 피드백에 첨부한 경우를 제외하고 받아쓰기 음성과 전사 텍스트를 저장하지 않으며, 세션 메타데이터는 수집될 수 있습니다. Notetaker의 회의 전사, 노트, 화자 이름, 스크린샷은 켜져 있어도 저장됩니다. 설정에서 켤 수 있고 기본값은 명시되어 있지 않습니다
+- 개인정보 처리방침에 따르면 광고·설치 성과 측정과, 제공되는 지역에서 기본으로 켜진 Leaderboard가 전면에 있는 앱과 실행 중인 코딩 에이전트를 전송합니다(Settings → Stats에서 끌 수 있음). 음성과 전사 텍스트는 광고 플랫폼과 공유하지 않는다고 합니다
+- [aquavoice.com](https://aquavoice.com/), 개인정보 처리방침(2026-11-13 시행), 이용약관, Privacy Mode 안내, iOS App Store 정보를 2026-12-20에 확인했습니다. 기밀·고객·건강·개인정보는 안전하다고 가정하지 말고 사용 전에 개별 검토하십시오. 데이터 처리 조건, 호스팅 위치, 하위 처리자 목록, 국외 이전 보호 조치를 AquaVoice에 요청하고, 필요하면 개인정보 보호책임자를 참여시키며 Privacy Mode를 켜십시오. 법률 자문이 아닙니다. 완전한 온디바이스 
+- [MacWhisper](/ko/power-local-llm/macwhisper-review)
+- [whisper.cpp](/ko/power-local-llm/whisper-cpp-review)
+- [faster-whisper](/ko/power-local-llm/faster-whisper-review)
+- 저자의 사용에서는 독일어와 영어를 잘 처리했고 프랑스어와 러시아어도 인식했습니다. 제공사는 받아쓰기 50개 언어를 안내합니다.
+- 2,000단어의 무료 요금제가 있습니다. Pro는 연간 결제 시 월 10달러(월간 12달러), Max는 19달러(24달러)이며 미국 달러입니다. 학생은 Pro와 Max를 70% 할인받습니다.
+- 네. App Store에서 iOS 1.1.22 버전의 날짜는 2026년 12월 17일이며, 공식 [변경 기록](https://aquavoice.com/changelog)에는 2026년 12월 15일자 Mac·Windows 항목이 있습니다. 버전은 플랫폼마다 다릅니다.
+- AquaVoice는 오프라인이나 Linux에서 쓸 수 있나요?
+- 오프라인 모드는 없습니다. 제공사에 따르면 음성은 클라우드에서 처리됩니다. Linux용 받아쓰기 앱도 없으며 명령줄 도구만 Linux에서 동작합니다.
+- 제공사에 따르면 지원합니다. 무료 요금제에도 포함된 MCP 서버로 Claude 같은 AI 앱이 받아쓰기 기록을 읽고 사전 등의 설정을 바꿀 수 있습니다. PromptQuorum은 시험하지 않았습니다.
+- Privacy Mode, 데이터 저장, 성과 측정, Leaderboard. 2026년 11월 13일 시행.
+- 중재지와 AI 학습 관련 문구. 2026년 11월 18일 갱신.
+- https://aquavoice.com/guide/privacy-mode
+- AquaVoice Privacy Mode 안내
+- Privacy Mode가 저장하는 것과 저장하지 않는 것, 켜는 방법.
+- [MacWhisper 리뷰: Mac용 로컬 음성 텍스트 변환](/ko/power-local-llm/macwhisper-review) — Mac에서 완전히 로컬로 동작하는 전사와 받아쓰기.
+- [Whisper.cpp 리뷰](/ko/power-local-llm/whisper-cpp-review) — 개발자를 위한 무료 오픈소스 음성 텍스트 변환.
+- [faster-whisper 리뷰](/ko/power-local-llm/faster-whisper-review) — Python 음성 텍스트 변환 라이브러리.
