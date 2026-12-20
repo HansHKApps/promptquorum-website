@@ -394,6 +394,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'rowboat':                                'rowboat',
   'open-notebook':                          'open-notebook',
   'videolingo':                             'videolingo',
+  'librephotos':                            'librephotos',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
