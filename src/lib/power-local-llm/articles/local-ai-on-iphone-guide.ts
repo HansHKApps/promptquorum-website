@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover',
     seoTitle: 'Local AI on iPhone 2026: What Works, What Does Not',
     intro:
-      'A recent iPhone can run a useful language model offline once the model is downloaded, but only small ones: about 1-4 billion parameters on 6-8 GB of RAM. This guide maps what local AI on iPhone can do, what is partly possible and what is not possible at all, explains Apple Intelligence, the Foundation Models framework and App Store rules, and links the iPhone apps we cover in the PromptQuorum directory to the job they fit. App facts come from PromptQuorum\'s reviews, which are based on public sources unless a review says it was hands-on tested; this guide did not re-test any app.',
+      'Apple Intelligence adds a built-in model on iPhone 15 Pro and newer, and there is no Ollama or Docker server on the iPhone. A recent iPhone can run a useful language model offline once the model is downloaded, but only small ones: about 1-4 billion parameters on 6-8 GB of RAM. This guide maps what local AI on iPhone can do, what is partly possible and what is not possible at all, explains Apple Intelligence, the Foundation Models framework and App Store rules, and links the iPhone apps we cover in the PromptQuorum directory to the job they fit. App facts come from PromptQuorum\'s reviews, which are based on public sources unless a review says it was hands-on tested; this guide did not re-test any app.',
     metaDescription:
       'What local AI on iPhone can and cannot do in 2026: chip and RAM limits, Apple Intelligence, App Store rules, and the iPhone apps we cover by use case.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-en.webp',
@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'what can local ai do on iphone',
     ],
     leadAnswerBlock:
-      '**A recent iPhone can run a small language model (about 1-4 billion parameters on 6-8 GB of RAM) offline after a one-time download, covering chat, summaries, translation, dictation, document Q&A and small image tasks; it cannot run 30B+ models, replace Siri, or run background agents.** Apple Intelligence adds a built-in model on iPhone 15 Pro and newer, and there is no Ollama or Docker server on the iPhone.',
+      '**A recent iPhone can run a small language model (about 1-4 billion parameters on 6-8 GB of RAM) offline after a one-time download, covering chat, summaries, translation, dictation, document Q&A and small image tasks; it cannot run 30B+ models, replace Siri, or run background agents.**',
     quickAnswerTop: {
       en: {
         question: 'What can local AI do on an iPhone?',
@@ -222,6 +222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Start small:** install one app, download one 1-2 GB model on Wi-Fi, switch to Airplane Mode and ask a question. If that works, you have verified the whole offline path in under 15 minutes.',
           '**A recent iPhone can run a useful language model with no connection once the model is downloaded.** The realistic ceiling is a 1B-4B parameter model on 6-8 GB of RAM; 7B-8B models in low-bit form only fit on the 12 GB iPhones and stay slow. Expect good drafting, summaries, translation and Q&A, and weaker reasoning, code and world knowledge than ChatGPT-class cloud models.',
           '**RAM, not the chip name, sets the model size.** Apple does not publish iPhone RAM; the figures in this guide are widely reported specs. A 4 GB iPhone is below the practical floor, 6 GB means 1-2B models, 8 GB means 3-4B, 12 GB adds headroom.',
           '**Apple Intelligence and the Foundation Models framework are a second, separate route.** Apple\'s own on-device model is already on the phone (iPhone 15 Pro and newer), needs no download and can be used by third-party apps. It is not a general chat app on its own, and language and region limits apply.',
@@ -229,7 +230,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Most of what the owner of an iPhone wants has a reviewed app in our directory:** chat, camera questions, dictation and transcription, document chat, translation, image generation, photo search, notes, health questions, roleplay, smart-home control and remote access to a home server. This guide links most iPhone apps in our directory to the capability they fit.',
           '**Several things are not possible or only partly possible:** 30B+ models, frontier-quality reasoning, always-on background agents, replacing Siri with your own model, fine-tuning on the phone, and a guarantee of privacy from an App Store label alone.',
           '**"Zero telemetry" needs checking, not trusting.** Several apps that say they keep chat on the device still send crash reports, usage events or optional web requests; the privacy chapter shows how to verify with Airplane Mode and the App Privacy Report.',
-          '**Start small:** install one app, download one 1-2 GB model on Wi-Fi, switch to Airplane Mode and ask a question. If that works, you have verified the whole offline path in under 15 minutes.',
         ],
       },
       startHere: {
@@ -488,7 +488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apple MLX apps:** [Locally AI](/power-local-llm/locally-ai-review), [fullmoon](/power-local-llm/fullmoon-review) and [MLXHub](/power-local-llm/mlxhub-review) use Apple\'s MLX array framework, built for unified memory on Apple silicon.',
           '**Multi-format apps:** [Noema](/power-local-llm/noema-review) supports GGUF, MLX, ExecuTorch, Core ML and Apple Foundation Models in one app, which is why its hardware use varies by model format (maker statement in the review).',
           '**Compiled-model apps:** [MLC Chat](/power-local-llm/mlc-chat-review) runs models compiled by the MLC LLM toolchain; [Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review) uses Google\'s LiteRT-LM runtime.',
-          '**Apple\'s own model:** Apple Intelligence runs Apple\'s model through system frameworks. Apps such as [Compass - Local AI](/power-local-llm/compass-local-ai-review) and [Pajdo](/power-local-llm/pajdo-review) call it instead of shipping a model.',
+          '**Apple\'s own model:** Apple Intelligence runs Apple\'s model through system frameworks. Apps such as [Pajdo](/power-local-llm/pajdo-review) call it instead of shipping a model.',
           '**Practical consequence:** two apps running the same model size on the same iPhone can differ in speed, memory use and heat. Run the same prompt in two apps before you delete a model you already downloaded.',
         ],
       },
@@ -525,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Phone tier': 'Apple Intelligence phone',
-            'Start with': 'Compass or Locally AI',
+            'Start with': 'Locally AI',
             'Model size': 'Apple model, no download',
             Note: 'Language limits apply',
           },
@@ -597,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'one-sentence',
             text:
-              'Apple Intelligence runs Apple\'s own on-device model on iPhone 15 Pro and newer, and the Foundation Models framework lets third-party apps such as Locally AI, Compass and Pajdo use it without shipping their own model.',
+              'Apple Intelligence runs Apple\'s own on-device model on iPhone 15 Pro and newer, and the Foundation Models framework lets third-party apps such as Locally AI and Pajdo use it without shipping their own model.',
           },
           {
             type: 'plain-terms',
@@ -612,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**What the framework offers (Apple, iOS 27 guide):** access to Apple Foundation Models and, through a Language Model protocol, cloud models such as Claude and Gemini or any provider that conforms to it; multimodal prompts that pass images with text; Vision tools such as OCR and barcode reading that a model can call on the device; and Dynamic Profiles for swapping models, tools and instructions in one session.',
           '**iOS 26 baseline (not re-verified in this refresh):** the framework first shipped with iOS 26. Look up Apple\'s current documentation for the context limit and supported features before you design around it.',
           '**Private Cloud Compute:** Apple Intelligence can hand bigger requests to Private Cloud Compute, which runs on Apple\'s servers and, for the most demanding tasks, on NVIDIA GPUs in Google Cloud. Apple says data is never stored and used only for your request. That is not on-device processing, so treat "Apple Intelligence" and "offline" as different claims.',
-          '**Apps in this guide that use Apple\'s model:** [Locally AI](/power-local-llm/locally-ai-review) (chat front end), [Compass - Local AI](/power-local-llm/compass-local-ai-review) (chat and screenshot OCR), [Pajdo](/power-local-llm/pajdo-review) (Apple Health questions), [LocalMindAI](/power-local-llm/localmindai-review) (Apple\'s model or downloaded models), [Noema](/power-local-llm/noema-review) and [Reins](/power-local-llm/reins-review) (Apple Foundation Models as one backend), [Hillnote](/power-local-llm/hillnote-review) (notes), and [AI on Device](/power-local-llm/ai-on-device-review), which instead ships its own 3B model but requires an Apple Intelligence-compatible device.',
+          '**Apps in this guide that use Apple\'s model:** [Locally AI](/power-local-llm/locally-ai-review) (chat front end), [Pajdo](/power-local-llm/pajdo-review) (Apple Health questions), [LocalMindAI](/power-local-llm/localmindai-review) (Apple\'s model or downloaded models), [Noema](/power-local-llm/noema-review) and [Reins](/power-local-llm/reins-review) (Apple Foundation Models as one backend), [Hillnote](/power-local-llm/hillnote-review) (notes), and [AI on Device](/power-local-llm/ai-on-device-review), which instead ships its own 3B model but requires an Apple Intelligence-compatible device. Compass was no longer found in the App Store on December 19, 2026.',
         ],
         callouts: [
           {
@@ -733,7 +733,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**These apps cover narrower needs: one-time-price chat, Apple-model-only chat, personas, open-source privacy projects and hybrids that mix on-device and cloud.** Check the hybrid warnings in particular, because a hybrid app is only local while you stay on its on-device mode.',
         items: [
           '[Polyaura Cloak (formerly Cloak: Local AI)](/power-local-llm/cloak-local-ai-review): paid once ($19.99 in the US store), downloads one recommended model, adds Voice Memos and a weekly Recap built from Photos, Location and Voice Memos on iPhone. Limit: no model picker and the model name is not published.',
-          '[Compass - Local AI](/power-local-llm/compass-local-ai-review): free, answers with Apple Intelligence on the device and reads screenshots with on-device OCR; needs iOS or iPadOS 26. Limit: web search is optional and sends your query to DuckDuckGo or Brave when switched on.',
           '[AI on Device](/power-local-llm/ai-on-device-review): $4.99 once, a 3B model quantized to 2 bits, requires iOS 26 and an Apple Intelligence-compatible device. Limit: no update since 13 October 2025, so treat it as quiet.',
           '[Haplo AI](/power-local-llm/haplo-ai-review): downloads open models such as Qwen and Phi for chat, image input and image generation, no account. Limit: paid app; our review rests on public sources.',
           '[Oscilla](/power-local-llm/oscilla-review): free, 40+ open models, real-time voice, built-in memory, web search and file and image analysis; Apple\'s "Data Not Collected" label. Limit: iOS 26 or later, closed source, and no update since 21 May 2026.',
@@ -783,7 +782,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Several iPhone apps accept an image next to your question and answer on the device, but small vision models make more mistakes than cloud ones.** Two routes exist: a vision-language model you download (the model reads the picture itself) and system OCR plus a text model (the phone extracts the text, then the model answers). Apple\'s iOS 27 developer guide says the Foundation Models framework now accepts images with text and lets a model call Vision tools such as OCR and barcode reading on the device.',
         items: [
           '[Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review): Ask Image and Audio Scribe with Gemma 4 models. Limit: LiteRT-LM models only; Google reports vendor memory figures, not PromptQuorum measurements.',
-          '[Compass - Local AI](/power-local-llm/compass-local-ai-review): reads attached screenshots with on-device OCR and answers with Apple Intelligence. Limit: OCR reads text, it does not describe a scene; needs iOS or iPadOS 26.',
           '[Oscilla](/power-local-llm/oscilla-review): file and image analysis with vision-capable models such as MiniCPM-V per its listing. Limit: iOS 26 or later and no update since 21 May 2026.',
           '[Haplo AI](/power-local-llm/haplo-ai-review): image input and image generation in one app. Limit: our review rests on public sources, so model quality is unmeasured.',
           '[Ensu](/power-local-llm/ensu-review): image input with downloaded models, free and open source. Limit: version 0.x; the maker says it is not yet on a par with large cloud tools.',
@@ -1065,7 +1063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**What "zero telemetry" can mean:** no analytics SDK in the app. It does not cover the model download (the host sees your request), the App Store, optional web search, remote servers you connect, or backups that include app data.',
           '**Labels in our reviews:** [Oscilla](/power-local-llm/oscilla-review) carries Apple\'s "Data Not Collected" label; [Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review) shows some device diagnostics on its label; [MemoryAI](/power-local-llm/memoryai-review) and [Llamatik](/power-local-llm/llamatik-review) send usage events or analytics and crash reports without chat content, per their policies.',
-          '**Optional features that break "offline":** web search in [Compass - Local AI](/power-local-llm/compass-local-ai-review) (DuckDuckGo or Brave), the Web toggle in [Private Mind](/power-local-llm/private-mind-review), MCP tools in [Secret AI](/power-local-llm/secret-ai-review), and OpenRouter mode in [Liquid Apollo](/power-local-llm/liquid-apollo-review).',
+          '**Optional features that break "offline":** the Web toggle in [Private Mind](/power-local-llm/private-mind-review), MCP tools in [Secret AI](/power-local-llm/secret-ai-review), and OpenRouter mode in [Liquid Apollo](/power-local-llm/liquid-apollo-review).',
           '**Cloud by default:** [Kai 9000](/power-local-llm/kai-9000-review) sends messages to a cloud service by default, per its review, and runs locally only after you download an on-device model; [Swerve](/power-local-llm/swerve-ai-review) is documented as an online service, and [HiWaifu](/power-local-llm/hiwaifu-review) (Android only; no iPhone listing) appears to be one (its listing does not say where the model runs); [AquaVoice](/power-local-llm/aquavoice-review) is cloud dictation.',
           '**Policy and version drift:** [LM Mini](/power-local-llm/lm-mini-review) has, per its privacy policy, a version dated August 2025 that describes only its LM Studio connection, and [Secret AI](/power-local-llm/secret-ai-review) has a policy last updated in May 2025, before it added tools. Check the date against the app version.',
           '**Check it yourself, in three steps:** (1) Download the model on Wi-Fi, then switch on Airplane Mode and test the app. (2) Use the phone normally for a week, then open Settings > Privacy & Security > App Privacy Report, which Apple says shows how apps use permissions and their network activity. (3) Read the privacy label and policy for analytics, and prefer an open-source app if you want to inspect the code.',
@@ -1217,7 +1215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'If you have': 'Apple Intelligence phone',
             'And want': 'No model download',
-            'Start here': 'Compass or Locally AI (Apple model)',
+            'Start here': 'Locally AI (Apple model)',
           },
           {
             'If you have': 'Any iPhone',
@@ -1398,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Lokale KI auf dem iPhone 2026: Was möglich ist, was nicht und welche iPhone-Apps wir behandeln',
     seoTitle: 'Lokale KI auf dem iPhone 2026: Was geht, was nicht',
     intro:
-      'Ein aktuelles iPhone kann ein nützliches Sprachmodell offline ausführen, sobald das Modell heruntergeladen ist, aber nur kleine Modelle: etwa 1–4 Milliarden Parameter bei 6–8 GB RAM. Dieser Leitfaden zeigt, was lokale KI auf dem iPhone leisten kann, was nur teilweise möglich ist und was gar nicht geht, erklärt Apple Intelligence, das Foundation-Models-Framework und die App-Store-Regeln und ordnet die iPhone-Apps, die wir im PromptQuorum-Verzeichnis behandeln, der Aufgabe zu, für die sie passen. Die App-Angaben stammen aus den Reviews von PromptQuorum, die auf öffentlichen Quellen beruhen, sofern ein Review nicht angibt, praktisch getestet worden zu sein; dieser Leitfaden hat keine App erneut getestet.',
+      '**Es kann keine Modelle ab 30B ausführen, Siri nicht ersetzen und keine Hintergrund-Agenten betreiben.** Apple Intelligence bringt ab dem iPhone 15 Pro ein eingebautes Modell mit, und auf dem iPhone gibt es keinen Ollama- oder Docker-Server. Ein aktuelles iPhone kann ein nützliches Sprachmodell offline ausführen, sobald das Modell heruntergeladen ist, aber nur kleine Modelle: etwa 1–4 Milliarden Parameter bei 6–8 GB RAM. Dieser Leitfaden zeigt, was lokale KI auf dem iPhone leisten kann, was nur teilweise möglich ist und was gar nicht geht, erklärt Apple Intelligence, das Foundation-Models-Framework und die App-Store-Regeln und ordnet die iPhone-Apps, die wir im PromptQuorum-Verzeichnis behandeln, der Aufgabe zu, für die sie passen. Die App-Angaben stammen aus den Reviews von PromptQuorum, die auf öffentlichen Quellen beruhen, sofern ein Review nicht angibt, praktisch getestet worden zu sein; dieser Leitfaden hat keine App erneut getestet.',
     metaDescription:
       'Was lokale KI auf dem iPhone 2026 kann und was nicht: Chip- und RAM-Grenzen, Apple Intelligence, App-Store-Regeln und iPhone-Apps nach Einsatzzweck.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-de.webp',
@@ -1436,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'was kann lokale ki auf dem iphone',
     ],
     leadAnswerBlock:
-      '**Ein aktuelles iPhone kann nach einem einmaligen Download ein kleines Sprachmodell (etwa 1–4 Milliarden Parameter bei 6–8 GB RAM) offline ausführen und deckt Chat, Zusammenfassungen, Übersetzung, Diktat, Fragen zu Dokumenten und kleine Bildaufgaben ab; es kann keine Modelle ab 30B ausführen, Siri nicht ersetzen und keine Hintergrund-Agenten betreiben.** Apple Intelligence bringt ab dem iPhone 15 Pro ein eingebautes Modell mit, und auf dem iPhone gibt es keinen Ollama- oder Docker-Server.',
+      '**Ein aktuelles iPhone kann nach einem einmaligen Download ein kleines Sprachmodell (etwa 1–4 Milliarden Parameter bei 6–8 GB RAM) offline ausführen und deckt Chat, Zusammenfassungen, Übersetzung, Diktat, Fragen zu Dokumenten und kleine Bildaufgaben ab.**',
     quickAnswerTop: {
       de: {
         question: 'Was kann lokale KI auf einem iPhone leisten?',
@@ -1604,6 +1602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Fangen Sie klein an:** Installieren Sie eine App, laden Sie ein 1–2 GB großes Modell per WLAN herunter, schalten Sie den Flugmodus ein und stellen Sie eine Frage. Wenn das klappt, haben Sie den gesamten Offline-Weg in weniger als 15 Minuten überprüft.',
           '**Ein aktuelles iPhone kann ein nützliches Sprachmodell ohne Verbindung ausführen, sobald das Modell heruntergeladen ist.** Die realistische Obergrenze ist ein Modell mit 1B–4B Parametern bei 6–8 GB RAM; Modelle mit 7B–8B in Low-Bit-Form passen nur auf die iPhones mit 12 GB und bleiben langsam. Zu erwarten sind gute Entwürfe, Zusammenfassungen, Übersetzungen und Antworten auf Fragen, aber schwächeres Schlussfolgern, schwächerer Code und weniger Weltwissen als bei Cloud-Modellen der ChatGPT-Klasse.',
           '**Der RAM, nicht der Chipname, bestimmt die Modellgröße.** Apple veröffentlicht den iPhone-RAM nicht; die Angaben in diesem Leitfaden sind weithin berichtete Spezifikationen. Ein iPhone mit 4 GB liegt unter der praktischen Untergrenze, 6 GB bedeuten Modelle mit 1–2B, 8 GB bedeuten 3–4B, 12 GB bringen zusätzlichen Spielraum.',
           '**Apple Intelligence und das Foundation-Models-Framework sind ein zweiter, getrennter Weg.** Apples eigenes On-Device-Modell ist bereits auf dem Telefon (ab iPhone 15 Pro), braucht keinen Download und kann von Drittanbieter-Apps genutzt werden. Es ist allein keine allgemeine Chat-App, und es gelten Sprach- und Regionsgrenzen.',
@@ -1611,7 +1610,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Für das meiste, was iPhone-Besitzer wollen, gibt es in unserem Verzeichnis eine geprüfte App:** Chat, Fragen zur Kamera, Diktat und Transkription, Dokumenten-Chat, Übersetzung, Bilderzeugung, Fotosuche, Notizen, Gesundheitsfragen, Rollenspiel, Smart-Home-Steuerung und Fernzugriff auf einen Heimserver. Dieser Leitfaden verlinkt die meisten iPhone-Apps unseres Verzeichnisses mit der Fähigkeit, zu der sie passen.',
           '**Einiges ist nicht oder nur teilweise möglich:** Modelle ab 30B, Schlussfolgern in Frontier-Qualität, dauerhaft aktive Hintergrund-Agenten, Siri durch ein eigenes Modell zu ersetzen, Fine-Tuning auf dem Telefon und eine Datenschutzgarantie allein durch ein App-Store-Label.',
           '**„Zero Telemetry“ muss man prüfen, nicht glauben.** Mehrere Apps, die angeben, den Chat auf dem Gerät zu halten, senden dennoch Absturzberichte, Nutzungsereignisse oder optionale Webanfragen; das Datenschutzkapitel zeigt, wie Sie das mit dem Flugmodus und dem App-Datenschutzbericht überprüfen.',
-          '**Fangen Sie klein an:** Installieren Sie eine App, laden Sie ein 1–2 GB großes Modell per WLAN herunter, schalten Sie den Flugmodus ein und stellen Sie eine Frage. Wenn das klappt, haben Sie den gesamten Offline-Weg in weniger als 15 Minuten überprüft.',
         ],
       },
       startHere: {
@@ -1870,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apple-MLX-Apps:** [Locally AI](/de/power-local-llm/locally-ai-review), [fullmoon](/de/power-local-llm/fullmoon-review) und [MLXHub](/de/power-local-llm/mlxhub-review) nutzen Apples MLX-Array-Framework, das für Unified Memory auf Apple Silicon gebaut ist.',
           '**Apps mit mehreren Formaten:** [Noema](/de/power-local-llm/noema-review) unterstützt GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models in einer App, weshalb die Hardwarenutzung je nach Modellformat variiert (Herstellerangabe im Review).',
           '**Apps mit kompilierten Modellen:** [MLC Chat](/de/power-local-llm/mlc-chat-review) führt Modelle aus, die mit der MLC-LLM-Toolchain kompiliert wurden; [Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review) nutzt Googles LiteRT-LM-Runtime.',
-          '**Apples eigenes Modell:** Apple Intelligence führt Apples Modell über Systemframeworks aus. Apps wie [Compass - Local AI](/de/power-local-llm/compass-local-ai-review) und [Pajdo](/de/power-local-llm/pajdo-review) rufen es auf, statt ein eigenes Modell mitzuliefern.',
+          '**Apples eigenes Modell:** Apple Intelligence führt Apples Modell über Systemframeworks aus. Apps wie [Pajdo](/de/power-local-llm/pajdo-review) rufen es auf, statt ein eigenes Modell mitzuliefern.',
           '**Praktische Folge:** Zwei Apps, die dieselbe Modellgröße auf demselben iPhone ausführen, können sich in Geschwindigkeit, Speicherverbrauch und Wärmeentwicklung unterscheiden. Führen Sie denselben Prompt in zwei Apps aus, bevor Sie ein bereits heruntergeladenes Modell löschen.',
         ],
       },
@@ -1907,7 +1905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Telefonstufe': 'Telefon mit Apple Intelligence',
-            'Einstieg mit': 'Compass oder Locally AI',
+            'Einstieg mit': 'Locally AI',
             'Modellgröße': 'Apple-Modell, kein Download',
             'Hinweis': 'Sprachgrenzen gelten',
           },
@@ -1979,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'one-sentence',
             text:
-              'Apple Intelligence führt ab dem iPhone 15 Pro Apples eigenes On-Device-Modell aus, und das Foundation-Models-Framework erlaubt Drittanbieter-Apps wie Locally AI, Compass und Pajdo, es zu nutzen, ohne ein eigenes Modell mitzuliefern.',
+              'Apple Intelligence führt ab dem iPhone 15 Pro Apples eigenes On-Device-Modell aus, und das Foundation-Models-Framework erlaubt Drittanbieter-Apps wie Locally AI und Pajdo, es zu nutzen, ohne ein eigenes Modell mitzuliefern.',
           },
           {
             type: 'plain-terms',
@@ -1994,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Was das Framework bietet (Apple, iOS-27-Leitfaden):** Zugriff auf Apple Foundation Models und, über ein Language-Model-Protokoll, auf Cloud-Modelle wie Claude und Gemini oder jeden Anbieter, der dem Protokoll entspricht; multimodale Prompts, die Bilder mit Text übergeben; Vision-Werkzeuge wie OCR und Barcode-Erkennung, die ein Modell auf dem Gerät aufrufen kann; und Dynamic Profiles zum Austausch von Modellen, Werkzeugen und Anweisungen innerhalb einer Sitzung.',
           '**iOS-26-Basis (in dieser Aktualisierung nicht erneut geprüft):** Das Framework erschien erstmals mit iOS 26. Schlagen Sie in Apples aktueller Dokumentation das Kontextlimit und die unterstützten Funktionen nach, bevor Sie darauf aufbauen.',
           '**Private Cloud Compute:** Apple Intelligence kann größere Anfragen an Private Cloud Compute weitergeben; das läuft auf Apples Servern und bei den anspruchsvollsten Aufgaben auf NVIDIA-GPUs in der Google Cloud. Apple gibt an, dass die Daten nie gespeichert und nur für Ihre Anfrage verwendet werden. Das ist keine Verarbeitung auf dem Gerät, behandeln Sie „Apple Intelligence“ und „offline“ daher als unterschiedliche Aussagen.',
-          '**Apps in diesem Leitfaden, die Apples Modell nutzen:** [Locally AI](/de/power-local-llm/locally-ai-review) (Chat-Oberfläche), [Compass - Local AI](/de/power-local-llm/compass-local-ai-review) (Chat und OCR für Screenshots), [Pajdo](/de/power-local-llm/pajdo-review) (Fragen zu Apple Health), [LocalMindAI](/de/power-local-llm/localmindai-review) (Apples Modell oder heruntergeladene Modelle), [Noema](/de/power-local-llm/noema-review) und [Reins](/de/power-local-llm/reins-review) (Apple Foundation Models als ein Backend), [Hillnote](/de/power-local-llm/hillnote-review) (Notizen) und [AI on Device](/de/power-local-llm/ai-on-device-review), das stattdessen ein eigenes 3B-Modell mitliefert, aber ein mit Apple Intelligence kompatibles Gerät voraussetzt.',
+          '**Apps in diesem Leitfaden, die Apples Modell nutzen:** [Locally AI](/de/power-local-llm/locally-ai-review) (Chat-Oberfläche), [Pajdo](/de/power-local-llm/pajdo-review) (Fragen zu Apple Health), [LocalMindAI](/de/power-local-llm/localmindai-review) (Apples Modell oder heruntergeladene Modelle), [Noema](/de/power-local-llm/noema-review) und [Reins](/de/power-local-llm/reins-review) (Apple Foundation Models als ein Backend), [Hillnote](/de/power-local-llm/hillnote-review) (Notizen) und [AI on Device](/de/power-local-llm/ai-on-device-review), das stattdessen ein eigenes 3B-Modell mitliefert, aber ein mit Apple Intelligence kompatibles Gerät voraussetzt. Compass war am 19. Dezember 2026 nicht mehr im App Store zu finden.',
         ],
         callouts: [
           {
@@ -2115,7 +2113,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Diese Apps decken engere Bedürfnisse ab: Chat zum Einmalpreis, Chat nur mit Apple-Modell, Personas, Open-Source-Datenschutzprojekte und Hybride, die On-Device und Cloud mischen.** Achten Sie besonders auf die Hybrid-Warnungen, denn eine Hybrid-App ist nur lokal, solange Sie im On-Device-Modus bleiben.',
         items: [
           '[Polyaura Cloak (ehemals Cloak: Local AI)](/de/power-local-llm/cloak-local-ai-review): einmalig bezahlt (19,99 $ im US-Store), lädt ein empfohlenes Modell herunter, ergänzt Sprachmemos und eine wöchentliche Zusammenfassung aus Fotos, Standort und Sprachmemos auf dem iPhone. Grenze: keine Modellauswahl, und der Modellname ist nicht veröffentlicht.',
-          '[Compass - Local AI](/de/power-local-llm/compass-local-ai-review): kostenlos, antwortet mit Apple Intelligence auf dem Gerät und liest Screenshots mit OCR auf dem Gerät; erfordert iOS oder iPadOS 26. Grenze: Die Websuche ist optional und sendet Ihre Anfrage an DuckDuckGo oder Brave, wenn sie eingeschaltet ist.',
           '[AI on Device](/de/power-local-llm/ai-on-device-review): 4,99 $ einmalig, ein 3B-Modell mit 2 Bit quantisiert, erfordert iOS 26 und ein mit Apple Intelligence kompatibles Gerät. Grenze: kein Update seit dem 13. Oktober 2025, behandeln Sie sie daher als ruhend.',
           '[Haplo AI](/de/power-local-llm/haplo-ai-review): lädt offene Modelle wie Qwen und Phi herunter für Chat, Bildeingabe und Bilderzeugung, kein Konto. Grenze: kostenpflichtige App; unser Review beruht auf öffentlichen Quellen.',
           '[Oscilla](/de/power-local-llm/oscilla-review): kostenlos, über 40 offene Modelle, Echtzeit-Sprache, eingebautes Gedächtnis, Websuche sowie Datei- und Bildanalyse; Apples Label „Daten werden nicht erfasst“. Grenze: iOS 26 oder neuer, Closed Source, und kein Update seit dem 21. Mai 2026.',
@@ -2165,7 +2162,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mehrere iPhone-Apps nehmen neben Ihrer Frage ein Bild an und antworten auf dem Gerät, aber kleine Vision-Modelle machen mehr Fehler als Cloud-Modelle.** Es gibt zwei Wege: ein Vision-Sprachmodell, das Sie herunterladen (das Modell liest das Bild selbst), und System-OCR plus Textmodell (das Telefon extrahiert den Text, dann antwortet das Modell). Apples iOS-27-Entwicklerleitfaden sagt, das Foundation-Models-Framework nehme jetzt Bilder mit Text an und lasse ein Modell Vision-Werkzeuge wie OCR und Barcode-Erkennung auf dem Gerät aufrufen.',
         items: [
           '[Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review): Ask Image und Audio Scribe mit Gemma-4-Modellen. Grenze: nur LiteRT-LM-Modelle; Google nennt Speicherwerte des Herstellers, keine Messungen von PromptQuorum.',
-          '[Compass - Local AI](/de/power-local-llm/compass-local-ai-review): liest angehängte Screenshots mit OCR auf dem Gerät und antwortet mit Apple Intelligence. Grenze: OCR liest Text, sie beschreibt keine Szene; erfordert iOS oder iPadOS 26.',
           '[Oscilla](/de/power-local-llm/oscilla-review): Datei- und Bildanalyse mit bildfähigen Modellen wie MiniCPM-V laut Eintrag. Grenze: iOS 26 oder neuer und kein Update seit dem 21. Mai 2026.',
           '[Haplo AI](/de/power-local-llm/haplo-ai-review): Bildeingabe und Bilderzeugung in einer App. Grenze: Unser Review beruht auf öffentlichen Quellen, die Modellqualität ist daher nicht gemessen.',
           '[Ensu](/de/power-local-llm/ensu-review): Bildeingabe mit heruntergeladenen Modellen, kostenlos und Open Source. Grenze: Version 0.x; der Hersteller sagt, sie sei noch nicht auf Augenhöhe mit großen Cloud-Werkzeugen.',
@@ -2447,7 +2443,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Was „Zero Telemetry“ bedeuten kann:** kein Analyse-SDK in der App. Es umfasst nicht den Modell-Download (der Host sieht Ihre Anfrage), den App Store, optionale Websuche, Remote-Server, mit denen Sie sich verbinden, oder Backups, die App-Daten enthalten.',
           '**Labels in unseren Reviews:** [Oscilla](/de/power-local-llm/oscilla-review) trägt Apples Label „Daten werden nicht erfasst“; [Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review) zeigt auf ihrem Label einige Gerätediagnosen; [MemoryAI](/de/power-local-llm/memoryai-review) und [Llamatik](/de/power-local-llm/llamatik-review) senden laut ihren Erklärungen Nutzungsereignisse oder Analysedaten und Absturzberichte ohne Chat-Inhalte.',
-          '**Optionale Funktionen, die „offline“ aufheben:** Websuche in [Compass - Local AI](/de/power-local-llm/compass-local-ai-review) (DuckDuckGo oder Brave), der Web-Schalter in [Private Mind](/de/power-local-llm/private-mind-review), MCP-Werkzeuge in [Secret AI](/de/power-local-llm/secret-ai-review) und der OpenRouter-Modus in [Liquid Apollo](/de/power-local-llm/liquid-apollo-review).',
+          '**Optionale Funktionen, die „offline“ aufheben:** der Web-Schalter in [Private Mind](/de/power-local-llm/private-mind-review), MCP-Werkzeuge in [Secret AI](/de/power-local-llm/secret-ai-review) und der OpenRouter-Modus in [Liquid Apollo](/de/power-local-llm/liquid-apollo-review).',
           '**Standardmäßig Cloud:** [Kai 9000](/de/power-local-llm/kai-9000-review) sendet Nachrichten laut Review standardmäßig an einen Cloud-Dienst und läuft erst lokal, nachdem Sie ein On-Device-Modell heruntergeladen haben; [Swerve](/de/power-local-llm/swerve-ai-review) ist als Online-Dienst dokumentiert, und [HiWaifu](/de/power-local-llm/hiwaifu-review) (nur Android; kein iPhone-Eintrag) scheint einer zu sein (ihr Eintrag sagt nicht, wo das Modell läuft); [AquaVoice](/de/power-local-llm/aquavoice-review) ist Cloud-Diktat.',
           '**Abweichung bei Erklärung und Version:** [LM Mini](/de/power-local-llm/lm-mini-review) hat laut Datenschutzerklärung eine Fassung vom August 2025, die nur ihre Verbindung zu LM Studio beschreibt, und [Secret AI](/de/power-local-llm/secret-ai-review) hat eine Erklärung, die zuletzt im Mai 2025 aktualisiert wurde, bevor sie Werkzeuge ergänzte. Prüfen Sie das Datum gegen die App-Version.',
           '**Prüfen Sie es selbst, in drei Schritten:** (1) Laden Sie das Modell per WLAN herunter, schalten Sie dann den Flugmodus ein und testen Sie die App. (2) Nutzen Sie das Telefon eine Woche lang normal und öffnen Sie dann Einstellungen > Datenschutz & Sicherheit > App-Datenschutzbericht, der laut Apple zeigt, wie Apps Berechtigungen nutzen und welche Netzwerkaktivität sie haben. (3) Lesen Sie das Datenschutz-Label und die Erklärung auf Analysedaten, und bevorzugen Sie eine Open-Source-App, wenn Sie den Code einsehen möchten.',
@@ -2599,7 +2595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Wenn Sie haben': 'Telefon mit Apple Intelligence',
             'und möchten': 'Keinen Modell-Download',
-            'Starten Sie hier': 'Compass oder Locally AI (Apple-Modell)',
+            'Starten Sie hier': 'Locally AI (Apple-Modell)',
           },
           {
             'Wenn Sie haben': 'Beliebiges iPhone',
@@ -2780,7 +2776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'IA locale sur iPhone en 2026 : ce qui est possible, ce qui ne l\'est pas, et les applications iPhone que nous couvrons',
     seoTitle: 'IA locale sur iPhone en 2026 : possibilités et limites',
     intro:
-      'Un iPhone récent peut exécuter un modèle de langage utile hors ligne une fois le modèle téléchargé, mais seulement des modèles de petite taille : environ 1 à 4 milliards de paramètres avec 6 à 8 GB de RAM. Ce guide décrit ce que l\'IA locale sur iPhone peut faire, ce qui n\'est possible qu\'en partie et ce qui est tout simplement impossible, explique Apple Intelligence, le framework Foundation Models et les règles de l\'App Store, et associe les applications iPhone que nous couvrons dans le répertoire PromptQuorum à l\'usage qui leur correspond. Les informations sur les applications proviennent des analyses de PromptQuorum, fondées sur des sources publiques sauf mention contraire d\'un test pratique dans l\'article concerné ; ce guide n\'a re-testé aucune application.',
+      '**Il ne peut ni exécuter des modèles de 30B et plus, ni remplacer Siri, ni faire tourner des agents en arrière-plan.** Apple Intelligence ajoute un modèle intégré sur l\'iPhone 15 Pro et les modèles plus récents, et il n\'existe ni serveur Ollama ni Docker sur l\'iPhone. Un iPhone récent peut exécuter un modèle de langage utile hors ligne une fois le modèle téléchargé, mais seulement des modèles de petite taille : environ 1 à 4 milliards de paramètres avec 6 à 8 GB de RAM. Ce guide décrit ce que l\'IA locale sur iPhone peut faire, ce qui n\'est possible qu\'en partie et ce qui est tout simplement impossible, explique Apple Intelligence, le framework Foundation Models et les règles de l\'App Store, et associe les applications iPhone que nous couvrons dans le répertoire PromptQuorum à l\'usage qui leur correspond. Les informations sur les applications proviennent des analyses de PromptQuorum, fondées sur des sources publiques sauf mention contraire d\'un test pratique dans l\'article concerné ; ce guide n\'a re-testé aucune application.',
     metaDescription:
       'Ce que l\'IA locale sur iPhone peut et ne peut pas faire en 2026 : limites de puce et de RAM, Apple Intelligence, règles App Store et apps par usage.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-fr.webp',
@@ -2818,7 +2814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'what can local ai do on iphone',
     ],
     leadAnswerBlock:
-      '**Un iPhone récent peut exécuter hors ligne un petit modèle de langage (environ 1 à 4 milliards de paramètres avec 6 à 8 GB de RAM) après un téléchargement unique : conversation, résumés, traduction, dictée, questions sur des documents et petites tâches d\'image ; il ne peut ni exécuter des modèles de 30B et plus, ni remplacer Siri, ni faire tourner des agents en arrière-plan.** Apple Intelligence ajoute un modèle intégré sur l\'iPhone 15 Pro et les modèles plus récents, et il n\'existe ni serveur Ollama ni Docker sur l\'iPhone.',
+      '**Un iPhone récent peut exécuter hors ligne un petit modèle de langage (environ 1 à 4 milliards de paramètres avec 6 à 8 GB de RAM) après un téléchargement unique : conversation, résumés, traduction, dictée, questions sur des documents et petites tâches d\'image.**',
     quickAnswerTop: {
       fr: {
         question: 'Que peut faire l\'IA locale sur un iPhone ?',
@@ -2986,6 +2982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Commencez petit :** installez une application, téléchargez un modèle de 1 à 2 GB en Wi-Fi, passez en mode Avion et posez une question. Si cela fonctionne, vous avez vérifié tout le parcours hors ligne en moins de 15 minutes.',
           '**Un iPhone récent peut exécuter un modèle de langage utile sans connexion, une fois le modèle téléchargé.** Le plafond réaliste est un modèle de 1B à 4B de paramètres avec 6 à 8 GB de RAM ; les modèles de 7B-8B en basse précision ne tiennent que sur les iPhone de 12 GB et restent lents. Attendez-vous à de bons résultats pour la rédaction, les résumés, la traduction et les questions-réponses, et à un raisonnement, un code et des connaissances du monde plus faibles qu\'avec les modèles cloud de type ChatGPT.',
           '**La RAM, et non le nom de la puce, détermine la taille du modèle.** Apple ne publie pas la RAM des iPhone ; les chiffres de ce guide sont des caractéristiques largement rapportées. Un iPhone de 4 GB est en dessous du seuil pratique, 6 GB permettent des modèles de 1-2B, 8 GB des modèles de 3-4B, 12 GB offrent une marge supplémentaire.',
           '**Apple Intelligence et le framework Foundation Models forment une seconde voie, distincte.** Le modèle embarqué d\'Apple est déjà sur le téléphone (iPhone 15 Pro et plus récents), ne demande aucun téléchargement et peut être utilisé par des applications tierces. Ce n\'est pas une application de conversation générale à lui seul, et des limites de langue et de région s\'appliquent.',
@@ -2993,7 +2990,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**La plupart des besoins d\'un propriétaire d\'iPhone ont une application analysée dans notre répertoire :** conversation, questions sur l\'appareil photo, dictée et transcription, dialogue avec des documents, traduction, génération d\'images, recherche de photos, notes, questions de santé, jeu de rôle, contrôle de la maison connectée et accès distant à un serveur domestique. Ce guide associe la plupart des applications iPhone de notre répertoire à la capacité qui leur correspond.',
           '**Plusieurs choses sont impossibles ou seulement partiellement possibles :** les modèles de 30B et plus, le raisonnement de qualité « frontière », les agents permanents en arrière-plan, le remplacement de Siri par votre propre modèle, l\'affinage (fine-tuning) sur le téléphone, et une garantie de confidentialité fondée sur la seule étiquette de l\'App Store.',
           '**« Zéro télémétrie » se vérifie, il ne se croit pas sur parole.** Plusieurs applications qui affirment garder la conversation sur l\'appareil envoient tout de même des rapports de plantage, des événements d\'usage ou des requêtes web optionnelles ; le chapitre sur la confidentialité montre comment vérifier avec le mode Avion et le Rapport de confidentialité des apps.',
-          '**Commencez petit :** installez une application, téléchargez un modèle de 1 à 2 GB en Wi-Fi, passez en mode Avion et posez une question. Si cela fonctionne, vous avez vérifié tout le parcours hors ligne en moins de 15 minutes.',
         ],
       },
       startHere: {
@@ -3252,7 +3248,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Applications Apple MLX :** [Locally AI](/fr/power-local-llm/locally-ai-review), [fullmoon](/fr/power-local-llm/fullmoon-review) et [MLXHub](/fr/power-local-llm/mlxhub-review) utilisent le framework de tableaux MLX d\'Apple, conçu pour la mémoire unifiée du silicium Apple.',
           '**Applications multiformats :** [Noema](/fr/power-local-llm/noema-review) prend en charge GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models dans une seule application, ce qui explique que son usage du matériel varie selon le format du modèle (déclaration de l\'éditeur dans l\'analyse).',
           '**Applications à modèles compilés :** [MLC Chat](/fr/power-local-llm/mlc-chat-review) exécute des modèles compilés par la chaîne d\'outils MLC LLM ; [Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) utilise l\'environnement d\'exécution LiteRT-LM de Google.',
-          '**Le modèle propre à Apple :** Apple Intelligence exécute le modèle d\'Apple via les frameworks système. Des applications comme [Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) et [Pajdo](/fr/power-local-llm/pajdo-review) l\'appellent au lieu de livrer un modèle.',
+          '**Le modèle propre à Apple :** Apple Intelligence exécute le modèle d\'Apple via les frameworks système. Des applications comme [Pajdo](/fr/power-local-llm/pajdo-review) l\'appellent au lieu de livrer un modèle.',
           '**Conséquence pratique :** deux applications exécutant un modèle de même taille sur le même iPhone peuvent différer en vitesse, en mémoire utilisée et en chaleur. Lancez la même requête dans deux applications avant de supprimer un modèle déjà téléchargé.',
         ],
       },
@@ -3289,7 +3285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Niveau de téléphone': 'iPhone compatible Apple Intelligence',
-            'Pour commencer': 'Compass ou Locally AI',
+            'Pour commencer': 'Locally AI',
             'Taille de modèle': 'Modèle Apple, sans téléchargement',
             'Remarque': 'Limites de langue applicables',
           },
@@ -3361,7 +3357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'one-sentence',
             text:
-              'Apple Intelligence exécute le modèle propre à Apple sur l\'appareil, sur l\'iPhone 15 Pro et les modèles plus récents, et le framework Foundation Models permet à des applications tierces comme Locally AI, Compass et Pajdo de l\'utiliser sans livrer leur propre modèle.',
+              'Apple Intelligence exécute le modèle propre à Apple sur l\'appareil, sur l\'iPhone 15 Pro et les modèles plus récents, et le framework Foundation Models permet à des applications tierces comme Locally AI et Pajdo de l\'utiliser sans livrer leur propre modèle.',
           },
           {
             type: 'plain-terms',
@@ -3376,7 +3372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ce qu\'offre le framework (Apple, guide iOS 27) :** accès aux Apple Foundation Models et, via un protocole Language Model, à des modèles cloud comme Claude et Gemini ou à tout fournisseur qui s\'y conforme ; des invites multimodales qui transmettent des images avec du texte ; des outils Vision comme l\'OCR et la lecture de codes-barres qu\'un modèle peut appeler sur l\'appareil ; et des Dynamic Profiles pour changer de modèles, d\'outils et d\'instructions au sein d\'une même session.',
           '**Référence iOS 26 (non re-vérifiée lors de cette mise à jour) :** le framework est apparu avec iOS 26. Consultez la documentation actuelle d\'Apple pour la limite de contexte et les fonctions prises en charge avant de concevoir quoi que ce soit autour.',
           '**Private Cloud Compute :** Apple Intelligence peut confier des requêtes plus lourdes à Private Cloud Compute, qui fonctionne sur les serveurs d\'Apple et, pour les tâches les plus exigeantes, sur des GPU NVIDIA dans Google Cloud. Apple indique que les données ne sont jamais conservées et servent uniquement à votre requête. Ce n\'est pas un traitement sur l\'appareil : considérez « Apple Intelligence » et « hors ligne » comme deux affirmations différentes.',
-          '**Applications de ce guide qui utilisent le modèle d\'Apple :** [Locally AI](/fr/power-local-llm/locally-ai-review) (interface de conversation), [Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) (conversation et OCR de captures d\'écran), [Pajdo](/fr/power-local-llm/pajdo-review) (questions sur Apple Health), [LocalMindAI](/fr/power-local-llm/localmindai-review) (modèle d\'Apple ou modèles téléchargés), [Noema](/fr/power-local-llm/noema-review) et [Reins](/fr/power-local-llm/reins-review) (Apple Foundation Models comme l\'un des backends), [Hillnote](/fr/power-local-llm/hillnote-review) (notes), et [AI on Device](/fr/power-local-llm/ai-on-device-review), qui livre à la place son propre modèle de 3B mais exige un appareil compatible Apple Intelligence.',
+          '**Applications de ce guide qui utilisent le modèle d\'Apple :** [Locally AI](/fr/power-local-llm/locally-ai-review) (interface de conversation), [Pajdo](/fr/power-local-llm/pajdo-review) (questions sur Apple Health), [LocalMindAI](/fr/power-local-llm/localmindai-review) (modèle d\'Apple ou modèles téléchargés), [Noema](/fr/power-local-llm/noema-review) et [Reins](/fr/power-local-llm/reins-review) (Apple Foundation Models comme l\'un des backends), [Hillnote](/fr/power-local-llm/hillnote-review) (notes), et [AI on Device](/fr/power-local-llm/ai-on-device-review), qui livre à la place son propre modèle de 3B mais exige un appareil compatible Apple Intelligence. Compass était introuvable dans l\'App Store le 19 décembre 2026.',
         ],
         callouts: [
           {
@@ -3497,7 +3493,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ces applications répondent à des besoins plus étroits : conversation à prix unique, conversation avec le seul modèle d\'Apple, personnages, projets open source axés sur la confidentialité et hybrides mêlant sur l\'appareil et cloud.** Lisez en particulier les avertissements sur les hybrides, car une application hybride n\'est locale que tant que vous restez dans son mode sur l\'appareil.',
         items: [
           '[Polyaura Cloak (ex-Cloak: Local AI)](/fr/power-local-llm/cloak-local-ai-review) : payant une fois ($19.99 sur le store américain), télécharge un modèle recommandé, ajoute Notes vocales et un Récap hebdomadaire construit à partir de Photos, Localisation et Notes vocales sur iPhone. Limite : pas de sélecteur de modèle et le nom du modèle n\'est pas publié.',
-          '[Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) : gratuit, répond avec Apple Intelligence sur l\'appareil et lit les captures d\'écran par OCR sur l\'appareil ; exige iOS ou iPadOS 26. Limite : la recherche web est optionnelle et envoie votre requête à DuckDuckGo ou Brave lorsqu\'elle est activée.',
           '[AI on Device](/fr/power-local-llm/ai-on-device-review) : $4.99 une fois, un modèle de 3B quantifié sur 2 bits, exige iOS 26 et un appareil compatible Apple Intelligence. Limite : aucune mise à jour depuis le 13 octobre 2025, considérez-la donc comme peu active.',
           '[Haplo AI](/fr/power-local-llm/haplo-ai-review) : télécharge des modèles ouverts comme Qwen et Phi pour la conversation, l\'entrée d\'images et la génération d\'images, sans compte. Limite : application payante ; notre analyse repose sur des sources publiques.',
           '[Oscilla](/fr/power-local-llm/oscilla-review) : gratuit, plus de 40 modèles ouverts, voix en temps réel, mémoire intégrée, recherche web et analyse de fichiers et d\'images ; étiquette « Data Not Collected » d\'Apple. Limite : iOS 26 ou plus récent, code fermé, et aucune mise à jour depuis le 21 mai 2026.',
@@ -3547,7 +3542,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Plusieurs applications iPhone acceptent une image à côté de votre question et répondent sur l\'appareil, mais les petits modèles de vision se trompent davantage que ceux du cloud.** Deux voies existent : un modèle vision-langage que vous téléchargez (le modèle lit lui-même l\'image) et l\'OCR système plus un modèle de texte (le téléphone extrait le texte, puis le modèle répond). Le guide développeur iOS 27 d\'Apple indique que le framework Foundation Models accepte désormais des images avec du texte et permet à un modèle d\'appeler sur l\'appareil des outils Vision comme l\'OCR et la lecture de codes-barres.',
         items: [
           '[Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) : Ask Image et Audio Scribe avec les modèles Gemma 4. Limite : modèles LiteRT-LM uniquement ; Google rapporte des chiffres de mémoire du fournisseur, pas des mesures de PromptQuorum.',
-          '[Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) : lit les captures d\'écran jointes par OCR sur l\'appareil et répond avec Apple Intelligence. Limite : l\'OCR lit du texte, il ne décrit pas une scène ; exige iOS ou iPadOS 26.',
           '[Oscilla](/fr/power-local-llm/oscilla-review) : analyse de fichiers et d\'images avec des modèles capables de vision comme MiniCPM-V d\'après sa fiche. Limite : iOS 26 ou plus récent et aucune mise à jour depuis le 21 mai 2026.',
           '[Haplo AI](/fr/power-local-llm/haplo-ai-review) : entrée d\'images et génération d\'images dans une seule application. Limite : notre analyse repose sur des sources publiques, la qualité des modèles n\'est donc pas mesurée.',
           '[Ensu](/fr/power-local-llm/ensu-review) : entrée d\'images avec des modèles téléchargés, gratuit et open source. Limite : version 0.x ; l\'éditeur indique qu\'elle n\'est pas encore au niveau des grands outils cloud.',
@@ -3829,7 +3823,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Ce que « zéro télémétrie » peut signifier :** aucun SDK d\'analyse dans l\'application. Cela ne couvre pas le téléchargement du modèle (l\'hébergeur voit votre requête), l\'App Store, la recherche web optionnelle, les serveurs distants que vous connectez, ni les sauvegardes qui incluent les données de l\'application.',
           '**Étiquettes dans nos analyses :** [Oscilla](/fr/power-local-llm/oscilla-review) porte l\'étiquette « Data Not Collected » d\'Apple ; [Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) indique certains diagnostics de l\'appareil sur son étiquette ; [MemoryAI](/fr/power-local-llm/memoryai-review) et [Llamatik](/fr/power-local-llm/llamatik-review) envoient des événements d\'usage ou des analyses et des rapports de plantage sans contenu de conversation, d\'après leurs politiques.',
-          '**Fonctions optionnelles qui brisent le « hors ligne » :** la recherche web dans [Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) (DuckDuckGo ou Brave), l\'option Web de [Private Mind](/fr/power-local-llm/private-mind-review), les outils MCP de [Secret AI](/fr/power-local-llm/secret-ai-review) et le mode OpenRouter de [Liquid Apollo](/fr/power-local-llm/liquid-apollo-review).',
+          '**Fonctions optionnelles qui brisent le « hors ligne » :** l\'option Web de [Private Mind](/fr/power-local-llm/private-mind-review), les outils MCP de [Secret AI](/fr/power-local-llm/secret-ai-review) et le mode OpenRouter de [Liquid Apollo](/fr/power-local-llm/liquid-apollo-review).',
           '**Cloud par défaut :** [Kai 9000](/fr/power-local-llm/kai-9000-review) envoie les messages à un service cloud par défaut, d\'après son analyse, et ne fonctionne en local qu\'après le téléchargement d\'un modèle sur l\'appareil ; [Swerve](/fr/power-local-llm/swerve-ai-review) est documenté comme un service en ligne, et [HiWaifu](/fr/power-local-llm/hiwaifu-review) (Android uniquement ; pas de fiche iPhone) semble en être un (sa fiche n\'indique pas où s\'exécute le modèle) ; [AquaVoice](/fr/power-local-llm/aquavoice-review) est une dictée cloud.',
           '**Dérive des politiques et des versions :** [LM Mini](/fr/power-local-llm/lm-mini-review) a, d\'après sa politique de confidentialité, une version datée d\'août 2025 qui ne décrit que sa connexion à LM Studio, et [Secret AI](/fr/power-local-llm/secret-ai-review) a une politique mise à jour pour la dernière fois en mai 2025, avant l\'ajout des outils. Comparez la date à la version de l\'application.',
           '**Vérifiez par vous-même, en trois étapes :** (1) Téléchargez le modèle en Wi-Fi, puis activez le mode Avion et testez l\'application. (2) Utilisez le téléphone normalement pendant une semaine, puis ouvrez Réglages > Confidentialité et sécurité > Rapport de confidentialité des apps, qui, selon Apple, montre comment les applications utilisent les autorisations et leur activité réseau. (3) Lisez l\'étiquette et la politique de confidentialité pour repérer l\'analytique, et préférez une application open source si vous voulez inspecter le code.',
@@ -3981,7 +3975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Si vous avez': 'iPhone compatible Apple Intelligence',
             'Et voulez': 'Aucun téléchargement de modèle',
-            'Commencez ici': 'Compass ou Locally AI (modèle Apple)',
+            'Commencez ici': 'Locally AI (modèle Apple)',
           },
           {
             'Si vous avez': 'N\'importe quel iPhone',
@@ -4162,7 +4156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '2026年のiPhoneローカルAI：できること、できないこと、当サイトが扱うiPhoneアプリ',
     seoTitle: 'iPhoneのローカルAI 2026年：できること・できないこと',
     intro:
-      '最近のiPhoneは、モデルをダウンロードしておけばオフラインで実用的な言語モデルを動かせますが、動くのは小型のものだけです。RAM 6〜8 GBで、パラメータ数は約1〜4Bが目安です。このガイドでは、iPhoneのローカルAIでできること、一部だけできること、まったくできないことを整理し、Apple Intelligence、Foundation Modelsフレームワーク、App Storeの規則を解説します。さらに、PromptQuorumディレクトリで当サイトが扱うiPhoneアプリを、向いている用途ごとに紹介します。アプリに関する事実はPromptQuorumのレビューに基づいており、レビューが実機テストを行ったと明記している場合を除き、公開情報が出典です。このガイドではどのアプリも再テストしていません。',
+      '一方で、30B以上のモデルの実行、Siriの置き換え、バックグラウンドでのエージェント常駐はできません。Apple Intelligenceは、iPhone 15 Pro以降に内蔵モデルを追加します。iPhoneにはOllamaやDockerのサーバーはありません。最近のiPhoneは、モデルをダウンロードしておけばオフラインで実用的な言語モデルを動かせますが、動くのは小型のものだけです。RAM 6〜8 GBで、パラメータ数は約1〜4Bが目安です。このガイドでは、iPhoneのローカルAIでできること、一部だけできること、まったくできないことを整理し、Apple Intelligence、Foundation Modelsフレームワーク、App Storeの規則を解説します。さらに、PromptQuorumディレクトリで当サイトが扱うiPhoneアプリを、向いている用途ごとに紹介します。アプリに関する事実はPromptQuorumのレビューに基づいており、レビューが実機テストを行ったと明記している場合を除き、公開情報が出典です。このガイドではどのアプリも再テストしていません。',
     metaDescription:
       'iPhoneのローカルAIでできること・できないことを2026年版で解説。チップとRAMの限界、Apple Intelligence、App Storeの規則、用途別のiPhoneアプリを紹介します。',
     heroImage: '/images/local-ai-on-iphone-guide-hero-ja.webp',
@@ -4200,7 +4194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'what can local ai do on iphone',
     ],
     leadAnswerBlock:
-      '**最近のiPhoneは、一度ダウンロードすれば小型の言語モデル（RAM 6〜8 GBでパラメータ数約1〜4B）をオフラインで動かせ、チャット、要約、翻訳、音声入力、ドキュメントへの質問、小さな画像タスクをこなせます。一方で、30B以上のモデルの実行、Siriの置き換え、バックグラウンドでのエージェント常駐はできません。** Apple Intelligenceは、iPhone 15 Pro以降に内蔵モデルを追加します。iPhoneにはOllamaやDockerのサーバーはありません。',
+      '**最近のiPhoneは、一度ダウンロードすれば小型の言語モデル（RAM 6〜8 GBでパラメータ数約1〜4B）をオフラインで動かせ、チャット、要約、翻訳、音声入力、ドキュメントへの質問、小さな画像タスクをこなせます。**',
     quickAnswerTop: {
       ja: {
         question: 'iPhoneのローカルAIでは何ができますか？',
@@ -4634,7 +4628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apple MLXアプリ：** [Locally AI](/ja/power-local-llm/locally-ai-review)、[fullmoon](/ja/power-local-llm/fullmoon-review)、[MLXHub](/ja/power-local-llm/mlxhub-review)は、Apple siliconのユニファイドメモリ向けに作られたAppleのMLX配列フレームワークを使います。',
           '**マルチフォーマットのアプリ：** [Noema](/ja/power-local-llm/noema-review)は、GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Modelsを1つのアプリで扱います。そのため、ハードウェアの使われ方はモデル形式によって変わります（レビューにある開発元の説明）。',
           '**コンパイル済みモデルのアプリ：** [MLC Chat](/ja/power-local-llm/mlc-chat-review)は、MLC LLMツールチェーンでコンパイルされたモデルを動かします。[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)は、GoogleのLiteRT-LMランタイムを使います。',
-          '**Apple独自のモデル：** Apple Intelligenceは、システムフレームワーク経由でAppleのモデルを動かします。[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)や[Pajdo](/ja/power-local-llm/pajdo-review)などのアプリは、モデルを同梱せずにこれを呼び出します。',
+          '**Apple独自のモデル：** Apple Intelligenceは、システムフレームワーク経由でAppleのモデルを動かします。[Pajdo](/ja/power-local-llm/pajdo-review)などのアプリは、モデルを同梱せずにこれを呼び出します。',
           '**実際上の帰結：** 同じiPhoneで同じサイズのモデルを動かしても、2つのアプリで速度、メモリ使用量、発熱が違うことがあります。ダウンロード済みのモデルを削除する前に、同じプロンプトを2つのアプリで試してください。',
         ],
       },
@@ -4671,7 +4665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '機種ティア': 'Apple Intelligence対応のiPhone',
-            'まず試すもの': 'CompassまたはLocally AI',
+            'まず試すもの': 'Locally AI',
             'モデルサイズ': 'Appleのモデル、ダウンロード不要',
             '備考': '言語の制限あり',
           },
@@ -4743,7 +4737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'one-sentence',
             text:
-              'Apple Intelligenceは、iPhone 15 Pro以降でApple独自のオンデバイスモデルを動かし、Foundation Modelsフレームワークによって、Locally AI、Compass、Pajdoなどのサードパーティアプリが、独自のモデルを同梱せずにそれを利用できます。',
+              'Apple Intelligenceは、iPhone 15 Pro以降でApple独自のオンデバイスモデルを動かし、Foundation Modelsフレームワークによって、Locally AI、Pajdoなどのサードパーティアプリが、独自のモデルを同梱せずにそれを利用できます。',
           },
           {
             type: 'plain-terms',
@@ -4758,7 +4752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**フレームワークが提供するもの（Apple、iOS 27ガイド）：** Apple Foundation Modelsへのアクセスと、Language Modelプロトコルを通じたClaudeやGeminiなどのクラウドモデル（またはそれに準拠する任意のプロバイダ）。画像とテキストを一緒に渡すマルチモーダルなプロンプト。モデルがデバイス上で呼び出せる、OCRやバーコード読み取りなどのVisionツール。そして、1つのセッションでモデル、ツール、指示を切り替えるためのDynamic Profilesです。',
           '**iOS 26のベースライン（今回の更新では再確認していません）：** このフレームワークは、iOS 26で最初に提供されました。これに合わせて設計する前に、コンテキスト上限と対応機能について、Appleの最新のドキュメントを確認してください。',
           '**Private Cloud Compute：** Apple Intelligenceは、大きなリクエストをPrivate Cloud Computeに引き渡すことがあります。これはAppleのサーバー上で動き、最も負荷の高いタスクではGoogle Cloud上のNVIDIA GPUも使います。Appleは、データは保存されず、リクエストのためだけに使われると述べています。これはオンデバイス処理ではないため、「Apple Intelligence」と「オフライン」は別々の主張として扱ってください。',
-          '**このガイドでAppleのモデルを使うアプリ：** [Locally AI](/ja/power-local-llm/locally-ai-review)（チャットのフロントエンド）、[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)（チャットとスクリーンショットのOCR）、[Pajdo](/ja/power-local-llm/pajdo-review)（Apple Healthに関する質問）、[LocalMindAI](/ja/power-local-llm/localmindai-review)（Appleのモデルまたはダウンロードしたモデル）、[Noema](/ja/power-local-llm/noema-review)と[Reins](/ja/power-local-llm/reins-review)（バックエンドの1つとしてのApple Foundation Models）、[Hillnote](/ja/power-local-llm/hillnote-review)（ノート）。また[AI on Device](/ja/power-local-llm/ai-on-device-review)は、独自の3Bモデルを同梱していますが、Apple Intelligence対応デバイスを必要とします。',
+          '**このガイドでAppleのモデルを使うアプリ：** [Locally AI](/ja/power-local-llm/locally-ai-review)（チャットのフロントエンド）、[Pajdo](/ja/power-local-llm/pajdo-review)（Apple Healthに関する質問）、[LocalMindAI](/ja/power-local-llm/localmindai-review)（Appleのモデルまたはダウンロードしたモデル）、[Noema](/ja/power-local-llm/noema-review)と[Reins](/ja/power-local-llm/reins-review)（バックエンドの1つとしてのApple Foundation Models）、[Hillnote](/ja/power-local-llm/hillnote-review)（ノート）。また[AI on Device](/ja/power-local-llm/ai-on-device-review)は、独自の3Bモデルを同梱していますが、Apple Intelligence対応デバイスを必要とします。2026年12月19日の時点で、CompassはApp Storeに見つかりませんでした。',
         ],
         callouts: [
           {
@@ -4879,7 +4873,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**これらのアプリは、より限られたニーズをカバーします。買い切りのチャット、Appleのモデルだけを使うチャット、ペルソナ、オープンソースのプライバシー重視プロジェクト、そしてオンデバイスとクラウドを混ぜたハイブリッド型です。** ハイブリッド型は、オンデバイスのモードにとどまっている間だけローカルなので、特にその警告を確認してください。',
         items: [
           '[Polyaura Cloak（旧Cloak: Local AI）](/ja/power-local-llm/cloak-local-ai-review)：買い切り（米国ストアで$19.99）、推奨モデルを1つダウンロードし、iPhoneで、ボイスメモと、写真・位置情報・ボイスメモから作る週次の振り返りを追加します。制限：モデルの選択機能はなく、モデル名は非公開です。',
-          '[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)：無料で、デバイス上のApple Intelligenceで回答し、オンデバイスOCRでスクリーンショットを読み取ります。iOSまたはiPadOS 26が必要です。制限：Web検索は任意で、オンにするとクエリがDuckDuckGoまたはBraveに送信されます。',
           '[AI on Device](/ja/power-local-llm/ai-on-device-review)：買い切り$4.99、2ビットに量子化した3Bモデルで、iOS 26とApple Intelligence対応デバイスが必要です。制限：2025年10月13日以降の更新がないため、更新が止まっているものとして扱ってください。',
           '[Haplo AI](/ja/power-local-llm/haplo-ai-review)：QwenやPhiなどのオープンモデルをダウンロードして、チャット、画像入力、画像生成に使え、アカウント不要です。制限：有料アプリで、当サイトのレビューは公開情報に基づいています。',
           '[Oscilla](/ja/power-local-llm/oscilla-review)：無料、40以上のオープンモデル、リアルタイム音声、内蔵メモリ、Web検索、ファイルと画像の分析に対応し、Appleの「データ収集なし」ラベルが付いています。制限：iOS 26以降、クローズドソースで、2026年5月21日以降の更新がありません。',
@@ -4929,7 +4922,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**質問と一緒に画像を受け付け、デバイス上で回答するiPhoneアプリがいくつかありますが、小型のビジョンモデルはクラウドのモデルよりミスが多くなります。** 方式は2つあります。ダウンロードするビジョン言語モデル（モデル自身が画像を読む）と、システムOCRにテキストモデルを組み合わせる方式（スマホがテキストを抽出し、そのあとモデルが答える）です。AppleのiOS 27デベロッパーガイドによると、Foundation Modelsフレームワークは画像とテキストを受け付けるようになり、モデルがOCRやバーコード読み取りなどのVisionツールをデバイス上で呼び出せます。',
         items: [
           '[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)：Gemma 4モデルによるAsk ImageとAudio Scribe。制限：LiteRT-LMモデルのみで、Googleが報告するメモリの数値は開発元の数値であり、PromptQuorumの測定値ではありません。',
-          '[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)：添付したスクリーンショットをオンデバイスOCRで読み取り、Apple Intelligenceで回答します。制限：OCRが読むのはテキストで、場面は説明しません。iOSまたはiPadOS 26が必要です。',
           '[Oscilla](/ja/power-local-llm/oscilla-review)：掲載情報によると、MiniCPM-Vなどビジョン対応のモデルによるファイルと画像の分析。制限：iOS 26以降で、2026年5月21日以降の更新がありません。',
           '[Haplo AI](/ja/power-local-llm/haplo-ai-review)：画像入力と画像生成を1つのアプリで。制限：当サイトのレビューは公開情報に基づいているため、モデルの品質は未測定です。',
           '[Ensu](/ja/power-local-llm/ensu-review)：ダウンロードしたモデルによる画像入力、無料でオープンソース。制限：バージョン0.x台で、開発元は、大規模なクラウドツールにはまだ及ばないと述べています。',
@@ -5211,7 +5203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**「テレメトリーなし」が意味しうること：** アプリに分析SDKがないことです。モデルのダウンロード（ホスト側にリクエストが見える）、App Store、任意のWeb検索、接続するリモートサーバー、アプリのデータを含むバックアップは対象外です。',
           '**当サイトのレビューにあるラベル：** [Oscilla](/ja/power-local-llm/oscilla-review)にはAppleの「データ収集なし」ラベルが付いています。[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)のラベルには、一部のデバイス診断情報が示されています。[MemoryAI](/ja/power-local-llm/memoryai-review)と[Llamatik](/ja/power-local-llm/llamatik-review)は、各ポリシーによると、チャットの内容を含まない利用イベントや分析情報、クラッシュレポートを送信します。',
-          '**「オフライン」を崩す任意機能：** [Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)のWeb検索（DuckDuckGoまたはBrave）、[Private Mind](/ja/power-local-llm/private-mind-review)のWebトグル、[Secret AI](/ja/power-local-llm/secret-ai-review)のMCPツール、[Liquid Apollo](/ja/power-local-llm/liquid-apollo-review)のOpenRouterモードです。',
+          '**「オフライン」を崩す任意機能：** [Private Mind](/ja/power-local-llm/private-mind-review)のWebトグル、[Secret AI](/ja/power-local-llm/secret-ai-review)のMCPツール、[Liquid Apollo](/ja/power-local-llm/liquid-apollo-review)のOpenRouterモードです。',
           '**デフォルトがクラウド：** [Kai 9000](/ja/power-local-llm/kai-9000-review)は、レビューによると、デフォルトでメッセージをクラウドサービスに送り、オンデバイスモデルをダウンロードして初めてローカルで動きます。[Swerve](/ja/power-local-llm/swerve-ai-review)はオンラインサービスと記載されており、[HiWaifu](/ja/power-local-llm/hiwaifu-review)（Androidのみ、iPhone版の掲載なし）もそのようです（掲載情報には、モデルがどこで動くかが書かれていません）。[AquaVoice](/ja/power-local-llm/aquavoice-review)はクラウドの音声入力です。',
           '**ポリシーとバージョンのずれ：** [LM Mini](/ja/power-local-llm/lm-mini-review)には、プライバシーポリシーによると、LM Studioとの接続だけを説明する2025年8月付けのバージョンがあり、[Secret AI](/ja/power-local-llm/secret-ai-review)のポリシーの最終更新は、ツールが追加される前の2025年5月です。ポリシーの日付を、アプリのバージョンと照らし合わせてください。',
           '**自分で確認する3つの手順：** (1) Wi-Fiでモデルをダウンロードしたあと、機内モードをオンにしてアプリをテストします。(2) スマホを1週間普通に使ってから、設定 > プライバシーとセキュリティ > App Privacy Reportを開きます。Appleによると、ここでアプリの権限の使い方とネットワークアクティビティが分かります。(3) プライバシーラベルとポリシーで分析の記載を読み、コードを確認したい場合はオープンソースのアプリを選んでください。',
@@ -5363,7 +5355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'お持ちの機種': 'Apple Intelligence対応のiPhone',
             'やりたいこと': 'モデルのダウンロードなし',
-            'まず試すもの': 'CompassまたはLocally AI（Appleのモデル）',
+            'まず試すもの': 'Locally AI（Appleのモデル）',
           },
           {
             'お持ちの機種': 'どのiPhoneでも',
@@ -5800,7 +5792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apple MLX应用：** [Locally AI](/zh/power-local-llm/locally-ai-review)、[fullmoon](/zh/power-local-llm/fullmoon-review)和[MLXHub](/zh/power-local-llm/mlxhub-review)使用Apple的MLX数组框架，该框架是为Apple芯片上的统一内存而设计的。',
           '**多格式应用：** [Noema](/zh/power-local-llm/noema-review)在一个应用里支持GGUF、MLX、ExecuTorch、Core ML和Apple Foundation Models，因此它的硬件使用方式会随模型格式而变化（评测中的开发者说法）。',
           '**编译型模型应用：** [MLC Chat](/zh/power-local-llm/mlc-chat-review)运行由MLC LLM工具链编译的模型；[Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review)使用Google的LiteRT-LM运行时。',
-          '**Apple自己的模型：** Apple Intelligence通过系统框架运行Apple的模型。[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)和[Pajdo](/zh/power-local-llm/pajdo-review)等应用直接调用它，而不是自带模型。',
+          '**Apple自己的模型：** Apple Intelligence通过系统框架运行Apple的模型。[Pajdo](/zh/power-local-llm/pajdo-review)等应用直接调用它，而不是自带模型。',
           '**实际后果：** 在同一台iPhone上运行相同大小模型的两个应用，在速度、内存占用和发热上可能不同。在删除已下载的模型之前，请先在两个应用里运行同一条提示词。',
         ],
       },
@@ -5815,7 +5807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '手机档位': '6 GB iPhone', '从这里开始': 'PocketPal AI或Locally AI', '模型大小': '1-2B（约1.1 GB）', '备注': '最小的模型' },
           { '手机档位': '8 GB iPhone', '从这里开始': 'PocketPal AI、Private LLM、Gallery', '模型大小': '3-4B（2.5-3.7 GB）', '备注': '中档' },
           { '手机档位': '12 GB iPhone', '从这里开始': 'Noema或Locally AI', '模型大小': '4B，或7-8B（较慢）', '备注': '可容纳更长的上下文' },
-          { '手机档位': '支持Apple Intelligence的手机', '从这里开始': 'Compass或Locally AI', '模型大小': 'Apple模型，无需下载', '备注': '有语言限制' },
+          { '手机档位': '支持Apple Intelligence的手机', '从这里开始': 'Locally AI', '模型大小': 'Apple模型，无需下载', '备注': '有语言限制' },
           { '手机档位': '任何手机，听写', '从这里开始': 'Whisper Notes或Aiko', '模型大小': 'Whisper级，小型', '备注': '一次性付费' },
           { '手机档位': '任何手机，文档', '从这里开始': 'Private Mind或MemoryAI', '模型大小': '小型聊天模型加索引', '备注': '留意文件限制' },
         ],
@@ -5874,7 +5866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'one-sentence',
             text:
-              'Apple Intelligence在iPhone 15 Pro及更新机型上运行Apple自己的设备端模型，Foundation Models框架让Locally AI、Compass和Pajdo等第三方应用无需自带模型就能使用它。',
+              'Apple Intelligence在iPhone 15 Pro及更新机型上运行Apple自己的设备端模型，Foundation Models框架让Locally AI和Pajdo等第三方应用无需自带模型就能使用它。',
           },
           {
             type: 'plain-terms',
@@ -5889,7 +5881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**框架提供什么（Apple，iOS 27指南）：** 可访问Apple Foundation Models，并通过Language Model协议访问Claude和Gemini等云端模型或任何符合该协议的提供方；可同时传入图像和文字的多模态提示；模型可在设备上调用的Vision工具，如OCR和条码识别；以及用于在同一会话中切换模型、工具和指令的Dynamic Profiles。',
           '**iOS 26基线（本次更新未重新核实）：** 该框架最早随iOS 26发布。在围绕它做设计之前，请查阅Apple当前的文档，了解上下文限制和支持的功能。',
           '**Private Cloud Compute：** Apple Intelligence可以把较大的请求交给Private Cloud Compute处理，它运行在Apple的服务器上，要求最高的任务则运行在Google Cloud的NVIDIA GPU上。Apple表示数据不会被存储，仅用于你的请求。这不是设备端处理，因此请把“Apple Intelligence”和“离线”视为两种不同的说法。',
-          '**本指南中使用Apple模型的应用：** [Locally AI](/zh/power-local-llm/locally-ai-review)（聊天前端）、[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)（聊天和截图OCR）、[Pajdo](/zh/power-local-llm/pajdo-review)（Apple健康问题）、[LocalMindAI](/zh/power-local-llm/localmindai-review)（Apple的模型或下载的模型）、[Noema](/zh/power-local-llm/noema-review)和[Reins](/zh/power-local-llm/reins-review)（Apple Foundation Models作为其中一个后端）、[Hillnote](/zh/power-local-llm/hillnote-review)（笔记），以及[AI on Device](/zh/power-local-llm/ai-on-device-review)——它自带一个3B模型，但要求设备兼容Apple Intelligence。',
+          '**本指南中使用Apple模型的应用：** [Locally AI](/zh/power-local-llm/locally-ai-review)（聊天前端）、[Pajdo](/zh/power-local-llm/pajdo-review)（Apple健康问题）、[LocalMindAI](/zh/power-local-llm/localmindai-review)（Apple的模型或下载的模型）、[Noema](/zh/power-local-llm/noema-review)和[Reins](/zh/power-local-llm/reins-review)（Apple Foundation Models作为其中一个后端）、[Hillnote](/zh/power-local-llm/hillnote-review)（笔记），以及[AI on Device](/zh/power-local-llm/ai-on-device-review)——它自带一个3B模型，但要求设备兼容Apple Intelligence。截至2026年12月19日，App Store中已找不到Compass。',
         ],
         callouts: [
           {
@@ -5978,7 +5970,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**这些应用满足的是更窄的需求：一次性付费的聊天、仅使用Apple模型的聊天、人设、开源隐私项目，以及混合设备端与云端的混合型应用。** 请特别留意混合型应用的警告，因为只有停留在其设备端模式时，混合型应用才算本地运行。',
         items: [
           '[Polyaura Cloak（原 Cloak: Local AI）](/zh/power-local-llm/cloak-local-ai-review)：一次性付费（美国商店$19.99），下载一个推荐模型，在iPhone上增加语音备忘录，以及由照片、位置和语音备忘录生成的每周回顾。局限：没有模型选择器，且模型名称未公布。',
-          '[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)：免费，在设备上用Apple Intelligence作答，并用设备端OCR读取截图；需要iOS或iPadOS 26。局限：网页搜索为可选项，开启后会把你的查询发送给DuckDuckGo或Brave。',
           '[AI on Device](/zh/power-local-llm/ai-on-device-review)：一次性付费$4.99，一个量化到2比特的3B模型，需要iOS 26和兼容Apple Intelligence的设备。局限：自2025年10月13日起没有更新，因此应视为久未更新。',
           '[Haplo AI](/zh/power-local-llm/haplo-ai-review)：下载Qwen和Phi等开放模型，用于聊天、图像输入和图像生成，无需账户。局限：付费应用；我们的评测依据公开资料。',
           '[Oscilla](/zh/power-local-llm/oscilla-review)：免费，40多个开放模型，实时语音、内置记忆、网页搜索以及文件和图像分析；带Apple的“未收集数据”标签。局限：需要iOS 26或更新版本，闭源，自2026年5月21日起没有更新。',
@@ -6028,7 +6019,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**好几款iPhone应用允许在提问时附带一张图片并在设备上作答，但小型视觉模型比云端模型更容易出错。** 有两条路线：下载视觉语言模型（由模型自己读图），以及系统OCR加文本模型（手机先提取文字，再由模型作答）。Apple的iOS 27开发者指南称，Foundation Models框架现在可以接受图文输入，并允许模型在设备上调用OCR和条码识别等Vision工具。',
         items: [
           '[Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review)：用Gemma 4模型实现Ask Image和Audio Scribe。局限：仅支持LiteRT-LM模型；Google给出的是厂商的内存数据，而不是PromptQuorum的测量结果。',
-          '[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)：用设备端OCR读取附加的截图，并用Apple Intelligence作答。局限：OCR读取的是文字，不会描述场景；需要iOS或iPadOS 26。',
           '[Oscilla](/zh/power-local-llm/oscilla-review)：据其页面介绍，用MiniCPM-V等支持视觉的模型进行文件和图像分析。局限：需要iOS 26或更新版本，自2026年5月21日起没有更新。',
           '[Haplo AI](/zh/power-local-llm/haplo-ai-review)：在一个应用里同时提供图像输入和图像生成。局限：我们的评测依据公开资料，因此模型质量未经测量。',
           '[Ensu](/zh/power-local-llm/ensu-review)：用下载的模型处理图像输入，免费且开源。局限：版本为0.x；开发者表示它还不能与大型云端工具相提并论。',
@@ -6262,7 +6252,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**“零遥测”可能的含义：** 应用中没有分析SDK。它并不涵盖模型下载（托管方能看到你的请求）、App Store、可选的网页搜索、你连接的远程服务器，或包含应用数据的备份。',
           '**我们评测中的标签：** [Oscilla](/zh/power-local-llm/oscilla-review)带有Apple的“未收集数据”标签；[Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review)的标签显示会收集一些设备诊断信息；[MemoryAI](/zh/power-local-llm/memoryai-review)和[Llamatik](/zh/power-local-llm/llamatik-review)据其政策会发送使用事件或分析数据以及崩溃报告，但不含聊天内容。',
-          '**会破坏“离线”的可选功能：** [Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)中的网页搜索（DuckDuckGo或Brave）、[Private Mind](/zh/power-local-llm/private-mind-review)中的Web开关、[Secret AI](/zh/power-local-llm/secret-ai-review)中的MCP工具，以及[Liquid Apollo](/zh/power-local-llm/liquid-apollo-review)中的OpenRouter模式。',
+          '**会破坏“离线”的可选功能：** [Private Mind](/zh/power-local-llm/private-mind-review)中的Web开关、[Secret AI](/zh/power-local-llm/secret-ai-review)中的MCP工具，以及[Liquid Apollo](/zh/power-local-llm/liquid-apollo-review)中的OpenRouter模式。',
           '**默认使用云端：** 据其评测，[Kai 9000](/zh/power-local-llm/kai-9000-review)默认把消息发送到云服务，只有下载设备端模型后才在本地运行；[Swerve](/zh/power-local-llm/swerve-ai-review)被记录为在线服务，[HiWaifu](/zh/power-local-llm/hiwaifu-review)（仅Android版，无iPhone版页面）似乎也是（其页面没有说明模型在哪里运行）；[AquaVoice](/zh/power-local-llm/aquavoice-review)是云端听写。',
           '**政策与版本脱节：** 据其隐私政策，[LM Mini](/zh/power-local-llm/lm-mini-review)有一个日期为2025年8月的版本，只描述了它与LM Studio的连接；[Secret AI](/zh/power-local-llm/secret-ai-review)的政策最后更新于2025年5月，早于它新增工具的时间。请把日期与应用版本对照。',
           '**自己检查，分三步：** （1）在Wi-Fi下下载模型，然后开启飞行模式并测试应用。（2）正常使用手机一周，然后打开设置 > 隐私与安全性 > App隐私报告，Apple表示它会显示应用如何使用权限及其网络活动。（3）阅读隐私标签和政策，查看是否有分析功能；如果想审查代码，请优先选择开源应用。',
@@ -6336,7 +6326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '如果你有': '8 GB iPhone（16、17）', '并且想要': '免费离线聊天', '从这里开始': 'PocketPal AI或Locally AI' },
           { '如果你有': '8 GB iPhone', '并且想要': 'Siri和Shortcuts', '从这里开始': 'Private LLM或Locally AI' },
           { '如果你有': '12 GB iPhone（17 Pro）', '并且想要': '手机上最大的模型', '从这里开始': 'Noema或带Gemma 4的Gallery' },
-          { '如果你有': '支持Apple Intelligence的手机', '并且想要': '无需下载模型', '从这里开始': 'Compass或Locally AI（Apple模型）' },
+          { '如果你有': '支持Apple Intelligence的手机', '并且想要': '无需下载模型', '从这里开始': 'Locally AI（Apple模型）' },
           { '如果你有': '任何iPhone', '并且想要': '会议转录', '从这里开始': 'Whisper Notes或Lyonesse' },
           { '如果你有': '任何iPhone', '并且想要': '与少量PDF对话', '从这里开始': 'Private Mind或MemoryAI' },
           { '如果你有': '任何iPhone', '并且想要': '翻译', '从这里开始': 'On-Device AI Translator' },
@@ -6484,7 +6474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'IA local en iPhone en 2026: qué es posible, qué no y las apps de iPhone que cubrimos',
     seoTitle: 'IA local en iPhone 2026: qué funciona y qué no funciona',
     intro:
-      'Un iPhone reciente puede ejecutar un modelo de lenguaje útil sin conexión una vez descargado el modelo, pero solo modelos pequeños: de 1 a 4 mil millones de parámetros con 6-8 GB de RAM. Esta guía recoge qué puede hacer la IA local en iPhone, qué es posible solo en parte y qué no es posible, explica Apple Intelligence, el framework Foundation Models y las reglas de la App Store, y enlaza las apps de iPhone que cubrimos en el directorio de PromptQuorum con la tarea para la que sirven. Los datos de las apps proceden de las reseñas de PromptQuorum, basadas en fuentes públicas salvo que una reseña indique que se probó en la práctica; esta guía no volvió a probar ninguna app.',
+      '**No puede ejecutar modelos de 30B o más, sustituir a Siri ni ejecutar agentes en segundo plano.** Apple Intelligence añade un modelo integrado en el iPhone 15 Pro y posteriores, y en el iPhone no hay un servidor Ollama ni Docker. Un iPhone reciente puede ejecutar un modelo de lenguaje útil sin conexión una vez descargado el modelo, pero solo modelos pequeños: de 1 a 4 mil millones de parámetros con 6-8 GB de RAM. Esta guía recoge qué puede hacer la IA local en iPhone, qué es posible solo en parte y qué no es posible, explica Apple Intelligence, el framework Foundation Models y las reglas de la App Store, y enlaza las apps de iPhone que cubrimos en el directorio de PromptQuorum con la tarea para la que sirven. Los datos de las apps proceden de las reseñas de PromptQuorum, basadas en fuentes públicas salvo que una reseña indique que se probó en la práctica; esta guía no volvió a probar ninguna app.',
     metaDescription:
       'Qué puede y qué no puede hacer la IA local en iPhone en 2026: límites de chip y RAM, Apple Intelligence, reglas de la App Store y apps según el uso.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-es.webp',
@@ -6522,7 +6512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'what can local ai do on iphone',
     ],
     leadAnswerBlock:
-      '**Un iPhone reciente puede ejecutar un modelo de lenguaje pequeño (de 1 a 4 mil millones de parámetros con 6-8 GB de RAM) sin conexión tras una única descarga, y cubre chat, resúmenes, traducción, dictado, preguntas sobre documentos y tareas de imagen pequeñas; no puede ejecutar modelos de 30B o más, sustituir a Siri ni ejecutar agentes en segundo plano.** Apple Intelligence añade un modelo integrado en el iPhone 15 Pro y posteriores, y en el iPhone no hay un servidor Ollama ni Docker.',
+      '**Un iPhone reciente puede ejecutar un modelo de lenguaje pequeño (de 1 a 4 mil millones de parámetros con 6-8 GB de RAM) sin conexión tras una única descarga, y cubre chat, resúmenes, traducción, dictado, preguntas sobre documentos y tareas de imagen pequeñas.**',
     quickAnswerTop: {
       es: {
         question: '¿Qué puede hacer la IA local en un iPhone?',
@@ -6690,6 +6680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Empieza poco a poco:** instala una app, descarga un modelo de 1-2 GB con Wi-Fi, activa el modo avión y haz una pregunta. Si funciona, has verificado toda la ruta sin conexión en menos de 15 minutos.',
           '**Un iPhone reciente puede ejecutar un modelo de lenguaje útil sin conexión una vez descargado el modelo.** El techo realista es un modelo de 1B-4B parámetros con 6-8 GB de RAM; los modelos de 7B-8B en formato de pocos bits solo caben en los iPhone de 12 GB y siguen siendo lentos. Espera buenos borradores, resúmenes, traducciones y respuestas a preguntas, y un razonamiento, un código y un conocimiento del mundo más débiles que los de los modelos en la nube de la clase de ChatGPT.',
           '**La RAM, no el nombre del chip, fija el tamaño del modelo.** Apple no publica la RAM de los iPhone; las cifras de esta guía son especificaciones ampliamente difundidas. Un iPhone de 4 GB está por debajo del mínimo práctico, 6 GB significa modelos de 1-2B, 8 GB significa 3-4B y 12 GB añade margen.',
           '**Apple Intelligence y el framework Foundation Models son una segunda vía, independiente.** El modelo propio de Apple ya está en el teléfono (iPhone 15 Pro y posteriores), no requiere descarga y pueden usarlo apps de terceros. Por sí solo no es una app de chat general, y se aplican límites de idioma y región.',
@@ -6697,7 +6688,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Gran parte de lo que quiere el propietario de un iPhone tiene una app reseñada en nuestro directorio:** chat, preguntas con la cámara, dictado y transcripción, chat con documentos, traducción, generación de imágenes, búsqueda de fotos, notas, preguntas de salud, roleplay, control del hogar inteligente y acceso remoto a un servidor doméstico. Esta guía enlaza la mayoría de las apps de iPhone de nuestro directorio con la capacidad para la que sirven.',
           '**Varias cosas no son posibles o solo lo son en parte:** modelos de 30B o más, razonamiento de calidad frontier, agentes siempre activos en segundo plano, sustituir a Siri por un modelo propio, el ajuste fino (fine-tuning) en el teléfono y una garantía de privacidad basada solo en una etiqueta de la App Store.',
           '**"Cero telemetría" hay que comprobarlo, no darlo por bueno.** Varias apps que dicen mantener el chat en el dispositivo siguen enviando informes de fallos, eventos de uso o solicitudes web opcionales; el capítulo de privacidad muestra cómo verificarlo con el modo avión y el Informe de privacidad de apps.',
-          '**Empieza poco a poco:** instala una app, descarga un modelo de 1-2 GB con Wi-Fi, activa el modo avión y haz una pregunta. Si funciona, has verificado toda la ruta sin conexión en menos de 15 minutos.',
         ],
       },
       startHere: {
@@ -6956,7 +6946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apps con Apple MLX:** [Locally AI](/es/power-local-llm/locally-ai-review), [fullmoon](/es/power-local-llm/fullmoon-review) y [MLXHub](/es/power-local-llm/mlxhub-review) usan el framework de arrays MLX de Apple, diseñado para la memoria unificada de Apple silicon.',
           '**Apps multiformato:** [Noema](/es/power-local-llm/noema-review) admite GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models en una sola app, por lo que su uso de hardware varía según el formato del modelo (declaración del desarrollador en la reseña).',
           '**Apps con modelos compilados:** [MLC Chat](/es/power-local-llm/mlc-chat-review) ejecuta modelos compilados con la cadena de herramientas de MLC LLM; [Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review) usa el runtime LiteRT-LM de Google.',
-          '**El modelo propio de Apple:** Apple Intelligence ejecuta el modelo de Apple mediante frameworks del sistema. Apps como [Compass - Local AI](/es/power-local-llm/compass-local-ai-review) y [Pajdo](/es/power-local-llm/pajdo-review) lo llaman en lugar de incluir un modelo propio.',
+          '**El modelo propio de Apple:** Apple Intelligence ejecuta el modelo de Apple mediante frameworks del sistema. Apps como [Pajdo](/es/power-local-llm/pajdo-review) lo llaman en lugar de incluir un modelo propio.',
           '**Consecuencia práctica:** dos apps que ejecutan el mismo tamaño de modelo en el mismo iPhone pueden diferir en velocidad, uso de memoria y calor. Ejecuta el mismo prompt en dos apps antes de borrar un modelo que ya hayas descargado.',
         ],
       },
@@ -6993,7 +6983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Nivel de teléfono': 'Teléfono con Apple Intelligence',
-            'Empieza con': 'Compass o Locally AI',
+            'Empieza con': 'Locally AI',
             'Tamaño de modelo': 'Modelo de Apple, sin descarga',
             'Nota': 'Se aplican límites de idioma',
           },
@@ -7065,7 +7055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'one-sentence',
             text:
-              'Apple Intelligence ejecuta el modelo propio de Apple en el dispositivo en el iPhone 15 Pro y posteriores, y el framework Foundation Models permite que apps de terceros como Locally AI, Compass y Pajdo lo usen sin incluir su propio modelo.',
+              'Apple Intelligence ejecuta el modelo propio de Apple en el dispositivo en el iPhone 15 Pro y posteriores, y el framework Foundation Models permite que apps de terceros como Locally AI y Pajdo lo usen sin incluir su propio modelo.',
           },
           {
             type: 'plain-terms',
@@ -7080,7 +7070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qué ofrece el framework (Apple, guía de iOS 27):** acceso a Apple Foundation Models y, mediante un protocolo Language Model, a modelos en la nube como Claude y Gemini o a cualquier proveedor que lo cumpla; prompts multimodales que pasan imágenes junto con texto; herramientas de Vision como OCR y lectura de códigos de barras que un modelo puede llamar en el dispositivo; y Dynamic Profiles para cambiar modelos, herramientas e instrucciones en una misma sesión.',
           '**Base de iOS 26 (no se volvió a verificar en esta actualización):** el framework se lanzó por primera vez con iOS 26. Consulta la documentación actual de Apple sobre el límite de contexto y las funciones admitidas antes de diseñar en torno a él.',
           '**Private Cloud Compute:** Apple Intelligence puede pasar las solicitudes más grandes a Private Cloud Compute, que funciona en los servidores de Apple y, para las tareas más exigentes, en GPU NVIDIA en Google Cloud. Apple dice que los datos nunca se almacenan y se usan solo para tu solicitud. Eso no es procesamiento en el dispositivo, así que trata "Apple Intelligence" y "sin conexión" como afirmaciones distintas.',
-          '**Apps de esta guía que usan el modelo de Apple:** [Locally AI](/es/power-local-llm/locally-ai-review) (interfaz de chat), [Compass - Local AI](/es/power-local-llm/compass-local-ai-review) (chat y OCR de capturas), [Pajdo](/es/power-local-llm/pajdo-review) (preguntas sobre Apple Health), [LocalMindAI](/es/power-local-llm/localmindai-review) (modelo de Apple o modelos descargados), [Noema](/es/power-local-llm/noema-review) y [Reins](/es/power-local-llm/reins-review) (Apple Foundation Models como un backend más), [Hillnote](/es/power-local-llm/hillnote-review) (notas) y [AI on Device](/es/power-local-llm/ai-on-device-review), que en cambio incluye su propio modelo de 3B pero requiere un dispositivo compatible con Apple Intelligence.',
+          '**Apps de esta guía que usan el modelo de Apple:** [Locally AI](/es/power-local-llm/locally-ai-review) (interfaz de chat), [Pajdo](/es/power-local-llm/pajdo-review) (preguntas sobre Apple Health), [LocalMindAI](/es/power-local-llm/localmindai-review) (modelo de Apple o modelos descargados), [Noema](/es/power-local-llm/noema-review) y [Reins](/es/power-local-llm/reins-review) (Apple Foundation Models como un backend más), [Hillnote](/es/power-local-llm/hillnote-review) (notas) y [AI on Device](/es/power-local-llm/ai-on-device-review), que en cambio incluye su propio modelo de 3B pero requiere un dispositivo compatible con Apple Intelligence. El 19 de diciembre de 2026 Compass ya no aparecía en el App Store.',
         ],
         callouts: [
           {
@@ -7201,7 +7191,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Estas apps cubren necesidades más concretas: chat de precio único, chat solo con el modelo de Apple, personajes, proyectos de privacidad de código abierto e híbridas que mezclan el dispositivo y la nube.** Fíjate sobre todo en los avisos de las híbridas, porque una app híbrida solo es local mientras te quedes en su modo en el dispositivo.',
         items: [
           '[Polyaura Cloak (antes Cloak: Local AI)](/es/power-local-llm/cloak-local-ai-review): de pago único ($19.99 en la tienda de EE. UU.), descarga un modelo recomendado, añade Notas de voz y un Recap semanal creado a partir de Fotos, Ubicación y Notas de voz en el iPhone. Límite: sin selector de modelo y el nombre del modelo no se publica.',
-          '[Compass - Local AI](/es/power-local-llm/compass-local-ai-review): gratuita, responde con Apple Intelligence en el dispositivo y lee capturas de pantalla con OCR en el dispositivo; requiere iOS o iPadOS 26. Límite: la búsqueda web es opcional y envía tu consulta a DuckDuckGo o Brave cuando se activa.',
           '[AI on Device](/es/power-local-llm/ai-on-device-review): $4.99 una sola vez, un modelo de 3B cuantizado a 2 bits, requiere iOS 26 y un dispositivo compatible con Apple Intelligence. Límite: sin actualización desde el 13 de octubre de 2025, así que considérala inactiva.',
           '[Haplo AI](/es/power-local-llm/haplo-ai-review): descarga modelos abiertos como Qwen y Phi para chat, entrada de imagen y generación de imágenes, sin cuenta. Límite: app de pago; nuestra reseña se basa en fuentes públicas.',
           '[Oscilla](/es/power-local-llm/oscilla-review): gratuita, más de 40 modelos abiertos, voz en tiempo real, memoria integrada, búsqueda web y análisis de archivos e imágenes; etiqueta "Data Not Collected" de Apple. Límite: iOS 26 o posterior, código cerrado y sin actualización desde el 21 de mayo de 2026.',
@@ -7251,7 +7240,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Varias apps de iPhone aceptan una imagen junto a tu pregunta y responden en el dispositivo, pero los modelos de visión pequeños se equivocan más que los de la nube.** Existen dos vías: un modelo de visión y lenguaje que descargas (el modelo lee la imagen por sí mismo) y el OCR del sistema más un modelo de texto (el teléfono extrae el texto y después el modelo responde). La guía para desarrolladores de iOS 27 de Apple dice que el framework Foundation Models ahora acepta imágenes con texto y permite que un modelo llame en el dispositivo a herramientas de Vision como OCR y lectura de códigos de barras.',
         items: [
           '[Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review): Ask Image y Audio Scribe con modelos Gemma 4. Límite: solo modelos LiteRT-LM; Google informa cifras de memoria del fabricante, no mediciones de PromptQuorum.',
-          '[Compass - Local AI](/es/power-local-llm/compass-local-ai-review): lee las capturas adjuntas con OCR en el dispositivo y responde con Apple Intelligence. Límite: el OCR lee texto, no describe una escena; requiere iOS o iPadOS 26.',
           '[Oscilla](/es/power-local-llm/oscilla-review): análisis de archivos e imágenes con modelos con visión como MiniCPM-V según su ficha. Límite: iOS 26 o posterior y sin actualización desde el 21 de mayo de 2026.',
           '[Haplo AI](/es/power-local-llm/haplo-ai-review): entrada de imagen y generación de imágenes en una sola app. Límite: nuestra reseña se basa en fuentes públicas, así que la calidad del modelo no está medida.',
           '[Ensu](/es/power-local-llm/ensu-review): entrada de imagen con modelos descargados, gratuita y de código abierto. Límite: versión 0.x; el desarrollador dice que aún no está al nivel de las grandes herramientas en la nube.',
@@ -7533,7 +7521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qué puede significar "cero telemetría":** que la app no incluye ningún SDK de analíticas. No cubre la descarga del modelo (el servidor ve tu solicitud), la App Store, la búsqueda web opcional, los servidores remotos a los que te conectes ni las copias de seguridad que incluyen datos de la app.',
           '**Etiquetas en nuestras reseñas:** [Oscilla](/es/power-local-llm/oscilla-review) lleva la etiqueta "Data Not Collected" de Apple; [Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review) muestra algunos diagnósticos del dispositivo en su etiqueta; [MemoryAI](/es/power-local-llm/memoryai-review) y [Llamatik](/es/power-local-llm/llamatik-review) envían eventos de uso o analíticas e informes de fallos sin contenido de chat, según sus políticas.',
-          '**Funciones opcionales que rompen el "sin conexión":** la búsqueda web en [Compass - Local AI](/es/power-local-llm/compass-local-ai-review) (DuckDuckGo o Brave), el interruptor Web en [Private Mind](/es/power-local-llm/private-mind-review), las herramientas MCP en [Secret AI](/es/power-local-llm/secret-ai-review) y el modo OpenRouter en [Liquid Apollo](/es/power-local-llm/liquid-apollo-review).',
+          '**Funciones opcionales que rompen el "sin conexión":** el interruptor Web en [Private Mind](/es/power-local-llm/private-mind-review), las herramientas MCP en [Secret AI](/es/power-local-llm/secret-ai-review) y el modo OpenRouter en [Liquid Apollo](/es/power-local-llm/liquid-apollo-review).',
           '**Nube por defecto:** [Kai 9000](/es/power-local-llm/kai-9000-review) envía los mensajes a un servicio en la nube por defecto, según su reseña, y solo se ejecuta en local después de descargar un modelo en el dispositivo; [Swerve](/es/power-local-llm/swerve-ai-review) está documentada como un servicio en línea, y [HiWaifu](/es/power-local-llm/hiwaifu-review) (solo Android; sin ficha para iPhone) parece serlo (su ficha no dice dónde se ejecuta el modelo); [AquaVoice](/es/power-local-llm/aquavoice-review) es dictado en la nube.',
           '**Desfase entre política y versión:** [LM Mini](/es/power-local-llm/lm-mini-review) tiene, según su política de privacidad, una versión fechada en agosto de 2025 que solo describe su conexión con LM Studio, y [Secret AI](/es/power-local-llm/secret-ai-review) tiene una política actualizada por última vez en mayo de 2025, antes de que añadiera herramientas. Compara la fecha con la versión de la app.',
           '**Compruébalo tú mismo, en tres pasos:** (1) Descarga el modelo con Wi-Fi, activa después el modo avión y prueba la app. (2) Usa el teléfono con normalidad durante una semana y abre después Ajustes > Privacidad y seguridad > Informe de privacidad de apps, que según Apple muestra cómo usan las apps los permisos y su actividad de red. (3) Lee la etiqueta de privacidad y la política para ver si hay analíticas, y prefiere una app de código abierto si quieres inspeccionar el código.',
@@ -7685,7 +7673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Si tienes': 'Teléfono con Apple Intelligence',
             'Y quieres': 'Sin descargar modelos',
-            'Empieza aquí': 'Compass o Locally AI (modelo de Apple)',
+            'Empieza aquí': 'Locally AI (modelo de Apple)',
           },
           {
             'Si tienes': 'Cualquier iPhone',
@@ -7866,7 +7854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'IA local no iPhone em 2026: o que é possível, o que não é e os apps de iPhone que cobrimos',
     seoTitle: 'IA local no iPhone 2026: o que funciona e o que não',
     intro:
-      'Um iPhone recente consegue executar um modelo de linguagem útil offline depois que o modelo é baixado, mas apenas modelos pequenos: cerca de 1-4 bilhões de parâmetros com 6-8 GB de RAM. Este guia mapeia o que a IA local no iPhone pode fazer, o que é possível só em parte e o que não é possível, explica o Apple Intelligence, o framework Foundation Models e as regras da App Store, e liga os apps de iPhone que cobrimos no diretório do PromptQuorum à tarefa em que cada um se encaixa. Os fatos sobre os apps vêm das análises do PromptQuorum, baseadas em fontes públicas, a menos que a análise diga que o app foi testado na prática; este guia não voltou a testar nenhum app.',
+      '**Ele não executa modelos de 30B+, não substitui a Siri e não roda agentes em segundo plano.** O Apple Intelligence adiciona um modelo embutido no iPhone 15 Pro e nos mais novos, e não existe servidor Ollama nem Docker no iPhone. Um iPhone recente consegue executar um modelo de linguagem útil offline depois que o modelo é baixado, mas apenas modelos pequenos: cerca de 1-4 bilhões de parâmetros com 6-8 GB de RAM. Este guia mapeia o que a IA local no iPhone pode fazer, o que é possível só em parte e o que não é possível, explica o Apple Intelligence, o framework Foundation Models e as regras da App Store, e liga os apps de iPhone que cobrimos no diretório do PromptQuorum à tarefa em que cada um se encaixa. Os fatos sobre os apps vêm das análises do PromptQuorum, baseadas em fontes públicas, a menos que a análise diga que o app foi testado na prática; este guia não voltou a testar nenhum app.',
     metaDescription:
       'O que a IA local no iPhone faz e não faz em 2026: limites de chip e RAM, Apple Intelligence, regras da App Store e os apps de iPhone por caso de uso.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-pt.webp',
@@ -7904,7 +7892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'o que a ia local faz no iphone',
     ],
     leadAnswerBlock:
-      '**Um iPhone recente consegue executar um modelo de linguagem pequeno (cerca de 1-4 bilhões de parâmetros com 6-8 GB de RAM) offline depois de um download único, cobrindo chat, resumos, tradução, ditado, perguntas sobre documentos e tarefas pequenas com imagens; ele não executa modelos de 30B+, não substitui a Siri e não roda agentes em segundo plano.** O Apple Intelligence adiciona um modelo embutido no iPhone 15 Pro e nos mais novos, e não existe servidor Ollama nem Docker no iPhone.',
+      '**Um iPhone recente consegue executar um modelo de linguagem pequeno (cerca de 1-4 bilhões de parâmetros com 6-8 GB de RAM) offline depois de um download único, cobrindo chat, resumos, tradução, ditado, perguntas sobre documentos e tarefas pequenas com imagens.**',
     quickAnswerTop: {
       pt: {
         question: 'O que a IA local pode fazer em um iPhone?',
@@ -8072,6 +8060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
+          '**Comece pequeno:** instale um app, baixe um modelo de 1-2 GB no Wi-Fi, ative o Modo Avião e faça uma pergunta. Se funcionar, você verificou todo o caminho offline em menos de 15 minutos.',
           '**Um iPhone recente consegue executar um modelo de linguagem útil sem conexão depois que o modelo é baixado.** O teto realista é um modelo de 1B-4B parâmetros com 6-8 GB de RAM; modelos de 7B-8B em forma de poucos bits só cabem nos iPhones de 12 GB e continuam lentos. Espere bons rascunhos, resumos, traduções e respostas a perguntas, e raciocínio, código e conhecimento de mundo mais fracos do que nos modelos de nuvem da classe do ChatGPT.',
           '**A RAM, e não o nome do chip, define o tamanho do modelo.** A Apple não divulga a RAM dos iPhones; os números deste guia são especificações amplamente relatadas. Um iPhone de 4 GB está abaixo do piso prático, 6 GB significam modelos de 1-2B, 8 GB significam 3-4B, 12 GB dão mais folga.',
           '**O Apple Intelligence e o framework Foundation Models são um segundo caminho, separado.** O modelo próprio da Apple no dispositivo já está no celular (iPhone 15 Pro e mais novos), não exige download e pode ser usado por apps de terceiros. Ele não é um app de chat geral por si só, e valem limites de idioma e de região.',
@@ -8079,7 +8068,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**A maior parte do que o dono de um iPhone quer tem um app analisado no nosso diretório:** chat, perguntas pela câmera, ditado e transcrição, chat com documentos, tradução, geração de imagens, busca de fotos, notas, perguntas sobre saúde, roleplay, controle da casa inteligente e acesso remoto a um servidor doméstico. Este guia liga a maioria dos apps de iPhone do nosso diretório à capacidade em que cada um se encaixa.',
           '**Várias coisas não são possíveis ou só são possíveis em parte:** modelos de 30B+, raciocínio de qualidade de ponta, agentes sempre ativos em segundo plano, substituir a Siri pelo seu próprio modelo, fazer fine-tuning no celular e uma garantia de privacidade apenas por um rótulo da App Store.',
           '**"Zero telemetria" precisa ser verificado, não aceito na confiança.** Vários apps que dizem manter o chat no dispositivo ainda enviam relatórios de falhas, eventos de uso ou requisições opcionais à web; o capítulo de privacidade mostra como verificar com o Modo Avião e o Relatório de Privacidade dos Apps.',
-          '**Comece pequeno:** instale um app, baixe um modelo de 1-2 GB no Wi-Fi, ative o Modo Avião e faça uma pergunta. Se funcionar, você verificou todo o caminho offline em menos de 15 minutos.',
         ],
       },
       startHere: {
@@ -8338,7 +8326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apps com Apple MLX:** [Locally AI](/pt/power-local-llm/locally-ai-review), [fullmoon](/pt/power-local-llm/fullmoon-review) e [MLXHub](/pt/power-local-llm/mlxhub-review) usam o framework de arrays MLX da Apple, feito para a memória unificada do Apple silicon.',
           '**Apps multiformato:** o [Noema](/pt/power-local-llm/noema-review) suporta GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models em um só app, e por isso o uso de hardware varia conforme o formato do modelo (declaração do desenvolvedor na análise).',
           '**Apps de modelos compilados:** o [MLC Chat](/pt/power-local-llm/mlc-chat-review) executa modelos compilados pela cadeia de ferramentas do MLC LLM; o [Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review) usa o runtime LiteRT-LM do Google.',
-          '**O modelo próprio da Apple:** o Apple Intelligence executa o modelo da Apple por meio dos frameworks do sistema. Apps como o [Compass - Local AI](/pt/power-local-llm/compass-local-ai-review) e o [Pajdo](/pt/power-local-llm/pajdo-review) o chamam em vez de trazer um modelo próprio.',
+          '**O modelo próprio da Apple:** o Apple Intelligence executa o modelo da Apple por meio dos frameworks do sistema. Apps como o [Pajdo](/pt/power-local-llm/pajdo-review) o chamam em vez de trazer um modelo próprio.',
           '**Consequência prática:** dois apps executando o mesmo tamanho de modelo no mesmo iPhone podem diferir em velocidade, uso de memória e calor. Rode o mesmo prompt em dois apps antes de apagar um modelo que você já baixou.',
         ],
       },
@@ -8375,7 +8363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Faixa do celular': 'Celular com Apple Intelligence',
-            'Comece com': 'Compass ou Locally AI',
+            'Comece com': 'Locally AI',
             'Tamanho do modelo': 'Modelo da Apple, sem download',
             'Observação': 'Valem limites de idioma',
           },
@@ -8447,7 +8435,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'one-sentence',
             text:
-              'O Apple Intelligence executa o modelo próprio da Apple no dispositivo no iPhone 15 Pro e nos mais novos, e o framework Foundation Models permite que apps de terceiros como Locally AI, Compass e Pajdo o usem sem trazer um modelo próprio.',
+              'O Apple Intelligence executa o modelo próprio da Apple no dispositivo no iPhone 15 Pro e nos mais novos, e o framework Foundation Models permite que apps de terceiros como Locally AI e Pajdo o usem sem trazer um modelo próprio.',
           },
           {
             type: 'plain-terms',
@@ -8462,7 +8450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O que o framework oferece (Apple, guia do iOS 27):** acesso ao Apple Foundation Models e, por meio de um protocolo Language Model, a modelos de nuvem como Claude e Gemini ou a qualquer provedor que o implemente; prompts multimodais que enviam imagens junto com texto; ferramentas Vision, como OCR e leitura de código de barras, que um modelo pode chamar no dispositivo; e Dynamic Profiles para trocar modelos, ferramentas e instruções em uma mesma sessão.',
           '**Base do iOS 26 (não reverificada nesta atualização):** o framework foi lançado com o iOS 26. Consulte a documentação atual da Apple sobre o limite de contexto e os recursos suportados antes de basear um projeto nele.',
           '**Private Cloud Compute:** o Apple Intelligence pode encaminhar pedidos maiores ao Private Cloud Compute, que roda nos servidores da Apple e, nas tarefas mais exigentes, em GPUs NVIDIA no Google Cloud. A Apple diz que os dados nunca são armazenados e são usados apenas para o seu pedido. Isso não é processamento no dispositivo, então trate "Apple Intelligence" e "offline" como afirmações diferentes.',
-          '**Apps deste guia que usam o modelo da Apple:** [Locally AI](/pt/power-local-llm/locally-ai-review) (interface de chat), [Compass - Local AI](/pt/power-local-llm/compass-local-ai-review) (chat e OCR de capturas de tela), [Pajdo](/pt/power-local-llm/pajdo-review) (perguntas sobre o Apple Saúde), [LocalMindAI](/pt/power-local-llm/localmindai-review) (modelo da Apple ou modelos baixados), [Noema](/pt/power-local-llm/noema-review) e [Reins](/pt/power-local-llm/reins-review) (Apple Foundation Models como um dos backends), [Hillnote](/pt/power-local-llm/hillnote-review) (notas) e [AI on Device](/pt/power-local-llm/ai-on-device-review), que em vez disso traz o seu próprio modelo de 3B, mas exige um dispositivo compatível com o Apple Intelligence.',
+          '**Apps deste guia que usam o modelo da Apple:** [Locally AI](/pt/power-local-llm/locally-ai-review) (interface de chat), [Pajdo](/pt/power-local-llm/pajdo-review) (perguntas sobre o Apple Saúde), [LocalMindAI](/pt/power-local-llm/localmindai-review) (modelo da Apple ou modelos baixados), [Noema](/pt/power-local-llm/noema-review) e [Reins](/pt/power-local-llm/reins-review) (Apple Foundation Models como um dos backends), [Hillnote](/pt/power-local-llm/hillnote-review) (notas) e [AI on Device](/pt/power-local-llm/ai-on-device-review), que em vez disso traz o seu próprio modelo de 3B, mas exige um dispositivo compatível com o Apple Intelligence. Em 19 de dezembro de 2026, o Compass já não aparecia na App Store.',
         ],
         callouts: [
           {
@@ -8583,7 +8571,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Estes apps atendem necessidades mais restritas: chat com preço único, chat só com o modelo da Apple, personas, projetos de privacidade de código aberto e híbridos que misturam dispositivo e nuvem.** Preste atenção especial aos avisos sobre híbridos, porque um app híbrido só é local enquanto você fica no modo no dispositivo.',
         items: [
           '[Polyaura Cloak (antes Cloak: Local AI)](/pt/power-local-llm/cloak-local-ai-review): pago uma vez (US$ 19,99 na loja dos EUA), baixa um modelo recomendado, adiciona Gravações de Voz e um Recap semanal feito a partir de Fotos, Localização e Gravações de Voz no iPhone. Limite: sem seletor de modelo e o nome do modelo não é publicado.',
-          '[Compass - Local AI](/pt/power-local-llm/compass-local-ai-review): gratuito, responde com o Apple Intelligence no dispositivo e lê capturas de tela com OCR no dispositivo; exige iOS ou iPadOS 26. Limite: a busca na web é opcional e, quando ativada, envia a sua consulta ao DuckDuckGo ou ao Brave.',
           '[AI on Device](/pt/power-local-llm/ai-on-device-review): US$ 4,99 uma vez, um modelo de 3B quantizado em 2 bits, exige iOS 26 e um dispositivo compatível com o Apple Intelligence. Limite: sem atualização desde 13 de outubro de 2025, então trate-o como parado.',
           '[Haplo AI](/pt/power-local-llm/haplo-ai-review): baixa modelos abertos como Qwen e Phi para chat, entrada de imagem e geração de imagens, sem conta. Limite: app pago; a nossa análise se baseia em fontes públicas.',
           '[Oscilla](/pt/power-local-llm/oscilla-review): gratuito, mais de 40 modelos abertos, voz em tempo real, memória embutida, busca na web e análise de arquivos e imagens; selo "Dados não coletados" da Apple. Limite: iOS 26 ou posterior, código fechado e sem atualização desde 21 de maio de 2026.',
@@ -8633,7 +8620,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Vários apps de iPhone aceitam uma imagem junto com a pergunta e respondem no dispositivo, mas modelos de visão pequenos erram mais do que os de nuvem.** Existem dois caminhos: um modelo de visão e linguagem que você baixa (o modelo lê a imagem por conta própria) e o OCR do sistema mais um modelo de texto (o celular extrai o texto e depois o modelo responde). O guia para desenvolvedores do iOS 27 da Apple diz que o framework Foundation Models agora aceita imagens junto com texto e deixa o modelo chamar ferramentas Vision, como OCR e leitura de código de barras, no dispositivo.',
         items: [
           '[Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review): Ask Image e Audio Scribe com modelos Gemma 4. Limite: apenas modelos LiteRT-LM; o Google informa números de memória do fabricante, não medições do PromptQuorum.',
-          '[Compass - Local AI](/pt/power-local-llm/compass-local-ai-review): lê capturas de tela anexadas com OCR no dispositivo e responde com o Apple Intelligence. Limite: o OCR lê texto, não descreve uma cena; exige iOS ou iPadOS 26.',
           '[Oscilla](/pt/power-local-llm/oscilla-review): análise de arquivos e imagens com modelos com visão, como o MiniCPM-V, segundo a ficha. Limite: iOS 26 ou posterior e sem atualização desde 21 de maio de 2026.',
           '[Haplo AI](/pt/power-local-llm/haplo-ai-review): entrada de imagem e geração de imagens em um só app. Limite: a nossa análise se baseia em fontes públicas, então a qualidade do modelo não foi medida.',
           '[Ensu](/pt/power-local-llm/ensu-review): entrada de imagem com modelos baixados, gratuito e de código aberto. Limite: versão 0.x; o desenvolvedor diz que ele ainda não está no mesmo nível das grandes ferramentas de nuvem.',
@@ -8915,7 +8901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**O que "zero telemetria" pode significar:** nenhum SDK de análise no app. Isso não cobre o download do modelo (o host vê o seu pedido), a App Store, a busca opcional na web, os servidores remotos que você conecta nem os backups que incluem dados do app.',
           '**Rótulos nas nossas análises:** o [Oscilla](/pt/power-local-llm/oscilla-review) tem o selo "Dados não coletados" da Apple; o [Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review) mostra alguns diagnósticos do dispositivo no rótulo; o [MemoryAI](/pt/power-local-llm/memoryai-review) e o [Llamatik](/pt/power-local-llm/llamatik-review) enviam eventos de uso ou dados analíticos e relatórios de falhas sem o conteúdo das conversas, segundo as suas políticas.',
-          '**Recursos opcionais que quebram o "offline":** a busca na web no [Compass - Local AI](/pt/power-local-llm/compass-local-ai-review) (DuckDuckGo ou Brave), a chave Web no [Private Mind](/pt/power-local-llm/private-mind-review), as ferramentas MCP no [Secret AI](/pt/power-local-llm/secret-ai-review) e o modo OpenRouter no [Liquid Apollo](/pt/power-local-llm/liquid-apollo-review).',
+          '**Recursos opcionais que quebram o "offline":** a chave Web no [Private Mind](/pt/power-local-llm/private-mind-review), as ferramentas MCP no [Secret AI](/pt/power-local-llm/secret-ai-review) e o modo OpenRouter no [Liquid Apollo](/pt/power-local-llm/liquid-apollo-review).',
           '**Nuvem por padrão:** o [Kai 9000](/pt/power-local-llm/kai-9000-review) envia mensagens a um serviço na nuvem por padrão, segundo a análise, e só roda localmente depois que você baixa um modelo no dispositivo; o [Swerve](/pt/power-local-llm/swerve-ai-review) está documentado como um serviço online, e o [HiWaifu](/pt/power-local-llm/hiwaifu-review) (apenas Android; sem página para iPhone) parece ser um (a ficha não diz onde o modelo roda); o [AquaVoice](/pt/power-local-llm/aquavoice-review) é ditado na nuvem.',
           '**Deriva entre política e versão:** o [LM Mini](/pt/power-local-llm/lm-mini-review) tem, segundo a sua política de privacidade, uma versão datada de agosto de 2025 que descreve apenas a sua conexão com o LM Studio, e o [Secret AI](/pt/power-local-llm/secret-ai-review) tem uma política atualizada pela última vez em maio de 2025, antes de ele adicionar ferramentas. Compare a data com a versão do app.',
           '**Verifique você mesmo, em três passos:** (1) Baixe o modelo no Wi-Fi, depois ative o Modo Avião e teste o app. (2) Use o celular normalmente por uma semana e depois abra Ajustes > Privacidade e Segurança > Relatório de Privacidade dos Apps, que, segundo a Apple, mostra como os apps usam as permissões e a sua atividade de rede. (3) Leia o rótulo de privacidade e a política em busca de análises de uso e prefira um app de código aberto se quiser inspecionar o código.',
@@ -9067,7 +9053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Se você tem': 'Celular com Apple Intelligence',
             'E quer': 'Nenhum download de modelo',
-            'Comece por': 'Compass ou Locally AI (modelo da Apple)',
+            'Comece por': 'Locally AI (modelo da Apple)',
           },
           {
             'Se você tem': 'Qualquer iPhone',
@@ -9248,7 +9234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'الذكاء الاصطناعي المحلي على iPhone في 2026: ما الممكن وما غير الممكن وتطبيقات iPhone التي نغطيها',
     seoTitle: 'ذكاء اصطناعي محلي على iPhone 2026: ما يعمل وما لا يعمل',
     intro:
-      'يستطيع هاتف iPhone حديث تشغيل نموذج لغوي مفيد دون اتصال بالإنترنت بعد تنزيل النموذج، لكن النماذج الصغيرة فقط: نحو 1-4 مليارات معامل على ذاكرة RAM بسعة 6-8 غيغابايت. يوضّح هذا الدليل ما يستطيع الذكاء الاصطناعي المحلي على iPhone فعله، وما هو ممكن جزئياً، وما هو غير ممكن إطلاقاً، ويشرح Apple Intelligence وإطار Foundation Models وقواعد App Store، ويربط تطبيقات iPhone التي نغطيها في دليل PromptQuorum بالمهمة التي تناسبها. تستند معلومات التطبيقات إلى مراجعات PromptQuorum المبنية على مصادر عامة ما لم تذكر المراجعة أنها اختُبرت عملياً؛ ولم يُعِد هذا الدليل اختبار أي تطبيق.',
+      'يضيف Apple Intelligence نموذجاً مدمجاً على iPhone 15 Pro وما بعده، ولا يوجد خادم Ollama أو Docker على iPhone. يستطيع هاتف iPhone حديث تشغيل نموذج لغوي مفيد دون اتصال بالإنترنت بعد تنزيل النموذج، لكن النماذج الصغيرة فقط: نحو 1-4 مليارات معامل على ذاكرة RAM بسعة 6-8 غيغابايت. يوضّح هذا الدليل ما يستطيع الذكاء الاصطناعي المحلي على iPhone فعله، وما هو ممكن جزئياً، وما هو غير ممكن إطلاقاً، ويشرح Apple Intelligence وإطار Foundation Models وقواعد App Store، ويربط تطبيقات iPhone التي نغطيها في دليل PromptQuorum بالمهمة التي تناسبها. تستند معلومات التطبيقات إلى مراجعات PromptQuorum المبنية على مصادر عامة ما لم تذكر المراجعة أنها اختُبرت عملياً؛ ولم يُعِد هذا الدليل اختبار أي تطبيق.',
     metaDescription:
       'ما يمكن للذكاء الاصطناعي المحلي على iPhone فعله وما لا يمكنه في 2026: حدود الشريحة وRAM وApple Intelligence وقواعد App Store وتطبيقات حسب الاستخدام.',
     heroImage: '/images/local-ai-on-iphone-guide-hero-ar.webp',
@@ -9286,7 +9272,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'ماذا يستطيع الذكاء الاصطناعي المحلي فعله على iPhone',
     ],
     leadAnswerBlock:
-      '**يستطيع هاتف iPhone حديث تشغيل نموذج لغوي صغير (نحو 1-4 مليارات معامل على ذاكرة RAM بسعة 6-8 غيغابايت) دون اتصال بعد تنزيل لمرة واحدة، ويغطي الدردشة والتلخيص والترجمة والإملاء والأسئلة عن المستندات ومهام الصور الصغيرة؛ ولا يستطيع تشغيل نماذج 30B فأكثر أو استبدال Siri أو تشغيل وكلاء في الخلفية.** يضيف Apple Intelligence نموذجاً مدمجاً على iPhone 15 Pro وما بعده، ولا يوجد خادم Ollama أو Docker على iPhone.',
+      '**يستطيع هاتف iPhone حديث تشغيل نموذج لغوي صغير (نحو 1-4 مليارات معامل على ذاكرة RAM بسعة 6-8 غيغابايت) دون اتصال بعد تنزيل لمرة واحدة، ويغطي الدردشة والتلخيص والترجمة والإملاء والأسئلة عن المستندات ومهام الصور الصغيرة؛ ولا يستطيع تشغيل نماذج 30B فأكثر أو استبدال Siri أو تشغيل وكلاء في الخلفية.**',
     quickAnswerTop: {
       ar: {
         question: 'ماذا يستطيع الذكاء الاصطناعي المحلي فعله على iPhone؟',
@@ -9720,7 +9706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تطبيقات Apple MLX:** يستخدم [Locally AI](/ar/power-local-llm/locally-ai-review) و[fullmoon](/ar/power-local-llm/fullmoon-review) و[MLXHub](/ar/power-local-llm/mlxhub-review) إطار المصفوفات MLX من Apple المبني للذاكرة الموحدة على شرائح Apple.',
           '**التطبيقات متعددة الصيغ:** يدعم [Noema](/ar/power-local-llm/noema-review) صيغ GGUF وMLX وExecuTorch وCore ML وApple Foundation Models في تطبيق واحد، ولهذا يختلف استخدامه للعتاد باختلاف صيغة النموذج (بيان من الجهة المطوّرة في المراجعة).',
           '**تطبيقات النماذج المُجمَّعة:** يشغّل [MLC Chat](/ar/power-local-llm/mlc-chat-review) نماذج مُجمَّعة بسلسلة أدوات MLC LLM؛ ويستخدم [Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review) بيئة تشغيل LiteRT-LM من Google.',
-          '**نموذج Apple الخاص:** يشغّل Apple Intelligence نموذج Apple عبر أطر النظام. تستدعيه تطبيقات مثل [Compass - Local AI](/ar/power-local-llm/compass-local-ai-review) و[Pajdo](/ar/power-local-llm/pajdo-review) بدلاً من تضمين نموذج خاص.',
+          '**نموذج Apple الخاص:** يشغّل Apple Intelligence نموذج Apple عبر أطر النظام. تستدعيه تطبيقات مثل [Pajdo](/ar/power-local-llm/pajdo-review) بدلاً من تضمين نموذج خاص.',
           '**النتيجة العملية:** قد يختلف تطبيقان يشغّلان نموذجاً بالحجم نفسه على iPhone نفسه في السرعة واستهلاك الذاكرة والحرارة. شغّل الأمر نفسه في تطبيقين قبل أن تحذف نموذجاً نزّلته سابقاً.',
         ],
       },
@@ -9757,7 +9743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'فئة الهاتف': 'هاتف يدعم Apple Intelligence',
-            'ابدأ بـ': 'Compass أو Locally AI',
+            'ابدأ بـ': 'Locally AI',
             'حجم النموذج': 'نموذج Apple، بلا تنزيل',
             'ملاحظة': 'تنطبق قيود اللغة',
           },
@@ -9829,7 +9815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'one-sentence',
             text:
-              'يشغّل Apple Intelligence نموذج Apple الخاص على الجهاز في iPhone 15 Pro وما بعده، ويتيح إطار Foundation Models لتطبيقات الجهات الخارجية مثل Locally AI وCompass وPajdo استخدامه دون تضمين نموذج خاص بها.',
+              'يشغّل Apple Intelligence نموذج Apple الخاص على الجهاز في iPhone 15 Pro وما بعده، ويتيح إطار Foundation Models لتطبيقات الجهات الخارجية مثل Locally AI وPajdo استخدامه دون تضمين نموذج خاص بها.',
           },
           {
             type: 'plain-terms',
@@ -9844,7 +9830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ما يقدّمه الإطار (Apple، دليل iOS 27):** الوصول إلى Apple Foundation Models، وعبر بروتوكول Language Model الوصول إلى نماذج سحابية مثل Claude وGemini أو أي مزوّد يتوافق معه؛ وطلبات متعددة الوسائط تمرّر الصور مع النص؛ وأدوات Vision مثل OCR وقراءة الباركود التي يستطيع النموذج استدعاءها على الجهاز؛ وDynamic Profiles لتبديل النماذج والأدوات والتعليمات داخل جلسة واحدة.',
           '**الأساس في iOS 26 (لم يُعَد التحقق منه في هذا التحديث):** صدر الإطار أول مرة مع iOS 26. راجع وثائق Apple الحالية لمعرفة حد السياق والميزات المدعومة قبل أن تبني تصميمك عليه.',
           '**Private Cloud Compute:** يمكن لـ Apple Intelligence تمرير الطلبات الأكبر إلى Private Cloud Compute، الذي يعمل على خوادم Apple، وعلى وحدات NVIDIA GPU في Google Cloud لأكثر المهام تطلباً. تقول Apple إن البيانات لا تُخزَّن أبداً وتُستخدم لطلبك فقط. وهذا ليس معالجة على الجهاز، لذا اعتبر "Apple Intelligence" و"دون اتصال" ادعاءين مختلفين.',
-          '**التطبيقات في هذا الدليل التي تستخدم نموذج Apple:** [Locally AI](/ar/power-local-llm/locally-ai-review) (واجهة دردشة)، [Compass - Local AI](/ar/power-local-llm/compass-local-ai-review) (دردشة وOCR للقطات الشاشة)، [Pajdo](/ar/power-local-llm/pajdo-review) (أسئلة Apple Health)، [LocalMindAI](/ar/power-local-llm/localmindai-review) (نموذج Apple أو نماذج منزَّلة)، [Noema](/ar/power-local-llm/noema-review) و[Reins](/ar/power-local-llm/reins-review) (Apple Foundation Models كواجهة خلفية واحدة)، [Hillnote](/ar/power-local-llm/hillnote-review) (الملاحظات)، و[AI on Device](/ar/power-local-llm/ai-on-device-review) الذي يضمّن بدلاً من ذلك نموذج 3B خاصاً به لكنه يتطلب جهازاً متوافقاً مع Apple Intelligence.',
+          '**التطبيقات في هذا الدليل التي تستخدم نموذج Apple:** [Locally AI](/ar/power-local-llm/locally-ai-review) (واجهة دردشة)، [Pajdo](/ar/power-local-llm/pajdo-review) (أسئلة Apple Health)، [LocalMindAI](/ar/power-local-llm/localmindai-review) (نموذج Apple أو نماذج منزَّلة)، [Noema](/ar/power-local-llm/noema-review) و[Reins](/ar/power-local-llm/reins-review) (Apple Foundation Models كواجهة خلفية واحدة)، [Hillnote](/ar/power-local-llm/hillnote-review) (الملاحظات)، و[AI on Device](/ar/power-local-llm/ai-on-device-review) الذي يضمّن بدلاً من ذلك نموذج 3B خاصاً به لكنه يتطلب جهازاً متوافقاً مع Apple Intelligence. في 19 ديسمبر 2026 لم يعد Compass موجودًا في App Store.',
         ],
         callouts: [
           {
@@ -9965,7 +9951,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تغطي هذه التطبيقات احتياجات أضيق: دردشة بسعر لمرة واحدة، ودردشة بنموذج Apple فقط، والشخصيات، ومشاريع الخصوصية مفتوحة المصدر، والتطبيقات الهجينة التي تمزج بين الجهاز والسحابة.** انتبه خصوصاً إلى تحذيرات التطبيقات الهجينة، فالتطبيق الهجين لا يكون محلياً إلا ما دمت في وضعه الذي يعمل على الجهاز.',
         items: [
           '[Polyaura Cloak (سابقًا Cloak: Local AI)](/ar/power-local-llm/cloak-local-ai-review): مدفوع مرة واحدة (19.99 دولاراً في المتجر الأمريكي)، ينزّل نموذجاً واحداً موصى به، ويضيف Voice Memos وملخصاً أسبوعياً مبنياً على Photos وLocation وVoice Memos على iPhone. القيد: لا منتقي للنماذج واسم النموذج غير منشور.',
-          '[Compass - Local AI](/ar/power-local-llm/compass-local-ai-review): مجاني، يجيب عبر Apple Intelligence على الجهاز ويقرأ لقطات الشاشة بـ OCR على الجهاز؛ ويتطلب iOS أو iPadOS 26. القيد: البحث على الويب اختياري ويرسل استعلامك إلى DuckDuckGo أو Brave عند تفعيله.',
           '[AI on Device](/ar/power-local-llm/ai-on-device-review): 4.99 دولار مرة واحدة، نموذج 3B مكمَّم بدقة 2 بت، ويتطلب iOS 26 وجهازاً متوافقاً مع Apple Intelligence. القيد: لا تحديث منذ 13 أكتوبر 2025، لذا اعتبره هادئاً.',
           '[Haplo AI](/ar/power-local-llm/haplo-ai-review): ينزّل نماذج مفتوحة مثل Qwen وPhi للدردشة وإدخال الصور وتوليد الصور، بلا حساب. القيد: تطبيق مدفوع؛ ومراجعتنا تستند إلى مصادر عامة.',
           '[Oscilla](/ar/power-local-llm/oscilla-review): مجاني، أكثر من 40 نموذجاً مفتوحاً، وصوت فوري وذاكرة مدمجة وبحث على الويب وتحليل الملفات والصور؛ وملصق Apple "Data Not Collected". القيد: يتطلب iOS 26 أو أحدث، ومغلق المصدر، ولا تحديث منذ 21 مايو 2026.',
@@ -10015,7 +10000,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تقبل عدة تطبيقات iPhone صورة إلى جانب سؤالك وتجيب على الجهاز، لكن نماذج الرؤية الصغيرة ترتكب أخطاء أكثر من نظيراتها السحابية.** يوجد مساران: نموذج رؤية ولغة تنزّله (يقرأ النموذج الصورة بنفسه)، وOCR النظام مع نموذج نصي (يستخرج الهاتف النص ثم يجيب النموذج). يقول دليل المطوّرين لـ iOS 27 من Apple إن إطار Foundation Models صار يقبل الصور مع النص ويتيح للنموذج استدعاء أدوات Vision مثل OCR وقراءة الباركود على الجهاز.',
         items: [
           '[Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review): Ask Image وAudio Scribe مع نماذج Gemma 4. القيد: نماذج LiteRT-LM فقط؛ وتذكر Google أرقام ذاكرة من الجهة المصنّعة وليست قياسات PromptQuorum.',
-          '[Compass - Local AI](/ar/power-local-llm/compass-local-ai-review): يقرأ لقطات الشاشة المرفقة بـ OCR على الجهاز ويجيب عبر Apple Intelligence. القيد: يقرأ OCR النص ولا يصف المشهد؛ ويتطلب iOS أو iPadOS 26.',
           '[Oscilla](/ar/power-local-llm/oscilla-review): تحليل الملفات والصور بنماذج قادرة على الرؤية مثل MiniCPM-V بحسب قائمته. القيد: يتطلب iOS 26 أو أحدث ولا تحديث منذ 21 مايو 2026.',
           '[Haplo AI](/ar/power-local-llm/haplo-ai-review): إدخال الصور وتوليدها في تطبيق واحد. القيد: مراجعتنا تستند إلى مصادر عامة، لذا فجودة النموذج غير مقيسة.',
           '[Ensu](/ar/power-local-llm/ensu-review): إدخال الصور بنماذج منزَّلة، مجاني ومفتوح المصدر. القيد: الإصدار 0.x؛ وتقول الجهة المطوّرة إنه لم يبلغ بعد مستوى الأدوات السحابية الكبيرة.',
@@ -10297,7 +10281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**ما قد تعنيه عبارة "بلا قياس عن بُعد":** لا حزمة تحليلات في التطبيق. ولا تشمل تنزيل النموذج (يرى المضيف طلبك)، ولا App Store، ولا البحث على الويب الاختياري، ولا الخوادم البعيدة التي تتصل بها، ولا النسخ الاحتياطية التي تتضمن بيانات التطبيق.',
           '**الملصقات في مراجعاتنا:** يحمل [Oscilla](/ar/power-local-llm/oscilla-review) ملصق Apple "Data Not Collected"؛ ويُظهر [Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review) بعض تشخيصات الجهاز على ملصقه؛ ويرسل [MemoryAI](/ar/power-local-llm/memoryai-review) و[Llamatik](/ar/power-local-llm/llamatik-review) أحداث الاستخدام أو التحليلات وتقارير الأعطال دون محتوى الدردشة، بحسب سياسة كل منهما.',
-          '**الميزات الاختيارية التي تكسر وصف "دون اتصال":** البحث على الويب في [Compass - Local AI](/ar/power-local-llm/compass-local-ai-review) (DuckDuckGo أو Brave)، ومفتاح Web في [Private Mind](/ar/power-local-llm/private-mind-review)، وأدوات MCP في [Secret AI](/ar/power-local-llm/secret-ai-review)، ووضع OpenRouter في [Liquid Apollo](/ar/power-local-llm/liquid-apollo-review).',
+          '**الميزات الاختيارية التي تكسر وصف "دون اتصال":** مفتاح Web في [Private Mind](/ar/power-local-llm/private-mind-review)، وأدوات MCP في [Secret AI](/ar/power-local-llm/secret-ai-review)، ووضع OpenRouter في [Liquid Apollo](/ar/power-local-llm/liquid-apollo-review).',
           '**سحابي افتراضياً:** يرسل [Kai 9000](/ar/power-local-llm/kai-9000-review) الرسائل إلى خدمة سحابية افتراضياً، بحسب مراجعته، ولا يعمل محلياً إلا بعد تنزيل نموذج على الجهاز؛ و[Swerve](/ar/power-local-llm/swerve-ai-review) موثَّق بأنه خدمة عبر الإنترنت، ويبدو أن [HiWaifu](/ar/power-local-llm/hiwaifu-review) (لنظام Android فقط؛ لا صفحة له على iPhone) كذلك (لا تذكر قائمته أين يعمل النموذج)؛ و[AquaVoice](/ar/power-local-llm/aquavoice-review) إملاء سحابي.',
           '**انجراف السياسة والإصدار:** لدى [LM Mini](/ar/power-local-llm/lm-mini-review) بحسب سياسة خصوصيته نسخة مؤرخة في أغسطس 2025 تصف اتصاله بـ LM Studio فقط، ولدى [Secret AI](/ar/power-local-llm/secret-ai-review) سياسة حُدّثت آخر مرة في مايو 2025، قبل أن يضيف الأدوات. قارن التاريخ بإصدار التطبيق.',
           '**تحقق بنفسك في ثلاث خطوات:** (1) نزّل النموذج عبر Wi-Fi، ثم فعّل وضع الطيران واختبر التطبيق. (2) استخدم الهاتف بصورة طبيعية لمدة أسبوع، ثم افتح الإعدادات > الخصوصية والأمان > تقرير خصوصية التطبيقات (App Privacy Report)، الذي تقول Apple إنه يُظهر كيف تستخدم التطبيقات الأذونات ونشاطها على الشبكة. (3) اقرأ ملصق الخصوصية والسياسة بحثاً عن التحليلات، وفضّل تطبيقاً مفتوح المصدر إن أردت فحص الشيفرة.',
@@ -10449,7 +10433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'إن كان لديك': 'هاتف يدعم Apple Intelligence',
             'وتريد': 'بلا تنزيل نموذج',
-            'ابدأ هنا': 'Compass أو Locally AI (نموذج Apple)',
+            'ابدأ هنا': 'Locally AI (نموذج Apple)',
           },
           {
             'إن كان لديك': 'أي iPhone',
@@ -11102,7 +11086,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Apple MLX 앱:** [Locally AI](/ko/power-local-llm/locally-ai-review), [fullmoon](/ko/power-local-llm/fullmoon-review), [MLXHub](/ko/power-local-llm/mlxhub-review)는 Apple silicon의 통합 메모리를 위해 만들어진 Apple의 MLX 배열 프레임워크를 사용합니다.',
           '**멀티 포맷 앱:** [Noema](/ko/power-local-llm/noema-review)는 GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models를 한 앱에서 지원하므로 모델 포맷에 따라 하드웨어 사용 방식이 달라집니다(리뷰에 나온 제작사 설명).',
           '**컴파일된 모델 앱:** [MLC Chat](/ko/power-local-llm/mlc-chat-review)은 MLC LLM 툴체인으로 컴파일한 모델을 실행하고, [Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review)는 Google의 LiteRT-LM 런타임을 사용합니다.',
-          '**Apple의 자체 모델:** Apple Intelligence는 시스템 프레임워크를 통해 Apple의 모델을 실행합니다. [Compass - Local AI](/ko/power-local-llm/compass-local-ai-review)와 [Pajdo](/ko/power-local-llm/pajdo-review) 같은 앱은 모델을 직접 내장하는 대신 이를 호출합니다.',
+          '**Apple의 자체 모델:** Apple Intelligence는 시스템 프레임워크를 통해 Apple의 모델을 실행합니다. [Pajdo](/ko/power-local-llm/pajdo-review) 같은 앱은 모델을 직접 내장하는 대신 이를 호출합니다.',
           '**실용적인 결론:** 같은 iPhone에서 같은 크기의 모델을 실행하는 두 앱도 속도, 메모리 사용량, 발열이 다를 수 있습니다. 이미 내려받은 모델을 지우기 전에 같은 프롬프트를 두 앱에서 실행해 보십시오.',
         ],
       },
@@ -11139,7 +11123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '폰 등급': 'Apple Intelligence 지원 폰',
-            '시작할 앱': 'Compass 또는 Locally AI',
+            '시작할 앱': 'Locally AI',
             '모델 크기': 'Apple 모델, 다운로드 없음',
             '비고': '언어 제한 적용',
           },
@@ -11211,7 +11195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'one-sentence',
             text:
-              'Apple Intelligence는 iPhone 15 Pro 이상에서 Apple의 자체 온디바이스 모델을 실행하며, Foundation Models 프레임워크를 통해 Locally AI, Compass, Pajdo 같은 서드파티 앱이 자체 모델을 내장하지 않고도 이를 사용할 수 있습니다.',
+              'Apple Intelligence는 iPhone 15 Pro 이상에서 Apple의 자체 온디바이스 모델을 실행하며, Foundation Models 프레임워크를 통해 Locally AI, Pajdo 같은 서드파티 앱이 자체 모델을 내장하지 않고도 이를 사용할 수 있습니다.',
           },
           {
             type: 'plain-terms',
@@ -11226,7 +11210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**프레임워크가 제공하는 것(Apple, iOS 27 가이드):** Apple Foundation Models 접근, 그리고 Language Model 프로토콜을 통한 Claude, Gemini 같은 클라우드 모델이나 이 프로토콜을 따르는 모든 제공자 접근. 이미지를 텍스트와 함께 전달하는 멀티모달 프롬프트. 모델이 기기에서 호출할 수 있는 OCR, 바코드 읽기 같은 Vision 도구. 한 세션에서 모델, 도구, 지침을 바꿔 끼우는 Dynamic Profiles.',
           '**iOS 26 기준(이번 갱신에서 다시 확인하지 않음):** 이 프레임워크는 iOS 26에서 처음 출시되었습니다. 이를 바탕으로 설계하기 전에 컨텍스트 한도와 지원 기능은 Apple의 최신 문서에서 확인하십시오.',
           '**Private Cloud Compute:** Apple Intelligence는 더 큰 요청을 Private Cloud Compute로 넘길 수 있으며, 이는 Apple의 서버에서 실행되고 가장 까다로운 작업은 Google Cloud의 NVIDIA GPU에서 실행됩니다. Apple은 데이터가 저장되지 않고 요청 처리에만 사용된다고 밝힙니다. 이는 온디바이스 처리가 아니므로 "Apple Intelligence"와 "오프라인"은 서로 다른 주장으로 취급하십시오.',
-          '**이 가이드에서 Apple의 모델을 사용하는 앱:** [Locally AI](/ko/power-local-llm/locally-ai-review)(채팅 프런트엔드), [Compass - Local AI](/ko/power-local-llm/compass-local-ai-review)(채팅과 스크린샷 OCR), [Pajdo](/ko/power-local-llm/pajdo-review)(Apple 건강 질문), [LocalMindAI](/ko/power-local-llm/localmindai-review)(Apple의 모델 또는 내려받은 모델), [Noema](/ko/power-local-llm/noema-review)와 [Reins](/ko/power-local-llm/reins-review)(Apple Foundation Models를 백엔드 중 하나로 사용), [Hillnote](/ko/power-local-llm/hillnote-review)(노트), 그리고 자체 3B 모델을 내장하지만 Apple Intelligence 호환 기기를 요구하는 [AI on Device](/ko/power-local-llm/ai-on-device-review).',
+          '**이 가이드에서 Apple의 모델을 사용하는 앱:** [Locally AI](/ko/power-local-llm/locally-ai-review)(채팅 프런트엔드), [Pajdo](/ko/power-local-llm/pajdo-review)(Apple 건강 질문), [LocalMindAI](/ko/power-local-llm/localmindai-review)(Apple의 모델 또는 내려받은 모델), [Noema](/ko/power-local-llm/noema-review)와 [Reins](/ko/power-local-llm/reins-review)(Apple Foundation Models를 백엔드 중 하나로 사용), [Hillnote](/ko/power-local-llm/hillnote-review)(노트), 그리고 자체 3B 모델을 내장하지만 Apple Intelligence 호환 기기를 요구하는 [AI on Device](/ko/power-local-llm/ai-on-device-review). 2026년 12월 19일 현재 Compass는 App Store에서 찾을 수 없었습니다.',
         ],
         callouts: [
           {
@@ -11347,7 +11331,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**이 앱들은 더 좁은 필요를 채웁니다. 1회 결제 채팅, Apple 모델 전용 채팅, 페르소나, 오픈소스 프라이버시 프로젝트, 온디바이스와 클라우드를 섞은 하이브리드입니다.** 하이브리드 앱은 온디바이스 모드에 머무는 동안에만 로컬이므로 하이브리드 관련 경고를 특히 확인하십시오.',
         items: [
           '[Polyaura Cloak (구 Cloak: Local AI)](/ko/power-local-llm/cloak-local-ai-review): 한 번 결제(미국 스토어 $19.99), 추천 모델 하나를 내려받고, iPhone에서 음성 메모와 사진, 위치, 음성 메모로 만든 주간 요약을 추가합니다. 한계: 모델 선택기가 없고 모델 이름이 공개되어 있지 않습니다.',
-          '[Compass - Local AI](/ko/power-local-llm/compass-local-ai-review): 무료, 기기에서 Apple Intelligence로 답하고 온디바이스 OCR로 스크린샷을 읽으며, iOS 또는 iPadOS 26이 필요합니다. 한계: 웹 검색은 선택 사항이며, 켜면 질의를 DuckDuckGo 또는 Brave로 보냅니다.',
           '[AI on Device](/ko/power-local-llm/ai-on-device-review): 한 번 $4.99, 2비트로 양자화한 3B 모델, iOS 26과 Apple Intelligence 호환 기기가 필요합니다. 한계: 2025년 10월 13일 이후 업데이트가 없으므로 업데이트가 뜸한 앱으로 보십시오.',
           '[Haplo AI](/ko/power-local-llm/haplo-ai-review): Qwen, Phi 같은 오픈 모델을 내려받아 채팅, 이미지 입력, 이미지 생성을 하며 계정이 필요 없습니다. 한계: 유료 앱이며, 우리 리뷰는 공개 자료에 근거합니다.',
           '[Oscilla](/ko/power-local-llm/oscilla-review): 무료, 오픈 모델 40개 이상, 실시간 음성, 내장 메모리, 웹 검색, 파일·이미지 분석 기능이 있으며, Apple의 "Data Not Collected" 라벨이 붙어 있습니다. 한계: iOS 26 이상, 클로즈드 소스이며, 2026년 5월 21일 이후 업데이트가 없습니다.',
@@ -11397,7 +11380,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**여러 iPhone 앱이 질문과 함께 이미지를 받아 기기에서 답하지만, 소형 비전 모델은 클라우드 모델보다 실수가 많습니다.** 경로는 두 가지입니다. 내려받은 비전-언어 모델(모델이 사진을 직접 읽음)과 시스템 OCR에 텍스트 모델을 더하는 방식(폰이 텍스트를 추출하고 모델이 답함)입니다. Apple의 iOS 27 개발자 가이드는 Foundation Models 프레임워크가 이제 이미지를 텍스트와 함께 받으며 모델이 기기에서 OCR, 바코드 읽기 같은 Vision 도구를 호출할 수 있다고 설명합니다.',
         items: [
           '[Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review): Gemma 4 모델로 이미지 질문과 Audio Scribe. 한계: LiteRT-LM 모델만 지원하며, Google이 밝히는 메모리 수치는 제조사 수치이지 PromptQuorum의 측정값이 아닙니다.',
-          '[Compass - Local AI](/ko/power-local-llm/compass-local-ai-review): 첨부한 스크린샷을 온디바이스 OCR로 읽고 Apple Intelligence로 답합니다. 한계: OCR은 텍스트를 읽을 뿐 장면을 설명하지 않으며, iOS 또는 iPadOS 26이 필요합니다.',
           '[Oscilla](/ko/power-local-llm/oscilla-review): 목록 기준 MiniCPM-V 같은 비전 지원 모델로 파일·이미지 분석. 한계: iOS 26 이상이며 2026년 5월 21일 이후 업데이트가 없습니다.',
           '[Haplo AI](/ko/power-local-llm/haplo-ai-review): 한 앱에서 이미지 입력과 이미지 생성. 한계: 우리 리뷰는 공개 자료에 근거하므로 모델 품질은 측정되지 않았습니다.',
           '[Ensu](/ko/power-local-llm/ensu-review): 내려받은 모델로 이미지 입력, 무료 오픈소스. 한계: 버전 0.x이며 제작사는 아직 대형 클라우드 도구와 대등하지 않다고 밝힙니다.',
@@ -11679,7 +11661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**"텔레메트리 없음"이 뜻할 수 있는 것:** 앱에 분석 SDK가 없다는 것입니다. 모델 다운로드(호스트가 내 요청을 봄), App Store, 선택적 웹 검색, 내가 연결한 원격 서버, 앱 데이터가 포함된 백업은 포함하지 않습니다.',
           '**우리 리뷰의 라벨:** [Oscilla](/ko/power-local-llm/oscilla-review)에는 Apple의 "Data Not Collected" 라벨이 붙어 있고, [Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review)는 라벨에 일부 기기 진단 정보가 나오며, [MemoryAI](/ko/power-local-llm/memoryai-review)와 [Llamatik](/ko/power-local-llm/llamatik-review)은 각 방침에 따르면 채팅 내용 없이 사용 이벤트나 분석 정보와 충돌 보고서를 보냅니다.',
-          '**"오프라인"을 깨는 선택 기능:** [Compass - Local AI](/ko/power-local-llm/compass-local-ai-review)의 웹 검색(DuckDuckGo 또는 Brave), [Private Mind](/ko/power-local-llm/private-mind-review)의 Web 토글, [Secret AI](/ko/power-local-llm/secret-ai-review)의 MCP 도구, [Liquid Apollo](/ko/power-local-llm/liquid-apollo-review)의 OpenRouter 모드.',
+          '**"오프라인"을 깨는 선택 기능:** [Private Mind](/ko/power-local-llm/private-mind-review)의 Web 토글, [Secret AI](/ko/power-local-llm/secret-ai-review)의 MCP 도구, [Liquid Apollo](/ko/power-local-llm/liquid-apollo-review)의 OpenRouter 모드.',
           '**기본이 클라우드인 앱:** [Kai 9000](/ko/power-local-llm/kai-9000-review)은 리뷰에 따르면 기본적으로 메시지를 클라우드 서비스로 보내며 온디바이스 모델을 내려받은 뒤에만 로컬로 실행됩니다. [Swerve](/ko/power-local-llm/swerve-ai-review)는 온라인 서비스로 문서화되어 있고, [HiWaifu](/ko/power-local-llm/hiwaifu-review)(Android 전용, iPhone 페이지 없음)는 그런 서비스로 보이며(목록에는 모델이 어디서 실행되는지 나와 있지 않음), [AquaVoice](/ko/power-local-llm/aquavoice-review)는 클라우드 받아쓰기입니다.',
           '**방침과 버전의 어긋남:** [LM Mini](/ko/power-local-llm/lm-mini-review)에는 개인정보 처리방침에 따르면 LM Studio 연결만 설명하는 2025년 8월자 버전이 있고, [Secret AI](/ko/power-local-llm/secret-ai-review)의 방침은 도구를 추가하기 전인 2025년 5월에 마지막으로 갱신되었습니다. 방침 날짜를 앱 버전과 대조하십시오.',
           '**직접 확인하는 세 단계:** (1) Wi-Fi에서 모델을 내려받은 뒤 에어플레인 모드를 켜고 앱을 테스트합니다. (2) 일주일 동안 평소처럼 폰을 쓴 뒤 설정 > 개인정보 보호 및 보안 > 앱 개인정보 보호 리포트를 엽니다. Apple에 따르면 이 리포트는 앱이 권한을 어떻게 쓰고 네트워크 활동이 어떤지 보여 줍니다. (3) 개인정보 라벨과 방침에서 분석 항목을 읽고, 코드를 직접 살펴보고 싶다면 오픈소스 앱을 선호하십시오.',
@@ -11831,7 +11813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '가지고 있는 기기': 'Apple Intelligence 지원 폰',
             '원하는 것': '모델 다운로드 없이',
-            '여기서 시작': 'Compass 또는 Locally AI(Apple 모델)',
+            '여기서 시작': 'Locally AI(Apple 모델)',
           },
           {
             '가지고 있는 기기': '모든 iPhone',

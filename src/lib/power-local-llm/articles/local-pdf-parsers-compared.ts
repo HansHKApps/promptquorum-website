@@ -30,7 +30,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-pdf-parsers-compared-hero-en.webp',
     title: `Local PDF Parsers Compared (2026): Docling, Marker, MinerU, OpenDataLoader PDF and More`,
     seoTitle: `Local PDF Parsers Compared 2026: Formats, OCR, Licences`,
-    intro: `Tools that turn PDFs and office documents into text a language model can use are not all the same kind of product: some are parsing libraries, others are PDF editors or commercial SDKs. This guide compares ${PP_TOTAL} tools in one table, generated from the same data as each tool's PromptQuorum review: input and output formats, OCR, table extraction, bounding boxes, language bindings and MCP, as each project documents them. PromptQuorum has not tested or benchmarked any of them.`,
+    intro: `They are not all parsers: Stirling PDF is a PDF editor toolkit and Nutrient is a commercial PDF SDK. The guide compares documented capabilities in one generated table and does not rank quality, because PromptQuorum has not measured any of the tools. Tools that turn PDFs and office documents into text a language model can use are not all the same kind of product: some are parsing libraries, others are PDF editors or commercial SDKs. This guide compares ${PP_TOTAL} tools in one table, generated from the same data as each tool's PromptQuorum review: input and output formats, OCR, table extraction, bounding boxes, language bindings and MCP, as each project documents them. PromptQuorum has not tested or benchmarked any of them.`,
     metaDescription: `Compare ${PP_TOTAL} local PDF parsers side by side: Docling, Marker, MinerU, OpenDataLoader PDF and more. Formats, OCR, tables and licences from official docs.`,
     twitterDescription: `Local PDF parsers compared: input and output formats, OCR, table extraction, bounding boxes, MCP and licences, taken from each project's own documentation.`,
     audience: `Developers building RAG or LLM pipelines who need to turn PDFs and office documents into Markdown, JSON or text and want the documented differences laid out per tool instead of one blended feature list.`,
@@ -46,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**The ${PP_TOTAL} tools in the document parsing group of the PromptQuorum directory differ most in which files they read and which formats they write, in whether their documentation mentions OCR, table extraction, bounding boxes and MCP, and in how they are licensed.** They are not all parsers: Stirling PDF is a PDF editor toolkit and Nutrient is a commercial PDF SDK. The guide compares documented capabilities in one generated table and does not rank quality, because PromptQuorum has not measured any of the tools.`,
+    leadAnswerBlock: `**The ${PP_TOTAL} tools in the document parsing group of the PromptQuorum directory differ most in which files they read and which formats they write and in how they are licensed.**`,
     quickAnswerTop: {
       en: {
         question: `Which local PDF parser should I use?`,
@@ -255,7 +255,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-pdf-parsers-compared-hero-de.webp',
     title: `Lokale PDF-Parser im Vergleich (2026): Docling, Marker, MinerU, OpenDataLoader PDF und mehr`,
     seoTitle: `Lokale PDF-Parser Vergleich 2026: Formate, OCR, Lizenzen`,
-    intro: `Tools, die PDFs und Office-Dokumente in Text für ein Sprachmodell verwandeln, sind nicht alle dieselbe Art von Produkt: Manche sind Parsing-Bibliotheken, andere PDF-Editoren oder kommerzielle SDKs. Dieser Leitfaden vergleicht ${PP_TOTAL} Tools in einer Tabelle, die aus denselben Daten wie die jeweilige PromptQuorum-Rezension erzeugt wird: Ein- und Ausgabeformate, OCR, Tabellenextraktion, Bounding Boxes, Sprachanbindungen und MCP, wie das jeweilige Projekt sie dokumentiert. PromptQuorum hat keines davon getestet oder gemessen.`,
+    intro: `Nicht alle sind Parser: Stirling PDF ist ein PDF-Editor-Toolkit und Nutrient ein kommerzielles PDF-SDK. Der Leitfaden vergleicht dokumentierte Fähigkeiten in einer erzeugten Tabelle und bewertet keine Qualität, weil PromptQuorum keines der Tools gemessen hat. Tools, die PDFs und Office-Dokumente in Text für ein Sprachmodell verwandeln, sind nicht alle dieselbe Art von Produkt: Manche sind Parsing-Bibliotheken, andere PDF-Editoren oder kommerzielle SDKs. Dieser Leitfaden vergleicht ${PP_TOTAL} Tools in einer Tabelle, die aus denselben Daten wie die jeweilige PromptQuorum-Rezension erzeugt wird: Ein- und Ausgabeformate, OCR, Tabellenextraktion, Bounding Boxes, Sprachanbindungen und MCP, wie das jeweilige Projekt sie dokumentiert. PromptQuorum hat keines davon getestet oder gemessen.`,
     metaDescription: `${PP_TOTAL} lokale PDF-Parser und Tools im Vergleich: Docling, Marker, MinerU, OpenDataLoader PDF und mehr. Formate, OCR, Tabellen und Lizenzen laut Doku.`,
     twitterDescription: `Lokale PDF-Parser im Vergleich: Ein- und Ausgabeformate, OCR, Tabellenextraktion, Bounding Boxes, MCP und Lizenzen, aus der Dokumentation des jeweiligen Projekts.`,
     audience: `Entwickler, die RAG- oder LLM-Pipelines bauen, PDFs und Office-Dokumente in Markdown, JSON oder Text umwandeln müssen und die dokumentierten Unterschiede je Tool sehen möchten statt einer gemischten Funktionsliste.`,
@@ -271,7 +271,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Die ${PP_TOTAL} Tools der Gruppe Dokumentenanalyse im PromptQuorum-Verzeichnis unterscheiden sich vor allem darin, welche Dateien sie lesen und welche Formate sie schreiben, ob ihre Dokumentation OCR, Tabellenextraktion, Bounding Boxes und MCP erwähnt und wie sie lizenziert sind.** Nicht alle sind Parser: Stirling PDF ist ein PDF-Editor-Toolkit und Nutrient ein kommerzielles PDF-SDK. Der Leitfaden vergleicht dokumentierte Fähigkeiten in einer erzeugten Tabelle und bewertet keine Qualität, weil PromptQuorum keines der Tools gemessen hat.`,
+    leadAnswerBlock: `**Die ${PP_TOTAL} Tools zur Dokumentenanalyse bei PromptQuorum unterscheiden sich vor allem darin, welche Dateien sie lesen und welche Formate sie schreiben und wie sie lizenziert sind.**`,
     quickAnswerTop: {
       de: {
         question: `Welchen lokalen PDF-Parser sollte ich verwenden?`,
@@ -480,7 +480,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-pdf-parsers-compared-hero-fr.webp',
     title: `Analyseurs PDF locaux comparés (2026) : Docling, Marker, MinerU, OpenDataLoader PDF et plus`,
     seoTitle: `Analyseurs PDF locaux 2026 : formats, OCR, licences`,
-    intro: `Les outils qui transforment des PDF et des documents bureautiques en texte exploitable par un modèle de langage ne sont pas tous du même type : certains sont des bibliothèques d’analyse, d’autres des éditeurs PDF ou des SDK commerciaux. Ce guide compare ${PP_TOTAL} outils dans un seul tableau, généré à partir des mêmes données que l’avis PromptQuorum de chaque outil : formats d’entrée et de sortie, OCR, extraction de tableaux, boîtes englobantes, langages pris en charge et MCP, tels que chaque projet les documente. PromptQuorum n’a testé ni mesuré aucun d’entre eux.`,
+    intro: `Ce ne sont pas tous des analyseurs : Stirling PDF est une boîte à outils d’édition PDF et Nutrient un SDK PDF commercial. Le guide compare les capacités documentées dans un tableau généré et ne classe pas la qualité, car PromptQuorum n’a mesuré aucun de ces outils. Les outils qui transforment des PDF et des documents bureautiques en texte exploitable par un modèle de langage ne sont pas tous du même type : certains sont des bibliothèques d’analyse, d’autres des éditeurs PDF ou des SDK commerciaux. Ce guide compare ${PP_TOTAL} outils dans un seul tableau, généré à partir des mêmes données que l’avis PromptQuorum de chaque outil : formats d’entrée et de sortie, OCR, extraction de tableaux, boîtes englobantes, langages pris en charge et MCP, tels que chaque projet les documente. PromptQuorum n’a testé ni mesuré aucun d’entre eux.`,
     metaDescription: `${PP_TOTAL} analyseurs PDF locaux comparés : Docling, Marker, MinerU, OpenDataLoader PDF et plus. Formats, OCR, tableaux et licences d’après les docs officielles.`,
     twitterDescription: `Analyseurs PDF locaux comparés : formats d’entrée et de sortie, OCR, extraction de tableaux, boîtes englobantes, MCP et licences, d’après la documentation de chaque projet.`,
     audience: `Développeurs qui construisent des pipelines RAG ou LLM, doivent convertir des PDF et des documents bureautiques en Markdown, JSON ou texte, et veulent voir les différences documentées outil par outil plutôt qu’une liste de fonctions mélangée.`,
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Les ${PP_TOTAL} outils du groupe analyse de documents de l’annuaire PromptQuorum diffèrent surtout par les fichiers qu’ils lisent et les formats qu’ils écrivent, par la mention ou non de l’OCR, de l’extraction de tableaux, des boîtes englobantes et du MCP dans leur documentation, et par leur licence.** Ce ne sont pas tous des analyseurs : Stirling PDF est une boîte à outils d’édition PDF et Nutrient un SDK PDF commercial. Le guide compare les capacités documentées dans un tableau généré et ne classe pas la qualité, car PromptQuorum n’a mesuré aucun de ces outils.`,
+    leadAnswerBlock: `**Les ${PP_TOTAL} outils du groupe analyse de documents de l’annuaire PromptQuorum diffèrent surtout par les fichiers qu’ils lisent et les formats qu’ils écrivent et par leur licence.**`,
     quickAnswerTop: {
       fr: {
         question: `Quel analyseur PDF local choisir ?`,
@@ -705,7 +705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-pdf-parsers-compared-hero-ja.webp',
     title: `ローカルPDFパーサー比較（2026）：Docling・Marker・MinerU・OpenDataLoader PDFほか`,
     seoTitle: `ローカルPDFパーサー比較2026：形式・OCR・ライセンス`,
-    intro: `PDFやOffice文書を言語モデルが使えるテキストに変換するツールは、すべてが同じ種類の製品ではありません。解析ライブラリもあれば、PDFエディターや商用SDKもあります。このガイドは${PP_TOTAL}個のツールを1つの表で比較します。表は各ツールのPromptQuorumレビューと同じデータから生成され、入力・出力形式、OCR、表抽出、バウンディングボックス、言語バインディング、MCPを各プロジェクトのドキュメントどおりに示します。PromptQuorumはいずれのツールもテストや測定をしていません。`,
+    intro: `すべてがパーサーではありません。Stirling PDFはPDF編集ツールキット、Nutrientは商用PDF SDKです。このガイドは文書化された機能を生成された1つの表で比較し、PromptQuorumがどのツールも測定していないため品質の順位付けはしません。PDFやOffice文書を言語モデルが使えるテキストに変換するツールは、すべてが同じ種類の製品ではありません。解析ライブラリもあれば、PDFエディターや商用SDKもあります。このガイドは${PP_TOTAL}個のツールを1つの表で比較します。表は各ツールのPromptQuorumレビューと同じデータから生成され、入力・出力形式、OCR、表抽出、バウンディングボックス、言語バインディング、MCPを各プロジェクトのドキュメントどおりに示します。PromptQuorumはいずれのツールもテストや測定をしていません。`,
     metaDescription: `ローカルPDFパーサー${PP_TOTAL}種を比較：Docling、Marker、MinerU、OpenDataLoader PDFなど。形式・OCR・表・ライセンスを公式ドキュメントに基づいて整理。`,
     twitterDescription: `ローカルPDFパーサーを比較：入力・出力形式、OCR、表抽出、バウンディングボックス、MCP、ライセンスを各プロジェクトの公式ドキュメントから整理。`,
     audience: `RAGやLLMパイプラインを構築し、PDFやOffice文書をMarkdown・JSON・テキストに変換する必要があり、機能を混ぜた一覧ではなくツールごとの文書化された違いを知りたい開発者。`,
@@ -721,7 +721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**PromptQuorumディレクトリの文書解析グループにある${PP_TOTAL}個のツールは、読み込めるファイルと書き出せる形式、ドキュメントにOCR・表抽出・バウンディングボックス・MCPの記載があるか、そしてライセンスの点で最も大きく異なります。** すべてがパーサーではありません。Stirling PDFはPDF編集ツールキット、Nutrientは商用PDF SDKです。このガイドは文書化された機能を生成された1つの表で比較し、PromptQuorumがどのツールも測定していないため品質の順位付けはしません。`,
+    leadAnswerBlock: `**PromptQuorumディレクトリの文書解析グループにある${PP_TOTAL}個のツールは、読み込めるファイルと書き出せる形式、ドキュメントにOCR・表抽出・バウンディングボックス・MCPの記載があるか、そしてライセンスの点で最も大きく異なります。**`,
     quickAnswerTop: {
       ja: {
         question: `どのローカルPDFパーサーを使うべきですか？`,
@@ -1155,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-pdf-parsers-compared-hero-es.webp',
     title: `Analizadores de PDF locales comparados (2026): Docling, Marker, MinerU, OpenDataLoader PDF y más`,
     seoTitle: `Analizadores de PDF locales 2026: comparativa de OCR`,
-    intro: `Las herramientas que convierten PDF y documentos de oficina en texto que un modelo de lenguaje puede usar no son todas el mismo tipo de producto: algunas son bibliotecas de análisis, otras son editores de PDF o SDK comerciales. Esta guía compara ${PP_TOTAL} herramientas en una sola tabla, generada con los mismos datos que la reseña de PromptQuorum de cada una: formatos de entrada y salida, OCR, extracción de tablas, cajas delimitadoras, lenguajes compatibles y MCP, tal como cada proyecto los documenta. PromptQuorum no ha probado ni medido ninguna de ellas.`,
+    intro: `No todas son analizadores: Stirling PDF es un conjunto de herramientas de edición de PDF y Nutrient es un SDK de PDF comercial. La guía compara capacidades documentadas en una tabla generada y no clasifica la calidad, porque PromptQuorum no ha medido ninguna de las herramientas. Las herramientas que convierten PDF y documentos de oficina en texto que un modelo de lenguaje puede usar no son todas el mismo tipo de producto: algunas son bibliotecas de análisis, otras son editores de PDF o SDK comerciales. Esta guía compara ${PP_TOTAL} herramientas en una sola tabla, generada con los mismos datos que la reseña de PromptQuorum de cada una: formatos de entrada y salida, OCR, extracción de tablas, cajas delimitadoras, lenguajes compatibles y MCP, tal como cada proyecto los documenta. PromptQuorum no ha probado ni medido ninguna de ellas.`,
     metaDescription: `Compara ${PP_TOTAL} analizadores de PDF locales: Docling, Marker, MinerU, OpenDataLoader PDF y más. Formatos, OCR, tablas y licencias según su documentación.`,
     twitterDescription: `Analizadores de PDF locales comparados: formatos de entrada y salida, OCR, extracción de tablas, cajas delimitadoras, MCP y licencias, según la documentación de cada proyecto.`,
     audience: `Desarrolladores que construyen pipelines RAG o LLM, necesitan convertir PDF y documentos de oficina a Markdown, JSON o texto, y quieren ver las diferencias documentadas herramienta por herramienta en lugar de una lista de funciones mezclada.`,
@@ -1171,7 +1171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**Las ${PP_TOTAL} herramientas del grupo de análisis de documentos del directorio de PromptQuorum se diferencian sobre todo en los archivos que leen y los formatos que escriben, en si su documentación menciona OCR, extracción de tablas, cajas delimitadoras y MCP, y en cómo están licenciadas.** No todas son analizadores: Stirling PDF es un conjunto de herramientas de edición de PDF y Nutrient es un SDK de PDF comercial. La guía compara capacidades documentadas en una tabla generada y no clasifica la calidad, porque PromptQuorum no ha medido ninguna de las herramientas.`,
+    leadAnswerBlock: `**Las ${PP_TOTAL} herramientas del grupo de análisis de documentos del directorio de PromptQuorum se diferencian sobre todo en los archivos que leen y los formatos que escriben y en cómo están licenciadas.**`,
     quickAnswerTop: {
       es: {
         question: `¿Qué analizador de PDF local debería usar?`,
@@ -1380,7 +1380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-pdf-parsers-compared-hero-pt.webp',
     title: `Analisadores de PDF locais comparados (2026): Docling, Marker, MinerU, OpenDataLoader PDF e mais`,
     seoTitle: `Analisadores de PDF locais comparados 2026: formatos e OCR`,
-    intro: `As ferramentas que transformam PDFs e documentos de escritório em texto utilizável por um modelo de linguagem não são todas do mesmo tipo: algumas são bibliotecas de análise, outras são editores de PDF ou SDKs comerciais. Este guia compara ${PP_TOTAL} ferramentas em uma única tabela, gerada a partir dos mesmos dados da avaliação do PromptQuorum de cada uma: formatos de entrada e saída, OCR, extração de tabelas, caixas delimitadoras, linguagens compatíveis e MCP, como cada projeto os documenta. O PromptQuorum não testou nem mediu nenhuma delas.`,
+    intro: `Nem todas são analisadores: o Stirling PDF é um conjunto de ferramentas de edição de PDF e o Nutrient é um SDK de PDF comercial. O guia compara capacidades documentadas em uma tabela gerada e não classifica a qualidade, porque o PromptQuorum não mediu nenhuma das ferramentas. As ferramentas que transformam PDFs e documentos de escritório em texto utilizável por um modelo de linguagem não são todas do mesmo tipo: algumas são bibliotecas de análise, outras são editores de PDF ou SDKs comerciais. Este guia compara ${PP_TOTAL} ferramentas em uma única tabela, gerada a partir dos mesmos dados da avaliação do PromptQuorum de cada uma: formatos de entrada e saída, OCR, extração de tabelas, caixas delimitadoras, linguagens compatíveis e MCP, como cada projeto os documenta. O PromptQuorum não testou nem mediu nenhuma delas.`,
     metaDescription: `Compare ${PP_TOTAL} analisadores de PDF locais: Docling, Marker, MinerU, OpenDataLoader PDF e mais. Formatos, OCR, tabelas e licenças segundo a documentação.`,
     twitterDescription: `Analisadores de PDF locais comparados: formatos de entrada e saída, OCR, extração de tabelas, caixas delimitadoras, MCP e licenças, segundo a documentação de cada projeto.`,
     audience: `Desenvolvedores que constroem pipelines RAG ou LLM, precisam converter PDFs e documentos de escritório em Markdown, JSON ou texto e querem ver as diferenças documentadas ferramenta por ferramenta, em vez de uma lista de recursos misturada.`,
@@ -1396,7 +1396,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**As ${PP_TOTAL} ferramentas do grupo de análise de documentos do diretório do PromptQuorum diferem principalmente nos arquivos que leem e nos formatos que gravam, em se a documentação menciona OCR, extração de tabelas, caixas delimitadoras e MCP, e em como são licenciadas.** Nem todas são analisadores: o Stirling PDF é um conjunto de ferramentas de edição de PDF e o Nutrient é um SDK de PDF comercial. O guia compara capacidades documentadas em uma tabela gerada e não classifica a qualidade, porque o PromptQuorum não mediu nenhuma das ferramentas.`,
+    leadAnswerBlock: `**As ${PP_TOTAL} ferramentas do grupo de análise de documentos do diretório do PromptQuorum diferem principalmente nos arquivos que leem e nos formatos que gravam e em como são licenciadas.**`,
     quickAnswerTop: {
       pt: {
         question: `Qual analisador de PDF local devo usar?`,
@@ -1605,7 +1605,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-pdf-parsers-compared-hero-ar.webp',
     title: `مقارنة محلّلات PDF المحلية (2026): Docling وMarker وMinerU وOpenDataLoader PDF وغيرها`,
     seoTitle: `مقارنة محلّلات PDF المحلية 2026: الصيغ وOCR والتراخيص`,
-    intro: `الأدوات التي تحوّل ملفات PDF ومستندات المكتب إلى نص يستطيع نموذج لغوي استخدامه ليست كلها من نوع واحد: بعضها مكتبات تحليل، وبعضها محررات PDF أو حزم SDK تجارية. يقارن هذا الدليل ${PP_TOTAL} أدوات في جدول واحد يُنشأ من البيانات نفسها التي تستند إليها مراجعة PromptQuorum لكل أداة: صيغ الإدخال والإخراج وOCR واستخراج الجداول وصناديق الإحاطة ولغات البرمجة المدعومة وMCP، كما يوثّقها كل مشروع. لم يختبر PromptQuorum أيًّا منها ولم يقِس أداءها.`,
+    intro: `يقارن الدليل القدرات الموثّقة في جدول مُنشأ ولا يرتّب الجودة، لأن PromptQuorum لم يقِس أيًّا من هذه الأدوات. الأدوات التي تحوّل ملفات PDF ومستندات المكتب إلى نص يستطيع نموذج لغوي استخدامه ليست كلها من نوع واحد: بعضها مكتبات تحليل، وبعضها محررات PDF أو حزم SDK تجارية. يقارن هذا الدليل ${PP_TOTAL} أدوات في جدول واحد يُنشأ من البيانات نفسها التي تستند إليها مراجعة PromptQuorum لكل أداة: صيغ الإدخال والإخراج وOCR واستخراج الجداول وصناديق الإحاطة ولغات البرمجة المدعومة وMCP، كما يوثّقها كل مشروع. لم يختبر PromptQuorum أيًّا منها ولم يقِس أداءها.`,
     metaDescription: `قارن ${PP_TOTAL} من محلّلات PDF المحلية وأدواتها: Docling وMarker وMinerU وOpenDataLoader PDF وغيرها. الصيغ وOCR والجداول والتراخيص من الوثائق الرسمية.`,
     twitterDescription: `مقارنة محلّلات PDF المحلية: صيغ الإدخال والإخراج وOCR واستخراج الجداول وصناديق الإحاطة وMCP والتراخيص، من وثائق كل مشروع.`,
     audience: `المطوّرون الذين يبنون خطوط RAG أو LLM ويحتاجون إلى تحويل ملفات PDF ومستندات المكتب إلى Markdown أو JSON أو نص، ويريدون رؤية الفروق الموثّقة لكل أداة بدل قائمة ميزات مختلطة.`,
@@ -1621,7 +1621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     ],
     current_models_mentioned: [],
     current_hardware_mentioned: [],
-    leadAnswerBlock: `**تختلف الأدوات الـ ${PP_TOTAL} في مجموعة تحليل المستندات بدليل PromptQuorum أساسًا في الملفات التي تقرؤها والصيغ التي تكتبها، وفي ما إذا كانت وثائقها تذكر OCR واستخراج الجداول وصناديق الإحاطة وMCP، وفي طريقة ترخيصها.** وليست كلها محلّلات: Stirling PDF مجموعة أدوات لتحرير PDF، وNutrient حزمة SDK تجارية لـ PDF. يقارن الدليل القدرات الموثّقة في جدول مُنشأ ولا يرتّب الجودة، لأن PromptQuorum لم يقِس أيًّا من هذه الأدوات.`,
+    leadAnswerBlock: `**تختلف الأدوات الـ ${PP_TOTAL} في مجموعة تحليل المستندات بدليل PromptQuorum أساسًا في الملفات التي تقرؤها والصيغ التي تكتبها، وفي طريقة ترخيصها.** وليست كلها محلّلات: Stirling PDF مجموعة أدوات لتحرير PDF، وNutrient حزمة SDK تجارية لـ PDF.`,
     quickAnswerTop: {
       ar: {
         question: `أي محلّل PDF محلي أستخدم؟`,
@@ -1657,10 +1657,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: `بعض هذه الأدوات مكتبات تحوّل ملف PDF إلى Markdown أو JSON لخط معالجة ذكاء اصطناعي، وإحداها محرّر PDF ضمن أدواته OCR، وأخرى حزمة SDK تجارية لدمج ميزات PDF في التطبيقات. تبيّن المقارنة بحسب الميزات الموثّقة أيّها يناسب ملفاتك وحدود الترخيص لديك، لكنها لا تبيّن أيّها يحلّل بأفضل دقة.` },
         ],
         items: [
+          `لم يقِس PromptQuorum دقة التحليل أو سرعته أو جودة تخطيط الصفحة لأي من هذه الأدوات.`,
           `${PP_TOTAL} أدوات في جدول واحد: يرتبط اسم كل أداة بمراجعتها الخاصة في PromptQuorum.`,
           `يُنشأ الجدول من سجل كل أداة ويُتحقق منه مقابل README أو الموقع الرسمي لها؛ والشرطة تعني «غير مذكور في الوثائق» لا «لا».`,
           `تختلف التراخيص في نقاط مهمة قبل الاستخدام التجاري: ترخيص مخصص بعتبات استخدام، وترخيص شيفرة مع أوزان نماذج مقيّدة، ومنتجات بنمط النواة المفتوحة ومنتجات تجارية.`,
-          `لم يقِس PromptQuorum دقة التحليل أو سرعته أو جودة تخطيط الصفحة لأي من هذه الأدوات.`,
         ],
       },
       kinds: {
