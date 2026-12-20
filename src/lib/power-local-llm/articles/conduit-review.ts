@@ -1702,7 +1702,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "À lire aussi",
         "items": [
-          "[Test de Reins](/fr/power-local-llm/reins-review) — un client de chat pour votre propre serveur Ollama ou LM Studio, avec des modèles MLX sur l’appareil depuis la version 2.",
+          "[Test de l\'application Reins](/fr/power-local-llm/reins-review) — un client de chat pour votre propre serveur Ollama ou LM Studio, avec des modèles MLX sur l’appareil depuis la version 2.",
           "[Test de Phantasm](/fr/power-local-llm/phantasm-review) — un client de chat gratuit pour iPhone destiné à votre propre serveur Ollama, vLLM ou llama.cpp.",
           "[Test d’Enchanted](/fr/power-local-llm/enchanted-review) — un client Ollama gratuit sous licence Apache 2.0 pour iPhone et Mac.",
           "[Test de LibreChat](/fr/power-local-llm/librechat-review-2026) — un serveur de chat auto-hébergé auquel Conduit peut se connecter en bêta.",

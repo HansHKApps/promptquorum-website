@@ -1691,7 +1691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "related-reading",
         "title": "Lectures associées",
         "items": [
-          "[Test de Reins](/fr/power-local-llm/reins-review) — une appli de chat pour iPhone et iPad destinée à votre propre serveur Ollama ou LM Studio, qui peut aussi exécuter des modèles MLX.",
+          "[Test de l\'application Reins](/fr/power-local-llm/reins-review) — une appli de chat pour iPhone et iPad destinée à votre propre serveur Ollama ou LM Studio, qui peut aussi exécuter des modèles MLX.",
           "[Test d’Enchanted](/fr/power-local-llm/enchanted-review) — un client Ollama gratuit sous licence Apache 2.0 pour iPhone et Mac.",
           "[Test de LM Mini](/fr/power-local-llm/lm-mini-review) — une appli de chat pour iPhone et iPad avec des modèles sur l’appareil et une connexion à votre propre serveur.",
           "[Meilleures applis de LLM locaux pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama des applis iPhone auquel appartient ce test.",

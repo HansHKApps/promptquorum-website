@@ -525,7 +525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Phone tier': 'Apple Intelligence phone',
-            'Start with': 'Compass or Locally AI',
+            'Start with': 'Locally AI',
             'Model size': 'Apple model, no download',
             Note: 'Language limits apply',
           },
@@ -612,7 +612,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**What the framework offers (Apple, iOS 27 guide):** access to Apple Foundation Models and, through a Language Model protocol, cloud models such as Claude and Gemini or any provider that conforms to it; multimodal prompts that pass images with text; Vision tools such as OCR and barcode reading that a model can call on the device; and Dynamic Profiles for swapping models, tools and instructions in one session.',
           '**iOS 26 baseline (not re-verified in this refresh):** the framework first shipped with iOS 26. Look up Apple\'s current documentation for the context limit and supported features before you design around it.',
           '**Private Cloud Compute:** Apple Intelligence can hand bigger requests to Private Cloud Compute, which runs on Apple\'s servers and, for the most demanding tasks, on NVIDIA GPUs in Google Cloud. Apple says data is never stored and used only for your request. That is not on-device processing, so treat "Apple Intelligence" and "offline" as different claims.',
-          '**Apps in this guide that use Apple\'s model:** [Locally AI](/power-local-llm/locally-ai-review) (chat front end), [Compass - Local AI](/power-local-llm/compass-local-ai-review) (chat and screenshot OCR), [Pajdo](/power-local-llm/pajdo-review) (Apple Health questions), [LocalMindAI](/power-local-llm/localmindai-review) (Apple\'s model or downloaded models), [Noema](/power-local-llm/noema-review) and [Reins](/power-local-llm/reins-review) (Apple Foundation Models as one backend), [Hillnote](/power-local-llm/hillnote-review) (notes), and [AI on Device](/power-local-llm/ai-on-device-review), which instead ships its own 3B model but requires an Apple Intelligence-compatible device.',
+          '**Apps in this guide that use Apple\'s model:** [Locally AI](/power-local-llm/locally-ai-review) (chat front end), [Compass - Local AI](/power-local-llm/compass-local-ai-review) (chat and screenshot OCR), [Pajdo](/power-local-llm/pajdo-review) (Apple Health questions), [LocalMindAI](/power-local-llm/localmindai-review) (Apple\'s model or downloaded models), [Noema](/power-local-llm/noema-review) and [Reins](/power-local-llm/reins-review) (Apple Foundation Models as one backend), [Hillnote](/power-local-llm/hillnote-review) (notes), and [AI on Device](/power-local-llm/ai-on-device-review), which instead ships its own 3B model but requires an Apple Intelligence-compatible device. Compass was no longer found in the App Store on December 19, 2026.',
         ],
         callouts: [
           {
@@ -733,7 +733,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**These apps cover narrower needs: one-time-price chat, Apple-model-only chat, personas, open-source privacy projects and hybrids that mix on-device and cloud.** Check the hybrid warnings in particular, because a hybrid app is only local while you stay on its on-device mode.',
         items: [
           '[Polyaura Cloak (formerly Cloak: Local AI)](/power-local-llm/cloak-local-ai-review): paid once ($19.99 in the US store), downloads one recommended model, adds Voice Memos and a weekly Recap built from Photos, Location and Voice Memos on iPhone. Limit: no model picker and the model name is not published.',
-          '[Compass - Local AI](/power-local-llm/compass-local-ai-review): free, answers with Apple Intelligence on the device and reads screenshots with on-device OCR; needs iOS or iPadOS 26. Limit: web search is optional and sends your query to DuckDuckGo or Brave when switched on.',
           '[AI on Device](/power-local-llm/ai-on-device-review): $4.99 once, a 3B model quantized to 2 bits, requires iOS 26 and an Apple Intelligence-compatible device. Limit: no update since 13 October 2025, so treat it as quiet.',
           '[Haplo AI](/power-local-llm/haplo-ai-review): downloads open models such as Qwen and Phi for chat, image input and image generation, no account. Limit: paid app; our review rests on public sources.',
           '[Oscilla](/power-local-llm/oscilla-review): free, 40+ open models, real-time voice, built-in memory, web search and file and image analysis; Apple\'s "Data Not Collected" label. Limit: iOS 26 or later, closed source, and no update since 21 May 2026.',
@@ -783,7 +782,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Several iPhone apps accept an image next to your question and answer on the device, but small vision models make more mistakes than cloud ones.** Two routes exist: a vision-language model you download (the model reads the picture itself) and system OCR plus a text model (the phone extracts the text, then the model answers). Apple\'s iOS 27 developer guide says the Foundation Models framework now accepts images with text and lets a model call Vision tools such as OCR and barcode reading on the device.',
         items: [
           '[Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review): Ask Image and Audio Scribe with Gemma 4 models. Limit: LiteRT-LM models only; Google reports vendor memory figures, not PromptQuorum measurements.',
-          '[Compass - Local AI](/power-local-llm/compass-local-ai-review): reads attached screenshots with on-device OCR and answers with Apple Intelligence. Limit: OCR reads text, it does not describe a scene; needs iOS or iPadOS 26.',
           '[Oscilla](/power-local-llm/oscilla-review): file and image analysis with vision-capable models such as MiniCPM-V per its listing. Limit: iOS 26 or later and no update since 21 May 2026.',
           '[Haplo AI](/power-local-llm/haplo-ai-review): image input and image generation in one app. Limit: our review rests on public sources, so model quality is unmeasured.',
           '[Ensu](/power-local-llm/ensu-review): image input with downloaded models, free and open source. Limit: version 0.x; the maker says it is not yet on a par with large cloud tools.',
@@ -1217,7 +1215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'If you have': 'Apple Intelligence phone',
             'And want': 'No model download',
-            'Start here': 'Compass or Locally AI (Apple model)',
+            'Start here': 'Locally AI (Apple model)',
           },
           {
             'If you have': 'Any iPhone',
@@ -1907,7 +1905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Telefonstufe': 'Telefon mit Apple Intelligence',
-            'Einstieg mit': 'Compass oder Locally AI',
+            'Einstieg mit': 'Locally AI',
             'Modellgröße': 'Apple-Modell, kein Download',
             'Hinweis': 'Sprachgrenzen gelten',
           },
@@ -1994,7 +1992,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Was das Framework bietet (Apple, iOS-27-Leitfaden):** Zugriff auf Apple Foundation Models und, über ein Language-Model-Protokoll, auf Cloud-Modelle wie Claude und Gemini oder jeden Anbieter, der dem Protokoll entspricht; multimodale Prompts, die Bilder mit Text übergeben; Vision-Werkzeuge wie OCR und Barcode-Erkennung, die ein Modell auf dem Gerät aufrufen kann; und Dynamic Profiles zum Austausch von Modellen, Werkzeugen und Anweisungen innerhalb einer Sitzung.',
           '**iOS-26-Basis (in dieser Aktualisierung nicht erneut geprüft):** Das Framework erschien erstmals mit iOS 26. Schlagen Sie in Apples aktueller Dokumentation das Kontextlimit und die unterstützten Funktionen nach, bevor Sie darauf aufbauen.',
           '**Private Cloud Compute:** Apple Intelligence kann größere Anfragen an Private Cloud Compute weitergeben; das läuft auf Apples Servern und bei den anspruchsvollsten Aufgaben auf NVIDIA-GPUs in der Google Cloud. Apple gibt an, dass die Daten nie gespeichert und nur für Ihre Anfrage verwendet werden. Das ist keine Verarbeitung auf dem Gerät, behandeln Sie „Apple Intelligence“ und „offline“ daher als unterschiedliche Aussagen.',
-          '**Apps in diesem Leitfaden, die Apples Modell nutzen:** [Locally AI](/de/power-local-llm/locally-ai-review) (Chat-Oberfläche), [Compass - Local AI](/de/power-local-llm/compass-local-ai-review) (Chat und OCR für Screenshots), [Pajdo](/de/power-local-llm/pajdo-review) (Fragen zu Apple Health), [LocalMindAI](/de/power-local-llm/localmindai-review) (Apples Modell oder heruntergeladene Modelle), [Noema](/de/power-local-llm/noema-review) und [Reins](/de/power-local-llm/reins-review) (Apple Foundation Models als ein Backend), [Hillnote](/de/power-local-llm/hillnote-review) (Notizen) und [AI on Device](/de/power-local-llm/ai-on-device-review), das stattdessen ein eigenes 3B-Modell mitliefert, aber ein mit Apple Intelligence kompatibles Gerät voraussetzt.',
+          '**Apps in diesem Leitfaden, die Apples Modell nutzen:** [Locally AI](/de/power-local-llm/locally-ai-review) (Chat-Oberfläche), [Compass - Local AI](/de/power-local-llm/compass-local-ai-review) (Chat und OCR für Screenshots), [Pajdo](/de/power-local-llm/pajdo-review) (Fragen zu Apple Health), [LocalMindAI](/de/power-local-llm/localmindai-review) (Apples Modell oder heruntergeladene Modelle), [Noema](/de/power-local-llm/noema-review) und [Reins](/de/power-local-llm/reins-review) (Apple Foundation Models als ein Backend), [Hillnote](/de/power-local-llm/hillnote-review) (Notizen) und [AI on Device](/de/power-local-llm/ai-on-device-review), das stattdessen ein eigenes 3B-Modell mitliefert, aber ein mit Apple Intelligence kompatibles Gerät voraussetzt. Compass war am 19. Dezember 2026 nicht mehr im App Store zu finden.',
         ],
         callouts: [
           {
@@ -2115,7 +2113,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Diese Apps decken engere Bedürfnisse ab: Chat zum Einmalpreis, Chat nur mit Apple-Modell, Personas, Open-Source-Datenschutzprojekte und Hybride, die On-Device und Cloud mischen.** Achten Sie besonders auf die Hybrid-Warnungen, denn eine Hybrid-App ist nur lokal, solange Sie im On-Device-Modus bleiben.',
         items: [
           '[Polyaura Cloak (ehemals Cloak: Local AI)](/de/power-local-llm/cloak-local-ai-review): einmalig bezahlt (19,99 $ im US-Store), lädt ein empfohlenes Modell herunter, ergänzt Sprachmemos und eine wöchentliche Zusammenfassung aus Fotos, Standort und Sprachmemos auf dem iPhone. Grenze: keine Modellauswahl, und der Modellname ist nicht veröffentlicht.',
-          '[Compass - Local AI](/de/power-local-llm/compass-local-ai-review): kostenlos, antwortet mit Apple Intelligence auf dem Gerät und liest Screenshots mit OCR auf dem Gerät; erfordert iOS oder iPadOS 26. Grenze: Die Websuche ist optional und sendet Ihre Anfrage an DuckDuckGo oder Brave, wenn sie eingeschaltet ist.',
           '[AI on Device](/de/power-local-llm/ai-on-device-review): 4,99 $ einmalig, ein 3B-Modell mit 2 Bit quantisiert, erfordert iOS 26 und ein mit Apple Intelligence kompatibles Gerät. Grenze: kein Update seit dem 13. Oktober 2025, behandeln Sie sie daher als ruhend.',
           '[Haplo AI](/de/power-local-llm/haplo-ai-review): lädt offene Modelle wie Qwen und Phi herunter für Chat, Bildeingabe und Bilderzeugung, kein Konto. Grenze: kostenpflichtige App; unser Review beruht auf öffentlichen Quellen.',
           '[Oscilla](/de/power-local-llm/oscilla-review): kostenlos, über 40 offene Modelle, Echtzeit-Sprache, eingebautes Gedächtnis, Websuche sowie Datei- und Bildanalyse; Apples Label „Daten werden nicht erfasst“. Grenze: iOS 26 oder neuer, Closed Source, und kein Update seit dem 21. Mai 2026.',
@@ -2165,7 +2162,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mehrere iPhone-Apps nehmen neben Ihrer Frage ein Bild an und antworten auf dem Gerät, aber kleine Vision-Modelle machen mehr Fehler als Cloud-Modelle.** Es gibt zwei Wege: ein Vision-Sprachmodell, das Sie herunterladen (das Modell liest das Bild selbst), und System-OCR plus Textmodell (das Telefon extrahiert den Text, dann antwortet das Modell). Apples iOS-27-Entwicklerleitfaden sagt, das Foundation-Models-Framework nehme jetzt Bilder mit Text an und lasse ein Modell Vision-Werkzeuge wie OCR und Barcode-Erkennung auf dem Gerät aufrufen.',
         items: [
           '[Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review): Ask Image und Audio Scribe mit Gemma-4-Modellen. Grenze: nur LiteRT-LM-Modelle; Google nennt Speicherwerte des Herstellers, keine Messungen von PromptQuorum.',
-          '[Compass - Local AI](/de/power-local-llm/compass-local-ai-review): liest angehängte Screenshots mit OCR auf dem Gerät und antwortet mit Apple Intelligence. Grenze: OCR liest Text, sie beschreibt keine Szene; erfordert iOS oder iPadOS 26.',
           '[Oscilla](/de/power-local-llm/oscilla-review): Datei- und Bildanalyse mit bildfähigen Modellen wie MiniCPM-V laut Eintrag. Grenze: iOS 26 oder neuer und kein Update seit dem 21. Mai 2026.',
           '[Haplo AI](/de/power-local-llm/haplo-ai-review): Bildeingabe und Bilderzeugung in einer App. Grenze: Unser Review beruht auf öffentlichen Quellen, die Modellqualität ist daher nicht gemessen.',
           '[Ensu](/de/power-local-llm/ensu-review): Bildeingabe mit heruntergeladenen Modellen, kostenlos und Open Source. Grenze: Version 0.x; der Hersteller sagt, sie sei noch nicht auf Augenhöhe mit großen Cloud-Werkzeugen.',
@@ -2599,7 +2595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Wenn Sie haben': 'Telefon mit Apple Intelligence',
             'und möchten': 'Keinen Modell-Download',
-            'Starten Sie hier': 'Compass oder Locally AI (Apple-Modell)',
+            'Starten Sie hier': 'Locally AI (Apple-Modell)',
           },
           {
             'Wenn Sie haben': 'Beliebiges iPhone',
@@ -3289,7 +3285,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Niveau de téléphone': 'iPhone compatible Apple Intelligence',
-            'Pour commencer': 'Compass ou Locally AI',
+            'Pour commencer': 'Locally AI',
             'Taille de modèle': 'Modèle Apple, sans téléchargement',
             'Remarque': 'Limites de langue applicables',
           },
@@ -3376,7 +3372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ce qu\'offre le framework (Apple, guide iOS 27) :** accès aux Apple Foundation Models et, via un protocole Language Model, à des modèles cloud comme Claude et Gemini ou à tout fournisseur qui s\'y conforme ; des invites multimodales qui transmettent des images avec du texte ; des outils Vision comme l\'OCR et la lecture de codes-barres qu\'un modèle peut appeler sur l\'appareil ; et des Dynamic Profiles pour changer de modèles, d\'outils et d\'instructions au sein d\'une même session.',
           '**Référence iOS 26 (non re-vérifiée lors de cette mise à jour) :** le framework est apparu avec iOS 26. Consultez la documentation actuelle d\'Apple pour la limite de contexte et les fonctions prises en charge avant de concevoir quoi que ce soit autour.',
           '**Private Cloud Compute :** Apple Intelligence peut confier des requêtes plus lourdes à Private Cloud Compute, qui fonctionne sur les serveurs d\'Apple et, pour les tâches les plus exigeantes, sur des GPU NVIDIA dans Google Cloud. Apple indique que les données ne sont jamais conservées et servent uniquement à votre requête. Ce n\'est pas un traitement sur l\'appareil : considérez « Apple Intelligence » et « hors ligne » comme deux affirmations différentes.',
-          '**Applications de ce guide qui utilisent le modèle d\'Apple :** [Locally AI](/fr/power-local-llm/locally-ai-review) (interface de conversation), [Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) (conversation et OCR de captures d\'écran), [Pajdo](/fr/power-local-llm/pajdo-review) (questions sur Apple Health), [LocalMindAI](/fr/power-local-llm/localmindai-review) (modèle d\'Apple ou modèles téléchargés), [Noema](/fr/power-local-llm/noema-review) et [Reins](/fr/power-local-llm/reins-review) (Apple Foundation Models comme l\'un des backends), [Hillnote](/fr/power-local-llm/hillnote-review) (notes), et [AI on Device](/fr/power-local-llm/ai-on-device-review), qui livre à la place son propre modèle de 3B mais exige un appareil compatible Apple Intelligence.',
+          '**Applications de ce guide qui utilisent le modèle d\'Apple :** [Locally AI](/fr/power-local-llm/locally-ai-review) (interface de conversation), [Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) (conversation et OCR de captures d\'écran), [Pajdo](/fr/power-local-llm/pajdo-review) (questions sur Apple Health), [LocalMindAI](/fr/power-local-llm/localmindai-review) (modèle d\'Apple ou modèles téléchargés), [Noema](/fr/power-local-llm/noema-review) et [Reins](/fr/power-local-llm/reins-review) (Apple Foundation Models comme l\'un des backends), [Hillnote](/fr/power-local-llm/hillnote-review) (notes), et [AI on Device](/fr/power-local-llm/ai-on-device-review), qui livre à la place son propre modèle de 3B mais exige un appareil compatible Apple Intelligence. Compass était introuvable dans l\'App Store le 19 décembre 2026.',
         ],
         callouts: [
           {
@@ -3497,7 +3493,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ces applications répondent à des besoins plus étroits : conversation à prix unique, conversation avec le seul modèle d\'Apple, personnages, projets open source axés sur la confidentialité et hybrides mêlant sur l\'appareil et cloud.** Lisez en particulier les avertissements sur les hybrides, car une application hybride n\'est locale que tant que vous restez dans son mode sur l\'appareil.',
         items: [
           '[Polyaura Cloak (ex-Cloak: Local AI)](/fr/power-local-llm/cloak-local-ai-review) : payant une fois ($19.99 sur le store américain), télécharge un modèle recommandé, ajoute Notes vocales et un Récap hebdomadaire construit à partir de Photos, Localisation et Notes vocales sur iPhone. Limite : pas de sélecteur de modèle et le nom du modèle n\'est pas publié.',
-          '[Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) : gratuit, répond avec Apple Intelligence sur l\'appareil et lit les captures d\'écran par OCR sur l\'appareil ; exige iOS ou iPadOS 26. Limite : la recherche web est optionnelle et envoie votre requête à DuckDuckGo ou Brave lorsqu\'elle est activée.',
           '[AI on Device](/fr/power-local-llm/ai-on-device-review) : $4.99 une fois, un modèle de 3B quantifié sur 2 bits, exige iOS 26 et un appareil compatible Apple Intelligence. Limite : aucune mise à jour depuis le 13 octobre 2025, considérez-la donc comme peu active.',
           '[Haplo AI](/fr/power-local-llm/haplo-ai-review) : télécharge des modèles ouverts comme Qwen et Phi pour la conversation, l\'entrée d\'images et la génération d\'images, sans compte. Limite : application payante ; notre analyse repose sur des sources publiques.',
           '[Oscilla](/fr/power-local-llm/oscilla-review) : gratuit, plus de 40 modèles ouverts, voix en temps réel, mémoire intégrée, recherche web et analyse de fichiers et d\'images ; étiquette « Data Not Collected » d\'Apple. Limite : iOS 26 ou plus récent, code fermé, et aucune mise à jour depuis le 21 mai 2026.',
@@ -3547,7 +3542,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Plusieurs applications iPhone acceptent une image à côté de votre question et répondent sur l\'appareil, mais les petits modèles de vision se trompent davantage que ceux du cloud.** Deux voies existent : un modèle vision-langage que vous téléchargez (le modèle lit lui-même l\'image) et l\'OCR système plus un modèle de texte (le téléphone extrait le texte, puis le modèle répond). Le guide développeur iOS 27 d\'Apple indique que le framework Foundation Models accepte désormais des images avec du texte et permet à un modèle d\'appeler sur l\'appareil des outils Vision comme l\'OCR et la lecture de codes-barres.',
         items: [
           '[Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review) : Ask Image et Audio Scribe avec les modèles Gemma 4. Limite : modèles LiteRT-LM uniquement ; Google rapporte des chiffres de mémoire du fournisseur, pas des mesures de PromptQuorum.',
-          '[Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) : lit les captures d\'écran jointes par OCR sur l\'appareil et répond avec Apple Intelligence. Limite : l\'OCR lit du texte, il ne décrit pas une scène ; exige iOS ou iPadOS 26.',
           '[Oscilla](/fr/power-local-llm/oscilla-review) : analyse de fichiers et d\'images avec des modèles capables de vision comme MiniCPM-V d\'après sa fiche. Limite : iOS 26 ou plus récent et aucune mise à jour depuis le 21 mai 2026.',
           '[Haplo AI](/fr/power-local-llm/haplo-ai-review) : entrée d\'images et génération d\'images dans une seule application. Limite : notre analyse repose sur des sources publiques, la qualité des modèles n\'est donc pas mesurée.',
           '[Ensu](/fr/power-local-llm/ensu-review) : entrée d\'images avec des modèles téléchargés, gratuit et open source. Limite : version 0.x ; l\'éditeur indique qu\'elle n\'est pas encore au niveau des grands outils cloud.',
@@ -3981,7 +3975,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Si vous avez': 'iPhone compatible Apple Intelligence',
             'Et voulez': 'Aucun téléchargement de modèle',
-            'Commencez ici': 'Compass ou Locally AI (modèle Apple)',
+            'Commencez ici': 'Locally AI (modèle Apple)',
           },
           {
             'Si vous avez': 'N\'importe quel iPhone',
@@ -4671,7 +4665,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '機種ティア': 'Apple Intelligence対応のiPhone',
-            'まず試すもの': 'CompassまたはLocally AI',
+            'まず試すもの': 'Locally AI',
             'モデルサイズ': 'Appleのモデル、ダウンロード不要',
             '備考': '言語の制限あり',
           },
@@ -4758,7 +4752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**フレームワークが提供するもの（Apple、iOS 27ガイド）：** Apple Foundation Modelsへのアクセスと、Language Modelプロトコルを通じたClaudeやGeminiなどのクラウドモデル（またはそれに準拠する任意のプロバイダ）。画像とテキストを一緒に渡すマルチモーダルなプロンプト。モデルがデバイス上で呼び出せる、OCRやバーコード読み取りなどのVisionツール。そして、1つのセッションでモデル、ツール、指示を切り替えるためのDynamic Profilesです。',
           '**iOS 26のベースライン（今回の更新では再確認していません）：** このフレームワークは、iOS 26で最初に提供されました。これに合わせて設計する前に、コンテキスト上限と対応機能について、Appleの最新のドキュメントを確認してください。',
           '**Private Cloud Compute：** Apple Intelligenceは、大きなリクエストをPrivate Cloud Computeに引き渡すことがあります。これはAppleのサーバー上で動き、最も負荷の高いタスクではGoogle Cloud上のNVIDIA GPUも使います。Appleは、データは保存されず、リクエストのためだけに使われると述べています。これはオンデバイス処理ではないため、「Apple Intelligence」と「オフライン」は別々の主張として扱ってください。',
-          '**このガイドでAppleのモデルを使うアプリ：** [Locally AI](/ja/power-local-llm/locally-ai-review)（チャットのフロントエンド）、[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)（チャットとスクリーンショットのOCR）、[Pajdo](/ja/power-local-llm/pajdo-review)（Apple Healthに関する質問）、[LocalMindAI](/ja/power-local-llm/localmindai-review)（Appleのモデルまたはダウンロードしたモデル）、[Noema](/ja/power-local-llm/noema-review)と[Reins](/ja/power-local-llm/reins-review)（バックエンドの1つとしてのApple Foundation Models）、[Hillnote](/ja/power-local-llm/hillnote-review)（ノート）。また[AI on Device](/ja/power-local-llm/ai-on-device-review)は、独自の3Bモデルを同梱していますが、Apple Intelligence対応デバイスを必要とします。',
+          '**このガイドでAppleのモデルを使うアプリ：** [Locally AI](/ja/power-local-llm/locally-ai-review)（チャットのフロントエンド）、[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)（チャットとスクリーンショットのOCR）、[Pajdo](/ja/power-local-llm/pajdo-review)（Apple Healthに関する質問）、[LocalMindAI](/ja/power-local-llm/localmindai-review)（Appleのモデルまたはダウンロードしたモデル）、[Noema](/ja/power-local-llm/noema-review)と[Reins](/ja/power-local-llm/reins-review)（バックエンドの1つとしてのApple Foundation Models）、[Hillnote](/ja/power-local-llm/hillnote-review)（ノート）。また[AI on Device](/ja/power-local-llm/ai-on-device-review)は、独自の3Bモデルを同梱していますが、Apple Intelligence対応デバイスを必要とします。2026年12月19日の時点で、CompassはApp Storeに見つかりませんでした。',
         ],
         callouts: [
           {
@@ -4879,7 +4873,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**これらのアプリは、より限られたニーズをカバーします。買い切りのチャット、Appleのモデルだけを使うチャット、ペルソナ、オープンソースのプライバシー重視プロジェクト、そしてオンデバイスとクラウドを混ぜたハイブリッド型です。** ハイブリッド型は、オンデバイスのモードにとどまっている間だけローカルなので、特にその警告を確認してください。',
         items: [
           '[Polyaura Cloak（旧Cloak: Local AI）](/ja/power-local-llm/cloak-local-ai-review)：買い切り（米国ストアで$19.99）、推奨モデルを1つダウンロードし、iPhoneで、ボイスメモと、写真・位置情報・ボイスメモから作る週次の振り返りを追加します。制限：モデルの選択機能はなく、モデル名は非公開です。',
-          '[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)：無料で、デバイス上のApple Intelligenceで回答し、オンデバイスOCRでスクリーンショットを読み取ります。iOSまたはiPadOS 26が必要です。制限：Web検索は任意で、オンにするとクエリがDuckDuckGoまたはBraveに送信されます。',
           '[AI on Device](/ja/power-local-llm/ai-on-device-review)：買い切り$4.99、2ビットに量子化した3Bモデルで、iOS 26とApple Intelligence対応デバイスが必要です。制限：2025年10月13日以降の更新がないため、更新が止まっているものとして扱ってください。',
           '[Haplo AI](/ja/power-local-llm/haplo-ai-review)：QwenやPhiなどのオープンモデルをダウンロードして、チャット、画像入力、画像生成に使え、アカウント不要です。制限：有料アプリで、当サイトのレビューは公開情報に基づいています。',
           '[Oscilla](/ja/power-local-llm/oscilla-review)：無料、40以上のオープンモデル、リアルタイム音声、内蔵メモリ、Web検索、ファイルと画像の分析に対応し、Appleの「データ収集なし」ラベルが付いています。制限：iOS 26以降、クローズドソースで、2026年5月21日以降の更新がありません。',
@@ -4929,7 +4922,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**質問と一緒に画像を受け付け、デバイス上で回答するiPhoneアプリがいくつかありますが、小型のビジョンモデルはクラウドのモデルよりミスが多くなります。** 方式は2つあります。ダウンロードするビジョン言語モデル（モデル自身が画像を読む）と、システムOCRにテキストモデルを組み合わせる方式（スマホがテキストを抽出し、そのあとモデルが答える）です。AppleのiOS 27デベロッパーガイドによると、Foundation Modelsフレームワークは画像とテキストを受け付けるようになり、モデルがOCRやバーコード読み取りなどのVisionツールをデバイス上で呼び出せます。',
         items: [
           '[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)：Gemma 4モデルによるAsk ImageとAudio Scribe。制限：LiteRT-LMモデルのみで、Googleが報告するメモリの数値は開発元の数値であり、PromptQuorumの測定値ではありません。',
-          '[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)：添付したスクリーンショットをオンデバイスOCRで読み取り、Apple Intelligenceで回答します。制限：OCRが読むのはテキストで、場面は説明しません。iOSまたはiPadOS 26が必要です。',
           '[Oscilla](/ja/power-local-llm/oscilla-review)：掲載情報によると、MiniCPM-Vなどビジョン対応のモデルによるファイルと画像の分析。制限：iOS 26以降で、2026年5月21日以降の更新がありません。',
           '[Haplo AI](/ja/power-local-llm/haplo-ai-review)：画像入力と画像生成を1つのアプリで。制限：当サイトのレビューは公開情報に基づいているため、モデルの品質は未測定です。',
           '[Ensu](/ja/power-local-llm/ensu-review)：ダウンロードしたモデルによる画像入力、無料でオープンソース。制限：バージョン0.x台で、開発元は、大規模なクラウドツールにはまだ及ばないと述べています。',
@@ -5363,7 +5355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'お持ちの機種': 'Apple Intelligence対応のiPhone',
             'やりたいこと': 'モデルのダウンロードなし',
-            'まず試すもの': 'CompassまたはLocally AI（Appleのモデル）',
+            'まず試すもの': 'Locally AI（Appleのモデル）',
           },
           {
             'お持ちの機種': 'どのiPhoneでも',
@@ -5815,7 +5807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '手机档位': '6 GB iPhone', '从这里开始': 'PocketPal AI或Locally AI', '模型大小': '1-2B（约1.1 GB）', '备注': '最小的模型' },
           { '手机档位': '8 GB iPhone', '从这里开始': 'PocketPal AI、Private LLM、Gallery', '模型大小': '3-4B（2.5-3.7 GB）', '备注': '中档' },
           { '手机档位': '12 GB iPhone', '从这里开始': 'Noema或Locally AI', '模型大小': '4B，或7-8B（较慢）', '备注': '可容纳更长的上下文' },
-          { '手机档位': '支持Apple Intelligence的手机', '从这里开始': 'Compass或Locally AI', '模型大小': 'Apple模型，无需下载', '备注': '有语言限制' },
+          { '手机档位': '支持Apple Intelligence的手机', '从这里开始': 'Locally AI', '模型大小': 'Apple模型，无需下载', '备注': '有语言限制' },
           { '手机档位': '任何手机，听写', '从这里开始': 'Whisper Notes或Aiko', '模型大小': 'Whisper级，小型', '备注': '一次性付费' },
           { '手机档位': '任何手机，文档', '从这里开始': 'Private Mind或MemoryAI', '模型大小': '小型聊天模型加索引', '备注': '留意文件限制' },
         ],
@@ -5889,7 +5881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**框架提供什么（Apple，iOS 27指南）：** 可访问Apple Foundation Models，并通过Language Model协议访问Claude和Gemini等云端模型或任何符合该协议的提供方；可同时传入图像和文字的多模态提示；模型可在设备上调用的Vision工具，如OCR和条码识别；以及用于在同一会话中切换模型、工具和指令的Dynamic Profiles。',
           '**iOS 26基线（本次更新未重新核实）：** 该框架最早随iOS 26发布。在围绕它做设计之前，请查阅Apple当前的文档，了解上下文限制和支持的功能。',
           '**Private Cloud Compute：** Apple Intelligence可以把较大的请求交给Private Cloud Compute处理，它运行在Apple的服务器上，要求最高的任务则运行在Google Cloud的NVIDIA GPU上。Apple表示数据不会被存储，仅用于你的请求。这不是设备端处理，因此请把“Apple Intelligence”和“离线”视为两种不同的说法。',
-          '**本指南中使用Apple模型的应用：** [Locally AI](/zh/power-local-llm/locally-ai-review)（聊天前端）、[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)（聊天和截图OCR）、[Pajdo](/zh/power-local-llm/pajdo-review)（Apple健康问题）、[LocalMindAI](/zh/power-local-llm/localmindai-review)（Apple的模型或下载的模型）、[Noema](/zh/power-local-llm/noema-review)和[Reins](/zh/power-local-llm/reins-review)（Apple Foundation Models作为其中一个后端）、[Hillnote](/zh/power-local-llm/hillnote-review)（笔记），以及[AI on Device](/zh/power-local-llm/ai-on-device-review)——它自带一个3B模型，但要求设备兼容Apple Intelligence。',
+          '**本指南中使用Apple模型的应用：** [Locally AI](/zh/power-local-llm/locally-ai-review)（聊天前端）、[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)（聊天和截图OCR）、[Pajdo](/zh/power-local-llm/pajdo-review)（Apple健康问题）、[LocalMindAI](/zh/power-local-llm/localmindai-review)（Apple的模型或下载的模型）、[Noema](/zh/power-local-llm/noema-review)和[Reins](/zh/power-local-llm/reins-review)（Apple Foundation Models作为其中一个后端）、[Hillnote](/zh/power-local-llm/hillnote-review)（笔记），以及[AI on Device](/zh/power-local-llm/ai-on-device-review)——它自带一个3B模型，但要求设备兼容Apple Intelligence。截至2026年12月19日，App Store中已找不到Compass。',
         ],
         callouts: [
           {
@@ -5978,7 +5970,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**这些应用满足的是更窄的需求：一次性付费的聊天、仅使用Apple模型的聊天、人设、开源隐私项目，以及混合设备端与云端的混合型应用。** 请特别留意混合型应用的警告，因为只有停留在其设备端模式时，混合型应用才算本地运行。',
         items: [
           '[Polyaura Cloak（原 Cloak: Local AI）](/zh/power-local-llm/cloak-local-ai-review)：一次性付费（美国商店$19.99），下载一个推荐模型，在iPhone上增加语音备忘录，以及由照片、位置和语音备忘录生成的每周回顾。局限：没有模型选择器，且模型名称未公布。',
-          '[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)：免费，在设备上用Apple Intelligence作答，并用设备端OCR读取截图；需要iOS或iPadOS 26。局限：网页搜索为可选项，开启后会把你的查询发送给DuckDuckGo或Brave。',
           '[AI on Device](/zh/power-local-llm/ai-on-device-review)：一次性付费$4.99，一个量化到2比特的3B模型，需要iOS 26和兼容Apple Intelligence的设备。局限：自2025年10月13日起没有更新，因此应视为久未更新。',
           '[Haplo AI](/zh/power-local-llm/haplo-ai-review)：下载Qwen和Phi等开放模型，用于聊天、图像输入和图像生成，无需账户。局限：付费应用；我们的评测依据公开资料。',
           '[Oscilla](/zh/power-local-llm/oscilla-review)：免费，40多个开放模型，实时语音、内置记忆、网页搜索以及文件和图像分析；带Apple的“未收集数据”标签。局限：需要iOS 26或更新版本，闭源，自2026年5月21日起没有更新。',
@@ -6028,7 +6019,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**好几款iPhone应用允许在提问时附带一张图片并在设备上作答，但小型视觉模型比云端模型更容易出错。** 有两条路线：下载视觉语言模型（由模型自己读图），以及系统OCR加文本模型（手机先提取文字，再由模型作答）。Apple的iOS 27开发者指南称，Foundation Models框架现在可以接受图文输入，并允许模型在设备上调用OCR和条码识别等Vision工具。',
         items: [
           '[Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review)：用Gemma 4模型实现Ask Image和Audio Scribe。局限：仅支持LiteRT-LM模型；Google给出的是厂商的内存数据，而不是PromptQuorum的测量结果。',
-          '[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)：用设备端OCR读取附加的截图，并用Apple Intelligence作答。局限：OCR读取的是文字，不会描述场景；需要iOS或iPadOS 26。',
           '[Oscilla](/zh/power-local-llm/oscilla-review)：据其页面介绍，用MiniCPM-V等支持视觉的模型进行文件和图像分析。局限：需要iOS 26或更新版本，自2026年5月21日起没有更新。',
           '[Haplo AI](/zh/power-local-llm/haplo-ai-review)：在一个应用里同时提供图像输入和图像生成。局限：我们的评测依据公开资料，因此模型质量未经测量。',
           '[Ensu](/zh/power-local-llm/ensu-review)：用下载的模型处理图像输入，免费且开源。局限：版本为0.x；开发者表示它还不能与大型云端工具相提并论。',
@@ -6336,7 +6326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '如果你有': '8 GB iPhone（16、17）', '并且想要': '免费离线聊天', '从这里开始': 'PocketPal AI或Locally AI' },
           { '如果你有': '8 GB iPhone', '并且想要': 'Siri和Shortcuts', '从这里开始': 'Private LLM或Locally AI' },
           { '如果你有': '12 GB iPhone（17 Pro）', '并且想要': '手机上最大的模型', '从这里开始': 'Noema或带Gemma 4的Gallery' },
-          { '如果你有': '支持Apple Intelligence的手机', '并且想要': '无需下载模型', '从这里开始': 'Compass或Locally AI（Apple模型）' },
+          { '如果你有': '支持Apple Intelligence的手机', '并且想要': '无需下载模型', '从这里开始': 'Locally AI（Apple模型）' },
           { '如果你有': '任何iPhone', '并且想要': '会议转录', '从这里开始': 'Whisper Notes或Lyonesse' },
           { '如果你有': '任何iPhone', '并且想要': '与少量PDF对话', '从这里开始': 'Private Mind或MemoryAI' },
           { '如果你有': '任何iPhone', '并且想要': '翻译', '从这里开始': 'On-Device AI Translator' },
@@ -6993,7 +6983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Nivel de teléfono': 'Teléfono con Apple Intelligence',
-            'Empieza con': 'Compass o Locally AI',
+            'Empieza con': 'Locally AI',
             'Tamaño de modelo': 'Modelo de Apple, sin descarga',
             'Nota': 'Se aplican límites de idioma',
           },
@@ -7080,7 +7070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Qué ofrece el framework (Apple, guía de iOS 27):** acceso a Apple Foundation Models y, mediante un protocolo Language Model, a modelos en la nube como Claude y Gemini o a cualquier proveedor que lo cumpla; prompts multimodales que pasan imágenes junto con texto; herramientas de Vision como OCR y lectura de códigos de barras que un modelo puede llamar en el dispositivo; y Dynamic Profiles para cambiar modelos, herramientas e instrucciones en una misma sesión.',
           '**Base de iOS 26 (no se volvió a verificar en esta actualización):** el framework se lanzó por primera vez con iOS 26. Consulta la documentación actual de Apple sobre el límite de contexto y las funciones admitidas antes de diseñar en torno a él.',
           '**Private Cloud Compute:** Apple Intelligence puede pasar las solicitudes más grandes a Private Cloud Compute, que funciona en los servidores de Apple y, para las tareas más exigentes, en GPU NVIDIA en Google Cloud. Apple dice que los datos nunca se almacenan y se usan solo para tu solicitud. Eso no es procesamiento en el dispositivo, así que trata "Apple Intelligence" y "sin conexión" como afirmaciones distintas.',
-          '**Apps de esta guía que usan el modelo de Apple:** [Locally AI](/es/power-local-llm/locally-ai-review) (interfaz de chat), [Compass - Local AI](/es/power-local-llm/compass-local-ai-review) (chat y OCR de capturas), [Pajdo](/es/power-local-llm/pajdo-review) (preguntas sobre Apple Health), [LocalMindAI](/es/power-local-llm/localmindai-review) (modelo de Apple o modelos descargados), [Noema](/es/power-local-llm/noema-review) y [Reins](/es/power-local-llm/reins-review) (Apple Foundation Models como un backend más), [Hillnote](/es/power-local-llm/hillnote-review) (notas) y [AI on Device](/es/power-local-llm/ai-on-device-review), que en cambio incluye su propio modelo de 3B pero requiere un dispositivo compatible con Apple Intelligence.',
+          '**Apps de esta guía que usan el modelo de Apple:** [Locally AI](/es/power-local-llm/locally-ai-review) (interfaz de chat), [Compass - Local AI](/es/power-local-llm/compass-local-ai-review) (chat y OCR de capturas), [Pajdo](/es/power-local-llm/pajdo-review) (preguntas sobre Apple Health), [LocalMindAI](/es/power-local-llm/localmindai-review) (modelo de Apple o modelos descargados), [Noema](/es/power-local-llm/noema-review) y [Reins](/es/power-local-llm/reins-review) (Apple Foundation Models como un backend más), [Hillnote](/es/power-local-llm/hillnote-review) (notas) y [AI on Device](/es/power-local-llm/ai-on-device-review), que en cambio incluye su propio modelo de 3B pero requiere un dispositivo compatible con Apple Intelligence. El 19 de diciembre de 2026 Compass ya no aparecía en el App Store.',
         ],
         callouts: [
           {
@@ -7201,7 +7191,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Estas apps cubren necesidades más concretas: chat de precio único, chat solo con el modelo de Apple, personajes, proyectos de privacidad de código abierto e híbridas que mezclan el dispositivo y la nube.** Fíjate sobre todo en los avisos de las híbridas, porque una app híbrida solo es local mientras te quedes en su modo en el dispositivo.',
         items: [
           '[Polyaura Cloak (antes Cloak: Local AI)](/es/power-local-llm/cloak-local-ai-review): de pago único ($19.99 en la tienda de EE. UU.), descarga un modelo recomendado, añade Notas de voz y un Recap semanal creado a partir de Fotos, Ubicación y Notas de voz en el iPhone. Límite: sin selector de modelo y el nombre del modelo no se publica.',
-          '[Compass - Local AI](/es/power-local-llm/compass-local-ai-review): gratuita, responde con Apple Intelligence en el dispositivo y lee capturas de pantalla con OCR en el dispositivo; requiere iOS o iPadOS 26. Límite: la búsqueda web es opcional y envía tu consulta a DuckDuckGo o Brave cuando se activa.',
           '[AI on Device](/es/power-local-llm/ai-on-device-review): $4.99 una sola vez, un modelo de 3B cuantizado a 2 bits, requiere iOS 26 y un dispositivo compatible con Apple Intelligence. Límite: sin actualización desde el 13 de octubre de 2025, así que considérala inactiva.',
           '[Haplo AI](/es/power-local-llm/haplo-ai-review): descarga modelos abiertos como Qwen y Phi para chat, entrada de imagen y generación de imágenes, sin cuenta. Límite: app de pago; nuestra reseña se basa en fuentes públicas.',
           '[Oscilla](/es/power-local-llm/oscilla-review): gratuita, más de 40 modelos abiertos, voz en tiempo real, memoria integrada, búsqueda web y análisis de archivos e imágenes; etiqueta "Data Not Collected" de Apple. Límite: iOS 26 o posterior, código cerrado y sin actualización desde el 21 de mayo de 2026.',
@@ -7251,7 +7240,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Varias apps de iPhone aceptan una imagen junto a tu pregunta y responden en el dispositivo, pero los modelos de visión pequeños se equivocan más que los de la nube.** Existen dos vías: un modelo de visión y lenguaje que descargas (el modelo lee la imagen por sí mismo) y el OCR del sistema más un modelo de texto (el teléfono extrae el texto y después el modelo responde). La guía para desarrolladores de iOS 27 de Apple dice que el framework Foundation Models ahora acepta imágenes con texto y permite que un modelo llame en el dispositivo a herramientas de Vision como OCR y lectura de códigos de barras.',
         items: [
           '[Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review): Ask Image y Audio Scribe con modelos Gemma 4. Límite: solo modelos LiteRT-LM; Google informa cifras de memoria del fabricante, no mediciones de PromptQuorum.',
-          '[Compass - Local AI](/es/power-local-llm/compass-local-ai-review): lee las capturas adjuntas con OCR en el dispositivo y responde con Apple Intelligence. Límite: el OCR lee texto, no describe una escena; requiere iOS o iPadOS 26.',
           '[Oscilla](/es/power-local-llm/oscilla-review): análisis de archivos e imágenes con modelos con visión como MiniCPM-V según su ficha. Límite: iOS 26 o posterior y sin actualización desde el 21 de mayo de 2026.',
           '[Haplo AI](/es/power-local-llm/haplo-ai-review): entrada de imagen y generación de imágenes en una sola app. Límite: nuestra reseña se basa en fuentes públicas, así que la calidad del modelo no está medida.',
           '[Ensu](/es/power-local-llm/ensu-review): entrada de imagen con modelos descargados, gratuita y de código abierto. Límite: versión 0.x; el desarrollador dice que aún no está al nivel de las grandes herramientas en la nube.',
@@ -7685,7 +7673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Si tienes': 'Teléfono con Apple Intelligence',
             'Y quieres': 'Sin descargar modelos',
-            'Empieza aquí': 'Compass o Locally AI (modelo de Apple)',
+            'Empieza aquí': 'Locally AI (modelo de Apple)',
           },
           {
             'Si tienes': 'Cualquier iPhone',
@@ -8375,7 +8363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Faixa do celular': 'Celular com Apple Intelligence',
-            'Comece com': 'Compass ou Locally AI',
+            'Comece com': 'Locally AI',
             'Tamanho do modelo': 'Modelo da Apple, sem download',
             'Observação': 'Valem limites de idioma',
           },
@@ -8462,7 +8450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**O que o framework oferece (Apple, guia do iOS 27):** acesso ao Apple Foundation Models e, por meio de um protocolo Language Model, a modelos de nuvem como Claude e Gemini ou a qualquer provedor que o implemente; prompts multimodais que enviam imagens junto com texto; ferramentas Vision, como OCR e leitura de código de barras, que um modelo pode chamar no dispositivo; e Dynamic Profiles para trocar modelos, ferramentas e instruções em uma mesma sessão.',
           '**Base do iOS 26 (não reverificada nesta atualização):** o framework foi lançado com o iOS 26. Consulte a documentação atual da Apple sobre o limite de contexto e os recursos suportados antes de basear um projeto nele.',
           '**Private Cloud Compute:** o Apple Intelligence pode encaminhar pedidos maiores ao Private Cloud Compute, que roda nos servidores da Apple e, nas tarefas mais exigentes, em GPUs NVIDIA no Google Cloud. A Apple diz que os dados nunca são armazenados e são usados apenas para o seu pedido. Isso não é processamento no dispositivo, então trate "Apple Intelligence" e "offline" como afirmações diferentes.',
-          '**Apps deste guia que usam o modelo da Apple:** [Locally AI](/pt/power-local-llm/locally-ai-review) (interface de chat), [Compass - Local AI](/pt/power-local-llm/compass-local-ai-review) (chat e OCR de capturas de tela), [Pajdo](/pt/power-local-llm/pajdo-review) (perguntas sobre o Apple Saúde), [LocalMindAI](/pt/power-local-llm/localmindai-review) (modelo da Apple ou modelos baixados), [Noema](/pt/power-local-llm/noema-review) e [Reins](/pt/power-local-llm/reins-review) (Apple Foundation Models como um dos backends), [Hillnote](/pt/power-local-llm/hillnote-review) (notas) e [AI on Device](/pt/power-local-llm/ai-on-device-review), que em vez disso traz o seu próprio modelo de 3B, mas exige um dispositivo compatível com o Apple Intelligence.',
+          '**Apps deste guia que usam o modelo da Apple:** [Locally AI](/pt/power-local-llm/locally-ai-review) (interface de chat), [Compass - Local AI](/pt/power-local-llm/compass-local-ai-review) (chat e OCR de capturas de tela), [Pajdo](/pt/power-local-llm/pajdo-review) (perguntas sobre o Apple Saúde), [LocalMindAI](/pt/power-local-llm/localmindai-review) (modelo da Apple ou modelos baixados), [Noema](/pt/power-local-llm/noema-review) e [Reins](/pt/power-local-llm/reins-review) (Apple Foundation Models como um dos backends), [Hillnote](/pt/power-local-llm/hillnote-review) (notas) e [AI on Device](/pt/power-local-llm/ai-on-device-review), que em vez disso traz o seu próprio modelo de 3B, mas exige um dispositivo compatível com o Apple Intelligence. Em 19 de dezembro de 2026, o Compass já não aparecia na App Store.',
         ],
         callouts: [
           {
@@ -8583,7 +8571,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Estes apps atendem necessidades mais restritas: chat com preço único, chat só com o modelo da Apple, personas, projetos de privacidade de código aberto e híbridos que misturam dispositivo e nuvem.** Preste atenção especial aos avisos sobre híbridos, porque um app híbrido só é local enquanto você fica no modo no dispositivo.',
         items: [
           '[Polyaura Cloak (antes Cloak: Local AI)](/pt/power-local-llm/cloak-local-ai-review): pago uma vez (US$ 19,99 na loja dos EUA), baixa um modelo recomendado, adiciona Gravações de Voz e um Recap semanal feito a partir de Fotos, Localização e Gravações de Voz no iPhone. Limite: sem seletor de modelo e o nome do modelo não é publicado.',
-          '[Compass - Local AI](/pt/power-local-llm/compass-local-ai-review): gratuito, responde com o Apple Intelligence no dispositivo e lê capturas de tela com OCR no dispositivo; exige iOS ou iPadOS 26. Limite: a busca na web é opcional e, quando ativada, envia a sua consulta ao DuckDuckGo ou ao Brave.',
           '[AI on Device](/pt/power-local-llm/ai-on-device-review): US$ 4,99 uma vez, um modelo de 3B quantizado em 2 bits, exige iOS 26 e um dispositivo compatível com o Apple Intelligence. Limite: sem atualização desde 13 de outubro de 2025, então trate-o como parado.',
           '[Haplo AI](/pt/power-local-llm/haplo-ai-review): baixa modelos abertos como Qwen e Phi para chat, entrada de imagem e geração de imagens, sem conta. Limite: app pago; a nossa análise se baseia em fontes públicas.',
           '[Oscilla](/pt/power-local-llm/oscilla-review): gratuito, mais de 40 modelos abertos, voz em tempo real, memória embutida, busca na web e análise de arquivos e imagens; selo "Dados não coletados" da Apple. Limite: iOS 26 ou posterior, código fechado e sem atualização desde 21 de maio de 2026.',
@@ -8633,7 +8620,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Vários apps de iPhone aceitam uma imagem junto com a pergunta e respondem no dispositivo, mas modelos de visão pequenos erram mais do que os de nuvem.** Existem dois caminhos: um modelo de visão e linguagem que você baixa (o modelo lê a imagem por conta própria) e o OCR do sistema mais um modelo de texto (o celular extrai o texto e depois o modelo responde). O guia para desenvolvedores do iOS 27 da Apple diz que o framework Foundation Models agora aceita imagens junto com texto e deixa o modelo chamar ferramentas Vision, como OCR e leitura de código de barras, no dispositivo.',
         items: [
           '[Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review): Ask Image e Audio Scribe com modelos Gemma 4. Limite: apenas modelos LiteRT-LM; o Google informa números de memória do fabricante, não medições do PromptQuorum.',
-          '[Compass - Local AI](/pt/power-local-llm/compass-local-ai-review): lê capturas de tela anexadas com OCR no dispositivo e responde com o Apple Intelligence. Limite: o OCR lê texto, não descreve uma cena; exige iOS ou iPadOS 26.',
           '[Oscilla](/pt/power-local-llm/oscilla-review): análise de arquivos e imagens com modelos com visão, como o MiniCPM-V, segundo a ficha. Limite: iOS 26 ou posterior e sem atualização desde 21 de maio de 2026.',
           '[Haplo AI](/pt/power-local-llm/haplo-ai-review): entrada de imagem e geração de imagens em um só app. Limite: a nossa análise se baseia em fontes públicas, então a qualidade do modelo não foi medida.',
           '[Ensu](/pt/power-local-llm/ensu-review): entrada de imagem com modelos baixados, gratuito e de código aberto. Limite: versão 0.x; o desenvolvedor diz que ele ainda não está no mesmo nível das grandes ferramentas de nuvem.',
@@ -9067,7 +9053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'Se você tem': 'Celular com Apple Intelligence',
             'E quer': 'Nenhum download de modelo',
-            'Comece por': 'Compass ou Locally AI (modelo da Apple)',
+            'Comece por': 'Locally AI (modelo da Apple)',
           },
           {
             'Se você tem': 'Qualquer iPhone',
@@ -9757,7 +9743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'فئة الهاتف': 'هاتف يدعم Apple Intelligence',
-            'ابدأ بـ': 'Compass أو Locally AI',
+            'ابدأ بـ': 'Locally AI',
             'حجم النموذج': 'نموذج Apple، بلا تنزيل',
             'ملاحظة': 'تنطبق قيود اللغة',
           },
@@ -9844,7 +9830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**ما يقدّمه الإطار (Apple، دليل iOS 27):** الوصول إلى Apple Foundation Models، وعبر بروتوكول Language Model الوصول إلى نماذج سحابية مثل Claude وGemini أو أي مزوّد يتوافق معه؛ وطلبات متعددة الوسائط تمرّر الصور مع النص؛ وأدوات Vision مثل OCR وقراءة الباركود التي يستطيع النموذج استدعاءها على الجهاز؛ وDynamic Profiles لتبديل النماذج والأدوات والتعليمات داخل جلسة واحدة.',
           '**الأساس في iOS 26 (لم يُعَد التحقق منه في هذا التحديث):** صدر الإطار أول مرة مع iOS 26. راجع وثائق Apple الحالية لمعرفة حد السياق والميزات المدعومة قبل أن تبني تصميمك عليه.',
           '**Private Cloud Compute:** يمكن لـ Apple Intelligence تمرير الطلبات الأكبر إلى Private Cloud Compute، الذي يعمل على خوادم Apple، وعلى وحدات NVIDIA GPU في Google Cloud لأكثر المهام تطلباً. تقول Apple إن البيانات لا تُخزَّن أبداً وتُستخدم لطلبك فقط. وهذا ليس معالجة على الجهاز، لذا اعتبر "Apple Intelligence" و"دون اتصال" ادعاءين مختلفين.',
-          '**التطبيقات في هذا الدليل التي تستخدم نموذج Apple:** [Locally AI](/ar/power-local-llm/locally-ai-review) (واجهة دردشة)، [Compass - Local AI](/ar/power-local-llm/compass-local-ai-review) (دردشة وOCR للقطات الشاشة)، [Pajdo](/ar/power-local-llm/pajdo-review) (أسئلة Apple Health)، [LocalMindAI](/ar/power-local-llm/localmindai-review) (نموذج Apple أو نماذج منزَّلة)، [Noema](/ar/power-local-llm/noema-review) و[Reins](/ar/power-local-llm/reins-review) (Apple Foundation Models كواجهة خلفية واحدة)، [Hillnote](/ar/power-local-llm/hillnote-review) (الملاحظات)، و[AI on Device](/ar/power-local-llm/ai-on-device-review) الذي يضمّن بدلاً من ذلك نموذج 3B خاصاً به لكنه يتطلب جهازاً متوافقاً مع Apple Intelligence.',
+          '**التطبيقات في هذا الدليل التي تستخدم نموذج Apple:** [Locally AI](/ar/power-local-llm/locally-ai-review) (واجهة دردشة)، [Compass - Local AI](/ar/power-local-llm/compass-local-ai-review) (دردشة وOCR للقطات الشاشة)، [Pajdo](/ar/power-local-llm/pajdo-review) (أسئلة Apple Health)، [LocalMindAI](/ar/power-local-llm/localmindai-review) (نموذج Apple أو نماذج منزَّلة)، [Noema](/ar/power-local-llm/noema-review) و[Reins](/ar/power-local-llm/reins-review) (Apple Foundation Models كواجهة خلفية واحدة)، [Hillnote](/ar/power-local-llm/hillnote-review) (الملاحظات)، و[AI on Device](/ar/power-local-llm/ai-on-device-review) الذي يضمّن بدلاً من ذلك نموذج 3B خاصاً به لكنه يتطلب جهازاً متوافقاً مع Apple Intelligence. في 19 ديسمبر 2026 لم يعد Compass موجودًا في App Store.',
         ],
         callouts: [
           {
@@ -9965,7 +9951,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تغطي هذه التطبيقات احتياجات أضيق: دردشة بسعر لمرة واحدة، ودردشة بنموذج Apple فقط، والشخصيات، ومشاريع الخصوصية مفتوحة المصدر، والتطبيقات الهجينة التي تمزج بين الجهاز والسحابة.** انتبه خصوصاً إلى تحذيرات التطبيقات الهجينة، فالتطبيق الهجين لا يكون محلياً إلا ما دمت في وضعه الذي يعمل على الجهاز.',
         items: [
           '[Polyaura Cloak (سابقًا Cloak: Local AI)](/ar/power-local-llm/cloak-local-ai-review): مدفوع مرة واحدة (19.99 دولاراً في المتجر الأمريكي)، ينزّل نموذجاً واحداً موصى به، ويضيف Voice Memos وملخصاً أسبوعياً مبنياً على Photos وLocation وVoice Memos على iPhone. القيد: لا منتقي للنماذج واسم النموذج غير منشور.',
-          '[Compass - Local AI](/ar/power-local-llm/compass-local-ai-review): مجاني، يجيب عبر Apple Intelligence على الجهاز ويقرأ لقطات الشاشة بـ OCR على الجهاز؛ ويتطلب iOS أو iPadOS 26. القيد: البحث على الويب اختياري ويرسل استعلامك إلى DuckDuckGo أو Brave عند تفعيله.',
           '[AI on Device](/ar/power-local-llm/ai-on-device-review): 4.99 دولار مرة واحدة، نموذج 3B مكمَّم بدقة 2 بت، ويتطلب iOS 26 وجهازاً متوافقاً مع Apple Intelligence. القيد: لا تحديث منذ 13 أكتوبر 2025، لذا اعتبره هادئاً.',
           '[Haplo AI](/ar/power-local-llm/haplo-ai-review): ينزّل نماذج مفتوحة مثل Qwen وPhi للدردشة وإدخال الصور وتوليد الصور، بلا حساب. القيد: تطبيق مدفوع؛ ومراجعتنا تستند إلى مصادر عامة.',
           '[Oscilla](/ar/power-local-llm/oscilla-review): مجاني، أكثر من 40 نموذجاً مفتوحاً، وصوت فوري وذاكرة مدمجة وبحث على الويب وتحليل الملفات والصور؛ وملصق Apple "Data Not Collected". القيد: يتطلب iOS 26 أو أحدث، ومغلق المصدر، ولا تحديث منذ 21 مايو 2026.',
@@ -10015,7 +10000,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تقبل عدة تطبيقات iPhone صورة إلى جانب سؤالك وتجيب على الجهاز، لكن نماذج الرؤية الصغيرة ترتكب أخطاء أكثر من نظيراتها السحابية.** يوجد مساران: نموذج رؤية ولغة تنزّله (يقرأ النموذج الصورة بنفسه)، وOCR النظام مع نموذج نصي (يستخرج الهاتف النص ثم يجيب النموذج). يقول دليل المطوّرين لـ iOS 27 من Apple إن إطار Foundation Models صار يقبل الصور مع النص ويتيح للنموذج استدعاء أدوات Vision مثل OCR وقراءة الباركود على الجهاز.',
         items: [
           '[Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review): Ask Image وAudio Scribe مع نماذج Gemma 4. القيد: نماذج LiteRT-LM فقط؛ وتذكر Google أرقام ذاكرة من الجهة المصنّعة وليست قياسات PromptQuorum.',
-          '[Compass - Local AI](/ar/power-local-llm/compass-local-ai-review): يقرأ لقطات الشاشة المرفقة بـ OCR على الجهاز ويجيب عبر Apple Intelligence. القيد: يقرأ OCR النص ولا يصف المشهد؛ ويتطلب iOS أو iPadOS 26.',
           '[Oscilla](/ar/power-local-llm/oscilla-review): تحليل الملفات والصور بنماذج قادرة على الرؤية مثل MiniCPM-V بحسب قائمته. القيد: يتطلب iOS 26 أو أحدث ولا تحديث منذ 21 مايو 2026.',
           '[Haplo AI](/ar/power-local-llm/haplo-ai-review): إدخال الصور وتوليدها في تطبيق واحد. القيد: مراجعتنا تستند إلى مصادر عامة، لذا فجودة النموذج غير مقيسة.',
           '[Ensu](/ar/power-local-llm/ensu-review): إدخال الصور بنماذج منزَّلة، مجاني ومفتوح المصدر. القيد: الإصدار 0.x؛ وتقول الجهة المطوّرة إنه لم يبلغ بعد مستوى الأدوات السحابية الكبيرة.',
@@ -10449,7 +10433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'إن كان لديك': 'هاتف يدعم Apple Intelligence',
             'وتريد': 'بلا تنزيل نموذج',
-            'ابدأ هنا': 'Compass أو Locally AI (نموذج Apple)',
+            'ابدأ هنا': 'Locally AI (نموذج Apple)',
           },
           {
             'إن كان لديك': 'أي iPhone',
@@ -11139,7 +11123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '폰 등급': 'Apple Intelligence 지원 폰',
-            '시작할 앱': 'Compass 또는 Locally AI',
+            '시작할 앱': 'Locally AI',
             '모델 크기': 'Apple 모델, 다운로드 없음',
             '비고': '언어 제한 적용',
           },
@@ -11226,7 +11210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**프레임워크가 제공하는 것(Apple, iOS 27 가이드):** Apple Foundation Models 접근, 그리고 Language Model 프로토콜을 통한 Claude, Gemini 같은 클라우드 모델이나 이 프로토콜을 따르는 모든 제공자 접근. 이미지를 텍스트와 함께 전달하는 멀티모달 프롬프트. 모델이 기기에서 호출할 수 있는 OCR, 바코드 읽기 같은 Vision 도구. 한 세션에서 모델, 도구, 지침을 바꿔 끼우는 Dynamic Profiles.',
           '**iOS 26 기준(이번 갱신에서 다시 확인하지 않음):** 이 프레임워크는 iOS 26에서 처음 출시되었습니다. 이를 바탕으로 설계하기 전에 컨텍스트 한도와 지원 기능은 Apple의 최신 문서에서 확인하십시오.',
           '**Private Cloud Compute:** Apple Intelligence는 더 큰 요청을 Private Cloud Compute로 넘길 수 있으며, 이는 Apple의 서버에서 실행되고 가장 까다로운 작업은 Google Cloud의 NVIDIA GPU에서 실행됩니다. Apple은 데이터가 저장되지 않고 요청 처리에만 사용된다고 밝힙니다. 이는 온디바이스 처리가 아니므로 "Apple Intelligence"와 "오프라인"은 서로 다른 주장으로 취급하십시오.',
-          '**이 가이드에서 Apple의 모델을 사용하는 앱:** [Locally AI](/ko/power-local-llm/locally-ai-review)(채팅 프런트엔드), [Compass - Local AI](/ko/power-local-llm/compass-local-ai-review)(채팅과 스크린샷 OCR), [Pajdo](/ko/power-local-llm/pajdo-review)(Apple 건강 질문), [LocalMindAI](/ko/power-local-llm/localmindai-review)(Apple의 모델 또는 내려받은 모델), [Noema](/ko/power-local-llm/noema-review)와 [Reins](/ko/power-local-llm/reins-review)(Apple Foundation Models를 백엔드 중 하나로 사용), [Hillnote](/ko/power-local-llm/hillnote-review)(노트), 그리고 자체 3B 모델을 내장하지만 Apple Intelligence 호환 기기를 요구하는 [AI on Device](/ko/power-local-llm/ai-on-device-review).',
+          '**이 가이드에서 Apple의 모델을 사용하는 앱:** [Locally AI](/ko/power-local-llm/locally-ai-review)(채팅 프런트엔드), [Compass - Local AI](/ko/power-local-llm/compass-local-ai-review)(채팅과 스크린샷 OCR), [Pajdo](/ko/power-local-llm/pajdo-review)(Apple 건강 질문), [LocalMindAI](/ko/power-local-llm/localmindai-review)(Apple의 모델 또는 내려받은 모델), [Noema](/ko/power-local-llm/noema-review)와 [Reins](/ko/power-local-llm/reins-review)(Apple Foundation Models를 백엔드 중 하나로 사용), [Hillnote](/ko/power-local-llm/hillnote-review)(노트), 그리고 자체 3B 모델을 내장하지만 Apple Intelligence 호환 기기를 요구하는 [AI on Device](/ko/power-local-llm/ai-on-device-review). 2026년 12월 19일 현재 Compass는 App Store에서 찾을 수 없었습니다.',
         ],
         callouts: [
           {
@@ -11347,7 +11331,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**이 앱들은 더 좁은 필요를 채웁니다. 1회 결제 채팅, Apple 모델 전용 채팅, 페르소나, 오픈소스 프라이버시 프로젝트, 온디바이스와 클라우드를 섞은 하이브리드입니다.** 하이브리드 앱은 온디바이스 모드에 머무는 동안에만 로컬이므로 하이브리드 관련 경고를 특히 확인하십시오.',
         items: [
           '[Polyaura Cloak (구 Cloak: Local AI)](/ko/power-local-llm/cloak-local-ai-review): 한 번 결제(미국 스토어 $19.99), 추천 모델 하나를 내려받고, iPhone에서 음성 메모와 사진, 위치, 음성 메모로 만든 주간 요약을 추가합니다. 한계: 모델 선택기가 없고 모델 이름이 공개되어 있지 않습니다.',
-          '[Compass - Local AI](/ko/power-local-llm/compass-local-ai-review): 무료, 기기에서 Apple Intelligence로 답하고 온디바이스 OCR로 스크린샷을 읽으며, iOS 또는 iPadOS 26이 필요합니다. 한계: 웹 검색은 선택 사항이며, 켜면 질의를 DuckDuckGo 또는 Brave로 보냅니다.',
           '[AI on Device](/ko/power-local-llm/ai-on-device-review): 한 번 $4.99, 2비트로 양자화한 3B 모델, iOS 26과 Apple Intelligence 호환 기기가 필요합니다. 한계: 2025년 10월 13일 이후 업데이트가 없으므로 업데이트가 뜸한 앱으로 보십시오.',
           '[Haplo AI](/ko/power-local-llm/haplo-ai-review): Qwen, Phi 같은 오픈 모델을 내려받아 채팅, 이미지 입력, 이미지 생성을 하며 계정이 필요 없습니다. 한계: 유료 앱이며, 우리 리뷰는 공개 자료에 근거합니다.',
           '[Oscilla](/ko/power-local-llm/oscilla-review): 무료, 오픈 모델 40개 이상, 실시간 음성, 내장 메모리, 웹 검색, 파일·이미지 분석 기능이 있으며, Apple의 "Data Not Collected" 라벨이 붙어 있습니다. 한계: iOS 26 이상, 클로즈드 소스이며, 2026년 5월 21일 이후 업데이트가 없습니다.',
@@ -11397,7 +11380,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**여러 iPhone 앱이 질문과 함께 이미지를 받아 기기에서 답하지만, 소형 비전 모델은 클라우드 모델보다 실수가 많습니다.** 경로는 두 가지입니다. 내려받은 비전-언어 모델(모델이 사진을 직접 읽음)과 시스템 OCR에 텍스트 모델을 더하는 방식(폰이 텍스트를 추출하고 모델이 답함)입니다. Apple의 iOS 27 개발자 가이드는 Foundation Models 프레임워크가 이제 이미지를 텍스트와 함께 받으며 모델이 기기에서 OCR, 바코드 읽기 같은 Vision 도구를 호출할 수 있다고 설명합니다.',
         items: [
           '[Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review): Gemma 4 모델로 이미지 질문과 Audio Scribe. 한계: LiteRT-LM 모델만 지원하며, Google이 밝히는 메모리 수치는 제조사 수치이지 PromptQuorum의 측정값이 아닙니다.',
-          '[Compass - Local AI](/ko/power-local-llm/compass-local-ai-review): 첨부한 스크린샷을 온디바이스 OCR로 읽고 Apple Intelligence로 답합니다. 한계: OCR은 텍스트를 읽을 뿐 장면을 설명하지 않으며, iOS 또는 iPadOS 26이 필요합니다.',
           '[Oscilla](/ko/power-local-llm/oscilla-review): 목록 기준 MiniCPM-V 같은 비전 지원 모델로 파일·이미지 분석. 한계: iOS 26 이상이며 2026년 5월 21일 이후 업데이트가 없습니다.',
           '[Haplo AI](/ko/power-local-llm/haplo-ai-review): 한 앱에서 이미지 입력과 이미지 생성. 한계: 우리 리뷰는 공개 자료에 근거하므로 모델 품질은 측정되지 않았습니다.',
           '[Ensu](/ko/power-local-llm/ensu-review): 내려받은 모델로 이미지 입력, 무료 오픈소스. 한계: 버전 0.x이며 제작사는 아직 대형 클라우드 도구와 대등하지 않다고 밝힙니다.',
@@ -11831,7 +11813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             '가지고 있는 기기': 'Apple Intelligence 지원 폰',
             '원하는 것': '모델 다운로드 없이',
-            '여기서 시작': 'Compass 또는 Locally AI(Apple 모델)',
+            '여기서 시작': 'Locally AI(Apple 모델)',
           },
           {
             '가지고 있는 기기': '모든 iPhone',

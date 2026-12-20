@@ -1341,7 +1341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'À lire aussi',
         items: [
-          '[Test de Reins](/fr/power-local-llm/reins-review) — un autre client iPhone pour votre serveur.',
+          '[Test de l\'application Reins](/fr/power-local-llm/reins-review) — un autre client iPhone pour votre serveur.',
           '[L’IA locale sur iPhone](/fr/power-local-llm/local-ai-on-iphone-guide) — ce qui marche sur le téléphone ou non.',
           '[Les meilleures applis d’IA locale pour iPhone](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama complet.',
           '[L’annuaire complet des logiciels LLM locaux](/fr/directory) — d’autres outils d’IA locale.',
