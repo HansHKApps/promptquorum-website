@@ -2079,6 +2079,11 @@
     "urlSlug": "deepchat-review",
     "url": "/power-local-llm/deepchat-review"
   },
+  "open-notebook": {
+    "cluster": "power-local-llm",
+    "urlSlug": "open-notebook-review",
+    "url": "/power-local-llm/open-notebook-review"
+  },
   "frigate": {
     "cluster": "power-local-llm",
     "urlSlug": "frigate-review",

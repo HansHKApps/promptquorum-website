@@ -392,6 +392,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'webai':                                  'webai',
   'local-ai-nuracode':                      'local-ai-nuracode',
   'rowboat':                                'rowboat',
+  'open-notebook':                          'open-notebook',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
