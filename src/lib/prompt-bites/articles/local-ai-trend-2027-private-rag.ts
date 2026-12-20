@@ -8,12 +8,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/local-ai-trend-2027-private-rag-overview-hero-en.webp',
     title: 'Local AI Trends 2027, Part 4 of 10: Private RAG Is on Track to Become Default Infrastructure',
     seoTitle: 'Local AI Trends 2027 Part 4: Private RAG Infrastructure',
-    metaDescription: 'Why private RAG is on track to be standard company AI infrastructure by 2027 (a forecast), driven by data growth and compliance, with 2026 evidence.',
+    metaDescription: 'Private RAG is on track to be standard company AI by 2027 (a forecast): data growth, compliance, on-premises vs private cloud, and 2026 evidence.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-20',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
-    last_full_refresh: '2026-10-19',
+    next_refresh_due: '2027-06-20',
+    last_full_refresh: '2026-12-20',
     current_models_mentioned: [
       'EmbeddingGemma',
       'Gemma 4',
@@ -24,11 +24,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Engineering leaders and compliance teams deciding whether to formalize a private RAG infrastructure roadmap',
     siblingBites: ['local-ai-trend-2027-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Private retrieval-augmented generation (RAG) is on track to shift from a novelty technique into a standard piece of company AI infrastructure by 2027, as internal document volumes keep growing and compliance teams push back on sending proprietary data to external model APIs.</strong> This is Part 4 of a 10-part Local AI Trends 2027 series. Early-2026 evidence is directional and mixed: Gartner warns that projects without AI-ready data get abandoned, while a small VentureBeat panel shows retrieval being rebuilt toward hybrid stacks. Two related trends covered elsewhere in the series are <a href="/prompt-bites/local-ai-trend-2027-local-agentic-ai">Local Agentic AI</a> and <a href="/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">Data Sovereignty and Compliance</a>. This article stays at the level of the industry-wide shift — for embedding-model picks, tool comparisons, and step-by-step RAG setup, see the linked guides further down.',
+    leadAnswerBlock: '<strong>Private retrieval-augmented generation (RAG) is on track to become standard company AI infrastructure by 2027. This is a forecast: growing internal document volume and compliance pressure around external model APIs push it, while early-2026 evidence stays mixed.</strong>',
     quickAnswerTop: {
       en: {
         question: 'Will private RAG become standard company AI infrastructure by 2027?',
-        answer: 'Private retrieval-augmented generation (RAG) looks set to move from a novelty technique into standard company AI infrastructure by 2027, as internal document volumes grow faster than manual search can handle and compliance teams push back on sending proprietary data to external model APIs. Gartner warns that through 2026 organizations will abandon 60% of AI projects unsupported by AI-ready data, which makes the data and retrieval layer the part to get right. Early-2026 survey data is mixed: a small VentureBeat panel found enterprises moving toward hybrid retrieval, and a rising share of respondents reporting no RAG in production. This is a directional industry trend, not a guarantee for every company, and it does not replace the need to choose a specific embedding model or RAG tool for a given deployment.',
+        answer: 'Private retrieval-augmented generation (RAG) looks set to move from a novelty technique into standard company AI infrastructure by 2027, as internal document volumes grow faster than manual search can handle and sending proprietary data to external model APIs raises compliance questions. Gartner warns that through 2026 organizations will abandon 60% of AI projects unsupported by AI-ready data, which makes the data and retrieval layer the part to get right. Early-2026 survey data is mixed: a small VentureBeat panel found enterprises moving toward hybrid retrieval, and a rising share of respondents reporting no RAG in production. This is a directional industry trend, not a guarantee for every company, and it does not replace the need to choose a specific embedding model or RAG tool for a given deployment.',
         bullets: [
           'Follows the same path enterprise search and data warehousing took: pilot project, then shared infrastructure',
           'Driven by two forces: growing internal document volume and compliance pressure around external data sharing',
@@ -36,7 +36,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Early-2026 signal is mixed: a small VentureBeat panel saw hybrid retrieval intent rise from 10.3% to 33.3% in a quarter, while 22.2% of respondents reported no production RAG by March',
           'Does not replace tool or embedding-model choices — see linked guides below for those decisions',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -49,7 +49,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Gartner warns that through 2026 organizations will abandon 60% of AI projects unsupported by AI-ready data — the data and retrieval layer is where projects succeed or stall',
           'The organizational sign of this shift: RAG stops being one team\'s project and becomes a shared retrieval layer that multiple internal applications call',
           'This article covers the macro trend only — for embedding-model picks, tool comparisons, and step-by-step RAG setup, see the linked guides below',
-          'Early-2026 evidence is directional and mixed (a VentureBeat panel of 45 to 58 respondents per month): hybrid retrieval intent rose from 10.3% to 33.3% in a quarter, and the panel recorded a lower share of mentions for standalone vector databases than for custom stacks (too small a sample to rank vendors)',
+          'Early-2026 evidence is directional and mixed (a VentureBeat panel of 45 to 58 respondents per month): hybrid retrieval intent rose from 10.3% to 33.3% in a quarter, and Weaviate, Milvus, Pinecone and Qdrant each lost adoption share over the quarter while custom stacks rose to 35.6% (too small a sample to rank vendors)',
+          'Private RAG can run on-premises, in a private cloud or as a managed service with private-processing terms; in every setup, user permissions need to apply at retrieval time',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Private RAG is projected to become standard company AI infrastructure by 2027, driven by growing internal document volume and compliance pressure against external model APIs.' },
@@ -58,12 +59,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       ragBecomesInfrastructure: {
         id: 'rag-becomes-infrastructure',
-        title: 'Private RAG Is Moving From Pilot Project to Standard Infrastructure',
+        title: 'Private RAG Is Likely to Move From Pilot Project to Standard Infrastructure',
         content: [
-          '**Retrieval-augmented generation over internal documents is following the same maturation path enterprise search and data warehousing followed a decade earlier: from ad hoc pilot to a standard layer every AI deployment assumes exists.** The strongest evidence concerns data readiness: Gartner (26 February 2025) predicts that through 2026 organizations will abandon 60% of AI projects unsupported by AI-ready data, and its survey of 1,203 data management leaders found that 63% either lack the right data management practices for AI or are unsure whether they have them. Retrieval is the layer that connects an organization\'s documents to a model, so that is where weak data readiness shows up.',
+          '**Retrieval-augmented generation over internal documents is following the same maturation path enterprise search and data warehousing followed a decade earlier: from ad hoc pilot to a standard layer every AI deployment assumes exists.** The strongest evidence concerns data readiness: Gartner (26 February 2025) predicts that through 2026 organizations will abandon 60% of AI projects unsupported by AI-ready data, and according to its survey of 1,203 data management leaders, 63% of organizations either lack the right data management practices for AI or are unsure whether they have them. Retrieval is the layer that connects an organization\'s documents to a model, so that is where weak data readiness shows up.',
           'The practical sign of this shift is organizational, not technical: RAG stops being a project one team builds for a single use case, and becomes shared infrastructure — a retrieval and indexing layer that multiple internal applications call, similar to how a company\'s internal search index or data warehouse serves many teams rather than one. Sourcing note: the data-readiness figures are Gartner\'s and the survey figures are VentureBeat\'s, both linked below; the expectation that private RAG becomes standard infrastructure by 2027 is PromptQuorum\'s reading of that evidence, not a quoted analyst forecast.',
           'This does not mean every company will have solved RAG well by 2027. It means the question shifts from "should we build this" to "which team owns the shared retrieval layer" — the same shift infrastructure like caching or logging pipelines went through once enough applications came to depend on them.',
-          '**The 2026 evidence is mixed, which fits a pilot-to-infrastructure path.** In a [VentureBeat panel](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) of organizations with 100+ employees (45 to 58 respondents per month, January to March 2026, which VentureBeat says to treat as directional), intent to adopt hybrid retrieval — dense embeddings, keyword search and reranking — rose from 10.3% to 33.3% in one quarter; custom stacks rose to 35.6% while the panel recorded a lower share of mentions for Weaviate, Milvus, Pinecone and Qdrant (with 45 to 58 respondents per month, too few to rank vendors); and 22.2% of respondents reported no production RAG by March, up from 8.6% in January. One reading: retrieval is being rebuilt toward shared, hybrid infrastructure, and many programs are still stuck before production.',
+          '**The 2026 evidence is mixed, which fits a pilot-to-infrastructure path.** In a [VentureBeat panel](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) of organizations with 100+ employees (45 to 58 respondents per month, January to March 2026, which VentureBeat says to treat as directional), intent to adopt hybrid retrieval — dense embeddings, keyword search and reranking — rose from 10.3% to 33.3% in one quarter; custom stacks rose to 35.6% while Weaviate, Milvus, Pinecone and Qdrant each lost adoption share in the panel (with 45 to 58 respondents per month, too few to rank vendors); and 22.2% of respondents reported no production RAG by March, up from 8.6% in January. One reading: retrieval is being rebuilt toward shared, hybrid infrastructure, and many programs are still stuck before production.',
+          'This is Part 4 of a 10-part Local AI Trends 2027 series. Two related trends covered elsewhere in the series are <a href="/prompt-bites/local-ai-trend-2027-local-agentic-ai">Local Agentic AI</a> and <a href="/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">Data Sovereignty and Compliance</a>. This article stays at the level of the industry-wide shift — for embedding-model picks, tool comparisons, and step-by-step RAG setup, see the linked guides further down.',
         ],
       },
       driversOfShift: {
@@ -72,8 +74,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Two separate pressures are converging on the same outcome: growing internal document volume, and tightening compliance requirements around where that data can go.</strong> Neither alone would necessarily force RAG into standard infrastructure — together, they make ad hoc, per-project retrieval setups increasingly impractical to keep rebuilding.',
           'On the data-growth side, the internal documents companies want AI systems to search — contracts, support tickets, internal wikis, engineering specs — accumulate faster than any manual search process can keep up with. Retrieval systems are the layer that makes that unstructured volume usable by AI applications rather than just stored. Context windows have grown too — Gemma 4\'s larger models offer 256K tokens and the [Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B) model card lists 262,144 tokens natively — but a larger window does not remove the need to choose which documents go into each request.',
-          'On the compliance side, sending proprietary internal documents to a third-party model API for every query raises data-residency and contractual exposure that legal and compliance teams increasingly flag before a project ships. Keeping the retrieval index, the embeddings, and the underlying documents inside a company\'s own infrastructure — rather than in a request sent externally — is the direct response to that exposure. Small local embedding models make that practical: Google\'s [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) (4 September 2025) has 308 million parameters, runs, according to Google, in under 200 MB of RAM when quantized and works without an internet connection.',
+          'On the compliance side, sending proprietary internal documents to a third-party model API for every query raises data-residency and contractual exposure that legal and compliance teams may need to review before a project ships. Keeping the retrieval index, the embeddings, and the underlying documents inside a company\'s own infrastructure — rather than in a request sent externally — is the direct response to that exposure. Small local embedding models make that practical: Google\'s [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) (4 September 2025) has 308 million parameters, runs, according to Google, in under 200 MB of RAM when quantized and works without an internet connection.',
           'Neither driver is specific to any particular embedding model or open-source tool — they are structural pressures on the industry as a whole, independent of which RAG stack a given company picks.',
+        ],
+      },
+      deploymentOptions: {
+        id: 'deployment-options',
+        title: 'Private RAG Runs On-Premises, in a Private Cloud or as a Managed Service',
+        content: [
+          '**Private RAG does not have to mean a server in your own building: it can run on-premises, in a private cloud or as a managed service whose terms meet your data boundary.** The deciding question is where documents, search index, embeddings, retrieved passages, prompts, answers, logs and backups are processed and stored, and who can access each of them.',
+          'On-premises keeps the runtime on your own hardware, and your team then owns patching, monitoring, backups and recovery. It is not safer by default; that depends on how well it is operated. A private cloud gives more control over networking and storage without owning the hardware, so provider terms and operator access need checking. With a managed service, check retention, logging and permission handling before uploading documents.',
+          'User permissions belong in the retrieval step: a passage that a user may not read should never reach the model. Microsoft describes one implementation, [document-level access control in Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview), where permission metadata filters results at query time. Changed or revoked access also has to reach the index, so test how long that takes.',
+          'German data protection authorities (the DSK) published [guidance on RAG systems](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) (German, October 2025). It notes that reference documents and vector database entries can be updated or deleted, and that RAG can in some cases allow on-premises operation. It also states that RAG does not change how the underlying model was trained and that each deployment needs its own legal assessment. This is not legal advice.',
         ],
       },
       whatThisMeansForTeams: {
@@ -101,7 +113,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Will longer-context models make RAG unnecessary by 2027?',
-            a: 'Unlikely to eliminate it. Context windows keep growing — Gemma 4\'s larger models offer 256K tokens and Qwen3.5 262,144 tokens natively — but retrieval keeps cost and latency lower by pulling only relevant document chunks into each request instead of resending an entire document set, and it lets a company update its knowledge base without retraining or resending the full corpus every time. We found no analyst forecast of RAG being replaced by longer context alone; most vendor documentation presents them as complementary rather than substitutes.',
+            a: 'Unlikely to eliminate it. Context windows keep growing — Gemma 4\'s larger models offer 256K tokens and Qwen3.5 262,144 tokens natively — but retrieval keeps cost and latency lower by pulling only relevant document chunks into each request instead of resending an entire document set, and it lets a company update its knowledge base without retraining or resending the full corpus every time. We found no analyst forecast of RAG being replaced by longer context alone; we treat the two as complementary rather than as substitutes.',
           },
           {
             q: 'What should a team do today if it hasn\'t started a private RAG deployment?',
@@ -110,6 +122,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'What does 2026 data say about private RAG adoption?',
             a: 'Little independent data exists. One small VentureBeat panel (January to March 2026, 45 to 58 respondents per month) found hybrid retrieval intent rising from 10.3% to 33.3% and 22.2% of respondents reporting no production RAG by March; VentureBeat itself calls the data directional.',
+          },
+          {
+            q: 'Does private RAG have to run on-premises?',
+            a: 'No. Private RAG can run on your own hardware, in a private cloud or as a managed service, as long as documents, index, prompts and logs stay within the boundary your organization has approved. On-premises gives the most control and also the most operating work: patching, monitoring, backups and recovery.',
           },
         ],
       },
@@ -121,6 +137,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[VentureBeat: The retrieval rebuild (29 April 2026)](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — hybrid retrieval intent, vector database share',
           '[Google: Introducing EmbeddingGemma (4 September 2025)](https://developers.googleblog.com/en/introducing-embeddinggemma/) — size, memory footprint, offline use',
           '[Hugging Face: Welcome Gemma 4 (2 April 2026)](https://huggingface.co/blog/gemma4) — model sizes and context lengths',
+          '[German DSK: data protection aspects of RAG systems (October 2025, German)](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) — permissions, deletion, limits',
+          '[Microsoft: Document-level access control in Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) — permission filtering at query time',
         ],
       },
     },
@@ -131,12 +149,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/local-ai-trend-2027-private-rag-overview-hero-de.webp',
     title: 'Local AI Trends 2027, Teil 4 von 10: Private RAG ist auf dem Weg zur Standardinfrastruktur',
     seoTitle: 'Local AI Trends 2027 Teil 4: Private RAG Infrastruktur',
-    metaDescription: 'Warum privates Retrieval-Augmented Generation bis 2027 voraussichtlich zur Standard-KI-Infrastruktur wird (Prognose): Datenwachstum und Compliance-Druck, mit Belegen aus 2026.',
+    metaDescription: 'Private RAG on-prem oder Private Cloud? Warum es bis 2027 voraussichtlich Standard-KI-Infrastruktur wird (Prognose), mit Belegen aus dem Jahr 2026.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-20',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
-    last_full_refresh: '2026-10-19',
+    next_refresh_due: '2027-06-20',
+    last_full_refresh: '2026-12-20',
     current_models_mentioned: [
       'EmbeddingGemma',
       'Gemma 4',
@@ -147,11 +165,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Engineering-Verantwortliche und Compliance-Teams, die entscheiden, ob eine private RAG-Infrastruktur-Roadmap formalisiert werden soll',
     siblingBites: ['local-ai-trend-2027-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Private Retrieval-Augmented Generation (RAG) ist auf dem Weg, sich bis 2027 von einer Nischentechnik zu einem festen Bestandteil der Unternehmens-KI-Infrastruktur zu entwickeln, da interne Dokumentenmengen weiter wachsen und Compliance-Teams zunehmend Widerstand leisten, wenn vertrauliche Daten an externe Modell-APIs gesendet werden sollen.</strong> Dies ist Teil 4 einer 10-teiligen Serie „Local AI Trends 2027“. Die Evidenz von Anfang 2026 ist richtungsweisend und gemischt: Gartner warnt, dass Projekte ohne KI-fähige Daten aufgegeben werden, während ein kleines VentureBeat-Panel zeigt, dass Retrieval auf hybride Stacks umgebaut wird. Zwei verwandte Trends aus derselben Serie sind <a href="/de/prompt-bites/local-ai-trend-2027-local-agentic-ai">Local Agentic AI</a> und <a href="/de/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">Datensouveränität und Compliance</a>. Dieser Artikel bleibt auf der Ebene des branchenweiten Wandels — für Embedding-Modell-Empfehlungen, Tool-Vergleiche und Schritt-für-Schritt-RAG-Setups siehe die verlinkten Leitfäden weiter unten.',
+    leadAnswerBlock: '<strong>Private Retrieval-Augmented Generation (RAG) ist auf dem Weg, bis 2027 Standard-KI-Infrastruktur in Unternehmen zu werden. Das ist eine Prognose: wachsende Dokumentenmengen und Compliance-Druck gegen externe Modell-APIs treiben den Wandel, die Belege von Anfang 2026 bleiben gemischt.</strong>',
     quickAnswerTop: {
       de: {
         question: 'Wird private RAG bis 2027 zur Standard-KI-Infrastruktur von Unternehmen?',
-        answer: 'Privates Retrieval-Augmented Generation (RAG) dürfte bis 2027 von einer Neuheit zur Standard-KI-Infrastruktur im Unternehmen werden, weil interne Dokumentenmengen schneller wachsen, als manuelle Suche bewältigen kann, und Compliance-Teams sich dagegen wehren, proprietäre Daten an externe Modell-APIs zu senden. Gartner warnt, dass Organisationen bis Ende 2026 60 % der KI-Projekte aufgeben werden, die nicht durch KI-fähige Daten gestützt sind — die Daten- und Retrieval-Schicht ist also der Teil, den man richtig machen muss. Die Umfragedaten von Anfang 2026 sind gemischt: Ein kleines VentureBeat-Panel sah Unternehmen auf dem Weg zu hybridem Retrieval und einen wachsenden Anteil von Befragten ohne RAG im Produktivbetrieb. Das ist ein richtungsweisender Branchentrend, keine Garantie für jedes Unternehmen, und er ersetzt nicht die Wahl eines konkreten Embedding-Modells oder RAG-Tools für eine bestimmte Bereitstellung.',
+        answer: 'Privates Retrieval-Augmented Generation (RAG) dürfte bis 2027 von einer Neuheit zur Standard-KI-Infrastruktur im Unternehmen werden, weil interne Dokumentenmengen schneller wachsen, als manuelle Suche bewältigen kann, und das Senden proprietärer Daten an externe Modell-APIs Compliance-Fragen aufwirft. Gartner warnt, dass Organisationen bis Ende 2026 60 % der KI-Projekte aufgeben werden, die nicht durch KI-fähige Daten gestützt sind — die Daten- und Retrieval-Schicht ist also der Teil, den man richtig machen muss. Die Umfragedaten von Anfang 2026 sind gemischt: Ein kleines VentureBeat-Panel sah Unternehmen auf dem Weg zu hybridem Retrieval und einen wachsenden Anteil von Befragten ohne RAG im Produktivbetrieb. Das ist ein richtungsweisender Branchentrend, keine Garantie für jedes Unternehmen, und er ersetzt nicht die Wahl eines konkreten Embedding-Modells oder RAG-Tools für eine bestimmte Bereitstellung.',
         bullets: [
           'Folgt demselben Weg wie Enterprise Search und Data Warehousing: erst Pilotprojekt, dann gemeinsame Infrastruktur',
           'Getrieben von zwei Kräften: wachsendes internes Dokumentenvolumen und Compliance-Druck rund um die Weitergabe von Daten nach außen',
@@ -159,7 +177,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Das Signal von Anfang 2026 ist gemischt: Ein kleines VentureBeat-Panel sah die Absicht zu hybridem Retrieval binnen eines Quartals von 10,3 % auf 33,3 % steigen, während 22,2 % der Befragten bis März kein RAG im Produktivbetrieb hatten',
           'Ersetzt keine Tool- oder Embedding-Modell-Entscheidungen — dafür siehe die verlinkten Leitfäden unten',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -172,7 +190,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Gartner warnt, dass Organisationen bis Ende 2026 60 % der KI-Projekte aufgeben werden, die nicht durch KI-fähige Daten gestützt sind — in der Daten- und Retrieval-Schicht entscheidet sich, ob Projekte gelingen oder stocken',
           'Das organisatorische Zeichen dieses Wandels: RAG hört auf, das Projekt eines einzelnen Teams zu sein, und wird zu einer gemeinsamen Retrieval-Schicht, die mehrere interne Anwendungen nutzen',
           'Dieser Artikel behandelt nur den Makrotrend — für Embedding-Modell-Empfehlungen, Tool-Vergleiche und Schritt-für-Schritt-RAG-Setups siehe die verlinkten Leitfäden unten',
-          'Die Evidenz von Anfang 2026 ist richtungsweisend und gemischt (VentureBeat-Panel mit 45 bis 58 Befragten pro Monat): Die Absicht zu hybridem Retrieval stieg binnen eines Quartals von 10,3 % auf 33,3 %, und das Panel verzeichnete für eigenständige Vektordatenbanken einen geringeren Anteil an Nennungen als für Eigenbau-Stacks (Stichprobe zu klein, um Anbieter zu ranken)',
+          'Die Evidenz von Anfang 2026 ist richtungsweisend und gemischt (VentureBeat-Panel mit 45 bis 58 Befragten pro Monat): Die Absicht zu hybridem Retrieval stieg binnen eines Quartals von 10,3 % auf 33,3 %, und Weaviate, Milvus, Pinecone und Qdrant verloren im Quartalsverlauf jeweils Anteile bei der Nutzung, während Eigenbau-Stacks auf 35,6 % stiegen (Stichprobe zu klein, um Anbieter zu ranken)',
+          'Private RAG kann on-prem, in einer Private Cloud oder als Managed Service mit passenden Verarbeitungsbedingungen laufen; in jedem Fall müssen Nutzerrechte schon beim Retrieval greifen',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Private RAG wird bis 2027 voraussichtlich zur Standard-KI-Infrastruktur von Unternehmen, getrieben von wachsendem internem Dokumentenvolumen und Compliance-Druck gegen externe Modell-APIs.' },
@@ -181,12 +200,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       ragBecomesInfrastructure: {
         id: 'rag-becomes-infrastructure',
-        title: 'Private RAG entwickelt sich vom Pilotprojekt zur Standardinfrastruktur',
+        title: 'Private RAG dürfte sich vom Pilotprojekt zur Standardinfrastruktur entwickeln',
         content: [
-          '**Retrieval-Augmented Generation über interne Dokumente folgt demselben Reifungsweg, den Enterprise Search und Data Warehousing ein Jahrzehnt zuvor genommen haben: vom Ad-hoc-Pilot zu einer Standardschicht, die jede KI-Bereitstellung voraussetzt.** Die stärkste Evidenz betrifft die Datenreife: Gartner (26. Februar 2025) prognostiziert, dass Organisationen bis Ende 2026 60 % der KI-Projekte aufgeben werden, die nicht durch KI-fähige Daten gestützt sind, und laut seiner Umfrage unter 1.203 Verantwortlichen für Datenmanagement haben 63 % entweder nicht die richtigen Datenmanagement-Praktiken für KI oder sind unsicher, ob sie sie haben. Retrieval ist die Schicht, die die Dokumente einer Organisation mit einem Modell verbindet — dort zeigt sich mangelnde Datenreife.',
+          '**Retrieval-Augmented Generation über interne Dokumente folgt demselben Reifungsweg, den Enterprise Search und Data Warehousing ein Jahrzehnt zuvor genommen haben: vom Ad-hoc-Pilot zu einer Standardschicht, die jede KI-Bereitstellung voraussetzt.** Die stärkste Evidenz betrifft die Datenreife: Gartner (26. Februar 2025) prognostiziert, dass Organisationen bis Ende 2026 60 % der KI-Projekte aufgeben werden, die nicht durch KI-fähige Daten gestützt sind, und laut seiner Umfrage unter 1.203 Verantwortlichen für Datenmanagement haben 63 % der Organisationen entweder nicht die richtigen Datenmanagement-Praktiken für KI oder sind unsicher, ob sie sie haben. Retrieval ist die Schicht, die die Dokumente einer Organisation mit einem Modell verbindet — dort zeigt sich mangelnde Datenreife.',
           'Das praktische Zeichen dieses Wandels ist organisatorisch, nicht technisch: RAG hört auf, ein Projekt zu sein, das ein Team für einen einzelnen Anwendungsfall baut, und wird zu gemeinsamer Infrastruktur — einer Retrieval- und Indexierungsschicht, die mehrere interne Anwendungen nutzen, ähnlich wie der interne Suchindex oder das Data Warehouse eines Unternehmens vielen Teams statt nur einem dient. Hinweis zur Quellenlage: Die Zahlen zur Datenreife stammen von Gartner, die Umfragewerte von VentureBeat; beide sind unten verlinkt. Die Erwartung, dass privates RAG bis 2027 zur Standardinfrastruktur wird, ist PromptQuorums Lesart dieser Belege, keine zitierte Analystenprognose.',
           'Das bedeutet nicht, dass jedes Unternehmen RAG bis 2027 gut gelöst haben wird. Es bedeutet, dass sich die Frage von „sollen wir das bauen" zu „welches Team besitzt die gemeinsame Retrieval-Schicht" verschiebt — denselben Wandel, den Infrastruktur wie Caching- oder Logging-Pipelines durchlief, sobald genügend Anwendungen von ihnen abhingen.',
-          '**Die Evidenz von 2026 ist gemischt, was zu einem Weg vom Pilot zur Infrastruktur passt.** In einem [VentureBeat-Panel](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) von Organisationen mit mehr als 100 Beschäftigten (45 bis 58 Befragte pro Monat, Januar bis März 2026; VentureBeat empfiehlt, die Daten als richtungsweisend zu behandeln) stieg die Absicht, hybrides Retrieval — dichte Embeddings, Stichwortsuche und Reranking — einzuführen, binnen eines Quartals von 10,3 % auf 33,3 %; Eigenbau-Stacks stiegen auf 35,6 %, während das Panel für Weaviate, Milvus, Pinecone und Qdrant einen geringeren Anteil an Nennungen verzeichnete (bei 45 bis 58 Befragten pro Monat zu wenig, um Anbieter zu ranken); und 22,2 % der Befragten gaben an, bis März kein RAG im Produktivbetrieb zu haben, nach 8,6 % im Januar. Eine Lesart: Retrieval wird zu gemeinsamer, hybrider Infrastruktur umgebaut, und viele Programme stecken noch vor der Produktion fest.',
+          '**Die Evidenz von 2026 ist gemischt, was zu einem Weg vom Pilot zur Infrastruktur passt.** In einem [VentureBeat-Panel](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) von Organisationen mit mehr als 100 Beschäftigten (45 bis 58 Befragte pro Monat, Januar bis März 2026; VentureBeat empfiehlt, die Daten als richtungsweisend zu behandeln) stieg die Absicht, hybrides Retrieval — dichte Embeddings, Stichwortsuche und Reranking — einzuführen, binnen eines Quartals von 10,3 % auf 33,3 %; Eigenbau-Stacks stiegen auf 35,6 %, während Weaviate, Milvus, Pinecone und Qdrant im Panel jeweils Anteile bei der Nutzung verloren (bei 45 bis 58 Befragten pro Monat zu wenig, um Anbieter zu ranken); und 22,2 % der Befragten gaben an, bis März kein RAG im Produktivbetrieb zu haben, nach 8,6 % im Januar. Eine Lesart: Retrieval wird zu gemeinsamer, hybrider Infrastruktur umgebaut, und viele Programme stecken noch vor der Produktion fest.',
+          'Dies ist Teil 4 einer 10-teiligen Serie „Local AI Trends 2027“. Zwei verwandte Trends aus derselben Serie sind <a href="/de/prompt-bites/local-ai-trend-2027-local-agentic-ai">Local Agentic AI</a> und <a href="/de/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">Datensouveränität und Compliance</a>. Dieser Artikel bleibt auf der Ebene des branchenweiten Wandels — für Embedding-Modell-Empfehlungen, Tool-Vergleiche und Schritt-für-Schritt-RAG-Setups siehe die verlinkten Leitfäden weiter unten.',
         ],
       },
       driversOfShift: {
@@ -195,8 +215,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Zwei getrennte Druckfaktoren laufen auf dasselbe Ergebnis zu: wachsendes internes Dokumentenvolumen und schärfere Compliance-Anforderungen darüber, wohin diese Daten gelangen dürfen.</strong> Keiner der beiden würde allein zwangsläufig RAG zur Standardinfrastruktur machen — zusammen machen sie es zunehmend unpraktisch, Ad-hoc-Retrieval-Setups pro Projekt immer wieder neu zu bauen.',
           'Beim Datenwachstum sammeln sich die internen Dokumente, die Unternehmen von KI-Systemen durchsuchen lassen wollen — Verträge, Support-Tickets, interne Wikis, Engineering-Spezifikationen — schneller an, als ein manueller Suchprozess mithalten kann. Retrieval-Systeme sind die Schicht, die dieses unstrukturierte Volumen für KI-Anwendungen nutzbar macht, statt es nur zu speichern. Auch die Kontextfenster sind gewachsen — die größeren Gemma-4-Modelle bieten 256K Token, und die Modellkarte von [Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B) nennt nativ 262.144 Token —, ein größeres Fenster ersetzt aber nicht die Auswahl, welche Dokumente in die jeweilige Anfrage gehören.',
-          'Beim Compliance-Aspekt erhöht das Senden vertraulicher interner Dokumente an eine Dritt-Modell-API bei jeder Anfrage die Risiken bei Datenresidenz und Vertragsgestaltung, die Rechts- und Compliance-Teams zunehmend vor dem Start eines Projekts anmahnen. Die Retrieval-Index, die Embeddings und die zugrunde liegenden Dokumente in der eigenen Infrastruktur des Unternehmens zu belassen — statt sie in einer nach außen gesendeten Anfrage — ist die direkte Antwort auf dieses Risiko. Kleine lokale Embedding-Modelle machen das praktikabel: Googles [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) (4. September 2025) hat 308 Millionen Parameter, läuft laut Google quantisiert mit weniger als 200 MB RAM und funktioniert ohne Internetverbindung.',
+          'Beim Compliance-Aspekt erhöht das Senden vertraulicher interner Dokumente an eine Dritt-Modell-API bei jeder Anfrage die Risiken bei Datenresidenz und Vertragsgestaltung, die Rechts- und Compliance-Teams gegebenenfalls vor dem Start eines Projekts prüfen müssen. Den Retrieval-Index, die Embeddings und die zugrunde liegenden Dokumente in der eigenen Infrastruktur des Unternehmens zu belassen — statt sie in einer nach außen gesendeten Anfrage — ist die direkte Antwort auf dieses Risiko. Kleine lokale Embedding-Modelle machen das praktikabel: Googles [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) (4. September 2025) hat 308 Millionen Parameter, läuft laut Google quantisiert mit weniger als 200 MB RAM und funktioniert ohne Internetverbindung.',
           'Keiner der beiden Treiber ist an ein bestimmtes Embedding-Modell oder Open-Source-Tool gebunden — es sind strukturelle Druckfaktoren auf die gesamte Branche, unabhängig davon, welchen RAG-Stack ein Unternehmen wählt.',
+        ],
+      },
+      deploymentOptions: {
+        id: 'deployment-options',
+        title: 'Private RAG läuft on-prem, in der Private Cloud oder als Managed Service',
+        content: [
+          '**Private RAG heißt nicht zwingend Server im eigenen Haus: Es kann on-prem, in einer Private Cloud oder als Managed Service laufen, dessen Bedingungen zu Ihrer Datengrenze passen.** Entscheidend ist, wo Dokumente, Suchindex, Embeddings, gefundene Textstellen, Prompts, Antworten, Protokolle und Backups verarbeitet und gespeichert werden und wer jeweils darauf zugreifen kann.',
+          'On-prem hält die Laufzeit auf eigener Hardware; dann verantwortet Ihr Team Updates, Monitoring, Backups und Wiederherstellung. Sicherer ist das nicht automatisch, sondern nur bei guter Betriebsführung. Eine RAG-Lösung in der Private Cloud bietet mehr Kontrolle über Netzwerk und Speicher ohne eigene Hardware; dabei sind Anbieterbedingungen und Betreiberzugriff zu prüfen. Bei Managed Services sollten Sie Aufbewahrung, Protokollierung und Rechteverwaltung klären, bevor Sie Dokumente hochladen.',
+          'Nutzerrechte gehören in den Retrieval-Schritt: Eine Textstelle, die jemand nicht lesen darf, sollte das Modell gar nicht erreichen. Microsoft beschreibt eine Umsetzung, die [Zugriffskontrolle auf Dokumentebene in Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) (englisch), bei der Berechtigungsmetadaten die Treffer zur Abfragezeit filtern. Auch geänderte oder entzogene Rechte müssen im Index ankommen; testen Sie, wie lange das dauert.',
+          'Die Datenschutzkonferenz (DSK) hat eine [Orientierungshilfe zu RAG-Systemen](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) veröffentlicht (Stand Oktober 2025). Demnach lassen sich Referenzdokumente und Einträge der Vektordatenbank aktualisieren oder löschen, und RAG kann in manchen Fällen einen On-Premises-Betrieb ermöglichen. Zugleich ändert RAG nichts daran, wie das zugrunde liegende Modell trainiert wurde; jeder Einsatz ist im Einzelfall zu bewerten. Dies ist keine Rechtsberatung.',
         ],
       },
       whatThisMeansForTeams: {
@@ -224,7 +254,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Machen Modelle mit längerem Kontext RAG bis 2027 überflüssig?',
-            a: 'Unwahrscheinlich. Die Kontextfenster wachsen weiter — die größeren Gemma-4-Modelle bieten 256K Token, Qwen3.5 nativ 262.144 Token —, aber Retrieval hält Kosten und Latenz niedriger, indem nur relevante Dokumentabschnitte in jede Anfrage geladen werden, statt jedes Mal ein ganzes Dokumentenset erneut zu senden, und ein Unternehmen kann seine Wissensbasis aktualisieren, ohne neu zu trainieren oder den gesamten Korpus jedes Mal erneut zu senden. Wir haben keine Analystenprognose gefunden, dass RAG allein durch längeren Kontext ersetzt wird; die meiste Anbieterdokumentation stellt beide Techniken als komplementär dar, nicht als Ersatz füreinander.',
+            a: 'Unwahrscheinlich. Die Kontextfenster wachsen weiter — die größeren Gemma-4-Modelle bieten 256K Token, Qwen3.5 nativ 262.144 Token —, aber Retrieval hält Kosten und Latenz niedriger, indem nur relevante Dokumentabschnitte in jede Anfrage geladen werden, statt jedes Mal ein ganzes Dokumentenset erneut zu senden, und ein Unternehmen kann seine Wissensbasis aktualisieren, ohne neu zu trainieren oder den gesamten Korpus jedes Mal erneut zu senden. Wir haben keine Analystenprognose gefunden, dass RAG allein durch längeren Kontext ersetzt wird; wir betrachten beide Techniken als komplementär, nicht als Ersatz füreinander.',
           },
           {
             q: 'Was sollte ein Team heute tun, wenn es noch keine private RAG-Implementierung begonnen hat?',
@@ -234,6 +264,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             q: 'Was sagen die Daten von 2026 zur Einführung von privatem RAG?',
             a: 'Es gibt wenige unabhängige Daten. Ein kleines VentureBeat-Panel (Januar bis März 2026, 45 bis 58 Befragte pro Monat) sah die Absicht zu hybridem Retrieval von 10,3 % auf 33,3 % steigen, und 22,2 % der Befragten gaben an, bis März kein RAG im Produktivbetrieb zu haben; VentureBeat selbst bezeichnet die Daten als richtungsweisend.',
           },
+          {
+            q: 'Muss Private RAG on-prem laufen oder reicht eine Private Cloud?',
+            a: 'Nein, on-prem ist nicht zwingend. Private RAG kann auf eigener Hardware, in einer Private Cloud oder als Managed Service laufen, solange Dokumente, Index, Prompts und Protokolle innerhalb der von Ihrer Organisation freigegebenen Grenze bleiben. On-prem bietet die meiste Kontrolle, verlangt aber auch den meisten Betriebsaufwand.',
+          },
         ],
       },
       sources: {
@@ -241,9 +275,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Quellen',
         items: [
           '[Gartner: Fehlende KI-fähige Daten gefährden KI-Projekte (26. Februar 2025)](https://www.gartner.com/en/newsroom/press-releases/2025-02-26-lack-of-ai-ready-data-puts-ai-projects-at-risk) — Prognose zu 60 % Projektabbrüchen, Umfrage unter 1.203 Verantwortlichen',
-          '[VentureBeat: The retrieval rebuild (29. April 2026)](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — Absicht zu hybridem Retrieval, Marktanteile von Vektordatenbanken',
+          '[VentureBeat: The retrieval rebuild (29. April 2026)](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — Absicht zu hybridem Retrieval, Anteile der Vektordatenbanken im Panel',
           '[Google: Introducing EmbeddingGemma (4. September 2025)](https://developers.googleblog.com/en/introducing-embeddinggemma/) — Größe, Speicherbedarf, Offline-Nutzung',
           '[Hugging Face: Welcome Gemma 4 (2. April 2026)](https://huggingface.co/blog/gemma4) — Modellgrößen und Kontextlängen',
+          '[DSK: Datenschutzrechtliche Besonderheiten generativer KI-Systeme mit RAG-Methode (Oktober 2025)](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) — Rechte, Löschung, Grenzen',
+          '[Microsoft: Document-level access control in Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) — Rechtefilter zur Abfragezeit',
         ],
       },
     },
@@ -254,12 +290,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/local-ai-trend-2027-private-rag-overview-hero-fr.webp',
     title: 'Local AI Trends 2027, Partie 4 sur 10 : le RAG privé est en passe de devenir une infrastructure par défaut',
     seoTitle: 'Local AI Trends 2027 Partie 4 : infrastructure RAG privée',
-    metaDescription: 'Pourquoi le RAG privé est en passe de devenir une infrastructure d\'IA standard d\'ici 2027 (prévision), sous la pression des données et de la conformité, avec les éléments de 2026.',
+    metaDescription: 'RAG privé on premise, cloud privé ou service géré : pourquoi il devrait devenir une infrastructure d\'IA standard d\'ici 2027 (prévision), faits de 2026.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-20',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
-    last_full_refresh: '2026-10-19',
+    next_refresh_due: '2027-06-20',
+    last_full_refresh: '2026-12-20',
     current_models_mentioned: [
       'EmbeddingGemma',
       'Gemma 4',
@@ -270,11 +306,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Responsables techniques et équipes conformité décidant de formaliser une feuille de route d\'infrastructure RAG privée',
     siblingBites: ['local-ai-trend-2027-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>La génération augmentée par récupération (RAG) privée est en voie de passer d\'une technique de niche à un élément standard de l\'infrastructure IA des entreprises d\'ici 2027, à mesure que le volume de documents internes continue de croître et que les équipes conformité résistent de plus en plus à l\'envoi de données propriétaires vers des API de modèles externes.</strong> Ceci est la Partie 4 d\'une série en 10 parties, Local AI Trends 2027. Les éléments de début 2026 sont indicatifs et contrastés : Gartner avertit que les projets sans données prêtes pour l\'IA sont abandonnés, tandis qu\'un petit panel de VentureBeat montre une récupération reconstruite vers des architectures hybrides. Deux tendances liées, traitées ailleurs dans la série, sont <a href="/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai">l\'IA agentique locale</a> et <a href="/fr/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">la souveraineté des données et la conformité</a>. Cet article reste au niveau du changement à l\'échelle du secteur — pour le choix d\'un modèle d\'embedding, des comparaisons d\'outils et une mise en place pas à pas du RAG, voir les guides liés plus bas.',
+    leadAnswerBlock: '<strong>Le RAG (génération augmentée par récupération) privé est en voie de devenir une infrastructure d\'IA standard en entreprise d\'ici 2027. C\'est une prévision : volume de documents et pression de conformité le poussent, tandis que les éléments de début 2026 restent contrastés.</strong>',
     quickAnswerTop: {
       fr: {
         question: 'Le RAG privé deviendra-t-il une infrastructure IA standard en entreprise d\'ici 2027 ?',
-        answer: 'Le RAG (génération augmentée par récupération) privé devrait passer d\'une technique nouvelle à une infrastructure d\'IA d\'entreprise standard d\'ici 2027, à mesure que les volumes de documents internes croissent plus vite que la recherche manuelle ne peut suivre et que les équipes de conformité s\'opposent à l\'envoi de données propriétaires à des API de modèles externes. Gartner avertit que, jusqu\'à fin 2026, les organisations abandonneront 60 % des projets d\'IA non soutenus par des données prêtes pour l\'IA, ce qui fait de la couche données et récupération la partie à réussir. Les données d\'enquête du début 2026 sont contrastées : un petit panel de VentureBeat a constaté un mouvement vers la récupération hybride et une part croissante de répondants sans RAG en production. C\'est une tendance sectorielle indicative, pas une garantie pour chaque entreprise, et elle ne remplace pas le choix d\'un modèle d\'embedding ou d\'un outil RAG précis pour un déploiement donné.',
+        answer: 'Le RAG (génération augmentée par récupération) privé devrait passer d\'une technique nouvelle à une infrastructure d\'IA d\'entreprise standard d\'ici 2027, à mesure que les volumes de documents internes croissent plus vite que la recherche manuelle ne peut suivre et que l\'envoi de données propriétaires à des API de modèles externes soulève des questions de conformité. Gartner avertit que, jusqu\'à fin 2026, les organisations abandonneront 60 % des projets d\'IA non soutenus par des données prêtes pour l\'IA, ce qui fait de la couche données et récupération la partie à réussir. Les données d\'enquête du début 2026 sont contrastées : un petit panel de VentureBeat a constaté un mouvement vers la récupération hybride et une part croissante de répondants sans RAG en production. C\'est une tendance sectorielle indicative, pas une garantie pour chaque entreprise, et elle ne remplace pas le choix d\'un modèle d\'embedding ou d\'un outil RAG précis pour un déploiement donné.',
         bullets: [
           'Suit le même chemin que la recherche d\'entreprise et les entrepôts de données : projet pilote, puis infrastructure partagée',
           'Porté par deux forces : le volume croissant de documents internes et la pression de conformité autour du partage de données avec l\'extérieur',
@@ -282,7 +318,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Signal contrasté début 2026 : un petit panel de VentureBeat a vu l\'intention d\'adopter la récupération hybride passer de 10,3 % à 33,3 % en un trimestre, tandis que 22,2 % des répondants n\'avaient pas de RAG en production en mars',
           'Ne remplace pas les choix d\'outils ou de modèles d\'embedding — voir les guides liés ci-dessous pour ces décisions',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -295,7 +331,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Gartner avertit que, jusqu\'à fin 2026, les organisations abandonneront 60 % des projets d\'IA non soutenus par des données prêtes pour l\'IA — la couche données et récupération est là où les projets réussissent ou calent',
           'Le signe organisationnel de ce changement : le RAG cesse d\'être le projet d\'une seule équipe et devient une couche de récupération partagée que plusieurs applications internes sollicitent',
           'Cet article couvre uniquement la tendance macro — pour le choix d\'un modèle d\'embedding, des comparaisons d\'outils et une mise en place pas à pas du RAG, voir les guides liés ci-dessous',
-          'Les éléments du début 2026 sont indicatifs et contrastés (panel VentureBeat de 45 à 58 répondants par mois) : l\'intention d\'adopter la récupération hybride est passée de 10,3 % à 33,3 % en un trimestre, et le panel a enregistré une part de mentions plus faible pour les bases vectorielles autonomes que pour les piles sur mesure (échantillon trop petit pour classer des éditeurs)',
+          'Les éléments du début 2026 sont indicatifs et contrastés (panel VentureBeat de 45 à 58 répondants par mois) : l\'intention d\'adopter la récupération hybride est passée de 10,3 % à 33,3 % en un trimestre, et Weaviate, Milvus, Pinecone et Qdrant ont chacun perdu en part d\'adoption sur le trimestre tandis que les piles sur mesure atteignaient 35,6 % (échantillon trop petit pour classer des éditeurs)',
+          'Le RAG privé peut tourner on premise, dans un cloud privé ou en service géré aux conditions adaptées ; dans tous les cas, les droits des utilisateurs doivent s\'appliquer dès la récupération',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Le RAG privé devrait devenir une infrastructure IA standard en entreprise d\'ici 2027, porté par la croissance du volume de documents internes et la pression de conformité contre les API de modèles externes.' },
@@ -304,12 +341,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       ragBecomesInfrastructure: {
         id: 'rag-becomes-infrastructure',
-        title: 'Le RAG privé passe du projet pilote à l\'infrastructure standard',
+        title: 'Le RAG privé devrait passer du projet pilote à l\'infrastructure standard',
         content: [
-          '**La génération augmentée par récupération sur des documents internes suit le chemin de maturation que la recherche d\'entreprise et les entrepôts de données ont suivi dix ans plus tôt : du pilote ad hoc à une couche standard que tout déploiement d\'IA suppose exister.** Les preuves les plus solides concernent la maturité des données : Gartner (26 février 2025) prévoit que, jusqu\'à fin 2026, les organisations abandonneront 60 % des projets d\'IA non soutenus par des données prêtes pour l\'IA, et son enquête auprès de 1 203 responsables de la gestion des données a montré que 63 % n\'ont pas les bonnes pratiques de gestion des données pour l\'IA ou ne savent pas s\'ils les ont. La récupération est la couche qui relie les documents d\'une organisation à un modèle : c\'est là que se voit une maturité insuffisante des données.',
+          '**La génération augmentée par récupération sur des documents internes suit le chemin de maturation que la recherche d\'entreprise et les entrepôts de données ont suivi dix ans plus tôt : du pilote ad hoc à une couche standard que tout déploiement d\'IA suppose exister.** Les preuves les plus solides concernent la maturité des données : Gartner (26 février 2025) prévoit que, jusqu\'à fin 2026, les organisations abandonneront 60 % des projets d\'IA non soutenus par des données prêtes pour l\'IA, et son enquête auprès de 1 203 responsables de la gestion des données a montré que 63 % des organisations n\'ont pas les bonnes pratiques de gestion des données pour l\'IA ou ne savent pas si elles les ont. La récupération est la couche qui relie les documents d\'une organisation à un modèle : c\'est là que se voit une maturité insuffisante des données.',
           'Le signe concret de ce changement est organisationnel, pas technique : le RAG cesse d\'être un projet qu\'une équipe construit pour un cas d\'usage unique, et devient une infrastructure partagée — une couche de récupération et d\'indexation que plusieurs applications internes sollicitent, à l\'image de l\'index de recherche interne ou de l\'entrepôt de données d\'une entreprise qui sert plusieurs équipes plutôt qu\'une seule. Note sur les sources : les chiffres sur la maturité des données sont ceux de Gartner et les chiffres d\'enquête ceux de VentureBeat, tous deux liés plus bas ; l\'idée que le RAG privé devienne une infrastructure standard d\'ici 2027 est la lecture de PromptQuorum de ces éléments, pas une prévision d\'analyste citée.',
           'Cela ne signifie pas que chaque entreprise aura parfaitement résolu le RAG d\'ici 2027. Cela signifie que la question passe de « faut-il construire cela » à « quelle équipe possède la couche de récupération partagée » — le même changement qu\'a connu une infrastructure comme les pipelines de cache ou de journalisation une fois qu\'assez d\'applications en sont devenues dépendantes.',
-          '**Les éléments de 2026 sont contrastés, ce qui correspond à un chemin du pilote vers l\'infrastructure.** Dans un [panel VentureBeat](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) d\'organisations de plus de 100 salariés (45 à 58 répondants par mois, de janvier à mars 2026, que VentureBeat invite à traiter comme indicatif), l\'intention d\'adopter la récupération hybride — embeddings denses, recherche par mots-clés et reranking — est passée de 10,3 % à 33,3 % en un trimestre ; les piles sur mesure ont atteint 35,6 % tandis que le panel a enregistré une part de mentions plus faible pour Weaviate, Milvus, Pinecone et Qdrant (avec 45 à 58 répondants par mois, trop peu pour classer des éditeurs) ; et 22,2 % des répondants déclaraient n\'avoir aucun RAG en production en mars, contre 8,6 % en janvier. Une lecture : la récupération est reconstruite vers une infrastructure partagée et hybride, et de nombreux programmes restent bloqués avant la production.',
+          '**Les éléments de 2026 sont contrastés, ce qui correspond à un chemin du pilote vers l\'infrastructure.** Dans un [panel VentureBeat](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) d\'organisations de plus de 100 salariés (45 à 58 répondants par mois, de janvier à mars 2026, que VentureBeat invite à traiter comme indicatif), l\'intention d\'adopter la récupération hybride — embeddings denses, recherche par mots-clés et reranking — est passée de 10,3 % à 33,3 % en un trimestre ; les piles sur mesure ont atteint 35,6 % tandis que Weaviate, Milvus, Pinecone et Qdrant ont chacun perdu en part d\'adoption dans le panel (avec 45 à 58 répondants par mois, trop peu pour classer des éditeurs) ; et 22,2 % des répondants déclaraient n\'avoir aucun RAG en production en mars, contre 8,6 % en janvier. Une lecture : la récupération est reconstruite vers une infrastructure partagée et hybride, et de nombreux programmes restent bloqués avant la production.',
+          'Ceci est la Partie 4 d\\\'une série en 10 parties, Local AI Trends 2027. Deux tendances liées, traitées ailleurs dans la série, sont <a href="/fr/prompt-bites/local-ai-trend-2027-local-agentic-ai">l\\\'IA agentique locale</a> et <a href="/fr/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">la souveraineté des données et la conformité</a>. Cet article reste au niveau du changement à l\\\'échelle du secteur — pour le choix d\\\'un modèle d\\\'embedding, des comparaisons d\\\'outils et une mise en place pas à pas du RAG, voir les guides liés plus bas.',
         ],
       },
       driversOfShift: {
@@ -318,8 +356,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Deux pressions distinctes convergent vers le même résultat : la croissance du volume de documents internes, et le durcissement des exigences de conformité sur la destination de ces données.</strong> Aucune des deux, seule, ne forcerait nécessairement le RAG à devenir une infrastructure standard — ensemble, elles rendent de plus en plus impraticable de reconstruire sans cesse des dispositifs de récupération ponctuels par projet.',
           'Côté croissance des données, les documents internes que les entreprises veulent faire interroger par des systèmes d\'IA — contrats, tickets de support, wikis internes, spécifications d\'ingénierie — s\'accumulent plus vite qu\'aucun processus de recherche manuelle ne peut suivre. Les systèmes de récupération sont la couche qui rend ce volume non structuré utilisable par les applications d\'IA au lieu de simplement le stocker. Les fenêtres de contexte ont aussi grandi — les plus grands modèles Gemma 4 offrent 256K jetons et la fiche du modèle [Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B) indique 262 144 jetons en natif —, mais une fenêtre plus grande ne supprime pas le besoin de choisir quels documents entrent dans chaque requête.',
-          'Côté conformité, envoyer des documents internes propriétaires à une API de modèle tierce pour chaque requête accroît l\'exposition liée à la résidence des données et aux contrats, un point que les équipes juridiques et conformité signalent de plus en plus avant le lancement d\'un projet. Conserver l\'index de récupération, les embeddings et les documents sous-jacents au sein de l\'infrastructure propre de l\'entreprise — plutôt que dans une requête envoyée à l\'extérieur — est la réponse directe à cette exposition. De petits modèles d\'embedding locaux rendent cela réalisable : [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) de Google (4 septembre 2025) compte 308 millions de paramètres, fonctionne, selon Google, avec moins de 200 Mo de RAM une fois quantifié et marche sans connexion Internet.',
+          'Côté conformité, envoyer des documents internes propriétaires à une API de modèle tierce pour chaque requête accroît l\'exposition liée à la résidence des données et aux contrats, un point que les équipes juridiques et conformité peuvent avoir à examiner avant le lancement d\'un projet. Conserver l\'index de récupération, les embeddings et les documents sous-jacents au sein de l\'infrastructure propre de l\'entreprise — plutôt que dans une requête envoyée à l\'extérieur — est la réponse directe à cette exposition. De petits modèles d\'embedding locaux rendent cela réalisable : [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) de Google (4 septembre 2025) compte 308 millions de paramètres, fonctionne, selon Google, avec moins de 200 Mo de RAM une fois quantifié et marche sans connexion Internet.',
           'Aucun de ces deux moteurs n\'est spécifique à un modèle d\'embedding ou un outil open source en particulier — ce sont des pressions structurelles sur l\'ensemble du secteur, indépendamment de la pile RAG choisie par une entreprise donnée.',
+        ],
+      },
+      deploymentOptions: {
+        id: 'deployment-options',
+        title: 'Le RAG privé tourne on premise, en cloud privé ou en service géré',
+        content: [
+          '**Un RAG privé n\'impose pas un serveur dans vos murs : il peut tourner on premise, dans un cloud privé ou en service géré dont les conditions respectent votre périmètre de données.** La question décisive est de savoir où les documents, l\'index, les embeddings, les extraits récupérés, les prompts, les réponses, les journaux et les sauvegardes sont traités et stockés, et qui peut y accéder.',
+          'Le RAG on premise garde l\'exécution sur votre matériel ; votre équipe assume alors les correctifs, la supervision, les sauvegardes et la reprise. Il n\'est pas plus sûr par défaut : tout dépend de la qualité de l\'exploitation. Un cloud privé donne plus de contrôle sur le réseau et le stockage sans posséder le matériel, mais les conditions du fournisseur et l\'accès de ses opérateurs sont à vérifier. Avec un service géré, vérifiez la conservation, la journalisation et la gestion des droits avant d\'envoyer des documents.',
+          'Les droits des utilisateurs doivent s\'appliquer dès la récupération : un extrait qu\'une personne n\'a pas le droit de lire ne devrait pas atteindre le modèle. Microsoft décrit une mise en œuvre, le [contrôle d\'accès au niveau du document dans Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) (en anglais), où des métadonnées d\'autorisation filtrent les résultats à la requête. Les droits modifiés ou retirés doivent aussi atteindre l\'index ; testez ce délai.',
+          'La conférence des autorités allemandes de protection des données (DSK) a publié une [note d\'orientation sur les systèmes RAG](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) (en allemand, octobre 2025). Elle relève que les documents de référence et les entrées de la base vectorielle peuvent être mis à jour ou supprimés, et que le RAG peut dans certains cas permettre une exploitation on premise. Elle précise aussi que le RAG ne change rien à la façon dont le modèle sous-jacent a été entraîné et que chaque déploiement doit être évalué au cas par cas. Ceci n\'est pas un conseil juridique.',
         ],
       },
       whatThisMeansForTeams: {
@@ -347,7 +395,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Les modèles à contexte plus long rendront-ils le RAG inutile d\'ici 2027 ?',
-            a: 'Peu probable. Les fenêtres de contexte continuent de grandir — les plus grands modèles Gemma 4 offrent 256K jetons et Qwen3.5 262 144 jetons en natif —, mais la récupération maintient un coût et une latence plus faibles en n\'injectant que les extraits pertinents dans chaque requête au lieu de renvoyer tout un ensemble de documents, et elle permet à une entreprise de mettre à jour sa base de connaissances sans réentraînement ni renvoi de l\'ensemble du corpus à chaque fois. Nous n\'avons trouvé aucune prévision d\'analyste selon laquelle le RAG serait remplacé par le seul contexte long ; la plupart des documentations d\'éditeurs présentent les deux techniques comme complémentaires plutôt que substituables.',
+            a: 'Peu probable. Les fenêtres de contexte continuent de grandir — les plus grands modèles Gemma 4 offrent 256K jetons et Qwen3.5 262 144 jetons en natif —, mais la récupération maintient un coût et une latence plus faibles en n\'injectant que les extraits pertinents dans chaque requête au lieu de renvoyer tout un ensemble de documents, et elle permet à une entreprise de mettre à jour sa base de connaissances sans réentraînement ni renvoi de l\'ensemble du corpus à chaque fois. Nous n\'avons trouvé aucune prévision d\'analyste selon laquelle le RAG serait remplacé par le seul contexte long ; nous considérons les deux techniques comme complémentaires plutôt que substituables.',
           },
           {
             q: 'Que doit faire une équipe aujourd\'hui si elle n\'a pas encore commencé un déploiement RAG privé ?',
@@ -356,6 +404,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'Que disent les données de 2026 sur l\'adoption du RAG privé ?',
             a: 'Peu de données indépendantes existent. Un petit panel de VentureBeat (janvier à mars 2026, 45 à 58 répondants par mois) a vu l\'intention d\'adopter la récupération hybride passer de 10,3 % à 33,3 %, et 22,2 % des répondants n\'avaient aucun RAG en production en mars ; VentureBeat qualifie lui-même ces données d\'indicatives.',
+          },
+          {
+            q: 'Un RAG privé doit-il obligatoirement être on premise ?',
+            a: 'Non. Un RAG privé peut tourner sur votre matériel, dans un cloud privé ou en service géré, tant que documents, index, prompts et journaux restent dans le périmètre approuvé par votre organisation. Le mode on premise offre le plus de contrôle, mais aussi le plus de travail d\'exploitation.',
           },
         ],
       },
@@ -367,6 +419,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[VentureBeat : The retrieval rebuild (29 avril 2026)](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — intention d\'adopter la récupération hybride, parts des bases vectorielles',
           '[Google : Introducing EmbeddingGemma (4 septembre 2025)](https://developers.googleblog.com/en/introducing-embeddinggemma/) — taille, empreinte mémoire, usage hors ligne',
           '[Hugging Face : Welcome Gemma 4 (2 avril 2026)](https://huggingface.co/blog/gemma4) — tailles de modèles et longueurs de contexte',
+          '[DSK : aspects de protection des données des systèmes RAG (octobre 2025, en allemand)](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) — droits, suppression, limites',
+          '[Microsoft : Document-level access control in Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) — filtrage des droits à la requête',
         ],
       },
     },
@@ -376,13 +430,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-private-rag-overview-hero-ja.webp',
     title: 'Local AI Trends 2027 第4回(全10回):プライベートRAGは標準インフラになる見通し',
-    seoTitle: 'Local AI Trends 2027 第4回:プライベートRAGインフラ',
-    metaDescription: 'プライベートなRetrieval-Augmented Generation(RAG)が2027年までに企業の標準AIインフラになる見通し(予測)を、データ増加とコンプライアンス圧力の観点から、2026年の根拠とともに解説します。',
+    seoTitle: 'ローカルAI動向2027第4回:プライベートRAG',
+    metaDescription: 'プライベートRAGが2027年までに企業の標準AIインフラになる見通し（予測）。オンプレミスとプライベートクラウドの違い、2026年の根拠を解説します。',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-20',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
-    last_full_refresh: '2026-10-19',
+    next_refresh_due: '2027-06-20',
+    last_full_refresh: '2026-12-20',
     current_models_mentioned: [
       'EmbeddingGemma',
       'Gemma 4',
@@ -393,11 +447,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'プライベートRAGインフラのロードマップを正式に策定するか判断するエンジニアリングリーダーとコンプライアンスチーム',
     siblingBites: ['local-ai-trend-2027-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>プライベートなRetrieval-Augmented Generation(RAG)は、社内文書の量が増え続け、コンプライアンスチームが機密データを外部モデルAPIに送ることへの抵抗を強める中、2027年までにニッチな技術から企業AIインフラの標準的な一部へと移行する見込みです。</strong> 本記事は全10回シリーズ「Local AI Trends 2027」の第4回です。2026年初頭の根拠は方向性を示すものにとどまり、評価は分かれています。GartnerはAIレディなデータに支えられないプロジェクトが放棄されると警告する一方、VentureBeatの小規模パネルは、検索がハイブリッド構成へ作り直されつつあることを示しています。同シリーズの関連トレンドとして<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェント型AI</a>と<a href="/ja/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">データ主権とコンプライアンス</a>があります。本記事は業界全体の変化にとどめており、埋め込みモデルの選定、ツール比較、RAGの手順ごとの構築方法については、下記のリンク先ガイドを参照してください。',
+    leadAnswerBlock: '<strong>プライベートRAG（検索拡張生成）は、2027年までに企業の標準AIインフラになる見通しです。これは予測です。社内文書の増加と、外部モデルAPIをめぐるコンプライアンス圧力が後押しする一方、2026年初頭の根拠は評価が分かれています。</strong>',
     quickAnswerTop: {
       ja: {
         question: 'プライベートRAGは2027年までに企業の標準AIインフラになりますか?',
-        answer: '社内文書の量が手作業の検索では追いつかない速さで増え、コンプライアンス担当が独自データを外部のモデルAPIに送ることに難色を示すため、プライベートRAG（検索拡張生成）は2027年までに目新しい手法から標準的な社内AIインフラへ移行する見込みです。GartnerはAIレディなデータに支えられないAIプロジェクトの60%が2026年末までに放棄されると警告しており、データと検索の層が最も重要な部分だと言えます。2026年初頭の調査データは評価が分かれています。VentureBeatの小規模パネルでは、企業がハイブリッド検索へ向かい、本番環境にRAGがないと答える回答者の割合も増えていました。これは方向性を示す業界トレンドであり、すべての企業に当てはまる保証ではなく、個別の導入で特定の埋め込みモデルやRAGツールを選ぶ必要がなくなるわけでもありません。',
+        answer: '社内文書の量が手作業の検索では追いつかない速さで増え、独自データを外部のモデルAPIに送ることがコンプライアンス上の課題になるため、プライベートRAG（検索拡張生成）は2027年までに目新しい手法から標準的な社内AIインフラへ移行する見込みです。GartnerはAIレディなデータに支えられないAIプロジェクトの60%が2026年末までに放棄されると警告しており、データと検索の層が最も重要な部分だと言えます。2026年初頭の調査データは評価が分かれています。VentureBeatの小規模パネルでは、企業がハイブリッド検索へ向かい、本番環境にRAGがないと答える回答者の割合も増えていました。これは方向性を示す業界トレンドであり、すべての企業に当てはまる保証ではなく、個別の導入で特定の埋め込みモデルやRAGツールを選ぶ必要がなくなるわけでもありません。',
         bullets: [
           'エンタープライズ検索やデータウェアハウスと同じ道をたどる：パイロットプロジェクトから共有インフラへ',
           '2つの力が推進：社内文書量の増加と、外部へのデータ共有をめぐるコンプライアンス圧力',
@@ -405,7 +459,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '2026年初頭のシグナルは評価が分かれる：VentureBeatの小規模パネルではハイブリッド検索の導入意向が1四半期で10.3%から33.3%に上昇した一方、3月の調査では本番環境にRAGがない回答者は22.2%',
           'ツールや埋め込みモデルの選定に代わるものではありません——それらの判断は下記のリンク先ガイドをご覧ください',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -418,7 +472,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Gartnerは、AIレディなデータに支えられないAIプロジェクトの60%が2026年末までに放棄されると警告しています——データと検索の層こそ、プロジェクトが成功するか停滞するかの分かれ目です',
           'この変化の組織的な兆候は、RAGが単一チームのプロジェクトではなくなり、複数の社内アプリケーションが利用する共有検索レイヤーになることです',
           '本記事はマクロトレンドのみを扱います。埋め込みモデルの選定、ツール比較、RAGの手順ごとの構築方法については下記のリンク先ガイドを参照してください',
-          '2026年初頭の根拠は方向性を示すものにとどまり、評価が分かれています（VentureBeatの月あたり45〜58人のパネル）：ハイブリッド検索の導入意向は1四半期で10.3%から33.3%に上昇し、パネルでは単体のベクトルデータベースの言及シェアが自社構築スタックより低くなりました（標本が小さくベンダーの順位付けには使えません）',
+          '2026年初頭の根拠は方向性を示すものにとどまり、評価が分かれています（VentureBeatの月あたり45〜58人のパネル）：ハイブリッド検索の導入意向は1四半期で10.3%から33.3%に上昇し、Weaviate、Milvus、Pinecone、Qdrantはいずれも四半期の間に採用シェアが下がり、自社構築スタックは35.6%に上昇しました（標本が小さくベンダーの順位付けには使えません）',
+          'プライベートRAGは、オンプレミス、プライベートクラウド、条件を満たすマネージドサービスのいずれでも運用できます。どの場合も、利用者の権限は検索の時点で適用する必要があります',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'プライベートRAGは、社内文書量の増加と外部モデルAPIへのコンプライアンス圧力を背景に、2027年までに企業の標準AIインフラになると予測されています。' },
@@ -427,12 +482,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       ragBecomesInfrastructure: {
         id: 'rag-becomes-infrastructure',
-        title: 'プライベートRAGはパイロットプロジェクトから標準インフラへ移行しつつある',
+        title: 'プライベートRAGはパイロットプロジェクトから標準インフラへ移行する見通し',
         content: [
-          '**社内文書に対する検索拡張生成は、エンタープライズ検索やデータウェアハウスが10年前にたどったのと同じ成熟の道をたどっています。その場しのぎのパイロットから、あらゆるAI導入が存在を前提とする標準層へという流れです。** 最も強い根拠はデータの準備状況に関するものです。Gartner（2025年2月26日）は、AIレディなデータに支えられないAIプロジェクトの60%が2026年末までに放棄されると予測しており、データ管理責任者1,203人への調査では、63%がAI向けの適切なデータ管理の実践を欠いているか、備えているか分からないと回答しました。検索は組織の文書をモデルにつなぐ層であり、データの準備不足はそこに表れます。',
+          '**社内文書に対する検索拡張生成は、エンタープライズ検索やデータウェアハウスが10年前にたどったのと同じ成熟の道をたどっています。その場しのぎのパイロットから、あらゆるAI導入が存在を前提とする標準層へという流れです。** 最も強い根拠はデータの準備状況に関するものです。Gartner（2025年2月26日）は、AIレディなデータに支えられないAIプロジェクトの60%が2026年末までに放棄されると予測しており、データ管理責任者1,203人への調査では、63%の組織がAI向けの適切なデータ管理の実践を欠いているか、備えているか分からないという結果でした。検索は組織の文書をモデルにつなぐ層であり、データの準備不足はそこに表れます。',
           'この変化の実際的な兆候は技術面ではなく組織面にあります。RAGは単一のユースケースのために一つのチームが構築するプロジェクトではなくなり、共有インフラ——複数の社内アプリケーションが利用する検索・インデックス化レイヤー——になります。これは企業の社内検索インデックスやデータウェアハウスが、一つのチームではなく多くのチームに使われるのと似ています。出典に関する注記：データの準備状況に関する数値はGartner、調査の数値はVentureBeatのもので、どちらも下部にリンクしています。プライベートRAGが2027年までに標準インフラになるという見通しは、それらの根拠に対するPromptQuorumの解釈であり、引用されたアナリスト予測ではありません。',
           'これは、すべての企業が2027年までにRAGをうまく解決していることを意味するわけではありません。意味するのは、問いが「これを構築すべきか」から「共有検索レイヤーをどのチームが所有するか」へと移行するということです。これは、十分な数のアプリケーションが依存するようになった時点で、キャッシュやロギングのパイプラインのようなインフラがたどったのと同じ変化です。',
-          '**2026年の根拠は評価が分かれており、パイロットからインフラへという道筋と整合します。** 従業員100人以上の組織を対象とした[VentureBeatのパネル](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall)（2026年1月〜3月、月あたり45〜58人。VentureBeat自身が参考値として扱うよう述べています）では、ハイブリッド検索（高密度埋め込み、キーワード検索、リランキングの組み合わせ）の導入意向が1四半期で10.3%から33.3%に上昇しました。自社構築スタックは35.6%に増え、Weaviate、Milvus、Pinecone、Qdrantについてはパネルでの言及シェアが低くなりましたが（月あたり45〜58人ではベンダーの順位付けには少なすぎます）、3月の調査では本番環境にRAGがないと答えた回答者は22.2%（1月は8.6%）でした。一つの読み方として、検索は共有のハイブリッドなインフラへ作り直されつつあり、多くのプログラムはまだ本番前で止まっています。',
+          '**2026年の根拠は評価が分かれており、パイロットからインフラへという道筋と整合します。** 従業員100人以上の組織を対象とした[VentureBeatのパネル](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall)（2026年1月〜3月、月あたり45〜58人。VentureBeat自身が参考値として扱うよう述べています）では、ハイブリッド検索（高密度埋め込み、キーワード検索、リランキングの組み合わせ）の導入意向が1四半期で10.3%から33.3%に上昇しました。自社構築スタックは35.6%に増え、Weaviate、Milvus、Pinecone、Qdrantはいずれもパネルでの採用シェアが下がりましたが（月あたり45〜58人ではベンダーの順位付けには少なすぎます）、3月の調査では本番環境にRAGがないと答えた回答者は22.2%（1月は8.6%）でした。一つの読み方として、検索は共有のハイブリッドなインフラへ作り直されつつあり、多くのプログラムはまだ本番前で止まっています。',
+          '本記事は全10回シリーズ「Local AI Trends 2027」の第4回です。同シリーズの関連トレンドとして<a href="/ja/prompt-bites/local-ai-trend-2027-local-agentic-ai">ローカルエージェント型AI</a>と<a href="/ja/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">データ主権とコンプライアンス</a>があります。本記事は業界全体の変化にとどめており、埋め込みモデルの選定、ツール比較、RAGの手順ごとの構築方法については、下記のリンク先ガイドを参照してください。',
         ],
       },
       driversOfShift: {
@@ -441,8 +497,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>2つの独立した圧力が同じ結果に収束しています。社内文書量の増加と、そのデータがどこへ送られてよいかに関するコンプライアンス要件の厳格化です。</strong> どちらか一方だけでは必ずしもRAGを標準インフラへと押し上げるわけではありませんが、両者が組み合わさることで、プロジェクトごとの場当たり的な検索の仕組みを繰り返し作り直すことが次第に非現実的になります。',
           'データ増加の側面では、企業がAIシステムに検索させたい社内文書——契約書、サポートチケット、社内ウィキ、エンジニアリング仕様書——は、手作業の検索プロセスでは追いつけない速さで蓄積しています。検索システムは、その非構造化データの量を、単に保存するだけでなくAIアプリケーションが使える状態にする層です。コンテキストウィンドウも拡大しており、Gemma 4の大型モデルは256Kトークン、[Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B)のモデルカードはネイティブで262,144トークンと記載しています。しかし、ウィンドウが大きくなっても、各リクエストにどの文書を入れるかを選ぶ必要はなくなりません。',
-          'コンプライアンスの側面では、社内の機密文書をクエリのたびにサードパーティのモデルAPIに送ることは、データ所在地や契約上のリスクを高めます。これは法務・コンプライアンスチームがプロジェクト開始前にますます指摘する点です。検索インデックス、埋め込み、そして元となる文書を、外部に送るリクエストの中ではなく企業自身のインフラ内に保持することが、このリスクへの直接的な対応となります。小型のローカル埋め込みモデルがそれを現実的にします。Googleの[EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/)（2025年9月4日）は3億800万パラメータで、Googleによれば、量子化すれば200MB未満のRAMで動作し、インターネット接続なしで使えます。',
+          'コンプライアンスの側面では、社内の機密文書をクエリのたびにサードパーティのモデルAPIに送ることは、データ所在地や契約上のリスクを高めます。これは法務・コンプライアンスチームがプロジェクト開始前に確認する必要が生じ得る点です。検索インデックス、埋め込み、そして元となる文書を、外部に送るリクエストの中ではなく企業自身のインフラ内に保持することが、このリスクへの直接的な対応となります。小型のローカル埋め込みモデルがそれを現実的にします。Googleの[EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/)（2025年9月4日）は3億800万パラメータで、Googleによれば、量子化すれば200MB未満のRAMで動作し、インターネット接続なしで使えます。',
           'どちらの要因も、特定の埋め込みモデルやオープンソースツールに固有のものではありません。これらは業界全体にかかる構造的な圧力であり、企業がどのRAGスタックを選ぶかとは無関係です。',
+        ],
+      },
+      deploymentOptions: {
+        id: 'deployment-options',
+        title: 'プライベートRAGはオンプレミス、プライベートクラウド、マネージドで運用できる',
+        content: [
+          '**プライベートRAGは、自社内にサーバーを置くことと同じではありません。オンプレミス、プライベートクラウド、データの境界条件を満たすマネージドサービスのいずれでも運用できます。** 判断の鍵は、文書、検索インデックス、埋め込み、取り出した抜粋、プロンプト、回答、ログ、バックアップがどこで処理・保存され、誰がアクセスできるかです。',
+          'オンプレミスは自社のハードウェアで動かす方式で、パッチ適用、監視、バックアップ、復旧は自社の担当になります。自動的に安全になるわけではなく、運用の質に左右されます。プライベートクラウドはハードウェアを持たずにネットワークとストレージを管理しやすい一方、事業者の利用条件と運用担当者のアクセスを確認する必要があります。マネージドサービスでは、文書を登録する前に保存期間、ログ、権限の扱いを確認してください。',
+          '利用者の権限は検索の段階で適用します。閲覧権限のない抜粋がモデルに届かないようにするためです。実装例として、Microsoftは[Azure AI Searchのドキュメント単位のアクセス制御](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview)（英語）を説明しており、権限メタデータで検索時に結果を絞り込みます。権限の変更や取り消しもインデックスに反映される必要があるため、反映までの時間を確認してください。',
+          'ドイツのデータ保護監督機関会議（DSK）は、[RAGシステムに関する指針](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf)（ドイツ語、2025年10月）を公表しています。参照文書やベクトルデータベースの項目は更新・削除でき、場合によってはRAGによりオンプレミス運用が可能になるとしています。一方で、RAGは基盤モデルの学習のされ方を変えるものではなく、導入ごとに個別の法的評価が必要だとも述べています。本記事は法的助言ではありません。',
         ],
       },
       whatThisMeansForTeams: {
@@ -470,7 +536,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'より長いコンテキストを持つモデルによって2027年までにRAGは不要になりますか?',
-            a: 'なくなる可能性は低いです。コンテキストウィンドウは拡大し続けており（Gemma 4の大型モデルは256Kトークン、Qwen3.5はネイティブで262,144トークン）、検索は毎回文書全体を再送する代わりに関連する断片だけをリクエストに入れることでコストと遅延を抑え、再学習やコーパス全体の再送なしに知識ベースを更新できます。長いコンテキストだけでRAGが置き換えられるという予測は、アナリストからは確認できませんでした。ベンダー各社のドキュメントの多くは、両者を代替ではなく補完関係として説明しています。',
+            a: 'なくなる可能性は低いです。コンテキストウィンドウは拡大し続けており（Gemma 4の大型モデルは256Kトークン、Qwen3.5はネイティブで262,144トークン）、検索は毎回文書全体を再送する代わりに関連する断片だけをリクエストに入れることでコストと遅延を抑え、再学習やコーパス全体の再送なしに知識ベースを更新できます。長いコンテキストだけでRAGが置き換えられるという予測は、アナリストからは確認できませんでした。本記事では、両者を代替ではなく補完関係と考えています。',
           },
           {
             q: 'まだプライベートRAG導入を始めていないチームは今日何をすべきですか?',
@@ -479,6 +545,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: '2026年のデータはプライベートRAGの導入について何を示していますか？',
             a: '独立したデータはほとんどありません。VentureBeatの小規模パネル（2026年1月〜3月、月あたり45〜58人）では、ハイブリッド検索の導入意向が10.3%から33.3%に上昇し、3月の調査では本番環境にRAGがない回答者は22.2%でした。VentureBeat自身がこのデータを参考値としています。',
+          },
+          {
+            q: 'プライベートRAGはオンプレミスでなければいけませんか？',
+            a: 'いいえ。文書、インデックス、プロンプト、ログが社内で承認した境界内にとどまるなら、自社ハードウェア、プライベートクラウド、マネージドサービスのいずれでも運用できます。オンプレミスは管理の自由度が最も高い反面、運用の作業も最も多くなります。',
           },
         ],
       },
@@ -490,6 +560,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[VentureBeat：The retrieval rebuild（2026年4月29日）](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — ハイブリッド検索の導入意向、ベクトルDBのシェア',
           '[Google：Introducing EmbeddingGemma（2025年9月4日）](https://developers.googleblog.com/en/introducing-embeddinggemma/) — サイズ、メモリ使用量、オフライン利用',
           '[Hugging Face：Welcome Gemma 4（2026年4月2日）](https://huggingface.co/blog/gemma4) — モデルサイズとコンテキスト長',
+          '[ドイツDSK：RAGシステムのデータ保護上の論点（2025年10月、ドイツ語）](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) — 権限、削除、限界',
+          '[Microsoft：Document-level access control in Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) — 検索時の権限フィルタ',
         ],
       },
     },
@@ -499,13 +571,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-private-rag-overview-hero-zh.webp',
     title: 'Local AI Trends 2027 第4篇(共10篇):私有RAG有望成为默认基础设施',
-    seoTitle: 'Local AI Trends 2027 第4篇:私有RAG基础设施',
-    metaDescription: '为什么私有检索增强生成(RAG)到2027年有望成为企业的标准AI基础设施(预测):由数据量增长与合规压力共同驱动,并结合2026年初的调查与行业证据进行核对。',
+    seoTitle: '本地AI趋势2027 第4篇:私有RAG基础设施',
+    metaDescription: '私有RAG到2027年有望成为企业标准AI基础设施(预测):本文说明数据增长与合规压力的推动,比较本地部署与私有云的差别,并核对2026年的调查与行业证据。',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-20',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
-    last_full_refresh: '2026-10-19',
+    next_refresh_due: '2027-06-20',
+    last_full_refresh: '2026-12-20',
     current_models_mentioned: [
       'EmbeddingGemma',
       'Gemma 4',
@@ -516,11 +588,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: '正在决定是否将私有RAG基础设施纳入正式路线图的工程负责人和合规团队',
     siblingBites: ['local-ai-trend-2027-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>随着企业内部文档量持续增长、合规团队越来越抵触将专有数据发送给外部模型API,私有检索增强生成(RAG)有望在2027年前从一项小众技术转变为企业AI基础设施的标准组成部分。</strong> 本文是"Local AI Trends 2027"十篇系列的第4篇。2026年初的证据具有方向性且好坏参半:Gartner警告称,缺乏AI就绪数据支撑的项目会被放弃,而VentureBeat的一个小型样本显示,检索正在向混合架构重建。该系列中两个相关趋势分别是<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>和<a href="/zh/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">数据主权与合规</a>。本文仅聚焦于这一行业级变化本身——关于嵌入模型选择、工具对比以及RAG的分步搭建,请参阅下方链接的指南。',
+    leadAnswerBlock: '<strong>私有检索增强生成(RAG)有望在2027年前成为企业标准AI基础设施。这是一项预测:内部文档量增长与针对外部模型API的合规压力在推动它,而2026年初的证据仍好坏参半。</strong>',
     quickAnswerTop: {
       zh: {
         question: '私有RAG会在2027年前成为企业标准AI基础设施吗?',
-        answer: '随着内部文档量的增长速度超过人工检索所能应对的程度,且合规团队反对把专有数据发送给外部模型API,私有检索增强生成(RAG)预计到2027年将从新奇技术变成标准的企业AI基础设施。Gartner警告称,到2026年底,各组织将放弃60%缺乏AI就绪数据支撑的AI项目,这使数据与检索层成为必须做对的部分。2026年初的调查数据好坏参半:VentureBeat的一个小型样本发现企业正转向混合检索,同时报告尚无RAG投入生产的受访者比例在上升。这是一个方向性的行业趋势,而非对每家公司的保证,也不能取代针对具体部署选择特定嵌入模型或RAG工具的需要。',
+        answer: '随着内部文档量的增长速度超过人工检索所能应对的程度,且把专有数据发送给外部模型API会带来合规问题,私有检索增强生成(RAG)预计到2027年将从新奇技术变成标准的企业AI基础设施。Gartner警告称,到2026年底,各组织将放弃60%缺乏AI就绪数据支撑的AI项目,这使数据与检索层成为必须做对的部分。2026年初的调查数据好坏参半:VentureBeat的一个小型样本发现企业正转向混合检索,同时报告尚无RAG投入生产的受访者比例在上升。这是一个方向性的行业趋势,而非对每家公司的保证,也不能取代针对具体部署选择特定嵌入模型或RAG工具的需要。',
         bullets: [
           '与企业搜索和数据仓库走过的路径相同:先是试点项目,再成为共享基础设施',
           '由两股力量推动:内部文档量不断增长,以及围绕对外共享数据的合规压力',
@@ -528,7 +600,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '2026年初的信号好坏参半:VentureBeat的一个小型样本显示,混合检索的采用意向在一个季度内从10.3%升至33.3%,而到3月仍有22.2%的受访者尚无RAG投入生产',
           '不能取代工具或嵌入模型的选择——相关决策请参阅下方链接的指南',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -541,7 +613,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Gartner警告称,到2026年底,各组织将放弃60%缺乏AI就绪数据支撑的AI项目——数据与检索层是项目成败的关键所在',
           '这一转变的组织层面标志是:RAG不再是单个团队的项目,而变成多个内部应用共同调用的共享检索层',
           '本文仅涵盖宏观趋势——关于嵌入模型选择、工具对比以及RAG的分步搭建,请参阅下方链接的指南',
-          '2026年初的证据具有方向性且好坏参半(VentureBeat每月45至58名受访者的样本):混合检索的采用意向在一个季度内从10.3%升至33.3%,该样本中独立向量数据库的提及占比低于自建技术栈(样本太小,不足以给供应商排名)',
+          '2026年初的证据具有方向性且好坏参半(VentureBeat每月45至58名受访者的样本):混合检索的采用意向在一个季度内从10.3%升至33.3%,Weaviate、Milvus、Pinecone和Qdrant的采用占比在该季度均有下降,而自建技术栈升至35.6%(样本太小,不足以给供应商排名)',
+          '私有RAG可以本地部署、运行在私有云,或采用条款符合要求的托管服务;无论哪种方式,用户权限都应在检索时生效',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: '在内部文档量增长和针对外部模型API的合规压力驱动下,私有RAG预计将在2027年前成为企业标准AI基础设施。' },
@@ -550,12 +623,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       ragBecomesInfrastructure: {
         id: 'rag-becomes-infrastructure',
-        title: '私有RAG正从试点项目转变为标准基础设施',
+        title: '私有RAG有望从试点项目转变为标准基础设施',
         content: [
-          '**基于内部文档的检索增强生成,正在走企业搜索和数据仓库十年前走过的成熟路径:从临时试点,发展为每个AI部署都默认存在的标准层。** 最有力的证据与数据就绪度有关:Gartner(2025年2月26日)预测,到2026年底各组织将放弃60%缺乏AI就绪数据支撑的AI项目,其对1,203名数据管理负责人的调查发现,63%要么缺乏面向AI的恰当数据管理实践,要么不确定自己是否具备。检索是把组织文档与模型连接起来的那一层,数据就绪度不足正是在这一层暴露出来。',
+          '**基于内部文档的检索增强生成,正在走企业搜索和数据仓库十年前走过的成熟路径:从临时试点,发展为每个AI部署都默认存在的标准层。** 最有力的证据与数据就绪度有关:Gartner(2025年2月26日)预测,到2026年底各组织将放弃60%缺乏AI就绪数据支撑的AI项目,其对1,203名数据管理负责人的调查发现,63%的组织要么缺乏面向AI的恰当数据管理实践,要么不确定自己是否具备。检索是把组织文档与模型连接起来的那一层,数据就绪度不足正是在这一层暴露出来。',
           '这一转变的实际标志在于组织层面,而非技术层面:RAG不再是某个团队为单一用例构建的项目,而是变成共享基础设施——一个供多个内部应用调用的检索与索引层,类似于企业内部搜索索引或数据仓库服务于多个团队,而不是单一团队。来源说明:数据就绪度的数字来自Gartner,调查数字来自VentureBeat,均已在下方链接;"私有RAG到2027年会成为标准基础设施"这一预期是PromptQuorum对这些证据的解读,并非被引用的分析师预测。',
           '这并不意味着到2027年每家企业都能把RAG做得很好。它意味着问题会从"我们该不该做这个"转变为"哪个团队负责这个共享检索层"——这与缓存或日志管道等基础设施一旦被足够多应用依赖后所经历的转变如出一辙。',
-          '**2026年的证据好坏参半,这与"从试点走向基础设施"的路径相符。** 在[VentureBeat的一个样本](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall)中(员工100人以上的组织,2026年1月至3月,每月45至58名受访者,VentureBeat称应将其视为方向性数据),采用混合检索(稠密嵌入、关键词搜索和重排序)的意向在一个季度内从10.3%升至33.3%;自建技术栈升至35.6%,而样本中Weaviate、Milvus、Pinecone和Qdrant的提及占比较低(每月仅45至58名受访者,不足以给供应商排名);到3月,22.2%的受访者表示尚无RAG投入生产,1月时为8.6%。一种解读是:检索正在被重建为共享的混合基础设施,而许多项目仍卡在投产之前。',
+          '**2026年的证据好坏参半,这与"从试点走向基础设施"的路径相符。** 在[VentureBeat的一个样本](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall)中(员工100人以上的组织,2026年1月至3月,每月45至58名受访者,VentureBeat称应将其视为方向性数据),采用混合检索(稠密嵌入、关键词搜索和重排序)的意向在一个季度内从10.3%升至33.3%;自建技术栈升至35.6%,而Weaviate、Milvus、Pinecone和Qdrant在样本中的采用占比均有下降(每月仅45至58名受访者,不足以给供应商排名);到3月,22.2%的受访者表示尚无RAG投入生产,1月时为8.6%。一种解读是:检索正在被重建为共享的混合基础设施,而许多项目仍卡在投产之前。',
+          '本文是"Local AI Trends 2027"十篇系列的第4篇。该系列中两个相关趋势分别是<a href="/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai">本地智能体AI</a>和<a href="/zh/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">数据主权与合规</a>。本文仅聚焦于这一行业级变化本身——关于嵌入模型选择、工具对比以及RAG的分步搭建,请参阅下方链接的指南。',
         ],
       },
       driversOfShift: {
@@ -564,8 +638,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>两种独立的压力正汇聚到同一个结果上:内部文档量的增长,以及围绕数据流向的合规要求日趋严格。</strong>单独任何一个因素都未必会迫使RAG成为标准基础设施——但两者叠加,使得为每个项目临时搭建检索方案越来越不切实际。',
           '在数据增长方面,企业希望AI系统检索的内部文档——合同、支持工单、内部知识库、工程规格——积累速度已超过任何人工检索流程所能应对的能力。检索系统是让这些非结构化数据量真正可供AI应用使用、而不只是被存储起来的那一层。上下文窗口也在变大——Gemma 4的较大模型提供256K token,[Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B)的模型卡标明原生支持262,144 token——但更大的窗口并不能免去选择哪些文档进入每次请求的需要。',
-          '在合规方面,每次查询都将专有内部文档发送给第三方模型API,会增加数据驻留和合同层面的风险敞口,这也是法务和合规团队在项目上线前越来越常提出的问题。将检索索引、嵌入向量以及底层文档保留在企业自身基础设施内——而不是放在发往外部的请求中——是对这种风险敞口的直接应对。小型本地嵌入模型让这一点切实可行:Google的[EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/)(2025年9月4日)有3.08亿参数,据Google称,量化后运行内存不到200 MB,无需联网即可工作。',
+          '在合规方面,每次查询都将专有内部文档发送给第三方模型API,会增加数据驻留和合同层面的风险敞口,法务和合规团队在项目上线前可能需要对此进行审查。将检索索引、嵌入向量以及底层文档保留在企业自身基础设施内——而不是放在发往外部的请求中——是对这种风险敞口的直接应对。小型本地嵌入模型让这一点切实可行:Google的[EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/)(2025年9月4日)有3.08亿参数,据Google称,量化后运行内存不到200 MB,无需联网即可工作。',
           '这两股驱动力都不针对某个特定的嵌入模型或开源工具——它们是作用于整个行业的结构性压力,与企业选择哪种RAG技术栈无关。',
+        ],
+      },
+      deploymentOptions: {
+        id: 'deployment-options',
+        title: '私有RAG可本地部署、运行在私有云或采用托管服务',
+        content: [
+          '**私有RAG并不一定意味着服务器放在自己的机房:它可以本地部署、运行在私有云,或采用条款符合数据边界要求的托管服务。** 关键问题是文档、检索索引、嵌入向量、召回片段、提示词、回答、日志和备份在哪里处理和存储,以及谁可以访问它们。',
+          '本地部署让系统运行在自有硬件上,补丁、监控、备份和恢复也由团队负责。它并非天然更安全,取决于运维质量。私有云无需自购硬件即可更好地控制网络和存储,但需核对服务商条款和运维人员的访问权限。使用托管服务时,上传文档前应确认数据保留、日志和权限处理方式。',
+          '用户权限应在检索环节生效:用户无权阅读的片段不应进入模型。微软介绍了一种实现方式,即[Azure AI Search的文档级访问控制](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview)(英文),通过权限元数据在查询时过滤结果。权限变更或撤销也要同步到索引,应测试同步所需时间。',
+          '德国联邦与各州数据保护监管机构会议(DSK)发布了[关于RAG系统的指引](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf)(德文,2025年10月)。其中指出,参考文档和向量数据库条目可以更新或删除,RAG在某些情况下可支持本地部署;同时指出,RAG并不改变底层模型的训练方式,每个部署都需要单独做法律评估。本文不构成法律意见。',
         ],
       },
       whatThisMeansForTeams: {
@@ -593,7 +677,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '到2027年,更长上下文的模型会让RAG变得没有必要吗?',
-            a: '不太可能完全取代。上下文窗口仍在增长(Gemma 4的较大模型提供256K token,Qwen3.5原生支持262,144 token),但检索只把相关的文档片段放入每次请求,而不是重复发送整套文档,因而能保持更低的成本和延迟,并让企业无需重新训练、也无需每次重发完整语料就能更新知识库。我们没有找到分析师预测仅靠更长上下文就能取代RAG;大多数厂商文档把这两种技术描述为互补而非替代。',
+            a: '不太可能完全取代。上下文窗口仍在增长(Gemma 4的较大模型提供256K token,Qwen3.5原生支持262,144 token),但检索只把相关的文档片段放入每次请求,而不是重复发送整套文档,因而能保持更低的成本和延迟,并让企业无需重新训练、也无需每次重发完整语料就能更新知识库。我们没有找到分析师预测仅靠更长上下文就能取代RAG;我们认为这两种技术是互补而非替代关系。',
           },
           {
             q: '如果一个团队今天还没有开始私有RAG部署,应该做什么?',
@@ -602,6 +686,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: '2026年的数据对私有RAG的采用情况说明了什么？',
             a: '独立数据很少。VentureBeat的一个小型样本(2026年1月至3月,每月45至58名受访者)显示,混合检索的采用意向从10.3%升至33.3%,到3月仍有22.2%的受访者尚无RAG投入生产;VentureBeat自己也称这些数据仅具方向性。',
+          },
+          {
+            q: '私有RAG必须本地部署吗?',
+            a: '不必。只要文档、索引、提示词和日志保持在组织批准的边界内,私有RAG可以运行在自有硬件、私有云或托管服务上。本地部署控制力最强,运维工作量也最大,需要自行负责补丁、监控、备份和恢复。',
           },
         ],
       },
@@ -613,6 +701,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[VentureBeat:The retrieval rebuild(2026年4月29日)](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — 混合检索采用意向、向量数据库份额',
           '[Google:Introducing EmbeddingGemma(2025年9月4日)](https://developers.googleblog.com/en/introducing-embeddinggemma/) — 规模、内存占用、离线使用',
           '[Hugging Face:Welcome Gemma 4(2026年4月2日)](https://huggingface.co/blog/gemma4) — 模型规格与上下文长度',
+          '[德国DSK:RAG系统的数据保护问题(2025年10月,德文)](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) — 权限、删除、局限',
+          '[Microsoft:Document-level access control in Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) — 查询时的权限过滤',
         ],
       },
     },
@@ -623,12 +713,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/local-ai-trend-2027-private-rag-overview-hero-es.webp',
     title: 'Local AI Trends 2027, Parte 4 de 10: el RAG privado va camino de ser infraestructura por defecto',
     seoTitle: 'Local AI Trends 2027 Parte 4: infraestructura RAG privada',
-    metaDescription: 'Por qué el RAG privado va camino de ser infraestructura de IA estándar para 2027 (previsión), por el crecimiento de datos y el cumplimiento, con evidencia de 2026.',
+    metaDescription: 'RAG privado para empresa: on-premise o nube privada, y por qué apunta a infraestructura de IA estándar en 2027 (previsión), con datos de 2026.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-20',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
-    last_full_refresh: '2026-10-19',
+    next_refresh_due: '2027-06-20',
+    last_full_refresh: '2026-12-20',
     current_models_mentioned: [
       'EmbeddingGemma',
       'Gemma 4',
@@ -639,11 +729,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Responsables de ingeniería y equipos de cumplimiento que deciden si formalizar una hoja de ruta de infraestructura RAG privada',
     siblingBites: ['local-ai-trend-2027-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>La generación aumentada por recuperación (RAG) privada va camino de pasar de ser una técnica de nicho a convertirse en un componente estándar de la infraestructura de IA empresarial hacia 2027, a medida que el volumen de documentos internos sigue creciendo y los equipos de cumplimiento se resisten cada vez más a enviar datos propios a APIs de modelos externos.</strong> Esta es la Parte 4 de una serie de 10 partes, Local AI Trends 2027. La evidencia de principios de 2026 es indicativa y mixta: Gartner advierte de que se abandonan los proyectos sin datos listos para la IA, mientras que un pequeño panel de VentureBeat muestra que la recuperación se está reconstruyendo hacia pilas híbridas. Dos tendencias relacionadas cubiertas en otras partes de la serie son <a href="/es/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agéntica local</a> y <a href="/es/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberanía de datos y cumplimiento</a>. Este artículo se mantiene al nivel del cambio a escala de industria — para elegir modelo de embedding, comparar herramientas y montar RAG paso a paso, consulta las guías enlazadas más abajo.',
+    leadAnswerBlock: '<strong>El RAG (generación aumentada por recuperación) privado va camino de ser infraestructura de IA estándar en las empresas hacia 2027. Es una previsión: el volumen de documentos y la presión de cumplimiento la impulsan, mientras la evidencia de principios de 2026 es mixta.</strong>',
     quickAnswerTop: {
       es: {
         question: '¿Se convertirá el RAG privado en infraestructura de IA estándar en las empresas hacia 2027?',
-        answer: 'La generación aumentada por recuperación (RAG) privada parece destinada a pasar de ser una técnica novedosa a una infraestructura de IA empresarial estándar para 2027, a medida que los volúmenes de documentos internos crecen más rápido de lo que la búsqueda manual puede manejar y los equipos de cumplimiento se oponen a enviar datos propietarios a API de modelos externas. Gartner advierte de que, hasta finales de 2026, las organizaciones abandonarán el 60 % de los proyectos de IA que no cuenten con datos listos para la IA, lo que convierte la capa de datos y recuperación en la parte que hay que hacer bien. Los datos de encuestas de principios de 2026 son mixtos: un pequeño panel de VentureBeat observó empresas que avanzan hacia la recuperación híbrida y una proporción creciente de encuestados sin RAG en producción. Es una tendencia sectorial indicativa, no una garantía para cada empresa, y no sustituye la necesidad de elegir un modelo de embedding o una herramienta RAG concretos para cada despliegue.',
+        answer: 'La generación aumentada por recuperación (RAG) privada parece destinada a pasar de ser una técnica novedosa a una infraestructura de IA empresarial estándar para 2027, a medida que los volúmenes de documentos internos crecen más rápido de lo que la búsqueda manual puede manejar y enviar datos propietarios a API de modelos externas plantea dudas de cumplimiento. Gartner advierte de que, hasta finales de 2026, las organizaciones abandonarán el 60 % de los proyectos de IA que no cuenten con datos listos para la IA, lo que convierte la capa de datos y recuperación en la parte que hay que hacer bien. Los datos de encuestas de principios de 2026 son mixtos: un pequeño panel de VentureBeat observó empresas que avanzan hacia la recuperación híbrida y una proporción creciente de encuestados sin RAG en producción. Es una tendencia sectorial indicativa, no una garantía para cada empresa, y no sustituye la necesidad de elegir un modelo de embedding o una herramienta RAG concretos para cada despliegue.',
         bullets: [
           'Sigue el mismo camino que la búsqueda empresarial y los almacenes de datos: proyecto piloto y luego infraestructura compartida',
           'Impulsada por dos fuerzas: el creciente volumen de documentos internos y la presión de cumplimiento en torno a compartir datos externamente',
@@ -651,7 +741,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Señal mixta a principios de 2026: un pequeño panel de VentureBeat vio subir la intención de usar recuperación híbrida del 10,3 % al 33,3 % en un trimestre, mientras que el 22,2 % de los encuestados no tenía RAG en producción en marzo',
           'No sustituye las elecciones de herramienta o modelo de embedding — consulta las guías enlazadas abajo para esas decisiones',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -664,7 +754,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Gartner advierte de que, hasta finales de 2026, las organizaciones abandonarán el 60 % de los proyectos de IA que no cuenten con datos listos para la IA — la capa de datos y recuperación es donde los proyectos triunfan o se estancan',
           'La señal organizativa de este cambio: el RAG deja de ser el proyecto de un solo equipo y se convierte en una capa de recuperación compartida que usan varias aplicaciones internas',
           'Este artículo cubre solo la tendencia macro — para elegir modelo de embedding, comparar herramientas y montar RAG paso a paso, consulta las guías enlazadas abajo',
-          'La evidencia de principios de 2026 es indicativa y mixta (panel de VentureBeat de 45 a 58 encuestados al mes): la intención de usar recuperación híbrida subió del 10,3 % al 33,3 % en un trimestre, y el panel registró una cuota de menciones menor para las bases de datos vectoriales independientes que para las pilas propias (muestra demasiado pequeña para clasificar proveedores)',
+          'La evidencia de principios de 2026 es indicativa y mixta (panel de VentureBeat de 45 a 58 encuestados al mes): la intención de usar recuperación híbrida subió del 10,3 % al 33,3 % en un trimestre, y Weaviate, Milvus, Pinecone y Qdrant perdieron cada uno cuota de adopción en el trimestre mientras las pilas propias subían al 35,6 % (muestra demasiado pequeña para clasificar proveedores)',
+          'Un RAG privado para empresa puede ejecutarse on-premise, en una nube privada o como servicio gestionado con condiciones adecuadas; en todos los casos, los permisos deben aplicarse al recuperar',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Se prevé que el RAG privado se convierta en infraestructura de IA estándar en las empresas hacia 2027, impulsado por el crecimiento del volumen de documentos internos y la presión de cumplimiento contra las APIs de modelos externos.' },
@@ -673,12 +764,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       ragBecomesInfrastructure: {
         id: 'rag-becomes-infrastructure',
-        title: 'El RAG privado pasa de proyecto piloto a infraestructura estándar',
+        title: 'El RAG privado apunta a pasar de proyecto piloto a infraestructura estándar',
         content: [
-          '**La generación aumentada por recuperación sobre documentos internos sigue el mismo camino de maduración que siguieron la búsqueda empresarial y los almacenes de datos una década antes: de piloto ad hoc a una capa estándar que todo despliegue de IA da por existente.** La evidencia más sólida tiene que ver con la preparación de los datos: Gartner (26 de febrero de 2025) predice que, hasta finales de 2026, las organizaciones abandonarán el 60 % de los proyectos de IA que no cuenten con datos listos para la IA, y su encuesta a 1,203 responsables de gestión de datos halló que el 63 % o bien carece de las prácticas adecuadas de gestión de datos para la IA o no sabe si las tiene. La recuperación es la capa que conecta los documentos de una organización con un modelo, y ahí es donde se nota la falta de preparación de los datos.',
+          '**La generación aumentada por recuperación sobre documentos internos sigue el mismo camino de maduración que siguieron la búsqueda empresarial y los almacenes de datos una década antes: de piloto ad hoc a una capa estándar que todo despliegue de IA da por existente.** La evidencia más sólida tiene que ver con la preparación de los datos: Gartner (26 de febrero de 2025) predice que, hasta finales de 2026, las organizaciones abandonarán el 60 % de los proyectos de IA que no cuenten con datos listos para la IA, y su encuesta a 1,203 responsables de gestión de datos halló que el 63 % de las organizaciones o bien carece de las prácticas adecuadas de gestión de datos para la IA o no sabe si las tiene. La recuperación es la capa que conecta los documentos de una organización con un modelo, y ahí es donde se nota la falta de preparación de los datos.',
           'La señal práctica de este cambio es organizativa, no técnica: el RAG deja de ser un proyecto que un equipo construye para un caso de uso concreto, y se convierte en infraestructura compartida — una capa de recuperación e indexación que usan varias aplicaciones internas, de forma similar a como el índice de búsqueda interno o el almacén de datos de una empresa sirve a muchos equipos y no a uno solo. Nota sobre las fuentes: las cifras de preparación de datos son de Gartner y las de la encuesta son de VentureBeat, ambas enlazadas más abajo; la expectativa de que el RAG privado se convierta en infraestructura estándar para 2027 es la lectura que hace PromptQuorum de esa evidencia, no una previsión de analistas citada.',
           'Esto no significa que todas las empresas hayan resuelto bien el RAG hacia 2027. Significa que la pregunta pasa de "¿deberíamos construir esto?" a "¿qué equipo posee la capa de recuperación compartida?" — el mismo cambio que atravesó infraestructura como los pipelines de caché o de logging una vez que suficientes aplicaciones pasaron a depender de ellos.',
-          '**La evidencia de 2026 es mixta, lo que encaja con un camino de piloto a infraestructura.** En un [panel de VentureBeat](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) de organizaciones con más de 100 empleados (de 45 a 58 encuestados al mes, de enero a marzo de 2026, que VentureBeat pide tratar como indicativo), la intención de adoptar recuperación híbrida — embeddings densos, búsqueda por palabras clave y reranking — subió del 10,3 % al 33,3 % en un trimestre; las pilas propias subieron al 35,6 % mientras el panel registraba una cuota de menciones menor para Weaviate, Milvus, Pinecone y Qdrant (con 45 a 58 encuestados al mes, muy poco para clasificar proveedores); y el 22,2 % de los encuestados no tenía RAG en producción en marzo, frente al 8,6 % en enero. Una lectura: la recuperación se está reconstruyendo hacia una infraestructura compartida e híbrida, y muchos programas siguen atascados antes de producción.',
+          '**La evidencia de 2026 es mixta, lo que encaja con un camino de piloto a infraestructura.** En un [panel de VentureBeat](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) de organizaciones con más de 100 empleados (de 45 a 58 encuestados al mes, de enero a marzo de 2026, que VentureBeat pide tratar como indicativo), la intención de adoptar recuperación híbrida — embeddings densos, búsqueda por palabras clave y reranking — subió del 10,3 % al 33,3 % en un trimestre; las pilas propias subieron al 35,6 % mientras Weaviate, Milvus, Pinecone y Qdrant perdían cada uno cuota de adopción en el panel (con 45 a 58 encuestados al mes, muy poco para clasificar proveedores); y el 22,2 % de los encuestados no tenía RAG en producción en marzo, frente al 8,6 % en enero. Una lectura: la recuperación se está reconstruyendo hacia una infraestructura compartida e híbrida, y muchos programas siguen atascados antes de producción.',
+          'Esta es la Parte 4 de una serie de 10 partes, Local AI Trends 2027. Dos tendencias relacionadas cubiertas en otras partes de la serie son <a href="/es/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agéntica local</a> y <a href="/es/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberanía de datos y cumplimiento</a>. Este artículo se mantiene al nivel del cambio a escala de industria — para elegir modelo de embedding, comparar herramientas y montar RAG paso a paso, consulta las guías enlazadas más abajo.',
         ],
       },
       driversOfShift: {
@@ -687,8 +779,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Dos presiones distintas convergen en el mismo resultado: el crecimiento del volumen de documentos internos y el endurecimiento de los requisitos de cumplimiento sobre a dónde puede ir esa información.</strong> Ninguna de las dos por sí sola forzaría necesariamente al RAG a convertirse en infraestructura estándar — juntas, hacen cada vez menos práctico seguir reconstruyendo configuraciones de recuperación puntuales por proyecto.',
           'En el lado del crecimiento de datos, los documentos internos que las empresas quieren que los sistemas de IA busquen — contratos, tickets de soporte, wikis internas, especificaciones de ingeniería — se acumulan más rápido de lo que puede seguir cualquier proceso de búsqueda manual. Los sistemas de recuperación son la capa que hace utilizable ese volumen no estructurado para las aplicaciones de IA en lugar de solo almacenarlo. Las ventanas de contexto también han crecido — los modelos más grandes de Gemma 4 ofrecen 256K tokens y la ficha del modelo [Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B) indica 262,144 tokens nativos —, pero una ventana mayor no elimina la necesidad de elegir qué documentos entran en cada solicitud.',
-          'En el lado del cumplimiento, enviar documentos internos propios a una API de modelo de terceros en cada consulta aumenta la exposición en residencia de datos y contratos que los equipos legales y de cumplimiento señalan cada vez más antes de lanzar un proyecto. Mantener el índice de recuperación, los embeddings y los documentos subyacentes dentro de la propia infraestructura de la empresa — en lugar de en una solicitud enviada al exterior — es la respuesta directa a esa exposición. Los modelos de embedding locales pequeños lo hacen viable: [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) de Google (4 de septiembre de 2025) tiene 308 millones de parámetros, funciona, según Google, con menos de 200 MB de RAM cuantizado y no necesita conexión a internet.',
+          'En el lado del cumplimiento, enviar documentos internos propios a una API de modelo de terceros en cada consulta aumenta la exposición en residencia de datos y contratos que los equipos legales y de cumplimiento pueden tener que revisar antes de lanzar un proyecto. Mantener el índice de recuperación, los embeddings y los documentos subyacentes dentro de la propia infraestructura de la empresa — en lugar de en una solicitud enviada al exterior — es la respuesta directa a esa exposición. Los modelos de embedding locales pequeños lo hacen viable: [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) de Google (4 de septiembre de 2025) tiene 308 millones de parámetros, funciona, según Google, con menos de 200 MB de RAM cuantizado y no necesita conexión a internet.',
           'Ninguno de los dos impulsores es específico de un modelo de embedding u herramienta de código abierto en particular — son presiones estructurales sobre la industria en su conjunto, independientes de qué stack de RAG elija una empresa concreta.',
+        ],
+      },
+      deploymentOptions: {
+        id: 'deployment-options',
+        title: 'El RAG privado para empresa funciona on-premise, en nube privada o gestionado',
+        content: [
+          '**Un RAG privado no obliga a tener un servidor en tus oficinas: puede ejecutarse on-premise, en una nube privada o como servicio gestionado cuyas condiciones respeten tu perímetro de datos.** La pregunta decisiva es dónde se procesan y guardan los documentos, el índice, los embeddings, los fragmentos recuperados, los prompts, las respuestas, los registros y las copias de seguridad, y quién puede acceder a cada uno.',
+          'On-premise mantiene la ejecución en tu propio hardware, y tu equipo asume parches, monitorización, copias y recuperación. No es más seguro por defecto: depende de lo bien que se opere. Una nube privada da más control sobre red y almacenamiento sin poseer el hardware, así que conviene revisar las condiciones del proveedor y el acceso de sus operadores. En un servicio gestionado, comprueba retención, registros y gestión de permisos antes de subir documentos.',
+          'Los permisos de usuario deben aplicarse en la recuperación: un fragmento que alguien no puede leer no debería llegar al modelo. Microsoft describe una implementación, el [control de acceso por documento en Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) (en inglés), donde los metadatos de permisos filtran los resultados en la consulta. Los permisos cambiados o retirados también tienen que llegar al índice; prueba cuánto tarda.',
+          'La conferencia de autoridades alemanas de protección de datos (DSK) publicó una [guía sobre sistemas RAG](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) (en alemán, octubre de 2025). Señala que los documentos de referencia y las entradas de la base vectorial se pueden actualizar o borrar, y que en algunos casos RAG permite operar on-premise. También indica que RAG no cambia cómo se entrenó el modelo subyacente y que cada despliegue requiere su propia evaluación jurídica. Esto no es asesoramiento legal.',
         ],
       },
       whatThisMeansForTeams: {
@@ -716,7 +818,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Los modelos con contexto más largo harán innecesario el RAG hacia 2027?',
-            a: 'Es poco probable. Las ventanas de contexto siguen creciendo — los modelos más grandes de Gemma 4 ofrecen 256K tokens y Qwen3.5 262,144 tokens nativos —, pero la recuperación mantiene el costo y la latencia más bajos al incluir solo los fragmentos relevantes en cada solicitud en lugar de reenviar todo un conjunto de documentos, y permite a una empresa actualizar su base de conocimiento sin reentrenar ni reenviar el corpus completo cada vez. No hemos encontrado ninguna previsión de analistas de que un contexto más largo por sí solo sustituya al RAG; la mayoría de la documentación de los proveedores presenta las dos técnicas como complementarias y no como sustitutas.',
+            a: 'Es poco probable. Las ventanas de contexto siguen creciendo — los modelos más grandes de Gemma 4 ofrecen 256K tokens y Qwen3.5 262,144 tokens nativos —, pero la recuperación mantiene el costo y la latencia más bajos al incluir solo los fragmentos relevantes en cada solicitud en lugar de reenviar todo un conjunto de documentos, y permite a una empresa actualizar su base de conocimiento sin reentrenar ni reenviar el corpus completo cada vez. No hemos encontrado ninguna previsión de analistas de que un contexto más largo por sí solo sustituya al RAG; consideramos que las dos técnicas son complementarias y no sustitutas.',
           },
           {
             q: '¿Qué debería hacer hoy un equipo que aún no ha empezado un despliegue de RAG privado?',
@@ -725,6 +827,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: '¿Qué dicen los datos de 2026 sobre la adopción del RAG privado?',
             a: 'Hay pocos datos independientes. Un pequeño panel de VentureBeat (de enero a marzo de 2026, de 45 a 58 encuestados al mes) vio subir la intención de usar recuperación híbrida del 10,3 % al 33,3 % y que el 22,2 % de los encuestados no tenía RAG en producción en marzo; el propio VentureBeat califica los datos de indicativos.',
+          },
+          {
+            q: '¿Un RAG privado para empresa tiene que ser on-premise?',
+            a: 'No. Un RAG privado puede funcionar en hardware propio, en una nube privada o como servicio gestionado, siempre que documentos, índice, prompts y registros permanezcan dentro del perímetro aprobado por la empresa. On-premise da el máximo control y también exige más trabajo de operación.',
           },
         ],
       },
@@ -736,6 +842,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[VentureBeat: The retrieval rebuild (29 de abril de 2026)](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — intención de recuperación híbrida, cuota de bases de datos vectoriales',
           '[Google: Introducing EmbeddingGemma (4 de septiembre de 2025)](https://developers.googleblog.com/en/introducing-embeddinggemma/) — tamaño, huella de memoria, uso sin conexión',
           '[Hugging Face: Welcome Gemma 4 (2 de abril de 2026)](https://huggingface.co/blog/gemma4) — tamaños de modelo y longitudes de contexto',
+          '[DSK (Alemania): protección de datos en sistemas RAG (octubre de 2025, en alemán)](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) — permisos, borrado, límites',
+          '[Microsoft: Document-level access control in Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) — filtrado de permisos en la consulta',
         ],
       },
     },
@@ -745,13 +853,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-private-rag-overview-hero-pt.webp',
     title: 'Local AI Trends 2027, Parte 4 de 10: o RAG privado está a caminho de virar infraestrutura padrão',
-    seoTitle: 'Local AI Trends 2027 Parte 4: infraestrutura de RAG privado',
-    metaDescription: 'Por que o RAG privado está a caminho de virar infraestrutura de IA padrão até 2027 (previsão), impulsionado pelo crescimento de dados e pelo compliance, com evidências de 2026.',
+    seoTitle: 'Local AI Trends 2027 Parte 4: infraestrutura RAG privada',
+    metaDescription: 'RAG privado on-premise ou em nuvem privada: por que deve virar infraestrutura de IA padrão nas empresas até 2027 (previsão), com dados de 2026.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-20',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
-    last_full_refresh: '2026-10-19',
+    next_refresh_due: '2027-06-20',
+    last_full_refresh: '2026-12-20',
     current_models_mentioned: [
       'EmbeddingGemma',
       'Gemma 4',
@@ -762,11 +870,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Líderes de engenharia e equipes de compliance decidindo se formalizam um roadmap de infraestrutura de RAG privado',
     siblingBites: ['local-ai-trend-2027-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>A geração aumentada por recuperação (RAG) privada está a caminho de deixar de ser uma técnica de nicho para se tornar um componente padrão da infraestrutura de IA das empresas até 2027, à medida que o volume de documentos internos continua crescendo e as equipes de compliance resistem cada vez mais a enviar dados proprietários para APIs de modelos externos.</strong> Esta é a Parte 4 de uma série de 10 partes, Local AI Trends 2027. A evidência do início de 2026 é indicativa e mista: a Gartner alerta que projetos sem dados prontos para IA são abandonados, enquanto um pequeno painel da VentureBeat mostra a recuperação sendo reconstruída em direção a stacks híbridas. Duas tendências relacionadas cobertas em outras partes da série são <a href="/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agêntica local</a> e <a href="/pt/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberania de dados e compliance</a>. Este artigo permanece no nível da mudança em toda a indústria — para escolha de modelo de embedding, comparações de ferramentas e montagem de RAG passo a passo, veja os guias linkados mais abaixo.',
+    leadAnswerBlock: '<strong>O RAG (geração aumentada por recuperação) privado está a caminho de virar infraestrutura de IA padrão nas empresas até 2027. É uma previsão: o volume de documentos e a pressão de compliance impulsionam a mudança, e a evidência do início de 2026 é mista.</strong>',
     quickAnswerTop: {
       pt: {
         question: 'O RAG privado vai se tornar infraestrutura de IA padrão nas empresas até 2027?',
-        answer: 'O RAG (geração aumentada por recuperação) privado deve passar de técnica novidade a infraestrutura de IA corporativa padrão até 2027, à medida que os volumes de documentos internos crescem mais rápido do que a busca manual consegue acompanhar e as equipes de compliance resistem a enviar dados proprietários a APIs de modelos externas. A Gartner alerta que, até o fim de 2026, as organizações abandonarão 60% dos projetos de IA que não tenham dados prontos para IA, o que faz da camada de dados e recuperação a parte que precisa ser bem feita. Os dados de pesquisa do início de 2026 são mistos: um pequeno painel da VentureBeat viu empresas migrando para recuperação híbrida e uma parcela crescente de respondentes sem RAG em produção. É uma tendência setorial indicativa, não uma garantia para toda empresa, e não substitui a necessidade de escolher um modelo de embedding ou uma ferramenta de RAG específicos para cada implantação.',
+        answer: 'O RAG (geração aumentada por recuperação) privado deve passar de técnica novidade a infraestrutura de IA corporativa padrão até 2027, à medida que os volumes de documentos internos crescem mais rápido do que a busca manual consegue acompanhar e enviar dados proprietários a APIs de modelos externas levanta questões de compliance. A Gartner alerta que, até o fim de 2026, as organizações abandonarão 60% dos projetos de IA que não tenham dados prontos para IA, o que faz da camada de dados e recuperação a parte que precisa ser bem feita. Os dados de pesquisa do início de 2026 são mistos: um pequeno painel da VentureBeat viu empresas migrando para recuperação híbrida e uma parcela crescente de respondentes sem RAG em produção. É uma tendência setorial indicativa, não uma garantia para toda empresa, e não substitui a necessidade de escolher um modelo de embedding ou uma ferramenta de RAG específicos para cada implantação.',
         bullets: [
           'Segue o mesmo caminho da busca corporativa e dos data warehouses: projeto piloto e depois infraestrutura compartilhada',
           'Impulsionada por duas forças: o volume crescente de documentos internos e a pressão de compliance em torno do compartilhamento externo de dados',
@@ -774,7 +882,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Sinal misto no início de 2026: um pequeno painel da VentureBeat viu a intenção de adotar recuperação híbrida subir de 10,3% para 33,3% em um trimestre, enquanto 22,2% dos respondentes não tinham RAG em produção em março',
           'Não substitui as escolhas de ferramenta ou modelo de embedding — veja os guias linkados abaixo para essas decisões',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -787,7 +895,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'A Gartner alerta que, até o fim de 2026, as organizações abandonarão 60% dos projetos de IA que não tenham dados prontos para IA — a camada de dados e recuperação é onde os projetos têm sucesso ou travam',
           'O sinal organizacional dessa mudança: o RAG deixa de ser o projeto de uma única equipe e se torna uma camada de recuperação compartilhada que várias aplicações internas utilizam',
           'Este artigo aborda apenas a tendência macro — para escolha de modelo de embedding, comparações de ferramentas e montagem de RAG passo a passo, veja os guias linkados abaixo',
-          'A evidência do início de 2026 é indicativa e mista (painel da VentureBeat com 45 a 58 respondentes por mês): a intenção de adotar recuperação híbrida subiu de 10,3% para 33,3% em um trimestre, e o painel registrou uma participação menor de menções para os bancos de dados vetoriais independentes do que para stacks próprias (amostra pequena demais para ranquear fornecedores)',
+          'A evidência do início de 2026 é indicativa e mista (painel da VentureBeat com 45 a 58 respondentes por mês): a intenção de adotar recuperação híbrida subiu de 10,3% para 33,3% em um trimestre, e Weaviate, Milvus, Pinecone e Qdrant perderam cada um participação de adoção no trimestre, enquanto as stacks próprias subiram para 35,6% (amostra pequena demais para ranquear fornecedores)',
+          'O RAG privado pode rodar on-premise, em nuvem privada ou como serviço gerenciado com condições adequadas; em qualquer caso, as permissões precisam valer já na recuperação',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'O RAG privado deve se tornar infraestrutura de IA padrão nas empresas até 2027, impulsionado pelo crescimento do volume de documentos internos e pela pressão de compliance contra APIs de modelos externos.' },
@@ -796,12 +905,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       ragBecomesInfrastructure: {
         id: 'rag-becomes-infrastructure',
-        title: 'O RAG privado está passando de projeto piloto para infraestrutura padrão',
+        title: 'O RAG privado deve passar de projeto piloto para infraestrutura padrão',
         content: [
-          '**A geração aumentada por recuperação sobre documentos internos segue o mesmo caminho de amadurecimento que a busca corporativa e os data warehouses seguiram uma década antes: de piloto ad hoc a uma camada padrão que toda implantação de IA presume existir.** A evidência mais forte diz respeito à prontidão dos dados: a Gartner (26 de fevereiro de 2025) prevê que, até o fim de 2026, as organizações abandonarão 60% dos projetos de IA que não tenham dados prontos para IA, e sua pesquisa com 1.203 responsáveis por gestão de dados constatou que 63% não têm as práticas adequadas de gestão de dados para IA ou não sabem se as têm. A recuperação é a camada que conecta os documentos de uma organização a um modelo, e é aí que a falta de prontidão dos dados aparece.',
+          '**A geração aumentada por recuperação sobre documentos internos segue o mesmo caminho de amadurecimento que a busca corporativa e os data warehouses seguiram uma década antes: de piloto ad hoc a uma camada padrão que toda implantação de IA presume existir.** A evidência mais forte diz respeito à prontidão dos dados: a Gartner (26 de fevereiro de 2025) prevê que, até o fim de 2026, as organizações abandonarão 60% dos projetos de IA que não tenham dados prontos para IA, e sua pesquisa com 1.203 responsáveis por gestão de dados constatou que 63% das organizações não têm as práticas adequadas de gestão de dados para IA ou não sabem se as têm. A recuperação é a camada que conecta os documentos de uma organização a um modelo, e é aí que a falta de prontidão dos dados aparece.',
           'O sinal prático dessa mudança é organizacional, não técnico: o RAG deixa de ser um projeto que uma equipe constrói para um único caso de uso e se torna infraestrutura compartilhada — uma camada de recuperação e indexação que várias aplicações internas utilizam, de forma semelhante ao índice de busca interno ou ao data warehouse de uma empresa, que atende várias equipes em vez de apenas uma. Nota sobre as fontes: os números de prontidão dos dados são da Gartner e os da pesquisa são da VentureBeat, ambos linkados mais abaixo; a expectativa de que o RAG privado vire infraestrutura padrão até 2027 é a leitura que a PromptQuorum faz dessa evidência, não uma previsão de analistas citada.',
           'Isso não significa que toda empresa terá resolvido bem o RAG até 2027. Significa que a pergunta passa de "devemos construir isso" para "qual equipe é dona da camada de recuperação compartilhada" — a mesma mudança que infraestruturas como pipelines de cache ou de logging passaram assim que aplicações suficientes passaram a depender delas.',
-          '**A evidência de 2026 é mista, o que combina com um caminho de piloto a infraestrutura.** Em um [painel da VentureBeat](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) de organizações com mais de 100 funcionários (45 a 58 respondentes por mês, de janeiro a março de 2026, que a VentureBeat pede para tratar como indicativo), a intenção de adotar recuperação híbrida — embeddings densos, busca por palavras-chave e reranking — subiu de 10,3% para 33,3% em um trimestre; as stacks próprias subiram para 35,6% enquanto o painel registrou uma participação menor de menções para Weaviate, Milvus, Pinecone e Qdrant (com 45 a 58 respondentes por mês, pouco para ranquear fornecedores); e 22,2% dos respondentes não tinham RAG em produção em março, contra 8,6% em janeiro. Uma leitura: a recuperação está sendo reconstruída em direção a uma infraestrutura compartilhada e híbrida, e muitos programas ainda estão travados antes da produção.',
+          '**A evidência de 2026 é mista, o que combina com um caminho de piloto a infraestrutura.** Em um [painel da VentureBeat](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) de organizações com mais de 100 funcionários (45 a 58 respondentes por mês, de janeiro a março de 2026, que a VentureBeat pede para tratar como indicativo), a intenção de adotar recuperação híbrida — embeddings densos, busca por palavras-chave e reranking — subiu de 10,3% para 33,3% em um trimestre; as stacks próprias subiram para 35,6% enquanto Weaviate, Milvus, Pinecone e Qdrant perderam cada um participação de adoção no painel (com 45 a 58 respondentes por mês, pouco para ranquear fornecedores); e 22,2% dos respondentes não tinham RAG em produção em março, contra 8,6% em janeiro. Uma leitura: a recuperação está sendo reconstruída em direção a uma infraestrutura compartilhada e híbrida, e muitos programas ainda estão travados antes da produção.',
+          'Esta é a Parte 4 de uma série de 10 partes, Local AI Trends 2027. Duas tendências relacionadas cobertas em outras partes da série são <a href="/pt/prompt-bites/local-ai-trend-2027-local-agentic-ai">IA agêntica local</a> e <a href="/pt/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">soberania de dados e compliance</a>. Este artigo permanece no nível da mudança em toda a indústria — para escolha de modelo de embedding, comparações de ferramentas e montagem de RAG passo a passo, veja os guias linkados mais abaixo.',
         ],
       },
       driversOfShift: {
@@ -810,8 +920,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>Duas pressões distintas estão convergindo para o mesmo resultado: o crescimento do volume de documentos internos e o endurecimento das exigências de compliance sobre para onde esses dados podem ir.</strong> Nenhuma delas isoladamente forçaria necessariamente o RAG a se tornar infraestrutura padrão — juntas, tornam cada vez mais impraticável ficar reconstruindo configurações de recuperação pontuais para cada projeto.',
           'No lado do crescimento de dados, os documentos internos que as empresas querem que sistemas de IA pesquisem — contratos, tickets de suporte, wikis internas, especificações de engenharia — se acumulam mais rápido do que qualquer processo de busca manual consegue acompanhar. Sistemas de recuperação são a camada que torna esse volume não estruturado utilizável por aplicações de IA em vez de apenas armazenado. As janelas de contexto também cresceram — os modelos maiores do Gemma 4 oferecem 256K tokens e o cartão do modelo [Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B) lista 262.144 tokens nativos —, mas uma janela maior não elimina a necessidade de escolher quais documentos entram em cada requisição.',
-          'No lado do compliance, enviar documentos internos proprietários para uma API de modelo de terceiros a cada consulta aumenta a exposição relacionada à residência de dados e a contratos, algo que equipes jurídicas e de compliance apontam cada vez mais antes de um projeto ir ao ar. Manter o índice de recuperação, os embeddings e os documentos subjacentes dentro da própria infraestrutura da empresa — em vez de em uma requisição enviada para fora — é a resposta direta a essa exposição. Modelos de embedding locais pequenos tornam isso viável: o [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) do Google (4 de setembro de 2025) tem 308 milhões de parâmetros, roda, segundo o Google, com menos de 200 MB de RAM quando quantizado e funciona sem conexão com a internet.',
+          'No lado do compliance, enviar documentos internos proprietários para uma API de modelo de terceiros a cada consulta aumenta a exposição relacionada à residência de dados e a contratos, algo que equipes jurídicas e de compliance podem precisar avaliar antes de um projeto ir ao ar. Manter o índice de recuperação, os embeddings e os documentos subjacentes dentro da própria infraestrutura da empresa — em vez de em uma requisição enviada para fora — é a resposta direta a essa exposição. Modelos de embedding locais pequenos tornam isso viável: o [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) do Google (4 de setembro de 2025) tem 308 milhões de parâmetros, roda, segundo o Google, com menos de 200 MB de RAM quando quantizado e funciona sem conexão com a internet.',
           'Nenhum dos dois motores é específico de um modelo de embedding ou ferramenta de código aberto em particular — são pressões estruturais sobre a indústria como um todo, independentemente de qual stack de RAG uma empresa escolha.',
+        ],
+      },
+      deploymentOptions: {
+        id: 'deployment-options',
+        title: 'O RAG privado roda on-premise, em nuvem privada ou como serviço gerenciado',
+        content: [
+          '**RAG privado não exige um servidor dentro da empresa: ele pode rodar on-premise, em nuvem privada ou como serviço gerenciado cujas condições respeitem o seu perímetro de dados.** A pergunta decisiva é onde documentos, índice, embeddings, trechos recuperados, prompts, respostas, logs e backups são processados e armazenados, e quem pode acessar cada um.',
+          'On-premise mantém a execução no seu próprio hardware, e a sua equipe assume atualizações, monitoramento, backups e recuperação. Não é mais seguro por padrão: depende da qualidade da operação. A nuvem privada dá mais controle sobre rede e armazenamento sem possuir o hardware, então vale conferir as condições do provedor e o acesso dos operadores. Em um serviço gerenciado, verifique retenção, logs e permissões antes de enviar documentos.',
+          'As permissões de usuário precisam valer na recuperação: um trecho que alguém não pode ler não deve chegar ao modelo. A Microsoft descreve uma implementação, o [controle de acesso por documento no Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) (em inglês), em que metadados de permissão filtram os resultados na consulta. Permissões alteradas ou revogadas também precisam chegar ao índice; teste quanto tempo isso leva.',
+          'A conferência das autoridades alemãs de proteção de dados (DSK) publicou uma [orientação sobre sistemas RAG](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) (em alemão, outubro de 2025). Ela observa que documentos de referência e entradas do banco vetorial podem ser atualizados ou excluídos, e que em alguns casos o RAG permite operação on-premise. Também afirma que o RAG não muda como o modelo subjacente foi treinado e que cada implantação precisa de avaliação jurídica própria. Isto não é aconselhamento jurídico.',
         ],
       },
       whatThisMeansForTeams: {
@@ -839,7 +959,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Modelos com contexto mais longo vão tornar o RAG desnecessário até 2027?',
-            a: 'Improvável. As janelas de contexto continuam crescendo — os modelos maiores do Gemma 4 oferecem 256K tokens e o Qwen3.5 262.144 tokens nativos —, mas a recuperação mantém custo e latência menores ao trazer apenas os trechos relevantes para cada requisição em vez de reenviar um conjunto inteiro de documentos, e permite que uma empresa atualize sua base de conhecimento sem retreinar nem reenviar o corpus completo a cada vez. Não encontramos nenhuma previsão de analistas de que um contexto mais longo, sozinho, substitua o RAG; a maior parte da documentação dos fornecedores apresenta as duas técnicas como complementares, não como substitutas.',
+            a: 'Improvável. As janelas de contexto continuam crescendo — os modelos maiores do Gemma 4 oferecem 256K tokens e o Qwen3.5 262.144 tokens nativos —, mas a recuperação mantém custo e latência menores ao trazer apenas os trechos relevantes para cada requisição em vez de reenviar um conjunto inteiro de documentos, e permite que uma empresa atualize sua base de conhecimento sem retreinar nem reenviar o corpus completo a cada vez. Não encontramos nenhuma previsão de analistas de que um contexto mais longo, sozinho, substitua o RAG; consideramos as duas técnicas complementares, não substitutas.',
           },
           {
             q: 'O que uma equipe deve fazer hoje se ainda não começou uma implementação de RAG privado?',
@@ -848,6 +968,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'O que os dados de 2026 dizem sobre a adoção de RAG privado?',
             a: 'Há poucos dados independentes. Um pequeno painel da VentureBeat (janeiro a março de 2026, 45 a 58 respondentes por mês) viu a intenção de adotar recuperação híbrida subir de 10,3% para 33,3% e 22,2% dos respondentes sem RAG em produção em março; a própria VentureBeat classifica os dados como indicativos.',
+          },
+          {
+            q: 'O RAG privado precisa rodar on-premise?',
+            a: 'Não. O RAG privado pode rodar no seu hardware, em nuvem privada ou como serviço gerenciado, desde que documentos, índice, prompts e logs fiquem dentro do perímetro aprovado pela empresa. On-premise oferece o maior controle e também exige mais trabalho de operação.',
           },
         ],
       },
@@ -859,6 +983,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[VentureBeat: The retrieval rebuild (29 de abril de 2026)](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — intenção de recuperação híbrida, participação de bancos de dados vetoriais',
           '[Google: Introducing EmbeddingGemma (4 de setembro de 2025)](https://developers.googleblog.com/en/introducing-embeddinggemma/) — tamanho, uso de memória, uso offline',
           '[Hugging Face: Welcome Gemma 4 (2 de abril de 2026)](https://huggingface.co/blog/gemma4) — tamanhos de modelo e comprimentos de contexto',
+          '[DSK (Alemanha): proteção de dados em sistemas RAG (outubro de 2025, em alemão)](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) — permissões, exclusão, limites',
+          '[Microsoft: Document-level access control in Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) — filtro de permissões na consulta',
         ],
       },
     },
@@ -868,13 +994,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     theme: 'Industry Trends & Predictions',
     heroImage: '/images/local-ai-trend-2027-private-rag-overview-hero-ar.webp',
     title: 'اتجاهات الذكاء الاصطناعي المحلي 2027، الجزء 4 من 10: RAG الخاص في طريقه ليصبح بنية تحتية افتراضية',
-    seoTitle: 'اتجاهات 2027 الجزء 4: بنية RAG الخاصة',
-    metaDescription: 'لماذا يُتوقع أن يصبح التوليد المعزز بالاسترجاع (RAG) الخاص بنية تحتية معيارية للذكاء الاصطناعي في الشركات بحلول 2027 (توقع)، مدفوعًا بنمو البيانات وضغوط الامتثال، مع أدلة 2026.',
+    seoTitle: 'اتجاهات AI المحلي 2027 الجزء 4: بنية RAG الخاصة',
+    metaDescription: 'لماذا يُتوقع أن يصبح RAG الخاص بنية تحتية معيارية للشركات بحلول 2027 (توقع)؟ مقارنة النشر المحلي والسحابة الخاصة، مع أدلة 2026.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-20',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
-    last_full_refresh: '2026-10-19',
+    next_refresh_due: '2027-06-20',
+    last_full_refresh: '2026-12-20',
     current_models_mentioned: [
       'EmbeddingGemma',
       'Gemma 4',
@@ -885,11 +1011,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'قادة الهندسة وفرق الامتثال الذين يقررون ما إذا كانوا سيضعون خارطة طريق رسمية لبنية RAG الخاصة',
     siblingBites: ['local-ai-trend-2027-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>يتجه التوليد المعزز بالاسترجاع (RAG) الخاص إلى الانتقال من تقنية متخصصة إلى جزء معياري من بنية الذكاء الاصطناعي التحتية للشركات بحلول عام 2027، مع استمرار نمو حجم المستندات الداخلية وتزايد مقاومة فرق الامتثال لإرسال بيانات خاصة إلى واجهات برمجة نماذج خارجية.</strong> هذا هو الجزء 4 من سلسلة مكوّنة من 10 أجزاء بعنوان اتجاهات الذكاء الاصطناعي المحلي 2027. الأدلة المتاحة في مطلع 2026 اتجاهية ومتباينة: تحذّر Gartner من أن المشاريع التي تفتقر إلى بيانات جاهزة للذكاء الاصطناعي تُهجَر، بينما تُظهر عيّنة صغيرة من VentureBeat أن الاسترجاع يُعاد بناؤه نحو منظومات هجينة. ومن الاتجاهات ذات الصلة التي تتناولها أجزاء أخرى من السلسلة <a href="/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai">الذكاء الاصطناعي الوكيلي المحلي</a> و<a href="/ar/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">سيادة البيانات والامتثال</a>. يبقى هذا المقال عند مستوى التحول على مستوى الصناعة ككل — أما بخصوص اختيار نموذج التضمين، ومقارنة الأدوات، وإعداد RAG خطوة بخطوة، فراجع الأدلة المرتبطة أدناه.',
+    leadAnswerBlock: '<strong>يتجه التوليد المعزز بالاسترجاع (RAG) الخاص ليصبح بنية تحتية معيارية للذكاء الاصطناعي في الشركات بحلول 2027. هذا توقع: يدفعه تزايد المستندات الداخلية وضغوط الامتثال تجاه واجهات النماذج الخارجية، بينما تبقى أدلة مطلع 2026 متباينة.</strong>',
     quickAnswerTop: {
       ar: {
         question: 'هل سيصبح RAG الخاص بنية تحتية معيارية للذكاء الاصطناعي في الشركات بحلول 2027؟',
-        answer: 'من المرجح أن ينتقل التوليد المعزز بالاسترجاع (RAG) الخاص من تقنية جديدة إلى بنية تحتية قياسية للذكاء الاصطناعي في الشركات بحلول 2027، مع نمو أحجام المستندات الداخلية بوتيرة أسرع مما يمكن للبحث اليدوي مواكبته، وتحفظ فرق الامتثال على إرسال البيانات الملكية إلى واجهات API لنماذج خارجية. وتحذّر Gartner من أن المؤسسات ستتخلى حتى نهاية 2026 عن 60% من مشاريع الذكاء الاصطناعي التي لا تستند إلى بيانات جاهزة للذكاء الاصطناعي، مما يجعل طبقة البيانات والاسترجاع هي الجزء الذي ينبغي إتقانه. وبيانات الاستطلاعات في مطلع 2026 متباينة: فقد رصدت عيّنة صغيرة من VentureBeat اتجاه الشركات نحو الاسترجاع الهجين، ونسبة متزايدة من المشاركين لا يملكون RAG في الإنتاج. هذا اتجاه صناعي إرشادي وليس ضمانًا لكل شركة، ولا يغني عن اختيار نموذج تضمين أو أداة RAG محددة لكل عملية نشر.',
+        answer: 'من المرجح أن ينتقل التوليد المعزز بالاسترجاع (RAG) الخاص من تقنية جديدة إلى بنية تحتية قياسية للذكاء الاصطناعي في الشركات بحلول 2027، مع نمو أحجام المستندات الداخلية بوتيرة أسرع مما يمكن للبحث اليدوي مواكبته، وما يثيره إرسال البيانات الملكية إلى واجهات API لنماذج خارجية من أسئلة تتعلق بالامتثال. وتحذّر Gartner من أن المؤسسات ستتخلى حتى نهاية 2026 عن 60% من مشاريع الذكاء الاصطناعي التي لا تستند إلى بيانات جاهزة للذكاء الاصطناعي، مما يجعل طبقة البيانات والاسترجاع هي الجزء الذي ينبغي إتقانه. وبيانات الاستطلاعات في مطلع 2026 متباينة: فقد رصدت عيّنة صغيرة من VentureBeat اتجاه الشركات نحو الاسترجاع الهجين، ونسبة متزايدة من المشاركين لا يملكون RAG في الإنتاج. هذا اتجاه صناعي إرشادي وليس ضمانًا لكل شركة، ولا يغني عن اختيار نموذج تضمين أو أداة RAG محددة لكل عملية نشر.',
         bullets: [
           'يسلك المسار نفسه الذي سلكه البحث المؤسسي ومستودعات البيانات: مشروع تجريبي ثم بنية تحتية مشتركة',
           'تدفعه قوتان: تزايد حجم المستندات الداخلية وضغط الامتثال المتعلق بمشاركة البيانات خارجيًا',
@@ -897,7 +1023,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'إشارة متباينة في مطلع 2026: رصدت عيّنة صغيرة من VentureBeat ارتفاع نية اعتماد الاسترجاع الهجين من 10.3% إلى 33.3% خلال ربع سنة، بينما أفاد 22.2% من المشاركين بعدم وجود RAG في الإنتاج بحلول مارس',
           'لا يغني عن اختيار الأدوات أو نماذج التضمين — راجع الأدلة المرتبطة أدناه لهذه القرارات',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -910,7 +1036,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'تحذّر Gartner من أن المؤسسات ستتخلى حتى نهاية 2026 عن 60% من مشاريع الذكاء الاصطناعي التي لا تستند إلى بيانات جاهزة للذكاء الاصطناعي — فطبقة البيانات والاسترجاع هي ما يحدد نجاح المشاريع أو تعثرها',
           'العلامة التنظيمية لهذا التحول: يتوقف RAG عن كونه مشروع فريق واحد ويصبح طبقة استرجاع مشتركة تستدعيها عدة تطبيقات داخلية',
           'يتناول هذا المقال الاتجاه الكلي فقط — أما بخصوص اختيار نموذج التضمين، ومقارنة الأدوات، وإعداد RAG خطوة بخطوة، فراجع الأدلة المرتبطة أدناه',
-          'الأدلة في مطلع 2026 اتجاهية ومتباينة (عيّنة VentureBeat من 45 إلى 58 مشاركًا شهريًا): ارتفعت نية اعتماد الاسترجاع الهجين من 10.3% إلى 33.3% خلال ربع سنة، وسجّلت العيّنة حصة إشارات أقل لقواعد البيانات المتجهة المستقلة مقارنة بالمنظومات المبنية داخليًا (عيّنة أصغر من أن تصلح لترتيب الموردين)',
+          'الأدلة في مطلع 2026 اتجاهية ومتباينة (عيّنة VentureBeat من 45 إلى 58 مشاركًا شهريًا): ارتفعت نية اعتماد الاسترجاع الهجين من 10.3% إلى 33.3% خلال ربع سنة، وفقدت كل من Weaviate وMilvus وPinecone وQdrant جزءًا من حصة الاعتماد خلال الربع، بينما ارتفعت المنظومات المبنية داخليًا إلى 35.6% (عيّنة أصغر من أن تصلح لترتيب الموردين)',
+          'يمكن تشغيل RAG الخاص محليًا أو في سحابة خاصة أو كخدمة مُدارة بشروط مناسبة؛ وفي كل الحالات يجب تطبيق صلاحيات المستخدم عند الاسترجاع',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'من المتوقع أن يصبح RAG الخاص بنية تحتية معيارية للذكاء الاصطناعي في الشركات بحلول 2027، مدفوعًا بنمو حجم المستندات الداخلية وضغوط الامتثال ضد واجهات برمجة النماذج الخارجية.' },
@@ -919,12 +1046,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       ragBecomesInfrastructure: {
         id: 'rag-becomes-infrastructure',
-        title: 'RAG الخاص ينتقل من مشروع تجريبي إلى بنية تحتية معيارية',
+        title: 'يُتوقع أن ينتقل RAG الخاص من مشروع تجريبي إلى بنية تحتية معيارية',
         content: [
-          '**يسلك التوليد المعزز بالاسترجاع على المستندات الداخلية مسار النضج نفسه الذي سلكه البحث المؤسسي ومستودعات البيانات قبل عقد: من تجربة مؤقتة إلى طبقة قياسية يفترض كل نشر للذكاء الاصطناعي وجودها.** وأقوى الأدلة تتعلق بجاهزية البيانات: تتوقع Gartner (26 فبراير 2025) أن تتخلى المؤسسات حتى نهاية 2026 عن 60% من مشاريع الذكاء الاصطناعي التي لا تستند إلى بيانات جاهزة للذكاء الاصطناعي، وقد وجد استطلاعها الذي شمل 1,203 من قادة إدارة البيانات أن 63% إما يفتقرون إلى ممارسات إدارة البيانات المناسبة للذكاء الاصطناعي أو غير متأكدين من امتلاكها. والاسترجاع هو الطبقة التي تربط مستندات المؤسسة بالنموذج، وهنا يظهر ضعف جاهزية البيانات.',
+          '**يسلك التوليد المعزز بالاسترجاع على المستندات الداخلية مسار النضج نفسه الذي سلكه البحث المؤسسي ومستودعات البيانات قبل عقد: من تجربة مؤقتة إلى طبقة قياسية يفترض كل نشر للذكاء الاصطناعي وجودها.** وأقوى الأدلة تتعلق بجاهزية البيانات: تتوقع Gartner (26 فبراير 2025) أن تتخلى المؤسسات حتى نهاية 2026 عن 60% من مشاريع الذكاء الاصطناعي التي لا تستند إلى بيانات جاهزة للذكاء الاصطناعي، وقد وجد استطلاعها الذي شمل 1,203 من قادة إدارة البيانات أن 63% من المؤسسات إما تفتقر إلى ممارسات إدارة البيانات المناسبة للذكاء الاصطناعي أو غير متأكدة من امتلاكها. والاسترجاع هو الطبقة التي تربط مستندات المؤسسة بالنموذج، وهنا يظهر ضعف جاهزية البيانات.',
           'العلامة العملية لهذا التحول تنظيمية وليست تقنية: يتوقف RAG عن كونه مشروعًا يبنيه فريق واحد لحالة استخدام واحدة، ويصبح بنية تحتية مشتركة — طبقة استرجاع وفهرسة تستدعيها عدة تطبيقات داخلية، شبيهة بكيفية خدمة فهرس البحث الداخلي أو مستودع البيانات في الشركة لعدة فرق بدلًا من فريق واحد. ملاحظة حول المصادر: أرقام جاهزية البيانات هي أرقام Gartner وأرقام الاستطلاع هي أرقام VentureBeat، وكلاهما مرتبط أدناه؛ أما توقع أن يصبح RAG الخاص بنية تحتية قياسية بحلول 2027 فهو قراءة PromptQuorum لتلك الأدلة، وليس توقعًا مقتبسًا من محللين.',
           'هذا لا يعني أن كل شركة ستكون قد حلّت مشكلة RAG جيدًا بحلول 2027. بل يعني أن السؤال ينتقل من "هل يجب أن نبني هذا" إلى "أي فريق يمتلك طبقة الاسترجاع المشتركة" — وهو نفس التحول الذي مرت به بنية تحتية مثل خطوط أنابيب التخزين المؤقت أو التسجيل بمجرد أن اعتمد عليها عدد كافٍ من التطبيقات.',
-          '**أدلة 2026 متباينة، وهذا يتسق مع مسار الانتقال من التجربة إلى البنية التحتية.** في [عيّنة VentureBeat](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) من مؤسسات يزيد عدد موظفيها على 100 (من 45 إلى 58 مشاركًا شهريًا، من يناير إلى مارس 2026، وتطلب VentureBeat التعامل معها كبيانات اتجاهية)، ارتفعت نية اعتماد الاسترجاع الهجين — التضمينات الكثيفة والبحث بالكلمات المفتاحية وإعادة الترتيب — من 10.3% إلى 33.3% خلال ربع سنة؛ وارتفعت المنظومات المبنية داخليًا إلى 35.6% بينما سجّلت العيّنة حصة إشارات أقل لكل من Weaviate وMilvus وPinecone وQdrant (45 إلى 58 مشاركًا شهريًا عدد أصغر من أن يصلح لترتيب الموردين)؛ وأفاد 22.2% من المشاركين بعدم وجود RAG في الإنتاج بحلول مارس، مقابل 8.6% في يناير. وإحدى القراءات: يُعاد بناء الاسترجاع نحو بنية تحتية مشتركة وهجينة، ولا تزال برامج كثيرة عالقة قبل الإنتاج.',
+          '**أدلة 2026 متباينة، وهذا يتسق مع مسار الانتقال من التجربة إلى البنية التحتية.** في [عيّنة VentureBeat](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) من مؤسسات يزيد عدد موظفيها على 100 (من 45 إلى 58 مشاركًا شهريًا، من يناير إلى مارس 2026، وتطلب VentureBeat التعامل معها كبيانات اتجاهية)، ارتفعت نية اعتماد الاسترجاع الهجين — التضمينات الكثيفة والبحث بالكلمات المفتاحية وإعادة الترتيب — من 10.3% إلى 33.3% خلال ربع سنة؛ وارتفعت المنظومات المبنية داخليًا إلى 35.6% بينما فقدت كل من Weaviate وMilvus وPinecone وQdrant جزءًا من حصة الاعتماد في العيّنة (45 إلى 58 مشاركًا شهريًا عدد أصغر من أن يصلح لترتيب الموردين)؛ وأفاد 22.2% من المشاركين بعدم وجود RAG في الإنتاج بحلول مارس، مقابل 8.6% في يناير. وإحدى القراءات: يُعاد بناء الاسترجاع نحو بنية تحتية مشتركة وهجينة، ولا تزال برامج كثيرة عالقة قبل الإنتاج.',
+          'هذا هو الجزء 4 من سلسلة مكوّنة من 10 أجزاء بعنوان اتجاهات الذكاء الاصطناعي المحلي 2027. ومن الاتجاهات ذات الصلة التي تتناولها أجزاء أخرى من السلسلة <a href="/ar/prompt-bites/local-ai-trend-2027-local-agentic-ai">الذكاء الاصطناعي الوكيلي المحلي</a> و<a href="/ar/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">سيادة البيانات والامتثال</a>. يبقى هذا المقال عند مستوى التحول على مستوى الصناعة ككل — أما بخصوص اختيار نموذج التضمين، ومقارنة الأدوات، وإعداد RAG خطوة بخطوة، فراجع الأدلة المرتبطة أدناه.',
         ],
       },
       driversOfShift: {
@@ -933,8 +1061,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>يلتقي ضغطان منفصلان عند نفس النتيجة: نمو حجم المستندات الداخلية، وتشديد متطلبات الامتثال حول الوجهة التي يمكن أن تذهب إليها تلك البيانات.</strong> لا يفرض أي منهما بمفرده بالضرورة أن يصبح RAG بنية تحتية معيارية — لكن معًا، يجعلان إعادة بناء إعدادات استرجاع مؤقتة لكل مشروع أمرًا غير عملي بشكل متزايد.',
           'على صعيد نمو البيانات، تتراكم المستندات الداخلية التي تريد الشركات أن تبحث فيها أنظمة الذكاء الاصطناعي — العقود، تذاكر الدعم، الويكي الداخلي، مواصفات الهندسة — بوتيرة أسرع من أي عملية بحث يدوي يمكنها المواكبة. أنظمة الاسترجاع هي الطبقة التي تجعل هذا الحجم من البيانات غير المهيكلة قابلًا للاستخدام في تطبيقات الذكاء الاصطناعي بدلاً من مجرد تخزينه. وقد اتسعت نوافذ السياق أيضًا — فنماذج Gemma 4 الأكبر توفر 256K رمز وتذكر بطاقة نموذج [Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B) سياقًا أصليًا بطول 262,144 رمزًا — لكن النافذة الأكبر لا تلغي الحاجة إلى اختيار المستندات التي تدخل في كل طلب.',
-          'على صعيد الامتثال، فإن إرسال مستندات داخلية خاصة إلى واجهة برمجة نموذج تابعة لجهة خارجية مع كل استعلام يزيد من التعرض المتعلق بمكان تخزين البيانات وبالتعاقدات، وهو ما تشير إليه فرق الشؤون القانونية والامتثال بشكل متزايد قبل إطلاق أي مشروع. الاحتفاظ بفهرس الاسترجاع، والتضمينات، والمستندات الأساسية داخل البنية التحتية الخاصة بالشركة — بدلًا من وضعها في طلب يُرسل إلى الخارج — هو الاستجابة المباشرة لهذا التعرض. وتجعل نماذج التضمين المحلية الصغيرة ذلك عمليًا: فنموذج [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) من Google (4 سبتمبر 2025) يضم 308 ملايين معامل، ويعمل، بحسب Google، بأقل من 200 ميغابايت من الذاكرة بعد التكميم، ويعمل دون اتصال بالإنترنت.',
+          'على صعيد الامتثال، فإن إرسال مستندات داخلية خاصة إلى واجهة برمجة نموذج تابعة لجهة خارجية مع كل استعلام يزيد من التعرض المتعلق بمكان تخزين البيانات وبالتعاقدات، وهو ما قد تحتاج فرق الشؤون القانونية والامتثال إلى مراجعته قبل إطلاق أي مشروع. الاحتفاظ بفهرس الاسترجاع، والتضمينات، والمستندات الأساسية داخل البنية التحتية الخاصة بالشركة — بدلًا من وضعها في طلب يُرسل إلى الخارج — هو الاستجابة المباشرة لهذا التعرض. وتجعل نماذج التضمين المحلية الصغيرة ذلك عمليًا: فنموذج [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/) من Google (4 سبتمبر 2025) يضم 308 ملايين معامل، ويعمل، بحسب Google، بأقل من 200 ميغابايت من الذاكرة بعد التكميم، ويعمل دون اتصال بالإنترنت.',
           'لا يرتبط أي من المحركين بنموذج تضمين معيّن أو أداة مفتوحة المصدر بعينها — فهما ضغطان هيكليان على الصناعة ككل، بمعزل عن حزمة RAG التي تختارها شركة معينة.',
+        ],
+      },
+      deploymentOptions: {
+        id: 'deployment-options',
+        title: 'يعمل RAG الخاص محليًا أو في سحابة خاصة أو كخدمة مُدارة',
+        content: [
+          '**لا يعني RAG الخاص بالضرورة خادمًا داخل مبناك: يمكن تشغيله محليًا (on-premises) أو في سحابة خاصة أو كخدمة مُدارة تتوافق شروطها مع حدود بياناتك.** السؤال الحاسم هو أين تُعالج وتُخزَّن المستندات وفهرس البحث والتضمينات والمقاطع المسترجعة والمطالبات والإجابات والسجلات والنسخ الاحتياطية، ومن يستطيع الوصول إليها.',
+          'يُبقي التشغيل المحلي النظام على أجهزتك، ويتحمل فريقك التحديثات والمراقبة والنسخ الاحتياطي والاستعادة. وهو ليس أكثر أمانًا تلقائيًا، بل يعتمد على جودة التشغيل. تمنح السحابة الخاصة تحكمًا أكبر في الشبكة والتخزين دون امتلاك الأجهزة، لذا ينبغي مراجعة شروط المزود ووصول مشغليه. وفي الخدمة المُدارة تحقق من مدة الاحتفاظ والسجلات والصلاحيات قبل رفع المستندات.',
+          'يجب تطبيق صلاحيات المستخدم في خطوة الاسترجاع: فالمقطع الذي لا يحق للمستخدم قراءته ينبغي ألا يصل إلى النموذج. تصف Microsoft أحد التطبيقات، وهو [التحكم في الوصول على مستوى المستند في Azure AI Search](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) (بالإنجليزية)، حيث ترشّح بيانات الصلاحيات النتائج وقت الاستعلام. ويجب أن تصل الصلاحيات المعدّلة أو الملغاة إلى الفهرس أيضًا، فاختبر المدة اللازمة لذلك.',
+          'نشر مؤتمر هيئات حماية البيانات الألمانية (DSK) [إرشادات حول أنظمة RAG](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) (بالألمانية، أكتوبر 2025). وتشير إلى إمكانية تحديث المستندات المرجعية ومدخلات قاعدة المتجهات أو حذفها، وإلى أن RAG قد يتيح التشغيل المحلي في بعض الحالات. كما تنص على أن RAG لا يغيّر طريقة تدريب النموذج الأساسي، وأن كل عملية نشر تحتاج إلى تقييم قانوني خاص بها. هذا ليس استشارة قانونية.',
         ],
       },
       whatThisMeansForTeams: {
@@ -962,7 +1100,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل ستجعل النماذج ذات السياق الأطول RAG غير ضروري بحلول 2027؟',
-            a: 'من غير المرجح. لا تزال نوافذ السياق تتسع — فنماذج Gemma 4 الأكبر توفر 256K رمز وQwen3.5 يوفر 262,144 رمزًا أصليًا — لكن الاسترجاع يُبقي التكلفة وزمن الاستجابة أقل بإدخال المقاطع ذات الصلة فقط في كل طلب بدلاً من إعادة إرسال مجموعة المستندات كلها، ويتيح للشركة تحديث قاعدة معارفها دون إعادة تدريب أو إعادة إرسال المجموعة الكاملة في كل مرة. لم نعثر على أي توقع من المحللين بأن الاسترجاع سيُستبدل بالسياق الأطول وحده؛ وتعرض معظم وثائق الموردين التقنيتين على أنهما متكاملتان لا بديلتان.',
+            a: 'من غير المرجح. لا تزال نوافذ السياق تتسع — فنماذج Gemma 4 الأكبر توفر 256K رمز وQwen3.5 يوفر 262,144 رمزًا أصليًا — لكن الاسترجاع يُبقي التكلفة وزمن الاستجابة أقل بإدخال المقاطع ذات الصلة فقط في كل طلب بدلاً من إعادة إرسال مجموعة المستندات كلها، ويتيح للشركة تحديث قاعدة معارفها دون إعادة تدريب أو إعادة إرسال المجموعة الكاملة في كل مرة. لم نعثر على أي توقع من المحللين بأن الاسترجاع سيُستبدل بالسياق الأطول وحده؛ ونرى أن التقنيتين متكاملتان لا بديلتان.',
           },
           {
             q: 'ماذا ينبغي أن يفعل الفريق اليوم إذا لم يبدأ بعد تنفيذ RAG خاص؟',
@@ -971,6 +1109,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: 'ماذا تقول بيانات 2026 عن اعتماد RAG الخاص؟',
             a: 'البيانات المستقلة قليلة. رصدت عيّنة صغيرة من VentureBeat (يناير إلى مارس 2026، من 45 إلى 58 مشاركًا شهريًا) ارتفاع نية اعتماد الاسترجاع الهجين من 10.3% إلى 33.3%، وإفادة 22.2% من المشاركين بعدم وجود RAG في الإنتاج بحلول مارس؛ وتصف VentureBeat نفسها هذه البيانات بأنها اتجاهية.',
+          },
+          {
+            q: 'هل يجب تشغيل RAG الخاص محليًا (on-premises)؟',
+            a: 'لا. يمكن تشغيل RAG الخاص على أجهزتك أو في سحابة خاصة أو كخدمة مُدارة، ما دامت المستندات والفهرس والمطالبات والسجلات داخل الحدود التي اعتمدتها مؤسستك. يمنح التشغيل المحلي أكبر قدر من التحكم، ويتطلب أيضًا أكبر جهد تشغيلي.',
           },
         ],
       },
@@ -982,6 +1124,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[VentureBeat: The retrieval rebuild (29 أبريل 2026)](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — نية اعتماد الاسترجاع الهجين وحصة قواعد البيانات المتجهة',
           '[Google: Introducing EmbeddingGemma (4 سبتمبر 2025)](https://developers.googleblog.com/en/introducing-embeddinggemma/) — الحجم وبصمة الذاكرة والاستخدام دون اتصال',
           '[Hugging Face: Welcome Gemma 4 (2 أبريل 2026)](https://huggingface.co/blog/gemma4) — أحجام النماذج وأطوال السياق',
+          '[DSK الألمانية: جوانب حماية البيانات في أنظمة RAG (أكتوبر 2025، بالألمانية)](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) — الصلاحيات والحذف والحدود',
+          '[Microsoft: Document-level access control in Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) — ترشيح الصلاحيات وقت الاستعلام',
         ],
       },
     },
@@ -992,12 +1136,12 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/local-ai-trend-2027-private-rag-overview-hero-ko.webp',
     title: 'Local AI Trends 2027, 10부작 중 4부: 프라이빗 RAG, 기본 인프라가 될 전망',
     seoTitle: 'Local AI Trends 2027 4부: 프라이빗 RAG 인프라',
-    metaDescription: '프라이빗 검색 증강 생성(RAG)이 2027년까지 기업의 표준 AI 인프라가 될 전망(예측)인 이유를 데이터 증가와 컴플라이언스 압박의 관점에서 2026년 근거와 함께 설명합니다.',
+    metaDescription: '프라이빗 RAG가 2027년까지 기업 표준 AI 인프라가 될 전망(예측)인 이유, 온프레미스와 프라이빗 클라우드의 차이, 2026년 근거를 설명합니다.',
     publishDate: '2026-07-16',
-    dateModified: '2026-10-19',
+    dateModified: '2026-12-20',
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-04-19',
-    last_full_refresh: '2026-10-19',
+    next_refresh_due: '2027-06-20',
+    last_full_refresh: '2026-12-20',
     current_models_mentioned: [
       'EmbeddingGemma',
       'Gemma 4',
@@ -1008,11 +1152,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: '프라이빗 RAG 인프라 로드맵을 공식화할지 결정하는 엔지니어링 리더와 컴플라이언스 팀',
     siblingBites: ['local-ai-trend-2027-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-2027-small-language-models', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance', 'local-ai-trend-2027-no-code-fine-tuning'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>사내 문서량이 계속 늘어나고 컴플라이언스 팀이 독점 데이터를 외부 모델 API로 보내는 것에 점점 더 저항하면서, 프라이빗 검색 증강 생성(RAG)은 2027년까지 틈새 기술에서 기업 AI 인프라의 표준 요소로 전환될 전망입니다.</strong> 이 글은 10부작 시리즈 "Local AI Trends 2027"의 4부입니다. 2026년 초의 근거는 방향성을 보여 주는 수준이며 엇갈립니다. Gartner는 AI 준비 데이터가 뒷받침되지 않는 프로젝트가 포기된다고 경고하는 한편, VentureBeat의 소규모 패널은 검색이 하이브리드 스택으로 재구축되고 있음을 보여 줍니다. 같은 시리즈에서 다루는 관련 트렌드로는 <a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>와 <a href="/ko/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">데이터 주권과 컴플라이언스</a>가 있습니다. 이 글은 업계 전반의 변화 수준에 머무릅니다 — 임베딩 모델 선택, 도구 비교, RAG 단계별 구축에 관해서는 아래 링크된 가이드를 참고하십시오.',
+    leadAnswerBlock: '<strong>프라이빗 RAG(검색 증강 생성)는 2027년까지 기업의 표준 AI 인프라가 될 전망입니다. 이는 예측이며, 늘어나는 사내 문서량과 외부 모델 API를 둘러싼 컴플라이언스 압박이 배경이지만 2026년 초의 근거는 엇갈립니다.</strong>',
     quickAnswerTop: {
       ko: {
         question: '프라이빗 RAG는 2027년까지 기업의 표준 AI 인프라가 될까요?',
-        answer: '사내 문서량이 수작업 검색이 따라갈 수 있는 속도보다 빠르게 늘고, 컴플라이언스 팀이 독점 데이터를 외부 모델 API로 보내는 것을 꺼리면서, 프라이빗 RAG(검색 증강 생성)는 2027년까지 신기한 기법에서 표준적인 기업 AI 인프라로 옮겨 갈 것으로 예상됩니다. Gartner는 조직이 2026년 말까지 AI 준비 데이터가 뒷받침되지 않는 AI 프로젝트의 60%를 포기할 것이라고 경고하며, 이는 데이터와 검색 계층이 제대로 갖춰야 할 부분임을 뜻합니다. 2026년 초 조사 데이터는 엇갈립니다. VentureBeat의 소규모 패널에서는 기업이 하이브리드 검색으로 이동하고 있었고, 운영 환경에 RAG가 없다고 답한 응답자의 비율도 늘고 있었습니다. 이는 방향성을 보여 주는 업계 트렌드이며 모든 기업에 대한 보장이 아니고, 개별 배포에서 특정 임베딩 모델이나 RAG 도구를 선택해야 할 필요를 대체하지도 않습니다.',
+        answer: '사내 문서량이 수작업 검색이 따라갈 수 있는 속도보다 빠르게 늘고, 독점 데이터를 외부 모델 API로 보내는 일이 컴플라이언스 문제를 낳으면서, 프라이빗 RAG(검색 증강 생성)는 2027년까지 신기한 기법에서 표준적인 기업 AI 인프라로 옮겨 갈 것으로 예상됩니다. Gartner는 조직이 2026년 말까지 AI 준비 데이터가 뒷받침되지 않는 AI 프로젝트의 60%를 포기할 것이라고 경고하며, 이는 데이터와 검색 계층이 제대로 갖춰야 할 부분임을 뜻합니다. 2026년 초 조사 데이터는 엇갈립니다. VentureBeat의 소규모 패널에서는 기업이 하이브리드 검색으로 이동하고 있었고, 운영 환경에 RAG가 없다고 답한 응답자의 비율도 늘고 있었습니다. 이는 방향성을 보여 주는 업계 트렌드이며 모든 기업에 대한 보장이 아니고, 개별 배포에서 특정 임베딩 모델이나 RAG 도구를 선택해야 할 필요를 대체하지도 않습니다.',
         bullets: [
           '엔터프라이즈 검색과 데이터 웨어하우스가 걸은 길과 같음: 파일럿 프로젝트에서 공유 인프라로',
           '두 가지 힘이 추진: 늘어나는 사내 문서량과 외부 데이터 공유를 둘러싼 컴플라이언스 압력',
@@ -1020,7 +1164,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '2026년 초 신호는 엇갈림: VentureBeat의 소규모 패널에서 하이브리드 검색 도입 의향이 한 분기 만에 10.3%에서 33.3%로 상승한 반면, 3월 조사에서는 응답자의 22.2%는 운영 환경에 RAG가 없었음',
           '도구나 임베딩 모델 선택을 대체하지 않음 — 해당 결정은 아래 링크된 가이드를 참고하십시오',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     sections: {
@@ -1033,7 +1177,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           'Gartner는 조직이 2026년 말까지 AI 준비 데이터가 뒷받침되지 않는 AI 프로젝트의 60%를 포기할 것이라고 경고합니다 — 프로젝트의 성패는 데이터와 검색 계층에서 갈립니다',
           '이 변화의 조직적 신호: RAG는 단일 팀의 프로젝트에 머물지 않고 여러 사내 애플리케이션이 호출하는 공유 검색 레이어가 됩니다',
           '이 글은 거시적 트렌드만 다룹니다 — 임베딩 모델 선택, 도구 비교, RAG 단계별 구축에 관해서는 아래 링크된 가이드를 참고하십시오',
-          '2026년 초 근거는 방향성을 보여 주는 수준이며 엇갈립니다(VentureBeat의 월 45~58명 패널): 하이브리드 검색 도입 의향은 한 분기 만에 10.3%에서 33.3%로 상승했고, 패널에서 독립형 벡터 데이터베이스의 언급 비중은 자체 구축 스택보다 낮았습니다(표본이 작아 벤더 순위를 매기기에는 부족합니다)',
+          '2026년 초 근거는 방향성을 보여 주는 수준이며 엇갈립니다(VentureBeat의 월 45~58명 패널): 하이브리드 검색 도입 의향은 한 분기 만에 10.3%에서 33.3%로 상승했고, Weaviate, Milvus, Pinecone, Qdrant는 분기 동안 모두 도입 점유율이 하락한 반면 자체 구축 스택은 35.6%로 늘었습니다(표본이 작아 벤더 순위를 매기기에는 부족합니다)',
+          '프라이빗 RAG는 온프레미스, 프라이빗 클라우드, 조건에 맞는 관리형 서비스에서 운영할 수 있으며, 어느 경우든 사용자 권한은 검색 시점에 적용해야 합니다',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: '프라이빗 RAG는 사내 문서량 증가와 외부 모델 API에 대한 컴플라이언스 압박에 힘입어 2027년까지 기업 표준 AI 인프라가 될 것으로 전망됩니다.' },
@@ -1042,12 +1187,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       },
       ragBecomesInfrastructure: {
         id: 'rag-becomes-infrastructure',
-        title: '프라이빗 RAG는 파일럿 프로젝트에서 표준 인프라로 이동 중입니다',
+        title: '프라이빗 RAG는 파일럿 프로젝트에서 표준 인프라로 이동할 전망입니다',
         content: [
-          '**사내 문서에 대한 검색 증강 생성은 엔터프라이즈 검색과 데이터 웨어하우스가 10년 전에 걸은 성숙 경로를 따라가고 있습니다. 임시 파일럿에서 모든 AI 배포가 존재를 전제하는 표준 계층으로 가는 길입니다.** 가장 강한 근거는 데이터 준비도에 관한 것입니다. Gartner(2025년 2월 26일)는 조직이 2026년 말까지 AI 준비 데이터가 뒷받침되지 않는 AI 프로젝트의 60%를 포기할 것으로 예측하며, 데이터 관리 책임자 1,203명을 대상으로 한 조사에서 63%가 AI에 적합한 데이터 관리 관행이 없거나 있는지 확신하지 못한다고 답했습니다. 검색은 조직의 문서를 모델에 연결하는 계층이며, 데이터 준비 부족은 바로 여기서 드러납니다.',
+          '**사내 문서에 대한 검색 증강 생성은 엔터프라이즈 검색과 데이터 웨어하우스가 10년 전에 걸은 성숙 경로를 따라가고 있습니다. 임시 파일럿에서 모든 AI 배포가 존재를 전제하는 표준 계층으로 가는 길입니다.** 가장 강한 근거는 데이터 준비도에 관한 것입니다. Gartner(2025년 2월 26일)는 조직이 2026년 말까지 AI 준비 데이터가 뒷받침되지 않는 AI 프로젝트의 60%를 포기할 것으로 예측하며, 데이터 관리 책임자 1,203명을 대상으로 한 조사에서 조직의 63%가 AI에 적합한 데이터 관리 관행이 없거나 있는지 확신하지 못하는 것으로 나타났습니다. 검색은 조직의 문서를 모델에 연결하는 계층이며, 데이터 준비 부족은 바로 여기서 드러납니다.',
           '이 변화의 실질적 신호는 기술적이라기보다 조직적입니다. RAG는 한 팀이 단일 사용 사례를 위해 구축하는 프로젝트에서 벗어나, 여러 사내 애플리케이션이 호출하는 검색 및 인덱싱 레이어인 공유 인프라가 됩니다. 이는 기업의 사내 검색 인덱스나 데이터 웨어하우스가 한 팀이 아니라 여러 팀에 서비스를 제공하는 방식과 비슷합니다. 출처 관련 참고: 데이터 준비도 수치는 Gartner, 조사 수치는 VentureBeat의 것이며 둘 다 아래에 링크되어 있습니다. 프라이빗 RAG가 2027년까지 표준 인프라가 된다는 기대는 그 근거에 대한 PromptQuorum의 해석이며, 인용된 애널리스트 전망이 아닙니다.',
           '이것이 2027년까지 모든 기업이 RAG를 잘 해결하게 된다는 뜻은 아닙니다. 이는 질문이 "이것을 구축해야 하는가"에서 "어느 팀이 공유 검색 레이어를 소유하는가"로 바뀐다는 뜻입니다 — 이는 충분히 많은 애플리케이션이 의존하게 되면서 캐싱이나 로깅 파이프라인 같은 인프라가 거쳤던 것과 같은 변화입니다.',
-          '**2026년의 근거는 엇갈리며, 이는 파일럿에서 인프라로 가는 경로와 부합합니다.** 직원 100명 이상 조직을 대상으로 한 [VentureBeat 패널](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall)(2026년 1월~3월, 월 45~58명, VentureBeat는 방향성 자료로 다루라고 밝힘)에서 하이브리드 검색(밀집 임베딩, 키워드 검색, 리랭킹)의 도입 의향은 한 분기 만에 10.3%에서 33.3%로 상승했습니다. 자체 구축 스택은 35.6%로 늘었고 Weaviate, Milvus, Pinecone, Qdrant는 패널에서 언급 비중이 낮았으나(월 45~58명으로는 벤더 순위를 매기기에 부족합니다), 3월 조사에서는 응답자의 22.2%는 운영 환경에 RAG가 없다고 답했습니다(1월에는 8.6%). 한 가지 해석은 검색이 공유 하이브리드 인프라로 재구축되고 있으며, 많은 프로그램이 아직 운영 전 단계에 머물러 있다는 것입니다.',
+          '**2026년의 근거는 엇갈리며, 이는 파일럿에서 인프라로 가는 경로와 부합합니다.** 직원 100명 이상 조직을 대상으로 한 [VentureBeat 패널](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall)(2026년 1월~3월, 월 45~58명, VentureBeat는 방향성 자료로 다루라고 밝힘)에서 하이브리드 검색(밀집 임베딩, 키워드 검색, 리랭킹)의 도입 의향은 한 분기 만에 10.3%에서 33.3%로 상승했습니다. 자체 구축 스택은 35.6%로 늘었고 Weaviate, Milvus, Pinecone, Qdrant는 패널에서 모두 도입 점유율이 하락했으나(월 45~58명으로는 벤더 순위를 매기기에 부족합니다), 3월 조사에서는 응답자의 22.2%는 운영 환경에 RAG가 없다고 답했습니다(1월에는 8.6%). 한 가지 해석은 검색이 공유 하이브리드 인프라로 재구축되고 있으며, 많은 프로그램이 아직 운영 전 단계에 머물러 있다는 것입니다.',
+          '이 글은 10부작 시리즈 "Local AI Trends 2027"의 4부입니다. 같은 시리즈에서 다루는 관련 트렌드로는 <a href="/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai">로컬 에이전틱 AI</a>와 <a href="/ko/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance">데이터 주권과 컴플라이언스</a>가 있습니다. 이 글은 업계 전반의 변화 수준에 머무릅니다 — 임베딩 모델 선택, 도구 비교, RAG 단계별 구축에 관해서는 아래 링크된 가이드를 참고하십시오.',
         ],
       },
       driversOfShift: {
@@ -1056,8 +1202,18 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         content: [
           '<strong>두 가지 별개의 압력이 같은 결과로 수렴하고 있습니다. 사내 문서량의 증가와, 그 데이터가 어디로 갈 수 있는지에 대한 컴플라이언스 요건의 강화입니다.</strong> 둘 중 하나만으로는 RAG를 표준 인프라로 만들지 않을 수도 있지만, 둘이 합쳐지면 프로젝트별로 임시 검색 설정을 계속 재구축하는 것이 점점 더 비현실적이 됩니다.',
           '데이터 증가 측면에서, 기업이 AI 시스템으로 검색하고자 하는 사내 문서 — 계약서, 지원 티켓, 사내 위키, 엔지니어링 사양서 — 는 어떤 수동 검색 프로세스도 따라잡을 수 없는 속도로 쌓입니다. 검색 시스템은 그 비정형 데이터의 양을 단순히 저장하는 데 그치지 않고 AI 애플리케이션이 쓸 수 있게 만드는 계층입니다. 컨텍스트 윈도우도 커졌습니다. Gemma 4의 큰 모델은 256K 토큰을 제공하고 [Qwen3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B) 모델 카드는 기본 262,144 토큰을 명시합니다. 그러나 윈도우가 커져도 각 요청에 어떤 문서를 넣을지 선택할 필요는 사라지지 않습니다.',
-          '컴플라이언스 측면에서, 모든 쿼리마다 독점적인 사내 문서를 제3자 모델 API로 보내는 것은 데이터 상주 위치 및 계약상 노출 위험을 높이며, 이는 법무 및 컴플라이언스 팀이 프로젝트 출시 전에 점점 더 자주 지적하는 사항입니다. 검색 인덱스, 임베딩, 그리고 원본 문서를 외부로 전송되는 요청 안이 아니라 기업 자체 인프라 내에 유지하는 것이 이러한 노출에 대한 직접적인 대응입니다. 소형 로컬 임베딩 모델이 이를 현실적으로 만듭니다. Google의 [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/)(2025년 9월 4일)는 파라미터가 3억 800만 개이고 Google에 따르면 양자화하면 200MB 미만의 RAM으로 실행되며 인터넷 연결 없이도 동작합니다.',
+          '컴플라이언스 측면에서, 모든 쿼리마다 독점적인 사내 문서를 제3자 모델 API로 보내는 것은 데이터 상주 위치 및 계약상 노출 위험을 높이며, 이는 법무 및 컴플라이언스 팀이 프로젝트 출시 전에 검토해야 할 수 있는 사항입니다. 검색 인덱스, 임베딩, 그리고 원본 문서를 외부로 전송되는 요청 안이 아니라 기업 자체 인프라 내에 유지하는 것이 이러한 노출에 대한 직접적인 대응입니다. 소형 로컬 임베딩 모델이 이를 현실적으로 만듭니다. Google의 [EmbeddingGemma](https://developers.googleblog.com/en/introducing-embeddinggemma/)(2025년 9월 4일)는 파라미터가 3억 800만 개이고 Google에 따르면 양자화하면 200MB 미만의 RAM으로 실행되며 인터넷 연결 없이도 동작합니다.',
           '두 요인 모두 특정 임베딩 모델이나 특정 오픈소스 도구에 국한되지 않습니다 — 이는 특정 기업이 어떤 RAG 스택을 선택하는지와 무관하게 업계 전체에 작용하는 구조적 압력입니다.',
+        ],
+      },
+      deploymentOptions: {
+        id: 'deployment-options',
+        title: '프라이빗 RAG는 온프레미스, 프라이빗 클라우드, 관리형 서비스로 운영합니다',
+        content: [
+          '**프라이빗 RAG가 반드시 사내에 서버를 두는 것을 뜻하지는 않습니다. 온프레미스, 프라이빗 클라우드, 또는 데이터 경계 조건에 맞는 관리형 서비스에서 운영할 수 있습니다.** 핵심은 문서, 검색 인덱스, 임베딩, 검색된 문단, 프롬프트, 답변, 로그, 백업이 어디에서 처리·저장되고 누가 접근할 수 있는지입니다.',
+          '온프레미스는 자체 하드웨어에서 실행하는 방식이며 패치, 모니터링, 백업, 복구를 팀이 책임집니다. 자동으로 더 안전해지는 것은 아니며 운영 품질에 달려 있습니다. 프라이빗 클라우드는 하드웨어를 소유하지 않고도 네트워크와 저장소를 더 많이 통제할 수 있지만, 제공업체 약관과 운영자 접근 권한을 확인해야 합니다. 관리형 서비스는 문서를 올리기 전에 보존 기간, 로그, 권한 처리 방식을 확인하십시오.',
+          '사용자 권한은 검색 단계에서 적용해야 합니다. 읽을 권한이 없는 문단은 모델에 전달되지 않아야 합니다. Microsoft는 구현 예로 [Azure AI Search의 문서 수준 액세스 제어](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview)(영문)를 설명하며, 권한 메타데이터로 질의 시점에 결과를 걸러 냅니다. 변경되거나 회수된 권한도 인덱스에 반영되어야 하므로 반영 시간을 시험하십시오.',
+          '독일 연방·주 데이터 보호 감독기관 회의(DSK)는 [RAG 시스템 지침](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf)(독일어, 2025년 10월)을 발표했습니다. 참조 문서와 벡터 데이터베이스 항목은 갱신하거나 삭제할 수 있고, 경우에 따라 RAG로 온프레미스 운영이 가능해질 수 있다고 설명합니다. 다만 RAG가 기반 모델의 학습 방식을 바꾸지는 않으며 배포마다 개별 법적 검토가 필요하다고 밝힙니다. 이 글은 법률 자문이 아닙니다.',
         ],
       },
       whatThisMeansForTeams: {
@@ -1085,7 +1241,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '더 긴 컨텍스트를 가진 모델이 2027년까지 RAG를 불필요하게 만들까요?',
-            a: '가능성은 낮습니다. 컨텍스트 윈도우는 계속 커지고 있습니다(Gemma 4의 큰 모델은 256K 토큰, Qwen3.5는 기본 262,144 토큰). 그러나 검색은 문서 전체를 매번 다시 보내는 대신 관련 조각만 각 요청에 넣어 비용과 지연을 낮게 유지하며, 재학습이나 전체 코퍼스 재전송 없이 지식 베이스를 업데이트할 수 있게 해 줍니다. 긴 컨텍스트만으로 RAG가 대체된다는 애널리스트 전망은 찾지 못했으며, 대부분의 벤더 문서는 두 기법을 대체재가 아니라 보완재로 설명합니다.',
+            a: '가능성은 낮습니다. 컨텍스트 윈도우는 계속 커지고 있습니다(Gemma 4의 큰 모델은 256K 토큰, Qwen3.5는 기본 262,144 토큰). 그러나 검색은 문서 전체를 매번 다시 보내는 대신 관련 조각만 각 요청에 넣어 비용과 지연을 낮게 유지하며, 재학습이나 전체 코퍼스 재전송 없이 지식 베이스를 업데이트할 수 있게 해 줍니다. 긴 컨텍스트만으로 RAG가 대체된다는 애널리스트 전망은 찾지 못했으며, 이 글에서는 두 기법을 대체재가 아니라 보완재로 봅니다.',
           },
           {
             q: '아직 프라이빗 RAG 도입을 시작하지 않은 팀은 오늘 무엇을 해야 하나요?',
@@ -1094,6 +1250,10 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           {
             q: '2026년 데이터는 프라이빗 RAG 도입에 대해 무엇을 말합니까?',
             a: '독립적인 데이터는 거의 없습니다. VentureBeat의 소규모 패널(2026년 1월~3월, 월 45~58명)에서는 하이브리드 검색 도입 의향이 10.3%에서 33.3%로 상승했고 3월 조사에서는 응답자의 22.2%가 운영 환경에 RAG가 없다고 답했으며, VentureBeat 자신도 이 데이터를 방향성 자료로 규정합니다.',
+          },
+          {
+            q: '프라이빗 RAG는 반드시 온프레미스여야 합니까?',
+            a: '아닙니다. 문서, 인덱스, 프롬프트, 로그가 조직이 승인한 경계 안에 머문다면 자체 하드웨어, 프라이빗 클라우드, 관리형 서비스 어디에서든 운영할 수 있습니다. 온프레미스는 통제력이 가장 크지만 운영 업무도 가장 많습니다.',
           },
         ],
       },
@@ -1105,6 +1265,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '[VentureBeat: The retrieval rebuild(2026년 4월 29일)](https://venturebeat.com/data/the-retrieval-rebuild-why-hybrid-retrieval-intent-tripled-as-enterprise-rag-programs-hit-the-scale-wall) — 하이브리드 검색 도입 의향, 벡터 DB 점유율',
           '[Google: Introducing EmbeddingGemma(2025년 9월 4일)](https://developers.googleblog.com/en/introducing-embeddinggemma/) — 크기, 메모리 사용량, 오프라인 사용',
           '[Hugging Face: Welcome Gemma 4(2026년 4월 2일)](https://huggingface.co/blog/gemma4) — 모델 크기와 컨텍스트 길이',
+          '[독일 DSK: RAG 시스템의 데이터 보호 쟁점(2025년 10월, 독일어)](https://www.datenschutz-bayern.de/technik/orient/oh_RAG.pdf) — 권한, 삭제, 한계',
+          '[Microsoft: Document-level access control in Foundry IQ (Azure AI Search)](https://learn.microsoft.com/en-us/azure/search/search-document-level-access-overview) — 질의 시점 권한 필터',
         ],
       },
     },
