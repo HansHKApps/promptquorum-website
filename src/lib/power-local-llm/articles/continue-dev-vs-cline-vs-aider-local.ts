@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-19',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
@@ -17,8 +17,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-en.webp',
     title: 'Continue.dev vs Cline vs Aider: Best Local Coding Agent in 2026',
     seoTitle: 'Continue.dev vs Cline vs Aider: 3-Way 2026 Verdict',
-    intro:
-      'Continue.dev, Cline, and Aider are the three serious open-source coding harnesses that pair cleanly with a local LLM in 2026. They are not interchangeable: each is built around a different workflow primitive — autocomplete, autonomous agent loop, or git-native diff. Pick by workflow first, model second, and you avoid 90% of the integration pain.',
+    intro: 'Continue.dev, Cline, and Aider are the three serious open-source coding harnesses that pair cleanly with a local LLM in 2026. They are not interchangeable: each is built around a different workflow primitive — autocomplete, autonomous agent loop, or git-native diff. Pick by workflow first, model second, and you avoid 90% of the integration pain. Update: on December 16, 2026 Cline announced that it [is joining Replit](https://cline.bot/announcement). New account sign-ups are closed, existing Cline credits and ClinePass can be used until January 15, 2027, and the extension stays open source under Apache 2.0.',
     metaDescription:
       'Continue.dev, Cline, and Aider compared as local coding agents in 2026: autocomplete vs autonomous agent vs git-native diffs — picked by workflow, not hype.',
     twitterDescription:
@@ -509,7 +508,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-19',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
@@ -517,8 +516,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-de.webp',
     title: 'Continue.dev vs Cline vs Aider: Der beste lokale Coding Agent in 2026',
     seoTitle: 'Continue.dev vs Cline vs Aider: KI-Coding 2026',
-    intro:
-      'Continue.dev, Cline und Aider sind die drei ernsthaften Open-Source-Coding-Harnesses, die sich sauber mit einem lokalen LLM in 2026 kombinieren lassen. Sie sind nicht austauschbar: Jeder ist um ein anderes Workflow-Primitive herum aufgebaut — Autocomplete, autonome Agent-Schleife oder Git-natives Diff. Wählen Sie nach Workflow zuerst aus, Modell zuerst, und Sie vermeiden 90 % der Integrationsprobleme.',
+    intro: 'Continue.dev, Cline und Aider sind die drei ernsthaften Open-Source-Coding-Harnesses, die sich sauber mit einem lokalen LLM in 2026 kombinieren lassen. Sie sind nicht austauschbar: Jeder ist um ein anderes Workflow-Primitive herum aufgebaut — Autocomplete, autonome Agent-Schleife oder Git-natives Diff. Wählen Sie nach Workflow zuerst aus, Modell zuerst, und Sie vermeiden 90 % der Integrationsprobleme. Update: Am 16. Dezember 2026 hat Cline angekündigt, [zu Replit zu wechseln](https://cline.bot/announcement). Neue Konten können nicht mehr angelegt werden, vorhandene Cline-Guthaben und ClinePass sind bis zum 15. Januar 2027 nutzbar, und die Erweiterung bleibt Open Source unter Apache 2.0.',
     metaDescription:
       'Continue.dev, Cline und Aider als lokale Coding-Agenten 2026 im Vergleich: Edit-Modell, IDE-Integration, Undo und Kontext-Strategien nach Workflow.',
     twitterDescription:
@@ -1012,7 +1010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-19',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
@@ -1020,8 +1018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-fr.webp',
     title: 'Continue.dev vs Cline vs Aider : Meilleur agent de codage local 2026',
     seoTitle: 'Continue.dev vs Cline vs Aider : IA code local 2026',
-    intro:
-      "Continue.dev, Cline et Aider sont les trois outils de codage open-source sérieux qui s'intègrent correctement avec un LLM local en 2026. Ils ne sont pas interchangeables : chacun est construit autour d'une primitive de flux de travail différente — autocomplétion, boucle d'agent autonome ou diff natif Git. Choisissez d'abord selon le flux de travail, le modèle en second lieu, et vous évitez 90 % des problèmes d'intégration.",
+    intro: "Continue.dev, Cline et Aider sont les trois outils de codage open-source sérieux qui s'intègrent correctement avec un LLM local en 2026. Ils ne sont pas interchangeables : chacun est construit autour d'une primitive de flux de travail différente — autocomplétion, boucle d'agent autonome ou diff natif Git. Choisissez d'abord selon le flux de travail, le modèle en second lieu, et vous évitez 90 % des problèmes d'intégration. Mise à jour : le 16 décembre 2026, Cline a annoncé qu'il [rejoint Replit](https://cline.bot/announcement). Les nouvelles inscriptions sont fermées, les crédits Cline et ClinePass existants restent utilisables jusqu'au 15 janvier 2027, et l'extension reste open source sous Apache 2.0.",
     metaDescription:
       "Continue.dev, Cline et Aider comparés comme agents de codage locaux 2026 : autocomplétion, agent autonome ou diff natif Git — choisis par flux de travail.",
     twitterDescription:
@@ -1515,7 +1512,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-19',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
@@ -1523,8 +1520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-ja.webp',
     title: 'Continue.dev vs Cline vs Aider：ローカルコーディング AI 2026 比較',
     seoTitle: 'Continue.dev vs Cline vs Aider – ローカルコーディングエージェント比較 2026',
-    intro:
-      'Continue.dev、Cline、Aider は、2026 年にローカル LLM と適切に統合する 3 つの真摯なオープンソースコーディングツールです。これらは交換可能ではありません。各ツールは異なるワークフロープリミティブの周りに構築されています。オートコンプリート、自律エージェントループ、または Git ネイティブ diff です。ワークフローを最初に選択し、モデルを次に選択すると、統合の問題の 90% を回避できます。',
+    intro: 'Continue.dev、Cline、Aider は、2026 年にローカル LLM と適切に統合する 3 つの真摯なオープンソースコーディングツールです。これらは交換可能ではありません。各ツールは異なるワークフロープリミティブの周りに構築されています。オートコンプリート、自律エージェントループ、または Git ネイティブ diff です。ワークフローを最初に選択し、モデルを次に選択すると、統合の問題の 90% を回避できます。更新：2026年12月16日、Clineは[Replitへの合流](https://cline.bot/announcement)を発表しました。新規アカウント登録は停止され、既存のClineクレジットとClinePassは2027年1月15日まで利用できます。拡張機能はApache 2.0のオープンソースのままです。',
     metaDescription:
       'Continue.dev、Cline、Aiderを徹底比較。ローカルLLMで動くAIコーディングアシスタント3種の設定、自動補完、エージェント機能、対応エディタを2026年版で検証。',
     twitterDescription:
@@ -2017,7 +2013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-19',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
@@ -2025,8 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-zh.webp',
     title: 'Continue.dev vs Cline vs Aider：2026 年本地编码代理对比',
     seoTitle: 'Continue.dev vs Cline vs Aider – 2026 年本地编码代理对比',
-    intro:
-      'Continue.dev、Cline 和 Aider 是三个认真的开源编码工具，可以与本地 LLM 完美集成。它们不可互换：每一个都围绕不同的工作流原语构建 — 自动完成、自主代理循环或 Git 原生差异。首先按工作流选择，其次按模型选择，您可以避免 90% 的集成问题。',
+    intro: 'Continue.dev、Cline 和 Aider 是三个认真的开源编码工具，可以与本地 LLM 完美集成。它们不可互换：每一个都围绕不同的工作流原语构建 — 自动完成、自主代理循环或 Git 原生差异。首先按工作流选择，其次按模型选择，您可以避免 90% 的集成问题。更新：2026年12月16日，Cline宣布[加入Replit](https://cline.bot/announcement)。新账户注册已关闭，现有的Cline点数和ClinePass可使用至2027年1月15日，扩展仍以Apache 2.0开源。',
     metaDescription:
       'Continue.dev、Cline、Aider对比：三款支持本地LLM的AI编程助手。设置方法、自动补全、代理功能和编辑器支持全面评测。2026年本地开发工具选择指南。',
     twitterDescription:
@@ -2519,7 +2514,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-19',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
@@ -2527,8 +2522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-es.webp',
     title: 'Continue.dev vs Cline vs Aider: Mejor agente de código local en 2026',
     seoTitle: 'Continue.dev vs Cline vs Aider: Agente de código local 2026',
-    intro:
-      'Continue.dev, Cline y Aider son las tres herramientas de código open-source serias que se integran correctamente con un LLM local en 2026. No son intercambiables: cada una está construida alrededor de una primitiva de flujo de trabajo diferente — autocompletado, bucle de agente autónomo o diff nativo de Git. Elige primero según el flujo de trabajo y en segundo lugar el modelo, y evitarás el 90% de los problemas de integración.',
+    intro: 'Continue.dev, Cline y Aider son las tres herramientas de código open-source serias que se integran correctamente con un LLM local en 2026. No son intercambiables: cada una está construida alrededor de una primitiva de flujo de trabajo diferente — autocompletado, bucle de agente autónomo o diff nativo de Git. Elige primero según el flujo de trabajo y en segundo lugar el modelo, y evitarás el 90% de los problemas de integración. Actualización: el 16 de diciembre de 2026 Cline anunció que [se une a Replit](https://cline.bot/announcement). Ya no se admiten cuentas nuevas, los créditos de Cline y ClinePass existentes se pueden usar hasta el 15 de enero de 2027 y la extensión sigue siendo de código abierto bajo Apache 2.0.',
     metaDescription:
       'Continue.dev, Cline y Aider comparados como agentes de código local en 2026: modelo de edición, integración con IDE, deshacer y estrategia de contexto.',
     twitterDescription:
@@ -3026,7 +3020,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/es/power-local-llm/continue-dev-vs-cline-vs-aider-local',
       inLanguage: 'es',
       datePublished: '2026-05-24',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-20',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -3035,7 +3029,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-19',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
@@ -3043,8 +3037,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-pt.webp',
     title: 'Continue.dev vs Cline vs Aider: Melhor agente de código local em 2026',
     seoTitle: 'Continue.dev vs Cline vs Aider: Agente de código local 2026',
-    intro:
-      'Continue.dev, Cline e Aider são as três ferramentas de código open-source sérias que se integram corretamente com um LLM local em 2026. Elas não são intercambiáveis: cada uma é construída em torno de uma primitiva de fluxo de trabalho diferente — autocompletar, loop de agente autônomo ou diff nativo do Git. Escolha primeiro pelo fluxo de trabalho e depois pelo modelo, e você evita 90% das dores de integração.',
+    intro: 'Continue.dev, Cline e Aider são as três ferramentas de código open-source sérias que se integram corretamente com um LLM local em 2026. Elas não são intercambiáveis: cada uma é construída em torno de uma primitiva de fluxo de trabalho diferente — autocompletar, loop de agente autônomo ou diff nativo do Git. Escolha primeiro pelo fluxo de trabalho e depois pelo modelo, e você evita 90% das dores de integração. Atualização: em 16 de dezembro de 2026, a Cline anunciou que [vai integrar a Replit](https://cline.bot/announcement). Novos cadastros estão encerrados, os créditos Cline e o ClinePass existentes podem ser usados até 15 de janeiro de 2027 e a extensão continua de código aberto sob Apache 2.0.',
     metaDescription:
       'Continue.dev, Cline e Aider comparados como agentes de código local em 2026: modelo de edição, integração com IDE, desfazer e estratégia de contexto.',
     twitterDescription:
@@ -3542,7 +3535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/pt/power-local-llm/continue-dev-vs-cline-vs-aider-local',
       inLanguage: 'pt-BR',
       datePublished: '2026-05-24',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-20',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -3551,7 +3544,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-19',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
@@ -3559,8 +3552,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-ar.webp',
     title: '⁨Continue.dev⁩ مقابل ⁨Cline⁩ مقابل ⁨Aider⁩: أفضل وكيل برمجة محلي في ⁨2026⁩',
     seoTitle: '⁨Continue.dev⁩ مقابل ⁨Cline⁩ و⁨Aider⁩: أيّها لعملك؟',
-    intro:
-      'تُعدّ أدوات Continue.dev وCline وAider الأدوات الثلاث الجادة مفتوحة المصدر للبرمجة التي تتكامل بسلاسة مع نموذج لغوي محلي في عام 2026. وهي ليست قابلة للتبادل؛ إذ تقوم كلٌّ منها على بدائية سير عمل مختلفة: الإكمال التلقائي، أو حلقة الوكيل المستقل، أو الفوارق الأصيلة في Git. اختر أولاً بحسب سير العمل ثم النموذج، وستتجنب 90% من مشكلات التكامل.',
+    intro: 'تُعدّ أدوات Continue.dev وCline وAider الأدوات الثلاث الجادة مفتوحة المصدر للبرمجة التي تتكامل بسلاسة مع نموذج لغوي محلي في عام 2026. وهي ليست قابلة للتبادل؛ إذ تقوم كلٌّ منها على بدائية سير عمل مختلفة: الإكمال التلقائي، أو حلقة الوكيل المستقل، أو الفوارق الأصيلة في Git. اختر أولاً بحسب سير العمل ثم النموذج، وستتجنب 90% من مشكلات التكامل. تحديث: في 16 ديسمبر 2026 أعلنت Cline أنها [تنضم إلى Replit](https://cline.bot/announcement). أُغلق التسجيل للحسابات الجديدة، ويمكن استخدام أرصدة Cline وClinePass الحالية حتى 15 يناير 2027، وتبقى الإضافة مفتوحة المصدر بترخيص Apache 2.0.',
     metaDescription:
       'Continue.dev للإكمال التلقائي وCline للوكيل المستقل وAider لفوارق Git. مقارنة نموذج التحرير والتكامل مع IDE وخيارات التراجع محلياً.',
     twitterDescription:
@@ -4058,7 +4050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ar/power-local-llm/continue-dev-vs-cline-vs-aider-local',
       inLanguage: 'ar',
       datePublished: '2026-05-24',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-20',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
@@ -4067,7 +4059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-20',
     last_full_refresh: '2026-11-19',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
@@ -4075,8 +4067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-ko.webp',
     title: 'Continue.dev vs Cline vs Aider: 2026년 최고의 로컬 코드 에이전트',
     seoTitle: 'Continue.dev vs Cline vs Aider: 로컬 코드 에이전트 2026',
-    intro:
-      'Continue.dev, Cline, Aider는 2026년 현재 로컬 LLM과 올바르게 통합되는 세 가지 진지한 오픈소스 코딩 도구입니다. 이 세 도구는 서로 교체 가능하지 않습니다. 각각은 서로 다른 워크플로우 원시 요소를 중심으로 구축되어 있습니다 — 자동완성, 자율 에이전트 루프, 또는 Git 네이티브 diff. 먼저 워크플로우에 따라 선택하고, 그 다음 모델을 선택하면 통합 문제의 90%를 피할 수 있습니다.',
+    intro: 'Continue.dev, Cline, Aider는 2026년 현재 로컬 LLM과 올바르게 통합되는 세 가지 진지한 오픈소스 코딩 도구입니다. 이 세 도구는 서로 교체 가능하지 않습니다. 각각은 서로 다른 워크플로우 원시 요소를 중심으로 구축되어 있습니다 — 자동완성, 자율 에이전트 루프, 또는 Git 네이티브 diff. 먼저 워크플로우에 따라 선택하고, 그 다음 모델을 선택하면 통합 문제의 90%를 피할 수 있습니다. 업데이트: 2026년 12월 16일 Cline은 [Replit에 합류한다](https://cline.bot/announcement)고 발표했습니다. 신규 계정 가입은 중단되었고 기존 Cline 크레딧과 ClinePass는 2027년 1월 15일까지 사용할 수 있으며, 확장 프로그램은 Apache 2.0 오픈소스로 유지됩니다.',
     metaDescription:
       'Continue.dev, Cline, Aider를 2026년 로컬 코드 에이전트로 비교: 편집 모델, IDE 통합, 실행 취소, 컨텍스트 전략.',
     twitterDescription:
@@ -4574,7 +4565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/ko/power-local-llm/continue-dev-vs-cline-vs-aider-local',
       inLanguage: 'ko',
       datePublished: '2026-05-07',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-20',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       'proficiencyLevel': 'Advanced',
