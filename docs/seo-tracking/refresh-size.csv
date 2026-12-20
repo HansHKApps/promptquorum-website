@@ -84,3 +84,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-19,batch2,/power-local-llm/wechat-bot-local-llm-personal-assistant-2026,4241,5339,1401,303,33.0,7.1,4,b5d55559b,0e491e0d4
 2026-12-19,batch2,/power-local-llm/skales-review,2780,3079,384,85,13.8,3.1,4,f74d1234f,f80c932e7
 2026-12-20,batch2,/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b,2202,2677,1029,554,46.7,25.2,3,e56a67921,39e9aba4b
+2026-12-20,batch2,/prompt-bites/local-ai-trend-2027-private-rag,2029,2397,528,160,26.0,7.9,3,95b1c8466,6bf1f69a6
