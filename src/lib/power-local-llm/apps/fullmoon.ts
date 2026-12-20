@@ -7,6 +7,7 @@
 // published 2025-01-22..27, last push 2025-05-05 = "add qwen3"; Models.swift lists Llama 3.2 1B/3B, DeepSeek-R1-Distill-Qwen-1.5B 4/8-bit, Qwen3 4B/8B 4-bit).
 // Conflicts stated in the review rather than resolved: the site lists four models, the repository's main branch also lists Qwen3 4B and 8B (not
 // confirmed in the App Store build, which predates it); the privacy policy says nothing is collected but also lists purposes for collected data.
+// Re-verified 2026-12-20: v1.2.0 and free on nine storefronts, no push since 2025-05-05, age rating now 18+ on the US page (KR 19+), privacy label "Data Not Collected".
 // Last upstream update = newer of latest release (2025-01-27) and last push (2025-05-05) => stale ("dead" tier, > 180 days).
 
 import type { ToolRecord } from './types'
@@ -23,7 +24,7 @@ export const app: ToolRecord = {
   license: 'MIT', // LICENSE file in the repository (the site says only "open source")
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no RAM requirement stated; model files 0.7-1.9 GB per the site (repo adds Qwen3 4B/8B)
-  stars: 2269, // GitHub, 2026-10-30
+  stars: 2266, // GitHub, 2026-12-20
   addedDate: '2026-10-30',
   status: 'listed',
   uses: ['phone', 'chat'],
@@ -51,12 +52,12 @@ export const app: ToolRecord = {
   compare: { offline: true, modelDownloads: true },
   reviewSlug: 'fullmoon-review',
   pqReview: {
-    date: '2026-10-30',
+    date: '2026-12-20',
     version: '1.2.0',
     versionSourceUrl: 'https://apps.apple.com/us/app/fullmoon-local-intelligence/id6727014156',
   },
   verdict: 'Best for people who want a free, open-source and very simple offline chat app for Apple devices and accept small models; limited by no release since January 2025 and no code change since May 2025, English-only listing, and a privacy policy that contradicts itself.',
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2025-05-05', // GitHub API: last push to main (add qwen3), newer than latest release 1.2.3 (2025-01-27) and App Store 1.2.0 (2025-01-28), read 2026-10-30
+  lastVerifiedDate: '2026-12-20',
+  lastUpstreamUpdate: '2025-05-05', // GitHub API: last push to main (add qwen3), newer than latest release 1.2.3 (2025-01-27) and App Store 1.2.0 (2025-01-28), re-read 2026-12-20
   lastUpstreamUpdateSource: 'https://github.com/mainframecomputer/fullmoon-ios',
 }
