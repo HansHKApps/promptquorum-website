@@ -119,7 +119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Face clustering, captions, tags, similar photos, semantic search and text in photos.",
           "Several users, shared albums, public links and OpenID Connect sign-in.",
           "Version 1.9.0 was released on 17 December 2026.",
-          "The web app is complete in nine languages; the documentation exists in English, German and French."
+          "The web app ships with translation files for more than 30 languages; how complete each one is varies."
         ]
       },
       "getIt": {
@@ -364,7 +364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "seoTitle": "LibrePhotos Test: Lokale KI-Fotosuche auf dem eigenen PC",
     "intro": "LibrePhotos ist eine Open-Source-Fotoverwaltung, die Gesichter, Orte, Objekte und Text in Ihrer Bibliothek findet und mit einfachen Wörtern wie „Hund am Strand“ durchsuchbar macht. Die KI-Modelle laufen auf Ihrem eigenen Rechner oder Server. Dieser Test zeigt Installation, lokale KI-Modelle, mögliche Internetzugriffe und Alternativen.",
     "metaDescription": "LibrePhotos ist eine selbst gehostete MIT-Fotoverwaltung mit lokaler Gesichtserkennung, Bildbeschreibungen und semantischer Suche. Installer, Datenschutz, Alternativen.",
-    "twitterDescription": "LibrePhotos im Test: selbst gehostete Fotoverwaltung mit KI-Modellen auf dem eigenen Rechner. Quellen geprüft, nicht selbst getestet.",
+    "twitterDescription": "LibrePhotos im Überblick: selbst gehostete Fotoverwaltung mit KI-Modellen auf dem eigenen Rechner. Quellen geprüft, nicht selbst getestet.",
     "audience": "Menschen, die eine große Fotobibliothek ohne Cloud-Dienst durchsuchen und ordnen wollen, auf einem Windows-PC, einem Mac mit Apple-Chip, einem Linux-Rechner oder einem Heimserver.",
     "readTime": "5 Min. Lesezeit",
     "educationalLevel": "Intermediate",
@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Gesichtsgruppierung, Bildbeschreibungen, Tags, ähnliche Fotos, semantische Suche und Text in Fotos.",
           "Mehrere Benutzer, geteilte Alben, öffentliche Links und Anmeldung über OpenID Connect.",
           "Version 1.9.0 erschien am 17. Dezember 2026.",
-          "Die Web-App ist vollständig in neun Sprachen verfügbar; die Dokumentation gibt es auf Englisch, Deutsch und Französisch."
+          "Die Web-App enthält Übersetzungsdateien für mehr als 30 Sprachen; wie vollständig die einzelnen sind, ist unterschiedlich."
         ]
       },
       "getIt": {
@@ -807,7 +807,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Agrupación de caras, descripciones, etiquetas, fotos similares, búsqueda semántica y texto en fotos.",
           "Varios usuarios, álbumes compartidos, enlaces públicos e inicio de sesión con OpenID Connect.",
           "La versión 1.9.0 se publicó el 17 de diciembre de 2026.",
-          "La app web está completa en nueve idiomas; la documentación existe en inglés, alemán y francés."
+          "La app web incluye archivos de traducción para más de 30 idiomas; su grado de finalización varía."
         ]
       },
       "getIt": {
@@ -1151,7 +1151,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Regroupement de visages, légendes, étiquettes, photos similaires, recherche sémantique et texte dans les photos.",
           "Plusieurs utilisateurs, albums partagés, liens publics et connexion OpenID Connect.",
           "La version 1.9.0 est sortie le 17 décembre 2026.",
-          "L’application web est complète en neuf langues ; la documentation existe en anglais, allemand et français."
+          "L’application web inclut des fichiers de traduction pour plus de 30 langues ; leur degré d’achèvement varie."
         ]
       },
       "getIt": {
@@ -1495,7 +1495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "顔のグループ化、キャプション、タグ、類似写真、セマンティック検索、写真内の文字検索。",
           "複数ユーザー、共有アルバム、公開リンク、OpenID Connectでのサインインに対応。",
           "バージョン1.9.0は2026年12月17日にリリースされました。",
-          "Webアプリは9言語で利用でき、ドキュメントは英語、ドイツ語、フランス語です。"
+          "Webアプリには30以上の言語の翻訳ファイルがあり、完成度は言語によって異なります。"
         ]
       },
       "getIt": {
@@ -1839,7 +1839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "人脸分组、图片说明、标签、相似照片、语义搜索和照片内文字搜索。",
           "支持多用户、共享相册、公开链接和 OpenID Connect 登录。",
           "1.9.0 版于 2026年12月17日发布。",
-          "网页应用提供九种语言；文档有英语、德语和法语版本。"
+          "网页应用包含30多种语言的翻译文件，各语言的完成度不一。"
         ]
       },
       "getIt": {
@@ -2183,7 +2183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Agrupamento de rostos, legendas, tags, fotos semelhantes, busca semântica e texto em fotos.",
           "Vários usuários, álbuns compartilhados, links públicos e login com OpenID Connect.",
           "A versão 1.9.0 foi lançada em 17 de dezembro de 2026.",
-          "O app web está completo em nove idiomas; a documentação existe em inglês, alemão e francês."
+          "O app web inclui arquivos de tradução para mais de 30 idiomas; o grau de conclusão varia."
         ]
       },
       "getIt": {
@@ -2527,7 +2527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تجميع الوجوه والأوصاف والوسوم والصور المشابهة والبحث الدلالي والنص داخل الصور.",
           "عدة مستخدمين وألبومات مشتركة وروابط عامة وتسجيل دخول عبر OpenID Connect.",
           "صدر الإصدار 1.9.0 في 17 ديسمبر 2026.",
-          "تطبيق الويب متوفر بتسع لغات كاملة؛ والوثائق بالإنجليزية والألمانية والفرنسية."
+          "يتضمن تطبيق الويب ملفات ترجمة لأكثر من 30 لغة، ويختلف مدى اكتمالها."
         ]
       },
       "getIt": {
@@ -2871,7 +2871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "얼굴 그룹화, 캡션, 태그, 유사 사진, 시맨틱 검색, 사진 속 글자 검색을 제공합니다.",
           "여러 사용자, 공유 앨범, 공개 링크, OpenID Connect 로그인을 지원합니다.",
           "버전 1.9.0은 2026년 12월 17일에 출시되었습니다.",
-          "웹 앱은 9개 언어로 제공되며, 문서는 영어, 독일어, 프랑스어로 제공됩니다."
+          "웹 앱에는 30개 이상 언어의 번역 파일이 있으며, 완성도는 언어마다 다릅니다."
         ]
       },
       "getIt": {
