@@ -19098,5 +19098,27 @@
     ],
     "totalCount": 3,
     "capped": false
+  },
+  "VideoLingo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "videolingo-review",
+        "title": "VideoLingo Review: Video Translation with Local Speech Recognition",
+        "url": "/power-local-llm/videolingo-review",
+        "dateModified": "2026-12-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
   }
 }

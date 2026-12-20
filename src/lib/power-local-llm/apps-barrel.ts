@@ -472,6 +472,7 @@ import { app as app_webai } from './apps/webai'
 import { app as app_local_ai_nuracode } from './apps/local-ai-nuracode'
 import { app as app_rowboat } from './apps/rowboat'
 import { app as app_pyvideotrans } from './apps/pyvideotrans'
+import { app as app_videolingo } from './apps/videolingo'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -934,6 +935,7 @@ export const localAiApps: ToolRecord[] = [
   app_local_ai_nuracode,
   app_rowboat,
   app_pyvideotrans,
+  app_videolingo,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
