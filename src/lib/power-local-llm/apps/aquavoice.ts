@@ -36,8 +36,8 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'aquavoice-review', // dedicated PromptQuorum review
   // Each value verified against aquavoice.com on 2026-10-03; a missing key = not stated there, never false.
-  compare: { languages: 49, realtime: true },
-  lastVerifiedDate: '2026-11-02',
-  lastUpstreamUpdate: '2026-10-17', // official changelog (Mac/Windows 0.21.4), read 2026-11-02
-  lastUpstreamUpdateSource: 'https://aquavoice.com/changelog',
+  compare: { languages: 50, realtime: true },
+  lastVerifiedDate: '2026-12-20',
+  lastUpstreamUpdate: '2026-12-17', // App Store iOS version 1.1.22, read 2026-12-20
+  lastUpstreamUpdateSource: 'https://apps.apple.com/app/id6759074969',
 }
