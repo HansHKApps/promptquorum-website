@@ -1,0 +1,852 @@
+
+## 2026-12-20 (vs origin/main)
+- Japan Plug-In Balcony Solar: Is It Legal? 2027 Status
+- Japan Plug-In Balcony Solar: Is It Legal? 2027 Status
+- Japan has no plug-in solar law. A Tokyo government survey says plugging a kit into an outlet is not permitted. Rules, condo limits and options.
+- **Japan has no dedicated plug-in solar law (as of 2026-12-20), and a Tokyo government survey says you may not simply plug a panel into a household outlet.** Talk to your utility and a licensed electrician first. Not legal or electrical advice.
+- There is no dedicated law either permitting or banning plug-in/balcony solar in Japan, but the general grid rules apply: according to REI\'s analysis as summarized by Selectra Japan, plugging a generation device into a household outlet counts as grid interconnection, reverse power flow without the u
+- Under the general rules, feeding a household outlet counts as grid interconnection; reverse power flow without the utility\'s permission is not allowed and a licensed electrician is required (REI analysis, per Selectra Japan, December 2026)
+- Earlier research: NEDO ran a multi-purpose solar demonstration (fiscal 2013–2016) that included balcony-mounted system R&D; it was technology development, not a rule change
+- What Official Bodies Have Said
+- Balcony, Payback and Alternatives
+- Japan has no dedicated plug-in or balcony solar law as of 2026-12-20 — no wattage cap, no registration process, no simplified category for 800 W-class devices.
+- Earlier research: NEDO\'s multi-purpose solar demonstration (fiscal 2013–2016) included balcony-mounted system R&D.
+- A Tokyo Metropolitan Government survey (June 2026) says simply plugging in is not permitted; in the Diet, Environment Ministry officials said only that solar under 10 kW needs no government notification, which is not the same as permission to plug in.
+- **As of 2026-12-20, Japan has no plug-in or balcony solar legislation — no simplified category, wattage cap or registration route for 800 W-class devices — and the general grid rules apply instead.** According to Selectra Japan (updated 9 December 2026), summarizing analysis by the Renewable Energy 
+- This page is a status report, not a rules guide, and it is not legal advice. Selectra Japan advises against buying overseas plug-in kits and plugging them into Japanese household outlets; ask your distribution utility before connecting any generation device. This is not legal or electrical advice.
+- **Applications apply even without export.** A Kansai Transmission and Distribution notice to electrical contractors shows that its online application for home generators, used from April 2026, includes a "no reverse power flow" option.
+- Japan has no plug-in solar law, and a Tokyo government survey says plugging a kit straight into a household outlet is not permitted.
+- You can buy panels, but wiring them into your home needs your utility and a licensed electrician. A portable power station that never touches home wiring is the simpler route.
+- What Official Bodies Have Said
+- **A basic survey published by the Tokyo Metropolitan Government in June 2026 states that Japan requires dedicated wiring and that simply plugging plug-in solar into an outlet is not permitted.** It names three barriers: no plug-in product meeting fire-prevention standards is on sale, structural stre
+- **In the House of Councillors Environment Committee on 16 July and 5 November 2026, Environment Ministry officials answered that the Electricity Business Act requires solar equipment of any output to pose no fire or electric-shock risk, and that plug-in solar, generally under 10 kW, needs no notific
+- **The campaign group Watashi no Mirai reports a different tone from METI: at a meeting on 21 July 2026, it wrote, ministry officials said the Electricity Business Act does not prohibit or hinder outlet connection, provided operators ensure safety.** This is the group\'s own record, not a published m
+- **Earlier research exists: a demonstration project of NEDO (New Energy and Industrial Technology Development Organization) on multi-purpose uses of solar power, which ran from fiscal 2013 to 2016, included R&D on balcony solar.** It was technology development, not a rule for consumer plug-in systems
+- As of 2026-12-20 no ministry draft, consultation or timeline for plug-in solar rules has been found. Official statements differ in scope, so ask your distribution utility and a licensed electrician. This is not legal or electrical advice.
+- Balcony, Payback and Alternatives
+- **In a condominium the balcony is generally common property, so the management rules or your lease decide whether panels may go there.** The Tokyo survey also notes that under Tokyo Fire Department guidance no panel may sit within 50 cm on a balcony designated as an emergency entry point, that panel
+- **Payback in the Tokyo estimate is long: for one 230 W panel with a microinverter, costing ¥217,340, it calculated ¥4,202–7,458 of annual benefit and 29.2–51.8 years to recover the cost (with a battery: ¥537,340 and 54.4–103 years).** These are 2026 model figures for south, east and west orientation
+- **The simpler route today is off-grid: charge a portable power station from a panel and run appliances from the station\'s own outlets, with no connection to home wiring.** Selectra Japan says this needs no application or electrician. Balcony rules, escape routes and fire safety still apply.
+- No government proposal has been found. The Renewable Energy Institute published a roadmap report on introducing plug-in solar in June 2026, and METI separated residential/rooftop from utility-scale FIT/FIP support in March 2026 — but neither is dedicated balcony-solar legislation, and no timeline ha
+- NEDO (New Energy and Industrial Technology Development Organization) ran a demonstration project on multi-purpose uses of solar power from fiscal 2013 to 2016 that included R&D on balcony-mounted systems. It was research, not regulation.
+- Do I need to notify the government to install plug-in solar in Japan?
+- Environment Ministry officials told the Diet in 2026 that solar under 10 kW needs no notification to the government. That does not permit plugging into an outlet: safety duties under the Electricity Business Act remain, and the Tokyo survey says connecting to indoor wiring needs prior consultation w
+- Can I put solar panels on a condo or rental balcony in Japan?
+- Ask first. A condominium balcony is generally common property, so management rules or the lease apply. Keep escape equipment clear, check fire-department rules for emergency entry points, and secure panels against falling.
+- Does plug-in solar pay off in Japan?
+- Slowly, in the Tokyo Metropolitan Government\'s 2026 model: one 230 W panel costing ¥217,340 returned ¥4,202–7,458 a year, or 29.2–51.8 years to break even. Your price, orientation and self-consumption will change the result.
+- Summary of REI\'s analysis of Japanese grid-connection and installer rules, updated 9 December 2026 (Japanese)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Tokyo Metropolitan Government basic survey on plug-in solar (June 2026, Japanese)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Diet record: Environment Committee, 16 July 2026 (Japanese)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Diet record: Environment Committee, 5 November 2026 (Japanese)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Campaign group\'s own record of its 21 July 2026 ministry meeting (Japanese)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Kansai grid application notice, April 2026 (Japanese)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO multi-purpose solar demonstration, fiscal 2013–2016 (Japanese)
+- **Japan hat kein eigenes Steckersolar-Gesetz (Stand 20.12.2026), und laut einer Erhebung der Stadtregierung Tokio darf man ein Modul nicht einfach in die Haushaltssteckdose stecken.** Fragen Sie zuerst Netzbetreiber und Elektrofachkraft. Keine Rechts- oder Elektroberatung.
+- Es gibt kein eigenes Gesetz, das steckerfertige Solaranlagen bzw. Balkonkraftwerke in Japan erlaubt oder verbietet, aber die allgemeinen Netzregeln greifen: Laut der Analyse des REI, die Selectra Japan zusammenfasst, gilt der Anschluss eines Erzeugungsgeräts an eine Haushaltssteckdose als Netzanschl
+- Nach den allgemeinen Regeln gilt der Anschluss an eine Haushaltssteckdose als Netzanschluss; Rückspeisung ohne Zustimmung des Versorgers ist nicht erlaubt und eine Elektrofachkraft ist erforderlich (REI-Analyse laut Selectra Japan, Dezember 2026)
+- Frühere Forschung: NEDO förderte ein Demonstrationsprojekt zur vielseitigen Solarnutzung (Geschäftsjahre 2013–2016) mit Forschung zu Balkonanlagen – Technikentwicklung, keine Regeländerung
+- Was offizielle Stellen gesagt haben
+- Balkon, Amortisation und Alternativen
+- Japan hat zum 20.12.2026 kein eigenes Gesetz für steckerfertige Solaranlagen oder Balkonkraftwerke — keine Leistungsobergrenze, kein Registrierungsverfahren, keine vereinfachte Kategorie für Geräte der 800-W-Klasse.
+- Frühere Forschung: Das NEDO-Demonstrationsprojekt zur vielseitigen Solarnutzung (Geschäftsjahre 2013–2016) umfasste auch Balkonanlagen.
+- Eine Erhebung der Stadtregierung Tokio (Juni 2026) sagt, bloßes Einstecken sei nicht erlaubt; im Parlament erklärte das Umweltministerium lediglich, dass Solaranlagen unter 10 kW nicht angezeigt werden müssen – das ist keine Erlaubnis zum Einstecken.
+- **Zum 20.12.2026 hat Japan keine Gesetzgebung für steckerfertige Solaranlagen oder Balkonkraftwerke — keine vereinfachte Kategorie, keine Leistungsobergrenze und keinen Registrierungsweg für Geräte der 800-W-Klasse —, stattdessen gelten die allgemeinen Netzregeln.** Laut Selectra Japan (aktualisiert
+- Diese Seite ist ein Statusbericht und kein Regel-Leitfaden, und sie ist keine Rechtsberatung. Selectra Japan rät davon ab, im Ausland gekaufte Steckersets zu erwerben und an japanischen Haushaltssteckdosen zu betreiben; fragen Sie Ihren Verteilnetzbetreiber, bevor Sie ein Erzeugungsgerät anschließen
+- **Ein Antrag fällt auch ohne Einspeisung an.** Ein Hinweis von Kansai Transmission and Distribution an Elektrobetriebe zeigt, dass der seit April 2026 genutzte Online-Antrag für Hausstromerzeuger eine Option „ohne Rückspeisung“ enthält.
+- Japan hat kein Steckersolar-Gesetz, und laut einer Erhebung der Stadtregierung Tokio ist das direkte Einstecken eines Sets in die Haushaltssteckdose nicht erlaubt.
+- Module können Sie kaufen, doch der Anschluss ans Hausnetz braucht Netzbetreiber und Elektrofachkraft. Einfacher ist eine tragbare Powerstation, die das Hausnetz nie berührt.
+- Was offizielle Stellen gesagt haben
+- **Eine im Juni 2026 veröffentlichte Grundlagenerhebung der Stadtregierung Tokio hält fest, dass Japan eine eigene Zuleitung verlangt und das bloße Einstecken von Steckersolar in eine Steckdose nicht erlaubt ist.** Sie nennt drei Hürden: Kein Produkt, das die Brandschutzanforderungen erfüllt, ist im 
+- **Im Umweltausschuss des Oberhauses antworteten Beamte des Umweltministeriums am 16. Juli und 5. November 2026, das Elektrizitätswirtschaftsgesetz verlange von Solaranlagen jeder Leistung, keine Brand- oder Stromschlaggefahr zu verursachen, und Steckersolar mit in der Regel unter 10 kW brauche bei d
+- **Die Initiative Watashi no Mirai berichtet einen anderen Ton aus dem Wirtschaftsministerium METI: Bei einem Treffen am 21. Juli 2026 hätten Beamte gesagt, das Gesetz verbiete oder behindere den Steckdosenanschluss nicht, sofern Anbieter die Sicherheit gewährleisten.** Das ist die eigene Mitschrift 
+- **Es gibt frühere Forschung: Ein Demonstrationsprojekt der NEDO (New Energy and Industrial Technology Development Organization) zur vielseitigen Solarnutzung, Geschäftsjahre 2013 bis 2016, umfasste auch Forschung zu Balkonanlagen.** Es war Technikentwicklung, keine Regel für steckerfertige Geräte.
+- Stand 20.12.2026 ist kein Ministeriumsentwurf, keine Konsultation und kein Zeitplan für Steckersolar-Regeln bekannt. Die offiziellen Aussagen reichen unterschiedlich weit; fragen Sie Netzbetreiber und Elektrofachkraft. Dies ist keine Rechts- oder Elektroberatung.
+- Balkon, Amortisation und Alternativen
+- **In Eigentumswohnanlagen ist der Balkon in der Regel Gemeinschaftseigentum, deshalb entscheiden Hausordnung bzw. Verwaltungsregeln oder Mietvertrag, ob Module dort erlaubt sind.** Die Tokioter Erhebung nennt außerdem: Nach Vorgaben der Tokioter Feuerwehr dürfen auf Balkonen, die als Notzugang ausge
+- **Die Amortisation ist in der Tokioter Schätzung lang: Für ein 230-W-Modul mit Mikrowechselrichter zu 217.340 Yen ergaben sich 4.202–7.458 Yen Nutzen pro Jahr und 29,2–51,8 Jahre Amortisationszeit (mit Speicher: 537.340 Yen und 54,4–103 Jahre).** Das sind Modellwerte von 2026 für Süd, Ost und West b
+- **Der einfachere Weg ist heute netzunabhängig: Laden Sie eine tragbare Powerstation per Modul und betreiben Sie Geräte an deren eigenen Steckdosen, ohne Verbindung zum Hausnetz.** Laut Selectra Japan sind dafür weder Antrag noch Elektriker nötig. Balkonregeln, Fluchtwege und Brandschutz gelten weite
+- Es wurde kein Regierungsvorschlag gefunden. Das Renewable Energy Institute veröffentlichte im Juni 2026 einen Fahrplan-Bericht zur Einführung von Steckersolar, und METI trennte im März 2026 die FIT/FIP-Förderung für Wohn-/Dachanlagen von der im Versorgungsmaßstab — beides ist jedoch keine eigene Ges
+- Die NEDO führte in den Geschäftsjahren 2013 bis 2016 ein Demonstrationsprojekt zur vielseitigen Solarnutzung durch, das Forschung zu Balkonanlagen einschloss. Das war Forschung, keine Regulierung.
+- Muss ich Steckersolar in Japan beim Staat anzeigen?
+- Beamte des Umweltministeriums erklärten 2026 im Parlament, Solaranlagen unter 10 kW bräuchten keine Anzeige. Das erlaubt nicht das Einstecken: Die Sicherheitspflichten des Elektrizitätswirtschaftsgesetzes gelten, und laut Tokioter Erhebung ist vor dem Anschluss ans Hausnetz eine Abstimmung mit dem V
+- Darf ich Module am Balkon einer japanischen Miet- oder Eigentumswohnung anbringen?
+- Fragen Sie vorher. Der Balkon ist in Eigentumsanlagen meist Gemeinschaftseigentum; es gelten Verwaltungsregeln oder Mietvertrag. Halten Sie Fluchtgeräte frei, beachten Sie Feuerwehrvorgaben zu Notzugängen und sichern Sie Module gegen Absturz.
+- Lohnt sich Steckersolar in Japan?
+- Im Modell der Stadtregierung Tokio von 2026 nur langsam: Ein 230-W-Modul für 217.340 Yen brachte 4.202–7.458 Yen pro Jahr, also 29,2–51,8 Jahre bis zur Amortisation. Preis, Ausrichtung und Eigenverbrauch ändern das Ergebnis.
+- Zusammenfassung der REI-Analyse zu japanischen Netzanschluss- und Installationsregeln, aktualisiert am 9. Dezember 2026 (japanisch)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Grundlagenerhebung der Stadtregierung Tokio zu Steckersolar (Juni 2026, Japanisch)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Parlamentsprotokoll: Umweltausschuss, 16. Juli 2026 (Japanisch)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Parlamentsprotokoll: Umweltausschuss, 5. November 2026 (Japanisch)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Eigene Mitschrift der Initiative zum Ministeriumsgespräch vom 21. Juli 2026 (Japanisch)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Hinweis zum Netzantrag in Kansai, April 2026 (Japanisch)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO-Demonstrationsprojekt, Geschäftsjahre 2013–2016 (Japanisch)
+- **Japón no tiene una ley específica sobre solar enchufable (a 20/12/2026), y un estudio del Gobierno de Tokio indica que no se puede enchufar un panel sin más a una toma doméstica.** Consulte antes a su distribuidora y a un electricista. No es asesoramiento legal ni eléctrico.
+- No existe una ley específica que permita o prohíba la energía solar enchufable/de balcón en Japón, pero se aplican las reglas generales de red: según el análisis del REI resumido por Selectra Japan, conectar un dispositivo generador a un enchufe doméstico cuenta como conexión a la red, el flujo inve
+- Según las reglas generales, alimentar un enchufe doméstico cuenta como conexión a la red; el flujo inverso sin permiso de la distribuidora no está permitido y se exige un electricista habilitado (análisis del REI, según Selectra Japan, diciembre de 2026)
+- Investigación previa: NEDO realizó una demostración solar multiuso (ejercicios 2013–2016) con I+D sobre sistemas de balcón; fue desarrollo técnico, no un cambio normativo
+- Qué han dicho los organismos oficiales
+- Balcón, amortización y alternativas
+- Japón no tiene una ley específica sobre energía solar enchufable o de balcón al 20/12/2026 — sin límite de potencia, sin proceso de registro, sin categoría simplificada para dispositivos de clase 800 W.
+- Investigación previa: la demostración solar multiuso de NEDO (ejercicios 2013–2016) incluyó sistemas de balcón.
+- Un estudio del Gobierno de Tokio (junio de 2026) dice que no se permite simplemente enchufar; en el Parlamento, el Ministerio de Medio Ambiente solo dijo que la solar de menos de 10 kW no requiere notificación, lo que no equivale a permiso para enchufar.
+- **Al 20/12/2026, Japón no tiene legislación sobre energía solar enchufable o de balcón — ninguna categoría simplificada, límite de potencia ni vía de registro para dispositivos de clase 800 W — y se aplican en su lugar las reglas generales de red.** Según Selectra Japan (actualizado el 9 de diciembr
+- Esta página es un informe de estado, no una guía de reglas, y no es asesoramiento jurídico. Selectra Japan desaconseja comprar kits enchufables en el extranjero y conectarlos a enchufes domésticos japoneses; consulta a tu distribuidora antes de conectar cualquier dispositivo generador. Esto no es as
+- **La solicitud existe aunque no haya vertido.** Un aviso de Kansai Transmission and Distribution a instaladores muestra que su solicitud en línea para generadores domésticos, usada desde abril de 2026, incluye la opción «sin flujo inverso».
+- Japón no tiene ley de solar enchufable, y un estudio del Gobierno de Tokio indica que no se permite enchufar un kit directamente a una toma doméstica.
+- Puede comprar paneles, pero conectarlos a la casa requiere a la distribuidora y a un electricista autorizado. Una estación de energía portátil que no toca la instalación es la vía más sencilla.
+- Qué han dicho los organismos oficiales
+- **Un estudio básico publicado por el Gobierno Metropolitano de Tokio en junio de 2026 afirma que Japón exige cableado dedicado y que no se permite simplemente enchufar la solar enchufable a una toma.** Señala tres obstáculos: no se venden productos enchufables que cumplan las normas contra incendios
+- **En la Comisión de Medio Ambiente de la Cámara de Consejeros, el 16 de julio y el 5 de noviembre de 2026, responsables del Ministerio de Medio Ambiente respondieron que la ley exige que los equipos solares de cualquier potencia no presenten riesgo de incendio ni de descarga, y que la solar enchufab
+- **El grupo de campaña Watashi no Mirai recoge un tono distinto del METI: en una reunión del 21 de julio de 2026, escribió, los funcionarios dijeron que la ley no prohíbe ni impide conectar a la toma si los operadores garantizan la seguridad.** Es el acta del propio grupo, no una postura publicada de
+- **Hay investigación previa: un proyecto de demostración de NEDO (New Energy and Industrial Technology Development Organization) sobre usos múltiples de la solar, entre los ejercicios 2013 y 2016, incluyó I+D sobre solar de balcón.** Fue desarrollo técnico, no una norma para equipos enchufables.
+- A 20/12/2026 no se ha encontrado borrador ministerial, consulta ni calendario para la solar enchufable. Las declaraciones oficiales tienen distinto alcance; consulte a su distribuidora y a un electricista autorizado. Esto no es asesoramiento legal ni eléctrico.
+- Balcón, amortización y alternativas
+- **En un condominio el balcón suele ser elemento común, así que las normas de administración o el contrato de alquiler deciden si se pueden poner paneles.** El estudio de Tokio también señala que, según las pautas del Departamento de Bomberos, no puede haber paneles a menos de 50 cm en balcones desig
+- **La amortización en la estimación de Tokio es larga: para un panel de 230 W con microinversor de 217.340 yenes calculó un beneficio anual de 4.202–7.458 yenes y 29,2–51,8 años de recuperación (con batería: 537.340 yenes y 54,4–103 años).** Son cifras de un modelo de 2026 para orientaciones sur, est
+- **La vía más sencilla hoy es sin red: cargue una estación de energía portátil con un panel y alimente aparatos desde sus propias tomas, sin conexión a la instalación de casa.** Según Selectra Japan no requiere solicitud ni electricista. Las normas del balcón, las vías de escape y la seguridad contra
+- No se ha encontrado ninguna propuesta del Gobierno. El Renewable Energy Institute publicó en junio de 2026 un informe de hoja de ruta sobre la introducción de la solar enchufable, y el METI separó en marzo de 2026 el apoyo FIT/FIP a la solar residencial/de tejados del de escala de servicios públicos
+- NEDO realizó entre los ejercicios 2013 y 2016 un proyecto de demostración de usos múltiples de la solar que incluyó I+D sobre sistemas de balcón. Fue investigación, no regulación.
+- ¿Hay que notificar al Estado la solar enchufable en Japón?
+- Responsables del Ministerio de Medio Ambiente dijeron en el Parlamento en 2026 que la solar de menos de 10 kW no requiere notificación. Eso no permite enchufarla: siguen las obligaciones de seguridad de la ley y, según el estudio de Tokio, conectar a la instalación interior exige consulta previa con
+- ¿Puedo poner paneles en el balcón de un piso o alquiler en Japón?
+- Pregunte antes. En un condominio el balcón suele ser elemento común y rigen las normas de administración o el contrato. Deje libres los equipos de evacuación, revise las pautas de bomberos para accesos de emergencia y asegure los paneles contra caídas.
+- ¿Compensa la solar enchufable en Japón?
+- Lentamente según el modelo del Gobierno de Tokio de 2026: un panel de 230 W de 217.340 yenes rendía 4.202–7.458 yenes al año, o 29,2–51,8 años hasta amortizarse. Su precio, orientación y autoconsumo cambian el resultado.
+- Resumen del análisis del REI sobre las reglas japonesas de conexión a la red e instalación, actualizado el 9 de diciembre de 2026 (en japonés)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Estudio básico del Gobierno de Tokio sobre solar enchufable (junio de 2026, en japonés)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Acta parlamentaria: Comisión de Medio Ambiente, 16 de julio de 2026 (japonés)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Acta parlamentaria: Comisión de Medio Ambiente, 5 de noviembre de 2026 (japonés)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Acta propia del grupo sobre su reunión ministerial del 21 de julio de 2026 (japonés)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Aviso sobre la solicitud de conexión en Kansai, abril de 2026 (japonés)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- Demostración solar multiuso de NEDO, ejercicios 2013–2016 (japonés)
+- **Le Japon n\'a pas de loi dédiée au solaire enfichable (au 20/12/2026), et une étude du gouvernement de Tokyo indique qu\'on ne peut pas simplement brancher un panneau sur une prise domestique.** Consultez d\'abord votre distributeur et un électricien. Ceci n\'est pas un conseil juridique ni électr
+- Il n\'existe aucune loi dédiée qui autorise ou interdise le solaire enfichable/de balcon au Japon, mais les règles générales du réseau s\'appliquent : selon l\'analyse du REI résumée par Selectra Japan, brancher un appareil producteur sur une prise domestique vaut raccordement au réseau, le flux inv
+- Selon les règles générales, alimenter une prise domestique vaut raccordement au réseau ; le flux inverse sans l\'accord du gestionnaire n\'est pas autorisé et un électricien habilité est exigé (analyse du REI, d\'après Selectra Japan, décembre 2026)
+- Recherches antérieures : la NEDO a mené une démonstration de solaire multi-usage (exercices 2013–2016) incluant des travaux sur les systèmes de balcon ; il s\'agissait de R&D, pas d\'une réforme
+- Ce qu\'ont dit les instances officielles
+- Balcon, rentabilité et solutions
+- Le Japon n\'a pas de loi dédiée au solaire enfichable ou de balcon au 20/12/2026 — ni plafond de puissance, ni procédure d\'enregistrement, ni catégorie simplifiée pour les appareils de classe 800 W.
+- Recherches antérieures : la démonstration de solaire multi-usage de la NEDO (exercices 2013–2016) incluait des systèmes de balcon.
+- Une étude du gouvernement de Tokyo (juin 2026) indique que le simple branchement n\'est pas autorisé ; à la Diète, le ministère de l\'Environnement a seulement dit que le solaire de moins de 10 kW ne nécessite pas de déclaration, ce qui ne vaut pas autorisation de brancher.
+- **Au 20/12/2026, le Japon n\'a pas de législation sur le solaire enfichable ou de balcon — ni catégorie simplifiée, ni plafond de puissance, ni voie d\'enregistrement pour les appareils de classe 800 W — et ce sont les règles générales du réseau qui s\'appliquent.** Selon Selectra Japan (mis à jour 
+- Cette page est un rapport de situation, non un guide de règles, et ne constitue pas un conseil juridique. Selectra Japan déconseille d\'acheter des kits enfichables à l\'étranger et de les brancher sur des prises domestiques japonaises ; interrogez votre gestionnaire de distribution avant de raccord
+- **Une demande s\'applique même sans injection.** Un avis de Kansai Transmission and Distribution aux électriciens montre que sa demande en ligne pour les générateurs domestiques, utilisée depuis avril 2026, propose une option « sans injection inverse ».
+- Le Japon n\'a pas de loi sur le solaire enfichable, et une étude du gouvernement de Tokyo indique que brancher un kit directement sur une prise domestique n\'est pas autorisé.
+- Vous pouvez acheter des panneaux, mais les raccorder au logement exige le distributeur et un électricien qualifié. Une station d\'énergie portable sans lien avec l\'installation est plus simple.
+- Ce qu\'ont dit les instances officielles
+- **Une étude de base publiée par le gouvernement métropolitain de Tokyo en juin 2026 indique que le Japon exige un câblage dédié et que le simple branchement du solaire enfichable sur une prise n\'est pas autorisé.** Elle cite trois obstacles : aucun produit enfichable conforme aux normes incendie n\
+- **À la commission de l\'Environnement de la Chambre des conseillers, les 16 juillet et 5 novembre 2026, des responsables du ministère de l\'Environnement ont répondu que la loi exige que tout équipement solaire, quelle que soit sa puissance, ne présente aucun risque d\'incendie ou d\'électrocution, 
+- **Le collectif Watashi no Mirai rapporte un autre ton du METI : lors d\'une réunion du 21 juillet 2026, écrit-il, des fonctionnaires ont dit que la loi n\'interdit ni n\'entrave le branchement sur prise, si les opérateurs garantissent la sécurité.** Il s\'agit du compte rendu du collectif, pas d\'un
+- **Des recherches antérieures existent : un projet de démonstration de la NEDO (New Energy and Industrial Technology Development Organization) sur les usages multiples du solaire, mené des exercices 2013 à 2016, comprenait des travaux sur le solaire de balcon.** C\'était du développement technique, p
+- Au 20/12/2026, aucun projet ministériel, consultation ou calendrier pour le solaire enfichable n\'a été trouvé. Les déclarations officielles n\'ont pas la même portée ; consultez votre distributeur et un électricien qualifié. Ceci n\'est pas un conseil juridique ni électrique.
+- Balcon, rentabilité et solutions
+- **En copropriété, le balcon est en général une partie commune ; le règlement ou le bail décide donc si des panneaux peuvent y être posés.** L\'étude de Tokyo note aussi que, selon les consignes des pompiers de Tokyo, aucun panneau ne doit se trouver à moins de 50 cm sur un balcon désigné comme accès
+- **Le retour sur investissement de l\'estimation de Tokyo est long : pour un panneau de 230 W avec micro-onduleur à 217 340 yens, elle calcule 4 202 à 7 458 yens de gain annuel et 29,2 à 51,8 ans d\'amortissement (avec batterie : 537 340 yens et 54,4 à 103 ans).** Ce sont des valeurs modélisées en 20
+- **La voie la plus simple aujourd\'hui est hors réseau : rechargez une station d\'énergie portable avec un panneau et alimentez vos appareils sur ses propres prises, sans lien avec l\'installation du logement.** Selon Selectra Japan, ni demande ni électricien ne sont requis. Les règles de balcon, les
+- Aucune proposition gouvernementale n\'a été trouvée. Le Renewable Energy Institute a publié en juin 2026 un rapport de feuille de route sur l\'introduction du solaire enfichable, et le METI a séparé en mars 2026 le soutien FIT/FIP au solaire résidentiel/en toiture de celui à l\'échelle industrielle 
+- La NEDO a mené, des exercices 2013 à 2016, un projet de démonstration des usages multiples du solaire incluant des travaux sur les systèmes de balcon. C\'était de la recherche, pas une réglementation.
+- Faut-il déclarer à l\'État un kit solaire enfichable au Japon ?
+- Des responsables du ministère de l\'Environnement ont dit à la Diète en 2026 que le solaire de moins de 10 kW ne nécessite pas de déclaration. Cela n\'autorise pas le branchement : les obligations de sécurité de la loi demeurent et, selon l\'étude de Tokyo, le raccordement intérieur exige une concer
+- Puis-je poser des panneaux sur le balcon d\'un appartement ou d\'une location au Japon ?
+- Demandez d\'abord. En copropriété, le balcon est généralement une partie commune ; le règlement ou le bail s\'applique. Laissez libres les équipements d\'évacuation, vérifiez les consignes des pompiers et fixez les panneaux contre les chutes.
+- Le solaire enfichable est-il rentable au Japon ?
+- Lentement selon le modèle 2026 du gouvernement de Tokyo : un panneau de 230 W à 217 340 yens rapportait 4 202 à 7 458 yens par an, soit 29,2 à 51,8 ans pour s\'amortir. Votre prix, l\'orientation et l\'autoconsommation changent le résultat.
+- Résumé de l\'analyse du REI sur les règles japonaises de raccordement et d\'installation, mis à jour le 9 décembre 2026 (en japonais)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Étude de base du gouvernement de Tokyo sur le solaire enfichable (juin 2026, en japonais)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Compte rendu parlementaire : commission de l\'Environnement, 16 juillet 2026 (japonais)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Compte rendu parlementaire : commission de l\'Environnement, 5 novembre 2026 (japonais)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Compte rendu du collectif sur sa réunion ministérielle du 21 juillet 2026 (japonais)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Avis sur la demande de raccordement au Kansai, avril 2026 (japonais)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- Démonstration solaire multi-usage de la NEDO, exercices 2013–2016 (japonais)
+- **لا يوجد في اليابان قانون خاص بالطاقة الشمسية القابلة للتوصيل بالمقبس (حتى 20/12/2026)، وتذكر دراسة لحكومة طوكيو أنه لا يجوز مجرد توصيل لوح بمقبس منزلي.** استشر شركة التوزيع وكهربائياً مرخصاً أولاً. ليست هذه مشورة قانونية أو كهربائية.
+- لا يوجد قانون خاص يسمح بالطاقة الشمسية القابلة للتوصيل/الشرفات في اليابان أو يحظرها، لكن قواعد الشبكة العامة تنطبق: وفق تحليل REI الذي لخّصته Selectra Japan، يُعدّ توصيل جهاز توليد بمقبس منزلي ربطًا بالشبكة، ولا يُسمح بالتدفق العكسي دون إذن شركة التوزيع، ويُشترط كهربائي مرخّص. وفي يونيو 2026 نشر REI
+- بموجب القواعد العامة يُعدّ التغذية عبر مقبس منزلي ربطًا بالشبكة؛ ولا يُسمح بالتدفق العكسي دون إذن شركة التوزيع ويُشترط كهربائي مرخّص (تحليل REI، بحسب Selectra Japan، ديسمبر 2026)
+- أبحاث سابقة: نفّذت NEDO مشروعاً تجريبياً لتعدد استخدامات الطاقة الشمسية (السنوات المالية 2013–2016) شمل أبحاثاً على أنظمة الشرفات؛ كان تطويراً تقنياً لا تغييراً في القواعد
+- ليس في اليابان حتى 20/12/2026 قانون خاص بالطاقة الشمسية القابلة للتوصيل أو الشرفات — لا حد أقصى للقدرة ولا إجراء تسجيل ولا فئة مبسّطة للأجهزة من فئة 800 واط.
+- أبحاث سابقة: شمل مشروع NEDO التجريبي (السنوات المالية 2013–2016) أنظمة الشرفات.
+- تذكر دراسة لحكومة طوكيو (يونيو 2026) أن مجرد التوصيل بالمقبس غير مسموح؛ وفي البرلمان قال مسؤولو وزارة البيئة فقط إن الأنظمة دون 10 kW لا تتطلب إخطار الحكومة، وهذا ليس إذناً بالتوصيل.
+- **حتى 20/12/2026 ليس لدى اليابان تشريع للطاقة الشمسية القابلة للتوصيل أو الشرفات — لا فئة مبسّطة ولا حد أقصى للقدرة ولا مسار تسجيل للأجهزة من فئة 800 واط — وتنطبق بدلًا من ذلك قواعد الشبكة العامة.** وبحسب Selectra Japan (محدّثة في 9 ديسمبر 2026)، التي تلخّص تحليل معهد الطاقة المتجددة (REI)، يُعدّ ضخ
+- هذه الصفحة تقرير حالة وليست دليل قواعد، وهي ليست استشارة قانونية. تنصح Selectra Japan بعدم شراء مجموعات قابلة للتوصيل من الخارج وتوصيلها بالمقابس المنزلية اليابانية؛ فاسأل شركة التوزيع قبل توصيل أي جهاز توليد. ليست هذه مشورة قانونية أو كهربائية.
+- **يُطلب التقديم حتى دون تصدير للشبكة.** يبيّن إشعار من Kansai Transmission and Distribution إلى مقاولي الكهرباء أن طلبها الإلكتروني لمولدات المنازل، المستخدم منذ أبريل 2026، يتضمن خيار «دون تدفق عكسي».
+- لا يوجد في اليابان قانون للطاقة الشمسية القابلة للتوصيل، وتذكر دراسة لحكومة طوكيو أن توصيل طقم مباشرة بمقبس منزلي غير مسموح.
+- يمكنك شراء الألواح، لكن ربطها بتمديدات المنزل يتطلب شركة التوزيع وكهربائياً مرخصاً. محطة طاقة محمولة لا تلمس تمديدات المنزل هي الطريق الأبسط.
+- **تنص دراسة أساسية نشرتها حكومة طوكيو الحضرية في يونيو 2026 على أن اليابان تشترط تمديدات مخصصة وأن مجرد توصيل الطاقة الشمسية بمقبس غير مسموح.** وتذكر ثلاث عقبات: لا يُباع منتج قابل للتوصيل يستوفي معايير منع الحريق، ومتانة التثبيت موضع شك، وربطه بالتمديدات الداخلية دون تشاور مسبق مع شركة الكهرباء يخا
+- **في لجنة البيئة بمجلس المستشارين يومي 16 يوليو و5 نوفمبر 2026، أجاب مسؤولو وزارة البيئة بأن القانون يشترط ألا تسبب أي معدات شمسية، أياً كانت قدرتها، خطر حريق أو صعق، وأن الأنظمة القابلة للتوصيل، وهي عادة دون 10 kW، لا تتطلب إخطار الحكومة عند التركيب.** وأضاف وزير البيئة في 5 نوفمبر أن الكهرباء تتدف
+- **تنقل جماعة الحملة Watashi no Mirai نبرة مختلفة من METI: ففي اجتماع يوم 21 يوليو 2026، كتبت أن المسؤولين قالوا إن القانون لا يمنع ولا يعرقل التوصيل بالمقبس ما دام المشغلون يضمنون السلامة.** هذا محضر الجماعة نفسها، لا موقف منشور للوزارة، ويتعارض مع دراسة طوكيو. لا تعتمد عليه دون تأكيد مكتوب من الوزا
+- **توجد أبحاث سابقة: مشروع تجريبي لـ NEDO (New Energy and Industrial Technology Development Organization) حول الاستخدامات المتعددة للطاقة الشمسية، من السنة المالية 2013 إلى 2016، شمل أبحاثاً على طاقة الشرفات.** كان تطويراً تقنياً لا قاعدة للأنظمة الاستهلاكية.
+- حتى 20/12/2026 لم يُعثر على مسودة وزارية أو مشاورة أو جدول زمني لقواعد الطاقة الشمسية القابلة للتوصيل. تختلف البيانات الرسمية في نطاقها، فاسأل شركة التوزيع وكهربائياً مرخصاً. ليست هذه مشورة قانونية أو كهربائية.
+- **في المجمعات السكنية المملوكة تكون الشرفة عادة ملكية مشتركة، لذا تحدد لوائح الإدارة أو عقد الإيجار إمكانية وضع الألواح.** وتشير دراسة طوكيو أيضاً إلى أن إرشادات إطفاء طوكيو تمنع وضع ألواح ضمن 50 cm في الشرفات المخصصة لدخول الطوارئ، وأن الألواح قد تعيق معدات الإخلاء، وأن اللوح المختبر مع حامله يزن ن
+- **فترة استرداد التكلفة طويلة في تقدير طوكيو: للوح واحد بقدرة 230 W مع عاكس صغير بتكلفة 217,340 يناً، قدّرت عائداً سنوياً 4,202–7,458 يناً و29.2–51.8 سنة للاسترداد (مع بطارية: 537,340 يناً و54.4–103 سنوات).** هذه أرقام نموذجية من 2026 لاتجاهات الجنوب والشرق والغرب بميل 60–90°، وليست عرض سعر.
+- **الطريق الأبسط اليوم هو خارج الشبكة: اشحن محطة طاقة محمولة من لوح وشغّل الأجهزة من مقابسها دون أي اتصال بتمديدات المنزل.** تقول Selectra Japan إن ذلك لا يتطلب طلباً ولا كهربائياً. تظل قواعد الشرفة ومسارات الهروب والسلامة من الحريق سارية.
+- لم يُعثر على مقترح حكومي. نشر معهد الطاقة المتجددة في يونيو 2026 تقرير خارطة طريق حول إدخال الطاقة الشمسية القابلة للتوصيل، وفصلت METI في مارس 2026 دعم FIT/FIP للأسطح/السكني عن دعم نطاق المرافق — لكن أيًّا منهما ليس تشريعًا خاصًا بالشرفات، ولم يُعلن جدول زمني. وفي 5 نوفمبر 2026 أشار وزير البيئة في ا
+- نفّذت NEDO من السنة المالية 2013 إلى 2016 مشروعاً تجريبياً لتعدد استخدامات الطاقة الشمسية شمل أبحاثاً على أنظمة الشرفات. كان بحثاً لا تنظيماً.
+- هل يلزم إخطار الحكومة بتركيب طاقة شمسية قابلة للتوصيل في اليابان؟
+- قال مسؤولو وزارة البيئة أمام البرلمان في 2026 إن الأنظمة دون 10 kW لا تتطلب إخطاراً. لكن ذلك لا يسمح بالتوصيل بالمقبس: تبقى التزامات السلامة في القانون، وتقول دراسة طوكيو إن الربط بالتمديدات الداخلية يتطلب تشاوراً مسبقاً مع شركة الكهرباء.
+- هل يمكنني وضع ألواح على شرفة شقة أو سكن مستأجر في اليابان؟
+- اسأل أولاً. الشرفة في المجمعات المملوكة ملكية مشتركة غالباً، فتسري لوائح الإدارة أو عقد الإيجار. أبقِ معدات الإخلاء خالية، وراجع إرشادات الإطفاء، وثبّت الألواح ضد السقوط.
+- هل الطاقة الشمسية القابلة للتوصيل مجدية في اليابان؟
+- ببطء وفق نموذج حكومة طوكيو لعام 2026: لوح 230 W بتكلفة 217,340 يناً يعيد 4,202–7,458 يناً سنوياً، أي 29.2–51.8 سنة للتعادل. يغيّر السعر والاتجاه والاستهلاك الذاتي النتيجة.
+- ملخص تحليل REI لقواعد الربط بالشبكة والتركيب في اليابان، محدّث في 9 ديسمبر 2026 (باليابانية)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- دراسة أساسية لحكومة طوكيو حول الطاقة الشمسية القابلة للتوصيل (يونيو 2026، باليابانية)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- محضر البرلمان: لجنة البيئة، 16 يوليو 2026 (باليابانية)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- محضر البرلمان: لجنة البيئة، 5 نوفمبر 2026 (باليابانية)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- محضر الجماعة نفسها لاجتماعها الوزاري يوم 21 يوليو 2026 (باليابانية)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- إشعار طلب الربط في كانساي، أبريل 2026 (باليابانية)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- مشروع NEDO التجريبي، السنوات المالية 2013–2016 (باليابانية)
+- 日本にプラグインソーラーの専用法はなく、東京都の調査はコンセントに挿すだけの接続を認められないとします。国会答弁、ベランダの規約、代替手段を解説。
+- **日本にはプラグインソーラー専用の法律がなく（2026年12月20日時点）、東京都の調査報告書は、コンセントに挿すだけの接続は認められていないとしています。**まず電力会社と電気工事士に相談してください。法的・電気的な助言ではありません。
+- 日本にはプラグイン式・バルコニー太陽光を許可も禁止もする専用法はありませんが、一般の系統ルールが適用されます。Selectra Japanが要約したREIの分析によれば、家庭のコンセントに発電機器を接続することは系統連系にあたり、電力会社の許可のない逆潮流は認められず、電気工事士が必要です。2026年6月、REIは日本でプラグインソーラーを導入するためのロードマップを公表しましたが、これは政策提言であり法律ではなく、省庁の草案やスケジュールは見つかっていません。経済産業省の2026年3月のFIT/FIP変更（屋根設置を除く商業用太陽光への支援を2027年度から終了）は太陽光政策全般であり、バル
+- 一般のルールでは、家庭のコンセントへの接続は系統連系にあたり、電力会社の許可のない逆潮流は認められず、電気工事士が必要です（REIの分析、Selectra Japan経由、2026年12月）
+- 過去の研究：NEDOは太陽光発電の多用途化実証プロジェクト（2013～2016年度）でベランダ設置型の研究開発を行いました。技術開発であり、制度の変更ではありません
+- 2026年12月20日時点で、日本にはプラグイン式・バルコニー太陽光の専用法がありません。出力上限も登録手続きも、800W級機器向けの簡易な区分もありません。
+- 過去の研究：NEDOの多用途化実証プロジェクト（2013～2016年度）にはベランダ設置型の研究開発も含まれていました。
+- 東京都の調査報告書（2026年6月）は「コンセントに挿すだけ」は認められていないとしています。国会で環境省が答えたのは「10kW未満は国への届出が不要」という点で、挿してよいという意味ではありません。
+- **2026年12月20日時点で、日本にはプラグイン式・バルコニー太陽光の法律がなく、800W級の機器向けの簡易な区分、出力上限、登録手続きもありません。代わりに一般の系統ルールが適用されます。** Selectra Japan（2026年12月9日更新）が要約した自然エネルギー財団（REI）の分析によれば、家庭のコンセントに発電した電気を流すことは系統連系にあたり、電力会社の許可のない逆潮流は認められず、電気工事士による施工が必要で、逆電力リレーの設置や一般送配電事業者への接続申請もハードルとして挙げられています。つまり「何でもあり」という意味の空白ではありません。簡易な区分がないため、系統
+- 本ページは現状報告であり、ルールの解説書ではなく、法的助言でもありません。Selectra Japanは、海外でプラグイン式製品を購入して日本の家庭のコンセントで使わないよう勧めています。発電機器を接続する前に、管轄の一般送配電事業者にご確認ください。本ページは法的助言でも電気工事の助言でもありません。
+- **売電しなくても申込みの対象になります。**関西電力送配電の電気工事店向け案内では、2026年4月から使う家庭用発電設備のWeb申込みに「逆潮流なし」の選択肢があります。
+- 日本にはプラグインソーラーの専用法がなく、東京都の調査報告書は、キットを家庭のコンセントに直接挿すことは認められていないとしています。
+- パネルは買えても、家の配線につなぐには電力会社との協議と電気工事士が必要です。配線に一切つながないポータブル電源を使う方法のほうが手軽です。
+- **東京都が2026年6月に公表した基礎調査報告書は、日本では専用配線が必要で、プラグインソーラーを単にコンセントに接続することは認められていないと記しています。**現時点の課題として、火災防止の基準を満たした製品が販売されていないこと、構造の強度に不安があること、事前協議なしに屋内配線へ接続すると電気事業法違反になることの3点を挙げています。環境局の委託調査（調査期間2025年7月～2026年3月）であり、国の判断ではありません。
+- **2026年7月16日と11月5日の参議院環境委員会で、環境省の局長は、電気事業法は出力にかかわらず太陽電池発電設備に火災や感電のおそれがないことを求めており、一般に10kW未満のプラグインソーラーは設置時の国への届出が不要だと答弁しました。**11月5日には環境大臣が、電気が逆方向に流れることや法令・安全面の課題を挙げ、注視していく考えを示しました。「届出不要」は「挿してよい」という意味ではありません。電力会社との協議やコンセント接続の可否には、局長の答弁は触れていません。
+- **市民団体「ワタシのミライ」は、経済産業省からは違う趣旨の説明があったと記録しています。2026年7月21日の意見交換で、電気事業法はコンセントへの接続などを禁止したり妨げたりしておらず、事業者などが安全性を担保していればよい、と述べたというものです。**団体側の記録であり、省が公表した見解ではなく、東京都の報告書とも食い違います。省や電力会社の書面での確認がない限り、根拠にしないでください。
+- **過去の研究もあります。NEDO（新エネルギー・産業技術総合開発機構）が2013～2016年度に行った「太陽光発電多用途化実証プロジェクト」には、ベランダソーラーの研究開発が含まれていました。**あくまで技術開発であり、家庭向けプラグイン型機器のルールではありません。
+- 2026年12月20日時点で、プラグインソーラーのルールについて省庁の草案、意見募集、スケジュールは見つかっていません。公的な説明は範囲がそれぞれ異なるため、管轄の一般送配電事業者と電気工事士に確認してください。法的助言でも電気工事の助言でもありません。
+- **分譲マンションのベランダは一般に共用部分のため、パネルを置けるかどうかは管理規約や賃貸借契約で決まります。**東京都の報告書は、東京消防庁の指導基準により非常用進入口などに認定されたバルコニーでは50cm以内にパネルを設置できないこと、避難器具の展開の妨げになり得ること、検証したパネルと架台が約20kgあり落下の危険があることも指摘しています。所轄の消防署に確認してください。
+- **東京都の試算では回収に長い年月がかかります。230Wパネル1枚とマイクロインバーターで設置費用217,340円の場合、年間メリット額は4,202～7,458円、回収年数は29.2～51.8年です（蓄電池ありは537,340円、54.4～103年）。**2026年公表の、南・東・西向き、傾斜60～90度の試算値で、見積もりではありません。
+- **今すぐ始めやすいのは系統につながない方法です。パネルでポータブル電源を充電し、家の配線にはつながず、電源本体のコンセントから家電を使います。**Selectra Japanは、申請も電気工事士も不要だとしています。ベランダの規約、避難経路、火災への配慮は必要です。
+- 政府の提案は見つかっていません。自然エネルギー財団は2026年6月にプラグインソーラー導入に関するロードマップ報告書を公表し、経済産業省は2026年3月に住宅用・屋根設置型と大規模電源へのFIT/FIP支援を区別しましたが、どちらもバルコニー太陽光専用の立法ではなく、スケジュールも発表されていません。2026年11月5日の国会では、環境大臣が法令面と安全面の課題を挙げ、注視すると述べています。
+- NEDOは2013～2016年度の太陽光発電多用途化実証プロジェクトで、ベランダ設置型システムの研究開発を行いました。研究であり、規制ではありません。
+- 日本でプラグインソーラーを設置するとき、国への届出は必要ですか？
+- 環境省は2026年の国会で、10kW未満の太陽光は国への届出が不要と答弁しました。ただしコンセントに挿してよいという意味ではありません。電気事業法の安全義務は残り、東京都の報告書は屋内配線への接続に電力会社との事前協議が必要だとしています。
+- マンションや賃貸のベランダに太陽光パネルを置けますか？
+- まず確認してください。分譲マンションのベランダは一般に共用部分で、管理規約や賃貸借契約が適用されます。避難器具をふさがず、非常用進入口に関する消防の指導基準を確かめ、落下防止をしてください。
+- 東京都の2026年の試算では時間がかかります。217,340円の230Wパネル1枚で年間4,202～7,458円、回収は29.2～51.8年です。価格、向き、自家消費の量で結果は変わります。
+- 日本の系統連系・施工ルールに関するREI分析の要約（2026年12月9日更新）
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- 東京都「プラグインソーラーの実装に向けた基礎調査業務報告書」（2026年6月）
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- 国会会議録：参議院環境委員会（2026年7月16日）
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- 国会会議録：参議院環境委員会（2026年11月5日）
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- 2026年7月21日の省庁との意見交換に関する団体側の記録
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- 関西エリアの系統連系申込みに関する案内（2026年4月）
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO 太陽光発電多用途化実証プロジェクト（2013～2016年度）
+- **일본에는 플러그인 태양광 전용 법률이 없으며(2026년 12월 20일 기준), 도쿄도 조사 보고서는 패널을 가정용 콘센트에 그냥 꽂는 것은 허용되지 않는다고 밝힙니다.** 먼저 전력회사와 유자격 전기기사에게 문의하십시오. 법률·전기 자문이 아닙니다.
+- 일본에는 플러그인/발코니 태양광을 허용하거나 금지하는 전용 법이 없지만 일반 계통 규정이 적용됩니다. Selectra Japan이 요약한 REI의 분석에 따르면 발전 기기를 가정용 콘센트에 연결하는 것은 계통 연계에 해당하고, 전력회사의 허가 없는 역전력 흐름은 허용되지 않으며, 면허 있는 전기 기술자가 필요합니다. 2026년 6월 REI는 일본에 플러그인 태양광을 도입하기 위한 로드맵을 발표했는데, 이는 정책 옹호이지 법이 아니며 부처 초안이나 일정은 확인되지 않았습니다. 경제산업성의 2026년 3월 FIT/FIP 변경(지붕 설치
+- 일반 규정상 가정용 콘센트 연결은 계통 연계에 해당하며, 전력회사의 허가 없는 역전력 흐름은 허용되지 않고 면허 있는 전기 기술자가 필요합니다(REI 분석, Selectra Japan 경유, 2026년 12월)
+- 이전 연구: NEDO의 태양광 다용도화 실증(2013~2016 회계연도)에 발코니 설치형 연구개발이 포함되었습니다. 기술 개발이었으며 제도 변경은 아닙니다
+- 2026년 12월 20일 기준 일본에는 플러그인 또는 발코니 태양광 전용 법이 없습니다. 출력 한도도, 등록 절차도, 800W급 기기를 위한 간소화된 구분도 없습니다.
+- 이전 연구: NEDO의 태양광 다용도화 실증(2013~2016 회계연도)에는 발코니 설치형 연구도 포함되었습니다.
+- 도쿄도 조사 보고서(2026년 6월)는 콘센트에 그냥 꽂는 것은 허용되지 않는다고 합니다. 국회에서 환경성이 답한 것은 10kW 미만은 정부 신고가 필요 없다는 점이며, 꽂아도 된다는 뜻은 아닙니다.
+- **2026년 12월 20일 기준 일본에는 플러그인 또는 발코니 태양광 관련 법률이 없으며, 800W급 기기를 위한 간소화된 구분, 출력 한도, 등록 절차도 없습니다. 대신 일반 계통 규정이 적용됩니다.** Selectra Japan(2026년 12월 9일 갱신)이 요약한 재생에너지재단(REI)의 분석에 따르면 가정용 콘센트로 전력을 흘려보내는 것은 계통 연계(系統連系)에 해당하고, 전력회사의 허가 없는 역전력 흐름은 허용되지 않으며, 면허 있는 전기 기술자(電気工事士)의 설치가 필요하고, 역전력 계전기와 배전사업자에 대한 접속 신
+- 이 글은 현황 보고서이지 규정 안내서가 아니며 법률 자문도 아닙니다. Selectra Japan은 해외에서 플러그인 키트를 구매해 일본 가정용 콘센트에 꽂아 쓰지 말 것을 권고합니다. 발전 기기를 연결하기 전에 관할 배전사업자에게 문의하십시오. 이 글은 법률 자문이나 전기 자문이 아닙니다.
+- **전력을 내보내지 않아도 신청 대상입니다.** 간사이전력 송배전이 전기공사업체에 보낸 안내를 보면, 2026년 4월부터 쓰는 가정용 발전설비 온라인 신청에 \'역송전 없음\' 선택지가 있습니다.
+- 일본에는 플러그인 태양광 법률이 없으며, 도쿄도 조사 보고서는 키트를 가정용 콘센트에 바로 꽂는 것은 허용되지 않는다고 합니다.
+- 패널은 살 수 있지만 집 배선에 연결하려면 전력회사 협의와 유자격 전기기사가 필요합니다. 집 배선에 닿지 않는 휴대용 전원장치(파워스테이션)가 더 간단한 방법입니다.
+- **도쿄도가 2026년 6월 공개한 기초 조사 보고서는 일본에서는 전용 배선이 필요하며 플러그인 태양광을 콘센트에 그냥 연결하는 것은 허용되지 않는다고 적고 있습니다.** 세 가지 과제를 꼽습니다. 화재 방지 기준을 충족하는 제품이 판매되지 않고, 구조 강도에 우려가 있으며, 전력회사와 사전 협의 없이 옥내 배선에 연결하면 전기사업법 위반이 된다는 점입니다. 위탁 조사(조사 기간 2025년 7월~2026년 3월)이며 국가의 판단은 아닙니다.
+- **2026년 7월 16일과 11월 5일 참의원 환경위원회에서 환경성 국장은, 전기사업법은 출력과 관계없이 태양전지 설비에 화재나 감전 우려가 없을 것을 요구하며, 일반적으로 10kW 미만인 플러그인 태양광은 설치 시 정부 신고가 필요 없다고 답했습니다.** 11월 5일 환경대신은 전기가 거꾸로 흐른다는 점과 법령·안전 과제를 들며 주시하겠다고 덧붙였습니다. \'신고 불필요\'는 꽂아도 된다는 허가가 아닙니다. 국장 답변은 전력회사 협의나 콘센트 연결을 다루지 않았습니다.
+- **시민단체 \'와타시노 미라이\'는 경제산업성의 다른 설명을 기록했습니다. 2026년 7월 21일 면담에서 담당자가, 전기사업법은 콘센트 연결을 금지하거나 막지 않으며 사업자 등이 안전성을 담보하면 된다고 말했다는 것입니다.** 이는 단체 측 기록이지 성이 공표한 견해가 아니며, 도쿄도 보고서와도 어긋납니다. 성이나 전력회사의 서면 확인 없이는 근거로 삼지 마십시오.
+- **이전 연구도 있습니다. NEDO(신에너지·산업기술종합개발기구)가 2013~2016 회계연도에 진행한 태양광 다용도화 실증 사업에는 발코니 태양광 연구개발이 포함되었습니다.** 기술 개발이었을 뿐 소비자용 플러그인 기기의 규정은 아닙니다.
+- 2026년 12월 20일 기준, 플러그인 태양광 규정에 관한 부처 초안, 의견 수렴, 일정은 확인되지 않았습니다. 공식 설명의 범위가 서로 다르므로 송배전 사업자와 유자격 전기기사에게 문의하십시오. 법률 자문이나 전기 자문이 아닙니다.
+- **분양 맨션의 발코니는 일반적으로 공용 부분이므로 패널 설치 가능 여부는 관리 규약이나 임대차 계약에 따릅니다.** 도쿄도 보고서는 도쿄소방청 지도 기준상 비상 진입구로 인정된 발코니에서는 50cm 이내에 패널을 둘 수 없고, 피난 기구 전개를 방해할 수 있으며, 시험한 패널과 거치대가 약 20kg이어서 낙하 위험이 있다는 점도 지적합니다. 관할 소방서에 확인하십시오.
+- **도쿄도 추산에서는 회수 기간이 깁니다. 230W 패널 1장과 마이크로인버터, 설치비 217,340엔일 때 연간 이득은 4,202~7,458엔, 회수 기간은 29.2~51.8년입니다(배터리 포함 시 537,340엔, 54.4~103년).** 남·동·서향, 경사 60~90도의 2026년 모델 수치이며 견적이 아닙니다.
+- **지금 더 간단한 방법은 계통에 연결하지 않는 것입니다. 패널로 휴대용 전원장치를 충전하고, 집 배선에 연결하지 않은 채 장치의 콘센트로 가전을 씁니다.** Selectra Japan은 신청도 전기기사도 필요 없다고 설명합니다. 발코니 규약, 대피로, 화재 안전은 여전히 지켜야 합니다.
+- 정부 제안은 확인되지 않았습니다. 재생에너지재단은 2026년 6월 플러그인 태양광 도입에 관한 로드맵 보고서를 발표했고, 경제산업성은 2026년 3월 주택·지붕형과 대규모 발전의 FIT/FIP 지원을 구분했지만, 둘 다 발코니 태양광 전용 입법이 아니며 일정도 발표되지 않았습니다. 2026년 11월 5일 국회에서 환경대신은 법령과 안전 과제를 들며 주시하겠다고 말했습니다.
+- NEDO는 2013~2016 회계연도 태양광 다용도화 실증 사업에서 발코니 설치형 시스템을 연구개발했습니다. 연구였으며 규제가 아닙니다.
+- 일본에서 플러그인 태양광을 설치하려면 정부에 신고해야 합니까?
+- 환경성은 2026년 국회에서 10kW 미만 태양광은 정부 신고가 필요 없다고 답했습니다. 다만 콘센트에 꽂아도 된다는 뜻은 아닙니다. 전기사업법의 안전 의무는 남고, 도쿄도 보고서는 옥내 배선 연결에 전력회사와의 사전 협의가 필요하다고 합니다.
+- 일본의 맨션이나 임대주택 발코니에 패널을 둘 수 있습니까?
+- 먼저 확인하십시오. 분양 맨션의 발코니는 대체로 공용 부분이어서 관리 규약이나 임대차 계약이 적용됩니다. 피난 기구를 막지 말고, 비상 진입구 관련 소방 기준을 확인하며, 낙하 방지 조치를 하십시오.
+- 일본에서 플러그인 태양광은 본전을 뽑을 수 있습니까?
+- 도쿄도의 2026년 모델에서는 오래 걸립니다. 217,340엔짜리 230W 패널 1장이 연 4,202~7,458엔을 돌려줘 회수에 29.2~51.8년이 걸립니다. 가격, 방향, 자가소비량에 따라 달라집니다.
+- 일본의 계통 연계 및 설치 규정에 관한 REI 분석 요약, 2026년 12월 9일 갱신(일본어)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- 도쿄도 플러그인 태양광 기초 조사 보고서(2026년 6월, 일본어)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- 국회 회의록: 참의원 환경위원회, 2026년 7월 16일(일본어)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- 국회 회의록: 참의원 환경위원회, 2026년 11월 5일(일본어)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- 2026년 7월 21일 부처 면담에 관한 단체 측 기록(일본어)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- 간사이 지역 계통 연계 신청 안내, 2026년 4월(일본어)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO 태양광 다용도화 실증, 2013~2016 회계연도(일본어)
+- **O Japão não tem lei específica para solar plug-in (em 20/12/2026), e um estudo do governo de Tóquio diz que não se pode simplesmente ligar um painel a uma tomada residencial.** Fale antes com a distribuidora e um eletricista habilitado. Não é orientação jurídica nem elétrica.
+- Não existe lei específica que permita ou proíba a energia solar plug-in/de varanda no Japão, mas as regras gerais de rede se aplicam: segundo a análise do REI resumida pela Selectra Japan, ligar um dispositivo gerador a uma tomada residencial conta como conexão à rede, o fluxo reverso sem permissão 
+- Pelas regras gerais, alimentar uma tomada residencial conta como conexão à rede; o fluxo reverso sem permissão da distribuidora não é permitido e é exigido um eletricista habilitado (análise do REI, segundo a Selectra Japan, dezembro de 2026)
+- Pesquisa anterior: a NEDO fez uma demonstração de solar multiuso (anos fiscais 2013–2016) com P&D em sistemas de varanda; foi desenvolvimento técnico, não mudança de regra
+- O que órgãos oficiais disseram
+- Varanda, retorno e alternativas
+- O Japão não tem lei específica para energia solar plug-in ou de varanda em 20/12/2026 — sem limite de potência, sem processo de registro, sem categoria simplificada para dispositivos da classe de 800 W.
+- Pesquisa anterior: a demonstração de solar multiuso da NEDO (anos fiscais 2013–2016) incluiu sistemas de varanda.
+- Um estudo do governo de Tóquio (junho de 2026) diz que simplesmente ligar na tomada não é permitido; no Parlamento, o Ministério do Meio Ambiente disse apenas que solar abaixo de 10 kW não exige notificação, o que não equivale a permissão para ligar.
+- **Em 20/12/2026, o Japão não tem legislação sobre energia solar plug-in ou de varanda — nenhuma categoria simplificada, limite de potência ou via de registro para dispositivos da classe de 800 W — e as regras gerais de rede se aplicam no lugar.** Segundo a Selectra Japan (atualizada em 9 de dezembro
+- Esta página é um relatório de status, não um guia de regras, e não é aconselhamento jurídico. A Selectra Japan desaconselha comprar kits plug-in no exterior e ligá-los em tomadas residenciais japonesas; consulte sua distribuidora antes de conectar qualquer dispositivo gerador. Isto não é orientação 
+- **O pedido existe mesmo sem exportar energia.** Um aviso da Kansai Transmission and Distribution a instaladores mostra que o pedido online para geradores residenciais, usado desde abril de 2026, inclui a opção "sem fluxo reverso".
+- O Japão não tem lei de solar plug-in, e um estudo do governo de Tóquio diz que ligar um kit direto numa tomada residencial não é permitido.
+- Você pode comprar painéis, mas ligá-los à casa exige a distribuidora e um eletricista habilitado. Uma estação de energia portátil que não toca a fiação é o caminho mais simples.
+- O que órgãos oficiais disseram
+- **Um estudo básico publicado pelo Governo Metropolitano de Tóquio em junho de 2026 afirma que o Japão exige fiação dedicada e que simplesmente ligar solar plug-in a uma tomada não é permitido.** Aponta três barreiras: não há à venda produto plug-in que atenda às normas contra incêndio, a resistência
+- **Na Comissão de Meio Ambiente da Câmara dos Conselheiros, em 16 de julho e 5 de novembro de 2026, autoridades do Ministério do Meio Ambiente responderam que a lei exige que equipamentos solares de qualquer potência não causem risco de incêndio ou choque e que solar plug-in, em geral abaixo de 10 kW
+- **O grupo de campanha Watashi no Mirai registra um tom diferente do METI: numa reunião em 21 de julho de 2026, escreveu, servidores disseram que a lei não proíbe nem impede a ligação na tomada, desde que os operadores garantam a segurança.** É o registro do próprio grupo, não uma posição publicada d
+- **Há pesquisa anterior: um projeto de demonstração da NEDO (New Energy and Industrial Technology Development Organization) sobre usos múltiplos da energia solar, dos anos fiscais de 2013 a 2016, incluiu P&D em solar de varanda.** Foi desenvolvimento técnico, não regra para kits plug-in.
+- Em 20/12/2026 não se encontrou minuta ministerial, consulta ou cronograma para solar plug-in. As declarações oficiais têm alcance diferente; consulte a distribuidora e um eletricista habilitado. Isto não é orientação jurídica nem elétrica.
+- Varanda, retorno e alternativas
+- **Em condomínios, a varanda costuma ser área comum, então a convenção ou o contrato de aluguel decidem se painéis podem ficar ali.** O estudo de Tóquio também observa que, pela orientação dos bombeiros, não se pode ter painel a menos de 50 cm em varandas designadas como acesso de emergência, que ele
+- **O retorno na estimativa de Tóquio é longo: para um painel de 230 W com microinversor a 217.340 ienes, calculou benefício anual de 4.202–7.458 ienes e 29,2–51,8 anos para recuperar o custo (com bateria: 537.340 ienes e 54,4–103 anos).** São valores de modelo de 2026 para orientações sul, leste e oe
+- **O caminho mais simples hoje é fora da rede: carregue uma estação de energia portátil com um painel e use aparelhos nas tomadas da própria estação, sem ligação com a fiação da casa.** Segundo a Selectra Japan, não exige pedido nem eletricista. Regras de varanda, rotas de fuga e segurança contra inc
+- Nenhuma proposta do governo foi encontrada. O Renewable Energy Institute publicou em junho de 2026 um relatório de roteiro sobre a introdução da energia solar plug-in, e o METI separou em março de 2026 o apoio FIT/FIP à solar residencial/de telhados do apoio à solar em escala de concessionária — mas
+- A NEDO conduziu, dos anos fiscais de 2013 a 2016, um projeto de demonstração de usos múltiplos da solar que incluiu P&D em sistemas de varanda. Foi pesquisa, não regulação.
+- É preciso notificar o governo sobre solar plug-in no Japão?
+- Autoridades do Ministério do Meio Ambiente disseram no Parlamento em 2026 que solar abaixo de 10 kW não exige notificação. Isso não permite ligar na tomada: as obrigações de segurança da lei continuam e, segundo o estudo de Tóquio, conectar à fiação interna exige consulta prévia à distribuidora.
+- Posso pôr painéis na varanda de um apartamento ou imóvel alugado no Japão?
+- Pergunte antes. Em condomínios a varanda costuma ser área comum, e valem a convenção ou o contrato. Deixe livres os equipamentos de fuga, verifique a orientação dos bombeiros sobre acessos de emergência e prenda os painéis contra queda.
+- Solar plug-in compensa no Japão?
+- Devagar, no modelo de 2026 do governo de Tóquio: um painel de 230 W por 217.340 ienes rendia 4.202–7.458 ienes por ano, ou 29,2–51,8 anos para se pagar. Preço, orientação e autoconsumo mudam o resultado.
+- Resumo da análise do REI sobre as regras japonesas de conexão à rede e instalação, atualizado em 9 de dezembro de 2026 (em japonês)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Estudo básico do governo de Tóquio sobre solar plug-in (junho de 2026, em japonês)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Ata parlamentar: Comissão de Meio Ambiente, 16 de julho de 2026 (japonês)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Ata parlamentar: Comissão de Meio Ambiente, 5 de novembro de 2026 (japonês)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Registro do próprio grupo sobre a reunião ministerial de 21 de julho de 2026 (japonês)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Aviso sobre o pedido de conexão em Kansai, abril de 2026 (japonês)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- Demonstração solar multiuso da NEDO, anos fiscais 2013–2016 (japonês)
+- **日本没有专门的插电式太阳能法律（截至2026年12月20日），东京都的调查报告指出，不能把光伏板直接插到家用插座上。**请先咨询电力公司和持证电工。本文不构成法律或电气建议。
+- 日本没有专门许可或禁止插电式/阳台光伏的法律，但一般电网规则适用：据Selectra Japan概述的REI分析，将发电设备接入家用插座属于并网，未经电力公司许可的反向潮流不被允许，且需要持证电工。2026年6月，REI发布了在日本引入插电式光伏的路线图；这是政策倡导而非法律，目前未发现部委草案或时间表。经济产业省2026年3月的FIT/FIP调整（自2027财年起终止对非屋顶商业太阳能的支持）属于一般太阳能政策，并非阳台专属规则。本文不构成法律或电气建议。
+- 按一般规则，接入家用插座属于并网；未经电力公司许可的反向潮流不被允许，且需要持证电工（REI分析，经Selectra Japan转述，2026年12月）
+- 此前研究：NEDO的太阳能多用途化示范项目（2013～2016财年）包含阳台安装系统的研发，属于技术开发，并非制度变更
+- 截至2026年12月20日，日本没有专门的插电式或阳台光伏法律——没有功率上限、没有登记程序，也没有针对800瓦级设备的简化类别。
+- 此前研究：NEDO的太阳能多用途化示范项目（2013～2016财年）包含阳台安装系统。
+- 东京都调查报告（2026年6月）称直接插插座不被允许；环境省在国会仅答复10kW以下无需向政府报备，这并不等于允许插用。
+- **截至2026年12月20日，日本没有关于插电式或阳台光伏的立法——没有针对800瓦级设备的简化类别、功率上限或登记途径——而是适用一般电网规则。** 据Selectra Japan（2026年12月9日更新）对可再生能源研究所（REI）分析的概述，向家用插座输送电力属于并网（系統連系）；未经电力公司许可的反向潮流不被允许；并且需要持证电工（電気工事士）安装，逆功率继电器以及向配电运营商提交接入申请也在障碍之列。因此这并不是“什么都可以”意义上的空白：由于没有简化类别，并网发电的规则就适用于一种从未为此设计的设备。德国的800瓦规则在日本没有对应物。
+- 本页是现状报告，而非规则指南，也不构成法律建议。Selectra Japan建议不要购买海外插电式套件并接入日本家用插座；在连接任何发电设备之前，请先咨询您的配电运营商。本文不构成法律或电气建议。
+- **即使不向电网送电也需要申请。**关西电力送配电发给电工企业的通知显示，2026年4月起使用的家用发电设备在线申请中设有“无逆潮流”选项。
+- 日本没有插电式太阳能法律，东京都的调查报告指出，把套件直接插进家用插座是不被允许的。
+- 光伏板可以买到，但接入家中线路需要与电力公司协商并由持证电工施工。不接触家中线路的便携储能电源是更简单的办法。
+- **东京都政府2026年6月公布的基础调查报告指出，日本要求专用线路，把插电式太阳能直接插到插座上不被允许。**报告列出三项障碍：市面上没有符合防火标准的插电式产品、结构强度存疑、未与电力公司事先协商就接入室内线路违反《电气事业法》。这是委托调查（调查期为2025年7月至2026年3月），并非国家层面的裁定。
+- **2026年7月16日和11月5日的参议院环境委员会上，环境省官员答复称，《电气事业法》要求任何功率的太阳能设备都不得有火灾或触电风险，而一般低于10kW的插电式太阳能安装时无需向政府报备。**11月5日环境大臣补充说，电力会反向流动，法律和安全方面的障碍需要密切关注。“无需报备”并不是允许插用：两次答复均未涉及与电力公司的协商或插座连接。
+- **市民团体“ワタシのミライ”记录了经济产业省不同的口径：在2026年7月21日的会面中，官员表示《电气事业法》并未禁止或阻碍连接插座，只要经营者等确保安全即可。**这是该团体自己的记录，并非该省公开发布的立场，也与东京都报告相矛盾。在没有该省或电力公司书面确认前，请勿以此为依据。
+- **此前也有研究：NEDO（新能源·产业技术综合开发机构）在2013～2016财年实施的太阳能多用途化示范项目包含阳台太阳能研发。**它属于技术开发，并不是面向消费者插电式设备的规则。
+- 截至2026年12月20日，未发现插电式太阳能规则的部门草案、征求意见或时间表。官方说法涵盖范围不一，请咨询配电公司和持证电工。本文不构成法律或电气建议。
+- **在分售公寓中，阳台一般属于共用部分，能否放置光伏板取决于管理规约或租赁合同。**东京都报告还指出，按东京消防厅指导标准，被认定为紧急进入口的阳台50cm以内不得安装光伏板；光伏板可能妨碍逃生器具展开；测试的光伏板加支架约重20kg，有坠落风险。请向当地消防署确认。
+- **东京都测算显示回本很慢：一块230W光伏板加微型逆变器、费用217,340日元，年收益为4,202～7,458日元，回本需29.2～51.8年（带电池：537,340日元，54.4～103年）。**这是2026年针对南、东、西朝向、倾角60～90度的模型数值，不是报价。
+- **目前更简单的办法是离网使用：用光伏板给便携储能电源充电，电器接在电源自身的插口上，不与家中线路连接。**Selectra Japan称这种方式无需申请，也无需电工。阳台规约、逃生通道和防火要求仍然适用。
+- 目前未发现政府提案。可再生能源研究所于2026年6月发布了关于引入插电式光伏的路线图报告，经济产业省于2026年3月把住宅/屋顶太阳能与公用事业规模的FIT/FIP支持区分开来——但二者都不是专门针对阳台光伏的立法，也未宣布时间表。2026年11月5日，环境大臣在国会提到法律与安全方面的障碍需要关注。
+- NEDO在2013～2016财年的太阳能多用途化示范项目中研发过阳台安装系统。这是研究，不是监管规定。
+- 环境省官员2026年在国会表示，10kW以下的太阳能无需向政府报备。但这并不意味着可以插插座：《电气事业法》的安全义务依然存在，东京都报告称接入室内线路须事先与电力公司协商。
+- 请先确认。分售公寓的阳台一般属于共用部分，适用管理规约或租赁合同。不要阻挡逃生器具，查明紧急进入口相关的消防标准，并做好防坠落固定。
+- 按东京都政府2026年的模型，回本很慢：一块费用217,340日元的230W光伏板每年收益4,202～7,458日元，需29.2～51.8年回本。价格、朝向和自用比例会改变结果。
+- 对REI关于日本并网与安装规则分析的概述，2026年12月9日更新（日语）
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- 东京都插电式太阳能基础调查报告（2026年6月，日语）
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- 国会会议记录：参议院环境委员会，2026年7月16日（日语）
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- 国会会议记录：参议院环境委员会，2026年11月5日（日语）
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- 团体自行记录的2026年7月21日与官厅会谈（日语）
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO太阳能多用途化示范项目，2013～2016财年（日语）
+
+## 2026-12-20 (vs origin/main)
+- Japan Plug-In Balcony Solar: Is It Legal? 2027 Status
+- Japan Plug-In Balcony Solar: Is It Legal? 2027 Status
+- Japan has no plug-in solar law. A Tokyo government survey says plugging a kit into an outlet is not permitted. Rules, condo limits and options.
+- **Japan has no dedicated plug-in solar law (as of 2026-12-20), and a Tokyo government survey says you may not simply plug a panel into a household outlet.** Talk to your utility and a licensed electrician first. Not legal or electrical advice.
+- There is no dedicated law either permitting or banning plug-in/balcony solar in Japan, but the general grid rules apply: according to REI\'s analysis as summarized by Selectra Japan, plugging a generation device into a household outlet counts as grid interconnection, reverse power flow without the u
+- Under the general rules, feeding a household outlet counts as grid interconnection; reverse power flow without the utility\'s permission is not allowed and a licensed electrician is required (REI analysis, per Selectra Japan, December 2026)
+- Earlier research: NEDO ran a multi-purpose solar demonstration (fiscal 2013–2016) that included balcony-mounted system R&D; it was technology development, not a rule change
+- What Official Bodies Have Said
+- Balcony, Payback and Alternatives
+- Japan has no dedicated plug-in or balcony solar law as of 2026-12-20 — no wattage cap, no registration process, no simplified category for 800 W-class devices.
+- Earlier research: NEDO\'s multi-purpose solar demonstration (fiscal 2013–2016) included balcony-mounted system R&D.
+- A Tokyo Metropolitan Government survey (June 2026) says simply plugging in is not permitted; in the Diet, Environment Ministry officials said only that solar under 10 kW needs no government notification, which is not the same as permission to plug in.
+- **As of 2026-12-20, Japan has no plug-in or balcony solar legislation — no simplified category, wattage cap or registration route for 800 W-class devices — and the general grid rules apply instead.** According to Selectra Japan (updated 9 December 2026), summarizing analysis by the Renewable Energy 
+- This page is a status report, not a rules guide, and it is not legal advice. Selectra Japan advises against buying overseas plug-in kits and plugging them into Japanese household outlets; ask your distribution utility before connecting any generation device. This is not legal or electrical advice.
+- **Applications apply even without export.** A Kansai Transmission and Distribution notice to electrical contractors shows that its online application for home generators, used from April 2026, includes a "no reverse power flow" option.
+- Japan has no plug-in solar law, and a Tokyo government survey says plugging a kit straight into a household outlet is not permitted.
+- You can buy panels, but wiring them into your home needs your utility and a licensed electrician. A portable power station that never touches home wiring is the simpler route.
+- What Official Bodies Have Said
+- **A basic survey published by the Tokyo Metropolitan Government in June 2026 states that Japan requires dedicated wiring and that simply plugging plug-in solar into an outlet is not permitted.** It names three barriers: no plug-in product meeting fire-prevention standards is on sale, structural stre
+- **In the House of Councillors Environment Committee on 16 July and 5 November 2026, Environment Ministry officials answered that the Electricity Business Act requires solar equipment of any output to pose no fire or electric-shock risk, and that plug-in solar, generally under 10 kW, needs no notific
+- **The campaign group Watashi no Mirai reports a different tone from METI: at a meeting on 21 July 2026, it wrote, ministry officials said the Electricity Business Act does not prohibit or hinder outlet connection, provided operators ensure safety.** This is the group\'s own record, not a published m
+- **Earlier research exists: a demonstration project of NEDO (New Energy and Industrial Technology Development Organization) on multi-purpose uses of solar power, which ran from fiscal 2013 to 2016, included R&D on balcony solar.** It was technology development, not a rule for consumer plug-in systems
+- As of 2026-12-20 no ministry draft, consultation or timeline for plug-in solar rules has been found. Official statements differ in scope, so ask your distribution utility and a licensed electrician. This is not legal or electrical advice.
+- Balcony, Payback and Alternatives
+- **In a condominium the balcony is generally common property, so the management rules or your lease decide whether panels may go there.** The Tokyo survey also notes that under Tokyo Fire Department guidance no panel may sit within 50 cm on a balcony designated as an emergency entry point, that panel
+- **Payback in the Tokyo estimate is long: for one 230 W panel with a microinverter, costing ¥217,340, it calculated ¥4,202–7,458 of annual benefit and 29.2–51.8 years to recover the cost (with a battery: ¥537,340 and 54.4–103 years).** These are 2026 model figures for south, east and west orientation
+- **The simpler route today is off-grid: charge a portable power station from a panel and run appliances from the station\'s own outlets, with no connection to home wiring.** Selectra Japan says this needs no application or electrician. Balcony rules, escape routes and fire safety still apply.
+- No government proposal has been found. The Renewable Energy Institute published a roadmap report on introducing plug-in solar in June 2026, and METI separated residential/rooftop from utility-scale FIT/FIP support in March 2026 — but neither is dedicated balcony-solar legislation, and no timeline ha
+- NEDO (New Energy and Industrial Technology Development Organization) ran a demonstration project on multi-purpose uses of solar power from fiscal 2013 to 2016 that included R&D on balcony-mounted systems. It was research, not regulation.
+- Do I need to notify the government to install plug-in solar in Japan?
+- Environment Ministry officials told the Diet in 2026 that solar under 10 kW needs no notification to the government. That does not permit plugging into an outlet: safety duties under the Electricity Business Act remain, and the Tokyo survey says connecting to indoor wiring needs prior consultation w
+- Can I put solar panels on a condo or rental balcony in Japan?
+- Ask first. A condominium balcony is generally common property, so management rules or the lease apply. Keep escape equipment clear, check fire-department rules for emergency entry points, and secure panels against falling.
+- Does plug-in solar pay off in Japan?
+- Slowly, in the Tokyo Metropolitan Government\'s 2026 model: one 230 W panel costing ¥217,340 returned ¥4,202–7,458 a year, or 29.2–51.8 years to break even. Your price, orientation and self-consumption will change the result.
+- Summary of REI\'s analysis of Japanese grid-connection and installer rules, updated 9 December 2026 (Japanese)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Tokyo Metropolitan Government basic survey on plug-in solar (June 2026, Japanese)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Diet record: Environment Committee, 16 July 2026 (Japanese)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Diet record: Environment Committee, 5 November 2026 (Japanese)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Campaign group\'s own record of its 21 July 2026 ministry meeting (Japanese)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Kansai grid application notice, April 2026 (Japanese)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO multi-purpose solar demonstration, fiscal 2013–2016 (Japanese)
+- **Japan hat kein eigenes Steckersolar-Gesetz (Stand 20.12.2026), und laut einer Erhebung der Stadtregierung Tokio darf man ein Modul nicht einfach in die Haushaltssteckdose stecken.** Fragen Sie zuerst Netzbetreiber und Elektrofachkraft. Keine Rechts- oder Elektroberatung.
+- Es gibt kein eigenes Gesetz, das steckerfertige Solaranlagen bzw. Balkonkraftwerke in Japan erlaubt oder verbietet, aber die allgemeinen Netzregeln greifen: Laut der Analyse des REI, die Selectra Japan zusammenfasst, gilt der Anschluss eines Erzeugungsgeräts an eine Haushaltssteckdose als Netzanschl
+- Nach den allgemeinen Regeln gilt der Anschluss an eine Haushaltssteckdose als Netzanschluss; Rückspeisung ohne Zustimmung des Versorgers ist nicht erlaubt und eine Elektrofachkraft ist erforderlich (REI-Analyse laut Selectra Japan, Dezember 2026)
+- Frühere Forschung: NEDO förderte ein Demonstrationsprojekt zur vielseitigen Solarnutzung (Geschäftsjahre 2013–2016) mit Forschung zu Balkonanlagen – Technikentwicklung, keine Regeländerung
+- Was offizielle Stellen gesagt haben
+- Balkon, Amortisation und Alternativen
+- Japan hat zum 20.12.2026 kein eigenes Gesetz für steckerfertige Solaranlagen oder Balkonkraftwerke — keine Leistungsobergrenze, kein Registrierungsverfahren, keine vereinfachte Kategorie für Geräte der 800-W-Klasse.
+- Frühere Forschung: Das NEDO-Demonstrationsprojekt zur vielseitigen Solarnutzung (Geschäftsjahre 2013–2016) umfasste auch Balkonanlagen.
+- Eine Erhebung der Stadtregierung Tokio (Juni 2026) sagt, bloßes Einstecken sei nicht erlaubt; im Parlament erklärte das Umweltministerium lediglich, dass Solaranlagen unter 10 kW nicht angezeigt werden müssen – das ist keine Erlaubnis zum Einstecken.
+- **Zum 20.12.2026 hat Japan keine Gesetzgebung für steckerfertige Solaranlagen oder Balkonkraftwerke — keine vereinfachte Kategorie, keine Leistungsobergrenze und keinen Registrierungsweg für Geräte der 800-W-Klasse —, stattdessen gelten die allgemeinen Netzregeln.** Laut Selectra Japan (aktualisiert
+- Diese Seite ist ein Statusbericht und kein Regel-Leitfaden, und sie ist keine Rechtsberatung. Selectra Japan rät davon ab, im Ausland gekaufte Steckersets zu erwerben und an japanischen Haushaltssteckdosen zu betreiben; fragen Sie Ihren Verteilnetzbetreiber, bevor Sie ein Erzeugungsgerät anschließen
+- **Ein Antrag fällt auch ohne Einspeisung an.** Ein Hinweis von Kansai Transmission and Distribution an Elektrobetriebe zeigt, dass der seit April 2026 genutzte Online-Antrag für Hausstromerzeuger eine Option „ohne Rückspeisung“ enthält.
+- Japan hat kein Steckersolar-Gesetz, und laut einer Erhebung der Stadtregierung Tokio ist das direkte Einstecken eines Sets in die Haushaltssteckdose nicht erlaubt.
+- Module können Sie kaufen, doch der Anschluss ans Hausnetz braucht Netzbetreiber und Elektrofachkraft. Einfacher ist eine tragbare Powerstation, die das Hausnetz nie berührt.
+- Was offizielle Stellen gesagt haben
+- **Eine im Juni 2026 veröffentlichte Grundlagenerhebung der Stadtregierung Tokio hält fest, dass Japan eine eigene Zuleitung verlangt und das bloße Einstecken von Steckersolar in eine Steckdose nicht erlaubt ist.** Sie nennt drei Hürden: Kein Produkt, das die Brandschutzanforderungen erfüllt, ist im 
+- **Im Umweltausschuss des Oberhauses antworteten Beamte des Umweltministeriums am 16. Juli und 5. November 2026, das Elektrizitätswirtschaftsgesetz verlange von Solaranlagen jeder Leistung, keine Brand- oder Stromschlaggefahr zu verursachen, und Steckersolar mit in der Regel unter 10 kW brauche bei d
+- **Die Initiative Watashi no Mirai berichtet einen anderen Ton aus dem Wirtschaftsministerium METI: Bei einem Treffen am 21. Juli 2026 hätten Beamte gesagt, das Gesetz verbiete oder behindere den Steckdosenanschluss nicht, sofern Anbieter die Sicherheit gewährleisten.** Das ist die eigene Mitschrift 
+- **Es gibt frühere Forschung: Ein Demonstrationsprojekt der NEDO (New Energy and Industrial Technology Development Organization) zur vielseitigen Solarnutzung, Geschäftsjahre 2013 bis 2016, umfasste auch Forschung zu Balkonanlagen.** Es war Technikentwicklung, keine Regel für steckerfertige Geräte.
+- Stand 20.12.2026 ist kein Ministeriumsentwurf, keine Konsultation und kein Zeitplan für Steckersolar-Regeln bekannt. Die offiziellen Aussagen reichen unterschiedlich weit; fragen Sie Netzbetreiber und Elektrofachkraft. Dies ist keine Rechts- oder Elektroberatung.
+- Balkon, Amortisation und Alternativen
+- **In Eigentumswohnanlagen ist der Balkon in der Regel Gemeinschaftseigentum, deshalb entscheiden Hausordnung bzw. Verwaltungsregeln oder Mietvertrag, ob Module dort erlaubt sind.** Die Tokioter Erhebung nennt außerdem: Nach Vorgaben der Tokioter Feuerwehr dürfen auf Balkonen, die als Notzugang ausge
+- **Die Amortisation ist in der Tokioter Schätzung lang: Für ein 230-W-Modul mit Mikrowechselrichter zu 217.340 Yen ergaben sich 4.202–7.458 Yen Nutzen pro Jahr und 29,2–51,8 Jahre Amortisationszeit (mit Speicher: 537.340 Yen und 54,4–103 Jahre).** Das sind Modellwerte von 2026 für Süd, Ost und West b
+- **Der einfachere Weg ist heute netzunabhängig: Laden Sie eine tragbare Powerstation per Modul und betreiben Sie Geräte an deren eigenen Steckdosen, ohne Verbindung zum Hausnetz.** Laut Selectra Japan sind dafür weder Antrag noch Elektriker nötig. Balkonregeln, Fluchtwege und Brandschutz gelten weite
+- Es wurde kein Regierungsvorschlag gefunden. Das Renewable Energy Institute veröffentlichte im Juni 2026 einen Fahrplan-Bericht zur Einführung von Steckersolar, und METI trennte im März 2026 die FIT/FIP-Förderung für Wohn-/Dachanlagen von der im Versorgungsmaßstab — beides ist jedoch keine eigene Ges
+- Die NEDO führte in den Geschäftsjahren 2013 bis 2016 ein Demonstrationsprojekt zur vielseitigen Solarnutzung durch, das Forschung zu Balkonanlagen einschloss. Das war Forschung, keine Regulierung.
+- Muss ich Steckersolar in Japan beim Staat anzeigen?
+- Beamte des Umweltministeriums erklärten 2026 im Parlament, Solaranlagen unter 10 kW bräuchten keine Anzeige. Das erlaubt nicht das Einstecken: Die Sicherheitspflichten des Elektrizitätswirtschaftsgesetzes gelten, und laut Tokioter Erhebung ist vor dem Anschluss ans Hausnetz eine Abstimmung mit dem V
+- Darf ich Module am Balkon einer japanischen Miet- oder Eigentumswohnung anbringen?
+- Fragen Sie vorher. Der Balkon ist in Eigentumsanlagen meist Gemeinschaftseigentum; es gelten Verwaltungsregeln oder Mietvertrag. Halten Sie Fluchtgeräte frei, beachten Sie Feuerwehrvorgaben zu Notzugängen und sichern Sie Module gegen Absturz.
+- Lohnt sich Steckersolar in Japan?
+- Im Modell der Stadtregierung Tokio von 2026 nur langsam: Ein 230-W-Modul für 217.340 Yen brachte 4.202–7.458 Yen pro Jahr, also 29,2–51,8 Jahre bis zur Amortisation. Preis, Ausrichtung und Eigenverbrauch ändern das Ergebnis.
+- Zusammenfassung der REI-Analyse zu japanischen Netzanschluss- und Installationsregeln, aktualisiert am 9. Dezember 2026 (japanisch)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Grundlagenerhebung der Stadtregierung Tokio zu Steckersolar (Juni 2026, Japanisch)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Parlamentsprotokoll: Umweltausschuss, 16. Juli 2026 (Japanisch)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Parlamentsprotokoll: Umweltausschuss, 5. November 2026 (Japanisch)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Eigene Mitschrift der Initiative zum Ministeriumsgespräch vom 21. Juli 2026 (Japanisch)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Hinweis zum Netzantrag in Kansai, April 2026 (Japanisch)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO-Demonstrationsprojekt, Geschäftsjahre 2013–2016 (Japanisch)
+- **Japón no tiene una ley específica sobre solar enchufable (a 20/12/2026), y un estudio del Gobierno de Tokio indica que no se puede enchufar un panel sin más a una toma doméstica.** Consulte antes a su distribuidora y a un electricista. No es asesoramiento legal ni eléctrico.
+- No existe una ley específica que permita o prohíba la energía solar enchufable/de balcón en Japón, pero se aplican las reglas generales de red: según el análisis del REI resumido por Selectra Japan, conectar un dispositivo generador a un enchufe doméstico cuenta como conexión a la red, el flujo inve
+- Según las reglas generales, alimentar un enchufe doméstico cuenta como conexión a la red; el flujo inverso sin permiso de la distribuidora no está permitido y se exige un electricista habilitado (análisis del REI, según Selectra Japan, diciembre de 2026)
+- Investigación previa: NEDO realizó una demostración solar multiuso (ejercicios 2013–2016) con I+D sobre sistemas de balcón; fue desarrollo técnico, no un cambio normativo
+- Qué han dicho los organismos oficiales
+- Balcón, amortización y alternativas
+- Japón no tiene una ley específica sobre energía solar enchufable o de balcón al 20/12/2026 — sin límite de potencia, sin proceso de registro, sin categoría simplificada para dispositivos de clase 800 W.
+- Investigación previa: la demostración solar multiuso de NEDO (ejercicios 2013–2016) incluyó sistemas de balcón.
+- Un estudio del Gobierno de Tokio (junio de 2026) dice que no se permite simplemente enchufar; en el Parlamento, el Ministerio de Medio Ambiente solo dijo que la solar de menos de 10 kW no requiere notificación, lo que no equivale a permiso para enchufar.
+- **Al 20/12/2026, Japón no tiene legislación sobre energía solar enchufable o de balcón — ninguna categoría simplificada, límite de potencia ni vía de registro para dispositivos de clase 800 W — y se aplican en su lugar las reglas generales de red.** Según Selectra Japan (actualizado el 9 de diciembr
+- Esta página es un informe de estado, no una guía de reglas, y no es asesoramiento jurídico. Selectra Japan desaconseja comprar kits enchufables en el extranjero y conectarlos a enchufes domésticos japoneses; consulta a tu distribuidora antes de conectar cualquier dispositivo generador. Esto no es as
+- **La solicitud existe aunque no haya vertido.** Un aviso de Kansai Transmission and Distribution a instaladores muestra que su solicitud en línea para generadores domésticos, usada desde abril de 2026, incluye la opción «sin flujo inverso».
+- Japón no tiene ley de solar enchufable, y un estudio del Gobierno de Tokio indica que no se permite enchufar un kit directamente a una toma doméstica.
+- Puede comprar paneles, pero conectarlos a la casa requiere a la distribuidora y a un electricista autorizado. Una estación de energía portátil que no toca la instalación es la vía más sencilla.
+- Qué han dicho los organismos oficiales
+- **Un estudio básico publicado por el Gobierno Metropolitano de Tokio en junio de 2026 afirma que Japón exige cableado dedicado y que no se permite simplemente enchufar la solar enchufable a una toma.** Señala tres obstáculos: no se venden productos enchufables que cumplan las normas contra incendios
+- **En la Comisión de Medio Ambiente de la Cámara de Consejeros, el 16 de julio y el 5 de noviembre de 2026, responsables del Ministerio de Medio Ambiente respondieron que la ley exige que los equipos solares de cualquier potencia no presenten riesgo de incendio ni de descarga, y que la solar enchufab
+- **El grupo de campaña Watashi no Mirai recoge un tono distinto del METI: en una reunión del 21 de julio de 2026, escribió, los funcionarios dijeron que la ley no prohíbe ni impide conectar a la toma si los operadores garantizan la seguridad.** Es el acta del propio grupo, no una postura publicada de
+- **Hay investigación previa: un proyecto de demostración de NEDO (New Energy and Industrial Technology Development Organization) sobre usos múltiples de la solar, entre los ejercicios 2013 y 2016, incluyó I+D sobre solar de balcón.** Fue desarrollo técnico, no una norma para equipos enchufables.
+- A 20/12/2026 no se ha encontrado borrador ministerial, consulta ni calendario para la solar enchufable. Las declaraciones oficiales tienen distinto alcance; consulte a su distribuidora y a un electricista autorizado. Esto no es asesoramiento legal ni eléctrico.
+- Balcón, amortización y alternativas
+- **En un condominio el balcón suele ser elemento común, así que las normas de administración o el contrato de alquiler deciden si se pueden poner paneles.** El estudio de Tokio también señala que, según las pautas del Departamento de Bomberos, no puede haber paneles a menos de 50 cm en balcones desig
+- **La amortización en la estimación de Tokio es larga: para un panel de 230 W con microinversor de 217.340 yenes calculó un beneficio anual de 4.202–7.458 yenes y 29,2–51,8 años de recuperación (con batería: 537.340 yenes y 54,4–103 años).** Son cifras de un modelo de 2026 para orientaciones sur, est
+- **La vía más sencilla hoy es sin red: cargue una estación de energía portátil con un panel y alimente aparatos desde sus propias tomas, sin conexión a la instalación de casa.** Según Selectra Japan no requiere solicitud ni electricista. Las normas del balcón, las vías de escape y la seguridad contra
+- No se ha encontrado ninguna propuesta del Gobierno. El Renewable Energy Institute publicó en junio de 2026 un informe de hoja de ruta sobre la introducción de la solar enchufable, y el METI separó en marzo de 2026 el apoyo FIT/FIP a la solar residencial/de tejados del de escala de servicios públicos
+- NEDO realizó entre los ejercicios 2013 y 2016 un proyecto de demostración de usos múltiples de la solar que incluyó I+D sobre sistemas de balcón. Fue investigación, no regulación.
+- ¿Hay que notificar al Estado la solar enchufable en Japón?
+- Responsables del Ministerio de Medio Ambiente dijeron en el Parlamento en 2026 que la solar de menos de 10 kW no requiere notificación. Eso no permite enchufarla: siguen las obligaciones de seguridad de la ley y, según el estudio de Tokio, conectar a la instalación interior exige consulta previa con
+- ¿Puedo poner paneles en el balcón de un piso o alquiler en Japón?
+- Pregunte antes. En un condominio el balcón suele ser elemento común y rigen las normas de administración o el contrato. Deje libres los equipos de evacuación, revise las pautas de bomberos para accesos de emergencia y asegure los paneles contra caídas.
+- ¿Compensa la solar enchufable en Japón?
+- Lentamente según el modelo del Gobierno de Tokio de 2026: un panel de 230 W de 217.340 yenes rendía 4.202–7.458 yenes al año, o 29,2–51,8 años hasta amortizarse. Su precio, orientación y autoconsumo cambian el resultado.
+- Resumen del análisis del REI sobre las reglas japonesas de conexión a la red e instalación, actualizado el 9 de diciembre de 2026 (en japonés)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Estudio básico del Gobierno de Tokio sobre solar enchufable (junio de 2026, en japonés)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Acta parlamentaria: Comisión de Medio Ambiente, 16 de julio de 2026 (japonés)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Acta parlamentaria: Comisión de Medio Ambiente, 5 de noviembre de 2026 (japonés)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Acta propia del grupo sobre su reunión ministerial del 21 de julio de 2026 (japonés)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Aviso sobre la solicitud de conexión en Kansai, abril de 2026 (japonés)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- Demostración solar multiuso de NEDO, ejercicios 2013–2016 (japonés)
+- **Le Japon n\'a pas de loi dédiée au solaire enfichable (au 20/12/2026), et une étude du gouvernement de Tokyo indique qu\'on ne peut pas simplement brancher un panneau sur une prise domestique.** Consultez d\'abord votre distributeur et un électricien. Ceci n\'est pas un conseil juridique ni électr
+- Il n\'existe aucune loi dédiée qui autorise ou interdise le solaire enfichable/de balcon au Japon, mais les règles générales du réseau s\'appliquent : selon l\'analyse du REI résumée par Selectra Japan, brancher un appareil producteur sur une prise domestique vaut raccordement au réseau, le flux inv
+- Selon les règles générales, alimenter une prise domestique vaut raccordement au réseau ; le flux inverse sans l\'accord du gestionnaire n\'est pas autorisé et un électricien habilité est exigé (analyse du REI, d\'après Selectra Japan, décembre 2026)
+- Recherches antérieures : la NEDO a mené une démonstration de solaire multi-usage (exercices 2013–2016) incluant des travaux sur les systèmes de balcon ; il s\'agissait de R&D, pas d\'une réforme
+- Ce qu\'ont dit les instances officielles
+- Balcon, rentabilité et solutions
+- Le Japon n\'a pas de loi dédiée au solaire enfichable ou de balcon au 20/12/2026 — ni plafond de puissance, ni procédure d\'enregistrement, ni catégorie simplifiée pour les appareils de classe 800 W.
+- Recherches antérieures : la démonstration de solaire multi-usage de la NEDO (exercices 2013–2016) incluait des systèmes de balcon.
+- Une étude du gouvernement de Tokyo (juin 2026) indique que le simple branchement n\'est pas autorisé ; à la Diète, le ministère de l\'Environnement a seulement dit que le solaire de moins de 10 kW ne nécessite pas de déclaration, ce qui ne vaut pas autorisation de brancher.
+- **Au 20/12/2026, le Japon n\'a pas de législation sur le solaire enfichable ou de balcon — ni catégorie simplifiée, ni plafond de puissance, ni voie d\'enregistrement pour les appareils de classe 800 W — et ce sont les règles générales du réseau qui s\'appliquent.** Selon Selectra Japan (mis à jour 
+- Cette page est un rapport de situation, non un guide de règles, et ne constitue pas un conseil juridique. Selectra Japan déconseille d\'acheter des kits enfichables à l\'étranger et de les brancher sur des prises domestiques japonaises ; interrogez votre gestionnaire de distribution avant de raccord
+- **Une demande s\'applique même sans injection.** Un avis de Kansai Transmission and Distribution aux électriciens montre que sa demande en ligne pour les générateurs domestiques, utilisée depuis avril 2026, propose une option « sans injection inverse ».
+- Le Japon n\'a pas de loi sur le solaire enfichable, et une étude du gouvernement de Tokyo indique que brancher un kit directement sur une prise domestique n\'est pas autorisé.
+- Vous pouvez acheter des panneaux, mais les raccorder au logement exige le distributeur et un électricien qualifié. Une station d\'énergie portable sans lien avec l\'installation est plus simple.
+- Ce qu\'ont dit les instances officielles
+- **Une étude de base publiée par le gouvernement métropolitain de Tokyo en juin 2026 indique que le Japon exige un câblage dédié et que le simple branchement du solaire enfichable sur une prise n\'est pas autorisé.** Elle cite trois obstacles : aucun produit enfichable conforme aux normes incendie n\
+- **À la commission de l\'Environnement de la Chambre des conseillers, les 16 juillet et 5 novembre 2026, des responsables du ministère de l\'Environnement ont répondu que la loi exige que tout équipement solaire, quelle que soit sa puissance, ne présente aucun risque d\'incendie ou d\'électrocution, 
+- **Le collectif Watashi no Mirai rapporte un autre ton du METI : lors d\'une réunion du 21 juillet 2026, écrit-il, des fonctionnaires ont dit que la loi n\'interdit ni n\'entrave le branchement sur prise, si les opérateurs garantissent la sécurité.** Il s\'agit du compte rendu du collectif, pas d\'un
+- **Des recherches antérieures existent : un projet de démonstration de la NEDO (New Energy and Industrial Technology Development Organization) sur les usages multiples du solaire, mené des exercices 2013 à 2016, comprenait des travaux sur le solaire de balcon.** C\'était du développement technique, p
+- Au 20/12/2026, aucun projet ministériel, consultation ou calendrier pour le solaire enfichable n\'a été trouvé. Les déclarations officielles n\'ont pas la même portée ; consultez votre distributeur et un électricien qualifié. Ceci n\'est pas un conseil juridique ni électrique.
+- Balcon, rentabilité et solutions
+- **En copropriété, le balcon est en général une partie commune ; le règlement ou le bail décide donc si des panneaux peuvent y être posés.** L\'étude de Tokyo note aussi que, selon les consignes des pompiers de Tokyo, aucun panneau ne doit se trouver à moins de 50 cm sur un balcon désigné comme accès
+- **Le retour sur investissement de l\'estimation de Tokyo est long : pour un panneau de 230 W avec micro-onduleur à 217 340 yens, elle calcule 4 202 à 7 458 yens de gain annuel et 29,2 à 51,8 ans d\'amortissement (avec batterie : 537 340 yens et 54,4 à 103 ans).** Ce sont des valeurs modélisées en 20
+- **La voie la plus simple aujourd\'hui est hors réseau : rechargez une station d\'énergie portable avec un panneau et alimentez vos appareils sur ses propres prises, sans lien avec l\'installation du logement.** Selon Selectra Japan, ni demande ni électricien ne sont requis. Les règles de balcon, les
+- Aucune proposition gouvernementale n\'a été trouvée. Le Renewable Energy Institute a publié en juin 2026 un rapport de feuille de route sur l\'introduction du solaire enfichable, et le METI a séparé en mars 2026 le soutien FIT/FIP au solaire résidentiel/en toiture de celui à l\'échelle industrielle 
+- La NEDO a mené, des exercices 2013 à 2016, un projet de démonstration des usages multiples du solaire incluant des travaux sur les systèmes de balcon. C\'était de la recherche, pas une réglementation.
+- Faut-il déclarer à l\'État un kit solaire enfichable au Japon ?
+- Des responsables du ministère de l\'Environnement ont dit à la Diète en 2026 que le solaire de moins de 10 kW ne nécessite pas de déclaration. Cela n\'autorise pas le branchement : les obligations de sécurité de la loi demeurent et, selon l\'étude de Tokyo, le raccordement intérieur exige une concer
+- Puis-je poser des panneaux sur le balcon d\'un appartement ou d\'une location au Japon ?
+- Demandez d\'abord. En copropriété, le balcon est généralement une partie commune ; le règlement ou le bail s\'applique. Laissez libres les équipements d\'évacuation, vérifiez les consignes des pompiers et fixez les panneaux contre les chutes.
+- Le solaire enfichable est-il rentable au Japon ?
+- Lentement selon le modèle 2026 du gouvernement de Tokyo : un panneau de 230 W à 217 340 yens rapportait 4 202 à 7 458 yens par an, soit 29,2 à 51,8 ans pour s\'amortir. Votre prix, l\'orientation et l\'autoconsommation changent le résultat.
+- Résumé de l\'analyse du REI sur les règles japonaises de raccordement et d\'installation, mis à jour le 9 décembre 2026 (en japonais)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Étude de base du gouvernement de Tokyo sur le solaire enfichable (juin 2026, en japonais)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Compte rendu parlementaire : commission de l\'Environnement, 16 juillet 2026 (japonais)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Compte rendu parlementaire : commission de l\'Environnement, 5 novembre 2026 (japonais)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Compte rendu du collectif sur sa réunion ministérielle du 21 juillet 2026 (japonais)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Avis sur la demande de raccordement au Kansai, avril 2026 (japonais)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- Démonstration solaire multi-usage de la NEDO, exercices 2013–2016 (japonais)
+- **لا يوجد في اليابان قانون خاص بالطاقة الشمسية القابلة للتوصيل بالمقبس (حتى 20/12/2026)، وتذكر دراسة لحكومة طوكيو أنه لا يجوز مجرد توصيل لوح بمقبس منزلي.** استشر شركة التوزيع وكهربائياً مرخصاً أولاً. ليست هذه مشورة قانونية أو كهربائية.
+- لا يوجد قانون خاص يسمح بالطاقة الشمسية القابلة للتوصيل/الشرفات في اليابان أو يحظرها، لكن قواعد الشبكة العامة تنطبق: وفق تحليل REI الذي لخّصته Selectra Japan، يُعدّ توصيل جهاز توليد بمقبس منزلي ربطًا بالشبكة، ولا يُسمح بالتدفق العكسي دون إذن شركة التوزيع، ويُشترط كهربائي مرخّص. وفي يونيو 2026 نشر REI
+- بموجب القواعد العامة يُعدّ التغذية عبر مقبس منزلي ربطًا بالشبكة؛ ولا يُسمح بالتدفق العكسي دون إذن شركة التوزيع ويُشترط كهربائي مرخّص (تحليل REI، بحسب Selectra Japan، ديسمبر 2026)
+- أبحاث سابقة: نفّذت NEDO مشروعاً تجريبياً لتعدد استخدامات الطاقة الشمسية (السنوات المالية 2013–2016) شمل أبحاثاً على أنظمة الشرفات؛ كان تطويراً تقنياً لا تغييراً في القواعد
+- ليس في اليابان حتى 20/12/2026 قانون خاص بالطاقة الشمسية القابلة للتوصيل أو الشرفات — لا حد أقصى للقدرة ولا إجراء تسجيل ولا فئة مبسّطة للأجهزة من فئة 800 واط.
+- أبحاث سابقة: شمل مشروع NEDO التجريبي (السنوات المالية 2013–2016) أنظمة الشرفات.
+- تذكر دراسة لحكومة طوكيو (يونيو 2026) أن مجرد التوصيل بالمقبس غير مسموح؛ وفي البرلمان قال مسؤولو وزارة البيئة فقط إن الأنظمة دون 10 kW لا تتطلب إخطار الحكومة، وهذا ليس إذناً بالتوصيل.
+- **حتى 20/12/2026 ليس لدى اليابان تشريع للطاقة الشمسية القابلة للتوصيل أو الشرفات — لا فئة مبسّطة ولا حد أقصى للقدرة ولا مسار تسجيل للأجهزة من فئة 800 واط — وتنطبق بدلًا من ذلك قواعد الشبكة العامة.** وبحسب Selectra Japan (محدّثة في 9 ديسمبر 2026)، التي تلخّص تحليل معهد الطاقة المتجددة (REI)، يُعدّ ضخ
+- هذه الصفحة تقرير حالة وليست دليل قواعد، وهي ليست استشارة قانونية. تنصح Selectra Japan بعدم شراء مجموعات قابلة للتوصيل من الخارج وتوصيلها بالمقابس المنزلية اليابانية؛ فاسأل شركة التوزيع قبل توصيل أي جهاز توليد. ليست هذه مشورة قانونية أو كهربائية.
+- **يُطلب التقديم حتى دون تصدير للشبكة.** يبيّن إشعار من Kansai Transmission and Distribution إلى مقاولي الكهرباء أن طلبها الإلكتروني لمولدات المنازل، المستخدم منذ أبريل 2026، يتضمن خيار «دون تدفق عكسي».
+- لا يوجد في اليابان قانون للطاقة الشمسية القابلة للتوصيل، وتذكر دراسة لحكومة طوكيو أن توصيل طقم مباشرة بمقبس منزلي غير مسموح.
+- يمكنك شراء الألواح، لكن ربطها بتمديدات المنزل يتطلب شركة التوزيع وكهربائياً مرخصاً. محطة طاقة محمولة لا تلمس تمديدات المنزل هي الطريق الأبسط.
+- **تنص دراسة أساسية نشرتها حكومة طوكيو الحضرية في يونيو 2026 على أن اليابان تشترط تمديدات مخصصة وأن مجرد توصيل الطاقة الشمسية بمقبس غير مسموح.** وتذكر ثلاث عقبات: لا يُباع منتج قابل للتوصيل يستوفي معايير منع الحريق، ومتانة التثبيت موضع شك، وربطه بالتمديدات الداخلية دون تشاور مسبق مع شركة الكهرباء يخا
+- **في لجنة البيئة بمجلس المستشارين يومي 16 يوليو و5 نوفمبر 2026، أجاب مسؤولو وزارة البيئة بأن القانون يشترط ألا تسبب أي معدات شمسية، أياً كانت قدرتها، خطر حريق أو صعق، وأن الأنظمة القابلة للتوصيل، وهي عادة دون 10 kW، لا تتطلب إخطار الحكومة عند التركيب.** وأضاف وزير البيئة في 5 نوفمبر أن الكهرباء تتدف
+- **تنقل جماعة الحملة Watashi no Mirai نبرة مختلفة من METI: ففي اجتماع يوم 21 يوليو 2026، كتبت أن المسؤولين قالوا إن القانون لا يمنع ولا يعرقل التوصيل بالمقبس ما دام المشغلون يضمنون السلامة.** هذا محضر الجماعة نفسها، لا موقف منشور للوزارة، ويتعارض مع دراسة طوكيو. لا تعتمد عليه دون تأكيد مكتوب من الوزا
+- **توجد أبحاث سابقة: مشروع تجريبي لـ NEDO (New Energy and Industrial Technology Development Organization) حول الاستخدامات المتعددة للطاقة الشمسية، من السنة المالية 2013 إلى 2016، شمل أبحاثاً على طاقة الشرفات.** كان تطويراً تقنياً لا قاعدة للأنظمة الاستهلاكية.
+- حتى 20/12/2026 لم يُعثر على مسودة وزارية أو مشاورة أو جدول زمني لقواعد الطاقة الشمسية القابلة للتوصيل. تختلف البيانات الرسمية في نطاقها، فاسأل شركة التوزيع وكهربائياً مرخصاً. ليست هذه مشورة قانونية أو كهربائية.
+- **في المجمعات السكنية المملوكة تكون الشرفة عادة ملكية مشتركة، لذا تحدد لوائح الإدارة أو عقد الإيجار إمكانية وضع الألواح.** وتشير دراسة طوكيو أيضاً إلى أن إرشادات إطفاء طوكيو تمنع وضع ألواح ضمن 50 cm في الشرفات المخصصة لدخول الطوارئ، وأن الألواح قد تعيق معدات الإخلاء، وأن اللوح المختبر مع حامله يزن ن
+- **فترة استرداد التكلفة طويلة في تقدير طوكيو: للوح واحد بقدرة 230 W مع عاكس صغير بتكلفة 217,340 يناً، قدّرت عائداً سنوياً 4,202–7,458 يناً و29.2–51.8 سنة للاسترداد (مع بطارية: 537,340 يناً و54.4–103 سنوات).** هذه أرقام نموذجية من 2026 لاتجاهات الجنوب والشرق والغرب بميل 60–90°، وليست عرض سعر.
+- **الطريق الأبسط اليوم هو خارج الشبكة: اشحن محطة طاقة محمولة من لوح وشغّل الأجهزة من مقابسها دون أي اتصال بتمديدات المنزل.** تقول Selectra Japan إن ذلك لا يتطلب طلباً ولا كهربائياً. تظل قواعد الشرفة ومسارات الهروب والسلامة من الحريق سارية.
+- لم يُعثر على مقترح حكومي. نشر معهد الطاقة المتجددة في يونيو 2026 تقرير خارطة طريق حول إدخال الطاقة الشمسية القابلة للتوصيل، وفصلت METI في مارس 2026 دعم FIT/FIP للأسطح/السكني عن دعم نطاق المرافق — لكن أيًّا منهما ليس تشريعًا خاصًا بالشرفات، ولم يُعلن جدول زمني. وفي 5 نوفمبر 2026 أشار وزير البيئة في ا
+- نفّذت NEDO من السنة المالية 2013 إلى 2016 مشروعاً تجريبياً لتعدد استخدامات الطاقة الشمسية شمل أبحاثاً على أنظمة الشرفات. كان بحثاً لا تنظيماً.
+- هل يلزم إخطار الحكومة بتركيب طاقة شمسية قابلة للتوصيل في اليابان؟
+- قال مسؤولو وزارة البيئة أمام البرلمان في 2026 إن الأنظمة دون 10 kW لا تتطلب إخطاراً. لكن ذلك لا يسمح بالتوصيل بالمقبس: تبقى التزامات السلامة في القانون، وتقول دراسة طوكيو إن الربط بالتمديدات الداخلية يتطلب تشاوراً مسبقاً مع شركة الكهرباء.
+- هل يمكنني وضع ألواح على شرفة شقة أو سكن مستأجر في اليابان؟
+- اسأل أولاً. الشرفة في المجمعات المملوكة ملكية مشتركة غالباً، فتسري لوائح الإدارة أو عقد الإيجار. أبقِ معدات الإخلاء خالية، وراجع إرشادات الإطفاء، وثبّت الألواح ضد السقوط.
+- هل الطاقة الشمسية القابلة للتوصيل مجدية في اليابان؟
+- ببطء وفق نموذج حكومة طوكيو لعام 2026: لوح 230 W بتكلفة 217,340 يناً يعيد 4,202–7,458 يناً سنوياً، أي 29.2–51.8 سنة للتعادل. يغيّر السعر والاتجاه والاستهلاك الذاتي النتيجة.
+- ملخص تحليل REI لقواعد الربط بالشبكة والتركيب في اليابان، محدّث في 9 ديسمبر 2026 (باليابانية)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- دراسة أساسية لحكومة طوكيو حول الطاقة الشمسية القابلة للتوصيل (يونيو 2026، باليابانية)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- محضر البرلمان: لجنة البيئة، 16 يوليو 2026 (باليابانية)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- محضر البرلمان: لجنة البيئة، 5 نوفمبر 2026 (باليابانية)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- محضر الجماعة نفسها لاجتماعها الوزاري يوم 21 يوليو 2026 (باليابانية)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- إشعار طلب الربط في كانساي، أبريل 2026 (باليابانية)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- مشروع NEDO التجريبي، السنوات المالية 2013–2016 (باليابانية)
+- 日本にプラグインソーラーの専用法はなく、東京都の調査はコンセントに挿すだけの接続を認められないとします。国会答弁、ベランダの規約、代替手段を解説。
+- **日本にはプラグインソーラー専用の法律がなく（2026年12月20日時点）、東京都の調査報告書は、コンセントに挿すだけの接続は認められていないとしています。**まず電力会社と電気工事士に相談してください。法的・電気的な助言ではありません。
+- 日本にはプラグイン式・バルコニー太陽光を許可も禁止もする専用法はありませんが、一般の系統ルールが適用されます。Selectra Japanが要約したREIの分析によれば、家庭のコンセントに発電機器を接続することは系統連系にあたり、電力会社の許可のない逆潮流は認められず、電気工事士が必要です。2026年6月、REIは日本でプラグインソーラーを導入するためのロードマップを公表しましたが、これは政策提言であり法律ではなく、省庁の草案やスケジュールは見つかっていません。経済産業省の2026年3月のFIT/FIP変更（屋根設置を除く商業用太陽光への支援を2027年度から終了）は太陽光政策全般であり、バル
+- 一般のルールでは、家庭のコンセントへの接続は系統連系にあたり、電力会社の許可のない逆潮流は認められず、電気工事士が必要です（REIの分析、Selectra Japan経由、2026年12月）
+- 過去の研究：NEDOは太陽光発電の多用途化実証プロジェクト（2013～2016年度）でベランダ設置型の研究開発を行いました。技術開発であり、制度の変更ではありません
+- 2026年12月20日時点で、日本にはプラグイン式・バルコニー太陽光の専用法がありません。出力上限も登録手続きも、800W級機器向けの簡易な区分もありません。
+- 過去の研究：NEDOの多用途化実証プロジェクト（2013～2016年度）にはベランダ設置型の研究開発も含まれていました。
+- 東京都の調査報告書（2026年6月）は「コンセントに挿すだけ」は認められていないとしています。国会で環境省が答えたのは「10kW未満は国への届出が不要」という点で、挿してよいという意味ではありません。
+- **2026年12月20日時点で、日本にはプラグイン式・バルコニー太陽光の法律がなく、800W級の機器向けの簡易な区分、出力上限、登録手続きもありません。代わりに一般の系統ルールが適用されます。** Selectra Japan（2026年12月9日更新）が要約した自然エネルギー財団（REI）の分析によれば、家庭のコンセントに発電した電気を流すことは系統連系にあたり、電力会社の許可のない逆潮流は認められず、電気工事士による施工が必要で、逆電力リレーの設置や一般送配電事業者への接続申請もハードルとして挙げられています。つまり「何でもあり」という意味の空白ではありません。簡易な区分がないため、系統
+- 本ページは現状報告であり、ルールの解説書ではなく、法的助言でもありません。Selectra Japanは、海外でプラグイン式製品を購入して日本の家庭のコンセントで使わないよう勧めています。発電機器を接続する前に、管轄の一般送配電事業者にご確認ください。本ページは法的助言でも電気工事の助言でもありません。
+- **売電しなくても申込みの対象になります。**関西電力送配電の電気工事店向け案内では、2026年4月から使う家庭用発電設備のWeb申込みに「逆潮流なし」の選択肢があります。
+- 日本にはプラグインソーラーの専用法がなく、東京都の調査報告書は、キットを家庭のコンセントに直接挿すことは認められていないとしています。
+- パネルは買えても、家の配線につなぐには電力会社との協議と電気工事士が必要です。配線に一切つながないポータブル電源を使う方法のほうが手軽です。
+- **東京都が2026年6月に公表した基礎調査報告書は、日本では専用配線が必要で、プラグインソーラーを単にコンセントに接続することは認められていないと記しています。**現時点の課題として、火災防止の基準を満たした製品が販売されていないこと、構造の強度に不安があること、事前協議なしに屋内配線へ接続すると電気事業法違反になることの3点を挙げています。環境局の委託調査（調査期間2025年7月～2026年3月）であり、国の判断ではありません。
+- **2026年7月16日と11月5日の参議院環境委員会で、環境省の局長は、電気事業法は出力にかかわらず太陽電池発電設備に火災や感電のおそれがないことを求めており、一般に10kW未満のプラグインソーラーは設置時の国への届出が不要だと答弁しました。**11月5日には環境大臣が、電気が逆方向に流れることや法令・安全面の課題を挙げ、注視していく考えを示しました。「届出不要」は「挿してよい」という意味ではありません。電力会社との協議やコンセント接続の可否には、局長の答弁は触れていません。
+- **市民団体「ワタシのミライ」は、経済産業省からは違う趣旨の説明があったと記録しています。2026年7月21日の意見交換で、電気事業法はコンセントへの接続などを禁止したり妨げたりしておらず、事業者などが安全性を担保していればよい、と述べたというものです。**団体側の記録であり、省が公表した見解ではなく、東京都の報告書とも食い違います。省や電力会社の書面での確認がない限り、根拠にしないでください。
+- **過去の研究もあります。NEDO（新エネルギー・産業技術総合開発機構）が2013～2016年度に行った「太陽光発電多用途化実証プロジェクト」には、ベランダソーラーの研究開発が含まれていました。**あくまで技術開発であり、家庭向けプラグイン型機器のルールではありません。
+- 2026年12月20日時点で、プラグインソーラーのルールについて省庁の草案、意見募集、スケジュールは見つかっていません。公的な説明は範囲がそれぞれ異なるため、管轄の一般送配電事業者と電気工事士に確認してください。法的助言でも電気工事の助言でもありません。
+- **分譲マンションのベランダは一般に共用部分のため、パネルを置けるかどうかは管理規約や賃貸借契約で決まります。**東京都の報告書は、東京消防庁の指導基準により非常用進入口などに認定されたバルコニーでは50cm以内にパネルを設置できないこと、避難器具の展開の妨げになり得ること、検証したパネルと架台が約20kgあり落下の危険があることも指摘しています。所轄の消防署に確認してください。
+- **東京都の試算では回収に長い年月がかかります。230Wパネル1枚とマイクロインバーターで設置費用217,340円の場合、年間メリット額は4,202～7,458円、回収年数は29.2～51.8年です（蓄電池ありは537,340円、54.4～103年）。**2026年公表の、南・東・西向き、傾斜60～90度の試算値で、見積もりではありません。
+- **今すぐ始めやすいのは系統につながない方法です。パネルでポータブル電源を充電し、家の配線にはつながず、電源本体のコンセントから家電を使います。**Selectra Japanは、申請も電気工事士も不要だとしています。ベランダの規約、避難経路、火災への配慮は必要です。
+- 政府の提案は見つかっていません。自然エネルギー財団は2026年6月にプラグインソーラー導入に関するロードマップ報告書を公表し、経済産業省は2026年3月に住宅用・屋根設置型と大規模電源へのFIT/FIP支援を区別しましたが、どちらもバルコニー太陽光専用の立法ではなく、スケジュールも発表されていません。2026年11月5日の国会では、環境大臣が法令面と安全面の課題を挙げ、注視すると述べています。
+- NEDOは2013～2016年度の太陽光発電多用途化実証プロジェクトで、ベランダ設置型システムの研究開発を行いました。研究であり、規制ではありません。
+- 日本でプラグインソーラーを設置するとき、国への届出は必要ですか？
+- 環境省は2026年の国会で、10kW未満の太陽光は国への届出が不要と答弁しました。ただしコンセントに挿してよいという意味ではありません。電気事業法の安全義務は残り、東京都の報告書は屋内配線への接続に電力会社との事前協議が必要だとしています。
+- マンションや賃貸のベランダに太陽光パネルを置けますか？
+- まず確認してください。分譲マンションのベランダは一般に共用部分で、管理規約や賃貸借契約が適用されます。避難器具をふさがず、非常用進入口に関する消防の指導基準を確かめ、落下防止をしてください。
+- 東京都の2026年の試算では時間がかかります。217,340円の230Wパネル1枚で年間4,202～7,458円、回収は29.2～51.8年です。価格、向き、自家消費の量で結果は変わります。
+- 日本の系統連系・施工ルールに関するREI分析の要約（2026年12月9日更新）
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- 東京都「プラグインソーラーの実装に向けた基礎調査業務報告書」（2026年6月）
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- 国会会議録：参議院環境委員会（2026年7月16日）
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- 国会会議録：参議院環境委員会（2026年11月5日）
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- 2026年7月21日の省庁との意見交換に関する団体側の記録
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- 関西エリアの系統連系申込みに関する案内（2026年4月）
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO 太陽光発電多用途化実証プロジェクト（2013～2016年度）
+- **일본에는 플러그인 태양광 전용 법률이 없으며(2026년 12월 20일 기준), 도쿄도 조사 보고서는 패널을 가정용 콘센트에 그냥 꽂는 것은 허용되지 않는다고 밝힙니다.** 먼저 전력회사와 유자격 전기기사에게 문의하십시오. 법률·전기 자문이 아닙니다.
+- 일본에는 플러그인/발코니 태양광을 허용하거나 금지하는 전용 법이 없지만 일반 계통 규정이 적용됩니다. Selectra Japan이 요약한 REI의 분석에 따르면 발전 기기를 가정용 콘센트에 연결하는 것은 계통 연계에 해당하고, 전력회사의 허가 없는 역전력 흐름은 허용되지 않으며, 면허 있는 전기 기술자가 필요합니다. 2026년 6월 REI는 일본에 플러그인 태양광을 도입하기 위한 로드맵을 발표했는데, 이는 정책 옹호이지 법이 아니며 부처 초안이나 일정은 확인되지 않았습니다. 경제산업성의 2026년 3월 FIT/FIP 변경(지붕 설치
+- 일반 규정상 가정용 콘센트 연결은 계통 연계에 해당하며, 전력회사의 허가 없는 역전력 흐름은 허용되지 않고 면허 있는 전기 기술자가 필요합니다(REI 분석, Selectra Japan 경유, 2026년 12월)
+- 이전 연구: NEDO의 태양광 다용도화 실증(2013~2016 회계연도)에 발코니 설치형 연구개발이 포함되었습니다. 기술 개발이었으며 제도 변경은 아닙니다
+- 2026년 12월 20일 기준 일본에는 플러그인 또는 발코니 태양광 전용 법이 없습니다. 출력 한도도, 등록 절차도, 800W급 기기를 위한 간소화된 구분도 없습니다.
+- 이전 연구: NEDO의 태양광 다용도화 실증(2013~2016 회계연도)에는 발코니 설치형 연구도 포함되었습니다.
+- 도쿄도 조사 보고서(2026년 6월)는 콘센트에 그냥 꽂는 것은 허용되지 않는다고 합니다. 국회에서 환경성이 답한 것은 10kW 미만은 정부 신고가 필요 없다는 점이며, 꽂아도 된다는 뜻은 아닙니다.
+- **2026년 12월 20일 기준 일본에는 플러그인 또는 발코니 태양광 관련 법률이 없으며, 800W급 기기를 위한 간소화된 구분, 출력 한도, 등록 절차도 없습니다. 대신 일반 계통 규정이 적용됩니다.** Selectra Japan(2026년 12월 9일 갱신)이 요약한 재생에너지재단(REI)의 분석에 따르면 가정용 콘센트로 전력을 흘려보내는 것은 계통 연계(系統連系)에 해당하고, 전력회사의 허가 없는 역전력 흐름은 허용되지 않으며, 면허 있는 전기 기술자(電気工事士)의 설치가 필요하고, 역전력 계전기와 배전사업자에 대한 접속 신
+- 이 글은 현황 보고서이지 규정 안내서가 아니며 법률 자문도 아닙니다. Selectra Japan은 해외에서 플러그인 키트를 구매해 일본 가정용 콘센트에 꽂아 쓰지 말 것을 권고합니다. 발전 기기를 연결하기 전에 관할 배전사업자에게 문의하십시오. 이 글은 법률 자문이나 전기 자문이 아닙니다.
+- **전력을 내보내지 않아도 신청 대상입니다.** 간사이전력 송배전이 전기공사업체에 보낸 안내를 보면, 2026년 4월부터 쓰는 가정용 발전설비 온라인 신청에 \'역송전 없음\' 선택지가 있습니다.
+- 일본에는 플러그인 태양광 법률이 없으며, 도쿄도 조사 보고서는 키트를 가정용 콘센트에 바로 꽂는 것은 허용되지 않는다고 합니다.
+- 패널은 살 수 있지만 집 배선에 연결하려면 전력회사 협의와 유자격 전기기사가 필요합니다. 집 배선에 닿지 않는 휴대용 전원장치(파워스테이션)가 더 간단한 방법입니다.
+- **도쿄도가 2026년 6월 공개한 기초 조사 보고서는 일본에서는 전용 배선이 필요하며 플러그인 태양광을 콘센트에 그냥 연결하는 것은 허용되지 않는다고 적고 있습니다.** 세 가지 과제를 꼽습니다. 화재 방지 기준을 충족하는 제품이 판매되지 않고, 구조 강도에 우려가 있으며, 전력회사와 사전 협의 없이 옥내 배선에 연결하면 전기사업법 위반이 된다는 점입니다. 위탁 조사(조사 기간 2025년 7월~2026년 3월)이며 국가의 판단은 아닙니다.
+- **2026년 7월 16일과 11월 5일 참의원 환경위원회에서 환경성 국장은, 전기사업법은 출력과 관계없이 태양전지 설비에 화재나 감전 우려가 없을 것을 요구하며, 일반적으로 10kW 미만인 플러그인 태양광은 설치 시 정부 신고가 필요 없다고 답했습니다.** 11월 5일 환경대신은 전기가 거꾸로 흐른다는 점과 법령·안전 과제를 들며 주시하겠다고 덧붙였습니다. \'신고 불필요\'는 꽂아도 된다는 허가가 아닙니다. 국장 답변은 전력회사 협의나 콘센트 연결을 다루지 않았습니다.
+- **시민단체 \'와타시노 미라이\'는 경제산업성의 다른 설명을 기록했습니다. 2026년 7월 21일 면담에서 담당자가, 전기사업법은 콘센트 연결을 금지하거나 막지 않으며 사업자 등이 안전성을 담보하면 된다고 말했다는 것입니다.** 이는 단체 측 기록이지 성이 공표한 견해가 아니며, 도쿄도 보고서와도 어긋납니다. 성이나 전력회사의 서면 확인 없이는 근거로 삼지 마십시오.
+- **이전 연구도 있습니다. NEDO(신에너지·산업기술종합개발기구)가 2013~2016 회계연도에 진행한 태양광 다용도화 실증 사업에는 발코니 태양광 연구개발이 포함되었습니다.** 기술 개발이었을 뿐 소비자용 플러그인 기기의 규정은 아닙니다.
+- 2026년 12월 20일 기준, 플러그인 태양광 규정에 관한 부처 초안, 의견 수렴, 일정은 확인되지 않았습니다. 공식 설명의 범위가 서로 다르므로 송배전 사업자와 유자격 전기기사에게 문의하십시오. 법률 자문이나 전기 자문이 아닙니다.
+- **분양 맨션의 발코니는 일반적으로 공용 부분이므로 패널 설치 가능 여부는 관리 규약이나 임대차 계약에 따릅니다.** 도쿄도 보고서는 도쿄소방청 지도 기준상 비상 진입구로 인정된 발코니에서는 50cm 이내에 패널을 둘 수 없고, 피난 기구 전개를 방해할 수 있으며, 시험한 패널과 거치대가 약 20kg이어서 낙하 위험이 있다는 점도 지적합니다. 관할 소방서에 확인하십시오.
+- **도쿄도 추산에서는 회수 기간이 깁니다. 230W 패널 1장과 마이크로인버터, 설치비 217,340엔일 때 연간 이득은 4,202~7,458엔, 회수 기간은 29.2~51.8년입니다(배터리 포함 시 537,340엔, 54.4~103년).** 남·동·서향, 경사 60~90도의 2026년 모델 수치이며 견적이 아닙니다.
+- **지금 더 간단한 방법은 계통에 연결하지 않는 것입니다. 패널로 휴대용 전원장치를 충전하고, 집 배선에 연결하지 않은 채 장치의 콘센트로 가전을 씁니다.** Selectra Japan은 신청도 전기기사도 필요 없다고 설명합니다. 발코니 규약, 대피로, 화재 안전은 여전히 지켜야 합니다.
+- 정부 제안은 확인되지 않았습니다. 재생에너지재단은 2026년 6월 플러그인 태양광 도입에 관한 로드맵 보고서를 발표했고, 경제산업성은 2026년 3월 주택·지붕형과 대규모 발전의 FIT/FIP 지원을 구분했지만, 둘 다 발코니 태양광 전용 입법이 아니며 일정도 발표되지 않았습니다. 2026년 11월 5일 국회에서 환경대신은 법령과 안전 과제를 들며 주시하겠다고 말했습니다.
+- NEDO는 2013~2016 회계연도 태양광 다용도화 실증 사업에서 발코니 설치형 시스템을 연구개발했습니다. 연구였으며 규제가 아닙니다.
+- 일본에서 플러그인 태양광을 설치하려면 정부에 신고해야 합니까?
+- 환경성은 2026년 국회에서 10kW 미만 태양광은 정부 신고가 필요 없다고 답했습니다. 다만 콘센트에 꽂아도 된다는 뜻은 아닙니다. 전기사업법의 안전 의무는 남고, 도쿄도 보고서는 옥내 배선 연결에 전력회사와의 사전 협의가 필요하다고 합니다.
+- 일본의 맨션이나 임대주택 발코니에 패널을 둘 수 있습니까?
+- 먼저 확인하십시오. 분양 맨션의 발코니는 대체로 공용 부분이어서 관리 규약이나 임대차 계약이 적용됩니다. 피난 기구를 막지 말고, 비상 진입구 관련 소방 기준을 확인하며, 낙하 방지 조치를 하십시오.
+- 일본에서 플러그인 태양광은 본전을 뽑을 수 있습니까?
+- 도쿄도의 2026년 모델에서는 오래 걸립니다. 217,340엔짜리 230W 패널 1장이 연 4,202~7,458엔을 돌려줘 회수에 29.2~51.8년이 걸립니다. 가격, 방향, 자가소비량에 따라 달라집니다.
+- 일본의 계통 연계 및 설치 규정에 관한 REI 분석 요약, 2026년 12월 9일 갱신(일본어)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- 도쿄도 플러그인 태양광 기초 조사 보고서(2026년 6월, 일본어)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- 국회 회의록: 참의원 환경위원회, 2026년 7월 16일(일본어)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- 국회 회의록: 참의원 환경위원회, 2026년 11월 5일(일본어)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- 2026년 7월 21일 부처 면담에 관한 단체 측 기록(일본어)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- 간사이 지역 계통 연계 신청 안내, 2026년 4월(일본어)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO 태양광 다용도화 실증, 2013~2016 회계연도(일본어)
+- **O Japão não tem lei específica para solar plug-in (em 20/12/2026), e um estudo do governo de Tóquio diz que não se pode simplesmente ligar um painel a uma tomada residencial.** Fale antes com a distribuidora e um eletricista habilitado. Não é orientação jurídica nem elétrica.
+- Não existe lei específica que permita ou proíba a energia solar plug-in/de varanda no Japão, mas as regras gerais de rede se aplicam: segundo a análise do REI resumida pela Selectra Japan, ligar um dispositivo gerador a uma tomada residencial conta como conexão à rede, o fluxo reverso sem permissão 
+- Pelas regras gerais, alimentar uma tomada residencial conta como conexão à rede; o fluxo reverso sem permissão da distribuidora não é permitido e é exigido um eletricista habilitado (análise do REI, segundo a Selectra Japan, dezembro de 2026)
+- Pesquisa anterior: a NEDO fez uma demonstração de solar multiuso (anos fiscais 2013–2016) com P&D em sistemas de varanda; foi desenvolvimento técnico, não mudança de regra
+- O que órgãos oficiais disseram
+- Varanda, retorno e alternativas
+- O Japão não tem lei específica para energia solar plug-in ou de varanda em 20/12/2026 — sem limite de potência, sem processo de registro, sem categoria simplificada para dispositivos da classe de 800 W.
+- Pesquisa anterior: a demonstração de solar multiuso da NEDO (anos fiscais 2013–2016) incluiu sistemas de varanda.
+- Um estudo do governo de Tóquio (junho de 2026) diz que simplesmente ligar na tomada não é permitido; no Parlamento, o Ministério do Meio Ambiente disse apenas que solar abaixo de 10 kW não exige notificação, o que não equivale a permissão para ligar.
+- **Em 20/12/2026, o Japão não tem legislação sobre energia solar plug-in ou de varanda — nenhuma categoria simplificada, limite de potência ou via de registro para dispositivos da classe de 800 W — e as regras gerais de rede se aplicam no lugar.** Segundo a Selectra Japan (atualizada em 9 de dezembro
+- Esta página é um relatório de status, não um guia de regras, e não é aconselhamento jurídico. A Selectra Japan desaconselha comprar kits plug-in no exterior e ligá-los em tomadas residenciais japonesas; consulte sua distribuidora antes de conectar qualquer dispositivo gerador. Isto não é orientação 
+- **O pedido existe mesmo sem exportar energia.** Um aviso da Kansai Transmission and Distribution a instaladores mostra que o pedido online para geradores residenciais, usado desde abril de 2026, inclui a opção "sem fluxo reverso".
+- O Japão não tem lei de solar plug-in, e um estudo do governo de Tóquio diz que ligar um kit direto numa tomada residencial não é permitido.
+- Você pode comprar painéis, mas ligá-los à casa exige a distribuidora e um eletricista habilitado. Uma estação de energia portátil que não toca a fiação é o caminho mais simples.
+- O que órgãos oficiais disseram
+- **Um estudo básico publicado pelo Governo Metropolitano de Tóquio em junho de 2026 afirma que o Japão exige fiação dedicada e que simplesmente ligar solar plug-in a uma tomada não é permitido.** Aponta três barreiras: não há à venda produto plug-in que atenda às normas contra incêndio, a resistência
+- **Na Comissão de Meio Ambiente da Câmara dos Conselheiros, em 16 de julho e 5 de novembro de 2026, autoridades do Ministério do Meio Ambiente responderam que a lei exige que equipamentos solares de qualquer potência não causem risco de incêndio ou choque e que solar plug-in, em geral abaixo de 10 kW
+- **O grupo de campanha Watashi no Mirai registra um tom diferente do METI: numa reunião em 21 de julho de 2026, escreveu, servidores disseram que a lei não proíbe nem impede a ligação na tomada, desde que os operadores garantam a segurança.** É o registro do próprio grupo, não uma posição publicada d
+- **Há pesquisa anterior: um projeto de demonstração da NEDO (New Energy and Industrial Technology Development Organization) sobre usos múltiplos da energia solar, dos anos fiscais de 2013 a 2016, incluiu P&D em solar de varanda.** Foi desenvolvimento técnico, não regra para kits plug-in.
+- Em 20/12/2026 não se encontrou minuta ministerial, consulta ou cronograma para solar plug-in. As declarações oficiais têm alcance diferente; consulte a distribuidora e um eletricista habilitado. Isto não é orientação jurídica nem elétrica.
+- Varanda, retorno e alternativas
+- **Em condomínios, a varanda costuma ser área comum, então a convenção ou o contrato de aluguel decidem se painéis podem ficar ali.** O estudo de Tóquio também observa que, pela orientação dos bombeiros, não se pode ter painel a menos de 50 cm em varandas designadas como acesso de emergência, que ele
+- **O retorno na estimativa de Tóquio é longo: para um painel de 230 W com microinversor a 217.340 ienes, calculou benefício anual de 4.202–7.458 ienes e 29,2–51,8 anos para recuperar o custo (com bateria: 537.340 ienes e 54,4–103 anos).** São valores de modelo de 2026 para orientações sul, leste e oe
+- **O caminho mais simples hoje é fora da rede: carregue uma estação de energia portátil com um painel e use aparelhos nas tomadas da própria estação, sem ligação com a fiação da casa.** Segundo a Selectra Japan, não exige pedido nem eletricista. Regras de varanda, rotas de fuga e segurança contra inc
+- Nenhuma proposta do governo foi encontrada. O Renewable Energy Institute publicou em junho de 2026 um relatório de roteiro sobre a introdução da energia solar plug-in, e o METI separou em março de 2026 o apoio FIT/FIP à solar residencial/de telhados do apoio à solar em escala de concessionária — mas
+- A NEDO conduziu, dos anos fiscais de 2013 a 2016, um projeto de demonstração de usos múltiplos da solar que incluiu P&D em sistemas de varanda. Foi pesquisa, não regulação.
+- É preciso notificar o governo sobre solar plug-in no Japão?
+- Autoridades do Ministério do Meio Ambiente disseram no Parlamento em 2026 que solar abaixo de 10 kW não exige notificação. Isso não permite ligar na tomada: as obrigações de segurança da lei continuam e, segundo o estudo de Tóquio, conectar à fiação interna exige consulta prévia à distribuidora.
+- Posso pôr painéis na varanda de um apartamento ou imóvel alugado no Japão?
+- Pergunte antes. Em condomínios a varanda costuma ser área comum, e valem a convenção ou o contrato. Deixe livres os equipamentos de fuga, verifique a orientação dos bombeiros sobre acessos de emergência e prenda os painéis contra queda.
+- Solar plug-in compensa no Japão?
+- Devagar, no modelo de 2026 do governo de Tóquio: um painel de 230 W por 217.340 ienes rendia 4.202–7.458 ienes por ano, ou 29,2–51,8 anos para se pagar. Preço, orientação e autoconsumo mudam o resultado.
+- Resumo da análise do REI sobre as regras japonesas de conexão à rede e instalação, atualizado em 9 de dezembro de 2026 (em japonês)
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- Estudo básico do governo de Tóquio sobre solar plug-in (junho de 2026, em japonês)
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- Ata parlamentar: Comissão de Meio Ambiente, 16 de julho de 2026 (japonês)
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- Ata parlamentar: Comissão de Meio Ambiente, 5 de novembro de 2026 (japonês)
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- Registro do próprio grupo sobre a reunião ministerial de 21 de julho de 2026 (japonês)
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- Aviso sobre o pedido de conexão em Kansai, abril de 2026 (japonês)
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- Demonstração solar multiuso da NEDO, anos fiscais 2013–2016 (japonês)
+- **日本没有专门的插电式太阳能法律（截至2026年12月20日），东京都的调查报告指出，不能把光伏板直接插到家用插座上。**请先咨询电力公司和持证电工。本文不构成法律或电气建议。
+- 日本没有专门许可或禁止插电式/阳台光伏的法律，但一般电网规则适用：据Selectra Japan概述的REI分析，将发电设备接入家用插座属于并网，未经电力公司许可的反向潮流不被允许，且需要持证电工。2026年6月，REI发布了在日本引入插电式光伏的路线图；这是政策倡导而非法律，目前未发现部委草案或时间表。经济产业省2026年3月的FIT/FIP调整（自2027财年起终止对非屋顶商业太阳能的支持）属于一般太阳能政策，并非阳台专属规则。本文不构成法律或电气建议。
+- 按一般规则，接入家用插座属于并网；未经电力公司许可的反向潮流不被允许，且需要持证电工（REI分析，经Selectra Japan转述，2026年12月）
+- 此前研究：NEDO的太阳能多用途化示范项目（2013～2016财年）包含阳台安装系统的研发，属于技术开发，并非制度变更
+- 截至2026年12月20日，日本没有专门的插电式或阳台光伏法律——没有功率上限、没有登记程序，也没有针对800瓦级设备的简化类别。
+- 此前研究：NEDO的太阳能多用途化示范项目（2013～2016财年）包含阳台安装系统。
+- 东京都调查报告（2026年6月）称直接插插座不被允许；环境省在国会仅答复10kW以下无需向政府报备，这并不等于允许插用。
+- **截至2026年12月20日，日本没有关于插电式或阳台光伏的立法——没有针对800瓦级设备的简化类别、功率上限或登记途径——而是适用一般电网规则。** 据Selectra Japan（2026年12月9日更新）对可再生能源研究所（REI）分析的概述，向家用插座输送电力属于并网（系統連系）；未经电力公司许可的反向潮流不被允许；并且需要持证电工（電気工事士）安装，逆功率继电器以及向配电运营商提交接入申请也在障碍之列。因此这并不是“什么都可以”意义上的空白：由于没有简化类别，并网发电的规则就适用于一种从未为此设计的设备。德国的800瓦规则在日本没有对应物。
+- 本页是现状报告，而非规则指南，也不构成法律建议。Selectra Japan建议不要购买海外插电式套件并接入日本家用插座；在连接任何发电设备之前，请先咨询您的配电运营商。本文不构成法律或电气建议。
+- **即使不向电网送电也需要申请。**关西电力送配电发给电工企业的通知显示，2026年4月起使用的家用发电设备在线申请中设有“无逆潮流”选项。
+- 日本没有插电式太阳能法律，东京都的调查报告指出，把套件直接插进家用插座是不被允许的。
+- 光伏板可以买到，但接入家中线路需要与电力公司协商并由持证电工施工。不接触家中线路的便携储能电源是更简单的办法。
+- **东京都政府2026年6月公布的基础调查报告指出，日本要求专用线路，把插电式太阳能直接插到插座上不被允许。**报告列出三项障碍：市面上没有符合防火标准的插电式产品、结构强度存疑、未与电力公司事先协商就接入室内线路违反《电气事业法》。这是委托调查（调查期为2025年7月至2026年3月），并非国家层面的裁定。
+- **2026年7月16日和11月5日的参议院环境委员会上，环境省官员答复称，《电气事业法》要求任何功率的太阳能设备都不得有火灾或触电风险，而一般低于10kW的插电式太阳能安装时无需向政府报备。**11月5日环境大臣补充说，电力会反向流动，法律和安全方面的障碍需要密切关注。“无需报备”并不是允许插用：两次答复均未涉及与电力公司的协商或插座连接。
+- **市民团体“ワタシのミライ”记录了经济产业省不同的口径：在2026年7月21日的会面中，官员表示《电气事业法》并未禁止或阻碍连接插座，只要经营者等确保安全即可。**这是该团体自己的记录，并非该省公开发布的立场，也与东京都报告相矛盾。在没有该省或电力公司书面确认前，请勿以此为依据。
+- **此前也有研究：NEDO（新能源·产业技术综合开发机构）在2013～2016财年实施的太阳能多用途化示范项目包含阳台太阳能研发。**它属于技术开发，并不是面向消费者插电式设备的规则。
+- 截至2026年12月20日，未发现插电式太阳能规则的部门草案、征求意见或时间表。官方说法涵盖范围不一，请咨询配电公司和持证电工。本文不构成法律或电气建议。
+- **在分售公寓中，阳台一般属于共用部分，能否放置光伏板取决于管理规约或租赁合同。**东京都报告还指出，按东京消防厅指导标准，被认定为紧急进入口的阳台50cm以内不得安装光伏板；光伏板可能妨碍逃生器具展开；测试的光伏板加支架约重20kg，有坠落风险。请向当地消防署确认。
+- **东京都测算显示回本很慢：一块230W光伏板加微型逆变器、费用217,340日元，年收益为4,202～7,458日元，回本需29.2～51.8年（带电池：537,340日元，54.4～103年）。**这是2026年针对南、东、西朝向、倾角60～90度的模型数值，不是报价。
+- **目前更简单的办法是离网使用：用光伏板给便携储能电源充电，电器接在电源自身的插口上，不与家中线路连接。**Selectra Japan称这种方式无需申请，也无需电工。阳台规约、逃生通道和防火要求仍然适用。
+- 目前未发现政府提案。可再生能源研究所于2026年6月发布了关于引入插电式光伏的路线图报告，经济产业省于2026年3月把住宅/屋顶太阳能与公用事业规模的FIT/FIP支持区分开来——但二者都不是专门针对阳台光伏的立法，也未宣布时间表。2026年11月5日，环境大臣在国会提到法律与安全方面的障碍需要关注。
+- NEDO在2013～2016财年的太阳能多用途化示范项目中研发过阳台安装系统。这是研究，不是监管规定。
+- 环境省官员2026年在国会表示，10kW以下的太阳能无需向政府报备。但这并不意味着可以插插座：《电气事业法》的安全义务依然存在，东京都报告称接入室内线路须事先与电力公司协商。
+- 请先确认。分售公寓的阳台一般属于共用部分，适用管理规约或租赁合同。不要阻挡逃生器具，查明紧急进入口相关的消防标准，并做好防坠落固定。
+- 按东京都政府2026年的模型，回本很慢：一块费用217,340日元的230W光伏板每年收益4,202～7,458日元，需29.2～51.8年回本。价格、朝向和自用比例会改变结果。
+- 对REI关于日本并网与安装规则分析的概述，2026年12月9日更新（日语）
+- https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/102345-704
+- プラグインソーラーの実装に向けた基礎調査業務報告書 — 東京都
+- 东京都插电式太阳能基础调查报告（2026年6月，日语）
+- https://kokkai.ndl.go.jp/txt/122114006X01320260716/32
+- 参議院環境委員会 第13号 — 国会会議録検索システム
+- 国会会议记录：参议院环境委员会，2026年7月16日（日语）
+- https://kokkai.ndl.go.jp/txt/122214006X00220261105/26
+- 参議院環境委員会 第2号 — 国会会議録検索システム
+- 国会会议记录：参议院环境委员会，2026年11月5日（日语）
+- https://note.com/watashi_no_mirai/n/n12db7b069444
+- 团体自行记录的2026年7月21日与官厅会谈（日语）
+- https://biz.kepco.jp/pdf/construction/information/2026/202604_system_interconnection.pdf
+- 低圧系統連系申込みに関するお知らせ — 関西電力送配電
+- https://www.nedo.go.jp/activities/ZZJP_100053.html
+- NEDO太阳能多用途化示范项目，2013～2016财年（日语）
