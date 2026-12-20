@@ -277,7 +277,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     primaryTerm: 'Cline',
     title: 'Cline Review: Der Open-Source-Agent, der aus Claude Dev hervorging',
     seoTitle: 'Cline Review 2026: Open-Source KI-Coding-Agent',
-    intro: '$ Finanzierung unterstützt und hatte zum Zeitpunkt dieser Review über 67.500 GitHub-Stars. Cline ([cline.bot](https://cline.bot)) ist ein kostenloser, quelloffener, autonomer KI-Coding-Agent für VS Code, JetBrains-IDEs und das Terminal, entwickelt von Cline Bot Inc. Er begann 2024 als Hackathon-Projekt namens "Claude Dev" und hat seitdem 32 Mio. $ eingesammelt und über 67.000 GitHub-Stars erreicht. Diese Review beschreibt, was Cline tut, was es kostet und wie es sich neben Cursor, Continue.dev und Aider einordnet. Update: Am 16. Dezember 2026 hat Cline angekündigt, [zu Replit zu wechseln](https://cline.bot/announcement). Neue Konten können nicht mehr angelegt werden, vorhandene Cline-Guthaben und ClinePass sind bis zum 15. Januar 2027 nutzbar, und die Erweiterung bleibt Open Source unter Apache 2.0.',
+    intro: 'Er ist standardmäßig Bring-your-own-API-Key, wird seit Juli 2025 mit 32 Mio. $ Finanzierung unterstützt und hatte zum Zeitpunkt dieser Review über 67.500 GitHub-Stars. Cline ([cline.bot](https://cline.bot)) ist ein kostenloser, quelloffener, autonomer KI-Coding-Agent für VS Code, JetBrains-IDEs und das Terminal, entwickelt von Cline Bot Inc. Er begann 2024 als Hackathon-Projekt namens "Claude Dev" und hat seitdem 32 Mio. $ eingesammelt und über 67.000 GitHub-Stars erreicht. Diese Review beschreibt, was Cline tut, was es kostet und wie es sich neben Cursor, Continue.dev und Aider einordnet. Update: Am 16. Dezember 2026 hat Cline angekündigt, [zu Replit zu wechseln](https://cline.bot/announcement). Neue Konten können nicht mehr angelegt werden, vorhandene Cline-Guthaben und ClinePass sind bis zum 15. Januar 2027 nutzbar, und die Erweiterung bleibt Open Source unter Apache 2.0.',
     metaDescription: 'Cline ist ein kostenloser, quelloffener KI-Coding-Agent mit über 67.500 GitHub-Stars, unterstützt durch 32 Mio. $ Finanzierung. Was Cline tatsächlich tut, was es kostet und für wen es sich eignet.',
     readTime: '9 Min. Lesezeit',
     targetKeywords: [
@@ -287,7 +287,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Cline vs Continue.dev',
       'Cline Preise',
     ],
-    leadAnswerBlock: '**Cline ist ein kostenloser, quelloffener, autonomer KI-Coding-Agent für VS Code, JetBrains-IDEs und das Terminal, der mehrstufige Codeänderungen über mehrere Dateien plant und ausführt, Terminalbefehle ausführt und mit Ihrer Freigabe bei jedem Schritt einen Browser bedienen kann.** Er ist standardmäßig Bring-your-own-API-Key, wird seit Juli 2025 mit 32 Mio.',
+    leadAnswerBlock: '**Cline ist ein kostenloser, quelloffener, autonomer KI-Coding-Agent für VS Code, JetBrains-IDEs und das Terminal, der mehrstufige Codeänderungen über mehrere Dateien plant und ausführt, Terminalbefehle ausführt und mit Ihrer Freigabe bei jedem Schritt einen Browser bedienen kann.**',
     quickAnswerTop: {
       de: {
         question: 'Was ist Cline und was kostet es?',

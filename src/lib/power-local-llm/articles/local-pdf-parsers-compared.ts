@@ -705,7 +705,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/local-pdf-parsers-compared-hero-ja.webp',
     title: `ローカルPDFパーサー比較（2026）：Docling・Marker・MinerU・OpenDataLoader PDFほか`,
     seoTitle: `ローカルPDFパーサー比較2026：形式・OCR・ライセンス`,
-    intro: `** すべてがパーサーではありません。Stirling PDFはPDF編集ツールキット、Nutrientは商用PDF SDKです。このガイドは文書化された機能を生成された1つの表で比較し、PromptQuorumがどのツールも測定していないため品質の順位付けはしません。PDFやOffice文書を言語モデルが使えるテキストに変換するツールは、すべてが同じ種類の製品ではありません。解析ライブラリもあれば、PDFエディターや商用SDKもあります。このガイドは${PP_TOTAL}個のツールを1つの表で比較します。表は各ツールのPromptQuorumレビューと同じデータから生成され、入力・出力形式、OCR、表抽出、バウンディングボックス、言語バインディング、MCPを各プロジェクトのドキュメントどおりに示します。PromptQuorumはいずれのツールもテストや測定をしていません。`,
+    intro: `すべてがパーサーではありません。Stirling PDFはPDF編集ツールキット、Nutrientは商用PDF SDKです。このガイドは文書化された機能を生成された1つの表で比較し、PromptQuorumがどのツールも測定していないため品質の順位付けはしません。PDFやOffice文書を言語モデルが使えるテキストに変換するツールは、すべてが同じ種類の製品ではありません。解析ライブラリもあれば、PDFエディターや商用SDKもあります。このガイドは${PP_TOTAL}個のツールを1つの表で比較します。表は各ツールのPromptQuorumレビューと同じデータから生成され、入力・出力形式、OCR、表抽出、バウンディングボックス、言語バインディング、MCPを各プロジェクトのドキュメントどおりに示します。PromptQuorumはいずれのツールもテストや測定をしていません。`,
     metaDescription: `ローカルPDFパーサー${PP_TOTAL}種を比較：Docling、Marker、MinerU、OpenDataLoader PDFなど。形式・OCR・表・ライセンスを公式ドキュメントに基づいて整理。`,
     twitterDescription: `ローカルPDFパーサーを比較：入力・出力形式、OCR、表抽出、バウンディングボックス、MCP、ライセンスを各プロジェクトの公式ドキュメントから整理。`,
     audience: `RAGやLLMパイプラインを構築し、PDFやOffice文書をMarkdown・JSON・テキストに変換する必要があり、機能を混ぜた一覧ではなくツールごとの文書化された違いを知りたい開発者。`,

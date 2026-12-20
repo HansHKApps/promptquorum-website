@@ -1520,7 +1520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-ja.webp',
     title: 'Continue.dev vs Cline vs Aider：ローカルコーディング AI 2026 比較',
     seoTitle: 'Continue.dev vs Cline vs Aider – ローカルコーディングエージェント比較 2026',
-    intro: '**VS Code または JetBrains で編集中に入力するワークフローに最適です。Cline は自律的な VS Code エージェントで、複数のファイルを計画、編集、実行し、明示的な承認ゲートを備えています。マルチファイルのリファクタリングと探索的なバグハントに最適です。Aider はターミナルファースト、Git ネイティブ CLI で、すべての編集を外科的な検索と置換 diff を使用したコミットに変換します。リポジトリ全体の作業と、すべての変更を `git log` に反映させたいレビューアーに最適です。ワークフロープリミティブ（オートコンプリート vs エージェントループ vs Git diff）で選択してください。最も強力に見えるツールでは選択しないでください。Continue.dev、Cline、Aider は、2026 年にローカル LLM と適切に統合する 3 つの真摯なオープンソースコーディングツールです。これらは交換可能ではありません。各ツールは異なるワークフロープリミティブの周りに構築されています。オートコンプリート、自律エージェントループ、または Git ネイティブ diff です。ワークフローを最初に選択し、モデルを次に選択すると、統合の問題の 90% を回避できます。更新：2026年12月16日、Clineは[Replitへの合流](https://cline.bot/announcement)を発表しました。新規アカウント登録は停止され、既存のClineクレジットとClinePassは2027年1月15日まで利用できます。拡張機能はApache 2.0のオープンソースのままです。',
+    intro: 'VS Code または JetBrains で編集中に入力するワークフローに最適です。Cline は自律的な VS Code エージェントで、複数のファイルを計画、編集、実行し、明示的な承認ゲートを備えています。マルチファイルのリファクタリングと探索的なバグハントに最適です。Aider はターミナルファースト、Git ネイティブ CLI で、すべての編集を外科的な検索と置換 diff を使用したコミットに変換します。リポジトリ全体の作業と、すべての変更を `git log` に反映させたいレビューアーに最適です。ワークフロープリミティブ（オートコンプリート vs エージェントループ vs Git diff）で選択してください。最も強力に見えるツールでは選択しないでください。Continue.dev、Cline、Aider は、2026 年にローカル LLM と適切に統合する 3 つの真摯なオープンソースコーディングツールです。これらは交換可能ではありません。各ツールは異なるワークフロープリミティブの周りに構築されています。オートコンプリート、自律エージェントループ、または Git ネイティブ diff です。ワークフローを最初に選択し、モデルを次に選択すると、統合の問題の 90% を回避できます。更新：2026年12月16日、Clineは[Replitへの合流](https://cline.bot/announcement)を発表しました。新規アカウント登録は停止され、既存のClineクレジットとClinePassは2027年1月15日まで利用できます。拡張機能はApache 2.0のオープンソースのままです。',
     metaDescription:
       'Continue.dev、Cline、Aiderを徹底比較。ローカルLLMで動くAIコーディングアシスタント3種の設定、自動補完、エージェント機能、対応エディタを2026年版で検証。',
     twitterDescription:
@@ -2021,7 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/continue-dev-vs-cline-vs-aider-local-overview-hero-zh.webp',
     title: 'Continue.dev vs Cline vs Aider：2026 年本地编码代理对比',
     seoTitle: 'Continue.dev vs Cline vs Aider – 2026 年本地编码代理对比',
-    intro: '**Cline 是一个自主的 VS Code 代理，可以计划、编辑多个文件并执行命令，具有明确的批准门控 — 最适合多文件重构和探索性的错误追踪。Aider 是一个以终端为先、Git 原生的 CLI，将每次编辑转换为具有外科级搜索和替换差异的提交 — 最适合全仓库工作和希望每次更改都反映在 `git log` 中的审阅者。按工作流原语（自动完成 vs 代理循环 vs Git 差异）选择，而不是按哪个工具听起来最强大。Continue.dev、Cline 和 Aider 是三个认真的开源编码工具，可以与本地 LLM 完美集成。它们不可互换：每一个都围绕不同的工作流原语构建 — 自动完成、自主代理循环或 Git 原生差异。首先按工作流选择，其次按模型选择，您可以避免 90% 的集成问题。更新：2026年12月16日，Cline宣布[加入Replit](https://cline.bot/announcement)。新账户注册已关闭，现有的Cline点数和ClinePass可使用至2027年1月15日，扩展仍以Apache 2.0开源。',
+    intro: 'Cline 是一个自主的 VS Code 代理，可以计划、编辑多个文件并执行命令，具有明确的批准门控 — 最适合多文件重构和探索性的错误追踪。Aider 是一个以终端为先、Git 原生的 CLI，将每次编辑转换为具有外科级搜索和替换差异的提交 — 最适合全仓库工作和希望每次更改都反映在 `git log` 中的审阅者。按工作流原语（自动完成 vs 代理循环 vs Git 差异）选择，而不是按哪个工具听起来最强大。Continue.dev、Cline 和 Aider 是三个认真的开源编码工具，可以与本地 LLM 完美集成。它们不可互换：每一个都围绕不同的工作流原语构建 — 自动完成、自主代理循环或 Git 原生差异。首先按工作流选择，其次按模型选择，您可以避免 90% 的集成问题。更新：2026年12月16日，Cline宣布[加入Replit](https://cline.bot/announcement)。新账户注册已关闭，现有的Cline点数和ClinePass可使用至2027年1月15日，扩展仍以Apache 2.0开源。',
     metaDescription:
       'Continue.dev、Cline、Aider对比：三款支持本地LLM的AI编程助手。设置方法、自动补全、代理功能和编辑器支持全面评测。2026年本地开发工具选择指南。',
     twitterDescription:
