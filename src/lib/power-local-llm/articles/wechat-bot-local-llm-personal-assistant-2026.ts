@@ -6,7 +6,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     next_refresh_due: '2027-06-19',
     last_full_refresh: '2026-12-19',
     designSkin: 'hub',
@@ -384,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'en',
       author: authorPerson(),
       datePublished: '2026-05-26',
-      dateModified: '2026-12-19',
+      dateModified: '2026-12-20',
       'proficiencyLevel': 'Intermediate',
     },
     relatedReading: {
@@ -400,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     next_refresh_due: '2027-06-19',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
@@ -749,7 +749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'Testen und als Dienst ausführen', text: 'Mit einer Selbstnachricht testen, dann per NSSM als Windows-Hintergrunddienst ausführen' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'WeChat-Bot mit lokalem LLM: Ein privater KI-Assistent (2026)', description: 'WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise.', url: 'https://www.promptquorum.com/de/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'de', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-19' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'WeChat-Bot mit lokalem LLM: Ein privater KI-Assistent (2026)', description: 'WeChat-Assistent mit lokalem LLM: Tencents offizieller ClawBot mit Ollama oder das archivierte WeChatFerry. Einrichtung, Kontorisiken, Hardwarepreise.', url: 'https://www.promptquorum.com/de/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'de', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
         '[WeChat Lokale LLM Integration — 3 Integrationsmuster](/de/power-local-llm/wechat-local-llm-integration-2026) — Webhook-, WeChatFerry- und Mini-PC-Server-Muster für Entwickler',
@@ -763,7 +763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     next_refresh_due: '2027-06-19',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
@@ -1094,7 +1094,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'Tester et exécuter en service', text: "Tester avec un message à soi-même, puis exécuter comme service Windows en arrière-plan via NSSM" },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot WeChat avec LLM local : un assistant IA privé (2026)', description: 'Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel.', url: 'https://www.promptquorum.com/fr/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'fr', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-19' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot WeChat avec LLM local : un assistant IA privé (2026)', description: 'Assistant WeChat avec un LLM local : le ClawBot officiel de Tencent avec Ollama, ou WeChatFerry archivé. Installation, risques du compte, prix matériel.', url: 'https://www.promptquorum.com/fr/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'fr', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
         '[Intégration WeChat LLM local — 3 modèles d\'intégration](/fr/power-local-llm/wechat-local-llm-integration-2026) — modèles webhook, WeChatFerry et serveur mini-PC pour développeurs',
@@ -1108,13 +1108,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     next_refresh_due: '2027-06-19',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/wechat-bot-local-llm-personal-assistant-2026-overview-hero-ja.webp',
     title: 'ローカルLLMでWeChatボットを構築：プライベートAIパーソナルアシスタント（2026）',
-    seoTitle: 'ローカルLLMでWeChatボット：パーソナルアシスタント構築ガイド2026',
+    seoTitle: 'ローカルLLMでWeChatボット：構築ガイド2026',
     metaDescription: 'ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
@@ -1439,7 +1439,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'テストしてサービスとして実行', text: '自分宛のメッセージでテストし、NSSM経由でWindowsバックグラウンドサービスとして実行' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'ローカルLLMでWeChatボットを構築：プライベートAIパーソナルアシスタント（2026）', description: 'ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。', url: 'https://www.promptquorum.com/ja/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'ja', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-19' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'ローカルLLMでWeChatボットを構築：プライベートAIパーソナルアシスタント（2026）', description: 'ローカルLLMでWeChatアシスタント：テンセント公式ClawBotとOllama、またはアーカイブ済みのWeChatFerry。導入手順、アカウントのリスク、ハードウェア価格を解説します。', url: 'https://www.promptquorum.com/ja/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'ja', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
         '[WeChatローカルLLM統合ガイド——3つの統合パターン](/ja/power-local-llm/wechat-local-llm-integration-2026) — 開発者向けのWebhook、WeChatFerry、ミニPCサーバーパターン',
@@ -1453,7 +1453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     next_refresh_due: '2027-06-19',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
@@ -1784,7 +1784,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: '测试并作为服务运行', text: '发送自测消息进行测试，然后通过NSSM作为Windows后台服务运行' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: '用本地LLM打造微信机器人：2026年私人AI助手构建指南', description: '用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。', url: 'https://www.promptquorum.com/zh/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'zh', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-19' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: '用本地LLM打造微信机器人：2026年私人AI助手构建指南', description: '用本地LLM搭建微信助手：腾讯官方ClawBot插件配合Ollama，或已归档的WeChatFerry。包含配置步骤、账号风险、服务条款要点与最新硬件价格参考。', url: 'https://www.promptquorum.com/zh/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'zh', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
         '[微信本地LLM集成指南——3种集成模式](/zh/power-local-llm/wechat-local-llm-integration-2026) — 面向开发者的webhook、WeChatFerry和迷你主机服务器模式',
@@ -1798,13 +1798,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     next_refresh_due: '2027-06-19',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/wechat-bot-local-llm-personal-assistant-2026-overview-hero-es.webp',
     title: 'Bot de WeChat con LLM local: crea un asistente de IA privado (2026)',
-    seoTitle: 'Bot de WeChat con LLM local: guía de asistente personal 2026',
+    seoTitle: 'Bot de WeChat con LLM local: asistente personal 2026',
     metaDescription: 'Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
@@ -2129,7 +2129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'Probar y ejecutar como servicio', text: 'Prueba con un mensaje a ti mismo, luego ejecútalo como servicio de Windows en segundo plano mediante NSSM' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot de WeChat con LLM local: crea un asistente de IA privado (2026)', description: 'Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.', url: 'https://www.promptquorum.com/es/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'es', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-19' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot de WeChat con LLM local: crea un asistente de IA privado (2026)', description: 'Asistente de WeChat con un LLM local: el ClawBot oficial de Tencent con Ollama o el archivado WeChatFerry. Instalación, riesgos de cuenta y precios.', url: 'https://www.promptquorum.com/es/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'es', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
         '[Guía de integración de WeChat con LLM local — 3 patrones de integración](/es/power-local-llm/wechat-local-llm-integration-2026) — patrones de webhook, WeChatFerry y servidor mini PC para desarrolladores',
@@ -2143,7 +2143,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     next_refresh_due: '2027-06-19',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
@@ -2474,7 +2474,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: '테스트 및 서비스로 실행', text: '자신에게 보내는 메시지로 테스트한 뒤 NSSM으로 Windows 백그라운드 서비스로 실행' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: '로컬 LLM으로 위챗 봇 만들기: 프라이빗 AI 개인 비서 구축 (2026)', description: '로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다.', url: 'https://www.promptquorum.com/ko/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'ko', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-19' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: '로컬 LLM으로 위챗 봇 만들기: 프라이빗 AI 개인 비서 구축 (2026)', description: '로컬 LLM 위챗 비서: 텐센트 공식 ClawBot과 Ollama, 또는 보관 처리된 WeChatFerry. 설정 방법, 계정 위험, 하드웨어 가격을 정리했습니다.', url: 'https://www.promptquorum.com/ko/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'ko', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
         '[위챗 로컬 LLM 통합 가이드 — 3가지 통합 패턴](/ko/power-local-llm/wechat-local-llm-integration-2026) — 개발자를 위한 웹훅, WeChatFerry, 미니PC 서버 패턴',
@@ -2488,13 +2488,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     next_refresh_due: '2027-06-19',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
     heroImage: '/images/wechat-bot-local-llm-personal-assistant-2026-overview-hero-pt.webp',
     title: 'Bot do WeChat com LLM local: crie um assistente de IA privado (2026)',
-    seoTitle: 'Bot do WeChat com LLM local: guia de assistente pessoal 2026',
+    seoTitle: 'Bot do WeChat com LLM local: assistente pessoal 2026',
     metaDescription: 'Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.',
     educationalLevel: 'Intermediate',
     affiliateDisclosure: true,
@@ -2819,7 +2819,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'Testar e rodar como serviço', text: 'Teste com uma mensagem para si mesmo, depois rode como serviço do Windows em segundo plano via NSSM' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot do WeChat com LLM local: crie um assistente de IA privado (2026)', description: 'Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.', url: 'https://www.promptquorum.com/pt/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'pt-BR', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-19' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'Bot do WeChat com LLM local: crie um assistente de IA privado (2026)', description: 'Assistente do WeChat com LLM local: o ClawBot oficial da Tencent com Ollama ou o WeChatFerry arquivado. Instalação, riscos da conta e preços atuais.', url: 'https://www.promptquorum.com/pt/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'pt-BR', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
         '[Guia de integração do WeChat com LLM local — 3 padrões de integração](/pt/power-local-llm/wechat-local-llm-integration-2026) — padrões de webhook, WeChatFerry e servidor mini PC para desenvolvedores',
@@ -2833,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-26',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     next_refresh_due: '2027-06-19',
     designSkin: 'hub',
     theme: 'Productivity & Knowledge Tools',
@@ -3164,7 +3164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         { '@type': 'HowToStep', name: 'الاختبار والتشغيل كخدمة', text: 'اختبر برسالة موجّهة لنفسك، ثم شغّله كخدمة Windows في الخلفية عبر NSSM' },
       ],
     },
-    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'بوت WeChat بنموذج LLM محلي: بناء مساعد ذكاء اصطناعي شخصي خاص (2026)', description: 'مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة.', url: 'https://www.promptquorum.com/ar/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'ar', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-19' },
+    schema: { '@context': 'https://schema.org', '@type': 'TechArticle', headline: 'بوت WeChat بنموذج LLM محلي: بناء مساعد ذكاء اصطناعي شخصي خاص (2026)', description: 'مساعد WeChat بنموذج LLM محلي: إضافة ClawBot الرسمية من Tencent مع Ollama، أو WeChatFerry المؤرشف. طريقة الإعداد ومخاطر الحساب وأسعار الأجهزة.', url: 'https://www.promptquorum.com/ar/power-local-llm/wechat-bot-local-llm-personal-assistant-2026', inLanguage: 'ar', author: authorPerson(), datePublished: '2026-05-26', dateModified: '2026-12-20' },
     relatedReading: {
       items: [
         '[دليل تكامل WeChat مع LLM محلي — 3 أنماط تكامل](/ar/power-local-llm/wechat-local-llm-integration-2026) — أنماط webhook وWeChatFerry وخادم الجهاز المصغّر للمطورين',
