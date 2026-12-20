@@ -12,6 +12,8 @@ export interface BannerImage {
   author?: string
   license?: 'CC0' | 'CC BY 3.0' | 'CC BY 4.0'
   page?: string
+  /** True for our own AI-generated photos: they go through PhotoStage (full banner) but carry no credit line. */
+  photo?: true
 }
 
 const f = (name: string) => `https://commons.wikimedia.org/wiki/File:${name}`
@@ -63,6 +65,23 @@ export const PAGE_BANNER_IMAGES: Readonly<Record<string, BannerImage>> = {
   '/prompt-bites/best-budget-ai-laptop-under-1000': { src: '/images/aff-banner/neon-multi-laptops4.webp', alt: 'Four different laptops above a glossy floor with neon rings' },
   '/power-local-llm/apple-mlx-vs-nvidia-cuda-local-llm-2026': { src: '/images/aff-banner/neon-multi-computers4.webp', alt: 'A compact desktop computer, two laptops and an all-in-one above a glossy floor with neon rings' },
   '/power-local-llm/best-workstation-build-local-ai-2026': { src: '/images/aff-banner/neon-multi-parts4.webp', alt: 'A graphics card, a processor, a memory module and an SSD above a glossy floor with neon rings' },
+}
+
+/** AI-generated v2 images (image test, 2026-12-19): photorealistic product shots, variant 'a'. No license attribution. */
+export const BANNER_IMAGES_V2: Partial<Record<OfferId, BannerImage>> = {
+  'gpu-24gb':    { src: '/images/aff-banner/gpu-24gb-v2-a.webp',    alt: 'Large high-end graphics card with triple fans and purple lighting',     photo: true },
+  'gpu-budget':  { src: '/images/aff-banner/gpu-budget-v2-a.webp',  alt: 'Entry-level graphics card on a neutral grey studio background',         photo: true },
+  'mini-pc':     { src: '/images/aff-banner/mini-pc-v2-a.webp',     alt: 'Sleek brushed-aluminium mini PC on a white studio background',          photo: true },
+  mac:           { src: '/images/aff-banner/mac-v2-a.webp',         alt: 'Thin silver aluminium laptop open at an angle on a white background',   photo: true },
+  laptop:        { src: '/images/aff-banner/laptop-v2-a.webp',      alt: 'Slim modern laptop half-open at a three-quarter angle',                 photo: true },
+  'cloud-gpu':   { src: '/images/aff-banner/cloud-gpu-v2-a.webp',   alt: 'Server rack corridor with blue and teal lighting',                      photo: true },
+  nas:           { src: '/images/aff-banner/nas-v2-a.webp',         alt: 'Network attached storage tower with four drive bays and green LEDs',    photo: true },
+  vpn:           { src: '/images/aff-banner/vpn-v2-a.webp',         alt: 'Glowing shield with digital network nodes on a dark background',        photo: true },
+  'solar-kit':   { src: '/images/aff-banner/solar-kit-v2-a.webp',   alt: 'Compact solar panel mounted on an apartment balcony railing',           photo: true },
+  'smart-hub':   { src: '/images/aff-banner/smart-hub-v2-a.webp',   alt: 'Round smart home hub with ambient glow on a living room shelf',         photo: true },
+  monitor:       { src: '/images/aff-banner/monitor-v2-a.webp',     alt: 'Curved ultrawide monitor with colourful gradient on dark background',   photo: true },
+  sbc:           { src: '/images/aff-banner/sbc-v2-a.webp',         alt: 'Single-board computer with GPIO pins on a white macro background',      photo: true },
+  software:      { src: '/images/aff-banner/software-v2-a.webp',    alt: 'Floating code windows and UI panels in dark space with green glow',     photo: true },
 }
 
 /** Credit line text per locale: "Photo: {author}, {licence}" (names and licence ids stay as they are). */

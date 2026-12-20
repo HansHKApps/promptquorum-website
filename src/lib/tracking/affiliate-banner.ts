@@ -27,6 +27,8 @@ export interface AffBannerContext {
   testArm?: string
   /** What the strip actually showed: the arm when text was rendered, else 'none'. Read-outs use this, not test_arm, for text arms. */
   textVariant?: string
+  /** Image test arm: 'current' (neon strip) | 'v2' (new AI photo, full banner). */
+  imageArm?: string
 }
 
 export interface AffBannerClick {
@@ -56,6 +58,7 @@ export function affBannerProps(ctx: AffBannerContext): Record<string, string | n
     banner_count: ctx.bannerCount ?? 1,
     test_arm: ctx.testArm ?? 'none',
     text_variant: ctx.textVariant ?? 'none',
+    image_arm: ctx.imageArm ?? 'current',
     routing_on: bannerRoutingOn(),
     locale: localeFromPath(page),
     cluster: clusterFromPath(page),

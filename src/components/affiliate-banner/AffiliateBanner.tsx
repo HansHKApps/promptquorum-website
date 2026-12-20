@@ -17,12 +17,13 @@ import { goHref, routeProps, useRouteMeta, type RouteMeta } from '@/lib/affiliat
 import { AFF_RESERVED_HEIGHT, AFF_VIEW_MIN_MS, AFF_VIEW_THRESHOLD } from '@/lib/affiliate-banners/config'
 import { BANNER_UI, INTERNAL_UI, type OfferId } from '@/lib/affiliate-banners/copy'
 import { OFFER_TABLE } from '@/lib/affiliate-banners/offer-table.generated'
-import { BANNER_IMAGES, PAGE_BANNER_IMAGES, PHOTO_CREDIT, bannerSrcSet } from '@/lib/affiliate-banners/images'
+import { BANNER_IMAGES, BANNER_IMAGES_V2, PAGE_BANNER_IMAGES, PHOTO_CREDIT, bannerSrcSet, type BannerImage } from '@/lib/affiliate-banners/images'
 import { internalPageForOffer } from '@/lib/affiliate-banners/internal'
 import { buildMerchantUrl, merchantRel, priceIsShowable } from '@/lib/affiliate-banners/link'
 import { AFF_SIDE_PANEL_PAGES } from '@/lib/affiliate-banners/extra'
 import { bannerPlansFor, type BannerPlan } from '@/lib/affiliate-banners/lookup'
 import { bannerLine, textArmFor } from '@/lib/affiliate-banners/text-test'
+import { imageArmFor } from '@/lib/affiliate-banners/image-test'
 import { CELL_FORMAT, CELL_MERCHANTS, type BannerLocale, type BannerOffer, type MerchantLink } from '@/lib/affiliate-banners/types'
 import { trackAffBanner, type AffBannerContext } from '@/lib/tracking/affiliate-banner'
 import { localeFromPath } from '@/lib/tracking/promo'
@@ -48,13 +49,14 @@ interface OfferBlockProps {
   compare: boolean
   played: boolean
   onClick: ShopOnClick
+  imgOverride?: BannerImage
 }
 
 /** The product photo (real, freely licensed, credited) on a white stage; offers without a photo get a large category symbol. */
-function PhotoStage({ offer, locale, compare, played }: { offer: BannerOffer; locale: BannerLocale; compare: boolean; played: boolean }) {
-  const img = BANNER_IMAGES[offer.id as OfferId]
+function PhotoStage({ offer, locale, compare, played, imgOverride }: { offer: BannerOffer; locale: BannerLocale; compare: boolean; played: boolean; imgOverride?: BannerImage }) {
+  const img = imgOverride ?? BANNER_IMAGES[offer.id as OfferId]
   const copy = offer.copy[locale]
-  const neon = !!img && !img.author
+  const neon = !!img && !img.author && !img.photo
   const badge = !neon && copy.bestFor && (
     <span className="absolute start-3 top-3 z-10 rounded-full bg-hub-amber-tint px-3 py-1 text-xs font-black uppercase tracking-wide text-hub-amber-ink shadow-lg">{copy.bestFor}</span>
   )
@@ -87,7 +89,7 @@ function PhotoStage({ offer, locale, compare, played }: { offer: BannerOffer; lo
   )
 }
 
-function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlockProps) {
+function OfferBlock({ offer, locale, count, compare, played, onClick, imgOverride }: OfferBlockProps) {
   const ui = BANNER_UI[locale]
   const copy = offer.copy[locale]
   const links = offer.merchantsByLocale[locale].slice(0, count)
@@ -134,7 +136,7 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
   if (compare) {
     return (
       <div className="relative grid grid-cols-[38%_1fr] items-center gap-x-3 gap-y-2 rounded-2xl bg-black/25 p-2.5 ring-1 ring-white/25 sm:flex sm:flex-col sm:gap-4 sm:p-4">
-        <div className="col-start-1 row-start-1 sm:col-auto sm:row-auto"><PhotoStage offer={offer} locale={locale} compare played={played} /></div>
+        <div className="col-start-1 row-start-1 sm:col-auto sm:row-auto"><PhotoStage offer={offer} locale={locale} compare played={played} imgOverride={imgOverride} /></div>
         {text}
       </div>
     )
@@ -143,7 +145,7 @@ function OfferBlock({ offer, locale, count, compare, played, onClick }: OfferBlo
     <div className="relative grid grid-cols-1 items-center gap-y-4 sm:grid-cols-[1.15fr_1fr] sm:gap-8">
       {text}
       <div className="row-start-1 sm:col-start-2">
-        <PhotoStage offer={offer} locale={locale} compare={false} played={played} />
+        <PhotoStage offer={offer} locale={locale} compare={false} played={played} imgOverride={imgOverride} />
       </div>
     </div>
   )
@@ -240,6 +242,7 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
   const count = CELL_MERCHANTS[plan.cell]
   const compare = format === 'compare'
   const ui = BANNER_UI[locale]
+  const imgArm = imageArmFor(plan.group)
   const ctxFor = (offer: BannerOffer): AffBannerContext => ({
     bannerId: `${plan.group.split('/').pop()}:${offer.id}`,
     cell: plan.cell,
@@ -253,6 +256,7 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
     bannerCount: plan.bannerCount,
     testArm: textArmFor(plan.group) ?? 'none',
     textVariant: stripText(plan, offer, locale) ? (textArmFor(plan.group) ?? 'none') : 'none',
+    imageArm: imgArm,
   })
   const ctxRef = useRef(ctxFor(plan.offers[0]))
   useEffect(() => {
@@ -301,8 +305,10 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
 
   const first = plan.offers[0]
   const firstImg = first ? BANNER_IMAGES[first.id as OfferId] : undefined
+  // v2 arm: use AI photo in full banner. current arm: neon strip via PureBanner.
+  const firstImgV2 = imgArm === 'v2' && first ? BANNER_IMAGES_V2[first.id as OfferId] : undefined
   // Strip for every shop banner (owner 2026-12-05): two-offer cells show the first offer's strip only.
-  if (firstImg && !firstImg.author) {
+  if (firstImg && !firstImg.author && !firstImgV2) {
     return <PureBanner plan={plan} offer={first} locale={locale} innerRef={ref} played={played} onClick={onClick} />
   }
   const key = `${compare ? 'compare' : 'single'}${count}` as keyof typeof AFF_RESERVED_HEIGHT
@@ -334,7 +340,7 @@ function ShopBanner({ plan, locale }: { plan: BannerPlan; locale: BannerLocale }
           <span aria-hidden="true" className="absolute start-1/2 top-1/2 z-20 hidden h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full bg-white text-sm font-black uppercase text-hub-indigo-ink shadow-xl ring-4 ring-hub-orange ltr:-translate-x-1/2 rtl:translate-x-1/2 sm:flex">vs</span>
         )}
         {plan.offers.map((offer) => (
-          <OfferBlock key={offer.id} offer={offer} locale={locale} count={count} compare={compare} played={played} onClick={onClick} />
+          <OfferBlock key={offer.id} offer={offer} locale={locale} count={count} compare={compare} played={played} onClick={onClick} imgOverride={imgArm === 'v2' ? BANNER_IMAGES_V2[offer.id as OfferId] : undefined} />
         ))}
       </div>
 
