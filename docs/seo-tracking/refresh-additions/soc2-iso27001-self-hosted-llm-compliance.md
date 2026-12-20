@@ -1,0 +1,691 @@
+
+## 2026-12-20 (vs origin/main)
+- SOC 2 Type II and ISO 27001 readiness for self-hosted LLMs: what a vendor SOC 2 report covers, access logging, encryption and model vendor risk.
+- No. No software tool is "SOC 2 compliant" by itself — compliance is an audit outcome for your organization\'s specific implementation, evaluated by an independent auditor over a review period (Type II: commonly 3–12 months). Ollama and vLLM can support the technical controls an auditor checks (loggi
+- Vendor SOC 2 Reports and Self-Hosting
+- A vendor\'s SOC 2 report does not automatically cover the instance you host; check its system boundary and the controls it expects you to run.
+- The current text is the AICPA\'s [2017 Trust Services Criteria with revised points of focus (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). For an inference stack, look first at the common criteria CC6 (logical and physical acces
+- A SOC 2 Type II report commonly covers a review period of 3–12 months and tests whether a control operated effectively, not just whether it exists on the day of the audit.
+- The 2022 edition groups 93 controls into four themes: organizational (A.5), people (A.6), physical (A.7) and technological (A.8). Guides that cite A.9 or A.12 use the 2013 numbering. [Amendment 1:2024](https://www.iso.org/standard/88435.html) added climate-change considerations to clauses 4.1 and 4.
+- **An auditor expects to see who called the model, with what credential, and when — a requirement none of the common self-hosted engines satisfy without a gateway in front of them.** Ollama binds to `127.0.0.1:11434` by default and has no user accounts; vLLM exposes an OpenAI-compatible HTTP API that
+- **Agent and RAG actions**: log tool calls and retrieved document IDs, tied to the person who started the request, and filter retrieval by that user\'s permissions
+- **Log review**: a named owner, a fixed frequency and a record of what was checked
+- Use a dedicated VLAN or subnet for the inference host, with firewall rules that allow inbound traffic only from the API gateway and outbound traffic restricted to what the engine actually needs (model registry pulls, if any — many air-gapped deployments block outbound entirely after the model is dow
+- Does a Vendor\'s SOC 2 Report Cover a Self-Hosted Deployment?
+- **A vendor\'s SOC 2 report covers the system and services described in that report, not automatically the copy you run yourself.** Expect your self-hosted instance to fall inside your own audit scope, and treat the vendor\'s report as vendor-risk evidence.
+- The same applies to LLM gateways and data residency: self-hosting puts the gateway where you choose, but check every outbound connection. For example, [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) says it is SOC 2 Type II audited and that a self-hosted gateway stores no data on its s
+- **Type and period**: Type I or Type II, and which dates the testing covered
+- **Boundary**: whether the system description includes the self-managed software or only the hosted service
+- **Subservice organizations**: whether they are included or carved out
+- **Your duties**: the complementary user entity controls the report expects you to operate
+- **Data location**: where prompts, logs and embeddings are processed, including calls to model providers and telemetry
+- Often RBAC + audit logs; verify
+- Type I evaluates whether controls were designed appropriately at a single point in time. Type II evaluates whether those controls operated effectively over a review period, commonly 3–12 months. For an inference endpoint, Type II means your access logs, change-management records, and incident-respon
+- Does a vendor\'s SOC 2 report cover software we self-host?
+- Not automatically. A SOC 2 report covers the system described in it, which is often the vendor\'s hosted service. A copy you run on your own infrastructure normally sits in your scope. Read the system description, the report period and the complementary user entity controls, and ask your auditor how
+- Is SOC 2 a certification?
+- No. SOC 2 is an attestation report: an independent CPA firm gives an opinion on your controls. ISO/IEC 27001 is a certification of your information security management system by a certification body. Neither one certifies a piece of software such as Ollama or vLLM.
+- **AICPA 2017 Trust Services Criteria, revised points of focus 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLM security guide** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/)) and **Ollama authentication** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLM compliance page** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)), a vendor statement
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- SOC 2 Type II and ISO 27001 readiness for self-hosted LLMs: what a vendor SOC 2 report covers, access logging, encryption and model vendor risk.
+- Nein. Kein Software-Tool ist für sich genommen "SOC-2-konform" — Compliance ist ein Audit-Ergebnis für die konkrete Implementierung Ihrer Organisation, bewertet von einem unabhängigen Auditor über einen Prüfzeitraum (Type II: typischerweise 3–12 Monate). Ollama und vLLM können die technischen Kontro
+- Anbieterberichte und Self-Hosting
+- Der SOC-2-Bericht eines Anbieters deckt Ihre selbst gehostete Instanz nicht automatisch ab; prüfen Sie Systemgrenze und die bei Ihnen vorausgesetzten Kontrollen.
+- Nutzen Sie Sicherheit, wenn Ihr Bericht nur das Basiskriterium abdecken muss (verpflichtend in jedem SOC-2-Bericht). Ergänzen Sie Verfügbarkeit, wenn das LLM einen Produktiv-Workflow mit Verfügbarkeitszusage bedient. Ergänzen Sie Vertraulichkeit, wenn Prompts oder Ausgaben vertraglich geschützte Dat
+- Maßgeblich sind die [Trust Services Criteria 2017 der AICPA mit überarbeiteten Points of Focus (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). Für einen Inference-Stack sind zuerst die Common Criteria CC6 (logischer und physische
+- Ein SOC-2-Type-II-Bericht deckt typischerweise einen Prüfzeitraum von 3–12 Monaten ab und prüft, ob eine Kontrolle wirksam funktionierte — nicht nur, ob sie am Audit-Tag existiert.
+- Die Ausgabe 2022 ordnet 93 Kontrollen in vier Themen: organisatorisch (A.5), personell (A.6), physisch (A.7) und technologisch (A.8). Leitfäden mit A.9 oder A.12 verwenden die Nummerierung von 2013. [Amendment 1:2024](https://www.iso.org/standard/88435.html) hat die Klauseln 4.1 und 4.2 um Klimawand
+- **Ein Auditor erwartet nachvollziehbar zu sehen, wer mit welcher Anmeldeinformation wann auf das Modell zugegriffen hat — eine Anforderung, die keine der gängigen selbst gehosteten Engines ohne vorgeschaltetes Gateway erfüllt.** Ollama bindet standardmäßig an `127.0.0.1:11434` und kennt keine Benutz
+- **Agenten- und RAG-Aktionen**: Tool-Aufrufe und abgerufene Dokument-IDs protokollieren, der auslösenden Person zuordnen und den Abruf nach deren Berechtigungen filtern
+- **Log-Prüfung**: benannte Verantwortliche, fester Rhythmus und Nachweis, was geprüft wurde
+- Nutzen Sie Ihren bestehenden Incident-Response-Plan als Basis und ergänzen Sie modellspezifische Auslöser: unerwartete Änderungen an Modellgewichtsdateien, ungewöhnliche Anfragespitzen von einer einzelnen Anmeldeinformation oder Output-Logs mit einem Prompt-Injection-Muster. Legen Sie fest, wer info
+- Nutzen Sie ein dediziertes VLAN oder Subnetz für den Inference-Host, mit Firewall-Regeln, die eingehenden Traffic nur vom API-Gateway zulassen und ausgehenden Traffic auf das tatsächlich Benötigte beschränken (Modell-Registry-Abrufe, sofern vorhanden — viele Air-Gapped-Deployments blockieren ausgehe
+- Deckt der SOC-2-Bericht eines Anbieters ein selbst gehostetes Deployment ab?
+- **Der SOC-2-Bericht eines Anbieters deckt das darin beschriebene System und die beschriebenen Dienste ab, nicht automatisch die Kopie, die Sie selbst betreiben.** Rechnen Sie damit, dass Ihre selbst gehostete Instanz in Ihren eigenen Prüfumfang fällt, und nutzen Sie den Anbieterbericht als Nachweis 
+- Das gilt auch für LLM-Gateways und Datenresidenz: Beim Self-Hosting bestimmen Sie den Standort des Gateways, prüfen Sie aber jede ausgehende Verbindung. Beispiel: [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) gibt an, nach SOC 2 Type II geprüft zu sein und bei selbst gehosteten Gatew
+- **Typ und Zeitraum**: Type I oder Type II und welche Daten der Test abdeckte
+- **Systemgrenze**: ob die Systembeschreibung die selbst verwaltete Software einschließt oder nur den gehosteten Dienst
+- **Unterdienstleister**: ob sie einbezogen oder ausgeklammert sind
+- **Ihre Pflichten**: die ergänzenden Kontrollen beim Nutzer, die der Bericht bei Ihnen voraussetzt
+- **Datenstandort**: wo Prompts, Logs und Embeddings verarbeitet werden, einschließlich Aufrufen an Modellanbieter und Telemetrie
+- Oft RBAC + Audit-Logs; prüfen
+- Type I bewertet, ob Kontrollen zu einem einzelnen Zeitpunkt angemessen konzipiert wurden. Type II bewertet, ob diese Kontrollen über einen Prüfzeitraum von typischerweise 3–12 Monaten wirksam funktioniert haben. Für einen Inference-Endpunkt bedeutet Type II, dass Zugriffs-Logs, Change-Management-Auf
+- Deckt der SOC-2-Bericht eines Anbieters selbst gehostete Software ab?
+- Nicht automatisch. Ein SOC-2-Bericht gilt für das darin beschriebene System, häufig den gehosteten Dienst des Anbieters. Eine Kopie auf Ihrer Infrastruktur liegt in der Regel in Ihrem Prüfumfang. Lesen Sie Systembeschreibung, Berichtszeitraum und die beim Nutzer vorausgesetzten Kontrollen und klären
+- Ist SOC 2 eine Zertifizierung?
+- Nein. SOC 2 ist ein Prüfbericht: Eine unabhängige Wirtschaftsprüfungsgesellschaft (CPA-Firma) gibt ein Urteil zu Ihren Kontrollen ab. ISO/IEC 27001 ist eine Zertifizierung Ihres Informationssicherheits-Managementsystems durch eine Zertifizierungsstelle. Keines von beiden zertifiziert Software wie Ol
+- **AICPA Trust Services Criteria 2017, Points of Focus 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLM-Sicherheitsleitfaden** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Ollama-Authentifizierung** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLM-Compliance-Seite** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — Herstellerangabe
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- Non. Aucun outil logiciel n\'est "conforme SOC 2" à lui seul — la conformité est un résultat d\'audit propre à l\'implémentation de votre organisation, évalué par un auditeur indépendant sur une période de revue (Type II : généralement 3 à 12 mois). Ollama et vLLM peuvent soutenir les contrôles tech
+- Rapports éditeurs et auto-hébergement
+- Le rapport SOC 2 d\'un éditeur ne couvre pas automatiquement l\'instance que vous hébergez ; vérifiez son périmètre et les contrôles qu\'il attend de vous.
+- Utilisez le critère sécurité si votre rapport ne couvre que le critère de base (obligatoire dans tout rapport SOC 2). Ajoutez disponibilité si le LLM sert un flux de production avec un engagement de disponibilité. Ajoutez confidentialité si les prompts ou sorties contiennent des données contractuell
+- Le texte de référence est celui des [Trust Services Criteria 2017 de l\'AICPA avec points d\'attention révisés (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). Pour une pile d\'inférence, examinez d\'abord les critères communs CC6
+- Commencez par les contrôles organisationnels (A.5), qui couvrent le risque fournisseur lié à l\'éditeur du modèle et pas seulement au fournisseur logiciel. Ajoutez ensuite les contrôles technologiques (A.8), qui couvrent directement le chiffrement, la journalisation et le durcissement des terminaux.
+- L\'édition 2022 regroupe 93 contrôles en quatre thèmes : organisationnel (A.5), humain (A.6), physique (A.7) et technologique (A.8). Les guides qui citent A.9 ou A.12 utilisent la numérotation de 2013. L\'[amendement 1:2024](https://www.iso.org/standard/88435.html) a ajouté la prise en compte du cha
+- **Un auditeur s\'attend à voir qui a appelé le modèle, avec quel identifiant, et quand — une exigence qu\'aucun des moteurs auto-hébergés courants ne satisfait sans passerelle en amont.** Ollama se lie par défaut à `127.0.0.1:11434` et n\'a pas de comptes utilisateurs ; vLLM expose une API HTTP comp
+- Utilisez une passerelle API (Kong, Envoy, ou la couche de gestion API d\'un fournisseur cloud) devant le moteur d\'inférence pour ajouter des clés API ou OAuth2 par appelant, puis journalisez chaque requête avec identité, horodatage, version du modèle et nombre de tokens vers un système ingérable pa
+- **Actions d\'agents et RAG** : journaliser les appels d\'outils et les identifiants des documents récupérés, les rattacher à la personne à l\'origine de la demande et filtrer la recherche selon ses droits
+- **Revue des journaux** : un responsable nommé, une fréquence fixe et une trace de ce qui a été contrôlé
+- Utilisez le chiffrement complet du disque (LUKS sur Linux, BitLocker sur Windows, FileVault sur macOS) sur l\'hôte d\'inférence comme base. Ajoutez la terminaison TLS sur la passerelle pour tout appel API entrant — n\'exposez jamais le port d\'inférence brut en HTTP en clair, même à l\'intérieur d\'
+- Déployez une version épinglée (somme de contrôle exacte du modèle, pas un pointeur « latest ») pour pouvoir revenir en arrière de façon traçable. Exigez une approbation documentée, même légère comme une revue de pull request, avant tout changement de modèle en production, avec l\'approbateur, la dat
+- Vérifiez d\'abord l\'identité et le parcours de l\'éditeur : un modèle de Meta, Mistral AI, Alibaba/Qwen ou d\'une organisation identifiable présente un autre profil de risque qu\'un dépôt anonyme. Contrôlez la somme de contrôle du fichier par rapport à celle publiée avant le déploiement, vérifiez l
+- Partez de votre plan de réponse aux incidents et ajoutez des déclencheurs propres aux modèles : modification inattendue des fichiers de poids, pic de requêtes sur un même identifiant, journaux de sortie montrant un motif d\'injection de prompt. Définissez qui est prévenu, quelles preuves sont conser
+- Choisissez une durée de conservation correspondant à un besoin réel d\'audit ou de débogage. Pour le trafic courant, journalisez les métadonnées (appelant, horodatage, nombre de tokens, version du modèle) sans le texte des prompts, et réservez le contenu complet à une fenêtre plus courte et plus res
+- Limitez le trafic sortant au strict nécessaire (téléchargements de modèles, par exemple). Le trafic entre nœuds [vLLM](https://docs.vllm.ai/en/latest/usage/security/) n\'est pas sécurisé par défaut et exige un réseau isolé ; `VLLM_SERVER_DEV_MODE` doit rester désactivé en production. Si les prompts 
+- Le rapport SOC 2 d\'un éditeur couvre-t-il un déploiement auto-hébergé ?
+- **Le rapport SOC 2 d\'un éditeur couvre le système et les services qu\'il décrit, pas automatiquement la copie que vous exploitez.** Attendez-vous à ce que votre instance auto-hébergée relève de votre propre périmètre d\'audit, et traitez le rapport comme une preuve pour l\'évaluation du fournisseur
+- Il en va de même pour les passerelles LLM et la résidence des données : en auto-hébergement, vous choisissez l\'emplacement, mais vérifiez chaque connexion sortante. Par exemple, [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) déclare être audité SOC 2 Type II et ne stocker aucune donn
+- **Type et période** : Type I ou Type II, et les dates couvertes par les tests
+- **Périmètre** : la description du système inclut-elle le logiciel que vous gérez ou seulement le service hébergé
+- **Sous-traitants** : inclus dans le rapport ou exclus
+- **Vos obligations** : les contrôles complémentaires côté utilisateur que le rapport suppose
+- **Localisation des données** : où sont traités prompts, journaux et embeddings, appels aux fournisseurs de modèles et télémétrie compris
+- Choisissez Ollama ou vLLM si vous êtes prêt à construire vous-même la passerelle, la journalisation et le contrôle d\'accès. Choisissez une plateforme d\'inférence d\'entreprise si vous préférez payer des fonctions RBAC et d\'audit intégrées ; la documentation ISMS reste nécessaire dans les deux cas
+- Souvent RBAC + audit ; à vérifier
+- Utilisez une plateforme d\'automatisation de la conformité si vous gérez un programme SOC 2 ou ISO 27001 plus large dans l\'entreprise et souhaitez une surveillance continue pour tout sauf la couche LLM auto-hébergée. Passez-vous-en si le déploiement LLM est votre seul système dans le périmètre : un
+- Type I évalue si les contrôles étaient conçus de manière appropriée à un instant donné. Type II évalue si ces contrôles ont fonctionné efficacement sur une période de revue, généralement 3 à 12 mois. Pour un point de terminaison d\'inférence, Type II signifie que vos journaux d\'accès et preuves de 
+- Le rapport SOC 2 d\'un éditeur couvre-t-il un logiciel auto-hébergé ?
+- Pas automatiquement. Un rapport SOC 2 porte sur le système qu\'il décrit, souvent le service hébergé de l\'éditeur. Une copie sur votre infrastructure relève normalement de votre périmètre. Lisez la description du système, la période couverte et les contrôles complémentaires côté utilisateur, puis v
+- Le SOC 2 est-il une certification ?
+- Non. Le SOC 2 est un rapport d\'attestation : un cabinet d\'experts-comptables indépendant (CPA) donne une opinion sur vos contrôles. L\'ISO/IEC 27001 est une certification de votre système de management de la sécurité de l\'information par un organisme certificateur. Aucun des deux ne certifie un l
+- **Trust Services Criteria 2017 de l\'AICPA, points d\'attention 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **Guide de sécurité vLLM** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Authentification Ollama** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **Page conformité de LiteLLM** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — déclaration de l\'éditeur
+- **Cloud Security Alliance : The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- いいえ。単体のソフトウェアツールが「SOC 2準拠」になることはありません。コンプライアンスは組織固有の実装に対する監査結果であり、独立監査人がレビュー期間(Type IIは通常3〜12か月)にわたって評価します。OllamaとvLLMは監査人が確認する技術的統制(ログ記録、アクセス制限、暗号化)を支える基盤にはなりますが、そのままで完成した監査証跡を提供するものではありません。認証、構造化ログ、暗号化、文書化された変更管理プロセスを推論エンジンの周囲に自ら構築する必要があります。
+- ベンダーのSOC 2レポートは自社でホストするインスタンスを自動的には対象としない。システム境界と利用者側に求められる統制を確認する。
+- レポートが基礎基準のみでよい場合はセキュリティ(すべてのSOC 2レポートで必須)を使う。可用性の約束がある本番業務にLLMを使うなら可用性、プロンプトや出力に契約上保護されたデータが含まれるなら機密保持、出力が後続の判断に使われるなら処理のインテグリティ、プロンプトに特定可能な個人の情報が含まれるならプライバシーを追加する。
+- 基準の本文は、AICPAの[Trust Services Criteria 2017(着眼点2022年改訂版)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022)です。推論スタックでは、まず共通基準のCC6(論理的・物理的アクセス)、CC7(システム運用)、CC8(変更管理)、CC9(リスク低減)を確認する。[Cloud Security Allianceの調査ノート](https://labs.cloudsecurityal
+- まず組織的管理策(A.5)を使う。ソフトウェアベンダーだけでなくモデル公開元のサプライヤーリスクも対象となる。次に技術的管理策(A.8)を加えると、暗号化、ログ記録、端末の堅牢化が直接カバーされる。
+- 2022年版は93の管理策を組織的(A.5)、人的(A.6)、物理的(A.7)、技術的(A.8)の4テーマに分類している。A.9やA.12を挙げる解説は2013年版の番号である。[追補1:2024](https://www.iso.org/standard/88435.html)で箇条4.1と4.2に気候変動への考慮が加わり、2013年版認証の移行期間は2025年10月31日に終了した。
+- **監査人は誰がどの資格情報でいつモデルを呼び出したかを確認したいと考えるが、一般的なセルフホストエンジンはいずれもゲートウェイなしではこれを満たさない。** Ollamaはデフォルトで`127.0.0.1:11434`にバインドしユーザーアカウントを持たず、vLLMはOpenAI互換HTTP APIを公開し、共有の静的APIキー([--api-key](https://docs.vllm.ai/en/latest/cli/serve/))を要求できるが、ユーザーアカウントも呼び出し元別の独自の監査証跡も持たない。vLLMのドキュメントによると、このキーが認証するのは`/v1`、`/v2`、`
+- 推論エンジンの前段にAPIゲートウェイ(Kong、Envoy、クラウドプロバイダーのAPI管理層など)を配置して呼び出し元ごとのAPIキーやOAuth2を追加し、呼び出し元ID・タイムスタンプ・モデルバージョン・トークン数をSIEMが取り込める形式でログ記録する。プロンプトや応答の全文はアクセスログに保存せず、データ保持の節で述べる別管理のプロンプトログ保管先に置く。
+- **エージェントとRAGの操作**:ツール呼び出しと取得した文書IDを、依頼した本人と紐づけて記録し、検索は本人の権限で絞り込む
+- **ログの点検**:担当者と頻度を決め、何を確認したかを残す
+- 推論ホストではディスク全体暗号化(LinuxならLUKS、WindowsならBitLocker、macOSならFileVault)を基本とする。ゲートウェイでのすべての受信APIコールにTLS終端を追加し、VPC内であっても生の推論ポートを平文HTTPで公開しない。プロンプトログ保管先の鍵は、設定ファイルに書いた静的キーではなく、マネージドKMS(AWS KMS、Azure Key Vault、HashiCorp Vault)で管理する。
+- ロールバックを追跡可能にするため、「latest」のような可変指定ではなくモデルのチェックサムで固定したバージョンをデプロイする。本番モデルを切り替える前に、プルリクエストレビューのような簡易なものでも文書化した承認を必須とし、承認者、日付、理由を記録する。
+- 最初に公開元の身元と実績を確認する。Meta、Mistral AI、Alibaba/Qwenなど特定できる組織のモデルと匿名のアップロードではリスクが異なる。デプロイ前にファイルのチェックサムを公開ハッシュと照合し、商用利用の制限を確認し、モデルを読み込む配信エンジン(llama.cpp、vLLMなど)のCVEを追跡する。
+- 既存のインシデント対応計画を基に、モデル固有のトリガーを追加する。想定外の重みファイル変更、単一の資格情報からのリクエスト急増、プロンプトインジェクションの兆候がある出力ログなどである。通知先、保全する証跡、エンドポイントを分離できるまでの時間を定める。
+- 監査やデバッグに実際に必要な保持期間を選ぶ。通常のトラフィックはプロンプト本文を含めずメタデータ(呼び出し元、タイムスタンプ、トークン数、モデルバージョン)を記録し、全文は期間を短くアクセスを厳しく制限した保管に限る。
+- 専用のVLANまたはサブネットを用意し、受信はAPIゲートウェイからのみ、送信はモデル取得など必要なものに限定する。[vLLM](https://docs.vllm.ai/en/latest/usage/security/)のノード間通信は既定で保護されないため隔離ネットワークが必要であり、本番では`VLLM_SERVER_DEV_MODE`を無効にしておく。プロンプトをホスト外に出せない場合は、`OLLAMA_NO_CLOUD=1`で[Ollamaのクラウド機能を無効化](https://docs.ollama.com/faq)する。
+- ベンダーのSOC 2レポートはセルフホスト環境を対象にするのか?
+- **ベンダーのSOC 2レポートが対象とするのは、そこに記述されたシステムとサービスであり、自社で動かすコピーが自動的に含まれるわけではない。** セルフホストのインスタンスは自社の監査範囲に入ると想定し、ベンダーのレポートはサプライヤー評価の証跡として扱う。
+- LLMゲートウェイとデータの所在も同様である。セルフホストなら設置場所は選べるが、外向きの通信はすべて確認する。例えば[LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance)は、SOC 2 Type IIの監査を受けており、セルフホストのゲートウェイではデータを自社サーバーに保存しないと説明する一方、一部のEnterprise機能は同社に接続する(リクエスト数の計測、およびオフライン確認に失敗した場合のライセンス確認)。これはベンダー自身の説明であり、利用するバージョンで確認する。
+- **種類と期間**:Type IかType IIか、テスト対象の期間
+- **システム境界**:記述が自社管理のソフトウェアを含むか、ホスト型サービスのみか
+- **再委託先**:レポートに含まれるか除外されているか
+- **自社の義務**:レポートが利用者側に求める補完的な統制
+- **データの所在**:プロンプト、ログ、埋め込みの処理場所(モデル提供者への通信やテレメトリを含む)
+- ゲートウェイ、ログ、アクセス制御を自社で構築できるならOllamaかvLLMを使う。RBACと監査ログを組み込みで購入したいならエンタープライズ向け推論基盤を選ぶ。いずれの場合もISMS文書は必要である。
+- 会社全体でより広いSOC 2/ISO 27001プログラムを運用しており、セルフホストLLM層以外を継続的に監視したい場合はコンプライアンス自動化プラットフォームの利用を検討する。対象範囲がLLMデプロイのみなら導入を見送ってよい。手作業で管理する証跡フォルダーの方が安く済む場合がある。
+- Type Iはある一時点で統制が適切に設計されていたかを評価します。Type IIは通常3〜12か月のレビュー期間にわたって統制が効果的に機能していたかを評価します。推論エンドポイントでは、Type IIはアクセスログや変更管理記録が監査当日だけでなく期間を通じて継続的に存在する必要があることを意味します。
+- ベンダーのSOC 2レポートは、セルフホストするソフトウェアも対象になりますか?
+- 自動的には対象になりません。SOC 2レポートは記述されたシステムを対象とし、多くはベンダーのホスト型サービスです。自社インフラで動かすコピーは通常、自社の範囲に入ります。システム記述、対象期間、利用者側の補完的統制を読み、扱い方は監査人に相談してください。
+- いいえ。SOC 2は保証報告書で、独立したCPA事務所が統制について意見を表明します。ISO/IEC 27001は認証機関が情報セキュリティマネジメントシステムを認証するものです。どちらもOllamaやvLLMといったソフトウェア自体を認証するものではありません。
+- **AICPA Trust Services Criteria 2017(着眼点2022年版)** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLMセキュリティガイド** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Ollamaの認証** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLMのコンプライアンスページ** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — ベンダーの説明
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- 不能。没有任何单一软件工具本身"符合SOC 2"——合规性是针对贵组织具体实施情况的审计结论,由独立审计师在一个审查期内(Type II通常为3至12个月)进行评估。Ollama和vLLM可以支撑审计师检查的技术控制项(日志、访问限制、加密),但没有一个能开箱即用地提供完整的审计轨迹。您仍需在所用的推理引擎周围自行搭建身份验证、结构化日志、加密以及文档化的变更管理流程。
+- 供应商的SOC 2报告并不自动覆盖您自托管的实例;请核对系统边界和报告要求您执行的控制。
+- 如果报告只需覆盖基本标准,使用安全性(每份SOC 2报告都必选)。若LLM支撑有可用性承诺的生产流程,增加可用性;若提示词或输出包含受合同保护的数据,增加保密性;若输出用于下游决策,增加处理完整性;若提示词包含可识别个人的信息,增加隐私性。
+- 现行文本是AICPA的[2017年版Trust Services Criteria(2022年修订关注点)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022)。对推理技术栈,应先看通用标准CC6(逻辑与物理访问)、CC7(系统运行)、CC8(变更管理)和CC9(风险缓释)。[云安全联盟(CSA)2026年8月的研究说明](https://labs.cloudsecurityalliance.org/research/csa-r
+- 先使用组织类控制项(A.5),它覆盖模型发布者的供应商风险,而不只是软件供应商。再补充技术类控制项(A.8),它直接涵盖加密、日志和终端加固。
+- 2022版将93项控制措施分为四类:组织(A.5)、人员(A.6)、物理(A.7)和技术(A.8)。引用A.9或A.12的指南使用的是2013版编号。[第1号修正案(2024)](https://www.iso.org/standard/88435.html)在第4.1和4.2条中加入了气候变化考量,2013版证书的过渡期已于2025年10月31日结束。
+- **审计员希望看到谁用什么凭证在何时调用了模型——而常见的自托管引擎在没有前置网关的情况下都无法满足这一要求。** Ollama默认绑定`127.0.0.1:11434`,没有用户账户体系;vLLM提供OpenAI兼容的HTTP API,可要求使用共享的静态API密钥([--api-key](https://docs.vllm.ai/en/latest/cli/serve/)),但自身没有用户账户体系及按调用方区分的审计轨迹。vLLM文档指出,该密钥仅对`/v1`、`/v2`、`/inference`和`/cohere`路径前缀下的端点进行身份验证,因此应在所有端点前部署网关。[vLLM](h
+- 在推理引擎前部署API网关(Kong、Envoy或云厂商的API管理层),为每个调用方添加API密钥或OAuth2,并将每次请求的调用方身份、时间戳、模型版本和令牌数记录到SIEM可摄取的系统中。不要把提示词和响应全文写入访问日志,应放入单独管理的提示词日志存储(见数据保留部分)。
+- **代理与RAG操作**:记录工具调用和检索到的文档ID,关联到发起请求的人,并按其权限过滤检索
+- **日志复核**:指定负责人和固定频率,并留下复核记录
+- 在推理主机上使用全盘加密(Linux上的LUKS、Windows上的BitLocker、macOS上的FileVault)作为基线。为每次入站API调用在网关处添加TLS终止——即使在VPC内部,也绝不以明文HTTP暴露原始推理端口。提示词日志存储的密钥应使用托管KMS(AWS KMS、Azure Key Vault、HashiCorp Vault),而不是写在配置文件里的静态密钥。
+- 部署固定版本(精确的模型校验和,而非可变的latest指向),使回滚可行且可审计。在生产环境更换模型前设置书面审批步骤,哪怕只是拉取请求评审,并记录审批人、日期和原因。
+- 首先核查发布者的身份和记录:来自Meta、Mistral AI、Alibaba/Qwen等可识别组织的模型,风险不同于匿名上传。部署前将文件校验和与发布的哈希比对,检查商业使用许可限制,并跟踪加载模型的服务引擎(llama.cpp、vLLM等)的CVE。
+- 以现有事件响应计划为基础,增加模型专属触发条件:权重文件意外变更、单一凭证请求量激增、输出日志出现提示词注入模式。明确通知对象、需保存的证据以及隔离端点所需时间。
+- 保留期限应对应实际的审计或排错需要。常规流量只记录元数据(调用方、时间戳、令牌数、模型版本)而不含提示词正文,完整内容仅在更短且访问更严格的窗口内保存。
+- 为推理主机划分专用VLAN或子网,防火墙只允许来自API网关的入站流量,出站流量限于必要用途(如拉取模型)。[vLLM](https://docs.vllm.ai/en/latest/usage/security/)节点间通信默认不安全,需要隔离网络;生产环境应关闭`VLLM_SERVER_DEV_MODE`。如果提示词不得离开主机,请用`OLLAMA_NO_CLOUD=1`[关闭Ollama的云功能](https://docs.ollama.com/faq)。
+- **供应商的SOC 2报告覆盖的是报告中描述的系统和服务,并不自动包括您自己运行的副本。** 应预期自托管实例属于您自己的审计范围,把供应商报告当作供应商评估证据。
+- LLM网关和数据驻留同样如此:自托管可以决定网关位置,但要检查每一条出站连接。例如,[LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance)称其通过SOC 2 Type II审计,自托管网关不在其服务器上存储数据,但部分企业版功能仍会连接到该公司(请求计数,以及离线校验失败时的许可证检查)。这是供应商自述,请针对您的版本核实。
+- **类型与期间**:Type I还是Type II,测试覆盖哪些日期
+- **系统边界**:系统描述是否包含您自行管理的软件,还是仅托管服务
+- **数据位置**:提示词、日志和嵌入在哪里处理,包括对模型提供商的调用和遥测
+- 若愿意自行搭建网关、日志和访问控制,选择Ollama或vLLM;若愿意为内置RBAC和审计日志付费,选择企业推理平台。两种情况下仍需ISMS文档。
+- 如果贵公司在整个组织范围内运行更广泛的SOC 2或ISO 27001项目,并希望对除自托管LLM层之外的一切实现持续监控,可以考虑使用合规自动化平台。如果LLM部署是范围内唯一的系统,可以不用平台:手工维护的证据文件夹可能更省钱。
+- Type I评估的是控制措施在某一时间点是否设计得当。Type II评估的是这些控制措施在一个审查期(通常为3至12个月)内是否有效运行。对推理端点而言,Type II意味着访问日志、变更管理记录和事件响应证据需要在整个审查期内持续存在,而不只是在审计当天。
+- 不会自动覆盖。SOC 2报告针对其描述的系统,通常是供应商的托管服务。运行在您自己基础设施上的副本一般属于您的范围。请阅读系统描述、报告期间和用户端补充控制,并与审计员确认如何使用该报告。
+- 不是。SOC 2是鉴证报告,由独立的CPA事务所对您的控制发表意见。ISO/IEC 27001是认证机构对信息安全管理体系的认证。两者都不认证Ollama或vLLM这类软件本身。
+- **AICPA 2017年版Trust Services Criteria(2022年关注点)** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLM安全指南** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Ollama身份验证** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLM合规页面** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — 供应商自述
+- **云安全联盟:The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- No. Ninguna herramienta de software es "compatible con SOC 2" por sí sola — el cumplimiento es un resultado de auditoría para la implementación específica de tu organización, evaluado por un auditor independiente durante un periodo de revisión (Type II: normalmente 3–12 meses). Ollama y vLLM pueden 
+- Informes de proveedor y autoalojamiento
+- El informe SOC 2 de un proveedor no cubre automáticamente la instancia que alojas; revisa su límite de sistema y los controles que espera de ti.
+- Usa seguridad si tu informe solo necesita el criterio base (obligatorio en todo informe SOC 2). Añade disponibilidad si el LLM atiende un flujo de producción con compromiso de disponibilidad; confidencialidad si los prompts o las salidas contienen datos protegidos por contrato; integridad del proces
+- El texto de referencia son los [Trust Services Criteria 2017 de la AICPA con puntos de enfoque revisados (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). En una pila de inferencia, revisa primero los criterios comunes CC6 (acceso 
+- Empieza por los controles organizativos (A.5), que cubren el riesgo de proveedor del editor del modelo y no solo del proveedor de software. Añade después los controles tecnológicos (A.8), que cubren cifrado, registro y endurecimiento de equipos.
+- La edición de 2022 agrupa 93 controles en cuatro temas: organizativos (A.5), de personas (A.6), físicos (A.7) y tecnológicos (A.8). Las guías que citan A.9 o A.12 usan la numeración de 2013. La [enmienda 1:2024](https://www.iso.org/standard/88435.html) añadió consideraciones sobre el cambio climátic
+- **Un auditor espera ver quién llamó al modelo, con qué credencial y cuándo — un requisito que ninguno de los motores autoalojados comunes cumple sin un gateway delante.** Ollama se vincula por defecto a `127.0.0.1:11434` y no tiene cuentas de usuario; vLLM expone una API HTTP compatible con OpenAI q
+- Usa un API gateway (Kong, Envoy, o la capa de gestión de API de un proveedor cloud) delante del motor de inferencia para añadir claves API u OAuth2 por llamador, y registre cada solicitud con identidad, marca temporal, versión del modelo y conteo de tokens hacia un sistema que tu SIEM pueda ingerir.
+- **Acciones de agentes y RAG**: registra las llamadas a herramientas y los ID de documentos recuperados, vinculados a la persona que inició la solicitud, y filtra la recuperación según sus permisos
+- **Revisión de registros**: un responsable designado, una frecuencia fija y constancia de lo revisado
+- Usa cifrado de disco completo (LUKS en Linux, BitLocker en Windows, FileVault en macOS) en el host de inferencia como línea base. Añade terminación TLS en el gateway para cada llamada API entrante — nunca expongas el puerto de inferencia sin cifrar sobre HTTP en texto plano, ni siquiera dentro de un
+- Despliega una versión fijada (checksum exacto del modelo, no un puntero «latest») para poder revertir de forma trazable. Exige una aprobación documentada, aunque sea ligera como la revisión de un pull request, antes de cambiar un modelo en producción, y registra quién aprobó, cuándo y por qué.
+- Comprueba primero la identidad y trayectoria del publicador: un modelo de Meta, Mistral AI, Alibaba/Qwen u otra organización identificable tiene un perfil de riesgo distinto al de una subida anónima. Verifica el checksum del archivo contra el hash publicado antes del despliegue, revisa las restricci
+- Parte de tu plan de respuesta a incidentes y añade disparadores propios de modelos: cambios inesperados en los archivos de pesos, picos de solicitudes desde una misma credencial o registros de salida con patrones de inyección de prompts. Define quién recibe el aviso, qué evidencia se conserva y con 
+- Elige una ventana de retención que responda a una necesidad real de auditoría o depuración. Para el tráfico rutinario, registra metadatos (llamador, marca temporal, tokens, versión del modelo) sin el texto del prompt, y reserva el contenido completo para una ventana más corta y restringida.
+- Usa una VLAN o subred dedicada con reglas de firewall que solo admitan tráfico entrante desde el gateway y limiten el saliente a lo necesario (descarga de modelos). El tráfico entre nodos de [vLLM](https://docs.vllm.ai/en/latest/usage/security/) no está protegido por defecto y requiere una red aisla
+- ¿Cubre el informe SOC 2 de un proveedor un despliegue autoalojado?
+- **El informe SOC 2 de un proveedor cubre el sistema y los servicios que describe, no automáticamente la copia que tú ejecutas.** Cuenta con que tu instancia autoalojada entre en tu propio alcance de auditoría y usa el informe como evidencia de evaluación del proveedor.
+- Lo mismo vale para los gateways de LLM y la residencia de datos: al autoalojar eliges dónde está el gateway, pero revisa cada conexión saliente. Por ejemplo, [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) declara estar auditado en SOC 2 Type II y no almacenar datos en sus servidores c
+- **Tipo y periodo**: Type I o Type II y las fechas cubiertas por las pruebas
+- **Límite del sistema**: si la descripción incluye el software que tú gestionas o solo el servicio alojado
+- **Subproveedores**: si se incluyen o se excluyen
+- **Tus obligaciones**: los controles complementarios del usuario que el informe da por hechos
+- **Ubicación de los datos**: dónde se procesan prompts, registros y embeddings, incluidas llamadas a proveedores de modelos y telemetría
+- Usa Ollama o vLLM si vas a construir tú el gateway, el registro y el control de acceso. Usa una plataforma de inferencia empresarial si prefieres pagar por RBAC y auditoría integrados; la documentación del ISMS sigue siendo necesaria en ambos casos.
+- Suele tener RBAC y auditoría; verificar
+- Usa una plataforma de automatización de cumplimiento si gestionas un programa SOC 2 o ISO 27001 más amplio en toda la empresa y quieres monitoreo continuo para todo excepto la capa de LLM autoalojada. Prescinde de ella si el despliegue del LLM es tu único sistema dentro del alcance: una carpeta de e
+- Type I evalúa si los controles fueron diseñados adecuadamente en un momento dado. Type II evalúa si esos controles funcionaron eficazmente durante un periodo de revisión, normalmente 3–12 meses. Para un endpoint de inferencia, Type II significa que tus registros de acceso y evidencia de gestión de c
+- ¿Cubre el informe SOC 2 de un proveedor el software que autoalojamos?
+- No automáticamente. Un informe SOC 2 cubre el sistema que describe, que a menudo es el servicio alojado del proveedor. Una copia en tu infraestructura suele quedar en tu alcance. Lee la descripción del sistema, el periodo y los controles complementarios del usuario, y consulta a tu auditor cómo trat
+- ¿Es SOC 2 una certificación?
+- No. SOC 2 es un informe de atestación: una firma CPA independiente emite una opinión sobre tus controles. ISO/IEC 27001 es una certificación de tu sistema de gestión de la seguridad de la información por una entidad certificadora. Ninguno certifica un software como Ollama o vLLM.
+- **Trust Services Criteria 2017 de la AICPA, puntos de enfoque 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **Guía de seguridad de vLLM** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Autenticación de Ollama** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **Página de cumplimiento de LiteLLM** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — declaración del proveedor
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- Não. Nenhuma ferramenta de software é "compatível com SOC 2" sozinha — compliance é um resultado de auditoria para a implementação específica da sua organização, avaliado por um auditor independente ao longo de um período de revisão (Type II: geralmente 3–12 meses). Ollama e vLLM podem sustentar os 
+- Relatórios de fornecedor e auto-hospedagem
+- O relatório SOC 2 de um fornecedor não cobre automaticamente a instância que você hospeda; verifique a fronteira do sistema e os controles que ele espera de você.
+- Use segurança se o relatório precisar apenas do critério básico (obrigatório em todo relatório SOC 2). Acrescente disponibilidade se o LLM atende um fluxo de produção com compromisso de disponibilidade; confidencialidade se prompts ou saídas contêm dados protegidos por contrato; integridade de proce
+- O texto de referência são os [Trust Services Criteria 2017 da AICPA com pontos de foco revisados (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). Em uma pilha de inferência, olhe primeiro os critérios comuns CC6 (acesso lógico e f
+- Comece pelos controles organizacionais (A.5), que cobrem o risco de fornecedor do publicador do modelo, não só do fornecedor de software. Depois acrescente os controles tecnológicos (A.8), que tratam de criptografia, log e proteção dos endpoints.
+- A edição de 2022 agrupa 93 controles em quatro temas: organizacionais (A.5), de pessoas (A.6), físicos (A.7) e tecnológicos (A.8). Guias que citam A.9 ou A.12 usam a numeração de 2013. A [emenda 1:2024](https://www.iso.org/standard/88435.html) acrescentou considerações sobre mudança climática às clá
+- **Um auditor espera ver quem chamou o modelo, com qual credencial e quando — uma exigência que nenhuma das engines auto-hospedadas comuns cumpre sem um gateway na frente.** O Ollama vincula por padrão a `127.0.0.1:11434` e não tem contas de usuário; vLLM expõe uma API HTTP compatível com OpenAI que 
+- Use um API gateway (Kong, Envoy, ou a camada de gestão de API de um provedor cloud) na frente da engine de inferência para adicionar chaves de API ou OAuth2 por chamador, e registre cada requisição com identidade, timestamp, versão do modelo e contagem de tokens em um sistema que seu SIEM consiga in
+- **Ações de agentes e RAG**: registre chamadas de ferramentas e IDs dos documentos recuperados, vinculados à pessoa que iniciou a requisição, e filtre a busca pelas permissões dela
+- **Revisão de logs**: responsável definido, frequência fixa e registro do que foi verificado
+- Use criptografia de disco completo (LUKS no Linux, BitLocker no Windows, FileVault no macOS) no host de inferência como base. Adicione terminação TLS no gateway para toda chamada de API de entrada — nunca exponha a porta de inferência bruta em HTTP em texto claro, mesmo dentro de uma VPC. Use um KMS
+- Implante uma versão fixada (checksum exato do modelo, não um ponteiro “latest”) para que o rollback seja possível e auditável. Exija uma aprovação documentada, mesmo leve como a revisão de um pull request, antes de trocar um modelo em produção, registrando quem aprovou, quando e por quê.
+- Verifique primeiro a identidade e o histórico do publicador: um modelo da Meta, Mistral AI, Alibaba/Qwen ou de outra organização identificável tem um perfil de risco diferente de um upload anônimo. Confira o checksum do arquivo com o hash publicado antes do deployment, revise as restrições de licenç
+- Parta do seu plano de resposta a incidentes e acrescente gatilhos específicos de modelos: alterações inesperadas nos arquivos de pesos, picos de requisições de uma mesma credencial ou logs de saída com padrão de prompt injection. Defina quem é avisado, quais evidências são preservadas e em quanto te
+- Escolha uma janela de retenção que corresponda a uma necessidade real de auditoria ou depuração. No tráfego rotineiro, registre metadados (chamador, timestamp, tokens, versão do modelo) sem o texto do prompt e reserve o conteúdo completo para uma janela mais curta e restrita.
+- Use uma VLAN ou sub-rede dedicada, com regras de firewall que aceitem entrada apenas do gateway e limitem a saída ao necessário (download de modelos). O tráfego entre nós do [vLLM](https://docs.vllm.ai/en/latest/usage/security/) não é protegido por padrão e precisa de uma rede isolada; `VLLM_SERVER_
+- O relatório SOC 2 de um fornecedor cobre um deployment auto-hospedado?
+- **O relatório SOC 2 de um fornecedor cobre o sistema e os serviços que descreve, não automaticamente a cópia que você executa.** Conte que sua instância auto-hospedada entre no seu próprio escopo de auditoria e use o relatório como evidência de avaliação do fornecedor.
+- O mesmo vale para gateways de LLM e residência de dados: ao auto-hospedar você escolhe onde o gateway fica, mas verifique cada conexão de saída. Por exemplo, o [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) declara ser auditado em SOC 2 Type II e não armazenar dados em seus servidores
+- **Tipo e período**: Type I ou Type II e as datas cobertas pelos testes
+- **Fronteira do sistema**: se a descrição inclui o software que você gerencia ou só o serviço hospedado
+- **Subfornecedores**: se estão incluídos ou excluídos
+- **Suas obrigações**: os controles complementares do usuário que o relatório pressupõe
+- **Local dos dados**: onde prompts, logs e embeddings são processados, incluindo chamadas a provedores de modelos e telemetria
+- Use Ollama ou vLLM se você vai construir o gateway, o log e o controle de acesso. Use uma plataforma de inferência empresarial se preferir pagar por RBAC e auditoria integrados; a documentação do ISMS continua necessária nos dois casos.
+- Geralmente RBAC e auditoria; verifique
+- Use uma plataforma de automação de compliance se você opera um programa SOC 2 ou ISO 27001 mais amplo em toda a empresa e quer monitoramento contínuo para tudo, exceto a camada de LLM auto-hospedada. Dispense-a se o deployment do LLM for seu único sistema no escopo: uma pasta de evidências mantida à
+- Type I avalia se os controles foram desenhados adequadamente em um determinado momento. Type II avalia se esses controles funcionaram efetivamente ao longo de um período de revisão, geralmente 3–12 meses. Para um endpoint de inferência, Type II significa que seus logs de acesso e evidências de gestã
+- O relatório SOC 2 de um fornecedor cobre o software que auto-hospedamos?
+- Não automaticamente. Um relatório SOC 2 cobre o sistema que descreve, muitas vezes o serviço hospedado pelo fornecedor. Uma cópia na sua infraestrutura normalmente fica no seu escopo. Leia a descrição do sistema, o período e os controles complementares do usuário e alinhe com seu auditor como tratar
+- SOC 2 é uma certificação?
+- Não. SOC 2 é um relatório de atestação: uma firma CPA independente emite uma opinião sobre seus controles. A ISO/IEC 27001 é uma certificação do seu sistema de gestão de segurança da informação por um organismo certificador. Nenhum dos dois certifica um software como Ollama ou vLLM.
+- **Trust Services Criteria 2017 da AICPA, pontos de foco 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **Guia de segurança do vLLM** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Autenticação do Ollama** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **Página de compliance do LiteLLM** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — declaração do fornecedor
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- لا. لا توجد أداة برمجية "متوافقة مع SOC 2" بمفردها — الامتثال هو نتيجة تدقيق خاصة بالتطبيق الفعلي لمؤسستك، يقيّمها مدقق مستقل على مدى فترة مراجعة (عادةً 3 إلى 12 شهرًا لـType II). يمكن لأداتي Ollama وvLLM أن تدعم الضوابط التقنية التي يتحقق منها المدقق (التسجيل، تقييد الوصول، التشفير)، لكن لا توفر أي
+- تقارير المورّدين والاستضافة الذاتية
+- تقرير SOC 2 الخاص بالمورّد لا يغطي تلقائيًا النسخة التي تستضيفها؛ تحقق من حدود النظام والضوابط المطلوبة منك.
+- استخدم معيار الأمان إذا كان تقريرك يغطي المعيار الأساسي فقط (وهو إلزامي في كل تقرير SOC 2). أضف التوافر إذا كان LLM يخدم سير عمل إنتاجيًا بالتزام بالتوافر، والسرية إذا تضمنت المدخلات أو المخرجات بيانات محمية تعاقديًا، وسلامة المعالجة إذا غذّت المخرجات قرارًا لاحقًا، والخصوصية إذا احتوت المدخلات على 
+- النص المعتمد هو [معايير Trust Services لعام 2017 الصادرة عن AICPA مع نقاط التركيز المنقّحة (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). في بنية الاستدلال، ابدأ بالمعايير المشتركة CC6 (الوصول المنطقي والمادي) وCC7 (تشغيل الأنظم
+- ابدأ بالضوابط التنظيمية (A.5) لأنها تغطي مخاطر المورّد المتعلقة بناشر النموذج لا بمورّد البرنامج فقط، ثم أضف الضوابط التقنية (A.8) التي تغطي التشفير والتسجيل وتحصين الأجهزة.
+- تجمع نسخة 2022 93 ضابطًا في أربعة محاور: تنظيمية (A.5) وبشرية (A.6) ومادية (A.7) وتقنية (A.8). والأدلة التي تذكر A.9 أو A.12 تستخدم ترقيم 2013. أضاف [التعديل 1:2024](https://www.iso.org/standard/88435.html) اعتبارات تغيّر المناخ إلى البندين 4.1 و4.2، وانتهت فترة الانتقال لشهادات 2013 في 31 أكتوبر 20
+- **يتوقع المدقق أن يرى من استدعى النموذج، وبأي بيانات اعتماد، ومتى — وهو متطلب لا تحققه أي من محركات الاستضافة الذاتية الشائعة دون بوابة أمامية.** يرتبط Ollama افتراضيًا بـ`127.0.0.1:11434` ولا يملك حسابات مستخدمين؛ ويعرض vLLM واجهة برمجة HTTP متوافقة مع OpenAI يمكنها اشتراط مفتاح API ثابت مشترك ([--
+- استخدم بوابة API (Kong أو Envoy أو طبقة إدارة API لدى مزود سحابي) أمام محرك الاستدلال لإضافة مفاتيح API أو OAuth2 لكل مستدعٍ، ثم سجّل كل طلب مع هوية المستدعي والطابع الزمني وإصدار النموذج وعدد الرموز إلى نظام يمكن لـSIEM استيعابه. تجنّب حفظ النص الكامل للمدخلات والردود في سجل الوصول؛ احفظه في مخزن س
+- **إجراءات الوكلاء وRAG**: سجّل استدعاءات الأدوات ومعرّفات المستندات المسترجعة مع ربطها بمن بدأ الطلب، وقيّد الاسترجاع بصلاحياته
+- **مراجعة السجلات**: مسؤول محدد ووتيرة ثابتة وتوثيق لما جرى فحصه
+- استخدم تشفير القرص الكامل (LUKS على Linux، BitLocker على Windows، FileVault على macOS) على مضيف الاستدلال كخط أساس. أضف إنهاء TLS عند البوابة لكل استدعاء API وارد — لا تعرض منفذ الاستدلال الخام عبر HTTP نصي غير مشفر أبدًا، حتى داخل VPC. استخدم خدمة KMS مُدارة (AWS KMS أو Azure Key Vault أو HashiCorp
+- انشر نسخة مثبّتة (المجموع التدقيقي الدقيق للنموذج لا مؤشر «latest») حتى يكون التراجع ممكنًا وقابلًا للتدقيق. واشترط موافقة موثّقة، ولو بسيطة كمراجعة طلب دمج، قبل أي تبديل للنموذج في الإنتاج، مع تسجيل الموافِق والتاريخ والسبب.
+- تحقق أولًا من هوية الناشر وسجله: نموذج من Meta أو Mistral AI أو Alibaba/Qwen أو جهة يمكن تحديدها يختلف خطره عن رفع مجهول المصدر. طابق المجموع التدقيقي للملف مع القيمة المنشورة قبل النشر، وراجع قيود الترخيص التجاري، وتتبّع ثغرات CVE في محرك التقديم (llama.cpp أو vLLM أو غيرهما) الذي يحمّل النموذج.
+- اعتمد خطة الاستجابة للحوادث الحالية أساسًا وأضف محفزات خاصة بالنماذج: تغيير غير متوقع في ملفات الأوزان، أو ارتفاع مفاجئ في الطلبات من بيانات اعتماد واحدة، أو سجلات مخرجات تُظهر نمط حقن موجّهات. وحدّد من يُبلَّغ وما الأدلة المحفوظة وكم يلزم لعزل نقطة النهاية.
+- اختر مدة احتفاظ تطابق حاجة فعلية للتدقيق أو لتتبع الأعطال. في الحركة المعتادة سجّل البيانات الوصفية (المستدعي والطابع الزمني وعدد الرموز وإصدار النموذج) دون نص المدخل، واحصر المحتوى الكامل في مدة أقصر ووصول أضيق.
+- استخدم VLAN أو شبكة فرعية مخصصة لمضيف الاستدلال، مع قواعد جدار ناري تسمح بالحركة الواردة من بوابة API فقط وتقيّد الصادرة بالضروري (مثل تنزيل النماذج). الاتصال بين عُقد [vLLM](https://docs.vllm.ai/en/latest/usage/security/) غير مؤمَّن افتراضيًا ويحتاج إلى شبكة معزولة، ويجب إبقاء `VLLM_SERVER_DEV_MODE
+- هل يغطي تقرير SOC 2 الخاص بالمورّد نشرًا مستضافًا ذاتيًا؟
+- **يغطي تقرير SOC 2 الخاص بالمورّد النظام والخدمات الموصوفة فيه، ولا يشمل تلقائيًا النسخة التي تشغّلها بنفسك.** توقّع أن تقع نسختك المستضافة ذاتيًا ضمن نطاق تدقيقك، وتعامل مع تقرير المورّد كدليل على تقييم المورّد.
+- وينطبق الأمر على بوابات LLM وموقع البيانات: الاستضافة الذاتية تتيح اختيار مكان البوابة، لكن راجع كل اتصال صادر. مثلًا تذكر [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) أنها مدققة وفق SOC 2 Type II وأن البوابة المستضافة ذاتيًا لا تخزّن البيانات على خوادمها، لكن بعض وظائف Enterprise ت
+- **النوع والفترة**: Type I أم Type II، وما التواريخ التي شملها الاختبار
+- **حدود النظام**: هل يشمل وصف النظام البرنامج الذي تديره أم الخدمة المستضافة فقط
+- **المؤسسات الفرعية**: هل هي مشمولة أم مستثناة
+- **التزاماتك**: الضوابط المكمّلة لدى المستخدم التي يفترضها التقرير
+- **موقع البيانات**: أين تُعالج المدخلات والسجلات والتضمينات، بما فيها استدعاءات مزودي النماذج والقياس عن بُعد
+- استخدم Ollama أو vLLM إذا كنت ستبني البوابة والتسجيل والتحكم بالوصول بنفسك، واختر منصة استدلال مؤسسية إذا فضّلت دفع ثمن RBAC وسجلات التدقيق المدمجة. وتبقى وثائق ISMS مطلوبة في الحالتين.
+- غالبًا RBAC وسجلات تدقيق؛ تحقق
+- استخدم منصة أتمتة الامتثال إذا كنت تدير برنامج SOC 2 أو ISO 27001 أوسع عبر الشركة وتريد مراقبة مستمرة لكل شيء باستثناء طبقة LLM المستضافة ذاتيًا. استغنِ عنها إذا كان نشر LLM هو النظام الوحيد ضمن النطاق، فقد يكون مجلد أدلة يُدار يدويًا أقل كلفة.
+- يقيّم Type I ما إذا كانت الضوابط مُصمَّمة بشكل مناسب في لحظة زمنية واحدة. أما Type II فيقيّم ما إذا كانت تلك الضوابط قد عملت بفعالية طوال فترة مراجعة، عادةً 3 إلى 12 شهرًا. بالنسبة لنقطة نهاية الاستدلال، يعني Type II أن سجلات الوصول وأدلة إدارة التغيير يجب أن تكون موجودة باستمرار طوال تلك الفترة، ول
+- هل يغطي تقرير SOC 2 الخاص بالمورّد البرنامج الذي نستضيفه ذاتيًا؟
+- ليس تلقائيًا. يغطي تقرير SOC 2 النظام الموصوف فيه، وهو غالبًا خدمة المورّد المستضافة. أما النسخة على بنيتك التحتية فتقع عادةً ضمن نطاقك. اقرأ وصف النظام وفترة التقرير والضوابط المكمّلة لدى المستخدم، واسأل المدقق عن طريقة التعامل مع التقرير.
+- لا. SOC 2 تقرير تصديق تبدي فيه شركة محاسبة مستقلة (CPA) رأيها في ضوابطك. أما ISO/IEC 27001 فهي شهادة لنظام إدارة أمن المعلومات تمنحها جهة اعتماد. ولا يمنح أي منهما شهادة لبرنامج مثل Ollama أو vLLM.
+- **معايير Trust Services 2017 من AICPA (نقاط التركيز 2022)** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **دليل أمان vLLM** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **المصادقة في Ollama** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **صفحة الامتثال في LiteLLM** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — تصريح المورّد
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- 아닙니다. 어떤 소프트웨어 도구도 그 자체로 "SOC 2를 준수"하지 않습니다. 컴플라이언스는 귀사의 구체적인 구현에 대한 감사 결과이며, 독립 감사인이 검토 기간(Type II는 일반적으로 3~12개월) 동안 평가합니다. Ollama와 vLLM은 감사인이 확인하는 기술적 통제(로깅, 접근 제한, 암호화)를 뒷받침할 수 있지만, 어느 것도 기본적으로 완성된 감사 추적을 제공하지 않습니다. 사용 중인 추론 엔진 주위에 인증, 구조화된 로깅, 암호화, 그리고 문서화된 변경 관리 프로세스를 직접 구축해야 합니다.
+- 공급업체의 SOC 2 보고서는 귀사가 호스팅하는 인스턴스를 자동으로 포함하지 않습니다. 시스템 경계와 귀사에 요구되는 통제를 확인하십시오.
+- 보고서가 기본 기준만 다루면 된다면 보안성(모든 SOC 2 보고서에서 필수)을 적용하십시오. LLM이 가용성 약속이 있는 운영 업무를 처리하면 가용성, 프롬프트나 출력에 계약상 보호되는 데이터가 있으면 기밀성, 출력이 후속 의사결정에 쓰이면 처리 무결성, 프롬프트에 식별 가능한 개인의 정보가 있으면 개인정보 보호를 추가하십시오.
+- 기준 원문은 AICPA의 [2017 Trust Services Criteria(2022년 개정 중점 사항)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022)입니다. 추론 스택에서는 우선 공통 기준 CC6(논리적·물리적 접근), CC7(시스템 운영), CC8(변경 관리), CC9(위험 완화)를 확인하십시오. [Cloud Security Alliance의 2026년 8월 연구 노트](htt
+- 먼저 조직적 통제(A.5)를 사용하십시오. 소프트웨어 공급업체뿐 아니라 모델 게시자의 공급업체 위험도 다룹니다. 그다음 기술적 통제(A.8)를 더하면 암호화, 로깅, 단말 강화를 직접 다룹니다.
+- 2022년판은 93개 통제를 조직적(A.5), 인적(A.6), 물리적(A.7), 기술적(A.8)의 네 주제로 묶습니다. A.9나 A.12를 언급하는 가이드는 2013년판 번호를 사용합니다. [개정 1:2024](https://www.iso.org/standard/88435.html)는 4.1절과 4.2절에 기후변화 고려 사항을 추가했으며, 2013년판 인증의 전환 기간은 2025년 10월 31일에 끝났습니다.
+- **감사인은 누가 어떤 자격증명으로 언제 모델을 호출했는지 확인하고자 하지만, 일반적인 셀프호스팅 엔진들은 전면 게이트웨이 없이는 이를 충족하지 못합니다.** Ollama는 기본적으로 `127.0.0.1:11434`에만 바인딩되며 사용자 계정이 없고, vLLM은 공유 정적 API 키([--api-key](https://docs.vllm.ai/en/latest/cli/serve/))를 요구할 수 있는 OpenAI 호환 HTTP API를 노출하지만, 사용자 계정이나 호출자별 자체 감사 추적은 없습니다. vLLM 문서에 따르면 이 키는 
+- 추론 엔진 앞단에 API 게이트웨이(Kong, Envoy, 또는 클라우드 제공업체의 API 관리 계층)를 배치해 호출자별 API 키 또는 OAuth2를 추가하고, 모든 요청을 호출자 신원·타임스탬프·모델 버전·토큰 수와 함께 SIEM이 수집할 수 있는 시스템에 로깅하십시오. 프롬프트와 응답 전문은 접근 로그에 남기지 말고, 별도로 관리하는 프롬프트 로그 저장소에 보관하십시오(데이터 보존 항목 참고).
+- **에이전트·RAG 작업**: 도구 호출과 검색된 문서 ID를 요청한 사람과 연결해 기록하고, 검색은 해당 사용자의 권한으로 제한
+- **로그 점검**: 담당자와 주기를 정하고 무엇을 확인했는지 남김
+- 추론 호스트에서는 전체 디스크 암호화(Linux의 LUKS, Windows의 BitLocker, macOS의 FileVault)를 기본으로 사용하십시오. 모든 인바운드 API 호출에 대해 게이트웨이에서 TLS 종료를 추가하고, VPC 내부라 하더라도 원시 추론 포트를 평문 HTTP로 노출하지 마십시오. 프롬프트 로그 저장소의 키는 설정 파일에 넣은 정적 키 대신 관리형 KMS(AWS KMS, Azure Key Vault, HashiCorp Vault)를 사용하십시오.
+- 롤백이 가능하고 추적되도록 가변 \'latest\' 지정이 아니라 모델 체크섬으로 고정한 버전을 배포하십시오. 운영 모델을 바꾸기 전에 풀 리퀘스트 리뷰처럼 간단하더라도 문서화된 승인 절차를 두고 승인자, 날짜, 사유를 기록하십시오.
+- 먼저 게시자의 신원과 이력을 확인하십시오. Meta, Mistral AI, Alibaba/Qwen처럼 식별 가능한 조직의 모델은 익명 업로드와 위험 수준이 다릅니다. 배포 전에 파일 체크섬을 공개 해시와 대조하고, 상업적 사용 제한을 검토하며, 모델을 로드하는 서빙 엔진(llama.cpp, vLLM 등)의 CVE를 추적하십시오.
+- 기존 사고 대응 계획을 바탕으로 모델 전용 트리거를 추가하십시오. 예상치 못한 가중치 파일 변경, 단일 자격증명에서의 요청 급증, 프롬프트 인젝션 패턴이 보이는 출력 로그 등입니다. 통보 대상, 보존할 증거, 엔드포인트를 격리하는 데 걸리는 시간을 정하십시오.
+- 실제 감사나 디버깅 필요에 맞는 보존 기간을 정하십시오. 일상 트래픽은 프롬프트 본문 없이 메타데이터(호출자, 타임스탬프, 토큰 수, 모델 버전)만 기록하고, 전체 내용은 더 짧고 접근이 제한된 기간에만 보관하십시오.
+- 추론 호스트 전용 VLAN 또는 서브넷을 두고, 인바운드는 API 게이트웨이에서 오는 것만 허용하며 아웃바운드는 꼭 필요한 것(모델 다운로드 등)으로 제한하십시오. [vLLM](https://docs.vllm.ai/en/latest/usage/security/) 노드 간 통신은 기본적으로 보호되지 않으므로 격리된 네트워크가 필요하며, 운영 환경에서는 `VLLM_SERVER_DEV_MODE`를 끄십시오. 프롬프트가 호스트 밖으로 나가면 안 된다면 `OLLAMA_NO_CLOUD=1`로 [Ollama의 클라우드 기능을 끄십시오](http
+- 공급업체의 SOC 2 보고서는 셀프호스팅 배포도 포함하는가?
+- **공급업체의 SOC 2 보고서는 보고서에 기술된 시스템과 서비스를 다루며, 귀사가 직접 운영하는 사본이 자동으로 포함되지는 않습니다.** 셀프호스팅 인스턴스는 귀사의 감사 범위에 속한다고 보고, 공급업체 보고서는 공급업체 평가 증거로 활용하십시오.
+- LLM 게이트웨이와 데이터 소재지도 마찬가지입니다. 셀프호스팅하면 게이트웨이 위치를 정할 수 있지만 모든 아웃바운드 연결을 확인하십시오. 예를 들어 [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance)은 SOC 2 Type II 감사를 받았고 셀프호스팅 게이트웨이의 데이터를 자사 서버에 저장하지 않는다고 설명하지만, 일부 엔터프라이즈 기능은 회사에 연결됩니다(요청 수 계측, 오프라인 확인 실패 시 라이선스 확인). 이는 공급업체의 설명이므로 사용 중인 버전에서 확인하십시오.
+- **유형과 기간**: Type I인지 Type II인지, 테스트가 포함한 날짜
+- **시스템 경계**: 시스템 기술서가 귀사가 관리하는 소프트웨어를 포함하는지, 호스팅 서비스만인지
+- **하위 서비스 조직**: 포함되었는지 제외되었는지
+- **귀사의 의무**: 보고서가 전제하는 이용자 보완 통제
+- **데이터 위치**: 모델 제공업체 호출과 텔레메트리를 포함해 프롬프트·로그·임베딩이 처리되는 곳
+- 게이트웨이, 로깅, 접근 제어를 직접 구축할 수 있다면 Ollama나 vLLM을 사용하십시오. 내장 RBAC와 감사 로그에 비용을 지불하는 편이 낫다면 엔터프라이즈 추론 플랫폼을 선택하십시오. 어느 경우든 ISMS 문서는 필요합니다.
+- 회사 전체에 걸쳐 더 넓은 SOC 2 또는 ISO 27001 프로그램을 운영 중이고 셀프호스팅 LLM 계층을 제외한 모든 것에 대해 지속적인 모니터링을 원한다면 컴플라이언스 자동화 플랫폼을 사용하십시오. LLM 배포가 범위 내 유일한 시스템이라면 생략해도 됩니다. 수작업으로 관리하는 증거 폴더가 더 저렴할 수 있습니다.
+- Type I은 특정 시점에 통제가 적절히 설계되었는지를 평가합니다. Type II는 그 통제가 일반적으로 3~12개월인 검토 기간 동안 효과적으로 운영되었는지를 평가합니다. 추론 엔드포인트의 경우, Type II는 접근 로그와 변경 관리 증거가 감사 당일만이 아니라 그 전체 기간 동안 지속적으로 존재해야 함을 의미합니다.
+- 공급업체의 SOC 2 보고서는 우리가 셀프호스팅하는 소프트웨어도 포함합니까?
+- 자동으로 포함하지는 않습니다. SOC 2 보고서는 기술된 시스템을 다루며, 흔히 공급업체의 호스팅 서비스입니다. 귀사 인프라에서 운영하는 사본은 보통 귀사의 범위에 속합니다. 시스템 기술서, 보고 기간, 이용자 보완 통제를 읽고 처리 방법을 감사인과 상의하십시오.
+- 아닙니다. SOC 2는 독립 CPA 법인이 귀사의 통제에 의견을 제시하는 증명 보고서입니다. ISO/IEC 27001은 인증기관이 정보보안관리체계를 인증하는 제도입니다. 둘 다 Ollama나 vLLM 같은 소프트웨어 자체를 인증하지 않습니다.
+- **AICPA 2017 Trust Services Criteria(2022년 중점 사항)** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLM 보안 가이드** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Ollama 인증** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLM 컴플라이언스 페이지** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — 공급업체 설명
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+
+## 2026-12-20 (vs origin/main)
+- SOC 2 Type II and ISO 27001 readiness for self-hosted LLMs: what a vendor SOC 2 report covers, access logging, encryption and model vendor risk.
+- No. No software tool is "SOC 2 compliant" by itself — compliance is an audit outcome for your organization\'s specific implementation, evaluated by an independent auditor over a review period (Type II: commonly 3–12 months). Ollama and vLLM can support the technical controls an auditor checks (loggi
+- Vendor SOC 2 Reports and Self-Hosting
+- An audit tests your controls, not a tool.
+- A vendor\'s SOC 2 report does not automatically cover the instance you host; check its system boundary and the controls it expects you to run.
+- The current text is the AICPA\'s [2017 Trust Services Criteria with revised points of focus (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). For an inference stack, look first at the common criteria CC6 (logical and physical acces
+- A SOC 2 Type II report commonly covers a review period of 3–12 months and tests whether a control operated effectively, not just whether it exists on the day of the audit.
+- The 2022 edition groups 93 controls into four themes: organizational (A.5), people (A.6), physical (A.7) and technological (A.8). Guides that cite A.9 or A.12 use the 2013 numbering. [Amendment 1:2024](https://www.iso.org/standard/88435.html) added climate-change considerations to clauses 4.1 and 4.
+- **An auditor expects to see who called the model, with what credential, and when — a requirement none of the common self-hosted engines satisfy without a gateway in front of them.** Ollama binds to `127.0.0.1:11434` by default and has no user accounts; vLLM exposes an OpenAI-compatible HTTP API that
+- **Agent and RAG actions**: log tool calls and retrieved document IDs, tied to the person who started the request, and filter retrieval by that user\'s permissions
+- **Log review**: a named owner, a fixed frequency and a record of what was checked
+- Use a dedicated VLAN or subnet for the inference host, with firewall rules that allow inbound traffic only from the API gateway and outbound traffic restricted to what the engine actually needs (model registry pulls, if any — many air-gapped deployments block outbound entirely after the model is dow
+- Does a Vendor\'s SOC 2 Report Cover a Self-Hosted Deployment?
+- **A vendor\'s SOC 2 report covers the system and services described in that report, not automatically the copy you run yourself.** Expect your self-hosted instance to fall inside your own audit scope, and treat the vendor\'s report as vendor-risk evidence.
+- The same applies to LLM gateways and data residency: self-hosting puts the gateway where you choose, but check every outbound connection. For example, [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) says it is SOC 2 Type II audited and that a self-hosted gateway stores no data on its s
+- **Type and period**: Type I or Type II, and which dates the testing covered
+- **Boundary**: whether the system description includes the self-managed software or only the hosted service
+- **Subservice organizations**: whether they are included or carved out
+- **Your duties**: the complementary user entity controls the report expects you to operate
+- **Data location**: where prompts, logs and embeddings are processed, including calls to model providers and telemetry
+- Often RBAC + audit logs; verify
+- Type I evaluates whether controls were designed appropriately at a single point in time. Type II evaluates whether those controls operated effectively over a review period, commonly 3–12 months. For an inference endpoint, Type II means your access logs, change-management records, and incident-respon
+- Does a vendor\'s SOC 2 report cover software we self-host?
+- Not automatically. A SOC 2 report covers the system described in it, which is often the vendor\'s hosted service. A copy you run on your own infrastructure normally sits in your scope. Read the system description, the report period and the complementary user entity controls, and ask your auditor how
+- Is SOC 2 a certification?
+- No. SOC 2 is an attestation report: an independent CPA firm gives an opinion on your controls. ISO/IEC 27001 is a certification of your information security management system by a certification body. Neither one certifies a piece of software such as Ollama or vLLM.
+- Do LLM gateways support SOC 2 compliance or data residency requirements?
+- They can support them, but support is not compliance. A self-hosted gateway runs where you choose, so you control residency for the gateway itself; model providers it calls process data where they operate. Ask the vendor for its SOC 2 report and system boundary, and check every outbound connection.
+- **AICPA 2017 Trust Services Criteria, revised points of focus 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLM security guide** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/)) and **Ollama authentication** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLM compliance page** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)), a vendor statement
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- SOC 2 Type II and ISO 27001 readiness for self-hosted LLMs: what a vendor SOC 2 report covers, access logging, encryption and model vendor risk.
+- SOC 2 und ISO 27001 für selbst gehostete LLMs: was ein Anbieterbericht abdeckt, Zugriffs-Logging, Verschlüsselung und Modell-Lieferantenrisiko.
+- **SOC-2-Berichte und ISO-27001-Zertifikate gelten für Kontrollen einer Organisation, nicht für Software; ein selbst gehosteter LLM-Stack ist nur ein System darin.** Nötig sind Logging, Verschlüsselung und Incident Response. Keine Rechts- oder Compliance-Beratung.
+- Nein. Kein Software-Tool ist für sich genommen "SOC-2-konform" — Compliance ist ein Audit-Ergebnis für die konkrete Implementierung Ihrer Organisation, bewertet von einem unabhängigen Auditor über einen Prüfzeitraum (Type II: typischerweise 3–12 Monate). Ollama und vLLM können die technischen Kontro
+- Anbieterberichte und Self-Hosting
+- Geprüft werden Ihre Kontrollen.
+- Der SOC-2-Bericht eines Anbieters deckt Ihre selbst gehostete Instanz nicht automatisch ab; prüfen Sie Systemgrenze und die bei Ihnen vorausgesetzten Kontrollen.
+- Nutzen Sie Sicherheit, wenn Ihr Bericht nur das Basiskriterium abdecken muss (verpflichtend in jedem SOC-2-Bericht). Ergänzen Sie Verfügbarkeit, wenn das LLM einen Produktiv-Workflow mit Verfügbarkeitszusage bedient. Ergänzen Sie Vertraulichkeit, wenn Prompts oder Ausgaben vertraglich geschützte Dat
+- Maßgeblich sind die [Trust Services Criteria 2017 der AICPA mit überarbeiteten Points of Focus (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). Für einen Inference-Stack sind zuerst die Common Criteria CC6 (logischer und physische
+- Ein SOC-2-Type-II-Bericht deckt typischerweise einen Prüfzeitraum von 3–12 Monaten ab und prüft, ob eine Kontrolle wirksam funktionierte — nicht nur, ob sie am Audit-Tag existiert.
+- Die Ausgabe 2022 ordnet 93 Kontrollen in vier Themen: organisatorisch (A.5), personell (A.6), physisch (A.7) und technologisch (A.8). Leitfäden mit A.9 oder A.12 verwenden die Nummerierung von 2013. [Amendment 1:2024](https://www.iso.org/standard/88435.html) hat die Klauseln 4.1 und 4.2 um Klimawand
+- **Ein Auditor erwartet nachvollziehbar zu sehen, wer mit welcher Anmeldeinformation wann auf das Modell zugegriffen hat — eine Anforderung, die keine der gängigen selbst gehosteten Engines ohne vorgeschaltetes Gateway erfüllt.** Ollama bindet standardmäßig an `127.0.0.1:11434` und kennt keine Benutz
+- **Agenten- und RAG-Aktionen**: Tool-Aufrufe und abgerufene Dokument-IDs protokollieren, der auslösenden Person zuordnen und den Abruf nach deren Berechtigungen filtern
+- **Log-Prüfung**: benannte Verantwortliche, fester Rhythmus und Nachweis, was geprüft wurde
+- Nutzen Sie Ihren bestehenden Incident-Response-Plan als Basis und ergänzen Sie modellspezifische Auslöser: unerwartete Änderungen an Modellgewichtsdateien, ungewöhnliche Anfragespitzen von einer einzelnen Anmeldeinformation oder Output-Logs mit einem Prompt-Injection-Muster. Legen Sie fest, wer info
+- Nutzen Sie ein dediziertes VLAN oder Subnetz für den Inference-Host, mit Firewall-Regeln, die eingehenden Traffic nur vom API-Gateway zulassen und ausgehenden Traffic auf das tatsächlich Benötigte beschränken (Modell-Registry-Abrufe, sofern vorhanden — viele Air-Gapped-Deployments blockieren ausgehe
+- Deckt der SOC-2-Bericht eines Anbieters ein selbst gehostetes Deployment ab?
+- **Der SOC-2-Bericht eines Anbieters deckt das darin beschriebene System und die beschriebenen Dienste ab, nicht automatisch die Kopie, die Sie selbst betreiben.** Rechnen Sie damit, dass Ihre selbst gehostete Instanz in Ihren eigenen Prüfumfang fällt, und nutzen Sie den Anbieterbericht als Nachweis 
+- Das gilt auch für LLM-Gateways und Datenresidenz: Beim Self-Hosting bestimmen Sie den Standort des Gateways, prüfen Sie aber jede ausgehende Verbindung. Beispiel: [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) gibt an, nach SOC 2 Type II geprüft zu sein und bei selbst gehosteten Gatew
+- **Typ und Zeitraum**: Type I oder Type II und welche Daten der Test abdeckte
+- **Systemgrenze**: ob die Systembeschreibung die selbst verwaltete Software einschließt oder nur den gehosteten Dienst
+- **Unterdienstleister**: ob sie einbezogen oder ausgeklammert sind
+- **Ihre Pflichten**: die ergänzenden Kontrollen beim Nutzer, die der Bericht bei Ihnen voraussetzt
+- **Datenstandort**: wo Prompts, Logs und Embeddings verarbeitet werden, einschließlich Aufrufen an Modellanbieter und Telemetrie
+- Oft RBAC + Audit-Logs; prüfen
+- Type I bewertet, ob Kontrollen zu einem einzelnen Zeitpunkt angemessen konzipiert wurden. Type II bewertet, ob diese Kontrollen über einen Prüfzeitraum von typischerweise 3–12 Monaten wirksam funktioniert haben. Für einen Inference-Endpunkt bedeutet Type II, dass Zugriffs-Logs, Change-Management-Auf
+- Deckt der SOC-2-Bericht eines Anbieters selbst gehostete Software ab?
+- Nicht automatisch. Ein SOC-2-Bericht gilt für das darin beschriebene System, häufig den gehosteten Dienst des Anbieters. Eine Kopie auf Ihrer Infrastruktur liegt in der Regel in Ihrem Prüfumfang. Lesen Sie Systembeschreibung, Berichtszeitraum und die beim Nutzer vorausgesetzten Kontrollen und klären
+- Ist SOC 2 eine Zertifizierung?
+- Nein. SOC 2 ist ein Prüfbericht: Eine unabhängige Wirtschaftsprüfungsgesellschaft (CPA-Firma) gibt ein Urteil zu Ihren Kontrollen ab. ISO/IEC 27001 ist eine Zertifizierung Ihres Informationssicherheits-Managementsystems durch eine Zertifizierungsstelle. Keines von beiden zertifiziert Software wie Ol
+- Unterstützen LLM-Gateways SOC-2-Compliance oder Anforderungen an die Datenresidenz?
+- Sie können dabei helfen, aber das ist noch keine Compliance. Bei einem selbst gehosteten Gateway bestimmen Sie den Standort des Gateways; aufgerufene Modellanbieter verarbeiten Daten dort, wo sie betrieben werden. Fordern Sie den SOC-2-Bericht samt Systemgrenze an und prüfen Sie jede ausgehende Verb
+- **AICPA Trust Services Criteria 2017, Points of Focus 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLM-Sicherheitsleitfaden** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Ollama-Authentifizierung** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLM-Compliance-Seite** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — Herstellerangabe
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- SOC 2 und ISO 27001 für selbst gehostete LLMs: was ein Anbieterbericht abdeckt, Zugriffs-Logging, Verschlüsselung und Modell-Lieferantenrisiko.
+- SOC 2 et ISO 27001 pour un LLM auto-hébergé : portée d\'un rapport éditeur, journalisation des accès, chiffrement et risque fournisseur des modèles.
+- **SOC 2 et ISO 27001 évaluent les contrôles d’une organisation, pas un logiciel ; un LLM auto-hébergé n’est qu’un système du périmètre.** Préparez journalisation, chiffrement et réponse aux incidents. Ceci n’est pas un conseil juridique ou de conformité.
+- Non. Aucun outil logiciel n\'est "conforme SOC 2" à lui seul — la conformité est un résultat d\'audit propre à l\'implémentation de votre organisation, évalué par un auditeur indépendant sur une période de revue (Type II : généralement 3 à 12 mois). Ollama et vLLM peuvent soutenir les contrôles tech
+- Rapports éditeurs et auto-hébergement
+- L’audit porte sur vos contrôles.
+- Le rapport SOC 2 d\'un éditeur ne couvre pas automatiquement l\'instance que vous hébergez ; vérifiez son périmètre et les contrôles qu\'il attend de vous.
+- Utilisez le critère sécurité si votre rapport ne couvre que le critère de base (obligatoire dans tout rapport SOC 2). Ajoutez disponibilité si le LLM sert un flux de production avec un engagement de disponibilité. Ajoutez confidentialité si les prompts ou sorties contiennent des données contractuell
+- Le texte de référence est celui des [Trust Services Criteria 2017 de l\'AICPA avec points d\'attention révisés (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). Pour une pile d\'inférence, examinez d\'abord les critères communs CC6
+- Commencez par les contrôles organisationnels (A.5), qui couvrent le risque fournisseur lié à l\'éditeur du modèle et pas seulement au fournisseur logiciel. Ajoutez ensuite les contrôles technologiques (A.8), qui couvrent directement le chiffrement, la journalisation et le durcissement des terminaux.
+- L\'édition 2022 regroupe 93 contrôles en quatre thèmes : organisationnel (A.5), humain (A.6), physique (A.7) et technologique (A.8). Les guides qui citent A.9 ou A.12 utilisent la numérotation de 2013. L\'[amendement 1:2024](https://www.iso.org/standard/88435.html) a ajouté la prise en compte du cha
+- **Un auditeur s\'attend à voir qui a appelé le modèle, avec quel identifiant, et quand — une exigence qu\'aucun des moteurs auto-hébergés courants ne satisfait sans passerelle en amont.** Ollama se lie par défaut à `127.0.0.1:11434` et n\'a pas de comptes utilisateurs ; vLLM expose une API HTTP comp
+- Utilisez une passerelle API (Kong, Envoy, ou la couche de gestion API d\'un fournisseur cloud) devant le moteur d\'inférence pour ajouter des clés API ou OAuth2 par appelant, puis journalisez chaque requête avec identité, horodatage, version du modèle et nombre de tokens vers un système ingérable pa
+- **Actions d\'agents et RAG** : journaliser les appels d\'outils et les identifiants des documents récupérés, les rattacher à la personne à l\'origine de la demande et filtrer la recherche selon ses droits
+- **Revue des journaux** : un responsable nommé, une fréquence fixe et une trace de ce qui a été contrôlé
+- Utilisez le chiffrement complet du disque (LUKS sur Linux, BitLocker sur Windows, FileVault sur macOS) sur l\'hôte d\'inférence comme base. Ajoutez la terminaison TLS sur la passerelle pour tout appel API entrant — n\'exposez jamais le port d\'inférence brut en HTTP en clair, même à l\'intérieur d\'
+- Déployez une version épinglée (somme de contrôle exacte du modèle, pas un pointeur « latest ») pour pouvoir revenir en arrière de façon traçable. Exigez une approbation documentée, même légère comme une revue de pull request, avant tout changement de modèle en production, avec l\'approbateur, la dat
+- Vérifiez d\'abord l\'identité et le parcours de l\'éditeur : un modèle de Meta, Mistral AI, Alibaba/Qwen ou d\'une organisation identifiable présente un autre profil de risque qu\'un dépôt anonyme. Contrôlez la somme de contrôle du fichier par rapport à celle publiée avant le déploiement, vérifiez l
+- Partez de votre plan de réponse aux incidents et ajoutez des déclencheurs propres aux modèles : modification inattendue des fichiers de poids, pic de requêtes sur un même identifiant, journaux de sortie montrant un motif d\'injection de prompt. Définissez qui est prévenu, quelles preuves sont conser
+- Choisissez une durée de conservation correspondant à un besoin réel d\'audit ou de débogage. Pour le trafic courant, journalisez les métadonnées (appelant, horodatage, nombre de tokens, version du modèle) sans le texte des prompts, et réservez le contenu complet à une fenêtre plus courte et plus res
+- Limitez le trafic sortant au strict nécessaire (téléchargements de modèles, par exemple). Le trafic entre nœuds [vLLM](https://docs.vllm.ai/en/latest/usage/security/) n\'est pas sécurisé par défaut et exige un réseau isolé ; `VLLM_SERVER_DEV_MODE` doit rester désactivé en production. Si les prompts 
+- Le rapport SOC 2 d\'un éditeur couvre-t-il un déploiement auto-hébergé ?
+- **Le rapport SOC 2 d\'un éditeur couvre le système et les services qu\'il décrit, pas automatiquement la copie que vous exploitez.** Attendez-vous à ce que votre instance auto-hébergée relève de votre propre périmètre d\'audit, et traitez le rapport comme une preuve pour l\'évaluation du fournisseur
+- Il en va de même pour les passerelles LLM et la résidence des données : en auto-hébergement, vous choisissez l\'emplacement, mais vérifiez chaque connexion sortante. Par exemple, [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) déclare être audité SOC 2 Type II et ne stocker aucune donn
+- **Type et période** : Type I ou Type II, et les dates couvertes par les tests
+- **Périmètre** : la description du système inclut-elle le logiciel que vous gérez ou seulement le service hébergé
+- **Sous-traitants** : inclus dans le rapport ou exclus
+- **Vos obligations** : les contrôles complémentaires côté utilisateur que le rapport suppose
+- **Localisation des données** : où sont traités prompts, journaux et embeddings, appels aux fournisseurs de modèles et télémétrie compris
+- Choisissez Ollama ou vLLM si vous êtes prêt à construire vous-même la passerelle, la journalisation et le contrôle d\'accès. Choisissez une plateforme d\'inférence d\'entreprise si vous préférez payer des fonctions RBAC et d\'audit intégrées ; la documentation ISMS reste nécessaire dans les deux cas
+- Souvent RBAC + audit ; à vérifier
+- Utilisez une plateforme d\'automatisation de la conformité si vous gérez un programme SOC 2 ou ISO 27001 plus large dans l\'entreprise et souhaitez une surveillance continue pour tout sauf la couche LLM auto-hébergée. Passez-vous-en si le déploiement LLM est votre seul système dans le périmètre : un
+- Type I évalue si les contrôles étaient conçus de manière appropriée à un instant donné. Type II évalue si ces contrôles ont fonctionné efficacement sur une période de revue, généralement 3 à 12 mois. Pour un point de terminaison d\'inférence, Type II signifie que vos journaux d\'accès et preuves de 
+- Le rapport SOC 2 d\'un éditeur couvre-t-il un logiciel auto-hébergé ?
+- Pas automatiquement. Un rapport SOC 2 porte sur le système qu\'il décrit, souvent le service hébergé de l\'éditeur. Une copie sur votre infrastructure relève normalement de votre périmètre. Lisez la description du système, la période couverte et les contrôles complémentaires côté utilisateur, puis v
+- Le SOC 2 est-il une certification ?
+- Non. Le SOC 2 est un rapport d\'attestation : un cabinet d\'experts-comptables indépendant (CPA) donne une opinion sur vos contrôles. L\'ISO/IEC 27001 est une certification de votre système de management de la sécurité de l\'information par un organisme certificateur. Aucun des deux ne certifie un l
+- Les passerelles LLM prennent-elles en charge la conformité SOC 2 ou les exigences de résidence des données ?
+- Elles peuvent y contribuer, mais cela ne vaut pas conformité. Une passerelle auto-hébergée tourne où vous le décidez ; les fournisseurs de modèles qu\'elle appelle traitent les données là où ils opèrent. Demandez le rapport SOC 2 de l\'éditeur et son périmètre, et vérifiez chaque connexion sortante.
+- **Trust Services Criteria 2017 de l\'AICPA, points d\'attention 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **Guide de sécurité vLLM** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Authentification Ollama** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **Page conformité de LiteLLM** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — déclaration de l\'éditeur
+- **Cloud Security Alliance : The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- SOC 2 et ISO 27001 pour un LLM auto-hébergé : portée d\'un rapport éditeur, journalisation des accès, chiffrement et risque fournisseur des modèles.
+- SOC 2・ISO 27001:自社運用LLM監査(2026)
+- セルフホストLLMのSOC 2・ISO 27001対応:ベンダーレポートの対象範囲、アクセスログ、暗号化、モデル供給元のリスク評価。
+- いいえ。単体のソフトウェアツールが「SOC 2準拠」になることはありません。コンプライアンスは組織固有の実装に対する監査結果であり、独立監査人がレビュー期間(Type IIは通常3〜12か月)にわたって評価します。OllamaとvLLMは監査人が確認する技術的統制(ログ記録、アクセス制限、暗号化)を支える基盤にはなりますが、そのままで完成した監査証跡を提供するものではありません。認証、構造化ログ、暗号化、文書化された変更管理プロセスを推論エンジンの周囲に自ら構築する必要があります。
+- ベンダーのSOC 2レポートは自社でホストするインスタンスを自動的には対象としない。システム境界と利用者側に求められる統制を確認する。
+- レポートが基礎基準のみでよい場合はセキュリティ(すべてのSOC 2レポートで必須)を使う。可用性の約束がある本番業務にLLMを使うなら可用性、プロンプトや出力に契約上保護されたデータが含まれるなら機密保持、出力が後続の判断に使われるなら処理のインテグリティ、プロンプトに特定可能な個人の情報が含まれるならプライバシーを追加する。
+- 基準の本文は、AICPAの[Trust Services Criteria 2017(着眼点2022年改訂版)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022)です。推論スタックでは、まず共通基準のCC6(論理的・物理的アクセス)、CC7(システム運用)、CC8(変更管理)、CC9(リスク低減)を確認する。[Cloud Security Allianceの調査ノート](https://labs.cloudsecurityal
+- まず組織的管理策(A.5)を使う。ソフトウェアベンダーだけでなくモデル公開元のサプライヤーリスクも対象となる。次に技術的管理策(A.8)を加えると、暗号化、ログ記録、端末の堅牢化が直接カバーされる。
+- 2022年版は93の管理策を組織的(A.5)、人的(A.6)、物理的(A.7)、技術的(A.8)の4テーマに分類している。A.9やA.12を挙げる解説は2013年版の番号である。[追補1:2024](https://www.iso.org/standard/88435.html)で箇条4.1と4.2に気候変動への考慮が加わり、2013年版認証の移行期間は2025年10月31日に終了した。
+- **監査人は誰がどの資格情報でいつモデルを呼び出したかを確認したいと考えるが、一般的なセルフホストエンジンはいずれもゲートウェイなしではこれを満たさない。** Ollamaはデフォルトで`127.0.0.1:11434`にバインドしユーザーアカウントを持たず、vLLMはOpenAI互換HTTP APIを公開し、共有の静的APIキー([--api-key](https://docs.vllm.ai/en/latest/cli/serve/))を要求できるが、ユーザーアカウントも呼び出し元別の独自の監査証跡も持たない。vLLMのドキュメントによると、このキーが認証するのは`/v1`、`/v2`、`
+- 推論エンジンの前段にAPIゲートウェイ(Kong、Envoy、クラウドプロバイダーのAPI管理層など)を配置して呼び出し元ごとのAPIキーやOAuth2を追加し、呼び出し元ID・タイムスタンプ・モデルバージョン・トークン数をSIEMが取り込める形式でログ記録する。プロンプトや応答の全文はアクセスログに保存せず、データ保持の節で述べる別管理のプロンプトログ保管先に置く。
+- **エージェントとRAGの操作**:ツール呼び出しと取得した文書IDを、依頼した本人と紐づけて記録し、検索は本人の権限で絞り込む
+- **ログの点検**:担当者と頻度を決め、何を確認したかを残す
+- 推論ホストではディスク全体暗号化(LinuxならLUKS、WindowsならBitLocker、macOSならFileVault)を基本とする。ゲートウェイでのすべての受信APIコールにTLS終端を追加し、VPC内であっても生の推論ポートを平文HTTPで公開しない。プロンプトログ保管先の鍵は、設定ファイルに書いた静的キーではなく、マネージドKMS(AWS KMS、Azure Key Vault、HashiCorp Vault)で管理する。
+- ロールバックを追跡可能にするため、「latest」のような可変指定ではなくモデルのチェックサムで固定したバージョンをデプロイする。本番モデルを切り替える前に、プルリクエストレビューのような簡易なものでも文書化した承認を必須とし、承認者、日付、理由を記録する。
+- 最初に公開元の身元と実績を確認する。Meta、Mistral AI、Alibaba/Qwenなど特定できる組織のモデルと匿名のアップロードではリスクが異なる。デプロイ前にファイルのチェックサムを公開ハッシュと照合し、商用利用の制限を確認し、モデルを読み込む配信エンジン(llama.cpp、vLLMなど)のCVEを追跡する。
+- 既存のインシデント対応計画を基に、モデル固有のトリガーを追加する。想定外の重みファイル変更、単一の資格情報からのリクエスト急増、プロンプトインジェクションの兆候がある出力ログなどである。通知先、保全する証跡、エンドポイントを分離できるまでの時間を定める。
+- 監査やデバッグに実際に必要な保持期間を選ぶ。通常のトラフィックはプロンプト本文を含めずメタデータ(呼び出し元、タイムスタンプ、トークン数、モデルバージョン)を記録し、全文は期間を短くアクセスを厳しく制限した保管に限る。
+- 専用のVLANまたはサブネットを用意し、受信はAPIゲートウェイからのみ、送信はモデル取得など必要なものに限定する。[vLLM](https://docs.vllm.ai/en/latest/usage/security/)のノード間通信は既定で保護されないため隔離ネットワークが必要であり、本番では`VLLM_SERVER_DEV_MODE`を無効にしておく。プロンプトをホスト外に出せない場合は、`OLLAMA_NO_CLOUD=1`で[Ollamaのクラウド機能を無効化](https://docs.ollama.com/faq)する。
+- ベンダーのSOC 2レポートはセルフホスト環境を対象にするのか?
+- **ベンダーのSOC 2レポートが対象とするのは、そこに記述されたシステムとサービスであり、自社で動かすコピーが自動的に含まれるわけではない。** セルフホストのインスタンスは自社の監査範囲に入ると想定し、ベンダーのレポートはサプライヤー評価の証跡として扱う。
+- LLMゲートウェイとデータの所在も同様である。セルフホストなら設置場所は選べるが、外向きの通信はすべて確認する。例えば[LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance)は、SOC 2 Type IIの監査を受けており、セルフホストのゲートウェイではデータを自社サーバーに保存しないと説明する一方、一部のEnterprise機能は同社に接続する(リクエスト数の計測、およびオフライン確認に失敗した場合のライセンス確認)。これはベンダー自身の説明であり、利用するバージョンで確認する。
+- **種類と期間**:Type IかType IIか、テスト対象の期間
+- **システム境界**:記述が自社管理のソフトウェアを含むか、ホスト型サービスのみか
+- **再委託先**:レポートに含まれるか除外されているか
+- **自社の義務**:レポートが利用者側に求める補完的な統制
+- **データの所在**:プロンプト、ログ、埋め込みの処理場所(モデル提供者への通信やテレメトリを含む)
+- ゲートウェイ、ログ、アクセス制御を自社で構築できるならOllamaかvLLMを使う。RBACと監査ログを組み込みで購入したいならエンタープライズ向け推論基盤を選ぶ。いずれの場合もISMS文書は必要である。
+- 会社全体でより広いSOC 2/ISO 27001プログラムを運用しており、セルフホストLLM層以外を継続的に監視したい場合はコンプライアンス自動化プラットフォームの利用を検討する。対象範囲がLLMデプロイのみなら導入を見送ってよい。手作業で管理する証跡フォルダーの方が安く済む場合がある。
+- Type Iはある一時点で統制が適切に設計されていたかを評価します。Type IIは通常3〜12か月のレビュー期間にわたって統制が効果的に機能していたかを評価します。推論エンドポイントでは、Type IIはアクセスログや変更管理記録が監査当日だけでなく期間を通じて継続的に存在する必要があることを意味します。
+- ベンダーのSOC 2レポートは、セルフホストするソフトウェアも対象になりますか?
+- 自動的には対象になりません。SOC 2レポートは記述されたシステムを対象とし、多くはベンダーのホスト型サービスです。自社インフラで動かすコピーは通常、自社の範囲に入ります。システム記述、対象期間、利用者側の補完的統制を読み、扱い方は監査人に相談してください。
+- いいえ。SOC 2は保証報告書で、独立したCPA事務所が統制について意見を表明します。ISO/IEC 27001は認証機関が情報セキュリティマネジメントシステムを認証するものです。どちらもOllamaやvLLMといったソフトウェア自体を認証するものではありません。
+- LLMゲートウェイはSOC 2準拠やデータ所在の要件に対応しますか?
+- 対応を支援できますが、それだけで準拠にはなりません。セルフホストのゲートウェイは設置場所を自社で選べますが、呼び出し先のモデル提供者は各自の拠点でデータを処理します。ベンダーのSOC 2レポートとシステム境界を確認し、外向き通信をすべて点検してください。
+- **AICPA Trust Services Criteria 2017(着眼点2022年版)** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLMセキュリティガイド** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Ollamaの認証** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLMのコンプライアンスページ** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — ベンダーの説明
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- セルフホストLLMのSOC 2・ISO 27001対応:ベンダーレポートの対象範囲、アクセスログ、暗号化、モデル供給元のリスク評価。
+- 自托管LLM的SOC 2与ISO 27001审计准备:供应商报告的覆盖范围、访问日志、加密与模型供应商风险评估。
+- 不能。没有任何单一软件工具本身"符合SOC 2"——合规性是针对贵组织具体实施情况的审计结论,由独立审计师在一个审查期内(Type II通常为3至12个月)进行评估。Ollama和vLLM可以支撑审计师检查的技术控制项(日志、访问限制、加密),但没有一个能开箱即用地提供完整的审计轨迹。您仍需在所用的推理引擎周围自行搭建身份验证、结构化日志、加密以及文档化的变更管理流程。
+- 供应商的SOC 2报告并不自动覆盖您自托管的实例;请核对系统边界和报告要求您执行的控制。
+- 如果报告只需覆盖基本标准,使用安全性(每份SOC 2报告都必选)。若LLM支撑有可用性承诺的生产流程,增加可用性;若提示词或输出包含受合同保护的数据,增加保密性;若输出用于下游决策,增加处理完整性;若提示词包含可识别个人的信息,增加隐私性。
+- 现行文本是AICPA的[2017年版Trust Services Criteria(2022年修订关注点)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022)。对推理技术栈,应先看通用标准CC6(逻辑与物理访问)、CC7(系统运行)、CC8(变更管理)和CC9(风险缓释)。[云安全联盟(CSA)2026年8月的研究说明](https://labs.cloudsecurityalliance.org/research/csa-r
+- 先使用组织类控制项(A.5),它覆盖模型发布者的供应商风险,而不只是软件供应商。再补充技术类控制项(A.8),它直接涵盖加密、日志和终端加固。
+- 2022版将93项控制措施分为四类:组织(A.5)、人员(A.6)、物理(A.7)和技术(A.8)。引用A.9或A.12的指南使用的是2013版编号。[第1号修正案(2024)](https://www.iso.org/standard/88435.html)在第4.1和4.2条中加入了气候变化考量,2013版证书的过渡期已于2025年10月31日结束。
+- **审计员希望看到谁用什么凭证在何时调用了模型——而常见的自托管引擎在没有前置网关的情况下都无法满足这一要求。** Ollama默认绑定`127.0.0.1:11434`,没有用户账户体系;vLLM提供OpenAI兼容的HTTP API,可要求使用共享的静态API密钥([--api-key](https://docs.vllm.ai/en/latest/cli/serve/)),但自身没有用户账户体系及按调用方区分的审计轨迹。vLLM文档指出,该密钥仅对`/v1`、`/v2`、`/inference`和`/cohere`路径前缀下的端点进行身份验证,因此应在所有端点前部署网关。[vLLM](h
+- 在推理引擎前部署API网关(Kong、Envoy或云厂商的API管理层),为每个调用方添加API密钥或OAuth2,并将每次请求的调用方身份、时间戳、模型版本和令牌数记录到SIEM可摄取的系统中。不要把提示词和响应全文写入访问日志,应放入单独管理的提示词日志存储(见数据保留部分)。
+- **代理与RAG操作**:记录工具调用和检索到的文档ID,关联到发起请求的人,并按其权限过滤检索
+- **日志复核**:指定负责人和固定频率,并留下复核记录
+- 在推理主机上使用全盘加密(Linux上的LUKS、Windows上的BitLocker、macOS上的FileVault)作为基线。为每次入站API调用在网关处添加TLS终止——即使在VPC内部,也绝不以明文HTTP暴露原始推理端口。提示词日志存储的密钥应使用托管KMS(AWS KMS、Azure Key Vault、HashiCorp Vault),而不是写在配置文件里的静态密钥。
+- 部署固定版本(精确的模型校验和,而非可变的latest指向),使回滚可行且可审计。在生产环境更换模型前设置书面审批步骤,哪怕只是拉取请求评审,并记录审批人、日期和原因。
+- 首先核查发布者的身份和记录:来自Meta、Mistral AI、Alibaba/Qwen等可识别组织的模型,风险不同于匿名上传。部署前将文件校验和与发布的哈希比对,检查商业使用许可限制,并跟踪加载模型的服务引擎(llama.cpp、vLLM等)的CVE。
+- 以现有事件响应计划为基础,增加模型专属触发条件:权重文件意外变更、单一凭证请求量激增、输出日志出现提示词注入模式。明确通知对象、需保存的证据以及隔离端点所需时间。
+- 保留期限应对应实际的审计或排错需要。常规流量只记录元数据(调用方、时间戳、令牌数、模型版本)而不含提示词正文,完整内容仅在更短且访问更严格的窗口内保存。
+- 为推理主机划分专用VLAN或子网,防火墙只允许来自API网关的入站流量,出站流量限于必要用途(如拉取模型)。[vLLM](https://docs.vllm.ai/en/latest/usage/security/)节点间通信默认不安全,需要隔离网络;生产环境应关闭`VLLM_SERVER_DEV_MODE`。如果提示词不得离开主机,请用`OLLAMA_NO_CLOUD=1`[关闭Ollama的云功能](https://docs.ollama.com/faq)。
+- **供应商的SOC 2报告覆盖的是报告中描述的系统和服务,并不自动包括您自己运行的副本。** 应预期自托管实例属于您自己的审计范围,把供应商报告当作供应商评估证据。
+- LLM网关和数据驻留同样如此:自托管可以决定网关位置,但要检查每一条出站连接。例如,[LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance)称其通过SOC 2 Type II审计,自托管网关不在其服务器上存储数据,但部分企业版功能仍会连接到该公司(请求计数,以及离线校验失败时的许可证检查)。这是供应商自述,请针对您的版本核实。
+- **类型与期间**:Type I还是Type II,测试覆盖哪些日期
+- **系统边界**:系统描述是否包含您自行管理的软件,还是仅托管服务
+- **数据位置**:提示词、日志和嵌入在哪里处理,包括对模型提供商的调用和遥测
+- 若愿意自行搭建网关、日志和访问控制,选择Ollama或vLLM;若愿意为内置RBAC和审计日志付费,选择企业推理平台。两种情况下仍需ISMS文档。
+- 如果贵公司在整个组织范围内运行更广泛的SOC 2或ISO 27001项目,并希望对除自托管LLM层之外的一切实现持续监控,可以考虑使用合规自动化平台。如果LLM部署是范围内唯一的系统,可以不用平台:手工维护的证据文件夹可能更省钱。
+- Type I评估的是控制措施在某一时间点是否设计得当。Type II评估的是这些控制措施在一个审查期(通常为3至12个月)内是否有效运行。对推理端点而言,Type II意味着访问日志、变更管理记录和事件响应证据需要在整个审查期内持续存在,而不只是在审计当天。
+- 不会自动覆盖。SOC 2报告针对其描述的系统,通常是供应商的托管服务。运行在您自己基础设施上的副本一般属于您的范围。请阅读系统描述、报告期间和用户端补充控制,并与审计员确认如何使用该报告。
+- 不是。SOC 2是鉴证报告,由独立的CPA事务所对您的控制发表意见。ISO/IEC 27001是认证机构对信息安全管理体系的认证。两者都不认证Ollama或vLLM这类软件本身。
+- 它们可以提供支持,但支持不等于合规。自托管网关的部署位置由您决定,但它调用的模型提供商在其运营地处理数据。请索取供应商的SOC 2报告并核对系统边界,同时检查每一条出站连接。
+- **AICPA 2017年版Trust Services Criteria(2022年关注点)** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLM安全指南** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Ollama身份验证** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLM合规页面** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — 供应商自述
+- **云安全联盟:The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- 自托管LLM的SOC 2与ISO 27001审计准备:供应商报告的覆盖范围、访问日志、加密与模型供应商风险评估。
+- SOC 2 e ISO 27001 para LLM autoalojados: qué cubre el informe de un proveedor, registro de accesos, cifrado y riesgo de proveedor de modelos.
+- **SOC 2 e ISO 27001 cubren controles de la organización, no software; un LLM autoalojado es un sistema del alcance.** Prepara registros, cifrado y respuesta a incidentes. No es asesoría legal ni de cumplimiento.
+- No. Ninguna herramienta de software es "compatible con SOC 2" por sí sola — el cumplimiento es un resultado de auditoría para la implementación específica de tu organización, evaluado por un auditor independiente durante un periodo de revisión (Type II: normalmente 3–12 meses). Ollama y vLLM pueden 
+- Informes de proveedor y autoalojamiento
+- Se auditan tus controles.
+- El informe SOC 2 de un proveedor no cubre automáticamente la instancia que alojas; revisa su límite de sistema y los controles que espera de ti.
+- Usa seguridad si tu informe solo necesita el criterio base (obligatorio en todo informe SOC 2). Añade disponibilidad si el LLM atiende un flujo de producción con compromiso de disponibilidad; confidencialidad si los prompts o las salidas contienen datos protegidos por contrato; integridad del proces
+- El texto de referencia son los [Trust Services Criteria 2017 de la AICPA con puntos de enfoque revisados (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). En una pila de inferencia, revisa primero los criterios comunes CC6 (acceso 
+- Empieza por los controles organizativos (A.5), que cubren el riesgo de proveedor del editor del modelo y no solo del proveedor de software. Añade después los controles tecnológicos (A.8), que cubren cifrado, registro y endurecimiento de equipos.
+- La edición de 2022 agrupa 93 controles en cuatro temas: organizativos (A.5), de personas (A.6), físicos (A.7) y tecnológicos (A.8). Las guías que citan A.9 o A.12 usan la numeración de 2013. La [enmienda 1:2024](https://www.iso.org/standard/88435.html) añadió consideraciones sobre el cambio climátic
+- **Un auditor espera ver quién llamó al modelo, con qué credencial y cuándo — un requisito que ninguno de los motores autoalojados comunes cumple sin un gateway delante.** Ollama se vincula por defecto a `127.0.0.1:11434` y no tiene cuentas de usuario; vLLM expone una API HTTP compatible con OpenAI q
+- Usa un API gateway (Kong, Envoy, o la capa de gestión de API de un proveedor cloud) delante del motor de inferencia para añadir claves API u OAuth2 por llamador, y registre cada solicitud con identidad, marca temporal, versión del modelo y conteo de tokens hacia un sistema que tu SIEM pueda ingerir.
+- **Acciones de agentes y RAG**: registra las llamadas a herramientas y los ID de documentos recuperados, vinculados a la persona que inició la solicitud, y filtra la recuperación según sus permisos
+- **Revisión de registros**: un responsable designado, una frecuencia fija y constancia de lo revisado
+- Usa cifrado de disco completo (LUKS en Linux, BitLocker en Windows, FileVault en macOS) en el host de inferencia como línea base. Añade terminación TLS en el gateway para cada llamada API entrante — nunca expongas el puerto de inferencia sin cifrar sobre HTTP en texto plano, ni siquiera dentro de un
+- Despliega una versión fijada (checksum exacto del modelo, no un puntero «latest») para poder revertir de forma trazable. Exige una aprobación documentada, aunque sea ligera como la revisión de un pull request, antes de cambiar un modelo en producción, y registra quién aprobó, cuándo y por qué.
+- Comprueba primero la identidad y trayectoria del publicador: un modelo de Meta, Mistral AI, Alibaba/Qwen u otra organización identificable tiene un perfil de riesgo distinto al de una subida anónima. Verifica el checksum del archivo contra el hash publicado antes del despliegue, revisa las restricci
+- Parte de tu plan de respuesta a incidentes y añade disparadores propios de modelos: cambios inesperados en los archivos de pesos, picos de solicitudes desde una misma credencial o registros de salida con patrones de inyección de prompts. Define quién recibe el aviso, qué evidencia se conserva y con 
+- Elige una ventana de retención que responda a una necesidad real de auditoría o depuración. Para el tráfico rutinario, registra metadatos (llamador, marca temporal, tokens, versión del modelo) sin el texto del prompt, y reserva el contenido completo para una ventana más corta y restringida.
+- Usa una VLAN o subred dedicada con reglas de firewall que solo admitan tráfico entrante desde el gateway y limiten el saliente a lo necesario (descarga de modelos). El tráfico entre nodos de [vLLM](https://docs.vllm.ai/en/latest/usage/security/) no está protegido por defecto y requiere una red aisla
+- ¿Cubre el informe SOC 2 de un proveedor un despliegue autoalojado?
+- **El informe SOC 2 de un proveedor cubre el sistema y los servicios que describe, no automáticamente la copia que tú ejecutas.** Cuenta con que tu instancia autoalojada entre en tu propio alcance de auditoría y usa el informe como evidencia de evaluación del proveedor.
+- Lo mismo vale para los gateways de LLM y la residencia de datos: al autoalojar eliges dónde está el gateway, pero revisa cada conexión saliente. Por ejemplo, [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) declara estar auditado en SOC 2 Type II y no almacenar datos en sus servidores c
+- **Tipo y periodo**: Type I o Type II y las fechas cubiertas por las pruebas
+- **Límite del sistema**: si la descripción incluye el software que tú gestionas o solo el servicio alojado
+- **Subproveedores**: si se incluyen o se excluyen
+- **Tus obligaciones**: los controles complementarios del usuario que el informe da por hechos
+- **Ubicación de los datos**: dónde se procesan prompts, registros y embeddings, incluidas llamadas a proveedores de modelos y telemetría
+- Usa Ollama o vLLM si vas a construir tú el gateway, el registro y el control de acceso. Usa una plataforma de inferencia empresarial si prefieres pagar por RBAC y auditoría integrados; la documentación del ISMS sigue siendo necesaria en ambos casos.
+- Suele tener RBAC y auditoría; verificar
+- Usa una plataforma de automatización de cumplimiento si gestionas un programa SOC 2 o ISO 27001 más amplio en toda la empresa y quieres monitoreo continuo para todo excepto la capa de LLM autoalojada. Prescinde de ella si el despliegue del LLM es tu único sistema dentro del alcance: una carpeta de e
+- Type I evalúa si los controles fueron diseñados adecuadamente en un momento dado. Type II evalúa si esos controles funcionaron eficazmente durante un periodo de revisión, normalmente 3–12 meses. Para un endpoint de inferencia, Type II significa que tus registros de acceso y evidencia de gestión de c
+- ¿Cubre el informe SOC 2 de un proveedor el software que autoalojamos?
+- No automáticamente. Un informe SOC 2 cubre el sistema que describe, que a menudo es el servicio alojado del proveedor. Una copia en tu infraestructura suele quedar en tu alcance. Lee la descripción del sistema, el periodo y los controles complementarios del usuario, y consulta a tu auditor cómo trat
+- ¿Es SOC 2 una certificación?
+- No. SOC 2 es un informe de atestación: una firma CPA independiente emite una opinión sobre tus controles. ISO/IEC 27001 es una certificación de tu sistema de gestión de la seguridad de la información por una entidad certificadora. Ninguno certifica un software como Ollama o vLLM.
+- ¿Admiten los gateways de LLM el cumplimiento SOC 2 o los requisitos de residencia de datos?
+- Pueden ayudar, pero eso no equivale a cumplir. Con un gateway autoalojado eliges dónde se ejecuta; los proveedores de modelos a los que llama procesan los datos donde operan. Pide al proveedor su informe SOC 2 y el límite del sistema, y revisa cada conexión saliente.
+- **Trust Services Criteria 2017 de la AICPA, puntos de enfoque 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **Guía de seguridad de vLLM** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Autenticación de Ollama** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **Página de cumplimiento de LiteLLM** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — declaración del proveedor
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- SOC 2 e ISO 27001 para LLM autoalojados: qué cubre el informe de un proveedor, registro de accesos, cifrado y riesgo de proveedor de modelos.
+- SOC 2 e ISO 27001 para LLMs auto-hospedados: o que cobre o relatório de um fornecedor, log de acessos, criptografia e risco dos modelos.
+- **SOC 2 e ISO 27001 cobrem controles da organização, não software; um LLM auto-hospedado é um sistema do escopo.** Prepare logs, criptografia e resposta a incidentes. Isto não é aconselhamento jurídico ou de compliance.
+- Não. Nenhuma ferramenta de software é "compatível com SOC 2" sozinha — compliance é um resultado de auditoria para a implementação específica da sua organização, avaliado por um auditor independente ao longo de um período de revisão (Type II: geralmente 3–12 meses). Ollama e vLLM podem sustentar os 
+- Relatórios de fornecedor e auto-hospedagem
+- A auditoria testa seus controles.
+- O relatório SOC 2 de um fornecedor não cobre automaticamente a instância que você hospeda; verifique a fronteira do sistema e os controles que ele espera de você.
+- Use segurança se o relatório precisar apenas do critério básico (obrigatório em todo relatório SOC 2). Acrescente disponibilidade se o LLM atende um fluxo de produção com compromisso de disponibilidade; confidencialidade se prompts ou saídas contêm dados protegidos por contrato; integridade de proce
+- O texto de referência são os [Trust Services Criteria 2017 da AICPA com pontos de foco revisados (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). Em uma pilha de inferência, olhe primeiro os critérios comuns CC6 (acesso lógico e f
+- Comece pelos controles organizacionais (A.5), que cobrem o risco de fornecedor do publicador do modelo, não só do fornecedor de software. Depois acrescente os controles tecnológicos (A.8), que tratam de criptografia, log e proteção dos endpoints.
+- A edição de 2022 agrupa 93 controles em quatro temas: organizacionais (A.5), de pessoas (A.6), físicos (A.7) e tecnológicos (A.8). Guias que citam A.9 ou A.12 usam a numeração de 2013. A [emenda 1:2024](https://www.iso.org/standard/88435.html) acrescentou considerações sobre mudança climática às clá
+- **Um auditor espera ver quem chamou o modelo, com qual credencial e quando — uma exigência que nenhuma das engines auto-hospedadas comuns cumpre sem um gateway na frente.** O Ollama vincula por padrão a `127.0.0.1:11434` e não tem contas de usuário; vLLM expõe uma API HTTP compatível com OpenAI que 
+- Use um API gateway (Kong, Envoy, ou a camada de gestão de API de um provedor cloud) na frente da engine de inferência para adicionar chaves de API ou OAuth2 por chamador, e registre cada requisição com identidade, timestamp, versão do modelo e contagem de tokens em um sistema que seu SIEM consiga in
+- **Ações de agentes e RAG**: registre chamadas de ferramentas e IDs dos documentos recuperados, vinculados à pessoa que iniciou a requisição, e filtre a busca pelas permissões dela
+- **Revisão de logs**: responsável definido, frequência fixa e registro do que foi verificado
+- Use criptografia de disco completo (LUKS no Linux, BitLocker no Windows, FileVault no macOS) no host de inferência como base. Adicione terminação TLS no gateway para toda chamada de API de entrada — nunca exponha a porta de inferência bruta em HTTP em texto claro, mesmo dentro de uma VPC. Use um KMS
+- Implante uma versão fixada (checksum exato do modelo, não um ponteiro “latest”) para que o rollback seja possível e auditável. Exija uma aprovação documentada, mesmo leve como a revisão de um pull request, antes de trocar um modelo em produção, registrando quem aprovou, quando e por quê.
+- Verifique primeiro a identidade e o histórico do publicador: um modelo da Meta, Mistral AI, Alibaba/Qwen ou de outra organização identificável tem um perfil de risco diferente de um upload anônimo. Confira o checksum do arquivo com o hash publicado antes do deployment, revise as restrições de licenç
+- Parta do seu plano de resposta a incidentes e acrescente gatilhos específicos de modelos: alterações inesperadas nos arquivos de pesos, picos de requisições de uma mesma credencial ou logs de saída com padrão de prompt injection. Defina quem é avisado, quais evidências são preservadas e em quanto te
+- Escolha uma janela de retenção que corresponda a uma necessidade real de auditoria ou depuração. No tráfego rotineiro, registre metadados (chamador, timestamp, tokens, versão do modelo) sem o texto do prompt e reserve o conteúdo completo para uma janela mais curta e restrita.
+- Use uma VLAN ou sub-rede dedicada, com regras de firewall que aceitem entrada apenas do gateway e limitem a saída ao necessário (download de modelos). O tráfego entre nós do [vLLM](https://docs.vllm.ai/en/latest/usage/security/) não é protegido por padrão e precisa de uma rede isolada; `VLLM_SERVER_
+- O relatório SOC 2 de um fornecedor cobre um deployment auto-hospedado?
+- **O relatório SOC 2 de um fornecedor cobre o sistema e os serviços que descreve, não automaticamente a cópia que você executa.** Conte que sua instância auto-hospedada entre no seu próprio escopo de auditoria e use o relatório como evidência de avaliação do fornecedor.
+- O mesmo vale para gateways de LLM e residência de dados: ao auto-hospedar você escolhe onde o gateway fica, mas verifique cada conexão de saída. Por exemplo, o [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) declara ser auditado em SOC 2 Type II e não armazenar dados em seus servidores
+- **Tipo e período**: Type I ou Type II e as datas cobertas pelos testes
+- **Fronteira do sistema**: se a descrição inclui o software que você gerencia ou só o serviço hospedado
+- **Subfornecedores**: se estão incluídos ou excluídos
+- **Suas obrigações**: os controles complementares do usuário que o relatório pressupõe
+- **Local dos dados**: onde prompts, logs e embeddings são processados, incluindo chamadas a provedores de modelos e telemetria
+- Use Ollama ou vLLM se você vai construir o gateway, o log e o controle de acesso. Use uma plataforma de inferência empresarial se preferir pagar por RBAC e auditoria integrados; a documentação do ISMS continua necessária nos dois casos.
+- Geralmente RBAC e auditoria; verifique
+- Use uma plataforma de automação de compliance se você opera um programa SOC 2 ou ISO 27001 mais amplo em toda a empresa e quer monitoramento contínuo para tudo, exceto a camada de LLM auto-hospedada. Dispense-a se o deployment do LLM for seu único sistema no escopo: uma pasta de evidências mantida à
+- Type I avalia se os controles foram desenhados adequadamente em um determinado momento. Type II avalia se esses controles funcionaram efetivamente ao longo de um período de revisão, geralmente 3–12 meses. Para um endpoint de inferência, Type II significa que seus logs de acesso e evidências de gestã
+- O relatório SOC 2 de um fornecedor cobre o software que auto-hospedamos?
+- Não automaticamente. Um relatório SOC 2 cobre o sistema que descreve, muitas vezes o serviço hospedado pelo fornecedor. Uma cópia na sua infraestrutura normalmente fica no seu escopo. Leia a descrição do sistema, o período e os controles complementares do usuário e alinhe com seu auditor como tratar
+- SOC 2 é uma certificação?
+- Não. SOC 2 é um relatório de atestação: uma firma CPA independente emite uma opinião sobre seus controles. A ISO/IEC 27001 é uma certificação do seu sistema de gestão de segurança da informação por um organismo certificador. Nenhum dos dois certifica um software como Ollama ou vLLM.
+- Gateways de LLM atendem à conformidade SOC 2 ou a requisitos de residência de dados?
+- Podem ajudar, mas isso não é conformidade. Um gateway auto-hospedado roda onde você escolher; os provedores de modelos que ele chama processam os dados onde operam. Peça ao fornecedor o relatório SOC 2 e a fronteira do sistema e verifique cada conexão de saída.
+- **Trust Services Criteria 2017 da AICPA, pontos de foco 2022** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **Guia de segurança do vLLM** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Autenticação do Ollama** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **Página de compliance do LiteLLM** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — declaração do fornecedor
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- SOC 2 e ISO 27001 para LLMs auto-hospedados: o que cobre o relatório de um fornecedor, log de acessos, criptografia e risco dos modelos.
+- SOC 2 وISO 27001 لنماذج LLM ذاتية الاستضافة: ماذا يغطي تقرير المورّد، تسجيل الوصول، التشفير، ومخاطر موردي النماذج.
+- لا. لا توجد أداة برمجية "متوافقة مع SOC 2" بمفردها — الامتثال هو نتيجة تدقيق خاصة بالتطبيق الفعلي لمؤسستك، يقيّمها مدقق مستقل على مدى فترة مراجعة (عادةً 3 إلى 12 شهرًا لـType II). يمكن لأداتي Ollama وvLLM أن تدعم الضوابط التقنية التي يتحقق منها المدقق (التسجيل، تقييد الوصول، التشفير)، لكن لا توفر أي
+- تقارير المورّدين والاستضافة الذاتية
+- تقرير SOC 2 الخاص بالمورّد لا يغطي تلقائيًا النسخة التي تستضيفها؛ تحقق من حدود النظام والضوابط المطلوبة منك.
+- استخدم معيار الأمان إذا كان تقريرك يغطي المعيار الأساسي فقط (وهو إلزامي في كل تقرير SOC 2). أضف التوافر إذا كان LLM يخدم سير عمل إنتاجيًا بالتزام بالتوافر، والسرية إذا تضمنت المدخلات أو المخرجات بيانات محمية تعاقديًا، وسلامة المعالجة إذا غذّت المخرجات قرارًا لاحقًا، والخصوصية إذا احتوت المدخلات على 
+- النص المعتمد هو [معايير Trust Services لعام 2017 الصادرة عن AICPA مع نقاط التركيز المنقّحة (2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022). في بنية الاستدلال، ابدأ بالمعايير المشتركة CC6 (الوصول المنطقي والمادي) وCC7 (تشغيل الأنظم
+- ابدأ بالضوابط التنظيمية (A.5) لأنها تغطي مخاطر المورّد المتعلقة بناشر النموذج لا بمورّد البرنامج فقط، ثم أضف الضوابط التقنية (A.8) التي تغطي التشفير والتسجيل وتحصين الأجهزة.
+- تجمع نسخة 2022 93 ضابطًا في أربعة محاور: تنظيمية (A.5) وبشرية (A.6) ومادية (A.7) وتقنية (A.8). والأدلة التي تذكر A.9 أو A.12 تستخدم ترقيم 2013. أضاف [التعديل 1:2024](https://www.iso.org/standard/88435.html) اعتبارات تغيّر المناخ إلى البندين 4.1 و4.2، وانتهت فترة الانتقال لشهادات 2013 في 31 أكتوبر 20
+- **يتوقع المدقق أن يرى من استدعى النموذج، وبأي بيانات اعتماد، ومتى — وهو متطلب لا تحققه أي من محركات الاستضافة الذاتية الشائعة دون بوابة أمامية.** يرتبط Ollama افتراضيًا بـ`127.0.0.1:11434` ولا يملك حسابات مستخدمين؛ ويعرض vLLM واجهة برمجة HTTP متوافقة مع OpenAI يمكنها اشتراط مفتاح API ثابت مشترك ([--
+- استخدم بوابة API (Kong أو Envoy أو طبقة إدارة API لدى مزود سحابي) أمام محرك الاستدلال لإضافة مفاتيح API أو OAuth2 لكل مستدعٍ، ثم سجّل كل طلب مع هوية المستدعي والطابع الزمني وإصدار النموذج وعدد الرموز إلى نظام يمكن لـSIEM استيعابه. تجنّب حفظ النص الكامل للمدخلات والردود في سجل الوصول؛ احفظه في مخزن س
+- **إجراءات الوكلاء وRAG**: سجّل استدعاءات الأدوات ومعرّفات المستندات المسترجعة مع ربطها بمن بدأ الطلب، وقيّد الاسترجاع بصلاحياته
+- **مراجعة السجلات**: مسؤول محدد ووتيرة ثابتة وتوثيق لما جرى فحصه
+- استخدم تشفير القرص الكامل (LUKS على Linux، BitLocker على Windows، FileVault على macOS) على مضيف الاستدلال كخط أساس. أضف إنهاء TLS عند البوابة لكل استدعاء API وارد — لا تعرض منفذ الاستدلال الخام عبر HTTP نصي غير مشفر أبدًا، حتى داخل VPC. استخدم خدمة KMS مُدارة (AWS KMS أو Azure Key Vault أو HashiCorp
+- انشر نسخة مثبّتة (المجموع التدقيقي الدقيق للنموذج لا مؤشر «latest») حتى يكون التراجع ممكنًا وقابلًا للتدقيق. واشترط موافقة موثّقة، ولو بسيطة كمراجعة طلب دمج، قبل أي تبديل للنموذج في الإنتاج، مع تسجيل الموافِق والتاريخ والسبب.
+- تحقق أولًا من هوية الناشر وسجله: نموذج من Meta أو Mistral AI أو Alibaba/Qwen أو جهة يمكن تحديدها يختلف خطره عن رفع مجهول المصدر. طابق المجموع التدقيقي للملف مع القيمة المنشورة قبل النشر، وراجع قيود الترخيص التجاري، وتتبّع ثغرات CVE في محرك التقديم (llama.cpp أو vLLM أو غيرهما) الذي يحمّل النموذج.
+- اعتمد خطة الاستجابة للحوادث الحالية أساسًا وأضف محفزات خاصة بالنماذج: تغيير غير متوقع في ملفات الأوزان، أو ارتفاع مفاجئ في الطلبات من بيانات اعتماد واحدة، أو سجلات مخرجات تُظهر نمط حقن موجّهات. وحدّد من يُبلَّغ وما الأدلة المحفوظة وكم يلزم لعزل نقطة النهاية.
+- اختر مدة احتفاظ تطابق حاجة فعلية للتدقيق أو لتتبع الأعطال. في الحركة المعتادة سجّل البيانات الوصفية (المستدعي والطابع الزمني وعدد الرموز وإصدار النموذج) دون نص المدخل، واحصر المحتوى الكامل في مدة أقصر ووصول أضيق.
+- استخدم VLAN أو شبكة فرعية مخصصة لمضيف الاستدلال، مع قواعد جدار ناري تسمح بالحركة الواردة من بوابة API فقط وتقيّد الصادرة بالضروري (مثل تنزيل النماذج). الاتصال بين عُقد [vLLM](https://docs.vllm.ai/en/latest/usage/security/) غير مؤمَّن افتراضيًا ويحتاج إلى شبكة معزولة، ويجب إبقاء `VLLM_SERVER_DEV_MODE
+- هل يغطي تقرير SOC 2 الخاص بالمورّد نشرًا مستضافًا ذاتيًا؟
+- **يغطي تقرير SOC 2 الخاص بالمورّد النظام والخدمات الموصوفة فيه، ولا يشمل تلقائيًا النسخة التي تشغّلها بنفسك.** توقّع أن تقع نسختك المستضافة ذاتيًا ضمن نطاق تدقيقك، وتعامل مع تقرير المورّد كدليل على تقييم المورّد.
+- وينطبق الأمر على بوابات LLM وموقع البيانات: الاستضافة الذاتية تتيح اختيار مكان البوابة، لكن راجع كل اتصال صادر. مثلًا تذكر [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance) أنها مدققة وفق SOC 2 Type II وأن البوابة المستضافة ذاتيًا لا تخزّن البيانات على خوادمها، لكن بعض وظائف Enterprise ت
+- **النوع والفترة**: Type I أم Type II، وما التواريخ التي شملها الاختبار
+- **حدود النظام**: هل يشمل وصف النظام البرنامج الذي تديره أم الخدمة المستضافة فقط
+- **المؤسسات الفرعية**: هل هي مشمولة أم مستثناة
+- **التزاماتك**: الضوابط المكمّلة لدى المستخدم التي يفترضها التقرير
+- **موقع البيانات**: أين تُعالج المدخلات والسجلات والتضمينات، بما فيها استدعاءات مزودي النماذج والقياس عن بُعد
+- استخدم Ollama أو vLLM إذا كنت ستبني البوابة والتسجيل والتحكم بالوصول بنفسك، واختر منصة استدلال مؤسسية إذا فضّلت دفع ثمن RBAC وسجلات التدقيق المدمجة. وتبقى وثائق ISMS مطلوبة في الحالتين.
+- غالبًا RBAC وسجلات تدقيق؛ تحقق
+- استخدم منصة أتمتة الامتثال إذا كنت تدير برنامج SOC 2 أو ISO 27001 أوسع عبر الشركة وتريد مراقبة مستمرة لكل شيء باستثناء طبقة LLM المستضافة ذاتيًا. استغنِ عنها إذا كان نشر LLM هو النظام الوحيد ضمن النطاق، فقد يكون مجلد أدلة يُدار يدويًا أقل كلفة.
+- يقيّم Type I ما إذا كانت الضوابط مُصمَّمة بشكل مناسب في لحظة زمنية واحدة. أما Type II فيقيّم ما إذا كانت تلك الضوابط قد عملت بفعالية طوال فترة مراجعة، عادةً 3 إلى 12 شهرًا. بالنسبة لنقطة نهاية الاستدلال، يعني Type II أن سجلات الوصول وأدلة إدارة التغيير يجب أن تكون موجودة باستمرار طوال تلك الفترة، ول
+- هل يغطي تقرير SOC 2 الخاص بالمورّد البرنامج الذي نستضيفه ذاتيًا؟
+- ليس تلقائيًا. يغطي تقرير SOC 2 النظام الموصوف فيه، وهو غالبًا خدمة المورّد المستضافة. أما النسخة على بنيتك التحتية فتقع عادةً ضمن نطاقك. اقرأ وصف النظام وفترة التقرير والضوابط المكمّلة لدى المستخدم، واسأل المدقق عن طريقة التعامل مع التقرير.
+- لا. SOC 2 تقرير تصديق تبدي فيه شركة محاسبة مستقلة (CPA) رأيها في ضوابطك. أما ISO/IEC 27001 فهي شهادة لنظام إدارة أمن المعلومات تمنحها جهة اعتماد. ولا يمنح أي منهما شهادة لبرنامج مثل Ollama أو vLLM.
+- هل تدعم بوابات LLM الامتثال لـSOC 2 أو متطلبات موقع البيانات؟
+- يمكنها المساعدة، لكن ذلك لا يعني الامتثال. البوابة المستضافة ذاتيًا تعمل حيث تختار، أما مزودو النماذج الذين تستدعيهم فيعالجون البيانات حيث يعملون. اطلب من المورّد تقرير SOC 2 وحدود النظام، وراجع كل اتصال صادر.
+- **معايير Trust Services 2017 من AICPA (نقاط التركيز 2022)** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **دليل أمان vLLM** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **المصادقة في Ollama** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **صفحة الامتثال في LiteLLM** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — تصريح المورّد
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- SOC 2 وISO 27001 لنماذج LLM ذاتية الاستضافة: ماذا يغطي تقرير المورّد، تسجيل الوصول، التشفير، ومخاطر موردي النماذج.
+- 셀프호스팅 LLM의 SOC 2·ISO 27001 감사 준비: 공급업체 보고서의 범위, 접근 로그, 암호화, 모델 공급업체 위험 평가.
+- 아닙니다. 어떤 소프트웨어 도구도 그 자체로 "SOC 2를 준수"하지 않습니다. 컴플라이언스는 귀사의 구체적인 구현에 대한 감사 결과이며, 독립 감사인이 검토 기간(Type II는 일반적으로 3~12개월) 동안 평가합니다. Ollama와 vLLM은 감사인이 확인하는 기술적 통제(로깅, 접근 제한, 암호화)를 뒷받침할 수 있지만, 어느 것도 기본적으로 완성된 감사 추적을 제공하지 않습니다. 사용 중인 추론 엔진 주위에 인증, 구조화된 로깅, 암호화, 그리고 문서화된 변경 관리 프로세스를 직접 구축해야 합니다.
+- 공급업체의 SOC 2 보고서는 귀사가 호스팅하는 인스턴스를 자동으로 포함하지 않습니다. 시스템 경계와 귀사에 요구되는 통제를 확인하십시오.
+- 보고서가 기본 기준만 다루면 된다면 보안성(모든 SOC 2 보고서에서 필수)을 적용하십시오. LLM이 가용성 약속이 있는 운영 업무를 처리하면 가용성, 프롬프트나 출력에 계약상 보호되는 데이터가 있으면 기밀성, 출력이 후속 의사결정에 쓰이면 처리 무결성, 프롬프트에 식별 가능한 개인의 정보가 있으면 개인정보 보호를 추가하십시오.
+- 기준 원문은 AICPA의 [2017 Trust Services Criteria(2022년 개정 중점 사항)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022)입니다. 추론 스택에서는 우선 공통 기준 CC6(논리적·물리적 접근), CC7(시스템 운영), CC8(변경 관리), CC9(위험 완화)를 확인하십시오. [Cloud Security Alliance의 2026년 8월 연구 노트](htt
+- 먼저 조직적 통제(A.5)를 사용하십시오. 소프트웨어 공급업체뿐 아니라 모델 게시자의 공급업체 위험도 다룹니다. 그다음 기술적 통제(A.8)를 더하면 암호화, 로깅, 단말 강화를 직접 다룹니다.
+- 2022년판은 93개 통제를 조직적(A.5), 인적(A.6), 물리적(A.7), 기술적(A.8)의 네 주제로 묶습니다. A.9나 A.12를 언급하는 가이드는 2013년판 번호를 사용합니다. [개정 1:2024](https://www.iso.org/standard/88435.html)는 4.1절과 4.2절에 기후변화 고려 사항을 추가했으며, 2013년판 인증의 전환 기간은 2025년 10월 31일에 끝났습니다.
+- **감사인은 누가 어떤 자격증명으로 언제 모델을 호출했는지 확인하고자 하지만, 일반적인 셀프호스팅 엔진들은 전면 게이트웨이 없이는 이를 충족하지 못합니다.** Ollama는 기본적으로 `127.0.0.1:11434`에만 바인딩되며 사용자 계정이 없고, vLLM은 공유 정적 API 키([--api-key](https://docs.vllm.ai/en/latest/cli/serve/))를 요구할 수 있는 OpenAI 호환 HTTP API를 노출하지만, 사용자 계정이나 호출자별 자체 감사 추적은 없습니다. vLLM 문서에 따르면 이 키는 
+- 추론 엔진 앞단에 API 게이트웨이(Kong, Envoy, 또는 클라우드 제공업체의 API 관리 계층)를 배치해 호출자별 API 키 또는 OAuth2를 추가하고, 모든 요청을 호출자 신원·타임스탬프·모델 버전·토큰 수와 함께 SIEM이 수집할 수 있는 시스템에 로깅하십시오. 프롬프트와 응답 전문은 접근 로그에 남기지 말고, 별도로 관리하는 프롬프트 로그 저장소에 보관하십시오(데이터 보존 항목 참고).
+- **에이전트·RAG 작업**: 도구 호출과 검색된 문서 ID를 요청한 사람과 연결해 기록하고, 검색은 해당 사용자의 권한으로 제한
+- **로그 점검**: 담당자와 주기를 정하고 무엇을 확인했는지 남김
+- 추론 호스트에서는 전체 디스크 암호화(Linux의 LUKS, Windows의 BitLocker, macOS의 FileVault)를 기본으로 사용하십시오. 모든 인바운드 API 호출에 대해 게이트웨이에서 TLS 종료를 추가하고, VPC 내부라 하더라도 원시 추론 포트를 평문 HTTP로 노출하지 마십시오. 프롬프트 로그 저장소의 키는 설정 파일에 넣은 정적 키 대신 관리형 KMS(AWS KMS, Azure Key Vault, HashiCorp Vault)를 사용하십시오.
+- 롤백이 가능하고 추적되도록 가변 \'latest\' 지정이 아니라 모델 체크섬으로 고정한 버전을 배포하십시오. 운영 모델을 바꾸기 전에 풀 리퀘스트 리뷰처럼 간단하더라도 문서화된 승인 절차를 두고 승인자, 날짜, 사유를 기록하십시오.
+- 먼저 게시자의 신원과 이력을 확인하십시오. Meta, Mistral AI, Alibaba/Qwen처럼 식별 가능한 조직의 모델은 익명 업로드와 위험 수준이 다릅니다. 배포 전에 파일 체크섬을 공개 해시와 대조하고, 상업적 사용 제한을 검토하며, 모델을 로드하는 서빙 엔진(llama.cpp, vLLM 등)의 CVE를 추적하십시오.
+- 기존 사고 대응 계획을 바탕으로 모델 전용 트리거를 추가하십시오. 예상치 못한 가중치 파일 변경, 단일 자격증명에서의 요청 급증, 프롬프트 인젝션 패턴이 보이는 출력 로그 등입니다. 통보 대상, 보존할 증거, 엔드포인트를 격리하는 데 걸리는 시간을 정하십시오.
+- 실제 감사나 디버깅 필요에 맞는 보존 기간을 정하십시오. 일상 트래픽은 프롬프트 본문 없이 메타데이터(호출자, 타임스탬프, 토큰 수, 모델 버전)만 기록하고, 전체 내용은 더 짧고 접근이 제한된 기간에만 보관하십시오.
+- 추론 호스트 전용 VLAN 또는 서브넷을 두고, 인바운드는 API 게이트웨이에서 오는 것만 허용하며 아웃바운드는 꼭 필요한 것(모델 다운로드 등)으로 제한하십시오. [vLLM](https://docs.vllm.ai/en/latest/usage/security/) 노드 간 통신은 기본적으로 보호되지 않으므로 격리된 네트워크가 필요하며, 운영 환경에서는 `VLLM_SERVER_DEV_MODE`를 끄십시오. 프롬프트가 호스트 밖으로 나가면 안 된다면 `OLLAMA_NO_CLOUD=1`로 [Ollama의 클라우드 기능을 끄십시오](http
+- 공급업체의 SOC 2 보고서는 셀프호스팅 배포도 포함하는가?
+- **공급업체의 SOC 2 보고서는 보고서에 기술된 시스템과 서비스를 다루며, 귀사가 직접 운영하는 사본이 자동으로 포함되지는 않습니다.** 셀프호스팅 인스턴스는 귀사의 감사 범위에 속한다고 보고, 공급업체 보고서는 공급업체 평가 증거로 활용하십시오.
+- LLM 게이트웨이와 데이터 소재지도 마찬가지입니다. 셀프호스팅하면 게이트웨이 위치를 정할 수 있지만 모든 아웃바운드 연결을 확인하십시오. 예를 들어 [LiteLLM](https://docs.litellm.ai/docs/enterprise/compliance)은 SOC 2 Type II 감사를 받았고 셀프호스팅 게이트웨이의 데이터를 자사 서버에 저장하지 않는다고 설명하지만, 일부 엔터프라이즈 기능은 회사에 연결됩니다(요청 수 계측, 오프라인 확인 실패 시 라이선스 확인). 이는 공급업체의 설명이므로 사용 중인 버전에서 확인하십시오.
+- **유형과 기간**: Type I인지 Type II인지, 테스트가 포함한 날짜
+- **시스템 경계**: 시스템 기술서가 귀사가 관리하는 소프트웨어를 포함하는지, 호스팅 서비스만인지
+- **하위 서비스 조직**: 포함되었는지 제외되었는지
+- **귀사의 의무**: 보고서가 전제하는 이용자 보완 통제
+- **데이터 위치**: 모델 제공업체 호출과 텔레메트리를 포함해 프롬프트·로그·임베딩이 처리되는 곳
+- 게이트웨이, 로깅, 접근 제어를 직접 구축할 수 있다면 Ollama나 vLLM을 사용하십시오. 내장 RBAC와 감사 로그에 비용을 지불하는 편이 낫다면 엔터프라이즈 추론 플랫폼을 선택하십시오. 어느 경우든 ISMS 문서는 필요합니다.
+- 회사 전체에 걸쳐 더 넓은 SOC 2 또는 ISO 27001 프로그램을 운영 중이고 셀프호스팅 LLM 계층을 제외한 모든 것에 대해 지속적인 모니터링을 원한다면 컴플라이언스 자동화 플랫폼을 사용하십시오. LLM 배포가 범위 내 유일한 시스템이라면 생략해도 됩니다. 수작업으로 관리하는 증거 폴더가 더 저렴할 수 있습니다.
+- Type I은 특정 시점에 통제가 적절히 설계되었는지를 평가합니다. Type II는 그 통제가 일반적으로 3~12개월인 검토 기간 동안 효과적으로 운영되었는지를 평가합니다. 추론 엔드포인트의 경우, Type II는 접근 로그와 변경 관리 증거가 감사 당일만이 아니라 그 전체 기간 동안 지속적으로 존재해야 함을 의미합니다.
+- 공급업체의 SOC 2 보고서는 우리가 셀프호스팅하는 소프트웨어도 포함합니까?
+- 자동으로 포함하지는 않습니다. SOC 2 보고서는 기술된 시스템을 다루며, 흔히 공급업체의 호스팅 서비스입니다. 귀사 인프라에서 운영하는 사본은 보통 귀사의 범위에 속합니다. 시스템 기술서, 보고 기간, 이용자 보완 통제를 읽고 처리 방법을 감사인과 상의하십시오.
+- 아닙니다. SOC 2는 독립 CPA 법인이 귀사의 통제에 의견을 제시하는 증명 보고서입니다. ISO/IEC 27001은 인증기관이 정보보안관리체계를 인증하는 제도입니다. 둘 다 Ollama나 vLLM 같은 소프트웨어 자체를 인증하지 않습니다.
+- LLM 게이트웨이는 SOC 2 컴플라이언스나 데이터 소재 요건을 지원합니까?
+- 지원할 수는 있지만 그것이 곧 준수는 아닙니다. 셀프호스팅 게이트웨이는 실행 위치를 직접 정할 수 있지만, 호출되는 모델 제공업체는 각자의 운영 위치에서 데이터를 처리합니다. 공급업체에 SOC 2 보고서와 시스템 경계를 요청하고 모든 아웃바운드 연결을 확인하십시오.
+- **AICPA 2017 Trust Services Criteria(2022년 중점 사항)** ([aicpa-cima.com](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022))
+- **ISO/IEC 27001:2022/Amd 1:2024** ([iso.org](https://www.iso.org/standard/88435.html))
+- **vLLM 보안 가이드** ([docs.vllm.ai](https://docs.vllm.ai/en/latest/usage/security/))
+- **Ollama 인증** ([docs.ollama.com](https://docs.ollama.com/api/authentication))
+- **LiteLLM 컴플라이언스 페이지** ([docs.litellm.ai](https://docs.litellm.ai/docs/enterprise/compliance)) — 공급업체 설명
+- **Cloud Security Alliance: The SOC 2 AI Gap** ([labs.cloudsecurityalliance.org](https://labs.cloudsecurityalliance.org/research/csa-research-note-soc2-ai-controls-gap-20260830-csa-styled/))
+- 셀프호스팅 LLM의 SOC 2·ISO 27001 감사 준비: 공급업체 보고서의 범위, 접근 로그, 암호화, 모델 공급업체 위험 평가.
