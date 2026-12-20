@@ -10,6 +10,7 @@
 // `footer` slot, so no text or link is lost. The old hub's level picker and "Guide Star" widget were
 // client-side personalization and are not part of the template.
 
+import hubDates from '@/data/hub-dates.json'
 import { AppLink as Link } from '@/components/AppLink'
 import { HubTemplate } from '@/components/hub-template/HubTemplate'
 import { HUB_EXPLORE_LABELS, HUB_SORT_LOCALE } from '@/components/hub-template/labels'
@@ -18,7 +19,6 @@ import type { HubTone } from '@/components/hub-template/palette'
 import type { HubFaqItem, HubItem, HubLatestCard, HubLink, HubStartCard, HubTile } from '@/components/hub-template/types'
 import { isNewArticle, isUpdatedArticle } from '@/lib/article-freshness'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
-import { latestDateModified } from '@/lib/hub-reviewed-date'
 import type { Lang } from '@/lib/i18n/constants'
 import { HUB_TEMPLATE_COPY as LOCAL_LLMS_HUB_COPY } from '@/lib/local-llms/hub-template-copy'
 import {
@@ -209,7 +209,7 @@ export function PeHubTemplate({ lang, titlesMap, datesMap }: PeHubTemplateProps)
   const faqItems: HubFaqItem[] = (HUB_FAQ_DATA[lang] ?? HUB_FAQ_DATA.en).map((faq) => ({ q: faq.q, a: faq.a }))
 
   const title = HUB_HERO_TITLE[lang] ?? HUB_HERO_TITLE.en
-  const reviewedDate = latestDateModified(Object.values(datesMap))
+  const reviewedDate = hubDates['prompt-engineering']
   const reviewed = reviewedDate ? { dateTime: reviewedDate, text: `${shared.reviewed} ${formatDisplayDate(reviewedDate, lang)}` } : undefined
   const jumpTones = [0, 1, 2, 3, 4, 5].map(cycleTone)
 

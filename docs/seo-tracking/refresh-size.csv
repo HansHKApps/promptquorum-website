@@ -1411,7 +1411,10 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-17,hist-2026-12-17,/prompt-engineering/open-source-vs-proprietary-llms,6029,6029,2,2,0.0,0.0,,5ed6f601c,0cebf7038
 2026-12-18,hist-2026-12-18,/power-local-llm/outlier-review,1447,1755,334,26,23.1,1.8,,a53a951bf,e7254e6fc
 2026-12-19,hist-2026-12-19,/local-llms/local-ai-engines-compared,1610,2905,1408,113,87.5,7.0,,2b01eab50,65f94253b
+2026-12-20,hist-2026-12-20,/balcony-solar/is-balcony-solar-legal-country-guide,1565,1574,18,9,1.2,0.6,,e9362ed99,10f180d01
+2026-12-20,hist-2026-12-20,/balcony-solar/where-balcony-solar-doesnt-exist-yet-2027,1605,1599,6,12,0.4,0.7,,e9362ed99,da0a63102
 2026-12-20,hist-2026-12-20,/local-llms/best-ai-coding-assistant-local-llm,6918,6972,174,120,2.5,1.7,,ec651c6fc,1e76eb5dc
+2026-12-20,hist-2026-12-20,/local-llms/llm-quantization-explained,10030,10037,17,10,0.2,0.1,,e9362ed99,da0a63102
 2026-12-20,hist-2026-12-20,/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared,4449,4474,26,1,0.6,0.0,,dda472035,62a98ea7c
 2026-12-20,hist-2026-12-20,/power-local-llm/best-local-llm-apps-android-2026,8958,8958,203,203,2.3,2.3,,62a98ea7c,1e76eb5dc
 2026-12-20,hist-2026-12-20,/power-local-llm/cline-review,3054,3114,85,25,2.8,0.8,,ec651c6fc,1e76eb5dc
@@ -1419,9 +1422,13 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-20,hist-2026-12-20,/power-local-llm/continue-dev-review,3264,3305,85,44,2.6,1.3,,ec651c6fc,1e76eb5dc
 2026-12-20,hist-2026-12-20,/power-local-llm/continue-dev-vs-cline-vs-aider-local,5621,5662,117,76,2.1,1.4,,ec651c6fc,1e76eb5dc
 2026-12-20,hist-2026-12-20,/power-local-llm/cursor-vs-windsurf-vs-copilot-cline-2026,5232,5273,270,229,5.2,4.4,,ec651c6fc,b51435225
-2026-12-20,hist-2026-12-20,/power-local-llm/kilo-code-review,4586,4627,86,45,1.9,1.0,,ec651c6fc,d7b5786dd
+2026-12-20,hist-2026-12-20,/power-local-llm/kilo-code-review,4586,4625,88,49,1.9,1.1,,ec651c6fc,10f180d01
 2026-12-20,hist-2026-12-20,/power-local-llm/local-ai-on-iphone-guide,13249,13160,70,159,0.5,1.2,,dc6229bef,1e76eb5dc
 2026-12-20,hist-2026-12-20,/power-local-llm/local-pdf-parsers-compared,2501,2489,42,54,1.7,2.2,,62a98ea7c,1e76eb5dc
 2026-12-20,hist-2026-12-20,/power-local-llm/phantasm-review,2923,2923,1,1,0.0,0.0,,dc6229bef,d7b5786dd
 2026-12-20,hist-2026-12-20,/power-local-llm/vanta-client-review,1657,1657,1,1,0.1,0.1,,dc6229bef,d7b5786dd
+2026-12-20,hist-2026-12-20,/power-local-llm/wechat-bot-local-llm-personal-assistant-2026,5339,5339,2,2,0.0,0.0,,e9362ed99,10f180d01
 2026-12-20,hist-2026-12-20,/prompt-bites/mistral-small-24b-vs-qwen-14b-vs-llama-8b,2677,2723,49,3,1.8,0.1,,d9879d85d,9a68720c0
+2026-12-20,hist-2026-12-20,/smart-home/best-energy-monitoring-smart-plugs-2027,4504,4502,7,9,0.2,0.2,,e9362ed99,10f180d01
+2026-11-28,hist-2026-11-28,/local-llms,4306,4315,79,70,1.8,1.6,,afcc9aaad,849eabab6
+2026-11-27,hist-2026-11-27,/balcony-solar,376,375,8,9,2.1,2.4,,8209a349c,3dac1e679

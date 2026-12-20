@@ -7,6 +7,7 @@
 // Nothing here fetches data. Every article link comes from the HUB_THEMES slug lists passed in by
 // page-helpers.tsx, so scripts/validate-hub-coverage.mjs keeps working unchanged.
 
+import hubDates from '@/data/hub-dates.json'
 import type { ReactNode } from 'react'
 import { AppLink as Link } from '@/components/AppLink'
 import { HubTemplate } from '@/components/hub-template/HubTemplate'
@@ -774,8 +775,8 @@ export function PowerLocalLlmHubTemplate(source: PowerLocalLlmHubTemplateSource)
 
   const jumpTones = [0, 1, 2, 3, 4, 5].map(cycleTone)
   const reviewed = {
-    dateTime: source.lastUpdated,
-    text: `${source.lastUpdatedLabel} ${formatDisplayDate(source.lastUpdated, lang)}`,
+    dateTime: hubDates['power-local-llm'],
+    text: `${source.lastUpdatedLabel} ${formatDisplayDate(hubDates['power-local-llm'], lang)}`,
   }
 
   const takeaways = source.hero.keyTakeaways

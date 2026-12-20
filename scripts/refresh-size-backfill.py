@@ -17,8 +17,9 @@ since = sys.argv[1] if len(sys.argv) > 1 else '2026-11-07'
 rows = [x for x in csv.DictReader(open(OUT)) if not x['batch'].startswith('hist-')]
 done = set()
 for x in rows:
-    done |= set(git('log', '--format=%H', f"{x['base_commit']}..{x['end_commit']}", '--',
-                    f"src/lib/{x['page'].split('/')[-2]}/articles").split())
+    if x['page'].count('/') > 1:
+        done |= set(git('log', '--format=%H', f"{x['base_commit']}..{x['end_commit']}", '--',
+                        f"src/lib/{x['page'].split('/')[-2]}/articles").split())
 
 days = collections.defaultdict(list)
 log = git('log', '--no-merges', '--reverse', '--date-order', f'--since={since}T00:00:00',
@@ -45,6 +46,27 @@ for (day, path), shas in sorted(days.items()):
     rows.append(dict(zip(COLS, [day, f'hist-{day}', f'/{cluster}/{slug}', len(a), len(b), added, removed,
         f'{100 * added / len(a):.1f}', f'{100 * removed / len(a):.1f}', '',
         git('rev-parse', '--short', base).strip(), git('rev-parse', '--short', end).strip()])))
+
+for hub in r['hub_text'].CLUSTERS:
+    hubdays = collections.defaultdict(list)
+    for line in git('log', '--no-merges', '--reverse', '--date-order', f'--since={since}T00:00:00',
+                    '--format=%H %cs', '--', *r['hub_text'].files(hub)).splitlines():
+        sha, day = line.split()
+        hubdays[day].append(sha)
+    for day, shas in sorted(hubdays.items()):
+        base, end = shas[0] + '^', shas[-1]
+        a, b = r['hub_text'].words(hub, base), r['hub_text'].words(hub, end)
+        if not a or not b:
+            continue
+        added = removed = 0
+        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+            if tag != 'equal':
+                removed += i2 - i1
+                added += j2 - j1
+        if added or removed:
+            rows.append(dict(zip(COLS, [day, f'hist-{day}', f'/{hub}', len(a), len(b), added, removed,
+                f'{100 * added / len(a):.1f}', f'{100 * removed / len(a):.1f}', '',
+                git('rev-parse', '--short', base).strip(), git('rev-parse', '--short', end).strip()])))
 
 with open(OUT, 'w', newline='') as f:
     w = csv.DictWriter(f, COLS, lineterminator='\n')
