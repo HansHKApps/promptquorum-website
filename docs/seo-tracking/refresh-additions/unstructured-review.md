@@ -1,0 +1,373 @@
+
+## 2026-12-20 (vs origin/main)
+- Unstructured.io Review: Python Library and Alternatives
+- Unstructured is an Apache 2.0 Python library from Unstructured Technologies, Inc. that splits PDFs, Word and PowerPoint files, HTML, emails and images into typed elements with metadata, as JSON-ready data for RAG and LLM pipelines. It is a library and a Docker image, not a desktop app. This review c
+- Unstructured.io review: Apache 2.0 Python library for PDF, Word, HTML and email in RAG. Install, Python example, telemetry, paid API and alternatives.
+- unstructured io alternatives
+- **Unstructured (${st.en('unstructured')} GitHub stars) is a free Apache 2.0 Python library that splits PDF, Office, HTML, email and image files into typed, JSON-ready elements for RAG.** It runs on your own machine with programs such as Poppler and Tesseract; a separate hosted service is paid.
+- The README describes the open-source library as something you install with pip or run in a Docker container yourself. Two things leave that picture: the library sends lightweight usage analytics by default, and the hosted Transform API, which includes an MCP server, is a cloud service. PromptQuorum 
+- Japanese, Korean and Chinese documents
+- Maintenance: release 0.27.39 came out on 2 December 2026 and the repository was last updated on 20 December 2026, so no stale-project warning applies.
+- Cost: the library is free under Apache 2.0; the optional hosted service starts with a one-time USD 150 credit and then charges per page.
+- Setup: a terminal and Python 3.11 to 3.14, plus system programs for PDF, image and Office files.
+- Security: published advisories are fixed in releases up to 0.24.1, so do not run anything older.
+- This review is based on the GitHub repository, PyPI, the official documentation and the pricing and privacy pages, checked on 20 December 2026. PromptQuorum has not tested Unstructured, so speed, accuracy and memory use are not assessed here.
+- A minimal Python example: install `pip install "unstructured[pdf]"` plus the system programs, then partition, chunk and export one PDF.
+- Version reviewed: 0.27.39, released 2 December 2026; last upstream update 20 December 2026. You need a terminal and Python 3.11 to 3.14 (PyPI states `>=3.11,<3.15`), so this is a developer setup rather than an app install. The README says its Docker images support x86_64 and Apple silicon, and it li
+- from unstructured.partition.auto import partition\nfrom unstructured.chunking.title import chunk_by_title\nfrom unstructured.staging.base import elements_to_json, elements_to_md\n\nelements = partition(filename="report.pdf")\nchunks = chunk_by_title(elements, max_characters=500)\n\nelements_to_json(
+- **Some models are downloaded at run time.** The [source code](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) fetches an English spaCy model from GitHub if it is missing (set `UNSTRUCTURED_SPACY_AUTO_INSTALL=false` to stop this), and the `hi_res` strategy load
+- **Use 0.24.1 or newer.** The project\'s [security advisories](https://github.com/Unstructured-IO/unstructured/security/advisories) include two critical flaws: a server-side request forgery in URL partitioning (CVE-2026-71428, fixed in 0.24.0) and a path traversal through a crafted MSG attachment tha
+- **Sanitise HTML before showing it.** A further fix that cleans `text_as_html` was merged on 18 December 2026 and was not part of release 0.27.39 when checked. Treat output from untrusted files as untrusted.
+- **Choosing a strategy:** `fast` reads the text layer and suits digital PDFs, `ocr_only` runs Tesseract on scans, `hi_res` adds a layout model for complex pages and tables, and `auto` picks one for you.
+- **Markdown output:** besides JSON, the library can turn elements into Markdown with `elements_to_md`.
+- **Chunking:** the `basic` and `by_title` strategies build chunks from elements, with a default limit of 500 characters.
+- Japanese, Korean and Chinese documents
+- **Set the language and install the matching Tesseract pack.** Pass Tesseract codes such as `languages=["jpn"]`, `["kor"]` or `["chi_sim"]`; the README names `tesseract-lang` for extra OCR languages.
+- **Check element types on Japanese and Chinese text.** The [title test in the source code](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/partition/text_type.py) counts words by splitting at spaces, so a sentence without spaces counts as one word. A [Japanese write-up by Issoh
+- The optional hosted service is priced on the [pricing page](https://unstructured.io/pricing) (checked 20 December 2026). The Personal plan gives a one-time USD 150 credit without a card, and adding balance starts at USD 50; the Team plan is USD 0.01 per page without free credit; Business is custom. 
+- **Operating system support.** No support list was found. The package file installs the layout-model dependency on Windows only with Python 3.12.
+- What are alternatives to Unstructured.io?
+- For local use, compare Docling, Marker, MinerU, OpenDataLoader PDF and Xberg; each has its own review here, and the table above lists how the first four differ.
+- What does pip install "unstructured[local-inference]" do?
+- In the current package file it is an alias for `unstructured[all-docs]`, which pulls in every document format extra, including audio transcription with Whisper.
+- Can Unstructured output Markdown?
+- Yes. The library has an `elements_to_md` function alongside JSON export.
+- The library is free under Apache 2.0. The hosted service is paid once the one-time starting credit of the Personal plan is used up.
+- [Unstructured on GitHub](https://github.com/Unstructured-IO/unstructured) — README, license, release 0.27.39 and repository activity, checked 20 December 2026.
+- [unstructured on PyPI](https://pypi.org/project/unstructured/) — package version 0.27.39 and the Python requirement, checked 20 December 2026.
+- [Open-source overview](https://docs.unstructured.io/open-source/introduction/overview) — limits, comparison with the paid API and the Transform MCP server, checked 20 December 2026.
+- [Partitioning documentation](https://docs.unstructured.io/open-source/core-functionality/partitioning) — supported file types, strategies and options, checked 20 December 2026.
+- [Document elements and metadata](https://docs.unstructured.io/open-source/concepts/document-elements) — element types, coordinates and `text_as_html`, checked 20 December 2026.
+- [Integrations](https://docs.unstructured.io/open-source/integrations) — LangChain, LlamaIndex and other staging integrations, checked 20 December 2026.
+- [Pricing](https://unstructured.io/pricing) — Personal, Team and Business plans, checked 20 December 2026.
+- [Privacy policy](https://unstructured.io/privacy-policy) and [website terms](https://unstructured.io/terms-and-conditions) — company name and address, checked 20 December 2026.
+- [Security advisories](https://github.com/Unstructured-IO/unstructured/security/advisories) — the flaws and fixed versions named above, checked 20 December 2026.
+- [Releases](https://github.com/Unstructured-IO/unstructured/releases), [pyproject.toml](https://github.com/Unstructured-IO/unstructured/blob/main/pyproject.toml), [tokenize.py](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) and [text_type.py](https://github.co
+- [Issoh: Unstructured on Japanese documents](https://www.issoh.co.jp/md/tech/20607) — third-party report in Japanese, read 20 December 2026.
+- Unstructured ist eine Python-Bibliothek unter Apache 2.0 von Unstructured Technologies, Inc., die PDFs, Word- und PowerPoint-Dateien, HTML, E-Mails und Bilder in typisierte Elemente mit Metadaten zerlegt, als JSON-taugliche Daten für RAG- und LLM-Pipelines. Sie ist eine Bibliothek und ein Docker-Ima
+- **Unstructured (${st.de('unstructured')} GitHub-Sterne) ist eine kostenlose Python-Bibliothek unter Apache 2.0, die PDF-, Office-, HTML-, E-Mail- und Bilddateien in typisierte, JSON-fähige Elemente für RAG zerlegt.** Sie läuft mit Programmen wie Poppler und Tesseract auf Ihrem Rechner; ein separater
+- Das README beschreibt die Open-Source-Bibliothek als etwas, das Sie per pip installieren oder selbst in einem Docker-Container ausführen. Zwei Dinge fallen aus diesem Bild: Die Bibliothek sendet standardmäßig schlanke Nutzungsstatistiken, und die gehostete Transform-API, zu der ein MCP-Server gehört
+- Japanische, koreanische und chinesische Dokumente
+- Wartung: Version 0.27.39 erschien am 2. Dezember 2026, das Repository wurde zuletzt am 20. Dezember 2026 aktualisiert; eine Warnung wegen Stillstands ist nicht nötig.
+- Kosten: Die Bibliothek ist unter Apache 2.0 kostenlos; der optionale gehostete Dienst beginnt mit einem einmaligen Guthaben von 150 USD und wird dann pro Seite abgerechnet.
+- Einrichtung: Terminal und Python 3.11 bis 3.14, dazu Systemprogramme für PDF-, Bild- und Office-Dateien.
+- Sicherheit: Die veröffentlichten Sicherheitshinweise sind mit Versionen bis 0.24.1 behoben; setzen Sie nichts Älteres ein.
+- Diese Rezension stützt sich auf das GitHub-Repository, PyPI, die offizielle Dokumentation sowie die Preis- und Datenschutzseiten, Stand 20. Dezember 2026. PromptQuorum hat Unstructured nicht getestet; Geschwindigkeit, Genauigkeit und Speicherbedarf werden hier daher nicht bewertet.
+- Ein kurzes Python-Beispiel: Installieren Sie `pip install "unstructured[pdf]"` samt Systemprogrammen, dann zerlegen, chunken und exportieren Sie ein PDF.
+- Geprüfte Version: 0.27.39, veröffentlicht am 2. Dezember 2026; letzte Aktualisierung im Projekt am 20. Dezember 2026. Erforderlich sind ein Terminal und Python 3.11 bis 3.14 (PyPI nennt `>=3.11,<3.15`); es ist also eine Entwicklerumgebung, keine App-Installation. Laut README unterstützen die Docker-
+- from unstructured.partition.auto import partition\nfrom unstructured.chunking.title import chunk_by_title\nfrom unstructured.staging.base import elements_to_json, elements_to_md\n\nelements = partition(filename="report.pdf")\nchunks = chunk_by_title(elements, max_characters=500)\n\nelements_to_json(
+- **Manche Modelle werden zur Laufzeit geladen.** Der [Quellcode](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) holt ein englisches spaCy-Modell von GitHub, falls es fehlt (`UNSTRUCTURED_SPACY_AUTO_INSTALL=false` verhindert das), und die Strategie `hi_res` läd
+- **Verwenden Sie 0.24.1 oder neuer.** Die [Sicherheitshinweise](https://github.com/Unstructured-IO/unstructured/security/advisories) des Projekts nennen zwei kritische Lücken: Server-Side Request Forgery beim Verarbeiten von URLs (CVE-2026-71428, behoben in 0.24.0) und eine Pfadmanipulation über eine
+- **Bereinigen Sie HTML vor der Anzeige.** Eine weitere Korrektur, die `text_as_html` säubert, wurde am 18. Dezember 2026 übernommen und war bei der Prüfung nicht in Version 0.27.39 enthalten. Behandeln Sie Ausgaben aus fremden Dateien als nicht vertrauenswürdig.
+- **Wahl der Strategie:** `fast` liest die Textebene und passt zu digitalen PDFs, `ocr_only` führt Tesseract auf Scans aus, `hi_res` ergänzt ein Layoutmodell für komplexe Seiten und Tabellen, `auto` wählt selbst.
+- **Markdown-Ausgabe:** Neben JSON kann die Bibliothek Elemente mit `elements_to_md` in Markdown umwandeln.
+- **Chunking:** Die Strategien `basic` und `by_title` bilden Chunks aus Elementen, standardmäßig mit höchstens 500 Zeichen.
+- Japanische, koreanische und chinesische Dokumente
+- **Stellen Sie die Sprache ein und installieren Sie das passende Tesseract-Paket.** Übergeben Sie Tesseract-Codes wie `languages=["jpn"]`, `["kor"]` oder `["chi_sim"]`, für deutsche Scans entsprechend `["deu"]`; das README nennt `tesseract-lang` für zusätzliche OCR-Sprachen.
+- **Prüfen Sie bei japanischen und chinesischen Texten die Elementtypen.** Der [Titeltest im Quellcode](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/partition/text_type.py) zählt Wörter anhand von Leerzeichen, ein Satz ohne Leerzeichen gilt also als ein Wort. Ein [japanischer
+- Der optionale gehostete Dienst wird auf der [Preisseite](https://unstructured.io/pricing) bepreist (geprüft am 20. Dezember 2026). Der Tarif Personal gibt ein einmaliges Guthaben von 150 USD ohne Kreditkarte, Aufladungen beginnen bei 50 USD; Team kostet 0,01 USD pro Seite ohne Gratisguthaben; Busine
+- **Betriebssystem-Unterstützung.** Eine Support-Liste wurde nicht gefunden. Die Paketdatei installiert die Abhängigkeit für Layoutmodelle unter Windows nur mit Python 3.12.
+- Welche Alternativen zu Unstructured.io gibt es?
+- Für den lokalen Einsatz bieten sich Docling, Marker, MinerU, OpenDataLoader PDF und Xberg zum Vergleich an; zu jedem gibt es hier eine eigene Rezension, und die Tabelle oben zeigt die Unterschiede der ersten vier.
+- Was bewirkt pip install "unstructured[local-inference]"?
+- In der aktuellen Paketdatei ist es ein Alias für `unstructured[all-docs]` und installiert alle Format-Extras, auch die Audio-Transkription mit Whisper.
+- Kann Unstructured Markdown ausgeben?
+- Ja. Neben dem JSON-Export gibt es die Funktion `elements_to_md`.
+- Ist Unstructured kostenlos?
+- Die Bibliothek ist unter Apache 2.0 kostenlos. Der gehostete Dienst kostet Geld, sobald das einmalige Startguthaben des Tarifs Personal aufgebraucht ist.
+- [Unstructured auf GitHub](https://github.com/Unstructured-IO/unstructured) — README, Lizenz, Release 0.27.39 und Repository-Aktivität, geprüft am 20. Dezember 2026.
+- [unstructured auf PyPI](https://pypi.org/project/unstructured/) — Paketversion 0.27.39 und Python-Anforderung, geprüft am 20. Dezember 2026.
+- [Übersicht zur Open-Source-Bibliothek](https://docs.unstructured.io/open-source/introduction/overview) — Grenzen, Vergleich mit der kostenpflichtigen API und der Transform-MCP-Server, geprüft am 20. Dezember 2026.
+- [Partitioning-Dokumentation](https://docs.unstructured.io/open-source/core-functionality/partitioning) — unterstützte Dateitypen, Strategien und Optionen, geprüft am 20. Dezember 2026.
+- [Dokumentelemente und Metadaten](https://docs.unstructured.io/open-source/concepts/document-elements) — Elementtypen, Koordinaten und `text_as_html`, geprüft am 20. Dezember 2026.
+- [Integrationen](https://docs.unstructured.io/open-source/integrations) — LangChain, LlamaIndex und weitere Staging-Integrationen, geprüft am 20. Dezember 2026.
+- [Preise](https://unstructured.io/pricing) — Tarife Personal, Team und Business, geprüft am 20. Dezember 2026.
+- [Datenschutzerklärung](https://unstructured.io/privacy-policy) und [Website-Nutzungsbedingungen](https://unstructured.io/terms-and-conditions) — Firmenname und Adresse, geprüft am 20. Dezember 2026.
+- [Sicherheitshinweise](https://github.com/Unstructured-IO/unstructured/security/advisories) — die oben genannten Lücken und Fix-Versionen, geprüft am 20. Dezember 2026.
+- [Releases](https://github.com/Unstructured-IO/unstructured/releases), [pyproject.toml](https://github.com/Unstructured-IO/unstructured/blob/main/pyproject.toml), [tokenize.py](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) und [text_type.py](https://github.co
+- [Issoh: Unstructured mit japanischen Dokumenten](https://www.issoh.co.jp/md/tech/20607) — Bericht eines Dritten auf Japanisch, gelesen am 20. Dezember 2026.
+- Avis Unstructured.io : bibliothèque Python pour le RAG
+- Unstructured est une bibliothèque Python sous licence Apache 2.0, éditée par Unstructured Technologies, Inc., qui découpe les PDF, fichiers Word et PowerPoint, pages HTML, e-mails et images en éléments typés avec métadonnées, sous forme de données prêtes pour JSON dans les pipelines RAG et LLM. C’es
+- **Unstructured (${st.fr('unstructured')} étoiles GitHub) est une bibliothèque Python gratuite sous Apache 2.0 qui découpe PDF, Office, HTML, e-mails et images en éléments typés, prêts pour JSON, pour le RAG.** Elle tourne sur votre machine avec des programmes comme Poppler et Tesseract ; un service 
+- Le README décrit la bibliothèque open source comme un logiciel que vous installez avec pip ou exécutez vous-même dans un conteneur Docker. Deux éléments sortent de ce cadre\u00a0: la bibliothèque envoie par défaut des statistiques d’usage légères, et l’API Transform hébergée, qui inclut un serveur M
+- Documents japonais, coréens et chinois
+- Maintenance : la version 0.27.39 est sortie le 2 décembre 2026 et le dépôt a été mis à jour pour la dernière fois le 20 décembre 2026, aucun avertissement d’abandon ne s’applique donc.
+- Coût : la bibliothèque est gratuite sous Apache 2.0 ; le service hébergé optionnel démarre avec un crédit unique de 150 USD puis facture à la page.
+- Installation : un terminal et Python 3.11 à 3.14, plus des programmes système pour les PDF, images et fichiers Office.
+- Sécurité : les avis publiés sont corrigés dans les versions jusqu’à 0.24.1, n’utilisez rien de plus ancien.
+- Cet avis s’appuie sur le dépôt GitHub, PyPI, la documentation officielle et les pages de tarifs et de confidentialité, consultés le 20 décembre 2026. PromptQuorum n’a pas testé Unstructured\u00a0: la vitesse, la précision et l’usage mémoire ne sont donc pas évalués ici.
+- Un exemple Python minimal : installez `pip install "unstructured[pdf]"` et les programmes système, puis découpez, chunkez et exportez un PDF.
+- Version examinée : 0.27.39, publiée le 2 décembre 2026 ; dernière mise à jour du projet le 20 décembre 2026. Il faut un terminal et Python 3.11 à 3.14 (PyPI indique `>=3.11,<3.15`) : c’est donc un environnement de développement, pas l’installation d’une application. Selon le README, ses images Docke
+- from unstructured.partition.auto import partition\nfrom unstructured.chunking.title import chunk_by_title\nfrom unstructured.staging.base import elements_to_json, elements_to_md\n\nelements = partition(filename="report.pdf")\nchunks = chunk_by_title(elements, max_characters=500)\n\nelements_to_json(
+- **Certains modèles sont téléchargés à l’exécution.** Le [code source](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) récupère sur GitHub un modèle spaCy anglais s’il manque (`UNSTRUCTURED_SPACY_AUTO_INSTALL=false` l’empêche), et la stratégie `hi_res` charge d
+- **Utilisez la version 0.24.1 ou plus récente.** Les [avis de sécurité](https://github.com/Unstructured-IO/unstructured/security/advisories) du projet comptent deux failles critiques : une falsification de requête côté serveur lors du traitement d’URL (CVE-2026-71428, corrigée en 0.24.0) et une trave
+- **Assainissez le HTML avant de l’afficher.** Une autre correction qui nettoie `text_as_html` a été intégrée le 18 décembre 2026 et ne figurait pas dans la version 0.27.39 lors de la vérification. Traitez la sortie de fichiers non fiables comme non fiable.
+- **Choisir une stratégie :** `fast` lit la couche texte et convient aux PDF numériques, `ocr_only` lance Tesseract sur les scans, `hi_res` ajoute un modèle de mise en page pour les pages complexes et les tableaux, `auto` choisit pour vous.
+- **Sortie Markdown :** en plus du JSON, la bibliothèque convertit les éléments en Markdown avec `elements_to_md`.
+- **Chunking :** les stratégies `basic` et `by_title` construisent les chunks à partir des éléments, avec une limite par défaut de 500 caractères.
+- Documents japonais, coréens et chinois
+- **Indiquez la langue et installez le paquet Tesseract correspondant.** Passez des codes Tesseract comme `languages=["jpn"]`, `["kor"]` ou `["chi_sim"]`, et `["fra"]` pour des scans en français ; le README cite `tesseract-lang` pour les langues OCR supplémentaires.
+- **Vérifiez les types d’éléments sur les textes japonais et chinois.** Le [test de titre du code source](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/partition/text_type.py) compte les mots en coupant aux espaces : une phrase sans espaces compte pour un seul mot. Un [article
+- Le service hébergé optionnel est tarifé sur la [page des tarifs](https://unstructured.io/pricing) (consultée le 20 décembre 2026). L’offre Personal donne un crédit unique de 150 USD sans carte, et les recharges commencent à 50 USD ; l’offre Team coûte 0,01 USD par page sans crédit gratuit ; Business
+- **Prise en charge des systèmes d’exploitation.** Aucune liste n’a été trouvée. Le fichier du paquet n’installe la dépendance des modèles de mise en page sous Windows qu’avec Python 3.12.
+- Quelles sont les alternatives à Unstructured.io ?
+- En local, comparez Docling, Marker, MinerU, OpenDataLoader PDF et Xberg ; chacun a son avis ici, et le tableau ci-dessus montre en quoi diffèrent les quatre premiers.
+- À quoi sert pip install "unstructured[local-inference]" ?
+- Dans le fichier de paquet actuel, c’est un alias de `unstructured[all-docs]`, qui installe tous les extras de formats, y compris la transcription audio avec Whisper.
+- Unstructured peut-il produire du Markdown ?
+- Oui. La bibliothèque propose la fonction `elements_to_md` en plus de l’export JSON.
+- Unstructured est-il gratuit ?
+- La bibliothèque est gratuite sous Apache 2.0. Le service hébergé est payant une fois le crédit de départ unique de l’offre Personal épuisé.
+- [Unstructured sur GitHub](https://github.com/Unstructured-IO/unstructured) — README, licence, version 0.27.39 et activité du dépôt (consultés le 20 décembre 2026).
+- [unstructured sur PyPI](https://pypi.org/project/unstructured/) — version du paquet 0.27.39 et version de Python requise (consultés le 20 décembre 2026).
+- [Présentation de la bibliothèque open source](https://docs.unstructured.io/open-source/introduction/overview) — limites, comparaison avec l’API payante et serveur MCP Transform (consultés le 20 décembre 2026).
+- [Documentation du partitionnement](https://docs.unstructured.io/open-source/core-functionality/partitioning) — types de fichiers pris en charge, stratégies et options (consultés le 20 décembre 2026).
+- [Éléments de document et métadonnées](https://docs.unstructured.io/open-source/concepts/document-elements) — types d’éléments, coordonnées et `text_as_html` (consultés le 20 décembre 2026).
+- [Intégrations](https://docs.unstructured.io/open-source/integrations) — LangChain, LlamaIndex et autres intégrations de staging (consultés le 20 décembre 2026).
+- [Tarifs](https://unstructured.io/pricing) — offres Personal, Team et Business (consultés le 20 décembre 2026).
+- [Politique de confidentialité](https://unstructured.io/privacy-policy) et [conditions d’utilisation du site](https://unstructured.io/terms-and-conditions) — nom et adresse de la société (consultés le 20 décembre 2026).
+- [Avis de sécurité](https://github.com/Unstructured-IO/unstructured/security/advisories) — les failles et versions corrigées citées ci-dessus (consultés le 20 décembre 2026).
+- [Releases](https://github.com/Unstructured-IO/unstructured/releases), [pyproject.toml](https://github.com/Unstructured-IO/unstructured/blob/main/pyproject.toml), [tokenize.py](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) et [text_type.py](https://github.com
+- [Issoh : Unstructured et les documents japonais](https://www.issoh.co.jp/md/tech/20607) — rapport d’un tiers en japonais (lu le 20 décembre 2026).
+- Unstructuredレビュー：RAG向けPython ETL
+- UnstructuredはUnstructured Technologies, Inc.が提供するApache 2.0のPythonライブラリで、PDF、WordやPowerPointのファイル、HTML、メール、画像を、メタデータ付きの型付き要素（RAGやLLMパイプライン向けのJSON化しやすいデータ）に分割します。ライブラリとDockerイメージであり、デスクトップアプリではありません。本レビューは無料のオープンソース版（バージョン0.27.39）を対象に、GitHubリポジトリ、PyPI、公式ドキュメント、料金ページとプライバシーポリシーを2026年12月20日に確認してまとめたもので
+- **Unstructured（GitHubスター${st.ja('unstructured')}）は、PDF・Office・HTML・メール・画像をRAG向けの型付き要素に分割する、Apache 2.0の無料Pythonライブラリです。** PopplerやTesseractなどを用意すれば自分のマシンで動きます。別のホスト型サービスは有料です。
+- READMEは、オープンソース版をpipでインストールするか、Dockerコンテナで自分で実行するものとして説明しています。この前提から外れる点が2つあります。ライブラリは既定で軽量な利用統計を送信すること、そしてMCPサーバーを含むホスト型Transform APIはクラウドサービスであることです。PromptQuorumはネットワーク通信もコードも検査していません。また、初回に必要となる言語モデルやレイアウトモデルをダウンロードする場合があります。
+- メンテナンス：バージョン0.27.39は2026年12月2日に公開され、リポジトリは2026年12月20日に更新されているため、放置プロジェクトの警告は該当しません。
+- 費用：ライブラリはApache 2.0で無料。任意のホスト型サービスは1回限りの150米ドル分のクレジットで始まり、以後はページ単位の課金です。
+- セットアップ：ターミナルとPython 3.11〜3.14に加え、PDF・画像・Officeファイル用のシステムプログラム。
+- セキュリティ：公開されている脆弱性は0.24.1までの版で修正されています。それより古い版は使わないでください。
+- 本レビューは、GitHubリポジトリ、PyPI、公式ドキュメント、料金ページとプライバシーポリシーを2026年12月20日に確認した内容に基づいています。PromptQuorumはUnstructuredをテストしていないため、速度・精度・メモリ使用量は評価していません。
+- 最小限のPythonの例です。`pip install "unstructured[pdf]"`とシステムプログラムを導入し、1つのPDFを分割、チャンク化して書き出します。
+- 確認したバージョン：0.27.39（2026年12月2日公開）、最終の上流更新は2026年12月20日。ターミナルとPython 3.11〜3.14（PyPIの表記は`>=3.11,<3.15`）が必要なため、アプリのインストールではなく開発環境の構築です。READMEによると、Dockerイメージはx86_64とApple siliconに対応し、Windows向けのインストールガイドへのリンクもあります。
+- from unstructured.partition.auto import partition\nfrom unstructured.chunking.title import chunk_by_title\nfrom unstructured.staging.base import elements_to_json, elements_to_md\n\nelements = partition(filename="report.pdf")\nchunks = chunk_by_title(elements, max_characters=500)\n\nelements_to_json(
+- **一部のモデルは実行時にダウンロードされます。** [ソースコード](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py)は英語のspaCyモデルがない場合にGitHubから取得し（`UNSTRUCTURED_SPACY_AUTO_INSTALL=false`で停止できます）、`hi_res`戦略はHugging Faceからレイアウトモデルを読み込みます。Google VisionなどのクラウドOCRは設定した場合にのみ使われます。`partition_via_api`
+- **0.24.1以降を使ってください。** プロジェクトの[セキュリティ勧告](https://github.com/Unstructured-IO/unstructured/security/advisories)には重大な脆弱性が2件あります。URLの分割処理におけるサーバーサイドリクエストフォージェリ（CVE-2026-71428、0.24.0で修正）と、細工されたMSG添付ファイルによりファイルを書き込めるパストラバーサル（CVE-2025-64712、0.18.18で修正）です。HTML出力の中程度のクロスサイトスクリプティング（CVE-2026-104250）は0.24.1で、XM
+- **HTMLは表示する前に無害化してください。** `text_as_html`を浄化する追加の修正は2026年12月18日にマージされ、確認時点ではリリース0.27.39に含まれていませんでした。信頼できないファイルからの出力は信頼しないでください。
+- **戦略の選び方：** `fast`はテキスト層を読むためデジタルPDF向き、`ocr_only`はスキャンにTesseractを実行、`hi_res`は複雑なページや表向けにレイアウトモデルを追加し、`auto`は自動で選びます。
+- **Markdown出力：** JSONに加え、`elements_to_md`で要素をMarkdownに変換できます。
+- **チャンク分割：** `basic`と`by_title`の戦略が要素からチャンクを作り、既定の上限は500文字です。
+- **言語を指定し、対応するTesseractの言語データを入れてください。** `languages=["jpn"]`のようにTesseractの言語コードを渡します（韓国語は`["kor"]`、簡体字中国語は`["chi_sim"]`）。追加のOCR言語についてREADMEは`tesseract-lang`を挙げています。
+- **日本語では要素タイプを必ず確認してください。** [ソースコードのタイトル判定](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/partition/text_type.py)は空白で区切って単語数を数えるため、空白のない文は1語扱いになります。[Issohの日本語記事](https://www.issoh.co.jp/md/tech/20607)は、`fast`戦略で日本語PDFの本文がTitleに分類されたと報告しています。
+- 任意のホスト型サービスの価格は[料金ページ](https://unstructured.io/pricing)にあります（2026年12月20日確認）。Personalプランはカード登録なしで1回限りの150米ドル分のクレジットが付き、残高の追加は50米ドルから。Teamプランは無料クレジットなしで1ページ0.01米ドル、Businessは個別見積りです。1ページあたりの料金はBalanced（既定）0.010米ドル、Best 0.015米ドル、旧モードはFast 0.002、Hi-Res 0.020、VLM 0.030米ドルです。READMEは、ホスト型Transformモデルが提供元自身の
+- **対応OS。** 対応OSの一覧は見つかりませんでした。パッケージ定義では、Windowsでレイアウトモデルの依存関係が入るのはPython 3.12の場合のみです。
+- Unstructured.ioの代替には何がありますか？
+- ローカルで使うなら、Docling、Marker、MinerU、OpenDataLoader PDF、Xbergを比較してください。それぞれ当サイトにレビューがあり、最初の4つの違いは上の表にまとめています。
+- pip install "unstructured[local-inference]"は何をしますか？
+- 現在のパッケージ定義では`unstructured[all-docs]`の別名で、Whisperによる音声文字起こしを含むすべての形式用の追加パッケージが入ります。
+- UnstructuredはMarkdownを出力できますか？
+- できます。JSON出力に加えて`elements_to_md`関数があります。
+- ライブラリはApache 2.0で無料です。ホスト型サービスは、Personalプランの初回クレジットを使い切ると有料になります。
+- [GitHubのUnstructured](https://github.com/Unstructured-IO/unstructured) — README、ライセンス、リリース0.27.39、リポジトリの活動状況（2026年12月20日確認）。
+- [PyPIのunstructured](https://pypi.org/project/unstructured/) — パッケージのバージョン0.27.39とPythonの要件（2026年12月20日確認）。
+- [オープンソース版の概要](https://docs.unstructured.io/open-source/introduction/overview) — 制限、有料APIとの比較、Transform MCPサーバー（2026年12月20日確認）。
+- [パーティショニングのドキュメント](https://docs.unstructured.io/open-source/core-functionality/partitioning) — 対応ファイル形式、戦略、オプション（2026年12月20日確認）。
+- [文書要素とメタデータ](https://docs.unstructured.io/open-source/concepts/document-elements) — 要素タイプ、座標、`text_as_html`（2026年12月20日確認）。
+- [連携](https://docs.unstructured.io/open-source/integrations) — LangChain、LlamaIndexなどのステージング連携（2026年12月20日確認）。
+- [料金](https://unstructured.io/pricing) — Personal、Team、Businessの各プラン（2026年12月20日確認）。
+- [プライバシーポリシー](https://unstructured.io/privacy-policy)と[ウェブサイト利用規約](https://unstructured.io/terms-and-conditions) — 会社名と所在地（2026年12月20日確認）。
+- [セキュリティ勧告](https://github.com/Unstructured-IO/unstructured/security/advisories) — 上記の脆弱性と修正版（2026年12月20日確認）。
+- [リリース](https://github.com/Unstructured-IO/unstructured/releases)、[pyproject.toml](https://github.com/Unstructured-IO/unstructured/blob/main/pyproject.toml)、[tokenize.py](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py)、[text_type.py](https://github.com/Unstruct
+- [Issoh：日本語文書でのUnstructured](https://www.issoh.co.jp/md/tech/20607) — 第三者による日本語の報告（2026年12月20日閲覧）。
+- Unstructured 评测：RAG 开源文档 ETL 库
+- Unstructured 是 Unstructured Technologies, Inc. 提供的 Apache 2.0 Python 库，可将 PDF、Word 和 PowerPoint 文件、HTML、电子邮件和图片拆分为带元数据的类型化元素，输出便于 RAG 与 LLM 管道使用的 JSON 数据。它是一个库和一个 Docker 镜像，不是桌面应用。本评测针对免费的开源库（版本 0.27.39），基于 GitHub 仓库、PyPI、官方文档以及价格和隐私页面（2026 年 12 月 20 日查阅）；PromptQuorum 未安装也未运行过它。
+- **Unstructured（GitHub ${st.zh('unstructured')} 星）是免费的 Apache 2.0 Python 库，可将 PDF、Office、HTML、邮件和图片拆分为类型化、便于 JSON 输出的元素，供 RAG 使用。** 准备好 Poppler、Tesseract 等程序后即可在本机运行；另有单独的付费托管服务。
+- README 将开源库描述为需要您自己用 pip 安装或在 Docker 容器中运行的软件。有两点不在这个范围内：该库默认会发送轻量级使用统计，而包含 MCP 服务器的托管 Transform API 是云服务。PromptQuorum 未检查网络流量或代码。此外，该库在首次需要时可能下载语言模型和版面模型。
+- 维护：0.27.39 版本于 2026 年 12 月 2 日发布，仓库最近一次更新在 2026 年 12 月 20 日，因此不适用停滞项目警告。
+- 费用：该库采用 Apache 2.0，免费；可选的托管服务起步赠送一次性 150 美元额度，之后按页计费。
+- 安装：需要终端和 Python 3.11 至 3.14，处理 PDF、图片和 Office 文件还需系统程序。
+- 安全：已公布的漏洞在 0.24.1 及之前的版本中陆续修复，请勿运行更旧的版本。
+- 本评测基于 GitHub 仓库、PyPI、官方文档以及价格和隐私页面（2026 年 12 月 20 日查阅）。PromptQuorum 未测试 Unstructured，因此此处不评估速度、准确性和内存占用。
+- 最简 Python 示例：安装 `pip install "unstructured[pdf]"` 和系统程序后，对一个 PDF 进行拆分、分块和导出。
+- 评测版本：0.27.39，2026 年 12 月 2 日发布；上游最近一次更新为 2026 年 12 月 20 日。需要终端和 Python 3.11 至 3.14（PyPI 标注为 `>=3.11,<3.15`），因此这是开发环境配置，而不是安装应用。README 称其 Docker 镜像支持 x86_64 和 Apple silicon，并链接了 Windows 安装指南。
+- from unstructured.partition.auto import partition\nfrom unstructured.chunking.title import chunk_by_title\nfrom unstructured.staging.base import elements_to_json, elements_to_md\n\nelements = partition(filename="report.pdf")\nchunks = chunk_by_title(elements, max_characters=500)\n\nelements_to_json(
+- **部分模型在运行时下载。** 如缺少英语 spaCy 模型，[源代码](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py)会从 GitHub 获取（设置 `UNSTRUCTURED_SPACY_AUTO_INSTALL=false` 可阻止），`hi_res` 策略还会从 Hugging Face 加载版面模型。Google Vision 等云端 OCR 仅在您配置后使用；`partition_via_api` 会把文件发送到托管服务。
+- **请使用 0.24.1 或更高版本。** 项目的[安全公告](https://github.com/Unstructured-IO/unstructured/security/advisories)包含两个严重漏洞：URL 分区中的服务器端请求伪造（CVE-2026-71428，0.24.0 修复），以及借助特制 MSG 附件写入文件的路径穿越（CVE-2025-64712，0.18.18 修复）。HTML 输出中的中危跨站脚本漏洞（CVE-2026-104250）在 0.24.1 修复，XML 解析漏洞（CVE-2024-46455）在 0.14.3 修复。
+- **显示前请清理 HTML。** 另一项清理 `text_as_html` 的修复于 2026 年 12 月 18 日合并，查阅时尚未包含在 0.27.39 版本中。请将来自不可信文件的输出视为不可信内容。
+- **如何选择策略：** `fast` 读取文本层，适合电子版 PDF；`ocr_only` 对扫描件运行 Tesseract；`hi_res` 增加版面模型，适合复杂页面和表格；`auto` 自动选择。
+- **Markdown 输出：** 除 JSON 外，可用 `elements_to_md` 将元素转为 Markdown。
+- **分块：** `basic` 和 `by_title` 策略基于元素构建分块，默认上限为 500 个字符。
+- **指定语言并安装对应的 Tesseract 语言包。** 传入 Tesseract 语言代码，如 `languages=["chi_sim"]`（简体中文）、`["jpn"]` 或 `["kor"]`；README 列出 `tesseract-lang` 用于其他 OCR 语言。
+- **处理中文时请检查元素类型。** [源代码中的标题判定](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/partition/text_type.py)按空格切分来计算词数，因此不含空格的句子只算一个词。[Issoh 的一篇日文文章](https://www.issoh.co.jp/md/tech/20607)报告称，使用 `fast` 策略时，日文 PDF 的正文被归类为标题。
+- 可选的托管服务价格见[价格页面](https://unstructured.io/pricing)（2026 年 12 月 20 日查阅）。Personal 方案无需信用卡即赠送一次性 150 美元额度，充值 50 美元起；Team 方案每页 0.01 美元，无免费额度；Business 为定制价格。每页费率：Balanced（默认）0.010 美元，Best 0.015 美元；旧版模式 Fast 0.002、Hi-Res 0.020、VLM 0.030 美元。README 称托管的 Transform 模型在开发方自己的基准测试中得分高于该库；这些数字未经核实。
+- **操作系统支持。** 未找到支持列表。软件包定义在 Windows 上仅在 Python 3.12 下安装版面模型依赖。
+- 本地使用可以比较 Docling、Marker、MinerU、OpenDataLoader PDF 和 Xberg；本站对每款都有评测，前四款的区别见上表。
+- pip install "unstructured[local-inference]" 会做什么？
+- 在当前的软件包定义中，它是 `unstructured[all-docs]` 的别名，会安装所有格式的附加依赖，包括基于 Whisper 的音频转写。
+- Unstructured 能输出 Markdown 吗？
+- 能。除 JSON 导出外，还有 `elements_to_md` 函数。
+- 该库采用 Apache 2.0，免费使用。托管服务在 Personal 方案的一次性起始额度用完后收费。
+- [GitHub 上的 Unstructured](https://github.com/Unstructured-IO/unstructured) — README、许可证、0.27.39 版本和仓库活动（2026 年 12 月 20 日查阅）。
+- [PyPI 上的 unstructured](https://pypi.org/project/unstructured/) — 包版本 0.27.39 和 Python 版本要求（2026 年 12 月 20 日查阅）。
+- [开源库概览](https://docs.unstructured.io/open-source/introduction/overview) — 限制、与付费 API 的对比以及 Transform MCP 服务器（2026 年 12 月 20 日查阅）。
+- [分区（partitioning）文档](https://docs.unstructured.io/open-source/core-functionality/partitioning) — 支持的文件类型、策略和选项（2026 年 12 月 20 日查阅）。
+- [文档元素与元数据](https://docs.unstructured.io/open-source/concepts/document-elements) — 元素类型、坐标和 `text_as_html`（2026 年 12 月 20 日查阅）。
+- [集成](https://docs.unstructured.io/open-source/integrations) — LangChain、LlamaIndex 及其他暂存集成（2026 年 12 月 20 日查阅）。
+- [价格](https://unstructured.io/pricing) — Personal、Team 和 Business 方案（2026 年 12 月 20 日查阅）。
+- [隐私政策](https://unstructured.io/privacy-policy)和[网站条款](https://unstructured.io/terms-and-conditions) — 公司名称和地址（2026 年 12 月 20 日查阅）。
+- [安全公告](https://github.com/Unstructured-IO/unstructured/security/advisories) — 上述漏洞与修复版本（2026 年 12 月 20 日查阅）。
+- [版本发布](https://github.com/Unstructured-IO/unstructured/releases)、[pyproject.toml](https://github.com/Unstructured-IO/unstructured/blob/main/pyproject.toml)、[tokenize.py](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) 和 [text_type.py](https://github.com/Unstru
+- [Issoh：Unstructured 处理日文文档](https://www.issoh.co.jp/md/tech/20607) — 第三方日文报告（2026 年 12 月 20 日查阅）。
+- Unstructured es una biblioteca de Python con licencia Apache 2.0, de Unstructured Technologies, Inc., que divide PDF, archivos de Word y PowerPoint, HTML, correos electrónicos e imágenes en elementos tipados con metadatos, como datos listos para JSON en pipelines de RAG y LLM. Es una biblioteca y un
+- **Unstructured (${st.es('unstructured')} estrellas en GitHub) es una biblioteca Python gratuita con licencia Apache 2.0 que divide PDF, Office, HTML, correos e imágenes en elementos tipados, listos para JSON, para RAG.** Funciona en tu máquina con programas como Poppler y Tesseract; un servicio aloj
+- El README describe la biblioteca de código abierto como algo que instalas con pip o ejecutas tú mismo en un contenedor de Docker. Dos cosas se salen de ese marco: la biblioteca envía por defecto estadísticas de uso ligeras, y la API Transform alojada, que incluye un servidor MCP, es un servicio en l
+- Documentos en japonés, coreano y chino
+- Mantenimiento: la versión 0.27.39 salió el 2 de diciembre de 2026 y el repositorio se actualizó por última vez el 20 de diciembre de 2026, así que no corresponde ninguna advertencia de abandono.
+- Coste: la biblioteca es gratuita con Apache 2.0; el servicio alojado opcional empieza con un crédito único de 150 USD y después cobra por página.
+- Instalación: un terminal y Python 3.11 a 3.14, además de programas del sistema para PDF, imágenes y archivos de Office.
+- Seguridad: los avisos publicados están corregidos en versiones hasta la 0.24.1; no uses nada más antiguo.
+- Esta reseña se basa en el repositorio de GitHub, PyPI, la documentación oficial y las páginas de precios y privacidad, consultados el 20 de diciembre de 2026. PromptQuorum no ha probado Unstructured, por lo que aquí no se evalúan la velocidad, la precisión ni el uso de memoria.
+- Un ejemplo mínimo en Python: instala `pip install "unstructured[pdf]"` y los programas del sistema, y después divide, agrupa en chunks y exporta un PDF.
+- Versión revisada: 0.27.39, publicada el 2 de diciembre de 2026; última actualización del proyecto el 20 de diciembre de 2026. Hacen falta un terminal y Python 3.11 a 3.14 (PyPI indica `>=3.11,<3.15`), así que es una configuración de desarrollo, no la instalación de una aplicación. Según el README, s
+- from unstructured.partition.auto import partition\nfrom unstructured.chunking.title import chunk_by_title\nfrom unstructured.staging.base import elements_to_json, elements_to_md\n\nelements = partition(filename="report.pdf")\nchunks = chunk_by_title(elements, max_characters=500)\n\nelements_to_json(
+- **Algunos modelos se descargan durante la ejecución.** El [código fuente](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) obtiene de GitHub un modelo spaCy en inglés si falta (`UNSTRUCTURED_SPACY_AUTO_INSTALL=false` lo impide), y la estrategia `hi_res` carga m
+- **Usa la versión 0.24.1 o posterior.** Los [avisos de seguridad](https://github.com/Unstructured-IO/unstructured/security/advisories) del proyecto incluyen dos fallos críticos: una falsificación de peticiones del lado del servidor al procesar URL (CVE-2026-71428, corregida en 0.24.0) y un recorrido 
+- **Sanea el HTML antes de mostrarlo.** Otra corrección que limpia `text_as_html` se integró el 18 de diciembre de 2026 y no formaba parte de la versión 0.27.39 al revisarlo. Trata como no fiable la salida de archivos no fiables.
+- **Qué estrategia elegir:** `fast` lee la capa de texto y sirve para PDF digitales, `ocr_only` ejecuta Tesseract sobre escaneos, `hi_res` añade un modelo de maquetación para páginas complejas y tablas, y `auto` elige por ti.
+- **Salida en Markdown:** además de JSON, la biblioteca convierte elementos en Markdown con `elements_to_md`.
+- **Chunking:** las estrategias `basic` y `by_title` forman chunks a partir de los elementos, con un límite predeterminado de 500 caracteres.
+- Documentos en japonés, coreano y chino
+- **Indica el idioma e instala el paquete de Tesseract correspondiente.** Pasa códigos de Tesseract como `languages=["jpn"]`, `["kor"]` o `["chi_sim"]`, y `["spa"]` para escaneos en español; el README cita `tesseract-lang` para idiomas OCR adicionales.
+- **Revisa los tipos de elemento en textos japoneses y chinos.** La [prueba de título del código fuente](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/partition/text_type.py) cuenta las palabras separando por espacios, así que una frase sin espacios cuenta como una sola palabr
+- El servicio alojado opcional tiene precio en la [página de precios](https://unstructured.io/pricing) (consultada el 20 de diciembre de 2026). El plan Personal da un crédito único de 150 USD sin tarjeta y las recargas empiezan en 50 USD; el plan Team cuesta 0,01 USD por página sin crédito gratuito; B
+- **Compatibilidad con sistemas operativos.** No se encontró ninguna lista. El archivo del paquete instala la dependencia de los modelos de maquetación en Windows solo con Python 3.12.
+- ¿Qué alternativas hay a Unstructured.io?
+- Para uso local, compara Docling, Marker, MinerU, OpenDataLoader PDF y Xberg; cada uno tiene aquí su reseña y la tabla de arriba muestra en qué difieren los cuatro primeros.
+- ¿Qué hace pip install "unstructured[local-inference]"?
+- En el archivo de paquete actual es un alias de `unstructured[all-docs]`, que instala los extras de todos los formatos, incluida la transcripción de audio con Whisper.
+- ¿Puede Unstructured generar Markdown?
+- Sí. La biblioteca tiene la función `elements_to_md` además de la exportación a JSON.
+- La biblioteca es gratuita con Apache 2.0. El servicio alojado se paga una vez agotado el crédito inicial único del plan Personal.
+- [Unstructured en GitHub](https://github.com/Unstructured-IO/unstructured) — README, licencia, versión 0.27.39 y actividad del repositorio (consultados el 20 de diciembre de 2026).
+- [unstructured en PyPI](https://pypi.org/project/unstructured/) — versión del paquete 0.27.39 y requisito de Python (consultados el 20 de diciembre de 2026).
+- [Resumen de la biblioteca de código abierto](https://docs.unstructured.io/open-source/introduction/overview) — límites, comparación con la API de pago y servidor MCP Transform (consultados el 20 de diciembre de 2026).
+- [Documentación de partición](https://docs.unstructured.io/open-source/core-functionality/partitioning) — tipos de archivo compatibles, estrategias y opciones (consultados el 20 de diciembre de 2026).
+- [Elementos de documento y metadatos](https://docs.unstructured.io/open-source/concepts/document-elements) — tipos de elemento, coordenadas y `text_as_html` (consultados el 20 de diciembre de 2026).
+- [Integraciones](https://docs.unstructured.io/open-source/integrations) — LangChain, LlamaIndex y otras integraciones de staging (consultados el 20 de diciembre de 2026).
+- [Precios](https://unstructured.io/pricing) — planes Personal, Team y Business (consultados el 20 de diciembre de 2026).
+- [Política de privacidad](https://unstructured.io/privacy-policy) y [términos del sitio web](https://unstructured.io/terms-and-conditions) — nombre y dirección de la empresa (consultados el 20 de diciembre de 2026).
+- [Avisos de seguridad](https://github.com/Unstructured-IO/unstructured/security/advisories) — los fallos y versiones corregidas citados arriba (consultados el 20 de diciembre de 2026).
+- [Versiones](https://github.com/Unstructured-IO/unstructured/releases), [pyproject.toml](https://github.com/Unstructured-IO/unstructured/blob/main/pyproject.toml), [tokenize.py](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) y [text_type.py](https://github.com
+- [Issoh: Unstructured con documentos japoneses](https://www.issoh.co.jp/md/tech/20607) — informe de un tercero en japonés (leído el 20 de diciembre de 2026).
+- O Unstructured é uma biblioteca Python sob licença Apache 2.0, da Unstructured Technologies, Inc., que divide PDFs, arquivos do Word e do PowerPoint, HTML, e-mails e imagens em elementos tipados com metadados, como dados prontos para JSON em pipelines de RAG e LLM. É uma biblioteca e uma imagem Dock
+- **O Unstructured (${st.pt('unstructured')} estrelas no GitHub) é uma biblioteca Python gratuita sob Apache 2.0 que divide PDFs, Office, HTML, e-mails e imagens em elementos tipados, prontos para JSON, para RAG.** Ele roda na sua máquina com programas como Poppler e Tesseract; um serviço hospedado se
+- O README descreve a biblioteca de código aberto como algo que você instala com pip ou executa por conta própria em um contêiner Docker. Duas coisas saem desse quadro: a biblioteca envia por padrão estatísticas de uso leves, e a API Transform hospedada, que inclui um servidor MCP, é um serviço de nuv
+- Documentos em japonês, coreano e chinês
+- Manutenção: a versão 0.27.39 saiu em 2 de dezembro de 2026 e o repositório foi atualizado pela última vez em 20 de dezembro de 2026, portanto não cabe aviso de projeto abandonado.
+- Custo: a biblioteca é gratuita sob Apache 2.0; o serviço hospedado opcional começa com um crédito único de US$ 150 e depois cobra por página.
+- Instalação: um terminal e Python 3.11 a 3.14, além de programas do sistema para PDFs, imagens e arquivos do Office.
+- Segurança: os avisos publicados foram corrigidos em versões até a 0.24.1; não use nada mais antigo.
+- Esta avaliação se baseia no repositório do GitHub, no PyPI, na documentação oficial e nas páginas de preços e privacidade, consultados em 20 de dezembro de 2026. O PromptQuorum não testou o Unstructured, portanto velocidade, precisão e uso de memória não são avaliados aqui.
+- Um exemplo mínimo em Python: instale `pip install "unstructured[pdf]"` e os programas do sistema e, depois, particione, divida em chunks e exporte um PDF.
+- Versão analisada: 0.27.39, lançada em 2 de dezembro de 2026; última atualização do projeto em 20 de dezembro de 2026. São necessários um terminal e Python 3.11 a 3.14 (o PyPI indica `>=3.11,<3.15`), então é uma configuração de desenvolvimento, não a instalação de um aplicativo. Segundo o README, sua
+- from unstructured.partition.auto import partition\nfrom unstructured.chunking.title import chunk_by_title\nfrom unstructured.staging.base import elements_to_json, elements_to_md\n\nelements = partition(filename="report.pdf")\nchunks = chunk_by_title(elements, max_characters=500)\n\nelements_to_json(
+- **Alguns modelos são baixados durante a execução.** O [código-fonte](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) busca no GitHub um modelo spaCy em inglês se ele faltar (`UNSTRUCTURED_SPACY_AUTO_INSTALL=false` impede isso), e a estratégia `hi_res` carrega 
+- **Use a versão 0.24.1 ou mais recente.** Os [avisos de segurança](https://github.com/Unstructured-IO/unstructured/security/advisories) do projeto incluem duas falhas críticas: uma falsificação de requisição do lado do servidor no processamento de URLs (CVE-2026-71428, corrigida na 0.24.0) e uma trav
+- **Sanitize o HTML antes de exibir.** Outra correção que limpa `text_as_html` foi incorporada em 18 de dezembro de 2026 e não fazia parte da versão 0.27.39 na consulta. Trate como não confiável a saída de arquivos não confiáveis.
+- **Qual estratégia escolher:** `fast` lê a camada de texto e serve para PDFs digitais, `ocr_only` roda o Tesseract em digitalizações, `hi_res` acrescenta um modelo de layout para páginas complexas e tabelas, e `auto` escolhe por você.
+- **Saída em Markdown:** além de JSON, a biblioteca converte elementos em Markdown com `elements_to_md`.
+- **Chunking:** as estratégias `basic` e `by_title` formam chunks a partir dos elementos, com limite padrão de 500 caracteres.
+- Documentos em japonês, coreano e chinês
+- **Informe o idioma e instale o pacote correspondente do Tesseract.** Passe códigos do Tesseract como `languages=["jpn"]`, `["kor"]` ou `["chi_sim"]`, e `["por"]` para digitalizações em português; o README cita `tesseract-lang` para idiomas de OCR adicionais.
+- **Confira os tipos de elemento em textos japoneses e chineses.** O [teste de título no código-fonte](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/partition/text_type.py) conta palavras separando por espaços, então uma frase sem espaços conta como uma única palavra. Um [arti
+- O serviço hospedado opcional tem preço na [página de preços](https://unstructured.io/pricing) (consultada em 20 de dezembro de 2026). O plano Personal dá um crédito único de US$ 150 sem cartão, e as recargas começam em US$ 50; o plano Team custa US$ 0,01 por página, sem crédito grátis; Business é so
+- **Suporte a sistemas operacionais.** Nenhuma lista foi encontrada. O arquivo do pacote instala a dependência dos modelos de layout no Windows apenas com Python 3.12.
+- Quais são as alternativas ao Unstructured.io?
+- Para uso local, compare Docling, Marker, MinerU, OpenDataLoader PDF e Xberg; cada um tem uma avaliação aqui, e a tabela acima mostra como os quatro primeiros diferem.
+- O que faz pip install "unstructured[local-inference]"?
+- No arquivo de pacote atual é um apelido para `unstructured[all-docs]`, que instala os extras de todos os formatos, inclusive a transcrição de áudio com Whisper.
+- O Unstructured gera Markdown?
+- Sim. A biblioteca tem a função `elements_to_md`, além da exportação em JSON.
+- O Unstructured é gratuito?
+- A biblioteca é gratuita sob Apache 2.0. O serviço hospedado é pago depois que o crédito inicial único do plano Personal acaba.
+- [Unstructured no GitHub](https://github.com/Unstructured-IO/unstructured) — README, licença, versão 0.27.39 e atividade do repositório (consultados em 20 de dezembro de 2026).
+- [unstructured no PyPI](https://pypi.org/project/unstructured/) — versão do pacote 0.27.39 e requisito de Python (consultados em 20 de dezembro de 2026).
+- [Visão geral da biblioteca de código aberto](https://docs.unstructured.io/open-source/introduction/overview) — limites, comparação com a API paga e servidor MCP Transform (consultados em 20 de dezembro de 2026).
+- [Documentação de particionamento](https://docs.unstructured.io/open-source/core-functionality/partitioning) — tipos de arquivo suportados, estratégias e opções (consultados em 20 de dezembro de 2026).
+- [Elementos de documento e metadados](https://docs.unstructured.io/open-source/concepts/document-elements) — tipos de elemento, coordenadas e `text_as_html` (consultados em 20 de dezembro de 2026).
+- [Integrações](https://docs.unstructured.io/open-source/integrations) — LangChain, LlamaIndex e outras integrações de staging (consultados em 20 de dezembro de 2026).
+- [Preços](https://unstructured.io/pricing) — planos Personal, Team e Business (consultados em 20 de dezembro de 2026).
+- [Política de privacidade](https://unstructured.io/privacy-policy) e [termos do site](https://unstructured.io/terms-and-conditions) — nome e endereço da empresa (consultados em 20 de dezembro de 2026).
+- [Avisos de segurança](https://github.com/Unstructured-IO/unstructured/security/advisories) — as falhas e versões corrigidas citadas acima (consultados em 20 de dezembro de 2026).
+- [Versões](https://github.com/Unstructured-IO/unstructured/releases), [pyproject.toml](https://github.com/Unstructured-IO/unstructured/blob/main/pyproject.toml), [tokenize.py](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) e [text_type.py](https://github.com/U
+- [Issoh: Unstructured com documentos japoneses](https://www.issoh.co.jp/md/tech/20607) — relato de terceiro em japonês (lido em 20 de dezembro de 2026).
+- Unstructured مكتبة Python بترخيص Apache 2.0 من Unstructured Technologies, Inc. تقسّم ملفات PDF وWord وPowerPoint وHTML والبريد الإلكتروني والصور إلى عناصر مصنّفة بنوعها مع بيانات وصفية، كبيانات جاهزة لـ JSON في خطوط RAG وLLM. هي مكتبة وصورة Docker وليست تطبيق سطح مكتب. تغطي هذه المراجعة المكتبة المف
+- **Unstructured (‏${st.ar('unstructured')} نجمة على GitHub) مكتبة Python مجانية بترخيص Apache 2.0 تقسّم ملفات PDF وOffice وHTML والبريد والصور إلى عناصر مصنّفة وجاهزة لـ JSON من أجل RAG.** تعمل على جهازك مع برامج مثل Poppler وTesseract؛ وتوجد خدمة مستضافة منفصلة مدفوعة.
+- يصف README المكتبة المفتوحة المصدر بأنها برنامج تثبّته بـ pip أو تشغّله بنفسك في حاوية Docker. وهناك أمران يخرجان عن هذه الصورة: ترسل المكتبة افتراضيًا إحصاءات استخدام خفيفة، وواجهة Transform المستضافة، التي تتضمن خادم MCP، خدمة سحابية. لم يفحص PromptQuorum حركة الشبكة ولا الشيفرة. وقد تنزّل المكتبة
+- المستندات اليابانية والكورية والصينية
+- الصيانة: صدر الإصدار 0.27.39 في 2 ديسمبر 2026 وحُدّث المستودع آخر مرة في 20 ديسمبر 2026، فلا ينطبق تحذير المشروع المتوقف.
+- التكلفة: المكتبة مجانية بترخيص Apache 2.0؛ وتبدأ الخدمة المستضافة الاختيارية برصيد لمرة واحدة قدره 150 دولارًا أمريكيًا ثم تُحاسَب لكل صفحة.
+- الإعداد: طرفية وPython من 3.11 إلى 3.14، إضافةً إلى برامج نظام لملفات PDF والصور وOffice.
+- الأمان: أُصلحت الثغرات المعلنة في إصدارات حتى 0.24.1، فلا تشغّل ما هو أقدم.
+- تستند هذه المراجعة إلى مستودع GitHub وPyPI والوثائق الرسمية وصفحتي الأسعار والخصوصية، تاريخ المراجعة 20 ديسمبر 2026. لم يختبر PromptQuorum مكتبة Unstructured، لذا لا تُقيَّم هنا السرعة ولا الدقة ولا استخدام الذاكرة.
+- مثال Python مختصر: ثبّت `pip install "unstructured[pdf]"` مع برامج النظام، ثم قسّم ملف PDF واحدًا وكوّن chunks وصدّره.
+- الإصدار الذي رُوجع: 0.27.39، الصادر في 2 ديسمبر 2026؛ وآخر تحديث من المشروع في 20 ديسمبر 2026. يلزم طرفية وPython من 3.11 إلى 3.14 (يذكر PyPI ‏`>=3.11,<3.15`)، فهو إعداد للمطوّرين وليس تثبيت تطبيق. يذكر README أن صور Docker تدعم x86_64 وApple silicon، ويربط بدليل تثبيت لنظام Windows.
+- from unstructured.partition.auto import partition\nfrom unstructured.chunking.title import chunk_by_title\nfrom unstructured.staging.base import elements_to_json, elements_to_md\n\nelements = partition(filename="report.pdf")\nchunks = chunk_by_title(elements, max_characters=500)\n\nelements_to_json(
+- **تُنزَّل بعض النماذج أثناء التشغيل.** يجلب [الشيفرة المصدرية](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) نموذج spaCy للإنجليزية من GitHub إذا لم يكن موجودًا (يمنع ذلك ضبط `UNSTRUCTURED_SPACY_AUTO_INSTALL=false`)، وتحمّل استراتيجية `hi_res` نماذج التخطيط 
+- **استخدم الإصدار 0.24.1 أو أحدث.** تتضمن [تنبيهات الأمان](https://github.com/Unstructured-IO/unstructured/security/advisories) للمشروع ثغرتين حرجتين: تزوير الطلبات من جهة الخادم عند معالجة الروابط (CVE-2026-71428، أُصلحت في 0.24.0)، واجتياز المسارات عبر مرفق MSG معدّ خصيصًا يتيح كتابة ملفات (CVE-202
+- **نقِّ HTML قبل عرضه.** دُمج في 18 ديسمبر 2026 إصلاح إضافي ينظّف `text_as_html` ولم يكن ضمن الإصدار 0.27.39 وقت المراجعة. تعامل مع مخرجات الملفات غير الموثوقة على أنها غير موثوقة.
+- **اختيار الاستراتيجية:** تقرأ `fast` طبقة النص وتناسب ملفات PDF الرقمية، وتشغّل `ocr_only` أداة Tesseract على المستندات الممسوحة، وتضيف `hi_res` نموذج تخطيط للصفحات المعقدة والجداول، وتختار `auto` تلقائيًا.
+- **مخرجات Markdown:** إضافةً إلى JSON، تحوّل المكتبة العناصر إلى Markdown بالدالة `elements_to_md`.
+- **التقسيم إلى chunks:** تبني الاستراتيجيتان `basic` و`by_title` الأجزاء من العناصر، بحد افتراضي قدره 500 حرف.
+- المستندات اليابانية والكورية والصينية
+- **حدّد اللغة وثبّت حزمة Tesseract المناسبة.** مرّر رموز Tesseract مثل `languages=["jpn"]` أو `["kor"]` أو `["chi_sim"]`، و`["ara"]` للمستندات العربية الممسوحة؛ ويذكر README الحزمة `tesseract-lang` للغات OCR الإضافية.
+- **راجع أنواع العناصر في النصوص اليابانية والصينية.** يعدّ [اختبار العناوين في الشيفرة](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/partition/text_type.py) الكلمات بالفصل عند المسافات، فتُحسب الجملة بلا مسافات كلمة واحدة. ويذكر [مقال ياباني من Issoh](https://www.issoh.co.jp
+- أسعار الخدمة المستضافة الاختيارية على [صفحة الأسعار](https://unstructured.io/pricing) (تاريخ المراجعة 20 ديسمبر 2026). تمنح خطة Personal رصيدًا لمرة واحدة قدره 150 دولارًا دون بطاقة، ويبدأ شحن الرصيد من 50 دولارًا؛ وتكلف خطة Team ‏0.01 دولار للصفحة دون رصيد مجاني؛ وخطة Business بسعر مخصّص. الأسعار ل
+- **دعم أنظمة التشغيل.** لم نجد قائمة دعم. ويثبّت ملف الحزمة اعتمادية نماذج التخطيط على Windows مع Python 3.12 فقط.
+- ما بدائل Unstructured.io؟
+- للاستخدام المحلي، قارن Docling وMarker وMinerU وOpenDataLoader PDF وXberg؛ لكل منها مراجعة هنا، ويوضح الجدول أعلاه الفروق بين الأربعة الأولى.
+- ماذا يفعل الأمر pip install "unstructured[local-inference]"؟
+- في ملف الحزمة الحالي هو اسم بديل لـ `unstructured[all-docs]`، ويثبّت إضافات كل الصيغ، ومنها تفريغ الصوت باستخدام Whisper.
+- هل يستطيع Unstructured إخراج Markdown؟
+- نعم. في المكتبة الدالة `elements_to_md` إضافةً إلى التصدير بصيغة JSON.
+- المكتبة مجانية بترخيص Apache 2.0. أما الخدمة المستضافة فتصبح مدفوعة بعد نفاد رصيد البداية لمرة واحدة في خطة Personal.
+- [Unstructured على GitHub](https://github.com/Unstructured-IO/unstructured) — README والترخيص والإصدار 0.27.39 ونشاط المستودع (تاريخ المراجعة 20 ديسمبر 2026).
+- [unstructured على PyPI](https://pypi.org/project/unstructured/) — إصدار الحزمة 0.27.39 ومتطلب Python (تاريخ المراجعة 20 ديسمبر 2026).
+- [نظرة عامة على المكتبة المفتوحة المصدر](https://docs.unstructured.io/open-source/introduction/overview) — الحدود والمقارنة بالواجهة المدفوعة وخادم Transform MCP (تاريخ المراجعة 20 ديسمبر 2026).
+- [وثائق التقسيم (partitioning)](https://docs.unstructured.io/open-source/core-functionality/partitioning) — أنواع الملفات المدعومة والاستراتيجيات والخيارات (تاريخ المراجعة 20 ديسمبر 2026).
+- [عناصر المستند والبيانات الوصفية](https://docs.unstructured.io/open-source/concepts/document-elements) — أنواع العناصر والإحداثيات و`text_as_html` (تاريخ المراجعة 20 ديسمبر 2026).
+- [التكاملات](https://docs.unstructured.io/open-source/integrations) — LangChain وLlamaIndex وتكاملات staging أخرى (تاريخ المراجعة 20 ديسمبر 2026).
+- [الأسعار](https://unstructured.io/pricing) — خطط Personal وTeam وBusiness (تاريخ المراجعة 20 ديسمبر 2026).
+- [سياسة الخصوصية](https://unstructured.io/privacy-policy) و[شروط الموقع](https://unstructured.io/terms-and-conditions) — اسم الشركة وعنوانها (تاريخ المراجعة 20 ديسمبر 2026).
+- [تنبيهات الأمان](https://github.com/Unstructured-IO/unstructured/security/advisories) — الثغرات وإصدارات الإصلاح المذكورة أعلاه (تاريخ المراجعة 20 ديسمبر 2026).
+- [الإصدارات](https://github.com/Unstructured-IO/unstructured/releases) و[pyproject.toml](https://github.com/Unstructured-IO/unstructured/blob/main/pyproject.toml) و[tokenize.py](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py) و[text_type.py](https://github.com/
+- [Issoh: ‏Unstructured مع المستندات اليابانية](https://www.issoh.co.jp/md/tech/20607) — تقرير طرف ثالث باليابانية (قُرئ في 20 ديسمبر 2026).
+- Unstructured는 Unstructured Technologies, Inc.가 제공하는 Apache 2.0 Python 라이브러리로, PDF, Word·PowerPoint 파일, HTML, 이메일, 이미지를 메타데이터가 붙은 유형별 요소로 분할해 RAG와 LLM 파이프라인에서 쓰기 좋은 JSON 데이터로 만듭니다. 라이브러리이자 Docker 이미지이며 데스크톱 앱이 아닙니다. 이 리뷰는 무료 오픈소스 라이브러리(버전 0.27.39)를 다루며 GitHub 저장소, PyPI, 공식 문서, 가격·개인정보 페이지(2026년 12월 2
+- **Unstructured(GitHub 별 ${st.ko('unstructured')}개)는 PDF·Office·HTML·이메일·이미지 파일을 RAG용 유형별 JSON 친화적 요소로 분할하는 무료 Apache 2.0 Python 라이브러리입니다.** Poppler, Tesseract 같은 프로그램을 갖추면 자신의 컴퓨터에서 실행되며, 별도의 호스팅 서비스는 유료입니다.
+- README는 오픈소스 라이브러리를 pip로 설치하거나 Docker 컨테이너에서 직접 실행하는 소프트웨어로 설명합니다. 이 틀에서 벗어나는 점이 두 가지 있습니다. 라이브러리는 기본적으로 가벼운 사용 통계를 전송하며, MCP 서버를 포함한 호스팅형 Transform API는 클라우드 서비스입니다. PromptQuorum은 네트워크 트래픽도 코드도 검사하지 않았습니다. 또한 처음 필요할 때 언어 모델과 레이아웃 모델을 내려받을 수 있습니다.
+- 유지보수: 버전 0.27.39는 2026년 12월 2일에 출시되었고 저장소는 2026년 12월 20일에 마지막으로 업데이트되어, 방치 프로젝트 경고는 해당되지 않습니다.
+- 비용: 라이브러리는 Apache 2.0으로 무료이며, 선택 사항인 호스팅 서비스는 1회성 150달러 크레딧으로 시작한 뒤 페이지당 과금됩니다.
+- 설정: 터미널과 Python 3.11~3.14, 그리고 PDF·이미지·Office 파일용 시스템 프로그램이 필요합니다.
+- 보안: 공개된 취약점은 0.24.1까지의 버전에서 수정되었으므로 그보다 오래된 버전은 사용하지 마세요.
+- 이 리뷰는 GitHub 저장소, PyPI, 공식 문서, 가격·개인정보 페이지(2026년 12월 20일 조회)를 기반으로 합니다. PromptQuorum은 Unstructured를 테스트하지 않았으므로 속도, 정확도, 메모리 사용량은 평가하지 않았습니다.
+- 간단한 Python 예제입니다. `pip install "unstructured[pdf]"`와 시스템 프로그램을 설치한 뒤 PDF 하나를 분할하고 청크로 나눠 내보냅니다.
+- 확인한 버전: 0.27.39(2026년 12월 2일 출시), 마지막 업스트림 업데이트는 2026년 12월 20일. 터미널과 Python 3.11~3.14(PyPI 표기는 `>=3.11,<3.15`)가 필요하므로 앱 설치가 아니라 개발 환경 구성입니다. README에 따르면 Docker 이미지는 x86_64와 Apple silicon을 지원하며, Windows 설치 가이드 링크도 있습니다.
+- from unstructured.partition.auto import partition\nfrom unstructured.chunking.title import chunk_by_title\nfrom unstructured.staging.base import elements_to_json, elements_to_md\n\nelements = partition(filename="report.pdf")\nchunks = chunk_by_title(elements, max_characters=500)\n\nelements_to_json(
+- **일부 모델은 실행 중에 내려받습니다.** [소스 코드](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py)는 영어 spaCy 모델이 없으면 GitHub에서 가져오며(`UNSTRUCTURED_SPACY_AUTO_INSTALL=false`로 막을 수 있습니다), `hi_res` 전략은 Hugging Face에서 레이아웃 모델을 불러옵니다. Google Vision 같은 클라우드 OCR은 직접 설정한 경우에만 사용되며, `part
+- **0.24.1 이상을 사용하세요.** 프로젝트의 [보안 권고](https://github.com/Unstructured-IO/unstructured/security/advisories)에는 심각한 취약점 두 건이 있습니다. URL 분할 처리의 서버 측 요청 위조(CVE-2026-71428, 0.24.0에서 수정)와, 조작된 MSG 첨부 파일로 파일을 쓸 수 있는 경로 탐색(CVE-2025-64712, 0.18.18에서 수정)입니다. HTML 출력의 중간 등급 크로스 사이트 스크립팅(CVE-2026-104250)은 0.24.1에서,
+- **HTML은 표시하기 전에 정화하세요.** `text_as_html`을 정리하는 추가 수정이 2026년 12월 18일에 병합되었으며, 확인 시점에는 0.27.39 릴리스에 포함되지 않았습니다. 신뢰할 수 없는 파일의 출력은 신뢰하지 마세요.
+- **전략 선택:** `fast`는 텍스트 레이어를 읽어 디지털 PDF에 적합하고, `ocr_only`는 스캔본에 Tesseract를 실행하며, `hi_res`는 복잡한 페이지와 표를 위해 레이아웃 모델을 추가하고, `auto`는 자동으로 고릅니다.
+- **Markdown 출력:** JSON 외에도 `elements_to_md`로 요소를 Markdown으로 바꿀 수 있습니다.
+- **청킹:** `basic`과 `by_title` 전략이 요소를 기준으로 청크를 만들며 기본 상한은 500자입니다.
+- **언어를 지정하고 해당 Tesseract 언어 팩을 설치하세요.** 한국어 문서에는 `languages=["kor"]`(영어가 섞이면 `["kor", "eng"]`)처럼 Tesseract 언어 코드를 넘깁니다. README는 추가 OCR 언어용으로 `tesseract-lang`을 안내합니다.
+- **일본어·중국어 문서는 요소 유형을 확인하세요.** [소스 코드의 제목 판정](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/partition/text_type.py)은 공백으로 나눠 단어 수를 세므로, 공백 없는 문장은 한 단어로 계산됩니다. [Issoh의 일본어 글](https://www.issoh.co.jp/md/tech/20607)은 `fast` 전략에서 일본어 PDF 본문이 제목으로 분류되었다고 보고합니다.
+- 선택 사항인 호스팅 서비스의 가격은 [가격 페이지](https://unstructured.io/pricing)에 있습니다(2026년 12월 20일 조회). Personal 플랜은 카드 없이 1회성 150달러(USD) 크레딧을 제공하고 충전은 50달러부터이며, Team 플랜은 무료 크레딧 없이 페이지당 0.01달러, Business는 맞춤 가격입니다. 페이지당 요금은 Balanced(기본) 0.010달러, Best 0.015달러이며, 이전 모드는 Fast 0.002, Hi-Res 0.020, VLM 0.030달러입니다. README는
+- **지원 운영체제.** 지원 목록은 찾지 못했습니다. 패키지 파일상 Windows에서는 Python 3.12일 때만 레이아웃 모델 의존성이 설치됩니다.
+- Unstructured.io의 대안은 무엇인가요?
+- 로컬에서 쓰려면 Docling, Marker, MinerU, OpenDataLoader PDF, Xberg를 비교해 보세요. 각각 이 사이트에 리뷰가 있으며, 앞의 네 가지 차이는 위 표에 정리되어 있습니다.
+- pip install "unstructured[local-inference]"는 무엇을 하나요?
+- 현재 패키지 파일에서는 `unstructured[all-docs]`의 별칭으로, Whisper 음성 전사를 포함한 모든 형식의 추가 패키지를 설치합니다.
+- Unstructured는 Markdown을 출력할 수 있나요?
+- 네. JSON 내보내기 외에 `elements_to_md` 함수가 있습니다.
+- 라이브러리는 Apache 2.0으로 무료입니다. 호스팅 서비스는 Personal 플랜의 1회성 시작 크레딧을 다 쓰면 유료입니다.
+- [GitHub의 Unstructured](https://github.com/Unstructured-IO/unstructured) — README, 라이선스, 릴리스 0.27.39, 저장소 활동(2026-12-20 조회).
+- [PyPI의 unstructured](https://pypi.org/project/unstructured/) — 패키지 버전 0.27.39과 Python 요구 사항(2026-12-20 조회).
+- [오픈소스 개요](https://docs.unstructured.io/open-source/introduction/overview) — 제한, 유료 API와의 비교, Transform MCP 서버(2026-12-20 조회).
+- [파티셔닝 문서](https://docs.unstructured.io/open-source/core-functionality/partitioning) — 지원 파일 형식, 전략, 옵션(2026-12-20 조회).
+- [문서 요소와 메타데이터](https://docs.unstructured.io/open-source/concepts/document-elements) — 요소 유형, 좌표, `text_as_html`(2026-12-20 조회).
+- [통합](https://docs.unstructured.io/open-source/integrations) — LangChain, LlamaIndex 등 스테이징 통합(2026-12-20 조회).
+- [가격](https://unstructured.io/pricing) — Personal, Team, Business 플랜(2026-12-20 조회).
+- [개인정보 처리방침](https://unstructured.io/privacy-policy)과 [웹사이트 이용 약관](https://unstructured.io/terms-and-conditions) — 회사 이름과 주소(2026-12-20 조회).
+- [보안 권고](https://github.com/Unstructured-IO/unstructured/security/advisories) — 위에서 언급한 취약점과 수정 버전(2026-12-20 조회).
+- [릴리스](https://github.com/Unstructured-IO/unstructured/releases), [pyproject.toml](https://github.com/Unstructured-IO/unstructured/blob/main/pyproject.toml), [tokenize.py](https://github.com/Unstructured-IO/unstructured/blob/main/unstructured/nlp/tokenize.py), [text_type.py](https://github.com/Unstru
+- [Issoh: 일본어 문서에서의 Unstructured](https://www.issoh.co.jp/md/tech/20607) — 제3자의 일본어 보고(2026-12-20 열람).
