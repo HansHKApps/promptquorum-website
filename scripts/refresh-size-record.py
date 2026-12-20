@@ -3,10 +3,12 @@
 
 usage: python3 scripts/refresh-size-record.py <batch> <page-url> <base-ref> [end-ref=HEAD] [clicks-28d-before]
 
-English block only. Counts words inside string literals. A rewritten sentence counts
+English block only. A hub is named by its URL (/local-llms). Counts words inside string literals. A rewritten sentence counts
 as both removed and added. One row per batch and page; re-running replaces the row.
 """
 import csv, datetime, difflib, os, re, subprocess, sys
+sys.path.insert(0, 'scripts')
+import hub_text
 
 OUT = 'docs/seo-tracking/refresh-size.csv'
 COLS = ['date', 'batch', 'page', 'words_before', 'words_after', 'words_added', 'words_removed',
@@ -40,8 +42,12 @@ def main():
     batch, url, base = sys.argv[1:4]
     end = sys.argv[4] if len(sys.argv) > 4 else 'HEAD'
     clicks = sys.argv[5] if len(sys.argv) > 5 else ''
-    path = article(url, end)
-    a, b = words(git('show', f'{base}:{path}')), words(git('show', f'{end}:{path}'))
+    hub = url.strip('/')
+    if hub in hub_text.CLUSTERS:
+        a, b = hub_text.words(hub, base), hub_text.words(hub, end)
+    else:
+        path = article(url, end)
+        a, b = words(git('show', f'{base}:{path}')), words(git('show', f'{end}:{path}'))
     if not a or not b:
         sys.exit(f'refresh-size: no English text for {url}')
     added = removed = 0

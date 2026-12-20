@@ -525,7 +525,7 @@
       "images": []
     },
     "llm-quantization-explained": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-20",
       "lastFactChecked": "2026-12-12",
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -852,7 +852,7 @@
       "images": []
     },
     "nextchat-review": {
-      "dateModified": "2026-11-07",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -942,7 +942,7 @@
       "images": []
     },
     "lobechat-bigagi-nextchat-pageassist-chatbox-compared": {
-      "dateModified": "2026-11-07",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -2105,7 +2105,7 @@
       "images": []
     },
     "best-ai-coding-assistant-local-llm": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-17",
       "hasSections": true,
@@ -3418,7 +3418,7 @@
       "images": []
     },
     "soc2-iso27001-self-hosted-llm-compliance": {
-      "dateModified": "2026-11-07",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -3937,8 +3937,8 @@
       "images": []
     },
     "seo-meets-ai": {
-      "dateModified": "2026-11-02",
-      "lastFactChecked": "2026-11-02 against Google Search Central, OpenAI, Anthropic and Perplexity crawler documentation, SE Ranking (June 2026) and WebFX (March 2026)",
+      "dateModified": "2026-12-19",
+      "lastFactChecked": "2026-12-19 against Google Search Central, OpenAI, Anthropic and Perplexity crawler documentation, SE Ranking (June 2026) and WebFX (March 2026)",
       "publishDate": "2026-03-23",
       "hasSections": true,
       "langs": [
@@ -4405,8 +4405,8 @@
       "images": []
     },
     "prompt-chaining": {
-      "dateModified": "2026-11-06",
-      "lastFactChecked": "2026-11-02 — Anthropic workflow description, Claude prompting guide, LangChain documentation and the Wu et al. and Khattab et al. papers re-checked against the primary sources",
+      "dateModified": "2026-12-19",
+      "lastFactChecked": "2026-12-19 — model IDs, Anthropic workflow guide, Claude prompting guide, LangChain documentation and migration guide, and the Wu et al. abstract checked against the primary sources",
       "publishDate": "2026-03-26",
       "hasSections": true,
       "langs": [
@@ -4880,8 +4880,8 @@
       "images": []
     },
     "prompt-review-workflow-for-teams": {
-      "dateModified": "2026-10-27",
-      "lastFactChecked": "2026-10-27 — Braintrust, PromptLayer, Vellum, GitHub branch protection and every cited source re-checked",
+      "dateModified": "2026-12-20",
+      "lastFactChecked": "2026-12-20 — PromptLayer, Braintrust, GitHub protected branches, OWASP LLM01 and EU AI Act dates re-checked",
       "publishDate": "2026-04-29",
       "hasSections": true,
       "langs": [
@@ -5634,7 +5634,7 @@
       ]
     },
     "best-ai-courses-certifications-2026": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -5753,7 +5753,7 @@
       ]
     },
     "best-local-llm-apps-android-2026": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -5798,7 +5798,7 @@
       "images": []
     },
     "best-local-llm-apps-iphone-2026": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -5837,7 +5837,7 @@
       ]
     },
     "local-ai-on-iphone-guide": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -5966,7 +5966,7 @@
       "images": []
     },
     "continue-dev-vs-cline-vs-aider-local": {
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6288,7 +6288,7 @@
       ]
     },
     "local-llm-with-logseq-and-joplin": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -6306,11 +6306,11 @@
       "images": [
         {
           "url": "/images/local-llm-logseq-joplin-tool-comparison-en.svg",
-          "title": "Logseq + logseq-copilot vs Joplin + Jarvis: Joplin is the only one with RAG-backed embedding search (nomic-embed-text, mxbai-embed-large), while both lack mobile AI plugin support in 2026."
+          "title": "Local AI in Logseq and Joplin: built-in AI and Jarvis versus an MCP server and plugins."
         },
         {
           "url": "/images/local-llm-logseq-joplin-notion-privacy-flow-en.svg",
-          "title": "Notion AI sends note content to Notion's cloud and its model providers on every request; Logseq + logseq-copilot and Joplin + Jarvis route the same request to Ollama at localhost:11434/v1, so content never leaves the device."
+          "title": "With Ollama on localhost, Logseq or Joplin keep the AI step local; Notion AI uses the cloud."
         }
       ]
     },
@@ -7056,7 +7056,7 @@
       ]
     },
     "cursor-vs-windsurf-vs-copilot-cline-2026": {
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-08-27",
       "hasSections": true,
@@ -7223,7 +7223,7 @@
       "images": []
     },
     "wechat-bot-local-llm-personal-assistant-2026": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -7241,11 +7241,11 @@
       "images": [
         {
           "url": "/images/wechat-bot-architecture-flow-en.svg",
-          "title": "WeChat bot architecture: a WeChat message triggers WeChatFerry (Windows DLL injection), routed through a Python bridge to Ollama running Qwen3:8b, with a reply in roughly 3–15 seconds depending on hardware — every stage runs locally, with no cloud API call."
+          "title": "WeChat bot architecture: a WeChat message triggers WeChatFerry (Windows DLL injection), routed through a Python bridge to Ollama running Qwen3:8b, with a reply in roughly 3–15 seconds depending on hardware — every stage runs locally, with no cloud API call. These speeds are unmeasured estimates; long replies can take a minute or more on CPU."
         },
         {
           "url": "/images/wechat-bot-model-speed-chinese-en.svg",
-          "title": "Estimated CPU speed by model for Chinese WeChat replies: Qwen3:4b is the lightest option, Qwen3:8b balances quality and speed at roughly 3–5 tok/s, Llama3.1:8b runs at a similar speed with weaker Chinese support, and Qwen3:14b is highest quality at roughly 1–2 tok/s on CPU."
+          "title": "Estimated CPU speed by model for Chinese WeChat replies: Qwen3:4b is the lightest option, Qwen3:8b balances quality and speed at roughly 3–5 tok/s, Llama3.1:8b runs at a similar speed with weaker Chinese support, and Qwen3:14b is highest quality at roughly 1–2 tok/s on CPU. These speeds are unmeasured estimates; long replies can take a minute or more on CPU."
         }
       ]
     },
@@ -7277,7 +7277,7 @@
       ]
     },
     "local-ai-behind-firewall-offline-2026": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-05-26",
       "hasSections": true,
@@ -8758,7 +8758,7 @@
       "images": []
     },
     "us-state-ai-employment-laws-compliance": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -9064,7 +9064,7 @@
       "images": []
     },
     "continue-dev-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -9082,7 +9082,7 @@
       "images": []
     },
     "cline-review": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -9316,7 +9316,7 @@
       "images": []
     },
     "local-pdf-parsers-compared": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -11062,7 +11062,7 @@
       "images": []
     },
     "vanta-client-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-12-12",
       "hasSections": true,
@@ -11278,7 +11278,7 @@
       "images": []
     },
     "dayflow-review": {
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -11494,7 +11494,7 @@
       "images": []
     },
     "cocoindex-review": {
-      "dateModified": "2026-11-08",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-08",
       "hasSections": true,
@@ -11602,7 +11602,7 @@
       "images": []
     },
     "unstructured-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -11836,7 +11836,7 @@
       "images": []
     },
     "evershelf-review": {
-      "dateModified": "2026-11-01",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-01",
       "hasSections": true,
@@ -12160,7 +12160,7 @@
       "images": []
     },
     "llm-studio-go-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -12322,7 +12322,7 @@
       "images": []
     },
     "murmur-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -12340,7 +12340,7 @@
       "images": []
     },
     "fullmoon-review": {
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -12358,7 +12358,7 @@
       "images": []
     },
     "reins-review": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -12376,7 +12376,7 @@
       "images": []
     },
     "conduit-review": {
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -12394,7 +12394,7 @@
       "images": []
     },
     "phantasm-review": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-11-13",
       "hasSections": true,
@@ -12538,7 +12538,7 @@
       "images": []
     },
     "screenpipe-review": {
-      "dateModified": "2026-11-16",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-16",
       "hasSections": true,
@@ -12790,7 +12790,7 @@
       "images": []
     },
     "skales-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -12808,7 +12808,7 @@
       "images": []
     },
     "halo-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -12826,7 +12826,7 @@
       "images": []
     },
     "yovoice-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -12862,7 +12862,7 @@
       "images": []
     },
     "open-science-desktop-review": {
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-17",
       "hasSections": true,
@@ -13060,7 +13060,7 @@
       "images": []
     },
     "lyonesse-review": {
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-10-26",
       "hasSections": true,
@@ -13492,7 +13492,7 @@
       "images": []
     },
     "kernelai-review": {
-      "dateModified": "2026-10-24",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-24",
       "hasSections": true,
@@ -13564,7 +13564,7 @@
       "images": []
     },
     "chaterminal-review": {
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-26",
       "hasSections": true,
@@ -13600,7 +13600,7 @@
       "images": []
     },
     "compass-local-ai-review": {
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-10-26",
       "hasSections": true,
@@ -13618,7 +13618,7 @@
       "images": []
     },
     "cloak-local-ai-review": {
-      "dateModified": "2026-10-30",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-10-30",
       "hasSections": true,
@@ -14122,7 +14122,7 @@
       "images": []
     },
     "aquavoice-review": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-10-03",
       "hasSections": true,
@@ -14158,7 +14158,7 @@
       "images": []
     },
     "kilo-code-review": {
-      "dateModified": "2026-12-12",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -15184,7 +15184,7 @@
       "images": []
     },
     "lastbrowser-review": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-11-06",
       "hasSections": true,
@@ -15472,7 +15472,7 @@
       "images": []
     },
     "swiftlm-review": {
-      "dateModified": "2026-10-20",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -16294,7 +16294,7 @@
       "images": []
     },
     "ollama128kContextModels": {
-      "dateModified": "2026-12-18",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16330,7 +16330,7 @@
       "images": []
     },
     "ollamaVsLmStudio": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -16771,7 +16771,7 @@
       "images": []
     },
     "cursorProVsContinueDev": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -16933,7 +16933,7 @@
       "images": []
     },
     "mistralSmall24bVsQwen14bVsLlama8b": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-23",
       "hasSections": true,
@@ -17527,7 +17527,7 @@
       "images": []
     },
     "ggufVsGptqVsAwq": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -17653,7 +17653,7 @@
       "images": []
     },
     "bestLocalLlmLegalMedicalPrivacy": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -17743,7 +17743,7 @@
       "images": []
     },
     "loraVsFullFineTuning": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -17905,7 +17905,7 @@
       "images": []
     },
     "promptCachingForLocalLlmExplained": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-07-15",
       "hasSections": true,
@@ -18247,7 +18247,7 @@
       "images": []
     },
     "localAiTrend2027PrivateRag": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -18355,7 +18355,7 @@
       "images": []
     },
     "localAiTrend2027NoCodeFineTuning": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -18506,7 +18506,7 @@
       ]
     },
     "smart-home-for-beginners-where-to-start": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18677,7 +18677,7 @@
       "images": []
     },
     "migrating-from-cloud-to-local-smart-home": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18803,7 +18803,7 @@
       ]
     },
     "ai-automations-local-llm": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -19235,7 +19235,7 @@
       "images": []
     },
     "eu-data-act-smart-home-2027": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-19",
       "lastFactChecked": null,
       "publishDate": "2026-07-16",
       "hasSections": true,
@@ -19759,7 +19759,7 @@
       "images": []
     },
     "balcony-solar-gulf-mena": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
@@ -19795,8 +19795,8 @@
       "images": []
     },
     "balcony-solar-south-korea": {
-      "dateModified": "2026-10-18",
-      "lastFactChecked": "2026-10-18",
+      "dateModified": "2026-12-19",
+      "lastFactChecked": "2026-12-19",
       "publishDate": "2026-10-18",
       "hasSections": true,
       "langs": [
@@ -20029,7 +20029,7 @@
       "images": []
     },
     "balcony-solar-japan-status-2027": {
-      "dateModified": "2026-10-31",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-07-18",
       "hasSections": true,
@@ -20083,7 +20083,7 @@
       "images": []
     },
     "where-balcony-solar-doesnt-exist-yet-2027": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-07-18",
       "hasSections": true,

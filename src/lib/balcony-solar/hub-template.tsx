@@ -7,6 +7,7 @@
 // Nothing here fetches data. Every article link comes from BALCONY_SOLAR_CATEGORIES, so the
 // hub-coverage validator (scripts/validate-hub-coverage.mjs) keeps working unchanged.
 
+import hubDates from '@/data/hub-dates.json'
 import type { ReactNode } from 'react'
 import { HubTemplate } from '@/components/hub-template/HubTemplate'
 import { HUB_EXPLORE_LABELS, HUB_SORT_LOCALE } from '@/components/hub-template/labels'
@@ -877,8 +878,8 @@ export function BalconySolarHubTemplate(source: BalconySolarHubTemplateSource) {
   })
 
   const jumpTones = [0, 1, 2, 3, 4, 5].map(cycleTone)
-  const reviewed = source.reviewedDate
-    ? { dateTime: source.reviewedDate, text: `${source.reviewedLabel} ${formatDisplayDate(source.reviewedDate, lang)}` }
+  const reviewed = hubDates['balcony-solar']
+    ? { dateTime: hubDates['balcony-solar'], text: `${source.reviewedLabel} ${formatDisplayDate(hubDates['balcony-solar'], lang)}` }
     : undefined
 
   return (

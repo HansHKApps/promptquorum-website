@@ -9,6 +9,7 @@
 // Content that has no home in the template (the data tables, regional context, figures, key takeaways,
 // cross-hub sidebars) is rendered server-side in the template's `footer` slot, so no text or link is lost.
 
+import hubDates from '@/data/hub-dates.json'
 import type { ReactNode } from 'react'
 import { AppLink as Link } from '@/components/AppLink'
 import { HubTemplate } from '@/components/hub-template/HubTemplate'
@@ -18,7 +19,6 @@ import type { HubTone } from '@/components/hub-template/palette'
 import type { HubFaqItem, HubItem, HubLatestCard, HubLink, HubStartCard, HubTile } from '@/components/hub-template/types'
 import { isNewArticle, isUpdatedArticle } from '@/lib/article-freshness'
 import { formatDisplayDate } from '@/lib/formatDisplayDate'
-import { latestDateModified } from '@/lib/hub-reviewed-date'
 import type { Lang } from '@/lib/i18n/constants'
 import { COMING_SOON_SLUGS } from './comingSoon'
 import {
@@ -324,7 +324,7 @@ export function LocalLlmsHubTemplate({ lang, titlesMap, datesMap, liveSlugs, ext
   const presentationPdf = HUB_PRESENTATION_PDF[lang] ?? (isKo ? KO_OVERRIDES.presentationPdf : HUB_PRESENTATION_PDF.en)
 
   const title = HUB_HERO_TITLE[lang] ?? HUB_HERO_TITLE.en
-  const reviewedDate = latestDateModified(Object.values(datesMap))
+  const reviewedDate = hubDates['local-llms']
   const reviewed = reviewedDate ? { dateTime: reviewedDate, text: `${copy.reviewed} ${formatDisplayDate(reviewedDate, lang)}` } : undefined
   const jumpTones = [0, 1, 2, 3, 4, 5].map(cycleTone)
 

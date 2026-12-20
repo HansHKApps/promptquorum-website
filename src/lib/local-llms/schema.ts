@@ -1,4 +1,5 @@
 import type { Language } from '@/lib/blog/blogContent'
+import hubDates from '@/data/hub-dates.json'
 import { translations } from '@/translations'
 import { toOutputLocale, type Lang } from '@/lib/i18n/constants'
 import { HUB_FAQS, HUB_FAQS_BOTTOM } from './hub-content'
@@ -85,7 +86,7 @@ const SCHEMA_DESCRIPTIONS: Record<FullSchemaLang, {
 }
 
 const HUB_PUBLISHED = '2026-04-01'
-const HUB_MODIFIED = '2026-10-23'
+const HUB_MODIFIED = hubDates['local-llms']
 
 /** JSON-LD for every language except EN and ES: all strings come from data the hub already renders. */
 function leanHubJsonLd(lang: Language, canonicalUrl: string) {

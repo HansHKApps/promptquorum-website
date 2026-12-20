@@ -8,6 +8,7 @@
 // "more answers" tile for published bites no category lists), filtered by the publish allowlist, so
 // the old hub's listing is kept and every published bite is reachable. All counts are computed.
 
+import hubDates from '@/data/hub-dates.json'
 import { HubTemplate } from '@/components/hub-template/HubTemplate'
 import { HUB_EXPLORE_LABELS, HUB_SORT_LOCALE } from '@/components/hub-template/labels'
 import { cycleTone } from '@/components/hub-template/palette'
@@ -853,8 +854,8 @@ export function PromptBitesHubTemplate({ lang, data, homeLabel }: PromptBitesHub
   })
 
   const jumpTones = [0, 1, 2, 3, 4, 5].map(cycleTone)
-  const reviewed = data.latestDateModified
-    ? { dateTime: data.latestDateModified, text: `${copy.reviewed} ${formatDisplayDate(data.latestDateModified, lang)}` }
+  const reviewed = hubDates['prompt-bites']
+    ? { dateTime: hubDates['prompt-bites'], text: `${copy.reviewed} ${formatDisplayDate(hubDates['prompt-bites'], lang)}` }
     : undefined
 
   return (

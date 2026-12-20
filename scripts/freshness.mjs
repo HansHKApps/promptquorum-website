@@ -4,7 +4,7 @@
  * Run manually: `npm run freshness`
  *
  * Scope: EN content, all clusters — local-llms, prompt-engineering, power-local-llm,
- * prompt-bites, balcony-solar, smart-home, and blog.
+ * prompt-bites, balcony-solar, smart-home, blog and the six cluster hubs.
  *
  * Blog is structurally different (blogContent.ts is one monolithic file with all
  * posts inline, not one file per article, and posts have no dateModified field) —
@@ -415,6 +415,26 @@ function loadBlogArticles() {
   return { articles, warnings }
 }
 
+// Hubs: the date is src/data/hub-dates.json (also shown on the page). Locales and the
+// "text changed after the date" warning come from git via scripts/hub_text.py.
+function loadHubs() {
+  const dates = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/hub-dates.json'), 'utf-8'))
+  const changed = JSON.parse(execSync('python3 scripts/hub_text.py dates', { cwd: ROOT, encoding: 'utf-8' }))
+  const articles = []
+  const warnings = []
+  for (const [hub, found] of Object.entries(changed)) {
+    const date = parseFlexibleDate(dates[hub]).date
+    const newest = Object.values(found).sort().pop()
+    if (newest > dates[hub]) {
+      warnings.push(`hubs/${hub}: text changed ${newest}, after its date ${dates[hub]} — update src/data/hub-dates.json`)
+    }
+    const locales = {}
+    for (const loc of LOCALES) locales[loc] = found[loc] ? new Date(found[loc] + 'T00:00:00Z') : 'missing'
+    articles.push({ cluster: 'hubs', slug: hub, urlPath: '/' + hub, date, dateSource: 'hub-dates', locales })
+  }
+  return { articles, warnings }
+}
+
 function loadArticles() {
   const articles = []
   const warnings = []
@@ -476,6 +496,10 @@ function loadArticles() {
   const blog = loadBlogArticles()
   articles.push(...blog.articles)
   warnings.push(...blog.warnings)
+
+  const hubs = loadHubs()
+  articles.push(...hubs.articles)
+  warnings.push(...hubs.warnings)
 
   return { articles, warnings }
 }

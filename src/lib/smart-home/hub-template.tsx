@@ -7,6 +7,7 @@
 // Nothing here fetches data. Every article link comes from SMART_HOME_CATEGORIES, so the
 // hub-coverage validator (scripts/validate-hub-coverage.mjs) keeps working unchanged.
 
+import hubDates from '@/data/hub-dates.json'
 import type { ReactNode } from 'react'
 import { HubTemplate } from '@/components/hub-template/HubTemplate'
 import { HUB_EXPLORE_LABELS, HUB_SORT_LOCALE } from '@/components/hub-template/labels'
@@ -827,8 +828,8 @@ export function SmartHomeHubTemplate(source: SmartHomeHubTemplateSource) {
   })
 
   const jumpTones = [0, 1, 2, 3, 4, 5].map(cycleTone)
-  const reviewed = source.reviewedDate
-    ? { dateTime: source.reviewedDate, text: `${source.reviewedLabel} ${formatDisplayDate(source.reviewedDate, lang)}` }
+  const reviewed = hubDates['smart-home']
+    ? { dateTime: hubDates['smart-home'], text: `${source.reviewedLabel} ${formatDisplayDate(hubDates['smart-home'], lang)}` }
     : undefined
 
   return (
