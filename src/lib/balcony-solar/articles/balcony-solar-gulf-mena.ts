@@ -69,7 +69,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-different',
         title: 'Why This Region Is Different',
         content: [
-          '**The UAE ties every grid connection to prior utility approval, while Saudi Arabia regulates self-consumption from 1 kW upwards.** Neither rule was written for a kit that plugs into a wall socket. That leaves no confirmed legal route for a plug-in device in the UAE without approval, and no rule either way in Saudi Arabia below 1 kW.',
+          '**The UAE ties every grid connection to prior utility approval, while Saudi Arabia regulates self-consumption from 1 kW upwards.** Neither rule was written for a kit that plugs into a wall socket. In the UAE, no legal route for a plug-in device is confirmed. Below 1 kW, the SERA regulation sets no rule either way.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'In the Gulf, ask your electricity provider before connecting any solar device to home wiring: neither the UAE nor Saudi Arabia has a plug-in solar exemption.' },
@@ -82,7 +82,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**In the UAE, a grid-connected solar system needs approval before it is connected, and we found no documented exemption for small plug-in units.** Compliance guides name [Federal Decree-Law No. 17 of 2022](https://moei.gov.ae/en/media-center/news/21/11/2022/energy-and-infrastructure-announces-the-approval-of-a-federal-law-regulating-the-linkage) on distributed renewable units as the basis.',
           'The utility depends on where you live: DEWA in Dubai (Shams Dubai programme), TAQA Distribution in Abu Dhabi and Al Ain (the former ADDC and AADC), SEWA in Sharjah and Etihad Water and Electricity in the northern emirates.',
-          '**Penalties:** a [legal database copy of Cabinet Resolution No. 103 of 2022](https://lexaidxb.com/en/legislations/uae-1573) lists fines of AED 3,000 to 30,000 for not following the authority\'s requirements or the connection agreement, and AED 7,500 to 75,000 for acts that affect grid safety. Fines apply when a violation is not removed within the notice period, and can double on repetition. We could not read the official gazette text.',
+          '**Penalties:** a [legal database copy of Cabinet Resolution No. 103 of 2022](https://lexaidxb.com/en/legislations/uae-1573) lists fines of AED 3,000 to 30,000 for not following the authority\'s requirements or the connection agreement, and AED 7,500 to 75,000 for acts that affect grid safety. Fines apply when a violation is not removed within the notice period, and can double on repetition. We could not read the official gazette text. [SurgePV\'s guide](https://www.surgepv.com/solar-compliance/uae) also says DEWA and EtihadWE reserve the right to disconnect supply for unapproved connections.',
           '**Abu Dhabi:** the Department of Energy announced a [second phase of its Solar Energy Self-Supply Policy](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy) on 31 March 2026, extending it to villa owners and applicable residential buildings. The announcement does not describe plug-in devices or export terms, so ask TAQA Distribution.',
         ],
         callouts: [
@@ -100,7 +100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'northern-emirates',
         title: 'Northern Emirates (Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwain)',
         content: [
-          '**Homes in the northern emirates are served by [Etihad Water and Electricity](https://www.etihadwe.ae), which has its own distributed solar conditions.** One compliance guide reports a distributed solar programme open since September 2024 that credits exported kWh. We found nothing about plug-in kits, so request written approval before connecting anything.',
+          '**Homes in the northern emirates are served by [Etihad Water and Electricity](https://www.etihadwe.ae), which has its own distributed solar conditions.** One compliance guide reports a distributed solar programme open since September 2024 that credits exported kWh. We found nothing about plug-in kits, so request written approval before connecting anything. According to SurgePV, unused credits lapse at the end of the calendar year.',
         ],
       },
       saudiArabia: {
@@ -126,8 +126,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'Is balcony solar legal in Dubai?', a: 'Not without approval. A grid-connected solar system needs utility approval first, and we found no documented exemption for small plug-in units. Ask DEWA before connecting.' },
-          { q: 'Can I be fined for installing solar in the UAE without approval?', a: 'Yes, penalties exist. A legal database copy of Cabinet Resolution No. 103 of 2022 lists AED 3,000 to 30,000 for not following connection requirements, with higher ranges for acts that affect grid safety.' },
+          { q: 'Is balcony solar legal in Dubai?', a: 'No route for a plug-in device is confirmed. A grid-connected solar system needs utility approval first, and approval of a rooftop system does not mean a plug-in device is accepted. Ask DEWA before connecting anything.' },
+          { q: 'Can I be fined for installing solar in the UAE without approval?', a: 'Yes, penalties exist. A legal database copy of Cabinet Resolution No. 103 of 2022 lists AED 3,000 to 30,000 for not following connection requirements, with higher ranges for acts that affect grid safety. SurgePV also reports that supply may be disconnected.' },
           { q: 'Is a small plug-in solar device legal in Saudi Arabia?', a: 'Unclear below 1 kW. SERA\'s self-consumption regulation covers 1 kW to 50 MW, so smaller devices are outside it: neither confirmed as permitted nor expressly banned. Ask your electricity provider.' },
           { q: 'Do the UAE and Saudi Arabia have the same rules?', a: 'No. The UAE requires approval before grid connection. Saudi Arabia has a detailed self-consumption regulation that starts at 1 kW and does not address smaller devices.' },
           { q: 'Which UAE utility do I contact?', a: 'DEWA in Dubai, TAQA Distribution in Abu Dhabi and Al Ain, SEWA in Sharjah, and Etihad Water and Electricity in Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain.' },
@@ -234,7 +234,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-different',
         title: 'Por qué esta región es diferente',
         content: [
-          '**Los EAU condicionan toda conexión a la red a una aprobación previa, mientras que Arabia Saudita regula el autoconsumo a partir de 1 kW.** Ninguna de las dos normas se pensó para un kit que se enchufa a la pared. En los EAU no hay vía legal confirmada sin aprobación; en Arabia Saudita, por debajo de 1 kW no hay norma en ningún sentido.',
+          '**Los EAU condicionan toda conexión a la red a una aprobación previa, mientras que Arabia Saudita regula el autoconsumo a partir de 1 kW.** Ninguna de las dos normas se pensó para un kit que se enchufa a la pared. En los EAU no hay ninguna vía legal confirmada para un aparato enchufable; por debajo de 1 kW, el reglamento de SERA no dispone nada en ningún sentido.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'En el Golfo, pregunta a tu compañía eléctrica antes de conectar cualquier aparato solar a la instalación: ni los EAU ni Arabia Saudita tienen una exención para la solar enchufable.' },
@@ -247,7 +247,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**En los EAU, un sistema solar conectado a la red necesita aprobación previa, y no hemos encontrado ninguna exención documentada para pequeños aparatos enchufables.** Las guías de cumplimiento citan como base el [Decreto-Ley Federal n.º 17 de 2022](https://moei.gov.ae/en/media-center/news/21/11/2022/energy-and-infrastructure-announces-the-approval-of-a-federal-law-regulating-the-linkage) sobre unidades renovables distribuidas.',
           'La compañía depende de dónde vivas: DEWA en Dubái (programa Shams Dubai), TAQA Distribution en Abu Dabi y Al Ain (antes ADDC y AADC), SEWA en Sharjah y Etihad Water and Electricity en los emiratos del norte.',
-          '**Sanciones:** una [copia de la Resolución del Gabinete n.º 103 de 2022 en una base de datos jurídica](https://lexaidxb.com/en/legislations/uae-1573) recoge multas de 3.000 a 30.000 AED por incumplir los requisitos de la autoridad o el acuerdo de conexión, y de 7.500 a 75.000 AED por actos que afecten a la seguridad de la red. Se aplican si la infracción no se corrige en el plazo notificado y pueden duplicarse si se repite. No pudimos leer el texto del boletín oficial.',
+          '**Sanciones:** una [copia de la Resolución del Gabinete n.º 103 de 2022 en una base de datos jurídica](https://lexaidxb.com/en/legislations/uae-1573) recoge multas de 3.000 a 30.000 AED por incumplir los requisitos de la autoridad o el acuerdo de conexión, y de 7.500 a 75.000 AED por actos que afecten a la seguridad de la red. Se aplican si la infracción no se corrige en el plazo notificado y pueden duplicarse si se repite. No pudimos leer el texto del boletín oficial. La [guía de SurgePV](https://www.surgepv.com/solar-compliance/uae) añade que DEWA y EtihadWE se reservan el derecho de cortar el suministro ante conexiones no aprobadas.',
           '**Abu Dabi:** el Departamento de Energía anunció el 31 de marzo de 2026 una [segunda fase de su política de autoabastecimiento solar](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy), que la amplía a propietarios de villas y a edificios residenciales aplicables. El anuncio no menciona aparatos enchufables ni condiciones de vertido; pregunta a TAQA Distribution.',
         ],
         callouts: [
@@ -258,14 +258,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'sharjah',
         title: 'Sharjah (SEWA)',
         content: [
-          '**Sharjah es el emirato con el marco menos asentado: según las guías de cumplimiento revisadas, el programa general de SEWA para solar conectada a la red y medición neta en viviendas comunes sigue en desarrollo, sin portal público de solicitud.** El único acuerdo de medición neta documentado es un piloto en el desarrollo Sharjah Sustainable City (unas 280 villas), no abierto al público general. La ley federal de Energía Renovable Distribuida (Decreto-Ley Federal n.º 17 de 2022) exige la aprobación previa de la compañía eléctrica antes de energizar cualquier sistema conectado a la red, por lo que un dispositivo enchufable que alimente el circuito de una vivienda en Sharjah sin aprobación escrita de SEWA conlleva el mismo riesgo que en el resto de los EAU. Un dispositivo sin ningún punto de conexión a la red (una instalación realmente aislada) no necesitaría, según los informes, aprobación de SEWA, aunque puede seguir aplicándose un permiso del Municipio de Sharjah a las instalaciones fijas. SEWA publica poco que podamos verificar: confirme por escrito antes de conectar nada.',
+          '**Sharjah es el emirato con el marco menos asentado: según las guías de cumplimiento revisadas, el programa general de SEWA para solar conectada a la red y medición neta en viviendas comunes sigue en desarrollo, sin portal público de solicitud.** El único acuerdo de medición neta documentado es un piloto en el desarrollo Sharjah Sustainable City (unas 280 villas), no abierto al público general. La ley federal de Energía Renovable Distribuida (Decreto-Ley Federal n.º 17 de 2022) exige la aprobación previa de la compañía eléctrica antes de energizar cualquier sistema conectado a la red, por lo que un dispositivo enchufable que alimente el circuito de una vivienda en Sharjah sin aprobación escrita de SEWA conlleva el mismo riesgo que en el resto de los EAU. Un dispositivo sin ningún punto de conexión a la red (una instalación realmente aislada) no necesitaría, según los informes, aprobación de SEWA, aunque puede seguir aplicándose un permiso del Municipio de Sharjah a las instalaciones fijas. SEWA publica poco que podamos verificar: confirma por escrito antes de conectar nada.',
         ],
       },
       northernEmirates: {
         id: 'northern-emirates',
         title: 'Emiratos del norte (Ajmán, Um al Qaywayn, Ras al Jaima, Fuyaira)',
         content: [
-          '**Las viviendas de los emiratos del norte dependen de [Etihad Water and Electricity](https://www.etihadwe.ae), con condiciones propias para la solar distribuida.** Una guía de cumplimiento informa de un programa abierto desde septiembre de 2024 que abona los kWh vertidos. No encontramos nada sobre kits enchufables: pide aprobación por escrito antes de conectar.',
+          '**Las viviendas de los emiratos del norte dependen de [Etihad Water and Electricity](https://www.etihadwe.ae), con condiciones propias para la solar distribuida.** Una guía de cumplimiento informa de un programa abierto desde septiembre de 2024 que abona los kWh vertidos. No encontramos nada sobre kits enchufables: pide aprobación por escrito antes de conectar. Según SurgePV, el saldo no utilizado caduca al final del año natural.',
         ],
       },
       saudiArabia: {
@@ -291,16 +291,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Es legal la solar de balcón en Dubái?', a: 'No sin aprobación. Un sistema conectado a la red necesita primero el visto bueno de la compañía y no hemos encontrado exención para pequeños aparatos. Consulta a DEWA antes de conectar.' },
-          { q: '¿Me pueden multar por instalar solar en los EAU sin aprobación?', a: 'Sí, hay sanciones. Una copia en una base de datos jurídica de la Resolución del Gabinete n.º 103 de 2022 recoge de 3.000 a 30.000 AED por incumplir los requisitos de conexión, y más si se afecta a la seguridad de la red.' },
+          { q: '¿Es legal la solar de balcón en Dubái?', a: 'No hay ninguna vía confirmada para un aparato enchufable. Un sistema conectado a la red necesita primero la aprobación de la compañía, y que se apruebe una instalación de tejado no significa que se acepte un aparato enchufable. Consulta a DEWA antes de conectar nada.' },
+          { q: '¿Me pueden multar por instalar solar en los EAU sin aprobación?', a: 'Sí, hay sanciones. Una copia en una base de datos jurídica de la Resolución del Gabinete n.º 103 de 2022 recoge de 3.000 a 30.000 AED por incumplir los requisitos de conexión, y más si se afecta a la seguridad de la red. SurgePV señala además que se puede cortar el suministro.' },
           { q: '¿Es legal un pequeño aparato solar enchufable en Arabia Saudita?', a: 'Por debajo de 1 kW no está claro. El reglamento de SERA cubre de 1 kW a 50 MW, así que los aparatos menores ni están confirmados como permitidos ni prohibidos expresamente. Pregunta a tu compañía.' },
           { q: '¿Tienen los EAU y Arabia Saudita las mismas normas?', a: 'No. Los EAU exigen aprobación antes de conectar a la red. Arabia Saudita tiene un reglamento detallado de autoconsumo desde 1 kW que no trata los aparatos menores.' },
           { q: '¿A qué compañía de los EAU debo contactar?', a: 'DEWA en Dubái, TAQA Distribution en Abu Dabi y Al Ain, SEWA en Sharjah y Etihad Water and Electricity en Ajmán, Um al Qaywayn, Ras al Jaima y Fuyaira.' },
           { q: '¿Se vende siquiera hardware de energía solar de balcón en la región del Golfo?', a: 'No se encontraron precios específicos de kits solares enchufables para el mercado del Golfo durante la investigación de esta guía — esta categoría de producto no parece estar comercialmente establecida todavía en ninguno de los dos mercados.' },
           { q: '¿Puedo instalar sin más un sistema de menos de 1 kW en Arabia Saudita?', a: 'No podemos decir que sea seguro ni que esté permitido. Que no esté regulado no significa que esté aprobado, y la seguridad eléctrica sigue importando. Pregunta primero a tu proveedor.' },
           { q: '¿Han cambiado hace poco las normas solares saudíes?', a: 'Sí. El nuevo reglamento de autoconsumo de SERA se publicó en noviembre de 2026: límite superior de 50 MW, solo notificación de 1 a 11 kW y abono residencial de 0,07 SAR por kWh.' },
-          { q: '¿Es legal la energía solar de balcón en Sharjah?', a: 'No hay una vía legal confirmada: SEWA no tiene un proceso público de solicitud para viviendas comunes, y la ley federal de Energía Renovable Distribuida exige la aprobación previa de la compañía para cualquier sistema conectado a la red. Consulte a SEWA por escrito antes de conectar nada.' },
-          { q: '¿Tiene SEWA un programa de medición neta?', a: 'Según las guías de cumplimiento revisadas, solo un piloto en Sharjah Sustainable City; un programa general para viviendas comunes se describía como aún en desarrollo. Una página de consultoría afirma lo contrario sin citar una fuente oficial, así que confírmelo directamente con SEWA.' },
+          { q: '¿Es legal la energía solar de balcón en Sharjah?', a: 'No hay una vía legal confirmada: SEWA no tiene un proceso público de solicitud para viviendas comunes, y la ley federal de Energía Renovable Distribuida exige la aprobación previa de la compañía para cualquier sistema conectado a la red. Consulta a SEWA por escrito antes de conectar nada.' },
+          { q: '¿Tiene SEWA un programa de medición neta?', a: 'Según las guías de cumplimiento revisadas, solo un piloto en Sharjah Sustainable City; un programa general para viviendas comunes se describía como aún en desarrollo. Una página de consultoría afirma lo contrario sin citar una fuente oficial, así que confírmalo directamente con SEWA.' },
           { q: '¿Necesito aprobación para un dispositivo solar aislado de la red en Sharjah?', a: 'La aprobación de la compañía se aplica a los sistemas conectados a la red; según los informes, un dispositivo sin conexión al suministro eléctrico del edificio no necesita aprobación de SEWA, aunque puede aplicarse un permiso del Municipio de Sharjah a las instalaciones fijas.' },
           { q: '¿Puede un inquilino instalar solar en Arabia Saudita?', a: 'Según el reglamento de autoconsumo, debes ser propietario o tener un derecho de uso que permita expresamente la instalación. Consigue antes el permiso escrito del propietario.' },
           { q: '¿Se permite la solar de balcón en los emiratos del norte?', a: 'No encontramos ninguna norma sobre kits enchufables. Etihad Water and Electricity tiene condiciones de solar distribuida: pide su aprobación por escrito antes de conectar.' },
@@ -400,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-different',
         title: 'Por que essa região é diferente',
         content: [
-          '**Os EAU condicionam toda conexão à rede a uma aprovação prévia, enquanto a Arábia Saudita regula o autoconsumo a partir de 1 kW.** Nenhuma das regras foi escrita para um kit que se liga à tomada. Nos EAU não há caminho legal confirmado sem aprovação; na Arábia Saudita, abaixo de 1 kW não há regra nenhuma.',
+          '**Os EAU condicionam toda conexão à rede a uma aprovação prévia, enquanto a Arábia Saudita regula o autoconsumo a partir de 1 kW.** Nenhuma das regras foi escrita para um kit que se liga à tomada. Nos EAU não há caminho legal confirmado para um aparelho de tomada; abaixo de 1 kW, o regulamento da SERA não dispõe nada em nenhum sentido.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'No Golfo, pergunte à sua distribuidora de energia antes de ligar qualquer aparelho solar à instalação: nem os EAU nem a Arábia Saudita isentam o solar de tomada.' },
@@ -413,7 +413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Nos EAU, um sistema solar conectado à rede precisa de aprovação prévia, e não encontramos isenção documentada para pequenos aparelhos de tomada.** Guias de conformidade citam como base o [Decreto-Lei Federal n.º 17 de 2022](https://moei.gov.ae/en/media-center/news/21/11/2022/energy-and-infrastructure-announces-the-approval-of-a-federal-law-regulating-the-linkage) sobre unidades renováveis distribuídas.',
           'A concessionária depende de onde você mora: DEWA em Dubai (programa Shams Dubai), TAQA Distribution em Abu Dhabi e Al Ain (antigas ADDC e AADC), SEWA em Sharjah e Etihad Water and Electricity nos emirados do norte.',
-          '**Multas:** uma [cópia da Resolução do Gabinete n.º 103 de 2022 em uma base jurídica](https://lexaidxb.com/en/legislations/uae-1573) lista multas de AED 3.000 a 30.000 por não cumprir as exigências da autoridade ou o contrato de conexão, e de AED 7.500 a 75.000 por atos que afetem a segurança da rede. Aplicam-se se a infração não for corrigida no prazo notificado e podem dobrar em caso de repetição. Não conseguimos ler o texto do diário oficial.',
+          '**Multas:** uma [cópia da Resolução do Gabinete n.º 103 de 2022 em uma base jurídica](https://lexaidxb.com/en/legislations/uae-1573) lista multas de AED 3.000 a 30.000 por não cumprir as exigências da autoridade ou o contrato de conexão, e de AED 7.500 a 75.000 por atos que afetem a segurança da rede. Aplicam-se se a infração não for corrigida no prazo notificado e podem dobrar em caso de repetição. Não conseguimos ler o texto do diário oficial. O [guia da SurgePV](https://www.surgepv.com/solar-compliance/uae) acrescenta que DEWA e EtihadWE se reservam o direito de cortar o fornecimento em caso de conexões não aprovadas.',
           '**Abu Dhabi:** o Departamento de Energia anunciou em 31 de março de 2026 a [segunda fase da política de autoabastecimento solar](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy), que a estende a donos de vilas e a edifícios residenciais aplicáveis. O anúncio não fala de aparelhos de tomada nem de condições de injeção; pergunte à TAQA Distribution.',
         ],
         callouts: [
@@ -431,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'northern-emirates',
         title: 'Emirados do norte (Ajman, Umm al-Quwain, Ras al-Khaimah, Fujairah)',
         content: [
-          '**As residências dos emirados do norte são atendidas pela [Etihad Water and Electricity](https://www.etihadwe.ae), que tem condições próprias para solar distribuído.** Um guia de conformidade relata um programa aberto desde setembro de 2024 que credita os kWh injetados. Nada encontramos sobre kits de tomada; peça aprovação por escrito antes de conectar.',
+          '**As residências dos emirados do norte são atendidas pela [Etihad Water and Electricity](https://www.etihadwe.ae), que tem condições próprias para solar distribuído.** Um guia de conformidade relata um programa aberto desde setembro de 2024 que credita os kWh injetados. Nada encontramos sobre kits de tomada; peça aprovação por escrito antes de conectar. Segundo a SurgePV, os créditos não usados expiram no fim do ano civil.',
         ],
       },
       saudiArabia: {
@@ -457,8 +457,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'Solar de varanda é legal em Dubai?', a: 'Não sem aprovação. Sistemas ligados à rede precisam primeiro do aval da concessionária e não encontramos isenção para pequenos aparelhos. Consulte a DEWA antes de conectar.' },
-          { q: 'Posso ser multado nos EAU por instalar solar sem aprovação?', a: 'Sim, há penalidades. Uma cópia em base jurídica da Resolução do Gabinete n.º 103 de 2022 lista de AED 3.000 a 30.000 por descumprir requisitos de conexão, e mais se a segurança da rede for afetada.' },
+          { q: 'Solar de varanda é legal em Dubai?', a: 'Não há caminho confirmado para um aparelho de tomada. Um sistema ligado à rede precisa antes da aprovação da concessionária, e a aprovação de um sistema de telhado não significa que um aparelho de tomada seja aceito. Consulte a DEWA antes de conectar.' },
+          { q: 'Posso ser multado nos EAU por instalar solar sem aprovação?', a: 'Sim, há penalidades. Uma cópia em base jurídica da Resolução do Gabinete n.º 103 de 2022 lista de AED 3.000 a 30.000 por descumprir requisitos de conexão, e mais se a segurança da rede for afetada. A SurgePV informa ainda que o fornecimento pode ser cortado.' },
           { q: 'Um pequeno aparelho solar de tomada é legal na Arábia Saudita?', a: 'Abaixo de 1 kW não está claro. O regulamento da SERA cobre de 1 kW a 50 MW; aparelhos menores não estão confirmados como permitidos nem expressamente proibidos. Pergunte à distribuidora.' },
           { q: 'EAU e Arábia Saudita têm as mesmas regras?', a: 'Não. Os EAU exigem aprovação antes da conexão à rede. A Arábia Saudita tem um regulamento detalhado de autoconsumo a partir de 1 kW que não trata aparelhos menores.' },
           { q: 'Qual concessionária dos EAU devo contatar?', a: 'DEWA em Dubai, TAQA Distribution em Abu Dhabi e Al Ain, SEWA em Sharjah e Etihad Water and Electricity em Ajman, Umm al-Quwain, Ras al-Khaimah e Fujairah.' },
@@ -566,7 +566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-different',
         title: 'لماذا تختلف هذه المنطقة',
         content: [
-          '**تربط الإمارات كل توصيل بالشبكة بموافقة مسبقة، بينما تنظّم السعودية الاستهلاك الذاتي ابتداءً من 1 كيلوواط.** ولم تُكتب أيٌّ من القاعدتين لجهاز يوصَل بمقبس الحائط. ففي الإمارات لا مسار قانونياً مؤكداً دون موافقة، وفي السعودية لا قاعدة أصلاً لما دون 1 كيلوواط.',
+          '**تربط الإمارات كل توصيل بالشبكة بموافقة مسبقة، بينما تنظّم السعودية الاستهلاك الذاتي ابتداءً من 1 كيلوواط.** ولم تُكتب أيٌّ من القاعدتين لجهاز يوصَل بمقبس الحائط. ففي الإمارات لا يوجد مسار قانوني مؤكد لجهاز يوصَل بالمقبس، أما ما دون 1 كيلوواط فلا تنص لائحة الهيئة بشأنه على حكم بالسماح أو المنع.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'في الخليج، اسأل مزوّد الكهرباء قبل ربط أي جهاز شمسي بتمديدات المنزل: لا الإمارات ولا السعودية تستثني أجهزة التوصيل بالمقبس.' },
@@ -579,7 +579,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**في الإمارات يحتاج النظام الشمسي المربوط بالشبكة إلى موافقة مسبقة، ولم نعثر على استثناء موثّق للأجهزة الصغيرة الموصولة بالمقبس.** وتذكر أدلة الامتثال أن الأساس هو [المرسوم بقانون اتحادي رقم 17 لسنة 2022](https://moei.gov.ae/en/media-center/news/21/11/2022/energy-and-infrastructure-announces-the-approval-of-a-federal-law-regulating-the-linkage) بشأن وحدات الطاقة المتجددة الموزَّعة.',
           'تتحدد الشركة المختصة بحسب مكان سكنك: ديوا في دبي (برنامج شمس دبي)، وطاقة للتوزيع في أبوظبي والعين (أدك وأادك سابقاً)، وسيوا في الشارقة، والاتحاد للماء والكهرباء في الإمارات الشمالية.',
-          '**الغرامات:** تورد [نسخة من قرار مجلس الوزراء رقم 103 لسنة 2022 في قاعدة بيانات قانونية](https://lexaidxb.com/en/legislations/uae-1573) غرامات من 3,000 إلى 30,000 درهم لعدم الالتزام باشتراطات الجهة المختصة أو اتفاقية الربط، ومن 7,500 إلى 75,000 درهم للأفعال التي تمس سلامة الشبكة. وتُطبَّق إذا لم تُزَل المخالفة خلال المهلة المحددة في الإنذار، وقد تتضاعف عند التكرار. ولم نتمكن من قراءة نص الجريدة الرسمية.',
+          '**الغرامات:** تورد [نسخة من قرار مجلس الوزراء رقم 103 لسنة 2022 في قاعدة بيانات قانونية](https://lexaidxb.com/en/legislations/uae-1573) غرامات من 3,000 إلى 30,000 درهم لعدم الالتزام باشتراطات الجهة المختصة أو اتفاقية الربط، ومن 7,500 إلى 75,000 درهم للأفعال التي تمس سلامة الشبكة. وتُطبَّق إذا لم تُزَل المخالفة خلال المهلة المحددة في الإنذار، وقد تتضاعف عند التكرار. ولم نتمكن من قراءة نص الجريدة الرسمية. ويذكر [دليل SurgePV](https://www.surgepv.com/solar-compliance/uae) أيضاً أن ديوا والاتحاد للماء والكهرباء تحتفظان بحق فصل التيار عند الربط غير المعتمد.',
           '**أبوظبي:** أعلنت دائرة الطاقة في 31 مارس 2026 [المرحلة الثانية من سياسة التزويد الذاتي بالطاقة الشمسية](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy)، وتشمل أصحاب الفلل والمباني السكنية المؤهلة. ولا يذكر الإعلان أجهزة التوصيل بالمقبس ولا شروط التصدير، فاسأل طاقة للتوزيع.',
         ],
         callouts: [
@@ -597,7 +597,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'northern-emirates',
         title: 'الإمارات الشمالية (عجمان وأم القيوين ورأس الخيمة والفجيرة)',
         content: [
-          '**تتولى [الاتحاد للماء والكهرباء](https://www.etihadwe.ae) تزويد منازل الإمارات الشمالية، ولها اشتراطاتها الخاصة بأنظمة الطاقة الشمسية الموزَّعة.** ويشير أحد أدلة الامتثال إلى برنامج مفتوح منذ سبتمبر 2024 يقيّد رصيداً بالكيلوواط ساعة المصدَّرة. ولم نجد شيئاً عن أجهزة التوصيل بالمقبس، فاطلب موافقة خطية قبل الربط. واشتراطات أسطح المباني الجديدة مسألة بلدية تُراجَع مع بلدية الإمارة.',
+          '**تتولى [الاتحاد للماء والكهرباء](https://www.etihadwe.ae) تزويد منازل الإمارات الشمالية، ولها اشتراطاتها الخاصة بأنظمة الطاقة الشمسية الموزَّعة.** ويشير أحد أدلة الامتثال إلى برنامج مفتوح منذ سبتمبر 2024 يقيّد رصيداً بالكيلوواط ساعة المصدَّرة. ولم نجد شيئاً عن أجهزة التوصيل بالمقبس، فاطلب موافقة خطية قبل الربط. وبحسب SurgePV، يسقط الرصيد غير المستخدم بنهاية السنة الميلادية.',
         ],
       },
       saudiArabia: {
@@ -623,8 +623,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-          { q: 'هل الطاقة الشمسية للشرفة قانونية في دبي؟', a: 'ليست كذلك دون موافقة. يحتاج النظام المربوط بالشبكة إلى موافقة مسبقة، ولم نعثر على استثناء للأجهزة الصغيرة. اسأل ديوا قبل التوصيل.' },
-          { q: 'هل يمكن تغريمي في الإمارات لتركيب طاقة شمسية دون موافقة؟', a: 'نعم، هناك غرامات. تورد نسخة في قاعدة بيانات قانونية من قرار مجلس الوزراء رقم 103 لسنة 2022 مبالغ من 3,000 إلى 30,000 درهم لمخالفة اشتراطات الربط، وأكثر إذا تأثرت سلامة الشبكة.' },
+          { q: 'هل الطاقة الشمسية للشرفة قانونية في دبي؟', a: 'لا يوجد مسار مؤكد لجهاز يوصَل بالمقبس. يحتاج النظام المربوط بالشبكة إلى موافقة مسبقة، والموافقة على نظام سطحي لا تعني قبول جهاز المقبس. اسأل ديوا قبل توصيل أي شيء.' },
+          { q: 'هل يمكن تغريمي في الإمارات لتركيب طاقة شمسية دون موافقة؟', a: 'نعم، هناك غرامات. تورد نسخة في قاعدة بيانات قانونية من قرار مجلس الوزراء رقم 103 لسنة 2022 مبالغ من 3,000 إلى 30,000 درهم لمخالفة اشتراطات الربط، وأكثر إذا تأثرت سلامة الشبكة. ويذكر SurgePV أيضاً أنه قد يُفصل التيار.' },
           { q: 'هل الجهاز الشمسي الصغير الموصول بالمقبس قانوني في السعودية؟', a: 'الأمر غير واضح لما دون 1 كيلوواط. تشمل لائحة الهيئة من 1 كيلوواط إلى 50 ميجاواط، فالأجهزة الأصغر لم يتأكد أنها مسموحة ولا هي محظورة صراحةً. اسأل مزوّد الكهرباء.' },
           { q: 'هل قواعد الإمارات والسعودية متشابهة؟', a: 'لا. تشترط الإمارات موافقة قبل الربط بالشبكة. ولدى السعودية لائحة مفصّلة للاستهلاك الذاتي تبدأ من 1 كيلوواط ولا تتناول الأجهزة الأصغر.' },
           { q: 'بأي شركة كهرباء إماراتية أتصل؟', a: 'ديوا في دبي، وطاقة للتوزيع في أبوظبي والعين، وسيوا في الشارقة، والاتحاد للماء والكهرباء في عجمان وأم القيوين ورأس الخيمة والفجيرة.' },
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل لدى سيوا برنامج للقياس الصافي؟', a: 'بحسب أدلة الامتثال التي جرت مراجعتها، لا يوجد سوى مشروع تجريبي في مدينة الشارقة المستدامة؛ ووُصف البرنامج العام للمنازل العادية بأنه لا يزال قيد التطوير. وتزعم صفحة استشارية غير ذلك دون ذكر مصدر رسمي، لذا تأكد مباشرة من سيوا.' },
           { q: 'هل أحتاج إلى موافقة لجهاز شمسي منفصل عن الشبكة في الشارقة؟', a: 'تنطبق موافقة شركة الكهرباء على الأنظمة المتصلة بالشبكة؛ وتفيد التقارير بأن الجهاز غير المتصل بإمدادات الكهرباء في المبنى لا يحتاج إلى موافقة سيوا، وإن كان قد يلزم ترخيص من بلدية الشارقة للتركيبات الثابتة.' },
           { q: 'هل يستطيع المستأجر تركيب طاقة شمسية في السعودية؟', a: 'بموجب لائحة الاستهلاك الذاتي يجب أن تملك العقار أو يكون لك حق انتفاع يجيز التركيب صراحةً. احصل أولاً على إذن خطي من المالك.' },
-          { q: 'هل تركيب الألواح الشمسية في الشارقة أو الإمارات الشمالية يحتاج إلى تصريح؟', a: 'الربط بالشبكة يحتاج إلى موافقة شركة الكهرباء: سيوا في الشارقة، والاتحاد للماء والكهرباء في الإمارات الشمالية. وقد يلزم تصريح بلدي للتركيبات الثابتة.' },
+          { q: 'هل الطاقة الشمسية للشرفات مسموحة في الإمارات الشمالية؟', a: 'لم نعثر على قاعدة خاصة بأجهزة التوصيل بالمقبس. لدى الاتحاد للماء والكهرباء اشتراطات للطاقة الشمسية الموزَّعة، فاطلب موافقتها الخطية قبل الربط.' },
         ],
       },
       sources: {
@@ -664,7 +664,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'طاقة شمسية للشرفة في الإمارات والسعودية: موافقة شركة الكهرباء، لائحة الاستهلاك الذاتي السعودية من 1 كيلوواط، والغرامات وما يبقى غير واضح.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-20',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/ar/balcony-solar/balcony-solar-gulf-mena',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
       educationalLevel: 'Intermediate',
@@ -680,7 +680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: '湾岸・MENA地域のバルコニーソーラー：UAEとサウジアラビア',
     seoTitle: 'ベランダ太陽光の規制：UAE・サウジ（2026年）',
     intro: '湾岸地域は日射に恵まれていますが、コンセントに挿すタイプの小型太陽光に関する専用ルールはありません。UAEとサウジアラビアは小型システムの扱いが異なり、どちらもコンセント接続の機器を明確に認めてはいません。',
-    metaDescription: 'UAEとサウジのベランダ太陽光：電力会社の承認、1kWから適用されるサウジの自家消費規則、罰金、そしてプラグイン機器についてまだ不明な点を一次情報をもとに解説します。',
+    metaDescription: 'UAEとサウジのベランダ太陽光：電力会社の承認、1kWから適用されるサウジの自家消費規則、罰金、そしてプラグイン機器についてまだ不明な点を解説します。',
     publishDate: '2026-07-02',
     dateModified: '2026-12-20',
     readTime: '約9分',
@@ -732,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-different',
         title: 'なぜこの地域は違うのか',
         content: [
-          '**UAEはすべての系統接続に事前承認を求め、サウジは1kW以上の自家消費を規制しています。** どちらの規則もコンセントに挿すキットを想定していません。UAEでは承認なしの合法な手段は確認できず、サウジの1kW未満には規定そのものがありません。',
+          '**UAEはすべての系統接続に事前承認を求め、サウジは1kW以上の自家消費を規制しています。** どちらの規則もコンセントに挿すキットを想定していません。UAEではプラグイン機器を合法的に使える手段は確認できず、1kW未満についてはSERAの規則に許可・禁止のいずれの定めもありません。',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: '湾岸では、太陽光機器を屋内配線につなぐ前に電力会社に確認してください。UAEにもサウジにもプラグイン太陽光の免除規定はありません。' },
@@ -745,7 +745,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**UAEでは系統接続する太陽光システムに事前承認が必要で、小型プラグイン機器の免除を示す文書は見つかりませんでした。** コンプライアンス資料は、分散型再生可能エネルギー設備に関する[2022年連邦政令法第17号](https://moei.gov.ae/en/media-center/news/21/11/2022/energy-and-infrastructure-announces-the-approval-of-a-federal-law-regulating-the-linkage)を根拠に挙げています。',
           '窓口は居住地で決まります。ドバイはDEWA（Shams Dubai）、アブダビとアルアインはTAQA Distribution（旧ADDC・AADC）、シャルジャはSEWA、北部首長国はEtihad Water and Electricityです。',
-          '**罰金：**[法律データベースに掲載された2022年閣議決定第103号](https://lexaidxb.com/en/legislations/uae-1573)は、当局の要件や接続契約に従わない場合に3,000〜30,000ディルハム、系統の安全に影響する行為に7,500〜75,000ディルハムを定めています。通知の期限内に違反が是正されない場合に適用され、再犯では倍になることがあります。官報の原文は読めませんでした。',
+          '**罰金：**[法律データベースに掲載された2022年閣議決定第103号](https://lexaidxb.com/en/legislations/uae-1573)は、当局の要件や接続契約に従わない場合に3,000〜30,000ディルハム、系統の安全に影響する行為に7,500〜75,000ディルハムを定めています。通知の期限内に違反が是正されない場合に適用され、再犯では倍になることがあります。官報の原文は読めませんでした。[SurgePVのガイド](https://www.surgepv.com/solar-compliance/uae)は、未承認の接続に対してDEWAとEtihadWEが供給を停止する権利を持つとも述べています。',
           '**アブダビ：**エネルギー局は2026年3月31日、[太陽光自家供給政策の第2段階](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy)を発表し、対象をヴィラ所有者と該当する集合住宅に広げました。プラグイン機器や売電条件の記載はないため、TAQA Distributionに確認してください。',
         ],
         callouts: [
@@ -763,7 +763,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'northern-emirates',
         title: '北部首長国（アジュマーン、ウンム・アル＝カイワイン、ラアス・アル＝ハイマ、フジャイラ）',
         content: [
-          '**北部首長国の住宅は[Etihad Water and Electricity](https://www.etihadwe.ae)が担当し、分散型太陽光に独自の条件を設けています。** あるコンプライアンス資料は、2024年9月から輸出分をkWhで相殺する制度があると伝えています。プラグインキットに関する記載は見つからないため、接続前に書面の承認を得てください。',
+          '**北部首長国の住宅は[Etihad Water and Electricity](https://www.etihadwe.ae)が担当し、分散型太陽光に独自の条件を設けています。** あるコンプライアンス資料は、2024年9月から輸出分をkWhで相殺する制度があると伝えています。プラグインキットに関する記載は見つからないため、接続前に書面の承認を得てください。SurgePVによると、未使用のクレジットは暦年末に失効します。',
         ],
       },
       saudiArabia: {
@@ -789,8 +789,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: 'ドバイでベランダ太陽光は合法ですか？', a: '承認なしでは認められません。系統接続するシステムには事前承認が必要で、小型機器の免除は見つかりませんでした。接続前にDEWAへ確認してください。' },
-          { q: 'UAEで無承認の太陽光には罰金がありますか？', a: 'あります。法律データベースの2022年閣議決定第103号では、接続要件違反に3,000〜30,000ディルハム、系統の安全に影響する場合はさらに高額が定められています。' },
+          { q: 'ドバイでベランダ太陽光は合法ですか？', a: 'プラグイン機器を使える手続きは確認できていません。系統接続するシステムには事前承認が必要で、屋根置きシステムが承認されても、プラグイン機器が認められるわけではありません。接続前にDEWAへ確認してください。' },
+          { q: 'UAEで無承認の太陽光には罰金がありますか？', a: 'あります。法律データベースの2022年閣議決定第103号では、接続要件違反に3,000〜30,000ディルハム、系統の安全に影響する場合はさらに高額が定められています。SurgePVは、供給が停止される可能性もあるとしています。' },
           { q: 'サウジで小型プラグイン太陽光は合法ですか？', a: '1kW未満は不明確です。SERAの規則は1kW〜50MWが対象で、それより小さい機器は許可が確認されたわけでも、明示的に禁止されたわけでもありません。電力会社に確認してください。' },
           { q: 'UAEとサウジのルールは同じですか？', a: '違います。UAEは系統接続前の承認を求めます。サウジは1kWからの詳細な自家消費規則があり、それより小さい機器は扱っていません。' },
           { q: 'UAEではどの電力会社に連絡しますか？', a: 'ドバイはDEWA、アブダビとアルアインはTAQA Distribution、シャルジャはSEWA、アジュマーン、ウンム・アル＝カイワイン、ラアス・アル＝ハイマ、フジャイラはEtihad Water and Electricityです。' },
@@ -827,10 +827,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '湾岸・MENA地域のバルコニーソーラー：UAEとサウジアラビア',
-      description: 'UAEとサウジのベランダ太陽光：電力会社の承認、1kWから適用されるサウジの自家消費規則、罰金、そしてプラグイン機器についてまだ不明な点を一次情報をもとに解説します。',
+      description: 'UAEとサウジのベランダ太陽光：電力会社の承認、1kWから適用されるサウジの自家消費規則、罰金、そしてプラグイン機器についてまだ不明な点を解説します。',
       datePublished: '2026-07-02',
       dateModified: '2026-12-20',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/ja/balcony-solar/balcony-solar-gulf-mena',
       inLanguage: 'ja',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
@@ -898,7 +898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-different',
         title: '为何该地区与众不同',
         content: [
-          '**阿联酋要求所有并网都事先批准，而沙特从1千瓦起监管自发自用。** 两套规则都不是为插到墙插上的套件而写的。在阿联酋，未经批准没有已确认的合法途径；在沙特，1千瓦以下根本没有规定。',
+          '**阿联酋要求所有并网都事先批准，而沙特从1千瓦起监管自发自用。** 两套规则都不是为插到墙插上的套件而写的。在阿联酋，插座式设备没有已确认的合法途径；对于1千瓦以下，SERA法规既未规定允许，也未规定禁止。',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: '在海湾地区，把任何光伏设备接到家中线路前，请先询问供电公司：阿联酋和沙特都没有插座式光伏的豁免。' },
@@ -911,7 +911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**在阿联酋，并网光伏系统须事先取得批准，我们未找到针对小型插座设备的书面豁免。** 合规指南援引有关分布式可再生能源装置的[2022年第17号联邦法令](https://moei.gov.ae/en/media-center/news/21/11/2022/energy-and-infrastructure-announces-the-approval-of-a-federal-law-regulating-the-linkage)作为依据。',
           '主管电力公司取决于居住地：迪拜为DEWA（Shams Dubai项目），阿布扎比和艾因为TAQA Distribution（原ADDC、AADC），沙迦为SEWA，北部酋长国为Etihad Water and Electricity。',
-          '**罚款：**某[法律数据库收录的2022年第103号内阁决议](https://lexaidxb.com/en/legislations/uae-1573)列明：不遵守主管部门要求或接入协议罚3,000至30,000迪拉姆，影响电网安全的行为罚7,500至75,000迪拉姆。在通知期限内未消除违规时适用，再犯可能加倍。我们未能读到政府公报原文。',
+          '**罚款：**某[法律数据库收录的2022年第103号内阁决议](https://lexaidxb.com/en/legislations/uae-1573)列明：不遵守主管部门要求或接入协议罚3,000至30,000迪拉姆，影响电网安全的行为罚7,500至75,000迪拉姆。在通知期限内未消除违规时适用，再犯可能加倍。我们未能读到政府公报原文。[SurgePV指南](https://www.surgepv.com/solar-compliance/uae)还称，对未经批准的接入，DEWA和EtihadWE保留切断供电的权利。',
           '**阿布扎比：**能源部2026年3月31日宣布[太阳能自供政策第二阶段](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy)，扩展到别墅业主及符合条件的住宅楼。公告未提插座式设备或上网条件，请咨询TAQA Distribution。',
         ],
         callouts: [
@@ -929,7 +929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'northern-emirates',
         title: '北部酋长国（阿治曼、乌姆盖万、哈伊马角、富查伊拉）',
         content: [
-          '**北部酋长国住宅由[Etihad Water and Electricity](https://www.etihadwe.ae)供电，并设有自己的分布式光伏条件。** 一份合规指南称，自2024年9月起开放的项目按千瓦时抵扣上网电量。未找到有关插座套件的内容，接入前请取得书面批准。',
+          '**北部酋长国住宅由[Etihad Water and Electricity](https://www.etihadwe.ae)供电，并设有自己的分布式光伏条件。** 一份合规指南称，自2024年9月起开放的项目按千瓦时抵扣上网电量。未找到有关插座套件的内容，接入前请取得书面批准。据SurgePV，未用的抵扣额度在日历年末失效。',
         ],
       },
       saudiArabia: {
@@ -955,8 +955,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '在迪拜阳台光伏合法吗？', a: '未经批准不可以。并网系统须事先获批，我们未发现小型设备的豁免。接入前请先问DEWA。' },
-          { q: '在阿联酋未经批准安装光伏会被罚款吗？', a: '设有处罚。法律数据库收录的2022年第103号内阁决议列明违反接入要求罚3,000至30,000迪拉姆，影响电网安全则更高。' },
+          { q: '在迪拜阳台光伏合法吗？', a: '插座式设备没有已确认的合法途径。并网系统须事先获批，而屋顶系统获批并不意味着插座式设备会被接受。接入任何设备前请先问DEWA。' },
+          { q: '在阿联酋未经批准安装光伏会被罚款吗？', a: '设有处罚。法律数据库收录的2022年第103号内阁决议列明违反接入要求罚3,000至30,000迪拉姆，影响电网安全则更高。据SurgePV，还可能被切断供电。' },
           { q: '在沙特小型插座式光伏合法吗？', a: '1千瓦以下情况不明。SERA法规适用于1千瓦至50兆瓦，更小的设备既未确认允许，也未明文禁止。请咨询供电公司。' },
           { q: '阿联酋和沙特的规则相同吗？', a: '不同。阿联酋要求并网前批准；沙特有从1千瓦起的详细自用法规，未涉及更小设备。' },
           { q: '在阿联酋应联系哪家电力公司？', a: '迪拜找DEWA，阿布扎比和艾因找TAQA Distribution，沙迦找SEWA，阿治曼、乌姆盖万、哈伊马角和富查伊拉找Etihad Water and Electricity。' },
@@ -996,7 +996,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: '阿联酋与沙特的阳台光伏：电力公司审批、沙特1千瓦起适用的自用电法规、罚款，以及插座式光伏设备仍不明确之处、并网前应向哪家电力公司确认，均有说明。',
       datePublished: '2026-07-02',
       dateModified: '2026-12-20',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/zh/balcony-solar/balcony-solar-gulf-mena',
       inLanguage: 'zh',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-different',
         title: 'Pourquoi cette région est différente',
         content: [
-          '**Les Émirats subordonnent tout raccordement à un accord préalable, tandis que l\'Arabie saoudite réglemente l\'autoconsommation à partir de 1 kW.** Aucune de ces règles n\'a été écrite pour un kit branché sur une prise. Aux Émirats, pas de voie légale confirmée sans accord ; en Arabie saoudite, aucune règle en dessous de 1 kW.',
+          '**Les Émirats subordonnent tout raccordement à un accord préalable, tandis que l\'Arabie saoudite réglemente l\'autoconsommation à partir de 1 kW.** Aucune de ces règles n\'a été écrite pour un kit branché sur une prise. Aux Émirats, aucune voie légale n\'est confirmée pour un appareil enfichable ; en dessous de 1 kW, le règlement de la SERA ne prévoit rien, ni dans un sens ni dans l\'autre.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: 'Dans le Golfe, interrogez votre fournisseur d\'électricité avant de relier un appareil solaire à votre installation : ni les Émirats ni l\'Arabie saoudite n\'exemptent le solaire enfichable.' },
@@ -1077,7 +1077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Aux Émirats, une installation solaire raccordée au réseau doit être approuvée au préalable, et nous n\'avons trouvé aucune exemption documentée pour les petits appareils enfichables.** Les guides de conformité citent le [décret-loi fédéral n° 17 de 2022](https://moei.gov.ae/en/media-center/news/21/11/2022/energy-and-infrastructure-announces-the-approval-of-a-federal-law-regulating-the-linkage) sur les unités renouvelables distribuées.',
           'Le fournisseur dépend du lieu : DEWA à Dubaï (programme Shams Dubai), TAQA Distribution à Abou Dhabi et Al-Aïn (ex-ADDC et AADC), SEWA à Charjah et Etihad Water and Electricity dans les émirats du Nord.',
-          '**Sanctions :** une [copie de la résolution ministérielle n° 103 de 2022 dans une base juridique](https://lexaidxb.com/en/legislations/uae-1573) mentionne des amendes de 3 000 à 30 000 AED pour non-respect des exigences de l\'autorité ou du contrat de raccordement, et de 7 500 à 75 000 AED pour les actes affectant la sécurité du réseau. Elles s\'appliquent si l\'infraction n\'est pas corrigée dans le délai notifié et peuvent doubler en cas de récidive. Nous n\'avons pas pu lire le texte au journal officiel.',
+          '**Sanctions :** une [copie de la résolution ministérielle n° 103 de 2022 dans une base juridique](https://lexaidxb.com/en/legislations/uae-1573) mentionne des amendes de 3 000 à 30 000 AED pour non-respect des exigences de l\'autorité ou du contrat de raccordement, et de 7 500 à 75 000 AED pour les actes affectant la sécurité du réseau. Elles s\'appliquent si l\'infraction n\'est pas corrigée dans le délai notifié et peuvent doubler en cas de récidive. Nous n\'avons pas pu lire le texte au journal officiel. Le [guide de SurgePV](https://www.surgepv.com/solar-compliance/uae) indique aussi que la DEWA et EtihadWE se réservent le droit de couper l\'alimentation en cas de raccordement non approuvé.',
           '**Abou Dhabi :** le Département de l\'énergie a annoncé le 31 mars 2026 une [deuxième phase de sa politique d\'autoalimentation solaire](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy), étendue aux propriétaires de villas et aux immeubles résidentiels concernés. L\'annonce ne dit rien des appareils enfichables ni des conditions d\'injection ; interrogez TAQA Distribution.',
         ],
         callouts: [
@@ -1095,7 +1095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'northern-emirates',
         title: 'Émirats du Nord (Ajman, Oumm al-Qaïwaïn, Ras el-Khaïmah, Fujaïrah)',
         content: [
-          '**Les logements des émirats du Nord sont desservis par [Etihad Water and Electricity](https://www.etihadwe.ae), qui a ses propres conditions pour le solaire distribué.** Un guide de conformité signale un programme ouvert depuis septembre 2024 qui crédite les kWh injectés. Nous n\'avons rien trouvé sur les kits enfichables : demandez un accord écrit avant tout raccordement.',
+          '**Les logements des émirats du Nord sont desservis par [Etihad Water and Electricity](https://www.etihadwe.ae), qui a ses propres conditions pour le solaire distribué.** Un guide de conformité signale un programme ouvert depuis septembre 2024 qui crédite les kWh injectés. Nous n\'avons rien trouvé sur les kits enfichables : demandez un accord écrit avant tout raccordement. Selon SurgePV, les crédits non utilisés expirent à la fin de l\'année civile.',
         ],
       },
       saudiArabia: {
@@ -1121,8 +1121,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquentes',
         faqs: [
-          { q: 'Le solaire de balcon est-il légal à Dubaï ?', a: 'Pas sans accord. Une installation raccordée au réseau doit d\'abord être approuvée, et nous n\'avons trouvé aucune exemption pour les petits appareils. Interrogez la DEWA avant de brancher.' },
-          { q: 'Risque-t-on une amende aux Émirats pour du solaire non approuvé ?', a: 'Oui, des sanctions existent. Une copie en base juridique de la résolution n° 103 de 2022 mentionne 3 000 à 30 000 AED pour non-respect des exigences de raccordement, davantage si la sécurité du réseau est affectée.' },
+          { q: 'Le solaire de balcon est-il légal à Dubaï ?', a: 'Aucune voie n\'est confirmée pour un appareil enfichable. Une installation raccordée au réseau doit d\'abord être approuvée, et l\'accord donné à une installation en toiture ne signifie pas qu\'un appareil enfichable soit accepté. Interrogez la DEWA avant tout branchement.' },
+          { q: 'Risque-t-on une amende aux Émirats pour du solaire non approuvé ?', a: 'Oui, des sanctions existent. Une copie en base juridique de la résolution n° 103 de 2022 mentionne 3 000 à 30 000 AED pour non-respect des exigences de raccordement, davantage si la sécurité du réseau est affectée. SurgePV indique aussi que l\'alimentation peut être coupée.' },
           { q: 'Un petit appareil solaire enfichable est-il légal en Arabie saoudite ?', a: 'En dessous de 1 kW, ce n\'est pas clair. Le règlement SERA couvre de 1 kW à 50 MW ; les appareils plus petits ne sont ni confirmés comme autorisés ni expressément interdits. Interrogez votre fournisseur.' },
           { q: 'Les Émirats et l\'Arabie saoudite ont-ils les mêmes règles ?', a: 'Non. Les Émirats exigent un accord avant raccordement. L\'Arabie saoudite a un règlement d\'autoconsommation détaillé à partir de 1 kW, qui ne traite pas les appareils plus petits.' },
           { q: 'Quel fournisseur émirien contacter ?', a: 'DEWA à Dubaï, TAQA Distribution à Abou Dhabi et Al-Aïn, SEWA à Charjah et Etihad Water and Electricity à Ajman, Oumm al-Qaïwaïn, Ras el-Khaïmah et Fujaïrah.' },
@@ -1230,7 +1230,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-different',
         title: '이 지역이 다른 이유',
         content: [
-          '**UAE는 모든 계통 연결에 사전 승인을 요구하고, 사우디는 1kW 이상의 자가소비를 규제합니다.** 어느 규정도 벽 콘센트에 꽂는 키트를 염두에 두지 않았습니다. UAE에서는 승인 없는 합법적 방법이 확인되지 않으며, 사우디의 1kW 미만에는 규정 자체가 없습니다.',
+          '**UAE는 모든 계통 연결에 사전 승인을 요구하고, 사우디는 1kW 이상의 자가소비를 규제합니다.** 어느 규정도 벽 콘센트에 꽂는 키트를 염두에 두지 않았습니다. UAE에서는 플러그인 장치의 합법적 사용 방법이 확인되지 않으며, 1kW 미만에 대해 SERA 규정은 허용도 금지도 정하지 않습니다.',
         ],
         snippetBlocks: [
           { type: 'one-sentence', text: '걸프 지역에서는 태양광 장치를 가정 배선에 연결하기 전에 전력회사에 문의해야 합니다. UAE와 사우디 어디에도 플러그인 태양광 면제가 없습니다.' },
@@ -1243,7 +1243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**UAE에서 계통 연계 태양광 시스템은 사전 승인이 필요하며, 소형 플러그인 장치를 면제하는 문서는 찾지 못했습니다.** 준수 안내 자료는 분산형 재생에너지 설비에 관한 [2022년 연방법령 제17호](https://moei.gov.ae/en/media-center/news/21/11/2022/energy-and-infrastructure-announces-the-approval-of-a-federal-law-regulating-the-linkage)를 근거로 듭니다.',
           '담당 전력회사는 거주지에 따라 다릅니다. 두바이는 DEWA(Shams Dubai), 아부다비와 알아인은 TAQA Distribution(구 ADDC·AADC), 샤르자는 SEWA, 북부 토후국은 Etihad Water and Electricity입니다.',
-          '**과태료:** [법률 데이터베이스에 실린 2022년 내각결정 제103호](https://lexaidxb.com/en/legislations/uae-1573)는 당국 요건이나 연결 계약을 따르지 않으면 3,000~30,000디르함, 계통 안전에 영향을 주는 행위에는 7,500~75,000디르함을 명시합니다. 통지 기한 안에 위반을 해소하지 않으면 적용되며 반복 시 두 배가 될 수 있습니다. 관보 원문은 읽지 못했습니다.',
+          '**과태료:** [법률 데이터베이스에 실린 2022년 내각결정 제103호](https://lexaidxb.com/en/legislations/uae-1573)는 당국 요건이나 연결 계약을 따르지 않으면 3,000~30,000디르함, 계통 안전에 영향을 주는 행위에는 7,500~75,000디르함을 명시합니다. 통지 기한 안에 위반을 해소하지 않으면 적용되며 반복 시 두 배가 될 수 있습니다. 관보 원문은 읽지 못했습니다. [SurgePV 안내 자료](https://www.surgepv.com/solar-compliance/uae)는 승인받지 않은 연결에 대해 DEWA와 EtihadWE가 전력 공급을 차단할 권리를 가진다고도 밝힙니다.',
           '**아부다비:** 에너지부는 2026년 3월 31일 [태양광 자가공급 정책 2단계](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy)를 발표해 빌라 소유자와 해당 주거 건물로 확대했습니다. 발표문에는 플러그인 장치나 역송 조건이 없으므로 TAQA Distribution에 문의하십시오.',
         ],
         callouts: [
@@ -1261,7 +1261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'northern-emirates',
         title: '북부 토후국(아지만, 움알카이와인, 라스알카이마, 푸자이라)',
         content: [
-          '**북부 토후국 주택은 [Etihad Water and Electricity](https://www.etihadwe.ae)가 공급하며 분산형 태양광에 자체 조건을 둡니다.** 한 준수 안내 자료는 2024년 9월부터 역송 전력을 kWh로 차감하는 제도가 열렸다고 전합니다. 플러그인 키트에 관한 내용은 찾지 못했으므로 연결 전에 서면 승인을 받으십시오.',
+          '**북부 토후국 주택은 [Etihad Water and Electricity](https://www.etihadwe.ae)가 공급하며 분산형 태양광에 자체 조건을 둡니다.** 한 준수 안내 자료는 2024년 9월부터 역송 전력을 kWh로 차감하는 제도가 열렸다고 전합니다. 플러그인 키트에 관한 내용은 찾지 못했으므로 연결 전에 서면 승인을 받으십시오. SurgePV에 따르면 사용하지 않은 크레딧은 해당 연도 말에 소멸합니다.',
         ],
       },
       saudiArabia: {
@@ -1287,8 +1287,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: '두바이에서 발코니 태양광은 합법입니까?', a: '승인 없이는 안 됩니다. 계통 연계 시스템은 사전 승인이 필요하며 소형 장치 면제는 찾지 못했습니다. 연결 전에 DEWA에 문의하십시오.' },
-          { q: 'UAE에서 무승인 태양광 설치에 과태료가 있습니까?', a: '있습니다. 법률 데이터베이스의 2022년 내각결정 제103호는 연결 요건 위반에 3,000~30,000디르함, 계통 안전에 영향을 주면 더 큰 금액을 명시합니다.' },
+          { q: '두바이에서 발코니 태양광은 합법입니까?', a: '플러그인 장치를 사용할 수 있는 확인된 절차는 없습니다. 계통 연계 시스템은 사전 승인이 필요하며, 지붕형 시스템이 승인된다고 플러그인 장치가 허용되는 것은 아닙니다. 연결 전에 DEWA에 문의하십시오.' },
+          { q: 'UAE에서 무승인 태양광 설치에 과태료가 있습니까?', a: '있습니다. 법률 데이터베이스의 2022년 내각결정 제103호는 연결 요건 위반에 3,000~30,000디르함, 계통 안전에 영향을 주면 더 큰 금액을 명시합니다. SurgePV는 전력 공급이 차단될 수 있다고도 전합니다.' },
           { q: '사우디에서 소형 플러그인 태양광은 합법입니까?', a: '1kW 미만은 불분명합니다. SERA 규정은 1kW~50MW가 대상이므로 더 작은 장치는 허용이 확인되지도, 명시적으로 금지되지도 않았습니다. 전력회사에 문의하십시오.' },
           { q: 'UAE와 사우디의 규정은 같습니까?', a: '다릅니다. UAE는 계통 연결 전 승인을 요구하고, 사우디는 1kW부터의 상세한 자가소비 규정이 있으며 더 작은 장치는 다루지 않습니다.' },
           { q: 'UAE에서는 어느 전력회사에 연락해야 합니까?', a: '두바이는 DEWA, 아부다비와 알아인은 TAQA Distribution, 샤르자는 SEWA, 아지만·움알카이와인·라스알카이마·푸자이라는 Etihad Water and Electricity입니다.' },
@@ -1328,7 +1328,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       description: 'UAE·사우디의 발코니 태양광: 전력회사 승인, 1kW부터 적용되는 사우디 자가소비 규정, 과태료, 아직 불분명한 점을 정리합니다.',
       datePublished: '2026-07-02',
       dateModified: '2026-12-20',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       url: 'https://www.promptquorum.com/ko/balcony-solar/balcony-solar-gulf-mena',
       inLanguage: 'ko',
       speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.article-intro'] },
@@ -1352,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Käufer von Balkonkraftwerken in den VAE und Saudi-Arabien, die den Rechtsstatus recherchieren',
     primaryTerm: 'Balkonkraftwerk Golfstaaten',
     targetKeywords: ['Balkonkraftwerk legal VAE', 'Plug-in Solar Saudi-Arabien', 'DEWA Solar Genehmigung', 'SERA Eigenverbrauch Solar'],
-    leadAnswerBlock: '**Keines der Länder hat eine eigene Regel für Balkonkraftwerke.** In den VAE brauchst du vor dem Netzanschluss die Genehmigung des Versorgers. Saudi-Arabiens Eigenverbrauchsregel beginnt bei 1 kW; kleinere Steckergeräte sind nicht geregelt. Frag zuerst deinen Versorger.',
+    leadAnswerBlock: '**Keines der Länder hat eine eigene Regel für Balkonkraftwerke.** In den VAE brauchen Sie vor dem Netzanschluss die Genehmigung des Versorgers. Saudi-Arabiens Eigenverbrauchsregel beginnt bei 1 kW; kleinere Steckergeräte sind nicht geregelt. Fragen Sie zuerst Ihren Versorger.',
     quickAnswerTop: {
       de: {
         question: 'Ist ein Balkonkraftwerk in den VAE oder Saudi-Arabien legal?',
@@ -1388,7 +1388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Saudi-Arabien: Die Eigenverbrauchsregelung vom November 2026 gilt für 1 kW bis 50 MW; Geräte unter 1 kW sind nicht geregelt.',
           'Die beiden Länder gehen unterschiedlich vor. Die Antwort für das eine gilt nicht für das andere.',
           'Für keinen der beiden Märkte wurden Golf-spezifische Preise für Steckersolar gefunden.',
-          'Das VAE-Bundesrecht sieht Bußgelder für Verstöße gegen Anschlussvorgaben vor; kläre daher alles mit dem Versorger, bevor du etwas einsteckst.',
+          'Das VAE-Bundesrecht sieht Bußgelder für Verstöße gegen Anschlussvorgaben vor; klären Sie daher alles mit dem Versorger, bevor Sie etwas einstecken.',
           'Schardscha: Das allgemeine Net-Metering-Programm der SEWA war laut den zuletzt geprüften Angaben noch in Entwicklung (nur ein Pilot in einer Siedlung); ein bestätigter legaler Weg für Steckergeräte fehlt.',
         ],
       },
@@ -1396,10 +1396,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'why-different',
         title: 'Warum diese Region anders ist',
         content: [
-          '**Die VAE knüpfen jeden Netzanschluss an eine vorherige Genehmigung, Saudi-Arabien regelt den Eigenverbrauch erst ab 1 kW.** Keine der Regeln wurde für ein Gerät an der Steckdose geschrieben. In den VAE gibt es ohne Genehmigung keinen bestätigten legalen Weg, in Saudi-Arabien unter 1 kW gar keine Regel.',
+          '**Die VAE knüpfen jeden Netzanschluss an eine vorherige Genehmigung, Saudi-Arabien regelt den Eigenverbrauch erst ab 1 kW.** Keine der Regeln wurde für ein Gerät an der Steckdose geschrieben. In den VAE ist kein legaler Weg für ein Steckergerät bestätigt; unter 1 kW trifft die SERA-Regelung keine Aussage.',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Am Golf gilt: Frag deinen Stromversorger, bevor du ein Solargerät an die Hausinstallation anschließt, denn weder die VAE noch Saudi-Arabien kennen eine Ausnahme für Steckersolar.' },
+          { type: 'one-sentence', text: 'Am Golf gilt: Fragen Sie Ihren Stromversorger, bevor Sie ein Solargerät an die Hausinstallation anschließen, denn weder die VAE noch Saudi-Arabien kennen eine Ausnahme für Steckersolar.' },
           { type: 'plain-terms', text: 'Für ein in Deutschland übliches Balkonkraftwerk gibt es hier keine passende Kategorie. In den VAE steht die Genehmigung am Anfang, die saudischen Regeln beginnen erst bei 1 kW.' },
         ],
       },
@@ -1409,11 +1409,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**In den VAE braucht eine netzgekoppelte Solaranlage vor dem Anschluss eine Genehmigung; eine dokumentierte Ausnahme für kleine Steckergeräte haben wir nicht gefunden.** Fachleitfäden nennen das [Bundesgesetzesdekret Nr. 17 von 2022](https://moei.gov.ae/en/media-center/news/21/11/2022/energy-and-infrastructure-announces-the-approval-of-a-federal-law-regulating-the-linkage) über dezentrale erneuerbare Anlagen als Grundlage.',
           'Zuständig ist je nach Wohnort DEWA in Dubai (Programm Shams Dubai), TAQA Distribution in Abu Dhabi und Al Ain (früher ADDC und AADC), SEWA in Schardscha und Etihad Water and Electricity in den nördlichen Emiraten.',
-          '**Bußgelder:** Eine [Fassung des Kabinettsbeschlusses Nr. 103 von 2022 in einer Rechtsdatenbank](https://lexaidxb.com/en/legislations/uae-1573) nennt 3.000 bis 30.000 AED für Verstöße gegen Behördenvorgaben oder die Anschlussvereinbarung und 7.500 bis 75.000 AED für Handlungen, die die Netzsicherheit beeinträchtigen. Sie greifen, wenn ein Verstoß nicht innerhalb der gesetzten Frist beseitigt wird, und können sich bei Wiederholung verdoppeln. Den amtlichen Gesetzblatttext konnten wir nicht lesen.',
-          '**Abu Dhabi:** Das Energieministerium des Emirats hat am 31. März 2026 eine [zweite Phase seiner Solar-Selbstversorgungspolitik](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy) angekündigt, die auf Villenbesitzer und geeignete Wohngebäude ausgeweitet wird. Zu Steckergeräten und Einspeisebedingungen sagt die Mitteilung nichts; frag TAQA Distribution.',
+          '**Bußgelder:** Eine [Fassung des Kabinettsbeschlusses Nr. 103 von 2022 in einer Rechtsdatenbank](https://lexaidxb.com/en/legislations/uae-1573) nennt 3.000 bis 30.000 AED für Verstöße gegen Behördenvorgaben oder die Anschlussvereinbarung und 7.500 bis 75.000 AED für Handlungen, die die Netzsicherheit beeinträchtigen. Sie greifen, wenn ein Verstoß nicht innerhalb der gesetzten Frist beseitigt wird, und können sich bei Wiederholung verdoppeln. Den amtlichen Gesetzblatttext konnten wir nicht lesen. Der [Leitfaden von SurgePV](https://www.surgepv.com/solar-compliance/uae) nennt außerdem das Recht von DEWA und EtihadWE, bei nicht genehmigten Anschlüssen die Stromversorgung zu trennen.',
+          '**Abu Dhabi:** Das Energieministerium des Emirats hat am 31. März 2026 eine [zweite Phase seiner Solar-Selbstversorgungspolitik](https://www.doe.gov.ae/Media-Centre/News/Abu-Dhabi-Department-of-Energy-launches-second-phase-of-Solar-Energy-Self-Supply-Policy) angekündigt, die auf Villenbesitzer und geeignete Wohngebäude ausgeweitet wird. Zu Steckergeräten und Einspeisebedingungen sagt die Mitteilung nichts; fragen Sie TAQA Distribution.',
         ],
         callouts: [
-          { type: 'warning', text: 'Stecke in den VAE kein nicht genehmigtes Solargerät in die Hausinstallation. Geringe Größe ist keine dokumentierte Ausnahme.' },
+          { type: 'warning', text: 'Stecken Sie in den VAE kein nicht genehmigtes Solargerät in die Hausinstallation. Geringe Größe ist keine dokumentierte Ausnahme.' },
         ],
       },
       sharjah: {
@@ -1427,7 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'northern-emirates',
         title: 'Nördliche Emirate (Adschman, Umm al-Qaiwain, Ras al-Chaima, Fudschaira)',
         content: [
-          '**Haushalte in den nördlichen Emiraten beliefert [Etihad Water and Electricity](https://www.etihadwe.ae), mit eigenen Bedingungen für dezentrale Solaranlagen.** Ein Fachleitfaden berichtet von einem seit September 2024 offenen Programm, das eingespeiste kWh gutschreibt. Zu Steckergeräten haben wir nichts gefunden; hol vor dem Anschluss eine schriftliche Genehmigung ein.',
+          '**Haushalte in den nördlichen Emiraten beliefert [Etihad Water and Electricity](https://www.etihadwe.ae), mit eigenen Bedingungen für dezentrale Solaranlagen.** Ein Fachleitfaden berichtet von einem seit September 2024 offenen Programm, das eingespeiste kWh gutschreibt. Zu Steckergeräten haben wir nichts gefunden; holen Sie vor dem Anschluss eine schriftliche Genehmigung ein. Laut SurgePV verfällt ungenutztes Guthaben zum Ende des Kalenderjahres.',
         ],
       },
       saudiArabia: {
@@ -1443,29 +1443,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-it-means',
         title: 'Was das für Käufer bedeutet',
         content: [
-          '**In den VAE: vor jeder Installation beim Versorger eine schriftliche Genehmigung holen. In Saudi-Arabien gilt ab 1 kW das SERA-Verfahren; darunter frag deinen Versorger, denn die Regelung beantwortet die Frage nicht.** In beiden Ländern sollte eine Elektrofachkraft den Stromkreis vorher prüfen.',
+          '**In den VAE: vor jeder Installation beim Versorger eine schriftliche Genehmigung holen. In Saudi-Arabien gilt ab 1 kW das SERA-Verfahren; darunter fragen Sie Ihren Versorger, denn die Regelung beantwortet die Frage nicht.** In beiden Ländern sollte eine Elektrofachkraft den Stromkreis vorher prüfen.',
         ],
         callouts: [
-          { type: 'note', text: 'Allgemeine Information, keine Rechts- oder Elektroberatung. Regeln ändern sich; kläre sie mit deinem Versorger und beauftrage eine Elektrofachkraft. Niemals über eine Mehrfachsteckdose anschließen.' },
+          { type: 'note', text: 'Allgemeine Information, keine Rechts- oder Elektroberatung. Regeln ändern sich; klären Sie sie mit Ihrem Versorger und beauftragen Sie eine Elektrofachkraft. Niemals über eine Mehrfachsteckdose anschließen.' },
         ],
       },
       faqSection: {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Ist ein Balkonkraftwerk in Dubai erlaubt?', a: 'Nicht ohne Genehmigung. Netzgekoppelte Solaranlagen brauchen vorher die Zustimmung des Versorgers, und eine Ausnahme für kleine Steckergeräte haben wir nicht gefunden. Frag DEWA vor dem Anschluss.' },
-          { q: 'Droht in den VAE ein Bußgeld für Solar ohne Genehmigung?', a: 'Ja, Bußgelder sind vorgesehen. Eine Rechtsdatenbank-Fassung des Kabinettsbeschlusses Nr. 103 von 2022 nennt 3.000 bis 30.000 AED für Verstöße gegen Anschlussvorgaben, höhere Beträge bei Beeinträchtigung der Netzsicherheit.' },
-          { q: 'Ist ein kleines Stecker-Solargerät in Saudi-Arabien erlaubt?', a: 'Unter 1 kW ist das offen. Die SERA-Regelung gilt für 1 kW bis 50 MW; kleinere Geräte sind weder als erlaubt bestätigt noch ausdrücklich verboten. Frag deinen Stromversorger.' },
+          { q: 'Ist ein Balkonkraftwerk in Dubai erlaubt?', a: 'Für ein Steckergerät ist kein Weg bestätigt. Netzgekoppelte Anlagen brauchen vorher die Zustimmung des Versorgers, und die Genehmigung einer Dachanlage bedeutet nicht, dass auch ein Steckergerät akzeptiert wird. Fragen Sie DEWA, bevor Sie etwas anschließen.' },
+          { q: 'Droht in den VAE ein Bußgeld für Solar ohne Genehmigung?', a: 'Ja, Bußgelder sind vorgesehen. Eine Rechtsdatenbank-Fassung des Kabinettsbeschlusses Nr. 103 von 2022 nennt 3.000 bis 30.000 AED für Verstöße gegen Anschlussvorgaben, höhere Beträge bei Beeinträchtigung der Netzsicherheit. Laut SurgePV kann außerdem die Stromversorgung getrennt werden.' },
+          { q: 'Ist ein kleines Stecker-Solargerät in Saudi-Arabien erlaubt?', a: 'Unter 1 kW ist das offen. Die SERA-Regelung gilt für 1 kW bis 50 MW; kleinere Geräte sind weder als erlaubt bestätigt noch ausdrücklich verboten. Fragen Sie Ihren Stromversorger.' },
           { q: 'Gelten in den VAE und Saudi-Arabien dieselben Regeln?', a: 'Nein. Die VAE verlangen eine Genehmigung vor dem Netzanschluss. Saudi-Arabien hat eine ausführliche Eigenverbrauchsregelung ab 1 kW, die kleinere Geräte nicht behandelt.' },
           { q: 'Welchen Versorger in den VAE muss ich kontaktieren?', a: 'DEWA in Dubai, TAQA Distribution in Abu Dhabi und Al Ain, SEWA in Schardscha und Etihad Water and Electricity in Adschman, Umm al-Qaiwain, Ras al-Chaima und Fudschaira.' },
           { q: 'Wird Balkonkraftwerk-Hardware überhaupt in der Golfregion verkauft?', a: 'Bei der Recherche für diesen Leitfaden wurden keine Golf-spezifischen Preise für Plug-in-Solar-Sets gefunden — diese Produktkategorie scheint auf beiden Märkten noch nicht kommerziell etabliert zu sein.' },
-          { q: 'Kann ich in Saudi-Arabien einfach eine Anlage unter 1 kW installieren?', a: 'Dass das sicher oder erlaubt ist, können wir nicht sagen. Nicht geregelt heißt nicht genehmigt, und die Elektrosicherheit zählt trotzdem. Frag zuerst deinen Versorger.' },
+          { q: 'Kann ich in Saudi-Arabien einfach eine Anlage unter 1 kW installieren?', a: 'Dass das sicher oder erlaubt ist, können wir nicht sagen. Nicht geregelt heißt nicht genehmigt, und die Elektrosicherheit zählt trotzdem. Fragen Sie zuerst Ihren Versorger.' },
           { q: 'Haben sich die saudischen Solarregeln kürzlich geändert?', a: 'Ja. Die neue Eigenverbrauchsregelung der SERA wurde im November 2026 veröffentlicht: Obergrenze jetzt 50 MW, 1 bis 11 kW nur mit Anmeldung, Gutschrift für Privatkunden 0,07 SAR je kWh.' },
           { q: 'Ist ein Balkonkraftwerk in Sharjah legal?', a: 'Es gibt keinen bestätigten legalen Weg: SEWA hat kein öffentliches Antragsverfahren für normale Haushalte, und das föderale Gesetz über dezentrale erneuerbare Energien verlangt für jedes netzgekoppelte System die vorherige Genehmigung des Versorgers. Fragen Sie SEWA schriftlich, bevor Sie etwas anschließen.' },
           { q: 'Hat SEWA ein Net-Metering-Programm?', a: 'Laut den geprüften Compliance-Leitfäden nur ein Pilotprojekt in der Sharjah Sustainable City; ein allgemeines Programm für normale Haushalte wurde als noch in Entwicklung beschrieben. Eine Beratungsseite behauptet das Gegenteil, ohne eine offizielle Quelle zu nennen — klären Sie das direkt mit SEWA.' },
           { q: 'Brauche ich in Sharjah eine Genehmigung für ein Inselsolargerät?', a: 'Die Genehmigungspflicht des Versorgers gilt für netzgekoppelte Systeme; ein Gerät ohne Verbindung zur Netzversorgung des Gebäudes benötigt Berichten zufolge keine SEWA-Genehmigung, für fest installierte Anlagen kann aber eine Genehmigung der Stadt Sharjah nötig sein.' },
-          { q: 'Dürfen Mieter in Saudi-Arabien Solar installieren?', a: 'Nach der Eigenverbrauchsregelung musst du Eigentümer sein oder ein Nutzungsrecht haben, das die Installation ausdrücklich erlaubt. Hol vorher die schriftliche Zustimmung des Eigentümers ein.' },
-          { q: 'Ist Balkonsolar in den nördlichen Emiraten erlaubt?', a: 'Eine Regel für Steckergeräte haben wir nicht gefunden. Etihad Water and Electricity hat Bedingungen für dezentrale Solaranlagen; hol vor dem Anschluss eine schriftliche Genehmigung ein.' },
+          { q: 'Dürfen Mieter in Saudi-Arabien Solar installieren?', a: 'Nach der Eigenverbrauchsregelung müssen Sie Eigentümer sein oder ein Nutzungsrecht haben, das die Installation ausdrücklich erlaubt. Holen Sie vorher die schriftliche Zustimmung des Eigentümers ein.' },
+          { q: 'Ist Balkonsolar in den nördlichen Emiraten erlaubt?', a: 'Eine Regel für Steckergeräte haben wir nicht gefunden. Etihad Water and Electricity hat Bedingungen für dezentrale Solaranlagen; holen Sie vor dem Anschluss eine schriftliche Genehmigung ein.' },
         ],
       },
       sources: {
