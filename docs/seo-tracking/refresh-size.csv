@@ -89,3 +89,4 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-20,batch2,/prompt-bites/ollama-128k-context-models,1246,1532,1178,892,94.5,71.6,3,4374d81b1,9ca8c924b
 2026-12-20,batch2,/power-local-llm/lyonesse-review,3433,3480,589,542,17.2,15.8,3,aab5086cc,63734597d
 2026-12-20,batch2,/prompt-engineering/prompt-review-workflow-for-teams,3617,4021,472,68,13.0,1.9,3,e79a03bb1,ea967c7fe
+2026-12-20,batch2,/power-local-llm/fullmoon-review,1891,2219,415,87,21.9,4.6,3,c82e85013,d28509c5c
