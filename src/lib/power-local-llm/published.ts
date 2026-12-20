@@ -880,6 +880,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'llm-radar-review',
   'docsgpt-review',
   'open-notebook-review',
+  'librephotos-review',
   'frigate-review',
   'gpt-researcher-review',
   'fish-speech-review',
