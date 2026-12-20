@@ -449,7 +449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '[Running 70B Models on Apple Silicon M5 Max](/local-llms/running-70b-models-apple-silicon-m5-max) -- Native 70B at Q5 quality without VRAM limits: how unified memory changes quantization decisions.',
             '[Ollama on Mac: Apple Silicon Setup Guide 2026](/local-llms/ollama-on-mac-apple-silicon-setup-2026) -- Run quantized GGUF models on Mac with automatic Metal GPU acceleration.',
             '[Whisper on Apple Silicon 2026](/local-llms/apple-silicon-whisper-metal-benchmark) -- Metal and Core ML benchmarks for Whisper STT across quantization levels on M1–M5.',
-            '[GGUF vs GPTQ vs AWQ: Which Quantization Format Should You Use?](/prompt-bites/gguf-vs-gptq-vs-awq) -- how this guide\'s GGUF focus compares to the GPU-only GPTQ and AWQ formats used in production serving.',
+            '[GGUF vs GPTQ vs AWQ: Which Quantization Format Should You Use?](/prompt-bites/gguf-vs-gptq-vs-awq) -- how this guide\'s GGUF focus compares to the mainly GPU-based GPTQ and AWQ formats used in production serving.',
           ],
         },
         nextSteps: {
@@ -1205,7 +1205,7 @@ schema: {
             '[Ejecutar modelos 70B en Apple Silicon M5 Max](/es/local-llms/running-70b-models-apple-silicon-m5-max) — 70B nativo en Q5 sin límites de VRAM: cómo la memoria unificada cambia las decisiones de cuantización.',
             '[Ollama en Mac: guía de configuración Apple Silicon 2026](/es/local-llms/ollama-on-mac-apple-silicon-setup-2026) — Ejecuta modelos GGUF cuantizados en Mac con aceleración GPU Metal automática.',
             '[Whisper en Apple Silicon 2026](/es/local-llms/apple-silicon-whisper-metal-benchmark) — Benchmarks Metal y Core ML para Whisper STT en niveles de cuantización en M1–M5.',
-            '[GGUF vs GPTQ vs AWQ: ¿qué formato de cuantización deberías usar?](/es/prompt-bites/gguf-vs-gptq-vs-awq) -- cómo se compara el enfoque en GGUF de esta guía con los formatos exclusivos para GPU GPTQ y AWQ usados en producción.',
+            '[GGUF vs GPTQ vs AWQ: ¿qué formato de cuantización deberías usar?](/es/prompt-bites/gguf-vs-gptq-vs-awq) -- cómo se compara el enfoque en GGUF de esta guía con los formatos GPTQ y AWQ, orientados sobre todo a GPU, usados en producción.',
           ],
         },
         nextSteps: {
@@ -1254,7 +1254,7 @@ schema: {
             },
             {
               q: '¿Cuál es la diferencia entre cuantización GGUF y GPTQ?',
-              a: 'GGUF (formato llama.cpp) y GPTQ son dos enfoques de cuantización diferentes. GGUF usa K-Quants y funciona en CPU y GPU. GPTQ se ejecuta sobre todo en GPU y requiere PyTorch. Para inferencia local con Ollama, LM Studio o Jan AI, GGUF es el formato correcto. GPTQ se usa con frameworks de inferencia orientados a GPU como AutoGPTQ y vLLM.',
+              a: 'GGUF (formato llama.cpp) y GPTQ son dos enfoques de cuantización diferentes. GGUF usa K-Quants y funciona en CPU y GPU. GPTQ se ejecuta sobre todo en GPU y requiere PyTorch. Para inferencia local con Ollama, LM Studio o Jan AI, GGUF es el formato correcto. GPTQ se usa con frameworks de inferencia orientados a GPU como GPTQModel y vLLM.',
             },
             {
               q: '¿Cuál es la diferencia entre Q4_K_M y Q4_0?',
@@ -2786,7 +2786,7 @@ schema: {
             '[Executando modelos 70B em Apple Silicon M5 Max](/pt/local-llms/running-70b-models-apple-silicon-m5-max) — 70B nativo em Q5 sem limites de VRAM: como a memória unificada muda as decisões de quantização.',
             '[Ollama no Mac: guia de configuração Apple Silicon 2026](/pt/local-llms/ollama-on-mac-apple-silicon-setup-2026) — Execute modelos GGUF quantizados no Mac com aceleração GPU Metal automática.',
             '[Whisper no Apple Silicon 2026](/pt/local-llms/apple-silicon-whisper-metal-benchmark) — Benchmarks Metal e Core ML para Whisper STT em níveis de quantização em M1–M5.',
-            '[GGUF vs GPTQ vs AWQ: qual formato de quantização você deve usar?](/pt/prompt-bites/gguf-vs-gptq-vs-awq) -- como o foco em GGUF deste guia se compara aos formatos exclusivos para GPU GPTQ e AWQ usados em produção.',
+            '[GGUF vs GPTQ vs AWQ: qual formato de quantização você deve usar?](/pt/prompt-bites/gguf-vs-gptq-vs-awq) -- como o foco em GGUF deste guia se compara aos formatos GPTQ e AWQ, voltados principalmente para GPU, usados em produção.',
           ],
         },
         nextSteps: {
@@ -2824,7 +2824,7 @@ schema: {
             { q: 'O Ollama usa automaticamente a melhor quantização?', a: 'Sim — quando você executa `ollama pull llama3.1:8b`, o Ollama baixa a variante Q4_K_M por padrão. Para baixar uma quantização específica, adicione a tag: `ollama pull llama3.1:8b-instruct-q5_K_M`. As tags de quantização disponíveis para cada modelo estão listadas na página do modelo em ollama.com/library.' },
             { q: 'Posso quantizar um modelo eu mesmo em vez de baixar uma versão pré-quantizada?', a: 'Sim — llama.cpp inclui um binário `quantize` que converte arquivos GGUF para qualquer nível de quantização suportado. O processo leva 5–30 minutos dependendo do tamanho do modelo. A maioria dos usuários deve baixar arquivos GGUF pré-quantizados do Hugging Face em vez de quantizar eles mesmos, já que os resultados são equivalentes.' },
             { q: 'A quantização afeta a janela de contexto do modelo?', a: 'Não — a quantização afeta apenas a precisão dos pesos do modelo, não o comprimento do contexto. Um modelo Llama 3.1 8B suporta 128K tokens seja em Q4_K_M ou FP16. No entanto, processar contextos mais longos exige mais RAM independentemente da quantização — processar um contexto de 64K tokens com um modelo 7B Q4_K_M pode exigir 10+ GB de RAM.' },
-            { q: 'Qual é a diferença entre quantização GGUF e GPTQ?', a: 'GGUF (formato llama.cpp) e GPTQ são duas abordagens diferentes. GGUF usa K-Quants e roda em CPU e GPU. GPTQ é executado principalmente em GPU e requer PyTorch. Para inferência local com Ollama, LM Studio ou Jan AI, GGUF é o formato correto. GPTQ é usado com frameworks de inferência focados em GPU como AutoGPTQ e vLLM.' },
+            { q: 'Qual é a diferença entre quantização GGUF e GPTQ?', a: 'GGUF (formato llama.cpp) e GPTQ são duas abordagens diferentes. GGUF usa K-Quants e roda em CPU e GPU. GPTQ é executado principalmente em GPU e requer PyTorch. Para inferência local com Ollama, LM Studio ou Jan AI, GGUF é o formato correto. GPTQ é usado com frameworks de inferência focados em GPU como GPTQModel e vLLM.' },
             { q: 'Qual é a diferença entre Q4_K_M e Q4_0?', a: 'Q4_K_M e Q4_0 são ambas quantização de 4 bits, mas usam algoritmos diferentes. Q4_0 é o formato uniforme de 4 bits original do llama.cpp inicial. Q4_K_M é um K-Quant introduzido em 2023 — agrupa os pesos em blocos e aplica precisão mista dentro de cada bloco, recuperando 5-8% de qualidade com o mesmo tamanho de RAM. Quando você vir ambos no Hugging Face, escolha sempre Q4_K_M. Q4_0 existe apenas por compatibilidade legada.' },
             { q: 'Há diferença de qualidade entre modelos Q4_K_M de diferentes provedores no Hugging Face?', a: 'O algoritmo de quantização é padronizado no llama.cpp, então quantizações Q4_K_M do mesmo modelo base devem ser quase idênticas independentemente de quem criou o arquivo GGUF. No entanto, alguns provedores aplicam ajustes adicionais (quantização imatrix) que melhoram a qualidade. Arquivos descritos como quantizados com "imat" ou "importance matrix" costumam ter qualidade maior no mesmo número de bits.' },
             { q: 'O que é quantização imatrix?', a: 'A quantização imatrix (matriz de importância) usa dados de calibração para atribuir níveis de precisão diferentes a pesos diferentes, com base na importância deles para a saída do modelo. Pesos que mais afetam as previsões são quantizados com mais bits; pesos menos importantes usam menos bits. Resultado: melhor qualidade no mesmo número de bits em comparação com a quantização uniforme. A documentação de quantização do llama.cpp indica que um arquivo imatrix adequado pode minimizar a perda de precisão da quantização.' },
@@ -3243,7 +3243,7 @@ schema: {
             '[70B-Modelle auf Apple Silicon M5 Max](/de/local-llms/running-70b-models-apple-silicon-m5-max) -- Nativer 70B-Betrieb ohne VRAM-Grenzen: wie Unified Memory Quantisierungsentscheidungen ändert.',
             '[Ollama auf Mac: Apple Silicon Setup 2026](/de/local-llms/ollama-on-mac-apple-silicon-setup-2026) -- Quantisierte GGUF-Modelle auf Mac mit automatischer Metal GPU-Beschleunigung ausführen.',
             '[Whisper auf Apple Silicon 2026](/de/local-llms/apple-silicon-whisper-metal-benchmark) -- Metal- und Core ML-Benchmarks für Whisper STT-Quantisierung über M1–M5.',
-            '[GGUF vs. GPTQ vs. AWQ: Welches Quantisierungsformat sollten Sie verwenden?](/de/prompt-bites/gguf-vs-gptq-vs-awq) -- wie der GGUF-Fokus dieses Leitfadens im Vergleich zu den reinen GPU-Formaten GPTQ und AWQ abschneidet, die im Produktions-Serving verwendet werden.',
+            '[GGUF vs. GPTQ vs. AWQ: Welches Quantisierungsformat sollten Sie verwenden?](/de/prompt-bites/gguf-vs-gptq-vs-awq) -- wie der GGUF-Fokus dieses Leitfadens im Vergleich zu den überwiegend GPU-basierten Formaten GPTQ und AWQ abschneidet, die im Produktions-Serving verwendet werden.',
           ],
         },
         nextSteps: {
@@ -3292,7 +3292,7 @@ schema: {
             },
             {
               q: 'Was ist der Unterschied zwischen GGUF und GPTQ-Quantisierung?',
-              a: 'GGUF (llama.cpp-Format) und GPTQ sind zwei verschiedene Quantisierungsansätze. GGUF verwendet K-Quants und läuft auf CPU und GPU. GPTQ läuft überwiegend auf der GPU und erfordert PyTorch. Für lokale Inference mit Ollama, LM Studio oder Jan AI ist GGUF das richtige Format. GPTQ wird mit GPU-fokussierten Inference-Frameworks wie AutoGPTQ und vLLM verwendet.',
+              a: 'GGUF (llama.cpp-Format) und GPTQ sind zwei verschiedene Quantisierungsansätze. GGUF verwendet K-Quants und läuft auf CPU und GPU. GPTQ läuft überwiegend auf der GPU und erfordert PyTorch. Für lokale Inference mit Ollama, LM Studio oder Jan AI ist GGUF das richtige Format. GPTQ wird mit GPU-fokussierten Inference-Frameworks wie GPTQModel und vLLM verwendet.',
             },
             {
               q: 'Gibt es einen Qualitätsunterschied zwischen Q4_K_M-Modellen von verschiedenen Anbietern auf Hugging Face?',
@@ -3971,7 +3971,7 @@ schema: {
             '[Modèles 70B sur Apple Silicon M5 Max](/fr/local-llms/running-70b-models-apple-silicon-m5-max) -- 70B natif sans limite VRAM : comment la mémoire unifiée change les décisions de quantification.',
             '[Ollama sur Mac : Guide Apple Silicon 2026](/fr/local-llms/ollama-on-mac-apple-silicon-setup-2026) -- Exécuter des modèles GGUF quantifiés sur Mac avec accélération Metal GPU automatique.',
             '[Whisper sur Apple Silicon 2026](/fr/local-llms/apple-silicon-whisper-metal-benchmark) -- Benchmarks Metal et Core ML pour la quantification Whisper STT sur M1–M5.',
-            '[GGUF vs GPTQ vs AWQ : quel format de quantisation utiliser ?](/fr/prompt-bites/gguf-vs-gptq-vs-awq) -- comment l\'orientation GGUF de ce guide se compare aux formats GPU uniquement GPTQ et AWQ utilisés en production.',
+            '[GGUF vs GPTQ vs AWQ : quel format de quantisation utiliser ?](/fr/prompt-bites/gguf-vs-gptq-vs-awq) -- comment l\'orientation GGUF de ce guide se compare aux formats GPTQ et AWQ, surtout destinés au GPU, utilisés en production.',
           ],
         },
         nextSteps: {
@@ -3997,7 +3997,7 @@ schema: {
             { q: 'Ollama utilise-t-il automatiquement la meilleure quantification ?', a: 'Oui -- lorsque vous exécutez `ollama pull llama3.1:8b`, Ollama télécharge la variante Q4_K_M par défaut. Pour tirer une quantification spécifique, ajoutez le tag : `ollama pull llama3.1:8b-instruct-q5_K_M`. Les tags de quantification disponibles pour chaque modèle sont listés sur la page du modèle sur ollama.com/library.' },
             { q: 'Puis-je quantifier un modèle moi-même au lieu de télécharger une version pré-quantifiée ?', a: 'Oui -- llama.cpp inclut un binaire `quantize` qui convertit les fichiers GGUF à n\'importe quel niveau de quantification pris en charge. Le processus prend 5-30 minutes selon la taille du modèle. La plupart des utilisateurs devraient télécharger les fichiers GGUF pré-quantifiés de Hugging Face plutôt que de quantifier eux-mêmes, car les résultats sont équivalents.' },
             { q: 'La quantification affecte-t-elle la fenêtre de contexte du modèle ?', a: 'Non -- la quantification n\'affecte que la précision des poids du modèle, pas la longueur du contexte. Un modèle Llama 3.1 8B prend en charge 128K tokens, qu\'il soit quantifié en Q4_K_M ou exécuté en FP16. Cependant, traiter des contextes plus longs nécessite plus de RAM indépendamment de la quantification.' },
-            { q: 'Quelle est la différence entre la quantification GGUF et GPTQ ?', a: 'GGUF (format llama.cpp) et GPTQ sont deux approches différentes. GGUF utilise K-Quants et s\'exécute sur CPU et GPU. GPTQ s\'exécute surtout sur GPU et nécessite PyTorch. Pour l\'inférence locale avec Ollama, LM Studio ou Jan AI, GGUF est le format correct. GPTQ est utilisé avec des frameworks d\'inférence GPU comme AutoGPTQ et vLLM.' },
+            { q: 'Quelle est la différence entre la quantification GGUF et GPTQ ?', a: 'GGUF (format llama.cpp) et GPTQ sont deux approches différentes. GGUF utilise K-Quants et s\'exécute sur CPU et GPU. GPTQ s\'exécute surtout sur GPU et nécessite PyTorch. Pour l\'inférence locale avec Ollama, LM Studio ou Jan AI, GGUF est le format correct. GPTQ est utilisé avec des frameworks d\'inférence GPU comme GPTQModel et vLLM.' },
             { q: 'Y a-t-il une différence de qualité entre les modèles Q4_K_M de différents fournisseurs sur Hugging Face ?', a: 'L\'algorithme de quantification est standardisé dans llama.cpp, donc les quantifications Q4_K_M du même modèle de base devraient être pratiquement identiques indépendamment du créateur du fichier GGUF. Cependant, certains fournisseurs appliquent des ajustements supplémentaires (quantification imatrix) qui améliorent la qualité.' },
             { q: 'Quelle est la différence entre Q4_K_M et Q4_0 ?', a: 'Q4_K_M et Q4_0 sont deux quantifications 4 bits, mais avec des algorithmes différents. Q4_0 est le format 4 bits uniforme d\'origine des premières versions de llama.cpp. Q4_K_M est un K-quant introduit en 2023 : il regroupe les poids en blocs et applique une précision mixte dans chaque bloc, ce qui récupère 5-8% de qualité à empreinte RAM égale. Si vous voyez les deux sur Hugging Face, choisissez toujours Q4_K_M. Q4_0 ne subsiste que pour la compatibilité.' },
             { q: 'Qu\'est-ce que la quantification imatrix ?', a: 'La quantification imatrix (matrice d\'importance) utilise les données d\'étalonnage pour assigner différents niveaux de précision aux poids selon leur importance pour la sortie du modèle. Les poids qui affectent le plus les prédictions sont quantifiés avec plus de bits ; les poids moins importants utilisent moins de bits. Résultat : meilleure qualité au même nombre de bits par rapport à la quantification uniforme.' },
@@ -4197,7 +4197,7 @@ schema: {
             'name': 'Quelle est la différence entre la quantification GGUF et GPTQ ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'GGUF (format llama.cpp) et GPTQ sont deux approches différentes. GGUF utilise K-Quants et s\'exécute sur CPU et GPU. GPTQ s\'exécute surtout sur GPU et nécessite PyTorch. Pour l\'inférence locale avec Ollama, LM Studio ou Jan AI, GGUF est le format correct. GPTQ est utilisé avec des frameworks d\'inférence GPU comme AutoGPTQ et vLLM.',
+              'text': 'GGUF (format llama.cpp) et GPTQ sont deux approches différentes. GGUF utilise K-Quants et s\'exécute sur CPU et GPU. GPTQ s\'exécute surtout sur GPU et nécessite PyTorch. Pour l\'inférence locale avec Ollama, LM Studio ou Jan AI, GGUF est le format correct. GPTQ est utilisé avec des frameworks d\'inférence GPU comme GPTQModel et vLLM.',
             },
           },
           {
@@ -4680,7 +4680,7 @@ schema: {
             '[Apple Silicon M5 Maxで70Bモデルを実行](/ja/local-llms/running-70b-models-apple-silicon-m5-max) -- VRAMの制限なしにネイティブ70B：ユニファイドメモリが量子化決定をどう変えるか。',
             '[MacでOllama：Apple Siliconセットアップ2026](/ja/local-llms/ollama-on-mac-apple-silicon-setup-2026) -- Metal GPU自動加速で量子化GGUFモデルをMacで実行。',
             '[Apple Silicon 2026でのWhisper](/ja/local-llms/apple-silicon-whisper-metal-benchmark) -- M1-M5でのWhisper STT量子化のMetalとCore MLベンチマーク。',
-            '[GGUF対GPTQ対AWQ：どの量子化形式を使うべきか？](/ja/prompt-bites/gguf-vs-gptq-vs-awq) -- 本ガイドが重視するGGUFが、本番サービングで使われるGPU専用形式のGPTQやAWQとどう違うか。',
+            '[GGUF対GPTQ対AWQ：どの量子化形式を使うべきか？](/ja/prompt-bites/gguf-vs-gptq-vs-awq) -- 本ガイドが重視するGGUFが、本番サービングで使われる主にGPU向けの形式であるGPTQやAWQとどう違うか。',
           ],
         },
         nextSteps: {
@@ -5389,7 +5389,7 @@ schema: {
             '[在Apple Silicon M5 Max上运行70B模型](/zh/local-llms/running-70b-models-apple-silicon-m5-max)----无VRAM限制的原生70B：统一内存如何改变量化决策。',
             '[Mac上的Ollama：Apple Silicon设置2026](/zh/local-llms/ollama-on-mac-apple-silicon-setup-2026)----使用Metal GPU自动加速在Mac上运行量化GGUF模型。',
             '[Apple Silicon 2026上的Whisper](/zh/local-llms/apple-silicon-whisper-metal-benchmark)----M1-M5上Whisper STT量化的Metal和Core ML基准测试。',
-            '[GGUF对比GPTQ对比AWQ：应该使用哪种量化格式？](/zh/prompt-bites/gguf-vs-gptq-vs-awq) -- 本指南侧重的GGUF与生产环境中使用的纯GPU格式GPTQ和AWQ相比如何。',
+            '[GGUF对比GPTQ对比AWQ：应该使用哪种量化格式？](/zh/prompt-bites/gguf-vs-gptq-vs-awq) -- 本指南侧重的GGUF与生产环境中使用的主要面向GPU的GPTQ和AWQ格式相比如何。',
           ],
         },
         nextSteps: {
@@ -6364,7 +6364,7 @@ schema: {
             '[Apple Silicon M5 Max에서 70B 모델 실행](/ko/local-llms/running-70b-models-apple-silicon-m5-max) — VRAM 제한 없이 Q5 품질로 70B 네이티브 실행: 통합 메모리가 양자화 결정을 어떻게 바꾸는가.',
             '[Mac의 Ollama: Apple Silicon 설정 가이드 2026](/ko/local-llms/ollama-on-mac-apple-silicon-setup-2026) — 자동 Metal GPU 가속으로 Mac에서 양자화 GGUF 모델 실행.',
             '[Apple Silicon Whisper 2026](/ko/local-llms/apple-silicon-whisper-metal-benchmark) — M1–M5에서 양자화 수준별 Whisper STT Metal 및 Core ML 벤치마크.',
-            '[GGUF 대 GPTQ 대 AWQ: 어떤 양자화 형식을 사용해야 하는가?](/ko/prompt-bites/gguf-vs-gptq-vs-awq) -- 이 가이드가 중점을 두는 GGUF가 프로덕션 서빙에 사용되는 GPU 전용 형식인 GPTQ 및 AWQ와 어떻게 비교되는지.',
+            '[GGUF 대 GPTQ 대 AWQ: 어떤 양자화 형식을 사용해야 하는가?](/ko/prompt-bites/gguf-vs-gptq-vs-awq) -- 이 가이드가 중점을 두는 GGUF가 프로덕션 서빙에 사용되는 주로 GPU용 형식인 GPTQ 및 AWQ와 어떻게 비교되는지.',
           ],
         },
         nextSteps: {
