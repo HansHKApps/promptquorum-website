@@ -124919,5 +124919,328 @@
       "t14": "2027-01-03",
       "t28": "2027-01-17"
     }
+  },
+  {
+    "id": "1c00d453-ae42-4b9f-a70f-a89985dcfe5d",
+    "slug": "/local-llms/llm-quantization-explained",
+    "date": "2026-12-20T12:55:43.100Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "29 FAQ item(s)",
+        "new": "29 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "4575bcde-1b3a-4526-b384-75dc62922dd1",
+    "slug": "/es/local-llms/llm-quantization-explained",
+    "date": "2026-12-20T12:55:43.101Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "29 FAQ item(s)",
+        "new": "29 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "7c75015b-b375-44ed-ad95-0f514d66b9cc",
+    "slug": "/ar/local-llms/llm-quantization-explained",
+    "date": "2026-12-20T12:55:43.101Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "29 FAQ item(s)",
+        "new": "29 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "8e945aeb-5600-48f5-aec1-cd96b4919100",
+    "slug": "/pt/local-llms/llm-quantization-explained",
+    "date": "2026-12-20T12:55:43.101Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "29 FAQ item(s)",
+        "new": "29 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "a3129d6a-b3d3-4bc9-81eb-839a6df724b6",
+    "slug": "/de/local-llms/llm-quantization-explained",
+    "date": "2026-12-20T12:55:43.101Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "31 FAQ item(s)",
+        "new": "31 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "a85bbcd1-90e3-4488-81c3-f8630b5d8125",
+    "slug": "/fr/local-llms/llm-quantization-explained",
+    "date": "2026-12-20T12:55:43.101Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "29 FAQ item(s)",
+        "new": "29 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "b316d87a-9754-42f8-9b43-c5b9b72b1814",
+    "slug": "/ja/local-llms/llm-quantization-explained",
+    "date": "2026-12-20T12:55:43.102Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "29 FAQ item(s)",
+        "new": "29 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "cba93b42-dff6-41ee-ba88-f903a27d4da9",
+    "slug": "/zh/local-llms/llm-quantization-explained",
+    "date": "2026-12-20T12:55:43.102Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "29 FAQ item(s)",
+        "new": "29 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "dbe11616-d13d-4567-a1d2-693fd679ee36",
+    "slug": "/ko/local-llms/llm-quantization-explained",
+    "date": "2026-12-20T12:55:43.102Z",
+    "fields": [
+      {
+        "field": "faqs",
+        "old": "29 FAQ item(s)",
+        "new": "29 FAQ item(s), 1 new or reworded"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "9535ac21-ff27-4e73-a09a-e0ae8190b4ec",
+    "slug": "/power-local-llm/kilo-code-review",
+    "date": "2026-12-20T12:55:43.129Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Kilo Code is a free, open-source (MIT) AI coding agent for VS Code, JetBrains, and CLI that supports local models via Ollama and LM Studio. Now owned by Anaconda.",
+        "new": "Kilo Code is a free, open-source (MIT) AI coding agent for VS Code, JetBrains and CLI with local models via Ollama and LM Studio. Owned by Anaconda."
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "9dbdeba7-07db-4e7a-a86a-556c20ac2ab9",
+    "slug": "/de/power-local-llm/kilo-code-review",
+    "date": "2026-12-20T12:55:43.130Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Kilo Code ist ein kostenloser, quelloffener (MIT) KI-Coding-Agent für VS Code, JetBrains und CLI mit lokaler Modellunterstützung über Ollama. Jetzt im Besitz von Anaconda.",
+        "new": "Kilo Code: kostenloser Open-Source-Coding-Agent (MIT) für VS Code, JetBrains und CLI, mit lokalen Modellen über Ollama. Gehört jetzt zu Anaconda."
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "3926af89-8e21-4c33-ad99-18613ac8f90c",
+    "slug": "/fr/power-local-llm/kilo-code-review",
+    "date": "2026-12-20T12:55:43.130Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Kilo Code est un agent de codage IA gratuit et open source (MIT) pour VS Code, JetBrains et CLI, avec support des modèles locaux via Ollama. Désormais détenu par Anaconda.",
+        "new": "Kilo Code : agent de codage IA gratuit et open source (MIT) pour VS Code, JetBrains et CLI, avec modèles locaux via Ollama. Détenu par Anaconda."
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "3735a52f-c1d6-4c26-a01d-98552253e546",
+    "slug": "/es/power-local-llm/kilo-code-review",
+    "date": "2026-12-20T12:55:43.130Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Kilo Code es un agente de codificación con IA gratuito y open source (MIT) para VS Code, JetBrains y CLI, con soporte de modelos locales vía Ollama. Ahora propiedad de Anaconda.",
+        "new": "Kilo Code: agente de código con IA gratuito y open source (MIT) para VS Code, JetBrains y CLI, con modelos locales vía Ollama. Es de Anaconda."
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "39d1e3d1-8dcb-4549-aadc-f8dd07f49ba7",
+    "slug": "/pt/power-local-llm/kilo-code-review",
+    "date": "2026-12-20T12:55:43.130Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "O Kilo Code é um agente de codificação com IA gratuito e open source (MIT) para VS Code, JetBrains e CLI, com suporte a modelos locais via Ollama. Agora pertence à Anaconda.",
+        "new": "Kilo Code: agente de código com IA gratuito e open source (MIT) para VS Code, JetBrains e CLI, com modelos locais via Ollama. Pertence à Anaconda."
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "78ae7be9-c656-4ae6-8c66-fcfc4872ad97",
+    "slug": "/ja/power-local-llm/kilo-code-review",
+    "date": "2026-12-20T12:55:43.130Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Kilo Codeレビュー2026：オープンソースコーディングエージェント",
+        "new": "Kilo Codeレビュー2026：OSSコーディング支援"
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "9a163511-eda1-414e-97f0-06d11dd02591",
+    "slug": "/ar/power-local-llm/kilo-code-review",
+    "date": "2026-12-20T12:55:43.130Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Kilo Code وكيل برمجة بالذكاء الاصطناعي مجاني ومفتوح المصدر (MIT) لـ VS Code وJetBrains وCLI، ويدعم النماذج المحلية عبر Ollama. أصبح الآن مملوكًا لشركة Anaconda.",
+        "new": "Kilo Code وكيل برمجة مجاني ومفتوح المصدر (MIT) لـ VS Code وJetBrains وCLI، يدعم النماذج المحلية عبر Ollama. مملوك الآن لشركة Anaconda."
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
+  },
+  {
+    "id": "5618c3d9-0aee-47c5-b5ac-0b27fbc346a4",
+    "slug": "/ko/power-local-llm/kilo-code-review",
+    "date": "2026-12-20T12:55:43.130Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Kilo Code는 VS Code, JetBrains, CLI용 무료 오픈소스(MIT) AI 코딩 에이전트로, Ollama를 통한 로컬 모델을 지원합니다. 현재는 Anaconda가 소유하고 있습니다.",
+        "new": "Kilo Code는 VS Code, JetBrains, CLI용 무료 오픈소스(MIT) AI 코딩 에이전트로, Ollama를 통한 로컬 모델을 지원합니다. 현재 Anaconda 소유입니다."
+      }
+    ],
+    "reason": "Auto-logged from article diff e346c8086..6eae34f62. Baseline is filled later from GSC history (seo-baseline-fill).",
+    "baseline": null,
+    "deployedAt": "2026-12-20",
+    "measure": {
+      "t14": "2027-01-03",
+      "t28": "2027-01-17"
+    }
   }
 ]
