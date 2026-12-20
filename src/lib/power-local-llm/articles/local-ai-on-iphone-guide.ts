@@ -732,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**These apps cover narrower needs: one-time-price chat, Apple-model-only chat, personas, open-source privacy projects and hybrids that mix on-device and cloud.** Check the hybrid warnings in particular, because a hybrid app is only local while you stay on its on-device mode.',
         items: [
-          '[Cloak: Local AI](/power-local-llm/cloak-local-ai-review): paid once ($19.99 in the US store), downloads one recommended model, adds Voice Memos and a weekly Recap built from Photos, Location and Voice Memos on iPhone. Limit: no model picker and the model name is not published.',
+          '[Polyaura Cloak (formerly Cloak: Local AI)](/power-local-llm/cloak-local-ai-review): paid once ($19.99 in the US store), downloads one recommended model, adds Voice Memos and a weekly Recap built from Photos, Location and Voice Memos on iPhone. Limit: no model picker and the model name is not published.',
           '[Compass - Local AI](/power-local-llm/compass-local-ai-review): free, answers with Apple Intelligence on the device and reads screenshots with on-device OCR; needs iOS or iPadOS 26. Limit: web search is optional and sends your query to DuckDuckGo or Brave when switched on.',
           '[AI on Device](/power-local-llm/ai-on-device-review): $4.99 once, a 3B model quantized to 2 bits, requires iOS 26 and an Apple Intelligence-compatible device. Limit: no update since 13 October 2025, so treat it as quiet.',
           '[Haplo AI](/power-local-llm/haplo-ai-review): downloads open models such as Qwen and Phi for chat, image input and image generation, no account. Limit: paid app; our review rests on public sources.',
@@ -813,7 +813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ensu](/power-local-llm/ensu-review) and [MemoryAI](/power-local-llm/memoryai-review): local voice dictation (Ensu) and hands-free voice with on-device speech input and read-aloud (MemoryAI) inside a chat app. Limit: voice quality follows the small chat model behind it.',
           '[Oscilla](/power-local-llm/oscilla-review), [LLM Studio Go](/power-local-llm/llm-studio-go-review) and [Pocket AI](/power-local-llm/pocket-ai-review): real-time voice, voice chat with speech, and on-device Whisper input (paid Pro) respectively. Limit: voice adds memory and battery load on top of the chat model.',
           '[Castmates](/power-local-llm/castmates-review): voice calls with characters that, per the maker, run on the phone. Limit: closed source, so the claim rests on the developer.',
-          '[Cloak: Local AI](/power-local-llm/cloak-local-ai-review): turns Voice Memos into notes or chats. Limit: one fixed model.',
+          '[Polyaura Cloak](/power-local-llm/cloak-local-ai-review): turns Voice Memos into notes or chats. Limit: one fixed model.',
           '[Home Assistant Assist](/power-local-llm/home-assistant-assist-review): the voice assistant inside Home Assistant, local with Whisper, Piper and Wyoming per its review; not a standalone iPhone app. Limit: needs a Home Assistant server and an optional LLM agent that is partly experimental.',
           '[Murmur](/power-local-llm/murmur-review): composes instrumental music for photos, videos and games on the device with a one-time Pro unlock. Limit: no vocals.',
         ],
@@ -899,7 +899,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SiYuan](/power-local-llm/siyuan-review): self-hosted, AGPL knowledge workspace on Windows, macOS, Linux, Android, iOS and HarmonyOS, with optional AI features that connect to a model provider you choose. Limit: cloud sync needs a subscription or one-time PRO purchase.',
           '[Karakeep](/power-local-llm/karakeep-review): self-hosted bookmark and notes app with native iOS and Android apps and AI tagging through OpenAI or a local Ollama endpoint. Limit: you run the server with Docker, and tagging is only local if you choose Ollama.',
           '[Linkwarden](/power-local-llm/linkwarden-review): archives a copy of every page you save and can tag links with an AI model you configure, self-hosted or on a paid Cloud edition. Limit: the iPhone app is a client; the AI step runs on the server.',
-          '[Lyonesse](/power-local-llm/lyonesse-review) and [Cloak: Local AI](/power-local-llm/cloak-local-ai-review): turn recordings into notes (Lyonesse) or a weekly recap from Photos, Location and Voice Memos (Cloak). Limit: both are closed source.',
+          '[Lyonesse](/power-local-llm/lyonesse-review) and [Polyaura Cloak](/power-local-llm/cloak-local-ai-review): turn recordings into notes (Lyonesse) or a weekly recap from Photos, Location and Voice Memos (Cloak). Limit: both are closed source.',
         ],
       },
       health: {
@@ -2114,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Diese Apps decken engere Bedürfnisse ab: Chat zum Einmalpreis, Chat nur mit Apple-Modell, Personas, Open-Source-Datenschutzprojekte und Hybride, die On-Device und Cloud mischen.** Achten Sie besonders auf die Hybrid-Warnungen, denn eine Hybrid-App ist nur lokal, solange Sie im On-Device-Modus bleiben.',
         items: [
-          '[Cloak: Local AI](/de/power-local-llm/cloak-local-ai-review): einmalig bezahlt (19,99 $ im US-Store), lädt ein empfohlenes Modell herunter, ergänzt Sprachmemos und eine wöchentliche Zusammenfassung aus Fotos, Standort und Sprachmemos auf dem iPhone. Grenze: keine Modellauswahl, und der Modellname ist nicht veröffentlicht.',
+          '[Polyaura Cloak (ehemals Cloak: Local AI)](/de/power-local-llm/cloak-local-ai-review): einmalig bezahlt (19,99 $ im US-Store), lädt ein empfohlenes Modell herunter, ergänzt Sprachmemos und eine wöchentliche Zusammenfassung aus Fotos, Standort und Sprachmemos auf dem iPhone. Grenze: keine Modellauswahl, und der Modellname ist nicht veröffentlicht.',
           '[Compass - Local AI](/de/power-local-llm/compass-local-ai-review): kostenlos, antwortet mit Apple Intelligence auf dem Gerät und liest Screenshots mit OCR auf dem Gerät; erfordert iOS oder iPadOS 26. Grenze: Die Websuche ist optional und sendet Ihre Anfrage an DuckDuckGo oder Brave, wenn sie eingeschaltet ist.',
           '[AI on Device](/de/power-local-llm/ai-on-device-review): 4,99 $ einmalig, ein 3B-Modell mit 2 Bit quantisiert, erfordert iOS 26 und ein mit Apple Intelligence kompatibles Gerät. Grenze: kein Update seit dem 13. Oktober 2025, behandeln Sie sie daher als ruhend.',
           '[Haplo AI](/de/power-local-llm/haplo-ai-review): lädt offene Modelle wie Qwen und Phi herunter für Chat, Bildeingabe und Bilderzeugung, kein Konto. Grenze: kostenpflichtige App; unser Review beruht auf öffentlichen Quellen.',
@@ -2195,7 +2195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ensu](/de/power-local-llm/ensu-review) und [MemoryAI](/de/power-local-llm/memoryai-review): lokales Sprachdiktat (Ensu) und freihändige Sprache mit Spracheingabe auf dem Gerät und Vorlesen (MemoryAI) innerhalb einer Chat-App. Grenze: Die Sprachqualität folgt dem kleinen Chat-Modell dahinter.',
           '[Oscilla](/de/power-local-llm/oscilla-review), [LLM Studio Go](/de/power-local-llm/llm-studio-go-review) und [Pocket AI](/de/power-local-llm/pocket-ai-review): Echtzeit-Sprache, Sprach-Chat mit Sprachausgabe beziehungsweise Whisper-Eingabe auf dem Gerät (kostenpflichtiges Pro). Grenze: Sprache belastet Speicher und Akku zusätzlich zum Chat-Modell.',
           '[Castmates](/de/power-local-llm/castmates-review): Sprachanrufe mit Charakteren, die laut Hersteller auf dem Telefon laufen. Grenze: Closed Source, die Aussage beruht daher auf dem Entwickler.',
-          '[Cloak: Local AI](/de/power-local-llm/cloak-local-ai-review): macht aus Sprachmemos Notizen oder Chats. Grenze: ein festes Modell.',
+          '[Polyaura Cloak](/de/power-local-llm/cloak-local-ai-review): macht aus Sprachmemos Notizen oder Chats. Grenze: ein festes Modell.',
           '[Home Assistant Assist](/de/power-local-llm/home-assistant-assist-review): der Sprachassistent in Home Assistant, laut Review lokal mit Whisper, Piper und Wyoming; keine eigenständige iPhone-App. Grenze: braucht einen Home-Assistant-Server und einen optionalen LLM-Agenten, der teils experimentell ist.',
           '[Murmur](/de/power-local-llm/murmur-review): komponiert auf dem Gerät instrumentale Musik für Fotos, Videos und Spiele mit einer einmaligen Pro-Freischaltung. Grenze: kein Gesang.',
         ],
@@ -2281,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SiYuan](/de/power-local-llm/siyuan-review): selbst gehosteter Wissens-Arbeitsbereich unter AGPL für Windows, macOS, Linux, Android, iOS und HarmonyOS, mit optionalen KI-Funktionen, die sich mit einem Modellanbieter Ihrer Wahl verbinden. Grenze: Cloud-Synchronisierung braucht ein Abo oder einen einmaligen PRO-Kauf.',
           '[Karakeep](/de/power-local-llm/karakeep-review): selbst gehostete Lesezeichen- und Notizen-App mit nativen iOS- und Android-Apps und KI-Verschlagwortung über OpenAI oder einen lokalen Ollama-Endpunkt. Grenze: Sie betreiben den Server mit Docker, und die Verschlagwortung ist nur lokal, wenn Sie Ollama wählen.',
           '[Linkwarden](/de/power-local-llm/linkwarden-review): archiviert eine Kopie jeder gespeicherten Seite und kann Links mit einem von Ihnen konfigurierten KI-Modell verschlagworten, selbst gehostet oder in einer kostenpflichtigen Cloud-Edition. Grenze: Die iPhone-App ist ein Client; der KI-Schritt läuft auf dem Server.',
-          '[Lyonesse](/de/power-local-llm/lyonesse-review) und [Cloak: Local AI](/de/power-local-llm/cloak-local-ai-review): machen aus Aufnahmen Notizen (Lyonesse) oder aus Fotos, Standort und Sprachmemos eine wöchentliche Zusammenfassung (Cloak). Grenze: beide sind Closed Source.',
+          '[Lyonesse](/de/power-local-llm/lyonesse-review) und [Polyaura Cloak](/de/power-local-llm/cloak-local-ai-review): machen aus Aufnahmen Notizen (Lyonesse) oder aus Fotos, Standort und Sprachmemos eine wöchentliche Zusammenfassung (Cloak). Grenze: beide sind Closed Source.',
         ],
       },
       health: {
@@ -3496,7 +3496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Ces applications répondent à des besoins plus étroits : conversation à prix unique, conversation avec le seul modèle d\'Apple, personnages, projets open source axés sur la confidentialité et hybrides mêlant sur l\'appareil et cloud.** Lisez en particulier les avertissements sur les hybrides, car une application hybride n\'est locale que tant que vous restez dans son mode sur l\'appareil.',
         items: [
-          '[Cloak: Local AI](/fr/power-local-llm/cloak-local-ai-review) : payant une fois ($19.99 sur le store américain), télécharge un modèle recommandé, ajoute Notes vocales et un Récap hebdomadaire construit à partir de Photos, Localisation et Notes vocales sur iPhone. Limite : pas de sélecteur de modèle et le nom du modèle n\'est pas publié.',
+          '[Polyaura Cloak (ex-Cloak: Local AI)](/fr/power-local-llm/cloak-local-ai-review) : payant une fois ($19.99 sur le store américain), télécharge un modèle recommandé, ajoute Notes vocales et un Récap hebdomadaire construit à partir de Photos, Localisation et Notes vocales sur iPhone. Limite : pas de sélecteur de modèle et le nom du modèle n\'est pas publié.',
           '[Compass - Local AI](/fr/power-local-llm/compass-local-ai-review) : gratuit, répond avec Apple Intelligence sur l\'appareil et lit les captures d\'écran par OCR sur l\'appareil ; exige iOS ou iPadOS 26. Limite : la recherche web est optionnelle et envoie votre requête à DuckDuckGo ou Brave lorsqu\'elle est activée.',
           '[AI on Device](/fr/power-local-llm/ai-on-device-review) : $4.99 une fois, un modèle de 3B quantifié sur 2 bits, exige iOS 26 et un appareil compatible Apple Intelligence. Limite : aucune mise à jour depuis le 13 octobre 2025, considérez-la donc comme peu active.',
           '[Haplo AI](/fr/power-local-llm/haplo-ai-review) : télécharge des modèles ouverts comme Qwen et Phi pour la conversation, l\'entrée d\'images et la génération d\'images, sans compte. Limite : application payante ; notre analyse repose sur des sources publiques.',
@@ -3577,7 +3577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ensu](/fr/power-local-llm/ensu-review) et [MemoryAI](/fr/power-local-llm/memoryai-review) : dictée vocale locale (Ensu) et voix mains libres avec saisie vocale sur l\'appareil et lecture à voix haute (MemoryAI) au sein d\'une application de conversation. Limite : la qualité vocale suit celle du petit modèle de conversation qui se trouve derrière.',
           '[Oscilla](/fr/power-local-llm/oscilla-review), [LLM Studio Go](/fr/power-local-llm/llm-studio-go-review) et [Pocket AI](/fr/power-local-llm/pocket-ai-review) : respectivement voix en temps réel, conversation vocale avec parole, et saisie Whisper sur l\'appareil (Pro payant). Limite : la voix ajoute de la charge mémoire et batterie au modèle de conversation.',
           '[Castmates](/fr/power-local-llm/castmates-review) : appels vocaux avec des personnages qui, selon l\'éditeur, s\'exécutent sur le téléphone. Limite : code fermé, l\'affirmation repose donc sur le développeur.',
-          '[Cloak: Local AI](/fr/power-local-llm/cloak-local-ai-review) : transforme les Notes vocales en notes ou en conversations. Limite : un seul modèle fixe.',
+          '[Polyaura Cloak](/fr/power-local-llm/cloak-local-ai-review) : transforme les Notes vocales en notes ou en conversations. Limite : un seul modèle fixe.',
           '[Home Assistant Assist](/fr/power-local-llm/home-assistant-assist-review) : l\'assistant vocal de Home Assistant, local avec Whisper, Piper et Wyoming d\'après son analyse ; pas une application iPhone autonome. Limite : exige un serveur Home Assistant et un agent LLM optionnel en partie expérimental.',
           '[Murmur](/fr/power-local-llm/murmur-review) : compose sur l\'appareil de la musique instrumentale pour des photos, des vidéos et des jeux, avec un déverrouillage Pro unique. Limite : pas de voix chantée.',
         ],
@@ -3663,7 +3663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SiYuan](/fr/power-local-llm/siyuan-review) : espace de connaissances auto-hébergé sous licence AGPL sur Windows, macOS, Linux, Android, iOS et HarmonyOS, avec des fonctions d\'IA optionnelles qui se connectent à un fournisseur de modèles de votre choix. Limite : la synchronisation cloud exige un abonnement ou un achat PRO unique.',
           '[Karakeep](/fr/power-local-llm/karakeep-review) : application de favoris et de notes auto-hébergée avec des applications natives iOS et Android et étiquetage par IA via OpenAI ou un point de terminaison Ollama local. Limite : vous exécutez le serveur avec Docker, et l\'étiquetage n\'est local que si vous choisissez Ollama.',
           '[Linkwarden](/fr/power-local-llm/linkwarden-review) : archive une copie de chaque page que vous enregistrez et peut étiqueter les liens avec un modèle d\'IA que vous configurez, en auto-hébergement ou sur une édition Cloud payante. Limite : l\'application iPhone est un client ; l\'étape d\'IA s\'exécute sur le serveur.',
-          '[Lyonesse](/fr/power-local-llm/lyonesse-review) et [Cloak: Local AI](/fr/power-local-llm/cloak-local-ai-review) : transforment des enregistrements en notes (Lyonesse) ou en récap hebdomadaire à partir de Photos, Localisation et Notes vocales (Cloak). Limite : toutes deux ont un code fermé.',
+          '[Lyonesse](/fr/power-local-llm/lyonesse-review) et [Polyaura Cloak](/fr/power-local-llm/cloak-local-ai-review) : transforment des enregistrements en notes (Lyonesse) ou en récap hebdomadaire à partir de Photos, Localisation et Notes vocales (Cloak). Limite : toutes deux ont un code fermé.',
         ],
       },
       health: {
@@ -4878,7 +4878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**これらのアプリは、より限られたニーズをカバーします。買い切りのチャット、Appleのモデルだけを使うチャット、ペルソナ、オープンソースのプライバシー重視プロジェクト、そしてオンデバイスとクラウドを混ぜたハイブリッド型です。** ハイブリッド型は、オンデバイスのモードにとどまっている間だけローカルなので、特にその警告を確認してください。',
         items: [
-          '[Cloak: Local AI](/ja/power-local-llm/cloak-local-ai-review)：買い切り（米国ストアで$19.99）、推奨モデルを1つダウンロードし、iPhoneで、ボイスメモと、写真・位置情報・ボイスメモから作る週次の振り返りを追加します。制限：モデルの選択機能はなく、モデル名は非公開です。',
+          '[Polyaura Cloak（旧Cloak: Local AI）](/ja/power-local-llm/cloak-local-ai-review)：買い切り（米国ストアで$19.99）、推奨モデルを1つダウンロードし、iPhoneで、ボイスメモと、写真・位置情報・ボイスメモから作る週次の振り返りを追加します。制限：モデルの選択機能はなく、モデル名は非公開です。',
           '[Compass - Local AI](/ja/power-local-llm/compass-local-ai-review)：無料で、デバイス上のApple Intelligenceで回答し、オンデバイスOCRでスクリーンショットを読み取ります。iOSまたはiPadOS 26が必要です。制限：Web検索は任意で、オンにするとクエリがDuckDuckGoまたはBraveに送信されます。',
           '[AI on Device](/ja/power-local-llm/ai-on-device-review)：買い切り$4.99、2ビットに量子化した3Bモデルで、iOS 26とApple Intelligence対応デバイスが必要です。制限：2025年10月13日以降の更新がないため、更新が止まっているものとして扱ってください。',
           '[Haplo AI](/ja/power-local-llm/haplo-ai-review)：QwenやPhiなどのオープンモデルをダウンロードして、チャット、画像入力、画像生成に使え、アカウント不要です。制限：有料アプリで、当サイトのレビューは公開情報に基づいています。',
@@ -4959,7 +4959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ensu](/ja/power-local-llm/ensu-review)と[MemoryAI](/ja/power-local-llm/memoryai-review)：チャットアプリの中で、ローカルの音声入力（Ensu）と、オンデバイスの音声入力と読み上げによるハンズフリー音声（MemoryAI）を提供します。制限：音声の品質は、背後にある小型チャットモデルに左右されます。',
           '[Oscilla](/ja/power-local-llm/oscilla-review)、[LLM Studio Go](/ja/power-local-llm/llm-studio-go-review)、[Pocket AI](/ja/power-local-llm/pocket-ai-review)：それぞれ、リアルタイム音声、音声付きの音声チャット、オンデバイスのWhisper入力（有料Pro）です。制限：音声は、チャットモデルの上にメモリとバッテリーの負荷を加えます。',
           '[Castmates](/ja/power-local-llm/castmates-review)：開発元によると、スマホ上で動くキャラクターとの音声通話です。制限：クローズドソースのため、この主張は開発元の言葉に依拠しています。',
-          '[Cloak: Local AI](/ja/power-local-llm/cloak-local-ai-review)：ボイスメモをノートやチャットに変えます。制限：モデルは1つに固定されています。',
+          '[Polyaura Cloak](/ja/power-local-llm/cloak-local-ai-review)：ボイスメモをノートやチャットに変えます。制限：モデルは1つに固定されています。',
           '[Home Assistant Assist](/ja/power-local-llm/home-assistant-assist-review)：Home Assistantの中の音声アシスタントで、レビューによるとWhisper、Piper、Wyomingでローカルに動きます。単独のiPhoneアプリではありません。制限：Home Assistantサーバーと、一部が実験的な任意のLLMエージェントが必要です。',
           '[Murmur](/ja/power-local-llm/murmur-review)：写真、動画、ゲーム向けのインストゥルメンタル曲をデバイス上で作曲し、一度きりのProアンロックがあります。制限：ボーカルはありません。',
         ],
@@ -5045,7 +5045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SiYuan](/ja/power-local-llm/siyuan-review)：Windows、macOS、Linux、Android、iOS、HarmonyOS向けのセルフホスト型AGPLのナレッジワークスペースで、自分で選ぶモデルプロバイダに接続する任意のAI機能を備えます。制限：クラウド同期にはサブスクリプションか、一度きりのPRO購入が必要です。',
           '[Karakeep](/ja/power-local-llm/karakeep-review)：ネイティブのiOSとAndroidのアプリを備えたセルフホスト型のブックマーク・ノートアプリで、OpenAIまたはローカルのOllamaエンドポイントでAIタグ付けを行います。制限：サーバーはDockerで自分で運用し、タグ付けがローカルになるのはOllamaを選んだ場合だけです。',
           '[Linkwarden](/ja/power-local-llm/linkwarden-review)：保存したすべてのページのコピーをアーカイブし、設定したAIモデルでリンクにタグを付けられます。セルフホスト、または有料のCloud版で利用できます。制限：iPhoneアプリはクライアントで、AIの工程はサーバー上で動きます。',
-          '[Lyonesse](/ja/power-local-llm/lyonesse-review)と[Cloak: Local AI](/ja/power-local-llm/cloak-local-ai-review)：録音をノートに変換（Lyonesse）、または写真・位置情報・ボイスメモから週次の振り返りを作成（Cloak）します。制限：どちらもクローズドソースです。',
+          '[Lyonesse](/ja/power-local-llm/lyonesse-review)と[Polyaura Cloak](/ja/power-local-llm/cloak-local-ai-review)：録音をノートに変換（Lyonesse）、または写真・位置情報・ボイスメモから週次の振り返りを作成（Cloak）します。制限：どちらもクローズドソースです。',
         ],
       },
       health: {
@@ -5977,7 +5977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**这些应用满足的是更窄的需求：一次性付费的聊天、仅使用Apple模型的聊天、人设、开源隐私项目，以及混合设备端与云端的混合型应用。** 请特别留意混合型应用的警告，因为只有停留在其设备端模式时，混合型应用才算本地运行。',
         items: [
-          '[Cloak: Local AI](/zh/power-local-llm/cloak-local-ai-review)：一次性付费（美国商店$19.99），下载一个推荐模型，在iPhone上增加语音备忘录，以及由照片、位置和语音备忘录生成的每周回顾。局限：没有模型选择器，且模型名称未公布。',
+          '[Polyaura Cloak（原 Cloak: Local AI）](/zh/power-local-llm/cloak-local-ai-review)：一次性付费（美国商店$19.99），下载一个推荐模型，在iPhone上增加语音备忘录，以及由照片、位置和语音备忘录生成的每周回顾。局限：没有模型选择器，且模型名称未公布。',
           '[Compass - Local AI](/zh/power-local-llm/compass-local-ai-review)：免费，在设备上用Apple Intelligence作答，并用设备端OCR读取截图；需要iOS或iPadOS 26。局限：网页搜索为可选项，开启后会把你的查询发送给DuckDuckGo或Brave。',
           '[AI on Device](/zh/power-local-llm/ai-on-device-review)：一次性付费$4.99，一个量化到2比特的3B模型，需要iOS 26和兼容Apple Intelligence的设备。局限：自2025年10月13日起没有更新，因此应视为久未更新。',
           '[Haplo AI](/zh/power-local-llm/haplo-ai-review)：下载Qwen和Phi等开放模型，用于聊天、图像输入和图像生成，无需账户。局限：付费应用；我们的评测依据公开资料。',
@@ -6058,7 +6058,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ensu](/zh/power-local-llm/ensu-review)和[MemoryAI](/zh/power-local-llm/memoryai-review)：分别在聊天应用中提供本地语音听写（Ensu）以及带设备端语音输入和朗读的免提语音（MemoryAI）。局限：语音质量取决于背后的小型聊天模型。',
           '[Oscilla](/zh/power-local-llm/oscilla-review)、[LLM Studio Go](/zh/power-local-llm/llm-studio-go-review)和[Pocket AI](/zh/power-local-llm/pocket-ai-review)：分别提供实时语音、带语音的语音聊天，以及设备端Whisper输入（付费Pro）。局限：语音会在聊天模型之外增加内存和电池负担。',
           '[Castmates](/zh/power-local-llm/castmates-review)：与角色进行语音通话，据开发者称在手机上运行。局限：闭源，因此该说法依赖开发者。',
-          '[Cloak: Local AI](/zh/power-local-llm/cloak-local-ai-review)：把语音备忘录转成笔记或聊天。局限：只有一个固定模型。',
+          '[Polyaura Cloak](/zh/power-local-llm/cloak-local-ai-review)：把语音备忘录转成笔记或聊天。局限：只有一个固定模型。',
           '[Home Assistant Assist](/zh/power-local-llm/home-assistant-assist-review)：Home Assistant内的语音助手，据其评测可用Whisper、Piper和Wyoming在本地运行；不是独立的iPhone应用。局限：需要Home Assistant服务器，以及一个部分处于实验阶段的可选LLM智能体。',
           '[Murmur](/zh/power-local-llm/murmur-review)：在设备上为照片、视频和游戏创作器乐，需一次性购买Pro解锁。局限：没有人声。',
         ],
@@ -6144,7 +6144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SiYuan](/zh/power-local-llm/siyuan-review)：自托管的AGPL知识工作区，支持Windows、macOS、Linux、Android、iOS和HarmonyOS，带可选的AI功能，连接你选择的模型提供方。局限：云端同步需要订阅或一次性购买PRO。',
           '[Karakeep](/zh/power-local-llm/karakeep-review)：自托管的书签和笔记应用，带原生iOS和Android应用，通过OpenAI或本地Ollama端点进行AI标签。局限：你需要用Docker运行服务器，且只有选择Ollama时标签才是本地的。',
           '[Linkwarden](/zh/power-local-llm/linkwarden-review)：为你保存的每个页面存档一份副本，并可用你配置的AI模型给链接打标签，可自托管，也可使用付费的Cloud版。局限：iPhone应用只是客户端；AI这一步在服务器上运行。',
-          '[Lyonesse](/zh/power-local-llm/lyonesse-review)和[Cloak: Local AI](/zh/power-local-llm/cloak-local-ai-review)：分别把录音转成笔记（Lyonesse）或由照片、位置和语音备忘录生成每周回顾（Cloak）。局限：二者都是闭源的。',
+          '[Lyonesse](/zh/power-local-llm/lyonesse-review)和[Polyaura Cloak](/zh/power-local-llm/cloak-local-ai-review)：分别把录音转成笔记（Lyonesse）或由照片、位置和语音备忘录生成每周回顾（Cloak）。局限：二者都是闭源的。',
         ],
       },
       health: {
@@ -7200,7 +7200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Estas apps cubren necesidades más concretas: chat de precio único, chat solo con el modelo de Apple, personajes, proyectos de privacidad de código abierto e híbridas que mezclan el dispositivo y la nube.** Fíjate sobre todo en los avisos de las híbridas, porque una app híbrida solo es local mientras te quedes en su modo en el dispositivo.',
         items: [
-          '[Cloak: Local AI](/es/power-local-llm/cloak-local-ai-review): de pago único ($19.99 en la tienda de EE. UU.), descarga un modelo recomendado, añade Notas de voz y un Recap semanal creado a partir de Fotos, Ubicación y Notas de voz en el iPhone. Límite: sin selector de modelo y el nombre del modelo no se publica.',
+          '[Polyaura Cloak (antes Cloak: Local AI)](/es/power-local-llm/cloak-local-ai-review): de pago único ($19.99 en la tienda de EE. UU.), descarga un modelo recomendado, añade Notas de voz y un Recap semanal creado a partir de Fotos, Ubicación y Notas de voz en el iPhone. Límite: sin selector de modelo y el nombre del modelo no se publica.',
           '[Compass - Local AI](/es/power-local-llm/compass-local-ai-review): gratuita, responde con Apple Intelligence en el dispositivo y lee capturas de pantalla con OCR en el dispositivo; requiere iOS o iPadOS 26. Límite: la búsqueda web es opcional y envía tu consulta a DuckDuckGo o Brave cuando se activa.',
           '[AI on Device](/es/power-local-llm/ai-on-device-review): $4.99 una sola vez, un modelo de 3B cuantizado a 2 bits, requiere iOS 26 y un dispositivo compatible con Apple Intelligence. Límite: sin actualización desde el 13 de octubre de 2025, así que considérala inactiva.',
           '[Haplo AI](/es/power-local-llm/haplo-ai-review): descarga modelos abiertos como Qwen y Phi para chat, entrada de imagen y generación de imágenes, sin cuenta. Límite: app de pago; nuestra reseña se basa en fuentes públicas.',
@@ -7281,7 +7281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ensu](/es/power-local-llm/ensu-review) y [MemoryAI](/es/power-local-llm/memoryai-review): dictado por voz local (Ensu) y voz manos libres con entrada de voz en el dispositivo y lectura en voz alta (MemoryAI) dentro de una app de chat. Límite: la calidad de la voz sigue la del modelo de chat pequeño que hay detrás.',
           '[Oscilla](/es/power-local-llm/oscilla-review), [LLM Studio Go](/es/power-local-llm/llm-studio-go-review) y [Pocket AI](/es/power-local-llm/pocket-ai-review): voz en tiempo real, chat de voz con habla y entrada Whisper en el dispositivo (Pro de pago), respectivamente. Límite: la voz añade carga de memoria y batería además del modelo de chat.',
           '[Castmates](/es/power-local-llm/castmates-review): llamadas de voz con personajes que, según el desarrollador, se ejecutan en el teléfono. Límite: código cerrado, así que la afirmación depende del desarrollador.',
-          '[Cloak: Local AI](/es/power-local-llm/cloak-local-ai-review): convierte las Notas de voz en notas o chats. Límite: un único modelo fijo.',
+          '[Polyaura Cloak](/es/power-local-llm/cloak-local-ai-review): convierte las Notas de voz en notas o chats. Límite: un único modelo fijo.',
           '[Home Assistant Assist](/es/power-local-llm/home-assistant-assist-review): el asistente de voz dentro de Home Assistant, local con Whisper, Piper y Wyoming según su reseña; no es una app independiente para iPhone. Límite: necesita un servidor de Home Assistant y un agente LLM opcional que es en parte experimental.',
           '[Murmur](/es/power-local-llm/murmur-review): compone música instrumental para fotos, vídeos y juegos en el dispositivo con un desbloqueo Pro de pago único. Límite: sin voces.',
         ],
@@ -7367,7 +7367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SiYuan](/es/power-local-llm/siyuan-review): espacio de conocimiento autoalojado con licencia AGPL en Windows, macOS, Linux, Android, iOS y HarmonyOS, con funciones de IA opcionales que se conectan a un proveedor de modelos que elijas. Límite: la sincronización en la nube necesita una suscripción o una compra PRO única.',
           '[Karakeep](/es/power-local-llm/karakeep-review): app autoalojada de marcadores y notas con apps nativas para iOS y Android y etiquetado con IA mediante OpenAI o un endpoint local de Ollama. Límite: ejecutas el servidor con Docker, y el etiquetado solo es local si eliges Ollama.',
           '[Linkwarden](/es/power-local-llm/linkwarden-review): archiva una copia de cada página que guardas y puede etiquetar enlaces con un modelo de IA que configures, autoalojado o en una edición Cloud de pago. Límite: la app del iPhone es un cliente; el paso de IA se ejecuta en el servidor.',
-          '[Lyonesse](/es/power-local-llm/lyonesse-review) y [Cloak: Local AI](/es/power-local-llm/cloak-local-ai-review): convierten grabaciones en notas (Lyonesse) o en un resumen semanal a partir de Fotos, Ubicación y Notas de voz (Cloak). Límite: ambas son de código cerrado.',
+          '[Lyonesse](/es/power-local-llm/lyonesse-review) y [Polyaura Cloak](/es/power-local-llm/cloak-local-ai-review): convierten grabaciones en notas (Lyonesse) o en un resumen semanal a partir de Fotos, Ubicación y Notas de voz (Cloak). Límite: ambas son de código cerrado.',
         ],
       },
       health: {
@@ -8582,7 +8582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Estes apps atendem necessidades mais restritas: chat com preço único, chat só com o modelo da Apple, personas, projetos de privacidade de código aberto e híbridos que misturam dispositivo e nuvem.** Preste atenção especial aos avisos sobre híbridos, porque um app híbrido só é local enquanto você fica no modo no dispositivo.',
         items: [
-          '[Cloak: Local AI](/pt/power-local-llm/cloak-local-ai-review): pago uma vez (US$ 19,99 na loja dos EUA), baixa um modelo recomendado, adiciona Gravações de Voz e um Recap semanal feito a partir de Fotos, Localização e Gravações de Voz no iPhone. Limite: sem seletor de modelo e o nome do modelo não é publicado.',
+          '[Polyaura Cloak (antes Cloak: Local AI)](/pt/power-local-llm/cloak-local-ai-review): pago uma vez (US$ 19,99 na loja dos EUA), baixa um modelo recomendado, adiciona Gravações de Voz e um Recap semanal feito a partir de Fotos, Localização e Gravações de Voz no iPhone. Limite: sem seletor de modelo e o nome do modelo não é publicado.',
           '[Compass - Local AI](/pt/power-local-llm/compass-local-ai-review): gratuito, responde com o Apple Intelligence no dispositivo e lê capturas de tela com OCR no dispositivo; exige iOS ou iPadOS 26. Limite: a busca na web é opcional e, quando ativada, envia a sua consulta ao DuckDuckGo ou ao Brave.',
           '[AI on Device](/pt/power-local-llm/ai-on-device-review): US$ 4,99 uma vez, um modelo de 3B quantizado em 2 bits, exige iOS 26 e um dispositivo compatível com o Apple Intelligence. Limite: sem atualização desde 13 de outubro de 2025, então trate-o como parado.',
           '[Haplo AI](/pt/power-local-llm/haplo-ai-review): baixa modelos abertos como Qwen e Phi para chat, entrada de imagem e geração de imagens, sem conta. Limite: app pago; a nossa análise se baseia em fontes públicas.',
@@ -8663,7 +8663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ensu](/pt/power-local-llm/ensu-review) e [MemoryAI](/pt/power-local-llm/memoryai-review): ditado de voz local (Ensu) e voz de mãos livres com entrada de fala no dispositivo e leitura em voz alta (MemoryAI) dentro de um app de chat. Limite: a qualidade da voz acompanha o modelo de chat pequeno por trás.',
           '[Oscilla](/pt/power-local-llm/oscilla-review), [LLM Studio Go](/pt/power-local-llm/llm-studio-go-review) e [Pocket AI](/pt/power-local-llm/pocket-ai-review): voz em tempo real, chat por voz com fala e entrada de Whisper no dispositivo (Pro pago), respectivamente. Limite: a voz acrescenta carga de memória e de bateria sobre o modelo de chat.',
           '[Castmates](/pt/power-local-llm/castmates-review): chamadas de voz com personagens que, segundo o desenvolvedor, rodam no celular. Limite: código fechado, então a afirmação se apoia no desenvolvedor.',
-          '[Cloak: Local AI](/pt/power-local-llm/cloak-local-ai-review): transforma Gravações de Voz em notas ou conversas. Limite: um modelo fixo.',
+          '[Polyaura Cloak](/pt/power-local-llm/cloak-local-ai-review): transforma Gravações de Voz em notas ou conversas. Limite: um modelo fixo.',
           '[Home Assistant Assist](/pt/power-local-llm/home-assistant-assist-review): o assistente de voz dentro do Home Assistant, local com Whisper, Piper e Wyoming segundo a análise; não é um app de iPhone independente. Limite: exige um servidor Home Assistant e um agente LLM opcional, em parte experimental.',
           '[Murmur](/pt/power-local-llm/murmur-review): compõe música instrumental para fotos, vídeos e jogos no dispositivo, com um desbloqueio Pro único. Limite: sem vocais.',
         ],
@@ -8749,7 +8749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SiYuan](/pt/power-local-llm/siyuan-review): espaço de conhecimento auto-hospedado, AGPL, para Windows, macOS, Linux, Android, iOS e HarmonyOS, com recursos de IA opcionais que se conectam a um provedor de modelos à sua escolha. Limite: a sincronização na nuvem exige assinatura ou a compra única do PRO.',
           '[Karakeep](/pt/power-local-llm/karakeep-review): app auto-hospedado de favoritos e notas com apps nativos para iOS e Android e marcação por IA via OpenAI ou um endpoint Ollama local. Limite: você executa o servidor com Docker, e a marcação só é local se você escolher o Ollama.',
           '[Linkwarden](/pt/power-local-llm/linkwarden-review): arquiva uma cópia de cada página que você salva e pode marcar links com um modelo de IA que você configura, auto-hospedado ou em uma edição Cloud paga. Limite: o app de iPhone é um cliente; a etapa de IA roda no servidor.',
-          '[Lyonesse](/pt/power-local-llm/lyonesse-review) e [Cloak: Local AI](/pt/power-local-llm/cloak-local-ai-review): transformam gravações em notas (Lyonesse) ou em um recap semanal a partir de Fotos, Localização e Gravações de Voz (Cloak). Limite: ambos são de código fechado.',
+          '[Lyonesse](/pt/power-local-llm/lyonesse-review) e [Polyaura Cloak](/pt/power-local-llm/cloak-local-ai-review): transformam gravações em notas (Lyonesse) ou em um recap semanal a partir de Fotos, Localização e Gravações de Voz (Cloak). Limite: ambos são de código fechado.',
         ],
       },
       health: {
@@ -9964,7 +9964,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**تغطي هذه التطبيقات احتياجات أضيق: دردشة بسعر لمرة واحدة، ودردشة بنموذج Apple فقط، والشخصيات، ومشاريع الخصوصية مفتوحة المصدر، والتطبيقات الهجينة التي تمزج بين الجهاز والسحابة.** انتبه خصوصاً إلى تحذيرات التطبيقات الهجينة، فالتطبيق الهجين لا يكون محلياً إلا ما دمت في وضعه الذي يعمل على الجهاز.',
         items: [
-          '[Cloak: Local AI](/ar/power-local-llm/cloak-local-ai-review): مدفوع مرة واحدة (19.99 دولاراً في المتجر الأمريكي)، ينزّل نموذجاً واحداً موصى به، ويضيف Voice Memos وملخصاً أسبوعياً مبنياً على Photos وLocation وVoice Memos على iPhone. القيد: لا منتقي للنماذج واسم النموذج غير منشور.',
+          '[Polyaura Cloak (سابقًا Cloak: Local AI)](/ar/power-local-llm/cloak-local-ai-review): مدفوع مرة واحدة (19.99 دولاراً في المتجر الأمريكي)، ينزّل نموذجاً واحداً موصى به، ويضيف Voice Memos وملخصاً أسبوعياً مبنياً على Photos وLocation وVoice Memos على iPhone. القيد: لا منتقي للنماذج واسم النموذج غير منشور.',
           '[Compass - Local AI](/ar/power-local-llm/compass-local-ai-review): مجاني، يجيب عبر Apple Intelligence على الجهاز ويقرأ لقطات الشاشة بـ OCR على الجهاز؛ ويتطلب iOS أو iPadOS 26. القيد: البحث على الويب اختياري ويرسل استعلامك إلى DuckDuckGo أو Brave عند تفعيله.',
           '[AI on Device](/ar/power-local-llm/ai-on-device-review): 4.99 دولار مرة واحدة، نموذج 3B مكمَّم بدقة 2 بت، ويتطلب iOS 26 وجهازاً متوافقاً مع Apple Intelligence. القيد: لا تحديث منذ 13 أكتوبر 2025، لذا اعتبره هادئاً.',
           '[Haplo AI](/ar/power-local-llm/haplo-ai-review): ينزّل نماذج مفتوحة مثل Qwen وPhi للدردشة وإدخال الصور وتوليد الصور، بلا حساب. القيد: تطبيق مدفوع؛ ومراجعتنا تستند إلى مصادر عامة.',
@@ -10045,7 +10045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ensu](/ar/power-local-llm/ensu-review) و[MemoryAI](/ar/power-local-llm/memoryai-review): إملاء صوتي محلي (Ensu) وصوت بلا استخدام اليدين مع إدخال كلام على الجهاز وقراءة بصوت عالٍ (MemoryAI) داخل تطبيق دردشة. القيد: تتبع جودة الصوت نموذج الدردشة الصغير خلفه.',
           '[Oscilla](/ar/power-local-llm/oscilla-review) و[LLM Studio Go](/ar/power-local-llm/llm-studio-go-review) و[Pocket AI](/ar/power-local-llm/pocket-ai-review): صوت فوري، ودردشة صوتية مع الكلام، وإدخال Whisper على الجهاز (Pro المدفوع) على التوالي. القيد: يضيف الصوت حملاً على الذاكرة والبطارية فوق نموذج الدردشة.',
           '[Castmates](/ar/power-local-llm/castmates-review): مكالمات صوتية مع شخصيات تعمل، بحسب الجهة المطوّرة، على الهاتف. القيد: مغلق المصدر، لذا فالادعاء يستند إلى المطوّر.',
-          '[Cloak: Local AI](/ar/power-local-llm/cloak-local-ai-review): يحوّل Voice Memos إلى ملاحظات أو دردشات. القيد: نموذج واحد ثابت.',
+          '[Polyaura Cloak](/ar/power-local-llm/cloak-local-ai-review): يحوّل Voice Memos إلى ملاحظات أو دردشات. القيد: نموذج واحد ثابت.',
           '[Home Assistant Assist](/ar/power-local-llm/home-assistant-assist-review): المساعد الصوتي داخل Home Assistant، محلي مع Whisper وPiper وWyoming بحسب مراجعته؛ وليس تطبيق iPhone مستقلاً. القيد: يحتاج إلى خادم Home Assistant ووكيل LLM اختياري تجريبي جزئياً.',
           '[Murmur](/ar/power-local-llm/murmur-review): يؤلف موسيقى آلية للصور ومقاطع الفيديو والألعاب على الجهاز مع فتح Pro لمرة واحدة. القيد: بلا غناء.',
         ],
@@ -10131,7 +10131,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SiYuan](/ar/power-local-llm/siyuan-review): مساحة معرفة مستضافة ذاتياً برخصة AGPL على Windows وmacOS وLinux وAndroid وiOS وHarmonyOS، مع ميزات ذكاء اصطناعي اختيارية تتصل بمزوّد نماذج تختاره. القيد: تتطلب المزامنة السحابية اشتراكاً أو شراء PRO لمرة واحدة.',
           '[Karakeep](/ar/power-local-llm/karakeep-review): تطبيق إشارات مرجعية وملاحظات مستضاف ذاتياً مع تطبيقي iOS وAndroid أصليين ووسم بالذكاء الاصطناعي عبر OpenAI أو نقطة Ollama محلية. القيد: تشغّل الخادم بـ Docker، ولا يكون الوسم محلياً إلا إن اخترت Ollama.',
           '[Linkwarden](/ar/power-local-llm/linkwarden-review): يؤرشف نسخة من كل صفحة تحفظها ويستطيع وسم الروابط بنموذج ذكاء اصطناعي تضبطه، مستضاف ذاتياً أو في إصدار Cloud مدفوع. القيد: تطبيق iPhone عميل؛ وتعمل خطوة الذكاء الاصطناعي على الخادم.',
-          '[Lyonesse](/ar/power-local-llm/lyonesse-review) و[Cloak: Local AI](/ar/power-local-llm/cloak-local-ai-review): يحوّلان التسجيلات إلى ملاحظات (Lyonesse) أو ملخصاً أسبوعياً من Photos وLocation وVoice Memos (Cloak). القيد: كلاهما مغلق المصدر.',
+          '[Lyonesse](/ar/power-local-llm/lyonesse-review) و[Polyaura Cloak](/ar/power-local-llm/cloak-local-ai-review): يحوّلان التسجيلات إلى ملاحظات (Lyonesse) أو ملخصاً أسبوعياً من Photos وLocation وVoice Memos (Cloak). القيد: كلاهما مغلق المصدر.',
         ],
       },
       health: {
@@ -11346,7 +11346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**이 앱들은 더 좁은 필요를 채웁니다. 1회 결제 채팅, Apple 모델 전용 채팅, 페르소나, 오픈소스 프라이버시 프로젝트, 온디바이스와 클라우드를 섞은 하이브리드입니다.** 하이브리드 앱은 온디바이스 모드에 머무는 동안에만 로컬이므로 하이브리드 관련 경고를 특히 확인하십시오.',
         items: [
-          '[Cloak: Local AI](/ko/power-local-llm/cloak-local-ai-review): 한 번 결제(미국 스토어 $19.99), 추천 모델 하나를 내려받고, iPhone에서 음성 메모와 사진, 위치, 음성 메모로 만든 주간 요약을 추가합니다. 한계: 모델 선택기가 없고 모델 이름이 공개되어 있지 않습니다.',
+          '[Polyaura Cloak (구 Cloak: Local AI)](/ko/power-local-llm/cloak-local-ai-review): 한 번 결제(미국 스토어 $19.99), 추천 모델 하나를 내려받고, iPhone에서 음성 메모와 사진, 위치, 음성 메모로 만든 주간 요약을 추가합니다. 한계: 모델 선택기가 없고 모델 이름이 공개되어 있지 않습니다.',
           '[Compass - Local AI](/ko/power-local-llm/compass-local-ai-review): 무료, 기기에서 Apple Intelligence로 답하고 온디바이스 OCR로 스크린샷을 읽으며, iOS 또는 iPadOS 26이 필요합니다. 한계: 웹 검색은 선택 사항이며, 켜면 질의를 DuckDuckGo 또는 Brave로 보냅니다.',
           '[AI on Device](/ko/power-local-llm/ai-on-device-review): 한 번 $4.99, 2비트로 양자화한 3B 모델, iOS 26과 Apple Intelligence 호환 기기가 필요합니다. 한계: 2025년 10월 13일 이후 업데이트가 없으므로 업데이트가 뜸한 앱으로 보십시오.',
           '[Haplo AI](/ko/power-local-llm/haplo-ai-review): Qwen, Phi 같은 오픈 모델을 내려받아 채팅, 이미지 입력, 이미지 생성을 하며 계정이 필요 없습니다. 한계: 유료 앱이며, 우리 리뷰는 공개 자료에 근거합니다.',
@@ -11427,7 +11427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Ensu](/ko/power-local-llm/ensu-review)와 [MemoryAI](/ko/power-local-llm/memoryai-review): 채팅 앱 안에서 로컬 음성 받아쓰기(Ensu), 온디바이스 음성 입력과 읽어주기를 갖춘 핸즈프리 음성(MemoryAI). 한계: 음성 품질은 뒤에 있는 소형 채팅 모델을 따릅니다.',
           '[Oscilla](/ko/power-local-llm/oscilla-review), [LLM Studio Go](/ko/power-local-llm/llm-studio-go-review), [Pocket AI](/ko/power-local-llm/pocket-ai-review): 각각 실시간 음성, 음성이 있는 음성 채팅, 온디바이스 Whisper 입력(유료 Pro). 한계: 음성은 채팅 모델 위에 메모리와 배터리 부담을 더합니다.',
           '[Castmates](/ko/power-local-llm/castmates-review): 제작사 설명에 따르면 휴대폰에서 실행되는 캐릭터와의 음성 통화. 한계: 클로즈드 소스이므로 이 주장은 개발자의 말에 의존합니다.',
-          '[Cloak: Local AI](/ko/power-local-llm/cloak-local-ai-review): 음성 메모를 노트나 채팅으로 바꿉니다. 한계: 고정된 모델 하나.',
+          '[Polyaura Cloak](/ko/power-local-llm/cloak-local-ai-review): 음성 메모를 노트나 채팅으로 바꿉니다. 한계: 고정된 모델 하나.',
           '[Home Assistant Assist](/ko/power-local-llm/home-assistant-assist-review): Home Assistant 안의 음성 어시스턴트로, 리뷰에 따르면 Whisper, Piper, Wyoming으로 로컬 동작하며 독립형 iPhone 앱은 아닙니다. 한계: Home Assistant 서버와 일부 실험적인 선택적 LLM 에이전트가 필요합니다.',
           '[Murmur](/ko/power-local-llm/murmur-review): 사진, 영상, 게임에 쓸 연주곡을 기기에서 작곡하며 1회성 Pro 잠금 해제가 있습니다. 한계: 보컬 없음.',
         ],
@@ -11513,7 +11513,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[SiYuan](/ko/power-local-llm/siyuan-review): Windows, macOS, Linux, Android, iOS, HarmonyOS용 셀프 호스팅 AGPL 지식 워크스페이스로, 내가 고른 모델 제공자에 연결하는 선택적 AI 기능이 있습니다. 한계: 클라우드 동기화에는 구독 또는 1회성 PRO 구매가 필요합니다.',
           '[Karakeep](/ko/power-local-llm/karakeep-review): 네이티브 iOS·Android 앱을 갖춘 셀프 호스팅 북마크·노트 앱으로, OpenAI 또는 로컬 Ollama 엔드포인트를 통한 AI 태깅을 제공합니다. 한계: Docker로 서버를 직접 운영해야 하며, 태깅은 Ollama를 고를 때만 로컬입니다.',
           '[Linkwarden](/ko/power-local-llm/linkwarden-review): 저장한 모든 페이지의 사본을 보관하고, 내가 설정한 AI 모델로 링크에 태그를 달 수 있으며, 셀프 호스팅 또는 유료 Cloud 에디션으로 제공됩니다. 한계: iPhone 앱은 클라이언트이며 AI 단계는 서버에서 실행됩니다.',
-          '[Lyonesse](/ko/power-local-llm/lyonesse-review)와 [Cloak: Local AI](/ko/power-local-llm/cloak-local-ai-review): 녹음을 노트로 바꾸거나(Lyonesse) 사진, 위치, 음성 메모로 주간 요약을 만듭니다(Cloak). 한계: 둘 다 클로즈드 소스입니다.',
+          '[Lyonesse](/ko/power-local-llm/lyonesse-review)와 [Polyaura Cloak](/ko/power-local-llm/cloak-local-ai-review): 녹음을 노트로 바꾸거나(Lyonesse) 사진, 위치, 음성 메모로 주간 요약을 만듭니다(Cloak). 한계: 둘 다 클로즈드 소스입니다.',
         ],
       },
       health: {

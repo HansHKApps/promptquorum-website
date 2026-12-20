@@ -42,7 +42,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
-        'Mac',
       ],
       leadAnswerBlock: '**Polyaura Cloak: Offline AI (formerly Cloak: Local AI) is a paid-once iPhone and iPad chat app that, according to its developer, runs the AI on the device.** **It costs $19.99 in the US store, and the privacy policy says Polyaura never receives your conversations.**',
       quickAnswerTop: {
@@ -220,7 +219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Source and licence.** No public repository was found, so the data-handling claims cannot be checked in code.',
             '**Network traffic.** The policy and privacy label are the developer\'s statements; neither was compared with the app\'s actual requests.',
             '**A Mac version.** No Mac listing was found on 20 December 2026, and the sources give no reason.',
-            '**Reputation.** The listing showed only four ratings at the time of checking.',
+            '**Reputation.** Only the US listing showed a rating summary at the time of checking, with four ratings.',
             '**Maker input.** The request came from the site owner; Polyaura was not contacted and gave no comment.',
           ],
         },
@@ -397,7 +396,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
-        'Mac',
       ],
       leadAnswerBlock: '**Polyaura Cloak: Offline AI (ehemals Cloak: Local AI) ist eine Chat-App zum Einmalkauf für iPhone und iPad, die laut Entwickler die KI auf dem Gerät ausführt.** **Sie kostet 22,99 € im deutschen Store, und laut Datenschutzerklärung erhält Polyaura Ihre Gespräche nie.**',
       quickAnswerTop: {
@@ -575,7 +573,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Quelle und Lizenz.** Es wurde kein öffentliches Repository gefunden, die Aussagen zum Umgang mit Daten lassen sich daher nicht im Code prüfen.',
             '**Netzwerkverkehr.** Richtlinie und Datenschutzlabel sind Aussagen des Entwicklers; keine wurde mit den tatsächlichen Anfragen der App verglichen.',
             '**Eine Mac-Version.** Am 20. Dezember 2026 wurde kein Mac-Eintrag gefunden, und die Quellen nennen keinen Grund.',
-            '**Reputation.** Der Eintrag zeigte zum Prüfzeitpunkt nur vier Bewertungen.',
+            '**Reputation.** Zum Prüfzeitpunkt hatte nur der US-Eintrag eine Bewertungsübersicht, mit vier Bewertungen.',
             '**Angaben des Herstellers.** Die Anfrage kam vom Betreiber der Website; Polyaura wurde nicht kontaktiert und hat sich nicht geäußert.',
           ],
         },
@@ -657,7 +655,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Quellen',
           items: [
             '[Polyaura Cloak: Offline AI im App Store](https://apps.apple.com/de/app/polyaura-cloak-offline-ai/id6781878402) — Beschreibung, Preis, Datenschutzlabel, Voraussetzungen und Bewertungen, geprüft am 20. Dezember 2026.',
-            '[Apple-Lookup-Daten zu Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — Version, Veröffentlichungsdaten, Preis und Dateigröße, geprüft am 20. Dezember 2026.',
+            '[Apple-Lookup-Daten zu Cloak](https://itunes.apple.com/lookup?id=6781878402&country=de) — Version, Veröffentlichungsdaten, Preis und Dateigröße, geprüft am 20. Dezember 2026.',
             '[Polyaura: Cloak](https://polyaura.com/cloak/) und das [Changelog](https://polyaura.com/changelog/) — Produktseite, Funktionsliste und Versionsverlauf, geprüft am 20. Dezember 2026.',
             '[Datenschutzerklärung von Polyaura](https://polyaura.com/privacy) — Datenfluss, Umfrage, Nutzungszähler und Auftragsverarbeiter, zuletzt aktualisiert am 19. Dezember 2026.',
             '[App-Vergleich von Polyaura](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — Angaben des Herstellers zu Modell und Cloud-Nutzung, geprüft am 20. Dezember 2026.',
@@ -708,7 +706,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
-        'Mac',
       ],
       leadAnswerBlock: '**Polyaura Cloak: Offline AI (antes Cloak: Local AI) es una app de chat de pago único para iPhone y iPad que, según su desarrollador, ejecuta la IA en el dispositivo.** **Cuesta 22,99 € en la tienda de España y la política de privacidad dice que Polyaura nunca recibe tus conversaciones.**',
       quickAnswerTop: {
@@ -886,7 +883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Código y licencia.** No se encontró ningún repositorio público, así que las afirmaciones sobre el tratamiento de datos no se pueden comprobar en el código.',
             '**Tráfico de red.** La política y la etiqueta de privacidad son declaraciones del desarrollador; ninguna se contrastó con las solicitudes reales de la app.',
             '**Una versión de Mac.** El 20 de diciembre de 2026 no se encontró ninguna ficha para Mac y las fuentes no dan ningún motivo.',
-            '**Reputación.** La ficha mostraba solo cuatro valoraciones en el momento de la comprobación.',
+            '**Reputación.** En la comprobación, solo la ficha de EE. UU. mostraba valoraciones: cuatro.',
             '**Aportación del creador.** La petición vino del propietario del sitio; no se contactó con Polyaura y no hizo ningún comentario.',
           ],
         },
@@ -968,7 +965,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Fuentes',
           items: [
             '[Polyaura Cloak: Offline AI en la App Store](https://apps.apple.com/es/app/polyaura-cloak-offline-ai/id6781878402) — descripción, precio, etiqueta de privacidad, requisitos y valoraciones, comprobados el 20 de diciembre de 2026.',
-            '[Datos de consulta de Apple sobre Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — versión, fechas de lanzamiento, precio y tamaño del archivo, comprobados el 20 de diciembre de 2026.',
+            '[Datos de consulta de Apple sobre Cloak](https://itunes.apple.com/lookup?id=6781878402&country=es) — versión, fechas de lanzamiento, precio y tamaño del archivo, comprobados el 20 de diciembre de 2026.',
             '[Polyaura: Cloak](https://polyaura.com/cloak/) y su [registro de cambios](https://polyaura.com/changelog/) — página del producto, funciones e historial de versiones, comprobados el 20 de diciembre de 2026.',
             '[Política de privacidad de Polyaura](https://polyaura.com/privacy) — flujo de datos, encuesta, recuentos de uso y encargados del tratamiento, última actualización el 19 de diciembre de 2026.',
             '[Comparativa de apps de Polyaura](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — declaraciones del fabricante sobre el modelo y el uso de la nube, comprobadas el 20 de diciembre de 2026.',
@@ -1019,7 +1016,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
-        'Mac',
       ],
       leadAnswerBlock: '**Polyaura Cloak: Offline AI (ex-Cloak: Local AI) est une appli de chat à achat unique pour iPhone et iPad qui, selon son développeur, exécute l’IA sur l’appareil.** **Elle coûte 22,99 € sur l’App Store français et, selon sa politique, Polyaura ne reçoit jamais vos conversations.**',
       quickAnswerTop: {
@@ -1197,7 +1193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Code source et licence.** Aucun dépôt public n’a été trouvé, donc les affirmations sur le traitement des données ne peuvent pas être vérifiées dans le code.',
             '**Trafic réseau.** La politique et l’étiquette de confidentialité sont des déclarations du développeur ; aucune n’a été comparée aux requêtes réelles de l’appli.',
             '**Une version Mac.** Aucune fiche Mac n’a été trouvée le 20 décembre 2026, et les sources n’en donnent pas la raison.',
-            '**Réputation.** La fiche n’affichait que quatre évaluations au moment de la vérification.',
+            '**Réputation.** Au moment de la vérification, seule la fiche américaine affichait des évaluations : quatre.',
             '**Avis de l’éditeur.** La demande vient du propriétaire du site ; Polyaura n’a pas été contacté et n’a fait aucun commentaire.',
           ],
         },
@@ -1279,7 +1275,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Sources',
           items: [
             '[Polyaura Cloak: Offline AI sur l’App Store](https://apps.apple.com/fr/app/polyaura-cloak-offline-ai/id6781878402) — description, prix, étiquette de confidentialité, prérequis et évaluations, consultés le 20 décembre 2026.',
-            '[Données de recherche d’Apple sur Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — version, dates de sortie, prix et taille du fichier, consultés le 20 décembre 2026.',
+            '[Données de recherche d’Apple sur Cloak](https://itunes.apple.com/lookup?id=6781878402&country=fr) — version, dates de sortie, prix et taille du fichier, consultés le 20 décembre 2026.',
             '[Polyaura : Cloak](https://polyaura.com/cloak/) et son [journal des modifications](https://polyaura.com/changelog/) — page produit, fonctions et historique des versions, consultés le 20 décembre 2026.',
             '[Politique de confidentialité de Polyaura](https://polyaura.com/privacy) — flux de données, sondage, compteurs d’usage et sous-traitants, dernière mise à jour le 19 décembre 2026.',
             '[Comparatif d’applis de Polyaura](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — déclarations de l’éditeur sur le modèle et le cloud, consultées le 20 décembre 2026.',
@@ -1330,7 +1326,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
-        'Mac',
       ],
       leadAnswerBlock: '**Polyaura Cloak: Offline AI（旧Cloak: Local AI）は、開発者によればAIを端末上で実行する、買い切り型のiPhone・iPad向けチャットアプリです。** **日本のストアでの価格は¥3,000で、ポリシーによればPolyauraが会話を受け取ることはありません。**',
       quickAnswerTop: {
@@ -1508,7 +1503,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**ソースとライセンス。** 公開リポジトリが見つからないため、データの扱いに関する主張をコードで確認できません。',
             '**通信。** ポリシーとプライバシーラベルは開発者の申告であり、アプリの実際のリクエストとは照合していません。',
             '**Mac版。** 2026年12月20日の時点でMac向けの掲載は見つからず、情報源は理由を示していません。',
-            '**評判。** 確認時点で、掲載ページの評価は4件だけでした。',
+            '**評判。** 確認時点で評価が表示されていたのは米国ストアの掲載ページのみで、4件でした。',
             '**開発者のコメント。** 依頼はサイト運営者からのもので、Polyauraには連絡しておらず、コメントもありません。',
           ],
         },
@@ -1590,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '情報源',
           items: [
             '[App StoreのPolyaura Cloak: Offline AI](https://apps.apple.com/jp/app/polyaura-cloak-offline-ai/id6781878402) — 説明、価格、プライバシーラベル、動作条件、評価。2026年12月20日確認。',
-            '[CloakのAppleルックアップデータ](https://itunes.apple.com/lookup?id=6781878402&country=us) — バージョン、リリース日、価格、ファイルサイズ。2026年12月20日確認。',
+            '[CloakのAppleルックアップデータ](https://itunes.apple.com/lookup?id=6781878402&country=jp) — バージョン、リリース日、価格、ファイルサイズ。2026年12月20日確認。',
             '[Polyaura: Cloak](https://polyaura.com/cloak/)と[更新履歴](https://polyaura.com/changelog/) — 製品ページ、機能一覧、リリース履歴。2026年12月20日確認。',
             '[Polyauraのプライバシーポリシー](https://polyaura.com/privacy) — データの流れ、アンケート、機能利用カウント、委託先。最終更新は2026年12月19日。',
             '[Polyauraのアプリ比較ページ](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — モデルとクラウド利用に関する開発元の記述。2026年12月20日確認。',
@@ -1641,7 +1636,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
-        'Mac',
       ],
       leadAnswerBlock: '**O Polyaura Cloak: Offline AI (antes Cloak: Local AI) é um app de chat de pagamento único para iPhone e iPad que, segundo o desenvolvedor, executa a IA no aparelho.** **Custa R$ 129,90 na loja brasileira, e a política diz que a Polyaura nunca recebe suas conversas.**',
       quickAnswerTop: {
@@ -1819,7 +1813,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**Código e licença.** Nenhum repositório público foi encontrado, então as afirmações sobre o tratamento de dados não podem ser conferidas no código.',
             '**Tráfego de rede.** A política e o selo de privacidade são declarações do desenvolvedor; nenhum foi comparado com as requisições reais do app.',
             '**Uma versão para Mac.** Em 20 de dezembro de 2026 não foi encontrada página para Mac, e as fontes não dão o motivo.',
-            '**Reputação.** A página mostrava só quatro avaliações no momento da verificação.',
+            '**Reputação.** Na verificação, só a página dos EUA mostrava avaliações: quatro.',
             '**Posição do criador.** O pedido veio do dono do site; a Polyaura não foi contatada e não fez comentários.',
           ],
         },
@@ -1901,7 +1895,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: 'Fontes',
           items: [
             '[Polyaura Cloak: Offline AI na App Store](https://apps.apple.com/br/app/polyaura-cloak-offline-ai/id6781878402) — descrição, preço, selo de privacidade, requisitos e avaliações, verificados em 20 de dezembro de 2026.',
-            '[Dados de consulta da Apple sobre o Cloak](https://itunes.apple.com/lookup?id=6781878402&country=us) — versão, datas de lançamento, preço e tamanho do arquivo, verificados em 20 de dezembro de 2026.',
+            '[Dados de consulta da Apple sobre o Cloak](https://itunes.apple.com/lookup?id=6781878402&country=br) — versão, datas de lançamento, preço e tamanho do arquivo, verificados em 20 de dezembro de 2026.',
             '[Polyaura: Cloak](https://polyaura.com/cloak/) e o [registro de alterações](https://polyaura.com/changelog/) — página do produto, recursos e histórico de versões, verificados em 20 de dezembro de 2026.',
             '[Política de privacidade da Polyaura](https://polyaura.com/privacy) — fluxo de dados, pesquisa, contagens de uso e operadores, última atualização em 19 de dezembro de 2026.',
             '[Comparativo de apps da Polyaura](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — declarações do fabricante sobre o modelo e o uso da nuvem, verificadas em 20 de dezembro de 2026.',
@@ -1952,7 +1946,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
-        'Mac',
       ],
       leadAnswerBlock: '**Polyaura Cloak: Offline AI (سابقًا Cloak: Local AI) تطبيق دردشة لأجهزة iPhone وiPad يُشترى مرة واحدة، ويشغّل بحسب مطوّره الذكاء الاصطناعي على الجهاز.** **سعره $19.99 في المتجر الأمريكي، وتقول سياسة الخصوصية إن Polyaura لا تتلقى محادثاتك أبدًا.**',
       quickAnswerTop: {
@@ -2130,7 +2123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**المصدر والترخيص.** لم يُعثر على مستودع عام، لذا لا يمكن التحقق من ادعاءات التعامل مع البيانات في الشيفرة.',
             '**حركة الشبكة.** السياسة وبطاقة الخصوصية إفادات من المطوّر؛ ولم تُقارن أي منهما بالطلبات الفعلية للتطبيق.',
             '**نسخة Mac.** لم يُعثر على صفحة لـ Mac في 20 ديسمبر 2026، ولا تذكر المصادر سببًا.',
-            '**السمعة.** لم تعرض الصفحة وقت الفحص سوى أربعة تقييمات.',
+            '**السمعة.** وقت الفحص لم تظهر التقييمات إلا في صفحة المتجر الأمريكي، وعددها أربعة.',
             '**رأي الجهة المصنِّعة.** جاء الطلب من مالك الموقع؛ ولم يُتواصل مع Polyaura ولم يصدر عنها أي تعليق.',
           ],
         },
@@ -2263,7 +2256,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
-        'Mac',
       ],
       leadAnswerBlock: '**Polyaura Cloak: Offline AI（原 Cloak: Local AI）是一款一次性付费的 iPhone 和 iPad 聊天应用，据开发者介绍，AI 在设备上运行。** **它在美国商店售价 $19.99，隐私政策称 Polyaura 从不接收你的对话。**',
       quickAnswerTop: {
@@ -2441,7 +2433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**源代码与许可证。** 未找到公开仓库，因此数据处理方面的说法无法通过代码核实。',
             '**网络流量。** 政策和隐私标签均为开发者的自述，没有与应用的实际请求进行比对。',
             '**Mac 版。** 2026年12月20日未找到 Mac 版商店页面，资料来源也没有说明原因。',
-            '**口碑。** 核对时，商店页面只有四条评分。',
+            '**口碑。** 核对时只有美国商店页面显示评分，共四条。',
             '**开发者意见。** 此次请求来自网站所有者；我们没有联系 Polyaura，对方也未发表任何意见。',
           ],
         },
@@ -2574,7 +2566,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       current_hardware_mentioned: [
         'iPhone',
         'iPad',
-        'Mac',
       ],
       leadAnswerBlock: '**Polyaura Cloak: Offline AI(구 Cloak: Local AI)는 개발자에 따르면 AI를 기기에서 실행하는 1회 구매형 iPhone·iPad 채팅 앱입니다.** **한국 스토어 가격은 ₩33,000이며, 방침에 따르면 Polyaura는 대화를 받지 않습니다.**',
       quickAnswerTop: {
@@ -2752,7 +2743,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**소스와 라이선스.** 공개 저장소를 찾지 못해 데이터 처리에 관한 주장을 코드로 확인할 수 없습니다.',
             '**네트워크 트래픽.** 방침과 개인정보 라벨은 개발자의 진술이며, 앱의 실제 요청과 대조하지 않았습니다.',
             '**Mac 버전.** 2026년 12월 20일에 Mac용 페이지를 찾을 수 없었고, 출처에는 이유가 나와 있지 않습니다.',
-            '**평판.** 확인 시점에 페이지의 평점은 4개뿐이었습니다.',
+            '**평판.** 확인 시점에 평점이 표시된 곳은 미국 스토어 페이지뿐이었고 4개였습니다.',
             '**제작자 의견.** 요청은 사이트 운영자가 한 것이며 Polyaura에는 연락하지 않았고 별도 의견도 없습니다.',
           ],
         },
@@ -2834,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           title: '출처',
           items: [
             '[App Store의 Polyaura Cloak: Offline AI](https://apps.apple.com/kr/app/polyaura-cloak-offline-ai/id6781878402) — 설명, 가격, 개인정보 라벨, 요구 사항, 평점. 2026년 12월 20일 확인.',
-            '[Cloak의 Apple 조회 데이터](https://itunes.apple.com/lookup?id=6781878402&country=us) — 버전, 출시일, 가격, 파일 크기. 2026년 12월 20일 확인.',
+            '[Cloak의 Apple 조회 데이터](https://itunes.apple.com/lookup?id=6781878402&country=kr) — 버전, 출시일, 가격, 파일 크기. 2026년 12월 20일 확인.',
             '[Polyaura: Cloak](https://polyaura.com/cloak/)과 [변경 내역](https://polyaura.com/changelog/) — 제품 페이지, 기능 목록, 릴리스 이력. 2026년 12월 20일 확인.',
             '[Polyaura 개인정보 처리방침](https://polyaura.com/privacy) — 데이터 흐름, 설문, 기능 사용 횟수, 수탁 업체. 마지막 업데이트 2026년 12월 19일.',
             '[Polyaura의 앱 비교 페이지](https://polyaura.com/offline/best-offline-ai-apps-iphone/) — 모델과 클라우드 사용에 관한 개발사의 설명. 2026년 12월 20일 확인.',
