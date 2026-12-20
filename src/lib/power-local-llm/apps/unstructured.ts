@@ -22,7 +22,7 @@
 //   boundingBoxes  omitted <- docs say only "Some document types support location data ... usually ... bounding boxes" (qualified)
 //   languageBindings 1   <- README: "Install the Python SDK"
 //   mcp omitted    <- only the hosted Transform MCP server is documented
-// verdict: omitted (the review carries the verdict). Stars: GitHub API 2026-11-15 (see `stars`); never typed into article text (starsFor).
+// verdict: omitted (the review carries the verdict). Stars: GitHub API 2026-12-20 (see `stars`); never typed into article text (starsFor).
 
 import type { ToolRecord } from './types'
 
@@ -38,7 +38,7 @@ export const app: ToolRecord = {
   license: 'Apache-2.0', // GitHub API spdx_id + LICENSE, 2026-11-15
   price: 'freemium', // local library free; cloud Transform API is paid
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // not stated in README
-  stars: 15995, // github.com/Unstructured-IO/unstructured, GitHub API 2026-11-17
+  stars: 15995, // github.com/Unstructured-IO/unstructured, GitHub API 2026-12-20
   addedDate: '2026-11-15',
   status: 'listed',
   uses: ['build', 'docs'],
