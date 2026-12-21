@@ -851,6 +851,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'pyvideotrans-review',
   'videolingo-review',
   'witsy-review',
+  'aloe-scribe-review',
   'onetrainer-review',
   'pr-agent-review',
   'fabric-review',

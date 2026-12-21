@@ -84,6 +84,7 @@ import { article as a_open_notebook_review } from './articles/open-notebook-revi
 import { article as a_kotaemon_review } from './articles/kotaemon-review'
 import { article as a_videolingo_review } from './articles/videolingo-review'
 import { article as a_witsy_review } from './articles/witsy-review'
+import { article as a_aloe_scribe_review } from './articles/aloe-scribe-review'
 import { article as a_onetrainer_review } from './articles/onetrainer-review'
 import { article as a_pr_agent_review } from './articles/pr-agent-review'
 import { article as a_fabric_review } from './articles/fabric-review'
@@ -925,6 +926,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'kotaemon-review': a_kotaemon_review,
   'videolingo-review': a_videolingo_review,
   'witsy-review': a_witsy_review,
+  'aloe-scribe-review': a_aloe_scribe_review,
   'onetrainer-review': a_onetrainer_review,
   'pr-agent-review': a_pr_agent_review,
   'fabric-review': a_fabric_review,
