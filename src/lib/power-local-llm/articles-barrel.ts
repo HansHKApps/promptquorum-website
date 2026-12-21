@@ -82,6 +82,7 @@ import { article as a_docsgpt_review } from './articles/docsgpt-review'
 import { article as a_deepchat_review } from './articles/deepchat-review'
 import { article as a_open_notebook_review } from './articles/open-notebook-review'
 import { article as a_videolingo_review } from './articles/videolingo-review'
+import { article as a_pr_agent_review } from './articles/pr-agent-review'
 import { article as a_librephotos_review } from './articles/librephotos-review'
 import { article as a_frigate_review } from './articles/frigate-review'
 import { article as a_gpt_researcher_review } from './articles/gpt-researcher-review'
@@ -917,6 +918,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'deepchat-review': a_deepchat_review,
   'open-notebook-review': a_open_notebook_review,
   'videolingo-review': a_videolingo_review,
+  'pr-agent-review': a_pr_agent_review,
   'librephotos-review': a_librephotos_review,
   'frigate-review': a_frigate_review,
   'gpt-researcher-review': a_gpt_researcher_review,

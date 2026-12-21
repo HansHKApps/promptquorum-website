@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 432,
+    "totalCount": 433,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 122,
+    "totalCount": 123,
     "capped": true
   },
   "LocalAI": {
@@ -19154,6 +19154,28 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "PR-Agent": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pr-agent-review",
+        "title": "PR-Agent Review: Open-Source AI Pull Request Reviewer",
+        "url": "/power-local-llm/pr-agent-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-ai-code-review-vs-coderabbit-2026",
+        "title": "Local AI Code Review vs. CodeRabbit: Is DIY Worth It?",
+        "url": "/local-llms/local-ai-code-review-vs-coderabbit",
+        "dateModified": "2026-12-13",
+        "tier": "about"
       }
     ],
     "totalCount": 2,

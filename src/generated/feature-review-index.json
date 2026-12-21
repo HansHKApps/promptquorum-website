@@ -2293,5 +2293,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "videolingo-review",
     "url": "/power-local-llm/videolingo-review"
+  },
+  "pr-agent": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pr-agent-review",
+    "url": "/power-local-llm/pr-agent-review"
   }
 }
