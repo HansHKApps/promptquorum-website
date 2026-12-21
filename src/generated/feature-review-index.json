@@ -2293,5 +2293,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "videolingo-review",
     "url": "/power-local-llm/videolingo-review"
+  },
+  "fabric": {
+    "cluster": "power-local-llm",
+    "urlSlug": "fabric-review",
+    "url": "/power-local-llm/fabric-review"
   }
 }
