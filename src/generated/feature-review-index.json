@@ -2304,6 +2304,11 @@
     "urlSlug": "witsy-review",
     "url": "/power-local-llm/witsy-review"
   },
+  "aloe-scribe": {
+    "cluster": "power-local-llm",
+    "urlSlug": "aloe-scribe-review",
+    "url": "/power-local-llm/aloe-scribe-review"
+  },
   "vow-ask-your-files": {
     "cluster": "power-local-llm",
     "urlSlug": "vow-ask-your-files-review",
