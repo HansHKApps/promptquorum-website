@@ -254,8 +254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "The privacy policy says notes are stored in a local database on the device.",
           "Connecting an AI assistant syncs notes, transcripts, summaries and folders to the company's cloud servers so the assistant can search them.",
           "Cloud transcription, cloud summaries, Conference and Conversation send audio or text online.",
-          "The policy states that it uses no cookies or similar tracking technologies in the app, on the website or on the guest page.",
-          "The privacy and terms pages read name no company country, so no headquarters flag is shown."
+          "The policy states that it uses no cookies or similar tracking technologies in the app, on the website or on the guest page."
         ]
       },
       "vsAlternatives": {
@@ -587,8 +586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laut Datenschutzerklärung liegen Notizen in einer lokalen Datenbank auf dem Gerät.",
           "Wer einen KI-Assistenten verbindet, synchronisiert Notizen, Transkripte, Zusammenfassungen und Ordner mit den Cloud-Servern des Unternehmens, damit der Assistent sie durchsuchen kann.",
           "Cloud-Transkription, Cloud-Zusammenfassungen, Conference und Conversation senden Audio oder Text online.",
-          "Die Erklärung sagt, dass in der App, auf der Website und auf der Gästeseite keine Cookies oder ähnliche Tracking-Technologien verwendet werden.",
-          "Die gelesenen Datenschutz- und Nutzungsseiten nennen kein Sitzland des Unternehmens, daher gibt es keine Länderflagge."
+          "Die Erklärung sagt, dass in der App, auf der Website und auf der Gästeseite keine Cookies oder ähnliche Tracking-Technologien verwendet werden."
         ]
       },
       "vsAlternatives": {
@@ -920,8 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La política de privacidad dice que las notas se guardan en una base de datos local del dispositivo.",
           "Conectar un asistente de IA sincroniza notas, transcripciones, resúmenes y carpetas con los servidores en la nube de la empresa para que el asistente pueda buscarlos.",
           "La transcripción en la nube, los resúmenes en la nube, Conference y Conversation envían audio o texto a internet.",
-          "La política afirma que no usa cookies ni tecnologías de seguimiento similares en la app, en el sitio web ni en la página de invitados.",
-          "Las páginas de privacidad y condiciones leídas no nombran el país de la empresa, así que no se muestra bandera de sede."
+          "La política afirma que no usa cookies ni tecnologías de seguimiento similares en la app, en el sitio web ni en la página de invitados."
         ]
       },
       "vsAlternatives": {
@@ -1253,8 +1250,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "La politique de confidentialité indique que les notes sont stockées dans une base de données locale sur l’appareil.",
           "Connecter un assistant d’IA synchronise notes, transcriptions, résumés et dossiers vers les serveurs cloud de l’entreprise pour que l’assistant puisse les consulter.",
           "La transcription cloud, les résumés cloud, Conference et Conversation envoient de l’audio ou du texte en ligne.",
-          "La politique précise qu’elle n’utilise ni cookies ni technologies de suivi similaires dans l’appli, sur le site ou sur la page des invités.",
-          "Les pages de confidentialité et de conditions lues ne nomment aucun pays pour l’entreprise ; aucun drapeau de siège n’est donc affiché."
+          "La politique précise qu’elle n’utilise ni cookies ni technologies de suivi similaires dans l’appli, sur le site ou sur la page des invités."
         ]
       },
       "vsAlternatives": {
@@ -1586,8 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "プライバシーポリシーは、メモが端末内のローカルデータベースに保存されると述べています。",
           "AIアシスタントを連携すると、メモ、文字起こし、要約、フォルダーが、アシスタントが検索できるように同社のクラウドサーバーへ同期されます。",
           "クラウドの文字起こし、クラウドの要約、ConferenceとConversationは音声またはテキストをオンラインに送ります。",
-          "ポリシーは、アプリ、Webサイト、ゲスト用ページでCookieや同様の追跡技術を使わないと明記しています。",
-          "確認したプライバシーと利用規約のページには会社の所在国が書かれていないため、本社の国旗は表示していません。"
+          "ポリシーは、アプリ、Webサイト、ゲスト用ページでCookieや同様の追跡技術を使わないと明記しています。"
         ]
       },
       "vsAlternatives": {
@@ -1919,8 +1914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "隐私政策称，笔记存储在设备上的本地数据库中。",
           "连接 AI 助手后，笔记、转写、摘要和文件夹会同步到公司的云服务器，以便助手搜索。",
           "云端转写、云端摘要、Conference 和 Conversation 会把音频或文字发送到网上。",
-          "政策声明，应用、网站和嘉宾页面不使用 Cookie 或类似的追踪技术。",
-          "所读的隐私与条款页面没有写明公司所在国家，因此不显示总部旗帜。"
+          "政策声明，应用、网站和嘉宾页面不使用 Cookie 或类似的追踪技术。"
         ]
       },
       "vsAlternatives": {
@@ -2252,8 +2246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "A política de privacidade diz que as notas ficam em um banco de dados local no dispositivo.",
           "Conectar um assistente de IA sincroniza notas, transcrições, resumos e pastas com os servidores em nuvem da empresa, para que o assistente possa pesquisá-los.",
           "A transcrição na nuvem, os resumos na nuvem, o Conference e o Conversation enviam áudio ou texto para a internet.",
-          "A política afirma que não usa cookies nem tecnologias de rastreamento semelhantes no app, no site e na página dos convidados.",
-          "As páginas de privacidade e de termos lidas não citam o país da empresa, por isso nenhuma bandeira de sede é exibida."
+          "A política afirma que não usa cookies nem tecnologias de rastreamento semelhantes no app, no site e na página dos convidados."
         ]
       },
       "vsAlternatives": {
@@ -2585,8 +2578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "تقول سياسة الخصوصية إن الملاحظات تُخزَّن في قاعدة بيانات محلية على الجهاز.",
           "يؤدي ربط مساعد ذكاء اصطناعي إلى مزامنة الملاحظات والنصوص والملخصات والمجلدات مع خوادم الشركة السحابية ليتمكن المساعد من البحث فيها.",
           "يرسل التفريغ السحابي والملخصات السحابية وConference وConversation صوتًا أو نصًا عبر الإنترنت.",
-          "تنص السياسة على أنها لا تستخدم ملفات تعريف الارتباط ولا تقنيات تتبع مشابهة في التطبيق والموقع وصفحة الضيوف.",
-          "لا تذكر صفحتا الخصوصية والشروط اللتان قرأناهما دولة الشركة، لذا لا يُعرض علم للمقر."
+          "تنص السياسة على أنها لا تستخدم ملفات تعريف الارتباط ولا تقنيات تتبع مشابهة في التطبيق والموقع وصفحة الضيوف."
         ]
       },
       "vsAlternatives": {
@@ -2918,8 +2910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "개인정보 처리방침은 노트가 기기의 로컬 데이터베이스에 저장된다고 밝힙니다.",
           "AI 어시스턴트를 연결하면 어시스턴트가 검색할 수 있도록 노트, 전사본, 요약, 폴더가 회사의 클라우드 서버로 동기화됩니다.",
           "클라우드 받아쓰기, 클라우드 요약, Conference, Conversation은 오디오나 텍스트를 온라인으로 보냅니다.",
-          "방침은 앱, 웹사이트, 게스트 페이지에서 쿠키나 유사한 추적 기술을 쓰지 않는다고 밝힙니다.",
-          "확인한 개인정보·약관 페이지에는 회사 소재 국가가 나와 있지 않아 본사 국기를 표시하지 않습니다."
+          "방침은 앱, 웹사이트, 게스트 페이지에서 쿠키나 유사한 추적 기술을 쓰지 않는다고 밝힙니다."
         ]
       },
       "vsAlternatives": {

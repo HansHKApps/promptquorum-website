@@ -7,7 +7,7 @@
 //   the App Store / Google Play version is a proprietary rebuild with the Live Translator and subscriptions (README "Two versions of Notely Voice").
 // - Pasted shortlist said "Android only, 824 stars": stale; the store version covers iPhone and the repo has 846 stars (GitHub API 2026-12-21).
 // - Subscription prices (Private AI, Cloud AI) are not in the page text read (monthly/yearly toggle); only Free ($0) and the $49.99 one-time purchase are.
-// - HQ: privacy policy and terms name no company country (App Store seller "Notely Voice, Inc."); hqCountry left unset, owner to decide.
+// - HQ: privacy policy and terms name no country; owner decision 2026-12-21: Notely Voice, Inc. is registered in Wilmington, Delaware (United States).
 // Last upstream update: 2026-12-19 (App Store 2.0.8; repo commit 2026-12-19) -> NOT stale (3-month rule).
 
 import type { ToolRecord } from './types'
@@ -23,6 +23,8 @@ export const app: ToolRecord = {
   engine: 'builtin',
   license: 'GPL-3.0 (open-source Android build); store version proprietary',
   price: 'freemium', // free tier; Private AI and Cloud AI subscriptions; $49.99 one-time purchase (notelyvoice.ai/pricing, 2026-12-21)
+  hqCountry: 'US', // owner's decision 2026-12-21 (company registered in Delaware); not stated on the privacy/terms pages
+  hqCountrySource: 'https://notelyvoice.ai/terms',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true },
   stars: 846, // GitHub API, 2026-12-21
   addedDate: '2026-12-21',
