@@ -9,16 +9,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-02',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-14',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/paios-review-hero-en.webp',
     title: 'PAIOS Review: Offline Gemini Nano Chat for Android',
     seoTitle: 'PAIOS Review: Offline Gemini Nano Chat for Android',
-    intro: 'PAIOS (Personal AI Operating System) is a free, open-source Android app for local AI chat with Google\'s Gemini Nano. This review covers version 1.8.9, the phones it needs, what stays on the device and where it falls short, based on public sources rather than hands-on testing.',
-    metaDescription: 'PAIOS (Personal AI Operating System) review: free Android app for local AI chat with Gemini Nano. Version 1.8.9, supported phones, privacy and limits.',
-    twitterDescription: 'PAIOS 1.8.9 review: Gemini Nano on Android with image input, assistant mode and opt-in web tools. Requirements, privacy and limits.',
+    intro: 'PAIOS (Personal AI Operating System) is a free, open-source Android app for local AI chat with Google\'s Gemini Nano. This review covers version 1.9.1, the phones it needs, what stays on the device and where it falls short, based on public sources rather than hands-on testing.',
+    metaDescription: 'PAIOS review: free Android app for local AI chat with Gemini Nano, now with a local network server and web UI. Version 1.9.1, phones, privacy, limits.',
+    twitterDescription: 'PAIOS 1.9.1: Gemini Nano on Android with image input, assistant mode, a web UI and a local network API.',
     audience: 'Android users with a recent Gemini Nano-capable phone who want a free, open-source chat app for local AI.',
     readTime: '6 min read',
     educationalLevel: 'Intermediate',
@@ -50,12 +50,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: 'Is PAIOS worth installing on an Android phone?',
         answer: 'Worth trying if your phone meets the requirements and you want to see what Google\'s built-in model can do without a cloud chat service.',
         bullets: [
-          'Latest release: version 1.8.9, published November 20, 2026.',
+          'Latest release: version 1.9.1, published December 18, 2026.',
           'Images work now: camera and gallery attachments.',
           'Assistant mode can use what is on your screen.',
-          'Only Gemini Nano: no custom model files.',
+          'New: PC apps on your local network can use Gemini Nano on the phone.',
         ],
-        updatedDate: '2026-12-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Since the spring 2026 version, PAIOS has grown from a text chat into an Android assistant with image input and tools.',
+            text: 'Since the spring 2026 version, PAIOS has grown from a text chat into an Android assistant with image input, tools and a local network server.',
           },
           {
             type: 'plain-terms',
@@ -143,8 +143,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Price: free, with a permissive public-domain-style license.',
           'Phone: Android 14 or later, 8 GB RAM or more, locked bootloader, per the README.',
           'Privacy: chats are processed on the phone; analytics can be switched off.',
-          'Models: a Stable and a Preview channel of Gemini Nano.',
-          'Voice: not included yet; it is on the roadmap.',
+          'Models: Gemini Nano v4 is the stable model on phones that support it natively, such as Pixel 10 and 11.',
+          'Voice: through the developer\'s separate speech companion app.',
         ],
       },
       getItPAIOS: {
@@ -165,7 +165,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Channel: 'GitHub APK',
-            'Get It': '[PAIOS v1.8.9 APK](https://github.com/Puzzaks/PAIOS/releases)',
+            'Get It': '[PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)',
           },
           {
             Channel: 'Source code',
@@ -192,7 +192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribute: 'Current version',
-            PAIOS: '1.8.9 (November 20, 2026)',
+            PAIOS: '1.9.1 (December 18, 2026)',
           },
           {
             Attribute: 'Price / license',
@@ -200,7 +200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribute: 'Model',
-            PAIOS: 'Gemini Nano v3 (Stable), v4 (Preview)',
+            PAIOS: 'Stable: v4 on Pixel 10 and 11, v3 on Pixel 9; v4 preview via AICore beta',
           },
           {
             Attribute: 'Image input',
@@ -208,7 +208,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribute: 'Voice input / output',
-            PAIOS: 'Not yet',
+            PAIOS: 'Through a separate speech companion app',
+          },
+          {
+            Attribute: 'Local network server',
+            PAIOS: 'Yes: OpenAI-compatible API and web UI (port 11435)',
           },
           {
             Attribute: 'Own model files',
@@ -263,15 +267,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Features and Controls',
         content: [
-          '**The 1.8.x releases add far more than chat.** All points below come from the project\'s README and changelog.',
+          '**The app now does far more than chat.** All points below come from the project\'s README and changelog.',
         ],
         items: [
           '**Chats and prompts.** Multiple chats, archive, custom instructions, per-chat temperature and token limit, Markdown import and export.',
           '**Images.** Attach a photo from the camera or gallery and ask about it.',
           '**Assistant mode.** A floating sheet that can read a screenshot and on-screen text when you ask about them.',
-          '**Model switching.** Stable (nano-v3) and Preview (nano-v4) channels, with a thinking mode on v4.',
+          '**Model switching.** Stable and Preview channels. Google\'s device list puts Pixel 10 and 11 under Gemini Nano 4, so v4 is the stable model there; Pixel 9 is listed with v3. Other supported devices enrolled in the AICore beta can try preview versions of v4. Thinking mode needs v4.',
           '**Tools.** Built-in device and documentation tools, plus optional Wikipedia, DuckDuckGo and weather lookups that are off by default.',
           '**Extensions.** Compatible apps can expose tools to PAIOS on the device.',
+          '**Local AI server and web UI.** Since version 1.9.0 the phone can serve an OpenAI-compatible API on port 11435, so apps on a PC can use Gemini Nano like any other model. A browser interface at http://<phone-ip>:11435/ mirrors the chats. Access from the local network has to be switched on.',
+          '**Voice.** Voice input and read-aloud work when the developer\'s separate speech companion app is installed.',
         ],
       },
       requirements: {
@@ -288,16 +294,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy and Network Use',
         content: [
           '**Prompts, chats and attachments are processed on the phone, according to the project.** Its FAQ says none of them are sent to cloud AI servers.',
-          'The app still uses the network for some things: translations and documentation updates, the web tools if you enable them, and analytics with crash reporting. In the version 1.8.9 source code we read, analytics starts switched on. The setup screen has a switch to turn it off.',
+          'The app still uses the network for some things: translations and documentation updates, the web tools if you enable them, and analytics with crash reporting. In the version 1.9.1 source code we read, analytics starts switched on. The setup screen has a switch to turn it off.',
           'The Google Play declaration says no data is collected or shared. We did not inspect network traffic, so check the switch and, if it matters, the traffic yourself.',
           'In assistant mode, Android can pass a screenshot and screen text to PAIOS. You can disable both in Android\'s digital assistant settings.',
+          '**The local server is off the network by default.** In the version 1.9.1 source code we read, it listens only on the phone until network access is switched on, and we found no password or API key check. Once it is on, assume that anyone on the same network can use it and read the chats shown in the web UI. Switch it on only in a network you trust.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'From the Maker',
         content: [
-          '**This reply dates from October 5, 2026 and refers to version 1.1.8.** Releases resumed afterwards and image input has been added, so parts of it are out of date. The developer has not reviewed this updated text.',
+          '**The reply below dates from October 5, 2026 and refers to version 1.1.8.** Releases resumed afterwards, so parts of it are out of date. In a second round in December 2026, the developer corrected our model information: Gemini Nano v4 is no longer a preview on phones that support it natively, such as Pixel 10 and later. The developer also pointed to version 1.9.1 with its web UI and local network access. We checked both points and updated this review.',
           'After this review was published, Puzzak, the developer behind PAIOS, read it and replied with corrections and context. The following is presented as the developer\'s own words, condensed and lightly reformatted into paragraphs for readability, not as PromptQuorum\'s independent editorial assessment:',
           '"PAIOS is my pet project. It was first released on the Play Store as \'Gemini Nano\', lived for two days, gathered over 5,000 native installs and was removed by Google for impersonation, hence the package name change.',
           'Only Gemini Nano is supported, and there will be no other model anytime soon. There is no multimodality yet: the model can accept images, but I have not implemented that.',
@@ -340,8 +347,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Benefit: 'Fast release pace',
-            'What it means in real use': 'Many fixes in November 2026.',
+            'What it means in real use': 'Many fixes in December 2026.',
             'Limitation / caveat': 'Play listing text still calls it alpha; expect changes.',
+          },
+          {
+            Benefit: 'Serves your PC too',
+            'What it means in real use': 'Desktop apps on the same network can use the phone\'s Gemini Nano.',
+            'Limitation / caveat': 'No password check found in the source; use trusted networks only.',
           },
         ],
       },
@@ -362,7 +374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Platforms: 'Android',
             'Price and license': 'Free, Unlicense',
             'Model flexibility': 'Gemini Nano via AI Core',
-            'Key difference': 'Gemini Nano client with assistant mode',
+            'Key difference': 'Gemini Nano client with assistant mode and local server',
           },
           {
             App: '[Google AI Edge Gallery](/power-local-llm/google-ai-edge-gallery-review)',
@@ -431,7 +443,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is PAIOS still maintained?',
-            a: 'Yes, at the time of writing: the latest release is from November 20, 2026.',
+            a: 'Yes, at the time of writing: the latest release is from December 18, 2026.',
+          },
+          {
+            q: 'Can I use PAIOS from my PC?',
+            a: 'Yes, since version 1.9.0. Switch on network access for the local server, then point an OpenAI-compatible app at the phone\'s address on port 11435, or open the web UI in a browser.',
           },
         ],
       },
@@ -439,7 +455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'PAIOS is now one of the more ambitious open-source ways to use Gemini Nano: chat, images, an assistant sheet and tools in one free app.',
+          'PAIOS is now one of the more ambitious open-source ways to use Gemini Nano: chat, images, an assistant sheet, tools and a server for your own network in one free app.',
           'The limits are the phone requirements, the small model and a young codebase that changes quickly. Check the analytics switch at setup.',
           'If your phone qualifies, try it with your own questions. If you want to pick models, choose a different app.',
         ],
@@ -449,7 +465,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[PAIOS (GitHub)](https://github.com/Puzzaks/PAIOS) — README, FAQ, roadmap, source code and license.',
-          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Release notes for version 1.8.9 and the APK.',
+          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Release notes for version 1.9.1 and the APK.',
+          '[PAIOS 1.9.1 server source](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Network binding and endpoints.',
           '[PAIOS (Google Play)](https://play.google.com/store/apps/details?id=page.puzzak.paios) — Listing, update date, rating and data-safety declaration.',
           '[puzzak.page](https://puzzak.page) — Developer website.',
           '[Google ML Kit GenAI](https://developers.google.com/ml-kit/genai#prompt-device) — Device support for the Prompt API.',
@@ -473,16 +490,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-02',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-14',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/paios-review-hero-de.webp',
     title: 'PAIOS-Rezension: Offline-Chat mit Gemini Nano für Android',
     seoTitle: 'PAIOS im Test: Gemini Nano offline auf Android nutzen',
-    intro: 'PAIOS (Personal AI Operating System) ist eine kostenlose, quelloffene Android-App für den Chat mit lokaler KI auf Basis von Googles Gemini Nano. Dieser Bericht behandelt Version 1.8.9, die nötigen Smartphones, was auf dem Gerät bleibt und wo die Grenzen liegen. Er beruht auf öffentlichen Quellen, nicht auf eigenen Gerätetests.',
-    metaDescription: 'PAIOS (Personal AI Operating System) im Test: kostenlose Android-App für lokale KI mit Gemini Nano. Version 1.8.9, Geräte, Datenschutz und Grenzen.',
-    twitterDescription: 'PAIOS 1.8.9: Gemini Nano auf Android mit Bildeingabe, Assistenzmodus und optionalen Web-Werkzeugen. Anforderungen, Datenschutz, Grenzen.',
+    intro: 'PAIOS (Personal AI Operating System) ist eine kostenlose, quelloffene Android-App für den Chat mit lokaler KI auf Basis von Googles Gemini Nano. Dieser Bericht behandelt Version 1.9.1, die nötigen Smartphones, was auf dem Gerät bleibt und wo die Grenzen liegen. Er beruht auf öffentlichen Quellen, nicht auf eigenen Gerätetests.',
+    metaDescription: 'PAIOS im Test: kostenlose Android-App für lokale KI mit Gemini Nano, jetzt mit Server im lokalen Netz und Weboberfläche. Version 1.9.1, Geräte, Grenzen.',
+    twitterDescription: 'PAIOS 1.9.1: Gemini Nano auf Android mit Bildeingabe, Assistenzmodus, Weboberfläche und API im lokalen Netz.',
     audience: 'Android-Nutzer mit einem aktuellen, für Gemini Nano geeigneten Smartphone, die eine kostenlose, quelloffene Chat-App für lokale KI suchen.',
     readTime: '6 Min. Lesezeit',
     educationalLevel: 'Intermediate',
@@ -511,12 +528,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: 'Lohnt sich PAIOS auf einem Android-Smartphone?',
         answer: 'Einen Versuch wert, wenn Ihr Gerät die Anforderungen erfüllt und Sie Googles eingebautes Modell ohne Cloud-Chatdienst ausprobieren möchten.',
         bullets: [
-          'Neueste Version: 1.8.9, veröffentlicht am 20. November 2026.',
+          'Neueste Version: 1.9.1, veröffentlicht am 18. Dezember 2026.',
           'Bilder gehen jetzt: Anhänge aus Kamera und Galerie.',
           'Der Assistenzmodus kann den Bildschirminhalt nutzen.',
-          'Nur Gemini Nano: keine eigenen Modelldateien.',
+          'Neu: PC-Programme im lokalen Netz können Gemini Nano auf dem Smartphone nutzen.',
         ],
-        updatedDate: '2026-12-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -593,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Seit dem Stand vom Frühjahr 2026 wurde aus dem reinen Textchat ein Android-Assistent mit Bildeingabe und Werkzeugen.',
+            text: 'Seit dem Stand vom Frühjahr 2026 wurde aus dem reinen Textchat ein Android-Assistent mit Bildeingabe, Werkzeugen und eigenem Server fürs lokale Netz.',
           },
           {
             type: 'plain-terms',
@@ -604,8 +621,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preis: kostenlos, mit sehr freizügiger Lizenz im Public-Domain-Stil.',
           'Gerät: laut README Android 14 oder neuer, ab 8 GB RAM, gesperrter Bootloader.',
           'Datenschutz: Chats werden auf dem Gerät verarbeitet; die Analytik lässt sich abschalten.',
-          'Modelle: ein Stable- und ein Preview-Kanal von Gemini Nano.',
-          'Sprache: noch nicht enthalten, steht auf der Roadmap.',
+          'Modelle: Gemini Nano v4 ist auf Smartphones mit nativer Unterstützung, etwa Pixel 10 und 11, das stabile Modell.',
+          'Sprache: über die separate Sprach-Begleit-App des Entwicklers.',
         ],
       },
       getItPAIOS: {
@@ -626,7 +643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Kanal: 'GitHub APK',
-            Download: '[PAIOS v1.8.9 APK](https://github.com/Puzzaks/PAIOS/releases)',
+            Download: '[PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)',
           },
           {
             Kanal: 'Quellcode',
@@ -653,7 +670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Merkmal: 'Aktuelle Version',
-            PAIOS: '1.8.9 (20. November 2026)',
+            PAIOS: '1.9.1 (18. Dezember 2026)',
           },
           {
             Merkmal: 'Preis / Lizenz',
@@ -661,7 +678,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Merkmal: 'Modell',
-            PAIOS: 'Gemini Nano v3 (Stable), v4 (Preview)',
+            PAIOS: 'Stable: v4 auf Pixel 10 und 11, v3 auf Pixel 9; v4-Preview über die AICore-Beta',
           },
           {
             Merkmal: 'Bildeingabe',
@@ -669,7 +686,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Merkmal: 'Spracheingabe / -ausgabe',
-            PAIOS: 'Noch nicht',
+            PAIOS: 'Über eine separate Sprach-Begleit-App',
+          },
+          {
+            Merkmal: 'Server im lokalen Netz',
+            PAIOS: 'Ja: OpenAI-kompatible API und Weboberfläche (Port 11435)',
           },
           {
             Merkmal: 'Eigene Modelldateien',
@@ -724,15 +745,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Funktionen und Einstellungen',
         content: [
-          '**Die 1.8.x-Versionen bieten weit mehr als Chat.** Alle Punkte stammen aus README und Changelog des Projekts.',
+          '**Die App kann inzwischen weit mehr als Chat.** Alle Punkte stammen aus README und Changelog des Projekts.',
         ],
         items: [
           '**Chats und Prompts.** Mehrere Chats, Archiv, eigene Anweisungen, Temperatur und Token-Limit je Chat, Markdown-Import und -Export.',
           '**Bilder.** Ein Foto aus Kamera oder Galerie anhängen und dazu Fragen stellen.',
           '**Assistenzmodus.** Ein schwebendes Fenster, das auf Nachfrage Screenshot und Bildschirmtext liest.',
-          '**Modellwechsel.** Kanäle Stable (nano-v3) und Preview (nano-v4), mit Denkmodus bei v4.',
+          '**Modellwechsel.** Kanäle Stable und Preview. Googles Geräteliste führt Pixel 10 und 11 unter Gemini Nano 4, dort ist v4 also das stabile Modell; Pixel 9 steht bei v3. Andere unterstützte Geräte in der AICore-Beta können Vorschauversionen von v4 testen. Der Denkmodus setzt v4 voraus.',
           '**Werkzeuge.** Eingebaute Geräte- und Dokumentationswerkzeuge sowie optionale Abfragen bei Wikipedia, DuckDuckGo und Wetterdienst, standardmäßig aus.',
           '**Erweiterungen.** Kompatible Apps können PAIOS auf dem Gerät eigene Werkzeuge bereitstellen.',
+          '**Lokaler KI-Server und Weboberfläche.** Seit Version 1.9.0 kann das Smartphone eine OpenAI-kompatible API auf Port 11435 bereitstellen, sodass Programme auf dem PC Gemini Nano wie jedes andere Modell nutzen. Eine Browser-Oberfläche unter http://<Smartphone-IP>:11435/ spiegelt die Chats. Der Zugriff aus dem lokalen Netz muss eingeschaltet werden.',
+          '**Sprache.** Spracheingabe und Vorlesen funktionieren, wenn die separate Sprach-Begleit-App des Entwicklers installiert ist.',
         ],
       },
       requirements: {
@@ -749,16 +772,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz und Netzwerknutzung',
         content: [
           '**Eingaben, Chats und Anhänge werden laut Projekt auf dem Smartphone verarbeitet.** Der FAQ zufolge geht nichts davon an KI-Server in der Cloud.',
-          'Für einiges nutzt die App dennoch das Netz: Aktualisierungen von Übersetzungen und Dokumentation, die Web-Werkzeuge bei Aktivierung sowie Analytik mit Absturzberichten. Im gelesenen Quellcode von Version 1.8.9 ist die Analytik zu Beginn eingeschaltet. Im Einrichtungsbildschirm lässt sie sich per Schalter deaktivieren.',
+          'Für einiges nutzt die App dennoch das Netz: Aktualisierungen von Übersetzungen und Dokumentation, die Web-Werkzeuge bei Aktivierung sowie Analytik mit Absturzberichten. Im gelesenen Quellcode von Version 1.9.1 ist die Analytik zu Beginn eingeschaltet. Im Einrichtungsbildschirm lässt sie sich per Schalter deaktivieren.',
           'Laut der Erklärung bei Google Play werden keine Daten erhoben oder weitergegeben. Den Netzwerkverkehr haben wir nicht untersucht; prüfen Sie den Schalter und bei Bedarf den Verkehr selbst.',
           'Im Assistenzmodus kann Android Screenshot und Bildschirmtext an PAIOS übergeben. Beides lässt sich in den Android-Einstellungen zum digitalen Assistenten abschalten.',
+          '**Der lokale Server ist standardmäßig nicht im Netz erreichbar.** Im gelesenen Quellcode von Version 1.9.1 lauscht er nur auf dem Smartphone, bis der Netzzugriff eingeschaltet wird, und wir haben keine Prüfung von Passwort oder API-Schlüssel gefunden. Ist er eingeschaltet, gehen Sie davon aus, dass jeder im selben Netz ihn nutzen und die in der Weboberfläche gezeigten Chats lesen kann. Aktivieren Sie ihn nur in einem vertrauenswürdigen Netz.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'Vom Entwickler',
         content: [
-          '**Diese Antwort stammt vom 5. Oktober 2026 und bezieht sich auf Version 1.1.8.** Seitdem gab es neue Releases und die Bildeingabe kam hinzu, Teile sind also überholt. Den aktualisierten Text hat der Entwickler nicht geprüft.',
+          '**Die folgende Antwort stammt vom 5. Oktober 2026 und bezieht sich auf Version 1.1.8.** Seitdem gab es neue Releases, Teile sind also überholt. In einer zweiten Runde im Dezember 2026 hat der Entwickler unsere Modellangaben korrigiert: Gemini Nano v4 ist auf Smartphones mit nativer Unterstützung, etwa ab Pixel 10, keine Vorschau mehr. Außerdem verwies der Entwickler auf Version 1.9.1 mit Weboberfläche und Zugriff im lokalen Netz. Wir haben beides geprüft und diese Rezension aktualisiert.',
           'Nachdem diese Rezension veröffentlicht worden war, hat Puzzak, der Entwickler hinter PAIOS, sie gelesen und mit Korrekturen und Hintergrundinformationen geantwortet. Das Folgende wird als eigene Worte des Entwicklers wiedergegeben, zusammengefasst und zur besseren Lesbarkeit leicht in Absätze gegliedert, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum:',
           '„PAIOS ist mein Hobbyprojekt. Es erschien zuerst als ‚Gemini Nano‘ im Play Store, war zwei Tage online, sammelte über 5.000 native Installationen und wurde von Google wegen Identitätsanmaßung entfernt, daher die Änderung des Paketnamens.',
           'Unterstützt wird nur Gemini Nano, und in absehbarer Zeit wird es kein anderes Modell geben. Multimodalität gibt es noch nicht: Das Modell kann Bilder verarbeiten, aber ich habe das nicht umgesetzt.',
@@ -801,8 +825,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Vorteil: 'Rascher Release-Takt',
-            'Bedeutung im Alltag': 'Viele Korrekturen im November 2026.',
+            'Bedeutung im Alltag': 'Viele Korrekturen im Dezember 2026.',
             'Einschränkung / Hinweis': 'Der Play-Text nennt die App noch Alpha; rechnen Sie mit Änderungen.',
+          },
+          {
+            Vorteil: 'Bedient auch den PC',
+            'Bedeutung im Alltag': 'Desktop-Programme im selben Netz können Gemini Nano vom Smartphone nutzen.',
+            'Einschränkung / Hinweis': 'Im Quellcode keine Passwortprüfung gefunden; nur in vertrauenswürdigen Netzen nutzen.',
           },
         ],
       },
@@ -823,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Plattformen: 'Android',
             'Preis und Lizenz': 'Kostenlos, Unlicense',
             Modellauswahl: 'Gemini Nano über AI Core',
-            'Wichtigster Unterschied': 'Gemini-Nano-Client mit Assistenzmodus',
+            'Wichtigster Unterschied': 'Gemini-Nano-Client mit Assistenzmodus und lokalem Server',
           },
           {
             App: '[Google AI Edge Gallery](/de/power-local-llm/google-ai-edge-gallery-review)',
@@ -892,7 +921,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wird PAIOS noch gepflegt?',
-            a: 'Ja, Stand jetzt: Das neueste Release stammt vom 20. November 2026.',
+            a: 'Ja, Stand jetzt: Das neueste Release stammt vom 18. Dezember 2026.',
+          },
+          {
+            q: 'Kann ich PAIOS vom PC aus nutzen?',
+            a: 'Ja, seit Version 1.9.0. Schalten Sie den Netzzugriff des lokalen Servers ein und verbinden Sie eine OpenAI-kompatible App mit der Adresse des Smartphones auf Port 11435, oder öffnen Sie die Weboberfläche im Browser.',
           },
         ],
       },
@@ -900,7 +933,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content: [
-          'PAIOS ist inzwischen einer der ambitionierteren quelloffenen Wege, Gemini Nano zu nutzen: Chat, Bilder, Assistenzfenster und Werkzeuge in einer kostenlosen App.',
+          'PAIOS ist inzwischen einer der ambitionierteren quelloffenen Wege, Gemini Nano zu nutzen: Chat, Bilder, Assistenzfenster, Werkzeuge und ein Server für das eigene Netz in einer kostenlosen App.',
           'Grenzen setzen die Geräteanforderungen, das kleine Modell und eine junge, sich schnell ändernde Codebasis. Prüfen Sie beim Einrichten den Analytik-Schalter.',
           'Erfüllt Ihr Smartphone die Anforderungen, testen Sie die App mit eigenen Fragen. Wollen Sie Modelle wählen, nehmen Sie eine andere App.',
         ],
@@ -910,7 +943,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quellen',
         items: [
           '[PAIOS (GitHub)](https://github.com/Puzzaks/PAIOS) — README, FAQ, Roadmap, Quellcode und Lizenz.',
-          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Versionshinweise zu 1.8.9 und die APK.',
+          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Versionshinweise zu 1.9.1 und die APK.',
+          '[Server-Quellcode von PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Netzbindung und Endpunkte.',
           '[PAIOS (Google Play)](https://play.google.com/store/apps/details?id=page.puzzak.paios) — Eintrag, Aktualisierungsdatum, Bewertung und Datensicherheitsangaben.',
           '[puzzak.page](https://puzzak.page) — Website des Entwicklers.',
           '[Google ML Kit GenAI](https://developers.google.com/ml-kit/genai#prompt-device) — Geräteunterstützung für die Prompt API.',
@@ -934,16 +968,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-02',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-14',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/paios-review-hero-fr.webp',
     title: 'Avis PAIOS: chat Gemini Nano hors ligne pour Android',
     seoTitle: 'Avis PAIOS : utiliser Gemini Nano hors ligne sur Android',
-    intro: 'PAIOS (Personal AI Operating System) est une application Android gratuite et open source pour discuter avec une IA locale, Gemini Nano de Google. Cet avis porte sur la version 1.8.9, les téléphones requis, ce qui reste sur l’appareil et les limites. Il repose sur des sources publiques et non sur des essais en main.',
-    metaDescription: 'Avis PAIOS (Personal AI Operating System) : appli Android gratuite d’IA locale avec Gemini Nano. Version 1.8.9, appareils, confidentialité et limites.',
-    twitterDescription: 'PAIOS 1.8.9 : Gemini Nano sur Android avec images, mode assistant et outils web facultatifs. Prérequis, confidentialité et limites.',
+    intro: 'PAIOS (Personal AI Operating System) est une application Android gratuite et open source pour discuter avec une IA locale, Gemini Nano de Google. Cet avis porte sur la version 1.9.1, les téléphones requis, ce qui reste sur l’appareil et les limites. Il repose sur des sources publiques et non sur des essais en main.',
+    metaDescription: 'Avis PAIOS : appli Android gratuite d’IA locale avec Gemini Nano, désormais avec serveur sur le réseau local et interface web. Version 1.9.1, limites.',
+    twitterDescription: 'PAIOS 1.9.1 : Gemini Nano sur Android avec images, mode assistant, interface web et API sur le réseau local.',
     audience: 'Utilisateurs Android disposant d’un téléphone récent compatible avec Gemini Nano et cherchant une appli de chat d’IA locale gratuite et open source.',
     readTime: '6 min de lecture',
     educationalLevel: 'Intermediate',
@@ -972,12 +1006,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: 'PAIOS vaut-elle la peine sur un téléphone Android ?',
         answer: 'Elle mérite un essai si votre téléphone remplit les conditions et si vous voulez voir ce que fait le modèle intégré de Google sans service de chat dans le cloud.',
         bullets: [
-          'Dernière version : 1.8.9, publiée le 20 novembre 2026.',
+          'Dernière version : 1.9.1, publiée le 18 décembre 2026.',
           'Les images fonctionnent : appareil photo et galerie.',
           'Le mode assistant peut exploiter le contenu de l’écran.',
-          'Gemini Nano seulement : aucun fichier de modèle personnel.',
+          'Nouveau : les logiciels PC de votre réseau local peuvent utiliser Gemini Nano sur le téléphone.',
         ],
-        updatedDate: '2026-12-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1054,7 +1088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Depuis la version du printemps 2026, le simple chat textuel est devenu un assistant Android avec images et outils.',
+            text: 'Depuis la version du printemps 2026, PAIOS est passé d’un simple chat textuel à un assistant Android avec images, outils et serveur sur le réseau local.',
           },
           {
             type: 'plain-terms',
@@ -1065,8 +1099,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Prix : gratuit, avec une licence très permissive de type domaine public.',
           'Téléphone : Android 14 ou plus, 8 Go de RAM au minimum, bootloader verrouillé, selon le README.',
           'Confidentialité : les chats sont traités sur le téléphone ; l’analytique peut être désactivée.',
-          'Modèles : un canal Stable et un canal Preview de Gemini Nano.',
-          'Voix : pas encore disponible, prévue dans la feuille de route.',
+          'Modèles : Gemini Nano v4 est le modèle stable sur les téléphones qui le prennent en charge nativement, comme les Pixel 10 et 11.',
+          'Voix : via l’application vocale compagnon distincte du développeur.',
         ],
       },
       getItPAIOS: {
@@ -1087,7 +1121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Canal: 'GitHub APK',
-            Obtenir: '[PAIOS v1.8.9 APK](https://github.com/Puzzaks/PAIOS/releases)',
+            Obtenir: '[PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)',
           },
           {
             Canal: 'Code source',
@@ -1114,7 +1148,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribut: 'Version actuelle',
-            PAIOS: '1.8.9 (20 novembre 2026)',
+            PAIOS: '1.9.1 (18 décembre 2026)',
           },
           {
             Attribut: 'Prix / licence',
@@ -1122,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribut: 'Modèle',
-            PAIOS: 'Gemini Nano v3 (Stable), v4 (Preview)',
+            PAIOS: 'Stable : v4 sur Pixel 10 et 11, v3 sur Pixel 9 ; v4 en préversion via la bêta AICore',
           },
           {
             Attribut: 'Entrée d’image',
@@ -1130,7 +1164,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Attribut: 'Voix (entrée / sortie)',
-            PAIOS: 'Pas encore',
+            PAIOS: 'Via une application vocale compagnon distincte',
+          },
+          {
+            Attribut: 'Serveur sur le réseau local',
+            PAIOS: 'Oui : API compatible OpenAI et interface web (port 11435)',
           },
           {
             Attribut: 'Modèles personnels',
@@ -1185,15 +1223,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Fonctionnalités et réglages',
         content: [
-          '**Les versions 1.8.x vont bien au-delà du chat.** Tous les points viennent du README et du journal des versions.',
+          '**L’appli fait désormais bien plus que du chat.** Tous les points ci-dessous viennent du README et du journal des modifications du projet.',
         ],
         items: [
           '**Chats et prompts.** Plusieurs conversations, archive, instructions personnalisées, température et limite de tokens par chat, import et export Markdown.',
           '**Images.** Joignez une photo et posez des questions à son sujet.',
           '**Mode assistant.** Un panneau flottant qui lit la capture et le texte à l’écran lorsque vous posez une question à leur sujet.',
-          '**Choix du canal.** Stable (nano-v3) et Preview (nano-v4), avec un mode réflexion sur v4.',
+          '**Choix du canal.** Canaux Stable et Preview. La liste d’appareils de Google classe les Pixel 10 et 11 sous Gemini Nano 4 : v4 y est donc le modèle stable ; le Pixel 9 figure avec v3. Les autres appareils compatibles inscrits à la bêta AICore peuvent essayer des préversions de v4. Le mode réflexion nécessite v4.',
           '**Outils.** Outils intégrés pour l’appareil et la documentation, plus des recherches Wikipedia, DuckDuckGo et météo facultatives, désactivées par défaut.',
           '**Extensions.** Des applications compatibles peuvent proposer des outils à PAIOS sur l’appareil.',
+          '**Serveur d’IA local et interface web.** Depuis la version 1.9.0, le téléphone peut fournir une API compatible OpenAI sur le port 11435 : les logiciels d’un PC utilisent alors Gemini Nano comme n’importe quel modèle. Une interface dans le navigateur, à l’adresse http://<IP-du-téléphone>:11435/, reflète les conversations. L’accès depuis le réseau local doit être activé.',
+          '**Voix.** La saisie vocale et la lecture à voix haute fonctionnent si l’application vocale compagnon du développeur est installée.',
         ],
       },
       requirements: {
@@ -1210,16 +1250,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité et usage du réseau',
         content: [
           '**Selon le projet, les requêtes, conversations et pièces jointes sont traitées sur le téléphone.** La FAQ indique qu’elles ne sont pas envoyées à des serveurs d’IA dans le cloud.',
-          'L’appli utilise tout de même le réseau : mises à jour des traductions et de la documentation, outils web s’ils sont activés, et analytique avec rapports de plantage. Dans le code source de la version 1.8.9 que nous avons lu, l’analytique est activée au départ. L’écran de configuration propose un interrupteur pour la désactiver.',
+          'L’appli utilise tout de même le réseau : mises à jour des traductions et de la documentation, outils web s’ils sont activés, et analytique avec rapports de plantage. Dans le code source de la version 1.9.1 que nous avons lu, l’analytique est activée au départ. L’écran de configuration propose un interrupteur pour la désactiver.',
           'La déclaration Google Play indique qu’aucune donnée n’est collectée ni partagée. Nous n’avons pas inspecté le trafic réseau : vérifiez l’interrupteur et, si cela compte, le trafic vous-même.',
           'En mode assistant, Android peut transmettre à PAIOS une capture et le texte de l’écran. Les deux se désactivent dans les réglages Android de l’assistant numérique.',
+          '**Par défaut, le serveur local n’est pas accessible depuis le réseau.** Dans le code source de la version 1.9.1 que nous avons lu, il n’écoute que sur le téléphone tant que l’accès réseau n’est pas activé, et nous n’avons trouvé aucune vérification de mot de passe ni de clé API. Une fois activé, partez du principe que toute personne sur le même réseau peut l’utiliser et lire les conversations affichées dans l’interface web. Ne l’activez que sur un réseau de confiance.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'Le mot du développeur',
         content: [
-          '**Cette réponse date du 5 octobre 2026 et concerne la version 1.1.8.** Les publications ont repris depuis et l’entrée d’image a été ajoutée ; une partie est donc dépassée. Le développeur n’a pas relu ce texte actualisé.',
+          '**La réponse ci-dessous date du 5 octobre 2026 et concerne la version 1.1.8.** Les publications ont repris depuis ; une partie est donc dépassée. Lors d’un second échange en décembre 2026, le développeur a corrigé nos informations sur les modèles : Gemini Nano v4 n’est plus une préversion sur les téléphones qui le prennent en charge nativement, comme le Pixel 10 et les suivants. Le développeur a aussi signalé la version 1.9.1, avec son interface web et l’accès par le réseau local. Nous avons vérifié ces deux points et mis à jour cet avis.',
           'Après la publication de cet avis, Puzzak, le développeur de PAIOS, l\'a lu et a répondu avec des corrections et du contexte. Ce qui suit est présenté comme les propres mots du développeur, condensés et légèrement reformatés en paragraphes pour la lisibilité, et non comme une évaluation éditoriale indépendante de PromptQuorum :',
           '« PAIOS est mon projet personnel. Elle a d\'abord été publiée sur le Play Store sous le nom \'Gemini Nano\', est restée en ligne deux jours, a réuni plus de 5 000 installations natives, puis a été retirée par Google pour usurpation d\'identité, d\'où le changement de nom de paquet.',
           'Seul Gemini Nano est pris en charge, et il n\'y aura aucun autre modèle de sitôt. Il n\'y a pas encore de multimodalité : le modèle peut accepter des images, mais je ne l\'ai pas implémenté.',
@@ -1262,8 +1303,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Avantage: 'Publications rapprochées',
-            'Ce que cela signifie en usage réel': 'Nombreux correctifs en novembre 2026.',
+            'Ce que cela signifie en usage réel': 'Nombreux correctifs en décembre 2026.',
             'Limite / réserve': 'La fiche Play parle encore d’alpha ; attendez-vous à des changements.',
+          },
+          {
+            Avantage: 'Sert aussi votre PC',
+            'Ce que cela signifie en usage réel': 'Les logiciels d’un ordinateur du même réseau peuvent utiliser Gemini Nano du téléphone.',
+            'Limite / réserve': 'Aucune vérification de mot de passe trouvée dans le code ; réservez-le aux réseaux de confiance.',
           },
         ],
       },
@@ -1284,7 +1330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Plateformes: 'Android',
             'Prix et licence': 'Gratuit, Unlicense',
             'Flexibilité des modèles': 'Gemini Nano via AI Core',
-            'Différence clé': 'Client Gemini Nano avec mode assistant',
+            'Différence clé': 'Client Gemini Nano avec mode assistant et serveur local',
           },
           {
             Application: '[Google AI Edge Gallery](/fr/power-local-llm/google-ai-edge-gallery-review)',
@@ -1353,7 +1399,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'PAIOS est-elle encore maintenue ?',
-            a: 'Oui à ce jour : la dernière version date du 20 novembre 2026.',
+            a: 'Oui à ce jour : la dernière version date du 18 décembre 2026.',
+          },
+          {
+            q: 'Puis-je utiliser PAIOS depuis mon PC ?',
+            a: 'Oui, depuis la version 1.9.0. Activez l’accès réseau du serveur local, puis reliez une application compatible OpenAI à l’adresse du téléphone sur le port 11435, ou ouvrez l’interface web dans un navigateur.',
           },
         ],
       },
@@ -1361,7 +1411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content: [
-          'PAIOS est devenue l’une des voies open source les plus ambitieuses pour utiliser Gemini Nano : chat, images, panneau assistant et outils dans une appli gratuite.',
+          'PAIOS est désormais l’une des façons open source les plus ambitieuses d’utiliser Gemini Nano : chat, images, fenêtre d’assistant, outils et serveur pour votre propre réseau dans une seule appli gratuite.',
           'Ses limites sont les conditions matérielles, la petite taille du modèle et un code jeune qui change vite. Vérifiez l’interrupteur d’analytique à la configuration.',
           'Si votre téléphone convient, essayez-la avec vos propres questions. Si vous voulez choisir vos modèles, prenez une autre appli.',
         ],
@@ -1371,7 +1421,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Sources',
         items: [
           '[PAIOS (GitHub)](https://github.com/Puzzaks/PAIOS) — README, FAQ, feuille de route, code source et licence.',
-          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Notes de la version 1.8.9 et APK.',
+          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Notes de la version 1.9.1 et APK.',
+          '[Code du serveur de PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Liaison réseau et points d’accès.',
           '[PAIOS (Google Play)](https://play.google.com/store/apps/details?id=page.puzzak.paios) — Fiche, date de mise à jour, note et sécurité des données.',
           '[puzzak.page](https://puzzak.page) — Site du développeur.',
           '[Google ML Kit GenAI](https://developers.google.com/ml-kit/genai#prompt-device) — Appareils pris en charge par la Prompt API.',
@@ -1395,16 +1446,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-02',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-14',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/paios-review-hero-ja.webp',
     title: 'PAIOSレビュー:Android向けオフラインGemini Nanoチャット',
     seoTitle: 'PAIOSレビュー：AndroidでGemini Nanoをオフライン利用',
-    intro: 'PAIOS（Personal AI Operating System）は、GoogleのGemini Nanoを使ってローカルAIと会話できる、無料のオープンソースAndroidアプリです。本記事ではバージョン1.8.9の対応端末、端末内にとどまるデータ、制約を解説します。公開情報に基づくもので、実機テストは行っていません。',
-    metaDescription: 'PAIOS（Personal AI Operating System）レビュー。Gemini Nanoを使う無料のローカルAIアプリ。バージョン1.8.9の対応機種、プライバシー、制約を解説します。',
-    twitterDescription: 'PAIOS 1.8.9：画像入力、アシスタントモード、任意のWebツールに対応。動作要件とプライバシーを解説します。',
+    intro: 'PAIOS（Personal AI Operating System）は、GoogleのGemini Nanoを使ってローカルAIと会話できる、無料のオープンソースAndroidアプリです。本記事ではバージョン1.9.1の対応端末、端末内にとどまるデータ、制約を解説します。公開情報に基づくもので、実機テストは行っていません。',
+    metaDescription: 'PAIOSレビュー：Gemini Nanoを使う無料のローカルAIアプリ。LAN内サーバーとWeb UIに対応。バージョン1.9.1の対応機種、プライバシー、制約を解説します。',
+    twitterDescription: 'PAIOS 1.9.1：画像入力、アシスタントモード、Web UI、LAN内APIに対応。',
     audience: 'Gemini Nanoに対応する比較的新しいスマートフォンを持ち、無料でオープンソースのローカルAIチャットアプリを探しているAndroidユーザー向けです。',
     readTime: '6分で読める',
     educationalLevel: 'Intermediate',
@@ -1433,12 +1484,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: 'PAIOSはAndroid端末に入れる価値がありますか？',
         answer: '端末が要件を満たし、クラウドのチャットサービスを使わずにGoogle内蔵モデルを試したいなら、使ってみる価値があります。',
         bullets: [
-          '最新版は2026年11月20日公開のバージョン1.8.9です。',
+          '最新版は2026年12月18日公開のバージョン1.9.1です。',
           'カメラとギャラリーの画像入力に対応しました。',
           'アシスタントモードは画面の内容を参照できます。',
-          'Gemini Nanoのみで、独自モデルは使えません。',
+          '新機能：LAN内のPCアプリから、スマートフォンのGemini Nanoを利用できます。',
         ],
-        updatedDate: '2026-12-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1515,7 +1566,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '2026年春の版と比べ、テキストチャットは画像入力とツールを備えたAndroidアシスタントへと変わりました。',
+            text: '2026年春のバージョン以降、PAIOSはテキストチャットから、画像入力、ツール、LAN内サーバーを備えたAndroidアシスタントへと成長しました。',
           },
           {
             type: 'plain-terms',
@@ -1526,8 +1577,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '価格：無料。パブリックドメインに近い非常に緩やかなライセンスです。',
           '端末：READMEによるとAndroid 14以降、RAM 8GB以上、ロックされたブートローダーが必要です。',
           'プライバシー：会話は端末内で処理され、アナリティクスはオフにできます。',
-          'モデル：Gemini NanoのStableとPreviewの2系統です。',
-          '音声：未対応で、ロードマップに載っています。',
+          'モデル：Pixel 10や11など、ネイティブ対応の端末ではGemini Nano v4が安定版モデルです。',
+          '音声：開発者が別に提供する音声コンパニオンアプリで利用します。',
         ],
       },
       getItPAIOS: {
@@ -1548,7 +1599,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '入手経路': 'GitHub APK',
-            '入手方法': '[PAIOS v1.8.9 APK](https://github.com/Puzzaks/PAIOS/releases)',
+            '入手方法': '[PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)',
           },
           {
             '入手経路': 'ソースコード',
@@ -1575,7 +1626,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': '最新バージョン',
-            PAIOS: '1.8.9（2026年11月20日）',
+            PAIOS: '1.9.1（2026年12月18日）',
           },
           {
             '項目': '価格／ライセンス',
@@ -1583,7 +1634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': 'モデル',
-            PAIOS: 'Gemini Nano v3（Stable）、v4（Preview）',
+            PAIOS: '安定版：Pixel 10と11はv4、Pixel 9はv3。v4プレビューはAICoreベータで利用',
           },
           {
             '項目': '画像入力',
@@ -1591,7 +1642,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '項目': '音声入出力',
-            PAIOS: '未対応',
+            PAIOS: '別の音声コンパニオンアプリで対応',
+          },
+          {
+            '項目': 'LAN内サーバー',
+            PAIOS: 'あり：OpenAI互換APIとWeb UI（ポート11435）',
           },
           {
             '項目': '独自モデル',
@@ -1646,15 +1701,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: '機能と設定項目',
         content: [
-          '**1.8.x系はチャットにとどまりません。**以下はすべてREADMEと変更履歴に基づきます。',
+          '**今ではチャット以外の機能も豊富です。**以下はすべてプロジェクトのREADMEと変更履歴に基づきます。',
         ],
         items: [
           '**会話とプロンプト。**複数チャット、アーカイブ、独自指示、チャットごとの温度とトークン上限、Markdownの入出力。',
           '**画像。**写真を添付して、その内容を質問できます。',
           '**アシスタントモード。**質問に応じて画面の画像とテキストを読み取るフローティング表示です。',
-          '**系統の切り替え。**Stable（nano-v3）とPreview（nano-v4）を選べ、v4には思考モードがあります。',
+          '**系統の切り替え。**StableとPreviewを選べます。Googleの対応端末一覧ではPixel 10と11がGemini Nano 4に分類されているため、これらではv4が安定版です。Pixel 9はv3です。AICoreベータに登録したその他の対応端末では、v4のプレビュー版を試せます。思考モードにはv4が必要です。',
           '**ツール。**端末情報と文書検索の内蔵ツールに加え、Wikipedia、DuckDuckGo、天気の検索を任意で利用できます（初期状態はオフ）。',
           '**拡張。**対応アプリは端末内でPAIOSにツールを提供できます。',
+          '**ローカルAIサーバーとWeb UI。**バージョン1.9.0以降、スマートフォンがポート11435でOpenAI互換APIを提供でき、PCのアプリから他のモデルと同じようにGemini Nanoを使えます。http://<スマートフォンのIP>:11435/ のブラウザー画面にはチャットが反映されます。LANからのアクセスは有効にする必要があります。',
+          '**音声。**開発者の音声コンパニオンアプリを入れると、音声入力と読み上げが使えます。',
         ],
       },
       requirements: {
@@ -1671,16 +1728,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシーとネットワーク利用',
         content: [
           '**プロジェクトによると、入力、会話、添付は端末上で処理されます。**FAQでは、クラウドのAIサーバーには送らないとしています。',
-          'ただし通信が発生する機能があります。翻訳や文書の更新、有効にした場合のWebツール、クラッシュ報告を含むアナリティクスです。確認した1.8.9のソースコードでは、アナリティクスは初期状態でオンです。セットアップ画面のスイッチでオフにできます。',
+          'ただし通信が発生する機能があります。翻訳や文書の更新、有効にした場合のWebツール、クラッシュ報告を含むアナリティクスです。確認した1.9.1のソースコードでは、アナリティクスは初期状態でオンです。セットアップ画面のスイッチでオフにできます。',
           'Google Playの申告は「データの収集・共有なし」です。通信内容は調査していないため、スイッチを確認し、必要ならご自身で通信を確かめてください。',
           'アシスタントモードでは、Androidが画面の画像とテキストをPAIOSに渡すことがあります。どちらもAndroidのデジタルアシスタント設定で無効にできます。',
+          '**ローカルサーバーは初期状態ではネットワークに公開されません。**確認した1.9.1のソースコードでは、ネットワークアクセスを有効にするまで端末内でのみ待ち受けます。パスワードやAPIキーの確認処理は見つかりませんでした。有効にした場合は、同じネットワーク上の誰でも利用でき、Web UIに表示されるチャットを読めると考えてください。信頼できるネットワークでのみ有効にしてください。',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: '開発者から',
         content: [
-          '**この回答は2026年10月5日のもので、バージョン1.1.8を対象としています。**その後リリースが再開し画像入力も追加されたため、一部は古くなっています。開発者はこの更新版の本文を確認していません。',
+          '**以下の回答は2026年10月5日のもので、バージョン1.1.8を対象としています。**その後リリースが再開したため、一部は古くなっています。 2026年12月の2回目の連絡で、開発者は本記事のモデル情報を訂正しました。Pixel 10以降などのネイティブ対応端末では、Gemini Nano v4はもうプレビュー版ではありません。あわせて、Web UIとLAN内アクセスを備えたバージョン1.9.1も知らせてくれました。当サイトは両点を確認し、本レビューを更新しました。',
           'Puzzak氏は、PAIOSの開発者として本レビューが公開された後にこれを読み、訂正と背景情報を寄せてくれました。以下は、読みやすさのために段落として凝縮・再構成した開発者自身の言葉として提示するものであり、PromptQuorumによる独立した編集上の評価ではありません:',
           '「PAIOSは私の趣味のプロジェクトです。最初は「Gemini Nano」という名前でPlayストアに公開され、2日間存続して5,000件を超えるネイティブインストールを集めましたが、なりすましを理由にGoogleに削除されました。それがパッケージ名を変更した理由です。',
           '対応しているのはGemini Nanoだけで、当面ほかのモデルが加わる予定はありません。マルチモーダルにもまだ対応していません。モデルは画像を受け付けられますが、私はそれを実装していません。',
@@ -1723,8 +1781,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'メリット': '速いリリース頻度',
-            '実際の利用での意味': '2026年11月に多くの修正が入りました。',
+            '実際の利用での意味': '2026年12月に多くの修正が入りました。',
             '制約・注意点': 'Playの説明文は今もアルファ版としており、変更が続く可能性があります。',
+          },
+          {
+            'メリット': 'PCからも使える',
+            '実際の利用での意味': '同じネットワークのデスクトップアプリが、スマートフォンのGemini Nanoを利用できます。',
+            '制約・注意点': 'ソースコードにパスワード確認は見つかりません。信頼できるネットワークでのみ使ってください。',
           },
         ],
       },
@@ -1745,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'プラットフォーム': 'Android',
             '価格とライセンス': '無料, Unlicense',
             'モデルの柔軟性': 'AI Core経由のGemini Nano',
-            '主な違い': 'アシスタント機能を備えたGemini Nanoクライアント',
+            '主な違い': 'アシスタントモードとローカルサーバーを備えたGemini Nanoクライアント',
           },
           {
             'アプリ': '[Google AI Edge Gallery](/ja/power-local-llm/google-ai-edge-gallery-review)',
@@ -1814,7 +1877,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '今も開発されていますか？',
-            a: '現時点では継続中で、最新版は2026年11月20日公開です。',
+            a: '現時点では継続中で、最新版は2026年12月18日公開です。',
+          },
+          {
+            q: 'PCからPAIOSを使えますか？',
+            a: 'はい、バージョン1.9.0以降で使えます。ローカルサーバーのネットワークアクセスを有効にし、OpenAI互換アプリをスマートフォンのアドレスのポート11435に接続するか、ブラウザーでWeb UIを開きます。',
           },
         ],
       },
@@ -1822,7 +1889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content: [
-          'PAIOSは、Gemini Nanoを使うオープンソースアプリの中でも意欲的な存在になりました。チャット、画像、アシスタント表示、ツールを無料で備えます。',
+          'PAIOSは今や、Gemini Nanoを使うオープンソースの手段の中でも意欲的なアプリです。チャット、画像、アシスタント画面、ツール、自分のネットワーク向けサーバーが、無料の1本にまとまっています。',
           '制約は端末要件、小型モデル、変化の速い若いコードです。初期設定でアナリティクスのスイッチを確認してください。',
           '端末が対応していれば、ご自身の質問で試してください。モデルを選びたい場合は別のアプリが適しています。',
         ],
@@ -1832,7 +1899,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '出典',
         items: [
           '[PAIOS (GitHub)](https://github.com/Puzzaks/PAIOS) — README、FAQ、ロードマップ、ソースコード、ライセンス。',
-          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — 1.8.9のリリースノートとAPK。',
+          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — 1.9.1のリリースノートとAPK。',
+          '[PAIOS 1.9.1のサーバーソース](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — ネットワーク設定とエンドポイント。',
           '[PAIOS (Google Play)](https://play.google.com/store/apps/details?id=page.puzzak.paios) — 掲載情報、更新日、評価、データセーフティ。',
           '[puzzak.page](https://puzzak.page) — 開発者のサイト。',
           '[Google ML Kit GenAI](https://developers.google.com/ml-kit/genai#prompt-device) — Prompt APIの対応端末。',
@@ -1856,16 +1924,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-02',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-14',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/paios-review-hero-zh.webp',
     title: 'PAIOS评测：适用于Android的离线Gemini Nano聊天应用',
     seoTitle: 'PAIOS评测：安卓手机上离线使用Gemini Nano',
-    intro: 'PAIOS（Personal AI Operating System）是一款免费开源的安卓应用，借助 Google 的 Gemini Nano 进行本地AI对话。本文介绍 1.8.9 版本所需手机、哪些数据留在设备上以及局限。内容基于公开资料，未做真机测试。',
-    metaDescription: 'PAIOS（Personal AI Operating System）评测：基于Gemini Nano的免费安卓本地AI应用。介绍1.8.9版本的支持机型、隐私与主要局限。',
-    twitterDescription: 'PAIOS 1.8.9：支持图片输入、助手模式和可选联网工具。运行要求与隐私说明。',
+    intro: 'PAIOS（Personal AI Operating System）是一款免费开源的安卓应用，借助 Google 的 Gemini Nano 进行本地AI对话。本文介绍 1.9.1 版本所需手机、哪些数据留在设备上以及局限。内容基于公开资料，未做真机测试。',
+    metaDescription: 'PAIOS评测：基于Gemini Nano的免费安卓本地AI应用，现支持局域网服务器和网页界面。介绍1.9.1版本的支持机型、隐私与局限。',
+    twitterDescription: 'PAIOS 1.9.1：支持图片输入、助手模式、网页界面和局域网API。',
     audience: '手机较新且支持 Gemini Nano、想要免费开源本地AI聊天应用的安卓用户。',
     readTime: '阅读约6分钟',
     educationalLevel: 'Intermediate',
@@ -1894,12 +1962,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: '安卓手机值得安装 PAIOS 吗？',
         answer: '如果手机满足要求，又想在不使用云端聊天服务的情况下体验 Google 内置模型，值得一试。',
         bullets: [
-          '最新版本为 2026 年 11 月 20 日发布的 1.8.9。',
+          '最新版本：1.9.1，发布于2026年12月18日。',
           '现已支持相机和相册图片。',
           '助手模式可以利用屏幕上的内容。',
-          '仅支持 Gemini Nano，不能导入模型文件。',
+          '新增：局域网内的电脑应用可以使用手机上的Gemini Nano。',
         ],
-        updatedDate: '2026-12-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -1976,7 +2044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '与 2026 年春季版本相比，纯文字聊天已发展为带图片输入和工具的安卓助手。',
+            text: '自2026年春季版本以来，PAIOS已从纯文字聊天发展为支持图片输入、工具和局域网服务器的安卓助手。',
           },
           {
             type: 'plain-terms',
@@ -1987,8 +2055,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '价格：免费，许可证接近公有领域，限制极少。',
           '手机：README 要求 Android 14 及以上、8 GB 以上内存、引导加载程序已锁定。',
           '隐私：对话在手机上处理，分析功能可以关闭。',
-          '模型：Gemini Nano 的 Stable 和 Preview 两个通道。',
-          '语音：暂不支持，已列入路线图。',
+          '模型：在原生支持的手机（如Pixel 10和11）上，Gemini Nano v4是稳定版模型。',
+          '语音：通过开发者另行提供的语音配套应用。',
         ],
       },
       getItPAIOS: {
@@ -2009,7 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '渠道': 'GitHub APK',
-            '获取方式': '[PAIOS v1.8.9 APK](https://github.com/Puzzaks/PAIOS/releases)',
+            '获取方式': '[PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)',
           },
           {
             '渠道': '源代码',
@@ -2036,7 +2104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '属性': '当前版本',
-            PAIOS: '1.8.9（2026 年 11 月 20 日）',
+            PAIOS: '1.9.1（2026 年 12 月 18 日）',
           },
           {
             '属性': '价格／许可证',
@@ -2044,7 +2112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '属性': '模型',
-            PAIOS: 'Gemini Nano v3（Stable）、v4（Preview）',
+            PAIOS: '稳定版：Pixel 10和11为v4，Pixel 9为v3；v4预览版需通过AICore测试版',
           },
           {
             '属性': '图片输入',
@@ -2052,7 +2120,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '属性': '语音输入／输出',
-            PAIOS: '暂无',
+            PAIOS: '通过单独的语音配套应用',
+          },
+          {
+            '属性': '局域网服务器',
+            PAIOS: '有：兼容OpenAI的API和网页界面（端口11435）',
           },
           {
             '属性': '自带模型文件',
@@ -2107,15 +2179,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: '功能与控制选项',
         content: [
-          '**1.8.x 版本远不止聊天。**以下内容均来自项目的 README 和更新日志。',
+          '**如今这款应用的功能远不止聊天。**以下内容均来自项目的README和更新日志。',
         ],
         items: [
           '**对话与提示词。**多对话、归档、自定义指令、按对话设置温度和词元上限、Markdown 导入导出。',
           '**图片。**附上照片并就其内容提问。',
           '**助手模式。**悬浮面板，在你问到时读取屏幕截图和文字。',
-          '**通道切换。**Stable（nano-v3）与 Preview（nano-v4），v4 带思考模式。',
+          '**模型通道切换。**提供Stable和Preview两个通道。Google的设备列表将Pixel 10和11归入Gemini Nano 4，因此这些机型上v4就是稳定版；Pixel 9列在v3下。其他加入AICore测试版的受支持设备可以试用v4预览版。思考模式需要v4。',
           '**工具。**内置设备与文档工具，另有默认关闭的 Wikipedia、DuckDuckGo 和天气查询。',
           '**扩展。**兼容应用可在设备上向 PAIOS 提供工具。',
+          '**本地AI服务器和网页界面。**从1.9.0版本起，手机可在端口11435提供兼容OpenAI的API，电脑上的应用可以像使用其他模型一样使用Gemini Nano。浏览器访问 http://<手机IP>:11435/ 即可看到同步的聊天。局域网访问需要手动开启。',
+          '**语音。**安装开发者单独提供的语音配套应用后，可使用语音输入和朗读。',
         ],
       },
       requirements: {
@@ -2132,16 +2206,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私与网络使用',
         content: [
           '**项目称提示词、对话和附件都在手机上处理。**其常见问题说明这些内容不会发送到云端AI服务器。',
-          '但部分功能仍会联网：翻译和文档更新、启用后的联网工具，以及含崩溃报告的分析功能。在我们阅读的 1.8.9 源代码中，分析功能初始为开启状态。设置界面有开关可以关闭。',
+          '但部分功能仍会联网：翻译和文档更新、启用后的联网工具，以及含崩溃报告的分析功能。在我们阅读的 1.9.1 源代码中，分析功能初始为开启状态。设置界面有开关可以关闭。',
           'Google Play 上的声明为不收集、不分享数据。我们没有检查网络流量，请确认开关状态，如有需要自行核查流量。',
           '在助手模式下，安卓可能把屏幕截图和文字交给 PAIOS。两者都可在安卓的数字助理设置中关闭。',
+          '**本地服务器默认不向网络开放。**在我们阅读的1.9.1版本源代码中，开启网络访问之前它只在手机本机监听，而且我们没有发现密码或API密钥校验。开启后，应假定同一网络中的任何人都能使用它，并能读取网页界面中显示的聊天。请只在可信网络中开启。',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: '来自开发者',
         content: [
-          '**这段回复写于 2026 年 10 月 5 日，针对 1.1.8 版本。**之后项目恢复发布并加入了图片输入，因此部分内容已过时。开发者未审阅本次更新后的文字。',
+          '**以下回复写于2026年10月5日，针对1.1.8版本。**此后项目恢复发布，因此部分内容已过时。 在2026年12月的第二轮沟通中，开发者更正了我们的模型信息：在原生支持的手机（如Pixel 10及之后机型）上，Gemini Nano v4不再是预览版。开发者还提到了带网页界面和局域网访问的1.9.1版本。我们核实了这两点并更新了本评测。',
           '在本评测发布后，PAIOS的开发者Puzzak阅读了评测，并回复了更正与背景说明。以下内容以开发者本人的话呈现，经过精简并为便于阅读重新整理为段落，并非PromptQuorum独立的编辑评估:',
           '"PAIOS是我的业余项目。它最初以“Gemini Nano”的名称在Play商店上架，存活了两天，获得了5,000多次原生安装，随后被Google以冒名为由下架，因此才更改了包名。',
           '只支持Gemini Nano，短期内也不会有其他模型。目前还没有多模态功能：模型可以接受图像，但我还没有实现。',
@@ -2184,8 +2259,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '优点': '更新频繁',
-            '实际使用中的意义': '2026 年 11 月有大量修复。',
+            '实际使用中的意义': '2026 年 12 月有大量修复。',
             '局限/注意事项': 'Play 简介仍称其为 Alpha，可能继续变化。',
+          },
+          {
+            '优点': '电脑也能用',
+            '实际使用中的意义': '同一网络中的桌面应用可以使用手机上的Gemini Nano。',
+            '局限/注意事项': '源代码中未发现密码校验；请仅在可信网络中使用。',
           },
         ],
       },
@@ -2206,7 +2286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '平台': 'Android',
             '价格与许可证': '免费, Unlicense',
             '模型灵活性': '经 AI Core 的 Gemini Nano',
-            '主要区别': '带助手模式的 Gemini Nano 客户端',
+            '主要区别': '带助手模式和本地服务器的Gemini Nano客户端',
           },
           {
             '应用': '[Google AI Edge Gallery](/zh/power-local-llm/google-ai-edge-gallery-review)',
@@ -2275,7 +2355,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'PAIOS 还在维护吗？',
-            a: '目前仍在维护：最新版本发布于 2026 年 11 月 20 日。',
+            a: '目前仍在维护：最新版本发布于 2026 年 12 月 18 日。',
+          },
+          {
+            q: '可以在电脑上使用PAIOS吗？',
+            a: '可以，从1.9.0版本起支持。开启本地服务器的网络访问，然后让兼容OpenAI的应用连接手机地址的11435端口，或在浏览器中打开网页界面。',
           },
         ],
       },
@@ -2283,7 +2367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content: [
-          'PAIOS 已成为使用 Gemini Nano 的开源方案中较有野心的一款：聊天、图片、助手面板和工具集于一个免费应用。',
+          'PAIOS如今是使用Gemini Nano的开源方案中较有雄心的一个：聊天、图片、助手浮窗、工具，以及供自家网络使用的服务器，全部集成在一款免费应用中。',
           '局限在于机型要求、模型较小以及代码尚新、变化快。设置时请检查分析开关。',
           '手机符合要求的话，用自己的问题试试；想自选模型，请换其他应用。',
         ],
@@ -2293,7 +2377,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '来源',
         items: [
           '[PAIOS (GitHub)](https://github.com/Puzzaks/PAIOS) — README、常见问题、路线图、源代码和许可证。',
-          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — 1.8.9 版本说明与 APK。',
+          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — 1.9.1 版本说明与 APK。',
+          '[PAIOS 1.9.1服务器源代码](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — 网络绑定与接口。',
           '[PAIOS (Google Play)](https://play.google.com/store/apps/details?id=page.puzzak.paios) — 页面、更新日期、评分和数据安全声明。',
           '[puzzak.page](https://puzzak.page) — 开发者网站。',
           '[Google ML Kit GenAI](https://developers.google.com/ml-kit/genai#prompt-device) — Prompt API 支持的设备。',
@@ -2317,16 +2402,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-02',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-14',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/paios-review-hero-es.webp',
     title: 'Reseña de PAIOS: chat offline con Gemini Nano para Android',
     seoTitle: 'PAIOS a examen: Gemini Nano sin conexión en Android',
-    intro: 'PAIOS (Personal AI Operating System) es una app Android gratuita y de código abierto para chatear con IA local mediante Gemini Nano de Google. Este análisis cubre la versión 1.8.9, los móviles necesarios, qué se queda en el dispositivo y sus límites. Se basa en fuentes públicas, no en pruebas propias con el aparato.',
-    metaDescription: 'Análisis de PAIOS (Personal AI Operating System): app Android gratuita de IA local con Gemini Nano. Versión 1.8.9, móviles, privacidad y límites.',
-    twitterDescription: 'PAIOS 1.8.9: Gemini Nano en Android con imágenes, modo asistente y herramientas web opcionales. Requisitos, privacidad y límites.',
+    intro: 'PAIOS (Personal AI Operating System) es una app Android gratuita y de código abierto para chatear con IA local mediante Gemini Nano de Google. Este análisis cubre la versión 1.9.1, los móviles necesarios, qué se queda en el dispositivo y sus límites. Se basa en fuentes públicas, no en pruebas propias con el aparato.',
+    metaDescription: 'Reseña de PAIOS: app Android gratuita de IA local con Gemini Nano, ahora con servidor en la red local e interfaz web. Versión 1.9.1 y límites.',
+    twitterDescription: 'PAIOS 1.9.1: Gemini Nano en Android con imágenes, modo asistente, interfaz web y API en la red local.',
     audience: 'Usuarios de Android con un móvil reciente compatible con Gemini Nano que buscan una app de chat de IA local gratuita y de código abierto.',
     readTime: '6 min de lectura',
     educationalLevel: 'Intermediate',
@@ -2355,12 +2440,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: '¿Merece la pena instalar PAIOS en un móvil Android?',
         answer: 'Vale la pena probarla si tu móvil cumple los requisitos y quieres ver qué hace el modelo integrado de Google sin un servicio de chat en la nube.',
         bullets: [
-          'Última versión: 1.8.9, publicada el 20 de noviembre de 2026.',
+          'Última versión: 1.9.1, publicada el 18 de diciembre de 2026.',
           'Ya admite imágenes: cámara y galería.',
           'El modo asistente puede usar lo que hay en pantalla.',
-          'Solo Gemini Nano: sin archivos de modelo propios.',
+          'Novedad: los programas de PC de tu red local pueden usar Gemini Nano del teléfono.',
         ],
-        updatedDate: '2026-12-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -2437,7 +2522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Desde la versión de la primavera de 2026, el chat de texto ha pasado a ser un asistente Android con imágenes y herramientas.',
+            text: 'Desde la versión de primavera de 2026, PAIOS ha pasado de ser un chat de texto a un asistente Android con imágenes, herramientas y servidor en la red local.',
           },
           {
             type: 'plain-terms',
@@ -2448,8 +2533,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Precio: gratis, con una licencia muy permisiva de tipo dominio público.',
           'Móvil: Android 14 o posterior, 8 GB de RAM o más y bootloader bloqueado, según el README.',
           'Privacidad: los chats se procesan en el móvil; la analítica se puede desactivar.',
-          'Modelos: un canal Stable y otro Preview de Gemini Nano.',
-          'Voz: todavía no; está en la hoja de ruta.',
+          'Modelos: Gemini Nano v4 es el modelo estable en los teléfonos que lo admiten de forma nativa, como Pixel 10 y 11.',
+          'Voz: mediante la app de voz complementaria del desarrollador, que va aparte.',
         ],
       },
       getItPAIOS: {
@@ -2470,7 +2555,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Canal: 'GitHub APK',
-            'Cómo conseguirla': '[PAIOS v1.8.9 APK](https://github.com/Puzzaks/PAIOS/releases)',
+            'Cómo conseguirla': '[PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)',
           },
           {
             Canal: 'Código fuente',
@@ -2497,7 +2582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: 'Versión actual',
-            PAIOS: '1.8.9 (20 de noviembre de 2026)',
+            PAIOS: '1.9.1 (18 de diciembre de 2026)',
           },
           {
             Atributo: 'Precio / licencia',
@@ -2505,7 +2590,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: 'Modelo',
-            PAIOS: 'Gemini Nano v3 (Stable), v4 (Preview)',
+            PAIOS: 'Estable: v4 en Pixel 10 y 11, v3 en Pixel 9; vista previa de v4 con la beta de AICore',
           },
           {
             Atributo: 'Entrada de imagen',
@@ -2513,7 +2598,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: 'Voz (entrada / salida)',
-            PAIOS: 'Todavía no',
+            PAIOS: 'Mediante una app de voz complementaria',
+          },
+          {
+            Atributo: 'Servidor en la red local',
+            PAIOS: 'Sí: API compatible con OpenAI e interfaz web (puerto 11435)',
           },
           {
             Atributo: 'Modelos propios',
@@ -2568,15 +2657,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Funciones y controles',
         content: [
-          '**Las versiones 1.8.x ofrecen mucho más que chat.** Todo lo siguiente sale del README y del registro de cambios.',
+          '**La app ya hace mucho más que chatear.** Todos los puntos siguientes proceden del README y del registro de cambios del proyecto.',
         ],
         items: [
           '**Chats y prompts.** Varios chats, archivo, instrucciones propias, temperatura y límite de tokens por chat, importación y exportación en Markdown.',
           '**Imágenes.** Adjunta una foto de la cámara o la galería y pregunta sobre ella.',
           '**Modo asistente.** Un panel flotante que lee la captura y el texto de pantalla cuando preguntas por ellos.',
-          '**Cambio de canal.** Stable (nano-v3) y Preview (nano-v4), con modo de razonamiento en v4.',
+          '**Cambio de modelo.** Canales Stable y Preview. La lista de dispositivos de Google sitúa Pixel 10 y 11 en Gemini Nano 4, así que allí v4 es el modelo estable; Pixel 9 figura con v3. Otros dispositivos compatibles inscritos en la beta de AICore pueden probar vistas previas de v4. El modo de razonamiento requiere v4.',
           '**Herramientas.** Herramientas integradas de dispositivo y documentación, más consultas opcionales a Wikipedia, DuckDuckGo y el tiempo, desactivadas por defecto.',
           '**Extensiones.** Las apps compatibles pueden ofrecer herramientas a PAIOS en el móvil.',
+          '**Servidor de IA local e interfaz web.** Desde la versión 1.9.0, el teléfono puede ofrecer una API compatible con OpenAI en el puerto 11435, de modo que los programas de un PC usan Gemini Nano como cualquier otro modelo. Una interfaz en el navegador, en http://<IP-del-teléfono>:11435/, refleja los chats. El acceso desde la red local hay que activarlo.',
+          '**Voz.** La entrada por voz y la lectura en alto funcionan si está instalada la app de voz complementaria del desarrollador.',
         ],
       },
       requirements: {
@@ -2593,16 +2684,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad y uso de red',
         content: [
           '**Según el proyecto, las consultas, chats y adjuntos se procesan en el móvil.** Sus preguntas frecuentes dicen que no se envían a servidores de IA en la nube.',
-          'Aun así la app usa la red para algunas cosas: actualizaciones de traducciones y documentación, las herramientas web si las activas, y analítica con informes de fallos. En el código fuente de la versión 1.8.9 que leímos, la analítica empieza activada. La pantalla de configuración tiene un interruptor para apagarla.',
+          'Aun así la app usa la red para algunas cosas: actualizaciones de traducciones y documentación, las herramientas web si las activas, y analítica con informes de fallos. En el código fuente de la versión 1.9.1 que leímos, la analítica empieza activada. La pantalla de configuración tiene un interruptor para apagarla.',
           'La declaración de Google Play dice que no se recogen ni comparten datos. No inspeccionamos el tráfico de red: revisa el interruptor y, si te importa, el tráfico.',
           'En modo asistente, Android puede pasar a PAIOS una captura y el texto de la pantalla. Ambos se desactivan en los ajustes del asistente digital de Android.',
+          '**De forma predeterminada, el servidor local no está expuesto a la red.** En el código fuente de la versión 1.9.1 que leímos, solo escucha en el teléfono hasta que se activa el acceso de red, y no encontramos ninguna comprobación de contraseña ni de clave API. Una vez activado, da por hecho que cualquiera en la misma red puede usarlo y leer los chats que muestra la interfaz web. Actívalo solo en una red de confianza.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'La voz del creador',
         content: [
-          '**Esta respuesta es del 5 de octubre de 2026 y se refiere a la versión 1.1.8.** Desde entonces volvieron las versiones nuevas y se añadió la entrada de imagen, así que parte está desactualizada. El desarrollador no ha revisado este texto actualizado.',
+          '**La respuesta siguiente es del 5 de octubre de 2026 y se refiere a la versión 1.1.8.** Después se reanudaron las publicaciones, así que parte está desactualizada. En una segunda ronda, en diciembre de 2026, el desarrollador corrigió nuestra información sobre los modelos: Gemini Nano v4 ya no es una vista previa en los teléfonos que lo admiten de forma nativa, como Pixel 10 y posteriores. También señaló la versión 1.9.1, con interfaz web y acceso desde la red local. Comprobamos ambos puntos y actualizamos esta reseña.',
           'Tras publicarse esta reseña, Puzzak, el desarrollador de PAIOS, la leyó y respondió con correcciones y contexto. Lo siguiente se presenta como las propias palabras del desarrollador, condensado y reorganizado ligeramente en párrafos para facilitar la lectura, no como una evaluación editorial independiente de PromptQuorum:',
           '"PAIOS es mi proyecto personal. Se lanzó primero en Play Store como \'Gemini Nano\', duró dos días, reunió más de 5.000 instalaciones nativas y Google lo retiró por suplantación, de ahí el cambio de nombre del paquete.',
           'Solo es compatible Gemini Nano, y no habrá otro modelo en un futuro próximo. Todavía no hay multimodalidad: el modelo puede aceptar imágenes, pero no lo he implementado.',
@@ -2645,8 +2737,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Ventaja: 'Ritmo rápido de versiones',
-            'Qué significa en el uso real': 'Muchas correcciones en noviembre de 2026.',
+            'Qué significa en el uso real': 'Muchas correcciones en diciembre de 2026.',
             'Limitación / advertencia': 'El texto de Play aún la llama alfa; espera cambios.',
+          },
+          {
+            Ventaja: 'También sirve a tu PC',
+            'Qué significa en el uso real': 'Los programas de escritorio de la misma red pueden usar Gemini Nano del teléfono.',
+            'Limitación / advertencia': 'No encontramos comprobación de contraseña en el código; úsalo solo en redes de confianza.',
           },
         ],
       },
@@ -2667,7 +2764,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Plataformas: 'Android',
             'Precio y licencia': 'Gratis, Unlicense',
             'Flexibilidad de modelos': 'Gemini Nano vía AI Core',
-            'Diferencia clave': 'Cliente de Gemini Nano con modo asistente',
+            'Diferencia clave': 'Cliente de Gemini Nano con modo asistente y servidor local',
           },
           {
             App: '[Google AI Edge Gallery](/es/power-local-llm/google-ai-edge-gallery-review)',
@@ -2736,7 +2833,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿PAIOS sigue en mantenimiento?',
-            a: 'Sí, a día de hoy: la última versión es del 20 de noviembre de 2026.',
+            a: 'Sí, a día de hoy: la última versión es del 18 de diciembre de 2026.',
+          },
+          {
+            q: '¿Puedo usar PAIOS desde el PC?',
+            a: 'Sí, desde la versión 1.9.0. Activa el acceso de red del servidor local y conecta una app compatible con OpenAI a la dirección del teléfono en el puerto 11435, o abre la interfaz web en un navegador.',
           },
         ],
       },
@@ -2744,7 +2845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content: [
-          'PAIOS es ya una de las formas de código abierto más ambiciosas de usar Gemini Nano: chat, imágenes, panel asistente y herramientas en una app gratuita.',
+          'PAIOS es ya una de las formas de código abierto más ambiciosas de usar Gemini Nano: chat, imágenes, panel de asistente, herramientas y un servidor para tu propia red en una sola app gratuita.',
           'Sus límites son los requisitos del móvil, el tamaño del modelo y un código joven que cambia deprisa. Revisa el interruptor de analítica al configurarla.',
           'Si tu móvil cumple, pruébala con tus preguntas. Si quieres elegir modelos, usa otra app.',
         ],
@@ -2754,7 +2855,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fuentes',
         items: [
           '[PAIOS (GitHub)](https://github.com/Puzzaks/PAIOS) — README, preguntas frecuentes, hoja de ruta, código y licencia.',
-          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Notas de la versión 1.8.9 y APK.',
+          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Notas de la versión 1.9.1 y APK.',
+          '[Código del servidor de PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Enlace de red y puntos de acceso.',
           '[PAIOS (Google Play)](https://play.google.com/store/apps/details?id=page.puzzak.paios) — Ficha, fecha de actualización, nota y seguridad de datos.',
           '[puzzak.page](https://puzzak.page) — Web del desarrollador.',
           '[Google ML Kit GenAI](https://developers.google.com/ml-kit/genai#prompt-device) — Dispositivos compatibles con la Prompt API.',
@@ -2778,16 +2880,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-02',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-14',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/paios-review-hero-pt.webp',
     title: 'Análise do PAIOS: chat offline com Gemini Nano no Android',
     seoTitle: 'PAIOS em análise: Gemini Nano offline no Android',
-    intro: 'O PAIOS (Personal AI Operating System) é um app Android gratuito e de código aberto para conversar com IA local usando o Gemini Nano do Google. Esta análise cobre a versão 1.8.9, os celulares necessários, o que fica no aparelho e os limites. Ela se baseia em fontes públicas, não em testes próprios no aparelho.',
-    metaDescription: 'Análise do PAIOS (Personal AI Operating System): app Android grátis de IA local com Gemini Nano. Versão 1.8.9, aparelhos, privacidade e limites.',
-    twitterDescription: 'PAIOS 1.8.9: Gemini Nano no Android com imagens, modo assistente e ferramentas web opcionais. Requisitos, privacidade e limites.',
+    intro: 'O PAIOS (Personal AI Operating System) é um app Android gratuito e de código aberto para conversar com IA local usando o Gemini Nano do Google. Esta análise cobre a versão 1.9.1, os celulares necessários, o que fica no aparelho e os limites. Ela se baseia em fontes públicas, não em testes próprios no aparelho.',
+    metaDescription: 'Análise do PAIOS: app Android gratuito de IA local com Gemini Nano, agora com servidor na rede local e interface web. Versão 1.9.1 e limites.',
+    twitterDescription: 'PAIOS 1.9.1: Gemini Nano no Android com imagens, modo assistente, interface web e API na rede local.',
     audience: 'Usuários de Android com um celular recente compatível com o Gemini Nano que querem um app de chat de IA local gratuito e de código aberto.',
     readTime: '6 min de leitura',
     educationalLevel: 'Intermediate',
@@ -2816,12 +2918,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: 'Vale a pena instalar o PAIOS em um celular Android?',
         answer: 'Vale testar se o seu celular atende aos requisitos e você quer ver o que o modelo embutido do Google faz sem um serviço de chat na nuvem.',
         bullets: [
-          'Última versão: 1.8.9, publicada em 20 de novembro de 2026.',
+          'Versão mais recente: 1.9.1, publicada em 18 de dezembro de 2026.',
           'Imagens já funcionam: câmera e galeria.',
           'O modo assistente pode usar o que está na tela.',
-          'Apenas Gemini Nano: sem arquivos de modelo próprios.',
+          'Novidade: programas de PC da sua rede local podem usar o Gemini Nano do celular.',
         ],
-        updatedDate: '2026-12-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -2898,7 +3000,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'Desde a versão da primavera de 2026 no hemisfério norte, o chat de texto virou um assistente Android com imagens e ferramentas.',
+            text: 'Desde a versão do primeiro semestre de 2026, o PAIOS passou de um chat de texto a um assistente Android com imagens, ferramentas e servidor na rede local.',
           },
           {
             type: 'plain-terms',
@@ -2909,8 +3011,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Preço: grátis, com licença muito permissiva no estilo domínio público.',
           'Celular: Android 14 ou superior, 8 GB de RAM ou mais e bootloader bloqueado, segundo o README.',
           'Privacidade: as conversas são processadas no celular; a análise de uso pode ser desligada.',
-          'Modelos: um canal Stable e um Preview do Gemini Nano.',
-          'Voz: ainda não há; está no roadmap.',
+          'Modelos: o Gemini Nano v4 é o modelo estável nos celulares com suporte nativo, como Pixel 10 e 11.',
+          'Voz: pelo app de voz complementar do desenvolvedor, instalado à parte.',
         ],
       },
       getItPAIOS: {
@@ -2931,7 +3033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Canal: 'GitHub APK',
-            'Como obter': '[PAIOS v1.8.9 APK](https://github.com/Puzzaks/PAIOS/releases)',
+            'Como obter': '[PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)',
           },
           {
             Canal: 'Código-fonte',
@@ -2958,7 +3060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: 'Versão atual',
-            PAIOS: '1.8.9 (20 de novembro de 2026)',
+            PAIOS: '1.9.1 (18 de dezembro de 2026)',
           },
           {
             Atributo: 'Preço / licença',
@@ -2966,7 +3068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: 'Modelo',
-            PAIOS: 'Gemini Nano v3 (Stable), v4 (Preview)',
+            PAIOS: 'Estável: v4 no Pixel 10 e 11, v3 no Pixel 9; prévia do v4 pelo beta do AICore',
           },
           {
             Atributo: 'Entrada de imagem',
@@ -2974,7 +3076,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             Atributo: 'Voz (entrada / saída)',
-            PAIOS: 'Ainda não',
+            PAIOS: 'Por um app de voz complementar',
+          },
+          {
+            Atributo: 'Servidor na rede local',
+            PAIOS: 'Sim: API compatível com OpenAI e interface web (porta 11435)',
           },
           {
             Atributo: 'Modelos próprios',
@@ -3029,15 +3135,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'Recursos e controles',
         content: [
-          '**As versões 1.8.x vão muito além do chat.** Tudo abaixo vem do README e do registro de mudanças.',
+          '**O app já faz muito mais do que conversar.** Todos os pontos abaixo vêm do README e do changelog do projeto.',
         ],
         items: [
           '**Conversas e prompts.** Várias conversas, arquivo, instruções próprias, temperatura e limite de tokens por conversa, importação e exportação em Markdown.',
           '**Imagens.** Anexe uma foto da câmera ou galeria e pergunte sobre ela.',
           '**Modo assistente.** Um painel flutuante que lê a captura e o texto da tela quando você pergunta sobre eles.',
-          '**Troca de canal.** Stable (nano-v3) e Preview (nano-v4), com modo de raciocínio no v4.',
+          '**Troca de modelo.** Canais Stable e Preview. A lista de aparelhos do Google coloca o Pixel 10 e o 11 no Gemini Nano 4, então neles o v4 é o modelo estável; o Pixel 9 aparece com o v3. Outros aparelhos compatíveis inscritos no beta do AICore podem testar prévias do v4. O modo de raciocínio exige o v4.',
           '**Ferramentas.** Ferramentas internas de aparelho e documentação, além de consultas opcionais à Wikipedia, ao DuckDuckGo e ao clima, desligadas por padrão.',
           '**Extensões.** Apps compatíveis podem oferecer ferramentas ao PAIOS no aparelho.',
+          '**Servidor de IA local e interface web.** Desde a versão 1.9.0, o celular pode oferecer uma API compatível com OpenAI na porta 11435, para que programas de um PC usem o Gemini Nano como qualquer outro modelo. Uma interface no navegador, em http://<IP-do-celular>:11435/, espelha as conversas. O acesso pela rede local precisa ser ativado.',
+          '**Voz.** A entrada por voz e a leitura em voz alta funcionam com o app de voz complementar do desenvolvedor instalado.',
         ],
       },
       requirements: {
@@ -3054,16 +3162,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade e uso de rede',
         content: [
           '**Segundo o projeto, os prompts, as conversas e os anexos são processados no celular.** O FAQ diz que nada disso é enviado a servidores de IA na nuvem.',
-          'Ainda assim o app usa a rede em alguns casos: atualização de traduções e documentação, as ferramentas web se você ativar, e análise de uso com relatórios de falha. No código-fonte da versão 1.8.9 que lemos, a análise começa ligada. A tela de configuração tem uma chave para desligá-la.',
+          'Ainda assim o app usa a rede em alguns casos: atualização de traduções e documentação, as ferramentas web se você ativar, e análise de uso com relatórios de falha. No código-fonte da versão 1.9.1 que lemos, a análise começa ligada. A tela de configuração tem uma chave para desligá-la.',
           'A declaração no Google Play diz que nenhum dado é coletado ou compartilhado. Não inspecionamos o tráfego de rede: confira a chave e, se for importante, o tráfego.',
           'No modo assistente, o Android pode passar ao PAIOS uma captura e o texto da tela. Os dois podem ser desativados nas configurações de assistente digital do Android.',
+          '**Por padrão, o servidor local não fica exposto à rede.** No código-fonte da versão 1.9.1 que lemos, ele só escuta no celular até o acesso de rede ser ativado, e não encontramos verificação de senha nem de chave de API. Depois de ativado, considere que qualquer pessoa na mesma rede pode usá-lo e ler as conversas exibidas na interface web. Ative-o somente em uma rede confiável.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'A palavra do criador',
         content: [
-          '**Esta resposta é de 5 de outubro de 2026 e se refere à versão 1.1.8.** Depois disso os lançamentos voltaram e a entrada de imagem foi adicionada, então parte está desatualizada. O desenvolvedor não revisou este texto atualizado.',
+          '**A resposta abaixo é de 5 de outubro de 2026 e se refere à versão 1.1.8.** Depois disso os lançamentos voltaram, então parte dela está desatualizada. Em uma segunda rodada, em dezembro de 2026, o desenvolvedor corrigiu nossas informações sobre os modelos: o Gemini Nano v4 não é mais uma prévia nos celulares com suporte nativo, como o Pixel 10 e posteriores. Também indicou a versão 1.9.1, com interface web e acesso pela rede local. Verificamos os dois pontos e atualizamos esta análise.',
           'Depois que esta análise foi publicada, Puzzak, o desenvolvedor por trás do PAIOS, a leu e respondeu com correções e contexto. O que se segue é apresentado como as próprias palavras do desenvolvedor, condensadas e levemente reorganizadas em parágrafos para facilitar a leitura, e não como uma avaliação editorial independente da PromptQuorum:',
           '"PAIOS é meu projeto pessoal. Ele foi lançado primeiro na Play Store como \'Gemini Nano\', durou dois dias, reuniu mais de 5.000 instalações nativas e foi removido pelo Google por falsidade de identidade, daí a mudança do nome do pacote.',
           'Só o Gemini Nano é suportado, e não haverá outro modelo tão cedo. Ainda não há multimodalidade: o modelo pode aceitar imagens, mas eu não implementei isso.',
@@ -3106,8 +3215,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'Benefício': 'Lançamentos frequentes',
-            'O que significa no uso real': 'Muitas correções em novembro de 2026.',
+            'O que significa no uso real': 'Muitas correções em dezembro de 2026.',
             'Limitação / ressalva': 'O texto do Play ainda chama de alfa; espere mudanças.',
+          },
+          {
+            'Benefício': 'Atende também o PC',
+            'O que significa no uso real': 'Programas de desktop na mesma rede podem usar o Gemini Nano do celular.',
+            'Limitação / ressalva': 'Não encontramos verificação de senha no código; use somente em redes confiáveis.',
           },
         ],
       },
@@ -3128,7 +3242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             Plataformas: 'Android',
             'Preço e licença': 'Grátis, Unlicense',
             'Flexibilidade de modelos': 'Gemini Nano via AI Core',
-            'Diferença-chave': 'Cliente Gemini Nano com modo assistente',
+            'Diferença-chave': 'Cliente Gemini Nano com modo assistente e servidor local',
           },
           {
             Aplicativo: '[Google AI Edge Gallery](/pt/power-local-llm/google-ai-edge-gallery-review)',
@@ -3197,7 +3311,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O PAIOS ainda é mantido?',
-            a: 'Sim, até agora: a versão mais recente é de 20 de novembro de 2026.',
+            a: 'Sim, até agora: a versão mais recente é de 18 de dezembro de 2026.',
+          },
+          {
+            q: 'Posso usar o PAIOS pelo PC?',
+            a: 'Sim, desde a versão 1.9.0. Ative o acesso de rede do servidor local e conecte um app compatível com OpenAI ao endereço do celular na porta 11435, ou abra a interface web no navegador.',
           },
         ],
       },
@@ -3205,7 +3323,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content: [
-          'O PAIOS já é uma das formas de código aberto mais ambiciosas de usar o Gemini Nano: chat, imagens, painel assistente e ferramentas em um app gratuito.',
+          'O PAIOS agora é uma das formas de código aberto mais ambiciosas de usar o Gemini Nano: chat, imagens, painel de assistente, ferramentas e um servidor para a sua própria rede em um único app gratuito.',
           'Os limites são os requisitos do aparelho, o modelo pequeno e um código novo que muda depressa. Confira a chave de análise na configuração.',
           'Se o seu celular atende, teste com suas perguntas. Se quer escolher modelos, use outro app.',
         ],
@@ -3215,7 +3333,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fontes',
         items: [
           '[PAIOS (GitHub)](https://github.com/Puzzaks/PAIOS) — README, FAQ, roadmap, código-fonte e licença.',
-          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Notas da versão 1.8.9 e APK.',
+          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Notas da versão 1.9.1 e APK.',
+          '[Código do servidor do PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Vinculação de rede e endpoints.',
           '[PAIOS (Google Play)](https://play.google.com/store/apps/details?id=page.puzzak.paios) — Página, data de atualização, nota e segurança dos dados.',
           '[puzzak.page](https://puzzak.page) — Site do desenvolvedor.',
           '[Google ML Kit GenAI](https://developers.google.com/ml-kit/genai#prompt-device) — Aparelhos compatíveis com a Prompt API.',
@@ -3239,16 +3358,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-02',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-14',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/paios-review-hero-ar.webp',
     title: 'مراجعة PAIOS: دردشة Gemini Nano دون إنترنت على أندرويد',
     seoTitle: 'مراجعة PAIOS: استخدام Gemini Nano دون إنترنت على Android',
-    intro: 'PAIOS (Personal AI Operating System) تطبيق Android مجاني ومفتوح المصدر للمحادثة مع ذكاء اصطناعي محلي عبر نموذج Gemini Nano من Google. تغطي هذه المراجعة الإصدار 1.8.9 والهواتف المطلوبة وما يبقى على الجهاز والقيود. وهي تستند إلى مصادر علنية لا إلى اختبار مباشر على الجهاز.',
-    metaDescription: 'مراجعة PAIOS (Personal AI Operating System): تطبيق Android مجاني للذكاء الاصطناعي المحلي مع Gemini Nano. الإصدار 1.8.9 والأجهزة والخصوصية والقيود.',
-    twitterDescription: 'PAIOS 1.8.9: نموذج Gemini Nano على Android مع إدخال الصور ووضع المساعد وأدوات ويب اختيارية. المتطلبات والخصوصية.',
+    intro: 'PAIOS (Personal AI Operating System) تطبيق Android مجاني ومفتوح المصدر للمحادثة مع ذكاء اصطناعي محلي عبر نموذج Gemini Nano من Google. تغطي هذه المراجعة الإصدار 1.9.1 والهواتف المطلوبة وما يبقى على الجهاز والقيود. وهي تستند إلى مصادر علنية لا إلى اختبار مباشر على الجهاز.',
+    metaDescription: 'مراجعة PAIOS: تطبيق أندرويد مجاني للذكاء الاصطناعي المحلي مع Gemini Nano، مع خادم على الشبكة المحلية وواجهة ويب. الإصدار 1.9.1 وحدوده.',
+    twitterDescription: 'PAIOS 1.9.1: ‏Gemini Nano على أندرويد مع إدخال الصور ووضع المساعد وواجهة ويب وواجهة API على الشبكة المحلية.',
     audience: 'مستخدمو Android الذين يملكون هاتفاً حديثاً يدعم Gemini Nano ويريدون تطبيق محادثة مجانياً ومفتوح المصدر للذكاء الاصطناعي المحلي.',
     readTime: '6 دقائق للقراءة',
     educationalLevel: 'Intermediate',
@@ -3277,12 +3396,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: 'هل يستحق PAIOS التثبيت على هاتف Android؟',
         answer: 'يستحق التجربة إذا استوفى هاتفك المتطلبات وأردت رؤية قدرات النموذج المدمج من Google دون خدمة محادثة سحابية.',
         bullets: [
-          'أحدث إصدار: 1.8.9 الصادر في 20 نوفمبر 2026.',
+          'أحدث إصدار: 1.9.1، نُشر في 18 ديسمبر 2026.',
           'صار يدعم الصور من الكاميرا والمعرض.',
           'يمكن لوضع المساعد الاستفادة مما يظهر على الشاشة.',
-          'يعمل مع Gemini Nano فقط دون ملفات نماذج خاصة.',
+          'جديد: يمكن لبرامج الحاسوب على شبكتك المحلية استخدام Gemini Nano الموجود على الهاتف.',
         ],
-        updatedDate: '2026-12-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -3359,7 +3478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'منذ إصدار ربيع 2026 تحولت المحادثة النصية إلى مساعد على Android مع إدخال الصور والأدوات.',
+            text: 'منذ إصدار ربيع 2026، تحوّل PAIOS من دردشة نصية إلى مساعد أندرويد يدعم الصور والأدوات وخادماً على الشبكة المحلية.',
           },
           {
             type: 'plain-terms',
@@ -3370,8 +3489,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'السعر: مجاني برخصة متساهلة جداً على نمط الملكية العامة.',
           'الهاتف: وفق README يلزم Android 14 أو أحدث و8 GB RAM على الأقل ومحمّل إقلاع مقفل.',
           'الخصوصية: تُعالج المحادثات على الهاتف ويمكن إيقاف التحليلات.',
-          'النماذج: قناتا Stable وPreview من Gemini Nano.',
-          'الصوت: غير متاح بعد وهو ضمن خارطة الطريق.',
+          'النماذج: Gemini Nano v4 هو النموذج المستقر على الهواتف التي تدعمه أصلاً، مثل Pixel 10 و11.',
+          'الصوت: عبر تطبيق الصوت المرافق المنفصل من المطوّر.',
         ],
       },
       getItPAIOS: {
@@ -3392,7 +3511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'القناة': 'GitHub APK',
-            'كيفية الحصول عليه': '[PAIOS v1.8.9 APK](https://github.com/Puzzaks/PAIOS/releases)',
+            'كيفية الحصول عليه': '[PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)',
           },
           {
             'القناة': 'الشيفرة المصدرية',
@@ -3419,7 +3538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخاصية': 'الإصدار الحالي',
-            PAIOS: '1.8.9 (20 نوفمبر 2026)',
+            PAIOS: '1.9.1 (18 ديسمبر 2026)',
           },
           {
             'الخاصية': 'السعر / الرخصة',
@@ -3427,7 +3546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخاصية': 'النموذج',
-            PAIOS: 'Gemini Nano v3 (Stable) وv4 (Preview)',
+            PAIOS: 'المستقر: v4 على Pixel 10 و11، وv3 على Pixel 9؛ ومعاينة v4 عبر النسخة التجريبية من AICore',
           },
           {
             'الخاصية': 'إدخال الصور',
@@ -3435,7 +3554,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الخاصية': 'الصوت (إدخال / إخراج)',
-            PAIOS: 'ليس بعد',
+            PAIOS: 'عبر تطبيق صوت مرافق منفصل',
+          },
+          {
+            'الخاصية': 'خادم على الشبكة المحلية',
+            PAIOS: 'نعم: واجهة API متوافقة مع OpenAI وواجهة ويب (المنفذ 11435)',
           },
           {
             'الخاصية': 'ملفات نماذج خاصة',
@@ -3490,15 +3613,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: 'الميزات وعناصر التحكم',
         content: [
-          '**إصدارات 1.8.x تتجاوز المحادثة كثيراً.** كل النقاط التالية من README وسجل التغييرات.',
+          '**أصبح التطبيق يقدّم أكثر بكثير من الدردشة.** جميع النقاط أدناه مأخوذة من ملف README وسجل التغييرات للمشروع.',
         ],
         items: [
           '**المحادثات والمطالبات.** محادثات متعددة وأرشيف وتعليمات مخصصة ودرجة حرارة وحد tokens لكل محادثة واستيراد وتصدير Markdown.',
           '**الصور.** أرفق صورة واسأل عنها.',
           '**وضع المساعد.** لوحة عائمة تقرأ لقطة الشاشة ونصها حين تسأل عنهما.',
-          '**تبديل القناة.** Stable (nano-v3) وPreview (nano-v4) مع وضع تفكير في v4.',
+          '**تبديل النموذج.** قناتا Stable وPreview. تصنّف قائمة أجهزة جوجل هاتفي Pixel 10 و11 ضمن Gemini Nano 4، لذا فإن v4 هو النموذج المستقر عليهما، بينما يظهر Pixel 9 مع v3. ويمكن للأجهزة المدعومة الأخرى المسجلة في النسخة التجريبية من AICore تجربة إصدارات معاينة من v4. ويتطلب وضع التفكير v4.',
           '**الأدوات.** أدوات مدمجة للجهاز والتوثيق وعمليات بحث اختيارية في Wikipedia وDuckDuckGo والطقس، وهي متوقفة افتراضياً.',
           '**الإضافات.** يمكن للتطبيقات المتوافقة أن توفر أدوات لـPAIOS على الجهاز.',
+          '**خادم ذكاء اصطناعي محلي وواجهة ويب.** منذ الإصدار 1.9.0 يستطيع الهاتف تقديم واجهة API متوافقة مع OpenAI على المنفذ 11435، فتستخدم برامج الحاسوب Gemini Nano مثل أي نموذج آخر. وتعرض واجهة في المتصفح على العنوان http://<IP الهاتف>:11435/ المحادثات نفسها. ويجب تفعيل الوصول من الشبكة المحلية.',
+          '**الصوت.** يعمل الإدخال الصوتي والقراءة بصوت عالٍ عند تثبيت تطبيق الصوت المرافق من المطوّر.',
         ],
       },
       requirements: {
@@ -3515,16 +3640,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية واستخدام الشبكة',
         content: [
           '**وفق المشروع تُعالج المطالبات والمحادثات والمرفقات على الهاتف.** وتقول الأسئلة الشائعة إنها لا تُرسل إلى خوادم ذكاء اصطناعي سحابية.',
-          'ومع ذلك يستخدم التطبيق الشبكة لأمور منها تحديث الترجمات والتوثيق وأدوات الويب عند تفعيلها والتحليلات مع تقارير الأعطال. وفي شيفرة الإصدار 1.8.9 التي قرأناها تكون التحليلات مفعّلة من البداية. وتوفر شاشة الإعداد مفتاحاً لإيقافها.',
+          'ومع ذلك يستخدم التطبيق الشبكة لأمور منها تحديث الترجمات والتوثيق وأدوات الويب عند تفعيلها والتحليلات مع تقارير الأعطال. وفي شيفرة الإصدار 1.9.1 التي قرأناها تكون التحليلات مفعّلة من البداية. وتوفر شاشة الإعداد مفتاحاً لإيقافها.',
           'يذكر تصريح Google Play أنه لا تُجمع بيانات ولا تُشارك. لم نفحص حركة الشبكة، فتحقق من المفتاح ومن الحركة بنفسك إن كان ذلك يهمك.',
           'في وضع المساعد يمكن لنظام Android تمرير لقطة الشاشة ونصها إلى PAIOS. ويمكن تعطيلهما من إعدادات المساعد الرقمي في Android.',
+          '**الخادم المحلي غير متاح على الشبكة افتراضياً.** في الشيفرة المصدرية للإصدار 1.9.1 التي قرأناها، يستمع على الهاتف فقط إلى أن يُفعَّل الوصول عبر الشبكة، ولم نجد أي تحقق من كلمة مرور أو مفتاح API. وبعد تفعيله، افترض أن أي شخص على الشبكة نفسها يستطيع استخدامه وقراءة المحادثات المعروضة في واجهة الويب. لا تفعّله إلا على شبكة موثوقة.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: 'من صانع التطبيق',
         content: [
-          '**يعود هذا الرد إلى 5 أكتوبر 2026 ويخص الإصدار 1.1.8.** استؤنفت الإصدارات بعده وأضيف إدخال الصور، فأصبح جزء منه قديماً. ولم يراجع المطوّر هذا النص المحدّث.',
+          '**الرد أدناه يعود إلى 5 أكتوبر 2026 ويخص الإصدار 1.1.8.** استؤنفت الإصدارات بعد ذلك، لذا فإن أجزاء منه لم تعد محدّثة. في جولة ثانية في ديسمبر 2026، صحّح المطوّر معلوماتنا عن النماذج: لم يعد Gemini Nano v4 نسخة معاينة على الهواتف التي تدعمه أصلاً، مثل Pixel 10 وما بعده. وأشار المطوّر أيضاً إلى الإصدار 1.9.1 بواجهة الويب والوصول عبر الشبكة المحلية. تحققنا من النقطتين وحدّثنا هذه المراجعة.',
           'بعد نشر هذه المراجعة، قرأها Puzzak، مطوّر PAIOS، وردّ بتصحيحات وسياق إضافي. ما يلي مقدَّم بصفته كلمات المطوّر نفسه، مكثّفة وأُعيد تنسيقها قليلًا في فقرات لتسهيل القراءة، وليس بوصفه تقييمًا تحريريًا مستقلًا من PromptQuorum:',
           '«PAIOS مشروع هواية خاص بي. صدر أول مرة على متجر Play باسم “Gemini Nano”، وبقي يومين، وجمع أكثر من 5000 تثبيت أصلي، ثم أزالته جوجل بسبب انتحال الهوية، ومن هنا تغيير اسم الحزمة.',
           'يُدعم Gemini Nano فقط، ولن يكون هناك نموذج آخر في وقت قريب. لا يوجد دعم للوسائط المتعددة بعد: يستطيع النموذج قبول الصور، لكنني لم أنفّذ ذلك.',
@@ -3567,8 +3693,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             'الميزة': 'إصدارات متلاحقة',
-            'ما تعنيه في الاستخدام الفعلي': 'إصلاحات كثيرة في نوفمبر 2026.',
+            'ما تعنيه في الاستخدام الفعلي': 'إصلاحات كثيرة في ديسمبر 2026.',
             'القيد / الملاحظة': 'نص Play ما زال يصفه بأنه ألفا فتوقع تغييرات.',
+          },
+          {
+            'الميزة': 'يخدم حاسوبك أيضاً',
+            'ما تعنيه في الاستخدام الفعلي': 'يمكن لبرامج سطح المكتب على الشبكة نفسها استخدام Gemini Nano من الهاتف.',
+            'القيد / الملاحظة': 'لم نجد تحققاً من كلمة مرور في الشيفرة؛ استخدمه على الشبكات الموثوقة فقط.',
           },
         ],
       },
@@ -3589,7 +3720,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'المنصات': 'Android',
             'السعر والترخيص': 'مجاني, Unlicense',
             'مرونة النماذج': 'Gemini Nano عبر AI Core',
-            'الفرق الرئيسي': 'عميل Gemini Nano مع وضع مساعد',
+            'الفرق الرئيسي': 'عميل Gemini Nano مع وضع المساعد وخادم محلي',
           },
           {
             'التطبيق': '[Google AI Edge Gallery](/ar/power-local-llm/google-ai-edge-gallery-review)',
@@ -3658,7 +3789,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل ما زال PAIOS مُصاناً؟',
-            a: 'نعم حتى الآن: أحدث إصدار بتاريخ 20 نوفمبر 2026.',
+            a: 'نعم حتى الآن: أحدث إصدار بتاريخ 18 ديسمبر 2026.',
+          },
+          {
+            q: 'هل يمكنني استخدام PAIOS من الحاسوب؟',
+            a: 'نعم، منذ الإصدار 1.9.0. فعّل الوصول عبر الشبكة للخادم المحلي، ثم صِل تطبيقاً متوافقاً مع OpenAI بعنوان الهاتف على المنفذ 11435، أو افتح واجهة الويب في المتصفح.',
           },
         ],
       },
@@ -3666,7 +3801,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم النهائي',
         content: [
-          'أصبح PAIOS من أكثر الطرق المفتوحة المصدر طموحاً لاستخدام Gemini Nano: محادثة وصور ولوحة مساعد وأدوات في تطبيق مجاني.',
+          'أصبح PAIOS من أكثر الطرق مفتوحة المصدر طموحاً لاستخدام Gemini Nano: دردشة وصور ولوحة مساعد وأدوات وخادم لشبكتك الخاصة في تطبيق مجاني واحد.',
           'قيوده متطلبات الجهاز وصغر النموذج وحداثة الشيفرة وسرعة تغيرها. تحقق من مفتاح التحليلات عند الإعداد.',
           'إذا كان هاتفك مؤهلاً فجرّبه بأسئلتك، وإن أردت اختيار النماذج فاختر تطبيقاً آخر.',
         ],
@@ -3676,7 +3811,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المصادر',
         items: [
           '[PAIOS (GitHub)](https://github.com/Puzzaks/PAIOS) — README والأسئلة الشائعة وخارطة الطريق والشيفرة والرخصة.',
-          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — ملاحظات الإصدار 1.8.9 وملف APK.',
+          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — ملاحظات الإصدار 1.9.1 وملف APK.',
+          '[شيفرة خادم PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — الربط بالشبكة ونقاط الوصول.',
           '[PAIOS (Google Play)](https://play.google.com/store/apps/details?id=page.puzzak.paios) — الصفحة وتاريخ التحديث والتقييم وأمان البيانات.',
           '[puzzak.page](https://puzzak.page) — موقع المطوّر.',
           '[Google ML Kit GenAI](https://developers.google.com/ml-kit/genai#prompt-device) — الأجهزة المدعومة لواجهة Prompt API.',
@@ -3700,16 +3836,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-02',
-    dateModified: '2026-12-14',
+    dateModified: '2026-12-19',
     next_refresh_due: '2027-06-14',
     designSkin: 'hub',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/paios-review-hero-ko.webp',
     title: 'PAIOS 리뷰: 안드로이드용 오프라인 Gemini Nano 채팅',
     seoTitle: 'PAIOS 리뷰: 안드로이드에서 Gemini Nano 오프라인 사용',
-    intro: 'PAIOS(Personal AI Operating System)는 구글의 Gemini Nano로 로컬 AI와 대화하는 무료 오픈소스 안드로이드 앱입니다. 이 글은 1.8.9 버전에 필요한 휴대전화, 기기에 남는 데이터, 한계를 다룹니다. 공개 자료를 바탕으로 하며 실제 기기 시험은 하지 않았습니다.',
-    metaDescription: 'PAIOS(Personal AI Operating System) 리뷰. Gemini Nano를 쓰는 무료 안드로이드 로컬 AI 앱. 1.8.9 버전의 지원 기기, 개인정보, 한계를 정리합니다.',
-    twitterDescription: 'PAIOS 1.8.9: 이미지 입력, 어시스턴트 모드, 선택형 웹 도구를 지원합니다. 요구 사양과 개인정보를 정리합니다.',
+    intro: 'PAIOS(Personal AI Operating System)는 구글의 Gemini Nano로 로컬 AI와 대화하는 무료 오픈소스 안드로이드 앱입니다. 이 글은 1.9.1 버전에 필요한 휴대전화, 기기에 남는 데이터, 한계를 다룹니다. 공개 자료를 바탕으로 하며 실제 기기 시험은 하지 않았습니다.',
+    metaDescription: 'PAIOS 리뷰: Gemini Nano를 쓰는 무료 안드로이드 로컬 AI 앱. 로컬 네트워크 서버와 웹 UI를 지원합니다. 버전 1.9.1의 기기, 개인정보, 한계.',
+    twitterDescription: 'PAIOS 1.9.1: 이미지 입력, 어시스턴트 모드, 웹 UI, 로컬 네트워크 API를 지원하는 안드로이드 Gemini Nano 앱.',
     audience: 'Gemini Nano를 지원하는 최신 휴대전화를 가지고 있고 무료 오픈소스 로컬 AI 채팅 앱을 찾는 안드로이드 사용자를 위한 글입니다.',
     readTime: '6분 읽기',
     educationalLevel: 'Intermediate',
@@ -3738,12 +3874,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         question: '안드로이드 휴대전화에 PAIOS를 설치할 만합니까?',
         answer: '기기가 요건을 충족하고 클라우드 채팅 서비스 없이 구글 내장 모델을 써 보고 싶다면 시도할 만합니다.',
         bullets: [
-          '최신 버전은 2026년 11월 20일에 나온 1.8.9입니다.',
+          '최신 버전: 1.9.1, 2026년 12월 18일 공개.',
           '카메라와 갤러리 이미지를 지원합니다.',
           '어시스턴트 모드는 화면 내용을 활용할 수 있습니다.',
-          'Gemini Nano만 지원하며 자체 모델 파일은 쓸 수 없습니다.',
+          '새 기능: 로컬 네트워크의 PC 앱이 휴대전화의 Gemini Nano를 사용할 수 있습니다.',
         ],
-        updatedDate: '2026-12-14',
+        updatedDate: '2026-12-19',
       },
     },
     toc: [
@@ -3820,7 +3956,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: '2026년 봄 버전 이후 텍스트 채팅이 이미지 입력과 도구를 갖춘 안드로이드 어시스턴트로 바뀌었습니다.',
+            text: '2026년 봄 버전 이후 PAIOS는 텍스트 채팅에서 이미지 입력, 도구, 로컬 네트워크 서버를 갖춘 안드로이드 어시스턴트로 발전했습니다.',
           },
           {
             type: 'plain-terms',
@@ -3831,8 +3967,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '가격: 무료이며 퍼블릭 도메인에 가까운 매우 관대한 라이선스입니다.',
           '휴대전화: README에 따르면 Android 14 이상, RAM 8GB 이상, 잠긴 부트로더가 필요합니다.',
           '개인정보: 대화는 휴대전화에서 처리되며 분석 기능은 끌 수 있습니다.',
-          '모델: Gemini Nano의 Stable과 Preview 채널입니다.',
-          '음성: 아직 없으며 로드맵에 있습니다.',
+          '모델: 픽셀 10과 11처럼 기본 지원하는 휴대전화에서는 Gemini Nano v4가 안정 버전 모델입니다.',
+          '음성: 개발자가 따로 제공하는 음성 보조 앱으로 사용합니다.',
         ],
       },
       getItPAIOS: {
@@ -3853,7 +3989,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '경로': 'GitHub APK',
-            '받는 방법': '[PAIOS v1.8.9 APK](https://github.com/Puzzaks/PAIOS/releases)',
+            '받는 방법': '[PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)',
           },
           {
             '경로': '소스 코드',
@@ -3880,7 +4016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '항목': '현재 버전',
-            PAIOS: '1.8.9 (2026년 11월 20일)',
+            PAIOS: '1.9.1 (2026년 12월 18일)',
           },
           {
             '항목': '가격 / 라이선스',
@@ -3888,7 +4024,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '항목': '모델',
-            PAIOS: 'Gemini Nano v3(Stable), v4(Preview)',
+            PAIOS: '안정 버전: 픽셀 10·11은 v4, 픽셀 9는 v3. v4 미리보기는 AICore 베타로 이용',
           },
           {
             '항목': '이미지 입력',
@@ -3896,7 +4032,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '항목': '음성 입출력',
-            PAIOS: '아직 없음',
+            PAIOS: '별도의 음성 보조 앱으로 지원',
+          },
+          {
+            '항목': '로컬 네트워크 서버',
+            PAIOS: '지원: OpenAI 호환 API와 웹 UI (포트 11435)',
           },
           {
             '항목': '자체 모델 파일',
@@ -3951,15 +4091,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'features',
         title: '기능과 설정',
         content: [
-          '**1.8.x 버전은 채팅 이상의 기능을 제공합니다.** 아래 항목은 모두 README와 변경 기록에서 가져왔습니다.',
+          '**이제 앱은 채팅 이상의 일을 합니다.** 아래 내용은 모두 프로젝트의 README와 변경 기록에 근거합니다.',
         ],
         items: [
           '**대화와 프롬프트.** 여러 대화, 보관함, 사용자 지시, 대화별 온도와 토큰 한도, Markdown 가져오기와 내보내기.',
           '**이미지.** 사진을 첨부해 질문합니다.',
           '**어시스턴트 모드.** 질문할 때 화면 캡처와 텍스트를 읽는 떠 있는 창입니다.',
-          '**채널 전환.** Stable(nano-v3)과 Preview(nano-v4)를 고를 수 있고 v4에는 사고 모드가 있습니다.',
+          '**모델 전환.** Stable과 Preview 채널이 있습니다. 구글의 기기 목록은 픽셀 10과 11을 Gemini Nano 4로 분류하므로 이 기기에서는 v4가 안정 버전이며, 픽셀 9는 v3로 표시됩니다. AICore 베타에 등록한 다른 지원 기기에서는 v4 미리보기 버전을 써 볼 수 있습니다. 사고 모드는 v4가 필요합니다.',
           '**도구.** 기기 및 문서 도구가 내장되어 있고, Wikipedia, DuckDuckGo, 날씨 검색은 선택 사항이며 기본적으로 꺼져 있습니다.',
           '**확장.** 호환 앱이 기기 안에서 PAIOS에 도구를 제공할 수 있습니다.',
+          '**로컬 AI 서버와 웹 UI.** 버전 1.9.0부터 휴대전화가 포트 11435에서 OpenAI 호환 API를 제공할 수 있어, PC의 앱이 다른 모델처럼 Gemini Nano를 사용할 수 있습니다. http://<휴대전화 IP>:11435/ 의 브라우저 화면에서 채팅을 그대로 볼 수 있습니다. 로컬 네트워크 접속은 직접 켜야 합니다.',
+          '**음성.** 개발자의 음성 보조 앱을 설치하면 음성 입력과 읽어주기가 작동합니다.',
         ],
       },
       requirements: {
@@ -3976,16 +4118,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호 및 네트워크 사용',
         content: [
           '**프로젝트에 따르면 프롬프트, 대화, 첨부 파일은 휴대전화에서 처리됩니다.** FAQ는 이를 클라우드 AI 서버로 보내지 않는다고 설명합니다.',
-          '다만 번역과 문서 업데이트, 켠 경우의 웹 도구, 충돌 보고를 포함한 분석 기능은 네트워크를 사용합니다. 저희가 읽은 1.8.9 소스 코드에서는 분석 기능이 처음부터 켜져 있습니다. 설정 화면의 스위치로 끌 수 있습니다.',
+          '다만 번역과 문서 업데이트, 켠 경우의 웹 도구, 충돌 보고를 포함한 분석 기능은 네트워크를 사용합니다. 저희가 읽은 1.9.1 소스 코드에서는 분석 기능이 처음부터 켜져 있습니다. 설정 화면의 스위치로 끌 수 있습니다.',
           'Google Play의 신고 내용은 데이터를 수집하거나 공유하지 않는다는 것입니다. 네트워크 트래픽은 검사하지 않았으니 스위치를 확인하고 필요하면 트래픽을 직접 살펴보시기 바랍니다.',
           '어시스턴트 모드에서는 안드로이드가 화면 캡처와 텍스트를 PAIOS에 넘길 수 있습니다. 둘 다 안드로이드의 디지털 어시스턴트 설정에서 끌 수 있습니다.',
+          '**로컬 서버는 기본적으로 네트워크에 노출되지 않습니다.** 확인한 1.9.1 소스 코드에서는 네트워크 접속을 켜기 전까지 휴대전화 안에서만 대기하며, 비밀번호나 API 키 확인 절차는 찾지 못했습니다. 켠 뒤에는 같은 네트워크의 누구나 서버를 사용하고 웹 UI에 표시되는 채팅을 읽을 수 있다고 가정하세요. 신뢰할 수 있는 네트워크에서만 켜세요.',
         ],
       },
       fromTheMaker: {
         id: 'from-the-maker',
         title: '개발자의 말',
         content: [
-          '**이 답변은 2026년 10월 5일에 받은 것으로 1.1.8 버전에 관한 내용입니다.** 이후 릴리스가 재개되고 이미지 입력이 추가되어 일부는 지난 정보입니다. 개발자는 이번에 갱신한 글을 검토하지 않았습니다.',
+          '**아래 답변은 2026년 10월 5일 것으로, 버전 1.1.8을 기준으로 합니다.** 이후 릴리스가 재개되어 일부 내용은 오래되었습니다. 2026년 12월의 두 번째 연락에서 개발자는 모델 정보를 바로잡았습니다. 픽셀 10 이후처럼 기본 지원하는 휴대전화에서 Gemini Nano v4는 더 이상 미리보기가 아닙니다. 또한 웹 UI와 로컬 네트워크 접속을 갖춘 버전 1.9.1을 알려 주었습니다. 두 가지를 확인하고 이 리뷰를 업데이트했습니다.',
           '이 리뷰가 게시된 후 PAIOS를 개발한 Puzzak이 리뷰를 읽고 정정 사항과 배경 설명으로 답변했습니다. 다음 내용은 가독성을 위해 요약되어 단락으로 가볍게 재구성되었을 뿐, 개발자 본인의 말 그대로 제시되는 것이며 PromptQuorum의 독립적인 편집상의 평가가 아닙니다:',
           '"PAIOS는 제 개인 프로젝트입니다. 처음에는 플레이 스토어에 \'Gemini Nano\'라는 이름으로 출시되어 이틀 동안 존재했고, 5,000회 넘는 네이티브 설치를 기록했지만 구글이 사칭을 이유로 삭제했습니다. 그래서 패키지 이름이 바뀌었습니다.',
           'Gemini Nano만 지원하며, 당분간 다른 모델은 없을 것입니다. 아직 멀티모달은 지원하지 않습니다. 모델은 이미지를 받을 수 있지만 제가 그 기능을 구현하지 않았습니다.',
@@ -4028,8 +4171,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             '이점': '잦은 릴리스',
-            '실제 사용에서의 의미': '2026년 11월에 많은 수정이 있었습니다.',
+            '실제 사용에서의 의미': '2026년 12월에 많은 수정이 있었습니다.',
             '한계 / 유의 사항': 'Play 설명은 아직 알파라고 하므로 변화가 예상됩니다.',
+          },
+          {
+            '이점': 'PC에서도 사용',
+            '실제 사용에서의 의미': '같은 네트워크의 데스크톱 앱이 휴대전화의 Gemini Nano를 사용할 수 있습니다.',
+            '한계 / 유의 사항': '소스에서 비밀번호 확인을 찾지 못했습니다. 신뢰할 수 있는 네트워크에서만 사용하세요.',
           },
         ],
       },
@@ -4050,7 +4198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '플랫폼': 'Android',
             '가격 및 라이선스': '무료, Unlicense',
             '모델 유연성': 'AI Core의 Gemini Nano',
-            '핵심 차이점': '어시스턴트 모드를 갖춘 Gemini Nano 클라이언트',
+            '핵심 차이점': '어시스턴트 모드와 로컬 서버를 갖춘 Gemini Nano 클라이언트',
           },
           {
             '앱': '[Google AI Edge Gallery](/ko/power-local-llm/google-ai-edge-gallery-review)',
@@ -4119,7 +4267,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'PAIOS는 아직 관리되고 있습니까?',
-            a: '현재로서는 그렇습니다. 최신 버전은 2026년 11월 20일에 나왔습니다.',
+            a: '현재로서는 그렇습니다. 최신 버전은 2026년 12월 18일에 나왔습니다.',
+          },
+          {
+            q: 'PC에서 PAIOS를 사용할 수 있나요?',
+            a: '네, 버전 1.9.0부터 가능합니다. 로컬 서버의 네트워크 접속을 켠 다음 OpenAI 호환 앱을 휴대전화 주소의 포트 11435에 연결하거나 브라우저에서 웹 UI를 여세요.',
           },
         ],
       },
@@ -4127,7 +4279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '총평',
         content: [
-          'PAIOS는 Gemini Nano를 쓰는 오픈소스 앱 가운데 야심 찬 편이 되었습니다. 채팅, 이미지, 어시스턴트 창, 도구를 무료 앱 하나에 담았습니다.',
+          'PAIOS는 이제 Gemini Nano를 활용하는 오픈소스 방식 중에서도 야심 찬 앱입니다. 채팅, 이미지, 어시스턴트 창, 도구, 내 네트워크용 서버를 무료 앱 하나에 담았습니다.',
           '한계는 기기 요건, 작은 모델, 빠르게 바뀌는 새 코드입니다. 설정할 때 분석 스위치를 확인하시기 바랍니다.',
           '휴대전화가 조건에 맞으면 직접 질문해 보고, 모델을 고르고 싶다면 다른 앱을 선택하시기 바랍니다.',
         ],
@@ -4137,7 +4289,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '출처',
         items: [
           '[PAIOS (GitHub)](https://github.com/Puzzaks/PAIOS) — README, FAQ, 로드맵, 소스 코드, 라이선스.',
-          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — 1.8.9 릴리스 노트와 APK.',
+          '[PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — 1.9.1 릴리스 노트와 APK.',
+          '[PAIOS 1.9.1 서버 소스](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — 네트워크 바인딩과 엔드포인트.',
           '[PAIOS (Google Play)](https://play.google.com/store/apps/details?id=page.puzzak.paios) — 페이지, 업데이트 날짜, 평점, 데이터 보안 신고.',
           '[puzzak.page](https://puzzak.page) — 개발자 웹사이트.',
           '[Google ML Kit GenAI](https://developers.google.com/ml-kit/genai#prompt-device) — Prompt API 지원 기기.',
