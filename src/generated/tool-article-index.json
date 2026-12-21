@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 438,
+    "totalCount": 439,
     "capped": true
   },
   "llama.cpp": {
@@ -17837,6 +17837,92 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "AFFiNE": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "affine-review",
+        "title": "AFFiNE Review: Local-First Docs and Whiteboard Workspace",
+        "url": "/power-local-llm/affine-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-llm-fine-tuning-framework-2026",
+        "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
+        "url": "/local-llms/best-llm-fine-tuning-framework",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "hermes-agent-review-2026",
+        "title": "Hermes Agent Review: Self-Hosted AI Agent",
+        "url": "/power-local-llm/hermes-agent-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "llama-factory-review",
+        "title": "LLaMA-Factory Review: Fine-Tune 100+ LLMs via Web UI",
+        "url": "/power-local-llm/llama-factory-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tonfotos-review",
+        "title": "Tonfotos Review: Local Face Recognition Photo Manager",
+        "url": "/power-local-llm/tonfotos-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "ollama-vision-models-review",
+        "title": "Ollama Vision Models: How to Actually Run Image Models Locally",
+        "url": "/power-local-llm/ollama-vision-models-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "real-esrgan-ai-image-upscaler-review",
+        "title": "Real-ESRGAN Review: Free, Local AI Image Upscaler",
+        "url": "/power-local-llm/real-esrgan-ai-image-upscaler-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "whisper-cpp-review",
+        "title": "Whisper.cpp Review: Local Speech-to-Text in Pure C/C++",
+        "url": "/power-local-llm/whisper-cpp-review",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "clore-ai-review",
+        "title": "Clore.ai Review (2026): Crypto-Paid GPU Marketplace for LLM Work",
+        "url": "/power-local-llm/clore-ai-review",
+        "dateModified": "2026-11-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 10,
     "capped": false
   },
   "DeepChat": {

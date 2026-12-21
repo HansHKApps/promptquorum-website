@@ -183,6 +183,7 @@ import { app as app_diffusionbear } from './apps/diffusionbear'
 import { app as app_phosphene } from './apps/phosphene'
 import { app as app_llm_radar } from './apps/llm-radar'
 import { app as app_docsgpt } from './apps/docsgpt'
+import { app as app_affine } from './apps/affine'
 import { app as app_deepchat } from './apps/deepchat'
 import { app as app_open_notebook } from './apps/open-notebook'
 import { app as app_kotaemon } from './apps/kotaemon'
@@ -901,6 +902,7 @@ export const localAiApps: ToolRecord[] = [
   app_phosphene,
   app_llm_radar,
   app_docsgpt,
+  app_affine,
   app_deepchat,
   app_open_notebook,
   app_kotaemon,

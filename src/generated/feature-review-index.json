@@ -2074,6 +2074,11 @@
     "urlSlug": "docsgpt-review",
     "url": "/power-local-llm/docsgpt-review"
   },
+  "affine": {
+    "cluster": "power-local-llm",
+    "urlSlug": "affine-review",
+    "url": "/power-local-llm/affine-review"
+  },
   "deepchat": {
     "cluster": "power-local-llm",
     "urlSlug": "deepchat-review",
