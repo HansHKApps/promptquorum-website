@@ -1,0 +1,257 @@
+
+## 2026-12-19 (vs HEAD)
+- PAIOS (Personal AI Operating System) is a free, open-source Android app for local AI chat with Google\'s Gemini Nano. This review covers version 1.9.1, the phones it needs, what stays on the device and where it falls short, based on public sources rather than hands-on testing.
+- PAIOS review: free Android app for local AI chat with Gemini Nano, now with a local network server and web UI. Version 1.9.1, phones, privacy, limits.
+- PAIOS 1.9.1: Gemini Nano on Android with image input, assistant mode, a web UI and a local network API.
+- Latest release: version 1.9.1, published December 18, 2026.
+- New: PC apps on your local network can use Gemini Nano on the phone.
+- Since the spring 2026 version, PAIOS has grown from a text chat into an Android assistant with image input, tools and a local network server.
+- Models: Gemini Nano v4 is the stable model on phones that support it natively, such as Pixel 10 and 11.
+- Voice: through the developer\'s separate speech companion app.
+- [PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)
+- 1.9.1 (December 18, 2026)
+- Stable: v4 on Pixel 10 and 11, v3 on Pixel 9; v4 preview via AICore beta
+- Through a separate speech companion app
+- Yes: OpenAI-compatible API and web UI (port 11435)
+- **The app now does far more than chat.** All points below come from the project\'s README and changelog.
+- **Model switching.** Stable and Preview channels. Google\'s device list puts Pixel 10 and 11 under Gemini Nano 4, so v4 is the stable model there; Pixel 9 is listed with v3. Other supported devices enrolled in the AICore beta can try preview versions of v4. Thinking mode needs v4.
+- **Local AI server and web UI.** Since version 1.9.0 the phone can serve an OpenAI-compatible API on port 11435, so apps on a PC can use Gemini Nano like any other model. A browser interface at http://<phone-ip>:11435/ mirrors the chats. Access from the local network has to be switched on.
+- **Voice.** Voice input and read-aloud work when the developer\'s separate speech companion app is installed.
+- The app still uses the network for some things: translations and documentation updates, the web tools if you enable them, and analytics with crash reporting. In the version 1.9.1 source code we read, analytics starts switched on. The setup screen has a switch to turn it off.
+- **The local server is off the network by default.** In the version 1.9.1 source code we read, it listens only on the phone until network access is switched on, and we found no password or API key check. Once it is on, assume that anyone on the same network can use it and read the chats shown in the 
+- **The reply below dates from October 5, 2026 and refers to version 1.1.8.** Releases resumed afterwards, so parts of it are out of date. In a second round in December 2026, the developer corrected our model information: Gemini Nano v4 is no longer a preview on phones that support it natively, such a
+- Many fixes in December 2026.
+- Desktop apps on the same network can use the phone\'s Gemini Nano.
+- No password check found in the source; use trusted networks only.
+- Gemini Nano client with assistant mode and local server
+- Yes, at the time of writing: the latest release is from December 18, 2026.
+- Can I use PAIOS from my PC?
+- Yes, since version 1.9.0. Switch on network access for the local server, then point an OpenAI-compatible app at the phone\'s address on port 11435, or open the web UI in a browser.
+- PAIOS is now one of the more ambitious open-source ways to use Gemini Nano: chat, images, an assistant sheet, tools and a server for your own network in one free app.
+- [PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Release notes for version 1.9.1 and the APK.
+- [PAIOS 1.9.1 server source](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Network binding and endpoints.
+- PAIOS (Personal AI Operating System) ist eine kostenlose, quelloffene Android-App für den Chat mit lokaler KI auf Basis von Googles Gemini Nano. Dieser Bericht behandelt Version 1.9.1, die nötigen Smartphones, was auf dem Gerät bleibt und wo die Grenzen liegen. Er beruht auf öffentlichen Quellen, ni
+- PAIOS im Test: kostenlose Android-App für lokale KI mit Gemini Nano, jetzt mit Server im lokalen Netz und Weboberfläche. Version 1.9.1, Geräte, Grenzen.
+- PAIOS 1.9.1: Gemini Nano auf Android mit Bildeingabe, Assistenzmodus, Weboberfläche und API im lokalen Netz.
+- Neueste Version: 1.9.1, veröffentlicht am 18. Dezember 2026.
+- Neu: PC-Programme im lokalen Netz können Gemini Nano auf dem Smartphone nutzen.
+- Seit dem Stand vom Frühjahr 2026 wurde aus dem reinen Textchat ein Android-Assistent mit Bildeingabe, Werkzeugen und eigenem Server fürs lokale Netz.
+- Modelle: Gemini Nano v4 ist auf Smartphones mit nativer Unterstützung, etwa Pixel 10 und 11, das stabile Modell.
+- Sprache: über die separate Sprach-Begleit-App des Entwicklers.
+- [PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)
+- 1.9.1 (18. Dezember 2026)
+- Stable: v4 auf Pixel 10 und 11, v3 auf Pixel 9; v4-Preview über die AICore-Beta
+- Über eine separate Sprach-Begleit-App
+- Ja: OpenAI-kompatible API und Weboberfläche (Port 11435)
+- **Die App kann inzwischen weit mehr als Chat.** Alle Punkte stammen aus README und Changelog des Projekts.
+- **Modellwechsel.** Kanäle Stable und Preview. Googles Geräteliste führt Pixel 10 und 11 unter Gemini Nano 4, dort ist v4 also das stabile Modell; Pixel 9 steht bei v3. Andere unterstützte Geräte in der AICore-Beta können Vorschauversionen von v4 testen. Der Denkmodus setzt v4 voraus.
+- **Lokaler KI-Server und Weboberfläche.** Seit Version 1.9.0 kann das Smartphone eine OpenAI-kompatible API auf Port 11435 bereitstellen, sodass Programme auf dem PC Gemini Nano wie jedes andere Modell nutzen. Eine Browser-Oberfläche unter http://<Smartphone-IP>:11435/ spiegelt die Chats. Der Zugriff
+- **Sprache.** Spracheingabe und Vorlesen funktionieren, wenn die separate Sprach-Begleit-App des Entwicklers installiert ist.
+- Für einiges nutzt die App dennoch das Netz: Aktualisierungen von Übersetzungen und Dokumentation, die Web-Werkzeuge bei Aktivierung sowie Analytik mit Absturzberichten. Im gelesenen Quellcode von Version 1.9.1 ist die Analytik zu Beginn eingeschaltet. Im Einrichtungsbildschirm lässt sie sich per Sch
+- **Der lokale Server ist standardmäßig nicht im Netz erreichbar.** Im gelesenen Quellcode von Version 1.9.1 lauscht er nur auf dem Smartphone, bis der Netzzugriff eingeschaltet wird, und wir haben keine Prüfung von Passwort oder API-Schlüssel gefunden. Ist er eingeschaltet, gehen Sie davon aus, dass 
+- **Die folgende Antwort stammt vom 5. Oktober 2026 und bezieht sich auf Version 1.1.8.** Seitdem gab es neue Releases, Teile sind also überholt. In einer zweiten Runde im Dezember 2026 hat der Entwickler unsere Modellangaben korrigiert: Gemini Nano v4 ist auf Smartphones mit nativer Unterstützung, et
+- Viele Korrekturen im Dezember 2026.
+- Desktop-Programme im selben Netz können Gemini Nano vom Smartphone nutzen.
+- Im Quellcode keine Passwortprüfung gefunden; nur in vertrauenswürdigen Netzen nutzen.
+- Gemini-Nano-Client mit Assistenzmodus und lokalem Server
+- Ja, Stand jetzt: Das neueste Release stammt vom 18. Dezember 2026.
+- Kann ich PAIOS vom PC aus nutzen?
+- Ja, seit Version 1.9.0. Schalten Sie den Netzzugriff des lokalen Servers ein und verbinden Sie eine OpenAI-kompatible App mit der Adresse des Smartphones auf Port 11435, oder öffnen Sie die Weboberfläche im Browser.
+- PAIOS ist inzwischen einer der ambitionierteren quelloffenen Wege, Gemini Nano zu nutzen: Chat, Bilder, Assistenzfenster, Werkzeuge und ein Server für das eigene Netz in einer kostenlosen App.
+- [PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Versionshinweise zu 1.9.1 und die APK.
+- [Server-Quellcode von PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Netzbindung und Endpunkte.
+- PAIOS (Personal AI Operating System) est une application Android gratuite et open source pour discuter avec une IA locale, Gemini Nano de Google. Cet avis porte sur la version 1.9.1, les téléphones requis, ce qui reste sur l’appareil et les limites. Il repose sur des sources publiques et non sur des
+- Avis PAIOS : appli Android gratuite d’IA locale avec Gemini Nano, désormais avec serveur sur le réseau local et interface web. Version 1.9.1, limites.
+- PAIOS 1.9.1 : Gemini Nano sur Android avec images, mode assistant, interface web et API sur le réseau local.
+- Dernière version : 1.9.1, publiée le 18 décembre 2026.
+- Nouveau : les logiciels PC de votre réseau local peuvent utiliser Gemini Nano sur le téléphone.
+- Depuis la version du printemps 2026, PAIOS est passé d’un simple chat textuel à un assistant Android avec images, outils et serveur sur le réseau local.
+- Modèles : Gemini Nano v4 est le modèle stable sur les téléphones qui le prennent en charge nativement, comme les Pixel 10 et 11.
+- Voix : via l’application vocale compagnon distincte du développeur.
+- [PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)
+- Stable : v4 sur Pixel 10 et 11, v3 sur Pixel 9 ; v4 en préversion via la bêta AICore
+- Via une application vocale compagnon distincte
+- Serveur sur le réseau local
+- Oui : API compatible OpenAI et interface web (port 11435)
+- **L’appli fait désormais bien plus que du chat.** Tous les points ci-dessous viennent du README et du journal des modifications du projet.
+- **Choix du canal.** Canaux Stable et Preview. La liste d’appareils de Google classe les Pixel 10 et 11 sous Gemini Nano 4 : v4 y est donc le modèle stable ; le Pixel 9 figure avec v3. Les autres appareils compatibles inscrits à la bêta AICore peuvent essayer des préversions de v4. Le mode réflexion 
+- **Serveur d’IA local et interface web.** Depuis la version 1.9.0, le téléphone peut fournir une API compatible OpenAI sur le port 11435 : les logiciels d’un PC utilisent alors Gemini Nano comme n’importe quel modèle. Une interface dans le navigateur, à l’adresse http://<IP-du-téléphone>:11435/, refl
+- **Voix.** La saisie vocale et la lecture à voix haute fonctionnent si l’application vocale compagnon du développeur est installée.
+- L’appli utilise tout de même le réseau : mises à jour des traductions et de la documentation, outils web s’ils sont activés, et analytique avec rapports de plantage. Dans le code source de la version 1.9.1 que nous avons lu, l’analytique est activée au départ. L’écran de configuration propose un int
+- **Par défaut, le serveur local n’est pas accessible depuis le réseau.** Dans le code source de la version 1.9.1 que nous avons lu, il n’écoute que sur le téléphone tant que l’accès réseau n’est pas activé, et nous n’avons trouvé aucune vérification de mot de passe ni de clé API. Une fois activé, par
+- **La réponse ci-dessous date du 5 octobre 2026 et concerne la version 1.1.8.** Les publications ont repris depuis ; une partie est donc dépassée. Lors d’un second échange en décembre 2026, le développeur a corrigé nos informations sur les modèles : Gemini Nano v4 n’est plus une préversion sur les té
+- Nombreux correctifs en décembre 2026.
+- Les logiciels d’un ordinateur du même réseau peuvent utiliser Gemini Nano du téléphone.
+- Aucune vérification de mot de passe trouvée dans le code ; réservez-le aux réseaux de confiance.
+- Client Gemini Nano avec mode assistant et serveur local
+- Oui à ce jour : la dernière version date du 18 décembre 2026.
+- Puis-je utiliser PAIOS depuis mon PC ?
+- Oui, depuis la version 1.9.0. Activez l’accès réseau du serveur local, puis reliez une application compatible OpenAI à l’adresse du téléphone sur le port 11435, ou ouvrez l’interface web dans un navigateur.
+- PAIOS est désormais l’une des façons open source les plus ambitieuses d’utiliser Gemini Nano : chat, images, fenêtre d’assistant, outils et serveur pour votre propre réseau dans une seule appli gratuite.
+- [PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Notes de la version 1.9.1 et APK.
+- [Code du serveur de PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Liaison réseau et points d’accès.
+- PAIOS（Personal AI Operating System）は、GoogleのGemini Nanoを使ってローカルAIと会話できる、無料のオープンソースAndroidアプリです。本記事ではバージョン1.9.1の対応端末、端末内にとどまるデータ、制約を解説します。公開情報に基づくもので、実機テストは行っていません。
+- PAIOSレビュー：Gemini Nanoを使う無料のローカルAIアプリ。LAN内サーバーとWeb UIに対応。バージョン1.9.1の対応機種、プライバシー、制約を解説します。
+- PAIOS 1.9.1：画像入力、アシスタントモード、Web UI、LAN内APIに対応。
+- 最新版は2026年12月18日公開のバージョン1.9.1です。
+- 新機能：LAN内のPCアプリから、スマートフォンのGemini Nanoを利用できます。
+- 2026年春のバージョン以降、PAIOSはテキストチャットから、画像入力、ツール、LAN内サーバーを備えたAndroidアシスタントへと成長しました。
+- モデル：Pixel 10や11など、ネイティブ対応の端末ではGemini Nano v4が安定版モデルです。
+- 音声：開発者が別に提供する音声コンパニオンアプリで利用します。
+- [PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)
+- 安定版：Pixel 10と11はv4、Pixel 9はv3。v4プレビューはAICoreベータで利用
+- あり：OpenAI互換APIとWeb UI（ポート11435）
+- **今ではチャット以外の機能も豊富です。**以下はすべてプロジェクトのREADMEと変更履歴に基づきます。
+- **系統の切り替え。**StableとPreviewを選べます。Googleの対応端末一覧ではPixel 10と11がGemini Nano 4に分類されているため、これらではv4が安定版です。Pixel 9はv3です。AICoreベータに登録したその他の対応端末では、v4のプレビュー版を試せます。思考モードにはv4が必要です。
+- **ローカルAIサーバーとWeb UI。**バージョン1.9.0以降、スマートフォンがポート11435でOpenAI互換APIを提供でき、PCのアプリから他のモデルと同じようにGemini Nanoを使えます。http://<スマートフォンのIP>:11435/ のブラウザー画面にはチャットが反映されます。LANからのアクセスは有効にする必要があります。
+- **音声。**開発者の音声コンパニオンアプリを入れると、音声入力と読み上げが使えます。
+- ただし通信が発生する機能があります。翻訳や文書の更新、有効にした場合のWebツール、クラッシュ報告を含むアナリティクスです。確認した1.9.1のソースコードでは、アナリティクスは初期状態でオンです。セットアップ画面のスイッチでオフにできます。
+- **ローカルサーバーは初期状態ではネットワークに公開されません。**確認した1.9.1のソースコードでは、ネットワークアクセスを有効にするまで端末内でのみ待ち受けます。パスワードやAPIキーの確認処理は見つかりませんでした。有効にした場合は、同じネットワーク上の誰でも利用でき、Web UIに表示されるチャットを読めると考えてください。信頼できるネットワークでのみ有効にしてください。
+- **以下の回答は2026年10月5日のもので、バージョン1.1.8を対象としています。**その後リリースが再開したため、一部は古くなっています。 2026年12月の2回目の連絡で、開発者は本記事のモデル情報を訂正しました。Pixel 10以降などのネイティブ対応端末では、Gemini Nano v4はもうプレビュー版ではありません。あわせて、Web UIとLAN内アクセスを備えたバージョン1.9.1も知らせてくれました。当サイトは両点を確認し、本レビューを更新しました。
+- 同じネットワークのデスクトップアプリが、スマートフォンのGemini Nanoを利用できます。
+- ソースコードにパスワード確認は見つかりません。信頼できるネットワークでのみ使ってください。
+- アシスタントモードとローカルサーバーを備えたGemini Nanoクライアント
+- 現時点では継続中で、最新版は2026年12月18日公開です。
+- はい、バージョン1.9.0以降で使えます。ローカルサーバーのネットワークアクセスを有効にし、OpenAI互換アプリをスマートフォンのアドレスのポート11435に接続するか、ブラウザーでWeb UIを開きます。
+- PAIOSは今や、Gemini Nanoを使うオープンソースの手段の中でも意欲的なアプリです。チャット、画像、アシスタント画面、ツール、自分のネットワーク向けサーバーが、無料の1本にまとまっています。
+- [PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — 1.9.1のリリースノートとAPK。
+- [PAIOS 1.9.1のサーバーソース](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — ネットワーク設定とエンドポイント。
+- PAIOS（Personal AI Operating System）是一款免费开源的安卓应用，借助 Google 的 Gemini Nano 进行本地AI对话。本文介绍 1.9.1 版本所需手机、哪些数据留在设备上以及局限。内容基于公开资料，未做真机测试。
+- PAIOS评测：基于Gemini Nano的免费安卓本地AI应用，现支持局域网服务器和网页界面。介绍1.9.1版本的支持机型、隐私与局限。
+- PAIOS 1.9.1：支持图片输入、助手模式、网页界面和局域网API。
+- 最新版本：1.9.1，发布于2026年12月18日。
+- 新增：局域网内的电脑应用可以使用手机上的Gemini Nano。
+- 自2026年春季版本以来，PAIOS已从纯文字聊天发展为支持图片输入、工具和局域网服务器的安卓助手。
+- 模型：在原生支持的手机（如Pixel 10和11）上，Gemini Nano v4是稳定版模型。
+- [PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)
+- 稳定版：Pixel 10和11为v4，Pixel 9为v3；v4预览版需通过AICore测试版
+- 有：兼容OpenAI的API和网页界面（端口11435）
+- **如今这款应用的功能远不止聊天。**以下内容均来自项目的README和更新日志。
+- **模型通道切换。**提供Stable和Preview两个通道。Google的设备列表将Pixel 10和11归入Gemini Nano 4，因此这些机型上v4就是稳定版；Pixel 9列在v3下。其他加入AICore测试版的受支持设备可以试用v4预览版。思考模式需要v4。
+- **本地AI服务器和网页界面。**从1.9.0版本起，手机可在端口11435提供兼容OpenAI的API，电脑上的应用可以像使用其他模型一样使用Gemini Nano。浏览器访问 http://<手机IP>:11435/ 即可看到同步的聊天。局域网访问需要手动开启。
+- **语音。**安装开发者单独提供的语音配套应用后，可使用语音输入和朗读。
+- 但部分功能仍会联网：翻译和文档更新、启用后的联网工具，以及含崩溃报告的分析功能。在我们阅读的 1.9.1 源代码中，分析功能初始为开启状态。设置界面有开关可以关闭。
+- **本地服务器默认不向网络开放。**在我们阅读的1.9.1版本源代码中，开启网络访问之前它只在手机本机监听，而且我们没有发现密码或API密钥校验。开启后，应假定同一网络中的任何人都能使用它，并能读取网页界面中显示的聊天。请只在可信网络中开启。
+- **以下回复写于2026年10月5日，针对1.1.8版本。**此后项目恢复发布，因此部分内容已过时。 在2026年12月的第二轮沟通中，开发者更正了我们的模型信息：在原生支持的手机（如Pixel 10及之后机型）上，Gemini Nano v4不再是预览版。开发者还提到了带网页界面和局域网访问的1.9.1版本。我们核实了这两点并更新了本评测。
+- 同一网络中的桌面应用可以使用手机上的Gemini Nano。
+- 带助手模式和本地服务器的Gemini Nano客户端
+- 目前仍在维护：最新版本发布于 2026 年 12 月 18 日。
+- 可以，从1.9.0版本起支持。开启本地服务器的网络访问，然后让兼容OpenAI的应用连接手机地址的11435端口，或在浏览器中打开网页界面。
+- PAIOS如今是使用Gemini Nano的开源方案中较有雄心的一个：聊天、图片、助手浮窗、工具，以及供自家网络使用的服务器，全部集成在一款免费应用中。
+- [PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — 1.9.1 版本说明与 APK。
+- [PAIOS 1.9.1服务器源代码](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — 网络绑定与接口。
+- PAIOS (Personal AI Operating System) es una app Android gratuita y de código abierto para chatear con IA local mediante Gemini Nano de Google. Este análisis cubre la versión 1.9.1, los móviles necesarios, qué se queda en el dispositivo y sus límites. Se basa en fuentes públicas, no en pruebas propia
+- Reseña de PAIOS: app Android gratuita de IA local con Gemini Nano, ahora con servidor en la red local e interfaz web. Versión 1.9.1 y límites.
+- PAIOS 1.9.1: Gemini Nano en Android con imágenes, modo asistente, interfaz web y API en la red local.
+- Última versión: 1.9.1, publicada el 18 de diciembre de 2026.
+- Novedad: los programas de PC de tu red local pueden usar Gemini Nano del teléfono.
+- Desde la versión de primavera de 2026, PAIOS ha pasado de ser un chat de texto a un asistente Android con imágenes, herramientas y servidor en la red local.
+- Modelos: Gemini Nano v4 es el modelo estable en los teléfonos que lo admiten de forma nativa, como Pixel 10 y 11.
+- Voz: mediante la app de voz complementaria del desarrollador, que va aparte.
+- [PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)
+- 1.9.1 (18 de diciembre de 2026)
+- Estable: v4 en Pixel 10 y 11, v3 en Pixel 9; vista previa de v4 con la beta de AICore
+- Mediante una app de voz complementaria
+- Sí: API compatible con OpenAI e interfaz web (puerto 11435)
+- **La app ya hace mucho más que chatear.** Todos los puntos siguientes proceden del README y del registro de cambios del proyecto.
+- **Cambio de modelo.** Canales Stable y Preview. La lista de dispositivos de Google sitúa Pixel 10 y 11 en Gemini Nano 4, así que allí v4 es el modelo estable; Pixel 9 figura con v3. Otros dispositivos compatibles inscritos en la beta de AICore pueden probar vistas previas de v4. El modo de razonamie
+- **Servidor de IA local e interfaz web.** Desde la versión 1.9.0, el teléfono puede ofrecer una API compatible con OpenAI en el puerto 11435, de modo que los programas de un PC usan Gemini Nano como cualquier otro modelo. Una interfaz en el navegador, en http://<IP-del-teléfono>:11435/, refleja los c
+- **Voz.** La entrada por voz y la lectura en alto funcionan si está instalada la app de voz complementaria del desarrollador.
+- Aun así la app usa la red para algunas cosas: actualizaciones de traducciones y documentación, las herramientas web si las activas, y analítica con informes de fallos. En el código fuente de la versión 1.9.1 que leímos, la analítica empieza activada. La pantalla de configuración tiene un interruptor
+- **De forma predeterminada, el servidor local no está expuesto a la red.** En el código fuente de la versión 1.9.1 que leímos, solo escucha en el teléfono hasta que se activa el acceso de red, y no encontramos ninguna comprobación de contraseña ni de clave API. Una vez activado, da por hecho que cual
+- **La respuesta siguiente es del 5 de octubre de 2026 y se refiere a la versión 1.1.8.** Después se reanudaron las publicaciones, así que parte está desactualizada. En una segunda ronda, en diciembre de 2026, el desarrollador corrigió nuestra información sobre los modelos: Gemini Nano v4 ya no es una
+- Muchas correcciones en diciembre de 2026.
+- Los programas de escritorio de la misma red pueden usar Gemini Nano del teléfono.
+- No encontramos comprobación de contraseña en el código; úsalo solo en redes de confianza.
+- Cliente de Gemini Nano con modo asistente y servidor local
+- Sí, a día de hoy: la última versión es del 18 de diciembre de 2026.
+- ¿Puedo usar PAIOS desde el PC?
+- Sí, desde la versión 1.9.0. Activa el acceso de red del servidor local y conecta una app compatible con OpenAI a la dirección del teléfono en el puerto 11435, o abre la interfaz web en un navegador.
+- PAIOS es ya una de las formas de código abierto más ambiciosas de usar Gemini Nano: chat, imágenes, panel de asistente, herramientas y un servidor para tu propia red en una sola app gratuita.
+- [PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Notas de la versión 1.9.1 y APK.
+- [Código del servidor de PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Enlace de red y puntos de acceso.
+- O PAIOS (Personal AI Operating System) é um app Android gratuito e de código aberto para conversar com IA local usando o Gemini Nano do Google. Esta análise cobre a versão 1.9.1, os celulares necessários, o que fica no aparelho e os limites. Ela se baseia em fontes públicas, não em testes próprios n
+- Análise do PAIOS: app Android gratuito de IA local com Gemini Nano, agora com servidor na rede local e interface web. Versão 1.9.1 e limites.
+- PAIOS 1.9.1: Gemini Nano no Android com imagens, modo assistente, interface web e API na rede local.
+- Versão mais recente: 1.9.1, publicada em 18 de dezembro de 2026.
+- Novidade: programas de PC da sua rede local podem usar o Gemini Nano do celular.
+- Desde a versão do primeiro semestre de 2026, o PAIOS passou de um chat de texto a um assistente Android com imagens, ferramentas e servidor na rede local.
+- Modelos: o Gemini Nano v4 é o modelo estável nos celulares com suporte nativo, como Pixel 10 e 11.
+- Voz: pelo app de voz complementar do desenvolvedor, instalado à parte.
+- [PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)
+- 1.9.1 (18 de dezembro de 2026)
+- Estável: v4 no Pixel 10 e 11, v3 no Pixel 9; prévia do v4 pelo beta do AICore
+- Por um app de voz complementar
+- Sim: API compatível com OpenAI e interface web (porta 11435)
+- **O app já faz muito mais do que conversar.** Todos os pontos abaixo vêm do README e do changelog do projeto.
+- **Troca de modelo.** Canais Stable e Preview. A lista de aparelhos do Google coloca o Pixel 10 e o 11 no Gemini Nano 4, então neles o v4 é o modelo estável; o Pixel 9 aparece com o v3. Outros aparelhos compatíveis inscritos no beta do AICore podem testar prévias do v4. O modo de raciocínio exige o v
+- **Servidor de IA local e interface web.** Desde a versão 1.9.0, o celular pode oferecer uma API compatível com OpenAI na porta 11435, para que programas de um PC usem o Gemini Nano como qualquer outro modelo. Uma interface no navegador, em http://<IP-do-celular>:11435/, espelha as conversas. O acess
+- **Voz.** A entrada por voz e a leitura em voz alta funcionam com o app de voz complementar do desenvolvedor instalado.
+- Ainda assim o app usa a rede em alguns casos: atualização de traduções e documentação, as ferramentas web se você ativar, e análise de uso com relatórios de falha. No código-fonte da versão 1.9.1 que lemos, a análise começa ligada. A tela de configuração tem uma chave para desligá-la.
+- **Por padrão, o servidor local não fica exposto à rede.** No código-fonte da versão 1.9.1 que lemos, ele só escuta no celular até o acesso de rede ser ativado, e não encontramos verificação de senha nem de chave de API. Depois de ativado, considere que qualquer pessoa na mesma rede pode usá-lo e ler
+- **A resposta abaixo é de 5 de outubro de 2026 e se refere à versão 1.1.8.** Depois disso os lançamentos voltaram, então parte dela está desatualizada. Em uma segunda rodada, em dezembro de 2026, o desenvolvedor corrigiu nossas informações sobre os modelos: o Gemini Nano v4 não é mais uma prévia nos 
+- Muitas correções em dezembro de 2026.
+- Programas de desktop na mesma rede podem usar o Gemini Nano do celular.
+- Não encontramos verificação de senha no código; use somente em redes confiáveis.
+- Cliente Gemini Nano com modo assistente e servidor local
+- Sim, até agora: a versão mais recente é de 18 de dezembro de 2026.
+- Posso usar o PAIOS pelo PC?
+- Sim, desde a versão 1.9.0. Ative o acesso de rede do servidor local e conecte um app compatível com OpenAI ao endereço do celular na porta 11435, ou abra a interface web no navegador.
+- O PAIOS agora é uma das formas de código aberto mais ambiciosas de usar o Gemini Nano: chat, imagens, painel de assistente, ferramentas e um servidor para a sua própria rede em um único app gratuito.
+- [PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — Notas da versão 1.9.1 e APK.
+- [Código do servidor do PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — Vinculação de rede e endpoints.
+- PAIOS (Personal AI Operating System) تطبيق Android مجاني ومفتوح المصدر للمحادثة مع ذكاء اصطناعي محلي عبر نموذج Gemini Nano من Google. تغطي هذه المراجعة الإصدار 1.9.1 والهواتف المطلوبة وما يبقى على الجهاز والقيود. وهي تستند إلى مصادر علنية لا إلى اختبار مباشر على الجهاز.
+- مراجعة PAIOS: تطبيق أندرويد مجاني للذكاء الاصطناعي المحلي مع Gemini Nano، مع خادم على الشبكة المحلية وواجهة ويب. الإصدار 1.9.1 وحدوده.
+- PAIOS 1.9.1: ‏Gemini Nano على أندرويد مع إدخال الصور ووضع المساعد وواجهة ويب وواجهة API على الشبكة المحلية.
+- أحدث إصدار: 1.9.1، نُشر في 18 ديسمبر 2026.
+- جديد: يمكن لبرامج الحاسوب على شبكتك المحلية استخدام Gemini Nano الموجود على الهاتف.
+- منذ إصدار ربيع 2026، تحوّل PAIOS من دردشة نصية إلى مساعد أندرويد يدعم الصور والأدوات وخادماً على الشبكة المحلية.
+- النماذج: Gemini Nano v4 هو النموذج المستقر على الهواتف التي تدعمه أصلاً، مثل Pixel 10 و11.
+- الصوت: عبر تطبيق الصوت المرافق المنفصل من المطوّر.
+- [PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)
+- المستقر: v4 على Pixel 10 و11، وv3 على Pixel 9؛ ومعاينة v4 عبر النسخة التجريبية من AICore
+- عبر تطبيق صوت مرافق منفصل
+- نعم: واجهة API متوافقة مع OpenAI وواجهة ويب (المنفذ 11435)
+- **أصبح التطبيق يقدّم أكثر بكثير من الدردشة.** جميع النقاط أدناه مأخوذة من ملف README وسجل التغييرات للمشروع.
+- **تبديل النموذج.** قناتا Stable وPreview. تصنّف قائمة أجهزة جوجل هاتفي Pixel 10 و11 ضمن Gemini Nano 4، لذا فإن v4 هو النموذج المستقر عليهما، بينما يظهر Pixel 9 مع v3. ويمكن للأجهزة المدعومة الأخرى المسجلة في النسخة التجريبية من AICore تجربة إصدارات معاينة من v4. ويتطلب وضع التفكير v4.
+- **خادم ذكاء اصطناعي محلي وواجهة ويب.** منذ الإصدار 1.9.0 يستطيع الهاتف تقديم واجهة API متوافقة مع OpenAI على المنفذ 11435، فتستخدم برامج الحاسوب Gemini Nano مثل أي نموذج آخر. وتعرض واجهة في المتصفح على العنوان http://<IP الهاتف>:11435/ المحادثات نفسها. ويجب تفعيل الوصول من الشبكة المحلية.
+- **الصوت.** يعمل الإدخال الصوتي والقراءة بصوت عالٍ عند تثبيت تطبيق الصوت المرافق من المطوّر.
+- ومع ذلك يستخدم التطبيق الشبكة لأمور منها تحديث الترجمات والتوثيق وأدوات الويب عند تفعيلها والتحليلات مع تقارير الأعطال. وفي شيفرة الإصدار 1.9.1 التي قرأناها تكون التحليلات مفعّلة من البداية. وتوفر شاشة الإعداد مفتاحاً لإيقافها.
+- **الخادم المحلي غير متاح على الشبكة افتراضياً.** في الشيفرة المصدرية للإصدار 1.9.1 التي قرأناها، يستمع على الهاتف فقط إلى أن يُفعَّل الوصول عبر الشبكة، ولم نجد أي تحقق من كلمة مرور أو مفتاح API. وبعد تفعيله، افترض أن أي شخص على الشبكة نفسها يستطيع استخدامه وقراءة المحادثات المعروضة في واجهة الويب. ل
+- **الرد أدناه يعود إلى 5 أكتوبر 2026 ويخص الإصدار 1.1.8.** استؤنفت الإصدارات بعد ذلك، لذا فإن أجزاء منه لم تعد محدّثة. في جولة ثانية في ديسمبر 2026، صحّح المطوّر معلوماتنا عن النماذج: لم يعد Gemini Nano v4 نسخة معاينة على الهواتف التي تدعمه أصلاً، مثل Pixel 10 وما بعده. وأشار المطوّر أيضاً إلى الإصدا
+- إصلاحات كثيرة في ديسمبر 2026.
+- يمكن لبرامج سطح المكتب على الشبكة نفسها استخدام Gemini Nano من الهاتف.
+- لم نجد تحققاً من كلمة مرور في الشيفرة؛ استخدمه على الشبكات الموثوقة فقط.
+- عميل Gemini Nano مع وضع المساعد وخادم محلي
+- نعم حتى الآن: أحدث إصدار بتاريخ 18 ديسمبر 2026.
+- هل يمكنني استخدام PAIOS من الحاسوب؟
+- نعم، منذ الإصدار 1.9.0. فعّل الوصول عبر الشبكة للخادم المحلي، ثم صِل تطبيقاً متوافقاً مع OpenAI بعنوان الهاتف على المنفذ 11435، أو افتح واجهة الويب في المتصفح.
+- أصبح PAIOS من أكثر الطرق مفتوحة المصدر طموحاً لاستخدام Gemini Nano: دردشة وصور ولوحة مساعد وأدوات وخادم لشبكتك الخاصة في تطبيق مجاني واحد.
+- [PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — ملاحظات الإصدار 1.9.1 وملف APK.
+- [شيفرة خادم PAIOS 1.9.1](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — الربط بالشبكة ونقاط الوصول.
+- PAIOS(Personal AI Operating System)는 구글의 Gemini Nano로 로컬 AI와 대화하는 무료 오픈소스 안드로이드 앱입니다. 이 글은 1.9.1 버전에 필요한 휴대전화, 기기에 남는 데이터, 한계를 다룹니다. 공개 자료를 바탕으로 하며 실제 기기 시험은 하지 않았습니다.
+- PAIOS 리뷰: Gemini Nano를 쓰는 무료 안드로이드 로컬 AI 앱. 로컬 네트워크 서버와 웹 UI를 지원합니다. 버전 1.9.1의 기기, 개인정보, 한계.
+- PAIOS 1.9.1: 이미지 입력, 어시스턴트 모드, 웹 UI, 로컬 네트워크 API를 지원하는 안드로이드 Gemini Nano 앱.
+- 최신 버전: 1.9.1, 2026년 12월 18일 공개.
+- 새 기능: 로컬 네트워크의 PC 앱이 휴대전화의 Gemini Nano를 사용할 수 있습니다.
+- 2026년 봄 버전 이후 PAIOS는 텍스트 채팅에서 이미지 입력, 도구, 로컬 네트워크 서버를 갖춘 안드로이드 어시스턴트로 발전했습니다.
+- 모델: 픽셀 10과 11처럼 기본 지원하는 휴대전화에서는 Gemini Nano v4가 안정 버전 모델입니다.
+- 음성: 개발자가 따로 제공하는 음성 보조 앱으로 사용합니다.
+- [PAIOS v1.9.1 APK](https://github.com/Puzzaks/PAIOS/releases)
+- 안정 버전: 픽셀 10·11은 v4, 픽셀 9는 v3. v4 미리보기는 AICore 베타로 이용
+- 지원: OpenAI 호환 API와 웹 UI (포트 11435)
+- **이제 앱은 채팅 이상의 일을 합니다.** 아래 내용은 모두 프로젝트의 README와 변경 기록에 근거합니다.
+- **모델 전환.** Stable과 Preview 채널이 있습니다. 구글의 기기 목록은 픽셀 10과 11을 Gemini Nano 4로 분류하므로 이 기기에서는 v4가 안정 버전이며, 픽셀 9는 v3로 표시됩니다. AICore 베타에 등록한 다른 지원 기기에서는 v4 미리보기 버전을 써 볼 수 있습니다. 사고 모드는 v4가 필요합니다.
+- **로컬 AI 서버와 웹 UI.** 버전 1.9.0부터 휴대전화가 포트 11435에서 OpenAI 호환 API를 제공할 수 있어, PC의 앱이 다른 모델처럼 Gemini Nano를 사용할 수 있습니다. http://<휴대전화 IP>:11435/ 의 브라우저 화면에서 채팅을 그대로 볼 수 있습니다. 로컬 네트워크 접속은 직접 켜야 합니다.
+- **음성.** 개발자의 음성 보조 앱을 설치하면 음성 입력과 읽어주기가 작동합니다.
+- 다만 번역과 문서 업데이트, 켠 경우의 웹 도구, 충돌 보고를 포함한 분석 기능은 네트워크를 사용합니다. 저희가 읽은 1.9.1 소스 코드에서는 분석 기능이 처음부터 켜져 있습니다. 설정 화면의 스위치로 끌 수 있습니다.
+- **로컬 서버는 기본적으로 네트워크에 노출되지 않습니다.** 확인한 1.9.1 소스 코드에서는 네트워크 접속을 켜기 전까지 휴대전화 안에서만 대기하며, 비밀번호나 API 키 확인 절차는 찾지 못했습니다. 켠 뒤에는 같은 네트워크의 누구나 서버를 사용하고 웹 UI에 표시되는 채팅을 읽을 수 있다고 가정하세요. 신뢰할 수 있는 네트워크에서만 켜세요.
+- **아래 답변은 2026년 10월 5일 것으로, 버전 1.1.8을 기준으로 합니다.** 이후 릴리스가 재개되어 일부 내용은 오래되었습니다. 2026년 12월의 두 번째 연락에서 개발자는 모델 정보를 바로잡았습니다. 픽셀 10 이후처럼 기본 지원하는 휴대전화에서 Gemini Nano v4는 더 이상 미리보기가 아닙니다. 또한 웹 UI와 로컬 네트워크 접속을 갖춘 버전 1.9.1을 알려 주었습니다. 두 가지를 확인하고 이 리뷰를 업데이트했습니다.
+- 같은 네트워크의 데스크톱 앱이 휴대전화의 Gemini Nano를 사용할 수 있습니다.
+- 소스에서 비밀번호 확인을 찾지 못했습니다. 신뢰할 수 있는 네트워크에서만 사용하세요.
+- 어시스턴트 모드와 로컬 서버를 갖춘 Gemini Nano 클라이언트
+- 현재로서는 그렇습니다. 최신 버전은 2026년 12월 18일에 나왔습니다.
+- 네, 버전 1.9.0부터 가능합니다. 로컬 서버의 네트워크 접속을 켠 다음 OpenAI 호환 앱을 휴대전화 주소의 포트 11435에 연결하거나 브라우저에서 웹 UI를 여세요.
+- PAIOS는 이제 Gemini Nano를 활용하는 오픈소스 방식 중에서도 야심 찬 앱입니다. 채팅, 이미지, 어시스턴트 창, 도구, 내 네트워크용 서버를 무료 앱 하나에 담았습니다.
+- [PAIOS releases](https://github.com/Puzzaks/PAIOS/releases) — 1.9.1 릴리스 노트와 APK.
+- [PAIOS 1.9.1 서버 소스](https://github.com/Puzzaks/PAIOS/blob/v1.9.1/lib/services/local_ai_server.dart) — 네트워크 바인딩과 엔드포인트.
