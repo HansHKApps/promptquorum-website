@@ -1268,6 +1268,7 @@ const HUB_THEMES: Array<{
       'cognira-review',
       'unsloth-review',
       'llama-factory-review',
+      'onetrainer-review',
       'siyuan-review',
       'logseq-review',
       'hillnote-review',
