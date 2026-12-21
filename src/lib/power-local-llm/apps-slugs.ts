@@ -396,6 +396,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'kotaemon':                               'kotaemon',
   'videolingo':                             'videolingo',
   'witsy':                                  'witsy',
+  'vow-ask-your-files': 'vow-ask-your-files',
   'indie-ingenuity-compass':                'indie-ingenuity-compass',
   'onetrainer':                             'onetrainer',
   'pr-agent':                               'pr-agent',

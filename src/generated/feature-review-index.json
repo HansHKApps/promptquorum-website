@@ -2304,6 +2304,11 @@
     "urlSlug": "witsy-review",
     "url": "/power-local-llm/witsy-review"
   },
+  "vow-ask-your-files": {
+    "cluster": "power-local-llm",
+    "urlSlug": "vow-ask-your-files-review",
+    "url": "/power-local-llm/vow-ask-your-files-review"
+  },
   "indie-ingenuity-compass": {
     "cluster": "power-local-llm",
     "urlSlug": "indie-ingenuity-compass-review",
