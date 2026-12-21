@@ -236,6 +236,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'phosphene':                               'phosphene',
   'llm-radar':                               'llm-radar',
   'docsgpt': 'docsgpt',
+  'notely-voice': 'notely-voice',
   'affine': 'affine',
   'deepchat': 'deepchat',
   'frigate': 'frigate',
