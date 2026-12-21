@@ -458,6 +458,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'videolingo-review': 'videolingo-review',
   'witsy-review': 'witsy-review',
   'vow-ask-your-files-review': 'vow-ask-your-files-review',
+  'indie-ingenuity-compass-review': 'indie-ingenuity-compass-review',
   'onetrainer-review': 'onetrainer-review',
   'pr-agent-review': 'pr-agent-review',
   'fabric-review': 'fabric-review',
