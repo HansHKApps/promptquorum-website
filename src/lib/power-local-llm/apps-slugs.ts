@@ -395,6 +395,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'open-notebook':                          'open-notebook',
   'videolingo':                             'videolingo',
   'pr-agent':                               'pr-agent',
+  'fabric':                                 'fabric',
+  'bolt-diy':                               'bolt-diy',
   'librephotos':                            'librephotos',
 }
 
