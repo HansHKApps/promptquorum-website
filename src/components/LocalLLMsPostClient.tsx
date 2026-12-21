@@ -16,6 +16,7 @@ import { AffiliateSidePanels } from '@/components/affiliate-banner/AffiliateBann
 import { promoMidArticleIndex } from '@/lib/promo/config'
 import { ClusterBanner } from '@/components/ClusterBanner'
 import { AppLink as Link } from '@/components/AppLink'
+import type { DirectoryLink } from '@/lib/power-local-llm/directory-link'
 import { DirectoryBlock } from '@/components/local-ai-directory/DirectoryBlock'
 import { DirectoryPopupLoader } from '@/components/local-ai-directory/DirectoryPopupLoader'
 import type { DirectoryFunnelData } from '@/lib/power-local-llm/directory-funnel'
@@ -51,6 +52,7 @@ interface Props {
   staleBanner?: { label: string; body: string }
   /** Review pages only (see buildDirectoryFunnel): data for the two directory-funnel blocks. */
   directoryFunnel?: DirectoryFunnelData
+  directoryLink?: DirectoryLink
   slug: string
   initialLang?: Language
   articleData: Partial<Record<Language, LLMArticle>>
@@ -944,7 +946,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks }: { sec
   )
 }
 
-function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, directoryFunnel, staleBanner }: Props) {
+function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, directoryFunnel, staleBanner, directoryLink }: Props) {
   const clientLang = useLang(initialLang) as Language
   const lang: Language = clientLang
   const devicePathname = usePathname() ?? ''
@@ -1102,6 +1104,13 @@ function LocalLLMsPostContent({ slug, initialLang, articleData, availableLangs, 
           </div>
         )}
         {directoryFunnel && <DirectoryBlock data={directoryFunnel} position="start" />}
+        {directoryLink && (
+          <p className="mb-6 text-sm">
+            <Link href={directoryLink.href} className="font-medium text-primary underline underline-offset-2 hover:no-underline">
+              {directoryLink.label}
+            </Link>
+          </p>
+        )}
         {directoryFunnel && <DirectoryPopupLoader popup={directoryFunnel.popup} dir={directoryFunnel.dir} />}
 
         {/* Quick Answer Block — AI-crawler-optimized featured snippet */}

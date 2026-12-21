@@ -620,7 +620,7 @@
     "baseline": {
       "impressions": 21738,
       "clicks": 1,
-      "ctr": 0.00004600239212439047,
+      "ctr": 4.600239212439047e-05,
       "period": "last 90 days"
     }
   },
@@ -125242,5 +125242,209 @@
       "t14": "2027-01-03",
       "t28": "2027-01-17"
     }
+  },
+  {
+    "id": "5f4d1238-cf73-45e7-82a7-4625c76e4a81",
+    "slug": "/directory",
+    "date": "2026-12-19T19:25:31.915Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Local LLM Apps & Software Directory: 458 Tools for Running AI Locally (2026)",
+        "new": "Local LLM Apps & Software Directory: 458 Tools for Running AI Locally"
+      }
+    ],
+    "reason": "Year removed from H1 and FAQ heading; static list of all tools",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "6be88df8-9e5e-4879-aa1c-b46e1453bdf3",
+    "slug": "/de/directory",
+    "date": "2026-12-19T19:25:32.058Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Verzeichnis für LLM-Tools & lokale KI-Software: 458 Apps zum lokalen Ausführen (2026)",
+        "new": "Verzeichnis für LLM-Tools & lokale KI-Software: 458 Apps zum lokalen Ausführen"
+      },
+      {
+        "field": "seoTitle",
+        "old": "LLM-Tools für lokale KI: 458 Apps im Vergleich (2026)",
+        "new": "Lokale KI: Software & LLM-Tools – 458 Apps (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Vergleichen Sie 458 LLM-Tools, Apps und Software für lokale KI auf Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware.",
+        "new": "Lokale KI Software im Vergleich: 458 LLM-Tools und Programme für Mac, Windows, Linux, iOS und Android. Filtern nach Lizenz, Preis und Hardware."
+      }
+    ],
+    "reason": "Year removed from H1 and FAQ heading; static list of all tools; title and meta rewritten from 28-day queries",
+    "queries": [
+      "llm tools",
+      "lokale ki software",
+      "llm software",
+      "lokale ki tools",
+      "lokale ki programme"
+    ],
+    "baseline": {
+      "position": 8.96,
+      "impressions": 542,
+      "clicks": 2,
+      "ctr": 0.0036900369003690036,
+      "period": "28d 2026-11-22 to 2026-12-19"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f18b6d68-a6b3-4874-97c1-50e40fb9e0eb",
+    "slug": "/fr/directory",
+    "date": "2026-12-19T19:25:32.205Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Répertoire des logiciels et outils LLM locaux : 458 apps pour exécuter l'IA en local (2026)",
+        "new": "Répertoire des logiciels et outils LLM locaux : 458 apps pour exécuter l'IA en local"
+      }
+    ],
+    "reason": "Year removed from H1 and FAQ heading; static list of all tools",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "55036ea7-a2e2-4131-bbe8-c16c6f462b7f",
+    "slug": "/es/directory",
+    "date": "2026-12-19T19:25:32.344Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "Directorio de herramientas y software de LLM local: 458 apps para ejecutar IA en local (2026)",
+        "new": "Directorio de herramientas y software de LLM local: 458 apps para ejecutar IA en local"
+      }
+    ],
+    "reason": "Year removed from H1 and FAQ heading; static list of all tools",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "d0d32b8f-4e44-43d4-a340-aa7f9b19c2ec",
+    "slug": "/pt/directory",
+    "date": "2026-12-19T19:25:32.479Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "O diretório completo de software de IA e LLM local: 458 apps e ferramentas para executar IA localmente (2026)",
+        "new": "O diretório completo de software de IA e LLM local: 458 apps e ferramentas para executar IA localmente"
+      }
+    ],
+    "reason": "Year removed from H1 and FAQ heading; static list of all tools",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "2c5619f2-2b75-488d-958a-2169743d9778",
+    "slug": "/ja/directory",
+    "date": "2026-12-19T19:25:32.610Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす458のアプリ＆ツール（2026年版）",
+        "new": "ローカルAI・LLMソフトウェア完全ディレクトリ：AIをローカルで動かす458のアプリ＆ツール"
+      }
+    ],
+    "reason": "Year removed from H1 and FAQ heading; static list of all tools",
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "7e20859d-99b5-4a40-8ef2-b5d0317d7a36",
+    "slug": "/ko/directory",
+    "date": "2026-12-19T19:25:32.747Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 458개 앱과 도구 (2026)",
+        "new": "로컬 AI·LLM 소프트웨어 완전 디렉토리: AI를 로컬에서 실행하는 458개 앱과 도구"
+      },
+      {
+        "field": "seoTitle",
+        "old": "로컬 LLM 앱·도구 추천: 458개 비교 (2026)",
+        "new": "로컬 LLM 프로그램·앱 추천: 458개 비교 (2026)"
+      },
+      {
+        "field": "metaDescription",
+        "old": "Mac·Windows·Linux·iOS·Android에서 쓸 수 있는 로컬 LLM 앱과 도구 458개. 사용 사례, 라이선스, 가격, 하드웨어로 필터링해 나에게 맞는 소프트웨어를 찾아보세요.",
+        "new": "로컬 LLM 프로그램과 로컬 AI 앱 458개를 비교하세요. Mac·Windows·Linux·iOS·Android용 앱을 용도, 라이선스, 가격, 하드웨어로 걸러 내 PC에 맞는 것을 찾을 수 있습니다."
+      }
+    ],
+    "reason": "Year removed from H1 and FAQ heading; static list of all tools; title and meta rewritten from 28-day queries",
+    "queries": [
+      "llm 앱 추천",
+      "로컬 llm",
+      "로컬 llm 프로그램",
+      "로컬 llm 비교",
+      "로컬llm 순위"
+    ],
+    "baseline": {
+      "position": 10.15,
+      "impressions": 239,
+      "clicks": 11,
+      "ctr": 0.04602510460251046,
+      "period": "28d 2026-11-22 to 2026-12-19"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "e28840b5-40e5-477a-9d15-f5b95853f268",
+    "slug": "/zh/directory",
+    "date": "2026-12-19T19:25:32.882Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "本地AI工具与LLM应用目录：458款软件，在本地运行AI（2026）",
+        "new": "本地AI工具与LLM应用目录：458款软件，在本地运行AI"
+      },
+      {
+        "field": "seoTitle",
+        "old": "本地AI工具与LLM应用：458款对比（2026）",
+        "new": "本地AI有哪些工具？458款本地模型部署软件（2026）"
+      },
+      {
+        "field": "metaDescription",
+        "old": "对比458款适用于Mac、Windows、Linux、iOS和Android的本地AI工具与LLM应用。按用途、许可证、价格和硬件筛选，找到适合你的软件。",
+        "new": "想知道本地AI有哪些工具？对比458款本地模型部署工具和AI应用，支持Mac、Windows、Linux、iOS和Android，可按用途、许可证、价格和硬件筛选，也能查找Ollama替代方案。"
+      }
+    ],
+    "reason": "Year removed from H1 and FAQ heading; static list of all tools; title and meta rewritten from 28-day queries",
+    "queries": [
+      "本地ai",
+      "本地 ai 工具 使用问题 官方文档",
+      "本地模型部署工具",
+      "地端ai有哪些",
+      "ollama 替代"
+    ],
+    "baseline": {
+      "position": 6.38,
+      "impressions": 545,
+      "clicks": 8,
+      "ctr": 0.014678899082568808,
+      "period": "28d 2026-11-22 to 2026-12-19"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f68816a7-d6ca-425a-b41c-05c376eed9f0",
+    "slug": "/ar/directory",
+    "date": "2026-12-19T19:25:33.011Z",
+    "fields": [
+      {
+        "field": "title",
+        "old": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 458 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً (2026)",
+        "new": "الدليل الشامل لبرامج الذكاء الاصطناعي والنماذج اللغوية المحلية: 458 تطبيقاً وأداة لتشغيل الذكاء الاصطناعي محلياً"
+      }
+    ],
+    "reason": "Year removed from H1 and FAQ heading; static list of all tools",
+    "baseline": null,
+    "deployedAt": null
   }
 ]

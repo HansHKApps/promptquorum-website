@@ -63,6 +63,7 @@ import { CopyButton } from '@/components/CopyButton'
 import toolArticleIndex from '@/generated/tool-article-index.json'
 import { getCalloutLabel } from '@/lib/calloutLabels'
 import { StarIcon } from '@/components/local-ai-directory/icons'
+import type { DirectoryLink } from '@/lib/power-local-llm/directory-link'
 import { DirectoryBlock } from '@/components/local-ai-directory/DirectoryBlock'
 import { DirectoryHero } from '@/components/local-ai-directory/DirectoryHero'
 import { DirectoryPopupLoader } from '@/components/local-ai-directory/DirectoryPopupLoader'
@@ -139,6 +140,8 @@ interface Props {
    * on every non-review article, which therefore renders no block.
    */
   directoryFunnel?: DirectoryFunnelData
+  /** Short link to the directory on selected guides (see review-page-props.ts). */
+  directoryLink?: DirectoryLink
 }
 
 // Section header translations
@@ -1450,7 +1453,7 @@ function SectionBlock({ section, colors, skinCls, id, lang, renderLinks, compare
   )
 }
 
-function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, compareData, categoryLinks, directoryFunnel }: Props) {
+function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs, directorySlot, founderReviewed, staleBanner, compareData, categoryLinks, directoryFunnel, directoryLink }: Props) {
   const devicePathname = usePathname() ?? ''
   const devicePlan = useMemo(() => {
     const a = articleData ? (articleData[lang] ?? articleData['en']) : undefined
@@ -1742,6 +1745,13 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
         })()}
 
         {directoryFunnel && <DirectoryBlock data={directoryFunnel} position="start" />}
+        {directoryLink && (
+          <p className="mb-6 text-sm">
+            <Link href={directoryLink.href} className="font-medium text-primary underline underline-offset-2 hover:no-underline">
+              {directoryLink.label}
+            </Link>
+          </p>
+        )}
         {directoryFunnel && <DirectoryPopupLoader popup={directoryFunnel.popup} dir={directoryFunnel.dir} />}
 
         {/* Quick Answer Block — AI-crawler-optimized featured snippet */}
@@ -1939,6 +1949,8 @@ function PowerLocalLLMPostContent({ slug, lang, ui, articleData, availableLangs,
                 {!hasRelated && <PilotPromoSlot at="P3" />}
                 {!hasRelated && <AffiliateBannerSlot at="AP3" />}
                 {!hasRelated && <AdTestSlot at="P3" />}
+                {/* Reviews without a related-reading section still get the end block (category link). */}
+                {!hasRelated && directoryFunnel && <DirectoryBlock data={directoryFunnel} position="end" />}
               </>
             )
           })()}
