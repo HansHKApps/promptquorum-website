@@ -296,12 +296,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Price": "Free"
           },
           {
-            "App": "[Cherry Studio](/power-local-llm/cherry-studio-ai-desktop-client-2026)",
+            "App": "[Cherry Studio](/local-llms/cherry-studio-ai-desktop-client)",
             "Pick it when": "You want another AGPL desktop client for many providers",
             "Price": "Free"
           },
           {
-            "App": "[Chatbox](/power-local-llm/chatbox-review)",
+            "App": "[Chatbox](/local-llms/chatbox-review)",
             "Pick it when": "You want a GPL-licensed chat client",
             "Price": "Free"
           },
@@ -655,12 +655,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preis": "Kostenlos"
           },
           {
-            "App": "[Cherry Studio](/de/power-local-llm/cherry-studio-ai-desktop-client-2026)",
+            "App": "[Cherry Studio](/de/local-llms/cherry-studio-ai-desktop-client)",
             "Sinnvoll, wenn": "Sie einen weiteren AGPL-Client für viele Anbieter suchen",
             "Preis": "Kostenlos"
           },
           {
-            "App": "[Chatbox](/de/power-local-llm/chatbox-review)",
+            "App": "[Chatbox](/de/local-llms/chatbox-review)",
             "Sinnvoll, wenn": "Sie einen Chat-Client unter GPL wollen",
             "Preis": "Kostenlos"
           },
@@ -1014,12 +1014,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Precio": "Gratis"
           },
           {
-            "App": "[Cherry Studio](/es/power-local-llm/cherry-studio-ai-desktop-client-2026)",
+            "App": "[Cherry Studio](/es/local-llms/cherry-studio-ai-desktop-client)",
             "Elígela si": "buscas otro cliente AGPL para muchos proveedores",
             "Precio": "Gratis"
           },
           {
-            "App": "[Chatbox](/es/power-local-llm/chatbox-review)",
+            "App": "[Chatbox](/es/local-llms/chatbox-review)",
             "Elígela si": "quieres un cliente de chat con licencia GPL",
             "Precio": "Gratis"
           },
@@ -1373,12 +1373,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Prix": "Gratuit"
           },
           {
-            "Application": "[Cherry Studio](/fr/power-local-llm/cherry-studio-ai-desktop-client-2026)",
+            "Application": "[Cherry Studio](/fr/local-llms/cherry-studio-ai-desktop-client)",
             "À choisir si": "vous cherchez un autre client AGPL multi-fournisseurs",
             "Prix": "Gratuit"
           },
           {
-            "Application": "[Chatbox](/fr/power-local-llm/chatbox-review)",
+            "Application": "[Chatbox](/fr/local-llms/chatbox-review)",
             "À choisir si": "vous voulez un client de chat sous licence GPL",
             "Prix": "Gratuit"
           },
@@ -1732,12 +1732,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "料金": "無料"
           },
           {
-            "アプリ": "[Cherry Studio](/ja/power-local-llm/cherry-studio-ai-desktop-client-2026)",
+            "アプリ": "[Cherry Studio](/ja/local-llms/cherry-studio-ai-desktop-client)",
             "向いている場合": "多数の提供元に対応する別のAGPLクライアントを探している",
             "料金": "無料"
           },
           {
-            "アプリ": "[Chatbox](/ja/power-local-llm/chatbox-review)",
+            "アプリ": "[Chatbox](/ja/local-llms/chatbox-review)",
             "向いている場合": "GPLライセンスのチャットクライアントが欲しい",
             "料金": "無料"
           },
@@ -2091,12 +2091,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Preço": "Grátis"
           },
           {
-            "App": "[Cherry Studio](/pt/power-local-llm/cherry-studio-ai-desktop-client-2026)",
+            "App": "[Cherry Studio](/pt/local-llms/cherry-studio-ai-desktop-client)",
             "Escolha quando": "procura outro cliente AGPL para muitos provedores",
             "Preço": "Grátis"
           },
           {
-            "App": "[Chatbox](/pt/power-local-llm/chatbox-review)",
+            "App": "[Chatbox](/pt/local-llms/chatbox-review)",
             "Escolha quando": "quer um cliente de chat com licença GPL",
             "Preço": "Grátis"
           },
@@ -2450,12 +2450,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "السعر": "مجاني"
           },
           {
-            "التطبيق": "[Cherry Studio](/ar/power-local-llm/cherry-studio-ai-desktop-client-2026)",
+            "التطبيق": "[Cherry Studio](/ar/local-llms/cherry-studio-ai-desktop-client)",
             "اختره عندما": "تبحث عن عميل AGPL آخر لمزوّدين كثيرين",
             "السعر": "مجاني"
           },
           {
-            "التطبيق": "[Chatbox](/ar/power-local-llm/chatbox-review)",
+            "التطبيق": "[Chatbox](/ar/local-llms/chatbox-review)",
             "اختره عندما": "تريد عميل دردشة برخصة GPL",
             "السعر": "مجاني"
           },
@@ -2809,12 +2809,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "价格": "免费"
           },
           {
-            "应用": "[Cherry Studio](/zh/power-local-llm/cherry-studio-ai-desktop-client-2026)",
+            "应用": "[Cherry Studio](/zh/local-llms/cherry-studio-ai-desktop-client)",
             "适合的情况": "想找另一款支持多家服务的AGPL客户端",
             "价格": "免费"
           },
           {
-            "应用": "[Chatbox](/zh/power-local-llm/chatbox-review)",
+            "应用": "[Chatbox](/zh/local-llms/chatbox-review)",
             "适合的情况": "想要GPL许可证的聊天客户端",
             "价格": "免费"
           },
@@ -3168,12 +3168,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "가격": "무료"
           },
           {
-            "앱": "[Cherry Studio](/ko/power-local-llm/cherry-studio-ai-desktop-client-2026)",
+            "앱": "[Cherry Studio](/ko/local-llms/cherry-studio-ai-desktop-client)",
             "이럴 때 선택": "여러 제공처를 지원하는 다른 AGPL 클라이언트를 찾을 때",
             "가격": "무료"
           },
           {
-            "앱": "[Chatbox](/ko/power-local-llm/chatbox-review)",
+            "앱": "[Chatbox](/ko/local-llms/chatbox-review)",
             "이럴 때 선택": "GPL 라이선스 채팅 클라이언트를 원할 때",
             "가격": "무료"
           },
