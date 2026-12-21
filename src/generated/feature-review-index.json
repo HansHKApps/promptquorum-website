@@ -2298,5 +2298,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "fabric-review",
     "url": "/power-local-llm/fabric-review"
+  },
+  "bolt-diy": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bolt-diy-review",
+    "url": "/power-local-llm/bolt-diy-review"
   }
 }
