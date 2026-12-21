@@ -1031,6 +1031,7 @@ const HUB_THEMES: Array<{
       'little-coder-review',
       'libredb-studio-review',
       'dyad-review',
+      'bolt-diy-review',
     ],
   },
   {
