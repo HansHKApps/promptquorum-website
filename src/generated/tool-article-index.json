@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 433,
+    "totalCount": 436,
     "capped": true
   },
   "llama.cpp": {
@@ -254,7 +254,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 122,
+    "totalCount": 123,
     "capped": true
   },
   "LocalAI": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 215,
+    "totalCount": 216,
     "capped": true
   },
   "Atomic Chat": {
@@ -1711,6 +1711,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
@@ -1730,14 +1738,6 @@
         "slug": "local-llm-images-video-compared",
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
-        "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-train-operate-compared",
-        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
-        "url": "/power-local-llm/local-llm-train-operate-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
       },
@@ -7338,7 +7338,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 39,
+    "totalCount": 40,
     "capped": true
   },
   "ComfyUI": {
@@ -8515,6 +8515,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-12-21",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "agentic-inbox-review",
         "title": "Agentic Inbox Review: A Self-Hosted Email Client With an AI Agent",
         "url": "/power-local-llm/agentic-inbox-review",
@@ -8535,14 +8543,6 @@
         "title": "LLaMA-Factory Review: Fine-Tune 100+ LLMs via Web UI",
         "url": "/power-local-llm/llama-factory-review",
         "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-train-operate-compared",
-        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
-        "url": "/power-local-llm/local-llm-train-operate-compared",
-        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -10020,6 +10020,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
@@ -10082,14 +10090,6 @@
         "url": "/local-llms/future-of-local-llms",
         "dateModified": "2026-11-28",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-train-operate-compared",
-        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
-        "url": "/power-local-llm/local-llm-train-operate-compared",
-        "dateModified": "2026-11-20",
-        "tier": "about"
       }
     ],
     "totalCount": 18,
@@ -10106,19 +10106,19 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-llm-fine-tuning-framework-2026",
         "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
         "url": "/local-llms/best-llm-fine-tuning-framework",
         "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-train-operate-compared",
-        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
-        "url": "/power-local-llm/local-llm-train-operate-compared",
-        "dateModified": "2026-11-20",
         "tier": "about"
       }
     ],
@@ -13424,7 +13424,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 22,
+    "totalCount": 23,
     "capped": true
   },
   "claude-code-local": {
@@ -14438,6 +14438,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-llm-observability-tools-2026",
         "title": "Best LLM Observability Tool 2026: Langfuse vs LangSmith vs Helicone",
@@ -14451,14 +14459,6 @@
         "title": "Mission Control Review: A Self-Hosted Control Plane for AI Agents",
         "url": "/power-local-llm/mission-control-review",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-train-operate-compared",
-        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
-        "url": "/power-local-llm/local-llm-train-operate-compared",
-        "dateModified": "2026-11-20",
         "tier": "about"
       },
       {
@@ -14653,18 +14653,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlx-serve-review",
-        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
-        "url": "/power-local-llm/mlx-serve-review",
-        "dateModified": "2026-12-11",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-12-21",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-train-operate-compared",
-        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
-        "url": "/power-local-llm/local-llm-train-operate-compared",
-        "dateModified": "2026-11-20",
+        "slug": "mlx-serve-review",
+        "title": "mlx-serve Review: Native Zig Inference Server for Apple Silicon",
+        "url": "/power-local-llm/mlx-serve-review",
+        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -14843,6 +14843,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-12-21",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "msty-go-review-2026",
         "title": "Msty Go Review: Msty's Local-First AI Agent",
         "url": "/power-local-llm/msty-go-review",
@@ -14855,14 +14863,6 @@
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
         "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-train-operate-compared",
-        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
-        "url": "/power-local-llm/local-llm-train-operate-compared",
-        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -15138,6 +15138,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-12-21",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
@@ -15198,14 +15206,6 @@
         "slug": "cline-review",
         "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
         "url": "/power-local-llm/cline-review",
-        "dateModified": "2026-12-20",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "conduit-review",
-        "title": "Conduit Review: Mobile Client for Open WebUI and Your Own Models",
-        "url": "/power-local-llm/conduit-review",
         "dateModified": "2026-12-20",
         "tier": "mentioned"
       }
@@ -19187,6 +19187,142 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "OneTrainer": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "onetrainer-review",
+        "title": "OneTrainer Review: Train Image LoRAs on Your Own GPU",
+        "url": "/power-local-llm/onetrainer-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-train-operate-compared",
+        "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
+        "url": "/power-local-llm/local-llm-train-operate-compared",
+        "dateModified": "2026-12-21",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "PR-Agent": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pr-agent-review",
+        "title": "PR-Agent Review: Open-Source AI Pull Request Reviewer",
+        "url": "/power-local-llm/pr-agent-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-ai-code-review-vs-coderabbit-2026",
+        "title": "Local AI Code Review vs. CodeRabbit: Is DIY Worth It?",
+        "url": "/local-llms/local-ai-code-review-vs-coderabbit",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Fabric": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "fabric-review",
+        "title": "Fabric Review: AI Prompt Patterns in Your Terminal",
+        "url": "/power-local-llm/fabric-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "enterprise-gpu-server-buying-guide-2026",
+        "title": "Best Enterprise GPU Servers 2026: Dell vs HPE vs Lenovo vs Supermicro",
+        "url": "/local-llms/enterprise-gpu-server-buying-guide",
+        "dateModified": "2026-11-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "renting-gpu-cloud-vs-buying-on-prem-enterprise-ai",
+        "title": "Renting GPU Cloud vs Buying On-Prem Hardware for Enterprise AI (2026)",
+        "url": "/local-llms/renting-gpu-cloud-vs-buying-on-prem-enterprise-ai",
+        "dateModified": "2026-11-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x2-local-ai-workstation",
+        "title": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
+        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "microsoft-agent-framework-review",
+        "title": "Microsoft Agent Framework Review: Features, Pricing, Alternatives",
+        "url": "/power-local-llm/microsoft-agent-framework-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 9,
+    "capped": false
+  },
+  "bolt.diy": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "bolt-diy-review",
+        "title": "bolt.diy Review: AI Web App Builder With Local Model Support",
+        "url": "/power-local-llm/bolt-diy-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   }
 }
