@@ -19,15 +19,15 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 const L = {
-  en: { hl: ['Local chat app for open models', 'Web search and browser control', 'Free plan, Windows and Mac'], price: 'Price', priceV: 'Free plan', lic: 'License', licV: 'Not stated', plat: 'Platforms', platV: 'Win · Mac (Apple Silicon)', footer: 'PromptQuorum Guide' },
-  de: { hl: ['Lokale Chat-App für offene Modelle', 'Websuche und Browsersteuerung', 'Gratis-Tarif, Windows und Mac'], price: 'Preis', priceV: 'Gratis-Tarif', lic: 'Lizenz', licV: 'Nicht angegeben', plat: 'Plattformen', platV: 'Win · Mac (Apple Silicon)', footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['Appli de chat locale, modèles ouverts', 'Recherche web et contrôle du navigateur', 'Offre gratuite, Windows et Mac'], price: 'Prix', priceV: 'Offre gratuite', lic: 'Licence', licV: 'Non indiquée', plat: 'Plateformes', platV: 'Win · Mac (Apple Silicon)', footer: 'Guide PromptQuorum' },
-  es: { hl: ['App de chat local para modelos abiertos', 'Búsqueda web y control del navegador', 'Plan gratis, Windows y Mac'], price: 'Precio', priceV: 'Plan gratis', lic: 'Licencia', licV: 'No indicada', plat: 'Plataformas', platV: 'Win · Mac (Apple Silicon)', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['オープンモデル向けローカルチャット', 'Web検索とブラウザ操作', '無料プラン・Windows / Mac'], price: '価格', priceV: '無料プランあり', lic: 'ライセンス', licV: '記載なし', plat: '対応プラットフォーム', platV: 'Win · Mac (Apple Silicon)', footer: 'PromptQuorumガイド' },
-  zh: { hl: ['面向开源模型的本地聊天应用', '网页搜索与浏览器控制', '免费方案，Windows 与 Mac'], price: '价格', priceV: '有免费方案', lic: '许可证', licV: '未说明', plat: '支持平台', platV: 'Win · Mac (Apple Silicon)', footer: 'PromptQuorum 指南' },
-  pt: { hl: ['App de chat local para modelos abertos', 'Busca na web e controle do navegador', 'Plano grátis, Windows e Mac'], price: 'Preço', priceV: 'Plano grátis', lic: 'Licença', licV: 'Não informada', plat: 'Plataformas', platV: 'Win · Mac (Apple Silicon)', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['تطبيق دردشة محلي للنماذج المفتوحة', 'بحث على الويب وتحكم بالمتصفح', 'خطة مجانية وإصدارات لنظامين'], price: 'السعر', priceV: 'خطة مجانية', lic: 'الترخيص', licV: 'غير مذكور', plat: 'المنصات', platV: 'Win · Mac (Apple Silicon)', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['오픈 모델용 로컬 채팅 앱', '웹 검색과 브라우저 제어', '무료 플랜, Windows·Mac'], price: '가격', priceV: '무료 플랜', lic: '라이선스', licV: '명시 없음', plat: '플랫폼', platV: 'Win · Mac (Apple Silicon)', footer: 'PromptQuorum 가이드' },
+  en: { hl: ['Local chat app for open models', 'Web search and browser control', 'Free plan, desktop and Android'], price: 'Price', priceV: 'Free plan', lic: 'License', licV: 'Proprietary', plat: 'Platforms', platV: 'Win · Mac · Linux · Android', footer: 'PromptQuorum Guide' },
+  de: { hl: ['Lokale Chat-App für offene Modelle', 'Websuche und Browsersteuerung', 'Gratis-Tarif, Desktop und Android'], price: 'Preis', priceV: 'Gratis-Tarif', lic: 'Lizenz', licV: 'Proprietär', plat: 'Plattformen', platV: 'Win · Mac · Linux · Android', footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['Appli de chat locale, modèles ouverts', 'Recherche web et contrôle du navigateur', 'Offre gratuite, ordinateur et Android'], price: 'Prix', priceV: 'Offre gratuite', lic: 'Licence', licV: 'Propriétaire', plat: 'Plateformes', platV: 'Win · Mac · Linux · Android', footer: 'Guide PromptQuorum' },
+  es: { hl: ['App de chat local para modelos abiertos', 'Búsqueda web y control del navegador', 'Plan gratis, escritorio y Android'], price: 'Precio', priceV: 'Plan gratis', lic: 'Licencia', licV: 'Propietaria', plat: 'Plataformas', platV: 'Win · Mac · Linux · Android', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['オープンモデル向けローカルチャット', 'Web検索とブラウザ操作', '無料プラン・PCとAndroid'], price: '価格', priceV: '無料プランあり', lic: 'ライセンス', licV: 'プロプライエタリ', plat: '対応プラットフォーム', platV: 'Win · Mac · Linux · Android', footer: 'PromptQuorumガイド' },
+  zh: { hl: ['面向开源模型的本地聊天应用', '网页搜索与浏览器控制', '免费方案，桌面与 Android'], price: '价格', priceV: '有免费方案', lic: '许可证', licV: '专有', plat: '支持平台', platV: 'Win · Mac · Linux · Android', footer: 'PromptQuorum 指南' },
+  pt: { hl: ['App de chat local para modelos abertos', 'Busca na web e controle do navegador', 'Plano grátis, desktop e Android'], price: 'Preço', priceV: 'Plano grátis', lic: 'Licença', licV: 'Proprietária', plat: 'Plataformas', platV: 'Win · Mac · Linux · Android', footer: 'Guia PromptQuorum' },
+  ar: { hl: ['تطبيق دردشة محلي للنماذج المفتوحة', 'بحث على الويب وتحكم بالمتصفح', 'خطة مجانية للحاسوب والهاتف'], price: 'السعر', priceV: 'خطة مجانية', lic: 'الترخيص', licV: 'ملكية خاصة', plat: 'المنصات', platV: 'Win · Mac · Linux · Android', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['오픈 모델용 로컬 채팅 앱', '웹 검색과 브라우저 제어', '무료 플랜, PC·Android'], price: '가격', priceV: '무료 플랜', lic: '라이선스', licV: '독점', plat: '플랫폼', platV: 'Win · Mac · Linux · Android', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0
