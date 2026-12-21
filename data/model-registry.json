@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-20",
   "models": [
     {
       "company": "Supersonic Labs",
@@ -1336,11 +1336,11 @@
       "model": "GLM-5.3",
       "type": "open-weight",
       "release_date": null,
-      "status": "current",
-      "superseded_by": null,
+      "status": "superseded",
+      "superseded_by": "GLM-5.4",
       "source_url": "https://github.com/zai-org/GLM-5",
-      "verified_date": "2026-09-14",
-      "notes": "Z.ai's own README lists GLM-5.3 (and a GLM-5.3-Flash variant) ahead of GLM-5.2, citing a '50% improvement over GLM-5.2' on complex coding and long-horizon tasks. AWS Bedrock's Z.AI catalog still only lists GLM 4.7 / GLM 4.7 Flash / GLM 5 (plain) as of this check — expected cloud-host lag, consistent with this family's established pattern. Re-confirmed current 2026-09-14, no newer GLM version found."
+      "verified_date": "2026-12-20",
+      "notes": "Z.ai's own README lists GLM-5.3 (and a GLM-5.3-Flash variant) ahead of GLM-5.2, citing a '50% improvement over GLM-5.2' on complex coding and long-horizon tasks. Superseded by GLM-5.4 (Loop Transformer architecture) per docs.z.ai and AWS Bedrock model catalog (2026-12-20 check)."
     },
     {
       "company": "Zhipu AI / Z.ai",
@@ -1348,11 +1348,23 @@
       "model": "GLM-5.3-Flash",
       "type": "open-weight",
       "release_date": null,
+      "status": "superseded",
+      "superseded_by": "GLM-5.4",
+      "source_url": "https://github.com/zai-org/GLM-5",
+      "verified_date": "2026-12-20",
+      "notes": "320B total / 18B active params per Z.ai's own README, a newly redesigned hybrid sparse/linear-attention architecture (not just a post-training refresh like GLM-5.3 over GLM-5.2). Superseded by GLM-5.4 per docs.z.ai and AWS Bedrock model catalog (2026-12-20 check)."
+    },
+    {
+      "company": "Zhipu AI / Z.ai",
+      "family": "GLM",
+      "model": "GLM-5.4",
+      "type": "open-weight",
+      "release_date": null,
       "status": "current",
       "superseded_by": null,
-      "source_url": "https://github.com/zai-org/GLM-5",
-      "verified_date": "2026-09-14",
-      "notes": "320B total / 18B active params per Z.ai's own README, a newly redesigned hybrid sparse/linear-attention architecture (not just a post-training refresh like GLM-5.3 over GLM-5.2). Added 2026-09-14; no current site mentions found this cycle."
+      "source_url": "https://docs.z.ai/models/glm-5-4",
+      "verified_date": "2026-12-20",
+      "notes": "New 'Loop Transformer' architecture: reuses 28 layers across two iterations (effectively 56 transformer passes per forward call) rather than duplicating weights. 1M-token context. Supersedes GLM-5.3 and GLM-5.3-Flash per docs.z.ai and AWS Bedrock Z.AI model catalog (2026-12-20 fetch). Exact release date not published at time of verification; release_date left null until confirmed."
     },
     {
       "company": "Moonshot AI",
@@ -2099,6 +2111,30 @@
       "notes": "Next-generation Devstral coding model family; Devstral Small 2 is the 24B open-weight sibling of the larger 123B Devstral 2, deployable on consumer hardware."
     },
     {
+      "company": "Mistral AI",
+      "family": "Mistral",
+      "model": "Mistral 5 Nano",
+      "type": "open-weight",
+      "release_date": "2026-12-17",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://mistral.ai/news/mistral-5-nemo-chonk",
+      "verified_date": "2026-12-20",
+      "notes": "Also branded NemoChonk-Nano-95B-A7B-Preview (joint pretraining with NVIDIA Nemotron Coalition). 95.2B total / 6.7B active MoE parameters, 1M-token context, multimodal (text + image). Licensed under 'Mistral 5 Ecosystem Open-Weight License' (modified MIT; organizations with annual revenue >$1B require a separate commercial agreement). HuggingFace model card shows an erroneous 'Release Date: December 17, 2024' — actual release confirmed December 17, 2026 from the mistral.ai announcement."
+    },
+    {
+      "company": "Mistral AI",
+      "family": "Mistral",
+      "model": "Mistral 5 Flash",
+      "type": "open-weight",
+      "release_date": "2026-12-17",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://mistral.ai/news/mistral-5-nemo-chonk",
+      "verified_date": "2026-12-20",
+      "notes": "Also branded NemoChonk-Flash-422B-A24B-Preview (joint pretraining with NVIDIA Nemotron Coalition). 422.1B total / 24.1B active MoE parameters, 1M-token context, multimodal (text + image). Same 'Mistral 5 Ecosystem Open-Weight License' as Mistral 5 Nano (modified MIT; >$1B-revenue organizations require separate commercial agreement). Positioned as the mid-tier offering in the Mistral 5 lineup."
+    },
+    {
       "company": "Allen Institute for AI (AI2)",
       "family": "OLMo",
       "model": "OLMo 3",
@@ -2284,11 +2320,23 @@
       "model": "DeepSeek-V4.1-Flash-1017",
       "type": "open-weight",
       "release_date": "2026-10-17",
+      "status": "superseded",
+      "superseded_by": "DeepSeek-V4.1-Flash-1214",
+      "source_url": "https://api-docs.deepseek.com/quick_start/your_first_api_call",
+      "verified_date": "2026-12-20",
+      "notes": "Previously served the deepseek-flash API alias. Superseded by DeepSeek-V4.1-Flash-1214 (Dec 14, 2026 snapshot) per DeepSeek's own API docs. Naming follows DeepSeek's snapshot convention (date suffix = Oct 17, 2026)."
+    },
+    {
+      "company": "DeepSeek",
+      "family": "DeepSeek",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "type": "open-weight",
+      "release_date": "2026-12-14",
       "status": "current",
       "superseded_by": null,
       "source_url": "https://api-docs.deepseek.com/quick_start/your_first_api_call",
-      "verified_date": "2026-11-09",
-      "notes": "Now serves the deepseek-flash API alias, replacing DeepSeek V4-Flash. Per DeepSeek's own API docs (2026-11-09 fetch); naming follows DeepSeek's snapshot convention (date suffix = Oct 17, 2026). Weights distribution (license/HF/ModelScope) not independently confirmed this cycle -- verify before citing license terms."
+      "verified_date": "2026-12-20",
+      "notes": "December 14, 2026 snapshot of the DeepSeek-V4.1-Flash series; now serves the deepseek-flash API alias, replacing the Oct-17 snapshot. Naming follows DeepSeek's snapshot convention (date suffix = Dec 14, 2026). Same model family / architecture as V4.1-Flash-1017; weights distribution (license/HF/ModelScope) not independently confirmed this cycle — verify before citing license terms."
     },
     {
       "company": "Mistral AI",
@@ -4029,6 +4077,18 @@
       "source_url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
       "verified_date": "2026-11-22",
       "notes": "Adapted from Gemini 4 Carbon; safety evaluated against Hydrogen (comparable) and Argon (no material capability change, Argon critical-capability determination carried forward). Full Safety & Security Report pending at verification time."
+    },
+    {
+      "company": "Google DeepMind",
+      "family": "Gemini",
+      "model": "Gemini Helium",
+      "type": "closed",
+      "release_date": "2026-12-18",
+      "status": "current",
+      "superseded_by": null,
+      "source_url": "https://aistudio.google.com/docs/models",
+      "verified_date": "2026-12-20",
+      "notes": "Adapted from Gemini 4 Hydrogen; 1M-token context, 64K max output tokens, multimodal (text, images, audio, video input). Knowledge cutoff March 2026. Announced December 18, 2026 per Google AI Studio models page. Gemini Titanium listed on the same page but model card URL returned HTTP 404 at time of verification — not added until confirmable."
     },
     {
       "company": "Alibaba / Qwen",
