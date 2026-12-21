@@ -254,6 +254,7 @@ https://www.promptquorum.com/power-local-llm/aiclient2api-review
 https://www.promptquorum.com/power-local-llm/aider-review
 https://www.promptquorum.com/power-local-llm/aiko-review
 https://www.promptquorum.com/power-local-llm/airi-review
+https://www.promptquorum.com/power-local-llm/aloe-scribe-review
 https://www.promptquorum.com/power-local-llm/alpaca-review
 https://www.promptquorum.com/power-local-llm/amd-gaia-review
 https://www.promptquorum.com/power-local-llm/amical-review
@@ -323,6 +324,7 @@ https://www.promptquorum.com/power-local-llm/bmo-chatbot-review
 https://www.promptquorum.com/power-local-llm/bobe-hands-on-test
 https://www.promptquorum.com/power-local-llm/bobe-review
 https://www.promptquorum.com/power-local-llm/bodega-one-code-review
+https://www.promptquorum.com/power-local-llm/bolt-diy-review
 https://www.promptquorum.com/power-local-llm/boltai-review
 https://www.promptquorum.com/power-local-llm/browser-use-review
 https://www.promptquorum.com/power-local-llm/browseros-review
@@ -405,6 +407,7 @@ https://www.promptquorum.com/power-local-llm/exllamav2-explained
 https://www.promptquorum.com/power-local-llm/exo-review
 https://www.promptquorum.com/power-local-llm/exprism-review
 https://www.promptquorum.com/power-local-llm/fablecut-review
+https://www.promptquorum.com/power-local-llm/fabric-review
 https://www.promptquorum.com/power-local-llm/facet-review
 https://www.promptquorum.com/power-local-llm/farfalle-review
 https://www.promptquorum.com/power-local-llm/faster-whisper-review
@@ -450,6 +453,7 @@ https://www.promptquorum.com/power-local-llm/idefics-review
 https://www.promptquorum.com/power-local-llm/iimagine-desktop-review
 https://www.promptquorum.com/power-local-llm/immich-review
 https://www.promptquorum.com/power-local-llm/inbox-zero-review
+https://www.promptquorum.com/power-local-llm/indie-ingenuity-compass-review
 https://www.promptquorum.com/power-local-llm/intentkit-review
 https://www.promptquorum.com/power-local-llm/invokeai-review
 https://www.promptquorum.com/power-local-llm/izwi-review
@@ -464,6 +468,7 @@ https://www.promptquorum.com/power-local-llm/kilo-code-review
 https://www.promptquorum.com/power-local-llm/kition-review
 https://www.promptquorum.com/power-local-llm/koboldcpp-review
 https://www.promptquorum.com/power-local-llm/kokoro-vs-elevenlabs
+https://www.promptquorum.com/power-local-llm/kotaemon-review
 https://www.promptquorum.com/power-local-llm/krita-ai-diffusion-review
 https://www.promptquorum.com/power-local-llm/kruvo-review
 https://www.promptquorum.com/power-local-llm/kserve-review
@@ -625,6 +630,7 @@ https://www.promptquorum.com/power-local-llm/omlx-review
 https://www.promptquorum.com/power-local-llm/on-device-ai-review
 https://www.promptquorum.com/power-local-llm/on-device-ai-translator-review
 https://www.promptquorum.com/power-local-llm/on-device-llm-review
+https://www.promptquorum.com/power-local-llm/onetrainer-review
 https://www.promptquorum.com/power-local-llm/onyx-review
 https://www.promptquorum.com/power-local-llm/open-felix-review
 https://www.promptquorum.com/power-local-llm/open-generative-ai-review
@@ -682,6 +688,7 @@ https://www.promptquorum.com/power-local-llm/pocket-ai-review
 https://www.promptquorum.com/power-local-llm/pocketbot-review
 https://www.promptquorum.com/power-local-llm/pocketpal-ai-review
 https://www.promptquorum.com/power-local-llm/pooled-review
+https://www.promptquorum.com/power-local-llm/pr-agent-review
 https://www.promptquorum.com/power-local-llm/presenton-review
 https://www.promptquorum.com/power-local-llm/private-llm-review
 https://www.promptquorum.com/power-local-llm/private-mind-review
@@ -796,8 +803,10 @@ https://www.promptquorum.com/power-local-llm/vlm-video-analytics-drones-edge
 https://www.promptquorum.com/power-local-llm/voice-ai-writers-cloud-vs-local
 https://www.promptquorum.com/power-local-llm/voice-assistant-local-mobile-offline
 https://www.promptquorum.com/power-local-llm/voicebox-review
+https://www.promptquorum.com/power-local-llm/voicely-review
 https://www.promptquorum.com/power-local-llm/voicestudio-review
 https://www.promptquorum.com/power-local-llm/vostlinx-review
+https://www.promptquorum.com/power-local-llm/vow-ask-your-files-review
 https://www.promptquorum.com/power-local-llm/voxa-review
 https://www.promptquorum.com/power-local-llm/vultr-digitalocean-upcloud-gpu-cloud
 https://www.promptquorum.com/power-local-llm/wafflenote-review
@@ -813,6 +822,7 @@ https://www.promptquorum.com/power-local-llm/whisper-notes-review
 https://www.promptquorum.com/power-local-llm/whispy-review
 https://www.promptquorum.com/power-local-llm/willow-inference-server-review
 https://www.promptquorum.com/power-local-llm/windsurf-review
+https://www.promptquorum.com/power-local-llm/witsy-review
 https://www.promptquorum.com/power-local-llm/xberg-review
 https://www.promptquorum.com/power-local-llm/xtts-v2-review
 https://www.promptquorum.com/power-local-llm/yovoice-review
