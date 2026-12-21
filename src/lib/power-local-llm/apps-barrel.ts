@@ -477,6 +477,7 @@ import { app as app_pyvideotrans } from './apps/pyvideotrans'
 import { app as app_videolingo } from './apps/videolingo'
 import { app as app_witsy } from './apps/witsy'
 import { app as app_aloe_scribe } from './apps/aloe-scribe'
+import { app as app_voicely } from './apps/voicely'
 import { app as app_vow_ask_your_files } from './apps/vow-ask-your-files'
 import { app as app_indie_ingenuity_compass } from './apps/indie-ingenuity-compass'
 import { app as app_onetrainer } from './apps/onetrainer'
@@ -950,6 +951,7 @@ export const localAiApps: ToolRecord[] = [
   app_videolingo,
   app_witsy,
   app_aloe_scribe,
+  app_voicely,
   app_vow_ask_your_files,
   app_indie_ingenuity_compass,
   app_onetrainer,

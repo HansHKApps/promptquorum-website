@@ -1364,6 +1364,7 @@ const HUB_THEMES: Array<{
       'aquavoice-review',
       'meetily-review',
       'aloe-scribe-review',
+      'voicely-review',
       'anarlog-review',
       'humla-review',
       'perfect-memory-review',
