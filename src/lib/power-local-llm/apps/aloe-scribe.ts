@@ -2,7 +2,7 @@
 // Added 2026-12-21 from a maker email (not hands-on tested; no license accepted or used). Facts read 2026-12-21 from
 // aloescribe.ai (home, privacy, security, terms, buy, refunds, vs-meetily) and github.com/aloescribe/aloescribe.
 // local: recording, transcription and summaries run on the device; an own summary server or MCP AI app is opt-in.
-// Closed source. The buy page said on 2026-12-21 that licences were not on sale yet.
+// Closed source. 2026-12-21 maker reply (Vince): licences on sale via Polar; 25 European transcription languages (also security.html); summaries English; NVIDIA PCs use English-only Whisper.
 // HQ: Aloe Scribe LLC, Colorado (terms.html). Last upstream update 2026-12-16 (v1.4.9). Stale warning OFF.
 
 import type { ToolRecord } from './types'
@@ -46,8 +46,8 @@ export const app: ToolRecord = {
     version: '1.4.9',
     versionSourceUrl: 'https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9',
   },
-  compare: { realtime: true, speakerLabels: true, cpuUsable: true },
-  verdict: 'Best for Mac or Windows users who want bot-free meeting notes processed on their own computer with bundled models; limited by closed source, no Linux version, a paid licence after 10 meetings, and by PromptQuorum not having tested it.',
+  compare: { languages: 25, realtime: true, speakerLabels: true, cpuUsable: true },
+  verdict: 'Best for Mac or Windows users who want bot-free meeting notes processed on their own computer with bundled models; limited by closed source, no Linux version, a paid licence after 10 meetings, English-only summaries (per the maker), and by PromptQuorum not having tested it.',
   lastVerifiedDate: '2026-12-21',
   lastUpstreamUpdate: '2026-12-16',
   lastUpstreamUpdateSource: 'https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9',
