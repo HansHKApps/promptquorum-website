@@ -2299,6 +2299,11 @@
     "urlSlug": "videolingo-review",
     "url": "/power-local-llm/videolingo-review"
   },
+  "witsy": {
+    "cluster": "power-local-llm",
+    "urlSlug": "witsy-review",
+    "url": "/power-local-llm/witsy-review"
+  },
   "onetrainer": {
     "cluster": "power-local-llm",
     "urlSlug": "onetrainer-review",
