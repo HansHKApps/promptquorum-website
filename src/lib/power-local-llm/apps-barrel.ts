@@ -474,6 +474,7 @@ import { app as app_local_ai_nuracode } from './apps/local-ai-nuracode'
 import { app as app_rowboat } from './apps/rowboat'
 import { app as app_pyvideotrans } from './apps/pyvideotrans'
 import { app as app_videolingo } from './apps/videolingo'
+import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 
 export const localAiApps: ToolRecord[] = [
@@ -939,6 +940,7 @@ export const localAiApps: ToolRecord[] = [
   app_rowboat,
   app_pyvideotrans,
   app_videolingo,
+  app_fabric,
   app_bolt_diy,
 ]
 
