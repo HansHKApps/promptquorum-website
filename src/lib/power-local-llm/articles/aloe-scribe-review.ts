@@ -106,11 +106,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Transcription uses Parakeet; Windows has Whisper as a backup for other languages.",
+          "Transcription uses Parakeet for 25 European languages; Windows has an English-only Whisper backup.",
           "Summaries use a Gemma or Qwen model sized to the computer’s memory.",
           "Names voices and recognises them again in later meetings.",
           "Includes search with cited answers and a read-only MCP server.",
-          "Version 1.4.9 was released in December 2026."
+          "Version 1.4.9 was released in December 2026.",
+          "According to the maker, summaries are written in English."
         ]
       },
       "getIt": {
@@ -145,7 +146,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[aloescribe.ai/buy](https://aloescribe.ai/buy.html)"
           }
         ],
-        "note": "On December 21, 2026 the buy page said licences were not on sale yet and offered a waitlist, although the home page already linked to it for buying. Check the page before planning around a purchase."
+        "note": "Founding licences are on sale through Polar at $29.99, checked December 21, 2026."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -202,6 +203,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What Aloe Scribe Does",
         "content": [
           "**Aloe Scribe records the microphone and the call audio as separate channels, shows a live transcript and writes a summary with decisions, action items and open questions.** Notes are plain Markdown files in a folder you choose.",
+          "Action items from all meetings go on one board with owners, everyone on a call gets a contact page, and notes are filed by client or marked internal.",
           "The maker says setup picks the summary model your memory can hold, from a large Gemma 4 model down to a 4B model on smaller laptops. On PCs with built-in graphics, the maker says it times several ways of running the model while idle, keeps the fastest one that leaves room for a video call, and steps down if a call takes graphics memory mid-summary. As a maker figure: a 15-minute meeting summarized in about 73 seconds on a Radeon 780M mini PC. PromptQuorum has not measured any of this.",
           "System requirements on the website: macOS 13 or newer on Apple Silicon, or Windows 10 or 11 on a CPU with AVX2 and at least four cores. 16 GB of RAM is recommended, and more for the high-quality summary tier."
         ]
@@ -239,7 +241,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Function": "Buying a licence",
-            "Where it runs": "Polar; the maker also lists Supabase and Resend"
+            "Where it runs": "Polar; Supabase and Resend handle licence and email details"
           }
         ],
         "items": [
@@ -305,7 +307,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which languages does it transcribe?",
-            "a": "The pages read for this review give no list. Try your language during the free meetings."
+            "a": "The maker lists 25 European languages with Parakeet TDT v3: Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish, Swedish and Ukrainian. Windows PCs with an NVIDIA card use Whisper, which is English only. Summaries are written in English."
           },
           {
             "q": "Can I use Ollama or LM Studio?",
@@ -318,7 +320,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "Aloe Scribe’s case is convenience: models come with the app, the summary model is matched to the computer, and there is a Windows build alongside the Mac one.",
-          "Weigh that against closed source, no Linux version and a paid licence after the trial. The privacy statements are the maker’s; PromptQuorum has not tested the app."
+          "Weigh that against closed source, no Linux version and a paid licence after the trial. The privacy statements are the maker’s; PromptQuorum has not tested the app.",
+          "Check the languages first: summaries are in English, and the maker says Windows PCs with an NVIDIA card transcribe English only."
         ]
       },
       "sources": {
@@ -329,7 +332,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Security](https://aloescribe.ai/security.html): what the app does and sends.",
           "[Privacy](https://aloescribe.ai/privacy.html): data handling.",
           "[Terms](https://aloescribe.ai/terms.html): company and licence terms.",
-          "[Buy](https://aloescribe.ai/buy.html): licence sales status.",
+          "[Buy](https://aloescribe.ai/buy.html): licence price and seller.",
           "[Aloe Scribe vs Meetily](https://aloescribe.ai/vs-meetily.html): the maker’s comparison.",
           "[GitHub README](https://github.com/aloescribe/aloescribe): models and repository contents.",
           "[Release 1.4.9](https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9): version and release date."
@@ -443,11 +446,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Die Transkription nutzt Parakeet; unter Windows dient Whisper als Ausweichmodell für weitere Sprachen.",
+          "Die Transkription nutzt Parakeet für 25 europäische Sprachen; unter Windows gibt es als Ausweichmodell Whisper, nur für Englisch.",
           "Zusammenfassungen erzeugt ein Gemma- oder Qwen-Modell passend zum Arbeitsspeicher.",
           "Benennt Stimmen und erkennt sie in späteren Meetings wieder.",
           "Mit Suche samt belegten Antworten und einem MCP-Server nur zum Lesen.",
-          "Version 1.4.9 erschien im Dezember 2026."
+          "Version 1.4.9 erschien im Dezember 2026.",
+          "Laut Hersteller werden die Zusammenfassungen auf Englisch geschrieben."
         ]
       },
       "getIt": {
@@ -482,7 +486,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[aloescribe.ai/buy](https://aloescribe.ai/buy.html)"
           }
         ],
-        "note": "Am 21. Dezember 2026 stand auf der Kaufseite, Lizenzen seien noch nicht erhältlich, mit Warteliste, obwohl die Startseite schon zum Kauf dorthin verlinkte. Prüfen Sie die Seite vor einer Planung."
+        "note": "Gründerlizenzen werden über Polar für 29,99 $ verkauft, geprüft am 21. Dezember 2026."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -539,6 +543,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was Aloe Scribe macht",
         "content": [
           "**Aloe Scribe nimmt Mikrofon und Gesprächston als getrennte Kanäle auf, zeigt ein Live-Transkript und schreibt eine Zusammenfassung mit Entscheidungen, Aufgaben und offenen Fragen.** Die Notizen sind Markdown-Dateien in einem Ordner Ihrer Wahl.",
+          "Aufgaben aus allen Meetings landen mit Verantwortlichen auf einer Tafel, jede Person im Gespräch erhält eine Kontaktseite, und Notizen werden nach Kunde abgelegt oder als intern markiert.",
           "Laut Hersteller wählt die Einrichtung das Zusammenfassungsmodell nach Arbeitsspeicher, vom großen Gemma-4-Modell bis zu einem 4B-Modell auf kleineren Notebooks. Auf PCs mit integrierter Grafik misst die App laut Hersteller im Leerlauf mehrere Ausführungswege, behält den schnellsten, der Platz für einen Videoanruf lässt, und schaltet herunter, wenn ein Anruf mitten in der Zusammenfassung Grafikspeicher belegt. Herstellerangabe: ein 15-minütiges Meeting in etwa 73 Sekunden auf einem Mini-PC mit Radeon 780M. PromptQuorum hat nichts davon gemessen.",
           "Systemanforderungen laut Website: macOS 13 oder neuer auf Apple Silicon oder Windows 10 oder 11 mit AVX2-fähiger CPU und mindestens vier Kernen. Empfohlen sind 16 GB RAM, für die hochwertige Stufe mehr."
         ]
@@ -576,7 +581,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Funktion": "Lizenzkauf",
-            "Wo sie läuft": "Polar; dazu nennt der Hersteller Supabase und Resend"
+            "Wo sie läuft": "Polar; Supabase und Resend verarbeiten Lizenz- und E-Mail-Daten"
           }
         ],
         "items": [
@@ -642,7 +647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche Sprachen werden transkribiert?",
-            "a": "Die für diesen Test gelesenen Seiten nennen keine Liste. Probieren Sie Ihre Sprache in den Gratis-Meetings aus."
+            "a": "Der Hersteller nennt 25 europäische Sprachen mit Parakeet TDT v3: Bulgarisch, Kroatisch, Tschechisch, Dänisch, Niederländisch, Englisch, Estnisch, Finnisch, Französisch, Deutsch, Griechisch, Ungarisch, Italienisch, Lettisch, Litauisch, Maltesisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Slowakisch, Slowenisch, Spanisch, Schwedisch und Ukrainisch. Windows-PCs mit NVIDIA-Karte nutzen Whisper, nur für Englisch. Zusammenfassungen erscheinen auf Englisch."
           },
           {
             "q": "Kann ich Ollama oder LM Studio nutzen?",
@@ -655,7 +660,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Fazit",
         "content": [
           "Für Aloe Scribe spricht die Bequemlichkeit: Die Modelle kommen mit der App, das Zusammenfassungsmodell wird auf den Rechner abgestimmt, und neben der Mac-Version gibt es eine für Windows.",
-          "Dagegen stehen geschlossener Quellcode, keine Linux-Version und eine kostenpflichtige Lizenz nach der Testphase. Die Datenschutzaussagen stammen vom Hersteller; PromptQuorum hat die App nicht getestet."
+          "Dagegen stehen geschlossener Quellcode, keine Linux-Version und eine kostenpflichtige Lizenz nach der Testphase. Die Datenschutzaussagen stammen vom Hersteller; PromptQuorum hat die App nicht getestet.",
+          "Prüfen Sie zuerst die Sprachen: Die Zusammenfassungen sind englisch, und laut Hersteller transkribieren Windows-PCs mit NVIDIA-Karte nur Englisch."
         ]
       },
       "sources": {
@@ -666,7 +672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Security](https://aloescribe.ai/security.html): was die App tut und sendet.",
           "[Privacy](https://aloescribe.ai/privacy.html): Datenverarbeitung.",
           "[Terms](https://aloescribe.ai/terms.html): Unternehmen und Lizenzbedingungen.",
-          "[Buy](https://aloescribe.ai/buy.html): Stand des Lizenzverkaufs.",
+          "[Buy](https://aloescribe.ai/buy.html): Lizenzpreis und Verkäufer.",
           "[Aloe Scribe vs Meetily](https://aloescribe.ai/vs-meetily.html): Vergleich des Herstellers.",
           "[GitHub README](https://github.com/aloescribe/aloescribe): Modelle und Repository-Inhalt.",
           "[Release 1.4.9](https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9): Version und Veröffentlichungsdatum."
@@ -780,11 +786,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "La transcription utilise Parakeet ; sous Windows, Whisper sert de secours pour d’autres langues.",
+          "La transcription utilise Parakeet pour 25 langues européennes ; sous Windows, Whisper sert de secours en anglais uniquement.",
           "Les résumés viennent d’un modèle Gemma ou Qwen adapté à la mémoire.",
           "Nomme les voix et les reconnaît lors des réunions suivantes.",
           "Comprend une recherche avec réponses sourcées et un serveur MCP en lecture seule.",
-          "La version 1.4.9 est sortie en décembre 2026."
+          "La version 1.4.9 est sortie en décembre 2026.",
+          "Selon l’éditeur, les résumés sont rédigés en anglais."
         ]
       },
       "getIt": {
@@ -819,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Lien": "[aloescribe.ai/buy](https://aloescribe.ai/buy.html)"
           }
         ],
-        "note": "Le 21 décembre 2026, la page d’achat indiquait que les licences n’étaient pas encore en vente et proposait une liste d’attente, alors que l’accueil y renvoyait déjà pour acheter. Vérifiez avant de compter dessus."
+        "note": "Les licences fondateur sont vendues via Polar à 29,99 $, vérifié le 21 décembre 2026."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -876,6 +883,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ce que fait Aloe Scribe",
         "content": [
           "**Aloe Scribe enregistre le micro et le son de l’appel sur deux pistes, affiche une transcription en direct et rédige un résumé avec décisions, actions et questions ouvertes.** Les notes sont des fichiers Markdown dans le dossier de votre choix.",
+          "Les actions de toutes les réunions figurent sur un seul tableau avec un responsable, chaque participant obtient une fiche contact et les notes sont classées par client ou marquées internes.",
           "Selon l’éditeur, la configuration choisit le modèle de résumé que la mémoire peut accueillir, d’un grand Gemma 4 à un modèle 4B sur les petits portables. Sur les PC à graphique intégré, il dit chronométrer plusieurs modes d’exécution au repos, garder le plus rapide qui laisse de la place à la visio et réduire la voilure si un appel prend de la mémoire graphique. Chiffre de l’éditeur : environ 73 secondes pour résumer 15 minutes de réunion sur un mini PC Radeon 780M. PromptQuorum n’a rien mesuré.",
           "Configuration indiquée par le site : macOS 13 ou plus récent sur Apple Silicon, ou Windows 10 ou 11 avec un processeur AVX2 d’au moins quatre cœurs. 16 Go de RAM sont recommandés, davantage pour le niveau haute qualité."
         ]
@@ -913,7 +921,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Fonction": "Achat d’une licence",
-            "Lieu d’exécution": "Polar ; l’éditeur cite aussi Supabase et Resend"
+            "Lieu d’exécution": "Polar ; Supabase et Resend traitent les données de licence et d’e-mail"
           }
         ],
         "items": [
@@ -979,7 +987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quelles langues sont transcrites ?",
-            "a": "Les pages consultées pour ce test ne donnent pas de liste. Essayez votre langue pendant les réunions gratuites."
+            "a": "L’éditeur indique 25 langues européennes avec Parakeet TDT v3 : bulgare, croate, tchèque, danois, néerlandais, anglais, estonien, finnois, français, allemand, grec, hongrois, italien, letton, lituanien, maltais, polonais, portugais, roumain, russe, slovaque, slovène, espagnol, suédois et ukrainien. Les PC Windows à carte NVIDIA utilisent Whisper, en anglais uniquement. Les résumés sont en anglais."
           },
           {
             "q": "Puis-je utiliser Ollama ou LM Studio ?",
@@ -992,7 +1000,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Verdict",
         "content": [
           "L’atout d’Aloe Scribe est la simplicité : les modèles viennent avec l’application, celui du résumé est adapté à la machine, et il existe une version Windows en plus de la version Mac.",
-          "En face : code fermé, pas de version Linux et licence payante après l’essai. Les affirmations sur la confidentialité sont celles de l’éditeur ; PromptQuorum n’a pas testé l’application."
+          "En face : code fermé, pas de version Linux et licence payante après l’essai. Les affirmations sur la confidentialité sont celles de l’éditeur ; PromptQuorum n’a pas testé l’application.",
+          "Vérifiez d’abord les langues : les résumés sont en anglais et, selon l’éditeur, les PC Windows à carte NVIDIA ne transcrivent que l’anglais."
         ]
       },
       "sources": {
@@ -1003,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Security](https://aloescribe.ai/security.html): ce que fait et envoie l’application.",
           "[Privacy](https://aloescribe.ai/privacy.html): traitement des données.",
           "[Terms](https://aloescribe.ai/terms.html): société et conditions de licence.",
-          "[Buy](https://aloescribe.ai/buy.html): état de la vente des licences.",
+          "[Buy](https://aloescribe.ai/buy.html): prix de la licence et vendeur.",
           "[Aloe Scribe vs Meetily](https://aloescribe.ai/vs-meetily.html): comparatif de l’éditeur.",
           "[GitHub README](https://github.com/aloescribe/aloescribe): modèles et contenu du dépôt.",
           "[Release 1.4.9](https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9): version et date de sortie."
@@ -1117,11 +1126,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "La transcripción usa Parakeet; en Windows, Whisper es el respaldo para otros idiomas.",
+          "La transcripción usa Parakeet para 25 idiomas europeos; en Windows, Whisper es el respaldo solo para inglés.",
           "Los resúmenes usan un modelo Gemma o Qwen ajustado a la memoria.",
           "Pone nombre a las voces y las reconoce en reuniones posteriores.",
           "Incluye búsqueda con respuestas citadas y un servidor MCP de solo lectura.",
-          "La versión 1.4.9 salió en diciembre de 2026."
+          "La versión 1.4.9 salió en diciembre de 2026.",
+          "Según el fabricante, los resúmenes se escriben en inglés."
         ]
       },
       "getIt": {
@@ -1156,7 +1166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Enlace": "[aloescribe.ai/buy](https://aloescribe.ai/buy.html)"
           }
         ],
-        "note": "El 21 de diciembre de 2026, la página de compra decía que las licencias aún no estaban a la venta y ofrecía una lista de espera, aunque la portada ya enlazaba allí para comprar. Compruébalo antes de contar con ello."
+        "note": "Las licencias fundador se venden a través de Polar por 29,99 $, comprobado el 21 de diciembre de 2026."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1213,6 +1223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qué hace Aloe Scribe",
         "content": [
           "**Aloe Scribe graba el micrófono y el audio de la llamada en canales separados, muestra la transcripción en vivo y redacta un resumen con decisiones, tareas y preguntas abiertas.** Las notas son archivos Markdown en la carpeta que elijas.",
+          "Las tareas de todas las reuniones van a un único tablero con responsables, cada persona de la llamada tiene una ficha de contacto y las notas se archivan por cliente o como internas.",
           "Según el fabricante, la configuración elige el modelo de resumen que cabe en la memoria, desde un Gemma 4 grande hasta un modelo 4B en portátiles modestos. En PC con gráficos integrados dice que cronometra varias formas de ejecutar el modelo en reposo, se queda con la más rápida que deje margen para una videollamada y reduce la exigencia si una llamada ocupa memoria gráfica. Cifra del fabricante: una reunión de 15 minutos resumida en unos 73 segundos en un mini PC con Radeon 780M. PromptQuorum no ha medido nada de esto.",
           "Requisitos según la web: macOS 13 o posterior en Apple Silicon, o Windows 10 u 11 con un procesador AVX2 de al menos cuatro núcleos. Se recomiendan 16 GB de RAM, y más para el nivel de alta calidad."
         ]
@@ -1250,7 +1261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Función": "Compra de licencia",
-            "Dónde se ejecuta": "Polar; el fabricante cita también Supabase y Resend"
+            "Dónde se ejecuta": "Polar; Supabase y Resend tratan datos de licencia y correo"
           }
         ],
         "items": [
@@ -1316,7 +1327,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué idiomas transcribe?",
-            "a": "Las páginas consultadas para este análisis no ofrecen una lista. Prueba tu idioma en las reuniones gratuitas."
+            "a": "El fabricante indica 25 idiomas europeos con Parakeet TDT v3: búlgaro, croata, checo, danés, neerlandés, inglés, estonio, finés, francés, alemán, griego, húngaro, italiano, letón, lituano, maltés, polaco, portugués, rumano, ruso, eslovaco, esloveno, español, sueco y ucraniano. Los PC con Windows y tarjeta NVIDIA usan Whisper, solo en inglés. Los resúmenes salen en inglés."
           },
           {
             "q": "¿Puedo usar Ollama o LM Studio?",
@@ -1329,7 +1340,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredicto",
         "content": [
           "El punto fuerte de Aloe Scribe es la comodidad: los modelos vienen con la app, el de resumen se ajusta al equipo y hay versión para Windows además de Mac.",
-          "En contra: código cerrado, sin versión para Linux y licencia de pago tras la prueba. Las afirmaciones de privacidad son del fabricante; PromptQuorum no ha probado la aplicación."
+          "En contra: código cerrado, sin versión para Linux y licencia de pago tras la prueba. Las afirmaciones de privacidad son del fabricante; PromptQuorum no ha probado la aplicación.",
+          "Comprueba antes los idiomas: los resúmenes salen en inglés y, según el fabricante, los PC con Windows y tarjeta NVIDIA solo transcriben inglés."
         ]
       },
       "sources": {
@@ -1340,7 +1352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Security](https://aloescribe.ai/security.html): qué hace y envía la app.",
           "[Privacy](https://aloescribe.ai/privacy.html): tratamiento de datos.",
           "[Terms](https://aloescribe.ai/terms.html): empresa y términos de licencia.",
-          "[Buy](https://aloescribe.ai/buy.html): estado de la venta de licencias.",
+          "[Buy](https://aloescribe.ai/buy.html): precio de la licencia y vendedor.",
           "[Aloe Scribe vs Meetily](https://aloescribe.ai/vs-meetily.html): comparativa del fabricante.",
           "[GitHub README](https://github.com/aloescribe/aloescribe): modelos y contenido del repositorio.",
           "[Release 1.4.9](https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9): versión y fecha de publicación."
@@ -1454,11 +1466,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "文字起こしはParakeetを使用し、Windowsでは他言語向けの予備にWhisperがあります。",
+          "文字起こしはParakeetで欧州の25言語に対応し、Windowsには英語専用の予備としてWhisperがあります。",
           "要約にはメモリ容量に合わせたGemmaまたはQwenのモデルを使います。",
           "話者に名前を付け、次の会議でも声を認識します。",
           "出典付きで答える検索と、読み取り専用のMCPサーバーを備えます。",
-          "バージョン1.4.9は2026年12月に公開されました。"
+          "バージョン1.4.9は2026年12月に公開されました。",
+          "開発元によれば、要約は英語で書かれます。"
         ]
       },
       "getIt": {
@@ -1493,7 +1506,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "リンク": "[aloescribe.ai/buy](https://aloescribe.ai/buy.html)"
           }
         ],
-        "note": "2026年12月21日の時点で、購入ページはライセンスが未発売と表示し順番待ちを受け付けていましたが、トップページはすでに購入先としてリンクしていました。購入前に確認してください。"
+        "note": "創設者ライセンスはPolarを通じて29.99ドルで販売されています（2026年12月21日確認）。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1550,6 +1563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Aloe Scribeでできること",
         "content": [
           "**Aloe Scribeはマイクと通話音声を別々のチャンネルで録音し、ライブ文字起こしを表示して、決定事項、タスク、未解決の質問を含む要約を作成します。** ノートは指定したフォルダーに保存されるMarkdownファイルです。",
+          "全会議のタスクは担当者付きで1つのボードにまとまり、通話の参加者ごとに連絡先ページが作られ、ノートは顧客別または社内扱いで整理されます。",
           "開発元によれば、初回設定でメモリに収まる要約モデルを選びます。大型のGemma 4から、小型ノート向けの4Bモデルまであります。内蔵グラフィックのPCでは、待機中に複数の実行方法を計測し、ビデオ通話の余力を残せる最速の方法を採用し、要約中に通話がグラフィックメモリを使い始めた場合は段階を下げるとしています。開発元の公表値では、Radeon 780M搭載のミニPCで15分の会議を約73秒で要約します。PromptQuorumはいずれも測定していません。",
           "公式サイトの動作要件は、Apple SiliconのmacOS 13以降、またはAVX2対応で4コア以上のCPUを備えたWindows 10/11です。メモリは16GBが推奨で、高品質の要約にはさらに必要です。"
         ]
@@ -1587,7 +1601,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "機能": "ライセンス購入",
-            "実行場所": "Polar。開発元はSupabaseとResendも記載"
+            "実行場所": "Polar。SupabaseとResendはライセンスとメールの情報を扱う"
           }
         ],
         "items": [
@@ -1653,7 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "どの言語を文字起こしできますか？",
-            "a": "確認したページには対応言語の一覧がありません。無料枠で使う言語を試してください。"
+            "a": "開発元は、Parakeet TDT v3で欧州の25言語に対応するとしています：ブルガリア語、クロアチア語、チェコ語、デンマーク語、オランダ語、英語、エストニア語、フィンランド語、フランス語、ドイツ語、ギリシャ語、ハンガリー語、イタリア語、ラトビア語、リトアニア語、マルタ語、ポーランド語、ポルトガル語、ルーマニア語、ロシア語、スロバキア語、スロベニア語、スペイン語、スウェーデン語、ウクライナ語。日本語は含まれません。NVIDIA搭載のWindows PCは英語専用のWhisperを使い、要約は英語です。"
           },
           {
             "q": "OllamaやLM Studioは使えますか？",
@@ -1666,7 +1680,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "総評",
         "content": [
           "Aloe Scribeの強みは手軽さです。モデルはアプリと一緒に入り、要約モデルはパソコンに合わせて選ばれ、Mac版に加えてWindows版もあります。",
-          "一方で、ソースは非公開、Linux版はなく、試用後は有料です。プライバシーの説明は開発元によるもので、PromptQuorumはアプリをテストしていません。"
+          "一方で、ソースは非公開、Linux版はなく、試用後は有料です。プライバシーの説明は開発元によるもので、PromptQuorumはアプリをテストしていません。",
+          "まず対応言語を確認してください。日本語は対応一覧になく、要約は英語です。"
         ]
       },
       "sources": {
@@ -1677,7 +1692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Security](https://aloescribe.ai/security.html)：アプリの動作と通信。",
           "[Privacy](https://aloescribe.ai/privacy.html)：データの取り扱い。",
           "[Terms](https://aloescribe.ai/terms.html)：運営会社とライセンス条件。",
-          "[Buy](https://aloescribe.ai/buy.html)：ライセンス販売状況。",
+          "[Buy](https://aloescribe.ai/buy.html)：ライセンス料金と販売元。",
           "[Aloe Scribe vs Meetily](https://aloescribe.ai/vs-meetily.html)：開発元による比較。",
           "[GitHub README](https://github.com/aloescribe/aloescribe)：モデルとリポジトリの内容。",
           "[Release 1.4.9](https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9)：バージョンと公開日。"
@@ -1791,11 +1806,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "转写使用 Parakeet；Windows 上另有 Whisper 作为其他语言的备用。",
+          "转写使用 Parakeet，支持25种欧洲语言；Windows 上的备用模型 Whisper 仅支持英语。",
           "总结使用按内存大小选择的 Gemma 或 Qwen 模型。",
           "可为声音命名，并在之后的会议中识别。",
           "提供带引用的问答搜索和只读的 MCP 服务器。",
-          "1.4.9 版于2026年12月发布。"
+          "1.4.9 版于2026年12月发布。",
+          "开发方称，总结以英语撰写。"
         ]
       },
       "getIt": {
@@ -1830,7 +1846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "链接": "[aloescribe.ai/buy](https://aloescribe.ai/buy.html)"
           }
         ],
-        "note": "2026年12月21日查看时，购买页称许可尚未发售并提供候补名单，而首页已将其作为购买入口。下单前请先确认。"
+        "note": "创始版许可通过 Polar 以29.99美元发售（2026年12月21日查证）。"
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -1887,6 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Aloe Scribe 能做什么",
         "content": [
           "**Aloe Scribe 将麦克风和通话声音分声道录制，显示实时转写，并写出包含决定、待办和未决问题的总结。** 笔记是保存在你指定文件夹中的 Markdown 文件。",
+          "所有会议的待办汇总在一个带负责人的看板上，通话中的每个人都有联系人页面，笔记按客户归档或标记为内部。",
           "开发方称，安装时会按内存选择总结模型，从较大的 Gemma 4 到小型笔记本上的 4B 模型。在集成显卡电脑上，开发方称应用会在空闲时测试多种运行方式，保留能给视频通话留出余量的最快方式；若总结途中通话占用了显存，则降一档完成。开发方给出的数据是：在搭载 Radeon 780M 的迷你主机上，约73秒总结一场15分钟的会议。PromptQuorum 未做任何测量。",
           "官网列出的要求：Apple 芯片上的 macOS 13 或更新版本，或带 AVX2、至少四核处理器的 Windows 10/11。建议 16GB 内存，高质量总结档位需要更多。"
         ]
@@ -1924,7 +1941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "功能": "购买许可",
-            "运行位置": "Polar；开发方还列出 Supabase 和 Resend"
+            "运行位置": "Polar；Supabase 和 Resend 处理许可与邮件信息"
           }
         ],
         "items": [
@@ -1990,7 +2007,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "支持转写哪些语言？",
-            "a": "本文查阅的页面没有给出语言列表，建议用免费场次试用你的语言。"
+            "a": "开发方列出 Parakeet TDT v3 支持的25种欧洲语言：保加利亚语、克罗地亚语、捷克语、丹麦语、荷兰语、英语、爱沙尼亚语、芬兰语、法语、德语、希腊语、匈牙利语、意大利语、拉脱维亚语、立陶宛语、马耳他语、波兰语、葡萄牙语、罗马尼亚语、俄语、斯洛伐克语、斯洛文尼亚语、西班牙语、瑞典语和乌克兰语。其中不含中文。配备 NVIDIA 显卡的 Windows 电脑使用仅支持英语的 Whisper，总结为英语。"
           },
           {
             "q": "可以用 Ollama 或 LM Studio 吗？",
@@ -2003,7 +2020,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "结论",
         "content": [
           "Aloe Scribe 的优势在于省事：模型随应用安装，总结模型按电脑配置选择，除 Mac 版外还有 Windows 版。",
-          "需要权衡的是闭源、没有 Linux 版，以及试用后需付费。隐私说明来自开发方，PromptQuorum 未测试该应用。"
+          "需要权衡的是闭源、没有 Linux 版，以及试用后需付费。隐私说明来自开发方，PromptQuorum 未测试该应用。",
+          "请先确认语言：支持列表中没有中文，总结为英语。"
         ]
       },
       "sources": {
@@ -2014,7 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Security](https://aloescribe.ai/security.html)：应用的行为与联网内容。",
           "[Privacy](https://aloescribe.ai/privacy.html)：数据处理。",
           "[Terms](https://aloescribe.ai/terms.html)：公司与许可条款。",
-          "[Buy](https://aloescribe.ai/buy.html)：许可销售状态。",
+          "[Buy](https://aloescribe.ai/buy.html)：许可价格与销售方。",
           "[Aloe Scribe vs Meetily](https://aloescribe.ai/vs-meetily.html)：开发方的对比页面。",
           "[GitHub README](https://github.com/aloescribe/aloescribe)：模型与仓库内容。",
           "[Release 1.4.9](https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9)：版本与发布日期。"
@@ -2128,11 +2146,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "A transcrição usa Parakeet; no Windows, o Whisper é a reserva para outros idiomas.",
+          "A transcrição usa Parakeet para 25 idiomas europeus; no Windows, o Whisper é a reserva apenas para inglês.",
           "Os resumos usam um modelo Gemma ou Qwen conforme a memória.",
           "Dá nome às vozes e as reconhece em reuniões seguintes.",
           "Inclui busca com respostas citadas e um servidor MCP somente leitura.",
-          "A versão 1.4.9 saiu em dezembro de 2026."
+          "A versão 1.4.9 saiu em dezembro de 2026.",
+          "Segundo o fabricante, os resumos são escritos em inglês."
         ]
       },
       "getIt": {
@@ -2167,7 +2186,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Link": "[aloescribe.ai/buy](https://aloescribe.ai/buy.html)"
           }
         ],
-        "note": "Em 21 de dezembro de 2026, a página de compra dizia que as licenças ainda não estavam à venda e oferecia lista de espera, embora a página inicial já apontasse para ela. Confira antes de contar com isso."
+        "note": "As licenças de fundador são vendidas pela Polar por US$ 29,99, conferido em 21 de dezembro de 2026."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2224,6 +2243,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que o Aloe Scribe faz",
         "content": [
           "**O Aloe Scribe grava o microfone e o áudio da chamada em canais separados, mostra a transcrição ao vivo e escreve um resumo com decisões, tarefas e dúvidas em aberto.** As notas são arquivos Markdown na pasta que você escolher.",
+          "As tarefas de todas as reuniões vão para um único quadro com responsáveis, cada pessoa da chamada ganha uma página de contato e as notas são arquivadas por cliente ou como internas.",
           "Segundo o fabricante, a configuração escolhe o modelo de resumo que cabe na memória, de um Gemma 4 grande a um modelo 4B em notebooks menores. Em PCs com vídeo integrado, ele diz cronometrar várias formas de rodar o modelo em repouso, manter a mais rápida que deixe folga para uma videochamada e reduzir o nível se uma chamada ocupar memória de vídeo. Número do fabricante: uma reunião de 15 minutos resumida em cerca de 73 segundos num mini PC com Radeon 780M. O PromptQuorum não mediu nada disso.",
           "Requisitos informados no site: macOS 13 ou mais novo em Apple Silicon, ou Windows 10 ou 11 com processador AVX2 de pelo menos quatro núcleos. Recomendam-se 16 GB de RAM, e mais para o nível de alta qualidade."
         ]
@@ -2261,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Função": "Compra de licença",
-            "Onde roda": "Polar; o fabricante cita também Supabase e Resend"
+            "Onde roda": "Polar; Supabase e Resend tratam dados de licença e e-mail"
           }
         ],
         "items": [
@@ -2327,7 +2347,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais idiomas ele transcreve?",
-            "a": "As páginas consultadas nesta análise não trazem uma lista. Teste o seu idioma nas reuniões gratuitas."
+            "a": "O fabricante informa 25 idiomas europeus com Parakeet TDT v3: búlgaro, croata, tcheco, dinamarquês, holandês, inglês, estoniano, finlandês, francês, alemão, grego, húngaro, italiano, letão, lituano, maltês, polonês, português, romeno, russo, eslovaco, esloveno, espanhol, sueco e ucraniano. PCs com Windows e placa NVIDIA usam Whisper, só em inglês. Os resumos saem em inglês."
           },
           {
             "q": "Posso usar Ollama ou LM Studio?",
@@ -2340,7 +2360,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Veredito",
         "content": [
           "O ponto forte do Aloe Scribe é a praticidade: os modelos vêm com o app, o de resumo é ajustado ao computador e há versão para Windows além da de Mac.",
-          "Do outro lado: código fechado, sem versão para Linux e licença paga após o teste. As afirmações de privacidade são do fabricante; o PromptQuorum não testou o aplicativo."
+          "Do outro lado: código fechado, sem versão para Linux e licença paga após o teste. As afirmações de privacidade são do fabricante; o PromptQuorum não testou o aplicativo.",
+          "Confira antes os idiomas: os resumos saem em inglês e, segundo o fabricante, PCs com Windows e placa NVIDIA só transcrevem inglês."
         ]
       },
       "sources": {
@@ -2351,7 +2372,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Security](https://aloescribe.ai/security.html): o que o app faz e envia.",
           "[Privacy](https://aloescribe.ai/privacy.html): tratamento de dados.",
           "[Terms](https://aloescribe.ai/terms.html): empresa e termos de licença.",
-          "[Buy](https://aloescribe.ai/buy.html): situação da venda de licenças.",
+          "[Buy](https://aloescribe.ai/buy.html): preço da licença e vendedor.",
           "[Aloe Scribe vs Meetily](https://aloescribe.ai/vs-meetily.html): comparação do fabricante.",
           "[GitHub README](https://github.com/aloescribe/aloescribe): modelos e conteúdo do repositório.",
           "[Release 1.4.9](https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9): versão e data de lançamento."
@@ -2465,11 +2486,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "يعتمد النسخ على Parakeet، وفي Windows يوجد Whisper احتياطًا للغات أخرى.",
+          "يعتمد النسخ على Parakeet بـ25 لغة أوروبية، وفي Windows يوجد Whisper احتياطًا للإنجليزية فقط.",
           "يستخدم التلخيص نموذج Gemma أو Qwen بحسب سعة الذاكرة.",
           "يسمّي الأصوات ويتعرف عليها في الاجتماعات اللاحقة.",
           "يتضمن بحثًا بإجابات موثقة وخادم MCP للقراءة فقط.",
-          "صدر الإصدار 1.4.9 في ديسمبر 2026."
+          "صدر الإصدار 1.4.9 في ديسمبر 2026.",
+          "وفق المطوّر، تُكتب الملخصات بالإنجليزية."
         ]
       },
       "getIt": {
@@ -2504,7 +2526,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "الرابط": "[aloescribe.ai/buy](https://aloescribe.ai/buy.html)"
           }
         ],
-        "note": "في 21 ديسمبر 2026 ذكرت صفحة الشراء أن التراخيص لم تُطرح للبيع بعد وعرضت قائمة انتظار، مع أن الصفحة الرئيسية كانت تحيل إليها للشراء. تحقق من الصفحة قبل الاعتماد على ذلك."
+        "note": "تُباع التراخيص التأسيسية عبر Polar بسعر 29.99 دولارًا، وتم التحقق في 21 ديسمبر 2026."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2561,6 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ماذا يفعل Aloe Scribe",
         "content": [
           "**يسجّل Aloe Scribe الميكروفون وصوت المكالمة في قناتين منفصلتين، ويعرض النص مباشرة، ويكتب ملخصًا يضم القرارات والمهام والأسئلة المفتوحة.** الملاحظات ملفات Markdown في مجلد تختاره.",
+          "تُجمع مهام كل الاجتماعات في لوحة واحدة مع المسؤول عنها، وتُنشأ صفحة جهة اتصال لكل مشارك في المكالمة، وتُحفظ الملاحظات بحسب العميل أو تُعلَّم داخلية.",
           "يقول المطوّر إن الإعداد يختار نموذج التلخيص الذي تتسع له الذاكرة، من نموذج Gemma 4 كبير إلى نموذج 4B على الحواسيب الأصغر. وعلى أجهزة الرسوميات المدمجة يقول إن التطبيق يقيس عدة طرق للتشغيل وقت الخمول، ويبقي أسرعها التي تترك مجالًا لمكالمة فيديو، ويخفض المستوى إذا استهلكت مكالمة ذاكرة الرسوميات أثناء التلخيص. ووفق رقم المطوّر، يُلخَّص اجتماع مدته 15 دقيقة في نحو 73 ثانية على حاسوب مصغّر بمعالج Radeon 780M. لم يقس PromptQuorum أيًا من ذلك.",
           "متطلبات الموقع: macOS 13 أو أحدث على Apple Silicon، أو Windows 10 أو 11 بمعالج يدعم AVX2 بأربع أنوية على الأقل. يُنصح بذاكرة 16 غيغابايت، وأكثر لمستوى الجودة العالية."
         ]
@@ -2598,7 +2621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الوظيفة": "شراء الترخيص",
-            "مكان التنفيذ": "Polar، ويذكر المطوّر أيضًا Supabase وResend"
+            "مكان التنفيذ": "Polar، وتعالج Supabase وResend بيانات الترخيص والبريد"
           }
         ],
         "items": [
@@ -2664,7 +2687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما اللغات التي ينسخها؟",
-            "a": "لا تقدم الصفحات التي راجعناها قائمة. جرّب لغتك خلال الاجتماعات المجانية."
+            "a": "يذكر المطوّر 25 لغة أوروبية عبر Parakeet TDT v3: البلغارية والكرواتية والتشيكية والدنماركية والهولندية والإنجليزية والإستونية والفنلندية والفرنسية والألمانية واليونانية والمجرية والإيطالية واللاتفية والليتوانية والمالطية والبولندية والبرتغالية والرومانية والروسية والسلوفاكية والسلوفينية والإسبانية والسويدية والأوكرانية. العربية ليست ضمنها. وتستخدم حواسيب Windows ببطاقة NVIDIA نموذج Whisper للإنجليزية فقط، والملخصات بالإنجليزية."
           },
           {
             "q": "هل يمكنني استخدام Ollama أو LM Studio؟",
@@ -2677,7 +2700,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "الخلاصة",
         "content": [
           "ميزة Aloe Scribe هي السهولة: تأتي النماذج مع التطبيق، ويُختار نموذج التلخيص بحسب الحاسوب، وتتوفر نسخة Windows إلى جانب Mac.",
-          "في المقابل: المصدر مغلق، ولا توجد نسخة Linux، والترخيص مدفوع بعد التجربة. تصريحات الخصوصية صادرة عن المطوّر، ولم يختبر PromptQuorum التطبيق."
+          "في المقابل: المصدر مغلق، ولا توجد نسخة Linux، والترخيص مدفوع بعد التجربة. تصريحات الخصوصية صادرة عن المطوّر، ولم يختبر PromptQuorum التطبيق.",
+          "تحقق من اللغة أولًا: العربية ليست ضمن القائمة، والملخصات بالإنجليزية."
         ]
       },
       "sources": {
@@ -2688,7 +2712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Security](https://aloescribe.ai/security.html): ما يفعله التطبيق وما يرسله.",
           "[Privacy](https://aloescribe.ai/privacy.html): معالجة البيانات.",
           "[Terms](https://aloescribe.ai/terms.html): الشركة وشروط الترخيص.",
-          "[Buy](https://aloescribe.ai/buy.html): حالة بيع التراخيص.",
+          "[Buy](https://aloescribe.ai/buy.html): سعر الترخيص والبائع.",
           "[Aloe Scribe vs Meetily](https://aloescribe.ai/vs-meetily.html): مقارنة المطوّر.",
           "[GitHub README](https://github.com/aloescribe/aloescribe): النماذج ومحتوى المستودع.",
           "[Release 1.4.9](https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9): الإصدار وتاريخ النشر."
@@ -2802,11 +2826,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "전사에는 Parakeet을 쓰며, Windows에는 다른 언어용 예비 모델로 Whisper가 있습니다.",
+          "전사에는 Parakeet을 써서 유럽 25개 언어를 지원하며, Windows의 예비 모델 Whisper는 영어 전용입니다.",
           "요약에는 메모리 용량에 맞춘 Gemma 또는 Qwen 모델을 씁니다.",
           "목소리에 이름을 붙이면 이후 회의에서도 알아봅니다.",
           "출처를 인용해 답하는 검색과 읽기 전용 MCP 서버를 제공합니다.",
-          "1.4.9 버전은 2026년 12월에 출시되었습니다."
+          "1.4.9 버전은 2026년 12월에 출시되었습니다.",
+          "개발사에 따르면 요약은 영어로 작성됩니다."
         ]
       },
       "getIt": {
@@ -2841,7 +2866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "링크": "[aloescribe.ai/buy](https://aloescribe.ai/buy.html)"
           }
         ],
-        "note": "2026년 12월 21일 기준 구매 페이지에는 라이선스가 아직 판매 전이라며 대기 명단을 안내했지만, 홈페이지는 이미 구매처로 연결하고 있었습니다. 구매 전에 확인하세요."
+        "note": "창립 라이선스는 Polar를 통해 29.99달러에 판매 중입니다(2026년 12월 21일 확인)."
       },
       "atAGlance": {
         "id": "at-a-glance",
@@ -2898,6 +2923,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Aloe Scribe의 기능",
         "content": [
           "**Aloe Scribe는 마이크와 통화 음성을 별도 채널로 녹음하고, 실시간 전사를 보여 주며, 결정 사항과 할 일, 남은 질문이 담긴 요약을 작성합니다.** 노트는 지정한 폴더의 Markdown 파일입니다.",
+          "모든 회의의 할 일은 담당자와 함께 하나의 보드에 모이고, 통화 참여자마다 연락처 페이지가 생기며, 노트는 고객별로 정리하거나 내부용으로 표시합니다.",
           "개발사에 따르면 설치 과정에서 메모리에 맞는 요약 모델을 고르며, 큰 Gemma 4 모델부터 작은 노트북용 4B 모델까지 있습니다. 내장 그래픽 PC에서는 유휴 시간에 여러 실행 방식을 측정해 화상 통화 여유를 남기는 가장 빠른 방식을 유지하고, 요약 중 통화가 그래픽 메모리를 차지하면 한 단계 낮춘다고 합니다. 개발사 수치로는 Radeon 780M 미니 PC에서 15분 회의를 약 73초에 요약합니다. PromptQuorum은 이를 측정하지 않았습니다.",
           "웹사이트의 시스템 요구 사항은 Apple Silicon의 macOS 13 이상, 또는 AVX2를 지원하는 4코어 이상 CPU의 Windows 10/11입니다. 메모리는 16GB가 권장되며 고품질 요약에는 더 필요합니다."
         ]
@@ -2935,7 +2961,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "기능": "라이선스 구매",
-            "실행 위치": "Polar, 개발사는 Supabase와 Resend도 명시"
+            "실행 위치": "Polar, Supabase와 Resend는 라이선스와 이메일 정보를 처리"
           }
         ],
         "items": [
@@ -3001,7 +3027,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "어떤 언어를 전사하나요?",
-            "a": "확인한 페이지에는 언어 목록이 없습니다. 무료 회의에서 사용할 언어를 시험해 보세요."
+            "a": "개발사는 Parakeet TDT v3로 유럽 25개 언어를 지원한다고 밝힙니다: 불가리아어, 크로아티아어, 체코어, 덴마크어, 네덜란드어, 영어, 에스토니아어, 핀란드어, 프랑스어, 독일어, 그리스어, 헝가리어, 이탈리아어, 라트비아어, 리투아니아어, 몰타어, 폴란드어, 포르투갈어, 루마니아어, 러시아어, 슬로바키아어, 슬로베니아어, 스페인어, 스웨덴어, 우크라이나어. 한국어는 포함되지 않습니다. NVIDIA 카드가 있는 Windows PC는 영어 전용 Whisper를 쓰며 요약은 영어입니다."
           },
           {
             "q": "Ollama나 LM Studio를 쓸 수 있나요?",
@@ -3014,7 +3040,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "총평",
         "content": [
           "Aloe Scribe의 강점은 편의성입니다. 모델이 앱과 함께 설치되고, 요약 모델이 컴퓨터에 맞춰지며, Mac 버전과 함께 Windows 버전도 있습니다.",
-          "반면 소스가 비공개이고 Linux 버전이 없으며 체험 후에는 유료입니다. 개인정보 관련 설명은 개발사의 주장이며 PromptQuorum은 앱을 테스트하지 않았습니다."
+          "반면 소스가 비공개이고 Linux 버전이 없으며 체험 후에는 유료입니다. 개인정보 관련 설명은 개발사의 주장이며 PromptQuorum은 앱을 테스트하지 않았습니다.",
+          "언어부터 확인하세요. 지원 목록에 한국어가 없고 요약은 영어입니다."
         ]
       },
       "sources": {
@@ -3025,7 +3052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Security](https://aloescribe.ai/security.html): 앱의 동작과 전송 내용.",
           "[Privacy](https://aloescribe.ai/privacy.html): 데이터 처리.",
           "[Terms](https://aloescribe.ai/terms.html): 회사와 라이선스 약관.",
-          "[Buy](https://aloescribe.ai/buy.html): 라이선스 판매 상태.",
+          "[Buy](https://aloescribe.ai/buy.html): 라이선스 가격과 판매처.",
           "[Aloe Scribe vs Meetily](https://aloescribe.ai/vs-meetily.html): 개발사의 비교 페이지.",
           "[GitHub README](https://github.com/aloescribe/aloescribe): 모델과 저장소 구성.",
           "[Release 1.4.9](https://github.com/aloescribe/aloescribe/releases/tag/mac-v1.4.9): 버전과 출시일."
