@@ -6204,7 +6204,7 @@
       "images": []
     },
     "local-llm-software-directory-2026": {
-      "dateModified": "2026-12-20",
+      "dateModified": "2026-12-21",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 463 listed projects."
+          "title": "The 14 categories of the directory, covering 467 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -9370,7 +9370,7 @@
       "images": []
     },
     "local-llm-train-operate-compared": {
-      "dateModified": "2026-11-20",
+      "dateModified": "2026-12-21",
       "lastFactChecked": null,
       "publishDate": "2026-09-21",
       "hasSections": true,
@@ -11187,10 +11187,82 @@
       ],
       "images": []
     },
+    "kotaemon-review": {
+      "dateModified": "2026-12-21",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-21",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "videolingo-review": {
       "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-12-20",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "onetrainer-review": {
+      "dateModified": "2026-12-21",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-21",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "pr-agent-review": {
+      "dateModified": "2026-12-21",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-21",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "fabric-review": {
+      "dateModified": "2026-12-21",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-21",
       "hasSections": true,
       "langs": [
         "en",

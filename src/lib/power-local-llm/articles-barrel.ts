@@ -81,8 +81,12 @@ import { article as a_llm_radar_review } from './articles/llm-radar-review'
 import { article as a_docsgpt_review } from './articles/docsgpt-review'
 import { article as a_deepchat_review } from './articles/deepchat-review'
 import { article as a_open_notebook_review } from './articles/open-notebook-review'
+import { article as a_kotaemon_review } from './articles/kotaemon-review'
 import { article as a_videolingo_review } from './articles/videolingo-review'
 import { article as a_witsy_review } from './articles/witsy-review'
+import { article as a_onetrainer_review } from './articles/onetrainer-review'
+import { article as a_pr_agent_review } from './articles/pr-agent-review'
+import { article as a_fabric_review } from './articles/fabric-review'
 import { article as a_bolt_diy_review } from './articles/bolt-diy-review'
 import { article as a_librephotos_review } from './articles/librephotos-review'
 import { article as a_frigate_review } from './articles/frigate-review'
@@ -918,8 +922,12 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'docsgpt-review': a_docsgpt_review,
   'deepchat-review': a_deepchat_review,
   'open-notebook-review': a_open_notebook_review,
+  'kotaemon-review': a_kotaemon_review,
   'videolingo-review': a_videolingo_review,
   'witsy-review': a_witsy_review,
+  'onetrainer-review': a_onetrainer_review,
+  'pr-agent-review': a_pr_agent_review,
+  'fabric-review': a_fabric_review,
   'bolt-diy-review': a_bolt_diy_review,
   'librephotos-review': a_librephotos_review,
   'frigate-review': a_frigate_review,

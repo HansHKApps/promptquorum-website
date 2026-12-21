@@ -393,8 +393,12 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'local-ai-nuracode':                      'local-ai-nuracode',
   'rowboat':                                'rowboat',
   'open-notebook':                          'open-notebook',
+  'kotaemon':                               'kotaemon',
   'videolingo':                             'videolingo',
   'witsy':                                  'witsy',
+  'onetrainer':                             'onetrainer',
+  'pr-agent':                               'pr-agent',
+  'fabric':                                 'fabric',
   'bolt-diy':                               'bolt-diy',
   'librephotos':                            'librephotos',
 }

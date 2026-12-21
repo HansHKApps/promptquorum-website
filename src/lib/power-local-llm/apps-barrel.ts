@@ -185,6 +185,7 @@ import { app as app_llm_radar } from './apps/llm-radar'
 import { app as app_docsgpt } from './apps/docsgpt'
 import { app as app_deepchat } from './apps/deepchat'
 import { app as app_open_notebook } from './apps/open-notebook'
+import { app as app_kotaemon } from './apps/kotaemon'
 import { app as app_librephotos } from './apps/librephotos'
 import { app as app_frigate } from './apps/frigate'
 import { app as app_gpt_researcher } from './apps/gpt-researcher'
@@ -475,6 +476,9 @@ import { app as app_rowboat } from './apps/rowboat'
 import { app as app_pyvideotrans } from './apps/pyvideotrans'
 import { app as app_videolingo } from './apps/videolingo'
 import { app as app_witsy } from './apps/witsy'
+import { app as app_onetrainer } from './apps/onetrainer'
+import { app as app_pr_agent } from './apps/pr-agent'
+import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 
 export const localAiApps: ToolRecord[] = [
@@ -895,6 +899,7 @@ export const localAiApps: ToolRecord[] = [
   app_docsgpt,
   app_deepchat,
   app_open_notebook,
+  app_kotaemon,
   app_librephotos,
   app_frigate,
   app_gpt_researcher,
@@ -941,6 +946,9 @@ export const localAiApps: ToolRecord[] = [
   app_pyvideotrans,
   app_videolingo,
   app_witsy,
+  app_onetrainer,
+  app_pr_agent,
+  app_fabric,
   app_bolt_diy,
 ]
 
