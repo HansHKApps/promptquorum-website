@@ -1009,6 +1009,7 @@ const HUB_THEMES: Array<{
       'opencode-review',
       'aichat-review',
       'aider-review',
+      'pr-agent-review',
       'blackbox-ai-cli-review',
       'cline-review',
       'ecc-review',
@@ -1021,6 +1022,7 @@ const HUB_THEMES: Array<{
       'sourcegraph-cody-review',
       'tabby-review',
       'tgpt-review',
+      'fabric-review',
       'twinny-review',
       'windsurf-review',
       'bodega-one-code-review',
@@ -1031,6 +1033,7 @@ const HUB_THEMES: Array<{
       'little-coder-review',
       'libredb-studio-review',
       'dyad-review',
+      'bolt-diy-review',
     ],
   },
   {

@@ -366,6 +366,7 @@ https://www.promptquorum.com/power-local-llm/crewai-review
 https://www.promptquorum.com/power-local-llm/cursor-local-mode-review
 https://www.promptquorum.com/power-local-llm/cursor-vs-windsurf-vs-copilot-cline
 https://www.promptquorum.com/power-local-llm/dayflow-review
+https://www.promptquorum.com/power-local-llm/deepchat-review
 https://www.promptquorum.com/power-local-llm/deepseek-offline-china-self-hosted-2026
 https://www.promptquorum.com/power-local-llm/deepseek-r1-vs-distills-explained-2026
 https://www.promptquorum.com/power-local-llm/deepseek-vs-qwen-coding-local-2026
@@ -481,6 +482,7 @@ https://www.promptquorum.com/power-local-llm/letta-review
 https://www.promptquorum.com/power-local-llm/lexora-review
 https://www.promptquorum.com/power-local-llm/librechat-review
 https://www.promptquorum.com/power-local-llm/libredb-studio-review
+https://www.promptquorum.com/power-local-llm/librephotos-review
 https://www.promptquorum.com/power-local-llm/libretranslate-review
 https://www.promptquorum.com/power-local-llm/linguister-review
 https://www.promptquorum.com/power-local-llm/linkwarden-review
@@ -628,6 +630,7 @@ https://www.promptquorum.com/power-local-llm/open-felix-review
 https://www.promptquorum.com/power-local-llm/open-generative-ai-review
 https://www.promptquorum.com/power-local-llm/open-interpreter-review
 https://www.promptquorum.com/power-local-llm/open-llm-vtuber-review
+https://www.promptquorum.com/power-local-llm/open-notebook-review
 https://www.promptquorum.com/power-local-llm/open-paper-review
 https://www.promptquorum.com/power-local-llm/open-science-desktop-review
 https://www.promptquorum.com/power-local-llm/openai-edge-tts-review
@@ -785,6 +788,7 @@ https://www.promptquorum.com/power-local-llm/valo-review
 https://www.promptquorum.com/power-local-llm/vane-review
 https://www.promptquorum.com/power-local-llm/vanta-client-review
 https://www.promptquorum.com/power-local-llm/vast-ai-review
+https://www.promptquorum.com/power-local-llm/videolingo-review
 https://www.promptquorum.com/power-local-llm/vla-models-robots-local-inference
 https://www.promptquorum.com/power-local-llm/vllm-explained
 https://www.promptquorum.com/power-local-llm/vllm-mlx-review
