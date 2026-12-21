@@ -909,6 +909,7 @@ const HUB_THEMES: Array<{
       'hanoki-review',
       'jan-review',
       'deepchat-review',
+      'witsy-review',
       'nativ-review',
       'newelle-review',
       'iimagine-desktop-review',
