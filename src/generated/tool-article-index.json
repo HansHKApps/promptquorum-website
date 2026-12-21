@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 437,
+    "totalCount": 438,
     "capped": true
   },
   "llama.cpp": {
@@ -15146,6 +15146,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "vow-ask-your-files-review",
+        "title": "Vow Ask Your Files Review: Local Document Search for Windows",
+        "url": "/power-local-llm/vow-ask-your-files-review",
+        "dateModified": "2026-12-21",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
@@ -15200,17 +15208,9 @@
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
         "dateModified": "2026-12-20",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cline-review",
-        "title": "Cline Review: The Open-Source Agent That Grew From Claude Dev",
-        "url": "/power-local-llm/cline-review",
-        "dateModified": "2026-12-20",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 313,
+    "totalCount": 314,
     "capped": true
   },
   "Qdrant": {
@@ -19217,6 +19217,28 @@
       }
     ],
     "totalCount": 3,
+    "capped": false
+  },
+  "Vow Ask Your Files": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "vow-ask-your-files-review",
+        "title": "Vow Ask Your Files Review: Local Document Search for Windows",
+        "url": "/power-local-llm/vow-ask-your-files-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   },
   "OneTrainer": {

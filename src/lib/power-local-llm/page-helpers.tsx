@@ -1267,7 +1267,7 @@ const HUB_THEMES: Array<{
       'wechat-local-llm-integration-2026',
       'khoj-ai-second-brain-review',
       'dayflow-review',
-      'ai-notebook-review',
+      'ai-notebook-review', 'vow-ask-your-files-review',
       'obsidian-logseq-ai-plugins',
       'second-me-review',
       'cognira-review',
