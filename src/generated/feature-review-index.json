@@ -2293,5 +2293,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "videolingo-review",
     "url": "/power-local-llm/videolingo-review"
+  },
+  "bolt-diy": {
+    "cluster": "power-local-llm",
+    "urlSlug": "bolt-diy-review",
+    "url": "/power-local-llm/bolt-diy-review"
   }
 }
