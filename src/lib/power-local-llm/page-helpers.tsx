@@ -910,6 +910,7 @@ const HUB_THEMES: Array<{
       'jan-review',
       'deepchat-review',
       'witsy-review',
+      'indie-ingenuity-compass-review',
       'nativ-review',
       'newelle-review',
       'iimagine-desktop-review',

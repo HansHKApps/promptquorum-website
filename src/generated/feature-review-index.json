@@ -2304,6 +2304,11 @@
     "urlSlug": "witsy-review",
     "url": "/power-local-llm/witsy-review"
   },
+  "indie-ingenuity-compass": {
+    "cluster": "power-local-llm",
+    "urlSlug": "indie-ingenuity-compass-review",
+    "url": "/power-local-llm/indie-ingenuity-compass-review"
+  },
   "onetrainer": {
     "cluster": "power-local-llm",
     "urlSlug": "onetrainer-review",
