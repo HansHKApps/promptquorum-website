@@ -1,0 +1,74 @@
+
+## 2026-12-21 (vs HEAD)
+- Zero1LLM: Local AI With Desktop Connection (Not Benchmarked)
+- Zero1LLM: Local AI With Desktop Connection (Not Benchmarked)
+- **Zero1LLM is a proprietary local AI app whose Android version is on Google Play, alongside desktop apps for Windows, Mac and Linux.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.
+- **What it does:** According to the Play listing, it runs supported models on the phone, connects to Zero1LLM on your Mac or PC, or uses cloud providers, and offers web search with sources and file attachments.
+- **Price:** The maker lists a Free tier with the mobile app included; paid plans start at $15 a month.
+- **Privacy:** The privacy policy says local chats stay on your devices; messages relayed between phone and computer pass through the maker\'s servers and are deleted after delivery, after three hours at most.
+- **Install path:** Google Play; the listing shows an update on 16 December 2026.
+- The details above come from the Play listing and the maker\'s website and privacy policy; we have not opened Zero1LLM on our test phones. Full notes: [Zero1LLM review](/power-local-llm/zero1llm-review).
+- Zero1LLM: Lokale KI mit Desktop-Verbindung (nicht gemessen)
+- Zero1LLM: Lokale KI mit Desktop-Verbindung (nicht gemessen)
+- **Zero1LLM ist eine proprietäre lokale KI-App, deren Android-Version bei Google Play erhältlich ist, neben Desktop-Apps für Windows, Mac und Linux.** Sie kam nach dem Hauptvergleich hinzu, steht daher nicht in der Vergleichstabelle und war nicht Teil unserer Tests.
+- **Was sie tut:** Laut Play-Eintrag führt sie unterstützte Modelle auf dem Smartphone aus, verbindet sich mit Zero1LLM auf Mac oder PC oder nutzt Cloud-Anbieter und bietet Websuche mit Quellen und Dateianhänge.
+- **Preis:** Der Anbieter nennt einen Gratis-Tarif inklusive mobiler App; Bezahltarife beginnen bei 15 $ im Monat.
+- **Datenschutz:** Laut Datenschutzerklärung bleiben lokale Chats auf Ihren Geräten; zwischen Smartphone und Computer weitergeleitete Nachrichten laufen über Server des Anbieters und werden nach Zustellung, spätestens nach drei Stunden, gelöscht.
+- **Installation:** Google Play; der Eintrag zeigt eine Aktualisierung am 16. Dezember 2026.
+- Die Angaben stammen aus dem Play-Eintrag, der Website und der Datenschutzerklärung des Anbieters; wir haben Zero1LLM nicht auf unseren Testtelefonen geöffnet. Alle Details: [Zero1LLM-Rezension](/de/power-local-llm/zero1llm-review).
+- Zero1LLM : IA locale reliée à l’ordinateur (non mesuré)
+- Zero1LLM : IA locale reliée à l’ordinateur (non mesuré)
+- **Zero1LLM est une application d’IA locale propriétaire dont la version Android est sur Google Play, à côté d’applications Windows, Mac et Linux.** Ajoutée après le comparatif principal, elle ne figure pas dans le tableau et n’a pas fait partie de nos essais.
+- **Ce qu’elle fait :** Selon la fiche Play, elle exécute des modèles pris en charge sur le téléphone, se connecte à Zero1LLM sur Mac ou PC ou utilise des fournisseurs cloud, avec recherche web sourcée et pièces jointes.
+- **Prix :** L’éditeur annonce une offre gratuite incluant l’application mobile ; les offres payantes débutent à 15 $ par mois.
+- **Confidentialité :** Selon la politique, les discussions locales restent sur vos appareils ; les messages relayés entre téléphone et ordinateur passent par les serveurs de l’éditeur et sont supprimés après remise, au plus tard après trois heures.
+- **Installation :** Google Play ; la fiche indique une mise à jour le 16 décembre 2026.
+- Ces informations viennent de la fiche Play, du site et de la politique de confidentialité de l’éditeur ; nous n’avons pas ouvert Zero1LLM sur nos téléphones de test. Notes complètes : [test de Zero1LLM](/fr/power-local-llm/zero1llm-review).
+- Zero1LLM：PCとつながるローカルAI（未計測）
+- Zero1LLM：PCとつながるローカルAI（未計測）
+- **Zero1LLMはプロプライエタリのローカルAIアプリで、Windows・Mac・Linux版に加え、Android版がGoogle Playで公開されています。** 本比較の後に追加したため、比較表には含まれず、テストもしていません。
+- **できること：** Playの掲載情報によると、対応モデルをスマートフォンで実行するほか、MacやPCのZero1LLMに接続したりクラウド提供元を使ったりでき、出典付きWeb検索とファイル添付に対応します。
+- **料金：** 開発元はモバイルアプリを含む無料プランを案内しており、有料プランは月15ドルからです。
+- **プライバシー：** ポリシーによると、ローカルのチャットは端末内に残ります。スマートフォンとPC間で中継されるメッセージは開発元のサーバーを通り、配信後（遅くとも3時間後）に削除されます。
+- **導入方法：** Google Play。掲載情報には2026年12月16日の更新があります。
+- 上記はPlayの掲載情報と開発元のサイト、プライバシーポリシーに基づきます。当方のテスト端末でZero1LLMは開いていません。詳細：[Zero1LLMレビュー](/ja/power-local-llm/zero1llm-review)。
+- Zero1LLM：可连接电脑的本地 AI（未测速）
+- Zero1LLM：可连接电脑的本地 AI（未测速）
+- **Zero1LLM 是一款专有的本地 AI 应用，除 Windows、Mac 和 Linux 版外，Android 版已在 Google Play 上架。** 它是在主对比之后加入的，因此不在对比表中，也未参与我们的测试。
+- **功能：** 据 Play 页面介绍，可在手机上运行支持的模型、连接 Mac 或 PC 上的 Zero1LLM，或使用云端提供商，并支持带来源的网页搜索和文件附件。
+- **价格：** 开发商称免费套餐包含移动应用；付费套餐每月 15 美元起。
+- **隐私：** 政策称本地聊天保留在您的设备上；手机与电脑间中转的消息经开发商服务器，送达后删除，最迟三小时。
+- **安装方式：** Google Play；页面显示 2026 年 12 月 16 日更新。
+- 以上信息来自 Play 页面以及开发商网站和隐私政策；我们没有在测试手机上打开过 Zero1LLM。完整说明：[Zero1LLM 评测](/zh/power-local-llm/zero1llm-review)。
+- Zero1LLM: IA local conectada al ordenador (sin medir)
+- Zero1LLM: IA local conectada al ordenador (sin medir)
+- **Zero1LLM es una app de IA local propietaria cuya versión de Android está en Google Play, junto a apps para Windows, Mac y Linux.** Se añadió después de la comparativa principal, así que no figura en la tabla ni formó parte de nuestras pruebas.
+- **Qué hace:** Según la ficha de Play, ejecuta modelos compatibles en el teléfono, se conecta a Zero1LLM en tu Mac o PC o usa proveedores en la nube, con búsqueda web con fuentes y archivos adjuntos.
+- **Precio:** El fabricante anuncia un plan gratis que incluye la app móvil; los de pago empiezan en 15 $ al mes.
+- **Privacidad:** Según la política, los chats locales permanecen en tus dispositivos; los mensajes retransmitidos entre teléfono y ordenador pasan por servidores del fabricante y se borran tras la entrega, como máximo a las tres horas.
+- **Instalación:** Google Play; la ficha muestra una actualización el 16 de diciembre de 2026.
+- Los datos proceden de la ficha de Play, la web y la política de privacidad del fabricante; no hemos abierto Zero1LLM en nuestros teléfonos de prueba. Notas completas: [reseña de Zero1LLM](/es/power-local-llm/zero1llm-review).
+- Zero1LLM: IA local com conexão ao computador (não medido)
+- Zero1LLM: IA local com conexão ao computador (não medido)
+- **O Zero1LLM é um app de IA local proprietário cuja versão Android está no Google Play, ao lado de apps para Windows, Mac e Linux.** Foi incluído depois da comparação principal, por isso não está na tabela nem fez parte dos testes.
+- **O que faz:** Segundo a ficha do Play, executa modelos compatíveis no celular, conecta-se ao Zero1LLM no Mac ou PC ou usa provedores em nuvem, com busca na web com fontes e anexos.
+- **Preço:** O fabricante anuncia um plano gratuito com o app móvel incluído; os pagos começam em US$ 15 por mês.
+- **Privacidade:** Segundo a política, chats locais ficam nos seus dispositivos; mensagens retransmitidas entre celular e computador passam por servidores do fabricante e são apagadas após a entrega, no máximo em três horas.
+- **Instalação:** Google Play; a ficha mostra atualização em 16 de dezembro de 2026.
+- Os dados vêm da ficha do Play, do site e da política de privacidade do fabricante; não abrimos o Zero1LLM em nossos celulares de teste. Notas completas: [análise do Zero1LLM](/pt/power-local-llm/zero1llm-review).
+- Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب (لم يُقَس)
+- Zero1LLM: ذكاء اصطناعي محلي يتصل بالحاسوب (لم يُقَس)
+- **Zero1LLM تطبيق ذكاء اصطناعي محلي مملوك، نسخة Android منه متاحة على Google Play إلى جانب تطبيقات Windows وMac وLinux.** أُضيف بعد المقارنة الرئيسية، فليس في جدول المقارنة ولم يكن ضمن اختباراتنا.
+- **ما يفعله:** وفق صفحة Play يشغّل النماذج المدعومة على الهاتف، أو يتصل بـZero1LLM على Mac أو PC، أو يستخدم مزوّدين سحابيين، مع بحث ويب مُسنَد وإرفاق الملفات.
+- **السعر:** تعلن الشركة خطة مجانية تشمل تطبيق الهاتف؛ وتبدأ الخطط المدفوعة من 15 دولاراً شهرياً.
+- **الخصوصية:** وفق السياسة تبقى المحادثات المحلية على أجهزتك؛ والرسائل المنقولة بين الهاتف والحاسوب تمر بخوادم الشركة وتُحذف بعد التسليم، وخلال ثلاث ساعات على الأكثر.
+- **طريقة التثبيت:** Google Play؛ وتُظهر الصفحة تحديثاً في 16 ديسمبر 2026.
+- المعلومات أعلاه من صفحة Play وموقع الشركة وسياسة الخصوصية؛ ولم نفتح Zero1LLM على هواتف الاختبار لدينا. الملاحظات الكاملة: [مراجعة Zero1LLM](/ar/power-local-llm/zero1llm-review).
+- Zero1LLM: 컴퓨터와 연결되는 로컬 AI(미측정)
+- Zero1LLM: 컴퓨터와 연결되는 로컬 AI(미측정)
+- **Zero1LLM은 독점 로컬 AI 앱으로, Windows·Mac·Linux 앱과 함께 Android 버전이 Google Play에 있습니다.** 주요 비교 이후에 추가되어 비교 표에 없으며 시험 대상도 아니었습니다.
+- **기능:** Play 등록 정보에 따르면 지원 모델을 휴대폰에서 실행하거나 Mac·PC의 Zero1LLM에 연결하거나 클라우드 제공업체를 사용하며, 출처 있는 웹 검색과 파일 첨부를 지원합니다.
+- **가격:** 제작사는 모바일 앱이 포함된 무료 플랜을 안내하며 유료 플랜은 월 15달러부터입니다.
+- **개인정보:** 처리방침에 따르면 로컬 채팅은 내 기기에 남고, 휴대폰과 컴퓨터 사이에 중계되는 메시지는 제작사 서버를 거쳐 전달 후 늦어도 3시간 안에 삭제됩니다.
+- **설치 경로:** Google Play. 등록 정보에 2026년 12월 16일 업데이트가 표시됩니다.
+- 위 내용은 Play 등록 정보와 제작사 웹사이트, 개인정보 처리방침에 근거합니다. 테스트 휴대폰에서 Zero1LLM을 열어 보지는 않았습니다. 자세한 내용: [Zero1LLM 리뷰](/ko/power-local-llm/zero1llm-review).
