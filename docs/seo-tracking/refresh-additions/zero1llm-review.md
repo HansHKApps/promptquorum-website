@@ -1,0 +1,590 @@
+
+## 2026-12-21 (vs HEAD)
+- Zero1LLM is an app for Windows, Apple Silicon Macs, Linux and Android that, per its website, runs open models on your own device and adds web search with sources, file and chart work and a permissioned AI browser. This review reflects [zero1llm.ai](https://www.zero1llm.ai/) as checked on 21 December
+- Zero1LLM review: local AI chat for Windows, Mac, Linux and Android, with web search, file chat, browser control, prices and privacy checked.
+- Zero1LLM review: open models on your own device, with web search and file reading. Platforms, installers, plans and privacy.
+- People comparing local AI chat apps who want to know what Zero1LLM needs, what it costs, how it installs and what data leaves the device.
+- run open models on windows mac linux and android
+- **Zero1LLM (desktop version 0.3.0) is a local AI app for Windows, Apple Silicon Macs, Linux and Android that, per its website, keeps your chats and local models on your device and can search the web or use a browser with your permission.** The Free plan has no time limit; PromptQuorum has not instal
+- A Windows 10 or 11 PC (64-bit), a Mac with an M1 chip or newer, or a 64-bit Linux PC (Ubuntu 22.04, Debian 12, Fedora 39 or newer), with at least 8 GB of memory (16 GB recommended) and a free account. A graphics card is optional, and there is an Android app.
+- Runs open models from Hugging Face on your own computer.
+- Chats with your documents and analyses spreadsheets with charts.
+- Browser control asks permission for each site (Windows and macOS).
+- Desktop installers are signed, according to the installation guide.
+- Zero1LLM is a local AI app for desktop and Android that adds web search, browser control and file reading.
+- You download a model, chat with it on your own device, and can let it search the web or use a browser site by site.
+- Maintenance: the Android listing was updated on 16 December 2026 and the 0.3.0 desktop installers are dated 1 December 2026, so no stale-project warning applies.
+- License: proprietary under the maker\'s terms, with open-source components under their own licences; no source repository is linked.
+- Cost: Free tier with no time limit; Pro is $15 a month, with higher plans above it.
+- Cloud use: hosted models and your own API keys need a paid plan.
+- Basis: the maker\'s website and the Google Play listing, read on 21 December 2026, with no hands-on testing.
+- **Zero1LLM is a local AI app that runs open models on your own computer or phone, with optional cloud models on paid plans.** The [website](https://www.zero1llm.ai/) names Zeronex Systems Private Limited of Bengaluru, India, as the company behind it.
+- Open models come from Hugging Face. The desktop app covers Windows, macOS and Linux, and the Android app can run a model on the phone or connect to your computer. A command line tool, z1llm, installs through npm and needs the desktop app open.
+- **Desktop installers come from the Zero1LLM website; the Android app comes from Google Play.**
+- [Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)
+- [Zero1LLM_0.3.0_aarch64.dmg](https://www.zero1llm.ai/download) (79 MB)
+- [Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB); Fedora uses a one-line install
+- [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm); iPhone app announced as coming soon
+- Desktop version reviewed: 0.3.0, with installer files dated 1 December 2026 on the download server. The Android listing shows an update on 16 December 2026, the latest upstream update found. The [installation guide](https://www.zero1llm.ai/docs/install) says the Windows installer is code-signed and 
+- A graphics card is optional on Windows and Linux. A free account is required, and after one sign-in the app and local models work offline; web search, the browser and hosted models need a connection. The terms set a minimum age of 18.
+- **Zero1LLM has a Free tier with no time limit; paid plans add hosted models, your own cloud keys and more devices.**
+- 1 device, local models, web search, browser beside chat, mobile app
+- 2 devices, hosted open-source models with usage limits, your own keys or cloud
+- $20 per member per month, minimum 3
+- 2 devices per member, 1.5× Pro usage limits
+- 5 devices, 5× Pro usage limits
+- Custom device and usage limits, dedicated support
+- Read from [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) on 21 December 2026. According to the [refund policy](https://www.zero1llm.ai/refunds), each payment buys 30 days and nothing renews by itself. Models on your own computer have no usage limits. With your own key or cloud account, the p
+- Compare memory and system with the requirements above; Intel Macs are not supported.
+- Take the file for your system from the download page, or the Android app from Google Play.
+- The pricing page says a free account is required; after one sign-in local models work offline.
+- The app checks your computer and shows which models it expects to run well.
+- Ask the web for sourced answers, attach documents or images, and allow or deny browser actions when asked.
+- **Web search.** Answers come with sources, using DuckDuckGo, Brave, Bing or your own SearXNG server.
+- **Browser control.** The AI uses a browser only where you allow it, site by site. This is available on Windows and macOS, not yet on Linux.
+- **Files, data and charts.** The app answers from your documents with page sources, analyses spreadsheets with charts and creates PDF, Word, Excel and PowerPoint files.
+- **Pictures, video and voice.** Image and short video generation and offline voice typing are listed; image generation on Linux needs Ubuntu 24.04 or newer.
+- **Memory, projects and connectors.** You can view and edit saved memory, work in project folders with reviewed changes, and connect services such as GitHub through MCP.
+- **Cloud models (paid plans).** Hosted open-source models, or OpenAI, Anthropic, Gemini, OpenRouter and other servers with your own key or cloud account.
+- **Android app.** Runs models on the phone, connects to your Mac or PC, and syncs conversations, according to the Play listing.
+- **The maker says local models, chats, memory and files stay on your device.** Web searches and allowed pages go from your computer to the search engine and the sites concerned, and API keys sit in the operating system\'s keychain.
+- According to the [privacy policy](https://www.zero1llm.ai/privacy) (dated 13 November 2026), messages to hosted models pass through the maker\'s servers to DeepInfra, Fireworks AI or OpenRouter in the United States, and their content is not stored. Messages between phone and computer are relayed thr
+- **Windows, Apple Silicon and Linux users with 16 GB or more** who want one app for local chat, web search and file reading.
+- **People who want their phone to reach models on their own computer**, and who accept a free account.
+- **Hands-on quality and speed.** PromptQuorum did not run Zero1LLM, so model performance and browser control are the maker\'s claims.
+- **Source code.** No repository is linked, so the privacy statements cannot be checked against the code.
+- **Track record.** The product is young: the maker\'s introduction post is dated 7 October 2026.
+- **Release notes.** No public changelog was found, so the changes up to 0.3.0 are not documented.
+- The pricing page says yes after one sign-in, once a model is downloaded. Web search, the browser and hosted models need a connection.
+- Yes, on Pro and higher plans, with your own OpenAI or Anthropic key; messages go straight to that provider, which bills you.
+- Not yet: the website marks the App Store version as coming soon.
+- Can Windows still warn me when I install it?
+- The installation guide says SmartScreen can appear for a new release even though the installer is signed; check that the publisher is Zeronex.
+- Zero1LLM is a free-to-start app that, per its website, pairs local open models with sourced web search, file and chart work and site-by-site browser permissions on Windows, Mac and Linux, with an Android companion. Against that, it is a young product with a mandatory account, a proprietary licence a
+- [Zero1LLM website](https://www.zero1llm.ai/) and [download page](https://www.zero1llm.ai/download): version, installers and requirements, checked 21 December 2026.
+- [Installation guide](https://www.zero1llm.ai/docs/install): systems, signing and updates.
+- [Pricing](https://www.zero1llm.ai/pricing) and [refund policy](https://www.zero1llm.ai/refunds): plans and payment terms.
+- [Privacy policy](https://www.zero1llm.ai/privacy) and [terms](https://www.zero1llm.ai/terms): data flows, licence and company details.
+- [Google Play listing](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): Android features and update date.
+- People evaluating a local AI chat app for Windows, Apple Silicon, Linux or Android
+- Zero1LLM ist eine App für Windows, Macs mit Apple Silicon, Linux und Android, die laut ihrer Website offene Modelle auf dem eigenen Gerät ausführt und Websuche mit Quellen, Arbeit mit Dateien und Diagrammen sowie einen KI-Browser mit Berechtigungen ergänzt. Diese Rezension gibt [zero1llm.ai](https:/
+- Zero1LLM-Rezension: lokale KI für Windows, Mac, Linux und Android mit Websuche, Datei-Chat und Browsersteuerung. Preise und Datenschutz geprüft.
+- Zero1LLM-Rezension: offene Modelle auf dem eigenen Gerät, mit Websuche und Dateilesen. Plattformen, Installer, Tarife und Datenschutz.
+- Nutzer, die lokale KI-Chat-Apps vergleichen und wissen möchten, was Zero1LLM benötigt, was es kostet, wie es sich installiert und welche Daten das Gerät verlassen.
+- offene modelle unter windows mac linux und android ausführen
+- **Zero1LLM (Desktop-Version 0.3.0) ist eine lokale KI-App für Windows, Macs mit Apple Silicon, Linux und Android, die laut ihrer Website Chats und lokale Modelle auf Ihrem Gerät behält und mit Ihrer Erlaubnis im Web suchen oder einen Browser bedienen kann.** Der Gratis-Tarif ist zeitlich unbegrenzt;
+- Einen Windows-10- oder -11-PC (64 Bit), einen Mac mit M1-Chip oder neuer oder einen 64-Bit-Linux-PC (Ubuntu 22.04, Debian 12, Fedora 39 oder neuer), mindestens 8 GB Arbeitsspeicher (empfohlen 16 GB) und ein kostenloses Konto. Eine Grafikkarte ist optional, und es gibt eine Android-App.
+- Führt offene Modelle von Hugging Face auf dem eigenen Computer aus.
+- Chattet mit Ihren Dokumenten und wertet Tabellen mit Diagrammen aus.
+- Die Browsersteuerung fragt für jede Website nach Erlaubnis (Windows und macOS).
+- Die Desktop-Installer sind laut Installationsanleitung signiert.
+- Zero1LLM ist eine lokale KI-App für Desktop und Android mit Websuche, Browsersteuerung und Dateilesen.
+- Sie laden ein Modell, chatten damit auf Ihrem Gerät und können es im Web suchen oder Website für Website einen Browser bedienen lassen.
+- Pflege: Der Android-Eintrag wurde am 16. Dezember 2026 aktualisiert, die Desktop-Installer 0.3.0 sind vom 1. Dezember 2026; eine Warnung wegen Inaktivität entfällt.
+- Lizenz: proprietär nach den Bedingungen des Anbieters, Open-Source-Komponenten unter eigenen Lizenzen; ein Quellcode-Repository ist nicht verlinkt.
+- Kosten: Gratis-Tarif ohne Zeitlimit; Pro kostet 15 $ im Monat, darüber liegen weitere Tarife.
+- Cloud: Gehostete Modelle und eigene API-Schlüssel erfordern einen Bezahltarif.
+- Grundlage: Website des Anbieters und Google-Play-Eintrag, gelesen am 21. Dezember 2026, ohne eigenen Test.
+- **Zero1LLM ist eine lokale KI-App, die offene Modelle auf Ihrem Computer oder Smartphone ausführt; Cloud-Modelle gibt es optional in Bezahltarifen.** Die [Website](https://www.zero1llm.ai/) nennt Zeronex Systems Private Limited aus Bengaluru, Indien, als Unternehmen dahinter.
+- Die offenen Modelle stammen von Hugging Face. Die Desktop-App läuft unter Windows, macOS und Linux; die Android-App führt ein Modell auf dem Smartphone aus oder verbindet sich mit Ihrem Computer. Das Kommandozeilenwerkzeug z1llm wird über npm installiert und benötigt die geöffnete Desktop-App.
+- **Die Desktop-Installer gibt es auf der Zero1LLM-Website, die Android-App bei Google Play.**
+- [Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)
+- [Zero1LLM_0.3.0_aarch64.dmg](https://www.zero1llm.ai/download) (79 MB)
+- [Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB); unter Fedora per Einzeiler
+- [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm); iPhone-App als „demnächst“ angekündigt
+- Geprüfte Desktop-Version: 0.3.0, mit Installerdateien vom 1. Dezember 2026 auf dem Download-Server. Der Android-Eintrag zeigt eine Aktualisierung am 16. Dezember 2026, das jüngste gefundene Update. Laut [Installationsanleitung](https://www.zero1llm.ai/docs/install) ist der Windows-Installer codesign
+- Unter Windows und Linux ist eine Grafikkarte optional. Ein kostenloses Konto ist erforderlich; nach einmaliger Anmeldung arbeiten App und lokale Modelle offline, Websuche, Browser und gehostete Modelle brauchen eine Verbindung. Die Bedingungen setzen ein Mindestalter von 18 Jahren.
+- **Zero1LLM hat einen Gratis-Tarif ohne Zeitlimit; Bezahltarife ergänzen gehostete Modelle, eigene Cloud-Schlüssel und mehr Geräte.**
+- 1 Gerät, lokale Modelle, Websuche, Browser neben dem Chat, mobile App
+- 2 Geräte, gehostete Open-Source-Modelle mit Nutzungslimits, eigene Schlüssel oder Cloud
+- 20 $ pro Mitglied und Monat, mindestens 3
+- 2 Geräte pro Mitglied, 1,5-fache Pro-Limits
+- 5 Geräte, 5-fache Pro-Limits
+- Individuelle Geräte- und Nutzungslimits, eigener Support
+- Gelesen auf [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) am 21. Dezember 2026; Preise in US-Dollar. Laut [Erstattungsrichtlinie](https://www.zero1llm.ai/refunds) gilt jede Zahlung für 30 Tage, nichts verlängert sich automatisch. Modelle auf dem eigenen Computer haben keine Nutzungslimits. 
+- Vergleichen Sie Speicher und System mit den Anforderungen oben; Intel-Macs werden nicht unterstützt.
+- Laden Sie die Datei für Ihr System von der Download-Seite oder die Android-App bei Google Play.
+- Laut Preisseite ist ein kostenloses Konto nötig; nach einmaliger Anmeldung laufen lokale Modelle offline.
+- Die App prüft Ihren Computer und zeigt, welche Modelle voraussichtlich gut laufen.
+- Lassen Sie im Web mit Quellen suchen, hängen Sie Dokumente oder Bilder an und erlauben oder verweigern Sie Browseraktionen.
+- **Websuche.** Antworten kommen mit Quellen, über DuckDuckGo, Brave, Bing oder den eigenen SearXNG-Server.
+- **Browsersteuerung.** Die KI nutzt einen Browser nur dort, wo Sie es erlauben, Website für Website. Verfügbar unter Windows und macOS, noch nicht unter Linux.
+- **Dateien, Daten und Diagramme.** Die App antwortet aus Ihren Dokumenten mit Seitenangaben, wertet Tabellen mit Diagrammen aus und erstellt PDF-, Word-, Excel- und PowerPoint-Dateien.
+- **Bilder, Video und Sprache.** Genannt werden Bild- und Kurzvideoerzeugung sowie Offline-Spracheingabe; Bilderzeugung unter Linux braucht Ubuntu 24.04 oder neuer.
+- **Gedächtnis, Projekte und Konnektoren.** Gespeicherte Erinnerungen lassen sich ansehen und bearbeiten, Projektordner mit geprüften Änderungen nutzen und Dienste wie GitHub über MCP verbinden.
+- **Cloud-Modelle (Bezahltarife).** Gehostete Open-Source-Modelle oder OpenAI, Anthropic, Gemini, OpenRouter und weitere Server mit eigenem Schlüssel oder Cloud-Konto.
+- **Android-App.** Führt laut Play-Eintrag Modelle auf dem Smartphone aus, verbindet sich mit Mac oder PC und synchronisiert Unterhaltungen.
+- **Laut Anbieter bleiben lokale Modelle, Chats, Erinnerungen und Dateien auf Ihrem Gerät.** Websuchen und erlaubte Seiten gehen von Ihrem Computer direkt an Suchmaschine und Websites, API-Schlüssel liegen im Schlüsselbund des Betriebssystems.
+- Laut [Datenschutzerklärung](https://www.zero1llm.ai/privacy) (Stand 13. November 2026) laufen Nachrichten an gehostete Modelle über die Server des Anbieters zu DeepInfra, Fireworks AI oder OpenRouter in den USA; Inhalte werden demnach nicht gespeichert. Nachrichten zwischen Smartphone und Computer w
+- **Nutzer von Windows, Apple Silicon und Linux mit 16 GB oder mehr**, die eine App für lokalen Chat, Websuche und Dateilesen wollen.
+- **Wer vom Smartphone auf Modelle auf dem eigenen Computer zugreifen möchte** und ein kostenloses Konto akzeptiert.
+- **Qualität und Tempo in der Praxis.** PromptQuorum hat Zero1LLM nicht ausgeführt; Modellleistung und Browsersteuerung sind Angaben des Anbieters.
+- **Quellcode.** Ein Repository ist nicht verlinkt, die Datenschutzangaben lassen sich also nicht am Code prüfen.
+- **Erfahrungsgeschichte.** Das Produkt ist jung: Der Vorstellungsbeitrag des Anbieters ist auf den 7. Oktober 2026 datiert.
+- **Versionshinweise.** Ein öffentliches Changelog wurde nicht gefunden, die Änderungen bis 0.3.0 sind also nicht dokumentiert.
+- Laut Preisseite ja, nach einmaliger Anmeldung und mit geladenem Modell. Websuche, Browser und gehostete Modelle brauchen eine Verbindung.
+- Kann ich darin ChatGPT- oder Claude-Modelle nutzen?
+- Ja, ab dem Pro-Tarif mit eigenem OpenAI- oder Anthropic-Schlüssel; die Nachrichten gehen direkt an diesen Anbieter, der auch abrechnet.
+- Noch nicht: Die Website kennzeichnet die App-Store-Version als demnächst verfügbar.
+- Kann Windows bei der Installation trotzdem warnen?
+- Laut Installationsanleitung kann SmartScreen bei einer neuen Version erscheinen, obwohl der Installer signiert ist; prüfen Sie, dass der Herausgeber Zeronex ist.
+- Zero1LLM ist eine kostenlos startbare App, die laut ihrer Website lokale offene Modelle unter Windows, Mac und Linux mit Websuche samt Quellen, Datei- und Diagrammarbeit und Browserrechten pro Website verbindet, dazu eine Android-App. Dagegen stehen das geringe Alter, ein Pflichtkonto, eine propriet
+- [Zero1LLM-Website](https://www.zero1llm.ai/) und [Download-Seite](https://www.zero1llm.ai/download): Version, Installer und Anforderungen, geprüft am 21. Dezember 2026.
+- [Installationsanleitung](https://www.zero1llm.ai/docs/install): Systeme, Signierung und Updates.
+- [Preise](https://www.zero1llm.ai/pricing) und [Erstattungsrichtlinie](https://www.zero1llm.ai/refunds): Tarife und Zahlungsbedingungen.
+- [Datenschutzerklärung](https://www.zero1llm.ai/privacy) und [Nutzungsbedingungen](https://www.zero1llm.ai/terms): Datenflüsse, Lizenz und Unternehmensangaben.
+- [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): Android-Funktionen und Aktualisierungsdatum.
+- Zero1LLM es una app para Windows, Mac con Apple Silicon, Linux y Android que, según su web, ejecuta modelos abiertos en tu dispositivo y añade búsqueda web con fuentes, trabajo con archivos y gráficos y un navegador de IA con permisos. Esta reseña refleja [zero1llm.ai](https://www.zero1llm.ai/) tal 
+- Reseña de Zero1LLM: IA local en Windows, Mac, Linux y Android con búsqueda web, chat con archivos y navegador. Precios y privacidad revisados.
+- Reseña de Zero1LLM: modelos abiertos en tu dispositivo, con búsqueda web y lectura de archivos. Plataformas, instaladores, planes y privacidad.
+- Quienes comparan apps de chat de IA local y quieren saber qué necesita Zero1LLM, cuánto cuesta, cómo se instala y qué datos salen del dispositivo.
+- ejecutar modelos abiertos en windows mac linux y android
+- **Zero1LLM (versión de escritorio 0.3.0) es una app de IA local para Windows, Mac con Apple Silicon, Linux y Android que, según su web, guarda tus chats y modelos locales en tu dispositivo y puede buscar en la web o usar un navegador con tu permiso.** El plan gratis no caduca; PromptQuorum no ha ins
+- Un PC con Windows 10 u 11 (64 bits), un Mac con chip M1 o posterior, o un PC Linux de 64 bits (Ubuntu 22.04, Debian 12, Fedora 39 o posterior), al menos 8 GB de memoria (16 GB recomendados) y una cuenta gratuita. La tarjeta gráfica es opcional y hay app para Android.
+- Ejecuta modelos abiertos de Hugging Face en tu ordenador.
+- Conversa con tus documentos y analiza hojas de cálculo con gráficos.
+- El control del navegador pide permiso para cada sitio (Windows y macOS).
+- Los instaladores de escritorio están firmados, según la guía de instalación.
+- Zero1LLM es una app de IA local para escritorio y Android con búsqueda web, navegador y lectura de archivos.
+- Descargas un modelo, chateas con él en tu dispositivo y puedes dejar que busque en la web o use un navegador sitio por sitio.
+- Mantenimiento: la ficha de Android se actualizó el 16 de diciembre de 2026 y los instaladores 0.3.0 son del 1 de diciembre de 2026; no procede aviso de abandono.
+- Licencia: propietaria según las condiciones del fabricante, con componentes de código abierto bajo sus licencias; no se enlaza repositorio.
+- Coste: plan gratis sin límite de tiempo; Pro cuesta 15 $ al mes y hay planes superiores.
+- Nube: los modelos alojados y tus propias claves de API exigen un plan de pago.
+- Base: web del fabricante y ficha de Google Play, leídas el 21 de diciembre de 2026, sin pruebas propias.
+- **Zero1LLM es una app de IA local que ejecuta modelos abiertos en tu ordenador o teléfono, con modelos en la nube opcionales en los planes de pago.** La [web](https://www.zero1llm.ai/) nombra como empresa responsable a Zeronex Systems Private Limited, de Bengaluru (India).
+- Los modelos abiertos vienen de Hugging Face. La app de escritorio cubre Windows, macOS y Linux; la de Android ejecuta un modelo en el teléfono o se conecta a tu ordenador. La herramienta de terminal z1llm se instala con npm y requiere la app de escritorio abierta.
+- **Los instaladores de escritorio están en la web de Zero1LLM y la app de Android en Google Play.**
+- [Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)
+- [Zero1LLM_0.3.0_aarch64.dmg](https://www.zero1llm.ai/download) (79 MB)
+- [Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB); en Fedora, instalación en una línea
+- [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm); app para iPhone anunciada como «próximamente»
+- Versión de escritorio revisada: 0.3.0, con instaladores fechados el 1 de diciembre de 2026 en el servidor de descargas. La ficha de Android muestra una actualización el 16 de diciembre de 2026, la más reciente encontrada. Según la [guía de instalación](https://www.zero1llm.ai/docs/install), el insta
+- La tarjeta gráfica es opcional en Windows y Linux. Se necesita una cuenta gratuita; tras iniciar sesión una vez, la app y los modelos locales funcionan sin conexión, pero la búsqueda web, el navegador y los modelos alojados requieren internet. Las condiciones fijan una edad mínima de 18 años.
+- **Zero1LLM tiene un plan gratis sin límite de tiempo; los de pago añaden modelos alojados, claves de nube propias y más dispositivos.**
+- 1 dispositivo, modelos locales, búsqueda web, navegador junto al chat, app móvil
+- 2 dispositivos, modelos abiertos alojados con límites de uso, tus claves o tu nube
+- 20 $ por miembro al mes, mínimo 3
+- 2 dispositivos por miembro, límites 1,5× Pro
+- 5 dispositivos, límites 5× Pro
+- Límites de dispositivos y uso a medida, soporte dedicado
+- Leído en [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) el 21 de diciembre de 2026; precios en dólares estadounidenses. Según la [política de reembolsos](https://www.zero1llm.ai/refunds), cada pago cubre 30 días y nada se renueva solo. Los modelos en tu ordenador no tienen límites de uso. Co
+- Compara memoria y sistema con los requisitos; no se admiten Mac con Intel.
+- Toma el archivo de tu sistema en la página de descargas, o la app de Android en Google Play.
+- La página de precios pide una cuenta gratuita; tras iniciar sesión, los modelos locales funcionan sin conexión.
+- La app revisa tu ordenador y muestra qué modelos deberían funcionar bien.
+- Pide respuestas con fuentes de la web, adjunta documentos o imágenes y permite o deniega las acciones del navegador.
+- **Búsqueda web.** Respuestas con fuentes, mediante DuckDuckGo, Brave, Bing o tu propio servidor SearXNG.
+- **Control del navegador.** La IA usa un navegador solo donde lo permites, sitio por sitio. Disponible en Windows y macOS, aún no en Linux.
+- **Archivos, datos y gráficos.** La app responde a partir de tus documentos citando páginas, analiza hojas de cálculo con gráficos y crea archivos PDF, Word, Excel y PowerPoint.
+- **Imágenes, vídeo y voz.** Se anuncian generación de imágenes y vídeos cortos y dictado sin conexión; generar imágenes en Linux requiere Ubuntu 24.04 o posterior.
+- **Memoria, proyectos y conectores.** Puedes ver y editar la memoria guardada, trabajar en carpetas de proyecto con cambios revisados y conectar servicios como GitHub mediante MCP.
+- **Modelos en la nube (planes de pago).** Modelos abiertos alojados, o OpenAI, Anthropic, Gemini, OpenRouter y otros servidores con tu clave o tu nube.
+- **App de Android.** Según la ficha de Play, ejecuta modelos en el teléfono, se conecta a tu Mac o PC y sincroniza conversaciones.
+- **El fabricante afirma que los modelos locales, chats, memoria y archivos permanecen en tu dispositivo.** Las búsquedas y las páginas permitidas van desde tu ordenador al buscador y a los sitios, y las claves de API se guardan en el llavero del sistema.
+- Según la [política de privacidad](https://www.zero1llm.ai/privacy) (del 13 de noviembre de 2026), los mensajes a modelos alojados pasan por los servidores del fabricante hacia DeepInfra, Fireworks AI u OpenRouter en Estados Unidos, sin que se almacene su contenido. Los mensajes entre teléfono y orde
+- **Usuarios de Windows, Apple Silicon y Linux con 16 GB o más** que quieren una sola app para chat local, búsqueda web y lectura de archivos.
+- **Quienes quieren llegar desde el teléfono a los modelos de su ordenador** y aceptan una cuenta gratuita.
+- **Calidad y velocidad reales.** PromptQuorum no ejecutó Zero1LLM: el rendimiento y el control del navegador son afirmaciones del fabricante.
+- **Código fuente.** No se enlaza repositorio, por lo que las declaraciones de privacidad no pueden comprobarse en el código.
+- **Trayectoria.** El producto es joven: la entrada de presentación del fabricante es del 7 de octubre de 2026.
+- **Notas de versión.** No se encontró registro público de cambios, así que los cambios hasta la 0.3.0 no están documentados.
+- Según la página de precios, sí, tras iniciar sesión una vez y con un modelo descargado. La búsqueda web, el navegador y los modelos alojados necesitan internet.
+- Sí, a partir del plan Pro, con tu clave de OpenAI o Anthropic; los mensajes van directamente a ese proveedor, que te factura.
+- Todavía no: la web marca la versión de App Store como próximamente.
+- ¿Puede Windows avisarme al instalar?
+- La guía de instalación dice que SmartScreen puede aparecer con una versión nueva aunque el instalador esté firmado; comprueba que el editor sea Zeronex.
+- Zero1LLM es una app gratuita para empezar que, según su web, une modelos abiertos locales con búsqueda web con fuentes, trabajo con archivos y gráficos y permisos de navegador por sitio en Windows, Mac y Linux, con app para Android. En contra: es un producto joven, exige cuenta, tiene licencia propi
+- [Web de Zero1LLM](https://www.zero1llm.ai/) y [página de descargas](https://www.zero1llm.ai/download): versión, instaladores y requisitos, consultados el 21 de diciembre de 2026.
+- [Guía de instalación](https://www.zero1llm.ai/docs/install): sistemas, firma y actualizaciones.
+- [Precios](https://www.zero1llm.ai/pricing) y [reembolsos](https://www.zero1llm.ai/refunds): planes y condiciones de pago.
+- [Privacidad](https://www.zero1llm.ai/privacy) y [condiciones](https://www.zero1llm.ai/terms): flujos de datos, licencia y empresa.
+- [Ficha de Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): funciones de Android y fecha de actualización.
+- Zero1LLM est une application pour Windows, Mac Apple Silicon, Linux et Android qui, selon son site, exécute des modèles ouverts sur votre appareil et ajoute la recherche web avec sources, le travail sur fichiers et graphiques et un navigateur IA soumis à autorisation. Ce test reflète [zero1llm.ai](h
+- Test de Zero1LLM : IA locale sur Windows, Mac, Linux et Android avec recherche web, chat sur fichiers et navigateur. Prix et confidentialité.
+- Test de Zero1LLM : des modèles ouverts sur votre appareil, avec recherche web et lecture de fichiers. Plateformes, installation, offres et données.
+- Les personnes qui comparent des applications de chat IA locales et veulent savoir ce que Zero1LLM exige, coûte, comment il s’installe et quelles données quittent l’appareil.
+- exécuter des modèles ouverts sur windows mac linux et android
+- **Zero1LLM (version de bureau 0.3.0) est une application d’IA locale pour Windows, Mac Apple Silicon, Linux et Android qui, selon son site, garde vos discussions et modèles locaux sur votre appareil et peut chercher sur le web ou utiliser un navigateur avec votre accord.** L’offre gratuite est sans 
+- Un PC Windows 10 ou 11 (64 bits), un Mac à puce M1 ou plus récente, ou un PC Linux 64 bits (Ubuntu 22.04, Debian 12, Fedora 39 ou plus récent), au moins 8 Go de mémoire (16 Go recommandés) et un compte gratuit. La carte graphique est facultative et une application Android existe.
+- Exécute des modèles ouverts de Hugging Face sur votre ordinateur.
+- Dialogue avec vos documents et analyse des tableurs avec des graphiques.
+- Le contrôle du navigateur demande l’autorisation site par site (Windows et macOS).
+- Les installateurs de bureau sont signés, selon le guide d’installation.
+- Zero1LLM est une application d’IA locale pour ordinateur et Android, avec recherche web, navigateur et lecture de fichiers.
+- Vous téléchargez un modèle, discutez avec lui sur votre appareil et pouvez le laisser chercher sur le web ou utiliser un navigateur site par site.
+- Maintenance : la fiche Android a été mise à jour le 16 décembre 2026 et les installateurs 0.3.0 datent du 1er décembre 2026 ; aucun avertissement d’abandon.
+- Licence : propriétaire selon les conditions de l’éditeur, composants open source sous leurs propres licences ; aucun dépôt de code n’est lié.
+- Coût : offre gratuite sans limite de durée ; Pro à 15 $ par mois, puis des offres supérieures.
+- Cloud : les modèles hébergés et vos propres clés d’API exigent une offre payante.
+- Base : site de l’éditeur et fiche Google Play, consultés le 21 décembre 2026, sans essai pratique.
+- **Zero1LLM est une application d’IA locale qui exécute des modèles ouverts sur votre ordinateur ou votre téléphone, avec des modèles cloud en option dans les offres payantes.** Le [site](https://www.zero1llm.ai/) désigne Zeronex Systems Private Limited, à Bengaluru (Inde), comme société éditrice.
+- Les modèles ouverts viennent de Hugging Face. L’application de bureau couvre Windows, macOS et Linux ; l’application Android exécute un modèle sur le téléphone ou se connecte à votre ordinateur. L’outil en ligne de commande z1llm s’installe via npm et nécessite l’application de bureau ouverte.
+- **Les installateurs de bureau sont sur le site de Zero1LLM, l’application Android sur Google Play.**
+- [Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 Mo)
+- Mac Apple Silicon (M1 ou plus récent)
+- [Zero1LLM_0.3.0_aarch64.dmg](https://www.zero1llm.ai/download) (79 Mo)
+- [Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 Mo) ; sous Fedora, installation en une ligne
+- [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm) ; application iPhone annoncée comme « bientôt disponible »
+- Version de bureau examinée : 0.3.0, fichiers d’installation datés du 1er décembre 2026 sur le serveur de téléchargement. La fiche Android indique une mise à jour le 16 décembre 2026, la plus récente trouvée. Selon le [guide d’installation](https://www.zero1llm.ai/docs/install), l’installateur Window
+- La carte graphique est facultative sous Windows et Linux. Un compte gratuit est obligatoire ; après une première connexion, l’application et les modèles locaux fonctionnent hors ligne, mais la recherche web, le navigateur et les modèles hébergés demandent une connexion. Les conditions fixent l’âge m
+- **Zero1LLM propose une offre gratuite sans limite de durée ; les offres payantes ajoutent des modèles hébergés, vos propres clés cloud et plus d’appareils.**
+- 1 appareil, modèles locaux, recherche web, navigateur à côté du chat, application mobile
+- 2 appareils, modèles open source hébergés avec limites d’usage, vos clés ou votre cloud
+- 20 $ par membre et par mois, 3 minimum
+- 2 appareils par membre, limites 1,5× Pro
+- 5 appareils, limites 5× Pro
+- Limites d’appareils et d’usage sur mesure, assistance dédiée
+- Relevé sur [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) le 21 décembre 2026 ; prix en dollars US. Selon la [politique de remboursement](https://www.zero1llm.ai/refunds), chaque paiement couvre 30 jours et rien ne se renouvelle automatiquement. Les modèles sur votre ordinateur n’ont pas de 
+- Comparez mémoire et système avec la configuration ci-dessus ; les Mac Intel ne sont pas pris en charge.
+- Prenez le fichier de votre système sur la page de téléchargement, ou l’application Android sur Google Play.
+- La page des prix indique qu’un compte gratuit est requis ; après une connexion, les modèles locaux fonctionnent hors ligne.
+- L’application examine votre ordinateur et indique les modèles qui devraient bien tourner.
+- Demandez des réponses sourcées au web, joignez documents ou images, et autorisez ou refusez les actions du navigateur.
+- **Recherche web.** Réponses avec sources, via DuckDuckGo, Brave, Bing ou votre propre serveur SearXNG.
+- **Contrôle du navigateur.** L’IA n’utilise un navigateur que là où vous l’autorisez, site par site. Disponible sous Windows et macOS, pas encore sous Linux.
+- **Fichiers, données et graphiques.** L’application répond à partir de vos documents en citant les pages, analyse des tableurs avec des graphiques et crée des fichiers PDF, Word, Excel et PowerPoint.
+- **Images, vidéo et voix.** Génération d’images et de courtes vidéos et saisie vocale hors ligne sont annoncées ; la génération d’images sous Linux exige Ubuntu 24.04 ou plus récent.
+- **Mémoire, projets et connecteurs.** La mémoire enregistrée est consultable et modifiable, les dossiers de projet montrent les changements à valider et des services comme GitHub se connectent via MCP.
+- **Modèles cloud (offres payantes).** Modèles open source hébergés, ou OpenAI, Anthropic, Gemini, OpenRouter et d’autres serveurs avec votre clé ou votre cloud.
+- **Application Android.** Selon la fiche Play, elle exécute des modèles sur le téléphone, se connecte à votre Mac ou PC et synchronise les conversations.
+- **L’éditeur indique que modèles locaux, discussions, mémoire et fichiers restent sur votre appareil.** Les recherches web et pages autorisées partent de votre ordinateur vers le moteur et les sites concernés, et les clés d’API sont dans le trousseau du système.
+- Selon la [politique de confidentialité](https://www.zero1llm.ai/privacy) (datée du 13 novembre 2026), les messages destinés aux modèles hébergés transitent par les serveurs de l’éditeur vers DeepInfra, Fireworks AI ou OpenRouter aux États-Unis, sans que leur contenu soit conservé. Les messages entre
+- **Utilisateurs de Windows, Apple Silicon et Linux avec 16 Go ou plus** qui veulent une seule application pour le chat local, la recherche web et la lecture de fichiers.
+- **Ceux qui veulent accéder depuis leur téléphone aux modèles de leur ordinateur** et acceptent un compte gratuit.
+- **Qualité et vitesse réelles.** PromptQuorum n’a pas exécuté Zero1LLM : performances et contrôle du navigateur sont les affirmations de l’éditeur.
+- **Code source.** Aucun dépôt n’est lié, les déclarations de confidentialité ne peuvent donc pas être vérifiées dans le code.
+- **Recul.** Le produit est jeune : le billet de présentation de l’éditeur date du 7 octobre 2026.
+- **Notes de version.** Aucun journal public n’a été trouvé ; les changements jusqu’à la 0.3.0 ne sont pas documentés.
+- Oui selon la page des prix, après une connexion et une fois un modèle téléchargé. Recherche web, navigateur et modèles hébergés demandent une connexion.
+- Oui à partir de l’offre Pro, avec votre propre clé OpenAI ou Anthropic ; les messages vont directement à ce fournisseur, qui vous facture.
+- Existe-t-il une application iPhone ?
+- Pas encore : le site présente la version App Store comme bientôt disponible.
+- Windows peut-il quand même afficher un avertissement ?
+- Le guide d’installation précise que SmartScreen peut apparaître pour une version récente malgré la signature ; vérifiez que l’éditeur est Zeronex.
+- Zero1LLM est une application gratuite au départ qui, selon son site, associe des modèles ouverts locaux à une recherche web sourcée, au travail sur fichiers et graphiques et à des autorisations de navigateur site par site sous Windows, Mac et Linux, avec une application Android. En face : un produit
+- [Site de Zero1LLM](https://www.zero1llm.ai/) et [page de téléchargement](https://www.zero1llm.ai/download) : version, installateurs et configuration, consultés le 21 décembre 2026.
+- [Guide d’installation](https://www.zero1llm.ai/docs/install) : systèmes, signature et mises à jour.
+- [Prix](https://www.zero1llm.ai/pricing) et [remboursements](https://www.zero1llm.ai/refunds) : offres et conditions de paiement.
+- [Confidentialité](https://www.zero1llm.ai/privacy) et [conditions](https://www.zero1llm.ai/terms) : flux de données, licence et société.
+- [Fiche Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm) : fonctions Android et date de mise à jour.
+- Zero1LLMは、Windows、Apple Silicon搭載Mac、Linux、Android向けのアプリです。公式サイトによると、オープンモデルを手元の端末で動かし、出典付きWeb検索、ファイルとグラフの処理、許可制のAIブラウザを加えます。本レビューは2026年12月21日に確認した[zero1llm.ai](https://www.zero1llm.ai/)の内容で、当時のデスクトップ版はバージョン0.3.0でした。
+- Zero1LLMレビュー：Windows・Mac・Linux・Androidで使えるローカルAI。Web検索、ファイル対話、ブラウザ操作、料金とプライバシーを確認。
+- Zero1LLMレビュー：手元の端末でオープンモデルを実行し、Web検索とファイル読み取りも。対応環境、インストーラー、料金、データの扱い。
+- ローカルAIチャットアプリを比較し、Zero1LLMの必要環境、料金、導入方法、端末の外に出るデータを知りたい人。
+- windows mac linux android でオープンモデルを実行
+- **Zero1LLM（デスクトップ版0.3.0）は、Windows、Apple Silicon搭載Mac、Linux、Android向けのローカルAIアプリです。公式サイトによると、チャットとローカルモデルは端末内に保存され、許可すればWeb検索やブラウザ操作もできます。** 無料プランに期限はありません。PromptQuorumは本アプリをインストールも試用もしておらず、記載内容は開発元とストア掲載情報に基づきます。
+- Windows 10/11（64ビット）のPC、M1以降のMac、または64ビットLinux（Ubuntu 22.04、Debian 12、Fedora 39以降）に、8GB以上のメモリ（推奨16GB）と無料アカウントが必要です。グラフィックカードは任意で、Androidアプリもあります。
+- Hugging Faceのオープンモデルを自分のPCで実行します。
+- 文書と対話し、表計算データをグラフ付きで分析します。
+- ブラウザ操作はサイトごとに許可を求めます（WindowsとmacOS）。
+- インストールガイドによると、デスクトップ版のインストーラーは署名済みです。
+- Zero1LLMは、Web検索、ブラウザ操作、ファイル読み取りを備えた、デスクトップとAndroid向けのローカルAIアプリです。
+- モデルをダウンロードして端末上でチャットし、必要に応じてサイトごとにWeb検索やブラウザ操作を任せられます。
+- 保守状況：Android版の掲載情報は2026年12月16日に更新され、0.3.0のインストーラーは2026年12月1日付のため、放置の警告は不要です。
+- ライセンス：開発元の利用規約に基づくプロプライエタリで、オープンソース部品は各ライセンスに従います。ソースのリポジトリは公開されていません。
+- 料金：無料プランは無期限。Proは月15ドルで、上位プランもあります。
+- クラウド：ホスト型モデルや自分のAPIキーの利用には有料プランが必要です。
+- 根拠：開発元サイトとGoogle Playの掲載情報（2026年12月21日確認）。実機テストはしていません。
+- **Zero1LLMは、オープンモデルをPCやスマートフォンで実行するローカルAIアプリで、有料プランではクラウドモデルも選べます。** [公式サイト](https://www.zero1llm.ai/)は、運営会社をインド・ベンガルールのZeronex Systems Private Limitedと記載しています。
+- オープンモデルはHugging Faceから取得します。デスクトップ版はWindows、macOS、Linuxに対応し、Android版はスマートフォン上でモデルを動かすか、自分のPCに接続します。コマンドラインツールz1llmはnpmで導入し、デスクトップアプリの起動が必要です。
+- **デスクトップ版はZero1LLMの公式サイトから、Android版はGoogle Playから入手します。**
+- [Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download)（73MB）
+- [Zero1LLM_0.3.0_aarch64.dmg](https://www.zero1llm.ai/download)（79MB）
+- [Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download)（81MB）。Fedoraは1行コマンドで導入
+- [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)。iPhoneアプリは「近日公開」
+- 確認したデスクトップ版は0.3.0で、ダウンロードサーバー上のインストーラーは2026年12月1日付です。Android版の掲載情報には2026年12月16日の更新があり、確認できた最新の更新です。[インストールガイド](https://www.zero1llm.ai/docs/install)によると、Windows版はコード署名済み、Mac版はAppleの署名と公証を受けています（PromptQuorumは未確認）。Intel Macは非対応です。公開されたリリースノートは見つかりませんでした。
+- WindowsとLinuxではグラフィックカードは任意です。無料アカウントが必要で、一度サインインすればアプリとローカルモデルはオフラインで動きます。Web検索、ブラウザ、ホスト型モデルには接続が必要です。利用規約の対象年齢は18歳以上です。
+- **Zero1LLMには無期限の無料プランがあり、有料プランではホスト型モデル、自分のクラウドキー、利用端末の追加が可能です。**
+- 1台、ローカルモデル、Web検索、チャット横のブラウザ、モバイルアプリ
+- 2台、利用上限付きのホスト型オープンモデル、自分のキーやクラウド
+- 2026年12月21日に[zero1llm.ai/pricing](https://www.zero1llm.ai/pricing)で確認。価格は米ドルです。[返金ポリシー](https://www.zero1llm.ai/refunds)によると、1回の支払いで30日間利用でき、自動更新はありません。自分のPC上のモデルに利用上限はありません。自分のキーやクラウドを使う場合は、提供元から直接請求されます。
+- 上記の要件とメモリやOSを照らし合わせます。Intel Macは非対応です。
+- ダウンロードページでお使いのOS用ファイルを、AndroidはGoogle Playで入手します。
+- 料金ページによると無料アカウントが必要で、一度サインインすればローカルモデルはオフラインで使えます。
+- アプリがPCを確認し、快適に動く見込みのモデルを表示します。
+- 出典付きでWebに質問し、文書や画像を添付して、ブラウザ操作は求められたら許可か拒否を選びます。
+- **Web検索。** DuckDuckGo、Brave、Bing、または自前のSearXNGサーバーを使い、出典付きで回答します。
+- **ブラウザ操作。** AIは許可したサイトでのみブラウザを使います。WindowsとmacOSで利用でき、Linuxは未対応です。
+- **ファイル・データ・グラフ。** 文書からページの出典を示して回答し、表計算データをグラフで分析し、PDF・Word・Excel・PowerPointを作成します。
+- **画像・動画・音声。** 画像と短い動画の生成、オフライン音声入力が挙げられています。Linuxの画像生成にはUbuntu 24.04以降が必要です。
+- **メモリ・プロジェクト・コネクタ。** 保存された記憶は閲覧・編集でき、プロジェクトフォルダーでは変更を確認して作業し、GitHubなどとMCPで接続できます。
+- **クラウドモデル（有料プラン）。** ホスト型オープンモデル、または自分のキーやクラウドでOpenAI、Anthropic、Gemini、OpenRouterなどを利用します。
+- **Androidアプリ。** Playの掲載情報によると、スマートフォン上でモデルを実行し、MacやPCに接続して会話を同期します。
+- **開発元によると、ローカルモデル、チャット、記憶、ファイルは端末内に残ります。** Web検索と許可したページへの通信はPCから検索エンジンや各サイトへ直接送られ、APIキーはOSのキーチェーンに保存されます。
+- [プライバシーポリシー](https://www.zero1llm.ai/privacy)（2026年11月13日付）によると、ホスト型モデルへのメッセージは開発元のサーバーを経由して米国のDeepInfra、Fireworks AI、OpenRouterに送られ、内容は保存されません。スマートフォンとPC間のメッセージも同社サーバーで中継され、配信後（遅くとも3時間後）に削除されます。第三者の解析ツールやクラッシュレポートは使わないと記載されています。
+- **16GB以上のWindows、Apple Silicon、Linuxユーザー**で、ローカルチャット、Web検索、ファイル読み取りを1つのアプリで使いたい人。
+- **スマートフォンから自分のPCのモデルを使いたい人**で、無料アカウントの作成に抵抗がない人。
+- **実際の品質と速度。** PromptQuorumはZero1LLMを実行していないため、性能やブラウザ操作は開発元の説明です。
+- **ソースコード。** リポジトリが公開されていないため、プライバシーの説明をコードで確かめられません。
+- **実績。** 新しい製品で、開発元の紹介記事は2026年10月7日付です。
+- **リリースノート。** 公開の変更履歴が見つからず、0.3.0までの変更内容は分かりません。
+- 料金ページによると、一度サインインしてモデルをダウンロードすれば使えます。Web検索、ブラウザ、ホスト型モデルには接続が必要です。
+- ChatGPTやClaudeのモデルは使えますか？
+- はい、Pro以上で自分のOpenAIまたはAnthropicのキーを使えます。メッセージは提供元へ直接送られ、請求もそこから届きます。
+- まだありません。公式サイトはApp Store版を近日公開としています。
+- インストール時にWindowsが警告することはありますか？
+- インストールガイドによると、署名済みでも新しい版ではSmartScreenが表示される場合があります。発行元がZeronexか確認してください。
+- Zero1LLMは無料で始められるアプリで、公式サイトによると、Windows、Mac、Linuxでローカルのオープンモデルに出典付きWeb検索、ファイルとグラフの処理、サイトごとのブラウザ許可を組み合わせ、Androidアプリも用意しています。一方で、新しい製品であり、アカウントが必須で、ライセンスはプロプライエタリ、リリースノートはなく、PromptQuorumは試していません。この組み合わせを1つのアプリで使いたい人向けです。公開リポジトリを重視するなら[Jan](/ja/power-local-llm/jan-review)や[GPT4All](/ja/power-local-llm/
+- [Zero1LLM公式サイト](https://www.zero1llm.ai/)と[ダウンロードページ](https://www.zero1llm.ai/download)：バージョン、インストーラー、要件（2026年12月21日確認）。
+- [インストールガイド](https://www.zero1llm.ai/docs/install)：対応OS、署名、更新。
+- [料金](https://www.zero1llm.ai/pricing)と[返金ポリシー](https://www.zero1llm.ai/refunds)：プランと支払条件。
+- [プライバシーポリシー](https://www.zero1llm.ai/privacy)と[利用規約](https://www.zero1llm.ai/terms)：データの流れ、ライセンス、会社情報。
+- [Google Play掲載情報](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)：Android版の機能と更新日。
+- O Zero1LLM é um app para Windows, Macs com Apple Silicon, Linux e Android que, segundo o site, executa modelos abertos no seu dispositivo e acrescenta busca na web com fontes, trabalho com arquivos e gráficos e um navegador de IA com permissões. Esta análise reflete o [zero1llm.ai](https://www.zero1
+- Análise do Zero1LLM: IA local no Windows, Mac, Linux e Android com busca na web, chat com arquivos e navegador. Preços e privacidade revisados.
+- Análise do Zero1LLM: modelos abertos no seu dispositivo, com busca na web e leitura de arquivos. Plataformas, instaladores, planos e privacidade.
+- Quem compara apps de chat de IA local e quer saber do que o Zero1LLM precisa, quanto custa, como se instala e que dados saem do dispositivo.
+- executar modelos abertos no windows mac linux e android
+- **O Zero1LLM (versão de desktop 0.3.0) é um app de IA local para Windows, Macs com Apple Silicon, Linux e Android que, segundo o site, mantém seus chats e modelos locais no dispositivo e pode buscar na web ou usar um navegador com sua permissão.** O plano gratuito não expira; a PromptQuorum não inst
+- Um PC com Windows 10 ou 11 (64 bits), um Mac com chip M1 ou mais novo, ou um PC Linux de 64 bits (Ubuntu 22.04, Debian 12, Fedora 39 ou mais novo), pelo menos 8 GB de memória (16 GB recomendados) e uma conta gratuita. A placa de vídeo é opcional e há app para Android.
+- Executa modelos abertos do Hugging Face no seu computador.
+- Conversa com seus documentos e analisa planilhas com gráficos.
+- O controle do navegador pede permissão por site (Windows e macOS).
+- Os instaladores de desktop são assinados, segundo o guia de instalação.
+- O Zero1LLM é um app de IA local para desktop e Android com busca na web, navegador e leitura de arquivos.
+- Você baixa um modelo, conversa com ele no seu dispositivo e pode deixá-lo buscar na web ou usar um navegador site por site.
+- Manutenção: a ficha do Android foi atualizada em 16 de dezembro de 2026 e os instaladores 0.3.0 são de 1º de dezembro de 2026; não há aviso de abandono.
+- Licença: proprietária conforme os termos do fabricante, com componentes de código aberto sob suas licenças; nenhum repositório é indicado.
+- Custo: plano gratuito sem prazo; o Pro custa US$ 15 por mês e há planos acima.
+- Nuvem: modelos hospedados e chaves de API próprias exigem plano pago.
+- Base: site do fabricante e ficha do Google Play, lidos em 21 de dezembro de 2026, sem testes próprios.
+- **O Zero1LLM é um app de IA local que executa modelos abertos no computador ou celular, com modelos em nuvem opcionais nos planos pagos.** O [site](https://www.zero1llm.ai/) indica a Zeronex Systems Private Limited, de Bengaluru (Índia), como a empresa responsável.
+- Os modelos abertos vêm do Hugging Face. O app de desktop cobre Windows, macOS e Linux; o de Android executa um modelo no celular ou se conecta ao seu computador. A ferramenta de terminal z1llm é instalada via npm e precisa do app de desktop aberto.
+- **Os instaladores de desktop estão no site do Zero1LLM e o app Android no Google Play.**
+- [Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)
+- [Zero1LLM_0.3.0_aarch64.dmg](https://www.zero1llm.ai/download) (79 MB)
+- [Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB); no Fedora, instalação em uma linha
+- [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm); app para iPhone anunciado como “em breve”
+- Versão de desktop analisada: 0.3.0, com instaladores datados de 1º de dezembro de 2026 no servidor de download. A ficha do Android mostra atualização em 16 de dezembro de 2026, a mais recente encontrada. Segundo o [guia de instalação](https://www.zero1llm.ai/docs/install), o instalador do Windows é 
+- A placa de vídeo é opcional no Windows e no Linux. É necessária uma conta gratuita; após um login, o app e os modelos locais funcionam offline, mas busca na web, navegador e modelos hospedados exigem conexão. Os termos fixam idade mínima de 18 anos.
+- **O Zero1LLM tem um plano gratuito sem prazo; os pagos acrescentam modelos hospedados, chaves de nuvem próprias e mais dispositivos.**
+- 1 dispositivo, modelos locais, busca na web, navegador ao lado do chat, app móvel
+- 2 dispositivos, modelos abertos hospedados com limites de uso, suas chaves ou nuvem
+- US$ 20 por membro por mês, mínimo 3
+- 2 dispositivos por membro, limites 1,5× Pro
+- 5 dispositivos, limites 5× Pro
+- Limites de dispositivos e uso sob medida, suporte dedicado
+- Lido em [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) em 21 de dezembro de 2026; preços em dólares americanos. Segundo a [política de reembolso](https://www.zero1llm.ai/refunds), cada pagamento vale 30 dias e nada se renova sozinho. Modelos no seu computador não têm limite de uso. Com chave
+- Compare memória e sistema com os requisitos; Macs Intel não são compatíveis.
+- Baixe o arquivo do seu sistema na página de download, ou o app Android no Google Play.
+- A página de preços exige conta gratuita; após o login, os modelos locais funcionam offline.
+- O app avalia seu computador e mostra quais modelos devem rodar bem.
+- Peça respostas da web com fontes, anexe documentos ou imagens e permita ou negue ações do navegador.
+- **Busca na web.** Respostas com fontes, via DuckDuckGo, Brave, Bing ou seu servidor SearXNG.
+- **Controle do navegador.** A IA usa um navegador só onde você permite, site por site. Disponível no Windows e macOS, ainda não no Linux.
+- **Arquivos, dados e gráficos.** O app responde com base em seus documentos citando páginas, analisa planilhas com gráficos e cria arquivos PDF, Word, Excel e PowerPoint.
+- **Imagens, vídeo e voz.** São anunciados geração de imagens e vídeos curtos e ditado offline; gerar imagens no Linux exige Ubuntu 24.04 ou mais novo.
+- **Memória, projetos e conectores.** Dá para ver e editar a memória salva, trabalhar em pastas de projeto com alterações revisadas e conectar serviços como GitHub via MCP.
+- **Modelos em nuvem (planos pagos).** Modelos abertos hospedados, ou OpenAI, Anthropic, Gemini, OpenRouter e outros servidores com sua chave ou nuvem.
+- **App Android.** Segundo a ficha do Play, executa modelos no celular, conecta-se ao seu Mac ou PC e sincroniza conversas.
+- **O fabricante afirma que modelos locais, chats, memória e arquivos ficam no seu dispositivo.** Buscas e páginas permitidas vão do seu computador ao buscador e aos sites, e as chaves de API ficam no chaveiro do sistema.
+- Segundo a [política de privacidade](https://www.zero1llm.ai/privacy) (de 13 de novembro de 2026), mensagens para modelos hospedados passam pelos servidores do fabricante até DeepInfra, Fireworks AI ou OpenRouter nos Estados Unidos, sem armazenamento do conteúdo. Mensagens entre celular e computador 
+- **Usuários de Windows, Apple Silicon e Linux com 16 GB ou mais** que querem um só app para chat local, busca na web e leitura de arquivos.
+- **Quem quer acessar pelo celular os modelos do próprio computador** e aceita uma conta gratuita.
+- **Qualidade e velocidade reais.** A PromptQuorum não executou o Zero1LLM: desempenho e controle do navegador são afirmações do fabricante.
+- **Código-fonte.** Nenhum repositório é indicado, então as declarações de privacidade não podem ser conferidas no código.
+- **Histórico.** O produto é novo: a publicação de apresentação do fabricante é de 7 de outubro de 2026.
+- **Notas de versão.** Não há registro público de mudanças, então as alterações até a 0.3.0 não estão documentadas.
+- Segundo a página de preços, sim, após um login e com um modelo baixado. Busca na web, navegador e modelos hospedados precisam de conexão.
+- Posso usar modelos do ChatGPT ou do Claude?
+- Sim, a partir do plano Pro, com sua chave da OpenAI ou Anthropic; as mensagens vão direto ao provedor, que cobra você.
+- Ainda não: o site marca a versão da App Store como em breve.
+- O Windows pode avisar na instalação?
+- O guia de instalação diz que o SmartScreen pode aparecer em uma versão nova mesmo com o instalador assinado; confira se o editor é a Zeronex.
+- O Zero1LLM é um app gratuito para começar que, segundo o site, une modelos abertos locais a busca na web com fontes, trabalho com arquivos e gráficos e permissões de navegador por site no Windows, Mac e Linux, com app Android. Contra: é um produto novo, exige conta, tem licença proprietária e não pu
+- [Site do Zero1LLM](https://www.zero1llm.ai/) e [página de download](https://www.zero1llm.ai/download): versão, instaladores e requisitos, consultados em 21 de dezembro de 2026.
+- [Guia de instalação](https://www.zero1llm.ai/docs/install): sistemas, assinatura e atualizações.
+- [Preços](https://www.zero1llm.ai/pricing) e [reembolsos](https://www.zero1llm.ai/refunds): planos e condições de pagamento.
+- [Privacidade](https://www.zero1llm.ai/privacy) e [termos](https://www.zero1llm.ai/terms): fluxo de dados, licença e empresa.
+- [Ficha do Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): recursos no Android e data de atualização.
+- Zero1LLM تطبيق لأنظمة Windows وأجهزة Mac بمعالجات Apple Silicon وLinux وAndroid، يشغّل وفق موقعه النماذج المفتوحة على جهازك ويضيف البحث على الويب مع المصادر والعمل على الملفات والرسوم البيانية ومتصفح ذكاء اصطناعي بإذن منك. تعكس هذه المراجعة ما ورد في [zero1llm.ai](https://www.zero1llm.ai/) عند فحصه 
+- مراجعة Zero1LLM: ذكاء اصطناعي محلي على Windows وMac وLinux وAndroid مع بحث الويب ومحادثة الملفات والتحكم بالمتصفح، مع الأسعار والخصوصية.
+- مراجعة Zero1LLM: نماذج مفتوحة على جهازك مع بحث الويب وقراءة الملفات. المنصات وملفات التثبيت والخطط والخصوصية.
+- من يقارنون تطبيقات الدردشة المحلية بالذكاء الاصطناعي ويريدون معرفة متطلبات Zero1LLM وتكلفته وطريقة تثبيته وما يغادر الجهاز من بيانات.
+- تشغيل النماذج المفتوحة على windows وmac وlinux وandroid
+- **Zero1LLM (إصدار سطح المكتب 0.3.0) تطبيق ذكاء اصطناعي محلي لأنظمة Windows وMac بمعالجات Apple Silicon وLinux وAndroid، ويُبقي وفق موقعه محادثاتك ونماذجك المحلية على جهازك، ويمكنه البحث على الويب أو استخدام المتصفح بإذنك.** الخطة المجانية بلا حد زمني؛ ولم تثبّت PromptQuorum التطبيق ولم تختبره، فكل م
+- حاسوب بنظام Windows 10 أو 11 (64 بت) أو Mac بشريحة M1 أو أحدث أو حاسوب Linux بمعمارية 64 بت (Ubuntu 22.04 أو Debian 12 أو Fedora 39 فأحدث)، وذاكرة 8 GB على الأقل (يُنصح بـ16 GB) وحساب مجاني. بطاقة الرسوميات اختيارية، ويوجد تطبيق لـAndroid.
+- يشغّل النماذج المفتوحة من Hugging Face على حاسوبك.
+- يحادث مستنداتك ويحلل جداول البيانات برسوم بيانية.
+- يطلب التحكم بالمتصفح الإذن لكل موقع (Windows وmacOS).
+- ملفات التثبيت لسطح المكتب موقّعة وفق دليل التثبيت.
+- Zero1LLM تطبيق ذكاء اصطناعي محلي لسطح المكتب وAndroid مع بحث الويب والتحكم بالمتصفح وقراءة الملفات.
+- تنزّل نموذجاً وتحادثه على جهازك، ويمكنك السماح له بالبحث على الويب أو استخدام المتصفح موقعاً بموقع.
+- الصيانة: حُدّثت صفحة Android في 16 ديسمبر 2026 وملفات الإصدار 0.3.0 مؤرخة في 1 ديسمبر 2026، فلا حاجة إلى تحذير التوقف.
+- الترخيص: ملكية خاصة وفق شروط الشركة، مع مكونات مفتوحة المصدر بتراخيصها؛ ولا يوجد رابط لمستودع الشيفرة.
+- التكلفة: خطة مجانية بلا حد زمني؛ وخطة Pro بسعر 15 دولاراً شهرياً وفوقها خطط أعلى.
+- السحابة: النماذج المستضافة ومفاتيح API الخاصة بك تتطلب خطة مدفوعة.
+- الأساس: موقع الشركة وصفحة Google Play، قُرئا في 21 ديسمبر 2026، دون اختبار عملي.
+- **Zero1LLM تطبيق ذكاء اصطناعي محلي يشغّل النماذج المفتوحة على حاسوبك أو هاتفك، مع نماذج سحابية اختيارية في الخطط المدفوعة.** يذكر [الموقع](https://www.zero1llm.ai/) أن الشركة المطوّرة هي Zeronex Systems Private Limited في بنغالورو بالهند.
+- تأتي النماذج المفتوحة من Hugging Face. يغطي تطبيق سطح المكتب Windows وmacOS وLinux، ويشغّل تطبيق Android نموذجاً على الهاتف أو يتصل بحاسوبك. أداة سطر الأوامر z1llm تُثبَّت عبر npm وتحتاج إلى تشغيل تطبيق سطح المكتب.
+- **ملفات تثبيت سطح المكتب على موقع Zero1LLM، وتطبيق Android على Google Play.**
+- [Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73 MB)
+- [Zero1LLM_0.3.0_aarch64.dmg](https://www.zero1llm.ai/download) (79 MB)
+- [Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81 MB)؛ وعلى Fedora تثبيت بسطر واحد
+- [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)؛ وتطبيق iPhone معلَن أنه قادم قريباً
+- إصدار سطح المكتب المُراجَع: 0.3.0، وملفات التثبيت مؤرخة في 1 ديسمبر 2026 على خادم التنزيل. وتُظهر صفحة Android تحديثاً في 16 ديسمبر 2026، وهو أحدث تحديث عُثر عليه. ويذكر [دليل التثبيت](https://www.zero1llm.ai/docs/install) أن مثبّت Windows موقّع رقمياً وأن تطبيق Mac موقّع وموثّق من Apple؛ ولم تتحقق 
+- بطاقة الرسوميات اختيارية على Windows وLinux. يلزم حساب مجاني؛ وبعد تسجيل الدخول مرة واحدة يعمل التطبيق والنماذج المحلية دون اتصال، أما بحث الويب والمتصفح والنماذج المستضافة فتحتاج إلى الإنترنت. وتشترط الشروط سن 18 عاماً على الأقل.
+- **لدى Zero1LLM خطة مجانية بلا حد زمني؛ وتضيف الخطط المدفوعة نماذج مستضافة ومفاتيحك السحابية وأجهزة أكثر.**
+- جهاز واحد، نماذج محلية، بحث ويب، متصفح بجانب الدردشة، تطبيق الهاتف
+- جهازان، نماذج مفتوحة مستضافة بحدود استخدام، مفاتيحك أو سحابتك
+- 20 دولاراً للعضو شهرياً، 3 أعضاء على الأقل
+- جهازان للعضو، حدود تعادل 1.5 ضعف Pro
+- 5 أجهزة، حدود تعادل 5 أضعاف Pro
+- حدود أجهزة واستخدام مخصصة ودعم خاص
+- قُرئت من [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing) في 21 ديسمبر 2026، والأسعار بالدولار الأمريكي. ووفق [سياسة الاسترداد](https://www.zero1llm.ai/refunds) تغطي كل دفعة 30 يوماً ولا يتجدد شيء تلقائياً. لا حدود استخدام للنماذج على حاسوبك. ومع مفتاحك أو حسابك السحابي يحاسبك المزوّد مباشرة.
+- قارن الذاكرة والنظام بالمتطلبات أعلاه؛ أجهزة Mac بمعالج Intel غير مدعومة.
+- نزّل ملف نظامك من صفحة التنزيل، أو تطبيق Android من Google Play.
+- تذكر صفحة الأسعار أن الحساب المجاني مطلوب؛ وبعد تسجيل الدخول تعمل النماذج المحلية دون اتصال.
+- يفحص التطبيق حاسوبك ويعرض النماذج المتوقع أن تعمل جيداً.
+- اطلب إجابات من الويب مع المصادر، وأرفق مستندات أو صوراً، واسمح بإجراءات المتصفح أو ارفضها عند السؤال.
+- **بحث الويب.** إجابات مع المصادر عبر DuckDuckGo أو Brave أو Bing أو خادم SearXNG الخاص بك.
+- **التحكم بالمتصفح.** لا يستخدم الذكاء الاصطناعي المتصفح إلا حيث تسمح، موقعاً بموقع. متاح على Windows وmacOS وليس بعد على Linux.
+- **الملفات والبيانات والرسوم.** يجيب من مستنداتك مع ذكر الصفحات، ويحلل جداول البيانات برسوم بيانية، وينشئ ملفات PDF وWord وExcel وPowerPoint.
+- **الصور والفيديو والصوت.** يُذكر توليد الصور ومقاطع قصيرة وإملاء صوتي دون اتصال؛ ويحتاج توليد الصور على Linux إلى Ubuntu 24.04 أو أحدث.
+- **الذاكرة والمشاريع والموصلات.** يمكنك عرض الذاكرة المحفوظة وتعديلها، والعمل في مجلدات مشاريع مع مراجعة التغييرات، وربط خدمات مثل GitHub عبر MCP.
+- **النماذج السحابية (الخطط المدفوعة).** نماذج مفتوحة مستضافة، أو OpenAI وAnthropic وGemini وOpenRouter وخوادم أخرى بمفتاحك أو سحابتك.
+- **تطبيق Android.** وفق صفحة Play يشغّل النماذج على الهاتف ويتصل بجهاز Mac أو PC ويزامن المحادثات.
+- **تقول الشركة إن النماذج المحلية والمحادثات والذاكرة والملفات تبقى على جهازك.** تنتقل عمليات البحث والصفحات المسموح بها من حاسوبك إلى محرك البحث والمواقع المعنية، وتُحفظ مفاتيح API في سلسلة مفاتيح النظام.
+- وفق [سياسة الخصوصية](https://www.zero1llm.ai/privacy) (بتاريخ 13 نوفمبر 2026) تمر الرسائل الموجهة إلى النماذج المستضافة عبر خوادم الشركة إلى DeepInfra أو Fireworks AI أو OpenRouter في الولايات المتحدة دون تخزين محتواها. وتُنقل الرسائل بين الهاتف والحاسوب عبر خوادم الشركة وتُحذف بعد التسليم، وخلال ثل
+- **مستخدمو Windows وApple Silicon وLinux بذاكرة 16 GB أو أكثر** ممن يريدون تطبيقاً واحداً للدردشة المحلية وبحث الويب وقراءة الملفات.
+- **من يريد الوصول من هاتفه إلى نماذج حاسوبه** ولا يمانع إنشاء حساب مجاني.
+- **الجودة والسرعة عملياً.** لم تشغّل PromptQuorum تطبيق Zero1LLM، فالأداء والتحكم بالمتصفح من ادعاءات الشركة.
+- **الشيفرة المصدرية.** لا رابط لمستودع، فلا يمكن التحقق من تصريحات الخصوصية عبر الشيفرة.
+- **سجل الاستخدام.** المنتج حديث: مقال التعريف من الشركة مؤرخ في 7 أكتوبر 2026.
+- **ملاحظات الإصدار.** لم يُعثر على سجل تغييرات منشور، فالتغييرات حتى 0.3.0 غير موثقة.
+- تقول صفحة الأسعار نعم، بعد تسجيل الدخول مرة وتنزيل نموذج. أما بحث الويب والمتصفح والنماذج المستضافة فتحتاج إلى اتصال.
+- نعم، من خطة Pro فأعلى بمفتاح OpenAI أو Anthropic الخاص بك؛ تذهب الرسائل مباشرة إلى المزوّد وهو من يحاسبك.
+- ليس بعد: يصف الموقع إصدار App Store بأنه قادم قريباً.
+- هل قد يحذرني Windows عند التثبيت؟
+- يذكر دليل التثبيت أن SmartScreen قد يظهر مع إصدار جديد رغم توقيع المثبّت؛ تأكد أن الناشر هو Zeronex.
+- Zero1LLM تطبيق يمكن البدء به مجاناً، ويجمع وفق موقعه بين النماذج المفتوحة المحلية وبحث الويب المُسنَد والعمل على الملفات والرسوم وأذونات المتصفح لكل موقع على Windows وMac وLinux، مع تطبيق لـAndroid. في المقابل، المنتج حديث، ويشترط حساباً، وترخيصه ملكية خاصة، ولا ينشر ملاحظات إصدار، ولم تختبره Prompt
+- [موقع Zero1LLM](https://www.zero1llm.ai/) و[صفحة التنزيل](https://www.zero1llm.ai/download): الإصدار وملفات التثبيت والمتطلبات، في 21 ديسمبر 2026.
+- [دليل التثبيت](https://www.zero1llm.ai/docs/install): الأنظمة والتوقيع والتحديثات.
+- [الأسعار](https://www.zero1llm.ai/pricing) و[سياسة الاسترداد](https://www.zero1llm.ai/refunds): الخطط وشروط الدفع.
+- [سياسة الخصوصية](https://www.zero1llm.ai/privacy) و[الشروط](https://www.zero1llm.ai/terms): تدفق البيانات والترخيص وبيانات الشركة.
+- [صفحة Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): مزايا Android وتاريخ التحديث.
+- Zero1LLM 是一款面向 Windows、Apple Silicon Mac、Linux 和 Android 的应用。据其官网介绍，它在您自己的设备上运行开源模型，并提供带来源的网页搜索、文件与图表处理以及需授权的 AI 浏览器。本评测依据 2026 年 12 月 21 日查阅的 [zero1llm.ai](https://www.zero1llm.ai/)，当时桌面版下载版本为 0.3.0。
+- Zero1LLM 评测：支持 Windows、Mac、Linux 和 Android 的本地 AI，提供网页搜索、文件对话与浏览器控制，并核查价格和隐私政策。
+- Zero1LLM 评测：在自己的设备上运行开源模型，支持网页搜索和文件读取。涵盖平台、安装包、套餐与数据处理。
+- 正在比较本地 AI 聊天应用，想了解 Zero1LLM 的运行要求、价格、安装方式以及哪些数据会离开设备的读者。
+- 在 windows mac linux 和 android 上运行开源模型
+- **Zero1LLM（桌面版 0.3.0）是一款支持 Windows、Apple Silicon Mac、Linux 和 Android 的本地 AI 应用。据官网称，聊天记录和本地模型保存在您的设备上，经您许可后还可搜索网页或操作浏览器。** 免费套餐不限时长；PromptQuorum 未安装或测试该应用，以下内容均来自开发商和应用商店页面。
+- 需要 Windows 10 或 11（64 位）电脑、搭载 M1 或更新芯片的 Mac，或 64 位 Linux 电脑（Ubuntu 22.04、Debian 12、Fedora 39 或更新版本），至少 8 GB 内存（建议 16 GB）以及一个免费账户。显卡为可选项，另有 Android 应用。
+- 在自己的电脑上运行 Hugging Face 的开源模型。
+- 浏览器控制按网站逐一请求授权（Windows 和 macOS）。
+- Zero1LLM 是一款面向桌面和 Android 的本地 AI 应用，支持网页搜索、浏览器控制和文件读取。
+- 下载一个模型，在自己的设备上对话，还可以按网站授权让它搜索网页或使用浏览器。
+- 维护情况：Android 页面于 2026 年 12 月 16 日更新，0.3.0 桌面安装包日期为 2026 年 12 月 1 日，无需标注停更警告。
+- 许可：依开发商条款为专有软件，开源组件沿用各自许可；未提供源代码仓库链接。
+- 费用：免费套餐不限时长；Pro 每月 15 美元，另有更高档套餐。
+- 依据：2026 年 12 月 21 日查阅的开发商网站和 Google Play 页面，未做实测。
+- **Zero1LLM 是一款在电脑或手机上运行开源模型的本地 AI 应用，付费套餐可选用云端模型。** [官网](https://www.zero1llm.ai/)写明背后公司为位于印度班加罗尔的 Zeronex Systems Private Limited。
+- 开源模型来自 Hugging Face。桌面版支持 Windows、macOS 和 Linux；Android 版可在手机上运行模型，或连接到您的电脑。命令行工具 z1llm 通过 npm 安装，需要桌面应用处于打开状态。
+- **桌面版安装包来自 Zero1LLM 官网，Android 版来自 Google Play。**
+- [Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download)（73 MB）
+- Apple Silicon Mac（M1 或更新）
+- [Zero1LLM_0.3.0_aarch64.dmg](https://www.zero1llm.ai/download)（79 MB）
+- [Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download)（81 MB）；Fedora 用一行命令安装
+- [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)；iPhone 版标注为即将推出
+- 评测的桌面版本为 0.3.0，下载服务器上的安装包日期为 2026 年 12 月 1 日。Android 页面显示 2026 年 12 月 16 日更新，是目前查到的最新更新。[安装指南](https://www.zero1llm.ai/docs/install)称 Windows 安装程序带代码签名，Mac 应用已由 Apple 签名并公证；PromptQuorum 未核实。不支持 Intel Mac。未找到公开的版本说明。
+- Windows 和 Linux 上显卡为可选项。需要免费账户；登录一次后，应用和本地模型可离线使用，网页搜索、浏览器和托管模型需要联网。服务条款规定用户须年满 18 岁。
+- **Zero1LLM 提供不限时长的免费套餐；付费套餐增加托管模型、自备云端密钥和更多设备。**
+- 1 台设备、本地模型、网页搜索、聊天旁的浏览器、移动应用
+- 2 台设备、带用量限制的托管开源模型、自备密钥或云账户
+- 每人 2 台设备，用量上限为 Pro 的 1.5 倍
+- 2026 年 12 月 21 日读取自 [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing)，价格以美元计。[退款政策](https://www.zero1llm.ai/refunds)称每次付款购买 30 天，不会自动续费。本机模型没有用量限制。使用自备密钥或云账户时，由相应提供商直接向您收费。
+- 对照上述要求检查内存和系统；不支持 Intel Mac。
+- 在下载页获取对应系统的文件，Android 用户从 Google Play 安装。
+- 价格页说明需要免费账户；登录一次后本地模型可离线使用。
+- 让它联网查询并给出来源，附加文档或图片，并在提示时允许或拒绝浏览器操作。
+- **网页搜索。** 通过 DuckDuckGo、Brave、Bing 或自建 SearXNG 服务器，回答附带来源。
+- **浏览器控制。** AI 仅在您逐站允许的网站使用浏览器。目前支持 Windows 和 macOS，Linux 尚未支持。
+- **文件、数据与图表。** 依据您的文档回答并标注页码，用图表分析电子表格，并生成 PDF、Word、Excel 和 PowerPoint 文件。
+- **图片、视频与语音。** 列出的功能包括图片和短视频生成以及离线语音输入；Linux 上生成图片需 Ubuntu 24.04 或更新版本。
+- **记忆、项目与连接器。** 可查看和编辑已保存的记忆，在项目文件夹中审阅改动，并通过 MCP 连接 GitHub 等服务。
+- **云端模型（付费套餐）。** 托管开源模型，或用自备密钥、云账户调用 OpenAI、Anthropic、Gemini、OpenRouter 及其他服务器。
+- **Android 应用。** 据 Play 页面介绍，可在手机上运行模型、连接 Mac 或 PC 并同步对话。
+- **开发商称本地模型、聊天记录、记忆和文件都保留在您的设备上。** 网页搜索和获准访问的页面由电脑直接发往搜索引擎和相应网站，API 密钥存放在系统钥匙串中。
+- 据[隐私政策](https://www.zero1llm.ai/privacy)（2026 年 11 月 13 日版），发给托管模型的消息经开发商服务器转给位于美国的 DeepInfra、Fireworks AI 或 OpenRouter，内容不予存储。手机与电脑之间的消息也经其服务器中转，送达后删除，最迟三小时。政策声明不使用第三方分析或崩溃上报。
+- **内存 16 GB 及以上的 Windows、Apple Silicon 和 Linux 用户**，希望用一个应用完成本地聊天、网页搜索和文件读取。
+- **想用手机访问自己电脑上模型的用户**，且能接受注册免费账户。
+- **实际质量与速度。** PromptQuorum 未运行 Zero1LLM，模型性能和浏览器控制均为开发商说法。
+- **源代码。** 未提供仓库链接，隐私声明无法对照代码核实。
+- **使用积累。** 产品较新：开发商的发布介绍文章日期为 2026 年 10 月 7 日。
+- **版本说明。** 未找到公开更新日志，截至 0.3.0 的改动没有记录。
+- 价格页称可以：登录一次并下载模型之后即可。网页搜索、浏览器和托管模型需要联网。
+- 能在里面使用 ChatGPT 或 Claude 模型吗？
+- 可以，Pro 及以上套餐支持自备 OpenAI 或 Anthropic 密钥；消息直接发给该提供商，由其收费。
+- 暂时没有：官网将 App Store 版本标为即将推出。
+- 安装指南称，即使安装程序已签名，新版本仍可能触发 SmartScreen；请确认发布者为 Zeronex。
+- Zero1LLM 可免费起步。据官网介绍，它在 Windows、Mac 和 Linux 上把本地开源模型与带来源的网页搜索、文件和图表处理、逐站浏览器授权结合在一起，并配有 Android 应用。不足之处是产品较新、必须注册账户、专有许可、没有版本说明，且 PromptQuorum 未做测试。适合想在一个应用里获得这些功能的读者；看重公开仓库的可比较 [Jan](/zh/power-local-llm/jan-review) 或 [GPT4All](/zh/power-local-llm/gpt4all-review)，[LM Studio](/zh/power-local-llm/lm-st
+- [Zero1LLM 官网](https://www.zero1llm.ai/)和[下载页](https://www.zero1llm.ai/download)：版本、安装包和要求，2026 年 12 月 21 日查阅。
+- [安装指南](https://www.zero1llm.ai/docs/install)：支持系统、签名和更新。
+- [价格](https://www.zero1llm.ai/pricing)与[退款政策](https://www.zero1llm.ai/refunds)：套餐和付款条款。
+- [隐私政策](https://www.zero1llm.ai/privacy)与[服务条款](https://www.zero1llm.ai/terms)：数据流向、许可和公司信息。
+- [Google Play 页面](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)：Android 功能和更新日期。
+- Zero1LLM은 Windows, Apple Silicon Mac, Linux, Android용 앱입니다. 웹사이트에 따르면 오픈 모델을 사용자의 기기에서 실행하고, 출처가 표시되는 웹 검색, 파일·차트 작업, 권한 기반 AI 브라우저를 더합니다. 이 리뷰는 2026년 12월 21일에 확인한 [zero1llm.ai](https://www.zero1llm.ai/) 내용을 반영하며, 당시 데스크톱 다운로드는 0.3.0 버전이었습니다.
+- Zero1LLM 리뷰: Windows, Mac, Linux, Android용 로컬 AI. 웹 검색, 파일 대화, 브라우저 제어, 요금과 개인정보 확인.
+- Zero1LLM 리뷰: 내 기기에서 오픈 모델을 실행하고 웹 검색과 파일 읽기까지. 플랫폼, 설치 파일, 요금제, 데이터 처리.
+- 로컬 AI 채팅 앱을 비교하며 Zero1LLM의 필요 사양, 비용, 설치 방법, 기기 밖으로 나가는 데이터를 알고 싶은 사람.
+- windows mac linux android에서 오픈 모델 실행
+- **Zero1LLM(데스크톱 0.3.0)은 Windows, Apple Silicon Mac, Linux, Android용 로컬 AI 앱입니다. 웹사이트에 따르면 채팅과 로컬 모델은 기기에 보관되며, 허용하면 웹 검색이나 브라우저 조작도 할 수 있습니다.** 무료 플랜은 기간 제한이 없습니다. PromptQuorum은 앱을 설치하거나 시험하지 않았으므로 모든 내용은 제작사와 스토어 정보에 근거합니다.
+- Windows 10 또는 11(64비트) PC, M1 이상 Mac, 또는 64비트 Linux PC(Ubuntu 22.04, Debian 12, Fedora 39 이상)와 8GB 이상 메모리(권장 16GB), 무료 계정이 필요합니다. 그래픽 카드는 선택 사항이며 Android 앱도 있습니다.
+- Hugging Face의 오픈 모델을 내 컴퓨터에서 실행합니다.
+- 문서와 대화하고 스프레드시트를 차트로 분석합니다.
+- 브라우저 제어는 사이트마다 권한을 요청합니다(Windows와 macOS).
+- 설치 안내에 따르면 데스크톱 설치 파일은 서명되어 있습니다.
+- Zero1LLM은 웹 검색, 브라우저 제어, 파일 읽기를 갖춘 데스크톱·Android용 로컬 AI 앱입니다.
+- 모델을 내려받아 기기에서 대화하고, 사이트별로 허용해 웹 검색이나 브라우저 조작을 맡길 수 있습니다.
+- 유지 관리: Android 등록 정보는 2026년 12월 16일에 업데이트되었고 0.3.0 설치 파일 날짜는 2026년 12월 1일이어서 방치 경고 대상이 아닙니다.
+- 라이선스: 제작사 약관에 따른 독점 소프트웨어이며 오픈 소스 구성 요소는 각 라이선스를 따릅니다. 소스 저장소 링크는 없습니다.
+- 비용: 무료 플랜은 기간 제한이 없고, Pro는 월 15달러이며 상위 플랜도 있습니다.
+- 클라우드: 호스팅 모델과 개인 API 키는 유료 플랜이 필요합니다.
+- 근거: 2026년 12월 21일에 확인한 제작사 웹사이트와 Google Play 등록 정보. 직접 시험하지 않았습니다.
+- **Zero1LLM은 컴퓨터나 휴대폰에서 오픈 모델을 실행하는 로컬 AI 앱이며, 유료 플랜에서는 클라우드 모델을 선택할 수 있습니다.** [웹사이트](https://www.zero1llm.ai/)는 인도 벵갈루루의 Zeronex Systems Private Limited를 운영 회사로 밝힙니다.
+- 오픈 모델은 Hugging Face에서 받습니다. 데스크톱 앱은 Windows, macOS, Linux를 지원하고, Android 앱은 휴대폰에서 모델을 실행하거나 내 컴퓨터에 연결합니다. 명령줄 도구 z1llm은 npm으로 설치하며 데스크톱 앱이 열려 있어야 합니다.
+- **데스크톱 설치 파일은 Zero1LLM 웹사이트에서, Android 앱은 Google Play에서 받습니다.**
+- [Zero1LLM_0.3.0_x64-setup.exe](https://www.zero1llm.ai/download) (73MB)
+- [Zero1LLM_0.3.0_aarch64.dmg](https://www.zero1llm.ai/download) (79MB)
+- [Zero1LLM_0.3.0_amd64.deb](https://www.zero1llm.ai/download) (81MB). Fedora는 한 줄 명령으로 설치
+- [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm). iPhone 앱은 출시 예정으로 표기
+- 확인한 데스크톱 버전은 0.3.0이며 다운로드 서버의 설치 파일 날짜는 2026년 12월 1일입니다. Android 등록 정보에는 2026년 12월 16일 업데이트가 표시되며, 확인된 가장 최근 업데이트입니다. [설치 안내](https://www.zero1llm.ai/docs/install)에 따르면 Windows 설치 파일은 코드 서명되었고 Mac 앱은 Apple의 서명과 공증을 받았습니다. PromptQuorum은 이를 확인하지 않았습니다. Intel Mac은 지원하지 않습니다. 공개된 릴리스 노트는 찾지 못했습니다.
+- Windows와 Linux에서 그래픽 카드는 선택 사항입니다. 무료 계정이 필요하며, 한 번 로그인하면 앱과 로컬 모델은 오프라인에서 작동합니다. 웹 검색, 브라우저, 호스팅 모델은 연결이 필요합니다. 약관상 최소 연령은 18세입니다.
+- **Zero1LLM에는 기간 제한 없는 무료 플랜이 있으며, 유료 플랜은 호스팅 모델, 개인 클라우드 키, 더 많은 기기를 추가합니다.**
+- 기기 1대, 로컬 모델, 웹 검색, 채팅 옆 브라우저, 모바일 앱
+- 기기 2대, 사용 한도가 있는 호스팅 오픈 모델, 개인 키 또는 클라우드
+- 1인당 기기 2대, Pro의 1.5배 사용 한도
+- 2026년 12월 21일에 [zero1llm.ai/pricing](https://www.zero1llm.ai/pricing)에서 확인했으며 가격은 미국 달러입니다. [환불 정책](https://www.zero1llm.ai/refunds)에 따르면 결제 한 번으로 30일을 이용하며 자동 갱신은 없습니다. 내 컴퓨터의 모델은 사용 한도가 없습니다. 개인 키나 클라우드 계정을 쓰면 해당 제공업체가 직접 청구합니다.
+- 위 요구 사항과 메모리·운영체제를 비교하세요. Intel Mac은 지원하지 않습니다.
+- 다운로드 페이지에서 운영체제에 맞는 파일을, Android는 Google Play에서 받으세요.
+- 요금 페이지에 따르면 무료 계정이 필요하며, 한 번 로그인하면 로컬 모델은 오프라인에서 작동합니다.
+- 앱이 컴퓨터를 검사해 잘 실행될 것으로 보이는 모델을 보여 줍니다.
+- 출처가 있는 웹 답변을 요청하고 문서나 이미지를 첨부하며, 브라우저 동작은 요청 시 허용하거나 거부하세요.
+- **웹 검색.** DuckDuckGo, Brave, Bing 또는 자체 SearXNG 서버로 출처와 함께 답합니다.
+- **브라우저 제어.** AI는 사이트별로 허용한 곳에서만 브라우저를 씁니다. Windows와 macOS에서 지원하며 Linux는 아직 지원하지 않습니다.
+- **파일·데이터·차트.** 문서를 근거로 페이지를 표시해 답하고, 스프레드시트를 차트로 분석하며 PDF, Word, Excel, PowerPoint 파일을 만듭니다.
+- **이미지·영상·음성.** 이미지와 짧은 영상 생성, 오프라인 음성 입력이 안내되어 있으며 Linux 이미지 생성은 Ubuntu 24.04 이상이 필요합니다.
+- **메모리·프로젝트·커넥터.** 저장된 기억을 보고 편집하며, 프로젝트 폴더에서 변경 사항을 검토하고, MCP로 GitHub 같은 서비스를 연결합니다.
+- **클라우드 모델(유료 플랜).** 호스팅 오픈 모델 또는 개인 키·클라우드를 통한 OpenAI, Anthropic, Gemini, OpenRouter 등.
+- **Android 앱.** Play 등록 정보에 따르면 휴대폰에서 모델을 실행하고 Mac이나 PC에 연결하며 대화를 동기화합니다.
+- **제작사는 로컬 모델, 채팅, 기억, 파일이 기기에 남는다고 밝힙니다.** 웹 검색과 허용한 페이지는 컴퓨터에서 검색 엔진과 해당 사이트로 직접 전송되며 API 키는 운영체제 키체인에 저장됩니다.
+- [개인정보 처리방침](https://www.zero1llm.ai/privacy)(2026년 11월 13일자)에 따르면 호스팅 모델에 보내는 메시지는 제작사 서버를 거쳐 미국의 DeepInfra, Fireworks AI, OpenRouter로 전달되며 내용은 저장되지 않습니다. 휴대폰과 컴퓨터 간 메시지도 제작사 서버가 중계하며 전달 후, 늦어도 3시간 안에 삭제됩니다. 제3자 분석 도구나 충돌 보고는 사용하지 않는다고 명시합니다.
+- **16GB 이상의 Windows, Apple Silicon, Linux 사용자** 중 로컬 채팅, 웹 검색, 파일 읽기를 한 앱에서 쓰려는 사람.
+- **휴대폰으로 자기 컴퓨터의 모델에 접속하려는 사람** 중 무료 계정 생성에 거부감이 없는 사람.
+- **실제 품질과 속도.** PromptQuorum은 Zero1LLM을 실행하지 않았으므로 성능과 브라우저 제어는 제작사의 설명입니다.
+- **소스 코드.** 저장소 링크가 없어 개인정보 관련 설명을 코드로 확인할 수 없습니다.
+- **운영 이력.** 새 제품입니다. 제작사의 소개 글 날짜는 2026년 10월 7일입니다.
+- **릴리스 노트.** 공개된 변경 기록을 찾지 못해 0.3.0까지의 변경 내용은 문서화되어 있지 않습니다.
+- 요금 페이지에 따르면 한 번 로그인하고 모델을 내려받으면 가능합니다. 웹 검색, 브라우저, 호스팅 모델은 연결이 필요합니다.
+- ChatGPT나 Claude 모델을 쓸 수 있나요?
+- 네, Pro 이상에서 본인의 OpenAI 또는 Anthropic 키로 가능합니다. 메시지는 해당 업체로 직접 전송되며 그 업체가 청구합니다.
+- 아직 없습니다. 웹사이트는 App Store 버전을 출시 예정으로 표시합니다.
+- 설치할 때 Windows 경고가 뜰 수 있나요?
+- 설치 안내에 따르면 서명된 설치 파일이라도 새 버전에서는 SmartScreen이 나타날 수 있습니다. 게시자가 Zeronex인지 확인하세요.
+- Zero1LLM은 무료로 시작할 수 있는 앱으로, 웹사이트에 따르면 Windows, Mac, Linux에서 로컬 오픈 모델에 출처 있는 웹 검색, 파일·차트 작업, 사이트별 브라우저 권한을 결합하며 Android 앱도 제공합니다. 반면 새 제품이고 계정이 필수이며 독점 라이선스에 릴리스 노트가 없고, PromptQuorum은 시험하지 않았습니다. 이 조합을 한 앱에서 원하는 사람에게 맞습니다. 공개 저장소를 원한다면 [Jan](/ko/power-local-llm/jan-review)이나 [GPT4All](/ko/power-local
+- [Zero1LLM 웹사이트](https://www.zero1llm.ai/)와 [다운로드 페이지](https://www.zero1llm.ai/download): 버전, 설치 파일, 요구 사항(2026년 12월 21일 확인).
+- [설치 안내](https://www.zero1llm.ai/docs/install): 지원 시스템, 서명, 업데이트.
+- [요금](https://www.zero1llm.ai/pricing)과 [환불 정책](https://www.zero1llm.ai/refunds): 플랜과 결제 조건.
+- [개인정보 처리방침](https://www.zero1llm.ai/privacy)과 [약관](https://www.zero1llm.ai/terms): 데이터 흐름, 라이선스, 회사 정보.
+- [Google Play 등록 정보](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm): Android 기능과 업데이트 날짜.
