@@ -1330,6 +1330,7 @@ const HUB_THEMES: Array<{
       'llm-vision-review',
       'frigate-review',
       'docsgpt-review',
+      'notely-voice-review',
       'affine-review',
       'scrypted-review',
       'openvoiceos-review',

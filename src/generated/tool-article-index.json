@@ -10970,6 +10970,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "notely-voice-review",
+        "title": "Notely Voice Review: Voice Notes on Your Phone and Live Translator",
+        "url": "/power-local-llm/notely-voice-review",
+        "dateModified": "2026-12-21",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
         "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
@@ -11016,17 +11024,9 @@
         "url": "/power-local-llm/hillnote-review",
         "dateModified": "2026-12-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "home-generative-agent-review",
-        "title": "Home Generative Agent Review: AI Agent for Home Assistant",
-        "url": "/power-local-llm/home-generative-agent-review",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 37,
+    "totalCount": 38,
     "capped": true
   },
   "FluidVoice": {
@@ -15163,6 +15163,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "notely-voice-review",
+        "title": "Notely Voice Review: Voice Notes on Your Phone and Live Translator",
+        "url": "/power-local-llm/notely-voice-review",
+        "dateModified": "2026-12-21",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "voicely-review",
         "title": "Voicely Review: Dictation With a Local Privacy Mode",
         "url": "/power-local-llm/voicely-review",
@@ -15208,17 +15216,9 @@
         "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
         "dateModified": "2026-12-20",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "aquavoice-review",
-        "title": "AquaVoice Review: Pricing, Privacy and AI Prompt Dictation",
-        "url": "/power-local-llm/aquavoice-review",
-        "dateModified": "2026-12-20",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 315,
+    "totalCount": 316,
     "capped": true
   },
   "Qdrant": {
@@ -17833,6 +17833,28 @@
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
         "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Notely Voice": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "notely-voice-review",
+        "title": "Notely Voice Review: Voice Notes on Your Phone and Live Translator",
+        "url": "/power-local-llm/notely-voice-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],

@@ -2074,6 +2074,11 @@
     "urlSlug": "docsgpt-review",
     "url": "/power-local-llm/docsgpt-review"
   },
+  "notely-voice": {
+    "cluster": "power-local-llm",
+    "urlSlug": "notely-voice-review",
+    "url": "/power-local-llm/notely-voice-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",
