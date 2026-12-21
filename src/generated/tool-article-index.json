@@ -10,6 +10,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "kotaemon-review",
+        "title": "Kotaemon Review: Open-Source Chat With Your Documents",
+        "url": "/power-local-llm/kotaemon-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/continue-dev-vs-cline-vs-aider-local",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cursor-vs-windsurf-vs-copilot-cline-2026",
-        "title": "Best Agentic AI Coding Assistant 2026: Cursor vs Windsurf vs GitHub Copilot vs Cline",
-        "url": "/power-local-llm/cursor-vs-windsurf-vs-copilot-cline",
-        "dateModified": "2026-12-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 435,
+    "totalCount": 436,
     "capped": true
   },
   "llama.cpp": {
@@ -17891,6 +17891,28 @@
     "totalCount": 4,
     "capped": false
   },
+  "Kotaemon": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kotaemon-review",
+        "title": "Kotaemon Review: Open-Source Chat With Your Documents",
+        "url": "/power-local-llm/kotaemon-review",
+        "dateModified": "2026-12-21",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "LibrePhotos": {
     "articles": [
       {
@@ -18529,6 +18551,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kotaemon-review",
+        "title": "Kotaemon Review: Open-Source Chat With Your Documents",
+        "url": "/power-local-llm/kotaemon-review",
+        "dateModified": "2026-12-21",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "marker-review",
         "title": "Marker Review: PDF-to-Markdown Converter with OCR and Table Extraction",
         "url": "/power-local-llm/marker-review",
@@ -18566,17 +18596,9 @@
         "url": "/power-local-llm/xberg-review",
         "dateModified": "2026-11-18",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "opendataloader-pdf-review",
-        "title": "OpenDataLoader PDF Review: Open-Source PDF Parser for RAG",
-        "url": "/power-local-llm/opendataloader-pdf-review",
-        "dateModified": "2026-11-17",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 11,
+    "totalCount": 12,
     "capped": true
   },
   "Marker": {
@@ -18715,6 +18737,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "kotaemon-review",
+        "title": "Kotaemon Review: Open-Source Chat With Your Documents",
+        "url": "/power-local-llm/kotaemon-review",
+        "dateModified": "2026-12-21",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "docling-review",
         "title": "Docling Review: Open-Source PDF and Document Parser for RAG",
         "url": "/power-local-llm/docling-review",
@@ -18770,7 +18800,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 9,
+    "totalCount": 10,
     "capped": false
   },
   "AnyLLM": {

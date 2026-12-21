@@ -2084,6 +2084,11 @@
     "urlSlug": "open-notebook-review",
     "url": "/power-local-llm/open-notebook-review"
   },
+  "kotaemon": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kotaemon-review",
+    "url": "/power-local-llm/kotaemon-review"
+  },
   "librephotos": {
     "cluster": "power-local-llm",
     "urlSlug": "librephotos-review",
