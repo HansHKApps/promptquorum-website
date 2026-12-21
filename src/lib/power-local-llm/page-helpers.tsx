@@ -1331,6 +1331,7 @@ const HUB_THEMES: Array<{
       'frigate-review',
       'docsgpt-review',
       'notely-voice-review',
+      'voiceink-review',
       'affine-review',
       'scrypted-review',
       'openvoiceos-review',

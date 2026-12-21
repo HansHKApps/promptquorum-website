@@ -2079,6 +2079,11 @@
     "urlSlug": "notely-voice-review",
     "url": "/power-local-llm/notely-voice-review"
   },
+  "voiceink": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voiceink-review",
+    "url": "/power-local-llm/voiceink-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",

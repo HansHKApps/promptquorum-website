@@ -80,6 +80,7 @@ import { article as a_phosphene_review } from './articles/phosphene-review'
 import { article as a_llm_radar_review } from './articles/llm-radar-review'
 import { article as a_docsgpt_review } from './articles/docsgpt-review'
 import { article as a_notely_voice_review } from './articles/notely-voice-review'
+import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_affine_review } from './articles/affine-review'
 import { article as a_deepchat_review } from './articles/deepchat-review'
 import { article as a_open_notebook_review } from './articles/open-notebook-review'
@@ -927,6 +928,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'llm-radar-review':                              a_llm_radar_review,
   'docsgpt-review': a_docsgpt_review,
   'notely-voice-review': a_notely_voice_review,
+  'voiceink-review': a_voiceink_review,
   'affine-review': a_affine_review,
   'deepchat-review': a_deepchat_review,
   'open-notebook-review': a_open_notebook_review,
