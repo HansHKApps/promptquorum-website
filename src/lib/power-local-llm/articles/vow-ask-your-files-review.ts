@@ -2,6 +2,7 @@
 // Slug: vow-ask-your-files-review
 // Facts read 2026-12-21 from vowapps.com (product, download, privacy, terms, about pages). Maker emailed 2026-12-21 and offered a free key; not used.
 // Not hands-on tested, no network capture.
+// 2026-12-22: maker reply applied (facts confirmed, .msg/.eml email search, any number of folders, fromTheMaker section); founder-reviewed.
 // Companion to: ai-notebook-review, anythingllm-review
 
 import type { Language } from '@/lib/blog/blogContent'
@@ -12,8 +13,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
-    "dateModified": "2026-12-21",
-    "next_refresh_due": "2027-06-21",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-en.webp",
     "title": "Vow Ask Your Files Review: Local Document Search for Windows",
@@ -45,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unlimited: $9.95 once, for up to 2 PCs.",
           "Windows 10 (1809 or later) and Windows 11, 64-bit."
         ],
-        "updatedDate": "2026-12-21"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -76,6 +77,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternatives",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "From the Maker",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -202,7 +207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What Vow Ask Your Files Does",
         "content": [
           "**The app indexes a folder, including subfolders, and answers each question with a sentence quoted from your files.** The answer card names the file and the page, slide, sheet or line, rates the match, and can show the passage in context. The vendor says the app states that it is not sure when nothing matches.",
-          "The listed formats include PDF, Word, Excel, PowerPoint, OpenDocument, RTF, plain text, Markdown, CSV, JSON, code, HTML, EPUB and files inside zip archives. Unlimited adds Outlook and mbox email files and text recognition for scans and photos through Windows' own OCR.",
+          "The listed formats include PDF, Word, Excel, PowerPoint, OpenDocument, RTF, plain text, Markdown, CSV, JSON, code, HTML, EPUB and files inside zip archives. Unlimited adds email search (.msg, .eml and mbox files, per the maker) and text recognition for scans and photos through Windows' own OCR.",
           "Retrieval uses keyword search plus the bge-small-en-v1.5 embedding model and a MiniLM re-ranker. The vendor notes that the meaning-based models are trained on English, while keyword search works in any language."
         ]
       },
@@ -223,7 +228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Feature": "Folders",
             "Free": "One",
-            "Unlimited": "More than one"
+            "Unlimited": "Any number"
           },
           {
             "Feature": "Questions",
@@ -295,6 +300,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "From the Maker",
+        "content": [
+          "Danny of Vow Apps replied to this review and said the facts match what the vendor publishes. His two additions are applied: Unlimited email search covers .msg and .eml files as well as mbox, and Unlimited allows any number of folders. The note below is the maker’s own words, not PromptQuorum’s independent assessment. For what the app may send over the network, see the privacy section above.",
+          "“Why we built it: ordinary search tells you which files contain a word, and you still open twenty of them to find the one sentence you need. Cloud AI chat will answer, but only after your contracts and reports are uploaded to someone else’s servers. We wanted the answer and its page, with nothing leaving the PC and no multi-gigabyte model or graphics card needed.”",
+          "“Who it’s for: anyone with a folder of documents they need answers from, such as leases, manuals, policies and reports. It suits people who can’t or won’t upload files, like lawyers, consultants, researchers and students.”",
+          "“What it does best: every answer is a real sentence from your own files, with the file and page, and it says it isn’t sure rather than inventing something. It runs on an ordinary PC’s processor and only re-reads files that changed.”"
+        ],
+        "note": "— Danny, maker of Vow Ask Your Files"
+      },
       "faq": {
         "id": "faq",
         "title": "Frequently Asked Questions",
@@ -351,8 +367,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
-    "dateModified": "2026-12-21",
-    "next_refresh_due": "2027-06-21",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-de.webp",
     "title": "Vow Ask Your Files im Test-Überblick: Lokale Dokumentsuche für Windows",
@@ -384,7 +400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unlimited: einmalig 9,95 US$, für bis zu 2 PCs.",
           "Windows 10 (ab 1809) und Windows 11, 64 Bit."
         ],
-        "updatedDate": "2026-12-21"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -415,6 +431,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativen",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Vom Entwickler",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -541,7 +561,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was Vow Ask Your Files macht",
         "content": [
           "**Die App indexiert einen Ordner samt Unterordnern und beantwortet Fragen mit einem Satz aus Ihren Dateien.** Die Antwortkarte nennt Datei sowie Seite, Folie, Blatt oder Zeile, bewertet die Übereinstimmung und zeigt die Stelle im Zusammenhang. Laut Anbieter meldet die App Unsicherheit, wenn nichts passt.",
-          "Zu den genannten Formaten zählen PDF, Word, Excel, PowerPoint, OpenDocument, RTF, Text, Markdown, CSV, JSON, Code, HTML, EPUB und Dateien in ZIP-Archiven. Unlimited ergänzt Outlook- und mbox-E-Mails sowie Texterkennung für Scans und Fotos über die OCR von Windows.",
+          "Zu den genannten Formaten zählen PDF, Word, Excel, PowerPoint, OpenDocument, RTF, Text, Markdown, CSV, JSON, Code, HTML, EPUB und Dateien in ZIP-Archiven. Unlimited ergänzt die E-Mail-Suche (.msg-, .eml- und mbox-Dateien, laut Hersteller) sowie Texterkennung für Scans und Fotos über die OCR von Windows.",
           "Die Suche nutzt Stichwörter, das Embedding-Modell bge-small-en-v1.5 und einen MiniLM-Re-Ranker. Der Anbieter weist darauf hin, dass die Bedeutungsmodelle auf Englisch trainiert sind, während die Stichwortsuche in jeder Sprache funktioniert."
         ]
       },
@@ -562,7 +582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Funktion": "Ordner",
             "Gratis": "Einer",
-            "Unlimited": "Mehrere"
+            "Unlimited": "Beliebig viele"
           },
           {
             "Funktion": "Fragen",
@@ -634,6 +654,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Vom Entwickler",
+        "content": [
+          "Danny von Vow Apps hat auf diese Übersicht geantwortet und gesagt, dass die Fakten mit dem übereinstimmen, was der Hersteller veröffentlicht. Seine beiden Ergänzungen sind eingearbeitet: Die E-Mail-Suche in Unlimited umfasst .msg- und .eml-Dateien sowie mbox, und Unlimited erlaubt beliebig viele Ordner. Die folgende Notiz gibt die Worte des Herstellers wieder, keine unabhängige Bewertung von PromptQuorum. Was die App über das Netzwerk senden kann, steht im Abschnitt zum Datenschutz weiter oben.",
+          "„Warum wir sie gebaut haben: Die normale Suche sagt Ihnen, welche Dateien ein Wort enthalten, und Sie öffnen trotzdem zwanzig davon, um den einen Satz zu finden, den Sie brauchen. Ein Cloud-KI-Chat antwortet zwar, aber erst, nachdem Ihre Verträge und Berichte auf fremde Server hochgeladen wurden. Wir wollten die Antwort samt Seite, ohne dass etwas den PC verlässt und ohne ein mehrere Gigabyte großes Modell oder eine Grafikkarte.“",
+          "„Für wen sie ist: für alle mit einem Ordner voller Dokumente, aus dem sie Antworten brauchen, etwa Mietverträge, Handbücher, Richtlinien und Berichte. Sie eignet sich für Menschen, die Dateien nicht hochladen können oder wollen, wie Anwälte, Berater, Forschende und Studierende.“",
+          "„Was sie am besten kann: Jede Antwort ist ein echter Satz aus Ihren eigenen Dateien, mit Datei und Seite, und die App sagt, wenn sie sich nicht sicher ist, statt etwas zu erfinden. Sie läuft auf dem Prozessor eines gewöhnlichen PCs und liest nur Dateien erneut ein, die sich geändert haben.“"
+        ],
+        "note": "— Danny, Entwickler von Vow Ask Your Files"
+      },
       "faq": {
         "id": "faq",
         "title": "Häufige Fragen",
@@ -690,8 +721,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
-    "dateModified": "2026-12-21",
-    "next_refresh_due": "2027-06-21",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-es.webp",
     "title": "Reseña de Vow Ask Your Files: búsqueda local de documentos en Windows",
@@ -723,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unlimited: 9,95 US$ una sola vez, hasta 2 PC.",
           "Windows 10 (1809 o posterior) y Windows 11 de 64 bits."
         ],
-        "updatedDate": "2026-12-21"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -754,6 +785,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Del creador",
+        "anchor": "from-the-maker"
       },
       {
         "label": "Preguntas frecuentes",
@@ -880,7 +915,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Qué hace Vow Ask Your Files",
         "content": [
           "**La app indexa una carpeta con sus subcarpetas y responde con una frase citada de tus archivos.** La tarjeta indica el archivo y la página, diapositiva, hoja o línea, valora la coincidencia y muestra el fragmento en contexto. Según el proveedor, la app avisa de que no está segura si nada coincide.",
-          "Entre los formatos figuran PDF, Word, Excel, PowerPoint, OpenDocument, RTF, texto, Markdown, CSV, JSON, código, HTML, EPUB y archivos dentro de zip. Unlimited añade correo de Outlook y mbox y reconocimiento de texto en escaneos y fotos con el OCR de Windows.",
+          "Entre los formatos figuran PDF, Word, Excel, PowerPoint, OpenDocument, RTF, texto, Markdown, CSV, JSON, código, HTML, EPUB y archivos dentro de zip. Unlimited añade la búsqueda de correo (archivos .msg, .eml y mbox, según el creador) y reconocimiento de texto en escaneos y fotos con el OCR de Windows.",
           "La recuperación usa palabras clave, el modelo de embeddings bge-small-en-v1.5 y un reordenador MiniLM. El proveedor señala que los modelos de significado están entrenados en inglés, mientras que la búsqueda por palabras funciona en cualquier idioma."
         ]
       },
@@ -901,7 +936,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Función": "Carpetas",
             "Gratis": "Una",
-            "Unlimited": "Más de una"
+            "Unlimited": "Cualquier número"
           },
           {
             "Función": "Preguntas",
@@ -973,6 +1008,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Del creador",
+        "content": [
+          "Danny, de Vow Apps, respondió a este análisis y dijo que los datos coinciden con lo que publica el fabricante. Sus dos añadidos están aplicados: la búsqueda de correo de Unlimited abarca archivos .msg y .eml además de mbox, y Unlimited permite cualquier número de carpetas. El texto siguiente recoge palabras del creador y no una evaluación independiente de PromptQuorum. Sobre lo que la app puede enviar por la red, consulta la sección de privacidad más arriba.",
+          "«Por qué la creamos: la búsqueda normal te dice qué archivos contienen una palabra, y aun así abres veinte para encontrar la frase que necesitas. Un chat de IA en la nube responde, pero solo después de subir tus contratos e informes a servidores ajenos. Queríamos la respuesta y su página, sin que nada salga del PC y sin necesitar un modelo de varios gigabytes ni una tarjeta gráfica.»",
+          "«Para quién es: cualquiera con una carpeta de documentos de la que necesite respuestas, como contratos de alquiler, manuales, políticas e informes. Resulta adecuada para quienes no pueden o no quieren subir archivos, como abogados, consultores, investigadores y estudiantes.»",
+          "«Lo que mejor hace: cada respuesta es una frase real de tus propios archivos, con el archivo y la página, y dice que no está segura en lugar de inventar algo. Funciona con el procesador de un PC normal y solo vuelve a leer los archivos que cambiaron.»"
+        ],
+        "note": "— Danny, creador de Vow Ask Your Files"
+      },
       "faq": {
         "id": "faq",
         "title": "Preguntas frecuentes",
@@ -1029,8 +1075,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
-    "dateModified": "2026-12-21",
-    "next_refresh_due": "2027-06-21",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-fr.webp",
     "title": "Vow Ask Your Files : recherche locale de documents sous Windows",
@@ -1062,7 +1108,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unlimited : 9,95 $ US une fois, jusqu’à 2 PC.",
           "Windows 10 (1809 ou plus) et Windows 11, 64 bits."
         ],
-        "updatedDate": "2026-12-21"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -1093,6 +1139,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternatives",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Le mot du créateur",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -1219,7 +1269,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ce que fait Vow Ask Your Files",
         "content": [
           "**L’application indexe un dossier et ses sous-dossiers et répond par une phrase citée de vos fichiers.** La carte indique le fichier et la page, diapositive, feuille ou ligne, évalue la correspondance et montre le passage en contexte. Selon l’éditeur, elle signale son incertitude si rien ne correspond.",
-          "Les formats annoncés comprennent PDF, Word, Excel, PowerPoint, OpenDocument, RTF, texte, Markdown, CSV, JSON, code, HTML, EPUB et fichiers zippés. Unlimited ajoute les e-mails Outlook et mbox et la reconnaissance de texte des scans et photos via l’OCR de Windows.",
+          "Les formats annoncés comprennent PDF, Word, Excel, PowerPoint, OpenDocument, RTF, texte, Markdown, CSV, JSON, code, HTML, EPUB et fichiers zippés. Unlimited ajoute la recherche d’e-mails (fichiers .msg, .eml et mbox, selon le créateur) et la reconnaissance de texte des scans et photos via l’OCR de Windows.",
           "La recherche utilise les mots-clés, le modèle d’embeddings bge-small-en-v1.5 et un reclasseur MiniLM. L’éditeur précise que les modèles sémantiques sont entraînés en anglais, la recherche par mots-clés fonctionnant dans toute langue."
         ]
       },
@@ -1240,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Fonction": "Dossiers",
             "Gratuit": "Un",
-            "Unlimited": "Plusieurs"
+            "Unlimited": "Aucune limite"
           },
           {
             "Fonction": "Questions",
@@ -1312,6 +1362,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Le mot du créateur",
+        "content": [
+          "Danny, de Vow Apps, a répondu à cette présentation et indiqué que les faits correspondent à ce que l’éditeur publie. Ses deux ajouts sont intégrés : la recherche d’e-mails d’Unlimited couvre les fichiers .msg et .eml ainsi que mbox, et Unlimited accepte un nombre quelconque de dossiers. Le texte ci-dessous reprend les mots du créateur et non une évaluation indépendante de PromptQuorum. Pour ce que l’application peut transmettre par le réseau, voir la section sur la confidentialité ci-dessus.",
+          "« Pourquoi nous l’avons créée : la recherche classique vous dit quels fichiers contiennent un mot, et vous en ouvrez quand même vingt pour trouver la phrase dont vous avez besoin. Un chat IA dans le cloud répond, mais seulement après l’envoi de vos contrats et rapports sur les serveurs de quelqu’un d’autre. Nous voulions la réponse et sa page, sans que rien ne quitte le PC et sans modèle de plusieurs gigaoctets ni carte graphique. »",
+          "« À qui elle s’adresse : à toute personne qui a un dossier de documents dont elle veut tirer des réponses, par exemple des baux, des notices, des politiques et des rapports. Elle convient à ceux qui ne peuvent ou ne veulent pas envoyer leurs fichiers, comme les avocats, consultants, chercheurs et étudiants. »",
+          "« Ce qu’elle fait de mieux : chaque réponse est une vraie phrase tirée de vos propres fichiers, avec le fichier et la page, et l’application dit qu’elle n’est pas sûre plutôt que d’inventer. Elle fonctionne sur le processeur d’un PC ordinaire et ne relit que les fichiers modifiés. »"
+        ],
+        "note": "— Danny, créateur de Vow Ask Your Files"
+      },
       "faq": {
         "id": "faq",
         "title": "Questions fréquentes",
@@ -1368,8 +1429,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
-    "dateModified": "2026-12-21",
-    "next_refresh_due": "2027-06-21",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-ja.webp",
     "title": "Vow Ask Your Filesレビュー：Windows向けローカル文書検索",
@@ -1401,7 +1462,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unlimited：9.95米ドルの買い切り、PC 2台まで。",
           "Windows 10（1809以降）とWindows 11の64ビット版。"
         ],
-        "updatedDate": "2026-12-21"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -1432,6 +1493,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "代替アプリ",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "開発者より",
+        "anchor": "from-the-maker"
       },
       {
         "label": "FAQ",
@@ -1558,7 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vow Ask Your Filesでできること",
         "content": [
           "**サブフォルダーを含むフォルダーを索引化し、ファイルから引用した文で回答します。** 回答にはファイル名とページ、スライド、シート、行が示され、一致度の評価と前後の文脈表示もあります。開発元によると、一致がない場合は確信がないと表示します。",
-          "対応形式はPDF、Word、Excel、PowerPoint、OpenDocument、RTF、テキスト、Markdown、CSV、JSON、コード、HTML、EPUB、zip内のファイルなどです。UnlimitedではOutlookやmboxのメールと、Windows標準OCRによるスキャン画像や写真の文字認識が加わります。",
+          "対応形式はPDF、Word、Excel、PowerPoint、OpenDocument、RTF、テキスト、Markdown、CSV、JSON、コード、HTML、EPUB、zip内のファイルなどです。Unlimitedではメール検索（開発者によると.msg、.eml、mboxファイル）と、Windows標準OCRによるスキャン画像や写真の文字認識が加わります。",
           "検索にはキーワード検索、埋め込みモデルbge-small-en-v1.5、MiniLMリランカーを使います。意味検索のモデルは英語で学習されており、キーワード検索はどの言語でも使えると開発元は説明しています。"
         ]
       },
@@ -1579,7 +1644,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "機能": "フォルダー",
             "無料版": "1つ",
-            "Unlimited": "複数"
+            "Unlimited": "制限なし"
           },
           {
             "機能": "質問数",
@@ -1651,6 +1716,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "開発者より",
+        "content": [
+          "Vow AppsのDanny氏から本レビューへの返信があり、事実関係はベンダーが公開している内容と一致していると伝えられました。2点の補足を反映しています。Unlimitedのメール検索はmboxに加えて.msgと.emlのファイルにも対応し、Unlimitedではフォルダー数の制限がありません。以下は開発者本人の言葉であり、PromptQuorumによる独自の評価ではありません。アプリがネットワーク経由で送信する可能性のある内容については、上のプライバシーの項目をご覧ください。",
+          "「作った理由：通常の検索は、どのファイルにその言葉が含まれるかを教えてくれるだけで、必要な1文を探すのに結局20個のファイルを開くことになります。クラウドのAIチャットは答えてくれますが、契約書やレポートを他社のサーバーにアップロードしてからです。私たちは、何もPCの外に出さず、数GBものモデルもグラフィックスカードも必要とせずに、答えとそのページを得られるようにしたかったのです。」",
+          "「対象：リース契約書、マニュアル、規程、レポートなど、答えを引き出したい文書フォルダーを持つすべての方です。ファイルをアップロードできない、またはしたくない弁護士、コンサルタント、研究者、学生などに向いています。」",
+          "「最も得意なこと：すべての回答はご自身のファイルにある実際の1文で、ファイル名とページが付き、確信がないときは何かを作り出さず、その旨を伝えます。一般的なPCのプロセッサーで動作し、変更されたファイルだけを読み直します。」"
+        ],
+        "note": "— Danny氏、Vow Ask Your Files開発者"
+      },
       "faq": {
         "id": "faq",
         "title": "よくある質問",
@@ -1707,8 +1783,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
-    "dateModified": "2026-12-21",
-    "next_refresh_due": "2027-06-21",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-pt.webp",
     "title": "Análise do Vow Ask Your Files: busca local em documentos no Windows",
@@ -1740,7 +1816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unlimited: US$ 9,95 uma única vez, em até 2 PCs.",
           "Windows 10 (1809 ou superior) e Windows 11, 64 bits."
         ],
-        "updatedDate": "2026-12-21"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -1771,6 +1847,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Alternativas",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Do criador",
+        "anchor": "from-the-maker"
       },
       {
         "label": "Perguntas frequentes",
@@ -1897,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que o Vow Ask Your Files faz",
         "content": [
           "**O app indexa uma pasta com subpastas e responde com uma frase citada dos seus arquivos.** O cartão mostra o arquivo e a página, o slide, a planilha ou a linha, avalia a correspondência e exibe o trecho no contexto. Segundo o fornecedor, o app avisa que não tem certeza quando nada corresponde.",
-          "Os formatos listados incluem PDF, Word, Excel, PowerPoint, OpenDocument, RTF, texto, Markdown, CSV, JSON, código, HTML, EPUB e arquivos dentro de zip. O Unlimited adiciona e-mails do Outlook e mbox e reconhecimento de texto em digitalizações e fotos com o OCR do Windows.",
+          "Os formatos listados incluem PDF, Word, Excel, PowerPoint, OpenDocument, RTF, texto, Markdown, CSV, JSON, código, HTML, EPUB e arquivos dentro de zip. O Unlimited adiciona a busca de e-mails (arquivos .msg, .eml e mbox, segundo o criador) e reconhecimento de texto em digitalizações e fotos com o OCR do Windows.",
           "A recuperação usa palavras-chave, o modelo de embeddings bge-small-en-v1.5 e um reordenador MiniLM. O fornecedor observa que os modelos de significado foram treinados em inglês, enquanto a busca por palavras funciona em qualquer idioma."
         ]
       },
@@ -1918,7 +1998,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Recurso": "Pastas",
             "Grátis": "Uma",
-            "Unlimited": "Mais de uma"
+            "Unlimited": "Qualquer quantidade"
           },
           {
             "Recurso": "Perguntas",
@@ -1990,6 +2070,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "Do criador",
+        "content": [
+          "Danny, da Vow Apps, respondeu a esta análise e disse que os fatos coincidem com o que o fabricante publica. Seus dois acréscimos foram aplicados: a busca de e-mails do Unlimited abrange arquivos .msg e .eml, além de mbox, e o Unlimited permite qualquer número de pastas. O texto abaixo traz palavras do criador, não uma avaliação independente da PromptQuorum. Sobre o que o app pode enviar pela rede, veja a seção de privacidade acima.",
+          "“Por que a criamos: a busca comum diz quais arquivos contêm uma palavra, e você ainda abre vinte deles para achar a frase de que precisa. Um chat de IA na nuvem responde, mas só depois de seus contratos e relatórios serem enviados para servidores de terceiros. Queríamos a resposta e a sua página, sem que nada saia do PC e sem precisar de um modelo de vários gigabytes nem de placa de vídeo.”",
+          "“Para quem é: qualquer pessoa com uma pasta de documentos da qual precise tirar respostas, como contratos de aluguel, manuais, políticas e relatórios. Serve para quem não pode ou não quer enviar arquivos, como advogados, consultores, pesquisadores e estudantes.”",
+          "“O que faz de melhor: cada resposta é uma frase real dos seus próprios arquivos, com o arquivo e a página, e o app diz que não tem certeza em vez de inventar algo. Roda no processador de um PC comum e só relê os arquivos que mudaram.”"
+        ],
+        "note": "— Danny, criador do Vow Ask Your Files"
+      },
       "faq": {
         "id": "faq",
         "title": "Perguntas frequentes",
@@ -2046,8 +2137,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
-    "dateModified": "2026-12-21",
-    "next_refresh_due": "2027-06-21",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-ar.webp",
     "title": "مراجعة Vow Ask Your Files: البحث المحلي في المستندات على Windows",
@@ -2079,7 +2170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unlimited: 9.95 دولارًا مرة واحدة حتى حاسوبين.",
           "Windows 10 (1809 أو أحدث) وWindows 11 بنواة 64 بت."
         ],
-        "updatedDate": "2026-12-21"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -2110,6 +2201,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "البدائل",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "من المطوّر",
+        "anchor": "from-the-maker"
       },
       {
         "label": "الأسئلة الشائعة",
@@ -2236,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ماذا يفعل Vow Ask Your Files",
         "content": [
           "**يفهرس التطبيق مجلدًا مع مجلداته الفرعية ويجيب بجملة مقتبسة من ملفاتك.** تذكر بطاقة الإجابة الملف والصفحة أو الشريحة أو الورقة أو السطر، وتقيّم التطابق، وتعرض المقطع في سياقه. ويقول المطوّر إن التطبيق يصرّح بعدم تأكده عند غياب التطابق.",
-          "تشمل الصيغ المذكورة PDF وWord وExcel وPowerPoint وOpenDocument وRTF والنص وMarkdown وCSV وJSON والشيفرة وHTML وEPUB والملفات داخل zip. ويضيف Unlimited بريد Outlook وmbox والتعرف على النص في المسح والصور عبر OCR الخاص بـ Windows.",
+          "تشمل الصيغ المذكورة PDF وWord وExcel وPowerPoint وOpenDocument وRTF والنص وMarkdown وCSV وJSON والشيفرة وHTML وEPUB والملفات داخل zip. ويضيف Unlimited البحث في البريد (ملفات .msg و.eml وmbox بحسب المطوّر) والتعرف على النص في المسح والصور عبر OCR الخاص بـ Windows.",
           "يعتمد الاسترجاع على الكلمات المفتاحية ونموذج التضمين bge-small-en-v1.5 ومعيد ترتيب MiniLM. ويشير المطوّر إلى أن نماذج المعنى مدرّبة على الإنجليزية، بينما يعمل البحث بالكلمات بأي لغة."
         ]
       },
@@ -2257,7 +2352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "الميزة": "المجلدات",
             "المجاني": "واحد",
-            "Unlimited": "أكثر من واحد"
+            "Unlimited": "أي عدد"
           },
           {
             "الميزة": "الأسئلة",
@@ -2329,6 +2424,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "من المطوّر",
+        "content": [
+          "ردّ Danny من Vow Apps على هذه المراجعة وقال إن الوقائع تطابق ما ينشره المطوّر. وقد أُدرجت إضافتاه: يشمل البحث في البريد ضمن Unlimited ملفات .msg و.eml إضافةً إلى mbox، ويتيح Unlimited أي عدد من المجلدات. النص التالي هو كلام المطوّر نفسه، وليس تقييمًا مستقلًا من PromptQuorum. أما ما قد يرسله التطبيق عبر الشبكة فراجع قسم الخصوصية أعلاه.",
+          "«لماذا بنيناه: البحث العادي يخبرك بالملفات التي تحتوي على كلمة ما، ومع ذلك تفتح عشرين منها لتجد الجملة الواحدة التي تحتاجها. أما دردشة الذكاء الاصطناعي السحابية فتجيب، لكن بعد رفع عقودك وتقاريرك إلى خوادم جهة أخرى. أردنا الإجابة مع صفحتها، دون أن يغادر شيء الحاسوب ودون الحاجة إلى نموذج بحجم عدة غيغابايت أو إلى بطاقة رسومات.»",
+          "«لمن هو: لكل من لديه مجلد مستندات يريد استخراج إجابات منه، مثل عقود الإيجار والأدلة والسياسات والتقارير. وهو مناسب لمن لا يستطيع رفع الملفات أو لا يريد ذلك، مثل المحامين والمستشارين والباحثين والطلاب.»",
+          "«أفضل ما يقدمه: كل إجابة جملة حقيقية من ملفاتك أنت، مع اسم الملف والصفحة، وهو يقول إنه غير متأكد بدل أن يختلق شيئًا. يعمل على معالج حاسوب عادي ولا يعيد قراءة سوى الملفات التي تغيّرت.»"
+        ],
+        "note": "— Danny، مطوّر Vow Ask Your Files"
+      },
       "faq": {
         "id": "faq",
         "title": "الأسئلة الشائعة",
@@ -2385,8 +2491,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
-    "dateModified": "2026-12-21",
-    "next_refresh_due": "2027-06-21",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-zh.webp",
     "title": "Vow Ask Your Files评测：Windows本地文档搜索工具",
@@ -2418,7 +2524,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unlimited：一次性9.95美元，最多2台电脑。",
           "支持Windows 10（1809及以上）和Windows 11（64位）。"
         ],
-        "updatedDate": "2026-12-21"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -2449,6 +2555,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "替代方案",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "开发者的话",
+        "anchor": "from-the-maker"
       },
       {
         "label": "常见问题",
@@ -2575,7 +2685,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vow Ask Your Files能做什么",
         "content": [
           "**应用为文件夹及其子文件夹建立索引，并用文件中的原句回答问题。** 回答卡片标明文件以及页、幻灯片、工作表或行号，给出匹配评级，并可查看上下文。厂商称，没有匹配内容时应用会说明不确定。",
-          "支持的格式包括PDF、Word、Excel、PowerPoint、OpenDocument、RTF、纯文本、Markdown、CSV、JSON、代码、HTML、EPUB以及zip内的文件。Unlimited还支持Outlook和mbox邮件，并借助Windows自带OCR识别扫描件和照片中的文字。",
+          "支持的格式包括PDF、Word、Excel、PowerPoint、OpenDocument、RTF、纯文本、Markdown、CSV、JSON、代码、HTML、EPUB以及zip内的文件。Unlimited还支持邮件搜索（据开发者介绍，包括.msg、.eml和mbox文件），并借助Windows自带OCR识别扫描件和照片中的文字。",
           "检索使用关键词搜索、bge-small-en-v1.5嵌入模型和MiniLM重排模型。厂商说明语义模型以英语训练，关键词搜索则适用于任何语言。"
         ]
       },
@@ -2596,7 +2706,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "功能": "文件夹",
             "免费版": "1个",
-            "Unlimited": "多个"
+            "Unlimited": "不限数量"
           },
           {
             "功能": "提问次数",
@@ -2668,6 +2778,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ]
       },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "开发者的话",
+        "content": [
+          "Vow Apps 的 Danny 回复了本文，表示文中事实与开发商公布的内容一致。他的两处补充已采纳：Unlimited 的邮件搜索除 mbox 外还支持 .msg 和 .eml 文件，Unlimited 不限文件夹数量。下面是开发者本人的话，并非 PromptQuorum 的独立评价。关于应用可能通过网络发送的数据，请见上文的隐私部分。",
+          "“我们为什么做它：普通搜索只能告诉你哪些文件含有某个词，你还是得打开二十个文件才能找到需要的那一句话。云端 AI 聊天能回答，但前提是你的合同和报告已经上传到别人的服务器。我们想要的是答案和它所在的页码，不让任何内容离开电脑，也不需要几个 GB 的模型或显卡。”",
+          "“适合谁：任何有一个文档文件夹、需要从中得到答案的人，比如租约、手册、制度和报告。它适合不能或不愿上传文件的人，比如律师、顾问、研究人员和学生。”",
+          "“最擅长什么：每个回答都是你自己文件里的一句真实原文，并附带文件和页码；不确定时它会直说，而不是编造内容。它运行在普通电脑的处理器上，只重新读取有变化的文件。”"
+        ],
+        "note": "— Danny，Vow Ask Your Files 开发者"
+      },
       "faq": {
         "id": "faq",
         "title": "常见问题",
@@ -2724,8 +2845,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-12-21",
-    "dateModified": "2026-12-21",
-    "next_refresh_due": "2027-06-21",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
     "theme": "Productivity & Knowledge Tools",
     "heroImage": "/images/vow-ask-your-files-review-hero-ko.webp",
     "title": "Vow Ask Your Files 리뷰: Windows용 로컬 문서 검색",
@@ -2757,7 +2878,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Unlimited: 9.95달러 1회 결제, PC 2대까지.",
           "Windows 10(1809 이상) 및 Windows 11 64비트."
         ],
-        "updatedDate": "2026-12-21"
+        "updatedDate": "2026-12-22"
       }
     },
     "toc": [
@@ -2788,6 +2909,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "대안",
         "anchor": "vs-alternatives"
+      },
+      {
+        "label": "개발자의 말",
+        "anchor": "from-the-maker"
       },
       {
         "label": "자주 묻는 질문",
@@ -2914,7 +3039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Vow Ask Your Files가 하는 일",
         "content": [
           "**앱은 하위 폴더를 포함한 폴더를 색인하고 파일에서 인용한 문장으로 답합니다.** 답변 카드는 파일과 페이지, 슬라이드, 시트 또는 줄을 표시하고 일치 정도를 평가하며 앞뒤 문맥을 보여줍니다. 개발사에 따르면 일치하는 내용이 없으면 확실하지 않다고 알립니다.",
-          "지원 형식에는 PDF, Word, Excel, PowerPoint, OpenDocument, RTF, 텍스트, Markdown, CSV, JSON, 코드, HTML, EPUB, zip 내부 파일이 포함됩니다. Unlimited는 Outlook 및 mbox 메일과, Windows 자체 OCR을 이용한 스캔본·사진 문자 인식을 추가합니다.",
+          "지원 형식에는 PDF, Word, Excel, PowerPoint, OpenDocument, RTF, 텍스트, Markdown, CSV, JSON, 코드, HTML, EPUB, zip 내부 파일이 포함됩니다. Unlimited는 이메일 검색(개발자에 따르면 .msg, .eml, mbox 파일)과, Windows 자체 OCR을 이용한 스캔본·사진 문자 인식을 추가합니다.",
           "검색에는 키워드 검색, bge-small-en-v1.5 임베딩 모델, MiniLM 재정렬 모델을 사용합니다. 개발사는 의미 검색 모델이 영어로 학습되었고 키워드 검색은 어떤 언어에서도 작동한다고 설명합니다."
         ]
       },
@@ -2935,7 +3060,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "기능": "폴더",
             "무료": "1개",
-            "Unlimited": "여러 개"
+            "Unlimited": "제한 없음"
           },
           {
             "기능": "질문",
@@ -3006,6 +3131,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "가격": "무료"
           }
         ]
+      },
+      "fromTheMaker": {
+        "id": "from-the-maker",
+        "title": "개발자의 말",
+        "content": [
+          "Vow Apps의 Danny가 이 리뷰에 답신을 보내, 사실관계가 개발사가 공개한 내용과 일치한다고 알려 왔습니다. 그가 덧붙인 두 가지를 반영했습니다. Unlimited의 이메일 검색은 mbox뿐 아니라 .msg와 .eml 파일도 지원하며, Unlimited에서는 폴더 수에 제한이 없습니다. 아래는 개발자의 말이며 PromptQuorum의 독립적인 평가가 아닙니다. 앱이 네트워크로 전송할 수 있는 내용은 위의 개인정보 항목을 참고하십시오.",
+          "“만든 이유: 일반 검색은 어떤 파일에 그 단어가 들어 있는지만 알려 주기 때문에, 필요한 한 문장을 찾으려면 결국 파일 스무 개를 열어 봐야 합니다. 클라우드 AI 채팅은 답해 주지만, 계약서와 보고서를 다른 회사의 서버에 올린 뒤에야 가능합니다. 저희는 아무것도 PC 밖으로 나가지 않고, 수 GB짜리 모델이나 그래픽 카드 없이도 답과 그 페이지를 얻을 수 있기를 바랐습니다.”",
+          "“대상: 임대차 계약서, 매뉴얼, 규정, 보고서처럼 답을 찾아야 하는 문서 폴더가 있는 모든 분입니다. 파일을 올릴 수 없거나 올리고 싶지 않은 변호사, 컨설턴트, 연구자, 학생에게 알맞습니다.”",
+          "“가장 잘하는 일: 모든 답변은 사용자 자신의 파일에 있는 실제 문장이며 파일과 페이지가 함께 표시되고, 확신이 없을 때는 지어내지 않고 모른다고 말합니다. 일반 PC의 프로세서에서 실행되며 변경된 파일만 다시 읽습니다.”"
+        ],
+        "note": "— Danny, Vow Ask Your Files 개발자"
       },
       "faq": {
         "id": "faq",
