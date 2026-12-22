@@ -1,17 +1,16 @@
 // Local AI App Directory — Home-Gallery: self-hosted photo and video web gallery with tagging and AI image discovery (similar-image search, object and face detection)
 // (layer: photo library server you run yourself; the AI step is done by an API server that defaults to the project's public api.home-gallery.org, Images & Video / Local search)
 // Added 2026-10-30 at the operator's request (link from localhosted.com). No maker outreach — independent PromptQuorum entry; no founder-review badge; not hands-on tested.
-// Facts verified 2026-10-30 against: home-gallery.org (home, /docs/install/binary.html, /docs/api-server, /docs/configuration), the GitHub repo and API
-// (xemle/home-gallery: homepage home-gallery.org, license MIT, pushed_at 2026-10-13T21:02Z, latest commit 2026-10-13T21:02Z, not archived),
-// README.md (Links, Binary Downloads, "External Services and Privacy", Limits), tags v1.21.0 / v1.20.0 / v1.19.0 (the repo has NO GitHub Releases: releases/latest returns 404),
-// tag v1.21.0 commit date 2026-03-01T11:03Z, and the download index dl.home-gallery.org/dist/ (directory "1.21.0/" and "latest/" both dated 01-Mar-2026).
-// Last upstream update: 2026-10-13 (newer of latest tag/build 2026-03-01 and last push 2026-10-13) -> NOT stale (3-month rule, 17 days old on 2026-10-30).
-// The last push is a code commit on the default branch, not a new tagged version: the newest tagged/built version is still v1.21.0 from 2026-03-01 (stated in the review).
-// Data flow, per the README: reverse image lookup (similar image search), object detection and face recognition call the project's public API at api.home-gallery.org and
-// "all preview images are send to this public API by default. No images or privacy data are kept" (the project's own statement, not verified by PromptQuorum). Geo reverse lookups
-// call Nominatim (coordinates only). The API server can run locally (Docker image xemle/home-gallery-api-server, amd64 + arm64) and extractor.apiServer.url points the gallery at it;
-// extractor.apiServer.disable accepts similarDetection, objectDetection, faceDetection. Locality is therefore 'hybrid' out of the box and local once you self-host the API server.
-// The API-server docs name no models and no hardware requirements; the Docker run was not tested by PromptQuorum.
+// Facts read 2026-12-22 from: home-gallery.org (home, /docs/install/binary.html, /docs/install/docker-compose.html, /docs/api-server, /docs/configuration, /docs/faq), the GitHub repo and API
+// (xemle/home-gallery: homepage home-gallery.org, license MIT, pushed_at 2026-11-07T10:51Z, not archived), README.md (Links, Binary Downloads, "External Services and Privacy", Limits),
+// packages/api-server/README.md, CHANGELOG.md, tags v1.22.0 / v1.21.0 / v1.20.0 / v1.19.0 (the repo has NO GitHub Releases: releases/latest returns 404; commit "Bump release v1.22.0" 2026-11-07T10:50Z),
+// and the download index dl.home-gallery.org/dist/ (directories "1.22.0/" and "latest/" dated 07-Nov-2026).
+// Last upstream update: 2026-11-07 (v1.22.0 tag, build and push) -> NOT stale (3-month rule, 45 days old on 2026-12-22).
+// Data flow: README "all preview images" / FAQ "low resolution preview images" go to the public API api.home-gallery.org by default ("No images or privacy data are kept" = the project's own statement,
+// not verified by PromptQuorum). Geo reverse lookups call Nominatim (coordinates only). The API server can run locally (Docker image xemle/home-gallery-api-server, amd64 + arm64) and
+// extractor.apiServer.url points the gallery at it; extractor.apiServer.disable accepts similarDetection, objectDetection, faceDetection (FAQ: fresh installs; existing installs must disable the mappers and rebuild).
+// Locality is therefore 'hybrid' out of the box and local once you self-host the API server. The API-server README names MobileNet v1, Coco SSD and face-api.js (TensorFlow.js); no RAM/CPU minimum is
+// documented for the gallery. No authentication by default (FAQ). No privacy-policy or impressum page exists, so hqCountry stays unset. The Docker run was not tested by PromptQuorum.
 
 import type { ToolRecord } from './types'
 
@@ -27,7 +26,7 @@ export const app: ToolRecord = {
   license: 'MIT', // GitHub API license MIT; README "MIT License" link
   price: 'free', // no paid tier found on the website, README or docs
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // docs publish no RAM minimum or GPU requirement (README names Raspberry Pi as a supported host); the API-server docs state no hardware needs for a local install
-  stars: 1209, // GitHub API stargazers_count, read 2026-10-30
+  stars: 1217, // GitHub API stargazers_count, read 2026-12-22
   addedDate: '2026-10-30',
   status: 'listed',
   uses: ['image', 'serve'],
@@ -37,7 +36,7 @@ export const app: ToolRecord = {
     web: 'https://home-gallery.org/',
   },
   installEffort: 'one-command',
-  installEvidence: 'README "Binary Downloads" and home-gallery.org/docs/install/binary.html checked 2026-10-30: download one self-contained binary from dl.home-gallery.org/dist/latest (home-gallery-latest-linux-x64, -darwin-x64, -win-x64.exe, x64 only), chmod it on Linux/macOS, then ./gallery run init --source ~/Pictures and ./gallery run server, open localhost:3000; a Docker image (xemle/home-gallery) and a docker-compose guide also exist; no GitHub Releases and no .dmg/.msi/store app, so it is a terminal-run binary, not a double-click installer; the docs warn that macOS or Windows antivirus may block the unsigned binary',
+  installEvidence: 'README "Binary Downloads" and home-gallery.org/docs/install/binary.html read 2026-12-22: download one self-contained binary from dl.home-gallery.org/dist/latest (home-gallery-latest-linux-x64, -darwin-x64, -win-x64.exe, x64 only), chmod it on Linux/macOS, then ./gallery run init --source ~/Pictures and ./gallery run server, open localhost:3000; a Docker image (xemle/home-gallery) and a docker-compose guide also exist; no GitHub Releases and no .dmg/.msi/store app, so it is a terminal-run binary, not a double-click installer; the docs warn that macOS or Windows antivirus may block the unsigned binary',
   tagline: {
     en: 'Self-hosted photo and video web gallery with tagging, similar-image search and face detection, run from a downloaded binary or Docker; the AI step uses the public api.home-gallery.org by default',
     de: 'Selbst gehostete Foto- und Video-Webgalerie mit Tags, Ähnlichkeitssuche und Gesichtserkennung, gestartet per heruntergeladener Binärdatei oder Docker; der KI-Schritt nutzt standardmäßig die öffentliche api.home-gallery.org',
@@ -51,12 +50,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'home-gallery-review',
   pqReview: {
-    date: '2026-10-30',
-    version: 'v1.21.0',
+    date: '2026-12-22',
+    version: 'v1.22.0',
     versionSourceUrl: 'https://github.com/xemle/home-gallery/tags',
   },
-  verdict: 'Best for self-hosters comfortable with a terminal who want a free, MIT-licensed web gallery for a large photo and video folder with tagging, similar-image search and face detection; limited by the fact that, by the project\'s own README, preview images go to its public api.home-gallery.org by default unless you run the API server yourself, a terminal-run binary instead of an installer, a newest tagged version from March 2026, and no hands-on testing by PromptQuorum.',
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-10-13', // GitHub API pushed_at 2026-10-13T21:02Z; newest tag v1.21.0 and its build are dated 2026-03-01
+  verdict: 'Best for self-hosters comfortable with a terminal who want a free, MIT-licensed web gallery for a large photo and video folder with tagging, similar-image search and face detection; limited by the fact that, by the project\'s own README, preview images go to its public api.home-gallery.org by default unless you run the API server yourself, a terminal-run binary instead of an installer, no login by default per the FAQ, and no hands-on testing by PromptQuorum.',
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-11-07', // GitHub API pushed_at 2026-11-07T10:51Z; newest tag v1.22.0 and its build are dated 2026-11-07
   lastUpstreamUpdateSource: 'https://github.com/xemle/home-gallery',
 }

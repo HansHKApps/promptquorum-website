@@ -1,5 +1,9 @@
 // Local AI App Directory — Nutrient (layer: commercial PDF SDK for viewing, editing, signing, OCR and data extraction)
 // Added 2026-11-15. Facts read 2026-11-15 from nutrient.io, nutrient.io/sdk, and nutrient.io/legal. Not tested hands-on.
+// REFRESH 2026-12-22 (read from primary sources): newest release Web SDK 1.28.0 + Android 12.2.1 on 2026-12-17 (changelogs); Document Engine 1.21.0 2026-12-01; iOS 27.3.0 2026-12-09;
+// Java 2.1.16, .NET (GdPicture) 14.4.14, Python 1.0.16 on 2026-12-11; React Native 4.6.0 2026-11-24; Flutter 6.1.0 2026-11-19; Node.js 1.3.0 2026-02-05; Extract Studio 1.0.3 2026-11-22.
+// Converter README now: macOS 14+ Apple silicon, Linux x64/arm64 glibc 2.38+, Windows x64/arm64 (Git Bash); the vendor CLI overview page still says macOS 13+. Cloud plans (USD, ex tax): Free $0 incl. $5/mo, Starter $75/mo, Growth $275/mo.
+// HQ evidence 2026-12-22: impressum lists Raleigh, US first; privacy policy controller PSPDFKit GmbH Vienna; AI Assistant licensing guide says 'Austria-based company, place of jurisdiction Vienna'. hqCountry left 'US' (owner decision 2026-11-18).
 // WHAT: commercial multi-platform PDF SDK; iOS/Swift, Android/Java/Kotlin, .NET, Java, Python, Node.js, JavaScript/Web (WebAssembly),
 // React Native, Flutter; also Document Engine (self-hosted Docker container). PDF in/out; OCR; signed documents; data extraction.
 // MCP (2026-11-17): hosted MCP server (account needed) + Document Engine MCP server + local Web SDK docs MCP (guides/web/mcp-server, stdio, no account; does NOT parse docs).
@@ -70,12 +74,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'nutrient-review',
   pqReview: {
-    date: '2026-11-17',
-    version: '1.25.0',
+    date: '2026-12-22',
+    version: '1.28.0',
     versionSourceUrl: 'https://www.nutrient.io/guides/web/changelog/',
   },
   compare: { inputFormats: 'PDF, images, Office files', outputFormats: ['Markdown', 'JSON', 'Text', 'PDF'], ocr: true, tableExtraction: true }, // re-verified 2026-11-17, see header
-  lastVerifiedDate: '2026-11-17',
-  lastUpstreamUpdate: '2026-11-15', // official changelogs: Java 2.1.14, .NET 14.4.12, Python 1.0.14 all 15 Nov 2026 (read 2026-11-17)
-  lastUpstreamUpdateSource: 'https://www.nutrient.io/guides/java/changelog/',
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-17', // official changelogs: Web SDK 1.28.0 and Android 12.2.1, both 17 Dec 2026 (read 2026-12-22)
+  lastUpstreamUpdateSource: 'https://www.nutrient.io/guides/web/changelog/',
 }
