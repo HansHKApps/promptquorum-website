@@ -1407,6 +1407,7 @@ const HUB_THEMES: Array<{
       'fish-speech-review',
       'yovoice-review',
       'voicestudio-review',
+      'audiosmith-review',
       'xtts-v2-review',
       'elevenlabs-vs-local-tts-piper-xtts',
       'voice-ai-writers-cloud-vs-local',

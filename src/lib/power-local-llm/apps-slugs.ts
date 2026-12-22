@@ -425,6 +425,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'valo':                                   'valo',
   'webbrain':                               'webbrain',
   'nativemind':                             'nativemind',
+  'audiosmith':                             'audiosmith',
   'atomic':                                 'atomic',
   'reactive-resume':                        'reactive-resume',
   'paperclip':                              'paperclip',

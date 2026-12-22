@@ -471,6 +471,7 @@ import { app as app_orca } from './apps/orca'
 import { app as app_valo } from './apps/valo'
 import { app as app_webbrain } from './apps/webbrain'
 import { app as app_nativemind } from './apps/nativemind'
+import { app as app_audiosmith } from './apps/audiosmith'
 import { app as app_atomic } from './apps/atomic'
 import { app as app_reactive_resume } from './apps/reactive-resume'
 import { app as app_t3_code } from './apps/t3-code'
@@ -846,6 +847,7 @@ export const localAiApps: ToolRecord[] = [
   app_valo,
   app_webbrain,
   app_nativemind,
+  app_audiosmith,
   app_atomic,
   app_reactive_resume,
   app_t3_code,

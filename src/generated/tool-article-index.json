@@ -5641,6 +5641,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -5678,17 +5686,9 @@
         "url": "/power-local-llm/lekh-ai-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-operator-review",
-        "title": "Local Operator Review: Free Desktop AI Agent for Your Computer",
-        "url": "/power-local-llm/local-operator-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 259,
+    "totalCount": 260,
     "capped": true
   },
   "Piper TTS": {
@@ -10984,7 +10984,7 @@
         "slug": "zero1llm-review",
         "title": "Zero1LLM Review: Local Chat App with Web Search and Browser Control",
         "url": "/power-local-llm/zero1llm-review",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11035,6 +11035,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "vllm-mlx-review",
         "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
         "url": "/power-local-llm/vllm-mlx-review",
@@ -11050,7 +11058,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "SpeechBrain": {
@@ -11225,6 +11233,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "univocal-review",
         "title": "Univocal Review: Read-Aloud and Dictation on Your Mac",
         "url": "/power-local-llm/univocal-review",
@@ -11232,7 +11248,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Krita AI Diffusion": {
@@ -12314,9 +12330,17 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "Open Science Desktop": {
@@ -12682,7 +12706,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 118,
+    "totalCount": 119,
     "capped": true
   },
   "Sokuji": {
@@ -13064,7 +13088,7 @@
         "slug": "zero1llm-review",
         "title": "Zero1LLM Review: Local Chat App with Web Search and Browser Control",
         "url": "/power-local-llm/zero1llm-review",
-        "dateModified": "2026-12-21",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
@@ -14242,6 +14266,28 @@
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
         "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "AudioSmith": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "audiosmith-review",
+        "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+        "url": "/power-local-llm/audiosmith-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
       }

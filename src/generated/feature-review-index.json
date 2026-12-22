@@ -1519,6 +1519,11 @@
     "urlSlug": "nativemind-review",
     "url": "/power-local-llm/nativemind-review"
   },
+  "audiosmith": {
+    "cluster": "power-local-llm",
+    "urlSlug": "audiosmith-review",
+    "url": "/power-local-llm/audiosmith-review"
+  },
   "atomic": {
     "cluster": "power-local-llm",
     "urlSlug": "atomic-review",
