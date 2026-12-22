@@ -102,6 +102,7 @@ import { app as app_hermes_agent } from './apps/hermes-agent'
 import { app as app_msty_go } from './apps/msty-go'
 import { app as app_whisper_cpp } from './apps/whisper-cpp'
 import { app as app_faster_whisper } from './apps/faster-whisper'
+import { app as app_voz } from './apps/voz'
 import { app as app_piper_tts } from './apps/piper-tts'
 import { app as app_parrot } from './apps/parrot'
 import { app as app_coqui_tts } from './apps/coqui-tts'
@@ -207,6 +208,7 @@ import { app as app_lekh_ai } from './apps/lekh-ai'
 import { app as app_local_by_base_compute } from './apps/local-by-base-compute'
 import { app as app_apfel } from './apps/apfel'
 import { app as app_docmost } from './apps/docmost'
+import { app as app_localsr } from './apps/localsr'
 import { app as app_mercury_cli } from './apps/mercury-cli'
 import { app as app_localbrief } from './apps/localbrief'
 import { app as app_vegaflow } from './apps/vegaflow'
@@ -622,6 +624,7 @@ export const localAiApps: ToolRecord[] = [
   app_msty_go,
   app_whisper_cpp,
   app_faster_whisper,
+  app_voz,
   app_piper_tts,
   app_parrot,
   app_coqui_tts,
@@ -969,6 +972,7 @@ export const localAiApps: ToolRecord[] = [
   app_local_by_base_compute,
   app_apfel,
   app_docmost,
+  app_localsr,
   app_mercury_cli,
   app_localbrief,
   app_vegaflow,

@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 515 listed projects."
+          "title": "The 14 categories of the directory, covering 517 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -9189,6 +9189,24 @@
       ],
       "images": []
     },
+    "voz-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
     "dograh-review": {
       "dateModified": "2026-12-11",
       "lastFactChecked": null,
@@ -10720,7 +10738,7 @@
       "images": []
     },
     "mlxhub-review": {
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-10-05",
       "hasSections": true,
@@ -11566,6 +11584,24 @@
       "images": []
     },
     "docmost-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "localsr-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",
@@ -19667,7 +19703,7 @@
       ]
     },
     "private-smart-home-gdpr": {
-      "dateModified": "2026-10-18",
+      "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,

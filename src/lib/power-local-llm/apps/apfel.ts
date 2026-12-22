@@ -26,10 +26,10 @@ export const app: ToolRecord = {
   status: 'listed',
   uses: ['chat', 'serve'],
   url: 'apfel.franzai.com',
-  storeLinks: [
-    { kind: 'web', url: 'https://apfel.franzai.com' },
-    { kind: 'github', url: 'https://github.com/Arthur-Ficial/apfel' },
-  ],
+  storeLinks: {
+    web: 'https://apfel.franzai.com',
+    github: 'https://github.com/Arthur-Ficial/apfel',
+  },
   installEffort: 'one-command', // `brew install apfel` (homebrew-core), README read 2026-12-22
   installOn: ['mac'],
   installEvidence: 'README "Requirements & Install": brew install apfel (homebrew-core, stable 1.20.0 per formulae.brew.sh/formula/apfel); macOS 26+, Apple silicon, Apple Intelligence enabled; no model download. Read 2026-12-22.',

@@ -15,7 +15,7 @@ export const app: ToolRecord = {
   worksWith: ['Hugging Face'],
   engine: 'builtin', // on-device inference on mlx-swift (Apple MLX)
   license: 'Closed source',
-  price: 'freemium', // free download; MLXHub Plus $6.99/month, $44.99/year, lifetime $229.99 — verified 2026-10-05, re-read 2026-10-19 (US store). Maker (2026-10-19): 2.3.0 adds a $34.49 LAN Server IAP credited toward lifetime ($195.99 instead of $229.99); developer-stated, treated as live by owner decision 2026-10-19
+  price: 'freemium', // free download; MLXHub Plus $6.99/month, $44.99/year, lifetime $229.99 — verified 2026-10-05, re-read 2026-12-22 (US store; DE/FR/ES 5,99/39,99/199,99 EUR, JP 800/5,000/25,000 JPY, KR 7,700/49,000/229,000 KRW, BR 24,90/149,90/799,90 BRL). LAN Server IAP $34.49 (listed 2026-12-22); lifetime shown a second time at $195.99, which the maker (2026-10-19) says applies after the LAN Server purchase
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no RAM minimum: any A14/M1 or newer chip; RAM only decides which models fit
   stars: null,
   addedDate: '2026-10-05',
@@ -38,16 +38,16 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'mlxhub-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   pqReview: {
-    date: '2026-10-19', // 2.3.0 treated as the live version by owner decision (was in App Store review per the maker); listing not yet re-read
-    version: '2.3.0',
+    date: '2026-12-22', // App Store listing (US) and iTunes lookup re-read 2026-12-22: version 2.4.1, released 2026-12-22
+    version: '2.4.1',
     versionSourceUrl: 'https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144',
   },
   // Comparison attributes: each value taken from the App Store listing / official site on 2026-10-05; a missing key = not stated there, never false.
   compare: { offline: true, modelDownloads: true, visionInput: true, voice: true }, // voice: Voice Mode in 2.3.0, developer-stated
-  lastVerifiedDate: '2026-10-19',
+  lastVerifiedDate: '2026-12-22',
   founderReviewedDate: '2026-10-19', // Juan Colilla (DreamFoundries) supplied comments and corrections 2026-10-19; drives the amber Founder-reviewed banner + star
-  lastUpstreamUpdate: '2026-10-12', // App Store version history, read 2026-10-16
-  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/mlxhub/id6766485144',
+  lastUpstreamUpdate: '2026-12-22', // 2.4.1 currentVersionReleaseDate 2026-12-22T07:52Z (iTunes lookup + US App Store page, read 2026-12-22); first release 2026-07-14; stale warning off
+  lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/mlxhub-local-ai-llm-server/id6766485144',
   founder: {
     who: {
       en: 'Juan Colilla, DreamFoundries',

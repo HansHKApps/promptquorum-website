@@ -103,6 +103,7 @@ import { article as a_lekh_ai_review } from './articles/lekh-ai-review'
 import { article as a_local_by_base_compute_review } from './articles/local-by-base-compute-review'
 import { article as a_apfel_review } from './articles/apfel-review'
 import { article as a_docmost_review } from './articles/docmost-review'
+import { article as a_localsr_review } from './articles/localsr-review'
 import { article as a_mercury_cli_review } from './articles/mercury-cli-review'
 import { article as a_localbrief_review } from './articles/localbrief-review'
 import { article as a_vegaflow_review } from './articles/vegaflow-review'
@@ -298,6 +299,7 @@ import { article as a_blackbox_ai_cli_review } from './articles/blackbox-ai-cli-
 import { article as a_privategpt_review } from './articles/privategpt-review'
 import { article as a_whisper_cpp_review } from './articles/whisper-cpp-review'
 import { article as a_faster_whisper_review } from './articles/faster-whisper-review'
+import { article as a_voz_review } from './articles/voz-review'
 import { article as a_dograh_review } from './articles/dograh-review'
 import { article as a_exo_review } from './articles/exo-review'
 import { article as a_piper_tts_review } from './articles/piper-tts-review'
@@ -844,6 +846,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'pearai-review':                                 a_pearai_review,
   'whisper-cpp-review':                            a_whisper_cpp_review,
   'faster-whisper-review':                         a_faster_whisper_review,
+  'voz-review':                                    a_voz_review,
   'dograh-review':                                 a_dograh_review,
   'exo-review':                                    a_exo_review,
   'piper-tts-review':                               a_piper_tts_review,
@@ -992,6 +995,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'local-by-base-compute-review': a_local_by_base_compute_review,
   'apfel-review': a_apfel_review,
   'docmost-review': a_docmost_review,
+  'localsr-review': a_localsr_review,
   'mercury-cli-review': a_mercury_cli_review,
   'localbrief-review': a_localbrief_review,
   'vegaflow-review': a_vegaflow_review,
