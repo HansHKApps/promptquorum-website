@@ -53,7 +53,7 @@ export const SMART_HOME_SLUG_TO_KEY: Record<string, string> = {
   'local-smart-home-energy-management':            'local-smart-home-energy-management',
   'matter-solar-inverter-heat-pump-integration':   'matter-solar-inverter-heat-pump-integration',
   'home-assistant-energy-dashboard-guide':         'home-assistant-energy-dashboard-guide',
-  'home-as-energy-microgrid-2027':                 'home-as-energy-microgrid-2027',
+  'home-as-energy-microgrid':                      'home-as-energy-microgrid',
 
   // Category 6 — 2027 Protocols & Regulation (SH-30–33) — SPEC LOCKED, not yet authored
   'matter-1-6-explained':                          'matter-1-6-explained',
