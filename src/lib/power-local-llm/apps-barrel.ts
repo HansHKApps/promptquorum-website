@@ -188,6 +188,7 @@ import { app as app_voiceink } from './apps/voiceink'
 import { app as app_macparakeet } from './apps/macparakeet'
 import { app as app_murmure } from './apps/murmure'
 import { app as app_voicetypr } from './apps/voicetypr'
+import { app as app_smart_second_brain } from './apps/smart-second-brain'
 import { app as app_openchatcut } from './apps/openchatcut'
 import { app as app_miosub } from './apps/miosub'
 import { app as app_smartsub } from './apps/smartsub'
@@ -925,6 +926,7 @@ export const localAiApps: ToolRecord[] = [
   app_macparakeet,
   app_murmure,
   app_voicetypr,
+  app_smart_second_brain,
   app_openchatcut,
   app_miosub,
   app_smartsub,

@@ -84,6 +84,7 @@ import { article as a_voiceink_review } from './articles/voiceink-review'
 import { article as a_macparakeet_review } from './articles/macparakeet-review'
 import { article as a_murmure_review } from './articles/murmure-review'
 import { article as a_voicetypr_review } from './articles/voicetypr-review'
+import { article as a_smart_second_brain_review } from './articles/smart-second-brain-review'
 import { article as a_openchatcut_review } from './articles/openchatcut-review'
 import { article as a_miosub_review } from './articles/miosub-review'
 import { article as a_smartsub_review } from './articles/smartsub-review'
@@ -948,6 +949,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'macparakeet-review': a_macparakeet_review,
   'murmure-review': a_murmure_review,
   'voicetypr-review': a_voicetypr_review,
+  'smart-second-brain-review': a_smart_second_brain_review,
   'openchatcut-review': a_openchatcut_review,
   'miosub-review': a_miosub_review,
   'smartsub-review': a_smartsub_review,
