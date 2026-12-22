@@ -2189,6 +2189,11 @@
     "urlSlug": "lekh-ai-review",
     "url": "/power-local-llm/lekh-ai-review"
   },
+  "colloqio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "colloqio-review",
+    "url": "/power-local-llm/colloqio-review"
+  },
   "local-by-base-compute": {
     "cluster": "power-local-llm",
     "urlSlug": "local-by-base-compute-review",
