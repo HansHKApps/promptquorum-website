@@ -1468,6 +1468,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/power-local-llm/opendataloader-pdf-review,2263,3218,1166,211,51.5,9.3,1,dbb2cdc03,b0d50c604
 2026-12-22,batch3,/prompt-engineering/prompt-governance-in-production,3321,3854,557,24,16.8,0.7,1,dbb2cdc03,9ea82dc31
 2026-12-22,batch3,/power-local-llm/nutrient-review,2757,3461,883,179,32.0,6.5,1,dbb2cdc03,8f74e4d6f
+2026-12-22,batch3,/smart-home/reducing-llm-hallucinations-home-automation,2286,3601,1512,197,66.1,8.6,0,98be271c0,2d019354f
 2026-12-22,batch3,/balcony-solar/balcony-solar-housing-associations-b2b,2998,3936,1078,140,36.0,4.7,1,68bd6797a,182cbd652
 2026-12-22,batch3,/smart-home/smart-home-privacy-risks,2303,4418,2370,255,102.9,11.1,0,cccbdf17c,644451ab9
 2026-12-22,batch3,/power-local-llm/home-gallery-review,2183,3146,1156,193,53.0,8.8,1,e4311b87b,e96310256
