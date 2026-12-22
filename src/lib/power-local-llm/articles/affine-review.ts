@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "AFFiNE Review: Local-First Docs and Whiteboard Workspace",
     "seoTitle": "AFFiNE Review: Open-Source Notion and Miro Alternative",
     "intro": "AFFiNE is an open-source workspace that combines documents, whiteboards and databases, with local workspaces and optional cloud sync. Its AI features run through cloud providers. This review covers downloads, licences, self-hosting, how the AI works and which notes tools to compare.",
-    "metaDescription": "AFFiNE is a local-first docs and whiteboard workspace with an MIT editor and a separate server licence. Downloads, self-hosting, AI keys, prices, alternatives.",
+    "metaDescription": "AFFiNE is a local-first docs and whiteboard workspace with an MIT editor and a separate server licence. Downloads, self-hosting, AI keys and prices.",
     "twitterDescription": "AFFiNE review: local-first docs and whiteboards, AI through cloud providers. Sources checked, not hands-on tested.",
     "audience": "People who want a Notion- or Miro-style workspace that can stay on their own device or server, and who accept cloud AI or can set up their own API keys.",
     "readTime": "5 min read",
@@ -702,9 +702,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "theme": "Overview & Reference",
     "heroImage": "/images/affine-review-hero-es.webp",
     "title": "Reseña de AFFiNE: espacio de documentos y pizarras con enfoque local",
-    "seoTitle": "AFFiNE: alternativa open source a Notion y Miro",
+    "seoTitle": "AFFiNE: alternativa open source a Notion y a Miro",
     "intro": "AFFiNE es un espacio de trabajo de código abierto que reúne documentos, pizarras y bases de datos, con espacios locales y sincronización en la nube opcional. Sus funciones de IA pasan por proveedores en la nube. Esta reseña cubre descargas, licencias, autoalojamiento, cómo funciona la IA y qué herramientas de notas comparar.",
-    "metaDescription": "AFFiNE es un espacio de documentos y pizarras local-first: editor MIT y licencia aparte para el servidor. Descargas, autoalojamiento, claves de IA y precios.",
+    "metaDescription": "AFFiNE es un espacio de documentos y pizarras local-first: editor MIT y licencia aparte del servidor. Descargas, autoalojamiento, claves de IA y precios.",
     "twitterDescription": "Reseña de AFFiNE: documentos y pizarras local-first, IA mediante proveedores en la nube. Fuentes revisadas, sin pruebas prácticas.",
     "audience": "Personas que quieren un espacio de trabajo al estilo de Notion o Miro que pueda quedarse en su dispositivo o servidor, y que aceptan IA en la nube o pueden configurar sus propias claves de API.",
     "readTime": "5 min de lectura",
@@ -727,7 +727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "No. Los documentos y espacios pueden quedarse en tu dispositivo, pero las funciones de IA llaman a proveedores en la nube como OpenAI, Anthropic o Gemini.",
         "bullets": [
           "El editor usa licencia MIT; el código del servidor tiene una licencia empresarial aparte.",
-          "Los espacios locales son gratis; Cloud Pro figura desde 6.75 USD al mes.",
+          "Los espacios locales son gratis; Cloud Pro figura desde 6,75 USD al mes.",
           "Apps para macOS, Windows, Linux, iOS y Android, además de app web y Docker."
         ],
         "updatedDate": "2026-12-21"
@@ -874,11 +874,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "IA",
-            "AFFiNE": "Proveedores en la nube; AFFiNE AI 8.9 USD al mes, facturado anualmente"
+            "AFFiNE": "Proveedores en la nube; AFFiNE AI 8,9 USD al mes, facturado anualmente"
           },
           {
             "Atributo": "Precio",
-            "AFFiNE": "Local gratis; Cloud Pro desde 6.75 USD al mes"
+            "AFFiNE": "Local gratis; Cloud Pro desde 6,75 USD al mes"
           },
           {
             "Atributo": "Empresa",
@@ -959,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Herramienta": "AFFiNE",
             "Elígela si": "Quieres documentos, pizarras y bases de datos juntos",
-            "Precio": "Local gratis; Cloud desde 6.75 USD"
+            "Precio": "Local gratis; Cloud desde 6,75 USD"
           },
           {
             "Herramienta": "[Atomic](/es/power-local-llm/atomic-review)",
@@ -1047,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Test d’AFFiNE : espace de documents et tableaux blancs local-first",
     "seoTitle": "AFFiNE : alternative open source à Notion et Miro",
     "intro": "AFFiNE est un espace de travail open source qui réunit documents, tableaux blancs et bases de données, avec des espaces locaux et une synchronisation cloud facultative. Ses fonctions d’IA passent par des fournisseurs cloud. Ce test couvre les téléchargements, les licences, l’auto-hébergement, le fonctionnement de l’IA et les outils de notes à comparer.",
-    "metaDescription": "AFFiNE est un espace de documents et tableaux blancs local-first : éditeur MIT, licence distincte pour le serveur. Téléchargements, auto-hébergement, clés d’IA, prix.",
+    "metaDescription": "AFFiNE est un espace de documents et tableaux blancs local-first : éditeur MIT, licence distincte pour le serveur. Téléchargements, auto-hébergement, prix.",
     "twitterDescription": "Test d’AFFiNE : documents et tableaux blancs local-first, IA via des fournisseurs cloud. Sources vérifiées, pas d’essai pratique.",
     "audience": "Personnes qui veulent un espace de travail à la Notion ou Miro pouvant rester sur leur appareil ou leur serveur, et qui acceptent l’IA cloud ou savent configurer leurs propres clés d’API.",
     "readTime": "5 min de lecture",
@@ -1070,7 +1070,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "Non. Les documents et espaces peuvent rester sur votre appareil, mais les fonctions d’IA appellent des fournisseurs cloud comme OpenAI, Anthropic ou Gemini.",
         "bullets": [
           "L’éditeur est sous licence MIT ; le code du serveur a une licence entreprise distincte.",
-          "Les espaces locaux sont gratuits ; Cloud Pro est affiché à partir de 6.75 USD par mois.",
+          "Les espaces locaux sont gratuits ; Cloud Pro est affiché à partir de 6,75 USD par mois.",
           "Applications pour macOS, Windows, Linux, iOS et Android, plus une appli web et Docker."
         ],
         "updatedDate": "2026-12-21"
@@ -1217,11 +1217,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Critère": "IA",
-            "AFFiNE": "Fournisseurs cloud ; AFFiNE AI 8.9 USD par mois, facturé annuellement"
+            "AFFiNE": "Fournisseurs cloud ; AFFiNE AI 8,9 USD par mois, facturé annuellement"
           },
           {
             "Critère": "Prix",
-            "AFFiNE": "Local gratuit ; Cloud Pro dès 6.75 USD par mois"
+            "AFFiNE": "Local gratuit ; Cloud Pro dès 6,75 USD par mois"
           },
           {
             "Critère": "Entreprise",
@@ -1302,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Outil": "AFFiNE",
             "À choisir si": "Vous voulez documents, tableaux blancs et bases de données ensemble",
-            "Prix": "Local gratuit ; Cloud dès 6.75 USD"
+            "Prix": "Local gratuit ; Cloud dès 6,75 USD"
           },
           {
             "Outil": "[Atomic](/fr/power-local-llm/atomic-review)",
@@ -1733,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "AFFiNE 评测：本地优先的文档与白板工作区",
     "seoTitle": "AFFiNE 评测：Notion 与 Miro 的开源替代",
     "intro": "AFFiNE 是一款开源工作区，把文档、白板和数据库放在一起，支持本地工作区和可选的云同步。它的 AI 功能通过云端服务商运行。本文介绍下载、许可证、自托管、AI 的工作方式以及可对比的笔记工具。",
-    "metaDescription": "AFFiNE 是本地优先的文档与白板工作区：编辑器为 MIT，服务器另有许可证。下载、自托管、AI 密钥、价格与同类工具一文讲清。",
+    "metaDescription": "AFFiNE 是本地优先的文档与白板工作区：编辑器为 MIT，服务器另有许可证。下载、自托管、AI 密钥、价格与同类工具一文讲清，适合想替代 Notion 和 Miro 的用户。",
     "twitterDescription": "AFFiNE 评测：本地优先的文档与白板，AI 经由云端服务商。已核对来源，未亲自上手测试。",
     "audience": "想要 Notion 或 Miro 式工作区、希望数据留在自己设备或服务器上的用户，需接受云端 AI 或能自行配置 API 密钥。",
     "readTime": "阅读约5分钟",
@@ -2076,7 +2076,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "title": "Análise do AFFiNE: espaço local-first para documentos e quadros brancos",
     "seoTitle": "AFFiNE: alternativa open source ao Notion e ao Miro",
     "intro": "O AFFiNE é um espaço de trabalho de código aberto que reúne documentos, quadros brancos e bancos de dados, com espaços locais e sincronização opcional na nuvem. Os recursos de IA passam por provedores na nuvem. Esta análise cobre downloads, licenças, hospedagem própria, como a IA funciona e quais ferramentas de notas comparar.",
-    "metaDescription": "O AFFiNE é um espaço local-first de documentos e quadros brancos: editor MIT e licença separada para o servidor. Downloads, hospedagem própria, chaves de IA e preços.",
+    "metaDescription": "O AFFiNE é um espaço local-first de documentos e quadros brancos: editor MIT e licença separada para o servidor. Downloads, hospedagem própria e preços.",
     "twitterDescription": "Análise do AFFiNE: documentos e quadros brancos local-first, IA por provedores na nuvem. Fontes conferidas, sem teste prático.",
     "audience": "Pessoas que querem um espaço de trabalho no estilo Notion ou Miro que possa ficar no próprio dispositivo ou servidor, e que aceitam IA na nuvem ou sabem configurar suas próprias chaves de API.",
     "readTime": "5 min de leitura",
@@ -2099,7 +2099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "answer": "Não. Documentos e espaços podem ficar no seu dispositivo, mas os recursos de IA chamam provedores na nuvem como OpenAI, Anthropic ou Gemini.",
         "bullets": [
           "O editor usa licença MIT; o código do servidor tem uma licença empresarial separada.",
-          "Os espaços locais são gratuitos; o Cloud Pro aparece a partir de 6.75 USD por mês.",
+          "Os espaços locais são gratuitos; o Cloud Pro aparece a partir de 6,75 USD por mês.",
           "Apps para macOS, Windows, Linux, iOS e Android, além de app web e Docker."
         ],
         "updatedDate": "2026-12-21"
@@ -2246,11 +2246,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Atributo": "IA",
-            "AFFiNE": "Provedores na nuvem; AFFiNE AI 8.9 USD por mês, cobrado anualmente"
+            "AFFiNE": "Provedores na nuvem; AFFiNE AI 8,9 USD por mês, cobrado anualmente"
           },
           {
             "Atributo": "Preço",
-            "AFFiNE": "Local grátis; Cloud Pro a partir de 6.75 USD por mês"
+            "AFFiNE": "Local grátis; Cloud Pro a partir de 6,75 USD por mês"
           },
           {
             "Atributo": "Empresa",
@@ -2331,7 +2331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             "Ferramenta": "AFFiNE",
             "Escolha se": "Você quer documentos, quadros brancos e bancos de dados juntos",
-            "Preço": "Local grátis; Cloud a partir de 6.75 USD"
+            "Preço": "Local grátis; Cloud a partir de 6,75 USD"
           },
           {
             "Ferramenta": "[Atomic](/pt/power-local-llm/atomic-review)",
