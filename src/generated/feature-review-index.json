@@ -2184,6 +2184,11 @@
     "urlSlug": "local-by-base-compute-review",
     "url": "/power-local-llm/local-by-base-compute-review"
   },
+  "apfel": {
+    "cluster": "power-local-llm",
+    "urlSlug": "apfel-review",
+    "url": "/power-local-llm/apfel-review"
+  },
   "docmost": {
     "cluster": "power-local-llm",
     "urlSlug": "docmost-review",
