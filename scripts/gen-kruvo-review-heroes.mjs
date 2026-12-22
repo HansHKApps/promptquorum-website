@@ -19,15 +19,15 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 const L = {
-  en: { hl: ['Asks before it acts', 'Your API key or Ollama', 'Windows and macOS'], price: 'Price', priceV: 'Free + paid tiers', lic: 'License', licV: 'Closed source', plat: 'Platforms', platV: 'Windows, macOS', footer: 'PromptQuorum Guide' },
-  de: { hl: ['Fragt, bevor es handelt', 'Eigener API-Schlüssel oder Ollama', 'Windows und macOS'], price: 'Preis', priceV: 'Gratis + Bezahlstufen', lic: 'Lizenz', licV: 'Closed Source', plat: 'Plattformen', platV: 'Windows, macOS', footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['Demande avant d’agir', 'Votre clé API ou Ollama', 'Windows et macOS'], price: 'Prix', priceV: 'Gratuit + offres payantes', lic: 'Licence', licV: 'Code fermé', plat: 'Plateformes', platV: 'Windows, macOS', footer: 'Guide PromptQuorum' },
-  es: { hl: ['Pregunta antes de actuar', 'Tu clave API u Ollama', 'Windows y macOS'], price: 'Precio', priceV: 'Gratis + planes de pago', lic: 'Licencia', licV: 'Código cerrado', plat: 'Plataformas', platV: 'Windows, macOS', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['実行前に確認を求める', '自分のAPIキーかOllama', 'Windows・macOS対応'], price: '価格', priceV: '無料+有料プラン', lic: 'ライセンス', licV: 'クローズドソース', plat: '対応プラットフォーム', platV: 'Windows・macOS', footer: 'PromptQuorumガイド' },
-  zh: { hl: ['行动前先询问', '自备 API 密钥或 Ollama', '支持 Windows 和 macOS'], price: '价格', priceV: '免费 + 付费档位', lic: '许可证', licV: '闭源', plat: '支持平台', platV: 'Windows、macOS', footer: 'PromptQuorum 指南' },
-  pt: { hl: ['Pergunta antes de agir', 'Sua chave de API ou Ollama', 'Windows e macOS'], price: 'Preço', priceV: 'Grátis + planos pagos', lic: 'Licença', licV: 'Código fechado', plat: 'Plataformas', platV: 'Windows, macOS', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['يسأل قبل أن يتصرف', 'مفتاح API الخاص بك أو Ollama', 'Windows وmacOS'], price: 'السعر', priceV: 'مجاني + باقات مدفوعة', lic: 'الترخيص', licV: 'مغلق المصدر', plat: 'المنصات', platV: 'Windows، macOS', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['실행 전에 먼저 묻습니다', '직접 API 키 또는 Ollama', 'Windows·macOS 지원'], price: '가격', priceV: '무료 + 유료 등급', lic: '라이선스', licV: '클로즈드 소스', plat: '플랫폼', platV: 'Windows, macOS', footer: 'PromptQuorum 가이드' },
+  en: { hl: ['Asks before it acts', 'Your API key or Ollama', 'Windows, macOS, Linux'], price: 'Price', priceV: 'Free + paid tiers', lic: 'License', licV: 'Closed source', plat: 'Platforms', platV: 'Windows, macOS, Linux', footer: 'PromptQuorum Guide' },
+  de: { hl: ['Fragt, bevor es handelt', 'Eigener API-Schlüssel oder Ollama', 'Windows, macOS, Linux'], price: 'Preis', priceV: 'Gratis + Bezahlstufen', lic: 'Lizenz', licV: 'Closed Source', plat: 'Plattformen', platV: 'Windows, macOS, Linux', footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['Demande avant d’agir', 'Votre clé API ou Ollama', 'Windows, macOS, Linux'], price: 'Prix', priceV: 'Gratuit + offres payantes', lic: 'Licence', licV: 'Code fermé', plat: 'Plateformes', platV: 'Windows, macOS, Linux', footer: 'Guide PromptQuorum' },
+  es: { hl: ['Pregunta antes de actuar', 'Tu clave API u Ollama', 'Windows, macOS, Linux'], price: 'Precio', priceV: 'Gratis + planes de pago', lic: 'Licencia', licV: 'Código cerrado', plat: 'Plataformas', platV: 'Windows, macOS, Linux', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['実行前に確認を求める', '自分のAPIキーかOllama', 'Windows・macOS・Linux'], price: '価格', priceV: '無料+有料プラン', lic: 'ライセンス', licV: 'クローズドソース', plat: '対応プラットフォーム', platV: 'Windows・macOS・Linux', footer: 'PromptQuorumガイド' },
+  zh: { hl: ['行动前先询问', '自备 API 密钥或 Ollama', 'Windows、macOS、Linux'], price: '价格', priceV: '免费 + 付费档位', lic: '许可证', licV: '闭源', plat: '支持平台', platV: 'Windows、macOS、Linux', footer: 'PromptQuorum 指南' },
+  pt: { hl: ['Pergunta antes de agir', 'Sua chave de API ou Ollama', 'Windows, macOS, Linux'], price: 'Preço', priceV: 'Grátis + planos pagos', lic: 'Licença', licV: 'Código fechado', plat: 'Plataformas', platV: 'Windows, macOS, Linux', footer: 'Guia PromptQuorum' },
+  ar: { hl: ['يسأل قبل أن يتصرف', 'مفتاح API الخاص بك أو Ollama', 'يعمل على أنظمة سطح المكتب الثلاثة'], price: 'السعر', priceV: 'مجاني + باقات مدفوعة', lic: 'الترخيص', licV: 'مغلق المصدر', plat: 'المنصات', platV: 'Windows، macOS، Linux', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['실행 전에 먼저 묻습니다', '직접 API 키 또는 Ollama', 'Windows·macOS·Linux'], price: '가격', priceV: '무료 + 유료 등급', lic: '라이선스', licV: '클로즈드 소스', plat: '플랫폼', platV: 'Windows, macOS, Linux', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0

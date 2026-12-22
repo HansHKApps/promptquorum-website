@@ -4,30 +4,34 @@
 import fs from 'fs'
 import path from 'path'
 import sharp from 'sharp'
-import ts from 'typescript'
 
-const BASE = process.env.HERO_BASE || 'http://localhost:3448'
+const BASE = process.env.HERO_BASE || 'http://localhost:3728'
 const IMAGES_DIR = path.join(process.cwd(), 'public/images')
 const SLUG = 'tecadrisebot-review'
-const SRC = path.join(process.cwd(), `src/lib/power-local-llm/articles/${SLUG}.ts`)
-const js = ts.transpileModule(fs.readFileSync(SRC, 'utf8'), {
-  compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 },
-}).outputText
-const mod = { exports: {} }
-new Function('module', 'exports', 'require', js)(mod, mod.exports, () => ({}))
-const article = mod.exports.article
-const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
+const TITLES = {
+  "en": "TecAdRiseBot Review: Free Windows Agent Desktop, Cursor or BYOK",
+  "de": "TecAdRiseBot-Rezension: Kostenloser Windows-Agenten-Desktop mit Cursor oder eigenem Schlüssel",
+  "fr": "Avis sur TecAdRiseBot : bureau d'agents gratuit pour Windows avec Cursor ou votre propre clé",
+  "es": "Reseña de TecAdRiseBot: escritorio gratuito de agentes para Windows con Cursor o tu propia clave",
+  "ja": "TecAdRiseBotレビュー：CursorかBYOKで使う無料Windowsエージェント",
+  "zh": "TecAdRiseBot 评测：搭配 Cursor 或自带密钥的免费 Windows 智能体桌面应用",
+  "pt": "Análise do TecAdRiseBot: desktop gratuito de agentes para Windows com Cursor ou sua própria chave",
+  "ar": "مراجعة TecAdRiseBot: سطح مكتب مجاني لوكلاء Windows مع Cursor أو مفتاحك الخاص",
+  "ko": "TecAdRiseBot 리뷰: 무료 Windows 앱, Cursor 또는 자체 키"
+}
+// Titles mirror the title field of each locale block in src/lib/power-local-llm/articles/tecadrisebot-review.ts.
+const stripMd = (s) => s
 
 const L = {
-  en: { hl: ['Named agents with memory', 'Models run on Cursor cloud', 'Free, MIT, Windows only'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'MIT', plat: 'Platforms', platV: 'Windows', footer: 'PromptQuorum Guide' },
-  de: { hl: ['Benannte Agenten mit Gedächtnis', 'Modelle laufen in der Cursor-Cloud', 'Gratis, MIT, nur Windows'], price: 'Preis', priceV: 'Gratis', lic: 'Lizenz', licV: 'MIT', plat: 'Plattformen', platV: 'Windows', footer: 'PromptQuorum-Leitfaden' },
-  fr: { hl: ['Agents nommés avec mémoire', 'Modèles dans le cloud Cursor', 'Gratuit, MIT, Windows seul'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'MIT', plat: 'Plateformes', platV: 'Windows', footer: 'Guide PromptQuorum' },
-  es: { hl: ['Agentes con nombre y memoria', 'Modelos en la nube de Cursor', 'Gratis, MIT, solo Windows'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'MIT', plat: 'Plataformas', platV: 'Windows', footer: 'Guía de PromptQuorum' },
-  ja: { hl: ['記憶を持つ名前付きエージェント', 'モデルはCursorクラウド', '無料・MIT・Windowsのみ'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'MIT', plat: '対応プラットフォーム', platV: 'Windows', footer: 'PromptQuorumガイド' },
-  zh: { hl: ['带记忆的命名智能体', '模型运行于 Cursor 云端', '免费，MIT，仅 Windows'], price: '价格', priceV: '免费', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Windows', footer: 'PromptQuorum 指南' },
-  pt: { hl: ['Agentes nomeados com memória', 'Modelos na nuvem do Cursor', 'Grátis, MIT, só Windows'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Windows', footer: 'Guia PromptQuorum' },
-  ar: { hl: ['وكلاء مسمّون بذاكرة', 'النماذج على سحابة Cursor', 'مجاني بترخيص MIT لنظام Windows فقط'], price: 'السعر', priceV: 'مجاني', lic: 'الرخصة', licV: 'MIT', plat: 'المنصات', platV: 'Windows', footer: 'دليل PromptQuorum' },
-  ko: { hl: ['기억을 가진 이름 있는 에이전트', '모델은 Cursor 클라우드', '무료·MIT·Windows'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Windows', footer: 'PromptQuorum 가이드' },
+  en: { hl: ['Named agents with memory', 'Cursor SDK or your own key', 'Free, MIT, Windows only'], price: 'Price', priceV: 'Free', lic: 'License', licV: 'MIT', plat: 'Platforms', platV: 'Windows 10/11', footer: 'PromptQuorum Guide' },
+  de: { hl: ['Benannte Agenten mit Gedächtnis', 'Cursor SDK oder eigener Schlüssel', 'Gratis, MIT, nur Windows'], price: 'Preis', priceV: 'Kostenlos', lic: 'Lizenz', licV: 'MIT', plat: 'Plattformen', platV: 'Windows 10/11', footer: 'PromptQuorum-Leitfaden' },
+  fr: { hl: ['Agents nommés avec mémoire', 'SDK Cursor ou votre clé', 'Gratuit, MIT, Windows seul'], price: 'Prix', priceV: 'Gratuit', lic: 'Licence', licV: 'MIT', plat: 'Plateformes', platV: 'Windows 10/11', footer: 'Guide PromptQuorum' },
+  es: { hl: ['Agentes con nombre y memoria', 'SDK de Cursor o tu clave', 'Gratis, MIT, solo Windows'], price: 'Precio', priceV: 'Gratis', lic: 'Licencia', licV: 'MIT', plat: 'Plataformas', platV: 'Windows 10/11', footer: 'Guía de PromptQuorum' },
+  ja: { hl: ['メモリ付きの名前付きエージェント', 'Cursor SDKか自分のキー', '無料・MIT・Windowsのみ'], price: '価格', priceV: '無料', lic: 'ライセンス', licV: 'MIT', plat: '対応プラットフォーム', platV: 'Windows 10/11', footer: 'PromptQuorumガイド' },
+  zh: { hl: ['带记忆的具名智能体', 'Cursor SDK 或自带密钥', '免费、MIT、仅 Windows'], price: '价格', priceV: '免费', lic: '许可证', licV: 'MIT', plat: '支持平台', platV: 'Windows 10/11', footer: 'PromptQuorum 指南' },
+  pt: { hl: ['Agentes nomeados com memória', 'SDK do Cursor ou sua chave', 'Grátis, MIT, só Windows'], price: 'Preço', priceV: 'Grátis', lic: 'Licença', licV: 'MIT', plat: 'Plataformas', platV: 'Windows 10/11', footer: 'Guia PromptQuorum' },
+  ar: { hl: ['وكلاء مسمّون بذاكرة', 'Cursor SDK أو مفتاحك الخاص', 'مجاني ومفتوح المصدر لنظام Windows فقط'], price: 'السعر', priceV: 'مجاني', lic: 'الترخيص', licV: 'MIT', plat: 'المنصات', platV: 'Windows 10/11', footer: 'دليل PromptQuorum' },
+  ko: { hl: ['메모리가 있는 이름 붙은 에이전트', 'Cursor SDK 또는 자체 키', '무료, MIT, Windows 전용'], price: '가격', priceV: '무료', lic: '라이선스', licV: 'MIT', plat: '플랫폼', platV: 'Windows 10/11', footer: 'PromptQuorum 가이드' },
 }
 
 let generated = 0
@@ -38,7 +42,7 @@ for (const lang of Object.keys(L)) {
   const t = L[lang]
   const spec = {
     lang,
-    title: stripMd(article[lang].title),
+    title: stripMd(TITLES[lang]),
     highlights: t.hl,
     facts: [
       { label: t.price, value: t.priceV },

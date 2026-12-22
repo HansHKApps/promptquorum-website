@@ -1472,6 +1472,7 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/balcony-solar/balcony-solar-housing-associations-b2b,2998,3936,1078,140,36.0,4.7,1,68bd6797a,182cbd652
 2026-12-22,batch3,/smart-home/smart-home-privacy-risks,2303,4418,2370,255,102.9,11.1,0,cccbdf17c,644451ab9
 2026-12-22,batch3,/power-local-llm/home-gallery-review,2183,3146,1156,193,53.0,8.8,1,e4311b87b,e96310256
+2026-12-22,batch3,/power-local-llm/kruvo-review,2140,2841,909,208,42.5,9.7,0,d5a72327d,a886cf34c
 2026-12-22,batch3,/prompt-bites/is-balcony-solar-legal-new-hampshire,922,3457,3197,662,346.7,71.8,0,d5a72327d,fdf5e62cb
 2026-12-22,batch3,/smart-home/local-smart-home-energy-management,2115,3294,2226,1047,105.2,49.5,0,d5a72327d,aa5c238d3
 2026-12-22,batch3,/power-local-llm/iimagine-desktop-review,2284,3602,1551,233,67.9,10.2,0,d5a72327d,52b493486
@@ -1481,7 +1482,17 @@ date,batch,page,words_before,words_after,words_added,words_removed,added_pct,rem
 2026-12-22,batch3,/prompt-bites/is-balcony-solar-legal-virginia,842,2539,2223,526,264.0,62.5,0,8394a2e2c,2b9aaa756
 2026-12-22,batch3,/prompt-bites/is-balcony-solar-legal-vermont,735,2332,2063,466,280.7,63.4,0,17f12a761,685c87e0c
 2026-12-22,batch3,/power-local-llm/idefics-review,3221,3477,1739,1483,54.0,46.0,0,0a829bd56,daad7cf24
+2026-12-22,batch3,/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma,5194,6087,1384,491,26.6,9.5,0,4c2bc1b48,12b18006b
+2026-12-22,batch3,/power-local-llm/tecadrisebot-review,2911,4030,2087,968,71.7,33.3,0,81de98265,1bac785fb
+2026-12-22,batch3,/power-local-llm/univocal-review,2754,3111,510,153,18.5,5.6,0,deda0cc73,3b4915272
+2026-12-22,batch3,/power-local-llm/meetini-review,2101,3219,2028,910,96.5,43.3,0,03dc69942,22308f4a2
+2026-12-22,batch3,/power-local-llm/babyagi-review-autonomous-agent,2927,4533,2048,442,70.0,15.1,0,17d1f0372,687f04ab3
 2026-12-22,batch3,/power-local-llm/perfect-memory-review,2299,3523,1431,207,62.2,9.0,0,81de98265,3cf8f8e85
 2026-12-22,batch3,/power-local-llm/pajdo-review,2576,3705,1362,233,52.9,9.0,0,7cd29941e,b39c90051
 2026-12-22,batch3,/prompt-engineering/prompt-engineering-for-developers-workflow,2286,2880,657,63,28.7,2.8,0,7cd29941e,9486f40e3
 2026-12-23,batch3,/power-local-llm/local-ai-agents-business-workflows-eu-compliance,5431,6679,5080,3832,93.5,70.6,0,fe04b9130,01a783ac8
+2026-12-22,batch3,/smart-home/home-as-energy-microgrid,2278,3420,2328,1186,102.2,52.1,0,10b24a3c5,a489ee776
+2026-12-22,batch3,/prompt-bites/local-ai-trend-local-agentic-ai,2225,2832,817,210,36.7,9.4,0,a144ec88d,1ff1c154e
+2026-12-22,batch3,/smart-home/sensor-fusion-smart-home,1866,3554,2071,383,111.0,20.5,0,a144ec88d,b31760a94
+2026-12-22,batch3,/prompt-bites/local-ai-trend-frontier-desktop-ai,2739,3654,1228,313,44.8,11.4,1,a144ec88d,0eaba707c
+2026-12-22,batch3,/prompt-bites/local-ai-trend-hybrid-local-cloud-routing,1621,2535,1238,324,76.4,20.0,1,a144ec88d,f7f95b5c5

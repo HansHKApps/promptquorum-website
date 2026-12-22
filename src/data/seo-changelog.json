@@ -125256,7 +125256,11 @@
     ],
     "reason": "Year removed from H1 and FAQ heading; static list of all tools",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "6be88df8-9e5e-4879-aa1c-b46e1453bdf3",
@@ -125294,7 +125298,11 @@
       "ctr": 0.0036900369003690036,
       "period": "28d 2026-11-22 to 2026-12-19"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "f18b6d68-a6b3-4874-97c1-50e40fb9e0eb",
@@ -125309,7 +125317,11 @@
     ],
     "reason": "Year removed from H1 and FAQ heading; static list of all tools",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "55036ea7-a2e2-4131-bbe8-c16c6f462b7f",
@@ -125324,7 +125336,11 @@
     ],
     "reason": "Year removed from H1 and FAQ heading; static list of all tools",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "d0d32b8f-4e44-43d4-a340-aa7f9b19c2ec",
@@ -125339,7 +125355,11 @@
     ],
     "reason": "Year removed from H1 and FAQ heading; static list of all tools",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "2c5619f2-2b75-488d-958a-2169743d9778",
@@ -125354,7 +125374,11 @@
     ],
     "reason": "Year removed from H1 and FAQ heading; static list of all tools",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "7e20859d-99b5-4a40-8ef2-b5d0317d7a36",
@@ -125392,7 +125416,11 @@
       "ctr": 0.04602510460251046,
       "period": "28d 2026-11-22 to 2026-12-19"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "e28840b5-40e5-477a-9d15-f5b95853f268",
@@ -125430,7 +125458,11 @@
       "ctr": 0.014678899082568808,
       "period": "28d 2026-11-22 to 2026-12-19"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "f68816a7-d6ca-425a-b41c-05c376eed9f0",
@@ -125445,7 +125477,11 @@
     ],
     "reason": "Year removed from H1 and FAQ heading; static list of all tools",
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "ea9bffb2-b2b6-4389-89bc-ffd8fdaea85d",
@@ -125472,7 +125508,11 @@
       "ctr": 0,
       "period": "2026-11-25..2026-12-22"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "6552f680-b4f9-4a06-8c65-ae0f6e06f79c",
@@ -125496,7 +125536,11 @@
       "ctr": 0,
       "period": "2026-11-25..2026-12-22 (EN page, 28d; DE queries 90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "135ff063-7ef1-4156-97d1-f538c699b08f",
@@ -125524,7 +125568,11 @@
       "ctr": 0.0017452006980802793,
       "period": "28d 2026-11-25 to 2026-12-22 (EN page)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "c16c12fa-fbd2-45f5-ae34-0ac985f6770c",
@@ -125556,7 +125604,11 @@
       "ctr": 0.006134969325153374,
       "period": "90d 2026-09-24 to 2026-12-22 (EN page)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "49114ba9-d623-4531-b299-edbc14750617",
@@ -125589,7 +125641,11 @@
       "ctr": 0.011152416356877323,
       "period": "28d 2026-11-25 to 2026-12-22 (EN page)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "64f2bd04-2d5e-4485-b1f5-9c8eefdb1fdf",
@@ -125631,7 +125687,11 @@
       "ctr": 0.001226993865030675,
       "period": "EN 90d 2026-09-24..2026-12-22 (28d: 372 impr, 0 clicks, pos 11.48)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "a6a9cc6f-59c4-449b-b65a-bfcf60dc36a8",
@@ -125664,7 +125724,11 @@
       "ctr": 0.005681818181818182,
       "period": "2026-11-25..2026-12-22 (28d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "be3e856b-34f7-41f8-8e6e-da55afc6e729",
@@ -125688,7 +125752,11 @@
       "ctr": 0,
       "period": "2026-11-25..2026-12-22 (28d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "f8cf822e-0f7d-42d7-9c8f-b8924b91b88d",
@@ -125714,7 +125782,11 @@
       "ctr": 0,
       "period": "28d 2026-11-25..2026-12-22 (EN)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "d581260c-ed0d-4079-bd58-86d3b41d1d9c",
@@ -125746,7 +125818,11 @@
       "ctr": 0.004329004329004329,
       "period": "28d 2026-11-25..2026-12-22 (EN pos only; all 9 locale URLs summed impressions)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "90558e6b-89de-4228-9b19-3bbc3eec2c6a",
@@ -125776,7 +125852,11 @@
       "ctr": 0,
       "period": "EN 28d 2026-11-25..2026-12-22; 90d 2026-09-24..2026-12-22 (5 query rows, all locales)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "657b87a2-2774-43f1-b682-5bb7bc006927",
@@ -125805,7 +125885,11 @@
       "ctr": 0.009398496240601503,
       "period": "90d 2026-09-24..2026-12-22 (EN page; 28d 2026-11-25..2026-12-22: 269 imp, 0 clicks, pos 9.74)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "45bd33eb-c237-46a3-8e9b-7b6ead61cc13",
@@ -125832,7 +125916,11 @@
       "ctr": 0.007598784194528876,
       "period": "90d to 2026-12-22"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "a352eab8-3f7a-4758-af9e-bd6531342794",
@@ -125859,7 +125947,11 @@
       "ctr": 0,
       "period": "90d to 2026-12-22"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "47107585-cbba-4019-86a9-be52765208ea",
@@ -125886,7 +125978,11 @@
       "ctr": 0,
       "period": "90d to 2026-12-22"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "c1561a7f-0233-4b03-9580-245aa0c49cc9",
@@ -125913,7 +126009,11 @@
       "ctr": 0.027777777777777776,
       "period": "90d to 2026-12-22"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "f7d3fbfe-d52c-44e0-b2dc-a239243cee90",
@@ -125940,7 +126040,11 @@
       "ctr": 0.023809523809523808,
       "period": "90d to 2026-12-22"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "b5216ebb-80c9-43af-9622-c0dc0fe87458",
@@ -125967,7 +126071,11 @@
       "ctr": 0,
       "period": "90d to 2026-12-22"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "c0638176-8a98-4955-8dac-a69033ea6f0d",
@@ -125988,7 +126096,11 @@
       "libredb studio github"
     ],
     "baseline": null,
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "2411eea3-3a95-4e9c-9ef4-ca6a95d371b7",
@@ -126015,7 +126127,11 @@
       "ctr": 0,
       "period": "90d to 2026-12-22"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "537c888a-de96-4d17-a5c7-236201726b89",
@@ -126042,7 +126158,11 @@
       "ctr": 0.0625,
       "period": "90d to 2026-12-22"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "508712bb-9c49-44fd-ae90-8474b6d82e2c",
@@ -126077,7 +126197,11 @@
       "ctr": 0,
       "period": "28d 2026-11-25 to 2026-12-22 (last 1-2 days provisional)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "ec60908a-f7a0-4eaf-a682-d7ed2cf036e2",
@@ -126104,7 +126228,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d, page+query)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "693f4f2f-8524-481c-b659-b6b82e9755f4",
@@ -126132,7 +126260,11 @@
       "ctr": 0.0030959752321981426,
       "period": "2026-09-24..2026-12-22 (90d, page)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "28b422ec-e8aa-4e89-9cb3-a16af33225d2",
@@ -126157,7 +126289,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d, page+query, top query position)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "77063e73-b093-4b87-a033-4c8e69c89e00",
@@ -126181,7 +126317,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "542a0829-c42f-4a15-a63a-5b0db3dc86ce",
@@ -126205,7 +126345,11 @@
       "ctr": 0,
       "period": "2026-11-25..2026-12-22 (28d, page)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "35072f12-0df1-4da0-80ea-c8a9ccf3b6c4",
@@ -126234,7 +126378,11 @@
       "ctr": 0,
       "period": "2026-11-25..2026-12-22 (28d, page)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "c768e8a1-93ab-4c87-a23d-df7b1445bc89",
@@ -126263,7 +126411,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "46529a8d-19a1-4962-9b2d-1c5d6630b27e",
@@ -126287,7 +126439,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "9472801a-27cb-4daa-80e1-18c3888a5206",
@@ -126313,7 +126469,11 @@
       "ctr": 0.0030959752321981426,
       "period": "2026-09-24..2026-12-22 (90d, page)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "aef31a5d-f19c-4e55-9431-810ce6a9039a",
@@ -126337,7 +126497,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "85b72b64-2509-4692-9d48-0616d110ee9f",
@@ -126361,7 +126525,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "f2331dfd-099c-4a30-9859-b17dcdb6ae77",
@@ -126385,7 +126553,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "aaeea583-7987-45b2-bac1-96ee94f682cf",
@@ -126409,7 +126581,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "42b5ec7a-5fc5-48fd-a2a3-388a8b68f28c",
@@ -126433,7 +126609,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "79dcf5b5-89eb-4e9a-8937-4bf1abe3e828",
@@ -126457,7 +126637,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "75b347cf-2a2a-4ba7-a73c-7814cfa74d26",
@@ -126481,7 +126665,11 @@
       "ctr": 0,
       "period": "2026-09-24..2026-12-22 (90d)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "df6442d5-2b44-4d5a-8b43-96b7cbd664be",
@@ -126507,7 +126695,11 @@
       "ctr": 0,
       "period": "2026-09-24 to 2026-12-22 (90d, EN)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "fe4d7388-78d2-4a71-ba37-48c7296cd6fa",
@@ -126533,7 +126725,11 @@
       "ctr": 0,
       "period": "2026-09-24 to 2026-12-22 (90d, EN)"
     },
-    "deployedAt": null
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
   },
   {
     "id": "e59e7f6f-70cb-482b-a0ad-3f0b6ca30ae6",
@@ -126556,6 +126752,38 @@
       "clicks": 1,
       "ctr": 0.004975124378109453,
       "period": "90d to 2026-12-22"
+    },
+    "deployedAt": "2026-12-22",
+    "measure": {
+      "t14": "2027-01-05",
+      "t28": "2027-01-19"
+    }
+  },
+  {
+    "id": "09959119-723b-4276-95a5-700535b75db6",
+    "slug": "/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma",
+    "date": "2026-12-22T20:38:12.727Z",
+    "fields": [
+      {
+        "field": "seoTitle (9 locales) + body refresh + 3 FAQs",
+        "old": "Pinecone vs Weaviate vs Qdrant vs Chroma: Vector Database Comparison (2026) (EN title unchanged; seoTitle per-locale length fixes)",
+        "new": "seoTitle EN: Pinecone vs Weaviate vs Qdrant vs Chroma Compared (2026); body refreshed"
+      }
+    ],
+    "reason": "Full refresh 2026-12-22: facts re-read from primary sources (Chroma Cloud wind-down, Qdrant free tier credit card, Weaviate license, Pinecone/Weaviate/Qdrant pricing); seoTitle adjusted to locale length budgets in all 9 locales; 3 new FAQs for switching Weaviate to Chroma, Qdrant free cluster credit card, Chroma Cloud status",
+    "queries": [
+      "switching from weaviate to chroma",
+      "vector database comparison",
+      "does qdrant's free cluster require a credit card?",
+      "qdrant vs weaviate pricing: which gives better value?",
+      "pinecone vs weaviate vs chroma"
+    ],
+    "baseline": {
+      "position": 6.13,
+      "impressions": 1390,
+      "clicks": 1,
+      "ctr": 0.0007194244604316547,
+      "period": "90d 2026-09-24 to 2026-12-22"
     },
     "deployedAt": null
   },

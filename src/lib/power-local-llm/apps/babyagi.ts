@@ -14,10 +14,10 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'],
   worksWith: null,
   engine: 'library',
-  license: 'MIT',
+  license: 'MIT', // per README; the main repo has no LICENSE file (read 2026-12-22)
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/yoheinakajima/babyagi README: no RAM/GPU requirements stated — a Python script that calls an LLM API, hardware floor depends entirely on the backend the user configures; verified 2026-09-13
-  stars: 22354,
+  stars: 22367,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['agent'],
@@ -30,12 +30,12 @@ export const app: ToolRecord = {
     zh: '轻量级自主智能体',
     es: 'Agente autónomo ligero',
     pt: 'Agente autônomo leve',
-    ar: 'عميل مستقل خفيف الوزن',
+    ar: 'وكيل مستقل خفيف الوزن',
     ko: '경량 자율 에이전트',
   },
   reviewSlug: 'babyagi-review-autonomous-agent', // dedicated PromptQuorum review — pinned to #1 in the article index
   pqReview: { date: '2026-09-20', version: 'v0.1.0', versionSourceUrl: 'https://github.com/yoheinakajima/babyagi/releases/tag/v0.1.0' },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-01-31', // GitHub API (latest release or push, whichever is newer), read 2026-11-02
+  lastUpstreamUpdate: '2026-01-31', // GitHub API (latest release or push, whichever is newer), re-read 2026-12-22 (pushed_at 2026-01-31 is docs-only; last code change 2024-10-11; no GitHub release)
   lastUpstreamUpdateSource: 'https://github.com/yoheinakajima/babyagi',
 }

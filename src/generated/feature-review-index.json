@@ -2034,6 +2034,21 @@
     "urlSlug": "loyal-ai-review",
     "url": "/power-local-llm/loyal-ai-review"
   },
+  "brave-leo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "brave-leo-review",
+    "url": "/power-local-llm/brave-leo-review"
+  },
+  "qwenpaw": {
+    "cluster": "power-local-llm",
+    "urlSlug": "qwenpaw-review",
+    "url": "/power-local-llm/qwenpaw-review"
+  },
+  "lobsterai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lobsterai-review",
+    "url": "/power-local-llm/lobsterai-review"
+  },
   "vostlinx": {
     "cluster": "power-local-llm",
     "urlSlug": "vostlinx-review",
@@ -2628,5 +2643,35 @@
     "cluster": "power-local-llm",
     "urlSlug": "bolt-diy-review",
     "url": "/power-local-llm/bolt-diy-review"
+  },
+  "snapotter": {
+    "cluster": "power-local-llm",
+    "urlSlug": "snapotter-review",
+    "url": "/power-local-llm/snapotter-review"
+  },
+  "photonix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "photonix-review",
+    "url": "/power-local-llm/photonix-review"
+  },
+  "lingarr": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lingarr-review",
+    "url": "/power-local-llm/lingarr-review"
+  },
+  "weknora": {
+    "cluster": "power-local-llm",
+    "urlSlug": "weknora-review",
+    "url": "/power-local-llm/weknora-review"
+  },
+  "pandawiki": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pandawiki-review",
+    "url": "/power-local-llm/pandawiki-review"
+  },
+  "notediscovery": {
+    "cluster": "power-local-llm",
+    "urlSlug": "notediscovery-review",
+    "url": "/power-local-llm/notediscovery-review"
   }
 }

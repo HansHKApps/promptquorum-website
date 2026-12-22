@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant Energy Dashboard: Complete Setup Guide](/smart-home/home-assistant-energy-dashboard-guide) — the how-to',
           '[Matter Integration for Solar Inverters and Heat Pumps](/smart-home/matter-solar-inverter-heat-pump-integration) — connecting generation hardware locally',
-          '[Turning Your Home Into an Energy Microgrid](/smart-home/home-as-energy-microgrid-2027) — battery backup and outage independence',
+          '[Turning Your Home Into an Energy Microgrid](/smart-home/home-as-energy-microgrid) — battery backup and outage independence',
           '[Best Hardware for a Local Smart Home + Local AI](/smart-home/best-hardware-for-local-smart-home) — the hub hardware this runs on',
           '[What Is Balcony Solar?](/balcony-solar/what-is-balcony-solar) — cross-cluster: small-scale local solar basics',
           '[Connect Balcony Solar to Home Assistant, No Cloud](/balcony-solar/connect-balcony-solar-home-assistant-local) — cross-cluster: local balcony-solar integration',
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant Energie-Dashboard: Komplette Einrichtungsanleitung](/de/smart-home/home-assistant-energy-dashboard-guide) — die Anleitung',
           '[Matter-Integration für Solarwechselrichter und Wärmepumpen](/de/smart-home/matter-solar-inverter-heat-pump-integration) — Erzeugungshardware lokal anbinden',
-          '[Ihr Zuhause zum Energie-Microgrid machen](/de/smart-home/home-as-energy-microgrid-2027) — Batteriesicherung und Ausfallunabhängigkeit',
+          '[Ihr Zuhause zum Energie-Microgrid machen](/de/smart-home/home-as-energy-microgrid) — Batteriesicherung und Ausfallunabhängigkeit',
           '[Beste Hardware für ein lokales Smart Home + lokale KI](/de/smart-home/best-hardware-for-local-smart-home) — die Hub-Hardware, auf der dies läuft',
           '[Was ist Balkonsolar?](/de/balcony-solar/what-is-balcony-solar) — Cluster-übergreifend: kleine lokale Solar-Grundlagen',
           '[Balkonsolar ohne Cloud mit Home Assistant verbinden](/de/balcony-solar/connect-balcony-solar-home-assistant-local) — Cluster-übergreifend: lokale Balkonsolar-Integration',
@@ -592,7 +592,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Tableau de bord Énergie de Home Assistant : guide complet de configuration](/fr/smart-home/home-assistant-energy-dashboard-guide) — le mode d\'emploi',
           '[Intégration Matter pour onduleurs solaires et pompes à chaleur](/fr/smart-home/matter-solar-inverter-heat-pump-integration) — connecter le matériel de production localement',
-          '[Transformer votre maison en microgrid énergétique](/fr/smart-home/home-as-energy-microgrid-2027) — sauvegarde batterie et indépendance en cas de coupure',
+          '[Transformer votre maison en microgrid énergétique](/fr/smart-home/home-as-energy-microgrid) — sauvegarde batterie et indépendance en cas de coupure',
           '[Meilleur matériel pour une maison connectée locale + IA locale](/fr/smart-home/best-hardware-for-local-smart-home) — le matériel hub sur lequel cela tourne',
           '[Qu\'est-ce que le solaire de balcon ?](/fr/balcony-solar/what-is-balcony-solar) — inter-cluster : bases du solaire local à petite échelle',
           '[Connecter le solaire de balcon à Home Assistant, sans cloud](/fr/balcony-solar/connect-balcony-solar-home-assistant-local) — inter-cluster : intégration locale du solaire de balcon',
@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant Energyダッシュボード：完全設定ガイド](/ja/smart-home/home-assistant-energy-dashboard-guide) — 設定方法',
           '[太陽光インバーターとヒートポンプのMatter連携](/ja/smart-home/matter-solar-inverter-heat-pump-integration) — 発電ハードウェアをローカルで接続',
-          '[家をエネルギーマイクログリッドに変える](/ja/smart-home/home-as-energy-microgrid-2027) — バッテリーバックアップと停電時の独立性',
+          '[家をエネルギーマイクログリッドに変える](/ja/smart-home/home-as-energy-microgrid) — バッテリーバックアップと停電時の独立性',
           '[ローカルスマートホーム＋ローカルAIに最適なハードウェア](/ja/smart-home/best-hardware-for-local-smart-home) — これが動作するハブハードウェア',
           '[バルコニーソーラーとは？](/ja/balcony-solar/what-is-balcony-solar) — クラスター横断：小規模ローカル太陽光の基礎',
           '[バルコニーソーラーをクラウドなしでHome Assistantに接続](/ja/balcony-solar/connect-balcony-solar-home-assistant-local) — クラスター横断：ローカルなバルコニーソーラー連携',
@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant能源仪表盘：完整设置指南](/zh/smart-home/home-assistant-energy-dashboard-guide) — 具体操作方法',
           '[太阳能逆变器与热泵的Matter集成](/zh/smart-home/matter-solar-inverter-heat-pump-integration) — 在本地连接发电硬件',
-          '[将你的家变成能源微电网](/zh/smart-home/home-as-energy-microgrid-2027) — 电池备用电源与断电独立性',
+          '[将你的家变成能源微电网](/zh/smart-home/home-as-energy-microgrid) — 电池备用电源与断电独立性',
           '[本地智能家居＋本地AI的最佳硬件](/zh/smart-home/best-hardware-for-local-smart-home) — 承载这一切的中枢硬件',
           '[什么是阳台光伏？](/zh/balcony-solar/what-is-balcony-solar) — 跨专题：小规模本地太阳能基础',
           '[将阳台光伏无云端连接到Home Assistant](/zh/balcony-solar/connect-balcony-solar-home-assistant-local) — 跨专题：本地阳台光伏集成',
@@ -1222,7 +1222,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Panel de Energía de Home Assistant: guía completa de configuración](/es/smart-home/home-assistant-energy-dashboard-guide) — el paso a paso',
           '[Integración Matter para inversores solares y bombas de calor](/es/smart-home/matter-solar-inverter-heat-pump-integration) — conectar el hardware de generación localmente',
-          '[Convertir tu hogar en una microrred de energía](/es/smart-home/home-as-energy-microgrid-2027) — respaldo de batería e independencia ante cortes',
+          '[Convertir tu hogar en una microrred de energía](/es/smart-home/home-as-energy-microgrid) — respaldo de batería e independencia ante cortes',
           '[Mejor hardware para un hogar inteligente local + IA local](/es/smart-home/best-hardware-for-local-smart-home) — el hardware de hub sobre el que corre esto',
           '[¿Qué es el solar de balcón?](/es/balcony-solar/what-is-balcony-solar) — entre clústers: fundamentos del solar local a pequeña escala',
           '[Conectar el solar de balcón a Home Assistant, sin nube](/es/balcony-solar/connect-balcony-solar-home-assistant-local) — entre clústers: integración local de solar de balcón',
@@ -1432,7 +1432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Painel de Energia do Home Assistant: guia completo de configuração](/pt/smart-home/home-assistant-energy-dashboard-guide) — o passo a passo',
           '[Integração Matter para inversores solares e bombas de calor](/pt/smart-home/matter-solar-inverter-heat-pump-integration) — conectando o hardware de geração localmente',
-          '[Transformando sua casa em uma microrrede de energia](/pt/smart-home/home-as-energy-microgrid-2027) — backup de bateria e independência em quedas',
+          '[Transformando sua casa em uma microrrede de energia](/pt/smart-home/home-as-energy-microgrid) — backup de bateria e independência em quedas',
           '[Melhor hardware para uma casa inteligente local + IA local](/pt/smart-home/best-hardware-for-local-smart-home) — o hardware de hub sobre o qual isso roda',
           '[O que é energia solar de varanda?](/pt/balcony-solar/what-is-balcony-solar) — entre clusters: fundamentos do solar local em pequena escala',
           '[Conectar energia solar de varanda ao Home Assistant, sem nuvem](/pt/balcony-solar/connect-balcony-solar-home-assistant-local) — entre clusters: integração local de solar de varanda',
@@ -1642,7 +1642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[لوحة Energy في Home Assistant: دليل الإعداد الكامل](/ar/smart-home/home-assistant-energy-dashboard-guide) — طريقة الإعداد',
           '[دمج Matter للعاكسات الشمسية ومضخات الحرارة](/ar/smart-home/matter-solar-inverter-heat-pump-integration) — توصيل أجهزة التوليد محليًا',
-          '[تحويل منزلك إلى شبكة طاقة صغيرة](/ar/smart-home/home-as-energy-microgrid-2027) — النسخ الاحتياطي للبطارية والاستقلالية عن الانقطاعات',
+          '[تحويل منزلك إلى شبكة طاقة صغيرة](/ar/smart-home/home-as-energy-microgrid) — النسخ الاحتياطي للبطارية والاستقلالية عن الانقطاعات',
           '[أفضل الأجهزة لمنزل ذكي محلي + ذكاء اصطناعي محلي](/ar/smart-home/best-hardware-for-local-smart-home) — أجهزة المركز التي يعمل هذا عليها',
           '[ما هي الطاقة الشمسية للشرفة؟](/ar/balcony-solar/what-is-balcony-solar) — عبر المجموعات: أساسيات الطاقة الشمسية المحلية الصغيرة',
           '[توصيل الطاقة الشمسية للشرفة بـ Home Assistant دون سحابة](/ar/balcony-solar/connect-balcony-solar-home-assistant-local) — عبر المجموعات: دمج محلي للطاقة الشمسية للشرفة',
@@ -1852,7 +1852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Home Assistant Energy 대시보드: 완전 설정 가이드](/ko/smart-home/home-assistant-energy-dashboard-guide) — 설정 방법',
           '[태양광 인버터와 히트펌프를 위한 Matter 연동](/ko/smart-home/matter-solar-inverter-heat-pump-integration) — 발전 하드웨어를 로컬로 연결',
-          '[집을 에너지 마이크로그리드로 만들기](/ko/smart-home/home-as-energy-microgrid-2027) — 배터리 백업과 정전 시 독립성',
+          '[집을 에너지 마이크로그리드로 만들기](/ko/smart-home/home-as-energy-microgrid) — 배터리 백업과 정전 시 독립성',
           '[로컬 스마트홈 + 로컬 AI를 위한 최고의 하드웨어](/ko/smart-home/best-hardware-for-local-smart-home) — 이것이 실행되는 허브 하드웨어',
           '[발코니 태양광이란?](/ko/balcony-solar/what-is-balcony-solar) — 클러스터 간: 소규모 로컬 태양광 기초',
           '[발코니 태양광을 클라우드 없이 Home Assistant에 연결](/ko/balcony-solar/connect-balcony-solar-home-assistant-local) — 클러스터 간: 로컬 발코니 태양광 연동',

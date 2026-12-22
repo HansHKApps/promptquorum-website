@@ -138,7 +138,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             '**2026 (now): on-premises inference is mainly of interest where documents are sensitive, for example in banking, healthcare and defense.**',
             '2027 (forecast): more mid-sized companies may test or adopt on-premises inference, especially if managed offerings mature and suitable hardware gets cheaper.',
             '2028 (forecast): affordable on-premises AI may reach more small businesses. Whether it costs less than cloud APIs will depend on how much they use it.',
-            'Longer term (forecast): we expect hybrid setups to be common, with local models for routine work and cloud services for peak demand and frontier models. For a deeper look, see [Hybrid Local-Cloud Routing: What Changes in 2027?](/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing).',
+            'Longer term (forecast): we expect hybrid setups to be common, with local models for routine work and cloud services for peak demand and frontier models. For a deeper look, see [Hybrid Local-Cloud Routing: What Changes in 2027?](/prompt-bites/local-ai-trend-hybrid-local-cloud-routing).',
           ],
         },
         challenges: {
@@ -443,7 +443,7 @@ schema: {
             '**2026 (hoy): la inferencia en local interesa sobre todo cuando los documentos son sensibles, por ejemplo en banca, salud y defensa.**',
             '2027 (previsión): más empresas medianas podrían probar o adoptar inferencia en local, sobre todo si maduran las ofertas gestionadas y se abarata el hardware adecuado.',
             '2028 (previsión): la IA local asequible podría llegar a más pequeñas empresas. Que salga más barata que las API en la nube dependerá de cuánto la usen.',
-            'A más largo plazo (previsión): esperamos que sean comunes las configuraciones híbridas, con modelos locales para el trabajo rutinario y la nube para picos de demanda y modelos de frontera. Más en [Enrutamiento híbrido local-nube: ¿qué cambia en 2027?](/es/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing).',
+            'A más largo plazo (previsión): esperamos que sean comunes las configuraciones híbridas, con modelos locales para el trabajo rutinario y la nube para picos de demanda y modelos de frontera. Más en [Enrutamiento híbrido local-nube: ¿qué cambia en 2027?](/es/prompt-bites/local-ai-trend-hybrid-local-cloud-routing).',
           ],
         },
         challenges: {
@@ -754,7 +754,7 @@ schema: {
             '**2026 (الحاضر): يهمّ الاستدلال داخل المنشأة خصوصاً حيث تكون المستندات حساسة، كما في المصارف والصحة والدفاع.**',
             '2027 (تنبؤ): قد تجرّب شركات متوسطة أكثر الاستدلال داخل المنشأة أو تعتمده، خصوصاً إذا نضجت العروض المُدارة ورخص العتاد المناسب.',
             '2028 (تنبؤ): قد يصل ذكاء اصطناعي محلي ميسور إلى عدد أكبر من المنشآت الصغيرة. أما كونه أرخص من API السحابية فيتوقف على حجم الاستخدام.',
-            'على المدى الأبعد (تنبؤ): نتوقع أن تشيع الإعدادات الهجينة، بنماذج محلية للعمل المعتاد وخدمات سحابية لذروة الطلب ونماذج الصدارة. لتحليل أعمق راجع [التوجيه الهجين المحلي-السحابي: ماذا يتغير في 2027؟](/ar/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing).',
+            'على المدى الأبعد (تنبؤ): نتوقع أن تشيع الإعدادات الهجينة، بنماذج محلية للعمل المعتاد وخدمات سحابية لذروة الطلب ونماذج الصدارة. لتحليل أعمق راجع [التوجيه الهجين المحلي-السحابي: ماذا يتغير في 2027؟](/ar/prompt-bites/local-ai-trend-hybrid-local-cloud-routing).',
           ],
         },
         challenges: {
@@ -1040,7 +1040,7 @@ schema: {
             'Possíveis motivos: controle sobre onde os dados são processados, custos de API e privacidade. Processar localmente não garante, por si só, conformidade com a LGPD ou o GDPR; isto não é aconselhamento jurídico. Para o aprofundamento, veja [Soberania de dados e conformidade: o panorama para 2027](/pt/prompt-bites/local-ai-trend-2027-data-sovereignty-compliance).',
             'Um caso de uso a avaliar: RAG corporativo, isto é, perguntas e respostas sobre documentos internos.',
             'O hardware depende do tamanho do modelo e do número de usuários: pode ser um computador com bastante memória unificada, um mini PC ou um servidor com GPU. Teste com a sua carga antes de comprar.',
-            'Para empresas brasileiras, câmbio e cobrança em dólar podem pesar na comparação com APIs, mas o resultado depende do volume de uso e do preço do hardware no Brasil. Para arquiteturas híbridas (local na rotina, nuvem nos picos), veja [Roteamento híbrido local-nuvem: o que muda em 2027?](/pt/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing).',
+            'Para empresas brasileiras, câmbio e cobrança em dólar podem pesar na comparação com APIs, mas o resultado depende do volume de uso e do preço do hardware no Brasil. Para arquiteturas híbridas (local na rotina, nuvem nos picos), veja [Roteamento híbrido local-nuvem: o que muda em 2027?](/pt/prompt-bites/local-ai-trend-hybrid-local-cloud-routing).',
           ],
         },
         faqSection: {
@@ -1217,7 +1217,7 @@ schema: {
             '**2026 (heute): On-Premises-Inferenz interessiert vor allem dort, wo Dokumente sensibel sind, etwa in Banken, Gesundheitswesen und Verteidigung.**',
             '2027 (Prognose): Mehr mittelgroße Unternehmen könnten On-Premises-Inferenz testen oder einführen, besonders wenn Managed-Angebote reifen und passende Hardware günstiger wird.',
             '2028 (Prognose): Bezahlbare lokale KI könnte mehr kleine Betriebe erreichen. Ob sie günstiger als Cloud-APIs ist, hängt vom Nutzungsumfang ab.',
-            'Längerfristig (Prognose): Wir erwarten, dass hybride Setups üblich werden, mit lokalen Modellen für Routinearbeit und Cloud-Diensten für Lastspitzen und Spitzenmodelle. Mehr dazu unter [Hybrides Local-Cloud-Routing: Was ändert sich 2027?](/de/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing).',
+            'Längerfristig (Prognose): Wir erwarten, dass hybride Setups üblich werden, mit lokalen Modellen für Routinearbeit und Cloud-Diensten für Lastspitzen und Spitzenmodelle. Mehr dazu unter [Hybrides Local-Cloud-Routing: Was ändert sich 2027?](/de/prompt-bites/local-ai-trend-hybrid-local-cloud-routing).',
           ],
         },
         challenges: {
@@ -1546,7 +1546,7 @@ schema: {
             '**2026 (aujourd\'hui) : l\'inférence sur site intéresse surtout là où les documents sont sensibles, par exemple dans la banque, la santé et la défense.**',
             '2027 (prévision) : davantage d\'entreprises de taille intermédiaire pourraient tester ou adopter l\'inférence sur site, surtout si les offres managées mûrissent et si le matériel adapté devient moins cher.',
             '2028 (prévision) : une IA sur site abordable pourrait atteindre plus de petites entreprises. Qu\'elle coûte moins que les API cloud dépendra du volume d\'usage.',
-            'À plus long terme (prévision) : nous pensons que les architectures hybrides seront courantes, avec des modèles locaux pour la routine et le cloud pour les pics et les modèles de pointe. Pour aller plus loin, voir [Routage hybride local-cloud : qu\'est-ce qui change en 2027 ?](/fr/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing).',
+            'À plus long terme (prévision) : nous pensons que les architectures hybrides seront courantes, avec des modèles locaux pour la routine et le cloud pour les pics et les modèles de pointe. Pour aller plus loin, voir [Routage hybride local-cloud : qu\'est-ce qui change en 2027 ?](/fr/prompt-bites/local-ai-trend-hybrid-local-cloud-routing).',
           ],
         },
         challenges: {
@@ -1857,7 +1857,7 @@ schema: {
             '**2026年（現在）：銀行・医療・防衛など、機密文書を扱う分野で特にオンプレミス推論が関心を集めています。**',
             '2027年（予測）：管理型サービスが成熟し、適した機器が安くなれば、オンプレミス推論を試したり導入したりする中堅企業が増える可能性があります。',
             '2028年（予測）：手頃なオンプレミスAIがより多くの小規模企業に届く可能性があります。クラウドAPIより安くなるかは利用量次第です。',
-            '長期的な予測：日常業務はローカル、需要の急増や最先端モデルはクラウドという併用構成が一般的になると考えます。詳しくは[ハイブリッド・ローカル/クラウドルーティング：2027年に何が変わるか？](/ja/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)を参照してください。',
+            '長期的な予測：日常業務はローカル、需要の急増や最先端モデルはクラウドという併用構成が一般的になると考えます。詳しくは[ハイブリッド・ローカル/クラウドルーティング：2027年に何が変わるか？](/ja/prompt-bites/local-ai-trend-hybrid-local-cloud-routing)を参照してください。',
           ],
         },
         challenges: {
@@ -2168,7 +2168,7 @@ schema: {
             '**2026 年（现在）：本地推理主要在文档敏感的领域受到关注，例如银行、医疗和国防。**',
             '2027 年（预测）：如果托管方案成熟、合适的硬件降价，可能有更多中型企业试用或采用本地推理。',
             '2028 年（预测）：价格可承受的本地 AI 可能进入更多小企业。它是否比云 API 便宜取决于使用量。',
-            '更长远的预测：混合架构将很常见，日常工作用本地模型，高峰需求和前沿模型用云服务。深入分析见[混合本地-云路由：2027年会有哪些变化？](/zh/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)。',
+            '更长远的预测：混合架构将很常见，日常工作用本地模型，高峰需求和前沿模型用云服务。深入分析见[混合本地-云路由：2027年会有哪些变化？](/zh/prompt-bites/local-ai-trend-hybrid-local-cloud-routing)。',
           ],
         },
         challenges: {
@@ -2506,7 +2506,7 @@ schema: {
             '**2026년(현재): 은행, 의료, 국방처럼 문서가 민감한 분야에서 특히 온프레미스 추론에 관심이 있습니다.**',
             '2027년(예측): 관리형 서비스가 성숙하고 적합한 하드웨어가 저렴해지면 온프레미스 추론을 시험하거나 도입하는 중견기업이 늘 수 있습니다.',
             '2028년(예측): 감당할 만한 온프레미스 AI가 더 많은 소기업에 닿을 수 있습니다. 클라우드 API보다 저렴할지는 사용량에 달려 있습니다.',
-            '장기 전망(예측): 일상 업무는 로컬 모델, 수요 급증과 최전선 모델은 클라우드를 쓰는 혼합 구성이 흔해질 것으로 봅니다. 자세한 내용은 [하이브리드 로컬-클라우드 라우팅: 2027년에 무엇이 바뀌는가?](/ko/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)를 참고하십시오.',
+            '장기 전망(예측): 일상 업무는 로컬 모델, 수요 급증과 최전선 모델은 클라우드를 쓰는 혼합 구성이 흔해질 것으로 봅니다. 자세한 내용은 [하이브리드 로컬-클라우드 라우팅: 2027년에 무엇이 바뀌는가?](/ko/prompt-bites/local-ai-trend-hybrid-local-cloud-routing)를 참고하십시오.',
           ],
         },
         challenges: {

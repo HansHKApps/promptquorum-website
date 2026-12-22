@@ -1,0 +1,488 @@
+
+## 2026-12-22 (vs origin/main)
+- Kruvo Review: Desktop AI Coworker for Windows, Mac, Linux
+- Kruvo is a Windows, macOS and Linux desktop app from BexoCORP that, per its own pages, works in a folder you choose with your own model provider key or Ollama, connects to tools such as GitHub, Slack and Gmail, and asks for approval before sensitive actions. This review reads the maker\'s website, r
+- Kruvo review: Windows, macOS and Linux AI coworker that works in your folder with your own API key or Ollama and asks first. Price, needs, open questions.
+- Kruvo review: a local-first desktop AI coworker for Windows, macOS and Linux with approval rules. Requirements, plans, version 0.3.16 and what is unconfirmed.
+- Windows, Mac and Linux users who want to know what Kruvo needs, what it costs, where their data goes, how its approval rules work and which statements the sources leave unconfirmed.
+- desktop ai agent windows macos linux
+- Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
+- **Kruvo (0.3.16, 13 November 2026) is a free-to-start, closed-source Windows, macOS and Linux desktop app that, per its maker, works in a chosen folder with your own provider key or Ollama and asks before sensitive actions.** All behavior and privacy statements are the maker\'s; PromptQuorum has not
+- A 64-bit Windows 10 22H2 or Windows 11 PC, a Mac on macOS 13.5 or newer, or an x86_64 Linux PC (glibc 2.35+ and WebKitGTK 4.1), plus a model: a supported provider API key or Ollama on suitable hardware. Model costs are separate.
+- What the Sources Leave Open
+- Kruvo is a Windows, macOS and Linux desktop app that lets a model you choose work in a folder and in connected tools, with approval rules and a local audit trail.
+- Maintenance: GitHub shows releases from 0.3.0 on 18 September to 0.3.16 on 13 November 2026 (Linux packages added 14 November), so no stale-project warning applies.
+- Versions: the download page, changelog, home page and GitHub "Latest" release all list 0.3.16; the site\'s screenshots and computer-use guide refer to a 0.3.4 app.
+- Signing: Windows installers are not code-signed, Mac builds are not notarised and Linux packages are not GPG-signed; SHA-256 checksums are published.
+- Basis: the maker\'s site, release notes and GitHub, read on 22 December 2026, with no hands-on testing.
+- Work mode runs in a folder with files, terminal and connectors; Chat mode answers without tools. The app also offers projects with their own folders, a personal task list, local memory, built-in local coworkers (specialist personas) and an interface in eight languages. Local work does not require a 
+- **Kruvo is a direct download from its own website for Windows, macOS and Linux; the same files are on GitHub Releases.**
+- Linux x86_64 (.AppImage, .deb, .rpm)
+- [Download page](https://kruvo.ai/download)
+- Version read: 0.3.16, listed by the download page, the changelog, the home page and GitHub\'s "Latest" release. The download page dates the Windows and Mac files 13 November 2026 and the Linux files 14 November 2026 (read on 22 December 2026). The site\'s "0.3.4" refers to the app version its screen
+- **Kruvo needs Windows 10 22H2 or Windows 11 (64-bit), macOS 13.5 or newer, or x86_64 Linux with glibc 2.35+ and WebKitGTK 4.1, and a model: a supported provider API key or Ollama.**
+- x86_64, glibc 2.35+, WebKitGTK 4.1 (Ubuntu 22.04+)
+- .exe 96.5 MB; .msi 124.3 MB
+- .dmg 157.6 MB (Apple Silicon) or 161.6 MB (Intel)
+- AppImage 224.4 MB; .deb 160.3 MB; .rpm 160.5 MB
+- The sources give no RAM or disk figures; an Ollama model needs "suitable hardware" for its own size. On Linux the download page says voice input, keep-awake and control of desktop apps are not available. Model usage is billed by the provider and is separate from any Kruvo plan.
+- Read from the pricing page on 22 December 2026. The page says the local app has the same capabilities in all four plans, that paid tiers cover managed connections and team licences, and that there is no self-service checkout or promised trial. Kruvo does not include provider credits.
+- **Teams and several computers.** Since 0.3.16: several coworkers per computer, teams with managers up to four levels deep, and plans that assign steps to computers signed in to the same account. Each plan, and each item for another computer, runs only after you approve it.
+- **The privacy policy (dated 3 October 2026) says conversations, audit records, connector tokens and model keys stay on your computer and deliverables stay in the workspace you selected.** It lists three things sent to Kruvo services: standard HTTP data for update checks, licence id, plan and app ver
+- Hosted models and connected services receive the data needed for their requests, and screenshots taken during browser work go to your model provider. With optional Slack and GitHub relays, Kruvo Cloud processes message content in transit and stores account, plan and billing state and brokered OAuth 
+- **Windows, Mac and Linux users with their own API key or Ollama** who want an agent that works in files and connected tools.
+- What the Sources Leave Open
+- **Code and license.** The source is private and the release repository shows no license, so the code cannot be inspected; the terms say the software is "owned or licensed by Kruvo unless an included component states otherwise in its accompanying license".
+- **Privacy claims.** The local-storage and telemetry statements were not compared with network traffic.
+- **Teams across computers.** The 0.3.16 notes say a live run across two computers through the production relay has not yet been qualified; PromptQuorum did not test teams or the relay.
+- **Company details.** The Kruvo privacy policy and terms name no legal entity, address or country. The Kruvo footer says "Part of BexoCORP"; bexocorp.com says its team is in Porto, Portugal and names no legal entity.
+- **iPhone and iPad.** The 0.3.13 notes mention compatibility with an iPhone/iPad app in TestFlight; the website pages read say nothing about a mobile app, and PromptQuorum did not test it.
+- [OpenWork](/power-local-llm/openwork-review)
+- Open-source desktop app in which AI agents work on your own files
+- [Rowboat](/power-local-llm/rowboat-review)
+- Open-source AI coworker that keeps a local Markdown knowledge graph
+- Which version is current?
+- The download page, changelog, home page and GitHub "Latest" release all list 0.3.16 (13 November 2026; Linux files added 14 November). The site\'s screenshots and computer-use guide refer to a 0.3.4 app; check the release notes for the build you install.
+- Per the download page, version 0.3.16 has x86_64 AppImage, .deb and .rpm packages that need glibc 2.35+ and WebKitGTK 4.1; voice input, keep-awake and control of desktop apps are not available there. The packages are not GPG-signed, so the page tells you to verify the SHA-256 checksum. PromptQuorum 
+- Can several computers work together?
+- Per the maker, from 0.3.16 computers signed in to the same Kruvo account can share a plan that assigns steps to coworkers on different computers, and steps and results pass through the Kruvo Cloud relay. Each plan runs only after you approve it. The release notes say a live run across two computers 
+- Per the pricing page, the local app is free in the Free plan and has the same capabilities in all four plans; Pro, Team and Enterprise are service tiers arranged by enquiry (see the pricing section for the listed euro prices). Model usage is billed separately by your provider or run through Ollama.
+- The 0.3.13 release notes say the build is compatible with the iPhone/iPad app available in TestFlight, while the website pages read on 22 December 2026 do not mention a mobile app (a screenshot caption says "not a mobile app"). PromptQuorum did not test the TestFlight app.
+- Kruvo is a free-to-start desktop agent that, per its maker, keeps conversations, keys and audit records on your computer, works in a folder you choose and asks before sensitive actions, using your own API key or Ollama. Its latest upstream update is 14 November 2026 (version 0.3.16, which adds Linux
+- [Kruvo website](https://kruvo.ai) — home, download, pricing, documentation, security, extension, evolution and use-case pages, read on 22 December 2026.
+- [Kruvo changelog](https://kruvo.ai/changelog), [privacy policy](https://kruvo.ai/privacy) and [terms](https://kruvo.ai/terms) — release notes through 0.3.16, data handling, cloud relays and licence wording, read on 22 December 2026.
+- [Kruvo releases on GitHub](https://github.com/pvaz/kruvo-releases/releases) — release dates, assets and notes for 0.3.0 to 0.3.16, and the statement that the source is private, read on 22 December 2026.
+- [BexoCORP](https://bexocorp.com) — the parent named in the Kruvo footer; it says its team is in Porto, Portugal (read on 22 December 2026).
+- [OpenWork Review](/power-local-llm/openwork-review) — an open-source desktop app in which AI agents work on your own files.
+- [Rowboat Review](/power-local-llm/rowboat-review) — an open-source AI coworker that keeps a local knowledge graph.
+- Kruvo review: a local-first Windows, macOS and Linux desktop AI coworker with approval rules. Version 0.3.16, requirements, plans and what the sources leave unconfirmed.
+- Windows, Mac and Linux users evaluating a desktop AI agent app
+- Kruvo-Rezension: KI-Kollege für Windows, Mac, Linux
+- Kruvo ist eine Desktop-App für Windows, macOS und Linux von BexoCORP, die laut eigenen Angaben in einem gewählten Ordner mit Ihrem eigenen API-Schlüssel eines Modellanbieters oder mit Ollama arbeitet, sich mit Werkzeugen wie GitHub, Slack und Gmail verbindet und vor sensiblen Aktionen um Freigabe bi
+- Kruvo-Rezension: KI-Kollege für Windows, macOS und Linux, arbeitet im Ordner mit eigenem API-Schlüssel oder Ollama, fragt vorher. Preis, offene Punkte.
+- Kruvo-Rezension: Local-first-Desktop-KI-Kollege für Windows, macOS und Linux mit Freigaberegeln. Bedarf, Tarife, Version 0.3.16 und Unbestätigtes.
+- Windows-, Mac- und Linux-Nutzer, die wissen möchten, was Kruvo benötigt, was es kostet, wohin ihre Daten gehen, wie die Freigaberegeln funktionieren und welche Aussagen die Quellen unbestätigt lassen.
+- desktop ki agent windows macos linux
+- Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
+- **Kruvo (0.3.16, 13. November 2026) ist eine gratis startende Closed-Source-Desktop-App für Windows, macOS und Linux, die laut Hersteller in einem gewählten Ordner mit Ihrem eigenen Anbieter-Schlüssel oder Ollama arbeitet und vor sensiblen Aktionen nachfragt.** Alle Angaben stammen vom Hersteller; P
+- Einen 64-Bit-PC mit Windows 10 22H2 oder Windows 11, einen Mac mit macOS 13.5 oder neuer oder einen x86_64-Linux-PC (glibc 2.35+ und WebKitGTK 4.1) sowie ein Modell: einen unterstützten API-Schlüssel eines Anbieters oder Ollama auf geeigneter Hardware. Modellkosten fallen separat an.
+- Was die Quellen offenlassen
+- Kruvo ist eine Desktop-App für Windows, macOS und Linux, in der ein von Ihnen gewähltes Modell in einem Ordner und in verbundenen Werkzeugen arbeitet, mit Freigaberegeln und lokalem Prüfprotokoll.
+- Pflege: GitHub zeigt Releases von 0.3.0 (18. September) bis 0.3.16 (13. November 2026, Linux-Pakete 14. November); eine Warnung vor veralteten Projekten entfällt.
+- Versionen: Download-Seite, Changelog, Startseite und das „Latest“-Release auf GitHub nennen alle 0.3.16; die Screenshots und die Anleitung zur Computernutzung auf der Website beziehen sich auf eine App 0.3.4.
+- Signierung: Windows-Installer sind nicht codesigniert, Mac-Builds nicht notarisiert und Linux-Pakete nicht GPG-signiert; SHA-256-Prüfsummen werden veröffentlicht.
+- Grundlage: Website, Versionshinweise und GitHub des Herstellers, gelesen am 22. Dezember 2026, ohne eigenen Test.
+- Der Work-Modus läuft in einem Ordner mit Dateien, Terminal und Konnektoren; der Chat-Modus antwortet ohne Werkzeuge. Hinzu kommen Projekte mit eigenen Ordnern, eine persönliche Aufgabenliste, lokaler Speicher, eingebaute lokale Kollegen (Spezialisten-Personas) und eine Oberfläche in acht Sprachen. F
+- **Kruvo wird für Windows, macOS und Linux direkt von der eigenen Website geladen; dieselben Dateien liegen auf GitHub Releases.**
+- Linux x86_64 (.AppImage, .deb, .rpm)
+- [Download-Seite](https://kruvo.ai/download)
+- Gelesene Version: 0.3.16, genannt von Download-Seite, Changelog, Startseite und dem „Latest“-Release auf GitHub. Die Download-Seite datiert die Windows- und Mac-Dateien auf den 13. November 2026 und die Linux-Dateien auf den 14. November 2026 (gelesen am 22. Dezember 2026). Die „0.3.4“ der Website b
+- **Kruvo benötigt Windows 10 22H2 oder Windows 11 (64 Bit), macOS 13.5 oder neuer oder x86_64-Linux mit glibc 2.35+ und WebKitGTK 4.1 sowie ein Modell: einen unterstützten API-Schlüssel eines Anbieters oder Ollama.**
+- x86_64, glibc 2.35+, WebKitGTK 4.1 (Ubuntu 22.04+)
+- .exe 96,5 MB; .msi 124,3 MB
+- .dmg 157,6 MB (Apple Silicon) oder 161,6 MB (Intel)
+- AppImage 224,4 MB; .deb 160,3 MB; .rpm 160,5 MB
+- Die Quellen nennen keine RAM- oder Speicherwerte; ein Ollama-Modell braucht „geeignete Hardware“ für seine eigene Größe. Unter Linux sind laut Download-Seite Spracheingabe, Wachhalten und die Steuerung von Desktop-Apps nicht verfügbar. Die Modellnutzung rechnet der Anbieter ab und ist von jedem Kruv
+- Von der Preisseite am 22. Dezember 2026 gelesen, Preise in Euro laut Website. Die Seite sagt, die lokale App habe in allen vier Tarifen denselben Funktionsumfang, die bezahlten Stufen betreffen verwaltete Verbindungen und Team-Lizenzen, und es gebe keinen Self-Service-Checkout und keine zugesagte Te
+- **Teams und mehrere Computer.** Seit 0.3.16: mehrere Kollegen pro Computer, Teams mit bis zu vier Führungsebenen und Pläne, die Schritte auf Computer mit demselben Konto verteilen. Jeder Plan und jeder Punkt für einen anderen Computer läuft erst nach Ihrer Freigabe.
+- Gehostete Modelle und verbundene Dienste erhalten die für ihre Anfragen nötigen Daten, und Screenshots bei Browser-Arbeit gehen an Ihren Modellanbieter. Bei den optionalen Slack- und GitHub-Relays verarbeitet Kruvo Cloud Nachrichteninhalte im Transit und speichert Konto-, Tarif- und Abrechnungsstatu
+- **Windows-, Mac- und Linux-Nutzer mit eigenem API-Schlüssel oder Ollama,** die einen Agenten für Dateien und verbundene Werkzeuge wollen.
+- Was die Quellen offenlassen
+- **Code und Lizenz.** Der Quellcode ist privat und das Release-Repository zeigt keine Lizenz; der Code lässt sich daher nicht einsehen. Die Nutzungsbedingungen sagen, die Software sei „owned or licensed by Kruvo unless an included component states otherwise in its accompanying license“.
+- **Teams über mehrere Computer.** Laut den Hinweisen zu 0.3.16 ist ein Live-Lauf über zwei Computer durch das Produktiv-Relay noch nicht qualifiziert; PromptQuorum hat weder Teams noch das Relay getestet.
+- **Unternehmensangaben.** Datenschutzerklärung und Nutzungsbedingungen von Kruvo nennen weder Rechtsträger noch Adresse noch Land. Die Fußzeile von Kruvo sagt „Part of BexoCORP“; bexocorp.com gibt an, das Team sitze in Porto, Portugal, und nennt keinen Rechtsträger.
+- **iPhone und iPad.** Die Hinweise zu 0.3.13 erwähnen die Kompatibilität mit einer iPhone-/iPad-App in TestFlight; die gelesenen Website-Seiten sagen nichts zu einer mobilen App, und PromptQuorum hat sie nicht getestet.
+- [OpenWork](/de/power-local-llm/openwork-review)
+- Kostenlos / MIT (Desktop-App)
+- Open-Source-Desktop-App, in der KI-Agenten mit Ihren eigenen Dateien arbeiten
+- [Rowboat](/de/power-local-llm/rowboat-review)
+- Open-Source-KI-Kollege mit lokalem Markdown-Wissensgraphen
+- Welche Version ist aktuell?
+- Download-Seite, Changelog, Startseite und das „Latest“-Release auf GitHub nennen alle 0.3.16 (13. November 2026; Linux-Dateien am 14. November ergänzt). Die Screenshots und die Anleitung zur Computernutzung auf der Website beziehen sich auf eine App 0.3.4; lesen Sie die Versionshinweise des Builds, 
+- Laut Download-Seite hat Version 0.3.16 x86_64-Pakete als AppImage, .deb und .rpm, die glibc 2.35+ und WebKitGTK 4.1 brauchen; Spracheingabe, Wachhalten und die Steuerung von Desktop-Apps sind dort nicht verfügbar. Die Pakete sind nicht GPG-signiert, daher verweist die Seite auf die SHA-256-Prüfsumme
+- Können mehrere Computer zusammenarbeiten?
+- Laut Hersteller können ab 0.3.16 Computer mit demselben Kruvo-Konto einen Plan teilen, der Schritte an Kollegen auf verschiedenen Computern vergibt; Schritte und Ergebnisse laufen über das Kruvo-Cloud-Relay. Jeder Plan läuft erst nach Ihrer Freigabe. Laut Versionshinweisen ist ein Live-Lauf über zwe
+- Laut Preisseite ist die lokale App im Tarif Free kostenlos und hat in allen vier Tarifen denselben Funktionsumfang; Pro, Team und Enterprise sind Servicestufen auf Anfrage (die genannten Euro-Preise stehen im Abschnitt Preis). Die Modellnutzung rechnet Ihr Anbieter separat ab oder sie läuft über Oll
+- Die Hinweise zu 0.3.13 nennen die Kompatibilität mit der iPhone-/iPad-App in TestFlight, während die am 22. Dezember 2026 gelesenen Website-Seiten keine mobile App erwähnen (eine Screenshot-Beschriftung sagt „not a mobile app“). PromptQuorum hat die TestFlight-App nicht getestet.
+- Kruvo ist ein im Einstieg kostenloser Desktop-Agent, der laut Hersteller Unterhaltungen, Schlüssel und Prüfprotokolle auf Ihrem Computer hält, in einem gewählten Ordner arbeitet und vor sensiblen Aktionen nachfragt, mit Ihrem eigenen API-Schlüssel oder Ollama. Das jüngste Update des Herstellers stam
+- [Kruvo-Website](https://kruvo.ai) — Startseite sowie Download-, Preis-, Dokumentations-, Sicherheits-, Erweiterungs-, Evolution- und Anwendungsfall-Seiten, gelesen am 22. Dezember 2026.
+- [Kruvo-Changelog](https://kruvo.ai/changelog), [Datenschutzerklärung](https://kruvo.ai/privacy) und [Nutzungsbedingungen](https://kruvo.ai/terms) — Versionshinweise bis 0.3.16, Datenverarbeitung, Cloud-Relays und Lizenzformulierung, gelesen am 22. Dezember 2026.
+- [Kruvo-Releases auf GitHub](https://github.com/pvaz/kruvo-releases/releases) — Veröffentlichungsdaten, Dateien und Hinweise zu 0.3.0 bis 0.3.16 sowie die Angabe, dass der Quellcode privat ist, gelesen am 22. Dezember 2026.
+- [BexoCORP](https://bexocorp.com) — die in der Kruvo-Fußzeile genannte Muttergesellschaft; sie gibt an, ihr Team sitze in Porto, Portugal (gelesen am 22. Dezember 2026).
+- [OpenWork-Rezension](/de/power-local-llm/openwork-review) — eine Open-Source-Desktop-App, in der KI-Agenten mit Ihren eigenen Dateien arbeiten.
+- [Rowboat-Rezension](/de/power-local-llm/rowboat-review) — ein Open-Source-KI-Kollege mit lokalem Wissensgraphen.
+- Reseña de Kruvo: compañero de IA para Windows, Mac, Linux
+- Kruvo es una aplicación de escritorio para Windows, macOS y Linux de BexoCORP que, según sus propias páginas, trabaja en una carpeta que eliges con tu propia clave de un proveedor de modelos o con Ollama, se conecta a herramientas como GitHub, Slack y Gmail, y pide aprobación antes de las acciones s
+- Reseña de Kruvo: compañero de IA para Windows, macOS y Linux que trabaja en tu carpeta con tu clave API u Ollama y pregunta antes. Precio, requisitos.
+- Reseña de Kruvo: compañero de IA de escritorio local-first para Windows, macOS y Linux con reglas de aprobación. Requisitos, planes, versión 0.3.16 y lo no confirmado.
+- Usuarios de Windows, Mac y Linux que quieren saber qué necesita Kruvo, cuánto cuesta, adónde van sus datos, cómo funcionan sus reglas de aprobación y qué afirmaciones dejan sin confirmar las fuentes.
+- agente de ia de escritorio windows macos linux
+- Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
+- **Kruvo (0.3.16, 13 de noviembre de 2026) es una app de escritorio de código cerrado, gratuita para empezar, para Windows, macOS y Linux; según su desarrollador, trabaja en una carpeta elegida con tu clave de API u Ollama y pregunta antes de acciones sensibles.** PromptQuorum no la probó.
+- Un PC de 64 bits con Windows 10 22H2 o Windows 11, un Mac con macOS 13.5 o posterior, o un PC Linux x86_64 (glibc 2.35+ y WebKitGTK 4.1), además de un modelo: una clave API de un proveedor compatible u Ollama en un equipo adecuado. Los costes del modelo van aparte.
+- Lo que las fuentes dejan abierto
+- Kruvo es una aplicación de escritorio para Windows, macOS y Linux en la que un modelo que tú eliges trabaja en una carpeta y en herramientas conectadas, con reglas de aprobación y un registro de auditoría local.
+- Mantenimiento: GitHub muestra versiones de la 0.3.0 (18 de septiembre) a la 0.3.16 (13 de noviembre de 2026; Linux, 14 de noviembre); no se aplica aviso de proyecto abandonado.
+- Versiones: la página de descarga, el registro de cambios, la página de inicio y la versión «Latest» de GitHub indican la 0.3.16; las capturas y la guía de uso del ordenador del sitio se refieren a una aplicación 0.3.4.
+- Firma: los instaladores de Windows no están firmados, las compilaciones de Mac no están notarizadas y los paquetes de Linux no están firmados con GPG; se publican sumas SHA-256.
+- Base: el sitio, las notas de versión y GitHub del fabricante, leídos el 22 de diciembre de 2026, sin prueba práctica.
+- El modo Work se ejecuta en una carpeta con archivos, terminal y conectores; el modo Chat responde sin herramientas. La aplicación también ofrece proyectos con sus propias carpetas, una lista de tareas personal, memoria local, compañeros locales integrados (personas especializadas) y una interfaz en 
+- **Kruvo se descarga directamente de su propio sitio web para Windows, macOS y Linux; los mismos archivos están en GitHub Releases.**
+- Linux x86_64 (.AppImage, .deb, .rpm)
+- [Página de descarga](https://kruvo.ai/download)
+- Versión leída: 0.3.16, indicada por la página de descarga, el registro de cambios, la página de inicio y la versión «Latest» de GitHub. La página de descarga fecha los archivos de Windows y Mac el 13 de noviembre de 2026 y los de Linux el 14 de noviembre de 2026 (leída el 22 de diciembre de 2026). E
+- **Kruvo necesita Windows 10 22H2 o Windows 11 (64 bits), macOS 13.5 o posterior, o Linux x86_64 con glibc 2.35+ y WebKitGTK 4.1, y un modelo: una clave API de proveedor compatible u Ollama.**
+- x86_64, glibc 2.35+, WebKitGTK 4.1 (Ubuntu 22.04+)
+- .exe 96,5 MB; .msi 124,3 MB
+- .dmg 157,6 MB (Apple Silicon) o 161,6 MB (Intel)
+- AppImage 224,4 MB; .deb 160,3 MB; .rpm 160,5 MB
+- Las fuentes no dan cifras de RAM ni de disco; un modelo de Ollama necesita un «equipo adecuado» para su propio tamaño. En Linux, según la página de descarga, no están disponibles la entrada de voz, el mantener activo el equipo ni el control de aplicaciones de escritorio. El uso del modelo lo factura
+- 15 € al mes o 144 € al año
+- Leído en la página de precios el 22 de diciembre de 2026, con precios en euros según el sitio. La página dice que la aplicación local tiene las mismas capacidades en los cuatro planes, que los niveles de pago cubren conexiones gestionadas y licencias de equipo, y que no hay compra de autoservicio ni
+- **Equipos y varios ordenadores.** Desde la 0.3.16: varios compañeros por ordenador, equipos con responsables de hasta cuatro niveles y planes que asignan pasos a ordenadores con la misma cuenta. Cada plan, y cada elemento para otro ordenador, se ejecuta solo tras tu aprobación.
+- Los modelos alojados y los servicios conectados reciben los datos necesarios para sus peticiones, y las capturas de pantalla del trabajo en el navegador van a tu proveedor de modelos. Con los relés opcionales de Slack y GitHub, Kruvo Cloud procesa el contenido de los mensajes en tránsito y guarda el
+- **Usuarios de Windows, Mac y Linux con su propia clave API u Ollama** que quieren un agente que trabaje en archivos y herramientas conectadas.
+- Lo que las fuentes dejan abierto
+- **Código y licencia.** El código fuente es privado y el repositorio de versiones no muestra licencia, por lo que no se puede inspeccionar el código; los términos dicen que el software es «owned or licensed by Kruvo unless an included component states otherwise in its accompanying license».
+- **Equipos entre ordenadores.** Las notas de la 0.3.16 dicen que una ejecución real entre dos ordenadores a través del relé de producción aún no está cualificada; PromptQuorum no probó los equipos ni el relé.
+- **Datos de la empresa.** La política de privacidad y los términos de Kruvo no nombran entidad jurídica, dirección ni país. El pie de página de Kruvo dice «Part of BexoCORP»; bexocorp.com indica que su equipo está en Oporto, Portugal, y no nombra ninguna entidad jurídica.
+- **iPhone e iPad.** Las notas de la 0.3.13 mencionan compatibilidad con una aplicación para iPhone/iPad en TestFlight; las páginas del sitio leídas no dicen nada de una aplicación móvil, y PromptQuorum no la probó.
+- [OpenWork](/es/power-local-llm/openwork-review)
+- Gratis / MIT (app de escritorio)
+- App de escritorio de código abierto en la que agentes de IA trabajan con tus propios archivos
+- [Rowboat](/es/power-local-llm/rowboat-review)
+- Compañero de IA de código abierto con un grafo de conocimiento local en Markdown
+- ¿Cuál es la versión actual?
+- La página de descarga, el registro de cambios, la página de inicio y la versión «Latest» de GitHub indican la 0.3.16 (13 de noviembre de 2026; archivos de Linux añadidos el 14 de noviembre). Las capturas y la guía de uso del ordenador del sitio se refieren a una aplicación 0.3.4; consulta las notas 
+- ¿Funciona Kruvo en Linux?
+- Según la página de descarga, la versión 0.3.16 tiene paquetes x86_64 AppImage, .deb y .rpm que necesitan glibc 2.35+ y WebKitGTK 4.1; la entrada de voz, el mantener activo el equipo y el control de aplicaciones de escritorio no están disponibles allí. Los paquetes no están firmados con GPG, así que 
+- ¿Pueden trabajar juntos varios ordenadores?
+- Según el fabricante, desde la 0.3.16 los ordenadores con la misma cuenta de Kruvo pueden compartir un plan que asigna pasos a compañeros en distintos ordenadores, y los pasos y resultados pasan por el relé de Kruvo Cloud. Cada plan se ejecuta solo tras tu aprobación. Las notas de versión dicen que u
+- Según la página de precios, la aplicación local es gratuita en el plan Free y tiene las mismas capacidades en los cuatro planes; Pro, Team y Enterprise son niveles de servicio que se acuerdan por contacto (los precios en euros indicados están en la sección Precio). El uso del modelo lo factura apart
+- Las notas de la 0.3.13 dicen que la compilación es compatible con la aplicación para iPhone/iPad disponible en TestFlight, mientras que las páginas del sitio leídas el 22 de diciembre de 2026 no mencionan una aplicación móvil (un pie de captura dice «not a mobile app»). PromptQuorum no probó la apli
+- Kruvo es un agente de escritorio gratuito para empezar que, según el fabricante, mantiene conversaciones, claves y registros de auditoría en tu ordenador, trabaja en una carpeta que eliges y pregunta antes de las acciones sensibles, con tu propia clave API u Ollama. Su última actualización es del 14
+- [Sitio web de Kruvo](https://kruvo.ai) — páginas de inicio, descarga, precios, documentación, seguridad, extensión, evolución y casos de uso, leídas el 22 de diciembre de 2026.
+- [Registro de cambios de Kruvo](https://kruvo.ai/changelog), [política de privacidad](https://kruvo.ai/privacy) y [términos](https://kruvo.ai/terms) — notas de versión hasta la 0.3.16, tratamiento de datos, relés en la nube y texto de licencia, leídos el 22 de diciembre de 2026.
+- [Versiones de Kruvo en GitHub](https://github.com/pvaz/kruvo-releases/releases) — fechas de publicación, archivos y notas de las versiones 0.3.0 a 0.3.16, y la indicación de que el código fuente es privado, leídos el 22 de diciembre de 2026.
+- [BexoCORP](https://bexocorp.com) — la empresa matriz que nombra el pie de página de Kruvo; indica que su equipo está en Oporto, Portugal (leído el 22 de diciembre de 2026).
+- [Reseña de OpenWork](/es/power-local-llm/openwork-review) — una aplicación de escritorio de código abierto en la que agentes de IA trabajan con tus propios archivos.
+- [Reseña de Rowboat](/es/power-local-llm/rowboat-review) — un compañero de IA de código abierto con un grafo de conocimiento local.
+- Avis sur Kruvo : un collègue IA de bureau qui demande avant d’agir
+- Avis sur Kruvo : collègue IA de bureau Windows, Mac, Linux
+- Kruvo est une application de bureau pour Windows, macOS et Linux, éditée par BexoCORP, qui, selon ses propres pages, travaille dans un dossier de votre choix avec votre propre clé d’un fournisseur de modèles ou avec Ollama, se connecte à des outils comme GitHub, Slack et Gmail, et demande une approb
+- Avis sur Kruvo : collègue IA pour Windows, macOS et Linux qui travaille dans votre dossier avec votre clé API ou Ollama et demande avant d’agir.
+- Avis sur Kruvo : collègue IA de bureau local-first pour Windows, macOS et Linux avec règles d’approbation. Prérequis, offres, version 0.3.16 et points non confirmés.
+- Utilisateurs de Windows, de Mac et de Linux qui veulent savoir ce dont Kruvo a besoin, ce qu’il coûte, où vont leurs données, comment fonctionnent ses règles d’approbation et quelles affirmations les sources laissent non confirmées.
+- agent ia de bureau windows macos linux
+- Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
+- **Kruvo (0.3.16, 13 novembre 2026) est une application de bureau à code fermé, gratuite au départ, pour Windows, macOS et Linux ; selon l’éditeur, elle travaille dans un dossier choisi avec votre clé API ou Ollama et demande avant les actions sensibles.** PromptQuorum ne l\’a pas testée.
+- Un PC 64 bits sous Windows 10 22H2 ou Windows 11, un Mac sous macOS 13.5 ou plus récent, ou un PC Linux x86_64 (glibc 2.35+ et WebKitGTK 4.1), plus un modèle : une clé API de fournisseur prise en charge ou Ollama sur un matériel adapté. Les coûts du modèle sont à part.
+- Ce que les sources laissent ouvert
+- Kruvo est une application de bureau pour Windows, macOS et Linux où un modèle de votre choix travaille dans un dossier et des outils connectés, avec des règles d’approbation et un journal d’audit local.
+- Maintenance : GitHub affiche des versions de la 0.3.0 le 18 septembre à la 0.3.16 le 13 novembre 2026 (paquets Linux ajoutés le 14 novembre) ; aucun avertissement de projet abandonné ne s’applique donc.
+- Versions : la page de téléchargement, le journal des modifications, la page d’accueil et la version « Latest » de GitHub indiquent toutes la 0.3.16 ; les captures et le guide d’usage de l’ordinateur du site renvoient à une application 0.3.4.
+- Signature : les installateurs Windows ne sont pas signés, les builds Mac ne sont pas notariés et les paquets Linux ne sont pas signés GPG ; des sommes SHA-256 sont publiées.
+- Base : le site, les notes de version et GitHub de l’éditeur, lus le 22 décembre 2026, sans test pratique.
+- Le mode Work s’exécute dans un dossier avec fichiers, terminal et connecteurs ; le mode Chat répond sans outils. L’application propose aussi des projets avec leurs propres dossiers, une liste de tâches personnelle, une mémoire locale, des collègues locaux intégrés (personas spécialisés) et une inter
+- **Kruvo se télécharge directement depuis son propre site pour Windows, macOS et Linux ; les mêmes fichiers sont sur GitHub Releases.**
+- Linux x86_64 (.AppImage, .deb, .rpm)
+- [Page de téléchargement](https://kruvo.ai/download)
+- Version lue : 0.3.16, indiquée par la page de téléchargement, le journal des modifications, la page d’accueil et la version « Latest » de GitHub. La page de téléchargement date les fichiers Windows et Mac du 13 novembre 2026 et les fichiers Linux du 14 novembre 2026 (lue le 22 décembre 2026). Le « 0
+- **Kruvo exige Windows 10 22H2 ou Windows 11 (64 bits), macOS 13.5 ou plus récent, ou Linux x86_64 avec glibc 2.35+ et WebKitGTK 4.1, et un modèle : une clé API de fournisseur prise en charge ou Ollama.**
+- x86_64, glibc 2.35+, WebKitGTK 4.1 (Ubuntu 22.04+)
+- .exe 96,5 Mo ; .msi 124,3 Mo
+- .dmg 157,6 Mo (Apple Silicon) ou 161,6 Mo (Intel)
+- AppImage 224,4 Mo ; .deb 160,3 Mo ; .rpm 160,5 Mo
+- Les sources ne donnent aucun chiffre de RAM ni de disque ; un modèle Ollama demande un « matériel adapté » à sa propre taille. Sous Linux, la page de téléchargement indique que la saisie vocale, le maintien en éveil et le contrôle des applications de bureau ne sont pas disponibles. L’usage du modèle
+- Relevé sur la page des tarifs le 22 décembre 2026, prix en euros selon le site. La page indique que l’application locale offre les mêmes capacités dans les quatre offres, que les niveaux payants couvrent des connexions gérées et des licences d’équipe, et qu’il n’y a ni paiement en libre-service ni e
+- **Équipes et plusieurs ordinateurs.** Depuis la 0.3.16 : plusieurs collègues par ordinateur, des équipes avec des responsables sur quatre niveaux au plus et des plans qui attribuent des étapes à des ordinateurs connectés au même compte. Chaque plan, et chaque élément destiné à un autre ordinateur, n
+- Les modèles hébergés et les services connectés reçoivent les données nécessaires à leurs requêtes, et les captures d’écran prises pendant le travail dans le navigateur vont à votre fournisseur de modèles. Avec les relais Slack et GitHub facultatifs, Kruvo Cloud traite le contenu des messages en tran
+- **Utilisateurs de Windows, de Mac et de Linux ayant leur propre clé API ou Ollama** qui veulent un agent travaillant dans des fichiers et des outils connectés.
+- Ce que les sources laissent ouvert
+- **Code et licence.** Le code source est privé et le dépôt des versions n’affiche aucune licence ; le code ne peut donc pas être inspecté. Les conditions disent que le logiciel est « owned or licensed by Kruvo unless an included component states otherwise in its accompanying license ».
+- **Équipes entre ordinateurs.** Les notes de la 0.3.16 disent qu’une exécution réelle entre deux ordinateurs via le relais de production n’est pas encore qualifiée ; PromptQuorum n’a testé ni les équipes ni le relais.
+- **Informations sur l’entreprise.** La politique de confidentialité et les conditions de Kruvo ne nomment ni entité juridique, ni adresse, ni pays. Le pied de page de Kruvo indique « Part of BexoCORP » ; bexocorp.com indique que son équipe est à Porto, au Portugal, et ne nomme aucune entité juridique
+- **iPhone et iPad.** Les notes de la 0.3.13 mentionnent la compatibilité avec une application iPhone/iPad sur TestFlight ; les pages du site lues ne disent rien d’une application mobile, et PromptQuorum ne l’a pas testée.
+- [OpenWork](/fr/power-local-llm/openwork-review)
+- Gratuit / MIT (application de bureau)
+- Application de bureau open source où des agents IA travaillent sur vos propres fichiers
+- [Rowboat](/fr/power-local-llm/rowboat-review)
+- Collègue IA open source avec un graphe de connaissances local en Markdown
+- Quelle est la version actuelle ?
+- La page de téléchargement, le journal des modifications, la page d’accueil et la version « Latest » de GitHub indiquent toutes la 0.3.16 (13 novembre 2026 ; fichiers Linux ajoutés le 14 novembre). Les captures et le guide d’usage de l’ordinateur du site renvoient à une application 0.3.4 ; consultez 
+- Kruvo fonctionne-t-il sous Linux ?
+- Selon la page de téléchargement, la version 0.3.16 propose des paquets x86_64 AppImage, .deb et .rpm qui demandent glibc 2.35+ et WebKitGTK 4.1 ; la saisie vocale, le maintien en éveil et le contrôle des applications de bureau n’y sont pas disponibles. Les paquets ne sont pas signés GPG, donc la pag
+- Plusieurs ordinateurs peuvent-ils travailler ensemble ?
+- Selon l’éditeur, depuis la 0.3.16, les ordinateurs connectés au même compte Kruvo peuvent partager un plan qui attribue des étapes à des collègues sur différents ordinateurs, et les étapes et résultats transitent par le relais Kruvo Cloud. Chaque plan ne s’exécute qu’après votre approbation. Les not
+- Selon la page des tarifs, l’application locale est gratuite dans l’offre Free et offre les mêmes capacités dans les quatre offres ; Pro, Team et Enterprise sont des niveaux de service convenus sur demande (les prix en euros indiqués figurent dans la section Tarif). L’usage du modèle est facturé à pa
+- Les notes de la 0.3.13 indiquent que le build est compatible avec l’application iPhone/iPad disponible sur TestFlight, alors que les pages du site lues le 22 décembre 2026 ne mentionnent aucune application mobile (une légende de capture dit « not a mobile app »). PromptQuorum n’a pas testé l’applica
+- Kruvo est un agent de bureau gratuit au départ qui, selon l’éditeur, garde conversations, clés et journaux d’audit sur votre ordinateur, travaille dans un dossier de votre choix et demande avant les actions sensibles, avec votre propre clé API ou Ollama. Sa dernière mise à jour date du 14 novembre 2
+- [Site de Kruvo](https://kruvo.ai) — pages d’accueil, téléchargement, tarifs, documentation, sécurité, extension, évolution et cas d’usage, lues le 22 décembre 2026.
+- [Journal des modifications de Kruvo](https://kruvo.ai/changelog), [politique de confidentialité](https://kruvo.ai/privacy) et [conditions](https://kruvo.ai/terms) — notes de version jusqu’à la 0.3.16, traitement des données, relais cloud et formulation de la licence, lus le 22 décembre 2026.
+- [Versions de Kruvo sur GitHub](https://github.com/pvaz/kruvo-releases/releases) — dates de publication, fichiers et notes des versions 0.3.0 à 0.3.16, et mention que le code source est privé, lues le 22 décembre 2026.
+- [BexoCORP](https://bexocorp.com) — la maison mère nommée dans le pied de page de Kruvo ; elle indique que son équipe est à Porto, au Portugal (lu le 22 décembre 2026).
+- [Avis sur Coil](/fr/power-local-llm/coil-review) — un harnais d’agent pour Mac avec modèles sur l’appareil et reçus de routage.
+- [Avis sur Open Interpreter](/fr/power-local-llm/open-interpreter-review) — un agent open source qui exécute du code sur votre ordinateur.
+- [Avis sur Agent Zero](/fr/power-local-llm/agent-zero-review) — un agent autonome minimaliste avec capacité de codage.
+- [Avis sur OpenWork](/fr/power-local-llm/openwork-review) — une application de bureau open source où des agents IA travaillent sur vos propres fichiers.
+- [Avis sur Rowboat](/fr/power-local-llm/rowboat-review) — un collègue IA open source avec un graphe de connaissances local.
+- Kruvoレビュー：3OS対応のデスクトップAIコワーカー
+- Kruvoは、BexoCORPが提供するWindows・macOS・Linux向けのデスクトップアプリです。公式ページによると、選んだフォルダで自分のモデル提供元のAPIキーまたはOllamaを使って作業し、GitHub・Slack・Gmailなどのツールと連携し、機微な操作の前に承認を求めます。このレビューは、提供元のWebサイト、リリースノート、GitHubのリリース用リポジトリ（2026年12月22日に読み取り）を読み、Linuxパッケージとコワーカーのチームを加えたバージョン0.3.16を扱い、情報源で確認できなかった点を挙げます。PromptQuorumはこのアプリをインストールも検
+- Kruvoレビュー：自分のAPIキーまたはOllamaでフォルダ内を作業し、実行前に確認するWindows・macOS・Linux向けAIコワーカー。料金・必要環境・未確認点を整理。
+- Kruvoレビュー：承認ルールを備えたWindows・macOS・Linux向けローカルファーストAIコワーカー。必要環境、プラン、バージョン0.3.16、未確認点。
+- Kruvoに何が必要か、いくらかかるか、データがどこへ行くか、承認ルールがどう働くか、情報源が確認していない点は何かを知りたいWindows・Mac・Linuxユーザー。
+- デスクトップ aiエージェント windows macos linux
+- Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
+- **Kruvo（バージョン0.3.16、2026年11月13日公開）は、無料で始められるクローズドソースのWindows・macOS・Linux向けデスクトップアプリで、提供元によると、選んだフォルダで自分のモデル提供元のキーまたはOllamaを使って作業し、機微な操作の前に確認します。** このレビューの動作とプライバシーに関する記述はすべて提供元のページとリリースノートに基づいており、PromptQuorumはインストールも検証もしていません。
+- 64ビット版のWindows 10 22H2またはWindows 11、macOS 13.5以降のMac、またはx86_64のLinux PC（glibc 2.35以降とWebKitGTK 4.1）に加えて、モデルが必要です。対応するモデル提供元のAPIキー、または適切なハードウェア上のOllamaを使います。モデルの利用料は別です。
+- Kruvoは、自分で選んだモデルがフォルダと連携ツールで作業するWindows・macOS・Linux向けデスクトップアプリで、承認ルールとローカルの監査記録を備えています。
+- メンテナンス：GitHubには9月18日の0.3.0から2026年11月13日の0.3.16までのリリースがあり（Linuxパッケージは11月14日に追加）、プロジェクト停止の警告は該当しません。
+- ライセンス：クローズドソース。リリース用リポジトリは、製品のソースがプライベートリポジトリにあると説明しています。
+- バージョン：ダウンロードページ、変更履歴、トップページ、GitHubの「Latest」リリースはいずれも0.3.16と記載。サイトのスクリーンショットとコンピューター操作ガイドは0.3.4のアプリを指します。
+- 署名：Windowsのインストーラーはコード署名なし、Macのビルドは公証なし、LinuxパッケージはGPG署名なしです。SHA-256チェックサムは公開されています。
+- 根拠：提供元のサイト、リリースノート、GitHub（2026年12月22日に読み取り）。実機での検証はしていません。
+- Workモードはファイル・ターミナル・コネクターを使ってフォルダ内で動き、Chatモードはツールなしで回答します。独自のフォルダを持つプロジェクト、個人用タスクリスト、ローカルメモリ、組み込みのローカルコワーカー（専門ペルソナ）、8言語のインターフェースもあります。ローカルでの作業にKruvoアカウントは不要です。 バージョン0.3.16（2026年11月13日）では、1台のコンピューターに複数のコワーカー、最大4階層のマネージャー付きチーム、同じKruvoアカウントでサインインしたコンピューター間で、承認後に手順を分担するプランが加わりました。
+- **KruvoはWindows・macOS・Linux向けに公式サイトから直接ダウンロードでき、同じファイルがGitHub Releasesにもあります。**
+- Linux x86_64（.AppImage、.deb、.rpm）
+- [ダウンロードページ](https://kruvo.ai/download)
+- 読み取ったバージョン：0.3.16。ダウンロードページ、変更履歴、トップページ、GitHubの「Latest」リリースがいずれも示しています。ダウンロードページはWindowsとMacのファイルを2026年11月13日、Linuxのファイルを2026年11月14日としています（2026年12月22日に読み取り）。サイトの「0.3.4」は、スクリーンショットとコンピューター操作ガイドの作成に使われたアプリのバージョンを指します。Windowsのインストーラーはコード署名がなく、Macのビルドは公証されておらず、LinuxパッケージはGPG署名がないため、WindowsのSmartScreenやm
+- **Kruvoには、Windows 10 22H2またはWindows 11（64ビット）、macOS 13.5以降、またはglibc 2.35以降とWebKitGTK 4.1を備えたx86_64のLinuxと、対応するモデル提供元のAPIキーまたはOllamaが必要です。**
+- x86_64、glibc 2.35以降、WebKitGTK 4.1（Ubuntu 22.04以降）
+- .exe 96.5 MB、.msi 124.3 MB
+- .dmg 157.6 MB（Apple Silicon）または161.6 MB（Intel）
+- AppImage 224.4 MB、.deb 160.3 MB、.rpm 160.5 MB
+- 情報源にRAMやディスクの数値はなく、Ollamaのモデルにはそのサイズに応じた「適切なハードウェア」が必要とされています。ダウンロードページによると、Linuxでは音声入力、スリープ防止、デスクトップアプリの操作は使えません。モデルの利用料は提供元が請求し、Kruvoのプランとは別です。
+- 2026年12月22日に料金ページから読み取りました。価格はサイトの表示に従いユーロです。ページによると、ローカルアプリの機能は4プランすべてで同じで、有料階層は管理型接続とチームライセンスを対象とし、セルフサービスの購入手続きや試用の約束はありません。Kruvoにはモデル提供元のクレジットは含まれません。
+- **チームと複数のコンピューター。** 0.3.16以降：1台に複数のコワーカー、最大4階層のマネージャー付きチーム、同じアカウントでサインインしたコンピューターに手順を割り当てるプラン。各プランと、別のコンピューター宛ての各項目は、承認した後にのみ実行されます。
+- ホスト型モデルや連携サービスには、リクエストに必要なデータが送られ、ブラウザー作業中のスクリーンショットはモデル提供元に送られます。任意のSlack・GitHubリレーを使うと、Kruvo Cloudがメッセージ内容を転送中に処理し、アカウント・プラン・請求の状態と仲介されたOAuthトークンを保存します。ポリシーによると、ローカルの会話・ファイル・モデルのキーは自動ではアップロードされません。 PromptQuorumは2026年12月22日にポリシーを読み取りました。ポリシーはバージョン0.3.16より前のもので、トップページはコンピューター間の作業では手順と結果がKruvo Cloudの
+- **自分のAPIキーまたはOllamaを持つWindows・Mac・Linuxユーザー**で、ファイルや連携ツールで作業するエージェントが欲しい人。
+- **コードとライセンス。** ソースはプライベートで、リリース用リポジトリにライセンスも示されていないため、コードは確認できません。利用規約は、ソフトウェアは「owned or licensed by Kruvo unless an included component states otherwise in its accompanying license」と述べています。
+- **コンピューター間のチーム。** 0.3.16のノートは、本番リレーを通した2台のコンピューターでの実運用はまだ認定されていないと述べています。PromptQuorumはチーム機能もリレーも検証していません。
+- **会社の情報。** Kruvoのプライバシーポリシーと利用規約は、法人名・住所・国を示していません。Kruvoのフッターには「Part of BexoCORP」とあり、bexocorp.comはチームがポルトガルのポルトにいると述べていますが、法人名は示していません。
+- **iPhoneとiPad。** 0.3.13のノートはTestFlightのiPhone/iPadアプリとの互換性に触れていますが、読み取ったWebサイトのページにモバイルアプリの記載はなく、PromptQuorumも検証していません。
+- [OpenWork](/ja/power-local-llm/openwork-review)
+- AIエージェントが自分のファイルで作業するオープンソースのデスクトップアプリ
+- [Rowboat](/ja/power-local-llm/rowboat-review)
+- ローカルのMarkdown知識グラフを保つオープンソースのAIコワーカー
+- ダウンロードページ、変更履歴、トップページ、GitHubの「Latest」リリースはいずれも0.3.16（2026年11月13日、Linuxのファイルは11月14日に追加）と記載しています。サイトのスクリーンショットとコンピューター操作ガイドは0.3.4のアプリを指すため、インストールするビルドのリリースノートを確認してください。
+- ダウンロードページによると、バージョン0.3.16にはx86_64のAppImage・.deb・.rpmがあり、glibc 2.35以降とWebKitGTK 4.1が必要です。音声入力、スリープ防止、デスクトップアプリの操作は使えません。パッケージはGPG署名がないため、ページはSHA-256チェックサムの検証を案内しています。PromptQuorumはインストールしていません。
+- 提供元によると、0.3.16以降は、同じKruvoアカウントでサインインしたコンピューターが、別のコンピューター上のコワーカーに手順を割り当てるプランを共有でき、手順と結果はKruvo Cloudのリレーを通ります。各プランは承認した後にのみ実行されます。リリースノートは、本番リレーを通した2台での実運用はまだ認定されていないと述べています。
+- 料金ページによると、ローカルアプリはFreeプランで無料で、機能は4プランすべてで同じです。Pro・Team・Enterpriseは問い合わせベースのサービス階層です（ユーロの掲載価格は料金の項を参照）。モデルの利用料はモデル提供元が別に請求するか、Ollamaで動かします。
+- 0.3.13のノートは、このビルドがTestFlightのiPhone/iPadアプリと互換だと述べていますが、2026年12月22日に読み取ったWebサイトのページにモバイルアプリの記載はありません（スクリーンショットの説明に「not a mobile app」とあります）。PromptQuorumはTestFlightのアプリを検証していません。
+- Kruvoは、提供元によると会話・キー・監査記録を自分のコンピューターに置き、選んだフォルダで作業し、機微な操作の前に確認する、無料で始められるデスクトップエージェントで、自分のAPIキーまたはOllamaで動かします。提供元の最新の更新は2026年11月14日（Linuxパッケージとコワーカーのチームを加えたバージョン0.3.16）で、SHA-256チェックサムと2026年10月3日付のプライバシーポリシーが公開されています。一方で、クローズドソースで、インストーラーはコード署名・公証・GPG署名がなく、リリース履歴は2026年9月18日に始まったばかりで、プライバシーポリシーはコンピュータ
+- [Kruvo公式サイト](https://kruvo.ai) — トップ、ダウンロード、料金、ドキュメント、セキュリティ、拡張機能、進化、ユースケースの各ページ（2026年12月22日に読み取り）。
+- [Kruvoの変更履歴](https://kruvo.ai/changelog)、[プライバシーポリシー](https://kruvo.ai/privacy)、[利用規約](https://kruvo.ai/terms) — 0.3.16までのリリースノート、データの扱い、クラウドリレー、ライセンスの文言（2026年12月22日に読み取り）。
+- [GitHubのKruvoリリース](https://github.com/pvaz/kruvo-releases/releases) — 0.3.0から0.3.16までの公開日・ファイル・ノートと、ソースがプライベートである旨（2026年12月22日に読み取り）。
+- [BexoCORP](https://bexocorp.com) — Kruvoのフッターに記載された親会社。チームがポルトガルのポルトにいると述べています（2026年12月22日に読み取り）。
+- [OpenWorkレビュー](/ja/power-local-llm/openwork-review) — AIエージェントが自分のファイルで作業するオープンソースのデスクトップアプリ。
+- [Rowboatレビュー](/ja/power-local-llm/rowboat-review) — ローカルの知識グラフを保つオープンソースのAIコワーカー。
+- Análise do Kruvo: colega de IA para Windows, Mac e Linux
+- O Kruvo é um aplicativo de desktop para Windows, macOS e Linux da BexoCORP que, segundo suas próprias páginas, trabalha em uma pasta que você escolhe com a sua chave de um provedor de modelos ou com o Ollama, conecta-se a ferramentas como GitHub, Slack e Gmail e pede aprovação antes de ações sensíve
+- Análise do Kruvo: colega de IA para Windows, macOS e Linux que trabalha na sua pasta com chave de API ou Ollama e pergunta antes. Preço, requisitos.
+- Análise do Kruvo: colega de IA local-first para desktop (Windows, macOS e Linux) com regras de aprovação. Requisitos, planos, versão 0.3.16 e o que não foi confirmado.
+- Usuários de Windows, Mac e Linux que querem saber o que o Kruvo exige, quanto custa, para onde vão seus dados, como funcionam as regras de aprovação e quais afirmações as fontes deixam sem confirmação.
+- agente de ia desktop windows macos linux
+- Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
+- **Kruvo (0.3.16, 13 de novembro de 2026) é um app de desktop de código fechado, gratuito para começar, para Windows, macOS e Linux; segundo o desenvolvedor, trabalha em uma pasta escolhida com sua chave de API ou Ollama e pergunta antes de ações sensíveis.** A PromptQuorum não o testou.
+- Um PC de 64 bits com Windows 10 22H2 ou Windows 11, um Mac com macOS 13.5 ou mais recente, ou um PC Linux x86_64 (glibc 2.35+ e WebKitGTK 4.1), além de um modelo: uma chave de API de um provedor compatível ou o Ollama em hardware adequado. Os custos do modelo são à parte.
+- O que as fontes deixam em aberto
+- O Kruvo é um app de desktop para Windows, macOS e Linux em que um modelo que você escolhe trabalha em uma pasta e em ferramentas conectadas, com regras de aprovação e registro de auditoria local.
+- Manutenção: o GitHub mostra versões da 0.3.0 em 18 de setembro até a 0.3.16 em 13 de novembro de 2026 (pacotes para Linux acrescentados em 14 de novembro); por isso nenhum aviso de projeto abandonado se aplica.
+- Versões: a página de download, o registro de alterações, a página inicial e o release “Latest” do GitHub listam a 0.3.16; as capturas de tela e o guia de uso do computador do site citam um app 0.3.4.
+- Assinatura: os instaladores do Windows não têm assinatura de código, os builds do Mac não são notarizados e os pacotes do Linux não têm assinatura GPG; somas SHA-256 são publicadas.
+- Base: site, notas de versão e GitHub do fabricante, lidos em 22 de dezembro de 2026, sem teste prático.
+- O modo Work roda em uma pasta com arquivos, terminal e conectores; o modo Chat responde sem ferramentas. O app também oferece projetos com pastas próprias, uma lista de tarefas pessoal, memória local, colegas locais integrados (personas especializadas) e uma interface em oito idiomas. O trabalho loc
+- **O Kruvo é baixado direto do próprio site para Windows, macOS e Linux; os mesmos arquivos estão no GitHub Releases.**
+- [Página de download](https://kruvo.ai/pt/download)
+- [Página de download](https://kruvo.ai/pt/download)
+- Linux x86_64 (.AppImage, .deb, .rpm)
+- [Página de download](https://kruvo.ai/pt/download)
+- [kruvo.ai](https://kruvo.ai/pt/)
+- [kruvo.ai/pt/privacy](https://kruvo.ai/pt/privacy)
+- Versão lida: 0.3.16, listada pela página de download, pelo registro de alterações, pela página inicial e pelo release “Latest” do GitHub. A página de download data os arquivos do Windows e do Mac de 13 de novembro de 2026 e os do Linux de 14 de novembro de 2026 (lida em 22 de dezembro de 2026). O “0
+- **O Kruvo exige Windows 10 22H2 ou Windows 11 (64 bits), macOS 13.5 ou mais recente, ou Linux x86_64 com glibc 2.35+ e WebKitGTK 4.1, e um modelo: uma chave de API de provedor compatível ou o Ollama.**
+- x86_64, glibc 2.35+, WebKitGTK 4.1 (Ubuntu 22.04+)
+- .exe 96,5 MB; .msi 124,3 MB
+- .dmg 157,6 MB (Apple Silicon) ou 161,6 MB (Intel)
+- AppImage 224,4 MB; .deb 160,3 MB; .rpm 160,5 MB
+- As fontes não dão números de RAM nem de disco; um modelo do Ollama precisa de “hardware adequado” ao seu próprio tamanho. No Linux, segundo a página de download, entrada de voz, manter o computador ativo e controle de apps de desktop não estão disponíveis. O uso do modelo é cobrado pelo provedor e é
+- Lido na página de preços em 22 de dezembro de 2026, com preços em euros conforme o site; os valores em reais não foram verificados. A página diz que o app local tem os mesmos recursos nos quatro planos, que os níveis pagos cobrem conexões gerenciadas e licenças de equipe e que não há compra por auto
+- **Equipes e vários computadores.** Desde a 0.3.16: vários colegas por computador, equipes com gerentes de até quatro níveis e planos que atribuem etapas a computadores com a mesma conta. Cada plano, e cada item para outro computador, só roda depois da sua aprovação.
+- Modelos hospedados e serviços conectados recebem os dados necessários para suas solicitações, e as capturas de tela do trabalho no navegador vão para o seu provedor de modelos. Com os relés opcionais de Slack e GitHub, o Kruvo Cloud processa o conteúdo das mensagens em trânsito e guarda o estado da 
+- **Usuários de Windows, Mac e Linux com chave de API própria ou Ollama** que querem um agente que trabalhe em arquivos e ferramentas conectadas.
+- O que as fontes deixam em aberto
+- **Código e licença.** O código-fonte é privado e o repositório de versões não mostra licença, então o código não pode ser inspecionado; os termos dizem que o software é “owned or licensed by Kruvo unless an included component states otherwise in its accompanying license”.
+- **Equipes entre computadores.** As notas da 0.3.16 dizem que uma execução real entre dois computadores pelo relé de produção ainda não foi qualificada; a PromptQuorum não testou as equipes nem o relé.
+- **Dados da empresa.** A política de privacidade e os termos do Kruvo não nomeiam entidade jurídica, endereço nem país. O rodapé do Kruvo diz “Part of BexoCORP”; o bexocorp.com informa que sua equipe fica no Porto, Portugal, e não nomeia nenhuma entidade jurídica.
+- **iPhone e iPad.** As notas da 0.3.13 mencionam compatibilidade com um app para iPhone/iPad no TestFlight; as páginas do site lidas não dizem nada sobre um app móvel, e a PromptQuorum não o testou.
+- [OpenWork](/pt/power-local-llm/openwork-review)
+- Grátis / MIT (app de desktop)
+- App de desktop de código aberto em que agentes de IA trabalham com seus próprios arquivos
+- [Rowboat](/pt/power-local-llm/rowboat-review)
+- Colega de IA de código aberto com um grafo de conhecimento local em Markdown
+- A página de download, o registro de alterações, a página inicial e o release “Latest” do GitHub listam a 0.3.16 (13 de novembro de 2026; arquivos do Linux acrescentados em 14 de novembro). As capturas de tela e o guia de uso do computador do site citam um app 0.3.4; confira as notas de versão do bui
+- Segundo a página de download, a versão 0.3.16 tem pacotes x86_64 AppImage, .deb e .rpm que exigem glibc 2.35+ e WebKitGTK 4.1; entrada de voz, manter o computador ativo e controle de apps de desktop não estão disponíveis lá. Os pacotes não têm assinatura GPG, então a página orienta verificar a soma 
+- Vários computadores podem trabalhar juntos?
+- Segundo o fabricante, desde a 0.3.16 computadores com a mesma conta do Kruvo podem compartilhar um plano que atribui etapas a colegas em computadores diferentes, e as etapas e os resultados passam pelo relé do Kruvo Cloud. Cada plano só roda depois da sua aprovação. As notas de versão dizem que uma 
+- Segundo a página de preços, o app local é gratuito no plano Free e tem os mesmos recursos nos quatro planos; Pro, Team e Enterprise são níveis de serviço combinados por contato (os preços em euros listados estão na seção Preço). O uso do modelo é cobrado à parte pelo seu provedor ou roda pelo Ollama
+- As notas da 0.3.13 dizem que o build é compatível com o app para iPhone/iPad disponível no TestFlight, enquanto as páginas do site lidas em 22 de dezembro de 2026 não mencionam um app móvel (uma legenda de captura diz “not a mobile app”). A PromptQuorum não testou o app do TestFlight.
+- O Kruvo é um agente de desktop gratuito para começar que, segundo o fabricante, mantém conversas, chaves e registros de auditoria no seu computador, trabalha em uma pasta que você escolhe e pergunta antes de ações sensíveis, com sua própria chave de API ou o Ollama. Sua última atualização é de 14 de
+- [Site do Kruvo](https://kruvo.ai/pt/) — páginas inicial, de download, preços, documentação, segurança, extensão, evolução e casos de uso, lidas em 22 de dezembro de 2026.
+- [Registro de alterações do Kruvo](https://kruvo.ai/pt/changelog), [política de privacidade](https://kruvo.ai/pt/privacy) e [termos](https://kruvo.ai/pt/terms) — notas de versão até a 0.3.16, tratamento de dados, relés na nuvem e texto de licença, lidos em 22 de dezembro de 2026.
+- [Versões do Kruvo no GitHub](https://github.com/pvaz/kruvo-releases/releases) — datas de publicação, arquivos e notas das versões 0.3.0 a 0.3.16, e a indicação de que o código-fonte é privado, lidas em 22 de dezembro de 2026.
+- [BexoCORP](https://bexocorp.com) — a controladora nomeada no rodapé do Kruvo; informa que sua equipe fica no Porto, Portugal (lido em 22 de dezembro de 2026).
+- [Análise do OpenWork](/pt/power-local-llm/openwork-review) — um app de desktop de código aberto em que agentes de IA trabalham com seus próprios arquivos.
+- [Análise do Rowboat](/pt/power-local-llm/rowboat-review) — um colega de IA de código aberto com um grafo de conhecimento local.
+- مراجعة Kruvo: زميل ذكاء اصطناعي لـ Windows وMac وLinux
+- Kruvo تطبيق مكتبي لأنظمة Windows وmacOS وLinux من BexoCORP، يعمل بحسب صفحاته الرسمية داخل مجلد تختاره باستخدام مفتاح API الخاص بك من مزوّد نماذج أو عبر Ollama، ويتصل بأدوات مثل GitHub وSlack وGmail، ويطلب الموافقة قبل الإجراءات الحساسة. تقرأ هذه المراجعة موقع الجهة المطوّرة وملاحظات الإصدار ومستودع 
+- مراجعة Kruvo: زميل ذكاء اصطناعي لأنظمة Windows وmacOS وLinux يعمل في مجلدك بمفتاح API أو Ollama ويسأل قبل التنفيذ. السعر والمتطلبات والنقاط المفتوحة.
+- مراجعة Kruvo: زميل ذكاء اصطناعي مكتبي محلي أولاً لأنظمة Windows وmacOS وLinux مع قواعد موافقة. المتطلبات والباقات والإصدار 0.3.16 وما لم يُؤكَّد.
+- مستخدمو Windows وMac وLinux الذين يريدون معرفة ما يتطلبه Kruvo وكم يكلّف وإلى أين تذهب بياناتهم وكيف تعمل قواعد الموافقة وأي ادعاءات تتركها المصادر دون تأكيد.
+- وكيل ذكاء اصطناعي مكتبي windows macos linux
+- Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
+- **Kruvo (0.3.16، 13 نوفمبر 2026) تطبيق مكتبي مغلق المصدر ومجاني للبدء لأنظمة Windows وmacOS وLinux، يعمل بحسب الجهة المطوّرة في مجلد تختاره بمفتاح مزوّدك أو Ollama ويسأل قبل الإجراءات الحساسة.** كل الأقوال من الجهة المطوّرة؛ ولم تختبره PromptQuorum.
+- جهاز Windows 10 22H2 أو Windows 11 بنظام 64 بت، أو جهاز Mac بنظام macOS 13.5 أو أحدث، أو جهاز Linux بمعمارية x86_64 (مع glibc 2.35+ وWebKitGTK 4.1)، إضافةً إلى نموذج: مفتاح API من مزوّد مدعوم أو Ollama على عتاد مناسب. تكاليف النموذج منفصلة.
+- Kruvo تطبيق مكتبي لأنظمة Windows وmacOS وLinux يعمل فيه نموذج تختاره داخل مجلد وفي أدوات متصلة، مع قواعد موافقة وسجل تدقيق محلي.
+- الصيانة: يعرض GitHub إصدارات من 0.3.0 في 18 سبتمبر إلى 0.3.16 في 13 نوفمبر 2026 (أُضيفت حزم Linux في 14 نوفمبر)، ولذلك لا ينطبق تحذير المشروع المتوقف.
+- الإصدارات: تذكر صفحة التنزيل وسجل التغييرات والصفحة الرئيسية وإصدار «Latest» على GitHub جميعها الإصدار 0.3.16؛ وتشير لقطات الشاشة ودليل استخدام الحاسوب في الموقع إلى تطبيق 0.3.4.
+- التوقيع: مثبّتات Windows غير موقّعة برمجياً وإصدارات Mac غير موثّقة (notarised) وحزم Linux غير موقّعة بـ GPG، وتُنشر قيم SHA-256 للتحقق.
+- الأساس: موقع الجهة المطوّرة وملاحظات الإصدار وGitHub، قُرئت في 22 ديسمبر 2026 دون اختبار عملي.
+- يعمل وضع Work داخل مجلد مع الملفات والطرفية والموصّلات، بينما يجيب وضع Chat دون أدوات. ويقدّم التطبيق أيضاً مشاريع بمجلداتها الخاصة وقائمة مهام شخصية وذاكرة محلية وزملاء محليين مدمجين (شخصيات متخصصة) وواجهة بثماني لغات. ولا يتطلب العمل المحلي حساباً على Kruvo. يضيف الإصدار 0.3.16 (13 نوفمبر 2026) عد
+- **يُنزَّل Kruvo مباشرة من موقعه الرسمي لأنظمة Windows وmacOS وLinux، والملفات نفسها متاحة على GitHub Releases.**
+- Linux x86_64 (.AppImage و.deb و.rpm)
+- [صفحة التنزيل](https://kruvo.ai/download)
+- الإصدار المقروء: 0.3.16، وتذكره صفحة التنزيل وسجل التغييرات والصفحة الرئيسية وإصدار «Latest» على GitHub. وتؤرّخ صفحة التنزيل ملفات Windows وMac بتاريخ 13 نوفمبر 2026 وملفات Linux بتاريخ 14 نوفمبر 2026 (قُرئت في 22 ديسمبر 2026). أما «0.3.4» في الموقع فيشير إلى إصدار التطبيق الذي أُعدّت به لقطات الشاش
+- **يتطلب Kruvo نظام Windows 10 22H2 أو Windows 11 (64 بت) أو macOS 13.5 أو أحدث أو Linux بمعمارية x86_64 مع glibc 2.35+ وWebKitGTK 4.1، ونموذجاً: مفتاح API من مزوّد مدعوم أو Ollama.**
+- x86_64 وglibc 2.35+ وWebKitGTK 4.1 (Ubuntu 22.04+)
+- .exe بحجم 96.5 MB؛ و.msi بحجم 124.3 MB
+- .dmg بحجم 157.6 MB (Apple Silicon) أو 161.6 MB (Intel)
+- AppImage بحجم 224.4 MB؛ و.deb بحجم 160.3 MB؛ و.rpm بحجم 160.5 MB
+- لا تذكر المصادر أرقاماً للذاكرة أو القرص؛ ويحتاج نموذج Ollama إلى «عتاد مناسب» لحجمه. وبحسب صفحة التنزيل لا تتوفر على Linux ميزات الإدخال الصوتي ومنع السكون والتحكم في تطبيقات سطح المكتب. ويحاسب المزوّد على استخدام النموذج وهو منفصل عن أي باقة من Kruvo.
+- قُرئت من صفحة الأسعار في 22 ديسمبر 2026، والأسعار باليورو كما يعرضها الموقع. تقول الصفحة إن للتطبيق المحلي القدرات نفسها في الباقات الأربع، وإن المستويات المدفوعة تغطي الاتصالات المُدارة وتراخيص الفرق، وإنه لا يوجد شراء ذاتي ولا تجربة موعودة. ولا يتضمن Kruvo أرصدة من مزوّدي النماذج.
+- **الفرق وعدة حواسيب.** منذ 0.3.16: عدة زملاء لكل حاسوب، وفرق بمديرين حتى أربعة مستويات، وخطط تسند الخطوات إلى حواسيب مسجَّلة بالحساب نفسه. وكل خطة، وكل بند موجَّه إلى حاسوب آخر، لا يُنفَّذ إلا بعد موافقتك.
+- تتلقى النماذج المستضافة والخدمات المتصلة البيانات اللازمة لطلباتها، وتذهب لقطات الشاشة المأخوذة أثناء العمل في المتصفح إلى مزوّد النموذج الذي تختاره. وعند استخدام مرحّلَي Slack وGitHub الاختياريين تعالج Kruvo Cloud محتوى الرسائل أثناء النقل وتخزّن حالة الحساب والباقة والفوترة ورموز OAuth الوسيطة. وب
+- **مستخدمو Windows وMac وLinux الذين لديهم مفتاح API خاص بهم أو Ollama** ويريدون وكيلاً يعمل في الملفات والأدوات المتصلة.
+- **الشفرة والترخيص.** الشفرة المصدرية خاصة ولا يعرض مستودع الإصدارات ترخيصاً، فلا يمكن فحص الشفرة؛ وتقول الشروط إن البرنامج «owned or licensed by Kruvo unless an included component states otherwise in its accompanying license».
+- **الفرق بين الحواسيب.** تقول ملاحظات 0.3.16 إن تشغيلاً فعلياً عبر حاسوبين من خلال مرحّل الإنتاج لم يُعتمد بعد؛ ولم تختبر PromptQuorum الفرق ولا المرحّل.
+- **بيانات الشركة.** لا تسمّي سياسة الخصوصية وشروط Kruvo كياناً قانونياً ولا عنواناً ولا بلداً. ويقول تذييل Kruvo «Part of BexoCORP»؛ ويذكر bexocorp.com أن فريقها في بورتو بالبرتغال ولا يسمّي كياناً قانونياً.
+- **iPhone وiPad.** تذكر ملاحظات 0.3.13 التوافق مع تطبيق iPhone/iPad على TestFlight؛ ولا تقول صفحات الموقع المقروءة شيئاً عن تطبيق للجوال، ولم تختبره PromptQuorum.
+- [OpenWork](/ar/power-local-llm/openwork-review)
+- مجاني / MIT (تطبيق سطح المكتب)
+- تطبيق مكتبي مفتوح المصدر تعمل فيه وكلاء الذكاء الاصطناعي على ملفاتك
+- [Rowboat](/ar/power-local-llm/rowboat-review)
+- زميل ذكاء اصطناعي مفتوح المصدر برسم معرفي محلي بصيغة Markdown
+- تذكر صفحة التنزيل وسجل التغييرات والصفحة الرئيسية وإصدار «Latest» على GitHub جميعها الإصدار 0.3.16 (13 نوفمبر 2026؛ وأُضيفت ملفات Linux في 14 نوفمبر). وتشير لقطات الشاشة ودليل استخدام الحاسوب في الموقع إلى تطبيق 0.3.4؛ راجع ملاحظات الإصدار الخاصة بالنسخة التي تثبّتها.
+- بحسب صفحة التنزيل، للإصدار 0.3.16 حزم x86_64 بصيغ AppImage و.deb و.rpm تتطلب glibc 2.35+ وWebKitGTK 4.1؛ ولا تتوفر هناك ميزات الإدخال الصوتي ومنع السكون والتحكم في تطبيقات سطح المكتب. والحزم غير موقّعة بـ GPG، لذا تنصح الصفحة بالتحقق من قيمة SHA-256. ولم تثبّتها PromptQuorum.
+- هل تستطيع عدة حواسيب العمل معاً؟
+- بحسب الجهة المطوّرة، يمكن منذ 0.3.16 للحواسيب المسجَّلة بحساب Kruvo نفسه أن تتشارك خطة تسند الخطوات إلى زملاء على حواسيب مختلفة، وتمر الخطوات والنتائج عبر مرحّل Kruvo Cloud. وكل خطة لا تعمل إلا بعد موافقتك. وتقول ملاحظات الإصدار إن تشغيلاً فعلياً عبر حاسوبين من خلال مرحّل الإنتاج لم يُعتمد بعد.
+- بحسب صفحة الأسعار، التطبيق المحلي مجاني في باقة Free وله القدرات نفسها في الباقات الأربع؛ أما Pro وTeam وEnterprise فهي مستويات خدمة يُتفق عليها عند الطلب (الأسعار باليورو المدرجة في قسم السعر). ويحاسب مزوّدك على استخدام النموذج بشكل منفصل أو يعمل عبر Ollama.
+- تقول ملاحظات 0.3.13 إن الإصدار متوافق مع تطبيق iPhone/iPad المتاح على TestFlight، بينما لا تذكر صفحات الموقع المقروءة في 22 ديسمبر 2026 تطبيقاً للجوال (وتقول عبارة تحت لقطة شاشة «not a mobile app»). ولم تختبر PromptQuorum تطبيق TestFlight.
+- Kruvo وكيل مكتبي مجاني للبدء، يُبقي بحسب الجهة المطوّرة المحادثات والمفاتيح وسجلات التدقيق على حاسوبك، ويعمل في مجلد تختاره ويسأل قبل الإجراءات الحساسة، بمفتاح API الخاص بك أو Ollama. وآخر تحديث له في 14 نوفمبر 2026 (الإصدار 0.3.16 بحزم Linux وفرق الزملاء)، وتنشر الجهة المطوّرة قيم SHA-256 وسياسة خص
+- [موقع Kruvo](https://kruvo.ai) — صفحات الرئيسية والتنزيل والأسعار والتوثيق والأمان والإضافة والتطور وحالات الاستخدام، قُرئت في 22 ديسمبر 2026.
+- [سجل تغييرات Kruvo](https://kruvo.ai/changelog) و[سياسة الخصوصية](https://kruvo.ai/privacy) و[الشروط](https://kruvo.ai/terms) — ملاحظات الإصدار حتى 0.3.16 ومعالجة البيانات ومرحّلات السحابة وصياغة الترخيص، قُرئت في 22 ديسمبر 2026.
+- [إصدارات Kruvo على GitHub](https://github.com/pvaz/kruvo-releases/releases) — تواريخ النشر والملفات وملاحظات الإصدارات من 0.3.0 إلى 0.3.16، والإشارة إلى أن الشفرة المصدرية خاصة، قُرئت في 22 ديسمبر 2026.
+- [BexoCORP](https://bexocorp.com) — الشركة الأم المذكورة في تذييل Kruvo؛ وتذكر أن فريقها في بورتو بالبرتغال (قُرئت في 22 ديسمبر 2026).
+- [مراجعة OpenWork](/ar/power-local-llm/openwork-review) — تطبيق مكتبي مفتوح المصدر تعمل فيه وكلاء الذكاء الاصطناعي على ملفاتك.
+- [مراجعة Rowboat](/ar/power-local-llm/rowboat-review) — زميل ذكاء اصطناعي مفتوح المصدر برسم معرفي محلي.
+- Kruvo 评测：Windows、Mac、Linux AI 同事
+- Kruvo 是 BexoCORP 推出的 Windows、macOS 和 Linux 桌面应用，据其官方页面介绍，它使用你自己的模型服务商 API 密钥或 Ollama，在你选定的文件夹中工作，可连接 GitHub、Slack、Gmail 等工具，并在执行敏感操作前请求批准。本评测阅读了厂商的网站、发行说明和 GitHub 发布仓库（阅读于 2026 年 12 月 22 日），涵盖带 Linux 安装包和同事团队的 0.3.16 版，并列出来源未能确认的内容。PromptQuorum 没有安装或测试过该应用。
+- Kruvo 评测：适用于 Windows、macOS 和 Linux 的 AI 同事，用自己的 API 密钥或 Ollama 在你的文件夹中工作，行动前先询问。价格、要求与未解决问题。
+- Kruvo 评测：带审批规则的 Windows、macOS 和 Linux 本地优先桌面 AI 同事。配置要求、套餐、0.3.16 版与未确认内容。
+- 想了解 Kruvo 需要什么、价格多少、数据流向何处、审批规则如何运作，以及来源未能确认哪些说法的 Windows、Mac 和 Linux 用户。
+- 桌面 ai 智能体 windows macos linux
+- Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
+- **Kruvo（0.3.16 版，发布于 2026 年 11 月 13 日）是一款可免费起步的闭源 Windows、macOS 和 Linux 桌面应用，据厂商介绍，它使用你自己的服务商密钥或 Ollama，在你选定的文件夹中工作，并在敏感操作前先询问。** 本评测中关于行为和隐私的说法全部来自厂商自己的页面和发行说明；PromptQuorum 没有安装或测试过它。
+- 一台 64 位 Windows 10 22H2 或 Windows 11 电脑、一台运行 macOS 13.5 及以上版本的 Mac，或一台 x86_64 Linux 电脑（glibc 2.35+ 与 WebKitGTK 4.1），再加上一个模型：受支持的服务商 API 密钥，或在合适硬件上运行的 Ollama。模型费用另计。
+- Kruvo 是一款 Windows、macOS 和 Linux 桌面应用，由你选择的模型在文件夹和已连接的工具中工作，配有审批规则和本地审计记录。
+- 维护情况：GitHub 显示从 9 月 18 日的 0.3.0 到 2026 年 11 月 13 日的 0.3.16 均有发布（Linux 安装包于 11 月 14 日加入），因此不适用“项目停更”警告。
+- 版本：下载页、更新日志、首页和 GitHub 的 “Latest” 发布均列出 0.3.16；网站的截图和电脑操作指南则提到 0.3.4 版应用。
+- 签名：Windows 安装包未做代码签名，Mac 构建未经公证，Linux 安装包未做 GPG 签名；厂商公布了 SHA-256 校验值。
+- 依据：厂商网站、发行说明和 GitHub，阅读于 2026 年 12 月 22 日，未做实际测试。
+- Work 模式在文件夹中使用文件、终端和连接器；Chat 模式不使用工具直接回答。应用还提供各自带文件夹的项目、个人任务列表、本地记忆、内置本地同事（专业角色），以及八种语言的界面。本地使用不需要 Kruvo 账户。 0.3.16 版（2026 年 11 月 13 日）新增：每台电脑可有多位同事、最多四层管理关系的团队，以及登录同一 Kruvo 账户的多台电脑在你批准后可按计划分担步骤。
+- **Kruvo 可直接从自家网站下载 Windows、macOS 和 Linux 版本，相同文件也在 GitHub Releases 上。**
+- [下载页面](https://kruvo.ai/zh/download)
+- [下载页面](https://kruvo.ai/zh/download)
+- Linux x86_64（.AppImage、.deb、.rpm）
+- [下载页面](https://kruvo.ai/zh/download)
+- [kruvo.ai](https://kruvo.ai/zh/)
+- [kruvo.ai/zh/privacy](https://kruvo.ai/zh/privacy)
+- 评测版本：0.3.16，下载页、更新日志、首页和 GitHub 的 “Latest” 发布均列出该版本。下载页将 Windows 和 Mac 文件标注为 2026 年 11 月 13 日，Linux 文件标注为 2026 年 11 月 14 日（阅读于 2026 年 12 月 22 日）。网站上的 “0.3.4” 指制作其截图和电脑操作指南所用的应用版本。Windows 安装包未做代码签名，Mac 构建未经公证，Linux 安装包未做 GPG 签名，因此 Windows SmartScreen 和 macOS Gatekeeper 会发出警告；厂商公布 SHA-256 校验值，并提示先校验文件
+- **Kruvo 需要 Windows 10 22H2 或 Windows 11（64 位）、macOS 13.5 及以上版本，或带 glibc 2.35+ 与 WebKitGTK 4.1 的 x86_64 Linux，并需要一个模型：受支持的服务商 API 密钥或 Ollama。**
+- x86_64、glibc 2.35+、WebKitGTK 4.1（Ubuntu 22.04+）
+- .exe 96.5 MB；.msi 124.3 MB
+- .dmg 157.6 MB（Apple Silicon）或 161.6 MB（Intel）
+- AppImage 224.4 MB；.deb 160.3 MB；.rpm 160.5 MB
+- 来源未给出内存或磁盘数字；Ollama 模型需要与其自身大小相匹配的“合适硬件”。据下载页，Linux 版不提供语音输入、保持唤醒和桌面应用控制。模型用量由服务商计费，与任何 Kruvo 套餐无关。
+- 读取自定价页面，时间为 2026 年 12 月 22 日，价格按网站所示为欧元。页面称本地应用的功能在四个套餐中相同，付费档位涵盖托管连接和团队许可，且没有自助结账，也不承诺试用。Kruvo 不包含服务商额度。
+- **团队与多台电脑。** 自 0.3.16 起：每台电脑可有多位同事，团队最多四层管理关系，计划可把步骤分配给登录同一账户的电脑。每项计划以及分配给另一台电脑的每个事项，都只在你批准后才运行。
+- 托管模型和已连接的服务会收到其请求所需的数据，浏览器操作期间的截图会发送给你的模型服务商。使用可选的 Slack 和 GitHub 中继时，Kruvo Cloud 会在传输途中处理消息内容，并保存账户、套餐和账单状态以及代理的 OAuth 令牌。据该政策，本地对话、文件和模型密钥不会自动上传。 PromptQuorum 于 2026 年 12 月 22 日阅读了该政策。它早于 0.3.16 版；首页称跨电脑工作时，步骤和结果会经过 Kruvo Cloud 中继，扩展页面则称截图不会被遮盖。
+- **拥有自己的 API 密钥或 Ollama 的 Windows、Mac 和 Linux 用户**，想要一个能在文件和已连接工具中工作的智能体。
+- **代码与许可证。** 源代码为私有，发布仓库也未显示许可证，因此无法检查代码；条款称软件“owned or licensed by Kruvo unless an included component states otherwise in its accompanying license”。
+- **跨电脑团队。** 0.3.16 的说明称，经生产中继的两台电脑实机运行尚未通过验证；PromptQuorum 没有测试团队功能或中继。
+- **公司信息。** Kruvo 的隐私政策和条款未写明法律实体、地址或国家。Kruvo 页脚写有 “Part of BexoCORP”；bexocorp.com 称其团队位于葡萄牙波尔图，但未写明法律实体。
+- **iPhone 和 iPad。** 0.3.13 的说明提到与 TestFlight 上的 iPhone/iPad 应用兼容；已阅读的网站页面没有提到移动应用，PromptQuorum 也没有测试。
+- [OpenWork](/zh/power-local-llm/openwork-review)
+- [Rowboat](/zh/power-local-llm/rowboat-review)
+- 开源 AI 同事，维护本地 Markdown 知识图谱
+- 下载页、更新日志、首页和 GitHub 的 “Latest” 发布均列出 0.3.16（2026 年 11 月 13 日；Linux 文件于 11 月 14 日加入）。网站的截图和电脑操作指南提到 0.3.4 版应用；请查看你所安装构建的发行说明。
+- 据下载页，0.3.16 提供 x86_64 的 AppImage、.deb 和 .rpm 安装包，需要 glibc 2.35+ 和 WebKitGTK 4.1；语音输入、保持唤醒和桌面应用控制在 Linux 上不可用。安装包未做 GPG 签名，因此页面提示先校验 SHA-256 值。PromptQuorum 没有安装过这些安装包。
+- 据厂商介绍，自 0.3.16 起，登录同一 Kruvo 账户的电脑可以共用一项计划，把步骤分配给不同电脑上的同事，步骤和结果会经过 Kruvo Cloud 中继。每项计划只在你批准后才运行。发行说明称，经生产中继的两台电脑实机运行尚未通过验证。
+- 据定价页面，本地应用在 Free 套餐中免费，且四个套餐中的功能相同；Pro、Team 和 Enterprise 是需咨询的服务档位（欧元标价见定价部分）。模型用量由你的服务商另行计费，或改用 Ollama 运行。
+- 0.3.13 的说明称该构建与 TestFlight 上的 iPhone/iPad 应用兼容，而 2026 年 12 月 22 日阅读的网站页面没有提到移动应用（一处截图说明写有 “not a mobile app”）。PromptQuorum 没有测试 TestFlight 应用。
+- Kruvo 是一款可免费起步的桌面智能体，据厂商介绍，它把对话、密钥和审计记录保留在你的电脑上，在你选定的文件夹中工作，并在敏感操作前先询问，使用你自己的 API 密钥或 Ollama。它最近一次上游更新是 2026 年 11 月 14 日（0.3.16 版，新增 Linux 安装包和同事团队），厂商公布了 SHA-256 校验值，隐私政策的日期为 2026 年 10 月 3 日。不足之处是：闭源、安装包未做代码签名、公证或 GPG 签名、发布历史从 2026 年 9 月 18 日才开始、隐私政策早于跨电脑中继、Kruvo 页面未写明法律实体或国家，且所有关于行为和隐私的说法都来自厂商。它适合
+- [Kruvo 官方网站](https://kruvo.ai/zh/) — 首页、下载、定价、文档、安全、扩展、演进和用例页面，阅读于 2026 年 12 月 22 日。
+- [Kruvo 更新日志](https://kruvo.ai/zh/changelog)、[隐私政策](https://kruvo.ai/zh/privacy)和[条款](https://kruvo.ai/zh/terms) — 截至 0.3.16 的发行说明、数据处理、云中继和许可措辞，阅读于 2026 年 12 月 22 日。
+- [GitHub 上的 Kruvo 发布](https://github.com/pvaz/kruvo-releases/releases) — 0.3.0 至 0.3.16 的发布日期、文件和说明，以及源代码为私有的声明，阅读于 2026 年 12 月 22 日。
+- [BexoCORP](https://bexocorp.com) — Kruvo 页脚所列的母公司；称其团队位于葡萄牙波尔图（阅读于 2026 年 12 月 22 日）。
+- [OpenWork 评测](/zh/power-local-llm/openwork-review) — 开源桌面应用，AI 智能体处理你自己的文件。
+- [Rowboat 评测](/zh/power-local-llm/rowboat-review) — 维护本地知识图谱的开源 AI 同事。
+- Kruvo 리뷰: Windows·Mac·Linux용 AI 동료
+- Kruvo는 BexoCORP가 만든 Windows·macOS·Linux용 데스크톱 앱입니다. 공식 페이지에 따르면 직접 마련한 모델 제공업체의 API 키 또는 Ollama로 선택한 폴더에서 작업하고, GitHub·Slack·Gmail 같은 도구와 연결되며, 민감한 작업 전에 승인을 요청합니다. 이 리뷰는 제작사의 웹사이트, 릴리스 노트, GitHub 릴리스 저장소(2026년 12월 22일에 읽음)를 바탕으로 Linux 패키지와 동료 팀이 추가된 0.3.16 버전을 다루고, 출처가 확인하지 못한 내용을 정리합니다. PromptQuor
+- Kruvo 리뷰: 직접 마련한 API 키 또는 Ollama로 폴더에서 작업하고 실행 전에 묻는 Windows·macOS·Linux AI 동료. 가격, 요구 사양, 미확인 사항을 정리합니다.
+- Kruvo 리뷰: 승인 규칙을 갖춘 Windows·macOS·Linux용 로컬 우선 데스크톱 AI 동료. 요구 사양, 요금제, 0.3.16 버전, 미확인 사항.
+- Kruvo에 무엇이 필요한지, 비용은 얼마인지, 데이터가 어디로 가는지, 승인 규칙이 어떻게 작동하는지, 출처가 확인하지 못한 내용이 무엇인지 알고 싶은 Windows·Mac·Linux 사용자.
+- 데스크톱 ai 에이전트 windows macos linux
+- Windows PC, Mac (macOS 13.5+) or Linux x86_64 PC
+- **Kruvo(0.3.16 버전, 2026년 11월 13일 공개)는 무료로 시작할 수 있는 비공개 소스 Windows·macOS·Linux 데스크톱 앱으로, 제작사에 따르면 직접 마련한 제공업체 키 또는 Ollama로 선택한 폴더에서 작업하고 민감한 작업 전에 먼저 묻습니다.** 이 리뷰의 동작 및 개인정보 관련 설명은 모두 제작사의 페이지와 릴리스 노트에서 가져온 것이며, PromptQuorum은 설치하거나 테스트하지 않았습니다.
+- 64비트 Windows 10 22H2 또는 Windows 11 PC, macOS 13.5 이상의 Mac, 또는 x86_64 Linux PC(glibc 2.35 이상과 WebKitGTK 4.1)에 더해 모델이 필요합니다. 지원되는 제공업체 API 키, 또는 적합한 하드웨어에서 실행하는 Ollama를 씁니다. 모델 비용은 별도입니다.
+- Kruvo는 직접 고른 모델이 폴더와 연결된 도구에서 작업하는 Windows·macOS·Linux 데스크톱 앱으로, 승인 규칙과 로컬 감사 기록을 갖추고 있습니다.
+- 유지보수: GitHub에는 9월 18일의 0.3.0부터 2026년 11월 13일의 0.3.16까지 릴리스가 있으며(Linux 패키지는 11월 14일 추가), 프로젝트 중단 경고는 해당하지 않습니다.
+- 라이선스: 비공개 소스이며, 릴리스 저장소는 제품 소스가 비공개 저장소에 있다고 밝힙니다.
+- 버전: 다운로드 페이지, 변경 내역, 홈페이지, GitHub의 "Latest" 릴리스가 모두 0.3.16으로 표기합니다. 사이트의 스크린샷과 컴퓨터 사용 가이드는 0.3.4 앱을 가리킵니다.
+- 서명: Windows 설치 파일은 코드 서명이 없고, Mac 빌드는 공증되지 않았으며, Linux 패키지는 GPG 서명이 없습니다. SHA-256 체크섬은 공개되어 있습니다.
+- 근거: 제작사의 사이트, 릴리스 노트, GitHub를 2026년 12월 22일에 읽은 것이며 직접 테스트는 하지 않았습니다.
+- Work 모드는 파일·터미널·커넥터와 함께 폴더에서 실행되고, Chat 모드는 도구 없이 답합니다. 자체 폴더를 가진 프로젝트, 개인 작업 목록, 로컬 메모리, 내장 로컬 동료(전문 페르소나), 8개 언어 인터페이스도 제공합니다. 로컬 작업에는 Kruvo 계정이 필요 없습니다. 0.3.16 버전(2026년 11월 13일)에서는 컴퓨터 한 대에 여러 동료, 최대 4단계 관리자가 있는 팀, 같은 Kruvo 계정으로 로그인한 컴퓨터 사이에서 승인 후 단계를 나누는 계획이 추가되었습니다.
+- **Kruvo는 Windows·macOS·Linux용을 공식 웹사이트에서 직접 내려받으며, 같은 파일이 GitHub Releases에도 있습니다.**
+- Linux x86_64 (.AppImage, .deb, .rpm)
+- [다운로드 페이지](https://kruvo.ai/download)
+- 읽은 버전: 0.3.16. 다운로드 페이지, 변경 내역, 홈페이지, GitHub의 "Latest" 릴리스가 모두 이 버전을 표기합니다. 다운로드 페이지는 Windows와 Mac 파일을 2026년 11월 13일, Linux 파일을 2026년 11월 14일로 표기합니다(2026년 12월 22일에 읽음). 사이트의 "0.3.4"는 스크린샷과 컴퓨터 사용 가이드를 만든 앱 버전을 가리킵니다. Windows 설치 파일은 코드 서명이 없고, Mac 빌드는 공증되지 않았으며, Linux 패키지는 GPG 서명이 없어 Windows SmartScr
+- **Kruvo에는 Windows 10 22H2 또는 Windows 11(64비트), macOS 13.5 이상, 또는 glibc 2.35 이상과 WebKitGTK 4.1을 갖춘 x86_64 Linux, 그리고 지원되는 제공업체 API 키 또는 Ollama 같은 모델이 필요합니다.**
+- x86_64, glibc 2.35 이상, WebKitGTK 4.1 (Ubuntu 22.04 이상)
+- .exe 96.5 MB, .msi 124.3 MB
+- .dmg 157.6 MB (Apple Silicon) 또는 161.6 MB (Intel)
+- AppImage 224.4 MB, .deb 160.3 MB, .rpm 160.5 MB
+- 출처에는 RAM이나 디스크 수치가 없으며, Ollama 모델에는 그 크기에 맞는 "적합한 하드웨어"가 필요하다고 되어 있습니다. 다운로드 페이지에 따르면 Linux에서는 음성 입력, 절전 방지, 데스크톱 앱 제어를 쓸 수 없습니다. 모델 사용료는 제공업체가 청구하며 Kruvo 요금제와는 별도입니다.
+- 2026년 12월 22일에 요금 페이지에서 읽었으며, 가격은 사이트 표시대로 유로입니다. 페이지에 따르면 로컬 앱 기능은 네 요금제 모두 같고, 유료 등급은 관리형 연결과 팀 라이선스를 다루며, 셀프서비스 결제나 체험 약속은 없습니다. Kruvo에는 제공업체 크레딧이 포함되어 있지 않습니다.
+- **팀과 여러 컴퓨터.** 0.3.16부터 컴퓨터 한 대에 여러 동료, 최대 4단계 관리자가 있는 팀, 같은 계정으로 로그인한 컴퓨터에 단계를 배정하는 계획이 있습니다. 각 계획과 다른 컴퓨터로 보내는 각 항목은 승인한 뒤에만 실행됩니다.
+- 호스팅 모델과 연결된 서비스는 요청에 필요한 데이터를 받으며, 브라우저 작업 중 찍은 스크린샷은 모델 제공업체로 전송됩니다. 선택 사항인 Slack·GitHub 릴레이를 쓰면 Kruvo Cloud가 전송 중인 메시지 내용을 처리하고 계정·요금제·청구 상태와 중개된 OAuth 토큰을 저장합니다. 방침에 따르면 로컬 대화, 파일, 모델 키는 자동으로 업로드되지 않습니다. PromptQuorum은 2026년 12월 22일에 이 방침을 읽었습니다. 방침은 0.3.16 버전보다 앞선 것이며, 홈페이지는 컴퓨터 사이의 작업에서 단계와 결과가 
+- **직접 API 키나 Ollama를 가진 Windows·Mac·Linux 사용자**로, 파일과 연결된 도구에서 일하는 에이전트를 원하는 분.
+- **코드와 라이선스.** 소스가 비공개이고 릴리스 저장소에 라이선스도 표시되어 있지 않아 코드를 확인할 수 없습니다. 이용 약관은 소프트웨어가 "owned or licensed by Kruvo unless an included component states otherwise in its accompanying license"라고 밝힙니다.
+- **컴퓨터 간 팀.** 0.3.16 노트는 운영 릴레이를 거친 두 컴퓨터의 실제 실행이 아직 인증되지 않았다고 밝힙니다. PromptQuorum은 팀 기능도 릴레이도 테스트하지 않았습니다.
+- **회사 정보.** Kruvo의 개인정보 처리방침과 이용 약관은 법인명, 주소, 국가를 밝히지 않습니다. Kruvo 푸터에는 "Part of BexoCORP"라고 되어 있고, bexocorp.com은 팀이 포르투갈 포르투에 있다고 밝히지만 법인명은 밝히지 않습니다.
+- **iPhone과 iPad.** 0.3.13 노트는 TestFlight의 iPhone/iPad 앱과의 호환성을 언급하지만, 읽은 웹사이트 페이지에는 모바일 앱에 대한 언급이 없고 PromptQuorum도 테스트하지 않았습니다.
+- [OpenWork](/ko/power-local-llm/openwork-review)
+- AI 에이전트가 내 파일에서 작업하는 오픈 소스 데스크톱 앱
+- [Rowboat](/ko/power-local-llm/rowboat-review)
+- 로컬 Markdown 지식 그래프를 유지하는 오픈 소스 AI 동료
+- 다운로드 페이지, 변경 내역, 홈페이지, GitHub의 "Latest" 릴리스가 모두 0.3.16(2026년 11월 13일, Linux 파일은 11월 14일 추가)으로 표기합니다. 사이트의 스크린샷과 컴퓨터 사용 가이드는 0.3.4 앱을 가리키므로, 설치하는 빌드의 릴리스 노트를 확인하십시오.
+- 다운로드 페이지에 따르면 0.3.16에는 x86_64용 AppImage, .deb, .rpm 패키지가 있으며 glibc 2.35 이상과 WebKitGTK 4.1이 필요합니다. 음성 입력, 절전 방지, 데스크톱 앱 제어는 쓸 수 없습니다. 패키지에는 GPG 서명이 없어 페이지는 SHA-256 체크섬을 검증하라고 안내합니다. PromptQuorum은 설치하지 않았습니다.
+- 제작사에 따르면 0.3.16부터 같은 Kruvo 계정으로 로그인한 컴퓨터가 다른 컴퓨터의 동료에게 단계를 배정하는 계획을 공유할 수 있으며, 단계와 결과는 Kruvo Cloud 릴레이를 거칩니다. 각 계획은 승인한 뒤에만 실행됩니다. 릴리스 노트는 운영 릴레이를 거친 두 컴퓨터의 실제 실행이 아직 인증되지 않았다고 밝힙니다.
+- 요금 페이지에 따르면 로컬 앱은 Free 요금제에서 무료이며 기능은 네 요금제 모두 같습니다. Pro, Team, Enterprise는 문의로 협의하는 서비스 등급입니다(유로 표시 가격은 요금 항목 참조). 모델 사용료는 제공업체가 별도로 청구하거나 Ollama로 실행합니다.
+- 0.3.13 노트는 이 빌드가 TestFlight의 iPhone/iPad 앱과 호환된다고 밝히지만, 2026년 12월 22일에 읽은 웹사이트 페이지에는 모바일 앱이 언급되어 있지 않습니다(스크린샷 설명에는 "not a mobile app"이라고 되어 있습니다). PromptQuorum은 TestFlight 앱을 테스트하지 않았습니다.
+- Kruvo는 제작사에 따르면 대화, 키, 감사 기록을 내 컴퓨터에 두고, 선택한 폴더에서 작업하며, 민감한 작업 전에 묻는 무료로 시작할 수 있는 데스크톱 에이전트로, 직접 마련한 API 키 또는 Ollama로 작동합니다. 제작사의 최근 업데이트는 2026년 11월 14일(Linux 패키지와 동료 팀이 추가된 0.3.16 버전)이며, SHA-256 체크섬과 2026년 10월 3일자 개인정보 처리방침이 공개되어 있습니다. 반면 비공개 소스이고, 설치 파일에는 코드 서명·공증·GPG 서명이 없으며, 릴리스 이력은 2026년 9월 18일
+- [Kruvo 공식 웹사이트](https://kruvo.ai) — 홈, 다운로드, 요금, 문서, 보안, 확장 프로그램, 발전 과정, 활용 사례 페이지(2026년 12월 22일에 읽음).
+- [Kruvo 변경 내역](https://kruvo.ai/changelog), [개인정보 처리방침](https://kruvo.ai/privacy), [이용 약관](https://kruvo.ai/terms) — 0.3.16까지의 릴리스 노트, 데이터 처리, 클라우드 릴레이, 라이선스 문구(2026년 12월 22일에 읽음).
+- [GitHub의 Kruvo 릴리스](https://github.com/pvaz/kruvo-releases/releases) — 0.3.0부터 0.3.16까지의 공개일, 파일, 노트와 소스가 비공개라는 설명(2026년 12월 22일에 읽음).
+- [BexoCORP](https://bexocorp.com) — Kruvo 푸터에 표시된 모회사로, 팀이 포르투갈 포르투에 있다고 밝힙니다(2026년 12월 22일에 읽음).
+- [OpenWork 리뷰](/ko/power-local-llm/openwork-review) — AI 에이전트가 내 파일에서 작업하는 오픈 소스 데스크톱 앱.
+- [Rowboat 리뷰](/ko/power-local-llm/rowboat-review) — 로컬 지식 그래프를 유지하는 오픈 소스 AI 동료.
