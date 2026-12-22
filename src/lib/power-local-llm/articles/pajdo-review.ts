@@ -23,7 +23,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pajdo-review-hero-en.webp',
-    title: 'Pajdo Review: Apple Health Companion That Answers on the iPhone',
+    title: 'Pajdo Review: Apple Health Companion With On-Device AI, Per Its Maker',
     seoTitle: 'Pajdo Review: Apple Health Companion on the iPhone',
     intro:
       'Pajdo is an iPhone, iPad and Apple Watch app that reads Apple Health data and, per its maker, answers questions about it with Apple Intelligence on the device. The App Store lists it under the seller name Josip Markovic, the same developer as [Castmates](/power-local-llm/castmates-review) and [Lyonesse](/power-local-llm/lyonesse-review), and since version 1.5.1 under the title "Fitness & Habit Tracker: Pajdo". It was first released on 13 October 2026, and its latest version, 1.7, came out on 6 December 2026. This review reflects its App Store listing, website and privacy policy read on 22 December 2026.',
@@ -56,7 +56,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Per its website and privacy policy, yes: health data, the calculations and the question answering stay on the device, with no account. Optional usage statistics, purchase status and, if you turn on the calendar sync, calendar entries can leave it. Nobody outside the developer can verify this in code, because the app is closed source.',
         bullets: [
           'Free on the [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) for iPhone, iPad and Apple Watch; the listing requires iOS, iPadOS and watchOS 26.0 or later.',
-          'Latest release: version 1.7 on 6 December 2026, per the App Store version history read on 22 December 2026.',
+          'Latest release: version 1.7 on 6 December 2026, per the App Store version history.',
           'Reads sleep, HRV, resting heart rate, breathing rate, wrist temperature, steps and workouts from Apple Health.',
           'Compares each number with your own usual range, not with population averages.',
           'Questions are answered by Apple Intelligence; without it the app falls back to prewritten replies.',
@@ -242,7 +242,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy and Network Use',
         content: [
           '**The privacy policy, dated 29 October 2026, says health data never leaves the phone and that none of your data goes "to us, to analytics, to iCloud or to an AI service in the cloud".** It adds that "the AI that answers your questions runs on your device too", that health data and what Pajdo learns are kept out of iCloud and device backups, so a new phone starts fresh, and that the iPhone and Apple Watch exchange data in encrypted form.',
-          'What does leave the phone is limited. Usage analytics go to Mixpanel, stored in the EU, only if you consent, under a random ID and without health values or journal text, and are deleted after two years. RevenueCat receives purchase status and an anonymous ID, Apple handles payments, and Vercel hosts the website. If you share usage statistics and send feedback, the policy says emails, phone numbers and other numbers are stripped from it first. "Delete all data" in the settings removes what is on the device.',
+          'Per the policy, what leaves the phone is limited. Usage analytics go to Mixpanel, stored in the EU, only if you consent, under a random ID and without health values or journal text, and are deleted after two years. RevenueCat receives purchase status and an anonymous ID, Apple handles payments, and Vercel hosts the website. If you share usage statistics and send feedback, the policy says emails, phone numbers and other numbers are stripped from it first. "Delete all data" in the settings removes what is on the device.',
           'The policy lists some reads and exceptions: cycling power and FTP, period days for cycle awareness, an optional import of an Apple Health export, and an optional "Runs in my calendar" feature, where iCloud or Google calendar sync takes entries off the phone. The App Store privacy label says "Data Not Linked to You" and lists device ID and product-interaction data for analytics; that label is declared by the developer.',
           'The policy points to Croatia\'s data protection authority AZOP as a possible regulator and has a consumer health data section that cites Washington state.',
         ],
@@ -301,7 +301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Is Pajdo a medical app?',
-            a: 'No. The developer calls it a wellness companion that describes your measurements and never diagnoses, and the listing rates it 12+.',
+            a: 'No. The developer calls it a wellness companion that describes your measurements and never diagnoses, and the listing rates it 13+ (12+ on the Korean store).',
           },
           {
             q: 'Is it from the same developer as Castmates and Lyonesse?',
@@ -325,7 +325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Pajdo is a free Apple Health companion that, per its maker, answers questions on the iPhone through Apple Intelligence, with eight moods, charts behind every finding, free coaching plans and Pro tools for workout planning. Its latest release came out on 6 December 2026 and new versions keep arriving, so no stale warning applies. Against that, it is closed source, young, unrated on the App Store pages read on 22 December 2026, requires iOS 26, and the on-device claim cannot be checked. It suits Apple Watch owners who want their numbers explained and accept a young, closed app; readers looking for the same developer\'s other work can read the [Lyonesse review](/power-local-llm/lyonesse-review).',
+          'Pajdo is a free Apple Health companion that, per its maker, answers questions on the iPhone through Apple Intelligence, with eight moods, charts behind every finding, free coaching plans and Pro tools for workout planning. Its latest release came out on 6 December 2026 and new versions keep arriving, so no stale warning applies. Against that, it is closed source, young, with no ratings on the US, German, Japanese and Korean App Store pages read on 22 December 2026, requires iOS 26, and the on-device claim cannot be checked. It suits Apple Watch owners who want their numbers explained and accept a young, closed app; readers looking for the same developer\'s other work can read the [Lyonesse review](/power-local-llm/lyonesse-review).',
       },
       sources: {
         id: 'sources',
@@ -355,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      headline: 'Pajdo Review: Apple Health Companion That Answers on the iPhone',
+      headline: 'Pajdo Review: Apple Health Companion With On-Device AI, Per Its Maker',
       description:
         'Pajdo review: a free, closed-source iPhone and Apple Watch app that explains Apple Health data and, per its maker, answers questions with Apple Intelligence on the device. Updates, pricing, alternatives, privacy and what the sources do not confirm.',
       url: 'https://www.promptquorum.com/power-local-llm/pajdo-review',
@@ -393,7 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pajdo-review-hero-de.webp',
-    title: 'Pajdo-Rezension: Apple-Health-Begleiter, der auf dem iPhone antwortet',
+    title: 'Pajdo-Rezension: Apple-Health-Begleiter mit KI auf dem Gerät, laut Entwickler',
     seoTitle: 'Pajdo-Rezension: Apple-Health-Begleiter auf dem iPhone',
     intro:
       'Pajdo ist eine App für iPhone, iPad und Apple Watch, die Apple-Health-Daten liest und Fragen dazu laut Entwickler mit Apple Intelligence auf dem Gerät beantwortet. Der App Store führt sie unter dem Verkäufernamen Josip Markovic, demselben Entwickler wie [Castmates](/de/power-local-llm/castmates-review) und [Lyonesse](/de/power-local-llm/lyonesse-review); im deutschen Store heißt sie „Gewohnheiten & Fitness: Pajdo“. Sie erschien erstmals am 13. Oktober 2026 und wurde zuletzt am 6. Dezember 2026 aktualisiert (Version 1.7). Diese Rezension gibt den App-Store-Eintrag, die Website und die Datenschutzerklärung wieder, gelesen am 22. Dezember 2026.',
@@ -428,7 +428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Laut Website und Datenschutzerklärung ja: Gesundheitsdaten, Berechnungen und die Beantwortung von Fragen bleiben auf dem Gerät, ohne Konto. Optionale Nutzungsstatistiken, der Kaufstatus und bei aktivierter Kalender-Synchronisierung Kalendereinträge können es verlassen. Außerhalb des Entwicklers kann das niemand im Code prüfen, weil die App nicht quelloffen ist.',
         bullets: [
           'Kostenlos im [App Store](https://apps.apple.com/de/app/gewohnheiten-fitness-pajdo/id6811650058) für iPhone, iPad und Apple Watch; laut Eintrag ab iOS, iPadOS und watchOS 26.0.',
-          'Zuletzt aktualisiert am 6. Dezember 2026 (Version 1.7), laut Versionsverlauf im App Store, gelesen am 22. Dezember 2026.',
+          'Zuletzt aktualisiert am 6. Dezember 2026 (Version 1.7), laut Versionsverlauf im App Store.',
           'Liest Schlaf, HRV, Ruheherzfrequenz, Atemfrequenz, Handgelenktemperatur, Schritte und Workouts aus Apple Health.',
           'Vergleicht jeden Wert mit Ihrem eigenen üblichen Bereich, nicht mit Bevölkerungsdurchschnitten.',
           'Fragen beantwortet Apple Intelligence; ohne sie greift die App auf vorgefertigte Antworten zurück.',
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz und Netzwerknutzung',
         content: [
           '**Die Datenschutzerklärung mit Datum vom 29. Oktober 2026 sagt, Gesundheitsdaten verließen das Telefon nie und keine Ihrer Daten gingen „an uns, an Analysedienste, an iCloud oder an einen KI-Dienst in der Cloud“.** Sie ergänzt, die KI, die Ihre Fragen beantwortet, laufe ebenfalls auf Ihrem Gerät, Gesundheitsdaten und das, was Pajdo lernt, blieben außerhalb von iCloud und Geräte-Backups, sodass ein neues Telefon bei null beginnt, und iPhone und Apple Watch tauschten Daten verschlüsselt aus.',
-          'Was das Telefon verlässt, ist begrenzt. Nutzungsanalysen gehen nur mit Ihrer Einwilligung an Mixpanel, gespeichert in der EU, unter einer zufälligen ID und ohne Gesundheitswerte oder Tagebuchtext, und werden nach zwei Jahren gelöscht. RevenueCat erhält den Kaufstatus und eine anonyme ID, Apple wickelt Zahlungen ab, und Vercel hostet die Website. Wenn Sie Nutzungsstatistiken teilen und Feedback senden, werden laut Erklärung E-Mail-Adressen, Telefonnummern und andere Zahlen zuvor entfernt. „Delete all data“ in den Einstellungen entfernt, was auf dem Gerät liegt.',
+          'Laut Erklärung ist das, was das Telefon verlässt, begrenzt. Nutzungsanalysen gehen nur mit Ihrer Einwilligung an Mixpanel, gespeichert in der EU, unter einer zufälligen ID und ohne Gesundheitswerte oder Tagebuchtext, und werden nach zwei Jahren gelöscht. RevenueCat erhält den Kaufstatus und eine anonyme ID, Apple wickelt Zahlungen ab, und Vercel hostet die Website. Wenn Sie Nutzungsstatistiken teilen und Feedback senden, werden laut Erklärung E-Mail-Adressen, Telefonnummern und andere Zahlen zuvor entfernt. „Delete all data“ in den Einstellungen entfernt, was auf dem Gerät liegt.',
           'Die Erklärung nennt einige Lesezugriffe und Ausnahmen: Radleistung und FTP, Periodentage für die Zyklus-Wahrnehmung, einen optionalen Import eines Apple-Health-Exports und die optionale Funktion „Runs in my calendar“, bei der die Synchronisierung mit iCloud- oder Google-Kalender Einträge vom Telefon wegbringt. Das Datenschutzlabel im App Store lautet „Nicht mit dir verknüpfte Daten“ und nennt Geräte-ID und Interaktionsdaten für Analysen; dieses Label gibt der Entwickler selbst an.',
           'Die Erklärung verweist auf die kroatische Datenschutzbehörde AZOP als mögliche Aufsichtsbehörde und enthält einen Abschnitt zu Verbrauchergesundheitsdaten, der den US-Bundesstaat Washington nennt.',
         ],
@@ -673,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Ist Pajdo eine medizinische App?',
-            a: 'Nein. Der Entwickler nennt sie einen Wellness-Begleiter, der Ihre Messwerte beschreibt und nie diagnostiziert, und der Eintrag stuft sie ab 12 ein.',
+            a: 'Nein. Der Entwickler nennt sie einen Wellness-Begleiter, der Ihre Messwerte beschreibt und nie diagnostiziert, und der Eintrag stuft sie ab 13 ein (auf dem koreanischen Store ab 12).',
           },
           {
             q: 'Stammt sie vom selben Entwickler wie Castmates und Lyonesse?',
@@ -697,7 +697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Pajdo ist ein kostenloser Apple-Health-Begleiter, der laut Entwickler Fragen über Apple Intelligence auf dem iPhone beantwortet, mit acht Stimmungen, Diagrammen hinter jeder Aussage, kostenlosen Coaching-Plänen und Pro-Werkzeugen für die Trainingsplanung. Die App wurde am 6. Dezember 2026 zuletzt aktualisiert und wird aktiv veröffentlicht, daher gilt keine Warnung vor einem veralteten Projekt. Dagegen steht: Die App ist nicht quelloffen, jung, auf den am 22. Dezember 2026 gelesenen App-Store-Seiten unbewertet, erfordert iOS 26, und die Aussage zur Ausführung auf dem Gerät lässt sich nicht prüfen. Sie eignet sich für Apple-Watch-Besitzer, die ihre Werte erklärt haben möchten und eine junge, geschlossene App akzeptieren; wer die übrigen Apps desselben Entwicklers sucht, findet sie in der [Lyonesse-Rezension](/de/power-local-llm/lyonesse-review).',
+          'Pajdo ist ein kostenloser Apple-Health-Begleiter, der laut Entwickler Fragen über Apple Intelligence auf dem iPhone beantwortet, mit acht Stimmungen, Diagrammen hinter jeder Aussage, kostenlosen Coaching-Plänen und Pro-Werkzeugen für die Trainingsplanung. Die App wurde am 6. Dezember 2026 zuletzt aktualisiert und wird aktiv veröffentlicht, daher gilt keine Warnung vor einem veralteten Projekt. Dagegen steht: Die App ist nicht quelloffen, jung, auf den am 22. Dezember 2026 gelesenen App-Store-Seiten der USA, Deutschlands, Japans und Koreas ohne Bewertungen, erfordert iOS 26, und die Aussage zur Ausführung auf dem Gerät lässt sich nicht prüfen. Sie eignet sich für Apple-Watch-Besitzer, die ihre Werte erklärt haben möchten und eine junge, geschlossene App akzeptieren; wer die übrigen Apps desselben Entwicklers sucht, findet sie in der [Lyonesse-Rezension](/de/power-local-llm/lyonesse-review).',
       },
       sources: {
         id: 'sources',
@@ -733,10 +733,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pajdo-review-hero-es.webp',
-    title: 'Reseña de Pajdo: compañero de Apple Health que responde en el iPhone',
+    title: 'Reseña de Pajdo: compañero de Apple Health con IA en el dispositivo, según su desarrollador',
     seoTitle: 'Reseña de Pajdo: compañero de Apple Health en el iPhone',
     intro:
-      'Pajdo es una app para iPhone, iPad y Apple Watch que lee los datos de Apple Health y, según su desarrollador, responde preguntas sobre ellos con Apple Intelligence en el dispositivo. Figura con el nombre de vendedor Josip Markovic, el mismo desarrollador de [Castmates](/es/power-local-llm/castmates-review) y [Lyonesse](/es/power-local-llm/lyonesse-review); en la tienda española se llama «App Hábitos y fitness: Pajdo». Se lanzó el 13 de octubre de 2026 y se actualizó por última vez el 6 de diciembre de 2026 (versión 1.7). Esta reseña refleja su ficha del App Store, su sitio web y su política de privacidad, leídos el 22 de diciembre de 2026.',
+      'Pajdo es una app para iPhone, iPad y Apple Watch que lee los datos de Apple Health y, según su desarrollador, responde preguntas sobre ellos con Apple Intelligence en el dispositivo. Figura con el nombre de vendedor Josip Markovic, el mismo desarrollador de [Castmates](/es/power-local-llm/castmates-review) y [Lyonesse](/es/power-local-llm/lyonesse-review); en la tienda española se llama «Hábitos y fitness: Pajdo». Se lanzó el 13 de octubre de 2026 y se actualizó por última vez el 6 de diciembre de 2026 (versión 1.7). Esta reseña refleja su ficha del App Store, su sitio web y su política de privacidad, leídos el 22 de diciembre de 2026.',
     metaDescription:
       'Reseña de Pajdo: app gratis para iPhone y Apple Watch que explica datos de Apple Health y, según su desarrollador, responde en el dispositivo. Precios.',
     twitterDescription:
@@ -766,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Según su sitio web y su política de privacidad, sí: los datos de salud, los cálculos y las respuestas a las preguntas se quedan en el dispositivo, sin cuenta. Las estadísticas de uso opcionales, el estado de la compra y, si activas la sincronización del calendario, las entradas del calendario pueden salir. Nadie ajeno al desarrollador puede comprobarlo en el código, porque la app es de código cerrado.',
         bullets: [
           'Gratis en el [App Store](https://apps.apple.com/es/app/h%C3%A1bitos-y-fitness-pajdo/id6811650058) para iPhone, iPad y Apple Watch; según la ficha, requiere iOS, iPadOS y watchOS 26.0 o posterior.',
-          'Última actualización el 6 de diciembre de 2026 (versión 1.7), según el historial de versiones del App Store, leído el 22 de diciembre de 2026.',
+          'Última actualización el 6 de diciembre de 2026 (versión 1.7), según el historial de versiones del App Store.',
           'Lee de Apple Health el sueño, la HRV, la frecuencia cardíaca en reposo, la frecuencia respiratoria, la temperatura de la muñeca, los pasos y los entrenamientos.',
           'Compara cada cifra con tu propio rango habitual, no con promedios de la población.',
           'Las preguntas las responde Apple Intelligence; sin ella, la app recurre a respuestas predefinidas.',
@@ -908,7 +908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Resumen diario y repaso semanal.** Cada mañana se redacta un resumen breve en el dispositivo, y las notificaciones se limitan a unas dos al día.',
           '**Registros.** El ánimo, la energía, los síntomas y los minutos de atención plena se pueden registrar desde el iPhone, el Apple Watch o un widget; el ánimo, los síntomas y los minutos de atención plena pueden escribirse de vuelta en Apple Health.',
           '**Planes de entrenamiento guiado.** Según las notas de la versión: Walk to run (gratis, 9 semanas), Get into riding (gratis, 8 semanas de 3 salidas), un nuevo comienzo de 30 días (gratis, desde la 1.7), planes de carrera a partir de una entrevista con un entrenador de running y, en Pro, salidas en bici de 50, 100 o 160 km.',
-          '**Herramientas Pro.** Planes de entrenamiento que se adaptan al sueño y a la HRV y se pueden enviar al Apple Watch, planes de carrera de 5K a maratón, pruebas de dos semanas como un toque de queda de cafeína, correlaciones, carga de entrenamiento, un diario que se etiqueta solo y un informe en PDF para las consultas médicas con tendencias, síntomas, medicamentos y resultados de laboratorio.',
+          '**Herramientas Pro.** Planes de entrenamiento que se adaptan al sueño y a la HRV y se pueden enviar al Apple Watch, planes de carrera de 5K a maratón, pruebas de dos semanas como un límite horario para la cafeína, correlaciones, carga de entrenamiento, un diario que se etiqueta solo y un informe en PDF para las consultas médicas con tendencias, síntomas, medicamentos y resultados de laboratorio.',
           '**Registro del ciclo.** Existe un registro y calendario del ciclo opcional, y la ficha dice que Pajdo nunca hace predicciones a partir de él.',
         ],
       },
@@ -952,7 +952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad y uso de red',
         content: [
           '**La política de privacidad, con fecha del 29 de octubre de 2026, dice que los datos de salud nunca salen del teléfono y que ninguno de tus datos va «a nosotros, a analítica, a iCloud ni a un servicio de IA en la nube».** Añade que la IA que responde a tus preguntas también se ejecuta en tu dispositivo, que los datos de salud y lo que Pajdo aprende se mantienen fuera de iCloud y de las copias de seguridad del dispositivo, de modo que un teléfono nuevo empieza de cero, y que el iPhone y el Apple Watch intercambian datos cifrados.',
-          'Lo que sí sale del teléfono es limitado. La analítica de uso va a Mixpanel, almacenada en la UE, solo si das tu consentimiento, con un ID aleatorio y sin valores de salud ni texto del diario, y se borra a los dos años. RevenueCat recibe el estado de la compra y un ID anónimo, Apple gestiona los pagos y Vercel aloja el sitio web. Si compartes estadísticas de uso y envías comentarios, la política dice que antes se eliminan los correos, teléfonos y otros números. «Delete all data» en los ajustes borra lo que hay en el dispositivo.',
+          'Según la política, lo que sale del teléfono es limitado. La analítica de uso va a Mixpanel, almacenada en la UE, solo si das tu consentimiento, con un ID aleatorio y sin valores de salud ni texto del diario, y se borra a los dos años. RevenueCat recibe el estado de la compra y un ID anónimo, Apple gestiona los pagos y Vercel aloja el sitio web. Si compartes estadísticas de uso y envías comentarios, la política dice que antes se eliminan los correos, teléfonos y otros números. «Delete all data» en los ajustes borra lo que hay en el dispositivo.',
           'La política enumera algunas lecturas y excepciones: potencia y FTP de ciclismo, días de regla para la conciencia del ciclo, una importación opcional de una exportación de Apple Health y una función opcional «Runs in my calendar», en la que la sincronización con el calendario de iCloud o Google saca entradas del teléfono. La etiqueta de privacidad del App Store dice «Datos no vinculados contigo» y enumera el ID del dispositivo y datos de interacción con el producto para analítica; esa etiqueta la declara el propio desarrollador.',
           'La política señala a la autoridad croata de protección de datos AZOP como posible regulador y tiene una sección de datos de salud del consumidor que cita el estado de Washington.',
         ],
@@ -1007,11 +1007,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué idiomas admite y hay versión en español?',
-            a: 'El sitio web y la ficha nombran 17 idiomas, entre ellos español, inglés, alemán, francés, portugués, japonés, coreano y chino; la app sigue el idioma configurado en el iPhone. La ficha española se llama «App Hábitos y fitness: Pajdo» (8,99 €, 44,99 € y 79,99 €) y el sitio web existe en español en [get-pajdo.app/es](https://get-pajdo.app/es/). El árabe no está entre los idiomas.',
+            a: 'El sitio web y la ficha nombran 17 idiomas, entre ellos español, inglés, alemán, francés, portugués, japonés, coreano y chino; la app sigue el idioma configurado en el iPhone. La ficha española se llama «Hábitos y fitness: Pajdo» (8,99 €, 44,99 € y 79,99 €) y el sitio web existe en español en [get-pajdo.app/es](https://get-pajdo.app/es/). El árabe no está entre los idiomas.',
           },
           {
             q: '¿Pajdo es una app médica?',
-            a: 'No. El desarrollador la describe como un compañero de bienestar que describe tus mediciones y nunca diagnostica, y la ficha la clasifica para mayores de 12.',
+            a: 'No. El desarrollador la describe como un compañero de bienestar que describe tus mediciones y nunca diagnostica, y la ficha la clasifica para mayores de 13 (de 12 en la tienda coreana).',
           },
           {
             q: '¿Es del mismo desarrollador que Castmates y Lyonesse?',
@@ -1026,7 +1026,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Según el sitio web de Pajdo, las tres leen los mismos datos de Apple Health; Pajdo muestra un estado de ánimo en lugar de una puntuación y te deja preguntar por tus cifras en el iPhone. Según sus fichas del App Store, Athlytic y Bevel se centran en puntuaciones de recuperación y son de descarga gratuita con suscripción Pro. PromptQuorum no las ha comparado en la práctica.',
           },
           {
-            q: '¿Por qué se llama «App Hábitos y fitness: Pajdo» en el App Store?',
+            q: '¿Por qué se llama «Hábitos y fitness: Pajdo» en el App Store?',
             a: 'Según las notas de la versión 1.5.1 (14 de noviembre de 2026), Pajdo tiene un nombre nuevo en el App Store para que quienes buscan un rastreador de salud y sueño lo encuentren, y todo funciona como antes. El título cambia según la tienda; en la de EE. UU. es «Fitness & Habit Tracker: Pajdo».',
           },
         ],
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Pajdo es un compañero de Apple Health gratuito que, según su desarrollador, responde a tus preguntas en el iPhone mediante Apple Intelligence, con ocho estados de ánimo, gráficos detrás de cada hallazgo, planes guiados gratuitos y herramientas Pro para planificar entrenamientos. Se actualizó por última vez el 6 de diciembre de 2026 y se publica con frecuencia, así que no se aplica ninguna advertencia de proyecto abandonado. En contra: es de código cerrado, joven, sin valoraciones en las fichas del App Store leídas el 22 de diciembre de 2026, requiere iOS 26 y la afirmación sobre el funcionamiento en el dispositivo no puede comprobarse. Encaja con quienes tienen Apple Watch y quieren que les expliquen sus cifras y aceptan una app joven y cerrada; quien busque el resto del trabajo del mismo desarrollador puede leer la [reseña de Lyonesse](/es/power-local-llm/lyonesse-review).',
+          'Pajdo es un compañero de Apple Health gratuito que, según su desarrollador, responde a tus preguntas en el iPhone mediante Apple Intelligence, con ocho estados de ánimo, gráficos detrás de cada hallazgo, planes guiados gratuitos y herramientas Pro para planificar entrenamientos. Se actualizó por última vez el 6 de diciembre de 2026 y se publica con frecuencia, así que no se aplica ninguna advertencia de proyecto abandonado. En contra: es de código cerrado, joven, sin valoraciones en las fichas del App Store de EE. UU., Alemania, Japón y Corea leídas el 22 de diciembre de 2026, requiere iOS 26 y la afirmación sobre el funcionamiento en el dispositivo no puede comprobarse. Encaja con quienes tienen Apple Watch y quieren que les expliquen sus cifras y aceptan una app joven y cerrada; quien busque el resto del trabajo del mismo desarrollador puede leer la [reseña de Lyonesse](/es/power-local-llm/lyonesse-review).',
       },
       sources: {
         id: 'sources',
@@ -1071,10 +1071,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pajdo-review-hero-fr.webp',
-    title: 'Avis sur Pajdo : compagnon Apple Health qui répond sur l\'iPhone',
+    title: 'Avis sur Pajdo : compagnon Apple Health, IA sur l\'appareil selon son développeur',
     seoTitle: 'Avis sur Pajdo : compagnon Apple Health sur l\'iPhone',
     intro:
-      'Pajdo est une application pour iPhone, iPad et Apple Watch qui lit les données d\'Apple Health et, selon son développeur, répond aux questions à leur sujet avec Apple Intelligence, sur l\'appareil. Elle est publiée sous le nom de vendeur Josip Markovic, le même développeur que [Castmates](/fr/power-local-llm/castmates-review) et [Lyonesse](/fr/power-local-llm/lyonesse-review) ; sur la boutique française, elle s\'appelle « App Habitudes & sport : Pajdo ». Elle est sortie le 13 octobre 2026 et a été mise à jour pour la dernière fois le 6 décembre 2026 (version 1.7). Cet avis reflète sa fiche App Store, son site web et sa politique de confidentialité, lus le 22 décembre 2026.',
+      'Pajdo est une application pour iPhone, iPad et Apple Watch qui lit les données d\'Apple Health et, selon son développeur, répond aux questions à leur sujet avec Apple Intelligence, sur l\'appareil. Elle est publiée sous le nom de vendeur Josip Markovic, le même développeur que [Castmates](/fr/power-local-llm/castmates-review) et [Lyonesse](/fr/power-local-llm/lyonesse-review) ; sur la boutique française, elle s\'appelle « Habitudes & sport : Pajdo ». Elle est sortie le 13 octobre 2026 et a été mise à jour pour la dernière fois le 6 décembre 2026 (version 1.7). Cet avis reflète sa fiche App Store, son site web et sa politique de confidentialité, lus le 22 décembre 2026.',
     metaDescription:
       'Avis sur Pajdo : appli gratuite iPhone et Apple Watch qui explique les données Apple Health et, selon son développeur, répond sur l\'appareil. Prix.',
     twitterDescription:
@@ -1104,7 +1104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'D\'après son site et sa politique de confidentialité, oui : les données de santé, les calculs et les réponses aux questions restent sur l\'appareil, sans compte. Des statistiques d\'usage facultatives, l\'état des achats et, si vous activez la synchronisation du calendrier, des entrées de calendrier peuvent le quitter. Personne en dehors du développeur ne peut le vérifier dans le code, car l\'appli est propriétaire.',
         bullets: [
           'Gratuite sur l\'[App Store](https://apps.apple.com/fr/app/habitudes-sport-pajdo/id6811650058) pour iPhone, iPad et Apple Watch ; selon la fiche, iOS, iPadOS et watchOS 26.0 ou plus récent.',
-          'Dernière mise à jour le 6 décembre 2026 (version 1.7), d\'après l\'historique des versions de l\'App Store, lu le 22 décembre 2026.',
+          'Dernière mise à jour le 6 décembre 2026 (version 1.7), d\'après l\'historique des versions de l\'App Store.',
           'Lit le sommeil, la HRV, la fréquence cardiaque au repos, la fréquence respiratoire, la température au poignet, les pas et les séances d\'entraînement depuis Apple Health.',
           'Compare chaque valeur à votre propre plage habituelle, pas à des moyennes de population.',
           'Les questions reçoivent une réponse d\'Apple Intelligence ; sans elle, l\'appli retombe sur des réponses préécrites.',
@@ -1246,7 +1246,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Point du jour et bilan hebdomadaire.** Un court point est rédigé sur l\'appareil chaque matin, et les notifications sont limitées à environ deux par jour.',
           '**Suivi.** L\'humeur, l\'énergie, les symptômes et les minutes de pleine conscience se saisissent depuis l\'iPhone, l\'Apple Watch ou un widget ; l\'humeur, les symptômes et les minutes de pleine conscience peuvent être réécrits dans Apple Health.',
           '**Plans d\'accompagnement.** D\'après les notes de version : Walk to run (gratuit, 9 semaines), Get into riding (gratuit, 8 semaines de 3 sorties), un nouveau départ de 30 jours (gratuit, depuis la 1.7), des plans de course issus d\'un entretien avec un coach de course et, en Pro, des sorties vélo de 50, 100 ou 160 km.',
-          '**Outils Pro.** Des plans d\'entraînement qui s\'adaptent au sommeil et à la HRV et peuvent être envoyés à l\'Apple Watch, des plans de course du 5 km au marathon, des tests de deux semaines comme un couvre-feu de la caféine, des corrélations, la charge d\'entraînement, un journal qui s\'étiquette seul et un rapport PDF pour les consultations médicales avec tendances, symptômes, médicaments et résultats d\'analyses.',
+          '**Outils Pro.** Des plans d\'entraînement qui s\'adaptent au sommeil et à la HRV et peuvent être envoyés à l\'Apple Watch, des plans de course du 5 km au marathon, des tests de deux semaines comme une heure limite pour la caféine, des corrélations, la charge d\'entraînement, un journal qui s\'étiquette seul et un rapport PDF pour les consultations médicales avec tendances, symptômes, médicaments et résultats d\'analyses.',
           '**Suivi du cycle.** Un suivi du cycle et un calendrier facultatifs existent, et la fiche indique que Pajdo n\'en tire jamais de prédictions.',
         ],
       },
@@ -1290,7 +1290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Vie privée et usage du réseau',
         content: [
           '**La politique de confidentialité, datée du 29 octobre 2026, dit que les données de santé ne quittent jamais le téléphone et qu\'aucune de vos données ne va « chez nous, chez un service d\'analyse, dans iCloud ni vers un service d\'IA dans le cloud ».** Elle ajoute que l\'IA qui répond à vos questions s\'exécute aussi sur votre appareil, que les données de santé et ce que Pajdo apprend restent hors d\'iCloud et des sauvegardes de l\'appareil, si bien qu\'un nouveau téléphone repart de zéro, et que l\'iPhone et l\'Apple Watch échangent des données chiffrées.',
-          'Ce qui quitte le téléphone est limité. Les analyses d\'usage vont à Mixpanel, stockées dans l\'UE, uniquement avec votre consentement, sous un identifiant aléatoire et sans valeurs de santé ni texte du journal, et sont supprimées après deux ans. RevenueCat reçoit l\'état des achats et un identifiant anonyme, Apple gère les paiements et Vercel héberge le site. Si vous partagez des statistiques d\'usage et envoyez un commentaire, la politique indique que les e-mails, numéros de téléphone et autres nombres en sont retirés au préalable. « Delete all data » dans les réglages efface ce qui se trouve sur l\'appareil.',
+          'Selon la politique, ce qui quitte le téléphone est limité. Les analyses d\'usage vont à Mixpanel, stockées dans l\'UE, uniquement avec votre consentement, sous un identifiant aléatoire et sans valeurs de santé ni texte du journal, et sont supprimées après deux ans. RevenueCat reçoit l\'état des achats et un identifiant anonyme, Apple gère les paiements et Vercel héberge le site. Si vous partagez des statistiques d\'usage et envoyez un commentaire, la politique indique que les e-mails, numéros de téléphone et autres nombres en sont retirés au préalable. « Delete all data » dans les réglages efface ce qui se trouve sur l\'appareil.',
           'La politique énumère quelques lectures et exceptions : puissance et FTP en vélo, jours de règles pour la prise en compte du cycle, une importation facultative d\'un export Apple Health et une fonction facultative « Runs in my calendar », où la synchronisation avec le calendrier iCloud ou Google fait sortir des entrées du téléphone. L\'étiquette de confidentialité de l\'App Store indique « Données n\'établissant aucun lien avec vous » et cite l\'identifiant d\'appareil et les données d\'interaction avec le produit pour l\'analyse ; cette étiquette est déclarée par le développeur.',
           'La politique renvoie à l\'autorité croate de protection des données AZOP comme régulateur possible et comporte une section sur les données de santé grand public qui cite l\'État de Washington.',
         ],
@@ -1345,11 +1345,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelles langues sont prises en charge, et Pajdo existe-t-elle en français ?',
-            a: 'Le site et la fiche citent 17 langues, dont le français, l\'anglais, l\'allemand, l\'espagnol, le portugais, le japonais, le coréen et le chinois ; l\'appli suit la langue réglée sur l\'iPhone. La fiche française s\'appelle « App Habitudes & sport : Pajdo » (8,99 €, 44,99 € et 79,99 €) et le site existe en français sur [get-pajdo.app/fr](https://get-pajdo.app/fr/). L\'arabe ne fait pas partie des langues.',
+            a: 'Le site et la fiche citent 17 langues, dont le français, l\'anglais, l\'allemand, l\'espagnol, le portugais, le japonais, le coréen et le chinois ; l\'appli suit la langue réglée sur l\'iPhone. La fiche française s\'appelle « Habitudes & sport : Pajdo » (8,99 €, 44,99 € et 79,99 €) et le site existe en français sur [get-pajdo.app/fr](https://get-pajdo.app/fr/). L\'arabe ne fait pas partie des langues.',
           },
           {
             q: 'Pajdo est-elle une appli médicale ?',
-            a: 'Non. Le développeur la présente comme un compagnon de bien-être qui décrit vos mesures et ne pose jamais de diagnostic, et la fiche la classe 12+.',
+            a: 'Non. Le développeur la présente comme un compagnon de bien-être qui décrit vos mesures et ne pose jamais de diagnostic, et la fiche la classe 13+ (12+ sur la boutique coréenne).',
           },
           {
             q: 'Vient-elle du même développeur que Castmates et Lyonesse ?',
@@ -1364,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Selon le site de Pajdo, les trois lisent les mêmes données Apple Health ; Pajdo affiche une humeur plutôt qu\'un score et vous laisse poser des questions sur vos chiffres sur l\'iPhone. Selon leurs fiches App Store, Athlytic et Bevel misent sur des scores de récupération et se téléchargent gratuitement avec un abonnement Pro. PromptQuorum ne les a pas comparées en conditions réelles.',
           },
           {
-            q: 'Pourquoi s\'appelle-t-elle « App Habitudes & sport : Pajdo » sur l\'App Store ?',
+            q: 'Pourquoi s\'appelle-t-elle « Habitudes & sport : Pajdo » sur l\'App Store ?',
             a: 'D\'après les notes de la version 1.5.1 (14 novembre 2026), Pajdo a un nouveau nom sur l\'App Store pour que ceux qui cherchent un suivi de santé et de sommeil la trouvent, et tout fonctionne comme avant. Le titre varie selon la boutique ; sur la boutique américaine, c\'est « Fitness & Habit Tracker: Pajdo ».',
           },
         ],
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Pajdo est un compagnon Apple Health gratuit qui, selon son développeur, répond aux questions sur l\'iPhone grâce à Apple Intelligence, avec huit humeurs, des graphiques derrière chaque conclusion, des plans d\'accompagnement gratuits et des outils Pro pour planifier ses entraînements. Elle a été mise à jour pour la dernière fois le 6 décembre 2026 et reçoit des versions régulières, donc aucun avertissement de projet abandonné ne s\'applique. En face : l\'appli est propriétaire, récente, sans note sur les pages App Store lues le 22 décembre 2026, exige iOS 26, et l\'affirmation d\'un fonctionnement sur l\'appareil ne peut pas être vérifiée. Elle convient aux propriétaires d\'Apple Watch qui veulent comprendre leurs chiffres et acceptent une appli jeune et fermée ; ceux qui cherchent les autres réalisations du même développeur peuvent lire le [test de Lyonesse](/fr/power-local-llm/lyonesse-review).',
+          'Pajdo est un compagnon Apple Health gratuit qui, selon son développeur, répond aux questions sur l\'iPhone grâce à Apple Intelligence, avec huit humeurs, des graphiques derrière chaque conclusion, des plans d\'accompagnement gratuits et des outils Pro pour planifier ses entraînements. Elle a été mise à jour pour la dernière fois le 6 décembre 2026 et reçoit des versions régulières, donc aucun avertissement de projet abandonné ne s\'applique. En face : l\'appli est propriétaire, récente, sans note sur les pages App Store des États-Unis, d\'Allemagne, du Japon et de Corée lues le 22 décembre 2026, exige iOS 26, et l\'affirmation d\'un fonctionnement sur l\'appareil ne peut pas être vérifiée. Elle convient aux propriétaires d\'Apple Watch qui veulent comprendre leurs chiffres et acceptent une appli jeune et fermée ; ceux qui cherchent les autres réalisations du même développeur peuvent lire le [avis sur Lyonesse](/fr/power-local-llm/lyonesse-review).',
       },
       sources: {
         id: 'sources',
@@ -1393,8 +1393,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Test de Lyonesse](/fr/power-local-llm/lyonesse-review) — l\'appli de transcription et de chat de documents sur l\'appareil du même développeur.',
-          '[Test de Castmates](/fr/power-local-llm/castmates-review) — l\'appli de chat de personnages IA hors ligne du même développeur.',
+          '[Avis sur Lyonesse](/fr/power-local-llm/lyonesse-review) — l\'appli de transcription et de chat de documents sur l\'appareil du même développeur.',
+          '[Avis sur Castmates](/fr/power-local-llm/castmates-review) — l\'appli de chat de personnages IA hors ligne du même développeur.',
           '[IA locale sur iPhone : le guide](/fr/power-local-llm/local-ai-on-iphone-guide) — ce que l\'IA locale peut et ne peut pas faire sur un iPhone.',
           '[Les meilleures applis de LLM local pour iPhone en 2026](/fr/power-local-llm/best-local-llm-apps-iphone-2026) — le panorama plus large pour iPhone.',
         ],
@@ -1409,7 +1409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pajdo-review-hero-ja.webp',
-    title: 'Pajdoレビュー：iPhone上で答えるApple Healthコンパニオン',
+    title: 'Pajdoレビュー：開発者によれば端末上のAIで答えるApple Healthコンパニオン',
     seoTitle: 'Pajdoレビュー：iPhoneのApple Healthアプリ',
     intro:
       'Pajdoは、Apple Healthのデータを読み取り、開発者によれば端末上のApple Intelligenceでそのデータに関する質問に答える、iPhone・iPad・Apple Watch向けのアプリです。App Storeでは販売元名Josip Markovicで掲載されており、[Castmates](/ja/power-local-llm/castmates-review)や[Lyonesse](/ja/power-local-llm/lyonesse-review)と同じ開発者です。日本のApp Storeでの名称は「習慣トラッカー・フィットネス: Pajdo」です。初回リリースは2026年10月13日、最終更新は2026年12月6日（バージョン1.7）です。本レビューは、2026年12月22日に読み取ったApp Storeの掲載情報、公式サイト、プライバシーポリシーに基づいています。',
@@ -1442,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '公式サイトとプライバシーポリシーによれば、そのとおりです。健康データ、計算、質問への回答は端末上にとどまり、アカウントは不要です。端末の外に出うるのは、任意の利用統計、購入状況、そしてカレンダー同期をオンにした場合のカレンダーの項目です。アプリはクローズドソースのため、開発者以外にはコードでこれを確認できません。',
         bullets: [
           '[App Store](https://apps.apple.com/jp/app/%E7%BF%92%E6%85%A3%E3%83%88%E3%83%A9%E3%83%83%E3%82%AB%E3%83%BC-%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%8D%E3%82%B9-pajdo/id6811650058)でiPhone・iPad・Apple Watch向けに無料。掲載情報ではiOS／iPadOS／watchOS 26.0以降が必要です。',
-          '最終更新は2026年12月6日（バージョン1.7）。2026年12月22日に読み取ったApp Storeのバージョン履歴によります。',
+          '最終更新は2026年12月6日（バージョン1.7）。App Storeのバージョン履歴によります。',
           'Apple Healthから、睡眠、HRV、安静時心拍数、呼吸数、手首の皮膚温、歩数、ワークアウトを読み取ります。',
           '各数値は、母集団の平均ではなく、あなた自身のふだんの範囲と比べます。',
           '質問にはApple Intelligenceが答えます。使えない場合は、あらかじめ用意された返答に切り替わります。',
@@ -1628,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシーとネットワーク利用',
         content: [
           '**2026年10月29日付のプライバシーポリシーは、健康データが端末の外に出ることはなく、あなたのデータは「当社にも、分析にも、iCloudにも、クラウド上のAIサービスにも」送られないと述べています。** さらに、質問に答えるAIも端末上で動くこと、健康データとPajdoが学習した内容はiCloudやデバイスのバックアップに含まれず、新しいiPhoneでは最初からやり直しになること、iPhoneとApple Watchは暗号化された形でデータをやり取りすることも記されています。',
-          '端末の外に出るものは限られています。利用分析は、同意した場合にのみ、ランダムなIDで、健康の数値やジャーナルの文章を含まない形でMixpanel（EUで保管）に送られ、2年後に削除されます。RevenueCatは購入状況と匿名のIDを受け取り、決済はApple、公式サイトのホスティングはVercelが担います。利用統計を共有してフィードバックを送る場合は、メールアドレス、電話番号、その他の数字が事前に除かれるとポリシーは述べています。設定の「Delete all data」で端末上のデータが削除されます。',
+          'ポリシーによれば、端末の外に出るものは限られています。利用分析は、同意した場合にのみ、ランダムなIDで、健康の数値やジャーナルの文章を含まない形でMixpanel（EUで保管）に送られ、2年後に削除されます。RevenueCatは購入状況と匿名のIDを受け取り、決済はApple、公式サイトのホスティングはVercelが担います。利用統計を共有してフィードバックを送る場合は、メールアドレス、電話番号、その他の数字が事前に除かれるとポリシーは述べています。設定の「Delete all data」で端末上のデータが削除されます。',
           'ポリシーには、読み取りや例外もいくつか挙げられています。サイクリングのパワーとFTP、周期の把握のための生理日、Apple Healthのエクスポートの任意の取り込み、そして任意の「Runs in my calendar」機能です。この機能では、iCloudまたはGoogleのカレンダー同期により項目が端末の外に出ます。App Storeのプライバシーラベルは「ユーザに関連付けられないデータ」で、分析のためのデバイスIDと製品の操作データが挙げられていますが、このラベルは開発者の自己申告です。',
           'ポリシーは、クロアチアのデータ保護当局AZOPを規制当局の可能性として挙げ、ワシントン州を引用した消費者健康データの節を設けています。',
         ],
@@ -1687,7 +1687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Pajdoは医療アプリですか？',
-            a: 'いいえ。開発者はウェルネスのコンパニオンと呼び、測定値を説明するだけで診断はしないと述べています。掲載情報の年齢区分は12+です。',
+            a: 'いいえ。開発者はウェルネスのコンパニオンと呼び、測定値を説明するだけで診断はしないと述べています。掲載情報の年齢区分は13+です（韓国のストアでは12+）。',
           },
           {
             q: 'CastmatesやLyonesseと同じ開発者ですか？',
@@ -1711,7 +1711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'Pajdoは、開発者によれば質問への回答がApple IntelligenceによってiPhone上で動く無料のApple Healthコンパニオンで、8つのムード、すべての結果の裏にあるグラフ、無料のコーチングプラン、ワークアウト計画のためのPro機能を備えています。最終更新は2026年12月6日で、リリースが続いているため、放置プロジェクトの警告は該当しません。一方で、クローズドソースで新しく、2026年12月22日に読み取ったApp Storeページでは評価がなく、iOS 26が必要で、端末上で動作するという主張は確認できません。自分の数値を説明してほしく、新しくてクローズドなアプリを受け入れられるApple Watchユーザーに向いています。同じ開発者の別のアプリは[Lyonesseレビュー](/ja/power-local-llm/lyonesse-review)で読めます。',
+          'Pajdoは、開発者によれば質問への回答がApple IntelligenceによってiPhone上で動く無料のApple Healthコンパニオンで、8つのムード、すべての結果の裏にあるグラフ、無料のコーチングプラン、ワークアウト計画のためのPro機能を備えています。最終更新は2026年12月6日で、リリースが続いているため、放置プロジェクトの警告は該当しません。一方で、クローズドソースで新しく、2026年12月22日に読み取った米国・ドイツ・日本・韓国のApp Storeページでは評価がなく、iOS 26が必要で、端末上で動作するという主張は確認できません。自分の数値を説明してほしく、新しくてクローズドなアプリを受け入れられるApple Watchユーザーに向いています。同じ開発者の別のアプリは[Lyonesseレビュー](/ja/power-local-llm/lyonesse-review)で読めます。',
       },
       sources: {
         id: 'sources',
@@ -1747,10 +1747,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pajdo-review-hero-pt.webp',
-    title: 'Análise do Pajdo: companheiro do Apple Health que responde no iPhone',
+    title: 'Análise do Pajdo: companheiro do Apple Health com IA no aparelho, segundo o desenvolvedor',
     seoTitle: 'Análise do Pajdo: companheiro do Apple Health no iPhone',
     intro:
-      'O Pajdo é um app para iPhone, iPad e Apple Watch que lê os dados do Apple Health e, segundo o desenvolvedor, responde a perguntas sobre eles com a Apple Intelligence no aparelho. Está listado com o nome de vendedor Josip Markovic, o mesmo desenvolvedor do [Castmates](/pt/power-local-llm/castmates-review) e do [Lyonesse](/pt/power-local-llm/lyonesse-review); na loja brasileira, chama-se "App Hábitos e fitness: Pajdo". Foi lançado em 13 de outubro de 2026 e atualizado pela última vez em 6 de dezembro de 2026 (versão 1.7). Esta análise reflete a página da App Store, o site e a política de privacidade, lidos em 22 de dezembro de 2026.',
+      'O Pajdo é um app para iPhone, iPad e Apple Watch que lê os dados do Apple Health e, segundo o desenvolvedor, responde a perguntas sobre eles com a Apple Intelligence no aparelho. Está listado com o nome de vendedor Josip Markovic, o mesmo desenvolvedor do [Castmates](/pt/power-local-llm/castmates-review) e do [Lyonesse](/pt/power-local-llm/lyonesse-review); na loja brasileira, chama-se "Hábitos e fitness: Pajdo". Foi lançado em 13 de outubro de 2026 e atualizado pela última vez em 6 de dezembro de 2026 (versão 1.7). Esta análise reflete a página da App Store, o site e a política de privacidade, lidos em 22 de dezembro de 2026.',
     metaDescription:
       'Análise do Pajdo: app grátis para iPhone e Apple Watch que explica dados do Apple Health e, segundo o desenvolvedor, responde no aparelho. Preços.',
     twitterDescription:
@@ -1780,7 +1780,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Segundo o site e a política de privacidade, sim: os dados de saúde, os cálculos e as respostas às perguntas ficam no aparelho, sem conta. Estatísticas de uso opcionais, o status da compra e, se você ativar a sincronização do calendário, entradas do calendário podem sair. Ninguém fora do desenvolvedor consegue verificar isso no código, porque o app é de código fechado.',
         bullets: [
           'Gratuito na [App Store](https://apps.apple.com/br/app/h%C3%A1bitos-e-fitness-pajdo/id6811650058) para iPhone, iPad e Apple Watch; segundo a página, exige iOS, iPadOS e watchOS 26.0 ou posterior.',
-          'Última atualização em 6 de dezembro de 2026 (versão 1.7), segundo o histórico de versões da App Store lido em 22 de dezembro de 2026.',
+          'Última atualização em 6 de dezembro de 2026 (versão 1.7), segundo o histórico de versões da App Store.',
           'Lê do Apple Health o sono, a HRV, a frequência cardíaca em repouso, a frequência respiratória, a temperatura do pulso, os passos e os treinos.',
           'Compara cada número com a sua própria faixa habitual, não com médias da população.',
           'As perguntas são respondidas pela Apple Intelligence; sem ela, o app recorre a respostas predefinidas.',
@@ -1922,7 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Resumo diário e retrospectiva semanal.** Um resumo curto é escrito no aparelho a cada manhã, e as notificações se limitam a cerca de duas por dia.',
           '**Registros.** Humor, energia, sintomas e minutos de atenção plena podem ser registrados pelo iPhone, pelo Apple Watch ou por um widget; humor, sintomas e minutos de atenção plena podem ser gravados de volta no Apple Health.',
           '**Planos de treino guiado.** Segundo as notas da versão: Walk to run (grátis, 9 semanas), Get into riding (grátis, 8 semanas de 3 pedaladas), um recomeço de 30 dias (grátis, desde a 1.7), planos de corrida a partir de uma entrevista com um treinador e, no Pro, pedaladas de evento de 50, 100 ou 160 km.',
-          '**Ferramentas Pro.** Planos de treino que se adaptam ao sono e à HRV e podem ser enviados ao Apple Watch, planos de corrida de 5K a maratona, testes de duas semanas como um toque de recolher da cafeína, correlações, carga de treino, um diário que se etiqueta sozinho e um relatório em PDF para consultas médicas com tendências, sintomas, medicamentos e resultados de exames.',
+          '**Ferramentas Pro.** Planos de treino que se adaptam ao sono e à HRV e podem ser enviados ao Apple Watch, planos de corrida de 5K a maratona, testes de duas semanas como um horário-limite para a cafeína, correlações, carga de treino, um diário que se etiqueta sozinho e um relatório em PDF para consultas médicas com tendências, sintomas, medicamentos e resultados de exames.',
           '**Registro do ciclo.** Existe um registro e calendário de ciclo opcional, e a página diz que o Pajdo nunca faz previsões a partir dele.',
         ],
       },
@@ -1966,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade e uso de rede',
         content: [
           '**A política de privacidade, com data de 29 de outubro de 2026, diz que os dados de saúde nunca saem do celular e que nenhum dos seus dados vai "para nós, para análises, para o iCloud ou para um serviço de IA na nuvem".** Acrescenta que a IA que responde às suas perguntas também roda no seu aparelho, que os dados de saúde e o que o Pajdo aprende ficam fora do iCloud e dos backups do aparelho, de modo que um celular novo começa do zero, e que o iPhone e o Apple Watch trocam dados de forma criptografada.',
-          'O que sai do celular é limitado. A análise de uso vai para o Mixpanel, armazenada na UE, apenas se você consentir, com um ID aleatório e sem valores de saúde nem texto do diário, e é apagada após dois anos. A RevenueCat recebe o status da compra e um ID anônimo, a Apple processa os pagamentos e a Vercel hospeda o site. Se você compartilhar estatísticas de uso e enviar comentários, a política diz que e-mails, telefones e outros números são removidos antes. "Delete all data" nos ajustes remove o que está no aparelho.',
+          'Segundo a política, o que sai do celular é limitado. A análise de uso vai para o Mixpanel, armazenada na UE, apenas se você consentir, com um ID aleatório e sem valores de saúde nem texto do diário, e é apagada após dois anos. A RevenueCat recebe o status da compra e um ID anônimo, a Apple processa os pagamentos e a Vercel hospeda o site. Se você compartilhar estatísticas de uso e enviar comentários, a política diz que e-mails, telefones e outros números são removidos antes. "Delete all data" nos ajustes remove o que está no aparelho.',
           'A política lista algumas leituras e exceções: potência e FTP no ciclismo, dias de menstruação para a percepção do ciclo, uma importação opcional de uma exportação do Apple Health e um recurso opcional "Runs in my calendar", em que a sincronização com o calendário do iCloud ou do Google tira entradas do celular. O rótulo de privacidade da App Store diz "Dados não vinculados a você" e lista ID do dispositivo e dados de interação com o produto para análises; esse rótulo é declarado pelo próprio desenvolvedor.',
           'A política aponta a autoridade croata de proteção de dados AZOP como possível reguladora e tem uma seção sobre dados de saúde do consumidor que cita o estado de Washington.',
         ],
@@ -2021,11 +2021,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais idiomas ele suporta e existe em português?',
-            a: 'O site e a página nomeiam 17 idiomas, entre eles português, inglês, alemão, francês, espanhol, japonês, coreano e chinês; o app segue o idioma definido no iPhone. A página brasileira chama-se "App Hábitos e fitness: Pajdo" (R$ 49,90, R$ 249,90 e R$ 499,90) e o site existe em português em [get-pajdo.app/pt](https://get-pajdo.app/pt/). O árabe não está entre os idiomas.',
+            a: 'O site e a página nomeiam 17 idiomas, entre eles português, inglês, alemão, francês, espanhol, japonês, coreano e chinês; o app segue o idioma definido no iPhone. A página brasileira chama-se "Hábitos e fitness: Pajdo" (R$ 49,90, R$ 249,90 e R$ 499,90) e o site existe em português em [get-pajdo.app/pt](https://get-pajdo.app/pt/). O árabe não está entre os idiomas.',
           },
           {
             q: 'O Pajdo é um app médico?',
-            a: 'Não. O desenvolvedor o descreve como um companheiro de bem-estar que descreve suas medições e nunca faz diagnósticos, e a página o classifica como 12+.',
+            a: 'Não. O desenvolvedor o descreve como um companheiro de bem-estar que descreve suas medições e nunca faz diagnósticos, e a página o classifica entre 12+ e 13+, conforme a loja.',
           },
           {
             q: 'É do mesmo desenvolvedor do Castmates e do Lyonesse?',
@@ -2040,7 +2040,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             a: 'Segundo o site do Pajdo, os três leem os mesmos dados do Apple Health; o Pajdo mostra um humor em vez de uma nota e deixa você perguntar sobre seus números no iPhone. Segundo as páginas da App Store, o Athlytic e o Bevel giram em torno de notas de recuperação e são de download gratuito com assinatura Pro. A PromptQuorum não os comparou na prática.',
           },
           {
-            q: 'Por que se chama "App Hábitos e fitness: Pajdo" na App Store?',
+            q: 'Por que se chama "Hábitos e fitness: Pajdo" na App Store?',
             a: 'Segundo as notas da versão 1.5.1 (14 de novembro de 2026), o Pajdo ganhou um novo nome na App Store para que quem procura um monitor de saúde e sono o encontre, e tudo funciona como antes. O título varia conforme a loja; na dos EUA é "Fitness & Habit Tracker: Pajdo".',
           },
         ],
@@ -2049,7 +2049,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O Pajdo é um companheiro do Apple Health gratuito que, segundo o desenvolvedor, responde às suas perguntas no iPhone por meio da Apple Intelligence, com oito humores, gráficos por trás de cada conclusão, planos guiados gratuitos e ferramentas Pro para planejar treinos. Foi atualizado pela última vez em 6 de dezembro de 2026 e recebe versões com frequência, então nenhum aviso de projeto abandonado se aplica. Em contrapartida, é de código fechado, jovem, sem avaliações nas páginas da App Store lidas em 22 de dezembro de 2026, exige iOS 26 e a afirmação sobre o funcionamento no aparelho não pode ser verificada. Serve para donos de Apple Watch que querem os números explicados e aceitam um app jovem e fechado; quem procura o outro trabalho do mesmo desenvolvedor pode ler a [análise do Lyonesse](/pt/power-local-llm/lyonesse-review).',
+          'O Pajdo é um companheiro do Apple Health gratuito que, segundo o desenvolvedor, responde às suas perguntas no iPhone por meio da Apple Intelligence, com oito humores, gráficos por trás de cada conclusão, planos guiados gratuitos e ferramentas Pro para planejar treinos. Foi atualizado pela última vez em 6 de dezembro de 2026 e recebe versões com frequência, então nenhum aviso de projeto abandonado se aplica. Em contrapartida, é de código fechado, jovem, sem avaliações nas páginas da App Store dos EUA, da Alemanha, do Japão e da Coreia lidas em 22 de dezembro de 2026, exige iOS 26 e a afirmação sobre o funcionamento no aparelho não pode ser verificada. Serve para donos de Apple Watch que querem os números explicados e aceitam um app jovem e fechado; quem procura o outro trabalho do mesmo desenvolvedor pode ler a [análise do Lyonesse](/pt/power-local-llm/lyonesse-review).',
       },
       sources: {
         id: 'sources',
@@ -2085,7 +2085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pajdo-review-hero-ar.webp',
-    title: 'مراجعة Pajdo: رفيق Apple Health يجيب عن أسئلتك على iPhone',
+    title: 'مراجعة Pajdo: رفيق Apple Health يجيب على iPhone وفق مطوّره',
     seoTitle: 'مراجعة Pajdo: رفيق لبيانات Apple Health على iPhone',
     intro:
       'Pajdo تطبيق لأجهزة iPhone وiPad وApple Watch يقرأ بيانات Apple Health ويجيب، وفق مطوّره، عن الأسئلة المتعلقة بها باستخدام Apple Intelligence على الجهاز. وهو مدرج في App Store باسم البائع Josip Markovic، أي المطوّر نفسه الذي يقف وراء [Castmates](/ar/power-local-llm/castmates-review) و[Lyonesse](/ar/power-local-llm/lyonesse-review)، ويظهر منذ الإصدار 1.5.1 في المتجر الأمريكي بعنوان "Fitness & Habit Tracker: Pajdo". صدر لأول مرة في 13 أكتوبر 2026 وجرى تحديثه آخر مرة في 6 ديسمبر 2026 (الإصدار 1.7). تعكس هذه المراجعة صفحة App Store والموقع وسياسة الخصوصية كما قُرئت في 22 ديسمبر 2026.',
@@ -2115,10 +2115,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       ar: {
         question: 'هل يُبقي Pajdo بياناتك الصحية فعلًا على iPhone؟',
         answer:
-          'وفق موقعه وسياسة الخصوصية، نعم: تبقى البيانات الصحية والحسابات والإجابة عن الأسئلة على الجهاز، دون حساب. وقد يغادره إحصاءات الاستخدام الاختيارية وحالة الشراء، وكذلك عناصر التقويم إذا فعّلت مزامنته. ولا يستطيع أحد خارج المطوّر التحقق من ذلك في الشفرة، لأن التطبيق مغلق المصدر.',
+          'وفق موقعه وسياسة الخصوصية، نعم: تبقى البيانات الصحية والحسابات والإجابة عن الأسئلة على الجهاز، دون حساب. وقد تغادره إحصاءات الاستخدام الاختيارية وحالة الشراء، وكذلك عناصر التقويم إذا فعّلت مزامنته. ولا يستطيع أحد خارج المطوّر التحقق من ذلك في الشفرة، لأن التطبيق مغلق المصدر.',
         bullets: [
           'مجاني على [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) لأجهزة iPhone وiPad وApple Watch؛ وتشترط الصفحة iOS وiPadOS وwatchOS 26.0 أو أحدث.',
-          'آخر تحديث في 6 ديسمبر 2026 (الإصدار 1.7)، وفق سجل الإصدارات في App Store كما قُرئ في 22 ديسمبر 2026.',
+          'آخر تحديث في 6 ديسمبر 2026 (الإصدار 1.7)، وفق سجل الإصدارات في App Store.',
           'يقرأ من Apple Health النوم وتقلب معدل ضربات القلب (HRV) ومعدل ضربات القلب أثناء الراحة ومعدل التنفس ودرجة حرارة المعصم والخطوات والتمارين.',
           'يقارن كل رقم بنطاقك المعتاد أنت، لا بمتوسطات السكان.',
           'تجيب Apple Intelligence عن الأسئلة؛ وبدونها يعود التطبيق إلى ردود مكتوبة مسبقًا.',
@@ -2304,7 +2304,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية واستخدام الشبكة',
         content: [
           '**تقول سياسة الخصوصية، بتاريخ 29 أكتوبر 2026، إن البيانات الصحية لا تغادر الهاتف أبدًا وإن أيًّا من بياناتك لا يذهب "إلى الشركة ولا إلى التحليلات ولا إلى iCloud ولا إلى خدمة ذكاء اصطناعي سحابية".** وتضيف أن الذكاء الاصطناعي الذي يجيب عن أسئلتك يعمل هو أيضًا على جهازك، وأن البيانات الصحية وما يتعلمه Pajdo تبقى خارج iCloud والنسخ الاحتياطية للجهاز، فيبدأ الهاتف الجديد من الصفر، وأن iPhone وApple Watch يتبادلان البيانات بصيغة مشفّرة.',
-          'وما يغادر الهاتف محدود. تذهب تحليلات الاستخدام إلى Mixpanel، وتُخزَّن في الاتحاد الأوروبي، ولا يحدث ذلك إلا بموافقتك، بمعرّف عشوائي ودون قيم صحية أو نص دفتر اليوميات، وتُحذف بعد سنتين. ويتلقى RevenueCat حالة الشراء ومعرّفًا مجهولًا، وتتولى Apple الدفع، وتستضيف Vercel الموقع. وإذا شاركت إحصاءات الاستخدام وأرسلت ملاحظات، تقول السياسة إن عناوين البريد وأرقام الهاتف والأرقام الأخرى تُزال منها أولًا. ويزيل خيار "Delete all data" في الإعدادات ما هو موجود على الجهاز.',
+          'بحسب السياسة، ما يغادر الهاتف محدود. تذهب تحليلات الاستخدام إلى Mixpanel، وتُخزَّن في الاتحاد الأوروبي، ولا يحدث ذلك إلا بموافقتك، بمعرّف عشوائي ودون قيم صحية أو نص دفتر اليوميات، وتُحذف بعد سنتين. ويتلقى RevenueCat حالة الشراء ومعرّفًا مجهولًا، وتتولى Apple الدفع، وتستضيف Vercel الموقع. وإذا شاركت إحصاءات الاستخدام وأرسلت ملاحظات، تقول السياسة إن عناوين البريد وأرقام الهاتف والأرقام الأخرى تُزال منها أولًا. ويزيل خيار "Delete all data" في الإعدادات ما هو موجود على الجهاز.',
           'وتذكر السياسة بعض عمليات القراءة والاستثناءات: قدرة الدراجة (power) وFTP، وأيام الدورة الشهرية لميزة الوعي بالدورة، واستيراد اختياري لملف تصدير من Apple Health، وميزة اختيارية باسم "Runs in my calendar" تُخرج فيها مزامنة تقويم iCloud أو Google عناصر من الهاتف. وتقول بطاقة الخصوصية في App Store "Data Not Linked to You" وتذكر معرّف الجهاز وبيانات التفاعل مع المنتج للتحليلات؛ وهذه البطاقة يصرّح بها المطوّر نفسه.',
           'تشير السياسة إلى هيئة حماية البيانات الكرواتية AZOP بوصفها جهة تنظيمية محتملة، وفيها قسم عن بيانات الصحة الاستهلاكية يستشهد بولاية واشنطن.',
         ],
@@ -2363,7 +2363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل Pajdo تطبيق طبي؟',
-            a: 'لا. يصفه المطوّر برفيق للعافية يصف قياساتك ولا يشخّص أبدًا، وتصنّفه الصفحة 12+.',
+            a: 'لا. يصفه المطوّر برفيق للعافية يصف قياساتك ولا يشخّص أبدًا، وتصنّفه الصفحة 13+ (و12+ في المتجر الكوري).',
           },
           {
             q: 'هل هو من المطوّر نفسه الذي صنع Castmates وLyonesse؟',
@@ -2387,7 +2387,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Pajdo رفيق مجاني لبيانات Apple Health يقول مطوّره إن الإجابة عن الأسئلة فيه تعمل على iPhone عبر Apple Intelligence، مع ثماني حالات مزاجية ورسوم بيانية خلف كل نتيجة وخطط تدريب مجانية وأدوات Pro لتخطيط التمارين. وكان آخر تحديث له في 6 ديسمبر 2026 وتصدر إصداراته باستمرار، فلا ينطبق تحذير المشروع المهجور. في المقابل هو مغلق المصدر، وحديث، وبلا تقييمات في صفحات App Store التي قُرئت في 22 ديسمبر 2026، ويتطلب iOS 26، ولا يمكن التحقق من ادعاء التشغيل على الجهاز. يناسب مالكي Apple Watch الذين يريدون شرح أرقامهم ويقبلون تطبيقًا حديثًا ومغلقًا؛ ومن يبحث عن أعمال المطوّر نفسه الأخرى يمكنه قراءة [مراجعة Lyonesse](/ar/power-local-llm/lyonesse-review).',
+          'Pajdo رفيق مجاني لبيانات Apple Health يقول مطوّره إن الإجابة عن الأسئلة فيه تعمل على iPhone عبر Apple Intelligence، مع ثماني حالات مزاجية ورسوم بيانية خلف كل نتيجة وخطط تدريب مجانية وأدوات Pro لتخطيط التمارين. وكان آخر تحديث له في 6 ديسمبر 2026 وتصدر إصداراته باستمرار، فلا ينطبق تحذير المشروع المهجور. في المقابل هو مغلق المصدر، وحديث، وبلا تقييمات في صفحات App Store في الولايات المتحدة وألمانيا واليابان وكوريا التي قُرئت في 22 ديسمبر 2026، ويتطلب iOS 26، ولا يمكن التحقق من ادعاء التشغيل على الجهاز. يناسب مالكي Apple Watch الذين يريدون شرح أرقامهم ويقبلون تطبيقًا حديثًا ومغلقًا؛ ومن يبحث عن أعمال المطوّر نفسه الأخرى يمكنه قراءة [مراجعة Lyonesse](/ar/power-local-llm/lyonesse-review).',
       },
       sources: {
         id: 'sources',
@@ -2423,7 +2423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pajdo-review-hero-zh.webp',
-    title: 'Pajdo 评测：在 iPhone 上回答问题的 Apple Health 助手',
+    title: 'Pajdo 评测：据开发者称在 iPhone 上回答问题的 Apple Health 助手',
     seoTitle: 'Pajdo 评测：Apple Health 数据助手',
     intro:
       'Pajdo 是一款适用于 iPhone、iPad 和 Apple Watch 的应用，它读取 Apple Health 数据，并据开发者称用设备上的 Apple Intelligence 回答与这些数据有关的问题。它在 App Store 中以卖家名称 Josip Markovic 上架，与 [Castmates](/zh/power-local-llm/castmates-review) 和 [Lyonesse](/zh/power-local-llm/lyonesse-review) 出自同一位开发者；自 1.5.1 版起，它在美国商店的标题为“Fitness & Habit Tracker: Pajdo”。它于 2026 年 10 月 13 日首次发布，最近一次更新是 2026 年 12 月 6 日（1.7 版）。本评测基于 2026 年 12 月 22 日阅读的 App Store 页面、官网和隐私政策。',
@@ -2456,7 +2456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '据官网和隐私政策，是的：健康数据、计算和问题回答都留在设备上，无需账号。可选的使用统计、购买状态，以及开启日历同步后的日历条目，则可能离开设备。由于该应用闭源，开发者之外的人无法在代码中验证这一点。',
         bullets: [
           '在 [App Store](https://apps.apple.com/us/app/fitness-habit-tracker-pajdo/id6811650058) 免费提供，支持 iPhone、iPad 和 Apple Watch；商店页面要求 iOS、iPadOS 和 watchOS 26.0 或更高版本。',
-          '最近一次更新是 2026 年 12 月 6 日（1.7 版），依据是 2026 年 12 月 22 日阅读的 App Store 版本历史。',
+          '最近一次更新是 2026 年 12 月 6 日（1.7 版），依据是 App Store 版本历史。',
           '从 Apple Health 读取睡眠、HRV、静息心率、呼吸频率、腕部温度、步数和锻炼记录。',
           '把每项数据与你自己的日常范围比较，而不是与人群平均值比较。',
           '问题由 Apple Intelligence 回答；没有它时，应用会退回到预先写好的回复。',
@@ -2598,7 +2598,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**每日简报与每周回顾。** 每天早上会在设备上生成一份简短简报，通知限制在每天大约两条。',
           '**记录。** 可从 iPhone、Apple Watch 或小组件记录心情、精力、症状和正念分钟数；心情、症状和正念分钟数也可以写回 Apple Health。',
           '**指导计划。** 据更新说明：Walk to run（免费，9 周）、Get into riding（免费，8 周，每周 3 次骑行）、30 天重新开始计划（免费，1.7 版起）、根据跑步教练式问答生成的比赛计划，以及 Pro 中 50、100 或 160 公里的赛事骑行计划。',
-          '**Pro 工具。** 根据睡眠和 HRV 调整、可发送到 Apple Watch 的运动计划，从 5K 到马拉松的比赛计划，例如咖啡因禁令这样的两周测试，相关性分析，训练负荷，自动打标签的日志，以及用于就诊的 PDF 报告（含趋势、症状、用药和化验结果）。',
+          '**Pro 工具。** 根据睡眠和 HRV 调整、可发送到 Apple Watch 的运动计划，从 5K 到马拉松的比赛计划，例如咖啡因截止时间这样的两周测试，相关性分析，训练负荷，自动打标签的日志，以及用于就诊的 PDF 报告（含趋势、症状、用药和化验结果）。',
           '**周期记录。** 提供可选的周期记录和日历，商店页面称 Pajdo 不会据此做任何预测。',
         ],
       },
@@ -2642,7 +2642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私与网络使用',
         content: [
           '**注明日期为 2026 年 10 月 29 日的隐私政策称，健康数据从不离开手机，你的任何数据都不会发送“给我们、给分析服务、给 iCloud，或给云端的 AI 服务”。** 政策还称，回答你问题的 AI 同样在你的设备上运行，健康数据和 Pajdo 学到的内容不会进入 iCloud 和设备备份，因此换新手机后会从头开始，iPhone 与 Apple Watch 之间以加密形式交换数据。',
-          '离开手机的内容有限。使用分析仅在你同意后发送到 Mixpanel（存储在欧盟），使用随机 ID，不含健康数值或日志文字，两年后删除。RevenueCat 接收购买状态和一个匿名 ID，Apple 处理付款，Vercel 托管官网。如果你分享使用统计并发送反馈，政策称邮箱、电话和其他数字会先被去除。设置中的“Delete all data”会删除设备上的数据。',
+          '据政策称，离开手机的内容有限。使用分析仅在你同意后发送到 Mixpanel（存储在欧盟），使用随机 ID，不含健康数值或日志文字，两年后删除。RevenueCat 接收购买状态和一个匿名 ID，Apple 处理付款，Vercel 托管官网。如果你分享使用统计并发送反馈，政策称邮箱、电话和其他数字会先被去除。设置中的“Delete all data”会删除设备上的数据。',
           '政策还列出了一些读取项和例外：骑行功率和 FTP，用于周期感知的经期日期，可选的 Apple Health 导出文件导入，以及可选的“Runs in my calendar”功能，其中 iCloud 或 Google 日历同步会把条目带出手机。App Store 的隐私标签为“Data Not Linked to You”，列出用于分析的设备 ID 和产品交互数据；该标签由开发者自行申报。',
           '政策提到克罗地亚数据保护机构 AZOP 可能是监管机构，并设有一个引用华盛顿州的消费者健康数据章节。',
         ],
@@ -2701,7 +2701,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Pajdo 是医疗应用吗？',
-            a: '不是。开发者称它是健康陪伴类应用，只描述你的测量结果，从不做诊断，商店页面的年龄分级为 12+。',
+            a: '不是。开发者称它是健康陪伴类应用，只描述你的测量结果，从不做诊断，商店页面的年龄分级为 13+（韩国商店为 12+）。',
           },
           {
             q: '它与 Castmates 和 Lyonesse 出自同一位开发者吗？',
@@ -2725,7 +2725,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'Pajdo 是一款免费的 Apple Health 助手，据开发者称其问题回答通过 Apple Intelligence 在 iPhone 上运行，有八种心情、每项结论背后的图表、免费的指导计划，以及用于运动计划的 Pro 工具。它最近一次更新是 2026 年 12 月 6 日，版本发布持续不断，因此不适用“项目停更”警告。但另一方面，它闭源、较新、2026 年 12 月 22 日阅读的 App Store 页面上没有评分、需要 iOS 26，且设备端运行的说法无法验证。它适合想让别人解读自己数据、并能接受一款较新且封闭应用的 Apple Watch 用户；想了解同一位开发者其他作品的读者可以阅读 [Lyonesse 评测](/zh/power-local-llm/lyonesse-review)。',
+          'Pajdo 是一款免费的 Apple Health 助手，据开发者称其问题回答通过 Apple Intelligence 在 iPhone 上运行，有八种心情、每项结论背后的图表、免费的指导计划，以及用于运动计划的 Pro 工具。它最近一次更新是 2026 年 12 月 6 日，版本发布持续不断，因此不适用“项目停更”警告。但另一方面，它闭源、较新、2026 年 12 月 22 日阅读的美国、德国、日本和韩国 App Store 页面上没有评分、需要 iOS 26，且设备端运行的说法无法验证。它适合想让别人解读自己数据、并能接受一款较新且封闭应用的 Apple Watch 用户；想了解同一位开发者其他作品的读者可以阅读 [Lyonesse 评测](/zh/power-local-llm/lyonesse-review)。',
       },
       sources: {
         id: 'sources',
@@ -2761,7 +2761,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/pajdo-review-hero-ko.webp',
-    title: 'Pajdo 리뷰: iPhone에서 답하는 Apple Health 도우미',
+    title: 'Pajdo 리뷰: 개발자에 따르면 iPhone에서 답하는 Apple Health 도우미',
     seoTitle: 'Pajdo 리뷰: iPhone용 Apple Health 도우미 앱',
     intro:
       'Pajdo는 Apple Health 데이터를 읽고, 개발자에 따르면 기기 내 Apple Intelligence로 질문에 답하는 iPhone, iPad, Apple Watch용 앱입니다. App Store에는 판매자명 Josip Markovic으로 등록되어 있으며, [Castmates](/ko/power-local-llm/castmates-review)와 [Lyonesse](/ko/power-local-llm/lyonesse-review)를 만든 개발자와 같습니다. 한국 App Store에서는 "습관 트래커·피트니스: Pajdo"라는 이름으로 표시됩니다. 2026년 10월 13일에 처음 출시되었고 2026년 12월 6일에 마지막으로 업데이트되었습니다(버전 1.7). 이 리뷰는 2026년 12월 22일에 읽은 App Store 페이지, 웹사이트, 개인정보 처리방침을 반영합니다.',
@@ -2794,7 +2794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '웹사이트와 개인정보 처리방침에 따르면 그렇습니다. 건강 데이터, 계산, 질문 응답이 계정 없이 기기에 머뭅니다. 선택적 사용 통계, 구매 상태, 그리고 캘린더 동기화를 켠 경우의 캘린더 항목은 기기 밖으로 나갈 수 있습니다. 앱이 비공개 소스이므로 개발자 외에는 코드로 이를 검증할 수 없습니다.',
         bullets: [
           '[App Store](https://apps.apple.com/kr/app/%EC%8A%B5%EA%B4%80-%ED%8A%B8%EB%9E%98%EC%BB%A4-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-pajdo/id6811650058)에서 iPhone, iPad, Apple Watch용으로 무료 제공되며, 페이지에는 iOS, iPadOS, watchOS 26.0 이상이 필요하다고 나와 있습니다.',
-          '마지막 업데이트는 2026년 12월 6일(버전 1.7)이며, 2026년 12월 22일에 읽은 App Store 버전 기록에 따릅니다.',
+          '마지막 업데이트는 2026년 12월 6일(버전 1.7)이며, App Store 버전 기록에 따릅니다.',
           'Apple Health에서 수면, HRV, 안정 시 심박수, 호흡수, 손목 온도, 걸음 수, 운동을 읽습니다.',
           '각 수치를 인구 평균이 아니라 본인의 평소 범위와 비교합니다.',
           '질문에는 Apple Intelligence가 답하며, 없으면 앱은 미리 작성된 답변으로 돌아갑니다.',
@@ -2837,7 +2837,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '개발자: 보도 자료 페이지에 따르면 크로아티아의 개인사업자 Markovic Software로, Castmates와 Lyonesse도 만들었으며 공개 소스 코드는 없습니다.',
+          '개발자: 프레스 킷 페이지에 따르면 크로아티아의 개인사업자 Markovic Software로, Castmates와 Lyonesse도 만들었으며 공개 소스 코드는 없습니다.',
           '유지 관리: 첫 릴리스는 2026년 10월 13일이었고, 2026년 12월 22일에 읽은 App Store 버전 기록에 따르면 버전 1.7이 2026년 12월 6일에 나왔으므로 방치된 프로젝트 경고는 해당되지 않습니다.',
           '이용 실적: 2026년 12월 22일 기준 미국, 독일, 일본, 한국 App Store 페이지에 평점이 없었고, PromptQuorum은 독립적인 리뷰도 찾지 못했습니다.',
           '요구 사항: iOS, iPadOS, watchOS 26.0 이상이며, Apple Watch는 선택 사항이지만 수면과 심장 데이터를 더해 줍니다.',
@@ -2847,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'note',
-            text: '이 리뷰는 2026년 12월 22일에 읽은 App Store 페이지, 개발자 웹사이트, 보도 자료 페이지, 개인정보 처리방침에 근거합니다. PromptQuorum은 앱을 설치하거나 테스트하거나 벤치마크하지 않았습니다. Pajdo는 웰니스 앱이며 이 리뷰는 의학적 조언이 아닙니다.',
+            text: '이 리뷰는 2026년 12월 22일에 읽은 App Store 페이지, 개발자 웹사이트, 프레스 킷 페이지, 개인정보 처리방침에 근거합니다. PromptQuorum은 앱을 설치하거나 테스트하거나 벤치마크하지 않았습니다. Pajdo는 웰니스 앱이며 이 리뷰는 의학적 조언이 아닙니다.',
           },
         ],
       },
@@ -2871,7 +2871,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '플랫폼': '웹사이트', '받는 곳': '[get-pajdo.app](https://get-pajdo.app/ko/)' },
           { '플랫폼': '개인정보 처리방침', '받는 곳': '[get-pajdo.app/privacy](https://get-pajdo.app/ko/privacy/) (표기 날짜: 2026년 10월 29일)' },
           { '플랫폼': '소비자 건강 데이터', '받는 곳': '[get-pajdo.app/privacy](https://get-pajdo.app/ko/privacy/#consumer-health-data) (섹션)' },
-          { '플랫폼': '보도 자료 키트', '받는 곳': '[get-pajdo.app/press](https://get-pajdo.app/ko/press/)' },
+          { '플랫폼': '프레스 킷', '받는 곳': '[get-pajdo.app/press](https://get-pajdo.app/ko/press/)' },
         ],
         note: '읽은 버전: 1.7로, 2026년 12월 22일에 읽은 App Store 페이지에 따르면 2026년 12월 6일에 출시되었으며 첫 릴리스는 2026년 10월 13일이었습니다. 페이지에는 Apple 실리콘 Mac과 Apple Vision Pro도 호환 기기로 나와 있습니다. AI 답변에는 Apple Intelligence를 지원하는 기기가 필요하며, 그렇지 않은 기기에서는 웹사이트에 따르면 Pajdo가 미리 작성된 답변을 사용합니다.',
       },
@@ -2980,7 +2980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보와 네트워크 사용',
         content: [
           '**2026년 10월 29일 날짜의 개인정보 처리방침은 건강 데이터가 휴대폰을 떠나지 않으며, 어떤 데이터도 "당사, 분석 서비스, iCloud, 클라우드 AI 서비스로" 전송되지 않는다고 밝힙니다.** 또한 질문에 답하는 AI도 기기에서 실행되며, 건강 데이터와 Pajdo가 학습한 내용은 iCloud와 기기 백업에서 제외되므로 새 휴대폰에서는 처음부터 시작하고, iPhone과 Apple Watch는 암호화된 형태로 데이터를 주고받는다고 덧붙입니다.',
-          '기기 밖으로 나가는 것은 제한적입니다. 사용 분석은 동의한 경우에만 무작위 ID로 EU에 저장되는 Mixpanel로 전송되며 건강 수치나 일지 텍스트는 포함되지 않고, 2년 뒤 삭제됩니다. RevenueCat은 구매 상태와 익명 ID를 받고, 결제는 Apple이 처리하며, 웹사이트는 Vercel이 호스팅합니다. 사용 통계를 공유하고 피드백을 보내면 이메일, 전화번호, 그 밖의 숫자가 먼저 제거된다고 방침은 밝힙니다. 설정의 "Delete all data"는 기기에 있는 데이터를 삭제합니다.',
+          '방침에 따르면 기기 밖으로 나가는 것은 제한적입니다. 사용 분석은 동의한 경우에만 무작위 ID로 EU에 저장되는 Mixpanel로 전송되며 건강 수치나 일지 텍스트는 포함되지 않고, 2년 뒤 삭제됩니다. RevenueCat은 구매 상태와 익명 ID를 받고, 결제는 Apple이 처리하며, 웹사이트는 Vercel이 호스팅합니다. 사용 통계를 공유하고 피드백을 보내면 이메일, 전화번호, 그 밖의 숫자가 먼저 제거된다고 방침은 밝힙니다. 설정의 "Delete all data"는 기기에 있는 데이터를 삭제합니다.',
           '방침에는 읽기 항목과 예외도 나와 있습니다. 사이클링 파워와 FTP, 주기 인식을 위한 생리일, 선택적인 Apple Health 내보내기 파일 가져오기, 선택 기능인 "Runs in my calendar"가 그것이며, 마지막 기능에서는 iCloud 또는 Google 캘린더 동기화가 항목을 휴대폰 밖으로 내보냅니다. App Store 개인정보 라벨은 "연결되지 않은 데이터"이며 분석용 기기 ID와 제품 상호작용 데이터를 나열하는데, 이 라벨은 개발자가 직접 신고한 것입니다.',
           '방침은 크로아티아 개인정보 보호 당국 AZOP를 잠재적 규제 기관으로 언급하며, 워싱턴주를 인용하는 소비자 건강 데이터 섹션이 있습니다.',
         ],
@@ -3063,7 +3063,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Pajdo는 개발자에 따르면 질문 응답이 Apple Intelligence를 통해 iPhone에서 실행되는 무료 Apple Health 도우미로, 기분 8종, 모든 결과 뒤의 차트, 무료 코칭 계획, 운동 계획용 Pro 도구를 제공합니다. 마지막 업데이트는 2026년 12월 6일이고 릴리스가 이어지고 있어 방치된 프로젝트 경고는 해당되지 않습니다. 반면 비공개 소스이고, 비교적 새롭고, 2026년 12월 22일에 읽은 App Store 페이지에 평점이 없으며, iOS 26이 필요하고, 기기 내 실행 주장은 확인할 수 없습니다. 수치를 설명받고 싶고 새롭고 비공개인 앱을 받아들일 수 있는 Apple Watch 사용자에게 적합합니다. 같은 개발자의 다른 앱이 궁금한 분은 [Lyonesse 리뷰](/ko/power-local-llm/lyonesse-review)를 읽어 보십시오.',
+          'Pajdo는 개발자에 따르면 질문 응답이 Apple Intelligence를 통해 iPhone에서 실행되는 무료 Apple Health 도우미로, 기분 8종, 모든 결과 뒤의 차트, 무료 코칭 계획, 운동 계획용 Pro 도구를 제공합니다. 마지막 업데이트는 2026년 12월 6일이고 릴리스가 이어지고 있어 방치된 프로젝트 경고는 해당되지 않습니다. 반면 비공개 소스이고, 비교적 새롭고, 2026년 12월 22일에 읽은 미국, 독일, 일본, 한국 App Store 페이지에 평점이 없으며, iOS 26이 필요하고, 기기 내 실행 주장은 확인할 수 없습니다. 수치를 설명받고 싶고 새롭고 비공개인 앱을 받아들일 수 있는 Apple Watch 사용자에게 적합합니다. 같은 개발자의 다른 앱이 궁금한 분은 [Lyonesse 리뷰](/ko/power-local-llm/lyonesse-review)를 읽어 보십시오.',
       },
       sources: {
         id: 'sources',
@@ -3072,7 +3072,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[App Store의 Pajdo](https://apps.apple.com/kr/app/%EC%8A%B5%EA%B4%80-%ED%8A%B8%EB%9E%98%EC%BB%A4-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-pajdo/id6811650058) — 가격, 버전 기록, 릴리스 노트, 요구 사항, 연령 등급, 개인정보 라벨, 앱 내 구입. 2026년 12월 22일에 읽은 내용.',
           '[Pajdo 웹사이트](https://get-pajdo.app/ko/) — 기능, 플랜, AI 및 개인정보 주장, 언어. 2026년 12월 22일에 읽은 내용.',
           '[Pajdo 개인정보 처리방침](https://get-pajdo.app/ko/privacy/) — 운영 주체, 데이터 처리, 분석, 보관 기간. 표기 날짜 2026년 10월 29일, 2026년 12월 22일에 읽은 내용.',
-          '[Pajdo 보도 자료 페이지](https://get-pajdo.app/ko/press/) — 개발자 소재지와 보도 자료 키트. 2026년 12월 22일에 읽은 내용.',
+          '[Pajdo 프레스 킷 페이지](https://get-pajdo.app/ko/press/) — 개발자 소재지와 프레스 킷. 2026년 12월 22일에 읽은 내용.',
           '[Pajdo 비교 페이지](https://get-pajdo.app/compare/apple-watch-sleep-hrv-apps/) — 개발자가 직접 만든 앱 일곱 개 비교(영어). 2026년 12월 22일에 읽은 내용.',
           'App Store의 [Athlytic](https://apps.apple.com/kr/app/athlytic-fitness-recovery/id1543571755)과 [Bevel](https://apps.apple.com/kr/app/bevel-ai-health-coach/id6456176249) — 요금 구조와 기능. 2026년 12월 22일에 읽은 내용.',
           '[Apple 건강](https://www.apple.com/kr/health/) — Apple의 건강 앱 소개. 2026년 12월 22일에 읽은 내용.',
