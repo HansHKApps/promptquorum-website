@@ -475,6 +475,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'lekh-ai-review': 'lekh-ai-review',
   'local-by-base-compute-review': 'local-by-base-compute-review',
   'docmost-review': 'docmost-review',
+  'localbrief-review': 'localbrief-review',
   'vegaflow-review': 'vegaflow-review',
   'localdive-review': 'localdive-review',
   'dux-review': 'dux-review',

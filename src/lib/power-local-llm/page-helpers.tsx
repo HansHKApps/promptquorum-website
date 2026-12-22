@@ -1351,6 +1351,7 @@ const HUB_THEMES: Array<{
       'affine-review',
       'silverbullet-review',
       'docmost-review',
+      'localbrief-review',
       'vegaflow-review',
       'localdive-review',
       'dux-review',
