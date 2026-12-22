@@ -198,7 +198,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Local transcription.** Whisper in four tiers (faster-whisper, plus whisper.cpp on Apple Silicon Macs per the pricing page), with automatic NVIDIA GPU acceleration on Windows, Metal acceleration on Apple Silicon Macs and a CPU fallback.',
           '**Translation layers.** Add a target language on top of a transcript; Argos runs offline, and DeepL, OpenAI and Claude work with your own key on Pro.',
-          '**Subtitle editor.** Video, transcript and style panel in one window, with timeline retiming, split and merge, and a reading-speed warning.',
+          '**Subtitle editor.** Video, transcript and style panel in one window, with timeline retiming, split and merge.',
           '**Caption styles.** Thirteen presets, a word-by-word karaoke sweep and, on Pro, custom presets.',
           '**Export.** .srt, .vtt and .txt; on Pro also .ass and a soft-subtitled .mkv with one track per language; burned-in .mp4 on every plan.',
           '**Batch jobs.** Pro accepts a folder of videos and exports every language in one click.',
@@ -220,7 +220,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy, License and Cost',
         content: [
           '**The privacy policy says the desktop application processes your media locally and that your audio and video files are not uploaded to the maker.** The policy is dated December 2026. If you switch on a cloud provider with your own key, the audio or text goes straight from your machine to that provider under its terms, and the app says so at that moment.',
-          "The network is still used elsewhere. The documentation lists five kinds of outbound call: an update check every few hours, a license check about once a day on Pro, a lookup of the current Pro price when the buying screen opens, anonymous usage statistics and an optional feature-suggestion form. The statistics go to PostHog in the EU and, per the policy, include a random identifier stored on the computer, the app version, system and processor type, install method, app and system language, plan, whether a GPU exists and job events such as model, spoken language and error type; the policy lists audio, video, transcripts, file names, folder paths, vocabulary, keys and error text as not sent. The policy also names Polar for payments, Google for optional sign-in, Gmail SMTP for transactional email and Amazon SES in Frankfurt for news mail. The pages PromptQuorum read describe no setting to turn the statistics off. No public source repository was found and PromptQuorum did not examine network traffic, so these statements are the maker's own.",
+          "The network is still used elsewhere. The documentation lists five kinds of outbound call: an update check every few hours, a license check about once a day on Pro, a lookup of the current Pro price when the buying screen opens, anonymous usage statistics and an optional feature-suggestion form. The statistics go to PostHog in the EU and, per the policy, include a random identifier stored on the computer, the app version, system and processor type, install method, app and system language, plan, whether a GPU exists and job events such as model, spoken language and error type; the policy lists audio, video, transcripts, file names, folder paths, vocabulary, keys and error text as not sent. PostHog also receives the computer's IP address, per the policy. The policy also names Polar for payments, Google for optional sign-in, Gmail SMTP for transactional email and Amazon SES in Frankfurt for news mail. The pages PromptQuorum read describe no setting to turn the statistics off. No public source repository was found and PromptQuorum did not examine network traffic, so these statements are the maker's own.",
           'It is a freemium, proprietary product. Free covers videos up to 10 minutes and 3 jobs a month with a credit line or corner mark on exports; the documentation adds that the first job past the 10-minute limit runs at any length. Pro costs $29 once or $5.99 a month and is active on one device at a time; the site says Pro updates are free. Prices were read on 22 December 2026 and are listed in US dollars on every localized page of the site, with no VAT mentioned. The one-time license has a 30-day refund; monthly payments are not refunded. The terms call automatic transcription and machine translation inherently imperfect, so check the text before you publish it.',
         ],
         callouts: [
@@ -610,7 +610,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Lokale Transkription.** Whisper in vier Stufen (faster-whisper, auf Macs mit Apple Silicon laut Preisseite zusätzlich whisper.cpp), unter Windows mit automatischer NVIDIA-GPU-Beschleunigung, auf Macs mit Apple Silicon mit Metal-Beschleunigung und CPU-Ausweichlösung.',
           '**Übersetzungsebenen.** Eine Zielsprache lässt sich über ein Transkript legen; Argos arbeitet offline, und DeepL, OpenAI und Claude funktionieren in Pro mit Ihrem eigenen Schlüssel.',
-          '**Untertitel-Editor.** Video, Transkript und Stil-Bereich in einem Fenster, mit Zeitleisten-Anpassung, Teilen und Zusammenführen sowie einer Warnung bei zu hoher Lesegeschwindigkeit.',
+          '**Untertitel-Editor.** Video, Transkript und Stil-Bereich in einem Fenster, mit Zeitleisten-Anpassung sowie Teilen und Zusammenführen.',
           '**Untertitelstile.** Dreizehn Presets, ein wortweiser Karaoke-Effekt und in Pro eigene Presets.',
           '**Export.** .srt, .vtt und .txt; in Pro zusätzlich .ass und eine .mkv mit weichen Untertiteln und einer Spur pro Sprache; eingebranntes .mp4 in jedem Tarif.',
           '**Stapelaufträge.** Pro nimmt einen Ordner mit Videos entgegen und exportiert alle Sprachen mit einem Klick.',
@@ -632,7 +632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz, Lizenz und Kosten',
         content: [
           '**Die Datenschutzerklärung sagt, die Desktop-Anwendung verarbeite Ihre Medien lokal, und Ihre Audio- und Videodateien würden nicht an den Hersteller hochgeladen.** Die Erklärung ist auf Dezember 2026 datiert. Wenn Sie einen Cloud-Anbieter mit Ihrem eigenen Schlüssel aktivieren, gehen Audio oder Text direkt von Ihrem Rechner zu diesem Anbieter, nach dessen Bedingungen, und die App weist in diesem Moment darauf hin.',
-          'Das Netzwerk wird dennoch an anderer Stelle genutzt. Die Dokumentation nennt fünf Arten ausgehender Aufrufe: eine Update-Prüfung alle paar Stunden, eine Lizenzprüfung etwa einmal täglich in Pro, eine Abfrage des aktuellen Pro-Preises beim Öffnen des Kaufbildschirms, anonyme Nutzungsstatistik und ein optionales Formular für Funktionsvorschläge. Die Statistik geht an PostHog in der EU und enthält laut Erklärung eine zufällige, auf dem Computer gespeicherte Kennung, die App-Version, System und Prozessortyp, die Installationsart, App- und Systemsprache, den Tarif, ob eine GPU vorhanden ist, sowie Auftragsereignisse wie Modell, gesprochene Sprache und Fehlerart; Audio, Video, Transkripte, Dateinamen, Ordnerpfade, Vokabular, Schlüssel und Fehlertexte nennt die Erklärung als nicht übertragen. Als weitere Dienstleister nennt die Erklärung Polar für Zahlungen, Google für die optionale Anmeldung, Gmail-SMTP für Transaktions-E-Mails und Amazon SES in Frankfurt für Neuigkeiten-Mails. Die gelesenen Seiten beschreiben keine Einstellung, um die Statistik abzuschalten. Ein öffentliches Quellcode-Repository wurde nicht gefunden, und PromptQuorum hat den Netzwerkverkehr nicht untersucht; diese Aussagen stammen also vom Hersteller selbst.',
+          'Das Netzwerk wird dennoch an anderer Stelle genutzt. Die Dokumentation nennt fünf Arten ausgehender Aufrufe: eine Update-Prüfung alle paar Stunden, eine Lizenzprüfung etwa einmal täglich in Pro, eine Abfrage des aktuellen Pro-Preises beim Öffnen des Kaufbildschirms, anonyme Nutzungsstatistik und ein optionales Formular für Funktionsvorschläge. Die Statistik geht an PostHog in der EU und enthält laut Erklärung eine zufällige, auf dem Computer gespeicherte Kennung, die App-Version, System und Prozessortyp, die Installationsart, App- und Systemsprache, den Tarif, ob eine GPU vorhanden ist, sowie Auftragsereignisse wie Modell, gesprochene Sprache und Fehlerart; Audio, Video, Transkripte, Dateinamen, Ordnerpfade, Vokabular, Schlüssel und Fehlertexte nennt die Erklärung als nicht übertragen. Laut Erklärung erhält PostHog außerdem die IP-Adresse des Computers. Als weitere Dienstleister nennt die Erklärung Polar für Zahlungen, Google für die optionale Anmeldung, Gmail-SMTP für Transaktions-E-Mails und Amazon SES in Frankfurt für Neuigkeiten-Mails. Die gelesenen Seiten beschreiben keine Einstellung, um die Statistik abzuschalten. Ein öffentliches Quellcode-Repository wurde nicht gefunden, und PromptQuorum hat den Netzwerkverkehr nicht untersucht; diese Aussagen stammen also vom Hersteller selbst.',
           'Es ist ein proprietäres Freemium-Produkt. Kostenlos deckt Videos bis 10 Minuten und 3 Aufträge im Monat ab, mit einem Credit-Hinweis oder einer Eckenmarkierung auf den Exporten; laut Dokumentation läuft der erste Auftrag über 10 Minuten hinaus in beliebiger Länge. Pro kostet $29 einmalig oder $5.99 im Monat und ist jeweils auf einem Gerät aktiv; laut Website sind Pro-Updates kostenlos. Die Preise wurden am 22. Dezember 2026 geprüft und stehen auf jeder lokalisierten Seite der Website in US-Dollar, ohne Euro-Preis; eine Mehrwertsteuer wird nicht erwähnt. Für die Einmal-Lizenz gibt es laut Hersteller 30 Tage Erstattung; Monatszahlungen werden nicht erstattet. Laut Nutzungsbedingungen sind automatische Transkription und maschinelle Übersetzung grundsätzlich fehlerbehaftet; prüfen Sie den Text vor der Veröffentlichung.',
         ],
         callouts: [
@@ -1022,7 +1022,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Transcription locale.** Whisper en quatre niveaux (faster-whisper, et whisper.cpp sur les Mac Apple Silicon selon la page des tarifs), avec accélération automatique par GPU NVIDIA sous Windows, accélération Metal sur les Mac Apple Silicon et repli sur le processeur.',
           "**Couches de traduction.** Ajoutez une langue cible par-dessus une transcription ; Argos fonctionne hors ligne, et DeepL, OpenAI et Claude marchent avec votre propre clé sur Pro.",
-          "**Éditeur de sous-titres.** Vidéo, transcription et panneau de style dans une seule fenêtre, avec recalage sur la timeline, découpage et fusion, et un avertissement de vitesse de lecture.",
+          "**Éditeur de sous-titres.** Vidéo, transcription et panneau de style dans une seule fenêtre, avec recalage sur la timeline, découpage et fusion.",
           "**Styles de sous-titres.** Treize préréglages, un balayage karaoké mot par mot et, sur Pro, des préréglages personnalisés.",
           "**Export.** .srt, .vtt et .txt ; sur Pro aussi .ass et un .mkv à sous-titres optionnels avec une piste par langue ; .mp4 avec sous-titres incrustés sur toutes les formules.",
           "**Tâches par lot.** Pro accepte un dossier de vidéos et exporte toutes les langues en un clic.",
@@ -1044,7 +1044,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité, licence et coût',
         content: [
           "**La politique de confidentialité indique que l'application de bureau traite vos médias localement et que vos fichiers audio et vidéo ne sont pas envoyés à l'éditeur.** La politique est datée de décembre 2026. Si vous activez un fournisseur cloud avec votre propre clé, l'audio ou le texte part directement de votre machine vers ce fournisseur, selon ses conditions, et l'application le signale à ce moment-là.",
-          "Le réseau reste pourtant utilisé ailleurs. La documentation mentionne cinq types d'appels sortants : une vérification de mise à jour toutes les quelques heures, une vérification de licence environ une fois par jour sur Pro, une consultation du prix actuel de Pro à l'ouverture de l'écran d'achat, des statistiques d'usage anonymes et un formulaire facultatif de suggestion de fonctions. Les statistiques sont envoyées à PostHog dans l'UE et, selon la politique, comprennent un identifiant aléatoire conservé sur l'ordinateur, la version de l'application, le système et le type de processeur, le mode d'installation, la langue de l'application et du système, la formule, la présence d'un GPU et des événements de tâche comme le modèle, la langue parlée et le type d'erreur ; la politique indique que l'audio, la vidéo, les transcriptions, les noms de fichiers, les chemins de dossiers, le vocabulaire, les clés et les textes d'erreur ne sont pas envoyés. La politique cite aussi Polar pour les paiements, Google pour la connexion facultative, Gmail SMTP pour les e-mails transactionnels et Amazon SES à Francfort pour les e-mails d'actualités. Nous n'avons vu, dans les pages lues, aucun réglage pour désactiver les statistiques. Aucun dépôt de code source public n'a été trouvé et PromptQuorum n'a pas examiné le trafic réseau : ces déclarations sont celles de l'éditeur.",
+          "Le réseau reste pourtant utilisé ailleurs. La documentation mentionne cinq types d'appels sortants : une vérification de mise à jour toutes les quelques heures, une vérification de licence environ une fois par jour sur Pro, une consultation du prix actuel de Pro à l'ouverture de l'écran d'achat, des statistiques d'usage anonymes et un formulaire facultatif de suggestion de fonctions. Les statistiques sont envoyées à PostHog dans l'UE et, selon la politique, comprennent un identifiant aléatoire conservé sur l'ordinateur, la version de l'application, le système et le type de processeur, le mode d'installation, la langue de l'application et du système, la formule, la présence d'un GPU et des événements de tâche comme le modèle, la langue parlée et le type d'erreur ; la politique indique que l'audio, la vidéo, les transcriptions, les noms de fichiers, les chemins de dossiers, le vocabulaire, les clés et les textes d'erreur ne sont pas envoyés. Selon la politique, PostHog reçoit aussi l'adresse IP de l'ordinateur. La politique cite aussi Polar pour les paiements, Google pour la connexion facultative, Gmail SMTP pour les e-mails transactionnels et Amazon SES à Francfort pour les e-mails d'actualités. Les pages lues par PromptQuorum ne décrivent aucun réglage pour désactiver les statistiques. Aucun dépôt de code source public n'a été trouvé et PromptQuorum n'a pas examiné le trafic réseau : ces déclarations sont celles de l'éditeur.",
           "C'est un produit freemium et propriétaire. L'offre gratuite couvre les vidéos jusqu'à 10 minutes et 3 tâches par mois, avec une mention de crédit ou une marque dans un coin des exports ; selon la documentation, la première tâche dépassant 10 minutes s'exécute quelle que soit sa durée. Pro coûte $29 une fois ou $5.99 par mois et n'est actif que sur un appareil à la fois ; selon le site, les mises à jour de Pro sont gratuites. Les prix ont été vérifiés le 22 décembre 2026 et sont indiqués en dollars américains sur chaque page localisée du site, sans prix en euros ; la TVA n'est pas mentionnée. La licence unique bénéficie d'un remboursement sous 30 jours ; les paiements mensuels ne sont pas remboursés. Les conditions d'utilisation qualifient la transcription automatique et la traduction automatique d'intrinsèquement imparfaites : relisez le texte avant de le publier.",
         ],
         callouts: [
@@ -1434,7 +1434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Transcripción local.** Whisper en cuatro niveles (faster-whisper, y whisper.cpp en los Mac con Apple Silicon según la página de precios), con aceleración automática por GPU NVIDIA en Windows, aceleración Metal en los Mac con Apple Silicon y uso de la CPU como alternativa.',
           '**Capas de traducción.** Añade un idioma de destino sobre una transcripción; Argos funciona sin conexión, y DeepL, OpenAI y Claude funcionan con tu propia clave en Pro.',
-          '**Editor de subtítulos.** Vídeo, transcripción y panel de estilos en una sola ventana, con ajuste de tiempos en la línea de tiempo, división y unión de líneas y un aviso de velocidad de lectura.',
+          '**Editor de subtítulos.** Vídeo, transcripción y panel de estilos en una sola ventana, con ajuste de tiempos en la línea de tiempo, división y unión de líneas.',
           '**Estilos de subtítulos.** Trece estilos predefinidos, un barrido tipo karaoke palabra por palabra y, en Pro, estilos personalizados.',
           '**Exportación.** .srt, .vtt y .txt; en Pro también .ass y un .mkv con subtítulos opcionales y una pista por idioma; .mp4 con subtítulos incrustados en todos los planes.',
           '**Trabajos por lotes.** Pro acepta una carpeta de vídeos y exporta todos los idiomas con un clic.',
@@ -1456,7 +1456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad, licencia y coste',
         content: [
           '**La política de privacidad dice que la aplicación de escritorio procesa tus archivos multimedia en local y que los archivos de audio y vídeo no se envían al fabricante.** La política tiene fecha de diciembre de 2026. Si activas un proveedor en la nube con tu propia clave, el audio o el texto va directamente de tu equipo a ese proveedor según sus condiciones, y la app lo avisa en ese momento.',
-          'Internet se sigue usando en otros puntos. La documentación enumera cinco tipos de llamadas salientes: una comprobación de actualizaciones cada pocas horas, una comprobación de licencia aproximadamente una vez al día en Pro, una consulta del precio actual de Pro al abrir la pantalla de compra, estadísticas de uso anónimas y un formulario opcional para sugerir funciones. Las estadísticas van a PostHog, en la UE, y según la política incluyen un identificador aleatorio guardado en el equipo, la versión de la app, el sistema y el tipo de procesador, el modo de instalación, el idioma de la app y del sistema, el plan, si hay GPU y eventos de trabajo como el modelo, el idioma hablado y el tipo de error; la política indica que no se envían audio, vídeo, transcripciones, nombres de archivo, rutas de carpetas, vocabulario, claves ni textos de error. La política cita además a Polar para los pagos, Google para el inicio de sesión opcional, Gmail SMTP para los correos transaccionales y Amazon SES en Fráncfort para los correos de novedades. En las páginas que leímos no vimos ninguna opción para desactivar las estadísticas. No se encontró ningún repositorio público de código fuente y PromptQuorum no examinó el tráfico de red, así que estas afirmaciones son del propio fabricante.',
+          'Internet se sigue usando en otros puntos. La documentación enumera cinco tipos de llamadas salientes: una comprobación de actualizaciones cada pocas horas, una comprobación de licencia aproximadamente una vez al día en Pro, una consulta del precio actual de Pro al abrir la pantalla de compra, estadísticas de uso anónimas y un formulario opcional para sugerir funciones. Las estadísticas van a PostHog, en la UE, y según la política incluyen un identificador aleatorio guardado en el equipo, la versión de la app, el sistema y el tipo de procesador, el modo de instalación, el idioma de la app y del sistema, el plan, si hay GPU y eventos de trabajo como el modelo, el idioma hablado y el tipo de error; la política indica que no se envían audio, vídeo, transcripciones, nombres de archivo, rutas de carpetas, vocabulario, claves ni textos de error. Según la política, PostHog también recibe la dirección IP del equipo. La política cita además a Polar para los pagos, Google para el inicio de sesión opcional, Gmail SMTP para los correos transaccionales y Amazon SES en Fráncfort para los correos de novedades. Las páginas que leyó PromptQuorum no describen ninguna opción para desactivar las estadísticas. No se encontró ningún repositorio público de código fuente y PromptQuorum no examinó el tráfico de red, así que estas afirmaciones son del propio fabricante.',
           'Es un producto freemium y propietario. El plan gratuito cubre vídeos de hasta 10 minutos y 3 trabajos al mes, con una línea de créditos o una marca en la esquina de las exportaciones; según la documentación, el primer trabajo de más de 10 minutos se ejecuta sea cual sea su duración. Pro cuesta $29 una sola vez o $5.99 al mes y está activo en un dispositivo a la vez; según la web, las actualizaciones de Pro son gratuitas. Los precios se comprobaron el 22 de diciembre de 2026 y se indican en dólares estadounidenses en todas las páginas localizadas de la web, sin precios en euros; no se menciona el IVA. La licencia de pago único tiene devolución de 30 días; los pagos mensuales no se reembolsan. Las condiciones de uso describen la transcripción automática y la traducción automática como inherentemente imperfectas: revisa el texto antes de publicarlo.',
         ],
         callouts: [
@@ -1575,7 +1575,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Quién no debería usar Sablate',
         items: [
           '**Usuarios de Linux, iPhone y Android.** Solo se ofrecen compilaciones para Windows y Mac.',
-          '**Quien necesite etiquetas de hablante o subtítulos en directo.** El fabricante indica que las etiquetas de hablante no son compatibles y describe un flujo basado en archivos; las páginas que leímos no mencionan los subtítulos en directo, y las condiciones describen los resultados automáticos como inherentemente imperfectos.',
+          '**Quien necesite etiquetas de hablante o subtítulos en directo.** El fabricante indica que las etiquetas de hablante no son compatibles y describe un flujo basado en archivos; las páginas que leyó PromptQuorum no mencionan los subtítulos en directo, y las condiciones describen los resultados automáticos como inherentemente imperfectos.',
           '**Quien necesite software auditable.** No se encontró ningún repositorio público de código fuente, así que las afirmaciones de privacidad no se pueden inspeccionar.',
           '**Quien quiera software totalmente gratuito.** El plan gratuito se limita a vídeos de 10 minutos; Subtitle Edit y Buzz son gratuitos y de código abierto.',
         ],
@@ -1846,7 +1846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**ローカルでの文字起こし。** Whisperを4ティアで提供します（料金ページによると、faster-whisperに加え、Apple SiliconのMacではwhisper.cpp）。WindowsではNVIDIA GPU、Apple SiliconのMacではMetalのGPU加速を自動で利用し、CPUにもフォールバックします。',
           '**翻訳レイヤー。** 文字起こしの上に翻訳先の言語を追加できます。Argosはオフラインで動作し、DeepL、OpenAI、ClaudeはProでご自身のキーを使って利用できます。',
-          '**字幕エディター。** 動画、文字起こし、スタイルパネルを1つのウィンドウにまとめ、タイムラインでの調整、分割と結合、読み取り速度の警告に対応します。',
+          '**字幕エディター。** 動画、文字起こし、スタイルパネルを1つのウィンドウにまとめ、タイムラインでの調整、分割と結合に対応します。',
           '**字幕スタイル。** 13種類のプリセットと、単語ごとのカラオケ風スイープがあり、Proではカスタムプリセットも使えます。',
           '**書き出し。** .srt、.vtt、.txtに対応し、Proでは.assと、言語ごとに1トラックのソフト字幕付き.mkvも書き出せます。字幕焼き込みの.mp4は全プランで利用できます。',
           '**バッチ処理。** Proではフォルダごと動画を取り込み、全言語を1クリックで書き出せます。',
@@ -1868,7 +1868,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシー・ライセンス・費用',
         content: [
           '**プライバシーポリシーには、デスクトップアプリケーションはメディアをローカルで処理し、音声と動画ファイルは開発元に送信されないと記載されています。** ポリシーの日付は2026年12月です。ご自身のキーでクラウドプロバイダーを有効にした場合、音声またはテキストはお使いのマシンからそのプロバイダーへ直接送られ、プロバイダーの規約が適用されます。アプリはその時点でその旨を表示します。',
-          'それ以外の場面でもネットワークは使われます。ドキュメントには、5種類の外部通信が挙げられています。数時間ごとのアップデート確認、Proでの約1日1回のライセンス確認、購入画面を開いたときのPro現行価格の取得、匿名の利用統計、任意の機能提案フォームです。統計はEUのPostHogに送られ、ポリシーによると、端末に保存されるランダムなID、アプリのバージョン、システムとプロセッサの種類、インストール方法、アプリとシステムの言語、プラン、GPUの有無、モデル・話し言葉・エラーの種類などのジョブイベントが含まれます。ポリシーでは、音声、動画、文字起こし結果、ファイル名、フォルダーのパス、用語集、キー、エラーのテキストは送信されないとされています。ポリシーには、決済のPolar、任意のログインのGoogle、取引メールのGmail SMTP、お知らせメールのAmazon SES（フランクフルト）も挙げられています。確認したページには、統計をオフにする設定の記載はありませんでした。公開されているソースコードのリポジトリは見つからず、PromptQuorumはネットワーク通信を調べていないため、これらの記述は開発元自身によるものです。',
+          'それ以外の場面でもネットワークは使われます。ドキュメントには、5種類の外部通信が挙げられています。数時間ごとのアップデート確認、Proでの約1日1回のライセンス確認、購入画面を開いたときのPro現行価格の取得、匿名の利用統計、任意の機能提案フォームです。統計はEUのPostHogに送られ、ポリシーによると、端末に保存されるランダムなID、アプリのバージョン、システムとプロセッサの種類、インストール方法、アプリとシステムの言語、プラン、GPUの有無、モデル・話し言葉・エラーの種類などのジョブイベントが含まれます。ポリシーでは、音声、動画、文字起こし結果、ファイル名、フォルダーのパス、用語集、キー、エラーのテキストは送信されないとされています。ポリシーによると、PostHogにはコンピューターのIPアドレスも送られます。ポリシーには、決済のPolar、任意のログインのGoogle、取引メールのGmail SMTP、お知らせメールのAmazon SES（フランクフルト）も挙げられています。確認したページには、統計をオフにする設定の記載はありませんでした。公開されているソースコードのリポジトリは見つからず、PromptQuorumはネットワーク通信を調べていないため、これらの記述は開発元自身によるものです。',
           'フリーミアムのプロプライエタリ製品です。無料版は10分までの動画、月3ジョブまでで、書き出しにはクレジット表記または角のマークが付きます。ドキュメントによると、10分を超える最初の1ジョブは長さに関係なく実行されます。Proは$29の買い切りまたは月$5.99で、同時に有効にできるのは1台です。サイトによると、Proのアップデートは無料です。価格は2026年12月22日に確認したもので、サイトの各言語ページでは米ドル表示のままで、円建ての価格はありません。VAT（付加価値税）には触れていません。買い切りライセンスには30日間の返金対応がありますが、月額の支払いは返金されません。利用規約は、自動文字起こしと機械翻訳には本質的に不完全な点があるとしているため、公開前に内容をご確認ください。',
         ],
         callouts: [
@@ -2018,7 +2018,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '字幕は確認なしで公開できる精度ですか？',
-            a: '開発元は精度の数値を公開しておらず、利用規約も自動文字起こしと機械翻訳には本質的に不完全な点があるとしているため、公開前に文字とタイミングを確認してください。日本語では、Whisper Notesのガイドが、1行は約21文字まで、最大2行、1つの字幕は最長7秒という目安を示しています。Sablateのドキュメントでは1行を最大42文字で分割できるとされていますが、サイトは全角文字の数え方を説明していないため、日本語の字幕では行の長さを確認してください。別のWhisperアプリを検証したPC Watch（2024年）は、小さなモデルでは「CO2」を「C4-2」と誤認識したが、Large(V3)では正しく認識されたと報告しています。PromptQuorumはSablateを測定していません。',
+            a: '開発元は精度の数値を公開しておらず、利用規約も自動文字起こしと機械翻訳には本質的に不完全な点があるとしているため、公開前に文字とタイミングを確認してください。日本語では、Whisper Notesのガイドが、1行は約21文字まで、最大2行、1つの字幕は最長7秒という目安を示しています。Sablateの機能ページには1行を最大42文字で分割できるとありますが、サイトは全角文字の数え方を説明していないため、日本語の字幕では行の長さを確認してください。ドイツの雑誌Macwelt（2023年）は、別のWhisperアプリで停止部分に文が重複し、話者も分離されないと指摘しました。別のWhisperアプリを検証したPC Watch（2024年）は、小さなモデルでは「CO2」を「C4-2」と誤認識したが、Large(V3)では正しく認識されたと報告しています。PromptQuorumはSablateを測定していません。',
           },
           {
             q: 'Sablateはクラウド型の字幕ツールと何が違いますか？',
@@ -2030,7 +2030,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content: [
-          'WindowsまたはMacの動画を、開発元によると作業が自分のコンピューター上にとどまる形で、翻訳済みでスタイル付きの焼き込み字幕にしたく、プロプライエタリのソフトを受け入れられる方にSablateは向いています。使いやすい無料版、買い切りのPro価格、最近のリリース（2026年12月7日のバージョン1.4.3）があります。',
+          'WindowsまたはMacの動画を、開発元によると作業が自分のコンピューター上にとどまる形で、翻訳済みでスタイル付きの焼き込み字幕にしたく、プロプライエタリのソフトを受け入れられる方にSablateは向いています。利用できる無料版、買い切りのPro価格、最近のリリース（2026年12月7日のバージョン1.4.3）があります。',
           '注意点は対応範囲と検証可能性です。Linux版とモバイル版がなく、話者ラベルがなく、公開されているソースコードのリポジトリは見つからず、開発元（FuumiSoft）の国を挙げているのは開発者だけで、プライバシーの主張はPromptQuorumでは確認できず、製品も2026年9月1日に公開されたばかりです。購入前に、短いクリップで無料プランをお試しいただき、公開前にすべての字幕を確認してください。',
         ],
       },
@@ -2105,7 +2105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: 'Sablate是本地字幕工具吗？',
-        answer: '据其开发者称，是：转写用Whisper（faster-whisper，Apple芯片的Mac上用whisper.cpp），离线翻译用Argos，字幕渲染用ffmpeg，全部在你的Windows电脑或Mac上运行，音频和视频不会发送给开发者。OpenAI、ElevenLabs、DeepL和Claude等云端引擎是可选项，仅限Pro版，并且需要你自己的API密钥。应用仍会检查更新、每天进行一次Pro许可证检查、查询Pro价格，并发送开发者称为匿名的使用统计。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量，因此这一说法出自开发者自己。',
+        answer: '据其开发者称，是：转写用Whisper（faster-whisper，Apple芯片的Mac上用whisper.cpp），离线翻译用Argos，字幕渲染用ffmpeg，全部在你的Windows电脑或Mac上运行，音频和视频不会发送给开发者。OpenAI、ElevenLabs、DeepL和Claude等云端引擎是可选项，仅限Pro版，并且需要你自己的API密钥。应用仍会检查更新、每天进行一次Pro许可证检查、查询Pro价格，并发送开发者称为匿名的使用统计。PromptQuorum没有找到公开的源代码仓库，也没有检查网络流量，因此这一说法出自开发者自己。',
         bullets: [
           '拖入视频或音频文件，得到带时间轴的转写文本，叠加翻译层，在时间轴上编辑，然后导出.srt、.vtt、.txt、.ass、纯音频.m4a或压制好字幕的.mp4。',
           '十三种字幕样式，从Hormozi、Karaoke到Cinema，由libass渲染。',
@@ -2259,7 +2259,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**本地转写。** Whisper分四档（据价格页面，使用faster-whisper，Apple芯片的Mac上使用whisper.cpp），在Windows上自动使用NVIDIA GPU加速，在Apple芯片的Mac上使用Metal加速，并可回退到CPU。',
           '**翻译层。** 在转写文本之上添加目标语言；Argos可离线运行，DeepL、OpenAI和Claude在Pro版中使用你自己的密钥。',
-          '**字幕编辑器。** 视频、转写文本和样式面板集中在一个窗口，支持时间轴调整、拆分与合并，以及阅读速度提醒。',
+          '**字幕编辑器。** 视频、转写文本和样式面板集中在一个窗口，支持时间轴调整、拆分与合并。',
           '**字幕样式。** 十三种预设、逐词卡拉OK式扫光效果，Pro版还支持自定义预设。',
           '**导出。** .srt、.vtt和.txt；Pro版还可导出.ass和每种语言一条轨道的软字幕.mkv；所有方案都可导出压制字幕的.mp4。',
           '**批量任务。** Pro版可接受整个视频文件夹，并一键导出所有语言。',
@@ -2281,7 +2281,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私、许可与费用',
         content: [
           '**隐私政策称，桌面应用在本地处理你的媒体，音频和视频文件不会发送给开发者。** 该政策的日期为2026年12月。如果你使用自己的密钥启用云端服务商，音频或文字会按其条款直接从你的电脑发送到该服务商，应用会在那一刻予以提示。',
-          '网络在其他方面仍会用到。文档列出五类对外请求：每隔几小时一次的更新检查、Pro版大约每天一次的许可证检查、打开购买界面时查询Pro当前价格、匿名使用统计，以及一个可选的功能建议表单。统计数据发送到欧盟的PostHog，据政策称包含保存在电脑上的随机标识符、应用版本、系统和处理器类型、安装方式、应用和系统语言、方案、是否有GPU，以及模型、口语语言和错误类型等任务事件；政策称不会发送音频、视频、转写文本、文件名、文件夹路径、词汇表、密钥和错误文本。政策还提到用于支付的Polar、可选登录的Google、事务邮件的Gmail SMTP和用于资讯邮件的法兰克福Amazon SES。我们阅读的页面没有说明如何关闭统计。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量，因此这些说法出自开发者自己。',
+          '网络在其他方面仍会用到。文档列出五类对外请求：每隔几小时一次的更新检查、Pro版大约每天一次的许可证检查、打开购买界面时查询Pro当前价格、匿名使用统计，以及一个可选的功能建议表单。统计数据发送到欧盟的PostHog，据政策称包含保存在电脑上的随机标识符、应用版本、系统和处理器类型、安装方式、应用和系统语言、方案、是否有GPU，以及模型、口语语言和错误类型等任务事件；政策称不会发送音频、视频、转写文本、文件名、文件夹路径、词汇表、密钥和错误文本。据政策称，PostHog还会收到电脑的IP地址。政策还提到用于支付的Polar、可选登录的Google、事务邮件的Gmail SMTP和用于资讯邮件的法兰克福Amazon SES。PromptQuorum阅读的页面没有说明如何关闭统计。PromptQuorum没有找到公开的源代码仓库，也没有检查网络流量，因此这些说法出自开发者自己。',
           '这是免费增值的专有产品。免费版支持最长10分钟的视频，每月3个任务，导出内容带有署名行或角标；据文档，第一个超过10分钟的任务不论多长都会运行。Pro版一次性$29或每月$5.99，同一时间只能在一台设备上启用；据官网，Pro版更新免费。价格于2026年12月22日核对，官网各语言页面均以美元标价，没有人民币价格；没有提及增值税。一次性许可证提供30天退款；月付不予退款。使用条款称自动转写和机器翻译本质上并不完美，发布前请检查文字。',
         ],
         callouts: [
@@ -2400,7 +2400,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '不适合使用Sablate的人',
         items: [
           '**Linux、iPhone和Android用户。** 只提供Windows和Mac版本。',
-          '**需要说话人标注或实时字幕的人。** 开发者将说话人标注列为不支持，并描述的是基于文件的工作流程；我们阅读的页面没有提到实时字幕，使用条款称自动结果本质上并不完美。',
+          '**需要说话人标注或实时字幕的人。** 开发者将说话人标注列为不支持，并描述的是基于文件的工作流程；PromptQuorum阅读的页面没有提到实时字幕，使用条款称自动结果本质上并不完美。',
           '**需要可审计软件的人。** 没有找到公开的源代码仓库，隐私说法无法检验。',
           '**想要完全免费软件的人。** 免费版仅限10分钟的视频；Subtitle Edit和Buzz免费且开源。',
         ],
@@ -2415,7 +2415,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我的视频会被发送到云端吗？',
-            a: '隐私政策称，音频和视频文件不会发送给开发者，除非你使用自己的密钥启用云端引擎，那时音频或文字会发送到该服务商。我们没有找到公开的源代码仓库，PromptQuorum也没有检查网络流量；这是开发者的说法，不构成安全建议。',
+            a: '隐私政策称，音频和视频文件不会发送给开发者，除非你使用自己的密钥启用云端引擎，那时音频或文字会发送到该服务商。PromptQuorum没有找到公开的源代码仓库，也没有检查网络流量；这是开发者的说法，不构成安全建议。',
           },
           {
             q: '它支持哪些文件格式？',
@@ -2568,7 +2568,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Licença e fabricante: proprietário, sem repositório público de código-fonte encontrado; feito pela FuumiSoft, segundo a página Sobre do site. As páginas não indicam nenhum país; segundo o desenvolvedor, é um pequeno estúdio na Turquia (não verificado de forma independente).',
           'Preço: grátis para vídeos de até 10 minutos, Pro por $29 únicos ou $5.99 por mês, com reembolso de 30 dias na licença única; conferido em 22 de dezembro de 2026, preços em dólares americanos.',
           'Manutenção: a versão 1.4.3 saiu em 7 de dezembro de 2026, a 11ª desde o lançamento em 1º de setembro de 2026; o projeto recebe atualizações ativamente, mas é jovem.',
-          'Lacunas: sem identificação de falantes, sem versão para Linux ou celular, e não encontramos opção para desativar as estatísticas de uso.',
+          'Lacunas: sem identificação de falantes, sem versão para Linux ou celular, e nenhuma opção para desativar as estatísticas de uso foi encontrada.',
         ],
       },
       getItSablate: {
@@ -2671,7 +2671,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Transcrição local.** Whisper em quatro níveis (faster-whisper, e whisper.cpp nos Macs com Apple Silicon segundo a página de preços), com aceleração automática por GPU NVIDIA no Windows, aceleração Metal nos Macs com Apple Silicon e alternativa na CPU.',
           '**Camadas de tradução.** Adicione um idioma de destino sobre a transcrição; o Argos roda offline, e DeepL, OpenAI e Claude funcionam com a sua própria chave no Pro.',
-          '**Editor de legendas.** Vídeo, transcrição e painel de estilo em uma única janela, com ajuste de sincronia na linha do tempo, divisão e união de falas e um aviso de velocidade de leitura.',
+          '**Editor de legendas.** Vídeo, transcrição e painel de estilo em uma única janela, com ajuste de sincronia na linha do tempo, divisão e união de falas.',
           '**Estilos de legenda.** Treze predefinições, uma varredura de karaokê palavra por palavra e, no Pro, predefinições personalizadas.',
           '**Exportação.** .srt, .vtt e .txt; no Pro também .ass e um .mkv com legendas embutidas e uma faixa por idioma; .mp4 com legendas gravadas em todos os planos.',
           '**Trabalhos em lote.** O Pro aceita uma pasta de vídeos e exporta todos os idiomas com um clique.',
@@ -2693,7 +2693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade, licença e custo',
         content: [
           '**A política de privacidade diz que o aplicativo de desktop processa a sua mídia localmente e que arquivos de áudio e vídeo não são enviados ao fabricante.** A política é datada de dezembro de 2026. Se você ativar um provedor na nuvem com a sua própria chave, o áudio ou o texto vai direto da sua máquina para esse provedor, sob os termos dele, e o app avisa isso naquele momento.',
-          'A rede ainda é usada em outros pontos. A documentação lista cinco tipos de chamadas de saída: uma verificação de atualização a cada poucas horas, uma verificação de licença cerca de uma vez por dia no Pro, uma consulta do preço atual do Pro ao abrir a tela de compra, estatísticas de uso anônimas e um formulário opcional de sugestão de recursos. As estatísticas vão para o PostHog na UE e, segundo a política, incluem um identificador aleatório guardado no computador, a versão do app, o sistema e o tipo de processador, o modo de instalação, o idioma do app e do sistema, o plano, se existe uma GPU e eventos de trabalho como o modelo, o idioma falado e o tipo de erro; a política diz que áudio, vídeo, transcrições, nomes de arquivo, caminhos de pastas, vocabulário, chaves e textos de erro não são enviados. A política cita ainda a Polar para pagamentos, o Google para o login opcional, o Gmail SMTP para e-mails transacionais e o Amazon SES em Frankfurt para e-mails de novidades. As páginas que lemos não descrevem nenhuma opção para desativar as estatísticas. Nenhum repositório público de código-fonte foi encontrado e o PromptQuorum não examinou o tráfego de rede, então essas afirmações são do próprio fabricante.',
+          'A rede ainda é usada em outros pontos. A documentação lista cinco tipos de chamadas de saída: uma verificação de atualização a cada poucas horas, uma verificação de licença cerca de uma vez por dia no Pro, uma consulta do preço atual do Pro ao abrir a tela de compra, estatísticas de uso anônimas e um formulário opcional de sugestão de recursos. As estatísticas vão para o PostHog na UE e, segundo a política, incluem um identificador aleatório guardado no computador, a versão do app, o sistema e o tipo de processador, o modo de instalação, o idioma do app e do sistema, o plano, se existe uma GPU e eventos de trabalho como o modelo, o idioma falado e o tipo de erro; a política diz que áudio, vídeo, transcrições, nomes de arquivo, caminhos de pastas, vocabulário, chaves e textos de erro não são enviados. Segundo a política, o PostHog também recebe o endereço IP do computador. A política cita ainda a Polar para pagamentos, o Google para o login opcional, o Gmail SMTP para e-mails transacionais e o Amazon SES em Frankfurt para e-mails de novidades. As páginas que o PromptQuorum leu não descrevem nenhuma opção para desativar as estatísticas. Nenhum repositório público de código-fonte foi encontrado e o PromptQuorum não examinou o tráfego de rede, então essas afirmações são do próprio fabricante.',
           'É um produto freemium e proprietário. O plano grátis cobre vídeos de até 10 minutos e 3 trabalhos por mês, com uma linha de crédito ou marca no canto das exportações; segundo a documentação, o primeiro trabalho com mais de 10 minutos roda independentemente da duração. O Pro custa $29 únicos ou $5.99 por mês e fica ativo em um dispositivo por vez; segundo o site, as atualizações do Pro são gratuitas. Os preços foram conferidos em 22 de dezembro de 2026 e aparecem em dólares americanos em todas as páginas localizadas do site, sem preço em reais; impostos não são mencionados. A licença única tem reembolso de 30 dias; pagamentos mensais não são reembolsados. Os termos de uso descrevem a transcrição automática e a tradução automática como inerentemente imperfeitas: revise o texto antes de publicar.',
         ],
         callouts: [
@@ -2812,7 +2812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Para quem o Sablate não serve',
         items: [
           '**Usuários de Linux, iPhone e Android.** Só há versões para Windows e Mac.',
-          '**Quem precisa de identificação de falantes ou legendas ao vivo.** O fabricante lista a identificação de falantes como não suportada e descreve um fluxo baseado em arquivos; as páginas que lemos não mencionam legendas ao vivo, e os termos descrevem os resultados automáticos como inerentemente imperfeitos.',
+          '**Quem precisa de identificação de falantes ou legendas ao vivo.** O fabricante lista a identificação de falantes como não suportada e descreve um fluxo baseado em arquivos; as páginas que o PromptQuorum leu não mencionam legendas ao vivo, e os termos descrevem os resultados automáticos como inerentemente imperfeitos.',
           '**Quem precisa de software auditável.** Nenhum repositório público de código-fonte foi encontrado, então as afirmações de privacidade não podem ser inspecionadas.',
           '**Quem quer software totalmente gratuito.** O plano grátis se limita a vídeos de 10 minutos; Subtitle Edit e Buzz são gratuitos e de código aberto.',
         ],
@@ -2980,7 +2980,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'الترخيص والمطوّر: مملوك، ولم يُعثر على مستودع عام للشيفرة المصدرية؛ وتصنعه FuumiSoft بحسب صفحة «حول» في الموقع. لا تذكر الصفحات أي دولة؛ وبحسب المطوّر هي استوديو صغير في تركيا (لم نتحقق منه بشكل مستقل).',
           'السعر: مجاني للمقاطع حتى 10 دقائق، وPro بسعر $29 لمرة واحدة أو $5.99 شهريًا، مع استرداد خلال 30 يومًا على الترخيص لمرة واحدة؛ روجع في 22 ديسمبر 2026، والأسعار بالدولار الأمريكي.',
           'الصيانة: صدر الإصدار 1.4.3 في 7 ديسمبر 2026، وهو الحادي عشر منذ الإطلاق في 1 سبتمبر 2026؛ فالمشروع يُحدَّث بنشاط، لكنه ما زال حديثًا.',
-          'الثغرات: لا تمييز للمتحدثين، ولا نسخة لنظام Linux أو للجوال، ولم نجد خيارًا لإيقاف إحصاءات الاستخدام.',
+          'الثغرات: لا تمييز للمتحدثين، ولا نسخة لنظام Linux أو للجوال، ولم يُعثر على خيار لإيقاف إحصاءات الاستخدام.',
         ],
       },
       getItSablate: {
@@ -3083,7 +3083,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**التفريغ المحلي.** Whisper في أربع فئات (faster-whisper، وwhisper.cpp على أجهزة Mac بمعالجات Apple Silicon بحسب صفحة الأسعار)، مع تسريع تلقائي ببطاقة NVIDIA على Windows وتسريع Metal على أجهزة Mac بمعالجات Apple Silicon وعودة إلى المعالج المركزي.',
           '**طبقات الترجمة.** أضف لغة هدف فوق النص المفرَّغ؛ يعمل Argos دون اتصال، ويعمل DeepL وOpenAI وClaude بمفتاحك الخاص في Pro.',
-          '**محرر الترجمات.** الفيديو والنص ولوحة الأنماط في نافذة واحدة، مع إعادة ضبط التوقيت على الخط الزمني والتقسيم والدمج وتحذير من سرعة القراءة.',
+          '**محرر الترجمات.** الفيديو والنص ولوحة الأنماط في نافذة واحدة، مع إعادة ضبط التوقيت على الخط الزمني والتقسيم والدمج.',
           '**أنماط الترجمات.** ثلاثة عشر نمطًا جاهزًا، وتأثير كاريوكي كلمة بكلمة، وأنماط مخصصة في Pro.',
           '**التصدير.** .srt و.vtt و.txt؛ وفي Pro أيضًا .ass وملف .mkv بترجمات قابلة للإيقاف بمسار لكل لغة؛ وملف .mp4 مدمجة فيه الترجمات في كل الخطط.',
           '**المهام المجمّعة.** تقبل Pro مجلدًا من مقاطع الفيديو وتصدّر كل اللغات بنقرة واحدة.',
@@ -3105,7 +3105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية والترخيص والتكلفة',
         content: [
           '**تقول سياسة الخصوصية إن تطبيق سطح المكتب يعالج وسائطك محليًا وإن ملفات الصوت والفيديو لا تُرسَل إلى المطوّر.** وتحمل السياسة تاريخ ديسمبر 2026. وإذا فعّلت مزوّدًا سحابيًا بمفتاحك الخاص، فإن الصوت أو النص ينتقل مباشرة من جهازك إلى ذلك المزوّد وفق شروطه، ويذكر التطبيق ذلك في اللحظة نفسها.',
-          'ويظل الاتصال بالشبكة مستخدمًا في جوانب أخرى. تذكر الوثائق خمسة أنواع من الاتصالات الصادرة: فحص تحديث كل بضع ساعات، وفحص ترخيص مرة يوميًا تقريبًا في Pro، واستعلامًا عن سعر Pro الحالي عند فتح شاشة الشراء، وإحصاءات استخدام مجهولة، ونموذجًا اختياريًا لاقتراح الميزات. وتُرسل الإحصاءات إلى PostHog في الاتحاد الأوروبي وتتضمن، بحسب السياسة، معرّفًا عشوائيًا محفوظًا على الجهاز وإصدار التطبيق والنظام ونوع المعالج وطريقة التثبيت ولغة التطبيق والنظام والخطة ووجود بطاقة رسوميات وأحداث المهام مثل النموذج واللغة المنطوقة ونوع الخطأ؛ وتقول السياسة إن الصوت والفيديو والنصوص المفرَّغة وأسماء الملفات ومسارات المجلدات والمفردات والمفاتيح ونصوص الأخطاء لا تُرسَل. وتذكر السياسة أيضًا Polar للمدفوعات وGoogle لتسجيل الدخول الاختياري وGmail SMTP للرسائل التعاملية وAmazon SES في فرانكفورت لرسائل الأخبار. لا تصف الصفحات التي قرأناها أي إعداد لإيقاف الإحصاءات. لم يُعثر على مستودع عام للشيفرة المصدرية ولم تفحص PromptQuorum حركة الشبكة، لذا فهذه الأقوال من المطوّر نفسه.',
+          'ويظل الاتصال بالشبكة مستخدمًا في جوانب أخرى. تذكر الوثائق خمسة أنواع من الاتصالات الصادرة: فحص تحديث كل بضع ساعات، وفحص ترخيص مرة يوميًا تقريبًا في Pro، واستعلامًا عن سعر Pro الحالي عند فتح شاشة الشراء، وإحصاءات استخدام مجهولة، ونموذجًا اختياريًا لاقتراح الميزات. وتُرسل الإحصاءات إلى PostHog في الاتحاد الأوروبي وتتضمن، بحسب السياسة، معرّفًا عشوائيًا محفوظًا على الجهاز وإصدار التطبيق والنظام ونوع المعالج وطريقة التثبيت ولغة التطبيق والنظام والخطة ووجود بطاقة رسوميات وأحداث المهام مثل النموذج واللغة المنطوقة ونوع الخطأ؛ وتقول السياسة إن الصوت والفيديو والنصوص المفرَّغة وأسماء الملفات ومسارات المجلدات والمفردات والمفاتيح ونصوص الأخطاء لا تُرسَل. وبحسب السياسة، تتلقى PostHog أيضًا عنوان IP الخاص بالجهاز. وتذكر السياسة أيضًا Polar للمدفوعات وGoogle لتسجيل الدخول الاختياري وGmail SMTP للرسائل التعاملية وAmazon SES في فرانكفورت لرسائل الأخبار. لا تصف الصفحات التي قرأتها PromptQuorum أي إعداد لإيقاف الإحصاءات. لم يُعثر على مستودع عام للشيفرة المصدرية ولم تفحص PromptQuorum حركة الشبكة، لذا فهذه الأقوال من المطوّر نفسه.',
           'هو منتج مجاني جزئيًا ومملوك. تغطي الخطة المجانية مقاطع حتى 10 دقائق و3 مهام شهريًا مع سطر شكر أو علامة في الزاوية على المخرجات؛ وبحسب الوثائق تُنفَّذ أول مهمة تتجاوز 10 دقائق مهما كان طولها. وتكلّف Pro مبلغ $29 لمرة واحدة أو $5.99 شهريًا وتعمل على جهاز واحد في كل مرة؛ وبحسب الموقع تحديثات Pro مجانية. روجعت الأسعار في 22 ديسمبر 2026 وهي معروضة بالدولار الأمريكي في كل صفحات الموقع المترجمة، دون أسعار بعملات محلية؛ ولا تُذكر ضريبة القيمة المضافة. وللترخيص لمرة واحدة استرداد خلال 30 يومًا؛ أما المدفوعات الشهرية فلا تُسترد. وتصف شروط الاستخدام التفريغ الآلي والترجمة الآلية بأنهما غير كاملين بطبيعتهما: راجع النص قبل النشر.',
         ],
         callouts: [
@@ -3158,7 +3158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             'الميزة': 'تطوير نشط',
             'ما تعنيه في الاستخدام الفعلي': 'أحد عشر إصدارًا بين 1 سبتمبر و7 ديسمبر 2026.',
-            'القيد / تنبيه': 'منتج حديث ولم نجد اختبارات عملية مستقلة له؛ ويُظهر سجل التغييرات إصلاحات متكررة.',
+            'القيد / تنبيه': 'منتج حديث ولم يُعثر على اختبارات عملية مستقلة له؛ ويُظهر سجل التغييرات إصلاحات متكررة.',
           },
         ],
       },
@@ -3224,7 +3224,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'لمن لا يناسب Sablate',
         items: [
           '**مستخدمو Linux وiPhone وAndroid.** لا تتوفر سوى نسختي Windows وMac.',
-          '**من يحتاجون إلى تمييز المتحدثين أو ترجمات مباشرة.** يدرج المطوّر تمييز المتحدثين على أنه غير مدعوم ويصف مسار عمل قائمًا على الملفات؛ ولا تذكر الصفحات التي قرأناها الترجمة المباشرة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.',
+          '**من يحتاجون إلى تمييز المتحدثين أو ترجمات مباشرة.** يدرج المطوّر تمييز المتحدثين على أنه غير مدعوم ويصف مسار عمل قائمًا على الملفات؛ ولا تذكر الصفحات التي قرأتها PromptQuorum الترجمة المباشرة، وتصف الشروط النتائج الآلية بأنها غير كاملة بطبيعتها.',
           '**من يحتاجون إلى برنامج قابل للتدقيق.** لم يُعثر على مستودع عام للشيفرة المصدرية، ولا يمكن فحص ادعاءات الخصوصية.',
           '**من يريدون برنامجًا مجانيًا بالكامل.** تقتصر الخطة المجانية على مقاطع مدتها 10 دقائق؛ أما Subtitle Edit وBuzz فمجانيان ومفتوحا المصدر.',
         ],
@@ -3268,7 +3268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخلاصة',
         content: [
           'يناسب Sablate من يريد تحويل فيديو على حاسوب Windows أو Mac إلى ترجمات مترجمة ومنسّقة ومدمجة يبقى العمل فيها، بحسب المطوّر، على حاسوبه، ويقبل برنامجًا مملوكًا. وله خطة مجانية صالحة للاستخدام وسعر Pro لمرة واحدة وإصدار حديث (الإصدار 1.4.3 في 7 ديسمبر 2026).',
-          'التحفظات تخص النطاق وإمكانية التحقق: لا نسخة لنظام Linux أو للجوال، ولا تمييز للمتحدثين، ولم يُعثر على مستودع عام للشيفرة المصدرية، ومطوّر (FuumiSoft) لا يذكر دولته إلا المطوّر نفسه، وادعاءات خصوصية لم تتمكن PromptQuorum من فحصها، ومنتج أُطلق في 1 سبتمبر 2026. جرّب الخطة المجانية على مقطع قصير قبل الشراء وراجع كل ترجمة نصية قبل النشر.',
+          'التحفظات تخص النطاق وإمكانية التحقق: لا نسخة لنظام Linux أو للجوال، ولا تمييز للمتحدثين، ولم يُعثر على مستودع عام للشيفرة المصدرية، وجهة مطوِّرة (FuumiSoft) لا يذكر بلدَها إلا المطوّر نفسه، وادعاءات خصوصية لم تتمكن PromptQuorum من فحصها، ومنتج أُطلق في 1 سبتمبر 2026. جرّب الخطة المجانية على مقطع قصير قبل الشراء وراجع كل ترجمة نصية قبل النشر.',
         ],
       },
       sources: {
@@ -3495,7 +3495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**로컬 받아쓰기.** Whisper를 4개 등급으로 제공하며(요금 페이지에 따르면 faster-whisper, Apple Silicon Mac에서는 whisper.cpp), Windows에서는 NVIDIA GPU 가속, Apple Silicon Mac에서는 Metal 가속을 자동으로 사용하고 없으면 CPU로 전환합니다.',
           '**번역 레이어.** 전사본 위에 대상 언어를 추가합니다. Argos는 오프라인으로 실행되고, DeepL, OpenAI, Claude는 Pro에서 본인의 키로 사용합니다.',
-          '**자막 편집기.** 영상, 전사본, 스타일 패널을 한 창에 담았으며, 타임라인 타이밍 조정, 분할과 병합, 읽기 속도 경고를 제공합니다.',
+          '**자막 편집기.** 영상, 전사본, 스타일 패널을 한 창에 담았으며, 타임라인 타이밍 조정, 분할과 병합을 제공합니다.',
           '**자막 스타일.** 13가지 프리셋, 단어 단위 카라오케 효과, 그리고 Pro에서는 사용자 지정 프리셋을 제공합니다.',
           '**내보내기.** .srt, .vtt, .txt를 지원하며, Pro에서는 .ass와 언어별 트랙이 하나씩 들어간 소프트 자막 .mkv도 지원합니다. 번인된 .mp4는 모든 플랜에서 가능합니다.',
           '**일괄 작업.** Pro에서는 영상이 든 폴더를 받아 클릭 한 번으로 모든 언어를 내보냅니다.',
@@ -3517,7 +3517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보 보호, 라이선스, 비용',
         content: [
           '**개인정보 처리방침에 따르면 데스크톱 애플리케이션은 미디어를 로컬에서 처리하며, 오디오와 영상 파일은 개발사로 전송되지 않습니다.** 방침의 날짜는 2026년 12월입니다. 본인의 키로 클라우드 제공업체를 켜면 오디오나 텍스트가 내 컴퓨터에서 그 제공업체로 직접 전송되어 해당 업체의 약관을 따르며, 앱은 그 시점에 이를 안내합니다.',
-          '다른 부분에서는 여전히 네트워크가 사용됩니다. 문서에는 다섯 종류의 외부 통신이 나와 있습니다. 몇 시간마다 하는 업데이트 확인, Pro에서 하루 한 번 정도 하는 라이선스 확인, 구매 화면을 열 때 하는 Pro 현재 가격 조회, 익명 사용 통계, 선택형 기능 제안 양식입니다. 통계는 EU에 있는 PostHog로 전송되며, 방침에 따르면 기기에 저장된 무작위 식별자, 앱 버전, 시스템과 프로세서 종류, 설치 방식, 앱과 시스템 언어, 플랜, GPU 유무, 모델·음성 언어·오류 종류 같은 작업 이벤트를 포함합니다. 방침은 오디오, 영상, 전사본, 파일 이름, 폴더 경로, 용어집, 키, 오류 텍스트는 전송되지 않는다고 밝힙니다. 방침에는 결제용 Polar, 선택형 로그인용 Google, 거래 메일용 Gmail SMTP, 소식 메일용 프랑크푸르트의 Amazon SES도 나옵니다. 확인한 페이지에는 통계를 끄는 설정에 대한 설명이 없습니다. 공개 소스 저장소는 찾지 못했고 PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로, 이런 진술은 개발사 자체의 설명입니다.',
+          '다른 부분에서는 여전히 네트워크가 사용됩니다. 문서에는 다섯 종류의 외부 통신이 나와 있습니다. 몇 시간마다 하는 업데이트 확인, Pro에서 하루 한 번 정도 하는 라이선스 확인, 구매 화면을 열 때 하는 Pro 현재 가격 조회, 익명 사용 통계, 선택형 기능 제안 양식입니다. 통계는 EU에 있는 PostHog로 전송되며, 방침에 따르면 기기에 저장된 무작위 식별자, 앱 버전, 시스템과 프로세서 종류, 설치 방식, 앱과 시스템 언어, 플랜, GPU 유무, 모델·음성 언어·오류 종류 같은 작업 이벤트를 포함합니다. 방침은 오디오, 영상, 전사본, 파일 이름, 폴더 경로, 용어집, 키, 오류 텍스트는 전송되지 않는다고 밝힙니다. 방침에 따르면 PostHog는 컴퓨터의 IP 주소도 받습니다. 방침에는 결제용 Polar, 선택형 로그인용 Google, 거래 메일용 Gmail SMTP, 소식 메일용 프랑크푸르트의 Amazon SES도 나옵니다. 확인한 페이지에는 통계를 끄는 설정에 대한 설명이 없습니다. 공개 소스 저장소는 찾지 못했고 PromptQuorum은 네트워크 트래픽을 조사하지 않았으므로, 이런 진술은 개발사 자체의 설명입니다.',
           '부분 유료(프리미엄 모델)의 독점 제품입니다. 무료 플랜은 10분 이하 영상과 월 3건의 작업까지이며 내보낸 결과물에 크레딧 문구나 모서리 표시가 들어갑니다. 문서에 따르면 10분을 넘는 첫 작업은 길이와 상관없이 실행됩니다. Pro는 일회성 $29 또는 월 $5.99이며 한 번에 한 기기에서만 활성화되고, 사이트에 따르면 Pro 업데이트는 무료입니다. 가격은 2026년 12월 22일에 확인했으며, 사이트의 모든 현지어 페이지에서 미국 달러로만 표시되고 원화 가격은 없습니다. VAT는 언급하지 않습니다. 일회성 라이선스에는 30일 환불이 있고, 월 결제는 환불되지 않습니다. 이용 약관은 자동 받아쓰기와 기계 번역이 본질적으로 완벽하지 않다고 밝히므로, 게시 전에 텍스트를 확인하십시오.',
         ],
         callouts: [
@@ -3667,7 +3667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '자막을 확인 없이 게시해도 될 만큼 정확한가요?',
-            a: '개발사는 정확도 수치를 공개하지 않으며, 이용 약관도 자동 받아쓰기와 기계 번역이 본질적으로 완벽하지 않다고 밝히므로 게시 전에 텍스트와 타이밍을 확인하십시오. 한국어 자막은 길이도 확인해야 합니다. Whisper Notes의 일본어 가이드는 일본어·중국어·한국어 자막을 한 줄 약 21자 이내, 최대 2줄, 한 자막 최대 7초로 나누는 것을 일반적인 기준으로 제시합니다. Sablate 문서는 한 줄을 최대 42자로 나눌 수 있다고 하지만 한글을 어떻게 세는지는 밝히지 않으므로, 한국어에서는 줄 길이를 직접 확인해야 합니다. 또한 Sablate는 가격을 미국 달러로만 표시하며 원화 가격은 없습니다. 다른 Whisper 앱을 다룬 기사들도 비슷한 한계를 설명합니다. 독일 잡지는 멈춤 구간에서 문장이 반복되고 화자 구분이 없다고 지적했고(Macwelt, 2023), 일본 잡지는 작은 모델이 큰 모델이 정확히 받아쓴 용어를 잘못 인식했다고 전했습니다(PC Watch, 2024). PromptQuorum은 Sablate를 측정하지 않았습니다.',
+            a: '개발사는 정확도 수치를 공개하지 않으며, 이용 약관도 자동 받아쓰기와 기계 번역이 본질적으로 완벽하지 않다고 밝히므로 게시 전에 텍스트와 타이밍을 확인하십시오. 한국어 자막은 길이도 확인해야 합니다. Whisper Notes의 일본어 가이드는 일본어·중국어·한국어 자막을 한 줄 약 21자 이내, 최대 2줄, 한 자막 최대 7초로 나누는 것을 일반적인 기준으로 제시합니다. Sablate 기능 페이지는 한 줄을 최대 42자로 나눌 수 있다고 하지만 한글을 어떻게 세는지는 밝히지 않으므로, 한국어에서는 줄 길이를 직접 확인해야 합니다. 또한 Sablate는 가격을 미국 달러로만 표시하며 원화 가격은 없습니다. 다른 Whisper 앱을 다룬 기사들도 비슷한 한계를 설명합니다. 독일 잡지는 멈춤 구간에서 문장이 반복되고 화자 구분이 없다고 지적했고(Macwelt, 2023), 일본 잡지는 작은 모델이 큰 모델이 정확히 받아쓴 용어를 잘못 인식했다고 전했습니다(PC Watch, 2024). PromptQuorum은 Sablate를 측정하지 않았습니다.',
           },
           {
             q: 'Sablate는 클라우드 자막 도구와 어떻게 다른가요?',
