@@ -2159,10 +2159,45 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "silverbullet": {
+    "cluster": "power-local-llm",
+    "urlSlug": "silverbullet-review",
+    "url": "/power-local-llm/silverbullet-review"
+  },
+  "netron": {
+    "cluster": "power-local-llm",
+    "urlSlug": "netron-review",
+    "url": "/power-local-llm/netron-review"
+  },
+  "turnstone": {
+    "cluster": "power-local-llm",
+    "urlSlug": "turnstone-review",
+    "url": "/power-local-llm/turnstone-review"
+  },
+  "lekh-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "lekh-ai-review",
+    "url": "/power-local-llm/lekh-ai-review"
+  },
   "docmost": {
     "cluster": "power-local-llm",
     "urlSlug": "docmost-review",
     "url": "/power-local-llm/docmost-review"
+  },
+  "dux": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dux-review",
+    "url": "/power-local-llm/dux-review"
+  },
+  "openflowkit": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openflowkit-review",
+    "url": "/power-local-llm/openflowkit-review"
+  },
+  "kiln": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kiln-review",
+    "url": "/power-local-llm/kiln-review"
   },
   "pygpt": {
     "cluster": "power-local-llm",

@@ -200,7 +200,14 @@ import { app as app_airunner } from './apps/airunner'
 import { app as app_orcah_studio } from './apps/orcah-studio'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
+import { app as app_silverbullet } from './apps/silverbullet'
+import { app as app_netron } from './apps/netron'
+import { app as app_turnstone } from './apps/turnstone'
+import { app as app_lekh_ai } from './apps/lekh-ai'
 import { app as app_docmost } from './apps/docmost'
+import { app as app_dux } from './apps/dux'
+import { app as app_openflowkit } from './apps/openflowkit'
+import { app as app_kiln } from './apps/kiln'
 import { app as app_pygpt } from './apps/pygpt'
 import { app as app_qownnotes } from './apps/qownnotes'
 import { app as app_kelivo } from './apps/kelivo'
@@ -948,7 +955,14 @@ export const localAiApps: ToolRecord[] = [
   app_orcah_studio,
   app_affine,
   app_grist,
+  app_silverbullet,
+  app_netron,
+  app_turnstone,
+  app_lekh_ai,
   app_docmost,
+  app_dux,
+  app_openflowkit,
+  app_kiln,
   app_pygpt,
   app_qownnotes,
   app_kelivo,
