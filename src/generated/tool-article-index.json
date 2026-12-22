@@ -11,6 +11,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "linkwarden-review",
+        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
+        "url": "/power-local-llm/linkwarden-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -72,17 +80,9 @@
         "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 441,
+    "totalCount": 443,
     "capped": true
   },
   "llama.cpp": {
@@ -7037,18 +7037,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-chat-assistants-compared",
-        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
-        "url": "/power-local-llm/local-llm-chat-assistants-compared",
-        "dateModified": "2026-11-20",
+        "slug": "on-device-llm-review",
+        "title": "On Device LLM Review: Free Offline Android Chat App",
+        "url": "/power-local-llm/on-device-llm-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "on-device-llm-review",
-        "title": "On Device LLM Review: Free Offline Android Chat App",
-        "url": "/power-local-llm/on-device-llm-review",
-        "dateModified": "2026-10-26",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
         "tier": "mentioned"
       }
     ],
@@ -9635,18 +9635,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-20",
+        "slug": "on-device-llm-review",
+        "title": "On Device LLM Review: Free Offline Android Chat App",
+        "url": "/power-local-llm/on-device-llm-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "on-device-llm-review",
-        "title": "On Device LLM Review: Free Offline Android Chat App",
-        "url": "/power-local-llm/on-device-llm-review",
-        "dateModified": "2026-10-26",
+        "slug": "local-ai-on-iphone-guide",
+        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-iphone-guide",
+        "dateModified": "2026-12-20",
         "tier": "mentioned"
       }
     ],
@@ -12520,7 +12520,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 114,
+    "totalCount": 115,
     "capped": true
   },
   "Sokuji": {
@@ -12916,7 +12916,7 @@
         "slug": "linkwarden-review",
         "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
         "url": "/power-local-llm/linkwarden-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -14333,6 +14333,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "linkwarden-review",
+        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
+        "url": "/power-local-llm/linkwarden-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -14353,14 +14361,6 @@
         "title": "Deta Surf Review: Open-Source AI Notebook for Local AI",
         "url": "/power-local-llm/surf-review",
         "dateModified": "2026-12-14",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "linkwarden-review",
-        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
-        "url": "/power-local-llm/linkwarden-review",
-        "dateModified": "2026-10-24",
         "tier": "mentioned"
       }
     ],
@@ -15147,6 +15147,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "linkwarden-review",
+        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
+        "url": "/power-local-llm/linkwarden-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -15206,14 +15214,6 @@
         "slug": "lobechat-bigagi-nextchat-pageassist-chatbox-compared",
         "title": "LobeChat vs Big-AGI vs NextChat vs Page Assist vs Chatbox: 2026 Comparison",
         "url": "/local-llms/lobechat-bigagi-nextchat-pageassist-chatbox-compared",
-        "dateModified": "2026-12-20",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "soc2-iso27001-self-hosted-llm-compliance",
-        "title": "SOC 2 & ISO 27001 Readiness for Self-Hosted LLM Deployments (2026)",
-        "url": "/local-llms/soc2-iso27001-self-hosted-llm-compliance",
         "dateModified": "2026-12-20",
         "tier": "mentioned"
       }
@@ -15995,6 +15995,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "on-device-llm-review",
+        "title": "On Device LLM Review: Free Offline Android Chat App",
+        "url": "/power-local-llm/on-device-llm-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "memoryai-review",
         "title": "MemoryAI Review: Free Offline AI Chat for iPhone and Android",
         "url": "/power-local-llm/memoryai-review",
@@ -16023,14 +16031,6 @@
         "title": "Local AI: Offline Chat & Image Review: Free Android App with Stable Diffusion and Prompt Toolkits",
         "url": "/power-local-llm/local-ai-geetmark-review",
         "dateModified": "2026-12-15",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "anyllm-review",
-        "title": "AnyLLM Review: BYOK AI Chat Client for Android",
-        "url": "/power-local-llm/anyllm-review",
-        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -17919,6 +17919,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "VoiceTypr": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "voicetypr-review",
+        "title": "VoiceTypr Review: Offline Dictation for Mac and Windows, Pay Once",
+        "url": "/power-local-llm/voicetypr-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "AFFiNE": {
     "articles": [
       {
@@ -18003,6 +18025,64 @@
       }
     ],
     "totalCount": 10,
+    "capped": false
+  },
+  "Grist": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "grist-review",
+        "title": "Grist Review: Open-Source Relational Spreadsheet",
+        "url": "/power-local-llm/grist-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Chat2DB": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "chat2db-review",
+        "title": "Chat2DB Review: AI Database Client and SQL Workspace",
+        "url": "/power-local-llm/chat2db-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Pinokio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pinokio-review",
+        "title": "Pinokio Review: One-Click Launcher for Open-Source AI Apps",
+        "url": "/power-local-llm/pinokio-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "phosphene-review",
+        "title": "Phosphene Review: Free Local AI Video Generator for Apple Silicon Macs",
+        "url": "/power-local-llm/phosphene-review",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "DeepChat": {
