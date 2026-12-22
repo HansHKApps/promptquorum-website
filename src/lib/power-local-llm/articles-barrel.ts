@@ -14,6 +14,7 @@ import { article as a_bobe_review } from './articles/bobe-review'
 import { article as a_osaurus_ai_review } from './articles/osaurus-ai-review'
 import { article as a_hanoki_review } from './articles/hanoki-review'
 import { article as a_voxa_review } from './articles/voxa-review'
+import { article as a_voxtmini_review } from './articles/voxtmini-review'
 import { article as a_jarvis_mac_review } from './articles/jarvis-mac-review'
 import { article as a_locally_ai_review } from './articles/locally-ai-review'
 import { article as a_arbiter_local_ai_chat_review } from './articles/arbiter-local-ai-chat-review'
@@ -839,6 +840,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'osaurus-ai-review':                             a_osaurus_ai_review,
   'hanoki-review':                                 a_hanoki_review,
   'voxa-review':                                   a_voxa_review,
+  'voxtmini-review':                               a_voxtmini_review,
   'jarvis-mac-review':                             a_jarvis_mac_review,
   'locally-ai-review':                             a_locally_ai_review,
   'arbiter-local-ai-chat-review':                  a_arbiter_local_ai_chat_review,

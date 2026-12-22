@@ -274,6 +274,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'hanoki-review':                           'hanoki-review',
   // Voxa review — 2026-09-04
   'voxa-review':                             'voxa-review',
+  'voxtmini-review':                         'voxtmini-review',
   // Jarvis (Mac) review — 2026-09-04
   'jarvis-mac-review':                       'jarvis-mac-review',
   // Locally AI review — 2026-09-04
