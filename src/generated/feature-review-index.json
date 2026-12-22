@@ -2194,6 +2194,11 @@
     "urlSlug": "docmost-review",
     "url": "/power-local-llm/docmost-review"
   },
+  "mercury-cli": {
+    "cluster": "power-local-llm",
+    "urlSlug": "mercury-cli-review",
+    "url": "/power-local-llm/mercury-cli-review"
+  },
   "localbrief": {
     "cluster": "power-local-llm",
     "urlSlug": "localbrief-review",

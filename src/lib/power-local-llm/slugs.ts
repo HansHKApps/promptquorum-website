@@ -476,6 +476,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'local-by-base-compute-review': 'local-by-base-compute-review',
   'apfel-review': 'apfel-review',
   'docmost-review': 'docmost-review',
+  'mercury-cli-review': 'mercury-cli-review',
   'localbrief-review': 'localbrief-review',
   'vegaflow-review': 'vegaflow-review',
   'localdive-review': 'localdive-review',
