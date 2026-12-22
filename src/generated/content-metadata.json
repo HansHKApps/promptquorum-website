@@ -5753,7 +5753,7 @@
       ]
     },
     "best-local-llm-apps-android-2026": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-21",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -5798,7 +5798,7 @@
       "images": []
     },
     "best-local-llm-apps-iphone-2026": {
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-20",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -6222,7 +6222,7 @@
       "images": [
         {
           "url": "/images/local-llm-software-directory-2026-layer-map-en.svg",
-          "title": "The 14 categories of the directory, covering 497 listed projects."
+          "title": "The 14 categories of the directory, covering 498 listed projects."
         },
         {
           "url": "/images/local-llm-software-directory-2026-runtimes-comparison-en.svg",
@@ -11457,7 +11457,25 @@
       ],
       "images": []
     },
-    "kelivo-review": {
+    "applio-review": {
+      "dateModified": "2026-12-22",
+      "lastFactChecked": null,
+      "publishDate": "2026-12-22",
+      "hasSections": true,
+      "langs": [
+        "en",
+        "de",
+        "fr",
+        "ja",
+        "zh",
+        "es",
+        "pt",
+        "ar",
+        "ko"
+      ],
+      "images": []
+    },
+    "chainner-review": {
       "dateModified": "2026-12-22",
       "lastFactChecked": null,
       "publishDate": "2026-12-22",

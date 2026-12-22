@@ -254,6 +254,8 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'affine': 'affine',
   'grist': 'grist',
   'kelivo': 'kelivo',
+  'applio': 'applio',
+  'chainner': 'chainner',
   '5ire': '5ire',
   'short-video-factory': 'short-video-factory',
   'kangaroo': 'kangaroo',

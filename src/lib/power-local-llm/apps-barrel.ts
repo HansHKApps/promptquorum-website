@@ -201,6 +201,8 @@ import { app as app_orcah_studio } from './apps/orcah-studio'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
 import { app as app_kelivo } from './apps/kelivo'
+import { app as app_applio } from './apps/applio'
+import { app as app_chainner } from './apps/chainner'
 import { app as app_5ire } from './apps/5ire'
 import { app as app_short_video_factory } from './apps/short-video-factory'
 import { app as app_kangaroo } from './apps/kangaroo'
@@ -944,6 +946,8 @@ export const localAiApps: ToolRecord[] = [
   app_affine,
   app_grist,
   app_kelivo,
+  app_applio,
+  app_chainner,
   app_5ire,
   app_short_video_factory,
   app_kangaroo,
