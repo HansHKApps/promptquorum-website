@@ -14,7 +14,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'An LLM hallucination in home automation looks different from a hallucinated fact in a chatbot: it means triggering the wrong device, misreading a sensor\'s actual state, or referencing an entity that doesn\'t exist in your Home Assistant setup. This article covers the smart-home-specific failure modes and the grounding techniques — function-calling schemas and entity-list constraints — that reduce them, building on general hallucination-reduction advice already covered elsewhere on this site.',
     metaDescription:
-      'How to reduce LLM hallucinations in Home Assistant: why an AI triggers the wrong device or invents entities, and the grounding fixes that work.',
+      'How to reduce LLM hallucinations in Home Assistant: why an AI triggers the wrong device or invents entities, and grounding fixes that can help.',
     twitterDescription:
       'Why a local LLM sometimes triggers the wrong smart home device — and the entity-constraint techniques that fix it.',
     readTime: '7 min read',
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'If your setup has ambiguous entity names (multiple "light" entities), rename them to be more distinct rather than relying on the model to disambiguate correctly — this is a configuration fix, not a prompting fix, and is more reliable.',
           'The home-assistant-ollama-integration guide covers the practical setup of connecting Ollama to Home Assistant\'s conversation agent, which handles much of this schema generation automatically.',
           'In Home Assistant, the "Device control" tool set reaches only entities you expose to the assistant (Settings > Voice assistants, open the assistant, then the Expose tab), so exposing fewer, deliberately chosen entities shrinks the set of possible wrong answers. Home Assistant\'s best-practices page advises exposing the minimum. Its Ollama documentation says only models with tool support can use AI tools, that smaller models are more likely to make mistakes, and that the context window defaults to 8192 tokens, where a larger value supports homes with more exposed entities (read on 22 December 2026).',
-          'Names and aliases matter: Home Assistant\'s best-practices page advises short entity names without the area, plus aliases at entity, area and floor level. If your entity names are in English but you use Assist in another language, you can add aliases so devices can be named in that language, for example an alias such as "lounge lamp" for an entity named "Living Room Light".',
+          'Names and aliases matter: Home Assistant\'s best-practices page advises short entity names without the area, plus aliases at entity, area and floor level. If your entity names are in English but you use Assist in another language, you can add aliases so devices can be named in that language, for example the German alias "Wohnzimmerlampe" for an entity named "Living Room Light".',
         ],
       },
       toolSets: {
@@ -106,7 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'The documentation advises using the "Home Assistant" set only for an assistant that manages the system, and keeping a separate assistant with "Device control" only for everyday voice control. It warns that if the agent misunderstands a request, the "Home Assistant" set can turn off devices or change settings you did not intend, and it does not work for voice satellites.',
           'Exposure defaults: "Expose new entities" is on by default for Assist. According to the documentation, lights, switches, fans, climate and covers, including garage doors and gates, are exposed automatically, while locks, alarm control panels and scripts are never exposed automatically. Review the Expose tab and stop exposing anything you do not want opened by voice.',
-          'Home Assistant\'s tool documentation says that for a lock, the turn-off intent unlocks it and the turn-on intent locks it. PromptQuorum\'s reading: an exposed lock could therefore be unlocked by a misread "turn it off", so keep locks and alarm panels unexposed unless you accept that risk and add a confirmation step.',
+          'Home Assistant\'s tool documentation says that for a lock, the turn-off intent unlocks it and the turn-on intent locks it. PromptQuorum\'s reading: an exposed lock could therefore be unlocked by a misread "turn it off", so keep locks and alarm panels unexposed unless you accept that risk and add a confirmation step. Unexposed is not the same as unreachable: the "Home Assistant" tool set can reach entities you did not expose, so use it only on a separate administrator assistant.',
           '"Prefer handling commands locally" is on by default: the built-in agent tries each command first, only unrecognised commands go to the LLM, and sentence triggers always run first. Commands the built-in agent handles give the model fewer chances to guess wrong (PromptQuorum\'s reading).',
           'Some smaller models chat less well when AI tools are selected. The Ollama documentation suggests adding a second, chat-only agent with all tool sets cleared; a new Ollama conversation agent starts with no tool sets selected.',
         ],
@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'The community Home LLM Leaderboard reports each model on a small-home set (196 tasks with far fewer entities, devices and areas) and on a full set (460 tasks in synthetic homes). Qwen3 4B instruct scored 86.7% on the small-home set and 71.7% on the full set; Qwen3.5 4B scored 88.3% and 81.1%. Scores depend on model, date, Home Assistant version and hardware (read on 22 December 2026).',
           'A research preprint (arXiv 2603.16207, submitted 17 March 2026) states that directly executing LLM-generated commands often leads to entity hallucinations such as controlling non-existent devices. It proposes a two-stage check: filter invalid instructions against the current home state, then run a deterministic room, device and capability verifier before execution. In the authors\' own experiments on the HomeBench and SAGE benchmarks they report 58.56% exact match and 87.04% invalid-instruction rejection. It is a research framework, not a Home Assistant feature.',
-          'PromptQuorum\'s reading: simpler homes with fewer entities scored higher on the leaderboard, which supports exposing less, but neither source proves a result for your setup. Test your own commands.',
+          'PromptQuorum\'s reading: the small-home set is a simplified variant for smaller models, so the gap is not only about entity count, and the two models carry different version tags (2026.1.1 and 2026.2.3) in the table. Neither source proves a result for your setup. Test your own commands.',
         ],
       },
       generalTechniques: {
@@ -158,7 +158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Shrink the surface area: expose only the entities you want controlled. The "Device control" tool set reaches only exposed entities, and Home Assistant\'s best-practices page advises exposing the minimum, partly because more exposed entities mean a larger context and a higher cost per request for an LLM agent.',
           'Choose a model that can call tools: Home Assistant\'s Ollama documentation states that only models supporting tools can control the home, and that smaller models are more likely to make mistakes than larger ones.',
           'Verify and fail safely: check the target entity\'s state before acting, read it back afterwards, and ask for clarification or do nothing when the match is uncertain.',
-          'Keep a human in the loop for high-impact devices: general production-LLM guidance, such as KDnuggets\' March 2026 overview, recommends human review where errors are costly. In a smart home that means a confirmation step before locks, alarms or garage doors act.',
+          'Keep a human in the loop for high-impact devices: general production-LLM guidance, such as KDnuggets\' March 2026 overview, lists passing low-confidence answers on to a person. PromptQuorum\'s reading for a smart home: a confirmation step before locks, alarms or garage doors act.',
           'Monitor over time: review the Debug view and your automation logs periodically, because model changes, renamed entities and new devices change behaviour (general monitoring guidance, same KDnuggets overview).',
         ],
       },
@@ -168,8 +168,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'How is this different from general AI hallucination advice?', a: 'General hallucination-reduction advice (see the AI hallucinations guide) covers made-up facts in open-ended text generation. This article is specific to the function-calling failure modes that occur when an LLM maps a command to a device action.' },
           { q: 'Does a smaller model hallucinate more or less in this context?', a: 'It depends on scope, not size alone. A small model limited to a narrow set of exposed entities can handle simple commands, but Home Assistant\'s Ollama documentation notes that smaller models are more likely to make mistakes than larger ones, and only models that support tools can control the home at all. Narrow the entity list first, then test the model on your own commands — see the small language models guide.' },
-          { q: 'Can I completely eliminate wrong-device triggers?', a: 'Not completely, but constraining the function-calling schema to your real current entity list, using distinct entity names, and testing edge cases significantly reduces the failure rate — treat it as risk reduction, not a guarantee.' },
-          { q: 'Should I let an LLM control locks and security systems?', a: 'Start with lower-stakes devices (lighting) to build confidence in your setup before extending LLM control to higher-consequence devices like locks. Home Assistant\'s documentation says locks and alarm control panels are not exposed automatically and that its "Home Assistant" tool set can act on any entity without asking; if you do expose a lock, add a confirmation step. This is a risk-management choice, not a technical requirement.' },
+          { q: 'Can I completely eliminate wrong-device triggers?', a: 'Not completely. Constraining the function-calling schema to your real current entity list, using distinct entity names and testing edge cases should reduce wrong-device triggers, but no source PromptQuorum read measures by how much. Treat it as risk reduction, not a guarantee.' },
+          { q: 'Should I let an LLM control locks and security systems?', a: 'Start with lower-stakes devices (lighting) to build confidence in your setup before extending LLM control to higher-consequence devices like locks. Home Assistant\'s documentation says locks and alarm control panels are not exposed automatically and that its "Home Assistant" tool set can reach every entity and does not ask before acting; if you do expose a lock, add a confirmation step. Unexposed is not the same as unreachable: the "Home Assistant" tool set can reach entities you did not expose, so use it only on a separate administrator assistant. This is a risk-management choice, not a technical requirement.' },
           { q: 'Does Home Assistant\'s Ollama integration handle entity grounding automatically?', a: 'It generates the available-entity list dynamically from your current setup for the conversation agent, which handles much of the grounding described here — see the Home Assistant + Ollama integration guide for the setup details.' },
           { q: 'What should an automation do if it can\'t confidently identify the right entity?', a: 'Fail safely — ask for clarification or take no action — rather than guessing at a similarly-named entity. This is a design choice in how you structure the automation\'s function-calling logic.' },
           { q: 'How do I reduce LLM hallucinations in Home Assistant?', a: 'Expose only the entities you want controlled, constrain the model to tool calls for those entities, pass current state instead of relying on memory, use a model that supports tool calling, test edge cases, and have the automation fail safely when unsure. No single step removes the risk; together they reduce it.' },
@@ -212,7 +212,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Reducing LLM Hallucinations in Home Automation (2026)',
-      description: 'How to reduce LLM hallucinations in Home Assistant: why an AI triggers the wrong device or invents entities, and the grounding fixes that work.',
+      description: 'How to reduce LLM hallucinations in Home Assistant: why an AI triggers the wrong device or invents entities, and grounding fixes that can help.',
       url: 'https://www.promptquorum.com/smart-home/reducing-llm-hallucinations-home-automation',
       inLanguage: 'en',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -229,8 +229,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'en',
       mainEntity: [
         { '@type': 'Question', name: 'How is this different from general AI hallucination advice?', acceptedAnswer: { '@type': 'Answer', text: 'General advice covers made-up facts in open-ended text. This article is specific to function-calling failures when an LLM maps a command to a device action.' } },
-        { '@type': 'Question', name: 'Can I completely eliminate wrong-device triggers?', acceptedAnswer: { '@type': 'Answer', text: 'Not completely, but constraining the function-calling schema to your real entity list and testing edge cases significantly reduces the failure rate.' } },
-        { '@type': 'Question', name: 'Should I let an LLM control locks and security systems?', acceptedAnswer: { '@type': 'Answer', text: 'Start with lower-stakes devices like lighting. Per Home Assistant\'s documentation, locks and alarm control panels are not exposed automatically; if you expose a lock, add a confirmation step.' } },
+        { '@type': 'Question', name: 'Can I completely eliminate wrong-device triggers?', acceptedAnswer: { '@type': 'Answer', text: 'Not completely. Constraining the schema to your real entity list and testing edge cases should reduce wrong-device triggers, but there is no measured guarantee.' } },
+        { '@type': 'Question', name: 'Should I let an LLM control locks and security systems?', acceptedAnswer: { '@type': 'Answer', text: 'Start with lower-stakes devices like lighting. Per Home Assistant\'s documentation, locks and alarm control panels are not exposed automatically; if you expose a lock, add a confirmation step. Unexposed is not the same as unreachable: the "Home Assistant" tool set can reach entities you did not expose, so use it only on a separate administrator assistant.' } },
         { '@type': 'Question', name: 'What should an automation do if it can\'t confidently identify the right entity?', acceptedAnswer: { '@type': 'Answer', text: 'Fail safely — ask for clarification or take no action — rather than guessing at a similarly-named entity.' } },
         { '@type': 'Question', name: 'How do I reduce LLM hallucinations in Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Expose only the entities you want controlled, constrain the model to tool calls for those entities, pass current state instead of relying on memory, use a model that supports tool calling, test edge cases, and have the automation fail safely when unsure. No single step removes the risk; together they reduce it.' } },
         { '@type': 'Question', name: 'How many entities should I expose to an LLM in Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant documents no fixed number. Its Ollama documentation says to expose only the entities you want the assistant to use, and its best-practices page advises exposing the minimum. Start with a few devices and add more as you verify reliability.' } },
@@ -342,7 +342,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Die Dokumentation rät, das Set „Home Assistant“ nur für einen Assistenten zu verwenden, der das System verwaltet, und für die alltägliche Sprachsteuerung einen getrennten Assistenten nur mit „Device control“ zu führen. Sie warnt, dass das Set „Home Assistant“ bei einer missverstandenen Anfrage Geräte ausschalten oder Einstellungen ändern kann, die du nicht ändern wolltest; für Sprachsatelliten funktioniert es nicht.',
           'Standardwerte bei der Freigabe: „Expose new entities“ ist für Assist standardmäßig aktiv. Laut Dokumentation werden Lichter, Schalter, Ventilatoren, Klima und Abdeckungen, einschließlich Garagentoren, automatisch freigegeben; Schlösser, Alarmzentralen und Skripte werden nie automatisch freigegeben. Prüfe den Tab Expose und gib nichts frei, was nicht per Sprache geöffnet werden soll.',
-          'Laut Tool-Dokumentation von Home Assistant entsperrt der Intent „turn off“ ein Schloss, und „turn on“ sperrt es. Lesart von PromptQuorum: Ein freigegebenes Schloss ließe sich durch ein missverstandenes „schalte es aus“ entsperren; lass Schlösser und Alarmzentralen daher nicht freigegeben, außer du nimmst das Risiko in Kauf und baust eine Bestätigung ein.',
+          'Laut Tool-Dokumentation von Home Assistant entsperrt der Intent „turn off“ ein Schloss, und „turn on“ sperrt es. Lesart von PromptQuorum: Ein freigegebenes Schloss ließe sich durch ein missverstandenes „schalte es aus“ entsperren; lass Schlösser und Alarmzentralen daher nicht freigegeben, außer du nimmst das Risiko in Kauf und baust eine Bestätigung ein. Nicht freigegeben heißt nicht unerreichbar: Das Set „Home Assistant“ kann Entitäten erreichen, die du nicht freigegeben hast; nutze es daher nur an einem getrennten Administrator-Assistenten.',
           '„Prefer handling commands locally“ ist standardmäßig aktiv: Der eingebaute Agent versucht jeden Befehl zuerst, nur nicht erkannte Befehle gehen an das LLM, und Satz-Trigger laufen immer zuerst. Was der eingebaute Agent erledigt, gibt dem Modell weniger Gelegenheit zu raten (Lesart von PromptQuorum).',
           'Manche kleineren Modelle chatten schlechter, wenn KI-Tools ausgewählt sind. Die Ollama-Dokumentation schlägt einen zweiten, reinen Chat-Agenten ohne Tool-Sets vor; ein neuer Ollama-Konversationsagent startet ohne ausgewählte Tool-Sets.',
         ],
@@ -355,7 +355,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Bei jeder Automatisierung, bei der "ist das Fenster offen" oder "ist das Licht schon an" für die Entscheidung wichtig ist, hole diesen Zustand direkt als Teil der Automatisierungslogik ab, statt darauf zu vertrauen, dass das Modell ihn über ein Gespräch hinweg korrekt verfolgt hat.',
           'Dies ist ein allgemeines Prinzip zur Reduktion von Prompt-Brüchigkeit (siehe den clusterübergreifenden Leitfaden zu diesem Thema), speziell angewendet auf sensorgestützten Smart-Home-Zustand.',
-          'Das Kombinieren mehrerer Sensormessungen (Sensorfusion) vor dem Handeln kann ebenfalls verringern, dass ein einzelner Fehlmessung in eine Entscheidung einfließt — siehe die Sensorfusion im Smart-Home-Leitfaden.',
+          'Das Kombinieren mehrerer Sensormessungen (Sensorfusion) vor dem Handeln kann ebenfalls verringern, dass eine einzelne Fehlmessung in eine Entscheidung einfließt — siehe die Sensorfusion im Smart-Home-Leitfaden.',
           'Das Tool-Set „Device control“ von Home Assistant enthält ein Live-Kontext-Tool (homeassistant__GetLiveContext), das den aktuellen Zustand freigegebener Entitäten liefert. Seit Home Assistant 2026.9 tragen Tool-Namen die Integrations-Domain als Präfix; eigene Prompts, die ein Tool nennen, müssen angepasst werden (Release Notes 2026.9).',
           'Seit Home Assistant 2026.12 kennt Assist den Bereich: „Schalte das Licht ein“ an einem Sprachsatelliten im Schlafzimmer sucht zuerst Lichter im Schlafzimmer (Release Notes 2026.12).',
         ],
@@ -380,7 +380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Das Community-Projekt Home LLM Leaderboard weist jedes Modell auf einem Small-Home-Set (196 Aufgaben mit deutlich weniger Entitäten, Geräten und Bereichen) und einem vollen Set (460 Aufgaben in synthetischen Haushalten) aus. Qwen3 4B instruct erreichte 86,7 % im Small-Home-Set und 71,7 % im vollen Set; Qwen3.5 4B erreichte 88,3 % und 81,1 %. Die Werte hängen von Modell, Datum, Home-Assistant-Version und Hardware ab (gelesen am 22. Dezember 2026).',
           'Ein Forschungs-Preprint (arXiv 2603.16207, eingereicht am 17. März 2026) stellt fest, dass die direkte Ausführung von LLM-erzeugten Befehlen oft zu Entitäts-Halluzinationen führt, etwa zur Steuerung nicht existierender Geräte. Er schlägt eine zweistufige Prüfung vor: ungültige Anweisungen gegen den aktuellen Hauszustand filtern, dann vor der Ausführung einen deterministischen Prüfer für Raum, Gerät und Fähigkeit durchlaufen. In den eigenen Experimenten der Autoren auf den Benchmarks HomeBench und SAGE werden 58,56 % Exact Match und 87,04 % Ablehnung ungültiger Anweisungen berichtet. Es ist ein Forschungsrahmen, keine Funktion von Home Assistant.',
-          'Lesart von PromptQuorum: Einfachere Haushalte mit weniger Entitäten schnitten im Leaderboard besser ab, was für weniger Freigaben spricht; keine der beiden Quellen belegt aber ein Ergebnis für dein Setup. Teste deine eigenen Befehle.',
+          'Lesart von PromptQuorum: Das Small-Home-Set ist eine vereinfachte Variante für kleinere Modelle, die Lücke hängt also nicht nur an der Zahl der Entitäten, und die beiden Modelle tragen in der Tabelle unterschiedliche Versionsangaben (2026.1.1 und 2026.2.3). Keine der beiden Quellen belegt ein Ergebnis für dein Setup. Teste deine eigenen Befehle.',
         ],
       },
       generalTechniques: {
@@ -394,7 +394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Angriffsfläche verkleinern: Gib nur die Entitäten frei, die gesteuert werden sollen. Das Tool-Set „Device control“ erreicht nur freigegebene Entitäten, und die Best-Practices-Seite von Home Assistant rät, nur das Nötigste freizugeben, auch weil mehr freigegebene Entitäten einen größeren Kontext und höhere Kosten pro Anfrage bei einem LLM-Agenten bedeuten.',
           'Ein Modell mit Tool-Unterstützung wählen: Laut der Ollama-Dokumentation von Home Assistant können nur Modelle mit Tool-Unterstützung das Zuhause steuern, und kleinere Modelle machen eher Fehler als größere.',
           'Prüfen und sicher fehlschlagen: Prüfe den Zustand der Zielentität vor der Aktion, lies ihn danach zurück und frage nach oder tu nichts, wenn die Zuordnung unsicher ist.',
-          'Bei folgenreichen Geräten den Menschen einbinden: Allgemeine Hinweise zu LLMs im Produktivbetrieb, etwa der KDnuggets-Überblick vom März 2026, empfehlen menschliche Kontrolle, wo Fehler teuer sind. Im Smart Home heißt das: eine Bestätigung, bevor Schlösser, Alarmanlagen oder Garagentore handeln.',
+          'Bei folgenreichen Geräten den Menschen einbinden: Allgemeine Hinweise zu LLMs im Produktivbetrieb, etwa der KDnuggets-Überblick vom März 2026, nennen die Weitergabe an einen Menschen bei Antworten mit geringer Sicherheit. Lesart von PromptQuorum für das Smart Home: eine Bestätigung, bevor Schlösser, Alarmanlagen oder Garagentore handeln.',
           'Über die Zeit überwachen: Sieh dir die Debug-Ansicht und deine Automatisierungsprotokolle regelmäßig an, denn Modelländerungen, umbenannte Entitäten und neue Geräte verändern das Verhalten (allgemeine Hinweise zur Überwachung, ebenfalls im KDnuggets-Überblick).',
         ],
       },
@@ -404,8 +404,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Wie unterscheidet sich das von allgemeinen Hinweisen zur KI-Halluzination?', a: 'Allgemeine Hinweise zur Halluzinationsreduktion (siehe den Leitfaden zu KI-Halluzinationen) behandeln erfundene Fakten in offener Textgenerierung. Dieser Artikel ist spezifisch für die Function-Calling-Fehlermodi, die auftreten, wenn ein LLM einen Befehl auf eine Geräteaktion abbildet.' },
           { q: 'Halluziniert ein kleineres Modell in diesem Kontext mehr oder weniger?', a: 'Das hängt vom Umfang ab, nicht allein von der Größe. Ein kleines Modell, das auf wenige freigegebene Entitäten beschränkt ist, kann einfache Befehle bewältigen, doch die Ollama-Dokumentation von Home Assistant weist darauf hin, dass kleinere Modelle eher Fehler machen als größere, und nur Modelle mit Tool-Unterstützung können das Zuhause überhaupt steuern. Grenze zuerst die Entitätsliste ein und teste das Modell dann mit deinen eigenen Befehlen — siehe den Leitfaden zu kleinen Sprachmodellen.' },
-          { q: 'Kann ich falsche Geräteauslösungen vollständig eliminieren?', a: 'Nicht vollständig, aber die Beschränkung des Function-Calling-Schemas auf deine echte aktuelle Entitätsliste, die Verwendung eindeutiger Entitätsnamen und das Testen von Grenzfällen reduzieren die Fehlerrate erheblich — betrachte es als Risikoreduktion, nicht als Garantie.' },
-          { q: 'Sollte ich ein LLM Schlösser und Sicherheitssysteme steuern lassen?', a: 'Beginne mit risikoärmeren Geräten (Beleuchtung), um Vertrauen in deine Konfiguration aufzubauen, bevor du die LLM-Steuerung auf folgenreichere Geräte wie Schlösser ausweitest. Laut Dokumentation von Home Assistant werden Schlösser und Alarmzentralen nicht automatisch freigegeben, und das Set „Home Assistant“ kann ohne Nachfrage jede Entität steuern; gibst du ein Schloss frei, baue eine Bestätigung ein. Das ist eine Risikomanagement-Entscheidung, keine technische Anforderung.' },
+          { q: 'Kann ich falsche Geräteauslösungen vollständig eliminieren?', a: 'Nicht vollständig. Die Beschränkung des Function-Calling-Schemas auf deine echte aktuelle Entitätsliste, eindeutige Entitätsnamen und das Testen von Grenzfällen sollten falsche Geräteauslösungen verringern; wie stark, misst keine der von PromptQuorum gelesenen Quellen. Betrachte es als Risikoreduktion, nicht als Garantie.' },
+          { q: 'Sollte ich ein LLM Schlösser und Sicherheitssysteme steuern lassen?', a: 'Beginne mit risikoärmeren Geräten (Beleuchtung), um Vertrauen in deine Konfiguration aufzubauen, bevor du die LLM-Steuerung auf folgenreichere Geräte wie Schlösser ausweitest. Laut Dokumentation von Home Assistant werden Schlösser und Alarmzentralen nicht automatisch freigegeben, und das Set „Home Assistant“ kann jede Entität erreichen und fragt vor dem Handeln nicht nach; gibst du ein Schloss frei, baue eine Bestätigung ein. Nicht freigegeben heißt nicht unerreichbar: Das Set „Home Assistant“ kann Entitäten erreichen, die du nicht freigegeben hast; nutze es daher nur an einem getrennten Administrator-Assistenten. Das ist eine Risikomanagement-Entscheidung, keine technische Anforderung.' },
           { q: 'Übernimmt Home Assistants Ollama-Integration das Entitäts-Grounding automatisch?', a: 'Sie erzeugt die Liste verfügbarer Entitäten dynamisch aus deiner aktuellen Konfiguration für den Konversations-Agenten, was einen Großteil des hier beschriebenen Groundings übernimmt — siehe den Leitfaden zur Home-Assistant-Ollama-Integration für die Einrichtungsdetails.' },
           { q: 'Was sollte eine Automatisierung tun, wenn sie die richtige Entität nicht sicher identifizieren kann?', a: 'Sicher fehlschlagen — nach Klärung fragen oder nichts tun —, statt bei einer ähnlich benannten Entität zu raten. Das ist eine Designentscheidung dafür, wie du die Function-Calling-Logik der Automatisierung strukturierst.' },
           { q: 'Wie reduziere ich LLM-Halluzinationen in Home Assistant?', a: 'Gib nur die Entitäten frei, die gesteuert werden sollen, beschränke das Modell auf Tool-Aufrufe für diese Entitäten, übergib den aktuellen Zustand statt dich auf das Gedächtnis zu verlassen, nutze ein Modell mit Tool-Calling-Unterstützung, teste Grenzfälle und lass die Automatisierung bei Unsicherheit sicher fehlschlagen. Kein einzelner Schritt beseitigt das Risiko; zusammen verringern sie es.' },
@@ -465,8 +465,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'de',
       mainEntity: [
         { '@type': 'Question', name: 'Wie unterscheidet sich das von allgemeinen Hinweisen zur KI-Halluzination?', acceptedAnswer: { '@type': 'Answer', text: 'Allgemeine Hinweise behandeln erfundene Fakten in offenem Text. Dieser Artikel ist spezifisch für Function-Calling-Fehler, die auftreten, wenn ein LLM einen Befehl auf eine Geräteaktion abbildet.' } },
-        { '@type': 'Question', name: 'Kann ich falsche Geräteauslösungen vollständig eliminieren?', acceptedAnswer: { '@type': 'Answer', text: 'Nicht vollständig, aber die Beschränkung des Function-Calling-Schemas auf deine echte Entitätsliste und das Testen von Grenzfällen reduzieren die Fehlerrate erheblich.' } },
-        { '@type': 'Question', name: 'Sollte ich ein LLM Schlösser und Sicherheitssysteme steuern lassen?', acceptedAnswer: { '@type': 'Answer', text: 'Beginne mit risikoärmeren Geräten wie Beleuchtung. Laut Dokumentation von Home Assistant werden Schlösser und Alarmzentralen nicht automatisch freigegeben; gibst du ein Schloss frei, baue eine Bestätigung ein.' } },
+        { '@type': 'Question', name: 'Kann ich falsche Geräteauslösungen vollständig eliminieren?', acceptedAnswer: { '@type': 'Answer', text: 'Nicht vollständig. Das Beschränken des Schemas auf deine echte Entitätsliste und das Testen von Grenzfällen sollten Fehlauslösungen verringern; eine Garantie gibt es nicht.' } },
+        { '@type': 'Question', name: 'Sollte ich ein LLM Schlösser und Sicherheitssysteme steuern lassen?', acceptedAnswer: { '@type': 'Answer', text: 'Beginne mit risikoärmeren Geräten wie Beleuchtung. Laut Dokumentation von Home Assistant werden Schlösser und Alarmzentralen nicht automatisch freigegeben; gibst du ein Schloss frei, baue eine Bestätigung ein. Nicht freigegeben heißt nicht unerreichbar: Das Set „Home Assistant“ kann Entitäten erreichen, die du nicht freigegeben hast; nutze es daher nur an einem getrennten Administrator-Assistenten.' } },
         { '@type': 'Question', name: 'Was sollte eine Automatisierung tun, wenn sie die richtige Entität nicht sicher identifizieren kann?', acceptedAnswer: { '@type': 'Answer', text: 'Sicher fehlschlagen — nach Klärung fragen oder nichts tun —, statt bei einer ähnlich benannten Entität zu raten.' } },
         { '@type': 'Question', name: 'Wie reduziere ich LLM-Halluzinationen in Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Gib nur die Entitäten frei, die gesteuert werden sollen, beschränke das Modell auf Tool-Aufrufe für diese Entitäten, übergib den aktuellen Zustand statt dich auf das Gedächtnis zu verlassen, nutze ein Modell mit Tool-Calling-Unterstützung, teste Grenzfälle und lass die Automatisierung bei Unsicherheit sicher fehlschlagen. Kein einzelner Schritt beseitigt das Risiko; zusammen verringern sie es.' } },
         { '@type': 'Question', name: 'Wie viele Entitäten sollte ich einem LLM in Home Assistant freigeben?', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant nennt keine feste Zahl. Die Ollama-Dokumentation sagt, nur die Entitäten freizugeben, die der Assistent nutzen soll; die Best-Practices-Seite rät, nur das Nötigste freizugeben. Beginne mit wenigen Geräten und ergänze weitere, sobald die Zuverlässigkeit stimmt.' } },
@@ -487,7 +487,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       "Une hallucination LLM en domotique ne ressemble pas à un fait halluciné par un chatbot : elle se traduit par le déclenchement du mauvais appareil, une mauvaise lecture de l'état réel d'un capteur, ou la référence à une entité qui n'existe pas dans votre installation Home Assistant. Cet article couvre les modes de défaillance propres à la maison connectée et les techniques de grounding — schémas de function calling et contraintes de liste d'entités — qui les réduisent, en s'appuyant sur les conseils généraux de réduction des hallucinations déjà couverts ailleurs sur ce site.",
     metaDescription:
-      'Réduire les hallucinations LLM dans Home Assistant : pourquoi une IA déclenche le mauvais appareil ou invente des entités, et les corrections qui marchent.',
+      'Réduire les hallucinations LLM dans Home Assistant : pourquoi une IA déclenche le mauvais appareil ou invente des entités, et ce qui peut aider.',
     twitterDescription:
       "Pourquoi un LLM local déclenche parfois le mauvais appareil domotique — et les techniques de contrainte d'entités qui corrigent cela.",
     readTime: '7 min de lecture',
@@ -578,7 +578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'La documentation conseille de n\'utiliser le jeu « Home Assistant » que pour un assistant qui gère le système, et de garder pour la commande vocale quotidienne un assistant distinct avec « Device control » seul. Elle avertit que, si l\'agent comprend mal une demande, le jeu « Home Assistant » peut éteindre des appareils ou modifier des réglages que vous ne vouliez pas toucher ; il ne fonctionne pas avec les satellites vocaux.',
           'Réglages d\'exposition par défaut : « Expose new entities » est activé par défaut pour Assist. Selon la documentation, les lumières, interrupteurs, ventilateurs, climatiseurs et ouvrants, y compris les portes de garage et portails, sont exposés automatiquement, tandis que les serrures, centrales d\'alarme et scripts ne le sont jamais. Parcourez l\'onglet Expose et cessez d\'exposer tout ce que vous ne voulez pas ouvrir à la voix.',
-          'La documentation des outils de Home Assistant indique que, pour une serrure, l\'intention « turn off » la déverrouille et « turn on » la verrouille. Lecture de PromptQuorum : une serrure exposée pourrait donc être déverrouillée par un « éteins-la » mal compris ; laissez serrures et centrales d\'alarme non exposées, sauf si vous acceptez ce risque et ajoutez une étape de confirmation.',
+          'La documentation des outils de Home Assistant indique que, pour une serrure, l\'intention « turn off » la déverrouille et « turn on » la verrouille. Lecture de PromptQuorum : une serrure exposée pourrait donc être déverrouillée par un « éteins-la » mal compris ; laissez serrures et centrales d\'alarme non exposées, sauf si vous acceptez ce risque et ajoutez une étape de confirmation. Non exposé ne veut pas dire inaccessible : le jeu « Home Assistant » peut atteindre des entités que vous n\'avez pas exposées ; ne l\'utilisez donc que sur un assistant d\'administration distinct.',
           '« Prefer handling commands locally » est activé par défaut : l\'agent intégré essaie chaque commande en premier, seules les commandes non reconnues vont au LLM, et les déclencheurs de phrases passent toujours en premier. Ce que l\'agent intégré traite laisse au modèle moins d\'occasions de se tromper (lecture de PromptQuorum).',
           'Certains petits modèles conversent moins bien quand des outils d\'IA sont sélectionnés. La documentation Ollama suggère d\'ajouter un second agent, réservé à la conversation, sans aucun jeu d\'outils ; un nouvel agent de conversation Ollama démarre sans jeu d\'outils sélectionné.',
         ],
@@ -616,7 +616,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'Le projet communautaire Home LLM Leaderboard présente chaque modèle sur un jeu « petite maison » (196 tâches avec bien moins d\'entités, d\'appareils et de zones) et sur un jeu complet (460 tâches dans des maisons synthétiques). Qwen3 4B instruct a obtenu 86,7 % sur le jeu petite maison et 71,7 % sur le jeu complet ; Qwen3.5 4B, 88,3 % et 81,1 %. Les scores dépendent du modèle, de la date, de la version de Home Assistant et du matériel (lu le 22 décembre 2026).',
           'Une préimpression de recherche (arXiv 2603.16207, soumise le 17 mars 2026) indique que l\'exécution directe de commandes générées par un LLM conduit souvent à des hallucinations d\'entités, comme le pilotage d\'appareils inexistants. Elle propose un contrôle en deux étapes : filtrer les instructions invalides par rapport à l\'état actuel de la maison, puis faire passer un vérificateur déterministe de pièce, d\'appareil et de capacité avant l\'exécution. Dans leurs propres expériences sur les bancs d\'essai HomeBench et SAGE, les auteurs rapportent 58,56 % de correspondance exacte et 87,04 % de rejet des instructions invalides. C\'est un cadre de recherche, pas une fonction de Home Assistant.',
-          'Lecture de PromptQuorum : les maisons plus simples, avec moins d\'entités, obtiennent de meilleurs scores sur le classement, ce qui plaide pour exposer moins ; aucune des deux sources ne prouve un résultat pour votre installation. Testez vos propres commandes.',
+          'Lecture de PromptQuorum : le jeu petite maison est une variante simplifiée pour les petits modèles, l\'écart ne tient donc pas seulement au nombre d\'entités, et les deux modèles portent des versions différentes (2026.1.1 et 2026.2.3) dans le tableau. Aucune des deux sources ne prouve un résultat pour votre installation. Testez vos propres commandes.',
         ],
       },
       generalTechniques: {
@@ -630,7 +630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Réduire la surface : n\'exposez que les entités à piloter. Le jeu d\'outils « Device control » n\'atteint que les entités exposées, et la page de bonnes pratiques de Home Assistant conseille d\'exposer le strict minimum, en partie parce que plus d\'entités exposées signifient un contexte plus grand et un coût par requête plus élevé pour un agent LLM.',
           'Choisir un modèle capable d\'appeler des outils : la documentation Ollama de Home Assistant indique que seuls les modèles compatibles avec les outils peuvent piloter la maison, et que les petits modèles se trompent plus souvent que les grands.',
           'Vérifier et échouer en sécurité : contrôlez l\'état de l\'entité cible avant d\'agir, relisez-le ensuite, et demandez une précision ou ne faites rien si la correspondance est incertaine.',
-          'Garder un humain dans la boucle pour les appareils à fort enjeu : les recommandations générales sur les LLM en production, comme l\'aperçu de KDnuggets de mars 2026, conseillent une relecture humaine là où les erreurs coûtent cher. En domotique, cela donne une étape de confirmation avant que serrures, alarmes ou portes de garage n\'agissent.',
+          'Garder un humain dans la boucle pour les appareils à fort enjeu : les recommandations générales sur les LLM en production, comme l\'aperçu de KDnuggets de mars 2026, citent l\'escalade vers un humain pour les réponses peu fiables. Lecture de PromptQuorum pour la domotique : une étape de confirmation avant que serrures, alarmes ou portes de garage n\'agissent.',
           'Surveiller dans la durée : consultez régulièrement la vue Debug et vos journaux d\'automatisation, car les changements de modèle, les entités renommées et les nouveaux appareils modifient le comportement (recommandations générales de suivi, même aperçu de KDnuggets).',
         ],
       },
@@ -640,8 +640,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: "En quoi est-ce différent des conseils généraux sur l'hallucination IA ?", a: "Les conseils généraux de réduction des hallucinations (voir le guide sur les hallucinations IA) couvrent les faits inventés dans une génération de texte ouverte. Cet article est spécifique aux modes de défaillance du function calling qui se produisent quand un LLM associe une commande à une action sur un appareil." },
           { q: 'Un modèle plus petit hallucine-t-il plus ou moins dans ce contexte ?', a: 'Cela dépend du périmètre, pas seulement de la taille. Un petit modèle limité à quelques entités exposées peut gérer des commandes simples, mais la documentation Ollama de Home Assistant note que les petits modèles se trompent plus souvent que les grands, et que seuls les modèles compatibles avec les outils peuvent piloter la maison. Restreignez d\'abord la liste d\'entités, puis testez le modèle sur vos propres commandes — voir le guide sur les petits modèles de langage.' },
-          { q: 'Puis-je éliminer complètement les déclenchements du mauvais appareil ?', a: "Pas complètement, mais contraindre le schéma de function calling à votre liste d'entités réelle et actuelle, utiliser des noms d'entités distincts et tester les cas limites réduit significativement le taux d'erreur — considérez cela comme une réduction du risque, pas une garantie." },
-          { q: 'Devrais-je laisser un LLM contrôler les serrures et les systèmes de sécurité ?', a: 'Commencez par des appareils à faible enjeu (éclairage) pour bâtir la confiance dans votre installation avant d\'étendre le contrôle par LLM à des appareils plus sensibles comme les serrures. Selon la documentation de Home Assistant, les serrures et les centrales d\'alarme ne sont pas exposées automatiquement et le jeu « Home Assistant » peut agir sur n\'importe quelle entité sans demander ; si vous exposez une serrure, ajoutez une étape de confirmation. C\'est un choix de gestion du risque, pas une exigence technique.' },
+          { q: 'Puis-je éliminer complètement les déclenchements du mauvais appareil ?', a: 'Pas complètement. Contraindre le schéma de function calling à votre liste d\'entités réelle et actuelle, utiliser des noms d\'entités distincts et tester les cas limites devrait réduire les déclenchements du mauvais appareil, mais aucune source lue par PromptQuorum n\'en mesure l\'ampleur. Considérez cela comme une réduction du risque, pas une garantie.' },
+          { q: 'Devrais-je laisser un LLM contrôler les serrures et les systèmes de sécurité ?', a: 'Commencez par des appareils à faible enjeu (éclairage) pour bâtir la confiance dans votre installation avant d\'étendre le contrôle par LLM à des appareils plus sensibles comme les serrures. Selon la documentation de Home Assistant, les serrures et les centrales d\'alarme ne sont pas exposées automatiquement et le jeu « Home Assistant » peut atteindre toutes les entités et ne demande pas avant d\'agir ; si vous exposez une serrure, ajoutez une étape de confirmation. Non exposé ne veut pas dire inaccessible : le jeu « Home Assistant » peut atteindre des entités que vous n\'avez pas exposées ; ne l\'utilisez donc que sur un assistant d\'administration distinct. C\'est un choix de gestion du risque, pas une exigence technique.' },
           { q: "L'intégration Ollama de Home Assistant gère-t-elle automatiquement le grounding des entités ?", a: "Elle génère dynamiquement la liste des entités disponibles à partir de votre installation actuelle pour l'agent de conversation, ce qui prend en charge une grande partie du grounding décrit ici — voir le guide d'intégration Home Assistant + Ollama pour les détails de configuration." },
           { q: "Que devrait faire une automatisation si elle ne peut pas identifier avec certitude la bonne entité ?", a: "Échouer de manière sûre — demander une clarification ou ne rien faire — plutôt que de deviner une entité au nom similaire. C'est un choix de conception dans la façon dont vous structurez la logique de function calling de l'automatisation." },
           { q: 'Comment réduire les hallucinations LLM dans Home Assistant ?', a: 'N\'exposez que les entités à contrôler, contraignez le modèle à des appels d\'outils pour ces entités, transmettez l\'état actuel plutôt que de vous fier à sa mémoire, utilisez un modèle compatible avec l\'appel d\'outils, testez les cas limites et faites échouer l\'automatisation en sécurité en cas de doute. Aucune étape ne supprime le risque ; ensemble, elles le réduisent.' },
@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: "Réduire les hallucinations LLM dans la domotique (2026)",
-      description: 'Réduire les hallucinations LLM dans Home Assistant : pourquoi une IA déclenche le mauvais appareil ou invente des entités, et les corrections qui marchent.',
+      description: 'Réduire les hallucinations LLM dans Home Assistant : pourquoi une IA déclenche le mauvais appareil ou invente des entités, et ce qui peut aider.',
       url: 'https://www.promptquorum.com/fr/smart-home/reducing-llm-hallucinations-home-automation',
       inLanguage: 'fr',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -701,8 +701,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'fr',
       mainEntity: [
         { '@type': 'Question', name: "En quoi est-ce différent des conseils généraux sur l'hallucination IA ?", acceptedAnswer: { '@type': 'Answer', text: "Les conseils généraux couvrent les faits inventés dans un texte ouvert. Cet article est spécifique aux défaillances de function calling qui se produisent quand un LLM associe une commande à une action sur un appareil." } },
-        { '@type': 'Question', name: 'Puis-je éliminer complètement les déclenchements du mauvais appareil ?', acceptedAnswer: { '@type': 'Answer', text: "Pas complètement, mais contraindre le schéma de function calling à votre liste d'entités réelle et tester les cas limites réduit significativement le taux d'erreur." } },
-        { '@type': 'Question', name: 'Devrais-je laisser un LLM contrôler les serrures et les systèmes de sécurité ?', acceptedAnswer: { '@type': 'Answer', text: 'Commencez par des appareils à faible enjeu comme l\'éclairage. Selon la documentation de Home Assistant, serrures et centrales d\'alarme ne sont pas exposées automatiquement ; si vous exposez une serrure, ajoutez une étape de confirmation.' } },
+        { '@type': 'Question', name: 'Puis-je éliminer complètement les déclenchements du mauvais appareil ?', acceptedAnswer: { '@type': 'Answer', text: 'Pas complètement. Contraindre le schéma à votre liste d\'entités réelle et tester les cas limites devrait réduire ces erreurs, sans garantie.' } },
+        { '@type': 'Question', name: 'Devrais-je laisser un LLM contrôler les serrures et les systèmes de sécurité ?', acceptedAnswer: { '@type': 'Answer', text: 'Commencez par des appareils à faible enjeu comme l\'éclairage. Selon la documentation de Home Assistant, serrures et centrales d\'alarme ne sont pas exposées automatiquement ; si vous exposez une serrure, ajoutez une étape de confirmation. Non exposé ne veut pas dire inaccessible : le jeu « Home Assistant » peut atteindre des entités que vous n\'avez pas exposées ; ne l\'utilisez donc que sur un assistant d\'administration distinct.' } },
         { '@type': 'Question', name: "Que devrait faire une automatisation si elle ne peut pas identifier avec certitude la bonne entité ?", acceptedAnswer: { '@type': 'Answer', text: "Échouer de manière sûre — demander une clarification ou ne rien faire — plutôt que de deviner une entité au nom similaire." } },
         { '@type': 'Question', name: 'Comment réduire les hallucinations LLM dans Home Assistant ?', acceptedAnswer: { '@type': 'Answer', text: 'N\'exposez que les entités à contrôler, contraignez le modèle à des appels d\'outils pour ces entités, transmettez l\'état actuel plutôt que de vous fier à sa mémoire, utilisez un modèle compatible avec l\'appel d\'outils, testez les cas limites et faites échouer l\'automatisation en sécurité en cas de doute. Aucune étape ne supprime le risque ; ensemble, elles le réduisent.' } },
         { '@type': 'Question', name: 'Combien d\'entités exposer à un LLM dans Home Assistant ?', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant ne documente aucun nombre fixe. Sa documentation Ollama dit de n\'exposer que les entités que l\'assistant doit utiliser, et sa page de bonnes pratiques conseille d\'exposer le strict minimum. Commencez par quelques appareils et ajoutez-en à mesure que la fiabilité se confirme.' } },
@@ -723,7 +723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'ホームオートメーションにおけるLLM幻覚は、チャットボットの事実に関する幻覚とは様子が異なります。それは、間違ったデバイスを作動させる、センサーの実際の状態を誤って読み取る、あるいはHome Assistantのセットアップに存在しないエンティティを参照することを意味します。この記事では、スマートホーム特有の失敗モードと、それを減らすためのグラウンディング技術（関数呼び出しスキーマとエンティティリストによる制約）を扱います。これは、このサイトの他の箇所で既に扱われている一般的な幻覚低減のアドバイスを土台にしています。',
     metaDescription:
-      'Home AssistantでLLMの幻覚を減らす方法：AIが間違ったデバイスを作動させたりエンティティを作り出したりする理由と、効果のあるグラウンディング対策。',
+      'Home AssistantでLLMの幻覚を減らす方法：AIが間違ったデバイスを作動させたりエンティティを作り出したりする理由と、役立つ可能性のあるグラウンディング対策。',
     twitterDescription:
       'ローカルLLMが時折間違ったスマートホームデバイスを作動させる理由と、それを解決するエンティティ制約技術。',
     readTime: '読了時間7分',
@@ -737,7 +737,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'function calling グラウンディング home assistant',
     ],
     leadAnswerBlock:
-      '**ホームオートメーションでは、LLM幻覚は通常、間違ったデバイスを作動させる、センサーの実際の状態を誤って読み取る、あるいは存在しないエンティティを参照することを意味します — これはチャットボットが事実を作り出すのとは異なる失敗モードであり、モデルにデバイス名について自由に推論させるのではなく、実際の現在のエンティティリストに制約することで低減されます。** 実在するエンティティのみを公開する関数呼び出しスキーマが主な対策です。',
+      '**ホームオートメーションでは、LLM幻覚は通常、間違ったデバイスを作動させる、センサーの実際の状態を誤って読み取る、あるいは存在しないエンティティを参照することを意味します — これはチャットボットが事実を作り出すのとは異なる失敗モードであり、モデルにデバイス名について自由に推論させるのではなく、実際の現在のエンティティリストに制約することで低減されます。** 実在するエンティティのみを公開する関数呼び出しスキーマが主な対策です。完全になくすことはできません。',
     quickAnswerTop: {
       ja: {
         question: 'なぜスマートホームAIが時々間違ったデバイスを作動させるのですか？',
@@ -814,7 +814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'ドキュメントは、「Home Assistant」セットをシステム管理用のアシスタントだけに使い、日常の音声操作には「Device control」だけの別のアシスタントを用意するよう勧めています。エージェントが依頼を誤解した場合、「Home Assistant」セットは意図しないデバイスを切ったり設定を変えたりしうると警告しており、音声端末（サテライト）では動作しません。',
           '公開の既定値：Assistでは「Expose new entities」が既定でオンです。ドキュメントによると、照明、スイッチ、ファン、空調、カバー（ガレージドアやゲートを含む）は自動的に公開され、鍵、アラーム制御パネル、スクリプトは自動では公開されません。Expose タブを確認し、音声で開けたくないものは公開を止めてください。',
-          'Home Assistantのツールのドキュメントによると、鍵に対しては turn-off インテントが解錠、turn-on インテントが施錠になります。PromptQuorumの見方：公開した鍵は、聞き間違えた「消して」で解錠されうるため、そのリスクを受け入れて確認ステップを加えない限り、鍵とアラームパネルは公開しないでください。',
+          'Home Assistantのツールのドキュメントによると、鍵に対しては turn-off インテントが解錠、turn-on インテントが施錠になります。PromptQuorumの見方：公開した鍵は、聞き間違えた「消して」で解錠されうるため、そのリスクを受け入れて確認ステップを加えない限り、鍵とアラームパネルは公開しないでください。 公開していないことは到達できないことと同じではありません。「Home Assistant」ツールセットは公開していないエンティティにも届くため、管理者用の別のアシスタントだけで使ってください。',
           '「Prefer handling commands locally」は既定でオンです。組み込みエージェントが先に各コマンドを処理し、認識できなかったコマンドだけがLLMに渡り、文トリガーは常に最初に動きます。組み込みエージェントが処理した分は、モデルが推測を外す機会が減ります（PromptQuorumの見方）。',
           'AIツールを選ぶと会話が下手になる小型モデルもあります。Ollamaのドキュメントは、ツールセットをすべて外した会話専用の2つ目のエージェントを追加するよう提案しています。新しいOllama会話エージェントは、ツールセットが未選択の状態で始まります。',
         ],
@@ -852,7 +852,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'コミュニティ運営のHome LLM Leaderboardは、各モデルを小規模住宅セット（エンティティ・デバイス・エリアがはるかに少ない196タスク）と全体セット（合成住宅の460タスク）で報告しています。Qwen3 4B instructは小規模住宅セットで86.7%、全体セットで71.7%、Qwen3.5 4Bは88.3%と81.1%でした。スコアはモデル、日付、Home Assistantのバージョン、ハードウェアによって変わります（2026年12月22日に読み取った内容）。',
           '研究プレプリント（arXiv 2603.16207、2026年3月17日投稿）は、LLMが生成したコマンドをそのまま実行すると、存在しないデバイスを操作しようとするなどのエンティティのハルシネーションがしばしば起きると述べています。提案は二段階のチェックで、まず現在の家の状態に照らして無効な指示を除外し、実行前に部屋・デバイス・機能を決定的に検証します。著者自身のHomeBenchとSAGEでの実験で、完全一致58.56%、無効な指示の拒否87.04%と報告しています。これは研究上の枠組みで、Home Assistantの機能ではありません。',
-          'PromptQuorumの見方：エンティティが少ない単純な家ほどリーダーボードのスコアは高く、公開を減らす方針を支持しますが、どちらの情報源もご自宅の結果を保証するものではありません。自分のコマンドで試してください。',
+          'PromptQuorumの見方：小規模住宅セットは小さいモデル向けに簡略化された版なので、差はエンティティ数だけによるものではなく、表の2つのモデルには異なるバージョン表記（2026.1.1と2026.2.3）が付いています。どちらの情報源も、ご自宅の結果を保証するものではありません。自分のコマンドで試してください。',
         ],
       },
       generalTechniques: {
@@ -866,7 +866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '攻撃対象（影響範囲）を絞る：操作させたいエンティティだけを公開します。「Device control」ツールセットは公開済みのエンティティにしか届かず、Home Assistantのベストプラクティスのページは、公開は必要最小限にするよう勧めています。公開が多いとコンテキストが大きくなり、LLMエージェントではリクエストあたりのコストも上がるためです。',
           'ツール呼び出しに対応したモデルを選ぶ：Home AssistantのOllamaドキュメントによると、ツールに対応したモデルだけが家を制御でき、小さいモデルは大きいモデルより間違えやすいとされています。',
           '検証して安全側に失敗させる：動作前に対象エンティティの状態を確認し、動作後に読み戻し、対応が不確かなときは確認を求めるか何もしないようにします。',
-          '影響の大きいデバイスには人の確認を挟む：KDnuggetsの2026年3月の概説のような、本番運用のLLMに関する一般的な指針は、誤りのコストが高い場面では人によるレビューを勧めています。スマートホームでは、鍵、アラーム、ガレージドアが動く前に確認ステップを置くということです。',
+          '影響の大きいデバイスには人の確認を挟む：KDnuggetsの2026年3月の概説のような、本番運用のLLMに関する一般的な指針は、確信度の低い回答を人にエスカレーションすることを挙げています。PromptQuorumの見方：スマートホームでは、鍵、アラーム、ガレージドアが動く前に確認ステップを置くことに当たります。',
           '継続的に監視する：モデルの変更、名前変更されたエンティティ、新しいデバイスで挙動が変わるため、デバッグ画面とオートメーションのログを定期的に確認します（一般的な監視の指針、同じKDnuggetsの概説）。',
         ],
       },
@@ -876,8 +876,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'これは一般的なAI幻覚のアドバイスとどう違いますか？', a: '一般的な幻覚低減のアドバイス（AI幻覚ガイドを参照）は、自由形式のテキスト生成における作り話の事実を扱います。この記事は、LLMがコマンドをデバイスアクションにマッピングする際に発生する関数呼び出し特有の失敗モードに特化しています。' },
           { q: 'この文脈では、小さいモデルの方が幻覚を起こしやすいですか、起こしにくいですか？', a: '大きさだけでなく範囲によります。公開エンティティを少数に絞った小さいモデルは単純なコマンドをこなせますが、Home AssistantのOllamaドキュメントは小さいモデルの方が大きいモデルより間違えやすいと述べており、ツールに対応したモデルでなければそもそも家を制御できません。まずエンティティリストを絞り、そのうえで自分のコマンドでモデルをテストしてください——小規模言語モデルのガイドも参照してください。' },
-          { q: '間違ったデバイスの作動を完全になくすことはできますか？', a: '完全にはなくせませんが、関数呼び出しスキーマを実際の現在のエンティティリストに制約し、区別しやすいエンティティ名を使用し、エッジケースをテストすることで、失敗率を大幅に減らせます — これは保証ではなくリスク低減として捉えてください。' },
-          { q: 'LLMに鍵やセキュリティシステムを制御させるべきですか？', a: '鍵のような重要度の高いデバイスにLLM制御を広げる前に、まず照明など重要度の低いデバイスから始め、自分の環境への信頼を築いてください。Home Assistantのドキュメントによると、鍵とアラーム制御パネルは自動では公開されず、「Home Assistant」ツールセットは確認なしにあらゆるエンティティを操作しえます。鍵を公開する場合は確認ステップを加えてください。これは技術的な要件ではなく、リスク管理上の選択です。' },
+          { q: '間違ったデバイスの作動を完全になくすことはできますか？', a: '完全にはなくせません。関数呼び出しスキーマを実際の現在のエンティティリストに制約し、区別しやすい名前を使い、エッジケースをテストすれば誤作動は減らせるはずですが、どの程度減るかを測った情報源はPromptQuorumが読んだ範囲では見つかっていません。保証ではなくリスク低減として捉えてください。' },
+          { q: 'LLMに鍵やセキュリティシステムを制御させるべきですか？', a: '鍵のような重要度の高いデバイスにLLM制御を広げる前に、まず照明など重要度の低いデバイスから始め、自分の環境への信頼を築いてください。Home Assistantのドキュメントによると、鍵とアラーム制御パネルは自動では公開されず、「Home Assistant」ツールセットはすべてのエンティティに届き、動作前に確認しません。鍵を公開する場合は確認ステップを加えてください。公開していないことは到達できないことと同じではありません。「Home Assistant」ツールセットは公開していないエンティティにも届くため、管理者用の別のアシスタントだけで使ってください。 これは技術的な要件ではなく、リスク管理上の選択です。' },
           { q: 'Home AssistantのOllama統合はエンティティのグラウンディングを自動的に処理しますか？', a: '会話エージェント向けに、現在のセットアップから利用可能なエンティティリストを動的に生成し、ここで説明されているグラウンディングの多くを処理します — セットアップの詳細についてはHome Assistant + Ollama統合ガイドを参照してください。' },
           { q: '正しいエンティティを自信を持って特定できない場合、自動化はどうすべきですか？', a: '似た名前のエンティティを推測するのではなく、安全に失敗する — 確認を求める、または何もしない — べきです。これは自動化の関数呼び出しロジックをどう構成するかというデザイン上の選択です。' },
           { q: 'Home AssistantでLLMの幻覚を減らすにはどうすればよいですか？', a: '制御したいエンティティだけを公開し、モデルをそれらへのツール呼び出しに制約し、記憶に頼らず現在の状態を渡し、ツール呼び出し対応モデルを使い、エッジケースをテストし、不確かなときはオートメーションが安全側に失敗するようにします。単独でリスクをなくせる手順はありませんが、組み合わせることで減らせます。' },
@@ -920,10 +920,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'ホームオートメーションにおけるLLM幻覚の低減（2026年）',
-      description: 'Home AssistantでLLMの幻覚を減らす方法：AIが間違ったデバイスを作動させたりエンティティを作り出したりする理由と、効果のあるグラウンディング対策。',
+      description: 'Home AssistantでLLMの幻覚を減らす方法：AIが間違ったデバイスを作動させたりエンティティを作り出したりする理由と、役立つ可能性のあるグラウンディング対策。',
       url: 'https://www.promptquorum.com/ja/smart-home/reducing-llm-hallucinations-home-automation',
       inLanguage: 'ja',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-22',
@@ -937,8 +937,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ja',
       mainEntity: [
         { '@type': 'Question', name: 'これは一般的なAI幻覚のアドバイスとどう違いますか？', acceptedAnswer: { '@type': 'Answer', text: '一般的なアドバイスは、自由形式のテキストにおける作り話の事実を扱います。この記事は、LLMがコマンドをデバイスアクションにマッピングする際の関数呼び出しの失敗に特化しています。' } },
-        { '@type': 'Question', name: '間違ったデバイスの作動を完全になくすことはできますか？', acceptedAnswer: { '@type': 'Answer', text: '完全にはなくせませんが、関数呼び出しスキーマを実際のエンティティリストに制約し、エッジケースをテストすることで失敗率を大幅に減らせます。' } },
-        { '@type': 'Question', name: 'LLMに鍵やセキュリティシステムを制御させるべきですか？', acceptedAnswer: { '@type': 'Answer', text: 'まず照明など重要度の低いデバイスから始めてください。Home Assistantのドキュメントによると、鍵とアラーム制御パネルは自動では公開されません。鍵を公開する場合は確認ステップを加えてください。' } },
+        { '@type': 'Question', name: '間違ったデバイスの作動を完全になくすことはできますか？', acceptedAnswer: { '@type': 'Answer', text: '完全にはなくせません。スキーマを実際のエンティティリストに制約し、エッジケースをテストすれば誤作動を減らせるはずですが、保証はありません。' } },
+        { '@type': 'Question', name: 'LLMに鍵やセキュリティシステムを制御させるべきですか？', acceptedAnswer: { '@type': 'Answer', text: 'まず照明など重要度の低いデバイスから始めてください。Home Assistantのドキュメントによると、鍵とアラーム制御パネルは自動では公開されません。鍵を公開する場合は確認ステップを加えてください。 公開していないことは到達できないことと同じではありません。「Home Assistant」ツールセットは公開していないエンティティにも届くため、管理者用の別のアシスタントだけで使ってください。' } },
         { '@type': 'Question', name: '正しいエンティティを自信を持って特定できない場合、自動化はどうすべきですか？', acceptedAnswer: { '@type': 'Answer', text: '似た名前のエンティティを推測するのではなく、安全に失敗する — 確認を求める、または何もしない — べきです。' } },
         { '@type': 'Question', name: 'Home AssistantでLLMの幻覚を減らすにはどうすればよいですか？', acceptedAnswer: { '@type': 'Answer', text: '制御したいエンティティだけを公開し、モデルをそれらへのツール呼び出しに制約し、記憶に頼らず現在の状態を渡し、ツール呼び出し対応モデルを使い、エッジケースをテストし、不確かなときはオートメーションが安全側に失敗するようにします。単独でリスクをなくせる手順はありませんが、組み合わせることで減らせます。' } },
         { '@type': 'Question', name: 'Home AssistantでLLMに公開するエンティティはいくつが適切ですか？', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistantは決まった数を示していません。Ollamaのドキュメントは、アシスタントに使わせたいエンティティだけを公開するよう述べ、ベストプラクティスのページは必要最小限の公開を勧めています。少数のデバイスから始め、信頼性を確認しながら増やしてください。' } },
@@ -959,7 +959,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '家庭自动化中的LLM幻觉与聊天机器人中的事实幻觉表现不同：它意味着触发了错误的设备、误读了传感器的实际状态，或引用了你的Home Assistant设置中并不存在的实体。本文介绍智能家居特有的失败模式，以及减少这些问题的锚定（grounding）技术——函数调用架构和实体列表约束，并以本网站其他地方已经介绍过的通用幻觉减少建议为基础。',
     metaDescription:
-      '如何减少Home Assistant中的LLM幻觉：为什么AI会触发错误的设备或凭空捏造实体，以及有效的锚定对策，包括限定工具集、少开放实体和执行前检查状态。',
+      '如何减少Home Assistant中的LLM幻觉：为什么AI会触发错误的设备或凭空捏造实体，以及可能有帮助的锚定对策，包括限定工具集、少开放实体和执行前检查状态。',
     twitterDescription:
       '为什么本地LLM有时会触发错误的智能家居设备——以及能解决这一问题的实体约束技术。',
     readTime: '阅读需7分钟',
@@ -973,7 +973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'function calling 锚定 home assistant',
     ],
     leadAnswerBlock:
-      '**在家庭自动化中，LLM幻觉通常意味着触发了错误的设备、误读了传感器的实际状态，或引用了一个根本不存在的实体——这是与聊天机器人凭空捏造事实不同的失败模式，可以通过将模型限制在你真实、当前的实体列表内，而不是让它自由推断设备名称来减少。** 仅暴露真实实体的函数调用架构是主要的解决方案。',
+      '**在家庭自动化中，LLM幻觉通常意味着触发了错误的设备、误读了传感器的实际状态，或引用了一个根本不存在的实体——这是与聊天机器人凭空捏造事实不同的失败模式，可以通过将模型限制在你真实、当前的实体列表内，而不是让它自由推断设备名称来减少。** 仅暴露真实实体的函数调用架构是主要的缓解手段。它能减少这类错误，但不能完全消除。',
     quickAnswerTop: {
       zh: {
         question: '为什么我的智能家居AI有时会触发错误的设备？',
@@ -1050,7 +1050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '文档建议只把“Home Assistant”工具集用于管理系统的助手，日常语音控制则另用一个只含“Device control”的助手。文档警告，如果代理误解了请求，“Home Assistant”工具集可能关闭你并不想关闭的设备或更改设置；它也不适用于语音终端。',
           '开放的默认设置：对Assist而言，“Expose new entities”默认开启。按照文档，灯、开关、风扇、空调和遮盖类设备（包括车库门和大门）会自动开放，而门锁、报警控制面板和脚本不会自动开放。请检查Expose选项卡，对不希望用语音打开的设备停止开放。',
-          'Home Assistant的工具文档指出，对门锁而言，turn-off意图会解锁，turn-on意图会上锁。PromptQuorum的解读：已开放的门锁可能因听错的“把它关掉”而被解锁，因此除非你接受这一风险并加入确认步骤，否则请不要开放门锁和报警面板。',
+          'Home Assistant的工具文档指出，对门锁而言，turn-off意图会解锁，turn-on意图会上锁。PromptQuorum的解读：已开放的门锁可能因听错的“把它关掉”而被解锁，因此除非你接受这一风险并加入确认步骤，否则请不要开放门锁和报警面板。 未开放不等于无法访问：“Home Assistant”工具集可以访问你没有开放的实体，因此只应在单独的管理员助手上使用。',
           '“Prefer handling commands locally”默认开启：内置代理先尝试处理每条指令，只有未被识别的指令才交给LLM，句子触发器始终最先运行。内置代理处理掉的指令，会让模型少一次猜错的机会（PromptQuorum的解读）。',
           '有些较小的模型在选中AI工具后聊天表现会变差。Ollama文档建议再添加一个仅用于聊天、清除了所有工具集的代理；新的Ollama对话代理默认不选任何工具集。',
         ],
@@ -1088,7 +1088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '社区项目Home LLM Leaderboard在小型住宅集（196项任务，实体、设备和区域少得多）和完整集（合成住宅中的460项任务）上分别报告各模型的成绩。Qwen3 4B instruct在小型住宅集上得分86.7%，在完整集上得分71.7%；Qwen3.5 4B分别为88.3%和81.1%。成绩取决于模型、日期、Home Assistant版本和硬件（2026年12月22日读取）。',
           '一篇研究预印本（arXiv 2603.16207，2026年3月17日提交）指出，直接执行LLM生成的命令常会导致实体幻觉，例如试图控制不存在的设备。它提出两阶段检查：先根据家中当前状态过滤无效指令，执行前再通过房间、设备和能力的确定性验证器。作者在HomeBench和SAGE基准上的自有实验中报告精确匹配58.56%、无效指令拒绝率87.04%。这是研究框架，不是Home Assistant的功能。',
-          'PromptQuorum的解读：实体更少的简单家庭在排行榜上得分更高，这支持少开放实体，但这两个来源都不能证明你的环境一定如此。请用你自己的指令测试。',
+          'PromptQuorum的解读：小型住宅集是面向较小模型的简化版本，因此差距并不只与实体数量有关，而且表中两个模型带有不同的版本标记（2026.1.1和2026.2.3）。这两个来源都不能证明你的环境一定如此。请用你自己的指令测试。',
         ],
       },
       generalTechniques: {
@@ -1102,7 +1102,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '缩小暴露范围：只开放你想控制的实体。“Device control”工具集只能访问已开放的实体，Home Assistant的最佳实践页面建议只开放必要的最少实体，部分原因是开放的实体越多，上下文越大，LLM代理每次请求的成本也越高。',
           '选择能调用工具的模型：Home Assistant的Ollama文档指出，只有支持工具的模型才能控制家居，而且较小的模型比较大的模型更容易出错。',
           '验证并安全失败：行动前检查目标实体的状态，行动后回读状态，匹配不确定时请求确认或什么都不做。',
-          '对影响重大的设备保留人工把关：面向生产环境LLM的一般性指南（例如KDnuggets 2026年3月的概述）建议在出错代价高的场景加入人工审核。在智能家居中，这意味着门锁、报警器或车库门动作之前要有确认步骤。',
+          '对影响重大的设备保留人工把关：面向生产环境LLM的一般性指南（例如KDnuggets 2026年3月的概述）提到，对置信度低的回答应转交人工处理。PromptQuorum的解读：在智能家居中，这相当于门锁、报警器或车库门动作之前加入确认步骤。',
           '长期监控：定期查看调试视图和自动化日志，因为模型变化、实体重命名和新增设备都会改变行为（一般性监控指南，同样来自上述KDnuggets概述）。',
         ],
       },
@@ -1112,8 +1112,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '这与通用的AI幻觉建议有什么不同？', a: '通用的幻觉减少建议（参见AI幻觉指南）涵盖了开放式文本生成中编造的事实。本文专门针对LLM将命令映射到设备操作时出现的函数调用失败模式。' },
           { q: '在这种场景下，较小的模型更容易还是更不容易产生幻觉？', a: '这取决于范围，而不只是大小。仅限于少量已公开实体的小模型可以处理简单指令，但Home Assistant的Ollama文档指出较小的模型比较大的模型更容易出错，而且只有支持工具的模型才能控制家居。请先收窄实体列表，再用你自己的指令测试模型——参见小型语言模型指南。' },
-          { q: '我能完全消除错误设备触发吗？', a: '不能完全消除，但将函数调用架构限制为你真实的当前实体列表、使用有区分度的实体名称并测试边缘情况，能显著降低失败率——把它当作风险降低，而不是保证。' },
-          { q: '我应该让LLM控制门锁和安防系统吗？', a: '在将LLM控制扩展到门锁等后果更严重的设备之前，先从照明等风险较低的设备开始，建立对你的设置的信心。按Home Assistant文档，门锁和报警控制面板不会自动开放，而“Home Assistant”工具集可在不询问的情况下对任何实体采取行动；如果你确实开放了门锁，请加入确认步骤。这是风险管理上的选择，而非技术要求。' },
+          { q: '我能完全消除错误设备触发吗？', a: '不能完全消除。把函数调用架构限制为你真实的当前实体列表、使用有区分度的实体名称并测试边缘情况，应当能减少错误设备触发，但PromptQuorum读到的来源都没有衡量能减少多少。请把它当作风险降低，而不是保证。' },
+          { q: '我应该让LLM控制门锁和安防系统吗？', a: '在将LLM控制扩展到门锁等后果更严重的设备之前，先从照明等风险较低的设备开始，建立对你的设置的信心。按Home Assistant文档，门锁和报警控制面板不会自动开放，而“Home Assistant”工具集可访问所有实体且行动前不会询问；如果你确实开放了门锁，请加入确认步骤。未开放不等于无法访问：“Home Assistant”工具集可以访问你没有开放的实体，因此只应在单独的管理员助手上使用。 这是风险管理上的选择，而非技术要求。' },
           { q: 'Home Assistant的Ollama集成会自动处理实体锚定吗？', a: '它会为对话代理从你当前的设置中动态生成可用实体列表，这处理了这里描述的大部分锚定工作——具体设置细节请参见Home Assistant + Ollama集成指南。' },
           { q: '如果自动化无法确信地识别出正确的实体，它应该怎么做？', a: '应安全失败——要求澄清或不采取任何行动——而不是猜测一个名称相似的实体。这是你如何构建自动化函数调用逻辑的设计选择。' },
           { q: '如何减少Home Assistant中的LLM幻觉？', a: '只公开需要控制的实体，把模型约束为对这些实体的工具调用，传入当前状态而不是依赖记忆，使用支持工具调用的模型，测试边界情况，并让自动化在不确定时安全失败。没有哪一步能消除风险，但组合起来可以降低风险。' },
@@ -1156,10 +1156,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '在家庭自动化中减少LLM幻觉的实用对策（2026年）',
-      description: '如何减少Home Assistant中的LLM幻觉：为什么AI会触发错误的设备或凭空捏造实体，以及有效的锚定对策，包括限定工具集、少开放实体和执行前检查状态。',
+      description: '如何减少Home Assistant中的LLM幻觉：为什么AI会触发错误的设备或凭空捏造实体，以及可能有帮助的锚定对策，包括限定工具集、少开放实体和执行前检查状态。',
       url: 'https://www.promptquorum.com/zh/smart-home/reducing-llm-hallucinations-home-automation',
       inLanguage: 'zh',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       datePublished: '2026-07-16',
       dateModified: '2026-12-22',
@@ -1173,8 +1173,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'zh',
       mainEntity: [
         { '@type': 'Question', name: '这与通用的AI幻觉建议有什么不同？', acceptedAnswer: { '@type': 'Answer', text: '通用建议涵盖了开放式文本中编造的事实。本文专门针对LLM将命令映射到设备操作时出现的函数调用失败。' } },
-        { '@type': 'Question', name: '我能完全消除错误设备触发吗？', acceptedAnswer: { '@type': 'Answer', text: '不能完全消除，但将函数调用架构限制为你真实的实体列表并测试边缘情况，能显著降低失败率。' } },
-        { '@type': 'Question', name: '我应该让LLM控制门锁和安防系统吗？', acceptedAnswer: { '@type': 'Answer', text: '先从照明等风险较低的设备开始。按Home Assistant文档，门锁和报警控制面板不会自动开放；如果开放门锁，请加入确认步骤。' } },
+        { '@type': 'Question', name: '我能完全消除错误设备触发吗？', acceptedAnswer: { '@type': 'Answer', text: '不能完全消除。把架构限制为真实的实体列表并测试边缘情况，应当能减少误触发，但没有任何保证。' } },
+        { '@type': 'Question', name: '我应该让LLM控制门锁和安防系统吗？', acceptedAnswer: { '@type': 'Answer', text: '先从照明等风险较低的设备开始。按Home Assistant文档，门锁和报警控制面板不会自动开放；如果开放门锁，请加入确认步骤。 未开放不等于无法访问：“Home Assistant”工具集可以访问你没有开放的实体，因此只应在单独的管理员助手上使用。' } },
         { '@type': 'Question', name: '如果自动化无法确信地识别出正确的实体，它应该怎么做？', acceptedAnswer: { '@type': 'Answer', text: '应安全失败——要求澄清或不采取任何行动——而不是猜测一个名称相似的实体。' } },
         { '@type': 'Question', name: '如何减少Home Assistant中的LLM幻觉？', acceptedAnswer: { '@type': 'Answer', text: '只公开需要控制的实体，把模型约束为对这些实体的工具调用，传入当前状态而不是依赖记忆，使用支持工具调用的模型，测试边界情况，并让自动化在不确定时安全失败。没有哪一步能消除风险，但组合起来可以降低风险。' } },
         { '@type': 'Question', name: '应该向Home Assistant中的LLM公开多少个实体？', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant没有给出固定数字。其Ollama文档建议只开放你希望助手使用的实体，最佳实践页面建议只开放必要的最少实体。先从少数设备开始，确认可靠后再增加。' } },
@@ -1195,7 +1195,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Una alucinación de LLM en la domótica se ve diferente de un hecho alucinado por un chatbot: significa activar el dispositivo equivocado, leer mal el estado real de un sensor, o hacer referencia a una entidad que no existe en tu configuración de Home Assistant. Este artículo cubre los modos de fallo específicos del hogar inteligente y las técnicas de grounding — esquemas de function calling y restricciones de lista de entidades — que los reducen, apoyándose en los consejos generales de reducción de alucinaciones ya cubiertos en otra parte de este sitio.',
     metaDescription:
-      'Cómo reducir las alucinaciones de LLM en Home Assistant: por qué una IA activa el dispositivo erróneo o inventa entidades, y qué correcciones funcionan.',
+      'Cómo reducir las alucinaciones de LLM en Home Assistant: por qué una IA activa el dispositivo erróneo o inventa entidades, y qué puede ayudar.',
     twitterDescription:
       'Por qué un LLM local a veces activa el dispositivo de hogar inteligente equivocado — y las técnicas de restricción de entidades que lo solucionan.',
     readTime: '7 min de lectura',
@@ -1286,7 +1286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'La documentación aconseja usar el conjunto «Home Assistant» solo para un asistente que gestione el sistema, y mantener para el control por voz diario un asistente aparte con «Device control» únicamente. Advierte de que, si el agente malinterpreta una petición, el conjunto «Home Assistant» puede apagar dispositivos o cambiar ajustes que no querías tocar; no funciona con satélites de voz.',
           'Valores por defecto de exposición: «Expose new entities» está activado por defecto para Assist. Según la documentación, las luces, interruptores, ventiladores, climatización y cubiertas, incluidas puertas de garaje y portones, se exponen automáticamente, mientras que las cerraduras, los paneles de control de alarma y los scripts nunca se exponen automáticamente. Revisa la pestaña Expose y deja de exponer lo que no quieras abrir por voz.',
-          'La documentación de herramientas de Home Assistant indica que, para una cerradura, la intención «turn off» la abre y «turn on» la cierra. Lectura de PromptQuorum: una cerradura expuesta podría abrirse por un «apágalo» mal interpretado, así que deja cerraduras y paneles de alarma sin exponer salvo que aceptes ese riesgo y añadas un paso de confirmación.',
+          'La documentación de herramientas de Home Assistant indica que, para una cerradura, la intención «turn off» la abre y «turn on» la cierra. Lectura de PromptQuorum: una cerradura expuesta podría abrirse por un «apágalo» mal interpretado, así que deja cerraduras y paneles de alarma sin exponer salvo que aceptes ese riesgo y añadas un paso de confirmación. No expuesto no significa inalcanzable: el conjunto «Home Assistant» puede alcanzar entidades que no expusiste, así que úsalo solo en un asistente de administración aparte.',
           '«Prefer handling commands locally» está activado por defecto: el agente integrado prueba cada comando primero, solo los comandos no reconocidos pasan al LLM y los activadores por frase se ejecutan siempre antes. Lo que resuelve el agente integrado deja al modelo menos ocasiones de adivinar mal (lectura de PromptQuorum).',
           'Algunos modelos pequeños conversan peor cuando se seleccionan herramientas de IA. La documentación de Ollama sugiere añadir un segundo agente solo de chat, sin ningún conjunto de herramientas; un agente de conversación nuevo de Ollama empieza sin conjuntos seleccionados.',
         ],
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'El proyecto comunitario Home LLM Leaderboard muestra cada modelo en un conjunto de casa pequeña (196 tareas con muchas menos entidades, dispositivos y áreas) y en un conjunto completo (460 tareas en casas sintéticas). Qwen3 4B instruct obtuvo un 86,7 % en el conjunto de casa pequeña y un 71,7 % en el completo; Qwen3.5 4B, un 88,3 % y un 81,1 %. Las puntuaciones dependen del modelo, la fecha, la versión de Home Assistant y el hardware (leído el 22 de diciembre de 2026).',
           'Un preprint de investigación (arXiv 2603.16207, enviado el 17 de marzo de 2026) afirma que ejecutar directamente los comandos generados por un LLM suele provocar alucinaciones de entidades, como intentar controlar dispositivos inexistentes. Propone una comprobación en dos etapas: filtrar las instrucciones no válidas según el estado actual de la casa y, antes de ejecutar, pasar un verificador determinista de habitación, dispositivo y capacidad. En sus propios experimentos con los bancos de pruebas HomeBench y SAGE, los autores informan de un 58,56 % de coincidencia exacta y un 87,04 % de rechazo de instrucciones no válidas. Es un marco de investigación, no una función de Home Assistant.',
-          'Lectura de PromptQuorum: las casas más simples, con menos entidades, puntuaron más alto en la clasificación, lo que apoya exponer menos, pero ninguna de las dos fuentes demuestra un resultado para tu instalación. Prueba tus propios comandos.',
+          'Lectura de PromptQuorum: el conjunto de casa pequeña es una variante simplificada para modelos pequeños, así que la diferencia no depende solo del número de entidades, y los dos modelos llevan versiones distintas (2026.1.1 y 2026.2.3) en la tabla. Ninguna de las dos fuentes demuestra un resultado para tu instalación. Prueba tus propios comandos.',
         ],
       },
       generalTechniques: {
@@ -1338,7 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Reducir la superficie: expón solo las entidades que quieras controlar. El conjunto «Device control» solo alcanza entidades expuestas, y la página de buenas prácticas de Home Assistant aconseja exponer lo mínimo, en parte porque más entidades expuestas implican un contexto mayor y un coste por solicitud más alto para un agente LLM.',
           'Elegir un modelo que pueda llamar a herramientas: la documentación de Ollama de Home Assistant indica que solo los modelos compatibles con herramientas pueden controlar la casa, y que los modelos pequeños se equivocan más que los grandes.',
           'Verificar y fallar de forma segura: comprueba el estado de la entidad objetivo antes de actuar, léelo de nuevo después, y pide aclaración o no hagas nada si la coincidencia es incierta.',
-          'Mantener a una persona en el circuito en dispositivos de alto impacto: las guías generales sobre LLM en producción, como el resumen de KDnuggets de marzo de 2026, recomiendan revisión humana donde los errores salen caros. En un hogar inteligente, eso es un paso de confirmación antes de que actúen cerraduras, alarmas o puertas de garaje.',
+          'Mantener a una persona en el circuito en dispositivos de alto impacto: las guías generales sobre LLM en producción, como el resumen de KDnuggets de marzo de 2026, citan la derivación a una persona cuando la respuesta tiene poca confianza. Lectura de PromptQuorum para el hogar inteligente: un paso de confirmación antes de que actúen cerraduras, alarmas o puertas de garaje.',
           'Supervisar con el tiempo: revisa la vista de depuración y los registros de tus automatizaciones de forma periódica, porque los cambios de modelo, las entidades renombradas y los dispositivos nuevos alteran el comportamiento (guía general de supervisión, mismo resumen de KDnuggets).',
         ],
       },
@@ -1348,8 +1348,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿En qué se diferencia esto de los consejos generales sobre alucinación de IA?', a: 'Los consejos generales de reducción de alucinaciones (ver la guía de alucinaciones de IA) cubren hechos inventados en generación de texto abierta. Este artículo es específico para los modos de fallo de function calling que ocurren cuando un LLM mapea un comando a una acción sobre un dispositivo.' },
           { q: '¿Un modelo más pequeño alucina más o menos en este contexto?', a: 'Depende del alcance, no solo del tamaño. Un modelo pequeño limitado a pocas entidades expuestas puede manejar comandos sencillos, pero la documentación de Ollama de Home Assistant indica que los modelos pequeños se equivocan más que los grandes, y que solo los modelos compatibles con herramientas pueden controlar la casa. Acota primero la lista de entidades y luego prueba el modelo con tus propios comandos — consulta la guía de modelos de lenguaje pequeños.' },
-          { q: '¿Puedo eliminar por completo las activaciones de dispositivos equivocados?', a: 'No por completo, pero restringir el esquema de function calling a tu lista de entidades real y actual, usar nombres de entidades distintivos, y probar casos límite reduce significativamente la tasa de fallo — trátalo como una reducción de riesgo, no como una garantía.' },
-          { q: '¿Debería dejar que un LLM controle cerraduras y sistemas de seguridad?', a: 'Empieza con dispositivos de menor riesgo (iluminación) para generar confianza en tu configuración antes de extender el control por LLM a dispositivos de mayor consecuencia como las cerraduras. Según la documentación de Home Assistant, las cerraduras y los paneles de control de alarma no se exponen automáticamente y el conjunto «Home Assistant» puede actuar sobre cualquier entidad sin preguntar; si expones una cerradura, añade un paso de confirmación. Es una decisión de gestión de riesgo, no un requisito técnico.' },
+          { q: '¿Puedo eliminar por completo las activaciones de dispositivos equivocados?', a: 'No por completo. Restringir el esquema de function calling a tu lista real y actual de entidades, usar nombres distintivos y probar casos límite debería reducir las activaciones erróneas, pero ninguna fuente leída por PromptQuorum mide cuánto. Trátalo como reducción de riesgo, no como una garantía.' },
+          { q: '¿Debería dejar que un LLM controle cerraduras y sistemas de seguridad?', a: 'Empieza con dispositivos de menor riesgo (iluminación) para generar confianza en tu configuración antes de extender el control por LLM a dispositivos de mayor consecuencia como las cerraduras. Según la documentación de Home Assistant, las cerraduras y los paneles de control de alarma no se exponen automáticamente y el conjunto «Home Assistant» puede alcanzar todas las entidades y no pregunta antes de actuar; si expones una cerradura, añade un paso de confirmación. No expuesto no significa inalcanzable: el conjunto «Home Assistant» puede alcanzar entidades que no expusiste, así que úsalo solo en un asistente de administración aparte. Es una decisión de gestión de riesgo, no un requisito técnico.' },
           { q: '¿La integración de Ollama de Home Assistant gestiona el grounding de entidades automáticamente?', a: 'Genera dinámicamente la lista de entidades disponibles a partir de tu configuración actual para el agente de conversación, lo que gestiona gran parte del grounding descrito aquí — ver la guía de integración de Home Assistant + Ollama para los detalles de configuración.' },
           { q: '¿Qué debería hacer una automatización si no puede identificar con confianza la entidad correcta?', a: 'Fallar de forma segura — pedir aclaración o no hacer nada — en lugar de adivinar una entidad con nombre similar. Esta es una decisión de diseño sobre cómo estructuras la lógica de function calling de la automatización.' },
           { q: '¿Cómo reducir las alucinaciones de LLM en Home Assistant?', a: 'Expón solo las entidades que quieres controlar, restringe el modelo a llamadas de herramientas para esas entidades, pasa el estado actual en lugar de confiar en su memoria, usa un modelo compatible con llamadas a herramientas, prueba los casos límite y haz que la automatización falle de forma segura cuando dude. Ningún paso elimina el riesgo; juntos lo reducen.' },
@@ -1392,7 +1392,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Reducir las alucinaciones de LLM en la domótica (2026)',
-      description: 'Cómo reducir las alucinaciones de LLM en Home Assistant: por qué una IA activa el dispositivo erróneo o inventa entidades, y qué correcciones funcionan.',
+      description: 'Cómo reducir las alucinaciones de LLM en Home Assistant: por qué una IA activa el dispositivo erróneo o inventa entidades, y qué puede ayudar.',
       url: 'https://www.promptquorum.com/es/smart-home/reducing-llm-hallucinations-home-automation',
       inLanguage: 'es',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1409,8 +1409,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'es',
       mainEntity: [
         { '@type': 'Question', name: '¿En qué se diferencia esto de los consejos generales sobre alucinación de IA?', acceptedAnswer: { '@type': 'Answer', text: 'Los consejos generales cubren hechos inventados en texto abierto. Este artículo es específico para los fallos de function calling que ocurren cuando un LLM mapea un comando a una acción sobre un dispositivo.' } },
-        { '@type': 'Question', name: '¿Puedo eliminar por completo las activaciones de dispositivos equivocados?', acceptedAnswer: { '@type': 'Answer', text: 'No por completo, pero restringir el esquema de function calling a tu lista de entidades real y probar casos límite reduce significativamente la tasa de fallo.' } },
-        { '@type': 'Question', name: '¿Debería dejar que un LLM controle cerraduras y sistemas de seguridad?', acceptedAnswer: { '@type': 'Answer', text: 'Empieza con dispositivos de menor riesgo, como la iluminación. Según la documentación de Home Assistant, las cerraduras y los paneles de alarma no se exponen automáticamente; si expones una cerradura, añade un paso de confirmación.' } },
+        { '@type': 'Question', name: '¿Puedo eliminar por completo las activaciones de dispositivos equivocados?', acceptedAnswer: { '@type': 'Answer', text: 'No por completo. Restringir el esquema a tu lista real de entidades y probar casos límite debería reducir los fallos, sin garantía.' } },
+        { '@type': 'Question', name: '¿Debería dejar que un LLM controle cerraduras y sistemas de seguridad?', acceptedAnswer: { '@type': 'Answer', text: 'Empieza con dispositivos de menor riesgo, como la iluminación. Según la documentación de Home Assistant, las cerraduras y los paneles de alarma no se exponen automáticamente; si expones una cerradura, añade un paso de confirmación. No expuesto no significa inalcanzable: el conjunto «Home Assistant» puede alcanzar entidades que no expusiste, así que úsalo solo en un asistente de administración aparte.' } },
         { '@type': 'Question', name: '¿Qué debería hacer una automatización si no puede identificar con confianza la entidad correcta?', acceptedAnswer: { '@type': 'Answer', text: 'Fallar de forma segura — pedir aclaración o no hacer nada — en lugar de adivinar una entidad con nombre similar.' } },
         { '@type': 'Question', name: '¿Cómo reducir las alucinaciones de LLM en Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Expón solo las entidades que quieres controlar, restringe el modelo a llamadas de herramientas para esas entidades, pasa el estado actual en lugar de confiar en su memoria, usa un modelo compatible con llamadas a herramientas, prueba los casos límite y haz que la automatización falle de forma segura cuando dude. Ningún paso elimina el riesgo; juntos lo reducen.' } },
         { '@type': 'Question', name: '¿Cuántas entidades debo exponer a un LLM en Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant no documenta una cifra fija. Su documentación de Ollama dice que expongas solo las entidades que quieres que use el asistente, y su página de buenas prácticas aconseja exponer lo mínimo. Empieza por pocos dispositivos y añade más a medida que compruebes la fiabilidad.' } },
@@ -1431,7 +1431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Uma alucinação de LLM na automação residencial é diferente de um fato alucinado em um chatbot: significa acionar o dispositivo errado, ler incorretamente o estado real de um sensor, ou referenciar uma entidade que não existe na sua configuração do Home Assistant. Este artigo aborda os modos de falha específicos da casa inteligente e as técnicas de grounding — esquemas de function calling e restrições de lista de entidades — que os reduzem, com base nas orientações gerais de redução de alucinações já abordadas em outras partes deste site.',
     metaDescription:
-      'Como reduzir alucinações de LLM no Home Assistant: por que uma IA aciona o dispositivo errado ou inventa entidades, e as correções que funcionam.',
+      'Como reduzir alucinações de LLM no Home Assistant: por que uma IA aciona o dispositivo errado ou inventa entidades, e as correções que podem ajudar.',
     twitterDescription:
       'Por que um LLM local às vezes aciona o dispositivo de casa inteligente errado — e as técnicas de restrição de entidades que resolvem isso.',
     readTime: '7 min de leitura',
@@ -1522,7 +1522,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'A documentação recomenda usar o conjunto “Home Assistant” só em um assistente que gerencie o sistema e manter, para o controle por voz do dia a dia, um assistente separado apenas com “Device control”. Ela alerta que, se o agente entender mal um pedido, o conjunto “Home Assistant” pode desligar dispositivos ou alterar configurações que você não queria mexer; ele não funciona com satélites de voz.',
           'Padrões de exposição: “Expose new entities” vem ativado por padrão no Assist. Segundo a documentação, luzes, interruptores, ventiladores, climatização e coberturas, incluindo portas de garagem e portões, são expostos automaticamente, enquanto fechaduras, painéis de alarme e scripts nunca são expostos automaticamente. Revise a aba Expose e pare de expor o que você não quer abrir por voz.',
-          'A documentação das ferramentas do Home Assistant diz que, para uma fechadura, a intenção “turn off” a destranca e “turn on” a tranca. Leitura da PromptQuorum: uma fechadura exposta poderia ser destrancada por um “desligue” mal entendido; deixe fechaduras e painéis de alarme sem expor, a menos que aceite esse risco e adicione uma etapa de confirmação.',
+          'A documentação das ferramentas do Home Assistant diz que, para uma fechadura, a intenção “turn off” a destranca e “turn on” a tranca. Leitura da PromptQuorum: uma fechadura exposta poderia ser destrancada por um “desligue” mal entendido; deixe fechaduras e painéis de alarme sem expor, a menos que aceite esse risco e adicione uma etapa de confirmação. Não exposto não significa inalcançável: o conjunto “Home Assistant” pode alcançar entidades que você não expôs, então use-o apenas em um assistente de administração separado.',
           '“Prefer handling commands locally” vem ativado por padrão: o agente integrado tenta cada comando primeiro, só comandos não reconhecidos vão para o LLM e os gatilhos de frase sempre rodam antes. O que o agente integrado resolve dá ao modelo menos chances de adivinhar errado (leitura da PromptQuorum).',
           'Alguns modelos menores conversam pior quando ferramentas de IA estão selecionadas. A documentação do Ollama sugere adicionar um segundo agente só de conversa, sem nenhum conjunto de ferramentas; um novo agente de conversação do Ollama começa sem conjuntos selecionados.',
         ],
@@ -1560,7 +1560,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'O projeto comunitário Home LLM Leaderboard mostra cada modelo em um conjunto de casa pequena (196 tarefas com bem menos entidades, dispositivos e áreas) e em um conjunto completo (460 tarefas em casas sintéticas). O Qwen3 4B instruct obteve 86,7% no conjunto de casa pequena e 71,7% no completo; o Qwen3.5 4B, 88,3% e 81,1%. As pontuações dependem do modelo, da data, da versão do Home Assistant e do hardware (lido em 22 de dezembro de 2026).',
           'Um preprint de pesquisa (arXiv 2603.16207, enviado em 17 de março de 2026) afirma que executar diretamente comandos gerados por um LLM costuma causar alucinações de entidades, como tentar controlar dispositivos inexistentes. Ele propõe uma verificação em duas etapas: filtrar instruções inválidas conforme o estado atual da casa e, antes de executar, passar por um verificador determinístico de cômodo, dispositivo e capacidade. Nos experimentos próprios dos autores com os benchmarks HomeBench e SAGE, eles relatam 58,56% de correspondência exata e 87,04% de rejeição de instruções inválidas. É um arcabouço de pesquisa, não um recurso do Home Assistant.',
-          'Leitura da PromptQuorum: casas mais simples, com menos entidades, pontuaram mais no ranking, o que favorece expor menos, mas nenhuma das duas fontes comprova um resultado para a sua configuração. Teste os seus próprios comandos.',
+          'Leitura da PromptQuorum: o conjunto de casa pequena é uma variante simplificada para modelos menores, então a diferença não depende só do número de entidades, e os dois modelos têm versões diferentes (2026.1.1 e 2026.2.3) na tabela. Nenhuma das duas fontes comprova um resultado para a sua configuração. Teste os seus próprios comandos.',
         ],
       },
       generalTechniques: {
@@ -1574,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Reduzir a superfície: exponha apenas as entidades que você quer controlar. O conjunto “Device control” alcança só entidades expostas, e a página de boas práticas do Home Assistant recomenda expor o mínimo, em parte porque mais entidades expostas significam um contexto maior e um custo por solicitação mais alto para um agente LLM.',
           'Escolher um modelo que chame ferramentas: a documentação do Ollama do Home Assistant afirma que só modelos com suporte a ferramentas podem controlar a casa, e que modelos menores têm mais chance de errar que os maiores.',
           'Verificar e falhar com segurança: confira o estado da entidade-alvo antes de agir, leia-o de volta depois e peça esclarecimento ou não faça nada quando a correspondência for incerta.',
-          'Manter uma pessoa no circuito em dispositivos de alto impacto: orientações gerais sobre LLMs em produção, como o panorama do KDnuggets de março de 2026, recomendam revisão humana onde os erros custam caro. Em uma casa inteligente, isso significa uma etapa de confirmação antes de fechaduras, alarmes ou portas de garagem agirem.',
+          'Manter uma pessoa no circuito em dispositivos de alto impacto: orientações gerais sobre LLMs em produção, como o panorama do KDnuggets de março de 2026, citam o encaminhamento a uma pessoa quando a resposta tem baixa confiança. Leitura da PromptQuorum para a casa inteligente: uma etapa de confirmação antes de fechaduras, alarmes ou portas de garagem agirem.',
           'Monitorar ao longo do tempo: revise a visualização de depuração e os registros das suas automações periodicamente, porque mudanças de modelo, entidades renomeadas e dispositivos novos alteram o comportamento (orientação geral de monitoramento, no mesmo panorama do KDnuggets).',
         ],
       },
@@ -1584,8 +1584,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Como isso é diferente de conselhos gerais sobre alucinação de IA?', a: 'As orientações gerais de redução de alucinações (veja o guia de alucinações de IA) abordam fatos inventados na geração de texto aberta. Este artigo é específico para os modos de falha de function calling que ocorrem quando um LLM mapeia um comando para uma ação em um dispositivo.' },
           { q: 'Um modelo menor alucina mais ou menos nesse contexto?', a: 'Depende do escopo, não só do tamanho. Um modelo pequeno limitado a poucas entidades expostas consegue lidar com comandos simples, mas a documentação do Ollama do Home Assistant observa que modelos menores têm mais chance de errar que os maiores, e que só modelos com suporte a ferramentas conseguem controlar a casa. Restrinja primeiro a lista de entidades e depois teste o modelo com seus próprios comandos — veja o guia de modelos de linguagem pequenos.' },
-          { q: 'Posso eliminar completamente os acionamentos de dispositivos errados?', a: 'Não completamente, mas restringir o esquema de function calling à sua lista de entidades real e atual, usar nomes de entidades distintos, e testar casos extremos reduz significativamente a taxa de falhas — trate isso como redução de risco, não como uma garantia.' },
-          { q: 'Devo deixar um LLM controlar fechaduras e sistemas de segurança?', a: 'Comece com dispositivos de menor risco (iluminação) para construir confiança na sua configuração antes de estender o controle por LLM a dispositivos de maior consequência, como fechaduras. Segundo a documentação do Home Assistant, fechaduras e painéis de alarme não são expostos automaticamente e o conjunto “Home Assistant” pode agir em qualquer entidade sem perguntar; se você expuser uma fechadura, adicione uma etapa de confirmação. Essa é uma escolha de gestão de risco, não um requisito técnico.' },
+          { q: 'Posso eliminar completamente os acionamentos de dispositivos errados?', a: 'Não completamente. Restringir o esquema de function calling à sua lista real e atual de entidades, usar nomes distintos e testar casos extremos deve reduzir os acionamentos errados, mas nenhuma fonte lida pela PromptQuorum mede quanto. Trate isso como redução de risco, não como garantia.' },
+          { q: 'Devo deixar um LLM controlar fechaduras e sistemas de segurança?', a: 'Comece com dispositivos de menor risco (iluminação) para construir confiança na sua configuração antes de estender o controle por LLM a dispositivos de maior consequência, como fechaduras. Segundo a documentação do Home Assistant, fechaduras e painéis de alarme não são expostos automaticamente e o conjunto “Home Assistant” pode alcançar todas as entidades e não pergunta antes de agir; se você expuser uma fechadura, adicione uma etapa de confirmação. Não exposto não significa inalcançável: o conjunto “Home Assistant” pode alcançar entidades que você não expôs, então use-o apenas em um assistente de administração separado. Essa é uma escolha de gestão de risco, não um requisito técnico.' },
           { q: 'A integração Ollama do Home Assistant lida com o grounding de entidades automaticamente?', a: 'Ela gera dinamicamente a lista de entidades disponíveis a partir da sua configuração atual para o agente de conversação, o que lida com grande parte do grounding descrito aqui — veja o guia de integração Home Assistant + Ollama para os detalhes de configuração.' },
           { q: 'O que uma automação deve fazer se não conseguir identificar com confiança a entidade correta?', a: 'Falhar com segurança — pedir esclarecimento ou não tomar nenhuma ação — em vez de tentar adivinhar uma entidade com nome parecido. Essa é uma escolha de design em como você estrutura a lógica de function calling da automação.' },
           { q: 'Como reduzir alucinações de LLM no Home Assistant?', a: 'Exponha apenas as entidades que você quer controlar, restrinja o modelo a chamadas de ferramentas para essas entidades, passe o estado atual em vez de confiar na memória dele, use um modelo com suporte a chamada de ferramentas, teste casos extremos e faça a automação falhar com segurança quando estiver em dúvida. Nenhuma etapa elimina o risco; juntas, elas o reduzem.' },
@@ -1628,7 +1628,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'Reduzir alucinações de LLM na automação residencial (2026)',
-      description: 'Como reduzir alucinações de LLM no Home Assistant: por que uma IA aciona o dispositivo errado ou inventa entidades, e as correções que funcionam.',
+      description: 'Como reduzir alucinações de LLM no Home Assistant: por que uma IA aciona o dispositivo errado ou inventa entidades, e as correções que podem ajudar.',
       url: 'https://www.promptquorum.com/pt/smart-home/reducing-llm-hallucinations-home-automation',
       inLanguage: 'pt-BR',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1645,8 +1645,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'pt-BR',
       mainEntity: [
         { '@type': 'Question', name: 'Como isso é diferente de conselhos gerais sobre alucinação de IA?', acceptedAnswer: { '@type': 'Answer', text: 'As orientações gerais abordam fatos inventados em texto aberto. Este artigo é específico para falhas de function calling que ocorrem quando um LLM mapeia um comando para uma ação em um dispositivo.' } },
-        { '@type': 'Question', name: 'Posso eliminar completamente os acionamentos de dispositivos errados?', acceptedAnswer: { '@type': 'Answer', text: 'Não completamente, mas restringir o esquema de function calling à sua lista de entidades real e testar casos extremos reduz significativamente a taxa de falhas.' } },
-        { '@type': 'Question', name: 'Devo deixar um LLM controlar fechaduras e sistemas de segurança?', acceptedAnswer: { '@type': 'Answer', text: 'Comece com dispositivos de menor risco, como iluminação. Segundo a documentação do Home Assistant, fechaduras e painéis de alarme não são expostos automaticamente; se expuser uma fechadura, adicione uma etapa de confirmação.' } },
+        { '@type': 'Question', name: 'Posso eliminar completamente os acionamentos de dispositivos errados?', acceptedAnswer: { '@type': 'Answer', text: 'Não completamente. Restringir o esquema à sua lista real de entidades e testar casos extremos deve reduzir as falhas, sem garantia.' } },
+        { '@type': 'Question', name: 'Devo deixar um LLM controlar fechaduras e sistemas de segurança?', acceptedAnswer: { '@type': 'Answer', text: 'Comece com dispositivos de menor risco, como iluminação. Segundo a documentação do Home Assistant, fechaduras e painéis de alarme não são expostos automaticamente; se expuser uma fechadura, adicione uma etapa de confirmação. Não exposto não significa inalcançável: o conjunto “Home Assistant” pode alcançar entidades que você não expôs, então use-o apenas em um assistente de administração separado.' } },
         { '@type': 'Question', name: 'O que uma automação deve fazer se não conseguir identificar com confiança a entidade correta?', acceptedAnswer: { '@type': 'Answer', text: 'Falhar com segurança — pedir esclarecimento ou não tomar nenhuma ação — em vez de tentar adivinhar uma entidade com nome parecido.' } },
         { '@type': 'Question', name: 'Como reduzir alucinações de LLM no Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'Exponha apenas as entidades que você quer controlar, restrinja o modelo a chamadas de ferramentas para essas entidades, passe o estado atual em vez de confiar na memória dele, use um modelo com suporte a chamada de ferramentas, teste casos extremos e faça a automação falhar com segurança quando estiver em dúvida. Nenhuma etapa elimina o risco; juntas, elas o reduzem.' } },
         { '@type': 'Question', name: 'Quantas entidades devo expor a um LLM no Home Assistant?', acceptedAnswer: { '@type': 'Answer', text: 'O Home Assistant não documenta um número fixo. A documentação do Ollama diz para expor apenas as entidades que você quer que o assistente use, e a página de boas práticas recomenda expor o mínimo. Comece por poucos dispositivos e adicione mais conforme confirmar a confiabilidade.' } },
@@ -1667,7 +1667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'تبدو هلوسة نموذج اللغة الكبير في أتمتة المنزل مختلفة عن هلوسة حقيقة في روبوت محادثة: فهي تعني تشغيل الجهاز الخطأ، أو قراءة الحالة الفعلية لمستشعر بشكل خاطئ، أو الإشارة إلى كيان غير موجود في إعداد Home Assistant الخاص بك. يتناول هذا المقال أنماط الفشل الخاصة بالمنزل الذكي وتقنيات التأصيل الواقعي (grounding) — مخططات استدعاء الوظائف وقيود قائمة الكيانات — التي تقلل منها، بناءً على نصائح تقليل الهلوسة العامة التي سبق تناولها في مكان آخر على هذا الموقع.',
     metaDescription:
-      'كيف تقلل هلوسة LLM في Home Assistant: لماذا يشغّل الذكاء الاصطناعي الجهاز الخطأ أو يخترع كيانات، وإجراءات التأصيل الواقعي (grounding) التي تنجح.',
+      'كيف تقلل هلوسة LLM في Home Assistant: لماذا يشغّل الذكاء الاصطناعي الجهاز الخطأ أو يخترع كيانات، وإجراءات التأصيل الواقعي (grounding) التي قد تفيد.',
     twitterDescription:
       'لماذا يشغّل نموذج لغة كبير محلي أحيانًا جهاز المنزل الذكي الخطأ — وتقنيات تقييد الكيانات التي تعالج ذلك.',
     readTime: '7 دقائق للقراءة',
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'تنصح الوثائق باستخدام مجموعة «Home Assistant» فقط لمساعد يدير النظام، وبإبقاء مساعد منفصل يحمل «Device control» وحدها للتحكم الصوتي اليومي. وتحذر من أن الوكيل إذا أساء فهم طلب فقد تُطفئ مجموعة «Home Assistant» أجهزة أو تغيّر إعدادات لم تقصد تغييرها؛ كما أنها لا تعمل مع الأجهزة الصوتية الطرفية.',
           'الإعدادات الافتراضية للعرض: خيار «Expose new entities» مفعّل افتراضيًا في Assist. وبحسب الوثائق تُعرض الأضواء والمفاتيح والمراوح والتكييف والأغطية، ومنها أبواب الكراج والبوابات، تلقائيًا، أما الأقفال ولوحات التحكم في الإنذار والبرامج النصية فلا تُعرض تلقائيًا أبدًا. راجع تبويب Expose وأوقف عرض كل ما لا تريد فتحه بالصوت.',
-          'تذكر وثائق أدوات Home Assistant أن نية «turn off» تفتح القفل وأن نية «turn on» تُغلقه. قراءة PromptQuorum: قد يُفتح قفل معروض بسبب عبارة «أطفئه» أُسيء فهمها، لذا أبقِ الأقفال ولوحات الإنذار غير معروضة ما لم تقبل هذه المخاطرة وتضف خطوة تأكيد.',
+          'تذكر وثائق أدوات Home Assistant أن نية «turn off» تفتح القفل وأن نية «turn on» تُغلقه. قراءة PromptQuorum: قد يُفتح قفل معروض بسبب عبارة «أطفئه» أُسيء فهمها، لذا أبقِ الأقفال ولوحات الإنذار غير معروضة ما لم تقبل هذه المخاطرة وتضف خطوة تأكيد. عدم العرض لا يعني عدم الوصول: تستطيع مجموعة «Home Assistant» الوصول إلى كيانات لم تعرضها، لذا استخدمها فقط في مساعد منفصل للمسؤول.',
           'خيار «Prefer handling commands locally» مفعّل افتراضيًا: يجرّب الوكيل المدمج كل أمر أولًا، ولا يصل إلى النموذج اللغوي إلا ما لم يتعرف عليه، وتعمل محفّزات الجمل دائمًا أولًا. وما يعالجه الوكيل المدمج يمنح النموذج فرصًا أقل للتخمين الخاطئ (قراءة PromptQuorum).',
           'بعض النماذج الأصغر تتحدث بشكل أسوأ عند اختيار أدوات الذكاء الاصطناعي. وتقترح وثائق Ollama إضافة وكيل ثانٍ للمحادثة فقط دون أي مجموعة أدوات؛ ويبدأ وكيل محادثة Ollama الجديد دون مجموعات أدوات محددة.',
         ],
@@ -1796,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           'يعرض مشروع Home LLM Leaderboard المجتمعي كل نموذج على مجموعة المنزل الصغير (196 مهمة بكيانات وأجهزة ومناطق أقل بكثير) وعلى المجموعة الكاملة (460 مهمة في منازل اصطناعية). سجّل Qwen3 4B instruct نسبة 86.7% على مجموعة المنزل الصغير و71.7% على المجموعة الكاملة، وسجّل Qwen3.5 4B نسبة 88.3% و81.1%. وتتوقف النتائج على النموذج والتاريخ وإصدار Home Assistant والعتاد (قُرئ في 22 ديسمبر 2026).',
           'تذكر ورقة بحثية أولية (arXiv 2603.16207، قُدمت في 17 مارس 2026) أن التنفيذ المباشر للأوامر التي يولدها نموذج اللغة كثيرًا ما يؤدي إلى هلوسة الكيانات، مثل محاولة التحكم بأجهزة غير موجودة. وتقترح فحصًا من مرحلتين: تصفية التعليمات غير الصالحة مقابل الحالة الراهنة للمنزل، ثم تمرير الأمر قبل التنفيذ على مدقق حتمي للغرفة والجهاز والقدرة. وفي تجارب المؤلفين أنفسهم على معياري HomeBench وSAGE أبلغوا عن تطابق تام بنسبة 58.56% ورفض للتعليمات غير الصالحة بنسبة 87.04%. وهي إطار بحثي وليست ميزة في Home Assistant.',
-          'قراءة PromptQuorum: المنازل الأبسط ذات الكيانات الأقل سجّلت نتائج أعلى في لوحة الترتيب، وهذا يدعم عرض عدد أقل، لكن أيًّا من المصدرين لا يثبت نتيجة لإعدادك. اختبر أوامرك أنت.',
+          'قراءة PromptQuorum: مجموعة المنزل الصغير نسخة مبسطة للنماذج الأصغر، فالفارق لا يرتبط بعدد الكيانات وحده، ويحمل النموذجان في الجدول وسمي إصدار مختلفين (2026.1.1 و2026.2.3). لا يثبت أي من المصدرين نتيجة لإعدادك. اختبر أوامرك أنت.',
         ],
       },
       generalTechniques: {
@@ -1810,7 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تقليص سطح التعرض: اعرض فقط الكيانات التي تريد التحكم بها. لا تصل مجموعة «Device control» إلا إلى الكيانات المعروضة، وتنصح صفحة أفضل الممارسات في Home Assistant بعرض الحد الأدنى، جزئيًا لأن زيادة الكيانات المعروضة تعني سياقًا أكبر وتكلفة أعلى لكل طلب عند وكيل يعتمد على نموذج لغوي.',
           'اختيار نموذج يستطيع استدعاء الأدوات: يذكر توثيق Ollama في Home Assistant أن النماذج التي تدعم الأدوات فقط تستطيع التحكم بالمنزل، وأن النماذج الأصغر أكثر عرضة للخطأ من الأكبر.',
           'التحقق والفشل الآمن: افحص حالة الكيان المستهدف قبل التنفيذ، واقرأها مجددًا بعده، واطلب التوضيح أو لا تفعل شيئًا حين يكون التطابق غير مؤكد.',
-          'أبقِ إنسانًا في الحلقة مع الأجهزة عالية الأثر: تنصح الإرشادات العامة لنماذج اللغة في بيئات الإنتاج، مثل نظرة KDnuggets العامة في مارس 2026، بمراجعة بشرية حيث تكون الأخطاء مكلفة. وفي المنزل الذكي يعني ذلك خطوة تأكيد قبل أن تتصرف الأقفال أو الإنذارات أو أبواب الكراج.',
+          'أبقِ إنسانًا في الحلقة مع الأجهزة عالية الأثر: تذكر الإرشادات العامة لنماذج اللغة في بيئات الإنتاج، مثل نظرة KDnuggets العامة في مارس 2026، تصعيد الإجابات منخفضة الثقة إلى إنسان. قراءة PromptQuorum للمنزل الذكي: خطوة تأكيد قبل أن تتصرف الأقفال أو الإنذارات أو أبواب الكراج.',
           'راقب على مدى الزمن: راجع عرض التصحيح وسجلات الأتمتة دوريًا، فتغيّر النماذج وإعادة تسمية الكيانات والأجهزة الجديدة تغيّر السلوك (إرشادات مراقبة عامة، من نظرة KDnuggets نفسها).',
         ],
       },
@@ -1820,8 +1820,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'كيف يختلف هذا عن نصائح هلوسة الذكاء الاصطناعي العامة؟', a: 'تتناول نصائح تقليل الهلوسة العامة (راجع دليل هلوسة الذكاء الاصطناعي) الحقائق المختلقة في توليد النصوص المفتوح. هذا المقال خاص بأنماط فشل استدعاء الوظائف التي تحدث عندما يربط نموذج اللغة الكبير أمرًا بإجراء على جهاز.' },
           { q: 'هل يهلوس النموذج الأصغر أكثر أم أقل في هذا السياق؟', a: 'يعتمد ذلك على النطاق لا على الحجم وحده. يستطيع نموذج صغير مقيّد بعدد قليل من الكيانات المعروضة تنفيذ الأوامر البسيطة، لكن توثيق Ollama في Home Assistant يذكر أن النماذج الأصغر أكثر عرضة للخطأ من الأكبر، وأن النماذج التي تدعم الأدوات فقط تستطيع التحكم بالمنزل أصلًا. ضيّق قائمة الكيانات أولًا ثم اختبر النموذج بأوامرك الخاصة — انظر دليل النماذج اللغوية الصغيرة.' },
-          { q: 'هل يمكنني القضاء تمامًا على تشغيل الأجهزة الخاطئة؟', a: 'ليس تمامًا، لكن تقييد مخطط استدعاء الوظائف بقائمة الكيانات الفعلية والحالية لديك، واستخدام أسماء كيانات مميزة، واختبار الحالات الحدية يقلل بشكل كبير من معدل الفشل — تعامل مع ذلك كتقليل للمخاطر، وليس ضمانًا.' },
-          { q: 'هل يجب أن أدع نموذج اللغة الكبير يتحكم بالأقفال وأنظمة الأمان؟', a: 'ابدأ بالأجهزة الأقل مخاطرة (الإضاءة) لبناء الثقة في إعدادك قبل توسيع تحكم نموذج اللغة إلى أجهزة ذات عواقب أكبر مثل الأقفال. وبحسب وثائق Home Assistant لا تُعرض الأقفال ولوحات التحكم في الإنذار تلقائيًا، ويمكن لمجموعة «Home Assistant» التصرف في أي كيان دون سؤال؛ وإن عرضت قفلًا فأضف خطوة تأكيد. هذا اختيار في إدارة المخاطر وليس متطلبًا تقنيًا.' },
+          { q: 'هل يمكنني القضاء تمامًا على تشغيل الأجهزة الخاطئة؟', a: 'ليس تمامًا. تقييد مخطط استدعاء الوظائف بقائمة الكيانات الفعلية والحالية لديك، واستخدام أسماء كيانات مميزة، واختبار الحالات الحدية يُفترض أن يقلل تشغيل الأجهزة الخاطئة، لكن لا يقيس أي مصدر قرأته PromptQuorum حجم هذا التقليل. تعامل مع ذلك كتقليل للمخاطر، وليس ضمانًا.' },
+          { q: 'هل يجب أن أدع نموذج اللغة الكبير يتحكم بالأقفال وأنظمة الأمان؟', a: 'ابدأ بالأجهزة الأقل مخاطرة (الإضاءة) لبناء الثقة في إعدادك قبل توسيع تحكم نموذج اللغة إلى أجهزة ذات عواقب أكبر مثل الأقفال. وبحسب وثائق Home Assistant لا تُعرض الأقفال ولوحات التحكم في الإنذار تلقائيًا، وتصل مجموعة «Home Assistant» إلى كل الكيانات ولا تسأل قبل التنفيذ؛ وإن عرضت قفلًا فأضف خطوة تأكيد. عدم العرض لا يعني عدم الوصول: تستطيع مجموعة «Home Assistant» الوصول إلى كيانات لم تعرضها، لذا استخدمها فقط في مساعد منفصل للمسؤول. هذا اختيار في إدارة المخاطر وليس متطلبًا تقنيًا.' },
           { q: 'هل يتعامل تكامل Ollama في Home Assistant مع تأصيل الكيانات تلقائيًا؟', a: 'يولّد قائمة الكيانات المتاحة ديناميكيًا من إعدادك الحالي لوكيل المحادثة، وهو ما يتعامل مع معظم التأصيل الموصوف هنا — راجع دليل تكامل Home Assistant وOllama لتفاصيل الإعداد.' },
           { q: 'ماذا يجب أن تفعل الأتمتة إذا لم تستطع تحديد الكيان الصحيح بثقة؟', a: 'يجب أن تفشل بأمان — تطلب توضيحًا أو لا تتخذ أي إجراء — بدلًا من تخمين كيان يحمل اسمًا مشابهًا. هذا اختيار تصميمي في كيفية بنائك لمنطق استدعاء الوظائف في الأتمتة.' },
           { q: 'كيف أقلل هلوسة LLM في Home Assistant؟', a: 'اعرض فقط الكيانات التي تريد التحكم بها، وقيّد النموذج باستدعاءات أدوات لهذه الكيانات، ومرّر الحالة الراهنة بدلًا من الاعتماد على ذاكرته، واستخدم نموذجًا يدعم استدعاء الأدوات، واختبر الحالات الحدّية، واجعل الأتمتة تفشل بأمان عند عدم التأكد. لا توجد خطوة واحدة تزيل الخطر، لكنها معًا تقلّله.' },
@@ -1864,7 +1864,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'تقليل هلوسة نماذج اللغة الكبيرة في أتمتة المنزل (2026)',
-      description: 'كيف تقلل هلوسة LLM في Home Assistant: لماذا يشغّل الذكاء الاصطناعي الجهاز الخطأ أو يخترع كيانات، وإجراءات التأصيل الواقعي (grounding) التي تنجح.',
+      description: 'كيف تقلل هلوسة LLM في Home Assistant: لماذا يشغّل الذكاء الاصطناعي الجهاز الخطأ أو يخترع كيانات، وإجراءات التأصيل الواقعي (grounding) التي قد تفيد.',
       url: 'https://www.promptquorum.com/ar/smart-home/reducing-llm-hallucinations-home-automation',
       inLanguage: 'ar',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1881,8 +1881,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ar',
       mainEntity: [
         { '@type': 'Question', name: 'كيف يختلف هذا عن نصائح هلوسة الذكاء الاصطناعي العامة؟', acceptedAnswer: { '@type': 'Answer', text: 'تتناول النصائح العامة الحقائق المختلقة في النصوص المفتوحة. هذا المقال خاص بأخطاء استدعاء الوظائف التي تحدث عندما يربط نموذج اللغة الكبير أمرًا بإجراء على جهاز.' } },
-        { '@type': 'Question', name: 'هل يمكنني القضاء تمامًا على تشغيل الأجهزة الخاطئة؟', acceptedAnswer: { '@type': 'Answer', text: 'ليس تمامًا، لكن تقييد مخطط استدعاء الوظائف بقائمة الكيانات الفعلية لديك واختبار الحالات الحدية يقلل بشكل كبير من معدل الفشل.' } },
-        { '@type': 'Question', name: 'هل يجب أن أدع نموذج اللغة الكبير يتحكم بالأقفال وأنظمة الأمان؟', acceptedAnswer: { '@type': 'Answer', text: 'ابدأ بأجهزة أقل مخاطرة مثل الإضاءة. وبحسب وثائق Home Assistant لا تُعرض الأقفال ولوحات الإنذار تلقائيًا؛ وإن عرضت قفلًا فأضف خطوة تأكيد.' } },
+        { '@type': 'Question', name: 'هل يمكنني القضاء تمامًا على تشغيل الأجهزة الخاطئة؟', acceptedAnswer: { '@type': 'Answer', text: 'ليس تمامًا. تقييد المخطط بقائمة الكيانات الفعلية واختبار الحالات الحدية يُفترض أن يقلل الأخطاء، دون أي ضمان.' } },
+        { '@type': 'Question', name: 'هل يجب أن أدع نموذج اللغة الكبير يتحكم بالأقفال وأنظمة الأمان؟', acceptedAnswer: { '@type': 'Answer', text: 'ابدأ بأجهزة أقل مخاطرة مثل الإضاءة. وبحسب وثائق Home Assistant لا تُعرض الأقفال ولوحات الإنذار تلقائيًا؛ وإن عرضت قفلًا فأضف خطوة تأكيد. عدم العرض لا يعني عدم الوصول: تستطيع مجموعة «Home Assistant» الوصول إلى كيانات لم تعرضها، لذا استخدمها فقط في مساعد منفصل للمسؤول.' } },
         { '@type': 'Question', name: 'ماذا يجب أن تفعل الأتمتة إذا لم تستطع تحديد الكيان الصحيح بثقة؟', acceptedAnswer: { '@type': 'Answer', text: 'يجب أن تفشل بأمان — تطلب توضيحًا أو لا تتخذ أي إجراء — بدلًا من تخمين كيان يحمل اسمًا مشابهًا.' } },
         { '@type': 'Question', name: 'كيف أقلل هلوسة LLM في Home Assistant؟', acceptedAnswer: { '@type': 'Answer', text: 'اعرض فقط الكيانات التي تريد التحكم بها، وقيّد النموذج باستدعاءات أدوات لهذه الكيانات، ومرّر الحالة الراهنة بدلًا من الاعتماد على ذاكرته، واستخدم نموذجًا يدعم استدعاء الأدوات، واختبر الحالات الحدّية، واجعل الأتمتة تفشل بأمان عند عدم التأكد. لا توجد خطوة واحدة تزيل الخطر، لكنها معًا تقلّله.' } },
         { '@type': 'Question', name: 'كم كيانًا ينبغي أن أعرض على LLM في Home Assistant؟', acceptedAnswer: { '@type': 'Answer', text: 'لا تذكر Home Assistant رقمًا ثابتًا. تقول وثائق Ollama أن تعرض فقط الكيانات التي تريد أن يستخدمها المساعد، وتنصح صفحة أفضل الممارسات بعرض الحد الأدنى. ابدأ بأجهزة قليلة وأضف المزيد كلما تأكدت من الموثوقية.' } },
@@ -1903,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '홈 자동화에서의 LLM 환각은 챗봇에서 사실을 환각하는 것과는 다른 모습입니다. 이는 잘못된 기기를 작동시키거나, 센서의 실제 상태를 잘못 읽거나, Home Assistant 설정에 존재하지 않는 엔티티를 참조하는 것을 의미합니다. 이 글에서는 스마트홈 특유의 실패 모드와 이를 줄이는 그라운딩 기법 — 함수 호출 스키마와 엔티티 목록 제약 — 을 다루며, 이 사이트의 다른 곳에서 이미 다룬 일반적인 환각 감소 조언을 기반으로 합니다.',
     metaDescription:
-      'Home Assistant에서 LLM 환각을 줄이는 방법: AI가 잘못된 기기를 작동시키거나 엔티티를 지어내는 이유와, 효과가 있는 그라운딩 대책.',
+      'Home Assistant에서 LLM 환각을 줄이는 방법: AI가 잘못된 기기를 작동시키거나 엔티티를 지어내는 이유와, 도움이 될 수 있는 그라운딩 대책.',
     twitterDescription:
       '로컬 LLM이 때때로 잘못된 스마트홈 기기를 작동시키는 이유 — 그리고 이를 해결하는 엔티티 제약 기법.',
     readTime: '7분 소요',
@@ -1917,7 +1917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'function calling 그라운딩 home assistant',
     ],
     leadAnswerBlock:
-      '**홈 자동화에서 LLM 환각이란 보통 잘못된 기기를 작동시키거나, 센서의 실제 상태를 잘못 읽거나, 존재하지 않는 엔티티를 참조하는 것을 의미합니다 — 이는 챗봇이 사실을 지어내는 것과는 다른 실패 모드이며, 모델이 기기 이름에 대해 자유롭게 추론하도록 두는 대신 실제 현재 엔티티 목록으로 제약함으로써 줄일 수 있습니다.** 실제 존재하는 엔티티만 노출하는 함수 호출 스키마가 주요 해결책입니다.',
+      '**홈 자동화에서 LLM 환각이란 보통 잘못된 기기를 작동시키거나, 센서의 실제 상태를 잘못 읽거나, 존재하지 않는 엔티티를 참조하는 것을 의미합니다 — 이는 챗봇이 사실을 지어내는 것과는 다른 실패 모드이며, 모델이 기기 이름에 대해 자유롭게 추론하도록 두는 대신 실제 현재 엔티티 목록으로 제약함으로써 줄일 수 있습니다.** 실제 존재하는 엔티티만 노출하는 함수 호출 스키마가 주요 해결책입니다. 완전히 없애지는 못합니다.',
     quickAnswerTop: {
       ko: {
         question: '스마트홈 AI가 왜 가끔 잘못된 기기를 작동시키나요?',
@@ -1994,7 +1994,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '문서는 "Home Assistant" 세트를 시스템을 관리하는 비서에만 쓰고, 일상적인 음성 제어에는 "Device control"만 가진 별도의 비서를 두라고 권합니다. 에이전트가 요청을 잘못 이해하면 "Home Assistant" 세트가 의도하지 않은 기기를 끄거나 설정을 바꿀 수 있다고 경고하며, 음성 위성(voice satellite)에서는 작동하지 않습니다.',
           '노출 기본값: Assist에서는 "Expose new entities"가 기본적으로 켜져 있습니다. 문서에 따르면 조명, 스위치, 팬, 냉난방, 커버(차고 문과 대문 포함)는 자동으로 노출되고, 잠금장치, 경보 제어판, 스크립트는 자동으로 노출되지 않습니다. Expose 탭을 확인하고 음성으로 열고 싶지 않은 것은 노출을 중단하세요.',
-          'Home Assistant의 도구 문서에 따르면 잠금장치에 대해 turn-off 인텐트는 잠금을 해제하고 turn-on 인텐트는 잠급니다. PromptQuorum의 해석: 노출된 잠금장치는 잘못 알아들은 "꺼 줘"로 해제될 수 있으므로, 그 위험을 받아들이고 확인 단계를 추가하지 않는 한 잠금장치와 경보 제어판은 노출하지 마세요.',
+          'Home Assistant의 도구 문서에 따르면 잠금장치에 대해 turn-off 인텐트는 잠금을 해제하고 turn-on 인텐트는 잠급니다. PromptQuorum의 해석: 노출된 잠금장치는 잘못 알아들은 "꺼 줘"로 해제될 수 있으므로, 그 위험을 받아들이고 확인 단계를 추가하지 않는 한 잠금장치와 경보 제어판은 노출하지 마세요. 노출하지 않았다고 접근할 수 없는 것은 아닙니다. "Home Assistant" 도구 세트는 노출하지 않은 엔티티에도 접근할 수 있으므로 관리자용 별도 비서에서만 사용하세요.',
           '"Prefer handling commands locally"는 기본적으로 켜져 있습니다. 내장 에이전트가 모든 명령을 먼저 시도하고, 인식하지 못한 명령만 LLM으로 넘어가며, 문장 트리거는 항상 가장 먼저 실행됩니다. 내장 에이전트가 처리한 명령은 모델이 틀리게 추측할 기회를 줄입니다(PromptQuorum의 해석).',
           'AI 도구를 선택하면 대화 품질이 떨어지는 소형 모델도 있습니다. Ollama 문서는 도구 세트를 모두 해제한 대화 전용 에이전트를 하나 더 추가하라고 제안하며, 새 Ollama 대화 에이전트는 도구 세트가 선택되지 않은 상태로 시작합니다.',
         ],
@@ -2032,7 +2032,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '커뮤니티 프로젝트 Home LLM Leaderboard는 각 모델을 소형 주택 세트(엔티티·기기·영역이 훨씬 적은 196개 과제)와 전체 세트(합성 주택의 460개 과제)로 나누어 보고합니다. Qwen3 4B instruct는 소형 주택 세트에서 86.7%, 전체 세트에서 71.7%를, Qwen3.5 4B는 88.3%와 81.1%를 기록했습니다. 점수는 모델, 날짜, Home Assistant 버전, 하드웨어에 따라 달라집니다(2026년 12월 22일에 읽은 내용).',
           '연구 프리프린트(arXiv 2603.16207, 2026년 3월 17일 제출)는 LLM이 만든 명령을 그대로 실행하면 존재하지 않는 기기를 제어하려는 것과 같은 엔티티 환각이 자주 생긴다고 밝힙니다. 이 논문은 2단계 점검을 제안합니다. 먼저 집의 현재 상태에 비추어 무효한 지시를 걸러내고, 실행 전에 방·기기·기능을 결정론적으로 검증합니다. 저자들은 HomeBench와 SAGE 벤치마크에서 자체 실험으로 정확히 일치 58.56%, 무효 지시 거부 87.04%를 보고합니다. 이는 연구용 프레임워크이며 Home Assistant의 기능이 아닙니다.',
-          'PromptQuorum의 해석: 엔티티가 적은 단순한 집일수록 리더보드 점수가 높았고, 이는 노출을 줄이는 쪽을 뒷받침하지만, 어느 쪽도 여러분의 환경에서의 결과를 증명하지는 않습니다. 직접 명령으로 테스트하세요.',
+          'PromptQuorum의 해석: 소형 주택 세트는 작은 모델을 위한 단순화된 변형이므로 차이가 엔티티 수에만 달린 것은 아니며, 표의 두 모델은 서로 다른 버전 표기(2026.1.1과 2026.2.3)를 가집니다. 어느 쪽도 여러분의 환경에서의 결과를 증명하지는 않습니다. 직접 명령으로 테스트하세요.',
         ],
       },
       generalTechniques: {
@@ -2046,7 +2046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '노출 범위 줄이기: 제어하려는 엔티티만 노출하세요. "Device control" 도구 세트는 노출된 엔티티에만 접근하며, Home Assistant의 모범 사례 페이지는 필요한 최소한만 노출하라고 권합니다. 노출된 엔티티가 많을수록 컨텍스트가 커지고 LLM 에이전트의 요청당 비용도 높아지기 때문입니다.',
           '도구를 호출할 수 있는 모델 고르기: Home Assistant의 Ollama 문서에 따르면 도구를 지원하는 모델만 집을 제어할 수 있으며, 작은 모델은 큰 모델보다 실수할 가능성이 더 높습니다.',
           '검증하고 안전하게 실패하기: 실행 전에 대상 엔티티의 상태를 확인하고 실행 후 다시 읽어 보며, 일치 여부가 불확실하면 확인을 요청하거나 아무것도 하지 마세요.',
-          '영향이 큰 기기에는 사람이 개입하게 하기: KDnuggets의 2026년 3월 개요 같은 운영 환경 LLM 일반 지침은 오류 비용이 큰 곳에서 사람의 검토를 권합니다. 스마트홈에서는 잠금장치, 경보, 차고 문이 동작하기 전에 확인 단계를 두라는 뜻입니다.',
+          '영향이 큰 기기에는 사람이 개입하게 하기: KDnuggets의 2026년 3월 개요 같은 운영 환경 LLM 일반 지침은 확신이 낮은 답변을 사람에게 넘기는 방식을 언급합니다. PromptQuorum의 해석: 스마트홈에서는 잠금장치, 경보, 차고 문이 동작하기 전에 확인 단계를 두는 것에 해당합니다.',
           '시간에 걸쳐 모니터링하기: 모델 변경, 이름이 바뀐 엔티티, 새 기기가 동작을 바꾸므로 디버그 보기와 자동화 로그를 주기적으로 확인하세요(일반적인 모니터링 지침, 같은 KDnuggets 개요).',
         ],
       },
@@ -2056,8 +2056,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '이는 일반적인 AI 환각 조언과 어떻게 다른가요?', a: '일반적인 환각 감소 조언(AI 환각 가이드 참조)은 개방형 텍스트 생성에서 지어낸 사실을 다룹니다. 이 글은 LLM이 명령을 기기 동작에 매핑할 때 발생하는 함수 호출 특유의 실패 모드를 다룹니다.' },
           { q: '이 맥락에서 작은 모델은 환각을 더 일으키나요, 덜 일으키나요?', a: '크기만이 아니라 범위에 달려 있습니다. 노출 엔티티를 소수로 제한한 작은 모델은 간단한 명령을 처리할 수 있지만, Home Assistant의 Ollama 문서는 작은 모델이 큰 모델보다 실수할 가능성이 더 높고 도구를 지원하는 모델만 집을 제어할 수 있다고 설명합니다. 먼저 엔티티 목록을 좁힌 뒤 직접 쓰는 명령으로 모델을 테스트하세요 — 소형 언어 모델 가이드를 참고하세요.' },
-          { q: '잘못된 기기 작동을 완전히 없앨 수 있나요?', a: '완전히는 아니지만, 함수 호출 스키마를 실제 현재 엔티티 목록으로 제약하고, 구별되는 엔티티 이름을 사용하고, 엣지 케이스를 테스트하면 실패율을 크게 줄일 수 있습니다 — 이를 보장이 아닌 위험 감소로 받아들이세요.' },
-          { q: 'LLM이 잠금장치와 보안 시스템을 제어하도록 해도 될까요?', a: '잠금장치처럼 결과가 큰 기기로 LLM 제어를 확장하기 전에, 위험도가 낮은 기기(조명)부터 시작해 환경에 대한 신뢰를 쌓으세요. Home Assistant 문서에 따르면 잠금장치와 경보 제어판은 자동으로 노출되지 않으며 "Home Assistant" 도구 세트는 묻지 않고 어떤 엔티티에도 동작할 수 있습니다. 잠금장치를 노출한다면 확인 단계를 추가하세요. 이는 기술적 요구사항이 아닌 위험 관리상의 선택입니다.' },
+          { q: '잘못된 기기 작동을 완전히 없앨 수 있나요?', a: '완전히는 아닙니다. 함수 호출 스키마를 실제 현재 엔티티 목록으로 제약하고, 구별되는 엔티티 이름을 쓰고, 엣지 케이스를 테스트하면 잘못된 기기 작동이 줄어들 것으로 보이지만, PromptQuorum가 읽은 출처 중에는 얼마나 줄어드는지 측정한 것이 없습니다. 보장이 아닌 위험 감소로 받아들이세요.' },
+          { q: 'LLM이 잠금장치와 보안 시스템을 제어하도록 해도 될까요?', a: '잠금장치처럼 결과가 큰 기기로 LLM 제어를 확장하기 전에, 위험도가 낮은 기기(조명)부터 시작해 환경에 대한 신뢰를 쌓으세요. Home Assistant 문서에 따르면 잠금장치와 경보 제어판은 자동으로 노출되지 않으며 "Home Assistant" 도구 세트는 모든 엔티티에 접근하고 실행 전에 묻지 않습니다. 잠금장치를 노출한다면 확인 단계를 추가하세요. 노출하지 않았다고 접근할 수 없는 것은 아닙니다. "Home Assistant" 도구 세트는 노출하지 않은 엔티티에도 접근할 수 있으므로 관리자용 별도 비서에서만 사용하세요. 이는 기술적 요구사항이 아닌 위험 관리상의 선택입니다.' },
           { q: 'Home Assistant의 Ollama 통합이 엔티티 그라운딩을 자동으로 처리하나요?', a: '대화 에이전트를 위해 현재 설정에서 사용 가능한 엔티티 목록을 동적으로 생성하며, 이는 여기서 설명한 그라운딩의 상당 부분을 처리합니다 — 설정 세부 사항은 Home Assistant + Ollama 통합 가이드를 참조하세요.' },
           { q: '자동화가 올바른 엔티티를 확신 있게 식별할 수 없을 때 어떻게 해야 하나요?', a: '이름이 비슷한 엔티티를 추측하는 대신 안전하게 실패해야 합니다 — 명확히 확인을 요청하거나 아무 동작도 하지 않아야 합니다. 이는 자동화의 함수 호출 로직을 어떻게 구성할지에 대한 설계 선택입니다.' },
           { q: 'Home Assistant에서 LLM 환각을 줄이려면 어떻게 하나요?', a: '제어하려는 엔티티만 노출하고, 모델이 해당 엔티티에 대한 도구 호출만 하도록 제약하고, 기억에 의존하지 말고 현재 상태를 전달하고, 도구 호출을 지원하는 모델을 쓰고, 경계 사례를 테스트하고, 확신이 없을 때 자동화가 안전하게 실패하도록 하세요. 어느 한 단계가 위험을 없애지는 못하지만, 함께 쓰면 줄일 수 있습니다.' },
@@ -2100,7 +2100,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: '홈 자동화에서 LLM 환각을 줄이는 방법 (2026)',
-      description: 'Home Assistant에서 LLM 환각을 줄이는 방법: AI가 잘못된 기기를 작동시키거나 엔티티를 지어내는 이유와, 효과가 있는 그라운딩 대책.',
+      description: 'Home Assistant에서 LLM 환각을 줄이는 방법: AI가 잘못된 기기를 작동시키거나 엔티티를 지어내는 이유와, 도움이 될 수 있는 그라운딩 대책.',
       url: 'https://www.promptquorum.com/ko/smart-home/reducing-llm-hallucinations-home-automation',
       inLanguage: 'ko',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -2117,8 +2117,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       inLanguage: 'ko',
       mainEntity: [
         { '@type': 'Question', name: '이는 일반적인 AI 환각 조언과 어떻게 다른가요?', acceptedAnswer: { '@type': 'Answer', text: '일반적인 조언은 개방형 텍스트에서 지어낸 사실을 다룹니다. 이 글은 LLM이 명령을 기기 동작에 매핑할 때 발생하는 함수 호출 실패를 다룹니다.' } },
-        { '@type': 'Question', name: '잘못된 기기 작동을 완전히 없앨 수 있나요?', acceptedAnswer: { '@type': 'Answer', text: '완전히는 아니지만, 함수 호출 스키마를 실제 엔티티 목록으로 제약하고 엣지 케이스를 테스트하면 실패율을 크게 줄일 수 있습니다.' } },
-        { '@type': 'Question', name: 'LLM이 잠금장치와 보안 시스템을 제어하도록 해도 될까요?', acceptedAnswer: { '@type': 'Answer', text: '조명처럼 위험도가 낮은 기기부터 시작하세요. Home Assistant 문서에 따르면 잠금장치와 경보 제어판은 자동으로 노출되지 않습니다. 잠금장치를 노출한다면 확인 단계를 추가하세요.' } },
+        { '@type': 'Question', name: '잘못된 기기 작동을 완전히 없앨 수 있나요?', acceptedAnswer: { '@type': 'Answer', text: '완전히는 아닙니다. 스키마를 실제 엔티티 목록으로 제약하고 엣지 케이스를 테스트하면 오작동이 줄어들 것으로 보이지만, 보장은 없습니다.' } },
+        { '@type': 'Question', name: 'LLM이 잠금장치와 보안 시스템을 제어하도록 해도 될까요?', acceptedAnswer: { '@type': 'Answer', text: '조명처럼 위험도가 낮은 기기부터 시작하세요. Home Assistant 문서에 따르면 잠금장치와 경보 제어판은 자동으로 노출되지 않습니다. 잠금장치를 노출한다면 확인 단계를 추가하세요. 노출하지 않았다고 접근할 수 없는 것은 아닙니다. "Home Assistant" 도구 세트는 노출하지 않은 엔티티에도 접근할 수 있으므로 관리자용 별도 비서에서만 사용하세요.' } },
         { '@type': 'Question', name: '자동화가 올바른 엔티티를 확신 있게 식별할 수 없을 때 어떻게 해야 하나요?', acceptedAnswer: { '@type': 'Answer', text: '이름이 비슷한 엔티티를 추측하는 대신 안전하게 실패해야 합니다 — 명확히 확인을 요청하거나 아무 동작도 하지 않아야 합니다.' } },
         { '@type': 'Question', name: 'Home Assistant에서 LLM 환각을 줄이려면 어떻게 하나요?', acceptedAnswer: { '@type': 'Answer', text: '제어하려는 엔티티만 노출하고, 모델이 해당 엔티티에 대한 도구 호출만 하도록 제약하고, 기억에 의존하지 말고 현재 상태를 전달하고, 도구 호출을 지원하는 모델을 쓰고, 경계 사례를 테스트하고, 확신이 없을 때 자동화가 안전하게 실패하도록 하세요. 어느 한 단계가 위험을 없애지는 못하지만, 함께 쓰면 줄일 수 있습니다.' } },
         { '@type': 'Question', name: 'Home Assistant에서 LLM에 몇 개의 엔티티를 노출해야 하나요?', acceptedAnswer: { '@type': 'Answer', text: 'Home Assistant는 정해진 개수를 제시하지 않습니다. Ollama 문서는 비서가 사용하길 원하는 엔티티만 노출하라고 하며, 모범 사례 페이지는 필요한 최소한만 노출하라고 권합니다. 몇 개의 기기부터 시작해 신뢰성을 확인하면서 늘려 가세요.' } },

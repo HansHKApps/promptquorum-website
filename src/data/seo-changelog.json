@@ -126253,5 +126253,199 @@
       "period": "2026-09-24..2026-12-22 (90d)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "9472801a-27cb-4daa-80e1-18c3888a5206",
+    "slug": "/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:31:27.048Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...and the grounding fixes that work.",
+        "new": "...and grounding fixes that can help."
+      }
+    ],
+    "reason": "Batch 3 risk review fix C2: unsourced efficacy wording in meta softened ('work' to 'can help')",
+    "queries": [
+      "how to reduce hallucinations in llm",
+      "reduce llm hallucinations",
+      "llm hallucination control"
+    ],
+    "baseline": {
+      "position": 21.25,
+      "impressions": 323,
+      "clicks": 1,
+      "ctr": 0.0030959752321981426,
+      "period": "2026-09-24..2026-12-22 (90d, page)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "aef31a5d-f19c-4e55-9431-810ce6a9039a",
+    "slug": "/fr/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:31:27.176Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...et les corrections qui marchent.",
+        "new": "...et ce qui peut aider."
+      }
+    ],
+    "reason": "Batch 3 risk review fix C2: unsourced efficacy wording in meta softened ('work' to 'can help')",
+    "queries": [
+      "none (data-free locale review)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "85b72b64-2509-4692-9d48-0616d110ee9f",
+    "slug": "/es/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:31:27.302Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...y qué correcciones funcionan.",
+        "new": "...y qué puede ayudar."
+      }
+    ],
+    "reason": "Batch 3 risk review fix C2: unsourced efficacy wording in meta softened ('work' to 'can help')",
+    "queries": [
+      "none (data-free locale review)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f2331dfd-099c-4a30-9859-b17dcdb6ae77",
+    "slug": "/pt/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:31:27.426Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...e as correções que funcionam.",
+        "new": "...e as correções que podem ajudar."
+      }
+    ],
+    "reason": "Batch 3 risk review fix C2: unsourced efficacy wording in meta softened ('work' to 'can help')",
+    "queries": [
+      "none (data-free locale review)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "aaeea583-7987-45b2-bac1-96ee94f682cf",
+    "slug": "/zh/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:31:27.552Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...以及有效的锚定对策，...",
+        "new": "...以及可能有帮助的锚定对策，..."
+      }
+    ],
+    "reason": "Batch 3 risk review fix C2: unsourced efficacy wording in meta softened ('work' to 'can help')",
+    "queries": [
+      "none (data-free locale review)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "42b5ec7a-5fc5-48fd-a2a3-388a8b68f28c",
+    "slug": "/ja/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:31:27.677Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...効果のあるグラウンディング対策。",
+        "new": "...役立つ可能性のあるグラウンディング対策。"
+      }
+    ],
+    "reason": "Batch 3 risk review fix C2: unsourced efficacy wording in meta softened ('work' to 'can help')",
+    "queries": [
+      "none (data-free locale review)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "79dcf5b5-89eb-4e9a-8937-4bf1abe3e828",
+    "slug": "/ar/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:31:27.802Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...التي تنجح.",
+        "new": "...التي قد تفيد."
+      }
+    ],
+    "reason": "Batch 3 risk review fix C2: unsourced efficacy wording in meta softened ('work' to 'can help')",
+    "queries": [
+      "none (data-free locale review)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "75b347cf-2a2a-4ba7-a73c-7814cfa74d26",
+    "slug": "/ko/smart-home/reducing-llm-hallucinations-home-automation",
+    "date": "2026-12-22T18:31:27.928Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "...효과가 있는 그라운딩 대책.",
+        "new": "...도움이 될 수 있는 그라운딩 대책."
+      }
+    ],
+    "reason": "Batch 3 risk review fix C2: unsourced efficacy wording in meta softened ('work' to 'can help')",
+    "queries": [
+      "none (data-free locale review)"
+    ],
+    "baseline": {
+      "position": 0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d)"
+    },
+    "deployedAt": null
   }
 ]
