@@ -11121,14 +11121,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "smart-second-brain-review",
-        "title": "Smart Second Brain Review: Free Obsidian Plugin With Search, Topic Graph and a Local or Cloud AI Agent",
-        "url": "/power-local-llm/smart-second-brain-review",
+        "slug": "localsr-review",
+        "title": "LocalSR Review: Free Open-Source AI Image and Video Upscaler That Runs Offline on Your Computer",
+        "url": "/power-local-llm/localsr-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 44,
+    "totalCount": 45,
     "capped": true
   },
   "FluidVoice": {
@@ -18603,6 +18603,20 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "LocalSR": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "localsr-review",
+        "title": "LocalSR Review: Free Open-Source AI Image and Video Upscaler That Runs Offline on Your Computer",
+        "url": "/power-local-llm/localsr-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
     "capped": false
   },
   "Mercury CLI": {
