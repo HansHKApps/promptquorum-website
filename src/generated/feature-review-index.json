@@ -2628,5 +2628,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "bolt-diy-review",
     "url": "/power-local-llm/bolt-diy-review"
+  },
+  "snapotter": {
+    "cluster": "power-local-llm",
+    "urlSlug": "snapotter-review",
+    "url": "/power-local-llm/snapotter-review"
   }
 }

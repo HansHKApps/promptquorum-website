@@ -994,6 +994,7 @@ const HUB_THEMES: Array<{
       'nutrient-review',
       'unstructured-review',
       'stirling-pdf-review',
+      'snapotter-review',
     ],
   },
   {
