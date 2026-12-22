@@ -24,6 +24,10 @@
     "src/lib/power-local-llm/articles/zero1llm-review.ts": {
       "reason": "All dollar amounts are Zeronex plan prices (Pro, Pro Max, Teams per member per month) billed by the vendor and listed in USD on its pricing page; no hardware or retail prices.",
       "date": "2026-12-22"
+    },
+    "src/lib/power-local-llm/articles/univocal-review.ts": {
+      "reason": "All dollar amounts are Univocal's own vendor-billed USD prices on its purchase page: one-time $39 licence and the $27.30 holiday price; no hardware, shop or retail prices.",
+      "date": "2026-12-22"
     }
   }
 }

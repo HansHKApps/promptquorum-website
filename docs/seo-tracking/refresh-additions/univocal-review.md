@@ -1,0 +1,630 @@
+
+## 2026-12-22 (vs origin/main)
+- Univocal review: Mac read-aloud and dictation app that runs on your Mac, per its maker. $39 once after a 14-day trial, Apple silicon only. Test linked.
+- **Univocal is a Mac app with no published source code that reads selected text aloud and types your dictation, and its maker says both run on your own Apple silicon Mac with nothing sent anywhere.** It costs $39 once after a 14-day free trial, with no subscription. The changelog lists version 0.3.41
+- Pricing: $39 once, one licence for up to three Macs, a 14-day trial without card or account, and a 30-day refund. The purchase page, read on 22 December 2026, lists a holiday price of $27.30 until 31 December.
+- Univocal Connect lets other local apps send text for reading; an Obsidian connection and a Chromium browser extension are listed.
+- Price: $39 once with a 14-day trial; the purchase page lists a holiday price of $27.30 until 31 December (read on 22 December 2026).
+- Maintenance: the changelog lists version 0.3.41 on 19 December 2026, with releases since 0.3.0 on 29 July 2026.
+- It is published by NarNar Labs LLC. The maker\'s pages do not name a founder, a country or a postal address, only a support email. This review rests on the pages listed under Sources; PromptQuorum also ran one first-hand session on a 24 GB M4 Pro Mac with version 0.3.33 (see Related Reading), a firs
+- **Web pages.** The changelog lists reading from Safari (0.3.34), reading web pages with the read shortcut (0.3.35) and more supported browsers (0.3.38); it also lists a Zotero plugin and PreviewMD as downloads from Settings (0.3.34).
+- **Univocal Connect.** Other local apps can send text to be read; an Obsidian connection and a read-aloud extension for Chrome, Edge, Brave, Vivaldi and Arc are listed.
+- **History.** The changelog (0.3.27) lists recent dictations and reads in the app; the number of entries kept was not confirmed.
+- **Interface languages.** The changelog (0.3.22) lists Japanese, Chinese, Korean and Spanish translations of the app; German and French interfaces were not confirmed on the pages read.
+- **The privacy page says nothing you dictate or read is sent anywhere, and that the app has no account, no analytics and no crash reporting.** The internet is still involved elsewhere: downloads from PyPI, Hugging Face and, if the Mac has no Python, GitHub; licence activation that sends the licence k
+- It is a paid, proprietary product: $39 once, one licence for up to three Macs, a 14-day trial and a 30-day refund. The purchase page, read on 22 December 2026, also lists a holiday price of $27.30 instead of $39 until 31 December, without naming the year; the earlier launch and Black Friday codes ar
+- List price $39; holiday price $27.30 until 31 December.
+- Obsidian, web pages and a browser extension can send text.
+- Version 0.3.41 is dated 19 December 2026.
+- The maker of Univocal supplied the note below. It is presented as the maker\'s own words, not as PromptQuorum\'s independent editorial assessment; PromptQuorum has not verified these claims and did not test the Safari extension, which the maker described as not yet released in November 2026:
+- How does Univocal differ from macOS Dictation and Speak Selection?
+- Apple\'s support pages, read on 22 December 2026, describe both as built into macOS: Dictation in Keyboard settings, and Speak Selection under Accessibility with Option-Esc as the default shortcut. Both are free. Univocal is a separate paid app, and PromptQuorum did not compare the quality of the tw
+- Can Univocal transcribe audio files or meetings?
+- The pages read on 22 December 2026 describe live dictation into the active app and reading text aloud; they do not describe file or meeting transcription. MacWhisper, in the table above, is built for files and meetings first.
+- [Changelog](https://univocalapp.com/changelog/) — version history; version 0.3.41 dated 19 December 2026, read on 22 December 2026.
+- [Apple Support: Dictation on Mac](https://support.apple.com/guide/mac-help/mh40584/mac) and [Speak Selection](https://support.apple.com/guide/mac-help/mh27448/mac) — the built-in macOS features, read on 22 December 2026.
+- **Univocal ist eine Mac-App ohne veröffentlichten Quellcode, die markierten Text laut vorliest und Ihr Diktat tippt; laut Hersteller laufen beide Funktionen auf Ihrem eigenen Apple-silicon-Mac, ohne dass etwas irgendwohin gesendet wird.** Sie kostet nach 14 Tagen kostenloser Testphase einmalig 39 $,
+- Preise: einmalig 39 $, eine Lizenz für bis zu drei Macs, 14 Tage Testphase ohne Karte und ohne Konto sowie 30 Tage Rückgaberecht. Die Kaufseite, gelesen am 22. Dezember 2026, nennt bis 31. Dezember einen Aktionspreis von 27,30 $.
+- Univocal Connect lässt andere lokale Apps Text zum Vorlesen senden; eine Obsidian-Anbindung und eine Browser-Erweiterung für Chromium sind aufgeführt.
+- Preis: einmalig 39 $ mit 14 Tagen Testphase; die Kaufseite nennt bis 31. Dezember einen Aktionspreis von 27,30 $ (gelesen am 22. Dezember 2026).
+- Pflege: Das Änderungsprotokoll nennt Version 0.3.41 vom 19. Dezember 2026, mit Veröffentlichungen seit 0.3.0 am 29. Juli 2026.
+- Veröffentlicht wird die App von NarNar Labs LLC. Die Seiten des Herstellers nennen weder einen Gründer noch ein Land oder eine Postanschrift, nur eine Support-E-Mail-Adresse. Diese Rezension stützt sich auf die unter Quellen aufgeführten Seiten; PromptQuorum hat außerdem eine Sitzung aus erster Hand
+- **Webseiten.** Das Änderungsprotokoll nennt Vorlesen aus Safari (0.3.34), das Vorlesen von Webseiten mit dem Vorlese-Kürzel (0.3.35) und mehr unterstützte Browser (0.3.38); außerdem ein Zotero-Plugin und PreviewMD als Downloads in den Einstellungen (0.3.34).
+- **Univocal Connect.** Andere lokale Apps können Text zum Vorlesen senden; eine Obsidian-Anbindung und eine Vorlese-Erweiterung für Chrome, Edge, Brave, Vivaldi und Arc sind aufgeführt.
+- **Verlauf.** Das Änderungsprotokoll (0.3.27) nennt zuletzt diktierte und vorgelesene Texte in der App; wie viele Einträge gespeichert werden, wurde nicht bestätigt.
+- **Oberflächensprachen.** Das Änderungsprotokoll (0.3.22) nennt Übersetzungen der App ins Japanische, Chinesische, Koreanische und Spanische; deutsche und französische Oberflächen wurden auf den gelesenen Seiten nicht bestätigt.
+- **Die Datenschutzerklärung sagt, nichts, was Sie diktieren oder vorlesen lassen, werde irgendwohin gesendet, und die App habe kein Konto, keine Analyse und keine Absturzberichte.** Das Internet ist dennoch an anderer Stelle beteiligt: Downloads von PyPI, Hugging Face und, falls der Mac kein Python h
+- Es ist ein kostenpflichtiges, proprietäres Produkt: einmalig 39 $, eine Lizenz für bis zu drei Macs, 14 Tage Testphase und 30 Tage Rückgaberecht. Die Kaufseite, gelesen am 22. Dezember 2026, nennt außerdem bis 31. Dezember einen Aktionspreis von 27,30 $ statt 39 $, ohne das Jahr zu nennen; die frühe
+- Listenpreis 39 $; Aktionspreis 27,30 $ bis 31. Dezember.
+- Obsidian, Webseiten und eine Browser-Erweiterung können Text senden.
+- Version 0.3.41 trägt das Datum 19. Dezember 2026.
+- Der Entwickler von Univocal hat die folgende Notiz geliefert. Sie wird als seine eigenen Worte wiedergegeben, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum; PromptQuorum hat diese Angaben nicht überprüft und die Safari-Erweiterung, die laut Entwickler im November 2026 noch nicht 
+- Worin unterscheidet sich Univocal vom Diktieren und Sprechen von Auswahl in macOS?
+- Die Support-Seiten von Apple, gelesen am 22. Dezember 2026, beschreiben beide Funktionen als Teil von macOS: Diktieren in den Tastatureinstellungen und „Auswahl sprechen“ unter Bedienungshilfen, standardmäßig mit Option-Esc. Beide sind kostenlos. Univocal ist eine eigene, kostenpflichtige App; die Q
+- Kann Univocal Audiodateien oder Meetings transkribieren?
+- Die am 22. Dezember 2026 gelesenen Seiten beschreiben Live-Diktat in die aktive App und das Vorlesen von Text, nicht aber die Transkription von Dateien oder Meetings. MacWhisper in der Tabelle oben ist zuerst für Dateien und Meetings gebaut.
+- [Änderungsprotokoll](https://univocalapp.com/changelog/) — Versionsverlauf; Version 0.3.41 vom 19. Dezember 2026, gelesen am 22. Dezember 2026.
+- [Apple Support: Diktieren am Mac](https://support.apple.com/de-de/guide/mac-help/mh40584/mac) und [Auswahl sprechen](https://support.apple.com/de-de/guide/mac-help/mh27448/mac) — die in macOS integrierten Funktionen, gelesen am 22. Dezember 2026.
+- Avis sur Univocal : lecture à voix haute et dictée sur Mac
+- Avis sur Univocal : lecture vocale et dictée Mac
+- Univocal est une application Mac payante qui remplit deux fonctions avec une seule installation : elle lit à voix haute le texte sélectionné et saisit ce que vous dictez dans l'application où se trouve le curseur. Selon son éditeur, les deux fonctions s'exécutent sur votre propre Mac Apple silicon. 
+- Avis sur Univocal : lecture à voix haute et dictée sur Mac, exécutées sur votre Mac selon l'éditeur. 39 $ une fois après 14 jours d'essai. Test lié.
+- Avis sur Univocal : une seule application Mac pour lire du texte à voix haute et dicter, traitée sur votre propre Mac selon l'éditeur. Prix, confidentialité, limites et alternatives.
+- **Univocal est une application Mac dont le code source n'est pas publié et qui lit à voix haute le texte sélectionné et saisit votre dictée ; selon son éditeur, les deux fonctions s'exécutent sur votre propre Mac Apple silicon, sans rien envoyer ailleurs.** Elle coûte 39 $ en achat unique après un e
+- Tarifs : 39 $ une fois, une licence pour jusqu'à trois Mac, un essai de 14 jours sans carte ni compte, et un remboursement sous 30 jours. La page d'achat, lue le 22 décembre 2026, indique un prix de fin d'année de 27,30 $ jusqu'au 31 décembre.
+- Univocal Connect permet à d'autres applications locales d'envoyer du texte à lire ; une connexion Obsidian et une extension pour navigateurs Chromium sont mentionnées.
+- Prix : 39 $ une fois avec un essai de 14 jours ; la page d'achat indique un prix de fin d'année de 27,30 $ jusqu'au 31 décembre (lue le 22 décembre 2026).
+- Maintenance : le journal des modifications indique la version 0.3.41 du 19 décembre 2026, avec des publications depuis la 0.3.0 du 29 juillet 2026.
+- Elle est publiée par NarNar Labs LLC. Les pages de l'éditeur ne nomment ni fondateur, ni pays, ni adresse postale, seulement une adresse e-mail d'assistance. Cet avis s'appuie sur les pages citées dans les Sources ; PromptQuorum a aussi mené une session de première main sur un Mac M4 Pro de 24 Go av
+- **Pages web.** Le journal des modifications mentionne la lecture depuis Safari (0.3.34), la lecture de pages web avec le raccourci de lecture (0.3.35) et davantage de navigateurs pris en charge (0.3.38) ; il cite aussi un plugin Zotero et PreviewMD à télécharger depuis les réglages (0.3.34).
+- **Univocal Connect.** D'autres applications locales peuvent envoyer du texte à lire ; une connexion Obsidian et une extension de lecture à voix haute pour Chrome, Edge, Brave, Vivaldi et Arc sont mentionnées.
+- **Historique.** Le journal des modifications (0.3.27) mentionne les dictées et lectures récentes dans l'application ; le nombre d'entrées conservées n'a pas été confirmé.
+- **Langues de l'interface.** Le journal des modifications (0.3.22) mentionne des traductions en japonais, chinois, coréen et espagnol ; des interfaces en allemand et en français n'ont pas été confirmées sur les pages lues.
+- **La page de confidentialité indique que rien de ce que vous dictez ou lisez n'est envoyé ailleurs, et que l'application n'a ni compte, ni analyse d'usage, ni rapport de plantage.** Internet intervient tout de même ailleurs : téléchargements depuis PyPI, Hugging Face et, si le Mac n'a pas Python, Gi
+- C'est un produit payant et propriétaire : 39 $ une fois, une licence pour jusqu'à trois Mac, un essai de 14 jours et un remboursement sous 30 jours. La page d'achat, lue le 22 décembre 2026, indique aussi un prix de fin d'année de 27,30 $ au lieu de 39 $ jusqu'au 31 décembre, sans préciser l'année ;
+- Prix public 39 $ ; 27,30 $ jusqu\'au 31 décembre.
+- Obsidian, des pages web et une extension peuvent envoyer du texte.
+- La version 0.3.41 est datée du 19 décembre 2026.
+- Le développeur d\'Univocal a fourni la note ci-dessous. Elle est présentée comme ses propres mots, et non comme l\'évaluation éditoriale indépendante de PromptQuorum ; PromptQuorum n\'a pas vérifié ces affirmations et n\'a pas testé l\'extension Safari, qui n\'était pas encore sortie en novembre 202
+- En quoi Univocal diffère-t-elle de la dictée et de la lecture de sélection de macOS ?
+- Les pages d'assistance d'Apple, lues le 22 décembre 2026, décrivent les deux fonctions comme intégrées à macOS : la dictée dans les réglages Clavier, et la lecture de la sélection dans Accessibilité, avec Option-Échap comme raccourci par défaut. Les deux sont gratuites. Univocal est une application 
+- Univocal peut-elle transcrire des fichiers audio ou des réunions ?
+- Les pages lues le 22 décembre 2026 décrivent la dictée en direct dans l'application active et la lecture de texte à voix haute, mais pas la transcription de fichiers ou de réunions. MacWhisper, dans le tableau ci-dessus, est conçue d'abord pour les fichiers et les réunions.
+- [Journal des modifications](https://univocalapp.com/changelog/) — historique des versions ; version 0.3.41 datée du 19 décembre 2026, lue le 22 décembre 2026.
+- [Assistance Apple : dictée sur Mac](https://support.apple.com/fr-fr/guide/mac-help/mh40584/mac) et [lecture de la sélection](https://support.apple.com/fr-fr/guide/mac-help/mh27448/mac) — les fonctions intégrées à macOS, lues le 22 décembre 2026.
+- [Avis sur Parrot](/fr/power-local-llm/parrot-review) — une application de lecture à voix haute hors ligne et gratuite pour trois systèmes de bureau.
+- [Avis sur Voicebox](/fr/power-local-llm/voicebox-review) — un studio vocal gratuit avec dictée et clonage de voix.
+- [Avis sur Weesper Neon Flow](/fr/power-local-llm/weesper-neon-flow-review) — dictée hors ligne payante pour Mac et Windows.
+- **Univocalは、選択したテキストを読み上げ、話した内容を入力するソースコードが公開されていないMacアプリです。開発元によると、どちらもお使いのApple Silicon搭載Mac上で動作し、外部には何も送信されません。** 14日間の無料体験後は$39の買い切りで、サブスクリプションはありません。変更履歴に載っている最新リリースは2026年12月19日のバージョン0.3.41です。このレビューは、2026年12月22日に読み取った開発元の公式サイト、変更履歴、プライバシーポリシーに基づいています。1回だけ行った実機セッションは、リンク先のハンズオンテストにあります。
+- Univocal Connectを使うと、他のローカルアプリからテキストを送って読み上げさせることができます。Obsidian連携とChromium系ブラウザ拡張機能が挙げられています。
+- 価格：14日間の体験後は$39の買い切りです。購入ページには12月31日までの年末価格$27.30も載っています（2026年12月22日に読み取った）。
+- メンテナンス：変更履歴には2026年12月19日付のバージョン0.3.41があり、2026年7月29日の0.3.0以降リリースが続いています。
+- 公開元はNarNar Labs LLCです。開発元のページには、創業者、所在国、住所の記載はなく、サポート用のメールアドレスがあるだけです。このレビューは「情報源」に挙げたページに基づいています。PromptQuorumは24 GBのM4 Pro Macでバージョン0.3.33を使い、1回だけ実機セッションも行いました（関連記事を参照）。これは最初の確認であり、完全な評価ではありません。英語、フランス語、ドイツ語の音声入力は動作しましたが、選択したテキストの読み上げは開始しませんでした。それ以降のバージョンはこのセッションに含まれていません。そのため、音声の品質、精度、速度は引き続き評価してい
+- **32言語と日本語の例。** 読み上げと音声入力は同じ言語リストを共有しています。変更履歴（2026年12月22日に読み取った）には日本語に関する項目があり、0.3.22で画面表示の日本語化、0.3.25で日本語と中国語での「Univocal」の発音改善、0.3.31で韓国語・日本語・中国語などを設定で追加しなくても認識できる場合があることが挙げられています。プライバシーポリシーによると、日本語と中国語の読み上げにはpypi.orgから言語用の追加パッケージを取得します。
+- **ウェブページ。** 変更履歴には、Safariからの読み上げ（0.3.34）、読み上げショートカットによるウェブページの読み上げ（0.3.35）、対応ブラウザの追加（0.3.38）があります。Zotero用プラグインとPreviewMDを設定から入手できる項目もあります（0.3.34）。
+- **Univocal Connect。** 他のローカルアプリからテキストを送って読み上げさせることができます。Obsidian連携とChrome、Edge、Brave、Vivaldi、Arc向けの読み上げ拡張機能が挙げられています。
+- **履歴。** 変更履歴（0.3.27）には、最近の音声入力と読み上げがアプリ内に表示されるとありますが、保存件数は確認できませんでした。
+- **インターフェースの言語。** 変更履歴（0.3.22）には、日本語、中国語、韓国語、スペイン語への対応が挙げられています。ドイツ語とフランス語は、読み取ったページでは確認できませんでした。
+- **プライバシーポリシーには、話した内容や読み上げたテキストはどこにも送信されず、アプリにはアカウント、分析、クラッシュレポートがないと記載されています。** ただし、それ以外の場面ではインターネットが使われます。PyPI、Hugging Face、MacにPythonがない場合はGitHubからのダウンロード、ライセンスキーとMacの名前を開発元自身のサーバー（univocalapp.com）へ送るライセンス認証（体験期間中は確認なし）、開発元のサイトに対する毎日のアップデート確認です。プライバシーポリシーによると、認識されないキーは2027年3月31日まで1回だけLemon Squeezy
+- 有料のプロプライエタリ製品で、$39の買い切り、1つのライセンスをMac最大3台で使え、14日間の体験と30日間の返金保証があります。2026年12月22日に読み取った購入ページには、12月31日まで$39の代わりに$27.30とする年末価格も掲載されていますが、年は記載されていません。以前のローンチ記念コードとブラックフライデー用コードは掲載されていません。購入時の価格は、ページでご確認ください。開発元が自社サイトで行っている他アプリとの比較は開発元自身の主張であり、ここでは検証していません。
+- 通常$39、年末価格$27.30は12月31日まで。
+- Obsidian、ウェブページ、ブラウザ拡張機能からテキストを送れます。
+- バージョン0.3.41は2026年12月19日付です。
+- Univocalの開発者から次のコメントが寄せられました。開発者本人の言葉としてそのまま掲載しており、PromptQuorumの独立した編集上の評価ではありません。PromptQuorumはこれらの内容を検証しておらず、開発者が2026年11月の時点でまだ公開されていないとしたSafari拡張機能も試していません。
+- UnivocalはmacOS標準の音声入力や「選択項目を読み上げる」と何が違いますか？
+- 2026年12月22日に読み取ったApple公式サポートページ（日本語版）によると、どちらもmacOSに標準搭載されています。音声入力は「キーボード」設定に、選択項目の読み上げは「アクセシビリティ」にあり、読み上げの既定ショートカットはOption-Escです。どちらも無料です。Univocalは別売の有料アプリで、PromptQuorumは両者の品質を比較していません。
+- Univocalで音声ファイルや会議を文字起こしできますか？
+- 2026年12月22日に読み取ったページには、使用中のアプリへのライブ音声入力とテキストの読み上げが説明されていますが、ファイルや会議の文字起こしは説明されていません。上の表のMacWhisperは、まずファイルと会議向けに作られています。
+- [変更履歴](https://univocalapp.com/changelog/) — バージョン履歴。バージョン0.3.41は2026年12月19日付（2026年12月22日に読み取った）。
+- [Appleサポート：Macで音声入力を使う](https://support.apple.com/ja-jp/guide/mac-help/mh40584/mac)と[選択項目を読み上げる](https://support.apple.com/ja-jp/guide/mac-help/mh27448/mac) — macOS標準の機能（2026年12月22日に読み取った）。
+- **Univocal是一款未公开源代码的Mac应用，可朗读选中的文字并输入你的口述内容，其开发者称两项功能都在你自己的Apple silicon Mac上运行，不会向任何地方发送数据。** 14天免费试用之后一次性收费$39，没有订阅。更新日志中的最新版本为2026年12月19日发布的0.3.41。本评测依据2026年12月22日读取的开发者公开官网、更新日志和隐私政策；唯一的第一手测试见所链接的实测文章。
+- Univocal Connect允许其他本地应用发送文字供其朗读；官网列出了Obsidian对接和Chromium浏览器扩展。
+- 价格：一次性$39，含14天试用；购买页面列出至12月31日的年末价$27.30（2026年12月22日读取）。
+- 维护状态：更新日志列出2026年12月19日的版本0.3.41，自2026年7月29日的0.3.0起持续发布。
+- 它由NarNar Labs LLC发布。开发者的页面没有点明创始人、国家或邮寄地址，只给出了一个支持邮箱。本评测依据“资料来源”中列出的页面；PromptQuorum另在一台24 GB的M4 Pro Mac上用版本0.3.33进行了一次第一手测试（见相关阅读），那只是初步试用，而非完整评估：英语、法语和德语听写可用，朗读所选文本未能启动。之后发布的版本不在这次测试范围内。因此这里仍不对语音质量、准确度和速度做评级。
+- **网页。** 更新日志列出了从Safari朗读（0.3.34）、用朗读快捷键朗读网页（0.3.35）以及支持更多浏览器（0.3.38）；还列出可在设置中获取的Zotero插件和PreviewMD（0.3.34）。
+- **Univocal Connect。** 其他本地应用可以发送文字供其朗读；官网列出了Obsidian对接，以及适用于Chrome、Edge、Brave、Vivaldi和Arc的朗读扩展。
+- **历史记录。** 更新日志（0.3.27）提到应用中会列出最近的听写和朗读，保存条数未能确认。
+- **界面语言。** 更新日志（0.3.22）列出日语、中文、韩语和西班牙语；德语和法语界面在所读页面上未能确认。
+- **隐私页面称，你口述或朗读的内容不会发送到任何地方，应用没有账号、没有分析、也没有崩溃报告。** 不过互联网在其他方面仍会用到：从PyPI、Hugging Face下载内容，如果Mac上没有Python，还会从GitHub下载；许可证激活，会把许可证密钥和Mac的名称发送到开发者自己的服务器（univocalapp.com），试用期间不检查；以及每天对开发者网站进行一次更新检查。据隐私页面称，无法识别的密钥在2027年3月31日前可能被发送一次到Lemon Squeezy查询，服务器无法连接时也不会把你锁在外面。只有在你点击“发送报告”时才会发送问题报告。与应用不同，官网使用了Cloudfl
+- 这是付费的专有产品：一次性$39，一个许可证最多可用于三台Mac，14天试用，30天退款。2026年12月22日读取的购买页面还列出至12月31日的年末价$27.30（原价$39），但未写明年份；此前的发布折扣码和黑色星期五折扣码已不在页面上。请在购买时查看页面上的当时价格。开发者在自己网站上对其他应用所做的比较属于开发者自己的说法，这里没有核实。
+- Univocal的开发者提供了下面这段说明。这里作为开发者本人的原话呈现，并非PromptQuorum的独立编辑评价；PromptQuorum没有验证这些说法，也没有测试开发者在2026年11月称尚未发布的Safari扩展。
+- Univocal与macOS自带的听写和朗读所选内容有什么区别？
+- 2026年12月22日读取的Apple支持页面称，这两项功能都内置于macOS：听写在“键盘”设置中，朗读所选内容在“辅助功能”中，默认快捷键为Option-Esc。两者都免费。Univocal是另外付费的应用，PromptQuorum没有比较两种方式的质量。
+- 2026年12月22日读取的页面介绍的是向当前应用实时听写和朗读文字，没有介绍文件或会议转写。上表中的MacWhisper首先面向文件和会议。
+- [更新日志](https://univocalapp.com/changelog/) — 版本历史；版本0.3.41的日期为2026年12月19日（2026年12月22日读取）。
+- [Apple支持：在Mac上听写](https://support.apple.com/zh-cn/guide/mac-help/mh40584/mac)和[朗读所选内容](https://support.apple.com/zh-cn/guide/mac-help/mh27448/mac) — macOS内置功能（2026年12月22日读取）。
+- Reseña de Univocal: lectura en voz alta y dictado que, según su fabricante, funcionan en tu Mac. 39 $ únicos tras 14 días de prueba. Prueba enlazada.
+- **Univocal es una app para Mac sin código fuente publicado que lee en voz alta el texto seleccionado y escribe tu dictado, y su fabricante afirma que ambas funciones se ejecutan en tu propio Mac con Apple silicon sin enviar nada a ningún sitio.** Cuesta 39 $ de pago único tras una prueba gratuita de
+- Precio: 39 $ únicos, una licencia para hasta tres Mac, una prueba de 14 días sin tarjeta ni cuenta y un reembolso de 30 días. La página de compra, leída el 22 de diciembre de 2026, lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre.
+- Univocal Connect permite que otras apps locales envíen texto para leerlo; se citan una conexión con Obsidian y una extensión para navegadores Chromium.
+- Precio: 39 $ únicos con una prueba de 14 días; la página de compra lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre (leída el 22 de diciembre de 2026).
+- Mantenimiento: el registro de cambios lista la versión 0.3.41 del 19 de diciembre de 2026, con publicaciones desde la 0.3.0 del 29 de julio de 2026.
+- La publica NarNar Labs LLC. Las páginas del fabricante no nombran a un fundador, un país ni una dirección postal, solo un correo de soporte. Esta reseña se basa en las páginas citadas en Fuentes; PromptQuorum también realizó una sesión de primera mano en un Mac M4 Pro con 24 GB y la versión 0.3.33 (
+- **Páginas web.** El registro de cambios lista la lectura desde Safari (0.3.34), la lectura de páginas web con el atajo de lectura (0.3.35) y más navegadores compatibles (0.3.38); también lista un plugin de Zotero y PreviewMD como descargas desde Ajustes (0.3.34).
+- **Univocal Connect.** Otras apps locales pueden enviar texto para que se lea; se citan una conexión con Obsidian y una extensión de lectura en voz alta para Chrome, Edge, Brave, Vivaldi y Arc.
+- **Historial.** El registro de cambios (0.3.27) menciona los dictados y lecturas recientes en la app; no se confirmó cuántas entradas se guardan.
+- **Idiomas de la interfaz.** El registro de cambios (0.3.22) lista traducciones al japonés, chino, coreano y español; las interfaces en alemán y francés no se confirmaron en las páginas leídas.
+- **La página de privacidad dice que nada de lo que dictas o lees se envía a ningún sitio, y que la app no tiene cuenta, ni analítica ni informes de fallos.** Internet se sigue usando en otros puntos: descargas desde PyPI, Hugging Face y, si el Mac no tiene Python, GitHub; una activación de licencia q
+- Es un producto de pago y propietario: 39 $ únicos, una licencia para hasta tres Mac, una prueba de 14 días y un reembolso de 30 días. La página de compra, leída el 22 de diciembre de 2026, también lista un precio de fin de año de 27,30 $ en lugar de 39 $ hasta el 31 de diciembre, sin indicar el año;
+- Precio de lista 39 $; 27,30 $ hasta el 31 de diciembre.
+- Obsidian, páginas web y una extensión pueden enviar texto.
+- La versión 0.3.41 lleva fecha del 19 de diciembre de 2026.
+- El desarrollador de Univocal envió la nota siguiente. Se presenta como sus propias palabras, no como la valoración editorial independiente de PromptQuorum; PromptQuorum no ha verificado estas afirmaciones ni ha probado la extensión de Safari, que según él todavía no se había publicado en noviembre d
+- ¿En qué se diferencia Univocal del dictado y de la lectura de la selección integrados en macOS?
+- Las páginas de soporte de Apple, leídas el 22 de diciembre de 2026, describen ambas funciones como integradas en macOS: el dictado en los ajustes de Teclado y la lectura de la selección en Accesibilidad, con Opción-Esc como atajo predeterminado. Ambas son gratuitas. Univocal es una app de pago apart
+- ¿Puede Univocal transcribir archivos de audio o reuniones?
+- Las páginas leídas el 22 de diciembre de 2026 describen el dictado en directo en la app activa y la lectura de texto en voz alta, pero no la transcripción de archivos o reuniones. MacWhisper, en la tabla anterior, está pensada primero para archivos y reuniones.
+- [Registro de cambios](https://univocalapp.com/changelog/) — historial de versiones; versión 0.3.41 del 19 de diciembre de 2026, leída el 22 de diciembre de 2026.
+- [Soporte de Apple: dictado en el Mac](https://support.apple.com/es-es/guide/mac-help/mh40584/mac) y [lectura de la selección](https://support.apple.com/es-es/guide/mac-help/mh27448/mac) — las funciones integradas de macOS, leídas el 22 de diciembre de 2026.
+- Análise do Univocal: leitura em voz alta e ditado no Mac, local segundo o fabricante. US$ 39 únicos após 14 dias de teste. Teste prático vinculado.
+- **O Univocal é um app para Mac sem código-fonte publicado que lê em voz alta o texto selecionado e digita o seu ditado, e o fabricante afirma que os dois funcionam no seu próprio Mac com Apple silicon, sem enviar nada para lugar nenhum.** Custa US$ 39 únicos após um teste grátis de 14 dias, sem assi
+- Preço: US$ 39 únicos, uma licença para até três Macs, teste de 14 dias sem cartão nem conta e reembolso de 30 dias. A página de compra, lida em 22 de dezembro de 2026, lista um preço de fim de ano de US$ 27,30 até 31 de dezembro.
+- O Univocal Connect permite que outros apps locais enviem texto para leitura; há uma conexão com o Obsidian e uma extensão para navegadores Chromium na lista.
+- Preço: US$ 39 únicos com teste de 14 dias; a página de compra lista um preço de fim de ano de US$ 27,30 até 31 de dezembro (lida em 22 de dezembro de 2026).
+- Manutenção: o changelog lista a versão 0.3.41 de 19 de dezembro de 2026, com lançamentos desde a 0.3.0 de 29 de julho de 2026.
+- US$ 39 únicos; teste de 14 dias
+- Ele é publicado pela NarNar Labs LLC. As páginas do fabricante não citam um fundador, um país nem um endereço postal, apenas um e-mail de suporte. Esta análise se baseia nas páginas listadas em Fontes; a PromptQuorum também fez uma sessão em primeira mão em um Mac M4 Pro de 24 GB com a versão 0.3.33
+- **Páginas da web.** O changelog lista a leitura a partir do Safari (0.3.34), a leitura de páginas da web com o atalho de leitura (0.3.35) e mais navegadores compatíveis (0.3.38); também lista um plugin do Zotero e o PreviewMD como downloads nos Ajustes (0.3.34).
+- **Univocal Connect.** Outros apps locais podem enviar texto para ser lido; há uma conexão com o Obsidian e uma extensão de leitura em voz alta para Chrome, Edge, Brave, Vivaldi e Arc na lista.
+- **Histórico.** O changelog (0.3.27) menciona os ditados e as leituras recentes no app; a quantidade de entradas guardadas não foi confirmada.
+- **Idiomas da interface.** O changelog (0.3.22) lista traduções para japonês, chinês, coreano e espanhol; as interfaces em alemão e francês não foram confirmadas nas páginas lidas.
+- **A página de privacidade diz que nada do que você dita ou lê é enviado para lugar nenhum e que o app não tem conta, análises nem relatório de falhas.** A internet ainda entra em outros pontos: downloads do PyPI, do Hugging Face e, se o Mac não tiver Python, do GitHub; uma ativação de licença que en
+- É um produto pago e proprietário: US$ 39 únicos, uma licença para até três Macs, teste de 14 dias e reembolso de 30 dias. A página de compra, lida em 22 de dezembro de 2026, também lista um preço de fim de ano de US$ 27,30 em vez de US$ 39 até 31 de dezembro, sem indicar o ano; os códigos anteriores
+- US$ 39 únicos, até três Macs, sem assinatura.
+- Preço de tabela US$ 39; US$ 27,30 até 31 de dezembro.
+- Obsidian, páginas da web e uma extensão podem enviar texto.
+- A versão 0.3.41 tem a data de 19 de dezembro de 2026.
+- US$ 39 únicos, proprietário
+- O desenvolvedor do Univocal enviou a nota abaixo. Ela é apresentada como palavras dele, não como avaliação editorial independente do PromptQuorum; o PromptQuorum não verificou essas afirmações nem testou a extensão do Safari, que, segundo ele, ainda não tinha sido lançada em novembro de 2026:
+- Em que o Univocal difere do ditado e da leitura da seleção integrados ao macOS?
+- As páginas de suporte da Apple, lidas em 22 de dezembro de 2026, descrevem as duas funções como integradas ao macOS: o ditado nos ajustes de Teclado e a leitura da seleção em Acessibilidade, com Option-Esc como atalho padrão. As duas são gratuitas. O Univocal é um app pago à parte, e o PromptQuorum 
+- O Univocal transcreve arquivos de áudio ou reuniões?
+- As páginas lidas em 22 de dezembro de 2026 descrevem o ditado ao vivo no app ativo e a leitura de texto em voz alta, mas não a transcrição de arquivos ou reuniões. O MacWhisper, na tabela acima, é pensado primeiro para arquivos e reuniões.
+- [Changelog](https://univocalapp.com/changelog/) — histórico de versões; versão 0.3.41 datada de 19 de dezembro de 2026, lida em 22 de dezembro de 2026.
+- [Suporte da Apple: ditado no Mac](https://support.apple.com/pt-br/guide/mac-help/mh40584/mac) e [leitura da seleção](https://support.apple.com/pt-br/guide/mac-help/mh27448/mac) — as funções integradas do macOS, lidas em 22 de dezembro de 2026.
+- مراجعة Univocal: تطبيق قراءة صوتية وإملاء لأجهزة Mac يعمل على جهازك بحسب مطوّره. $39 لمرة واحدة بعد تجربة 14 يومًا. الاختبار العملي مرتبط.
+- **Univocal تطبيق لأجهزة Mac دون شيفرة مصدرية منشورة يقرأ النص المحدد بصوت مسموع ويكتب ما تمليه، ويقول مطوّره إن الوظيفتين تعملان على جهاز Mac لديك بمعالج Apple silicon دون إرسال أي شيء إلى أي جهة.** يكلّف $39 لمرة واحدة بعد تجربة مجانية لمدة 14 يومًا، دون اشتراك. ويذكر سجل التغييرات أن أحدث إصدار هو
+- الأسعار: $39 لمرة واحدة، وترخيص واحد لما يصل إلى ثلاثة أجهزة Mac، وتجربة 14 يومًا دون بطاقة أو حساب، واسترداد خلال 30 يومًا. وتدرج صفحة الشراء التي قُرئت في 22 ديسمبر 2026 سعرًا لنهاية العام هو $27.30 حتى 31 ديسمبر.
+- يتيح Univocal Connect لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر وصلة مع Obsidian وملحق لمتصفحات Chromium.
+- السعر: $39 لمرة واحدة مع تجربة لمدة 14 يومًا؛ وتدرج صفحة الشراء سعرًا لنهاية العام هو $27.30 حتى 31 ديسمبر (قُرئت في 22 ديسمبر 2026).
+- الصيانة: يذكر سجل التغييرات الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026، مع إصدارات متتالية منذ 0.3.0 في 29 يوليو 2026.
+- تنشره NarNar Labs LLC. ولا تذكر صفحات المطوّر مؤسسًا ولا بلدًا ولا عنوانًا بريديًا، بل بريدًا إلكترونيًا للدعم فقط. تعتمد هذه المراجعة على الصفحات المدرجة تحت «المصادر»؛ وأجرت PromptQuorum أيضًا جلسة واحدة مباشرة على جهاز Mac M4 Pro بذاكرة 24 GB بالإصدار 0.3.33 (انظر «قراءات ذات صلة»)، وكانت نظرة أو
+- **صفحات الويب.** يذكر سجل التغييرات القراءة من Safari (0.3.34)، وقراءة صفحات الويب باختصار القراءة (0.3.35)، ودعم متصفحات أكثر (0.3.38)؛ كما يذكر إضافة Zotero وPreviewMD للتنزيل من الإعدادات (0.3.34).
+- **Univocal Connect.** يمكن لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر وصلة مع Obsidian وملحق قراءة صوتية لمتصفحات Chrome وEdge وBrave وVivaldi وArc.
+- **السجل.** يذكر سجل التغييرات (0.3.27) عمليات الإملاء والقراءة الأخيرة في التطبيق؛ ولم يُتأكد من عدد الإدخالات المحفوظة.
+- **لغات الواجهة.** يذكر سجل التغييرات (0.3.22) ترجمات إلى اليابانية والصينية والكورية والإسبانية؛ ولم تُؤكَّد واجهتا الألمانية والفرنسية في الصفحات المقروءة.
+- **تقول صفحة الخصوصية إن شيئًا مما تمليه أو تقرؤه لا يُرسل إلى أي مكان، وإن التطبيق بلا حساب ولا تحليلات ولا تقارير أعطال.** ويظل الإنترنت مستخدمًا في جوانب أخرى: تنزيلات من PyPI وHugging Face، ومن GitHub إن لم يكن لدى Mac بيئة Python؛ وتفعيل ترخيص يرسل مفتاح الترخيص واسم جهاز Mac إلى خادم المطوّر نف
+- هو منتج مدفوع ومملوك: $39 لمرة واحدة، وترخيص واحد لما يصل إلى ثلاثة أجهزة Mac، وتجربة 14 يومًا، واسترداد خلال 30 يومًا. وتدرج صفحة الشراء التي قُرئت في 22 ديسمبر 2026 أيضًا سعرًا لنهاية العام هو $27.30 بدلًا من $39 حتى 31 ديسمبر، دون ذكر السنة؛ ولم تعد رموز الإطلاق وBlack Friday السابقة مدرجة. فراجع
+- السعر المعلن $39؛ و$27.30 حتى 31 ديسمبر.
+- يمكن لـ Obsidian وصفحات الويب وملحق المتصفح إرسال النص.
+- الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026.
+- قدّم مطوّر Univocal الملاحظة التالية. تُعرض بوصفها كلماته هو، لا تقييمًا تحريريًا مستقلًا من PromptQuorum؛ لم يتحقق PromptQuorum من هذه الادعاءات ولم يختبر إضافة Safari التي قال المطوّر في نوفمبر 2026 إنها لم تصدر بعد:
+- بماذا يختلف Univocal عن الإملاء وقراءة التحديد المدمجين في macOS؟
+- تصف صفحتا دعم Apple اللتان قُرئتا في 22 ديسمبر 2026 الميزتين بوصفهما مدمجتين في macOS: الإملاء في إعدادات لوحة المفاتيح، وقراءة التحديد ضمن إمكانية الوصول، والاختصار الافتراضي Option-Esc. وكلتاهما مجانية. أما Univocal فتطبيق مدفوع منفصل، ولم تقارن PromptQuorum جودة الأسلوبين.
+- هل يستطيع Univocal تفريغ ملفات صوتية أو اجتماعات؟
+- تصف الصفحات التي قُرئت في 22 ديسمبر 2026 الإملاء المباشر في التطبيق النشط وقراءة النص بصوت عالٍ، ولا تصف تفريغ الملفات أو الاجتماعات. أما MacWhisper في الجدول أعلاه فمصمم للملفات والاجتماعات أولًا.
+- [سجل التغييرات](https://univocalapp.com/changelog/) — تاريخ الإصدارات؛ الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026، قُرئ في 22 ديسمبر 2026.
+- [دعم Apple: الإملاء على Mac](https://support.apple.com/ar-sa/guide/mac-help/mh40584/mac) و[قراءة التحديد](https://support.apple.com/ar-sa/guide/mac-help/mh27448/mac) — الميزتان المدمجتان في macOS، قُرئتا في 22 ديسمبر 2026.
+- **Univocal은 선택한 텍스트를 읽어 주고 받아쓰기를 입력해 주는 소스 코드가 공개되지 않은 Mac 앱이며, 개발사는 두 기능 모두 사용자의 Apple silicon Mac에서 실행되고 어디로도 전송되지 않는다고 밝힙니다.** 14일 무료 체험 이후 $39 일회성 결제이며 구독은 없습니다. 변경 내역의 최신 릴리스는 2026년 12월 19일의 버전 0.3.41입니다. 이 리뷰는 2026년 12월 22일에 읽은 개발사의 공개 웹사이트, 변경 내역, 개인정보 처리방침에 근거하며, 직접 진행한 첫 세션은 링크된 직접 테스트에 있습니
+- 가격: $39 일회성이며, 라이선스 하나로 Mac 최대 3대에서 쓸 수 있습니다. 카드나 계정 없는 14일 체험과 30일 환불이 있습니다. 2026년 12월 22일에 읽은 구매 페이지는 12월 31일까지 연말 할인가 $27.30을 안내합니다.
+- Univocal Connect를 통해 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 연동과 Chromium 브라우저 확장 프로그램이 안내되어 있습니다.
+- 가격: 14일 체험 이후 $39 일회성이며, 구매 페이지는 12월 31일까지 기간 한정 연말 할인가 $27.30을 안내합니다(2026년 12월 22일에 읽음).
+- 유지보수: 변경 내역의 최신 버전 0.3.41은 2026년 12월 19일자이며, 2026년 7월 29일의 0.3.0 이후 릴리스가 이어지고 있습니다.
+- 배포사는 NarNar Labs LLC입니다. 개발사의 페이지에는 창업자, 소재 국가, 우편 주소가 나와 있지 않고 지원 이메일만 있습니다. 이 리뷰는 출처에 나열된 페이지에 근거합니다. PromptQuorum은 24 GB M4 Pro Mac에서 버전 0.3.33으로 직접 진행한 세션도 한 번 가졌으며(관련 읽을거리 참조), 이는 완전한 평가가 아닌 첫인상입니다. 그 이후 출시된 버전은 해당 세션에 포함되지 않았습니다. 영어, 프랑스어, 독일어 받아쓰기는 작동했고 선택한 텍스트 읽어주기는 시작되지 않았습니다. 따라서 음성 품질, 정확
+- **32개 언어, 한국어 예시.** 읽어주기와 받아쓰기가 같은 언어 목록을 쓰며, 변경 내역(2026년 12월 22일에 읽음)에는 한국어에 해당하는 항목이 여럿 있습니다. 버전 0.3.16은 한국어와 영어를 한 음성으로 읽고, 0.3.28은 한국어 날짜와 시간을 숫자로 적으며, 0.3.36은 영어 위주 문장 속 한국어 음성을 개선했습니다. 개인정보 처리방침에 따르면 한국어 읽어주기 모델은 약 400 MB를 추가로 내려받습니다.
+- **웹 페이지 읽기.** 변경 내역에 따르면 버전 0.3.34에서 Safari 읽기가, 0.3.35에서 읽기 단축키로 웹 페이지 읽기가, 0.3.38에서 더 많은 브라우저 지원이 추가되었습니다. 같은 항목에는 Zotero 플러그인과 PreviewMD를 설정에서 받는 기능도 있습니다.
+- **Univocal Connect.** 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 연동과 Chrome, Edge, Brave, Vivaldi, Arc용 읽어주기 확장 프로그램이 안내되어 있습니다.
+- **기록.** 변경 내역(버전 0.3.27)에는 최근 받아쓰기와 읽어주기가 목록으로 나타난다고 적혀 있으며, 개수는 확인하지 못했습니다.
+- **인터페이스 언어.** 변경 내역(버전 0.3.22)에는 일본어, 중국어, 한국어, 스페인어 번역이 나와 있습니다. 독일어와 프랑스어 인터페이스는 읽은 페이지에서 확인하지 못했습니다.
+- **개인정보 처리방침에 따르면 받아쓴 내용이나 읽은 텍스트는 어디로도 전송되지 않으며, 앱에는 계정, 분석, 충돌 보고가 없습니다.** 그래도 다른 부분에서는 인터넷이 관여합니다. PyPI, Hugging Face, 그리고 Mac에 Python이 없을 경우 GitHub에서의 다운로드, 라이선스 키와 Mac의 이름을 개발사 서버 univocalapp.com으로 보내는 라이선스 활성화(체험 중에는 확인 없음), 개발사 사이트에 대한 매일의 업데이트 확인이 그렇습니다. 개인정보 처리방침에 따르면 인식되지 않는 키는 2027년 3월 31일
+- 유료 독점 제품입니다. $39 일회성이며 라이선스 하나로 Mac 최대 3대에서 쓸 수 있고, 14일 체험과 30일 환불이 있습니다. 2026년 12월 22일에 읽은 구매 페이지에는 12월 31일까지 $39 대신 $27.30으로 안내하는 연말 할인 코드가 나와 있으며, 연도는 적혀 있지 않습니다. 이전의 출시 기념 코드와 블랙 프라이데이 코드는 더 이상 나와 있지 않습니다. 구매 시점의 가격은 해당 페이지를 참고하십시오. 개발사가 자사 사이트에서 다른 앱과 비교한 내용은 개발사의 주장이며 여기서는 검증하지 않았습니다.
+- 정가 $39, 연말 할인가 $27.30은 12월 31일까지.
+- 버전 0.3.41이 2026년 12월 19일에 출시되었습니다.
+- Univocal 개발자가 아래 글을 보내 왔습니다. 개발자 본인의 말로 소개하는 것이며 PromptQuorum의 독립적인 편집 평가가 아닙니다. PromptQuorum은 이 내용을 검증하지 않았고, 개발자가 2026년 11월에 아직 출시하지 않았다고 밝힌 Safari 확장 프로그램도 테스트하지 않았습니다.
+- Univocal은 macOS 기본 받아쓰기와 선택 항목 읽기와 무엇이 다릅니까?
+- Apple 지원 페이지(2026년 12월 22일에 읽음)에 따르면 macOS는 키보드 설정의 받아쓰기와, 손쉬운 사용에서 켜는 선택 항목 읽기(기본 단축키 Option-Esc)를 기본으로 제공합니다. 두 기능 모두 무료입니다. Univocal은 별도로 구매하는 앱이며, PromptQuorum은 두 방식의 품질을 비교하지 않았습니다.
+- Univocal로 오디오 파일이나 회의를 전사할 수 있습니까?
+- 2026년 12월 22일에 읽은 페이지는 사용 중인 앱에 입력하는 실시간 받아쓰기와 텍스트 읽어주기를 설명하며, 파일이나 회의 전사 기능은 나와 있지 않습니다. 파일과 회의가 중심인 앱은 위 표의 MacWhisper입니다.
+- [변경 내역](https://univocalapp.com/changelog/) — 버전 기록, 2026년 12월 19일자 버전 0.3.41(2026년 12월 22일에 읽음).
+- [Apple: Mac에서 받아쓰기](https://support.apple.com/ko-kr/guide/mac-help/mh40584/mac) 및 [선택 항목 읽기](https://support.apple.com/ko-kr/guide/mac-help/mh27448/mac) — macOS 기본 기능(2026년 12월 22일에 읽음).
+
+## 2026-12-22 (vs origin/main)
+- Univocal review: Mac read-aloud and dictation app that runs on your Mac, per its maker. $39 once after a 14-day trial, Apple silicon only. Test linked.
+- **Univocal is a Mac app with no published source code that reads selected text aloud and types your dictation, and its maker says both run on your own Apple silicon Mac with nothing sent anywhere.** It costs $39 once after a 14-day free trial, with no subscription. The changelog lists version 0.3.41
+- Pricing: $39 once, one licence for up to three Macs, a 14-day trial without card or account, and a 30-day refund. The purchase page, read on 22 December 2026, lists a holiday price of $27.30 until 31 December.
+- Univocal Connect lets other local apps send text for reading; an Obsidian connection and a Chromium browser extension are listed.
+- Price: $39 once with a 14-day trial; the purchase page lists a holiday price of $27.30 until 31 December (read on 22 December 2026).
+- Maintenance: the changelog lists version 0.3.41 on 19 December 2026, with releases since 0.3.0 on 29 July 2026.
+- It is published by NarNar Labs LLC. The maker\'s pages do not name a founder, a country or a postal address, only a support email. This review rests on the pages listed under Sources; PromptQuorum also ran one first-hand session on a 24 GB M4 Pro Mac with version 0.3.33 (see Related Reading), a firs
+- **Web pages.** The changelog lists reading from Safari (0.3.34), reading web pages with the read shortcut (0.3.35) and more supported browsers (0.3.38); it also lists a Zotero plugin and PreviewMD as downloads from Settings (0.3.34).
+- **Univocal Connect.** Other local apps can send text to be read; an Obsidian connection and a read-aloud extension for Chrome, Edge, Brave, Vivaldi and Arc are listed.
+- **History.** The changelog (0.3.27) lists recent dictations and reads in the app; the number of entries kept was not confirmed.
+- **Interface languages.** The changelog (0.3.22) lists Japanese, Chinese, Korean and Spanish translations of the app; German and French interfaces were not confirmed on the pages read.
+- **The privacy page says nothing you dictate or read is sent anywhere, and that the app has no account, no analytics and no crash reporting.** The internet is still involved elsewhere: downloads from PyPI, Hugging Face and, if the Mac has no Python, GitHub; licence activation that sends the licence k
+- It is a paid, proprietary product: $39 once, one licence for up to three Macs, a 14-day trial and a 30-day refund. The purchase page, read on 22 December 2026, also lists a holiday price of $27.30 instead of $39 until 31 December, without naming the year; the earlier launch and Black Friday codes ar
+- List price $39; holiday price $27.30 until 31 December.
+- Obsidian, web pages and a browser extension can send text.
+- Version 0.3.41 is dated 19 December 2026.
+- The maker of Univocal supplied the note below. It is presented as the maker\'s own words, not as PromptQuorum\'s independent editorial assessment; PromptQuorum has not verified these claims and did not test the Safari extension, which the maker described as not yet released in November 2026:
+- How does Univocal differ from macOS Dictation and Speak Selection?
+- Apple\'s support pages, read on 22 December 2026, describe both as built into macOS: Dictation in Keyboard settings, and Speak Selection under Accessibility with Option-Esc as the default shortcut. Both are free. Univocal is a separate paid app, and PromptQuorum did not compare the quality of the tw
+- Can Univocal transcribe audio files or meetings?
+- The pages read on 22 December 2026 describe live dictation into the active app and reading text aloud; they do not describe file or meeting transcription. MacWhisper, in the table above, is built for files and meetings first.
+- [Changelog](https://univocalapp.com/changelog/) — version history; version 0.3.41 dated 19 December 2026, read on 22 December 2026.
+- [Apple Support: Dictation on Mac](https://support.apple.com/guide/mac-help/mh40584/mac) and [Speak Selection](https://support.apple.com/guide/mac-help/mh27448/mac) — the built-in macOS features, read on 22 December 2026.
+- **Univocal ist eine Mac-App ohne veröffentlichten Quellcode, die markierten Text laut vorliest und Ihr Diktat tippt; laut Hersteller laufen beide Funktionen auf Ihrem eigenen Apple-silicon-Mac, ohne dass etwas irgendwohin gesendet wird.** Sie kostet nach 14 Tagen kostenloser Testphase einmalig 39 $,
+- Preise: einmalig 39 $, eine Lizenz für bis zu drei Macs, 14 Tage Testphase ohne Karte und ohne Konto sowie 30 Tage Rückgaberecht. Die Kaufseite, gelesen am 22. Dezember 2026, nennt bis 31. Dezember einen Aktionspreis von 27,30 $.
+- Univocal Connect lässt andere lokale Apps Text zum Vorlesen senden; eine Obsidian-Anbindung und eine Browser-Erweiterung für Chromium sind aufgeführt.
+- Preis: einmalig 39 $ mit 14 Tagen Testphase; die Kaufseite nennt bis 31. Dezember einen Aktionspreis von 27,30 $ (gelesen am 22. Dezember 2026).
+- Pflege: Das Änderungsprotokoll nennt Version 0.3.41 vom 19. Dezember 2026, mit Veröffentlichungen seit 0.3.0 am 29. Juli 2026.
+- Veröffentlicht wird die App von NarNar Labs LLC. Die Seiten des Herstellers nennen weder einen Gründer noch ein Land oder eine Postanschrift, nur eine Support-E-Mail-Adresse. Diese Rezension stützt sich auf die unter Quellen aufgeführten Seiten; PromptQuorum hat außerdem eine Sitzung aus erster Hand
+- **Webseiten.** Das Änderungsprotokoll nennt Vorlesen aus Safari (0.3.34), das Vorlesen von Webseiten mit dem Vorlese-Kürzel (0.3.35) und mehr unterstützte Browser (0.3.38); außerdem ein Zotero-Plugin und PreviewMD als Downloads in den Einstellungen (0.3.34).
+- **Univocal Connect.** Andere lokale Apps können Text zum Vorlesen senden; eine Obsidian-Anbindung und eine Vorlese-Erweiterung für Chrome, Edge, Brave, Vivaldi und Arc sind aufgeführt.
+- **Verlauf.** Das Änderungsprotokoll (0.3.27) nennt zuletzt diktierte und vorgelesene Texte in der App; wie viele Einträge gespeichert werden, wurde nicht bestätigt.
+- **Oberflächensprachen.** Das Änderungsprotokoll (0.3.22) nennt Übersetzungen der App ins Japanische, Chinesische, Koreanische und Spanische; deutsche und französische Oberflächen wurden auf den gelesenen Seiten nicht bestätigt.
+- **Die Datenschutzerklärung sagt, nichts, was Sie diktieren oder vorlesen lassen, werde irgendwohin gesendet, und die App habe kein Konto, keine Analyse und keine Absturzberichte.** Das Internet ist dennoch an anderer Stelle beteiligt: Downloads von PyPI, Hugging Face und, falls der Mac kein Python h
+- Es ist ein kostenpflichtiges, proprietäres Produkt: einmalig 39 $, eine Lizenz für bis zu drei Macs, 14 Tage Testphase und 30 Tage Rückgaberecht. Die Kaufseite, gelesen am 22. Dezember 2026, nennt außerdem bis 31. Dezember einen Aktionspreis von 27,30 $ statt 39 $, ohne das Jahr zu nennen; die frühe
+- Listenpreis 39 $; Aktionspreis 27,30 $ bis 31. Dezember.
+- Obsidian, Webseiten und eine Browser-Erweiterung können Text senden.
+- Version 0.3.41 trägt das Datum 19. Dezember 2026.
+- Der Entwickler von Univocal hat die folgende Notiz geliefert. Sie wird als seine eigenen Worte wiedergegeben, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum; PromptQuorum hat diese Angaben nicht überprüft und die Safari-Erweiterung, die laut Entwickler im November 2026 noch nicht 
+- Worin unterscheidet sich Univocal vom Diktieren und Sprechen von Auswahl in macOS?
+- Die Support-Seiten von Apple, gelesen am 22. Dezember 2026, beschreiben beide Funktionen als Teil von macOS: Diktieren in den Tastatureinstellungen und „Auswahl sprechen“ unter Bedienungshilfen, standardmäßig mit Option-Esc. Beide sind kostenlos. Univocal ist eine eigene, kostenpflichtige App; die Q
+- Kann Univocal Audiodateien oder Meetings transkribieren?
+- Die am 22. Dezember 2026 gelesenen Seiten beschreiben Live-Diktat in die aktive App und das Vorlesen von Text, nicht aber die Transkription von Dateien oder Meetings. MacWhisper in der Tabelle oben ist zuerst für Dateien und Meetings gebaut.
+- [Änderungsprotokoll](https://univocalapp.com/changelog/) — Versionsverlauf; Version 0.3.41 vom 19. Dezember 2026, gelesen am 22. Dezember 2026.
+- [Apple Support: Diktieren am Mac](https://support.apple.com/de-de/guide/mac-help/mh40584/mac) und [Auswahl sprechen](https://support.apple.com/de-de/guide/mac-help/mh27448/mac) — die in macOS integrierten Funktionen, gelesen am 22. Dezember 2026.
+- Avis sur Univocal : lecture à voix haute et dictée sur Mac
+- Avis sur Univocal : lecture vocale et dictée Mac
+- Univocal est une application Mac payante qui remplit deux fonctions avec une seule installation : elle lit à voix haute le texte sélectionné et saisit ce que vous dictez dans l'application où se trouve le curseur. Selon son éditeur, les deux fonctions s'exécutent sur votre propre Mac Apple silicon. 
+- Avis sur Univocal : lecture à voix haute et dictée sur Mac, exécutées sur votre Mac selon l'éditeur. 39 $ une fois après 14 jours d'essai. Test lié.
+- Avis sur Univocal : une seule application Mac pour lire du texte à voix haute et dicter, traitée sur votre propre Mac selon l'éditeur. Prix, confidentialité, limites et alternatives.
+- **Univocal est une application Mac dont le code source n'est pas publié et qui lit à voix haute le texte sélectionné et saisit votre dictée ; selon son éditeur, les deux fonctions s'exécutent sur votre propre Mac Apple silicon, sans rien envoyer ailleurs.** Elle coûte 39 $ en achat unique après un e
+- Tarifs : 39 $ une fois, une licence pour jusqu'à trois Mac, un essai de 14 jours sans carte ni compte, et un remboursement sous 30 jours. La page d'achat, lue le 22 décembre 2026, indique un prix de fin d'année de 27,30 $ jusqu'au 31 décembre.
+- Univocal Connect permet à d'autres applications locales d'envoyer du texte à lire ; une connexion Obsidian et une extension pour navigateurs Chromium sont mentionnées.
+- Prix : 39 $ une fois avec un essai de 14 jours ; la page d'achat indique un prix de fin d'année de 27,30 $ jusqu'au 31 décembre (lue le 22 décembre 2026).
+- Maintenance : le journal des modifications indique la version 0.3.41 du 19 décembre 2026, avec des publications depuis la 0.3.0 du 29 juillet 2026.
+- Elle est publiée par NarNar Labs LLC. Les pages de l'éditeur ne nomment ni fondateur, ni pays, ni adresse postale, seulement une adresse e-mail d'assistance. Cet avis s'appuie sur les pages citées dans les Sources ; PromptQuorum a aussi mené une session de première main sur un Mac M4 Pro de 24 Go av
+- **Pages web.** Le journal des modifications mentionne la lecture depuis Safari (0.3.34), la lecture de pages web avec le raccourci de lecture (0.3.35) et davantage de navigateurs pris en charge (0.3.38) ; il cite aussi un plugin Zotero et PreviewMD à télécharger depuis les réglages (0.3.34).
+- **Univocal Connect.** D'autres applications locales peuvent envoyer du texte à lire ; une connexion Obsidian et une extension de lecture à voix haute pour Chrome, Edge, Brave, Vivaldi et Arc sont mentionnées.
+- **Historique.** Le journal des modifications (0.3.27) mentionne les dictées et lectures récentes dans l'application ; le nombre d'entrées conservées n'a pas été confirmé.
+- **Langues de l'interface.** Le journal des modifications (0.3.22) mentionne des traductions en japonais, chinois, coréen et espagnol ; des interfaces en allemand et en français n'ont pas été confirmées sur les pages lues.
+- **La page de confidentialité indique que rien de ce que vous dictez ou lisez n'est envoyé ailleurs, et que l'application n'a ni compte, ni analyse d'usage, ni rapport de plantage.** Internet intervient tout de même ailleurs : téléchargements depuis PyPI, Hugging Face et, si le Mac n'a pas Python, Gi
+- C'est un produit payant et propriétaire : 39 $ une fois, une licence pour jusqu'à trois Mac, un essai de 14 jours et un remboursement sous 30 jours. La page d'achat, lue le 22 décembre 2026, indique aussi un prix de fin d'année de 27,30 $ au lieu de 39 $ jusqu'au 31 décembre, sans préciser l'année ;
+- Prix public 39 $ ; 27,30 $ jusqu\'au 31 décembre.
+- Obsidian, des pages web et une extension peuvent envoyer du texte.
+- La version 0.3.41 est datée du 19 décembre 2026.
+- Le développeur d\'Univocal a fourni la note ci-dessous. Elle est présentée comme ses propres mots, et non comme l\'évaluation éditoriale indépendante de PromptQuorum ; PromptQuorum n\'a pas vérifié ces affirmations et n\'a pas testé l\'extension Safari, qui n\'était pas encore sortie en novembre 202
+- En quoi Univocal diffère-t-elle de la dictée et de la lecture de sélection de macOS ?
+- Les pages d'assistance d'Apple, lues le 22 décembre 2026, décrivent les deux fonctions comme intégrées à macOS : la dictée dans les réglages Clavier, et la lecture de la sélection dans Accessibilité, avec Option-Échap comme raccourci par défaut. Les deux sont gratuites. Univocal est une application 
+- Univocal peut-elle transcrire des fichiers audio ou des réunions ?
+- Les pages lues le 22 décembre 2026 décrivent la dictée en direct dans l'application active et la lecture de texte à voix haute, mais pas la transcription de fichiers ou de réunions. MacWhisper, dans le tableau ci-dessus, est conçue d'abord pour les fichiers et les réunions.
+- [Journal des modifications](https://univocalapp.com/changelog/) — historique des versions ; version 0.3.41 datée du 19 décembre 2026, lue le 22 décembre 2026.
+- [Assistance Apple : dictée sur Mac](https://support.apple.com/fr-fr/guide/mac-help/mh40584/mac) et [lecture de la sélection](https://support.apple.com/fr-fr/guide/mac-help/mh27448/mac) — les fonctions intégrées à macOS, lues le 22 décembre 2026.
+- [Avis sur Parrot](/fr/power-local-llm/parrot-review) — une application de lecture à voix haute hors ligne et gratuite pour trois systèmes de bureau.
+- [Avis sur Voicebox](/fr/power-local-llm/voicebox-review) — un studio vocal gratuit avec dictée et clonage de voix.
+- [Avis sur Weesper Neon Flow](/fr/power-local-llm/weesper-neon-flow-review) — dictée hors ligne payante pour Mac et Windows.
+- **Univocalは、選択したテキストを読み上げ、話した内容を入力するソースコードが公開されていないMacアプリです。開発元によると、どちらもお使いのApple Silicon搭載Mac上で動作し、外部には何も送信されません。** 14日間の無料体験後は$39の買い切りで、サブスクリプションはありません。変更履歴に載っている最新リリースは2026年12月19日のバージョン0.3.41です。このレビューは、2026年12月22日に読み取った開発元の公式サイト、変更履歴、プライバシーポリシーに基づいています。1回だけ行った実機セッションは、リンク先のハンズオンテストにあります。
+- Univocal Connectを使うと、他のローカルアプリからテキストを送って読み上げさせることができます。Obsidian連携とChromium系ブラウザ拡張機能が挙げられています。
+- 価格：14日間の体験後は$39の買い切りです。購入ページには12月31日までの年末価格$27.30も載っています（2026年12月22日に読み取った）。
+- メンテナンス：変更履歴には2026年12月19日付のバージョン0.3.41があり、2026年7月29日の0.3.0以降リリースが続いています。
+- 公開元はNarNar Labs LLCです。開発元のページには、創業者、所在国、住所の記載はなく、サポート用のメールアドレスがあるだけです。このレビューは「情報源」に挙げたページに基づいています。PromptQuorumは24 GBのM4 Pro Macでバージョン0.3.33を使い、1回だけ実機セッションも行いました（関連記事を参照）。これは最初の確認であり、完全な評価ではありません。英語、フランス語、ドイツ語の音声入力は動作しましたが、選択したテキストの読み上げは開始しませんでした。それ以降のバージョンはこのセッションに含まれていません。そのため、音声の品質、精度、速度は引き続き評価してい
+- **32言語と日本語の例。** 読み上げと音声入力は同じ言語リストを共有しています。変更履歴（2026年12月22日に読み取った）には日本語に関する項目があり、0.3.22で画面表示の日本語化、0.3.25で日本語と中国語での「Univocal」の発音改善、0.3.31で韓国語・日本語・中国語などを設定で追加しなくても認識できる場合があることが挙げられています。プライバシーポリシーによると、日本語と中国語の読み上げにはpypi.orgから言語用の追加パッケージを取得します。
+- **ウェブページ。** 変更履歴には、Safariからの読み上げ（0.3.34）、読み上げショートカットによるウェブページの読み上げ（0.3.35）、対応ブラウザの追加（0.3.38）があります。Zotero用プラグインとPreviewMDを設定から入手できる項目もあります（0.3.34）。
+- **Univocal Connect。** 他のローカルアプリからテキストを送って読み上げさせることができます。Obsidian連携とChrome、Edge、Brave、Vivaldi、Arc向けの読み上げ拡張機能が挙げられています。
+- **履歴。** 変更履歴（0.3.27）には、最近の音声入力と読み上げがアプリ内に表示されるとありますが、保存件数は確認できませんでした。
+- **インターフェースの言語。** 変更履歴（0.3.22）には、日本語、中国語、韓国語、スペイン語への対応が挙げられています。ドイツ語とフランス語は、読み取ったページでは確認できませんでした。
+- **プライバシーポリシーには、話した内容や読み上げたテキストはどこにも送信されず、アプリにはアカウント、分析、クラッシュレポートがないと記載されています。** ただし、それ以外の場面ではインターネットが使われます。PyPI、Hugging Face、MacにPythonがない場合はGitHubからのダウンロード、ライセンスキーとMacの名前を開発元自身のサーバー（univocalapp.com）へ送るライセンス認証（体験期間中は確認なし）、開発元のサイトに対する毎日のアップデート確認です。プライバシーポリシーによると、認識されないキーは2027年3月31日まで1回だけLemon Squeezy
+- 有料のプロプライエタリ製品で、$39の買い切り、1つのライセンスをMac最大3台で使え、14日間の体験と30日間の返金保証があります。2026年12月22日に読み取った購入ページには、12月31日まで$39の代わりに$27.30とする年末価格も掲載されていますが、年は記載されていません。以前のローンチ記念コードとブラックフライデー用コードは掲載されていません。購入時の価格は、ページでご確認ください。開発元が自社サイトで行っている他アプリとの比較は開発元自身の主張であり、ここでは検証していません。
+- 通常$39、年末価格$27.30は12月31日まで。
+- Obsidian、ウェブページ、ブラウザ拡張機能からテキストを送れます。
+- バージョン0.3.41は2026年12月19日付です。
+- Univocalの開発者から次のコメントが寄せられました。開発者本人の言葉としてそのまま掲載しており、PromptQuorumの独立した編集上の評価ではありません。PromptQuorumはこれらの内容を検証しておらず、開発者が2026年11月の時点でまだ公開されていないとしたSafari拡張機能も試していません。
+- UnivocalはmacOS標準の音声入力や「選択項目を読み上げる」と何が違いますか？
+- 2026年12月22日に読み取ったApple公式サポートページ（日本語版）によると、どちらもmacOSに標準搭載されています。音声入力は「キーボード」設定に、選択項目の読み上げは「アクセシビリティ」にあり、読み上げの既定ショートカットはOption-Escです。どちらも無料です。Univocalは別売の有料アプリで、PromptQuorumは両者の品質を比較していません。
+- Univocalで音声ファイルや会議を文字起こしできますか？
+- 2026年12月22日に読み取ったページには、使用中のアプリへのライブ音声入力とテキストの読み上げが説明されていますが、ファイルや会議の文字起こしは説明されていません。上の表のMacWhisperは、まずファイルと会議向けに作られています。
+- [変更履歴](https://univocalapp.com/changelog/) — バージョン履歴。バージョン0.3.41は2026年12月19日付（2026年12月22日に読み取った）。
+- [Appleサポート：Macで音声入力を使う](https://support.apple.com/ja-jp/guide/mac-help/mh40584/mac)と[選択項目を読み上げる](https://support.apple.com/ja-jp/guide/mac-help/mh27448/mac) — macOS標準の機能（2026年12月22日に読み取った）。
+- **Univocal是一款未公开源代码的Mac应用，可朗读选中的文字并输入你的口述内容，其开发者称两项功能都在你自己的Apple silicon Mac上运行，不会向任何地方发送数据。** 14天免费试用之后一次性收费$39，没有订阅。更新日志中的最新版本为2026年12月19日发布的0.3.41。本评测依据2026年12月22日读取的开发者公开官网、更新日志和隐私政策；唯一的第一手测试见所链接的实测文章。
+- Univocal Connect允许其他本地应用发送文字供其朗读；官网列出了Obsidian对接和Chromium浏览器扩展。
+- 价格：一次性$39，含14天试用；购买页面列出至12月31日的年末价$27.30（2026年12月22日读取）。
+- 维护状态：更新日志列出2026年12月19日的版本0.3.41，自2026年7月29日的0.3.0起持续发布。
+- 它由NarNar Labs LLC发布。开发者的页面没有点明创始人、国家或邮寄地址，只给出了一个支持邮箱。本评测依据“资料来源”中列出的页面；PromptQuorum另在一台24 GB的M4 Pro Mac上用版本0.3.33进行了一次第一手测试（见相关阅读），那只是初步试用，而非完整评估：英语、法语和德语听写可用，朗读所选文本未能启动。之后发布的版本不在这次测试范围内。因此这里仍不对语音质量、准确度和速度做评级。
+- **网页。** 更新日志列出了从Safari朗读（0.3.34）、用朗读快捷键朗读网页（0.3.35）以及支持更多浏览器（0.3.38）；还列出可在设置中获取的Zotero插件和PreviewMD（0.3.34）。
+- **Univocal Connect。** 其他本地应用可以发送文字供其朗读；官网列出了Obsidian对接，以及适用于Chrome、Edge、Brave、Vivaldi和Arc的朗读扩展。
+- **历史记录。** 更新日志（0.3.27）提到应用中会列出最近的听写和朗读，保存条数未能确认。
+- **界面语言。** 更新日志（0.3.22）列出日语、中文、韩语和西班牙语；德语和法语界面在所读页面上未能确认。
+- **隐私页面称，你口述或朗读的内容不会发送到任何地方，应用没有账号、没有分析、也没有崩溃报告。** 不过互联网在其他方面仍会用到：从PyPI、Hugging Face下载内容，如果Mac上没有Python，还会从GitHub下载；许可证激活，会把许可证密钥和Mac的名称发送到开发者自己的服务器（univocalapp.com），试用期间不检查；以及每天对开发者网站进行一次更新检查。据隐私页面称，无法识别的密钥在2027年3月31日前可能被发送一次到Lemon Squeezy查询，服务器无法连接时也不会把你锁在外面。只有在你点击“发送报告”时才会发送问题报告。与应用不同，官网使用了Cloudfl
+- 这是付费的专有产品：一次性$39，一个许可证最多可用于三台Mac，14天试用，30天退款。2026年12月22日读取的购买页面还列出至12月31日的年末价$27.30（原价$39），但未写明年份；此前的发布折扣码和黑色星期五折扣码已不在页面上。请在购买时查看页面上的当时价格。开发者在自己网站上对其他应用所做的比较属于开发者自己的说法，这里没有核实。
+- Univocal的开发者提供了下面这段说明。这里作为开发者本人的原话呈现，并非PromptQuorum的独立编辑评价；PromptQuorum没有验证这些说法，也没有测试开发者在2026年11月称尚未发布的Safari扩展。
+- Univocal与macOS自带的听写和朗读所选内容有什么区别？
+- 2026年12月22日读取的Apple支持页面称，这两项功能都内置于macOS：听写在“键盘”设置中，朗读所选内容在“辅助功能”中，默认快捷键为Option-Esc。两者都免费。Univocal是另外付费的应用，PromptQuorum没有比较两种方式的质量。
+- 2026年12月22日读取的页面介绍的是向当前应用实时听写和朗读文字，没有介绍文件或会议转写。上表中的MacWhisper首先面向文件和会议。
+- [更新日志](https://univocalapp.com/changelog/) — 版本历史；版本0.3.41的日期为2026年12月19日（2026年12月22日读取）。
+- [Apple支持：在Mac上听写](https://support.apple.com/zh-cn/guide/mac-help/mh40584/mac)和[朗读所选内容](https://support.apple.com/zh-cn/guide/mac-help/mh27448/mac) — macOS内置功能（2026年12月22日读取）。
+- Reseña de Univocal: lectura en voz alta y dictado que, según su fabricante, funcionan en tu Mac. 39 $ únicos tras 14 días de prueba. Prueba enlazada.
+- **Univocal es una app para Mac sin código fuente publicado que lee en voz alta el texto seleccionado y escribe tu dictado, y su fabricante afirma que ambas funciones se ejecutan en tu propio Mac con Apple silicon sin enviar nada a ningún sitio.** Cuesta 39 $ de pago único tras una prueba gratuita de
+- Precio: 39 $ únicos, una licencia para hasta tres Mac, una prueba de 14 días sin tarjeta ni cuenta y un reembolso de 30 días. La página de compra, leída el 22 de diciembre de 2026, lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre.
+- Univocal Connect permite que otras apps locales envíen texto para leerlo; se citan una conexión con Obsidian y una extensión para navegadores Chromium.
+- Precio: 39 $ únicos con una prueba de 14 días; la página de compra lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre (leída el 22 de diciembre de 2026).
+- Mantenimiento: el registro de cambios lista la versión 0.3.41 del 19 de diciembre de 2026, con publicaciones desde la 0.3.0 del 29 de julio de 2026.
+- La publica NarNar Labs LLC. Las páginas del fabricante no nombran a un fundador, un país ni una dirección postal, solo un correo de soporte. Esta reseña se basa en las páginas citadas en Fuentes; PromptQuorum también realizó una sesión de primera mano en un Mac M4 Pro con 24 GB y la versión 0.3.33 (
+- **Páginas web.** El registro de cambios lista la lectura desde Safari (0.3.34), la lectura de páginas web con el atajo de lectura (0.3.35) y más navegadores compatibles (0.3.38); también lista un plugin de Zotero y PreviewMD como descargas desde Ajustes (0.3.34).
+- **Univocal Connect.** Otras apps locales pueden enviar texto para que se lea; se citan una conexión con Obsidian y una extensión de lectura en voz alta para Chrome, Edge, Brave, Vivaldi y Arc.
+- **Historial.** El registro de cambios (0.3.27) menciona los dictados y lecturas recientes en la app; no se confirmó cuántas entradas se guardan.
+- **Idiomas de la interfaz.** El registro de cambios (0.3.22) lista traducciones al japonés, chino, coreano y español; las interfaces en alemán y francés no se confirmaron en las páginas leídas.
+- **La página de privacidad dice que nada de lo que dictas o lees se envía a ningún sitio, y que la app no tiene cuenta, ni analítica ni informes de fallos.** Internet se sigue usando en otros puntos: descargas desde PyPI, Hugging Face y, si el Mac no tiene Python, GitHub; una activación de licencia q
+- Es un producto de pago y propietario: 39 $ únicos, una licencia para hasta tres Mac, una prueba de 14 días y un reembolso de 30 días. La página de compra, leída el 22 de diciembre de 2026, también lista un precio de fin de año de 27,30 $ en lugar de 39 $ hasta el 31 de diciembre, sin indicar el año;
+- Precio de lista 39 $; 27,30 $ hasta el 31 de diciembre.
+- Obsidian, páginas web y una extensión pueden enviar texto.
+- La versión 0.3.41 lleva fecha del 19 de diciembre de 2026.
+- El desarrollador de Univocal envió la nota siguiente. Se presenta como sus propias palabras, no como la valoración editorial independiente de PromptQuorum; PromptQuorum no ha verificado estas afirmaciones ni ha probado la extensión de Safari, que según él todavía no se había publicado en noviembre d
+- ¿En qué se diferencia Univocal del dictado y de la lectura de la selección integrados en macOS?
+- Las páginas de soporte de Apple, leídas el 22 de diciembre de 2026, describen ambas funciones como integradas en macOS: el dictado en los ajustes de Teclado y la lectura de la selección en Accesibilidad, con Opción-Esc como atajo predeterminado. Ambas son gratuitas. Univocal es una app de pago apart
+- ¿Puede Univocal transcribir archivos de audio o reuniones?
+- Las páginas leídas el 22 de diciembre de 2026 describen el dictado en directo en la app activa y la lectura de texto en voz alta, pero no la transcripción de archivos o reuniones. MacWhisper, en la tabla anterior, está pensada primero para archivos y reuniones.
+- [Registro de cambios](https://univocalapp.com/changelog/) — historial de versiones; versión 0.3.41 del 19 de diciembre de 2026, leída el 22 de diciembre de 2026.
+- [Soporte de Apple: dictado en el Mac](https://support.apple.com/es-es/guide/mac-help/mh40584/mac) y [lectura de la selección](https://support.apple.com/es-es/guide/mac-help/mh27448/mac) — las funciones integradas de macOS, leídas el 22 de diciembre de 2026.
+- Análise do Univocal: leitura em voz alta e ditado no Mac, local segundo o fabricante. US$ 39 únicos após 14 dias de teste. Teste prático vinculado.
+- **O Univocal é um app para Mac sem código-fonte publicado que lê em voz alta o texto selecionado e digita o seu ditado, e o fabricante afirma que os dois funcionam no seu próprio Mac com Apple silicon, sem enviar nada para lugar nenhum.** Custa US$ 39 únicos após um teste grátis de 14 dias, sem assi
+- Preço: US$ 39 únicos, uma licença para até três Macs, teste de 14 dias sem cartão nem conta e reembolso de 30 dias. A página de compra, lida em 22 de dezembro de 2026, lista um preço de fim de ano de US$ 27,30 até 31 de dezembro.
+- O Univocal Connect permite que outros apps locais enviem texto para leitura; há uma conexão com o Obsidian e uma extensão para navegadores Chromium na lista.
+- Preço: US$ 39 únicos com teste de 14 dias; a página de compra lista um preço de fim de ano de US$ 27,30 até 31 de dezembro (lida em 22 de dezembro de 2026).
+- Manutenção: o changelog lista a versão 0.3.41 de 19 de dezembro de 2026, com lançamentos desde a 0.3.0 de 29 de julho de 2026.
+- US$ 39 únicos; teste de 14 dias
+- Ele é publicado pela NarNar Labs LLC. As páginas do fabricante não citam um fundador, um país nem um endereço postal, apenas um e-mail de suporte. Esta análise se baseia nas páginas listadas em Fontes; a PromptQuorum também fez uma sessão em primeira mão em um Mac M4 Pro de 24 GB com a versão 0.3.33
+- **Páginas da web.** O changelog lista a leitura a partir do Safari (0.3.34), a leitura de páginas da web com o atalho de leitura (0.3.35) e mais navegadores compatíveis (0.3.38); também lista um plugin do Zotero e o PreviewMD como downloads nos Ajustes (0.3.34).
+- **Univocal Connect.** Outros apps locais podem enviar texto para ser lido; há uma conexão com o Obsidian e uma extensão de leitura em voz alta para Chrome, Edge, Brave, Vivaldi e Arc na lista.
+- **Histórico.** O changelog (0.3.27) menciona os ditados e as leituras recentes no app; a quantidade de entradas guardadas não foi confirmada.
+- **Idiomas da interface.** O changelog (0.3.22) lista traduções para japonês, chinês, coreano e espanhol; as interfaces em alemão e francês não foram confirmadas nas páginas lidas.
+- **A página de privacidade diz que nada do que você dita ou lê é enviado para lugar nenhum e que o app não tem conta, análises nem relatório de falhas.** A internet ainda entra em outros pontos: downloads do PyPI, do Hugging Face e, se o Mac não tiver Python, do GitHub; uma ativação de licença que en
+- É um produto pago e proprietário: US$ 39 únicos, uma licença para até três Macs, teste de 14 dias e reembolso de 30 dias. A página de compra, lida em 22 de dezembro de 2026, também lista um preço de fim de ano de US$ 27,30 em vez de US$ 39 até 31 de dezembro, sem indicar o ano; os códigos anteriores
+- US$ 39 únicos, até três Macs, sem assinatura.
+- Preço de tabela US$ 39; US$ 27,30 até 31 de dezembro.
+- Obsidian, páginas da web e uma extensão podem enviar texto.
+- A versão 0.3.41 tem a data de 19 de dezembro de 2026.
+- US$ 39 únicos, proprietário
+- O desenvolvedor do Univocal enviou a nota abaixo. Ela é apresentada como palavras dele, não como avaliação editorial independente do PromptQuorum; o PromptQuorum não verificou essas afirmações nem testou a extensão do Safari, que, segundo ele, ainda não tinha sido lançada em novembro de 2026:
+- Em que o Univocal difere do ditado e da leitura da seleção integrados ao macOS?
+- As páginas de suporte da Apple, lidas em 22 de dezembro de 2026, descrevem as duas funções como integradas ao macOS: o ditado nos ajustes de Teclado e a leitura da seleção em Acessibilidade, com Option-Esc como atalho padrão. As duas são gratuitas. O Univocal é um app pago à parte, e o PromptQuorum 
+- O Univocal transcreve arquivos de áudio ou reuniões?
+- As páginas lidas em 22 de dezembro de 2026 descrevem o ditado ao vivo no app ativo e a leitura de texto em voz alta, mas não a transcrição de arquivos ou reuniões. O MacWhisper, na tabela acima, é pensado primeiro para arquivos e reuniões.
+- [Changelog](https://univocalapp.com/changelog/) — histórico de versões; versão 0.3.41 datada de 19 de dezembro de 2026, lida em 22 de dezembro de 2026.
+- [Suporte da Apple: ditado no Mac](https://support.apple.com/pt-br/guide/mac-help/mh40584/mac) e [leitura da seleção](https://support.apple.com/pt-br/guide/mac-help/mh27448/mac) — as funções integradas do macOS, lidas em 22 de dezembro de 2026.
+- مراجعة Univocal: تطبيق قراءة صوتية وإملاء لأجهزة Mac يعمل على جهازك بحسب مطوّره. $39 لمرة واحدة بعد تجربة 14 يومًا. الاختبار العملي مرتبط.
+- **Univocal تطبيق لأجهزة Mac دون شيفرة مصدرية منشورة يقرأ النص المحدد بصوت مسموع ويكتب ما تمليه، ويقول مطوّره إن الوظيفتين تعملان على جهاز Mac لديك بمعالج Apple silicon دون إرسال أي شيء إلى أي جهة.** يكلّف $39 لمرة واحدة بعد تجربة مجانية لمدة 14 يومًا، دون اشتراك. ويذكر سجل التغييرات أن أحدث إصدار هو
+- الأسعار: $39 لمرة واحدة، وترخيص واحد لما يصل إلى ثلاثة أجهزة Mac، وتجربة 14 يومًا دون بطاقة أو حساب، واسترداد خلال 30 يومًا. وتدرج صفحة الشراء التي قُرئت في 22 ديسمبر 2026 سعرًا لنهاية العام هو $27.30 حتى 31 ديسمبر.
+- يتيح Univocal Connect لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر وصلة مع Obsidian وملحق لمتصفحات Chromium.
+- السعر: $39 لمرة واحدة مع تجربة لمدة 14 يومًا؛ وتدرج صفحة الشراء سعرًا لنهاية العام هو $27.30 حتى 31 ديسمبر (قُرئت في 22 ديسمبر 2026).
+- الصيانة: يذكر سجل التغييرات الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026، مع إصدارات متتالية منذ 0.3.0 في 29 يوليو 2026.
+- تنشره NarNar Labs LLC. ولا تذكر صفحات المطوّر مؤسسًا ولا بلدًا ولا عنوانًا بريديًا، بل بريدًا إلكترونيًا للدعم فقط. تعتمد هذه المراجعة على الصفحات المدرجة تحت «المصادر»؛ وأجرت PromptQuorum أيضًا جلسة واحدة مباشرة على جهاز Mac M4 Pro بذاكرة 24 GB بالإصدار 0.3.33 (انظر «قراءات ذات صلة»)، وكانت نظرة أو
+- **صفحات الويب.** يذكر سجل التغييرات القراءة من Safari (0.3.34)، وقراءة صفحات الويب باختصار القراءة (0.3.35)، ودعم متصفحات أكثر (0.3.38)؛ كما يذكر إضافة Zotero وPreviewMD للتنزيل من الإعدادات (0.3.34).
+- **Univocal Connect.** يمكن لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر وصلة مع Obsidian وملحق قراءة صوتية لمتصفحات Chrome وEdge وBrave وVivaldi وArc.
+- **السجل.** يذكر سجل التغييرات (0.3.27) عمليات الإملاء والقراءة الأخيرة في التطبيق؛ ولم يُتأكد من عدد الإدخالات المحفوظة.
+- **لغات الواجهة.** يذكر سجل التغييرات (0.3.22) ترجمات إلى اليابانية والصينية والكورية والإسبانية؛ ولم تُؤكَّد واجهتا الألمانية والفرنسية في الصفحات المقروءة.
+- **تقول صفحة الخصوصية إن شيئًا مما تمليه أو تقرؤه لا يُرسل إلى أي مكان، وإن التطبيق بلا حساب ولا تحليلات ولا تقارير أعطال.** ويظل الإنترنت مستخدمًا في جوانب أخرى: تنزيلات من PyPI وHugging Face، ومن GitHub إن لم يكن لدى Mac بيئة Python؛ وتفعيل ترخيص يرسل مفتاح الترخيص واسم جهاز Mac إلى خادم المطوّر نف
+- هو منتج مدفوع ومملوك: $39 لمرة واحدة، وترخيص واحد لما يصل إلى ثلاثة أجهزة Mac، وتجربة 14 يومًا، واسترداد خلال 30 يومًا. وتدرج صفحة الشراء التي قُرئت في 22 ديسمبر 2026 أيضًا سعرًا لنهاية العام هو $27.30 بدلًا من $39 حتى 31 ديسمبر، دون ذكر السنة؛ ولم تعد رموز الإطلاق وBlack Friday السابقة مدرجة. فراجع
+- السعر المعلن $39؛ و$27.30 حتى 31 ديسمبر.
+- يمكن لـ Obsidian وصفحات الويب وملحق المتصفح إرسال النص.
+- الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026.
+- قدّم مطوّر Univocal الملاحظة التالية. تُعرض بوصفها كلماته هو، لا تقييمًا تحريريًا مستقلًا من PromptQuorum؛ لم يتحقق PromptQuorum من هذه الادعاءات ولم يختبر إضافة Safari التي قال المطوّر في نوفمبر 2026 إنها لم تصدر بعد:
+- بماذا يختلف Univocal عن الإملاء وقراءة التحديد المدمجين في macOS؟
+- تصف صفحتا دعم Apple اللتان قُرئتا في 22 ديسمبر 2026 الميزتين بوصفهما مدمجتين في macOS: الإملاء في إعدادات لوحة المفاتيح، وقراءة التحديد ضمن إمكانية الوصول، والاختصار الافتراضي Option-Esc. وكلتاهما مجانية. أما Univocal فتطبيق مدفوع منفصل، ولم تقارن PromptQuorum جودة الأسلوبين.
+- هل يستطيع Univocal تفريغ ملفات صوتية أو اجتماعات؟
+- تصف الصفحات التي قُرئت في 22 ديسمبر 2026 الإملاء المباشر في التطبيق النشط وقراءة النص بصوت عالٍ، ولا تصف تفريغ الملفات أو الاجتماعات. أما MacWhisper في الجدول أعلاه فمصمم للملفات والاجتماعات أولًا.
+- [سجل التغييرات](https://univocalapp.com/changelog/) — تاريخ الإصدارات؛ الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026، قُرئ في 22 ديسمبر 2026.
+- [دعم Apple: الإملاء على Mac](https://support.apple.com/ar-sa/guide/mac-help/mh40584/mac) و[قراءة التحديد](https://support.apple.com/ar-sa/guide/mac-help/mh27448/mac) — الميزتان المدمجتان في macOS، قُرئتا في 22 ديسمبر 2026.
+- **Univocal은 선택한 텍스트를 읽어 주고 받아쓰기를 입력해 주는 소스 코드가 공개되지 않은 Mac 앱이며, 개발사는 두 기능 모두 사용자의 Apple silicon Mac에서 실행되고 어디로도 전송되지 않는다고 밝힙니다.** 14일 무료 체험 이후 $39 일회성 결제이며 구독은 없습니다. 변경 내역의 최신 릴리스는 2026년 12월 19일의 버전 0.3.41입니다. 이 리뷰는 2026년 12월 22일에 읽은 개발사의 공개 웹사이트, 변경 내역, 개인정보 처리방침에 근거하며, 직접 진행한 첫 세션은 링크된 직접 테스트에 있습니
+- 가격: $39 일회성이며, 라이선스 하나로 Mac 최대 3대에서 쓸 수 있습니다. 카드나 계정 없는 14일 체험과 30일 환불이 있습니다. 2026년 12월 22일에 읽은 구매 페이지는 12월 31일까지 연말 할인가 $27.30을 안내합니다.
+- Univocal Connect를 통해 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 연동과 Chromium 브라우저 확장 프로그램이 안내되어 있습니다.
+- 가격: 14일 체험 이후 $39 일회성이며, 구매 페이지는 12월 31일까지 기간 한정 연말 할인가 $27.30을 안내합니다(2026년 12월 22일에 읽음).
+- 유지보수: 변경 내역의 최신 버전 0.3.41은 2026년 12월 19일자이며, 2026년 7월 29일의 0.3.0 이후 릴리스가 이어지고 있습니다.
+- 배포사는 NarNar Labs LLC입니다. 개발사의 페이지에는 창업자, 소재 국가, 우편 주소가 나와 있지 않고 지원 이메일만 있습니다. 이 리뷰는 출처에 나열된 페이지에 근거합니다. PromptQuorum은 24 GB M4 Pro Mac에서 버전 0.3.33으로 직접 진행한 세션도 한 번 가졌으며(관련 읽을거리 참조), 이는 완전한 평가가 아닌 첫인상입니다. 그 이후 출시된 버전은 해당 세션에 포함되지 않았습니다. 영어, 프랑스어, 독일어 받아쓰기는 작동했고 선택한 텍스트 읽어주기는 시작되지 않았습니다. 따라서 음성 품질, 정확
+- **32개 언어, 한국어 예시.** 읽어주기와 받아쓰기가 같은 언어 목록을 쓰며, 변경 내역(2026년 12월 22일에 읽음)에는 한국어에 해당하는 항목이 여럿 있습니다. 버전 0.3.16은 한국어와 영어를 한 음성으로 읽고, 0.3.28은 한국어 날짜와 시간을 숫자로 적으며, 0.3.36은 영어 위주 문장 속 한국어 음성을 개선했습니다. 개인정보 처리방침에 따르면 한국어 읽어주기 모델은 약 400 MB를 추가로 내려받습니다.
+- **웹 페이지 읽기.** 변경 내역에 따르면 버전 0.3.34에서 Safari 읽기가, 0.3.35에서 읽기 단축키로 웹 페이지 읽기가, 0.3.38에서 더 많은 브라우저 지원이 추가되었습니다. 같은 항목에는 Zotero 플러그인과 PreviewMD를 설정에서 받는 기능도 있습니다.
+- **Univocal Connect.** 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 연동과 Chrome, Edge, Brave, Vivaldi, Arc용 읽어주기 확장 프로그램이 안내되어 있습니다.
+- **기록.** 변경 내역(버전 0.3.27)에는 최근 받아쓰기와 읽어주기가 목록으로 나타난다고 적혀 있으며, 개수는 확인하지 못했습니다.
+- **인터페이스 언어.** 변경 내역(버전 0.3.22)에는 일본어, 중국어, 한국어, 스페인어 번역이 나와 있습니다. 독일어와 프랑스어 인터페이스는 읽은 페이지에서 확인하지 못했습니다.
+- **개인정보 처리방침에 따르면 받아쓴 내용이나 읽은 텍스트는 어디로도 전송되지 않으며, 앱에는 계정, 분석, 충돌 보고가 없습니다.** 그래도 다른 부분에서는 인터넷이 관여합니다. PyPI, Hugging Face, 그리고 Mac에 Python이 없을 경우 GitHub에서의 다운로드, 라이선스 키와 Mac의 이름을 개발사 서버 univocalapp.com으로 보내는 라이선스 활성화(체험 중에는 확인 없음), 개발사 사이트에 대한 매일의 업데이트 확인이 그렇습니다. 개인정보 처리방침에 따르면 인식되지 않는 키는 2027년 3월 31일
+- 유료 독점 제품입니다. $39 일회성이며 라이선스 하나로 Mac 최대 3대에서 쓸 수 있고, 14일 체험과 30일 환불이 있습니다. 2026년 12월 22일에 읽은 구매 페이지에는 12월 31일까지 $39 대신 $27.30으로 안내하는 연말 할인 코드가 나와 있으며, 연도는 적혀 있지 않습니다. 이전의 출시 기념 코드와 블랙 프라이데이 코드는 더 이상 나와 있지 않습니다. 구매 시점의 가격은 해당 페이지를 참고하십시오. 개발사가 자사 사이트에서 다른 앱과 비교한 내용은 개발사의 주장이며 여기서는 검증하지 않았습니다.
+- 정가 $39, 연말 할인가 $27.30은 12월 31일까지.
+- 버전 0.3.41이 2026년 12월 19일에 출시되었습니다.
+- Univocal 개발자가 아래 글을 보내 왔습니다. 개발자 본인의 말로 소개하는 것이며 PromptQuorum의 독립적인 편집 평가가 아닙니다. PromptQuorum은 이 내용을 검증하지 않았고, 개발자가 2026년 11월에 아직 출시하지 않았다고 밝힌 Safari 확장 프로그램도 테스트하지 않았습니다.
+- Univocal은 macOS 기본 받아쓰기와 선택 항목 읽기와 무엇이 다릅니까?
+- Apple 지원 페이지(2026년 12월 22일에 읽음)에 따르면 macOS는 키보드 설정의 받아쓰기와, 손쉬운 사용에서 켜는 선택 항목 읽기(기본 단축키 Option-Esc)를 기본으로 제공합니다. 두 기능 모두 무료입니다. Univocal은 별도로 구매하는 앱이며, PromptQuorum은 두 방식의 품질을 비교하지 않았습니다.
+- Univocal로 오디오 파일이나 회의를 전사할 수 있습니까?
+- 2026년 12월 22일에 읽은 페이지는 사용 중인 앱에 입력하는 실시간 받아쓰기와 텍스트 읽어주기를 설명하며, 파일이나 회의 전사 기능은 나와 있지 않습니다. 파일과 회의가 중심인 앱은 위 표의 MacWhisper입니다.
+- [변경 내역](https://univocalapp.com/changelog/) — 버전 기록, 2026년 12월 19일자 버전 0.3.41(2026년 12월 22일에 읽음).
+- [Apple: Mac에서 받아쓰기](https://support.apple.com/ko-kr/guide/mac-help/mh40584/mac) 및 [선택 항목 읽기](https://support.apple.com/ko-kr/guide/mac-help/mh27448/mac) — macOS 기본 기능(2026년 12월 22일에 읽음).
+
+## 2026-12-22 (vs origin/main)
+- Univocal review: Mac read-aloud and dictation app that runs on your Mac, per its maker. $39 once after a 14-day trial, Apple silicon only. Test linked.
+- **Univocal is a Mac app with no published source code that reads selected text aloud and types your dictation, and its maker says both run on your own Apple silicon Mac with nothing sent anywhere.** It costs $39 once after a 14-day free trial, with no subscription. The changelog lists version 0.3.41
+- Pricing: $39 once, one licence for up to three Macs, a 14-day trial without card or account, and a 30-day refund. The purchase page, read on 22 December 2026, lists a holiday price of $27.30 until 31 December.
+- Univocal Connect lets other local apps send text for reading; an Obsidian connection and a Chromium browser extension are listed.
+- Price: $39 once with a 14-day trial; the purchase page lists a holiday price of $27.30 until 31 December (read on 22 December 2026).
+- Maintenance: the changelog lists version 0.3.41 on 19 December 2026, with releases since 0.3.0 on 29 July 2026.
+- It is published by NarNar Labs LLC. The maker\'s pages do not name a founder, a country or a postal address, only a support email. This review rests on the pages listed under Sources; PromptQuorum also ran one first-hand session on a 24 GB M4 Pro Mac with version 0.3.33 (see Related Reading), a firs
+- **Web pages.** The changelog lists reading from Safari (0.3.34), reading web pages with the read shortcut (0.3.35) and more supported browsers (0.3.38); it also lists a Zotero plugin and PreviewMD as downloads from Settings (0.3.34).
+- **Univocal Connect.** Other local apps can send text to be read; an Obsidian connection and a read-aloud extension for Chrome, Edge, Brave, Vivaldi and Arc are listed.
+- **History.** The changelog (0.3.27) lists recent dictations and reads in the app; the number of entries kept was not confirmed.
+- **Interface languages.** The changelog (0.3.22) lists Japanese, Chinese, Korean and Spanish translations of the app; German and French interfaces were not confirmed on the pages read.
+- **The privacy page says nothing you dictate or read is sent anywhere, and that the app has no account, no analytics and no crash reporting.** The internet is still involved elsewhere: downloads from PyPI, Hugging Face and, if the Mac has no Python, GitHub; licence activation that sends the licence k
+- It is a paid, proprietary product: $39 once, one licence for up to three Macs, a 14-day trial and a 30-day refund. The purchase page, read on 22 December 2026, also lists a holiday price of $27.30 instead of $39 until 31 December, without naming the year; the earlier launch and Black Friday codes ar
+- List price $39; holiday price $27.30 until 31 December.
+- Obsidian, web pages and a browser extension can send text.
+- Version 0.3.41 is dated 19 December 2026.
+- The maker of Univocal supplied the note below. It is presented as the maker\'s own words, not as PromptQuorum\'s independent editorial assessment; PromptQuorum has not verified these claims and did not test the Safari extension, which the maker described as not yet released in November 2026:
+- How does Univocal differ from macOS Dictation and Speak Selection?
+- Apple\'s support pages, read on 22 December 2026, describe both as built into macOS: Dictation in Keyboard settings, and Speak Selection under Accessibility with Option-Esc as the default shortcut. Both are free. Univocal is a separate paid app, and PromptQuorum did not compare the quality of the tw
+- Can Univocal transcribe audio files or meetings?
+- The pages read on 22 December 2026 describe live dictation into the active app and reading text aloud; they do not describe file or meeting transcription. MacWhisper, in the table above, is built for files and meetings first.
+- [Changelog](https://univocalapp.com/changelog/) — version history; version 0.3.41 dated 19 December 2026, read on 22 December 2026.
+- [Apple Support: Dictation on Mac](https://support.apple.com/guide/mac-help/mh40584/mac) and [Speak Selection](https://support.apple.com/guide/mac-help/mh27448/mac) — the built-in macOS features, read on 22 December 2026.
+- **Univocal ist eine Mac-App ohne veröffentlichten Quellcode, die markierten Text laut vorliest und Ihr Diktat tippt; laut Hersteller laufen beide Funktionen auf Ihrem eigenen Apple-silicon-Mac, ohne dass etwas irgendwohin gesendet wird.** Sie kostet nach 14 Tagen kostenloser Testphase einmalig 39 $,
+- Preise: einmalig 39 $, eine Lizenz für bis zu drei Macs, 14 Tage Testphase ohne Karte und ohne Konto sowie 30 Tage Rückgaberecht. Die Kaufseite, gelesen am 22. Dezember 2026, nennt bis 31. Dezember einen Aktionspreis von 27,30 $.
+- Univocal Connect lässt andere lokale Apps Text zum Vorlesen senden; eine Obsidian-Anbindung und eine Browser-Erweiterung für Chromium sind aufgeführt.
+- Preis: einmalig 39 $ mit 14 Tagen Testphase; die Kaufseite nennt bis 31. Dezember einen Aktionspreis von 27,30 $ (gelesen am 22. Dezember 2026).
+- Pflege: Das Änderungsprotokoll nennt Version 0.3.41 vom 19. Dezember 2026, mit Veröffentlichungen seit 0.3.0 am 29. Juli 2026.
+- Veröffentlicht wird die App von NarNar Labs LLC. Die Seiten des Herstellers nennen weder einen Gründer noch ein Land oder eine Postanschrift, nur eine Support-E-Mail-Adresse. Diese Rezension stützt sich auf die unter Quellen aufgeführten Seiten; PromptQuorum hat außerdem eine Sitzung aus erster Hand
+- **Webseiten.** Das Änderungsprotokoll nennt Vorlesen aus Safari (0.3.34), das Vorlesen von Webseiten mit dem Vorlese-Kürzel (0.3.35) und mehr unterstützte Browser (0.3.38); außerdem ein Zotero-Plugin und PreviewMD als Downloads in den Einstellungen (0.3.34).
+- **Univocal Connect.** Andere lokale Apps können Text zum Vorlesen senden; eine Obsidian-Anbindung und eine Vorlese-Erweiterung für Chrome, Edge, Brave, Vivaldi und Arc sind aufgeführt.
+- **Verlauf.** Das Änderungsprotokoll (0.3.27) nennt zuletzt diktierte und vorgelesene Texte in der App; wie viele Einträge gespeichert werden, wurde nicht bestätigt.
+- **Oberflächensprachen.** Das Änderungsprotokoll (0.3.22) nennt Übersetzungen der App ins Japanische, Chinesische, Koreanische und Spanische; deutsche und französische Oberflächen wurden auf den gelesenen Seiten nicht bestätigt.
+- **Die Datenschutzerklärung sagt, nichts, was Sie diktieren oder vorlesen lassen, werde irgendwohin gesendet, und die App habe kein Konto, keine Analyse und keine Absturzberichte.** Das Internet ist dennoch an anderer Stelle beteiligt: Downloads von PyPI, Hugging Face und, falls der Mac kein Python h
+- Es ist ein kostenpflichtiges, proprietäres Produkt: einmalig 39 $, eine Lizenz für bis zu drei Macs, 14 Tage Testphase und 30 Tage Rückgaberecht. Die Kaufseite, gelesen am 22. Dezember 2026, nennt außerdem bis 31. Dezember einen Aktionspreis von 27,30 $ statt 39 $, ohne das Jahr zu nennen; die frühe
+- Listenpreis 39 $; Aktionspreis 27,30 $ bis 31. Dezember.
+- Obsidian, Webseiten und eine Browser-Erweiterung können Text senden.
+- Version 0.3.41 trägt das Datum 19. Dezember 2026.
+- Der Entwickler von Univocal hat die folgende Notiz geliefert. Sie wird als seine eigenen Worte wiedergegeben, nicht als unabhängige redaktionelle Einschätzung von PromptQuorum; PromptQuorum hat diese Angaben nicht überprüft und die Safari-Erweiterung, die laut Entwickler im November 2026 noch nicht 
+- Worin unterscheidet sich Univocal vom Diktieren und Sprechen von Auswahl in macOS?
+- Die Support-Seiten von Apple, gelesen am 22. Dezember 2026, beschreiben beide Funktionen als Teil von macOS: Diktieren in den Tastatureinstellungen und „Auswahl sprechen“ unter Bedienungshilfen, standardmäßig mit Option-Esc. Beide sind kostenlos. Univocal ist eine eigene, kostenpflichtige App; die Q
+- Kann Univocal Audiodateien oder Meetings transkribieren?
+- Die am 22. Dezember 2026 gelesenen Seiten beschreiben Live-Diktat in die aktive App und das Vorlesen von Text, nicht aber die Transkription von Dateien oder Meetings. MacWhisper in der Tabelle oben ist zuerst für Dateien und Meetings gebaut.
+- [Änderungsprotokoll](https://univocalapp.com/changelog/) — Versionsverlauf; Version 0.3.41 vom 19. Dezember 2026, gelesen am 22. Dezember 2026.
+- [Apple Support: Diktieren am Mac](https://support.apple.com/de-de/guide/mac-help/mh40584/mac) und [Auswahl sprechen](https://support.apple.com/de-de/guide/mac-help/mh27448/mac) — die in macOS integrierten Funktionen, gelesen am 22. Dezember 2026.
+- Avis sur Univocal : lecture à voix haute et dictée sur Mac
+- Avis sur Univocal : lecture vocale et dictée Mac
+- Univocal est une application Mac payante qui remplit deux fonctions avec une seule installation : elle lit à voix haute le texte sélectionné et saisit ce que vous dictez dans l'application où se trouve le curseur. Selon son éditeur, les deux fonctions s'exécutent sur votre propre Mac Apple silicon. 
+- Avis sur Univocal : lecture à voix haute et dictée sur Mac, exécutées sur votre Mac selon l'éditeur. 39 $ une fois après 14 jours d'essai. Test lié.
+- Avis sur Univocal : une seule application Mac pour lire du texte à voix haute et dicter, traitée sur votre propre Mac selon l'éditeur. Prix, confidentialité, limites et alternatives.
+- **Univocal est une application Mac dont le code source n'est pas publié et qui lit à voix haute le texte sélectionné et saisit votre dictée ; selon son éditeur, les deux fonctions s'exécutent sur votre propre Mac Apple silicon, sans rien envoyer ailleurs.** Elle coûte 39 $ en achat unique après un e
+- Tarifs : 39 $ une fois, une licence pour jusqu'à trois Mac, un essai de 14 jours sans carte ni compte, et un remboursement sous 30 jours. La page d'achat, lue le 22 décembre 2026, indique un prix de fin d'année de 27,30 $ jusqu'au 31 décembre.
+- Univocal Connect permet à d'autres applications locales d'envoyer du texte à lire ; une connexion Obsidian et une extension pour navigateurs Chromium sont mentionnées.
+- Prix : 39 $ une fois avec un essai de 14 jours ; la page d'achat indique un prix de fin d'année de 27,30 $ jusqu'au 31 décembre (lue le 22 décembre 2026).
+- Maintenance : le journal des modifications indique la version 0.3.41 du 19 décembre 2026, avec des publications depuis la 0.3.0 du 29 juillet 2026.
+- Elle est publiée par NarNar Labs LLC. Les pages de l'éditeur ne nomment ni fondateur, ni pays, ni adresse postale, seulement une adresse e-mail d'assistance. Cet avis s'appuie sur les pages citées dans les Sources ; PromptQuorum a aussi mené une session de première main sur un Mac M4 Pro de 24 Go av
+- **Pages web.** Le journal des modifications mentionne la lecture depuis Safari (0.3.34), la lecture de pages web avec le raccourci de lecture (0.3.35) et davantage de navigateurs pris en charge (0.3.38) ; il cite aussi un plugin Zotero et PreviewMD à télécharger depuis les réglages (0.3.34).
+- **Univocal Connect.** D'autres applications locales peuvent envoyer du texte à lire ; une connexion Obsidian et une extension de lecture à voix haute pour Chrome, Edge, Brave, Vivaldi et Arc sont mentionnées.
+- **Historique.** Le journal des modifications (0.3.27) mentionne les dictées et lectures récentes dans l'application ; le nombre d'entrées conservées n'a pas été confirmé.
+- **Langues de l'interface.** Le journal des modifications (0.3.22) mentionne des traductions en japonais, chinois, coréen et espagnol ; des interfaces en allemand et en français n'ont pas été confirmées sur les pages lues.
+- **La page de confidentialité indique que rien de ce que vous dictez ou lisez n'est envoyé ailleurs, et que l'application n'a ni compte, ni analyse d'usage, ni rapport de plantage.** Internet intervient tout de même ailleurs : téléchargements depuis PyPI, Hugging Face et, si le Mac n'a pas Python, Gi
+- C'est un produit payant et propriétaire : 39 $ une fois, une licence pour jusqu'à trois Mac, un essai de 14 jours et un remboursement sous 30 jours. La page d'achat, lue le 22 décembre 2026, indique aussi un prix de fin d'année de 27,30 $ au lieu de 39 $ jusqu'au 31 décembre, sans préciser l'année ;
+- Prix public 39 $ ; 27,30 $ jusqu\'au 31 décembre.
+- Obsidian, des pages web et une extension peuvent envoyer du texte.
+- La version 0.3.41 est datée du 19 décembre 2026.
+- Le développeur d\'Univocal a fourni la note ci-dessous. Elle est présentée comme ses propres mots, et non comme l\'évaluation éditoriale indépendante de PromptQuorum ; PromptQuorum n\'a pas vérifié ces affirmations et n\'a pas testé l\'extension Safari, qui n\'était pas encore sortie en novembre 202
+- En quoi Univocal diffère-t-elle de la dictée et de la lecture de sélection de macOS ?
+- Les pages d'assistance d'Apple, lues le 22 décembre 2026, décrivent les deux fonctions comme intégrées à macOS : la dictée dans les réglages Clavier, et la lecture de la sélection dans Accessibilité, avec Option-Échap comme raccourci par défaut. Les deux sont gratuites. Univocal est une application 
+- Univocal peut-elle transcrire des fichiers audio ou des réunions ?
+- Les pages lues le 22 décembre 2026 décrivent la dictée en direct dans l'application active et la lecture de texte à voix haute, mais pas la transcription de fichiers ou de réunions. MacWhisper, dans le tableau ci-dessus, est conçue d'abord pour les fichiers et les réunions.
+- [Journal des modifications](https://univocalapp.com/changelog/) — historique des versions ; version 0.3.41 datée du 19 décembre 2026, lue le 22 décembre 2026.
+- [Assistance Apple : dictée sur Mac](https://support.apple.com/fr-fr/guide/mac-help/mh40584/mac) et [lecture de la sélection](https://support.apple.com/fr-fr/guide/mac-help/mh27448/mac) — les fonctions intégrées à macOS, lues le 22 décembre 2026.
+- [Avis sur Parrot](/fr/power-local-llm/parrot-review) — une application de lecture à voix haute hors ligne et gratuite pour trois systèmes de bureau.
+- [Avis sur Voicebox](/fr/power-local-llm/voicebox-review) — un studio vocal gratuit avec dictée et clonage de voix.
+- [Avis sur Weesper Neon Flow](/fr/power-local-llm/weesper-neon-flow-review) — dictée hors ligne payante pour Mac et Windows.
+- **Univocalは、選択したテキストを読み上げ、話した内容を入力するソースコードが公開されていないMacアプリです。開発元によると、どちらもお使いのApple Silicon搭載Mac上で動作し、外部には何も送信されません。** 14日間の無料体験後は$39の買い切りで、サブスクリプションはありません。変更履歴に載っている最新リリースは2026年12月19日のバージョン0.3.41です。このレビューは、2026年12月22日に読み取った開発元の公式サイト、変更履歴、プライバシーポリシーに基づいています。1回だけ行った実機セッションは、リンク先のハンズオンテストにあります。
+- Univocal Connectを使うと、他のローカルアプリからテキストを送って読み上げさせることができます。Obsidian連携とChromium系ブラウザ拡張機能が挙げられています。
+- 価格：14日間の体験後は$39の買い切りです。購入ページには12月31日までの年末価格$27.30も載っています（2026年12月22日に読み取った）。
+- メンテナンス：変更履歴には2026年12月19日付のバージョン0.3.41があり、2026年7月29日の0.3.0以降リリースが続いています。
+- 公開元はNarNar Labs LLCです。開発元のページには、創業者、所在国、住所の記載はなく、サポート用のメールアドレスがあるだけです。このレビューは「情報源」に挙げたページに基づいています。PromptQuorumは24 GBのM4 Pro Macでバージョン0.3.33を使い、1回だけ実機セッションも行いました（関連記事を参照）。これは最初の確認であり、完全な評価ではありません。英語、フランス語、ドイツ語の音声入力は動作しましたが、選択したテキストの読み上げは開始しませんでした。それ以降のバージョンはこのセッションに含まれていません。そのため、音声の品質、精度、速度は引き続き評価してい
+- **32言語と日本語の例。** 読み上げと音声入力は同じ言語リストを共有しています。変更履歴（2026年12月22日に読み取った）には日本語に関する項目があり、0.3.22で画面表示の日本語化、0.3.25で日本語と中国語での「Univocal」の発音改善、0.3.31で韓国語・日本語・中国語などを設定で追加しなくても認識できる場合があることが挙げられています。プライバシーポリシーによると、日本語と中国語の読み上げにはpypi.orgから言語用の追加パッケージを取得します。
+- **ウェブページ。** 変更履歴には、Safariからの読み上げ（0.3.34）、読み上げショートカットによるウェブページの読み上げ（0.3.35）、対応ブラウザの追加（0.3.38）があります。Zotero用プラグインとPreviewMDを設定から入手できる項目もあります（0.3.34）。
+- **Univocal Connect。** 他のローカルアプリからテキストを送って読み上げさせることができます。Obsidian連携とChrome、Edge、Brave、Vivaldi、Arc向けの読み上げ拡張機能が挙げられています。
+- **履歴。** 変更履歴（0.3.27）には、最近の音声入力と読み上げがアプリ内に表示されるとありますが、保存件数は確認できませんでした。
+- **インターフェースの言語。** 変更履歴（0.3.22）には、日本語、中国語、韓国語、スペイン語への対応が挙げられています。ドイツ語とフランス語は、読み取ったページでは確認できませんでした。
+- **プライバシーポリシーには、話した内容や読み上げたテキストはどこにも送信されず、アプリにはアカウント、分析、クラッシュレポートがないと記載されています。** ただし、それ以外の場面ではインターネットが使われます。PyPI、Hugging Face、MacにPythonがない場合はGitHubからのダウンロード、ライセンスキーとMacの名前を開発元自身のサーバー（univocalapp.com）へ送るライセンス認証（体験期間中は確認なし）、開発元のサイトに対する毎日のアップデート確認です。プライバシーポリシーによると、認識されないキーは2027年3月31日まで1回だけLemon Squeezy
+- 有料のプロプライエタリ製品で、$39の買い切り、1つのライセンスをMac最大3台で使え、14日間の体験と30日間の返金保証があります。2026年12月22日に読み取った購入ページには、12月31日まで$39の代わりに$27.30とする年末価格も掲載されていますが、年は記載されていません。以前のローンチ記念コードとブラックフライデー用コードは掲載されていません。購入時の価格は、ページでご確認ください。開発元が自社サイトで行っている他アプリとの比較は開発元自身の主張であり、ここでは検証していません。
+- 通常$39、年末価格$27.30は12月31日まで。
+- Obsidian、ウェブページ、ブラウザ拡張機能からテキストを送れます。
+- バージョン0.3.41は2026年12月19日付です。
+- Univocalの開発者から次のコメントが寄せられました。開発者本人の言葉としてそのまま掲載しており、PromptQuorumの独立した編集上の評価ではありません。PromptQuorumはこれらの内容を検証しておらず、開発者が2026年11月の時点でまだ公開されていないとしたSafari拡張機能も試していません。
+- UnivocalはmacOS標準の音声入力や「選択項目を読み上げる」と何が違いますか？
+- 2026年12月22日に読み取ったApple公式サポートページ（日本語版）によると、どちらもmacOSに標準搭載されています。音声入力は「キーボード」設定に、選択項目の読み上げは「アクセシビリティ」にあり、読み上げの既定ショートカットはOption-Escです。どちらも無料です。Univocalは別売の有料アプリで、PromptQuorumは両者の品質を比較していません。
+- Univocalで音声ファイルや会議を文字起こしできますか？
+- 2026年12月22日に読み取ったページには、使用中のアプリへのライブ音声入力とテキストの読み上げが説明されていますが、ファイルや会議の文字起こしは説明されていません。上の表のMacWhisperは、まずファイルと会議向けに作られています。
+- [変更履歴](https://univocalapp.com/changelog/) — バージョン履歴。バージョン0.3.41は2026年12月19日付（2026年12月22日に読み取った）。
+- [Appleサポート：Macで音声入力を使う](https://support.apple.com/ja-jp/guide/mac-help/mh40584/mac)と[選択項目を読み上げる](https://support.apple.com/ja-jp/guide/mac-help/mh27448/mac) — macOS標準の機能（2026年12月22日に読み取った）。
+- **Univocal是一款未公开源代码的Mac应用，可朗读选中的文字并输入你的口述内容，其开发者称两项功能都在你自己的Apple silicon Mac上运行，不会向任何地方发送数据。** 14天免费试用之后一次性收费$39，没有订阅。更新日志中的最新版本为2026年12月19日发布的0.3.41。本评测依据2026年12月22日读取的开发者公开官网、更新日志和隐私政策；唯一的第一手测试见所链接的实测文章。
+- Univocal Connect允许其他本地应用发送文字供其朗读；官网列出了Obsidian对接和Chromium浏览器扩展。
+- 价格：一次性$39，含14天试用；购买页面列出至12月31日的年末价$27.30（2026年12月22日读取）。
+- 维护状态：更新日志列出2026年12月19日的版本0.3.41，自2026年7月29日的0.3.0起持续发布。
+- 它由NarNar Labs LLC发布。开发者的页面没有点明创始人、国家或邮寄地址，只给出了一个支持邮箱。本评测依据“资料来源”中列出的页面；PromptQuorum另在一台24 GB的M4 Pro Mac上用版本0.3.33进行了一次第一手测试（见相关阅读），那只是初步试用，而非完整评估：英语、法语和德语听写可用，朗读所选文本未能启动。之后发布的版本不在这次测试范围内。因此这里仍不对语音质量、准确度和速度做评级。
+- **网页。** 更新日志列出了从Safari朗读（0.3.34）、用朗读快捷键朗读网页（0.3.35）以及支持更多浏览器（0.3.38）；还列出可在设置中获取的Zotero插件和PreviewMD（0.3.34）。
+- **Univocal Connect。** 其他本地应用可以发送文字供其朗读；官网列出了Obsidian对接，以及适用于Chrome、Edge、Brave、Vivaldi和Arc的朗读扩展。
+- **历史记录。** 更新日志（0.3.27）提到应用中会列出最近的听写和朗读，保存条数未能确认。
+- **界面语言。** 更新日志（0.3.22）列出日语、中文、韩语和西班牙语；德语和法语界面在所读页面上未能确认。
+- **隐私页面称，你口述或朗读的内容不会发送到任何地方，应用没有账号、没有分析、也没有崩溃报告。** 不过互联网在其他方面仍会用到：从PyPI、Hugging Face下载内容，如果Mac上没有Python，还会从GitHub下载；许可证激活，会把许可证密钥和Mac的名称发送到开发者自己的服务器（univocalapp.com），试用期间不检查；以及每天对开发者网站进行一次更新检查。据隐私页面称，无法识别的密钥在2027年3月31日前可能被发送一次到Lemon Squeezy查询，服务器无法连接时也不会把你锁在外面。只有在你点击“发送报告”时才会发送问题报告。与应用不同，官网使用了Cloudfl
+- 这是付费的专有产品：一次性$39，一个许可证最多可用于三台Mac，14天试用，30天退款。2026年12月22日读取的购买页面还列出至12月31日的年末价$27.30（原价$39），但未写明年份；此前的发布折扣码和黑色星期五折扣码已不在页面上。请在购买时查看页面上的当时价格。开发者在自己网站上对其他应用所做的比较属于开发者自己的说法，这里没有核实。
+- Univocal的开发者提供了下面这段说明。这里作为开发者本人的原话呈现，并非PromptQuorum的独立编辑评价；PromptQuorum没有验证这些说法，也没有测试开发者在2026年11月称尚未发布的Safari扩展。
+- Univocal与macOS自带的听写和朗读所选内容有什么区别？
+- 2026年12月22日读取的Apple支持页面称，这两项功能都内置于macOS：听写在“键盘”设置中，朗读所选内容在“辅助功能”中，默认快捷键为Option-Esc。两者都免费。Univocal是另外付费的应用，PromptQuorum没有比较两种方式的质量。
+- 2026年12月22日读取的页面介绍的是向当前应用实时听写和朗读文字，没有介绍文件或会议转写。上表中的MacWhisper首先面向文件和会议。
+- [更新日志](https://univocalapp.com/changelog/) — 版本历史；版本0.3.41的日期为2026年12月19日（2026年12月22日读取）。
+- [Apple支持：在Mac上听写](https://support.apple.com/zh-cn/guide/mac-help/mh40584/mac)和[朗读所选内容](https://support.apple.com/zh-cn/guide/mac-help/mh27448/mac) — macOS内置功能（2026年12月22日读取）。
+- Reseña de Univocal: lectura en voz alta y dictado que, según su fabricante, funcionan en tu Mac. 39 $ únicos tras 14 días de prueba. Prueba enlazada.
+- **Univocal es una app para Mac sin código fuente publicado que lee en voz alta el texto seleccionado y escribe tu dictado, y su fabricante afirma que ambas funciones se ejecutan en tu propio Mac con Apple silicon sin enviar nada a ningún sitio.** Cuesta 39 $ de pago único tras una prueba gratuita de
+- Precio: 39 $ únicos, una licencia para hasta tres Mac, una prueba de 14 días sin tarjeta ni cuenta y un reembolso de 30 días. La página de compra, leída el 22 de diciembre de 2026, lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre.
+- Univocal Connect permite que otras apps locales envíen texto para leerlo; se citan una conexión con Obsidian y una extensión para navegadores Chromium.
+- Precio: 39 $ únicos con una prueba de 14 días; la página de compra lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre (leída el 22 de diciembre de 2026).
+- Mantenimiento: el registro de cambios lista la versión 0.3.41 del 19 de diciembre de 2026, con publicaciones desde la 0.3.0 del 29 de julio de 2026.
+- La publica NarNar Labs LLC. Las páginas del fabricante no nombran a un fundador, un país ni una dirección postal, solo un correo de soporte. Esta reseña se basa en las páginas citadas en Fuentes; PromptQuorum también realizó una sesión de primera mano en un Mac M4 Pro con 24 GB y la versión 0.3.33 (
+- **Páginas web.** El registro de cambios lista la lectura desde Safari (0.3.34), la lectura de páginas web con el atajo de lectura (0.3.35) y más navegadores compatibles (0.3.38); también lista un plugin de Zotero y PreviewMD como descargas desde Ajustes (0.3.34).
+- **Univocal Connect.** Otras apps locales pueden enviar texto para que se lea; se citan una conexión con Obsidian y una extensión de lectura en voz alta para Chrome, Edge, Brave, Vivaldi y Arc.
+- **Historial.** El registro de cambios (0.3.27) menciona los dictados y lecturas recientes en la app; no se confirmó cuántas entradas se guardan.
+- **Idiomas de la interfaz.** El registro de cambios (0.3.22) lista traducciones al japonés, chino, coreano y español; las interfaces en alemán y francés no se confirmaron en las páginas leídas.
+- **La página de privacidad dice que nada de lo que dictas o lees se envía a ningún sitio, y que la app no tiene cuenta, ni analítica ni informes de fallos.** Internet se sigue usando en otros puntos: descargas desde PyPI, Hugging Face y, si el Mac no tiene Python, GitHub; una activación de licencia q
+- Es un producto de pago y propietario: 39 $ únicos, una licencia para hasta tres Mac, una prueba de 14 días y un reembolso de 30 días. La página de compra, leída el 22 de diciembre de 2026, también lista un precio de fin de año de 27,30 $ en lugar de 39 $ hasta el 31 de diciembre, sin indicar el año;
+- Precio de lista 39 $; 27,30 $ hasta el 31 de diciembre.
+- Obsidian, páginas web y una extensión pueden enviar texto.
+- La versión 0.3.41 lleva fecha del 19 de diciembre de 2026.
+- El desarrollador de Univocal envió la nota siguiente. Se presenta como sus propias palabras, no como la valoración editorial independiente de PromptQuorum; PromptQuorum no ha verificado estas afirmaciones ni ha probado la extensión de Safari, que según él todavía no se había publicado en noviembre d
+- ¿En qué se diferencia Univocal del dictado y de la lectura de la selección integrados en macOS?
+- Las páginas de soporte de Apple, leídas el 22 de diciembre de 2026, describen ambas funciones como integradas en macOS: el dictado en los ajustes de Teclado y la lectura de la selección en Accesibilidad, con Opción-Esc como atajo predeterminado. Ambas son gratuitas. Univocal es una app de pago apart
+- ¿Puede Univocal transcribir archivos de audio o reuniones?
+- Las páginas leídas el 22 de diciembre de 2026 describen el dictado en directo en la app activa y la lectura de texto en voz alta, pero no la transcripción de archivos o reuniones. MacWhisper, en la tabla anterior, está pensada primero para archivos y reuniones.
+- [Registro de cambios](https://univocalapp.com/changelog/) — historial de versiones; versión 0.3.41 del 19 de diciembre de 2026, leída el 22 de diciembre de 2026.
+- [Soporte de Apple: dictado en el Mac](https://support.apple.com/es-es/guide/mac-help/mh40584/mac) y [lectura de la selección](https://support.apple.com/es-es/guide/mac-help/mh27448/mac) — las funciones integradas de macOS, leídas el 22 de diciembre de 2026.
+- Análise do Univocal: leitura em voz alta e ditado no Mac, local segundo o fabricante. US$ 39 únicos após 14 dias de teste. Teste prático vinculado.
+- **O Univocal é um app para Mac sem código-fonte publicado que lê em voz alta o texto selecionado e digita o seu ditado, e o fabricante afirma que os dois funcionam no seu próprio Mac com Apple silicon, sem enviar nada para lugar nenhum.** Custa US$ 39 únicos após um teste grátis de 14 dias, sem assi
+- Preço: US$ 39 únicos, uma licença para até três Macs, teste de 14 dias sem cartão nem conta e reembolso de 30 dias. A página de compra, lida em 22 de dezembro de 2026, lista um preço de fim de ano de US$ 27,30 até 31 de dezembro.
+- O Univocal Connect permite que outros apps locais enviem texto para leitura; há uma conexão com o Obsidian e uma extensão para navegadores Chromium na lista.
+- Preço: US$ 39 únicos com teste de 14 dias; a página de compra lista um preço de fim de ano de US$ 27,30 até 31 de dezembro (lida em 22 de dezembro de 2026).
+- Manutenção: o changelog lista a versão 0.3.41 de 19 de dezembro de 2026, com lançamentos desde a 0.3.0 de 29 de julho de 2026.
+- US$ 39 únicos; teste de 14 dias
+- Ele é publicado pela NarNar Labs LLC. As páginas do fabricante não citam um fundador, um país nem um endereço postal, apenas um e-mail de suporte. Esta análise se baseia nas páginas listadas em Fontes; a PromptQuorum também fez uma sessão em primeira mão em um Mac M4 Pro de 24 GB com a versão 0.3.33
+- **Páginas da web.** O changelog lista a leitura a partir do Safari (0.3.34), a leitura de páginas da web com o atalho de leitura (0.3.35) e mais navegadores compatíveis (0.3.38); também lista um plugin do Zotero e o PreviewMD como downloads nos Ajustes (0.3.34).
+- **Univocal Connect.** Outros apps locais podem enviar texto para ser lido; há uma conexão com o Obsidian e uma extensão de leitura em voz alta para Chrome, Edge, Brave, Vivaldi e Arc na lista.
+- **Histórico.** O changelog (0.3.27) menciona os ditados e as leituras recentes no app; a quantidade de entradas guardadas não foi confirmada.
+- **Idiomas da interface.** O changelog (0.3.22) lista traduções para japonês, chinês, coreano e espanhol; as interfaces em alemão e francês não foram confirmadas nas páginas lidas.
+- **A página de privacidade diz que nada do que você dita ou lê é enviado para lugar nenhum e que o app não tem conta, análises nem relatório de falhas.** A internet ainda entra em outros pontos: downloads do PyPI, do Hugging Face e, se o Mac não tiver Python, do GitHub; uma ativação de licença que en
+- É um produto pago e proprietário: US$ 39 únicos, uma licença para até três Macs, teste de 14 dias e reembolso de 30 dias. A página de compra, lida em 22 de dezembro de 2026, também lista um preço de fim de ano de US$ 27,30 em vez de US$ 39 até 31 de dezembro, sem indicar o ano; os códigos anteriores
+- US$ 39 únicos, até três Macs, sem assinatura.
+- Preço de tabela US$ 39; US$ 27,30 até 31 de dezembro.
+- Obsidian, páginas da web e uma extensão podem enviar texto.
+- A versão 0.3.41 tem a data de 19 de dezembro de 2026.
+- US$ 39 únicos, proprietário
+- O desenvolvedor do Univocal enviou a nota abaixo. Ela é apresentada como palavras dele, não como avaliação editorial independente do PromptQuorum; o PromptQuorum não verificou essas afirmações nem testou a extensão do Safari, que, segundo ele, ainda não tinha sido lançada em novembro de 2026:
+- Em que o Univocal difere do ditado e da leitura da seleção integrados ao macOS?
+- As páginas de suporte da Apple, lidas em 22 de dezembro de 2026, descrevem as duas funções como integradas ao macOS: o ditado nos ajustes de Teclado e a leitura da seleção em Acessibilidade, com Option-Esc como atalho padrão. As duas são gratuitas. O Univocal é um app pago à parte, e o PromptQuorum 
+- O Univocal transcreve arquivos de áudio ou reuniões?
+- As páginas lidas em 22 de dezembro de 2026 descrevem o ditado ao vivo no app ativo e a leitura de texto em voz alta, mas não a transcrição de arquivos ou reuniões. O MacWhisper, na tabela acima, é pensado primeiro para arquivos e reuniões.
+- [Changelog](https://univocalapp.com/changelog/) — histórico de versões; versão 0.3.41 datada de 19 de dezembro de 2026, lida em 22 de dezembro de 2026.
+- [Suporte da Apple: ditado no Mac](https://support.apple.com/pt-br/guide/mac-help/mh40584/mac) e [leitura da seleção](https://support.apple.com/pt-br/guide/mac-help/mh27448/mac) — as funções integradas do macOS, lidas em 22 de dezembro de 2026.
+- مراجعة Univocal: تطبيق قراءة صوتية وإملاء لأجهزة Mac يعمل على جهازك بحسب مطوّره. $39 لمرة واحدة بعد تجربة 14 يومًا. الاختبار العملي مرتبط.
+- **Univocal تطبيق لأجهزة Mac دون شيفرة مصدرية منشورة يقرأ النص المحدد بصوت مسموع ويكتب ما تمليه، ويقول مطوّره إن الوظيفتين تعملان على جهاز Mac لديك بمعالج Apple silicon دون إرسال أي شيء إلى أي جهة.** يكلّف $39 لمرة واحدة بعد تجربة مجانية لمدة 14 يومًا، دون اشتراك. ويذكر سجل التغييرات أن أحدث إصدار هو
+- الأسعار: $39 لمرة واحدة، وترخيص واحد لما يصل إلى ثلاثة أجهزة Mac، وتجربة 14 يومًا دون بطاقة أو حساب، واسترداد خلال 30 يومًا. وتدرج صفحة الشراء التي قُرئت في 22 ديسمبر 2026 سعرًا لنهاية العام هو $27.30 حتى 31 ديسمبر.
+- يتيح Univocal Connect لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر وصلة مع Obsidian وملحق لمتصفحات Chromium.
+- السعر: $39 لمرة واحدة مع تجربة لمدة 14 يومًا؛ وتدرج صفحة الشراء سعرًا لنهاية العام هو $27.30 حتى 31 ديسمبر (قُرئت في 22 ديسمبر 2026).
+- الصيانة: يذكر سجل التغييرات الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026، مع إصدارات متتالية منذ 0.3.0 في 29 يوليو 2026.
+- تنشره NarNar Labs LLC. ولا تذكر صفحات المطوّر مؤسسًا ولا بلدًا ولا عنوانًا بريديًا، بل بريدًا إلكترونيًا للدعم فقط. تعتمد هذه المراجعة على الصفحات المدرجة تحت «المصادر»؛ وأجرت PromptQuorum أيضًا جلسة واحدة مباشرة على جهاز Mac M4 Pro بذاكرة 24 GB بالإصدار 0.3.33 (انظر «قراءات ذات صلة»)، وكانت نظرة أو
+- **صفحات الويب.** يذكر سجل التغييرات القراءة من Safari (0.3.34)، وقراءة صفحات الويب باختصار القراءة (0.3.35)، ودعم متصفحات أكثر (0.3.38)؛ كما يذكر إضافة Zotero وPreviewMD للتنزيل من الإعدادات (0.3.34).
+- **Univocal Connect.** يمكن لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر وصلة مع Obsidian وملحق قراءة صوتية لمتصفحات Chrome وEdge وBrave وVivaldi وArc.
+- **السجل.** يذكر سجل التغييرات (0.3.27) عمليات الإملاء والقراءة الأخيرة في التطبيق؛ ولم يُتأكد من عدد الإدخالات المحفوظة.
+- **لغات الواجهة.** يذكر سجل التغييرات (0.3.22) ترجمات إلى اليابانية والصينية والكورية والإسبانية؛ ولم تُؤكَّد واجهتا الألمانية والفرنسية في الصفحات المقروءة.
+- **تقول صفحة الخصوصية إن شيئًا مما تمليه أو تقرؤه لا يُرسل إلى أي مكان، وإن التطبيق بلا حساب ولا تحليلات ولا تقارير أعطال.** ويظل الإنترنت مستخدمًا في جوانب أخرى: تنزيلات من PyPI وHugging Face، ومن GitHub إن لم يكن لدى Mac بيئة Python؛ وتفعيل ترخيص يرسل مفتاح الترخيص واسم جهاز Mac إلى خادم المطوّر نف
+- هو منتج مدفوع ومملوك: $39 لمرة واحدة، وترخيص واحد لما يصل إلى ثلاثة أجهزة Mac، وتجربة 14 يومًا، واسترداد خلال 30 يومًا. وتدرج صفحة الشراء التي قُرئت في 22 ديسمبر 2026 أيضًا سعرًا لنهاية العام هو $27.30 بدلًا من $39 حتى 31 ديسمبر، دون ذكر السنة؛ ولم تعد رموز الإطلاق وBlack Friday السابقة مدرجة. فراجع
+- السعر المعلن $39؛ و$27.30 حتى 31 ديسمبر.
+- يمكن لـ Obsidian وصفحات الويب وملحق المتصفح إرسال النص.
+- الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026.
+- قدّم مطوّر Univocal الملاحظة التالية. تُعرض بوصفها كلماته هو، لا تقييمًا تحريريًا مستقلًا من PromptQuorum؛ لم يتحقق PromptQuorum من هذه الادعاءات ولم يختبر إضافة Safari التي قال المطوّر في نوفمبر 2026 إنها لم تصدر بعد:
+- بماذا يختلف Univocal عن الإملاء وقراءة التحديد المدمجين في macOS؟
+- تصف صفحتا دعم Apple اللتان قُرئتا في 22 ديسمبر 2026 الميزتين بوصفهما مدمجتين في macOS: الإملاء في إعدادات لوحة المفاتيح، وقراءة التحديد ضمن إمكانية الوصول، والاختصار الافتراضي Option-Esc. وكلتاهما مجانية. أما Univocal فتطبيق مدفوع منفصل، ولم تقارن PromptQuorum جودة الأسلوبين.
+- هل يستطيع Univocal تفريغ ملفات صوتية أو اجتماعات؟
+- تصف الصفحات التي قُرئت في 22 ديسمبر 2026 الإملاء المباشر في التطبيق النشط وقراءة النص بصوت عالٍ، ولا تصف تفريغ الملفات أو الاجتماعات. أما MacWhisper في الجدول أعلاه فمصمم للملفات والاجتماعات أولًا.
+- [سجل التغييرات](https://univocalapp.com/changelog/) — تاريخ الإصدارات؛ الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026، قُرئ في 22 ديسمبر 2026.
+- [دعم Apple: الإملاء على Mac](https://support.apple.com/ar-sa/guide/mac-help/mh40584/mac) و[قراءة التحديد](https://support.apple.com/ar-sa/guide/mac-help/mh27448/mac) — الميزتان المدمجتان في macOS، قُرئتا في 22 ديسمبر 2026.
+- **Univocal은 선택한 텍스트를 읽어 주고 받아쓰기를 입력해 주는 소스 코드가 공개되지 않은 Mac 앱이며, 개발사는 두 기능 모두 사용자의 Apple silicon Mac에서 실행되고 어디로도 전송되지 않는다고 밝힙니다.** 14일 무료 체험 이후 $39 일회성 결제이며 구독은 없습니다. 변경 내역의 최신 릴리스는 2026년 12월 19일의 버전 0.3.41입니다. 이 리뷰는 2026년 12월 22일에 읽은 개발사의 공개 웹사이트, 변경 내역, 개인정보 처리방침에 근거하며, 직접 진행한 첫 세션은 링크된 직접 테스트에 있습니
+- 가격: $39 일회성이며, 라이선스 하나로 Mac 최대 3대에서 쓸 수 있습니다. 카드나 계정 없는 14일 체험과 30일 환불이 있습니다. 2026년 12월 22일에 읽은 구매 페이지는 12월 31일까지 연말 할인가 $27.30을 안내합니다.
+- Univocal Connect를 통해 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 연동과 Chromium 브라우저 확장 프로그램이 안내되어 있습니다.
+- 가격: 14일 체험 이후 $39 일회성이며, 구매 페이지는 12월 31일까지 기간 한정 연말 할인가 $27.30을 안내합니다(2026년 12월 22일에 읽음).
+- 유지보수: 변경 내역의 최신 버전 0.3.41은 2026년 12월 19일자이며, 2026년 7월 29일의 0.3.0 이후 릴리스가 이어지고 있습니다.
+- 배포사는 NarNar Labs LLC입니다. 개발사의 페이지에는 창업자, 소재 국가, 우편 주소가 나와 있지 않고 지원 이메일만 있습니다. 이 리뷰는 출처에 나열된 페이지에 근거합니다. PromptQuorum은 24 GB M4 Pro Mac에서 버전 0.3.33으로 직접 진행한 세션도 한 번 가졌으며(관련 읽을거리 참조), 이는 완전한 평가가 아닌 첫인상입니다. 그 이후 출시된 버전은 해당 세션에 포함되지 않았습니다. 영어, 프랑스어, 독일어 받아쓰기는 작동했고 선택한 텍스트 읽어주기는 시작되지 않았습니다. 따라서 음성 품질, 정확
+- **32개 언어, 한국어 예시.** 읽어주기와 받아쓰기가 같은 언어 목록을 쓰며, 변경 내역(2026년 12월 22일에 읽음)에는 한국어에 해당하는 항목이 여럿 있습니다. 버전 0.3.16은 한국어와 영어를 한 음성으로 읽고, 0.3.28은 한국어 날짜와 시간을 숫자로 적으며, 0.3.36은 영어 위주 문장 속 한국어 음성을 개선했습니다. 개인정보 처리방침에 따르면 한국어 읽어주기 모델은 약 400 MB를 추가로 내려받습니다.
+- **웹 페이지 읽기.** 변경 내역에 따르면 버전 0.3.34에서 Safari 읽기가, 0.3.35에서 읽기 단축키로 웹 페이지 읽기가, 0.3.38에서 더 많은 브라우저 지원이 추가되었습니다. 같은 항목에는 Zotero 플러그인과 PreviewMD를 설정에서 받는 기능도 있습니다.
+- **Univocal Connect.** 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 연동과 Chrome, Edge, Brave, Vivaldi, Arc용 읽어주기 확장 프로그램이 안내되어 있습니다.
+- **기록.** 변경 내역(버전 0.3.27)에는 최근 받아쓰기와 읽어주기가 목록으로 나타난다고 적혀 있으며, 개수는 확인하지 못했습니다.
+- **인터페이스 언어.** 변경 내역(버전 0.3.22)에는 일본어, 중국어, 한국어, 스페인어 번역이 나와 있습니다. 독일어와 프랑스어 인터페이스는 읽은 페이지에서 확인하지 못했습니다.
+- **개인정보 처리방침에 따르면 받아쓴 내용이나 읽은 텍스트는 어디로도 전송되지 않으며, 앱에는 계정, 분석, 충돌 보고가 없습니다.** 그래도 다른 부분에서는 인터넷이 관여합니다. PyPI, Hugging Face, 그리고 Mac에 Python이 없을 경우 GitHub에서의 다운로드, 라이선스 키와 Mac의 이름을 개발사 서버 univocalapp.com으로 보내는 라이선스 활성화(체험 중에는 확인 없음), 개발사 사이트에 대한 매일의 업데이트 확인이 그렇습니다. 개인정보 처리방침에 따르면 인식되지 않는 키는 2027년 3월 31일
+- 유료 독점 제품입니다. $39 일회성이며 라이선스 하나로 Mac 최대 3대에서 쓸 수 있고, 14일 체험과 30일 환불이 있습니다. 2026년 12월 22일에 읽은 구매 페이지에는 12월 31일까지 $39 대신 $27.30으로 안내하는 연말 할인 코드가 나와 있으며, 연도는 적혀 있지 않습니다. 이전의 출시 기념 코드와 블랙 프라이데이 코드는 더 이상 나와 있지 않습니다. 구매 시점의 가격은 해당 페이지를 참고하십시오. 개발사가 자사 사이트에서 다른 앱과 비교한 내용은 개발사의 주장이며 여기서는 검증하지 않았습니다.
+- 정가 $39, 연말 할인가 $27.30은 12월 31일까지.
+- 버전 0.3.41이 2026년 12월 19일에 출시되었습니다.
+- Univocal 개발자가 아래 글을 보내 왔습니다. 개발자 본인의 말로 소개하는 것이며 PromptQuorum의 독립적인 편집 평가가 아닙니다. PromptQuorum은 이 내용을 검증하지 않았고, 개발자가 2026년 11월에 아직 출시하지 않았다고 밝힌 Safari 확장 프로그램도 테스트하지 않았습니다.
+- Univocal은 macOS 기본 받아쓰기와 선택 항목 읽기와 무엇이 다릅니까?
+- Apple 지원 페이지(2026년 12월 22일에 읽음)에 따르면 macOS는 키보드 설정의 받아쓰기와, 손쉬운 사용에서 켜는 선택 항목 읽기(기본 단축키 Option-Esc)를 기본으로 제공합니다. 두 기능 모두 무료입니다. Univocal은 별도로 구매하는 앱이며, PromptQuorum은 두 방식의 품질을 비교하지 않았습니다.
+- Univocal로 오디오 파일이나 회의를 전사할 수 있습니까?
+- 2026년 12월 22일에 읽은 페이지는 사용 중인 앱에 입력하는 실시간 받아쓰기와 텍스트 읽어주기를 설명하며, 파일이나 회의 전사 기능은 나와 있지 않습니다. 파일과 회의가 중심인 앱은 위 표의 MacWhisper입니다.
+- [변경 내역](https://univocalapp.com/changelog/) — 버전 기록, 2026년 12월 19일자 버전 0.3.41(2026년 12월 22일에 읽음).
+- [Apple: Mac에서 받아쓰기](https://support.apple.com/ko-kr/guide/mac-help/mh40584/mac) 및 [선택 항목 읽기](https://support.apple.com/ko-kr/guide/mac-help/mh27448/mac) — macOS 기본 기능(2026년 12월 22일에 읽음).
