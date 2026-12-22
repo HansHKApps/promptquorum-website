@@ -125525,5 +125525,38 @@
       "period": "28d 2026-11-25 to 2026-12-22 (EN page)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "49114ba9-d623-4531-b299-edbc14750617",
+    "slug": "/power-local-llm/ramen-review",
+    "date": "2026-12-22T07:58:05.987Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "RAMen Review: Local AI Session Memory and Long Chats",
+        "new": "RAMen Software Review: Local AI Memory, Pricing and API"
+      },
+      {
+        "field": "metaDescription",
+        "old": "RAMen review: proprietary llama.cpp session memory for Mac, Windows and Linux, with a free plan and a claimed long-chat speedup. Install, pricing, privacy.",
+        "new": "RAMen review: llama.cpp desktop app that saves local AI chats, plus an online memory service. Pro from $1.99/month, free-plan limits, API, privacy."
+      }
+    ],
+    "reason": "Full refresh 2026-12-22: plans and prices re-verified at the maker (Pro from $1.99/month, Desktop needs Pro/Lifetime/trial, free plan excludes Desktop), title and meta reworded so they no longer promise a free plan, FAQ and sources extended in 9 locales",
+    "queries": [
+      "ramen ai",
+      "ramen software",
+      "ramen api",
+      "ramen app",
+      "ramen llama"
+    ],
+    "baseline": {
+      "position": 8.55,
+      "impressions": 269,
+      "clicks": 3,
+      "ctr": 0.011152416356877323,
+      "period": "28d 2026-11-25 to 2026-12-22 (EN page)"
+    },
+    "deployedAt": null
   }
 ]
