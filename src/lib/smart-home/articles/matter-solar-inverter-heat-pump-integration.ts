@@ -193,7 +193,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Local Smart Home Energy Management](/smart-home/local-smart-home-energy-management-2027) — the overview this article narrows into',
+          '[Local Smart Home Energy Management](/smart-home/local-smart-home-energy-management) — the overview this article narrows into',
           '[Matter 1.6 Explained: What\'s New](/smart-home/matter-1-6-explained) — the broader spec update',
           '[Matter & Local Control: An Internet-Independent Smart Home](/smart-home/matter-local-control-guide) — local commissioning fundamentals',
           '[Best Balcony Solar Microinverters](/balcony-solar/best-balcony-solar-microinverters) — current inverter hardware picks that work today',
@@ -389,7 +389,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Themen',
         items: [
-          '[Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-home-energy-management-2027) — der Überblick, in den dieser Artikel sich einordnet',
+          '[Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-home-energy-management) — der Überblick, in den dieser Artikel sich einordnet',
           '[Matter 1.6 erklärt: Was ist neu](/de/smart-home/matter-1-6-explained) — das größere Spezifikations-Update',
           '[Matter & lokale Steuerung: Ein internetunabhängiges Smart Home](/de/smart-home/matter-local-control-guide) — Grundlagen zum lokalen Anlernen',
           '[Beste Balkonsolar-Mikrowechselrichter](/de/balcony-solar/best-balcony-solar-microinverters) — aktuelle Wechselrichter-Hardware, die schon heute funktioniert',
@@ -583,7 +583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Gestion locale de l\'énergie dans la maison connectée](/fr/smart-home/local-smart-home-energy-management-2027) — la synthèse dans laquelle s\'inscrit cet article',
+          '[Gestion locale de l\'énergie dans la maison connectée](/fr/smart-home/local-smart-home-energy-management) — la synthèse dans laquelle s\'inscrit cet article',
           '[Matter 1.6 expliqué : les nouveautés](/fr/smart-home/matter-1-6-explained) — la mise à jour de spécification plus large',
           '[Matter & contrôle local : une maison connectée indépendante d\'internet](/fr/smart-home/matter-local-control-guide) — fondamentaux de l\'appairage local',
           '[Meilleurs micro-onduleurs solaires de balcon](/fr/balcony-solar/best-balcony-solar-microinverters) — choix de matériel onduleur actuel qui fonctionne dès aujourd\'hui',
@@ -782,7 +782,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[ローカルなスマートホームのエネルギー管理](/ja/smart-home/local-smart-home-energy-management-2027) — 本記事が掘り下げる概要記事',
+          '[ローカルなスマートホームのエネルギー管理](/ja/smart-home/local-smart-home-energy-management) — 本記事が掘り下げる概要記事',
           '[Matter 1.6解説：新機能](/ja/smart-home/matter-1-6-explained) — より広範な仕様アップデート',
           '[Matter＆ローカル制御：インターネット非依存のスマートホーム](/ja/smart-home/matter-local-control-guide) — ローカルペアリングの基礎',
           '[バルコニーソーラー用マイクロインバーターおすすめ](/ja/balcony-solar/best-balcony-solar-microinverters) — 今日から機能する現行インバーターハードウェアの選択肢',
@@ -976,7 +976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management-2027) — 本文所细化的概览文章',
+          '[本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management) — 本文所细化的概览文章',
           '[Matter 1.6解读：新变化](/zh/smart-home/matter-1-6-explained) — 更广泛的规范更新',
           '[Matter与本地控制：不依赖互联网的智能家居](/zh/smart-home/matter-local-control-guide) — 本地配对基础',
           '[阳台光伏微型逆变器推荐](/zh/balcony-solar/best-balcony-solar-microinverters) — 今天就能用的现行逆变器硬件选择',
@@ -1170,7 +1170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Gestión local de energía en el hogar inteligente](/es/smart-home/local-smart-home-energy-management-2027) — el resumen en el que se enfoca este artículo',
+          '[Gestión local de energía en el hogar inteligente](/es/smart-home/local-smart-home-energy-management) — el resumen en el que se enfoca este artículo',
           '[Matter 1.6 explicado: novedades](/es/smart-home/matter-1-6-explained) — la actualización de especificación más amplia',
           '[Matter y control local: un hogar inteligente independiente de internet](/es/smart-home/matter-local-control-guide) — fundamentos de emparejamiento local',
           '[Mejores microinversores solares de balcón](/es/balcony-solar/best-balcony-solar-microinverters) — elecciones de hardware de inversor actual que funcionan hoy',
@@ -1364,7 +1364,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Gestão local de energia na casa inteligente](/pt/smart-home/local-smart-home-energy-management-2027) — a visão geral que este artigo detalha',
+          '[Gestão local de energia na casa inteligente](/pt/smart-home/local-smart-home-energy-management) — a visão geral que este artigo detalha',
           '[Matter 1.6 explicado: novidades](/pt/smart-home/matter-1-6-explained) — a atualização de especificação mais ampla',
           '[Matter e controle local: uma casa inteligente independente de internet](/pt/smart-home/matter-local-control-guide) — fundamentos de pareamento local',
           '[Melhores microinversores solares de varanda](/pt/balcony-solar/best-balcony-solar-microinverters) — escolhas de hardware de inversor atual que funcionam hoje',
@@ -1558,7 +1558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management-2027) — النظرة العامة التي يتعمق فيها هذا المقال',
+          '[إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management) — النظرة العامة التي يتعمق فيها هذا المقال',
           '[شرح Matter 1.6: ما الجديد](/ar/smart-home/matter-1-6-explained) — تحديث المواصفة الأوسع',
           '[Matter والتحكم المحلي: منزل ذكي مستقل عن الإنترنت](/ar/smart-home/matter-local-control-guide) — أساسيات الإقران المحلي',
           '[أفضل عاكسات دقيقة للطاقة الشمسية للشرفة](/ar/balcony-solar/best-balcony-solar-microinverters) — خيارات عتاد العاكس الحالية التي تعمل اليوم',
@@ -1754,7 +1754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[로컬 스마트홈 에너지 관리](/ko/smart-home/local-smart-home-energy-management-2027) — 이 글이 좁혀 들어가는 개요 글',
+          '[로컬 스마트홈 에너지 관리](/ko/smart-home/local-smart-home-energy-management) — 이 글이 좁혀 들어가는 개요 글',
           '[Matter 1.6 해설: 새로운 점](/ko/smart-home/matter-1-6-explained) — 더 폭넓은 사양 업데이트',
           '[Matter와 로컬 제어: 인터넷에 독립적인 스마트홈](/ko/smart-home/matter-local-control-guide) — 로컬 페어링 기초',
           '[베스트 발코니 태양광 마이크로 인버터](/ko/balcony-solar/best-balcony-solar-microinverters) — 오늘 작동하는 현행 인버터 하드웨어 선택',

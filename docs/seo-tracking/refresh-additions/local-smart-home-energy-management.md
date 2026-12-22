@@ -1,0 +1,842 @@
+
+## 2026-12-22 (vs origin/main)
+- Local Smart Home Energy Management Setup Guide (2026)
+- Local Smart Home Energy Management Setup Guide (2026)
+- Local smart home energy management means tracking and automating solar, battery and appliance usage on hardware you control, with the Home Assistant Energy dashboard as the hub. Which parts stay on your network depends on each device and integration: some read locally over Modbus, Zigbee or a local 
+- Local smart home energy management with Home Assistant: which devices report locally, which need a vendor cloud, and how to shift loads to cheap hours.
+- Local energy management with Home Assistant: check which devices report locally, feed the Energy dashboard, automate load shifting.
+- home energy automation local
+- local remote energy monitoring
+- **Local smart home energy management has three layers: monitoring (a meter, CT clamp or smart plugs reporting to Home Assistant), the built-in Energy dashboard, and automations that shift load to cheap or solar hours.** Whether a device reports locally depends on its integration, so read its documen
+- Use the Home Assistant Energy dashboard as the hub and feed it from devices whose integration reads data locally. Home Assistant\'s documentation says you can start with a single source, such as an electricity meter, and add solar, battery, gas, water and individual devices later. Then build automat
+- Hub: the Home Assistant Energy dashboard
+- Start: one source, such as an electricity meter, per the Home Assistant docs
+- Check: each integration\'s documentation for local or cloud data flow
+- Automate: shift load to cheap-tariff or high-solar hours
+- Next: the dashboard setup guide, then inverter and heat-pump integration
+- Why Manage Energy Locally
+- Local smart home energy management feeds the Home Assistant Energy dashboard from meters, CT clamps and smart plugs and runs load-shifting automations in Home Assistant, with each device sorted by whether its data flow is local or cloud.
+- Instead of reading solar or battery data only in a manufacturer\'s phone app, you bring the numbers into Home Assistant on your own network. A meter or clamp reads the main feed and smart plugs read single appliances. Home Assistant then decides when appliances run, for example starting an EV charge
+- Use the Home Assistant Energy dashboard as the hub for grid, solar, battery, gas, water and individual devices.
+- You can start with one source: the Home Assistant docs give an electricity meter as an example.
+- Whether a device reports locally depends on its integration: the 2026.10 and 2026.11 release notes list some that work over the local network (SolarEdge Modbus, KACO, BLUETTI) and one that needs a vendor account (Sunsynk Connect).
+- Build load-shifting automations in Home Assistant; the price feeds Nord Pool, EnergyZero and Tibber are listed as Cloud Polling in the integration docs.
+- This is the overview: the dashboard setup guide, the Matter inverter and heat-pump guide and the microgrid guide cover the details.
+- **Vendor energy apps often keep your readings on the vendor\'s servers, so a local hub is a way to keep the same data on your own network.** Vattenfall\'s German-language guide to home energy management systems (8 April 2026, read on 22 December 2026) says that data from users of detailed manufactur
+- Granular power data can hint at daily routines, such as when laundry runs or an EV charges. This is PromptQuorum\'s reading of the privacy risk, not a measured finding.
+- Some vendor apps need an account or an internet connection: the [2026.10 release notes](https://www.home-assistant.io/blog/2026/10/07/release-202610/) describe the Sunsynk integration as working through a Sunsynk Connect account, and the [2026.11 notes](https://www.home-assistant.io/blog/2026/11/04/
+- Local integrations can keep delivering the data they read locally without internet: the 2026.10 notes describe SolarEdge Modbus as using the inverter\'s Modbus TCP interface with “No account, no API key, no cloud”. Automations that rely on a cloud price feed still need that feed.
+- **Start with whole-home consumption, then add the sources and appliances you want to automate; the [Home Assistant Energy docs](https://www.home-assistant.io/docs/energy/) (read on 22 December 2026) say you can begin with one source.**
+- Home Assistant groups usage into consumption, production and storage, and the docs name an electricity meter as a possible first source.
+- For grid consumption you can use a smart-meter reader, a CT clamp or a dedicated energy meter. The [solar docs](https://www.home-assistant.io/docs/energy/solar-panels/) call a dedicated energy meter the most accurate option and warn that current-only DIY clamps can misreport, because they assume vol
+- Smart-meter readers on the local network exist: the 2026.10 notes list the Theben Conexa 3.0 gateway (“No cloud needed”) and the Bitvis Power Hub, and the [Powerfox Local](https://www.home-assistant.io/integrations/powerfox_local/) docs say its local interface needs a paid powerfox PRO subscription.
+- Add energy-monitoring smart plugs on high-draw or schedulable appliances such as the EV charger, water heater, washer, dryer and dishwasher. The [individual-devices docs](https://www.home-assistant.io/docs/energy/individual-devices/) warn that devices can be double-counted without a device hierarchy
+- The dashboard works in kWh. Per the 2026.11 notes, Home Assistant now offers to derive an energy sensor when you add a device, solar panel or home consumption that only reports power; before that, the Energy docs describe the Integral helper (Riemann sum) for this.
+- PromptQuorum would skip individually monitoring low-draw always-on devices unless you plan to automate them.
+- **“Local” is a property of each integration, not of Home Assistant itself, so read the integration page before you buy or rely on a device.** The pages below were read on 22 December 2026 and can change.
+- Described as local in the 2026.10 to 2026.12 release notes: SolarEdge Modbus (“No account, no API key, no cloud”), KACO Modbus, my-PV, Bitvis Power Hub, Theben Conexa, BLUETTI Modbus (“No account, API key, or cloud connection is needed”), E3/DC and Powersensor.
+- Needing a vendor account or cloud, per the same notes: Sunsynk (Sunsynk Connect account) and Nature Remo (Nature cloud); Teslemetry for Powerwall is described as local-first with a cloud fallback.
+- Price feeds: the integration docs list [Nord Pool](https://www.home-assistant.io/integrations/nordpool/), [EnergyZero](https://www.home-assistant.io/integrations/energyzero/) and [Tibber](https://www.home-assistant.io/integrations/tibber/) as Cloud Polling. Nord Pool polls hourly, EnergyZero every 1
+- Selection criteria: [Loxone](https://www.loxone.com/int/products/energy-management/home-energy-management-system/), a HEMS vendor, lists manufacturer independence, local control and open protocols such as Modbus, OCPP and EEBUS, and says that remote access and spot prices depend on a connection.
+- Passive or active: Vattenfall\'s [HEMS guide](https://www.vattenfall.de/infowelt-energie/solar/hems) separates a passive HEMS that only records and analyses from an active one that also controls devices; decide which you need before comparing products.
+- Method: open the integration page, read its IoT class (Local Polling, Local Push or Cloud Polling), and note any account or subscription requirement.
+- **Monitoring pays off when automations move high-draw appliances to cheap or solar hours; the automations run in Home Assistant, while inputs such as prices may come from a cloud feed.**
+- Time-of-use tariffs: schedule the dishwasher, washer and EV charger in the off-peak windows your supplier publishes. The [Energy FAQ](https://www.home-assistant.io/docs/energy/faq/) says to define tariffs with the utility_meter integration, “as many tariffs as required by your utility provider”.
+- Dynamic prices: price integrations expose the current price as an entity, and the Nord Pool docs describe the dashboard option “Use an entity with current price”. EnergyZero states that its market prices include VAT but exclude energy tax and purchase costs, so compare with your contract.
+- Solar-following: start loads when production from your inverter integration passes a threshold. The solar docs describe the Solar Forecast integration (Forecast.Solar) for expected production and say you can automate on planned production.
+- Battery-aware: keep battery discharge for evening peak hours if you have storage; since Home Assistant 2026.12 the dashboard can show battery flows per direction when the battery reports them.
+- Compare the dashboard\'s totals with your meter or supplier bill before you rely on its cost figures.
+- **Home Assistant releases from 2026.3 to 2026.12 added live badges, water tracking, per-battery graphs, automatic power-to-energy conversion and per-direction battery measurement.**
+- 2026.3 (4 March 2026): a Now view with badges for real-time power, gas flow and water flow, a water Sankey chart, the Energy tab renamed Electricity, and settings split into Electricity, Gas and Water tabs ([release notes](https://www.home-assistant.io/blog/2026/03/04/release-20263/)).
+- 2026.10 (7 October 2026): the discharge of each battery shown separately in the usage graph, plus new or improved energy integrations including SolarEdge Modbus, Sunsynk, KACO Modbus, my-PV and Zonneplan; the existing Homevolt integration gained battery mode, power setpoint and grid import and expor
+- 2026.11 (4 November 2026): “From power to energy in one step”, where Home Assistant offers to create the energy sensor for devices, solar panels and home consumption that only report power, plus BLUETTI, KACO RS485 and Sofar integrations ([release notes](https://www.home-assistant.io/blog/2026/11/04
+- 2026.12 (2 December 2026): batteries measured per direction if the battery reports it, a selectable battery capacity sensor, suggested meters in Settings > Energy, combining sources of the same type, and net cost that includes credit for returned energy ([release notes](https://www.home-assistant.io
+- The 2026.12 notes also say the Home Assistant assistant can read and change Energy dashboard settings and search long-term statistics, only for administrators, and that you decide which assistant or AI app gets these tools. They state that 2026.12.2 fixes critical security vulnerabilities and ask us
+- **This article is the overview; the next three cover the specific pieces: Matter-based inverter and heat-pump integration, the Home Assistant Energy dashboard setup, and whole-home battery backup.**
+- To connect a solar inverter or heat pump as a local, Matter-controlled device rather than through a vendor cloud app, see the Matter solar inverter and heat pump integration guide.
+- For the dashboard configuration itself (adding sensors, setting up cost tracking, reading the charts), see the Home Assistant Energy dashboard setup guide.
+- To use a home battery as backup during outages, see the home energy microgrid guide.
+- If you do not have solar hardware yet, the balcony solar cluster shows what a small local setup looks like before you plan whole-home energy management around it.
+- No. The Home Assistant Energy docs list grid, solar, battery, gas, water and individual devices as separate sources and say you can start with one. Without solar, a meter or a few energy-monitoring smart plugs plus time-of-use or dynamic-price automations are still possible; any savings depend on yo
+- What does the Energy dashboard need to get started?
+- The [Energy docs](https://www.home-assistant.io/docs/energy/) say one source is enough, for example an electricity meter, and that any energy monitor, smart plug, solar inverter or utility meter that integrates with Home Assistant can feed it. A grid connection needs a consumption sensor in kWh and 
+- It can cover usage tracking and automations for the devices you connect. Billing and contract changes stay with your supplier, and some data sources need your supplier\'s smart meter or a price feed, so check what your meter and supplier provide.
+- Clamp-style sensors clip around a cable, but working inside a breaker panel is dangerous and needs the power off; use a licensed electrician if you are not trained. The Home Assistant solar docs name a dedicated energy meter as the most accurate option and warn that current-only DIY clamps can misre
+- Yes, within limits. Home Assistant can define tariffs with utility_meter and read dynamic prices from integrations such as Nord Pool, EnergyZero or Tibber, which are listed as Cloud Polling, so those automations need the price feed. Whether your supplier offers a dynamic tariff is a question for the
+- Is there a home energy management system with local control and no cloud?
+- It depends on the devices. Loxone, a HEMS vendor, lists local control and open protocols as selection criteria and says that remote access and spot prices depend on a connection. In Home Assistant, the 2026.10 and 2026.11 release notes describe SolarEdge Modbus and BLUETTI Modbus as needing no accou
+- A thermostat\'s own app reports on that device and may use the vendor\'s cloud. The Energy dashboard combines the sources you add (grid, solar, battery, gas, water, devices) in one view, and automations can act on all of them together.
+- Do smart plugs need to be local to work with this?
+- The plug needs to report into Home Assistant. A local integration (Zigbee, Z-Wave or a locally polled Wi-Fi integration) keeps working without the vendor\'s cloud API; check the integration page for its IoT class.
+- My device only reports watts. Can I use it?
+- Yes. The 2026.11 release notes say Home Assistant now offers to create the energy sensor when you add a device, solar panel or home consumption that only reports power. Before that, the Energy docs describe the Integral helper (Riemann sum) for converting power to energy.
+- What changed in the Energy dashboard in 2026?
+- 2026.3 added the Now view and a water Sankey chart, 2026.10 added per-battery discharge graphs, 2026.11 added automatic power-to-energy conversion and 2026.12 added per-direction battery measurement and suggested meters. See the [2026.3](https://www.home-assistant.io/blog/2026/03/04/release-20263/),
+- Local Smart Home Energy Management Setup Guide (2026)
+- Local smart home energy management with Home Assistant: which devices report locally, which need a vendor cloud, and how to shift loads to cheap hours.
+- No. The Home Assistant Energy docs list grid, solar, battery, gas, water and individual devices as separate sources and say you can start with one. Without solar, a meter or a few energy-monitoring smart plugs plus time-of-use or dynamic-price automations are still possible; any savings depend on yo
+- What does the Energy dashboard need to get started?
+- The Energy docs say one source is enough, for example an electricity meter, and that any energy monitor, smart plug, solar inverter or utility meter that integrates with Home Assistant can feed it. A grid connection needs a consumption sensor in kWh and optionally a return sensor, per the grid docs.
+- It can cover usage tracking and automations for the devices you connect. Billing and contract changes stay with your supplier, and some data sources need your supplier\'s smart meter or a price feed, so check what your meter and supplier provide.
+- Clamp-style sensors clip around a cable, but working inside a breaker panel is dangerous and needs the power off; use a licensed electrician if you are not trained. The Home Assistant solar docs name a dedicated energy meter as the most accurate option and warn that current-only DIY clamps can misre
+- Yes, within limits. Home Assistant can define tariffs with utility_meter and read dynamic prices from integrations such as Nord Pool, EnergyZero or Tibber, which are listed as Cloud Polling, so those automations need the price feed. Whether your supplier offers a dynamic tariff is a question for the
+- Is there a home energy management system with local control and no cloud?
+- It depends on the devices. Loxone, a HEMS vendor, lists local control and open protocols as selection criteria and says that remote access and spot prices depend on a connection. In Home Assistant, the 2026.10 and 2026.11 release notes describe SolarEdge Modbus and BLUETTI Modbus as needing no accou
+- A thermostat\'s own app reports on that device and may use the vendor\'s cloud. The Energy dashboard combines the sources you add (grid, solar, battery, gas, water, devices) in one view, and automations can act on all of them together.
+- Do smart plugs need to be local to work with this?
+- The plug needs to report into Home Assistant. A local integration (Zigbee, Z-Wave or a locally polled Wi-Fi integration) keeps working without the vendor\'s cloud API; check the integration page for its IoT class.
+- My device only reports watts. Can I use it?
+- Yes. The 2026.11 release notes say Home Assistant now offers to create the energy sensor when you add a device, solar panel or home consumption that only reports power. Before that, the Energy docs describe the Integral helper (Riemann sum) for converting power to energy.
+- What changed in the Energy dashboard in 2026?
+- 2026.3 added the Now view and a water Sankey chart, 2026.10 added per-battery discharge graphs, 2026.11 added automatic power-to-energy conversion and 2026.12 added per-direction battery measurement and suggested meters. See the 2026.3, 2026.10, 2026.11 and 2026.12 release notes.
+- Lokales Energiemanagement im Smart Home: Anleitung (2026)
+- Lokales Energiemanagement im Smart Home: Anleitung (2026)
+- Lokales Energiemanagement im Smart Home bedeutet, Solar-, Batterie- und Gerätenutzung auf Hardware zu erfassen und zu automatisieren, die Sie selbst kontrollieren, mit dem Energie-Dashboard von Home Assistant als Zentrale. Welche Teile in Ihrem Netzwerk bleiben, hängt vom jeweiligen Gerät und der In
+- Lokales Energiemanagement mit Home Assistant: Welche Geräte lokal melden, welche eine Hersteller-Cloud brauchen und wie Sie Lasten verschieben.
+- Lokales Energiemanagement mit Home Assistant: Geräte auf lokale Datenwege prüfen, Energie-Dashboard speisen, Lastverschiebung automatisieren.
+- **Lokales Energiemanagement im Smart Home hat drei Ebenen: Erfassung (Zähler, Stromwandlerzange oder Smart Plugs, die an Home Assistant melden), das eingebaute Energie-Dashboard und Automatisierungen, die Last in günstige oder solarreiche Stunden verschieben.** Ob ein Gerät lokal meldet, hängt von s
+- Nutzen Sie das Energie-Dashboard von Home Assistant als Zentrale und speisen Sie es mit Geräten, deren Integration Daten lokal liest. Laut der Dokumentation von Home Assistant können Sie mit einer einzigen Quelle beginnen, etwa einem Stromzähler, und später Solar, Batterie, Gas, Wasser und einzelne 
+- Zentrale: das Energie-Dashboard von Home Assistant
+- Start: eine Quelle, etwa ein Stromzähler, laut Home-Assistant-Dokumentation
+- Prüfen: die Dokumentation jeder Integration auf lokalen oder Cloud-Datenweg
+- Automatisieren: Last in günstige Tarif- oder solarreiche Stunden verschieben
+- Weiter: Dashboard-Einrichtungsleitfaden, dann Wechselrichter- und Wärmepumpen-Integration
+- Warum Energie lokal verwalten
+- Aktuelle Änderungen am Energie-Dashboard
+- Lokales Energiemanagement im Smart Home speist das Energie-Dashboard von Home Assistant aus Zählern, Stromwandlerzangen und Smart Plugs und führt Lastverschiebungs-Automatisierungen in Home Assistant aus, wobei jedes Gerät nach lokalem oder Cloud-Datenweg eingeordnet wird.
+- Statt Solar- oder Batteriedaten nur in der Handy-App eines Herstellers zu lesen, holen Sie die Werte in Ihrem eigenen Netzwerk in Home Assistant. Ein Zähler oder eine Zange liest den Hauptzuleiter, Smart Plugs lesen einzelne Geräte. Home Assistant entscheidet dann, wann Geräte laufen, etwa ein E-Aut
+- Nutzen Sie das Energie-Dashboard von Home Assistant als Zentrale für Netz, Solar, Batterie, Gas, Wasser und einzelne Geräte.
+- Sie können mit einer Quelle starten: Die Home-Assistant-Dokumentation nennt einen Stromzähler als Beispiel.
+- Ob ein Gerät lokal meldet, hängt von seiner Integration ab: Die Release Notes 2026.10 und 2026.11 nennen einige mit lokalem Netzwerkzugriff (SolarEdge Modbus, KACO, BLUETTI) und eine mit Herstellerkonto (Sunsynk Connect).
+- Bauen Sie Lastverschiebungs-Automatisierungen in Home Assistant; die Preisfeeds Nord Pool, EnergyZero und Tibber sind in der Integrationsdokumentation als Cloud Polling aufgeführt.
+- Dies ist die Übersicht: Der Dashboard-Einrichtungsleitfaden, der Matter-Wechselrichter- und Wärmepumpen-Leitfaden und der Microgrid-Leitfaden behandeln die Details.
+- **Hersteller-Energie-Apps halten Ihre Messwerte oft auf den Servern des Herstellers; eine lokale Zentrale ist ein Weg, dieselben Daten im eigenen Netzwerk zu behalten.** Der Vattenfall-Leitfaden zu Home-Energy-Management-Systemen (8. April 2026, gelesen am 22. Dezember 2026) schreibt, dass bei detai
+- Detaillierte Leistungsdaten können Tagesroutinen erahnen lassen, etwa wann die Wäsche läuft oder ein E-Auto lädt. Das ist die Einschätzung von PromptQuorum zum Datenschutzrisiko, kein gemessener Befund.
+- Manche Hersteller-Apps brauchen ein Konto oder eine Internetverbindung: Die [Release Notes 2026.10](https://www.home-assistant.io/blog/2026/10/07/release-202610/) beschreiben die Sunsynk-Integration als Zugriff über ein Sunsynk-Connect-Konto, und die [Notes 2026.11](https://www.home-assistant.io/blo
+- Lokale Integrationen können die lokal gelesenen Daten auch ohne Internet weiter liefern: Die Notes 2026.10 beschreiben SolarEdge Modbus über die Modbus-TCP-Schnittstelle des Wechselrichters, ohne Konto, ohne API-Schlüssel, ohne Cloud. Automatisierungen, die einen Cloud-Preisfeed nutzen, brauchen die
+- **Beginnen Sie mit dem Gesamtverbrauch des Hauses und ergänzen Sie dann Quellen und Geräte, die Sie automatisieren wollen; laut [Home-Assistant-Energie-Dokumentation](https://www.home-assistant.io/docs/energy/) (gelesen am 22. Dezember 2026) genügt zu Beginn eine Quelle.**
+- Home Assistant gliedert die Nutzung in Verbrauch, Erzeugung und Speicherung; die Dokumentation nennt einen Stromzähler als mögliche erste Quelle.
+- Für den Netzbezug kommen ein Smart-Meter-Lesegerät, eine Stromwandlerzange oder ein eigener Energiezähler infrage. Die [Solar-Dokumentation](https://www.home-assistant.io/docs/energy/solar-panels/) nennt einen eigenen Energiezähler die genaueste Option und warnt, dass reine Selbstbau-Stromzangen fal
+- Smart-Meter-Lesegeräte im lokalen Netzwerk gibt es: Die Notes 2026.10 nennen das Theben-Conexa-3.0-Gateway (laut Notes ohne Cloud) und den Bitvis Power Hub; laut Dokumentation von [Powerfox Local](https://www.home-assistant.io/integrations/powerfox_local/) braucht die lokale Schnittstelle ein kosten
+- Fügen Sie energiemessende Smart Plugs an stromhungrigen oder planbaren Geräten hinzu, etwa E-Auto-Ladegerät, Warmwasserbereiter, Waschmaschine, Trockner und Geschirrspüler. Die [Dokumentation zu Einzelgeräten](https://www.home-assistant.io/docs/energy/individual-devices/) warnt vor Doppelzählung ohn
+- Das Dashboard rechnet in kWh. Laut den Notes 2026.11 bietet Home Assistant jetzt an, einen Energiesensor abzuleiten, wenn Sie ein Gerät, ein Solarmodul oder den Hausverbrauch hinzufügen, das nur Leistung meldet; zuvor beschreibt die Energie-Dokumentation dafür den Integral-Helfer (Riemann-Summe).
+- PromptQuorum würde stromsparende Dauerläufer nicht einzeln überwachen, solange Sie sie nicht automatisieren wollen.
+- **„Lokal“ ist eine Eigenschaft der einzelnen Integration, nicht von Home Assistant selbst; lesen Sie die Integrationsseite, bevor Sie ein Gerät kaufen oder sich darauf verlassen.** Die folgenden Seiten wurden am 22. Dezember 2026 gelesen und können sich ändern.
+- In den Release Notes 2026.10 bis 2026.12 als lokal beschrieben: SolarEdge Modbus (ohne Konto, ohne API-Schlüssel, ohne Cloud), KACO Modbus, my-PV, Bitvis Power Hub, Theben Conexa, BLUETTI Modbus (laut Notes kein Konto, kein API-Schlüssel, keine Cloud-Verbindung nötig), E3/DC und Powersensor.
+- Mit Herstellerkonto oder Cloud, laut denselben Notes: Sunsynk (Sunsynk-Connect-Konto) und Nature Remo (Nature-Cloud); Teslemetry für Powerwall wird als lokal zuerst mit Cloud-Rückfall beschrieben.
+- Preisfeeds: Die Integrationsdokumentation führt [Nord Pool](https://www.home-assistant.io/integrations/nordpool/), [EnergyZero](https://www.home-assistant.io/integrations/energyzero/) und [Tibber](https://www.home-assistant.io/integrations/tibber/) als Cloud Polling. Nord Pool fragt stündlich ab, En
+- Auswahlkriterien: [Loxone](https://www.loxone.com/dede/produkte/energiemanagement/home-energy-management-system/), ein HEMS-Anbieter, nennt Herstellerunabhängigkeit, lokale Steuerung und offene Protokolle wie Modbus, OCPP und EEBUS und schreibt, dass Fernzugriff und Spotpreis-Daten eine Verbindung b
+- Passiv oder aktiv: Der [HEMS-Leitfaden von Vattenfall](https://www.vattenfall.de/infowelt-energie/solar/hems) unterscheidet ein passives HEMS, das nur erfasst und auswertet, von einem aktiven, das Geräte auch steuert; entscheiden Sie das vor dem Produktvergleich.
+- Methode: Integrationsseite öffnen, die IoT-Klasse lesen (Local Polling, Local Push oder Cloud Polling) und Konto- oder Abo-Pflichten notieren.
+- **Die Überwachung zahlt sich aus, wenn Automatisierungen stromhungrige Geräte in günstige oder solarreiche Stunden legen; die Automatisierungen laufen in Home Assistant, Eingaben wie Preise können aber aus einem Cloud-Feed stammen.**
+- Zeitvariable Tarife: Geschirrspüler, Waschmaschine und E-Auto-Ladegerät in die Nebenzeiten legen, die Ihr Versorger veröffentlicht. Die [Energie-FAQ](https://www.home-assistant.io/docs/energy/faq/) empfiehlt, Tarife mit der Integration utility_meter zu definieren, so viele, wie Ihr Versorger verlang
+- Dynamische Preise: Preis-Integrationen stellen den aktuellen Preis als Entität bereit, und die Nord-Pool-Dokumentation beschreibt die Dashboard-Option „Use an entity with current price“. EnergyZero gibt an, dass seine Marktpreise Mehrwertsteuer enthalten, aber keine Energiesteuer und Bezugskosten; v
+- Solar-folgend: Lasten starten, wenn die Erzeugung aus Ihrer Wechselrichter-Integration eine Schwelle überschreitet. Die Solar-Dokumentation beschreibt die Integration Solar Forecast (Forecast.Solar) für die erwartete Erzeugung und sagt, dass Sie nach der geplanten Erzeugung automatisieren können.
+- Batteriebewusst: Batterieentladung für abendliche Spitzenstunden aufheben, falls Sie einen Speicher haben; seit Home Assistant 2026.12 kann das Dashboard Batterieflüsse pro Richtung zeigen, wenn die Batterie sie meldet.
+- Vergleichen Sie die Summen des Dashboards mit Ihrem Zähler oder Ihrer Versorgerrechnung, bevor Sie sich auf die Kostenangaben verlassen.
+- Aktuelle Änderungen am Home-Assistant-Energie-Dashboard
+- **Die Home-Assistant-Versionen 2026.3 bis 2026.12 brachten Live-Badges, Wasserverfolgung, Graphen pro Batterie, automatische Umrechnung von Leistung in Energie und Batteriemessung pro Richtung.**
+- 2026.3 (4. März 2026): eine Ansicht „Jetzt“ mit Badges für Echtzeit-Leistung, Gas- und Wasserdurchfluss, ein Wasser-Sankey-Diagramm, der Tab Energie umbenannt in Strom und Einstellungen getrennt in Strom, Gas und Wasser ([Release Notes](https://www.home-assistant.io/blog/2026/03/04/release-20263/)).
+- 2026.10 (7. Oktober 2026): Entladung jeder Batterie getrennt im Verbrauchsgraphen sowie neue oder verbesserte Energie-Integrationen, darunter SolarEdge Modbus, Sunsynk, KACO Modbus, my-PV und Zonneplan; die bestehende Homevolt-Integration erhielt Batteriemodus, Leistungs-Sollwert und Netzbezugs- und
+- 2026.11 (4. November 2026): „From power to energy in one step“: Home Assistant bietet an, den Energiesensor für Geräte, Solarmodule und Hausverbrauch anzulegen, die nur Leistung melden, dazu Integrationen für BLUETTI, KACO RS485 und Sofar ([Release Notes](https://www.home-assistant.io/blog/2026/11/0
+- 2026.12 (2. Dezember 2026): Batterien pro Richtung gemessen, falls die Batterie das meldet, wählbarer Kapazitätssensor, vorgeschlagene Zähler unter Einstellungen > Energie, Zusammenfassen von Quellen gleichen Typs und Nettokosten inklusive Gutschrift für eingespeiste Energie ([Release Notes](https:/
+- Die Notes 2026.12 schreiben außerdem, dass der Home-Assistant-Assistent die Energie-Einstellungen lesen und ändern und die Langzeitstatistik durchsuchen kann, nur für Administratoren, und dass Sie entscheiden, welcher Assistent oder welche KI-App diese Werkzeuge erhält. Sie geben an, dass 2026.12.2 
+- **Dieser Artikel ist der Überblick; die nächsten drei behandeln die einzelnen Teile: Matter-basierte Wechselrichter- und Wärmepumpen-Integration, die Einrichtung des Energie-Dashboards und Batteriesicherung fürs ganze Haus.**
+- Um einen Solarwechselrichter oder eine Wärmepumpe als lokales, Matter-gesteuertes Gerät statt über eine Hersteller-Cloud-App anzubinden, siehe den Leitfaden zur Matter-Integration für Solarwechselrichter und Wärmepumpen.
+- Für die Dashboard-Konfiguration selbst (Sensoren hinzufügen, Kostenverfolgung einrichten, Diagramme lesen) siehe den Einrichtungsleitfaden für das Home-Assistant-Energie-Dashboard.
+- Für die Nutzung eines Heimspeichers als Notstrom bei Ausfällen siehe den Microgrid-Leitfaden.
+- Wenn Sie noch keine Solarhardware haben, zeigt der Balkonsolar-Cluster ein kleines lokales Setup, bevor Sie das Energiemanagement fürs ganze Haus planen.
+- Nein. Die Energie-Dokumentation von Home Assistant führt Netz, Solar, Batterie, Gas, Wasser und einzelne Geräte als getrennte Quellen auf und sagt, dass Sie mit einer starten können. Ohne Solar sind ein Zähler oder ein paar energiemessende Smart Plugs plus Zeittarif- oder Dynamikpreis-Automatisierun
+- Was braucht das Energie-Dashboard zum Start?
+- Laut [Energie-Dokumentation](https://www.home-assistant.io/docs/energy/) genügt eine Quelle, etwa ein Stromzähler, und jeder Energiemonitor, Smart Plug, Solarwechselrichter oder Zähler mit Home-Assistant-Integration kann es speisen. Ein Netzanschluss braucht laut [Netz-Dokumentation](https://www.hom
+- Es kann Nutzungsverfolgung und Automatisierungen für die verbundenen Geräte abdecken. Abrechnung und Vertragsänderungen bleiben beim Versorger, und manche Datenquellen brauchen den Smart Meter des Versorgers oder einen Preisfeed; prüfen Sie, was Ihr Zähler und Ihr Versorger bereitstellen.
+- Klemmsensoren werden um ein Kabel geclipst, doch die Arbeit im Sicherungskasten ist gefährlich und erfordert abgeschalteten Strom; beauftragen Sie eine Elektrofachkraft, wenn Sie nicht geschult sind. Die Solar-Dokumentation von Home Assistant nennt einen eigenen Energiezähler die genaueste Option un
+- Ja, mit Einschränkungen. Home Assistant kann Tarife mit utility_meter definieren und dynamische Preise aus Integrationen wie Nord Pool, EnergyZero oder Tibber lesen, die als Cloud Polling geführt sind; diese Automatisierungen brauchen also den Preisfeed. Ob Ihr Versorger einen dynamischen Tarif anbi
+- Gibt es ein HEMS mit lokaler Steuerung ohne Cloud-Abhängigkeit?
+- Das hängt von den Geräten ab. Loxone, ein HEMS-Anbieter, nennt lokale Steuerung und offene Protokolle als Auswahlkriterien und schreibt, dass Fernzugriff und Spotpreis-Daten eine Verbindung brauchen. In Home Assistant beschreiben die Release Notes 2026.10 und 2026.11 SolarEdge Modbus und BLUETTI Mod
+- Wie unterscheidet sich das von den Energieberichten eines Smart-Thermostats?
+- Die App eines Thermostats berichtet über dieses Gerät und nutzt womöglich die Cloud des Herstellers. Das Energie-Dashboard führt die von Ihnen hinzugefügten Quellen (Netz, Solar, Batterie, Gas, Wasser, Geräte) in einer Ansicht zusammen, und Automatisierungen können über alle gemeinsam wirken.
+- Müssen Smart Plugs lokal sein, damit das funktioniert?
+- Der Plug muss an Home Assistant melden. Eine lokale Integration (Zigbee, Z-Wave oder eine lokal abgefragte WLAN-Integration) funktioniert ohne die Cloud-API des Herstellers; prüfen Sie auf der Integrationsseite die IoT-Klasse.
+- Mein Gerät meldet nur Watt. Kann ich es nutzen?
+- Ja. Laut den Release Notes 2026.11 bietet Home Assistant jetzt an, den Energiesensor anzulegen, wenn Sie ein Gerät, ein Solarmodul oder den Hausverbrauch hinzufügen, das nur Leistung meldet. Zuvor beschreibt die Energie-Dokumentation den Integral-Helfer (Riemann-Summe) zur Umrechnung von Leistung in
+- Was hat sich 2026 am Energie-Dashboard geändert?
+- 2026.3 brachte die Ansicht „Jetzt“ und ein Wasser-Sankey-Diagramm, 2026.10 Entladegraphen pro Batterie, 2026.11 die automatische Umrechnung von Leistung in Energie und 2026.12 die Batteriemessung pro Richtung und vorgeschlagene Zähler. Siehe die Release Notes [2026.3](https://www.home-assistant.io/b
+- Lokales Energiemanagement im Smart Home: Anleitung (2026)
+- Lokales Energiemanagement mit Home Assistant: Welche Geräte lokal melden, welche eine Hersteller-Cloud brauchen und wie Sie Lasten verschieben.
+- Nein. Die Energie-Dokumentation von Home Assistant führt Netz, Solar, Batterie, Gas, Wasser und einzelne Geräte als getrennte Quellen auf und sagt, dass Sie mit einer starten können. Ohne Solar sind ein Zähler oder ein paar energiemessende Smart Plugs plus Zeittarif- oder Dynamikpreis-Automatisierun
+- Was braucht das Energie-Dashboard zum Start?
+- Laut Energie-Dokumentation genügt eine Quelle, etwa ein Stromzähler, und jeder Energiemonitor, Smart Plug, Solarwechselrichter oder Zähler mit Home-Assistant-Integration kann es speisen. Ein Netzanschluss braucht laut Netz-Dokumentation einen Verbrauchssensor in kWh und optional einen Einspeisesenso
+- Es kann Nutzungsverfolgung und Automatisierungen für die verbundenen Geräte abdecken. Abrechnung und Vertragsänderungen bleiben beim Versorger, und manche Datenquellen brauchen den Smart Meter des Versorgers oder einen Preisfeed; prüfen Sie, was Ihr Zähler und Ihr Versorger bereitstellen.
+- Klemmsensoren werden um ein Kabel geclipst, doch die Arbeit im Sicherungskasten ist gefährlich und erfordert abgeschalteten Strom; beauftragen Sie eine Elektrofachkraft, wenn Sie nicht geschult sind. Die Solar-Dokumentation von Home Assistant nennt einen eigenen Energiezähler die genaueste Option un
+- Ja, mit Einschränkungen. Home Assistant kann Tarife mit utility_meter definieren und dynamische Preise aus Integrationen wie Nord Pool, EnergyZero oder Tibber lesen, die als Cloud Polling geführt sind; diese Automatisierungen brauchen also den Preisfeed. Ob Ihr Versorger einen dynamischen Tarif anbi
+- Gibt es ein HEMS mit lokaler Steuerung ohne Cloud-Abhängigkeit?
+- Das hängt von den Geräten ab. Loxone, ein HEMS-Anbieter, nennt lokale Steuerung und offene Protokolle als Auswahlkriterien und schreibt, dass Fernzugriff und Spotpreis-Daten eine Verbindung brauchen. In Home Assistant beschreiben die Release Notes 2026.10 und 2026.11 SolarEdge Modbus und BLUETTI Mod
+- Wie unterscheidet sich das von den Energieberichten eines Smart-Thermostats?
+- Die App eines Thermostats berichtet über dieses Gerät und nutzt womöglich die Cloud des Herstellers. Das Energie-Dashboard führt die von Ihnen hinzugefügten Quellen (Netz, Solar, Batterie, Gas, Wasser, Geräte) in einer Ansicht zusammen, und Automatisierungen können über alle gemeinsam wirken.
+- Müssen Smart Plugs lokal sein, damit das funktioniert?
+- Der Plug muss an Home Assistant melden. Eine lokale Integration (Zigbee, Z-Wave oder eine lokal abgefragte WLAN-Integration) funktioniert ohne die Cloud-API des Herstellers; prüfen Sie auf der Integrationsseite die IoT-Klasse.
+- Mein Gerät meldet nur Watt. Kann ich es nutzen?
+- Ja. Laut den Release Notes 2026.11 bietet Home Assistant jetzt an, den Energiesensor anzulegen, wenn Sie ein Gerät, ein Solarmodul oder den Hausverbrauch hinzufügen, das nur Leistung meldet. Zuvor beschreibt die Energie-Dokumentation den Integral-Helfer (Riemann-Summe) zur Umrechnung von Leistung in
+- Was hat sich 2026 am Energie-Dashboard geändert?
+- 2026.3 brachte die Ansicht „Jetzt“ und ein Wasser-Sankey-Diagramm, 2026.10 Entladegraphen pro Batterie, 2026.11 die automatische Umrechnung von Leistung in Energie und 2026.12 die Batteriemessung pro Richtung und vorgeschlagene Zähler. Siehe die Release Notes 2026.3, 2026.10, 2026.11 und 2026.12.
+- Gestion énergétique locale de la maison connectée (2026)
+- Gestion énergétique locale de la maison connectée (2026)
+- La gestion énergétique locale d\'une maison connectée consiste à suivre et à automatiser la production solaire, la batterie et les appareils sur du matériel que vous contrôlez, avec le tableau de bord Énergie de Home Assistant comme centre. Ce qui reste sur votre réseau dépend de chaque appareil et 
+- Gestion énergétique locale avec Home Assistant : quels appareils restent en local, lesquels exigent un cloud, et comment décaler la charge de la maison.
+- Gestion énergétique locale avec Home Assistant : vérifier les appareils locaux, alimenter le tableau de bord Énergie, automatiser le décalage de charge.
+- gestion énergétique intelligente locale
+- **La gestion énergétique locale repose sur trois couches : le suivi (compteur, pince ampèremétrique ou prises connectées vers Home Assistant), le tableau de bord Énergie intégré et des automatisations qui décalent la charge vers les heures creuses ou solaires.** Qu\'un appareil reste local dépend de
+- Utilisez le tableau de bord Énergie de Home Assistant comme centre et alimentez-le avec des appareils dont l\'intégration lit les données en local. La documentation de Home Assistant indique que vous pouvez commencer avec une seule source, par exemple un compteur d\'électricité, puis ajouter le sola
+- Centre : le tableau de bord Énergie de Home Assistant
+- Départ : une source, par exemple un compteur d\'électricité, selon la documentation de Home Assistant
+- Vérifier : la documentation de chaque intégration, flux local ou cloud
+- Automatiser : décaler la charge vers les heures creuses ou solaires
+- Suite : guide de configuration du tableau de bord, puis intégration onduleur et pompe à chaleur
+- Pourquoi gérer l\'énergie localement
+- Vérifier ce qui reste local
+- La gestion énergétique locale d\'une maison connectée alimente le tableau de bord Énergie de Home Assistant avec des compteurs, des pinces ampèremétriques et des prises connectées, et exécute des automatisations de décalage de charge dans Home Assistant, chaque appareil étant classé selon son flux l
+- Au lieu de lire les données solaires ou de batterie uniquement dans l\'application d\'un fabricant, vous les ramenez dans Home Assistant sur votre propre réseau. Un compteur ou une pince lit l\'arrivée principale, des prises connectées lisent chaque appareil. Home Assistant décide ensuite quand les 
+- Utilisez le tableau de bord Énergie de Home Assistant comme centre pour le réseau, le solaire, la batterie, le gaz, l\'eau et les appareils individuels.
+- Vous pouvez commencer avec une seule source : la documentation de Home Assistant cite un compteur d\'électricité en exemple.
+- Qu\'un appareil remonte ses données en local dépend de son intégration : les notes de version 2026.10 et 2026.11 en citent qui fonctionnent sur le réseau local (SolarEdge Modbus, KACO, BLUETTI) et une qui exige un compte fabricant (Sunsynk Connect).
+- Créez les automatisations de décalage de charge dans Home Assistant ; les flux de prix Nord Pool, EnergyZero et Tibber sont indiqués comme Cloud Polling dans la documentation des intégrations.
+- Ceci est l\'aperçu : le guide de configuration du tableau de bord, le guide Matter onduleur et pompe à chaleur et le guide du microgrid donnent les détails.
+- **Les applications énergie des fabricants conservent souvent vos mesures sur leurs serveurs ; un centre local permet de garder les mêmes données sur votre réseau.** Le guide de Vattenfall sur les systèmes de gestion de l\'énergie domestique (en allemand, 8 avril 2026, lu le 22 décembre 2026) indique
+- Des données de puissance détaillées peuvent laisser deviner des routines, par exemple l\'heure de la lessive ou de la recharge d\'un véhicule. C\'est l\'appréciation de PromptQuorum sur ce risque pour la vie privée, pas une mesure.
+- Certaines applications de fabricants exigent un compte ou une connexion internet : les [notes de version 2026.10](https://www.home-assistant.io/blog/2026/10/07/release-202610/) décrivent l\'intégration Sunsynk comme passant par un compte Sunsynk Connect, et les [notes 2026.11](https://www.home-assis
+- Des intégrations locales peuvent continuer à fournir les données lues en local sans internet : les notes 2026.10 décrivent SolarEdge Modbus comme utilisant l\'interface Modbus TCP de l\'onduleur, sans compte, sans clé d\'API, sans cloud. Les automatisations qui s\'appuient sur un flux de prix cloud 
+- **Commencez par la consommation de toute la maison, puis ajoutez les sources et appareils à automatiser ; selon la [documentation Énergie de Home Assistant](https://www.home-assistant.io/docs/energy/) (lue le 22 décembre 2026), une seule source suffit au départ.**
+- Home Assistant regroupe l\'usage en consommation, production et stockage ; la documentation cite un compteur d\'électricité comme première source possible.
+- Pour la consommation du réseau, vous pouvez utiliser un lecteur de compteur communicant, une pince ampèremétrique ou un compteur d\'énergie dédié. La [documentation solaire](https://www.home-assistant.io/docs/energy/solar-panels/) qualifie le compteur d\'énergie dédié d\'option la plus précise et av
+- Des lecteurs de compteur communicant sur le réseau local existent : les notes 2026.10 citent la passerelle Theben Conexa 3.0 (sans cloud selon les notes) et le Bitvis Power Hub, et la documentation de [Powerfox Local](https://www.home-assistant.io/integrations/powerfox_local/) indique que son interf
+- Ajoutez des prises connectées avec mesure d\'énergie sur les appareils gourmands ou programmables : borne de recharge, chauffe-eau, lave-linge, sèche-linge, lave-vaisselle. La [documentation des appareils individuels](https://www.home-assistant.io/docs/energy/individual-devices/) avertit d\'un risqu
+- Le tableau de bord raisonne en kWh. Selon les notes 2026.11, Home Assistant propose désormais de créer un capteur d\'énergie quand vous ajoutez un appareil, un panneau solaire ou une consommation de la maison qui ne mesure que la puissance ; auparavant, la documentation Énergie décrit l\'assistant I
+- PromptQuorum ne surveillerait pas séparément les appareils sobres toujours allumés, sauf si vous comptez les automatiser.
+- Vérifier ce qui reste local
+- **« Local » est une propriété de chaque intégration, pas de Home Assistant lui-même ; lisez la page de l\'intégration avant d\'acheter un appareil ou de vous y fier.** Les pages ci-dessous ont été lues le 22 décembre 2026 et peuvent changer.
+- Décrits comme locaux dans les notes de version 2026.10 à 2026.12 : SolarEdge Modbus (sans compte, sans clé d\'API, sans cloud), KACO Modbus, my-PV, Bitvis Power Hub, Theben Conexa, BLUETTI Modbus (selon les notes, aucun compte, clé d\'API ni connexion cloud requis), E3/DC et Powersensor.
+- Exigeant un compte fabricant ou le cloud, selon les mêmes notes : Sunsynk (compte Sunsynk Connect) et Nature Remo (cloud Nature) ; Teslemetry pour Powerwall est décrit comme local d\'abord avec repli cloud.
+- Flux de prix : la documentation des intégrations classe [Nord Pool](https://www.home-assistant.io/integrations/nordpool/), [EnergyZero](https://www.home-assistant.io/integrations/energyzero/) et [Tibber](https://www.home-assistant.io/integrations/tibber/) en Cloud Polling. Nord Pool interroge toutes
+- Critères de choix : [Loxone](https://www.loxone.com/int/products/energy-management/home-energy-management-system/), un fournisseur de HEMS, cite l\'indépendance vis-à-vis des fabricants, le contrôle local et des protocoles ouverts comme Modbus, OCPP et EEBUS, et précise que l\'accès à distance et le
+- Passif ou actif : le [guide HEMS de Vattenfall](https://www.vattenfall.de/infowelt-energie/solar/hems) distingue un HEMS passif, qui enregistre et analyse seulement, d\'un HEMS actif qui pilote aussi les appareils ; décidez-le avant de comparer des produits.
+- Méthode : ouvrez la page de l\'intégration, lisez sa classe IoT (Local Polling, Local Push ou Cloud Polling) et notez toute exigence de compte ou d\'abonnement.
+- **Le suivi est rentable quand des automatisations décalent les appareils gourmands vers les heures creuses ou solaires ; les automatisations tournent dans Home Assistant, mais des entrées comme les prix peuvent venir d\'un flux cloud.**
+- Tarifs horaires : programmez lave-vaisselle, lave-linge et recharge de véhicule dans les plages creuses publiées par votre fournisseur. La [FAQ Énergie](https://www.home-assistant.io/docs/energy/faq/) indique de définir les tarifs avec l\'intégration utility_meter, autant que l\'exige votre fourniss
+- Prix dynamiques : les intégrations de prix exposent le prix actuel sous forme d\'entité, et la documentation Nord Pool décrit l\'option de tableau de bord « Use an entity with current price ». EnergyZero indique que ses prix de marché incluent la TVA mais pas la taxe énergie ni les coûts d\'achat ; 
+- Suivi du solaire : lancez les charges quand la production de votre intégration d\'onduleur dépasse un seuil. La documentation solaire décrit l\'intégration Solar Forecast (Forecast.Solar) pour la production attendue et dit que vous pouvez automatiser selon la production prévue.
+- Gestion de la batterie : réservez la décharge pour les heures de pointe du soir si vous avez un stockage ; depuis Home Assistant 2026.12, le tableau de bord peut afficher les flux de batterie par sens quand la batterie les remonte.
+- Comparez les totaux du tableau de bord avec votre compteur ou votre facture avant de vous fier aux coûts affichés.
+- **Les versions 2026.3 à 2026.12 de Home Assistant ont ajouté des badges en direct, le suivi de l\'eau, des graphiques par batterie, la conversion automatique puissance-énergie et la mesure de batterie par sens.**
+- 2026.3 (4 mars 2026) : une vue Maintenant avec des badges de puissance en temps réel, de débit de gaz et d\'eau, un diagramme de Sankey de l\'eau, l\'onglet Énergie renommé Électricité et des réglages répartis en onglets Électricité, Gaz et Eau ([notes de version](https://www.home-assistant.io/blog/
+- 2026.10 (7 octobre 2026) : la décharge de chaque batterie affichée séparément dans le graphique d\'usage, ainsi que des intégrations énergie nouvelles ou améliorées dont SolarEdge Modbus, Sunsynk, KACO Modbus, my-PV et Zonneplan ; l\'intégration Homevolt existante a gagné le mode batterie, la consig
+- 2026.11 (4 novembre 2026) : « From power to energy in one step », où Home Assistant propose de créer le capteur d\'énergie pour les appareils, panneaux solaires et consommations qui ne mesurent que la puissance, plus des intégrations BLUETTI, KACO RS485 et Sofar ([notes de version](https://www.home-
+- 2026.12 (2 décembre 2026) : batteries mesurées par sens si la batterie le remonte, capteur de capacité sélectionnable, compteurs suggérés dans Réglages > Énergie, regroupement de sources du même type et coût net incluant le crédit pour l\'énergie réinjectée ([notes de version](https://www.home-assis
+- Les notes 2026.12 indiquent aussi que l\'assistant de Home Assistant peut lire et modifier les réglages du tableau de bord Énergie et chercher dans les statistiques à long terme, réservé aux administrateurs, et que vous décidez quel assistant ou quelle application d\'IA reçoit ces outils. Elles préc
+- **Cet article est l\'aperçu ; les trois suivants traitent chaque élément : l\'intégration Matter des onduleurs et pompes à chaleur, la configuration du tableau de bord Énergie et la sauvegarde par batterie pour toute la maison.**
+- Pour connecter un onduleur solaire ou une pompe à chaleur comme appareil local piloté par Matter plutôt que via une application cloud de fabricant, voir le guide d\'intégration Matter pour onduleurs solaires et pompes à chaleur.
+- Pour la configuration du tableau de bord elle-même (ajouter des capteurs, suivre les coûts, lire les graphiques), voir le guide de configuration du tableau de bord Énergie de Home Assistant.
+- Pour utiliser une batterie domestique en secours lors des coupures, voir le guide du microgrid domestique.
+- Si vous n\'avez pas encore de matériel solaire, le cluster solaire de balcon montre à quoi ressemble une petite installation locale avant de planifier la gestion de toute la maison.
+- Ai-je besoin de panneaux solaires pour que la gestion locale de l\'énergie vaille la peine ?
+- Non. La documentation Énergie de Home Assistant présente le réseau, le solaire, la batterie, le gaz, l\'eau et les appareils individuels comme des sources distinctes et indique que vous pouvez commencer avec une seule. Sans solaire, un compteur ou quelques prises connectées avec mesure plus des auto
+- De quoi le tableau de bord Énergie a-t-il besoin pour démarrer ?
+- Selon la [documentation Énergie](https://www.home-assistant.io/docs/energy/), une source suffit, par exemple un compteur d\'électricité, et tout moniteur d\'énergie, prise connectée, onduleur solaire ou compteur intégré à Home Assistant peut l\'alimenter. Selon la [documentation réseau](https://www.
+- Cela remplace-t-il l\'application de mon fournisseur d\'énergie ?
+- Cela peut couvrir le suivi de consommation et les automatisations pour les appareils connectés. La facturation et les changements de contrat restent chez le fournisseur, et certaines sources de données exigent le compteur communicant du fournisseur ou un flux de prix ; vérifiez ce que fournissent vo
+- Les capteurs à pince se clipsent autour d\'un câble, mais travailler dans un tableau électrique est dangereux et exige de couper le courant ; faites appel à un électricien qualifié si vous n\'êtes pas formé. La documentation solaire de Home Assistant cite le compteur d\'énergie dédié comme l\'option
+- Puis-je automatiser autour d\'un tarif d\'électricité variable ?
+- Oui, avec des limites. Home Assistant peut définir des tarifs avec utility_meter et lire des prix dynamiques depuis des intégrations comme Nord Pool, EnergyZero ou Tibber, classées en Cloud Polling ; ces automatisations ont donc besoin du flux de prix. Savoir si votre fournisseur propose un tarif dy
+- Existe-t-il un HEMS à contrôle local sans dépendance au cloud ?
+- Cela dépend des appareils. Loxone, un fournisseur de HEMS, cite le contrôle local et les protocoles ouverts comme critères de choix et précise que l\'accès à distance et les prix spot exigent une connexion. Dans Home Assistant, les notes de version 2026.10 et 2026.11 décrivent SolarEdge Modbus et BL
+- En quoi cela diffère-t-il des rapports d\'énergie d\'un thermostat connecté ?
+- L\'application d\'un thermostat rend compte de cet appareil et peut utiliser le cloud du fabricant. Le tableau de bord Énergie réunit dans une vue les sources que vous ajoutez (réseau, solaire, batterie, gaz, eau, appareils), et les automatisations peuvent agir sur l\'ensemble.
+- Les prises connectées doivent-elles être locales pour que cela fonctionne ?
+- La prise doit remonter ses données à Home Assistant. Une intégration locale (Zigbee, Z-Wave ou Wi-Fi interrogé en local) continue de fonctionner sans l\'API cloud du fabricant ; vérifiez la classe IoT sur la page de l\'intégration.
+- Mon appareil ne mesure que des watts. Puis-je l\'utiliser ?
+- Oui. Selon les notes de version 2026.11, Home Assistant propose désormais de créer le capteur d\'énergie quand vous ajoutez un appareil, un panneau solaire ou une consommation de la maison qui ne mesure que la puissance. Auparavant, la documentation Énergie décrit l\'assistant Intégrale (somme de Ri
+- Qu\'est-ce qui a changé dans le tableau de bord Énergie en 2026 ?
+- La 2026.3 a ajouté la vue Maintenant et un diagramme de Sankey de l\'eau, la 2026.10 des graphiques de décharge par batterie, la 2026.11 la conversion automatique puissance-énergie et la 2026.12 la mesure de batterie par sens et des compteurs suggérés. Voir les notes de version [2026.3](https://www.
+- Gestion énergétique locale de la maison connectée (2026)
+- Gestion énergétique locale avec Home Assistant : quels appareils restent en local, lesquels exigent un cloud, et comment décaler la charge de la maison.
+- Ai-je besoin de panneaux solaires pour que la gestion locale de l\'énergie vaille la peine ?
+- Non. La documentation Énergie de Home Assistant présente le réseau, le solaire, la batterie, le gaz, l\'eau et les appareils individuels comme des sources distinctes et indique que vous pouvez commencer avec une seule. Sans solaire, un compteur ou quelques prises connectées avec mesure plus des auto
+- De quoi le tableau de bord Énergie a-t-il besoin pour démarrer ?
+- Selon la documentation Énergie, une source suffit, par exemple un compteur d\'électricité, et tout moniteur d\'énergie, prise connectée, onduleur solaire ou compteur intégré à Home Assistant peut l\'alimenter. Selon la documentation réseau, un raccordement réseau demande un capteur de consommation e
+- Cela remplace-t-il l\'application de mon fournisseur d\'énergie ?
+- Cela peut couvrir le suivi de consommation et les automatisations pour les appareils connectés. La facturation et les changements de contrat restent chez le fournisseur, et certaines sources de données exigent le compteur communicant du fournisseur ou un flux de prix ; vérifiez ce que fournissent vo
+- Les capteurs à pince se clipsent autour d\'un câble, mais travailler dans un tableau électrique est dangereux et exige de couper le courant ; faites appel à un électricien qualifié si vous n\'êtes pas formé. La documentation solaire de Home Assistant cite le compteur d\'énergie dédié comme l\'option
+- Puis-je automatiser autour d\'un tarif d\'électricité variable ?
+- Oui, avec des limites. Home Assistant peut définir des tarifs avec utility_meter et lire des prix dynamiques depuis des intégrations comme Nord Pool, EnergyZero ou Tibber, classées en Cloud Polling ; ces automatisations ont donc besoin du flux de prix. Savoir si votre fournisseur propose un tarif dy
+- Existe-t-il un HEMS à contrôle local sans dépendance au cloud ?
+- Cela dépend des appareils. Loxone, un fournisseur de HEMS, cite le contrôle local et les protocoles ouverts comme critères de choix et précise que l\'accès à distance et les prix spot exigent une connexion. Dans Home Assistant, les notes de version 2026.10 et 2026.11 décrivent SolarEdge Modbus et BL
+- En quoi cela diffère-t-il des rapports d\'énergie d\'un thermostat connecté ?
+- L\'application d\'un thermostat rend compte de cet appareil et peut utiliser le cloud du fabricant. Le tableau de bord Énergie réunit dans une vue les sources que vous ajoutez (réseau, solaire, batterie, gaz, eau, appareils), et les automatisations peuvent agir sur l\'ensemble.
+- Les prises connectées doivent-elles être locales pour que cela fonctionne ?
+- La prise doit remonter ses données à Home Assistant. Une intégration locale (Zigbee, Z-Wave ou Wi-Fi interrogé en local) continue de fonctionner sans l\'API cloud du fabricant ; vérifiez la classe IoT sur la page de l\'intégration.
+- Mon appareil ne mesure que des watts. Puis-je l\'utiliser ?
+- Oui. Selon les notes de version 2026.11, Home Assistant propose désormais de créer le capteur d\'énergie quand vous ajoutez un appareil, un panneau solaire ou une consommation de la maison qui ne mesure que la puissance. Auparavant, la documentation Énergie décrit l\'assistant Intégrale (somme de Ri
+- Qu\'est-ce qui a changé dans le tableau de bord Énergie en 2026 ?
+- La 2026.3 a ajouté la vue Maintenant et un diagramme de Sankey de l\'eau, la 2026.10 des graphiques de décharge par batterie, la 2026.11 la conversion automatique puissance-énergie et la 2026.12 la mesure de batterie par sens et des compteurs suggérés. Voir les notes de version 2026.3, 2026.10, 2026
+- ローカルなスマートホームのエネルギー管理ガイド（2026年）
+- ローカルなスマートホームのエネルギー管理ガイド（2026年）
+- ローカルなスマートホームのエネルギー管理とは、太陽光・蓄電池・家電の使用量を自分で管理するハードウェアで記録し自動化することです。中心になるのはHome AssistantのEnergyダッシュボードです。どこまでネットワーク内に留まるかは機器と連携ごとに異なり、Modbus、Zigbee、ローカルAPIでローカルに読み取るものもあれば、メーカーのクラウドを経由するものもあります。このガイドでは、3つの層（計測、ダッシュボード、自動化）、機器ごとのクラウド依存の確認方法、Home Assistant 2026.3から2026.12までの変更点を説明します。
+- Home Assistantでローカルなエネルギー管理を行う方法。ローカルで報告する機器とクラウドが必要な機器の見分け方、負荷シフトの自動化を説明します。
+- Home Assistantのローカルなエネルギー管理：機器のローカル対応を確認し、Energyダッシュボードに接続し、負荷シフトを自動化します。
+- Home Assistant エネルギー ローカル
+- **ローカルなスマートホームのエネルギー管理は3つの層で成り立ちます。計測（メーター、CTクランプ、スマートプラグがHome Assistantに報告）、内蔵のEnergyダッシュボード、電気料金の安い時間帯や太陽光の発電時間帯へ負荷を移す自動化です。**機器がローカルで報告するかどうかは、その連携によって異なります。
+- Home AssistantのEnergyダッシュボードを中心にし、連携がデータをローカルで読み取る機器から取り込みます。Home Assistantのドキュメントによると、電力メーターなど1つの情報源から始め、あとから太陽光、蓄電池、ガス、水道、個別機器を追加できます。そのうえで、EV充電、給湯、洗濯などの消費電力が大きい家電を、安い料金時間帯や発電量の多い時間帯に動かす自動化をHome Assistantで作ります。料金データの配信や一部のインバーター連携はクラウドサービスを使うため、機器ごとに確認してください（「ローカルに留まるものを確認する」を参照）。
+- 中心：Home AssistantのEnergyダッシュボード
+- 開始：電力メーターなど1つの情報源から（Home Assistantのドキュメントによる）
+- 確認：各連携のドキュメントでローカルかクラウドかを見る
+- 自動化：安い料金時間帯や発電量の多い時間帯へ負荷を移す
+- 次の段階：ダッシュボード設定ガイド、続いてインバーターとヒートポンプの連携
+- ローカルなスマートホームのエネルギー管理は、メーター、CTクランプ、スマートプラグからHome AssistantのEnergyダッシュボードにデータを集め、負荷シフトの自動化をHome Assistantで実行するもので、機器ごとにデータの流れがローカルかクラウドかで分類します。
+- 太陽光や蓄電池のデータをメーカーのスマホアプリだけで見る代わりに、自分のネットワーク内のHome Assistantに取り込みます。メーターやクランプが主幹の電力を読み取り、スマートプラグが個別の家電を読み取ります。Home Assistantはそのデータで家電を動かす時間を決めます。たとえば、太陽光の発電量が多いときにEVの充電を始めます。一部の機器は今もメーカーのクラウドにデータを送るため、連携のドキュメントで確認してください。
+- Home AssistantのEnergyダッシュボードを、系統電力、太陽光、蓄電池、ガス、水道、個別機器の中心として使います。
+- 1つの情報源から始められます。Home Assistantのドキュメントは電力メーターを例に挙げています。
+- 機器がローカルで報告するかどうかは連携によって異なります。2026.10と2026.11のリリースノートには、ローカルネットワークで動くもの（SolarEdge Modbus、KACO、BLUETTI）と、メーカーのアカウントが必要なもの（Sunsynk Connect）が載っています。
+- 負荷シフトの自動化はHome Assistantで作ります。Nord Pool、EnergyZero、Tibberの料金配信は、連携のドキュメントでCloud Pollingと記載されています。
+- この記事は全体像です。詳細はダッシュボード設定ガイド、Matterのインバーター・ヒートポンプ連携ガイド、マイクログリッドガイドを参照してください。
+- **メーカーのエネルギーアプリは、計測値をメーカーのサーバーに保存することが多く、ローカルのハブは同じデータを自分のネットワーク内に置く方法です。**Vattenfallのドイツ語のHEMSガイド（2026年4月8日、2026年12月22日に読み取った）は、メーカーのアプリで詳細な分析を使う場合、データは多くがクラウドに送られると述べています。
+- 詳細な電力データからは、洗濯機がいつ動くか、EVがいつ充電されるかといった生活リズムが推測できることがあります。これはプライバシーリスクに関するPromptQuorumの見方であり、測定結果ではありません。
+- メーカーのアプリには、アカウントやインターネット接続が必要なものがあります。[2026.10のリリースノート](https://www.home-assistant.io/blog/2026/10/07/release-202610/)はSunsynk連携をSunsynk Connectアカウント経由と説明し、[2026.11のノート](https://www.home-assistant.io/blog/2026/11/04/release-202611/)はNature RemoのデータがNatureのクラウド経由だと記しています。
+- ローカルで読み取るデータは、インターネットがなくても連携が届け続けられる場合があります。2026.10のノートはSolarEdge Modbusを、インバーターのModbus TCPインターフェースを使い、アカウント、APIキー、クラウドが不要と説明しています。クラウドの料金配信を使う自動化には、その配信が引き続き必要です。
+- **まず家全体の消費電力から始め、自動化したい情報源や家電を足していきます。[Home AssistantのEnergyドキュメント](https://www.home-assistant.io/docs/energy/)（2026年12月22日に読み取った）によると、最初は1つの情報源で足ります。**
+- Home Assistantは使用量を消費、生産、蓄電に分けて扱い、ドキュメントは最初の情報源の例として電力メーターを挙げています。
+- 日本では、東京電力パワーグリッドのBルートのページ（2026年12月22日に読み取った）によると、スマートメーターの30分ごとの使用量や現在の電流値などをHEMS機器に送信でき、データの送信に費用はかからず、HEMS機器は利用者が用意します。サービスはベストエフォートで遅延や欠落があり得ること、対象は同社供給エリアの低圧のお客さまで、申込み後にIDとパスワードが発行されることも記されています。他の電力会社のエリアは、各社のページで確認してください。
+- Home Assistantでは、GitHubの[b-route-meter](https://github.com/yufeikang/b-route-meter)のREADMEによると、Bルートのスマートメーターを読むカスタム連携をHACSで導入できます。Wi-SUN USBアダプター（READMEにROHM BP35A1やBP35C2など）とBルートのIDおよびパスワードが必要です。[echonetlite_homeassistant](https://github.com/scottyphillips/echonetlite_homeassistant)のREADMEは、ECHONET
+- 系統電力の消費量にはCTクランプや専用の電力量計も使えます。[太陽光のドキュメント](https://www.home-assistant.io/docs/energy/solar-panels/)は専用の電力量計を最も正確な選択肢とし、電流だけを測る自作クランプは、電圧と力率を仮定し電流の向きを検出できないため誤った値を示すことがあると警告しています。
+- EV充電器、給湯器、洗濯機、乾燥機、食洗機など、消費電力が大きい、または時間をずらせる家電には、電力量を測るスマートプラグを付けます。[個別機器のドキュメント](https://www.home-assistant.io/docs/energy/individual-devices/)は、機器の階層がないと二重に数えられることがあると警告しているため、合計を見比べてください。
+- ダッシュボードはkWhで動きます。2026.11のノートによると、電力（W）しか報告しない機器、太陽光パネル、家全体の消費を追加すると、Home Assistantが電力量センサーの作成を提案します。それ以前は、Energyドキュメントが積分ヘルパー（リーマン和）を説明しています。
+- **「ローカル」はHome Assistant自体ではなく、連携ごとの性質です。機器を買う前や頼る前に、その連携のページを読んでください。**以下のページは2026年12月22日に読み取ったもので、変わることがあります。
+- 2026.10から2026.12のリリースノートでローカルと説明されているもの：SolarEdge Modbus（アカウント、APIキー、クラウド不要）、KACO Modbus、my-PV、Bitvis Power Hub、Theben Conexa、BLUETTI Modbus（ノートによればアカウント、APIキー、クラウド接続は不要）、E3/DC、Powersensor。
+- 同じノートによればアカウントやクラウドが必要なもの：Sunsynk（Sunsynk Connectアカウント）とNature Remo（Natureクラウド）。Powerwall向けのTeslemetryは、ローカル優先でクラウドへのフォールバックがあると説明されています。
+- 料金配信：連携のドキュメントは[Nord Pool](https://www.home-assistant.io/integrations/nordpool/)、[EnergyZero](https://www.home-assistant.io/integrations/energyzero/)、[Tibber](https://www.home-assistant.io/integrations/tibber/)をCloud Pollingとしています。Nord Poolは1時間ごと、EnergyZeroは10分ごとに取得し、TibberはAPIトークンが必要です。これらの料金を使う自動化
+- 選定基準：HEMSベンダーの[Loxone](https://www.loxone.com/int/products/energy-management/home-energy-management-system/)は、メーカー非依存、ローカル制御、Modbus・OCPP・EEBUSなどのオープンプロトコルを挙げ、遠隔アクセスとスポット価格のデータには接続が必要だと述べています。
+- パッシブかアクティブか：Vattenfallの[HEMSガイド](https://www.vattenfall.de/infowelt-energie/solar/hems)は、記録と分析だけを行うパッシブなHEMSと、機器の制御も行うアクティブなHEMSを区別しています。製品を比べる前にどちらが必要か決めてください。
+- 確認方法：連携のページを開き、IoTクラス（Local Polling、Local Push、Cloud Polling）を読み、アカウントや購読の要件を控えます。
+- **計測が役立つのは、消費電力の大きい家電を安い時間帯や発電の多い時間帯へ移す自動化があるときです。自動化はHome Assistantで動きますが、料金などの入力はクラウドの配信から来ることがあります。**
+- 時間帯別料金：電力会社が公表するオフピーク時間帯に、食洗機、洗濯機、EV充電器を動かします。[EnergyのFAQ](https://www.home-assistant.io/docs/energy/faq/)は、料金プランに必要な数だけ、utility_meter連携で料金区分を定義するよう説明しています。
+- 動的料金：料金連携は現在の価格をエンティティとして提供し、Nord Poolのドキュメントはダッシュボードの「Use an entity with current price」オプションを説明しています。EnergyZeroは、市場価格に付加価値税は含まれるがエネルギー税と調達コストは含まれないと記しているため、契約と見比べてください。
+- 太陽光に追従：インバーター連携の発電量がしきい値を超えたら負荷を始めます。太陽光のドキュメントは、予想発電量を得るSolar Forecast連携（Forecast.Solar）を説明し、計画された発電量に基づいて自動化できるとしています。
+- 蓄電池を考慮：蓄電池があれば、夕方のピーク時間帯に放電を残します。Home Assistant 2026.12以降、蓄電池が報告する場合、ダッシュボードは蓄電池の流れを向きごとに表示できます。
+- コスト表示を信頼する前に、ダッシュボードの合計をメーターや電気料金の請求書と見比べてください。
+- **Home Assistant 2026.3から2026.12では、ライブバッジ、水道の追跡、蓄電池ごとのグラフ、電力から電力量への自動変換、蓄電池の向き別計測が追加されました。**
+- 2026.3（2026年3月4日）：リアルタイム電力、ガス流量、水流量のバッジを持つ「Now」ビュー、水のサンキーチャート、EnergyタブのElectricityへの名称変更、設定のElectricity・Gas・Waterタブへの分割（[リリースノート](https://www.home-assistant.io/blog/2026/03/04/release-20263/)）。
+- 2026.10（2026年10月7日）：使用量グラフで蓄電池ごとの放電を個別表示。SolarEdge Modbus、Sunsynk、KACO Modbus、my-PV、Zonneplanなど新規または改善されたエネルギー連携も加わり、既存のHomevolt連携には蓄電池モード、電力設定値、系統の受電・売電の上限が追加されました（[リリースノート](https://www.home-assistant.io/blog/2026/10/07/release-202610/)）。
+- 2026.11（2026年11月4日）：「From power to energy in one step」。電力しか報告しない機器、太陽光パネル、家全体の消費に対し、Home Assistantが電力量センサーの作成を提案します。BLUETTI、KACO RS485、Sofarの連携も加わりました（[リリースノート](https://www.home-assistant.io/blog/2026/11/04/release-202611/)）。
+- 2026.12（2026年12月2日）：蓄電池が報告する場合の向き別計測、選択可能な蓄電池容量センサー、「設定 > Energy」での推奨メーターの提示、同じ種類の情報源の統合、売電分のクレジットを含む正味コストの表示（[リリースノート](https://www.home-assistant.io/blog/2026/12/02/release-202612/)）。
+- 2026.12のノートには、Home Assistantのアシスタントが管理者に限りEnergyダッシュボードの設定を読み取り・変更し、長期統計を検索できること、どのアシスタントやAIアプリにこれらのツールを渡すかは利用者が決めることも記されています。また、2026.12.2が重大なセキュリティ脆弱性を修正するとして、2026.12.2以降への更新を求めています。
+- **この記事は全体像です。続く3つの記事が個別の要素を扱います。Matterによるインバーター・ヒートポンプ連携、Home Assistant Energyダッシュボードの設定、家全体の蓄電池バックアップです。**
+- 太陽光インバーターやヒートポンプを、メーカーのクラウドアプリではなくMatterで制御するローカル機器として接続するには、Matter太陽光インバーター・ヒートポンプ連携ガイドを参照してください。
+- ダッシュボードの設定そのもの（センサーの追加、コスト追跡の設定、グラフの読み方）は、Home Assistant Energyダッシュボード設定ガイドを参照してください。
+- 停電時に家庭用蓄電池をバックアップとして使うには、家庭用マイクログリッドのガイドを参照してください。
+- まだ太陽光の機器がない場合は、家全体のエネルギー管理を計画する前に、バルコニーソーラーのクラスターで小規模なローカル構成を確認できます。
+- ローカルなエネルギー管理は太陽光パネルがなくても意味がありますか？
+- はい。Home AssistantのEnergyドキュメントは、系統電力、太陽光、蓄電池、ガス、水道、個別機器を別々の情報源として挙げ、1つから始められるとしています。太陽光がなくても、メーターや電力量を測るスマートプラグ数個と、時間帯別料金や動的料金の自動化は可能です。節約額は料金プランと家電によって異なります。
+- Energyダッシュボードを始めるには何が必要ですか？
+- [Energyドキュメント](https://www.home-assistant.io/docs/energy/)によると、電力メーターなど1つの情報源で足り、Home Assistantと連携するエネルギーモニター、スマートプラグ、太陽光インバーター、メーターのいずれもデータを供給できます。[系統電力のドキュメント](https://www.home-assistant.io/docs/energy/electricity-grid/)によると、系統の接続にはkWhの消費センサーが必要で、売電センサーは任意です。
+- 接続した機器の使用量の追跡と自動化は担えます。請求や契約の変更は電力会社側に残り、データによっては電力会社のスマートメーターや料金配信が必要です。お使いのメーターと電力会社が何を提供するか確認してください。
+- クランプ式のセンサーはケーブルに挟んで取り付けますが、分電盤の中の作業は危険で、電源を切る必要があります。知識がなければ有資格の電気工事士に依頼してください。Home Assistantの太陽光ドキュメントは専用の電力量計を最も正確な選択肢とし、電流だけを測る自作クランプは誤った値を示すことがあると警告しています。
+- 制限付きで可能です。Home Assistantはutility_meterで料金区分を定義でき、Nord Pool、EnergyZero、TibberのようなCloud Pollingの連携から動的価格を読み取れるため、そうした自動化には料金配信が必要です。動的料金プランがあるかどうかは電力会社に確認してください。
+- クラウドに依存しないローカル制御のHEMSはありますか？
+- 機器によります。HEMSベンダーのLoxoneは、ローカル制御とオープンプロトコルを選定基準に挙げ、遠隔アクセスとスポット価格のデータには接続が必要だと述べています。Home Assistantでは、2026.10と2026.11のリリースノートが、SolarEdge ModbusとBLUETTI Modbusをアカウントやクラウドなしで使えると説明しています。
+- スマートサーモスタットの内蔵エネルギーレポートとどう違いますか？
+- サーモスタットのアプリはその機器だけを報告し、メーカーのクラウドを使うことがあります。Energyダッシュボードは、追加した情報源（系統電力、太陽光、蓄電池、ガス、水道、機器）を1つのビューにまとめ、自動化はそれらをまとめて操作できます。
+- スマートプラグはローカル対応である必要がありますか？
+- プラグがHome Assistantに報告する必要があります。ローカル連携（Zigbee、Z-Wave、ローカルでポーリングするWi-Fi連携）は、メーカーのクラウドAPIなしで動き続けます。連携のページでIoTクラスを確認してください。
+- はい。2026.11のリリースノートによると、電力しか報告しない機器、太陽光パネル、家全体の消費を追加すると、Home Assistantが電力量センサーの作成を提案します。それ以前は、Energyドキュメントが電力を電力量に変換する積分ヘルパー（リーマン和）を説明しています。
+- 2026年にEnergyダッシュボードで何が変わりましたか？
+- 2026.3で「Now」ビューと水のサンキーチャート、2026.10で蓄電池ごとの放電グラフ、2026.11で電力から電力量への自動変換、2026.12で蓄電池の向き別計測と推奨メーターが追加されました。リリースノートは[2026.3](https://www.home-assistant.io/blog/2026/03/04/release-20263/)、[2026.10](https://www.home-assistant.io/blog/2026/10/07/release-202610/)、[2026.11](https://www.home-assistant.io/blog/2
+- ローカルなスマートホームのエネルギー管理ガイド（2026年）
+- Home Assistantでローカルなエネルギー管理を行う方法。ローカルで報告する機器とクラウドが必要な機器の見分け方、負荷シフトの自動化を説明します。
+- ローカルなエネルギー管理は太陽光パネルがなくても意味がありますか？
+- はい。Home AssistantのEnergyドキュメントは、系統電力、太陽光、蓄電池、ガス、水道、個別機器を別々の情報源として挙げ、1つから始められるとしています。太陽光がなくても、メーターや電力量を測るスマートプラグ数個と、時間帯別料金や動的料金の自動化は可能です。節約額は料金プランと家電によって異なります。
+- Energyダッシュボードを始めるには何が必要ですか？
+- Energyドキュメントによると、電力メーターなど1つの情報源で足り、Home Assistantと連携するエネルギーモニター、スマートプラグ、太陽光インバーター、メーターのいずれもデータを供給できます。系統電力のドキュメントによると、系統の接続にはkWhの消費センサーが必要で、売電センサーは任意です。
+- 接続した機器の使用量の追跡と自動化は担えます。請求や契約の変更は電力会社側に残り、データによっては電力会社のスマートメーターや料金配信が必要です。お使いのメーターと電力会社が何を提供するか確認してください。
+- クランプ式のセンサーはケーブルに挟んで取り付けますが、分電盤の中の作業は危険で、電源を切る必要があります。知識がなければ有資格の電気工事士に依頼してください。Home Assistantの太陽光ドキュメントは専用の電力量計を最も正確な選択肢とし、電流だけを測る自作クランプは誤った値を示すことがあると警告しています。
+- 制限付きで可能です。Home Assistantはutility_meterで料金区分を定義でき、Nord Pool、EnergyZero、TibberのようなCloud Pollingの連携から動的価格を読み取れるため、そうした自動化には料金配信が必要です。動的料金プランがあるかどうかは電力会社に確認してください。
+- クラウドに依存しないローカル制御のHEMSはありますか？
+- 機器によります。HEMSベンダーのLoxoneは、ローカル制御とオープンプロトコルを選定基準に挙げ、遠隔アクセスとスポット価格のデータには接続が必要だと述べています。Home Assistantでは、2026.10と2026.11のリリースノートが、SolarEdge ModbusとBLUETTI Modbusをアカウントやクラウドなしで使えると説明しています。
+- スマートサーモスタットの内蔵エネルギーレポートとどう違いますか？
+- サーモスタットのアプリはその機器だけを報告し、メーカーのクラウドを使うことがあります。Energyダッシュボードは、追加した情報源（系統電力、太陽光、蓄電池、ガス、水道、機器）を1つのビューにまとめ、自動化はそれらをまとめて操作できます。
+- スマートプラグはローカル対応である必要がありますか？
+- プラグがHome Assistantに報告する必要があります。ローカル連携（Zigbee、Z-Wave、ローカルでポーリングするWi-Fi連携）は、メーカーのクラウドAPIなしで動き続けます。連携のページでIoTクラスを確認してください。
+- はい。2026.11のリリースノートによると、電力しか報告しない機器、太陽光パネル、家全体の消費を追加すると、Home Assistantが電力量センサーの作成を提案します。それ以前は、Energyドキュメントが電力を電力量に変換する積分ヘルパー（リーマン和）を説明しています。
+- 2026年にEnergyダッシュボードで何が変わりましたか？
+- 2026.3で「Now」ビューと水のサンキーチャート、2026.10で蓄電池ごとの放電グラフ、2026.11で電力から電力量への自動変換、2026.12で蓄電池の向き別計測と推奨メーターが追加されました。リリースノートは2026.3、2026.10、2026.11、2026.12を参照してください。
+- 本地智能家居能源管理：设置与自动化指南（2026年）
+- 本地智能家居能源管理：设置与自动化指南（2026年）
+- 本地智能家居能源管理是指在你自己掌控的硬件上记录并自动化太阳能、电池和家电的用电，以Home Assistant的能源仪表盘为中枢。哪些数据留在你的网络内，取决于每台设备及其集成：有些通过Modbus、Zigbee或本地API在本地读取，有些则经过厂商云端。本指南介绍三个层次（监测、仪表盘、自动化）、如何逐台检查设备是否依赖云端，以及Home Assistant 2026.3至2026.12的变化。
+- 用Home Assistant做本地能源管理：哪些设备在本地上报数据、哪些需要厂商云端，以及如何用自动化把负荷转移到低价时段，并附2026年版本的仪表盘变化。
+- Home Assistant本地能源管理：检查设备是否本地上报，接入能源仪表盘，并自动化负荷转移。
+- **本地智能家居能源管理分三层：监测（电表、CT钳表或智能插座向Home Assistant上报）、内置的能源仪表盘，以及把负荷转移到低价或光伏发电时段的自动化。**设备是否在本地上报，取决于它的集成。
+- 如何在没有云端仪表盘的情况下本地管理智能家居能源？
+- 以Home Assistant的能源仪表盘为中枢，用在本地读取数据的集成为其供数。Home Assistant文档指出，可以先从电表等单一数据源开始，之后再添加太阳能、电池、燃气、水和单个设备。然后在Home Assistant中创建自动化，让电动车充电、热水、洗衣等高耗电家电在低价或发电量高的时段运行。电价数据源和部分逆变器集成会使用云端服务，请逐一检查（见“检查哪些数据留在本地”）。
+- 起步：先接一个数据源，例如电表（据Home Assistant文档）
+- 本地智能家居能源管理用电表、CT钳表和智能插座为Home Assistant的能源仪表盘供数，并在Home Assistant中运行负荷转移自动化，同时按数据走本地还是云端对设备逐台分类。
+- 与其只在厂商的手机应用里查看太阳能或电池数据，不如把数据接入你自己网络中的Home Assistant。电表或钳表读取主进线，智能插座读取单个家电。Home Assistant再据此决定家电何时运行，例如在光伏发电量高时开始给电动车充电。部分设备仍会把数据发送到厂商云端，具体请看集成文档。
+- 以Home Assistant的能源仪表盘为中枢，汇总电网、太阳能、电池、燃气、水和单个设备。
+- 可以先接一个数据源：Home Assistant文档以电表为例。
+- 设备是否在本地上报取决于其集成：2026.10和2026.11版本说明列出了通过本地网络工作的（SolarEdge Modbus、KACO、BLUETTI）和需要厂商账号的（Sunsynk Connect）。
+- 在Home Assistant中创建负荷转移自动化；Nord Pool、EnergyZero和Tibber的电价数据源在集成文档中标为Cloud Polling。
+- 本文是概览：详细内容见仪表盘设置指南、Matter逆变器与热泵指南和微电网指南。
+- **厂商的能源应用常把你的读数保存在厂商服务器上，本地中枢是把同样的数据留在自己网络里的一种方式。**Vattenfall的德语家庭能源管理系统指南（2026年4月8日，2026年12月22日读取）称，使用厂商应用做详细分析的用户，其数据多半会进入云端。
+- 细粒度的功率数据可能暗示日常作息，例如洗衣机何时运行、电动车何时充电。这是PromptQuorum对隐私风险的判断，并非实测结论。
+- 部分厂商应用需要账号或联网：[2026.10版本说明](https://www.home-assistant.io/blog/2026/10/07/release-202610/)称Sunsynk集成通过Sunsynk Connect账号工作，[2026.11说明](https://www.home-assistant.io/blog/2026/11/04/release-202611/)称Nature Remo的数据经由Nature云端。
+- 本地集成读取的数据，在没有互联网时仍可能继续送达：2026.10说明称SolarEdge Modbus使用逆变器的Modbus TCP接口，无需账号、API密钥或云端。依赖云端电价数据源的自动化仍然需要该数据源。
+- **先监测全屋用电，再添加想要自动化的数据源和家电；据[Home Assistant能源文档](https://www.home-assistant.io/docs/energy/)（2026年12月22日读取），起步只需一个数据源。**
+- Home Assistant把用电分为消耗、生产和存储；文档以电表作为可能的第一个数据源。
+- 电网用电可使用智能电表读取器、CT钳表或专用电能表。[太阳能文档](https://www.home-assistant.io/docs/energy/solar-panels/)称专用电能表是最准确的选项，并警告仅测电流的自制钳表可能读数有误，因为它们假定电压和功率因数，且无法检测电流方向。
+- 本地网络上的智能电表读取器是存在的：2026.10说明列出了Theben Conexa 3.0网关（说明称无需云端）和Bitvis Power Hub，[Powerfox Local](https://www.home-assistant.io/integrations/powerfox_local/)文档称其本地接口需要付费的powerfox PRO订阅。
+- 在高耗电或可调度的家电上加装带电量计量的智能插座，例如电动车充电器、热水器、洗衣机、烘干机和洗碗机。[单个设备文档](https://www.home-assistant.io/docs/energy/individual-devices/)警告，没有设备层级时可能重复计数，因此请核对总量。
+- 仪表盘以kWh计量。据2026.11说明，当你添加只报告功率的设备、太阳能板或全屋用电时，Home Assistant现在会提示创建电量传感器；此前能源文档介绍的是积分辅助器（黎曼和）。
+- 除非打算自动化，PromptQuorum不会单独监测低功耗的常开设备。
+- **“本地”是每个集成各自的属性，而不是Home Assistant本身的属性；购买或依赖某台设备之前，请先阅读该集成的页面。**以下页面于2026年12月22日读取，之后可能变化。
+- 2026.10至2026.12版本说明中描述为本地的：SolarEdge Modbus（无需账号、API密钥或云端）、KACO Modbus、my-PV、Bitvis Power Hub、Theben Conexa、BLUETTI Modbus（据说明无需账号、API密钥或云连接）、E3/DC和Powersensor。
+- 同一批说明中需要厂商账号或云端的：Sunsynk（Sunsynk Connect账号）和Nature Remo（Nature云端）；Powerwall的Teslemetry被描述为本地优先、云端备用。
+- 电价数据源：集成文档把[Nord Pool](https://www.home-assistant.io/integrations/nordpool/)、[EnergyZero](https://www.home-assistant.io/integrations/energyzero/)和[Tibber](https://www.home-assistant.io/integrations/tibber/)列为Cloud Polling。Nord Pool每小时轮询，EnergyZero每10分钟，Tibber需要API令牌，因此基于这些电价的自动化需要该数据源。
+- 选型标准：HEMS厂商[Loxone](https://www.loxone.com/int/products/energy-management/home-energy-management-system/)列出厂商无关、本地控制，以及Modbus、OCPP和EEBUS等开放协议，并称远程访问和现货电价数据需要联网。
+- 被动还是主动：Vattenfall的[HEMS指南](https://www.vattenfall.de/infowelt-energie/solar/hems)区分了只记录和分析的被动HEMS与还会控制设备的主动HEMS；比较产品之前先决定需要哪种。
+- 方法：打开集成页面，查看其IoT类别（Local Polling、Local Push或Cloud Polling），并记下账号或订阅要求。
+- **当自动化把高耗电家电转移到低价或光伏发电时段时，监测才有回报；自动化在Home Assistant中运行，但电价等输入可能来自云端数据源。**
+- 分时电价：把洗碗机、洗衣机和电动车充电器安排在供电商公布的低谷时段。[能源FAQ](https://www.home-assistant.io/docs/energy/faq/)说明，用utility_meter集成定义电价区间，数量按供电商要求而定。
+- 动态电价：电价集成把当前价格作为实体提供，Nord Pool文档介绍了仪表盘选项“Use an entity with current price”。EnergyZero称其市场价格含增值税，但不含能源税和采购成本，请与你的合同对照。
+- 跟随太阳能：当逆变器集成的发电量超过阈值时再启动负荷。太阳能文档介绍了用于预期发电量的Solar Forecast集成（Forecast.Solar），并称可以按计划发电量来自动化。
+- 兼顾电池：如果有储能，把放电留给傍晚高峰；自Home Assistant 2026.12起，电池若上报相关数据，仪表盘可按方向显示电池流向。
+- 依赖仪表盘的费用数字之前，请先把其总量与电表或供电商账单对照。
+- **Home Assistant 2026.3至2026.12新增了实时徽章、水用量追踪、按电池的图表、功率到电量的自动转换以及按方向的电池计量。**
+- 2026.3（2026年3月4日）：带实时功率、燃气流量和水流量徽章的“Now”视图、水的桑基图、Energy标签更名为Electricity，设置拆分为Electricity、Gas和Water标签（[版本说明](https://www.home-assistant.io/blog/2026/03/04/release-20263/)）。
+- 2026.10（2026年10月7日）：用量图中分别显示每块电池的放电，并新增或改进了SolarEdge Modbus、Sunsynk、KACO Modbus、my-PV和Zonneplan等能源集成；已有的Homevolt集成增加了电池模式、功率设定值以及电网进出口限制（[版本说明](https://www.home-assistant.io/blog/2026/10/07/release-202610/)）。
+- 2026.11（2026年11月4日）：“From power to energy in one step”，对只报告功率的设备、太阳能板和全屋用电，Home Assistant会提示创建电量传感器，并新增BLUETTI、KACO RS485和Sofar集成（[版本说明](https://www.home-assistant.io/blog/2026/11/04/release-202611/)）。
+- 2026.12（2026年12月2日）：电池若上报则按方向计量、可选的电池容量传感器、在“设置 > Energy”中给出建议的电表、合并同类型数据源，以及包含返送电量抵扣的净费用（[版本说明](https://www.home-assistant.io/blog/2026/12/02/release-202612/)）。
+- 2026.12说明还称，Home Assistant助手可读取并更改能源仪表盘设置并搜索长期统计，仅限管理员，且由你决定哪个助手或AI应用获得这些工具。说明还称2026.12.2修复了严重的安全漏洞，并要求更新到2026.12.2或更高版本。
+- **本文是概览；接下来三篇分别讲具体部分：基于Matter的逆变器与热泵集成、Home Assistant能源仪表盘的设置，以及全屋电池备用。**
+- 若要把太阳能逆变器或热泵作为由Matter控制的本地设备接入，而不是经过厂商云端应用，请参阅Matter太阳能逆变器与热泵集成指南。
+- 仪表盘本身的配置（添加传感器、设置费用追踪、阅读图表），请参阅Home Assistant能源仪表盘设置指南。
+- 若要在停电时把家用电池作为备用电源，请参阅家庭微电网指南。
+- 如果你还没有太阳能设备，可以先看阳台太阳能专题，了解小规模本地方案是什么样的，再规划全屋能源管理。
+- 不是。Home Assistant能源文档把电网、太阳能、电池、燃气、水和单个设备列为独立的数据源，并说明可以只从一个开始。没有太阳能时，仍可用一块电表或几个带电量计量的智能插座，加上分时电价或动态电价自动化；能节省多少取决于你的电价和家电。
+- 据[能源文档](https://www.home-assistant.io/docs/energy/)，一个数据源就够，例如电表，任何能与Home Assistant集成的能源监测仪、智能插座、太阳能逆变器或电表都可以为其供数。据[电网文档](https://www.home-assistant.io/docs/energy/electricity-grid/)，电网连接需要以kWh计的消耗传感器，返送传感器为可选。
+- 它可以覆盖你所连接设备的用电追踪和自动化。账单和合同变更仍由供电商处理，部分数据源需要供电商的智能电表或电价数据源；请确认你的电表和供电商提供什么。
+- 钳式传感器夹在线缆上即可，但在配电箱内作业有危险，必须先断电；如果没有受过培训，请找有资质的电工。Home Assistant太阳能文档称专用电能表是最准确的选项，并警告仅测电流的自制钳表可能读数有误。
+- 可以，但有限制。Home Assistant可用utility_meter定义电价区间，并从Nord Pool、EnergyZero或Tibber等被标为Cloud Polling的集成读取动态电价，所以这些自动化需要电价数据源。供电商是否提供动态电价，请向供电商咨询。
+- 取决于设备。HEMS厂商Loxone把本地控制和开放协议列为选型标准，并称远程访问和现货电价数据需要联网。在Home Assistant中，2026.10和2026.11版本说明称SolarEdge Modbus和BLUETTI Modbus无需账号和云端。
+- 恒温器的应用只报告该设备，并可能使用厂商云端。能源仪表盘把你添加的数据源（电网、太阳能、电池、燃气、水、设备）汇总到一个视图，自动化可以同时作用于它们。
+- 插座需要向Home Assistant上报数据。本地集成（Zigbee、Z-Wave或本地轮询的Wi-Fi集成）不依赖厂商云端API也能继续工作；请在集成页面查看其IoT类别。
+- 可以。据2026.11版本说明，当你添加只报告功率的设备、太阳能板或全屋用电时，Home Assistant现在会提示创建电量传感器。此前，能源文档介绍用积分辅助器（黎曼和）把功率换算为电量。
+- 2026.3新增“Now”视图和水的桑基图，2026.10新增按电池的放电图，2026.11新增功率到电量的自动转换，2026.12新增按方向的电池计量和建议的电表。参见[2026.3](https://www.home-assistant.io/blog/2026/03/04/release-20263/)、[2026.10](https://www.home-assistant.io/blog/2026/10/07/release-202610/)、[2026.11](https://www.home-assistant.io/blog/2026/11/04/release-202611/
+- 本地智能家居能源管理：设置与自动化指南（2026年）
+- 用Home Assistant做本地能源管理：哪些设备在本地上报数据、哪些需要厂商云端，以及如何用自动化把负荷转移到低价时段，并附2026年版本的仪表盘变化。
+- 不是。Home Assistant能源文档把电网、太阳能、电池、燃气、水和单个设备列为独立的数据源，并说明可以只从一个开始。没有太阳能时，仍可用一块电表或几个带电量计量的智能插座，加上分时电价或动态电价自动化；能节省多少取决于你的电价和家电。
+- 据能源文档，一个数据源就够，例如电表，任何能与Home Assistant集成的能源监测仪、智能插座、太阳能逆变器或电表都可以为其供数。据电网文档，电网连接需要以kWh计的消耗传感器，返送传感器为可选。
+- 它可以覆盖你所连接设备的用电追踪和自动化。账单和合同变更仍由供电商处理，部分数据源需要供电商的智能电表或电价数据源；请确认你的电表和供电商提供什么。
+- 钳式传感器夹在线缆上即可，但在配电箱内作业有危险，必须先断电；如果没有受过培训，请找有资质的电工。Home Assistant太阳能文档称专用电能表是最准确的选项，并警告仅测电流的自制钳表可能读数有误。
+- 可以，但有限制。Home Assistant可用utility_meter定义电价区间，并从Nord Pool、EnergyZero或Tibber等被标为Cloud Polling的集成读取动态电价，所以这些自动化需要电价数据源。供电商是否提供动态电价，请向供电商咨询。
+- 取决于设备。HEMS厂商Loxone把本地控制和开放协议列为选型标准，并称远程访问和现货电价数据需要联网。在Home Assistant中，2026.10和2026.11版本说明称SolarEdge Modbus和BLUETTI Modbus无需账号和云端。
+- 恒温器的应用只报告该设备，并可能使用厂商云端。能源仪表盘把你添加的数据源（电网、太阳能、电池、燃气、水、设备）汇总到一个视图，自动化可以同时作用于它们。
+- 插座需要向Home Assistant上报数据。本地集成（Zigbee、Z-Wave或本地轮询的Wi-Fi集成）不依赖厂商云端API也能继续工作；请在集成页面查看其IoT类别。
+- 可以。据2026.11版本说明，当你添加只报告功率的设备、太阳能板或全屋用电时，Home Assistant现在会提示创建电量传感器。此前，能源文档介绍用积分辅助器（黎曼和）把功率换算为电量。
+- 2026.3新增“Now”视图和水的桑基图，2026.10新增按电池的放电图，2026.11新增功率到电量的自动转换，2026.12新增按方向的电池计量和建议的电表。参见2026.3、2026.10、2026.11和2026.12版本说明。
+- Gestión local de energía en el hogar inteligente (2026)
+- La gestión local de energía en el hogar inteligente consiste en seguir y automatizar el uso de solar, batería y electrodomésticos con hardware que controlas, con el panel de Energía de Home Assistant como centro. Qué partes se quedan en tu red depende de cada dispositivo y de su integración: algunos
+- Gestión local de energía del hogar con Home Assistant: qué dispositivos informan en local, cuáles necesitan la nube del fabricante y cómo desplazar cargas.
+- Gestión local de energía con Home Assistant: comprueba qué dispositivos informan en local, alimenta el panel de Energía y automatiza el desplazamiento de carga.
+- sistema de gestión de energía del hogar
+- gestion local energia hogar inteligente
+- monitorizacion energia local home assistant
+- automatizacion desplazamiento de carga local
+- **La gestión local de energía del hogar tiene tres capas: monitorización (contador, pinza amperimétrica o enchufes inteligentes hacia Home Assistant), el panel de Energía integrado y automatizaciones que desplazan la carga a horas baratas o solares.** Que un dispositivo informe en local depende de s
+- ¿Cómo gestiono la energía del hogar inteligente en local, sin un panel en la nube?
+- Usa el panel de Energía de Home Assistant como centro y aliméntalo con dispositivos cuya integración lea los datos en local. La documentación de Home Assistant indica que puedes empezar con una sola fuente, por ejemplo un contador de electricidad, y añadir después solar, batería, gas, agua y disposi
+- Centro: el panel de Energía de Home Assistant
+- Inicio: una fuente, por ejemplo un contador de electricidad, según la documentación de Home Assistant
+- Comprobar: la documentación de cada integración, flujo local o en la nube
+- Automatizar: desplazar la carga a horas de tarifa baja o de mucha producción solar
+- Siguiente: la guía de configuración del panel y después la integración de inversores y bombas de calor
+- Por qué gestionar la energía en local
+- Comprueba qué se queda en local
+- Cambios recientes del panel de Energía
+- La gestión local de energía del hogar alimenta el panel de Energía de Home Assistant con contadores, pinzas amperimétricas y enchufes inteligentes, y ejecuta automatizaciones de desplazamiento de carga en Home Assistant, clasificando cada dispositivo según su flujo de datos, local o en la nube.
+- En lugar de leer los datos solares o de batería solo en la app del fabricante, los llevas a Home Assistant dentro de tu propia red. Un contador o una pinza lee la acometida principal y los enchufes inteligentes leen cada aparato. Home Assistant decide entonces cuándo funcionan los aparatos, por ejem
+- Usa el panel de Energía de Home Assistant como centro para la red, la solar, la batería, el gas, el agua y los dispositivos individuales.
+- Puedes empezar con una fuente: la documentación de Home Assistant da como ejemplo un contador de electricidad.
+- Que un dispositivo informe en local depende de su integración: las notas de versión 2026.10 y 2026.11 citan algunos que funcionan por la red local (SolarEdge Modbus, KACO, BLUETTI) y uno que necesita una cuenta del fabricante (Sunsynk Connect).
+- Crea automatizaciones de desplazamiento de carga en Home Assistant; los feeds de precios Nord Pool, EnergyZero y Tibber figuran como Cloud Polling en la documentación de integraciones.
+- Esta es la visión general: la guía de configuración del panel, la guía Matter de inversores y bombas de calor y la guía del microgrid dan los detalles.
+- Por qué gestionar la energía en local
+- **Las apps de energía de los fabricantes suelen guardar tus lecturas en los servidores del fabricante; un centro local es una forma de mantener esos mismos datos en tu red.** La guía de Vattenfall sobre sistemas de gestión de energía doméstica (en alemán, 8 de abril de 2026, leída el 22 de diciembre
+- Los datos de potencia detallados pueden sugerir rutinas diarias, como cuándo se pone la lavadora o se carga un coche eléctrico. Es la valoración de PromptQuorum sobre el riesgo para la privacidad, no un hallazgo medido.
+- Algunas apps de fabricantes necesitan una cuenta o conexión a internet: las [notas de versión 2026.10](https://www.home-assistant.io/blog/2026/10/07/release-202610/) describen la integración de Sunsynk como acceso mediante una cuenta de Sunsynk Connect, y las [notas 2026.11](https://www.home-assista
+- Las integraciones locales pueden seguir entregando los datos que leen en local sin internet: las notas 2026.10 describen SolarEdge Modbus como un acceso por la interfaz Modbus TCP del inversor, sin cuenta, sin clave de API y sin nube. Las automatizaciones que dependen de un feed de precios en la nub
+- **Empieza por el consumo de toda la casa y añade después las fuentes y aparatos que quieras automatizar; según la [documentación de Energía de Home Assistant](https://www.home-assistant.io/docs/energy/) (leída el 22 de diciembre de 2026), basta una fuente al principio.**
+- Home Assistant agrupa el uso en consumo, producción y almacenamiento; la documentación cita un contador de electricidad como posible primera fuente.
+- Para el consumo de la red puedes usar un lector de contador inteligente, una pinza amperimétrica o un medidor de energía dedicado. La [documentación solar](https://www.home-assistant.io/docs/energy/solar-panels/) califica el medidor de energía dedicado como la opción más precisa y advierte de que la
+- Existen lectores de contador inteligente en la red local: las notas 2026.10 citan la pasarela Theben Conexa 3.0 (sin nube, según las notas) y el Bitvis Power Hub, y la documentación de [Powerfox Local](https://www.home-assistant.io/integrations/powerfox_local/) indica que su interfaz local requiere 
+- Añade enchufes inteligentes con medición de energía en aparatos de alto consumo o programables, como el cargador del coche, el termo, la lavadora, la secadora y el lavavajillas. La [documentación de dispositivos individuales](https://www.home-assistant.io/docs/energy/individual-devices/) advierte de
+- El panel trabaja en kWh. Según las notas 2026.11, Home Assistant ahora ofrece crear un sensor de energía cuando añades un dispositivo, un panel solar o el consumo de la casa que solo informa de potencia; antes, la documentación de Energía describe el asistente Integral (suma de Riemann) para ello.
+- PromptQuorum no monitorizaría por separado los aparatos de bajo consumo siempre encendidos, salvo que vayas a automatizarlos.
+- Comprueba qué se queda en local
+- **«Local» es una propiedad de cada integración, no de Home Assistant en sí; lee la página de la integración antes de comprar un dispositivo o de depender de él.** Las páginas siguientes se leyeron el 22 de diciembre de 2026 y pueden cambiar.
+- Descritos como locales en las notas de versión 2026.10 a 2026.12: SolarEdge Modbus (sin cuenta, sin clave de API, sin nube), KACO Modbus, my-PV, Bitvis Power Hub, Theben Conexa, BLUETTI Modbus (según las notas, no hace falta cuenta, clave de API ni conexión a la nube), E3/DC y Powersensor.
+- Con cuenta del fabricante o nube, según las mismas notas: Sunsynk (cuenta de Sunsynk Connect) y Nature Remo (nube de Nature); Teslemetry para Powerwall se describe como local primero con respaldo en la nube.
+- Feeds de precios: la documentación de integraciones clasifica [Nord Pool](https://www.home-assistant.io/integrations/nordpool/), [EnergyZero](https://www.home-assistant.io/integrations/energyzero/) y [Tibber](https://www.home-assistant.io/integrations/tibber/) como Cloud Polling. Nord Pool consulta 
+- Criterios de elección: [Loxone](https://www.loxone.com/int/products/energy-management/home-energy-management-system/), un proveedor de HEMS, cita la independencia del fabricante, el control local y protocolos abiertos como Modbus, OCPP y EEBUS, y señala que el acceso remoto y los precios spot necesi
+- Pasivo o activo: la [guía de HEMS de Vattenfall](https://www.vattenfall.de/infowelt-energie/solar/hems) distingue un HEMS pasivo, que solo registra y analiza, de uno activo que además controla dispositivos; decide cuál necesitas antes de comparar productos.
+- Método: abre la página de la integración, lee su clase IoT (Local Polling, Local Push o Cloud Polling) y anota cualquier requisito de cuenta o suscripción.
+- **La monitorización compensa cuando las automatizaciones llevan los aparatos de alto consumo a horas baratas o solares; las automatizaciones se ejecutan en Home Assistant, pero entradas como los precios pueden venir de un feed en la nube.**
+- Tarifas por franjas: programa el lavavajillas, la lavadora y el cargador del coche en las franjas valle que publica tu comercializadora. Las [FAQ de Energía](https://www.home-assistant.io/docs/energy/faq/) indican definir las tarifas con la integración utility_meter, tantas como exija tu proveedor.
+- Precios dinámicos: las integraciones de precios exponen el precio actual como entidad, y la documentación de Nord Pool describe la opción del panel «Use an entity with current price». EnergyZero indica que sus precios de mercado incluyen el IVA pero no el impuesto de energía ni los costes de compra;
+- Seguir la solar: arranca cargas cuando la producción de la integración de tu inversor supere un umbral. La documentación solar describe la integración Solar Forecast (Forecast.Solar) para la producción esperada y dice que puedes automatizar según la producción prevista.
+- Con batería: reserva la descarga para las horas punta de la tarde si tienes almacenamiento; desde Home Assistant 2026.12 el panel puede mostrar los flujos de la batería por sentido cuando la batería los informa.
+- Compara los totales del panel con tu contador o tu factura antes de fiarte de las cifras de coste.
+- Cambios recientes del panel de Energía de Home Assistant
+- **Las versiones 2026.3 a 2026.12 de Home Assistant añadieron insignias en vivo, seguimiento del agua, gráficos por batería, conversión automática de potencia a energía y medición de batería por sentido.**
+- 2026.3 (4 de marzo de 2026): una vista Ahora con insignias de potencia en tiempo real, caudal de gas y de agua, un diagrama de Sankey del agua, la pestaña Energía renombrada como Electricidad y los ajustes divididos en pestañas Electricidad, Gas y Agua ([notas de versión](https://www.home-assistant.
+- 2026.10 (7 de octubre de 2026): la descarga de cada batería mostrada por separado en el gráfico de uso, además de integraciones de energía nuevas o mejoradas, entre ellas SolarEdge Modbus, Sunsynk, KACO Modbus, my-PV y Zonneplan; la integración Homevolt existente ganó modo de batería, consigna de po
+- 2026.11 (4 de noviembre de 2026): «From power to energy in one step», donde Home Assistant ofrece crear el sensor de energía para dispositivos, paneles solares y consumo de la casa que solo informan de potencia, además de integraciones de BLUETTI, KACO RS485 y Sofar ([notas de versión](https://www.h
+- 2026.12 (2 de diciembre de 2026): baterías medidas por sentido si la batería lo informa, sensor de capacidad seleccionable, contadores sugeridos en Ajustes > Energía, combinación de fuentes del mismo tipo y coste neto que incluye el crédito por la energía devuelta ([notas de versión](https://www.hom
+- Las notas 2026.12 también indican que el asistente de Home Assistant puede leer y cambiar los ajustes del panel de Energía y buscar en las estadísticas a largo plazo, solo para administradores, y que tú decides qué asistente o app de IA recibe esas herramientas. Señalan que la 2026.12.2 corrige vuln
+- **Este artículo es la visión general; los tres siguientes tratan cada pieza: la integración Matter de inversores y bombas de calor, la configuración del panel de Energía y el respaldo con batería para toda la casa.**
+- Para conectar un inversor solar o una bomba de calor como dispositivo local controlado por Matter en lugar de una app en la nube del fabricante, consulta la guía de integración Matter de inversores solares y bombas de calor.
+- Para la configuración del panel en sí (añadir sensores, configurar el seguimiento de costes, leer los gráficos), consulta la guía de configuración del panel de Energía de Home Assistant.
+- Para usar una batería doméstica como respaldo en los apagones, consulta la guía del microgrid doméstico.
+- Si aún no tienes hardware solar, el clúster de solar de balcón muestra cómo es una instalación local pequeña antes de planificar la gestión de energía de toda la casa.
+- No. La documentación de Energía de Home Assistant presenta la red, la solar, la batería, el gas, el agua y los dispositivos individuales como fuentes separadas y dice que puedes empezar con una. Sin solar, siguen siendo posibles un contador o unos pocos enchufes inteligentes con medición más automat
+- ¿Qué necesita el panel de Energía para empezar?
+- Según la [documentación de Energía](https://www.home-assistant.io/docs/energy/), basta una fuente, por ejemplo un contador de electricidad, y cualquier monitor de energía, enchufe inteligente, inversor solar o contador que se integre con Home Assistant puede alimentarlo. Según la [documentación de l
+- ¿Esto reemplaza la app de mi compañía eléctrica?
+- Puede cubrir el seguimiento del consumo y las automatizaciones de los dispositivos que conectes. La facturación y los cambios de contrato siguen con tu comercializadora, y algunas fuentes de datos necesitan el contador inteligente de la compañía o un feed de precios; comprueba qué ofrecen tu contado
+- ¿Es difícil instalar una pinza amperimétrica?
+- Los sensores de pinza se enganchan alrededor de un cable, pero trabajar dentro de un cuadro eléctrico es peligroso y exige cortar la corriente; contrata a un electricista autorizado si no tienes formación. La documentación solar de Home Assistant cita el medidor de energía dedicado como la opción má
+- ¿Puedo automatizar según una tarifa eléctrica variable?
+- Sí, con límites. Home Assistant puede definir tarifas con utility_meter y leer precios dinámicos de integraciones como Nord Pool, EnergyZero o Tibber, clasificadas como Cloud Polling, así que esas automatizaciones necesitan el feed de precios. Si tu comercializadora ofrece una tarifa dinámica es alg
+- ¿Existe un HEMS con control local y sin depender de la nube?
+- Depende de los dispositivos. Loxone, un proveedor de HEMS, cita el control local y los protocolos abiertos como criterios de elección y señala que el acceso remoto y los precios spot necesitan conexión. En Home Assistant, las notas de versión 2026.10 y 2026.11 describen SolarEdge Modbus y BLUETTI Mo
+- ¿En qué se diferencia de los informes de energía de un termostato inteligente?
+- La app de un termostato informa sobre ese dispositivo y puede usar la nube del fabricante. El panel de Energía reúne en una vista las fuentes que añadas (red, solar, batería, gas, agua, dispositivos), y las automatizaciones pueden actuar sobre todas a la vez.
+- ¿Los enchufes inteligentes deben ser locales para que funcione?
+- El enchufe debe informar a Home Assistant. Una integración local (Zigbee, Z-Wave o Wi-Fi consultado en local) sigue funcionando sin la API en la nube del fabricante; comprueba la clase IoT en la página de la integración.
+- Mi dispositivo solo informa de vatios. ¿Puedo usarlo?
+- Sí. Según las notas de versión 2026.11, Home Assistant ahora ofrece crear el sensor de energía cuando añades un dispositivo, un panel solar o el consumo de la casa que solo informa de potencia. Antes, la documentación de Energía describe el asistente Integral (suma de Riemann) para convertir potenci
+- ¿Qué cambió en el panel de Energía en 2026?
+- La 2026.3 añadió la vista Ahora y un diagrama de Sankey del agua, la 2026.10 gráficos de descarga por batería, la 2026.11 la conversión automática de potencia a energía y la 2026.12 la medición de batería por sentido y los contadores sugeridos. Consulta las notas de versión [2026.3](https://www.home
+- Gestión local de energía del hogar con Home Assistant: qué dispositivos informan en local, cuáles necesitan la nube del fabricante y cómo desplazar cargas.
+- No. La documentación de Energía de Home Assistant presenta la red, la solar, la batería, el gas, el agua y los dispositivos individuales como fuentes separadas y dice que puedes empezar con una. Sin solar, siguen siendo posibles un contador o unos pocos enchufes inteligentes con medición más automat
+- ¿Qué necesita el panel de Energía para empezar?
+- Según la documentación de Energía, basta una fuente, por ejemplo un contador de electricidad, y cualquier monitor de energía, enchufe inteligente, inversor solar o contador que se integre con Home Assistant puede alimentarlo. Según la documentación de la red eléctrica, una conexión a la red necesita
+- ¿Esto reemplaza la app de mi compañía eléctrica?
+- Puede cubrir el seguimiento del consumo y las automatizaciones de los dispositivos que conectes. La facturación y los cambios de contrato siguen con tu comercializadora, y algunas fuentes de datos necesitan el contador inteligente de la compañía o un feed de precios; comprueba qué ofrecen tu contado
+- ¿Es difícil instalar una pinza amperimétrica?
+- Los sensores de pinza se enganchan alrededor de un cable, pero trabajar dentro de un cuadro eléctrico es peligroso y exige cortar la corriente; contrata a un electricista autorizado si no tienes formación. La documentación solar de Home Assistant cita el medidor de energía dedicado como la opción má
+- ¿Puedo automatizar según una tarifa eléctrica variable?
+- Sí, con límites. Home Assistant puede definir tarifas con utility_meter y leer precios dinámicos de integraciones como Nord Pool, EnergyZero o Tibber, clasificadas como Cloud Polling, así que esas automatizaciones necesitan el feed de precios. Si tu comercializadora ofrece una tarifa dinámica es alg
+- ¿Existe un HEMS con control local y sin depender de la nube?
+- Depende de los dispositivos. Loxone, un proveedor de HEMS, cita el control local y los protocolos abiertos como criterios de elección y señala que el acceso remoto y los precios spot necesitan conexión. En Home Assistant, las notas de versión 2026.10 y 2026.11 describen SolarEdge Modbus y BLUETTI Mo
+- ¿En qué se diferencia de los informes de energía de un termostato inteligente?
+- La app de un termostato informa sobre ese dispositivo y puede usar la nube del fabricante. El panel de Energía reúne en una vista las fuentes que añadas (red, solar, batería, gas, agua, dispositivos), y las automatizaciones pueden actuar sobre todas a la vez.
+- ¿Los enchufes inteligentes deben ser locales para que funcione?
+- El enchufe debe informar a Home Assistant. Una integración local (Zigbee, Z-Wave o Wi-Fi consultado en local) sigue funcionando sin la API en la nube del fabricante; comprueba la clase IoT en la página de la integración.
+- Mi dispositivo solo informa de vatios. ¿Puedo usarlo?
+- Sí. Según las notas de versión 2026.11, Home Assistant ahora ofrece crear el sensor de energía cuando añades un dispositivo, un panel solar o el consumo de la casa que solo informa de potencia. Antes, la documentación de Energía describe el asistente Integral (suma de Riemann) para convertir potenci
+- ¿Qué cambió en el panel de Energía en 2026?
+- La 2026.3 añadió la vista Ahora y un diagrama de Sankey del agua, la 2026.10 gráficos de descarga por batería, la 2026.11 la conversión automática de potencia a energía y la 2026.12 la medición de batería por sentido y los contadores sugeridos. Consulta las notas de versión 2026.3, 2026.10, 2026.11 
+- Gestão local de energia na casa inteligente (2026)
+- Gestão local de energia na casa inteligente significa acompanhar e automatizar o uso de solar, bateria e eletrodomésticos em hardware que você controla, com o painel de Energia do Home Assistant como centro. O que fica na sua rede depende de cada dispositivo e da integração: alguns leem localmente p
+- Gestão local de energia com Home Assistant: quais dispositivos informam localmente, quais exigem a nuvem do fabricante e como deslocar cargas.
+- Gestão local de energia com Home Assistant: veja quais dispositivos informam localmente, alimente o painel de Energia e automatize o deslocamento de carga.
+- gestao local energia casa inteligente
+- monitoramento de energia local home assistant
+- automacao deslocamento de carga local
+- painel de energia privado casa
+- **A gestão local de energia da casa tem três camadas: monitoramento (medidor, sensor CT ou tomadas inteligentes ligados ao Home Assistant), o painel de Energia integrado e automações que deslocam a carga para horas baratas ou solares.** Se um dispositivo informa localmente depende da integração dele
+- Como gerencio a energia da casa inteligente localmente, sem um painel na nuvem?
+- Use o painel de Energia do Home Assistant como centro e alimente-o com dispositivos cuja integração leia os dados localmente. A documentação do Home Assistant diz que você pode começar com uma única fonte, como um medidor de eletricidade, e acrescentar depois solar, bateria, gás, água e dispositivos
+- Centro: o painel de Energia do Home Assistant
+- Início: uma fonte, como um medidor de eletricidade, segundo a documentação do Home Assistant
+- Verificar: a documentação de cada integração, fluxo local ou na nuvem
+- Automatizar: deslocar a carga para horas de tarifa baixa ou de muita geração solar
+- Próximo: o guia de configuração do painel e depois a integração de inversores e bombas de calor
+- Por que gerenciar a energia localmente
+- Verifique o que fica local
+- Mudanças recentes no painel de Energia
+- Onde isso se encaixa na stack
+- A gestão local de energia da casa alimenta o painel de Energia do Home Assistant com medidores, sensores de corrente CT e tomadas inteligentes e executa automações de deslocamento de carga no Home Assistant, classificando cada dispositivo conforme o fluxo de dados, local ou na nuvem.
+- Em vez de ler os dados de solar ou bateria só no aplicativo do fabricante, você os leva para o Home Assistant dentro da sua própria rede. Um medidor ou sensor lê a entrada principal e tomadas inteligentes leem cada aparelho. O Home Assistant decide então quando os aparelhos funcionam, por exemplo, c
+- Use o painel de Energia do Home Assistant como centro para rede, solar, bateria, gás, água e dispositivos individuais.
+- Você pode começar com uma fonte: a documentação do Home Assistant dá como exemplo um medidor de eletricidade.
+- Se um dispositivo informa localmente depende da integração: as notas de versão 2026.10 e 2026.11 citam alguns que funcionam pela rede local (SolarEdge Modbus, KACO, BLUETTI) e um que exige conta do fabricante (Sunsynk Connect).
+- Crie automações de deslocamento de carga no Home Assistant; os feeds de preços Nord Pool, EnergyZero e Tibber constam como Cloud Polling na documentação das integrações.
+- Esta é a visão geral: o guia de configuração do painel, o guia Matter de inversores e bombas de calor e o guia de microgrid trazem os detalhes.
+- Por que gerenciar a energia localmente
+- **Os aplicativos de energia dos fabricantes costumam manter suas leituras nos servidores do fabricante; um centro local é uma forma de manter os mesmos dados na sua rede.** O guia da Vattenfall sobre sistemas de gestão de energia residencial (em alemão, 8 de abril de 2026, lido em 22 de dezembro de 
+- Dados detalhados de potência podem sugerir rotinas diárias, como quando a máquina de lavar roda ou o carro elétrico carrega. Esta é a avaliação da PromptQuorum sobre o risco à privacidade, não um achado medido.
+- Alguns aplicativos de fabricantes exigem conta ou conexão com a internet: as [notas de versão 2026.10](https://www.home-assistant.io/blog/2026/10/07/release-202610/) descrevem a integração Sunsynk como acesso por uma conta Sunsynk Connect, e as [notas 2026.11](https://www.home-assistant.io/blog/2026
+- Integrações locais podem continuar entregando os dados que leem localmente sem internet: as notas 2026.10 descrevem o SolarEdge Modbus como acesso pela interface Modbus TCP do inversor, sem conta, sem chave de API e sem nuvem. Automações que dependem de um feed de preços na nuvem continuam precisand
+- **Comece pelo consumo da casa inteira e depois acrescente as fontes e os aparelhos que quer automatizar; segundo a [documentação de Energia do Home Assistant](https://www.home-assistant.io/docs/energy/) (lida em 22 de dezembro de 2026), uma fonte basta no início.**
+- O Home Assistant agrupa o uso em consumo, produção e armazenamento; a documentação cita um medidor de eletricidade como possível primeira fonte.
+- Para o consumo da rede você pode usar um leitor de medidor inteligente, um sensor de corrente CT ou um medidor de energia dedicado. A [documentação solar](https://www.home-assistant.io/docs/energy/solar-panels/) chama o medidor de energia dedicado de opção mais precisa e alerta que sensores de corre
+- Existem leitores de medidor inteligente na rede local: as notas 2026.10 citam o gateway Theben Conexa 3.0 (sem nuvem, segundo as notas) e o Bitvis Power Hub, e a documentação do [Powerfox Local](https://www.home-assistant.io/integrations/powerfox_local/) diz que a interface local exige uma assinatur
+- Acrescente tomadas inteligentes com medição de energia em aparelhos de alto consumo ou programáveis, como carregador do carro, aquecedor de água, máquina de lavar, secadora e lava-louças. A [documentação de dispositivos individuais](https://www.home-assistant.io/docs/energy/individual-devices/) aler
+- O painel trabalha em kWh. Segundo as notas 2026.11, o Home Assistant agora oferece criar um sensor de energia quando você adiciona um dispositivo, um painel solar ou o consumo da casa que informa apenas potência; antes disso, a documentação de Energia descreve o auxiliar Integral (soma de Riemann) p
+- A PromptQuorum não monitoraria individualmente aparelhos de baixo consumo sempre ligados, a menos que você pretenda automatizá-los.
+- Verifique o que fica local
+- **“Local” é uma propriedade de cada integração, não do Home Assistant em si; leia a página da integração antes de comprar um dispositivo ou depender dele.** As páginas abaixo foram lidas em 22 de dezembro de 2026 e podem mudar.
+- Descritos como locais nas notas de versão 2026.10 a 2026.12: SolarEdge Modbus (sem conta, sem chave de API, sem nuvem), KACO Modbus, my-PV, Bitvis Power Hub, Theben Conexa, BLUETTI Modbus (segundo as notas, não é preciso conta, chave de API nem conexão com a nuvem), E3/DC e Powersensor.
+- Com conta do fabricante ou nuvem, segundo as mesmas notas: Sunsynk (conta Sunsynk Connect) e Nature Remo (nuvem da Nature); o Teslemetry para Powerwall é descrito como local primeiro com reserva na nuvem.
+- Feeds de preços: a documentação das integrações classifica [Nord Pool](https://www.home-assistant.io/integrations/nordpool/), [EnergyZero](https://www.home-assistant.io/integrations/energyzero/) e [Tibber](https://www.home-assistant.io/integrations/tibber/) como Cloud Polling. O Nord Pool consulta a
+- Critérios de escolha: a [Loxone](https://www.loxone.com/int/products/energy-management/home-energy-management-system/), fornecedora de HEMS, cita independência de fabricante, controle local e protocolos abertos como Modbus, OCPP e EEBUS, e diz que o acesso remoto e os preços spot precisam de conexão
+- Passivo ou ativo: o [guia de HEMS da Vattenfall](https://www.vattenfall.de/infowelt-energie/solar/hems) distingue um HEMS passivo, que apenas registra e analisa, de um ativo, que também controla dispositivos; decida qual precisa antes de comparar produtos.
+- Método: abra a página da integração, leia a classe IoT (Local Polling, Local Push ou Cloud Polling) e anote qualquer exigência de conta ou assinatura.
+- **O monitoramento compensa quando as automações levam aparelhos de alto consumo para horas baratas ou solares; as automações rodam no Home Assistant, mas entradas como preços podem vir de um feed na nuvem.**
+- Tarifas por horário: programe a lava-louças, a máquina de lavar e o carregador do carro nas faixas fora de ponta que sua distribuidora publica. As [FAQ de Energia](https://www.home-assistant.io/docs/energy/faq/) dizem para definir as tarifas com a integração utility_meter, quantas sua concessionária
+- Preços dinâmicos: integrações de preços expõem o preço atual como entidade, e a documentação do Nord Pool descreve a opção do painel “Use an entity with current price”. O EnergyZero informa que seus preços de mercado incluem IVA, mas não o imposto de energia nem os custos de compra; compare com seu 
+- Acompanhar o solar: inicie cargas quando a geração da integração do seu inversor passar de um limite. A documentação solar descreve a integração Solar Forecast (Forecast.Solar) para a geração esperada e diz que dá para automatizar pela geração prevista.
+- Com bateria: reserve a descarga para o horário de ponta da noite se você tem armazenamento; desde o Home Assistant 2026.12, o painel pode mostrar os fluxos da bateria por sentido quando a bateria os informa.
+- Compare os totais do painel com seu medidor ou sua conta de luz antes de confiar nos valores de custo.
+- Mudanças recentes no painel de Energia do Home Assistant
+- **As versões 2026.3 a 2026.12 do Home Assistant trouxeram selos ao vivo, acompanhamento de água, gráficos por bateria, conversão automática de potência em energia e medição de bateria por sentido.**
+- 2026.3 (4 de março de 2026): uma visão Agora com selos de potência em tempo real, vazão de gás e de água, um diagrama de Sankey da água, a aba Energia renomeada como Eletricidade e as configurações divididas em abas Eletricidade, Gás e Água ([notas de versão](https://www.home-assistant.io/blog/2026/
+- 2026.10 (7 de outubro de 2026): a descarga de cada bateria mostrada separadamente no gráfico de uso, além de integrações de energia novas ou melhoradas, incluindo SolarEdge Modbus, Sunsynk, KACO Modbus, my-PV e Zonneplan; a integração Homevolt existente ganhou modo de bateria, ponto de ajuste de pot
+- 2026.11 (4 de novembro de 2026): “From power to energy in one step”, em que o Home Assistant oferece criar o sensor de energia para dispositivos, painéis solares e consumo da casa que informam apenas potência, além de integrações BLUETTI, KACO RS485 e Sofar ([notas de versão](https://www.home-assist
+- 2026.12 (2 de dezembro de 2026): baterias medidas por sentido se a bateria informar, sensor de capacidade selecionável, medidores sugeridos em Configurações > Energia, combinação de fontes do mesmo tipo e custo líquido que inclui o crédito pela energia devolvida ([notas de versão](https://www.home-a
+- As notas 2026.12 também dizem que o assistente do Home Assistant pode ler e alterar as configurações do painel de Energia e pesquisar as estatísticas de longo prazo, apenas para administradores, e que você decide qual assistente ou aplicativo de IA recebe essas ferramentas. Elas afirmam que a 2026.1
+- Onde isso se encaixa na stack
+- **Este artigo é a visão geral; os três seguintes tratam de cada peça: a integração Matter de inversores e bombas de calor, a configuração do painel de Energia e o backup com bateria para a casa toda.**
+- Para conectar um inversor solar ou uma bomba de calor como dispositivo local controlado por Matter, em vez de um aplicativo na nuvem do fabricante, veja o guia de integração Matter de inversores solares e bombas de calor.
+- Para a configuração do painel em si (adicionar sensores, configurar o acompanhamento de custos, ler os gráficos), veja o guia de configuração do painel de Energia do Home Assistant.
+- Para usar uma bateria residencial como backup em quedas de energia, veja o guia de microgrid residencial.
+- Se você ainda não tem hardware solar, o cluster de solar de varanda mostra como é uma instalação local pequena antes de planejar a gestão de energia da casa toda.
+- Não. A documentação de Energia do Home Assistant lista rede, solar, bateria, gás, água e dispositivos individuais como fontes separadas e diz que você pode começar com uma. Sem solar, ainda são possíveis um medidor ou algumas tomadas inteligentes com medição mais automações por horário ou por preço 
+- O que o painel de Energia precisa para começar?
+- Segundo a [documentação de Energia](https://www.home-assistant.io/docs/energy/), uma fonte basta, por exemplo um medidor de eletricidade, e qualquer monitor de energia, tomada inteligente, inversor solar ou medidor integrado ao Home Assistant pode alimentá-lo. Segundo a [documentação da rede elétric
+- Isso substitui o aplicativo da minha distribuidora de energia?
+- Pode cobrir o acompanhamento de consumo e as automações dos dispositivos que você conectar. Cobrança e mudanças de contrato continuam com a distribuidora, e algumas fontes de dados exigem o medidor inteligente da distribuidora ou um feed de preços; verifique o que seu medidor e sua distribuidora ofe
+- É difícil instalar um sensor de corrente CT?
+- Sensores de pinça se encaixam em volta de um cabo, mas trabalhar dentro do quadro de disjuntores é perigoso e exige desligar a energia; contrate um eletricista habilitado se você não tiver treinamento. A documentação solar do Home Assistant cita o medidor de energia dedicado como a opção mais precis
+- Posso automatizar em torno de uma tarifa de eletricidade variável?
+- Sim, com limites. O Home Assistant pode definir tarifas com utility_meter e ler preços dinâmicos de integrações como Nord Pool, EnergyZero ou Tibber, classificadas como Cloud Polling; essas automações, portanto, precisam do feed de preços. Se sua distribuidora oferece uma tarifa dinâmica é uma pergu
+- Existe um HEMS com controle local e sem dependência da nuvem?
+- Depende dos dispositivos. A Loxone, fornecedora de HEMS, cita controle local e protocolos abertos como critérios de escolha e diz que o acesso remoto e os preços spot precisam de conexão. No Home Assistant, as notas de versão 2026.10 e 2026.11 descrevem o SolarEdge Modbus e o BLUETTI Modbus como uti
+- Como isso difere dos relatórios de energia de um termostato inteligente?
+- O aplicativo de um termostato informa sobre aquele dispositivo e pode usar a nuvem do fabricante. O painel de Energia reúne em uma visão as fontes que você adiciona (rede, solar, bateria, gás, água, dispositivos), e as automações podem agir sobre todas juntas.
+- As tomadas inteligentes precisam ser locais para isso funcionar?
+- A tomada precisa informar ao Home Assistant. Uma integração local (Zigbee, Z-Wave ou Wi-Fi consultado localmente) continua funcionando sem a API na nuvem do fabricante; confira a classe IoT na página da integração.
+- Meu dispositivo só informa watts. Posso usá-lo?
+- Sim. Segundo as notas de versão 2026.11, o Home Assistant agora oferece criar o sensor de energia quando você adiciona um dispositivo, um painel solar ou o consumo da casa que informa apenas potência. Antes, a documentação de Energia descreve o auxiliar Integral (soma de Riemann) para converter potê
+- O que mudou no painel de Energia em 2026?
+- A 2026.3 trouxe a visão Agora e um diagrama de Sankey da água, a 2026.10 gráficos de descarga por bateria, a 2026.11 a conversão automática de potência em energia e a 2026.12 a medição de bateria por sentido e medidores sugeridos. Veja as notas de versão [2026.3](https://www.home-assistant.io/blog/2
+- Gestão local de energia com Home Assistant: quais dispositivos informam localmente, quais exigem a nuvem do fabricante e como deslocar cargas.
+- Não. A documentação de Energia do Home Assistant lista rede, solar, bateria, gás, água e dispositivos individuais como fontes separadas e diz que você pode começar com uma. Sem solar, ainda são possíveis um medidor ou algumas tomadas inteligentes com medição mais automações por horário ou por preço 
+- O que o painel de Energia precisa para começar?
+- Segundo a documentação de Energia, uma fonte basta, por exemplo um medidor de eletricidade, e qualquer monitor de energia, tomada inteligente, inversor solar ou medidor integrado ao Home Assistant pode alimentá-lo. Segundo a documentação da rede elétrica, uma conexão de rede precisa de um sensor de 
+- Isso substitui o aplicativo da minha distribuidora de energia?
+- Pode cobrir o acompanhamento de consumo e as automações dos dispositivos que você conectar. Cobrança e mudanças de contrato continuam com a distribuidora, e algumas fontes de dados exigem o medidor inteligente da distribuidora ou um feed de preços; verifique o que seu medidor e sua distribuidora ofe
+- É difícil instalar um sensor de corrente CT?
+- Sensores de pinça se encaixam em volta de um cabo, mas trabalhar dentro do quadro de disjuntores é perigoso e exige desligar a energia; contrate um eletricista habilitado se você não tiver treinamento. A documentação solar do Home Assistant cita o medidor de energia dedicado como a opção mais precis
+- Posso automatizar em torno de uma tarifa de eletricidade variável?
+- Sim, com limites. O Home Assistant pode definir tarifas com utility_meter e ler preços dinâmicos de integrações como Nord Pool, EnergyZero ou Tibber, classificadas como Cloud Polling; essas automações, portanto, precisam do feed de preços. Se sua distribuidora oferece uma tarifa dinâmica é uma pergu
+- Existe um HEMS com controle local e sem dependência da nuvem?
+- Depende dos dispositivos. A Loxone, fornecedora de HEMS, cita controle local e protocolos abertos como critérios de escolha e diz que o acesso remoto e os preços spot precisam de conexão. No Home Assistant, as notas de versão 2026.10 e 2026.11 descrevem o SolarEdge Modbus e o BLUETTI Modbus como uti
+- Como isso difere dos relatórios de energia de um termostato inteligente?
+- O aplicativo de um termostato informa sobre aquele dispositivo e pode usar a nuvem do fabricante. O painel de Energia reúne em uma visão as fontes que você adiciona (rede, solar, bateria, gás, água, dispositivos), e as automações podem agir sobre todas juntas.
+- As tomadas inteligentes precisam ser locais para isso funcionar?
+- A tomada precisa informar ao Home Assistant. Uma integração local (Zigbee, Z-Wave ou Wi-Fi consultado localmente) continua funcionando sem a API na nuvem do fabricante; confira a classe IoT na página da integração.
+- Meu dispositivo só informa watts. Posso usá-lo?
+- Sim. Segundo as notas de versão 2026.11, o Home Assistant agora oferece criar o sensor de energia quando você adiciona um dispositivo, um painel solar ou o consumo da casa que informa apenas potência. Antes, a documentação de Energia descreve o auxiliar Integral (soma de Riemann) para converter potê
+- O que mudou no painel de Energia em 2026?
+- A 2026.3 trouxe a visão Agora e um diagrama de Sankey da água, a 2026.10 gráficos de descarga por bateria, a 2026.11 a conversão automática de potência em energia e a 2026.12 a medição de bateria por sentido e medidores sugeridos. Veja as notas de versão 2026.3, 2026.10, 2026.11 e 2026.12.
+- دليل نظام مراقبة الطاقة المنزلية المحلي (⁨2026⁩)
+- دليل نظام مراقبة الطاقة المنزلية المحلي (⁨2026⁩)
+- إدارة الطاقة المحلية في المنزل الذكي تعني تتبع استهلاك الطاقة الشمسية والبطارية والأجهزة وأتمتته على أجهزة تتحكم بها، مع لوحة Energy في Home Assistant كمركز. وما يبقى منها داخل شبكتك يتوقف على كل جهاز وكل تكامل: بعضها يقرأ محليًا عبر Modbus أو Zigbee أو واجهة API محلية، وبعضها يمر عبر سحابة الشركة ا
+- نظام مراقبة الطاقة المنزلية محليًا مع Home Assistant: أي الأجهزة ترسل بياناتها محليًا، وأيها يحتاج سحابة الشركة المصنّعة، وكيف تنقل الأحمال.
+- مراقبة وإدارة الطاقة المنزلية محليًا مع Home Assistant: تحقق من الأجهزة المحلية، وغذِّ لوحة Energy، وأتمت نقل الأحمال.
+- نظام مراقبة الطاقة المنزلية
+- جهاز مراقبة الطاقة للمنزل بأكمله
+- إدارة الطاقة المنزلية محليًا
+- Home Assistant لوحة Energy
+- **إدارة الطاقة المحلية في المنزل الذكي لها ثلاث طبقات: المراقبة (عدّاد أو مشبك تيار CT أو مقابس ذكية ترسل إلى Home Assistant)، ولوحة Energy المدمجة، وأتمتة تنقل الحمل إلى ساعات التعرفة الرخيصة أو الإنتاج الشمسي.** وكون الجهاز يرسل محليًا يتوقف على تكامله.
+- استخدم لوحة Energy في Home Assistant كمركز، وغذِّها بأجهزة يقرأ تكاملها البيانات محليًا. تقول وثائق Home Assistant إنه يمكنك البدء بمصدر واحد، مثل عدّاد الكهرباء، ثم إضافة الطاقة الشمسية والبطارية والغاز والمياه والأجهزة الفردية لاحقًا. بعد ذلك أنشئ في Home Assistant أتمتة تشغّل الأجهزة عالية الاسته
+- المركز: لوحة Energy في Home Assistant
+- البداية: مصدر واحد، مثل عدّاد الكهرباء، بحسب وثائق Home Assistant
+- التحقق: وثائق كل تكامل لمعرفة مسار البيانات محليًا أم سحابيًا
+- الأتمتة: نقل الحمل إلى ساعات التعرفة الرخيصة أو الإنتاج الشمسي العالي
+- التالي: دليل إعداد اللوحة، ثم تكامل العاكس والمضخة الحرارية
+- موقع هذا الدليل في المنظومة
+- تغذّي إدارة الطاقة المحلية في المنزل الذكي لوحة Energy في Home Assistant من العدّادات ومشابك تيار CT والمقابس الذكية، وتشغّل أتمتة نقل الأحمال داخل Home Assistant، مع تصنيف كل جهاز بحسب مسار بياناته محليًا أم سحابيًا.
+- بدلًا من قراءة بيانات الطاقة الشمسية أو البطارية في تطبيق الشركة المصنّعة فقط، تنقل الأرقام إلى Home Assistant داخل شبكتك. يقرأ عدّاد أو مشبك التغذية الرئيسية، وتقرأ المقابس الذكية كل جهاز على حدة. ثم يقرر Home Assistant متى تعمل الأجهزة، مثل بدء شحن السيارة الكهربائية عندما يكون الإنتاج الشمسي مرتف
+- استخدم لوحة Energy في Home Assistant كمركز للشبكة والطاقة الشمسية والبطارية والغاز والمياه والأجهزة الفردية.
+- يمكنك البدء بمصدر واحد: تذكر وثائق Home Assistant عدّاد الكهرباء مثالًا.
+- كون الجهاز يرسل محليًا يتوقف على تكامله: تذكر ملاحظات الإصدار 2026.10 و2026.11 بعضها يعمل عبر الشبكة المحلية (SolarEdge Modbus وKACO وBLUETTI) وواحدًا يحتاج حساب الشركة المصنّعة (Sunsynk Connect).
+- أنشئ أتمتة نقل الأحمال في Home Assistant؛ وخلاصات الأسعار Nord Pool وEnergyZero وTibber مدرجة في وثائق التكاملات على أنها Cloud Polling.
+- هذه نظرة عامة: أدلة إعداد اللوحة وتكامل Matter للعاكسات والمضخات الحرارية والشبكة المصغرة تغطي التفاصيل.
+- **كثيرًا ما تحتفظ تطبيقات الطاقة التابعة للشركات المصنّعة بقراءاتك على خوادم الشركة؛ والمركز المحلي وسيلة لإبقاء البيانات نفسها داخل شبكتك.** يذكر دليل Vattenfall الألماني لأنظمة إدارة الطاقة المنزلية (8 أبريل 2026، قُرئ في 22 ديسمبر 2026) أن بيانات من يستخدمون التحليلات التفصيلية عبر تطبيقات الشركا
+- قد تلمّح بيانات الطاقة التفصيلية إلى الروتين اليومي، مثل وقت تشغيل الغسالة أو شحن السيارة الكهربائية. هذا تقدير PromptQuorum لمخاطر الخصوصية وليس نتيجة قياس.
+- تحتاج بعض تطبيقات الشركات المصنّعة إلى حساب أو اتصال بالإنترنت: تصف [ملاحظات الإصدار 2026.10](https://www.home-assistant.io/blog/2026/10/07/release-202610/) تكامل Sunsynk بأنه يعمل عبر حساب Sunsynk Connect، وتذكر [ملاحظات 2026.11](https://www.home-assistant.io/blog/2026/11/04/release-202611/) أن بيا
+- قد تواصل التكاملات المحلية تسليم البيانات التي تقرأها محليًا دون إنترنت: تصف ملاحظات 2026.10 تكامل SolarEdge Modbus بأنه يستخدم واجهة Modbus TCP في العاكس دون حساب ودون مفتاح API ودون سحابة. أما الأتمتة التي تعتمد على خلاصة أسعار سحابية فتظل تحتاج إلى تلك الخلاصة.
+- **ابدأ بجهاز مراقبة الطاقة للمنزل بأكمله (عدّاد أو مشبك تيار CT)، ثم أضف المصادر والأجهزة التي تريد أتمتتها؛ وبحسب [وثائق Energy في Home Assistant](https://www.home-assistant.io/docs/energy/) (قُرئت في 22 ديسمبر 2026) يكفي مصدر واحد في البداية.**
+- يصنّف Home Assistant الاستخدام إلى استهلاك وإنتاج وتخزين، وتذكر الوثائق عدّاد الكهرباء مصدرًا أول محتملًا.
+- لاستهلاك الشبكة يمكنك استخدام قارئ عدّاد ذكي أو مشبك تيار CT أو عدّاد طاقة مخصص. تصف [وثائق الطاقة الشمسية](https://www.home-assistant.io/docs/energy/solar-panels/) عدّاد الطاقة المخصص بأنه الخيار الأدق، وتحذّر من أن مشابك التيار محلية الصنع التي تقيس التيار فقط قد تعطي قراءات خاطئة، لأنها تفترض الج
+- توجد قارئات عدّادات ذكية على الشبكة المحلية: تذكر ملاحظات 2026.10 بوابة Theben Conexa 3.0 (دون سحابة بحسب الملاحظات) وجهاز Bitvis Power Hub، وتذكر وثائق [Powerfox Local](https://www.home-assistant.io/integrations/powerfox_local/) أن واجهتها المحلية تتطلب اشتراك powerfox PRO مدفوعًا.
+- أضف مقابس ذكية تقيس الطاقة على الأجهزة عالية الاستهلاك أو القابلة للجدولة، مثل شاحن السيارة الكهربائية وسخان المياه والغسالة والمجفف وغسالة الصحون. تحذّر [وثائق الأجهزة الفردية](https://www.home-assistant.io/docs/energy/individual-devices/) من أن الأجهزة قد تُحتسب مرتين دون تسلسل هرمي للأجهزة، فقارن
+- تعمل اللوحة بوحدة kWh. بحسب ملاحظات 2026.11، يعرض Home Assistant الآن إنشاء مستشعر طاقة عند إضافة جهاز أو لوح شمسي أو استهلاك منزل يبلّغ عن القدرة فقط؛ وقبل ذلك تصف وثائق Energy مساعد Integral (مجموع ريمان) لهذا الغرض.
+- لن تراقب PromptQuorum الأجهزة منخفضة الاستهلاك الدائمة التشغيل كل على حدة ما لم تنوِ أتمتتها.
+- **“محلي” خاصية لكل تكامل وليست لـ Home Assistant نفسه؛ اقرأ صفحة التكامل قبل شراء جهاز أو الاعتماد عليه.** قُرئت الصفحات التالية في 22 ديسمبر 2026 وقد تتغير.
+- موصوفة بأنها محلية في ملاحظات الإصدار من 2026.10 إلى 2026.12: SolarEdge Modbus (دون حساب ودون مفتاح API ودون سحابة)، وKACO Modbus، وmy-PV، وBitvis Power Hub، وTheben Conexa، وBLUETTI Modbus (بحسب الملاحظات لا حاجة إلى حساب أو مفتاح API أو اتصال سحابي)، وE3/DC، وPowersensor.
+- تحتاج إلى حساب الشركة المصنّعة أو السحابة بحسب الملاحظات نفسها: Sunsynk (حساب Sunsynk Connect) وNature Remo (سحابة Nature)؛ ويوصف Teslemetry لـ Powerwall بأنه محلي أولًا مع احتياط سحابي.
+- خلاصات الأسعار: تدرج وثائق التكاملات [Nord Pool](https://www.home-assistant.io/integrations/nordpool/) و[EnergyZero](https://www.home-assistant.io/integrations/energyzero/) و[Tibber](https://www.home-assistant.io/integrations/tibber/) على أنها Cloud Polling. يستعلم Nord Pool كل ساعة وEnergyZero كل 1
+- معايير الاختيار: تذكر [Loxone](https://www.loxone.com/int/products/energy-management/home-energy-management-system/)، وهي مزوّد لأنظمة HEMS، استقلالية الشركة المصنّعة والتحكم المحلي والبروتوكولات المفتوحة مثل Modbus وOCPP وEEBUS، وتقول إن الوصول عن بُعد وبيانات أسعار السوق الفورية يحتاجان إلى اتصال.
+- سلبي أم نشط: يميّز [دليل HEMS من Vattenfall](https://www.vattenfall.de/infowelt-energie/solar/hems) بين نظام HEMS سلبي يسجّل ويحلل فقط ونظام نشط يتحكم أيضًا في الأجهزة؛ حدّد ما تحتاجه قبل مقارنة المنتجات.
+- الطريقة: افتح صفحة التكامل واقرأ فئة IoT (Local Polling أو Local Push أو Cloud Polling) ودوّن أي شرط لحساب أو اشتراك.
+- **تؤتي المراقبة ثمارها عندما تنقل الأتمتة الأجهزة عالية الاستهلاك إلى ساعات رخيصة أو شمسية؛ تعمل الأتمتة داخل Home Assistant، لكن مدخلات مثل الأسعار قد تأتي من خلاصة سحابية.**
+- تعرفة الاستخدام الزمنية: جدول غسالة الصحون والغسالة وشاحن السيارة الكهربائية في فترات خارج الذروة التي ينشرها مزوّدك. تقول [الأسئلة الشائعة لـ Energy](https://www.home-assistant.io/docs/energy/faq/) إن التعرفات تُعرَّف بتكامل utility_meter بعدد ما يتطلبه مزوّدك.
+- الأسعار الديناميكية: تعرض تكاملات الأسعار السعر الحالي ككيان، وتصف وثائق Nord Pool خيار اللوحة “Use an entity with current price”. وتذكر EnergyZero أن أسعار سوقها تشمل ضريبة القيمة المضافة ولا تشمل ضريبة الطاقة وتكاليف الشراء، فقارنها بعقدك.
+- تتبّع الطاقة الشمسية: شغّل الأحمال عندما يتجاوز الإنتاج من تكامل العاكس عتبة معينة. تصف وثائق الطاقة الشمسية تكامل Solar Forecast (Forecast.Solar) للإنتاج المتوقع، وتقول إن بإمكانك الأتمتة بحسب الإنتاج المخطط.
+- مراعاة البطارية: احتفظ بتفريغ البطارية لساعات الذروة المسائية إن كان لديك تخزين؛ ومنذ Home Assistant 2026.12 يمكن للوحة عرض تدفقات البطارية لكل اتجاه عندما تبلّغ عنها البطارية.
+- قارن مجاميع اللوحة بعدّادك أو فاتورتك قبل الاعتماد على أرقام التكلفة.
+- **أضافت إصدارات Home Assistant من 2026.3 إلى 2026.12 شارات مباشرة وتتبّع المياه ورسومًا لكل بطارية وتحويلًا تلقائيًا من القدرة إلى الطاقة وقياس البطارية لكل اتجاه.**
+- 2026.3 (4 مارس 2026): عرض Now بشارات للقدرة اللحظية وتدفق الغاز وتدفق المياه، ومخطط سانكي للمياه، وإعادة تسمية تبويب Energy إلى Electricity، وتقسيم الإعدادات إلى تبويبات Electricity وGas وWater ([ملاحظات الإصدار](https://www.home-assistant.io/blog/2026/03/04/release-20263/)).
+- 2026.10 (7 أكتوبر 2026): عرض تفريغ كل بطارية منفصلًا في رسم الاستخدام، إضافة إلى تكاملات طاقة جديدة أو محسّنة منها SolarEdge Modbus وSunsynk وKACO Modbus وmy-PV وZonneplan؛ وأضيف إلى تكامل Homevolt القائم وضع البطارية ونقطة ضبط القدرة وحدود الاستيراد والتصدير للشبكة ([ملاحظات الإصدار](https://www.ho
+- 2026.11 (4 نوفمبر 2026): “From power to energy in one step”، حيث يعرض Home Assistant إنشاء مستشعر الطاقة للأجهزة والألواح الشمسية واستهلاك المنزل التي تبلّغ عن القدرة فقط، مع تكاملات BLUETTI وKACO RS485 وSofar ([ملاحظات الإصدار](https://www.home-assistant.io/blog/2026/11/04/release-202611/)).
+- 2026.12 (2 ديسمبر 2026): قياس البطاريات لكل اتجاه إذا أبلغت البطارية بذلك، ومستشعر سعة بطارية قابل للاختيار، وعدّادات مقترحة في الإعدادات > Energy، ودمج المصادر من النوع نفسه، والتكلفة الصافية متضمنة رصيد الطاقة المُعادة ([ملاحظات الإصدار](https://www.home-assistant.io/blog/2026/12/02/release-202612
+- تذكر ملاحظات 2026.12 أيضًا أن مساعد Home Assistant يمكنه قراءة إعدادات لوحة Energy وتغييرها والبحث في الإحصاءات طويلة الأمد، للمسؤولين فقط، وأنك تقرر أي مساعد أو تطبيق ذكاء اصطناعي يحصل على هذه الأدوات. وتذكر أن 2026.12.2 تعالج ثغرات أمنية حرجة وتطلب التحديث إلى 2026.12.2 أو أحدث.
+- موقع هذا الدليل في المنظومة
+- **هذا المقال نظرة عامة؛ وتتناول الثلاثة التالية كل جزء: تكامل Matter للعاكسات والمضخات الحرارية، وإعداد لوحة Energy، والنسخ الاحتياطي بالبطارية للمنزل بأكمله.**
+- لربط عاكس شمسي أو مضخة حرارية كجهاز محلي يتحكم فيه Matter بدلًا من تطبيق سحابي للشركة المصنّعة، راجع دليل تكامل Matter للعاكسات الشمسية والمضخات الحرارية.
+- لإعداد اللوحة نفسها (إضافة المستشعرات، وإعداد تتبّع التكلفة، وقراءة الرسوم) راجع دليل إعداد لوحة Energy في Home Assistant.
+- لاستخدام بطارية منزلية احتياطًا أثناء انقطاع الكهرباء راجع دليل الشبكة المنزلية المصغرة.
+- إن لم تكن لديك معدات شمسية بعد، فإن قسم الطاقة الشمسية للشرفات يوضح شكل إعداد محلي صغير قبل تخطيط إدارة الطاقة للمنزل بأكمله.
+- هل أحتاج إلى ألواح شمسية كي تستحق إدارة الطاقة المحلية العناء؟
+- لا. تدرج وثائق Energy في Home Assistant الشبكة والطاقة الشمسية والبطارية والغاز والمياه والأجهزة الفردية مصادر منفصلة، وتقول إنه يمكنك البدء بمصدر واحد. وبدون طاقة شمسية يظل ممكنًا استخدام عدّاد أو بعض المقابس الذكية التي تقيس الطاقة مع أتمتة التعرفة الزمنية أو الأسعار الديناميكية؛ ويتوقف أي توفير ع
+- ما الذي تحتاجه لوحة Energy للبدء؟
+- بحسب [وثائق Energy](https://www.home-assistant.io/docs/energy/) يكفي مصدر واحد، مثل عدّاد الكهرباء، ويمكن لأي جهاز مراقبة طاقة أو مقبس ذكي أو عاكس شمسي أو عدّاد متكامل مع Home Assistant أن يغذّيها. وبحسب [وثائق الشبكة](https://www.home-assistant.io/docs/energy/electricity-grid/) يحتاج اتصال الشبكة إ
+- هل يحل هذا محل تطبيق شركة الكهرباء؟
+- يمكنه تغطية تتبّع الاستهلاك والأتمتة للأجهزة التي تربطها. تبقى الفواتير وتغييرات العقد لدى المزوّد، وتحتاج بعض مصادر البيانات إلى العدّاد الذكي للمزوّد أو خلاصة أسعار؛ فتحقق مما يوفره عدّادك ومزوّدك.
+- ما جهاز مراقبة الطاقة للمنزل بأكمله، وهل مشبك تيار CT صعب التركيب؟
+- الخيارات الشائعة هي مشبك تيار CT أو عدّاد طاقة مخصص أو قارئ عدّاد ذكي. تُثبَّت المشابك حول الكابل، لكن العمل داخل لوحة القواطع خطر ويتطلب فصل التيار؛ استعن بكهربائي مرخّص إن لم تكن مدرّبًا. وتصف وثائق الطاقة الشمسية في Home Assistant عدّاد الطاقة المخصص بأنه الأدق وتحذّر من أن المشابك محلية الصنع ال
+- هل يمكنني الأتمتة حول تعرفة كهرباء متغيرة؟
+- نعم، ضمن حدود. يمكن لـ Home Assistant تعريف التعرفات بـ utility_meter وقراءة الأسعار الديناميكية من تكاملات مثل Nord Pool وEnergyZero وTibber المدرجة على أنها Cloud Polling، لذا تحتاج هذه الأتمتة إلى خلاصة الأسعار. وسؤال توفر تعرفة ديناميكية لدى مزوّدك يوجَّه إلى المزوّد.
+- هل يوجد نظام HEMS بتحكم محلي ودون اعتماد على السحابة؟
+- يتوقف على الأجهزة. تذكر Loxone، وهي مزوّد لأنظمة HEMS، التحكم المحلي والبروتوكولات المفتوحة معيارين للاختيار، وتقول إن الوصول عن بُعد وبيانات أسعار السوق الفورية يحتاجان إلى اتصال. وفي Home Assistant تصف ملاحظات الإصدار 2026.10 و2026.11 تكاملي SolarEdge Modbus وBLUETTI Modbus بأنهما يعملان دون حساب 
+- ما الفرق بينه وبين تقارير الطاقة المدمجة في منظّم حرارة ذكي؟
+- يبلّغ تطبيق منظّم الحرارة عن ذلك الجهاز وقد يستخدم سحابة الشركة المصنّعة. أما لوحة Energy فتجمع المصادر التي تضيفها (الشبكة والطاقة الشمسية والبطارية والغاز والمياه والأجهزة) في عرض واحد، ويمكن للأتمتة التأثير في كلها معًا.
+- هل يجب أن تكون المقابس الذكية محلية كي يعمل هذا؟
+- يجب أن يبلّغ المقبس Home Assistant. يستمر التكامل المحلي (Zigbee أو Z-Wave أو Wi-Fi يُستعلم عنه محليًا) في العمل دون واجهة API السحابية للشركة المصنّعة؛ تحقق من فئة IoT في صفحة التكامل.
+- جهازي يبلّغ عن الواط فقط. هل أستطيع استخدامه؟
+- نعم. بحسب ملاحظات الإصدار 2026.11 يعرض Home Assistant الآن إنشاء مستشعر الطاقة عند إضافة جهاز أو لوح شمسي أو استهلاك منزل يبلّغ عن القدرة فقط. وقبل ذلك تصف وثائق Energy مساعد Integral (مجموع ريمان) لتحويل القدرة إلى طاقة.
+- ما الذي تغيّر في لوحة Energy عام 2026؟
+- أضافت 2026.3 عرض Now ومخطط سانكي للمياه، وأضافت 2026.10 رسوم تفريغ لكل بطارية، وأضافت 2026.11 التحويل التلقائي من القدرة إلى الطاقة، وأضافت 2026.12 قياس البطارية لكل اتجاه والعدّادات المقترحة. راجع ملاحظات الإصدار [2026.3](https://www.home-assistant.io/blog/2026/03/04/release-20263/) و[2026.10](http
+- دليل نظام مراقبة الطاقة المنزلية المحلي (⁨2026⁩)
+- نظام مراقبة الطاقة المنزلية محليًا مع Home Assistant: أي الأجهزة ترسل بياناتها محليًا، وأيها يحتاج سحابة الشركة المصنّعة، وكيف تنقل الأحمال.
+- هل أحتاج إلى ألواح شمسية كي تستحق إدارة الطاقة المحلية العناء؟
+- لا. تدرج وثائق Energy في Home Assistant الشبكة والطاقة الشمسية والبطارية والغاز والمياه والأجهزة الفردية مصادر منفصلة، وتقول إنه يمكنك البدء بمصدر واحد. وبدون طاقة شمسية يظل ممكنًا استخدام عدّاد أو بعض المقابس الذكية التي تقيس الطاقة مع أتمتة التعرفة الزمنية أو الأسعار الديناميكية؛ ويتوقف أي توفير ع
+- ما الذي تحتاجه لوحة Energy للبدء؟
+- بحسب وثائق Energy يكفي مصدر واحد، مثل عدّاد الكهرباء، ويمكن لأي جهاز مراقبة طاقة أو مقبس ذكي أو عاكس شمسي أو عدّاد متكامل مع Home Assistant أن يغذّيها. وبحسب وثائق الشبكة يحتاج اتصال الشبكة إلى مستشعر استهلاك بوحدة kWh ومستشعر إعادة اختياري.
+- هل يحل هذا محل تطبيق شركة الكهرباء؟
+- يمكنه تغطية تتبّع الاستهلاك والأتمتة للأجهزة التي تربطها. تبقى الفواتير وتغييرات العقد لدى المزوّد، وتحتاج بعض مصادر البيانات إلى العدّاد الذكي للمزوّد أو خلاصة أسعار؛ فتحقق مما يوفره عدّادك ومزوّدك.
+- ما جهاز مراقبة الطاقة للمنزل بأكمله، وهل مشبك تيار CT صعب التركيب؟
+- الخيارات الشائعة هي مشبك تيار CT أو عدّاد طاقة مخصص أو قارئ عدّاد ذكي. تُثبَّت المشابك حول الكابل، لكن العمل داخل لوحة القواطع خطر ويتطلب فصل التيار؛ استعن بكهربائي مرخّص إن لم تكن مدرّبًا. وتصف وثائق الطاقة الشمسية في Home Assistant عدّاد الطاقة المخصص بأنه الأدق وتحذّر من أن المشابك محلية الصنع ال
+- هل يمكنني الأتمتة حول تعرفة كهرباء متغيرة؟
+- نعم، ضمن حدود. يمكن لـ Home Assistant تعريف التعرفات بـ utility_meter وقراءة الأسعار الديناميكية من تكاملات مثل Nord Pool وEnergyZero وTibber المدرجة على أنها Cloud Polling، لذا تحتاج هذه الأتمتة إلى خلاصة الأسعار. وسؤال توفر تعرفة ديناميكية لدى مزوّدك يوجَّه إلى المزوّد.
+- هل يوجد نظام HEMS بتحكم محلي ودون اعتماد على السحابة؟
+- يتوقف على الأجهزة. تذكر Loxone، وهي مزوّد لأنظمة HEMS، التحكم المحلي والبروتوكولات المفتوحة معيارين للاختيار، وتقول إن الوصول عن بُعد وبيانات أسعار السوق الفورية يحتاجان إلى اتصال. وفي Home Assistant تصف ملاحظات الإصدار 2026.10 و2026.11 تكاملي SolarEdge Modbus وBLUETTI Modbus بأنهما يعملان دون حساب 
+- ما الفرق بينه وبين تقارير الطاقة المدمجة في منظّم حرارة ذكي؟
+- يبلّغ تطبيق منظّم الحرارة عن ذلك الجهاز وقد يستخدم سحابة الشركة المصنّعة. أما لوحة Energy فتجمع المصادر التي تضيفها (الشبكة والطاقة الشمسية والبطارية والغاز والمياه والأجهزة) في عرض واحد، ويمكن للأتمتة التأثير في كلها معًا.
+- هل يجب أن تكون المقابس الذكية محلية كي يعمل هذا؟
+- يجب أن يبلّغ المقبس Home Assistant. يستمر التكامل المحلي (Zigbee أو Z-Wave أو Wi-Fi يُستعلم عنه محليًا) في العمل دون واجهة API السحابية للشركة المصنّعة؛ تحقق من فئة IoT في صفحة التكامل.
+- جهازي يبلّغ عن الواط فقط. هل أستطيع استخدامه؟
+- نعم. بحسب ملاحظات الإصدار 2026.11 يعرض Home Assistant الآن إنشاء مستشعر الطاقة عند إضافة جهاز أو لوح شمسي أو استهلاك منزل يبلّغ عن القدرة فقط. وقبل ذلك تصف وثائق Energy مساعد Integral (مجموع ريمان) لتحويل القدرة إلى طاقة.
+- ما الذي تغيّر في لوحة Energy عام 2026؟
+- أضافت 2026.3 عرض Now ومخطط سانكي للمياه، وأضافت 2026.10 رسوم تفريغ لكل بطارية، وأضافت 2026.11 التحويل التلقائي من القدرة إلى الطاقة، وأضافت 2026.12 قياس البطارية لكل اتجاه والعدّادات المقترحة. راجع ملاحظات الإصدار 2026.3 و2026.10 و2026.11 و2026.12.
+- 로컬 스마트홈 에너지 관리 설정 가이드 (2026년)
+- 로컬 스마트홈 에너지 관리 설정 가이드 (2026년)
+- 로컬 스마트홈 에너지 관리는 태양광, 배터리, 가전의 사용량을 직접 관리하는 하드웨어에서 기록하고 자동화하는 것이며, Home Assistant의 에너지 대시보드가 중심입니다. 어떤 데이터가 내 네트워크에 남는지는 기기와 연동마다 다릅니다. Modbus, Zigbee, 로컬 API로 로컬에서 읽는 기기도 있고 제조사 클라우드를 거치는 기기도 있습니다. 이 가이드는 세 단계(모니터링, 대시보드, 자동화), 기기별 클라우드 의존 여부 확인 방법, Home Assistant 2026.3부터 2026.12까지의 변경 사항을 다룹니다.
+- Home Assistant로 로컬 에너지 관리를 구성하는 방법: 로컬로 보고하는 기기와 클라우드가 필요한 기기를 구분하고 부하 이동을 자동화합니다.
+- Home Assistant 로컬 에너지 관리: 기기의 로컬 지원을 확인하고, 에너지 대시보드에 연결하고, 부하 이동을 자동화합니다.
+- **로컬 스마트홈 에너지 관리는 세 단계로 이루어집니다. 모니터링(계량기, CT 클램프, 스마트 플러그가 Home Assistant에 보고), 내장 에너지 대시보드, 요금이 낮거나 태양광 발전이 많은 시간대로 부하를 옮기는 자동화입니다.** 기기가 로컬로 보고하는지는 해당 연동에 따라 다릅니다.
+- 클라우드 대시보드 없이 스마트홈 에너지를 로컬에서 관리하려면 어떻게 해야 합니까?
+- Home Assistant 에너지 대시보드를 중심으로 두고, 연동이 데이터를 로컬에서 읽는 기기로 채웁니다. Home Assistant 문서에 따르면 전력 계량기 같은 단일 소스로 시작하고, 이후 태양광, 배터리, 가스, 수도, 개별 기기를 추가할 수 있습니다. 그다음 EV 충전, 온수, 세탁처럼 전력 소모가 큰 가전을 요금이 낮거나 발전량이 많은 시간대에 켜는 자동화를 Home Assistant에서 만듭니다. 요금 데이터 피드와 일부 인버터 연동은 클라우드 서비스를 사용하므로 각각 확인하십시오(“로컬로 남는 것 확인하기” 참조).
+- 중심: Home Assistant 에너지 대시보드
+- 시작: 전력 계량기 같은 단일 소스(Home Assistant 문서 기준)
+- 확인: 각 연동 문서에서 로컬인지 클라우드인지 확인
+- 자동화: 요금이 낮거나 발전량이 많은 시간대로 부하 이동
+- 다음 단계: 대시보드 설정 가이드, 이어서 인버터와 히트펌프 연동
+- 로컬 스마트홈 에너지 관리는 계량기, CT 클램프, 스마트 플러그의 데이터를 Home Assistant 에너지 대시보드에 모으고 부하 이동 자동화를 Home Assistant에서 실행하며, 기기마다 데이터 경로가 로컬인지 클라우드인지 구분합니다.
+- 태양광이나 배터리 데이터를 제조사 앱에서만 보는 대신, 내 네트워크의 Home Assistant로 가져옵니다. 계량기나 클램프가 주 인입선을 읽고 스마트 플러그가 개별 가전을 읽습니다. 그러면 Home Assistant가 가전을 언제 돌릴지 결정합니다. 예를 들어 태양광 발전량이 많을 때 EV 충전을 시작합니다. 일부 기기는 여전히 제조사 클라우드로 데이터를 보내므로 연동 문서에서 확인하십시오.
+- Home Assistant 에너지 대시보드를 계통 전력, 태양광, 배터리, 가스, 수도, 개별 기기의 중심으로 사용합니다.
+- 소스 하나로 시작할 수 있습니다. Home Assistant 문서는 전력 계량기를 예로 듭니다.
+- 기기가 로컬로 보고하는지는 연동에 따라 다릅니다. 2026.10과 2026.11 릴리스 노트는 로컬 네트워크에서 동작하는 것(SolarEdge Modbus, KACO, BLUETTI)과 제조사 계정이 필요한 것(Sunsynk Connect)을 나열합니다.
+- 부하 이동 자동화는 Home Assistant에서 만듭니다. Nord Pool, EnergyZero, Tibber 요금 피드는 연동 문서에 Cloud Polling으로 표시되어 있습니다.
+- 이 글은 개요입니다. 자세한 내용은 대시보드 설정 가이드, Matter 인버터·히트펌프 가이드, 마이크로그리드 가이드를 참조하십시오.
+- **제조사의 에너지 앱은 측정값을 제조사 서버에 보관하는 경우가 많으며, 로컬 허브는 같은 데이터를 내 네트워크에 두는 방법입니다.** Vattenfall의 독일어 HEMS 가이드(2026년 4월 8일, 2026년 12월 22일에 읽은 내용)는 제조사 앱으로 상세 분석을 이용하면 데이터가 대부분 클라우드에 저장된다고 설명합니다.
+- 세밀한 전력 데이터는 세탁기가 언제 돌아가는지, EV를 언제 충전하는지 같은 생활 패턴을 짐작하게 할 수 있습니다. 이는 개인정보 위험에 대한 PromptQuorum의 판단이며 측정 결과가 아닙니다.
+- 일부 제조사 앱은 계정이나 인터넷 연결이 필요합니다. [2026.10 릴리스 노트](https://www.home-assistant.io/blog/2026/10/07/release-202610/)는 Sunsynk 연동이 Sunsynk Connect 계정을 통해 동작한다고 설명하고, [2026.11 노트](https://www.home-assistant.io/blog/2026/11/04/release-202611/)는 Nature Remo 데이터가 Nature 클라우드를 거친다고 밝힙니다.
+- 로컬에서 읽는 데이터는 인터넷이 없어도 연동이 계속 전달할 수 있습니다. 2026.10 노트는 SolarEdge Modbus가 인버터의 Modbus TCP 인터페이스를 사용하며 계정, API 키, 클라우드가 필요 없다고 설명합니다. 클라우드 요금 피드에 의존하는 자동화는 여전히 그 피드가 필요합니다.
+- **먼저 집 전체 소비량부터 시작하고, 자동화하려는 소스와 가전을 추가합니다. [Home Assistant 에너지 문서](https://www.home-assistant.io/docs/energy/)(2026년 12월 22일에 읽음)에 따르면 처음에는 소스 하나면 충분합니다.**
+- Home Assistant는 사용량을 소비, 생산, 저장으로 나누며, 문서는 첫 소스의 예로 전력 계량기를 듭니다.
+- 계통 전력 소비량에는 스마트 계량기 리더, CT 클램프, 전용 전력량계를 쓸 수 있습니다. [태양광 문서](https://www.home-assistant.io/docs/energy/solar-panels/)는 전용 전력량계를 가장 정확한 선택지로 보고, 전류만 측정하는 자작 클램프는 전압과 역률을 가정하고 전류 방향을 감지하지 못해 값이 틀릴 수 있다고 경고합니다.
+- 로컬 네트워크의 스마트 계량기 리더도 있습니다. 2026.10 노트는 Theben Conexa 3.0 게이트웨이(노트에 따르면 클라우드 불필요)와 Bitvis Power Hub를 나열하며, [Powerfox Local](https://www.home-assistant.io/integrations/powerfox_local/) 문서는 로컬 인터페이스에 유료 powerfox PRO 구독이 필요하다고 밝힙니다.
+- EV 충전기, 온수기, 세탁기, 건조기, 식기세척기처럼 전력 소모가 크거나 시간을 옮길 수 있는 가전에는 전력량을 측정하는 스마트 플러그를 추가합니다. [개별 기기 문서](https://www.home-assistant.io/docs/energy/individual-devices/)는 기기 계층이 없으면 이중 집계될 수 있다고 경고하므로 합계를 비교하십시오.
+- 대시보드는 kWh 단위로 동작합니다. 2026.11 노트에 따르면 전력(W)만 보고하는 기기, 태양광 패널, 집 전체 소비를 추가할 때 Home Assistant가 전력량 센서 생성을 제안합니다. 그 이전에는 에너지 문서가 적분 헬퍼(리만 합)를 설명했습니다.
+- PromptQuorum은 자동화할 계획이 없다면 전력 소모가 적은 상시 가동 기기를 개별적으로 모니터링하지 않을 것입니다.
+- **“로컬”은 Home Assistant 자체가 아니라 각 연동의 속성입니다. 기기를 구매하거나 의존하기 전에 해당 연동 페이지를 읽으십시오.** 아래 페이지는 2026년 12월 22일에 읽은 것이며 바뀔 수 있습니다.
+- 2026.10부터 2026.12까지의 릴리스 노트에서 로컬로 설명된 것: SolarEdge Modbus(계정, API 키, 클라우드 불필요), KACO Modbus, my-PV, Bitvis Power Hub, Theben Conexa, BLUETTI Modbus(노트에 따르면 계정, API 키, 클라우드 연결 불필요), E3/DC, Powersensor.
+- 같은 노트에서 제조사 계정이나 클라우드가 필요한 것: Sunsynk(Sunsynk Connect 계정)와 Nature Remo(Nature 클라우드). Powerwall용 Teslemetry는 로컬 우선이며 클라우드로 대체한다고 설명됩니다.
+- 요금 피드: 연동 문서는 [Nord Pool](https://www.home-assistant.io/integrations/nordpool/), [EnergyZero](https://www.home-assistant.io/integrations/energyzero/), [Tibber](https://www.home-assistant.io/integrations/tibber/)를 Cloud Polling으로 분류합니다. Nord Pool은 1시간마다, EnergyZero는 10분마다 조회하고 Tibber는 API 토큰이 필요하므로, 
+- 선택 기준: HEMS 공급업체 [Loxone](https://www.loxone.com/int/products/energy-management/home-energy-management-system/)은 제조사 독립성, 로컬 제어, Modbus·OCPP·EEBUS 같은 개방형 프로토콜을 기준으로 들고, 원격 접속과 스팟 가격 데이터에는 연결이 필요하다고 밝힙니다.
+- 수동형인지 능동형인지: Vattenfall의 [HEMS 가이드](https://www.vattenfall.de/infowelt-energie/solar/hems)는 기록과 분석만 하는 수동형 HEMS와 기기까지 제어하는 능동형 HEMS를 구분합니다. 제품을 비교하기 전에 어느 쪽이 필요한지 정하십시오.
+- 확인 방법: 연동 페이지를 열어 IoT 클래스(Local Polling, Local Push, Cloud Polling)를 읽고 계정이나 구독 요건을 적어 둡니다.
+- **자동화가 전력 소모가 큰 가전을 요금이 낮거나 태양광 발전이 많은 시간대로 옮길 때 모니터링의 효과가 나타납니다. 자동화는 Home Assistant에서 실행되지만 요금 같은 입력은 클라우드 피드에서 올 수 있습니다.**
+- 시간대별 요금: 전력 공급자가 공개한 저렴한 시간대에 식기세척기, 세탁기, EV 충전기를 돌립니다. [에너지 FAQ](https://www.home-assistant.io/docs/energy/faq/)는 공급자가 요구하는 만큼 utility_meter 연동으로 요금 구간을 정의하라고 설명합니다.
+- 동적 요금: 요금 연동은 현재 가격을 엔티티로 제공하며, Nord Pool 문서는 대시보드 옵션 “Use an entity with current price”를 설명합니다. EnergyZero는 시장 가격에 부가가치세가 포함되지만 에너지세와 구매 비용은 제외된다고 밝히므로 계약과 비교하십시오.
+- 태양광 추종: 인버터 연동의 발전량이 기준값을 넘으면 부하를 시작합니다. 태양광 문서는 예상 발전량을 위한 Solar Forecast 연동(Forecast.Solar)을 설명하고, 계획된 발전량에 따라 자동화할 수 있다고 합니다.
+- 배터리 고려: 저장 장치가 있다면 저녁 피크 시간대를 위해 방전을 남겨 둡니다. Home Assistant 2026.12부터는 배터리가 보고하는 경우 대시보드가 배터리 흐름을 방향별로 표시할 수 있습니다.
+- 비용 수치를 믿기 전에 대시보드 합계를 계량기나 고지서와 비교하십시오.
+- Home Assistant 에너지 대시보드의 최근 변경
+- **Home Assistant 2026.3부터 2026.12까지 실시간 배지, 수도 추적, 배터리별 그래프, 전력에서 전력량으로의 자동 변환, 방향별 배터리 측정이 추가되었습니다.**
+- 2026.3(2026년 3월 4일): 실시간 전력, 가스 유량, 수도 유량 배지가 있는 Now 보기, 수도 생키 차트, Energy 탭의 Electricity로의 이름 변경, 설정의 Electricity·Gas·Water 탭 분리([릴리스 노트](https://www.home-assistant.io/blog/2026/03/04/release-20263/)).
+- 2026.10(2026년 10월 7일): 사용량 그래프에서 배터리별 방전을 따로 표시. SolarEdge Modbus, Sunsynk, KACO Modbus, my-PV, Zonneplan 등 신규 또는 개선된 에너지 연동이 추가되었고, 기존 Homevolt 연동에는 배터리 모드, 전력 설정값, 계통 수전·송전 한도가 추가되었습니다([릴리스 노트](https://www.home-assistant.io/blog/2026/10/07/release-202610/)).
+- 2026.11(2026년 11월 4일): “From power to energy in one step”. 전력만 보고하는 기기, 태양광 패널, 집 전체 소비에 대해 Home Assistant가 전력량 센서 생성을 제안합니다. BLUETTI, KACO RS485, Sofar 연동도 추가되었습니다([릴리스 노트](https://www.home-assistant.io/blog/2026/11/04/release-202611/)).
+- 2026.12(2026년 12월 2일): 배터리가 보고하는 경우 방향별 측정, 선택 가능한 배터리 용량 센서, 설정 > Energy의 추천 계량기, 같은 유형 소스의 통합, 송전 크레딧을 포함한 순비용 표시([릴리스 노트](https://www.home-assistant.io/blog/2026/12/02/release-202612/)).
+- 2026.12 노트는 Home Assistant 어시스턴트가 관리자에 한해 에너지 대시보드 설정을 읽고 변경하며 장기 통계를 검색할 수 있고, 어느 어시스턴트나 AI 앱에 이 도구를 줄지는 사용자가 정한다고도 밝힙니다. 또한 2026.12.2가 심각한 보안 취약점을 수정한다며 2026.12.2 이상으로 업데이트하라고 안내합니다.
+- **이 글은 개요이며, 이어지는 세 편이 각 요소를 다룹니다. Matter 기반 인버터·히트펌프 연동, Home Assistant 에너지 대시보드 설정, 집 전체 배터리 백업입니다.**
+- 태양광 인버터나 히트펌프를 제조사 클라우드 앱이 아니라 Matter로 제어하는 로컬 기기로 연결하려면 Matter 태양광 인버터·히트펌프 연동 가이드를 참조하십시오.
+- 대시보드 설정 자체(센서 추가, 비용 추적 설정, 차트 읽기)는 Home Assistant 에너지 대시보드 설정 가이드를 참조하십시오.
+- 정전 시 가정용 배터리를 백업으로 쓰려면 가정용 마이크로그리드 가이드를 참조하십시오.
+- 아직 태양광 장비가 없다면 집 전체 에너지 관리를 계획하기 전에 베란다 태양광 클러스터에서 소규모 로컬 구성을 확인할 수 있습니다.
+- 로컬 에너지 관리는 태양광 패널이 없어도 의미가 있습니까?
+- 네. Home Assistant 에너지 문서는 계통 전력, 태양광, 배터리, 가스, 수도, 개별 기기를 별개의 소스로 나열하며 하나로 시작할 수 있다고 설명합니다. 태양광이 없어도 계량기나 전력량을 측정하는 스마트 플러그 몇 개와 시간대별 요금 또는 동적 요금 자동화는 가능합니다. 절감 효과는 요금제와 가전에 따라 다릅니다.
+- 에너지 대시보드를 시작하려면 무엇이 필요합니까?
+- [에너지 문서](https://www.home-assistant.io/docs/energy/)에 따르면 전력 계량기 같은 소스 하나면 충분하며, Home Assistant와 연동되는 에너지 모니터, 스마트 플러그, 태양광 인버터, 계량기라면 무엇이든 데이터를 공급할 수 있습니다. [계통 전력 문서](https://www.home-assistant.io/docs/energy/electricity-grid/)에 따르면 계통 연결에는 kWh 소비 센서가 필요하고 송전 센서는 선택 사항입니다.
+- 연결한 기기의 사용량 추적과 자동화는 담당할 수 있습니다. 청구와 계약 변경은 전력 회사에 남으며, 일부 데이터 소스에는 전력 회사의 스마트 계량기나 요금 피드가 필요합니다. 계량기와 전력 회사가 무엇을 제공하는지 확인하십시오.
+- 클램프형 센서는 케이블에 끼워 설치하지만 분전반 내부 작업은 위험하며 전원을 꺼야 합니다. 교육을 받지 않았다면 자격을 갖춘 전기 기술자에게 맡기십시오. Home Assistant 태양광 문서는 전용 전력량계를 가장 정확한 선택지로 보고, 전류만 측정하는 자작 클램프는 값이 틀릴 수 있다고 경고합니다.
+- 제한이 있지만 가능합니다. Home Assistant는 utility_meter로 요금 구간을 정의하고, Cloud Polling으로 분류된 Nord Pool, EnergyZero, Tibber 같은 연동에서 동적 가격을 읽을 수 있으므로 이런 자동화에는 요금 피드가 필요합니다. 전력 공급자가 동적 요금제를 제공하는지는 공급자에게 문의하십시오.
+- 클라우드에 의존하지 않고 로컬로 제어하는 HEMS가 있습니까?
+- 기기에 따라 다릅니다. HEMS 공급업체 Loxone은 로컬 제어와 개방형 프로토콜을 선택 기준으로 들고, 원격 접속과 스팟 가격 데이터에는 연결이 필요하다고 밝힙니다. Home Assistant에서는 2026.10과 2026.11 릴리스 노트가 SolarEdge Modbus와 BLUETTI Modbus를 계정과 클라우드 없이 쓸 수 있다고 설명합니다.
+- 스마트 온도조절기의 내장 에너지 리포트와 무엇이 다릅니까?
+- 온도조절기 앱은 해당 기기만 보고하며 제조사 클라우드를 사용할 수 있습니다. 에너지 대시보드는 추가한 소스(계통 전력, 태양광, 배터리, 가스, 수도, 기기)를 한 화면에 모으고, 자동화는 이들 전체에 함께 작용할 수 있습니다.
+- 플러그가 Home Assistant에 보고해야 합니다. 로컬 연동(Zigbee, Z-Wave, 로컬로 폴링하는 Wi-Fi 연동)은 제조사 클라우드 API 없이도 계속 동작합니다. 연동 페이지에서 IoT 클래스를 확인하십시오.
+- 제 기기는 와트(W)만 보고합니다. 사용할 수 있습니까?
+- 네. 2026.11 릴리스 노트에 따르면 전력만 보고하는 기기, 태양광 패널, 집 전체 소비를 추가할 때 Home Assistant가 전력량 센서 생성을 제안합니다. 그 이전에는 에너지 문서가 전력을 전력량으로 변환하는 적분 헬퍼(리만 합)를 설명했습니다.
+- 2026년에 에너지 대시보드에서 무엇이 바뀌었습니까?
+- 2026.3에서 Now 보기와 수도 생키 차트, 2026.10에서 배터리별 방전 그래프, 2026.11에서 전력에서 전력량으로의 자동 변환, 2026.12에서 방향별 배터리 측정과 추천 계량기가 추가되었습니다. 릴리스 노트 [2026.3](https://www.home-assistant.io/blog/2026/03/04/release-20263/), [2026.10](https://www.home-assistant.io/blog/2026/10/07/release-202610/), [2026.11](https://www.home-as
+- 로컬 스마트홈 에너지 관리 설정 가이드 (2026년)
+- Home Assistant로 로컬 에너지 관리를 구성하는 방법: 로컬로 보고하는 기기와 클라우드가 필요한 기기를 구분하고 부하 이동을 자동화합니다.
+- 로컬 에너지 관리는 태양광 패널이 없어도 의미가 있습니까?
+- 네. Home Assistant 에너지 문서는 계통 전력, 태양광, 배터리, 가스, 수도, 개별 기기를 별개의 소스로 나열하며 하나로 시작할 수 있다고 설명합니다. 태양광이 없어도 계량기나 전력량을 측정하는 스마트 플러그 몇 개와 시간대별 요금 또는 동적 요금 자동화는 가능합니다. 절감 효과는 요금제와 가전에 따라 다릅니다.
+- 에너지 대시보드를 시작하려면 무엇이 필요합니까?
+- 에너지 문서에 따르면 전력 계량기 같은 소스 하나면 충분하며, Home Assistant와 연동되는 에너지 모니터, 스마트 플러그, 태양광 인버터, 계량기라면 무엇이든 데이터를 공급할 수 있습니다. 계통 전력 문서에 따르면 계통 연결에는 kWh 소비 센서가 필요하고 송전 센서는 선택 사항입니다.
+- 연결한 기기의 사용량 추적과 자동화는 담당할 수 있습니다. 청구와 계약 변경은 전력 회사에 남으며, 일부 데이터 소스에는 전력 회사의 스마트 계량기나 요금 피드가 필요합니다. 계량기와 전력 회사가 무엇을 제공하는지 확인하십시오.
+- 클램프형 센서는 케이블에 끼워 설치하지만 분전반 내부 작업은 위험하며 전원을 꺼야 합니다. 교육을 받지 않았다면 자격을 갖춘 전기 기술자에게 맡기십시오. Home Assistant 태양광 문서는 전용 전력량계를 가장 정확한 선택지로 보고, 전류만 측정하는 자작 클램프는 값이 틀릴 수 있다고 경고합니다.
+- 제한이 있지만 가능합니다. Home Assistant는 utility_meter로 요금 구간을 정의하고, Cloud Polling으로 분류된 Nord Pool, EnergyZero, Tibber 같은 연동에서 동적 가격을 읽을 수 있으므로 이런 자동화에는 요금 피드가 필요합니다. 전력 공급자가 동적 요금제를 제공하는지는 공급자에게 문의하십시오.
+- 클라우드에 의존하지 않고 로컬로 제어하는 HEMS가 있습니까?
+- 기기에 따라 다릅니다. HEMS 공급업체 Loxone은 로컬 제어와 개방형 프로토콜을 선택 기준으로 들고, 원격 접속과 스팟 가격 데이터에는 연결이 필요하다고 밝힙니다. Home Assistant에서는 2026.10과 2026.11 릴리스 노트가 SolarEdge Modbus와 BLUETTI Modbus를 계정과 클라우드 없이 쓸 수 있다고 설명합니다.
+- 스마트 온도조절기의 내장 에너지 리포트와 무엇이 다릅니까?
+- 온도조절기 앱은 해당 기기만 보고하며 제조사 클라우드를 사용할 수 있습니다. 에너지 대시보드는 추가한 소스(계통 전력, 태양광, 배터리, 가스, 수도, 기기)를 한 화면에 모으고, 자동화는 이들 전체에 함께 작용할 수 있습니다.
+- 플러그가 Home Assistant에 보고해야 합니다. 로컬 연동(Zigbee, Z-Wave, 로컬로 폴링하는 Wi-Fi 연동)은 제조사 클라우드 API 없이도 계속 동작합니다. 연동 페이지에서 IoT 클래스를 확인하십시오.
+- 제 기기는 와트(W)만 보고합니다. 사용할 수 있습니까?
+- 네. 2026.11 릴리스 노트에 따르면 전력만 보고하는 기기, 태양광 패널, 집 전체 소비를 추가할 때 Home Assistant가 전력량 센서 생성을 제안합니다. 그 이전에는 에너지 문서가 전력을 전력량으로 변환하는 적분 헬퍼(리만 합)를 설명했습니다.
+- 2026년에 에너지 대시보드에서 무엇이 바뀌었습니까?
+- 2026.3에서 Now 보기와 수도 생키 차트, 2026.10에서 배터리별 방전 그래프, 2026.11에서 전력에서 전력량으로의 자동 변환, 2026.12에서 방향별 배터리 측정과 추천 계량기가 추가되었습니다. 릴리스 노트 2026.3, 2026.10, 2026.11, 2026.12를 참조하십시오.
