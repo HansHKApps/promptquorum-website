@@ -180,7 +180,7 @@ export const PROMPT_BITES_SLUG_TO_KEY: Record<string, string> = {
   'local-ai-trend-2027-ai-pc-npu-normalization':     'localAiTrend2027AiPcNpuNormalization',
   'local-ai-trend-small-language-models':       'localAiTrend2027SmallLanguageModels',
   'local-ai-trend-2027-private-rag':                 'localAiTrend2027PrivateRag',
-  'local-ai-trend-2027-frontier-desktop-ai':          'localAiTrend2027FrontierDesktopAi',
+  'local-ai-trend-frontier-desktop-ai':          'localAiTrend2027FrontierDesktopAi',
   'local-ai-trend-hybrid-local-cloud-routing':  'localAiTrend2027HybridLocalCloudRouting',
   'local-ai-trend-2027-ai-nas-home-server':           'localAiTrend2027AiNasHomeServer',
   'local-ai-trend-2027-local-agentic-ai':             'localAiTrend2027LocalAgenticAi',

@@ -153,7 +153,7 @@ export const PROMPT_BITES_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'local-ai-trend-2027-ai-pc-npu-normalization',
   'local-ai-trend-small-language-models',
   'local-ai-trend-2027-private-rag',
-  'local-ai-trend-2027-frontier-desktop-ai',
+  'local-ai-trend-frontier-desktop-ai',
   'local-ai-trend-hybrid-local-cloud-routing',
   'local-ai-trend-2027-ai-nas-home-server',
   'local-ai-trend-2027-local-agentic-ai',

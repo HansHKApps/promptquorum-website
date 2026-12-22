@@ -1,0 +1,1632 @@
+
+## 2026-12-22 (vs origin/main)
+- Desktop Frontier AI (2027): What Fits | Prompt Bites
+- Mac Studio M5 Ultra, DGX Spark and Strix Halo ship, but memory costs rose. See which open-weight frontier models fit a desktop and who should buy one.
+- <strong>Desktop AI hardware with up to 512 GB of unified memory ships, but a DRAM shortage made it dearer, not cheaper.</strong> Macworld reported on October 28, 2026 that the 512 GB Mac Studio M5 Ultra costs at least $22,299, and the largest open-weight models need a server.
+- Desktop machines with 128 GB to 512 GB of unified memory now exist: Apple's Mac Studio with M5 Ultra (up to 512 GB), NVIDIA's DGX Spark (128 GB, or 64 GB through partners) and AMD Ryzen AI Max+ systems. They run mid-size open-weight models comfortably and the very largest ones only with heavy quanti
+- Hardware arrived: Mac Studio M5 Ultra offers up to 512 GB of unified memory at 1.2 TB/s, and Macworld reported on October 28, 2026 that the 512 GB configuration costs at least $22,299
+- Prices rose: NVIDIA's 128 GB DGX Spark went to $6,950 on October 2, 2026; in its November 27 base case, TrendForce expects memory price increases to narrow through 2027 and prices to fall from the first quarter of 2028
+- What fits (PromptQuorum's estimate): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b and DeepSeek V4 Flash fit; GLM-5.3 is borderline on 512 GB; DeepSeek V4 Pro, Amazon Ergo and Kimi K3.1 Pro need a server cluster
+- The forecast desktop tier is real: Apple's Mac Studio with M5 Ultra (announced August 25, 2026) goes up to 512 GB of unified memory at 1.2 TB/s, and Macworld reported on October 28, 2026 that the 512 GB configuration costs at least $22,299
+- Prices rose instead of falling: NVIDIA raised the 128 GB DGX Spark to $6,950 on October 2, 2026, about 75% above its price a year earlier; TrendForce's November 27 base case has memory price increases narrowing through 2027, a possible levelling off in the second half and declines from the first qua
+- What fits (PromptQuorum's estimate): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b and DeepSeek V4 Flash run on machines from a single 32 GB GPU up to 256 GB; GLM-5.3 (753B parameters) is borderline on 512 GB; DeepSeek V4 Pro (1.6T), Amazon Ergo (1.1T) and Kimi K3.1 Pro (2.8T) need a server cluster
+- Epoch AI measured the best open-weight models about four months behind closed frontier models on its overall index in May 2026 and 6-7 months behind on cyber tasks in October, and says its estimate may understate the true gap; those leaders are the models that do not fit a desktop
+- **Unified memory is now the desktop AI tier, and three vendors ship it.** Apple announced the Mac Studio with M5 Max and M5 Ultra on August 25, 2026, and it began shipping on September 22. The M5 Ultra offers up to 512 GB of unified memory at 1.2 TB/s and started at $5,499 with 96 GB; the M5 Max rea
+- Apple also says up to four Mac Studio systems can be clustered over Thunderbolt 5 with RDMA, and claims that a four-system cluster delivers up to 3x faster AI inference. That is Apple's own figure, and PromptQuorum did not measure it.
+- NVIDIA's DGX Spark (128 GB, 273 GB/s) and AMD's Ryzen AI Max+ 395 \"Strix Halo\" mini PCs sit in the 128 GB class, and Ryzen AI Max+ PRO 495 systems with up to 192 GB were on pre-order or shipping in batches, according to [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/). O
+- AMD's own Ryzen AI Halo developer box (128 GB, Ryzen AI Max+ 395) was reported at a $3,999 list price in June 2026 ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). NVIDIA's [RTX Spark](https://www.nvidia.com/en-gb/products
+- **Memory capacity and price now separate the desktop tiers.** The table shows memory, bandwidth and US prices from the vendor announcements, retailers and press reports cited on this page; the 256 GB and 512 GB Mac Studio prices come from Macworld, because Apple's pages show none.
+- Prices are dated readings (Apple August 25, 2026; The Register October 2; Macworld October 28; BuySellRAM December 10-11; Wccftech June 2026) and vary by seller and storage size, so check the live listing before ordering.
+- Mac Studio M5 Ultra (96 GB)
+- Mac Studio M5 Ultra (256 GB)
+- Mac Studio M5 Ultra (512 GB)
+- $1,999 MSRP; asked $6,500-7,100
+- **The open models closest to the frontier are the ones that do not fit.** Kimi K3.1 Pro has 2.8T parameters, the same as Kimi K3 ([model card](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Amazon's Ergo has 1.1T ([model card](https://huggingface.co/Amazon-FMR/Ergo)), DeepSeek V4 Pro has 1.6T an
+- The last column is PromptQuorum's rough estimate: 4-bit weights take about half a byte per parameter, plus extra memory for the context cache, so treat it as a lower bound rather than a vendor spec. Several newer releases already ship in 4-bit formats (MXFP4 or FP4), so their download is close to th
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B active), Apache 2.0
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: 512 GB Mac, little spare
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1.1T (55B active), Ergo license
+- 626 GB at 4-bit: server only
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **Epoch AI puts the best open-weight models about four months behind the closed frontier on its overall index.** In a May 29, 2026 analysis, Epoch measured an average gap of 4 months, or 8 points on its Capabilities Index, since January 2026, with a 90% confidence interval of 7 to 11 points ([Epoch 
+- Epoch's limitations note says open-weight models tend to do worse on private benchmarks, plausibly because they climb public benchmarks more aggressively, so its estimate may understate the true gap. Researcher Sebastian Raschka counted days between a model's weight release and comparable closed-mod
+- These gaps describe the best open models, which today are 700B+ models that do not fit a desktop. Epoch's published figures do not break out desktop-sized models, so PromptQuorum cannot give a gap for them.
+- **A DRAM shortage, not weak demand, turned the forecast into a price increase.** TrendForce's September 30, 2026 outlook expected conventional DRAM contract prices to rise another 10-15% quarter on quarter in the fourth quarter of 2026 and NAND 15-20% ([TrendForce](https://www.trendforce.com/pressce
+- The effects are visible in list prices: the Mac Studio with M5 Max starts at $2,499 where the previous Mac Studio started at [$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/), and The Register attributes the DGX Spark increase to memory costs. 
+- NVIDIA's RTX 5090 MSRP is still $1,999, but a [BuySellRAM survey](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) of asking prices on December 10-11, 2026 found retailers asking $7,099.99 and the cheapest new resale listing at $6,519.91.
+- For context on what actually fits inside a single-GPU workstation today and where that ceiling sits, see PromptQuorum's [local LLM workstation build guide](/local-llms/local-llm-workstation-build), [best workstation builds for local AI](/power-local-llm/best-workstation-build-local-ai-2026), and [lo
+- **Not for:** production services with many concurrent users, or anyone who needs Kimi K3.1 Pro or DeepSeek V4 Pro - that workload still needs a multi-GPU server or cluster.
+- Even at 512 GB, the largest open-weight frontier models do not fit a single desktop unit - see PromptQuorum's [analysis of frontier-scale open-weight models](/local-llms/glm-5-2-open-weights-frontier-2026), which covers GLM-5.2, the predecessor of GLM-5.3, for why that gap persists.
+- RTX 5090: $1,999 MSRP, asked $6,500-7,100
+- $2,499 to $22,299+ (US prices)
+- No. Apple (Mac Studio M5 Ultra), NVIDIA (DGX Spark and partner GB10 systems) and AMD (Ryzen AI Max+ 395 and PRO 495 mini PCs) all ship unified-memory desktops. Their memory sizes, bandwidth and prices differ, so compare the specific configuration, not the category.
+- What does frontier-class mean?
+- The Frontier Model Forum describes frontier AI as general-purpose models that constitute the state of the art, a group that shifts over time as the field progresses ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Frontier-class open-weight models are therefore the open models 
+- Can a 512 GB Mac Studio run GLM-5.3, DeepSeek V4 Pro or Kimi K3.1 Pro?
+- Only GLM-5.3 (or the 763B DeepSeek V4.1 Flash), and barely. The 512 GB configuration costs at least $22,299 according to Macworld on October 28, 2026. By PromptQuorum's rough arithmetic, 4-bit weights for a 753B-parameter model take about 380 GB, which leaves limited room for the context cache. Deep
+- Can several desktops be combined to run bigger models?
+- Apple says up to four Mac Studio systems can be clustered over Thunderbolt 5 with RDMA and claims up to 3x faster AI inference for a four-system cluster. NVIDIA says two 64 GB DGX Spark units can be clustered to support models of up to 200 billion parameters, with up to 1.7x performance in its own Q
+- Prices rose in 2026. TrendForce's November 27 base case has memory price increases narrowing through 2027 and prices falling from the first quarter of 2028, while its bear case has a reversal in the fourth quarter of 2027, so waiting is a gamble rather than a plan. If occasional cloud GPU rental cov
+- [Apple Newsroom: Mac Studio with M5 Max and M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - memory options, bandwidth, starting prices, clustering claim; read December 22, 2026
+- [Macworld: the 512 GB Mac Studio is shipping](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - 256 GB and 512 GB prices, October 28, 2026
+- [The Register: Nvidia debuts $4,999 DGX Spark](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) and [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/?type
+- [NVIDIA blog: DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - 100B-parameter limit and two-unit clustering claim, October 2, 2026
+- [TrendForce: 4Q26 memory contract price outlook](https://www.trendforce.com/presscenter/news/20260930-13258.html) and [November 27, 2026 outlook](https://trendforce.com/presscenter/news/20261127-13327.html) - DRAM and NAND forecasts
+- [Epoch AI: open models lag closed models by 4 months](https://epoch.ai/data-insights/open-closed-eci-gap) and [cyber update](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - capability gap between open and closed models
+- [Sebastian Raschka: How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - release lag in days, December 3, 2026, updated December 19
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - definition of frontier AI
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) and [BuySellRAM: RTX 5090 asking prices](https://www.buyse
+- Mac Studio M5 Ultra (512 GB), DGX Spark und Strix Halo sind da, Speicher wird teurer. Welche offenen Frontier-Modelle auf einen Desktop passen und für wen.
+- <strong>Desktop-KI-Hardware mit bis zu 512 GB Unified Memory wird ausgeliefert, doch ein DRAM-Engpass machte sie teurer statt günstiger.</strong> Macworld meldete am 28. Oktober 2026, der Mac Studio M5 Ultra mit 512 GB koste mindestens $22.299; die größten offenen Modelle brauchen weiterhin einen Se
+- Desktop-Rechner mit 128 bis 512 GB Unified Memory gibt es inzwischen: Apples Mac Studio mit M5 Ultra (bis 512 GB), NVIDIAs DGX Spark (128 GB, über Partner auch 64 GB) und AMD-Ryzen-AI-Max+-Systeme. Mittelgroße offene Modelle laufen darauf bequem, die allergrößten nur mit starker Quantisierung oder g
+- Die Hardware ist da: Der Mac Studio M5 Ultra bietet bis zu 512 GB Unified Memory bei 1,2 TB/s, und Macworld meldete am 28. Oktober 2026, dass die 512-GB-Konfiguration mindestens $22.299 kostet
+- Die Preise stiegen: Die 128-GB-DGX-Spark kostet seit dem 2. Oktober 2026 $6.950; in ihrem Basisszenario vom 27. November erwartet TrendForce, dass die Preisanstiege bei Speicher 2027 abflachen und die Preise ab dem ersten Quartal 2028 sinken
+- Was passt (Schätzung von PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b und DeepSeek V4 Flash passen; GLM-5.3 ist auf 512 GB grenzwertig; DeepSeek V4 Pro, Amazon Ergo und Kimi K3.1 Pro benötigen einen Server-Cluster
+- Die prognostizierte Desktop-Stufe ist real: Apples Mac Studio mit M5 Ultra (vorgestellt am 25. August 2026) bietet bis zu 512 GB Unified Memory bei 1,2 TB/s, und Macworld meldete am 28. Oktober 2026, dass die 512-GB-Konfiguration mindestens $22.299 kostet
+- Die Preise stiegen statt zu fallen: NVIDIA hob die 128-GB-DGX-Spark am 2. Oktober 2026 auf $6.950 an, rund 75 % über dem Vorjahrespreis; im Basisszenario vom 27. November erwartet TrendForce, dass die Preisanstiege bei Speicher 2027 abflachen, sich in der zweiten Jahreshälfte möglicherweise einpende
+- Was passt (Schätzung von PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b und DeepSeek V4 Flash laufen auf Rechnern von einer einzelnen 32-GB-GPU bis 256 GB; GLM-5.3 (753 Mrd. Parameter) ist auf 512 GB grenzwertig; DeepSeek V4 Pro (1,6 Bio.), Amazon Ergo (1,1 Bio.) und Kimi K3.1 Pro (2,8 Bio.
+- Epoch AI maß die besten offenen Modelle im Mai 2026 auf seinem Gesamtindex rund vier Monate hinter den geschlossenen Frontier-Modellen und im Oktober bei Cyber-Aufgaben 6 bis 7 Monate dahinter; laut Epoch kann die Schätzung die tatsächliche Lücke unterschätzen. Diese Spitzenmodelle sind genau die, d
+- Dies ist Teil 5 einer 10-teiligen Serie Local AI Trends 2027 – siehe auch Hybrid-Routing zwischen lokal und Cloud, KI-NAS-Heimserver und lokale agentische KI für verwandte Entwicklungen
+- **Unified Memory ist inzwischen die Desktop-KI-Stufe, und drei Hersteller liefern sie.** Apple kündigte am 25. August 2026 den neuen Mac Studio an, wahlweise mit M5 Max oder M5 Ultra; die Auslieferung begann am 22. September. Der M5 Ultra bietet bis zu 512 GB Unified Memory bei 1,2 TB/s und startete
+- Laut Apple lassen sich bis zu vier Mac Studio über Thunderbolt 5 mit RDMA zu einem Cluster verbinden; ein Cluster aus vier Geräten liefere bis zu dreimal schnellere KI-Inferenz. Das ist Apples eigene Angabe, PromptQuorum hat sie nicht gemessen.
+- NVIDIAs DGX Spark (128 GB, 273 GB/s) und AMDs Mini-PCs mit Ryzen AI Max+ 395 „Strix Halo“ liegen in der 128-GB-Klasse, und Systeme mit Ryzen AI Max+ PRO 495 und bis zu 192 GB waren laut [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/) vorbestellbar oder kamen in Chargen. A
+- AMDs eigene Entwickler-Box Ryzen AI Halo (128 GB, Ryzen AI Max+ 395) wurde im Juni 2026 mit einem Listenpreis von $3.999 gemeldet ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). NVIDIAs [RTX-Spark](https://www.nvidia.com/
+- Dies ist Teil 5 der 10-teiligen Serie Local AI Trends 2027 von PromptQuorum. Weitere parallel eintreffende Entwicklungen behandeln [Hybrid-Routing zwischen lokal und Cloud](/de/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [KI-NAS-Heimserver](/de/prompt-bites/local-ai-trend-2027-ai-n
+- **Speicherkapazität und Preis trennen inzwischen die Desktop-Stufen.** Die Tabelle zeigt Speicher, Bandbreite und US-Preise aus den hier zitierten Herstellerankündigungen, Händlerlisten und Presseberichten; die Preise für Mac Studio mit 256 GB und 512 GB stammen von Macworld, weil Apples Seiten kein
+- Die Preise sind datierte Ablesungen (Apple 25. August 2026; The Register 2. Oktober; Macworld 28. Oktober; BuySellRAM 10.–11. Dezember; Wccftech Juni 2026) und variieren je nach Händler und Speichergröße – prüfen Sie vor der Bestellung die aktuelle Listung.
+- Ab $2.499 (DE: ab 2.999 €)
+- Mac Studio M5 Ultra (96 GB)
+- Ab $5.499 (DE: ab 6.599 €)
+- Mac Studio M5 Ultra (256 GB)
+- Mac Studio M5 Ultra (512 GB)
+- UVP $1.999; gefordert $6.500–7.100
+- **Die offenen Modelle, die der Frontier am nächsten kommen, sind genau die, die nicht passen.** Kimi K3.1 Pro hat wie Kimi K3 2,8 Bio. Parameter ([Modellkarte](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Amazons Ergo 1,1 Bio. ([Modellkarte](https://huggingface.co/Amazon-FMR/Ergo)), DeepSeek V
+- Die letzte Spalte ist eine grobe Schätzung von PromptQuorum: 4-Bit-Gewichte benötigen etwa ein halbes Byte pro Parameter, dazu kommt Speicher für den Kontext-Cache – sie ist daher eine Untergrenze und keine Herstellerangabe. Mehrere neuere Modelle erscheinen bereits in 4-Bit-Formaten (MXFP4 oder FP4
+- 27 Mrd. dicht, Apache 2.0
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35 Mrd. MoE (3 Mrd. aktiv), Apache 2.0
+- 117 Mrd. MoE (5,1 Mrd. aktiv), Apache 2.0
+- Passt auf eine 80-GB-GPU: Rechner ab 96 GB
+- 284 Mrd. (13 Mrd. aktiv), MIT
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- 675 Mrd. (41 Mrd. aktiv), Apache 2.0
+- 1,6 Bio. (49 Mrd. aktiv), MIT
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1,1 Bio. (55 Mrd. aktiv), Ergo-Lizenz
+- 626 GB in 4 Bit: nur Server
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- 2,8 Bio. (104 Mrd. aktiv), Kimi-Lizenz
+- **Epoch AI sieht die besten offenen Modelle auf seinem Gesamtindex etwa vier Monate hinter der geschlossenen Frontier.** In einer Analyse vom 29. Mai 2026 maß Epoch seit Januar 2026 eine durchschnittliche Lücke von 4 Monaten bzw. 8 Punkten auf dem Capabilities Index, mit einem 90-%-Konfidenzinterval
+- Epochs Einschränkungshinweis besagt, dass offene Modelle bei privaten Benchmarks tendenziell schlechter abschneiden, vermutlich weil sie öffentliche Benchmarks aggressiver optimieren; die Schätzung kann die tatsächliche Lücke daher unterschätzen. Der Forscher Sebastian Raschka zählte in einem Beitra
+- Diese Lücken beschreiben die besten offenen Modelle, die heute über 700 Mrd. Parameter haben und nicht auf einen Desktop passen. Epochs veröffentlichte Zahlen weisen Desktop-taugliche Modelle nicht gesondert aus, daher kann PromptQuorum für sie keine Lücke beziffern.
+- **Ein DRAM-Engpass, nicht schwache Nachfrage, machte aus der Prognose eine Preiserhöhung.** TrendForce erwartete in seinem Ausblick vom 30. September 2026, dass die Vertragspreise für konventionelles DRAM im vierten Quartal 2026 gegenüber dem Vorquartal um weitere 10–15 % und für NAND um 15–20 % ste
+- Die Folgen zeigen sich in den Listenpreisen: Der Mac Studio mit M5 Max startet bei $2.499, wo der vorherige Mac Studio bei [$1.999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/) startete, und The Register führt die Erhöhung der DGX Spark auf Speiche
+- Die UVP der NVIDIA RTX 5090 liegt weiterhin bei $1.999, doch eine [BuySellRAM-Erhebung](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) der Angebotspreise am 10. und 11. Dezember 2026 fand Händler mit $7.099,99 und das günstigste neue Wiederverkaufsangebot bei $6.519,91.
+- Was heute tatsächlich in eine Single-GPU-Workstation passt und wo diese Grenze liegt, zeigen der [PromptQuorum-Leitfaden zum lokalen LLM-Workstation-Build](/de/local-llms/local-llm-workstation-build), der [Leitfaden zu den besten Workstation-Builds für lokale KI](/de/power-local-llm/best-workstation
+- **Nicht geeignet für:** Produktionsdienste mit vielen gleichzeitigen Nutzern oder alle, die Kimi K3.1 Pro oder DeepSeek V4 Pro benötigen – dieses Lastprofil braucht weiterhin einen Multi-GPU-Server oder Cluster.
+- $2.499 bis $22.299+ (US-Preise)
+- Was bedeutet Frontier-Klasse?
+- Das Frontier Model Forum beschreibt Frontier-KI als universelle Modelle, die den Stand der Technik bilden, eine Gruppe, die sich mit dem Fortschritt des Feldes verschiebt ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Offene Modelle der Frontier-Klasse sind demnach die offene
+- Kann ein Mac Studio mit 512 GB GLM-5.3, DeepSeek V4 Pro oder Kimi K3.1 Pro ausführen?
+- Nur GLM-5.3 (oder das 763 Mrd. große DeepSeek V4.1 Flash), und das knapp. Die 512-GB-Konfiguration kostet laut Macworld vom 28. Oktober 2026 mindestens $22.299. Nach PromptQuorums grober Rechnung belegen 4-Bit-Gewichte eines Modells mit 753 Mrd. Parametern etwa 380 GB, was wenig Platz für den Kontex
+- Lassen sich mehrere Desktops für größere Modelle kombinieren?
+- Apple sagt, bis zu vier Mac Studio ließen sich über Thunderbolt 5 mit RDMA zu einem Cluster verbinden, und nennt für vier Geräte bis zu dreimal schnellere KI-Inferenz. NVIDIA sagt, zwei DGX Spark mit 64 GB ließen sich koppeln und unterstützten dann Modelle bis 200 Milliarden Parameter, mit bis zu 1,
+- Die Preise stiegen 2026. Im Basisszenario vom 27. November erwartet TrendForce, dass die Speicherpreisanstiege 2027 abflachen und die Preise ab dem ersten Quartal 2028 sinken, im Negativszenario kehrt sich der Trend im vierten Quartal 2027 um – Warten ist also eine Wette, kein Plan. Wenn gelegentlic
+- [Apple Newsroom Deutschland: neuer Mac Studio (M5 Max, M5 Ultra)](https://www.apple.com/de/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) – Speicheroptionen, Bandbreite, Startpreise, Cluster-Angabe; gelesen am 22. Dezember 2026
+- [Macworld: Der Mac Studio mit 512 GB wird ausgeliefert](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) – Preise für 256 GB und 512 GB, 28. Oktober 2026
+- [The Register: Nvidia stellt DGX Spark für $4.999 vor](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) und [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increas
+- [NVIDIA-Blog: DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) – Grenze von 100 Mrd. Parametern und Angabe zur Kopplung zweier Geräte, 2. Oktober 2026
+- [TrendForce: Ausblick Speicher-Vertragspreise 4Q26](https://www.trendforce.com/presscenter/news/20260930-13258.html) und [Ausblick vom 27. November 2026](https://trendforce.com/presscenter/news/20261127-13327.html) – DRAM- und NAND-Prognosen
+- [Epoch AI: Offene Modelle liegen 4 Monate zurück](https://epoch.ai/data-insights/open-closed-eci-gap) und [Cyber-Update](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) – Fähigkeitslücke zwischen offenen und geschlossenen Modellen
+- [Sebastian Raschka: Wie weit liegen offene Modelle zurück?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) – Release-Verzögerung in Tagen, 3. Dezember 2026, aktualisiert am 19. Dezember
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) – Definition von Frontier-KI
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) und [BuySellRAM: RTX-5090-Angebotspreise](https://www.buys
+- <strong>Le matériel d'IA de bureau, jusqu'à 512 Go de mémoire unifiée, est livré, mais la pénurie de DRAM l'a renchéri.</strong> Macworld indique que le Mac Studio M5 Ultra 512 Go coûte au moins 22 299 $ (28 octobre 2026) ; les plus grands modèles exigent un serveur.
+- Des machines de bureau avec 128 à 512 Go de mémoire unifiée existent désormais : le Mac Studio d'Apple avec M5 Ultra (jusqu'à 512 Go), la DGX Spark de NVIDIA (128 Go, ou 64 Go via des partenaires) et les systèmes AMD Ryzen AI Max+. Ils exécutent sans peine les modèles ouverts de taille moyenne, et l
+- Le matériel est arrivé : le Mac Studio M5 Ultra offre jusqu'à 512 Go de mémoire unifiée à 1,2 To/s, et Macworld a indiqué le 28 octobre 2026 que la configuration 512 Go coûte au moins 22 299 $
+- Les prix ont monté : la DGX Spark 128 Go est passée à 6 950 $ le 2 octobre 2026 ; dans son scénario de base du 27 novembre, TrendForce s'attend à ce que les hausses de prix de la mémoire s'atténuent en 2027 et à des baisses à partir du premier trimestre 2028
+- Ce qui tient (estimation de PromptQuorum) : Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b et DeepSeek V4 Flash tiennent ; GLM-5.3 est limite sur 512 Go ; DeepSeek V4 Pro, Amazon Ergo et Kimi K3.1 Pro exigent un cluster de serveurs
+- Ce n'est pas un remplaçant d'une baie de serveurs multi-GPU, qui reste supérieure en débit pour les charges de production avec de nombreux utilisateurs simultanés
+- Le niveau de bureau annoncé est réel : le Mac Studio d'Apple avec M5 Ultra (annoncé le 25 août 2026) monte à 512 Go de mémoire unifiée à 1,2 To/s, et Macworld a indiqué le 28 octobre 2026 que la configuration 512 Go coûte au moins 22 299 $
+- Les prix ont monté au lieu de baisser : NVIDIA a relevé la DGX Spark 128 Go à 6 950 $ le 2 octobre 2026, soit environ 75 % de plus qu'un an plus tôt ; dans son scénario de base du 27 novembre, TrendForce voit les hausses de prix de la mémoire s'atténuer en 2027, se stabiliser peut-être au second sem
+- Ce qui tient (estimation de PromptQuorum) : Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b et DeepSeek V4 Flash tournent sur des machines allant d'un seul GPU de 32 Go jusqu'à 256 Go ; GLM-5.3 (753 Md de paramètres) est limite sur 512 Go ; DeepSeek V4 Pro (1,6 billion), Amazon Ergo (1,1 billion) et Kimi K
+- Epoch AI a mesuré en mai 2026 les meilleurs modèles à poids ouverts à environ quatre mois derrière les modèles fermés de pointe sur son indice global, et en octobre à 6-7 mois sur les tâches de cybersécurité ; selon Epoch, cette estimation peut sous-estimer l'écart réel. Ces modèles de tête sont jus
+- Ceci est la partie 5 d'une série de 10 articles Local AI Trends 2027 : voir aussi le routage hybride local-cloud, les serveurs NAS IA domestiques et l'IA agentique locale pour les évolutions voisines
+- **La mémoire unifiée est désormais le niveau de bureau pour l'IA, et trois fabricants la proposent.** Apple a annoncé le Mac Studio avec M5 Max et M5 Ultra le 25 août 2026, et les livraisons ont commencé le 22 septembre. Le M5 Ultra offre jusqu'à 512 Go de mémoire unifiée à 1,2 To/s et démarrait à 5
+- Apple indique aussi que jusqu'à quatre Mac Studio peuvent être réunis en cluster via Thunderbolt 5 avec RDMA, et affirme qu'un cluster de quatre machines offre une inférence IA jusqu'à 3 fois plus rapide. C'est le chiffre d'Apple, que PromptQuorum n'a pas mesuré.
+- La DGX Spark de NVIDIA (128 Go, 273 Go/s) et les mini-PC AMD Ryzen AI Max+ 395 « Strix Halo » se situent dans la classe 128 Go, et des systèmes Ryzen AI Max+ PRO 495 jusqu'à 192 Go étaient en précommande ou livrés par lots, selon [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-
+- La boîte de développement Ryzen AI Halo d'AMD (128 Go, Ryzen AI Max+ 395) a été signalée à un prix catalogue de 3 999 $ en juin 2026 ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). Les PC Windows [RTX Spark](https://www.n
+- Ceci est la partie 5 de la série de 10 articles Local AI Trends 2027 de PromptQuorum. Voir aussi le [routage hybride local-cloud](/fr/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), les [serveurs NAS IA domestiques](/fr/prompt-bites/local-ai-trend-2027-ai-nas-home-server) et l'[IA agen
+- **La capacité mémoire et le prix séparent désormais les niveaux de bureau.** Le tableau indique mémoire, bande passante et prix américains tirés des annonces de fabricants, des listes de revendeurs et des articles de presse cités ici ; les prix des Mac Studio 256 Go et 512 Go viennent de Macworld, c
+- Les prix sont des relevés datés (Apple 25 août 2026 ; The Register 2 octobre ; Macworld 28 octobre ; BuySellRAM 10-11 décembre ; Wccftech juin 2026) et varient selon le vendeur et la capacité de stockage : vérifiez l'offre en ligne avant de commander.
+- Dès 2 499 $ (FR : dès 2 999 €)
+- Mac Studio M5 Ultra (96 Go)
+- Dès 5 499 $ (FR : dès 6 599 €)
+- Mac Studio M5 Ultra (256 Go)
+- Mac Studio M5 Ultra (512 Go)
+- PDSF 1 999 $ ; demandé 6 500-7 100 $
+- **Les modèles ouverts les plus proches de la frontière sont justement ceux qui ne tiennent pas.** Kimi K3.1 Pro compte 2,8 billions de paramètres, comme Kimi K3 ([fiche du modèle](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Ergo d'Amazon 1,1 billion ([fiche du modèle](https://huggingface.co/A
+- La dernière colonne est une estimation approximative de PromptQuorum : des poids en 4 bits occupent environ un demi-octet par paramètre, plus de la mémoire pour le cache de contexte ; c'est donc une borne basse, pas une spécification du fabricant. Plusieurs sorties récentes existent déjà en formats 
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B actifs), Apache 2.0
+- ~29 Go : machines de 48 Go et plus
+- Tient sur un GPU 80 Go : machines 96 Go+
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1.1T (55B actifs), licence Ergo
+- 626 Go en 4 bits : serveur uniquement
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **Epoch AI place les meilleurs modèles à poids ouverts environ quatre mois derrière la frontière fermée sur son indice global.** Dans une analyse du 29 mai 2026, Epoch a mesuré depuis janvier 2026 un écart moyen de 4 mois, soit 8 points sur son Capabilities Index, avec un intervalle de confiance à 9
+- La note de limites d'Epoch indique que les modèles ouverts tendent à être moins bons sur les benchmarks privés, probablement parce qu'ils optimisent plus agressivement les benchmarks publics : son estimation peut donc sous-estimer l'écart réel. Le chercheur Sebastian Raschka a compté, dans un articl
+- Ces écarts décrivent les meilleurs modèles ouverts, aujourd'hui des modèles de plus de 700 milliards de paramètres qui ne tiennent pas sur un bureau. Les chiffres publiés par Epoch ne distinguent pas les modèles de taille « bureau » : PromptQuorum ne peut donc pas chiffrer l'écart pour eux.
+- **Une pénurie de DRAM, et non une demande faible, a transformé la prévision en hausse de prix.** Dans ses perspectives du 30 septembre 2026, TrendForce prévoyait une nouvelle hausse de 10 à 15 % d'un trimestre à l'autre des prix contractuels de la DRAM conventionnelle au quatrième trimestre 2026, et
+- Les effets se voient dans les prix catalogue : le Mac Studio avec M5 Max démarre à 2 499 $ là où le précédent Mac Studio démarrait à [1 999 $](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/), et The Register attribue la hausse de la DGX Spark au coût 
+- Le prix public conseillé de la RTX 5090 de NVIDIA reste de 1 999 $, mais une [enquête BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) sur les prix demandés les 10 et 11 décembre 2026 a relevé des revendeurs à 7 099,99 $ et l'offre de revente neuve la moins chère à 6 5
+- Pour savoir ce qui tient réellement aujourd'hui dans une station de travail à GPU unique et où se situe ce plafond, consultez le [guide de construction de station de travail LLM locale](/fr/local-llms/local-llm-workstation-build), le [guide des meilleures configurations de station de travail pour l'
+- **Pas pour :** les services de production avec de nombreux utilisateurs simultanés, ni pour qui a besoin de Kimi K3.1 Pro ou DeepSeek V4 Pro : cette charge exige toujours un serveur multi-GPU ou un cluster.
+- Même à 512 Go, les plus grands modèles ouverts de pointe ne tiennent pas sur une seule machine de bureau - voir l'[analyse des modèles ouverts de pointe de PromptQuorum](/fr/local-llms/glm-5-2-open-weights-frontier-2026), qui traite de GLM-5.2, prédécesseur de GLM-5.3, pour comprendre pourquoi cet é
+- De 2 499 $ à 22 299 $+ (prix US)
+- Que signifie « de pointe » pour un modèle ?
+- Le Frontier Model Forum décrit l'IA de pointe comme les modèles à usage général qui constituent l'état de l'art, un ensemble qui évolue avec les progrès du domaine ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Les modèles ouverts de classe « pointe » sont donc les modèles ou
+- Un Mac Studio 512 Go peut-il exécuter GLM-5.3, DeepSeek V4 Pro ou Kimi K3.1 Pro ?
+- Seulement GLM-5.3 (ou DeepSeek V4.1 Flash, 763 Md), et de justesse. La configuration 512 Go coûte au moins 22 299 $ selon Macworld le 28 octobre 2026. D'après le calcul approximatif de PromptQuorum, les poids en 4 bits d'un modèle de 753 milliards de paramètres occupent environ 380 Go, ce qui laisse
+- Peut-on combiner plusieurs machines de bureau pour exécuter de plus gros modèles ?
+- Apple indique que jusqu'à quatre Mac Studio peuvent être réunis en cluster via Thunderbolt 5 avec RDMA et annonce une inférence IA jusqu'à 3 fois plus rapide pour quatre machines. NVIDIA indique que deux DGX Spark 64 Go peuvent être mises en cluster pour prendre en charge des modèles jusqu'à 200 mil
+- Les prix ont monté en 2026. Dans son scénario de base du 27 novembre, TrendForce voit les hausses de prix de la mémoire s'atténuer en 2027 et les prix reculer à partir du premier trimestre 2028, tandis que son scénario pessimiste prévoit un renversement au quatrième trimestre 2027 : attendre est don
+- [Apple Newsroom : Mac Studio avec M5 Max et M5 Ultra](https://www.apple.com/fr/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - options de mémoire, bande passante, prix de départ, annonce de cluster ; lu le 22 décembre 2026
+- [Macworld : le Mac Studio 512 Go est livré](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - prix des versions 256 Go et 512 Go, 28 octobre 2026
+- [The Register : Nvidia lance la DGX Spark à 4 999 $](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) et [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/
+- [Blog NVIDIA : DGX Spark 64 Go](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - limite de 100 milliards de paramètres et cluster de deux machines, 2 octobre 2026
+- [TrendForce : perspectives des prix contractuels de la mémoire au 4T26](https://www.trendforce.com/presscenter/news/20260930-13258.html) et [perspectives du 27 novembre 2026](https://trendforce.com/presscenter/news/20261127-13327.html) - prévisions DRAM et NAND
+- [Epoch AI : les modèles ouverts ont 4 mois de retard](https://epoch.ai/data-insights/open-closed-eci-gap) et [mise à jour cybersécurité](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - écart de capacités entre modèles ouverts et fermés
+- [Sebastian Raschka : à quelle distance sont les modèles à poids ouverts ?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - retard de publication en jours, 3 décembre 2026, mis à jour le 19 décembre
+- [Frontier Model Forum : About us](https://www.frontiermodelforum.org/about-us) - définition de l'IA de pointe
+- [ComputingForGeeks : Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech : Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) et [BuySellRAM : prix demandés de la RTX 5090](https://w
+- デスクトップのフロンティア級AI | Prompt Bites
+- <strong>最大512 GBのユニファイドメモリを備えたデスクトップAIハードウェアが出荷されていますが、DRAM不足のため安くなるどころか高くなりました。</strong>Macworldは2026年10月28日、512 GB構成のMac Studio M5 Ultraが最低$22,299だと報じており、最大級のオープンウェイトモデルには今もサーバーが必要です。
+- 128 GB〜512 GBのユニファイドメモリを備えたデスクトップマシンが登場しています。AppleのMac Studio(M5 Ultra、最大512 GB)、NVIDIAのDGX Spark(128 GB、パートナー経由では64 GB)、AMDのRyzen AI Max+搭載システムなどです。中規模のオープンウェイトモデルは快適に動き、最大級のモデルは強い量子化をかけても動くかどうかという水準です。DRAM不足により2026年に価格が上昇したため、この層はローカルAIの本格的な作業を行うパワーユーザーや小規模チーム向けで、一般的な趣味の利用者向けではありません。
+- ハードウェアは登場しました。Mac Studio M5 Ultraは最大512 GBのユニファイドメモリを1.2 TB/sで備え、Macworldは2026年10月28日に512 GB構成が最低$22,299だと報じました
+- 価格は上昇しました。128 GB版DGX Sparkは2026年10月2日に$6,950になりました。TrendForceは11月27日の基本シナリオで、メモリ価格の上昇幅は2027年に縮小し、2028年第1四半期から下落すると見ています
+- 収まるモデル(PromptQuorumの概算):Qwen3.8-27B、Qwen4-35B-A3B、gpt-oss-120b、DeepSeek V4 Flashは収まります。GLM-5.3は512 GBでぎりぎり、DeepSeek V4 Pro、Amazon Ergo、Kimi K3.1 Proはサーバークラスターが必要です
+- 多数の同時ユーザーを抱える本番ワークロードではスループットで優位なマルチGPUサーバーラックの代わりにはなりません
+- 予測されていたデスクトップ層は現実になりました。AppleのMac Studio(M5 Ultra、2026年8月25日発表)は最大512 GBのユニファイドメモリを1.2 TB/sで備え、Macworldは2026年10月28日に512 GB構成が最低$22,299だと報じました
+- 価格は下がらず上昇しました。NVIDIAは2026年10月2日に128 GB版DGX Sparkを$6,950へ引き上げ、前年より約75%高くなりました。TrendForceの11月27日の基本シナリオでは、メモリ価格の上昇幅は2027年に縮小し、下半期に横ばいとなる可能性があり、2028年第1四半期から下落します。悲観シナリオでは2027年第4四半期に反転します
+- 収まるモデル(PromptQuorumの概算):Qwen3.8-27B、Qwen4-35B-A3B、gpt-oss-120b、DeepSeek V4 Flashは32 GBのGPU1枚から256 GBまでのマシンで動きます。GLM-5.3(7530億パラメータ)は512 GBでぎりぎり、DeepSeek V4 Pro(1.6兆)、Amazon Ergo(1.1兆)、Kimi K3.1 Pro(2.8兆)はサーバークラスターが必要です
+- Epoch AIは2026年5月、総合指数で最良のオープンウェイトモデルがクローズドなフロンティアモデルに約4か月、10月にはサイバー分野で6〜7か月遅れていると測定しました。Epochは、この推定が実際の差を過小評価している可能性があるとも述べています。ただし、その先頭のモデルこそデスクトップに収まらないモデルです
+- **ユニファイドメモリはいまやデスクトップAIの標準層で、3社が出荷しています。**AppleはM5 MaxとM5 Ultraを搭載したMac Studioを2026年8月25日に発表し、9月22日に出荷を開始しました。M5 Ultraは最大512 GBのユニファイドメモリを1.2 TB/sで備え、96 GB構成が$5,499から(日本:税込¥949,800から)、M5 Maxは最大128 GB・最大614 GB/sで$2,499から(日本:税込¥419,800から)です([Apple](https://www.apple.com/jp/newsroom/2026/08/apple-intro
+- Appleはさらに、最大4台のMac StudioをThunderbolt 5とRDMAでクラスター化でき、4台構成ではAI推論が最大3倍高速になると説明しています。これはApple自身の数値で、PromptQuorumは測定していません。
+- NVIDIAのDGX Spark(128 GB、273 GB/s)とAMDのRyzen AI Max+ 395「Strix Halo」搭載ミニPCは128 GBクラスで、最大192 GBのRyzen AI Max+ PRO 495搭載システムは予約受付中または分割出荷中だと[ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)は伝えています。NVIDIAは2026年10月2日に128 GB版DGX Sparkを$6,950へ引き上げ(前年比で約75%高)、パートナー経由で約$4,999の64 GB版
+- AMD自社の開発者向けボックスRyzen AI Halo(128 GB、Ryzen AI Max+ 395)は、2026年6月に定価$3,999と報じられました([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/))。NVIDIAの[RTX Spark](https://www.nvidia.com/en-gb/products/rtx-spark/)搭載Windows PCは、ノートで最大128 GB
+- 本記事はPromptQuorumの全10回Local AI Trends 2027シリーズの第5回です。並行して進む他の動向については、[ハイブリッド・ローカル/クラウド・ルーティング](/ja/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)、[AI NASホームサーバー](/ja/prompt-bites/local-ai-trend-2027-ai-nas-home-server)、[ローカルエージェント型AI](/ja/prompt-bites/local-ai-trend-2027-local-agentic-a
+- **メモリ容量と価格が、デスクトップ各層を分けるようになりました。**表は、本ページで引用したメーカー発表、販売店の掲載、報道に基づくメモリ、帯域幅、米国価格です。Mac Studioの256 GB版と512 GB版の価格はAppleのページに表示がないため、Macworldによるものです。価格は地域や販売店により異なります。日本ではAppleの税込開始価格がM5 Maxで¥419,800、M5 Ultraで¥949,800です(Apple Newsroom日本、2026年12月22日に読み取り)。また、PC Watchは2026年12月7日付の記事で、M5 Ultraの512 GB/16 T
+- 価格は日付つきの読み取り値です(Apple 2026年8月25日、The Register 10月2日、Macworld 10月28日、BuySellRAM 12月10〜11日、Wccftech 2026年6月)。販売店やストレージ容量によって異なるため、注文前に最新の掲載価格をご確認ください。
+- Mac Studio M5 Ultra(96 GB)
+- Mac Studio M5 Ultra(256 GB)
+- Mac Studio M5 Ultra(512 GB)
+- 希望価格$1,999、提示$6,500〜7,100
+- **フロンティアに最も近いオープンモデルほど、デスクトップには収まりません。**Kimi K3.1 ProはKimi K3と同じ2.8兆パラメータ([モデルカード](https://huggingface.co/moonshotai/Kimi-K3.1-Pro))、AmazonのErgoは1.1兆([モデルカード](https://huggingface.co/Amazon-FMR/Ergo))、DeepSeek V4 Proは1.6兆、GLM-5.3は7530億([モデルカード](https://huggingface.co/zai-org/GLM-5.3))です。一方、Qwen3.8-27
+- 右端の列はPromptQuorumの概算です。4ビット重みは1パラメータあたり約0.5バイトで、これにコンテキストキャッシュ分のメモリが加わるため、メーカー仕様ではなく下限値として扱ってください。新しいモデルの一部は最初から4ビット形式(MXFP4またはFP4)で配布されており、ダウンロードサイズがこの値に近くなります。Llama 4は引き続きダウンロードでき、Metaの[Muse Glimmer](https://huggingface.co/blog/muse-glimmer)(30B密、Apache 2.0、2026年8月10日)もデスクトップ向けの大きさですが、PromptQuorum
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **Epoch AIは、総合指数で最良のオープンウェイトモデルがクローズドなフロンティアより約4か月遅れていると見ています。**2026年5月29日の分析でEpochは、2026年1月以降の平均の差を4か月、Capabilities Indexで8ポイントと測定し、90%信頼区間は7〜11ポイントでした([Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap))。サイバー分野では2026年10月16日の更新で、オープンウェイトモデルは6〜7か月遅れとされ、最良のオープンモデルGLM-5.3は160、最新のクローズドモデルは17
+- Epochの制約の注記によれば、オープンウェイトモデルは非公開ベンチマークでの成績が低い傾向があり、公開ベンチマークをより積極的に最適化しているためと考えられるので、この推定は実際の差を過小評価している可能性があります。研究者のSebastian Raschkaは2026年12月3日の投稿(12月19日更新)で、モデルの重みの公開から同等のクローズドモデルのスコアまでの日数を数えました。公開時点でKimi K3は95日、Amazon Ergoは175日、Kimi K3.1 Proは64日で、12月19日までに109日へ広がっています。各ラボは非公開モデルでこれらのスコアをより早く達成していた可
+- これらの差は最良のオープンモデルについてのもので、現在それは700B超のデスクトップに収まらないモデルです。Epochが公表している数値はデスクトップ規模のモデルを個別に示していないため、PromptQuorumはそれらの差を示せません。
+- **需要の弱さではなくDRAM不足が、予測を値上げに変えました。**TrendForceは2026年9月30日の見通しで、汎用DRAMの契約価格が2026年第4四半期に前四半期比でさらに10〜15%、NANDが15〜20%上昇すると予想しました([TrendForce](https://www.trendforce.com/presscenter/news/20260930-13258.html))。2026年11月27日の見通しは長期についてより慎重で、基本シナリオでは価格上昇が2027年にかけて徐々に縮小し、2027年下半期に横ばいとなる可能性があり、2028年第1四半期からすべてのカテゴ
+- 影響は定価に表れています。M5 Max搭載Mac Studioは$2,499からで、従来のMac Studioは[$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/)からでした。The RegisterはDGX Sparkの値上げをメモリコストによるものとしています。128 GBのStrix HaloミニPCは、2026年10月2日時点で約$3,300〜3,800で掲載されており([価格まとめ](https://computingforge
+- NVIDIA RTX 5090の希望小売価格は依然$1,999ですが、[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)による2026年12月10〜11日の提示価格の調査では、小売店の提示が$7,099.99、新品の再販出品の最安が$6,519.91でした。
+- Frontier Model Forumは、フロンティアAIを最先端を構成する汎用モデルの集合と説明しており、その範囲は分野の進展とともに移り変わります([Frontier Model Forum](https://www.frontiermodelforum.org/about-us))。したがってフロンティア級のオープンウェイトモデルとは、最良のクローズドモデルに最も近いオープンモデルのことで、Epoch AIはその距離を月数で測っています。パラメータ数の決まった基準はありません。
+- 512 GBのMac StudioでGLM-5.3、DeepSeek V4 Pro、Kimi K3.1 Proは動かせますか?
+- 動かせるのはGLM-5.3(または7630億パラメータのDeepSeek V4.1 Flash)だけで、それもぎりぎりです。512 GB構成はMacworldの2026年10月28日の報道で最低$22,299です。PromptQuorumの概算では、7530億パラメータモデルの4ビット重みは約380 GBで、コンテキストキャッシュに使える余地は限られます。DeepSeek V4 Pro(1.6兆パラメータ)、Amazon Ergo(1.1兆)、Kimi K3.1 Pro(2.8兆)ははるかに大きく、マルチGPUサーバーまたはクラスターが必要です。そこまで強く量子化すると品質が下がることもありま
+- 複数のデスクトップを組み合わせて大きなモデルを動かせますか?
+- Appleは、最大4台のMac StudioをThunderbolt 5とRDMAでクラスター化でき、4台構成ではAI推論が最大3倍高速になると説明しています。NVIDIAは、64 GBのDGX Spark 2台をクラスター化すると最大2000億パラメータのモデルに対応し、自社のQwen3.8-27Bテストで最大1.7倍の性能になると説明しています。どちらもメーカーの数値で、PromptQuorumは測定していません。
+- 今買うべきですか、それとも価格が下がるまで待つべきですか?
+- 2026年に価格は上昇しました。TrendForceは11月27日の基本シナリオで、メモリ価格の上昇幅が2027年に縮小し、2028年第1四半期から価格が下がると見ており、悲観シナリオでは2027年第4四半期に反転します。待つのは計画ではなく賭けです。ときどきクラウドGPUを借りれば足りるなら、借りることでメモリ価格のピークを避けられます。ローカルだけで処理する必要がある場合は、注文前に各メーカーの最新価格を確認してください。
+- [Apple Newsroom:M5 MaxおよびM5 Ultra搭載のMac Studio](https://www.apple.com/jp/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - メモリ構成、帯域幅、開始価格、クラスター化の説明。2026年12月22日に読み取り
+- [Macworld:512 GBのMac Studioが出荷開始](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - 256 GB版と512 GB版の価格、2026年10月28日
+- [The Register:NvidiaがDGX Sparkを$4,999で投入](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)と[ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/?type=News) - 
+- [NVIDIAブログ:DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - 1000億パラメータの上限と2台クラスター化の説明、2026年10月2日
+- [TrendForce:2026年第4四半期のメモリ契約価格見通し](https://www.trendforce.com/presscenter/news/20260930-13258.html)と[2026年11月27日の見通し](https://trendforce.com/presscenter/news/20261127-13327.html) - DRAMとNANDの予測
+- [Epoch AI:オープンモデルはクローズドモデルに4か月遅れ](https://epoch.ai/data-insights/open-closed-eci-gap)と[サイバー分野の更新](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - オープンモデルとクローズドモデルの能力差
+- [Sebastian Raschka:オープンウェイトモデルはどれだけ遅れているか](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - 公開時点の遅れ(日数)、2026年12月3日、12月19日更新
+- [Frontier Model Forum:About us](https://www.frontiermodelforum.org/about-us) - フロンティアAIの定義
+- [PC Watch:Mac Studio M5 Ultraの検証](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) - 日本の税込価格、2026年12月7日
+- [ComputingForGeeks:Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)、[Wccftech:Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)、[BuySellRAM:RTX 5090の提示価格](https://www.buysellram.com/blog/nv
+- 桌面前沿AI(2027):能装什么 | Prompt Bites
+- <strong>配备最高512 GB统一内存的桌面AI硬件已经出货,但DRAM短缺让它变贵而不是变便宜。</strong>Macworld 于2026年10月28日报道,512 GB 的 Mac Studio M5 Ultra 起价至少$22,299,而最大的开放权重模型仍需要服务器。
+- 配备128 GB至512 GB统一内存的桌面设备如今已经存在:苹果搭载 M5 Ultra 的 Mac Studio(最高512 GB)、英伟达的 DGX Spark(128 GB,合作伙伴提供64 GB版)以及 AMD Ryzen AI Max+ 系统。它们可以轻松运行中等规模的开放权重模型,而最大的模型只能在重度量化下运行,或根本无法运行。由于DRAM短缺,价格在2026年上涨,因此这一级别面向从事严肃本地AI工作的高级用户和小型团队,而不是普通爱好者。
+- 硬件已经到来:Mac Studio M5 Ultra 提供最高512 GB统一内存,带宽1.2 TB/s;Macworld 于2026年10月28日报道,512 GB配置起价至少$22,299
+- 价格上涨:英伟达128 GB版 DGX Spark 于2026年10月2日涨至$6,950;TrendForce 在11月27日的基准情景中预计,内存价格涨幅将在2027年收窄,并从2028年第一季度起下降
+- 装得下什么(PromptQuorum 的估算):Qwen3.8-27B、Qwen4-35B-A3B、gpt-oss-120b 和 DeepSeek V4 Flash 装得下;GLM-5.3 在512 GB上处于临界;DeepSeek V4 Pro、Amazon Ergo 和 Kimi K3.1 Pro 需要服务器集群
+- 它不能取代多GPU服务器机架;面对大量并发用户的生产负载,后者的吞吐量仍然更胜一筹
+- 预测中的桌面级别已成现实:苹果搭载 M5 Ultra 的 Mac Studio(2026年8月25日发布)最高提供512 GB统一内存,带宽1.2 TB/s;Macworld 于2026年10月28日报道,512 GB配置起价至少$22,299
+- 价格不降反升:英伟达于2026年10月2日将128 GB版 DGX Spark 涨至$6,950,比一年前高约75%;TrendForce 在11月27日的基准情景中预计,内存价格涨幅将在2027年逐步收窄,下半年可能趋于平稳,并从2028年第一季度起下降,悲观情景则是2027年第四季度出现反转
+- 装得下什么(PromptQuorum 的估算):Qwen3.8-27B、Qwen4-35B-A3B、gpt-oss-120b 和 DeepSeek V4 Flash 可在从单张32 GB GPU到256 GB的设备上运行;GLM-5.3(7530亿参数)在512 GB上处于临界;DeepSeek V4 Pro(1.6万亿)、Amazon Ergo(1.1万亿)和 Kimi K3.1 Pro(2.8万亿)需要服务器集群
+- Epoch AI 在2026年5月测得,最佳开放权重模型在综合指数上落后封闭前沿模型约四个月,10月在网络安全任务上落后6-7个月;Epoch 称其估算可能低估了真实差距。这些领先模型恰恰是桌面装不下的模型
+- 本文是共10部分的 Local AI Trends 2027 系列的第5部分,相关趋势另见混合本地-云路由、AI NAS 家庭服务器和本地智能体AI
+- **统一内存如今就是桌面AI级别,而且有三家厂商在出货。**苹果于2026年8月25日发布搭载 M5 Max 和 M5 Ultra 的 Mac Studio,并于9月22日开始发货。M5 Ultra 最高提供512 GB统一内存,带宽1.2 TB/s,96 GB版起价$5,499;M5 Max 最高128 GB,带宽最高614 GB/s,起价$2,499([苹果](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/))。苹果没有给出512 GB配置的价格
+- 苹果还表示,最多四台 Mac Studio 可通过 Thunderbolt 5 和 RDMA 组成集群,并称四台集群的AI推理速度最高可达单台的3倍。这是苹果自己的数据,PromptQuorum 没有测量过。
+- 英伟达的 DGX Spark(128 GB,273 GB/s)和 AMD Ryzen AI Max+ 395“Strix Halo”迷你主机都属于128 GB级别;据 [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/) 报道,最高192 GB的 Ryzen AI Max+ PRO 495 系统处于预订或分批发货状态。2026年10月2日,英伟达将128 GB版 DGX Spark 涨至$6,950,比一年前高约75%,并通过合作伙伴推出约$4,999的64 GB版([The Register](
+- AMD 自家的开发者主机 Ryzen AI Halo(128 GB,Ryzen AI Max+ 395)在2026年6月被报道标价$3,999([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/))。英伟达的 [RTX Spark](https://www.nvidia.com/en-gb/products/rtx-spark/) Windows PC 笔记本最高标称128 GB统一内存,台式机最高64
+- 本文是 PromptQuorum 共10部分的 Local AI Trends 2027 系列的第5部分。与之同时到来的其他变化,另见[混合本地-云路由](/zh/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)、[AI NAS 家庭服务器](/zh/prompt-bites/local-ai-trend-2027-ai-nas-home-server)和[本地智能体AI](/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai)。
+- **内存容量和价格如今划分了桌面级别。**表中列出的内存、带宽和美国价格来自本文引用的厂商发布、零售列表和媒体报道;Mac Studio 256 GB 和 512 GB 的价格来自 Macworld,因为苹果页面上没有标价。
+- 价格是带日期的读数(苹果2026年8月25日;The Register 10月2日;Macworld 10月28日;BuySellRAM 12月10-11日;Wccftech 2026年6月),会因卖家和存储容量而异,下单前请查看最新报价。
+- Mac Studio M5 Ultra(96 GB)
+- Mac Studio M5 Ultra(256 GB)
+- Mac Studio M5 Ultra(512 GB)
+- **最接近前沿的开放模型,恰恰是装不进桌面的那些。**Kimi K3.1 Pro 与 Kimi K3 一样有2.8万亿参数([模型卡](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)),亚马逊的 Ergo 有1.1万亿([模型卡](https://huggingface.co/Amazon-FMR/Ergo)),DeepSeek V4 Pro 有1.6万亿,GLM-5.3 有7530亿([模型卡](https://huggingface.co/zai-org/GLM-5.3)),而 Qwen3.8-27B、Qwen4-35B-A3B、gpt-o
+- 最后一列是 PromptQuorum 的粗略估算:4位权重每个参数约占半个字节,另加上下文缓存所需内存,因此应视为下限,而不是厂商规格。较新的模型有不少已直接以4位格式(MXFP4 或 FP4)发布,下载体积与此接近。Llama 4 仍可下载,Meta 的 [Muse Glimmer](https://huggingface.co/blog/muse-glimmer)(30B稠密,Apache 2.0,2026年8月10日)也属于桌面规模,但 PromptQuorum 在2026年12月22日读取的资料中,没有找到前沿规模的 Meta 开放权重模型。
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **Epoch AI 认为,最佳开放权重模型在综合指数上落后封闭前沿约四个月。**在2026年5月29日的分析中,Epoch 测得自2026年1月以来平均差距为4个月,即其 Capabilities Index 上的8分,90%置信区间为7到11分([Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap))。在网络安全任务上,其2026年10月16日的更新显示开放权重模型落后6-7个月,最佳开放模型 GLM-5.3 为160分,最新封闭模型为171分([Epoch AI](https://epoch.ai/data-insig
+- Epoch 的局限性说明指出,开放权重模型在私有基准上往往表现较差,可能是因为它们更积极地针对公开基准优化,因此其估算可能低估了真实差距。研究者 Sebastian Raschka 在2026年12月3日的文章(12月19日更新)中统计了模型权重发布与同等封闭模型得分之间的天数:发布时 Kimi K3 为95天,Amazon Ergo 为175天,Kimi K3.1 Pro 为64天,到12月19日扩大到109天;他还指出,各实验室可能用私有模型更早达到了这些分数([Raschka](https://sebastianraschka.com/blog/2026/how-far-behind-a
+- 这些差距描述的是最佳开放模型,它们如今是700B以上、桌面装不下的模型。Epoch 公布的数据没有单独列出桌面规模的模型,因此 PromptQuorum 无法给出它们的差距。
+- **是DRAM短缺,而不是需求疲软,把预测变成了涨价。**TrendForce 在2026年9月30日的展望中预计,2026年第四季度传统DRAM合约价格将环比再涨10-15%,NAND 涨15-20%([TrendForce](https://www.trendforce.com/presscenter/news/20260930-13258.html))。其2026年11月27日的展望对更长期更为谨慎:基准情景下,涨幅在2027年逐步收窄,价格可能在2027年下半年趋于平稳,并从2028年第一季度起在所有类别中下降;悲观情景则是2027年第四季度出现反转([TrendForce](http
+- 影响体现在标价上:搭载 M5 Max 的 Mac Studio 起价$2,499,而上一代 Mac Studio 起价为[$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/),The Register 将 DGX Spark 的涨价归因于内存成本。据一份[价格汇总](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)(12月3日更新,并注明亚马逊此后已调价),128 GB 的 St
+- 英伟达 RTX 5090 的建议零售价仍为$1,999,但 [BuySellRAM 的调查](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)显示,2026年12月10-11日零售商报价为$7,099.99,最便宜的全新转售挂牌价为$6,519.91。
+- **不适合:**有大量并发用户的生产服务,或需要 Kimi K3.1 Pro、DeepSeek V4 Pro 的用户——这类负载仍需要多GPU服务器或集群。
+- 即使有512 GB,最大的开放权重前沿模型也装不进一台桌面设备——请参阅[PromptQuorum 对前沿规模开放权重模型的分析](/zh/local-llms/glm-5-2-open-weights-frontier-2026),该文涵盖 GLM-5.3 的前代 GLM-5.2,解释了这一差距为何持续存在。
+- 前沿模型论坛(Frontier Model Forum)把前沿AI描述为构成当前最先进水平的通用模型,这一集合会随该领域的进展而变化([Frontier Model Forum](https://www.frontiermodelforum.org/about-us))。因此,前沿级开放权重模型就是最接近最佳封闭模型的开放模型,Epoch AI 以月数来衡量这一距离。这个词没有固定的参数量标准。
+- 512 GB 的 Mac Studio 能运行 GLM-5.3、DeepSeek V4 Pro 或 Kimi K3.1 Pro 吗?
+- 只能运行 GLM-5.3(或7630亿参数的 DeepSeek V4.1 Flash),而且很勉强。据 Macworld 2026年10月28日报道,512 GB 配置起价至少$22,299。按 PromptQuorum 的粗略计算,7530亿参数模型的4位权重约占380 GB,留给上下文缓存的空间有限。DeepSeek V4 Pro(1.6万亿参数)、Amazon Ergo(1.1万亿)和 Kimi K3.1 Pro(2.8万亿)大得多,需要多GPU服务器或集群。如此重度的量化还可能降低质量。
+- 苹果表示,最多四台 Mac Studio 可通过 Thunderbolt 5 和 RDMA 组成集群,并称四台集群的AI推理速度最高可达3倍。英伟达表示,两台64 GB的 DGX Spark 可组成集群,支持最多2000亿参数的模型,在其自己的 Qwen3.8-27B 测试中性能最高为1.7倍。这两个都是厂商数据,PromptQuorum 没有测量过。
+- 价格在2026年上涨。TrendForce 在11月27日的基准情景中预计,内存价格涨幅将在2027年收窄,并从2028年第一季度起下降,悲观情景则是2027年第四季度出现反转,因此等待是一场赌博,而不是计划。如果偶尔租用云GPU就够用,租用可以避开内存价格的高峰;如果必须只在本地处理,请在下单前查看各厂商的最新报价。
+- [苹果新闻室:搭载 M5 Max 和 M5 Ultra 的 Mac Studio](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - 内存选项、带宽、起售价、集群说明;2026年12月22日读取
+- [Macworld:512 GB 的 Mac Studio 开始发货](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - 256 GB 和 512 GB 价格,2026年10月28日
+- [The Register:Nvidia 推出$4,999的 DGX Spark](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)和 [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/?type=News) -
+- [英伟达博客:DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - 1000亿参数上限和双机集群说明,2026年10月2日
+- [TrendForce:2026年第四季度内存合约价格展望](https://www.trendforce.com/presscenter/news/20260930-13258.html)和[2026年11月27日展望](https://trendforce.com/presscenter/news/20261127-13327.html) - DRAM 和 NAND 预测
+- [Epoch AI:开放模型落后封闭模型4个月](https://epoch.ai/data-insights/open-closed-eci-gap)和[网络安全更新](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - 开放与封闭模型的能力差距
+- [Sebastian Raschka:开放权重模型落后多远?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - 以天计的发布滞后,2026年12月3日,12月19日更新
+- [Frontier Model Forum:About us](https://www.frontiermodelforum.org/about-us) - 前沿AI的定义
+- [ComputingForGeeks:Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)、[Wccftech:Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)和 [BuySellRAM:RTX 5090 报价](https://www.buysellram.com/blog/nvi
+- <strong>Se vende hardware de IA de escritorio con hasta 512 GB de memoria unificada, pero la escasez de DRAM lo encareció.</strong> Macworld informó (28 de octubre de 2026) de que el Mac Studio M5 Ultra de 512 GB cuesta al menos $22.299; los mayores modelos abiertos necesitan servidor.
+- Ya existen equipos de escritorio con 128 a 512 GB de memoria unificada: el Mac Studio de Apple con M5 Ultra (hasta 512 GB), la DGX Spark de NVIDIA (128 GB, o 64 GB a través de socios) y los sistemas AMD Ryzen AI Max+. Ejecutan con holgura modelos abiertos de tamaño medio, y los más grandes solo con 
+- El hardware llegó: el Mac Studio M5 Ultra ofrece hasta 512 GB de memoria unificada a 1,2 TB/s, y Macworld informó el 28 de octubre de 2026 de que la configuración de 512 GB cuesta al menos $22.299
+- Los precios subieron: la DGX Spark de 128 GB pasó a $6.950 el 2 de octubre de 2026; en su escenario base del 27 de noviembre, TrendForce espera que las subidas de precio de la memoria se moderen durante 2027 y que los precios bajen desde el primer trimestre de 2028
+- Qué cabe (estimación de PromptQuorum): caben Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b y DeepSeek V4 Flash; GLM-5.3 está al límite en 512 GB; DeepSeek V4 Pro, Amazon Ergo y Kimi K3.1 Pro necesitan un clúster de servidores
+- El nivel de escritorio pronosticado es real: el Mac Studio de Apple con M5 Ultra (anunciado el 25 de agosto de 2026) llega a 512 GB de memoria unificada a 1,2 TB/s, y Macworld informó el 28 de octubre de 2026 de que la configuración de 512 GB cuesta al menos $22.299
+- Los precios subieron en lugar de bajar: NVIDIA subió la DGX Spark de 128 GB a $6.950 el 2 de octubre de 2026, cerca de un 75 % más que un año antes; en su escenario base del 27 de noviembre, TrendForce prevé que las subidas de precio de la memoria se moderen en 2027, que quizá se estabilicen en la s
+- Qué cabe (estimación de PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b y DeepSeek V4 Flash se ejecutan en equipos desde una sola GPU de 32 GB hasta 256 GB; GLM-5.3 (753 mil millones de parámetros) está al límite en 512 GB; DeepSeek V4 Pro (1,6 billones), Amazon Ergo (1,1 billones) y Kimi K3
+- Epoch AI midió en mayo de 2026 que los mejores modelos de pesos abiertos iban unos cuatro meses por detrás de los modelos cerrados de vanguardia en su índice general, y en octubre de 6 a 7 meses en tareas de ciberseguridad; Epoch advierte de que su estimación puede subestimar la brecha real. Esos mo
+- Esta es la parte 5 de la serie de 10 partes Tendencias de IA local 2027: véanse también el enrutamiento híbrido local-nube, los servidores NAS domésticos con IA y la IA agéntica local para otros cambios relacionados
+- **La memoria unificada es ahora el nivel de IA de escritorio, y tres fabricantes la ofrecen.** Apple anunció el Mac Studio con M5 Max y M5 Ultra el 25 de agosto de 2026, y empezó a entregarse el 22 de septiembre. El M5 Ultra ofrece hasta 512 GB de memoria unificada a 1,2 TB/s y partía de $5.499 con 
+- Apple también afirma que hasta cuatro Mac Studio pueden agruparse en clúster mediante Thunderbolt 5 con RDMA, y asegura que un clúster de cuatro equipos ofrece una inferencia de IA hasta 3 veces más rápida. Es una cifra de Apple que PromptQuorum no ha medido.
+- La DGX Spark de NVIDIA (128 GB, 273 GB/s) y los miniPC AMD Ryzen AI Max+ 395 «Strix Halo» se sitúan en la clase de 128 GB, y según [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), los sistemas Ryzen AI Max+ PRO 495 de hasta 192 GB estaban en preventa o se enviaban por lot
+- La caja para desarrolladores Ryzen AI Halo de AMD (128 GB, Ryzen AI Max+ 395) se publicó con un precio de lista de $3.999 en junio de 2026 ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). Los PC con Windows [RTX Spark](htt
+- **La capacidad de memoria y el precio separan ahora los niveles de escritorio.** La tabla muestra memoria, ancho de banda y precios en EE. UU. tomados de los anuncios de los fabricantes, los listados de tiendas y los medios citados en esta página; los precios del Mac Studio de 256 GB y 512 GB proced
+- Los precios son lecturas con fecha (Apple, 25 de agosto de 2026; The Register, 2 de octubre; Macworld, 28 de octubre; BuySellRAM, 10-11 de diciembre; Wccftech, junio de 2026) y varían según el vendedor y el almacenamiento, así que comprueba el listado actual antes de pedir.
+- Desde $2.499 (ES: desde 3.029 €)
+- Mac Studio M5 Ultra (96 GB)
+- Desde $5.499 (ES: desde 6.649 €)
+- Mac Studio M5 Ultra (256 GB)
+- Mac Studio M5 Ultra (512 GB)
+- PVP $1.999; pedido $6.500-7.100
+- **Los modelos abiertos más cercanos a la vanguardia son justo los que no caben.** Kimi K3.1 Pro tiene 2,8 billones de parámetros, igual que Kimi K3 ([ficha del modelo](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Ergo de Amazon 1,1 billones ([ficha del modelo](https://huggingface.co/Amazon-FMR
+- La última columna es una estimación aproximada de PromptQuorum: los pesos de 4 bits ocupan cerca de medio byte por parámetro, más memoria para la caché de contexto, así que es un límite inferior y no una especificación del fabricante. Varios lanzamientos recientes ya se distribuyen en formatos de 4 
+- ~14 GB: una GPU de 32 GB o un Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B activos), Apache 2.0
+- ~29 GB: equipos de 48 GB o más
+- Cabe en una GPU de 80 GB: 96 GB o más
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: Mac de 512 GB, poco margen
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1.1T (55B activos), licencia Ergo
+- 626 GB en 4 bits: solo servidor
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **Epoch AI sitúa a los mejores modelos de pesos abiertos unos cuatro meses por detrás de la vanguardia cerrada en su índice general.** En un análisis del 29 de mayo de 2026, Epoch midió desde enero de 2026 una brecha media de 4 meses, u 8 puntos en su Capabilities Index, con un intervalo de confianz
+- La nota de limitaciones de Epoch indica que los modelos de pesos abiertos tienden a rendir peor en benchmarks privados, posiblemente porque optimizan con más agresividad los públicos, así que su estimación puede subestimar la brecha real. El investigador Sebastian Raschka contó, en una entrada del 3
+- Estas brechas describen a los mejores modelos abiertos, que hoy son modelos de más de 700B que no caben en un escritorio. Las cifras publicadas por Epoch no desglosan los modelos de tamaño de escritorio, así que PromptQuorum no puede dar una brecha para ellos.
+- **Una escasez de DRAM, y no una demanda débil, convirtió la previsión en una subida de precios.** En su perspectiva del 30 de septiembre de 2026, TrendForce esperaba que los precios de contrato de la DRAM convencional subieran otro 10-15 % trimestral en el cuarto trimestre de 2026 y los de NAND un 1
+- Los efectos se ven en los precios de lista: el Mac Studio con M5 Max parte de $2.499 donde el anterior Mac Studio partía de [$1.999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/), y The Register atribuye la subida de la DGX Spark al coste de la memo
+- El PVP de la RTX 5090 de NVIDIA sigue siendo $1.999, pero una [encuesta de BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) sobre precios pedidos el 10 y 11 de diciembre de 2026 encontró tiendas que pedían $7.099,99 y la oferta de reventa nueva más barata a $6.519,91.
+- **No es para:** servicios de producción con muchos usuarios simultáneos, ni para quien necesite Kimi K3.1 Pro o DeepSeek V4 Pro: esa carga sigue requiriendo un servidor multi-GPU o un clúster.
+- $2.499 a $22.299+ (precios en EE. UU.)
+- ¿Qué significa clase de vanguardia (frontier)?
+- El Frontier Model Forum describe la IA de vanguardia como los modelos de propósito general que constituyen el estado del arte, un conjunto que cambia a medida que avanza el campo ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Los modelos abiertos de clase de vanguardia son, p
+- ¿Puede un Mac Studio de 512 GB ejecutar GLM-5.3, DeepSeek V4 Pro o Kimi K3.1 Pro?
+- Solo GLM-5.3 (o DeepSeek V4.1 Flash, de 763B), y por poco. La configuración de 512 GB cuesta al menos $22.299 según Macworld el 28 de octubre de 2026. Según el cálculo aproximado de PromptQuorum, los pesos de 4 bits de un modelo de 753 mil millones de parámetros ocupan unos 380 GB, lo que deja poco 
+- ¿Se pueden combinar varios equipos de escritorio para ejecutar modelos más grandes?
+- Apple afirma que hasta cuatro Mac Studio pueden agruparse en clúster mediante Thunderbolt 5 con RDMA y asegura una inferencia de IA hasta 3 veces más rápida con cuatro equipos. NVIDIA afirma que dos DGX Spark de 64 GB pueden agruparse para admitir modelos de hasta 200.000 millones de parámetros, con
+- ¿Debo comprar ahora o esperar a que bajen los precios?
+- Los precios subieron en 2026. En su escenario base del 27 de noviembre, TrendForce prevé que las subidas de precio de la memoria se moderen en 2027 y que los precios bajen desde el primer trimestre de 2028, y en su escenario pesimista habría un giro en el cuarto trimestre de 2027, así que esperar es
+- [Apple Newsroom: Mac Studio con M5 Max y M5 Ultra](https://www.apple.com/es/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - opciones de memoria, ancho de banda, precios de partida, cifra de clúster; leído el 22 de diciembre de 2026
+- [Macworld: el Mac Studio de 512 GB ya se entrega](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - precios de 256 GB y 512 GB, 28 de octubre de 2026
+- [The Register: Nvidia presenta la DGX Spark de $4.999](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) y [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases
+- [Blog de NVIDIA: DGX Spark de 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - límite de 100.000 millones de parámetros y clúster de dos unidades, 2 de octubre de 2026
+- [TrendForce: perspectiva de precios de contrato de memoria 4T26](https://www.trendforce.com/presscenter/news/20260930-13258.html) y [perspectiva del 27 de noviembre de 2026](https://trendforce.com/presscenter/news/20261127-13327.html) - previsiones de DRAM y NAND
+- [Epoch AI: los modelos abiertos van 4 meses por detrás de los cerrados](https://epoch.ai/data-insights/open-closed-eci-gap) y [actualización de ciberseguridad](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - brecha de capacidad entre modelos abiertos y cerrados
+- [Sebastian Raschka: ¿Cuánto van por detrás los modelos de pesos abiertos?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - retraso de lanzamiento en días, 3 de diciembre de 2026, actualizado el 19 de diciembre
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - definición de IA de vanguardia
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) y [BuySellRAM: precios pedidos de la RTX 5090](https://www
+- <strong>Já há hardware de IA para desktop com até 512 GB de memória unificada, mas a escassez de DRAM o encareceu.</strong> Macworld informou (28 de outubro de 2026) que o Mac Studio M5 Ultra de 512 GB custa no mínimo US$ 22.299; os maiores modelos abertos exigem servidor.
+- Já existem máquinas de desktop com 128 a 512 GB de memória unificada: o Mac Studio da Apple com M5 Ultra (até 512 GB), o DGX Spark da NVIDIA (128 GB, ou 64 GB por parceiros) e sistemas AMD Ryzen AI Max+. Eles rodam com folga modelos abertos de porte médio, e os maiores só com quantização pesada ou n
+- O hardware chegou: o Mac Studio M5 Ultra oferece até 512 GB de memória unificada a 1,2 TB/s, e a Macworld informou em 28 de outubro de 2026 que a configuração de 512 GB custa no mínimo US$ 22.299
+- Os preços subiram: o DGX Spark de 128 GB foi para US$ 6.950 em 2 de outubro de 2026; no cenário-base de 27 de novembro, a TrendForce espera que os aumentos de preço da memória diminuam ao longo de 2027 e que os preços caiam a partir do primeiro trimestre de 2028
+- O que cabe (estimativa da PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b e DeepSeek V4 Flash cabem; o GLM-5.3 fica no limite em 512 GB; DeepSeek V4 Pro, Amazon Ergo e Kimi K3.1 Pro exigem um cluster de servidores
+- Não substitui um rack de servidores multi-GPU, que continua vencendo em vazão para cargas de produção com muitos usuários simultâneos
+- O nível de desktop previsto é real: o Mac Studio da Apple com M5 Ultra (anunciado em 25 de agosto de 2026) chega a 512 GB de memória unificada a 1,2 TB/s, e a Macworld informou em 28 de outubro de 2026 que a configuração de 512 GB custa no mínimo US$ 22.299
+- Os preços subiram em vez de cair: a NVIDIA elevou o DGX Spark de 128 GB para US$ 6.950 em 2 de outubro de 2026, cerca de 75% acima do preço de um ano antes; no cenário-base de 27 de novembro, a TrendForce prevê que os aumentos de preço da memória diminuam em 2027, talvez se estabilizem no segundo se
+- O que cabe (estimativa da PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b e DeepSeek V4 Flash rodam em máquinas de uma única GPU de 32 GB até 256 GB; o GLM-5.3 (753 bilhões de parâmetros) fica no limite em 512 GB; DeepSeek V4 Pro (1,6 trilhão), Amazon Ergo (1,1 trilhão) e Kimi K3.1 Pro (2,8 
+- A Epoch AI mediu em maio de 2026 que os melhores modelos de pesos abertos ficavam cerca de quatro meses atrás dos modelos fechados de ponta em seu índice geral, e em outubro de 6 a 7 meses em tarefas de cibersegurança; a Epoch diz que a estimativa pode subestimar a diferença real. Esses modelos líde
+- Esta é a parte 5 da série de 10 partes Tendências de IA local 2027: veja também o roteamento híbrido local-nuvem, os servidores NAS domésticos com IA e a IA agêntica local para outras mudanças relacionadas
+- **A memória unificada agora é o nível de IA para desktop, e três fabricantes a oferecem.** A Apple anunciou o Mac Studio com M5 Max e M5 Ultra em 25 de agosto de 2026, e as entregas começaram em 22 de setembro. O M5 Ultra oferece até 512 GB de memória unificada a 1,2 TB/s e partia de US$ 5.499 com 9
+- A Apple também afirma que até quatro Mac Studio podem ser agrupados em cluster por Thunderbolt 5 com RDMA, e diz que um cluster de quatro máquinas entrega inferência de IA até 3 vezes mais rápida. É um número da própria Apple, que a PromptQuorum não mediu.
+- O DGX Spark da NVIDIA (128 GB, 273 GB/s) e os mini PCs AMD Ryzen AI Max+ 395 \"Strix Halo\" ficam na classe de 128 GB, e sistemas Ryzen AI Max+ PRO 495 de até 192 GB estavam em pré-venda ou chegavam em lotes, segundo o [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/). Em 2
+- A caixa para desenvolvedores Ryzen AI Halo da AMD (128 GB, Ryzen AI Max+ 395) foi noticiada com preço de tabela de US$ 3.999 em junho de 2026 ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). Os PCs Windows [RTX Spark](http
+- Esta é a parte 5 da série de 10 partes Tendências de IA local 2027 da PromptQuorum. Veja também [o roteamento híbrido local-nuvem](/pt/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [os servidores NAS domésticos com IA](/pt/prompt-bites/local-ai-trend-2027-ai-nas-home-server) e [a IA 
+- **A capacidade de memória e o preço agora separam os níveis de desktop.** A tabela mostra memória, largura de banda e preços nos EUA tirados dos anúncios dos fabricantes, das listagens de lojas e da imprensa citados nesta página; os preços do Mac Studio de 256 GB e 512 GB vêm da Macworld, porque as 
+- Os preços são leituras datadas (Apple, 25 de agosto de 2026; The Register, 2 de outubro; Macworld, 28 de outubro; BuySellRAM, 10 e 11 de dezembro; Wccftech, junho de 2026) e variam conforme o vendedor e o armazenamento; confira a listagem atual antes de comprar.
+- A partir de US$ 2.499 (BR: R$ 30.999)
+- Mac Studio M5 Ultra (96 GB)
+- A partir de US$ 5.499 (BR: R$ 69.999)
+- Mac Studio M5 Ultra (256 GB)
+- Mac Studio M5 Ultra (512 GB)
+- A partir de US$ 22.299 (Macworld)
+- PSRF US$ 1.999; pedido US$ 6.500-7.100
+- **Os modelos abertos mais próximos da fronteira são justamente os que não cabem.** O Kimi K3.1 Pro tem 2,8 trilhões de parâmetros, como o Kimi K3 ([ficha do modelo](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), o Ergo da Amazon tem 1,1 trilhão ([ficha do modelo](https://huggingface.co/Amazon-FM
+- A última coluna é uma estimativa aproximada da PromptQuorum: pesos de 4 bits ocupam cerca de meio byte por parâmetro, mais memória para o cache de contexto, então é um limite inferior e não uma especificação do fabricante. Vários lançamentos recentes já saem em formatos de 4 bits (MXFP4 ou FP4), e o
+- ~14 GB: uma GPU de 32 GB ou um Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B ativos), Apache 2.0
+- ~29 GB: máquinas de 48 GB ou mais
+- Cabe numa GPU de 80 GB: 96 GB ou mais
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: Mac de 512 GB, pouca folga
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1.1T (55B ativos), licença Ergo
+- 626 GB em 4 bits: só servidor
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **A Epoch AI coloca os melhores modelos de pesos abertos cerca de quatro meses atrás da fronteira fechada em seu índice geral.** Em uma análise de 29 de maio de 2026, a Epoch mediu, desde janeiro de 2026, uma diferença média de 4 meses, ou 8 pontos em seu Capabilities Index, com intervalo de confian
+- A nota de limitações da Epoch diz que modelos de pesos abertos tendem a ir pior em benchmarks privados, possivelmente porque otimizam com mais agressividade os públicos, de modo que a estimativa pode subestimar a diferença real. O pesquisador Sebastian Raschka contou, em um texto de 3 de dezembro de
+- Essas diferenças descrevem os melhores modelos abertos, que hoje são modelos de mais de 700B que não cabem em um desktop. Os números publicados pela Epoch não separam modelos de porte de desktop, então a PromptQuorum não pode dar uma diferença para eles.
+- **Uma escassez de DRAM, e não demanda fraca, transformou a previsão em aumento de preço.** Na perspectiva de 30 de setembro de 2026, a TrendForce esperava que os preços de contrato da DRAM convencional subissem mais 10-15% sobre o trimestre anterior no quarto trimestre de 2026 e os de NAND 15-20% ([
+- Os efeitos aparecem nos preços de tabela: o Mac Studio com M5 Max parte de US$ 2.499, onde o Mac Studio anterior partia de [US$ 1.999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/), e o The Register atribui o aumento do DGX Spark ao custo da memória
+- O preço sugerido da RTX 5090 da NVIDIA continua US$ 1.999, mas uma [pesquisa da BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) de preços pedidos em 10 e 11 de dezembro de 2026 encontrou varejistas pedindo US$ 7.099,99 e a oferta nova de revenda mais barata a US$ 6.51
+- **Não é para:** serviços de produção com muitos usuários simultâneos, nem para quem precisa do Kimi K3.1 Pro ou do DeepSeek V4 Pro: essa carga ainda exige um servidor multi-GPU ou cluster.
+- US$ 2.499 a US$ 22.299+ (preços nos EUA)
+- O que significa classe de fronteira (frontier)?
+- O Frontier Model Forum descreve a IA de fronteira como os modelos de uso geral que constituem o estado da arte, um conjunto que muda conforme o campo avança ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Modelos abertos de classe de fronteira são, portanto, os modelos abertos
+- Um Mac Studio de 512 GB roda GLM-5.3, DeepSeek V4 Pro ou Kimi K3.1 Pro?
+- Só o GLM-5.3 (ou o DeepSeek V4.1 Flash, de 763B), e por pouco. A configuração de 512 GB custa no mínimo US$ 22.299 segundo a Macworld em 28 de outubro de 2026. Pela conta aproximada da PromptQuorum, os pesos de 4 bits de um modelo de 753 bilhões de parâmetros ocupam cerca de 380 GB, o que deixa pouc
+- Dá para combinar vários desktops para rodar modelos maiores?
+- A Apple afirma que até quatro Mac Studio podem ser agrupados em cluster por Thunderbolt 5 com RDMA e diz que a inferência de IA fica até 3 vezes mais rápida com quatro máquinas. A NVIDIA afirma que duas unidades DGX Spark de 64 GB podem ser agrupadas para suportar modelos de até 200 bilhões de parâm
+- Os preços subiram em 2026. No cenário-base de 27 de novembro, a TrendForce prevê que os aumentos de preço da memória diminuam em 2027 e que os preços caiam a partir do primeiro trimestre de 2028, e no cenário pessimista haveria uma reversão no quarto trimestre de 2027, então esperar é uma aposta, nã
+- [Apple Newsroom: Mac Studio com M5 Max e M5 Ultra](https://www.apple.com/br/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - opções de memória, largura de banda, preços iniciais, informação de cluster; lido em 22 de dezembro de 2026
+- [Macworld: o Mac Studio de 512 GB já é entregue](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - preços de 256 GB e 512 GB, 28 de outubro de 2026
+- [Hardware.com.br: preços do Mac Studio no Brasil](https://www.hardware.com.br/noticias/mac-studio-223-mil-mac-mini-m6-precos-brasil/) - preços iniciais em reais, 26 de agosto de 2026
+- [The Register: Nvidia lança o DGX Spark de US$ 4.999](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) e [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/
+- [Blog da NVIDIA: DGX Spark de 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - limite de 100 bilhões de parâmetros e cluster de duas unidades, 2 de outubro de 2026
+- [TrendForce: perspectiva de preços de contrato de memória 4T26](https://www.trendforce.com/presscenter/news/20260930-13258.html) e [perspectiva de 27 de novembro de 2026](https://trendforce.com/presscenter/news/20261127-13327.html) - previsões de DRAM e NAND
+- [Epoch AI: modelos abertos ficam 4 meses atrás dos fechados](https://epoch.ai/data-insights/open-closed-eci-gap) e [atualização de cibersegurança](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - diferença de capacidade entre modelos abertos e fechados
+- [Sebastian Raschka: quão atrás estão os modelos de pesos abertos?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - atraso de lançamento em dias, 3 de dezembro de 2026, atualizado em 19 de dezembro
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - definição de IA de fronteira
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) e [BuySellRAM: preços pedidos da RTX 5090](https://www.buy
+- <strong>تتوافر الآن عتاديات ذكاء اصطناعي مكتبية بذاكرة موحدة تصل إلى 512 GB، لكن نقص DRAM جعلها أغلى لا أرخص.</strong> نقلت Macworld في 28 أكتوبر 2026 أن Mac Studio M5 Ultra بسعة 512 GB يكلّف 22,299 دولاراً على الأقل، وأكبر النماذج مفتوحة الأوزان تحتاج إلى خادم.
+- توجد الآن أجهزة مكتبية بذاكرة موحدة من 128 GB إلى 512 GB: Mac Studio من Apple بمعالج M5 Ultra (حتى 512 GB)، وDGX Spark من NVIDIA (128 GB، أو 64 GB عبر الشركاء)، وأنظمة AMD Ryzen AI Max+. تشغّل هذه الأجهزة النماذج مفتوحة الأوزان متوسطة الحجم بارتياح، أما أكبر النماذج فلا تعمل إلا بتكميم شديد أو لا تع
+- وصل العتاد: يقدّم Mac Studio M5 Ultra ذاكرة موحدة تصل إلى 512 GB بسرعة 1.2 TB/s، ونقلت Macworld في 28 أكتوبر 2026 أن تهيئة 512 GB تكلّف 22,299 دولاراً على الأقل
+- ارتفعت الأسعار: رفعت NVIDIA سعر DGX Spark بسعة 128 GB إلى 6,950 دولاراً في 2 أكتوبر 2026؛ وتتوقع TrendForce في سيناريوها الأساسي (27 نوفمبر) أن تتباطأ زيادات أسعار الذاكرة خلال 2027 وأن تنخفض الأسعار اعتباراً من الربع الأول من 2028
+- ما الذي يناسب (تقدير PromptQuorum): تناسب Qwen3.8-27B وQwen4-35B-A3B وgpt-oss-120b وDeepSeek V4 Flash؛ أما GLM-5.3 فعلى الحافة في 512 GB؛ وتحتاج DeepSeek V4 Pro وAmazon Ergo وKimi K3.1 Pro إلى عنقود خوادم
+- لا يحلّ محل رف خوادم متعدد المعالجات الرسومية، الذي يظل أفضل في الإنتاجية لأحمال الإنتاج ذات المستخدمين المتزامنين الكثيرين
+- الفئة المكتبية المتوقعة أصبحت حقيقة: يصل Mac Studio من Apple بمعالج M5 Ultra (أُعلن في 25 أغسطس 2026) إلى 512 GB من الذاكرة الموحدة بسرعة 1.2 TB/s، ونقلت Macworld في 28 أكتوبر 2026 أن تهيئة 512 GB تكلّف 22,299 دولاراً على الأقل
+- ارتفعت الأسعار بدلاً من أن تنخفض: رفعت NVIDIA سعر DGX Spark بسعة 128 GB إلى 6,950 دولاراً في 2 أكتوبر 2026، أي نحو 75% فوق سعره قبل عام؛ وفي السيناريو الأساسي لـ TrendForce (27 نوفمبر) تتباطأ زيادات أسعار الذاكرة خلال 2027، وقد تستقر في النصف الثاني، ثم تنخفض اعتباراً من الربع الأول من 2028، أما الس
+- ما الذي يناسب (تقدير PromptQuorum): تعمل Qwen3.8-27B وQwen4-35B-A3B وgpt-oss-120b وDeepSeek V4 Flash على أجهزة من معالج رسومي واحد بسعة 32 GB حتى 256 GB؛ وGLM-5.3 (753 مليار معامل) على الحافة في 512 GB؛ وتحتاج DeepSeek V4 Pro (1.6 تريليون) وAmazon Ergo (1.1 تريليون) وKimi K3.1 Pro (2.8 تريليون) إلى 
+- قاست Epoch AI في مايو 2026 أن أفضل النماذج مفتوحة الأوزان تتأخر نحو أربعة أشهر عن النماذج المغلقة المتقدمة في مؤشرها العام، وفي أكتوبر من 6 إلى 7 أشهر في مهام الأمن السيبراني، وتقول إن تقديرها قد يقلّل من الفجوة الفعلية؛ وهذه النماذج الرائدة هي بالضبط التي لا تتسع لها أجهزة سطح المكتب
+- هذا هو الجزء 5 من سلسلة Local AI Trends 2027 المكوّنة من 10 أجزاء — راجع أيضاً التوجيه الهجين بين المحلي والسحابة، وخوادم NAS المنزلية للذكاء الاصطناعي، والذكاء الاصطناعي الوكيل المحلي لمعرفة التحولات المرتبطة
+- **الذاكرة الموحدة هي الآن فئة الذكاء الاصطناعي المكتبي، وتشحنها ثلاث شركات.** أعلنت Apple عن Mac Studio بمعالجي M5 Max وM5 Ultra في 25 أغسطس 2026، وبدأ الشحن في 22 سبتمبر. يقدّم M5 Ultra ذاكرة موحدة تصل إلى 512 GB بسرعة 1.2 TB/s، وبدأ من 5,499 دولاراً مع 96 GB؛ ويبلغ M5 Max حتى 128 GB بسرعة تصل إلى 
+- تقول Apple أيضاً إنه يمكن ربط ما يصل إلى أربعة أجهزة Mac Studio في عنقود عبر Thunderbolt 5 مع RDMA، وتزعم أن عنقوداً من أربعة أجهزة يقدّم استدلالاً أسرع حتى 3 مرات. هذا رقم من Apple نفسها ولم يقسه PromptQuorum.
+- يقع DGX Spark من NVIDIA (128 GB، 273 GB/s) وأجهزة AMD Ryzen AI Max+ 395 «Strix Halo» المصغرة في فئة 128 GB، وكانت أنظمة Ryzen AI Max+ PRO 495 بسعة تصل إلى 192 GB متاحة للطلب المسبق أو تُشحن على دفعات بحسب [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/). في 2 أكتوبر 2026 ر
+- أُفيد في يونيو 2026 بأن صندوق المطورين Ryzen AI Halo من AMD (128 GB، Ryzen AI Max+ 395) بسعر قائمة 3,999 دولار ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). وتذكر حواسيب [RTX Spark](https://www.nvidia.com/en-gb/products
+- هذا هو الجزء 5 من سلسلة Local AI Trends 2027 المكوّنة من 10 أجزاء من PromptQuorum. راجع أيضاً [التوجيه الهجين بين المحلي والسحابة](/ar/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing) و[خوادم NAS المنزلية للذكاء الاصطناعي](/ar/prompt-bites/local-ai-trend-2027-ai-nas-home-server) و[الذكاء
+- **سعة الذاكرة والسعر هما اللذان يفرّقان الآن بين الفئات المكتبية.** يعرض الجدول الذاكرة وعرض النطاق والأسعار الأمريكية المأخوذة من إعلانات الشركات المصنّعة وقوائم المتاجر والتقارير الصحفية المذكورة في هذه الصفحة؛ وأسعار Mac Studio بسعة 256 GB و512 GB مصدرها Macworld لأن صفحات Apple لا تعرض أسعاراً ل
+- الأسعار قراءات مؤرخة (Apple في 25 أغسطس 2026؛ The Register في 2 أكتوبر؛ Macworld في 28 أكتوبر؛ BuySellRAM في 10-11 ديسمبر؛ Wccftech في يونيو 2026) وتختلف بحسب البائع وسعة التخزين، فتحقق من القائمة الحالية قبل الطلب.
+- Mac Studio M5 Ultra (96 GB)
+- Mac Studio M5 Ultra (256 GB)
+- Mac Studio M5 Ultra (512 GB)
+- RTX 5090 (المعالج الرسومي فقط)
+- السعر المقترح $1,999؛ المطلوب $6,500-7,100
+- **النماذج المفتوحة الأقرب إلى الحافة المتقدمة هي بالضبط تلك التي لا تتسع.** يضم Kimi K3.1 Pro نحو 2.8 تريليون معامل مثل Kimi K3 ([بطاقة النموذج](https://huggingface.co/moonshotai/Kimi-K3.1-Pro))، ويضم Ergo من Amazon نحو 1.1 تريليون ([بطاقة النموذج](https://huggingface.co/Amazon-FMR/Ergo))، ويضم Deep
+- العمود الأخير تقدير تقريبي من PromptQuorum: تشغل أوزان 4 بت نحو نصف بايت لكل معامل، إضافة إلى ذاكرة لذاكرة السياق المؤقتة، لذا يُعدّ حداً أدنى لا مواصفة من الشركة المصنّعة. وتصدر عدة نماذج حديثة أصلاً بصيغ 4 بت (MXFP4 أو FP4)، فيقترب حجم تنزيلها من هذا الحجم. ما زال Llama 4 متاحاً للتنزيل، كما أن [M
+- ~14 GB: GPU بسعة 32 GB أو Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B نشط)، Apache 2.0
+- ~29 GB: أجهزة 48 GB فأكثر
+- يتسع في GPU بسعة 80 GB: 96 GB فأكثر
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: Mac بسعة 512 GB وهامش ضيق
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1.1T (55B نشط)، ترخيص Ergo
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **تضع Epoch AI أفضل النماذج مفتوحة الأوزان خلف الحافة المغلقة بنحو أربعة أشهر في مؤشرها العام.** في تحليل بتاريخ 29 مايو 2026 قاست Epoch فجوة متوسطة قدرها 4 أشهر، أي 8 نقاط على Capabilities Index، منذ يناير 2026، بفاصل ثقة 90% يمتد من 7 إلى 11 نقطة ([Epoch AI](https://epoch.ai/data-insights/open-clo
+- تشير ملاحظة القيود لدى Epoch إلى أن النماذج مفتوحة الأوزان تميل إلى أداء أسوأ في المعايير الخاصة، ربما لأنها تُحسَّن للمعايير العامة بجرأة أكبر، لذا قد يقلّل تقديرها من الفجوة الفعلية. وعدّ الباحث Sebastian Raschka في مقال بتاريخ 3 ديسمبر 2026 (حُدّث في 19 ديسمبر) الأيام بين إصدار أوزان النموذج ونتا
+- تصف هذه الفجوات أفضل النماذج المفتوحة، وهي اليوم نماذج تتجاوز 700B ولا تتسع لها أجهزة سطح المكتب. ولا تفصل أرقام Epoch المنشورة النماذج بحجم سطح المكتب، لذا لا يستطيع PromptQuorum تقديم فجوة لها.
+- **نقص ذاكرة DRAM، لا ضعف الطلب، حوّل التوقع إلى زيادة في الأسعار.** توقعت TrendForce في نظرتها بتاريخ 30 سبتمبر 2026 أن ترتفع أسعار عقود DRAM التقليدية 10-15% أخرى على أساس ربع سنوي في الربع الرابع من 2026، وأسعار NAND بنسبة 15-20% ([TrendForce](https://www.trendforce.com/presscenter/news/20260930-1
+- تظهر الآثار في أسعار القوائم: يبدأ Mac Studio بمعالج M5 Max من 2,499 دولاراً حيث بدأ Mac Studio السابق من [1,999 دولار](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/)، وتُرجع The Register زيادة DGX Spark إلى تكلفة الذاكرة. وكانت أجهزة Strix Halo المص
+- ما زال السعر المقترح لبطاقة NVIDIA RTX 5090 هو 1,999 دولار، لكن [مسح BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) للأسعار المطلوبة في 10 و11 ديسمبر 2026 وجد تجار تجزئة يطلبون 7,099.99 دولار، وأرخص عرض إعادة بيع جديد بسعر 6,519.91 دولار.
+- **غير مناسب لـ:** خدمات الإنتاج ذات المستخدمين المتزامنين الكثيرين، أو من يحتاج إلى Kimi K3.1 Pro أو DeepSeek V4 Pro - فهذا الحمل لا يزال يتطلب خادماً متعدد وحدات GPU أو مجموعة خوادم.
+- $2,499 إلى $22,299+ (أسعار أمريكا)
+- ما معنى «الفئة المتقدمة» (frontier-class)؟
+- يصف Frontier Model Forum الذكاء الاصطناعي المتقدم بأنه النماذج العامة الغرض التي تمثّل أحدث ما توصلت إليه التقنية، وهي مجموعة تتغير مع تقدم المجال ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). فالنماذج مفتوحة الأوزان من الفئة المتقدمة هي إذن النماذج المفتوحة الأقرب إلى أفضل 
+- هل يستطيع Mac Studio بسعة 512 GB تشغيل GLM-5.3 أو DeepSeek V4 Pro أو Kimi K3.1 Pro؟
+- GLM-5.3 فقط (أو DeepSeek V4.1 Flash بحجم 763B)، وبالكاد. تكلّف تهيئة 512 GB 22,299 دولاراً على الأقل بحسب Macworld في 28 أكتوبر 2026. وبحسب حساب PromptQuorum التقريبي تشغل أوزان 4 بت لنموذج من 753 مليار معامل نحو 380 GB، مما يترك مساحة محدودة لذاكرة السياق المؤقتة. أما DeepSeek V4 Pro (1.6 تريليون م
+- هل يمكن الجمع بين عدة أجهزة مكتبية لتشغيل نماذج أكبر؟
+- تقول Apple إنه يمكن ربط ما يصل إلى أربعة أجهزة Mac Studio في عنقود عبر Thunderbolt 5 مع RDMA، وتزعم استدلالاً أسرع حتى 3 مرات مع أربعة أجهزة. وتقول NVIDIA إنه يمكن ربط وحدتي DGX Spark بسعة 64 GB في عنقود لدعم نماذج تصل إلى 200 مليار معامل، بأداء يصل إلى 1.7 ضعف في اختبار Qwen3.8-27B الخاص بها. كلا ا
+- ارتفعت الأسعار في 2026. وفي السيناريو الأساسي لـ TrendForce (27 نوفمبر) تتباطأ زيادات أسعار الذاكرة خلال 2027 وتنخفض الأسعار اعتباراً من الربع الأول من 2028، أما السيناريو المتشائم فيتوقع انعكاساً في الربع الرابع من 2027، فالانتظار مقامرة لا خطة. وإذا كان استئجار معالج رسومي سحابي من حين لآخر يغطي ح
+- [Apple Newsroom: Mac Studio بمعالجي M5 Max وM5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - خيارات الذاكرة وعرض النطاق وأسعار البداية وادعاء العنقود؛ قُرئ في 22 ديسمبر 2026
+- [Macworld: Mac Studio بسعة 512 GB بدأ شحنه](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - أسعار 256 GB و512 GB، 28 أكتوبر 2026
+- [The Register: Nvidia تطرح DGX Spark بسعر 4,999 دولار](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) و[ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/
+- [مدونة NVIDIA: DGX Spark بسعة 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - حد 100 مليار معامل وربط وحدتين في عنقود، 2 أكتوبر 2026
+- [TrendForce: توقعات أسعار عقود الذاكرة للربع الرابع 2026](https://www.trendforce.com/presscenter/news/20260930-13258.html) و[نظرة 27 نوفمبر 2026](https://trendforce.com/presscenter/news/20261127-13327.html) - توقعات DRAM وNAND
+- [Epoch AI: النماذج المفتوحة تتأخر 4 أشهر عن المغلقة](https://epoch.ai/data-insights/open-closed-eci-gap) و[تحديث الأمن السيبراني](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - فجوة القدرات بين النماذج المفتوحة والمغلقة
+- [Sebastian Raschka: إلى أي مدى تتأخر النماذج مفتوحة الأوزان؟](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - التأخر عن الإصدار بالأيام، 3 ديسمبر 2026، حُدّث في 19 ديسمبر
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - تعريف الذكاء الاصطناعي المتقدم
+- [ComputingForGeeks: Ryzen AI Max+ 495 مقابل 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/) و[Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) و[BuySellRAM: أسعار RTX 5090 المطلوبة](https://www.buys
+- 데스크톱 프론티어급 AI(2027) | Prompt Bites
+- <strong>최대 512 GB 통합 메모리를 갖춘 데스크톱 AI 하드웨어가 출시됐지만, DRAM 부족으로 저렴해지기는커녕 더 비싸졌습니다.</strong> Macworld는 2026년 10월 28일 512 GB Mac Studio M5 Ultra가 최소 $22,299라고 보도했고, 가장 큰 오픈 웨이트 모델에는 여전히 서버가 필요합니다.
+- 128 GB에서 512 GB의 통합 메모리를 갖춘 데스크톱 머신이 이제 존재합니다. Apple의 Mac Studio(M5 Ultra, 최대 512 GB), NVIDIA의 DGX Spark(128 GB, 파트너를 통해 64 GB), AMD Ryzen AI Max+ 시스템이 그 예입니다. 중간 규모 오픈 웨이트 모델은 여유 있게 실행되고, 가장 큰 모델은 강한 양자화를 해도 실행이 어렵거나 불가능합니다. DRAM 부족으로 2026년에 가격이 올랐기 때문에, 이 계층은 본격적인 로컬 AI 작업을 하는 파워 유저와 소규모 팀을 위한 것이며
+- 하드웨어가 도착했습니다. Mac Studio M5 Ultra는 최대 512 GB 통합 메모리를 1.2 TB/s로 제공하며, Macworld는 2026년 10월 28일 512 GB 구성이 최소 $22,299라고 보도했습니다
+- 가격이 올랐습니다. 128 GB DGX Spark는 2026년 10월 2일 $6,950이 됐고, TrendForce는 11월 27일 기본 시나리오에서 메모리 가격 상승 폭이 2027년에 줄고 2028년 1분기부터 가격이 내려갈 것으로 예상합니다
+- 들어가는 모델(PromptQuorum 추정): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b, DeepSeek V4 Flash는 들어가고, GLM-5.3는 512 GB에서 아슬아슬하며, DeepSeek V4 Pro, Amazon Ergo, Kimi K3.1 Pro는 서버 클러스터가 필요합니다
+- 동시 사용자가 많은 프로덕션 워크로드에서 처리량이 여전히 앞서는 멀티 GPU 서버 랙을 대체하지는 못합니다
+- 예측됐던 데스크톱 계층은 현실이 됐습니다. Apple의 Mac Studio(M5 Ultra, 2026년 8월 25일 발표)는 최대 512 GB 통합 메모리를 1.2 TB/s로 제공하며, Macworld는 2026년 10월 28일 512 GB 구성이 최소 $22,299라고 보도했습니다
+- 가격은 내리지 않고 올랐습니다. NVIDIA는 2026년 10월 2일 128 GB DGX Spark를 $6,950으로 인상해 1년 전보다 약 75% 높아졌습니다. TrendForce의 11월 27일 기본 시나리오에서는 메모리 가격 상승 폭이 2027년에 점차 줄고, 하반기에 안정될 수 있으며, 2028년 1분기부터 하락합니다. 비관 시나리오에서는 2027년 4분기에 반전됩니다
+- 들어가는 모델(PromptQuorum 추정): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b, DeepSeek V4 Flash는 32 GB GPU 한 장에서 256 GB 머신까지 실행됩니다. GLM-5.3(7,530억 파라미터)는 512 GB에서 아슬아슬하고, DeepSeek V4 Pro(1.6조), Amazon Ergo(1.1조), Kimi K3.1 Pro(2.8조)는 서버 클러스터가 필요합니다
+- Epoch AI는 2026년 5월 종합 지수에서 최고의 오픈 웨이트 모델이 클로즈드 프론티어 모델보다 약 4개월, 10월에는 사이버 과제에서 6~7개월 뒤처진다고 측정했으며, 이 추정이 실제 격차를 과소평가할 수 있다고 밝혔습니다. 그 선두 모델이 바로 데스크톱에 들어가지 않는 모델입니다
+- 이 글은 전체 10부작 Local AI Trends 2027 시리즈의 5부입니다. 관련 흐름으로 하이브리드 로컬-클라우드 라우팅, AI NAS 홈 서버, 로컬 에이전트형 AI도 참고하세요
+- **통합 메모리는 이제 데스크톱 AI 계층이며, 세 업체가 출하합니다.** Apple은 2026년 8월 25일 M5 Max와 M5 Ultra를 탑재한 Mac Studio를 발표했고 9월 22일부터 출하했습니다. M5 Ultra는 최대 512 GB 통합 메모리를 1.2 TB/s로 제공하고 96 GB 구성이 $5,499(한국: 9,490,000원)부터 시작했습니다. M5 Max는 최대 128 GB, 최대 614 GB/s로 $2,499(한국: 4,290,000원)부터입니다([Apple](https://www.apple.com/kr/new
+- Apple은 또한 최대 4대의 Mac Studio를 Thunderbolt 5와 RDMA로 클러스터링할 수 있으며, 4대 클러스터가 최대 3배 빠른 AI 추론을 제공한다고 밝혔습니다. 이는 Apple 자체 수치이며 PromptQuorum은 측정하지 않았습니다.
+- NVIDIA DGX Spark(128 GB, 273 GB/s)와 AMD Ryzen AI Max+ 395 \"Strix Halo\" 미니 PC는 128 GB급이며, 최대 192 GB의 Ryzen AI Max+ PRO 495 시스템은 사전 주문 중이거나 분할 출하 중이라고 [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)는 전했습니다. NVIDIA는 2026년 10월 2일 128 GB DGX Spark를 $6,950으로 인상해 1년 전보다 약 75% 
+- AMD 자체 개발자용 박스 Ryzen AI Halo(128 GB, Ryzen AI Max+ 395)는 2026년 6월 정가 $3,999로 보도됐습니다([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). NVIDIA의 [RTX Spark](https://www.nvidia.com/en-gb/products/rtx-spark/) Windows PC는 노트북에서 최대
+- 이 글은 PromptQuorum의 전체 10부작 Local AI Trends 2027 시리즈의 5부입니다. 함께 진행되는 다른 변화는 [하이브리드 로컬-클라우드 라우팅](/ko/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [AI NAS 홈 서버](/ko/prompt-bites/local-ai-trend-2027-ai-nas-home-server), [로컬 에이전트형 AI](/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai
+- **메모리 용량과 가격이 이제 데스크톱 계층을 가릅니다.** 표는 이 페이지에서 인용한 제조사 발표, 판매처 목록, 언론 보도에 따른 메모리, 대역폭, 미국 가격입니다. Mac Studio 256 GB와 512 GB 가격은 Apple 페이지에 표시가 없어 Macworld 기준입니다. 한국에서의 가격은 판매처에 따라 다를 수 있습니다. Apple 한국은 M5 Max를 4,290,000원부터, M5 Ultra를 9,490,000원부터로 안내합니다(Apple Newsroom 한국, 2026년 12월 22일에 읽음).
+- 가격은 날짜가 붙은 확인값입니다(Apple 2026년 8월 25일, The Register 10월 2일, Macworld 10월 28일, BuySellRAM 12월 10~11일, Wccftech 2026년 6월). 판매처와 저장 용량에 따라 다르므로 주문 전에 최신 목록을 확인하세요.
+- $2,499부터 (한국 4,290,000원부터)
+- Mac Studio M5 Ultra(96 GB)
+- $5,499부터 (한국 9,490,000원부터)
+- Mac Studio M5 Ultra(256 GB)
+- Mac Studio M5 Ultra(512 GB)
+- 권장가 $1,999, 호가 $6,500~7,100
+- **프론티어에 가장 가까운 오픈 모델일수록 데스크톱에 들어가지 않습니다.** Kimi K3.1 Pro는 Kimi K3와 같은 2.8조 파라미터([모델 카드](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Amazon의 Ergo는 1.1조([모델 카드](https://huggingface.co/Amazon-FMR/Ergo)), DeepSeek V4 Pro는 1.6조, GLM-5.3는 7,530억([모델 카드](https://huggingface.co/zai-org/GLM-5.3))이고, Q
+- 마지막 열은 PromptQuorum의 대략적인 추정치입니다. 4비트 가중치는 파라미터당 약 0.5바이트를 차지하고, 여기에 컨텍스트 캐시용 메모리가 더 필요하므로 제조사 사양이 아닌 하한선으로 보십시오. 최근 모델 중 일부는 처음부터 4비트 형식(MXFP4 또는 FP4)으로 배포되어 다운로드 크기가 이 값에 가깝습니다. Llama 4는 계속 내려받을 수 있고 Meta의 [Muse Glimmer](https://huggingface.co/blog/muse-glimmer)(30B 밀집, Apache 2.0, 2026년 8월 10일)도 
+- ~14 GB: 32 GB GPU 한 장 또는 Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE(활성 3B), Apache 2.0
+- 80 GB GPU 한 장에 적재: 96 GB 이상
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: 512 GB Mac, 여유 적음
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **Epoch AI는 종합 지수에서 최고의 오픈 웨이트 모델이 클로즈드 프론티어보다 약 4개월 뒤처진다고 봅니다.** 2026년 5월 29일 분석에서 Epoch는 2026년 1월 이후 평균 격차를 4개월, 즉 Capabilities Index 기준 8점으로 측정했으며 90% 신뢰구간은 7~11점입니다([Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap)). 사이버 과제에서는 2026년 10월 16일 업데이트가 오픈 웨이트 모델을 6~7개월 뒤처진 것으로 보며, 최고의 오픈 
+- Epoch의 한계 설명에 따르면 오픈 웨이트 모델은 비공개 벤치마크에서 성적이 낮은 경향이 있는데, 공개 벤치마크를 더 적극적으로 최적화하기 때문으로 보이며, 따라서 이 추정은 실제 격차를 과소평가할 수 있습니다. 연구자 Sebastian Raschka는 2026년 12월 3일 글(12월 19일 업데이트)에서 모델 가중치 공개 시점과 비슷한 클로즈드 모델 점수 사이의 일수를 셌습니다. 공개 시점에 Kimi K3는 95일, Amazon Ergo는 175일, Kimi K3.1 Pro는 64일이었고 12월 19일에는 109일로 벌어졌으며
+- 이 격차는 최고의 오픈 모델에 대한 것이며, 현재 그 모델은 데스크톱에 들어가지 않는 700B 이상 모델입니다. Epoch가 공개한 수치는 데스크톱 규모 모델을 따로 보여 주지 않으므로 PromptQuorum은 그 모델들의 격차를 제시할 수 없습니다.
+- **약한 수요가 아니라 DRAM 부족이 예측을 가격 인상으로 바꿨습니다.** TrendForce는 2026년 9월 30일 전망에서 범용 DRAM 계약 가격이 2026년 4분기에 전 분기 대비 10~15%, NAND는 15~20% 더 오를 것으로 예상했습니다([TrendForce](https://www.trendforce.com/presscenter/news/20260930-13258.html)). 2026년 11월 27일 전망은 장기에 대해 더 신중합니다. 기본 시나리오에서는 가격 상승 폭이 2027년에 점차 줄고, 2027년 하반
+- 영향은 정가에 나타납니다. M5 Max 탑재 Mac Studio는 $2,499부터이고 이전 Mac Studio는 [$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/)부터였으며, The Register는 DGX Spark 인상을 메모리 비용 탓으로 봅니다. 128 GB Strix Halo 미니 PC는 2026년 10월 2일 약 $3,300~3,800에 올라 있었고([가격 정리](https://comp
+- NVIDIA RTX 5090의 권장 소비자가는 여전히 $1,999이지만, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)의 2026년 12월 10~11일 호가 조사에서는 소매점이 $7,099.99를 요구했고 가장 싼 새 제품 중고 판매 매물은 $6,519.91이었습니다.
+- Frontier Model Forum은 프론티어 AI를 최첨단을 이루는 범용 모델로 설명하며, 이 집합은 분야의 발전에 따라 바뀝니다([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). 따라서 프론티어급 오픈 웨이트 모델은 최고의 클로즈드 모델에 가장 가까운 오픈 모델을 뜻하고, Epoch AI는 그 거리를 개월 수로 측정합니다. 이 용어에는 정해진 파라미터 수가 없습니다.
+- 512 GB Mac Studio에서 GLM-5.3, DeepSeek V4 Pro, Kimi K3.1 Pro를 실행할 수 있습니까?
+- GLM-5.3(또는 763B DeepSeek V4.1 Flash)만 가능하며 아슬아슬합니다. 512 GB 구성은 Macworld의 2026년 10월 28일 보도에 따르면 최소 $22,299입니다. PromptQuorum의 대략적인 계산으로는 7,530억 파라미터 모델의 4비트 가중치가 약 380 GB여서 컨텍스트 캐시에 쓸 여유가 많지 않습니다. DeepSeek V4 Pro(1.6조 파라미터), Amazon Ergo(1.1조), Kimi K3.1 Pro(2.8조)는 훨씬 크므로 멀티 GPU 서버나 클러스터가 필요합니다. 그렇게 강하
+- 여러 대의 데스크톱을 묶어 더 큰 모델을 실행할 수 있습니까?
+- Apple은 최대 4대의 Mac Studio를 Thunderbolt 5와 RDMA로 클러스터링할 수 있고 4대 구성에서 AI 추론이 최대 3배 빨라진다고 밝혔습니다. NVIDIA는 64 GB DGX Spark 2대를 클러스터링하면 최대 2,000억 파라미터 모델을 지원하고 자체 Qwen3.8-27B 테스트에서 최대 1.7배의 성능을 낸다고 밝혔습니다. 둘 다 제조사 수치이며 PromptQuorum은 측정하지 않았습니다.
+- 지금 사야 할까요, 가격이 내려갈 때까지 기다려야 할까요?
+- 2026년에 가격이 올랐습니다. TrendForce는 11월 27일 기본 시나리오에서 메모리 가격 상승 폭이 2027년에 줄고 2028년 1분기부터 가격이 내려갈 것으로 보며, 비관 시나리오에서는 2027년 4분기에 반전됩니다. 기다리는 것은 계획이 아니라 도박입니다. 가끔 클라우드 GPU를 빌리는 것으로 충분하다면 빌리는 편이 메모리 최고가를 피할 수 있고, 로컬에서만 처리해야 한다면 주문 전에 각 제조사의 최신 가격을 확인하세요.
+- [Apple Newsroom: M5 Max와 M5 Ultra 탑재 Mac Studio](https://www.apple.com/kr/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - 메모리 구성, 대역폭, 시작 가격, 클러스터 설명, 2026년 12월 22일에 읽음
+- [Macworld: 512 GB Mac Studio 출하 시작](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - 256 GB와 512 GB 가격, 2026년 10월 28일
+- [The Register: Nvidia, $4,999 DGX Spark 공개](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)와 [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/?type=News)
+- [NVIDIA 블로그: DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - 1,000억 파라미터 한도와 2대 클러스터 설명, 2026년 10월 2일
+- [TrendForce: 2026년 4분기 메모리 계약 가격 전망](https://www.trendforce.com/presscenter/news/20260930-13258.html)과 [2026년 11월 27일 전망](https://trendforce.com/presscenter/news/20261127-13327.html) - DRAM과 NAND 예측
+- [Epoch AI: 오픈 모델은 클로즈드 모델보다 4개월 뒤처짐](https://epoch.ai/data-insights/open-closed-eci-gap)과 [사이버 업데이트](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - 오픈 모델과 클로즈드 모델의 능력 격차
+- [Sebastian Raschka: 오픈 웨이트 모델은 얼마나 뒤처졌나](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - 공개 시점 격차(일), 2026년 12월 3일, 12월 19일 업데이트
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - 프론티어 AI의 정의
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/), [BuySellRAM: RTX 5090 호가](https://www.buysellram.com/blog
+
+## 2026-12-22 (vs origin/main)
+- Industry Trends & Predictions
+- /images/local-ai-trend-2027-frontier-desktop-ai-overview-hero-en.webp
+- Local AI Trends 2027, Part 5 of 10: Frontier-Class Compute Comes to the Desktop
+- Desktop Frontier AI (2027): What Fits | Prompt Bites
+- Mac Studio M5 Ultra, DGX Spark and Strix Halo ship, but memory costs rose. See which open-weight frontier models fit a desktop and who should buy one.
+- Mac Studio M5 Ultra (up to 512 GB)
+- Power users and small teams evaluating high-end local AI hardware investments
+- local-ai-trend-cloud-subsidy-collapse
+- local-ai-trend-2027-ai-pc-npu-normalization
+- local-ai-trend-small-language-models
+- local-ai-trend-2027-private-rag
+- local-ai-trend-2027-hybrid-local-cloud-routing
+- local-ai-trend-2027-ai-nas-home-server
+- local-ai-trend-2027-local-agentic-ai
+- local-ai-trend-2027-data-sovereignty-compliance
+- local-ai-trend-2027-no-code-fine-tuning
+- <strong>Desktop AI hardware with up to 512 GB of unified memory ships, but a DRAM shortage made it dearer, not cheaper.</strong> Macworld reported on October 28, 2026 that the 512 GB Mac Studio M5 Ultra costs at least $22,299, and the largest open-weight models need a server.
+- What can a desktop AI workstation actually run in 2027?
+- Desktop machines with 128 GB to 512 GB of unified memory now exist: Apple's Mac Studio with M5 Ultra (up to 512 GB), NVIDIA's DGX Spark (128 GB, or 64 GB through partners) and AMD Ryzen AI Max+ systems. They run mid-size open-weight models comfortably and the very largest ones only with heavy quanti
+- Hardware arrived: Mac Studio M5 Ultra offers up to 512 GB of unified memory at 1.2 TB/s, and Macworld reported on October 28, 2026 that the 512 GB configuration costs at least $22,299
+- Prices rose: NVIDIA's 128 GB DGX Spark went to $6,950 on October 2, 2026; in its November 27 base case, TrendForce expects conventional DRAM contract price increases to narrow through 2027 and those prices to fall from the first quarter of 2028
+- What fits (PromptQuorum's estimate): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b and DeepSeek V4 Flash fit; GLM-5.3 is borderline on 512 GB; DeepSeek V4 Pro, Amazon Ergo and Kimi K3.1 Pro need a server cluster
+- Not a replacement for a multi-GPU server rack, which in PromptQuorum's view still wins on throughput for production workloads with many concurrent users
+- The forecast desktop tier is real: Apple's Mac Studio with M5 Ultra (announced August 25, 2026) goes up to 512 GB of unified memory at 1.2 TB/s, and Macworld reported on October 28, 2026 that the 512 GB configuration costs at least $22,299
+- Prices rose instead of falling: NVIDIA raised the 128 GB DGX Spark to $6,950 on October 2, 2026, about 74% above its $3,999 price a year earlier (PromptQuorum's arithmetic from ServeTheHome's figures); TrendForce's November 27 base case has conventional DRAM contract price increases narrowing throug
+- What fits (PromptQuorum's estimate): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b and DeepSeek V4 Flash run on machines from a single 32 GB GPU up to 256 GB; GLM-5.3 (753B parameters) is borderline on 512 GB; DeepSeek V4 Pro (1.6T), Amazon Ergo (1.1T) and Kimi K3.1 Pro (2.8T) need a server cluster
+- Epoch AI measured the best open-weight models about four months behind closed frontier models on its overall index in May 2026 and 6-7 months behind on cyber tasks in October, and says its estimate may understate the true gap; those leaders are the models that do not fit a desktop
+- This is Part 5 of a 10-part Local AI Trends 2027 series - see also hybrid local-cloud routing, AI NAS home servers, and local agentic AI for related shifts
+- In 2026, desktop machines with up to 512 GB of unified memory exist, but memory shortages made them more expensive and the largest open-weight frontier models still do not fit on a single one.
+- In plain terms: the big desktop AI computers arrived, they cost more than expected, and they run good mid-size open models but not the very biggest ones.
+- What Has Actually Shipped for Desktop AI Hardware?
+- **Unified memory is now the desktop AI tier, and three vendors ship it.** Apple announced the Mac Studio with M5 Max and M5 Ultra on August 25, 2026, and it began shipping on September 22. The M5 Ultra offers up to 512 GB of unified memory at 1.2 TB/s and started at $5,499; the M5 Max reaches 128 GB
+- Apple also says up to four Mac Studio systems can be clustered over Thunderbolt 5 with RDMA, and claims that a four-system cluster delivers up to 3x faster AI inference. That is Apple's own figure, and PromptQuorum did not measure it.
+- NVIDIA's DGX Spark (128 GB, 273 GB/s) and AMD's Ryzen AI Max+ 395 \"Strix Halo\" mini PCs sit in the 128 GB class, and Ryzen AI Max+ PRO 495 systems with up to 192 GB were on pre-order or shipping in batches, according to [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/). O
+- AMD's own Ryzen AI Halo developer box (128 GB, Ryzen AI Max+ 395) was reported at a $3,999 list price in June 2026 ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). NVIDIA's [RTX Spark](https://www.nvidia.com/en-gb/products
+- This is Part 5 of PromptQuorum's 10-part Local AI Trends 2027 series. See also [hybrid local-cloud routing](/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [AI NAS home servers](/prompt-bites/local-ai-trend-2027-ai-nas-home-server), and [local agentic AI](/prompt-bites/local-ai-trend-
+- Use a unified-memory desktop workstation if you need to load quantized open-weight models of roughly 100B to 700B parameters that a 32 GB gaming GPU cannot hold, entirely offline.
+- Avoid it if your models already fit a single high-end gaming GPU - a conventional workstation is simpler, although RTX 5090 street prices now run far above its $1,999 launch MSRP.
+- Choose a multi-GPU server rack or rented cloud capacity instead for 1T-parameter models or many concurrent users, not just headroom on one machine.
+- Which Desktop AI Machines Exist Now, and What Do They Cost?
+- **Memory capacity and price now separate the desktop tiers.** The table shows memory, bandwidth and US prices from the vendor announcements, retailers and press reports cited on this page; the 256 GB price (per unit with a 1 TB SSD, when buying two) and the 512 GB price (what Macworld calls the mini
+- Prices are dated readings (Apple August 25, 2026; The Register October 2; Macworld October 28; BuySellRAM December 10-11; Wccftech June 2026) and vary by seller and storage size, so check the live listing before ordering.
+- Mac Studio M5 Ultra (96 GB)
+- 96 GB ([PC Watch](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html))
+- Mac Studio M5 Ultra (256 GB)
+- $10,799 (Macworld, 1 TB SSD)
+- Mac Studio M5 Ultra (512 GB)
+- Ryzen AI Max+ 395 mini PC
+- $1,999 MSRP; asked $6,500-7,100
+- Which Open-Weight Frontier Models Fit on a Desktop?
+- **The open models closest to the frontier are the ones that do not fit.** Kimi K3.1 Pro has 2.8T parameters, the same as Kimi K3 ([model card](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Amazon's Ergo has 1.1T ([model card](https://huggingface.co/Amazon-FMR/Ergo)), DeepSeek V4 Pro has 1.6T an
+- The last column is PromptQuorum's rough estimate: 4-bit weights take about half a byte per parameter, plus extra memory for the context cache, so treat it as a lower bound rather than a vendor spec. Several newer releases already ship in 4-bit formats (MXFP4 or FP4), so their download is close to th
+- [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- ~14 GB: one 32 GB GPU or Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B active), Apache 2.0
+- [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- 117B MoE (5.1B active), Apache 2.0
+- Fits one 80 GB GPU: 96 GB+ machines
+- [DeepSeek V4 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+- ~142 GB: 192-256 GB machines
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: 512 GB Mac, little spare
+- [Mistral Large 3](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- 675B (41B active), Apache 2.0
+- [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- ~380 GB: 512 GB Mac, little spare
+- [DeepSeek V4 Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1.1T (55B active), Ergo license
+- 626 GB at 4-bit: server only
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- 2.8T (104B active), Kimi license
+- How Far Behind Closed Frontier Models Are Open Weights?
+- **Epoch AI puts the best open-weight models about four months behind the closed frontier on its overall index.** In a May 29, 2026 analysis, Epoch measured an average gap of 4 months, or 8 points on its Capabilities Index, since January 2026, with a 90% confidence interval of 7 to 11 points ([Epoch 
+- Epoch's limitations note says open-weight models tend to do worse on private benchmarks, plausibly because they climb public benchmarks more aggressively, so its estimate may understate the true gap. Researcher Sebastian Raschka counted days between a model's weight release and comparable closed-mod
+- These gaps describe the best open models, which today are 700B+ models that do not fit a desktop. Epoch's published figures do not break out desktop-sized models, so PromptQuorum cannot give a gap for them.
+- Why Did Desktop AI Hardware Get More Expensive?
+- **A DRAM shortage, not weak demand, turned the forecast into a price increase.** TrendForce's September 30, 2026 outlook expected conventional DRAM contract prices to rise another 10-15% quarter on quarter in the fourth quarter of 2026 and NAND 15-20% ([TrendForce](https://www.trendforce.com/pressce
+- The effects are visible in list prices: the Mac Studio with M5 Max starts at $2,499 where the previous Mac Studio started at [$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/), and The Register attributes the DGX Spark increase to memory costs. 
+- NVIDIA's RTX 5090 MSRP is still $1,999, but a [BuySellRAM survey](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) of asking prices on December 10-11, 2026 found retailers asking $7,099.99 and the cheapest new resale listing at $6,519.91.
+- Who Does Frontier-Class Desktop Compute Actually Matter For?
+- **This hardware tier matters for power users and small teams doing serious local AI work, not the average hobbyist running a chat assistant.** The relevant buyer already hits a hard capacity wall on a high-end gaming GPU - needing to load a 100B+ parameter open-weight model, fine-tune on private dat
+- For context on what actually fits inside a single-GPU workstation today and where that ceiling sits, see PromptQuorum's [local LLM workstation build guide](/local-llms/local-llm-workstation-build), [best workstation builds for local AI](/power-local-llm/best-workstation-build-local-ai-2026), and [lo
+- **Best for:** independent researchers and small AI teams running local fine-tuning or evaluation on open-weight models too large for a single gaming GPU.
+- **Best for:** privacy-focused engineering teams that need a large model's weights and inference entirely on-premises for compliance reasons.
+- **Best for:** developers prototyping against a model like DeepSeek V4 Flash or gpt-oss-120b before deciding whether to rent dedicated cloud GPU capacity.
+- **Not for:** casual local LLM users running smaller models for chat or coding assistance - a conventional gaming-GPU workstation is cheaper and simpler at that scale.
+- **Not for:** production services with many concurrent users, or anyone who needs Kimi K3.1 Pro or DeepSeek V4 Pro - that workload still needs a multi-GPU server or cluster.
+- How Does This Fit Between a Gaming GPU and a Server Rack?
+- **Treat this desktop tier as a distinct middle rung, not a replacement for either end of the spectrum.** A single high-end gaming GPU remains the cheapest entry point for models up to roughly 30B parameters. A multi-GPU server rack remains the right choice for production inference serving many users
+- Even at 512 GB, the largest open-weight frontier models do not fit a single desktop unit - see PromptQuorum's [analysis of frontier-scale open-weight models](/local-llms/glm-5-2-open-weights-frontier-2026), which covers GLM-5.2, the predecessor of GLM-5.3, for why that gap persists.
+- Models up to ~30B that fit one GPU
+- RTX 5090: $1,999 MSRP, asked $6,500-7,100
+- 100B-700B models, quantized, offline
+- $2,499 to $22,299+ (US prices)
+- Production inference, 1T+ models
+- Server-class capital and operating cost
+- If unsure, start with a conventional gaming-GPU workstation and only move to a unified-memory desktop once you hit a hard capacity wall that occasional cloud GPU rental does not solve cheaply enough for your workload.
+- Frequently Asked Questions
+- Will this replace a gaming-GPU workstation for most local LLM users?
+- No. Most local LLM users run models that fit a single high-end gaming GPU, and a conventional workstation is simpler for that range. The unified-memory desktop tier only matters once you hit a capacity wall, for example a 100B+ parameter model.
+- How is a unified-memory desktop different from renting a cloud GPU?
+- A desktop is a one-time purchase that can keep models and requests on local hardware, without per-hour billing, as long as your software and network settings do not send data out. A rented cloud GPU has no upfront cost but bills per hour and sends data to a provider. With a Mac Studio M5 Ultra from 
+- Does more memory always mean better performance?
+- No. Capacity decides whether a model loads; speed depends on memory bandwidth and compute. The M5 Ultra is rated at 1.2 TB/s, the DGX Spark at 273 GB/s and the Ryzen AI Max+ 395 at about 256 GB/s, so token generation is generally slower on the latter two for the same model. Mixture-of-experts models
+- Is this trend specific to one hardware vendor?
+- No. Apple (Mac Studio M5 Ultra), NVIDIA (DGX Spark and partner GB10 systems) and AMD (Ryzen AI Max+ 395 and PRO 495 mini PCs) all ship unified-memory desktops. Their memory sizes, bandwidth and prices differ, so compare the specific configuration, not the category.
+- What does frontier-class mean?
+- The Frontier Model Forum describes frontier AI as general-purpose models that constitute the state of the art, a group that shifts over time as the field progresses ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Frontier-class open-weight models are therefore the open models 
+- Can a 512 GB Mac Studio run GLM-5.3, DeepSeek V4 Pro or Kimi K3.1 Pro?
+- Only GLM-5.3 (or the 763B DeepSeek V4.1 Flash), and barely. The 512 GB configuration costs at least $22,299 according to Macworld on October 28, 2026. By PromptQuorum's rough arithmetic, 4-bit weights for a 753B-parameter model take about 380 GB, which leaves limited room for the context cache. Deep
+- Can several desktops be combined to run bigger models?
+- Apple says up to four Mac Studio systems can be clustered over Thunderbolt 5 with RDMA and claims up to 3x faster AI inference for a four-system cluster. NVIDIA says two 64 GB DGX Spark units can be clustered to support models of up to 200 billion parameters, with up to 1.7x performance in its own Q
+- Should I buy now or wait for lower prices?
+- Prices rose in 2026. TrendForce's November 27 base case has conventional DRAM contract price increases narrowing through 2027 and prices falling from the first quarter of 2028, while its bear case has a reversal in the fourth quarter of 2027, so, in PromptQuorum's view, waiting is a gamble rather th
+- [Apple Newsroom: Mac Studio with M5 Max and M5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - memory options, bandwidth, starting prices, clustering claim; read December 22, 2026
+- [Macworld: the 512 GB Mac Studio is shipping](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - 256 GB and 512 GB prices, October 28, 2026
+- [PC Watch: review of the Mac Studio M5 Ultra](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) - lists 96 GB, 256 GB and 512 GB M5 Ultra configurations (in Japanese), December 7, 2026
+- [The Register: Nvidia debuts $4,999 DGX Spark](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) and [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/?type
+- [NVIDIA blog: DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - 100B-parameter limit and two-unit clustering claim, October 2, 2026
+- [TrendForce: 4Q26 memory contract price outlook](https://www.trendforce.com/presscenter/news/20260930-13258.html) and [November 27, 2026 outlook](https://trendforce.com/presscenter/news/20261127-13327.html) - DRAM and NAND forecasts
+- [Epoch AI: open models lag closed models by 4 months](https://epoch.ai/data-insights/open-closed-eci-gap) and [cyber update](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - capability gap between open and closed models
+- [Sebastian Raschka: How far behind are open-weight models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - release lag in days, December 3, 2026, updated December 19
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - definition of frontier AI
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) and [BuySellRAM: RTX 5090 asking prices](https://www.buyse
+- Industry Trends & Predictions
+- /images/local-ai-trend-2027-frontier-desktop-ai-overview-hero-de.webp
+- Local AI Trends 2027, Teil 5 von 10: Höchstleistungsrechenkapazität zieht auf den Desktop
+- Frontier-KI auf dem Desktop (2027) | Prompt Bites
+- Mac Studio M5 Ultra (512 GB), DGX Spark und Strix Halo sind da, Speicher wird teurer. Welche offenen Frontier-Modelle auf einen Desktop passen und für wen.
+- Mac Studio M5 Ultra (up to 512 GB)
+- Power-User und kleine Teams, die Investitionen in leistungsstarke lokale KI-Hardware bewerten
+- local-ai-trend-cloud-subsidy-collapse
+- local-ai-trend-2027-ai-pc-npu-normalization
+- local-ai-trend-small-language-models
+- local-ai-trend-2027-private-rag
+- local-ai-trend-2027-hybrid-local-cloud-routing
+- local-ai-trend-2027-ai-nas-home-server
+- local-ai-trend-2027-local-agentic-ai
+- local-ai-trend-2027-data-sovereignty-compliance
+- local-ai-trend-2027-no-code-fine-tuning
+- <strong>Desktop-KI-Hardware mit bis zu 512 GB Unified Memory wird ausgeliefert, doch ein DRAM-Engpass machte sie teurer statt günstiger.</strong> Macworld meldete am 28. Oktober 2026, der Mac Studio M5 Ultra mit 512 GB koste mindestens $22.299; die größten offenen Modelle brauchen weiterhin einen Se
+- Was kann eine Desktop-KI-Workstation 2027 tatsächlich ausführen?
+- Desktop-Rechner mit 128 bis 512 GB Unified Memory gibt es inzwischen: Apples Mac Studio mit M5 Ultra (bis 512 GB), NVIDIAs DGX Spark (128 GB, über Partner auch 64 GB) und AMD-Ryzen-AI-Max+-Systeme. Mittelgroße offene Modelle laufen darauf bequem, die allergrößten nur mit starker Quantisierung oder g
+- Die Hardware ist da: Der Mac Studio M5 Ultra bietet bis zu 512 GB Unified Memory bei 1,2 TB/s, und Macworld meldete am 28. Oktober 2026, dass die 512-GB-Konfiguration mindestens $22.299 kostet
+- Die Preise stiegen: Die 128-GB-DGX-Spark kostet seit dem 2. Oktober 2026 $6.950; in ihrem Basisszenario vom 27. November erwartet TrendForce, dass die Preisanstiege bei konventionellen DRAM-Vertragspreisen 2027 abflachen und die Preise ab dem ersten Quartal 2028 sinken
+- Was passt (Schätzung von PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b und DeepSeek V4 Flash passen; GLM-5.3 ist auf 512 GB grenzwertig; DeepSeek V4 Pro, Amazon Ergo und Kimi K3.1 Pro benötigen einen Server-Cluster
+- Kein Ersatz für ein Multi-GPU-Server-Rack, das nach Einschätzung von PromptQuorum beim Durchsatz für Produktions-Workloads mit vielen gleichzeitigen Nutzern weiterhin überlegen ist
+- Die prognostizierte Desktop-Stufe ist real: Apples Mac Studio mit M5 Ultra (vorgestellt am 25. August 2026) bietet bis zu 512 GB Unified Memory bei 1,2 TB/s, und Macworld meldete am 28. Oktober 2026, dass die 512-GB-Konfiguration mindestens $22.299 kostet
+- Die Preise stiegen statt zu fallen: NVIDIA hob die 128-GB-DGX-Spark am 2. Oktober 2026 auf $6.950 an, rund 74 % über dem Vorjahrespreis von $3.999 (eigene Rechnung von PromptQuorum aus den Zahlen von ServeTheHome); im Basisszenario vom 27. November erwartet TrendForce, dass die Preisanstiege bei kon
+- Was passt (Schätzung von PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b und DeepSeek V4 Flash laufen auf Rechnern von einer einzelnen 32-GB-GPU bis 256 GB; GLM-5.3 (753 Mrd. Parameter) ist auf 512 GB grenzwertig; DeepSeek V4 Pro (1,6 Bio.), Amazon Ergo (1,1 Bio.) und Kimi K3.1 Pro (2,8 Bio.
+- Epoch AI maß die besten offenen Modelle im Mai 2026 auf seinem Gesamtindex rund vier Monate hinter den geschlossenen Frontier-Modellen und im Oktober bei Cyber-Aufgaben 6 bis 7 Monate dahinter; laut Epoch kann die Schätzung die tatsächliche Lücke unterschätzen. Diese Spitzenmodelle sind genau die, d
+- Dies ist Teil 5 einer 10-teiligen Serie Local AI Trends 2027 – siehe auch Hybrid-Routing zwischen lokal und Cloud, KI-NAS-Heimserver und lokale agentische KI für verwandte Entwicklungen
+- Im Jahr 2026 gibt es Desktop-Rechner mit bis zu 512 GB Unified Memory, doch Speicherknappheit hat sie verteuert, und die größten offenen Frontier-Modelle passen weiterhin auf keinen einzelnen davon.
+- Einfach gesagt: Die großen Desktop-KI-Rechner sind da, sie kosten mehr als erwartet und betreiben gute mittelgroße offene Modelle, aber nicht die allergrößten.
+- Was ist bei Desktop-KI-Hardware tatsächlich erschienen?
+- **Unified Memory ist inzwischen die Desktop-KI-Stufe, und drei Hersteller liefern sie.** Apple kündigte am 25. August 2026 den neuen Mac Studio an, wahlweise mit M5 Max oder M5 Ultra; die Auslieferung begann am 22. September. Der M5 Ultra bietet bis zu 512 GB Unified Memory bei 1,2 TB/s und startete
+- Laut Apple lassen sich bis zu vier Mac Studio über Thunderbolt 5 mit RDMA zu einem Cluster verbinden; ein Cluster aus vier Geräten liefere bis zu dreimal schnellere KI-Inferenz. Das ist Apples eigene Angabe, PromptQuorum hat sie nicht gemessen.
+- NVIDIAs DGX Spark (128 GB, 273 GB/s) und AMDs Mini-PCs mit Ryzen AI Max+ 395 „Strix Halo“ liegen in der 128-GB-Klasse, und Systeme mit Ryzen AI Max+ PRO 495 und bis zu 192 GB waren laut [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/) vorbestellbar oder kamen in Chargen. A
+- AMDs eigene Entwickler-Box Ryzen AI Halo (128 GB, Ryzen AI Max+ 395) wurde im Juni 2026 mit einem Listenpreis von $3.999 gemeldet ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). NVIDIAs [RTX-Spark](https://www.nvidia.com/
+- Dies ist Teil 5 der 10-teiligen Serie Local AI Trends 2027 von PromptQuorum. Weitere parallel eintreffende Entwicklungen behandeln [Hybrid-Routing zwischen lokal und Cloud](/de/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [KI-NAS-Heimserver](/de/prompt-bites/local-ai-trend-2027-ai-n
+- Nutzen Sie eine Desktop-Workstation mit Unified Memory, wenn Sie quantisierte offene Modelle mit etwa 100 bis 700 Mrd. Parametern laden müssen, die eine 32-GB-Gaming-GPU nicht fasst – vollständig offline.
+- Verzichten Sie darauf, wenn Ihre Modelle bereits auf eine einzelne High-End-Gaming-GPU passen – eine gewöhnliche Workstation ist einfacher, auch wenn die Straßenpreise der RTX 5090 inzwischen weit über der UVP von $1.999 liegen.
+- Wählen Sie stattdessen ein Multi-GPU-Server-Rack oder gemietete Cloud-Kapazität für Modelle mit 1 Bio. Parametern oder viele gleichzeitige Nutzer, nicht nur für mehr Spielraum auf einer Maschine.
+- Welche Desktop-KI-Rechner gibt es jetzt, und was kosten sie?
+- **Speicherkapazität und Preis trennen inzwischen die Desktop-Stufen.** Die Tabelle zeigt Speicher, Bandbreite und US-Preise aus den hier zitierten Herstellerankündigungen, Händlerlisten und Presseberichten; der Preis für den Mac Studio mit 256 GB (je Gerät mit 1-TB-SSD beim Kauf von zwei Geräten) un
+- Die Preise sind datierte Ablesungen (Apple 25. August 2026; The Register 2. Oktober; Macworld 28. Oktober; BuySellRAM 10.–11. Dezember; Wccftech Juni 2026) und variieren je nach Händler und Speichergröße – prüfen Sie vor der Bestellung die aktuelle Listung.
+- Ab $2.499 (DE: ab 2.999 €)
+- Mac Studio M5 Ultra (96 GB)
+- 96 GB ([PC Watch](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html))
+- Ab $5.499 (DE: ab 6.599 €)
+- Mac Studio M5 Ultra (256 GB)
+- $10.799 (Macworld, 1-TB-SSD)
+- Mac Studio M5 Ultra (512 GB)
+- Mini-PC Ryzen AI Max+ 395
+- UVP $1.999; gefordert $6.500–7.100
+- Welche offenen Frontier-Modelle passen auf einen Desktop?
+- **Die offenen Modelle, die der Frontier am nächsten kommen, sind genau die, die nicht passen.** Kimi K3.1 Pro hat wie Kimi K3 2,8 Bio. Parameter ([Modellkarte](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Amazons Ergo 1,1 Bio. ([Modellkarte](https://huggingface.co/Amazon-FMR/Ergo)), DeepSeek V
+- Die letzte Spalte ist eine grobe Schätzung von PromptQuorum: 4-Bit-Gewichte benötigen etwa ein halbes Byte pro Parameter, dazu kommt Speicher für den Kontext-Cache – sie ist daher eine Untergrenze und keine Herstellerangabe. Mehrere neuere Modelle erscheinen bereits in 4-Bit-Formaten (MXFP4 oder FP4
+- [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- 27 Mrd. dicht, Apache 2.0
+- ~14 GB: eine 32-GB-GPU oder Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35 Mrd. MoE (3 Mrd. aktiv), Apache 2.0
+- [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- 117 Mrd. MoE (5,1 Mrd. aktiv), Apache 2.0
+- Passt auf eine 80-GB-GPU: Rechner ab 96 GB
+- [DeepSeek V4 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+- 284 Mrd. (13 Mrd. aktiv), MIT
+- ~142 GB: Rechner mit 192–256 GB
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: 512-GB-Mac, kaum Reserve
+- [Mistral Large 3](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- 675 Mrd. (41 Mrd. aktiv), Apache 2.0
+- [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- ~380 GB: 512-GB-Mac, kaum Reserve
+- [DeepSeek V4 Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- 1,6 Bio. (49 Mrd. aktiv), MIT
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1,1 Bio. (55 Mrd. aktiv), Ergo-Lizenz
+- 626 GB in 4 Bit: nur Server
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- 2,8 Bio. (104 Mrd. aktiv), Kimi-Lizenz
+- Wie weit liegen offene Modelle hinter geschlossenen Frontier-Modellen?
+- **Epoch AI sieht die besten offenen Modelle auf seinem Gesamtindex etwa vier Monate hinter der geschlossenen Frontier.** In einer Analyse vom 29. Mai 2026 maß Epoch seit Januar 2026 eine durchschnittliche Lücke von 4 Monaten bzw. 8 Punkten auf dem Capabilities Index, mit einem 90-%-Konfidenzinterval
+- Epochs Einschränkungshinweis besagt, dass offene Modelle bei privaten Benchmarks tendenziell schlechter abschneiden, vermutlich weil sie öffentliche Benchmarks aggressiver optimieren; die Schätzung kann die tatsächliche Lücke daher unterschätzen. Der Forscher Sebastian Raschka zählte in einem Beitra
+- Diese Lücken beschreiben die besten offenen Modelle, die heute über 700 Mrd. Parameter haben und nicht auf einen Desktop passen. Epochs veröffentlichte Zahlen weisen Desktop-taugliche Modelle nicht gesondert aus, daher kann PromptQuorum für sie keine Lücke beziffern.
+- Warum wurde Desktop-KI-Hardware teurer?
+- **Ein DRAM-Engpass, nicht schwache Nachfrage, machte aus der Prognose eine Preiserhöhung.** TrendForce erwartete in seinem Ausblick vom 30. September 2026, dass die Vertragspreise für konventionelles DRAM im vierten Quartal 2026 gegenüber dem Vorquartal um weitere 10–15 % und für NAND um 15–20 % ste
+- Die Folgen zeigen sich in den Listenpreisen: Der Mac Studio mit M5 Max startet bei $2.499, wo der vorherige Mac Studio bei [$1.999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/) startete, und The Register führt die Erhöhung der DGX Spark auf Speiche
+- Die UVP der NVIDIA RTX 5090 liegt weiterhin bei $1.999, doch eine [BuySellRAM-Erhebung](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) der Angebotspreise am 10. und 11. Dezember 2026 fand Händler mit $7.099,99 und das günstigste neue Wiederverkaufsangebot bei $6.519,91.
+- Für wen ist Desktop-Rechenleistung auf Höchstleistungsniveau wirklich relevant?
+- **Diese Hardware-Stufe ist für Power-User und kleine Teams mit ernsthafter lokaler KI-Arbeit relevant, nicht für den durchschnittlichen Hobbyisten mit einem Chat-Assistenten.** Die relevante Zielgruppe stößt bereits an eine harte Kapazitätsgrenze bei einer High-End-Gaming-GPU – sie muss ein offenes 
+- Was heute tatsächlich in eine Single-GPU-Workstation passt und wo diese Grenze liegt, zeigen der [PromptQuorum-Leitfaden zum lokalen LLM-Workstation-Build](/de/local-llms/local-llm-workstation-build), der [Leitfaden zu den besten Workstation-Builds für lokale KI](/de/power-local-llm/best-workstation
+- **Am besten geeignet für:** unabhängige Forschende und kleine KI-Teams, die lokales Fine-Tuning oder Evaluierung mit offenen Modellen durchführen, die für eine einzelne Gaming-GPU zu groß sind.
+- **Am besten geeignet für:** datenschutzorientierte Engineering-Teams, die Gewichte und Inferenz eines großen Modells aus Compliance-Gründen vollständig on-premises halten müssen.
+- **Am besten geeignet für:** Entwickler, die mit einem Modell wie DeepSeek V4 Flash oder gpt-oss-120b prototypisch arbeiten, bevor sie sich für die Anmietung dedizierter Cloud-GPU-Kapazität entscheiden.
+- **Nicht geeignet für:** gelegentliche Nutzer lokaler LLMs, die kleinere Modelle für Chat oder Coding-Unterstützung ausführen – eine gewöhnliche Gaming-GPU-Workstation ist in diesem Umfang günstiger und einfacher.
+- **Nicht geeignet für:** Produktionsdienste mit vielen gleichzeitigen Nutzern oder alle, die Kimi K3.1 Pro oder DeepSeek V4 Pro benötigen – dieses Lastprofil braucht weiterhin einen Multi-GPU-Server oder Cluster.
+- Wie fügt sich das zwischen Gaming-GPU und Server-Rack ein?
+- **Betrachten Sie diese Desktop-Stufe als eigenständige Zwischenstufe, nicht als Ersatz für eines der beiden Enden des Spektrums.** Eine einzelne High-End-Gaming-GPU bleibt der günstigste Einstieg für Modelle bis etwa 30 Mrd. Parameter. Ein Multi-GPU-Server-Rack bleibt die richtige Wahl für Produktio
+- Selbst mit 512 GB passen die größten offenen Frontier-Modelle nicht auf eine einzelne Desktop-Einheit – siehe die [Analyse offener Modelle auf Höchstleistungsniveau von PromptQuorum](/de/local-llms/glm-5-2-open-weights-frontier-2026), die GLM-5.2, den Vorgänger von GLM-5.3, behandelt und erklärt, wa
+- Modelle bis ~30B auf einer GPU
+- RTX 5090: UVP $1.999, Straße höher
+- Desktop mit Unified Memory
+- 100B–700B, quantisiert, offline
+- $2.499 bis $22.299+ (US-Preise)
+- Produktions-Inferenz, 1T+ Modelle
+- Kapital- und Betriebskosten auf Server-Niveau
+- Im Zweifel beginnen Sie mit einer gewöhnlichen Gaming-GPU-Workstation und wechseln erst zu einem Desktop mit Unified Memory, sobald Sie an eine harte Kapazitätsgrenze stoßen, die gelegentliches Anmieten einer Cloud-GPU für Ihren Workload nicht günstig genug löst.
+- Wird das die Gaming-GPU-Workstation für die meisten lokalen LLM-Nutzer ersetzen?
+- Nein. Die meisten lokalen LLM-Nutzer betreiben Modelle, die auf eine einzelne High-End-Gaming-GPU passen, und eine gewöhnliche Workstation ist in diesem Bereich einfacher. Die Desktop-Stufe mit Unified Memory wird erst relevant, wenn Sie an eine Kapazitätsgrenze stoßen, etwa bei einem Modell mit übe
+- Wie unterscheidet sich ein Desktop mit Unified Memory vom Mieten einer Cloud-GPU?
+- Ein Desktop ist ein einmaliger Kauf, der Modelle und Anfragen auf lokaler Hardware halten kann, ohne Stundenkosten, sofern Ihre Software- und Netzwerkeinstellungen keine Daten nach außen senden. Eine gemietete Cloud-GPU verursacht keine Anfangskosten, wird aber stundenweise abgerechnet und sendet Da
+- Bedeutet mehr Speicher immer bessere Leistung?
+- Nein. Die Kapazität entscheidet nur, ob ein Modell geladen werden kann; die Geschwindigkeit hängt von Speicherbandbreite und Rechenleistung ab. Der M5 Ultra ist mit 1,2 TB/s angegeben, die DGX Spark mit 273 GB/s und der Ryzen AI Max+ 395 mit etwa 256 GB/s – die Token-Erzeugung ist bei denselben Mode
+- Ist dieser Trend auf einen einzelnen Hardware-Anbieter beschränkt?
+- Nein. Apple (Mac Studio M5 Ultra), NVIDIA (DGX Spark und GB10-Systeme von Partnern) und AMD (Mini-PCs mit Ryzen AI Max+ 395 und 495) liefern alle Desktops mit Unified Memory. Speichergrößen, Bandbreite und Preise unterscheiden sich, vergleichen Sie also die konkrete Konfiguration, nicht die Kategori
+- Was bedeutet Frontier-Klasse?
+- Das Frontier Model Forum beschreibt Frontier-KI als universelle Modelle, die den Stand der Technik bilden, eine Gruppe, die sich mit dem Fortschritt des Feldes verschiebt ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Offene Modelle der Frontier-Klasse sind demnach die offene
+- Kann ein Mac Studio mit 512 GB GLM-5.3, DeepSeek V4 Pro oder Kimi K3.1 Pro ausführen?
+- Nur GLM-5.3 (oder das 763 Mrd. große DeepSeek V4.1 Flash), und das knapp. Die 512-GB-Konfiguration kostet laut Macworld vom 28. Oktober 2026 mindestens $22.299. Nach PromptQuorums grober Rechnung belegen 4-Bit-Gewichte eines Modells mit 753 Mrd. Parametern etwa 380 GB, was wenig Platz für den Kontex
+- Lassen sich mehrere Desktops für größere Modelle kombinieren?
+- Apple sagt, bis zu vier Mac Studio ließen sich über Thunderbolt 5 mit RDMA zu einem Cluster verbinden, und nennt für vier Geräte bis zu dreimal schnellere KI-Inferenz. NVIDIA sagt, zwei DGX Spark mit 64 GB ließen sich koppeln und unterstützten dann Modelle bis 200 Milliarden Parameter, mit bis zu 1,
+- Soll ich jetzt kaufen oder auf niedrigere Preise warten?
+- Die Preise stiegen 2026. Im Basisszenario vom 27. November erwartet TrendForce, dass die Preisanstiege bei konventionellen DRAM-Vertragspreisen 2027 abflachen und die Preise ab dem ersten Quartal 2028 sinken, im Negativszenario kehrt sich der Trend im vierten Quartal 2027 um – Warten ist nach Einsch
+- [Apple Newsroom Deutschland: neuer Mac Studio (M5 Max, M5 Ultra)](https://www.apple.com/de/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) – Speicheroptionen, Bandbreite, Startpreise, Cluster-Angabe; gelesen am 22. Dezember 2026
+- [Macworld: Der Mac Studio mit 512 GB wird ausgeliefert](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) – Preise für 256 GB und 512 GB, 28. Oktober 2026
+- [PC Watch: Rezension des Mac Studio M5 Ultra](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) – nennt M5-Ultra-Konfigurationen mit 96, 256 und 512 GB (auf Japanisch), 7. Dezember 2026
+- [The Register: Nvidia stellt DGX Spark für $4.999 vor](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) und [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increas
+- [NVIDIA-Blog: DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) – Grenze von 100 Mrd. Parametern und Angabe zur Kopplung zweier Geräte, 2. Oktober 2026
+- [TrendForce: Ausblick Speicher-Vertragspreise 4Q26](https://www.trendforce.com/presscenter/news/20260930-13258.html) und [Ausblick vom 27. November 2026](https://trendforce.com/presscenter/news/20261127-13327.html) – DRAM- und NAND-Prognosen
+- [Epoch AI: Offene Modelle liegen 4 Monate zurück](https://epoch.ai/data-insights/open-closed-eci-gap) und [Cyber-Update](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) – Fähigkeitslücke zwischen offenen und geschlossenen Modellen
+- [Sebastian Raschka: Wie weit liegen offene Modelle zurück?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) – Release-Verzögerung in Tagen, 3. Dezember 2026, aktualisiert am 19. Dezember
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) – Definition von Frontier-KI
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) und [BuySellRAM: RTX-5090-Angebotspreise](https://www.buys
+- Industry Trends & Predictions
+- /images/local-ai-trend-2027-frontier-desktop-ai-overview-hero-fr.webp
+- Tendances IA locale 2027, partie 5 sur 10 : la puissance de calcul de pointe arrive sur le bureau
+- IA de pointe sur le bureau (2027) | Prompt Bites
+- Mac Studio M5 Ultra, DGX Spark et Strix Halo sont livrés, mais la mémoire coûte plus cher. Quels modèles ouverts de pointe tiennent sur un bureau ?
+- Mac Studio M5 Ultra (up to 512 GB)
+- Utilisateurs avancés et petites équipes évaluant un investissement dans du matériel IA local haut de gamme
+- local-ai-trend-cloud-subsidy-collapse
+- local-ai-trend-2027-ai-pc-npu-normalization
+- local-ai-trend-small-language-models
+- local-ai-trend-2027-private-rag
+- local-ai-trend-2027-hybrid-local-cloud-routing
+- local-ai-trend-2027-ai-nas-home-server
+- local-ai-trend-2027-local-agentic-ai
+- local-ai-trend-2027-data-sovereignty-compliance
+- local-ai-trend-2027-no-code-fine-tuning
+- <strong>Le matériel d'IA de bureau, jusqu'à 512 Go de mémoire unifiée, est livré, mais la pénurie de DRAM l'a renchéri.</strong> Macworld indique que le Mac Studio M5 Ultra 512 Go coûte au moins 22 299 $ (28 octobre 2026) ; les plus grands modèles exigent un serveur.
+- Que peut réellement exécuter une station de travail IA de bureau en 2027 ?
+- Des machines de bureau avec 128 à 512 Go de mémoire unifiée existent désormais : le Mac Studio d'Apple avec M5 Ultra (jusqu'à 512 Go), la DGX Spark de NVIDIA (128 Go, ou 64 Go via des partenaires) et les systèmes AMD Ryzen AI Max+. Ils exécutent sans peine les modèles ouverts de taille moyenne, et l
+- Le matériel est arrivé : le Mac Studio M5 Ultra offre jusqu'à 512 Go de mémoire unifiée à 1,2 To/s, et Macworld a indiqué le 28 octobre 2026 que la configuration 512 Go coûte au moins 22 299 $
+- Les prix ont monté : la DGX Spark 128 Go est passée à 6 950 $ le 2 octobre 2026 ; dans son scénario de base du 27 novembre, TrendForce s'attend à ce que les hausses des prix contractuels de la DRAM conventionnelle s'atténuent en 2027 et à des baisses à partir du premier trimestre 2028
+- Ce qui tient (estimation de PromptQuorum) : Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b et DeepSeek V4 Flash tiennent ; GLM-5.3 est limite sur 512 Go ; DeepSeek V4 Pro, Amazon Ergo et Kimi K3.1 Pro exigent un cluster de serveurs
+- Ce n'est pas un remplaçant d'une baie de serveurs multi-GPU, qui, selon PromptQuorum, reste supérieure en débit pour les charges de production avec de nombreux utilisateurs simultanés
+- Le niveau de bureau annoncé est réel : le Mac Studio d'Apple avec M5 Ultra (annoncé le 25 août 2026) monte à 512 Go de mémoire unifiée à 1,2 To/s, et Macworld a indiqué le 28 octobre 2026 que la configuration 512 Go coûte au moins 22 299 $
+- Les prix ont monté au lieu de baisser : NVIDIA a relevé la DGX Spark 128 Go à 6 950 $ le 2 octobre 2026, soit environ 74 % de plus que les 3 999 $ d'un an plus tôt (calcul de PromptQuorum à partir des chiffres de ServeTheHome) ; dans son scénario de base du 27 novembre, TrendForce voit les hausses d
+- Ce qui tient (estimation de PromptQuorum) : Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b et DeepSeek V4 Flash tournent sur des machines allant d'un seul GPU de 32 Go jusqu'à 256 Go ; GLM-5.3 (753 Md de paramètres) est limite sur 512 Go ; DeepSeek V4 Pro (1,6 billion), Amazon Ergo (1,1 billion) et Kimi K
+- Epoch AI a mesuré en mai 2026 les meilleurs modèles à poids ouverts à environ quatre mois derrière les modèles fermés de pointe sur son indice global, et en octobre à 6-7 mois sur les tâches de cybersécurité ; selon Epoch, cette estimation peut sous-estimer l'écart réel. Ces modèles de tête sont jus
+- Ceci est la partie 5 d'une série de 10 articles Local AI Trends 2027 : voir aussi le routage hybride local-cloud, les serveurs NAS IA domestiques et l'IA agentique locale pour les évolutions voisines
+- En 2026, des machines de bureau avec jusqu'à 512 Go de mémoire unifiée existent, mais la pénurie de mémoire les a renchéries et les plus grands modèles ouverts de pointe ne tiennent toujours pas sur une seule d'entre elles.
+- En clair : les gros ordinateurs de bureau pour l'IA sont arrivés, ils coûtent plus cher que prévu et font tourner de bons modèles ouverts de taille moyenne, mais pas les plus grands.
+- Qu'est-ce qui est réellement sorti côté matériel IA de bureau ?
+- **La mémoire unifiée est désormais le niveau de bureau pour l'IA, et trois fabricants la proposent.** Apple a annoncé le Mac Studio avec M5 Max et M5 Ultra le 25 août 2026, et les livraisons ont commencé le 22 septembre. Le M5 Ultra offre jusqu'à 512 Go de mémoire unifiée à 1,2 To/s et démarrait à 5
+- Apple indique aussi que jusqu'à quatre Mac Studio peuvent être réunis en cluster via Thunderbolt 5 avec RDMA, et affirme qu'un cluster de quatre machines offre une inférence IA jusqu'à 3 fois plus rapide. C'est le chiffre d'Apple, que PromptQuorum n'a pas mesuré.
+- La DGX Spark de NVIDIA (128 Go, 273 Go/s) et les mini-PC AMD Ryzen AI Max+ 395 « Strix Halo » se situent dans la classe 128 Go, et des systèmes Ryzen AI Max+ PRO 495 jusqu'à 192 Go étaient en précommande ou livrés par lots, selon [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-
+- La boîte de développement Ryzen AI Halo d'AMD (128 Go, Ryzen AI Max+ 395) a été signalée à un prix catalogue de 3 999 $ en juin 2026 ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). Les PC Windows [RTX Spark](https://www.n
+- Ceci est la partie 5 de la série de 10 articles Local AI Trends 2027 de PromptQuorum. Voir aussi le [routage hybride local-cloud](/fr/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), les [serveurs NAS IA domestiques](/fr/prompt-bites/local-ai-trend-2027-ai-nas-home-server) et l'[IA agen
+- Utilisez une station de bureau à mémoire unifiée si vous devez charger des modèles ouverts quantifiés d'environ 100 à 700 Md de paramètres qu'un GPU gaming de 32 Go ne peut pas contenir, entièrement hors ligne.
+- Évitez-la si vos modèles tiennent déjà sur un seul GPU gaming haut de gamme : une station classique est plus simple, même si les prix de la RTX 5090 dépassent désormais largement son prix de lancement de 1 999 $.
+- Choisissez plutôt un rack de serveurs multi-GPU ou de la capacité cloud louée pour les modèles à 1 billion de paramètres ou de nombreux utilisateurs simultanés, et pas seulement de la marge sur une machine.
+- Quelles machines IA de bureau existent aujourd'hui, et à quel prix ?
+- **La capacité mémoire et le prix séparent désormais les niveaux de bureau.** Le tableau indique mémoire, bande passante et prix américains tirés des annonces de fabricants, des listes de revendeurs et des articles de presse cités ici ; le prix du Mac Studio 256 Go (par machine avec SSD de 1 To, pour
+- Les prix sont des relevés datés (Apple 25 août 2026 ; The Register 2 octobre ; Macworld 28 octobre ; BuySellRAM 10-11 décembre ; Wccftech juin 2026) et varient selon le vendeur et la capacité de stockage : vérifiez l'offre en ligne avant de commander.
+- Dès 2 499 $ (FR : dès 2 999 €)
+- Mac Studio M5 Ultra (96 Go)
+- 96 Go ([PC Watch](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html))
+- Dès 5 499 $ (FR : dès 6 599 €)
+- Mac Studio M5 Ultra (256 Go)
+- 10 799 $ (Macworld, SSD 1 To)
+- Mac Studio M5 Ultra (512 Go)
+- Mini-PC Ryzen AI Max+ 395
+- PDSF 1 999 $ ; demandé 6 500-7 100 $
+- Quels modèles ouverts de pointe tiennent sur un bureau ?
+- **Les modèles ouverts les plus proches de la frontière sont justement ceux qui ne tiennent pas.** Kimi K3.1 Pro compte 2,8 billions de paramètres, comme Kimi K3 ([fiche du modèle](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Ergo d'Amazon 1,1 billion ([fiche du modèle](https://huggingface.co/A
+- La dernière colonne est une estimation approximative de PromptQuorum : des poids en 4 bits occupent environ un demi-octet par paramètre, plus de la mémoire pour le cache de contexte ; c'est donc une borne basse, pas une spécification du fabricant. Plusieurs sorties récentes existent déjà en formats 
+- [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- ~14 Go : un GPU 32 Go ou un Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B actifs), Apache 2.0
+- ~29 Go : machines de 48 Go et plus
+- [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- 117B MoE (5,1B actifs), Apache 2.0
+- Tient sur un GPU 80 Go : machines 96 Go+
+- [DeepSeek V4 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+- ~142 Go : machines de 192-256 Go
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 Go : Mac 512 Go, peu de marge
+- [Mistral Large 3](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- 675B (41B actifs), Apache 2.0
+- ~340 Go : Mac 512 Go uniquement
+- [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- ~380 Go : Mac 512 Go, peu de marge
+- [DeepSeek V4 Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- ~800 Go : serveur uniquement
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1,1T (55B actifs), licence Ergo
+- 626 Go en 4 bits : serveur uniquement
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- 2,8T (104B actifs), licence Kimi
+- ~1,4 To : cluster uniquement
+- Quel retard ont les poids ouverts sur les modèles fermés de pointe ?
+- **Epoch AI place les meilleurs modèles à poids ouverts environ quatre mois derrière la frontière fermée sur son indice global.** Dans une analyse du 29 mai 2026, Epoch a mesuré depuis janvier 2026 un écart moyen de 4 mois, soit 8 points sur son Capabilities Index, avec un intervalle de confiance à 9
+- La note de limites d'Epoch indique que les modèles ouverts tendent à être moins bons sur les benchmarks privés, probablement parce qu'ils optimisent plus agressivement les benchmarks publics : son estimation peut donc sous-estimer l'écart réel. Le chercheur Sebastian Raschka a compté, dans un articl
+- Ces écarts décrivent les meilleurs modèles ouverts, aujourd'hui des modèles de plus de 700 milliards de paramètres qui ne tiennent pas sur un bureau. Les chiffres publiés par Epoch ne distinguent pas les modèles de taille « bureau » : PromptQuorum ne peut donc pas chiffrer l'écart pour eux.
+- Pourquoi le matériel IA de bureau est-il devenu plus cher ?
+- **Une pénurie de DRAM, et non une demande faible, a transformé la prévision en hausse de prix.** Dans ses perspectives du 30 septembre 2026, TrendForce prévoyait une nouvelle hausse de 10 à 15 % d'un trimestre à l'autre des prix contractuels de la DRAM conventionnelle au quatrième trimestre 2026, et
+- Les effets se voient dans les prix catalogue : le Mac Studio avec M5 Max démarre à 2 499 $ là où le précédent Mac Studio démarrait à [1 999 $](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/), et The Register attribue la hausse de la DGX Spark au coût 
+- Le prix public conseillé de la RTX 5090 de NVIDIA reste de 1 999 $, mais une [enquête BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) sur les prix demandés les 10 et 11 décembre 2026 a relevé des revendeurs à 7 099,99 $ et l'offre de revente neuve la moins chère à 6 5
+- Pour qui la puissance de calcul de pointe sur le bureau compte-t-elle vraiment ?
+- **Ce niveau de matériel concerne les utilisateurs avancés et les petites équipes qui font un vrai travail d'IA en local, pas l'amateur moyen qui utilise un assistant de chat.** L'acheteur concerné se heurte déjà à un mur de capacité sur un GPU gaming haut de gamme : il doit charger un modèle ouvert 
+- Pour savoir ce qui tient réellement aujourd'hui dans une station de travail à GPU unique et où se situe ce plafond, consultez le [guide de construction de station de travail LLM locale](/fr/local-llms/local-llm-workstation-build), le [guide des meilleures configurations de station de travail pour l'
+- **Idéal pour :** les chercheurs indépendants et petites équipes IA qui font de l'affinage ou de l'évaluation locale de modèles ouverts trop grands pour un seul GPU gaming.
+- **Idéal pour :** les équipes d'ingénierie soucieuses de confidentialité qui doivent garder les poids et l'inférence d'un grand modèle entièrement sur site pour des raisons de conformité.
+- **Idéal pour :** les développeurs qui prototypent avec un modèle comme DeepSeek V4 Flash ou gpt-oss-120b avant de décider de louer de la capacité GPU cloud dédiée.
+- **Pas pour :** les utilisateurs occasionnels de LLM locaux qui exécutent de petits modèles pour le chat ou l'aide au code : une station à GPU gaming est moins chère et plus simple à cette échelle.
+- **Pas pour :** les services de production avec de nombreux utilisateurs simultanés, ni pour qui a besoin de Kimi K3.1 Pro ou DeepSeek V4 Pro : cette charge exige toujours un serveur multi-GPU ou un cluster.
+- Comment cela s'insère-t-il entre un GPU gaming et un rack de serveurs ?
+- **Considérez ce niveau de bureau comme un échelon intermédiaire distinct, et non comme un remplacement de l'une ou l'autre extrémité.** Un seul GPU gaming haut de gamme reste le point d'entrée le moins cher pour des modèles allant jusqu'à environ 30 Md de paramètres. Un rack de serveurs multi-GPU re
+- Même à 512 Go, les plus grands modèles ouverts de pointe ne tiennent pas sur une seule machine de bureau - voir l'[analyse des modèles ouverts de pointe de PromptQuorum](/fr/local-llms/glm-5-2-open-weights-frontier-2026), qui traite de GLM-5.2, prédécesseur de GLM-5.3, pour comprendre pourquoi cet é
+- Modèles jusqu'à ~30B sur un GPU
+- RTX 5090 : PDSF 1 999 $, rue plus cher
+- 100B–700B, quantifiés, hors ligne
+- De 2 499 $ à 22 299 $+ (prix US)
+- Rack de serveurs multi-GPU
+- Inférence de production, modèles 1T+
+- Coût en capital et exploitation de serveur
+- En cas de doute, commencez par une station à GPU gaming classique et ne passez à un bureau à mémoire unifiée qu'une fois atteint un mur de capacité que la location ponctuelle de GPU cloud ne résout pas assez économiquement pour votre charge.
+- Questions fréquemment posées
+- Cela va-t-il remplacer la station à GPU gaming pour la plupart des utilisateurs de LLM locaux ?
+- Non. La plupart des utilisateurs de LLM locaux exécutent des modèles qui tiennent sur un seul GPU gaming haut de gamme, et une station classique est plus simple dans cette plage. Le niveau de bureau à mémoire unifiée ne compte qu'une fois un mur de capacité atteint, par exemple avec un modèle de plu
+- En quoi un bureau à mémoire unifiée diffère-t-il de la location d'un GPU cloud ?
+- Un ordinateur de bureau est un achat unique qui peut garder les modèles et les requêtes sur du matériel local, sans facturation à l'heure, tant que vos logiciels et vos réglages réseau n'envoient pas de données vers l'extérieur. Un GPU cloud loué n'a aucun coût initial mais est facturé à l'heure et 
+- Plus de mémoire signifie-t-il toujours de meilleures performances ?
+- Non. La capacité détermine seulement si un modèle se charge ; la vitesse dépend de la bande passante mémoire et de la puissance de calcul. Le M5 Ultra est donné pour 1,2 To/s, la DGX Spark pour 273 Go/s et le Ryzen AI Max+ 395 pour environ 256 Go/s : la génération de tokens est généralement plus len
+- Cette tendance est-elle propre à un seul fabricant de matériel ?
+- Non. Apple (Mac Studio M5 Ultra), NVIDIA (DGX Spark et systèmes GB10 de partenaires) et AMD (mini-PC Ryzen AI Max+ 395 et 495) proposent tous des machines de bureau à mémoire unifiée. Les capacités, bandes passantes et prix diffèrent : comparez donc la configuration précise, pas la catégorie.
+- Que signifie « de pointe » pour un modèle ?
+- Le Frontier Model Forum décrit l'IA de pointe comme les modèles à usage général qui constituent l'état de l'art, un ensemble qui évolue avec les progrès du domaine ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Les modèles ouverts de classe « pointe » sont donc les modèles ou
+- Un Mac Studio 512 Go peut-il exécuter GLM-5.3, DeepSeek V4 Pro ou Kimi K3.1 Pro ?
+- Seulement GLM-5.3 (ou DeepSeek V4.1 Flash, 763 Md), et de justesse. La configuration 512 Go coûte au moins 22 299 $ selon Macworld le 28 octobre 2026. D'après le calcul approximatif de PromptQuorum, les poids en 4 bits d'un modèle de 753 milliards de paramètres occupent environ 380 Go, ce qui laisse
+- Peut-on combiner plusieurs machines de bureau pour exécuter de plus gros modèles ?
+- Apple indique que jusqu'à quatre Mac Studio peuvent être réunis en cluster via Thunderbolt 5 avec RDMA et annonce une inférence IA jusqu'à 3 fois plus rapide pour quatre machines. NVIDIA indique que deux DGX Spark 64 Go peuvent être mises en cluster pour prendre en charge des modèles jusqu'à 200 mil
+- Dois-je acheter maintenant ou attendre des prix plus bas ?
+- Les prix ont monté en 2026. Dans son scénario de base du 27 novembre, TrendForce voit les hausses des prix contractuels de la DRAM conventionnelle s'atténuer en 2027 et les prix reculer à partir du premier trimestre 2028, tandis que son scénario pessimiste prévoit un renversement au quatrième trimes
+- [Apple Newsroom : Mac Studio avec M5 Max et M5 Ultra](https://www.apple.com/fr/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - options de mémoire, bande passante, prix de départ, annonce de cluster ; lu le 22 décembre 2026
+- [Macworld : le Mac Studio 512 Go est livré](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - prix des versions 256 Go et 512 Go, 28 octobre 2026
+- [PC Watch : avis sur le Mac Studio M5 Ultra](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) - indique des configurations M5 Ultra de 96, 256 et 512 Go (en japonais), 7 décembre 2026
+- [The Register : Nvidia lance la DGX Spark à 4 999 $](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) et [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/
+- [Blog NVIDIA : DGX Spark 64 Go](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - limite de 100 milliards de paramètres et cluster de deux machines, 2 octobre 2026
+- [TrendForce : perspectives des prix contractuels de la mémoire au 4T26](https://www.trendforce.com/presscenter/news/20260930-13258.html) et [perspectives du 27 novembre 2026](https://trendforce.com/presscenter/news/20261127-13327.html) - prévisions DRAM et NAND
+- [Epoch AI : les modèles ouverts ont 4 mois de retard](https://epoch.ai/data-insights/open-closed-eci-gap) et [mise à jour cybersécurité](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - écart de capacités entre modèles ouverts et fermés
+- [Sebastian Raschka : à quelle distance sont les modèles à poids ouverts ?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - retard de publication en jours, 3 décembre 2026, mis à jour le 19 décembre
+- [Frontier Model Forum : About us](https://www.frontiermodelforum.org/about-us) - définition de l'IA de pointe
+- [ComputingForGeeks : Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech : Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) et [BuySellRAM : prix demandés de la RTX 5090](https://w
+- Industry Trends & Predictions
+- /images/local-ai-trend-2027-frontier-desktop-ai-overview-hero-ja.webp
+- ローカルAIトレンド2027 第5回(全10回):フロンティア級の計算能力がデスクトップに到来
+- デスクトップのフロンティア級AI | Prompt Bites
+- Mac Studio M5 Ultra、DGX Spark、Strix Haloが出荷される一方、メモリ価格は上昇。デスクトップに収まるオープンウェイトのフロンティア級モデルと、買うべき人を整理します。
+- Mac Studio M5 Ultra (up to 512 GB)
+- 高性能なローカルAIハードウェアへの投資を検討するパワーユーザーと小規模チーム
+- local-ai-trend-cloud-subsidy-collapse
+- local-ai-trend-2027-ai-pc-npu-normalization
+- local-ai-trend-small-language-models
+- local-ai-trend-2027-private-rag
+- local-ai-trend-2027-hybrid-local-cloud-routing
+- local-ai-trend-2027-ai-nas-home-server
+- local-ai-trend-2027-local-agentic-ai
+- local-ai-trend-2027-data-sovereignty-compliance
+- local-ai-trend-2027-no-code-fine-tuning
+- <strong>最大512 GBのユニファイドメモリを備えたデスクトップAIハードウェアが出荷されていますが、DRAM不足のため安くなるどころか高くなりました。</strong>Macworldは2026年10月28日、512 GB構成のMac Studio M5 Ultraが最低$22,299だと報じており、最大級のオープンウェイトモデルには今もサーバーが必要です。
+- 2027年にデスクトップAIワークステーションで実際に何が動かせますか?
+- 128 GB〜512 GBのユニファイドメモリを備えたデスクトップマシンが登場しています。AppleのMac Studio(M5 Ultra、最大512 GB)、NVIDIAのDGX Spark(128 GB、パートナー経由では64 GB)、AMDのRyzen AI Max+搭載システムなどです。中規模のオープンウェイトモデルは快適に動き、最大級のモデルは強い量子化をかけても動くかどうかという水準です。DRAM不足により2026年に価格が上昇したため、この層はローカルAIの本格的な作業を行うパワーユーザーや小規模チーム向けで、一般的な趣味の利用者向けではありません。
+- ハードウェアは登場しました。Mac Studio M5 Ultraは最大512 GBのユニファイドメモリを1.2 TB/sで備え、Macworldは2026年10月28日に512 GB構成が最低$22,299だと報じました
+- 価格は上昇しました。128 GB版DGX Sparkは2026年10月2日に$6,950になりました。TrendForceは11月27日の基本シナリオで、汎用DRAMの契約価格の上昇幅は2027年に縮小し、2028年第1四半期から下落すると見ています
+- 収まるモデル(PromptQuorumの概算):Qwen3.8-27B、Qwen4-35B-A3B、gpt-oss-120b、DeepSeek V4 Flashは収まります。GLM-5.3は512 GBでぎりぎり、DeepSeek V4 Pro、Amazon Ergo、Kimi K3.1 Proはサーバークラスターが必要です
+- PromptQuorumの見方では多数の同時ユーザーを抱える本番ワークロードでスループットの面で優位なマルチGPUサーバーラックの代わりにはなりません
+- 予測されていたデスクトップ層は現実になりました。AppleのMac Studio(M5 Ultra、2026年8月25日発表)は最大512 GBのユニファイドメモリを1.2 TB/sで備え、Macworldは2026年10月28日に512 GB構成が最低$22,299だと報じました
+- 価格は下がらず上昇しました。NVIDIAは2026年10月2日に128 GB版DGX Sparkを$6,950へ引き上げ、前年の$3,999より約74%高くなりました(ServeTheHomeの数字からPromptQuorumが計算)。TrendForceの11月27日の基本シナリオでは、汎用DRAMの契約価格の上昇幅は2027年に縮小し、下半期に横ばいとなる可能性があり、2028年第1四半期から下落します。悲観シナリオでは2027年第4四半期に反転します
+- 収まるモデル(PromptQuorumの概算):Qwen3.8-27B、Qwen4-35B-A3B、gpt-oss-120b、DeepSeek V4 Flashは32 GBのGPU1枚から256 GBまでのマシンで動きます。GLM-5.3(7530億パラメータ)は512 GBでぎりぎり、DeepSeek V4 Pro(1.6兆)、Amazon Ergo(1.1兆)、Kimi K3.1 Pro(2.8兆)はサーバークラスターが必要です
+- Epoch AIは2026年5月、総合指数で最良のオープンウェイトモデルがクローズドなフロンティアモデルに約4か月、10月にはサイバー分野で6〜7か月遅れていると測定しました。Epochは、この推定が実際の差を過小評価している可能性があるとも述べています。ただし、その先頭のモデルこそデスクトップに収まらないモデルです
+- 本記事は全10回のLocal AI Trends 2027シリーズの第5回です。関連する動向として、ハイブリッド・ローカル/クラウド・ルーティング、AI NASホームサーバー、ローカルエージェント型AIも参照してください
+- 2026年時点で最大512 GBのユニファイドメモリを備えたデスクトップ機は存在しますが、メモリ不足で高価になり、最大級のオープンウェイト・フロンティアモデルは依然1台に収まりません。
+- つまり、大型のデスクトップAIコンピューターは登場しましたが、予想より高価で、動かせるのは優れた中規模のオープンモデルまでで、最大級のモデルは動かせません。
+- デスクトップAIハードウェアで実際に何が登場したのですか?
+- **ユニファイドメモリはいまやデスクトップAIの標準層で、3社が出荷しています。**AppleはM5 MaxとM5 Ultraを搭載したMac Studioを2026年8月25日に発表し、9月22日に出荷を開始しました。M5 Ultraは最大512 GBのユニファイドメモリを1.2 TB/sで備え、$5,499から(日本:税込¥949,800から)、M5 Maxは最大128 GB・最大614 GB/sで$2,499から(日本:税込¥419,800から)です([Apple](https://www.apple.com/jp/newsroom/2026/08/apple-introduces-ne
+- Appleはさらに、最大4台のMac StudioをThunderbolt 5とRDMAでクラスター化でき、4台構成ではAI推論が最大3倍高速になると説明しています。これはApple自身の数値で、PromptQuorumは測定していません。
+- NVIDIAのDGX Spark(128 GB、273 GB/s)とAMDのRyzen AI Max+ 395「Strix Halo」搭載ミニPCは128 GBクラスで、最大192 GBのRyzen AI Max+ PRO 495搭載システムは予約受付中または分割出荷中だと[ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)は伝えています。NVIDIAは2026年10月2日に128 GB版DGX Sparkを$6,950へ引き上げ(前年の$3,999比で約74%高。ServeTheHomeの数字か
+- AMD自社の開発者向けボックスRyzen AI Halo(128 GB、Ryzen AI Max+ 395)は、2026年6月に定価$3,999と報じられました([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/))。NVIDIAの[RTX Spark](https://www.nvidia.com/en-gb/products/rtx-spark/)搭載Windows PCは、最大128 GBと最大6
+- 本記事はPromptQuorumの全10回Local AI Trends 2027シリーズの第5回です。並行して進む他の動向については、[ハイブリッド・ローカル/クラウド・ルーティング](/ja/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)、[AI NASホームサーバー](/ja/prompt-bites/local-ai-trend-2027-ai-nas-home-server)、[ローカルエージェント型AI](/ja/prompt-bites/local-ai-trend-2027-local-agentic-a
+- 32 GBのゲーミングGPUには載らない、約1000億〜7000億パラメータの量子化済みオープンウェイトモデルを完全オフラインで読み込みたい場合は、ユニファイドメモリ搭載のデスクトップワークステーションを使いましょう。
+- モデルが高性能ゲーミングGPU1枚にすでに収まるなら避けましょう。従来型ワークステーションのほうがシンプルです(ただしRTX 5090の実売価格は発売時のMSRP $1,999を大きく上回っています)。
+- 1兆パラメータ級のモデルや多数の同時ユーザーが必要な場合は、1台の余裕を増やすのではなく、マルチGPUサーバーラックやレンタルのクラウド容量を選びましょう。
+- 現在、どのデスクトップAI機があり、いくらですか?
+- **メモリ容量と価格が、デスクトップ各層を分けるようになりました。**表は、本ページで引用したメーカー発表、販売店の掲載、報道に基づくメモリ、帯域幅、米国価格です。Mac Studioの256 GB版の価格(2台購入時の1台あたり、1 TB SSD搭載)と512 GB版の価格(Macworldが「可能な最低価格」とするもの)はAppleのページに表示がないため、Macworldによるものです。価格は地域や販売店により異なります。日本ではAppleの税込開始価格がM5 Maxで¥419,800、M5 Ultraで¥949,800です(Apple Newsroom日本、2026年12月22日に読み
+- 価格は日付つきの読み取り値です(Apple 2026年8月25日、The Register 10月2日、Macworld 10月28日、BuySellRAM 12月10〜11日、Wccftech 2026年6月)。販売店やストレージ容量によって異なるため、注文前に最新の掲載価格をご確認ください。
+- Mac Studio M5 Ultra(96 GB)
+- 96 GB ([PC Watch](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html))
+- Mac Studio M5 Ultra(256 GB)
+- $10,799(Macworld、1 TB SSD)
+- Mac Studio M5 Ultra(512 GB)
+- 希望価格$1,999、提示$6,500〜7,100
+- デスクトップに収まるオープンウェイトのフロンティアモデルはどれですか?
+- **フロンティアに最も近いオープンモデルほど、デスクトップには収まりません。**Kimi K3.1 ProはKimi K3と同じ2.8兆パラメータ([モデルカード](https://huggingface.co/moonshotai/Kimi-K3.1-Pro))、AmazonのErgoは1.1兆([モデルカード](https://huggingface.co/Amazon-FMR/Ergo))、DeepSeek V4 Proは1.6兆、GLM-5.3は7530億([モデルカード](https://huggingface.co/zai-org/GLM-5.3))です。一方、Qwen3.8-27
+- 右端の列はPromptQuorumの概算です。4ビット重みは1パラメータあたり約0.5バイトで、これにコンテキストキャッシュ分のメモリが加わるため、メーカー仕様ではなく下限値として扱ってください。新しいモデルの一部は最初から4ビット形式(MXFP4またはFP4)で配布されており、ダウンロードサイズがこの値に近くなります。Llama 4は引き続きダウンロードでき、Metaの[Muse Glimmer](https://huggingface.co/blog/muse-glimmer)(30B密、Apache 2.0、2026年8月10日)もデスクトップ向けの大きさですが、PromptQuorum
+- [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- 117B MoE(5.1B稼働)、Apache 2.0
+- [DeepSeek V4 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- [Mistral Large 3](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- [DeepSeek V4 Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- オープンウェイトはクローズドなフロンティアモデルにどこまで遅れていますか?
+- **Epoch AIは、総合指数で最良のオープンウェイトモデルがクローズドなフロンティアより約4か月遅れていると見ています。**2026年5月29日の分析でEpochは、2026年1月以降の平均の差を4か月、Capabilities Indexで8ポイントと測定し、90%信頼区間は7〜11ポイントでした([Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap))。サイバー分野では2026年10月16日の更新で、オープンウェイトモデルは6〜7か月遅れとされ、最良のオープンモデルGLM-5.3は160、最上位のクローズドモデルは1
+- Epochの制約の注記によれば、オープンウェイトモデルは非公開ベンチマークでの成績が低い傾向があり、公開ベンチマークをより積極的に最適化しているためと考えられるので、この推定は実際の差を過小評価している可能性があります。研究者のSebastian Raschkaは2026年12月3日の投稿(12月19日更新)で、モデルの重みの公開から同等のクローズドモデルのスコアまでの日数を数えました。公開時点でKimi K3は95日、Amazon Ergoは175日、Kimi K3.1 Proは64日で、12月19日までに109日へ広がっています。各ラボは非公開モデルでこれらのスコアをより早く達成していた可
+- これらの差は最良のオープンモデルについてのもので、現在それは700B超のデスクトップに収まらないモデルです。Epochが公表している数値はデスクトップ規模のモデルを個別に示していないため、PromptQuorumはそれらの差を示せません。
+- なぜデスクトップAIハードウェアは高くなったのですか?
+- **需要の弱さではなくDRAM不足が、予測を値上げに変えました。**TrendForceは2026年9月30日の見通しで、汎用DRAMの契約価格が2026年第4四半期に前四半期比でさらに10〜15%、NANDが15〜20%上昇すると予想しました([TrendForce](https://www.trendforce.com/presscenter/news/20260930-13258.html))。2026年11月27日の見通しは長期についてより慎重で、基本シナリオでは汎用DRAMの契約価格の上昇が2027年にかけて徐々に縮小し、この価格は2027年下半期に横ばいとなる可能性があり、2028
+- 影響は定価に表れています。M5 Max搭載Mac Studioは$2,499からで、従来のMac Studioは[$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/)からでした。The RegisterはDGX Sparkの値上げをメモリコストによるものとしています。128 GBのStrix HaloミニPCは、2026年10月2日時点で約$3,300〜3,800で掲載されており([価格まとめ](https://computingforge
+- NVIDIA RTX 5090の希望小売価格は依然$1,999ですが、[BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)による2026年12月10〜11日の提示価格の調査では、小売店の提示が$7,099.99、新品の再販出品の最安が$6,519.91でした。
+- フロンティア級のデスクトップ計算能力は、実際に誰にとって重要ですか?
+- **このハードウェア層が重要なのは、本格的なローカルAI作業を行うパワーユーザーと小規模チームであり、チャットアシスタントを使う一般的な愛好家ではありません。**対象となる購入者は、高性能ゲーミングGPUですでに容量の壁にぶつかっています。1000億パラメータ超のオープンウェイトモデルを読み込む、プライベートデータでファインチューニングする、研究や製品開発のために複数の大型モデルを並行して動かす、といったケースです。
+- 今日、単一GPUのワークステーションに実際に何が収まり、その上限がどこにあるかについては、[ローカルLLMワークステーション構築ガイド](/ja/local-llms/local-llm-workstation-build)、[ローカルAI向け最適ワークステーション構築ガイド](/ja/power-local-llm/best-workstation-build-local-ai-2026)、[ローカルAIワークステーション購入ガイド](/ja/power-local-llm/local-ai-workstation-build-guide)をご覧ください——いずれも、この新しいカテゴリーが上
+- **向いている人:**ゲーミングGPU1枚には大きすぎるオープンウェイトモデルで、ローカルのファインチューニングや評価を行う独立研究者や小規模AIチーム。
+- **向いている人:**コンプライアンス上の理由から、大型モデルの重みと推論を完全にオンプレミスに置く必要があるプライバシー重視のエンジニアリングチーム。
+- **向いている人:**専用クラウドGPUをレンタルするか決める前に、DeepSeek V4 Flashやgpt-oss-120bのようなモデルでプロトタイプを作る開発者。
+- **向いていない人:**チャットやコーディング支援のために小型モデルを動かす日常的なローカルLLMユーザー。この規模では従来型のゲーミングGPUワークステーションのほうが安価でシンプルです。
+- **向いていない人:**多数の同時ユーザーがいる本番サービス、またはKimi K3.1 ProやDeepSeek V4 Proが必要な人。このワークロードは依然としてマルチGPUサーバーかクラスターが必要です。
+- ゲーミングGPUとサーバーラックの間で、これはどう位置づけられますか?
+- **このデスクトップ層は、スペクトルの両端のどちらかを置き換えるものではなく、独立した中間の段として捉えてください。**高性能ゲーミングGPU1枚は、約300億パラメータまでのモデルを動かす最も安価な入口です。マルチGPUサーバーラックは、多数のユーザーに対応する本番推論に適した選択肢です。ユニファイドメモリのデスクトップはその中間にあり、128〜512 GBのアドレス可能なメモリを持つ1台のマシンですが、価格は2026年に上昇しました。
+- 512 GBであっても、最大級のオープンウェイト・フロンティアモデルは1台のデスクトップに収まりません。その差が続く理由については、GLM-5.3の前世代であるGLM-5.2を扱った[フロンティア級オープンウェイトモデルの分析](/ja/local-llms/glm-5-2-open-weights-frontier-2026)をご覧ください。
+- RTX 5090:MSRP $1,999、実売は高め
+- 迷ったら、まず従来型のゲーミングGPUワークステーションから始め、ときどきクラウドGPUをレンタルするだけではワークロードに対して十分に安く解決できない容量の壁にぶつかってから、ユニファイドメモリのデスクトップに移行してください。
+- ほとんどのローカルLLMユーザーにとって、これはゲーミングGPUワークステーションに取って代わりますか?
+- いいえ。ほとんどのローカルLLMユーザーは高性能ゲーミングGPU1枚に収まるモデルを動かしており、その範囲では従来型ワークステーションのほうがシンプルです。ユニファイドメモリのデスクトップ層が重要になるのは、1000億パラメータ超のモデルなど、容量の壁にぶつかったときだけです。
+- ユニファイドメモリのデスクトップは、クラウドGPUのレンタルとどう違いますか?
+- デスクトップは一度きりの購入で、モデルやリクエストをローカルのハードウェア上に置いたままにでき、時間単位の課金もありません。ただし、お使いのソフトウェアやネットワークの設定がデータを外部へ送らない場合に限ります。レンタルのクラウドGPUは初期費用がありませんが、時間単位で課金され、データがプロバイダーに送られます。Mac Studio M5 Ultraが$5,499から(日本:税込¥949,800から)、128 GB版DGX Sparkが$6,950という状況では、損益分岐点はワークロードの安定度で決まります。
+- いいえ。容量はモデルが読み込めるかどうかを決めるだけで、速度はメモリ帯域幅と演算性能に左右されます。M5 Ultraは1.2 TB/s、DGX Sparkは273 GB/s、Ryzen AI Max+ 395は約256 GB/sとされており、同じモデルではトークン生成は後者2機種で一般的に遅くなります。Mixture-of-Expertsモデルは、トークンごとに稼働パラメータだけを読み込むため、総サイズから想像するより高速に動きます。
+- この動向は特定のハードウェアベンダーに限られますか?
+- いいえ。Apple(Mac Studio M5 Ultra)、NVIDIA(DGX SparkとパートナーのGB10システム)、AMD(Ryzen AI Max+ 395と495のミニPC)のすべてがユニファイドメモリのデスクトップを出荷しています。メモリ容量、帯域幅、価格は異なるため、カテゴリではなく具体的な構成を比較してください。
+- Frontier Model Forumは、フロンティアAIを最先端を構成する汎用モデルの集合と説明しており、その範囲は分野の進展とともに移り変わります([Frontier Model Forum](https://www.frontiermodelforum.org/about-us))。したがってフロンティア級のオープンウェイトモデルとは、最良のクローズドモデルに最も近いオープンモデルのことで、Epoch AIはその距離を月数で測っています。パラメータ数の決まった基準はありません。
+- 512 GBのMac StudioでGLM-5.3、DeepSeek V4 Pro、Kimi K3.1 Proは動かせますか?
+- 動かせるのはGLM-5.3(または7630億パラメータのDeepSeek V4.1 Flash)だけで、それもぎりぎりです。512 GB構成はMacworldの2026年10月28日の報道で最低$22,299です。PromptQuorumの概算では、7530億パラメータモデルの4ビット重みは約380 GBで、コンテキストキャッシュに使える余地は限られます。DeepSeek V4 Pro(1.6兆パラメータ)、Amazon Ergo(1.1兆)、Kimi K3.1 Pro(2.8兆)ははるかに大きく、マルチGPUサーバーまたはクラスターが必要です。そこまで強く量子化すると品質が下がることもありま
+- 複数のデスクトップを組み合わせて大きなモデルを動かせますか?
+- Appleは、最大4台のMac StudioをThunderbolt 5とRDMAでクラスター化でき、4台構成ではAI推論が最大3倍高速になると説明しています。NVIDIAは、64 GBのDGX Spark 2台をクラスター化すると最大2000億パラメータのモデルに対応し、自社のQwen3.8-27Bテストで最大1.7倍の性能になると説明しています。どちらもメーカーの数値で、PromptQuorumは測定していません。
+- 今買うべきですか、それとも価格が下がるまで待つべきですか?
+- 2026年に価格は上昇しました。TrendForceは11月27日の基本シナリオで、汎用DRAMの契約価格の上昇幅が2027年に縮小し、2028年第1四半期から価格が下がると見ており、悲観シナリオでは2027年第4四半期に反転します。PromptQuorumの見方では、待つのは計画ではなく賭けです。ときどきクラウドGPUを借りれば足りるなら、借りることでメモリ価格のピークを避けられます。ローカルだけで処理する必要がある場合は、注文前に各メーカーの最新価格を確認してください。
+- [Apple Newsroom:M5 MaxおよびM5 Ultra搭載のMac Studio](https://www.apple.com/jp/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - メモリ構成、帯域幅、開始価格、クラスター化の説明。2026年12月22日に読み取り
+- [Macworld:512 GBのMac Studioが出荷開始](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - 256 GB版と512 GB版の価格、2026年10月28日
+- [The Register:NvidiaがDGX Sparkを$4,999で投入](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)と[ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/?type=News) - 
+- [NVIDIAブログ:DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - 1000億パラメータの上限と2台クラスター化の説明、2026年10月2日
+- [TrendForce:2026年第4四半期のメモリ契約価格見通し](https://www.trendforce.com/presscenter/news/20260930-13258.html)と[2026年11月27日の見通し](https://trendforce.com/presscenter/news/20261127-13327.html) - DRAMとNANDの予測
+- [Epoch AI:オープンモデルはクローズドモデルに4か月遅れ](https://epoch.ai/data-insights/open-closed-eci-gap)と[サイバー分野の更新](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - オープンモデルとクローズドモデルの能力差
+- [Sebastian Raschka:オープンウェイトモデルはどれだけ遅れているか](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - 公開時点の遅れ(日数)、2026年12月3日、12月19日更新
+- [Frontier Model Forum:About us](https://www.frontiermodelforum.org/about-us) - フロンティアAIの定義
+- [PC Watch:Mac Studio M5 Ultraのレビュー記事](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) - 日本の価格、2026年12月7日
+- [ComputingForGeeks:Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)、[Wccftech:Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)、[BuySellRAM:RTX 5090の提示価格](https://www.buysellram.com/blog/nv
+- Industry Trends & Predictions
+- /images/local-ai-trend-2027-frontier-desktop-ai-overview-hero-zh.webp
+- 本地AI趋势2027,第5部分(共10部分):前沿级算力走进桌面
+- 桌面前沿AI(2027):能装什么 | Prompt Bites
+- Mac Studio M5 Ultra、DGX Spark 和 Strix Halo 已出货,但内存成本上涨。看看哪些开放权重前沿模型能在桌面运行,以及谁该购买。
+- Mac Studio M5 Ultra (up to 512 GB)
+- local-ai-trend-cloud-subsidy-collapse
+- local-ai-trend-2027-ai-pc-npu-normalization
+- local-ai-trend-small-language-models
+- local-ai-trend-2027-private-rag
+- local-ai-trend-2027-hybrid-local-cloud-routing
+- local-ai-trend-2027-ai-nas-home-server
+- local-ai-trend-2027-local-agentic-ai
+- local-ai-trend-2027-data-sovereignty-compliance
+- local-ai-trend-2027-no-code-fine-tuning
+- <strong>配备最高512 GB统一内存的桌面AI硬件已经出货,但DRAM短缺让它变贵而不是变便宜。</strong>Macworld 于2026年10月28日报道,512 GB 的 Mac Studio M5 Ultra 起价至少$22,299,而最大的开放权重模型仍需要服务器。
+- 配备128 GB至512 GB统一内存的桌面设备如今已经存在:苹果搭载 M5 Ultra 的 Mac Studio(最高512 GB)、英伟达的 DGX Spark(128 GB,合作伙伴提供64 GB版)以及 AMD Ryzen AI Max+ 系统。它们可以轻松运行中等规模的开放权重模型,而最大的模型只能在重度量化下运行,或根本无法运行。由于DRAM短缺,价格在2026年上涨,因此这一级别面向从事严肃本地AI工作的高级用户和小型团队,而不是普通爱好者。
+- 硬件已经到来:Mac Studio M5 Ultra 提供最高512 GB统一内存,带宽1.2 TB/s;Macworld 于2026年10月28日报道,512 GB配置起价至少$22,299
+- 价格上涨:英伟达128 GB版 DGX Spark 于2026年10月2日涨至$6,950;TrendForce 在11月27日的基准情景中预计,常规型DRAM合约价格涨幅将在2027年收窄,并从2028年第一季度起下降
+- 装得下什么(PromptQuorum 的估算):Qwen3.8-27B、Qwen4-35B-A3B、gpt-oss-120b 和 DeepSeek V4 Flash 装得下;GLM-5.3 在512 GB上处于临界;DeepSeek V4 Pro、Amazon Ergo 和 Kimi K3.1 Pro 需要服务器集群
+- 它不能取代多GPU服务器机架;面对大量并发用户的生产负载,在 PromptQuorum 看来,后者的吞吐量仍然更胜一筹
+- 预测中的桌面级别已成现实:苹果搭载 M5 Ultra 的 Mac Studio(2026年8月25日发布)最高提供512 GB统一内存,带宽1.2 TB/s;Macworld 于2026年10月28日报道,512 GB配置起价至少$22,299
+- 价格不降反升:英伟达于2026年10月2日将128 GB版 DGX Spark 涨至$6,950,比一年前的$3,999高约74%(PromptQuorum 根据 ServeTheHome 的数字计算);TrendForce 在11月27日的基准情景中预计,常规型DRAM合约价格涨幅将在2027年逐步收窄,下半年可能趋于平稳,并从2028年第一季度起下降,悲观情景则是2027年第四季度出现反转
+- 装得下什么(PromptQuorum 的估算):Qwen3.8-27B、Qwen4-35B-A3B、gpt-oss-120b 和 DeepSeek V4 Flash 可在从单张32 GB GPU到256 GB的设备上运行;GLM-5.3(7530亿参数)在512 GB上处于临界;DeepSeek V4 Pro(1.6万亿)、Amazon Ergo(1.1万亿)和 Kimi K3.1 Pro(2.8万亿)需要服务器集群
+- Epoch AI 在2026年5月测得,最佳开放权重模型在综合指数上落后封闭前沿模型约四个月,10月在网络安全任务上落后6-7个月;Epoch 称其估算可能低估了真实差距。这些领先模型恰恰是桌面装不下的模型
+- 本文是共10部分的 Local AI Trends 2027 系列的第5部分,相关趋势另见混合本地-云路由、AI NAS 家庭服务器和本地智能体AI
+- 2026年,配备最高512 GB统一内存的桌面设备已经存在,但内存短缺使其更昂贵,最大的开放权重前沿模型仍无法装进任何一台。
+- 简单来说:大型桌面AI电脑已经问世,价格比预期更高,能运行优秀的中等规模开放模型,但运行不了最大的那些。
+- **统一内存如今就是桌面AI级别,而且有三家厂商在出货。**苹果于2026年8月25日发布搭载 M5 Max 和 M5 Ultra 的 Mac Studio,并于9月22日开始发货。M5 Ultra 最高提供512 GB统一内存,带宽1.2 TB/s,起价$5,499;M5 Max 最高128 GB,带宽最高614 GB/s,起价$2,499([苹果](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/))。苹果没有给出512 GB配置的价格,Promp
+- 苹果还表示,最多四台 Mac Studio 可通过 Thunderbolt 5 和 RDMA 组成集群,并称四台集群的AI推理速度最高可达单台的3倍。这是苹果自己的数据,PromptQuorum 没有测量过。
+- 英伟达的 DGX Spark(128 GB,273 GB/s)和 AMD Ryzen AI Max+ 395“Strix Halo”迷你主机都属于128 GB级别;据 [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/) 报道,最高192 GB的 Ryzen AI Max+ PRO 495 系统处于预订或分批发货状态。2026年10月2日,英伟达将128 GB版 DGX Spark 涨至$6,950,比一年前的$3,999高约74%(PromptQuorum 根据 ServeTheHome 的数字
+- AMD 自家的开发者主机 Ryzen AI Halo(128 GB,Ryzen AI Max+ 395)在2026年6月被报道标价$3,999([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/))。英伟达的 [RTX Spark](https://www.nvidia.com/en-gb/products/rtx-spark/) Windows PC 标称最高128 GB和最高64 GB两种统一内存配
+- 本文是 PromptQuorum 共10部分的 Local AI Trends 2027 系列的第5部分。与之同时到来的其他变化,另见[混合本地-云路由](/zh/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing)、[AI NAS 家庭服务器](/zh/prompt-bites/local-ai-trend-2027-ai-nas-home-server)和[本地智能体AI](/zh/prompt-bites/local-ai-trend-2027-local-agentic-ai)。
+- 如果您需要完全离线加载约1000亿至7000亿参数、32 GB游戏显卡装不下的量化开放权重模型,请使用统一内存桌面工作站。
+- 如果您的模型已经能装进单张高端游戏显卡,请不要选它——传统工作站更简单,尽管RTX 5090的街头价格现已远高于发布时的$1,999建议零售价。
+- 如果需要1万亿参数级模型或大量并发用户,而不只是在一台机器上多一些余量,请改选多GPU服务器机架或租用云容量。
+- **内存容量和价格如今划分了桌面级别。**表中列出的内存、带宽和美国价格来自本文引用的厂商发布、零售列表和媒体报道;Mac Studio 256 GB 的价格(购买两台时每台、配1 TB SSD)和 512 GB 的价格(Macworld 称其为可能的最低价格)来自 Macworld,因为苹果页面上没有标价。价格以美元标示;各地的实际价格可能不同。
+- 价格是带日期的读数(苹果2026年8月25日;The Register 10月2日;Macworld 10月28日;BuySellRAM 12月10-11日;Wccftech 2026年6月),会因卖家和存储容量而异,下单前请查看最新报价。
+- Mac Studio M5 Ultra(96 GB)
+- 96 GB ([PC Watch](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html))
+- Mac Studio M5 Ultra(256 GB)
+- $10,799(Macworld,1 TB SSD)
+- Mac Studio M5 Ultra(512 GB)
+- **最接近前沿的开放模型,恰恰是装不进桌面的那些。**Kimi K3.1 Pro 与 Kimi K3 一样有2.8万亿参数([模型卡](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)),亚马逊的 Ergo 有1.1万亿([模型卡](https://huggingface.co/Amazon-FMR/Ergo)),DeepSeek V4 Pro 有1.6万亿,GLM-5.3 有7530亿([模型卡](https://huggingface.co/zai-org/GLM-5.3)),而 Qwen3.8-27B、Qwen4-35B-A3B、gpt-o
+- 最后一列是 PromptQuorum 的粗略估算:4位权重每个参数约占半个字节,另加上下文缓存所需内存,因此应视为下限,而不是厂商规格。较新的模型有不少已直接以4位格式(MXFP4 或 FP4)发布,下载体积与此接近。Llama 4 仍可下载,Meta 的 [Muse Glimmer](https://huggingface.co/blog/muse-glimmer)(30B稠密,Apache 2.0,2026年8月10日)也属于桌面规模,但 PromptQuorum 在2026年12月22日读取的资料中,没有找到前沿规模的 Meta 开放权重模型。
+- [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- 117B MoE(激活5.1B),Apache 2.0
+- [DeepSeek V4 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- [Mistral Large 3](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- [DeepSeek V4 Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- **Epoch AI 认为,最佳开放权重模型在综合指数上落后封闭前沿约四个月。**在2026年5月29日的分析中,Epoch 测得自2026年1月以来平均差距为4个月,即其 Capabilities Index 上的8分,90%置信区间为7到11分([Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap))。在网络安全任务上,其2026年10月16日的更新显示开放权重模型落后6-7个月,最佳开放模型 GLM-5.3 为160分,领先的封闭模型为171分([Epoch AI](https://epoch.ai/data-insi
+- Epoch 的局限性说明指出,开放权重模型在私有基准上往往表现较差,可能是因为它们更积极地针对公开基准优化,因此其估算可能低估了真实差距。研究者 Sebastian Raschka 在2026年12月3日的文章(12月19日更新)中统计了模型权重发布与同等封闭模型得分之间的天数:发布时 Kimi K3 为95天,Amazon Ergo 为175天,Kimi K3.1 Pro 为64天,到12月19日扩大到109天;他还指出,各实验室可能用私有模型更早达到了这些分数([Raschka](https://sebastianraschka.com/blog/2026/how-far-behind-a
+- 这些差距描述的是最佳开放模型,它们如今是700B以上、桌面装不下的模型。Epoch 公布的数据没有单独列出桌面规模的模型,因此 PromptQuorum 无法给出它们的差距。
+- **是DRAM短缺,而不是需求疲软,把预测变成了涨价。**TrendForce 在2026年9月30日的展望中预计,2026年第四季度传统DRAM合约价格将环比再涨10-15%,NAND 涨15-20%([TrendForce](https://www.trendforce.com/presscenter/news/20260930-13258.html))。其2026年11月27日的展望对更长期更为谨慎:基准情景下,常规型DRAM合约价格涨幅在2027年逐步收窄,这些价格可能在2027年下半年趋于平稳,并从2028年第一季度起在所有类别中下降;悲观情景则是2027年第四季度出现反转([Tre
+- 影响体现在标价上:搭载 M5 Max 的 Mac Studio 起价$2,499,而上一代 Mac Studio 起价为[$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/),The Register 将 DGX Spark 的涨价归因于内存成本。据一份[价格汇总](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)(12月3日更新,并注明亚马逊此后已调价),128 GB 的 St
+- 英伟达 RTX 5090 的建议零售价仍为$1,999,但 [BuySellRAM 的调查](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)显示,2026年12月10-11日零售商报价为$7,099.99,最便宜的全新转售挂牌价为$6,519.91。
+- **这一硬件级别适合认真做本地AI工作的高级用户和小团队,而不是只用聊天助手的普通爱好者。**目标买家已在高端游戏显卡上遇到容量瓶颈:需要加载1000亿参数以上的开放权重模型、用私有数据微调,或为研究和产品开发并行运行多个大型模型。
+- 关于当前单GPU工作站实际能容纳什么、以及这一上限在哪里,请参阅 PromptQuorum 的[本地LLM工作站搭建指南](/zh/local-llms/local-llm-workstation-build)、[本地AI最佳工作站搭建指南](/zh/power-local-llm/best-workstation-build-local-ai-2026)和[本地AI工作站购买指南](/zh/power-local-llm/local-ai-workstation-build-guide)——这三篇都涵盖了这一新品类之上所处的普通游戏GPU层级。
+- **最适合:**在单张游戏显卡装不下的开放权重模型上做本地微调或评测的独立研究者和小型AI团队。
+- **最适合:**出于合规原因,必须将大型模型权重和推理完全保留在本地的注重隐私的工程团队。
+- **最适合:**在决定是否租用专用云GPU之前,用 DeepSeek V4 Flash 或 gpt-oss-120b 等模型做原型验证的开发者。
+- **不适合:**运行较小模型做聊天或编码辅助的普通本地LLM用户——在这一规模上,传统游戏显卡工作站更便宜、更简单。
+- **不适合:**有大量并发用户的生产服务,或需要 Kimi K3.1 Pro、DeepSeek V4 Pro 的用户——这类负载仍需要多GPU服务器或集群。
+- **请把这一桌面级别视为独立的中间一档,而不是两端中任何一端的替代品。**单张高端游戏显卡仍是运行约300亿参数以内模型最便宜的入门方案;多GPU服务器机架仍是为大量用户提供生产推理的正确选择。统一内存桌面设备介于两者之间:仍是一台机器,拥有128至512 GB可寻址内存,但2026年价格已上涨。
+- 即使有512 GB,最大的开放权重前沿模型也装不进一台桌面设备——请参阅[PromptQuorum 对前沿规模开放权重模型的分析](/zh/local-llms/glm-5-2-open-weights-frontier-2026),该文涵盖 GLM-5.3 的前代 GLM-5.2,解释了这一差距为何持续存在。
+- 如果拿不准,请先从传统游戏显卡工作站开始;只有遇到偶尔租用云GPU也无法以足够低成本解决的容量瓶颈时,再转向统一内存桌面设备。
+- 不会。大多数本地LLM用户运行的模型能装进单张高端游戏显卡,在这一范围内传统工作站更简单。只有遇到容量瓶颈时(例如1000亿参数以上的模型),统一内存桌面级别才有意义。
+- 桌面设备是一次性购买,可以把模型和请求保留在本地硬件上,没有按小时计费,前提是您的软件和网络设置不会把数据发送出去。租用云GPU没有前期成本,但按小时计费,且数据会发送给服务商。Mac Studio M5 Ultra 起价$5,499,128 GB DGX Spark 为$6,950,盈亏平衡点取决于您的负载有多稳定。
+- 不是。容量只决定模型能否加载;速度取决于内存带宽和算力。M5 Ultra 标称1.2 TB/s,DGX Spark 为273 GB/s,Ryzen AI Max+ 395 约为256 GB/s,因此同一模型在后两者上的token生成速度通常更慢。混合专家(MoE)模型每个token只读取激活参数,所以比其总规模所暗示的更快。
+- 不是。苹果(Mac Studio M5 Ultra)、NVIDIA(DGX Spark 及合作伙伴的 GB10 系统)和 AMD(Ryzen AI Max+ 395 与 495 迷你PC)都在出货统一内存桌面设备。它们的内存容量、带宽和价格各不相同,所以请比较具体配置,而不是比较类别。
+- 前沿模型论坛(Frontier Model Forum)把前沿AI描述为构成当前最先进水平的通用模型,这一集合会随该领域的进展而变化([Frontier Model Forum](https://www.frontiermodelforum.org/about-us))。因此,前沿级开放权重模型就是最接近最佳封闭模型的开放模型,Epoch AI 以月数来衡量这一距离。这个词没有固定的参数量标准。
+- 512 GB 的 Mac Studio 能运行 GLM-5.3、DeepSeek V4 Pro 或 Kimi K3.1 Pro 吗?
+- 只能运行 GLM-5.3(或7630亿参数的 DeepSeek V4.1 Flash),而且很勉强。据 Macworld 2026年10月28日报道,512 GB 配置起价至少$22,299。按 PromptQuorum 的粗略计算,7530亿参数模型的4位权重约占380 GB,留给上下文缓存的空间有限。DeepSeek V4 Pro(1.6万亿参数)、Amazon Ergo(1.1万亿)和 Kimi K3.1 Pro(2.8万亿)大得多,需要多GPU服务器或集群。如此重度的量化还可能降低质量。
+- 苹果表示,最多四台 Mac Studio 可通过 Thunderbolt 5 和 RDMA 组成集群,并称四台集群的AI推理速度最高可达3倍。英伟达表示,两台64 GB的 DGX Spark 可组成集群,支持最多2000亿参数的模型,在其自己的 Qwen3.8-27B 测试中性能最高为1.7倍。这两个都是厂商数据,PromptQuorum 没有测量过。
+- 价格在2026年上涨。TrendForce 在11月27日的基准情景中预计,常规型DRAM合约价格涨幅将在2027年收窄,并从2028年第一季度起下降,悲观情景则是2027年第四季度出现反转,因此在 PromptQuorum 看来,等待是一场赌博,而不是计划。如果偶尔租用云GPU就够用,租用可以避开内存价格的高峰;如果必须只在本地处理,请在下单前查看各厂商的最新报价。
+- [苹果新闻室:搭载 M5 Max 和 M5 Ultra 的 Mac Studio](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - 内存选项、带宽、起售价、集群说明;2026年12月22日读取
+- [Macworld:512 GB 的 Mac Studio 开始发货](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - 256 GB 和 512 GB 价格,2026年10月28日
+- [PC Watch:Mac Studio M5 Ultra 评论文章](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) - 列出 M5 Ultra 的96 GB、256 GB 和 512 GB 配置(日文),2026年12月7日
+- [The Register:Nvidia 推出$4,999的 DGX Spark](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)和 [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/?type=News) -
+- [英伟达博客:DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - 1000亿参数上限和双机集群说明,2026年10月2日
+- [TrendForce:2026年第四季度内存合约价格展望](https://www.trendforce.com/presscenter/news/20260930-13258.html)和[2026年11月27日展望](https://trendforce.com/presscenter/news/20261127-13327.html) - DRAM 和 NAND 预测
+- [Epoch AI:开放模型落后封闭模型4个月](https://epoch.ai/data-insights/open-closed-eci-gap)和[网络安全更新](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - 开放与封闭模型的能力差距
+- [Sebastian Raschka:开放权重模型落后多远?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - 以天计的发布滞后,2026年12月3日,12月19日更新
+- [Frontier Model Forum:About us](https://www.frontiermodelforum.org/about-us) - 前沿AI的定义
+- [ComputingForGeeks:Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)、[Wccftech:Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)和 [BuySellRAM:RTX 5090 报价](https://www.buysellram.com/blog/nvi
+- Industry Trends & Predictions
+- /images/local-ai-trend-2027-frontier-desktop-ai-overview-hero-es.webp
+- Tendencias de IA local 2027, parte 5 de 10: la potencia de cómputo de frontera llega al escritorio
+- IA de vanguardia en el escritorio (2027) | Prompt Bites
+- Mac Studio M5 Ultra, DGX Spark y Strix Halo ya se venden, pero la memoria cuesta más. Qué modelos abiertos de vanguardia caben en un escritorio.
+- Mac Studio M5 Ultra (up to 512 GB)
+- Usuarios avanzados y equipos pequeños que evalúan una inversión en hardware de IA local de gama alta
+- local-ai-trend-cloud-subsidy-collapse
+- local-ai-trend-2027-ai-pc-npu-normalization
+- local-ai-trend-small-language-models
+- local-ai-trend-2027-private-rag
+- local-ai-trend-2027-hybrid-local-cloud-routing
+- local-ai-trend-2027-ai-nas-home-server
+- local-ai-trend-2027-local-agentic-ai
+- local-ai-trend-2027-data-sovereignty-compliance
+- local-ai-trend-2027-no-code-fine-tuning
+- <strong>Se vende hardware de IA de escritorio con hasta 512 GB de memoria unificada, pero la escasez de DRAM lo encareció.</strong> Macworld informó (28 de octubre de 2026) de que el Mac Studio M5 Ultra de 512 GB cuesta al menos $22.299; los mayores modelos abiertos necesitan servidor.
+- ¿Qué puede ejecutar realmente una estación de trabajo de IA de escritorio en 2027?
+- Ya existen equipos de escritorio con 128 a 512 GB de memoria unificada: el Mac Studio de Apple con M5 Ultra (hasta 512 GB), la DGX Spark de NVIDIA (128 GB, o 64 GB a través de socios) y los sistemas AMD Ryzen AI Max+. Ejecutan con holgura modelos abiertos de tamaño medio, y los más grandes solo con 
+- El hardware llegó: el Mac Studio M5 Ultra ofrece hasta 512 GB de memoria unificada a 1,2 TB/s, y Macworld informó el 28 de octubre de 2026 de que la configuración de 512 GB cuesta al menos $22.299
+- Los precios subieron: la DGX Spark de 128 GB pasó a $6.950 el 2 de octubre de 2026; en su escenario base del 27 de noviembre, TrendForce espera que las subidas de los precios de contrato de la DRAM convencional se moderen durante 2027 y que los precios bajen desde el primer trimestre de 2028
+- Qué cabe (estimación de PromptQuorum): caben Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b y DeepSeek V4 Flash; GLM-5.3 está al límite en 512 GB; DeepSeek V4 Pro, Amazon Ergo y Kimi K3.1 Pro necesitan un clúster de servidores
+- No sustituye a un rack de servidores multi-GPU, que, en opinión de PromptQuorum, sigue ganando en rendimiento para cargas de producción con muchos usuarios simultáneos
+- El nivel de escritorio pronosticado es real: el Mac Studio de Apple con M5 Ultra (anunciado el 25 de agosto de 2026) llega a 512 GB de memoria unificada a 1,2 TB/s, y Macworld informó el 28 de octubre de 2026 de que la configuración de 512 GB cuesta al menos $22.299
+- Los precios subieron en lugar de bajar: NVIDIA subió la DGX Spark de 128 GB a $6.950 el 2 de octubre de 2026, cerca de un 74 % más que los $3.999 de un año antes (cálculo de PromptQuorum a partir de las cifras de ServeTheHome); en su escenario base del 27 de noviembre, TrendForce prevé que las subid
+- Qué cabe (estimación de PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b y DeepSeek V4 Flash se ejecutan en equipos desde una sola GPU de 32 GB hasta 256 GB; GLM-5.3 (753 mil millones de parámetros) está al límite en 512 GB; DeepSeek V4 Pro (1,6 billones), Amazon Ergo (1,1 billones) y Kimi K3
+- Epoch AI midió en mayo de 2026 que los mejores modelos de pesos abiertos iban unos cuatro meses por detrás de los modelos cerrados de vanguardia en su índice general, y en octubre de 6 a 7 meses en tareas de ciberseguridad; Epoch advierte de que su estimación puede subestimar la brecha real. Esos mo
+- Esta es la parte 5 de la serie de 10 partes Tendencias de IA local 2027: véanse también el enrutamiento híbrido local-nube, los servidores NAS domésticos con IA y la IA agéntica local para otros cambios relacionados
+- En 2026 existen equipos de escritorio con hasta 512 GB de memoria unificada, pero la escasez de memoria los encareció y los mayores modelos abiertos de vanguardia siguen sin caber en uno solo.
+- En palabras sencillas: los grandes ordenadores de escritorio para IA ya llegaron, cuestan más de lo esperado y ejecutan buenos modelos abiertos de tamaño medio, pero no los más grandes.
+- ¿Qué ha salido realmente en hardware de IA de escritorio?
+- **La memoria unificada es ahora el nivel de IA de escritorio, y tres fabricantes la ofrecen.** Apple anunció el Mac Studio con M5 Max y M5 Ultra el 25 de agosto de 2026, y empezó a entregarse el 22 de septiembre. El M5 Ultra ofrece hasta 512 GB de memoria unificada a 1,2 TB/s y partía de $5.499 (Esp
+- Apple también afirma que hasta cuatro Mac Studio pueden agruparse en clúster mediante Thunderbolt 5 con RDMA, y asegura que un clúster de cuatro equipos ofrece una inferencia de IA hasta 3 veces más rápida. Es una cifra de Apple que PromptQuorum no ha medido.
+- La DGX Spark de NVIDIA (128 GB, 273 GB/s) y los miniPC AMD Ryzen AI Max+ 395 «Strix Halo» se sitúan en la clase de 128 GB, y según [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), los sistemas Ryzen AI Max+ PRO 495 de hasta 192 GB estaban en preventa o se enviaban por lot
+- La caja para desarrolladores Ryzen AI Halo de AMD (128 GB, Ryzen AI Max+ 395) se publicó con un precio de lista de $3.999 en junio de 2026 ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). Los PC con Windows [RTX Spark](htt
+- Esta es la parte 5 de la serie de 10 partes Tendencias de IA local 2027 de PromptQuorum. Ver también [el enrutamiento híbrido local-nube](/es/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [los servidores NAS domésticos con IA](/es/prompt-bites/local-ai-trend-2027-ai-nas-home-server) 
+- Usa una estación de escritorio con memoria unificada si necesitas cargar modelos abiertos cuantizados de unos 100 a 700 mil millones de parámetros que una GPU gaming de 32 GB no puede alojar, totalmente sin conexión.
+- Evítala si tus modelos ya caben en una sola GPU gaming de gama alta: una estación convencional es más sencilla, aunque los precios de calle de la RTX 5090 están ahora muy por encima de su PVP de lanzamiento de $1.999.
+- Elige en su lugar un rack de servidores multi-GPU o capacidad en la nube alquilada para modelos de 1 billón de parámetros o muchos usuarios simultáneos, y no solo más margen en una máquina.
+- ¿Qué equipos de IA de escritorio existen ahora y cuánto cuestan?
+- **La capacidad de memoria y el precio separan ahora los niveles de escritorio.** La tabla muestra memoria, ancho de banda y precios en EE. UU. tomados de los anuncios de los fabricantes, los listados de tiendas y los medios citados en esta página; el precio del Mac Studio de 256 GB (por unidad con S
+- Los precios son lecturas con fecha (Apple, 25 de agosto de 2026; The Register, 2 de octubre; Macworld, 28 de octubre; BuySellRAM, 10-11 de diciembre; Wccftech, junio de 2026) y varían según el vendedor y el almacenamiento, así que comprueba el listado actual antes de pedir.
+- Desde $2.499 (ES: desde 3.029 €)
+- Mac Studio M5 Ultra (96 GB)
+- 96 GB ([PC Watch](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html))
+- Desde $5.499 (ES: desde 6.649 €)
+- Mac Studio M5 Ultra (256 GB)
+- $10.799 (Macworld, SSD de 1 TB)
+- Mac Studio M5 Ultra (512 GB)
+- PVP $1.999; pedido $6.500-7.100
+- ¿Qué modelos abiertos de vanguardia caben en un escritorio?
+- **Los modelos abiertos más cercanos a la vanguardia son justo los que no caben.** Kimi K3.1 Pro tiene 2,8 billones de parámetros, igual que Kimi K3 ([ficha del modelo](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Ergo de Amazon 1,1 billones ([ficha del modelo](https://huggingface.co/Amazon-FMR
+- La última columna es una estimación aproximada de PromptQuorum: los pesos de 4 bits ocupan cerca de medio byte por parámetro, más memoria para la caché de contexto, así que es un límite inferior y no una especificación del fabricante. Varios lanzamientos recientes ya se distribuyen en formatos de 4 
+- [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- ~14 GB: una GPU de 32 GB o un Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B activos), Apache 2.0
+- ~29 GB: equipos de 48 GB o más
+- [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- 117B MoE (5,1B activos), Apache 2.0
+- Cabe en una GPU de 80 GB: 96 GB o más
+- [DeepSeek V4 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+- ~142 GB: equipos de 192-256 GB
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: Mac de 512 GB, poco margen
+- [Mistral Large 3](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- 675B (41B activos), Apache 2.0
+- ~340 GB: solo Mac de 512 GB
+- [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- ~380 GB: Mac de 512 GB, poco margen
+- [DeepSeek V4 Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1,1T (55B activos), licencia Ergo
+- 626 GB en 4 bits: solo servidor
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- 2,8T (104B activos), licencia Kimi
+- ¿Cuánto se quedan atrás los pesos abiertos frente a los modelos cerrados?
+- **Epoch AI sitúa a los mejores modelos de pesos abiertos unos cuatro meses por detrás de la vanguardia cerrada en su índice general.** En un análisis del 29 de mayo de 2026, Epoch midió desde enero de 2026 una brecha media de 4 meses, u 8 puntos en su Capabilities Index, con un intervalo de confianz
+- La nota de limitaciones de Epoch indica que los modelos de pesos abiertos tienden a rendir peor en benchmarks privados, posiblemente porque optimizan con más agresividad los públicos, así que su estimación puede subestimar la brecha real. El investigador Sebastian Raschka contó, en una entrada del 3
+- Estas brechas describen a los mejores modelos abiertos, que hoy son modelos de más de 700B que no caben en un escritorio. Las cifras publicadas por Epoch no desglosan los modelos de tamaño de escritorio, así que PromptQuorum no puede dar una brecha para ellos.
+- ¿Por qué se encareció el hardware de IA de escritorio?
+- **Una escasez de DRAM, y no una demanda débil, convirtió la previsión en una subida de precios.** En su perspectiva del 30 de septiembre de 2026, TrendForce esperaba que los precios de contrato de la DRAM convencional subieran otro 10-15 % trimestral en el cuarto trimestre de 2026 y los de NAND un 1
+- Los efectos se ven en los precios de lista: el Mac Studio con M5 Max parte de $2.499 donde el anterior Mac Studio partía de [$1.999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/), y The Register atribuye la subida de la DGX Spark al coste de la memo
+- El PVP de la RTX 5090 de NVIDIA sigue siendo $1.999, pero una [encuesta de BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) sobre precios pedidos el 10 y 11 de diciembre de 2026 encontró tiendas que pedían $7.099,99 y la oferta de reventa nueva más barata a $6.519,91.
+- ¿Para quién importa de verdad la potencia de cálculo de vanguardia en el escritorio?
+- **Este nivel de hardware importa a usuarios avanzados y equipos pequeños que hacen trabajo serio de IA local, no al aficionado medio que usa un asistente de chat.** El comprador relevante ya choca con un muro de capacidad en una GPU gaming de gama alta: necesita cargar un modelo abierto de más de 10
+- Para saber qué cabe realmente hoy en una estación de trabajo de una sola GPU y dónde se encuentra ese límite, consulta la [guía de construcción de estación de trabajo LLM local](/es/local-llms/local-llm-workstation-build), la [guía de las mejores estaciones de trabajo para IA local](/es/power-local-
+- **Ideal para:** investigadores independientes y equipos pequeños de IA que hacen ajuste fino o evaluación local de modelos abiertos demasiado grandes para una sola GPU gaming.
+- **Ideal para:** equipos de ingeniería centrados en la privacidad que deben mantener los pesos y la inferencia de un modelo grande totalmente en local por motivos de cumplimiento.
+- **Ideal para:** desarrolladores que prototipan con un modelo como DeepSeek V4 Flash o gpt-oss-120b antes de decidir si alquilar capacidad dedicada de GPU en la nube.
+- **No es para:** usuarios ocasionales de LLM locales que ejecutan modelos pequeños para chat o ayuda con código: una estación con GPU gaming es más barata y sencilla a esa escala.
+- **No es para:** servicios de producción con muchos usuarios simultáneos, ni para quien necesite Kimi K3.1 Pro o DeepSeek V4 Pro: esa carga sigue requiriendo un servidor multi-GPU o un clúster.
+- ¿Cómo encaja esto entre una GPU gaming y un rack de servidores?
+- **Considera este nivel de escritorio como un peldaño intermedio propio, no como un sustituto de ninguno de los extremos.** Una sola GPU gaming de gama alta sigue siendo la entrada más barata para modelos de hasta unos 30 mil millones de parámetros. Un rack de servidores multi-GPU sigue siendo la opc
+- Incluso con 512 GB, los mayores modelos abiertos de vanguardia no caben en un solo escritorio; consulta el [análisis de PromptQuorum sobre modelos abiertos de escala de vanguardia](/es/local-llms/glm-5-2-open-weights-frontier-2026), que trata GLM-5.2, el predecesor de GLM-5.3, para entender por qué 
+- Modelos de hasta ~30B en una GPU
+- RTX 5090: PVP $1.999, calle más alto
+- Escritorio de memoria unificada
+- 100B–700B cuantizados, sin conexión
+- $2.499 a $22.299+ (precios en EE. UU.)
+- Rack de servidores multi-GPU
+- Inferencia en producción, modelos 1T+
+- Coste de capital y operación de servidor
+- Si dudas, empieza con una estación convencional con GPU gaming y pasa a un escritorio de memoria unificada solo cuando choques con un muro de capacidad que el alquiler ocasional de GPU en la nube no resuelva lo bastante barato para tu carga de trabajo.
+- ¿Esto sustituirá a la estación con GPU gaming para la mayoría de los usuarios de LLM locales?
+- No. La mayoría de los usuarios de LLM locales ejecutan modelos que caben en una sola GPU gaming de gama alta, y una estación convencional es más sencilla en ese rango. El nivel de escritorio de memoria unificada solo importa cuando chocas con un muro de capacidad, por ejemplo con un modelo de más de
+- ¿En qué se diferencia un escritorio de memoria unificada de alquilar una GPU en la nube?
+- Un escritorio es una compra única que puede mantener los modelos y las solicitudes en hardware local, sin facturación por hora, siempre que tu software y tu configuración de red no envíen datos al exterior. Una GPU en la nube alquilada no tiene coste inicial, pero se factura por hora y envía los dat
+- ¿Más memoria significa siempre mejor rendimiento?
+- No. La capacidad solo decide si un modelo se carga; la velocidad depende del ancho de banda de memoria y de la potencia de cálculo. El M5 Ultra tiene 1,2 TB/s, la DGX Spark 273 GB/s y el Ryzen AI Max+ 395 unos 256 GB/s, por lo que la generación de tokens suele ser más lenta en estos dos últimos con 
+- ¿Esta tendencia es específica de un solo fabricante de hardware?
+- No. Apple (Mac Studio M5 Ultra), NVIDIA (DGX Spark y sistemas GB10 de socios) y AMD (miniPC Ryzen AI Max+ 395 y 495) venden escritorios de memoria unificada. Sus capacidades, anchos de banda y precios difieren, así que compara la configuración concreta, no la categoría.
+- ¿Qué significa clase de vanguardia (frontier)?
+- El Frontier Model Forum describe la IA de vanguardia como los modelos de propósito general que constituyen el estado del arte, un conjunto que cambia a medida que avanza el campo ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Los modelos abiertos de clase de vanguardia son, p
+- ¿Puede un Mac Studio de 512 GB ejecutar GLM-5.3, DeepSeek V4 Pro o Kimi K3.1 Pro?
+- Solo GLM-5.3 (o DeepSeek V4.1 Flash, de 763B), y por poco. La configuración de 512 GB cuesta al menos $22.299 según Macworld el 28 de octubre de 2026. Según el cálculo aproximado de PromptQuorum, los pesos de 4 bits de un modelo de 753 mil millones de parámetros ocupan unos 380 GB, lo que deja poco 
+- ¿Se pueden combinar varios equipos de escritorio para ejecutar modelos más grandes?
+- Apple afirma que hasta cuatro Mac Studio pueden agruparse en clúster mediante Thunderbolt 5 con RDMA y asegura una inferencia de IA hasta 3 veces más rápida con cuatro equipos. NVIDIA afirma que dos DGX Spark de 64 GB pueden agruparse para admitir modelos de hasta 200.000 millones de parámetros, con
+- ¿Debo comprar ahora o esperar a que bajen los precios?
+- Los precios subieron en 2026. En su escenario base del 27 de noviembre, TrendForce prevé que las subidas de los precios de contrato de la DRAM convencional se moderen en 2027 y que los precios bajen desde el primer trimestre de 2028, y en su escenario pesimista habría un giro en el cuarto trimestre 
+- [Apple Newsroom: Mac Studio con M5 Max y M5 Ultra](https://www.apple.com/es/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - opciones de memoria, ancho de banda, precios de partida, cifra de clúster; leído el 22 de diciembre de 2026
+- [Macworld: el Mac Studio de 512 GB ya se entrega](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - precios de 256 GB y 512 GB, 28 de octubre de 2026
+- [PC Watch: reseña del Mac Studio M5 Ultra](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) - indica configuraciones M5 Ultra de 96, 256 y 512 GB (en japonés), 7 de diciembre de 2026
+- [The Register: Nvidia presenta la DGX Spark de $4.999](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) y [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases
+- [Blog de NVIDIA: DGX Spark de 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - límite de 100.000 millones de parámetros y clúster de dos unidades, 2 de octubre de 2026
+- [TrendForce: perspectiva de precios de contrato de memoria 4T26](https://www.trendforce.com/presscenter/news/20260930-13258.html) y [perspectiva del 27 de noviembre de 2026](https://trendforce.com/presscenter/news/20261127-13327.html) - previsiones de DRAM y NAND
+- [Epoch AI: los modelos abiertos van 4 meses por detrás de los cerrados](https://epoch.ai/data-insights/open-closed-eci-gap) y [actualización de ciberseguridad](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - brecha de capacidad entre modelos abiertos y cerrados
+- [Sebastian Raschka: ¿Cuánto van por detrás los modelos de pesos abiertos?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - retraso de lanzamiento en días, 3 de diciembre de 2026, actualizado el 19 de diciembre
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - definición de IA de vanguardia
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) y [BuySellRAM: precios pedidos de la RTX 5090](https://www
+- Industry Trends & Predictions
+- /images/local-ai-trend-2027-frontier-desktop-ai-overview-hero-pt.webp
+- Tendências de IA local 2027, parte 5 de 10: computação de nível de fronteira chega ao desktop
+- IA de ponta no desktop (2027): o que cabe | Prompt Bites
+- Mac Studio M5 Ultra, DGX Spark e Strix Halo já são vendidos, mas a memória ficou mais cara. Quais modelos abertos de ponta cabem em um desktop?
+- Mac Studio M5 Ultra (up to 512 GB)
+- Usuários avançados e equipes pequenas avaliando um investimento em hardware de IA local de alto desempenho
+- local-ai-trend-cloud-subsidy-collapse
+- local-ai-trend-2027-ai-pc-npu-normalization
+- local-ai-trend-small-language-models
+- local-ai-trend-2027-private-rag
+- local-ai-trend-2027-hybrid-local-cloud-routing
+- local-ai-trend-2027-ai-nas-home-server
+- local-ai-trend-2027-local-agentic-ai
+- local-ai-trend-2027-data-sovereignty-compliance
+- local-ai-trend-2027-no-code-fine-tuning
+- <strong>Já há hardware de IA para desktop com até 512 GB de memória unificada, mas a escassez de DRAM o encareceu.</strong> Macworld informou (28 de outubro de 2026) que o Mac Studio M5 Ultra de 512 GB custa no mínimo US$ 22.299; os maiores modelos abertos exigem servidor.
+- O que uma estação de trabalho de IA de desktop realmente consegue rodar em 2027?
+- Já existem máquinas de desktop com 128 a 512 GB de memória unificada: o Mac Studio da Apple com M5 Ultra (até 512 GB), o DGX Spark da NVIDIA (128 GB, ou 64 GB por parceiros) e sistemas AMD Ryzen AI Max+. Eles rodam com folga modelos abertos de porte médio, e os maiores só com quantização pesada ou n
+- O hardware chegou: o Mac Studio M5 Ultra oferece até 512 GB de memória unificada a 1,2 TB/s, e a Macworld informou em 28 de outubro de 2026 que a configuração de 512 GB custa no mínimo US$ 22.299
+- Os preços subiram: o DGX Spark de 128 GB foi para US$ 6.950 em 2 de outubro de 2026; no cenário-base de 27 de novembro, a TrendForce espera que os aumentos dos preços de contrato da DRAM convencional diminuam ao longo de 2027 e que os preços caiam a partir do primeiro trimestre de 2028
+- O que cabe (estimativa da PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b e DeepSeek V4 Flash cabem; o GLM-5.3 fica no limite em 512 GB; DeepSeek V4 Pro, Amazon Ergo e Kimi K3.1 Pro exigem um cluster de servidores
+- Não substitui um rack de servidores multi-GPU, que, na avaliação da PromptQuorum, continua vencendo em vazão para cargas de produção com muitos usuários simultâneos
+- O nível de desktop previsto é real: o Mac Studio da Apple com M5 Ultra (anunciado em 25 de agosto de 2026) chega a 512 GB de memória unificada a 1,2 TB/s, e a Macworld informou em 28 de outubro de 2026 que a configuração de 512 GB custa no mínimo US$ 22.299
+- Os preços subiram em vez de cair: a NVIDIA elevou o DGX Spark de 128 GB para US$ 6.950 em 2 de outubro de 2026, cerca de 74% acima dos US$ 3.999 de um ano antes (cálculo da PromptQuorum a partir dos números do ServeTheHome); no cenário-base de 27 de novembro, a TrendForce prevê que os aumentos dos p
+- O que cabe (estimativa da PromptQuorum): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b e DeepSeek V4 Flash rodam em máquinas de uma única GPU de 32 GB até 256 GB; o GLM-5.3 (753 bilhões de parâmetros) fica no limite em 512 GB; DeepSeek V4 Pro (1,6 trilhão), Amazon Ergo (1,1 trilhão) e Kimi K3.1 Pro (2,8 
+- A Epoch AI mediu em maio de 2026 que os melhores modelos de pesos abertos ficavam cerca de quatro meses atrás dos modelos fechados de ponta em seu índice geral, e em outubro de 6 a 7 meses em tarefas de cibersegurança; a Epoch diz que a estimativa pode subestimar a diferença real. Esses modelos líde
+- Esta é a parte 5 da série de 10 partes Tendências de IA local 2027: veja também o roteamento híbrido local-nuvem, os servidores NAS domésticos com IA e a IA agêntica local para outras mudanças relacionadas
+- Em 2026 existem desktops com até 512 GB de memória unificada, mas a escassez de memória os encareceu e os maiores modelos abertos de ponta continuam não cabendo em um único deles.
+- Em termos simples: os grandes computadores de desktop para IA chegaram, custam mais do que o esperado e rodam bons modelos abertos de porte médio, mas não os maiores.
+- O que realmente foi lançado em hardware de IA para desktop?
+- **A memória unificada agora é o nível de IA para desktop, e três fabricantes a oferecem.** A Apple anunciou o Mac Studio com M5 Max e M5 Ultra em 25 de agosto de 2026, e as entregas começaram em 22 de setembro. O M5 Ultra oferece até 512 GB de memória unificada a 1,2 TB/s e partia de US$ 5.499; o M5
+- A Apple também afirma que até quatro Mac Studio podem ser agrupados em cluster por Thunderbolt 5 com RDMA, e diz que um cluster de quatro máquinas entrega inferência de IA até 3 vezes mais rápida. É um número da própria Apple, que a PromptQuorum não mediu.
+- O DGX Spark da NVIDIA (128 GB, 273 GB/s) e os mini PCs AMD Ryzen AI Max+ 395 \"Strix Halo\" ficam na classe de 128 GB, e sistemas Ryzen AI Max+ PRO 495 de até 192 GB estavam em pré-venda ou chegavam em lotes, segundo o [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/). Em 2
+- A caixa para desenvolvedores Ryzen AI Halo da AMD (128 GB, Ryzen AI Max+ 395) foi noticiada com preço de tabela de US$ 3.999 em junho de 2026 ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). Os PCs Windows [RTX Spark](http
+- Esta é a parte 5 da série de 10 partes Tendências de IA local 2027 da PromptQuorum. Veja também [o roteamento híbrido local-nuvem](/pt/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [os servidores NAS domésticos com IA](/pt/prompt-bites/local-ai-trend-2027-ai-nas-home-server) e [a IA 
+- Use uma estação de trabalho desktop com memória unificada se você precisa carregar modelos abertos quantizados de cerca de 100 a 700 bilhões de parâmetros que uma placa de vídeo gamer de 32 GB não comporta, totalmente offline.
+- Evite-a se seus modelos já cabem em uma única placa de vídeo gamer de ponta: uma estação convencional é mais simples, embora os preços de rua da RTX 5090 estejam hoje muito acima do preço sugerido de lançamento de US$ 1.999.
+- Escolha, em vez disso, um rack de servidores multi-GPU ou capacidade de nuvem alugada para modelos de 1 trilhão de parâmetros ou muitos usuários simultâneos, e não apenas mais folga em uma máquina.
+- Quais máquinas de IA para desktop existem agora e quanto custam?
+- **A capacidade de memória e o preço agora separam os níveis de desktop.** A tabela mostra memória, largura de banda e preços nos EUA tirados dos anúncios dos fabricantes, das listagens de lojas e da imprensa citados nesta página; o preço do Mac Studio de 256 GB (por unidade com SSD de 1 TB, na compr
+- Os preços são leituras datadas (Apple, 25 de agosto de 2026; The Register, 2 de outubro; Macworld, 28 de outubro; BuySellRAM, 10 e 11 de dezembro; Wccftech, junho de 2026) e variam conforme o vendedor e o armazenamento; confira a listagem atual antes de comprar.
+- A partir de US$ 2.499 (BR: R$ 30.999, Hardware.com.br)
+- Mac Studio M5 Ultra (96 GB)
+- 96 GB ([PC Watch](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html))
+- A partir de US$ 5.499 (BR: R$ 69.999, Hardware.com.br)
+- Mac Studio M5 Ultra (256 GB)
+- US$ 10.799 (Macworld, SSD de 1 TB)
+- Mac Studio M5 Ultra (512 GB)
+- A partir de US$ 22.299 (Macworld)
+- Mini PC Ryzen AI Max+ 395
+- Preço sugerido US$ 1.999; pedido US$ 6.500-7.100
+- Quais modelos abertos de ponta cabem em um desktop?
+- **Os modelos abertos mais próximos da fronteira são justamente os que não cabem.** O Kimi K3.1 Pro tem 2,8 trilhões de parâmetros, como o Kimi K3 ([ficha do modelo](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), o Ergo da Amazon tem 1,1 trilhão ([ficha do modelo](https://huggingface.co/Amazon-FM
+- A última coluna é uma estimativa aproximada da PromptQuorum: pesos de 4 bits ocupam cerca de meio byte por parâmetro, mais memória para o cache de contexto, então é um limite inferior e não uma especificação do fabricante. Vários lançamentos recentes já saem em formatos de 4 bits (MXFP4 ou FP4), e o
+- Encaixe no desktop (est.)
+- [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- Encaixe no desktop (est.)
+- ~14 GB: uma GPU de 32 GB ou um Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B ativos), Apache 2.0
+- Encaixe no desktop (est.)
+- ~29 GB: máquinas de 48 GB ou mais
+- [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- 117B MoE (5,1B ativos), Apache 2.0
+- Encaixe no desktop (est.)
+- Cabe numa GPU de 80 GB: 96 GB ou mais
+- [DeepSeek V4 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+- Encaixe no desktop (est.)
+- ~142 GB: máquinas de 192-256 GB
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- Encaixe no desktop (est.)
+- ~380 GB: Mac de 512 GB, pouca folga
+- [Mistral Large 3](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- 675B (41B ativos), Apache 2.0
+- Encaixe no desktop (est.)
+- ~340 GB: só Mac de 512 GB
+- [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- Encaixe no desktop (est.)
+- ~380 GB: Mac de 512 GB, pouca folga
+- [DeepSeek V4 Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- Encaixe no desktop (est.)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1,1T (55B ativos), licença Ergo
+- Encaixe no desktop (est.)
+- 626 GB em 4 bits: só servidor
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- 2,8T (104B ativos), licença Kimi
+- Encaixe no desktop (est.)
+- Quanto os pesos abertos ficam atrás dos modelos fechados de ponta?
+- **A Epoch AI coloca os melhores modelos de pesos abertos cerca de quatro meses atrás da fronteira fechada em seu índice geral.** Em uma análise de 29 de maio de 2026, a Epoch mediu, desde janeiro de 2026, uma diferença média de 4 meses, ou 8 pontos em seu Capabilities Index, com intervalo de confian
+- A nota de limitações da Epoch diz que modelos de pesos abertos tendem a ir pior em benchmarks privados, possivelmente porque otimizam com mais agressividade os públicos, de modo que a estimativa pode subestimar a diferença real. O pesquisador Sebastian Raschka contou, em um texto de 3 de dezembro de
+- Essas diferenças descrevem os melhores modelos abertos, que hoje são modelos de mais de 700B que não cabem em um desktop. Os números publicados pela Epoch não separam modelos de porte de desktop, então a PromptQuorum não pode dar uma diferença para eles.
+- Por que o hardware de IA para desktop ficou mais caro?
+- **Uma escassez de DRAM, e não demanda fraca, transformou a previsão em aumento de preço.** Na perspectiva de 30 de setembro de 2026, a TrendForce esperava que os preços de contrato da DRAM convencional subissem mais 10-15% sobre o trimestre anterior no quarto trimestre de 2026 e os de NAND 15-20% ([
+- Os efeitos aparecem nos preços de tabela: o Mac Studio com M5 Max parte de US$ 2.499, onde o Mac Studio anterior partia de [US$ 1.999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/), e o The Register atribui o aumento do DGX Spark ao custo da memória
+- O preço sugerido da RTX 5090 da NVIDIA continua US$ 1.999, mas uma [pesquisa da BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) de preços pedidos em 10 e 11 de dezembro de 2026 encontrou varejistas pedindo US$ 7.099,99 e a oferta nova de revenda mais barata a US$ 6.51
+- Para quem a computação de ponta no desktop realmente importa?
+- **Este nível de hardware importa para usuários avançados e equipes pequenas que fazem trabalho sério de IA local, não para o entusiasta comum que usa um assistente de chat.** O comprador relevante já bate em um limite rígido de capacidade em uma placa de vídeo gamer de ponta: precisa carregar um mod
+- Para saber o que realmente cabe hoje em uma estação de trabalho de GPU única e onde fica esse teto, veja o [guia de montagem de estação de trabalho para LLM local](/pt/local-llms/local-llm-workstation-build), o [guia das melhores montagens de estação de trabalho para IA local](/pt/power-local-llm/be
+- **Ideal para:** pesquisadores independentes e equipes pequenas de IA que fazem ajuste fino ou avaliação local de modelos abertos grandes demais para uma única placa de vídeo gamer.
+- **Ideal para:** equipes de engenharia focadas em privacidade que precisam manter pesos e inferência de um modelo grande totalmente no ambiente local por motivos de conformidade.
+- **Ideal para:** desenvolvedores que prototipam com um modelo como DeepSeek V4 Flash ou gpt-oss-120b antes de decidir se vão alugar capacidade dedicada de GPU na nuvem.
+- **Não é para:** usuários casuais de LLMs locais que rodam modelos menores para chat ou apoio ao código: uma estação com placa de vídeo gamer é mais barata e simples nessa escala.
+- **Não é para:** serviços de produção com muitos usuários simultâneos, nem para quem precisa do Kimi K3.1 Pro ou do DeepSeek V4 Pro: essa carga ainda exige um servidor multi-GPU ou cluster.
+- Como isso se encaixa entre uma placa de vídeo gamer e um rack de servidores?
+- **Trate este nível de desktop como um degrau intermediário distinto, e não como substituto de nenhuma das pontas.** Uma única placa de vídeo gamer de ponta continua sendo a entrada mais barata para modelos de até cerca de 30 bilhões de parâmetros. Um rack de servidores multi-GPU continua sendo a esc
+- Mesmo com 512 GB, os maiores modelos abertos de ponta não cabem em um único desktop - veja a [análise da PromptQuorum sobre modelos abertos em escala de ponta](/pt/local-llms/glm-5-2-open-weights-frontier-2026), que trata do GLM-5.2, antecessor do GLM-5.3, e explica por que essa lacuna persiste.
+- Modelos de até ~30B em uma GPU
+- RTX 5090: sugerido US$ 1.999, rua mais alto
+- Desktop de memória unificada
+- 100B–700B quantizados, offline
+- US$ 2.499 a US$ 22.299+ (preços nos EUA)
+- Rack de servidores multi-GPU
+- Inferência em produção, modelos 1T+
+- Custo de capital e operação de servidor
+- Na dúvida, comece com uma estação convencional com placa de vídeo gamer e só passe para um desktop de memória unificada quando bater em um limite de capacidade que o aluguel ocasional de GPU na nuvem não resolva de forma barata o suficiente para sua carga de trabalho.
+- Isso vai substituir a estação com placa de vídeo gamer para a maioria dos usuários de LLM locais?
+- Não. A maioria dos usuários de LLM locais roda modelos que cabem em uma única placa de vídeo gamer de ponta, e uma estação convencional é mais simples nessa faixa. O nível de desktop de memória unificada só importa quando você bate em um limite de capacidade, por exemplo com um modelo de mais de 100
+- Em que um desktop de memória unificada difere de alugar uma GPU na nuvem?
+- Um desktop é uma compra única que pode manter os modelos e as requisições em hardware local, sem cobrança por hora, desde que seu software e suas configurações de rede não enviem dados para fora. Uma GPU de nuvem alugada não tem custo inicial, mas é cobrada por hora e envia dados a um provedor. Com 
+- Mais memória significa sempre mais desempenho?
+- Não. A capacidade só decide se um modelo carrega; a velocidade depende da largura de banda da memória e da capacidade de computação. O M5 Ultra é especificado com 1,2 TB/s, a DGX Spark com 273 GB/s e o Ryzen AI Max+ 395 com cerca de 256 GB/s, então a geração de tokens costuma ser mais lenta nos dois
+- Essa tendência é específica de um único fabricante de hardware?
+- Não. Apple (Mac Studio M5 Ultra), NVIDIA (DGX Spark e sistemas GB10 de parceiros) e AMD (mini PCs Ryzen AI Max+ 395 e 495) vendem desktops de memória unificada. Capacidades, larguras de banda e preços diferem, então compare a configuração específica, não a categoria.
+- O que significa classe de fronteira (frontier)?
+- O Frontier Model Forum descreve a IA de fronteira como os modelos de uso geral que constituem o estado da arte, um conjunto que muda conforme o campo avança ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). Modelos abertos de classe de fronteira são, portanto, os modelos abertos
+- Um Mac Studio de 512 GB roda GLM-5.3, DeepSeek V4 Pro ou Kimi K3.1 Pro?
+- Só o GLM-5.3 (ou o DeepSeek V4.1 Flash, de 763B), e por pouco. A configuração de 512 GB custa no mínimo US$ 22.299 segundo a Macworld em 28 de outubro de 2026. Pela conta aproximada da PromptQuorum, os pesos de 4 bits de um modelo de 753 bilhões de parâmetros ocupam cerca de 380 GB, o que deixa pouc
+- Dá para combinar vários desktops para rodar modelos maiores?
+- A Apple afirma que até quatro Mac Studio podem ser agrupados em cluster por Thunderbolt 5 com RDMA e diz que a inferência de IA fica até 3 vezes mais rápida com quatro máquinas. A NVIDIA afirma que duas unidades DGX Spark de 64 GB podem ser agrupadas para suportar modelos de até 200 bilhões de parâm
+- Devo comprar agora ou esperar preços menores?
+- Os preços subiram em 2026. No cenário-base de 27 de novembro, a TrendForce prevê que os aumentos dos preços de contrato da DRAM convencional diminuam em 2027 e que os preços caiam a partir do primeiro trimestre de 2028, e no cenário pessimista haveria uma reversão no quarto trimestre de 2027, então,
+- [Apple Newsroom: Mac Studio com M5 Max e M5 Ultra](https://www.apple.com/br/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - opções de memória, largura de banda, preços iniciais, informação de cluster; lido em 22 de dezembro de 2026
+- [Macworld: o Mac Studio de 512 GB já é entregue](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - preços de 256 GB e 512 GB, 28 de outubro de 2026
+- [PC Watch: análise do Mac Studio M5 Ultra](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) - lista configurações do M5 Ultra de 96, 256 e 512 GB (em japonês), 7 de dezembro de 2026
+- [Hardware.com.br: preços do Mac Studio no Brasil](https://www.hardware.com.br/noticias/mac-studio-223-mil-mac-mini-m6-precos-brasil/) - preços iniciais em reais, 26 de agosto de 2026
+- [The Register: Nvidia lança o DGX Spark de US$ 4.999](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) e [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/
+- [Blog da NVIDIA: DGX Spark de 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - limite de 100 bilhões de parâmetros e cluster de duas unidades, 2 de outubro de 2026
+- [TrendForce: perspectiva de preços de contrato de memória 4T26](https://www.trendforce.com/presscenter/news/20260930-13258.html) e [perspectiva de 27 de novembro de 2026](https://trendforce.com/presscenter/news/20261127-13327.html) - previsões de DRAM e NAND
+- [Epoch AI: modelos abertos ficam 4 meses atrás dos fechados](https://epoch.ai/data-insights/open-closed-eci-gap) e [atualização de cibersegurança](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - diferença de capacidade entre modelos abertos e fechados
+- [Sebastian Raschka: quão atrás estão os modelos de pesos abertos?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - atraso de lançamento em dias, 3 de dezembro de 2026, atualizado em 19 de dezembro
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - definição de IA de fronteira
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) e [BuySellRAM: preços pedidos da RTX 5090](https://www.buy
+- Industry Trends & Predictions
+- /images/local-ai-trend-2027-frontier-desktop-ai-overview-hero-ar.webp
+- اتجاهات الذكاء الاصطناعي المحلي 2027، الجزء 5 من 10: القدرة الحاسوبية من الطراز المتقدم تصل إلى سطح المكتب
+- ذكاء اصطناعي متقدم على المكتب (2027) | Prompt Bites
+- أجهزة Mac Studio M5 Ultra وDGX Spark وStrix Halo متاحة الآن، لكن الذاكرة أغلى. أي نماذج مفتوحة متقدمة تعمل على سطح المكتب ولمن تناسب؟
+- Mac Studio M5 Ultra (up to 512 GB)
+- المستخدمون المتقدمون والفرق الصغيرة التي تقيّم الاستثمار في أجهزة ذكاء اصطناعي محلية عالية الأداء
+- local-ai-trend-cloud-subsidy-collapse
+- local-ai-trend-2027-ai-pc-npu-normalization
+- local-ai-trend-small-language-models
+- local-ai-trend-2027-private-rag
+- local-ai-trend-2027-hybrid-local-cloud-routing
+- local-ai-trend-2027-ai-nas-home-server
+- local-ai-trend-2027-local-agentic-ai
+- local-ai-trend-2027-data-sovereignty-compliance
+- local-ai-trend-2027-no-code-fine-tuning
+- <strong>تتوافر الآن عتاديات ذكاء اصطناعي مكتبية بذاكرة موحدة تصل إلى 512 GB، لكن نقص DRAM جعلها أغلى لا أرخص.</strong> نقلت Macworld في 28 أكتوبر 2026 أن Mac Studio M5 Ultra بسعة 512 GB يكلّف 22,299 دولاراً على الأقل، وأكبر النماذج مفتوحة الأوزان تحتاج إلى خادم.
+- ما الذي يمكن لمحطة عمل مكتبية للذكاء الاصطناعي تشغيله فعلاً في 2027؟
+- توجد الآن أجهزة مكتبية بذاكرة موحدة من 128 GB إلى 512 GB: Mac Studio من Apple بمعالج M5 Ultra (حتى 512 GB)، وDGX Spark من NVIDIA (128 GB، أو 64 GB عبر الشركاء)، وأنظمة AMD Ryzen AI Max+. تشغّل هذه الأجهزة النماذج مفتوحة الأوزان متوسطة الحجم بارتياح، أما أكبر النماذج فلا تعمل إلا بتكميم شديد أو لا تع
+- وصل العتاد: يقدّم Mac Studio M5 Ultra ذاكرة موحدة تصل إلى 512 GB بسرعة 1.2 TB/s، ونقلت Macworld في 28 أكتوبر 2026 أن تهيئة 512 GB تكلّف 22,299 دولاراً على الأقل
+- ارتفعت الأسعار: رفعت NVIDIA سعر DGX Spark بسعة 128 GB إلى 6,950 دولاراً في 2 أكتوبر 2026؛ وتتوقع TrendForce في سيناريوها الأساسي (27 نوفمبر) أن تتباطأ زيادات أسعار عقود ذاكرة DRAM التقليدية خلال 2027 وأن تنخفض الأسعار اعتباراً من الربع الأول من 2028
+- ما الذي يناسب (تقدير PromptQuorum): تناسب Qwen3.8-27B وQwen4-35B-A3B وgpt-oss-120b وDeepSeek V4 Flash؛ أما GLM-5.3 فعلى الحافة في 512 GB؛ وتحتاج DeepSeek V4 Pro وAmazon Ergo وKimi K3.1 Pro إلى عنقود خوادم
+- لا يحلّ محل رف خوادم متعدد المعالجات الرسومية، الذي يظل في تقدير PromptQuorum أفضل في الإنتاجية لأحمال الإنتاج ذات المستخدمين المتزامنين الكثيرين
+- الفئة المكتبية المتوقعة أصبحت حقيقة: يصل Mac Studio من Apple بمعالج M5 Ultra (أُعلن في 25 أغسطس 2026) إلى 512 GB من الذاكرة الموحدة بسرعة 1.2 TB/s، ونقلت Macworld في 28 أكتوبر 2026 أن تهيئة 512 GB تكلّف 22,299 دولاراً على الأقل
+- ارتفعت الأسعار بدلاً من أن تنخفض: رفعت NVIDIA سعر DGX Spark بسعة 128 GB إلى 6,950 دولاراً في 2 أكتوبر 2026، أي نحو 74% فوق سعره البالغ 3,999 دولار قبل عام (حساب PromptQuorum من أرقام ServeTheHome)؛ وفي السيناريو الأساسي لـ TrendForce (27 نوفمبر) تتباطأ زيادات أسعار عقود ذاكرة DRAM التقليدية خلال 202
+- ما الذي يناسب (تقدير PromptQuorum): تعمل Qwen3.8-27B وQwen4-35B-A3B وgpt-oss-120b وDeepSeek V4 Flash على أجهزة من معالج رسومي واحد بسعة 32 GB حتى 256 GB؛ وGLM-5.3 (753 مليار معامل) على الحافة في 512 GB؛ وتحتاج DeepSeek V4 Pro (1.6 تريليون) وAmazon Ergo (1.1 تريليون) وKimi K3.1 Pro (2.8 تريليون) إلى 
+- قاست Epoch AI في مايو 2026 أن أفضل النماذج مفتوحة الأوزان تتأخر نحو أربعة أشهر عن النماذج المغلقة المتقدمة في مؤشرها العام، وفي أكتوبر من 6 إلى 7 أشهر في مهام الأمن السيبراني، وتقول إن تقديرها قد يقلّل من الفجوة الفعلية؛ وهذه النماذج الرائدة هي بالضبط التي لا تتسع لها أجهزة سطح المكتب
+- هذا هو الجزء 5 من سلسلة Local AI Trends 2027 المكوّنة من 10 أجزاء — راجع أيضاً التوجيه الهجين بين المحلي والسحابة، وخوادم NAS المنزلية للذكاء الاصطناعي، والذكاء الاصطناعي الوكيل المحلي لمعرفة التحولات المرتبطة
+- في 2026 توجد أجهزة مكتبية بذاكرة موحدة تصل إلى 512 GB، لكن نقص الذاكرة جعلها أغلى، وما زالت أكبر النماذج المفتوحة المتقدمة لا تتسع في أي منها.
+- ببساطة: وصلت حواسيب سطح المكتب الكبيرة للذكاء الاصطناعي، وهي أغلى مما كان متوقعاً، وتشغّل نماذج مفتوحة جيدة متوسطة الحجم لكن ليس الأكبر منها.
+- ما الذي صدر فعلاً من عتاد الذكاء الاصطناعي المكتبي؟
+- **الذاكرة الموحدة هي الآن فئة الذكاء الاصطناعي المكتبي، وتشحنها ثلاث شركات.** أعلنت Apple عن Mac Studio بمعالجي M5 Max وM5 Ultra في 25 أغسطس 2026، وبدأ الشحن في 22 سبتمبر. يقدّم M5 Ultra ذاكرة موحدة تصل إلى 512 GB بسرعة 1.2 TB/s، وبدأ من 5,499 دولاراً؛ ويبلغ M5 Max حتى 128 GB بسرعة تصل إلى 614 GB/s 
+- تقول Apple أيضاً إنه يمكن ربط ما يصل إلى أربعة أجهزة Mac Studio في عنقود عبر Thunderbolt 5 مع RDMA، وتزعم أن عنقوداً من أربعة أجهزة يقدّم استدلالاً أسرع حتى 3 مرات. هذا رقم من Apple نفسها ولم يقسه PromptQuorum.
+- يقع DGX Spark من NVIDIA (128 GB، 273 GB/s) وأجهزة AMD Ryzen AI Max+ 395 «Strix Halo» المصغرة في فئة 128 GB، وكانت أنظمة Ryzen AI Max+ PRO 495 بسعة تصل إلى 192 GB متاحة للطلب المسبق أو تُشحن على دفعات بحسب [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/). في 2 أكتوبر 2026 ر
+- أُفيد في يونيو 2026 بأن صندوق المطورين Ryzen AI Halo من AMD (128 GB، Ryzen AI Max+ 395) بسعر قائمة 3,999 دولار ([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). وتذكر حواسيب [RTX Spark](https://www.nvidia.com/en-gb/products
+- هذا هو الجزء 5 من سلسلة Local AI Trends 2027 المكوّنة من 10 أجزاء من PromptQuorum. راجع أيضاً [التوجيه الهجين بين المحلي والسحابة](/ar/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing) و[خوادم NAS المنزلية للذكاء الاصطناعي](/ar/prompt-bites/local-ai-trend-2027-ai-nas-home-server) و[الذكاء
+- استخدم محطة عمل مكتبية بذاكرة موحدة إذا كنت تحتاج إلى تحميل نماذج مفتوحة مكمَّمة بين 100 و700 مليار معامل تقريباً لا تتسع في بطاقة ألعاب بسعة 32 GB، وبلا اتصال بالإنترنت بالكامل.
+- تجنّبها إذا كانت نماذجك تتسع أصلاً في بطاقة ألعاب واحدة عالية الأداء - فمحطة العمل التقليدية أبسط، مع أن أسعار RTX 5090 في السوق تفوق الآن بكثير سعرها الإرشادي عند الإطلاق وهو $1,999.
+- اختر بدلاً من ذلك رف خوادم متعدد وحدات GPU أو سعة سحابية مستأجرة للنماذج ذات التريليون معامل أو للمستخدمين المتزامنين الكثيرين، لا لمجرد هامش إضافي على جهاز واحد.
+- أي أجهزة ذكاء اصطناعي مكتبية موجودة الآن، وكم تكلف؟
+- **سعة الذاكرة والسعر هما اللذان يفرّقان الآن بين الفئات المكتبية.** يعرض الجدول الذاكرة وعرض النطاق والأسعار الأمريكية المأخوذة من إعلانات الشركات المصنّعة وقوائم المتاجر والتقارير الصحفية المذكورة في هذه الصفحة؛ وسعر Mac Studio بسعة 256 GB (للجهاز الواحد مع SSD بسعة 1 TB عند شراء جهازين) وسعر 512 G
+- الأسعار قراءات مؤرخة (Apple في 25 أغسطس 2026؛ The Register في 2 أكتوبر؛ Macworld في 28 أكتوبر؛ BuySellRAM في 10-11 ديسمبر؛ Wccftech في يونيو 2026) وتختلف بحسب البائع وسعة التخزين، فتحقق من القائمة الحالية قبل الطلب.
+- Mac Studio M5 Ultra (96 GB)
+- 96 GB ([PC Watch](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html))
+- Mac Studio M5 Ultra (256 GB)
+- $10,799 (Macworld، SSD بسعة 1 TB)
+- Mac Studio M5 Ultra (512 GB)
+- جهاز مصغّر Ryzen AI Max+ 395
+- RTX 5090 (المعالج الرسومي فقط)
+- السعر المقترح $1,999؛ المطلوب $6,500-7,100
+- أي نماذج مفتوحة متقدمة تتسع في جهاز مكتبي؟
+- **النماذج المفتوحة الأقرب إلى الحافة المتقدمة هي بالضبط تلك التي لا تتسع.** يضم Kimi K3.1 Pro نحو 2.8 تريليون معامل مثل Kimi K3 ([بطاقة النموذج](https://huggingface.co/moonshotai/Kimi-K3.1-Pro))، ويضم Ergo من Amazon نحو 1.1 تريليون ([بطاقة النموذج](https://huggingface.co/Amazon-FMR/Ergo))، ويضم Deep
+- العمود الأخير تقدير تقريبي من PromptQuorum: تشغل أوزان 4 بت نحو نصف بايت لكل معامل، إضافة إلى ذاكرة لذاكرة السياق المؤقتة، لذا يُعدّ حداً أدنى لا مواصفة من الشركة المصنّعة. وتصدر عدة نماذج حديثة أصلاً بصيغ 4 بت (MXFP4 أو FP4)، فيقترب حجم تنزيلها من هذا الحجم. ما زال Llama 4 متاحاً للتنزيل، كما أن [M
+- [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- ~14 GB: GPU بسعة 32 GB أو Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE (3B نشط)، Apache 2.0
+- ~29 GB: أجهزة 48 GB فأكثر
+- [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- 117B MoE (5.1B نشط)، Apache 2.0
+- يتسع في GPU بسعة 80 GB: 96 GB فأكثر
+- [DeepSeek V4 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+- ~142 GB: أجهزة 192-256 GB
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: Mac بسعة 512 GB وهامش ضيق
+- [Mistral Large 3](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- 675B (41B نشط)، Apache 2.0
+- ~340 GB: Mac بسعة 512 GB فقط
+- [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- ~380 GB: Mac بسعة 512 GB وهامش ضيق
+- [DeepSeek V4 Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- 1.1T (55B نشط)، ترخيص Ergo
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- 2.8T (104B نشط)، ترخيص Kimi
+- كم تتأخر النماذج المفتوحة عن النماذج المغلقة المتقدمة؟
+- **تضع Epoch AI أفضل النماذج مفتوحة الأوزان خلف الحافة المغلقة بنحو أربعة أشهر في مؤشرها العام.** في تحليل بتاريخ 29 مايو 2026 قاست Epoch فجوة متوسطة قدرها 4 أشهر، أي 8 نقاط على Capabilities Index، منذ يناير 2026، بفاصل ثقة 90% يمتد من 7 إلى 11 نقطة ([Epoch AI](https://epoch.ai/data-insights/open-clo
+- تشير ملاحظة القيود لدى Epoch إلى أن النماذج مفتوحة الأوزان تميل إلى أداء أسوأ في المعايير الخاصة، ربما لأنها تُحسَّن للمعايير العامة بجرأة أكبر، لذا قد يقلّل تقديرها من الفجوة الفعلية. وعدّ الباحث Sebastian Raschka في مقال بتاريخ 3 ديسمبر 2026 (حُدّث في 19 ديسمبر) الأيام بين إصدار أوزان النموذج ونتا
+- تصف هذه الفجوات أفضل النماذج المفتوحة، وهي اليوم نماذج تتجاوز 700B ولا تتسع لها أجهزة سطح المكتب. ولا تفصل أرقام Epoch المنشورة النماذج بحجم سطح المكتب، لذا لا يستطيع PromptQuorum تقديم فجوة لها.
+- لماذا أصبح عتاد الذكاء الاصطناعي المكتبي أغلى؟
+- **نقص ذاكرة DRAM، لا ضعف الطلب، حوّل التوقع إلى زيادة في الأسعار.** توقعت TrendForce في نظرتها بتاريخ 30 سبتمبر 2026 أن ترتفع أسعار عقود DRAM التقليدية 10-15% أخرى على أساس ربع سنوي في الربع الرابع من 2026، وأسعار NAND بنسبة 15-20% ([TrendForce](https://www.trendforce.com/presscenter/news/20260930-1
+- تظهر الآثار في أسعار القوائم: يبدأ Mac Studio بمعالج M5 Max من 2,499 دولاراً حيث بدأ Mac Studio السابق من [1,999 دولار](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/)، وتُرجع The Register زيادة DGX Spark إلى تكلفة الذاكرة. وكانت أجهزة Strix Halo المص
+- ما زال السعر المقترح لبطاقة NVIDIA RTX 5090 هو 1,999 دولار، لكن [مسح BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/) للأسعار المطلوبة في 10 و11 ديسمبر 2026 وجد تجار تجزئة يطلبون 7,099.99 دولار، وأرخص عرض إعادة بيع جديد بسعر 6,519.91 دولار.
+- لمن تهمّ القدرة الحاسوبية المتقدمة على سطح المكتب فعلاً؟
+- **تهمّ هذه الفئة من العتاد المستخدمين المتقدمين والفرق الصغيرة التي تعمل بجدية على الذكاء الاصطناعي المحلي، لا الهاوي العادي الذي يستخدم مساعد دردشة.** فالمشتري المعني يصطدم أصلاً بحد صارم للسعة على بطاقة ألعاب عالية الأداء: يحتاج إلى تحميل نموذج مفتوح يتجاوز 100 مليار معامل، أو الضبط الدقيق على بيا
+- لمعرفة ما يناسب فعليًا محطة عمل بمعالج رسومات واحد اليوم وأين يقع هذا الحد، راجع [دليلنا لبناء محطة عمل نماذج لغوية محلية](/ar/local-llms/local-llm-workstation-build)، و[دليلنا لأفضل تصاميم محطات العمل للذكاء الاصطناعي المحلي](/ar/power-local-llm/best-workstation-build-local-ai-2026)، و[دليل شراء مح
+- **الأنسب لـ:** الباحثين المستقلين وفرق الذكاء الاصطناعي الصغيرة التي تجري ضبطاً دقيقاً أو تقييماً محلياً لنماذج مفتوحة أكبر من أن تتسع في بطاقة ألعاب واحدة.
+- **الأنسب لـ:** فرق الهندسة المهتمة بالخصوصية التي تحتاج إلى إبقاء أوزان نموذج كبير والاستدلال عليه داخل المنشأة بالكامل لأسباب الامتثال.
+- **الأنسب لـ:** المطورين الذين يبنون نماذج أولية على نموذج مثل DeepSeek V4 Flash أو gpt-oss-120b قبل أن يقرروا استئجار سعة GPU سحابية مخصصة.
+- **غير مناسب لـ:** مستخدمي النماذج اللغوية المحلية العاديين الذين يشغّلون نماذج أصغر للدردشة أو مساعدة البرمجة - فمحطة عمل ببطاقة ألعاب أرخص وأبسط عند هذا الحجم.
+- **غير مناسب لـ:** خدمات الإنتاج ذات المستخدمين المتزامنين الكثيرين، أو من يحتاج إلى Kimi K3.1 Pro أو DeepSeek V4 Pro - فهذا الحمل لا يزال يتطلب خادماً متعدد وحدات GPU أو مجموعة خوادم.
+- أين تقع هذه الفئة بين بطاقة الألعاب ورف الخوادم؟
+- **اعتبر هذه الفئة المكتبية درجة وسطى مستقلة، لا بديلاً لأي من طرفي الطيف.** تظل بطاقة ألعاب واحدة عالية الأداء أرخص مدخل للنماذج حتى نحو 30 مليار معامل. ويظل رف الخوادم متعدد وحدات GPU الخيار الصحيح للاستدلال في الإنتاج لخدمة مستخدمين كثيرين. وتقع المحطة المكتبية بذاكرة موحدة بينهما: جهاز واحد بذاكر
+- حتى مع 512 GB، لا تتسع أكبر النماذج المفتوحة المتقدمة في جهاز مكتبي واحد - راجع [تحليلنا للنماذج المفتوحة بالحجم المتقدم](/ar/local-llms/glm-5-2-open-weights-frontier-2026) الذي يتناول GLM-5.2، سلف GLM-5.3، لمعرفة سبب استمرار هذه الفجوة.
+- نماذج حتى ~30B في بطاقة واحدة
+- RTX 5090: إرشادي $1,999، السوق أعلى
+- نماذج 100B–700B مكمّمة، دون اتصال
+- $2,499 إلى $22,299+ (أسعار أمريكا)
+- استدلال إنتاجي، نماذج 1T+
+- تكلفة رأسمالية وتشغيلية بمستوى الخوادم
+- عند الشك، ابدأ بمحطة عمل تقليدية ببطاقة ألعاب، ولا تنتقل إلى جهاز مكتبي بذاكرة موحدة إلا حين تصطدم بحد سعة لا يحله استئجار GPU سحابي بين حين وآخر بتكلفة منخفضة بما يكفي لحملك.
+- هل سيحل هذا محل محطة العمل ببطاقة الألعاب لمعظم مستخدمي النماذج اللغوية المحلية؟
+- لا. يشغّل معظم مستخدمي النماذج اللغوية المحلية نماذج تتسع في بطاقة ألعاب واحدة عالية الأداء، ومحطة العمل التقليدية أبسط في هذا النطاق. لا تصبح الفئة المكتبية بذاكرة موحدة مهمة إلا حين تصطدم بحد السعة، مثلاً مع نموذج يتجاوز 100 مليار معامل.
+- بماذا يختلف الجهاز المكتبي بذاكرة موحدة عن استئجار GPU سحابي؟
+- الجهاز المكتبي عملية شراء لمرة واحدة يمكنها إبقاء النماذج والطلبات على عتاد محلي ودون فوترة بالساعة، ما دامت إعدادات برامجك وشبكتك لا ترسل البيانات إلى الخارج. أما GPU السحابي المستأجر فلا تكلفة مسبقة له لكنه يُحاسَب بالساعة ويرسل البيانات إلى مزوّد. ومع Mac Studio M5 Ultra بدءاً من $5,499 وDGX Spar
+- هل يعني مزيد من الذاكرة دائماً أداءً أفضل؟
+- لا. السعة تحدد فقط ما إذا كان النموذج يُحمَّل؛ أما السرعة فتعتمد على عرض نطاق الذاكرة وقدرة الحوسبة. يبلغ M5 Ultra نحو 1.2 TB/s، وDGX Spark نحو 273 GB/s، وRyzen AI Max+ 395 نحو 256 GB/s، لذا يكون توليد الرموز عادةً أبطأ على الأخيرين لنفس النموذج. وتعمل نماذج مزيج الخبراء أسرع مما يوحي به حجمها الكلي
+- هل هذا الاتجاه خاص بشركة عتاد واحدة؟
+- لا. تشحن Apple (Mac Studio M5 Ultra) وNVIDIA (DGX Spark وأنظمة GB10 من الشركاء) وAMD (أجهزة Ryzen AI Max+ 395 و495 المصغّرة) جميعها أجهزة مكتبية بذاكرة موحدة. تختلف السعات وعروض النطاق والأسعار، لذا قارن التهيئة المحددة لا الفئة.
+- ما معنى «الفئة المتقدمة» (frontier-class)؟
+- يصف Frontier Model Forum الذكاء الاصطناعي المتقدم بأنه النماذج العامة الغرض التي تمثّل أحدث ما توصلت إليه التقنية، وهي مجموعة تتغير مع تقدم المجال ([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). فالنماذج مفتوحة الأوزان من الفئة المتقدمة هي إذن النماذج المفتوحة الأقرب إلى أفضل 
+- هل يستطيع Mac Studio بسعة 512 GB تشغيل GLM-5.3 أو DeepSeek V4 Pro أو Kimi K3.1 Pro؟
+- GLM-5.3 فقط (أو DeepSeek V4.1 Flash بحجم 763B)، وبالكاد. تكلّف تهيئة 512 GB 22,299 دولاراً على الأقل بحسب Macworld في 28 أكتوبر 2026. وبحسب حساب PromptQuorum التقريبي تشغل أوزان 4 بت لنموذج من 753 مليار معامل نحو 380 GB، مما يترك مساحة محدودة لذاكرة السياق المؤقتة. أما DeepSeek V4 Pro (1.6 تريليون م
+- هل يمكن الجمع بين عدة أجهزة مكتبية لتشغيل نماذج أكبر؟
+- تقول Apple إنه يمكن ربط ما يصل إلى أربعة أجهزة Mac Studio في عنقود عبر Thunderbolt 5 مع RDMA، وتزعم استدلالاً أسرع حتى 3 مرات مع أربعة أجهزة. وتقول NVIDIA إنه يمكن ربط وحدتي DGX Spark بسعة 64 GB في عنقود لدعم نماذج تصل إلى 200 مليار معامل، بأداء يصل إلى 1.7 ضعف في اختبار Qwen3.8-27B الخاص بها. كلا ا
+- هل أشتري الآن أم أنتظر أسعاراً أقل؟
+- ارتفعت الأسعار في 2026. وفي السيناريو الأساسي لـ TrendForce (27 نوفمبر) تتباطأ زيادات أسعار عقود ذاكرة DRAM التقليدية خلال 2027 وتنخفض الأسعار اعتباراً من الربع الأول من 2028، أما السيناريو المتشائم فيتوقع انعكاساً في الربع الرابع من 2027، فالانتظار في تقدير PromptQuorum مقامرة لا خطة. وإذا كان استئ
+- [Apple Newsroom: Mac Studio بمعالجي M5 Max وM5 Ultra](https://www.apple.com/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - خيارات الذاكرة وعرض النطاق وأسعار البداية وادعاء العنقود؛ قُرئ في 22 ديسمبر 2026
+- [Macworld: Mac Studio بسعة 512 GB بدأ شحنه](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - أسعار 256 GB و512 GB، 28 أكتوبر 2026
+- [PC Watch: مراجعة Mac Studio M5 Ultra](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) - يذكر تشكيلات M5 Ultra بسعة 96 وَ256 وَ512 GB (باللغة اليابانية)، 7 ديسمبر 2026
+- [The Register: Nvidia تطرح DGX Spark بسعر 4,999 دولار](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622) و[ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/
+- [مدونة NVIDIA: DGX Spark بسعة 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - حد 100 مليار معامل وربط وحدتين في عنقود، 2 أكتوبر 2026
+- [TrendForce: توقعات أسعار عقود الذاكرة للربع الرابع 2026](https://www.trendforce.com/presscenter/news/20260930-13258.html) و[نظرة 27 نوفمبر 2026](https://trendforce.com/presscenter/news/20261127-13327.html) - توقعات DRAM وNAND
+- [Epoch AI: النماذج المفتوحة تتأخر 4 أشهر عن المغلقة](https://epoch.ai/data-insights/open-closed-eci-gap) و[تحديث الأمن السيبراني](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - فجوة القدرات بين النماذج المفتوحة والمغلقة
+- [Sebastian Raschka: إلى أي مدى تتأخر النماذج مفتوحة الأوزان؟](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - التأخر عن الإصدار بالأيام، 3 ديسمبر 2026، حُدّث في 19 ديسمبر
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - تعريف الذكاء الاصطناعي المتقدم
+- [ComputingForGeeks: Ryzen AI Max+ 495 مقابل 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/) و[Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/) و[BuySellRAM: أسعار RTX 5090 المطلوبة](https://www.buys
+- Industry Trends & Predictions
+- /images/local-ai-trend-2027-frontier-desktop-ai-overview-hero-ko.webp
+- 로컬 AI 트렌드 2027, 5부(전체 10부): 프론티어급 연산 능력이 데스크톱으로
+- 데스크톱 프론티어급 AI(2027) | Prompt Bites
+- Mac Studio M5 Ultra, DGX Spark, Strix Halo가 출시됐지만 메모리 비용은 올랐습니다. 데스크톱에 들어가는 오픈 웨이트 프론티어 모델과 구매 대상을 정리합니다.
+- Mac Studio M5 Ultra (up to 512 GB)
+- 고성능 로컬 AI 하드웨어 투자를 검토하는 파워 유저와 소규모 팀
+- local-ai-trend-cloud-subsidy-collapse
+- local-ai-trend-2027-ai-pc-npu-normalization
+- local-ai-trend-small-language-models
+- local-ai-trend-2027-private-rag
+- local-ai-trend-2027-hybrid-local-cloud-routing
+- local-ai-trend-2027-ai-nas-home-server
+- local-ai-trend-2027-local-agentic-ai
+- local-ai-trend-2027-data-sovereignty-compliance
+- local-ai-trend-2027-no-code-fine-tuning
+- <strong>최대 512 GB 통합 메모리를 갖춘 데스크톱 AI 하드웨어가 출시됐지만, DRAM 부족으로 저렴해지기는커녕 더 비싸졌습니다.</strong> Macworld는 2026년 10월 28일 512 GB Mac Studio M5 Ultra가 최소 $22,299라고 보도했고, 가장 큰 오픈 웨이트 모델에는 여전히 서버가 필요합니다.
+- 2027년에 데스크톱 AI 워크스테이션은 실제로 무엇을 실행할 수 있습니까?
+- 128 GB에서 512 GB의 통합 메모리를 갖춘 데스크톱 머신이 이제 존재합니다. Apple의 Mac Studio(M5 Ultra, 최대 512 GB), NVIDIA의 DGX Spark(128 GB, 파트너를 통해 64 GB), AMD Ryzen AI Max+ 시스템이 그 예입니다. 중간 규모 오픈 웨이트 모델은 여유 있게 실행되고, 가장 큰 모델은 강한 양자화를 해도 실행이 어렵거나 불가능합니다. DRAM 부족으로 2026년에 가격이 올랐기 때문에, 이 계층은 본격적인 로컬 AI 작업을 하는 파워 유저와 소규모 팀을 위한 것이며
+- 하드웨어가 도착했습니다. Mac Studio M5 Ultra는 최대 512 GB 통합 메모리를 1.2 TB/s로 제공하며, Macworld는 2026년 10월 28일 512 GB 구성이 최소 $22,299라고 보도했습니다
+- 가격이 올랐습니다. 128 GB DGX Spark는 2026년 10월 2일 $6,950이 됐고, TrendForce는 11월 27일 기본 시나리오에서 일반 DRAM 계약 가격 상승 폭이 2027년에 줄고 2028년 1분기부터 가격이 내려갈 것으로 예상합니다
+- 들어가는 모델(PromptQuorum 추정): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b, DeepSeek V4 Flash는 들어가고, GLM-5.3는 512 GB에서 아슬아슬하며, DeepSeek V4 Pro, Amazon Ergo, Kimi K3.1 Pro는 서버 클러스터가 필요합니다
+- 동시 사용자가 많은 프로덕션 워크로드에서 PromptQuorum의 판단으로는 처리량이 여전히 앞서는 멀티 GPU 서버 랙을 대체하지는 못합니다
+- 예측됐던 데스크톱 계층은 현실이 됐습니다. Apple의 Mac Studio(M5 Ultra, 2026년 8월 25일 발표)는 최대 512 GB 통합 메모리를 1.2 TB/s로 제공하며, Macworld는 2026년 10월 28일 512 GB 구성이 최소 $22,299라고 보도했습니다
+- 가격은 내리지 않고 올랐습니다. NVIDIA는 2026년 10월 2일 128 GB DGX Spark를 $6,950으로 인상해 1년 전의 $3,999보다 약 74% 높아졌습니다(ServeTheHome 수치로 PromptQuorum이 계산). TrendForce의 11월 27일 기본 시나리오에서는 일반 DRAM 계약 가격 상승 폭이 2027년에 점차 줄고, 하반기에 안정될 수 있으며, 2028년 1분기부터 하락합니다. 비관 시나리오에서는 2027년 4분기에 반전됩니다
+- 들어가는 모델(PromptQuorum 추정): Qwen3.8-27B, Qwen4-35B-A3B, gpt-oss-120b, DeepSeek V4 Flash는 32 GB GPU 한 장에서 256 GB 머신까지 실행됩니다. GLM-5.3(7,530억 파라미터)는 512 GB에서 아슬아슬하고, DeepSeek V4 Pro(1.6조), Amazon Ergo(1.1조), Kimi K3.1 Pro(2.8조)는 서버 클러스터가 필요합니다
+- Epoch AI는 2026년 5월 종합 지수에서 최고의 오픈 웨이트 모델이 클로즈드 프론티어 모델보다 약 4개월, 10월에는 사이버 과제에서 6~7개월 뒤처진다고 측정했으며, 이 추정이 실제 격차를 과소평가할 수 있다고 밝혔습니다. 그 선두 모델이 바로 데스크톱에 들어가지 않는 모델입니다
+- 이 글은 전체 10부작 Local AI Trends 2027 시리즈의 5부입니다. 관련 흐름으로 하이브리드 로컬-클라우드 라우팅, AI NAS 홈 서버, 로컬 에이전트형 AI도 참고하세요
+- 2026년 현재 최대 512 GB 통합 메모리를 갖춘 데스크톱 기기가 존재하지만, 메모리 부족으로 더 비싸졌고 가장 큰 오픈 웨이트 프론티어 모델은 여전히 한 대에 들어가지 않습니다.
+- 쉽게 말해, 대형 데스크톱 AI 컴퓨터는 도착했고 예상보다 비싸며, 우수한 중형 오픈 모델은 실행하지만 가장 큰 모델은 실행하지 못합니다.
+- 데스크톱 AI 하드웨어에서 실제로 무엇이 출시되었습니까?
+- **통합 메모리는 이제 데스크톱 AI 계층이며, 세 업체가 출하합니다.** Apple은 2026년 8월 25일 M5 Max와 M5 Ultra를 탑재한 Mac Studio를 발표했고 9월 22일부터 출하했습니다. M5 Ultra는 최대 512 GB 통합 메모리를 1.2 TB/s로 제공하고 $5,499(한국: 9,490,000원)부터 시작했습니다. M5 Max는 최대 128 GB, 최대 614 GB/s로 $2,499(한국: 4,290,000원)부터입니다([Apple](https://www.apple.com/kr/newsroom/2026
+- Apple은 또한 최대 4대의 Mac Studio를 Thunderbolt 5와 RDMA로 클러스터링할 수 있으며, 4대 클러스터가 최대 3배 빠른 AI 추론을 제공한다고 밝혔습니다. 이는 Apple 자체 수치이며 PromptQuorum은 측정하지 않았습니다.
+- NVIDIA DGX Spark(128 GB, 273 GB/s)와 AMD Ryzen AI Max+ 395 \"Strix Halo\" 미니 PC는 128 GB급이며, 최대 192 GB의 Ryzen AI Max+ PRO 495 시스템은 사전 주문 중이거나 분할 출하 중이라고 [ComputingForGeeks](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/)는 전했습니다. NVIDIA는 2026년 10월 2일 128 GB DGX Spark를 $6,950으로 인상해 1년 전의 $3,999보
+- AMD 자체 개발자용 박스 Ryzen AI Halo(128 GB, Ryzen AI Max+ 395)는 2026년 6월 정가 $3,999로 보도됐습니다([Wccftech](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/)). NVIDIA의 [RTX Spark](https://www.nvidia.com/en-gb/products/rtx-spark/) Windows PC는 최대 128 G
+- 이 글은 PromptQuorum의 전체 10부작 Local AI Trends 2027 시리즈의 5부입니다. 함께 진행되는 다른 변화는 [하이브리드 로컬-클라우드 라우팅](/ko/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing), [AI NAS 홈 서버](/ko/prompt-bites/local-ai-trend-2027-ai-nas-home-server), [로컬 에이전트형 AI](/ko/prompt-bites/local-ai-trend-2027-local-agentic-ai
+- 32 GB 게이밍 GPU로는 담을 수 없는 약 1,000억~7,000억 파라미터의 양자화된 오픈 웨이트 모델을 완전히 오프라인으로 불러와야 한다면 통합 메모리 데스크톱 워크스테이션을 사용하십시오.
+- 모델이 이미 고성능 게이밍 GPU 한 장에 들어간다면 피하십시오. 기존 워크스테이션이 더 단순합니다. 다만 RTX 5090의 실거래 가격은 출시 권장 소비자가 $1,999를 크게 웃돌고 있습니다.
+- 1조 파라미터급 모델이나 다수의 동시 사용자가 필요하다면, 한 대에 여유를 더하는 대신 멀티 GPU 서버 랙이나 임대 클라우드 용량을 선택하십시오.
+- 지금 어떤 데스크톱 AI 기기가 있으며 가격은 얼마입니까?
+- **메모리 용량과 가격이 이제 데스크톱 계층을 가릅니다.** 표는 이 페이지에서 인용한 제조사 발표, 판매처 목록, 언론 보도에 따른 메모리, 대역폭, 미국 가격입니다. Mac Studio 256 GB 가격(두 대 구매 시 1대당, 1 TB SSD 포함)과 512 GB 가격(Macworld가 말하는 가능한 최저 가격)은 Apple 페이지에 표시가 없어 Macworld 기준입니다. 한국에서의 가격은 판매처에 따라 다를 수 있습니다. Apple 한국은 M5 Max를 4,290,000원부터, M5 Ultra를 9,490,000원부터로 안
+- 가격은 날짜가 붙은 확인값입니다(Apple 2026년 8월 25일, The Register 10월 2일, Macworld 10월 28일, BuySellRAM 12월 10~11일, Wccftech 2026년 6월). 판매처와 저장 용량에 따라 다르므로 주문 전에 최신 목록을 확인하세요.
+- $2,499부터 (한국 4,290,000원부터)
+- Mac Studio M5 Ultra(96 GB)
+- 96 GB ([PC Watch](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html))
+- $5,499부터 (한국 9,490,000원부터)
+- Mac Studio M5 Ultra(256 GB)
+- $10,799 (Macworld, 1 TB SSD)
+- Mac Studio M5 Ultra(512 GB)
+- 권장가 $1,999, 호가 $6,500~7,100
+- 데스크톱에 들어가는 오픈 웨이트 프론티어 모델은 무엇입니까?
+- **프론티어에 가장 가까운 오픈 모델일수록 데스크톱에 들어가지 않습니다.** Kimi K3.1 Pro는 Kimi K3와 같은 2.8조 파라미터([모델 카드](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)), Amazon의 Ergo는 1.1조([모델 카드](https://huggingface.co/Amazon-FMR/Ergo)), DeepSeek V4 Pro는 1.6조, GLM-5.3는 7,530억([모델 카드](https://huggingface.co/zai-org/GLM-5.3))이고, Q
+- 마지막 열은 PromptQuorum의 대략적인 추정치입니다. 4비트 가중치는 파라미터당 약 0.5바이트를 차지하고, 여기에 컨텍스트 캐시용 메모리가 더 필요하므로 제조사 사양이 아닌 하한선으로 보십시오. 최근 모델 중 일부는 처음부터 4비트 형식(MXFP4 또는 FP4)으로 배포되어 다운로드 크기가 이 값에 가깝습니다. Llama 4는 계속 내려받을 수 있고 Meta의 [Muse Glimmer](https://huggingface.co/blog/muse-glimmer)(30B 밀집, Apache 2.0, 2026년 8월 10일)도 
+- [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
+- ~14 GB: 32 GB GPU 한 장 또는 Mac
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- 35B MoE(활성 3B), Apache 2.0
+- [gpt-oss-120b](https://huggingface.co/openai/gpt-oss-120b)
+- 117B MoE(활성 5.1B), Apache 2.0
+- 80 GB GPU 한 장에 적재: 96 GB 이상
+- [DeepSeek V4 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash)
+- [DeepSeek V4.1 Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- ~380 GB: 512 GB Mac, 여유 적음
+- [Mistral Large 3](https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512)
+- [GLM-5.3](https://huggingface.co/zai-org/GLM-5.3)
+- ~380 GB: 512 GB Mac, 여유 적음
+- [DeepSeek V4 Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro)
+- [Amazon Ergo](https://huggingface.co/Amazon-FMR/Ergo)
+- [Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)
+- 오픈 웨이트는 폐쇄형 프론티어 모델에 얼마나 뒤처져 있습니까?
+- **Epoch AI는 종합 지수에서 최고의 오픈 웨이트 모델이 클로즈드 프론티어보다 약 4개월 뒤처진다고 봅니다.** 2026년 5월 29일 분석에서 Epoch는 2026년 1월 이후 평균 격차를 4개월, 즉 Capabilities Index 기준 8점으로 측정했으며 90% 신뢰구간은 7~11점입니다([Epoch AI](https://epoch.ai/data-insights/open-closed-eci-gap)). 사이버 과제에서는 2026년 10월 16일 업데이트가 오픈 웨이트 모델을 6~7개월 뒤처진 것으로 보며, 최고의 오픈 
+- Epoch의 한계 설명에 따르면 오픈 웨이트 모델은 비공개 벤치마크에서 성적이 낮은 경향이 있는데, 공개 벤치마크를 더 적극적으로 최적화하기 때문으로 보이며, 따라서 이 추정은 실제 격차를 과소평가할 수 있습니다. 연구자 Sebastian Raschka는 2026년 12월 3일 글(12월 19일 업데이트)에서 모델 가중치 공개 시점과 비슷한 클로즈드 모델 점수 사이의 일수를 셌습니다. 공개 시점에 Kimi K3는 95일, Amazon Ergo는 175일, Kimi K3.1 Pro는 64일이었고 12월 19일에는 109일로 벌어졌으며
+- 이 격차는 최고의 오픈 모델에 대한 것이며, 현재 그 모델은 데스크톱에 들어가지 않는 700B 이상 모델입니다. Epoch가 공개한 수치는 데스크톱 규모 모델을 따로 보여 주지 않으므로 PromptQuorum은 그 모델들의 격차를 제시할 수 없습니다.
+- 데스크톱 AI 하드웨어는 왜 더 비싸졌습니까?
+- **약한 수요가 아니라 DRAM 부족이 예측을 가격 인상으로 바꿨습니다.** TrendForce는 2026년 9월 30일 전망에서 범용 DRAM 계약 가격이 2026년 4분기에 전 분기 대비 10~15%, NAND는 15~20% 더 오를 것으로 예상했습니다([TrendForce](https://www.trendforce.com/presscenter/news/20260930-13258.html)). 2026년 11월 27일 전망은 장기에 대해 더 신중합니다. 기본 시나리오에서는 일반 DRAM 계약 가격 상승 폭이 2027년에 점차 줄
+- 영향은 정가에 나타납니다. M5 Max 탑재 Mac Studio는 $2,499부터이고 이전 Mac Studio는 [$1,999](https://www.apple.com/newsroom/2025/03/apple-unveils-new-mac-studio-the-most-powerful-mac-ever/)부터였으며, The Register는 DGX Spark 인상을 메모리 비용 탓으로 봅니다. 128 GB Strix Halo 미니 PC는 2026년 10월 2일 약 $3,300~3,800에 올라 있었고([가격 정리](https://comp
+- NVIDIA RTX 5090의 권장 소비자가는 여전히 $1,999이지만, [BuySellRAM](https://www.buysellram.com/blog/nvidia-consumer-gpu-market-update/)의 2026년 12월 10~11일 호가 조사에서는 소매점이 $7,099.99를 요구했고 가장 싼 새 제품 중고 판매 매물은 $6,519.91이었습니다.
+- 프론티어급 데스크톱 컴퓨팅은 실제로 누구에게 중요합니까?
+- **이 하드웨어 계층은 본격적인 로컬 AI 작업을 하는 파워 유저와 소규모 팀에게 중요하며, 채팅 어시스턴트를 쓰는 평범한 애호가에게는 해당하지 않습니다.** 해당 구매자는 이미 고성능 게이밍 GPU에서 용량의 벽에 부딪힙니다. 1,000억 파라미터 이상의 오픈 웨이트 모델을 불러오거나, 비공개 데이터로 파인튜닝하거나, 연구와 제품 개발을 위해 여러 대형 모델을 동시에 실행해야 하기 때문입니다.
+- 오늘날 단일 GPU 워크스테이션에 실제로 무엇이 들어맞고 그 한계가 어디에 있는지는 [로컬 LLM 워크스테이션 구축 가이드](/ko/local-llms/local-llm-workstation-build), [로컬 AI를 위한 최적 워크스테이션 구축 가이드](/ko/power-local-llm/best-workstation-build-local-ai-2026), [로컬 AI 워크스테이션 구매 가이드](/ko/power-local-llm/local-ai-workstation-build-guide)를 참고하세요 — 세 문서 모두 이 새로
+- **적합한 경우:** 게이밍 GPU 한 장에는 너무 큰 오픈 웨이트 모델로 로컬 파인튜닝이나 평가를 수행하는 독립 연구자와 소규모 AI 팀.
+- **적합한 경우:** 컴플라이언스상의 이유로 대형 모델의 가중치와 추론을 전부 온프레미스에 두어야 하는 개인정보 중시 엔지니어링 팀.
+- **적합한 경우:** 전용 클라우드 GPU 용량을 임대할지 결정하기 전에 DeepSeek V4 Flash나 gpt-oss-120b 같은 모델로 프로토타입을 만드는 개발자.
+- **적합하지 않은 경우:** 채팅이나 코딩 지원을 위해 작은 모델을 실행하는 일반 로컬 LLM 사용자. 이 규모에서는 기존 게이밍 GPU 워크스테이션이 더 저렴하고 단순합니다.
+- **적합하지 않은 경우:** 동시 사용자가 많은 프로덕션 서비스, 또는 Kimi K3.1 Pro나 DeepSeek V4 Pro가 필요한 경우. 이 워크로드는 여전히 멀티 GPU 서버나 클러스터가 필요합니다.
+- 게이밍 GPU와 서버 랙 사이에서 이 계층은 어디에 위치합니까?
+- **이 데스크톱 계층은 양 끝 중 어느 쪽의 대체재가 아니라 별도의 중간 단계로 보십시오.** 고성능 게이밍 GPU 한 장은 약 300억 파라미터까지의 모델을 위한 가장 저렴한 진입점으로 남습니다. 멀티 GPU 서버 랙은 다수의 사용자를 위한 프로덕션 추론에 적합한 선택으로 남습니다. 통합 메모리 데스크톱은 그 사이에 있습니다. 128~512 GB의 주소 지정 가능한 메모리를 가진 한 대의 기기이며, 가격은 2026년에 올랐습니다.
+- 512 GB에서도 가장 큰 오픈 웨이트 프론티어 모델은 데스크톱 한 대에 들어가지 않습니다. 이 격차가 지속되는 이유는 GLM-5.3의 이전 버전인 GLM-5.2를 다룬 [프론티어 규모 오픈 웨이트 모델 분석](/ko/local-llms/glm-5-2-open-weights-frontier-2026)을 참고하십시오.
+- RTX 5090: 권장가 $1,999, 실거래가 높음
+- 확신이 없다면 기존 게이밍 GPU 워크스테이션으로 시작하고, 가끔 클라우드 GPU를 임대하는 것으로는 워크로드에 충분히 저렴하게 해결되지 않는 용량의 벽에 부딪혔을 때에만 통합 메모리 데스크톱으로 옮기십시오.
+- 이것이 대부분의 로컬 LLM 사용자에게 게이밍 GPU 워크스테이션을 대체합니까?
+- 아니요. 대부분의 로컬 LLM 사용자는 고성능 게이밍 GPU 한 장에 들어가는 모델을 실행하며, 그 범위에서는 기존 워크스테이션이 더 단순합니다. 통합 메모리 데스크톱 계층은 1,000억 파라미터 이상의 모델처럼 용량의 벽에 부딪혔을 때에만 의미가 있습니다.
+- 통합 메모리 데스크톱은 클라우드 GPU 임대와 어떻게 다릅니까?
+- 데스크톱은 한 번에 구매하는 방식이며, 소프트웨어와 네트워크 설정이 데이터를 밖으로 보내지 않는 한 모델과 요청을 로컬 하드웨어에 둘 수 있고 시간당 과금이 없습니다. 임대 클라우드 GPU는 초기 비용이 없지만 시간 단위로 과금되고 데이터를 제공업체에 보내야 합니다. Mac Studio M5 Ultra가 $5,499(한국: 9,490,000원)부터, 128 GB DGX Spark가 $6,950인 상황에서 손익분기점은 워크로드가 얼마나 꾸준한지에 달려 있습니다.
+- 아니요. 용량은 모델을 불러올 수 있는지만 결정하고, 속도는 메모리 대역폭과 연산 성능에 좌우됩니다. M5 Ultra는 1.2 TB/s, DGX Spark는 273 GB/s, Ryzen AI Max+ 395는 약 256 GB/s로 표기되므로, 같은 모델이라면 후자 두 기기에서 토큰 생성이 일반적으로 더 느립니다. 전문가 혼합(MoE) 모델은 토큰마다 활성 파라미터만 읽기 때문에 전체 크기가 시사하는 것보다 빠르게 실행됩니다.
+- 이 추세는 특정 하드웨어 제조사에만 해당합니까?
+- 아니요. Apple(Mac Studio M5 Ultra), NVIDIA(DGX Spark 및 파트너의 GB10 시스템), AMD(Ryzen AI Max+ 395 및 495 미니 PC) 모두 통합 메모리 데스크톱을 출하합니다. 메모리 용량, 대역폭, 가격이 다르므로 카테고리가 아니라 구체적인 구성을 비교하십시오.
+- Frontier Model Forum은 프론티어 AI를 최첨단을 이루는 범용 모델로 설명하며, 이 집합은 분야의 발전에 따라 바뀝니다([Frontier Model Forum](https://www.frontiermodelforum.org/about-us)). 따라서 프론티어급 오픈 웨이트 모델은 최고의 클로즈드 모델에 가장 가까운 오픈 모델을 뜻하고, Epoch AI는 그 거리를 개월 수로 측정합니다. 이 용어에는 정해진 파라미터 수가 없습니다.
+- 512 GB Mac Studio에서 GLM-5.3, DeepSeek V4 Pro, Kimi K3.1 Pro를 실행할 수 있습니까?
+- GLM-5.3(또는 763B DeepSeek V4.1 Flash)만 가능하며 아슬아슬합니다. 512 GB 구성은 Macworld의 2026년 10월 28일 보도에 따르면 최소 $22,299입니다. PromptQuorum의 대략적인 계산으로는 7,530억 파라미터 모델의 4비트 가중치가 약 380 GB여서 컨텍스트 캐시에 쓸 여유가 많지 않습니다. DeepSeek V4 Pro(1.6조 파라미터), Amazon Ergo(1.1조), Kimi K3.1 Pro(2.8조)는 훨씬 크므로 멀티 GPU 서버나 클러스터가 필요합니다. 그렇게 강하
+- 여러 대의 데스크톱을 묶어 더 큰 모델을 실행할 수 있습니까?
+- Apple은 최대 4대의 Mac Studio를 Thunderbolt 5와 RDMA로 클러스터링할 수 있고 4대 구성에서 AI 추론이 최대 3배 빨라진다고 밝혔습니다. NVIDIA는 64 GB DGX Spark 2대를 클러스터링하면 최대 2,000억 파라미터 모델을 지원하고 자체 Qwen3.8-27B 테스트에서 최대 1.7배의 성능을 낸다고 밝혔습니다. 둘 다 제조사 수치이며 PromptQuorum은 측정하지 않았습니다.
+- 지금 사야 할까요, 가격이 내려갈 때까지 기다려야 할까요?
+- 2026년에 가격이 올랐습니다. TrendForce는 11월 27일 기본 시나리오에서 일반 DRAM 계약 가격 상승 폭이 2027년에 줄고 2028년 1분기부터 가격이 내려갈 것으로 보며, 비관 시나리오에서는 2027년 4분기에 반전됩니다. PromptQuorum은 기다리는 것이 계획이 아니라 도박이라고 봅니다. 가끔 클라우드 GPU를 빌리는 것으로 충분하다면 빌리는 편이 메모리 최고가를 피할 수 있고, 로컬에서만 처리해야 한다면 주문 전에 각 제조사의 최신 가격을 확인하세요.
+- [Apple Newsroom: M5 Max와 M5 Ultra 탑재 Mac Studio](https://www.apple.com/kr/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/) - 메모리 구성, 대역폭, 시작 가격, 클러스터 설명, 2026년 12월 22일에 읽음
+- [Macworld: 512 GB Mac Studio 출하 시작](https://macworld.com/article/3271691/the-mac-studio-with-512gb-of-ram-is-shipping-and-it-costs-new-car-money.html) - 256 GB와 512 GB 가격, 2026년 10월 28일
+- [PC Watch: Mac Studio M5 Ultra 리뷰 기사](https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html) - M5 Ultra의 96 GB, 256 GB, 512 GB 구성을 제시(일본어), 2026년 12월 7일
+- [The Register: Nvidia, $4,999 DGX Spark 공개](https://www.theregister.com/systems/2026/10/02/nvidia-debuts-4999-dgx-spark-with-half-the-ram-and-storage-amid-memory-crunch/5300622)와 [ServeTheHome](https://www.servethehome.com/nvidia-dgx-spark-64gb-launched-and-big-128gb-gb10-price-increases/?type=News)
+- [NVIDIA 블로그: DGX Spark 64 GB](https://blogs.nvidia.com/blog/local-ai-dgx-spark-64gb-sync/) - 1,000억 파라미터 한도와 2대 클러스터 설명, 2026년 10월 2일
+- [TrendForce: 2026년 4분기 메모리 계약 가격 전망](https://www.trendforce.com/presscenter/news/20260930-13258.html)과 [2026년 11월 27일 전망](https://trendforce.com/presscenter/news/20261127-13327.html) - DRAM과 NAND 예측
+- [Epoch AI: 오픈 모델은 클로즈드 모델보다 4개월 뒤처짐](https://epoch.ai/data-insights/open-closed-eci-gap)과 [사이버 업데이트](https://epoch.ai/data-insights/open-closed-cyber-eci-gap) - 오픈 모델과 클로즈드 모델의 능력 격차
+- [Sebastian Raschka: 오픈 웨이트 모델은 얼마나 뒤처졌나](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models) - 공개 시점 격차(일), 2026년 12월 3일, 12월 19일 업데이트
+- [Frontier Model Forum: About us](https://www.frontiermodelforum.org/about-us) - 프론티어 AI의 정의
+- [ComputingForGeeks: Ryzen AI Max+ 495 vs 395](https://computingforgeeks.com/ryzen-ai-max-495-vs-395/), [Wccftech: Ryzen AI Halo](https://wccftech.com/amd-tackles-nvidia-4679-usd-dgx-spark-ai-pc-with-its-3999-ryzen-ai-halo-now-available/amp/), [BuySellRAM: RTX 5090 호가](https://www.buysellram.com/blog
