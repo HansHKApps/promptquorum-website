@@ -1334,6 +1334,7 @@ const HUB_THEMES: Array<{
       'voiceink-review',
       'macparakeet-review',
       'murmure-review',
+      'voicetypr-review',
       'affine-review',
       'scrypted-review',
       'openvoiceos-review',
