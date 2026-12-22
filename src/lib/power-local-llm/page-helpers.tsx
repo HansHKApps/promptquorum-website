@@ -1102,6 +1102,7 @@ const HUB_THEMES: Array<{
       'skales-review',
       'halo-review',
       'sentient-os-review',
+      'turnstone-review',
       'rowboat-review',
       'locul-review',
       'metagpt-review',

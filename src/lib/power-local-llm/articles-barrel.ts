@@ -98,6 +98,7 @@ import { article as a_affine_review } from './articles/affine-review'
 import { article as a_grist_review } from './articles/grist-review'
 import { article as a_silverbullet_review } from './articles/silverbullet-review'
 import { article as a_netron_review } from './articles/netron-review'
+import { article as a_turnstone_review } from './articles/turnstone-review'
 import { article as a_docmost_review } from './articles/docmost-review'
 import { article as a_openflowkit_review } from './articles/openflowkit-review'
 import { article as a_kiln_review } from './articles/kiln-review'
@@ -977,6 +978,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'grist-review': a_grist_review,
   'silverbullet-review': a_silverbullet_review,
   'netron-review': a_netron_review,
+  'turnstone-review': a_turnstone_review,
   'docmost-review': a_docmost_review,
   'openflowkit-review': a_openflowkit_review,
   'kiln-review': a_kiln_review,
