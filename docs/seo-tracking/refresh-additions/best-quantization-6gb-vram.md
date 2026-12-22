@@ -1,0 +1,684 @@
+
+## 2026-12-22 (vs origin/main)
+- Best LLM Quantization for 6 GB VRAM: How to Choose
+- Q4_K_M fits 8B LLMs on 6 GB VRAM: a 4.6–5.0 GB file plus a 4k KV cache. Q5_K_M is tight; Q6_K and Q8_0 do not fit. Quality cost per level included.
+- Qwen3 14B at Q4_K_M is 9 GB: not viable on 6 GB, so use a smaller model; whether a smaller model at a higher level beats the same model at a lower level depends on your task, so test both
+- Quality cost on Llama 3 8B (llama.cpp perplexity README, F16 baseline, calculated): Q8_0 +0.02%, Q5_K_M +0.89%, Q4_K_M +2.8%, Q3_K_M +10.5%, Q2_K +56.4%
+- To estimate a model that is not in the table, use file size ≈ parameters × bits per weight ÷ 8. PromptQuorum arithmetic for Qwen3 8B: 8.19 billion parameters (Ollama library) × 4.89 bits per weight (llama.cpp table, Q4_K_M) ÷ 8 ≈ 5.01 GB, close to the 5.03 GB file on Hugging Face.
+- PromptQuorum read the llama.cpp quantize and perplexity READMEs, the Hugging Face model cards and the Ollama library pages on 22 December 2026. File sizes can change when a repository is re-uploaded, so compare them with the current file listing before you download.
+- What Each Quantization Level Costs in Quality
+- **The llama.cpp perplexity README measures the quality loss for Llama 3 8B: Q4_K_M raises perplexity by 2.8% over F16, Q3_K_M by 10.5% and Q2_K by 56.4%.** The table shows the README rows without an importance matrix (wikitext-2, CUDA, RTX 4090). The last column is PromptQuorum arithmetic: level ÷ F
+- Perplexity measures how well a model predicts text, not how well it solves your task, and one model is not every model. The README\'s older table for Llama 2 70B lists smaller increases (Q4_K_M +1.20%, Q3_K_M +4.72%, Q2_K +8.82%), which points to larger models losing less; it is a different model ge
+- IQ4_XS is a smaller 4-bit option. In the README rows that use an importance matrix ("WT 10m"), Llama 3 8B IQ4_XS is 4.14 GiB at perplexity 6.460 and Q4_K_M is 4.58 GiB at 6.383: 0.44 GiB smaller and 1.2% higher perplexity (calculated). These rows depend on the calibration data used for the matrix.
+- If an 8B model leaves too little context headroom, two options use about the same memory, and PromptQuorum has not measured which gives better answers: a smaller model at a higher level, or the same 8B model at a lower level. Qwen3 4B at Q8_0 is a 4.28 GB file on [Hugging Face](https://huggingface.c
+- Qwen\'s own repository has no Q3_K_M file. The third-party [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) repository lists Qwen3 8B at Q3_K_M as 4.12 GB, about 4.40 GiB with a 4k cache (calculated). On Llama 3 8B, Q3_K_M costs more quality than Q4_K_M (table above); for these 
+- `ollama run phi4-mini` is a 3.8B model listed at 2.5 GB in the Ollama library. At Q8_0 (8.5 bits per weight in the llama.cpp table) a 3.8B model would be about 4.0 GB by calculation (3.8 × 10⁹ × 8.5 / 8 bytes).
+- Qwen3.5 is Qwen\'s newer small-model family (Apache-2.0, text and image input). The [Ollama library](https://ollama.com/library/qwen3.5) lists `qwen3.5:4b` at 3.3 GB, which fits 6 GB, and `qwen3.5:9b` at 6.6 GB, which does not. Qwen3.5 mixes linear-attention and full-attention layers, so the KV cach
+- How do I choose a quantization level for an LLM based on VRAM requirements?
+- Add the model file, the KV cache for the context length you need and some room for the runtime and display, then take the highest level that still fits. File size ≈ parameters × bits per weight ÷ 8; KV cache = 2 × layers × KV heads × head dimension × tokens × bytes per value. For an 8B model on 6 GB
+- Which is better on 6 GB VRAM: Qwen3 4B at Q8_0 or Qwen3 8B at Q3_K_M, and how much VRAM do they use?
+- Both fit. Qwen3 4B at Q8_0 is a 4.28 GB file, about 4.55 GiB with a 4k cache; Qwen3 8B at Q3_K_M is a 4.12 GB third-party file (unsloth), about 4.40 GiB with a 4k cache (both calculated). PromptQuorum has not benchmarked the two and found no source that compares them; the llama.cpp perplexity table 
+- Does Qwen3 4B run on 6 GB VRAM, and at which quantization?
+- Yes, at every level in Qwen\'s GGUF repository: Q4_K_M is 2.50 GB, Q5_K_M 2.89 GB, Q6_K 3.31 GB and Q8_0 4.28 GB. With a 4k KV cache of 0.56 GiB (calculated), even Q8_0 totals about 4.55 GiB. Generation speed depends on your GPU, and PromptQuorum has not measured it.
+- What is the difference between Q6_K and Q8_0?
+- On Llama 3 8B, the llama.cpp perplexity README shows Q6_K at +0.32% and Q8_0 at +0.02% over F16 (calculated), for files of 6.14 and 7.96 GiB. Neither 8B file fits 6 GB. For a 4B model both fit (Qwen3 4B: Q6_K 3.31 GB, Q8_0 4.28 GB), and whether the small perplexity gap shows in your task has not bee
+- Can I quantize the KV cache to save VRAM on a 6 GB card?
+- Yes in Ollama. The Ollama FAQ describes `OLLAMA_KV_CACHE_TYPE`: f16 is the default, q8_0 uses about half the memory with a very small loss of precision, and q4_0 about a quarter. It requires Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). For Qwen3 8B at 4k, about half of 0.56 GiB is roughly 0.28 GiB 
+- Does Qwen3.5 9B fit in 6 GB VRAM?
+- Not in Ollama: the library lists `qwen3.5:9b` at 6.6 GB (Q4_K_M, text and image). The third-party unsloth text weights are smaller, at 5.68 GB for Q4_K_M (about 5.29 GiB) and 4.67 GB for Q3_K_M, but Q4_K_M leaves only about 0.7 GiB of a 6 GiB card before the KV cache and runtime. Qwen3.5 4B (3.3 GB 
+- Beste LLM-Quantisierung für 6 GB VRAM: Stufe wählen
+- Q4_K_M passt für 8B-LLMs auf 6 GB VRAM: 4,6–5,0 GB Datei plus 4k-KV-Cache. Q5_K_M ist knapp, Q6_K und Q8_0 passen nicht. Mit Qualitätskosten je Stufe.
+- Qwen3 14B bei Q4_K_M ist 9 GB groß: auf 6 GB nicht praktikabel, nehmen Sie also ein kleineres Modell; ob ein kleineres Modell bei höherer Stufe das gleiche Modell bei niedrigerer Stufe schlägt, hängt von Ihrer Aufgabe ab, testen Sie beides
+- Qualitätskosten bei Llama 3 8B (llama.cpp-Perplexity-README, Basis F16, berechnet): Q8_0 +0,02%, Q5_K_M +0,89%, Q4_K_M +2,8%, Q3_K_M +10,5%, Q2_K +56,4%
+- Für ein Modell, das nicht in der Tabelle steht, gilt Dateigröße ≈ Parameter × Bit pro Gewicht ÷ 8. Rechnung von PromptQuorum für Qwen3 8B: 8,19 Milliarden Parameter (Ollama-Bibliothek) × 4,89 Bit pro Gewicht (llama.cpp-Tabelle, Q4_K_M) ÷ 8 ≈ 5,01 GB, nahe an der 5,03-GB-Datei auf Hugging Face.
+- PromptQuorum hat die llama.cpp-READMEs zu quantize und perplexity, die Hugging-Face-Modellkarten und die Seiten der Ollama-Bibliothek am 22. Dezember 2026 gelesen. Dateigrößen können sich ändern, wenn ein Repository neu hochgeladen wird; vergleichen Sie sie vor dem Download mit der aktuellen Dateili
+- Was jede Quantisierungsstufe an Qualität kostet
+- **Das Perplexity-README von llama.cpp misst den Qualitätsverlust bei Llama 3 8B: Q4_K_M erhöht die Perplexität gegenüber F16 um 2,8%, Q3_K_M um 10,5% und Q2_K um 56,4%.** Die Tabelle zeigt die README-Zeilen ohne Importance-Matrix (wikitext-2, CUDA, RTX 4090). Die letzte Spalte ist eine Rechnung von 
+- Die Perplexität misst, wie gut ein Modell Text vorhersagt, nicht wie gut es Ihre Aufgabe löst, und ein Modell steht nicht für alle. Die ältere README-Tabelle für Llama 2 70B nennt kleinere Anstiege (Q4_K_M +1,20%, Q3_K_M +4,72%, Q2_K +8,82%); das deutet darauf hin, dass größere Modelle weniger verli
+- IQ4_XS ist eine kleinere 4-Bit-Option. In den README-Zeilen mit Importance-Matrix („WT 10m“) ist Llama 3 8B als IQ4_XS 4,14 GiB groß bei einer Perplexität von 6,460, als Q4_K_M 4,58 GiB bei 6,383: 0,44 GiB kleiner und 1,2% höhere Perplexität (berechnet). Diese Zeilen hängen von den Kalibrierdaten de
+- Lässt ein 8B-Modell zu wenig Kontextspielraum, verbrauchen zwei Optionen etwa gleich viel Speicher, und PromptQuorum hat nicht gemessen, welche bessere Antworten liefert: ein kleineres Modell auf höherer Stufe oder dasselbe 8B-Modell auf niedrigerer Stufe. Qwen3 4B bei Q8_0 ist auf [Hugging Face](ht
+- Das Qwen-Repository selbst enthält keine Q3_K_M-Datei. Das Drittanbieter-Repository [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) listet Qwen3 8B bei Q3_K_M mit 4,12 GB, mit 4k-Cache etwa 4,40 GiB (berechnet). Bei Llama 3 8B kostet Q3_K_M mehr Qualität als Q4_K_M (Tabelle obe
+- `ollama run phi4-mini` ist ein 3,8B-Modell, das die Ollama-Bibliothek mit 2,5 GB listet. Bei Q8_0 (8,5 Bit pro Gewicht laut llama.cpp-Tabelle) wäre ein 3,8B-Modell rechnerisch etwa 4,0 GB groß (3,8 × 10⁹ × 8,5 / 8 Byte).
+- Qwen3.5 ist die neuere Familie kleiner Qwen-Modelle (Apache-2.0, Text- und Bildeingabe). Die [Ollama-Bibliothek](https://ollama.com/library/qwen3.5) listet `qwen3.5:4b` mit 3,3 GB, das passt in 6 GB, und `qwen3.5:9b` mit 6,6 GB, das passt nicht. Qwen3.5 mischt Linear-Attention- und Full-Attention-Sc
+- Wie wähle ich eine Quantisierungsstufe für ein LLM anhand des VRAM-Bedarfs?
+- Addieren Sie Modelldatei, KV-Cache für die benötigte Kontextlänge und etwas Reserve für Laufzeit und Bildschirmausgabe, und nehmen Sie die höchste Stufe, die noch passt. Dateigröße ≈ Parameter × Bit pro Gewicht ÷ 8; KV-Cache = 2 × Schichten × KV-Köpfe × Kopfdimension × Token × Byte pro Wert. Für ein
+- Was ist bei 6 GB VRAM besser: Qwen3 4B bei Q8_0 oder Qwen3 8B bei Q3_K_M, und wie viel VRAM brauchen sie?
+- Beide passen. Qwen3 4B bei Q8_0 ist eine 4,28-GB-Datei, mit 4k-Cache etwa 4,55 GiB; Qwen3 8B bei Q3_K_M ist eine 4,12-GB-Datei eines Drittanbieters (unsloth), mit 4k-Cache etwa 4,40 GiB (beides berechnet). PromptQuorum hat die beiden nicht gemessen und keine Quelle gefunden, die sie vergleicht; die 
+- Läuft Qwen3 4B auf 6 GB VRAM, und mit welcher Quantisierung?
+- Ja, auf jeder Stufe im GGUF-Repository von Qwen: Q4_K_M ist 2,50 GB groß, Q5_K_M 2,89 GB, Q6_K 3,31 GB und Q8_0 4,28 GB. Mit einem 4k-KV-Cache von 0,56 GiB (berechnet) kommt selbst Q8_0 auf etwa 4,55 GiB. Die Generierungsgeschwindigkeit hängt von Ihrer GPU ab; PromptQuorum hat sie nicht gemessen.
+- Was ist der Unterschied zwischen Q6_K und Q8_0?
+- Bei Llama 3 8B zeigt das Perplexity-README von llama.cpp Q6_K mit +0,32% und Q8_0 mit +0,02% gegenüber F16 (berechnet), bei Dateien von 6,14 und 7,96 GiB. Keine der beiden 8B-Dateien passt in 6 GB. Bei einem 4B-Modell passen beide (Qwen3 4B: Q6_K 3,31 GB, Q8_0 4,28 GB); ob sich die kleine Perplexitä
+- Kann ich den KV-Cache quantisieren, um auf einer 6-GB-Karte VRAM zu sparen?
+- In Ollama ja. Die Ollama-FAQ beschreibt `OLLAMA_KV_CACHE_TYPE`: f16 ist der Standard, q8_0 braucht etwa die Hälfte des Speichers bei sehr geringem Genauigkeitsverlust, q4_0 etwa ein Viertel. Voraussetzung ist Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). Bei Qwen3 8B und 4k ist etwa die Hälfte von 0
+- Passt Qwen3.5 9B in 6 GB VRAM?
+- In Ollama nicht: Die Bibliothek listet `qwen3.5:9b` mit 6,6 GB (Q4_K_M, Text und Bild). Die Text-Gewichte von unsloth (Drittanbieter) sind kleiner, mit 5,68 GB bei Q4_K_M (etwa 5,29 GiB) und 4,67 GB bei Q3_K_M, doch Q4_K_M lässt auf einer 6-GiB-Karte vor KV-Cache und Laufzeit nur etwa 0,7 GiB frei. 
+- Meilleure quantisation LLM pour 6 Go de VRAM : le choix
+- Q4_K_M convient aux LLM 8B avec 6 Go de VRAM : fichier de 4,6–5,0 Go plus cache KV de 4k. Q5_K_M est juste ; Q6_K et Q8_0 ne tiennent pas. Avec sources.
+- Qwen3 14B en Q4_K_M fait 9 Go : inutilisable sur 6 Go, choisissez donc un modèle plus petit ; savoir si un modèle plus petit à un niveau supérieur bat le même modèle à un niveau inférieur dépend de votre tâche, testez les deux
+- Coût en qualité sur Llama 3 8B (README perplexity de llama.cpp, base F16, calculé) : Q8_0 +0,02 %, Q5_K_M +0,89 %, Q4_K_M +2,8 %, Q3_K_M +10,5 %, Q2_K +56,4 %
+- Pour estimer un modèle absent du tableau, utilisez taille du fichier ≈ paramètres × bits par poids ÷ 8. Calcul de PromptQuorum pour Qwen3 8B : 8,19 milliards de paramètres (bibliothèque Ollama) × 4,89 bits par poids (tableau llama.cpp, Q4_K_M) ÷ 8 ≈ 5,01 Go, proche du fichier de 5,03 Go sur Hugging 
+- PromptQuorum a lu les README quantize et perplexity de llama.cpp, les fiches de modèle Hugging Face et les pages de la bibliothèque Ollama le 22 décembre 2026. Les tailles de fichier peuvent changer lorsqu\'un dépôt est remis en ligne ; comparez-les à la liste de fichiers actuelle avant de télécharg
+- Ce que chaque niveau de quantisation coûte en qualité
+- **Le README perplexity de llama.cpp mesure la perte de qualité sur Llama 3 8B : Q4_K_M augmente la perplexité de 2,8 % par rapport à F16, Q3_K_M de 10,5 % et Q2_K de 56,4 %.** Le tableau reprend les lignes du README sans matrice d\'importance (wikitext-2, CUDA, RTX 4090). La dernière colonne est un 
+- La perplexité mesure la capacité d\'un modèle à prédire du texte, pas à résoudre votre tâche, et un modèle ne vaut pas pour tous. L\'ancien tableau du README pour Llama 2 70B indique des hausses plus faibles (Q4_K_M +1,20 %, Q3_K_M +4,72 %, Q2_K +8,82 %), ce qui laisse penser que les grands modèles 
+- IQ4_XS est une option 4 bits plus petite. Dans les lignes du README avec matrice d\'importance (« WT 10m »), Llama 3 8B en IQ4_XS fait 4,14 GiB pour une perplexité de 6,460, contre 4,58 GiB et 6,383 en Q4_K_M : 0,44 GiB de moins et 1,2 % de perplexité en plus (calculé). Ces lignes dépendent des donn
+- Si un modèle 8B laisse trop peu de marge de contexte, deux options occupent à peu près la même mémoire, et PromptQuorum n\'a pas mesuré laquelle donne de meilleures réponses : un modèle plus petit à un niveau supérieur, ou le même modèle 8B à un niveau inférieur. Qwen3 4B en Q8_0 est un fichier de 4
+- Le dépôt de Qwen n\'a pas de fichier Q3_K_M. Le dépôt tiers [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) indique Qwen3 8B en Q3_K_M à 4,12 Go, soit environ 4,40 GiB avec un cache de 4k (calculé). Sur Llama 3 8B, Q3_K_M coûte plus de qualité que Q4_K_M (tableau ci-dessus) ; p
+- `ollama run phi4-mini` est un modèle 3.8B que la bibliothèque Ollama indique à 2,5 Go. En Q8_0 (8,5 bits par poids dans le tableau llama.cpp), un modèle 3.8B ferait environ 4,0 Go par le calcul (3,8 × 10⁹ × 8,5 / 8 octets).
+- Qwen3.5 est la famille plus récente de petits modèles de Qwen (Apache-2.0, entrée texte et image). La [bibliothèque Ollama](https://ollama.com/library/qwen3.5) indique `qwen3.5:4b` à 3,3 Go, ce qui tient dans 6 Go, et `qwen3.5:9b` à 6,6 Go, ce qui ne tient pas. Qwen3.5 mélange des couches d\'attenti
+- Comment choisir un niveau de quantisation pour un LLM selon la VRAM requise ?
+- Additionnez le fichier du modèle, le cache KV pour la longueur de contexte voulue et une marge pour l\'environnement d\'exécution et l\'affichage, puis prenez le niveau le plus élevé qui tient encore. Taille du fichier ≈ paramètres × bits par poids ÷ 8 ; cache KV = 2 × couches × têtes KV × dimension
+- Que vaut mieux avec 6 Go de VRAM : Qwen3 4B en Q8_0 ou Qwen3 8B en Q3_K_M, et quelle VRAM utilisent-ils ?
+- Les deux tiennent. Qwen3 4B en Q8_0 est un fichier de 4,28 Go, environ 4,55 GiB avec un cache de 4k ; Qwen3 8B en Q3_K_M est un fichier tiers de 4,12 Go (unsloth), environ 4,40 GiB avec un cache de 4k (tout calculé). PromptQuorum n\'a pas testé les deux et n\'a trouvé aucune source qui les compare ;
+- Qwen3 4B tourne-t-il avec 6 Go de VRAM, et à quelle quantisation ?
+- Oui, à tous les niveaux du dépôt GGUF de Qwen : Q4_K_M fait 2,50 Go, Q5_K_M 2,89 Go, Q6_K 3,31 Go et Q8_0 4,28 Go. Avec un cache KV de 4k de 0,56 GiB (calculé), même Q8_0 atteint environ 4,55 GiB. La vitesse de génération dépend de votre GPU ; PromptQuorum ne l\'a pas mesurée.
+- Quelle est la différence entre Q6_K et Q8_0 ?
+- Sur Llama 3 8B, le README perplexity de llama.cpp indique Q6_K à +0,32 % et Q8_0 à +0,02 % par rapport à F16 (calculé), pour des fichiers de 6,14 et 7,96 GiB. Aucun des deux fichiers 8B ne tient dans 6 Go. Pour un modèle 4B, les deux tiennent (Qwen3 4B : Q6_K 3,31 Go, Q8_0 4,28 Go) ; savoir si le fa
+- Puis-je quantifier le cache KV pour économiser de la VRAM sur une carte de 6 Go ?
+- Oui dans Ollama. La FAQ d\'Ollama décrit `OLLAMA_KV_CACHE_TYPE` : f16 est la valeur par défaut, q8_0 utilise environ la moitié de la mémoire avec une très faible perte de précision, et q4_0 environ un quart. Flash Attention est requis (`OLLAMA_FLASH_ATTENTION=1`). Pour Qwen3 8B à 4k, la moitié de 0,
+- Qwen3.5 9B tient-il dans 6 Go de VRAM ?
+- Pas dans Ollama : la bibliothèque indique `qwen3.5:9b` à 6,6 Go (Q4_K_M, texte et image). Les poids texte tiers d\'unsloth sont plus petits, 5,68 Go en Q4_K_M (environ 5,29 GiB) et 4,67 Go en Q3_K_M, mais Q4_K_M ne laisse qu\'environ 0,7 GiB sur une carte de 6 GiB avant le cache KV et l\'environneme
+- 6GB VRAMの量子化選び：Q4_K_MとQ5_K_M
+- 6 GB VRAMの8B LLMはQ4_K_Mが適合：4.6〜5.0 GBのファイルに4kのKVキャッシュを足しても収まります。Q5_K_Mは余裕なし、Q6_K以上は不可。品質への影響も掲載。
+- Qwen3 14B の Q4_K_M は 9 GB：6 GB では実用的でないため、より小さいモデルを使います。小さいモデルの高いレベルが、同じモデルの低いレベルより良いかはタスク次第なので、両方を試してください
+- Llama 3 8B での品質コスト（llama.cpp perplexity README、F16 基準、計算値）：Q8_0 +0.02%、Q5_K_M +0.89%、Q4_K_M +2.8%、Q3_K_M +10.5%、Q2_K +56.4%
+- 表にないモデルは、ファイルサイズ ≈ パラメータ数 × 1 重みあたりのビット数 ÷ 8 で見積もれます。PromptQuorum による Qwen3 8B の計算：81.9 億パラメータ（Ollama ライブラリ）× 4.89 ビット（llama.cpp の表、Q4_K_M）÷ 8 ≈ 5.01 GB で、Hugging Face の 5.03 GB のファイルに近い値です。
+- PromptQuorum は llama.cpp の quantize と perplexity の README、Hugging Face のモデルカード、Ollama ライブラリのページを 2026年12月22日に読み取りました。リポジトリが再アップロードされるとファイルサイズが変わることがあるため、ダウンロード前に最新のファイル一覧と比べてください。
+- **llama.cpp の perplexity README は Llama 3 8B の品質低下を測っています。F16 に対して Q4_K_M はパープレキシティが 2.8%、Q3_K_M は 10.5%、Q2_K は 56.4% 上がります。** 表は README の重要度行列なしの行（wikitext-2、CUDA、RTX 4090）です。最後の列は PromptQuorum の計算（レベル ÷ F16 − 1）です。パープレキシティは低いほど良い値です。
+- パープレキシティはモデルがテキストをどれだけ予測できるかを示す値で、あなたのタスクをどれだけ解けるかを示すものではなく、1 つのモデルがすべてのモデルを代表するわけでもありません。README の古い Llama 2 70B の表では上昇幅が小さく（Q4_K_M +1.20%、Q3_K_M +4.72%、Q2_K +8.82%）、大きいモデルほど劣化が小さい傾向がうかがえますが、モデルの世代が違うため、比較ではなく傾向として読んでください。
+- IQ4_XS はより小さい 4 ビットの選択肢です。README の重要度行列あり（「WT 10m」）の行では、Llama 3 8B の IQ4_XS は 4.14 GiB でパープレキシティ 6.460、Q4_K_M は 4.58 GiB で 6.383 です。0.44 GiB 小さく、パープレキシティは 1.2% 高くなります（計算値）。これらの行は行列の作成に使った較正データに依存します。
+- 8B モデルではコンテキストの余裕が足りない場合、ほぼ同じメモリ量の選択肢が 2 つあり、どちらの回答が良いかは PromptQuorum では測定していません。小さいモデルの高いレベルか、同じ 8B モデルの低いレベルです。Qwen3 4B の Q8_0 は [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF) で 4.28 GB のファイル（約 3.99 GiB）です。8B モデルと同じ 36 層、8 個のキー・バリューヘッド、ヘッド次元 128 なので、4k のキャッシュも同じ 0.56 GiB 増え、合計は約 4.55 Gi
+- Qwen 公式リポジトリには Q3_K_M のファイルがありません。サードパーティの [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) では、Qwen3 8B の Q3_K_M が 4.12 GB で、4k のキャッシュを足すと約 4.40 GiB です（計算値）。Llama 3 8B では Q3_K_M は Q4_K_M より品質の低下が大きい（上の表）ため、この 2 つの Qwen3 モデルは自分のプロンプトで両方試してください。
+- `ollama run phi4-mini` は 3.8B モデルで、Ollama ライブラリでは 2.5 GB です。Q8_0（llama.cpp の表で 1 重みあたり 8.5 ビット）では、3.8B モデルは計算上約 4.0 GB になります（3.8 × 10⁹ × 8.5 / 8 バイト）。
+- 日本語中心の用途なら、日本語モデルも選択肢です。例として [SakanaAI/TinySwallow-1.5B-Instruct-GGUF](https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-GGUF) は Q8_0 が 1.65 GB、Q5_K_M が 1.13 GB で、6 GB に余裕で収まります。ライセンスと性能はモデルカードで確認してください。PromptQuorum は性能を測定していません。
+- Qwen3.5 は Qwen の新しい小型モデルシリーズです（Apache-2.0、テキストと画像の入力）。[Ollama ライブラリ](https://ollama.com/library/qwen3.5)では `qwen3.5:4b` が 3.3 GB で 6 GB に収まり、`qwen3.5:9b` は 6.6 GB で収まりません。Qwen3.5 は線形アテンション層とフルアテンション層を混在させているため、上の KV キャッシュの式はフルアテンション層にのみ当てはまります。計算の前にモデルの config.json で層構成を確認してください。
+- VRAM 要件から LLM の量子化レベルを選ぶにはどうすればよいですか？
+- モデルのファイル、必要なコンテキスト長の KV キャッシュ、ランタイムと画面出力の余裕を足し、収まる中で最も高いレベルを選びます。ファイルサイズ ≈ パラメータ数 × 1 重みあたりのビット数 ÷ 8、KV キャッシュ = 2 × 層数 × KV ヘッド数 × ヘッド次元 × トークン数 × 1 値あたりのバイト数です。6 GB の 8B モデルでは Q4_K_M になります：5.03 GB に 4k の 0.56 GiB を足して約 5.25 GiB です（計算値）。結果は `ollama ps` で確認してください。
+- 6 GB VRAM では Qwen3 4B の Q8_0 と Qwen3 8B の Q3_K_M のどちらが良く、VRAM はどれくらい使いますか？
+- どちらも収まります。Qwen3 4B の Q8_0 は 4.28 GB のファイルで、4k のキャッシュを足すと約 4.55 GiB です。Qwen3 8B の Q3_K_M はサードパーティ（unsloth）の 4.12 GB のファイルで、4k のキャッシュを足すと約 4.40 GiB です（いずれも計算値）。PromptQuorum はこの 2 つを測定しておらず、両者を比較した資料も見つけていません。llama.cpp の perplexity の表は 1 つのモデルのレベル同士しか比べていません（Llama 3 8B で Q8_0 +0.02%、Q3_K_M +10.5%）。自分のプ
+- Qwen3 4B は 6 GB VRAM で動きますか？どの量子化が使えますか？
+- はい、Qwen の GGUF リポジトリにあるすべてのレベルで動きます。Q4_K_M は 2.50 GB、Q5_K_M は 2.89 GB、Q6_K は 3.31 GB、Q8_0 は 4.28 GB です。4k の KV キャッシュ 0.56 GiB（計算値）を足しても、Q8_0 は合計約 4.55 GiB です。生成速度は GPU によって異なり、PromptQuorum は測定していません。
+- Llama 3 8B では、llama.cpp の perplexity README で F16 に対して Q6_K が +0.32%、Q8_0 が +0.02%（計算値）で、ファイルは 6.14 GiB と 7.96 GiB です。8B のファイルはどちらも 6 GB に収まりません。4B モデルなら両方収まります（Qwen3 4B：Q6_K 3.31 GB、Q8_0 4.28 GB）。このわずかなパープレキシティの差がタスクに表れるかは、ここでは測定していません。
+- 6 GB のカードで KV キャッシュを量子化して VRAM を節約できますか？
+- Ollama では可能です。Ollama の FAQ は `OLLAMA_KV_CACHE_TYPE` を説明しています。既定は f16、q8_0 はメモリを約半分にし精度低下はごくわずか、q4_0 は約 4 分の 1 です。Flash Attention が必要です（`OLLAMA_FLASH_ATTENTION=1`）。Qwen3 8B の 4k では、0.56 GiB の約半分で、q8_0 なら約 0.28 GiB です（計算値）。
+- Qwen3.5 9B は 6 GB VRAM に収まりますか？
+- Ollama では収まりません。ライブラリでは `qwen3.5:9b` が 6.6 GB（Q4_K_M、テキストと画像）です。サードパーティの unsloth のテキスト用重みはより小さく、Q4_K_M が 5.68 GB（約 5.29 GiB）、Q3_K_M が 4.67 GB ですが、Q4_K_M では 6 GiB のカードに KV キャッシュとランタイム分の余裕が約 0.7 GiB しか残りません。Qwen3.5 4B（Ollama で 3.3 GB）は収まります。
+- 6 GB 显存跑 8B LLM 选 Q4_K_M：4.6–5.0 GB 的文件加 4k KV 缓存仍可容纳。Q5_K_M 余量很小，Q6_K 及以上放不下。含各等级的质量代价。
+- Qwen3 14B 的 Q4_K_M 为 9 GB：在 6 GB 上不可行，应改用更小的模型；小模型的高等级是否优于同一模型的低等级取决于你的任务，请两者都测试
+- Llama 3 8B 的质量代价（llama.cpp perplexity README，以 F16 为基准，计算值）：Q8_0 +0.02%，Q5_K_M +0.89%，Q4_K_M +2.8%，Q3_K_M +10.5%，Q2_K +56.4%
+- 表中没有的模型可按 文件大小 ≈ 参数量 × 每权重位数 ÷ 8 估算。PromptQuorum 对 Qwen3 8B 的计算：81.9 亿参数（Ollama 库）× 4.89 位（llama.cpp 表，Q4_K_M）÷ 8 ≈ 5.01 GB，与 Hugging Face 上 5.03 GB 的文件接近。
+- PromptQuorum 于 2026年12月22日读取了 llama.cpp 的 quantize 与 perplexity README、Hugging Face 模型卡和 Ollama 库页面。仓库重新上传后文件大小可能变化，下载前请与当前文件列表核对。
+- **llama.cpp 的 perplexity README 测量了 Llama 3 8B 的质量损失：相对 F16，Q4_K_M 的困惑度升高 2.8%，Q3_K_M 升高 10.5%，Q2_K 升高 56.4%。** 表中为 README 中不使用重要性矩阵的行（wikitext-2，CUDA，RTX 4090）。最后一列是 PromptQuorum 的计算：等级 ÷ F16 − 1。困惑度越低越好。
+- 困惑度衡量模型预测文本的能力，而不是解决你任务的能力，一个模型也不能代表所有模型。README 中较旧的 Llama 2 70B 表显示升幅更小（Q4_K_M +1.20%，Q3_K_M +4.72%，Q2_K +8.82%），说明大模型损失可能更少；但那是不同世代的模型，请当作趋势而非对比。
+- IQ4_XS 是更小的 4 位选项。在 README 使用重要性矩阵（“WT 10m”）的行中，Llama 3 8B 的 IQ4_XS 为 4.14 GiB，困惑度 6.460；Q4_K_M 为 4.58 GiB，困惑度 6.383：小 0.44 GiB，困惑度高 1.2%（计算值）。这些行取决于生成矩阵所用的校准数据。
+- 如果 8B 模型留给上下文的余量太少，有两个占用内存相近的选项，PromptQuorum 没有测量哪个回答更好：小模型用更高等级，或同一 8B 模型用更低等级。Qwen3 4B 的 Q8_0 在 [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF) 上为 4.28 GB（约 3.99 GiB）。它与 8B 模型同为 36 层、8 个键值头、头维度 128，因此 4k 缓存同样增加 0.56 GiB，总计约 4.55 GiB（计算值）。
+- Qwen 官方仓库没有 Q3_K_M 文件。第三方仓库 [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) 列出的 Qwen3 8B Q3_K_M 为 4.12 GB，加 4k 缓存约 4.40 GiB（计算值）。在 Llama 3 8B 上，Q3_K_M 的质量损失大于 Q4_K_M（见上表）；对这两个 Qwen3 模型，请用自己的提示词两者都测试。
+- `ollama run phi4-mini` 是 3.8B 模型，Ollama 库列为 2.5 GB。在 Q8_0（llama.cpp 表中每权重 8.5 位）下，3.8B 模型按计算约为 4.0 GB（3.8 × 10⁹ × 8.5 / 8 字节）。
+- Qwen3.5 是 Qwen 较新的小模型系列（Apache-2.0，支持文本和图像输入）。[Ollama 库](https://ollama.com/library/qwen3.5)列出 `qwen3.5:4b` 为 3.3 GB，可放入 6 GB；`qwen3.5:9b` 为 6.6 GB，放不下。Qwen3.5 混合使用线性注意力层和完整注意力层，因此上面的 KV 缓存公式只适用于其完整注意力层；计算前请在模型的 config.json 中查看层结构。
+- 把模型文件、所需上下文长度的 KV 缓存，以及运行时和显示输出的余量相加，选择仍能放下的最高等级。文件大小 ≈ 参数量 × 每权重位数 ÷ 8；KV 缓存 = 2 × 层数 × KV 头数 × 头维度 × tokens × 每个值的字节数。对 6 GB 上的 8B 模型，结果是 Q4_K_M：5.03 GB 加 4k 的 0.56 GiB 约为 5.25 GiB（计算值）。请用 `ollama ps` 检查结果。
+- 6 GB 显存上 Qwen3 4B 的 Q8_0 和 Qwen3 8B 的 Q3_K_M 哪个更好，各占多少显存？
+- 两者都放得下。Qwen3 4B 的 Q8_0 文件为 4.28 GB，加 4k 缓存约 4.55 GiB；Qwen3 8B 的 Q3_K_M 是第三方（unsloth）的 4.12 GB 文件，加 4k 缓存约 4.40 GiB（均为计算值）。PromptQuorum 没有测试这两者，也没有找到对比它们的资料；llama.cpp 的困惑度表只比较同一模型的不同等级（Llama 3 8B：Q8_0 +0.02%，Q3_K_M +10.5%）。请用自己的提示词两者都测试。
+- Qwen3 4B 能在 6 GB 显存上运行吗？用哪种量化？
+- 可以，Qwen 的 GGUF 仓库中的每个等级都可以：Q4_K_M 为 2.50 GB，Q5_K_M 为 2.89 GB，Q6_K 为 3.31 GB，Q8_0 为 4.28 GB。加上 4k 的 KV 缓存 0.56 GiB（计算值），Q8_0 总计也只有约 4.55 GiB。生成速度取决于你的 GPU，PromptQuorum 没有测量。
+- 在 Llama 3 8B 上，llama.cpp 的 perplexity README 显示相对 F16，Q6_K 为 +0.32%，Q8_0 为 +0.02%（计算值），文件分别为 6.14 和 7.96 GiB。这两个 8B 文件都放不进 6 GB。对于 4B 模型两者都放得下（Qwen3 4B：Q6_K 3.31 GB，Q8_0 4.28 GB）；这点很小的困惑度差距是否会体现在你的任务中，这里没有测量。
+- 可以量化 KV 缓存来节省 6 GB 显卡的显存吗？
+- Ollama 可以。Ollama 常见问题介绍了 `OLLAMA_KV_CACHE_TYPE`：默认是 f16，q8_0 使用约一半内存，精度损失很小，q4_0 约为四分之一。需要启用 Flash Attention（`OLLAMA_FLASH_ATTENTION=1`）。对 Qwen3 8B 的 4k，0.56 GiB 的约一半即 q8_0 下约 0.28 GiB（计算值）。
+- 在 Ollama 中放不下：库中 `qwen3.5:9b` 为 6.6 GB（Q4_K_M，文本和图像）。第三方 unsloth 的纯文本权重更小，Q4_K_M 为 5.68 GB（约 5.29 GiB），Q3_K_M 为 4.67 GB，但 Q4_K_M 在 6 GiB 显卡上留给 KV 缓存和运行时的空间只有约 0.7 GiB。Qwen3.5 4B（Ollama 中 3.3 GB）放得下。
+- Q4_K_M serve para LLMs 8B com 6 GB de VRAM: arquivo de 4,6–5,0 GB mais cache KV de 4k. Q5_K_M fica apertado; Q6_K e Q8_0 não cabem. Com fontes e cálculos.
+- O Qwen3 14B em Q4_K_M tem 9 GB: inviável em 6 GB, então use um modelo menor; se um modelo menor em nível mais alto supera o mesmo modelo em nível mais baixo depende da sua tarefa, teste os dois
+- Custo de qualidade no Llama 3 8B (README de perplexity do llama.cpp, base F16, calculado): Q8_0 +0,02%, Q5_K_M +0,89%, Q4_K_M +2,8%, Q3_K_M +10,5%, Q2_K +56,4%
+- Para estimar um modelo que não está na tabela, use tamanho do arquivo ≈ parâmetros × bits por peso ÷ 8. Cálculo da PromptQuorum para o Qwen3 8B: 8,19 bilhões de parâmetros (biblioteca do Ollama) × 4,89 bits por peso (tabela do llama.cpp, Q4_K_M) ÷ 8 ≈ 5,01 GB, perto do arquivo de 5,03 GB no Hugging 
+- A PromptQuorum leu os READMEs de quantize e perplexity do llama.cpp, os cartões de modelo do Hugging Face e as páginas da biblioteca do Ollama em 22 de dezembro de 2026. Os tamanhos de arquivo podem mudar quando um repositório é reenviado; compare-os com a lista de arquivos atual antes de baixar.
+- O que cada nível de quantização custa em qualidade
+- **O README de perplexity do llama.cpp mede a perda de qualidade no Llama 3 8B: o Q4_K_M aumenta a perplexidade em 2,8% sobre o F16, o Q3_K_M em 10,5% e o Q2_K em 56,4%.** A tabela mostra as linhas do README sem matriz de importância (wikitext-2, CUDA, RTX 4090). A última coluna é um cálculo da Promp
+- A perplexidade mede o quanto um modelo prevê texto, não o quanto ele resolve a sua tarefa, e um modelo não representa todos. A tabela mais antiga do README para o Llama 2 70B mostra aumentos menores (Q4_K_M +1,20%, Q3_K_M +4,72%, Q2_K +8,82%), o que indica que modelos maiores perdem menos; é outra g
+- O IQ4_XS é uma opção de 4 bits menor. Nas linhas do README com matriz de importância ("WT 10m"), o Llama 3 8B em IQ4_XS tem 4,14 GiB e perplexidade 6,460, e em Q4_K_M tem 4,58 GiB e 6,383: 0,44 GiB menor e 1,2% mais perplexidade (calculado). Essas linhas dependem dos dados de calibração da matriz.
+- Se um modelo 8B deixa pouca margem de contexto, duas opções usam quase a mesma memória, e a PromptQuorum não mediu qual dá respostas melhores: um modelo menor em nível mais alto ou o mesmo modelo 8B em nível mais baixo. O Qwen3 4B em Q8_0 tem um arquivo de 4,28 GB no [Hugging Face](https://huggingfa
+- O repositório da própria Qwen não tem arquivo Q3_K_M. O repositório de terceiros [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) lista o Qwen3 8B em Q3_K_M com 4,12 GB, cerca de 4,40 GiB com cache de 4k (calculado). No Llama 3 8B, o Q3_K_M custa mais qualidade que o Q4_K_M (tab
+- `ollama run phi4-mini` é um modelo 3.8B que a biblioteca do Ollama lista com 2,5 GB. Em Q8_0 (8,5 bits por peso na tabela do llama.cpp), um modelo 3.8B teria cerca de 4,0 GB pelo cálculo (3,8 × 10⁹ × 8,5 / 8 bytes).
+- O Qwen3.5 é a família mais nova de modelos pequenos da Qwen (Apache-2.0, entrada de texto e imagem). A [biblioteca do Ollama](https://ollama.com/library/qwen3.5) lista `qwen3.5:4b` com 3,3 GB, que cabe em 6 GB, e `qwen3.5:9b` com 6,6 GB, que não cabe. O Qwen3.5 mistura camadas de atenção linear e de
+- Como escolher o nível de quantização de um LLM com base na VRAM necessária?
+- Some o arquivo do modelo, o cache KV para o comprimento de contexto desejado e uma folga para o runtime e a tela, e escolha o nível mais alto que ainda cabe. Tamanho do arquivo ≈ parâmetros × bits por peso ÷ 8; cache KV = 2 × camadas × cabeças KV × dimensão da cabeça × tokens × bytes por valor. Para
+- O que é melhor com 6 GB de VRAM: Qwen3 4B em Q8_0 ou Qwen3 8B em Q3_K_M, e quanta VRAM eles usam?
+- Os dois cabem. O Qwen3 4B em Q8_0 é um arquivo de 4,28 GB, cerca de 4,55 GiB com cache de 4k; o Qwen3 8B em Q3_K_M é um arquivo de terceiros de 4,12 GB (unsloth), cerca de 4,40 GiB com cache de 4k (tudo calculado). A PromptQuorum não mediu os dois e não achou fonte que os compare; a tabela de perple
+- O Qwen3 4B roda com 6 GB de VRAM, e em qual quantização?
+- Sim, em todos os níveis do repositório GGUF da Qwen: Q4_K_M tem 2,50 GB, Q5_K_M 2,89 GB, Q6_K 3,31 GB e Q8_0 4,28 GB. Com um cache KV de 4k de 0,56 GiB (calculado), até o Q8_0 soma cerca de 4,55 GiB. A velocidade de geração depende da sua GPU; a PromptQuorum não a mediu.
+- Qual é a diferença entre Q6_K e Q8_0?
+- No Llama 3 8B, o README de perplexity do llama.cpp mostra o Q6_K em +0,32% e o Q8_0 em +0,02% sobre o F16 (calculado), com arquivos de 6,14 e 7,96 GiB. Nenhum dos dois arquivos 8B cabe em 6 GB. Para um modelo 4B os dois cabem (Qwen3 4B: Q6_K 3,31 GB, Q8_0 4,28 GB); se a pequena diferença de perplexi
+- Posso quantizar o cache KV para economizar VRAM numa placa de 6 GB?
+- No Ollama, sim. O FAQ do Ollama descreve `OLLAMA_KV_CACHE_TYPE`: f16 é o padrão, q8_0 usa cerca de metade da memória com perda muito pequena de precisão, e q4_0 cerca de um quarto. É preciso ativar o Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). Para o Qwen3 8B em 4k, cerca de metade de 0,56 GiB é a
+- O Qwen3.5 9B cabe em 6 GB de VRAM?
+- No Ollama não: a biblioteca lista `qwen3.5:9b` com 6,6 GB (Q4_K_M, texto e imagem). Os pesos de texto de terceiros da unsloth são menores, com 5,68 GB em Q4_K_M (cerca de 5,29 GiB) e 4,67 GB em Q3_K_M, mas o Q4_K_M deixa só cerca de 0,7 GiB numa placa de 6 GiB antes do cache KV e do runtime. O Qwen3
+- Q4_K_M sirve para LLM de 8B con 6 GB de VRAM: archivo de 4,6–5,0 GB más caché KV de 4k. Q5_K_M queda justo; Q6_K y Q8_0 no caben. Con fuentes y cálculos.
+- Qwen3 14B en Q4_K_M pesa 9 GB: no es viable en 6 GB, así que usa un modelo más pequeño; si un modelo más pequeño en un nivel superior supera al mismo modelo en un nivel inferior depende de tu tarea, prueba ambos
+- Coste de calidad en Llama 3 8B (README de perplexity de llama.cpp, base F16, calculado): Q8_0 +0,02 %, Q5_K_M +0,89 %, Q4_K_M +2,8 %, Q3_K_M +10,5 %, Q2_K +56,4 %
+- Para estimar un modelo que no está en la tabla, usa tamaño del archivo ≈ parámetros × bits por peso ÷ 8. Cálculo de PromptQuorum para Qwen3 8B: 8,19 mil millones de parámetros (biblioteca de Ollama) × 4,89 bits por peso (tabla de llama.cpp, Q4_K_M) ÷ 8 ≈ 5,01 GB, cerca del archivo de 5,03 GB en Hugg
+- PromptQuorum leyó los README de quantize y perplexity de llama.cpp, las fichas de modelo de Hugging Face y las páginas de la biblioteca de Ollama el 22 de diciembre de 2026. Los tamaños de archivo pueden cambiar cuando se vuelve a subir un repositorio; compáralos con la lista de archivos actual ante
+- Lo que cuesta en calidad cada nivel de cuantización
+- **El README de perplexity de llama.cpp mide la pérdida de calidad en Llama 3 8B: Q4_K_M sube la perplejidad un 2,8 % sobre F16, Q3_K_M un 10,5 % y Q2_K un 56,4 %.** La tabla muestra las filas del README sin matriz de importancia (wikitext-2, CUDA, RTX 4090). La última columna es un cálculo de Prompt
+- La perplejidad mide cuánto acierta un modelo al predecir texto, no cuánto resuelve tu tarea, y un modelo no representa a todos. La tabla más antigua del README para Llama 2 70B muestra subidas menores (Q4_K_M +1,20 %, Q3_K_M +4,72 %, Q2_K +8,82 %), lo que apunta a que los modelos grandes pierden men
+- IQ4_XS es una opción de 4 bits más pequeña. En las filas del README con matriz de importancia («WT 10m»), Llama 3 8B en IQ4_XS pesa 4,14 GiB con perplejidad 6,460, y en Q4_K_M pesa 4,58 GiB con 6,383: 0,44 GiB menos y un 1,2 % más de perplejidad (calculado). Estas filas dependen de los datos de cali
+- Si un modelo de 8B deja poco margen de contexto, hay dos opciones con una memoria parecida, y PromptQuorum no ha medido cuál da mejores respuestas: un modelo más pequeño en un nivel superior o el mismo modelo de 8B en un nivel inferior. Qwen3 4B en Q8_0 es un archivo de 4,28 GB en [Hugging Face](htt
+- El repositorio propio de Qwen no tiene archivo Q3_K_M. El repositorio de terceros [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) lista Qwen3 8B en Q3_K_M con 4,12 GB, unos 4,40 GiB con caché de 4k (calculado). En Llama 3 8B, Q3_K_M cuesta más calidad que Q4_K_M (tabla anterior
+- `ollama run phi4-mini` es un modelo 3.8B que la biblioteca de Ollama lista con 2,5 GB. En Q8_0 (8,5 bits por peso en la tabla de llama.cpp), un modelo 3.8B pesaría unos 4,0 GB por cálculo (3,8 × 10⁹ × 8,5 / 8 bytes).
+- Qwen3.5 es la familia más reciente de modelos pequeños de Qwen (Apache-2.0, entrada de texto e imagen). La [biblioteca de Ollama](https://ollama.com/library/qwen3.5) lista `qwen3.5:4b` con 3,3 GB, que cabe en 6 GB, y `qwen3.5:9b` con 6,6 GB, que no cabe. Qwen3.5 mezcla capas de atención lineal y de 
+- ¿Cómo elijo un nivel de cuantización para un LLM según la VRAM necesaria?
+- Suma el archivo del modelo, la caché KV para la longitud de contexto que necesitas y algo de margen para el runtime y la pantalla, y toma el nivel más alto que aún quepa. Tamaño del archivo ≈ parámetros × bits por peso ÷ 8; caché KV = 2 × capas × cabezas KV × dimensión de cabeza × tokens × bytes por
+- ¿Qué es mejor con 6 GB de VRAM: Qwen3 4B en Q8_0 o Qwen3 8B en Q3_K_M, y cuánta VRAM usan?
+- Ambos caben. Qwen3 4B en Q8_0 es un archivo de 4,28 GB, unos 4,55 GiB con caché de 4k; Qwen3 8B en Q3_K_M es un archivo de terceros de 4,12 GB (unsloth), unos 4,40 GiB con caché de 4k (todo calculado). PromptQuorum no ha medido ninguno de los dos ni ha encontrado una fuente que los compare; la tabla
+- ¿Funciona Qwen3 4B con 6 GB de VRAM, y con qué cuantización?
+- Sí, en todos los niveles del repositorio GGUF de Qwen: Q4_K_M pesa 2,50 GB, Q5_K_M 2,89 GB, Q6_K 3,31 GB y Q8_0 4,28 GB. Con una caché KV de 4k de 0,56 GiB (calculado), incluso Q8_0 suma unos 4,55 GiB. La velocidad de generación depende de tu GPU; PromptQuorum no la ha medido.
+- ¿Cuál es la diferencia entre Q6_K y Q8_0?
+- En Llama 3 8B, el README de perplexity de llama.cpp muestra Q6_K en +0,32 % y Q8_0 en +0,02 % sobre F16 (calculado), con archivos de 6,14 y 7,96 GiB. Ninguno de los dos archivos de 8B cabe en 6 GB. En un modelo de 4B caben ambos (Qwen3 4B: Q6_K 3,31 GB, Q8_0 4,28 GB); si la pequeña diferencia de per
+- ¿Puedo cuantizar la caché KV para ahorrar VRAM en una tarjeta de 6 GB?
+- En Ollama, sí. Las preguntas frecuentes de Ollama describen `OLLAMA_KV_CACHE_TYPE`: f16 es el valor por defecto, q8_0 usa cerca de la mitad de la memoria con una pérdida de precisión muy pequeña, y q4_0 cerca de una cuarta parte. Requiere Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). Para Qwen3 8B a
+- ¿Cabe Qwen3.5 9B en 6 GB de VRAM?
+- En Ollama no: la biblioteca lista `qwen3.5:9b` con 6,6 GB (Q4_K_M, texto e imagen). Los pesos de texto de terceros de unsloth son menores, con 5,68 GB en Q4_K_M (unos 5,29 GiB) y 4,67 GB en Q3_K_M, pero Q4_K_M deja solo unos 0,7 GiB en una tarjeta de 6 GiB antes de la caché KV y el runtime. Qwen3.5 
+- أفضل تكميم لـ⁨6 GB VRAM⁩: كيف تختار المستوى؟
+- Q4_K_M يناسب نماذج LLM بحجم 8B على 6 GB VRAM: ملف 4.6–5.0 GB مع KV بسياق 4k. Q5_K_M ضيق، و Q6_K و Q8_0 لا يتسعان. مع كلفة الجودة لكل مستوى.
+- Qwen3 14B عند Q4_K_M بحجم 9 GB: غير عملي على 6 GB، فاستخدم نموذجاً أصغر؛ أما هل يتفوق نموذج أصغر بمستوى أعلى على النموذج نفسه بمستوى أدنى فيعتمد على مهمتك، لذا اختبر الاثنين
+- كلفة الجودة في Llama 3 8B (README الخاص بـ perplexity في llama.cpp، الأساس F16، محسوبة): Q8_0 +0.02%، وQ5_K_M +0.89%، وQ4_K_M +2.8%، وQ3_K_M +10.5%، وQ2_K +56.4%
+- لتقدير نموذج غير موجود في الجدول استخدم: حجم الملف ≈ عدد المعاملات × عدد البتات لكل وزن ÷ 8. حساب PromptQuorum لنموذج Qwen3 8B: 8.19 مليار معامل (مكتبة Ollama) × 4.89 بت لكل وزن (جدول llama.cpp، Q4_K_M) ÷ 8 ≈ 5.01 GB، قريب من ملف 5.03 GB على Hugging Face.
+- قرأت PromptQuorum ملفي README الخاصين بـ quantize وperplexity في llama.cpp وبطاقات النماذج على Hugging Face وصفحات مكتبة Ollama في 22 ديسمبر 2026. قد تتغير أحجام الملفات عند إعادة رفع المستودع، فقارنها بقائمة الملفات الحالية قبل التنزيل.
+- كلفة الجودة لكل مستوى تكميم
+- **يقيس README الخاص بـ perplexity في llama.cpp فقد الجودة في Llama 3 8B: يرفع Q4_K_M الحيرة (perplexity) بنسبة 2.8% عن F16، ويرفعها Q3_K_M بنسبة 10.5% وQ2_K بنسبة 56.4%.** يعرض الجدول صفوف README التي لا تستخدم مصفوفة أهمية (wikitext-2، وCUDA، وRTX 4090). العمود الأخير حساب من PromptQuorum: المستوى 
+- تقيس الحيرة مدى قدرة النموذج على توقع النص، لا مدى حله لمهمتك، ونموذج واحد لا يمثل كل النماذج. يعرض جدول README الأقدم لنموذج Llama 2 70B زيادات أصغر (Q4_K_M +1.20%، وQ3_K_M +4.72%، وQ2_K +8.82%)، ما يشير إلى أن النماذج الأكبر تفقد أقل؛ لكنه جيل آخر من النماذج، فاقرأه كاتجاه لا كمقارنة.
+- IQ4_XS خيار 4 بت أصغر. في صفوف README التي تستخدم مصفوفة أهمية ("WT 10m") يبلغ حجم Llama 3 8B عند IQ4_XS نحو 4.14 GiB بحيرة 6.460، وعند Q4_K_M نحو 4.58 GiB بحيرة 6.383: أصغر بـ 0.44 GiB وبحيرة أعلى بنسبة 1.2% (محسوبة). تعتمد هذه الصفوف على بيانات المعايرة المستخدمة للمصفوفة.
+- إذا ترك نموذج 8B هامش سياق قليلاً جداً، فهناك خياران بذاكرة متقاربة، ولم تقس PromptQuorum أيهما يعطي إجابات أفضل: نموذج أصغر بمستوى أعلى، أو نموذج 8B نفسه بمستوى أدنى. يبلغ ملف Qwen3 4B عند Q8_0 نحو 4.28 GB على [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF) (نحو 3.99 GiB). وله الطبقات نفس
+- لا يضم مستودع Qwen نفسه ملف Q3_K_M. أما مستودع الطرف الثالث [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) فيذكر Qwen3 8B عند Q3_K_M بحجم 4.12 GB، أي نحو 4.40 GiB مع ذاكرة 4k (محسوب). وفي Llama 3 8B يفقد Q3_K_M جودة أكثر من Q4_K_M (الجدول أعلاه)؛ فاختبر هذين النموذجين من Qwen3
+- `ollama run phi4-mini` نموذج بحجم 3.8B تذكره مكتبة Ollama بحجم 2.5 GB. وعند Q8_0 (8.5 بت لكل وزن في جدول llama.cpp) يبلغ حجم نموذج 3.8B نحو 4.0 GB حسابياً (3.8 × 10⁹ × 8.5 / 8 بايت).
+- Qwen3.5 هي عائلة Qwen الأحدث من النماذج الصغيرة (Apache-2.0، مدخلات نص وصورة). تذكر [مكتبة Ollama](https://ollama.com/library/qwen3.5) أن `qwen3.5:4b` بحجم 3.3 GB ويتسع في 6 GB، وأن `qwen3.5:9b` بحجم 6.6 GB ولا يتسع. يمزج Qwen3.5 بين طبقات انتباه خطي وطبقات انتباه كامل، لذا تنطبق معادلة ذاكرة KV أعل
+- كيف أختار مستوى التكميم لنموذج LLM بحسب متطلبات VRAM؟
+- اجمع ملف النموذج وذاكرة KV لطول السياق الذي تحتاجه وهامشاً لبيئة التشغيل والشاشة، ثم اختر أعلى مستوى يظل متسعاً. حجم الملف ≈ عدد المعاملات × البتات لكل وزن ÷ 8؛ وذاكرة KV = 2 × الطبقات × رؤوس KV × بُعد الرأس × الرموز × البايتات لكل قيمة. لنموذج 8B على 6 GB تكون النتيجة Q4_K_M: 5.03 GB مع 0.56 GiB عن
+- أيهما أفضل على 6 GB VRAM: Qwen3 4B عند Q8_0 أم Qwen3 8B عند Q3_K_M، وكم VRAM يستخدمان؟
+- كلاهما يتسع. ملف Qwen3 4B عند Q8_0 بحجم 4.28 GB، أي نحو 4.55 GiB مع ذاكرة 4k؛ وملف Qwen3 8B عند Q3_K_M من طرف ثالث (unsloth) بحجم 4.12 GB، أي نحو 4.40 GiB مع ذاكرة 4k (كلها محسوبة). لم تقس PromptQuorum أياً منهما ولم تجد مصدراً يقارن بينهما؛ فجدول perplexity في llama.cpp لا يقارن إلا مستويات النموذج
+- هل يعمل Qwen3 4B على 6 GB VRAM، وبأي تكميم؟
+- نعم، عند كل المستويات في مستودع GGUF الخاص بـ Qwen: Q4_K_M بحجم 2.50 GB، وQ5_K_M بحجم 2.89 GB، وQ6_K بحجم 3.31 GB، وQ8_0 بحجم 4.28 GB. ومع ذاكرة KV لسياق 4k بحجم 0.56 GiB (محسوبة) يبلغ مجموع Q8_0 نحو 4.55 GiB فقط. تعتمد سرعة التوليد على وحدة GPU لديك، ولم تقسها PromptQuorum.
+- في Llama 3 8B يعرض README الخاص بـ perplexity في llama.cpp أن Q6_K عند +0.32% وQ8_0 عند +0.02% مقارنة بـ F16 (محسوبة)، بملفين حجمهما 6.14 و7.96 GiB. لا يتسع أي من ملفي 8B في 6 GB. أما في نموذج 4B فيتسع الاثنان (Qwen3 4B: Q6_K بحجم 3.31 GB وQ8_0 بحجم 4.28 GB)؛ وهل يظهر هذا الفارق الصغير في الحيرة في 
+- هل أستطيع تكميم ذاكرة KV لتوفير VRAM على بطاقة 6 GB؟
+- نعم في Ollama. تصف أسئلة Ollama الشائعة المتغير `OLLAMA_KV_CACHE_TYPE`: القيمة الافتراضية f16، ويستخدم q8_0 نحو نصف الذاكرة مع فقد دقة صغير جداً، ويستخدم q4_0 نحو الربع. ويتطلب تفعيل Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). في Qwen3 8B عند 4k يعادل نصف 0.56 GiB نحو 0.28 GiB عند q8_0 (محسوب).
+- هل يتسع Qwen3.5 9B في 6 GB VRAM؟
+- ليس في Ollama: تذكر المكتبة أن `qwen3.5:9b` بحجم 6.6 GB (Q4_K_M، نص وصورة). أما أوزان النص من طرف ثالث (unsloth) فهي أصغر، بحجم 5.68 GB عند Q4_K_M (نحو 5.29 GiB) و4.67 GB عند Q3_K_M، لكن Q4_K_M لا يترك على بطاقة 6 GiB سوى نحو 0.7 GiB قبل ذاكرة KV وبيئة التشغيل. أما Qwen3.5 4B (بحجم 3.3 GB في Ollama)
+- 6GB VRAM 양자화 선택: Q4_K_M vs Q5_K_M
+- 6GB VRAM의 8B LLM에는 Q4_K_M이 적합합니다. 4.6~5.0GB 파일과 4k KV 캐시가 들어갑니다. Q5_K_M은 여유가 없고 Q6_K 이상은 불가합니다. 품질 비용도 수록.
+- **6GB GPU에서 8B 모델에는 Q4_K_M을 권장합니다. 파일은 4.6~5.0GB이며 계산상 4k 토큰 컨텍스트도 들어갑니다.** Q5_K_M은 여유가 없고 Q6_K와 Q8_0은 들어가지 않습니다.
+- Q4_K_M입니다. 이 레벨에서 Llama 3.1 8B 파일은 4.58 GiB, Qwen3 8B 파일은 5.03GB이며, Qwen3 8B의 4k 토큰 KV 캐시 약 0.56 GiB(계산값)를 더해도 6GB 안에 들어갑니다. Q5_K_M은 여유가 너무 적고 Q6_K 이상은 들어가지 않습니다.
+- Qwen3 14B의 Q4_K_M은 9GB입니다. 6GB에서는 현실적이지 않으므로 더 작은 모델을 쓰십시오. 작은 모델의 높은 레벨이 같은 모델의 낮은 레벨보다 나은지는 작업에 따라 다르므로 둘 다 시험하십시오
+- Llama 3 8B의 품질 비용(llama.cpp perplexity README, F16 기준, 계산값): Q8_0 +0.02%, Q5_K_M +0.89%, Q4_K_M +2.8%, Q3_K_M +10.5%, Q2_K +56.4%
+- 표에 없는 모델은 파일 크기 ≈ 파라미터 수 × 가중치당 비트 수 ÷ 8로 추정할 수 있습니다. PromptQuorum의 Qwen3 8B 계산: 81.9억 파라미터(Ollama 라이브러리) × 4.89비트(llama.cpp 표, Q4_K_M) ÷ 8 ≈ 5.01GB로, Hugging Face의 5.03GB 파일과 가깝습니다.
+- PromptQuorum은 llama.cpp의 quantize·perplexity README, Hugging Face 모델 카드, Ollama 라이브러리 페이지를 2026년 12월 22일에 읽었습니다. 저장소를 다시 올리면 파일 크기가 바뀔 수 있으므로 다운로드 전에 현재 파일 목록과 비교하십시오.
+- **llama.cpp의 perplexity README는 Llama 3 8B의 품질 손실을 측정합니다. F16 대비 Q4_K_M은 퍼플렉서티가 2.8%, Q3_K_M은 10.5%, Q2_K는 56.4% 높아집니다.** 표는 README에서 중요도 행렬을 쓰지 않은 행(wikitext-2, CUDA, RTX 4090)입니다. 마지막 열은 PromptQuorum의 계산(레벨 ÷ F16 − 1)입니다. 퍼플렉서티는 낮을수록 좋습니다.
+- 퍼플렉서티는 모델이 텍스트를 얼마나 잘 예측하는지를 나타낼 뿐, 사용자의 작업을 얼마나 잘 푸는지를 나타내지 않으며, 한 모델이 모든 모델을 대표하지도 않습니다. README의 오래된 Llama 2 70B 표는 상승 폭이 더 작아(Q4_K_M +1.20%, Q3_K_M +4.72%, Q2_K +8.82%) 큰 모델일수록 손실이 적은 경향을 보여 주지만, 모델 세대가 다르므로 비교가 아닌 경향으로 읽으십시오.
+- IQ4_XS는 더 작은 4비트 선택지입니다. README에서 중요도 행렬을 쓴("WT 10m") 행을 보면 Llama 3 8B의 IQ4_XS는 4.14 GiB에 퍼플렉서티 6.460, Q4_K_M은 4.58 GiB에 6.383입니다. 0.44 GiB 작고 퍼플렉서티는 1.2% 높습니다(계산값). 이 행들은 행렬 생성에 쓴 보정 데이터에 따라 달라집니다.
+- 8B 모델이 컨텍스트 여유를 너무 적게 남긴다면 메모리가 비슷한 선택지가 둘 있으며, 어느 쪽이 더 나은 답을 내는지는 PromptQuorum이 측정하지 않았습니다. 더 작은 모델의 높은 레벨이거나, 같은 8B 모델의 낮은 레벨입니다. Qwen3 4B의 Q8_0은 [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF)에서 4.28GB 파일(약 3.99 GiB)입니다. 8B 모델과 레이어 36개, 키-값 헤드 8개, 헤드 차원 128이 같아서 4k 캐시도 똑같이 0.56 GiB가 늘어나
+- Qwen 공식 저장소에는 Q3_K_M 파일이 없습니다. 서드파티 [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) 저장소는 Qwen3 8B Q3_K_M을 4.12GB로 올려 두었으며, 4k 캐시를 더하면 약 4.40 GiB입니다(계산값). Llama 3 8B에서는 Q3_K_M이 Q4_K_M보다 품질 손실이 큽니다(위 표). 이 두 Qwen3 모델은 자신의 프롬프트로 둘 다 시험하십시오.
+- `ollama run phi4-mini`는 Ollama 라이브러리에 2.5GB로 올라와 있는 3.8B 모델입니다. Q8_0(llama.cpp 표에서 가중치당 8.5비트)에서는 3.8B 모델이 계산상 약 4.0GB가 됩니다(3.8 × 10⁹ × 8.5 / 8바이트).
+- 한국어 중심이라면 한국어 모델도 선택지입니다. 예로 [LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF)(영어·한국어)의 Q8_0은 2.84GB로 6GB에 여유롭게 들어갑니다. 라이선스는 비상업 조건(EXAONE AI Model License Agreement 1.1 - NC)이므로 모델 카드에서 확인하십시오. PromptQuorum은 성능을 측정하지 않았습니다.
+- Qwen3.5는 Qwen의 최신 소형 모델 계열입니다(Apache-2.0, 텍스트·이미지 입력). [Ollama 라이브러리](https://ollama.com/library/qwen3.5)에서 `qwen3.5:4b`는 3.3GB로 6GB에 들어가고, `qwen3.5:9b`는 6.6GB로 들어가지 않습니다. Qwen3.5는 선형 어텐션 레이어와 전체 어텐션 레이어를 섞어 쓰므로 위의 KV 캐시 공식은 전체 어텐션 레이어에만 해당합니다. 계산 전에 모델의 config.json에서 레이어 구성을 확인하십시오.
+- VRAM 요구량에 따라 LLM 양자화 레벨을 어떻게 고릅니까?
+- 모델 파일, 필요한 컨텍스트 길이의 KV 캐시, 런타임과 화면 출력 여유분을 더한 뒤 들어가는 가장 높은 레벨을 고릅니다. 파일 크기 ≈ 파라미터 수 × 가중치당 비트 수 ÷ 8, KV 캐시 = 2 × 레이어 수 × KV 헤드 수 × 헤드 차원 × 토큰 수 × 값당 바이트 수입니다. 6GB의 8B 모델이라면 Q4_K_M이 나옵니다. 5.03GB에 4k의 0.56 GiB를 더하면 약 5.25 GiB입니다(계산값). 결과는 `ollama ps`로 확인하십시오.
+- 6GB VRAM에서는 Qwen3 4B Q8_0과 Qwen3 8B Q3_K_M 중 무엇이 낫고, VRAM은 얼마나 씁니까?
+- 둘 다 들어갑니다. Qwen3 4B Q8_0은 4.28GB 파일로 4k 캐시를 더하면 약 4.55 GiB이고, Qwen3 8B Q3_K_M은 서드파티(unsloth)의 4.12GB 파일로 4k 캐시를 더하면 약 4.40 GiB입니다(모두 계산값). PromptQuorum은 둘을 측정하지 않았고 둘을 비교한 자료도 찾지 못했습니다. llama.cpp의 perplexity 표는 한 모델의 레벨끼리만 비교합니다(Llama 3 8B에서 Q8_0 +0.02%, Q3_K_M +10.5%). 자신의 프롬프트로 둘 다 시험하십시오.
+- Qwen3 4B는 6GB VRAM에서 돌아갑니까? 어떤 양자화로 쓸 수 있습니까?
+- 예, Qwen의 GGUF 저장소에 있는 모든 레벨에서 가능합니다. Q4_K_M은 2.50GB, Q5_K_M은 2.89GB, Q6_K는 3.31GB, Q8_0은 4.28GB입니다. 4k KV 캐시 0.56 GiB(계산값)를 더해도 Q8_0은 합계 약 4.55 GiB입니다. 생성 속도는 GPU에 따라 다르며 PromptQuorum은 측정하지 않았습니다.
+- Llama 3 8B에서 llama.cpp의 perplexity README는 F16 대비 Q6_K를 +0.32%, Q8_0을 +0.02%(계산값)로 보여 주며, 파일은 각각 6.14 GiB와 7.96 GiB입니다. 8B 파일은 둘 다 6GB에 들어가지 않습니다. 4B 모델에서는 둘 다 들어갑니다(Qwen3 4B: Q6_K 3.31GB, Q8_0 4.28GB). 이 작은 퍼플렉서티 차이가 작업에서 드러나는지는 여기서 측정하지 않았습니다.
+- 6GB 카드에서 VRAM을 아끼려고 KV 캐시를 양자화할 수 있습니까?
+- Ollama에서는 가능합니다. Ollama FAQ는 `OLLAMA_KV_CACHE_TYPE`을 설명합니다. 기본값은 f16이고, q8_0은 메모리를 약 절반으로 줄이며 정밀도 손실은 아주 작고, q4_0은 약 4분의 1입니다. Flash Attention이 필요합니다(`OLLAMA_FLASH_ATTENTION=1`). Qwen3 8B의 4k에서는 0.56 GiB의 절반인 약 0.28 GiB가 q8_0 값입니다(계산값).
+- Qwen3.5 9B는 6GB VRAM에 들어갑니까?
+- Ollama에서는 들어가지 않습니다. 라이브러리는 `qwen3.5:9b`를 6.6GB(Q4_K_M, 텍스트·이미지)로 올려 두었습니다. 서드파티 unsloth의 텍스트 가중치는 더 작아 Q4_K_M이 5.68GB(약 5.29 GiB), Q3_K_M이 4.67GB이지만, Q4_K_M은 6 GiB 카드에서 KV 캐시와 런타임 전에 약 0.7 GiB만 남깁니다. Qwen3.5 4B(Ollama 3.3GB)는 들어갑니다.
+
+## 2026-12-22 (vs origin/main)
+- Best LLM Quantization for 6 GB VRAM: How to Choose
+- Q4_K_M fits 8B LLMs on 6 GB VRAM: a 4.6–5.0 GB file plus a 4k KV cache. Q5_K_M is tight; Q6_K and Q8_0 do not fit. Quality cost per level included.
+- Qwen3 14B at Q4_K_M is 9 GB: not viable on 6 GB, so use a smaller model; whether a smaller model at a higher level beats the same model at a lower level depends on your task, so test both
+- Quality cost on Llama 3 8B (llama.cpp perplexity README, F16 baseline, calculated): Q8_0 +0.02%, Q5_K_M +0.89%, Q4_K_M +2.8%, Q3_K_M +10.5%, Q2_K +56.4%
+- To estimate a model that is not in the table, use file size ≈ parameters × bits per weight ÷ 8. PromptQuorum arithmetic for Qwen3 8B: 8.19 billion parameters (Ollama library) × 4.89 bits per weight (llama.cpp table, Q4_K_M) ÷ 8 ≈ 5.01 GB, close to the 5.03 GB file on Hugging Face.
+- PromptQuorum read the llama.cpp quantize and perplexity READMEs, the Hugging Face model cards and the Ollama library pages on 22 December 2026. File sizes can change when a repository is re-uploaded, so compare them with the current file listing before you download.
+- What Each Quantization Level Costs in Quality
+- **The llama.cpp perplexity README measures the quality loss for Llama 3 8B: Q4_K_M raises perplexity by 2.8% over F16, Q3_K_M by 10.5% and Q2_K by 56.4%.** The table shows the README rows without an importance matrix (wikitext-2, CUDA, RTX 4090). The last column is PromptQuorum arithmetic: level ÷ F
+- Perplexity measures how well a model predicts text, not how well it solves your task, and one model is not every model. The README\'s older table for Llama 2 70B lists smaller increases (Q4_K_M +1.20%, Q3_K_M +4.72%, Q2_K +8.82%), which points to larger models losing less; it is a different model ge
+- IQ4_XS is a smaller 4-bit option. In the README rows that use an importance matrix ("WT 10m"), Llama 3 8B IQ4_XS is 4.14 GiB at perplexity 6.460 and Q4_K_M is 4.58 GiB at 6.383: 0.44 GiB smaller and 1.2% higher perplexity (calculated). These rows depend on the calibration data used for the matrix.
+- If an 8B model leaves too little context headroom, two options use about the same memory, and PromptQuorum has not measured which gives better answers: a smaller model at a higher level, or the same 8B model at a lower level. Qwen3 4B at Q8_0 is a 4.28 GB file on [Hugging Face](https://huggingface.c
+- Qwen\'s own repository has no Q3_K_M file. The third-party [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) repository lists Qwen3 8B at Q3_K_M as 4.12 GB, about 4.40 GiB with a 4k cache (calculated). On Llama 3 8B, Q3_K_M costs more quality than Q4_K_M (table above); for these 
+- `ollama run phi4-mini` is a 3.8B model listed at 2.5 GB in the Ollama library. At Q8_0 (8.5 bits per weight in the llama.cpp table) a 3.8B model would be about 4.0 GB by calculation (3.8 × 10⁹ × 8.5 / 8 bytes).
+- Qwen3.5 is Qwen\'s newer small-model family (Apache-2.0, text and image input). The [Ollama library](https://ollama.com/library/qwen3.5) lists `qwen3.5:4b` at 3.3 GB, which fits 6 GB, and `qwen3.5:9b` at 6.6 GB, which does not. Qwen3.5 mixes linear-attention and full-attention layers, so the KV cach
+- How do I choose a quantization level for an LLM based on VRAM requirements?
+- Add the model file, the KV cache for the context length you need and some room for the runtime and display, then take the highest level that still fits. File size ≈ parameters × bits per weight ÷ 8; KV cache = 2 × layers × KV heads × head dimension × tokens × bytes per value. For an 8B model on 6 GB
+- Which is better on 6 GB VRAM: Qwen3 4B at Q8_0 or Qwen3 8B at Q3_K_M, and how much VRAM do they use?
+- Both fit. Qwen3 4B at Q8_0 is a 4.28 GB file, about 4.55 GiB with a 4k cache; Qwen3 8B at Q3_K_M is a 4.12 GB third-party file (unsloth), about 4.40 GiB with a 4k cache (both calculated). PromptQuorum has not benchmarked the two and found no source that compares them; the llama.cpp perplexity table 
+- Does Qwen3 4B run on 6 GB VRAM, and at which quantization?
+- Yes, at every level in Qwen\'s GGUF repository: Q4_K_M is 2.50 GB, Q5_K_M 2.89 GB, Q6_K 3.31 GB and Q8_0 4.28 GB. With a 4k KV cache of 0.56 GiB (calculated), even Q8_0 totals about 4.55 GiB. Generation speed depends on your GPU, and PromptQuorum has not measured it.
+- What is the difference between Q6_K and Q8_0?
+- On Llama 3 8B, the llama.cpp perplexity README shows Q6_K at +0.32% and Q8_0 at +0.02% over F16 (calculated), for files of 6.14 and 7.96 GiB. Neither 8B file fits 6 GB. For a 4B model both fit (Qwen3 4B: Q6_K 3.31 GB, Q8_0 4.28 GB), and whether the small perplexity gap shows in your task has not bee
+- Can I quantize the KV cache to save VRAM on a 6 GB card?
+- Yes in Ollama. The Ollama FAQ describes `OLLAMA_KV_CACHE_TYPE`: f16 is the default, q8_0 uses about half the memory with a very small loss of precision, and q4_0 about a quarter. It requires Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). For Qwen3 8B at 4k, about half of 0.56 GiB is roughly 0.28 GiB 
+- Does Qwen3.5 9B fit in 6 GB VRAM?
+- Not in Ollama: the library lists `qwen3.5:9b` at 6.6 GB (Q4_K_M, text and image). The third-party unsloth text weights are smaller, at 5.68 GB for Q4_K_M (about 5.29 GiB) and 4.67 GB for Q3_K_M, but Q4_K_M leaves only about 0.7 GiB of a 6 GiB card before the KV cache and runtime. Qwen3.5 4B (3.3 GB 
+- Beste LLM-Quantisierung für 6 GB VRAM: Stufe wählen
+- Q4_K_M passt für 8B-LLMs auf 6 GB VRAM: 4,6–5,0 GB Datei plus 4k-KV-Cache. Q5_K_M ist knapp, Q6_K und Q8_0 passen nicht. Mit Qualitätskosten je Stufe.
+- Qwen3 14B bei Q4_K_M ist 9 GB groß: auf 6 GB nicht praktikabel, nehmen Sie also ein kleineres Modell; ob ein kleineres Modell bei höherer Stufe das gleiche Modell bei niedrigerer Stufe schlägt, hängt von Ihrer Aufgabe ab, testen Sie beides
+- Qualitätskosten bei Llama 3 8B (llama.cpp-Perplexity-README, Basis F16, berechnet): Q8_0 +0,02%, Q5_K_M +0,89%, Q4_K_M +2,8%, Q3_K_M +10,5%, Q2_K +56,4%
+- Für ein Modell, das nicht in der Tabelle steht, gilt Dateigröße ≈ Parameter × Bit pro Gewicht ÷ 8. Rechnung von PromptQuorum für Qwen3 8B: 8,19 Milliarden Parameter (Ollama-Bibliothek) × 4,89 Bit pro Gewicht (llama.cpp-Tabelle, Q4_K_M) ÷ 8 ≈ 5,01 GB, nahe an der 5,03-GB-Datei auf Hugging Face.
+- PromptQuorum hat die llama.cpp-READMEs zu quantize und perplexity, die Hugging-Face-Modellkarten und die Seiten der Ollama-Bibliothek am 22. Dezember 2026 gelesen. Dateigrößen können sich ändern, wenn ein Repository neu hochgeladen wird; vergleichen Sie sie vor dem Download mit der aktuellen Dateili
+- Was jede Quantisierungsstufe an Qualität kostet
+- **Das Perplexity-README von llama.cpp misst den Qualitätsverlust bei Llama 3 8B: Q4_K_M erhöht die Perplexität gegenüber F16 um 2,8%, Q3_K_M um 10,5% und Q2_K um 56,4%.** Die Tabelle zeigt die README-Zeilen ohne Importance-Matrix (wikitext-2, CUDA, RTX 4090). Die letzte Spalte ist eine Rechnung von 
+- Die Perplexität misst, wie gut ein Modell Text vorhersagt, nicht wie gut es Ihre Aufgabe löst, und ein Modell steht nicht für alle. Die ältere README-Tabelle für Llama 2 70B nennt kleinere Anstiege (Q4_K_M +1,20%, Q3_K_M +4,72%, Q2_K +8,82%); das deutet darauf hin, dass größere Modelle weniger verli
+- IQ4_XS ist eine kleinere 4-Bit-Option. In den README-Zeilen mit Importance-Matrix („WT 10m“) ist Llama 3 8B als IQ4_XS 4,14 GiB groß bei einer Perplexität von 6,460, als Q4_K_M 4,58 GiB bei 6,383: 0,44 GiB kleiner und 1,2% höhere Perplexität (berechnet). Diese Zeilen hängen von den Kalibrierdaten de
+- Lässt ein 8B-Modell zu wenig Kontextspielraum, verbrauchen zwei Optionen etwa gleich viel Speicher, und PromptQuorum hat nicht gemessen, welche bessere Antworten liefert: ein kleineres Modell auf höherer Stufe oder dasselbe 8B-Modell auf niedrigerer Stufe. Qwen3 4B bei Q8_0 ist auf [Hugging Face](ht
+- Das Qwen-Repository selbst enthält keine Q3_K_M-Datei. Das Drittanbieter-Repository [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) listet Qwen3 8B bei Q3_K_M mit 4,12 GB, mit 4k-Cache etwa 4,40 GiB (berechnet). Bei Llama 3 8B kostet Q3_K_M mehr Qualität als Q4_K_M (Tabelle obe
+- `ollama run phi4-mini` ist ein 3,8B-Modell, das die Ollama-Bibliothek mit 2,5 GB listet. Bei Q8_0 (8,5 Bit pro Gewicht laut llama.cpp-Tabelle) wäre ein 3,8B-Modell rechnerisch etwa 4,0 GB groß (3,8 × 10⁹ × 8,5 / 8 Byte).
+- Qwen3.5 ist die neuere Familie kleiner Qwen-Modelle (Apache-2.0, Text- und Bildeingabe). Die [Ollama-Bibliothek](https://ollama.com/library/qwen3.5) listet `qwen3.5:4b` mit 3,3 GB, das passt in 6 GB, und `qwen3.5:9b` mit 6,6 GB, das passt nicht. Qwen3.5 mischt Linear-Attention- und Full-Attention-Sc
+- Wie wähle ich eine Quantisierungsstufe für ein LLM anhand des VRAM-Bedarfs?
+- Addieren Sie Modelldatei, KV-Cache für die benötigte Kontextlänge und etwas Reserve für Laufzeit und Bildschirmausgabe, und nehmen Sie die höchste Stufe, die noch passt. Dateigröße ≈ Parameter × Bit pro Gewicht ÷ 8; KV-Cache = 2 × Schichten × KV-Köpfe × Kopfdimension × Token × Byte pro Wert. Für ein
+- Was ist bei 6 GB VRAM besser: Qwen3 4B bei Q8_0 oder Qwen3 8B bei Q3_K_M, und wie viel VRAM brauchen sie?
+- Beide passen. Qwen3 4B bei Q8_0 ist eine 4,28-GB-Datei, mit 4k-Cache etwa 4,55 GiB; Qwen3 8B bei Q3_K_M ist eine 4,12-GB-Datei eines Drittanbieters (unsloth), mit 4k-Cache etwa 4,40 GiB (beides berechnet). PromptQuorum hat die beiden nicht gemessen und keine Quelle gefunden, die sie vergleicht; die 
+- Läuft Qwen3 4B auf 6 GB VRAM, und mit welcher Quantisierung?
+- Ja, auf jeder Stufe im GGUF-Repository von Qwen: Q4_K_M ist 2,50 GB groß, Q5_K_M 2,89 GB, Q6_K 3,31 GB und Q8_0 4,28 GB. Mit einem 4k-KV-Cache von 0,56 GiB (berechnet) kommt selbst Q8_0 auf etwa 4,55 GiB. Die Generierungsgeschwindigkeit hängt von Ihrer GPU ab; PromptQuorum hat sie nicht gemessen.
+- Was ist der Unterschied zwischen Q6_K und Q8_0?
+- Bei Llama 3 8B zeigt das Perplexity-README von llama.cpp Q6_K mit +0,32% und Q8_0 mit +0,02% gegenüber F16 (berechnet), bei Dateien von 6,14 und 7,96 GiB. Keine der beiden 8B-Dateien passt in 6 GB. Bei einem 4B-Modell passen beide (Qwen3 4B: Q6_K 3,31 GB, Q8_0 4,28 GB); ob sich die kleine Perplexitä
+- Kann ich den KV-Cache quantisieren, um auf einer 6-GB-Karte VRAM zu sparen?
+- In Ollama ja. Die Ollama-FAQ beschreibt `OLLAMA_KV_CACHE_TYPE`: f16 ist der Standard, q8_0 braucht etwa die Hälfte des Speichers bei sehr geringem Genauigkeitsverlust, q4_0 etwa ein Viertel. Voraussetzung ist Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). Bei Qwen3 8B und 4k ist etwa die Hälfte von 0
+- Passt Qwen3.5 9B in 6 GB VRAM?
+- In Ollama nicht: Die Bibliothek listet `qwen3.5:9b` mit 6,6 GB (Q4_K_M, Text und Bild). Die Text-Gewichte von unsloth (Drittanbieter) sind kleiner, mit 5,68 GB bei Q4_K_M (etwa 5,29 GiB) und 4,67 GB bei Q3_K_M, doch Q4_K_M lässt auf einer 6-GiB-Karte vor KV-Cache und Laufzeit nur etwa 0,7 GiB frei. 
+- Meilleure quantisation LLM pour 6 Go de VRAM : le choix
+- Q4_K_M convient aux LLM 8B avec 6 Go de VRAM : fichier de 4,6–5,0 Go plus cache KV de 4k. Q5_K_M est juste ; Q6_K et Q8_0 ne tiennent pas. Avec sources.
+- Qwen3 14B en Q4_K_M fait 9 Go : inutilisable sur 6 Go, choisissez donc un modèle plus petit ; savoir si un modèle plus petit à un niveau supérieur bat le même modèle à un niveau inférieur dépend de votre tâche, testez les deux
+- Coût en qualité sur Llama 3 8B (README perplexity de llama.cpp, base F16, calculé) : Q8_0 +0,02 %, Q5_K_M +0,89 %, Q4_K_M +2,8 %, Q3_K_M +10,5 %, Q2_K +56,4 %
+- Pour estimer un modèle absent du tableau, utilisez taille du fichier ≈ paramètres × bits par poids ÷ 8. Calcul de PromptQuorum pour Qwen3 8B : 8,19 milliards de paramètres (bibliothèque Ollama) × 4,89 bits par poids (tableau llama.cpp, Q4_K_M) ÷ 8 ≈ 5,01 Go, proche du fichier de 5,03 Go sur Hugging 
+- PromptQuorum a lu les README quantize et perplexity de llama.cpp, les fiches de modèle Hugging Face et les pages de la bibliothèque Ollama le 22 décembre 2026. Les tailles de fichier peuvent changer lorsqu\'un dépôt est remis en ligne ; comparez-les à la liste de fichiers actuelle avant de télécharg
+- Ce que chaque niveau de quantisation coûte en qualité
+- **Le README perplexity de llama.cpp mesure la perte de qualité sur Llama 3 8B : Q4_K_M augmente la perplexité de 2,8 % par rapport à F16, Q3_K_M de 10,5 % et Q2_K de 56,4 %.** Le tableau reprend les lignes du README sans matrice d\'importance (wikitext-2, CUDA, RTX 4090). La dernière colonne est un 
+- La perplexité mesure la capacité d\'un modèle à prédire du texte, pas à résoudre votre tâche, et un modèle ne vaut pas pour tous. L\'ancien tableau du README pour Llama 2 70B indique des hausses plus faibles (Q4_K_M +1,20 %, Q3_K_M +4,72 %, Q2_K +8,82 %), ce qui laisse penser que les grands modèles 
+- IQ4_XS est une option 4 bits plus petite. Dans les lignes du README avec matrice d\'importance (« WT 10m »), Llama 3 8B en IQ4_XS fait 4,14 GiB pour une perplexité de 6,460, contre 4,58 GiB et 6,383 en Q4_K_M : 0,44 GiB de moins et 1,2 % de perplexité en plus (calculé). Ces lignes dépendent des donn
+- Si un modèle 8B laisse trop peu de marge de contexte, deux options occupent à peu près la même mémoire, et PromptQuorum n\'a pas mesuré laquelle donne de meilleures réponses : un modèle plus petit à un niveau supérieur, ou le même modèle 8B à un niveau inférieur. Qwen3 4B en Q8_0 est un fichier de 4
+- Le dépôt de Qwen n\'a pas de fichier Q3_K_M. Le dépôt tiers [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) indique Qwen3 8B en Q3_K_M à 4,12 Go, soit environ 4,40 GiB avec un cache de 4k (calculé). Sur Llama 3 8B, Q3_K_M coûte plus de qualité que Q4_K_M (tableau ci-dessus) ; p
+- `ollama run phi4-mini` est un modèle 3.8B que la bibliothèque Ollama indique à 2,5 Go. En Q8_0 (8,5 bits par poids dans le tableau llama.cpp), un modèle 3.8B ferait environ 4,0 Go par le calcul (3,8 × 10⁹ × 8,5 / 8 octets).
+- Qwen3.5 est la famille plus récente de petits modèles de Qwen (Apache-2.0, entrée texte et image). La [bibliothèque Ollama](https://ollama.com/library/qwen3.5) indique `qwen3.5:4b` à 3,3 Go, ce qui tient dans 6 Go, et `qwen3.5:9b` à 6,6 Go, ce qui ne tient pas. Qwen3.5 mélange des couches d\'attenti
+- Comment choisir un niveau de quantisation pour un LLM selon la VRAM requise ?
+- Additionnez le fichier du modèle, le cache KV pour la longueur de contexte voulue et une marge pour l\'environnement d\'exécution et l\'affichage, puis prenez le niveau le plus élevé qui tient encore. Taille du fichier ≈ paramètres × bits par poids ÷ 8 ; cache KV = 2 × couches × têtes KV × dimension
+- Que vaut mieux avec 6 Go de VRAM : Qwen3 4B en Q8_0 ou Qwen3 8B en Q3_K_M, et quelle VRAM utilisent-ils ?
+- Les deux tiennent. Qwen3 4B en Q8_0 est un fichier de 4,28 Go, environ 4,55 GiB avec un cache de 4k ; Qwen3 8B en Q3_K_M est un fichier tiers de 4,12 Go (unsloth), environ 4,40 GiB avec un cache de 4k (tout calculé). PromptQuorum n\'a pas testé les deux et n\'a trouvé aucune source qui les compare ;
+- Qwen3 4B tourne-t-il avec 6 Go de VRAM, et à quelle quantisation ?
+- Oui, à tous les niveaux du dépôt GGUF de Qwen : Q4_K_M fait 2,50 Go, Q5_K_M 2,89 Go, Q6_K 3,31 Go et Q8_0 4,28 Go. Avec un cache KV de 4k de 0,56 GiB (calculé), même Q8_0 atteint environ 4,55 GiB. La vitesse de génération dépend de votre GPU ; PromptQuorum ne l\'a pas mesurée.
+- Quelle est la différence entre Q6_K et Q8_0 ?
+- Sur Llama 3 8B, le README perplexity de llama.cpp indique Q6_K à +0,32 % et Q8_0 à +0,02 % par rapport à F16 (calculé), pour des fichiers de 6,14 et 7,96 GiB. Aucun des deux fichiers 8B ne tient dans 6 Go. Pour un modèle 4B, les deux tiennent (Qwen3 4B : Q6_K 3,31 Go, Q8_0 4,28 Go) ; savoir si le fa
+- Puis-je quantifier le cache KV pour économiser de la VRAM sur une carte de 6 Go ?
+- Oui dans Ollama. La FAQ d\'Ollama décrit `OLLAMA_KV_CACHE_TYPE` : f16 est la valeur par défaut, q8_0 utilise environ la moitié de la mémoire avec une très faible perte de précision, et q4_0 environ un quart. Flash Attention est requis (`OLLAMA_FLASH_ATTENTION=1`). Pour Qwen3 8B à 4k, la moitié de 0,
+- Qwen3.5 9B tient-il dans 6 Go de VRAM ?
+- Pas dans Ollama : la bibliothèque indique `qwen3.5:9b` à 6,6 Go (Q4_K_M, texte et image). Les poids texte tiers d\'unsloth sont plus petits, 5,68 Go en Q4_K_M (environ 5,29 GiB) et 4,67 Go en Q3_K_M, mais Q4_K_M ne laisse qu\'environ 0,7 GiB sur une carte de 6 GiB avant le cache KV et l\'environneme
+- 6GB VRAMの量子化選び：Q4_K_MとQ5_K_M
+- 6 GB VRAMの8B LLMはQ4_K_Mが適合：4.6〜5.0 GBのファイルに4kのKVキャッシュを足しても収まります。Q5_K_Mは余裕なし、Q6_K以上は不可。品質への影響も掲載。
+- Qwen3 14B の Q4_K_M は 9 GB：6 GB では実用的でないため、より小さいモデルを使います。小さいモデルの高いレベルが、同じモデルの低いレベルより良いかはタスク次第なので、両方を試してください
+- Llama 3 8B での品質コスト（llama.cpp perplexity README、F16 基準、計算値）：Q8_0 +0.02%、Q5_K_M +0.89%、Q4_K_M +2.8%、Q3_K_M +10.5%、Q2_K +56.4%
+- 表にないモデルは、ファイルサイズ ≈ パラメータ数 × 1 重みあたりのビット数 ÷ 8 で見積もれます。PromptQuorum による Qwen3 8B の計算：81.9 億パラメータ（Ollama ライブラリ）× 4.89 ビット（llama.cpp の表、Q4_K_M）÷ 8 ≈ 5.01 GB で、Hugging Face の 5.03 GB のファイルに近い値です。
+- PromptQuorum は llama.cpp の quantize と perplexity の README、Hugging Face のモデルカード、Ollama ライブラリのページを 2026年12月22日に読み取りました。リポジトリが再アップロードされるとファイルサイズが変わることがあるため、ダウンロード前に最新のファイル一覧と比べてください。
+- **llama.cpp の perplexity README は Llama 3 8B の品質低下を測っています。F16 に対して Q4_K_M はパープレキシティが 2.8%、Q3_K_M は 10.5%、Q2_K は 56.4% 上がります。** 表は README の重要度行列なしの行（wikitext-2、CUDA、RTX 4090）です。最後の列は PromptQuorum の計算（レベル ÷ F16 − 1）です。パープレキシティは低いほど良い値です。
+- パープレキシティはモデルがテキストをどれだけ予測できるかを示す値で、あなたのタスクをどれだけ解けるかを示すものではなく、1 つのモデルがすべてのモデルを代表するわけでもありません。README の古い Llama 2 70B の表では上昇幅が小さく（Q4_K_M +1.20%、Q3_K_M +4.72%、Q2_K +8.82%）、大きいモデルほど劣化が小さい傾向がうかがえますが、モデルの世代が違うため、比較ではなく傾向として読んでください。
+- IQ4_XS はより小さい 4 ビットの選択肢です。README の重要度行列あり（「WT 10m」）の行では、Llama 3 8B の IQ4_XS は 4.14 GiB でパープレキシティ 6.460、Q4_K_M は 4.58 GiB で 6.383 です。0.44 GiB 小さく、パープレキシティは 1.2% 高くなります（計算値）。これらの行は行列の作成に使った較正データに依存します。
+- 8B モデルではコンテキストの余裕が足りない場合、ほぼ同じメモリ量の選択肢が 2 つあり、どちらの回答が良いかは PromptQuorum では測定していません。小さいモデルの高いレベルか、同じ 8B モデルの低いレベルです。Qwen3 4B の Q8_0 は [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF) で 4.28 GB のファイル（約 3.99 GiB）です。8B モデルと同じ 36 層、8 個のキー・バリューヘッド、ヘッド次元 128 なので、4k のキャッシュも同じ 0.56 GiB 増え、合計は約 4.55 Gi
+- Qwen 公式リポジトリには Q3_K_M のファイルがありません。サードパーティの [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) では、Qwen3 8B の Q3_K_M が 4.12 GB で、4k のキャッシュを足すと約 4.40 GiB です（計算値）。Llama 3 8B では Q3_K_M は Q4_K_M より品質の低下が大きい（上の表）ため、この 2 つの Qwen3 モデルは自分のプロンプトで両方試してください。
+- `ollama run phi4-mini` は 3.8B モデルで、Ollama ライブラリでは 2.5 GB です。Q8_0（llama.cpp の表で 1 重みあたり 8.5 ビット）では、3.8B モデルは計算上約 4.0 GB になります（3.8 × 10⁹ × 8.5 / 8 バイト）。
+- 日本語中心の用途なら、日本語モデルも選択肢です。例として [SakanaAI/TinySwallow-1.5B-Instruct-GGUF](https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-GGUF) は Q8_0 が 1.65 GB、Q5_K_M が 1.13 GB で、6 GB に余裕で収まります。ライセンスと性能はモデルカードで確認してください。PromptQuorum は性能を測定していません。
+- Qwen3.5 は Qwen の新しい小型モデルシリーズです（Apache-2.0、テキストと画像の入力）。[Ollama ライブラリ](https://ollama.com/library/qwen3.5)では `qwen3.5:4b` が 3.3 GB で 6 GB に収まり、`qwen3.5:9b` は 6.6 GB で収まりません。Qwen3.5 は線形アテンション層とフルアテンション層を混在させているため、上の KV キャッシュの式はフルアテンション層にのみ当てはまります。計算の前にモデルの config.json で層構成を確認してください。
+- VRAM 要件から LLM の量子化レベルを選ぶにはどうすればよいですか？
+- モデルのファイル、必要なコンテキスト長の KV キャッシュ、ランタイムと画面出力の余裕を足し、収まる中で最も高いレベルを選びます。ファイルサイズ ≈ パラメータ数 × 1 重みあたりのビット数 ÷ 8、KV キャッシュ = 2 × 層数 × KV ヘッド数 × ヘッド次元 × トークン数 × 1 値あたりのバイト数です。6 GB の 8B モデルでは Q4_K_M になります：5.03 GB に 4k の 0.56 GiB を足して約 5.25 GiB です（計算値）。結果は `ollama ps` で確認してください。
+- 6 GB VRAM では Qwen3 4B の Q8_0 と Qwen3 8B の Q3_K_M のどちらが良く、VRAM はどれくらい使いますか？
+- どちらも収まります。Qwen3 4B の Q8_0 は 4.28 GB のファイルで、4k のキャッシュを足すと約 4.55 GiB です。Qwen3 8B の Q3_K_M はサードパーティ（unsloth）の 4.12 GB のファイルで、4k のキャッシュを足すと約 4.40 GiB です（いずれも計算値）。PromptQuorum はこの 2 つを測定しておらず、両者を比較した資料も見つけていません。llama.cpp の perplexity の表は 1 つのモデルのレベル同士しか比べていません（Llama 3 8B で Q8_0 +0.02%、Q3_K_M +10.5%）。自分のプ
+- Qwen3 4B は 6 GB VRAM で動きますか？どの量子化が使えますか？
+- はい、Qwen の GGUF リポジトリにあるすべてのレベルで動きます。Q4_K_M は 2.50 GB、Q5_K_M は 2.89 GB、Q6_K は 3.31 GB、Q8_0 は 4.28 GB です。4k の KV キャッシュ 0.56 GiB（計算値）を足しても、Q8_0 は合計約 4.55 GiB です。生成速度は GPU によって異なり、PromptQuorum は測定していません。
+- Llama 3 8B では、llama.cpp の perplexity README で F16 に対して Q6_K が +0.32%、Q8_0 が +0.02%（計算値）で、ファイルは 6.14 GiB と 7.96 GiB です。8B のファイルはどちらも 6 GB に収まりません。4B モデルなら両方収まります（Qwen3 4B：Q6_K 3.31 GB、Q8_0 4.28 GB）。このわずかなパープレキシティの差がタスクに表れるかは、ここでは測定していません。
+- 6 GB のカードで KV キャッシュを量子化して VRAM を節約できますか？
+- Ollama では可能です。Ollama の FAQ は `OLLAMA_KV_CACHE_TYPE` を説明しています。既定は f16、q8_0 はメモリを約半分にし精度低下はごくわずか、q4_0 は約 4 分の 1 です。Flash Attention が必要です（`OLLAMA_FLASH_ATTENTION=1`）。Qwen3 8B の 4k では、0.56 GiB の約半分で、q8_0 なら約 0.28 GiB です（計算値）。
+- Qwen3.5 9B は 6 GB VRAM に収まりますか？
+- Ollama では収まりません。ライブラリでは `qwen3.5:9b` が 6.6 GB（Q4_K_M、テキストと画像）です。サードパーティの unsloth のテキスト用重みはより小さく、Q4_K_M が 5.68 GB（約 5.29 GiB）、Q3_K_M が 4.67 GB ですが、Q4_K_M では 6 GiB のカードに KV キャッシュとランタイム分の余裕が約 0.7 GiB しか残りません。Qwen3.5 4B（Ollama で 3.3 GB）は収まります。
+- 6 GB 显存跑 8B LLM 选 Q4_K_M：4.6–5.0 GB 的文件加 4k KV 缓存仍可容纳。Q5_K_M 余量很小，Q6_K 及以上放不下。含各等级的质量代价。
+- Qwen3 14B 的 Q4_K_M 为 9 GB：在 6 GB 上不可行，应改用更小的模型；小模型的高等级是否优于同一模型的低等级取决于你的任务，请两者都测试
+- Llama 3 8B 的质量代价（llama.cpp perplexity README，以 F16 为基准，计算值）：Q8_0 +0.02%，Q5_K_M +0.89%，Q4_K_M +2.8%，Q3_K_M +10.5%，Q2_K +56.4%
+- 表中没有的模型可按 文件大小 ≈ 参数量 × 每权重位数 ÷ 8 估算。PromptQuorum 对 Qwen3 8B 的计算：81.9 亿参数（Ollama 库）× 4.89 位（llama.cpp 表，Q4_K_M）÷ 8 ≈ 5.01 GB，与 Hugging Face 上 5.03 GB 的文件接近。
+- PromptQuorum 于 2026年12月22日读取了 llama.cpp 的 quantize 与 perplexity README、Hugging Face 模型卡和 Ollama 库页面。仓库重新上传后文件大小可能变化，下载前请与当前文件列表核对。
+- **llama.cpp 的 perplexity README 测量了 Llama 3 8B 的质量损失：相对 F16，Q4_K_M 的困惑度升高 2.8%，Q3_K_M 升高 10.5%，Q2_K 升高 56.4%。** 表中为 README 中不使用重要性矩阵的行（wikitext-2，CUDA，RTX 4090）。最后一列是 PromptQuorum 的计算：等级 ÷ F16 − 1。困惑度越低越好。
+- 困惑度衡量模型预测文本的能力，而不是解决你任务的能力，一个模型也不能代表所有模型。README 中较旧的 Llama 2 70B 表显示升幅更小（Q4_K_M +1.20%，Q3_K_M +4.72%，Q2_K +8.82%），说明大模型损失可能更少；但那是不同世代的模型，请当作趋势而非对比。
+- IQ4_XS 是更小的 4 位选项。在 README 使用重要性矩阵（“WT 10m”）的行中，Llama 3 8B 的 IQ4_XS 为 4.14 GiB，困惑度 6.460；Q4_K_M 为 4.58 GiB，困惑度 6.383：小 0.44 GiB，困惑度高 1.2%（计算值）。这些行取决于生成矩阵所用的校准数据。
+- 如果 8B 模型留给上下文的余量太少，有两个占用内存相近的选项，PromptQuorum 没有测量哪个回答更好：小模型用更高等级，或同一 8B 模型用更低等级。Qwen3 4B 的 Q8_0 在 [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF) 上为 4.28 GB（约 3.99 GiB）。它与 8B 模型同为 36 层、8 个键值头、头维度 128，因此 4k 缓存同样增加 0.56 GiB，总计约 4.55 GiB（计算值）。
+- Qwen 官方仓库没有 Q3_K_M 文件。第三方仓库 [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) 列出的 Qwen3 8B Q3_K_M 为 4.12 GB，加 4k 缓存约 4.40 GiB（计算值）。在 Llama 3 8B 上，Q3_K_M 的质量损失大于 Q4_K_M（见上表）；对这两个 Qwen3 模型，请用自己的提示词两者都测试。
+- `ollama run phi4-mini` 是 3.8B 模型，Ollama 库列为 2.5 GB。在 Q8_0（llama.cpp 表中每权重 8.5 位）下，3.8B 模型按计算约为 4.0 GB（3.8 × 10⁹ × 8.5 / 8 字节）。
+- Qwen3.5 是 Qwen 较新的小模型系列（Apache-2.0，支持文本和图像输入）。[Ollama 库](https://ollama.com/library/qwen3.5)列出 `qwen3.5:4b` 为 3.3 GB，可放入 6 GB；`qwen3.5:9b` 为 6.6 GB，放不下。Qwen3.5 混合使用线性注意力层和完整注意力层，因此上面的 KV 缓存公式只适用于其完整注意力层；计算前请在模型的 config.json 中查看层结构。
+- 把模型文件、所需上下文长度的 KV 缓存，以及运行时和显示输出的余量相加，选择仍能放下的最高等级。文件大小 ≈ 参数量 × 每权重位数 ÷ 8；KV 缓存 = 2 × 层数 × KV 头数 × 头维度 × tokens × 每个值的字节数。对 6 GB 上的 8B 模型，结果是 Q4_K_M：5.03 GB 加 4k 的 0.56 GiB 约为 5.25 GiB（计算值）。请用 `ollama ps` 检查结果。
+- 6 GB 显存上 Qwen3 4B 的 Q8_0 和 Qwen3 8B 的 Q3_K_M 哪个更好，各占多少显存？
+- 两者都放得下。Qwen3 4B 的 Q8_0 文件为 4.28 GB，加 4k 缓存约 4.55 GiB；Qwen3 8B 的 Q3_K_M 是第三方（unsloth）的 4.12 GB 文件，加 4k 缓存约 4.40 GiB（均为计算值）。PromptQuorum 没有测试这两者，也没有找到对比它们的资料；llama.cpp 的困惑度表只比较同一模型的不同等级（Llama 3 8B：Q8_0 +0.02%，Q3_K_M +10.5%）。请用自己的提示词两者都测试。
+- Qwen3 4B 能在 6 GB 显存上运行吗？用哪种量化？
+- 可以，Qwen 的 GGUF 仓库中的每个等级都可以：Q4_K_M 为 2.50 GB，Q5_K_M 为 2.89 GB，Q6_K 为 3.31 GB，Q8_0 为 4.28 GB。加上 4k 的 KV 缓存 0.56 GiB（计算值），Q8_0 总计也只有约 4.55 GiB。生成速度取决于你的 GPU，PromptQuorum 没有测量。
+- 在 Llama 3 8B 上，llama.cpp 的 perplexity README 显示相对 F16，Q6_K 为 +0.32%，Q8_0 为 +0.02%（计算值），文件分别为 6.14 和 7.96 GiB。这两个 8B 文件都放不进 6 GB。对于 4B 模型两者都放得下（Qwen3 4B：Q6_K 3.31 GB，Q8_0 4.28 GB）；这点很小的困惑度差距是否会体现在你的任务中，这里没有测量。
+- 可以量化 KV 缓存来节省 6 GB 显卡的显存吗？
+- Ollama 可以。Ollama 常见问题介绍了 `OLLAMA_KV_CACHE_TYPE`：默认是 f16，q8_0 使用约一半内存，精度损失很小，q4_0 约为四分之一。需要启用 Flash Attention（`OLLAMA_FLASH_ATTENTION=1`）。对 Qwen3 8B 的 4k，0.56 GiB 的约一半即 q8_0 下约 0.28 GiB（计算值）。
+- 在 Ollama 中放不下：库中 `qwen3.5:9b` 为 6.6 GB（Q4_K_M，文本和图像）。第三方 unsloth 的纯文本权重更小，Q4_K_M 为 5.68 GB（约 5.29 GiB），Q3_K_M 为 4.67 GB，但 Q4_K_M 在 6 GiB 显卡上留给 KV 缓存和运行时的空间只有约 0.7 GiB。Qwen3.5 4B（Ollama 中 3.3 GB）放得下。
+- Q4_K_M serve para LLMs 8B com 6 GB de VRAM: arquivo de 4,6–5,0 GB mais cache KV de 4k. Q5_K_M fica apertado; Q6_K e Q8_0 não cabem. Com fontes e cálculos.
+- O Qwen3 14B em Q4_K_M tem 9 GB: inviável em 6 GB, então use um modelo menor; se um modelo menor em nível mais alto supera o mesmo modelo em nível mais baixo depende da sua tarefa, teste os dois
+- Custo de qualidade no Llama 3 8B (README de perplexity do llama.cpp, base F16, calculado): Q8_0 +0,02%, Q5_K_M +0,89%, Q4_K_M +2,8%, Q3_K_M +10,5%, Q2_K +56,4%
+- Para estimar um modelo que não está na tabela, use tamanho do arquivo ≈ parâmetros × bits por peso ÷ 8. Cálculo da PromptQuorum para o Qwen3 8B: 8,19 bilhões de parâmetros (biblioteca do Ollama) × 4,89 bits por peso (tabela do llama.cpp, Q4_K_M) ÷ 8 ≈ 5,01 GB, perto do arquivo de 5,03 GB no Hugging 
+- A PromptQuorum leu os READMEs de quantize e perplexity do llama.cpp, os cartões de modelo do Hugging Face e as páginas da biblioteca do Ollama em 22 de dezembro de 2026. Os tamanhos de arquivo podem mudar quando um repositório é reenviado; compare-os com a lista de arquivos atual antes de baixar.
+- O que cada nível de quantização custa em qualidade
+- **O README de perplexity do llama.cpp mede a perda de qualidade no Llama 3 8B: o Q4_K_M aumenta a perplexidade em 2,8% sobre o F16, o Q3_K_M em 10,5% e o Q2_K em 56,4%.** A tabela mostra as linhas do README sem matriz de importância (wikitext-2, CUDA, RTX 4090). A última coluna é um cálculo da Promp
+- A perplexidade mede o quanto um modelo prevê texto, não o quanto ele resolve a sua tarefa, e um modelo não representa todos. A tabela mais antiga do README para o Llama 2 70B mostra aumentos menores (Q4_K_M +1,20%, Q3_K_M +4,72%, Q2_K +8,82%), o que indica que modelos maiores perdem menos; é outra g
+- O IQ4_XS é uma opção de 4 bits menor. Nas linhas do README com matriz de importância ("WT 10m"), o Llama 3 8B em IQ4_XS tem 4,14 GiB e perplexidade 6,460, e em Q4_K_M tem 4,58 GiB e 6,383: 0,44 GiB menor e 1,2% mais perplexidade (calculado). Essas linhas dependem dos dados de calibração da matriz.
+- Se um modelo 8B deixa pouca margem de contexto, duas opções usam quase a mesma memória, e a PromptQuorum não mediu qual dá respostas melhores: um modelo menor em nível mais alto ou o mesmo modelo 8B em nível mais baixo. O Qwen3 4B em Q8_0 tem um arquivo de 4,28 GB no [Hugging Face](https://huggingfa
+- O repositório da própria Qwen não tem arquivo Q3_K_M. O repositório de terceiros [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) lista o Qwen3 8B em Q3_K_M com 4,12 GB, cerca de 4,40 GiB com cache de 4k (calculado). No Llama 3 8B, o Q3_K_M custa mais qualidade que o Q4_K_M (tab
+- `ollama run phi4-mini` é um modelo 3.8B que a biblioteca do Ollama lista com 2,5 GB. Em Q8_0 (8,5 bits por peso na tabela do llama.cpp), um modelo 3.8B teria cerca de 4,0 GB pelo cálculo (3,8 × 10⁹ × 8,5 / 8 bytes).
+- O Qwen3.5 é a família mais nova de modelos pequenos da Qwen (Apache-2.0, entrada de texto e imagem). A [biblioteca do Ollama](https://ollama.com/library/qwen3.5) lista `qwen3.5:4b` com 3,3 GB, que cabe em 6 GB, e `qwen3.5:9b` com 6,6 GB, que não cabe. O Qwen3.5 mistura camadas de atenção linear e de
+- Como escolher o nível de quantização de um LLM com base na VRAM necessária?
+- Some o arquivo do modelo, o cache KV para o comprimento de contexto desejado e uma folga para o runtime e a tela, e escolha o nível mais alto que ainda cabe. Tamanho do arquivo ≈ parâmetros × bits por peso ÷ 8; cache KV = 2 × camadas × cabeças KV × dimensão da cabeça × tokens × bytes por valor. Para
+- O que é melhor com 6 GB de VRAM: Qwen3 4B em Q8_0 ou Qwen3 8B em Q3_K_M, e quanta VRAM eles usam?
+- Os dois cabem. O Qwen3 4B em Q8_0 é um arquivo de 4,28 GB, cerca de 4,55 GiB com cache de 4k; o Qwen3 8B em Q3_K_M é um arquivo de terceiros de 4,12 GB (unsloth), cerca de 4,40 GiB com cache de 4k (tudo calculado). A PromptQuorum não mediu os dois e não achou fonte que os compare; a tabela de perple
+- O Qwen3 4B roda com 6 GB de VRAM, e em qual quantização?
+- Sim, em todos os níveis do repositório GGUF da Qwen: Q4_K_M tem 2,50 GB, Q5_K_M 2,89 GB, Q6_K 3,31 GB e Q8_0 4,28 GB. Com um cache KV de 4k de 0,56 GiB (calculado), até o Q8_0 soma cerca de 4,55 GiB. A velocidade de geração depende da sua GPU; a PromptQuorum não a mediu.
+- Qual é a diferença entre Q6_K e Q8_0?
+- No Llama 3 8B, o README de perplexity do llama.cpp mostra o Q6_K em +0,32% e o Q8_0 em +0,02% sobre o F16 (calculado), com arquivos de 6,14 e 7,96 GiB. Nenhum dos dois arquivos 8B cabe em 6 GB. Para um modelo 4B os dois cabem (Qwen3 4B: Q6_K 3,31 GB, Q8_0 4,28 GB); se a pequena diferença de perplexi
+- Posso quantizar o cache KV para economizar VRAM numa placa de 6 GB?
+- No Ollama, sim. O FAQ do Ollama descreve `OLLAMA_KV_CACHE_TYPE`: f16 é o padrão, q8_0 usa cerca de metade da memória com perda muito pequena de precisão, e q4_0 cerca de um quarto. É preciso ativar o Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). Para o Qwen3 8B em 4k, cerca de metade de 0,56 GiB é a
+- O Qwen3.5 9B cabe em 6 GB de VRAM?
+- No Ollama não: a biblioteca lista `qwen3.5:9b` com 6,6 GB (Q4_K_M, texto e imagem). Os pesos de texto de terceiros da unsloth são menores, com 5,68 GB em Q4_K_M (cerca de 5,29 GiB) e 4,67 GB em Q3_K_M, mas o Q4_K_M deixa só cerca de 0,7 GiB numa placa de 6 GiB antes do cache KV e do runtime. O Qwen3
+- Q4_K_M sirve para LLM de 8B con 6 GB de VRAM: archivo de 4,6–5,0 GB más caché KV de 4k. Q5_K_M queda justo; Q6_K y Q8_0 no caben. Con fuentes y cálculos.
+- Qwen3 14B en Q4_K_M pesa 9 GB: no es viable en 6 GB, así que usa un modelo más pequeño; si un modelo más pequeño en un nivel superior supera al mismo modelo en un nivel inferior depende de tu tarea, prueba ambos
+- Coste de calidad en Llama 3 8B (README de perplexity de llama.cpp, base F16, calculado): Q8_0 +0,02 %, Q5_K_M +0,89 %, Q4_K_M +2,8 %, Q3_K_M +10,5 %, Q2_K +56,4 %
+- Para estimar un modelo que no está en la tabla, usa tamaño del archivo ≈ parámetros × bits por peso ÷ 8. Cálculo de PromptQuorum para Qwen3 8B: 8,19 mil millones de parámetros (biblioteca de Ollama) × 4,89 bits por peso (tabla de llama.cpp, Q4_K_M) ÷ 8 ≈ 5,01 GB, cerca del archivo de 5,03 GB en Hugg
+- PromptQuorum leyó los README de quantize y perplexity de llama.cpp, las fichas de modelo de Hugging Face y las páginas de la biblioteca de Ollama el 22 de diciembre de 2026. Los tamaños de archivo pueden cambiar cuando se vuelve a subir un repositorio; compáralos con la lista de archivos actual ante
+- Lo que cuesta en calidad cada nivel de cuantización
+- **El README de perplexity de llama.cpp mide la pérdida de calidad en Llama 3 8B: Q4_K_M sube la perplejidad un 2,8 % sobre F16, Q3_K_M un 10,5 % y Q2_K un 56,4 %.** La tabla muestra las filas del README sin matriz de importancia (wikitext-2, CUDA, RTX 4090). La última columna es un cálculo de Prompt
+- La perplejidad mide cuánto acierta un modelo al predecir texto, no cuánto resuelve tu tarea, y un modelo no representa a todos. La tabla más antigua del README para Llama 2 70B muestra subidas menores (Q4_K_M +1,20 %, Q3_K_M +4,72 %, Q2_K +8,82 %), lo que apunta a que los modelos grandes pierden men
+- IQ4_XS es una opción de 4 bits más pequeña. En las filas del README con matriz de importancia («WT 10m»), Llama 3 8B en IQ4_XS pesa 4,14 GiB con perplejidad 6,460, y en Q4_K_M pesa 4,58 GiB con 6,383: 0,44 GiB menos y un 1,2 % más de perplejidad (calculado). Estas filas dependen de los datos de cali
+- Si un modelo de 8B deja poco margen de contexto, hay dos opciones con una memoria parecida, y PromptQuorum no ha medido cuál da mejores respuestas: un modelo más pequeño en un nivel superior o el mismo modelo de 8B en un nivel inferior. Qwen3 4B en Q8_0 es un archivo de 4,28 GB en [Hugging Face](htt
+- El repositorio propio de Qwen no tiene archivo Q3_K_M. El repositorio de terceros [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) lista Qwen3 8B en Q3_K_M con 4,12 GB, unos 4,40 GiB con caché de 4k (calculado). En Llama 3 8B, Q3_K_M cuesta más calidad que Q4_K_M (tabla anterior
+- `ollama run phi4-mini` es un modelo 3.8B que la biblioteca de Ollama lista con 2,5 GB. En Q8_0 (8,5 bits por peso en la tabla de llama.cpp), un modelo 3.8B pesaría unos 4,0 GB por cálculo (3,8 × 10⁹ × 8,5 / 8 bytes).
+- Qwen3.5 es la familia más reciente de modelos pequeños de Qwen (Apache-2.0, entrada de texto e imagen). La [biblioteca de Ollama](https://ollama.com/library/qwen3.5) lista `qwen3.5:4b` con 3,3 GB, que cabe en 6 GB, y `qwen3.5:9b` con 6,6 GB, que no cabe. Qwen3.5 mezcla capas de atención lineal y de 
+- ¿Cómo elijo un nivel de cuantización para un LLM según la VRAM necesaria?
+- Suma el archivo del modelo, la caché KV para la longitud de contexto que necesitas y algo de margen para el runtime y la pantalla, y toma el nivel más alto que aún quepa. Tamaño del archivo ≈ parámetros × bits por peso ÷ 8; caché KV = 2 × capas × cabezas KV × dimensión de cabeza × tokens × bytes por
+- ¿Qué es mejor con 6 GB de VRAM: Qwen3 4B en Q8_0 o Qwen3 8B en Q3_K_M, y cuánta VRAM usan?
+- Ambos caben. Qwen3 4B en Q8_0 es un archivo de 4,28 GB, unos 4,55 GiB con caché de 4k; Qwen3 8B en Q3_K_M es un archivo de terceros de 4,12 GB (unsloth), unos 4,40 GiB con caché de 4k (todo calculado). PromptQuorum no ha medido ninguno de los dos ni ha encontrado una fuente que los compare; la tabla
+- ¿Funciona Qwen3 4B con 6 GB de VRAM, y con qué cuantización?
+- Sí, en todos los niveles del repositorio GGUF de Qwen: Q4_K_M pesa 2,50 GB, Q5_K_M 2,89 GB, Q6_K 3,31 GB y Q8_0 4,28 GB. Con una caché KV de 4k de 0,56 GiB (calculado), incluso Q8_0 suma unos 4,55 GiB. La velocidad de generación depende de tu GPU; PromptQuorum no la ha medido.
+- ¿Cuál es la diferencia entre Q6_K y Q8_0?
+- En Llama 3 8B, el README de perplexity de llama.cpp muestra Q6_K en +0,32 % y Q8_0 en +0,02 % sobre F16 (calculado), con archivos de 6,14 y 7,96 GiB. Ninguno de los dos archivos de 8B cabe en 6 GB. En un modelo de 4B caben ambos (Qwen3 4B: Q6_K 3,31 GB, Q8_0 4,28 GB); si la pequeña diferencia de per
+- ¿Puedo cuantizar la caché KV para ahorrar VRAM en una tarjeta de 6 GB?
+- En Ollama, sí. Las preguntas frecuentes de Ollama describen `OLLAMA_KV_CACHE_TYPE`: f16 es el valor por defecto, q8_0 usa cerca de la mitad de la memoria con una pérdida de precisión muy pequeña, y q4_0 cerca de una cuarta parte. Requiere Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). Para Qwen3 8B a
+- ¿Cabe Qwen3.5 9B en 6 GB de VRAM?
+- En Ollama no: la biblioteca lista `qwen3.5:9b` con 6,6 GB (Q4_K_M, texto e imagen). Los pesos de texto de terceros de unsloth son menores, con 5,68 GB en Q4_K_M (unos 5,29 GiB) y 4,67 GB en Q3_K_M, pero Q4_K_M deja solo unos 0,7 GiB en una tarjeta de 6 GiB antes de la caché KV y el runtime. Qwen3.5 
+- أفضل تكميم لـ⁨6 GB VRAM⁩: كيف تختار المستوى؟
+- Q4_K_M يناسب نماذج LLM بحجم 8B على 6 GB VRAM: ملف 4.6–5.0 GB مع KV بسياق 4k. Q5_K_M ضيق، و Q6_K و Q8_0 لا يتسعان. مع كلفة الجودة لكل مستوى.
+- Qwen3 14B عند Q4_K_M بحجم 9 GB: غير عملي على 6 GB، فاستخدم نموذجاً أصغر؛ أما هل يتفوق نموذج أصغر بمستوى أعلى على النموذج نفسه بمستوى أدنى فيعتمد على مهمتك، لذا اختبر الاثنين
+- كلفة الجودة في Llama 3 8B (README الخاص بـ perplexity في llama.cpp، الأساس F16، محسوبة): Q8_0 +0.02%، وQ5_K_M +0.89%، وQ4_K_M +2.8%، وQ3_K_M +10.5%، وQ2_K +56.4%
+- لتقدير نموذج غير موجود في الجدول استخدم: حجم الملف ≈ عدد المعاملات × عدد البتات لكل وزن ÷ 8. حساب PromptQuorum لنموذج Qwen3 8B: 8.19 مليار معامل (مكتبة Ollama) × 4.89 بت لكل وزن (جدول llama.cpp، Q4_K_M) ÷ 8 ≈ 5.01 GB، قريب من ملف 5.03 GB على Hugging Face.
+- قرأت PromptQuorum ملفي README الخاصين بـ quantize وperplexity في llama.cpp وبطاقات النماذج على Hugging Face وصفحات مكتبة Ollama في 22 ديسمبر 2026. قد تتغير أحجام الملفات عند إعادة رفع المستودع، فقارنها بقائمة الملفات الحالية قبل التنزيل.
+- كلفة الجودة لكل مستوى تكميم
+- **يقيس README الخاص بـ perplexity في llama.cpp فقد الجودة في Llama 3 8B: يرفع Q4_K_M الحيرة (perplexity) بنسبة 2.8% عن F16، ويرفعها Q3_K_M بنسبة 10.5% وQ2_K بنسبة 56.4%.** يعرض الجدول صفوف README التي لا تستخدم مصفوفة أهمية (wikitext-2، وCUDA، وRTX 4090). العمود الأخير حساب من PromptQuorum: المستوى 
+- تقيس الحيرة مدى قدرة النموذج على توقع النص، لا مدى حله لمهمتك، ونموذج واحد لا يمثل كل النماذج. يعرض جدول README الأقدم لنموذج Llama 2 70B زيادات أصغر (Q4_K_M +1.20%، وQ3_K_M +4.72%، وQ2_K +8.82%)، ما يشير إلى أن النماذج الأكبر تفقد أقل؛ لكنه جيل آخر من النماذج، فاقرأه كاتجاه لا كمقارنة.
+- IQ4_XS خيار 4 بت أصغر. في صفوف README التي تستخدم مصفوفة أهمية ("WT 10m") يبلغ حجم Llama 3 8B عند IQ4_XS نحو 4.14 GiB بحيرة 6.460، وعند Q4_K_M نحو 4.58 GiB بحيرة 6.383: أصغر بـ 0.44 GiB وبحيرة أعلى بنسبة 1.2% (محسوبة). تعتمد هذه الصفوف على بيانات المعايرة المستخدمة للمصفوفة.
+- إذا ترك نموذج 8B هامش سياق قليلاً جداً، فهناك خياران بذاكرة متقاربة، ولم تقس PromptQuorum أيهما يعطي إجابات أفضل: نموذج أصغر بمستوى أعلى، أو نموذج 8B نفسه بمستوى أدنى. يبلغ ملف Qwen3 4B عند Q8_0 نحو 4.28 GB على [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF) (نحو 3.99 GiB). وله الطبقات نفس
+- لا يضم مستودع Qwen نفسه ملف Q3_K_M. أما مستودع الطرف الثالث [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) فيذكر Qwen3 8B عند Q3_K_M بحجم 4.12 GB، أي نحو 4.40 GiB مع ذاكرة 4k (محسوب). وفي Llama 3 8B يفقد Q3_K_M جودة أكثر من Q4_K_M (الجدول أعلاه)؛ فاختبر هذين النموذجين من Qwen3
+- `ollama run phi4-mini` نموذج بحجم 3.8B تذكره مكتبة Ollama بحجم 2.5 GB. وعند Q8_0 (8.5 بت لكل وزن في جدول llama.cpp) يبلغ حجم نموذج 3.8B نحو 4.0 GB حسابياً (3.8 × 10⁹ × 8.5 / 8 بايت).
+- Qwen3.5 هي عائلة Qwen الأحدث من النماذج الصغيرة (Apache-2.0، مدخلات نص وصورة). تذكر [مكتبة Ollama](https://ollama.com/library/qwen3.5) أن `qwen3.5:4b` بحجم 3.3 GB ويتسع في 6 GB، وأن `qwen3.5:9b` بحجم 6.6 GB ولا يتسع. يمزج Qwen3.5 بين طبقات انتباه خطي وطبقات انتباه كامل، لذا تنطبق معادلة ذاكرة KV أعل
+- كيف أختار مستوى التكميم لنموذج LLM بحسب متطلبات VRAM؟
+- اجمع ملف النموذج وذاكرة KV لطول السياق الذي تحتاجه وهامشاً لبيئة التشغيل والشاشة، ثم اختر أعلى مستوى يظل متسعاً. حجم الملف ≈ عدد المعاملات × البتات لكل وزن ÷ 8؛ وذاكرة KV = 2 × الطبقات × رؤوس KV × بُعد الرأس × الرموز × البايتات لكل قيمة. لنموذج 8B على 6 GB تكون النتيجة Q4_K_M: 5.03 GB مع 0.56 GiB عن
+- أيهما أفضل على 6 GB VRAM: Qwen3 4B عند Q8_0 أم Qwen3 8B عند Q3_K_M، وكم VRAM يستخدمان؟
+- كلاهما يتسع. ملف Qwen3 4B عند Q8_0 بحجم 4.28 GB، أي نحو 4.55 GiB مع ذاكرة 4k؛ وملف Qwen3 8B عند Q3_K_M من طرف ثالث (unsloth) بحجم 4.12 GB، أي نحو 4.40 GiB مع ذاكرة 4k (كلها محسوبة). لم تقس PromptQuorum أياً منهما ولم تجد مصدراً يقارن بينهما؛ فجدول perplexity في llama.cpp لا يقارن إلا مستويات النموذج
+- هل يعمل Qwen3 4B على 6 GB VRAM، وبأي تكميم؟
+- نعم، عند كل المستويات في مستودع GGUF الخاص بـ Qwen: Q4_K_M بحجم 2.50 GB، وQ5_K_M بحجم 2.89 GB، وQ6_K بحجم 3.31 GB، وQ8_0 بحجم 4.28 GB. ومع ذاكرة KV لسياق 4k بحجم 0.56 GiB (محسوبة) يبلغ مجموع Q8_0 نحو 4.55 GiB فقط. تعتمد سرعة التوليد على وحدة GPU لديك، ولم تقسها PromptQuorum.
+- في Llama 3 8B يعرض README الخاص بـ perplexity في llama.cpp أن Q6_K عند +0.32% وQ8_0 عند +0.02% مقارنة بـ F16 (محسوبة)، بملفين حجمهما 6.14 و7.96 GiB. لا يتسع أي من ملفي 8B في 6 GB. أما في نموذج 4B فيتسع الاثنان (Qwen3 4B: Q6_K بحجم 3.31 GB وQ8_0 بحجم 4.28 GB)؛ وهل يظهر هذا الفارق الصغير في الحيرة في 
+- هل أستطيع تكميم ذاكرة KV لتوفير VRAM على بطاقة 6 GB؟
+- نعم في Ollama. تصف أسئلة Ollama الشائعة المتغير `OLLAMA_KV_CACHE_TYPE`: القيمة الافتراضية f16، ويستخدم q8_0 نحو نصف الذاكرة مع فقد دقة صغير جداً، ويستخدم q4_0 نحو الربع. ويتطلب تفعيل Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). في Qwen3 8B عند 4k يعادل نصف 0.56 GiB نحو 0.28 GiB عند q8_0 (محسوب).
+- هل يتسع Qwen3.5 9B في 6 GB VRAM؟
+- ليس في Ollama: تذكر المكتبة أن `qwen3.5:9b` بحجم 6.6 GB (Q4_K_M، نص وصورة). أما أوزان النص من طرف ثالث (unsloth) فهي أصغر، بحجم 5.68 GB عند Q4_K_M (نحو 5.29 GiB) و4.67 GB عند Q3_K_M، لكن Q4_K_M لا يترك على بطاقة 6 GiB سوى نحو 0.7 GiB قبل ذاكرة KV وبيئة التشغيل. أما Qwen3.5 4B (بحجم 3.3 GB في Ollama)
+- 6GB VRAM 양자화 선택: Q4_K_M vs Q5_K_M
+- 6GB VRAM의 8B LLM에는 Q4_K_M이 적합합니다. 4.6~5.0GB 파일과 4k KV 캐시가 들어갑니다. Q5_K_M은 여유가 없고 Q6_K 이상은 불가합니다. 품질 비용도 수록.
+- **6GB GPU에서 8B 모델에는 Q4_K_M을 권장합니다. 파일은 4.6~5.0GB이며 계산상 4k 토큰 컨텍스트도 들어갑니다.** Q5_K_M은 여유가 없고 Q6_K와 Q8_0은 들어가지 않습니다.
+- Q4_K_M입니다. 이 레벨에서 Llama 3.1 8B 파일은 4.58 GiB, Qwen3 8B 파일은 5.03GB이며, Qwen3 8B의 4k 토큰 KV 캐시 약 0.56 GiB(계산값)를 더해도 6GB 안에 들어갑니다. Q5_K_M은 여유가 너무 적고 Q6_K 이상은 들어가지 않습니다.
+- Qwen3 14B의 Q4_K_M은 9GB입니다. 6GB에서는 현실적이지 않으므로 더 작은 모델을 쓰십시오. 작은 모델의 높은 레벨이 같은 모델의 낮은 레벨보다 나은지는 작업에 따라 다르므로 둘 다 시험하십시오
+- Llama 3 8B의 품질 비용(llama.cpp perplexity README, F16 기준, 계산값): Q8_0 +0.02%, Q5_K_M +0.89%, Q4_K_M +2.8%, Q3_K_M +10.5%, Q2_K +56.4%
+- 표에 없는 모델은 파일 크기 ≈ 파라미터 수 × 가중치당 비트 수 ÷ 8로 추정할 수 있습니다. PromptQuorum의 Qwen3 8B 계산: 81.9억 파라미터(Ollama 라이브러리) × 4.89비트(llama.cpp 표, Q4_K_M) ÷ 8 ≈ 5.01GB로, Hugging Face의 5.03GB 파일과 가깝습니다.
+- PromptQuorum은 llama.cpp의 quantize·perplexity README, Hugging Face 모델 카드, Ollama 라이브러리 페이지를 2026년 12월 22일에 읽었습니다. 저장소를 다시 올리면 파일 크기가 바뀔 수 있으므로 다운로드 전에 현재 파일 목록과 비교하십시오.
+- **llama.cpp의 perplexity README는 Llama 3 8B의 품질 손실을 측정합니다. F16 대비 Q4_K_M은 퍼플렉서티가 2.8%, Q3_K_M은 10.5%, Q2_K는 56.4% 높아집니다.** 표는 README에서 중요도 행렬을 쓰지 않은 행(wikitext-2, CUDA, RTX 4090)입니다. 마지막 열은 PromptQuorum의 계산(레벨 ÷ F16 − 1)입니다. 퍼플렉서티는 낮을수록 좋습니다.
+- 퍼플렉서티는 모델이 텍스트를 얼마나 잘 예측하는지를 나타낼 뿐, 사용자의 작업을 얼마나 잘 푸는지를 나타내지 않으며, 한 모델이 모든 모델을 대표하지도 않습니다. README의 오래된 Llama 2 70B 표는 상승 폭이 더 작아(Q4_K_M +1.20%, Q3_K_M +4.72%, Q2_K +8.82%) 큰 모델일수록 손실이 적은 경향을 보여 주지만, 모델 세대가 다르므로 비교가 아닌 경향으로 읽으십시오.
+- IQ4_XS는 더 작은 4비트 선택지입니다. README에서 중요도 행렬을 쓴("WT 10m") 행을 보면 Llama 3 8B의 IQ4_XS는 4.14 GiB에 퍼플렉서티 6.460, Q4_K_M은 4.58 GiB에 6.383입니다. 0.44 GiB 작고 퍼플렉서티는 1.2% 높습니다(계산값). 이 행들은 행렬 생성에 쓴 보정 데이터에 따라 달라집니다.
+- 8B 모델이 컨텍스트 여유를 너무 적게 남긴다면 메모리가 비슷한 선택지가 둘 있으며, 어느 쪽이 더 나은 답을 내는지는 PromptQuorum이 측정하지 않았습니다. 더 작은 모델의 높은 레벨이거나, 같은 8B 모델의 낮은 레벨입니다. Qwen3 4B의 Q8_0은 [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF)에서 4.28GB 파일(약 3.99 GiB)입니다. 8B 모델과 레이어 36개, 키-값 헤드 8개, 헤드 차원 128이 같아서 4k 캐시도 똑같이 0.56 GiB가 늘어나
+- Qwen 공식 저장소에는 Q3_K_M 파일이 없습니다. 서드파티 [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) 저장소는 Qwen3 8B Q3_K_M을 4.12GB로 올려 두었으며, 4k 캐시를 더하면 약 4.40 GiB입니다(계산값). Llama 3 8B에서는 Q3_K_M이 Q4_K_M보다 품질 손실이 큽니다(위 표). 이 두 Qwen3 모델은 자신의 프롬프트로 둘 다 시험하십시오.
+- `ollama run phi4-mini`는 Ollama 라이브러리에 2.5GB로 올라와 있는 3.8B 모델입니다. Q8_0(llama.cpp 표에서 가중치당 8.5비트)에서는 3.8B 모델이 계산상 약 4.0GB가 됩니다(3.8 × 10⁹ × 8.5 / 8바이트).
+- 한국어 중심이라면 한국어 모델도 선택지입니다. 예로 [LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF)(영어·한국어)의 Q8_0은 2.84GB로 6GB에 여유롭게 들어갑니다. 라이선스는 비상업 조건(EXAONE AI Model License Agreement 1.1 - NC)이므로 모델 카드에서 확인하십시오. PromptQuorum은 성능을 측정하지 않았습니다.
+- Qwen3.5는 Qwen의 최신 소형 모델 계열입니다(Apache-2.0, 텍스트·이미지 입력). [Ollama 라이브러리](https://ollama.com/library/qwen3.5)에서 `qwen3.5:4b`는 3.3GB로 6GB에 들어가고, `qwen3.5:9b`는 6.6GB로 들어가지 않습니다. Qwen3.5는 선형 어텐션 레이어와 전체 어텐션 레이어를 섞어 쓰므로 위의 KV 캐시 공식은 전체 어텐션 레이어에만 해당합니다. 계산 전에 모델의 config.json에서 레이어 구성을 확인하십시오.
+- VRAM 요구량에 따라 LLM 양자화 레벨을 어떻게 고릅니까?
+- 모델 파일, 필요한 컨텍스트 길이의 KV 캐시, 런타임과 화면 출력 여유분을 더한 뒤 들어가는 가장 높은 레벨을 고릅니다. 파일 크기 ≈ 파라미터 수 × 가중치당 비트 수 ÷ 8, KV 캐시 = 2 × 레이어 수 × KV 헤드 수 × 헤드 차원 × 토큰 수 × 값당 바이트 수입니다. 6GB의 8B 모델이라면 Q4_K_M이 나옵니다. 5.03GB에 4k의 0.56 GiB를 더하면 약 5.25 GiB입니다(계산값). 결과는 `ollama ps`로 확인하십시오.
+- 6GB VRAM에서는 Qwen3 4B Q8_0과 Qwen3 8B Q3_K_M 중 무엇이 낫고, VRAM은 얼마나 씁니까?
+- 둘 다 들어갑니다. Qwen3 4B Q8_0은 4.28GB 파일로 4k 캐시를 더하면 약 4.55 GiB이고, Qwen3 8B Q3_K_M은 서드파티(unsloth)의 4.12GB 파일로 4k 캐시를 더하면 약 4.40 GiB입니다(모두 계산값). PromptQuorum은 둘을 측정하지 않았고 둘을 비교한 자료도 찾지 못했습니다. llama.cpp의 perplexity 표는 한 모델의 레벨끼리만 비교합니다(Llama 3 8B에서 Q8_0 +0.02%, Q3_K_M +10.5%). 자신의 프롬프트로 둘 다 시험하십시오.
+- Qwen3 4B는 6GB VRAM에서 돌아갑니까? 어떤 양자화로 쓸 수 있습니까?
+- 예, Qwen의 GGUF 저장소에 있는 모든 레벨에서 가능합니다. Q4_K_M은 2.50GB, Q5_K_M은 2.89GB, Q6_K는 3.31GB, Q8_0은 4.28GB입니다. 4k KV 캐시 0.56 GiB(계산값)를 더해도 Q8_0은 합계 약 4.55 GiB입니다. 생성 속도는 GPU에 따라 다르며 PromptQuorum은 측정하지 않았습니다.
+- Llama 3 8B에서 llama.cpp의 perplexity README는 F16 대비 Q6_K를 +0.32%, Q8_0을 +0.02%(계산값)로 보여 주며, 파일은 각각 6.14 GiB와 7.96 GiB입니다. 8B 파일은 둘 다 6GB에 들어가지 않습니다. 4B 모델에서는 둘 다 들어갑니다(Qwen3 4B: Q6_K 3.31GB, Q8_0 4.28GB). 이 작은 퍼플렉서티 차이가 작업에서 드러나는지는 여기서 측정하지 않았습니다.
+- 6GB 카드에서 VRAM을 아끼려고 KV 캐시를 양자화할 수 있습니까?
+- Ollama에서는 가능합니다. Ollama FAQ는 `OLLAMA_KV_CACHE_TYPE`을 설명합니다. 기본값은 f16이고, q8_0은 메모리를 약 절반으로 줄이며 정밀도 손실은 아주 작고, q4_0은 약 4분의 1입니다. Flash Attention이 필요합니다(`OLLAMA_FLASH_ATTENTION=1`). Qwen3 8B의 4k에서는 0.56 GiB의 절반인 약 0.28 GiB가 q8_0 값입니다(계산값).
+- Qwen3.5 9B는 6GB VRAM에 들어갑니까?
+- Ollama에서는 들어가지 않습니다. 라이브러리는 `qwen3.5:9b`를 6.6GB(Q4_K_M, 텍스트·이미지)로 올려 두었습니다. 서드파티 unsloth의 텍스트 가중치는 더 작아 Q4_K_M이 5.68GB(약 5.29 GiB), Q3_K_M이 4.67GB이지만, Q4_K_M은 6 GiB 카드에서 KV 캐시와 런타임 전에 약 0.7 GiB만 남깁니다. Qwen3.5 4B(Ollama 3.3GB)는 들어갑니다.
+
+## 2026-12-22 (vs origin/main)
+- Best LLM Quantization for 6 GB VRAM: How to Choose
+- Q4_K_M fits 8B LLMs on 6 GB VRAM: a 4.6–5.0 GB file plus a 4k KV cache. Q5_K_M is tight; Q6_K and Q8_0 do not fit. Quality cost per level included.
+- Qwen3 14B at Q4_K_M is 9 GB: not viable on 6 GB, so use a smaller model; whether a smaller model at a higher level beats the same model at a lower level depends on your task, so test both
+- Quality cost on Llama 3 8B (llama.cpp perplexity README, F16 baseline, calculated): Q8_0 +0.02%, Q5_K_M +0.89%, Q4_K_M +2.8%, Q3_K_M +10.5%, Q2_K +56.4%
+- To estimate a model that is not in the table, use file size ≈ parameters × bits per weight ÷ 8. PromptQuorum arithmetic for Qwen3 8B: 8.19 billion parameters (Ollama library) × 4.89 bits per weight (llama.cpp table, Q4_K_M) ÷ 8 ≈ 5.01 GB, close to the 5.03 GB file on Hugging Face.
+- PromptQuorum read the llama.cpp quantize and perplexity READMEs, the Hugging Face model cards and the Ollama library pages on 22 December 2026. File sizes can change when a repository is re-uploaded, so compare them with the current file listing before you download.
+- What Each Quantization Level Costs in Quality
+- **The llama.cpp perplexity README measures the quality loss for Llama 3 8B: Q4_K_M raises perplexity by 2.8% over F16, Q3_K_M by 10.5% and Q2_K by 56.4%.** The table shows the README rows without an importance matrix (wikitext-2, CUDA, RTX 4090). The last column is PromptQuorum arithmetic: level ÷ F
+- Perplexity measures how well a model predicts text, not how well it solves your task, and one model is not every model. The README\'s older table for Llama 2 70B lists smaller increases (Q4_K_M +1.20%, Q3_K_M +4.72%, Q2_K +8.82%), which points to larger models losing less; it is a different model ge
+- IQ4_XS is a smaller 4-bit option. In the README rows that use an importance matrix ("WT 10m"), Llama 3 8B IQ4_XS is 4.14 GiB at perplexity 6.460 and Q4_K_M is 4.58 GiB at 6.383: 0.44 GiB smaller and 1.2% higher perplexity (calculated). These rows depend on the calibration data used for the matrix.
+- If an 8B model leaves too little context headroom, two options use about the same memory, and PromptQuorum has not measured which gives better answers: a smaller model at a higher level, or the same 8B model at a lower level. Qwen3 4B at Q8_0 is a 4.28 GB file on [Hugging Face](https://huggingface.c
+- Qwen\'s own repository has no Q3_K_M file. The third-party [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) repository lists Qwen3 8B at Q3_K_M as 4.12 GB, about 4.40 GiB with a 4k cache (calculated). On Llama 3 8B, Q3_K_M costs more quality than Q4_K_M (table above); for these 
+- `ollama run phi4-mini` is a 3.8B model listed at 2.5 GB in the Ollama library. At Q8_0 (8.5 bits per weight in the llama.cpp table) a 3.8B model would be about 4.0 GB by calculation (3.8 × 10⁹ × 8.5 / 8 bytes).
+- Qwen3.5 is Qwen\'s newer small-model family (Apache-2.0, text and image input). The [Ollama library](https://ollama.com/library/qwen3.5) lists `qwen3.5:4b` at 3.3 GB, which fits 6 GB, and `qwen3.5:9b` at 6.6 GB, which does not. Qwen3.5 mixes linear-attention and full-attention layers, so the KV cach
+- How do I choose a quantization level for an LLM based on VRAM requirements?
+- Add the model file, the KV cache for the context length you need and some room for the runtime and display, then take the highest level that still fits. File size ≈ parameters × bits per weight ÷ 8; KV cache = 2 × layers × KV heads × head dimension × tokens × bytes per value. For an 8B model on 6 GB
+- Which is better on 6 GB VRAM: Qwen3 4B at Q8_0 or Qwen3 8B at Q3_K_M, and how much VRAM do they use?
+- Both fit. Qwen3 4B at Q8_0 is a 4.28 GB file, about 4.55 GiB with a 4k cache; Qwen3 8B at Q3_K_M is a 4.12 GB third-party file (unsloth), about 4.40 GiB with a 4k cache (both calculated). PromptQuorum has not benchmarked the two and found no source that compares them; the llama.cpp perplexity table 
+- Does Qwen3 4B run on 6 GB VRAM, and at which quantization?
+- Yes, at every level in Qwen\'s GGUF repository: Q4_K_M is 2.50 GB, Q5_K_M 2.89 GB, Q6_K 3.31 GB and Q8_0 4.28 GB. With a 4k KV cache of 0.56 GiB (calculated), even Q8_0 totals about 4.55 GiB. Generation speed depends on your GPU, and PromptQuorum has not measured it.
+- What is the difference between Q6_K and Q8_0?
+- On Llama 3 8B, the llama.cpp perplexity README shows Q6_K at +0.32% and Q8_0 at +0.02% over F16 (calculated), for files of 6.14 and 7.96 GiB. Neither 8B file fits 6 GB. For a 4B model both fit (Qwen3 4B: Q6_K 3.31 GB, Q8_0 4.28 GB), and whether the small perplexity gap shows in your task has not bee
+- Can I quantize the KV cache to save VRAM on a 6 GB card?
+- Yes in Ollama. The Ollama FAQ describes `OLLAMA_KV_CACHE_TYPE`: f16 is the default, q8_0 uses about half the memory with a very small loss of precision, and q4_0 about a quarter. It requires Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). For Qwen3 8B at 4k, about half of 0.56 GiB is roughly 0.28 GiB 
+- Does Qwen3.5 9B fit in 6 GB VRAM?
+- Not in Ollama: the library lists `qwen3.5:9b` at 6.6 GB (Q4_K_M, text and image). The third-party unsloth text weights are smaller, at 5.68 GB for Q4_K_M (about 5.29 GiB) and 4.67 GB for Q3_K_M, but Q4_K_M leaves only about 0.7 GiB of a 6 GiB card before the KV cache and runtime. Qwen3.5 4B (3.3 GB 
+- Beste LLM-Quantisierung für 6 GB VRAM: Stufe wählen
+- Q4_K_M passt für 8B-LLMs auf 6 GB VRAM: 4,6–5,0 GB Datei plus 4k-KV-Cache. Q5_K_M ist knapp, Q6_K und Q8_0 passen nicht. Mit Qualitätskosten je Stufe.
+- Qwen3 14B bei Q4_K_M ist 9 GB groß: auf 6 GB nicht praktikabel, nehmen Sie also ein kleineres Modell; ob ein kleineres Modell bei höherer Stufe das gleiche Modell bei niedrigerer Stufe schlägt, hängt von Ihrer Aufgabe ab, testen Sie beides
+- Qualitätskosten bei Llama 3 8B (llama.cpp-Perplexity-README, Basis F16, berechnet): Q8_0 +0,02%, Q5_K_M +0,89%, Q4_K_M +2,8%, Q3_K_M +10,5%, Q2_K +56,4%
+- Für ein Modell, das nicht in der Tabelle steht, gilt Dateigröße ≈ Parameter × Bit pro Gewicht ÷ 8. Rechnung von PromptQuorum für Qwen3 8B: 8,19 Milliarden Parameter (Ollama-Bibliothek) × 4,89 Bit pro Gewicht (llama.cpp-Tabelle, Q4_K_M) ÷ 8 ≈ 5,01 GB, nahe an der 5,03-GB-Datei auf Hugging Face.
+- PromptQuorum hat die llama.cpp-READMEs zu quantize und perplexity, die Hugging-Face-Modellkarten und die Seiten der Ollama-Bibliothek am 22. Dezember 2026 gelesen. Dateigrößen können sich ändern, wenn ein Repository neu hochgeladen wird; vergleichen Sie sie vor dem Download mit der aktuellen Dateili
+- Was jede Quantisierungsstufe an Qualität kostet
+- **Das Perplexity-README von llama.cpp misst den Qualitätsverlust bei Llama 3 8B: Q4_K_M erhöht die Perplexität gegenüber F16 um 2,8%, Q3_K_M um 10,5% und Q2_K um 56,4%.** Die Tabelle zeigt die README-Zeilen ohne Importance-Matrix (wikitext-2, CUDA, RTX 4090). Die letzte Spalte ist eine Rechnung von 
+- Die Perplexität misst, wie gut ein Modell Text vorhersagt, nicht wie gut es Ihre Aufgabe löst, und ein Modell steht nicht für alle. Die ältere README-Tabelle für Llama 2 70B nennt kleinere Anstiege (Q4_K_M +1,20%, Q3_K_M +4,72%, Q2_K +8,82%); das deutet darauf hin, dass größere Modelle weniger verli
+- IQ4_XS ist eine kleinere 4-Bit-Option. In den README-Zeilen mit Importance-Matrix („WT 10m“) ist Llama 3 8B als IQ4_XS 4,14 GiB groß bei einer Perplexität von 6,460, als Q4_K_M 4,58 GiB bei 6,383: 0,44 GiB kleiner und 1,2% höhere Perplexität (berechnet). Diese Zeilen hängen von den Kalibrierdaten de
+- Lässt ein 8B-Modell zu wenig Kontextspielraum, verbrauchen zwei Optionen etwa gleich viel Speicher, und PromptQuorum hat nicht gemessen, welche bessere Antworten liefert: ein kleineres Modell auf höherer Stufe oder dasselbe 8B-Modell auf niedrigerer Stufe. Qwen3 4B bei Q8_0 ist auf [Hugging Face](ht
+- Das Qwen-Repository selbst enthält keine Q3_K_M-Datei. Das Drittanbieter-Repository [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) listet Qwen3 8B bei Q3_K_M mit 4,12 GB, mit 4k-Cache etwa 4,40 GiB (berechnet). Bei Llama 3 8B kostet Q3_K_M mehr Qualität als Q4_K_M (Tabelle obe
+- `ollama run phi4-mini` ist ein 3,8B-Modell, das die Ollama-Bibliothek mit 2,5 GB listet. Bei Q8_0 (8,5 Bit pro Gewicht laut llama.cpp-Tabelle) wäre ein 3,8B-Modell rechnerisch etwa 4,0 GB groß (3,8 × 10⁹ × 8,5 / 8 Byte).
+- Qwen3.5 ist die neuere Familie kleiner Qwen-Modelle (Apache-2.0, Text- und Bildeingabe). Die [Ollama-Bibliothek](https://ollama.com/library/qwen3.5) listet `qwen3.5:4b` mit 3,3 GB, das passt in 6 GB, und `qwen3.5:9b` mit 6,6 GB, das passt nicht. Qwen3.5 mischt Linear-Attention- und Full-Attention-Sc
+- Wie wähle ich eine Quantisierungsstufe für ein LLM anhand des VRAM-Bedarfs?
+- Addieren Sie Modelldatei, KV-Cache für die benötigte Kontextlänge und etwas Reserve für Laufzeit und Bildschirmausgabe, und nehmen Sie die höchste Stufe, die noch passt. Dateigröße ≈ Parameter × Bit pro Gewicht ÷ 8; KV-Cache = 2 × Schichten × KV-Köpfe × Kopfdimension × Token × Byte pro Wert. Für ein
+- Was ist bei 6 GB VRAM besser: Qwen3 4B bei Q8_0 oder Qwen3 8B bei Q3_K_M, und wie viel VRAM brauchen sie?
+- Beide passen. Qwen3 4B bei Q8_0 ist eine 4,28-GB-Datei, mit 4k-Cache etwa 4,55 GiB; Qwen3 8B bei Q3_K_M ist eine 4,12-GB-Datei eines Drittanbieters (unsloth), mit 4k-Cache etwa 4,40 GiB (beides berechnet). PromptQuorum hat die beiden nicht gemessen und keine Quelle gefunden, die sie vergleicht; die 
+- Läuft Qwen3 4B auf 6 GB VRAM, und mit welcher Quantisierung?
+- Ja, auf jeder Stufe im GGUF-Repository von Qwen: Q4_K_M ist 2,50 GB groß, Q5_K_M 2,89 GB, Q6_K 3,31 GB und Q8_0 4,28 GB. Mit einem 4k-KV-Cache von 0,56 GiB (berechnet) kommt selbst Q8_0 auf etwa 4,55 GiB. Die Generierungsgeschwindigkeit hängt von Ihrer GPU ab; PromptQuorum hat sie nicht gemessen.
+- Was ist der Unterschied zwischen Q6_K und Q8_0?
+- Bei Llama 3 8B zeigt das Perplexity-README von llama.cpp Q6_K mit +0,32% und Q8_0 mit +0,02% gegenüber F16 (berechnet), bei Dateien von 6,14 und 7,96 GiB. Keine der beiden 8B-Dateien passt in 6 GB. Bei einem 4B-Modell passen beide (Qwen3 4B: Q6_K 3,31 GB, Q8_0 4,28 GB); ob sich die kleine Perplexitä
+- Kann ich den KV-Cache quantisieren, um auf einer 6-GB-Karte VRAM zu sparen?
+- In Ollama ja. Die Ollama-FAQ beschreibt `OLLAMA_KV_CACHE_TYPE`: f16 ist der Standard, q8_0 braucht etwa die Hälfte des Speichers bei sehr geringem Genauigkeitsverlust, q4_0 etwa ein Viertel. Voraussetzung ist Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). Bei Qwen3 8B und 4k ist etwa die Hälfte von 0
+- Passt Qwen3.5 9B in 6 GB VRAM?
+- In Ollama nicht: Die Bibliothek listet `qwen3.5:9b` mit 6,6 GB (Q4_K_M, Text und Bild). Die Text-Gewichte von unsloth (Drittanbieter) sind kleiner, mit 5,68 GB bei Q4_K_M (etwa 5,29 GiB) und 4,67 GB bei Q3_K_M, doch Q4_K_M lässt auf einer 6-GiB-Karte vor KV-Cache und Laufzeit nur etwa 0,7 GiB frei. 
+- Meilleure quantisation LLM pour 6 Go de VRAM : le choix
+- Q4_K_M convient aux LLM 8B avec 6 Go de VRAM : fichier de 4,6–5,0 Go plus cache KV de 4k. Q5_K_M est juste ; Q6_K et Q8_0 ne tiennent pas. Avec sources.
+- Qwen3 14B en Q4_K_M fait 9 Go : inutilisable sur 6 Go, choisissez donc un modèle plus petit ; savoir si un modèle plus petit à un niveau supérieur bat le même modèle à un niveau inférieur dépend de votre tâche, testez les deux
+- Coût en qualité sur Llama 3 8B (README perplexity de llama.cpp, base F16, calculé) : Q8_0 +0,02 %, Q5_K_M +0,89 %, Q4_K_M +2,8 %, Q3_K_M +10,5 %, Q2_K +56,4 %
+- Pour estimer un modèle absent du tableau, utilisez taille du fichier ≈ paramètres × bits par poids ÷ 8. Calcul de PromptQuorum pour Qwen3 8B : 8,19 milliards de paramètres (bibliothèque Ollama) × 4,89 bits par poids (tableau llama.cpp, Q4_K_M) ÷ 8 ≈ 5,01 Go, proche du fichier de 5,03 Go sur Hugging 
+- PromptQuorum a lu les README quantize et perplexity de llama.cpp, les fiches de modèle Hugging Face et les pages de la bibliothèque Ollama le 22 décembre 2026. Les tailles de fichier peuvent changer lorsqu\'un dépôt est remis en ligne ; comparez-les à la liste de fichiers actuelle avant de télécharg
+- Ce que chaque niveau de quantisation coûte en qualité
+- **Le README perplexity de llama.cpp mesure la perte de qualité sur Llama 3 8B : Q4_K_M augmente la perplexité de 2,8 % par rapport à F16, Q3_K_M de 10,5 % et Q2_K de 56,4 %.** Le tableau reprend les lignes du README sans matrice d\'importance (wikitext-2, CUDA, RTX 4090). La dernière colonne est un 
+- La perplexité mesure la capacité d\'un modèle à prédire du texte, pas à résoudre votre tâche, et un modèle ne vaut pas pour tous. L\'ancien tableau du README pour Llama 2 70B indique des hausses plus faibles (Q4_K_M +1,20 %, Q3_K_M +4,72 %, Q2_K +8,82 %), ce qui laisse penser que les grands modèles 
+- IQ4_XS est une option 4 bits plus petite. Dans les lignes du README avec matrice d\'importance (« WT 10m »), Llama 3 8B en IQ4_XS fait 4,14 GiB pour une perplexité de 6,460, contre 4,58 GiB et 6,383 en Q4_K_M : 0,44 GiB de moins et 1,2 % de perplexité en plus (calculé). Ces lignes dépendent des donn
+- Si un modèle 8B laisse trop peu de marge de contexte, deux options occupent à peu près la même mémoire, et PromptQuorum n\'a pas mesuré laquelle donne de meilleures réponses : un modèle plus petit à un niveau supérieur, ou le même modèle 8B à un niveau inférieur. Qwen3 4B en Q8_0 est un fichier de 4
+- Le dépôt de Qwen n\'a pas de fichier Q3_K_M. Le dépôt tiers [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) indique Qwen3 8B en Q3_K_M à 4,12 Go, soit environ 4,40 GiB avec un cache de 4k (calculé). Sur Llama 3 8B, Q3_K_M coûte plus de qualité que Q4_K_M (tableau ci-dessus) ; p
+- `ollama run phi4-mini` est un modèle 3.8B que la bibliothèque Ollama indique à 2,5 Go. En Q8_0 (8,5 bits par poids dans le tableau llama.cpp), un modèle 3.8B ferait environ 4,0 Go par le calcul (3,8 × 10⁹ × 8,5 / 8 octets).
+- Qwen3.5 est la famille plus récente de petits modèles de Qwen (Apache-2.0, entrée texte et image). La [bibliothèque Ollama](https://ollama.com/library/qwen3.5) indique `qwen3.5:4b` à 3,3 Go, ce qui tient dans 6 Go, et `qwen3.5:9b` à 6,6 Go, ce qui ne tient pas. Qwen3.5 mélange des couches d\'attenti
+- Comment choisir un niveau de quantisation pour un LLM selon la VRAM requise ?
+- Additionnez le fichier du modèle, le cache KV pour la longueur de contexte voulue et une marge pour l\'environnement d\'exécution et l\'affichage, puis prenez le niveau le plus élevé qui tient encore. Taille du fichier ≈ paramètres × bits par poids ÷ 8 ; cache KV = 2 × couches × têtes KV × dimension
+- Que vaut mieux avec 6 Go de VRAM : Qwen3 4B en Q8_0 ou Qwen3 8B en Q3_K_M, et quelle VRAM utilisent-ils ?
+- Les deux tiennent. Qwen3 4B en Q8_0 est un fichier de 4,28 Go, environ 4,55 GiB avec un cache de 4k ; Qwen3 8B en Q3_K_M est un fichier tiers de 4,12 Go (unsloth), environ 4,40 GiB avec un cache de 4k (tout calculé). PromptQuorum n\'a pas testé les deux et n\'a trouvé aucune source qui les compare ;
+- Qwen3 4B tourne-t-il avec 6 Go de VRAM, et à quelle quantisation ?
+- Oui, à tous les niveaux du dépôt GGUF de Qwen : Q4_K_M fait 2,50 Go, Q5_K_M 2,89 Go, Q6_K 3,31 Go et Q8_0 4,28 Go. Avec un cache KV de 4k de 0,56 GiB (calculé), même Q8_0 atteint environ 4,55 GiB. La vitesse de génération dépend de votre GPU ; PromptQuorum ne l\'a pas mesurée.
+- Quelle est la différence entre Q6_K et Q8_0 ?
+- Sur Llama 3 8B, le README perplexity de llama.cpp indique Q6_K à +0,32 % et Q8_0 à +0,02 % par rapport à F16 (calculé), pour des fichiers de 6,14 et 7,96 GiB. Aucun des deux fichiers 8B ne tient dans 6 Go. Pour un modèle 4B, les deux tiennent (Qwen3 4B : Q6_K 3,31 Go, Q8_0 4,28 Go) ; savoir si le fa
+- Puis-je quantifier le cache KV pour économiser de la VRAM sur une carte de 6 Go ?
+- Oui dans Ollama. La FAQ d\'Ollama décrit `OLLAMA_KV_CACHE_TYPE` : f16 est la valeur par défaut, q8_0 utilise environ la moitié de la mémoire avec une très faible perte de précision, et q4_0 environ un quart. Flash Attention est requis (`OLLAMA_FLASH_ATTENTION=1`). Pour Qwen3 8B à 4k, la moitié de 0,
+- Qwen3.5 9B tient-il dans 6 Go de VRAM ?
+- Pas dans Ollama : la bibliothèque indique `qwen3.5:9b` à 6,6 Go (Q4_K_M, texte et image). Les poids texte tiers d\'unsloth sont plus petits, 5,68 Go en Q4_K_M (environ 5,29 GiB) et 4,67 Go en Q3_K_M, mais Q4_K_M ne laisse qu\'environ 0,7 GiB sur une carte de 6 GiB avant le cache KV et l\'environneme
+- 6GB VRAMの量子化選び：Q4_K_MとQ5_K_M
+- 6 GB VRAMの8B LLMはQ4_K_Mが適合：4.6〜5.0 GBのファイルに4kのKVキャッシュを足しても収まります。Q5_K_Mは余裕なし、Q6_K以上は不可。品質への影響も掲載。
+- Qwen3 14B の Q4_K_M は 9 GB：6 GB では実用的でないため、より小さいモデルを使います。小さいモデルの高いレベルが、同じモデルの低いレベルより良いかはタスク次第なので、両方を試してください
+- Llama 3 8B での品質コスト（llama.cpp perplexity README、F16 基準、計算値）：Q8_0 +0.02%、Q5_K_M +0.89%、Q4_K_M +2.8%、Q3_K_M +10.5%、Q2_K +56.4%
+- 表にないモデルは、ファイルサイズ ≈ パラメータ数 × 1 重みあたりのビット数 ÷ 8 で見積もれます。PromptQuorum による Qwen3 8B の計算：81.9 億パラメータ（Ollama ライブラリ）× 4.89 ビット（llama.cpp の表、Q4_K_M）÷ 8 ≈ 5.01 GB で、Hugging Face の 5.03 GB のファイルに近い値です。
+- PromptQuorum は llama.cpp の quantize と perplexity の README、Hugging Face のモデルカード、Ollama ライブラリのページを 2026年12月22日に読み取りました。リポジトリが再アップロードされるとファイルサイズが変わることがあるため、ダウンロード前に最新のファイル一覧と比べてください。
+- **llama.cpp の perplexity README は Llama 3 8B の品質低下を測っています。F16 に対して Q4_K_M はパープレキシティが 2.8%、Q3_K_M は 10.5%、Q2_K は 56.4% 上がります。** 表は README の重要度行列なしの行（wikitext-2、CUDA、RTX 4090）です。最後の列は PromptQuorum の計算（レベル ÷ F16 − 1）です。パープレキシティは低いほど良い値です。
+- パープレキシティはモデルがテキストをどれだけ予測できるかを示す値で、あなたのタスクをどれだけ解けるかを示すものではなく、1 つのモデルがすべてのモデルを代表するわけでもありません。README の古い Llama 2 70B の表では上昇幅が小さく（Q4_K_M +1.20%、Q3_K_M +4.72%、Q2_K +8.82%）、大きいモデルほど劣化が小さい傾向がうかがえますが、モデルの世代が違うため、比較ではなく傾向として読んでください。
+- IQ4_XS はより小さい 4 ビットの選択肢です。README の重要度行列あり（「WT 10m」）の行では、Llama 3 8B の IQ4_XS は 4.14 GiB でパープレキシティ 6.460、Q4_K_M は 4.58 GiB で 6.383 です。0.44 GiB 小さく、パープレキシティは 1.2% 高くなります（計算値）。これらの行は行列の作成に使った較正データに依存します。
+- 8B モデルではコンテキストの余裕が足りない場合、ほぼ同じメモリ量の選択肢が 2 つあり、どちらの回答が良いかは PromptQuorum では測定していません。小さいモデルの高いレベルか、同じ 8B モデルの低いレベルです。Qwen3 4B の Q8_0 は [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF) で 4.28 GB のファイル（約 3.99 GiB）です。8B モデルと同じ 36 層、8 個のキー・バリューヘッド、ヘッド次元 128 なので、4k のキャッシュも同じ 0.56 GiB 増え、合計は約 4.55 Gi
+- Qwen 公式リポジトリには Q3_K_M のファイルがありません。サードパーティの [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) では、Qwen3 8B の Q3_K_M が 4.12 GB で、4k のキャッシュを足すと約 4.40 GiB です（計算値）。Llama 3 8B では Q3_K_M は Q4_K_M より品質の低下が大きい（上の表）ため、この 2 つの Qwen3 モデルは自分のプロンプトで両方試してください。
+- `ollama run phi4-mini` は 3.8B モデルで、Ollama ライブラリでは 2.5 GB です。Q8_0（llama.cpp の表で 1 重みあたり 8.5 ビット）では、3.8B モデルは計算上約 4.0 GB になります（3.8 × 10⁹ × 8.5 / 8 バイト）。
+- 日本語中心の用途なら、日本語モデルも選択肢です。例として [SakanaAI/TinySwallow-1.5B-Instruct-GGUF](https://huggingface.co/SakanaAI/TinySwallow-1.5B-Instruct-GGUF) は Q8_0 が 1.65 GB、Q5_K_M が 1.13 GB で、6 GB に余裕で収まります。ライセンスと性能はモデルカードで確認してください。PromptQuorum は性能を測定していません。
+- Qwen3.5 は Qwen の新しい小型モデルシリーズです（Apache-2.0、テキストと画像の入力）。[Ollama ライブラリ](https://ollama.com/library/qwen3.5)では `qwen3.5:4b` が 3.3 GB で 6 GB に収まり、`qwen3.5:9b` は 6.6 GB で収まりません。Qwen3.5 は線形アテンション層とフルアテンション層を混在させているため、上の KV キャッシュの式はフルアテンション層にのみ当てはまります。計算の前にモデルの config.json で層構成を確認してください。
+- VRAM 要件から LLM の量子化レベルを選ぶにはどうすればよいですか？
+- モデルのファイル、必要なコンテキスト長の KV キャッシュ、ランタイムと画面出力の余裕を足し、収まる中で最も高いレベルを選びます。ファイルサイズ ≈ パラメータ数 × 1 重みあたりのビット数 ÷ 8、KV キャッシュ = 2 × 層数 × KV ヘッド数 × ヘッド次元 × トークン数 × 1 値あたりのバイト数です。6 GB の 8B モデルでは Q4_K_M になります：5.03 GB に 4k の 0.56 GiB を足して約 5.25 GiB です（計算値）。結果は `ollama ps` で確認してください。
+- 6 GB VRAM では Qwen3 4B の Q8_0 と Qwen3 8B の Q3_K_M のどちらが良く、VRAM はどれくらい使いますか？
+- どちらも収まります。Qwen3 4B の Q8_0 は 4.28 GB のファイルで、4k のキャッシュを足すと約 4.55 GiB です。Qwen3 8B の Q3_K_M はサードパーティ（unsloth）の 4.12 GB のファイルで、4k のキャッシュを足すと約 4.40 GiB です（いずれも計算値）。PromptQuorum はこの 2 つを測定しておらず、両者を比較した資料も見つけていません。llama.cpp の perplexity の表は 1 つのモデルのレベル同士しか比べていません（Llama 3 8B で Q8_0 +0.02%、Q3_K_M +10.5%）。自分のプ
+- Qwen3 4B は 6 GB VRAM で動きますか？どの量子化が使えますか？
+- はい、Qwen の GGUF リポジトリにあるすべてのレベルで動きます。Q4_K_M は 2.50 GB、Q5_K_M は 2.89 GB、Q6_K は 3.31 GB、Q8_0 は 4.28 GB です。4k の KV キャッシュ 0.56 GiB（計算値）を足しても、Q8_0 は合計約 4.55 GiB です。生成速度は GPU によって異なり、PromptQuorum は測定していません。
+- Llama 3 8B では、llama.cpp の perplexity README で F16 に対して Q6_K が +0.32%、Q8_0 が +0.02%（計算値）で、ファイルは 6.14 GiB と 7.96 GiB です。8B のファイルはどちらも 6 GB に収まりません。4B モデルなら両方収まります（Qwen3 4B：Q6_K 3.31 GB、Q8_0 4.28 GB）。このわずかなパープレキシティの差がタスクに表れるかは、ここでは測定していません。
+- 6 GB のカードで KV キャッシュを量子化して VRAM を節約できますか？
+- Ollama では可能です。Ollama の FAQ は `OLLAMA_KV_CACHE_TYPE` を説明しています。既定は f16、q8_0 はメモリを約半分にし精度低下はごくわずか、q4_0 は約 4 分の 1 です。Flash Attention が必要です（`OLLAMA_FLASH_ATTENTION=1`）。Qwen3 8B の 4k では、0.56 GiB の約半分で、q8_0 なら約 0.28 GiB です（計算値）。
+- Qwen3.5 9B は 6 GB VRAM に収まりますか？
+- Ollama では収まりません。ライブラリでは `qwen3.5:9b` が 6.6 GB（Q4_K_M、テキストと画像）です。サードパーティの unsloth のテキスト用重みはより小さく、Q4_K_M が 5.68 GB（約 5.29 GiB）、Q3_K_M が 4.67 GB ですが、Q4_K_M では 6 GiB のカードに KV キャッシュとランタイム分の余裕が約 0.7 GiB しか残りません。Qwen3.5 4B（Ollama で 3.3 GB）は収まります。
+- 6 GB 显存跑 8B LLM 选 Q4_K_M：4.6–5.0 GB 的文件加 4k KV 缓存仍可容纳。Q5_K_M 余量很小，Q6_K 及以上放不下。含各等级的质量代价。
+- Qwen3 14B 的 Q4_K_M 为 9 GB：在 6 GB 上不可行，应改用更小的模型；小模型的高等级是否优于同一模型的低等级取决于你的任务，请两者都测试
+- Llama 3 8B 的质量代价（llama.cpp perplexity README，以 F16 为基准，计算值）：Q8_0 +0.02%，Q5_K_M +0.89%，Q4_K_M +2.8%，Q3_K_M +10.5%，Q2_K +56.4%
+- 表中没有的模型可按 文件大小 ≈ 参数量 × 每权重位数 ÷ 8 估算。PromptQuorum 对 Qwen3 8B 的计算：81.9 亿参数（Ollama 库）× 4.89 位（llama.cpp 表，Q4_K_M）÷ 8 ≈ 5.01 GB，与 Hugging Face 上 5.03 GB 的文件接近。
+- PromptQuorum 于 2026年12月22日读取了 llama.cpp 的 quantize 与 perplexity README、Hugging Face 模型卡和 Ollama 库页面。仓库重新上传后文件大小可能变化，下载前请与当前文件列表核对。
+- **llama.cpp 的 perplexity README 测量了 Llama 3 8B 的质量损失：相对 F16，Q4_K_M 的困惑度升高 2.8%，Q3_K_M 升高 10.5%，Q2_K 升高 56.4%。** 表中为 README 中不使用重要性矩阵的行（wikitext-2，CUDA，RTX 4090）。最后一列是 PromptQuorum 的计算：等级 ÷ F16 − 1。困惑度越低越好。
+- 困惑度衡量模型预测文本的能力，而不是解决你任务的能力，一个模型也不能代表所有模型。README 中较旧的 Llama 2 70B 表显示升幅更小（Q4_K_M +1.20%，Q3_K_M +4.72%，Q2_K +8.82%），说明大模型损失可能更少；但那是不同世代的模型，请当作趋势而非对比。
+- IQ4_XS 是更小的 4 位选项。在 README 使用重要性矩阵（“WT 10m”）的行中，Llama 3 8B 的 IQ4_XS 为 4.14 GiB，困惑度 6.460；Q4_K_M 为 4.58 GiB，困惑度 6.383：小 0.44 GiB，困惑度高 1.2%（计算值）。这些行取决于生成矩阵所用的校准数据。
+- 如果 8B 模型留给上下文的余量太少，有两个占用内存相近的选项，PromptQuorum 没有测量哪个回答更好：小模型用更高等级，或同一 8B 模型用更低等级。Qwen3 4B 的 Q8_0 在 [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF) 上为 4.28 GB（约 3.99 GiB）。它与 8B 模型同为 36 层、8 个键值头、头维度 128，因此 4k 缓存同样增加 0.56 GiB，总计约 4.55 GiB（计算值）。
+- Qwen 官方仓库没有 Q3_K_M 文件。第三方仓库 [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) 列出的 Qwen3 8B Q3_K_M 为 4.12 GB，加 4k 缓存约 4.40 GiB（计算值）。在 Llama 3 8B 上，Q3_K_M 的质量损失大于 Q4_K_M（见上表）；对这两个 Qwen3 模型，请用自己的提示词两者都测试。
+- `ollama run phi4-mini` 是 3.8B 模型，Ollama 库列为 2.5 GB。在 Q8_0（llama.cpp 表中每权重 8.5 位）下，3.8B 模型按计算约为 4.0 GB（3.8 × 10⁹ × 8.5 / 8 字节）。
+- Qwen3.5 是 Qwen 较新的小模型系列（Apache-2.0，支持文本和图像输入）。[Ollama 库](https://ollama.com/library/qwen3.5)列出 `qwen3.5:4b` 为 3.3 GB，可放入 6 GB；`qwen3.5:9b` 为 6.6 GB，放不下。Qwen3.5 混合使用线性注意力层和完整注意力层，因此上面的 KV 缓存公式只适用于其完整注意力层；计算前请在模型的 config.json 中查看层结构。
+- 把模型文件、所需上下文长度的 KV 缓存，以及运行时和显示输出的余量相加，选择仍能放下的最高等级。文件大小 ≈ 参数量 × 每权重位数 ÷ 8；KV 缓存 = 2 × 层数 × KV 头数 × 头维度 × tokens × 每个值的字节数。对 6 GB 上的 8B 模型，结果是 Q4_K_M：5.03 GB 加 4k 的 0.56 GiB 约为 5.25 GiB（计算值）。请用 `ollama ps` 检查结果。
+- 6 GB 显存上 Qwen3 4B 的 Q8_0 和 Qwen3 8B 的 Q3_K_M 哪个更好，各占多少显存？
+- 两者都放得下。Qwen3 4B 的 Q8_0 文件为 4.28 GB，加 4k 缓存约 4.55 GiB；Qwen3 8B 的 Q3_K_M 是第三方（unsloth）的 4.12 GB 文件，加 4k 缓存约 4.40 GiB（均为计算值）。PromptQuorum 没有测试这两者，也没有找到对比它们的资料；llama.cpp 的困惑度表只比较同一模型的不同等级（Llama 3 8B：Q8_0 +0.02%，Q3_K_M +10.5%）。请用自己的提示词两者都测试。
+- Qwen3 4B 能在 6 GB 显存上运行吗？用哪种量化？
+- 可以，Qwen 的 GGUF 仓库中的每个等级都可以：Q4_K_M 为 2.50 GB，Q5_K_M 为 2.89 GB，Q6_K 为 3.31 GB，Q8_0 为 4.28 GB。加上 4k 的 KV 缓存 0.56 GiB（计算值），Q8_0 总计也只有约 4.55 GiB。生成速度取决于你的 GPU，PromptQuorum 没有测量。
+- 在 Llama 3 8B 上，llama.cpp 的 perplexity README 显示相对 F16，Q6_K 为 +0.32%，Q8_0 为 +0.02%（计算值），文件分别为 6.14 和 7.96 GiB。这两个 8B 文件都放不进 6 GB。对于 4B 模型两者都放得下（Qwen3 4B：Q6_K 3.31 GB，Q8_0 4.28 GB）；这点很小的困惑度差距是否会体现在你的任务中，这里没有测量。
+- 可以量化 KV 缓存来节省 6 GB 显卡的显存吗？
+- Ollama 可以。Ollama 常见问题介绍了 `OLLAMA_KV_CACHE_TYPE`：默认是 f16，q8_0 使用约一半内存，精度损失很小，q4_0 约为四分之一。需要启用 Flash Attention（`OLLAMA_FLASH_ATTENTION=1`）。对 Qwen3 8B 的 4k，0.56 GiB 的约一半即 q8_0 下约 0.28 GiB（计算值）。
+- 在 Ollama 中放不下：库中 `qwen3.5:9b` 为 6.6 GB（Q4_K_M，文本和图像）。第三方 unsloth 的纯文本权重更小，Q4_K_M 为 5.68 GB（约 5.29 GiB），Q3_K_M 为 4.67 GB，但 Q4_K_M 在 6 GiB 显卡上留给 KV 缓存和运行时的空间只有约 0.7 GiB。Qwen3.5 4B（Ollama 中 3.3 GB）放得下。
+- Q4_K_M serve para LLMs 8B com 6 GB de VRAM: arquivo de 4,6–5,0 GB mais cache KV de 4k. Q5_K_M fica apertado; Q6_K e Q8_0 não cabem. Com fontes e cálculos.
+- O Qwen3 14B em Q4_K_M tem 9 GB: inviável em 6 GB, então use um modelo menor; se um modelo menor em nível mais alto supera o mesmo modelo em nível mais baixo depende da sua tarefa, teste os dois
+- Custo de qualidade no Llama 3 8B (README de perplexity do llama.cpp, base F16, calculado): Q8_0 +0,02%, Q5_K_M +0,89%, Q4_K_M +2,8%, Q3_K_M +10,5%, Q2_K +56,4%
+- Para estimar um modelo que não está na tabela, use tamanho do arquivo ≈ parâmetros × bits por peso ÷ 8. Cálculo da PromptQuorum para o Qwen3 8B: 8,19 bilhões de parâmetros (biblioteca do Ollama) × 4,89 bits por peso (tabela do llama.cpp, Q4_K_M) ÷ 8 ≈ 5,01 GB, perto do arquivo de 5,03 GB no Hugging 
+- A PromptQuorum leu os READMEs de quantize e perplexity do llama.cpp, os cartões de modelo do Hugging Face e as páginas da biblioteca do Ollama em 22 de dezembro de 2026. Os tamanhos de arquivo podem mudar quando um repositório é reenviado; compare-os com a lista de arquivos atual antes de baixar.
+- O que cada nível de quantização custa em qualidade
+- **O README de perplexity do llama.cpp mede a perda de qualidade no Llama 3 8B: o Q4_K_M aumenta a perplexidade em 2,8% sobre o F16, o Q3_K_M em 10,5% e o Q2_K em 56,4%.** A tabela mostra as linhas do README sem matriz de importância (wikitext-2, CUDA, RTX 4090). A última coluna é um cálculo da Promp
+- A perplexidade mede o quanto um modelo prevê texto, não o quanto ele resolve a sua tarefa, e um modelo não representa todos. A tabela mais antiga do README para o Llama 2 70B mostra aumentos menores (Q4_K_M +1,20%, Q3_K_M +4,72%, Q2_K +8,82%), o que indica que modelos maiores perdem menos; é outra g
+- O IQ4_XS é uma opção de 4 bits menor. Nas linhas do README com matriz de importância ("WT 10m"), o Llama 3 8B em IQ4_XS tem 4,14 GiB e perplexidade 6,460, e em Q4_K_M tem 4,58 GiB e 6,383: 0,44 GiB menor e 1,2% mais perplexidade (calculado). Essas linhas dependem dos dados de calibração da matriz.
+- Se um modelo 8B deixa pouca margem de contexto, duas opções usam quase a mesma memória, e a PromptQuorum não mediu qual dá respostas melhores: um modelo menor em nível mais alto ou o mesmo modelo 8B em nível mais baixo. O Qwen3 4B em Q8_0 tem um arquivo de 4,28 GB no [Hugging Face](https://huggingfa
+- O repositório da própria Qwen não tem arquivo Q3_K_M. O repositório de terceiros [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) lista o Qwen3 8B em Q3_K_M com 4,12 GB, cerca de 4,40 GiB com cache de 4k (calculado). No Llama 3 8B, o Q3_K_M custa mais qualidade que o Q4_K_M (tab
+- `ollama run phi4-mini` é um modelo 3.8B que a biblioteca do Ollama lista com 2,5 GB. Em Q8_0 (8,5 bits por peso na tabela do llama.cpp), um modelo 3.8B teria cerca de 4,0 GB pelo cálculo (3,8 × 10⁹ × 8,5 / 8 bytes).
+- O Qwen3.5 é a família mais nova de modelos pequenos da Qwen (Apache-2.0, entrada de texto e imagem). A [biblioteca do Ollama](https://ollama.com/library/qwen3.5) lista `qwen3.5:4b` com 3,3 GB, que cabe em 6 GB, e `qwen3.5:9b` com 6,6 GB, que não cabe. O Qwen3.5 mistura camadas de atenção linear e de
+- Como escolher o nível de quantização de um LLM com base na VRAM necessária?
+- Some o arquivo do modelo, o cache KV para o comprimento de contexto desejado e uma folga para o runtime e a tela, e escolha o nível mais alto que ainda cabe. Tamanho do arquivo ≈ parâmetros × bits por peso ÷ 8; cache KV = 2 × camadas × cabeças KV × dimensão da cabeça × tokens × bytes por valor. Para
+- O que é melhor com 6 GB de VRAM: Qwen3 4B em Q8_0 ou Qwen3 8B em Q3_K_M, e quanta VRAM eles usam?
+- Os dois cabem. O Qwen3 4B em Q8_0 é um arquivo de 4,28 GB, cerca de 4,55 GiB com cache de 4k; o Qwen3 8B em Q3_K_M é um arquivo de terceiros de 4,12 GB (unsloth), cerca de 4,40 GiB com cache de 4k (tudo calculado). A PromptQuorum não mediu os dois e não achou fonte que os compare; a tabela de perple
+- O Qwen3 4B roda com 6 GB de VRAM, e em qual quantização?
+- Sim, em todos os níveis do repositório GGUF da Qwen: Q4_K_M tem 2,50 GB, Q5_K_M 2,89 GB, Q6_K 3,31 GB e Q8_0 4,28 GB. Com um cache KV de 4k de 0,56 GiB (calculado), até o Q8_0 soma cerca de 4,55 GiB. A velocidade de geração depende da sua GPU; a PromptQuorum não a mediu.
+- Qual é a diferença entre Q6_K e Q8_0?
+- No Llama 3 8B, o README de perplexity do llama.cpp mostra o Q6_K em +0,32% e o Q8_0 em +0,02% sobre o F16 (calculado), com arquivos de 6,14 e 7,96 GiB. Nenhum dos dois arquivos 8B cabe em 6 GB. Para um modelo 4B os dois cabem (Qwen3 4B: Q6_K 3,31 GB, Q8_0 4,28 GB); se a pequena diferença de perplexi
+- Posso quantizar o cache KV para economizar VRAM numa placa de 6 GB?
+- No Ollama, sim. O FAQ do Ollama descreve `OLLAMA_KV_CACHE_TYPE`: f16 é o padrão, q8_0 usa cerca de metade da memória com perda muito pequena de precisão, e q4_0 cerca de um quarto. É preciso ativar o Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). Para o Qwen3 8B em 4k, cerca de metade de 0,56 GiB é a
+- O Qwen3.5 9B cabe em 6 GB de VRAM?
+- No Ollama não: a biblioteca lista `qwen3.5:9b` com 6,6 GB (Q4_K_M, texto e imagem). Os pesos de texto de terceiros da unsloth são menores, com 5,68 GB em Q4_K_M (cerca de 5,29 GiB) e 4,67 GB em Q3_K_M, mas o Q4_K_M deixa só cerca de 0,7 GiB numa placa de 6 GiB antes do cache KV e do runtime. O Qwen3
+- Q4_K_M sirve para LLM de 8B con 6 GB de VRAM: archivo de 4,6–5,0 GB más caché KV de 4k. Q5_K_M queda justo; Q6_K y Q8_0 no caben. Con fuentes y cálculos.
+- Qwen3 14B en Q4_K_M pesa 9 GB: no es viable en 6 GB, así que usa un modelo más pequeño; si un modelo más pequeño en un nivel superior supera al mismo modelo en un nivel inferior depende de tu tarea, prueba ambos
+- Coste de calidad en Llama 3 8B (README de perplexity de llama.cpp, base F16, calculado): Q8_0 +0,02 %, Q5_K_M +0,89 %, Q4_K_M +2,8 %, Q3_K_M +10,5 %, Q2_K +56,4 %
+- Para estimar un modelo que no está en la tabla, usa tamaño del archivo ≈ parámetros × bits por peso ÷ 8. Cálculo de PromptQuorum para Qwen3 8B: 8,19 mil millones de parámetros (biblioteca de Ollama) × 4,89 bits por peso (tabla de llama.cpp, Q4_K_M) ÷ 8 ≈ 5,01 GB, cerca del archivo de 5,03 GB en Hugg
+- PromptQuorum leyó los README de quantize y perplexity de llama.cpp, las fichas de modelo de Hugging Face y las páginas de la biblioteca de Ollama el 22 de diciembre de 2026. Los tamaños de archivo pueden cambiar cuando se vuelve a subir un repositorio; compáralos con la lista de archivos actual ante
+- Lo que cuesta en calidad cada nivel de cuantización
+- **El README de perplexity de llama.cpp mide la pérdida de calidad en Llama 3 8B: Q4_K_M sube la perplejidad un 2,8 % sobre F16, Q3_K_M un 10,5 % y Q2_K un 56,4 %.** La tabla muestra las filas del README sin matriz de importancia (wikitext-2, CUDA, RTX 4090). La última columna es un cálculo de Prompt
+- La perplejidad mide cuánto acierta un modelo al predecir texto, no cuánto resuelve tu tarea, y un modelo no representa a todos. La tabla más antigua del README para Llama 2 70B muestra subidas menores (Q4_K_M +1,20 %, Q3_K_M +4,72 %, Q2_K +8,82 %), lo que apunta a que los modelos grandes pierden men
+- IQ4_XS es una opción de 4 bits más pequeña. En las filas del README con matriz de importancia («WT 10m»), Llama 3 8B en IQ4_XS pesa 4,14 GiB con perplejidad 6,460, y en Q4_K_M pesa 4,58 GiB con 6,383: 0,44 GiB menos y un 1,2 % más de perplejidad (calculado). Estas filas dependen de los datos de cali
+- Si un modelo de 8B deja poco margen de contexto, hay dos opciones con una memoria parecida, y PromptQuorum no ha medido cuál da mejores respuestas: un modelo más pequeño en un nivel superior o el mismo modelo de 8B en un nivel inferior. Qwen3 4B en Q8_0 es un archivo de 4,28 GB en [Hugging Face](htt
+- El repositorio propio de Qwen no tiene archivo Q3_K_M. El repositorio de terceros [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) lista Qwen3 8B en Q3_K_M con 4,12 GB, unos 4,40 GiB con caché de 4k (calculado). En Llama 3 8B, Q3_K_M cuesta más calidad que Q4_K_M (tabla anterior
+- `ollama run phi4-mini` es un modelo 3.8B que la biblioteca de Ollama lista con 2,5 GB. En Q8_0 (8,5 bits por peso en la tabla de llama.cpp), un modelo 3.8B pesaría unos 4,0 GB por cálculo (3,8 × 10⁹ × 8,5 / 8 bytes).
+- Qwen3.5 es la familia más reciente de modelos pequeños de Qwen (Apache-2.0, entrada de texto e imagen). La [biblioteca de Ollama](https://ollama.com/library/qwen3.5) lista `qwen3.5:4b` con 3,3 GB, que cabe en 6 GB, y `qwen3.5:9b` con 6,6 GB, que no cabe. Qwen3.5 mezcla capas de atención lineal y de 
+- ¿Cómo elijo un nivel de cuantización para un LLM según la VRAM necesaria?
+- Suma el archivo del modelo, la caché KV para la longitud de contexto que necesitas y algo de margen para el runtime y la pantalla, y toma el nivel más alto que aún quepa. Tamaño del archivo ≈ parámetros × bits por peso ÷ 8; caché KV = 2 × capas × cabezas KV × dimensión de cabeza × tokens × bytes por
+- ¿Qué es mejor con 6 GB de VRAM: Qwen3 4B en Q8_0 o Qwen3 8B en Q3_K_M, y cuánta VRAM usan?
+- Ambos caben. Qwen3 4B en Q8_0 es un archivo de 4,28 GB, unos 4,55 GiB con caché de 4k; Qwen3 8B en Q3_K_M es un archivo de terceros de 4,12 GB (unsloth), unos 4,40 GiB con caché de 4k (todo calculado). PromptQuorum no ha medido ninguno de los dos ni ha encontrado una fuente que los compare; la tabla
+- ¿Funciona Qwen3 4B con 6 GB de VRAM, y con qué cuantización?
+- Sí, en todos los niveles del repositorio GGUF de Qwen: Q4_K_M pesa 2,50 GB, Q5_K_M 2,89 GB, Q6_K 3,31 GB y Q8_0 4,28 GB. Con una caché KV de 4k de 0,56 GiB (calculado), incluso Q8_0 suma unos 4,55 GiB. La velocidad de generación depende de tu GPU; PromptQuorum no la ha medido.
+- ¿Cuál es la diferencia entre Q6_K y Q8_0?
+- En Llama 3 8B, el README de perplexity de llama.cpp muestra Q6_K en +0,32 % y Q8_0 en +0,02 % sobre F16 (calculado), con archivos de 6,14 y 7,96 GiB. Ninguno de los dos archivos de 8B cabe en 6 GB. En un modelo de 4B caben ambos (Qwen3 4B: Q6_K 3,31 GB, Q8_0 4,28 GB); si la pequeña diferencia de per
+- ¿Puedo cuantizar la caché KV para ahorrar VRAM en una tarjeta de 6 GB?
+- En Ollama, sí. Las preguntas frecuentes de Ollama describen `OLLAMA_KV_CACHE_TYPE`: f16 es el valor por defecto, q8_0 usa cerca de la mitad de la memoria con una pérdida de precisión muy pequeña, y q4_0 cerca de una cuarta parte. Requiere Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). Para Qwen3 8B a
+- ¿Cabe Qwen3.5 9B en 6 GB de VRAM?
+- En Ollama no: la biblioteca lista `qwen3.5:9b` con 6,6 GB (Q4_K_M, texto e imagen). Los pesos de texto de terceros de unsloth son menores, con 5,68 GB en Q4_K_M (unos 5,29 GiB) y 4,67 GB en Q3_K_M, pero Q4_K_M deja solo unos 0,7 GiB en una tarjeta de 6 GiB antes de la caché KV y el runtime. Qwen3.5 
+- أفضل تكميم لـ⁨6 GB VRAM⁩: كيف تختار المستوى؟
+- Q4_K_M يناسب نماذج LLM بحجم 8B على 6 GB VRAM: ملف 4.6–5.0 GB مع KV بسياق 4k. Q5_K_M ضيق، و Q6_K و Q8_0 لا يتسعان. مع كلفة الجودة لكل مستوى.
+- Qwen3 14B عند Q4_K_M بحجم 9 GB: غير عملي على 6 GB، فاستخدم نموذجاً أصغر؛ أما هل يتفوق نموذج أصغر بمستوى أعلى على النموذج نفسه بمستوى أدنى فيعتمد على مهمتك، لذا اختبر الاثنين
+- كلفة الجودة في Llama 3 8B (README الخاص بـ perplexity في llama.cpp، الأساس F16، محسوبة): Q8_0 +0.02%، وQ5_K_M +0.89%، وQ4_K_M +2.8%، وQ3_K_M +10.5%، وQ2_K +56.4%
+- لتقدير نموذج غير موجود في الجدول استخدم: حجم الملف ≈ عدد المعاملات × عدد البتات لكل وزن ÷ 8. حساب PromptQuorum لنموذج Qwen3 8B: 8.19 مليار معامل (مكتبة Ollama) × 4.89 بت لكل وزن (جدول llama.cpp، Q4_K_M) ÷ 8 ≈ 5.01 GB، قريب من ملف 5.03 GB على Hugging Face.
+- قرأت PromptQuorum ملفي README الخاصين بـ quantize وperplexity في llama.cpp وبطاقات النماذج على Hugging Face وصفحات مكتبة Ollama في 22 ديسمبر 2026. قد تتغير أحجام الملفات عند إعادة رفع المستودع، فقارنها بقائمة الملفات الحالية قبل التنزيل.
+- كلفة الجودة لكل مستوى تكميم
+- **يقيس README الخاص بـ perplexity في llama.cpp فقد الجودة في Llama 3 8B: يرفع Q4_K_M الحيرة (perplexity) بنسبة 2.8% عن F16، ويرفعها Q3_K_M بنسبة 10.5% وQ2_K بنسبة 56.4%.** يعرض الجدول صفوف README التي لا تستخدم مصفوفة أهمية (wikitext-2، وCUDA، وRTX 4090). العمود الأخير حساب من PromptQuorum: المستوى 
+- تقيس الحيرة مدى قدرة النموذج على توقع النص، لا مدى حله لمهمتك، ونموذج واحد لا يمثل كل النماذج. يعرض جدول README الأقدم لنموذج Llama 2 70B زيادات أصغر (Q4_K_M +1.20%، وQ3_K_M +4.72%، وQ2_K +8.82%)، ما يشير إلى أن النماذج الأكبر تفقد أقل؛ لكنه جيل آخر من النماذج، فاقرأه كاتجاه لا كمقارنة.
+- IQ4_XS خيار 4 بت أصغر. في صفوف README التي تستخدم مصفوفة أهمية ("WT 10m") يبلغ حجم Llama 3 8B عند IQ4_XS نحو 4.14 GiB بحيرة 6.460، وعند Q4_K_M نحو 4.58 GiB بحيرة 6.383: أصغر بـ 0.44 GiB وبحيرة أعلى بنسبة 1.2% (محسوبة). تعتمد هذه الصفوف على بيانات المعايرة المستخدمة للمصفوفة.
+- إذا ترك نموذج 8B هامش سياق قليلاً جداً، فهناك خياران بذاكرة متقاربة، ولم تقس PromptQuorum أيهما يعطي إجابات أفضل: نموذج أصغر بمستوى أعلى، أو نموذج 8B نفسه بمستوى أدنى. يبلغ ملف Qwen3 4B عند Q8_0 نحو 4.28 GB على [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF) (نحو 3.99 GiB). وله الطبقات نفس
+- لا يضم مستودع Qwen نفسه ملف Q3_K_M. أما مستودع الطرف الثالث [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) فيذكر Qwen3 8B عند Q3_K_M بحجم 4.12 GB، أي نحو 4.40 GiB مع ذاكرة 4k (محسوب). وفي Llama 3 8B يفقد Q3_K_M جودة أكثر من Q4_K_M (الجدول أعلاه)؛ فاختبر هذين النموذجين من Qwen3
+- `ollama run phi4-mini` نموذج بحجم 3.8B تذكره مكتبة Ollama بحجم 2.5 GB. وعند Q8_0 (8.5 بت لكل وزن في جدول llama.cpp) يبلغ حجم نموذج 3.8B نحو 4.0 GB حسابياً (3.8 × 10⁹ × 8.5 / 8 بايت).
+- Qwen3.5 هي عائلة Qwen الأحدث من النماذج الصغيرة (Apache-2.0، مدخلات نص وصورة). تذكر [مكتبة Ollama](https://ollama.com/library/qwen3.5) أن `qwen3.5:4b` بحجم 3.3 GB ويتسع في 6 GB، وأن `qwen3.5:9b` بحجم 6.6 GB ولا يتسع. يمزج Qwen3.5 بين طبقات انتباه خطي وطبقات انتباه كامل، لذا تنطبق معادلة ذاكرة KV أعل
+- كيف أختار مستوى التكميم لنموذج LLM بحسب متطلبات VRAM؟
+- اجمع ملف النموذج وذاكرة KV لطول السياق الذي تحتاجه وهامشاً لبيئة التشغيل والشاشة، ثم اختر أعلى مستوى يظل متسعاً. حجم الملف ≈ عدد المعاملات × البتات لكل وزن ÷ 8؛ وذاكرة KV = 2 × الطبقات × رؤوس KV × بُعد الرأس × الرموز × البايتات لكل قيمة. لنموذج 8B على 6 GB تكون النتيجة Q4_K_M: 5.03 GB مع 0.56 GiB عن
+- أيهما أفضل على 6 GB VRAM: Qwen3 4B عند Q8_0 أم Qwen3 8B عند Q3_K_M، وكم VRAM يستخدمان؟
+- كلاهما يتسع. ملف Qwen3 4B عند Q8_0 بحجم 4.28 GB، أي نحو 4.55 GiB مع ذاكرة 4k؛ وملف Qwen3 8B عند Q3_K_M من طرف ثالث (unsloth) بحجم 4.12 GB، أي نحو 4.40 GiB مع ذاكرة 4k (كلها محسوبة). لم تقس PromptQuorum أياً منهما ولم تجد مصدراً يقارن بينهما؛ فجدول perplexity في llama.cpp لا يقارن إلا مستويات النموذج
+- هل يعمل Qwen3 4B على 6 GB VRAM، وبأي تكميم؟
+- نعم، عند كل المستويات في مستودع GGUF الخاص بـ Qwen: Q4_K_M بحجم 2.50 GB، وQ5_K_M بحجم 2.89 GB، وQ6_K بحجم 3.31 GB، وQ8_0 بحجم 4.28 GB. ومع ذاكرة KV لسياق 4k بحجم 0.56 GiB (محسوبة) يبلغ مجموع Q8_0 نحو 4.55 GiB فقط. تعتمد سرعة التوليد على وحدة GPU لديك، ولم تقسها PromptQuorum.
+- في Llama 3 8B يعرض README الخاص بـ perplexity في llama.cpp أن Q6_K عند +0.32% وQ8_0 عند +0.02% مقارنة بـ F16 (محسوبة)، بملفين حجمهما 6.14 و7.96 GiB. لا يتسع أي من ملفي 8B في 6 GB. أما في نموذج 4B فيتسع الاثنان (Qwen3 4B: Q6_K بحجم 3.31 GB وQ8_0 بحجم 4.28 GB)؛ وهل يظهر هذا الفارق الصغير في الحيرة في 
+- هل أستطيع تكميم ذاكرة KV لتوفير VRAM على بطاقة 6 GB؟
+- نعم في Ollama. تصف أسئلة Ollama الشائعة المتغير `OLLAMA_KV_CACHE_TYPE`: القيمة الافتراضية f16، ويستخدم q8_0 نحو نصف الذاكرة مع فقد دقة صغير جداً، ويستخدم q4_0 نحو الربع. ويتطلب تفعيل Flash Attention (`OLLAMA_FLASH_ATTENTION=1`). في Qwen3 8B عند 4k يعادل نصف 0.56 GiB نحو 0.28 GiB عند q8_0 (محسوب).
+- هل يتسع Qwen3.5 9B في 6 GB VRAM؟
+- ليس في Ollama: تذكر المكتبة أن `qwen3.5:9b` بحجم 6.6 GB (Q4_K_M، نص وصورة). أما أوزان النص من طرف ثالث (unsloth) فهي أصغر، بحجم 5.68 GB عند Q4_K_M (نحو 5.29 GiB) و4.67 GB عند Q3_K_M، لكن Q4_K_M لا يترك على بطاقة 6 GiB سوى نحو 0.7 GiB قبل ذاكرة KV وبيئة التشغيل. أما Qwen3.5 4B (بحجم 3.3 GB في Ollama)
+- 6GB VRAM 양자화 선택: Q4_K_M vs Q5_K_M
+- 6GB VRAM의 8B LLM에는 Q4_K_M이 적합합니다. 4.6~5.0GB 파일과 4k KV 캐시가 들어갑니다. Q5_K_M은 여유가 없고 Q6_K 이상은 불가합니다. 품질 비용도 수록.
+- **6GB GPU에서 8B 모델에는 Q4_K_M을 권장합니다. 파일은 4.6~5.0GB이며 계산상 4k 토큰 컨텍스트도 들어갑니다.** Q5_K_M은 여유가 없고 Q6_K와 Q8_0은 들어가지 않습니다.
+- Q4_K_M입니다. 이 레벨에서 Llama 3.1 8B 파일은 4.58 GiB, Qwen3 8B 파일은 5.03GB이며, Qwen3 8B의 4k 토큰 KV 캐시 약 0.56 GiB(계산값)를 더해도 6GB 안에 들어갑니다. Q5_K_M은 여유가 너무 적고 Q6_K 이상은 들어가지 않습니다.
+- Qwen3 14B의 Q4_K_M은 9GB입니다. 6GB에서는 현실적이지 않으므로 더 작은 모델을 쓰십시오. 작은 모델의 높은 레벨이 같은 모델의 낮은 레벨보다 나은지는 작업에 따라 다르므로 둘 다 시험하십시오
+- Llama 3 8B의 품질 비용(llama.cpp perplexity README, F16 기준, 계산값): Q8_0 +0.02%, Q5_K_M +0.89%, Q4_K_M +2.8%, Q3_K_M +10.5%, Q2_K +56.4%
+- 표에 없는 모델은 파일 크기 ≈ 파라미터 수 × 가중치당 비트 수 ÷ 8로 추정할 수 있습니다. PromptQuorum의 Qwen3 8B 계산: 81.9억 파라미터(Ollama 라이브러리) × 4.89비트(llama.cpp 표, Q4_K_M) ÷ 8 ≈ 5.01GB로, Hugging Face의 5.03GB 파일과 가깝습니다.
+- PromptQuorum은 llama.cpp의 quantize·perplexity README, Hugging Face 모델 카드, Ollama 라이브러리 페이지를 2026년 12월 22일에 읽었습니다. 저장소를 다시 올리면 파일 크기가 바뀔 수 있으므로 다운로드 전에 현재 파일 목록과 비교하십시오.
+- **llama.cpp의 perplexity README는 Llama 3 8B의 품질 손실을 측정합니다. F16 대비 Q4_K_M은 퍼플렉서티가 2.8%, Q3_K_M은 10.5%, Q2_K는 56.4% 높아집니다.** 표는 README에서 중요도 행렬을 쓰지 않은 행(wikitext-2, CUDA, RTX 4090)입니다. 마지막 열은 PromptQuorum의 계산(레벨 ÷ F16 − 1)입니다. 퍼플렉서티는 낮을수록 좋습니다.
+- 퍼플렉서티는 모델이 텍스트를 얼마나 잘 예측하는지를 나타낼 뿐, 사용자의 작업을 얼마나 잘 푸는지를 나타내지 않으며, 한 모델이 모든 모델을 대표하지도 않습니다. README의 오래된 Llama 2 70B 표는 상승 폭이 더 작아(Q4_K_M +1.20%, Q3_K_M +4.72%, Q2_K +8.82%) 큰 모델일수록 손실이 적은 경향을 보여 주지만, 모델 세대가 다르므로 비교가 아닌 경향으로 읽으십시오.
+- IQ4_XS는 더 작은 4비트 선택지입니다. README에서 중요도 행렬을 쓴("WT 10m") 행을 보면 Llama 3 8B의 IQ4_XS는 4.14 GiB에 퍼플렉서티 6.460, Q4_K_M은 4.58 GiB에 6.383입니다. 0.44 GiB 작고 퍼플렉서티는 1.2% 높습니다(계산값). 이 행들은 행렬 생성에 쓴 보정 데이터에 따라 달라집니다.
+- 8B 모델이 컨텍스트 여유를 너무 적게 남긴다면 메모리가 비슷한 선택지가 둘 있으며, 어느 쪽이 더 나은 답을 내는지는 PromptQuorum이 측정하지 않았습니다. 더 작은 모델의 높은 레벨이거나, 같은 8B 모델의 낮은 레벨입니다. Qwen3 4B의 Q8_0은 [Hugging Face](https://huggingface.co/Qwen/Qwen3-4B-GGUF)에서 4.28GB 파일(약 3.99 GiB)입니다. 8B 모델과 레이어 36개, 키-값 헤드 8개, 헤드 차원 128이 같아서 4k 캐시도 똑같이 0.56 GiB가 늘어나
+- Qwen 공식 저장소에는 Q3_K_M 파일이 없습니다. 서드파티 [unsloth/Qwen3-8B-GGUF](https://huggingface.co/unsloth/Qwen3-8B-GGUF) 저장소는 Qwen3 8B Q3_K_M을 4.12GB로 올려 두었으며, 4k 캐시를 더하면 약 4.40 GiB입니다(계산값). Llama 3 8B에서는 Q3_K_M이 Q4_K_M보다 품질 손실이 큽니다(위 표). 이 두 Qwen3 모델은 자신의 프롬프트로 둘 다 시험하십시오.
+- `ollama run phi4-mini`는 Ollama 라이브러리에 2.5GB로 올라와 있는 3.8B 모델입니다. Q8_0(llama.cpp 표에서 가중치당 8.5비트)에서는 3.8B 모델이 계산상 약 4.0GB가 됩니다(3.8 × 10⁹ × 8.5 / 8바이트).
+- 한국어 중심이라면 한국어 모델도 선택지입니다. 예로 [LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF](https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-2.4B-Instruct-GGUF)(영어·한국어)의 Q8_0은 2.84GB로 6GB에 여유롭게 들어갑니다. 라이선스는 비상업 조건(EXAONE AI Model License Agreement 1.1 - NC)이므로 모델 카드에서 확인하십시오. PromptQuorum은 성능을 측정하지 않았습니다.
+- Qwen3.5는 Qwen의 최신 소형 모델 계열입니다(Apache-2.0, 텍스트·이미지 입력). [Ollama 라이브러리](https://ollama.com/library/qwen3.5)에서 `qwen3.5:4b`는 3.3GB로 6GB에 들어가고, `qwen3.5:9b`는 6.6GB로 들어가지 않습니다. Qwen3.5는 선형 어텐션 레이어와 전체 어텐션 레이어를 섞어 쓰므로 위의 KV 캐시 공식은 전체 어텐션 레이어에만 해당합니다. 계산 전에 모델의 config.json에서 레이어 구성을 확인하십시오.
+- VRAM 요구량에 따라 LLM 양자화 레벨을 어떻게 고릅니까?
+- 모델 파일, 필요한 컨텍스트 길이의 KV 캐시, 런타임과 화면 출력 여유분을 더한 뒤 들어가는 가장 높은 레벨을 고릅니다. 파일 크기 ≈ 파라미터 수 × 가중치당 비트 수 ÷ 8, KV 캐시 = 2 × 레이어 수 × KV 헤드 수 × 헤드 차원 × 토큰 수 × 값당 바이트 수입니다. 6GB의 8B 모델이라면 Q4_K_M이 나옵니다. 5.03GB에 4k의 0.56 GiB를 더하면 약 5.25 GiB입니다(계산값). 결과는 `ollama ps`로 확인하십시오.
+- 6GB VRAM에서는 Qwen3 4B Q8_0과 Qwen3 8B Q3_K_M 중 무엇이 낫고, VRAM은 얼마나 씁니까?
+- 둘 다 들어갑니다. Qwen3 4B Q8_0은 4.28GB 파일로 4k 캐시를 더하면 약 4.55 GiB이고, Qwen3 8B Q3_K_M은 서드파티(unsloth)의 4.12GB 파일로 4k 캐시를 더하면 약 4.40 GiB입니다(모두 계산값). PromptQuorum은 둘을 측정하지 않았고 둘을 비교한 자료도 찾지 못했습니다. llama.cpp의 perplexity 표는 한 모델의 레벨끼리만 비교합니다(Llama 3 8B에서 Q8_0 +0.02%, Q3_K_M +10.5%). 자신의 프롬프트로 둘 다 시험하십시오.
+- Qwen3 4B는 6GB VRAM에서 돌아갑니까? 어떤 양자화로 쓸 수 있습니까?
+- 예, Qwen의 GGUF 저장소에 있는 모든 레벨에서 가능합니다. Q4_K_M은 2.50GB, Q5_K_M은 2.89GB, Q6_K는 3.31GB, Q8_0은 4.28GB입니다. 4k KV 캐시 0.56 GiB(계산값)를 더해도 Q8_0은 합계 약 4.55 GiB입니다. 생성 속도는 GPU에 따라 다르며 PromptQuorum은 측정하지 않았습니다.
+- Llama 3 8B에서 llama.cpp의 perplexity README는 F16 대비 Q6_K를 +0.32%, Q8_0을 +0.02%(계산값)로 보여 주며, 파일은 각각 6.14 GiB와 7.96 GiB입니다. 8B 파일은 둘 다 6GB에 들어가지 않습니다. 4B 모델에서는 둘 다 들어갑니다(Qwen3 4B: Q6_K 3.31GB, Q8_0 4.28GB). 이 작은 퍼플렉서티 차이가 작업에서 드러나는지는 여기서 측정하지 않았습니다.
+- 6GB 카드에서 VRAM을 아끼려고 KV 캐시를 양자화할 수 있습니까?
+- Ollama에서는 가능합니다. Ollama FAQ는 `OLLAMA_KV_CACHE_TYPE`을 설명합니다. 기본값은 f16이고, q8_0은 메모리를 약 절반으로 줄이며 정밀도 손실은 아주 작고, q4_0은 약 4분의 1입니다. Flash Attention이 필요합니다(`OLLAMA_FLASH_ATTENTION=1`). Qwen3 8B의 4k에서는 0.56 GiB의 절반인 약 0.28 GiB가 q8_0 값입니다(계산값).
+- Qwen3.5 9B는 6GB VRAM에 들어갑니까?
+- Ollama에서는 들어가지 않습니다. 라이브러리는 `qwen3.5:9b`를 6.6GB(Q4_K_M, 텍스트·이미지)로 올려 두었습니다. 서드파티 unsloth의 텍스트 가중치는 더 작아 Q4_K_M이 5.68GB(약 5.29 GiB), Q3_K_M이 4.67GB이지만, Q4_K_M은 6 GiB 카드에서 KV 캐시와 런타임 전에 약 0.7 GiB만 남깁니다. Qwen3.5 4B(Ollama 3.3GB)는 들어갑니다.
