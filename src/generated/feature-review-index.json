@@ -2099,6 +2099,11 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
+  "appflowy": {
+    "cluster": "power-local-llm",
+    "urlSlug": "appflowy-review",
+    "url": "/power-local-llm/appflowy-review"
+  },
   "affine": {
     "cluster": "power-local-llm",
     "urlSlug": "affine-review",
