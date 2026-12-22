@@ -125539,10 +125539,10 @@
       {
         "field": "metaDescription",
         "old": "RAMen review: proprietary llama.cpp session memory for Mac, Windows and Linux, with a free plan and a claimed long-chat speedup. Install, pricing, privacy.",
-        "new": "RAMen review: llama.cpp desktop app that saves local AI chats, plus an online memory service. Pro from $1.99/month, free-plan limits, API, privacy."
+        "new": "RAMen review: llama.cpp desktop app that saves local AI chats, plus an online memory service. Install, paid plans, free-plan limits, API, privacy."
       }
     ],
-    "reason": "Full refresh 2026-12-22: plans and prices re-verified at the maker (Pro from $1.99/month, Desktop needs Pro/Lifetime/trial, free plan excludes Desktop), title and meta reworded so they no longer promise a free plan, FAQ and sources extended in 9 locales",
+    "reason": "Full refresh 2026-12-22: plans and prices re-verified at the maker (Desktop needs Pro/Lifetime/trial, free plan excludes Desktop), title and meta reworded so they no longer promise a free plan, meta carries no price (volatile), FAQ and sources extended in 9 locales",
     "queries": [
       "ramen ai",
       "ramen software",

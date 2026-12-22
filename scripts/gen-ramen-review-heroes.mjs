@@ -19,15 +19,15 @@ const article = mod.exports.article
 const stripMd = (s) => s.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/\s+/g, ' ').trim()
 
 const L = {
-  en: { hl: ["Every chat saved to disk", "Long-chat speedup, maker data", "Paid plan, 14-day trial"], price: "Price", priceV: "Pro from $1.99/mo", lic: "Licence", licV: "Proprietary", plat: "Platforms", platV: "Mac, Win, Linux", footer: "PromptQuorum Guide" },
-  de: { hl: ["Jeder Chat auf der Festplatte", "Tempo bei langen Chats (Herstellerdaten)", "Bezahltarif, 14 Tage Test"], price: "Preis", priceV: "Pro ab 1,99 $/Monat", lic: "Lizenz", licV: "Proprietär", plat: "Plattformen", platV: "Mac, Win, Linux", footer: "PromptQuorum-Leitfaden" },
-  fr: { hl: ["Chaque chat sauvegardé", "Longs chats accélérés (données fabricant)", "Formule payante, essai 14 jours"], price: "Prix", priceV: "Pro dès 1,99 $/mois", lic: "Licence", licV: "Propriétaire", plat: "Plateformes", platV: "Mac, Win, Linux", footer: "Guide PromptQuorum" },
-  es: { hl: ["Cada chat guardado en disco", "Chats largos más rápidos (datos del fabricante)", "Plan de pago, 14 días de prueba"], price: "Precio", priceV: "Pro desde $1.99/mes", lic: "Licencia", licV: "Propietaria", plat: "Plataformas", platV: "Mac, Win, Linux", footer: "Guía de PromptQuorum" },
-  ja: { hl: ["全チャットをディスク保存", "長いチャット高速化（メーカー値）", "有料プラン、14日トライアル"], price: "価格", priceV: "Pro 月$1.99から", lic: "ライセンス", licV: "独自仕様", plat: "対応プラットフォーム", platV: "Mac、Win、Linux", footer: "PromptQuorumガイド" },
-  zh: { hl: ["每次聊天存入磁盘", "长对话提速（厂商数据）", "付费方案，14 天试用"], price: "价格", priceV: "Pro 每月 $1.99 起", lic: "许可证", licV: "专有", plat: "支持平台", platV: "Mac、Win、Linux", footer: "PromptQuorum 指南" },
-  pt: { hl: ["Cada chat salvo em disco", "Chats longos mais rápidos (dados do fabricante)", "Plano pago, teste de 14 dias"], price: "Preço", priceV: "Pro a partir de US$ 1,99/mês", lic: "Licença", licV: "Proprietária", plat: "Plataformas", platV: "Mac, Win, Linux", footer: "Guia PromptQuorum" },
-  ar: { hl: ["كل محادثة محفوظة على القرص", "تسريع المحادثات الطويلة بحسب الشركة", "خطة مدفوعة وتجربة 14 يومًا"], price: "السعر", priceV: "Pro من $1.99 شهريًا", lic: "الترخيص", licV: "مملوك", plat: "المنصات", platV: "Mac وWin وLinux", footer: "دليل PromptQuorum" },
-  ko: { hl: ["모든 채팅을 디스크에 저장", "긴 채팅 가속(개발사 자료)", "유료 플랜, 14일 체험"], price: "가격", priceV: "Pro 월 $1.99부터", lic: "라이선스", licV: "독점", plat: "플랫폼", platV: "Mac, Win, Linux", footer: "PromptQuorum 가이드" },
+  en: { hl: ["Chats saved to disk, per maker", "Long-chat speedup, maker data", "Paid plan, 14-day trial"], price: "Price", priceV: "Pro from $1.99/mo", lic: "Licence", licV: "Proprietary", plat: "Platforms", platV: "Mac, Win, Linux", footer: "PromptQuorum Guide" },
+  de: { hl: ["Chats auf der Festplatte (laut Hersteller)", "Tempo bei langen Chats (Herstellerdaten)", "Bezahltarif, 14 Tage Test"], price: "Preis", priceV: "Pro ab 1,99 $/Monat", lic: "Lizenz", licV: "Proprietär", plat: "Plattformen", platV: "Mac, Win, Linux", footer: "PromptQuorum-Leitfaden" },
+  fr: { hl: ["Chats sur disque (selon le fabricant)", "Longs chats accélérés (données fabricant)", "Formule payante, essai 14 jours"], price: "Prix", priceV: "Pro dès 1,99 $/mois", lic: "Licence", licV: "Propriétaire", plat: "Plateformes", platV: "Mac, Win, Linux", footer: "Guide PromptQuorum" },
+  es: { hl: ["Chats en disco (según el fabricante)", "Chats largos más rápidos (datos del fabricante)", "Plan de pago, 14 días de prueba"], price: "Precio", priceV: "Pro desde $1.99/mes", lic: "Licencia", licV: "Propietaria", plat: "Plataformas", platV: "Mac, Win, Linux", footer: "Guía de PromptQuorum" },
+  ja: { hl: ["チャットをディスク保存（メーカー説明）", "長いチャット高速化（メーカー値）", "有料プラン、14日トライアル"], price: "価格", priceV: "Pro 月$1.99から", lic: "ライセンス", licV: "独自仕様", plat: "対応プラットフォーム", platV: "Mac、Win、Linux", footer: "PromptQuorumガイド" },
+  zh: { hl: ["聊天存入磁盘（据厂商）", "长对话提速（厂商数据）", "付费方案，14 天试用"], price: "价格", priceV: "Pro 每月 $1.99 起", lic: "许可证", licV: "专有", plat: "支持平台", platV: "Mac、Win、Linux", footer: "PromptQuorum 指南" },
+  pt: { hl: ["Chats salvos em disco (segundo o fabricante)", "Chats longos mais rápidos (dados do fabricante)", "Plano pago, teste de 14 dias"], price: "Preço", priceV: "Pro a partir de US$ 1,99/mês", lic: "Licença", licV: "Proprietária", plat: "Plataformas", platV: "Mac, Win, Linux", footer: "Guia PromptQuorum" },
+  ar: { hl: ["حفظ المحادثات على القرص بحسب الشركة", "تسريع المحادثات الطويلة بحسب الشركة", "خطة مدفوعة وتجربة 14 يومًا"], price: "السعر", priceV: "Pro من $1.99 شهريًا", lic: "الترخيص", licV: "مملوك", plat: "المنصات", platV: "Mac وWin وLinux", footer: "دليل PromptQuorum" },
+  ko: { hl: ["채팅을 디스크에 저장(개발사 설명)", "긴 채팅 가속(개발사 자료)", "유료 플랜, 14일 체험"], price: "가격", priceV: "Pro 월 $1.99부터", lic: "라이선스", licV: "독점", plat: "플랫폼", platV: "Mac, Win, Linux", footer: "PromptQuorum 가이드" },
 }
 
 let generated = 0

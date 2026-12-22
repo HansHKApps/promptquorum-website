@@ -2,8 +2,8 @@
 ## 2026-12-22 (vs origin/main)
 - RAMen Review: Local llama.cpp Session Memory, Plans and Privacy
 - RAMen Software Review: Local AI Memory, Pricing and API
-- RAMen is a subscription memory suite from NEOTECH Inc. Its local part, RAMen Desktop, runs models on your computer through its own proprietary build of llama.cpp, saves every chat to disk so it reopens in seconds after a restart and, the maker says, keeps long chats fast. It runs on Apple-silicon Ma
-- RAMen review: llama.cpp desktop app that saves local AI chats, plus an online memory service. Pro from $1.99/month, free-plan limits, API, privacy.
+- RAMen is a subscription memory suite from NEOTECH Inc. Its local part, RAMen Desktop, runs models on your computer through its own proprietary build of llama.cpp, saves every chat to disk and, the maker says, reopens it in seconds after a restart and keeps long chats fast. It runs on Apple-silicon M
+- RAMen review: llama.cpp desktop app that saves local AI chats, plus an online memory service. Install, paid plans, free-plan limits, API, privacy.
 - RAMen review: a local llama.cpp app that saves every chat to disk and, the maker says, speeds up long chats. The free plan excludes the desktop app. Pricing, API, privacy.
 - People who run local models for long chats or coding agents and want to know what RAMen Desktop installs, costs and sends over the network, and which speed claims are the maker's own.
 - **RAMen Desktop is a proprietary llama.cpp build that saves each local chat to disk so it reopens in seconds, per the maker; it needs a Pro or Lifetime plan or trial, not the free plan.** The speed figures are the maker's own and untested here.
@@ -12,6 +12,7 @@
 - You can bring any GGUF model, reuse models already downloaded with Ollama or LM Studio, or let `ramen start` pick one that fits your computer.
 - The maker's speed results cover NVIDIA cards and an Apple-silicon Mac; below about 16K tokens on Macs and 21K to 42K on NVIDIA cards RAMen keeps normal attention.
 - RAMen is a proprietary suite whose local part, RAMen Desktop, wraps llama.cpp to save local AI chats to disk and, the maker says, speed up long conversations; Desktop needs a Pro or Lifetime plan or the 14-day trial.
+- You install one command, start it and point your coding agent or chat app at it; RAMen remembers each conversation, according to the maker, so you do not wait for the model to re-read it after a restart.
 - Maintenance: the maker's changelog was last updated on 17 November 2026 and the newest RAMen Desktop build, 1.4.2, was published on 12 November 2026, so no stale-project warning applies (checked 22 December 2026).
 - Cost: the free plan ($0) covers the online memory service only; RAMen Desktop is part of Pro ($1.99 per month or $19 per year, with a 14-day trial that takes a card) and Lifetime ($79, or $49 for the first 500 buyers).
 - Data: per the maker's privacy policy, Desktop keeps chats on your computer unless you link it to RAMen Online or a cloud model with your own key; a license check goes to the payment provider Polar at start-up.
@@ -59,14 +60,14 @@
 - These are the maker's statements, not audit results, and PromptQuorum has not inspected network traffic. The maker's security page says a full code security review was done on 14 November 2026; that is also the maker's own statement. No public source repository for Desktop was found, so the claims c
 - **People who want one memory across Claude, ChatGPT and local models** and accept a subscription for it.
 - **Cautious buyers** who want to try a 14-day trial before paying; the trial takes a card, and the maker says you pay nothing if you cancel before it ends.
-- **Maturity.** Seven Desktop releases appeared between 6 and 12 November 2026 (1.0.0 to 1.4.2), and the free-plan scope, prices and privacy terms changed within six weeks of the first release, so expect further change and no long-term record on stability or support.
+- **Maturity.** Seven Desktop releases appeared between 6 and 12 November 2026 (1.0.0 to 1.4.2), and the release notes of 1.4.0 (9 November) and 1.4.1 (11 November) changed the free-plan scope, while prices and privacy terms also changed within six weeks of the first release, so expect further change 
 - **Source and audit.** No public source repository for Desktop and no third-party audit were found; the license agreement forbids reverse engineering except where the law allows it.
 - **Requirements and disk use.** No minimum RAM, disk or OS versions are published, and the maker gives no figure for the size of saved chats.
 - **License check.** The start-up license check was described in the privacy policy, but its exact traffic was not examined, and the policy does not say how long Desktop runs without a successful check.
 - [LM Studio](/power-local-llm/lm-studio-review)
 - Desktop app with a built-in chat and model browser
 - [stillwarm](https://github.com/vimalnakrani08/stillwarm)
-- Mac tested; Linux expected; Windows untested
+- README: Mac tested; Linux expected; Windows untested
 - Python helper that automates llama-server slot save and restore; last push 7 July 2026
 - Is the RAMen free plan enough to run local models?
 - No. Per the maker's license agreement and its 1.4.1 release notes of 11 November 2026, RAMen Desktop is part of Pro, Lifetime and the 14-day trial, and a Free key covers only the online memory and chat-saving features in your AI apps. The Free plan includes 50 notes, 3 must-know facts, 2 connected a
@@ -76,7 +77,7 @@
 - Is RAMen open source, and is it on GitHub?
 - No public source repository for RAMen Desktop was found. The [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) repository on GitHub hosts download packages and release notes only. The RAMen connector, [ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp), and the Claude Code plugin
 - The maker reports the same answers as full attention up to 64K tokens in its finding-details tests, with one model, and says long reasoning is not measured yet. It also notes that on a graphics card a restored chat's next words can differ slightly from a fresh read. These are the maker's tests and w
-- Once a model is on disk, RAMen Desktop runs it on your computer. Per the privacy policy it sends data only for the license check at start-up with a key, model downloads from Hugging Face, and optional links to RAMen Online or a cloud model. The policy does not say how long Desktop runs without a suc
+- Once a model is on disk, RAMen Desktop runs it on your computer. Per the privacy policy (effective 17 November 2026) it sends data for the license check at start-up with a key and for model downloads from Hugging Face, plus optional links: RAMen Online, a cloud model with your own key, or an app suc
 - How much disk space do saved chats need?
 - The maker publishes no figure. A saved chat holds the model's working memory (the KV cache), which grows with chat length and model size. As a scale only, the README of the open-source tool stillwarm estimates about 4.3 GB for a 32K-token session with an 8B model; RAMen's own files may differ. Saved
 - Can I save and restore chats without RAMen?
@@ -84,7 +85,7 @@
 - Is RAMen the same as Ramen AI?
 - No. Other products use similar names; for example, AIbase lists a different [Ramen AI](https://www.aibase.com/tool/27294) toolkit for LLM content classification. This page covers RAMen from NEOTECH Inc. at [getramenai.com](https://getramenai.com), the memory suite with the llama.cpp-based Desktop ap
 - No. NEOTECH Inc. makes RAMen and says RAMen Desktop is built on llama.cpp, whose MIT license ships with it; the llama.cpp project itself is a separate open-source project.
-- RAMen Desktop is a proprietary layer on llama.cpp that saves chats to disk, resumes agent sessions in seconds and, by the maker's measurements, speeds up very long conversations on NVIDIA and Apple-silicon machines. It is part of a subscription: the free plan does not include it, and Pro costs $1.99
+- RAMen Desktop is a proprietary layer on llama.cpp that saves chats to disk and, by the maker's measurements, resumes agent sessions in seconds and speeds up very long conversations on NVIDIA and Apple-silicon machines. It is part of a subscription: the free plan does not include it, and Pro costs $1
 - [RAMen website and plans](https://getramenai.com) — plans, platforms and FAQ, checked 22 December 2026.
 - [How RAMen works](https://getramenai.com/how-it-works.html) — Desktop session memory, selective reading, vendor benchmarks and limits, checked 22 December 2026.
 - [RAMen changelog](https://getramenai.com/changelog.html) — newest entry 17 November 2026, checked 22 December 2026.
@@ -101,8 +102,8 @@
 - RAMen review: a proprietary llama.cpp desktop app from NEOTECH Inc. that saves local AI chats to disk and, per the maker, speeds up long conversations, plus an online memory service. Plans, API, privacy and what is untested.
 - RAMen im Test: lokaler llama.cpp-Sitzungsspeicher, Tarife und Datenschutz
 - RAMen im Test: lokales KI-Gedächtnis, Preise und API
-- RAMen ist eine Gedächtnis-Suite auf Abo-Basis von NEOTECH Inc. Der lokale Teil, RAMen Desktop, führt Modelle über einen eigenen, proprietären llama.cpp-Build auf Ihrem Rechner aus, speichert jeden Chat auf der Festplatte, sodass er nach einem Neustart in Sekunden wieder bereitsteht, und hält lange C
-- RAMen im Test: llama.cpp-Desktop-App, die lokale KI-Chats speichert, plus Online-Gedächtnisdienst. Pro ab 1,99 $/Monat, Free-Grenzen, API, Datenschutz.
+- RAMen ist eine Gedächtnis-Suite auf Abo-Basis von NEOTECH Inc. Der lokale Teil, RAMen Desktop, führt Modelle über einen eigenen, proprietären llama.cpp-Build auf Ihrem Rechner aus, speichert jeden Chat auf der Festplatte und stellt ihn laut Hersteller nach einem Neustart in Sekunden wieder bereit un
+- RAMen im Test: llama.cpp-Desktop-App, die lokale KI-Chats speichert, plus Online-Gedächtnisdienst. Bezahltarife, Free-Grenzen, API, Datenschutz.
 - RAMen im Test: lokale llama.cpp-App, die jeden Chat auf der Festplatte speichert und laut Hersteller lange Chats beschleunigt. Der Free-Tarif schließt die Desktop-App aus. Preise, API, Datenschutz.
 - Menschen, die lokale Modelle für lange Chats oder Coding-Agenten nutzen und wissen möchten, was RAMen Desktop installiert, kostet und über das Netz sendet und welche Geschwindigkeitsangaben vom Hersteller stammen.
 - **RAMen Desktop ist ein proprietärer llama.cpp-Build, der laut Hersteller jeden lokalen Chat auf der Festplatte speichert, damit er in Sekunden wieder offen ist; er erfordert einen Pro- oder Lifetime-Tarif oder die Testphase, nicht den Free-Tarif.** Die Tempoangaben stammen vom Hersteller und wurden
@@ -111,7 +112,7 @@
 - Sie können ein beliebiges GGUF-Modell verwenden, bereits mit Ollama oder LM Studio geladene Modelle weiternutzen oder `ramen start` ein passendes Modell für Ihren Rechner wählen lassen.
 - Die Messungen des Herstellers betreffen NVIDIA-Karten und einen Mac mit Apple Silicon; unterhalb von etwa 16K Token auf Macs und 21K bis 42K auf NVIDIA-Karten bleibt RAMen bei normaler Attention.
 - RAMen ist eine proprietäre Suite, deren lokaler Teil RAMen Desktop llama.cpp umhüllt, um lokale KI-Chats auf der Festplatte zu speichern und laut Hersteller lange Gespräche zu beschleunigen; Desktop erfordert einen Pro- oder Lifetime-Tarif oder die 14-tägige Testphase.
-- Sie installieren per Einzeiler, starten die Software und richten Ihren Coding-Agenten oder Ihre Chat-App darauf aus; RAMen merkt sich jedes Gespräch, sodass das Modell es nach einem Neustart nicht neu einlesen muss.
+- Sie installieren per Einzeiler, starten die Software und richten Ihren Coding-Agenten oder Ihre Chat-App darauf aus; RAMen merkt sich laut Hersteller jedes Gespräch, sodass das Modell es nach einem Neustart nicht neu einlesen muss.
 - Pflege: Das Änderungsprotokoll des Herstellers wurde zuletzt am 17. November 2026 aktualisiert, und der neueste RAMen-Desktop-Build, 1.4.2, erschien am 12. November 2026; eine Warnung vor einem veralteten Projekt entfällt daher (geprüft am 22. Dezember 2026).
 - Kosten: Der kostenlose Tarif (0 $) deckt nur den Online-Gedächtnisdienst ab; RAMen Desktop gehört zu Pro (1,99 $ pro Monat oder 19 $ pro Jahr, mit 14-tägiger Testphase, für die eine Karte nötig ist) und zu Lifetime (79 $, für die ersten 500 Käufer 49 $).
 - Installation: ein Terminal-Einzeiler auf jedem System; es gibt weder einen Doppelklick-Installer noch einen App-Store-Eintrag.
@@ -164,7 +165,7 @@
 - **Besitzer eines NVIDIA-RTX- oder Apple-Silicon-Rechners**, die mit sehr langen Gesprächen arbeiten, wo der Hersteller die größten Gewinne angibt.
 - **Menschen, die ein Gedächtnis über Claude, ChatGPT und lokale Modelle hinweg wollen** und dafür ein Abonnement akzeptieren.
 - **Vorsichtige Käufer**, die vor dem Bezahlen die 14-tägige Testphase ausprobieren möchten; die Testphase verlangt eine Karte, und laut Hersteller zahlen Sie nichts, wenn Sie vor ihrem Ende kündigen.
-- **Reife.** Zwischen dem 6. und 12. November 2026 erschienen sieben Desktop-Versionen (1.0.0 bis 1.4.2), und Umfang des Free-Tarifs, Preise und Datenschutzbedingungen änderten sich binnen sechs Wochen nach der ersten Version; rechnen Sie daher mit weiteren Änderungen und ohne langfristige Erfahrung z
+- **Reife.** Zwischen dem 6. und 12. November 2026 erschienen sieben Desktop-Versionen (1.0.0 bis 1.4.2); die Versionshinweise von 1.4.0 (9. November) und 1.4.1 (11. November) änderten den Umfang des Free-Tarifs, und auch Preise und Datenschutzbedingungen änderten sich binnen sechs Wochen nach der ers
 - **Quellcode und Prüfung.** Weder ein öffentliches Quellcode-Repository für Desktop noch ein unabhängiges Audit wurde gefunden; die Lizenzvereinbarung verbietet Reverse Engineering, soweit das Gesetz es nicht erlaubt.
 - **Anforderungen und Speicherbedarf.** Mindestwerte für RAM, Festplatte oder Betriebssystemversionen werden nicht veröffentlicht, und der Hersteller nennt keinen Wert für die Größe gespeicherter Chats.
 - **Lizenzprüfung.** Die Lizenzprüfung beim Start wird in der Datenschutzerklärung beschrieben, ihr genauer Datenverkehr wurde aber nicht untersucht, und die Erklärung sagt nicht, wie lange Desktop ohne erfolgreiche Prüfung läuft.
@@ -174,7 +175,7 @@
 - Desktop-App mit integriertem Chat und Modellbrowser
 - Einzeldatei-Fork von llama.cpp mit integrierter Chat- und Schreiboberfläche
 - [stillwarm](https://github.com/vimalnakrani08/stillwarm)
-- Auf Mac getestet; Linux erwartet; Windows ungetestet
+- README: Mac getestet; Linux erwartet; Windows ungetestet
 - Python-Helfer, der das Speichern und Wiederherstellen von llama-server-Slots automatisiert; letzter Push am 7. Juli 2026
 - Prüfen Sie Preis, Lizenz und Plattformen jeder App vor der Wahl auf deren eigener Seite.
 - Reicht der kostenlose RAMen-Tarif, um lokale Modelle zu betreiben?
@@ -185,7 +186,7 @@
 - Ist RAMen Open Source, und liegt es auf GitHub?
 - Für RAMen Desktop wurde kein öffentliches Quellcode-Repository gefunden. Das GitHub-Repository [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) enthält nur Download-Pakete und Release-Hinweise. Der RAMen-Connector, [ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp), und die Cla
 - Der Hersteller berichtet bei seinen Tests zum Auffinden von Details mit einem Modell bis 64K Token dieselben Antworten wie bei voller Attention und sagt, langes Schlussfolgern sei noch nicht gemessen. Er merkt zudem an, dass auf einer Grafikkarte die nächsten Wörter eines wiederhergestellten Chats l
-- Sobald ein Modell auf der Festplatte liegt, führt RAMen Desktop es auf Ihrem Rechner aus. Laut Datenschutzerklärung sendet es Daten nur für die Lizenzprüfung beim Start mit Schlüssel, für Modell-Downloads von Hugging Face und für optionale Verknüpfungen mit RAMen Online oder einem Cloud-Modell. Die 
+- Sobald ein Modell auf der Festplatte liegt, führt RAMen Desktop es auf Ihrem Rechner aus. Laut Datenschutzerklärung (gültig seit dem 17. November 2026) sendet es Daten für die Lizenzprüfung beim Start mit Schlüssel und für Modell-Downloads von Hugging Face sowie für optionale Verknüpfungen: RAMen On
 - Wie viel Speicherplatz brauchen gespeicherte Chats?
 - Der Hersteller veröffentlicht keinen Wert. Ein gespeicherter Chat enthält das Arbeitsgedächtnis des Modells (den KV-Cache), das mit Chat-Länge und Modellgröße wächst. Als bloße Größenordnung schätzt die README des Open-Source-Werkzeugs stillwarm rund 4,3 GB für eine Sitzung mit 32K Token und einem 8
 - Kann ich Chats auch ohne RAMen speichern und wiederherstellen?
@@ -194,7 +195,7 @@
 - Nein. Andere Produkte tragen ähnliche Namen; so listet AIbase ein anderes Toolkit namens [Ramen AI](https://www.aibase.com/tool/27294) zur Klassifizierung von LLM-Inhalten. Diese Seite behandelt RAMen von NEOTECH Inc. unter [getramenai.com](https://getramenai.com), die Gedächtnis-Suite mit der auf l
 - Stammt RAMen vom llama.cpp-Team?
 - Nein. NEOTECH Inc. stellt RAMen her und sagt, RAMen Desktop baue auf llama.cpp auf, dessen MIT-Lizenz mitgeliefert wird; das Projekt llama.cpp selbst ist ein eigenständiges Open-Source-Projekt.
-- RAMen Desktop ist eine proprietäre Schicht auf llama.cpp, die Chats auf der Festplatte speichert, Agentensitzungen in Sekunden fortsetzt und laut den Messungen des Herstellers sehr lange Gespräche auf NVIDIA- und Apple-Silicon-Rechnern beschleunigt. Es gehört zu einem Abonnement: Der Free-Tarif enth
+- RAMen Desktop ist eine proprietäre Schicht auf llama.cpp, die Chats auf der Festplatte speichert und laut den Messungen des Herstellers Agentensitzungen in Sekunden fortsetzt und sehr lange Gespräche auf NVIDIA- und Apple-Silicon-Rechnern beschleunigt. Es gehört zu einem Abonnement: Der Free-Tarif e
 - [RAMen-Website und Tarife](https://getramenai.com) — Tarife, Plattformen und FAQ, geprüft am 22. Dezember 2026.
 - [So funktioniert RAMen](https://getramenai.com/how-it-works.html) — Sitzungsgedächtnis von Desktop, selektives Lesen, Hersteller-Benchmarks und Grenzen, geprüft am 22. Dezember 2026.
 - [RAMen-Änderungsprotokoll](https://getramenai.com/changelog.html) — neuester Eintrag vom 17. November 2026, geprüft am 22. Dezember 2026.
@@ -213,8 +214,8 @@
 - [Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge.
 - Reseña de RAMen: memoria de sesión local para llama.cpp, planes y privacidad
 - Reseña de RAMen: memoria de IA local, precios y API
-- RAMen es una suite de memoria por suscripción de NEOTECH Inc. Su parte local, RAMen Desktop, ejecuta modelos en tu ordenador con su propia compilación propietaria de llama.cpp, guarda cada chat en disco para que se reabra en segundos tras reiniciar y, según el fabricante, mantiene rápidos los chats 
-- Reseña de RAMen: app de escritorio con llama.cpp que guarda chats de IA locales. Pro desde $1.99/mes, límites del plan gratis, API y privacidad.
+- RAMen es una suite de memoria por suscripción de NEOTECH Inc. Su parte local, RAMen Desktop, ejecuta modelos en tu ordenador con su propia compilación propietaria de llama.cpp, guarda cada chat en disco y, según el fabricante, lo reabre en segundos tras reiniciar y mantiene rápidos los chats largos.
+- Reseña de RAMen: app de escritorio con llama.cpp que guarda chats de IA locales. Planes de pago, límites del plan gratuito, API y privacidad.
 - Reseña de RAMen: una app local con llama.cpp que guarda cada chat en disco y, según el fabricante, acelera los chats largos. El plan gratuito no incluye la app de escritorio. Precios, API, privacidad.
 - Personas que ejecutan modelos locales para chats largos o agentes de programación y quieren saber qué instala RAMen Desktop, cuánto cuesta y qué envía por la red, y qué cifras de velocidad son del propio fabricante.
 - llama.cpp kv cache guardar restaurar
@@ -225,7 +226,7 @@
 - Puedes usar cualquier modelo GGUF, reutilizar modelos ya descargados con Ollama o LM Studio, o dejar que `ramen start` elija uno que quepa en tu ordenador.
 - Los resultados de velocidad del fabricante cubren tarjetas NVIDIA y un Mac con Apple silicon; por debajo de unos 16K tokens en Mac y de 21K a 42K en tarjetas NVIDIA, RAMen mantiene la atención normal.
 - RAMen es una suite propietaria cuya parte local, RAMen Desktop, envuelve llama.cpp para guardar en disco los chats de IA locales y, según el fabricante, acelerar las conversaciones largas; Desktop requiere un plan Pro o Lifetime o la prueba de 14 días.
-- Instalas con una sola línea, lo inicias y apuntas tu agente de programación o tu app de chat hacia él; RAMen recuerda cada conversación para que el modelo no tenga que releerla tras reiniciar.
+- Instalas con una sola línea, lo inicias y apuntas tu agente de programación o tu app de chat hacia él; RAMen recuerda cada conversación, según el fabricante, para que el modelo no tenga que releerla tras reiniciar.
 - Mantenimiento: el registro de cambios del fabricante se actualizó por última vez el 17 de noviembre de 2026 y la compilación más reciente de RAMen Desktop, la 1.4.2, se publicó el 12 de noviembre de 2026, por lo que no se aplica ninguna advertencia de proyecto inactivo (comprobado el 22 de diciembre
 - Coste: el plan gratuito ($0) cubre solo el servicio de memoria en línea; RAMen Desktop forma parte de Pro ($1.99 al mes o $19 al año, con una prueba de 14 días que pide tarjeta) y de Lifetime ($79, o $49 para los primeros 500 compradores).
 - Instalación: una línea de comandos en el terminal en cualquier sistema; no hay instalador de doble clic ni ficha en una tienda de aplicaciones.
@@ -281,7 +282,7 @@
 - **Personas que quieren una sola memoria entre Claude, ChatGPT y modelos locales** y aceptan pagar una suscripción por ello.
 - **Compradores prudentes** que quieren probar los 14 días de prueba antes de pagar; la prueba pide tarjeta y, según el fabricante, no pagas nada si cancelas antes de que termine.
 - **Velocidad y calidad.** Todas las cifras de los benchmarks y la afirmación de respuestas idénticas proceden del fabricante; PromptQuorum no hizo pruebas y no encontró mediciones independientes.
-- **Madurez.** Aparecieron siete versiones de Desktop entre el 6 y el 12 de noviembre de 2026 (de la 1.0.0 a la 1.4.2), y el alcance del plan gratuito, los precios y las condiciones de privacidad cambiaron en menos de seis semanas desde la primera versión, así que cabe esperar más cambios y no hay un 
+- **Madurez.** Aparecieron siete versiones de Desktop entre el 6 y el 12 de noviembre de 2026 (de la 1.0.0 a la 1.4.2); las notas de la 1.4.0 (9 de noviembre) y de la 1.4.1 (11 de noviembre) cambiaron el alcance del plan gratuito, y los precios y las condiciones de privacidad también cambiaron en meno
 - **Código y auditoría.** No se encontró un repositorio público de código fuente de Desktop ni una auditoría de terceros; el acuerdo de licencia prohíbe la ingeniería inversa salvo donde la ley lo permita.
 - **Requisitos y uso de disco.** No se publican mínimos de RAM, disco ni versiones del sistema, y el fabricante no da ninguna cifra del tamaño de los chats guardados.
 - **Comprobación de licencia.** La comprobación de licencia al iniciar se describe en la política de privacidad, pero no se examinó su tráfico exacto, y la política no dice cuánto tiempo funciona Desktop sin una comprobación correcta.
@@ -289,7 +290,7 @@
 - App de escritorio con chat integrado y explorador de modelos
 - Fork de llama.cpp en un solo archivo con chat e interfaz de escritura integrados
 - [stillwarm](https://github.com/vimalnakrani08/stillwarm)
-- Probado en Mac; Linux previsto; Windows sin probar
+- README: probado en Mac; Linux previsto; Windows sin probar
 - Ayudante en Python que automatiza guardar y restaurar slots de llama-server; último push el 7 de julio de 2026
 - ¿Basta el plan gratuito de RAMen para ejecutar modelos locales?
 - No. Según el acuerdo de licencia del fabricante y sus notas de la 1.4.1 del 11 de noviembre de 2026, RAMen Desktop forma parte de Pro, Lifetime y la prueba de 14 días, y una clave Free cubre solo las funciones de memoria en línea y de guardado de chats en tus apps de IA. El plan Free incluye 50 nota
@@ -301,7 +302,7 @@
 - ¿La lectura selectiva cambia las respuestas de un modelo?
 - El fabricante informa de las mismas respuestas que con atención completa hasta 64K tokens en sus pruebas de localización de detalles, con un modelo, y dice que el razonamiento largo aún no está medido. También señala que en una tarjeta gráfica las siguientes palabras de un chat restaurado pueden dif
 - ¿Funciona RAMen sin conexión?
-- Una vez que un modelo está en disco, RAMen Desktop lo ejecuta en tu ordenador. Según la política de privacidad, solo envía datos para la comprobación de licencia al iniciar con una clave, para las descargas de modelos desde Hugging Face y para los vínculos opcionales con RAMen Online o un modelo en 
+- Una vez que un modelo está en disco, RAMen Desktop lo ejecuta en tu ordenador. Según la política de privacidad (vigente desde el 17 de noviembre de 2026), envía datos para la comprobación de licencia al iniciar con una clave y para las descargas de modelos desde Hugging Face, además de vínculos opci
 - ¿Cuánto espacio en disco necesitan los chats guardados?
 - El fabricante no publica ninguna cifra. Un chat guardado contiene la memoria de trabajo del modelo (la caché KV), que crece con la longitud del chat y el tamaño del modelo. Solo como orden de magnitud, el README de la herramienta de código abierto stillwarm estima unos 4.3 GB para una sesión de 32K 
 - ¿Puedo guardar y restaurar chats sin RAMen?
@@ -309,7 +310,7 @@
 - ¿RAMen es lo mismo que Ramen AI?
 - No. Otros productos usan nombres parecidos; por ejemplo, AIbase lista un kit distinto llamado [Ramen AI](https://www.aibase.com/tool/27294) para clasificar contenido de LLM. Esta página trata RAMen de NEOTECH Inc. en [getramenai.com](https://getramenai.com), la suite de memoria con la app Desktop ba
 - No. NEOTECH Inc. hace RAMen y dice que RAMen Desktop se basa en llama.cpp, cuya licencia MIT se incluye; el proyecto llama.cpp en sí es un proyecto de código abierto independiente.
-- RAMen Desktop es una capa propietaria sobre llama.cpp que guarda los chats en disco, reanuda sesiones de agentes en segundos y, según las mediciones del fabricante, acelera conversaciones muy largas en equipos NVIDIA y Apple silicon. Forma parte de una suscripción: el plan gratuito no lo incluye, y 
+- RAMen Desktop es una capa propietaria sobre llama.cpp que guarda los chats en disco y, según las mediciones del fabricante, reanuda sesiones de agentes en segundos y acelera conversaciones muy largas en equipos NVIDIA y Apple silicon. Forma parte de una suscripción: el plan gratuito no lo incluye, y
 - [Sitio web y planes de RAMen](https://getramenai.com) — planes, plataformas y preguntas frecuentes, comprobado el 22 de diciembre de 2026.
 - [Cómo funciona RAMen](https://getramenai.com/how-it-works.html) — memoria de sesión de Desktop, lectura selectiva, benchmarks del fabricante y límites, comprobado el 22 de diciembre de 2026.
 - [Registro de cambios de RAMen](https://getramenai.com/changelog.html) — entrada más reciente del 17 de noviembre de 2026, comprobado el 22 de diciembre de 2026.
@@ -324,8 +325,8 @@
 - [Reseña de LM Studio](/es/power-local-llm/lm-studio-review) — una app de escritorio para ejecutar modelos locales con interfaz de chat.
 - Test de RAMen : mémoire de session locale pour llama.cpp, formules et confidentialité
 - Test de RAMen : mémoire IA locale, tarifs et API
-- RAMen est une suite de mémoire par abonnement éditée par NEOTECH Inc. Sa partie locale, RAMen Desktop, exécute des modèles sur votre ordinateur grâce à sa propre compilation propriétaire de llama.cpp, enregistre chaque chat sur le disque pour qu’il se rouvre en quelques secondes après un redémarrage
-- Test de RAMen : appli de bureau llama.cpp qui enregistre les chats IA locaux. Pro dès 1,99 $/mois, limites de la formule gratuite, API, confidentialité.
+- RAMen est une suite de mémoire par abonnement éditée par NEOTECH Inc. Sa partie locale, RAMen Desktop, exécute des modèles sur votre ordinateur grâce à sa propre compilation propriétaire de llama.cpp, enregistre chaque chat sur le disque et, selon le fabricant, le rouvre en quelques secondes après u
+- Test de RAMen : appli de bureau llama.cpp qui enregistre les chats IA locaux. Formules payantes, limites de la formule gratuite, API, confidentialité.
 - Test de RAMen : une appli locale llama.cpp qui enregistre chaque chat sur le disque et, selon le fabricant, accélère les longs chats. La formule gratuite exclut l’appli de bureau. Tarifs, API, confidentialité.
 - Personnes qui utilisent des modèles locaux pour de longs chats ou des agents de code et veulent savoir ce que RAMen Desktop installe, coûte et envoie sur le réseau, et quelles vitesses annoncées viennent du fabricant.
 - llama.cpp kv cache sauvegarder restaurer
@@ -335,7 +336,7 @@
 - Vous pouvez utiliser n’importe quel modèle GGUF, réutiliser des modèles déjà téléchargés avec Ollama ou LM Studio, ou laisser `ramen start` en choisir un adapté à votre ordinateur.
 - Les résultats de vitesse du fabricant portent sur des cartes NVIDIA et un Mac Apple silicon ; en dessous d’environ 16K jetons sur Mac et de 21K à 42K sur les cartes NVIDIA, RAMen garde l’attention normale.
 - RAMen est une suite propriétaire dont la partie locale, RAMen Desktop, enveloppe llama.cpp pour enregistrer les chats IA locaux sur le disque et, selon le fabricant, accélérer les longues conversations ; Desktop exige une formule Pro ou Lifetime ou l’essai de 14 jours.
-- Vous installez avec une seule ligne de commande, vous le lancez et vous y connectez votre agent de code ou votre appli de chat ; RAMen retient chaque conversation pour que le modèle n’ait pas à la relire après un redémarrage.
+- Vous installez avec une seule ligne de commande, vous le lancez et vous y connectez votre agent de code ou votre appli de chat ; RAMen retient chaque conversation, selon le fabricant, pour que le modèle n’ait pas à la relire après un redémarrage.
 - Maintenance : journal des modifications du fabricant mis à jour le 17 novembre 2026, Desktop 1.4.2 publié le 12 novembre 2026 ; aucun avertissement de projet délaissé ne s’applique (vérifié le 22 décembre 2026).
 - Coût : la formule gratuite (0 $) couvre uniquement le service de mémoire en ligne ; RAMen Desktop fait partie de Pro (1,99 $ par mois ou 19 $ par an, avec un essai de 14 jours qui demande une carte) et de Lifetime (79 $, ou 49 $ pour les 500 premiers acheteurs).
 - Installation : une ligne de commande dans le terminal sur chaque système ; il n’y a ni installateur à double-clic ni fiche sur une boutique d’applications.
@@ -391,7 +392,7 @@
 - **Les personnes qui veulent une seule mémoire pour Claude, ChatGPT et les modèles locaux** et acceptent un abonnement pour cela.
 - **Les acheteurs prudents** qui veulent tester l’essai de 14 jours avant de payer ; l’essai demande une carte et, selon le fabricant, vous ne payez rien si vous annulez avant sa fin.
 - **Vitesse et qualité.** Tous les chiffres de benchmark et l’affirmation de réponses identiques viennent du fabricant ; PromptQuorum n’a mené aucun test et n’a trouvé aucune mesure indépendante.
-- **Maturité.** Sept versions de Desktop sont parues entre le 6 et le 12 novembre 2026 (de la 1.0.0 à la 1.4.2), et le périmètre de la formule gratuite, les prix et les conditions de confidentialité ont changé en moins de six semaines après la première version ; attendez-vous donc à d’autres changemen
+- **Maturité.** Sept versions de Desktop sont parues entre le 6 et le 12 novembre 2026 (de la 1.0.0 à la 1.4.2) ; les notes des versions 1.4.0 (9 novembre) et 1.4.1 (11 novembre) ont modifié le périmètre de la formule gratuite, et les prix et les conditions de confidentialité ont aussi changé en moins
 - **Code source et audit.** Aucun dépôt public de code source de Desktop ni audit tiers n’a été trouvé ; le contrat de licence interdit la rétro-ingénierie sauf là où la loi l’autorise.
 - **Configuration requise et espace disque.** Aucun minimum de RAM, de disque ni de version du système n’est publié, et le fabricant ne donne aucun chiffre sur la taille des chats enregistrés.
 - **Vérification de licence.** La vérification de licence au démarrage est décrite dans la politique de confidentialité, mais son trafic exact n’a pas été examiné, et la politique n’indique pas combien de temps Desktop tourne sans vérification réussie.
@@ -400,7 +401,7 @@
 - Appli de bureau avec chat intégré et navigateur de modèles
 - Fork de llama.cpp en un seul fichier avec chat et interface d’écriture intégrés
 - [stillwarm](https://github.com/vimalnakrani08/stillwarm)
-- Testé sur Mac ; Linux attendu ; Windows non testé
+- README : testé sur Mac ; Linux attendu ; Windows non testé
 - Assistant Python qui automatise l’enregistrement et la restauration des emplacements de llama-server ; dernier push le 7 juillet 2026
 - La formule gratuite de RAMen suffit-elle pour exécuter des modèles locaux ?
 - Non. Selon le contrat de licence du fabricant et ses notes de version 1.4.1 du 11 novembre 2026, RAMen Desktop fait partie de Pro, de Lifetime et de l’essai de 14 jours, et une clé Free couvre uniquement les fonctions de mémoire en ligne et de sauvegarde de chats dans vos applis d’IA. La formule Fre
@@ -410,7 +411,7 @@
 - RAMen est-il open source, et est-il sur GitHub ?
 - Aucun dépôt public de code source de RAMen Desktop n’a été trouvé. Le dépôt GitHub [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) héberge uniquement des paquets de téléchargement et des notes de version. Le connecteur RAMen, [ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp),
 - Le fabricant indique obtenir les mêmes réponses qu’avec l’attention complète jusqu’à 64K jetons dans ses tests de recherche de détails, avec un modèle, et dit que le raisonnement long n’est pas encore mesuré. Il note aussi que, sur une carte graphique, les mots suivants d’un chat restauré peuvent di
-- Une fois un modèle sur le disque, RAMen Desktop l’exécute sur votre ordinateur. Selon la politique de confidentialité, il n’envoie des données que pour la vérification de licence au démarrage avec une clé, pour les téléchargements de modèles depuis Hugging Face et pour les liaisons facultatives avec
+- Une fois un modèle sur le disque, RAMen Desktop l’exécute sur votre ordinateur. Selon la politique de confidentialité (en vigueur depuis le 17 novembre 2026), il envoie des données pour la vérification de licence au démarrage avec une clé et pour les téléchargements de modèles depuis Hugging Face, a
 - Quel espace disque les chats enregistrés demandent-ils ?
 - Le fabricant ne publie aucun chiffre. Un chat enregistré contient la mémoire de travail du modèle (le cache KV), qui grandit avec la longueur du chat et la taille du modèle. À titre d’ordre de grandeur seulement, le README de l’outil open source stillwarm estime environ 4.3 Go pour une session de 32
 - Puis-je enregistrer et restaurer des chats sans RAMen ?
@@ -419,7 +420,7 @@
 - Non. D’autres produits portent des noms proches ; par exemple, AIbase répertorie un autre kit, [Ramen AI](https://www.aibase.com/tool/27294), pour la classification de contenu de LLM. Cette page porte sur RAMen de NEOTECH Inc. sur [getramenai.com](https://getramenai.com), la suite de mémoire avec l’
 - RAMen est-il fait par l’équipe de llama.cpp ?
 - Non. NEOTECH Inc. édite RAMen et dit que RAMen Desktop repose sur llama.cpp, dont la licence MIT est fournie avec lui ; le projet llama.cpp lui-même est un projet open source distinct.
-- RAMen Desktop est une couche propriétaire sur llama.cpp qui enregistre les chats sur le disque, reprend des sessions d’agents en quelques secondes et, d’après les mesures du fabricant, accélère de très longues conversations sur des machines NVIDIA et Apple silicon. Il fait partie d’un abonnement : l
+- RAMen Desktop est une couche propriétaire sur llama.cpp qui enregistre les chats sur le disque et, d’après les mesures du fabricant, reprend des sessions d’agents en quelques secondes et accélère de très longues conversations sur des machines NVIDIA et Apple silicon. Il fait partie d’un abonnement :
 - [Site web et formules de RAMen](https://getramenai.com) — formules, plateformes et FAQ, vérifié le 22 décembre 2026.
 - [Comment fonctionne RAMen](https://getramenai.com/how-it-works.html) — mémoire de session de Desktop, lecture sélective, benchmarks du fabricant et limites, vérifié le 22 décembre 2026.
 - [Journal des modifications de RAMen](https://getramenai.com/changelog.html) — entrée la plus récente du 17 novembre 2026, vérifié le 22 décembre 2026.
@@ -436,8 +437,8 @@
 - [Test de KoboldCpp](/fr/power-local-llm/koboldcpp-review) — un fork de llama.cpp en un seul fichier avec interface de chat.
 - RAMenレビュー：llama.cpp向けローカルセッションメモリ、プラン、プライバシー
 - RAMenレビュー：ローカルAIメモリ、料金、API
-- RAMenは、NEOTECH Inc.が提供するサブスクリプション型のメモリスイートです。ローカル側のRAMen Desktopは、独自のプロプライエタリなllama.cppビルドでモデルをお使いのパソコン上で実行し、すべてのチャットをディスクに保存するため、再起動後も数秒で開き直せます。メーカーによると、長いチャットも速いままです。Apple siliconのMac、Windows 10と11、Linuxで動作し、OpenAI、Anthropic、Ollama形式のローカルAPIを備え、ProまたはLifetimeプラン、あるいは14日間のトライアルが必要です。無料プランはオンラインのメモリ
-- RAMenレビュー：ローカルAIのチャットを保存するllama.cpp搭載デスクトップアプリとオンラインのメモリサービス。Proは月$1.99から、無料プランの制限、API、プライバシーを解説。
+- RAMenは、NEOTECH Inc.が提供するサブスクリプション型のメモリスイートです。ローカル側のRAMen Desktopは、独自のプロプライエタリなllama.cppビルドでモデルをお使いのパソコン上で実行し、すべてのチャットをディスクに保存し、メーカーによると、再起動後も数秒で開き直せて、長いチャットも速いままです。Apple siliconのMac、Windows 10と11、Linuxで動作し、OpenAI、Anthropic、Ollama形式のローカルAPIを備え、ProまたはLifetimeプラン、あるいは14日間のトライアルが必要です。無料プランはオンラインのメモリサービス
+- RAMenレビュー：ローカルAIのチャットを保存するllama.cpp搭載デスクトップアプリとオンラインのメモリサービス。有料プラン、無料プランの制限、API、プライバシーを解説。
 - RAMenレビュー：すべてのチャットをディスクに保存し、メーカーによると長いチャットを高速化するローカルllama.cppアプリ。無料プランにデスクトップアプリは含まれません。料金、API、プライバシー。
 - 長いチャットやコーディングエージェントでローカルモデルを動かし、RAMen Desktopが何をインストールし、いくらかかり、ネットワークへ何を送るのか、またどの速度の主張がメーカー自身のものなのかを知りたい方。
 - **RAMen Desktopは、メーカーによると各ローカルチャットをディスクに保存して数秒で開き直せるようにするプロプライエタリなllama.cppビルドで、無料プランではなくProまたはLifetimeプラン、もしくはトライアルが必要です。** 速度の数値はメーカー自身のもので、ここでは検証していません。
@@ -447,7 +448,7 @@
 - 任意のGGUFモデルを使えるほか、OllamaやLM Studioでダウンロード済みのモデルも再利用でき、`ramen start`にお使いのパソコンに合うモデルを選ばせることもできます。
 - メーカーの速度結果はNVIDIAカードとApple siliconのMacが対象で、Macで約16Kトークン、NVIDIAカードで21Kから42Kトークンを下回る場合、RAMenは通常のアテンションのままです。
 - RAMenはプロプライエタリなスイートで、そのローカル部分であるRAMen Desktopはllama.cppをラップしてローカルAIのチャットをディスクに保存し、メーカーによると長い会話を高速化します。DesktopにはProまたはLifetimeプラン、もしくは14日間のトライアルが必要です。
-- 1行のコマンドでインストールして起動し、コーディングエージェントやチャットアプリをそこへ向けます。RAMenが各会話を記憶するので、再起動後にモデルが会話を読み直すのを待つ必要がありません。
+- 1行のコマンドでインストールして起動し、コーディングエージェントやチャットアプリをそこへ向けます。メーカーによると、RAMenが各会話を記憶するので、再起動後にモデルが会話を読み直すのを待つ必要がありません。
 - メンテナンス：メーカーの変更履歴の最終更新は2026年11月17日で、RAMen Desktopの最新ビルド1.4.2は2026年11月12日に公開されているため、放置プロジェクトの警告は当てはまりません（2026年12月22日確認）。
 - 費用：無料プラン（$0）はオンラインのメモリサービスのみが対象です。RAMen DesktopはPro（月$1.99または年$19、カード登録が必要な14日間のトライアル付き）とLifetime（$79、最初の500人は$49）に含まれます。
 - インストール：どのシステムでもターミナルの1行コマンドで行います。ダブルクリックのインストーラーも、アプリストアへの掲載もありません。
@@ -460,7 +461,7 @@
 - 同じコマンド。`nvidia-smi`が動けばNVIDIA向けビルド、そうでなければCPU向け
 - 一般向けアプリはなし。[AndroidとiPhone](https://getramenai.com/developers.html)向けの開発者キットのみ
 - [RAMenのプライバシーポリシー](https://getramenai.com/privacy.html)、[ライセンス契約](https://getramenai.com/terms.html)、[返金ポリシー](https://getramenai.com/refunds.html)
-- 確認したバージョン：1.4.2（2026年11月12日）、2026年12月22日確認。ターミナルが必要です。インストール後、`ramen start`はモデルがなければダウンロードし、RAMenをバックグラウンドで起動します。インストーラーはシェルのPATHに`~/.ramen/bin`を追加し、保存したチャットを`~/.context-engine`に置きます。インストーラー自身の案内では、`rm -rf ~/.ramen`でプログラムを削除できます。
+- 確認したバージョン：1.4.2（2026年11月12日）、2026年12月22日確認。ターミナルが必要です。インストール後、`ramen start`はモデルがなければダウンロードし、RAMenをバックグラウンドで起動します。インストーラーはシェルのPATHに`~/.ramen/bin`を追加し、保存したチャットを`~/.context-engine`に置きます。インストーラー自身の案内では、`rm -rf ~/.ramen`でプログラムを削除できます。スクリプトをそのままシェルに渡すと、インターネット上のコードを実行することになるため、事前にスクリプトを読んでください。
 - **メーカーは最小RAM、ディスク容量、OSバージョンを示しておらず、公開されているテストは16 GBのMac mini M2 Pro、RTX A6000、RTX 4090、NVIDIA L4で実施されています。**
 - Apple silicon（M1以降）のみ。インストーラーはIntel Macを拒否します
 - Windows 10と11の64ビット。CPU向けビルドがあり、NVIDIA GPUを検出するとNVIDIA（CUDA）向けビルドも使われます
@@ -497,7 +498,7 @@
 - **Claude、ChatGPT、ローカルモデルで1つのメモリを使いたい方**：そのためにサブスクリプションを受け入れられる方。
 - **慎重に検討したい方**：支払う前に14日間のトライアルを試したい方。トライアルにはカードが必要で、メーカーによると終了前にキャンセルすれば支払いは発生しません。
 - **速度と品質。**ベンチマークの数値と回答が同一であるという主張はすべてメーカーによるもので、PromptQuorumはテストを行っておらず、独立した測定も見つけられませんでした。
-- **成熟度。**2026年11月6日から12日の間にDesktopの7つのリリース（1.0.0から1.4.2）が出ており、無料プランの範囲、価格、プライバシー条件は最初のリリースから6週間以内に変わっています。今後も変更があり得る一方、安定性やサポートの長期的な実績はありません。
+- **成熟度。**2026年11月6日から12日の間にDesktopの7つのリリース（1.0.0から1.4.2）が出ており、1.4.0（11月9日）と1.4.1（11月11日）のリリースノートで無料プランの範囲が変わったほか、価格とプライバシー条件も最初のリリースから6週間以内に変わっています。今後も変更があり得る一方、安定性やサポートの長期的な実績はありません。
 - **ソースと監査。**Desktopの公開ソースリポジトリも第三者監査も見つかりませんでした。ライセンス契約は、法律が認める場合を除きリバースエンジニアリングを禁じています。
 - **動作要件とディスク使用量。**最小RAM、ディスク容量、OSバージョンは公表されておらず、保存したチャットのサイズについてもメーカーは数値を示していません。
 - **ライセンス確認。**起動時のライセンス確認はプライバシーポリシーに記載されていますが、その具体的な通信は検査しておらず、確認に成功しないままDesktopがどれだけ動作し続けるかはポリシーに書かれていません。
@@ -505,7 +506,7 @@
 - チャットとモデルブラウザーを内蔵したデスクトップアプリ
 - チャットと執筆用インターフェースを内蔵した単一ファイルのllama.cppフォーク
 - [stillwarm](https://github.com/vimalnakrani08/stillwarm)
-- Macで検証、Linuxは想定、Windowsは未検証
+- README記載：Macで検証、Linuxは想定、Windowsは未検証
 - llama-serverのスロット保存と復元を自動化するPythonヘルパー。最終pushは2026年7月7日
 - 選ぶ前に、各アプリの現在の価格、ライセンス、対応環境を公式ページでご確認ください。
 - RAMenの無料プランでローカルモデルを動かせますか？
@@ -515,14 +516,14 @@
 - RAMenはオープンソースですか？GitHubにありますか？
 - RAMen Desktopの公開ソースリポジトリは見つかりませんでした。GitHubの[ramen-releases](https://github.com/MatthewLeibel/ramen-releases)リポジトリが置いているのは、ダウンロードパッケージとリリースノートだけです。RAMenのコネクター[ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp)とClaude Codeプラグイン[ramen-plugins](https://github.com/MatthewLeibel/ramen-plugins)は別のリポジトリ
 - メーカーは、1つのモデルでの詳細検索テストで64Kトークンまで完全なアテンションと同じ回答だったと報告し、長い推論はまだ測定していないとしています。また、グラフィックスカードでは復元したチャットの次の単語が新規に読み込んだ場合とわずかに異なることがあるとも述べています。これらはメーカーのテストであり、独立した検証は行われていません。
-- モデルがディスクにあれば、RAMen Desktopはお使いのパソコン上でそれを実行します。プライバシーポリシーによると、データを送るのは、キー使用時の起動時のライセンス確認、Hugging Faceからのモデルのダウンロード、RAMen Onlineやクラウドモデルへの任意の連携のみです。ライセンス確認に成功しないままDesktopがどれだけ動作するかはポリシーに書かれていないため、頼る前にオフラインでの使い方を試してください。
+- モデルがディスクにあれば、RAMen Desktopはお使いのパソコン上でそれを実行します。プライバシーポリシー（2026年11月17日施行）によると、データを送るのは、キー使用時の起動時のライセンス確認、Hugging Faceからのモデルのダウンロード、そして任意の連携（RAMen Online、ご自身のキーを使うクラウドモデル、`ramen mcp`経由で回答を読み取るClaude Desktopなどのアプリ）の場合です。ポリシーはこれ以外は送らないとしていますが、PromptQuorumは確認していません。ライセンス確認に成功しないままDesktopがどれだけ動作するかはポリシーに書か
 - 保存したチャットにはどれくらいのディスク容量が必要ですか？
 - メーカーは数値を公表していません。保存したチャットにはモデルの作業メモリ（KVキャッシュ）が含まれ、チャットの長さとモデルのサイズに応じて増えます。目安としてのみ、オープンソースのツールstillwarmのREADMEは、8Bモデルで32Kトークンのセッションにつき約4.3 GBと見積もっています。RAMen自身のファイルは異なる可能性があります。保存したチャットは`~/.context-engine`にあります。
 - はい、手作業で可能です。llama.cppのllama-serverは、`--slot-save-path`とスロットAPIでスロットのKVキャッシュを保存・復元でき、[コミュニティのチュートリアル](https://github.com/ggml-org/llama.cpp/discussions/13606)がその方法を示しています。stillwarmはこれをllama-server専用に自動化しており、READMEによればOllamaとLM Studioにはスロットのエンドポイントがありません。RAMenの売りは、これをすべてのチャットで自動的に行うことです。
 - いいえ。似た名前の製品は他にもあります。たとえばAIbaseは、LLMコンテンツの分類向けの別の[Ramen AI](https://www.aibase.com/tool/27294)ツールキットを掲載しています。このページが扱うのは、[getramenai.com](https://getramenai.com)のNEOTECH Inc.のRAMen、つまりllama.cppベースのDesktopアプリを備えたメモリスイートです。
 - RAMenはllama.cppのチームが作っていますか？
 - いいえ。RAMenを作っているのはNEOTECH Inc.で、RAMen Desktopはllama.cppを土台にしており、そのMITライセンスが同梱されているとしています。llama.cpp自体は別のオープンソースプロジェクトです。
-- RAMen Desktopはllama.cppの上に載るプロプライエタリな層で、チャットをディスクに保存し、エージェントのセッションを数秒で再開し、メーカーの測定ではNVIDIAとApple siliconのマシンで非常に長い会話を高速化します。サブスクリプションの一部で、無料プランには含まれず、Proはカードが必要な14日間のトライアルのあと月$1.99です。一方で、Desktopの公開ソースリポジトリはなく、プランと条件は最初のリリースから6週間のうちに何度も変わり、有料利用では起動時にライセンスサーバーへ接続し、性能の数値はすべてメーカー自身のものです。長いローカルチャットやコーディング
+- RAMen Desktopはllama.cppの上に載るプロプライエタリな層で、チャットをディスクに保存し、メーカーの測定ではエージェントのセッションを数秒で再開し、NVIDIAとApple siliconのマシンで非常に長い会話を高速化します。サブスクリプションの一部で、無料プランには含まれず、Proはカードが必要な14日間のトライアルのあと月$1.99です。一方で、Desktopの公開ソースリポジトリはなく、プランと条件は最初のリリース後に何度も変わり（リリースノートの1.4.0は2026年11月9日、1.4.1は11月11日）、有料利用では起動時にライセンスサーバーへ接続し、性能の数値は
 - [RAMenのウェブサイトとプラン](https://getramenai.com) — プラン、対応環境、FAQ、2026年12月22日確認。
 - [RAMenのしくみ](https://getramenai.com/how-it-works.html) — Desktopのセッションメモリ、選択的な読み取り、メーカーのベンチマークと制限、2026年12月22日確認。
 - [RAMenの変更履歴](https://getramenai.com/changelog.html) — 最新のエントリーは2026年11月17日、2026年12月22日確認。
@@ -538,8 +539,8 @@
 - [KoboldCppレビュー](/ja/power-local-llm/koboldcpp-review) — チャット画面を備えた単一ファイルのllama.cppフォーク。
 - Análise do RAMen: memória de sessão local para llama.cpp, planos e privacidade
 - Análise do RAMen: memória de IA local, preços e API
-- O RAMen é uma suíte de memória por assinatura da NEOTECH Inc. A parte local, o RAMen Desktop, executa modelos no seu computador com um build próprio e proprietário do llama.cpp, salva cada chat no disco para que ele reabra em segundos após uma reinicialização e, segundo o fabricante, mantém os chats
-- Análise do RAMen: app desktop com llama.cpp que salva chats de IA locais. Pro a partir de US$ 1,99/mês, limites do plano grátis, API e privacidade.
+- O RAMen é uma suíte de memória por assinatura da NEOTECH Inc. A parte local, o RAMen Desktop, executa modelos no seu computador com um build próprio e proprietário do llama.cpp, salva cada chat no disco e, segundo o fabricante, o reabre em segundos após uma reinicialização e mantém os chats longos r
+- Análise do RAMen: app desktop com llama.cpp que salva chats de IA locais. Instalação, planos pagos, limites do plano gratuito, API e privacidade.
 - Análise do RAMen: um app local com llama.cpp que salva cada chat no disco e, segundo o fabricante, acelera chats longos. O plano gratuito não inclui o app desktop. Preços, API, privacidade.
 - Pessoas que usam modelos locais em chats longos ou agentes de programação e querem saber o que o RAMen Desktop instala, quanto custa e o que envia pela rede, e quais números de velocidade são do próprio fabricante.
 - llama.cpp kv cache salvar restaurar
@@ -549,7 +550,7 @@
 - Você pode usar qualquer modelo GGUF, reaproveitar modelos já baixados com o Ollama ou o LM Studio, ou deixar o `ramen start` escolher um que caiba no seu computador.
 - Os resultados de velocidade do fabricante cobrem placas NVIDIA e um Mac com Apple silicon; abaixo de cerca de 16K tokens em Macs e de 21K a 42K em placas NVIDIA, o RAMen mantém a atenção normal.
 - O RAMen é uma suíte proprietária cuja parte local, o RAMen Desktop, envolve o llama.cpp para salvar no disco os chats de IA locais e, segundo o fabricante, acelerar conversas longas; o Desktop exige um plano Pro ou Lifetime ou o teste de 14 dias.
-- Você instala com um comando de uma linha, inicia o programa e aponta seu agente de programação ou app de chat para ele; o RAMen memoriza cada conversa para que o modelo não precise relê-la após reiniciar.
+- Você instala com um comando de uma linha, inicia o programa e aponta seu agente de programação ou app de chat para ele; o RAMen memoriza cada conversa, segundo o fabricante, para que o modelo não precise relê-la após reiniciar.
 - Manutenção: o registro de alterações do fabricante foi atualizado pela última vez em 17 de novembro de 2026 e o build mais recente do RAMen Desktop, o 1.4.2, foi publicado em 12 de novembro de 2026; por isso, nenhum aviso de projeto parado se aplica (verificado em 22 de dezembro de 2026).
 - Custo: o plano gratuito (US$ 0) cobre só o serviço de memória online; o RAMen Desktop faz parte do Pro (US$ 1,99 por mês ou US$ 19 por ano, com teste de 14 dias que pede cartão) e do Lifetime (US$ 79, ou US$ 49 para os primeiros 500 compradores).
 - Instalação: um comando de uma linha no terminal em qualquer sistema; não há instalador de duplo clique nem página em loja de aplicativos.
@@ -604,7 +605,7 @@
 - **Quem quer uma só memória entre Claude, ChatGPT e modelos locais** e aceita pagar uma assinatura por isso.
 - **Compradores cautelosos** que querem experimentar o teste de 14 dias antes de pagar; o teste pede cartão e, segundo o fabricante, você não paga nada se cancelar antes de ele terminar.
 - **Velocidade e qualidade.** Todos os números de benchmark e a afirmação de respostas idênticas vêm do fabricante; a PromptQuorum não fez testes e não encontrou medições independentes.
-- **Maturidade.** Sete versões do Desktop apareceram entre 6 e 12 de novembro de 2026 (da 1.0.0 à 1.4.2), e o alcance do plano gratuito, os preços e os termos de privacidade mudaram em até seis semanas após a primeira versão; espere novas mudanças e nenhum histórico de longo prazo sobre estabilidade o
+- **Maturidade.** Sete versões do Desktop apareceram entre 6 e 12 de novembro de 2026 (da 1.0.0 à 1.4.2); as notas das versões 1.4.0 (9 de novembro) e 1.4.1 (11 de novembro) mudaram o alcance do plano gratuito, e os preços e os termos de privacidade também mudaram em até seis semanas após a primeira v
 - **Código-fonte e auditoria.** Não foram encontrados nem um repositório público de código-fonte do Desktop nem uma auditoria de terceiros; o contrato de licença proíbe engenharia reversa, exceto onde a lei permitir.
 - **Requisitos e uso de disco.** Não são publicados mínimos de RAM, disco nem versões do sistema, e o fabricante não informa nenhum número sobre o tamanho dos chats salvos.
 - **Verificação de licença.** A verificação de licença na inicialização é descrita na política de privacidade, mas seu tráfego exato não foi examinado, e a política não diz por quanto tempo o Desktop roda sem uma verificação bem-sucedida.
@@ -613,7 +614,7 @@
 - App desktop com chat integrado e navegador de modelos
 - Fork do llama.cpp em um único arquivo, com chat e interface de escrita integrados
 - [stillwarm](https://github.com/vimalnakrani08/stillwarm)
-- Testado no Mac; Linux previsto; Windows não testado
+- README: testado no Mac; Linux previsto; Windows não testado
 - Auxiliar em Python que automatiza salvar e restaurar slots do llama-server; último push em 7 de julho de 2026
 - Confirme o preço, a licença e as plataformas atuais de cada app na página dele antes de escolher.
 - O plano gratuito do RAMen basta para rodar modelos locais?
@@ -625,7 +626,7 @@
 - Nenhum repositório público de código-fonte do RAMen Desktop foi encontrado. O repositório [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) no GitHub hospeda apenas pacotes de download e notas de versão. O conector do RAMen, [ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp), e 
 - A leitura seletiva muda as respostas do modelo?
 - O fabricante relata as mesmas respostas da atenção completa até 64K tokens em seus testes de localização de detalhes, com um modelo, e diz que o raciocínio longo ainda não foi medido. Também observa que, em uma placa de vídeo, as próximas palavras de um chat restaurado podem diferir levemente de uma
-- Com um modelo no disco, o RAMen Desktop o executa no seu computador. Segundo a política de privacidade, ele só envia dados para a verificação de licença na inicialização com uma chave, para downloads de modelos do Hugging Face e para vínculos opcionais com o RAMen Online ou um modelo na nuvem. A pol
+- Com um modelo no disco, o RAMen Desktop o executa no seu computador. Segundo a política de privacidade (em vigor desde 17 de novembro de 2026), ele envia dados para a verificação de licença na inicialização com uma chave e para downloads de modelos do Hugging Face, além de vínculos opcionais: RAMen 
 - Quanto espaço em disco os chats salvos ocupam?
 - O fabricante não publica nenhum número. Um chat salvo contém a memória de trabalho do modelo (o cache KV), que cresce com o tamanho do chat e do modelo. Apenas como ordem de grandeza, o README da ferramenta de código aberto stillwarm estima cerca de 4.3 GB para uma sessão de 32K tokens com um modelo
 - Posso salvar e restaurar chats sem o RAMen?
@@ -633,7 +634,7 @@
 - O RAMen é o mesmo que o Ramen AI?
 - Não. Outros produtos usam nomes parecidos; por exemplo, o AIbase lista um kit diferente, o [Ramen AI](https://www.aibase.com/tool/27294), para classificação de conteúdo de LLM. Esta página trata do RAMen da NEOTECH Inc. em [getramenai.com](https://getramenai.com), a suíte de memória com o app Deskto
 - Não. A NEOTECH Inc. faz o RAMen e diz que o RAMen Desktop é construído sobre o llama.cpp, cuja licença MIT acompanha o programa; o projeto llama.cpp em si é um projeto de código aberto separado.
-- O RAMen Desktop é uma camada proprietária sobre o llama.cpp que salva chats no disco, retoma sessões de agentes em segundos e, pelas medições do fabricante, acelera conversas muito longas em máquinas NVIDIA e Apple silicon. Faz parte de uma assinatura: o plano gratuito não o inclui, e o Pro custa US
+- O RAMen Desktop é uma camada proprietária sobre o llama.cpp que salva chats no disco e, pelas medições do fabricante, retoma sessões de agentes em segundos e acelera conversas muito longas em máquinas NVIDIA e Apple silicon. Faz parte de uma assinatura: o plano gratuito não o inclui, e o Pro custa U
 - [Site e planos do RAMen](https://getramenai.com) — planos, plataformas e perguntas frequentes, verificado em 22 de dezembro de 2026.
 - [Como o RAMen funciona](https://getramenai.com/how-it-works.html) — memória de sessão do Desktop, leitura seletiva, benchmarks do fabricante e limites, verificado em 22 de dezembro de 2026.
 - [Registro de alterações do RAMen](https://getramenai.com/changelog.html) — entrada mais recente de 17 de novembro de 2026, verificado em 22 de dezembro de 2026.
@@ -648,8 +649,8 @@
 - [Análise do LM Studio](/pt/power-local-llm/lm-studio-review) — um app desktop para rodar modelos locais com interface de chat.
 - مراجعة RAMen: ذاكرة جلسات محلية لـ llama.cpp والخطط والخصوصية
 - مراجعة RAMen: ذاكرة ذكاء اصطناعي محلية والأسعار وAPI
-- RAMen حزمة ذاكرة بالاشتراك من شركة NEOTECH Inc. جزؤها المحلي، RAMen Desktop، يشغّل النماذج على حاسوبك عبر نسخته الخاصة proprietary (ذات ترخيص مملوك) من llama.cpp، ويحفظ كل محادثة على القرص لتُفتح من جديد خلال ثوانٍ بعد إعادة التشغيل، وتقول الشركة الصانعة إنه يُبقي المحادثات الطويلة سريعة. يعمل على أ
-- مراجعة RAMen: تطبيق يعتمد llama.cpp يحفظ محادثات الذكاء الاصطناعي المحلية. Pro من $1.99 شهريًا وحدود الخطة المجانية وAPI والخصوصية.
+- RAMen حزمة ذاكرة بالاشتراك من شركة NEOTECH Inc. جزؤها المحلي، RAMen Desktop، يشغّل النماذج على حاسوبك عبر نسخته الخاصة proprietary (ذات ترخيص مملوك) من llama.cpp، ويحفظ كل محادثة على القرص، وتقول الشركة الصانعة إنه يعيد فتحها خلال ثوانٍ بعد إعادة التشغيل ويُبقي المحادثات الطويلة سريعة. يعمل على أجهز
+- مراجعة RAMen: تطبيق يعتمد llama.cpp يحفظ محادثات الذكاء الاصطناعي المحلية. الخطط المدفوعة وحدود الخطة المجانية وAPI والخصوصية.
 - مراجعة RAMen: تطبيق محلي يعتمد llama.cpp يحفظ كل محادثة على القرص وتقول الشركة الصانعة إنه يسرّع المحادثات الطويلة. الخطة المجانية لا تشمل تطبيق سطح المكتب. الأسعار وAPI والخصوصية.
 - من يشغّلون نماذج محلية لمحادثات طويلة أو وكلاء برمجة ويريدون معرفة ما يثبّته RAMen Desktop وكلفته وما يرسله عبر الشبكة، وأي أرقام السرعة صادرة عن الشركة الصانعة نفسها.
 - llama.cpp kv cache حفظ استعادة
@@ -660,7 +661,7 @@
 - يمكنك استخدام أي نموذج GGUF، أو إعادة استخدام نماذج نزّلتها سابقًا بواسطة Ollama أو LM Studio، أو ترك `ramen start` يختار نموذجًا يناسب حاسوبك.
 - تغطي نتائج السرعة التي نشرتها الشركة الصانعة بطاقات NVIDIA وجهاز Mac بمعالج Apple silicon؛ وتحت نحو 16K رمز على أجهزة Mac وبين 21K و42K على بطاقات NVIDIA يُبقي RAMen الانتباه العادي.
 - RAMen حزمة proprietary (ذات ترخيص مملوك) جزؤها المحلي RAMen Desktop يغلّف llama.cpp ليحفظ محادثات الذكاء الاصطناعي المحلية على القرص وتقول الشركة الصانعة إنه يسرّع المحادثات الطويلة؛ ويتطلب Desktop خطة Pro أو Lifetime أو الفترة التجريبية البالغة 14 يومًا.
-- تثبّته بأمر واحد وتشغّله ثم توجّه إليه وكيل البرمجة أو تطبيق المحادثة؛ يتذكر RAMen كل محادثة فلا ينتظر النموذج إعادة قراءتها بعد إعادة التشغيل.
+- تثبّته بأمر واحد وتشغّله ثم توجّه إليه وكيل البرمجة أو تطبيق المحادثة؛ يتذكر RAMen كل محادثة بحسب الشركة الصانعة فلا ينتظر النموذج إعادة قراءتها بعد إعادة التشغيل.
 - الصيانة: آخر تحديث لسجل التغييرات لدى الشركة الصانعة كان في 17 نوفمبر 2026، ونُشر أحدث إصدار من RAMen Desktop، وهو 1.4.2، في 12 نوفمبر 2026، فلا ينطبق تحذير المشروع المتوقف (تم التحقق في 22 ديسمبر 2026).
 - الكلفة: تغطي الخطة المجانية ($0) خدمة الذاكرة عبر الإنترنت فقط؛ أما RAMen Desktop فجزء من Pro ($1.99 شهريًا أو $19 سنويًا، مع فترة تجريبية 14 يومًا تطلب بطاقة) ومن Lifetime ($79، أو $49 لأول 500 مشترٍ).
 - التثبيت: أمر واحد في الطرفية على كل نظام؛ لا يوجد مثبّت بالنقر المزدوج ولا صفحة في متجر تطبيقات.
@@ -716,7 +717,7 @@
 - **من يريدون ذاكرة واحدة عبر Claude وChatGPT والنماذج المحلية** ويقبلون دفع اشتراك مقابل ذلك.
 - **المشترون الحذرون** الذين يريدون تجربة الفترة التجريبية البالغة 14 يومًا قبل الدفع؛ وتطلب التجربة بطاقة، وتقول الشركة الصانعة إنك لا تدفع شيئًا إذا ألغيت قبل انتهائها.
 - **السرعة والجودة.** كل أرقام القياس والادعاء بتطابق الإجابات صادرة عن الشركة الصانعة؛ ولم تُجرِ PromptQuorum اختبارات ولم تجد قياسات مستقلة.
-- **النضج.** ظهرت سبعة إصدارات من Desktop بين 6 و12 نوفمبر 2026 (من 1.0.0 إلى 1.4.2)، وتغيّر نطاق الخطة المجانية والأسعار وشروط الخصوصية خلال ستة أسابيع من الإصدار الأول؛ فتوقّع مزيدًا من التغيير وغيابًا لسجل طويل الأمد عن الاستقرار أو الدعم.
+- **النضج.** ظهرت سبعة إصدارات من Desktop بين 6 و12 نوفمبر 2026 (من 1.0.0 إلى 1.4.2)؛ وغيّرت ملاحظات الإصدارين 1.4.0 (9 نوفمبر) و1.4.1 (11 نوفمبر) نطاق الخطة المجانية، كما تغيّرت الأسعار وشروط الخصوصية خلال ستة أسابيع من الإصدار الأول؛ فتوقّع مزيدًا من التغيير وغيابًا لسجل طويل الأمد عن الاستقرار أو ا
 - **الشيفرة والتدقيق.** لم يُعثر على مستودع مصدر عام لـ Desktop ولا على تدقيق من جهة ثالثة؛ وتمنع اتفاقية الترخيص الهندسة العكسية إلا حيث يسمح القانون.
 - **المتطلبات واستهلاك القرص.** لا تُنشر حدود دنيا للذاكرة العشوائية أو القرص أو إصدارات النظام، ولا تذكر الشركة الصانعة رقمًا لحجم المحادثات المحفوظة.
 - **فحص الترخيص.** يُوصف فحص الترخيص عند بدء التشغيل في سياسة الخصوصية، لكن حركته الدقيقة لم تُفحص، ولا تذكر السياسة المدة التي يعمل فيها Desktop دون نجاح الفحص.
@@ -726,7 +727,7 @@
 - تطبيق سطح مكتب بمحادثة مدمجة ومتصفح نماذج
 - نسخة متفرعة من llama.cpp في ملف واحد مع محادثة وواجهة كتابة مدمجتين
 - [stillwarm](https://github.com/vimalnakrani08/stillwarm)
-- جُرّب على Mac؛ Linux متوقع؛ Windows لم يُجرَّب
+- README: جُرّب على Mac؛ Linux متوقع؛ Windows لم يُجرَّب
 - أداة مساعدة بلغة Python تؤتمت حفظ فتحات llama-server واستعادتها؛ آخر push في 7 يوليو 2026
 - تأكد من السعر والترخيص والمنصات الحالية لكل تطبيق في صفحته الخاصة قبل الاختيار.
 - هل تكفي الخطة المجانية في RAMen لتشغيل النماذج المحلية؟
@@ -737,7 +738,7 @@
 - هل RAMen مفتوح المصدر وهل هو على GitHub؟
 - لم يُعثر على مستودع مصدر عام لـ RAMen Desktop. يستضيف مستودع [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) على GitHub حزم التنزيل وملاحظات الإصدار فقط. أما موصّل RAMen، [ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp)، وإضافات Claude Code، [ramen-plugins](https://github.co
 - تذكر الشركة الصانعة أن الإجابات كانت نفسها كما مع الانتباه الكامل حتى 64K رمز في اختبارات العثور على التفاصيل لديها، مع نموذج واحد، وتقول إن الاستدلال الطويل لم يُقَس بعد. وتشير أيضًا إلى أنه على بطاقة الرسوميات قد تختلف الكلمات التالية في محادثة مستعادة قليلًا عن قراءة جديدة. هذه اختبارات الشركة ال
-- بمجرد وجود نموذج على القرص، يشغّله RAMen Desktop على حاسوبك. وبحسب سياسة الخصوصية، لا يرسل بيانات إلا لفحص الترخيص عند بدء التشغيل بمفتاح، ولتنزيلات النماذج من Hugging Face، وللربط الاختياري بـ RAMen Online أو بنموذج سحابي. ولا تذكر السياسة المدة التي يعمل فيها Desktop دون نجاح فحص الترخيص، لذا اختب
+- بمجرد وجود نموذج على القرص، يشغّله RAMen Desktop على حاسوبك. وبحسب سياسة الخصوصية (سارية منذ 17 نوفمبر 2026)، يرسل بيانات لفحص الترخيص عند بدء التشغيل بمفتاح ولتنزيلات النماذج من Hugging Face، إضافةً إلى عمليات الربط الاختيارية: RAMen Online أو نموذج سحابي بمفتاحك الخاص أو تطبيق مثل Claude Desktop ي
 - كم مساحة قرص تحتاجها المحادثات المحفوظة؟
 - لا تنشر الشركة الصانعة أي رقم. تحتوي المحادثة المحفوظة على ذاكرة عمل النموذج (KV cache) التي تكبر مع طول المحادثة وحجم النموذج. وكمقياس تقريبي فقط، يقدّر ملف README لأداة stillwarm مفتوحة المصدر نحو 4.3 GB لجلسة من 32K رمز مع نموذج 8B؛ وقد تختلف ملفات RAMen نفسها. تُحفظ المحادثات المحفوظة في `~/.con
 - هل أستطيع حفظ المحادثات واستعادتها دون RAMen؟
@@ -745,7 +746,7 @@
 - هل RAMen هو نفسه Ramen AI؟
 - لا. تستخدم منتجات أخرى أسماءً مشابهة؛ فعلى سبيل المثال يُدرج AIbase مجموعة أدوات مختلفة باسم [Ramen AI](https://www.aibase.com/tool/27294) لتصنيف محتوى LLM. تتناول هذه الصفحة RAMen من NEOTECH Inc. على [getramenai.com](https://getramenai.com)، حزمة الذاكرة التي يأتي معها تطبيق Desktop المبني على llam
 - لا. تصنع NEOTECH Inc. برنامج RAMen وتقول إن RAMen Desktop مبني على llama.cpp الذي يُرفق ترخيصه MIT معه؛ أما مشروع llama.cpp نفسه فمشروع مفتوح المصدر مستقل.
-- RAMen Desktop طبقة proprietary فوق llama.cpp تحفظ المحادثات على القرص وتستأنف جلسات الوكلاء خلال ثوانٍ، وبحسب قياسات الشركة الصانعة تسرّع المحادثات الطويلة جدًا على أجهزة NVIDIA وApple silicon. وهو جزء من اشتراك: فالخطة المجانية لا تتضمنه، وتكلّف Pro مبلغ $1.99 شهريًا بعد فترة تجريبية مدتها 14 يومًا
+- RAMen Desktop طبقة proprietary فوق llama.cpp تحفظ المحادثات على القرص، وبحسب قياسات الشركة الصانعة تستأنف جلسات الوكلاء خلال ثوانٍ وتسرّع المحادثات الطويلة جدًا على أجهزة NVIDIA وApple silicon. وهو جزء من اشتراك: فالخطة المجانية لا تتضمنه، وتكلّف Pro مبلغ $1.99 شهريًا بعد فترة تجريبية مدتها 14 يومًا
 - [موقع RAMen وخططه](https://getramenai.com) — الخطط والمنصات والأسئلة الشائعة، تم التحقق في 22 ديسمبر 2026.
 - [كيف يعمل RAMen](https://getramenai.com/how-it-works.html) — ذاكرة جلسات Desktop والقراءة الانتقائية وقياسات الشركة الصانعة وحدودها، تم التحقق في 22 ديسمبر 2026.
 - [سجل تغييرات RAMen](https://getramenai.com/changelog.html) — أحدث إدخال في 17 نوفمبر 2026، تم التحقق في 22 ديسمبر 2026.
@@ -764,8 +765,8 @@
 - [دليل برمجيات النماذج المحلية](/ar/directory) — الكتالوج الكامل لأدوات الذكاء الاصطناعي المحلية.
 - RAMen 评测：面向 llama.cpp 的本地会话记忆、方案与隐私
 - RAMen 评测：本地 AI 记忆、价格、隐私与 API
-- RAMen 是 NEOTECH Inc. 推出的订阅制记忆套件。它的本地部分 RAMen Desktop 通过自带的专有 llama.cpp 构建在你的电脑上运行模型，把每次聊天保存到磁盘，重启后几秒内即可重新打开，并且据厂商称能让长聊天保持流畅。它支持 Apple silicon 的 Mac、Windows 10 和 11 以及 Linux，提供 OpenAI、Anthropic 和 Ollama 风格的本地 API，需要 Pro 或 Lifetime 方案，或 14 天试用；免费方案只覆盖在线记忆服务。本评测说明你要安装什么、要花多少钱、数据去向何处，以及哪些说法仅依据厂商自己的测量。
-- RAMen 评测：基于 llama.cpp 的桌面应用，保存本地 AI 聊天，另有在线记忆服务。Pro 每月 $1.99 起，含免费方案限制、API 与隐私。
+- RAMen 是 NEOTECH Inc. 推出的订阅制记忆套件。它的本地部分 RAMen Desktop 通过自带的专有 llama.cpp 构建在你的电脑上运行模型，把每次聊天保存到磁盘，并且据厂商称，重启后几秒内即可重新打开，长聊天也能保持流畅。它支持 Apple silicon 的 Mac、Windows 10 和 11 以及 Linux，提供 OpenAI、Anthropic 和 Ollama 风格的本地 API，需要 Pro 或 Lifetime 方案，或 14 天试用；免费方案只覆盖在线记忆服务。本评测说明你要安装什么、要花多少钱、数据去向何处，以及哪些说法仅依据厂商自己的测量。
+- RAMen 评测：基于 llama.cpp 的桌面应用，保存本地 AI 聊天，另有在线记忆服务。涵盖安装、付费方案、免费方案限制、API 与隐私。
 - RAMen 评测：基于 llama.cpp 的本地应用，把每次聊天保存到磁盘，据厂商称可加快长聊天。免费方案不含桌面应用。价格、API、隐私。
 - 用本地模型进行长对话或运行编码智能体，想了解 RAMen Desktop 会安装什么、花多少钱、通过网络发送什么，以及哪些速度说法来自厂商自己的读者。
 - **RAMen Desktop 是专有的 llama.cpp 构建，据厂商称会把每次本地聊天保存到磁盘，几秒内即可重新打开；它需要 Pro 或 Lifetime 方案或试用，免费方案不含。** 速度数字均来自厂商，本站未测试。
@@ -774,7 +775,7 @@
 - 你可以使用任意 GGUF 模型，复用已用 Ollama 或 LM Studio 下载的模型，或让 `ramen start` 挑一个适合你电脑的模型。
 - 厂商的速度结果涵盖 NVIDIA 显卡和一台 Apple silicon Mac；在 Mac 上低于约 16K token、在 NVIDIA 显卡上低于 21K 到 42K 时，RAMen 保持常规注意力。
 - RAMen 是专有套件，其本地部分 RAMen Desktop 封装 llama.cpp，把本地 AI 聊天保存到磁盘，据厂商称可加快长对话；Desktop 需要 Pro 或 Lifetime 方案，或 14 天试用。
-- 你用一行命令安装、启动，再把编码智能体或聊天应用指向它；RAMen 会记住每次对话，重启后模型无需重新读取。
+- 你用一行命令安装、启动，再把编码智能体或聊天应用指向它；据厂商称，RAMen 会记住每次对话，重启后模型无需重新读取。
 - 维护情况：厂商的更新日志最后更新于 2026 年 11 月 17 日，RAMen Desktop 的最新构建 1.4.2 发布于 2026 年 11 月 12 日，因此不适用项目停滞警告（2026 年 12 月 22 日核查）。
 - 费用：免费方案（$0）只覆盖在线记忆服务；RAMen Desktop 包含在 Pro（每月 $1.99 或每年 $19，附需要绑卡的 14 天试用）和 Lifetime（$79，前 500 位买家 $49）中。
 - 安装：所有系统都通过终端一行命令安装；没有双击安装包，也没有应用商店页面。
@@ -787,7 +788,7 @@
 - 同一条命令；`nvidia-smi` 可用时安装 NVIDIA 版，否则为 CPU 版
 - 没有面向普通用户的应用；仅提供 [Android 和 iPhone](https://getramenai.com/developers.html) 开发者套件
 - [RAMen 隐私政策](https://getramenai.com/privacy.html)；[许可协议](https://getramenai.com/terms.html)；[退款政策](https://getramenai.com/refunds.html)
-- 核查的版本：1.4.2（2026 年 11 月 12 日），核查于 2026 年 12 月 22 日。需要终端：安装后，如果你没有模型，`ramen start` 会下载一个并让 RAMen 在后台运行。安装程序会把 `~/.ramen/bin` 加入 shell 的 PATH，并把保存的聊天放在 `~/.context-engine`；安装程序自己的说明称，`rm -rf ~/.ramen` 可删除该程序。
+- 核查的版本：1.4.2（2026 年 11 月 12 日），核查于 2026 年 12 月 22 日。需要终端：安装后，如果你没有模型，`ramen start` 会下载一个并让 RAMen 在后台运行。安装程序会把 `~/.ramen/bin` 加入 shell 的 PATH，并把保存的聊天放在 `~/.context-engine`；安装程序自己的说明称，`rm -rf ~/.ramen` 可删除该程序。把脚本直接通过管道交给 shell 会执行来自互联网的代码，请先阅读该脚本。
 - **厂商没有给出最低内存、磁盘或系统版本；其公布的测试运行在 16 GB 的 Mac mini M2 Pro、RTX A6000、RTX 4090 和 NVIDIA L4 上。**
 - Windows 10 和 11，64 位；有 CPU 版，检测到 NVIDIA GPU 时使用 NVIDIA（CUDA）版
 - x64（CPU、NVIDIA，以及通过 `RAMEN_VULKAN=1` 面向 AMD 和 Intel Arc 显卡的 Vulkan 预览版）和 ARM64（CPU，自 1.4.2 起另有面向 DGX Spark 和 Jetson 的 CUDA 版）
@@ -824,7 +825,7 @@
 - **希望在 Claude、ChatGPT 和本地模型之间共用一份记忆的人：**并且愿意为此订阅。
 - **谨慎的买家：**想在付费之前先试用 14 天；试用需要绑卡，厂商称在结束前取消不会扣费。
 - **速度与质量。**所有基准测试数据以及回答完全一致的说法都来自厂商；PromptQuorum 没有做任何测试，也没有找到独立测量。
-- **成熟度。**2026 年 11 月 6 日至 12 日间发布了七个 Desktop 版本（1.0.0 到 1.4.2），免费方案范围、价格和隐私条款在首个版本发布后六周内都有变动，因此预计还会有变化，也没有关于稳定性或支持的长期记录。
+- **成熟度。**2026 年 11 月 6 日至 12 日间发布了七个 Desktop 版本（1.0.0 到 1.4.2），1.4.0（11 月 9 日）和 1.4.1（11 月 11 日）的发布说明改变了免费方案的范围，价格和隐私条款也在首个版本发布后六周内有变动，因此预计还会有变化，也没有关于稳定性或支持的长期记录。
 - **源代码与审计。**没有找到 Desktop 的公开源代码仓库，也没有找到第三方审计；许可协议禁止逆向工程，法律允许的情形除外。
 - **系统要求与磁盘占用。**没有公布最低内存、磁盘或系统版本，厂商也没有给出保存的聊天占用多大空间。
 - **许可证检查。**隐私政策描述了启动时的许可证检查，但其具体流量未经检查，政策也没有说明 Desktop 在检查未成功时能运行多久。
@@ -832,7 +833,7 @@
 - [LM Studio](/zh/power-local-llm/lm-studio-review)
 - 单文件的 llama.cpp 分支，内置聊天和写作界面
 - [stillwarm](https://github.com/vimalnakrani08/stillwarm)
-- 已在 Mac 上测试；预计支持 Linux；Windows 未测试
+- README：已在 Mac 上测试；预计支持 Linux；Windows 未测试
 - 自动化 llama-server 槽位保存与恢复的 Python 辅助工具；最后一次 push 在 2026 年 7 月 7 日
 - 选择之前，请在各应用自己的页面上确认其当前的价格、许可证和平台。
 - 不够。据厂商的许可协议及其 2026 年 11 月 11 日的 1.4.1 发布说明，RAMen Desktop 包含在 Pro、Lifetime 和 14 天试用中，Free 密钥只覆盖你的 AI 应用里的在线记忆和聊天保存功能。Free 方案包含 50 条笔记、3 条必知事实、2 个已连接应用，以及每月 3 次 Endless 聊天保存。
@@ -840,13 +841,13 @@
 - 有，是本地 API。RAMen Desktop 在你的电脑上提供 OpenAI、Anthropic Messages 和 Ollama 风格的 API，默认地址为 `http://127.0.0.1:8090/v1`，`ramen connect` 会配置 Cline、Continue、Aider、OpenCode 和 Open WebUI。1.4.1 说明补充了每人一个密钥的团队服务器模式，厂商称它随 RAMen 商业许可提供。
 - 没有找到 RAMen Desktop 的公开源代码仓库。GitHub 上的 [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) 仓库只托管下载包和发布说明。RAMen 连接器 [ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp) 和 Claude Code 插件 [ramen-plugins](https://github.com/MatthewLeibel/ramen-plugins) 是单独的仓库，所列许可证为 MIT；Desktop 基于 llama.
 - 厂商称，在其一个模型的细节查找测试中，直到 64K token 的回答都与完整注意力相同，并称长推理尚未测量。它还指出，在显卡上，恢复后聊天的后续词可能与重新读取略有不同。这些是厂商的测试，未经独立核实。
-- 模型一旦在磁盘上，RAMen Desktop 就在你的电脑上运行它。据隐私政策，它只在以下情况发送数据：使用密钥时启动时的许可证检查、从 Hugging Face 下载模型，以及可选地关联 RAMen Online 或云模型。政策没有说明 Desktop 在许可证检查未成功时能运行多久，因此在依赖离线使用之前请先自己测试。
+- 模型一旦在磁盘上，RAMen Desktop 就在你的电脑上运行它。据隐私政策（2026 年 11 月 17 日生效），它会为使用密钥时启动时的许可证检查和从 Hugging Face 下载模型发送数据，另外还有可选的关联：RAMen Online、使用你自己密钥的云模型，或像 Claude Desktop 这样通过 `ramen mcp` 读取答案的应用。政策称不会发送其他内容，PromptQuorum 未对此做过测试。政策没有说明 Desktop 在许可证检查未成功时能运行多久，因此在依赖离线使用之前请先自己测试。
 - 厂商没有公布任何数字。保存的聊天包含模型的工作记忆（KV cache），它随聊天长度和模型大小增长。仅作量级参考，开源工具 stillwarm 的 README 估计，8B 模型处理一次 32K token 的会话约需 4.3 GB；RAMen 自己的文件可能不同。保存的聊天位于 `~/.context-engine`。
 - 可以，手动完成。llama.cpp 的 llama-server 可以用 `--slot-save-path` 和它的 slots API 保存并恢复某个槽位的 KV cache，正如一篇[社区教程](https://github.com/ggml-org/llama.cpp/discussions/13606)所示；stillwarm 仅为 llama-server 自动化了这一过程，其 README 称 Ollama 和 LM Studio 没有槽位端点。RAMen 的卖点是对每次聊天自动完成这件事。
 - RAMen 和 Ramen AI 是同一个东西吗？
 - 不是。其他产品使用相近的名字；例如，AIbase 列出了另一个用于 LLM 内容分类的 [Ramen AI](https://www.aibase.com/tool/27294) 工具包。本页讨论的是 [getramenai.com](https://getramenai.com) 上 NEOTECH Inc. 的 RAMen，即带有基于 llama.cpp 的 Desktop 应用的记忆套件。
 - 不是。RAMen 由 NEOTECH Inc. 制作，该公司称 RAMen Desktop 基于 llama.cpp，并随附其 MIT 许可证；llama.cpp 项目本身是一个独立的开源项目。
-- RAMen Desktop 是 llama.cpp 之上的专有层，把聊天保存到磁盘，几秒内恢复智能体会话，并且据厂商的测量，能加快 NVIDIA 和 Apple silicon 机器上的超长对话。它属于订阅制：免费方案不含它，Pro 在需要绑卡的 14 天试用后为每月 $1.99。另一方面，Desktop 没有公开源代码仓库，其方案和条款在首个版本发布后六周内多次变动，付费使用会在启动时联系许可证服务器，而且所有性能数字都来自厂商自己。它适合运行长本地聊天或编码智能体、并愿意在试用后订阅的人；需要经过审计的隐私保障、经过验证的速度说法或免费本地工具的人，应先比较 llama.cpp 的槽位保存
+- RAMen Desktop 是 llama.cpp 之上的专有层，把聊天保存到磁盘，并且据厂商的测量，几秒内即可恢复智能体会话，还能加快 NVIDIA 和 Apple silicon 机器上的超长对话。它属于订阅制：免费方案不含它，Pro 在需要绑卡的 14 天试用后为每月 $1.99。另一方面，Desktop 没有公开源代码仓库，其方案和条款在首个版本发布后多次变动（发布说明：1.4.0 为 2026 年 11 月 9 日，1.4.1 为 11 月 11 日），付费使用会在启动时联系许可证服务器，而且所有性能数字都来自厂商自己。它适合运行长本地聊天或编码智能体、并愿意在试用后订阅的人；需要经
 - [RAMen 网站与方案](https://getramenai.com) — 方案、平台和常见问题，核查于 2026 年 12 月 22 日。
 - [RAMen 的工作原理](https://getramenai.com/how-it-works.html) — Desktop 会话记忆、选择性读取、厂商基准测试与限制，核查于 2026 年 12 月 22 日。
 - [RAMen 更新日志](https://getramenai.com/changelog.html) — 最新条目为 2026 年 11 月 17 日，核查于 2026 年 12 月 22 日。
@@ -861,8 +862,8 @@
 - [LM Studio 评测](/zh/power-local-llm/lm-studio-review) — 带聊天界面、用于运行本地模型的桌面应用。
 - RAMen 리뷰: llama.cpp용 로컬 세션 메모리, 플랜, 개인정보
 - RAMen 리뷰: 로컬 AI 메모리, 가격, 개인정보, API
-- RAMen은 NEOTECH Inc.가 내놓은 구독형 메모리 제품군입니다. 로컬 부분인 RAMen Desktop은 자체 독점 llama.cpp 빌드로 내 컴퓨터에서 모델을 실행하고, 모든 채팅을 디스크에 저장해 재시작 후에도 몇 초 만에 다시 열며, 개발사에 따르면 긴 채팅도 빠르게 유지합니다. Apple silicon Mac, Windows 10과 11, Linux에서 동작하고, OpenAI, Anthropic, Ollama 방식의 로컬 API를 제공하며, Pro 또는 Lifetime 플랜이나 14일 체험이 필요합니다. 무료 플랜은
-- RAMen 리뷰: 로컬 AI 채팅을 저장하는 llama.cpp 기반 데스크톱 앱과 온라인 메모리 서비스. Pro는 월 $1.99부터, 무료 플랜 제한, API, 개인정보를 정리했습니다.
+- RAMen은 NEOTECH Inc.가 내놓은 구독형 메모리 제품군입니다. 로컬 부분인 RAMen Desktop은 자체 독점 llama.cpp 빌드로 내 컴퓨터에서 모델을 실행하고, 모든 채팅을 디스크에 저장하며, 개발사에 따르면 재시작 후에도 몇 초 만에 다시 열고 긴 채팅도 빠르게 유지합니다. Apple silicon Mac, Windows 10과 11, Linux에서 동작하고, OpenAI, Anthropic, Ollama 방식의 로컬 API를 제공하며, Pro 또는 Lifetime 플랜이나 14일 체험이 필요합니다. 무료 플랜
+- RAMen 리뷰: 로컬 AI 채팅을 저장하는 llama.cpp 기반 데스크톱 앱과 온라인 메모리 서비스. 유료 플랜, 무료 플랜 제한, API, 개인정보를 정리했습니다.
 - RAMen 리뷰: 모든 채팅을 디스크에 저장하고 개발사에 따르면 긴 채팅을 빠르게 하는 로컬 llama.cpp 앱. 무료 플랜에는 데스크톱 앱이 없습니다. 가격, API, 개인정보.
 - 긴 대화나 코딩 에이전트에 로컬 모델을 쓰면서 RAMen Desktop이 무엇을 설치하고, 비용이 얼마이며, 네트워크로 무엇을 보내는지, 그리고 어떤 속도 주장이 개발사 자체의 것인지 알고 싶은 분.
 - **RAMen Desktop은 개발사에 따르면 각 로컬 채팅을 디스크에 저장해 몇 초 만에 다시 여는 독점 llama.cpp 빌드로, 무료 플랜이 아니라 Pro 또는 Lifetime 플랜이나 체험이 필요합니다.** 속도 수치는 개발사 자체 것이며 여기서는 검증하지 않았습니다.
@@ -872,7 +873,7 @@
 - 어떤 GGUF 모델이든 쓸 수 있고, Ollama나 LM Studio로 이미 내려받은 모델을 재사용하거나, `ramen start`가 컴퓨터에 맞는 모델을 고르게 할 수도 있습니다.
 - 개발사의 속도 결과는 NVIDIA 카드와 Apple silicon Mac을 대상으로 하며, Mac에서 약 16K 토큰, NVIDIA 카드에서 21K~42K 토큰 아래에서는 RAMen이 일반 어텐션을 유지합니다.
 - RAMen은 독점 제품군이며, 로컬 부분인 RAMen Desktop은 llama.cpp를 감싸 로컬 AI 채팅을 디스크에 저장하고 개발사에 따르면 긴 대화를 빠르게 합니다. Desktop에는 Pro 또는 Lifetime 플랜이나 14일 체험이 필요합니다.
-- 한 줄 명령으로 설치해 실행한 뒤 코딩 에이전트나 채팅 앱을 연결합니다. RAMen이 각 대화를 기억하므로 재시작 후 모델이 대화를 다시 읽을 때까지 기다릴 필요가 없습니다.
+- 한 줄 명령으로 설치해 실행한 뒤 코딩 에이전트나 채팅 앱을 연결합니다. 개발사에 따르면 RAMen이 각 대화를 기억하므로 재시작 후 모델이 대화를 다시 읽을 때까지 기다릴 필요가 없습니다.
 - 유지보수: 개발사의 변경 기록은 2026년 11월 17일에 마지막으로 업데이트되었고, RAMen Desktop의 최신 빌드 1.4.2는 2026년 11월 12일에 공개되어 방치된 프로젝트 경고는 해당하지 않습니다(2026년 12월 22일 확인).
 - 비용: 무료 플랜($0)은 온라인 메모리 서비스만 해당합니다. RAMen Desktop은 Pro(월 $1.99 또는 연 $19, 카드가 필요한 14일 체험 포함)와 Lifetime($79, 처음 500명은 $49)에 포함됩니다.
 - 설치: 모든 시스템에서 터미널 한 줄 명령어를 사용합니다. 더블클릭 설치 프로그램도, 앱 스토어 등록도 없습니다.
@@ -886,7 +887,7 @@
 - [GitHub의 RAMen 릴리스](https://github.com/MatthewLeibel/ramen-releases/releases/latest), .sha256 체크섬이 있는 .tar.gz 또는 .zip
 - 일반 사용자용 앱은 없음. [Android와 iPhone](https://getramenai.com/developers.html)용 개발자 키트만 제공
 - [RAMen 개인정보 처리방침](https://getramenai.com/privacy.html), [라이선스 계약](https://getramenai.com/terms.html), [환불 정책](https://getramenai.com/refunds.html)
-- 확인한 버전: 1.4.2(2026년 11월 12일), 2026년 12월 22일 확인. 터미널이 필요합니다. 설치 후 `ramen start`는 모델이 없으면 내려받고 RAMen을 백그라운드에서 실행합니다. 설치 프로그램은 셸 PATH에 `~/.ramen/bin`을 추가하고 저장된 채팅을 `~/.context-engine`에 보관하며, 설치 프로그램 자체 안내에 따르면 `rm -rf ~/.ramen`으로 프로그램을 제거할 수 있습니다.
+- 확인한 버전: 1.4.2(2026년 11월 12일), 2026년 12월 22일 확인. 터미널이 필요합니다. 설치 후 `ramen start`는 모델이 없으면 내려받고 RAMen을 백그라운드에서 실행합니다. 설치 프로그램은 셸 PATH에 `~/.ramen/bin`을 추가하고 저장된 채팅을 `~/.context-engine`에 보관하며, 설치 프로그램 자체 안내에 따르면 `rm -rf ~/.ramen`으로 프로그램을 제거할 수 있습니다. 스크립트를 셸에 바로 파이프로 넘기면 인터넷의 코드를 실행하게 되므로, 먼저 스크립트를 읽어 보세요
 - **개발사는 최소 RAM, 디스크, OS 버전을 밝히지 않았으며, 공개된 테스트는 16 GB Mac mini M2 Pro, RTX A6000, RTX 4090, NVIDIA L4에서 실행되었습니다.**
 - Apple silicon(M1 이상)만 지원하며 설치 프로그램은 Intel Mac을 거부합니다
 - Windows 10과 11 64비트. CPU 빌드가 있고 NVIDIA GPU가 감지되면 NVIDIA(CUDA) 빌드를 사용합니다
@@ -924,7 +925,7 @@
 - **Claude, ChatGPT, 로컬 모델에 걸쳐 하나의 메모리를 원하는 분**: 그것을 위해 구독을 받아들일 수 있는 분.
 - **신중한 구매자**: 결제 전에 14일 체험을 써 보고 싶은 분. 체험에는 카드가 필요하며 개발사에 따르면 끝나기 전에 취소하면 아무것도 내지 않습니다.
 - **속도와 품질.** 모든 벤치마크 수치와 동일한 답변이라는 주장은 개발사에서 나온 것이며, PromptQuorum은 테스트를 하지 않았고 독립적인 측정도 찾지 못했습니다.
-- **성숙도.** 2026년 11월 6일부터 12일 사이에 Desktop 릴리스가 일곱 번(1.0.0~1.4.2) 나왔고, 무료 플랜 범위, 가격, 개인정보 약관이 첫 릴리스 후 6주 안에 바뀌었으므로 앞으로도 변경을 예상해야 하며 안정성이나 지원에 대한 장기 기록은 없습니다.
+- **성숙도.** 2026년 11월 6일부터 12일 사이에 Desktop 릴리스가 일곱 번(1.0.0~1.4.2) 나왔고, 1.4.0(11월 9일)과 1.4.1(11월 11일)의 릴리스 노트가 무료 플랜 범위를 바꿨으며 가격과 개인정보 약관도 첫 릴리스 후 6주 안에 바뀌었으므로 앞으로도 변경을 예상해야 하며 안정성이나 지원에 대한 장기 기록은 없습니다.
 - **소스와 감사.** Desktop의 공개 소스 저장소도 제3자 감사도 찾지 못했습니다. 라이선스 계약은 법이 허용하는 경우를 제외하고 리버스 엔지니어링을 금지합니다.
 - **요구 사항과 디스크 사용량.** 최소 RAM, 디스크, OS 버전은 공개되지 않았고, 저장된 채팅의 크기에 대해서도 개발사는 수치를 제시하지 않습니다.
 - **라이선스 확인.** 시작 시 라이선스 확인은 개인정보 처리방침에 설명되어 있지만 정확한 트래픽은 검사하지 않았고, 확인에 성공하지 못한 채 Desktop이 얼마나 오래 동작하는지는 처리방침에 나와 있지 않습니다.
@@ -932,7 +933,7 @@
 - [LM Studio](/ko/power-local-llm/lm-studio-review)
 - 채팅과 글쓰기 인터페이스가 내장된 단일 파일 llama.cpp 포크
 - [stillwarm](https://github.com/vimalnakrani08/stillwarm)
-- Mac에서 테스트, Linux 예상, Windows 미테스트
+- README: Mac에서 테스트, Linux 예상, Windows 미테스트
 - llama-server 슬롯 저장과 복원을 자동화하는 Python 도우미. 마지막 push는 2026년 7월 7일
 - 선택하기 전에 각 앱의 현재 가격, 라이선스, 플랫폼을 해당 앱 페이지에서 확인하세요.
 - RAMen 무료 플랜으로 로컬 모델을 실행할 수 있나요?
@@ -942,7 +943,7 @@
 - RAMen은 오픈소스인가요? GitHub에 있나요?
 - RAMen Desktop의 공개 소스 저장소는 찾지 못했습니다. GitHub의 [ramen-releases](https://github.com/MatthewLeibel/ramen-releases) 저장소에는 다운로드 패키지와 릴리스 노트만 있습니다. RAMen 커넥터 [ramen-mcp](https://github.com/MatthewLeibel/ramen-mcp)와 Claude Code 플러그인 [ramen-plugins](https://github.com/MatthewLeibel/ramen-plugins)는 별도 저장소이며 표시
 - 개발사는 한 모델로 한 세부 정보 찾기 테스트에서 64K 토큰까지 완전한 어텐션과 같은 답변이 나왔다고 보고하며, 긴 추론은 아직 측정하지 않았다고 말합니다. 또한 그래픽 카드에서는 복원한 채팅의 다음 단어가 새로 읽을 때와 약간 다를 수 있다고 밝힙니다. 이는 개발사의 테스트이며 독립적으로 확인되지 않았습니다.
-- 모델이 디스크에 있으면 RAMen Desktop은 내 컴퓨터에서 그것을 실행합니다. 개인정보 처리방침에 따르면 키를 쓸 때 시작 시 라이선스 확인, Hugging Face에서 모델 다운로드, RAMen Online이나 클라우드 모델과의 선택적 연결에서만 데이터를 보냅니다. 라이선스 확인에 성공하지 못한 채 Desktop이 얼마나 오래 동작하는지는 처리방침에 나와 있지 않으므로, 의존하기 전에 오프라인 사용을 직접 시험해 보세요.
+- 모델이 디스크에 있으면 RAMen Desktop은 내 컴퓨터에서 그것을 실행합니다. 개인정보 처리방침(2026년 11월 17일 시행)에 따르면 키를 쓸 때 시작 시 라이선스 확인과 Hugging Face에서 모델 다운로드를 위해 데이터를 보내며, 선택적 연결로는 RAMen Online, 내 키를 쓰는 클라우드 모델, `ramen mcp`로 답변을 읽는 Claude Desktop 같은 앱이 있습니다. 처리방침은 그 밖에는 보내지 않는다고 밝히지만 PromptQuorum은 이를 시험하지 않았습니다. 라이선스 확인에 성공하지 못한 채 D
 - 저장된 채팅에는 디스크 공간이 얼마나 필요한가요?
 - 개발사는 수치를 공개하지 않습니다. 저장된 채팅에는 채팅 길이와 모델 크기에 따라 커지는 모델의 작업 메모리(KV 캐시)가 들어 있습니다. 규모를 가늠하는 용도로만, 오픈소스 도구 stillwarm의 README는 8B 모델로 32K 토큰 세션에 약 4.3 GB를 예상합니다. RAMen 자체 파일은 다를 수 있습니다. 저장된 채팅은 `~/.context-engine`에 있습니다.
 - RAMen 없이 채팅을 저장하고 복원할 수 있나요?
@@ -950,7 +951,7 @@
 - 아니요. 비슷한 이름의 제품도 있습니다. 예를 들어 AIbase는 LLM 콘텐츠 분류용의 다른 [Ramen AI](https://www.aibase.com/tool/27294) 툴킷을 소개합니다. 이 페이지는 [getramenai.com](https://getramenai.com)의 NEOTECH Inc. RAMen, 즉 llama.cpp 기반 Desktop 앱이 있는 메모리 제품군을 다룹니다.
 - RAMen은 llama.cpp 팀이 만들었나요?
 - 아니요. RAMen은 NEOTECH Inc.가 만들며, RAMen Desktop이 llama.cpp를 기반으로 하고 llama.cpp의 MIT 라이선스가 함께 제공된다고 밝힙니다. llama.cpp 프로젝트 자체는 별개의 오픈소스 프로젝트입니다.
-- RAMen Desktop은 llama.cpp 위에 얹은 독점 계층으로, 채팅을 디스크에 저장하고 에이전트 세션을 몇 초 만에 재개하며, 개발사의 측정에 따르면 NVIDIA와 Apple silicon 기기에서 아주 긴 대화를 빠르게 합니다. 구독의 일부로, 무료 플랜에는 포함되지 않고 Pro는 카드가 필요한 14일 체험 뒤 월 $1.99입니다. 반면 Desktop의 공개 소스 저장소가 없고, 플랜과 약관이 첫 릴리스 후 6주 안에 여러 차례 바뀌었으며, 유료 사용 시 시작할 때 라이선스 서버에 접속하고, 모든 성능 수치가 개발사 자체
+- RAMen Desktop은 llama.cpp 위에 얹은 독점 계층으로, 채팅을 디스크에 저장하고, 개발사의 측정에 따르면 에이전트 세션을 몇 초 만에 재개하며 NVIDIA와 Apple silicon 기기에서 아주 긴 대화를 빠르게 합니다. 구독의 일부로, 무료 플랜에는 포함되지 않고 Pro는 카드가 필요한 14일 체험 뒤 월 $1.99입니다. 반면 Desktop의 공개 소스 저장소가 없고, 플랜과 약관이 첫 릴리스 후 여러 차례 바뀌었으며(릴리스 노트 1.4.0은 2026년 11월 9일, 1.4.1은 11월 11일), 유료 사용 시
 - [RAMen 웹사이트와 플랜](https://getramenai.com) — 플랜, 플랫폼, FAQ, 2026년 12월 22일 확인.
 - [RAMen 작동 방식](https://getramenai.com/how-it-works.html) — Desktop 세션 메모리, 선택적 읽기, 개발사 벤치마크와 한계, 2026년 12월 22일 확인.
 - [RAMen 변경 기록](https://getramenai.com/changelog.html) — 최신 항목은 2026년 11월 17일, 2026년 12월 22일 확인.

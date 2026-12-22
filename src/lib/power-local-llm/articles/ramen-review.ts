@@ -19,8 +19,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/ramen-review-hero-en.webp",
     "title": "RAMen Review: Local llama.cpp Session Memory, Plans and Privacy",
     "seoTitle": "RAMen Software Review: Local AI Memory, Pricing and API",
-    "intro": "RAMen is a subscription memory suite from NEOTECH Inc. Its local part, RAMen Desktop, runs models on your computer through its own proprietary build of llama.cpp, saves every chat to disk so it reopens in seconds after a restart and, the maker says, keeps long chats fast. It runs on Apple-silicon Macs, Windows 10 and 11 and Linux, offers OpenAI-, Anthropic- and Ollama-style local APIs, and needs a Pro or Lifetime plan or the 14-day trial; the free plan covers only the online memory service. This review covers what you install, what it costs, where your data goes and which claims rest only on the maker's own measurements.",
-    "metaDescription": "RAMen review: llama.cpp desktop app that saves local AI chats, plus an online memory service. Pro from $1.99/month, free-plan limits, API, privacy.",
+    "intro": "RAMen is a subscription memory suite from NEOTECH Inc. Its local part, RAMen Desktop, runs models on your computer through its own proprietary build of llama.cpp, saves every chat to disk and, the maker says, reopens it in seconds after a restart and keeps long chats fast. It runs on Apple-silicon Macs, Windows 10 and 11 and Linux, offers OpenAI-, Anthropic- and Ollama-style local APIs, and needs a Pro or Lifetime plan or the 14-day trial; the free plan covers only the online memory service. This review covers what you install, what it costs, where your data goes and which claims rest only on the maker's own measurements.",
+    "metaDescription": "RAMen review: llama.cpp desktop app that saves local AI chats, plus an online memory service. Install, paid plans, free-plan limits, API, privacy.",
     "twitterDescription": "RAMen review: a local llama.cpp app that saves every chat to disk and, the maker says, speeds up long chats. The free plan excludes the desktop app. Pricing, API, privacy.",
     "audience": "People who run local models for long chats or coding agents and want to know what RAMen Desktop installs, costs and sends over the network, and which speed claims are the maker's own.",
     "readTime": "7 min read",
@@ -135,7 +135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "You install one command, start it and point your coding agent or chat app at it; RAMen remembers each conversation so you do not wait for the model to re-read it after a restart."
+            "text": "You install one command, start it and point your coding agent or chat app at it; RAMen remembers each conversation, according to the maker, so you do not wait for the model to re-read it after a restart."
           }
         ],
         "items": [
@@ -200,7 +200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "How to get it": "[RAMen privacy policy](https://getramenai.com/privacy.html); [License agreement](https://getramenai.com/terms.html); [Refund policy](https://getramenai.com/refunds.html)"
           }
         ],
-        "note": "Version reviewed: 1.4.2 (12 November 2026), checked 22 December 2026. A terminal is required: after the install, `ramen start` downloads a model if you have none and starts RAMen in the background. The installer adds `~/.ramen/bin` to your shell PATH and keeps saved chats in `~/.context-engine`; the installer's own note says `rm -rf ~/.ramen` removes the program."
+        "note": "Version reviewed: 1.4.2 (12 November 2026), checked 22 December 2026. A terminal is required: after the install, `ramen start` downloads a model if you have none and starts RAMen in the background. The installer adds `~/.ramen/bin` to your shell PATH and keeps saved chats in `~/.context-engine`; the installer's own note says `rm -rf ~/.ramen` removes the program. Piping a script into your shell runs code from the internet; read the script first."
       },
       "requirements": {
         "id": "requirements",
@@ -358,7 +358,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What We Could Not Verify",
         "items": [
           "**Speed and quality.** All benchmark numbers and the claim of identical answers come from the maker; PromptQuorum ran no tests and found no independent measurements.",
-          "**Maturity.** Seven Desktop releases appeared between 6 and 12 November 2026 (1.0.0 to 1.4.2), and the free-plan scope, prices and privacy terms changed within six weeks of the first release, so expect further change and no long-term record on stability or support.",
+          "**Maturity.** Seven Desktop releases appeared between 6 and 12 November 2026 (1.0.0 to 1.4.2), and the release notes of 1.4.0 (9 November) and 1.4.1 (11 November) changed the free-plan scope, while prices and privacy terms also changed within six weeks of the first release, so expect further change and no long-term record on stability or support.",
           "**Source and audit.** No public source repository for Desktop and no third-party audit were found; the license agreement forbids reverse engineering except where the law allows it.",
           "**Requirements and disk use.** No minimum RAM, disk or OS versions are published, and the maker gives no figure for the size of saved chats.",
           "**License check.** The start-up license check was described in the privacy policy, but its exact traffic was not examined, and the policy does not say how long Desktop runs without a successful check."
@@ -401,7 +401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "App": "[stillwarm](https://github.com/vimalnakrani08/stillwarm)",
-            "Platforms": "Mac tested; Linux expected; Windows untested",
+            "Platforms": "README: Mac tested; Linux expected; Windows untested",
             "Price / license": "Free / MIT",
             "Key difference": "Python helper that automates llama-server slot save and restore; last push 7 July 2026"
           }
@@ -434,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Does RAMen work offline?",
-            "a": "Once a model is on disk, RAMen Desktop runs it on your computer. Per the privacy policy it sends data only for the license check at start-up with a key, model downloads from Hugging Face, and optional links to RAMen Online or a cloud model. The policy does not say how long Desktop runs without a successful license check, so test your offline use before relying on it."
+            "a": "Once a model is on disk, RAMen Desktop runs it on your computer. Per the privacy policy (effective 17 November 2026) it sends data for the license check at start-up with a key and for model downloads from Hugging Face, plus optional links: RAMen Online, a cloud model with your own key, or an app such as Claude Desktop that reads answers through `ramen mcp`. The policy says nothing else is sent; PromptQuorum did not test that. It does not say how long Desktop runs without a successful license check, so test your offline use before relying on it."
           },
           {
             "q": "How much disk space do saved chats need?",
@@ -457,7 +457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "RAMen Desktop is a proprietary layer on llama.cpp that saves chats to disk, resumes agent sessions in seconds and, by the maker's measurements, speeds up very long conversations on NVIDIA and Apple-silicon machines. It is part of a subscription: the free plan does not include it, and Pro costs $1.99 per month after a 14-day trial that takes a card. Against that, it has no public source repository for Desktop, its plans and terms changed repeatedly within six weeks of the first release, paid use contacts a license server at start-up, and every performance figure is the maker's own. It suits people who run long local chats or coding agents and accept a subscription after a trial; anyone who needs audited privacy, verified speed claims or a free local tool should compare llama.cpp slot saving, Ollama and KoboldCpp first."
+        "content": "RAMen Desktop is a proprietary layer on llama.cpp that saves chats to disk and, by the maker's measurements, resumes agent sessions in seconds and speeds up very long conversations on NVIDIA and Apple-silicon machines. It is part of a subscription: the free plan does not include it, and Pro costs $1.99 per month after a 14-day trial that takes a card. Against that, it has no public source repository for Desktop, its plans and terms changed repeatedly after the first release (release notes 1.4.0 on 9 November and 1.4.1 on 11 November 2026), paid use contacts a license server at start-up, and every performance figure is the maker's own. It suits people who run long local chats or coding agents and accept a subscription after a trial; anyone who needs audited privacy, verified speed claims or a free local tool should compare llama.cpp slot saving, Ollama and KoboldCpp first."
       },
       "sources": {
         "id": "sources",
@@ -571,8 +571,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/ramen-review-hero-de.webp",
     "title": "RAMen im Test: lokaler llama.cpp-Sitzungsspeicher, Tarife und Datenschutz",
     "seoTitle": "RAMen im Test: lokales KI-Gedächtnis, Preise und API",
-    "intro": "RAMen ist eine Gedächtnis-Suite auf Abo-Basis von NEOTECH Inc. Der lokale Teil, RAMen Desktop, führt Modelle über einen eigenen, proprietären llama.cpp-Build auf Ihrem Rechner aus, speichert jeden Chat auf der Festplatte, sodass er nach einem Neustart in Sekunden wieder bereitsteht, und hält lange Chats laut Hersteller schnell. Die Software läuft auf Macs mit Apple Silicon, unter Windows 10 und 11 sowie unter Linux, bietet lokale APIs im Stil von OpenAI, Anthropic und Ollama und erfordert einen Pro- oder Lifetime-Tarif oder die 14-tägige Testphase; der kostenlose Tarif deckt nur den Online-Gedächtnisdienst ab. Dieser Test behandelt, was Sie installieren, was es kostet, wohin Ihre Daten gehen und welche Angaben allein auf den eigenen Messungen des Herstellers beruhen.",
-    "metaDescription": "RAMen im Test: llama.cpp-Desktop-App, die lokale KI-Chats speichert, plus Online-Gedächtnisdienst. Pro ab 1,99 $/Monat, Free-Grenzen, API, Datenschutz.",
+    "intro": "RAMen ist eine Gedächtnis-Suite auf Abo-Basis von NEOTECH Inc. Der lokale Teil, RAMen Desktop, führt Modelle über einen eigenen, proprietären llama.cpp-Build auf Ihrem Rechner aus, speichert jeden Chat auf der Festplatte und stellt ihn laut Hersteller nach einem Neustart in Sekunden wieder bereit und hält lange Chats schnell. Die Software läuft auf Macs mit Apple Silicon, unter Windows 10 und 11 sowie unter Linux, bietet lokale APIs im Stil von OpenAI, Anthropic und Ollama und erfordert einen Pro- oder Lifetime-Tarif oder die 14-tägige Testphase; der kostenlose Tarif deckt nur den Online-Gedächtnisdienst ab. Dieser Test behandelt, was Sie installieren, was es kostet, wohin Ihre Daten gehen und welche Angaben allein auf den eigenen Messungen des Herstellers beruhen.",
+    "metaDescription": "RAMen im Test: llama.cpp-Desktop-App, die lokale KI-Chats speichert, plus Online-Gedächtnisdienst. Bezahltarife, Free-Grenzen, API, Datenschutz.",
     "twitterDescription": "RAMen im Test: lokale llama.cpp-App, die jeden Chat auf der Festplatte speichert und laut Hersteller lange Chats beschleunigt. Der Free-Tarif schließt die Desktop-App aus. Preise, API, Datenschutz.",
     "audience": "Menschen, die lokale Modelle für lange Chats oder Coding-Agenten nutzen und wissen möchten, was RAMen Desktop installiert, kostet und über das Netz sendet und welche Geschwindigkeitsangaben vom Hersteller stammen.",
     "readTime": "7 Min. Lesezeit",
@@ -687,7 +687,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Sie installieren per Einzeiler, starten die Software und richten Ihren Coding-Agenten oder Ihre Chat-App darauf aus; RAMen merkt sich jedes Gespräch, sodass das Modell es nach einem Neustart nicht neu einlesen muss."
+            "text": "Sie installieren per Einzeiler, starten die Software und richten Ihren Coding-Agenten oder Ihre Chat-App darauf aus; RAMen merkt sich laut Hersteller jedes Gespräch, sodass das Modell es nach einem Neustart nicht neu einlesen muss."
           }
         ],
         "items": [
@@ -752,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Bezug": "[RAMen-Datenschutzerklärung](https://getramenai.com/privacy.html); [Lizenzvereinbarung](https://getramenai.com/terms.html); [Erstattungsrichtlinie](https://getramenai.com/refunds.html)"
           }
         ],
-        "note": "Geprüfte Version: 1.4.2 (12. November 2026), geprüft am 22. Dezember 2026. Ein Terminal ist erforderlich: Nach der Installation lädt `ramen start` ein Modell herunter, falls Sie keines haben, und startet RAMen im Hintergrund. Das Installationsskript fügt `~/.ramen/bin` zum PATH Ihrer Shell hinzu und legt gespeicherte Chats in `~/.context-engine` ab; laut Hinweis des Installers entfernt `rm -rf ~/.ramen` das Programm."
+        "note": "Geprüfte Version: 1.4.2 (12. November 2026), geprüft am 22. Dezember 2026. Ein Terminal ist erforderlich: Nach der Installation lädt `ramen start` ein Modell herunter, falls Sie keines haben, und startet RAMen im Hintergrund. Das Installationsskript fügt `~/.ramen/bin` zum PATH Ihrer Shell hinzu und legt gespeicherte Chats in `~/.context-engine` ab; laut Hinweis des Installers entfernt `rm -rf ~/.ramen` das Programm. Wer ein Skript direkt in die Shell leitet, führt Code aus dem Internet aus; lesen Sie es vorher."
       },
       "requirements": {
         "id": "requirements",
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was wir nicht überprüfen konnten",
         "items": [
           "**Geschwindigkeit und Qualität.** Alle Benchmark-Zahlen und die Aussage identischer Antworten stammen vom Hersteller; PromptQuorum führte keine Tests durch und fand keine unabhängigen Messungen.",
-          "**Reife.** Zwischen dem 6. und 12. November 2026 erschienen sieben Desktop-Versionen (1.0.0 bis 1.4.2), und Umfang des Free-Tarifs, Preise und Datenschutzbedingungen änderten sich binnen sechs Wochen nach der ersten Version; rechnen Sie daher mit weiteren Änderungen und ohne langfristige Erfahrung zu Stabilität oder Support.",
+          "**Reife.** Zwischen dem 6. und 12. November 2026 erschienen sieben Desktop-Versionen (1.0.0 bis 1.4.2); die Versionshinweise von 1.4.0 (9. November) und 1.4.1 (11. November) änderten den Umfang des Free-Tarifs, und auch Preise und Datenschutzbedingungen änderten sich binnen sechs Wochen nach der ersten Version; rechnen Sie daher mit weiteren Änderungen und ohne langfristige Erfahrung zu Stabilität oder Support.",
           "**Quellcode und Prüfung.** Weder ein öffentliches Quellcode-Repository für Desktop noch ein unabhängiges Audit wurde gefunden; die Lizenzvereinbarung verbietet Reverse Engineering, soweit das Gesetz es nicht erlaubt.",
           "**Anforderungen und Speicherbedarf.** Mindestwerte für RAM, Festplatte oder Betriebssystemversionen werden nicht veröffentlicht, und der Hersteller nennt keinen Wert für die Größe gespeicherter Chats.",
           "**Lizenzprüfung.** Die Lizenzprüfung beim Start wird in der Datenschutzerklärung beschrieben, ihr genauer Datenverkehr wurde aber nicht untersucht, und die Erklärung sagt nicht, wie lange Desktop ohne erfolgreiche Prüfung läuft."
@@ -953,7 +953,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "App": "[stillwarm](https://github.com/vimalnakrani08/stillwarm)",
-            "Plattformen": "Auf Mac getestet; Linux erwartet; Windows ungetestet",
+            "Plattformen": "README: Mac getestet; Linux erwartet; Windows ungetestet",
             "Preis / Lizenz": "Kostenlos / MIT",
             "Hauptunterschied": "Python-Helfer, der das Speichern und Wiederherstellen von llama-server-Slots automatisiert; letzter Push am 7. Juli 2026"
           }
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Funktioniert RAMen offline?",
-            "a": "Sobald ein Modell auf der Festplatte liegt, führt RAMen Desktop es auf Ihrem Rechner aus. Laut Datenschutzerklärung sendet es Daten nur für die Lizenzprüfung beim Start mit Schlüssel, für Modell-Downloads von Hugging Face und für optionale Verknüpfungen mit RAMen Online oder einem Cloud-Modell. Die Erklärung sagt nicht, wie lange Desktop ohne erfolgreiche Lizenzprüfung läuft; testen Sie Ihre Offline-Nutzung daher, bevor Sie sich darauf verlassen."
+            "a": "Sobald ein Modell auf der Festplatte liegt, führt RAMen Desktop es auf Ihrem Rechner aus. Laut Datenschutzerklärung (gültig seit dem 17. November 2026) sendet es Daten für die Lizenzprüfung beim Start mit Schlüssel und für Modell-Downloads von Hugging Face sowie für optionale Verknüpfungen: RAMen Online, ein Cloud-Modell mit eigenem Schlüssel oder eine App wie Claude Desktop, die Gedächtnis-Antworten über `ramen mcp` abruft. Laut Erklärung wird sonst nichts gesendet; PromptQuorum hat das nicht geprüft. Sie sagt nicht, wie lange Desktop ohne erfolgreiche Lizenzprüfung läuft; testen Sie Ihre Offline-Nutzung daher, bevor Sie sich darauf verlassen."
           },
           {
             "q": "Wie viel Speicherplatz brauchen gespeicherte Chats?",
@@ -1009,7 +1009,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "RAMen Desktop ist eine proprietäre Schicht auf llama.cpp, die Chats auf der Festplatte speichert, Agentensitzungen in Sekunden fortsetzt und laut den Messungen des Herstellers sehr lange Gespräche auf NVIDIA- und Apple-Silicon-Rechnern beschleunigt. Es gehört zu einem Abonnement: Der Free-Tarif enthält es nicht, und Pro kostet 1,99 $ pro Monat nach einer 14-tägigen Testphase, die eine Karte verlangt. Dagegen stehen: kein öffentliches Quellcode-Repository für Desktop, mehrfach geänderte Tarife und Bedingungen binnen sechs Wochen nach der ersten Version, eine Verbindung zu einem Lizenzserver beim Start bei bezahlter Nutzung und ausschließlich Leistungsangaben des Herstellers. Es eignet sich für Menschen, die lange lokale Chats oder Coding-Agenten betreiben und nach einer Testphase ein Abo akzeptieren; wer geprüften Datenschutz, belegte Tempoangaben oder ein kostenloses lokales Werkzeug braucht, sollte zuerst das Slot-Speichern von llama.cpp, Ollama und KoboldCpp vergleichen."
+        "content": "RAMen Desktop ist eine proprietäre Schicht auf llama.cpp, die Chats auf der Festplatte speichert und laut den Messungen des Herstellers Agentensitzungen in Sekunden fortsetzt und sehr lange Gespräche auf NVIDIA- und Apple-Silicon-Rechnern beschleunigt. Es gehört zu einem Abonnement: Der Free-Tarif enthält es nicht, und Pro kostet 1,99 $ pro Monat nach einer 14-tägigen Testphase, die eine Karte verlangt. Dagegen stehen: kein öffentliches Quellcode-Repository für Desktop, mehrfach geänderte Tarife und Bedingungen nach der ersten Version (Versionshinweise 1.4.0 vom 9. November und 1.4.1 vom 11. November 2026), eine Verbindung zu einem Lizenzserver beim Start bei bezahlter Nutzung und ausschließlich Leistungsangaben des Herstellers. Es eignet sich für Menschen, die lange lokale Chats oder Coding-Agenten betreiben und nach einer Testphase ein Abo akzeptieren; wer geprüften Datenschutz, belegte Tempoangaben oder ein kostenloses lokales Werkzeug braucht, sollte zuerst das Slot-Speichern von llama.cpp, Ollama und KoboldCpp vergleichen."
       },
       "sources": {
         "id": "sources",
@@ -1051,8 +1051,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/ramen-review-hero-es.webp",
     "title": "Reseña de RAMen: memoria de sesión local para llama.cpp, planes y privacidad",
     "seoTitle": "Reseña de RAMen: memoria de IA local, precios y API",
-    "intro": "RAMen es una suite de memoria por suscripción de NEOTECH Inc. Su parte local, RAMen Desktop, ejecuta modelos en tu ordenador con su propia compilación propietaria de llama.cpp, guarda cada chat en disco para que se reabra en segundos tras reiniciar y, según el fabricante, mantiene rápidos los chats largos. Funciona en Mac con Apple silicon, en Windows 10 y 11 y en Linux, ofrece API locales al estilo de OpenAI, Anthropic y Ollama, y requiere un plan Pro o Lifetime o la prueba de 14 días; el plan gratuito solo cubre el servicio de memoria en línea. Esta reseña explica qué instalas, cuánto cuesta, adónde van tus datos y qué afirmaciones se apoyan solo en las mediciones del propio fabricante.",
-    "metaDescription": "Reseña de RAMen: app de escritorio con llama.cpp que guarda chats de IA locales. Pro desde $1.99/mes, límites del plan gratis, API y privacidad.",
+    "intro": "RAMen es una suite de memoria por suscripción de NEOTECH Inc. Su parte local, RAMen Desktop, ejecuta modelos en tu ordenador con su propia compilación propietaria de llama.cpp, guarda cada chat en disco y, según el fabricante, lo reabre en segundos tras reiniciar y mantiene rápidos los chats largos. Funciona en Mac con Apple silicon, en Windows 10 y 11 y en Linux, ofrece API locales al estilo de OpenAI, Anthropic y Ollama, y requiere un plan Pro o Lifetime o la prueba de 14 días; el plan gratuito solo cubre el servicio de memoria en línea. Esta reseña explica qué instalas, cuánto cuesta, adónde van tus datos y qué afirmaciones se apoyan solo en las mediciones del propio fabricante.",
+    "metaDescription": "Reseña de RAMen: app de escritorio con llama.cpp que guarda chats de IA locales. Planes de pago, límites del plan gratuito, API y privacidad.",
     "twitterDescription": "Reseña de RAMen: una app local con llama.cpp que guarda cada chat en disco y, según el fabricante, acelera los chats largos. El plan gratuito no incluye la app de escritorio. Precios, API, privacidad.",
     "audience": "Personas que ejecutan modelos locales para chats largos o agentes de programación y quieren saber qué instala RAMen Desktop, cuánto cuesta y qué envía por la red, y qué cifras de velocidad son del propio fabricante.",
     "readTime": "7 min de lectura",
@@ -1167,7 +1167,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Instalas con una sola línea, lo inicias y apuntas tu agente de programación o tu app de chat hacia él; RAMen recuerda cada conversación para que el modelo no tenga que releerla tras reiniciar."
+            "text": "Instalas con una sola línea, lo inicias y apuntas tu agente de programación o tu app de chat hacia él; RAMen recuerda cada conversación, según el fabricante, para que el modelo no tenga que releerla tras reiniciar."
           }
         ],
         "items": [
@@ -1232,7 +1232,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Cómo conseguirlo": "[Política de privacidad de RAMen](https://getramenai.com/privacy.html); [Acuerdo de licencia](https://getramenai.com/terms.html); [Política de reembolso](https://getramenai.com/refunds.html)"
           }
         ],
-        "note": "Versión revisada: 1.4.2 (12 de noviembre de 2026), comprobada el 22 de diciembre de 2026. Hace falta un terminal: tras la instalación, `ramen start` descarga un modelo si no tienes ninguno e inicia RAMen en segundo plano. El instalador añade `~/.ramen/bin` al PATH de tu shell y guarda los chats en `~/.context-engine`; la propia nota del instalador dice que `rm -rf ~/.ramen` elimina el programa."
+        "note": "Versión revisada: 1.4.2 (12 de noviembre de 2026), comprobada el 22 de diciembre de 2026. Hace falta un terminal: tras la instalación, `ramen start` descarga un modelo si no tienes ninguno e inicia RAMen en segundo plano. El instalador añade `~/.ramen/bin` al PATH de tu shell y guarda los chats en `~/.context-engine`; la propia nota del instalador dice que `rm -rf ~/.ramen` elimina el programa. Si envías un script directamente a tu shell, ejecutas código de internet; lee el script antes."
       },
       "requirements": {
         "id": "requirements",
@@ -1390,7 +1390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Lo que no pudimos verificar",
         "items": [
           "**Velocidad y calidad.** Todas las cifras de los benchmarks y la afirmación de respuestas idénticas proceden del fabricante; PromptQuorum no hizo pruebas y no encontró mediciones independientes.",
-          "**Madurez.** Aparecieron siete versiones de Desktop entre el 6 y el 12 de noviembre de 2026 (de la 1.0.0 a la 1.4.2), y el alcance del plan gratuito, los precios y las condiciones de privacidad cambiaron en menos de seis semanas desde la primera versión, así que cabe esperar más cambios y no hay un historial largo sobre estabilidad o soporte.",
+          "**Madurez.** Aparecieron siete versiones de Desktop entre el 6 y el 12 de noviembre de 2026 (de la 1.0.0 a la 1.4.2); las notas de la 1.4.0 (9 de noviembre) y de la 1.4.1 (11 de noviembre) cambiaron el alcance del plan gratuito, y los precios y las condiciones de privacidad también cambiaron en menos de seis semanas desde la primera versión, así que cabe esperar más cambios y no hay un historial largo sobre estabilidad o soporte.",
           "**Código y auditoría.** No se encontró un repositorio público de código fuente de Desktop ni una auditoría de terceros; el acuerdo de licencia prohíbe la ingeniería inversa salvo donde la ley lo permita.",
           "**Requisitos y uso de disco.** No se publican mínimos de RAM, disco ni versiones del sistema, y el fabricante no da ninguna cifra del tamaño de los chats guardados.",
           "**Comprobación de licencia.** La comprobación de licencia al iniciar se describe en la política de privacidad, pero no se examinó su tráfico exacto, y la política no dice cuánto tiempo funciona Desktop sin una comprobación correcta."
@@ -1433,7 +1433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "App": "[stillwarm](https://github.com/vimalnakrani08/stillwarm)",
-            "Plataformas": "Probado en Mac; Linux previsto; Windows sin probar",
+            "Plataformas": "README: probado en Mac; Linux previsto; Windows sin probar",
             "Precio / licencia": "Gratis / MIT",
             "Diferencia clave": "Ayudante en Python que automatiza guardar y restaurar slots de llama-server; último push el 7 de julio de 2026"
           }
@@ -1466,7 +1466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Funciona RAMen sin conexión?",
-            "a": "Una vez que un modelo está en disco, RAMen Desktop lo ejecuta en tu ordenador. Según la política de privacidad, solo envía datos para la comprobación de licencia al iniciar con una clave, para las descargas de modelos desde Hugging Face y para los vínculos opcionales con RAMen Online o un modelo en la nube. La política no dice cuánto tiempo funciona Desktop sin una comprobación de licencia correcta, así que prueba tu uso sin conexión antes de depender de él."
+            "a": "Una vez que un modelo está en disco, RAMen Desktop lo ejecuta en tu ordenador. Según la política de privacidad (vigente desde el 17 de noviembre de 2026), envía datos para la comprobación de licencia al iniciar con una clave y para las descargas de modelos desde Hugging Face, además de vínculos opcionales: RAMen Online, un modelo en la nube con tu propia clave o una app como Claude Desktop que lee respuestas mediante `ramen mcp`. La política dice que no se envía nada más; PromptQuorum no lo ha comprobado. No dice cuánto tiempo funciona Desktop sin una comprobación de licencia correcta, así que prueba tu uso sin conexión antes de depender de él."
           },
           {
             "q": "¿Cuánto espacio en disco necesitan los chats guardados?",
@@ -1489,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "RAMen Desktop es una capa propietaria sobre llama.cpp que guarda los chats en disco, reanuda sesiones de agentes en segundos y, según las mediciones del fabricante, acelera conversaciones muy largas en equipos NVIDIA y Apple silicon. Forma parte de una suscripción: el plan gratuito no lo incluye, y Pro cuesta $1.99 al mes tras una prueba de 14 días que pide tarjeta. En contra, no hay repositorio público de código fuente de Desktop, sus planes y condiciones cambiaron varias veces en seis semanas desde la primera versión, el uso de pago contacta con un servidor de licencias al iniciar y todas las cifras de rendimiento son del propio fabricante. Conviene a quienes ejecutan chats locales largos o agentes de programación y aceptan una suscripción tras una prueba; quien necesite privacidad auditada, afirmaciones de velocidad verificadas o una herramienta local gratuita debería comparar primero el guardado de slots de llama.cpp, Ollama y KoboldCpp."
+        "content": "RAMen Desktop es una capa propietaria sobre llama.cpp que guarda los chats en disco y, según las mediciones del fabricante, reanuda sesiones de agentes en segundos y acelera conversaciones muy largas en equipos NVIDIA y Apple silicon. Forma parte de una suscripción: el plan gratuito no lo incluye, y Pro cuesta $1.99 al mes tras una prueba de 14 días que pide tarjeta. En contra, no hay repositorio público de código fuente de Desktop, sus planes y condiciones cambiaron varias veces tras la primera versión (notas de las versiones 1.4.0 del 9 de noviembre y 1.4.1 del 11 de noviembre de 2026), el uso de pago contacta con un servidor de licencias al iniciar y todas las cifras de rendimiento son del propio fabricante. Conviene a quienes ejecutan chats locales largos o agentes de programación y aceptan una suscripción tras una prueba; quien necesite privacidad auditada, afirmaciones de velocidad verificadas o una herramienta local gratuita debería comparar primero el guardado de slots de llama.cpp, Ollama y KoboldCpp."
       },
       "sources": {
         "id": "sources",
@@ -1531,8 +1531,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/ramen-review-hero-fr.webp",
     "title": "Test de RAMen : mémoire de session locale pour llama.cpp, formules et confidentialité",
     "seoTitle": "Test de RAMen : mémoire IA locale, tarifs et API",
-    "intro": "RAMen est une suite de mémoire par abonnement éditée par NEOTECH Inc. Sa partie locale, RAMen Desktop, exécute des modèles sur votre ordinateur grâce à sa propre compilation propriétaire de llama.cpp, enregistre chaque chat sur le disque pour qu’il se rouvre en quelques secondes après un redémarrage et, selon le fabricant, garde les longs chats rapides. Elle fonctionne sur les Mac Apple silicon, sous Windows 10 et 11 et sous Linux, propose des API locales à la manière d’OpenAI, d’Anthropic et d’Ollama, et exige une formule Pro ou Lifetime ou l’essai de 14 jours ; la formule gratuite ne couvre que le service de mémoire en ligne. Ce test explique ce que vous installez, ce que cela coûte, où vont vos données et quelles affirmations reposent uniquement sur les mesures du fabricant.",
-    "metaDescription": "Test de RAMen : appli de bureau llama.cpp qui enregistre les chats IA locaux. Pro dès 1,99 $/mois, limites de la formule gratuite, API, confidentialité.",
+    "intro": "RAMen est une suite de mémoire par abonnement éditée par NEOTECH Inc. Sa partie locale, RAMen Desktop, exécute des modèles sur votre ordinateur grâce à sa propre compilation propriétaire de llama.cpp, enregistre chaque chat sur le disque et, selon le fabricant, le rouvre en quelques secondes après un redémarrage et garde les longs chats rapides. Elle fonctionne sur les Mac Apple silicon, sous Windows 10 et 11 et sous Linux, propose des API locales à la manière d’OpenAI, d’Anthropic et d’Ollama, et exige une formule Pro ou Lifetime ou l’essai de 14 jours ; la formule gratuite ne couvre que le service de mémoire en ligne. Ce test explique ce que vous installez, ce que cela coûte, où vont vos données et quelles affirmations reposent uniquement sur les mesures du fabricant.",
+    "metaDescription": "Test de RAMen : appli de bureau llama.cpp qui enregistre les chats IA locaux. Formules payantes, limites de la formule gratuite, API, confidentialité.",
     "twitterDescription": "Test de RAMen : une appli locale llama.cpp qui enregistre chaque chat sur le disque et, selon le fabricant, accélère les longs chats. La formule gratuite exclut l’appli de bureau. Tarifs, API, confidentialité.",
     "audience": "Personnes qui utilisent des modèles locaux pour de longs chats ou des agents de code et veulent savoir ce que RAMen Desktop installe, coûte et envoie sur le réseau, et quelles vitesses annoncées viennent du fabricant.",
     "readTime": "7 min de lecture",
@@ -1647,7 +1647,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Vous installez avec une seule ligne de commande, vous le lancez et vous y connectez votre agent de code ou votre appli de chat ; RAMen retient chaque conversation pour que le modèle n’ait pas à la relire après un redémarrage."
+            "text": "Vous installez avec une seule ligne de commande, vous le lancez et vous y connectez votre agent de code ou votre appli de chat ; RAMen retient chaque conversation, selon le fabricant, pour que le modèle n’ait pas à la relire après un redémarrage."
           }
         ],
         "items": [
@@ -1712,7 +1712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Comment l’obtenir": "[Politique de confidentialité de RAMen](https://getramenai.com/privacy.html) ; [Contrat de licence](https://getramenai.com/terms.html) ; [Politique de remboursement](https://getramenai.com/refunds.html)"
           }
         ],
-        "note": "Version examinée : 1.4.2 (12 novembre 2026), vérifiée le 22 décembre 2026. Un terminal est nécessaire : après l’installation, `ramen start` télécharge un modèle si vous n’en avez aucun et lance RAMen en arrière-plan. L’installateur ajoute `~/.ramen/bin` au PATH de votre shell et conserve les chats enregistrés dans `~/.context-engine` ; la note de l’installateur lui-même indique que `rm -rf ~/.ramen` supprime le programme."
+        "note": "Version examinée : 1.4.2 (12 novembre 2026), vérifiée le 22 décembre 2026. Un terminal est nécessaire : après l’installation, `ramen start` télécharge un modèle si vous n’en avez aucun et lance RAMen en arrière-plan. L’installateur ajoute `~/.ramen/bin` au PATH de votre shell et conserve les chats enregistrés dans `~/.context-engine` ; la note de l’installateur lui-même indique que `rm -rf ~/.ramen` supprime le programme. Envoyer un script directement dans votre shell exécute du code venu d’internet ; lisez le script au préalable."
       },
       "requirements": {
         "id": "requirements",
@@ -1870,7 +1870,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ce que nous n’avons pas pu vérifier",
         "items": [
           "**Vitesse et qualité.** Tous les chiffres de benchmark et l’affirmation de réponses identiques viennent du fabricant ; PromptQuorum n’a mené aucun test et n’a trouvé aucune mesure indépendante.",
-          "**Maturité.** Sept versions de Desktop sont parues entre le 6 et le 12 novembre 2026 (de la 1.0.0 à la 1.4.2), et le périmètre de la formule gratuite, les prix et les conditions de confidentialité ont changé en moins de six semaines après la première version ; attendez-vous donc à d’autres changements et à l’absence d’historique durable sur la stabilité ou le support.",
+          "**Maturité.** Sept versions de Desktop sont parues entre le 6 et le 12 novembre 2026 (de la 1.0.0 à la 1.4.2) ; les notes des versions 1.4.0 (9 novembre) et 1.4.1 (11 novembre) ont modifié le périmètre de la formule gratuite, et les prix et les conditions de confidentialité ont aussi changé en moins de six semaines après la première version ; attendez-vous donc à d’autres changements et à l’absence d’historique durable sur la stabilité ou le support.",
           "**Code source et audit.** Aucun dépôt public de code source de Desktop ni audit tiers n’a été trouvé ; le contrat de licence interdit la rétro-ingénierie sauf là où la loi l’autorise.",
           "**Configuration requise et espace disque.** Aucun minimum de RAM, de disque ni de version du système n’est publié, et le fabricant ne donne aucun chiffre sur la taille des chats enregistrés.",
           "**Vérification de licence.** La vérification de licence au démarrage est décrite dans la politique de confidentialité, mais son trafic exact n’a pas été examiné, et la politique n’indique pas combien de temps Desktop tourne sans vérification réussie."
@@ -1913,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Appli": "[stillwarm](https://github.com/vimalnakrani08/stillwarm)",
-            "Plateformes": "Testé sur Mac ; Linux attendu ; Windows non testé",
+            "Plateformes": "README : testé sur Mac ; Linux attendu ; Windows non testé",
             "Prix / licence": "Gratuit / MIT",
             "Différence principale": "Assistant Python qui automatise l’enregistrement et la restauration des emplacements de llama-server ; dernier push le 7 juillet 2026"
           }
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "RAMen fonctionne-t-il hors ligne ?",
-            "a": "Une fois un modèle sur le disque, RAMen Desktop l’exécute sur votre ordinateur. Selon la politique de confidentialité, il n’envoie des données que pour la vérification de licence au démarrage avec une clé, pour les téléchargements de modèles depuis Hugging Face et pour les liaisons facultatives avec RAMen Online ou un modèle cloud. La politique n’indique pas combien de temps Desktop tourne sans vérification de licence réussie ; testez donc votre usage hors ligne avant de vous y fier."
+            "a": "Une fois un modèle sur le disque, RAMen Desktop l’exécute sur votre ordinateur. Selon la politique de confidentialité (en vigueur depuis le 17 novembre 2026), il envoie des données pour la vérification de licence au démarrage avec une clé et pour les téléchargements de modèles depuis Hugging Face, ainsi que pour des liaisons facultatives : RAMen Online, un modèle cloud avec votre propre clé ou une appli comme Claude Desktop qui lit des réponses via `ramen mcp`. La politique indique que rien d’autre n’est envoyé ; PromptQuorum ne l’a pas vérifié. Elle n’indique pas combien de temps Desktop tourne sans vérification de licence réussie ; testez donc votre usage hors ligne avant de vous y fier."
           },
           {
             "q": "Quel espace disque les chats enregistrés demandent-ils ?",
@@ -1969,7 +1969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "RAMen Desktop est une couche propriétaire sur llama.cpp qui enregistre les chats sur le disque, reprend des sessions d’agents en quelques secondes et, d’après les mesures du fabricant, accélère de très longues conversations sur des machines NVIDIA et Apple silicon. Il fait partie d’un abonnement : la formule gratuite ne l’inclut pas, et Pro coûte 1,99 $ par mois après un essai de 14 jours qui demande une carte. En face, il n’existe pas de dépôt public de code source de Desktop, ses formules et conditions ont changé à plusieurs reprises en six semaines après la première version, l’usage payant contacte un serveur de licences au démarrage et tous les chiffres de performance viennent du fabricant. Il convient à ceux qui font tourner de longs chats locaux ou des agents de code et acceptent un abonnement après un essai ; qui a besoin d’une confidentialité auditée, de vitesses vérifiées ou d’un outil local gratuit devrait d’abord comparer l’enregistrement des slots de llama.cpp, Ollama et KoboldCpp."
+        "content": "RAMen Desktop est une couche propriétaire sur llama.cpp qui enregistre les chats sur le disque et, d’après les mesures du fabricant, reprend des sessions d’agents en quelques secondes et accélère de très longues conversations sur des machines NVIDIA et Apple silicon. Il fait partie d’un abonnement : la formule gratuite ne l’inclut pas, et Pro coûte 1,99 $ par mois après un essai de 14 jours qui demande une carte. En face, il n’existe pas de dépôt public de code source de Desktop, ses formules et conditions ont changé à plusieurs reprises après la première version (notes des versions 1.4.0 du 9 novembre et 1.4.1 du 11 novembre 2026), l’usage payant contacte un serveur de licences au démarrage et tous les chiffres de performance viennent du fabricant. Il convient à ceux qui font tourner de longs chats locaux ou des agents de code et acceptent un abonnement après un essai ; qui a besoin d’une confidentialité auditée, de vitesses vérifiées ou d’un outil local gratuit devrait d’abord comparer l’enregistrement des slots de llama.cpp, Ollama et KoboldCpp."
       },
       "sources": {
         "id": "sources",
@@ -2011,8 +2011,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/ramen-review-hero-ja.webp",
     "title": "RAMenレビュー：llama.cpp向けローカルセッションメモリ、プラン、プライバシー",
     "seoTitle": "RAMenレビュー：ローカルAIメモリ、料金、API",
-    "intro": "RAMenは、NEOTECH Inc.が提供するサブスクリプション型のメモリスイートです。ローカル側のRAMen Desktopは、独自のプロプライエタリなllama.cppビルドでモデルをお使いのパソコン上で実行し、すべてのチャットをディスクに保存するため、再起動後も数秒で開き直せます。メーカーによると、長いチャットも速いままです。Apple siliconのMac、Windows 10と11、Linuxで動作し、OpenAI、Anthropic、Ollama形式のローカルAPIを備え、ProまたはLifetimeプラン、あるいは14日間のトライアルが必要です。無料プランはオンラインのメモリサービスのみが対象です。本レビューでは、何をインストールするのか、いくらかかるのか、データがどこへ送られるのか、そしてどの主張がメーカー自身の測定だけに基づいているのかを取り上げます。",
-    "metaDescription": "RAMenレビュー：ローカルAIのチャットを保存するllama.cpp搭載デスクトップアプリとオンラインのメモリサービス。Proは月$1.99から、無料プランの制限、API、プライバシーを解説。",
+    "intro": "RAMenは、NEOTECH Inc.が提供するサブスクリプション型のメモリスイートです。ローカル側のRAMen Desktopは、独自のプロプライエタリなllama.cppビルドでモデルをお使いのパソコン上で実行し、すべてのチャットをディスクに保存し、メーカーによると、再起動後も数秒で開き直せて、長いチャットも速いままです。Apple siliconのMac、Windows 10と11、Linuxで動作し、OpenAI、Anthropic、Ollama形式のローカルAPIを備え、ProまたはLifetimeプラン、あるいは14日間のトライアルが必要です。無料プランはオンラインのメモリサービスのみが対象です。本レビューでは、何をインストールするのか、いくらかかるのか、データがどこへ送られるのか、そしてどの主張がメーカー自身の測定だけに基づいているのかを取り上げます。",
+    "metaDescription": "RAMenレビュー：ローカルAIのチャットを保存するllama.cpp搭載デスクトップアプリとオンラインのメモリサービス。有料プラン、無料プランの制限、API、プライバシーを解説。",
     "twitterDescription": "RAMenレビュー：すべてのチャットをディスクに保存し、メーカーによると長いチャットを高速化するローカルllama.cppアプリ。無料プランにデスクトップアプリは含まれません。料金、API、プライバシー。",
     "audience": "長いチャットやコーディングエージェントでローカルモデルを動かし、RAMen Desktopが何をインストールし、いくらかかり、ネットワークへ何を送るのか、またどの速度の主張がメーカー自身のものなのかを知りたい方。",
     "readTime": "7分で読める",
@@ -2127,7 +2127,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "1行のコマンドでインストールして起動し、コーディングエージェントやチャットアプリをそこへ向けます。RAMenが各会話を記憶するので、再起動後にモデルが会話を読み直すのを待つ必要がありません。"
+            "text": "1行のコマンドでインストールして起動し、コーディングエージェントやチャットアプリをそこへ向けます。メーカーによると、RAMenが各会話を記憶するので、再起動後にモデルが会話を読み直すのを待つ必要がありません。"
           }
         ],
         "items": [
@@ -2192,7 +2192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "入手方法": "[RAMenのプライバシーポリシー](https://getramenai.com/privacy.html)、[ライセンス契約](https://getramenai.com/terms.html)、[返金ポリシー](https://getramenai.com/refunds.html)"
           }
         ],
-        "note": "確認したバージョン：1.4.2（2026年11月12日）、2026年12月22日確認。ターミナルが必要です。インストール後、`ramen start`はモデルがなければダウンロードし、RAMenをバックグラウンドで起動します。インストーラーはシェルのPATHに`~/.ramen/bin`を追加し、保存したチャットを`~/.context-engine`に置きます。インストーラー自身の案内では、`rm -rf ~/.ramen`でプログラムを削除できます。"
+        "note": "確認したバージョン：1.4.2（2026年11月12日）、2026年12月22日確認。ターミナルが必要です。インストール後、`ramen start`はモデルがなければダウンロードし、RAMenをバックグラウンドで起動します。インストーラーはシェルのPATHに`~/.ramen/bin`を追加し、保存したチャットを`~/.context-engine`に置きます。インストーラー自身の案内では、`rm -rf ~/.ramen`でプログラムを削除できます。スクリプトをそのままシェルに渡すと、インターネット上のコードを実行することになるため、事前にスクリプトを読んでください。"
       },
       "requirements": {
         "id": "requirements",
@@ -2350,7 +2350,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "確認できなかった点",
         "items": [
           "**速度と品質。**ベンチマークの数値と回答が同一であるという主張はすべてメーカーによるもので、PromptQuorumはテストを行っておらず、独立した測定も見つけられませんでした。",
-          "**成熟度。**2026年11月6日から12日の間にDesktopの7つのリリース（1.0.0から1.4.2）が出ており、無料プランの範囲、価格、プライバシー条件は最初のリリースから6週間以内に変わっています。今後も変更があり得る一方、安定性やサポートの長期的な実績はありません。",
+          "**成熟度。**2026年11月6日から12日の間にDesktopの7つのリリース（1.0.0から1.4.2）が出ており、1.4.0（11月9日）と1.4.1（11月11日）のリリースノートで無料プランの範囲が変わったほか、価格とプライバシー条件も最初のリリースから6週間以内に変わっています。今後も変更があり得る一方、安定性やサポートの長期的な実績はありません。",
           "**ソースと監査。**Desktopの公開ソースリポジトリも第三者監査も見つかりませんでした。ライセンス契約は、法律が認める場合を除きリバースエンジニアリングを禁じています。",
           "**動作要件とディスク使用量。**最小RAM、ディスク容量、OSバージョンは公表されておらず、保存したチャットのサイズについてもメーカーは数値を示していません。",
           "**ライセンス確認。**起動時のライセンス確認はプライバシーポリシーに記載されていますが、その具体的な通信は検査しておらず、確認に成功しないままDesktopがどれだけ動作し続けるかはポリシーに書かれていません。"
@@ -2393,7 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "アプリ": "[stillwarm](https://github.com/vimalnakrani08/stillwarm)",
-            "対応環境": "Macで検証、Linuxは想定、Windowsは未検証",
+            "対応環境": "README記載：Macで検証、Linuxは想定、Windowsは未検証",
             "価格／ライセンス": "無料／MIT",
             "主な違い": "llama-serverのスロット保存と復元を自動化するPythonヘルパー。最終pushは2026年7月7日"
           }
@@ -2426,7 +2426,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "RAMenはオフラインで使えますか？",
-            "a": "モデルがディスクにあれば、RAMen Desktopはお使いのパソコン上でそれを実行します。プライバシーポリシーによると、データを送るのは、キー使用時の起動時のライセンス確認、Hugging Faceからのモデルのダウンロード、RAMen Onlineやクラウドモデルへの任意の連携のみです。ライセンス確認に成功しないままDesktopがどれだけ動作するかはポリシーに書かれていないため、頼る前にオフラインでの使い方を試してください。"
+            "a": "モデルがディスクにあれば、RAMen Desktopはお使いのパソコン上でそれを実行します。プライバシーポリシー（2026年11月17日施行）によると、データを送るのは、キー使用時の起動時のライセンス確認、Hugging Faceからのモデルのダウンロード、そして任意の連携（RAMen Online、ご自身のキーを使うクラウドモデル、`ramen mcp`経由で回答を読み取るClaude Desktopなどのアプリ）の場合です。ポリシーはこれ以外は送らないとしていますが、PromptQuorumは確認していません。ライセンス確認に成功しないままDesktopがどれだけ動作するかはポリシーに書かれていないため、頼る前にオフラインでの使い方を試してください。"
           },
           {
             "q": "保存したチャットにはどれくらいのディスク容量が必要ですか？",
@@ -2449,7 +2449,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "総評",
-        "content": "RAMen Desktopはllama.cppの上に載るプロプライエタリな層で、チャットをディスクに保存し、エージェントのセッションを数秒で再開し、メーカーの測定ではNVIDIAとApple siliconのマシンで非常に長い会話を高速化します。サブスクリプションの一部で、無料プランには含まれず、Proはカードが必要な14日間のトライアルのあと月$1.99です。一方で、Desktopの公開ソースリポジトリはなく、プランと条件は最初のリリースから6週間のうちに何度も変わり、有料利用では起動時にライセンスサーバーへ接続し、性能の数値はすべてメーカー自身のものです。長いローカルチャットやコーディングエージェントを動かし、トライアルのあとサブスクリプションを受け入れられる方に向いています。監査済みのプライバシー、検証された速度の主張、無料のローカルツールが必要な方は、まずllama.cppのスロット保存、Ollama、KoboldCppを比較してください。"
+        "content": "RAMen Desktopはllama.cppの上に載るプロプライエタリな層で、チャットをディスクに保存し、メーカーの測定ではエージェントのセッションを数秒で再開し、NVIDIAとApple siliconのマシンで非常に長い会話を高速化します。サブスクリプションの一部で、無料プランには含まれず、Proはカードが必要な14日間のトライアルのあと月$1.99です。一方で、Desktopの公開ソースリポジトリはなく、プランと条件は最初のリリース後に何度も変わり（リリースノートの1.4.0は2026年11月9日、1.4.1は11月11日）、有料利用では起動時にライセンスサーバーへ接続し、性能の数値はすべてメーカー自身のものです。長いローカルチャットやコーディングエージェントを動かし、トライアルのあとサブスクリプションを受け入れられる方に向いています。監査済みのプライバシー、検証された速度の主張、無料のローカルツールが必要な方は、まずllama.cppのスロット保存、Ollama、KoboldCppを比較してください。"
       },
       "sources": {
         "id": "sources",
@@ -2491,8 +2491,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/ramen-review-hero-pt.webp",
     "title": "Análise do RAMen: memória de sessão local para llama.cpp, planos e privacidade",
     "seoTitle": "Análise do RAMen: memória de IA local, preços e API",
-    "intro": "O RAMen é uma suíte de memória por assinatura da NEOTECH Inc. A parte local, o RAMen Desktop, executa modelos no seu computador com um build próprio e proprietário do llama.cpp, salva cada chat no disco para que ele reabra em segundos após uma reinicialização e, segundo o fabricante, mantém os chats longos rápidos. Funciona em Macs com Apple silicon, no Windows 10 e 11 e no Linux, oferece APIs locais no estilo da OpenAI, da Anthropic e do Ollama e exige um plano Pro ou Lifetime ou o teste de 14 dias; o plano gratuito cobre apenas o serviço de memória online. Esta análise mostra o que você instala, quanto custa, para onde vão seus dados e quais afirmações se apoiam só nas medições do próprio fabricante.",
-    "metaDescription": "Análise do RAMen: app desktop com llama.cpp que salva chats de IA locais. Pro a partir de US$ 1,99/mês, limites do plano grátis, API e privacidade.",
+    "intro": "O RAMen é uma suíte de memória por assinatura da NEOTECH Inc. A parte local, o RAMen Desktop, executa modelos no seu computador com um build próprio e proprietário do llama.cpp, salva cada chat no disco e, segundo o fabricante, o reabre em segundos após uma reinicialização e mantém os chats longos rápidos. Funciona em Macs com Apple silicon, no Windows 10 e 11 e no Linux, oferece APIs locais no estilo da OpenAI, da Anthropic e do Ollama e exige um plano Pro ou Lifetime ou o teste de 14 dias; o plano gratuito cobre apenas o serviço de memória online. Esta análise mostra o que você instala, quanto custa, para onde vão seus dados e quais afirmações se apoiam só nas medições do próprio fabricante.",
+    "metaDescription": "Análise do RAMen: app desktop com llama.cpp que salva chats de IA locais. Instalação, planos pagos, limites do plano gratuito, API e privacidade.",
     "twitterDescription": "Análise do RAMen: um app local com llama.cpp que salva cada chat no disco e, segundo o fabricante, acelera chats longos. O plano gratuito não inclui o app desktop. Preços, API, privacidade.",
     "audience": "Pessoas que usam modelos locais em chats longos ou agentes de programação e querem saber o que o RAMen Desktop instala, quanto custa e o que envia pela rede, e quais números de velocidade são do próprio fabricante.",
     "readTime": "7 min de leitura",
@@ -2607,7 +2607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "Você instala com um comando de uma linha, inicia o programa e aponta seu agente de programação ou app de chat para ele; o RAMen memoriza cada conversa para que o modelo não precise relê-la após reiniciar."
+            "text": "Você instala com um comando de uma linha, inicia o programa e aponta seu agente de programação ou app de chat para ele; o RAMen memoriza cada conversa, segundo o fabricante, para que o modelo não precise relê-la após reiniciar."
           }
         ],
         "items": [
@@ -2672,7 +2672,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "Como obter": "[Política de privacidade do RAMen](https://getramenai.com/privacy.html); [Contrato de licença](https://getramenai.com/terms.html); [Política de reembolso](https://getramenai.com/refunds.html)"
           }
         ],
-        "note": "Versão analisada: 1.4.2 (12 de novembro de 2026), verificada em 22 de dezembro de 2026. É necessário um terminal: após a instalação, o `ramen start` baixa um modelo se você não tiver nenhum e inicia o RAMen em segundo plano. O instalador adiciona `~/.ramen/bin` ao PATH do seu shell e guarda os chats salvos em `~/.context-engine`; a própria nota do instalador diz que `rm -rf ~/.ramen` remove o programa."
+        "note": "Versão analisada: 1.4.2 (12 de novembro de 2026), verificada em 22 de dezembro de 2026. É necessário um terminal: após a instalação, o `ramen start` baixa um modelo se você não tiver nenhum e inicia o RAMen em segundo plano. O instalador adiciona `~/.ramen/bin` ao PATH do seu shell e guarda os chats salvos em `~/.context-engine`; a própria nota do instalador diz que `rm -rf ~/.ramen` remove o programa. Passar um script direto para o shell executa código da internet; leia o script antes."
       },
       "requirements": {
         "id": "requirements",
@@ -2830,7 +2830,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que não conseguimos verificar",
         "items": [
           "**Velocidade e qualidade.** Todos os números de benchmark e a afirmação de respostas idênticas vêm do fabricante; a PromptQuorum não fez testes e não encontrou medições independentes.",
-          "**Maturidade.** Sete versões do Desktop apareceram entre 6 e 12 de novembro de 2026 (da 1.0.0 à 1.4.2), e o alcance do plano gratuito, os preços e os termos de privacidade mudaram em até seis semanas após a primeira versão; espere novas mudanças e nenhum histórico de longo prazo sobre estabilidade ou suporte.",
+          "**Maturidade.** Sete versões do Desktop apareceram entre 6 e 12 de novembro de 2026 (da 1.0.0 à 1.4.2); as notas das versões 1.4.0 (9 de novembro) e 1.4.1 (11 de novembro) mudaram o alcance do plano gratuito, e os preços e os termos de privacidade também mudaram em até seis semanas após a primeira versão; espere novas mudanças e nenhum histórico de longo prazo sobre estabilidade ou suporte.",
           "**Código-fonte e auditoria.** Não foram encontrados nem um repositório público de código-fonte do Desktop nem uma auditoria de terceiros; o contrato de licença proíbe engenharia reversa, exceto onde a lei permitir.",
           "**Requisitos e uso de disco.** Não são publicados mínimos de RAM, disco nem versões do sistema, e o fabricante não informa nenhum número sobre o tamanho dos chats salvos.",
           "**Verificação de licença.** A verificação de licença na inicialização é descrita na política de privacidade, mas seu tráfego exato não foi examinado, e a política não diz por quanto tempo o Desktop roda sem uma verificação bem-sucedida."
@@ -2873,7 +2873,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "App": "[stillwarm](https://github.com/vimalnakrani08/stillwarm)",
-            "Plataformas": "Testado no Mac; Linux previsto; Windows não testado",
+            "Plataformas": "README: testado no Mac; Linux previsto; Windows não testado",
             "Preço / licença": "Grátis / MIT",
             "Principal diferença": "Auxiliar em Python que automatiza salvar e restaurar slots do llama-server; último push em 7 de julho de 2026"
           }
@@ -2906,7 +2906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "O RAMen funciona offline?",
-            "a": "Com um modelo no disco, o RAMen Desktop o executa no seu computador. Segundo a política de privacidade, ele só envia dados para a verificação de licença na inicialização com uma chave, para downloads de modelos do Hugging Face e para vínculos opcionais com o RAMen Online ou um modelo na nuvem. A política não diz por quanto tempo o Desktop roda sem uma verificação de licença bem-sucedida; por isso, teste seu uso offline antes de depender dele."
+            "a": "Com um modelo no disco, o RAMen Desktop o executa no seu computador. Segundo a política de privacidade (em vigor desde 17 de novembro de 2026), ele envia dados para a verificação de licença na inicialização com uma chave e para downloads de modelos do Hugging Face, além de vínculos opcionais: RAMen Online, um modelo na nuvem com sua própria chave ou um app como o Claude Desktop que lê respostas por meio do `ramen mcp`. A política diz que nada mais é enviado; a PromptQuorum não testou isso. Ela não diz por quanto tempo o Desktop roda sem uma verificação de licença bem-sucedida; por isso, teste seu uso offline antes de depender dele."
           },
           {
             "q": "Quanto espaço em disco os chats salvos ocupam?",
@@ -2929,7 +2929,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O RAMen Desktop é uma camada proprietária sobre o llama.cpp que salva chats no disco, retoma sessões de agentes em segundos e, pelas medições do fabricante, acelera conversas muito longas em máquinas NVIDIA e Apple silicon. Faz parte de uma assinatura: o plano gratuito não o inclui, e o Pro custa US$ 1,99 por mês após um teste de 14 dias que pede cartão. Em contrapartida, não há repositório público de código-fonte do Desktop, seus planos e termos mudaram várias vezes em seis semanas após a primeira versão, o uso pago contata um servidor de licenças na inicialização e todos os números de desempenho são do próprio fabricante. Serve a quem roda chats locais longos ou agentes de programação e aceita uma assinatura após o teste; quem precisa de privacidade auditada, afirmações de velocidade verificadas ou uma ferramenta local gratuita deve comparar antes o salvamento de slots do llama.cpp, o Ollama e o KoboldCpp."
+        "content": "O RAMen Desktop é uma camada proprietária sobre o llama.cpp que salva chats no disco e, pelas medições do fabricante, retoma sessões de agentes em segundos e acelera conversas muito longas em máquinas NVIDIA e Apple silicon. Faz parte de uma assinatura: o plano gratuito não o inclui, e o Pro custa US$ 1,99 por mês após um teste de 14 dias que pede cartão. Em contrapartida, não há repositório público de código-fonte do Desktop, seus planos e termos mudaram várias vezes após a primeira versão (notas das versões 1.4.0, de 9 de novembro, e 1.4.1, de 11 de novembro de 2026), o uso pago contata um servidor de licenças na inicialização e todos os números de desempenho são do próprio fabricante. Serve a quem roda chats locais longos ou agentes de programação e aceita uma assinatura após o teste; quem precisa de privacidade auditada, afirmações de velocidade verificadas ou uma ferramenta local gratuita deve comparar antes o salvamento de slots do llama.cpp, o Ollama e o KoboldCpp."
       },
       "sources": {
         "id": "sources",
@@ -2971,8 +2971,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/ramen-review-hero-ar.webp",
     "title": "مراجعة RAMen: ذاكرة جلسات محلية لـ llama.cpp والخطط والخصوصية",
     "seoTitle": "مراجعة RAMen: ذاكرة ذكاء اصطناعي محلية والأسعار وAPI",
-    "intro": "RAMen حزمة ذاكرة بالاشتراك من شركة NEOTECH Inc. جزؤها المحلي، RAMen Desktop، يشغّل النماذج على حاسوبك عبر نسخته الخاصة proprietary (ذات ترخيص مملوك) من llama.cpp، ويحفظ كل محادثة على القرص لتُفتح من جديد خلال ثوانٍ بعد إعادة التشغيل، وتقول الشركة الصانعة إنه يُبقي المحادثات الطويلة سريعة. يعمل على أجهزة Mac بمعالجات Apple silicon وعلى Windows 10 و11 وLinux، ويوفّر واجهات API محلية بأسلوب OpenAI وAnthropic وOllama، ويتطلب خطة Pro أو Lifetime أو الفترة التجريبية البالغة 14 يومًا؛ أما الخطة المجانية فتغطي خدمة الذاكرة عبر الإنترنت فقط. تتناول هذه المراجعة ما تثبّته وكم يكلّف وإلى أين تذهب بياناتك وأي الادعاءات تستند إلى قياسات الشركة الصانعة وحدها.",
-    "metaDescription": "مراجعة RAMen: تطبيق يعتمد llama.cpp يحفظ محادثات الذكاء الاصطناعي المحلية. Pro من $1.99 شهريًا وحدود الخطة المجانية وAPI والخصوصية.",
+    "intro": "RAMen حزمة ذاكرة بالاشتراك من شركة NEOTECH Inc. جزؤها المحلي، RAMen Desktop، يشغّل النماذج على حاسوبك عبر نسخته الخاصة proprietary (ذات ترخيص مملوك) من llama.cpp، ويحفظ كل محادثة على القرص، وتقول الشركة الصانعة إنه يعيد فتحها خلال ثوانٍ بعد إعادة التشغيل ويُبقي المحادثات الطويلة سريعة. يعمل على أجهزة Mac بمعالجات Apple silicon وعلى Windows 10 و11 وLinux، ويوفّر واجهات API محلية بأسلوب OpenAI وAnthropic وOllama، ويتطلب خطة Pro أو Lifetime أو الفترة التجريبية البالغة 14 يومًا؛ أما الخطة المجانية فتغطي خدمة الذاكرة عبر الإنترنت فقط. تتناول هذه المراجعة ما تثبّته وكم يكلّف وإلى أين تذهب بياناتك وأي الادعاءات تستند إلى قياسات الشركة الصانعة وحدها.",
+    "metaDescription": "مراجعة RAMen: تطبيق يعتمد llama.cpp يحفظ محادثات الذكاء الاصطناعي المحلية. الخطط المدفوعة وحدود الخطة المجانية وAPI والخصوصية.",
     "twitterDescription": "مراجعة RAMen: تطبيق محلي يعتمد llama.cpp يحفظ كل محادثة على القرص وتقول الشركة الصانعة إنه يسرّع المحادثات الطويلة. الخطة المجانية لا تشمل تطبيق سطح المكتب. الأسعار وAPI والخصوصية.",
     "audience": "من يشغّلون نماذج محلية لمحادثات طويلة أو وكلاء برمجة ويريدون معرفة ما يثبّته RAMen Desktop وكلفته وما يرسله عبر الشبكة، وأي أرقام السرعة صادرة عن الشركة الصانعة نفسها.",
     "readTime": "7 دقائق للقراءة",
@@ -3087,7 +3087,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "تثبّته بأمر واحد وتشغّله ثم توجّه إليه وكيل البرمجة أو تطبيق المحادثة؛ يتذكر RAMen كل محادثة فلا ينتظر النموذج إعادة قراءتها بعد إعادة التشغيل."
+            "text": "تثبّته بأمر واحد وتشغّله ثم توجّه إليه وكيل البرمجة أو تطبيق المحادثة؛ يتذكر RAMen كل محادثة بحسب الشركة الصانعة فلا ينتظر النموذج إعادة قراءتها بعد إعادة التشغيل."
           }
         ],
         "items": [
@@ -3152,7 +3152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "كيف تحصل عليه": "[سياسة خصوصية RAMen](https://getramenai.com/privacy.html)؛ [اتفاقية الترخيص](https://getramenai.com/terms.html)؛ [سياسة الاسترداد](https://getramenai.com/refunds.html)"
           }
         ],
-        "note": "الإصدار الذي رُوجع: 1.4.2 (12 نوفمبر 2026)، وتم التحقق في 22 ديسمبر 2026. الطرفية مطلوبة: بعد التثبيت ينزّل `ramen start` نموذجًا إن لم يكن لديك أي نموذج ويشغّل RAMen في الخلفية. يضيف المثبّت `~/.ramen/bin` إلى PATH في الصدفة لديك ويحفظ المحادثات المحفوظة في `~/.context-engine`؛ وتقول ملاحظة المثبّت نفسه إن `rm -rf ~/.ramen` يزيل البرنامج."
+        "note": "الإصدار الذي رُوجع: 1.4.2 (12 نوفمبر 2026)، وتم التحقق في 22 ديسمبر 2026. الطرفية مطلوبة: بعد التثبيت ينزّل `ramen start` نموذجًا إن لم يكن لديك أي نموذج ويشغّل RAMen في الخلفية. يضيف المثبّت `~/.ramen/bin` إلى PATH في الصدفة لديك ويحفظ المحادثات المحفوظة في `~/.context-engine`؛ وتقول ملاحظة المثبّت نفسه إن `rm -rf ~/.ramen` يزيل البرنامج. تمرير برنامج نصي مباشرةً إلى الصدفة ينفّذ شيفرة من الإنترنت؛ فاقرأ البرنامج النصي أولًا."
       },
       "requirements": {
         "id": "requirements",
@@ -3310,7 +3310,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ما لم نتمكن من التحقق منه",
         "items": [
           "**السرعة والجودة.** كل أرقام القياس والادعاء بتطابق الإجابات صادرة عن الشركة الصانعة؛ ولم تُجرِ PromptQuorum اختبارات ولم تجد قياسات مستقلة.",
-          "**النضج.** ظهرت سبعة إصدارات من Desktop بين 6 و12 نوفمبر 2026 (من 1.0.0 إلى 1.4.2)، وتغيّر نطاق الخطة المجانية والأسعار وشروط الخصوصية خلال ستة أسابيع من الإصدار الأول؛ فتوقّع مزيدًا من التغيير وغيابًا لسجل طويل الأمد عن الاستقرار أو الدعم.",
+          "**النضج.** ظهرت سبعة إصدارات من Desktop بين 6 و12 نوفمبر 2026 (من 1.0.0 إلى 1.4.2)؛ وغيّرت ملاحظات الإصدارين 1.4.0 (9 نوفمبر) و1.4.1 (11 نوفمبر) نطاق الخطة المجانية، كما تغيّرت الأسعار وشروط الخصوصية خلال ستة أسابيع من الإصدار الأول؛ فتوقّع مزيدًا من التغيير وغيابًا لسجل طويل الأمد عن الاستقرار أو الدعم.",
           "**الشيفرة والتدقيق.** لم يُعثر على مستودع مصدر عام لـ Desktop ولا على تدقيق من جهة ثالثة؛ وتمنع اتفاقية الترخيص الهندسة العكسية إلا حيث يسمح القانون.",
           "**المتطلبات واستهلاك القرص.** لا تُنشر حدود دنيا للذاكرة العشوائية أو القرص أو إصدارات النظام، ولا تذكر الشركة الصانعة رقمًا لحجم المحادثات المحفوظة.",
           "**فحص الترخيص.** يُوصف فحص الترخيص عند بدء التشغيل في سياسة الخصوصية، لكن حركته الدقيقة لم تُفحص، ولا تذكر السياسة المدة التي يعمل فيها Desktop دون نجاح الفحص."
@@ -3353,7 +3353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "التطبيق": "[stillwarm](https://github.com/vimalnakrani08/stillwarm)",
-            "المنصات": "جُرّب على Mac؛ Linux متوقع؛ Windows لم يُجرَّب",
+            "المنصات": "README: جُرّب على Mac؛ Linux متوقع؛ Windows لم يُجرَّب",
             "السعر / الترخيص": "مجاني / MIT",
             "الفرق الرئيسي": "أداة مساعدة بلغة Python تؤتمت حفظ فتحات llama-server واستعادتها؛ آخر push في 7 يوليو 2026"
           }
@@ -3386,7 +3386,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "هل يعمل RAMen دون اتصال بالإنترنت؟",
-            "a": "بمجرد وجود نموذج على القرص، يشغّله RAMen Desktop على حاسوبك. وبحسب سياسة الخصوصية، لا يرسل بيانات إلا لفحص الترخيص عند بدء التشغيل بمفتاح، ولتنزيلات النماذج من Hugging Face، وللربط الاختياري بـ RAMen Online أو بنموذج سحابي. ولا تذكر السياسة المدة التي يعمل فيها Desktop دون نجاح فحص الترخيص، لذا اختبر استخدامك دون اتصال قبل الاعتماد عليه."
+            "a": "بمجرد وجود نموذج على القرص، يشغّله RAMen Desktop على حاسوبك. وبحسب سياسة الخصوصية (سارية منذ 17 نوفمبر 2026)، يرسل بيانات لفحص الترخيص عند بدء التشغيل بمفتاح ولتنزيلات النماذج من Hugging Face، إضافةً إلى عمليات الربط الاختيارية: RAMen Online أو نموذج سحابي بمفتاحك الخاص أو تطبيق مثل Claude Desktop يقرأ الإجابات عبر `ramen mcp`. وتقول السياسة إنه لا يُرسل شيء آخر، ولم تختبر PromptQuorum ذلك. ولا تذكر السياسة المدة التي يعمل فيها Desktop دون نجاح فحص الترخيص، لذا اختبر استخدامك دون اتصال قبل الاعتماد عليه."
           },
           {
             "q": "كم مساحة قرص تحتاجها المحادثات المحفوظة؟",
@@ -3409,7 +3409,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "RAMen Desktop طبقة proprietary فوق llama.cpp تحفظ المحادثات على القرص وتستأنف جلسات الوكلاء خلال ثوانٍ، وبحسب قياسات الشركة الصانعة تسرّع المحادثات الطويلة جدًا على أجهزة NVIDIA وApple silicon. وهو جزء من اشتراك: فالخطة المجانية لا تتضمنه، وتكلّف Pro مبلغ $1.99 شهريًا بعد فترة تجريبية مدتها 14 يومًا تطلب بطاقة. في المقابل لا يوجد مستودع مصدر عام لـ Desktop، وتغيّرت خططه وشروطه أكثر من مرة خلال ستة أسابيع من الإصدار الأول، ويتصل الاستخدام المدفوع بخادم ترخيص عند بدء التشغيل، وكل أرقام الأداء من الشركة الصانعة نفسها. يناسب من يشغّلون محادثات محلية طويلة أو وكلاء برمجة ويقبلون الاشتراك بعد التجربة؛ ومن يحتاج إلى خصوصية مدقَّقة أو ادعاءات سرعة موثَّقة أو أداة محلية مجانية فعليه أن يقارن أولًا حفظ الفتحات في llama.cpp وOllama وKoboldCpp."
+        "content": "RAMen Desktop طبقة proprietary فوق llama.cpp تحفظ المحادثات على القرص، وبحسب قياسات الشركة الصانعة تستأنف جلسات الوكلاء خلال ثوانٍ وتسرّع المحادثات الطويلة جدًا على أجهزة NVIDIA وApple silicon. وهو جزء من اشتراك: فالخطة المجانية لا تتضمنه، وتكلّف Pro مبلغ $1.99 شهريًا بعد فترة تجريبية مدتها 14 يومًا تطلب بطاقة. في المقابل لا يوجد مستودع مصدر عام لـ Desktop، وتغيّرت خططه وشروطه أكثر من مرة بعد الإصدار الأول (ملاحظات الإصدار 1.4.0 بتاريخ 9 نوفمبر و1.4.1 بتاريخ 11 نوفمبر 2026)، ويتصل الاستخدام المدفوع بخادم ترخيص عند بدء التشغيل، وكل أرقام الأداء من الشركة الصانعة نفسها. يناسب من يشغّلون محادثات محلية طويلة أو وكلاء برمجة ويقبلون الاشتراك بعد التجربة؛ ومن يحتاج إلى خصوصية مدقَّقة أو ادعاءات سرعة موثَّقة أو أداة محلية مجانية فعليه أن يقارن أولًا حفظ الفتحات في llama.cpp وOllama وKoboldCpp."
       },
       "sources": {
         "id": "sources",
@@ -3451,8 +3451,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/ramen-review-hero-zh.webp",
     "title": "RAMen 评测：面向 llama.cpp 的本地会话记忆、方案与隐私",
     "seoTitle": "RAMen 评测：本地 AI 记忆、价格、隐私与 API",
-    "intro": "RAMen 是 NEOTECH Inc. 推出的订阅制记忆套件。它的本地部分 RAMen Desktop 通过自带的专有 llama.cpp 构建在你的电脑上运行模型，把每次聊天保存到磁盘，重启后几秒内即可重新打开，并且据厂商称能让长聊天保持流畅。它支持 Apple silicon 的 Mac、Windows 10 和 11 以及 Linux，提供 OpenAI、Anthropic 和 Ollama 风格的本地 API，需要 Pro 或 Lifetime 方案，或 14 天试用；免费方案只覆盖在线记忆服务。本评测说明你要安装什么、要花多少钱、数据去向何处，以及哪些说法仅依据厂商自己的测量。",
-    "metaDescription": "RAMen 评测：基于 llama.cpp 的桌面应用，保存本地 AI 聊天，另有在线记忆服务。Pro 每月 $1.99 起，含免费方案限制、API 与隐私。",
+    "intro": "RAMen 是 NEOTECH Inc. 推出的订阅制记忆套件。它的本地部分 RAMen Desktop 通过自带的专有 llama.cpp 构建在你的电脑上运行模型，把每次聊天保存到磁盘，并且据厂商称，重启后几秒内即可重新打开，长聊天也能保持流畅。它支持 Apple silicon 的 Mac、Windows 10 和 11 以及 Linux，提供 OpenAI、Anthropic 和 Ollama 风格的本地 API，需要 Pro 或 Lifetime 方案，或 14 天试用；免费方案只覆盖在线记忆服务。本评测说明你要安装什么、要花多少钱、数据去向何处，以及哪些说法仅依据厂商自己的测量。",
+    "metaDescription": "RAMen 评测：基于 llama.cpp 的桌面应用，保存本地 AI 聊天，另有在线记忆服务。涵盖安装、付费方案、免费方案限制、API 与隐私。",
     "twitterDescription": "RAMen 评测：基于 llama.cpp 的本地应用，把每次聊天保存到磁盘，据厂商称可加快长聊天。免费方案不含桌面应用。价格、API、隐私。",
     "audience": "用本地模型进行长对话或运行编码智能体，想了解 RAMen Desktop 会安装什么、花多少钱、通过网络发送什么，以及哪些速度说法来自厂商自己的读者。",
     "readTime": "阅读约7分钟",
@@ -3567,7 +3567,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "你用一行命令安装、启动，再把编码智能体或聊天应用指向它；RAMen 会记住每次对话，重启后模型无需重新读取。"
+            "text": "你用一行命令安装、启动，再把编码智能体或聊天应用指向它；据厂商称，RAMen 会记住每次对话，重启后模型无需重新读取。"
           }
         ],
         "items": [
@@ -3632,7 +3632,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "获取方式": "[RAMen 隐私政策](https://getramenai.com/privacy.html)；[许可协议](https://getramenai.com/terms.html)；[退款政策](https://getramenai.com/refunds.html)"
           }
         ],
-        "note": "核查的版本：1.4.2（2026 年 11 月 12 日），核查于 2026 年 12 月 22 日。需要终端：安装后，如果你没有模型，`ramen start` 会下载一个并让 RAMen 在后台运行。安装程序会把 `~/.ramen/bin` 加入 shell 的 PATH，并把保存的聊天放在 `~/.context-engine`；安装程序自己的说明称，`rm -rf ~/.ramen` 可删除该程序。"
+        "note": "核查的版本：1.4.2（2026 年 11 月 12 日），核查于 2026 年 12 月 22 日。需要终端：安装后，如果你没有模型，`ramen start` 会下载一个并让 RAMen 在后台运行。安装程序会把 `~/.ramen/bin` 加入 shell 的 PATH，并把保存的聊天放在 `~/.context-engine`；安装程序自己的说明称，`rm -rf ~/.ramen` 可删除该程序。把脚本直接通过管道交给 shell 会执行来自互联网的代码，请先阅读该脚本。"
       },
       "requirements": {
         "id": "requirements",
@@ -3790,7 +3790,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "我们无法核实的内容",
         "items": [
           "**速度与质量。**所有基准测试数据以及回答完全一致的说法都来自厂商；PromptQuorum 没有做任何测试，也没有找到独立测量。",
-          "**成熟度。**2026 年 11 月 6 日至 12 日间发布了七个 Desktop 版本（1.0.0 到 1.4.2），免费方案范围、价格和隐私条款在首个版本发布后六周内都有变动，因此预计还会有变化，也没有关于稳定性或支持的长期记录。",
+          "**成熟度。**2026 年 11 月 6 日至 12 日间发布了七个 Desktop 版本（1.0.0 到 1.4.2），1.4.0（11 月 9 日）和 1.4.1（11 月 11 日）的发布说明改变了免费方案的范围，价格和隐私条款也在首个版本发布后六周内有变动，因此预计还会有变化，也没有关于稳定性或支持的长期记录。",
           "**源代码与审计。**没有找到 Desktop 的公开源代码仓库，也没有找到第三方审计；许可协议禁止逆向工程，法律允许的情形除外。",
           "**系统要求与磁盘占用。**没有公布最低内存、磁盘或系统版本，厂商也没有给出保存的聊天占用多大空间。",
           "**许可证检查。**隐私政策描述了启动时的许可证检查，但其具体流量未经检查，政策也没有说明 Desktop 在检查未成功时能运行多久。"
@@ -3833,7 +3833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "应用": "[stillwarm](https://github.com/vimalnakrani08/stillwarm)",
-            "平台": "已在 Mac 上测试；预计支持 Linux；Windows 未测试",
+            "平台": "README：已在 Mac 上测试；预计支持 Linux；Windows 未测试",
             "价格 / 许可证": "免费 / MIT",
             "主要区别": "自动化 llama-server 槽位保存与恢复的 Python 辅助工具；最后一次 push 在 2026 年 7 月 7 日"
           }
@@ -3866,7 +3866,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "RAMen 可以离线使用吗？",
-            "a": "模型一旦在磁盘上，RAMen Desktop 就在你的电脑上运行它。据隐私政策，它只在以下情况发送数据：使用密钥时启动时的许可证检查、从 Hugging Face 下载模型，以及可选地关联 RAMen Online 或云模型。政策没有说明 Desktop 在许可证检查未成功时能运行多久，因此在依赖离线使用之前请先自己测试。"
+            "a": "模型一旦在磁盘上，RAMen Desktop 就在你的电脑上运行它。据隐私政策（2026 年 11 月 17 日生效），它会为使用密钥时启动时的许可证检查和从 Hugging Face 下载模型发送数据，另外还有可选的关联：RAMen Online、使用你自己密钥的云模型，或像 Claude Desktop 这样通过 `ramen mcp` 读取答案的应用。政策称不会发送其他内容，PromptQuorum 未对此做过测试。政策没有说明 Desktop 在许可证检查未成功时能运行多久，因此在依赖离线使用之前请先自己测试。"
           },
           {
             "q": "保存的聊天需要多少磁盘空间？",
@@ -3889,7 +3889,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "RAMen Desktop 是 llama.cpp 之上的专有层，把聊天保存到磁盘，几秒内恢复智能体会话，并且据厂商的测量，能加快 NVIDIA 和 Apple silicon 机器上的超长对话。它属于订阅制：免费方案不含它，Pro 在需要绑卡的 14 天试用后为每月 $1.99。另一方面，Desktop 没有公开源代码仓库，其方案和条款在首个版本发布后六周内多次变动，付费使用会在启动时联系许可证服务器，而且所有性能数字都来自厂商自己。它适合运行长本地聊天或编码智能体、并愿意在试用后订阅的人；需要经过审计的隐私保障、经过验证的速度说法或免费本地工具的人，应先比较 llama.cpp 的槽位保存、Ollama 和 KoboldCpp。"
+        "content": "RAMen Desktop 是 llama.cpp 之上的专有层，把聊天保存到磁盘，并且据厂商的测量，几秒内即可恢复智能体会话，还能加快 NVIDIA 和 Apple silicon 机器上的超长对话。它属于订阅制：免费方案不含它，Pro 在需要绑卡的 14 天试用后为每月 $1.99。另一方面，Desktop 没有公开源代码仓库，其方案和条款在首个版本发布后多次变动（发布说明：1.4.0 为 2026 年 11 月 9 日，1.4.1 为 11 月 11 日），付费使用会在启动时联系许可证服务器，而且所有性能数字都来自厂商自己。它适合运行长本地聊天或编码智能体、并愿意在试用后订阅的人；需要经过审计的隐私保障、经过验证的速度说法或免费本地工具的人，应先比较 llama.cpp 的槽位保存、Ollama 和 KoboldCpp。"
       },
       "sources": {
         "id": "sources",
@@ -3931,8 +3931,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "heroImage": "/images/ramen-review-hero-ko.webp",
     "title": "RAMen 리뷰: llama.cpp용 로컬 세션 메모리, 플랜, 개인정보",
     "seoTitle": "RAMen 리뷰: 로컬 AI 메모리, 가격, 개인정보, API",
-    "intro": "RAMen은 NEOTECH Inc.가 내놓은 구독형 메모리 제품군입니다. 로컬 부분인 RAMen Desktop은 자체 독점 llama.cpp 빌드로 내 컴퓨터에서 모델을 실행하고, 모든 채팅을 디스크에 저장해 재시작 후에도 몇 초 만에 다시 열며, 개발사에 따르면 긴 채팅도 빠르게 유지합니다. Apple silicon Mac, Windows 10과 11, Linux에서 동작하고, OpenAI, Anthropic, Ollama 방식의 로컬 API를 제공하며, Pro 또는 Lifetime 플랜이나 14일 체험이 필요합니다. 무료 플랜은 온라인 메모리 서비스만 해당합니다. 이 리뷰는 무엇을 설치하는지, 비용이 얼마인지, 데이터가 어디로 가는지, 그리고 어떤 주장이 개발사 자체 측정에만 근거하는지를 다룹니다.",
-    "metaDescription": "RAMen 리뷰: 로컬 AI 채팅을 저장하는 llama.cpp 기반 데스크톱 앱과 온라인 메모리 서비스. Pro는 월 $1.99부터, 무료 플랜 제한, API, 개인정보를 정리했습니다.",
+    "intro": "RAMen은 NEOTECH Inc.가 내놓은 구독형 메모리 제품군입니다. 로컬 부분인 RAMen Desktop은 자체 독점 llama.cpp 빌드로 내 컴퓨터에서 모델을 실행하고, 모든 채팅을 디스크에 저장하며, 개발사에 따르면 재시작 후에도 몇 초 만에 다시 열고 긴 채팅도 빠르게 유지합니다. Apple silicon Mac, Windows 10과 11, Linux에서 동작하고, OpenAI, Anthropic, Ollama 방식의 로컬 API를 제공하며, Pro 또는 Lifetime 플랜이나 14일 체험이 필요합니다. 무료 플랜은 온라인 메모리 서비스만 해당합니다. 이 리뷰는 무엇을 설치하는지, 비용이 얼마인지, 데이터가 어디로 가는지, 그리고 어떤 주장이 개발사 자체 측정에만 근거하는지를 다룹니다.",
+    "metaDescription": "RAMen 리뷰: 로컬 AI 채팅을 저장하는 llama.cpp 기반 데스크톱 앱과 온라인 메모리 서비스. 유료 플랜, 무료 플랜 제한, API, 개인정보를 정리했습니다.",
     "twitterDescription": "RAMen 리뷰: 모든 채팅을 디스크에 저장하고 개발사에 따르면 긴 채팅을 빠르게 하는 로컬 llama.cpp 앱. 무료 플랜에는 데스크톱 앱이 없습니다. 가격, API, 개인정보.",
     "audience": "긴 대화나 코딩 에이전트에 로컬 모델을 쓰면서 RAMen Desktop이 무엇을 설치하고, 비용이 얼마이며, 네트워크로 무엇을 보내는지, 그리고 어떤 속도 주장이 개발사 자체의 것인지 알고 싶은 분.",
     "readTime": "7분 읽기",
@@ -4047,7 +4047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "type": "plain-terms",
-            "text": "한 줄 명령으로 설치해 실행한 뒤 코딩 에이전트나 채팅 앱을 연결합니다. RAMen이 각 대화를 기억하므로 재시작 후 모델이 대화를 다시 읽을 때까지 기다릴 필요가 없습니다."
+            "text": "한 줄 명령으로 설치해 실행한 뒤 코딩 에이전트나 채팅 앱을 연결합니다. 개발사에 따르면 RAMen이 각 대화를 기억하므로 재시작 후 모델이 대화를 다시 읽을 때까지 기다릴 필요가 없습니다."
           }
         ],
         "items": [
@@ -4112,7 +4112,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             "입수 방법": "[RAMen 개인정보 처리방침](https://getramenai.com/privacy.html), [라이선스 계약](https://getramenai.com/terms.html), [환불 정책](https://getramenai.com/refunds.html)"
           }
         ],
-        "note": "확인한 버전: 1.4.2(2026년 11월 12일), 2026년 12월 22일 확인. 터미널이 필요합니다. 설치 후 `ramen start`는 모델이 없으면 내려받고 RAMen을 백그라운드에서 실행합니다. 설치 프로그램은 셸 PATH에 `~/.ramen/bin`을 추가하고 저장된 채팅을 `~/.context-engine`에 보관하며, 설치 프로그램 자체 안내에 따르면 `rm -rf ~/.ramen`으로 프로그램을 제거할 수 있습니다."
+        "note": "확인한 버전: 1.4.2(2026년 11월 12일), 2026년 12월 22일 확인. 터미널이 필요합니다. 설치 후 `ramen start`는 모델이 없으면 내려받고 RAMen을 백그라운드에서 실행합니다. 설치 프로그램은 셸 PATH에 `~/.ramen/bin`을 추가하고 저장된 채팅을 `~/.context-engine`에 보관하며, 설치 프로그램 자체 안내에 따르면 `rm -rf ~/.ramen`으로 프로그램을 제거할 수 있습니다. 스크립트를 셸에 바로 파이프로 넘기면 인터넷의 코드를 실행하게 되므로, 먼저 스크립트를 읽어 보세요."
       },
       "requirements": {
         "id": "requirements",
@@ -4270,7 +4270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "확인하지 못한 내용",
         "items": [
           "**속도와 품질.** 모든 벤치마크 수치와 동일한 답변이라는 주장은 개발사에서 나온 것이며, PromptQuorum은 테스트를 하지 않았고 독립적인 측정도 찾지 못했습니다.",
-          "**성숙도.** 2026년 11월 6일부터 12일 사이에 Desktop 릴리스가 일곱 번(1.0.0~1.4.2) 나왔고, 무료 플랜 범위, 가격, 개인정보 약관이 첫 릴리스 후 6주 안에 바뀌었으므로 앞으로도 변경을 예상해야 하며 안정성이나 지원에 대한 장기 기록은 없습니다.",
+          "**성숙도.** 2026년 11월 6일부터 12일 사이에 Desktop 릴리스가 일곱 번(1.0.0~1.4.2) 나왔고, 1.4.0(11월 9일)과 1.4.1(11월 11일)의 릴리스 노트가 무료 플랜 범위를 바꿨으며 가격과 개인정보 약관도 첫 릴리스 후 6주 안에 바뀌었으므로 앞으로도 변경을 예상해야 하며 안정성이나 지원에 대한 장기 기록은 없습니다.",
           "**소스와 감사.** Desktop의 공개 소스 저장소도 제3자 감사도 찾지 못했습니다. 라이선스 계약은 법이 허용하는 경우를 제외하고 리버스 엔지니어링을 금지합니다.",
           "**요구 사항과 디스크 사용량.** 최소 RAM, 디스크, OS 버전은 공개되지 않았고, 저장된 채팅의 크기에 대해서도 개발사는 수치를 제시하지 않습니다.",
           "**라이선스 확인.** 시작 시 라이선스 확인은 개인정보 처리방침에 설명되어 있지만 정확한 트래픽은 검사하지 않았고, 확인에 성공하지 못한 채 Desktop이 얼마나 오래 동작하는지는 처리방침에 나와 있지 않습니다."
@@ -4313,7 +4313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "앱": "[stillwarm](https://github.com/vimalnakrani08/stillwarm)",
-            "플랫폼": "Mac에서 테스트, Linux 예상, Windows 미테스트",
+            "플랫폼": "README: Mac에서 테스트, Linux 예상, Windows 미테스트",
             "가격 / 라이선스": "무료 / MIT",
             "핵심 차이": "llama-server 슬롯 저장과 복원을 자동화하는 Python 도우미. 마지막 push는 2026년 7월 7일"
           }
@@ -4346,7 +4346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "RAMen은 오프라인에서 동작하나요?",
-            "a": "모델이 디스크에 있으면 RAMen Desktop은 내 컴퓨터에서 그것을 실행합니다. 개인정보 처리방침에 따르면 키를 쓸 때 시작 시 라이선스 확인, Hugging Face에서 모델 다운로드, RAMen Online이나 클라우드 모델과의 선택적 연결에서만 데이터를 보냅니다. 라이선스 확인에 성공하지 못한 채 Desktop이 얼마나 오래 동작하는지는 처리방침에 나와 있지 않으므로, 의존하기 전에 오프라인 사용을 직접 시험해 보세요."
+            "a": "모델이 디스크에 있으면 RAMen Desktop은 내 컴퓨터에서 그것을 실행합니다. 개인정보 처리방침(2026년 11월 17일 시행)에 따르면 키를 쓸 때 시작 시 라이선스 확인과 Hugging Face에서 모델 다운로드를 위해 데이터를 보내며, 선택적 연결로는 RAMen Online, 내 키를 쓰는 클라우드 모델, `ramen mcp`로 답변을 읽는 Claude Desktop 같은 앱이 있습니다. 처리방침은 그 밖에는 보내지 않는다고 밝히지만 PromptQuorum은 이를 시험하지 않았습니다. 라이선스 확인에 성공하지 못한 채 Desktop이 얼마나 오래 동작하는지는 처리방침에 나와 있지 않으므로, 의존하기 전에 오프라인 사용을 직접 시험해 보세요."
           },
           {
             "q": "저장된 채팅에는 디스크 공간이 얼마나 필요한가요?",
@@ -4369,7 +4369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "verdict": {
         "id": "verdict",
         "title": "총평",
-        "content": "RAMen Desktop은 llama.cpp 위에 얹은 독점 계층으로, 채팅을 디스크에 저장하고 에이전트 세션을 몇 초 만에 재개하며, 개발사의 측정에 따르면 NVIDIA와 Apple silicon 기기에서 아주 긴 대화를 빠르게 합니다. 구독의 일부로, 무료 플랜에는 포함되지 않고 Pro는 카드가 필요한 14일 체험 뒤 월 $1.99입니다. 반면 Desktop의 공개 소스 저장소가 없고, 플랜과 약관이 첫 릴리스 후 6주 안에 여러 차례 바뀌었으며, 유료 사용 시 시작할 때 라이선스 서버에 접속하고, 모든 성능 수치가 개발사 자체의 것입니다. 긴 로컬 채팅이나 코딩 에이전트를 돌리며 체험 후 구독을 받아들일 수 있는 분에게 맞습니다. 감사된 개인정보 보호, 검증된 속도 주장, 무료 로컬 도구가 필요하다면 먼저 llama.cpp 슬롯 저장, Ollama, KoboldCpp를 비교해 보세요."
+        "content": "RAMen Desktop은 llama.cpp 위에 얹은 독점 계층으로, 채팅을 디스크에 저장하고, 개발사의 측정에 따르면 에이전트 세션을 몇 초 만에 재개하며 NVIDIA와 Apple silicon 기기에서 아주 긴 대화를 빠르게 합니다. 구독의 일부로, 무료 플랜에는 포함되지 않고 Pro는 카드가 필요한 14일 체험 뒤 월 $1.99입니다. 반면 Desktop의 공개 소스 저장소가 없고, 플랜과 약관이 첫 릴리스 후 여러 차례 바뀌었으며(릴리스 노트 1.4.0은 2026년 11월 9일, 1.4.1은 11월 11일), 유료 사용 시 시작할 때 라이선스 서버에 접속하고, 모든 성능 수치가 개발사 자체의 것입니다. 긴 로컬 채팅이나 코딩 에이전트를 돌리며 체험 후 구독을 받아들일 수 있는 분에게 맞습니다. 감사된 개인정보 보호, 검증된 속도 주장, 무료 로컬 도구가 필요하다면 먼저 llama.cpp 슬롯 저장, Ollama, KoboldCpp를 비교해 보세요."
       },
       "sources": {
         "id": "sources",
