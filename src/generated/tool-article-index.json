@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 460,
+    "totalCount": 461,
     "capped": true
   },
   "llama.cpp": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 222,
+    "totalCount": 223,
     "capped": true
   },
   "Atomic Chat": {
@@ -11035,14 +11035,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "notely-voice-review",
-        "title": "Notely Voice Review: Voice Notes on Your Phone and Live Translator",
-        "url": "/power-local-llm/notely-voice-review",
-        "dateModified": "2026-12-21",
+        "slug": "turnstone-review",
+        "title": "Turnstone Review: Desktop AI Agents on Your Own AI Plan, with Ollama as a Local Option",
+        "url": "/power-local-llm/turnstone-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 42,
+    "totalCount": 43,
     "capped": true
   },
   "FluidVoice": {
@@ -15234,7 +15234,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 324,
+    "totalCount": 325,
     "capped": true
   },
   "Qdrant": {
@@ -18350,9 +18350,17 @@
         "url": "/power-local-llm/silverbullet-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Netron": {
@@ -18367,6 +18375,36 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "Turnstone": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "turnstone-review",
+        "title": "Turnstone Review: Desktop AI Agents on Your Own AI Plan, with Ollama as a Local Option",
+        "url": "/power-local-llm/turnstone-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "Docmost": {

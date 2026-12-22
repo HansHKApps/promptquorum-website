@@ -255,6 +255,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'grist': 'grist',
   'silverbullet': 'silverbullet',
   'netron': 'netron',
+  'turnstone': 'turnstone',
   'docmost': 'docmost',
   'pygpt': 'pygpt',
   'qownnotes': 'qownnotes',
