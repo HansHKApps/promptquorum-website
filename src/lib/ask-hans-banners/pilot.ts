@@ -78,7 +78,7 @@ export const ASK_HANS_BANNER_GROUPS: Readonly<Record<string, AskHansBannerEntry>
   '/prompt-engineering/prompt-framework-selection-for-teams': { top: true, variant: 'B', wave: 2 },
   '/prompt-engineering/how-prompt-engineering-evolved': { top: true, variant: 'C', wave: 2 },
   '/prompt-engineering/prompt-version-control-workflows': { top: true, variant: 'D', wave: 2 },
-  '/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'A', wave: 2 },
+  '/prompt-bites/local-ai-trend-hybrid-local-cloud-routing': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'A', wave: 2 },
   '/power-local-llm/autogpt-local-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'B', wave: 2 },
   '/power-local-llm/enclave-ai-review': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'C', wave: 2 },
   '/prompt-bites/ollama-vs-lm-studio': { top: true, mid40: true, mid70: true, panel: 'left', variant: 'D', wave: 2 },

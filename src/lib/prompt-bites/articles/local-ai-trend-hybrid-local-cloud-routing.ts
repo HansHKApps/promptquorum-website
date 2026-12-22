@@ -1,4 +1,4 @@
-// Slug: local-ai-trend-2027-hybrid-local-cloud-routing
+// Slug: local-ai-trend-hybrid-local-cloud-routing
 // Part 6 of 10 — "Local AI Trends 2027" prompt-bites series.
 // Differentiation note: this is a MARKET/PRODUCT-CATEGORY trend piece, not a
 // how-to. hybrid-local-cloud-llm-strategy.ts already covers the DIY routing
