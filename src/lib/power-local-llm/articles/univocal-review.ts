@@ -4,7 +4,8 @@
 // Primary sources read 2026-12-22 on univocalapp.com (home, /download, /downloading, /purchase, /changelog, /privacy, /alternatives); Apple Support mh40584 (Dictation) and mh27448 (Speak Selection) read the same day.
 // Latest changelog entry: 0.3.41 on 2026-12-19. Holiday price $27.30 until 31 December (purchase page, year not stated); list price $39.
 // One first-hand session (hands-on test, version 0.3.33, 2026-11-13); not a full evaluation. Stale-project warning is OFF (3 days since version 0.3.41 on 2026-12-19).
-// No founderReviewedDate and no hqCountry on purpose: the privacy page names NarNar Labs LLC but no address, country or governing law.
+// No founderReviewedDate (a plain maker comment is not a badge). Tile hqCountry is US: https://univocalapp.com/terms/ section 20 calls NarNar Labs LLC a Pennsylvania limited liability company, USA, and section 19 sets Pennsylvania law; founder and postal address are not stated.
+// Terms page (read 2026-12-22) also lists third-party components: whisper.cpp (MIT), Kokoro-82M (Apache 2.0), Supertonic 3 (Open RAIL-M, speech synthesis for Korean and some other languages), OpenAI Whisper weights (MIT).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -48,10 +49,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'According to its maker, yes: both directions run on your Mac, and nothing you dictate or read is sent anywhere. The first launch still downloads about 1.2 GB of speech software and models, and licence and update checks use the internet. The code is not published, and PromptQuorum did not inspect network traffic, so the claim is the maker\'s own.',
         bullets: [
           'Select text and press Option-Shift-R to hear it read; hold the right Option key to dictate. Both shortcuts can be changed.',
-          'Pricing: $39 once, one licence for up to three Macs, a 14-day trial without card or account, and a 30-day refund. The purchase page, read on 22 December 2026, lists a holiday price of $27.30 until 31 December.',
+          'Pricing: $39 once, one licence for up to three Macs, a 14-day trial without card or account, and a 30-day refund. A holiday price of $27.30 is listed until 31 December.',
           'The site names the Kokoro voices and, on macOS 26, Apple\'s on-device speech recognition for live typing, but not the dictation model.',
           'Apple silicon Macs with macOS 14 or later only; no Intel, Windows, iPhone or Android version.',
-          'Univocal Connect lets other local apps send text for reading; an Obsidian connection and a Chromium browser extension are listed.',
+          'Univocal Connect lets other local apps send text for reading; an Obsidian plugin and a Chromium browser extension are listed.',
         ],
         updatedDate: '2026-12-22',
       },
@@ -92,8 +93,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Local claim: both directions run on the Mac; the first-run download, licence checks and daily update checks still use the internet.',
-          'License and maker: proprietary, published by NarNar Labs LLC; no source repository was found and the maker\'s country is not stated.',
-          'Price: $39 once with a 14-day trial; the purchase page lists a holiday price of $27.30 until 31 December (read on 22 December 2026).',
+          'License and maker: proprietary, published by NarNar Labs LLC, which its licence terms call a Pennsylvania limited liability company in the USA; no source repository was found.',
+          'Price: $39 once with a 14-day trial; a holiday price of $27.30 is listed until 31 December.',
           'Maintenance: the changelog lists version 0.3.41 on 19 December 2026, with releases since 0.3.0 on 29 July 2026.',
           'Gaps: Apple silicon and macOS 14 or later only, no named dictation model, and nothing in the pages about code signing.',
         ],
@@ -159,7 +160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'What Univocal Is',
         content: [
           '**Univocal is a voice utility with two functions: read aloud and dictation.** You select text and press a shortcut to hear it, or hold a key, speak and release to have text typed at the cursor, for example in a mail client, a note or a chat.',
-          'It is published by NarNar Labs LLC. The maker\'s pages do not name a founder, a country or a postal address, only a support email. This review rests on the pages listed under Sources; PromptQuorum also ran one first-hand session on a 24 GB M4 Pro Mac with version 0.3.33 (see Related Reading), a first look and not a full evaluation: dictation worked in English, French and German, reading selected text aloud did not start. Later releases were not part of that session. Voice quality, accuracy and speed are still not rated here.',
+          'It is published by NarNar Labs LLC. The licence terms name it as a Pennsylvania limited liability company in the USA, with Pennsylvania law governing the terms; the maker\'s pages do not name a founder or a postal address, only a support email. This review rests on the pages listed under Sources; PromptQuorum also ran one first-hand session on a 24 GB M4 Pro Mac with version 0.3.33 (see Related Reading), a first look and not a full evaluation: dictation worked in English, French and German, reading selected text aloud did not start. Later releases were not part of that session. Voice quality, accuracy and speed are still not rated here.',
         ],
       },
       howToGetStarted: {
@@ -198,8 +199,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dictation.** Text lands at the cursor, with punctuation, casing and paragraph breaks inferred as you speak; live typing since version 0.3.17, switched off by default for new installs from version 0.3.28.',
           '**32 languages.** Reading and dictation share the language list, and the changelog describes mixed-language dictation.',
           '**Web pages.** The changelog lists reading from Safari (0.3.34), reading web pages with the read shortcut (0.3.35) and more supported browsers (0.3.38); it also lists a Zotero plugin and PreviewMD as downloads from Settings (0.3.34).',
-          '**Univocal Connect.** Other local apps can send text to be read; an Obsidian connection and a read-aloud extension for Chrome, Edge, Brave, Vivaldi and Arc are listed.',
-          '**History.** The changelog (0.3.27) lists recent dictations and reads in the app; the number of entries kept was not confirmed.',
+          '**Univocal Connect.** Other local apps can send text to be read; an Obsidian plugin and a read-aloud extension for Chrome, Edge, Brave, Vivaldi and Arc are listed.',
+          '**History.** According to the privacy page, the last 20 dictations and the last 10 texts read aloud are kept on the Mac; text read through Connect is not added.',
           '**Interface languages.** The changelog (0.3.22) lists Japanese, Chinese, Korean and Spanish translations of the app; German and French interfaces were not confirmed on the pages read.',
         ],
       },
@@ -207,7 +208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: 'Models and Hardware',
         content: [
-          '**The maker names Kokoro for reading voices and Apple\'s SpeechAnalyzer for a live draft on macOS 26, but does not name its dictation model.** The privacy page says speech software comes from PyPI and models from Hugging Face, about 1.2 GB in total, and that a local engine listens on the Mac at 127.0.0.1:8787. Whisper and Parakeet are not mentioned on any page read.',
+          '**The maker names Kokoro for reading voices and Apple\'s SpeechAnalyzer for a live draft on macOS 26, but does not name its dictation model.** The privacy page says speech software comes from PyPI and models from Hugging Face, about 1.2 GB in total, and that a local engine listens on the Mac at 127.0.0.1:8787. The licence terms list whisper.cpp and OpenAI Whisper weights among the third-party components and name Supertonic 3 as a speech-synthesis model for Korean and some other languages, but do not say which model handles dictation; Parakeet is not mentioned.',
           'Requirements are an Apple silicon Mac and macOS 14 or later. Some reading languages, Korean and German among them, fetch about 400 MB more on first use. No RAM figure and no speed or accuracy numbers are published.',
         ],
       },
@@ -348,7 +349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Does Univocal work offline?',
-            a: 'The purchase page says dictation works offline after the first-run download. The privacy page describes the licence check as failing open, so it should not block use when offline. PromptQuorum did not test it offline.',
+            a: 'The purchase page says dictation works offline after the first-run download. The privacy page says that if the licence service cannot be reached, Univocal keeps working, so offline use should not be blocked. PromptQuorum did not test it offline.',
           },
           {
             q: 'Is my voice sent to the cloud?',
@@ -356,7 +357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which speech model does Univocal use?',
-            a: 'The pages name Kokoro voices for reading and Apple voices on older macOS versions, but not the dictation model. Whisper and Parakeet are not mentioned.',
+            a: 'The pages name Kokoro voices for reading. The licence terms list whisper.cpp and OpenAI Whisper weights among the third-party components and name Supertonic 3 as a speech-synthesis model for Korean and some other languages, but do not say which model handles dictation; Parakeet is not mentioned.',
           },
           {
             q: 'Can I use one licence on several Macs?',
@@ -364,11 +365,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Who makes Univocal?',
-            a: 'NarNar Labs LLC. The pages do not state its country or a founder.',
+            a: 'NarNar Labs LLC, which its licence terms call a Pennsylvania limited liability company in the USA. The pages do not name a founder.',
           },
           {
             q: 'How does Univocal differ from macOS Dictation and Speak Selection?',
-            a: 'Apple\'s support pages, read on 22 December 2026, describe both as built into macOS: Dictation in Keyboard settings, and Speak Selection under Accessibility with Option-Esc as the default shortcut. Both are free. Univocal is a separate paid app, and PromptQuorum did not compare the quality of the two approaches.',
+            a: 'Apple\'s support pages, read on 22 December 2026, describe both as built into macOS: Dictation in Keyboard settings, and Speak Selection under Accessibility with Option-Esc as the default shortcut. Both ship with macOS at no separate charge. Univocal is a separate paid app, and PromptQuorum did not compare the quality of the two approaches.',
           },
           {
             q: 'Can Univocal transcribe audio files or meetings?',
@@ -392,6 +393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Downloading and first launch](https://univocalapp.com/downloading/) — installer file name and setup.',
           '[Purchase page](https://univocalapp.com/purchase/) — price, trial, licence and refund terms.',
           '[Changelog](https://univocalapp.com/changelog/) — version history; version 0.3.41 dated 19 December 2026, read on 22 December 2026.',
+          '[Licence terms](https://univocalapp.com/terms/) — legal entity, governing law, third-party components, read on 22 December 2026.',
           '[Apple Support: Dictation on Mac](https://support.apple.com/guide/mac-help/mh40584/mac) and [Speak Selection](https://support.apple.com/guide/mac-help/mh27448/mac) — the built-in macOS features, read on 22 December 2026.',
           '[Privacy policy](https://univocalapp.com/privacy/) — data handling and network hosts.',
           '[Alternatives page](https://univocalapp.com/alternatives/) — shortcuts, permissions and the maker\'s own comparisons.',
@@ -450,10 +452,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Laut Hersteller ja: Beide Richtungen laufen auf Ihrem Mac, und nichts, was Sie diktieren oder vorlesen lassen, wird irgendwohin gesendet. Beim ersten Start werden dennoch etwa 1,2 GB Sprachsoftware und Modelle heruntergeladen, und Lizenz- und Update-Prüfungen nutzen das Internet. Der Code ist nicht veröffentlicht, und PromptQuorum hat den Netzwerkverkehr nicht untersucht; die Aussage stammt also vom Hersteller selbst.',
         bullets: [
           'Text markieren und Option-Shift-R drücken, um ihn vorlesen zu lassen; zum Diktieren die rechte Option-Taste gedrückt halten. Beide Kürzel lassen sich ändern.',
-          'Preise: einmalig 39 $, eine Lizenz für bis zu drei Macs, 14 Tage Testphase ohne Karte und ohne Konto sowie 30 Tage Rückgaberecht. Die Kaufseite, gelesen am 22. Dezember 2026, nennt bis 31. Dezember einen Aktionspreis von 27,30 $.',
+          'Preise: einmalig 39 $, eine Lizenz für bis zu drei Macs, 14 Tage Testphase ohne Karte und ohne Konto sowie 30 Tage Rückgaberecht. Bis 31. Dezember ist ein Aktionspreis von 27,30 $ gelistet.',
           'Die Website nennt die Kokoro-Stimmen und unter macOS 26 Apples Spracherkennung auf dem Gerät für die Live-Eingabe, aber nicht das Diktiermodell.',
           'Nur Apple-silicon-Macs mit macOS 14 oder neuer; keine Version für Intel, Windows, iPhone oder Android.',
-          'Univocal Connect lässt andere lokale Apps Text zum Vorlesen senden; eine Obsidian-Anbindung und eine Browser-Erweiterung für Chromium sind aufgeführt.',
+          'Univocal Connect lässt andere lokale Apps Text zum Vorlesen senden; ein Obsidian-Plugin und eine Browser-Erweiterung für Chromium sind aufgeführt.',
         ],
         updatedDate: '2026-12-22',
       },
@@ -494,8 +496,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Lokale Aussage: Beide Richtungen laufen auf dem Mac; der Download beim ersten Start, Lizenzprüfungen und tägliche Update-Prüfungen nutzen weiterhin das Internet.',
-          'Lizenz und Hersteller: proprietär, veröffentlicht von NarNar Labs LLC; es wurde kein Quellcode-Repository gefunden, und das Land des Herstellers wird nicht genannt.',
-          'Preis: einmalig 39 $ mit 14 Tagen Testphase; die Kaufseite nennt bis 31. Dezember einen Aktionspreis von 27,30 $ (gelesen am 22. Dezember 2026).',
+          'Lizenz und Hersteller: proprietär, veröffentlicht von NarNar Labs LLC, laut Lizenzbedingungen einer Limited Liability Company aus Pennsylvania (USA); es wurde kein Quellcode-Repository gefunden.',
+          'Preis: einmalig 39 $ mit 14 Tagen Testphase; bis 31. Dezember ist ein Aktionspreis von 27,30 $ gelistet.',
           'Pflege: Das Änderungsprotokoll nennt Version 0.3.41 vom 19. Dezember 2026, mit Veröffentlichungen seit 0.3.0 am 29. Juli 2026.',
           'Lücken: nur Apple Silicon und macOS 14 oder neuer, kein genanntes Diktiermodell, und auf den Seiten steht nichts zur Code-Signierung.',
         ],
@@ -561,7 +563,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Was Univocal ist',
         content: [
           '**Univocal ist ein Sprach-Werkzeug mit zwei Funktionen: Vorlesen und Diktat.** Sie markieren Text und drücken ein Kürzel, um ihn zu hören, oder halten eine Taste gedrückt, sprechen und lassen los, damit der Text am Cursor getippt wird, zum Beispiel in einem Mailprogramm, einer Notiz oder einem Chat.',
-          'Veröffentlicht wird die App von NarNar Labs LLC. Die Seiten des Herstellers nennen weder einen Gründer noch ein Land oder eine Postanschrift, nur eine Support-E-Mail-Adresse. Diese Rezension stützt sich auf die unter Quellen aufgeführten Seiten; PromptQuorum hat außerdem eine Sitzung aus erster Hand auf einem M4-Pro-Mac mit 24 GB und Version 0.3.33 durchgeführt (siehe Weiterführende Artikel), einen ersten Blick und keine vollständige Bewertung: Das Diktieren funktionierte auf Englisch, Französisch und Deutsch, das Vorlesen markierten Textes startete nicht. Spätere Versionen waren nicht Teil dieser Sitzung. Stimmqualität, Genauigkeit und Geschwindigkeit werden hier weiterhin nicht bewertet.',
+          'Veröffentlicht wird die App von NarNar Labs LLC. Laut den Lizenzbedingungen ist sie eine Limited Liability Company aus Pennsylvania (USA), und für die Bedingungen gilt das Recht von Pennsylvania; die Seiten des Herstellers nennen weder einen Gründer noch eine Postanschrift, nur eine Support-E-Mail-Adresse. Diese Rezension stützt sich auf die unter Quellen aufgeführten Seiten; PromptQuorum hat außerdem eine Sitzung aus erster Hand auf einem M4-Pro-Mac mit 24 GB und Version 0.3.33 durchgeführt (siehe Weiterführende Artikel), einen ersten Blick und keine vollständige Bewertung: Das Diktieren funktionierte auf Englisch, Französisch und Deutsch, das Vorlesen markierten Textes startete nicht. Spätere Versionen waren nicht Teil dieser Sitzung. Stimmqualität, Genauigkeit und Geschwindigkeit werden hier weiterhin nicht bewertet.',
         ],
       },
       howToGetStarted: {
@@ -600,8 +602,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Diktat.** Der Text landet am Cursor, wobei Zeichensetzung, Groß- und Kleinschreibung und Absätze beim Sprechen abgeleitet werden; Live-Eingabe seit Version 0.3.17, bei Neuinstallationen seit Version 0.3.28 standardmäßig ausgeschaltet.',
           '**32 Sprachen.** Vorlesen und Diktat teilen sich die Sprachliste, und das Änderungsprotokoll beschreibt Diktat in gemischten Sprachen.',
           '**Webseiten.** Das Änderungsprotokoll nennt Vorlesen aus Safari (0.3.34), das Vorlesen von Webseiten mit dem Vorlese-Kürzel (0.3.35) und mehr unterstützte Browser (0.3.38); außerdem ein Zotero-Plugin und PreviewMD als Downloads in den Einstellungen (0.3.34).',
-          '**Univocal Connect.** Andere lokale Apps können Text zum Vorlesen senden; eine Obsidian-Anbindung und eine Vorlese-Erweiterung für Chrome, Edge, Brave, Vivaldi und Arc sind aufgeführt.',
-          '**Verlauf.** Das Änderungsprotokoll (0.3.27) nennt zuletzt diktierte und vorgelesene Texte in der App; wie viele Einträge gespeichert werden, wurde nicht bestätigt.',
+          '**Univocal Connect.** Andere lokale Apps können Text zum Vorlesen senden; ein Obsidian-Plugin und eine Vorlese-Erweiterung für Chrome, Edge, Brave, Vivaldi und Arc sind aufgeführt.',
+          '**Verlauf.** Laut Datenschutzerklärung bleiben die letzten 20 Diktate und die letzten 10 vorgelesenen Texte auf dem Mac gespeichert; über Connect vorgelesener Text wird nicht aufgenommen.',
           '**Oberflächensprachen.** Das Änderungsprotokoll (0.3.22) nennt Übersetzungen der App ins Japanische, Chinesische, Koreanische und Spanische; deutsche und französische Oberflächen wurden auf den gelesenen Seiten nicht bestätigt.',
         ],
       },
@@ -609,7 +611,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: 'Modelle und Hardware',
         content: [
-          '**Der Hersteller nennt Kokoro für die Vorlesestimmen und Apples SpeechAnalyzer für einen Live-Entwurf unter macOS 26, nennt sein Diktiermodell aber nicht.** Laut Datenschutzerklärung stammt die Sprachsoftware von PyPI und stammen die Modelle von Hugging Face, insgesamt etwa 1,2 GB, und eine lokale Engine lauscht auf dem Mac unter 127.0.0.1:8787. Whisper und Parakeet werden auf keiner der gelesenen Seiten erwähnt.',
+          '**Der Hersteller nennt Kokoro für die Vorlesestimmen und Apples SpeechAnalyzer für einen Live-Entwurf unter macOS 26, nennt sein Diktiermodell aber nicht.** Laut Datenschutzerklärung stammt die Sprachsoftware von PyPI und stammen die Modelle von Hugging Face, insgesamt etwa 1,2 GB, und eine lokale Engine lauscht auf dem Mac unter 127.0.0.1:8787. Die Lizenzbedingungen nennen whisper.cpp und OpenAI-Whisper-Gewichte unter den Drittkomponenten und Supertonic 3 als Sprachsynthese-Modell für Koreanisch und einige weitere Sprachen, sagen aber nicht, welches Modell das Diktat übernimmt; Parakeet wird nicht erwähnt.',
           'Voraussetzungen sind ein Apple-silicon-Mac und macOS 14 oder neuer. Für einige Vorlesesprachen, darunter Koreanisch und Deutsch, werden bei der ersten Nutzung etwa 400 MB zusätzlich geladen. Weder eine RAM-Angabe noch Geschwindigkeits- oder Genauigkeitswerte werden veröffentlicht.',
         ],
       },
@@ -750,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Funktioniert Univocal offline?',
-            a: 'Laut Kaufseite funktioniert das Diktat nach dem Download beim ersten Start offline. Die Datenschutzerklärung beschreibt die Lizenzprüfung als „fail open“, sie sollte die Nutzung offline also nicht blockieren. PromptQuorum hat es nicht offline getestet.',
+            a: 'Laut Kaufseite funktioniert das Diktat nach dem Download beim ersten Start offline. Die Datenschutzerklärung sagt, Univocal laufe weiter, wenn der Lizenzdienst nicht erreichbar ist; sie sollte die Nutzung offline also nicht blockieren. PromptQuorum hat es nicht offline getestet.',
           },
           {
             q: 'Wird meine Stimme in die Cloud gesendet?',
@@ -758,7 +760,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welches Sprachmodell nutzt Univocal?',
-            a: 'Die Seiten nennen Kokoro-Stimmen zum Vorlesen und Apple-Stimmen unter älteren macOS-Versionen, aber nicht das Diktiermodell. Whisper und Parakeet werden nicht erwähnt.',
+            a: 'Die Seiten nennen Kokoro-Stimmen zum Vorlesen. Die Lizenzbedingungen nennen whisper.cpp und OpenAI-Whisper-Gewichte unter den Drittkomponenten und Supertonic 3 als Sprachsynthese-Modell für Koreanisch und einige weitere Sprachen, sagen aber nicht, welches Modell das Diktat übernimmt; Parakeet wird nicht erwähnt.',
           },
           {
             q: 'Kann ich eine Lizenz auf mehreren Macs nutzen?',
@@ -766,11 +768,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wer entwickelt Univocal?',
-            a: 'NarNar Labs LLC. Die Seiten nennen weder das Land noch einen Gründer.',
+            a: 'NarNar Labs LLC, laut ihren Lizenzbedingungen eine Limited Liability Company aus Pennsylvania (USA). Einen Gründer nennen die Seiten nicht.',
           },
           {
             q: 'Worin unterscheidet sich Univocal vom Diktieren und Sprechen von Auswahl in macOS?',
-            a: 'Die Support-Seiten von Apple, gelesen am 22. Dezember 2026, beschreiben beide Funktionen als Teil von macOS: Diktieren in den Tastatureinstellungen und „Auswahl sprechen“ unter Bedienungshilfen, standardmäßig mit Option-Esc. Beide sind kostenlos. Univocal ist eine eigene, kostenpflichtige App; die Qualität beider Ansätze hat PromptQuorum nicht verglichen.',
+            a: 'Die Support-Seiten von Apple, gelesen am 22. Dezember 2026, beschreiben beide Funktionen als Teil von macOS: Diktieren in den Tastatureinstellungen und „Auswahl sprechen“ unter Bedienungshilfen, standardmäßig mit Option-Esc. Beide gehören ohne Aufpreis zu macOS. Univocal ist eine eigene, kostenpflichtige App; die Qualität beider Ansätze hat PromptQuorum nicht verglichen.',
           },
           {
             q: 'Kann Univocal Audiodateien oder Meetings transkribieren?',
@@ -794,6 +796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Download und erster Start](https://univocalapp.com/downloading/) — Name der Installationsdatei und Einrichtung.',
           '[Kaufseite](https://univocalapp.com/purchase/) — Preis, Testphase, Lizenz- und Rückgabebedingungen.',
           '[Änderungsprotokoll](https://univocalapp.com/changelog/) — Versionsverlauf; Version 0.3.41 vom 19. Dezember 2026, gelesen am 22. Dezember 2026.',
+          '[Lizenzbedingungen](https://univocalapp.com/terms/) — Rechtsträger, anwendbares Recht, Drittkomponenten, gelesen am 22. Dezember 2026.',
           '[Apple Support: Diktieren am Mac](https://support.apple.com/de-de/guide/mac-help/mh40584/mac) und [Auswahl sprechen](https://support.apple.com/de-de/guide/mac-help/mh27448/mac) — die in macOS integrierten Funktionen, gelesen am 22. Dezember 2026.',
           '[Datenschutzerklärung](https://univocalapp.com/privacy/) — Umgang mit Daten und Netzwerk-Hosts.',
           '[Seite mit Alternativen](https://univocalapp.com/alternatives/) — Kürzel, Berechtigungen und die eigenen Vergleiche des Herstellers.',
@@ -852,10 +855,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: "Selon son éditeur, oui : les deux sens s'exécutent sur votre Mac, et rien de ce que vous dictez ou lisez n'est envoyé ailleurs. Le premier lancement télécharge tout de même environ 1,2 Go de logiciels et de modèles vocaux, et les vérifications de licence et de mise à jour utilisent Internet. Le code n'est pas publié et PromptQuorum n'a pas inspecté le trafic réseau : l'affirmation est celle de l'éditeur.",
         bullets: [
           "Sélectionnez du texte et appuyez sur Option-Shift-R pour l'entendre ; maintenez la touche Option droite pour dicter. Les deux raccourcis sont modifiables.",
-          "Tarifs : 39 $ une fois, une licence pour jusqu'à trois Mac, un essai de 14 jours sans carte ni compte, et un remboursement sous 30 jours. La page d'achat, lue le 22 décembre 2026, indique un prix de fin d'année de 27,30 $ jusqu'au 31 décembre.",
+          "Tarifs : 39 $ une fois, une licence pour jusqu'à trois Mac, un essai de 14 jours sans carte ni compte, et un remboursement sous 30 jours. Un prix de fin d'année de 27,30 $ est indiqué jusqu'au 31 décembre.",
           "Le site cite les voix Kokoro et, sous macOS 26, la reconnaissance vocale sur l'appareil d'Apple pour la saisie en direct, mais pas le modèle de dictée.",
           "Mac Apple silicon avec macOS 14 ou ultérieur uniquement ; pas de version Intel, Windows, iPhone ni Android.",
-          "Univocal Connect permet à d'autres applications locales d'envoyer du texte à lire ; une connexion Obsidian et une extension pour navigateurs Chromium sont mentionnées.",
+          "Univocal Connect permet à d'autres applications locales d'envoyer du texte à lire ; un plugin Obsidian et une extension pour navigateurs Chromium sont mentionnées.",
         ],
         updatedDate: '2026-12-22',
       },
@@ -896,8 +899,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           "Affirmation locale : les deux sens s'exécutent sur le Mac ; le téléchargement du premier lancement, les vérifications de licence et les vérifications quotidiennes de mise à jour utilisent tout de même Internet.",
-          "Licence et éditeur : propriétaire, publiée par NarNar Labs LLC ; aucun dépôt de code source n'a été trouvé et le pays de l'éditeur n'est pas indiqué.",
-          "Prix : 39 $ une fois avec un essai de 14 jours ; la page d'achat indique un prix de fin d'année de 27,30 $ jusqu'au 31 décembre (lue le 22 décembre 2026).",
+          "Licence et éditeur : propriétaire, publiée par NarNar Labs LLC, que ses conditions de licence présentent comme une société à responsabilité limitée de Pennsylvanie (États-Unis) ; aucun dépôt de code source n'a été trouvé.",
+          "Prix : 39 $ une fois avec un essai de 14 jours ; un prix de fin d'année de 27,30 $ est indiqué jusqu'au 31 décembre.",
           "Maintenance : le journal des modifications indique la version 0.3.41 du 19 décembre 2026, avec des publications depuis la 0.3.0 du 29 juillet 2026.",
           "Lacunes : Apple silicon et macOS 14 ou ultérieur uniquement, aucun modèle de dictée nommé, et rien dans les pages sur la signature du code.",
         ],
@@ -963,7 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: "Ce qu'est Univocal",
         content: [
           "**Univocal est un utilitaire vocal à deux fonctions : la lecture à voix haute et la dictée.** Vous sélectionnez du texte et appuyez sur un raccourci pour l'entendre, ou vous maintenez une touche, parlez et relâchez pour que le texte soit saisi au curseur, par exemple dans un client de messagerie, une note ou une discussion.",
-          "Elle est publiée par NarNar Labs LLC. Les pages de l'éditeur ne nomment ni fondateur, ni pays, ni adresse postale, seulement une adresse e-mail d'assistance. Cet avis s'appuie sur les pages citées dans les Sources ; PromptQuorum a aussi mené une session de première main sur un Mac M4 Pro de 24 Go avec la version 0.3.33 (voir « À lire aussi »), un premier aperçu et non une évaluation complète : la dictée a fonctionné en anglais, en français et en allemand, la lecture à voix haute du texte sélectionné ne s'est pas lancée. Les versions ultérieures n'étaient pas dans cette session. La qualité des voix, la précision et la vitesse ne sont donc toujours pas notées ici.",
+          "Elle est publiée par NarNar Labs LLC. Selon ses conditions de licence, c'est une société à responsabilité limitée de Pennsylvanie (États-Unis), et le droit de Pennsylvanie régit ces conditions ; les pages de l'éditeur ne nomment ni fondateur ni adresse postale, seulement une adresse e-mail d'assistance. Cet avis s'appuie sur les pages citées dans les Sources ; PromptQuorum a aussi mené une session de première main sur un Mac M4 Pro de 24 Go avec la version 0.3.33 (voir « À lire aussi »), un premier aperçu et non une évaluation complète : la dictée a fonctionné en anglais, en français et en allemand, la lecture à voix haute du texte sélectionné ne s'est pas lancée. Les versions ultérieures n'étaient pas dans cette session. La qualité des voix, la précision et la vitesse ne sont donc toujours pas notées ici.",
         ],
       },
       howToGetStarted: {
@@ -1002,8 +1005,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Dictée.** Le texte arrive au curseur, avec ponctuation, majuscules et sauts de paragraphe déduits pendant que vous parlez ; saisie en direct depuis la version 0.3.17, désactivée par défaut pour les nouvelles installations depuis la version 0.3.28.",
           "**32 langues.** La lecture et la dictée partagent la même liste de langues, et le journal des modifications décrit une dictée en plusieurs langues mélangées.",
           "**Pages web.** Le journal des modifications mentionne la lecture depuis Safari (0.3.34), la lecture de pages web avec le raccourci de lecture (0.3.35) et davantage de navigateurs pris en charge (0.3.38) ; il cite aussi un plugin Zotero et PreviewMD à télécharger depuis les réglages (0.3.34).",
-          "**Univocal Connect.** D'autres applications locales peuvent envoyer du texte à lire ; une connexion Obsidian et une extension de lecture à voix haute pour Chrome, Edge, Brave, Vivaldi et Arc sont mentionnées.",
-          "**Historique.** Le journal des modifications (0.3.27) mentionne les dictées et lectures récentes dans l'application ; le nombre d'entrées conservées n'a pas été confirmé.",
+          "**Univocal Connect.** D'autres applications locales peuvent envoyer du texte à lire ; un plugin Obsidian et une extension de lecture à voix haute pour Chrome, Edge, Brave, Vivaldi et Arc sont mentionnées.",
+          "**Historique.** Selon la page de confidentialité, les 20 dernières dictées et les 10 derniers textes lus à voix haute sont conservés sur le Mac ; le texte lu via Connect n'y est pas ajouté.",
           "**Langues de l'interface.** Le journal des modifications (0.3.22) mentionne des traductions en japonais, chinois, coréen et espagnol ; des interfaces en allemand et en français n'ont pas été confirmées sur les pages lues.",
         ],
       },
@@ -1011,7 +1014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: 'Modèles et matériel',
         content: [
-          "**L'éditeur cite Kokoro pour les voix de lecture et SpeechAnalyzer d'Apple pour un brouillon en direct sous macOS 26, mais ne nomme pas son modèle de dictée.** La page de confidentialité indique que les logiciels vocaux proviennent de PyPI et les modèles de Hugging Face, pour environ 1,2 Go au total, et qu'un moteur local écoute sur le Mac à l'adresse 127.0.0.1:8787. Whisper et Parakeet ne sont mentionnés sur aucune des pages lues.",
+          "**L'éditeur cite Kokoro pour les voix de lecture et SpeechAnalyzer d'Apple pour un brouillon en direct sous macOS 26, mais ne nomme pas son modèle de dictée.** La page de confidentialité indique que les logiciels vocaux proviennent de PyPI et les modèles de Hugging Face, pour environ 1,2 Go au total, et qu'un moteur local écoute sur le Mac à l'adresse 127.0.0.1:8787. Les conditions de licence citent whisper.cpp et les poids OpenAI Whisper parmi les composants tiers et Supertonic 3 comme modèle de synthèse vocale pour le coréen et d'autres langues, sans dire quel modèle assure la dictée ; Parakeet n'est pas mentionné.",
           "La configuration requise est un Mac Apple silicon et macOS 14 ou ultérieur. Certaines langues de lecture, dont le coréen et l'allemand, téléchargent environ 400 Mo de plus à la première utilisation. Aucune valeur de RAM et aucune mesure de vitesse ou de précision ne sont publiées.",
         ],
       },
@@ -1152,7 +1155,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Univocal fonctionne-t-elle hors ligne ?',
-            a: "La page d'achat indique que la dictée fonctionne hors ligne après le téléchargement du premier lancement. La page de confidentialité décrit la vérification de licence comme « fail open » (en cas d'échec, l'accès reste ouvert), elle ne devrait donc pas bloquer l'usage hors ligne. PromptQuorum ne l'a pas testée hors ligne.",
+            a: "La page d'achat indique que la dictée fonctionne hors ligne après le téléchargement du premier lancement. La page de confidentialité indique qu'Univocal continue de fonctionner si le service de licence est injoignable ; elle ne devrait donc pas bloquer l'usage hors ligne. PromptQuorum ne l'a pas testée hors ligne.",
           },
           {
             q: 'Ma voix est-elle envoyée dans le cloud ?',
@@ -1160,7 +1163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: "Quel modèle vocal Univocal utilise-t-elle ?",
-            a: "Les pages citent les voix Kokoro pour la lecture et des voix Apple sur les anciennes versions de macOS, mais pas le modèle de dictée. Whisper et Parakeet ne sont pas mentionnés.",
+            a: "Les pages citent les voix Kokoro pour la lecture. Les conditions de licence citent whisper.cpp et les poids OpenAI Whisper parmi les composants tiers et Supertonic 3 comme modèle de synthèse vocale pour le coréen et d'autres langues, sans dire quel modèle assure la dictée ; Parakeet n'est pas mentionné.",
           },
           {
             q: 'Puis-je utiliser une licence sur plusieurs Mac ?',
@@ -1168,11 +1171,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qui édite Univocal ?',
-            a: "NarNar Labs LLC. Les pages n'indiquent ni son pays, ni un fondateur.",
+            a: "NarNar Labs LLC, que ses conditions de licence présentent comme une société à responsabilité limitée de Pennsylvanie (États-Unis). Les pages ne nomment pas de fondateur.",
           },
           {
             q: "En quoi Univocal diffère-t-elle de la dictée et de la lecture de sélection de macOS ?",
-            a: "Les pages d'assistance d'Apple, lues le 22 décembre 2026, décrivent les deux fonctions comme intégrées à macOS : la dictée dans les réglages Clavier, et la lecture de la sélection dans Accessibilité, avec Option-Échap comme raccourci par défaut. Les deux sont gratuites. Univocal est une application payante distincte ; PromptQuorum n'a pas comparé la qualité des deux approches.",
+            a: "Les pages d'assistance d'Apple, lues le 22 décembre 2026, décrivent les deux fonctions comme intégrées à macOS : la dictée dans les réglages Clavier, et la lecture de la sélection dans Accessibilité, avec Option-Échap comme raccourci par défaut. Les deux sont fournies avec macOS sans frais supplémentaires. Univocal est une application payante distincte ; PromptQuorum n'a pas comparé la qualité des deux approches.",
           },
           {
             q: "Univocal peut-elle transcrire des fichiers audio ou des réunions ?",
@@ -1196,6 +1199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Téléchargement et premier lancement](https://univocalapp.com/downloading/) — nom du fichier d\'installation et mise en route.',
           "[Page d'achat](https://univocalapp.com/purchase/) — prix, essai, licence et conditions de remboursement.",
           '[Journal des modifications](https://univocalapp.com/changelog/) — historique des versions ; version 0.3.41 datée du 19 décembre 2026, lue le 22 décembre 2026.',
+          '[Conditions de licence](https://univocalapp.com/terms/) — entité juridique, droit applicable, composants tiers, lues le 22 décembre 2026.',
           '[Assistance Apple : dictée sur Mac](https://support.apple.com/fr-fr/guide/mac-help/mh40584/mac) et [lecture de la sélection](https://support.apple.com/fr-fr/guide/mac-help/mh27448/mac) — les fonctions intégrées à macOS, lues le 22 décembre 2026.',
           '[Politique de confidentialité](https://univocalapp.com/privacy/) — traitement des données et serveurs réseau.',
           "[Page des alternatives](https://univocalapp.com/alternatives/) — raccourcis, autorisations et comparaisons de l'éditeur lui-même.",
@@ -1247,7 +1251,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Univocalは、選択したテキストを読み上げ、話した内容を入力するソースコードが公開されていないMacアプリです。開発元によると、どちらもお使いのApple Silicon搭載Mac上で動作し、外部には何も送信されません。** 14日間の無料体験後は$39の買い切りで、サブスクリプションはありません。変更履歴に載っている最新リリースは2026年12月19日のバージョン0.3.41です。このレビューは、2026年12月22日に読み取った開発元の公式サイト、変更履歴、プライバシーポリシーに基づいています。1回だけ行った実機セッションは、リンク先のハンズオンテストにあります。',
+    leadAnswerBlock: '**Univocalは、選択したテキストを読み上げ、話した内容を入力するソースコードが公開されていないMacアプリです。開発元によると、どちらもお使いのApple Silicon搭載Mac上で動作し、外部には何も送信されません。** 14日間の無料体験後は$39の買い切りで、サブスクリプションはありません。変更履歴に載っている最新リリースは2026年12月19日のバージョン0.3.41です。1回だけ行った実機セッションは、リンク先のハンズオンテストにあります。',
     quickAnswerTop: {
       ja: {
         question: 'Univocalはローカルで動く読み上げ・音声入力アプリですか？',
@@ -1257,7 +1261,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '価格：$39の買い切りで、1つのライセンスをMac最大3台で使え、カードもアカウントも不要の14日間体験と30日間の返金保証があります。',
           'サイトにはKokoroの音声と、macOS 26でライブ入力に使うAppleのオンデバイス音声認識の記載がありますが、音声入力のモデル名は記載されていません。',
           '対応はmacOS 14以降のApple Silicon搭載Macのみで、Intel、Windows、iPhone、Android版はありません。',
-          'Univocal Connectを使うと、他のローカルアプリからテキストを送って読み上げさせることができます。Obsidian連携とChromium系ブラウザ拡張機能が挙げられています。',
+          'Univocal Connectを使うと、他のローカルアプリからテキストを送って読み上げさせることができます。ObsidianプラグインとChromium系ブラウザ拡張機能が挙げられています。',
         ],
         updatedDate: '2026-12-22',
       },
@@ -1298,8 +1302,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'ローカルの主張：どちらもMac上で動作します。初回のダウンロード、ライセンス確認、毎日のアップデート確認にはインターネットが使われます。',
-          'ライセンスと開発元：プロプライエタリで、NarNar Labs LLCが公開しています。ソースリポジトリは見つからず、開発元の所在国も記載されていません。',
-          '価格：14日間の体験後は$39の買い切りです。購入ページには12月31日までの年末価格$27.30も載っています（2026年12月22日に読み取った）。',
+          'ライセンスと開発元：プロプライエタリで、NarNar Labs LLCが公開しています。ライセンス条項によると同社は米国ペンシルベニア州の有限責任会社です。ソースリポジトリは見つかりませんでした。',
+          '価格：14日間の体験後は$39の買い切りです。12月31日までの年末価格$27.30も掲載されています。',
           'メンテナンス：変更履歴には2026年12月19日付のバージョン0.3.41があり、2026年7月29日の0.3.0以降リリースが続いています。',
           '不足点：Apple SiliconとmacOS 14以降のみの対応で、音声入力のモデル名は不明、コード署名についてもページに記載がありません。',
         ],
@@ -1371,7 +1375,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Univocalとは',
         content: [
           '**Univocalは、読み上げと音声入力の2つの機能を持つ音声ユーティリティです。** テキストを選択してショートカットを押すと読み上げが始まり、キーを押したまま話して離すと、メールクライアント、ノート、チャットなど、カーソル位置にテキストが入力されます。',
-          '公開元はNarNar Labs LLCです。開発元のページには、創業者、所在国、住所の記載はなく、サポート用のメールアドレスがあるだけです。このレビューは「情報源」に挙げたページに基づいています。PromptQuorumは24 GBのM4 Pro Macでバージョン0.3.33を使い、1回だけ実機セッションも行いました（関連記事を参照）。これは最初の確認であり、完全な評価ではありません。英語、フランス語、ドイツ語の音声入力は動作しましたが、選択したテキストの読み上げは開始しませんでした。それ以降のバージョンはこのセッションに含まれていません。そのため、音声の品質、精度、速度は引き続き評価していません。',
+          '公開元はNarNar Labs LLCです。ライセンス条項には、同社は米国ペンシルベニア州の有限責任会社で、条項にはペンシルベニア州法が適用されると記載されています。開発元のページには、創業者や住所の記載はなく、サポート用のメールアドレスがあるだけです。このレビューは「情報源」に挙げたページに基づいています。PromptQuorumは24 GBのM4 Pro Macでバージョン0.3.33を使い、1回だけ実機セッションも行いました（関連記事を参照）。これは最初の確認であり、完全な評価ではありません。英語、フランス語、ドイツ語の音声入力は動作しましたが、選択したテキストの読み上げは開始しませんでした。それ以降のバージョンはこのセッションに含まれていません。そのため、音声の品質、精度、速度は引き続き評価していません。',
         ],
       },
       howToGetStarted: {
@@ -1410,8 +1414,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**音声入力。** カーソル位置にテキストが入力され、句読点、大文字小文字、段落の区切りは話している間に推定されます。ライブ入力はバージョン0.3.17から、バージョン0.3.28以降の新規インストールでは初期設定でオフです。',
           '**32言語と日本語の例。** 読み上げと音声入力は同じ言語リストを共有しています。変更履歴（2026年12月22日に読み取った）には日本語に関する項目があり、0.3.22で画面表示の日本語化、0.3.25で日本語と中国語での「Univocal」の発音改善、0.3.31で韓国語・日本語・中国語などを設定で追加しなくても認識できる場合があることが挙げられています。プライバシーポリシーによると、日本語と中国語の読み上げにはpypi.orgから言語用の追加パッケージを取得します。',
           '**ウェブページ。** 変更履歴には、Safariからの読み上げ（0.3.34）、読み上げショートカットによるウェブページの読み上げ（0.3.35）、対応ブラウザの追加（0.3.38）があります。Zotero用プラグインとPreviewMDを設定から入手できる項目もあります（0.3.34）。',
-          '**Univocal Connect。** 他のローカルアプリからテキストを送って読み上げさせることができます。Obsidian連携とChrome、Edge、Brave、Vivaldi、Arc向けの読み上げ拡張機能が挙げられています。',
-          '**履歴。** 変更履歴（0.3.27）には、最近の音声入力と読み上げがアプリ内に表示されるとありますが、保存件数は確認できませんでした。',
+          '**Univocal Connect。** 他のローカルアプリからテキストを送って読み上げさせることができます。ObsidianプラグインとChrome、Edge、Brave、Vivaldi、Arc向けの読み上げ拡張機能が挙げられています。',
+          '**履歴。** プライバシーポリシーによると、直近20件の音声入力と直近10件の読み上げテキストがMac上に保存されます。Connect経由で読み上げたテキストは含まれません。',
           '**インターフェースの言語。** 変更履歴（0.3.22）には、日本語、中国語、韓国語、スペイン語への対応が挙げられています。ドイツ語とフランス語は、読み取ったページでは確認できませんでした。',
         ],
       },
@@ -1419,7 +1423,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: 'モデルとハードウェア',
         content: [
-          '**開発元は、読み上げの音声にKokoro、macOS 26でのライブ下書きにAppleのSpeechAnalyzerを挙げていますが、音声入力のモデル名は明らかにしていません。** プライバシーポリシーによると、音声ソフトウェアはPyPIから、モデルはHugging Faceから取得され、合計で約1.2GBです。また、Mac上では127.0.0.1:8787でローカルエンジンが待ち受けています。確認したページには、WhisperもParakeetも記載がありません。',
+          '**開発元は、読み上げの音声にKokoro、macOS 26でのライブ下書きにAppleのSpeechAnalyzerを挙げていますが、音声入力のモデル名は明らかにしていません。** プライバシーポリシーによると、音声ソフトウェアはPyPIから、モデルはHugging Faceから取得され、合計で約1.2GBです。また、Mac上では127.0.0.1:8787でローカルエンジンが待ち受けています。ライセンス条項はサードパーティ部品としてwhisper.cppとOpenAI Whisperの重みを挙げ、韓国語などの音声合成モデルとしてSupertonic 3を挙げていますが、どのモデルが音声入力を担当するかは書かれていません。Parakeetへの言及はありません。',
           '要件は、Apple Silicon搭載MacとmacOS 14以降です。韓国語やドイツ語など一部の読み上げ言語は、初回の利用時にさらに約400MBを取得します。RAMの要件や、速度・精度の数値は公開されていません。',
         ],
       },
@@ -1570,7 +1574,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Univocalはオフラインで使えますか？',
-            a: '購入ページには、初回のダウンロード後は音声入力がオフラインで動作するとあります。プライバシーポリシーは、ライセンス確認が失敗した場合は利用を妨げない方式（フェイルオープン）と説明しており、オフラインでも使用がブロックされないはずです。PromptQuorumはオフラインでの動作を検証していません。',
+            a: '購入ページには、初回のダウンロード後は音声入力がオフラインで動作するとあります。プライバシーポリシーには、ライセンスサービスに接続できなくてもUnivocalは動作し続けるとあるため、オフラインでも使用がブロックされないはずです。PromptQuorumはオフラインでの動作を検証していません。',
           },
           {
             q: '音声はクラウドに送信されますか？',
@@ -1578,7 +1582,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Univocalはどの音声モデルを使っていますか？',
-            a: 'ページには、読み上げにKokoroの音声、古いmacOSではAppleの音声が挙げられていますが、音声入力のモデル名はありません。WhisperもParakeetも記載されていません。',
+            a: 'ページには、読み上げにKokoroの音声が挙げられています。ライセンス条項はサードパーティ部品としてwhisper.cppとOpenAI Whisperの重みを挙げ、韓国語などの音声合成モデルとしてSupertonic 3を挙げていますが、どのモデルが音声入力を担当するかは書かれていません。Parakeetへの言及はありません。',
           },
           {
             q: '1つのライセンスを複数のMacで使えますか？',
@@ -1586,11 +1590,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Univocalは誰が作っていますか？',
-            a: 'NarNar Labs LLCです。ページには所在国も創業者も記載されていません。',
+            a: 'NarNar Labs LLCです。ライセンス条項によると米国ペンシルベニア州の有限責任会社です。創業者はページに記載されていません。',
           },
           {
             q: 'UnivocalはmacOS標準の音声入力や「選択項目を読み上げる」と何が違いますか？',
-            a: '2026年12月22日に読み取ったApple公式サポートページ（日本語版）によると、どちらもmacOSに標準搭載されています。音声入力は「キーボード」設定に、選択項目の読み上げは「アクセシビリティ」にあり、読み上げの既定ショートカットはOption-Escです。どちらも無料です。Univocalは別売の有料アプリで、PromptQuorumは両者の品質を比較していません。',
+            a: '2026年12月22日に読み取ったApple公式サポートページ（日本語版）によると、どちらもmacOSに標準搭載されています。音声入力は「キーボード」設定に、選択項目の読み上げは「アクセシビリティ」にあり、読み上げの既定ショートカットはOption-Escです。どちらもmacOSに追加料金なしで含まれています。Univocalは別売の有料アプリで、PromptQuorumは両者の品質を比較していません。',
           },
           {
             q: 'Univocalで音声ファイルや会議を文字起こしできますか？',
@@ -1614,6 +1618,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[ダウンロードと初回起動](https://univocalapp.com/downloading/) — インストーラーのファイル名とセットアップ。',
           '[購入ページ](https://univocalapp.com/purchase/) — 価格、体験、ライセンス、返金の条件。',
           '[変更履歴](https://univocalapp.com/changelog/) — バージョン履歴。バージョン0.3.41は2026年12月19日付（2026年12月22日に読み取った）。',
+          '[ライセンス条項](https://univocalapp.com/terms/) — 法人、準拠法、サードパーティ部品（2026年12月22日に読み取った）。',
           '[Appleサポート：Macで音声入力を使う](https://support.apple.com/ja-jp/guide/mac-help/mh40584/mac)と[選択項目を読み上げる](https://support.apple.com/ja-jp/guide/mac-help/mh27448/mac) — macOS標準の機能（2026年12月22日に読み取った）。',
           '[プライバシーポリシー](https://univocalapp.com/privacy/) — データの取り扱いとネットワーク上の接続先。',
           '[代替ツールのページ](https://univocalapp.com/alternatives/) — ショートカット、権限、開発元自身による比較。',
@@ -1665,7 +1670,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Univocal是一款未公开源代码的Mac应用，可朗读选中的文字并输入你的口述内容，其开发者称两项功能都在你自己的Apple silicon Mac上运行，不会向任何地方发送数据。** 14天免费试用之后一次性收费$39，没有订阅。更新日志中的最新版本为2026年12月19日发布的0.3.41。本评测依据2026年12月22日读取的开发者公开官网、更新日志和隐私政策；唯一的第一手测试见所链接的实测文章。',
+    leadAnswerBlock: '**Univocal是一款未公开源代码的Mac应用，可朗读选中的文字并输入你的口述内容，其开发者称两项功能都在你自己的Apple silicon Mac上运行，不会向任何地方发送数据。** 14天免费试用之后一次性收费$39，没有订阅。更新日志中的最新版本为2026年12月19日发布的0.3.41。唯一的第一手测试见所链接的实测文章。',
     quickAnswerTop: {
       zh: {
         question: 'Univocal是本地朗读和听写应用吗？',
@@ -1675,7 +1680,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '价格：一次性$39，一个许可证最多可用于三台Mac，14天试用无需信用卡或账号，并提供30天退款。',
           '官网点明了Kokoro语音，以及在macOS 26上用于实时输入的Apple设备端语音识别，但没有说明听写模型。',
           '仅支持macOS 14或更高版本的Apple silicon Mac；没有Intel、Windows、iPhone或Android版本。',
-          'Univocal Connect允许其他本地应用发送文字供其朗读；官网列出了Obsidian对接和Chromium浏览器扩展。',
+          'Univocal Connect允许其他本地应用发送文字供其朗读；官网列出了Obsidian插件和Chromium浏览器扩展。',
         ],
         updatedDate: '2026-12-22',
       },
@@ -1716,8 +1721,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '本地说法：两个方向都在Mac上运行；首次运行的下载、许可证检查和每日更新检查仍会使用互联网。',
-          '许可与开发者：专有软件，由NarNar Labs LLC发布；未找到源代码仓库，开发者所在国家未说明。',
-          '价格：一次性$39，含14天试用；购买页面列出至12月31日的年末价$27.30（2026年12月22日读取）。',
+          '许可与开发者：专有软件，由NarNar Labs LLC发布，其许可条款称其为美国宾夕法尼亚州的有限责任公司；未找到源代码仓库。',
+          '价格：一次性$39，含14天试用；购买页面列出至12月31日的年末价$27.30。',
           '维护状态：更新日志列出2026年12月19日的版本0.3.41，自2026年7月29日的0.3.0起持续发布。',
           '不足：仅支持Apple silicon和macOS 14或更高版本，没有点明听写模型，页面中也没有任何关于代码签名的说明。',
         ],
@@ -1783,7 +1788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Univocal是什么',
         content: [
           '**Univocal是一款语音工具，有两项功能：朗读和听写。** 你选中文字并按下快捷键即可听它朗读，或者按住一个键、说话、松开，让文字输入到光标处，例如邮件客户端、笔记或聊天中。',
-          '它由NarNar Labs LLC发布。开发者的页面没有点明创始人、国家或邮寄地址，只给出了一个支持邮箱。本评测依据“资料来源”中列出的页面；PromptQuorum另在一台24 GB的M4 Pro Mac上用版本0.3.33进行了一次第一手测试（见相关阅读），那只是初步试用，而非完整评估：英语、法语和德语听写可用，朗读所选文本未能启动。之后发布的版本不在这次测试范围内。因此这里仍不对语音质量、准确度和速度做评级。',
+          '它由NarNar Labs LLC发布。许可条款称其为美国宾夕法尼亚州的有限责任公司，条款适用宾夕法尼亚州法律；开发者的页面没有点明创始人或邮寄地址，只给出了一个支持邮箱。本评测依据“资料来源”中列出的页面；PromptQuorum另在一台24 GB的M4 Pro Mac上用版本0.3.33进行了一次第一手测试（见相关阅读），那只是初步试用，而非完整评估：英语、法语和德语听写可用，朗读所选文本未能启动。之后发布的版本不在这次测试范围内。因此这里仍不对语音质量、准确度和速度做评级。',
         ],
       },
       howToGetStarted: {
@@ -1822,8 +1827,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**听写。** 文字落在光标处，标点、大小写和段落分隔会在你说话时自动推断；自版本0.3.17起支持实时输入，自版本0.3.28起，新安装默认关闭该功能。',
           '**32种语言。** 朗读和听写共用同一语言列表，更新日志还描述了混合语言听写。',
           '**网页。** 更新日志列出了从Safari朗读（0.3.34）、用朗读快捷键朗读网页（0.3.35）以及支持更多浏览器（0.3.38）；还列出可在设置中获取的Zotero插件和PreviewMD（0.3.34）。',
-          '**Univocal Connect。** 其他本地应用可以发送文字供其朗读；官网列出了Obsidian对接，以及适用于Chrome、Edge、Brave、Vivaldi和Arc的朗读扩展。',
-          '**历史记录。** 更新日志（0.3.27）提到应用中会列出最近的听写和朗读，保存条数未能确认。',
+          '**Univocal Connect。** 其他本地应用可以发送文字供其朗读；官网列出了Obsidian插件，以及适用于Chrome、Edge、Brave、Vivaldi和Arc的朗读扩展。',
+          '**历史记录。** 据隐私页面称，最近20条听写和最近10条朗读文本保存在Mac上；通过Connect朗读的文字不会计入。',
           '**界面语言。** 更新日志（0.3.22）列出日语、中文、韩语和西班牙语；德语和法语界面在所读页面上未能确认。',
         ],
       },
@@ -1831,7 +1836,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: '模型与硬件',
         content: [
-          '**开发者点明朗读语音使用Kokoro，并在macOS 26上用Apple的SpeechAnalyzer生成实时草稿，但没有点明其听写模型。** 隐私页面称，语音软件来自PyPI，模型来自Hugging Face，合计约1.2 GB，并且有一个本地引擎在Mac上监听127.0.0.1:8787。所阅读的页面均未提及Whisper和Parakeet。',
+          '**开发者点明朗读语音使用Kokoro，并在macOS 26上用Apple的SpeechAnalyzer生成实时草稿，但没有点明其听写模型。** 隐私页面称，语音软件来自PyPI，模型来自Hugging Face，合计约1.2 GB，并且有一个本地引擎在Mac上监听127.0.0.1:8787。许可条款在第三方组件中列出了whisper.cpp和OpenAI Whisper权重，并把Supertonic 3称为面向韩语等语言的语音合成模型，但没有说明听写用的是哪个模型；未提及Parakeet。',
           '系统要求是Apple silicon Mac和macOS 14或更高版本。部分朗读语言（包括韩语和德语）在首次使用时还需额外下载约400 MB。官网没有公布内存数据，也没有公布速度或准确度数据。',
         ],
       },
@@ -1972,7 +1977,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Univocal可以离线使用吗？',
-            a: '购买页面称，首次运行的下载完成后，听写可离线工作。隐私页面把许可证检查描述为失败时放行，因此离线时应该不会阻止使用。PromptQuorum没有在离线状态下测试。',
+            a: '购买页面称，首次运行的下载完成后，听写可离线工作。隐私页面称，即使无法连接许可证服务，Univocal也会继续工作，因此离线时应该不会阻止使用。PromptQuorum没有在离线状态下测试。',
           },
           {
             q: '我的声音会被发送到云端吗？',
@@ -1980,7 +1985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Univocal使用哪种语音模型？',
-            a: '页面点明朗读使用Kokoro语音，在较旧的macOS版本上使用Apple语音，但没有点明听写模型。页面没有提到Whisper和Parakeet。',
+            a: '页面点明朗读使用Kokoro语音。许可条款在第三方组件中列出了whisper.cpp和OpenAI Whisper权重，并把Supertonic 3称为面向韩语等语言的语音合成模型，但没有说明听写用的是哪个模型；未提及Parakeet。',
           },
           {
             q: '一个许可证可以用在多台Mac上吗？',
@@ -1988,11 +1993,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '谁开发了Univocal？',
-            a: 'NarNar Labs LLC。页面没有说明其所在国家或创始人。',
+            a: 'NarNar Labs LLC。其许可条款称它是美国宾夕法尼亚州的有限责任公司，页面没有说明创始人。',
           },
           {
             q: 'Univocal与macOS自带的听写和朗读所选内容有什么区别？',
-            a: '2026年12月22日读取的Apple支持页面称，这两项功能都内置于macOS：听写在“键盘”设置中，朗读所选内容在“辅助功能”中，默认快捷键为Option-Esc。两者都免费。Univocal是另外付费的应用，PromptQuorum没有比较两种方式的质量。',
+            a: '2026年12月22日读取的Apple支持页面称，这两项功能都内置于macOS：听写在“键盘”设置中，朗读所选内容在“辅助功能”中，默认快捷键为Option-Esc。两者都随macOS提供，无需另外付费。Univocal是另外付费的应用，PromptQuorum没有比较两种方式的质量。',
           },
           {
             q: 'Univocal能转写音频文件或会议吗？',
@@ -2016,6 +2021,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[下载与首次启动](https://univocalapp.com/downloading/) — 安装文件名和设置步骤。',
           '[购买页面](https://univocalapp.com/purchase/) — 价格、试用、许可证和退款条款。',
           '[更新日志](https://univocalapp.com/changelog/) — 版本历史；版本0.3.41的日期为2026年12月19日（2026年12月22日读取）。',
+          '[许可条款](https://univocalapp.com/terms/) — 法律实体、适用法律、第三方组件（2026年12月22日读取）。',
           '[Apple支持：在Mac上听写](https://support.apple.com/zh-cn/guide/mac-help/mh40584/mac)和[朗读所选内容](https://support.apple.com/zh-cn/guide/mac-help/mh27448/mac) — macOS内置功能（2026年12月22日读取）。',
           '[隐私政策](https://univocalapp.com/privacy/) — 数据处理和网络主机。',
           '[替代方案页面](https://univocalapp.com/alternatives/) — 快捷键、权限以及开发者自己所做的比较。',
@@ -2074,10 +2080,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Según su fabricante, sí: ambas direcciones se ejecutan en tu Mac y nada de lo que dictas o lees se envía a ningún sitio. El primer inicio aún descarga unos 1,2 GB de software y modelos de voz, y las comprobaciones de licencia y de actualizaciones usan internet. El código no está publicado y PromptQuorum no inspeccionó el tráfico de red, así que la afirmación es del propio fabricante.',
         bullets: [
           'Selecciona texto y pulsa Option-Shift-R para oírlo; mantén pulsada la tecla Option derecha para dictar. Ambos atajos se pueden cambiar.',
-          'Precio: 39 $ únicos, una licencia para hasta tres Mac, una prueba de 14 días sin tarjeta ni cuenta y un reembolso de 30 días. La página de compra, leída el 22 de diciembre de 2026, lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre.',
+          'Precio: 39 $ únicos, una licencia para hasta tres Mac, una prueba de 14 días sin tarjeta ni cuenta y un reembolso de 30 días. Se lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre.',
           'La web nombra las voces de Kokoro y, en macOS 26, el reconocimiento de voz en el dispositivo de Apple para escribir en directo, pero no el modelo de dictado.',
           'Solo Mac con Apple silicon y macOS 14 o posterior; no hay versión para Intel, Windows, iPhone ni Android.',
-          'Univocal Connect permite que otras apps locales envíen texto para leerlo; se citan una conexión con Obsidian y una extensión para navegadores Chromium.',
+          'Univocal Connect permite que otras apps locales envíen texto para leerlo; se citan un plugin de Obsidian y una extensión para navegadores Chromium.',
         ],
         updatedDate: '2026-12-22',
       },
@@ -2118,8 +2124,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Afirmación de uso local: ambas direcciones se ejecutan en el Mac; la descarga del primer inicio, las comprobaciones de licencia y las comprobaciones diarias de actualizaciones siguen usando internet.',
-          'Licencia y fabricante: propietaria, publicada por NarNar Labs LLC; no se encontró ningún repositorio de código y el país del fabricante no se indica.',
-          'Precio: 39 $ únicos con una prueba de 14 días; la página de compra lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre (leída el 22 de diciembre de 2026).',
+          'Licencia y fabricante: propietaria, publicada por NarNar Labs LLC, que según sus condiciones de licencia es una sociedad de responsabilidad limitada de Pensilvania (EE. UU.); no se encontró ningún repositorio de código.',
+          'Precio: 39 $ únicos con una prueba de 14 días; se lista un precio de fin de año de 27,30 $ hasta el 31 de diciembre.',
           'Mantenimiento: el registro de cambios lista la versión 0.3.41 del 19 de diciembre de 2026, con publicaciones desde la 0.3.0 del 29 de julio de 2026.',
           'Carencias: solo Apple silicon y macOS 14 o posterior, sin modelo de dictado nombrado y sin nada en las páginas sobre la firma de código.',
         ],
@@ -2185,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Qué es Univocal',
         content: [
           '**Univocal es una utilidad de voz con dos funciones: lectura en voz alta y dictado.** Seleccionas texto y pulsas un atajo para oírlo, o mantienes pulsada una tecla, hablas y la sueltas para que el texto se escriba en el cursor, por ejemplo en un cliente de correo, una nota o un chat.',
-          'La publica NarNar Labs LLC. Las páginas del fabricante no nombran a un fundador, un país ni una dirección postal, solo un correo de soporte. Esta reseña se basa en las páginas citadas en Fuentes; PromptQuorum también realizó una sesión de primera mano en un Mac M4 Pro con 24 GB y la versión 0.3.33 (véase Lecturas relacionadas), un primer vistazo y no una evaluación completa: el dictado funcionó en inglés, francés y alemán, la lectura en voz alta del texto seleccionado no se inició. Las versiones posteriores no formaron parte de esa sesión. Por eso la calidad de la voz, la precisión y la velocidad siguen sin valorarse aquí.',
+          'La publica NarNar Labs LLC. Según sus condiciones de licencia, es una sociedad de responsabilidad limitada de Pensilvania (EE. UU.) y las condiciones se rigen por la ley de Pensilvania; las páginas del fabricante no nombran a un fundador ni una dirección postal, solo un correo de soporte. Esta reseña se basa en las páginas citadas en Fuentes; PromptQuorum también realizó una sesión de primera mano en un Mac M4 Pro con 24 GB y la versión 0.3.33 (véase Lecturas relacionadas), un primer vistazo y no una evaluación completa: el dictado funcionó en inglés, francés y alemán, la lectura en voz alta del texto seleccionado no se inició. Las versiones posteriores no formaron parte de esa sesión. Por eso la calidad de la voz, la precisión y la velocidad siguen sin valorarse aquí.',
         ],
       },
       howToGetStarted: {
@@ -2224,8 +2230,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Dictado.** El texto aparece en el cursor, con puntuación, mayúsculas y saltos de párrafo deducidos mientras hablas; escritura en directo desde la versión 0.3.17, desactivada por defecto en las instalaciones nuevas desde la versión 0.3.28.',
           '**32 idiomas.** La lectura y el dictado comparten la lista de idiomas, y el registro de cambios describe el dictado con varios idiomas mezclados.',
           '**Páginas web.** El registro de cambios lista la lectura desde Safari (0.3.34), la lectura de páginas web con el atajo de lectura (0.3.35) y más navegadores compatibles (0.3.38); también lista un plugin de Zotero y PreviewMD como descargas desde Ajustes (0.3.34).',
-          '**Univocal Connect.** Otras apps locales pueden enviar texto para que se lea; se citan una conexión con Obsidian y una extensión de lectura en voz alta para Chrome, Edge, Brave, Vivaldi y Arc.',
-          '**Historial.** El registro de cambios (0.3.27) menciona los dictados y lecturas recientes en la app; no se confirmó cuántas entradas se guardan.',
+          '**Univocal Connect.** Otras apps locales pueden enviar texto para que se lea; se citan un plugin de Obsidian y una extensión de lectura en voz alta para Chrome, Edge, Brave, Vivaldi y Arc.',
+          '**Historial.** Según la página de privacidad, los últimos 20 dictados y los últimos 10 textos leídos en voz alta se guardan en el Mac; el texto leído mediante Connect no se añade.',
           '**Idiomas de la interfaz.** El registro de cambios (0.3.22) lista traducciones al japonés, chino, coreano y español; las interfaces en alemán y francés no se confirmaron en las páginas leídas.',
         ],
       },
@@ -2233,7 +2239,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: 'Modelos y hardware',
         content: [
-          '**El fabricante nombra Kokoro para las voces de lectura y SpeechAnalyzer de Apple para un borrador en directo en macOS 26, pero no nombra su modelo de dictado.** La página de privacidad dice que el software de voz viene de PyPI y los modelos de Hugging Face, unos 1,2 GB en total, y que un motor local escucha en el Mac en 127.0.0.1:8787. Whisper y Parakeet no se mencionan en ninguna de las páginas leídas.',
+          '**El fabricante nombra Kokoro para las voces de lectura y SpeechAnalyzer de Apple para un borrador en directo en macOS 26, pero no nombra su modelo de dictado.** La página de privacidad dice que el software de voz viene de PyPI y los modelos de Hugging Face, unos 1,2 GB en total, y que un motor local escucha en el Mac en 127.0.0.1:8787. Las condiciones de licencia citan whisper.cpp y los pesos de OpenAI Whisper entre los componentes de terceros y Supertonic 3 como modelo de síntesis de voz para coreano y otros idiomas, pero no dicen qué modelo se encarga del dictado; Parakeet no se menciona.',
           'Los requisitos son un Mac con Apple silicon y macOS 14 o posterior. Algunos idiomas de lectura, entre ellos el coreano y el alemán, descargan unos 400 MB más en el primer uso. No se publica ninguna cifra de RAM ni de velocidad o precisión.',
         ],
       },
@@ -2374,7 +2380,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Funciona Univocal sin conexión?',
-            a: 'La página de compra dice que el dictado funciona sin conexión tras la descarga del primer inicio. La página de privacidad describe la comprobación de licencia como «fail open», por lo que no debería bloquear el uso sin conexión. PromptQuorum no lo probó sin conexión.',
+            a: 'La página de compra dice que el dictado funciona sin conexión tras la descarga del primer inicio. La página de privacidad dice que, si no se puede acceder al servicio de licencias, Univocal sigue funcionando, por lo que no debería bloquear el uso sin conexión. PromptQuorum no lo probó sin conexión.',
           },
           {
             q: '¿Se envía mi voz a la nube?',
@@ -2382,7 +2388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué modelo de voz usa Univocal?',
-            a: 'Las páginas nombran las voces de Kokoro para la lectura y voces de Apple en versiones anteriores de macOS, pero no el modelo de dictado. Whisper y Parakeet no se mencionan.',
+            a: 'Las páginas nombran las voces de Kokoro para la lectura. Las condiciones de licencia citan whisper.cpp y los pesos de OpenAI Whisper entre los componentes de terceros y Supertonic 3 como modelo de síntesis de voz para coreano y otros idiomas, pero no dicen qué modelo se encarga del dictado; Parakeet no se menciona.',
           },
           {
             q: '¿Puedo usar una licencia en varios Mac?',
@@ -2390,11 +2396,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Quién fabrica Univocal?',
-            a: 'NarNar Labs LLC. Las páginas no indican su país ni un fundador.',
+            a: 'NarNar Labs LLC, que según sus condiciones de licencia es una sociedad de responsabilidad limitada de Pensilvania (EE. UU.). Las páginas no nombran a un fundador.',
           },
           {
             q: '¿En qué se diferencia Univocal del dictado y de la lectura de la selección integrados en macOS?',
-            a: 'Las páginas de soporte de Apple, leídas el 22 de diciembre de 2026, describen ambas funciones como integradas en macOS: el dictado en los ajustes de Teclado y la lectura de la selección en Accesibilidad, con Opción-Esc como atajo predeterminado. Ambas son gratuitas. Univocal es una app de pago aparte, y PromptQuorum no comparó la calidad de ambos enfoques.',
+            a: 'Las páginas de soporte de Apple, leídas el 22 de diciembre de 2026, describen ambas funciones como integradas en macOS: el dictado en los ajustes de Teclado y la lectura de la selección en Accesibilidad, con Opción-Esc como atajo predeterminado. Ambas vienen con macOS sin coste adicional. Univocal es una app de pago aparte, y PromptQuorum no comparó la calidad de ambos enfoques.',
           },
           {
             q: '¿Puede Univocal transcribir archivos de audio o reuniones?',
@@ -2418,6 +2424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Descarga y primer inicio](https://univocalapp.com/downloading/) — nombre del archivo instalador y configuración.',
           '[Página de compra](https://univocalapp.com/purchase/) — precio, prueba, licencia y condiciones de reembolso.',
           '[Registro de cambios](https://univocalapp.com/changelog/) — historial de versiones; versión 0.3.41 del 19 de diciembre de 2026, leída el 22 de diciembre de 2026.',
+          '[Condiciones de licencia](https://univocalapp.com/terms/) — entidad legal, ley aplicable, componentes de terceros, leídas el 22 de diciembre de 2026.',
           '[Soporte de Apple: dictado en el Mac](https://support.apple.com/es-es/guide/mac-help/mh40584/mac) y [lectura de la selección](https://support.apple.com/es-es/guide/mac-help/mh27448/mac) — las funciones integradas de macOS, leídas el 22 de diciembre de 2026.',
           '[Política de privacidad](https://univocalapp.com/privacy/) — tratamiento de datos y servidores de red.',
           '[Página de alternativas](https://univocalapp.com/alternatives/) — atajos, permisos y las comparaciones del propio fabricante.',
@@ -2476,10 +2483,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'Segundo o fabricante, sim: os dois sentidos funcionam no seu Mac, e nada do que você dita ou lê é enviado para lugar nenhum. A primeira abertura ainda baixa cerca de 1,2 GB de software de fala e modelos, e as verificações de licença e de atualização usam a internet. O código não é publicado e o PromptQuorum não inspecionou o tráfego de rede, então a afirmação é do próprio fabricante.',
         bullets: [
           'Selecione o texto e pressione Option-Shift-R para ouvi-lo; segure a tecla Option direita para ditar. Os dois atalhos podem ser alterados.',
-          'Preço: US$ 39 únicos, uma licença para até três Macs, teste de 14 dias sem cartão nem conta e reembolso de 30 dias. A página de compra, lida em 22 de dezembro de 2026, lista um preço de fim de ano de US$ 27,30 até 31 de dezembro.',
+          'Preço: US$ 39 únicos, uma licença para até três Macs, teste de 14 dias sem cartão nem conta e reembolso de 30 dias. Há um preço de fim de ano de US$ 27,30 listado até 31 de dezembro.',
           'O site cita as vozes Kokoro e, no macOS 26, o reconhecimento de fala no aparelho da Apple para a digitação ao vivo, mas não o modelo de ditado.',
           'Apenas Macs com Apple silicon e macOS 14 ou mais recente; sem versão para Intel, Windows, iPhone ou Android.',
-          'O Univocal Connect permite que outros apps locais enviem texto para leitura; há uma conexão com o Obsidian e uma extensão para navegadores Chromium na lista.',
+          'O Univocal Connect permite que outros apps locais enviem texto para leitura; há um plugin do Obsidian e uma extensão para navegadores Chromium na lista.',
         ],
         updatedDate: '2026-12-22',
       },
@@ -2520,8 +2527,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'Afirmação de uso local: os dois sentidos funcionam no Mac; o download da primeira abertura, as verificações de licença e as verificações diárias de atualização ainda usam a internet.',
-          'Licença e fabricante: proprietário, publicado pela NarNar Labs LLC; nenhum repositório de código-fonte foi encontrado e o país do fabricante não é informado.',
-          'Preço: US$ 39 únicos com teste de 14 dias; a página de compra lista um preço de fim de ano de US$ 27,30 até 31 de dezembro (lida em 22 de dezembro de 2026).',
+          'Licença e fabricante: proprietário, publicado pela NarNar Labs LLC, que segundo seus termos de licença é uma sociedade de responsabilidade limitada da Pensilvânia (EUA); nenhum repositório de código-fonte foi encontrado.',
+          'Preço: US$ 39 únicos com teste de 14 dias; há um preço de fim de ano de US$ 27,30 listado até 31 de dezembro.',
           'Manutenção: o changelog lista a versão 0.3.41 de 19 de dezembro de 2026, com lançamentos desde a 0.3.0 de 29 de julho de 2026.',
           'Lacunas: apenas Apple silicon e macOS 14 ou mais recente, nenhum modelo de ditado citado e nada nas páginas sobre assinatura de código.',
         ],
@@ -2587,7 +2594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'O que é o Univocal',
         content: [
           '**O Univocal é um utilitário de voz com duas funções: leitura em voz alta e ditado.** Você seleciona um texto e pressiona um atalho para ouvi-lo, ou segura uma tecla, fala e solta para que o texto seja digitado no cursor, por exemplo em um cliente de e-mail, em uma nota ou em um chat.',
-          'Ele é publicado pela NarNar Labs LLC. As páginas do fabricante não citam um fundador, um país nem um endereço postal, apenas um e-mail de suporte. Esta análise se baseia nas páginas listadas em Fontes; a PromptQuorum também fez uma sessão em primeira mão em um Mac M4 Pro de 24 GB com a versão 0.3.33 (veja Leituras relacionadas), uma primeira olhada e não uma avaliação completa: o ditado funcionou em inglês, francês e alemão, a leitura em voz alta do texto selecionado não iniciou. As versões posteriores não fizeram parte dessa sessão. Por isso qualidade da voz, precisão e velocidade continuam sem avaliação aqui.',
+          'Ele é publicado pela NarNar Labs LLC. Segundo os termos de licença, é uma sociedade de responsabilidade limitada da Pensilvânia (EUA) e os termos são regidos pela lei da Pensilvânia; as páginas do fabricante não citam um fundador nem um endereço postal, apenas um e-mail de suporte. Esta análise se baseia nas páginas listadas em Fontes; a PromptQuorum também fez uma sessão em primeira mão em um Mac M4 Pro de 24 GB com a versão 0.3.33 (veja Leituras relacionadas), uma primeira olhada e não uma avaliação completa: o ditado funcionou em inglês, francês e alemão, a leitura em voz alta do texto selecionado não iniciou. As versões posteriores não fizeram parte dessa sessão. Por isso qualidade da voz, precisão e velocidade continuam sem avaliação aqui.',
         ],
       },
       howToGetStarted: {
@@ -2626,8 +2633,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ditado.** O texto aparece no cursor, com pontuação, capitalização e quebras de parágrafo inferidas enquanto você fala; digitação ao vivo desde a versão 0.3.17, desativada por padrão em novas instalações a partir da versão 0.3.28.',
           '**32 idiomas.** A leitura e o ditado compartilham a lista de idiomas, e o changelog descreve o ditado com idiomas misturados.',
           '**Páginas da web.** O changelog lista a leitura a partir do Safari (0.3.34), a leitura de páginas da web com o atalho de leitura (0.3.35) e mais navegadores compatíveis (0.3.38); também lista um plugin do Zotero e o PreviewMD como downloads nos Ajustes (0.3.34).',
-          '**Univocal Connect.** Outros apps locais podem enviar texto para ser lido; há uma conexão com o Obsidian e uma extensão de leitura em voz alta para Chrome, Edge, Brave, Vivaldi e Arc na lista.',
-          '**Histórico.** O changelog (0.3.27) menciona os ditados e as leituras recentes no app; a quantidade de entradas guardadas não foi confirmada.',
+          '**Univocal Connect.** Outros apps locais podem enviar texto para ser lido; há um plugin do Obsidian e uma extensão de leitura em voz alta para Chrome, Edge, Brave, Vivaldi e Arc na lista.',
+          '**Histórico.** Segundo a página de privacidade, os últimos 20 ditados e os últimos 10 textos lidos em voz alta ficam guardados no Mac; o texto lido via Connect não é incluído.',
           '**Idiomas da interface.** O changelog (0.3.22) lista traduções para japonês, chinês, coreano e espanhol; as interfaces em alemão e francês não foram confirmadas nas páginas lidas.',
         ],
       },
@@ -2635,7 +2642,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: 'Modelos e hardware',
         content: [
-          '**O fabricante cita o Kokoro para as vozes de leitura e o SpeechAnalyzer da Apple para um rascunho ao vivo no macOS 26, mas não cita o modelo de ditado.** A página de privacidade diz que o software de fala vem do PyPI e os modelos do Hugging Face, cerca de 1,2 GB no total, e que um mecanismo local escuta no Mac em 127.0.0.1:8787. Whisper e Parakeet não são mencionados em nenhuma página lida.',
+          '**O fabricante cita o Kokoro para as vozes de leitura e o SpeechAnalyzer da Apple para um rascunho ao vivo no macOS 26, mas não cita o modelo de ditado.** A página de privacidade diz que o software de fala vem do PyPI e os modelos do Hugging Face, cerca de 1,2 GB no total, e que um mecanismo local escuta no Mac em 127.0.0.1:8787. Os termos de licença citam o whisper.cpp e os pesos do OpenAI Whisper entre os componentes de terceiros e o Supertonic 3 como modelo de síntese de voz para coreano e outros idiomas, mas não dizem qual modelo faz o ditado; o Parakeet não é mencionado.',
           'Os requisitos são um Mac com Apple silicon e macOS 14 ou mais recente. Alguns idiomas de leitura, entre eles coreano e alemão, baixam cerca de 400 MB a mais no primeiro uso. Nenhum valor de RAM e nenhum número de velocidade ou precisão são publicados.',
         ],
       },
@@ -2776,7 +2783,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'O Univocal funciona offline?',
-            a: 'A página de compra diz que o ditado funciona offline após o download da primeira abertura. A página de privacidade descreve a verificação de licença como falhando de forma aberta, então ela não deveria bloquear o uso offline. O PromptQuorum não testou o app offline.',
+            a: 'A página de compra diz que o ditado funciona offline após o download da primeira abertura. A página de privacidade diz que, se o serviço de licenças não puder ser alcançado, o Univocal continua funcionando, então não deveria bloquear o uso offline. O PromptQuorum não testou o app offline.',
           },
           {
             q: 'Minha voz é enviada para a nuvem?',
@@ -2784,7 +2791,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual modelo de fala o Univocal usa?',
-            a: 'As páginas citam as vozes Kokoro para leitura e vozes da Apple em versões mais antigas do macOS, mas não o modelo de ditado. Whisper e Parakeet não são mencionados.',
+            a: 'As páginas citam as vozes Kokoro para leitura. Os termos de licença citam o whisper.cpp e os pesos do OpenAI Whisper entre os componentes de terceiros e o Supertonic 3 como modelo de síntese de voz para coreano e outros idiomas, mas não dizem qual modelo faz o ditado; o Parakeet não é mencionado.',
           },
           {
             q: 'Posso usar uma licença em vários Macs?',
@@ -2792,11 +2799,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quem faz o Univocal?',
-            a: 'A NarNar Labs LLC. As páginas não informam o país nem um fundador.',
+            a: 'A NarNar Labs LLC, que segundo seus termos de licença é uma sociedade de responsabilidade limitada da Pensilvânia (EUA). As páginas não citam um fundador.',
           },
           {
             q: 'Em que o Univocal difere do ditado e da leitura da seleção integrados ao macOS?',
-            a: 'As páginas de suporte da Apple, lidas em 22 de dezembro de 2026, descrevem as duas funções como integradas ao macOS: o ditado nos ajustes de Teclado e a leitura da seleção em Acessibilidade, com Option-Esc como atalho padrão. As duas são gratuitas. O Univocal é um app pago à parte, e o PromptQuorum não comparou a qualidade das duas abordagens.',
+            a: 'As páginas de suporte da Apple, lidas em 22 de dezembro de 2026, descrevem as duas funções como integradas ao macOS: o ditado nos ajustes de Teclado e a leitura da seleção em Acessibilidade, com Option-Esc como atalho padrão. As duas vêm com o macOS sem custo adicional. O Univocal é um app pago à parte, e o PromptQuorum não comparou a qualidade das duas abordagens.',
           },
           {
             q: 'O Univocal transcreve arquivos de áudio ou reuniões?',
@@ -2820,6 +2827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Download e primeira abertura](https://univocalapp.com/downloading/) — nome do arquivo do instalador e configuração.',
           '[Página de compra](https://univocalapp.com/purchase/) — preço, teste, licença e condições de reembolso.',
           '[Changelog](https://univocalapp.com/changelog/) — histórico de versões; versão 0.3.41 datada de 19 de dezembro de 2026, lida em 22 de dezembro de 2026.',
+          '[Termos de licença](https://univocalapp.com/terms/) — entidade legal, lei aplicável, componentes de terceiros, lidos em 22 de dezembro de 2026.',
           '[Suporte da Apple: ditado no Mac](https://support.apple.com/pt-br/guide/mac-help/mh40584/mac) e [leitura da seleção](https://support.apple.com/pt-br/guide/mac-help/mh27448/mac) — as funções integradas do macOS, lidas em 22 de dezembro de 2026.',
           '[Política de privacidade](https://univocalapp.com/privacy/) — tratamento de dados e hosts de rede.',
           '[Página de alternativas](https://univocalapp.com/alternatives/) — atalhos, permissões e as comparações do próprio fabricante.',
@@ -2878,10 +2886,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         answer: 'بحسب مطوّره نعم: يعمل الاتجاهان على جهاز Mac لديك، ولا يُرسل أي شيء تمليه أو تقرؤه إلى أي مكان. ويُنزّل التشغيل الأول مع ذلك نحو 1.2 GB من برمجيات الكلام والنماذج، ويستخدم فحص الترخيص والتحديثات الإنترنت. الشيفرة غير منشورة ولم تفحص PromptQuorum حركة الشبكة، لذا فالادعاء من المطوّر نفسه.',
         bullets: [
           'حدّد نصًا واضغط على Option-Shift-R لسماعه؛ واضغط مطولًا على مفتاح Option الأيمن للإملاء. ويمكن تغيير الاختصارين.',
-          'الأسعار: $39 لمرة واحدة، وترخيص واحد لما يصل إلى ثلاثة أجهزة Mac، وتجربة 14 يومًا دون بطاقة أو حساب، واسترداد خلال 30 يومًا. وتدرج صفحة الشراء التي قُرئت في 22 ديسمبر 2026 سعرًا لنهاية العام هو $27.30 حتى 31 ديسمبر.',
+          'الأسعار: $39 لمرة واحدة، وترخيص واحد لما يصل إلى ثلاثة أجهزة Mac، وتجربة 14 يومًا دون بطاقة أو حساب، واسترداد خلال 30 يومًا. ويُدرج سعر لنهاية العام هو $27.30 حتى 31 ديسمبر.',
           'يذكر الموقع أصوات Kokoro، وعلى macOS 26 التعرف على الكلام من Apple على الجهاز للكتابة الفورية، لكنه لا يذكر نموذج الإملاء.',
           'أجهزة Mac بمعالج Apple silicon مع macOS 14 أو أحدث فقط؛ لا نسخة لنظام Intel أو Windows أو iPhone أو Android.',
-          'يتيح Univocal Connect لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر وصلة مع Obsidian وملحق لمتصفحات Chromium.',
+          'يتيح Univocal Connect لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر إضافة لـ Obsidian وملحق لمتصفحات Chromium.',
         ],
         updatedDate: '2026-12-22',
       },
@@ -2973,8 +2981,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           'الادعاء المحلي: يعمل الاتجاهان على جهاز Mac؛ ويظل الإنترنت مستخدمًا في التنزيل عند التشغيل الأول وفحوص الترخيص وفحص التحديثات اليومي.',
-          'الترخيص والمطوّر: مملوك، وتنشره NarNar Labs LLC؛ لم يُعثر على مستودع للشيفرة المصدرية، ولا يُذكر بلد المطوّر.',
-          'السعر: $39 لمرة واحدة مع تجربة لمدة 14 يومًا؛ وتدرج صفحة الشراء سعرًا لنهاية العام هو $27.30 حتى 31 ديسمبر (قُرئت في 22 ديسمبر 2026).',
+          'الترخيص والمطوّر: مملوك، وتنشره NarNar Labs LLC، التي تصفها شروط الترخيص بأنها شركة ذات مسؤولية محدودة في ولاية بنسلفانيا بالولايات المتحدة؛ لم يُعثر على مستودع للشيفرة المصدرية.',
+          'السعر: $39 لمرة واحدة مع تجربة لمدة 14 يومًا؛ ويُدرج سعر لنهاية العام هو $27.30 حتى 31 ديسمبر.',
           'الصيانة: يذكر سجل التغييرات الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026، مع إصدارات متتالية منذ 0.3.0 في 29 يوليو 2026.',
           'الثغرات: Apple silicon وmacOS 14 أو أحدث فقط، ولا نموذج إملاء مذكور بالاسم، ولا شيء في الصفحات عن توقيع الشيفرة.',
         ],
@@ -3073,7 +3081,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ما هو Univocal',
         content: [
           '**Univocal أداة صوتية بوظيفتين: القراءة الصوتية والإملاء.** تحدد نصًا وتضغط على اختصار لسماعه، أو تضغط مطولًا على مفتاح وتتحدث ثم تتركه ليُكتب النص عند المؤشر، مثلًا في برنامج بريد أو ملاحظة أو دردشة.',
-          'تنشره NarNar Labs LLC. ولا تذكر صفحات المطوّر مؤسسًا ولا بلدًا ولا عنوانًا بريديًا، بل بريدًا إلكترونيًا للدعم فقط. تعتمد هذه المراجعة على الصفحات المدرجة تحت «المصادر»؛ وأجرت PromptQuorum أيضًا جلسة واحدة مباشرة على جهاز Mac M4 Pro بذاكرة 24 GB بالإصدار 0.3.33 (انظر «قراءات ذات صلة»)، وكانت نظرة أولى وليست تقييمًا كاملًا: عمل الإملاء بالإنجليزية والفرنسية والألمانية، ولم تبدأ قراءة النص المحدد بصوت عالٍ. ولم تكن الإصدارات اللاحقة جزءًا من تلك الجلسة. لذلك ما زالت جودة الصوت والدقة والسرعة غير مقيَّمة هنا.',
+          'تنشره NarNar Labs LLC. وبحسب شروط الترخيص فهي شركة ذات مسؤولية محدودة في ولاية بنسلفانيا بالولايات المتحدة، وتخضع الشروط لقانون بنسلفانيا؛ ولا تذكر صفحات المطوّر مؤسسًا ولا عنوانًا بريديًا، بل بريدًا إلكترونيًا للدعم فقط. تعتمد هذه المراجعة على الصفحات المدرجة تحت «المصادر»؛ وأجرت PromptQuorum أيضًا جلسة واحدة مباشرة على جهاز Mac M4 Pro بذاكرة 24 GB بالإصدار 0.3.33 (انظر «قراءات ذات صلة»)، وكانت نظرة أولى وليست تقييمًا كاملًا: عمل الإملاء بالإنجليزية والفرنسية والألمانية، ولم تبدأ قراءة النص المحدد بصوت عالٍ. ولم تكن الإصدارات اللاحقة جزءًا من تلك الجلسة. لذلك ما زالت جودة الصوت والدقة والسرعة غير مقيَّمة هنا.',
         ],
       },
       howToGetStarted: {
@@ -3112,8 +3120,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**الإملاء.** يظهر النص عند المؤشر، مع استنتاج الترقيم والأحرف الكبيرة وفواصل الفقرات أثناء حديثك؛ والكتابة الفورية موجودة منذ الإصدار 0.3.17، وهي معطّلة افتراضيًا للتثبيتات الجديدة منذ الإصدار 0.3.28.',
           '**32 لغة.** تشترك القراءة والإملاء في قائمة اللغات نفسها، ويصف سجل التغييرات الإملاء بلغات مختلطة.',
           '**صفحات الويب.** يذكر سجل التغييرات القراءة من Safari (0.3.34)، وقراءة صفحات الويب باختصار القراءة (0.3.35)، ودعم متصفحات أكثر (0.3.38)؛ كما يذكر إضافة Zotero وPreviewMD للتنزيل من الإعدادات (0.3.34).',
-          '**Univocal Connect.** يمكن لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر وصلة مع Obsidian وملحق قراءة صوتية لمتصفحات Chrome وEdge وBrave وVivaldi وArc.',
-          '**السجل.** يذكر سجل التغييرات (0.3.27) عمليات الإملاء والقراءة الأخيرة في التطبيق؛ ولم يُتأكد من عدد الإدخالات المحفوظة.',
+          '**Univocal Connect.** يمكن لتطبيقات محلية أخرى إرسال النص ليُقرأ؛ وتُذكر إضافة لـ Obsidian وملحق قراءة صوتية لمتصفحات Chrome وEdge وBrave وVivaldi وArc.',
+          '**السجل.** بحسب صفحة الخصوصية، يُحتفظ على جهاز Mac بآخر 20 عملية إملاء وآخر 10 نصوص قُرئت بصوت عالٍ؛ ولا يُضاف النص المقروء عبر Connect.',
           '**لغات الواجهة.** يذكر سجل التغييرات (0.3.22) ترجمات إلى اليابانية والصينية والكورية والإسبانية؛ ولم تُؤكَّد واجهتا الألمانية والفرنسية في الصفحات المقروءة.',
         ],
       },
@@ -3121,7 +3129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: 'النماذج والعتاد',
         content: [
-          '**يذكر المطوّر Kokoro لأصوات القراءة وSpeechAnalyzer من Apple للمسودة الفورية على macOS 26، لكنه لا يذكر اسم نموذج الإملاء.** تقول صفحة الخصوصية إن برمجيات الكلام تأتي من PyPI والنماذج من Hugging Face، بنحو 1.2 GB إجمالًا، وإن محركًا محليًا يستمع على جهاز Mac عند العنوان 127.0.0.1:8787. ولم يرد ذكر Whisper ولا Parakeet في أي صفحة قُرئت.',
+          '**يذكر المطوّر Kokoro لأصوات القراءة وSpeechAnalyzer من Apple للمسودة الفورية على macOS 26، لكنه لا يذكر اسم نموذج الإملاء.** تقول صفحة الخصوصية إن برمجيات الكلام تأتي من PyPI والنماذج من Hugging Face، بنحو 1.2 GB إجمالًا، وإن محركًا محليًا يستمع على جهاز Mac عند العنوان 127.0.0.1:8787. تذكر شروط الترخيص whisper.cpp وأوزان OpenAI Whisper ضمن المكوّنات الخارجية وتسمّي Supertonic 3 نموذجًا لتوليف الكلام للكورية ولغات أخرى، لكنها لا تبيّن أي نموذج يتولى الإملاء؛ ولا يُذكر Parakeet.',
           'المتطلبات هي جهاز Mac بمعالج Apple silicon مع macOS 14 أو أحدث. وتجلب بعض لغات القراءة، ومنها الكورية والألمانية، نحو 400 MB إضافية عند أول استخدام. ولا تُنشر أرقام للذاكرة ولا للسرعة أو الدقة.',
         ],
       },
@@ -3272,7 +3280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يعمل Univocal دون اتصال بالإنترنت؟',
-            a: 'تقول صفحة الشراء إن الإملاء يعمل دون اتصال بعد التنزيل عند التشغيل الأول. وتصف صفحة الخصوصية فحص الترخيص بأنه يفشل بالسماح، فلا ينبغي أن يمنع الاستخدام دون اتصال. ولم تختبره PromptQuorum دون اتصال.',
+            a: 'تقول صفحة الشراء إن الإملاء يعمل دون اتصال بعد التنزيل عند التشغيل الأول. وتقول صفحة الخصوصية إن Univocal يواصل العمل إذا تعذّر الوصول إلى خدمة الترخيص، فلا ينبغي أن يمنع الاستخدام دون اتصال. ولم تختبره PromptQuorum دون اتصال.',
           },
           {
             q: 'هل يُرسل صوتي إلى السحابة؟',
@@ -3280,7 +3288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما نموذج الكلام الذي يستخدمه Univocal؟',
-            a: 'تذكر الصفحات أصوات Kokoro للقراءة وأصوات Apple على إصدارات macOS الأقدم، لكنها لا تذكر نموذج الإملاء. ولم يرد ذكر Whisper ولا Parakeet.',
+            a: 'تذكر الصفحات أصوات Kokoro للقراءة. تذكر شروط الترخيص whisper.cpp وأوزان OpenAI Whisper ضمن المكوّنات الخارجية وتسمّي Supertonic 3 نموذجًا لتوليف الكلام للكورية ولغات أخرى، لكنها لا تبيّن أي نموذج يتولى الإملاء؛ ولا يُذكر Parakeet.',
           },
           {
             q: 'هل يمكنني استخدام ترخيص واحد على عدة أجهزة Mac؟',
@@ -3288,11 +3296,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'من يصنع Univocal؟',
-            a: 'NarNar Labs LLC. ولا تذكر الصفحات بلدها ولا مؤسسًا لها.',
+            a: 'NarNar Labs LLC، وتصفها شروط الترخيص بأنها شركة ذات مسؤولية محدودة في ولاية بنسلفانيا بالولايات المتحدة. ولا تذكر الصفحات مؤسسًا لها.',
           },
           {
             q: 'بماذا يختلف Univocal عن الإملاء وقراءة التحديد المدمجين في macOS؟',
-            a: 'تصف صفحتا دعم Apple اللتان قُرئتا في 22 ديسمبر 2026 الميزتين بوصفهما مدمجتين في macOS: الإملاء في إعدادات لوحة المفاتيح، وقراءة التحديد ضمن إمكانية الوصول، والاختصار الافتراضي Option-Esc. وكلتاهما مجانية. أما Univocal فتطبيق مدفوع منفصل، ولم تقارن PromptQuorum جودة الأسلوبين.',
+            a: 'تصف صفحتا دعم Apple اللتان قُرئتا في 22 ديسمبر 2026 الميزتين بوصفهما مدمجتين في macOS: الإملاء في إعدادات لوحة المفاتيح، وقراءة التحديد ضمن إمكانية الوصول، والاختصار الافتراضي Option-Esc. وكلتاهما تأتيان مع macOS دون رسوم إضافية. أما Univocal فتطبيق مدفوع منفصل، ولم تقارن PromptQuorum جودة الأسلوبين.',
           },
           {
             q: 'هل يستطيع Univocal تفريغ ملفات صوتية أو اجتماعات؟',
@@ -3316,6 +3324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[التنزيل والتشغيل الأول](https://univocalapp.com/downloading/) — اسم ملف المثبّت والإعداد.',
           '[صفحة الشراء](https://univocalapp.com/purchase/) — السعر والتجربة والترخيص وشروط الاسترداد.',
           '[سجل التغييرات](https://univocalapp.com/changelog/) — تاريخ الإصدارات؛ الإصدار 0.3.41 بتاريخ 19 ديسمبر 2026، قُرئ في 22 ديسمبر 2026.',
+          '[شروط الترخيص](https://univocalapp.com/terms/) — الكيان القانوني والقانون الحاكم والمكوّنات الخارجية، قُرئت في 22 ديسمبر 2026.',
           '[دعم Apple: الإملاء على Mac](https://support.apple.com/ar-sa/guide/mac-help/mh40584/mac) و[قراءة التحديد](https://support.apple.com/ar-sa/guide/mac-help/mh27448/mac) — الميزتان المدمجتان في macOS، قُرئتا في 22 ديسمبر 2026.',
           '[سياسة الخصوصية](https://univocalapp.com/privacy/) — التعامل مع البيانات ومضيفو الشبكة.',
           '[صفحة البدائل](https://univocalapp.com/alternatives/) — الاختصارات والأذونات ومقارنات المطوّر نفسه.',
@@ -3367,17 +3376,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'Mac',
       'Apple Silicon',
     ],
-    leadAnswerBlock: '**Univocal은 선택한 텍스트를 읽어 주고 받아쓰기를 입력해 주는 소스 코드가 공개되지 않은 Mac 앱이며, 개발사는 두 기능 모두 사용자의 Apple silicon Mac에서 실행되고 어디로도 전송되지 않는다고 밝힙니다.** 14일 무료 체험 이후 $39 일회성 결제이며 구독은 없습니다. 변경 내역의 최신 릴리스는 2026년 12월 19일의 버전 0.3.41입니다. 이 리뷰는 2026년 12월 22일에 읽은 개발사의 공개 웹사이트, 변경 내역, 개인정보 처리방침에 근거하며, 직접 진행한 첫 세션은 링크된 직접 테스트에 있습니다.',
+    leadAnswerBlock: '**Univocal은 선택한 텍스트를 읽어 주고 받아쓰기를 입력해 주는 소스 코드가 공개되지 않은 Mac 앱이며, 개발사는 두 기능 모두 사용자의 Apple silicon Mac에서 실행되고 어디로도 전송되지 않는다고 밝힙니다.** 14일 무료 체험 이후 $39 일회성 결제이며 구독은 없습니다. 변경 내역의 최신 릴리스는 2026년 12월 19일의 버전 0.3.41입니다. 직접 진행한 첫 세션은 링크된 직접 테스트에 있습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Univocal은 로컬 읽어주기·받아쓰기 앱입니까?',
         answer: '개발사에 따르면 그렇습니다. 두 기능 모두 Mac에서 실행되며, 받아쓴 내용이나 읽은 텍스트는 어디로도 전송되지 않습니다. 다만 첫 실행 때 약 1.2 GB의 음성 소프트웨어와 모델을 내려받고, 라이선스 확인과 업데이트 확인에는 인터넷이 사용됩니다. 코드는 공개되어 있지 않고 PromptQuorum은 네트워크 트래픽을 확인하지 않았으므로, 이 주장은 개발사 자체의 설명입니다.',
         bullets: [
           '텍스트를 선택하고 Option-Shift-R을 누르면 읽어 주고, 오른쪽 Option 키를 누르고 있으면 받아쓰기를 합니다. 두 단축키 모두 바꿀 수 있습니다.',
-          '가격: $39 일회성이며, 라이선스 하나로 Mac 최대 3대에서 쓸 수 있습니다. 카드나 계정 없는 14일 체험과 30일 환불이 있습니다. 2026년 12월 22일에 읽은 구매 페이지는 12월 31일까지 연말 할인가 $27.30을 안내합니다.',
+          '가격: $39 일회성이며, 라이선스 하나로 Mac 최대 3대에서 쓸 수 있습니다. 카드나 계정 없는 14일 체험과 30일 환불이 있습니다. 12월 31일까지 연말 할인가 $27.30이 안내되어 있습니다.',
           '사이트는 Kokoro 음성을 명시하고, macOS 26에서는 실시간 입력에 Apple의 기기 내 음성 인식을 쓴다고 밝히지만, 받아쓰기 모델은 밝히지 않습니다.',
           'macOS 14 이상의 Apple silicon Mac 전용이며 Intel, Windows, iPhone, Android 버전은 없습니다.',
-          'Univocal Connect를 통해 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 연동과 Chromium 브라우저 확장 프로그램이 안내되어 있습니다.',
+          'Univocal Connect를 통해 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 플러그인과 Chromium 브라우저 확장 프로그램이 안내되어 있습니다.',
         ],
         updatedDate: '2026-12-22',
       },
@@ -3418,8 +3427,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         ],
         items: [
           '로컬 주장: 두 기능 모두 Mac에서 실행되며, 첫 실행 다운로드, 라이선스 확인, 매일 하는 업데이트 확인에는 여전히 인터넷이 사용됩니다.',
-          '라이선스와 개발사: 독점 소프트웨어이며 NarNar Labs LLC가 배포합니다. 소스 저장소는 찾지 못했고 개발사의 소재 국가는 명시되어 있지 않습니다.',
-          '가격: 14일 체험 이후 $39 일회성이며, 구매 페이지는 12월 31일까지 기간 한정 연말 할인가 $27.30을 안내합니다(2026년 12월 22일에 읽음).',
+          '라이선스와 개발사: 독점 소프트웨어이며 NarNar Labs LLC가 배포합니다. 라이선스 약관은 이 회사를 미국 펜실베이니아주 유한책임회사로 밝히고 있습니다. 소스 저장소는 찾지 못했습니다.',
+          '가격: 14일 체험 이후 $39 일회성이며, 12월 31일까지 기간 한정 연말 할인가 $27.30이 안내되어 있습니다.',
           '유지보수: 변경 내역의 최신 버전 0.3.41은 2026년 12월 19일자이며, 2026년 7월 29일의 0.3.0 이후 릴리스가 이어지고 있습니다.',
           '공백: Apple silicon과 macOS 14 이상 전용이고, 받아쓰기 모델이 명시되어 있지 않으며, 코드 서명에 관한 내용이 페이지에 없습니다.',
         ],
@@ -3485,7 +3494,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Univocal이란',
         content: [
           '**Univocal은 읽어주기와 받아쓰기, 두 가지 기능을 가진 음성 유틸리티입니다.** 텍스트를 선택하고 단축키를 누르면 읽어 주고, 키를 누른 채 말한 뒤 놓으면 메일 클라이언트, 메모, 채팅 등 커서 위치에 텍스트가 입력됩니다.',
-          '배포사는 NarNar Labs LLC입니다. 개발사의 페이지에는 창업자, 소재 국가, 우편 주소가 나와 있지 않고 지원 이메일만 있습니다. 이 리뷰는 출처에 나열된 페이지에 근거합니다. PromptQuorum은 24 GB M4 Pro Mac에서 버전 0.3.33으로 직접 진행한 세션도 한 번 가졌으며(관련 읽을거리 참조), 이는 완전한 평가가 아닌 첫인상입니다. 그 이후 출시된 버전은 해당 세션에 포함되지 않았습니다. 영어, 프랑스어, 독일어 받아쓰기는 작동했고 선택한 텍스트 읽어주기는 시작되지 않았습니다. 따라서 음성 품질, 정확도, 속도는 여기서 여전히 평가하지 않습니다.',
+          '배포사는 NarNar Labs LLC입니다. 라이선스 약관은 이 회사를 미국 펜실베이니아주 유한책임회사로 밝히고 약관의 준거법을 펜실베이니아주 법으로 정하고 있습니다. 개발사의 페이지에는 창업자와 우편 주소가 나와 있지 않고 지원 이메일만 있습니다. 이 리뷰는 출처에 나열된 페이지에 근거합니다. PromptQuorum은 24 GB M4 Pro Mac에서 버전 0.3.33으로 직접 진행한 세션도 한 번 가졌으며(관련 읽을거리 참조), 이는 완전한 평가가 아닌 첫인상입니다. 그 이후 출시된 버전은 해당 세션에 포함되지 않았습니다. 영어, 프랑스어, 독일어 받아쓰기는 작동했고 선택한 텍스트 읽어주기는 시작되지 않았습니다. 따라서 음성 품질, 정확도, 속도는 여기서 여전히 평가하지 않습니다.',
         ],
       },
       howToGetStarted: {
@@ -3524,8 +3533,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**받아쓰기.** 말하는 동안 문장 부호, 대소문자, 문단 나눔을 추정해 커서 위치에 텍스트를 입력합니다. 실시간 입력은 버전 0.3.17부터 제공되며, 버전 0.3.28부터 새로 설치하면 기본적으로 꺼져 있습니다.',
           '**32개 언어, 한국어 예시.** 읽어주기와 받아쓰기가 같은 언어 목록을 쓰며, 변경 내역(2026년 12월 22일에 읽음)에는 한국어에 해당하는 항목이 여럿 있습니다. 버전 0.3.16은 한국어와 영어를 한 음성으로 읽고, 0.3.28은 한국어 날짜와 시간을 숫자로 적으며, 0.3.36은 영어 위주 문장 속 한국어 음성을 개선했습니다. 개인정보 처리방침에 따르면 한국어 읽어주기 모델은 약 400 MB를 추가로 내려받습니다.',
           '**웹 페이지 읽기.** 변경 내역에 따르면 버전 0.3.34에서 Safari 읽기가, 0.3.35에서 읽기 단축키로 웹 페이지 읽기가, 0.3.38에서 더 많은 브라우저 지원이 추가되었습니다. 같은 항목에는 Zotero 플러그인과 PreviewMD를 설정에서 받는 기능도 있습니다.',
-          '**Univocal Connect.** 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 연동과 Chrome, Edge, Brave, Vivaldi, Arc용 읽어주기 확장 프로그램이 안내되어 있습니다.',
-          '**기록.** 변경 내역(버전 0.3.27)에는 최근 받아쓰기와 읽어주기가 목록으로 나타난다고 적혀 있으며, 개수는 확인하지 못했습니다.',
+          '**Univocal Connect.** 다른 로컬 앱이 읽어 줄 텍스트를 보낼 수 있으며, Obsidian 플러그인과 Chrome, Edge, Brave, Vivaldi, Arc용 읽어주기 확장 프로그램이 안내되어 있습니다.',
+          '**기록.** 개인정보 처리방침에 따르면 최근 받아쓰기 20건과 최근 읽어주기 텍스트 10건이 Mac에 저장되며, Connect로 읽은 텍스트는 포함되지 않습니다.',
           '**인터페이스 언어.** 변경 내역(버전 0.3.22)에는 일본어, 중국어, 한국어, 스페인어 번역이 나와 있습니다. 독일어와 프랑스어 인터페이스는 읽은 페이지에서 확인하지 못했습니다.',
         ],
       },
@@ -3533,7 +3542,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'models-hardware',
         title: '모델과 하드웨어',
         content: [
-          '**개발사는 읽어주기 음성에 Kokoro를, macOS 26의 실시간 초안에 Apple의 SpeechAnalyzer를 쓴다고 밝히지만, 받아쓰기 모델은 밝히지 않습니다.** 개인정보 처리방침에는 음성 소프트웨어는 PyPI에서, 모델은 Hugging Face에서 내려받으며 합계 약 1.2 GB이고, 로컬 엔진이 Mac의 127.0.0.1:8787에서 대기한다고 적혀 있습니다. 확인한 어떤 페이지에도 Whisper와 Parakeet은 언급되어 있지 않습니다.',
+          '**개발사는 읽어주기 음성에 Kokoro를, macOS 26의 실시간 초안에 Apple의 SpeechAnalyzer를 쓴다고 밝히지만, 받아쓰기 모델은 밝히지 않습니다.** 개인정보 처리방침에는 음성 소프트웨어는 PyPI에서, 모델은 Hugging Face에서 내려받으며 합계 약 1.2 GB이고, 로컬 엔진이 Mac의 127.0.0.1:8787에서 대기한다고 적혀 있습니다. 라이선스 약관은 서드파티 구성 요소로 whisper.cpp와 OpenAI Whisper 가중치를 나열하고 한국어 등을 위한 음성 합성 모델로 Supertonic 3을 언급하지만, 받아쓰기에 어떤 모델을 쓰는지는 밝히지 않습니다. Parakeet은 언급되지 않습니다.',
           '요구 사항은 Apple silicon Mac과 macOS 14 이상입니다. 한국어와 독일어 등 일부 읽어주기 언어는 처음 쓸 때 약 400 MB를 추가로 내려받습니다. RAM 수치와 속도, 정확도 수치는 공개되어 있지 않습니다.',
         ],
       },
@@ -3674,7 +3683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Univocal은 오프라인에서 작동합니까?',
-            a: '구매 페이지는 첫 실행 다운로드 이후에는 받아쓰기가 오프라인으로 작동한다고 안내합니다. 개인정보 처리방침은 라이선스 확인이 실패해도 사용을 막지 않는 방식(fail open)이라고 설명하므로, 오프라인에서도 사용이 막히지 않아야 합니다. PromptQuorum은 오프라인에서 테스트하지 않았습니다.',
+            a: '구매 페이지는 첫 실행 다운로드 이후에는 받아쓰기가 오프라인으로 작동한다고 안내합니다. 개인정보 처리방침은 라이선스 서비스에 연결할 수 없어도 Univocal이 계속 작동한다고 설명하므로, 오프라인에서도 사용이 막히지 않아야 합니다. PromptQuorum은 오프라인에서 테스트하지 않았습니다.',
           },
           {
             q: '내 음성이 클라우드로 전송됩니까?',
@@ -3682,7 +3691,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Univocal은 어떤 음성 모델을 사용합니까?',
-            a: '페이지에는 읽어주기용 Kokoro 음성과 이전 macOS 버전의 Apple 음성이 명시되어 있지만, 받아쓰기 모델은 밝히지 않습니다. Whisper와 Parakeet은 언급되어 있지 않습니다.',
+            a: '페이지에는 읽어주기용 Kokoro 음성이 명시되어 있습니다. 라이선스 약관은 서드파티 구성 요소로 whisper.cpp와 OpenAI Whisper 가중치를 나열하고 한국어 등을 위한 음성 합성 모델로 Supertonic 3을 언급하지만, 받아쓰기에 어떤 모델을 쓰는지는 밝히지 않습니다. Parakeet은 언급되지 않습니다.',
           },
           {
             q: '라이선스 하나를 여러 Mac에서 쓸 수 있습니까?',
@@ -3690,11 +3699,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Univocal은 누가 만듭니까?',
-            a: 'NarNar Labs LLC입니다. 페이지에는 소재 국가나 창업자가 명시되어 있지 않습니다.',
+            a: 'NarNar Labs LLC입니다. 라이선스 약관은 이 회사를 미국 펜실베이니아주 유한책임회사로 밝히고 있습니다. 페이지에는 창업자가 명시되어 있지 않습니다.',
           },
           {
             q: 'Univocal은 macOS 기본 받아쓰기와 선택 항목 읽기와 무엇이 다릅니까?',
-            a: 'Apple 지원 페이지(2026년 12월 22일에 읽음)에 따르면 macOS는 키보드 설정의 받아쓰기와, 손쉬운 사용에서 켜는 선택 항목 읽기(기본 단축키 Option-Esc)를 기본으로 제공합니다. 두 기능 모두 무료입니다. Univocal은 별도로 구매하는 앱이며, PromptQuorum은 두 방식의 품질을 비교하지 않았습니다.',
+            a: 'Apple 지원 페이지(2026년 12월 22일에 읽음)에 따르면 macOS는 키보드 설정의 받아쓰기와, 손쉬운 사용에서 켜는 선택 항목 읽기(기본 단축키 Option-Esc)를 기본으로 제공합니다. 두 기능 모두 macOS에 추가 비용 없이 포함되어 있습니다. Univocal은 별도로 구매하는 앱이며, PromptQuorum은 두 방식의 품질을 비교하지 않았습니다.',
           },
           {
             q: 'Univocal로 오디오 파일이나 회의를 전사할 수 있습니까?',
@@ -3718,6 +3727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[다운로드와 첫 실행](https://univocalapp.com/downloading/) — 설치 파일 이름과 설정.',
           '[구매 페이지](https://univocalapp.com/purchase/) — 가격, 체험, 라이선스, 환불 조건.',
           '[변경 내역](https://univocalapp.com/changelog/) — 버전 기록, 2026년 12월 19일자 버전 0.3.41(2026년 12월 22일에 읽음).',
+          '[라이선스 약관](https://univocalapp.com/terms/) — 법인 정보, 준거법, 서드파티 구성 요소(2026년 12월 22일에 읽음).',
           '[Apple: Mac에서 받아쓰기](https://support.apple.com/ko-kr/guide/mac-help/mh40584/mac) 및 [선택 항목 읽기](https://support.apple.com/ko-kr/guide/mac-help/mh27448/mac) — macOS 기본 기능(2026년 12월 22일에 읽음).',
           '[개인정보 처리방침](https://univocalapp.com/privacy/) — 데이터 처리와 네트워크 호스트.',
           '[대안 비교 페이지](https://univocalapp.com/alternatives/) — 단축키, 권한, 개발사 자체의 비교.',

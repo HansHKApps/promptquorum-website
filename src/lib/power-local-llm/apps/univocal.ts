@@ -6,10 +6,10 @@
 // The first launch downloads about 1.2 GB (speech engine packages from pypi.org, models from huggingface.co, a standalone Python from github.com if the Mac has none);
 // some read-aloud languages (Korean, German) fetch about 400 MB more. Licence activation sends the key and the Mac's name to univocalapp.com/api/licenses/ (no check during the trial; since 0.3.40 licence checks go through univocalapp.com; per the privacy page an unrecognised key may go once to Lemon Squeezy for lookup until 31 March 2027), the app checks univocalapp.com/updates/appcast.xml about once a day (Sparkle),
 // issue reports are sent only when the user presses Send Report. On macOS 26, live typing also uses Apple's on-device SpeechAnalyzer for a draft.
-// Models: only Kokoro (read-aloud voices) and Apple's SpeechAnalyzer/Apple voices are named. The dictation recogniser is NOT named (no Whisper or Parakeet mention).
+// Models: the privacy page names Kokoro (read-aloud voices) and Apple's SpeechAnalyzer. The licence terms (/terms/, read 2026-12-22) list third-party components whisper.cpp (MIT), Kokoro-82M (Apache 2.0), Supertonic 3 (Open RAIL-M, speech synthesis for Korean and some other languages) and OpenAI Whisper weights (MIT), but do not say which model handles dictation. Parakeet is not mentioned.
 // Prices (USD, /purchase): one-time $39, one licence covers up to 3 Macs, 14-day free trial (no card, no account), 30-day refund; holiday price $27.30 instead of $39 until 31 December (code HOLIDAY30, year not stated on the page, read 2026-12-22); the earlier launch and Black Friday codes are no longer listed.
 // Platforms: Apple silicon Mac, macOS 14 or later; no Intel, Windows, iPhone or Android build (the site only offers a notify list). Open source: NOT stated, no repository found.
-// Maker: "Univocal, a product of NarNar Labs LLC"; country, founder name and address not stated. Code signing / notarization not stated.
+// Maker: "Univocal, a product of NarNar Labs LLC"; the licence terms (https://univocalapp.com/terms/ section 20) call it "a Pennsylvania limited liability company, USA" and section 19 sets Pennsylvania law and Lehigh County courts, so hqCountry is US. Founder name and postal address not stated. Code signing / notarization not stated.
 // Not checked: network traffic, accuracy, speed, voice quality, the DMG contents. No hands-on testing by PromptQuorum.
 
 import type { ToolRecord } from './types'
@@ -21,7 +21,7 @@ export const app: ToolRecord = {
   interfaces: ['desktop'],
   locality: 'local', // maker: both directions run on the Mac and nothing is sent anywhere; the network is used for first-run model downloads, licence checks, daily update checks and optional issue reports
   platforms: ['mac'], // Apple silicon only, macOS 14+; no Intel, Windows, iOS or Android build (home page: notify form only)
-  worksWith: ['Kokoro', 'Obsidian'], // Kokoro voices (privacy page); Univocal Connect + Obsidian plugin (changelog 0.3.29); Chrome/Edge/Brave/Vivaldi/Arc read-aloud extension (privacy)
+  worksWith: ['Kokoro', 'Obsidian'], // Kokoro voices (privacy page); Univocal Connect + Obsidian plugin (privacy page, changelog 0.3.29); Chrome/Edge/Brave/Vivaldi/Arc read-aloud extension (privacy)
   engine: 'builtin', // runs its own local speech engine on 127.0.0.1:8787 (privacy page); the dictation model is not named by the maker
   license: 'Proprietary (no source repository found)', // no open-source statement or repo on any page read
   price: 'paid', // one-time $39 (holiday price $27.30 until 31 December per the purchase page read 2026-12-22), 14-day trial; no subscription
@@ -59,6 +59,8 @@ export const app: ToolRecord = {
   lastVerifiedDate: '2026-12-22',
   lastUpstreamUpdate: '2026-12-19', // maker changelog: version 0.3.41 dated 2026-12-19; read 2026-12-22
   lastUpstreamUpdateSource: 'https://univocalapp.com/changelog/',
+  hqCountry: 'US',
+  hqCountrySource: 'https://univocalapp.com/terms/', // section 20: "NarNar Labs LLC, a Pennsylvania limited liability company, USA"; section 19: Pennsylvania law
   // 2026-11-16: the maker supplied a comment (no name given). A plain comment is NOT a review of the finished text, so founderReviewedDate stays UNSET (owner rule 2026-10-20).
   founder: {
     who: {
