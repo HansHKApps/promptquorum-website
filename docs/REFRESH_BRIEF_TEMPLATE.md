@@ -45,7 +45,9 @@ You are a writing agent for PromptQuorum. Refresh the pages listed below followi
    node scripts/validate-month-drift.mjs
    node scripts/validate-freshness-tier.mjs
    node scripts/validate-edit-history-phrases.mjs
+   node scripts/validate-local-currency.mjs src/lib/<cluster>/articles/<slug>.ts --strict
    ```
+   The last line must exit 0 (local currency, whole block, see *Localization minimum* below). An `INCOMPLETE` line sends the page back.
 5. Commit with explicit paths:
    ```bash
    git commit --only src/lib/<cluster>/articles/<slug>.ts \
@@ -77,6 +79,18 @@ Check every locale block for these patterns before committing a page:
 
 Before writing ANY non-EN text — a whole section, a single FAQ entry, or a one-sentence update — open `docs/geo-translation.md` and apply its per-language table (register, decimals, currency, never-translate identifiers, RTL handling for `ar`). Your report MUST contain the line `geo-translation: APPLIED`. A report without it is incomplete.
 
+### Localization minimum (owner rule 2026-12-22, HARD — R1-R6 in `docs/geo-translation.md`)
+
+Quote these in the brief; an agent that does not receive them will not apply them.
+
+- **R1 Currency, every cluster.** Every price in a locale block is in that locale's own currency from a **researched local retail price, never a converted rate**: de/fr = EUR, es = EUR (USD note for Latin America), ja = JPY, pt = BRL, **ko = KRW (new, required)**. zh, ar, en stay USD. If no local price can be verified, keep USD and add the canonical fallback note from `docs/geo-translation.md` and name the product in the report. Vendor prices billed only in USD (SaaS, API) stay USD; an article that only has those gets an entry (with reason) in `scripts/local-currency-allowlist.json`.
+- **R2 Whole block, every refresh.** Check the ENTIRE locale block for R1, including sections you did not otherwise change. "Do not re-translate unchanged sections" does **not** apply to prices.
+- **R3 One local example (ja and ko).** Adapt at least one existing example, FAQ answer or paragraph to that market (local shop, app-store price, language behaviour, local tool). No new sections or fields, no invented facts, name the source. If nothing verifiable exists, report `local-example: none found`.
+- **R4 Law:** unchanged. Add local law only to compliance and data-governance articles.
+- **R5 Shop links:** keep links on the country-routing path (`/go/<offer>`); never hard-code a national shop in place of a routed link.
+- **R6 Report lines:** per locale `currency: ok | fallback | n/a`, and for ja and ko `local-example: added | present | none found`.
+- Pages on the SEO holdout list (`src/data/seo-holdout.json`, `hold` side) are never edited.
+
 ### Freshness tier (re-decide per page)
 
 Apply the 3-tier test honestly:
@@ -100,6 +114,9 @@ If a page has drifted from its declared tier (e.g. an `evergreen` article now na
 ## Refresh report: <slug>
 - Risk gate: [PASS n/10 / REVIEW — HIGH items listed / BLOCK → fixed and re-run PASS]
 - geo-translation: APPLIED — read docs/geo-translation.md this session
+- Localization currency: de ok | fr ok | es ok | ja ok | pt ok | ko ok | zh n/a | ar n/a  (paste validate-local-currency output)
+- Currency fallbacks: [locale — product — reason] | none
+- Localization local-example: ja added | present | none found; ko added | present | none found  (source for each "added")
 - GSC data: [window, impressions, clicks, top queries used]
 - Freshness tier: [old tier] → [new tier]; next_refresh_due: <date>
 - Sections updated: [list]
