@@ -2099,6 +2099,11 @@
     "urlSlug": "affine-review",
     "url": "/power-local-llm/affine-review"
   },
+  "pinokio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "pinokio-review",
+    "url": "/power-local-llm/pinokio-review"
+  },
   "deepchat": {
     "cluster": "power-local-llm",
     "urlSlug": "deepchat-review",
