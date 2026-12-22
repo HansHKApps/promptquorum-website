@@ -483,6 +483,7 @@ export const POWER_LLM_SLUG_TO_KEY: Record<string, string> = {
   'localbrief-review': 'localbrief-review',
   'vegaflow-review': 'vegaflow-review',
   'localdive-review': 'localdive-review',
+  'media-search-review': 'media-search-review',
   'arden-review': 'arden-review',
   'dux-review': 'dux-review',
   'openflowkit-review': 'openflowkit-review',
