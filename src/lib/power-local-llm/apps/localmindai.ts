@@ -1,11 +1,12 @@
 // Local AI App Directory — LocalMindAI (layer: mobile)
 // Added 2026-10-24 at the operator's request (found via a SiliconShelf listing). No maker outreach — independent PromptQuorum entry.
 // Not the same product as the `localmind` tile (LocalMind: Ollama & LM Studio, Android/iOS, MIT, by Abdul Momin Sakib).
-// Facts verified 2026-10-24 against: the App Store listing id6822007135 (US/DE/JP/BR storefronts + iTunes lookup API: seller
-// HIROTAKA SAKAIDA, version 1.1 released 2026-10-21, first release 2026-10-19, free, iOS/iPadOS 26.0+, 49.1 MB, no ratings yet),
-// the developer site utsugumi-apps.web.app/localmind and the privacy policy at ninjya54.github.io/app-pages/localmindai/privacy.html
-// (effective 2026-10-20). Closed source; no GitHub repository found.
-// Last upstream update: 2026-10-21 (App Store version 1.1) → NOT stale (3-month rule).
+// Facts re-read 2026-12-22 against: the App Store listing id6822007135 (US/DE/FR/ES/JP/KR/BR storefronts + iTunes lookup API: seller
+// HIROTAKA SAKAIDA, version 1.2.0 released 2026-10-31 (earlier 1.1.1 on 2026-10-24, 1.1 on 2026-10-21), free, iOS/iPadOS 26.0+, about 49.3 MB,
+// no ratings on the US storefront), the developer site utsugumi-apps.web.app/localmind (terms effective 2026-10-20) and the privacy policy at
+// ninjya54.github.io/app-pages/localmindai/privacy.html (effective 2026-10-20). Closed source; no GitHub repository found.
+// Last upstream update: 2026-10-31 (App Store version 1.2.0), 52 days before 2026-12-22 → NOT stale (3-month rule; would cross it on 2027-01-29).
+// hqCountry stays unset: the terms name Japanese law (Section 8) but give no address, the privacy policy names no country.
 
 import type { ToolRecord } from './types'
 
@@ -30,7 +31,7 @@ export const app: ToolRecord = {
     appStore: 'https://apps.apple.com/us/app/localmindai-on-device-ai/id6822007135',
   },
   installEffort: 'installer',
-  installEvidence: 'App Store listing id6822007135 (free, 49.1 MB, iOS/iPadOS 26.0+); no Android or desktop build and no GitHub repository found; checked 2026-10-24',
+  installEvidence: 'App Store listing id6822007135 (free, about 49.3 MB, iOS/iPadOS 26.0+); no Android or desktop build and no GitHub repository found; read 2026-12-22',
   tagline: {
     en: 'Free iPhone and iPad AI companion that chats, remembers and reads your documents on the device, with Apple\'s model or downloaded open models',
     de: 'Kostenloser KI-Begleiter für iPhone und iPad, der auf dem Gerät chattet, sich Dinge merkt und Ihre Dokumente liest – mit Apples Modell oder heruntergeladenen offenen Modellen',
@@ -44,15 +45,15 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'localmindai-review',
   pqReview: {
-    date: '2026-10-24',
-    version: '1.1',
+    date: '2026-12-22',
+    version: '1.2.0',
     versionSourceUrl: 'https://apps.apple.com/us/app/localmindai-on-device-ai/id6822007135',
   },
-  // Comparison attributes taken from the App Store description + developer site on 2026-10-24; a missing key = not stated there, never false.
+  // Comparison attributes taken from the App Store description + developer site, re-read 2026-12-22; a missing key = not stated there, never false.
   // importModels is not stated (only a curated list of downloadable models), so it stays unset.
   compare: { offline: true, modelDownloads: true, visionInput: true, voice: true }, // voice = on-device transcription of voice messages (input only; no spoken output stated)
-  verdict: 'Best for iPhone users on iOS 26 who want a free, ad-supported companion chat that remembers and reads their documents on the device; a days-old release with no ratings, no named runtime and no source code, so its privacy and quality claims rest on the developer\'s own policy.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-21', // iTunes lookup API currentVersionReleaseDate for version 1.1, read 2026-10-24
+  verdict: 'Best for iPhone users on iOS 26 who want a free, ad-supported companion chat that remembers and reads their documents on the device; a young app (first released October 2026) with no ratings on the US storefront, no named runtime and no source code, so its privacy and quality claims rest on the developer\'s own policy.',
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-10-31', // iTunes lookup API currentVersionReleaseDate for version 1.2.0 (matches the App Store version history), read 2026-12-22
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/localmindai-on-device-ai/id6822007135',
 }

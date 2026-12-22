@@ -2014,6 +2014,11 @@
     "urlSlug": "thunai-edge-review",
     "url": "/power-local-llm/thunai-edge-review"
   },
+  "loyal-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "loyal-ai-review",
+    "url": "/power-local-llm/loyal-ai-review"
+  },
   "vostlinx": {
     "cluster": "power-local-llm",
     "urlSlug": "vostlinx-review",
