@@ -4,6 +4,10 @@
     "src/lib/prompt-bites/articles/local-ai-trend-cloud-subsidy-collapse.ts": {
       "reason": "All dollar amounts are vendor-billed USD list prices: AWS Capacity Blocks and Nebius GPU rental, OpenAI, Anthropic and Google per-token API prices, Claude subscriptions; no hardware or retail prices.",
       "date": "2026-12-22"
+    },
+    "src/lib/prompt-engineering/articles/prompt-governance-production.ts": {
+      "reason": "All dollar amounts are vendor-billed USD list prices of SaaS plans: PromptHub Pro and Team, Braintrust Pro; no hardware, shop or retail prices.",
+      "date": "2026-12-22"
     }
   }
 }
