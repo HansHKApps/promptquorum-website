@@ -1,0 +1,4162 @@
+// AudioSmith Review: free open-source Mac voice studio (ActNow, hehehai) for text to speech, voice cloning, dubbing, transcription and music; models run on Apple silicon through MLX; stale-project warning OFF
+// Slug: audiosmith-review
+// Companion to: voicebox-review, voicestudio-review, mlx-audio-review, univocal-review
+// Facts read 2026-12-22 from actnow.dev/audiosmith (home, changelog, download page, legal/privacy updated 2026-12-18, legal/terms, legal/refunds), the GitHub repository hehehai/AudioSmith (README, GitHub API: licence AGPL-3.0, last push 2026-12-20, Releases list = prereleases) .
+// Not hands-on tested, no network capture. Last upstream update 2026-12-20 (maker changelog 0.5.4 and last push) => under 90 days: no stale warning.
+// HQ flag NOT set: terms and refund policy name ActionNow, LLC but no page gives an address, country or governing law.
+// Price: free, so no local-currency prices apply (currency n/a in all locales). No star counts typed in the text. Voice cloning consent note and attributed safety-control statements in all 9 locales.
+
+import type { Language } from '@/lib/blog/blogContent'
+import type { LLMArticle } from '@/lib/local-llms/types'
+
+export const article: Partial<Record<Language, LLMArticle>> = {
+  "en": {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/audiosmith-review-hero-en.webp",
+    "title": "AudioSmith Review: A Free Mac Voice Studio for Speech, Voice Cloning and Dubbing",
+    "seoTitle": "AudioSmith Review: Local Voice Studio for Mac",
+    "intro": "AudioSmith is a free, open-source voice studio for Apple silicon Macs from the maker ActNow. According to the maker, its speech, voice-cloning, dubbing, transcription and music models run on your Mac. This review covers what it does, what it needs, which model licences apply, how its privacy statements read and what to know about voice cloning. PromptQuorum has not tested it hands-on.",
+    "metaDescription": "AudioSmith review: free open-source Mac voice studio for text to speech, voice cloning, dubbing and music. Models, licences and limits read, not tested by us.",
+    "twitterDescription": "AudioSmith review: a free, open-source Mac voice studio that, according to its maker, runs speech, cloning, dubbing and music models on your Mac. Docs read, not hands-on tested.",
+    "audience": "Podcasters, audiobook authors, video makers and developers with an Apple silicon Mac who want text to speech, voice cloning and dubbing that, according to the maker, runs on their own computer.",
+    "readTime": "8 min read",
+    "educationalLevel": "Beginner",
+    "affiliateDisclosure": false,
+    "primaryTerm": "AudioSmith review",
+    "targetKeywords": [
+      "audiosmith review",
+      "audiosmith mac",
+      "local text to speech mac",
+      "voice cloning mac offline",
+      "ai dubbing mac local",
+      "open source voice studio"
+    ],
+    "current_hardware_mentioned": [
+      "Mac"
+    ],
+    "leadAnswerBlock": "**AudioSmith is a free, open-source Mac voice studio that, according to its maker ActNow, makes speech, clones and designs voices, dubs video, transcribes audio and generates music with models that run on your own Apple silicon Mac.** This review covers version 0.5.4, last updated by the maker on 20 December 2026, and rests on the maker’s website, README and changelog, not on hands-on testing. Cloning a person’s voice needs that person’s consent.",
+    "quickAnswerTop": {
+      "en": {
+        "question": "Is AudioSmith a local AI app?",
+        "answer": "According to its maker, yes: the README says speech is made and recognised on your Mac and the app works offline once its models are downloaded, though model downloads, the update check and optional cloud providers do use the network. We did not test this or capture network traffic.",
+        "bullets": [
+          "It needs macOS 15 or later on an Apple silicon Mac (M1 or later); the maker names 8 GB of RAM for the lightest model pack and 24 GB for the Quality pack.",
+          "It is free and open source under AGPL-3.0; some model weights carry their own licences, one of them non-commercial.",
+          "Version 0.5.4 was released on 20 December 2026."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Quick Answer",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Get AudioSmith",
+        "anchor": "get-it"
+      },
+      {
+        "label": "At a Glance",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "What AudioSmith Is",
+        "anchor": "what-is-audiosmith"
+      },
+      {
+        "label": "Local Models and Your Data",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Voice Cloning and Consent",
+        "anchor": "voice-cloning-consent"
+      },
+      {
+        "label": "Models and Their Licences",
+        "anchor": "models-licences"
+      },
+      {
+        "label": "Setup",
+        "anchor": "setup"
+      },
+      {
+        "label": "Limits and Open Points",
+        "anchor": "limits"
+      },
+      {
+        "label": "Price and License",
+        "anchor": "pricing"
+      },
+      {
+        "label": "Alternatives",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "faq"
+      },
+      {
+        "label": "Verdict",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Sources",
+        "anchor": "sources"
+      },
+      {
+        "label": "Related Reading",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "TL;DR",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "AudioSmith is a free, open-source Mac app that makes speech, clones and designs voices, dubs video, transcribes audio and generates music with models the maker says run on your own Apple silicon Mac."
+          },
+          {
+            "type": "plain-terms",
+            "text": "You download the app and a model pack once; then, according to the maker, you can type text, drop in a video or record a voice and get audio back without an account or a cloud service."
+          }
+        ],
+        "items": [
+          "Local route: the maker says all models run on your Mac’s GPU through MLX and work offline once downloaded; we did not verify this.",
+          "Privacy: the maker’s privacy policy says the apps collect no usage data, crash reports or identifiers; we did not verify this. Optional cloud translation or writing providers and a phone-calls feature are opt-in, according to the README.",
+          "Voice cloning needs the consent of the person whose voice is cloned (this is not legal advice).",
+          "Models: most listed weights are Apache-2.0 or MIT, but OmniVoice is CC BY-NC 4.0 (non-commercial) and a few others add conditions of use.",
+          "Code and price: AGPL-3.0 and free, according to the maker’s site; Apple silicon Macs with macOS 15 or later only.",
+          "Maintenance: version 0.5.4 of 20 December 2026; the README still calls the project a beta, so expect changes."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Get AudioSmith",
+        "content": [
+          "**You download AudioSmith as a Mac app from the maker’s website or from GitHub; the AI models are downloaded separately inside the app.**"
+        ],
+        "columns": [
+          "Item",
+          "Link"
+        ],
+        "rows": [
+          {
+            "Item": "Website",
+            "Link": "[actnow.dev/audiosmith](https://actnow.dev/audiosmith)"
+          },
+          {
+            "Item": "Download",
+            "Link": "[ActNow download page](https://actnow.dev/download/audiosmith)"
+          },
+          {
+            "Item": "Source code",
+            "Link": "[GitHub](https://github.com/hehehai/AudioSmith)"
+          },
+          {
+            "Item": "Changelog",
+            "Link": "[AudioSmith changelog](https://actnow.dev/audiosmith/changelog)"
+          },
+          {
+            "Item": "Privacy policy",
+            "Link": "[ActNow privacy policy](https://actnow.dev/legal/privacy)"
+          }
+        ],
+        "note": "The ActNow download page asks for a free ActNow account. The README says the installer (a DMG) can also be taken from [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) without an account; the releases listed there are marked as prereleases, the newest being 0.5.0-beta.7, while the maker’s site lists 0.5.4 as the stable version. The README says releases are signed with a Developer ID and notarized by Apple. Requirements named by the maker: macOS 15 or later on Apple silicon (M1 or later), 8 GB of RAM for the Fast pack, 16 GB recommended, 24 GB for the Quality pack, and 1.3 to 17 GB of disk space for models."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "At a Glance",
+        "columns": [
+          "Attribute",
+          "AudioSmith"
+        ],
+        "rows": [
+          {
+            "Attribute": "Version",
+            "AudioSmith": "0.5.4, 20 December 2026 (maker’s site)"
+          },
+          {
+            "Attribute": "Last upstream update",
+            "AudioSmith": "20 December 2026"
+          },
+          {
+            "Attribute": "Type",
+            "AudioSmith": "Native Mac app"
+          },
+          {
+            "Attribute": "Runs",
+            "AudioSmith": "Local on Apple silicon (MLX)"
+          },
+          {
+            "Attribute": "Voice cloning",
+            "AudioSmith": "Yes, per README"
+          },
+          {
+            "Attribute": "Local API and MCP",
+            "AudioSmith": "Yes, on the Mac, per README"
+          },
+          {
+            "Attribute": "Platform",
+            "AudioSmith": "macOS 15+, Apple silicon"
+          },
+          {
+            "Attribute": "License",
+            "AudioSmith": "AGPL-3.0"
+          },
+          {
+            "Attribute": "Price",
+            "AudioSmith": "Free"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-audiosmith",
+        "title": "What AudioSmith Is",
+        "content": [
+          "**AudioSmith is a desktop voice studio that puts several speech tasks in one app, with a local API for scripts and AI agents.** The maker is ActNow, whose terms name ActionNow, LLC as the company behind it. According to the README and the maker’s site, it offers:"
+        ],
+        "items": [
+          "Text to speech with markup for pauses, pace and pronunciation, exported as WAV or M4A (MP3, FLAC and Opus need ffmpeg).",
+          "Voice cloning from a short recording, and voice design from a text description in English or Chinese.",
+          "Stories with several characters, and audiobooks from EPUB, TXT, Markdown or DOCX files, exported as M4B.",
+          "Dubbing of a video into another language with cloned voices, a timeline editor and MP4 export.",
+          "Transcription with speaker labels, dictation into any app with ⌘⇧Space, and a voice isolator that separates voices from music.",
+          "Music generation of vocal songs and instrumentals with ACE-Step 1.5, plus an optional ACE Music V1 Flash model.",
+          "A local MCP server with 58 tools and an OpenAI-compatible API on 127.0.0.1 port 3901 for scripts and AI agents."
+        ]
+      },
+      "localCloud": {
+        "id": "privacy",
+        "title": "Local Models and Your Data",
+        "content": [
+          "**The maker says speech is made and recognised on your Mac and that the engine never connects to the network.** Its [README](https://github.com/hehehai/AudioSmith) adds that the app needs no account and works offline once models are downloaded, and the [ActNow privacy policy](https://actnow.dev/legal/privacy) (last updated 18 December 2026) says the apps keep voices, recordings and results on your Mac and collect no usage data, crash reports or identifiers. We did not test these statements or capture network traffic.",
+          "**The app still uses the network for a few things, according to the README.** These are model downloads from Hugging Face or a mirror, ffmpeg and yt-dlp when you download them, videos from links you paste, a daily update check against actnow.dev, feedback you choose to send, and a cloud writing or translation provider only if you set one up. A setting limits writing help and translation to local models. The Calls feature, an AI phone agent, needs your own Twilio account and is off until you set it up.",
+          "The README says the local API listens on 127.0.0.1 unless you share it on your network with a PIN. The privacy policy says update checks are counted without being linked to you, using a keyed hash of the IP address. Downloading from the ActNow website involves an account and the website’s own data handling, described in the same policy."
+        ]
+      },
+      "cloning": {
+        "id": "voice-cloning-consent",
+        "title": "Voice Cloning and Consent",
+        "content": [
+          "**Cloning a person’s voice needs that person’s consent.** This is a plain note, not legal advice; rules differ by country, so check what applies to you before you clone or publish a voice.",
+          "According to the README, quick clone asks for a recording and a recorded consent statement marks a voice as your own, every reference clip is rated and cleaned, and generated audio carries an AudioSeal watermark that is on by default and can be switched off under Settings → Privacy. The README also says the watermark does not survive time-stretching beyond about 5 percent, and that the Calls feature always says it is an AI and uses only designed or consented voices. Some model authors add their own conditions, such as no impersonation or deepfakes (see the model table). We did not test these controls."
+        ]
+      },
+      "models": {
+        "id": "models-licences",
+        "title": "Models and Their Licences",
+        "content": [
+          "**Model weights keep their own licences, separate from the AGPL-3.0 licence of the app.** The README lists the following; check each model’s own page before commercial use."
+        ],
+        "columns": [
+          "Model",
+          "Used for",
+          "Licence"
+        ],
+        "rows": [
+          {
+            "Model": "Qwen3-TTS 0.6B and 1.7B",
+            "Used for": "Speech, cloning, voice design",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Model": "Kokoro 82M",
+            "Used for": "Fast English voices",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Model": "Chatterbox Turbo",
+            "Used for": "English cloning",
+            "Licence": "MIT"
+          },
+          {
+            "Model": "OmniVoice",
+            "Used for": "600+ languages, cloning",
+            "Licence": "CC BY-NC 4.0 (non-commercial)"
+          },
+          {
+            "Model": "Irodori-TTS v4.1 Small",
+            "Used for": "Natural Japanese speech",
+            "Licence": "MIT (author: no impersonation or deepfakes)"
+          },
+          {
+            "Model": "VibeVoice 1.5B",
+            "Used for": "Long dialogue",
+            "Licence": "MIT (Microsoft: research use, no impersonation)"
+          },
+          {
+            "Model": "Qwen3-ASR 0.6B",
+            "Used for": "Transcription, dictation",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Model": "Whisper large-v3 turbo",
+            "Used for": "Other languages, speech to English",
+            "Licence": "MIT"
+          },
+          {
+            "Model": "Sortformer",
+            "Used for": "Speaker turns (fallback)",
+            "Licence": "NVIDIA Open Model License"
+          },
+          {
+            "Model": "ACE Music V1 Flash",
+            "Used for": "Optional music model",
+            "Licence": "Community License plus acceptable use policy"
+          },
+          {
+            "Model": "VOICEVOX / AivisSpeech",
+            "Used for": "Japanese character voices",
+            "Licence": "Each character’s own terms"
+          }
+        ],
+        "note": "Source: the Models table in the [README](https://github.com/hehehai/AudioSmith). The README says the app asks you to accept the OmniVoice licence before downloading it and asks you to review the ACE Music licence and acceptable use policy first."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Set Up AudioSmith",
+        "content": [
+          "**Setup is a drag-and-drop install followed by a model download inside the app.** These steps summarise the README; we did not run them."
+        ],
+        "numberedItems": [
+          "Check that your Mac has Apple silicon (M1 or later) and macOS 15 or later.",
+          "Download the DMG from the [ActNow download page](https://actnow.dev/download/audiosmith) or from [GitHub Releases](https://github.com/hehehai/AudioSmith/releases).",
+          "Drag AudioSmith to Applications and open it; the README says releases are signed and notarized, so macOS asks only once to confirm.",
+          "Follow the setup wizard, which checks your Mac and suggests a model pack; you can skip it and download models later under Settings → Models & network.",
+          "Allow Microphone access for recording and dictation and Accessibility access for typing dictated text into other apps; the README says permissions are asked only when a feature needs them."
+        ],
+        "note": "The README lists four packs: Fast (1.3 GB in English, 2.8 GB in Chinese; any Mac), Balanced (16 GB of RAM), Quality (24 GB) and Max (48 GB). Its speed figures were measured on a MacBook Air M4 with 24 GB; they are the maker’s measurements, not ours."
+      },
+      "control": {
+        "id": "limits",
+        "title": "Limits and Open Points",
+        "content": [
+          "**The project is young, and its sources do not agree on its maturity.** The maker’s site lists version 0.5.4 as stable, while the README still calls the project a beta and says to expect rough edges; GitHub Releases lists only prereleases. Treat it as early software and keep your own backups.",
+          "These are the points we would check before relying on it:"
+        ],
+        "items": [
+          "Apple silicon and macOS 15 or later only; no Windows, Linux or Intel Mac build is listed.",
+          "The interface comes in English, Simplified Chinese and Japanese, according to the README; no other interface language is listed.",
+          "The dialogue models are evaluated for Chinese and English only, and voices cover different languages, so test your own language first.",
+          "According to the README, the AGPL-3.0 licence requires offering the source of a modified version to users who reach it over a network, such as through its local API; some model weights are non-commercial.",
+          "The privacy policy, terms and refund policy name ActionNow, LLC but give no company address or country."
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "Price and License",
+        "content": [
+          "**AudioSmith is free, according to the maker’s site, which says “Free and open source (AGPL-3.0)”.** No price in any currency applies. The privacy policy says AudioSmith needs no licence code.",
+          "The code is under AGPL-3.0; versions up to 0.4.0-beta.1 were Apache-2.0. If you run a modified AudioSmith for others to use over a network, the README says the AGPL requires you to offer them the source of your version. Model weights keep their own licences, listed in the table above."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "AudioSmith vs. Alternatives",
+        "content": [
+          "These four directory entries also cover local voice and speech work, in different forms."
+        ],
+        "columns": [
+          "App",
+          "Form",
+          "Price and license",
+          "Key difference"
+        ],
+        "rows": [
+          {
+            "App": "AudioSmith",
+            "Form": "Mac app",
+            "Price and license": "Free, AGPL-3.0",
+            "Key difference": "Dubbing, stories and music; Apple silicon only"
+          },
+          {
+            "App": "[Voicebox](/power-local-llm/voicebox-review)",
+            "Form": "Desktop app",
+            "Price and license": "Free, MIT",
+            "Key difference": "Mac, Windows and Linux"
+          },
+          {
+            "App": "[VoiceStudio](/power-local-llm/voicestudio-review)",
+            "Form": "Desktop app, CLI",
+            "Price and license": "Free + paid Pro, AGPL-3.0",
+            "Key difference": "Mac, Windows and Linux"
+          },
+          {
+            "App": "[MLX-Audio](/power-local-llm/mlx-audio-review)",
+            "Form": "Library and CLI",
+            "Price and license": "Free, MIT",
+            "Key difference": "Developer toolkit, no app"
+          },
+          {
+            "App": "[Univocal](/power-local-llm/univocal-review)",
+            "Form": "Mac app",
+            "Price and license": "Paid, proprietary",
+            "Key difference": "Read-aloud and dictation only"
+          }
+        ],
+        "note": "Details on the other tools come from our directory entries and can change; check each project."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Frequently Asked Questions",
+        "faqs": [
+          {
+            "q": "Does AudioSmith work offline?",
+            "a": "The README says that once its models are downloaded the app works offline and the engine never connects to the network. Downloading models, links you paste, the daily update check and optional cloud writing or translation providers do use the network. We did not test offline use."
+          },
+          {
+            "q": "Do I need permission to clone a voice?",
+            "a": "Yes: cloning a person’s voice needs that person’s consent. This is not legal advice, and rules differ by country. The README says quick clone uses a recorded consent statement to mark a voice as your own, and that generated audio carries a watermark that is on by default."
+          },
+          {
+            "q": "Which Mac does AudioSmith need?",
+            "a": "macOS 15 or later on Apple silicon (M1 or later). The README says 8 GB of RAM runs the Fast pack, 16 GB is recommended and 24 GB runs the Quality pack. Intel Macs, Windows and Linux are not listed."
+          },
+          {
+            "q": "Can I use the generated voices commercially?",
+            "a": "That depends on the model. The app is AGPL-3.0, but model weights keep their own licences: OmniVoice is CC BY-NC 4.0, which is non-commercial, and some model authors ask for no impersonation. Read each model’s licence before commercial use; this is not legal advice."
+          },
+          {
+            "q": "Which languages does AudioSmith support?",
+            "a": "That depends on the model. According to the README, Qwen3-ASR transcribes 30 languages, OmniVoice covers 600+ languages and the dialogue models are evaluated for Chinese and English only. The app’s own interface is in English, Simplified Chinese and Japanese."
+          },
+          {
+            "q": "Is AudioSmith still maintained?",
+            "a": "The maker’s changelog lists version 0.5.4 on 20 December 2026, and the repository’s last push is the same day, so no stale-project warning applies. The README still calls the project a beta, so expect changes between versions."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Verdict",
+        "content": [
+          "AudioSmith is worth testing if you have an Apple silicon Mac and want one local app for speech, voice cloning, dubbing and transcription, and you accept that it is young: the maker’s site says version 0.5.4 is stable, while the README still says beta. The maker says everything runs on your Mac; treat that as its statement, not something we tested, and check the model licences, because one of them is non-commercial.",
+          "Clone only voices you have consent for. If you need Windows or Linux, compare [Voicebox](/power-local-llm/voicebox-review) or [VoiceStudio](/power-local-llm/voicestudio-review); for a developer toolkit on a Mac, see [MLX-Audio](/power-local-llm/mlx-audio-review)."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[AudioSmith on actnow.dev](https://actnow.dev/audiosmith) — product page, version, price, licence.",
+          "[AudioSmith changelog](https://actnow.dev/audiosmith/changelog) — version 0.5.4 and its date.",
+          "[AudioSmith on GitHub](https://github.com/hehehai/AudioSmith) — README, models table, privacy section, licence.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — installer files and prerelease status.",
+          "[ActNow download page](https://actnow.dev/download/audiosmith) — download and account requirement.",
+          "[ActNow privacy policy](https://actnow.dev/legal/privacy) — data handling, update checks, last updated 18 December 2026.",
+          "[ActNow terms of service](https://actnow.dev/legal/terms) — company name, open-source apps.",
+          "[ActNow refund policy](https://actnow.dev/legal/refunds) — company name on payments."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Related Reading",
+        "items": [
+          "[Voicebox Review](/power-local-llm/voicebox-review) — a local voice studio for cloning, dictation and agents.",
+          "[VoiceStudio Review](/power-local-llm/voicestudio-review) — a local studio for cloning, dubbing and transcription.",
+          "[MLX-Audio Review](/power-local-llm/mlx-audio-review) — speech models for Apple silicon through MLX.",
+          "[Univocal Review](/power-local-llm/univocal-review) — a Mac app for read-aloud and dictation.",
+          "[The Complete Local LLM Software Directory](/directory) — more local AI tools."
+        ]
+      }
+    }
+  },
+  "de": {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/audiosmith-review-hero-de.webp",
+    "title": "AudioSmith Review: Kostenloses Mac-Sprachstudio für Sprachausgabe, Stimmklonen und Synchronisation",
+    "seoTitle": "AudioSmith Review: Lokales Sprachstudio für den Mac",
+    "intro": "AudioSmith ist ein kostenloses, quelloffenes Sprachstudio für Macs mit Apple Silicon vom Entwickler ActNow. Laut Entwickler laufen die Modelle für Sprachausgabe, Stimmklonen, Synchronisation, Transkription und Musik auf Ihrem Mac. Diese Review zeigt, was es kann, was es braucht, welche Modelllizenzen gelten, wie die Datenschutzaussagen lauten und was beim Klonen von Stimmen zu beachten ist. PromptQuorum hat es nicht selbst getestet.",
+    "metaDescription": "AudioSmith Review: kostenloses quelloffenes Mac-Sprachstudio für Sprachausgabe, Stimmklonen, Synchronisation und Musik. Modelle, Lizenzen und Grenzen gelesen, nicht getestet.",
+    "twitterDescription": "AudioSmith Review: ein kostenloses, quelloffenes Mac-Sprachstudio, das laut Entwickler Modelle für Sprache, Klonen, Synchronisation und Musik auf Ihrem Mac ausführt. Doku gelesen, nicht selbst getestet.",
+    "audience": "Podcaster, Hörbuchautoren, Videoproduzenten und Entwickler mit einem Mac mit Apple Silicon, die Sprachausgabe, Stimmklonen und Synchronisation wollen, die laut Entwickler auf dem eigenen Rechner läuft.",
+    "readTime": "8 Min. Lesezeit",
+    "educationalLevel": "Beginner",
+    "affiliateDisclosure": false,
+    "primaryTerm": "AudioSmith review",
+    "targetKeywords": [
+      "audiosmith test",
+      "audiosmith mac",
+      "lokale sprachausgabe mac",
+      "stimme klonen mac offline",
+      "ki synchronisation mac lokal",
+      "open source sprachstudio"
+    ],
+    "current_hardware_mentioned": [
+      "Mac"
+    ],
+    "leadAnswerBlock": "**AudioSmith ist ein kostenloses, quelloffenes Mac-Sprachstudio, das laut seinem Entwickler ActNow Sprache erzeugt, Stimmen klont und entwirft, Videos synchronisiert, Audio transkribiert und Musik generiert – mit Modellen, die auf Ihrem eigenen Mac mit Apple Silicon laufen.** Diese Review bezieht sich auf Version 0.5.4, vom Entwickler zuletzt am 20. Dezember 2026 aktualisiert, und stützt sich auf Website, README und Changelog des Entwicklers, nicht auf einen Praxistest. Das Klonen der Stimme einer Person erfordert deren Einwilligung.",
+    "quickAnswerTop": {
+      "de": {
+        "question": "Ist AudioSmith eine App für lokale KI?",
+        "answer": "Laut Entwickler ja: Die README besagt, dass Sprache auf Ihrem Mac erzeugt und erkannt wird, die App nach dem Herunterladen der Modelle offline funktioniert, wobei Modell-Downloads, die Update-Prüfung und optionale Cloud-Anbieter das Netzwerk nutzen. Wir haben das weder getestet noch den Netzwerkverkehr mitgeschnitten.",
+        "bullets": [
+          "Es braucht macOS 15 oder neuer auf einem Mac mit Apple Silicon (M1 oder neuer); der Entwickler nennt 8 GB RAM für das kleinste Modellpaket und 24 GB für das Quality-Paket.",
+          "Es ist kostenlos und quelloffen unter AGPL-3.0; einige Modellgewichte haben eigene Lizenzen, eine davon nichtkommerziell.",
+          "Version 0.5.4 erschien am 20. Dezember 2026."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Kurzantwort",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "AudioSmith beziehen",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Auf einen Blick",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "Was AudioSmith ist",
+        "anchor": "what-is-audiosmith"
+      },
+      {
+        "label": "Lokale Modelle und Ihre Daten",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Stimmklonen und Einwilligung",
+        "anchor": "voice-cloning-consent"
+      },
+      {
+        "label": "Modelle und ihre Lizenzen",
+        "anchor": "models-licences"
+      },
+      {
+        "label": "Einrichtung",
+        "anchor": "setup"
+      },
+      {
+        "label": "Grenzen und offene Punkte",
+        "anchor": "limits"
+      },
+      {
+        "label": "Preis und Lizenz",
+        "anchor": "pricing"
+      },
+      {
+        "label": "Alternativen",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "faq"
+      },
+      {
+        "label": "Fazit",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Quellen",
+        "anchor": "sources"
+      },
+      {
+        "label": "Weiterlesen",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Zusammenfassung",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "AudioSmith ist eine kostenlose, quelloffene Mac-App, die Sprache erzeugt, Stimmen klont und entwirft, Videos synchronisiert, Audio transkribiert und Musik generiert – mit Modellen, die laut Entwickler auf Ihrem eigenen Mac mit Apple Silicon laufen."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Sie laden die App und einmal ein Modellpaket herunter; danach können Sie laut Entwickler Text eingeben, ein Video hineinziehen oder eine Stimme aufnehmen und erhalten Audio zurück – ohne Konto und ohne Cloud-Dienst."
+          }
+        ],
+        "items": [
+          "Lokaler Weg: Laut Entwickler laufen alle Modelle über MLX auf der GPU Ihres Macs und funktionieren nach dem Herunterladen offline; wir haben das nicht überprüft.",
+          "Datenschutz: Die Datenschutzerklärung des Entwicklers besagt, dass die Apps keine Nutzungsdaten, Absturzberichte oder Kennungen erheben; das haben wir nicht überprüft. Optionale Cloud-Anbieter für Übersetzung oder Schreibhilfe und eine Telefonfunktion sind laut README freiwillig zuzuschalten.",
+          "Das Klonen einer Stimme erfordert die Einwilligung der Person, deren Stimme geklont wird (keine Rechtsberatung).",
+          "Modelle: Die meisten genannten Gewichte stehen unter Apache-2.0 oder MIT, doch OmniVoice steht unter CC BY-NC 4.0 (nichtkommerziell), und einige weitere haben Nutzungsbedingungen.",
+          "Code und Preis: laut Website des Entwicklers AGPL-3.0 und kostenlos; nur Macs mit Apple Silicon und macOS 15 oder neuer.",
+          "Pflege: Version 0.5.4 vom 20. Dezember 2026; die README nennt das Projekt weiterhin Beta, rechnen Sie daher mit Änderungen."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "AudioSmith beziehen",
+        "content": [
+          "**Sie laden AudioSmith als Mac-App von der Website des Entwicklers oder von GitHub herunter; die KI-Modelle werden separat in der App geladen.**"
+        ],
+        "columns": [
+          "Eintrag",
+          "Link"
+        ],
+        "rows": [
+          {
+            "Eintrag": "Website",
+            "Link": "[actnow.dev/audiosmith](https://actnow.dev/audiosmith)"
+          },
+          {
+            "Eintrag": "Download",
+            "Link": "[ActNow-Downloadseite](https://actnow.dev/download/audiosmith)"
+          },
+          {
+            "Eintrag": "Quellcode",
+            "Link": "[GitHub](https://github.com/hehehai/AudioSmith)"
+          },
+          {
+            "Eintrag": "Changelog",
+            "Link": "[AudioSmith-Changelog](https://actnow.dev/audiosmith/changelog)"
+          },
+          {
+            "Eintrag": "Datenschutzerklärung",
+            "Link": "[ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy)"
+          }
+        ],
+        "note": "Die ActNow-Downloadseite verlangt ein kostenloses ActNow-Konto. Laut README lässt sich das Installationsabbild (DMG) auch ohne Konto von [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) laden; die dort gelisteten Versionen sind als Vorabversionen gekennzeichnet, die neueste ist 0.5.0-beta.7, während die Website des Entwicklers 0.5.4 als stabile Version nennt. Laut README sind Releases mit einer Developer ID signiert und von Apple notarisiert. Anforderungen laut Entwickler: macOS 15 oder neuer auf Apple Silicon (M1 oder neuer), 8 GB RAM für das Fast-Paket, 16 GB empfohlen, 24 GB für das Quality-Paket und 1,3 bis 17 GB Speicherplatz für Modelle."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "Auf einen Blick",
+        "columns": [
+          "Merkmal",
+          "AudioSmith"
+        ],
+        "rows": [
+          {
+            "Merkmal": "Version",
+            "AudioSmith": "0.5.4, 20. Dezember 2026 (Website des Entwicklers)"
+          },
+          {
+            "Merkmal": "Letztes Upstream-Update",
+            "AudioSmith": "20. Dezember 2026"
+          },
+          {
+            "Merkmal": "Typ",
+            "AudioSmith": "Native Mac-App"
+          },
+          {
+            "Merkmal": "Läuft",
+            "AudioSmith": "Lokal auf Apple Silicon (MLX)"
+          },
+          {
+            "Merkmal": "Stimmklonen",
+            "AudioSmith": "Ja, laut README"
+          },
+          {
+            "Merkmal": "Lokale API und MCP",
+            "AudioSmith": "Ja, auf dem Mac, laut README"
+          },
+          {
+            "Merkmal": "Plattform",
+            "AudioSmith": "macOS 15+, Apple Silicon"
+          },
+          {
+            "Merkmal": "Lizenz",
+            "AudioSmith": "AGPL-3.0"
+          },
+          {
+            "Merkmal": "Preis",
+            "AudioSmith": "Kostenlos"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-audiosmith",
+        "title": "Was AudioSmith ist",
+        "content": [
+          "**AudioSmith ist ein Desktop-Sprachstudio, das mehrere Sprachaufgaben in einer App bündelt, mit einer lokalen API für Skripte und KI-Agenten.** Entwickler ist ActNow; in dessen Nutzungsbedingungen steht ActionNow, LLC als dahinterstehendes Unternehmen. Laut README und Website des Entwicklers bietet es:"
+        ],
+        "items": [
+          "Sprachausgabe mit Markup für Pausen, Tempo und Aussprache, Export als WAV oder M4A (MP3, FLAC und Opus brauchen ffmpeg).",
+          "Stimmklonen aus einer kurzen Aufnahme sowie Stimmdesign aus einer Textbeschreibung auf Englisch oder Chinesisch.",
+          "Geschichten mit mehreren Figuren und Hörbücher aus EPUB-, TXT-, Markdown- oder DOCX-Dateien, Export als M4B.",
+          "Synchronisation eines Videos in eine andere Sprache mit geklonten Stimmen, Timeline-Editor und MP4-Export.",
+          "Transkription mit Sprecherzuordnung, Diktat in jede App mit ⌘⇧Leertaste und ein Stimmisolator, der Stimmen von Musik trennt.",
+          "Musikgenerierung von Gesangsstücken und Instrumentals mit ACE-Step 1.5 sowie ein optionales Modell ACE Music V1 Flash.",
+          "Ein lokaler MCP-Server mit 58 Werkzeugen und eine OpenAI-kompatible API auf 127.0.0.1 Port 3901 für Skripte und KI-Agenten."
+        ]
+      },
+      "localCloud": {
+        "id": "privacy",
+        "title": "Lokale Modelle und Ihre Daten",
+        "content": [
+          "**Laut Entwickler wird Sprache auf Ihrem Mac erzeugt und erkannt, und die Engine baut nie eine Verbindung zum Netzwerk auf.** Die [README](https://github.com/hehehai/AudioSmith) ergänzt, dass die App kein Konto braucht und nach dem Herunterladen der Modelle offline funktioniert; die [ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy) (zuletzt aktualisiert am 18. Dezember 2026) besagt, dass die Apps Stimmen, Aufnahmen und Ergebnisse auf Ihrem Mac behalten und keine Nutzungsdaten, Absturzberichte oder Kennungen erheben. Wir haben diese Aussagen weder getestet noch den Netzwerkverkehr mitgeschnitten.",
+          "**Laut README nutzt die App das Netzwerk dennoch für einige Dinge.** Dazu gehören Modell-Downloads von Hugging Face oder einem Spiegelserver, ffmpeg und yt-dlp, wenn Sie sie herunterladen, Videos von eingefügten Links, eine tägliche Update-Prüfung bei actnow.dev, Feedback, das Sie selbst senden, sowie ein Cloud-Anbieter für Schreibhilfe oder Übersetzung nur, wenn Sie einen einrichten. Eine Einstellung beschränkt Schreibhilfe und Übersetzung auf lokale Modelle. Die Funktion „Calls“, ein KI-Telefonagent, braucht ein eigenes Twilio-Konto und ist bis zur Einrichtung ausgeschaltet.",
+          "Laut README lauscht die lokale API auf 127.0.0.1, sofern Sie sie nicht mit einer PIN in Ihrem Netzwerk freigeben. Die Datenschutzerklärung besagt, dass Update-Prüfungen gezählt werden, ohne sie mit Ihnen zu verknüpfen, über einen Hash der IP-Adresse mit Schlüssel. Der Download über die ActNow-Website bringt ein Konto und die eigene Datenverarbeitung der Website mit sich, die in derselben Erklärung beschrieben ist."
+        ]
+      },
+      "cloning": {
+        "id": "voice-cloning-consent",
+        "title": "Stimmklonen und Einwilligung",
+        "content": [
+          "**Das Klonen der Stimme einer Person erfordert deren Einwilligung.** Das ist ein schlichter Hinweis, keine Rechtsberatung; die Regeln unterscheiden sich je nach Land, prüfen Sie daher, was für Sie gilt, bevor Sie eine Stimme klonen oder veröffentlichen.",
+          "Laut README verlangt der Schnellklon eine Aufnahme, und eine aufgenommene Einwilligungserklärung kennzeichnet eine Stimme als Ihre eigene; jeder Referenzclip wird bewertet und bereinigt, und erzeugtes Audio trägt ein AudioSeal-Wasserzeichen, das standardmäßig aktiv ist und sich unter Einstellungen → Datenschutz abschalten lässt. Die README sagt außerdem, dass das Wasserzeichen Zeitdehnung über etwa 5 Prozent hinaus nicht übersteht und dass die Funktion „Calls“ stets angibt, eine KI zu sein, und nur entworfene oder mit Einwilligung geklonte Stimmen nutzt. Manche Modellautoren knüpfen eigene Bedingungen daran, etwa keine Imitation oder Deepfakes (siehe Modelltabelle). Wir haben diese Kontrollen nicht getestet."
+        ]
+      },
+      "models": {
+        "id": "models-licences",
+        "title": "Modelle und ihre Lizenzen",
+        "content": [
+          "**Modellgewichte behalten ihre eigenen Lizenzen, unabhängig von der AGPL-3.0-Lizenz der App.** Die README listet die folgenden; prüfen Sie vor kommerzieller Nutzung die Seite des jeweiligen Modells."
+        ],
+        "columns": [
+          "Modell",
+          "Verwendung",
+          "Lizenz"
+        ],
+        "rows": [
+          {
+            "Modell": "Qwen3-TTS 0.6B und 1.7B",
+            "Verwendung": "Sprache, Klonen, Stimmdesign",
+            "Lizenz": "Apache-2.0"
+          },
+          {
+            "Modell": "Kokoro 82M",
+            "Verwendung": "Schnelle englische Stimmen",
+            "Lizenz": "Apache-2.0"
+          },
+          {
+            "Modell": "Chatterbox Turbo",
+            "Verwendung": "Englisches Klonen",
+            "Lizenz": "MIT"
+          },
+          {
+            "Modell": "OmniVoice",
+            "Verwendung": "Über 600 Sprachen, Klonen",
+            "Lizenz": "CC BY-NC 4.0 (nichtkommerziell)"
+          },
+          {
+            "Modell": "Irodori-TTS v4.1 Small",
+            "Verwendung": "Natürliches Japanisch",
+            "Lizenz": "MIT (Autor: keine Imitation oder Deepfakes)"
+          },
+          {
+            "Modell": "VibeVoice 1.5B",
+            "Verwendung": "Lange Dialoge",
+            "Lizenz": "MIT (Microsoft: Forschung, keine Imitation)"
+          },
+          {
+            "Modell": "Qwen3-ASR 0.6B",
+            "Verwendung": "Transkription, Diktat",
+            "Lizenz": "Apache-2.0"
+          },
+          {
+            "Modell": "Whisper large-v3 turbo",
+            "Verwendung": "Weitere Sprachen, Sprache zu Englisch",
+            "Lizenz": "MIT"
+          },
+          {
+            "Modell": "Sortformer",
+            "Verwendung": "Sprecherwechsel (Ersatz)",
+            "Lizenz": "NVIDIA Open Model License"
+          },
+          {
+            "Modell": "ACE Music V1 Flash",
+            "Verwendung": "Optionales Musikmodell",
+            "Lizenz": "Community License plus Nutzungsrichtlinie"
+          },
+          {
+            "Modell": "VOICEVOX / AivisSpeech",
+            "Verwendung": "Japanische Figurenstimmen",
+            "Lizenz": "Eigene Bedingungen je Figur"
+          }
+        ],
+        "note": "Quelle: die Modelltabelle in der [README](https://github.com/hehehai/AudioSmith). Laut README bittet die App Sie, die OmniVoice-Lizenz vor dem Herunterladen zu akzeptieren, und bittet Sie, die ACE-Music-Lizenz und die Nutzungsrichtlinie vorher zu prüfen."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "AudioSmith einrichten",
+        "content": [
+          "**Die Einrichtung ist eine Installation per Drag-and-drop, gefolgt von einem Modell-Download in der App.** Die Schritte fassen die README zusammen; wir haben sie nicht ausgeführt."
+        ],
+        "numberedItems": [
+          "Prüfen Sie, dass Ihr Mac Apple Silicon (M1 oder neuer) und macOS 15 oder neuer hat.",
+          "Laden Sie das DMG von der [ActNow-Downloadseite](https://actnow.dev/download/audiosmith) oder von [GitHub Releases](https://github.com/hehehai/AudioSmith/releases).",
+          "Ziehen Sie AudioSmith in „Programme“ und öffnen Sie es; laut README sind Releases signiert und notarisiert, daher fragt macOS nur einmal nach einer Bestätigung.",
+          "Folgen Sie dem Einrichtungsassistenten, der Ihren Mac prüft und ein Modellpaket vorschlägt; Sie können ihn überspringen und Modelle später unter Einstellungen → Modelle & Netzwerk laden.",
+          "Erlauben Sie den Mikrofonzugriff für Aufnahmen und Diktat sowie den Bedienungshilfen-Zugriff, damit diktierter Text in andere Apps getippt wird; laut README werden Berechtigungen nur abgefragt, wenn eine Funktion sie braucht."
+        ],
+        "note": "Die README nennt vier Pakete: Fast (1,3 GB auf Englisch, 2,8 GB auf Chinesisch; jeder Mac), Balanced (16 GB RAM), Quality (24 GB) und Max (48 GB). Die Geschwindigkeitsangaben wurden auf einem MacBook Air M4 mit 24 GB gemessen; es sind Messungen des Entwicklers, nicht unsere."
+      },
+      "control": {
+        "id": "limits",
+        "title": "Grenzen und offene Punkte",
+        "content": [
+          "**Das Projekt ist jung, und seine Quellen sind sich über den Reifegrad nicht einig.** Die Website des Entwicklers nennt Version 0.5.4 stabil, während die README das Projekt weiterhin Beta nennt und mit Ecken und Kanten rechnet; GitHub Releases listet nur Vorabversionen. Behandeln Sie es als frühe Software und führen Sie eigene Backups.",
+          "Diese Punkte würden wir prüfen, bevor Sie sich darauf verlassen:"
+        ],
+        "items": [
+          "Nur Apple Silicon und macOS 15 oder neuer; ein Build für Windows, Linux oder Intel-Macs ist nicht aufgeführt.",
+          "Die Oberfläche gibt es laut README auf Englisch, in vereinfachtem Chinesisch und auf Japanisch; weitere Oberflächensprachen sind nicht aufgeführt.",
+          "Die Dialogmodelle sind nur für Chinesisch und Englisch evaluiert, und die Stimmen decken unterschiedliche Sprachen ab; testen Sie daher zuerst Ihre eigene Sprache.",
+          "Laut README verlangt die AGPL-3.0, den Quellcode einer geänderten Version Nutzern anzubieten, die sie über ein Netzwerk erreichen, etwa über die lokale API; einige Modellgewichte sind nichtkommerziell.",
+          "Datenschutzerklärung, Nutzungsbedingungen und Rückerstattungsrichtlinie nennen ActionNow, LLC, geben aber weder Firmenadresse noch Land an."
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "Preis und Lizenz",
+        "content": [
+          "**AudioSmith ist laut Website des Entwicklers kostenlos; dort steht „Free and open source (AGPL-3.0)“.** Ein Preis in einer Währung fällt nicht an. Laut Datenschutzerklärung braucht AudioSmith keinen Lizenzcode.",
+          "Der Code steht unter AGPL-3.0; Versionen bis 0.4.0-beta.1 standen unter Apache-2.0. Wenn Sie ein geändertes AudioSmith für andere über ein Netzwerk bereitstellen, verlangt die AGPL laut README, dass Sie ihnen den Quellcode Ihrer Version anbieten. Modellgewichte behalten ihre eigenen Lizenzen, aufgeführt in der Tabelle oben."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "AudioSmith im Vergleich zu Alternativen",
+        "content": [
+          "Diese vier Verzeichniseinträge decken ebenfalls lokale Sprach- und Audioarbeit ab, in unterschiedlicher Form."
+        ],
+        "columns": [
+          "App",
+          "Form",
+          "Preis und Lizenz",
+          "Hauptunterschied"
+        ],
+        "rows": [
+          {
+            "App": "AudioSmith",
+            "Form": "Mac-App",
+            "Preis und Lizenz": "Gratis, AGPL-3.0",
+            "Hauptunterschied": "Synchronisation, Geschichten und Musik; nur Apple Silicon"
+          },
+          {
+            "App": "[Voicebox](/de/power-local-llm/voicebox-review)",
+            "Form": "Desktop-App",
+            "Preis und Lizenz": "Gratis, MIT",
+            "Hauptunterschied": "Mac, Windows und Linux"
+          },
+          {
+            "App": "[VoiceStudio](/de/power-local-llm/voicestudio-review)",
+            "Form": "Desktop-App, CLI",
+            "Preis und Lizenz": "Gratis + bezahlte Pro-Version, AGPL-3.0",
+            "Hauptunterschied": "Mac, Windows und Linux"
+          },
+          {
+            "App": "[MLX-Audio](/de/power-local-llm/mlx-audio-review)",
+            "Form": "Bibliothek und CLI",
+            "Preis und Lizenz": "Gratis, MIT",
+            "Hauptunterschied": "Entwickler-Toolkit, keine App"
+          },
+          {
+            "App": "[Univocal](/de/power-local-llm/univocal-review)",
+            "Form": "Mac-App",
+            "Preis und Lizenz": "Bezahlt, proprietär",
+            "Hauptunterschied": "Nur Vorlesen und Diktat"
+          }
+        ],
+        "note": "Angaben zu den anderen Tools stammen aus unseren Verzeichniseinträgen und können sich ändern; prüfen Sie jedes Projekt selbst."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Häufig gestellte Fragen",
+        "faqs": [
+          {
+            "q": "Funktioniert AudioSmith offline?",
+            "a": "Laut README funktioniert die App nach dem Herunterladen der Modelle offline, und die Engine baut nie eine Verbindung zum Netzwerk auf. Modell-Downloads, eingefügte Links, die tägliche Update-Prüfung und optionale Cloud-Anbieter für Schreibhilfe oder Übersetzung nutzen das Netzwerk. Offline-Betrieb haben wir nicht getestet."
+          },
+          {
+            "q": "Brauche ich eine Erlaubnis, um eine Stimme zu klonen?",
+            "a": "Ja: Das Klonen der Stimme einer Person erfordert deren Einwilligung. Das ist keine Rechtsberatung, und die Regeln unterscheiden sich je nach Land. Laut README nutzt der Schnellklon eine aufgenommene Einwilligungserklärung, um eine Stimme als Ihre eigene zu kennzeichnen, und erzeugtes Audio trägt ein Wasserzeichen, das standardmäßig aktiv ist."
+          },
+          {
+            "q": "Welchen Mac braucht AudioSmith?",
+            "a": "macOS 15 oder neuer auf Apple Silicon (M1 oder neuer). Laut README läuft das Fast-Paket mit 8 GB RAM, 16 GB sind empfohlen und 24 GB betreiben das Quality-Paket. Intel-Macs, Windows und Linux sind nicht aufgeführt."
+          },
+          {
+            "q": "Darf ich die erzeugten Stimmen kommerziell nutzen?",
+            "a": "Das hängt vom Modell ab. Die App steht unter AGPL-3.0, doch Modellgewichte behalten ihre eigenen Lizenzen: OmniVoice steht unter CC BY-NC 4.0 und ist damit nichtkommerziell, und einige Modellautoren bitten darum, niemanden zu imitieren. Lesen Sie vor kommerzieller Nutzung die Lizenz jedes Modells; das ist keine Rechtsberatung."
+          },
+          {
+            "q": "Welche Sprachen unterstützt AudioSmith?",
+            "a": "Das hängt vom Modell ab. Laut README transkribiert Qwen3-ASR 30 Sprachen, OmniVoice deckt über 600 Sprachen ab, und die Dialogmodelle sind nur für Chinesisch und Englisch evaluiert. Die Oberfläche der App gibt es auf Englisch, in vereinfachtem Chinesisch und auf Japanisch, nicht auf Deutsch."
+          },
+          {
+            "q": "Wird AudioSmith noch gepflegt?",
+            "a": "Der Changelog des Entwicklers nennt Version 0.5.4 vom 20. Dezember 2026, und der letzte Push des Repositorys fällt auf denselben Tag; eine Warnung vor einem ruhenden Projekt entfällt daher. Die README nennt das Projekt weiterhin Beta, rechnen Sie also mit Änderungen zwischen Versionen."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Fazit",
+        "content": [
+          "AudioSmith lohnt einen Test, wenn Sie einen Mac mit Apple Silicon haben und eine lokale App für Sprachausgabe, Stimmklonen, Synchronisation und Transkription wollen und akzeptieren, dass es jung ist: Die Website des Entwicklers nennt Version 0.5.4 stabil, während die README noch Beta sagt. Der Entwickler sagt, dass alles auf Ihrem Mac läuft; sehen Sie das als dessen Aussage, nicht als von uns Getestetes, und prüfen Sie die Modelllizenzen, denn eine davon ist nichtkommerziell.",
+          "Klonen Sie nur Stimmen, für die Sie eine Einwilligung haben. Brauchen Sie Windows oder Linux, vergleichen Sie [Voicebox](/de/power-local-llm/voicebox-review) oder [VoiceStudio](/de/power-local-llm/voicestudio-review); für ein Entwickler-Toolkit auf dem Mac siehe [MLX-Audio](/de/power-local-llm/mlx-audio-review)."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Quellen",
+        "items": [
+          "[AudioSmith auf actnow.dev](https://actnow.dev/audiosmith) — Produktseite, Version, Preis, Lizenz.",
+          "[AudioSmith-Changelog](https://actnow.dev/audiosmith/changelog) — Version 0.5.4 und ihr Datum.",
+          "[AudioSmith auf GitHub](https://github.com/hehehai/AudioSmith) — README, Modelltabelle, Datenschutzabschnitt, Lizenz.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — Installationsdateien und Status als Vorabversion.",
+          "[ActNow-Downloadseite](https://actnow.dev/download/audiosmith) — Download und Kontopflicht.",
+          "[ActNow-Datenschutzerklärung](https://actnow.dev/legal/privacy) — Datenverarbeitung, Update-Prüfungen, zuletzt aktualisiert am 18. Dezember 2026.",
+          "[ActNow-Nutzungsbedingungen](https://actnow.dev/legal/terms) — Firmenname, Open-Source-Apps.",
+          "[ActNow-Rückerstattungsrichtlinie](https://actnow.dev/legal/refunds) — Firmenname bei Zahlungen."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Weiterlesen",
+        "items": [
+          "[Voicebox im Test](/de/power-local-llm/voicebox-review) — ein lokales Sprachstudio für Klonen, Diktat und Agenten.",
+          "[VoiceStudio im Test](/de/power-local-llm/voicestudio-review) — ein lokales Studio für Klonen, Synchronisation und Transkription.",
+          "[MLX-Audio im Test](/de/power-local-llm/mlx-audio-review) — Sprachmodelle für Apple Silicon über MLX.",
+          "[Univocal im Test](/de/power-local-llm/univocal-review) — eine Mac-App zum Vorlesen und Diktieren.",
+          "[Das komplette Verzeichnis für lokale LLM-Software](/de/directory) — weitere lokale KI-Tools."
+        ]
+      }
+    }
+  },
+  "es": {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/audiosmith-review-hero-es.webp",
+    "title": "Reseña de AudioSmith: estudio de voz gratuito para Mac con síntesis de voz, clonación y doblaje",
+    "seoTitle": "Reseña de AudioSmith: estudio de voz local para Mac",
+    "intro": "AudioSmith es un estudio de voz gratuito y de código abierto para Mac con Apple silicon, del desarrollador ActNow. Según el desarrollador, sus modelos de síntesis de voz, clonación de voz, doblaje, transcripción y música se ejecutan en tu Mac. Esta reseña explica qué hace, qué necesita, qué licencias tienen sus modelos, qué dicen sus declaraciones de privacidad y qué debes saber sobre la clonación de voz. PromptQuorum no lo ha probado en la práctica.",
+    "metaDescription": "Reseña de AudioSmith: estudio de voz gratuito y de código abierto para Mac con texto a voz, clonación, doblaje y música. Modelos, licencias y límites leídos, no probados.",
+    "twitterDescription": "Reseña de AudioSmith: un estudio de voz gratuito y de código abierto para Mac que, según su desarrollador, ejecuta en tu Mac modelos de voz, clonación, doblaje y música. Documentación leída, no probado.",
+    "audience": "Podcasters, autores de audiolibros, creadores de vídeo y desarrolladores con un Mac con Apple silicon que quieren texto a voz, clonación de voz y doblaje que, según el desarrollador, se ejecutan en su propio equipo.",
+    "readTime": "8 min de lectura",
+    "educationalLevel": "Beginner",
+    "affiliateDisclosure": false,
+    "primaryTerm": "AudioSmith review",
+    "targetKeywords": [
+      "reseña audiosmith",
+      "audiosmith mac",
+      "texto a voz local mac",
+      "clonar voz mac sin conexión",
+      "doblaje ia mac local",
+      "estudio de voz código abierto"
+    ],
+    "current_hardware_mentioned": [
+      "Mac"
+    ],
+    "leadAnswerBlock": "**AudioSmith es un estudio de voz gratuito y de código abierto para Mac que, según su desarrollador ActNow, genera voz, clona y diseña voces, dobla vídeos, transcribe audio y genera música con modelos que se ejecutan en tu propio Mac con Apple silicon.** Esta reseña cubre la versión 0.5.4, actualizada por última vez por el desarrollador el 20 de diciembre de 2026, y se basa en el sitio web, el README y el registro de cambios del desarrollador, no en pruebas prácticas. Clonar la voz de una persona requiere su consentimiento.",
+    "quickAnswerTop": {
+      "es": {
+        "question": "¿AudioSmith es una app de IA local?",
+        "answer": "Según su desarrollador, sí: el README dice que la voz se genera y se reconoce en tu Mac, y que la app funciona sin conexión una vez descargados los modelos, aunque las descargas de modelos, la comprobación de actualizaciones y los proveedores en la nube opcionales sí usan la red. No lo probamos ni capturamos el tráfico de red.",
+        "bullets": [
+          "Necesita macOS 15 o posterior en un Mac con Apple silicon (M1 o posterior); el desarrollador indica 8 GB de RAM para el paquete de modelos más ligero y 24 GB para el paquete Quality.",
+          "Es gratuito y de código abierto con licencia AGPL-3.0; algunos pesos de modelo tienen licencias propias, una de ellas no comercial.",
+          "La versión 0.5.4 se publicó el 20 de diciembre de 2026."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Respuesta rápida",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Obtener AudioSmith",
+        "anchor": "get-it"
+      },
+      {
+        "label": "De un vistazo",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "Qué es AudioSmith",
+        "anchor": "what-is-audiosmith"
+      },
+      {
+        "label": "Modelos locales y tus datos",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Clonación de voz y consentimiento",
+        "anchor": "voice-cloning-consent"
+      },
+      {
+        "label": "Modelos y sus licencias",
+        "anchor": "models-licences"
+      },
+      {
+        "label": "Configuración",
+        "anchor": "setup"
+      },
+      {
+        "label": "Límites y puntos abiertos",
+        "anchor": "limits"
+      },
+      {
+        "label": "Precio y licencia",
+        "anchor": "pricing"
+      },
+      {
+        "label": "Alternativas",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Preguntas frecuentes",
+        "anchor": "faq"
+      },
+      {
+        "label": "Veredicto",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Fuentes",
+        "anchor": "sources"
+      },
+      {
+        "label": "Lecturas relacionadas",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Puntos clave",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "AudioSmith es una app gratuita y de código abierto para Mac que genera voz, clona y diseña voces, dobla vídeos, transcribe audio y genera música con modelos que, según el desarrollador, se ejecutan en tu propio Mac con Apple silicon."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Descargas la app y un paquete de modelos una sola vez; después, según el desarrollador, puedes escribir texto, arrastrar un vídeo o grabar una voz y obtener audio sin cuenta y sin servicio en la nube."
+          }
+        ],
+        "items": [
+          "Vía local: el desarrollador dice que todos los modelos se ejecutan en la GPU de tu Mac mediante MLX y funcionan sin conexión una vez descargados; no lo verificamos.",
+          "Privacidad: la política de privacidad del desarrollador dice que las apps no recopilan datos de uso, informes de fallos ni identificadores; no lo verificamos. Los proveedores en la nube opcionales para traducción o redacción y una función de llamadas telefónicas son opcionales, según el README.",
+          "Clonar una voz requiere el consentimiento de la persona cuya voz se clona (esto no es asesoramiento legal).",
+          "Modelos: la mayoría de los pesos listados son Apache-2.0 o MIT, pero OmniVoice es CC BY-NC 4.0 (no comercial) y algunos más añaden condiciones de uso.",
+          "Código y precio: AGPL-3.0 y gratuito, según el sitio del desarrollador; solo Mac con Apple silicon y macOS 15 o posterior.",
+          "Mantenimiento: versión 0.5.4 del 20 de diciembre de 2026; el README aún llama al proyecto beta, así que espera cambios."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Obtener AudioSmith",
+        "content": [
+          "**Descargas AudioSmith como app de Mac desde el sitio del desarrollador o desde GitHub; los modelos de IA se descargan aparte dentro de la app.**"
+        ],
+        "columns": [
+          "Elemento",
+          "Enlace"
+        ],
+        "rows": [
+          {
+            "Elemento": "Sitio web",
+            "Enlace": "[actnow.dev/audiosmith](https://actnow.dev/audiosmith)"
+          },
+          {
+            "Elemento": "Descarga",
+            "Enlace": "[Página de descarga de ActNow](https://actnow.dev/download/audiosmith)"
+          },
+          {
+            "Elemento": "Código fuente",
+            "Enlace": "[GitHub](https://github.com/hehehai/AudioSmith)"
+          },
+          {
+            "Elemento": "Registro de cambios",
+            "Enlace": "[Registro de cambios de AudioSmith](https://actnow.dev/audiosmith/changelog)"
+          },
+          {
+            "Elemento": "Política de privacidad",
+            "Enlace": "[Política de privacidad de ActNow](https://actnow.dev/legal/privacy)"
+          }
+        ],
+        "note": "La página de descarga de ActNow pide una cuenta gratuita de ActNow. Según el README, el instalador (un DMG) también se puede descargar sin cuenta desde [GitHub Releases](https://github.com/hehehai/AudioSmith/releases); las versiones que aparecen allí están marcadas como preliminares, la más reciente es la 0.5.0-beta.7, mientras que el sitio del desarrollador indica la 0.5.4 como versión estable. El README dice que las versiones están firmadas con un Developer ID y notarizadas por Apple. Requisitos indicados por el desarrollador: macOS 15 o posterior en Apple silicon (M1 o posterior), 8 GB de RAM para el paquete Fast, 16 GB recomendados, 24 GB para el paquete Quality y de 1.3 a 17 GB de disco para los modelos."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "De un vistazo",
+        "columns": [
+          "Atributo",
+          "AudioSmith"
+        ],
+        "rows": [
+          {
+            "Atributo": "Versión",
+            "AudioSmith": "0.5.4, 20 de diciembre de 2026 (sitio del desarrollador)"
+          },
+          {
+            "Atributo": "Última actualización upstream",
+            "AudioSmith": "20 de diciembre de 2026"
+          },
+          {
+            "Atributo": "Tipo",
+            "AudioSmith": "App nativa de Mac"
+          },
+          {
+            "Atributo": "Se ejecuta",
+            "AudioSmith": "En local en Apple silicon (MLX)"
+          },
+          {
+            "Atributo": "Clonación de voz",
+            "AudioSmith": "Sí, según el README"
+          },
+          {
+            "Atributo": "API local y MCP",
+            "AudioSmith": "Sí, en el Mac, según el README"
+          },
+          {
+            "Atributo": "Plataforma",
+            "AudioSmith": "macOS 15+, Apple silicon"
+          },
+          {
+            "Atributo": "Licencia",
+            "AudioSmith": "AGPL-3.0"
+          },
+          {
+            "Atributo": "Precio",
+            "AudioSmith": "Gratis"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-audiosmith",
+        "title": "Qué es AudioSmith",
+        "content": [
+          "**AudioSmith es un estudio de voz de escritorio que reúne varias tareas de voz en una sola app, con una API local para scripts y agentes de IA.** El desarrollador es ActNow, cuyos términos nombran a ActionNow, LLC como la empresa detrás. Según el README y el sitio del desarrollador, ofrece:"
+        ],
+        "items": [
+          "Texto a voz con marcado para pausas, ritmo y pronunciación, exportado como WAV o M4A (MP3, FLAC y Opus requieren ffmpeg).",
+          "Clonación de voz a partir de una grabación corta y diseño de voz a partir de una descripción en inglés o chino.",
+          "Historias con varios personajes y audiolibros a partir de archivos EPUB, TXT, Markdown o DOCX, exportados como M4B.",
+          "Doblaje de un vídeo a otro idioma con voces clonadas, editor de línea de tiempo y exportación a MP4.",
+          "Transcripción con etiquetas de hablante, dictado en cualquier app con ⌘⇧Espacio y un aislador de voz que separa las voces de la música.",
+          "Generación de música con canciones con voz e instrumentales mediante ACE-Step 1.5, más un modelo opcional ACE Music V1 Flash.",
+          "Un servidor MCP local con 58 herramientas y una API compatible con OpenAI en 127.0.0.1, puerto 3901, para scripts y agentes de IA."
+        ]
+      },
+      "localCloud": {
+        "id": "privacy",
+        "title": "Modelos locales y tus datos",
+        "content": [
+          "**El desarrollador dice que la voz se genera y se reconoce en tu Mac y que el motor nunca se conecta a la red.** Su [README](https://github.com/hehehai/AudioSmith) añade que la app no necesita cuenta y funciona sin conexión una vez descargados los modelos, y la [política de privacidad de ActNow](https://actnow.dev/legal/privacy) (última actualización: 18 de diciembre de 2026) dice que las apps conservan voces, grabaciones y resultados en tu Mac y no recopilan datos de uso, informes de fallos ni identificadores. No probamos estas afirmaciones ni capturamos el tráfico de red.",
+          "**Según el README, la app sí usa la red para algunas cosas.** Son las descargas de modelos desde Hugging Face o un espejo, ffmpeg y yt-dlp cuando los descargas, vídeos de enlaces que pegas, una comprobación diaria de actualizaciones en actnow.dev, comentarios que decides enviar y un proveedor en la nube de redacción o traducción solo si lo configuras. Un ajuste limita la ayuda de redacción y la traducción a modelos locales. La función Calls, un agente telefónico de IA, necesita tu propia cuenta de Twilio y está desactivada hasta que la configures.",
+          "El README dice que la API local escucha en 127.0.0.1, salvo que la compartas en tu red con un PIN. La política de privacidad dice que las comprobaciones de actualización se cuentan sin vincularlas contigo, mediante un hash con clave de la dirección IP. Descargar desde el sitio de ActNow implica una cuenta y el tratamiento de datos propio del sitio, descrito en la misma política."
+        ]
+      },
+      "cloning": {
+        "id": "voice-cloning-consent",
+        "title": "Clonación de voz y consentimiento",
+        "content": [
+          "**Clonar la voz de una persona requiere el consentimiento de esa persona.** Es una nota sencilla, no asesoramiento legal; las normas varían según el país, así que comprueba qué te aplica antes de clonar o publicar una voz.",
+          "Según el README, el clonado rápido pide una grabación y una declaración de consentimiento grabada marca una voz como tuya; cada clip de referencia se puntúa y se limpia, y el audio generado lleva una marca de agua AudioSeal activada por defecto que se puede desactivar en Ajustes → Privacidad. El README también dice que la marca de agua no sobrevive a un estiramiento temporal de más de un 5 % aproximadamente y que la función Calls siempre indica que es una IA y solo usa voces diseñadas o clonadas con consentimiento. Algunos autores de modelos añaden sus propias condiciones, como no suplantar identidades ni crear deepfakes (consulta la tabla de modelos). No probamos estos controles."
+        ]
+      },
+      "models": {
+        "id": "models-licences",
+        "title": "Modelos y sus licencias",
+        "content": [
+          "**Los pesos de los modelos conservan sus propias licencias, distintas de la licencia AGPL-3.0 de la app.** El README enumera los siguientes; consulta la página de cada modelo antes de un uso comercial."
+        ],
+        "columns": [
+          "Modelo",
+          "Uso",
+          "Licencia"
+        ],
+        "rows": [
+          {
+            "Modelo": "Qwen3-TTS 0.6B y 1.7B",
+            "Uso": "Voz, clonación, diseño de voz",
+            "Licencia": "Apache-2.0"
+          },
+          {
+            "Modelo": "Kokoro 82M",
+            "Uso": "Voces rápidas en inglés",
+            "Licencia": "Apache-2.0"
+          },
+          {
+            "Modelo": "Chatterbox Turbo",
+            "Uso": "Clonación en inglés",
+            "Licencia": "MIT"
+          },
+          {
+            "Modelo": "OmniVoice",
+            "Uso": "Más de 600 idiomas, clonación",
+            "Licencia": "CC BY-NC 4.0 (no comercial)"
+          },
+          {
+            "Modelo": "Irodori-TTS v4.1 Small",
+            "Uso": "Voz natural en japonés",
+            "Licencia": "MIT (autor: sin suplantación ni deepfakes)"
+          },
+          {
+            "Modelo": "VibeVoice 1.5B",
+            "Uso": "Diálogos largos",
+            "Licencia": "MIT (Microsoft: investigación, sin suplantación)"
+          },
+          {
+            "Modelo": "Qwen3-ASR 0.6B",
+            "Uso": "Transcripción, dictado",
+            "Licencia": "Apache-2.0"
+          },
+          {
+            "Modelo": "Whisper large-v3 turbo",
+            "Uso": "Otros idiomas, voz a inglés",
+            "Licencia": "MIT"
+          },
+          {
+            "Modelo": "Sortformer",
+            "Uso": "Turnos de hablante (alternativa)",
+            "Licencia": "NVIDIA Open Model License"
+          },
+          {
+            "Modelo": "ACE Music V1 Flash",
+            "Uso": "Modelo de música opcional",
+            "Licencia": "Community License y política de uso aceptable"
+          },
+          {
+            "Modelo": "VOICEVOX / AivisSpeech",
+            "Uso": "Voces de personajes japoneses",
+            "Licencia": "Condiciones de cada personaje"
+          }
+        ],
+        "note": "Fuente: la tabla de modelos del [README](https://github.com/hehehai/AudioSmith). El README dice que la app te pide aceptar la licencia de OmniVoice antes de descargarlo y te pide revisar antes la licencia y la política de uso aceptable de ACE Music."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar AudioSmith",
+        "content": [
+          "**La configuración es una instalación de arrastrar y soltar seguida de la descarga de modelos dentro de la app.** Estos pasos resumen el README; no los ejecutamos."
+        ],
+        "numberedItems": [
+          "Comprueba que tu Mac tiene Apple silicon (M1 o posterior) y macOS 15 o posterior.",
+          "Descarga el DMG desde la [página de descarga de ActNow](https://actnow.dev/download/audiosmith) o desde [GitHub Releases](https://github.com/hehehai/AudioSmith/releases).",
+          "Arrastra AudioSmith a Aplicaciones y ábrela; el README dice que las versiones están firmadas y notarizadas, por lo que macOS pide confirmación una sola vez.",
+          "Sigue el asistente de configuración, que revisa tu Mac y sugiere un paquete de modelos; puedes omitirlo y descargar modelos más tarde en Ajustes → Modelos y red.",
+          "Permite el acceso al micrófono para grabar y dictar y el acceso de accesibilidad para escribir el texto dictado en otras apps; el README dice que los permisos se piden solo cuando una función los necesita."
+        ],
+        "note": "El README enumera cuatro paquetes: Fast (1.3 GB en inglés, 2.8 GB en chino; cualquier Mac), Balanced (16 GB de RAM), Quality (24 GB) y Max (48 GB). Sus cifras de velocidad se midieron en un MacBook Air M4 con 24 GB; son mediciones del desarrollador, no nuestras."
+      },
+      "control": {
+        "id": "limits",
+        "title": "Límites y puntos abiertos",
+        "content": [
+          "**El proyecto es joven y sus fuentes no coinciden sobre su madurez.** El sitio del desarrollador indica la versión 0.5.4 como estable, mientras que el README aún llama beta al proyecto y avisa de que habrá asperezas; GitHub Releases solo lista versiones preliminares. Trátalo como software temprano y haz tus propias copias de seguridad.",
+          "Estos son los puntos que revisaríamos antes de depender de él:"
+        ],
+        "items": [
+          "Solo Apple silicon y macOS 15 o posterior; no se lista ninguna versión para Windows, Linux ni Mac Intel.",
+          "La interfaz está en inglés, chino simplificado y japonés, según el README; no se lista ningún otro idioma de interfaz.",
+          "Los modelos de diálogo se evalúan solo para chino e inglés y las voces cubren idiomas distintos, así que prueba primero tu propio idioma.",
+          "Según el README, la licencia AGPL-3.0 exige ofrecer el código fuente de una versión modificada a los usuarios que accedan a ella por red, por ejemplo a través de su API local; algunos pesos de modelo no son comerciales.",
+          "La política de privacidad, los términos y la política de reembolso nombran a ActionNow, LLC, pero no indican dirección ni país de la empresa."
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "Precio y licencia",
+        "content": [
+          "**AudioSmith es gratuito, según el sitio del desarrollador, que dice «Free and open source (AGPL-3.0)».** No se aplica ningún precio en ninguna moneda. La política de privacidad dice que AudioSmith no necesita código de licencia.",
+          "El código tiene licencia AGPL-3.0; las versiones hasta la 0.4.0-beta.1 eran Apache-2.0. Si ejecutas una versión modificada de AudioSmith para que otros la usen por red, el README dice que la AGPL te obliga a ofrecerles el código fuente de tu versión. Los pesos de los modelos conservan sus propias licencias, indicadas en la tabla anterior."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "AudioSmith frente a alternativas",
+        "content": [
+          "Estas cuatro entradas del directorio también cubren trabajo local con voz y habla, en formatos distintos."
+        ],
+        "columns": [
+          "App",
+          "Formato",
+          "Precio y licencia",
+          "Diferencia clave"
+        ],
+        "rows": [
+          {
+            "App": "AudioSmith",
+            "Formato": "App de Mac",
+            "Precio y licencia": "Gratis, AGPL-3.0",
+            "Diferencia clave": "Doblaje, historias y música; solo Apple silicon"
+          },
+          {
+            "App": "[Voicebox](/es/power-local-llm/voicebox-review)",
+            "Formato": "App de escritorio",
+            "Precio y licencia": "Gratis, MIT",
+            "Diferencia clave": "Mac, Windows y Linux"
+          },
+          {
+            "App": "[VoiceStudio](/es/power-local-llm/voicestudio-review)",
+            "Formato": "App de escritorio, CLI",
+            "Precio y licencia": "Gratis + Pro de pago, AGPL-3.0",
+            "Diferencia clave": "Mac, Windows y Linux"
+          },
+          {
+            "App": "[MLX-Audio](/es/power-local-llm/mlx-audio-review)",
+            "Formato": "Biblioteca y CLI",
+            "Precio y licencia": "Gratis, MIT",
+            "Diferencia clave": "Kit para desarrolladores, sin app"
+          },
+          {
+            "App": "[Univocal](/es/power-local-llm/univocal-review)",
+            "Formato": "App de Mac",
+            "Precio y licencia": "De pago, propietaria",
+            "Diferencia clave": "Solo lectura en voz alta y dictado"
+          }
+        ],
+        "note": "Los datos de las otras herramientas proceden de nuestras entradas del directorio y pueden cambiar; consulta cada proyecto."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Preguntas frecuentes",
+        "faqs": [
+          {
+            "q": "¿AudioSmith funciona sin conexión?",
+            "a": "El README dice que, una vez descargados los modelos, la app funciona sin conexión y el motor nunca se conecta a la red. Las descargas de modelos, los enlaces que pegas, la comprobación diaria de actualizaciones y los proveedores en la nube opcionales de redacción o traducción sí usan la red. No probamos el uso sin conexión."
+          },
+          {
+            "q": "¿Necesito permiso para clonar una voz?",
+            "a": "Sí: clonar la voz de una persona requiere su consentimiento. Esto no es asesoramiento legal y las normas varían según el país. Según el README, el clonado rápido usa una declaración de consentimiento grabada para marcar una voz como tuya, y el audio generado lleva una marca de agua activada por defecto."
+          },
+          {
+            "q": "¿Qué Mac necesita AudioSmith?",
+            "a": "macOS 15 o posterior en Apple silicon (M1 o posterior). Según el README, 8 GB de RAM ejecutan el paquete Fast, se recomiendan 16 GB y 24 GB ejecutan el paquete Quality. No se listan Mac Intel, Windows ni Linux."
+          },
+          {
+            "q": "¿Puedo usar las voces generadas con fines comerciales?",
+            "a": "Depende del modelo. La app es AGPL-3.0, pero los pesos de los modelos conservan sus propias licencias: OmniVoice es CC BY-NC 4.0, que no es comercial, y algunos autores de modelos piden no suplantar identidades. Lee la licencia de cada modelo antes de un uso comercial; esto no es asesoramiento legal."
+          },
+          {
+            "q": "¿Qué idiomas admite AudioSmith?",
+            "a": "Depende del modelo. Según el README, Qwen3-ASR transcribe 30 idiomas, OmniVoice abarca más de 600 idiomas y los modelos de diálogo se evalúan solo para chino e inglés. La interfaz de la app está en inglés, chino simplificado y japonés, no en español."
+          },
+          {
+            "q": "¿AudioSmith sigue recibiendo mantenimiento?",
+            "a": "El registro de cambios del desarrollador indica la versión 0.5.4 del 20 de diciembre de 2026 y el último push del repositorio es del mismo día, por lo que no se aplica ninguna advertencia de proyecto inactivo. El README aún llama beta al proyecto, así que espera cambios entre versiones."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Veredicto",
+        "content": [
+          "AudioSmith merece una prueba si tienes un Mac con Apple silicon y quieres una sola app local para síntesis de voz, clonación, doblaje y transcripción, y aceptas que es joven: el sitio del desarrollador dice que la versión 0.5.4 es estable, mientras que el README aún dice beta. El desarrollador dice que todo se ejecuta en tu Mac; tómalo como su afirmación, no como algo que probamos, y revisa las licencias de los modelos, porque una de ellas no es comercial.",
+          "Clona solo voces para las que tengas consentimiento. Si necesitas Windows o Linux, compara [Voicebox](/es/power-local-llm/voicebox-review) o [VoiceStudio](/es/power-local-llm/voicestudio-review); para un kit de desarrollo en Mac, consulta [MLX-Audio](/es/power-local-llm/mlx-audio-review)."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fuentes",
+        "items": [
+          "[AudioSmith en actnow.dev](https://actnow.dev/audiosmith) — página del producto, versión, precio, licencia.",
+          "[Registro de cambios de AudioSmith](https://actnow.dev/audiosmith/changelog) — versión 0.5.4 y su fecha.",
+          "[AudioSmith en GitHub](https://github.com/hehehai/AudioSmith) — README, tabla de modelos, sección de privacidad, licencia.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — archivos de instalación y estado de versión preliminar.",
+          "[Página de descarga de ActNow](https://actnow.dev/download/audiosmith) — descarga y requisito de cuenta.",
+          "[Política de privacidad de ActNow](https://actnow.dev/legal/privacy) — tratamiento de datos, comprobaciones de actualización, última actualización el 18 de diciembre de 2026.",
+          "[Términos de servicio de ActNow](https://actnow.dev/legal/terms) — nombre de la empresa, apps de código abierto.",
+          "[Política de reembolso de ActNow](https://actnow.dev/legal/refunds) — nombre de la empresa en los pagos."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Lecturas relacionadas",
+        "items": [
+          "[Reseña de Voicebox](/es/power-local-llm/voicebox-review) — un estudio de voz local para clonación, dictado y agentes.",
+          "[Reseña de VoiceStudio](/es/power-local-llm/voicestudio-review) — un estudio local para clonación, doblaje y transcripción.",
+          "[Reseña de MLX-Audio](/es/power-local-llm/mlx-audio-review) — modelos de voz para Apple silicon mediante MLX.",
+          "[Reseña de Univocal](/es/power-local-llm/univocal-review) — una app de Mac para lectura en voz alta y dictado.",
+          "[El directorio completo de software de LLM local](/es/directory) — más herramientas de IA local."
+        ]
+      }
+    }
+  },
+  "fr": {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/audiosmith-review-hero-fr.webp",
+    "title": "Avis AudioSmith : studio vocal gratuit pour Mac, synthèse vocale, clonage de voix et doublage",
+    "seoTitle": "Avis AudioSmith : studio vocal local pour Mac",
+    "intro": "AudioSmith est un studio vocal gratuit et open source pour les Mac Apple silicon, édité par ActNow. Selon l’éditeur, ses modèles de synthèse vocale, de clonage de voix, de doublage, de transcription et de musique s’exécutent sur votre Mac. Cet avis présente ses fonctions, ses prérequis, les licences des modèles, ce que disent ses déclarations de confidentialité et ce qu’il faut savoir sur le clonage de voix. PromptQuorum ne l’a pas testé en conditions réelles.",
+    "metaDescription": "Avis AudioSmith : studio vocal open source gratuit pour Mac, avec synthèse vocale, clonage, doublage et musique. Modèles, licences et limites lus, non testés.",
+    "twitterDescription": "Avis AudioSmith : un studio vocal gratuit et open source pour Mac qui, selon son éditeur, exécute sur votre Mac des modèles de voix, de clonage, de doublage et de musique. Documentation lue, non testé.",
+    "audience": "Podcasteurs, auteurs de livres audio, créateurs de vidéos et développeurs disposant d’un Mac Apple silicon qui veulent de la synthèse vocale, du clonage de voix et du doublage qui, selon l’éditeur, s’exécutent sur leur propre ordinateur.",
+    "readTime": "8 min de lecture",
+    "educationalLevel": "Beginner",
+    "affiliateDisclosure": false,
+    "primaryTerm": "AudioSmith review",
+    "targetKeywords": [
+      "avis audiosmith",
+      "audiosmith mac",
+      "synthèse vocale locale mac",
+      "cloner une voix mac hors ligne",
+      "doublage ia mac local",
+      "studio vocal open source"
+    ],
+    "current_hardware_mentioned": [
+      "Mac"
+    ],
+    "leadAnswerBlock": "**AudioSmith est un studio vocal gratuit et open source pour Mac qui, selon son éditeur ActNow, produit de la parole, clone et conçoit des voix, double des vidéos, transcrit de l’audio et génère de la musique avec des modèles exécutés sur votre propre Mac Apple silicon.** Cet avis porte sur la version 0.5.4, mise à jour par l’éditeur pour la dernière fois le 20 décembre 2026, et s’appuie sur le site, le README et le journal des modifications de l’éditeur, pas sur un test pratique. Cloner la voix d’une personne exige son consentement.",
+    "quickAnswerTop": {
+      "fr": {
+        "question": "AudioSmith est-il une appli d’IA locale ?",
+        "answer": "Selon son éditeur, oui : le README indique que la parole est produite et reconnue sur votre Mac, et que l’appli fonctionne hors ligne une fois les modèles téléchargés, même si les téléchargements de modèles, la vérification des mises à jour et les fournisseurs cloud facultatifs utilisent bien le réseau. Nous ne l’avons pas testé ni capturé le trafic réseau.",
+        "bullets": [
+          "Il faut macOS 15 ou plus récent sur un Mac Apple silicon (M1 ou plus récent) ; l’éditeur indique 8 Go de RAM pour le pack de modèles le plus léger et 24 Go pour le pack Quality.",
+          "Il est gratuit et open source sous licence AGPL-3.0 ; certains poids de modèles ont leur propre licence, dont une non commerciale.",
+          "La version 0.5.4 est parue le 20 décembre 2026."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Réponse rapide",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Obtenir AudioSmith",
+        "anchor": "get-it"
+      },
+      {
+        "label": "En un coup d’œil",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "Ce qu’est AudioSmith",
+        "anchor": "what-is-audiosmith"
+      },
+      {
+        "label": "Modèles locaux et vos données",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Clonage de voix et consentement",
+        "anchor": "voice-cloning-consent"
+      },
+      {
+        "label": "Modèles et leurs licences",
+        "anchor": "models-licences"
+      },
+      {
+        "label": "Installation",
+        "anchor": "setup"
+      },
+      {
+        "label": "Limites et points ouverts",
+        "anchor": "limits"
+      },
+      {
+        "label": "Prix et licence",
+        "anchor": "pricing"
+      },
+      {
+        "label": "Alternatives",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "FAQ",
+        "anchor": "faq"
+      },
+      {
+        "label": "Verdict",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Sources",
+        "anchor": "sources"
+      },
+      {
+        "label": "À lire aussi",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Points clés",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "AudioSmith est une appli Mac gratuite et open source qui produit de la parole, clone et conçoit des voix, double des vidéos, transcrit de l’audio et génère de la musique avec des modèles qui, selon l’éditeur, s’exécutent sur votre propre Mac Apple silicon."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Vous téléchargez l’appli et un pack de modèles une seule fois ; ensuite, selon l’éditeur, vous pouvez saisir du texte, déposer une vidéo ou enregistrer une voix et obtenir de l’audio sans compte ni service cloud."
+          }
+        ],
+        "items": [
+          "Voie locale : l’éditeur indique que tous les modèles s’exécutent sur le GPU de votre Mac via MLX et fonctionnent hors ligne une fois téléchargés ; nous ne l’avons pas vérifié.",
+          "Confidentialité : la politique de l’éditeur indique que les applis ne collectent ni données d’usage, ni rapports de plantage, ni identifiants ; nous ne l’avons pas vérifié. Les fournisseurs cloud facultatifs de traduction ou de rédaction et une fonction d’appels téléphoniques sont optionnels, d’après le README.",
+          "Cloner une voix exige le consentement de la personne dont la voix est clonée (ceci n’est pas un conseil juridique).",
+          "Modèles : la plupart des poids listés sont sous Apache-2.0 ou MIT, mais OmniVoice est sous CC BY-NC 4.0 (non commercial) et quelques autres ajoutent des conditions d’usage.",
+          "Code et prix : AGPL-3.0 et gratuit, selon le site de l’éditeur ; uniquement les Mac Apple silicon sous macOS 15 ou plus récent.",
+          "Maintenance : version 0.5.4 du 20 décembre 2026 ; le README parle toujours de bêta, attendez-vous donc à des changements."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Obtenir AudioSmith",
+        "content": [
+          "**Vous téléchargez AudioSmith comme appli Mac depuis le site de l’éditeur ou depuis GitHub ; les modèles d’IA se téléchargent séparément dans l’appli.**"
+        ],
+        "columns": [
+          "Élément",
+          "Lien"
+        ],
+        "rows": [
+          {
+            "Élément": "Site web",
+            "Lien": "[actnow.dev/audiosmith](https://actnow.dev/audiosmith)"
+          },
+          {
+            "Élément": "Téléchargement",
+            "Lien": "[Page de téléchargement d’ActNow](https://actnow.dev/download/audiosmith)"
+          },
+          {
+            "Élément": "Code source",
+            "Lien": "[GitHub](https://github.com/hehehai/AudioSmith)"
+          },
+          {
+            "Élément": "Journal des modifications",
+            "Lien": "[Journal des modifications d’AudioSmith](https://actnow.dev/audiosmith/changelog)"
+          },
+          {
+            "Élément": "Politique de confidentialité",
+            "Lien": "[Politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy)"
+          }
+        ],
+        "note": "La page de téléchargement d’ActNow demande un compte ActNow gratuit. Selon le README, l’installeur (un DMG) peut aussi être récupéré sans compte sur [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) ; les versions qui y figurent sont marquées comme préversions, la plus récente étant la 0.5.0-beta.7, alors que le site de l’éditeur indique la 0.5.4 comme version stable. Le README précise que les versions sont signées avec un Developer ID et notarisées par Apple. Prérequis indiqués par l’éditeur : macOS 15 ou plus récent sur Apple silicon (M1 ou plus récent), 8 Go de RAM pour le pack Fast, 16 Go recommandés, 24 Go pour le pack Quality, et de 1.3 à 17 Go d’espace disque pour les modèles."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "En un coup d’œil",
+        "columns": [
+          "Attribut",
+          "AudioSmith"
+        ],
+        "rows": [
+          {
+            "Attribut": "Version",
+            "AudioSmith": "0.5.4, 20 décembre 2026 (site de l’éditeur)"
+          },
+          {
+            "Attribut": "Dernière mise à jour amont",
+            "AudioSmith": "20 décembre 2026"
+          },
+          {
+            "Attribut": "Type",
+            "AudioSmith": "Appli Mac native"
+          },
+          {
+            "Attribut": "Exécution",
+            "AudioSmith": "En local sur Apple silicon (MLX)"
+          },
+          {
+            "Attribut": "Clonage de voix",
+            "AudioSmith": "Oui, selon le README"
+          },
+          {
+            "Attribut": "API locale et MCP",
+            "AudioSmith": "Oui, sur le Mac, selon le README"
+          },
+          {
+            "Attribut": "Plateforme",
+            "AudioSmith": "macOS 15+, Apple silicon"
+          },
+          {
+            "Attribut": "Licence",
+            "AudioSmith": "AGPL-3.0"
+          },
+          {
+            "Attribut": "Prix",
+            "AudioSmith": "Gratuit"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-audiosmith",
+        "title": "Ce qu’est AudioSmith",
+        "content": [
+          "**AudioSmith est un studio vocal de bureau qui réunit plusieurs tâches vocales dans une seule appli, avec une API locale pour les scripts et les agents d’IA.** L’éditeur est ActNow, dont les conditions nomment ActionNow, LLC comme société derrière la marque. Selon le README et le site de l’éditeur, il propose :"
+        ],
+        "items": [
+          "La synthèse vocale avec balisage des pauses, du rythme et de la prononciation, exportée en WAV ou M4A (MP3, FLAC et Opus exigent ffmpeg).",
+          "Le clonage de voix à partir d’un court enregistrement, et la conception de voix à partir d’une description en anglais ou en chinois.",
+          "Des histoires à plusieurs personnages et des livres audio à partir de fichiers EPUB, TXT, Markdown ou DOCX, exportés en M4B.",
+          "Le doublage d’une vidéo dans une autre langue avec des voix clonées, un éditeur de timeline et un export MP4.",
+          "La transcription avec identification des locuteurs, la dictée dans n’importe quelle appli avec ⌘⇧Espace et un isolateur de voix qui sépare les voix de la musique.",
+          "La génération de musique, chansons avec voix et instrumentaux, avec ACE-Step 1.5, plus un modèle facultatif ACE Music V1 Flash.",
+          "Un serveur MCP local de 58 outils et une API compatible OpenAI sur 127.0.0.1, port 3901, pour les scripts et les agents d’IA."
+        ]
+      },
+      "localCloud": {
+        "id": "privacy",
+        "title": "Modèles locaux et vos données",
+        "content": [
+          "**L’éditeur affirme que la parole est produite et reconnue sur votre Mac et que le moteur ne se connecte jamais au réseau.** Son [README](https://github.com/hehehai/AudioSmith) ajoute que l’appli n’exige aucun compte et fonctionne hors ligne une fois les modèles téléchargés, et la [politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy) (dernière mise à jour le 18 décembre 2026) indique que les applis gardent voix, enregistrements et résultats sur votre Mac et ne collectent ni données d’usage, ni rapports de plantage, ni identifiants. Nous n’avons pas testé ces déclarations ni capturé le trafic réseau.",
+          "**Selon le README, l’appli utilise tout de même le réseau pour quelques opérations.** Il s’agit des téléchargements de modèles depuis Hugging Face ou un miroir, de ffmpeg et yt-dlp lorsque vous les téléchargez, des vidéos issues de liens que vous collez, d’une vérification quotidienne des mises à jour auprès d’actnow.dev, des retours que vous choisissez d’envoyer, et d’un fournisseur cloud de rédaction ou de traduction uniquement si vous en configurez un. Un réglage limite l’aide à la rédaction et la traduction aux modèles locaux. La fonction Calls, un agent téléphonique d’IA, exige votre propre compte Twilio et reste désactivée tant que vous ne la configurez pas.",
+          "Selon le README, l’API locale écoute sur 127.0.0.1, sauf si vous la partagez sur votre réseau avec un code PIN. La politique de confidentialité indique que les vérifications de mise à jour sont comptées sans être reliées à vous, au moyen d’un hachage à clé de l’adresse IP. Le téléchargement depuis le site d’ActNow implique un compte et le traitement de données propre au site, décrits dans la même politique."
+        ]
+      },
+      "cloning": {
+        "id": "voice-cloning-consent",
+        "title": "Clonage de voix et consentement",
+        "content": [
+          "**Cloner la voix d’une personne exige son consentement.** Il s’agit d’un simple rappel, pas d’un conseil juridique ; les règles varient selon les pays, vérifiez donc ce qui s’applique à vous avant de cloner ou de publier une voix.",
+          "Selon le README, le clonage rapide demande un enregistrement et une déclaration de consentement enregistrée marque une voix comme la vôtre ; chaque extrait de référence est évalué et nettoyé, et l’audio généré porte un filigrane AudioSeal activé par défaut, désactivable dans Réglages → Confidentialité. Le README précise aussi que le filigrane ne survit pas à un étirement temporel de plus de 5 % environ et que la fonction Calls indique toujours qu’elle est une IA et n’emploie que des voix conçues ou clonées avec consentement. Certains auteurs de modèles ajoutent leurs propres conditions, comme l’interdiction d’usurper une identité ou de créer des deepfakes (voir le tableau des modèles). Nous n’avons pas testé ces contrôles."
+        ]
+      },
+      "models": {
+        "id": "models-licences",
+        "title": "Modèles et leurs licences",
+        "content": [
+          "**Les poids des modèles conservent leur propre licence, distincte de la licence AGPL-3.0 de l’appli.** Le README liste les suivants ; consultez la page de chaque modèle avant tout usage commercial."
+        ],
+        "columns": [
+          "Modèle",
+          "Usage",
+          "Licence"
+        ],
+        "rows": [
+          {
+            "Modèle": "Qwen3-TTS 0.6B et 1.7B",
+            "Usage": "Voix, clonage, conception de voix",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Modèle": "Kokoro 82M",
+            "Usage": "Voix anglaises rapides",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Modèle": "Chatterbox Turbo",
+            "Usage": "Clonage en anglais",
+            "Licence": "MIT"
+          },
+          {
+            "Modèle": "OmniVoice",
+            "Usage": "Plus de 600 langues, clonage",
+            "Licence": "CC BY-NC 4.0 (non commercial)"
+          },
+          {
+            "Modèle": "Irodori-TTS v4.1 Small",
+            "Usage": "Voix japonaise naturelle",
+            "Licence": "MIT (auteur : ni usurpation ni deepfakes)"
+          },
+          {
+            "Modèle": "VibeVoice 1.5B",
+            "Usage": "Dialogues longs",
+            "Licence": "MIT (Microsoft : recherche, pas d’usurpation)"
+          },
+          {
+            "Modèle": "Qwen3-ASR 0.6B",
+            "Usage": "Transcription, dictée",
+            "Licence": "Apache-2.0"
+          },
+          {
+            "Modèle": "Whisper large-v3 turbo",
+            "Usage": "Autres langues, parole vers anglais",
+            "Licence": "MIT"
+          },
+          {
+            "Modèle": "Sortformer",
+            "Usage": "Tours de parole (solution de repli)",
+            "Licence": "NVIDIA Open Model License"
+          },
+          {
+            "Modèle": "ACE Music V1 Flash",
+            "Usage": "Modèle musical facultatif",
+            "Licence": "Community License et politique d’usage acceptable"
+          },
+          {
+            "Modèle": "VOICEVOX / AivisSpeech",
+            "Usage": "Voix de personnages japonais",
+            "Licence": "Conditions propres à chaque personnage"
+          }
+        ],
+        "note": "Source : le tableau des modèles du [README](https://github.com/hehehai/AudioSmith). Selon le README, l’appli vous demande d’accepter la licence d’OmniVoice avant de le télécharger et vous invite à consulter au préalable la licence et la politique d’usage acceptable d’ACE Music."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Installer AudioSmith",
+        "content": [
+          "**L’installation se fait par glisser-déposer, suivie du téléchargement des modèles dans l’appli.** Ces étapes résument le README ; nous ne les avons pas exécutées."
+        ],
+        "numberedItems": [
+          "Vérifiez que votre Mac est un Apple silicon (M1 ou plus récent) sous macOS 15 ou plus récent.",
+          "Téléchargez le DMG depuis la [page de téléchargement d’ActNow](https://actnow.dev/download/audiosmith) ou depuis [GitHub Releases](https://github.com/hehehai/AudioSmith/releases).",
+          "Faites glisser AudioSmith dans Applications et ouvrez-le ; selon le README, les versions sont signées et notarisées, si bien que macOS ne demande confirmation qu’une fois.",
+          "Suivez l’assistant de configuration, qui vérifie votre Mac et propose un pack de modèles ; vous pouvez l’ignorer et télécharger les modèles plus tard dans Réglages → Modèles et réseau.",
+          "Autorisez l’accès au microphone pour l’enregistrement et la dictée, et l’accès à l’accessibilité pour saisir le texte dicté dans d’autres applis ; selon le README, les autorisations ne sont demandées que lorsqu’une fonction en a besoin."
+        ],
+        "note": "Le README liste quatre packs : Fast (1.3 Go en anglais, 2.8 Go en chinois ; tout Mac), Balanced (16 Go de RAM), Quality (24 Go) et Max (48 Go). Ses chiffres de vitesse ont été mesurés sur un MacBook Air M4 avec 24 Go ; ce sont des mesures de l’éditeur, pas les nôtres."
+      },
+      "control": {
+        "id": "limits",
+        "title": "Limites et points ouverts",
+        "content": [
+          "**Le projet est jeune et ses sources ne s’accordent pas sur sa maturité.** Le site de l’éditeur indique la version 0.5.4 comme stable, alors que le README parle encore de bêta et prévient d’aspérités ; GitHub Releases ne liste que des préversions. Traitez-le comme un logiciel précoce et faites vos propres sauvegardes.",
+          "Voici les points que nous vérifierions avant de vous y fier :"
+        ],
+        "items": [
+          "Uniquement Apple silicon et macOS 15 ou plus récent ; aucune version pour Windows, Linux ou Mac Intel n’est listée.",
+          "L’interface existe en anglais, en chinois simplifié et en japonais, selon le README ; aucune autre langue d’interface n’est listée.",
+          "Les modèles de dialogue ne sont évalués que pour le chinois et l’anglais, et les voix couvrent des langues différentes ; testez donc d’abord votre propre langue.",
+          "Selon le README, la licence AGPL-3.0 impose d’offrir le code source d’une version modifiée aux utilisateurs qui y accèdent par le réseau, par exemple via son API locale ; certains poids de modèles sont non commerciaux.",
+          "La politique de confidentialité, les conditions et la politique de remboursement nomment ActionNow, LLC, mais n’indiquent ni adresse ni pays de la société."
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "Prix et licence",
+        "content": [
+          "**AudioSmith est gratuit, selon le site de l’éditeur, qui indique « Free and open source (AGPL-3.0) ».** Aucun prix dans aucune devise ne s’applique. La politique de confidentialité indique qu’AudioSmith n’exige aucun code de licence.",
+          "Le code est sous AGPL-3.0 ; les versions jusqu’à la 0.4.0-beta.1 étaient sous Apache-2.0. Si vous exploitez une version modifiée d’AudioSmith pour des tiers via un réseau, le README indique que l’AGPL vous oblige à leur offrir le code source de votre version. Les poids des modèles conservent leur propre licence, listée dans le tableau ci-dessus."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "AudioSmith face aux alternatives",
+        "content": [
+          "Ces quatre entrées du répertoire couvrent aussi le travail local sur la voix et la parole, sous des formes différentes."
+        ],
+        "columns": [
+          "Application",
+          "Forme",
+          "Prix et licence",
+          "Différence clé"
+        ],
+        "rows": [
+          {
+            "Application": "AudioSmith",
+            "Forme": "Appli Mac",
+            "Prix et licence": "Gratuit, AGPL-3.0",
+            "Différence clé": "Doublage, histoires et musique ; Apple silicon seulement"
+          },
+          {
+            "Application": "[Voicebox](/fr/power-local-llm/voicebox-review)",
+            "Forme": "Appli de bureau",
+            "Prix et licence": "Gratuit, MIT",
+            "Différence clé": "Mac, Windows et Linux"
+          },
+          {
+            "Application": "[VoiceStudio](/fr/power-local-llm/voicestudio-review)",
+            "Forme": "Appli de bureau, CLI",
+            "Prix et licence": "Gratuit + Pro payant, AGPL-3.0",
+            "Différence clé": "Mac, Windows et Linux"
+          },
+          {
+            "Application": "[MLX-Audio](/fr/power-local-llm/mlx-audio-review)",
+            "Forme": "Bibliothèque et CLI",
+            "Prix et licence": "Gratuit, MIT",
+            "Différence clé": "Boîte à outils pour développeurs, pas d’appli"
+          },
+          {
+            "Application": "[Univocal](/fr/power-local-llm/univocal-review)",
+            "Forme": "Appli Mac",
+            "Prix et licence": "Payant, propriétaire",
+            "Différence clé": "Lecture à voix haute et dictée seulement"
+          }
+        ],
+        "note": "Les informations sur les autres outils proviennent de nos fiches du répertoire et peuvent changer ; vérifiez chaque projet."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Questions fréquentes",
+        "faqs": [
+          {
+            "q": "AudioSmith fonctionne-t-il hors ligne ?",
+            "a": "Le README indique qu’une fois les modèles téléchargés, l’appli fonctionne hors ligne et le moteur ne se connecte jamais au réseau. Les téléchargements de modèles, les liens que vous collez, la vérification quotidienne des mises à jour et les fournisseurs cloud facultatifs de rédaction ou de traduction utilisent bien le réseau. Nous n’avons pas testé l’usage hors ligne."
+          },
+          {
+            "q": "Ai-je besoin d’une autorisation pour cloner une voix ?",
+            "a": "Oui : cloner la voix d’une personne exige son consentement. Ce n’est pas un conseil juridique, et les règles varient selon les pays. Selon le README, le clonage rapide utilise une déclaration de consentement enregistrée pour marquer une voix comme la vôtre, et l’audio généré porte un filigrane activé par défaut."
+          },
+          {
+            "q": "De quel Mac AudioSmith a-t-il besoin ?",
+            "a": "macOS 15 ou plus récent sur Apple silicon (M1 ou plus récent). Selon le README, 8 Go de RAM font tourner le pack Fast, 16 Go sont recommandés et 24 Go font tourner le pack Quality. Les Mac Intel, Windows et Linux ne sont pas listés."
+          },
+          {
+            "q": "Puis-je utiliser commercialement les voix générées ?",
+            "a": "Cela dépend du modèle. L’appli est sous AGPL-3.0, mais les poids des modèles conservent leur propre licence : OmniVoice est sous CC BY-NC 4.0, donc non commerciale, et certains auteurs de modèles demandent de ne pas usurper d’identité. Lisez la licence de chaque modèle avant tout usage commercial ; ceci n’est pas un conseil juridique."
+          },
+          {
+            "q": "Quelles langues AudioSmith prend-il en charge ?",
+            "a": "Cela dépend du modèle. Selon le README, Qwen3-ASR transcrit 30 langues, OmniVoice couvre plus de 600 langues et les modèles de dialogue ne sont évalués que pour le chinois et l’anglais. L’interface de l’appli existe en anglais, en chinois simplifié et en japonais, pas en français."
+          },
+          {
+            "q": "AudioSmith est-il toujours maintenu ?",
+            "a": "Le journal des modifications de l’éditeur indique la version 0.5.4 du 20 décembre 2026, et le dernier push du dépôt date du même jour ; aucun avertissement de projet à l’arrêt ne s’applique donc. Le README parle toujours de bêta, attendez-vous à des changements entre les versions."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Verdict",
+        "content": [
+          "AudioSmith mérite un essai si vous avez un Mac Apple silicon et voulez une appli locale unique pour la synthèse vocale, le clonage de voix, le doublage et la transcription, et si vous acceptez qu’elle soit jeune : le site de l’éditeur indique que la version 0.5.4 est stable, alors que le README parle encore de bêta. L’éditeur affirme que tout s’exécute sur votre Mac ; voyez-y sa déclaration, pas quelque chose que nous avons testé, et vérifiez les licences des modèles, car l’une d’elles est non commerciale.",
+          "Ne clonez que des voix pour lesquelles vous avez un consentement. Si vous avez besoin de Windows ou de Linux, comparez [Voicebox](/fr/power-local-llm/voicebox-review) ou [VoiceStudio](/fr/power-local-llm/voicestudio-review) ; pour une boîte à outils de développeur sur Mac, voyez [MLX-Audio](/fr/power-local-llm/mlx-audio-review)."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Sources",
+        "items": [
+          "[AudioSmith sur actnow.dev](https://actnow.dev/audiosmith) — page produit, version, prix, licence.",
+          "[Journal des modifications d’AudioSmith](https://actnow.dev/audiosmith/changelog) — version 0.5.4 et sa date.",
+          "[AudioSmith sur GitHub](https://github.com/hehehai/AudioSmith) — README, tableau des modèles, section confidentialité, licence.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — fichiers d’installation et statut de préversion.",
+          "[Page de téléchargement d’ActNow](https://actnow.dev/download/audiosmith) — téléchargement et exigence de compte.",
+          "[Politique de confidentialité d’ActNow](https://actnow.dev/legal/privacy) — traitement des données, vérifications de mise à jour, dernière mise à jour le 18 décembre 2026.",
+          "[Conditions d’utilisation d’ActNow](https://actnow.dev/legal/terms) — nom de la société, applis open source.",
+          "[Politique de remboursement d’ActNow](https://actnow.dev/legal/refunds) — nom de la société sur les paiements."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "À lire aussi",
+        "items": [
+          "[Avis Voicebox](/fr/power-local-llm/voicebox-review) — un studio vocal local pour le clonage, la dictée et les agents.",
+          "[Avis VoiceStudio](/fr/power-local-llm/voicestudio-review) — un studio local pour le clonage, le doublage et la transcription.",
+          "[Avis MLX-Audio](/fr/power-local-llm/mlx-audio-review) — des modèles vocaux pour Apple silicon via MLX.",
+          "[Avis Univocal](/fr/power-local-llm/univocal-review) — une appli Mac de lecture à voix haute et de dictée.",
+          "[Le répertoire complet des logiciels de LLM locaux](/fr/directory) — d’autres outils d’IA locale."
+        ]
+      }
+    }
+  },
+  "ja": {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/audiosmith-review-hero-ja.webp",
+    "title": "AudioSmithレビュー：音声合成・声のクローン・吹き替えができる無料のMac用音声スタジオ",
+    "seoTitle": "AudioSmithレビュー：Mac用ローカル音声スタジオ",
+    "intro": "AudioSmithは、開発元ActNowが提供する、Apple silicon搭載Mac向けの無料のオープンソース音声スタジオです。開発元によると、音声合成、声のクローン、吹き替え、文字起こし、音楽生成のモデルはお使いのMac上で動作します。このレビューでは、できること、必要な環境、モデルのライセンス、プライバシーに関する記載、声のクローンで知っておくべき点を整理します。PromptQuorumは実機での検証を行っていません。",
+    "metaDescription": "AudioSmithレビュー：音声合成、声のクローン、吹き替え、音楽生成ができる無料のオープンソースMac用音声スタジオ。モデル、ライセンス、制限を確認。実機検証なし。",
+    "twitterDescription": "AudioSmithレビュー：開発元によると音声合成・クローン・吹き替え・音楽のモデルをMac上で動かす、無料のオープンソース音声スタジオ。ドキュメントを確認、実機検証なし。",
+    "audience": "Apple silicon搭載Macを使い、開発元によれば自分のコンピュータ上で動く音声合成、声のクローン、吹き替えを求めるポッドキャスター、オーディオブック制作者、動画制作者、開発者。",
+    "readTime": "8分で読める",
+    "educationalLevel": "Beginner",
+    "affiliateDisclosure": false,
+    "primaryTerm": "AudioSmith review",
+    "targetKeywords": [
+      "audiosmith レビュー",
+      "audiosmith mac",
+      "mac ローカル 音声合成",
+      "mac 声のクローン オフライン",
+      "ai 吹き替え mac ローカル",
+      "オープンソース 音声スタジオ"
+    ],
+    "current_hardware_mentioned": [
+      "Mac"
+    ],
+    "leadAnswerBlock": "**AudioSmithは、開発元ActNowによると、お使いのApple silicon搭載Mac上で動くモデルを使い、音声の生成、声のクローンとデザイン、動画の吹き替え、音声の文字起こし、音楽生成ができる、無料のオープンソースMac用音声スタジオです。** このレビューは、開発元が2026年12月20日に最後に更新したバージョン0.5.4を対象とし、開発元のウェブサイト、README、変更履歴に基づいています。実機での検証は行っていません。他人の声をクローンするには、その人の同意が必要です。",
+    "quickAnswerTop": {
+      "ja": {
+        "question": "AudioSmithはローカルAIアプリですか？",
+        "answer": "開発元によると、そうです。READMEには、音声はMac上で生成・認識され、モデルをダウンロードした後はオフラインで動作すると書かれていますが、モデルのダウンロード、更新確認、任意のクラウド事業者はネットワークを使います。私たちはこれを検証しておらず、ネットワーク通信の記録も取っていません。",
+        "bullets": [
+          "Apple silicon（M1以降）搭載のmacOS 15以降が必要です。開発元は、最も軽いモデルパックで8 GB、Qualityパックで24 GBのRAMを挙げています。",
+          "無料のオープンソース（AGPL-3.0）です。一部のモデルの重みには独自のライセンスがあり、そのうち1つは非商用です。",
+          "バージョン0.5.4は2026年12月20日に公開されました。"
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "クイックアンサー",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "AudioSmithの入手",
+        "anchor": "get-it"
+      },
+      {
+        "label": "概要",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "AudioSmithとは",
+        "anchor": "what-is-audiosmith"
+      },
+      {
+        "label": "ローカルモデルとデータ",
+        "anchor": "privacy"
+      },
+      {
+        "label": "声のクローンと同意",
+        "anchor": "voice-cloning-consent"
+      },
+      {
+        "label": "モデルとそのライセンス",
+        "anchor": "models-licences"
+      },
+      {
+        "label": "セットアップ",
+        "anchor": "setup"
+      },
+      {
+        "label": "制限と未確認の点",
+        "anchor": "limits"
+      },
+      {
+        "label": "価格とライセンス",
+        "anchor": "pricing"
+      },
+      {
+        "label": "代替ツール",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "よくある質問",
+        "anchor": "faq"
+      },
+      {
+        "label": "総評",
+        "anchor": "verdict"
+      },
+      {
+        "label": "情報源",
+        "anchor": "sources"
+      },
+      {
+        "label": "関連記事",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "重要ポイント",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "AudioSmithは、開発元によれば自分のApple silicon搭載Mac上で動くモデルを使い、音声生成、声のクローンとデザイン、動画の吹き替え、文字起こし、音楽生成ができる、無料のオープンソースMacアプリです。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "アプリとモデルパックを一度ダウンロードすれば、開発元によると、テキストを入力したり、動画をドロップしたり、声を録音したりして、アカウントやクラウドサービスなしで音声を得られます。"
+          }
+        ],
+        "items": [
+          "ローカル実行：開発元によると、すべてのモデルはMLX経由でMacのGPU上で動作し、ダウンロード後はオフラインで使えます。私たちは未検証です。",
+          "プライバシー：開発元のプライバシーポリシーには、アプリは利用データ、クラッシュレポート、識別子を収集しないとあります。私たちは未検証です。READMEによると、翻訳や文章作成用のクラウド事業者と電話通話機能は任意で有効にするものです。",
+          "声のクローンには、その声の持ち主の同意が必要です（法的助言ではありません）。",
+          "モデル：記載されている重みの大半はApache-2.0またはMITですが、OmniVoiceはCC BY-NC 4.0（非商用）で、他にも利用条件が付くものがあります。",
+          "コードと価格：開発元のサイトによると、AGPL-3.0で無料です。対象はApple silicon搭載でmacOS 15以降のMacのみです。",
+          "メンテナンス：バージョン0.5.4は2026年12月20日付です。READMEは今もベータとしているため、変更があり得ます。"
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "AudioSmithの入手",
+        "content": [
+          "**AudioSmithは、開発元のウェブサイトまたはGitHubからMacアプリとしてダウンロードします。AIモデルはアプリ内で別途ダウンロードします。**"
+        ],
+        "columns": [
+          "項目",
+          "リンク"
+        ],
+        "rows": [
+          {
+            "項目": "ウェブサイト",
+            "リンク": "[actnow.dev/audiosmith](https://actnow.dev/audiosmith)"
+          },
+          {
+            "項目": "ダウンロード",
+            "リンク": "[ActNowのダウンロードページ](https://actnow.dev/download/audiosmith)"
+          },
+          {
+            "項目": "ソースコード",
+            "リンク": "[GitHub](https://github.com/hehehai/AudioSmith)"
+          },
+          {
+            "項目": "変更履歴",
+            "リンク": "[AudioSmithの変更履歴](https://actnow.dev/audiosmith/changelog)"
+          },
+          {
+            "項目": "プライバシーポリシー",
+            "リンク": "[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy)"
+          }
+        ],
+        "note": "ActNowのダウンロードページでは無料のActNowアカウントが求められます。READMEによると、インストーラー（DMG）は[GitHub Releases](https://github.com/hehehai/AudioSmith/releases)からアカウントなしでも入手できます。ただし、そこに並ぶリリースはプレリリース扱いで、最新は0.5.0-beta.7です。一方、開発元のサイトは0.5.4を安定版としています。READMEによると、リリースはDeveloper IDで署名され、Appleの公証を受けています。開発元が示す要件は、Apple silicon（M1以降）搭載のmacOS 15以降、RAMはFastパックで8 GB、16 GB推奨、Qualityパックで24 GB、モデル用のディスク容量は1.3〜17 GBです。"
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "概要",
+        "columns": [
+          "項目",
+          "AudioSmith"
+        ],
+        "rows": [
+          {
+            "項目": "バージョン",
+            "AudioSmith": "0.5.4、2026年12月20日（開発元のサイト）"
+          },
+          {
+            "項目": "最終アップストリーム更新",
+            "AudioSmith": "2026年12月20日"
+          },
+          {
+            "項目": "種類",
+            "AudioSmith": "ネイティブMacアプリ"
+          },
+          {
+            "項目": "動作方式",
+            "AudioSmith": "Apple silicon上でローカル実行（MLX）"
+          },
+          {
+            "項目": "声のクローン",
+            "AudioSmith": "あり（READMEによる）"
+          },
+          {
+            "項目": "ローカルAPIとMCP",
+            "AudioSmith": "あり、Mac上（READMEによる）"
+          },
+          {
+            "項目": "対応環境",
+            "AudioSmith": "macOS 15以降、Apple silicon"
+          },
+          {
+            "項目": "ライセンス",
+            "AudioSmith": "AGPL-3.0"
+          },
+          {
+            "項目": "価格",
+            "AudioSmith": "無料"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-audiosmith",
+        "title": "AudioSmithとは",
+        "content": [
+          "**AudioSmithは、複数の音声作業を1つのアプリにまとめたデスクトップ用音声スタジオで、スクリプトやAIエージェント向けのローカルAPIも備えています。** 開発元はActNowで、その利用規約には背後の会社としてActionNow, LLCの名前があります。READMEと開発元のサイトによると、次の機能があります。"
+        ],
+        "items": [
+          "一時停止、速さ、発音を指定できるマークアップ付きの音声合成。WAVまたはM4Aで書き出せます（MP3、FLAC、Opusにはffmpegが必要です）。",
+          "短い録音からの声のクローンと、英語または中国語の説明文からの声のデザイン。",
+          "複数の登場人物によるストーリーと、EPUB、TXT、Markdown、DOCXからのオーディオブック（M4Bで書き出し）。",
+          "クローンした声で動画を別の言語に吹き替える機能（タイムラインエディタとMP4書き出し付き）。",
+          "話者を区別する文字起こし、⌘⇧スペースで任意のアプリに入力する音声入力、音楽から声を分離するボイスアイソレーター。",
+          "ACE-Step 1.5による歌入りの曲やインストゥルメンタルの音楽生成。任意でACE Music V1 Flashモデルも使えます。",
+          "スクリプトやAIエージェント向けの、58個のツールを持つローカルMCPサーバーと、127.0.0.1のポート3901で動くOpenAI互換API。"
+        ]
+      },
+      "localCloud": {
+        "id": "privacy",
+        "title": "ローカルモデルとデータ",
+        "content": [
+          "**開発元は、音声はMac上で生成・認識され、エンジンはネットワークに接続しないとしています。** [README](https://github.com/hehehai/AudioSmith)には、アプリにアカウントは不要で、モデルをダウンロードした後はオフラインで動作するとあります。また、[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy)（2026年12月18日更新）には、アプリは声、録音、結果をMac上に保持し、利用データ、クラッシュレポート、識別子を収集しないと書かれています。私たちはこれらの記載を検証しておらず、ネットワーク通信の記録も取っていません。",
+          "**READMEによると、それでもアプリはいくつかの場面でネットワークを使います。** Hugging Faceまたはそのミラーからのモデルのダウンロード、ダウンロードを選んだ場合のffmpegとyt-dlp、貼り付けたリンクの動画、actnow.devへの1日1回の更新確認、ユーザーが送ると選んだフィードバック、そして設定した場合に限る文章作成や翻訳のクラウド事業者です。設定により、文章作成支援と翻訳をローカルモデルだけに限定できます。AI電話エージェントであるCalls機能には自分のTwilioアカウントが必要で、設定するまでオフです。",
+          "READMEによると、ローカルAPIは、PIN付きでネットワークに共有しない限り127.0.0.1で待ち受けます。プライバシーポリシーによると、更新確認は、IPアドレスの鍵付きハッシュを使って、利用者と結び付けずに集計されます。ActNowのサイトからのダウンロードにはアカウントとサイト自体のデータ処理が伴い、同じポリシーに記載されています。"
+        ]
+      },
+      "cloning": {
+        "id": "voice-cloning-consent",
+        "title": "声のクローンと同意",
+        "content": [
+          "**他人の声をクローンするには、その人の同意が必要です。** これは簡単な注意書きで、法的助言ではありません。ルールは国によって異なるため、声をクローンしたり公開したりする前に、ご自身に適用されるルールを確認してください。",
+          "READMEによると、クイッククローンは録音を求め、録音された同意の声明によって、その声が自分のものであると記録されます。参照クリップはそれぞれ評価・クリーンアップされ、生成された音声にはデフォルトでオンのAudioSealの透かしが入り、設定→プライバシーでオフにできます。READMEはまた、透かしは約5%を超えるタイムストレッチでは残らないこと、Calls機能は常にAIであると名乗り、デザインした声か同意を得てクローンした声だけを使うことも述べています。モデルの作者の中には、なりすましやディープフェイクの禁止など独自の条件を付けている人もいます（モデル表を参照）。私たちはこれらの管理機能を検証していません。"
+        ]
+      },
+      "models": {
+        "id": "models-licences",
+        "title": "モデルとそのライセンス",
+        "content": [
+          "**モデルの重みは、アプリのAGPL-3.0とは別に、それぞれ独自のライセンスを持ちます。** READMEは次のモデルを挙げています。商用利用の前に、各モデルのページを確認してください。"
+        ],
+        "columns": [
+          "モデル",
+          "用途",
+          "ライセンス"
+        ],
+        "rows": [
+          {
+            "モデル": "Qwen3-TTS 0.6B／1.7B",
+            "用途": "音声合成、クローン、声のデザイン",
+            "ライセンス": "Apache-2.0"
+          },
+          {
+            "モデル": "Kokoro 82M",
+            "用途": "高速な英語音声",
+            "ライセンス": "Apache-2.0"
+          },
+          {
+            "モデル": "Chatterbox Turbo",
+            "用途": "英語のクローン",
+            "ライセンス": "MIT"
+          },
+          {
+            "モデル": "OmniVoice",
+            "用途": "600以上の言語、クローン",
+            "ライセンス": "CC BY-NC 4.0（非商用）"
+          },
+          {
+            "モデル": "Irodori-TTS v4.1 Small",
+            "用途": "自然な日本語音声",
+            "ライセンス": "MIT（作者：なりすまし・ディープフェイク不可）"
+          },
+          {
+            "モデル": "VibeVoice 1.5B",
+            "用途": "長い対話",
+            "ライセンス": "MIT（Microsoft：研究用、なりすまし不可）"
+          },
+          {
+            "モデル": "Qwen3-ASR 0.6B",
+            "用途": "文字起こし、音声入力",
+            "ライセンス": "Apache-2.0"
+          },
+          {
+            "モデル": "Whisper large-v3 turbo",
+            "用途": "その他の言語、音声の英訳",
+            "ライセンス": "MIT"
+          },
+          {
+            "モデル": "Sortformer",
+            "用途": "話者の切り替え（代替）",
+            "ライセンス": "NVIDIA Open Model License"
+          },
+          {
+            "モデル": "ACE Music V1 Flash",
+            "用途": "任意の音楽モデル",
+            "ライセンス": "Community License＋利用規定"
+          },
+          {
+            "モデル": "VOICEVOX／AivisSpeech",
+            "用途": "日本語のキャラクター音声",
+            "ライセンス": "各キャラクターの規約"
+          }
+        ],
+        "note": "出典：[README](https://github.com/hehehai/AudioSmith)のモデル表。READMEによると、アプリはOmniVoiceのダウンロード前にそのライセンスへの同意を求め、ACE Musicについては事前にライセンスと利用規定を確認するよう案内します。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "AudioSmithのセットアップ",
+        "content": [
+          "**セットアップは、ドラッグ＆ドロップでのインストールと、アプリ内でのモデルのダウンロードです。** 以下の手順はREADMEの要約で、私たちは実行していません。"
+        ],
+        "numberedItems": [
+          "MacがApple silicon（M1以降）でmacOS 15以降であることを確認します。",
+          "[ActNowのダウンロードページ](https://actnow.dev/download/audiosmith)または[GitHub Releases](https://github.com/hehehai/AudioSmith/releases)からDMGをダウンロードします。",
+          "AudioSmithをアプリケーションフォルダにドラッグして開きます。READMEによるとリリースは署名・公証済みなので、macOSの確認は一度だけです。",
+          "Macを確認してモデルパックを提案するセットアップウィザードに従います。スキップして、後から設定→モデルとネットワークでダウンロードすることもできます。",
+          "録音と音声入力のためにマイクへのアクセスを、入力したテキストを他のアプリに打ち込むためにアクセシビリティへのアクセスを許可します。READMEによると、権限は機能が必要としたときにだけ求められます。"
+        ],
+        "note": "READMEは4つのパックを挙げています。Fast（英語1.3 GB、中国語2.8 GB、どのMacでも可）、Balanced（RAM 16 GB）、Quality（24 GB）、Max（48 GB）です。速度の数値はRAM 24 GBのMacBook Air M4で測定されたもので、開発元の測定値であり、私たちのものではありません。"
+      },
+      "control": {
+        "id": "limits",
+        "title": "制限と未確認の点",
+        "content": [
+          "**このプロジェクトは新しく、情報源によって成熟度の見方が異なります。** 開発元のサイトはバージョン0.5.4を安定版としていますが、READMEは今もベータとして不具合の可能性に触れており、GitHub Releasesにはプレリリースしかありません。初期段階のソフトウェアとして扱い、ご自身でバックアップを取ってください。",
+          "頼る前に、次の点を確認することをおすすめします。"
+        ],
+        "items": [
+          "Apple siliconとmacOS 15以降のみ。Windows、Linux、Intel Mac向けのビルドは記載されていません。",
+          "READMEによると、インターフェースは英語、簡体字中国語、日本語で、それ以外のインターフェース言語は記載されていません。",
+          "対話モデルは中国語と英語でのみ評価されており、声の対応言語もまちまちです。まず自分の言語で試してください。",
+          "READMEによると、AGPL-3.0では、改変版をネットワーク経由（ローカルAPIなど）で利用するユーザーにソースコードを提供する必要があります。一部のモデルの重みは非商用です。",
+          "プライバシーポリシー、利用規約、返金ポリシーにはActionNow, LLCの名前がありますが、会社の住所や国は記載されていません。"
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "価格とライセンス",
+        "content": [
+          "**開発元のサイトは「Free and open source (AGPL-3.0)」と記しており、AudioSmithは無料です。** どの通貨でも価格は発生しません。プライバシーポリシーによると、AudioSmithにライセンスコードは不要です。",
+          "コードはAGPL-3.0です。0.4.0-beta.1までのバージョンはApache-2.0でした。改変したAudioSmithをネットワーク経由で他の人に使わせる場合、READMEによると、AGPLにより自分のバージョンのソースコードを提供する必要があります。モデルの重みはそれぞれ独自のライセンスを持ち、上の表に挙げています。"
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "AudioSmithと代替ツールの比較",
+        "content": [
+          "ディレクトリにある次の4つのエントリーも、ローカルでの音声作業を扱いますが、形態が異なります。"
+        ],
+        "columns": [
+          "アプリ",
+          "形態",
+          "価格・ライセンス",
+          "主な違い"
+        ],
+        "rows": [
+          {
+            "アプリ": "AudioSmith",
+            "形態": "Macアプリ",
+            "価格・ライセンス": "無料、AGPL-3.0",
+            "主な違い": "吹き替え、ストーリー、音楽。Apple siliconのみ"
+          },
+          {
+            "アプリ": "[Voicebox](/ja/power-local-llm/voicebox-review)",
+            "形態": "デスクトップアプリ",
+            "価格・ライセンス": "無料、MIT",
+            "主な違い": "Mac、Windows、Linux"
+          },
+          {
+            "アプリ": "[VoiceStudio](/ja/power-local-llm/voicestudio-review)",
+            "形態": "デスクトップアプリ、CLI",
+            "価格・ライセンス": "無料＋有料Pro版、AGPL-3.0",
+            "主な違い": "Mac、Windows、Linux"
+          },
+          {
+            "アプリ": "[MLX-Audio](/ja/power-local-llm/mlx-audio-review)",
+            "形態": "ライブラリとCLI",
+            "価格・ライセンス": "無料、MIT",
+            "主な違い": "開発者向けツールキット、アプリなし"
+          },
+          {
+            "アプリ": "[Univocal](/ja/power-local-llm/univocal-review)",
+            "形態": "Macアプリ",
+            "価格・ライセンス": "有料、プロプライエタリ",
+            "主な違い": "読み上げと音声入力のみ"
+          }
+        ],
+        "note": "他のツールの情報は当サイトのディレクトリのエントリーに基づいており、変わる可能性があります。各プロジェクトでご確認ください。"
+      },
+      "faq": {
+        "id": "faq",
+        "title": "よくある質問",
+        "faqs": [
+          {
+            "q": "AudioSmithはオフラインで使えますか？",
+            "a": "READMEによると、モデルをダウンロードした後はオフラインで動作し、エンジンはネットワークに接続しません。モデルのダウンロード、貼り付けたリンク、1日1回の更新確認、任意のクラウドの文章作成・翻訳事業者はネットワークを使います。オフラインでの使用は検証していません。"
+          },
+          {
+            "q": "声をクローンするのに許可は必要ですか？",
+            "a": "はい。他人の声をクローンするには、その人の同意が必要です。法的助言ではなく、ルールは国によって異なります。READMEによると、クイッククローンは録音された同意の声明でその声を自分のものと記録し、生成された音声にはデフォルトでオンの透かしが入ります。"
+          },
+          {
+            "q": "AudioSmithにはどのMacが必要ですか？",
+            "a": "Apple silicon（M1以降）搭載のmacOS 15以降です。READMEによると、RAM 8 GBでFastパック、16 GBが推奨、24 GBでQualityパックが動きます。Intel Mac、Windows、Linuxは記載されていません。"
+          },
+          {
+            "q": "生成した声を商用利用できますか？",
+            "a": "モデルによります。アプリはAGPL-3.0ですが、モデルの重みは独自のライセンスを持ちます。OmniVoiceはCC BY-NC 4.0で非商用であり、なりすましをしないよう求めるモデルの作者もいます。商用利用の前に各モデルのライセンスを読んでください。これは法的助言ではありません。"
+          },
+          {
+            "q": "AudioSmithは日本語に対応していますか？",
+            "a": "モデルによります。READMEによると、Qwen3-ASRは30言語を文字起こしし、OmniVoiceは600以上の言語に対応し、対話モデルは中国語と英語でのみ評価されています。日本語向けには、漢字、数字、名前をよく読むとされるIrodori-TTS v4.1 Small（MIT）があり、日本語のキャラクター音声用にVOICEVOXやAivisSpeechを別途インストールして使えます。アプリのインターフェースも日本語に対応しています。"
+          },
+          {
+            "q": "AudioSmithは今もメンテナンスされていますか？",
+            "a": "開発元の変更履歴には2026年12月20日のバージョン0.5.4があり、リポジトリの最後のプッシュも同じ日なので、更新停止の警告は当てはまりません。READMEは今もベータとしているため、バージョン間で変更があり得ます。"
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "総評",
+        "content": [
+          "Apple silicon搭載Macをお持ちで、音声合成、声のクローン、吹き替え、文字起こしを1つのローカルアプリで済ませたい方は、試す価値があります。ただし新しいプロジェクトである点は理解してください。開発元のサイトはバージョン0.5.4を安定版としていますが、READMEはまだベータです。開発元はすべてMac上で動くと述べていますが、これは開発元の主張であり、私たちが検証したものではありません。モデルのライセンスのうち1つは非商用なので、確認してください。",
+          "同意を得ている声だけをクローンしてください。WindowsやLinuxが必要なら、[Voicebox](/ja/power-local-llm/voicebox-review)や[VoiceStudio](/ja/power-local-llm/voicestudio-review)を比較してください。Mac上の開発者向けツールキットなら[MLX-Audio](/ja/power-local-llm/mlx-audio-review)をご覧ください。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "情報源",
+        "items": [
+          "[actnow.devのAudioSmith](https://actnow.dev/audiosmith) — 製品ページ、バージョン、価格、ライセンス。",
+          "[AudioSmithの変更履歴](https://actnow.dev/audiosmith/changelog) — バージョン0.5.4とその日付。",
+          "[GitHubのAudioSmith](https://github.com/hehehai/AudioSmith) — README、モデル表、プライバシーの項、ライセンス。",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — インストーラーとプレリリースの扱い。",
+          "[ActNowのダウンロードページ](https://actnow.dev/download/audiosmith) — ダウンロードとアカウントの要件。",
+          "[ActNowのプライバシーポリシー](https://actnow.dev/legal/privacy) — データの扱い、更新確認、2026年12月18日更新。",
+          "[ActNowの利用規約](https://actnow.dev/legal/terms) — 会社名、オープンソースアプリ。",
+          "[ActNowの返金ポリシー](https://actnow.dev/legal/refunds) — 支払いに表示される会社名。"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "関連記事",
+        "items": [
+          "[Voiceboxレビュー](/ja/power-local-llm/voicebox-review) — クローン、音声入力、エージェント向けのローカル音声スタジオ。",
+          "[VoiceStudioレビュー](/ja/power-local-llm/voicestudio-review) — クローン、吹き替え、文字起こし向けのローカルスタジオ。",
+          "[MLX-Audioレビュー](/ja/power-local-llm/mlx-audio-review) — MLXで動くApple silicon向け音声モデル。",
+          "[Univocalレビュー](/ja/power-local-llm/univocal-review) — 読み上げと音声入力のMacアプリ。",
+          "[ローカルLLMソフトウェア総合ディレクトリ](/ja/directory) — さらに多くのローカルAIツール。"
+        ]
+      }
+    }
+  },
+  "zh": {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/audiosmith-review-hero-zh.webp",
+    "title": "AudioSmith 评测：免费的 Mac 语音工作室，支持语音合成、声音克隆和配音",
+    "seoTitle": "AudioSmith 评测：Mac 本地语音工作室",
+    "intro": "AudioSmith 是开发者 ActNow 推出的免费开源语音工作室，面向 Apple silicon Mac。据开发者介绍，它的语音合成、声音克隆、配音、转写和音乐生成模型都在你的 Mac 上运行。本评测说明它能做什么、需要什么、模型各用什么许可证、隐私声明怎么写，以及克隆声音时要注意什么。PromptQuorum 未做实际测试。",
+    "metaDescription": "AudioSmith 评测：免费开源的 Mac 语音工作室，支持文字转语音、声音克隆、配音和音乐生成。已阅读模型、许可证与限制，未做实测。",
+    "twitterDescription": "AudioSmith 评测：免费开源的 Mac 语音工作室，据开发者介绍，语音、克隆、配音和音乐模型都在你的 Mac 上运行。已阅读文档，未做实测。",
+    "audience": "使用 Apple silicon Mac、希望获得据开发者介绍可在自己电脑上运行的语音合成、声音克隆和配音的播客作者、有声书作者、视频创作者和开发者。",
+    "readTime": "阅读约8分钟",
+    "educationalLevel": "Beginner",
+    "affiliateDisclosure": false,
+    "primaryTerm": "AudioSmith review",
+    "targetKeywords": [
+      "audiosmith 评测",
+      "audiosmith mac",
+      "mac 本地语音合成",
+      "mac 离线声音克隆",
+      "mac 本地 ai 配音",
+      "开源语音工作室"
+    ],
+    "current_hardware_mentioned": [
+      "Mac"
+    ],
+    "leadAnswerBlock": "**AudioSmith 是免费开源的 Mac 语音工作室；据其开发者 ActNow 介绍，它用在你自己的 Apple silicon Mac 上运行的模型来生成语音、克隆和设计声音、给视频配音、转写音频并生成音乐。** 本评测针对开发者于 2026 年 12 月 20 日最后更新的 0.5.4 版，依据开发者的网站、README 和更新日志，而非实际测试。克隆他人的声音需要本人同意。",
+    "quickAnswerTop": {
+      "zh": {
+        "question": "AudioSmith 是本地 AI 应用吗？",
+        "answer": "据开发者介绍，是的：README 称语音在你的 Mac 上生成和识别，模型下载后应用可离线使用，但模型下载、更新检查和可选的云端服务会使用网络。我们未测试这一点，也未抓取网络流量。",
+        "bullets": [
+          "需要 Apple silicon（M1 或更新）Mac 和 macOS 15 或更高版本；开发者给出的内存要求是最轻量的模型包 8 GB、Quality 包 24 GB。",
+          "免费开源，采用 AGPL-3.0；部分模型权重有各自的许可证，其中一个为非商业许可。",
+          "0.5.4 版发布于 2026 年 12 月 20 日。"
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "快速回答",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "获取 AudioSmith",
+        "anchor": "get-it"
+      },
+      {
+        "label": "概览",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "AudioSmith 是什么",
+        "anchor": "what-is-audiosmith"
+      },
+      {
+        "label": "本地模型与你的数据",
+        "anchor": "privacy"
+      },
+      {
+        "label": "声音克隆与同意",
+        "anchor": "voice-cloning-consent"
+      },
+      {
+        "label": "模型及其许可证",
+        "anchor": "models-licences"
+      },
+      {
+        "label": "设置",
+        "anchor": "setup"
+      },
+      {
+        "label": "限制与待确认事项",
+        "anchor": "limits"
+      },
+      {
+        "label": "价格与许可证",
+        "anchor": "pricing"
+      },
+      {
+        "label": "替代方案",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "常见问题",
+        "anchor": "faq"
+      },
+      {
+        "label": "结论",
+        "anchor": "verdict"
+      },
+      {
+        "label": "来源",
+        "anchor": "sources"
+      },
+      {
+        "label": "相关阅读",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "核心要点",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "AudioSmith 是免费开源的 Mac 应用，用据开发者介绍在你自己的 Apple silicon Mac 上运行的模型生成语音、克隆和设计声音、给视频配音、转写音频并生成音乐。"
+          },
+          {
+            "type": "plain-terms",
+            "text": "你只需下载一次应用和模型包；之后据开发者介绍，输入文字、拖入视频或录一段声音，就能得到音频，无需账号或云服务。"
+          }
+        ],
+        "items": [
+          "本地运行：开发者称所有模型通过 MLX 在 Mac 的 GPU 上运行，下载后可离线使用；我们未验证。",
+          "隐私：开发者的隐私政策称这些应用不收集使用数据、崩溃报告或标识符；我们未验证。根据 README，可选的云端翻译或写作服务以及电话通话功能都需要自行开启。",
+          "克隆声音需要声音所有者本人的同意（这不是法律意见）。",
+          "模型：所列权重大多为 Apache-2.0 或 MIT，但 OmniVoice 为 CC BY-NC 4.0（非商业），另有几个模型附带使用条件。",
+          "代码与价格：据开发者网站，AGPL-3.0 且免费；仅支持 Apple silicon 且 macOS 15 或更高版本的 Mac。",
+          "维护：0.5.4 版发布于 2026 年 12 月 20 日；README 仍称项目为测试版，请预期会有变动。"
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "获取 AudioSmith",
+        "content": [
+          "**你可以从开发者网站或 GitHub 下载 AudioSmith 的 Mac 应用；AI 模型在应用内另行下载。**"
+        ],
+        "columns": [
+          "项目",
+          "链接"
+        ],
+        "rows": [
+          {
+            "项目": "官网",
+            "链接": "[actnow.dev/audiosmith](https://actnow.dev/audiosmith)"
+          },
+          {
+            "项目": "下载",
+            "链接": "[ActNow 下载页](https://actnow.dev/download/audiosmith)"
+          },
+          {
+            "项目": "源代码",
+            "链接": "[GitHub](https://github.com/hehehai/AudioSmith)"
+          },
+          {
+            "项目": "更新日志",
+            "链接": "[AudioSmith 更新日志](https://actnow.dev/audiosmith/changelog)"
+          },
+          {
+            "项目": "隐私政策",
+            "链接": "[ActNow 隐私政策](https://actnow.dev/legal/privacy)"
+          }
+        ],
+        "note": "ActNow 下载页要求注册免费的 ActNow 账号。根据 README，安装包（DMG）也可无需账号从 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) 获取；那里列出的版本都标为预发布版，最新为 0.5.0-beta.7，而开发者网站把 0.5.4 列为稳定版。README 称发布版经 Developer ID 签名并通过 Apple 公证。开发者列出的要求：Apple silicon（M1 或更新）上的 macOS 15 或更高版本；Fast 包需 8 GB 内存，推荐 16 GB，Quality 包需 24 GB；模型占用 1.3 至 17 GB 磁盘空间。"
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "概览",
+        "columns": [
+          "属性",
+          "AudioSmith"
+        ],
+        "rows": [
+          {
+            "属性": "版本",
+            "AudioSmith": "0.5.4，2026 年 12 月 20 日（开发者网站）"
+          },
+          {
+            "属性": "上游最近更新",
+            "AudioSmith": "2026 年 12 月 20 日"
+          },
+          {
+            "属性": "类型",
+            "AudioSmith": "原生 Mac 应用"
+          },
+          {
+            "属性": "运行方式",
+            "AudioSmith": "在 Apple silicon 本地运行（MLX）"
+          },
+          {
+            "属性": "声音克隆",
+            "AudioSmith": "支持（据 README）"
+          },
+          {
+            "属性": "本地 API 与 MCP",
+            "AudioSmith": "支持，在本机（据 README）"
+          },
+          {
+            "属性": "平台",
+            "AudioSmith": "macOS 15+，Apple silicon"
+          },
+          {
+            "属性": "许可证",
+            "AudioSmith": "AGPL-3.0"
+          },
+          {
+            "属性": "价格",
+            "AudioSmith": "免费"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-audiosmith",
+        "title": "AudioSmith 是什么",
+        "content": [
+          "**AudioSmith 是一款桌面语音工作室，把多项语音任务集中在一个应用里，并提供供脚本和 AI 代理使用的本地 API。** 开发者是 ActNow，其条款把 ActionNow, LLC 列为背后的公司。据 README 和开发者网站，它提供："
+        ],
+        "items": [
+          "文字转语音，可用标记控制停顿、语速和发音，导出为 WAV 或 M4A（MP3、FLAC 和 Opus 需要 ffmpeg）。",
+          "用一段短录音克隆声音，以及用英文或中文描述设计声音。",
+          "多角色故事，以及由 EPUB、TXT、Markdown 或 DOCX 文件生成的有声书，导出为 M4B。",
+          "用克隆的声音把视频配音成另一种语言，带时间线编辑器并可导出 MP4。",
+          "区分说话人的转写、用 ⌘⇧空格向任意应用听写，以及把人声与音乐分离的人声隔离器。",
+          "用 ACE-Step 1.5 生成带人声的歌曲和纯音乐，另有可选的 ACE Music V1 Flash 模型。",
+          "一个含 58 个工具的本地 MCP 服务器，以及监听 127.0.0.1 端口 3901 的 OpenAI 兼容 API，供脚本和 AI 代理使用。"
+        ]
+      },
+      "localCloud": {
+        "id": "privacy",
+        "title": "本地模型与你的数据",
+        "content": [
+          "**开发者称语音在你的 Mac 上生成和识别，引擎从不连接网络。** [README](https://github.com/hehehai/AudioSmith) 补充说，应用无需账号，模型下载后可离线使用；[ActNow 隐私政策](https://actnow.dev/legal/privacy)（最后更新于 2026 年 12 月 18 日）称这些应用把声音、录音和结果保留在你的 Mac 上，不收集使用数据、崩溃报告或标识符。我们未测试这些说法，也未抓取网络流量。",
+          "**据 README，应用仍会在少数情况下使用网络。** 包括从 Hugging Face 或其镜像下载模型、在你下载时获取 ffmpeg 和 yt-dlp、处理你粘贴的链接中的视频、每天向 actnow.dev 检查一次更新、你主动发送的反馈，以及仅在你自行设置后才使用的云端写作或翻译服务。有一项设置可把写作辅助和翻译限制为本地模型。通话（Calls）功能是 AI 电话代理，需要你自己的 Twilio 账号，设置之前保持关闭。",
+          "README 称本地 API 监听 127.0.0.1，除非你用 PIN 码把它共享到你的网络。隐私政策称更新检查会被计数，但不会与你关联，使用的是 IP 地址的带密钥哈希。通过 ActNow 网站下载涉及账号和网站自身的数据处理，同一份政策中有说明。"
+        ]
+      },
+      "cloning": {
+        "id": "voice-cloning-consent",
+        "title": "声音克隆与同意",
+        "content": [
+          "**克隆某人的声音需要本人同意。** 这只是一个简单提示，不是法律意见；各国规则不同，克隆或发布声音之前请先确认适用于你的规定。",
+          "据 README，快速克隆需要一段录音，录制的同意声明会把声音标记为你自己的；每个参考片段都会被评分和清理，生成的音频带有 AudioSeal 水印，默认开启，可在“设置 → 隐私”中关闭。README 还称，时间拉伸超过约 5% 后水印会失效，并称通话功能始终会声明自己是 AI，且只使用设计的或经同意克隆的声音。一些模型作者另有条件，例如禁止冒充或制作深度伪造（见模型表）。我们未测试这些控制措施。"
+        ]
+      },
+      "models": {
+        "id": "models-licences",
+        "title": "模型及其许可证",
+        "content": [
+          "**模型权重保留各自的许可证，与应用的 AGPL-3.0 许可证相互独立。** README 列出以下模型；商用前请查看各模型自己的页面。"
+        ],
+        "columns": [
+          "模型",
+          "用途",
+          "许可证"
+        ],
+        "rows": [
+          {
+            "模型": "Qwen3-TTS 0.6B 和 1.7B",
+            "用途": "语音、克隆、声音设计",
+            "许可证": "Apache-2.0"
+          },
+          {
+            "模型": "Kokoro 82M",
+            "用途": "快速英文语音",
+            "许可证": "Apache-2.0"
+          },
+          {
+            "模型": "Chatterbox Turbo",
+            "用途": "英文克隆",
+            "许可证": "MIT"
+          },
+          {
+            "模型": "OmniVoice",
+            "用途": "600 多种语言、克隆",
+            "许可证": "CC BY-NC 4.0（非商业）"
+          },
+          {
+            "模型": "Irodori-TTS v4.1 Small",
+            "用途": "自然的日语语音",
+            "许可证": "MIT（作者：禁止冒充或深度伪造）"
+          },
+          {
+            "模型": "VibeVoice 1.5B",
+            "用途": "长对话",
+            "许可证": "MIT（Microsoft：限研究、禁止冒充）"
+          },
+          {
+            "模型": "Qwen3-ASR 0.6B",
+            "用途": "转写、听写",
+            "许可证": "Apache-2.0"
+          },
+          {
+            "模型": "Whisper large-v3 turbo",
+            "用途": "其他语言、语音译成英文",
+            "许可证": "MIT"
+          },
+          {
+            "模型": "Sortformer",
+            "用途": "说话人切换（备用）",
+            "许可证": "NVIDIA Open Model License"
+          },
+          {
+            "模型": "ACE Music V1 Flash",
+            "用途": "可选音乐模型",
+            "许可证": "Community License 加使用政策"
+          },
+          {
+            "模型": "VOICEVOX / AivisSpeech",
+            "用途": "日语角色声音",
+            "许可证": "各角色自己的条款"
+          }
+        ],
+        "note": "来源：[README](https://github.com/hehehai/AudioSmith) 中的模型表。README 称，应用会在下载 OmniVoice 前请你接受其许可证，并请你先查看 ACE Music 的许可证和使用政策。"
+      },
+      "setup": {
+        "id": "setup",
+        "title": "设置 AudioSmith",
+        "content": [
+          "**设置就是拖放安装，然后在应用内下载模型。** 以下步骤概述自 README；我们未实际运行。"
+        ],
+        "numberedItems": [
+          "确认你的 Mac 使用 Apple silicon（M1 或更新）并运行 macOS 15 或更高版本。",
+          "从 [ActNow 下载页](https://actnow.dev/download/audiosmith)或 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases) 下载 DMG。",
+          "把 AudioSmith 拖到“应用程序”并打开；README 称发布版已签名并公证，因此 macOS 只会让你确认一次。",
+          "按设置向导操作，它会检查你的 Mac 并推荐模型包；你也可以跳过，稍后在“设置 → 模型与网络”中下载模型。",
+          "允许麦克风权限用于录音和听写，允许辅助功能权限用于把听写的文字输入到其他应用；README 称权限只在某项功能需要时才会请求。"
+        ],
+        "note": "README 列出四个包：Fast（英文 1.3 GB、中文 2.8 GB；任何 Mac 均可）、Balanced（16 GB 内存）、Quality（24 GB）和 Max（48 GB）。其速度数据是在 24 GB 的 MacBook Air M4 上测得的，是开发者的测量，不是我们的。"
+      },
+      "control": {
+        "id": "limits",
+        "title": "限制与待确认事项",
+        "content": [
+          "**项目还很年轻，各来源对其成熟度的说法不一致。** 开发者网站把 0.5.4 版列为稳定版，但 README 仍称项目为测试版，并提醒可能有不完善之处；GitHub Releases 只列出预发布版。请把它当作早期软件，并自行做好备份。",
+          "依赖它之前，我们建议先确认以下几点："
+        ],
+        "items": [
+          "仅支持 Apple silicon 和 macOS 15 或更高版本；未列出 Windows、Linux 或 Intel Mac 版本。",
+          "据 README，界面提供英文、简体中文和日文；未列出其他界面语言。",
+          "对话模型只针对中文和英文评估，各声音覆盖的语言也不同，请先用你自己的语言测试。",
+          "据 README，AGPL-3.0 要求向通过网络使用修改版的用户（例如通过其本地 API）提供该版本的源代码；部分模型权重为非商业许可。",
+          "隐私政策、条款和退款政策都提到 ActionNow, LLC，但没有给出公司地址或所在国家。"
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "价格与许可证",
+        "content": [
+          "**据开发者网站，AudioSmith 免费，网站写明“Free and open source (AGPL-3.0)”。** 不涉及任何货币的价格。隐私政策称 AudioSmith 不需要许可证码。",
+          "代码采用 AGPL-3.0；0.4.0-beta.1 及之前的版本采用 Apache-2.0。如果你运行修改过的 AudioSmith 供他人通过网络使用，README 称 AGPL 要求你向他们提供你那个版本的源代码。模型权重保留各自的许可证，见上表。"
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "AudioSmith 与替代方案",
+        "content": [
+          "目录中的这四个条目同样涵盖本地语音工作，只是形式不同。"
+        ],
+        "columns": [
+          "应用",
+          "形式",
+          "价格与许可证",
+          "主要区别"
+        ],
+        "rows": [
+          {
+            "应用": "AudioSmith",
+            "形式": "Mac 应用",
+            "价格与许可证": "免费，AGPL-3.0",
+            "主要区别": "配音、故事和音乐；仅限 Apple silicon"
+          },
+          {
+            "应用": "[Voicebox](/zh/power-local-llm/voicebox-review)",
+            "形式": "桌面应用",
+            "价格与许可证": "免费，MIT",
+            "主要区别": "支持 Mac、Windows 和 Linux"
+          },
+          {
+            "应用": "[VoiceStudio](/zh/power-local-llm/voicestudio-review)",
+            "形式": "桌面应用、CLI",
+            "价格与许可证": "免费 + 付费 Pro 版，AGPL-3.0",
+            "主要区别": "支持 Mac、Windows 和 Linux"
+          },
+          {
+            "应用": "[MLX-Audio](/zh/power-local-llm/mlx-audio-review)",
+            "形式": "库与 CLI",
+            "价格与许可证": "免费，MIT",
+            "主要区别": "开发者工具包，没有应用"
+          },
+          {
+            "应用": "[Univocal](/zh/power-local-llm/univocal-review)",
+            "形式": "Mac 应用",
+            "价格与许可证": "付费，专有",
+            "主要区别": "仅支持朗读和听写"
+          }
+        ],
+        "note": "其他工具的信息来自我们的目录条目，可能变化；请自行核实各项目。"
+      },
+      "faq": {
+        "id": "faq",
+        "title": "常见问题",
+        "faqs": [
+          {
+            "q": "AudioSmith 可以离线使用吗？",
+            "a": "README 称模型下载后应用可离线使用，引擎从不连接网络。下载模型、你粘贴的链接、每天一次的更新检查以及可选的云端写作或翻译服务会使用网络。我们未测试离线使用。"
+          },
+          {
+            "q": "克隆声音需要许可吗？",
+            "a": "需要：克隆某人的声音需要本人同意。这不是法律意见，各国规则不同。据 README，快速克隆用录制的同意声明把声音标记为你自己的，生成的音频带有默认开启的水印。"
+          },
+          {
+            "q": "AudioSmith 需要什么样的 Mac？",
+            "a": "Apple silicon（M1 或更新）上的 macOS 15 或更高版本。据 README，8 GB 内存可运行 Fast 包，推荐 16 GB，24 GB 可运行 Quality 包。未列出 Intel Mac、Windows 和 Linux。"
+          },
+          {
+            "q": "生成的声音可以商用吗？",
+            "a": "取决于模型。应用本身是 AGPL-3.0，但模型权重保留各自的许可证：OmniVoice 为 CC BY-NC 4.0，属非商业许可，部分模型作者还要求不得冒充他人。商用前请阅读各模型的许可证；这不是法律意见。"
+          },
+          {
+            "q": "AudioSmith 支持哪些语言？",
+            "a": "取决于模型。据 README，Qwen3-ASR 可转写 30 种语言，OmniVoice 覆盖 600 多种语言，对话模型只针对中文和英文评估。应用界面提供英文、简体中文和日文。"
+          },
+          {
+            "q": "AudioSmith 还在维护吗？",
+            "a": "开发者的更新日志列出 2026 年 12 月 20 日的 0.5.4 版，仓库最后一次推送也在同一天，因此不适用项目停更警告。README 仍称项目为测试版，请预期各版本之间会有变动。"
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "结论",
+        "content": [
+          "如果你有 Apple silicon Mac，想用一个本地应用完成语音合成、声音克隆、配音和转写，并接受它还很年轻，那么 AudioSmith 值得试用：开发者网站称 0.5.4 版是稳定版，而 README 仍称测试版。开发者称一切都在你的 Mac 上运行；请把它当作开发者的说法，而不是我们测试过的结论，并留意模型许可证，因为其中一个是非商业的。",
+          "只克隆你已获得同意的声音。如果你需要 Windows 或 Linux，可对比 [Voicebox](/zh/power-local-llm/voicebox-review) 或 [VoiceStudio](/zh/power-local-llm/voicestudio-review)；若要 Mac 上的开发者工具包，请看 [MLX-Audio](/zh/power-local-llm/mlx-audio-review)。"
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "来源",
+        "items": [
+          "[actnow.dev 上的 AudioSmith](https://actnow.dev/audiosmith) — 产品页、版本、价格、许可证。",
+          "[AudioSmith 更新日志](https://actnow.dev/audiosmith/changelog) — 0.5.4 版及其日期。",
+          "[GitHub 上的 AudioSmith](https://github.com/hehehai/AudioSmith) — README、模型表、隐私部分、许可证。",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 安装文件和预发布状态。",
+          "[ActNow 下载页](https://actnow.dev/download/audiosmith) — 下载和账号要求。",
+          "[ActNow 隐私政策](https://actnow.dev/legal/privacy) — 数据处理、更新检查，最后更新于 2026 年 12 月 18 日。",
+          "[ActNow 服务条款](https://actnow.dev/legal/terms) — 公司名称、开源应用。",
+          "[ActNow 退款政策](https://actnow.dev/legal/refunds) — 付款上的公司名称。"
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "相关阅读",
+        "items": [
+          "[Voicebox 评测](/zh/power-local-llm/voicebox-review) — 用于克隆、听写和代理的本地语音工作室。",
+          "[VoiceStudio 评测](/zh/power-local-llm/voicestudio-review) — 用于克隆、配音和转写的本地工作室。",
+          "[MLX-Audio 评测](/zh/power-local-llm/mlx-audio-review) — 通过 MLX 在 Apple silicon 上运行的语音模型。",
+          "[Univocal 评测](/zh/power-local-llm/univocal-review) — 用于朗读和听写的 Mac 应用。",
+          "[本地 LLM 软件完整目录](/zh/directory) — 更多本地 AI 工具。"
+        ]
+      }
+    }
+  },
+  "pt": {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/audiosmith-review-hero-pt.webp",
+    "title": "Análise do AudioSmith: estúdio de voz gratuito para Mac com texto para voz, clonagem de voz e dublagem",
+    "seoTitle": "Análise do AudioSmith: estúdio de voz local para Mac",
+    "intro": "O AudioSmith é um estúdio de voz gratuito e de código aberto para Macs com Apple silicon, do desenvolvedor ActNow. Segundo o desenvolvedor, seus modelos de fala, clonagem de voz, dublagem, transcrição e música rodam no seu Mac. Esta análise mostra o que ele faz, o que exige, quais licenças de modelos se aplicam, o que dizem suas declarações de privacidade e o que você precisa saber sobre clonagem de voz. A PromptQuorum não o testou na prática.",
+    "metaDescription": "Análise do AudioSmith: estúdio de voz gratuito e de código aberto para Mac com texto para voz, clonagem, dublagem e música. Modelos, licenças e limites lidos, não testados.",
+    "twitterDescription": "Análise do AudioSmith: um estúdio de voz gratuito e de código aberto para Mac que, segundo o desenvolvedor, roda no seu Mac modelos de fala, clonagem, dublagem e música. Documentação lida, não testado.",
+    "audience": "Podcasters, autores de audiolivros, criadores de vídeo e desenvolvedores com um Mac com Apple silicon que querem texto para voz, clonagem de voz e dublagem que, segundo o desenvolvedor, rodam no próprio computador.",
+    "readTime": "8 min de leitura",
+    "educationalLevel": "Beginner",
+    "affiliateDisclosure": false,
+    "primaryTerm": "AudioSmith review",
+    "targetKeywords": [
+      "análise audiosmith",
+      "audiosmith mac",
+      "texto para voz local mac",
+      "clonar voz mac offline",
+      "dublagem com ia mac local",
+      "estúdio de voz código aberto"
+    ],
+    "current_hardware_mentioned": [
+      "Mac"
+    ],
+    "leadAnswerBlock": "**O AudioSmith é um estúdio de voz gratuito e de código aberto para Mac que, segundo o desenvolvedor ActNow, gera fala, clona e cria vozes, dubla vídeos, transcreve áudio e gera música com modelos que rodam no seu próprio Mac com Apple silicon.** Esta análise cobre a versão 0.5.4, atualizada pelo desenvolvedor pela última vez em 20 de dezembro de 2026, e se baseia no site, no README e no registro de alterações do desenvolvedor, não em testes práticos. Clonar a voz de uma pessoa exige o consentimento dela.",
+    "quickAnswerTop": {
+      "pt": {
+        "question": "O AudioSmith é um app de IA local?",
+        "answer": "Segundo o desenvolvedor, sim: o README diz que a fala é gerada e reconhecida no seu Mac, e que o app funciona offline depois que os modelos são baixados, embora downloads de modelos, a verificação de atualizações e provedores em nuvem opcionais usem a rede. Não testamos isso nem capturamos o tráfego de rede.",
+        "bullets": [
+          "Ele exige macOS 15 ou posterior em um Mac com Apple silicon (M1 ou posterior); o desenvolvedor indica 8 GB de RAM para o pacote de modelos mais leve e 24 GB para o pacote Quality.",
+          "É gratuito e de código aberto sob a licença AGPL-3.0; alguns pesos de modelos têm licenças próprias, uma delas não comercial.",
+          "A versão 0.5.4 foi lançada em 20 de dezembro de 2026."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "Resposta rápida",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "Obter o AudioSmith",
+        "anchor": "get-it"
+      },
+      {
+        "label": "Visão geral",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "O que é o AudioSmith",
+        "anchor": "what-is-audiosmith"
+      },
+      {
+        "label": "Modelos locais e seus dados",
+        "anchor": "privacy"
+      },
+      {
+        "label": "Clonagem de voz e consentimento",
+        "anchor": "voice-cloning-consent"
+      },
+      {
+        "label": "Modelos e suas licenças",
+        "anchor": "models-licences"
+      },
+      {
+        "label": "Configuração",
+        "anchor": "setup"
+      },
+      {
+        "label": "Limites e pontos em aberto",
+        "anchor": "limits"
+      },
+      {
+        "label": "Preço e licença",
+        "anchor": "pricing"
+      },
+      {
+        "label": "Alternativas",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "Perguntas frequentes",
+        "anchor": "faq"
+      },
+      {
+        "label": "Veredito",
+        "anchor": "verdict"
+      },
+      {
+        "label": "Fontes",
+        "anchor": "sources"
+      },
+      {
+        "label": "Leitura relacionada",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "Pontos principais",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "O AudioSmith é um app gratuito e de código aberto para Mac que gera fala, clona e cria vozes, dubla vídeos, transcreve áudio e gera música com modelos que, segundo o desenvolvedor, rodam no seu próprio Mac com Apple silicon."
+          },
+          {
+            "type": "plain-terms",
+            "text": "Você baixa o app e um pacote de modelos uma vez; depois, segundo o desenvolvedor, pode digitar um texto, soltar um vídeo ou gravar uma voz e receber áudio sem conta e sem serviço em nuvem."
+          }
+        ],
+        "items": [
+          "Caminho local: o desenvolvedor diz que todos os modelos rodam na GPU do seu Mac via MLX e funcionam offline depois de baixados; não verificamos isso.",
+          "Privacidade: a política de privacidade do desenvolvedor diz que os apps não coletam dados de uso, relatórios de falha nem identificadores; não verificamos isso. Provedores em nuvem opcionais para tradução ou redação e um recurso de chamadas telefônicas são opcionais, segundo o README.",
+          "Clonar uma voz exige o consentimento da pessoa cuja voz é clonada (isto não é aconselhamento jurídico).",
+          "Modelos: a maioria dos pesos listados é Apache-2.0 ou MIT, mas o OmniVoice é CC BY-NC 4.0 (não comercial) e alguns outros acrescentam condições de uso.",
+          "Código e preço: AGPL-3.0 e gratuito, segundo o site do desenvolvedor; apenas Macs com Apple silicon e macOS 15 ou posterior.",
+          "Manutenção: versão 0.5.4 de 20 de dezembro de 2026; o README ainda chama o projeto de beta, então espere mudanças."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "Obter o AudioSmith",
+        "content": [
+          "**Você baixa o AudioSmith como app de Mac no site do desenvolvedor ou no GitHub; os modelos de IA são baixados separadamente dentro do app.**"
+        ],
+        "columns": [
+          "Item",
+          "Link"
+        ],
+        "rows": [
+          {
+            "Item": "Site",
+            "Link": "[actnow.dev/audiosmith](https://actnow.dev/audiosmith)"
+          },
+          {
+            "Item": "Download",
+            "Link": "[Página de download da ActNow](https://actnow.dev/download/audiosmith)"
+          },
+          {
+            "Item": "Código-fonte",
+            "Link": "[GitHub](https://github.com/hehehai/AudioSmith)"
+          },
+          {
+            "Item": "Registro de alterações",
+            "Link": "[Registro de alterações do AudioSmith](https://actnow.dev/audiosmith/changelog)"
+          },
+          {
+            "Item": "Política de privacidade",
+            "Link": "[Política de privacidade da ActNow](https://actnow.dev/legal/privacy)"
+          }
+        ],
+        "note": "A página de download da ActNow pede uma conta ActNow gratuita. Segundo o README, o instalador (um DMG) também pode ser baixado sem conta em [GitHub Releases](https://github.com/hehehai/AudioSmith/releases); as versões listadas ali estão marcadas como pré-lançamentos, a mais recente sendo a 0.5.0-beta.7, enquanto o site do desenvolvedor indica a 0.5.4 como versão estável. O README diz que as versões são assinadas com um Developer ID e notarizadas pela Apple. Requisitos indicados pelo desenvolvedor: macOS 15 ou posterior em Apple silicon (M1 ou posterior), 8 GB de RAM para o pacote Fast, 16 GB recomendados, 24 GB para o pacote Quality e de 1.3 a 17 GB de disco para os modelos."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "Visão geral",
+        "columns": [
+          "Atributo",
+          "AudioSmith"
+        ],
+        "rows": [
+          {
+            "Atributo": "Versão",
+            "AudioSmith": "0.5.4, 20 de dezembro de 2026 (site do desenvolvedor)"
+          },
+          {
+            "Atributo": "Última atualização upstream",
+            "AudioSmith": "20 de dezembro de 2026"
+          },
+          {
+            "Atributo": "Tipo",
+            "AudioSmith": "App nativo para Mac"
+          },
+          {
+            "Atributo": "Executa",
+            "AudioSmith": "Localmente em Apple silicon (MLX)"
+          },
+          {
+            "Atributo": "Clonagem de voz",
+            "AudioSmith": "Sim, segundo o README"
+          },
+          {
+            "Atributo": "API local e MCP",
+            "AudioSmith": "Sim, no Mac, segundo o README"
+          },
+          {
+            "Atributo": "Plataforma",
+            "AudioSmith": "macOS 15+, Apple silicon"
+          },
+          {
+            "Atributo": "Licença",
+            "AudioSmith": "AGPL-3.0"
+          },
+          {
+            "Atributo": "Preço",
+            "AudioSmith": "Grátis"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-audiosmith",
+        "title": "O que é o AudioSmith",
+        "content": [
+          "**O AudioSmith é um estúdio de voz para desktop que reúne várias tarefas de voz em um só app, com uma API local para scripts e agentes de IA.** O desenvolvedor é a ActNow, cujos termos citam a ActionNow, LLC como a empresa por trás dela. Segundo o README e o site do desenvolvedor, ele oferece:"
+        ],
+        "items": [
+          "Texto para voz com marcação de pausas, ritmo e pronúncia, exportado como WAV ou M4A (MP3, FLAC e Opus exigem ffmpeg).",
+          "Clonagem de voz a partir de uma gravação curta e criação de voz a partir de uma descrição em inglês ou chinês.",
+          "Histórias com vários personagens e audiolivros a partir de arquivos EPUB, TXT, Markdown ou DOCX, exportados como M4B.",
+          "Dublagem de um vídeo em outro idioma com vozes clonadas, editor de linha do tempo e exportação para MP4.",
+          "Transcrição com identificação de falantes, ditado em qualquer app com ⌘⇧Espaço e um isolador de voz que separa as vozes da música.",
+          "Geração de música com canções com voz e instrumentais usando o ACE-Step 1.5, além de um modelo opcional ACE Music V1 Flash.",
+          "Um servidor MCP local com 58 ferramentas e uma API compatível com a OpenAI em 127.0.0.1, porta 3901, para scripts e agentes de IA."
+        ]
+      },
+      "localCloud": {
+        "id": "privacy",
+        "title": "Modelos locais e seus dados",
+        "content": [
+          "**O desenvolvedor diz que a fala é gerada e reconhecida no seu Mac e que o motor nunca se conecta à rede.** O [README](https://github.com/hehehai/AudioSmith) acrescenta que o app não exige conta e funciona offline depois que os modelos são baixados, e a [política de privacidade da ActNow](https://actnow.dev/legal/privacy) (última atualização em 18 de dezembro de 2026) diz que os apps mantêm vozes, gravações e resultados no seu Mac e não coletam dados de uso, relatórios de falha nem identificadores. Não testamos essas declarações nem capturamos o tráfego de rede.",
+          "**Segundo o README, o app ainda usa a rede para algumas coisas.** São elas: downloads de modelos do Hugging Face ou de um espelho, ffmpeg e yt-dlp quando você os baixa, vídeos de links que você cola, uma verificação diária de atualizações em actnow.dev, feedback que você escolhe enviar e um provedor em nuvem de redação ou tradução somente se você configurar um. Uma configuração limita a ajuda de redação e a tradução a modelos locais. O recurso Calls, um agente telefônico de IA, exige sua própria conta Twilio e fica desativado até você configurá-lo.",
+          "O README diz que a API local escuta em 127.0.0.1, a menos que você a compartilhe na sua rede com um PIN. A política de privacidade diz que as verificações de atualização são contadas sem serem vinculadas a você, por meio de um hash com chave do endereço IP. Baixar pelo site da ActNow envolve uma conta e o tratamento de dados do próprio site, descrito na mesma política."
+        ]
+      },
+      "cloning": {
+        "id": "voice-cloning-consent",
+        "title": "Clonagem de voz e consentimento",
+        "content": [
+          "**Clonar a voz de uma pessoa exige o consentimento dela.** É uma observação simples, não aconselhamento jurídico; as regras variam conforme o país, então verifique o que vale para você antes de clonar ou publicar uma voz.",
+          "Segundo o README, a clonagem rápida pede uma gravação e uma declaração de consentimento gravada marca uma voz como sua; cada trecho de referência é avaliado e limpo, e o áudio gerado leva uma marca-d’água AudioSeal ativada por padrão, que pode ser desativada em Ajustes → Privacidade. O README também diz que a marca-d’água não sobrevive a um alongamento de tempo acima de cerca de 5% e que o recurso Calls sempre informa que é uma IA e usa apenas vozes criadas ou clonadas com consentimento. Alguns autores de modelos acrescentam condições próprias, como não se passar por outra pessoa nem criar deepfakes (veja a tabela de modelos). Não testamos esses controles."
+        ]
+      },
+      "models": {
+        "id": "models-licences",
+        "title": "Modelos e suas licenças",
+        "content": [
+          "**Os pesos dos modelos mantêm suas próprias licenças, separadas da licença AGPL-3.0 do app.** O README lista os seguintes; consulte a página de cada modelo antes de qualquer uso comercial."
+        ],
+        "columns": [
+          "Modelo",
+          "Uso",
+          "Licença"
+        ],
+        "rows": [
+          {
+            "Modelo": "Qwen3-TTS 0.6B e 1.7B",
+            "Uso": "Fala, clonagem, criação de voz",
+            "Licença": "Apache-2.0"
+          },
+          {
+            "Modelo": "Kokoro 82M",
+            "Uso": "Vozes rápidas em inglês",
+            "Licença": "Apache-2.0"
+          },
+          {
+            "Modelo": "Chatterbox Turbo",
+            "Uso": "Clonagem em inglês",
+            "Licença": "MIT"
+          },
+          {
+            "Modelo": "OmniVoice",
+            "Uso": "Mais de 600 idiomas, clonagem",
+            "Licença": "CC BY-NC 4.0 (não comercial)"
+          },
+          {
+            "Modelo": "Irodori-TTS v4.1 Small",
+            "Uso": "Fala natural em japonês",
+            "Licença": "MIT (autor: sem imitação nem deepfakes)"
+          },
+          {
+            "Modelo": "VibeVoice 1.5B",
+            "Uso": "Diálogos longos",
+            "Licença": "MIT (Microsoft: pesquisa, sem imitação)"
+          },
+          {
+            "Modelo": "Qwen3-ASR 0.6B",
+            "Uso": "Transcrição, ditado",
+            "Licença": "Apache-2.0"
+          },
+          {
+            "Modelo": "Whisper large-v3 turbo",
+            "Uso": "Outros idiomas, fala para inglês",
+            "Licença": "MIT"
+          },
+          {
+            "Modelo": "Sortformer",
+            "Uso": "Turnos de fala (alternativa)",
+            "Licença": "NVIDIA Open Model License"
+          },
+          {
+            "Modelo": "ACE Music V1 Flash",
+            "Uso": "Modelo de música opcional",
+            "Licença": "Community License e política de uso aceitável"
+          },
+          {
+            "Modelo": "VOICEVOX / AivisSpeech",
+            "Uso": "Vozes de personagens japoneses",
+            "Licença": "Termos de cada personagem"
+          }
+        ],
+        "note": "Fonte: a tabela de modelos do [README](https://github.com/hehehai/AudioSmith). O README diz que o app pede que você aceite a licença do OmniVoice antes de baixá-lo e pede que você revise antes a licença e a política de uso aceitável do ACE Music."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "Configurar o AudioSmith",
+        "content": [
+          "**A configuração é uma instalação de arrastar e soltar seguida do download de modelos dentro do app.** Estes passos resumem o README; não os executamos."
+        ],
+        "numberedItems": [
+          "Confirme que o seu Mac tem Apple silicon (M1 ou posterior) e macOS 15 ou posterior.",
+          "Baixe o DMG na [página de download da ActNow](https://actnow.dev/download/audiosmith) ou em [GitHub Releases](https://github.com/hehehai/AudioSmith/releases).",
+          "Arraste o AudioSmith para Aplicativos e abra-o; o README diz que as versões são assinadas e notarizadas, então o macOS pede confirmação apenas uma vez.",
+          "Siga o assistente de configuração, que verifica o seu Mac e sugere um pacote de modelos; você pode pulá-lo e baixar os modelos depois em Ajustes → Modelos e rede.",
+          "Permita o acesso ao microfone para gravar e ditar e o acesso de acessibilidade para digitar o texto ditado em outros apps; o README diz que as permissões só são pedidas quando um recurso precisa delas."
+        ],
+        "note": "O README lista quatro pacotes: Fast (1.3 GB em inglês, 2.8 GB em chinês; qualquer Mac), Balanced (16 GB de RAM), Quality (24 GB) e Max (48 GB). Os números de velocidade foram medidos em um MacBook Air M4 com 24 GB; são medições do desenvolvedor, não nossas."
+      },
+      "control": {
+        "id": "limits",
+        "title": "Limites e pontos em aberto",
+        "content": [
+          "**O projeto é jovem e suas fontes não concordam sobre a maturidade dele.** O site do desenvolvedor indica a versão 0.5.4 como estável, enquanto o README ainda chama o projeto de beta e avisa de arestas; o GitHub Releases lista apenas pré-lançamentos. Trate-o como software em estágio inicial e faça seus próprios backups.",
+          "Estes são os pontos que verificaríamos antes de depender dele:"
+        ],
+        "items": [
+          "Apenas Apple silicon e macOS 15 ou posterior; nenhuma versão para Windows, Linux ou Mac Intel está listada.",
+          "A interface vem em inglês, chinês simplificado e japonês, segundo o README; nenhum outro idioma de interface é listado.",
+          "Os modelos de diálogo são avaliados apenas para chinês e inglês, e as vozes cobrem idiomas diferentes; teste primeiro o seu próprio idioma.",
+          "Segundo o README, a licença AGPL-3.0 exige oferecer o código-fonte de uma versão modificada aos usuários que a acessam por uma rede, por exemplo pela API local; alguns pesos de modelos são não comerciais.",
+          "A política de privacidade, os termos e a política de reembolso citam a ActionNow, LLC, mas não informam endereço nem país da empresa."
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "Preço e licença",
+        "content": [
+          "**O AudioSmith é gratuito, segundo o site do desenvolvedor, que diz “Free and open source (AGPL-3.0)”.** Nenhum preço em nenhuma moeda se aplica. A política de privacidade diz que o AudioSmith não exige código de licença.",
+          "O código é AGPL-3.0; as versões até a 0.4.0-beta.1 eram Apache-2.0. Se você executa uma versão modificada do AudioSmith para outras pessoas usarem por uma rede, o README diz que a AGPL exige que você ofereça a elas o código-fonte da sua versão. Os pesos dos modelos mantêm suas próprias licenças, listadas na tabela acima."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "AudioSmith e alternativas",
+        "content": [
+          "Estas quatro entradas do diretório também cobrem trabalho local com voz e fala, em formatos diferentes."
+        ],
+        "columns": [
+          "App",
+          "Formato",
+          "Preço e licença",
+          "Diferença principal"
+        ],
+        "rows": [
+          {
+            "App": "AudioSmith",
+            "Formato": "App para Mac",
+            "Preço e licença": "Grátis, AGPL-3.0",
+            "Diferença principal": "Dublagem, histórias e música; só Apple silicon"
+          },
+          {
+            "App": "[Voicebox](/pt/power-local-llm/voicebox-review)",
+            "Formato": "App de desktop",
+            "Preço e licença": "Grátis, MIT",
+            "Diferença principal": "Mac, Windows e Linux"
+          },
+          {
+            "App": "[VoiceStudio](/pt/power-local-llm/voicestudio-review)",
+            "Formato": "App de desktop, CLI",
+            "Preço e licença": "Grátis + Pro pago, AGPL-3.0",
+            "Diferença principal": "Mac, Windows e Linux"
+          },
+          {
+            "App": "[MLX-Audio](/pt/power-local-llm/mlx-audio-review)",
+            "Formato": "Biblioteca e CLI",
+            "Preço e licença": "Grátis, MIT",
+            "Diferença principal": "Kit para desenvolvedores, sem app"
+          },
+          {
+            "App": "[Univocal](/pt/power-local-llm/univocal-review)",
+            "Formato": "App para Mac",
+            "Preço e licença": "Pago, proprietário",
+            "Diferença principal": "Apenas leitura em voz alta e ditado"
+          }
+        ],
+        "note": "Os detalhes das outras ferramentas vêm das nossas entradas do diretório e podem mudar; confira cada projeto."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "Perguntas frequentes",
+        "faqs": [
+          {
+            "q": "O AudioSmith funciona offline?",
+            "a": "O README diz que, depois que os modelos são baixados, o app funciona offline e o motor nunca se conecta à rede. Downloads de modelos, links que você cola, a verificação diária de atualizações e provedores em nuvem opcionais de redação ou tradução usam a rede. Não testamos o uso offline."
+          },
+          {
+            "q": "Preciso de permissão para clonar uma voz?",
+            "a": "Sim: clonar a voz de uma pessoa exige o consentimento dela. Isto não é aconselhamento jurídico, e as regras variam conforme o país. Segundo o README, a clonagem rápida usa uma declaração de consentimento gravada para marcar uma voz como sua, e o áudio gerado leva uma marca-d’água ativada por padrão."
+          },
+          {
+            "q": "De que Mac o AudioSmith precisa?",
+            "a": "macOS 15 ou posterior em Apple silicon (M1 ou posterior). Segundo o README, 8 GB de RAM executam o pacote Fast, 16 GB são recomendados e 24 GB executam o pacote Quality. Macs Intel, Windows e Linux não estão listados."
+          },
+          {
+            "q": "Posso usar as vozes geradas comercialmente?",
+            "a": "Depende do modelo. O app é AGPL-3.0, mas os pesos dos modelos mantêm suas próprias licenças: o OmniVoice é CC BY-NC 4.0, que é não comercial, e alguns autores de modelos pedem que ninguém seja imitado. Leia a licença de cada modelo antes de qualquer uso comercial; isto não é aconselhamento jurídico."
+          },
+          {
+            "q": "Quais idiomas o AudioSmith suporta?",
+            "a": "Depende do modelo. Segundo o README, o Qwen3-ASR transcreve 30 idiomas, o OmniVoice cobre mais de 600 idiomas e os modelos de diálogo são avaliados apenas para chinês e inglês. A interface do app vem em inglês, chinês simplificado e japonês, não em português."
+          },
+          {
+            "q": "O AudioSmith ainda recebe manutenção?",
+            "a": "O registro de alterações do desenvolvedor indica a versão 0.5.4 de 20 de dezembro de 2026, e o último push do repositório é do mesmo dia, então nenhum aviso de projeto parado se aplica. O README ainda chama o projeto de beta, então espere mudanças entre as versões."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "Veredito",
+        "content": [
+          "O AudioSmith vale um teste se você tem um Mac com Apple silicon e quer um único app local para texto para voz, clonagem de voz, dublagem e transcrição, e aceita que ele é jovem: o site do desenvolvedor diz que a versão 0.5.4 é estável, enquanto o README ainda diz beta. O desenvolvedor diz que tudo roda no seu Mac; trate isso como declaração dele, não como algo que testamos, e confira as licenças dos modelos, porque uma delas é não comercial.",
+          "Clone apenas vozes para as quais você tem consentimento. Se precisa de Windows ou Linux, compare o [Voicebox](/pt/power-local-llm/voicebox-review) ou o [VoiceStudio](/pt/power-local-llm/voicestudio-review); para um kit de desenvolvedor no Mac, veja o [MLX-Audio](/pt/power-local-llm/mlx-audio-review)."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "Fontes",
+        "items": [
+          "[AudioSmith em actnow.dev](https://actnow.dev/audiosmith) — página do produto, versão, preço, licença.",
+          "[Registro de alterações do AudioSmith](https://actnow.dev/audiosmith/changelog) — versão 0.5.4 e sua data.",
+          "[AudioSmith no GitHub](https://github.com/hehehai/AudioSmith) — README, tabela de modelos, seção de privacidade, licença.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — arquivos de instalação e status de pré-lançamento.",
+          "[Página de download da ActNow](https://actnow.dev/download/audiosmith) — download e exigência de conta.",
+          "[Política de privacidade da ActNow](https://actnow.dev/legal/privacy) — tratamento de dados, verificações de atualização, última atualização em 18 de dezembro de 2026.",
+          "[Termos de serviço da ActNow](https://actnow.dev/legal/terms) — nome da empresa, apps de código aberto.",
+          "[Política de reembolso da ActNow](https://actnow.dev/legal/refunds) — nome da empresa nos pagamentos."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "Leitura relacionada",
+        "items": [
+          "[Análise do Voicebox](/pt/power-local-llm/voicebox-review) — um estúdio de voz local para clonagem, ditado e agentes.",
+          "[Análise do VoiceStudio](/pt/power-local-llm/voicestudio-review) — um estúdio local para clonagem, dublagem e transcrição.",
+          "[Análise do MLX-Audio](/pt/power-local-llm/mlx-audio-review) — modelos de voz para Apple silicon via MLX.",
+          "[Análise do Univocal](/pt/power-local-llm/univocal-review) — um app para Mac de leitura em voz alta e ditado.",
+          "[O diretório completo de software de LLM local](/pt/directory) — mais ferramentas de IA local."
+        ]
+      }
+    }
+  },
+  "ar": {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/audiosmith-review-hero-ar.webp",
+    "title": "مراجعة AudioSmith: استوديو صوتي مجاني لنظام Mac لتحويل النص إلى كلام واستنساخ الصوت والدبلجة",
+    "seoTitle": "مراجعة AudioSmith: استوديو صوتي محلي لنظام Mac",
+    "intro": "AudioSmith استوديو صوتي مجاني ومفتوح المصدر لأجهزة Mac بمعالج Apple silicon، من المطوّر ActNow. بحسب المطوّر، تعمل نماذجه لتحويل النص إلى كلام واستنساخ الصوت والدبلجة والتفريغ النصي والموسيقى على جهاز Mac الخاص بك. تعرض هذه المراجعة ما يفعله وما يحتاجه وتراخيص نماذجه وما تقوله بيانات الخصوصية فيه وما يجب معرفته عن استنساخ الصوت. لم تختبره PromptQuorum عمليًا.",
+    "metaDescription": "مراجعة AudioSmith: استوديو صوتي مجاني ومفتوح المصدر لنظام Mac لتحويل النص إلى كلام واستنساخ الصوت والدبلجة والموسيقى. قرأنا النماذج والتراخيص والقيود دون اختبار.",
+    "twitterDescription": "مراجعة AudioSmith: استوديو صوتي مجاني ومفتوح المصدر لنظام Mac يشغّل، بحسب مطوّره، نماذج الكلام والاستنساخ والدبلجة والموسيقى على جهازك. قرأنا الوثائق دون اختبار عملي.",
+    "audience": "صانعو البودكاست ومؤلفو الكتب الصوتية ومنتجو الفيديو والمطورون الذين يملكون جهاز Mac بمعالج Apple silicon ويريدون تحويل النص إلى كلام واستنساخ الصوت والدبلجة بما يعمل، بحسب المطوّر، على حاسوبهم الخاص.",
+    "readTime": "8 دقائق للقراءة",
+    "educationalLevel": "Beginner",
+    "affiliateDisclosure": false,
+    "primaryTerm": "AudioSmith review",
+    "targetKeywords": [
+      "مراجعة audiosmith",
+      "audiosmith mac",
+      "تحويل النص إلى كلام محليا mac",
+      "استنساخ الصوت mac دون إنترنت",
+      "دبلجة بالذكاء الاصطناعي mac محلية",
+      "استوديو صوتي مفتوح المصدر"
+    ],
+    "current_hardware_mentioned": [
+      "Mac"
+    ],
+    "leadAnswerBlock": "**AudioSmith استوديو صوتي مجاني ومفتوح المصدر لنظام Mac، يولّد الكلام ويستنسخ الأصوات ويصمّمها ويدبلج الفيديو ويفرّغ الصوت نصًا ويولّد الموسيقى، بحسب مطوّره ActNow، بنماذج تعمل على جهاز Mac الخاص بك بمعالج Apple silicon.** تغطي هذه المراجعة الإصدار 0.5.4 الذي حدّثه المطوّر آخر مرة في 20 ديسمبر 2026، وتستند إلى موقع المطوّر وملف README وسجل التغييرات، لا إلى اختبار عملي. استنساخ صوت شخص ما يتطلب موافقته.",
+    "quickAnswerTop": {
+      "ar": {
+        "question": "هل AudioSmith تطبيق ذكاء اصطناعي محلي؟",
+        "answer": "بحسب المطوّر، نعم: يقول ملف README إن الكلام يُولَّد ويُعرَّف على جهاز Mac الخاص بك، وإن التطبيق يعمل دون إنترنت بعد تنزيل النماذج، مع أن تنزيل النماذج وفحص التحديثات ومزوّدي الخدمات السحابية الاختياريين تستخدم الشبكة. لم نختبر ذلك ولم نلتقط حركة الشبكة.",
+        "bullets": [
+          "يحتاج إلى macOS 15 أو أحدث على جهاز Mac بمعالج Apple silicon (M1 أو أحدث)؛ ويذكر المطوّر ذاكرة 8 GB لأخف حزمة نماذج و24 GB لحزمة Quality.",
+          "التطبيق مجاني ومفتوح المصدر بترخيص AGPL-3.0؛ وبعض أوزان النماذج لها تراخيص خاصة بها، أحدها غير تجاري.",
+          "صدر الإصدار 0.5.4 في 20 ديسمبر 2026."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "إجابة سريعة",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "الحصول على AudioSmith",
+        "anchor": "get-it"
+      },
+      {
+        "label": "نظرة سريعة",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "ما هو AudioSmith",
+        "anchor": "what-is-audiosmith"
+      },
+      {
+        "label": "النماذج المحلية وبياناتك",
+        "anchor": "privacy"
+      },
+      {
+        "label": "استنساخ الصوت والموافقة",
+        "anchor": "voice-cloning-consent"
+      },
+      {
+        "label": "النماذج وتراخيصها",
+        "anchor": "models-licences"
+      },
+      {
+        "label": "الإعداد",
+        "anchor": "setup"
+      },
+      {
+        "label": "الحدود والنقاط المفتوحة",
+        "anchor": "limits"
+      },
+      {
+        "label": "السعر والترخيص",
+        "anchor": "pricing"
+      },
+      {
+        "label": "البدائل",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "الأسئلة الشائعة",
+        "anchor": "faq"
+      },
+      {
+        "label": "الخلاصة",
+        "anchor": "verdict"
+      },
+      {
+        "label": "المصادر",
+        "anchor": "sources"
+      },
+      {
+        "label": "قراءات ذات صلة",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "النقاط الرئيسية",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "AudioSmith تطبيق Mac مجاني ومفتوح المصدر يولّد الكلام ويستنسخ الأصوات ويصمّمها ويدبلج الفيديو ويفرّغ الصوت نصًا ويولّد الموسيقى بنماذج يقول المطوّر إنها تعمل على جهاز Mac الخاص بك بمعالج Apple silicon."
+          },
+          {
+            "type": "plain-terms",
+            "text": "تنزّل التطبيق وحزمة نماذج مرة واحدة؛ ثم، بحسب المطوّر، يمكنك كتابة نص أو إسقاط فيديو أو تسجيل صوت والحصول على الصوت دون حساب ودون خدمة سحابية."
+          }
+        ],
+        "items": [
+          "المسار المحلي: يقول المطوّر إن جميع النماذج تعمل على معالج الرسوميات في جهاز Mac عبر MLX وتعمل دون إنترنت بعد تنزيلها؛ لم نتحقق من ذلك.",
+          "الخصوصية: تقول سياسة الخصوصية لدى المطوّر إن التطبيقات لا تجمع بيانات استخدام ولا تقارير أعطال ولا معرّفات؛ لم نتحقق من ذلك. وبحسب README فإن مزوّدي الترجمة أو الكتابة السحابيين الاختياريين وميزة المكالمات الهاتفية اختيارية ولا تُفعَّل إلا بإعدادك.",
+          "استنساخ الصوت يتطلب موافقة صاحب الصوت (هذه ليست استشارة قانونية).",
+          "النماذج: معظم الأوزان المذكورة بترخيص Apache-2.0 أو MIT، لكن OmniVoice بترخيص CC BY-NC 4.0 (غير تجاري) وتضيف نماذج أخرى شروط استخدام.",
+          "الشيفرة والسعر: AGPL-3.0 ومجاني بحسب موقع المطوّر؛ لأجهزة Mac بمعالج Apple silicon وmacOS 15 أو أحدث فقط.",
+          "الصيانة: الإصدار 0.5.4 بتاريخ 20 ديسمبر 2026؛ ما زال README يصف المشروع بأنه تجريبي، فتوقّع تغييرات."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "الحصول على AudioSmith",
+        "content": [
+          "**تنزّل AudioSmith كتطبيق Mac من موقع المطوّر أو من GitHub، وتُنزَّل نماذج الذكاء الاصطناعي بشكل منفصل داخل التطبيق.**"
+        ],
+        "columns": [
+          "العنصر",
+          "الرابط"
+        ],
+        "rows": [
+          {
+            "العنصر": "الموقع",
+            "الرابط": "[actnow.dev/audiosmith](https://actnow.dev/audiosmith)"
+          },
+          {
+            "العنصر": "التنزيل",
+            "الرابط": "[صفحة تنزيل ActNow](https://actnow.dev/download/audiosmith)"
+          },
+          {
+            "العنصر": "الشيفرة المصدرية",
+            "الرابط": "[GitHub](https://github.com/hehehai/AudioSmith)"
+          },
+          {
+            "العنصر": "سجل التغييرات",
+            "الرابط": "[سجل تغييرات AudioSmith](https://actnow.dev/audiosmith/changelog)"
+          },
+          {
+            "العنصر": "سياسة الخصوصية",
+            "الرابط": "[سياسة خصوصية ActNow](https://actnow.dev/legal/privacy)"
+          }
+        ],
+        "note": "تطلب صفحة تنزيل ActNow حساب ActNow مجانيًا. يقول README إن ملف التثبيت (DMG) متاح أيضًا بلا حساب من [GitHub Releases](https://github.com/hehehai/AudioSmith/releases)؛ والإصدارات المدرجة هناك موسومة كإصدارات تمهيدية وأحدثها 0.5.0-beta.7، بينما يذكر موقع المطوّر الإصدار 0.5.4 بوصفه الإصدار المستقر. ويقول README إن الإصدارات موقّعة بمعرّف مطوّر (Developer ID) ومصدّق عليها من Apple. المتطلبات التي يذكرها المطوّر: macOS 15 أو أحدث على Apple silicon (M1 أو أحدث)، وذاكرة 8 GB لحزمة Fast و16 GB موصى بها و24 GB لحزمة Quality، ومساحة قرص من 1.3 إلى 17 GB للنماذج."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "نظرة سريعة",
+        "columns": [
+          "السمة",
+          "AudioSmith"
+        ],
+        "rows": [
+          {
+            "السمة": "الإصدار",
+            "AudioSmith": "0.5.4، 20 ديسمبر 2026 (موقع المطوّر)"
+          },
+          {
+            "السمة": "آخر تحديث من المصدر",
+            "AudioSmith": "20 ديسمبر 2026"
+          },
+          {
+            "السمة": "النوع",
+            "AudioSmith": "تطبيق Mac أصلي"
+          },
+          {
+            "السمة": "التشغيل",
+            "AudioSmith": "محليًا على Apple silicon (MLX)"
+          },
+          {
+            "السمة": "استنساخ الصوت",
+            "AudioSmith": "نعم، بحسب README"
+          },
+          {
+            "السمة": "واجهة API محلية وMCP",
+            "AudioSmith": "نعم، على الجهاز، بحسب README"
+          },
+          {
+            "السمة": "المنصة",
+            "AudioSmith": "macOS 15+ وApple silicon"
+          },
+          {
+            "السمة": "الترخيص",
+            "AudioSmith": "AGPL-3.0"
+          },
+          {
+            "السمة": "السعر",
+            "AudioSmith": "مجاني"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-audiosmith",
+        "title": "ما هو AudioSmith",
+        "content": [
+          "**AudioSmith استوديو صوتي لسطح المكتب يجمع عدة مهام صوتية في تطبيق واحد، مع واجهة API محلية للنصوص البرمجية ووكلاء الذكاء الاصطناعي.** المطوّر هو ActNow، وتذكر شروطه الشركة ActionNow, LLC بوصفها الشركة التي تقف وراءه. بحسب README وموقع المطوّر، يوفّر:"
+        ],
+        "items": [
+          "تحويل النص إلى كلام مع وسوم للتوقفات والسرعة والنطق، وتصدير بصيغة WAV أو M4A (تتطلب MP3 وFLAC وOpus برنامج ffmpeg).",
+          "استنساخ الصوت من تسجيل قصير، وتصميم صوت من وصف نصي بالإنجليزية أو الصينية.",
+          "قصص بعدة شخصيات وكتب صوتية من ملفات EPUB أو TXT أو Markdown أو DOCX بتصدير M4B.",
+          "دبلجة فيديو إلى لغة أخرى بأصوات مستنسخة مع محرر خط زمني وتصدير MP4.",
+          "تفريغ نصي مع تمييز المتحدثين، وإملاء في أي تطبيق بالاختصار ⌘⇧Space، ومعزِل للأصوات يفصل الأصوات عن الموسيقى.",
+          "توليد موسيقى من أغانٍ بأصوات ومقطوعات آلية عبر ACE-Step 1.5، مع نموذج اختياري هو ACE Music V1 Flash.",
+          "خادم MCP محلي بـ 58 أداة وواجهة API متوافقة مع OpenAI على العنوان 127.0.0.1 والمنفذ 3901 للنصوص البرمجية ووكلاء الذكاء الاصطناعي."
+        ]
+      },
+      "localCloud": {
+        "id": "privacy",
+        "title": "النماذج المحلية وبياناتك",
+        "content": [
+          "**يقول المطوّر إن الكلام يُولَّد ويُعرَّف على جهاز Mac الخاص بك وإن المحرك لا يتصل بالشبكة أبدًا.** ويضيف [README](https://github.com/hehehai/AudioSmith) أن التطبيق لا يحتاج إلى حساب ويعمل دون إنترنت بعد تنزيل النماذج، وتقول [سياسة خصوصية ActNow](https://actnow.dev/legal/privacy) (آخر تحديث في 18 ديسمبر 2026) إن التطبيقات تُبقي الأصوات والتسجيلات والنتائج على جهاز Mac ولا تجمع بيانات استخدام ولا تقارير أعطال ولا معرّفات. لم نختبر هذه الأقوال ولم نلتقط حركة الشبكة.",
+          "**بحسب README، يستخدم التطبيق الشبكة مع ذلك في أمور قليلة.** وهي تنزيل النماذج من Hugging Face أو من مرآة له، وتنزيل ffmpeg وyt-dlp عندما تنزّلهما، ومقاطع الفيديو من الروابط التي تلصقها، وفحص يومي للتحديثات لدى actnow.dev، والملاحظات التي تختار إرسالها، ومزوّد كتابة أو ترجمة سحابي فقط إذا أعددته. ويقيّد إعداد واحد المساعدة في الكتابة والترجمة بالنماذج المحلية. أما ميزة Calls، وهي وكيل هاتفي بالذكاء الاصطناعي، فتحتاج إلى حساب Twilio خاص بك وتبقى متوقفة حتى تُعدّها.",
+          "يقول README إن واجهة API المحلية تستمع على 127.0.0.1 ما لم تشاركها على شبكتك برمز PIN. وتقول سياسة الخصوصية إن فحوص التحديث تُحسب دون ربطها بك، باستخدام تجزئة بمفتاح لعنوان IP. والتنزيل من موقع ActNow يتضمن حسابًا ومعالجة بيانات خاصة بالموقع، موصوفة في السياسة نفسها."
+        ]
+      },
+      "cloning": {
+        "id": "voice-cloning-consent",
+        "title": "استنساخ الصوت والموافقة",
+        "content": [
+          "**استنساخ صوت شخص ما يتطلب موافقته.** هذه ملاحظة بسيطة وليست استشارة قانونية؛ والقواعد تختلف من بلد إلى آخر، فتحقق مما ينطبق عليك قبل أن تستنسخ صوتًا أو تنشره.",
+          "بحسب README، يطلب الاستنساخ السريع تسجيلًا، وبيان موافقة مسجَّل يعلّم الصوت بأنه صوتك؛ ويُقيَّم كل مقطع مرجعي ويُنظَّف، ويحمل الصوت المولَّد علامة مائية AudioSeal مفعّلة افتراضيًا ويمكن إيقافها من الإعدادات ← الخصوصية. ويقول README أيضًا إن العلامة المائية لا تصمد أمام تمديد زمني يتجاوز نحو 5٪، وإن ميزة Calls تعلن دائمًا أنها ذكاء اصطناعي ولا تستخدم إلا أصواتًا مصمَّمة أو مستنسخة بموافقة. ويضيف بعض مؤلفي النماذج شروطًا خاصة بهم، مثل منع انتحال الهوية أو صنع المحتوى المزيَّف (انظر جدول النماذج). لم نختبر هذه الضوابط."
+        ]
+      },
+      "models": {
+        "id": "models-licences",
+        "title": "النماذج وتراخيصها",
+        "content": [
+          "**تحتفظ أوزان النماذج بتراخيصها الخاصة، المنفصلة عن ترخيص AGPL-3.0 للتطبيق.** يسرد README النماذج التالية؛ راجع صفحة كل نموذج قبل أي استخدام تجاري."
+        ],
+        "columns": [
+          "النموذج",
+          "الاستخدام",
+          "الترخيص"
+        ],
+        "rows": [
+          {
+            "النموذج": "Qwen3-TTS 0.6B و1.7B",
+            "الاستخدام": "الكلام والاستنساخ وتصميم الصوت",
+            "الترخيص": "Apache-2.0"
+          },
+          {
+            "النموذج": "Kokoro 82M",
+            "الاستخدام": "أصوات إنجليزية سريعة",
+            "الترخيص": "Apache-2.0"
+          },
+          {
+            "النموذج": "Chatterbox Turbo",
+            "الاستخدام": "استنساخ بالإنجليزية",
+            "الترخيص": "MIT"
+          },
+          {
+            "النموذج": "OmniVoice",
+            "الاستخدام": "أكثر من 600 لغة، استنساخ",
+            "الترخيص": "CC BY-NC 4.0 (غير تجاري)"
+          },
+          {
+            "النموذج": "Irodori-TTS v4.1 Small",
+            "الاستخدام": "كلام ياباني طبيعي",
+            "الترخيص": "MIT (المؤلف: لا انتحال ولا تزييف)"
+          },
+          {
+            "النموذج": "VibeVoice 1.5B",
+            "الاستخدام": "حوارات طويلة",
+            "الترخيص": "MIT (Microsoft: للبحث، لا انتحال)"
+          },
+          {
+            "النموذج": "Qwen3-ASR 0.6B",
+            "الاستخدام": "تفريغ نصي وإملاء",
+            "الترخيص": "Apache-2.0"
+          },
+          {
+            "النموذج": "Whisper large-v3 turbo",
+            "الاستخدام": "لغات أخرى وترجمة الكلام للإنجليزية",
+            "الترخيص": "MIT"
+          },
+          {
+            "النموذج": "Sortformer",
+            "الاستخدام": "تبدّل المتحدثين (بديل)",
+            "الترخيص": "NVIDIA Open Model License"
+          },
+          {
+            "النموذج": "ACE Music V1 Flash",
+            "الاستخدام": "نموذج موسيقى اختياري",
+            "الترخيص": "Community License مع سياسة استخدام مقبول"
+          },
+          {
+            "النموذج": "VOICEVOX / AivisSpeech",
+            "الاستخدام": "أصوات شخصيات يابانية",
+            "الترخيص": "شروط كل شخصية"
+          }
+        ],
+        "note": "المصدر: جدول النماذج في [README](https://github.com/hehehai/AudioSmith). يقول README إن التطبيق يطلب منك قبول ترخيص OmniVoice قبل تنزيله، ويطلب منك مراجعة ترخيص ACE Music وسياسة الاستخدام المقبول أولًا."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "إعداد AudioSmith",
+        "content": [
+          "**الإعداد تثبيت بالسحب والإفلات يليه تنزيل النماذج داخل التطبيق.** تلخّص هذه الخطوات ملف README؛ ولم ننفّذها."
+        ],
+        "numberedItems": [
+          "تأكد من أن جهاز Mac يعمل بمعالج Apple silicon (M1 أو أحدث) وmacOS 15 أو أحدث.",
+          "نزّل ملف DMG من [صفحة تنزيل ActNow](https://actnow.dev/download/audiosmith) أو من [GitHub Releases](https://github.com/hehehai/AudioSmith/releases).",
+          "اسحب AudioSmith إلى مجلد التطبيقات وافتحه؛ يقول README إن الإصدارات موقّعة ومصدّق عليها، لذا يطلب macOS التأكيد مرة واحدة فقط.",
+          "اتبع معالج الإعداد الذي يفحص جهازك ويقترح حزمة نماذج؛ ويمكنك تخطيه وتنزيل النماذج لاحقًا من الإعدادات ← النماذج والشبكة.",
+          "اسمح بالوصول إلى الميكروفون للتسجيل والإملاء، وبالوصول عبر إمكانية الوصول لكتابة النص المُملى في تطبيقات أخرى؛ يقول README إن الأذونات لا تُطلب إلا عندما تحتاجها ميزة ما."
+        ],
+        "note": "يسرد README أربع حزم: Fast (1.3 GB بالإنجليزية و2.8 GB بالصينية؛ أي جهاز Mac) وBalanced (ذاكرة 16 GB) وQuality (24 GB) وMax (48 GB). قيست أرقام السرعة فيه على MacBook Air M4 بذاكرة 24 GB؛ وهي قياسات المطوّر وليست قياساتنا."
+      },
+      "control": {
+        "id": "limits",
+        "title": "الحدود والنقاط المفتوحة",
+        "content": [
+          "**المشروع حديث، ومصادره لا تتفق على مدى نضجه.** يذكر موقع المطوّر الإصدار 0.5.4 مستقرًا، بينما ما زال README يصف المشروع بأنه تجريبي ويتوقع بعض العيوب؛ ولا يسرد GitHub Releases سوى إصدارات تمهيدية. تعامل معه كبرنامج في مرحلة مبكرة واحتفظ بنسخك الاحتياطية.",
+          "هذه النقاط ننصح بالتحقق منها قبل الاعتماد عليه:"
+        ],
+        "items": [
+          "Apple silicon وmacOS 15 أو أحدث فقط؛ ولا يُذكر إصدار لـ Windows أو Linux أو أجهزة Mac بمعالج Intel.",
+          "تتوفر الواجهة بالإنجليزية والصينية المبسّطة واليابانية بحسب README، ولا تُذكر لغات واجهة أخرى.",
+          "نماذج الحوار مقيَّمة للصينية والإنجليزية فقط، وتغطي الأصوات لغات مختلفة، فاختبر لغتك أولًا.",
+          "وفق README، يشترط ترخيص AGPL-3.0 عرض الشيفرة المصدرية لنسخة معدَّلة على المستخدمين الذين يصلون إليها عبر شبكة، كما عبر واجهة API المحلية؛ وبعض أوزان النماذج غير تجارية.",
+          "تذكر سياسة الخصوصية والشروط وسياسة الاسترداد الشركة ActionNow, LLC لكنها لا تعطي عنوان الشركة ولا بلدها."
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "السعر والترخيص",
+        "content": [
+          "**AudioSmith مجاني بحسب موقع المطوّر الذي يذكر «Free and open source (AGPL-3.0)».** ولا ينطبق أي سعر بأي عملة. وتقول سياسة الخصوصية إن AudioSmith لا يحتاج إلى رمز ترخيص.",
+          "الشيفرة بترخيص AGPL-3.0؛ وكانت الإصدارات حتى 0.4.0-beta.1 بترخيص Apache-2.0. وإذا شغّلت نسخة معدَّلة من AudioSmith ليستخدمها آخرون عبر شبكة، يقول README إن AGPL تلزمك بعرض الشيفرة المصدرية لنسختك عليهم. وتحتفظ أوزان النماذج بتراخيصها الخاصة، المذكورة في الجدول أعلاه."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "AudioSmith مقابل البدائل",
+        "content": [
+          "تغطي هذه الإدخالات الأربعة في الدليل أيضًا العمل الصوتي المحلي، بأشكال مختلفة."
+        ],
+        "columns": [
+          "التطبيق",
+          "الشكل",
+          "السعر والترخيص",
+          "الفرق الرئيسي"
+        ],
+        "rows": [
+          {
+            "التطبيق": "AudioSmith",
+            "الشكل": "تطبيق Mac",
+            "السعر والترخيص": "مجاني، AGPL-3.0",
+            "الفرق الرئيسي": "دبلجة وقصص وموسيقى؛ Apple silicon فقط"
+          },
+          {
+            "التطبيق": "[Voicebox](/ar/power-local-llm/voicebox-review)",
+            "الشكل": "تطبيق سطح مكتب",
+            "السعر والترخيص": "مجاني، MIT",
+            "الفرق الرئيسي": "Mac وWindows وLinux"
+          },
+          {
+            "التطبيق": "[VoiceStudio](/ar/power-local-llm/voicestudio-review)",
+            "الشكل": "تطبيق سطح مكتب وCLI",
+            "السعر والترخيص": "مجاني + نسخة Pro مدفوعة، AGPL-3.0",
+            "الفرق الرئيسي": "Mac وWindows وLinux"
+          },
+          {
+            "التطبيق": "[MLX-Audio](/ar/power-local-llm/mlx-audio-review)",
+            "الشكل": "مكتبة وCLI",
+            "السعر والترخيص": "مجاني، MIT",
+            "الفرق الرئيسي": "أدوات للمطورين، بلا تطبيق"
+          },
+          {
+            "التطبيق": "[Univocal](/ar/power-local-llm/univocal-review)",
+            "الشكل": "تطبيق Mac",
+            "السعر والترخيص": "مدفوع، مغلق المصدر",
+            "الفرق الرئيسي": "القراءة بصوت عالٍ والإملاء فقط"
+          }
+        ],
+        "note": "تفاصيل الأدوات الأخرى مأخوذة من إدخالات دليلنا وقد تتغير؛ تحقق من كل مشروع."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "الأسئلة الشائعة",
+        "faqs": [
+          {
+            "q": "هل يعمل AudioSmith دون إنترنت؟",
+            "a": "يقول README إن التطبيق يعمل دون إنترنت بعد تنزيل النماذج وإن المحرك لا يتصل بالشبكة أبدًا. أما تنزيل النماذج والروابط التي تلصقها وفحص التحديثات اليومي ومزوّدو الكتابة أو الترجمة السحابيون الاختياريون فتستخدم الشبكة. لم نختبر الاستخدام دون إنترنت."
+          },
+          {
+            "q": "هل أحتاج إلى إذن لاستنساخ صوت؟",
+            "a": "نعم: استنساخ صوت شخص ما يتطلب موافقته. وهذه ليست استشارة قانونية، والقواعد تختلف من بلد إلى آخر. بحسب README، يستخدم الاستنساخ السريع بيان موافقة مسجَّلًا لتعليم الصوت بأنه صوتك، ويحمل الصوت المولَّد علامة مائية مفعّلة افتراضيًا."
+          },
+          {
+            "q": "أي جهاز Mac يحتاجه AudioSmith؟",
+            "a": "macOS 15 أو أحدث على Apple silicon (M1 أو أحدث). بحسب README، تشغّل ذاكرة 8 GB حزمة Fast، ويوصى بـ 16 GB، وتشغّل 24 GB حزمة Quality. ولا تُذكر أجهزة Mac بمعالج Intel ولا Windows ولا Linux."
+          },
+          {
+            "q": "هل يمكنني استخدام الأصوات المولَّدة تجاريًا؟",
+            "a": "يعتمد ذلك على النموذج. التطبيق بترخيص AGPL-3.0، لكن أوزان النماذج تحتفظ بتراخيصها: OmniVoice بترخيص CC BY-NC 4.0 وهو غير تجاري، ويطلب بعض مؤلفي النماذج عدم انتحال شخصية أحد. اقرأ ترخيص كل نموذج قبل الاستخدام التجاري؛ وهذه ليست استشارة قانونية."
+          },
+          {
+            "q": "ما اللغات التي يدعمها AudioSmith؟",
+            "a": "يعتمد ذلك على النموذج. بحسب README، يفرّغ Qwen3-ASR نصوصًا بـ 30 لغة، ويغطي OmniVoice أكثر من 600 لغة، وتُقيَّم نماذج الحوار للصينية والإنجليزية فقط. وواجهة التطبيق بالإنجليزية والصينية المبسّطة واليابانية، وليست بالعربية."
+          },
+          {
+            "q": "هل ما زال AudioSmith يُصان؟",
+            "a": "يذكر سجل تغييرات المطوّر الإصدار 0.5.4 بتاريخ 20 ديسمبر 2026، وآخر دفعة (push) في المستودع في اليوم نفسه، فلا ينطبق تحذير المشروع المتوقف. ما زال README يصف المشروع بأنه تجريبي، فتوقّع تغييرات بين الإصدارات."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "الخلاصة",
+        "content": [
+          "يستحق AudioSmith التجربة إذا كان لديك جهاز Mac بمعالج Apple silicon وتريد تطبيقًا محليًا واحدًا لتحويل النص إلى كلام واستنساخ الصوت والدبلجة والتفريغ النصي، وتقبل أنه مشروع حديث: يذكر موقع المطوّر أن الإصدار 0.5.4 مستقر بينما ما زال README يقول تجريبي. ويقول المطوّر إن كل شيء يعمل على جهازك؛ تعامل مع ذلك على أنه قوله هو لا أمرًا اختبرناه، وراجع تراخيص النماذج لأن أحدها غير تجاري.",
+          "استنسخ فقط الأصوات التي لديك موافقة عليها. وإذا كنت تحتاج إلى Windows أو Linux فقارن بين [Voicebox](/ar/power-local-llm/voicebox-review) و[VoiceStudio](/ar/power-local-llm/voicestudio-review)؛ وللحصول على أدوات للمطورين على Mac راجع [MLX-Audio](/ar/power-local-llm/mlx-audio-review)."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "المصادر",
+        "items": [
+          "[AudioSmith على actnow.dev](https://actnow.dev/audiosmith) — صفحة المنتج والإصدار والسعر والترخيص.",
+          "[سجل تغييرات AudioSmith](https://actnow.dev/audiosmith/changelog) — الإصدار 0.5.4 وتاريخه.",
+          "[AudioSmith على GitHub](https://github.com/hehehai/AudioSmith) — README وجدول النماذج وقسم الخصوصية والترخيص.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — ملفات التثبيت وحالة الإصدار التمهيدي.",
+          "[صفحة تنزيل ActNow](https://actnow.dev/download/audiosmith) — التنزيل وشرط الحساب.",
+          "[سياسة خصوصية ActNow](https://actnow.dev/legal/privacy) — معالجة البيانات وفحوص التحديث، آخر تحديث في 18 ديسمبر 2026.",
+          "[شروط خدمة ActNow](https://actnow.dev/legal/terms) — اسم الشركة والتطبيقات مفتوحة المصدر.",
+          "[سياسة الاسترداد لدى ActNow](https://actnow.dev/legal/refunds) — اسم الشركة في المدفوعات."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "قراءات ذات صلة",
+        "items": [
+          "[مراجعة Voicebox](/ar/power-local-llm/voicebox-review) — استوديو صوتي محلي للاستنساخ والإملاء والوكلاء.",
+          "[مراجعة VoiceStudio](/ar/power-local-llm/voicestudio-review) — استوديو محلي للاستنساخ والدبلجة والتفريغ النصي.",
+          "[مراجعة MLX-Audio](/ar/power-local-llm/mlx-audio-review) — نماذج صوتية لـ Apple silicon عبر MLX.",
+          "[مراجعة Univocal](/ar/power-local-llm/univocal-review) — تطبيق Mac للقراءة بصوت عالٍ والإملاء.",
+          "[الدليل الكامل لبرامج النماذج اللغوية المحلية](/ar/directory) — مزيد من أدوات الذكاء الاصطناعي المحلي."
+        ]
+      }
+    }
+  },
+  "ko": {
+    "designSkin": "hub",
+    "freshness_tier": "semi_annual",
+    "publishDate": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "next_refresh_due": "2027-06-22",
+    "theme": "Overview & Reference",
+    "heroImage": "/images/audiosmith-review-hero-ko.webp",
+    "title": "AudioSmith 리뷰: 음성 합성, 음성 복제, 더빙을 지원하는 무료 Mac 음성 스튜디오",
+    "seoTitle": "AudioSmith 리뷰: Mac용 로컬 음성 스튜디오",
+    "intro": "AudioSmith는 개발사 ActNow가 만든, Apple silicon Mac용 무료 오픈소스 음성 스튜디오입니다. 개발자에 따르면 음성 합성, 음성 복제, 더빙, 받아쓰기, 음악 생성 모델이 사용자의 Mac에서 실행됩니다. 이 리뷰는 기능, 요구 사양, 모델 라이선스, 개인정보 관련 설명, 음성 복제 시 알아둘 점을 정리합니다. PromptQuorum은 직접 사용해 검증하지 않았습니다.",
+    "metaDescription": "AudioSmith 리뷰: 음성 합성, 음성 복제, 더빙, 음악 생성을 지원하는 무료 오픈소스 Mac 음성 스튜디오. 모델, 라이선스, 한계를 문서로 확인했으며 직접 테스트는 하지 않았습니다.",
+    "twitterDescription": "AudioSmith 리뷰: 개발자에 따르면 음성·복제·더빙·음악 모델을 Mac에서 실행하는 무료 오픈소스 음성 스튜디오. 문서 확인, 직접 테스트 없음.",
+    "audience": "Apple silicon Mac을 쓰면서, 개발자에 따르면 자신의 컴퓨터에서 실행되는 음성 합성, 음성 복제, 더빙을 원하는 팟캐스터, 오디오북 저자, 영상 제작자, 개발자.",
+    "readTime": "8분 읽기",
+    "educationalLevel": "Beginner",
+    "affiliateDisclosure": false,
+    "primaryTerm": "AudioSmith review",
+    "targetKeywords": [
+      "audiosmith 리뷰",
+      "audiosmith mac",
+      "mac 로컬 음성 합성",
+      "mac 오프라인 음성 복제",
+      "ai 더빙 mac 로컬",
+      "오픈소스 음성 스튜디오"
+    ],
+    "current_hardware_mentioned": [
+      "Mac"
+    ],
+    "leadAnswerBlock": "**AudioSmith는 개발사 ActNow에 따르면, 사용자의 Apple silicon Mac에서 실행되는 모델로 음성을 만들고, 목소리를 복제·설계하고, 영상을 더빙하고, 음성을 받아쓰고, 음악을 생성하는 무료 오픈소스 Mac 음성 스튜디오입니다.** 이 리뷰는 개발자가 2026년 12월 20일에 마지막으로 업데이트한 버전 0.5.4를 다루며, 개발자의 웹사이트, README, 변경 내역을 바탕으로 했고 직접 테스트하지는 않았습니다. 다른 사람의 목소리를 복제하려면 그 사람의 동의가 필요합니다.",
+    "quickAnswerTop": {
+      "ko": {
+        "question": "AudioSmith는 로컬 AI 앱입니까?",
+        "answer": "개발자에 따르면 그렇습니다. README는 음성이 Mac에서 생성·인식되고, 모델을 내려받은 뒤에는 오프라인으로 작동한다고 설명하지만, 모델 내려받기와 업데이트 확인, 선택 사항인 클라우드 제공업체는 네트워크를 사용합니다. 저희는 이를 테스트하지 않았고 네트워크 트래픽도 캡처하지 않았습니다.",
+        "bullets": [
+          "Apple silicon(M1 이상) Mac과 macOS 15 이상이 필요합니다. 개발자는 가장 가벼운 모델 팩에 RAM 8 GB, Quality 팩에 24 GB를 제시합니다.",
+          "무료 오픈소스(AGPL-3.0)입니다. 일부 모델 가중치에는 자체 라이선스가 있고, 그중 하나는 비상업용입니다.",
+          "버전 0.5.4는 2026년 12월 20일에 공개되었습니다."
+        ],
+        "updatedDate": "2026-12-22"
+      }
+    },
+    "toc": [
+      {
+        "label": "빠른 답변",
+        "anchor": "quick-answer"
+      },
+      {
+        "label": "AudioSmith 받기",
+        "anchor": "get-it"
+      },
+      {
+        "label": "한눈에 보기",
+        "anchor": "at-a-glance"
+      },
+      {
+        "label": "AudioSmith란",
+        "anchor": "what-is-audiosmith"
+      },
+      {
+        "label": "로컬 모델과 내 데이터",
+        "anchor": "privacy"
+      },
+      {
+        "label": "음성 복제와 동의",
+        "anchor": "voice-cloning-consent"
+      },
+      {
+        "label": "모델과 라이선스",
+        "anchor": "models-licences"
+      },
+      {
+        "label": "설정",
+        "anchor": "setup"
+      },
+      {
+        "label": "한계와 확인할 점",
+        "anchor": "limits"
+      },
+      {
+        "label": "가격과 라이선스",
+        "anchor": "pricing"
+      },
+      {
+        "label": "대안",
+        "anchor": "vs-alternatives"
+      },
+      {
+        "label": "자주 묻는 질문",
+        "anchor": "faq"
+      },
+      {
+        "label": "총평",
+        "anchor": "verdict"
+      },
+      {
+        "label": "출처",
+        "anchor": "sources"
+      },
+      {
+        "label": "관련 글",
+        "anchor": "related-reading"
+      }
+    ],
+    "sections": {
+      "tldr": {
+        "id": "key-takeaways",
+        "title": "핵심 내용",
+        "isTldr": true,
+        "snippetBlocks": [
+          {
+            "type": "one-sentence",
+            "text": "AudioSmith는 개발자에 따르면 사용자의 Apple silicon Mac에서 실행되는 모델로 음성을 만들고, 목소리를 복제·설계하고, 영상을 더빙하고, 음성을 받아쓰고, 음악을 생성하는 무료 오픈소스 Mac 앱입니다."
+          },
+          {
+            "type": "plain-terms",
+            "text": "앱과 모델 팩을 한 번 내려받으면, 개발자에 따르면 텍스트를 입력하거나 영상을 끌어다 놓거나 목소리를 녹음해 계정이나 클라우드 서비스 없이 오디오를 얻을 수 있습니다."
+          }
+        ],
+        "items": [
+          "로컬 실행: 개발자는 모든 모델이 MLX를 통해 Mac의 GPU에서 실행되고 내려받은 뒤에는 오프라인으로 작동한다고 설명합니다. 저희는 확인하지 않았습니다.",
+          "개인정보: 개발자의 개인정보 처리방침은 앱이 사용 데이터, 충돌 보고서, 식별자를 수집하지 않는다고 밝힙니다. 저희는 확인하지 않았습니다. README에 따르면 번역·글쓰기용 클라우드 제공업체와 전화 통화 기능은 사용자가 직접 켜야 하는 선택 사항입니다.",
+          "음성 복제에는 목소리 주인의 동의가 필요합니다(법률 자문이 아닙니다).",
+          "모델: 나열된 가중치는 대부분 Apache-2.0 또는 MIT이지만 OmniVoice는 CC BY-NC 4.0(비상업용)이며, 일부 모델에는 사용 조건이 더 붙습니다.",
+          "코드와 가격: 개발자 사이트에 따르면 AGPL-3.0이며 무료입니다. Apple silicon에 macOS 15 이상인 Mac만 지원합니다.",
+          "유지 관리: 버전 0.5.4가 2026년 12월 20일자입니다. README는 여전히 베타라고 하므로 변경을 예상해야 합니다."
+        ]
+      },
+      "getIt": {
+        "id": "get-it",
+        "title": "AudioSmith 받기",
+        "content": [
+          "**AudioSmith는 개발자 웹사이트나 GitHub에서 Mac 앱으로 내려받으며, AI 모델은 앱 안에서 따로 내려받습니다.**"
+        ],
+        "columns": [
+          "항목",
+          "링크"
+        ],
+        "rows": [
+          {
+            "항목": "웹사이트",
+            "링크": "[actnow.dev/audiosmith](https://actnow.dev/audiosmith)"
+          },
+          {
+            "항목": "다운로드",
+            "링크": "[ActNow 다운로드 페이지](https://actnow.dev/download/audiosmith)"
+          },
+          {
+            "항목": "소스 코드",
+            "링크": "[GitHub](https://github.com/hehehai/AudioSmith)"
+          },
+          {
+            "항목": "변경 내역",
+            "링크": "[AudioSmith 변경 내역](https://actnow.dev/audiosmith/changelog)"
+          },
+          {
+            "항목": "개인정보 처리방침",
+            "링크": "[ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy)"
+          }
+        ],
+        "note": "ActNow 다운로드 페이지는 무료 ActNow 계정을 요구합니다. README에 따르면 설치 파일(DMG)은 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases)에서 계정 없이도 받을 수 있습니다. 다만 그곳의 릴리스는 사전 릴리스로 표시되어 있고 가장 최신은 0.5.0-beta.7이며, 개발자 사이트는 0.5.4를 안정 버전으로 표기합니다. README는 릴리스가 Developer ID로 서명되고 Apple의 공증을 받았다고 밝힙니다. 개발자가 제시한 요구 사항은 Apple silicon(M1 이상)에서 macOS 15 이상, RAM은 Fast 팩 8 GB, 16 GB 권장, Quality 팩 24 GB, 모델용 디스크 공간 1.3~17 GB입니다."
+      },
+      "atAGlance": {
+        "id": "at-a-glance",
+        "title": "한눈에 보기",
+        "columns": [
+          "항목",
+          "AudioSmith"
+        ],
+        "rows": [
+          {
+            "항목": "버전",
+            "AudioSmith": "0.5.4, 2026년 12월 20일(개발자 사이트)"
+          },
+          {
+            "항목": "마지막 업스트림 업데이트",
+            "AudioSmith": "2026년 12월 20일"
+          },
+          {
+            "항목": "유형",
+            "AudioSmith": "네이티브 Mac 앱"
+          },
+          {
+            "항목": "실행 방식",
+            "AudioSmith": "Apple silicon에서 로컬 실행(MLX)"
+          },
+          {
+            "항목": "음성 복제",
+            "AudioSmith": "예(README 기준)"
+          },
+          {
+            "항목": "로컬 API 및 MCP",
+            "AudioSmith": "예, Mac에서(README 기준)"
+          },
+          {
+            "항목": "플랫폼",
+            "AudioSmith": "macOS 15 이상, Apple silicon"
+          },
+          {
+            "항목": "라이선스",
+            "AudioSmith": "AGPL-3.0"
+          },
+          {
+            "항목": "가격",
+            "AudioSmith": "무료"
+          }
+        ]
+      },
+      "whatIs": {
+        "id": "what-is-audiosmith",
+        "title": "AudioSmith란",
+        "content": [
+          "**AudioSmith는 여러 음성 작업을 앱 하나에 모은 데스크톱 음성 스튜디오이며, 스크립트와 AI 에이전트용 로컬 API를 갖추고 있습니다.** 개발사는 ActNow이며, 약관에는 그 뒤의 회사로 ActionNow, LLC가 명시되어 있습니다. README와 개발자 사이트에 따르면 다음 기능을 제공합니다."
+        ],
+        "items": [
+          "멈춤, 속도, 발음을 지정하는 마크업을 지원하는 음성 합성. WAV 또는 M4A로 내보냅니다(MP3, FLAC, Opus에는 ffmpeg가 필요합니다).",
+          "짧은 녹음으로 하는 음성 복제와, 영어 또는 중국어 설명으로 하는 음성 설계.",
+          "여러 등장인물이 나오는 스토리와, EPUB, TXT, Markdown, DOCX 파일로 만드는 오디오북(M4B로 내보내기).",
+          "복제한 목소리로 영상을 다른 언어로 더빙하는 기능(타임라인 편집기와 MP4 내보내기 포함).",
+          "화자를 구분하는 받아쓰기, ⌘⇧Space로 모든 앱에 입력하는 음성 받아쓰기, 음악에서 목소리를 분리하는 보이스 아이솔레이터.",
+          "ACE-Step 1.5로 보컬이 있는 곡과 연주곡을 생성하는 음악 생성, 그리고 선택 모델인 ACE Music V1 Flash.",
+          "스크립트와 AI 에이전트를 위한 도구 58개의 로컬 MCP 서버와 127.0.0.1 포트 3901의 OpenAI 호환 API."
+        ]
+      },
+      "localCloud": {
+        "id": "privacy",
+        "title": "로컬 모델과 내 데이터",
+        "content": [
+          "**개발자는 음성이 Mac에서 생성·인식되며 엔진이 네트워크에 연결하지 않는다고 밝힙니다.** [README](https://github.com/hehehai/AudioSmith)는 앱에 계정이 필요 없고 모델을 내려받은 뒤에는 오프라인으로 작동한다고 덧붙이며, [ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy)(2026년 12월 18일 최종 업데이트)은 앱이 목소리, 녹음, 결과를 Mac에 보관하고 사용 데이터, 충돌 보고서, 식별자를 수집하지 않는다고 밝힙니다. 저희는 이 설명들을 테스트하지 않았고 네트워크 트래픽도 캡처하지 않았습니다.",
+          "**README에 따르면 앱은 그래도 몇 가지 경우에 네트워크를 사용합니다.** Hugging Face 또는 미러에서 모델 내려받기, 사용자가 내려받을 때의 ffmpeg와 yt-dlp, 붙여 넣은 링크의 영상, actnow.dev에 대한 하루 한 번의 업데이트 확인, 사용자가 직접 보내기로 한 피드백, 그리고 사용자가 설정한 경우에 한한 글쓰기·번역용 클라우드 제공업체입니다. 설정 하나로 글쓰기 지원과 번역을 로컬 모델로만 제한할 수 있습니다. AI 전화 에이전트인 Calls 기능은 본인의 Twilio 계정이 필요하며 설정하기 전까지 꺼져 있습니다.",
+          "README에 따르면 로컬 API는 PIN을 걸어 네트워크에 공유하지 않는 한 127.0.0.1에서만 수신합니다. 개인정보 처리방침에 따르면 업데이트 확인은 IP 주소의 키 해시를 사용해 사용자와 연결하지 않고 집계됩니다. ActNow 웹사이트에서 내려받으면 계정과 사이트 자체의 데이터 처리가 따르며, 같은 처리방침에 설명되어 있습니다."
+        ]
+      },
+      "cloning": {
+        "id": "voice-cloning-consent",
+        "title": "음성 복제와 동의",
+        "content": [
+          "**다른 사람의 목소리를 복제하려면 그 사람의 동의가 필요합니다.** 이는 간단한 안내이며 법률 자문이 아닙니다. 규칙은 나라마다 다르므로 목소리를 복제하거나 공개하기 전에 본인에게 적용되는 규정을 확인하십시오.",
+          "README에 따르면 빠른 복제는 녹음을 요구하고, 녹음된 동의 진술이 그 목소리를 본인의 것으로 표시합니다. 참조 클립은 각각 평가·정리되며, 생성된 오디오에는 기본으로 켜져 있는 AudioSeal 워터마크가 들어가고 설정 → 개인정보에서 끌 수 있습니다. README는 또한 약 5%를 넘는 시간 늘이기에서는 워터마크가 유지되지 않으며, Calls 기능은 항상 AI임을 밝히고 설계했거나 동의를 받아 복제한 목소리만 쓴다고 설명합니다. 일부 모델 작성자는 사칭이나 딥페이크 금지 같은 자체 조건을 붙입니다(모델 표 참조). 저희는 이 통제 기능들을 테스트하지 않았습니다."
+        ]
+      },
+      "models": {
+        "id": "models-licences",
+        "title": "모델과 라이선스",
+        "content": [
+          "**모델 가중치는 앱의 AGPL-3.0과 별개로 각자의 라이선스를 유지합니다.** README는 다음 모델을 나열합니다. 상업적으로 쓰기 전에 각 모델의 페이지를 확인하십시오."
+        ],
+        "columns": [
+          "모델",
+          "용도",
+          "라이선스"
+        ],
+        "rows": [
+          {
+            "모델": "Qwen3-TTS 0.6B·1.7B",
+            "용도": "음성, 복제, 음성 설계",
+            "라이선스": "Apache-2.0"
+          },
+          {
+            "모델": "Kokoro 82M",
+            "용도": "빠른 영어 음성",
+            "라이선스": "Apache-2.0"
+          },
+          {
+            "모델": "Chatterbox Turbo",
+            "용도": "영어 복제",
+            "라이선스": "MIT"
+          },
+          {
+            "모델": "OmniVoice",
+            "용도": "600개 이상 언어, 복제",
+            "라이선스": "CC BY-NC 4.0(비상업용)"
+          },
+          {
+            "모델": "Irodori-TTS v4.1 Small",
+            "용도": "자연스러운 일본어 음성",
+            "라이선스": "MIT(작성자: 사칭·딥페이크 금지)"
+          },
+          {
+            "모델": "VibeVoice 1.5B",
+            "용도": "긴 대화",
+            "라이선스": "MIT(Microsoft: 연구용, 사칭 금지)"
+          },
+          {
+            "모델": "Qwen3-ASR 0.6B",
+            "용도": "받아쓰기, 음성 입력",
+            "라이선스": "Apache-2.0"
+          },
+          {
+            "모델": "Whisper large-v3 turbo",
+            "용도": "기타 언어, 음성의 영어 번역",
+            "라이선스": "MIT"
+          },
+          {
+            "모델": "Sortformer",
+            "용도": "화자 전환(대체용)",
+            "라이선스": "NVIDIA Open Model License"
+          },
+          {
+            "모델": "ACE Music V1 Flash",
+            "용도": "선택 음악 모델",
+            "라이선스": "Community License + 허용 사용 정책"
+          },
+          {
+            "모델": "VOICEVOX / AivisSpeech",
+            "용도": "일본어 캐릭터 음성",
+            "라이선스": "캐릭터별 약관"
+          }
+        ],
+        "note": "출처: [README](https://github.com/hehehai/AudioSmith)의 모델 표. README에 따르면 앱은 OmniVoice를 내려받기 전에 그 라이선스에 동의하도록 요청하고, ACE Music은 먼저 라이선스와 허용 사용 정책을 검토하라고 안내합니다."
+      },
+      "setup": {
+        "id": "setup",
+        "title": "AudioSmith 설정",
+        "content": [
+          "**설정은 끌어다 놓는 설치 뒤에 앱 안에서 모델을 내려받는 과정입니다.** 아래 단계는 README를 요약한 것이며 저희가 실행해 보지는 않았습니다."
+        ],
+        "numberedItems": [
+          "Mac이 Apple silicon(M1 이상)이고 macOS 15 이상인지 확인합니다.",
+          "[ActNow 다운로드 페이지](https://actnow.dev/download/audiosmith) 또는 [GitHub Releases](https://github.com/hehehai/AudioSmith/releases)에서 DMG를 내려받습니다.",
+          "AudioSmith를 응용 프로그램 폴더로 끌어다 놓고 엽니다. README에 따르면 릴리스는 서명·공증되어 있어 macOS가 확인을 한 번만 요청합니다.",
+          "Mac을 점검하고 모델 팩을 추천하는 설정 마법사를 따릅니다. 건너뛰고 나중에 설정 → 모델 및 네트워크에서 내려받아도 됩니다.",
+          "녹음과 음성 받아쓰기를 위한 마이크 접근, 받아쓴 텍스트를 다른 앱에 입력하기 위한 손쉬운 사용 접근을 허용합니다. README에 따르면 권한은 기능이 필요로 할 때만 요청됩니다."
+        ],
+        "note": "README는 네 가지 팩을 나열합니다. Fast(영어 1.3 GB, 중국어 2.8 GB, 모든 Mac), Balanced(RAM 16 GB), Quality(24 GB), Max(48 GB)입니다. 속도 수치는 24 GB MacBook Air M4에서 측정한 것으로, 개발자의 측정값이며 저희의 측정값이 아닙니다."
+      },
+      "control": {
+        "id": "limits",
+        "title": "한계와 확인할 점",
+        "content": [
+          "**프로젝트가 아직 젊고, 자료마다 성숙도에 대한 설명이 다릅니다.** 개발자 사이트는 버전 0.5.4를 안정 버전으로 표기하지만 README는 여전히 베타라며 거친 부분이 있을 수 있다고 안내하고, GitHub Releases에는 사전 릴리스만 나열되어 있습니다. 초기 단계 소프트웨어로 보시고 직접 백업을 해 두십시오.",
+          "의존하기 전에 다음 점을 확인하시길 권합니다."
+        ],
+        "items": [
+          "Apple silicon과 macOS 15 이상만 지원하며, Windows, Linux, Intel Mac용 빌드는 나열되어 있지 않습니다.",
+          "README에 따르면 인터페이스는 영어, 중국어 간체, 일본어로 제공되며 다른 인터페이스 언어는 나열되어 있지 않습니다.",
+          "대화 모델은 중국어와 영어에 대해서만 평가되었고 음성마다 지원 언어가 다르므로, 먼저 본인의 언어로 시험해 보십시오.",
+          "README에 따르면 AGPL-3.0은 수정한 버전에 네트워크(예: 로컬 API)로 접근하는 사용자에게 그 소스 코드를 제공하도록 요구합니다. 일부 모델 가중치는 비상업용입니다.",
+          "개인정보 처리방침, 이용 약관, 환불 정책은 ActionNow, LLC를 명시하지만 회사 주소나 국가는 밝히지 않습니다."
+        ]
+      },
+      "pricing": {
+        "id": "pricing",
+        "title": "가격과 라이선스",
+        "content": [
+          "**개발자 사이트가 “Free and open source (AGPL-3.0)”라고 밝히듯 AudioSmith는 무료입니다.** 어떤 통화로도 가격이 적용되지 않습니다. 개인정보 처리방침에 따르면 AudioSmith에는 라이선스 코드가 필요 없습니다.",
+          "코드는 AGPL-3.0이며, 0.4.0-beta.1까지의 버전은 Apache-2.0이었습니다. 수정한 AudioSmith를 다른 사람이 네트워크로 쓰도록 운영하는 경우, README에 따르면 AGPL은 그들에게 해당 버전의 소스 코드를 제공하도록 요구합니다. 모델 가중치는 각자의 라이선스를 유지하며 위 표에 정리되어 있습니다."
+        ]
+      },
+      "vsAlternatives": {
+        "id": "vs-alternatives",
+        "itemHeadings": true,
+        "title": "AudioSmith와 대안 비교",
+        "content": [
+          "디렉터리의 다음 네 항목도 로컬 음성 작업을 다루지만 형태가 서로 다릅니다."
+        ],
+        "columns": [
+          "앱",
+          "형태",
+          "가격·라이선스",
+          "주요 차이"
+        ],
+        "rows": [
+          {
+            "앱": "AudioSmith",
+            "형태": "Mac 앱",
+            "가격·라이선스": "무료, AGPL-3.0",
+            "주요 차이": "더빙, 스토리, 음악. Apple silicon만"
+          },
+          {
+            "앱": "[Voicebox](/ko/power-local-llm/voicebox-review)",
+            "형태": "데스크톱 앱",
+            "가격·라이선스": "무료, MIT",
+            "주요 차이": "Mac, Windows, Linux"
+          },
+          {
+            "앱": "[VoiceStudio](/ko/power-local-llm/voicestudio-review)",
+            "형태": "데스크톱 앱, CLI",
+            "가격·라이선스": "무료 + 유료 Pro 버전, AGPL-3.0",
+            "주요 차이": "Mac, Windows, Linux"
+          },
+          {
+            "앱": "[MLX-Audio](/ko/power-local-llm/mlx-audio-review)",
+            "형태": "라이브러리와 CLI",
+            "가격·라이선스": "무료, MIT",
+            "주요 차이": "개발자 툴킷, 앱 아님"
+          },
+          {
+            "앱": "[Univocal](/ko/power-local-llm/univocal-review)",
+            "형태": "Mac 앱",
+            "가격·라이선스": "유료, 독점",
+            "주요 차이": "소리 내어 읽기와 받아쓰기만"
+          }
+        ],
+        "note": "다른 도구에 관한 내용은 저희 디렉터리 항목에서 가져온 것이며 바뀔 수 있으니 각 프로젝트를 직접 확인하십시오."
+      },
+      "faq": {
+        "id": "faq",
+        "title": "자주 묻는 질문",
+        "faqs": [
+          {
+            "q": "AudioSmith는 오프라인에서 작동합니까?",
+            "a": "README는 모델을 내려받은 뒤에는 앱이 오프라인으로 작동하고 엔진은 네트워크에 연결하지 않는다고 설명합니다. 모델 내려받기, 붙여 넣은 링크, 하루 한 번의 업데이트 확인, 선택 사항인 클라우드 글쓰기·번역 제공업체는 네트워크를 사용합니다. 오프라인 사용은 테스트하지 않았습니다."
+          },
+          {
+            "q": "목소리를 복제하려면 허락이 필요합니까?",
+            "a": "예. 다른 사람의 목소리를 복제하려면 그 사람의 동의가 필요합니다. 법률 자문이 아니며 규칙은 나라마다 다릅니다. README에 따르면 빠른 복제는 녹음된 동의 진술로 그 목소리를 본인의 것으로 표시하고, 생성된 오디오에는 기본으로 켜져 있는 워터마크가 들어갑니다."
+          },
+          {
+            "q": "AudioSmith에는 어떤 Mac이 필요합니까?",
+            "a": "Apple silicon(M1 이상)에서 macOS 15 이상입니다. README에 따르면 RAM 8 GB로 Fast 팩이 돌아가고, 16 GB가 권장되며, 24 GB로 Quality 팩이 돌아갑니다. Intel Mac, Windows, Linux는 나열되어 있지 않습니다."
+          },
+          {
+            "q": "생성한 목소리를 상업적으로 써도 됩니까?",
+            "a": "모델에 따라 다릅니다. 앱은 AGPL-3.0이지만 모델 가중치는 각자의 라이선스를 유지합니다. OmniVoice는 비상업용인 CC BY-NC 4.0이고, 일부 모델 작성자는 사칭하지 말 것을 요청합니다. 상업적으로 쓰기 전에 각 모델의 라이선스를 읽으십시오. 법률 자문이 아닙니다."
+          },
+          {
+            "q": "AudioSmith는 한국어를 지원합니까?",
+            "a": "모델에 따라 다릅니다. README에 따르면 Qwen3-ASR은 30개 언어를 받아쓰고, OmniVoice는 600개 이상의 언어를 다루며, 대화 모델은 중국어와 영어에 대해서만 평가되었습니다. README는 한국어를 따로 언급하지 않으므로 먼저 직접 시험해 보십시오. 앱 인터페이스는 영어, 중국어 간체, 일본어로 제공되며 한국어는 없습니다."
+          },
+          {
+            "q": "AudioSmith는 지금도 유지 관리되고 있습니까?",
+            "a": "개발자의 변경 내역에는 2026년 12월 20일자 버전 0.5.4가 있고 저장소의 마지막 푸시도 같은 날이므로, 활동 중단 프로젝트 경고는 해당되지 않습니다. README는 여전히 베타라고 하므로 버전 사이의 변경을 예상하십시오."
+          }
+        ]
+      },
+      "verdict": {
+        "id": "verdict",
+        "title": "총평",
+        "content": [
+          "Apple silicon Mac이 있고 음성 합성, 음성 복제, 더빙, 받아쓰기를 로컬 앱 하나로 해결하고 싶으며 아직 젊은 프로젝트라는 점을 받아들일 수 있다면 AudioSmith는 시험해 볼 만합니다. 개발자 사이트는 버전 0.5.4를 안정 버전으로 표기하지만 README는 아직 베타입니다. 개발자는 모든 것이 Mac에서 실행된다고 밝히지만, 이는 개발자의 설명이지 저희가 테스트한 결과가 아니며, 모델 라이선스 중 하나가 비상업용이므로 반드시 확인하십시오.",
+          "동의를 받은 목소리만 복제하십시오. Windows나 Linux가 필요하다면 [Voicebox](/ko/power-local-llm/voicebox-review)나 [VoiceStudio](/ko/power-local-llm/voicestudio-review)를 비교해 보십시오. Mac에서 쓸 개발자용 툴킷은 [MLX-Audio](/ko/power-local-llm/mlx-audio-review)를 참고하십시오."
+        ]
+      },
+      "sources": {
+        "id": "sources",
+        "title": "출처",
+        "items": [
+          "[actnow.dev의 AudioSmith](https://actnow.dev/audiosmith) — 제품 페이지, 버전, 가격, 라이선스.",
+          "[AudioSmith 변경 내역](https://actnow.dev/audiosmith/changelog) — 버전 0.5.4와 그 날짜.",
+          "[GitHub의 AudioSmith](https://github.com/hehehai/AudioSmith) — README, 모델 표, 개인정보 항목, 라이선스.",
+          "[GitHub Releases](https://github.com/hehehai/AudioSmith/releases) — 설치 파일과 사전 릴리스 표시.",
+          "[ActNow 다운로드 페이지](https://actnow.dev/download/audiosmith) — 다운로드와 계정 요구 사항.",
+          "[ActNow 개인정보 처리방침](https://actnow.dev/legal/privacy) — 데이터 처리, 업데이트 확인, 2026년 12월 18일 최종 업데이트.",
+          "[ActNow 이용 약관](https://actnow.dev/legal/terms) — 회사명, 오픈소스 앱.",
+          "[ActNow 환불 정책](https://actnow.dev/legal/refunds) — 결제에 표시되는 회사명."
+        ]
+      },
+      "relatedReading": {
+        "id": "related-reading",
+        "title": "관련 글",
+        "items": [
+          "[Voicebox 리뷰](/ko/power-local-llm/voicebox-review) — 복제, 받아쓰기, 에이전트용 로컬 음성 스튜디오.",
+          "[VoiceStudio 리뷰](/ko/power-local-llm/voicestudio-review) — 복제, 더빙, 받아쓰기용 로컬 스튜디오.",
+          "[MLX-Audio 리뷰](/ko/power-local-llm/mlx-audio-review) — MLX로 Apple silicon에서 돌아가는 음성 모델.",
+          "[Univocal 리뷰](/ko/power-local-llm/univocal-review) — 소리 내어 읽기와 받아쓰기를 위한 Mac 앱.",
+          "[로컬 LLM 소프트웨어 전체 디렉터리](/ko/directory) — 더 많은 로컬 AI 도구."
+        ]
+      }
+    }
+  }
+}
