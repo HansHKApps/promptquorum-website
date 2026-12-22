@@ -34,7 +34,7 @@ export const BALCONY_SOLAR_SLUG_TO_KEY: Record<string, string> = {
   // TIER 4 — Long-tail / conversion support
   'ecoflow-vs-anker-vs-zendure-balcony-solar':    'ecoflow-vs-anker-vs-zendure-balcony-solar',    // BSOL-17
   'do-you-need-a-battery-balcony-solar':          'do-you-need-a-battery-balcony-solar',          // BSOL-18
-  'balcony-solar-payback-worth-it-2026':          'balcony-solar-payback-worth-it-2026',          // BSOL-19
+  'balcony-solar-payback-worth-it':          'balcony-solar-payback-worth-it',          // BSOL-19
   'balcony-solar-not-producing-power-fixes':      'balcony-solar-not-producing-power-fixes',      // BSOL-20
 
   // TIER 4 — US-specific commercial pages
