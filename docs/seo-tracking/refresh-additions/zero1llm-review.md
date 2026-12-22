@@ -591,6 +591,7 @@
 
 ## 2026-12-22 (vs origin/main)
 - Zero1LLM is an app for Windows, Apple Silicon Macs, Linux and Android that, per its website, runs open models on your own device and adds web search with sources, file and chart work and a permissioned AI browser. This review reflects [zero1llm.ai](https://www.zero1llm.ai/) as it stood on 22 Decembe
+- Zero1LLM review: local AI chat for Windows, Mac, Linux and Android, with web search, file chat, browser control, prices and privacy per the maker.
 - **Zero1LLM is a local AI app for desktop and Android that, per its website, keeps chats and local models on your device and can search the web or use a browser with your permission.** The Free plan has no time limit; PromptQuorum has not tested it.
 - According to the installation guide, the Windows installer is code-signed and the Mac app is signed and notarised; it does not say whether the Linux packages are signed.
 - Maintenance: the Windows and Linux 0.4.0 installers are dated 22 December 2026, the Mac installer 1 December 2026 and the Android listing 16 December 2026, so no stale-project warning applies.
@@ -599,7 +600,7 @@
 - [Zero1LLM_0.4.0_x64-setup.exe](https://www.zero1llm.ai/download) (81 MB)
 - [Zero1LLM_0.4.0_amd64.deb](https://www.zero1llm.ai/download) (99 MB)
 - [Google Play](https://play.google.com/store/apps/details?id=com.zeronex.zeroonellm)
-- Desktop versions reviewed: 0.4.0 for Windows and Linux, with installer files dated 22 December 2026 on the download server, and 0.3.0 for Mac, dated 1 December 2026; the download page labels the app 0.4.0 but still offers the 0.3.0 Mac file. The Android listing shows an update on 16 December 2026, s
+- Desktop versions listed by the website: 0.4.0 for Windows and Linux, with installer files dated 22 December 2026 on the download server, and 0.3.0 for Mac, dated 1 December 2026; the download page labels the app 0.4.0 but still offers the 0.3.0 Mac file. The Android listing shows an update on 16 Dec
 - A graphics card is optional on Windows and Linux. A free account is required, and after one sign-in the app and local models work offline; web search, the browser and hosted models need a connection. The terms set a minimum age of 18. The installation guide asks for macOS 11 or newer on Apple Silico
 - 1 device, local models, web search, browser, mobile app
 - 2 devices, hosted models with limits, own keys or cloud
@@ -615,6 +616,7 @@
 - **Track record.** The product is young: the maker\'s introduction post is dated 7 October 2026, and the Google Play listing showed 10+ downloads on 22 December 2026.
 - **Release notes.** No public changelog was found, so the changes up to desktop 0.4.0 are not documented; only the npm registry dates the command line tool\'s releases (0.2.7 on 15 December 2026).
 - Model browser and local server for downloaded models
+- Multi-provider chat client, free tier plus paid plans
 - Competitor entries follow each app\'s listing in the PromptQuorum directory; the Jan licence is shown as a variant of Apache 2.0, and Msty is listed as closed source. Details change often; confirm each app\'s current price, license and platforms on its own listing.
 - Can Zero1LLM run without the desktop app, for example on a server?
 - According to its help pages, z1llm serve runs models without the app on macOS and Linux, on a plan that includes the local API (the page does not say which); Windows is not supported yet. It needs Node.js 20 or later, and the page says this is new in version 0.2.0 of the command line tool and has be
@@ -626,6 +628,7 @@
 - [Local API](https://www.zero1llm.ai/docs/local-api), [command line](https://www.zero1llm.ai/docs/command-line), [without the app](https://www.zero1llm.ai/docs/without-the-app), [meetings](https://www.zero1llm.ai/docs/meetings), [meeting privacy](https://www.zero1llm.ai/docs/meeting-privacy) and [pri
 - [z1llm on the npm registry](https://registry.npmjs.org/z1llm): command line tool version, licence and release dates.
 - Zero1LLM ist eine App für Windows, Macs mit Apple Silicon, Linux und Android, die laut ihrer Website offene Modelle auf dem eigenen Gerät ausführt und Websuche mit Quellen, Arbeit mit Dateien und Diagrammen sowie einen KI-Browser mit Berechtigungen ergänzt. Diese Rezension gibt [zero1llm.ai](https:/
+- Zero1LLM-Rezension: lokale KI für Windows, Mac, Linux und Android mit Websuche, Datei-Chat und Browsersteuerung. Preise und Datenschutz laut Anbieter.
 - **Zero1LLM ist eine lokale KI-App für Desktop und Android, die laut Website Chats und lokale Modelle auf Ihrem Gerät behält und mit Ihrer Erlaubnis im Web suchen oder einen Browser bedienen kann.** Der Gratis-Tarif ist unbegrenzt; PromptQuorum hat die App nicht getestet.
 - Laut Installationsanleitung ist der Windows-Installer codesigniert und die Mac-App signiert und notarisiert; zu den Linux-Paketen macht sie keine Angabe.
 - Pflege: Die 0.4.0-Installer für Windows und Linux sind vom 22. Dezember 2026, der Mac-Installer vom 1. Dezember 2026 und der Android-Eintrag vom 16. Dezember 2026; eine Warnung wegen Inaktivität entfällt.
@@ -651,6 +654,8 @@
 - **Bisherige Entwicklung.** Das Produkt ist jung: Der Vorstellungsbeitrag des Anbieters ist auf den 7. Oktober 2026 datiert, und der Google-Play-Eintrag zeigte am 22. Dezember 2026 mehr als 10 Downloads.
 - **Versionshinweise.** Ein öffentliches Changelog wurde nicht gefunden, die Änderungen bis Desktop-Version 0.4.0 sind also nicht dokumentiert; nur die npm-Registry datiert die Veröffentlichungen des Kommandozeilenwerkzeugs (0.2.7 am 15. Dezember 2026).
 - Modellbrowser und lokaler Server für geladene Modelle
+- Einfacher quelloffener Desktop-Chat mit Dokumenten-Chat
+- Mehrfach-Anbieter-Chat, Gratis-Tarif und Bezahlstufen
 - Die Einträge zu den Wettbewerbern folgen dem jeweiligen Eintrag im PromptQuorum-Verzeichnis; die Jan-Lizenz ist als Variante der Apache 2.0 angegeben, Msty als Closed Source geführt. Details ändern sich oft; prüfen Sie Preis, Lizenz und Plattformen im jeweiligen Eintrag der App.
 - Läuft Zero1LLM ohne die Desktop-App, zum Beispiel auf einem Server?
 - Laut Hilfeseiten stellt z1llm serve unter macOS und Linux Modelle ohne die App bereit, in einem Tarif mit lokaler API (welcher, steht dort nicht); Windows wird noch nicht unterstützt. Es braucht Node.js 20 oder neuer, und die Seite nennt die Funktion neu in Version 0.2.0 des Kommandozeilenwerkzeugs 
@@ -662,6 +667,7 @@
 - Hilfeseiten zu [lokaler API](https://www.zero1llm.ai/docs/local-api), [Kommandozeile](https://www.zero1llm.ai/docs/command-line), [Betrieb ohne App](https://www.zero1llm.ai/docs/without-the-app), [Besprechungen](https://www.zero1llm.ai/docs/meetings), [Datenschutz bei Besprechungen](https://www.zero
 - [z1llm in der npm-Registry](https://registry.npmjs.org/z1llm): Version, Lizenz und Veröffentlichungsdaten des Kommandozeilenwerkzeugs.
 - Zero1LLM es una app para Windows, Mac con Apple Silicon, Linux y Android que, según su web, ejecuta modelos abiertos en tu dispositivo y añade búsqueda web con fuentes, trabajo con archivos y gráficos y un navegador de IA con permisos. Esta reseña refleja [zero1llm.ai](https://www.zero1llm.ai/) tal 
+- Reseña de Zero1LLM: IA local en Windows, Mac, Linux y Android con búsqueda web, chat con archivos y navegador. Precios y privacidad según el fabricante.
 - **Zero1LLM es una app de IA local para escritorio y Android que, según su web, guarda chats y modelos locales en tu dispositivo y puede buscar en la web o usar un navegador con tu permiso.** El plan gratis no caduca; PromptQuorum no la ha probado.
 - Según la guía de instalación, el instalador de Windows lleva firma de código y la app de Mac está firmada y notarizada; no indica si los paquetes de Linux están firmados.
 - Mantenimiento: los instaladores 0.4.0 de Windows y Linux son del 22 de diciembre de 2026, el de Mac del 1 de diciembre de 2026 y la ficha de Android del 16 de diciembre de 2026; no procede aviso de abandono.
@@ -687,6 +693,9 @@
 - **Trayectoria.** El producto es joven: la entrada de presentación del fabricante es del 7 de octubre de 2026 y la ficha de Google Play mostraba más de 10 descargas el 22 de diciembre de 2026.
 - **Notas de versión.** No se encontró registro público de cambios, así que los cambios hasta la 0.4.0 de escritorio no están documentados; solo el registro de npm fecha las versiones de la herramienta de terminal (0.2.7 el 15 de diciembre de 2026).
 - Explorador de modelos y servidor local para descargas
+- Chat sin conexión de código abierto, repositorio público
+- Chat sencillo de código abierto con documentos locales
+- Chat multiproveedor con nivel gratuito y planes de pago
 - Las entradas de la competencia siguen la ficha de cada app en el directorio de PromptQuorum; la licencia de Jan figura como variante de Apache 2.0 y Msty como código cerrado. Los detalles cambian con frecuencia; confirma el precio, la licencia y las plataformas actuales en la ficha de cada app.
 - ¿Puede Zero1LLM funcionar sin la app de escritorio, por ejemplo en un servidor?
 - Según sus páginas de ayuda, z1llm serve ejecuta modelos sin la app en macOS y Linux, con un plan que incluya la API local (no indica cuál); Windows aún no es compatible. Requiere Node.js 20 o posterior, y la página indica que es novedad de la versión 0.2.0 de la herramienta de terminal y que se ha p
@@ -698,6 +707,7 @@
 - Páginas de ayuda de [API local](https://www.zero1llm.ai/docs/local-api), [línea de comandos](https://www.zero1llm.ai/docs/command-line), [uso sin la app](https://www.zero1llm.ai/docs/without-the-app), [reuniones](https://www.zero1llm.ai/docs/meetings), [privacidad en reuniones](https://www.zero1llm.
 - [z1llm en el registro de npm](https://registry.npmjs.org/z1llm): versión, licencia y fechas de lanzamiento de la herramienta de terminal.
 - Zero1LLM est une application pour Windows, Mac Apple Silicon, Linux et Android qui, selon son site, exécute des modèles ouverts sur votre appareil et ajoute la recherche web avec sources, le travail sur fichiers et graphiques et un navigateur IA soumis à autorisation. Ce test reflète [zero1llm.ai](h
+- Test de Zero1LLM : IA locale sur Windows, Mac, Linux et Android avec recherche web, chat sur fichiers, navigateur. Prix et confidentialité selon l’éditeur
 - **Zero1LLM est une application d’IA locale pour ordinateur et Android qui, selon son site, garde discussions et modèles locaux sur votre appareil et peut chercher sur le web ou utiliser un navigateur avec votre accord.** L’offre gratuite est illimitée dans le temps ; PromptQuorum ne l’a pas testée.
 - Selon le guide d’installation, l’installateur Windows est signé (code signing) et l’application Mac est signée et notariée ; il ne dit pas si les paquets Linux sont signés.
 - Maintenance : les installateurs 0.4.0 pour Windows et Linux datent du 22 décembre 2026, celui du Mac du 1er décembre 2026 et la fiche Android du 16 décembre 2026 ; aucun avertissement d’abandon.
@@ -716,13 +726,15 @@
 - **Chaque élément ci-dessous provient du site et de ses pages d’aide.**
 - **API locale et ligne de commande.** Les programmes de votre ordinateur peuvent utiliser vos modèles via une adresse locale au format OpenAI ou Anthropic sur le port 47820 ; selon les étapes de configuration, vous la démarrez dans les réglages, et chaque requête exige une clé. L’outil z1llm demande 
 - **Notes de réunion.** L’application enregistre un appel sur votre ordinateur sans qu’aucun robot ne rejoigne, puis produit transcription, résumé et tâches. La [page sur les réunions](https://www.zero1llm.ai/docs/meetings) cite l’anglais, l’espagnol, le français, l’allemand, le portugais, l’italien, 
-- **Base de connaissances.** Selon la [page d’aide sur la confidentialité et la sécurité](https://www.zero1llm.ai/docs/privacy), les jeux de données marqués « Modèles locaux uniquement » ne sont jamais envoyés à des modèles cloud; la page n’indique pas ce qu’il en est des jeux de données sans ce marqu
+- **Base de connaissances.** Selon la [page d’aide sur la confidentialité et la sécurité](https://www.zero1llm.ai/docs/privacy), les jeux de données marqués « Modèles locaux uniquement » ne sont jamais envoyés à des modèles cloud ; la page n’indique pas ce qu’il en est des jeux de données sans ce marq
 - Selon la [politique de confidentialité](https://www.zero1llm.ai/privacy) (en vigueur depuis le 13 novembre 2026, dernière mise à jour le 21 décembre 2026), les messages destinés aux modèles hébergés transitent par les serveurs de l’éditeur vers DeepInfra, Fireworks AI ou OpenRouter aux États-Unis. L
 - La politique désigne la société comme responsable du traitement au sens du RGPD et comme Data Fiduciary au sens de la loi indienne DPDP, place ses principaux serveurs en Inde (Google Cloud, région de Mumbai) tandis que certains prestataires traitent des données aux États-Unis, et s’appuie sur les cl
 - **Code source.** Aucun dépôt n’est lié pour l’application de bureau. Le paquet npm de l’outil en ligne de commande z1llm indique une licence MIT, mais le dépôt qu’il mentionne a répondu « introuvable » le 22 décembre 2026 ; les déclarations de confidentialité ne peuvent donc pas être vérifiées dans 
 - **Recul.** Le produit est jeune : le billet de présentation de l’éditeur date du 7 octobre 2026, et la fiche Google Play affichait plus de 10 téléchargements le 22 décembre 2026.
 - **Notes de version.** Aucun journal public n’a été trouvé ; les changements jusqu’à la version de bureau 0.4.0 ne sont pas documentés, et seul le registre npm date les versions de l’outil en ligne de commande (0.2.7 le 15 décembre 2026).
 - Navigateur de modèles et serveur local pour modèles
+- Chat de bureau open source simple, avec documents locaux
+- Chat multifournisseur, offre gratuite et offres payantes
 - Les entrées des concurrents suivent la fiche de chaque application dans l’annuaire PromptQuorum ; la licence de Jan est indiquée comme variante d’Apache 2.0 et Msty comme code fermé. Les détails changent souvent ; vérifiez prix, licence et plateformes sur la fiche de chaque application.
 - Zero1LLM fonctionne-t-il sans l’application de bureau, par exemple sur un serveur ?
 - Selon ses pages d’aide, z1llm serve exécute des modèles sans l’application sous macOS et Linux, avec une offre incluant l’API locale (sans dire laquelle) ; Windows n’est pas encore pris en charge. Il faut Node.js 20 ou plus récent, et la page indique que c’est nouveau dans la version 0.2.0 de l’outi
@@ -734,6 +746,7 @@
 - Pages d’aide sur l’[API locale](https://www.zero1llm.ai/docs/local-api), la [ligne de commande](https://www.zero1llm.ai/docs/command-line), l’[usage sans l’application](https://www.zero1llm.ai/docs/without-the-app), les [réunions](https://www.zero1llm.ai/docs/meetings), la [confidentialité des réuni
 - [z1llm dans le registre npm](https://registry.npmjs.org/z1llm) : version, licence et dates de publication de l’outil en ligne de commande.
 - Zero1LLMは、Windows、Apple Silicon搭載Mac、Linux、Android向けのアプリです。公式サイトによると、オープンモデルを手元の端末で動かし、出典付きWeb検索、ファイルとグラフの処理、許可制のAIブラウザを加えます。本レビューは2026年12月22日に読み取った[zero1llm.ai](https://www.zero1llm.ai/)の内容で、当時のダウンロードはWindows版とLinux版が0.4.0、Mac版が0.3.0でした。
+- Zero1LLMレビュー：Windows・Mac・Linux・Androidで使えるローカルAI。Web検索、ファイル対話、ブラウザ操作、料金とプライバシーは開発元の説明に基づく。
 - **Zero1LLMは、Windows、Apple Silicon搭載Mac、Linux、Android向けのローカルAIアプリです。公式サイトによると、チャットとローカルモデルは端末内に保存され、許可すればWeb検索やブラウザ操作もできます。** 無料プランに期限はありません。PromptQuorumは本アプリを試用していません。
 - インストールガイドによると、Windows版インストーラーはコード署名済み、Mac版アプリはAppleの署名と公証を受けています。Linuxパッケージの署名には触れていません。
 - 保守状況：Windows版とLinux版の0.4.0インストーラーは2026年12月22日付、Mac版は2026年12月1日付、Android版の掲載情報は2026年12月16日の更新のため、放置の警告は不要です。
@@ -767,8 +780,9 @@
 - ヘルプページ：[ローカルAPI](https://www.zero1llm.ai/docs/local-api)、[コマンドライン](https://www.zero1llm.ai/docs/command-line)、[アプリなしでの利用](https://www.zero1llm.ai/docs/without-the-app)、[会議](https://www.zero1llm.ai/docs/meetings)、[会議のプライバシー](https://www.zero1llm.ai/docs/meeting-privacy)、[プライバシーとセキュリティ](https://www.ze
 - [npmレジストリのz1llm](https://registry.npmjs.org/z1llm)：コマンドラインツールのバージョン、ライセンス、リリース日。
 - O Zero1LLM é um app para Windows, Macs com Apple Silicon, Linux e Android que, segundo o site, executa modelos abertos no seu dispositivo e acrescenta busca na web com fontes, trabalho com arquivos e gráficos e um navegador de IA com permissões. Esta análise reflete o [zero1llm.ai](https://www.zero1
+- Análise do Zero1LLM: IA local no Windows, Mac, Linux e Android com busca na web, chat com arquivos e navegador. Preços e privacidade segundo o fabricante.
 - **O Zero1LLM é um app de IA local para desktop e Android que, segundo o site, mantém chats e modelos locais no dispositivo e pode buscar na web ou usar um navegador com sua permissão.** O plano gratuito não expira; a PromptQuorum não testou o app.
-- Segundo o guia de instalação, o instalador do Windows é assinado e o app do Mac é assinado e autenticado pela Apple; o guia não diz se os pacotes Linux são assinados.
+- Segundo o guia de instalação, o instalador do Windows é assinado e o app do Mac é assinado e notarizado pela Apple; o guia não diz se os pacotes Linux são assinados.
 - Manutenção: os instaladores 0.4.0 de Windows e Linux são de 22 de dezembro de 2026, o do Mac de 1º de dezembro de 2026 e a ficha do Android de 16 de dezembro de 2026; não há aviso de abandono.
 - Base: site do fabricante e ficha do Google Play, lidos em 22 de dezembro de 2026, sem testes próprios.
 - Os modelos abertos vêm do Hugging Face. O app de desktop cobre Windows, macOS e Linux; o de Android executa um modelo no celular ou se conecta ao seu computador. A ferramenta de terminal z1llm é instalada via npm e usa o app de desktop; no macOS e no Linux, também pode servir modelos sem o app.
@@ -792,6 +806,9 @@
 - **Histórico.** O produto é novo: a publicação de apresentação do fabricante é de 7 de outubro de 2026 e a ficha do Google Play mostrava mais de 10 downloads em 22 de dezembro de 2026.
 - **Notas de versão.** Não há registro público de mudanças, então as alterações até a 0.4.0 de desktop não estão documentadas; só o registro do npm data os lançamentos da ferramenta de terminal (0.2.7 em 15 de dezembro de 2026).
 - Navegador de modelos e servidor local para downloads
+- Chat offline de código aberto com repositório público
+- Chat de desktop simples e aberto, com documentos locais
+- Chat com vários provedores, plano gratuito e planos pagos
 - As entradas dos concorrentes seguem a ficha de cada app no diretório da PromptQuorum; a licença do Jan aparece como variante da Apache 2.0 e o Msty como código fechado. Os detalhes mudam com frequência; confirme preço, licença e plataformas atuais na página de cada app.
 - O Zero1LLM funciona sem o app de desktop, por exemplo em um servidor?
 - Segundo as páginas de ajuda, z1llm serve executa modelos sem o app no macOS e no Linux, em um plano que inclua a API local (a página não diz qual); o Windows ainda não é compatível. Exige Node.js 20 ou mais novo, e a página diz que é novidade da versão 0.2.0 da ferramenta de terminal e foi mais test
@@ -803,6 +820,7 @@
 - Páginas de ajuda de [API local](https://www.zero1llm.ai/docs/local-api), [linha de comando](https://www.zero1llm.ai/docs/command-line), [uso sem o app](https://www.zero1llm.ai/docs/without-the-app), [reuniões](https://www.zero1llm.ai/docs/meetings), [privacidade em reuniões](https://www.zero1llm.ai/
 - [z1llm no registro do npm](https://registry.npmjs.org/z1llm): versão, licença e datas de lançamento da ferramenta de terminal.
 - Zero1LLM تطبيق لأنظمة Windows وأجهزة Mac بمعالجات Apple Silicon وLinux وAndroid، يشغّل وفق موقعه النماذج المفتوحة على جهازك ويضيف البحث على الويب مع المصادر والعمل على الملفات والرسوم البيانية ومتصفح ذكاء اصطناعي بإذن منك. تعكس هذه المراجعة ما ورد في [zero1llm.ai](https://www.zero1llm.ai/) كما قُرئ 
+- مراجعة Zero1LLM: ذكاء اصطناعي محلي على Windows وMac وLinux وAndroid مع بحث الويب ومحادثة الملفات والتحكم بالمتصفح، مع الأسعار والخصوصية بحسب الشركة.
 - **Zero1LLM تطبيق ذكاء اصطناعي محلي لأنظمة Windows وMac بمعالجات Apple Silicon وLinux وAndroid، ويُبقي وفق موقعه محادثاتك ونماذجك المحلية على جهازك، ويمكنه البحث على الويب أو استخدام المتصفح بإذنك.** الخطة المجانية بلا حد زمني؛ ولم تختبر PromptQuorum التطبيق.
 - بحسب دليل التثبيت، مثبّت Windows موقّع رقمياً وتطبيق Mac موقّع وموثّق من Apple؛ ولا يذكر الدليل هل حزم Linux موقّعة.
 - الصيانة: ملفات التثبيت 0.4.0 لنظامي Windows وLinux مؤرخة في 22 ديسمبر 2026، وملف Mac في 1 ديسمبر 2026، وحُدّثت صفحة Android في 16 ديسمبر 2026، فلا حاجة إلى تحذير التوقف.
@@ -827,6 +845,7 @@
 - **سجل الاستخدام.** المنتج حديث: مقال التعريف من الشركة مؤرخ في 7 أكتوبر 2026، وأظهرت صفحة Google Play أكثر من 10 تنزيلات في 22 ديسمبر 2026.
 - **ملاحظات الإصدار.** لم يُعثر على سجل تغييرات منشور، فالتغييرات حتى إصدار سطح المكتب 0.4.0 غير موثقة؛ وحده سجل npm يؤرخ إصدارات أداة سطر الأوامر (0.2.7 في 15 ديسمبر 2026).
 - متصفح نماذج وخادم محلي للنماذج المنزَّلة
+- دردشة مكتبية بسيطة مفتوحة المصدر مع مستندات محلية
 - تتبع بيانات المنافسين صفحة كل تطبيق في دليل PromptQuorum؛ وتظهر رخصة Jan كصيغة معدّلة من Apache 2.0 ويُدرج Msty كتطبيق مغلق المصدر. تتغير التفاصيل كثيرًا؛ تأكد من السعر والرخصة والمنصات الحالية في صفحة كل تطبيق.
 - هل يعمل Zero1LLM دون تطبيق سطح المكتب، مثلاً على خادم؟
 - بحسب صفحات المساعدة، يشغّل الأمر z1llm serve النماذج دون التطبيق على macOS وLinux ضمن خطة تتضمن الواجهة المحلية (دون ذكر أيها)؛ أما Windows فغير مدعوم بعد. ويتطلب Node.js 20 أو أحدث، وتقول الصفحة إن الميزة جديدة في الإصدار 0.2.0 من أداة سطر الأوامر وإنها جُرّبت أكثر على macOS.
@@ -838,6 +857,7 @@
 - صفحات المساعدة: [الواجهة المحلية](https://www.zero1llm.ai/docs/local-api) و[سطر الأوامر](https://www.zero1llm.ai/docs/command-line) و[التشغيل دون التطبيق](https://www.zero1llm.ai/docs/without-the-app) و[الاجتماعات](https://www.zero1llm.ai/docs/meetings) و[خصوصية الاجتماعات](https://www.zero1llm.ai/d
 - [z1llm في سجل npm](https://registry.npmjs.org/z1llm): إصدار أداة سطر الأوامر وترخيصها وتواريخ إصداراتها.
 - Zero1LLM 是一款面向 Windows、Apple Silicon Mac、Linux 和 Android 的应用。据其官网介绍，它在您自己的设备上运行开源模型，并提供带来源的网页搜索、文件与图表处理以及需授权的 AI 浏览器。本评测依据 2026 年 12 月 22 日查阅的 [zero1llm.ai](https://www.zero1llm.ai/)，当时 Windows 和 Linux 版下载为 0.4.0，Mac 版下载为 0.3.0。
+- Zero1LLM 评测：支持 Windows、Mac、Linux 和 Android 的本地 AI，提供网页搜索、文件对话与浏览器控制，价格和隐私以开发商说明为准。
 - **Zero1LLM 是一款支持 Windows、Apple Silicon Mac、Linux 和 Android 的本地 AI 应用。据官网称，聊天记录和本地模型保存在您的设备上，经您许可后还可搜索网页或操作浏览器。** 免费套餐不限时长；PromptQuorum 未测试该应用。
 - 据安装指南，Windows 安装程序带代码签名，Mac 应用已由 Apple 签名并公证；未说明 Linux 软件包是否签名。
 - 维护情况：Windows 和 Linux 的 0.4.0 安装包日期为 2026 年 12 月 22 日，Mac 安装包为 2026 年 12 月 1 日，Android 页面于 2026 年 12 月 16 日更新，无需标注停更警告。
@@ -867,6 +887,7 @@
 - 帮助页面：[本地 API](https://www.zero1llm.ai/docs/local-api)、[命令行](https://www.zero1llm.ai/docs/command-line)、[无需应用运行](https://www.zero1llm.ai/docs/without-the-app)、[会议](https://www.zero1llm.ai/docs/meetings)、[会议隐私](https://www.zero1llm.ai/docs/meeting-privacy)和[隐私与安全](https://www.zero1llm.ai/docs/privacy)
 - [npm 注册表中的 z1llm](https://registry.npmjs.org/z1llm)：命令行工具的版本、许可证和发布日期。
 - Zero1LLM은 Windows, Apple Silicon Mac, Linux, Android용 앱입니다. 웹사이트에 따르면 오픈 모델을 사용자의 기기에서 실행하고, 출처가 표시되는 웹 검색, 파일·차트 작업, 권한 기반 AI 브라우저를 더합니다. 이 리뷰는 2026년 12월 22일에 읽은 [zero1llm.ai](https://www.zero1llm.ai/) 내용을 반영하며, 당시 다운로드는 Windows·Linux가 0.4.0, Mac이 0.3.0 버전이었습니다.
+- Zero1LLM 리뷰: Windows, Mac, Linux, Android용 로컬 AI. 웹 검색, 파일 대화, 브라우저 제어, 제작사 설명 기준 요금과 개인정보.
 - **Zero1LLM은 Windows, Apple Silicon Mac, Linux, Android용 로컬 AI 앱입니다. 웹사이트에 따르면 채팅과 로컬 모델은 기기에 보관되며, 허용하면 웹 검색이나 브라우저 조작도 할 수 있습니다.** 무료 플랜은 기간 제한이 없습니다. PromptQuorum은 앱을 시험하지 않았습니다.
 - 설치 안내에 따르면 Windows 설치 파일은 코드 서명되었고 Mac 앱은 서명과 공증을 받았습니다. Linux 패키지의 서명 여부는 언급되지 않습니다.
 - 유지 관리: Windows·Linux 0.4.0 설치 파일은 2026년 12월 22일, Mac 설치 파일은 2026년 12월 1일 날짜이고 Android 등록 정보는 2026년 12월 16일에 업데이트되어 방치 경고 대상이 아닙니다.
@@ -886,7 +907,7 @@
 - [개인정보 처리방침](https://www.zero1llm.ai/privacy)(2026년 11월 13일 시행, 2026년 12월 21일 최종 수정)에 따르면 호스팅 모델에 보내는 메시지는 제작사 서버를 거쳐 미국의 DeepInfra, Fireworks AI, OpenRouter로 전달됩니다. 방침은 제작사가 이 메시지의 내용을 저장하거나 기록하지 않고 사용 횟수만 기록한다고 밝히며, 세 제공업체가 보관하는 내용은 이 설명에 포함되지 않습니다. 휴대폰과 컴퓨터 간 메시지도 제작사 서버가 중계하며 응답이 끝난 뒤 2분, 컴퓨터가 가져
 - 방침은 회사를 GDPR상의 관리자이자 인도 디지털 개인정보 보호법(DPDP)상의 Data Fiduciary로 규정하고, 주요 서버는 인도(Google Cloud 뭄바이 리전)에 두며 일부 제공업체는 미국에서 데이터를 처리한다고 밝힙니다. EEA에서의 이전에는 유럽연합 집행위원회의 표준계약조항을 적용합니다. 이름과 이메일 주소 같은 계정 정보를 나열하는 반면 Google Play의 데이터 보안 항목에는 개발자 신고로 수집되는 데이터도 제3자와 공유되는 데이터도 없다고 표시되어 있으니 결정하기 전에 둘 다 확인하십시오. 회의의 경우 도
 - **소스 코드.** 데스크톱 앱의 저장소 링크가 없습니다. 명령줄 도구 z1llm의 npm 패키지는 MIT 라이선스를 표기하지만, 거기에 적힌 저장소는 2026년 12월 22일에 "찾을 수 없음"으로 응답해 개인정보 관련 설명을 코드로 확인할 수 없습니다.
-- **운영 이력.** 새 제품입니다. 제작사의 소개 글 날짜는 2026년 10월 7일이며, Google Play 등록 정보에는 2026년 12월 22일 기준 다운로드 10회 이상으로 표시되었습니다.
+- **운영 이력.** 새 제품입니다. 제작사의 소개 글 날짜는 2026년 10월 7일이며, Google Play 등록 정보에는 2026년 12월 22일에 다운로드 10회 이상으로 표시되었습니다.
 - **릴리스 노트.** 공개된 변경 기록을 찾지 못해 데스크톱 0.4.0까지의 변경 내용은 문서화되어 있지 않습니다. 날짜를 확인할 수 있는 것은 npm 레지스트리의 명령줄 도구 릴리스뿐입니다(0.2.7은 2026년 12월 15일).
 - 경쟁 제품 항목은 PromptQuorum 디렉터리의 각 앱 등록 정보를 따르며, Jan의 라이선스는 Apache 2.0 변형으로, Msty는 비공개 소스로 표기합니다. 자세한 정보는 자주 바뀝니다. 현재 가격, 라이선스, 플랫폼은 각 앱의 공식 페이지에서 확인하십시오.
 - Zero1LLM을 데스크톱 앱 없이, 예를 들어 서버에서 실행할 수 있습니까?
@@ -895,6 +916,6 @@
 - 도움말 페이지에 따르면 가능합니다. 내 컴퓨터에서 봇 없이 녹음한 뒤 전사본, 요약, 할 일을 만듭니다. 회의 언어는 영어, 스페인어, 프랑스어, 독일어, 포르투갈어, 이탈리아어, 힌디어, 중국어, 일본어, 한국어, 아랍어이며 영어 외에는 모두 베타입니다. 참가자에게 알리고 법적으로 필요한 동의를 받는 일은 약관상 사용자의 몫입니다.
 - Zero1LLM은 계정 데이터를 어디에 보관합니까?
 - 개인정보 처리방침에 따르면 주요 서버는 인도(Google Cloud 뭄바이 리전)에 있고 일부 제공업체는 미국에서 데이터를 처리하며, EEA에서의 이전에는 표준계약조항을 적용합니다. 로컬 모델과의 채팅은 기기에 남는다고 제작사는 밝힙니다.
-- [Zero1LLM 웹사이트](https://www.zero1llm.ai/)와 [다운로드 페이지](https://www.zero1llm.ai/download): 버전, 설치 파일, 요구 사항(2026년 12월 22일 기준).
+- [Zero1LLM 웹사이트](https://www.zero1llm.ai/)와 [다운로드 페이지](https://www.zero1llm.ai/download): 버전, 설치 파일, 요구 사항(2026년 12월 22일에 읽음).
 - 도움말 페이지 [로컬 API](https://www.zero1llm.ai/docs/local-api), [명령줄](https://www.zero1llm.ai/docs/command-line), [앱 없이 사용](https://www.zero1llm.ai/docs/without-the-app), [회의](https://www.zero1llm.ai/docs/meetings), [회의 개인정보](https://www.zero1llm.ai/docs/meeting-privacy), [개인정보 및 보안](https://www.zero1llm.
 - [npm 레지스트리의 z1llm](https://registry.npmjs.org/z1llm): 명령줄 도구의 버전, 라이선스, 릴리스 날짜.
