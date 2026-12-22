@@ -153,7 +153,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Quick Answers About Quantization on 6 GB VRAM',
         faqs: [
           {
-            q: 'How do I choose a quantization level for an LLM based on VRAM requirements?',
+            q: 'How do I choose an LLM quantization level for 6GB VRAM requirements?',
             a: 'Add the model file, the KV cache for the context length you need and some room for the runtime and display, then take the highest level that still fits. File size ≈ parameters × bits per weight ÷ 8; KV cache = 2 × layers × KV heads × head dimension × tokens × bytes per value. For an 8B model on 6 GB this gives Q4_K_M: 5.03 GB plus 0.56 GiB at 4k is about 5.25 GiB (calculated). Check the result with `ollama ps`.',
           },
           {
@@ -177,7 +177,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             a: 'Both fit. Qwen3 4B at Q8_0 is a 4.28 GB file, about 4.55 GiB with a 4k cache; Qwen3 8B at Q3_K_M is a 4.12 GB third-party file (unsloth), about 4.40 GiB with a 4k cache (both calculated). PromptQuorum has not benchmarked the two and found no source that compares them; the llama.cpp perplexity table only compares levels of one model (Q8_0 +0.02%, Q3_K_M +10.5% on Llama 3 8B). Test both on your own prompts.',
           },
           {
-            q: 'Does Qwen3 4B run on 6 GB VRAM, and at which quantization?',
+            q: 'What is Qwen3 4B performance on 6GB VRAM, and at which quantization does it run?',
             a: 'Yes, at every level in Qwen\'s GGUF repository: Q4_K_M is 2.50 GB, Q5_K_M 2.89 GB, Q6_K 3.31 GB and Q8_0 4.28 GB. With a 4k KV cache of 0.56 GiB (calculated), even Q8_0 totals about 4.55 GiB. Generation speed depends on your GPU, and PromptQuorum has not measured it.',
           },
           {
