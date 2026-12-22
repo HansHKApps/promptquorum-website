@@ -43,6 +43,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "brave-leo-review",
+        "title": "Brave Leo Review: Browser AI Assistant with Local Models",
+        "url": "/power-local-llm/brave-leo-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "codepilot-review",
         "title": "CodePilot Review: Multi-Model AI Agent Desktop Client",
         "url": "/power-local-llm/codepilot-review",
@@ -72,17 +80,9 @@
         "url": "/power-local-llm/idefics-review",
         "dateModified": "2026-12-22",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kiln-review",
-        "title": "Kiln Review: Free AI Workbench for Evals, Synthetic Data and Fine-Tuning",
-        "url": "/power-local-llm/kiln-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
       }
     ],
-    "totalCount": 470,
+    "totalCount": 476,
     "capped": true
   },
   "llama.cpp": {
@@ -909,6 +909,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "lobsterai-review",
+        "title": "LobsterAI Review: Desktop AI Agent for Files and Tasks",
+        "url": "/power-local-llm/lobsterai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "perfect-memory-review",
         "title": "Perfect Memory AI Review: Searchable Screen and Meeting Memory",
         "url": "/power-local-llm/perfect-memory-review",
@@ -938,17 +946,9 @@
         "url": "/local-llms/best-ai-coding-assistant-local-llm",
         "dateModified": "2026-12-20",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "llm-quantization-explained",
-        "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-        "url": "/local-llms/llm-quantization-explained",
-        "dateModified": "2026-12-20",
-        "tier": "about"
       }
     ],
-    "totalCount": 226,
+    "totalCount": 228,
     "capped": true
   },
   "Atomic Chat": {
@@ -2270,7 +2270,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 67,
+    "totalCount": 68,
     "capped": true
   },
   "LibreChat": {
@@ -9435,6 +9435,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "pandawiki-review",
+        "title": "PandaWiki Review: Open-Source AI Wiki and Knowledge Base You Host on Linux",
+        "url": "/power-local-llm/pandawiki-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "exo-review",
         "title": "exo Review: Distributed AI Inference Across Multiple Devices",
         "url": "/power-local-llm/exo-review",
@@ -9450,7 +9458,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "Onyx": {
@@ -11166,7 +11174,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 48,
+    "totalCount": 49,
     "capped": true
   },
   "FluidVoice": {
@@ -14717,6 +14725,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "weknora-review",
+        "title": "WeKnora Review: Self-Hosted Document Q&A, Agents and Wiki from Tencent",
+        "url": "/power-local-llm/weknora-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "plano-review",
         "title": "Plano Review: The Envoy-Based AI Proxy for Agentic Apps",
         "url": "/power-local-llm/plano-review",
@@ -14748,7 +14764,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 8,
+    "totalCount": 9,
     "capped": false
   },
   "little-coder": {
@@ -15059,6 +15075,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "weknora-review",
+        "title": "WeKnora Review: Self-Hosted Document Q&A, Agents and Wiki from Tencent",
+        "url": "/power-local-llm/weknora-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "docsgpt-review",
         "title": "DocsGPT Review: Self-Hosted Document AI and Agents",
         "url": "/power-local-llm/docsgpt-review",
@@ -15072,17 +15096,9 @@
         "url": "/local-llms/corporate-rag-local-llms",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-rag-2026",
-        "title": "Local RAG 2026: Build Document Q&A Systems Without Cloud APIs",
-        "url": "/local-llms/local-rag-2026",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "Mission Control": {
@@ -15550,7 +15566,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 30,
+    "totalCount": 31,
     "capped": true
   },
   "Rapid-MLX": {
@@ -16046,7 +16062,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 20,
+    "totalCount": 21,
     "capped": true
   },
   "web-search-mcp": {
@@ -17749,6 +17765,72 @@
       }
     ],
     "totalCount": 2,
+    "capped": false
+  },
+  "Brave Leo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "brave-leo-review",
+        "title": "Brave Leo Review: Browser AI Assistant with Local Models",
+        "url": "/power-local-llm/brave-leo-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "QwenPaw": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "qwenpaw-review",
+        "title": "QwenPaw Review: Personal AI Agent with a Local Runtime",
+        "url": "/power-local-llm/qwenpaw-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "LobsterAI": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "lobsterai-review",
+        "title": "LobsterAI Review: Desktop AI Agent for Files and Tasks",
+        "url": "/power-local-llm/lobsterai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
     "capped": false
   },
   "Vostlinx": {
@@ -21041,6 +21123,72 @@
       }
     ],
     "totalCount": 1,
+    "capped": false
+  },
+  "WeKnora": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "weknora-review",
+        "title": "WeKnora Review: Self-Hosted Document Q&A, Agents and Wiki from Tencent",
+        "url": "/power-local-llm/weknora-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "PandaWiki": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pandawiki-review",
+        "title": "PandaWiki Review: Open-Source AI Wiki and Knowledge Base You Host on Linux",
+        "url": "/power-local-llm/pandawiki-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "NoteDiscovery": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "notediscovery-review",
+        "title": "NoteDiscovery Review: Self-Hosted Markdown Notes with MCP and Ollama",
+        "url": "/power-local-llm/notediscovery-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
+      }
+    ],
+    "totalCount": 2,
     "capped": false
   }
 }

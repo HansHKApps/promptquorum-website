@@ -465,6 +465,12 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'snapotter': 'snapotter',
   'photonix': 'photonix',
   'lingarr': 'lingarr',
+  'weknora': 'weknora',
+  'pandawiki': 'pandawiki',
+  'notediscovery': 'notediscovery',
+  'brave-leo':                            'brave-leo',
+  'qwenpaw':                              'qwenpaw',
+  'lobsterai':                            'lobsterai',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)
