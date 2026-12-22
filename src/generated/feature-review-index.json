@@ -2099,6 +2099,16 @@
     "urlSlug": "voicetypr-review",
     "url": "/power-local-llm/voicetypr-review"
   },
+  "smart-second-brain": {
+    "cluster": "power-local-llm",
+    "urlSlug": "smart-second-brain-review",
+    "url": "/power-local-llm/smart-second-brain-review"
+  },
+  "openchatcut": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openchatcut-review",
+    "url": "/power-local-llm/openchatcut-review"
+  },
   "miosub": {
     "cluster": "power-local-llm",
     "urlSlug": "miosub-review",
@@ -2119,10 +2129,10 @@
     "urlSlug": "appflowy-review",
     "url": "/power-local-llm/appflowy-review"
   },
-  "everywhere": {
+  "notegen": {
     "cluster": "power-local-llm",
-    "urlSlug": "everywhere-review",
-    "url": "/power-local-llm/everywhere-review"
+    "urlSlug": "notegen-review",
+    "url": "/power-local-llm/notegen-review"
   },
   "airunner": {
     "cluster": "power-local-llm",
@@ -2143,6 +2153,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
+  },
+  "kangaroo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kangaroo-review",
+    "url": "/power-local-llm/kangaroo-review"
   },
   "codepilot": {
     "cluster": "power-local-llm",

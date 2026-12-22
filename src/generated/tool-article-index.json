@@ -19,14 +19,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "everywhere-review",
-        "title": "Everywhere Review: Desktop AI Agent That Reads Your Active Window",
-        "url": "/power-local-llm/everywhere-review",
-        "dateModified": "2026-12-22",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "langchain-review",
         "title": "LangChain Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/langchain-review",
@@ -80,9 +72,17 @@
         "url": "/power-local-llm/weaviate-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-android-2026",
+        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
+        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "dateModified": "2026-12-21",
+        "tier": "about"
       }
     ],
-    "totalCount": 451,
+    "totalCount": 453,
     "capped": true
   },
   "llama.cpp": {
@@ -948,7 +948,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 219,
+    "totalCount": 221,
     "capped": true
   },
   "Atomic Chat": {
@@ -10979,6 +10979,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "smart-second-brain-review",
+        "title": "Smart Second Brain Review: Free Obsidian Plugin With Search, Topic Graph and a Local or Cloud AI Agent",
+        "url": "/power-local-llm/smart-second-brain-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -11016,17 +11024,9 @@
         "url": "/power-local-llm/deepchat-review",
         "dateModified": "2026-12-20",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-science-desktop-review",
-        "title": "Open Science Desktop Review: Free AI Research Workbench for Your Own Files",
-        "url": "/power-local-llm/open-science-desktop-review",
-        "dateModified": "2026-12-19",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 40,
+    "totalCount": 41,
     "capped": true
   },
   "FluidVoice": {
@@ -13977,6 +13977,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "smart-second-brain-review",
+        "title": "Smart Second Brain Review: Free Obsidian Plugin With Search, Topic Graph and a Local or Cloud AI Agent",
+        "url": "/power-local-llm/smart-second-brain-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -14030,17 +14038,9 @@
         "url": "/local-llms/local-ai-code-review-vs-coderabbit",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "qwen-local-gdpr-setup-guide-2026",
-        "title": "How to Set Up Qwen Locally for GDPR-Conscious Workflows",
-        "url": "/local-llms/qwen-local-gdpr-setup-guide-2026",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 12,
+    "totalCount": 13,
     "capped": true
   },
   "WebBrain": {
@@ -15035,6 +15035,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "smart-second-brain-review",
+        "title": "Smart Second Brain Review: Free Obsidian Plugin With Search, Topic Graph and a Local or Cloud AI Agent",
+        "url": "/power-local-llm/smart-second-brain-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "reins-review",
         "title": "Reins Review: iPhone Chat App for Ollama and LM Studio",
         "url": "/power-local-llm/reins-review",
@@ -15048,17 +15056,9 @@
         "url": "/power-local-llm/mlxcel-review",
         "dateModified": "2026-12-14",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "70b-models-consumer-hardware",
-        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
-        "url": "/local-llms/70b-models-consumer-hardware",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 15,
+    "totalCount": 16,
     "capped": true
   },
   "openai-edge-tts": {
@@ -15155,14 +15155,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "everywhere-review",
-        "title": "Everywhere Review: Desktop AI Agent That Reads Your Active Window",
-        "url": "/power-local-llm/everywhere-review",
-        "dateModified": "2026-12-22",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "langchain-review",
         "title": "LangChain Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/langchain-review",
@@ -15190,6 +15182,14 @@
         "slug": "note-companion-review",
         "title": "Note Companion Review: Obsidian Plugin With Cloud Subscription or Self-Hosted Backend",
         "url": "/power-local-llm/note-companion-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "notegen-review",
+        "title": "NoteGen Review: Local-First Markdown Notes App with AI You Configure",
+        "url": "/power-local-llm/notegen-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
@@ -17941,6 +17941,42 @@
     "totalCount": 2,
     "capped": false
   },
+  "Smart Second Brain": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "smart-second-brain-review",
+        "title": "Smart Second Brain Review: Free Obsidian Plugin With Search, Topic Graph and a Local or Cloud AI Agent",
+        "url": "/power-local-llm/smart-second-brain-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "OpenChatCut": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "openchatcut-review",
+        "title": "OpenChatCut Review: AI Video Editor With a Chat Agent",
+        "url": "/power-local-llm/openchatcut-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "MioSub": {
     "articles": [
       {
@@ -18021,91 +18057,27 @@
     "totalCount": 2,
     "capped": false
   },
-  "Everywhere": {
+  "NoteGen": {
     "articles": [
       {
         "cluster": "power-local-llm",
-        "slug": "everywhere-review",
-        "title": "Everywhere Review: Desktop AI Agent That Reads Your Active Window",
-        "url": "/power-local-llm/everywhere-review",
+        "slug": "notegen-review",
+        "title": "NoteGen Review: Local-First Markdown Notes App with AI You Configure",
+        "url": "/power-local-llm/notegen-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "us-state-ai-employment-laws-compliance",
-        "title": "US State AI Employment Laws: What Actually Applies to Your Hiring Process",
-        "url": "/power-local-llm/us-state-ai-employment-laws-compliance",
-        "dateModified": "2026-12-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-12-18",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "cursor-local-mode-review",
-        "title": "Cursor (Now Grok Build) \"Local Mode\": Does It Really Run Local Models?",
-        "url": "/power-local-llm/cursor-local-mode-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "izwi-review",
-        "title": "Izwi Review: Local Voice AI for TTS, STT, and Cloning",
-        "url": "/power-local-llm/izwi-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-electricity-cost-balcony-solar-2026",
-        "title": "What Running a Local LLM Costs in Electricity — and Can Balcony Solar Offset It? (2026)",
-        "url": "/power-local-llm/local-llm-electricity-cost-balcony-solar",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-tts-mac",
-        "title": "Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon",
-        "url": "/power-local-llm/best-local-tts-mac",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-tts-for-ollama",
-        "title": "Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup",
-        "url": "/power-local-llm/best-tts-for-ollama",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lm-studio-vs-jan-vs-gpt4all-2026",
-        "title": "LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026",
-        "url": "/power-local-llm/lm-studio-vs-jan-vs-gpt4all",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "oriveo-review",
-        "title": "Oriveo Review: Bring-Your-Own-Key Multi-Model AI Chat",
-        "url": "/power-local-llm/oriveo-review",
-        "dateModified": "2026-12-13",
-        "tier": "mentioned"
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
       }
     ],
-    "totalCount": 14,
-    "capped": true
+    "totalCount": 2,
+    "capped": false
   },
   "AI Runner": {
     "articles": [
@@ -18260,6 +18232,20 @@
         "slug": "grist-review",
         "title": "Grist Review: Open-Source Relational Spreadsheet",
         "url": "/power-local-llm/grist-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Kangaroo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kangaroo-review",
+        "title": "Kangaroo Review: AI-Assisted SQL Client for Eight Databases",
+        "url": "/power-local-llm/kangaroo-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
