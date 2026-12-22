@@ -31,7 +31,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'Rollback takes under 5 minutes with version control configured in advance',
       'Three mandatory gates: automated regression tests (≥90% pass rate), peer review, security scan',
       'Audit trail must record who, what, when, why, and gate outcomes',
-      'EU AI Act: high-risk obligations for Annex III systems now apply from 2 December 2027 (Regulation (EU) 2026/1744); documentation and traceability stay core requirements',
+      'EU AI Act: high-risk obligations for Annex III systems apply from 2 December 2027 (Regulation (EU) 2026/1744; previously 2 August 2026); documentation and traceability stay core requirements',
       'Minimum viable stack: Git + Braintrust, Langfuse or Promptfoo',
     ],
     toc: [
@@ -230,7 +230,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**The EU AI Act timeline changed in 2026.** Regulation (EU) 2026/1744 (the Digital Omnibus on AI) entered into force on 27 July 2026. It moves the high-risk obligations for Annex III systems (for example hiring, credit scoring, and education) from 2 August 2026 to 2 December 2027, and for AI embedded in regulated products to 2 August 2028.',
-          'The AI Act does not mention prompt governance by name. It requires risk management, documentation, record-keeping, and human oversight for high-risk systems, and the prompts that drive such a system are part of what you document and keep records of. The NIST AI RMF is voluntary guidance with the same direction: documented accountability, traceability, and incident response. This is general information, not legal advice.',
+          'The AI Act does not mention prompt governance by name. It requires risk management, documentation, record-keeping, and human oversight for high-risk systems, and the prompts that drive such a system can be part of what you document and keep records of. The NIST AI RMF is voluntary guidance with the same direction: documented accountability, traceability, and incident response. This is general information, not legal advice.',
         ],
       },
       best_practices: {
@@ -284,7 +284,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'How do you govern system prompts?', a: 'Version each system prompt separately with a named owner and tag, record the model version it was tested on, load it by tag from deployment config, and re-run the regression suite whenever the prompt or the model changes. For prompt chains, version and test the whole chain together.' },
           { q: 'How do I roll back a bad prompt in production?', a: 'Store every deployed prompt with a version tag in Git or a prompt-management tool. When a regression is detected, revert to the previous version in your deployment config and redeploy. This takes under 5 minutes if version control is set up in advance.' },
           { q: 'Does the NIST AI Risk Management Framework require prompt governance?', a: 'No. The NIST AI RMF 1.0 (2023) is voluntary guidance. It recommends governance controls including accountability, traceability, risk assessment before deployment, and incident response, and prompt version control and review gates support all of them.' },
-          { q: 'Does the EU AI Act require prompt governance?', a: 'The EU AI Act does not name prompt governance. It requires risk management, documentation, record-keeping, and human oversight for high-risk AI systems, and the prompts that drive such a system are part of what you document. Regulation (EU) 2026/1744 moved the Annex III high-risk obligations to 2 December 2027 (Annex I products: 2 August 2028). Version control, review gates, and audit trails help you trace prompt changes. This is general information, not legal advice.' },
+          { q: 'Does the EU AI Act require prompt governance?', a: 'The EU AI Act does not name prompt governance. It requires risk management, documentation, record-keeping, and human oversight for high-risk AI systems, and the prompts that drive such a system can be part of what you document. Regulation (EU) 2026/1744 moved the Annex III high-risk obligations to 2 December 2027 (Annex I products: 2 August 2028). Version control, review gates, and audit trails help you trace prompt changes. This is general information, not legal advice.' },
           { q: 'How is prompt governance different from model governance?', a: 'Model governance covers model selection, training, bias testing, and deployment policies. Prompt governance covers what instructions are given to a deployed model. Both are required in regulated environments; they are complementary but distinct.' },
           { q: 'What should an audit trail for prompts contain?', a: 'A prompt audit trail must record: prompt text at each version, who changed it, when, why, which tests it passed, who approved deployment, and any incidents attributed to it. The trail must be queryable — if an auditor asks what prompt was live at a specific time, you should be able to answer in under 5 minutes.' },
           { q: 'What should be versioned together with a prompt?', a: 'Version the prompt text together with the model identifier, decoding settings such as temperature and top-p, tool descriptions and retrieval settings, because a change to any of them can alter outputs while the text stays the same. One version record per combination lets a rollback restore a consistent set.' },
@@ -347,7 +347,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'Rollback dauert mit vorab konfigurierter Versionskontrolle unter 5 Minuten',
       'Drei Pflicht-Gates: automatisierte Regressionstests (≥90 % Bestehensquote), Peer-Review, Sicherheitsscan',
       'Der Audit-Trail muss Wer, Was, Wann, Warum und die Gate-Ergebnisse erfassen',
-      'EU-KI-Verordnung (AI Act): Die Pflichten für Hochrisiko-Systeme nach Anhang III (Annex III) gelten jetzt ab dem 2. Dezember 2027 (Verordnung (EU) 2026/1744); Dokumentation und Rückverfolgbarkeit bleiben zentrale Anforderungen',
+      'EU-KI-Verordnung (AI Act): Die Pflichten für Hochrisiko-Systeme nach Anhang III (Annex III) gelten ab dem 2. Dezember 2027 (Verordnung (EU) 2026/1744; zuvor 2. August 2026); Dokumentation und Rückverfolgbarkeit bleiben zentrale Anforderungen',
       'Minimaler Stack: Git + Braintrust, Langfuse oder Promptfoo',
     ],
     toc: [
@@ -546,7 +546,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**Der Zeitplan der EU-KI-Verordnung hat sich 2026 geändert.** Die Verordnung (EU) 2026/1744 (der Digital Omnibus zur KI) ist am 27. Juli 2026 in Kraft getreten. Sie verschiebt die Hochrisiko-Pflichten für Systeme nach Anhang III (Annex III; zum Beispiel Personalauswahl, Kreditwürdigkeitsprüfung und Bildung) vom 2. August 2026 auf den 2. Dezember 2027 und für KI in regulierten Produkten auf den 2. August 2028.',
-          'Die KI-Verordnung nennt Prompt-Governance nicht ausdrücklich. Sie verlangt für Hochrisiko-Systeme Risikomanagement, Dokumentation, Aufzeichnung und menschliche Aufsicht, und die Prompts, die ein solches System steuern, gehören zu dem, was Sie dokumentieren und aufzeichnen. Das NIST AI RMF ist ein freiwilliger Leitfaden mit derselben Stoßrichtung: dokumentierte Verantwortlichkeit, Rückverfolgbarkeit und Incident Response. Dies sind allgemeine Informationen, keine Rechtsberatung.',
+          'Die KI-Verordnung nennt Prompt-Governance nicht ausdrücklich. Sie verlangt für Hochrisiko-Systeme Risikomanagement, Dokumentation, Aufzeichnung und menschliche Aufsicht, und die Prompts, die ein solches System steuern, können zu dem gehören, was Sie dokumentieren und aufzeichnen. Das NIST AI RMF ist ein freiwilliger Leitfaden mit derselben Stoßrichtung: dokumentierte Verantwortlichkeit, Rückverfolgbarkeit und Incident Response. Dies sind allgemeine Informationen, keine Rechtsberatung.',
         ],
       },
       best_practices: {
@@ -600,7 +600,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Wie steuert man System-Prompts?', a: 'Versionieren Sie jeden System-Prompt einzeln mit einem benannten Eigentümer und einem Tag, halten Sie die Modellversion fest, auf der er getestet wurde, laden Sie ihn per Tag aus der Deployment-Konfiguration und führen Sie die Regressionssuite erneut aus, sobald sich Prompt oder Modell ändern. Bei Prompt-Ketten versionieren und testen Sie die gesamte Kette gemeinsam.' },
           { q: 'Wie rolle ich einen fehlerhaften Prompt in der Produktion zurück?', a: 'Speichern Sie jeden deployten Prompt mit einem Versions-Tag in Git oder einem Prompt-Management-Tool. Wird eine Regression erkannt, setzen Sie in Ihrer Deployment-Konfiguration auf die vorherige Version zurück und deployen neu. Das dauert unter 5 Minuten, wenn die Versionskontrolle vorab eingerichtet ist.' },
           { q: 'Verlangt das NIST AI Risk Management Framework Prompt-Governance?', a: 'Nein. Das NIST AI RMF 1.0 (2023) ist ein freiwilliger Leitfaden. Er empfiehlt Governance-Kontrollen wie Verantwortlichkeit, Rückverfolgbarkeit, Risikobewertung vor dem Deployment und Incident Response, und Versionskontrolle sowie Review-Gates für Prompts unterstützen all diese Punkte.' },
-          { q: 'Verlangt die EU-KI-Verordnung Prompt-Governance?', a: 'Die EU-KI-Verordnung (EU AI Act) nennt Prompt-Governance nicht ausdrücklich. Sie verlangt für Hochrisiko-KI-Systeme Risikomanagement, Dokumentation, Aufzeichnung und menschliche Aufsicht, und die Prompts, die ein solches System steuern, gehören zu dem, was Sie dokumentieren. Die Verordnung (EU) 2026/1744 hat die Hochrisiko-Pflichten nach Anhang III (Annex III) auf den 2. Dezember 2027 verschoben (Produkte nach Anhang I (Annex I): 2. August 2028). Versionskontrolle, Review-Gates und Audit-Trails helfen, Prompt-Änderungen nachzuvollziehen. Dies sind allgemeine Informationen, keine Rechtsberatung.' },
+          { q: 'Verlangt die EU-KI-Verordnung Prompt-Governance?', a: 'Die EU-KI-Verordnung (EU AI Act) nennt Prompt-Governance nicht ausdrücklich. Sie verlangt für Hochrisiko-KI-Systeme Risikomanagement, Dokumentation, Aufzeichnung und menschliche Aufsicht, und die Prompts, die ein solches System steuern, können zu dem gehören, was Sie dokumentieren. Die Verordnung (EU) 2026/1744 hat die Hochrisiko-Pflichten nach Anhang III (Annex III) auf den 2. Dezember 2027 verschoben (Produkte nach Anhang I (Annex I): 2. August 2028). Versionskontrolle, Review-Gates und Audit-Trails helfen, Prompt-Änderungen nachzuvollziehen. Dies sind allgemeine Informationen, keine Rechtsberatung.' },
           { q: 'Wie unterscheidet sich Prompt-Governance von Modell-Governance?', a: 'Modell-Governance umfasst Modellauswahl, Training, Bias-Tests und Deployment-Richtlinien. Prompt-Governance umfasst, welche Anweisungen einem deployten Modell gegeben werden. In regulierten Umgebungen sind beide erforderlich; sie ergänzen sich, sind aber verschieden.' },
           { q: 'Was sollte ein Audit-Trail für Prompts enthalten?', a: 'Ein Prompt-Audit-Trail muss erfassen: den Prompt-Text jeder Version, wer ihn geändert hat, wann, warum, welche Tests er bestanden hat, wer das Deployment genehmigt hat und alle ihm zugeordneten Vorfälle. Der Trail muss abfragbar sein — fragt ein Auditor, welcher Prompt zu einem bestimmten Zeitpunkt live war, sollten Sie das in unter 5 Minuten beantworten können.' },
           { q: 'Was sollte zusammen mit einem Prompt versioniert werden?', a: 'Versionieren Sie den Prompt-Text gemeinsam mit Modellkennung, Decoding-Einstellungen wie Temperature und Top-p, Tool-Beschreibungen und Retrieval-Einstellungen, denn jede dieser Änderungen kann die Ausgaben verändern, obwohl der Text gleich bleibt. Ein Versionseintrag pro Kombination stellt bei einem Rollback einen konsistenten Stand wieder her.' },
@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'El rollback tarda menos de 5 minutos si el control de versiones está configurado de antemano',
       'Tres gates obligatorios: pruebas de regresión automatizadas (≥90% de tasa de éxito), revisión por pares, escaneo de seguridad',
       'La traza de auditoría debe registrar quién, qué, cuándo, por qué y los resultados de los gates',
-      'EU AI Act: las obligaciones de alto riesgo para los sistemas del Annex III se aplican ahora desde el 2 de diciembre de 2027 (Regulation (EU) 2026/1744); la documentación y la trazabilidad siguen siendo requisitos centrales',
+      'EU AI Act: las obligaciones de alto riesgo para los sistemas del Annex III se aplican desde el 2 de diciembre de 2027 (Regulation (EU) 2026/1744; antes, 2 de agosto de 2026); la documentación y la trazabilidad siguen siendo requisitos centrales',
       'Stack mínimo viable: Git + Braintrust, Langfuse o Promptfoo',
     ],
     toc: [
@@ -862,7 +862,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**El calendario del EU AI Act cambió en 2026.** La Regulation (EU) 2026/1744 (el Digital Omnibus on AI) entró en vigor el 27 de julio de 2026. Aplaza las obligaciones de alto riesgo de los sistemas del Annex III (por ejemplo contratación, calificación crediticia y educación) del 2 de agosto de 2026 al 2 de diciembre de 2027, y las de la IA integrada en productos regulados al 2 de agosto de 2028.',
-          'La AI Act no menciona la gobernanza de prompts por su nombre. Exige gestión de riesgos, documentación, conservación de registros y supervisión humana para los sistemas de alto riesgo, y los prompts que impulsan un sistema así forman parte de lo que se documenta y de lo que se conservan registros. El NIST AI RMF es una guía voluntaria con la misma orientación: responsabilidad documentada, trazabilidad y respuesta a incidentes. Esta es información general, no asesoramiento jurídico.',
+          'La AI Act no menciona la gobernanza de prompts por su nombre. Exige gestión de riesgos, documentación, conservación de registros y supervisión humana para los sistemas de alto riesgo, y los prompts que impulsan un sistema así pueden formar parte de lo que se documenta y de lo que se conservan registros. El NIST AI RMF es una guía voluntaria con la misma orientación: responsabilidad documentada, trazabilidad y respuesta a incidentes. Esta es información general, no asesoramiento jurídico.',
         ],
       },
       best_practices: {
@@ -916,7 +916,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '¿Cómo se gobiernan los prompts de sistema?', a: 'Versione cada prompt de sistema por separado, con un responsable con nombre y una etiqueta, registre la versión del modelo con la que se probó, cárguelo por etiqueta desde la configuración de despliegue y vuelva a ejecutar la suite de regresión cada vez que cambie el prompt o el modelo. En las cadenas de prompts, versione y pruebe la cadena completa en conjunto.' },
           { q: '¿Cómo se revierte un prompt defectuoso en producción?', a: 'Almacene cada prompt desplegado con una etiqueta de versión en Git o en una herramienta de gestión de prompts. Cuando se detecte una regresión, vuelva a la versión anterior en la configuración de despliegue y despliegue de nuevo. Esto tarda menos de 5 minutos si el control de versiones está configurado de antemano.' },
           { q: '¿Exige el NIST AI Risk Management Framework la gobernanza de prompts?', a: 'No. El NIST AI RMF 1.0 (2023) es una guía voluntaria. Recomienda controles de gobernanza como la responsabilidad, la trazabilidad, la evaluación de riesgos antes del despliegue y la respuesta a incidentes, y el control de versiones de prompts y los gates de revisión respaldan todos ellos.' },
-          { q: '¿Exige el EU AI Act la gobernanza de prompts?', a: 'El EU AI Act no menciona la gobernanza de prompts por su nombre. Exige gestión de riesgos, documentación, conservación de registros y supervisión humana para los sistemas de IA de alto riesgo, y los prompts que impulsan un sistema así forman parte de lo que se documenta. La Regulation (EU) 2026/1744 aplazó las obligaciones de alto riesgo del Annex III al 2 de diciembre de 2027 (productos del Annex I: 2 de agosto de 2028). El control de versiones, los gates de revisión y las trazas de auditoría ayudan a rastrear los cambios de prompts. Esta es información general, no asesoramiento jurídico.' },
+          { q: '¿Exige el EU AI Act la gobernanza de prompts?', a: 'El EU AI Act no menciona la gobernanza de prompts por su nombre. Exige gestión de riesgos, documentación, conservación de registros y supervisión humana para los sistemas de IA de alto riesgo, y los prompts que impulsan un sistema así pueden formar parte de lo que se documenta. La Regulation (EU) 2026/1744 aplazó las obligaciones de alto riesgo del Annex III al 2 de diciembre de 2027 (productos del Annex I: 2 de agosto de 2028). El control de versiones, los gates de revisión y las trazas de auditoría ayudan a rastrear los cambios de prompts. Esta es información general, no asesoramiento jurídico.' },
           { q: '¿En qué se diferencia la gobernanza de prompts de la gobernanza de modelos?', a: 'La gobernanza de modelos abarca la selección del modelo, el entrenamiento, las pruebas de sesgo y las políticas de despliegue. La gobernanza de prompts abarca qué instrucciones se dan a un modelo ya desplegado. Ambas son necesarias en entornos regulados; son complementarias, pero distintas.' },
           { q: '¿Qué debe contener una traza de auditoría para prompts?', a: 'Una traza de auditoría de prompts debe registrar: el texto del prompt en cada versión, quién lo cambió, cuándo, por qué, qué pruebas superó, quién aprobó el despliegue y cualquier incidente atribuido a él. La traza debe poder consultarse: si un auditor pregunta qué prompt estaba en vivo en un momento concreto, debería poder responderse en menos de 5 minutos.' },
           { q: '¿Qué debe versionarse junto con un prompt?', a: 'Versione el texto del prompt junto con el identificador del modelo, los ajustes de decodificación como temperature y top-p, las descripciones de herramientas y los ajustes de recuperación, porque un cambio en cualquiera puede alterar las salidas aunque el texto no cambie. Un registro de versión por combinación permite que un rollback restaure un conjunto coherente.' },
@@ -979,7 +979,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'O rollback leva menos de 5 minutos com o controle de versões configurado com antecedência',
       'Três gates obrigatórios: testes de regressão automatizados (≥90% de aprovação), revisão por pares, varredura de segurança',
       'A trilha de auditoria deve registrar quem, o quê, quando, por quê e o resultado de cada gate',
-      'EU AI Act: as obrigações de alto risco para sistemas do Annex III passam a valer a partir de 2 de dezembro de 2027 (Regulamento (UE) 2026/1744); documentação e rastreabilidade continuam sendo requisitos centrais',
+      'EU AI Act: as obrigações de alto risco para sistemas do Annex III valem a partir de 2 de dezembro de 2027 (Regulamento (UE) 2026/1744; antes, 2 de agosto de 2026); documentação e rastreabilidade continuam sendo requisitos centrais',
       'Stack mínimo viável: Git + Braintrust, Langfuse ou Promptfoo',
     ],
     toc: [
@@ -1178,7 +1178,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**O cronograma do EU AI Act mudou em 2026.** O Regulamento (UE) 2026/1744 (o Digital Omnibus on AI) entrou em vigor em 27 de julho de 2026. Ele adia as obrigações de alto risco para sistemas do Annex III (por exemplo contratação, pontuação de crédito e educação) de 2 de agosto de 2026 para 2 de dezembro de 2027 e, para IA embutida em produtos regulamentados, para 2 de agosto de 2028.',
-          'O AI Act não menciona governança de prompts pelo nome. Ele exige gestão de riscos, documentação, registro de eventos e supervisão humana para sistemas de alto risco, e os prompts que conduzem esse sistema fazem parte do que você documenta e registra. O NIST AI RMF é uma orientação voluntária na mesma direção: responsabilização documentada, rastreabilidade e resposta a incidentes. Estas são informações gerais, não aconselhamento jurídico.',
+          'O AI Act não menciona governança de prompts pelo nome. Ele exige gestão de riscos, documentação, registro de eventos e supervisão humana para sistemas de alto risco, e os prompts que conduzem esse sistema podem fazer parte do que você documenta e registra. O NIST AI RMF é uma orientação voluntária na mesma direção: responsabilização documentada, rastreabilidade e resposta a incidentes. Estas são informações gerais, não aconselhamento jurídico.',
         ],
       },
       best_practices: {
@@ -1232,7 +1232,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Como governar system prompts?', a: 'Versione cada system prompt separadamente, com responsável nomeado e etiqueta, registre a versão do modelo em que foi testado, carregue-o pela etiqueta na configuração de implantação e execute a suíte de regressão de novo sempre que o prompt ou o modelo mudar. Em cadeias de prompts, versione e teste a cadeia inteira em conjunto.' },
           { q: 'Como reverter um prompt ruim em produção?', a: 'Guarde cada prompt implantado com uma etiqueta de versão no Git ou em uma ferramenta de gerenciamento de prompts. Quando uma regressão for detectada, volte para a versão anterior na configuração de implantação e implante de novo. Isso leva menos de 5 minutos se o controle de versões estiver configurado com antecedência.' },
           { q: 'O NIST AI Risk Management Framework exige governança de prompts?', a: 'Não. O NIST AI RMF 1.0 (2023) é uma orientação voluntária. Ele recomenda controles de governança como responsabilização, rastreabilidade, avaliação de riscos antes da implantação e resposta a incidentes, e o controle de versões de prompts e os gates de revisão apoiam todos eles.' },
-          { q: 'O EU AI Act exige governança de prompts?', a: 'O EU AI Act não menciona governança de prompts pelo nome. Ele exige gestão de riscos, documentação, registro de eventos e supervisão humana para sistemas de IA de alto risco, e os prompts que conduzem esse sistema fazem parte do que você documenta. O Regulamento (UE) 2026/1744 adiou as obrigações de alto risco do Annex III para 2 de dezembro de 2027 (produtos do Annex I: 2 de agosto de 2028). Controle de versões, gates de revisão e trilhas de auditoria ajudam a rastrear as alterações dos prompts. Estas são informações gerais, não aconselhamento jurídico.' },
+          { q: 'O EU AI Act exige governança de prompts?', a: 'O EU AI Act não menciona governança de prompts pelo nome. Ele exige gestão de riscos, documentação, registro de eventos e supervisão humana para sistemas de IA de alto risco, e os prompts que conduzem esse sistema podem fazer parte do que você documenta. O Regulamento (UE) 2026/1744 adiou as obrigações de alto risco do Annex III para 2 de dezembro de 2027 (produtos do Annex I: 2 de agosto de 2028). Controle de versões, gates de revisão e trilhas de auditoria ajudam a rastrear as alterações dos prompts. Estas são informações gerais, não aconselhamento jurídico.' },
           { q: 'Em que a governança de prompts difere da governança de modelos?', a: 'A governança de modelos cobre a escolha do modelo, o treinamento, os testes de viés e as políticas de implantação. A governança de prompts cobre quais instruções são dadas a um modelo já implantado. Ambas são necessárias em ambientes regulamentados; são complementares, mas distintas.' },
           { q: 'O que uma trilha de auditoria de prompts deve conter?', a: 'Uma trilha de auditoria de prompts deve registrar: o texto do prompt em cada versão, quem o alterou, quando, por quê, quais testes ele passou, quem aprovou a implantação e quaisquer incidentes atribuídos a ele. A trilha precisa ser consultável — se um auditor perguntar qual prompt estava no ar em determinado momento, você deve conseguir responder em menos de 5 minutos.' },
           { q: 'O que deve ser versionado junto com um prompt?', a: 'Versione o texto do prompt junto com o identificador do modelo, os parâmetros de decodificação como temperature e top-p, as descrições de ferramentas e as configurações de recuperação, porque a mudança em qualquer um deles pode alterar as saídas mesmo que o texto não mude. Um registro de versão por combinação faz o rollback restaurar um conjunto consistente.' },
@@ -1295,7 +1295,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'Le rollback prend moins de 5 minutes avec un contrôle de version configuré à l\'avance',
       'Trois gates obligatoires : tests de régression automatisés (taux de réussite ≥90%), revue par les pairs, scan de sécurité',
       'La piste d\'audit doit enregistrer qui, quoi, quand, pourquoi et les résultats des gates',
-      'EU AI Act : les obligations « haut risque » des systèmes de l\'Annex III s\'appliquent désormais à partir du 2 décembre 2027 (règlement (UE) 2026/1744) ; la documentation et la traçabilité restent des exigences centrales',
+      'EU AI Act : les obligations « haut risque » des systèmes de l\'Annex III s\'appliquent à partir du 2 décembre 2027 (règlement (UE) 2026/1744 ; auparavant 2 août 2026) ; la documentation et la traçabilité restent des exigences centrales',
       'Stack minimal viable : Git + Braintrust, Langfuse ou Promptfoo',
     ],
     toc: [
@@ -1494,7 +1494,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**Le calendrier de l\'EU AI Act a changé en 2026.** Le règlement (UE) 2026/1744 (l\'Omnibus numérique sur l\'IA) est entré en vigueur le 27 juillet 2026. Il reporte les obligations « haut risque » des systèmes de l\'Annex III (par exemple recrutement, scoring de crédit et éducation) du 2 août 2026 au 2 décembre 2027, et celles de l\'IA intégrée dans des produits réglementés au 2 août 2028.',
-          'L\'AI Act ne mentionne pas la gouvernance des prompts en tant que telle. Il exige gestion des risques, documentation, enregistrement et supervision humaine pour les systèmes à haut risque, et les prompts qui pilotent un tel système font partie de ce que vous documentez et enregistrez. Le NIST AI RMF est un cadre volontaire qui va dans le même sens : responsabilité documentée, traçabilité et réponse aux incidents. Ces informations sont d\'ordre général et ne constituent pas un avis juridique.',
+          'L\'AI Act ne mentionne pas la gouvernance des prompts en tant que telle. Il exige gestion des risques, documentation, enregistrement et supervision humaine pour les systèmes à haut risque, et les prompts qui pilotent un tel système peuvent faire partie de ce que vous documentez et enregistrez. Le NIST AI RMF est un cadre volontaire qui va dans le même sens : responsabilité documentée, traçabilité et réponse aux incidents. Ces informations sont d\'ordre général et ne constituent pas un avis juridique.',
         ],
       },
       best_practices: {
@@ -1548,7 +1548,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'Comment gouverner les prompts système ?', a: 'Versionnez chaque prompt système séparément avec un propriétaire nommé et un tag, consignez la version du modèle sur laquelle il a été testé, chargez-le par tag depuis la config de déploiement et relancez la suite de régression chaque fois que le prompt ou le modèle change. Pour les chaînes de prompts, versionnez et testez la chaîne entière ensemble.' },
           { q: 'Comment annuler un mauvais prompt en production ?', a: 'Stockez chaque prompt déployé avec un tag de version dans Git ou un outil de gestion des prompts. Quand une régression est détectée, revenez à la version précédente dans votre config de déploiement et redéployez. Cela prend moins de 5 minutes si le contrôle de version est configuré à l\'avance.' },
           { q: 'Le NIST AI Risk Management Framework exige-t-il une gouvernance des prompts ?', a: 'Non. Le NIST AI RMF 1.0 (2023) est un cadre volontaire. Il recommande des contrôles de gouvernance dont la responsabilité, la traçabilité, l\'évaluation des risques avant déploiement et la réponse aux incidents, et le contrôle de version des prompts ainsi que les gates de révision soutiennent chacun d\'eux.' },
-          { q: 'L\'EU AI Act exige-t-il une gouvernance des prompts ?', a: 'L\'EU AI Act ne nomme pas la gouvernance des prompts. Il exige gestion des risques, documentation, enregistrement et supervision humaine pour les systèmes d\'IA à haut risque, et les prompts qui pilotent un tel système font partie de ce que vous documentez. Le règlement (UE) 2026/1744 a reporté les obligations « haut risque » de l\'Annex III au 2 décembre 2027 (produits de l\'Annex I : 2 août 2028). Le contrôle de version, les gates de révision et les pistes d\'audit aident à tracer les changements de prompts. Ces informations sont d\'ordre général et ne constituent pas un avis juridique.' },
+          { q: 'L\'EU AI Act exige-t-il une gouvernance des prompts ?', a: 'L\'EU AI Act ne nomme pas la gouvernance des prompts. Il exige gestion des risques, documentation, enregistrement et supervision humaine pour les systèmes d\'IA à haut risque, et les prompts qui pilotent un tel système peuvent faire partie de ce que vous documentez. Le règlement (UE) 2026/1744 a reporté les obligations « haut risque » de l\'Annex III au 2 décembre 2027 (produits de l\'Annex I : 2 août 2028). Le contrôle de version, les gates de révision et les pistes d\'audit aident à tracer les changements de prompts. Ces informations sont d\'ordre général et ne constituent pas un avis juridique.' },
           { q: 'En quoi la gouvernance des prompts diffère-t-elle de la gouvernance des modèles ?', a: 'La gouvernance des modèles couvre la sélection, l\'entraînement, les tests de biais et les politiques de déploiement des modèles. La gouvernance des prompts couvre les instructions données à un modèle déployé. Les deux sont nécessaires dans les environnements réglementés ; elles sont complémentaires mais distinctes.' },
           { q: 'Que doit contenir une piste d\'audit pour les prompts ?', a: 'Une piste d\'audit de prompts doit enregistrer : le texte du prompt à chaque version, qui l\'a modifié, quand, pourquoi, quels tests il a passés, qui a approuvé le déploiement et les incidents qui lui sont attribués. La piste doit être interrogeable — si un auditeur demande quel prompt était en ligne à un moment précis, vous devez pouvoir répondre en moins de 5 minutes.' },
           { q: 'Que faut-il versionner avec un prompt ?', a: 'Versionnez le texte du prompt avec l\'identifiant du modèle, les paramètres de décodage comme la temperature et le top-p, les descriptions d\'outils et les réglages de récupération, car la modification de l\'un d\'eux peut changer les sorties alors que le texte reste le même. Un enregistrement de version par combinaison permet à un rollback de restaurer un ensemble cohérent.' },
@@ -1611,7 +1611,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'バージョン管理を事前に設定しておけば、ロールバックは5分未満',
       '必須ゲートは3つ：自動回帰テスト（合格率≥90%）、ピアレビュー、セキュリティスキャン',
       '監査証跡には、誰が・何を・いつ・なぜ変更したかとゲート結果を記録する',
-      'EU AI Act：附属書III（Annex III）のシステムに対する高リスク義務の適用は2027年12月2日から（規則（EU）2026/1744）。文書化とトレーサビリティは引き続き中核的な要件',
+      'EU AI Act：附属書III（Annex III）のシステムに対する高リスク義務の適用は2027年12月2日から（規則（EU）2026/1744、従来は2026年8月2日）。文書化とトレーサビリティは引き続き中核的な要件',
       '最小構成：Git + Braintrust、LangfuseまたはPromptfoo',
     ],
     toc: [
@@ -1810,7 +1810,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**EU AI Actのスケジュールは2026年に変わりました。** 規則（EU）2026/1744（AIに関するデジタルオムニバス）は2026年7月27日に発効しました。これにより、附属書III（Annex III）のシステム（例：採用、与信審査、教育）の高リスク義務は2026年8月2日から2027年12月2日に、規制対象製品に組み込まれたAIについては2028年8月2日に延期されます。',
-          'AI ActはPromptガバナンスという名称には触れていません。高リスクシステムに対してリスク管理、文書化、記録保持、人間による監督を求めており、そのシステムを動かすPromptも文書化と記録保持の対象に含まれます。NIST AI RMFは任意のガイダンスで、同じ方向性（責任の文書化、トレーサビリティ、インシデント対応）を示しています。これは一般的な情報であり、法的助言ではありません。',
+          'AI ActはPromptガバナンスという名称には触れていません。高リスクシステムに対してリスク管理、文書化、記録保持、人間による監督を求めており、そのシステムを動かすPromptも文書化と記録保持の対象に含まれる場合があります。NIST AI RMFは任意のガイダンスで、同じ方向性（責任の文書化、トレーサビリティ、インシデント対応）を示しています。これは一般的な情報であり、法的助言ではありません。',
         ],
       },
       best_practices: {
@@ -1864,7 +1864,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'システムプロンプトはどのようにガバナンスしますか？', a: 'システムプロンプトごとに、名前のある所有者とタグを付けて個別にバージョン管理し、テストしたモデルのバージョンを記録し、デプロイ設定からタグで読み込み、Promptまたはモデルが変わるたびに回帰スイートを再実行します。Promptチェーンでは、チェーン全体をまとめてバージョン管理しテストします。' },
           { q: '本番環境の問題あるPromptをロールバックするには？', a: 'デプロイしたすべてのPromptを、GitまたはPrompt管理ツールでバージョンタグ付きで保存しておきます。回帰を検出したら、デプロイ設定を前のバージョンに戻して再デプロイします。バージョン管理を事前に設定しておけば、5分未満で完了します。' },
           { q: 'NIST AI リスクマネジメントフレームワークはPromptガバナンスを要求していますか？', a: 'いいえ。NIST AI RMF 1.0（2023年）は任意のガイダンスです。説明責任、トレーサビリティ、デプロイ前のリスク評価、インシデント対応などのガバナンス統制を推奨しており、Promptのバージョン管理とレビューゲートはそのすべてを支えます。' },
-          { q: 'EU AI ActはPromptガバナンスを要求していますか？', a: 'EU AI ActはPromptガバナンスという名称には触れていません。高リスクAIシステムに対してリスク管理、文書化、記録保持、人間による監督を求めており、そのシステムを動かすPromptも文書化の対象に含まれます。規則（EU）2026/1744により、附属書III（Annex III）の高リスク義務は2027年12月2日に延期されました（附属書I（Annex I）の製品は2028年8月2日）。バージョン管理、レビューゲート、監査証跡は、Promptの変更を追跡する助けになります。これは一般的な情報であり、法的助言ではありません。' },
+          { q: 'EU AI ActはPromptガバナンスを要求していますか？', a: 'EU AI ActはPromptガバナンスという名称には触れていません。高リスクAIシステムに対してリスク管理、文書化、記録保持、人間による監督を求めており、そのシステムを動かすPromptも文書化の対象に含まれる場合があります。規則（EU）2026/1744により、附属書III（Annex III）の高リスク義務は2027年12月2日に延期されました（附属書I（Annex I）の製品は2028年8月2日）。バージョン管理、レビューゲート、監査証跡は、Promptの変更を追跡する助けになります。これは一般的な情報であり、法的助言ではありません。' },
           { q: 'Promptガバナンスとモデルガバナンスはどう違いますか？', a: 'モデルガバナンスは、モデルの選定、学習、バイアステスト、デプロイ方針を扱います。Promptガバナンスは、デプロイ済みのモデルに与える指示を扱います。規制のある環境ではどちらも必要で、補完的でありながら別のものです。' },
           { q: 'Promptの監査証跡には何を含めるべきですか？', a: 'Promptの監査証跡には、各バージョンのPromptテキスト、変更者、日時、理由、合格したテスト、デプロイの承認者、そのPromptに起因するインシデントを記録します。証跡は検索できなければなりません。特定の時点でどのPromptが稼働していたかを監査人に問われたら、5分未満で答えられる状態にしておきます。' },
           { q: 'Promptと一緒に何をバージョン管理すべきですか？', a: 'Promptテキストと合わせて、モデル識別子、temperatureやtop-pなどのデコード設定、ツール説明、検索設定をバージョン管理します。どれが変わってもテキストが同じまま出力が変わることがあるためです。組み合わせごとに1つのバージョン記録を持つと、ロールバックで整合した状態に戻せます。' },
@@ -1927,7 +1927,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'التراجع يستغرق أقل من 5 دقائق مع إعداد التحكم في الإصدارات مسبقاً',
       'ثلاث بوابات إلزامية: اختبارات انحدار آلية (معدل نجاح ≥90%)، ومراجعة الأقران، وفحص الأمان',
       'يجب أن يسجل سجل التدقيق من غيّر ماذا ومتى ولماذا ونتائج البوابات',
-      'قانون الذكاء الاصطناعي الأوروبي: التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) تسري ابتداءً من 2 ديسمبر 2027 (اللائحة (EU) 2026/1744)؛ ويبقى التوثيق وإمكانية التتبع من المتطلبات الأساسية',
+      'قانون الذكاء الاصطناعي الأوروبي: التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) تسري ابتداءً من 2 ديسمبر 2027 (اللائحة (EU) 2026/1744، وكان الموعد السابق 2 أغسطس 2026)؛ ويبقى التوثيق وإمكانية التتبع من المتطلبات الأساسية',
       'الحزمة الدنيا القابلة للتطبيق: Git + Braintrust أو Langfuse أو Promptfoo',
     ],
     toc: [
@@ -2126,7 +2126,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**تغيّر الجدول الزمني لقانون الذكاء الاصطناعي الأوروبي في 2026.** دخلت اللائحة (EU) 2026/1744 (حزمة Digital Omnibus الخاصة بالذكاء الاصطناعي) حيز التنفيذ في 27 يوليو 2026. وهي تؤجل التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) (مثل التوظيف والتصنيف الائتماني والتعليم) من 2 أغسطس 2026 إلى 2 ديسمبر 2027، وتؤجلها للذكاء الاصطناعي المدمج في المنتجات الخاضعة للتنظيم (Annex I) إلى 2 أغسطس 2028.',
-          'لا يذكر قانون الذكاء الاصطناعي حوكمة التعليمات بالاسم. هو يشترط إدارة المخاطر والتوثيق وحفظ السجلات والإشراف البشري للأنظمة عالية المخاطر، والتعليمات التي تشغّل مثل هذا النظام جزء مما توثّقه وتحتفظ بسجلاته. أما NIST AI RMF فهو إرشاد طوعي بالاتجاه نفسه: مساءلة موثقة، وإمكانية تتبع، واستجابة للحوادث. هذه معلومات عامة وليست مشورة قانونية.',
+          'لا يذكر قانون الذكاء الاصطناعي حوكمة التعليمات بالاسم. هو يشترط إدارة المخاطر والتوثيق وحفظ السجلات والإشراف البشري للأنظمة عالية المخاطر، والتعليمات التي تشغّل مثل هذا النظام قد تكون جزءاً مما توثّقه وتحتفظ بسجلاته. أما NIST AI RMF فهو إرشاد طوعي بالاتجاه نفسه: مساءلة موثقة، وإمكانية تتبع، واستجابة للحوادث. هذه معلومات عامة وليست مشورة قانونية.',
         ],
       },
       best_practices: {
@@ -2180,7 +2180,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: 'كيف تحكم تعليمات النظام؟', a: 'أصدِر كل تعليمة نظام على حدة بمالك مسمّى ووسم، وسجّل إصدار النموذج الذي اختُبرت عليه، وحمّلها بالوسم من إعداد النشر، وأعد تشغيل مجموعة اختبارات الانحدار كلما تغيّرت التعليمة أو النموذج. وفي سلاسل التعليمات، أصدِر السلسلة كاملة واختبرها معاً.' },
           { q: 'كيف أتراجع عن تعليمة سيئة في الإنتاج؟', a: 'خزّن كل تعليمة منشورة بوسم إصدار في Git أو في أداة لإدارة التعليمات. عند اكتشاف انحدار، ارجع إلى الإصدار السابق في إعداد النشر وأعد النشر. يستغرق ذلك أقل من 5 دقائق إذا كان التحكم في الإصدارات مُعداً مسبقاً.' },
           { q: 'هل يشترط إطار NIST AI Risk Management Framework حوكمة التعليمات؟', a: 'لا. إطار NIST AI RMF 1.0 (2023) إرشاد طوعي. يوصي بضوابط حوكمة تشمل المساءلة وإمكانية التتبع وتقييم المخاطر قبل النشر والاستجابة للحوادث، ويدعم التحكم في إصدارات التعليمات وبوابات المراجعة كل ذلك.' },
-          { q: 'هل يشترط قانون الذكاء الاصطناعي الأوروبي حوكمة التعليمات؟', a: 'لا يذكر قانون الذكاء الاصطناعي الأوروبي حوكمة التعليمات بالاسم. هو يشترط إدارة المخاطر والتوثيق وحفظ السجلات والإشراف البشري لأنظمة الذكاء الاصطناعي عالية المخاطر، والتعليمات التي تشغّل مثل هذا النظام جزء مما توثّقه. أجّلت اللائحة (EU) 2026/1744 التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) إلى 2 ديسمبر 2027 (منتجات Annex I: 2 أغسطس 2028). ويساعدك التحكم في الإصدارات وبوابات المراجعة وسجلات التدقيق على تتبع تغييرات التعليمات. هذه معلومات عامة وليست مشورة قانونية.' },
+          { q: 'هل يشترط قانون الذكاء الاصطناعي الأوروبي حوكمة التعليمات؟', a: 'لا يذكر قانون الذكاء الاصطناعي الأوروبي حوكمة التعليمات بالاسم. هو يشترط إدارة المخاطر والتوثيق وحفظ السجلات والإشراف البشري لأنظمة الذكاء الاصطناعي عالية المخاطر، والتعليمات التي تشغّل مثل هذا النظام قد تكون جزءاً مما توثّقه. أجّلت اللائحة (EU) 2026/1744 التزامات الأنظمة عالية المخاطر في الملحق III (Annex III) إلى 2 ديسمبر 2027 (منتجات Annex I: 2 أغسطس 2028). ويساعدك التحكم في الإصدارات وبوابات المراجعة وسجلات التدقيق على تتبع تغييرات التعليمات. هذه معلومات عامة وليست مشورة قانونية.' },
           { q: 'كيف تختلف حوكمة التعليمات عن حوكمة النماذج؟', a: 'تغطي حوكمة النماذج اختيار النماذج والتدريب واختبار التحيز وسياسات النشر. وتغطي حوكمة التعليمات التعليمات المُعطاة لنموذج منشور. كلتاهما مطلوبة في البيئات الخاضعة للتنظيم، وهما متكاملتان لكنهما مختلفتان.' },
           { q: 'ماذا يجب أن يحتوي سجل التدقيق للتعليمات؟', a: 'يجب أن يسجل سجل تدقيق التعليمات: نص التعليمة عند كل إصدار، ومن غيّرها، ومتى، ولماذا، وما الاختبارات التي اجتازتها، ومن اعتمد النشر، وأي حوادث تُعزى إليها. يجب أن يكون السجل قابلاً للاستعلام — فإذا سأل مدقق عن التعليمة التي كانت تعمل في وقت محدد، يجب أن تتمكن من الإجابة في أقل من 5 دقائق.' },
           { q: 'ما الذي ينبغي أن يُدار بالإصدارات مع التعليمة؟', a: 'أصدِر نسخاً لنص التعليمة مع معرّف النموذج وإعدادات فك الترميز مثل temperature وtop-p ووصف الأدوات وإعدادات الاسترجاع، لأن تغيير أي منها قد يغيّر المخرجات بينما يبقى النص ثابتاً. سجل إصدار واحد لكل مجموعة يجعل التراجع يعيد حالة متسقة.' },
@@ -2243,7 +2243,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '提前配置版本控制后，回滚耗时不到5分钟',
       '三道必过门控：自动回归测试（≥90%通过率）、同行审查、安全扫描',
       '审计记录必须包含谁、改了什么、何时、为何，以及各门控的结果',
-      'EU AI Act：附件三（Annex III）所列系统的高风险义务现自2027年12月2日起适用（Regulation (EU) 2026/1744）；文档记录和可追溯性仍是核心要求',
+      'EU AI Act：附件三（Annex III）所列系统的高风险义务自2027年12月2日起适用（Regulation (EU) 2026/1744；此前为2026年8月2日）；文档记录和可追溯性仍是核心要求',
       '最小可行栈：Git + Braintrust、Langfuse或Promptfoo',
     ],
     toc: [
@@ -2442,7 +2442,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**EU AI Act的时间表在2026年发生了变化。** Regulation (EU) 2026/1744（针对AI的数字综合法案，Digital Omnibus on AI）已于2026年7月27日生效。该法案将附件三（Annex III）所列系统（例如招聘、信用评分和教育）的高风险义务从2026年8月2日推迟至2027年12月2日，将嵌入受监管产品的AI（附件一，Annex I）的相应义务推迟至2028年8月2日。',
-          'AI Act并未提及Prompt治理这一名称。它要求高风险系统具备风险管理、文档记录、记录保存和人工监督，而驱动此类系统的Prompt正是需要记录和保存的内容之一。NIST AI RMF是自愿性指南，方向相同：有文档的问责、可追溯性和事件响应。以上为一般性信息，不构成法律意见。',
+          'AI Act并未提及Prompt治理这一名称。它要求高风险系统具备风险管理、文档记录、记录保存和人工监督，而驱动此类系统的Prompt也可能属于需要记录和保存的内容。NIST AI RMF是自愿性指南，方向相同：有文档的问责、可追溯性和事件响应。以上为一般性信息，不构成法律意见。',
         ],
       },
       best_practices: {
@@ -2496,7 +2496,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '如何治理系统Prompt？', a: '为每个系统Prompt单独做版本管理，指定负责人并打标签，记录其测试所用的模型版本，从部署配置中按标签加载，并在Prompt或模型变化时重新运行回归测试套件。对于Prompt链，应将整条链一起做版本管理和测试。' },
           { q: '如何回滚生产环境中有问题的Prompt？', a: '用版本标签将每个已部署的Prompt存放在Git或Prompt管理工具中。检测到回归时，在部署配置中还原到上一个版本并重新部署。如果提前配置好版本控制，耗时不到5分钟。' },
           { q: 'NIST AI风险管理框架是否要求Prompt治理？', a: '不要求。NIST AI RMF 1.0（2023年）是自愿性指南。它建议实施治理控制，包括问责、可追溯性、部署前风险评估和事件响应，而Prompt版本控制和审查门控对这些方面都有支持作用。' },
-          { q: 'EU AI Act是否要求Prompt治理？', a: 'EU AI Act并未提及Prompt治理这一名称。它要求高风险AI系统具备风险管理、文档记录、记录保存和人工监督，而驱动此类系统的Prompt正是需要记录的内容之一。Regulation (EU) 2026/1744将附件三（Annex III）的高风险义务推迟至2027年12月2日（附件一，Annex I所列产品：2028年8月2日）。版本控制、审查门控和审计记录有助于追溯Prompt变更。以上为一般性信息，不构成法律意见。' },
+          { q: 'EU AI Act是否要求Prompt治理？', a: 'EU AI Act并未提及Prompt治理这一名称。它要求高风险AI系统具备风险管理、文档记录、记录保存和人工监督，而驱动此类系统的Prompt也可能属于需要记录的内容。Regulation (EU) 2026/1744将附件三（Annex III）的高风险义务推迟至2027年12月2日（附件一，Annex I所列产品：2028年8月2日）。版本控制、审查门控和审计记录有助于追溯Prompt变更。以上为一般性信息，不构成法律意见。' },
           { q: 'Prompt治理与模型治理有何不同？', a: '模型治理涵盖模型选择、训练、偏见测试和部署策略。Prompt治理涵盖给已部署模型下达的指令。在受监管环境中两者都需要；它们互补但不同。' },
           { q: 'Prompt的审计记录应该包含什么？', a: 'Prompt审计记录必须包含：每个版本的Prompt文本、修改者、时间、原因、通过的测试、批准部署的人，以及归因于它的任何事件。记录必须可查询——如果审计人员问某个时间点上线的是哪个Prompt，你应能在5分钟内回答。' },
           { q: '应当和Prompt一起做版本管理的有哪些？', a: '请把Prompt文本与模型标识、temperature和top-p等解码设置、工具描述和检索设置一起做版本管理，因为其中任何一项变化都可能在文本不变时改变输出。每种组合保存一条版本记录，回滚时就能恢复到一致的状态。' },
@@ -2559,7 +2559,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       '버전 관리를 사전에 구성하면 롤백에 5분 미만 소요',
       '필수 게이트 3개: 자동 회귀 테스트(≥90% 합격률), 동료 검토, 보안 스캔',
       '감사 추적에는 누가, 무엇을, 언제, 왜, 게이트 결과를 반드시 기록',
-      'EU AI Act: Annex III 시스템의 고위험 의무는 2027년 12월 2일부터 적용됩니다(Regulation (EU) 2026/1744). 문서화와 추적 가능성은 여전히 핵심 요건입니다',
+      'EU AI Act: Annex III 시스템의 고위험 의무는 2027년 12월 2일부터 적용됩니다(Regulation (EU) 2026/1744, 기존에는 2026년 8월 2일). 문서화와 추적 가능성은 여전히 핵심 요건입니다',
       '최소 실행 스택: Git + Braintrust, Langfuse 또는 Promptfoo',
     ],
     toc: [
@@ -2678,7 +2678,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '규제 영역에서는 게이트 4 — 준수 검토를 추가하십시오. 자격을 갖춘 해당 분야 전문가가 프롬프트 출력이 적용 가능한 표준(HIPAA, GDPR, SOC 2 등)을 충족하는지 확인합니다. 이 게이트는 자동화할 수 없습니다.',
           '각 게이트 결과를 프롬프트의 변경 로그에 기록하십시오. 게이트 2에서 차단된 뒤 다시 제출되었다면, 최초 차단 사유와 해결 내용을 반드시 남겨야 합니다. 감사 담당자는 이 기록을 확인합니다.',
-          '게이트의 깊이를 위험도에 맞추되, 기록 여부는 바꾸지 마십시오. 프롬프트를 등록할 때 위험 등급을 지정합니다. 사용자 대면, 규제 대상 또는 동작을 일으키는 프롬프트는 모든 게이트를 온전히 거치고, 위험이 낮은 내부 프롬프트는 더 가벼운 경로(예: 게이트 1과 동료 검토 1회)를 택할 수 있습니다. 등급과 지정한 사람을 변경 로그에 남기십시오. 국내 사례로, [삼성SDS 인사이트 리포트](https://www.samsungsds.com/kr/insights/prompt-governance-is-the-new-data-governance.html)(2026년 3월 4일 게재, IDG 기고 전재, 2026년 12월 22일에 읽음)는 위험 수준에 따른 단계적 성숙도 모델을 적용해, 위험이 낮은 프롬프트에는 가벼운 거버넌스를, 위험이 높은 프롬프트에는 공식 검토와 테스트를 적용하라고 설명합니다.',
+          '게이트의 깊이를 위험도에 맞추되, 기록 여부는 바꾸지 마십시오. 프롬프트를 등록할 때 위험 등급을 지정합니다. 사용자 대면, 규제 대상 또는 동작을 일으키는 프롬프트는 모든 게이트를 온전히 거치고, 위험이 낮은 내부 프롬프트는 더 가벼운 경로(예: 게이트 1과 동료 검토 1회)를 택할 수 있습니다. 등급과 지정한 사람을 변경 로그에 남기십시오. 국내 사례로, [삼성SDS 인사이트 리포트](https://www.samsungsds.com/kr/insights/prompt-governance-is-the-new-data-governance.html)(2026년 3월 4일 게재, IDG 기고 전재, 2026년 12월 22일에 읽음)는 프롬프트가 미치는 범위와 파급력에 따라 요구되는 통제 수준이 달라지는 단계별 위험 수준 모델을 설명하며, 규제·안전 필수 환경(Risk Level 5)에서는 반복 평가와 사람의 검토를 결합한다고 밝힙니다.',
         ],
         callouts: [
           { type: 'tip', label: '게이트 1 자동화', text: '게이트 1(자동화 테스트)은 배포 직전에만이 아니라 모든 커밋에서 실행해야 합니다. 커밋 시점에 회귀를 잡으면 수정에 몇 분이 들지만, 배포 시점에 잡으면 몇 시간이 듭니다.' },
@@ -2758,7 +2758,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       enterprise_controls_part2: {
         content: [
           '**EU AI Act 일정은 2026년에 바뀌었습니다.** Regulation (EU) 2026/1744(AI 디지털 옴니버스)는 2026년 7월 27일에 발효되었습니다. 이 규정은 Annex III 시스템(예: 채용, 신용 평가, 교육)의 고위험 의무를 2026년 8월 2일에서 2027년 12월 2일로, 규제 대상 제품에 내장된 AI의 의무는 2028년 8월 2일로 옮깁니다.',
-          'AI Act는 프롬프트 거버넌스를 명시하지 않습니다. 이 법은 고위험 시스템에 대해 위험 관리, 문서화, 기록 보관, 인간 감독을 요구하며, 그런 시스템을 구동하는 프롬프트도 문서화하고 기록을 남겨야 하는 대상에 포함됩니다. NIST AI RMF는 같은 방향의 자율 지침으로, 문서화된 책임, 추적 가능성, 인시던트 대응을 다룹니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
+          'AI Act는 프롬프트 거버넌스를 명시하지 않습니다. 이 법은 고위험 시스템에 대해 위험 관리, 문서화, 기록 보관, 인간 감독을 요구하며, 그런 시스템을 구동하는 프롬프트도 문서화하고 기록을 남겨야 하는 대상에 포함될 수 있습니다. NIST AI RMF는 같은 방향의 자율 지침으로, 문서화된 책임, 추적 가능성, 인시던트 대응을 다룹니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.',
         ],
       },
       best_practices: {
@@ -2812,7 +2812,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { q: '시스템 프롬프트는 어떻게 관리합니까?', a: '각 시스템 프롬프트를 담당자와 태그를 지정해 별도로 버전 관리하고, 테스트한 모델 버전을 기록하며, 배포 구성에서 태그로 불러오고, 프롬프트나 모델이 바뀔 때마다 회귀 테스트 스위트를 다시 실행하십시오. 프롬프트 체인은 체인 전체를 함께 버전 관리하고 테스트하십시오.' },
           { q: '프로덕션에서 불량 프롬프트를 어떻게 롤백합니까?', a: '배포된 모든 프롬프트를 Git이나 프롬프트 관리 도구에 버전 태그와 함께 저장하십시오. 회귀가 감지되면 배포 구성에서 이전 버전으로 되돌리고 다시 배포합니다. 버전 관리를 사전에 설정해 두면 5분 이내에 끝납니다.' },
           { q: 'NIST AI 위험 관리 프레임워크는 프롬프트 거버넌스를 요구합니까?', a: '아니요. NIST AI RMF 1.0(2023)은 자율 지침입니다. 책임성, 추적 가능성, 배포 전 위험 평가, 인시던트 대응을 포함한 거버넌스 통제를 권장하며, 프롬프트 버전 관리와 검토 게이트는 이 모두를 뒷받침합니다.' },
-          { q: 'EU AI Act는 프롬프트 거버넌스를 요구합니까?', a: 'EU AI Act는 프롬프트 거버넌스를 명시하지 않습니다. 고위험 AI 시스템에 대해 위험 관리, 문서화, 기록 보관, 인간 감독을 요구하며, 그런 시스템을 구동하는 프롬프트도 문서화 대상에 포함됩니다. Regulation (EU) 2026/1744는 Annex III 고위험 의무를 2027년 12월 2일로 옮겼습니다(Annex I 제품: 2028년 8월 2일). 버전 관리, 검토 게이트, 감사 추적은 프롬프트 변경을 추적하는 데 도움이 됩니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.' },
+          { q: 'EU AI Act는 프롬프트 거버넌스를 요구합니까?', a: 'EU AI Act는 프롬프트 거버넌스를 명시하지 않습니다. 고위험 AI 시스템에 대해 위험 관리, 문서화, 기록 보관, 인간 감독을 요구하며, 그런 시스템을 구동하는 프롬프트도 문서화 대상에 포함될 수 있습니다. Regulation (EU) 2026/1744는 Annex III 고위험 의무를 2027년 12월 2일로 옮겼습니다(Annex I 제품: 2028년 8월 2일). 버전 관리, 검토 게이트, 감사 추적은 프롬프트 변경을 추적하는 데 도움이 됩니다. 이는 일반적인 정보이며 법률 자문이 아닙니다.' },
           { q: '프롬프트 거버넌스는 모델 거버넌스와 어떻게 다릅니까?', a: '모델 거버넌스는 모델 선택, 훈련, 편향 테스트, 배포 정책을 다룹니다. 프롬프트 거버넌스는 배포된 모델에 어떤 지시가 주어지는지를 다룹니다. 규제 환경에서는 둘 다 필요하며, 서로 보완하지만 별개입니다.' },
           { q: '프롬프트의 감사 추적에는 무엇이 들어 있어야 합니까?', a: '프롬프트 감사 추적에는 각 버전의 프롬프트 텍스트, 변경한 사람, 변경 시점, 변경 이유, 통과한 테스트, 배포를 승인한 사람, 해당 프롬프트에서 비롯된 인시던트를 기록해야 합니다. 추적 기록은 조회할 수 있어야 합니다. 감사 담당자가 특정 시점에 어떤 프롬프트가 라이브였는지 물으면 5분 이내에 답할 수 있어야 합니다.' },
           { q: '프롬프트와 함께 무엇을 버전 관리해야 합니까?', a: '프롬프트 텍스트와 함께 모델 식별자, temperature·top-p 같은 디코딩 설정, 도구 설명, 검색 설정을 버전 관리하십시오. 이 중 하나만 바뀌어도 텍스트가 같은 채로 출력이 달라질 수 있습니다. 조합마다 버전 기록을 하나씩 두면 롤백 때 일관된 상태가 복원됩니다.' },
