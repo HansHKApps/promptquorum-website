@@ -53,7 +53,7 @@ export const SMART_HOME_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'gmktec-g3-plus-local-ai-review',
   'minisforum-um890-pro-local-ai-review',
   // Category 5 — Energy & Solar Integration
-  'local-smart-home-energy-management-2027',
+  'local-smart-home-energy-management',
   'matter-solar-inverter-heat-pump-integration',
   'home-assistant-energy-dashboard-guide',
   'home-as-energy-microgrid-2027',

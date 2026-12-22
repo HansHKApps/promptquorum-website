@@ -214,7 +214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Local Smart Home Energy Management](/smart-home/local-smart-home-energy-management-2027) — the overview this guide implements',
+          '[Local Smart Home Energy Management](/smart-home/local-smart-home-energy-management) — the overview this guide implements',
           '[Home Assistant: Complete Getting-Started Guide](/smart-home/home-assistant-getting-started) — general first-install setup',
           '[Matter Integration for Solar Inverters and Heat Pumps](/smart-home/matter-solar-inverter-heat-pump-integration) — connecting generation hardware',
           '[Connect Balcony Solar to Home Assistant, No Cloud](/balcony-solar/connect-balcony-solar-home-assistant-local) — cross-cluster: feeding solar data in',
@@ -477,7 +477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Themen',
         items: [
-          '[Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-home-energy-management-2027) — der Überblick, den diese Anleitung umsetzt',
+          '[Lokales Energiemanagement im Smart Home](/de/smart-home/local-smart-home-energy-management) — der Überblick, den diese Anleitung umsetzt',
           '[Home Assistant: Komplette Einstiegsanleitung](/de/smart-home/home-assistant-getting-started) — allgemeine Ersteinrichtung',
           '[Matter-Integration für Solarwechselrichter und Wärmepumpen](/de/smart-home/matter-solar-inverter-heat-pump-integration) — Erzeugungshardware anbinden',
           '[Balkonsolar ohne Cloud mit Home Assistant verbinden](/de/balcony-solar/connect-balcony-solar-home-assistant-local) — clusterübergreifend: Solardaten einspeisen',
@@ -740,7 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Gestion locale de l\'énergie dans la maison connectée](/fr/smart-home/local-smart-home-energy-management-2027) — la synthèse que ce guide met en œuvre',
+          '[Gestion locale de l\'énergie dans la maison connectée](/fr/smart-home/local-smart-home-energy-management) — la synthèse que ce guide met en œuvre',
           '[Home Assistant : guide complet de démarrage](/fr/smart-home/home-assistant-getting-started) — configuration générale de première installation',
           '[Intégration Matter pour onduleurs solaires et pompes à chaleur](/fr/smart-home/matter-solar-inverter-heat-pump-integration) — connecter le matériel de production',
           '[Connecter le solaire de balcon à Home Assistant, sans cloud](/fr/balcony-solar/connect-balcony-solar-home-assistant-local) — inter-cluster : alimenter les données solaires',
@@ -1003,7 +1003,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[ローカルなスマートホームのエネルギー管理](/ja/smart-home/local-smart-home-energy-management-2027) — 本ガイドが実装する概要記事',
+          '[ローカルなスマートホームのエネルギー管理](/ja/smart-home/local-smart-home-energy-management) — 本ガイドが実装する概要記事',
           '[Home Assistant：完全な始め方ガイド](/ja/smart-home/home-assistant-getting-started) — 一般的な初回インストール設定',
           '[太陽光インバーターとヒートポンプのMatter連携](/ja/smart-home/matter-solar-inverter-heat-pump-integration) — 発電ハードウェアの接続',
           '[バルコニーソーラーをクラウドなしでHome Assistantに接続](/ja/balcony-solar/connect-balcony-solar-home-assistant-local) — クラスター横断：太陽光データの取り込み',
@@ -1266,7 +1266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management-2027) — 本指南所实现的概览',
+          '[本地智能家居能源管理](/zh/smart-home/local-smart-home-energy-management) — 本指南所实现的概览',
           '[Home Assistant：完整入门指南](/zh/smart-home/home-assistant-getting-started) — 通用的首次安装设置',
           '[太阳能逆变器与热泵的Matter集成](/zh/smart-home/matter-solar-inverter-heat-pump-integration) — 在本地连接发电硬件',
           '[将阳台光伏无云端连接到Home Assistant](/zh/balcony-solar/connect-balcony-solar-home-assistant-local) — 跨专题：接入太阳能数据',
@@ -1529,7 +1529,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Gestión local de energía en el hogar inteligente](/es/smart-home/local-smart-home-energy-management-2027) — el resumen que esta guía implementa',
+          '[Gestión local de energía en el hogar inteligente](/es/smart-home/local-smart-home-energy-management) — el resumen que esta guía implementa',
           '[Home Assistant: guía completa de inicio](/es/smart-home/home-assistant-getting-started) — configuración general de primera instalación',
           '[Integración Matter para inversores solares y bombas de calor](/es/smart-home/matter-solar-inverter-heat-pump-integration) — conectar el hardware de generación',
           '[Conectar el solar de balcón a Home Assistant, sin nube](/es/balcony-solar/connect-balcony-solar-home-assistant-local) — entre clústers: alimentar datos solares',
@@ -1792,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras relacionadas',
         items: [
-          '[Gestão local de energia na casa inteligente](/pt/smart-home/local-smart-home-energy-management-2027) — a visão geral que este guia implementa',
+          '[Gestão local de energia na casa inteligente](/pt/smart-home/local-smart-home-energy-management) — a visão geral que este guia implementa',
           '[Home Assistant: guia completo de início](/pt/smart-home/home-assistant-getting-started) — configuração geral de primeira instalação',
           '[Integração Matter para inversores solares e bombas de calor](/pt/smart-home/matter-solar-inverter-heat-pump-integration) — conectando hardware de geração',
           '[Conectar energia solar de varanda ao Home Assistant, sem nuvem](/pt/balcony-solar/connect-balcony-solar-home-assistant-local) — entre clusters: alimentando dados solares',
@@ -2055,7 +2055,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management-2027) — النظرة العامة التي ينفّذها هذا الدليل',
+          '[إدارة الطاقة المحلية في المنزل الذكي](/ar/smart-home/local-smart-home-energy-management) — النظرة العامة التي ينفّذها هذا الدليل',
           '[Home Assistant: دليل البدء الكامل](/ar/smart-home/home-assistant-getting-started) — إعداد التثبيت الأولي العام',
           '[دمج Matter للعاكسات الشمسية ومضخات الحرارة](/ar/smart-home/matter-solar-inverter-heat-pump-integration) — توصيل أجهزة التوليد',
           '[توصيل الطاقة الشمسية للشرفة بـ Home Assistant دون سحابة](/ar/balcony-solar/connect-balcony-solar-home-assistant-local) — عبر المجموعات: تغذية بيانات الطاقة الشمسية',
@@ -2318,7 +2318,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[로컬 스마트홈 에너지 관리](/ko/smart-home/local-smart-home-energy-management-2027) — 이 가이드가 구현하는 개요',
+          '[로컬 스마트홈 에너지 관리](/ko/smart-home/local-smart-home-energy-management) — 이 가이드가 구현하는 개요',
           '[Home Assistant: 완전한 시작 가이드](/ko/smart-home/home-assistant-getting-started) — 일반적인 최초 설치 설정',
           '[태양광 인버터와 히트펌프를 위한 Matter 연동](/ko/smart-home/matter-solar-inverter-heat-pump-integration) — 발전 하드웨어 연결',
           '[발코니 태양광을 클라우드 없이 Home Assistant에 연결](/ko/balcony-solar/connect-balcony-solar-home-assistant-local) — 클러스터 간: 태양광 데이터 공급',
