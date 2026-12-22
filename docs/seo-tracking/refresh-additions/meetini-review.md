@@ -5,7 +5,7 @@
 - Meetini review: free and paid plans, Mac requirements, what its privacy notice says stays on the device and where the maker's own interview-use rules apply.
 - Mac users comparing meeting-notes and interview tools who need to know which parts run on the device, which reach a cloud service and what the maker says about interview use.
 - ai mock interview app mac
-- **Meetini is a closed-source Mac app for Apple Silicon that transcribes meetings on the Mac, writes notes without a bot in the call and adds paid AI interview features.** Its privacy notice, effective 20 December 2026, says AI features send content to an unnamed provider.
+- **Meetini is a closed-source Mac app for Apple Silicon that, per its privacy notice, transcribes meetings on the Mac, writes notes without a bot in the call and adds paid AI interview features.** The notice, effective 20 December 2026, also says AI features send content to an unnamed provider.
 - Partly, by its own privacy notice. The notice, effective 20 December 2026, says transcription and speaker recognition run on the Mac and meeting audio is not uploaded. AI notes, key terms, auto answers and mock interviews send meeting text, resumes or audio to an unnamed AI provider, and cloud sync 
 - Notes Free includes unlimited transcription, which the pricing page says runs on your Mac.
 - Paid Notes adds AI notes with cloud saving; Career adds unlimited AI mock interviews.
@@ -18,7 +18,7 @@
 - Maintenance: the installer file name shows version 0.1.18, but no release date is published, so the app's last update could not be dated and no stale-project warning applies.
 - Cost: a free Notes plan; paid Notes from $4 every 7 days; Career from $74.99 every 30 days; billed in US dollars through PayPal.
 - Platforms: Apple Silicon Macs on macOS 14.2 or later; the maker's blog says a Windows app is coming soon.
-- Data: audio is transcribed on the Mac; AI features send content to an unnamed provider; cloud sync is on by default.
+- Data: per the privacy notice, audio is transcribed on the Mac; AI features send content to an unnamed provider; cloud sync is on by default.
 - Interview use: the homepage markets pop-out windows as “Hidden from screen sharing”, while the maker's blog says hidden help in a live round counts as cheating.
 - This review is based on the maker's website, pricing page, terms, privacy notice and blog, read on 22 December 2026. PromptQuorum has not installed or tested the app, so caption accuracy, answer quality, latency and the hiding feature are not assessed.
 - **Meetini helps you follow live meetings, produce transcripts and notes and practise interviews with an AI interviewer.** That is how its terms of use describe it; the homepage adds that Meetini runs on your Mac, listens to the meeting's sound and your microphone, and works with Zoom, Google Meet an
@@ -28,19 +28,19 @@
 - Notes Free, no card needed
 - $4 / 7 days, $10.99 / month, $21 / 3 months
 - $74.99 / 30 days, $200 / 90 days, $290 / 365 days
-- Version reviewed: 0.1.18, taken from the installer file name that the download link served on 22 December 2026; no page read gives a release date, so the app's last upstream update is undated and no stale warning is set. Prices are the maker's US-dollar figures before tax, paid by card through PayPa
+- Version reviewed: 0.1.18, taken from the installer file name that the download link served on 22 December 2026; no page read gives a release date, so the app's last upstream update is undated and no stale warning is set. Prices are the maker's US-dollar figures, paid by card through PayPal, read on 
 - **These steps come from the download page, the homepage FAQ and the terms of use; PromptQuorum has not run them.**
 - Download and open the installer
 - Download the DMG from the download page, drag Meetini into Applications and open it; the page says you sign in or create a free account in your browser the first time.
 - The terms ask you to inform participants and obtain consent where the law that applies to you or to them requires it; for recordings they add that some laws, including California’s, require the consent of all participants.
 - Test the hiding feature first
-- The maker says hiding depends on the Mac and the meeting app and advises testing once with a private share to a second device.
+- The maker says hiding depends on the Mac and the meeting app and advises testing once with a private share to a second device. Use the pop-out windows in a live interview only where the employer allows AI help; see Hidden Windows and Interview Rules below.
 - **Every item below comes from the maker's website, pricing page or terms; none has been independently tested.**
 - **Free transcription.** Notes Free includes unlimited transcription that the pricing page says runs on your Mac, plus one AI meeting note per account saved on the Mac.
 - **Live captions and notes.** Live captions are part of every plan; AI notes with decisions and next steps are prepared after the meeting ends, and paid Notes saves them to the cloud.
 - **Pop-out windows.** Live captions, key terms and auto answers appear in small windows that the maker says stay out of screen shares on supported Macs and meeting apps; the main window is not hidden.
 - **AI mock interviews.** You enter a position and some background, an AI interviewer asks questions out loud and Meetini shows what worked and what to improve; the maker says it gives no scores.
-- **Auto answers.** For live calls the app drafts a suggested answer when it hears a question, with key terms and follow-up questions beside it.
+- **Auto answers.** For live calls the app drafts a suggested answer when it hears a question, with key terms and follow-up questions beside it. Coding help can use a window or screen you select.
 - Key terms, follow-up questions, auto answers and mock interviews use AI minutes unless you have a paid Career plan; each account gets 60 free AI minutes once, and captions continue when they run out. The maker's pages state English or Simplified Chinese for the interviewer and for auto answers.
 - **The maker's pages now agree that transcription runs on the Mac.** The privacy notice, effective 20 December 2026, says Meetini transcribes meeting audio on your Mac and that meeting audio is not uploaded to Meetini's servers, its AI provider or your cloud history, except for recordings you choose 
 - **AI features send content to an unnamed provider.** The notice says that when you use an AI feature, the meeting text it needs, the background, job description and resume you enter and an image of any window or screen you share are sent through Meetini's server to “our AI provider”. During a mock i
@@ -96,7 +96,7 @@
 - Meetini-Rezension: Gratis- und Bezahltarife, Mac-Voraussetzungen, was laut Datenschutzerklärung auf dem Gerät bleibt und was der Hersteller zur Interview-Nutzung sagt.
 - Mac-Nutzer, die Meeting-Notiz- und Interview-Werkzeuge vergleichen und wissen müssen, was auf dem Gerät läuft, was einen Cloud-Dienst erreicht und was der Hersteller zur Interview-Nutzung sagt.
 - ki probeinterview app mac
-- **Meetini ist eine Closed-Source-Mac-App für Apple Silicon, die Meetings auf dem Mac transkribiert, Notizen ohne Bot im Gespräch schreibt und kostenpflichtige KI-Funktionen für Interviews ergänzt.** Laut Datenschutzerklärung (gültig ab 20. Dezember 2026) senden KI-Funktionen Inhalte an einen nicht g
+- **Meetini ist eine Closed-Source-Mac-App für Apple Silicon, die laut Datenschutzerklärung Meetings auf dem Mac transkribiert, Notizen ohne Bot im Gespräch schreibt und kostenpflichtige KI-Funktionen für Interviews ergänzt.** Laut Erklärung (gültig ab 20. Dezember 2026) senden KI-Funktionen zudem Inh
 - Teilweise, laut eigener Datenschutzerklärung. Die Erklärung (gültig ab 20. Dezember 2026) sagt, Transkription und Sprechererkennung liefen auf dem Mac und Meeting-Audio werde nicht hochgeladen. KI-Notizen, Stichwörter, automatische Antworten und Probeinterviews senden Meeting-Text, Lebensläufe oder 
 - Notes Free enthält unbegrenzte Transkription, die laut Preisseite auf Ihrem Mac läuft.
 - Bezahltes Notes ergänzt KI-Notizen mit Cloud-Speicherung; Career ergänzt unbegrenzte KI-Probeinterviews.
@@ -110,8 +110,8 @@
 - Pflege: Der Dateiname des Installers zeigt Version 0.1.18, ein Veröffentlichungsdatum ist aber nicht angegeben; das letzte Update der App ließ sich daher nicht datieren, und eine Warnung vor einem eingeschlafenen Projekt entfällt.
 - Kosten: ein kostenloser Notes-Tarif; bezahltes Notes ab 4 $ alle 7 Tage; Career ab 74,99 $ alle 30 Tage; Abrechnung in US-Dollar über PayPal.
 - Plattformen: Macs mit Apple Silicon ab macOS 14.2; laut Blog des Herstellers soll bald eine Windows-App erscheinen.
-- Daten: Audio wird auf dem Mac transkribiert; KI-Funktionen senden Inhalte an einen nicht genannten Anbieter; die Cloud-Synchronisierung ist standardmäßig an.
-- Interview-Nutzung: Die Startseite bewirbt Pop-out-Fenster als „Hidden from screen sharing“, während der Blog des Herstellers sagt, versteckte Hilfe in einer Live-Runde gelte als Betrug.
+- Daten: laut Datenschutzerklärung wird Audio auf dem Mac transkribiert; KI-Funktionen senden Inhalte an einen nicht genannten Anbieter; die Cloud-Synchronisierung ist standardmäßig an.
+- Interview-Nutzung: Die Startseite bewirbt Pop-out-Fenster als „Hidden from screen sharing“, während der Blog des Herstellers sagt, versteckte Hilfe in einer Live-Runde gelte als Schummeln.
 - Diese Rezension stützt sich auf Website, Preisseite, Bedingungen, Datenschutzerklärung und Blog des Herstellers, gelesen am 22. Dezember 2026. PromptQuorum hat die App weder installiert noch getestet; Untertitelgenauigkeit, Antwortqualität, Latenz und die Versteck-Funktion sind daher nicht bewertet.
 - **Meetini hilft Ihnen, Live-Meetings zu verfolgen, Transkripte und Notizen zu erstellen und Interviews mit einem KI-Interviewer zu üben.** So beschreiben es die Nutzungsbedingungen; die Startseite ergänzt, dass Meetini auf Ihrem Mac läuft, den Ton des Meetings und Ihr Mikrofon mithört und mit Zoom, 
 - Das Produkt hat drei Seiten. Die Notizseite umfasst Untertitel, Transkripte und nach dem Ende des Meetings eine Zusammenfassung mit Entscheidungen und nächsten Schritten. Die Interviewseite ergänzt Stichwörter, Rückfragen, automatische Antworten und KI-Probeinterviews für Runden zu Verhalten, Coding
@@ -126,13 +126,13 @@
 - Laden Sie das DMG von der Download-Seite, ziehen Sie Meetini in den Ordner „Programme“ und öffnen Sie die App; laut Seite melden Sie sich beim ersten Mal im Browser an oder legen ein kostenloses Konto an.
 - Die Bedingungen bitten Sie, Teilnehmer zu informieren und, wo das für Sie oder für sie geltende Recht es verlangt, deren Einwilligung einzuholen; für Aufnahmen ergänzen sie, dass einige Gesetze, darunter das kalifornische, die Einwilligung aller Teilnehmer verlangen.
 - Die Versteck-Funktion zuerst testen
-- Laut Hersteller hängt das Verbergen vom Mac und von der Meeting-App ab; er rät, es einmal mit einer privaten Freigabe auf ein zweites Gerät zu testen.
+- Laut Hersteller hängt das Verbergen vom Mac und von der Meeting-App ab; er rät, es einmal mit einer privaten Freigabe auf ein zweites Gerät zu testen. Setzen Sie die Pop-out-Fenster in einem Live-Interview nur ein, wo der Arbeitgeber KI-Hilfe erlaubt; siehe „Versteckte Fenster und Interview-Regeln“.
 - **Jeder Punkt unten stammt von Website, Preisseite oder Bedingungen des Herstellers; keiner wurde unabhängig getestet.**
 - **Kostenlose Transkription.** Notes Free enthält unbegrenzte Transkription, die laut Preisseite auf Ihrem Mac läuft, plus eine KI-Meeting-Notiz pro Konto, die auf dem Mac gespeichert wird.
 - **Live-Untertitel und Notizen.** Live-Untertitel gehören zu jedem Tarif; KI-Notizen mit Entscheidungen und nächsten Schritten entstehen nach dem Ende des Meetings, und bezahltes Notes speichert sie in der Cloud.
 - **Pop-out-Fenster.** Live-Untertitel, Stichwörter und automatische Antworten erscheinen in kleinen Fenstern, die laut Hersteller auf unterstützten Macs und Meeting-Apps nicht in Bildschirmfreigaben auftauchen; das Hauptfenster bleibt sichtbar.
 - **KI-Probeinterviews.** Sie geben eine Position und etwas Hintergrund ein, ein KI-Interviewer stellt Fragen laut, und Meetini zeigt, was gut war und was besser geht; laut Hersteller vergibt es keine Punkte.
-- **Automatische Antworten.** Bei Live-Gesprächen entwirft die App eine Antwort, sobald sie eine Frage hört, mit Stichwörtern und Rückfragen daneben.
+- **Automatische Antworten.** Bei Live-Gesprächen entwirft die App eine Antwort, sobald sie eine Frage hört, mit Stichwörtern und Rückfragen daneben. Für Coding-Hilfe kann ein von Ihnen ausgewähltes Fenster oder ein Bildschirm genutzt werden.
 - Stichwörter, Rückfragen, automatische Antworten und Probeinterviews verbrauchen KI-Minuten, außer Sie haben einen bezahlten Career-Tarif; jedes Konto erhält einmalig 60 kostenlose KI-Minuten, und Untertitel laufen weiter, wenn sie aufgebraucht sind. Die Seiten des Herstellers nennen für den Intervie
 - **Die Seiten des Herstellers stimmen jetzt darin überein, dass die Transkription auf dem Mac läuft.** Die Datenschutzerklärung (gültig ab 20. Dezember 2026) sagt, Meetini transkribiere Meeting-Audio auf Ihrem Mac, und Meeting-Audio werde nicht auf die Server von Meetini, zu seinem KI-Anbieter oder i
 - **KI-Funktionen senden Inhalte an einen nicht genannten Anbieter.** Laut Erklärung werden bei einer KI-Funktion der benötigte Meeting-Text, der von Ihnen eingegebene Hintergrund, die Stellenbeschreibung und der Lebenslauf sowie ein Bild eines freigegebenen Fensters oder Bildschirms über den Server v
@@ -188,7 +188,7 @@
 - Reseña de Meetini: planes gratuito y de pago, requisitos del Mac, qué dice su aviso de privacidad que se queda en el dispositivo y qué dice el fabricante del uso en entrevistas.
 - Usuarios de Mac que comparan herramientas de notas de reuniones y entrevistas y necesitan saber qué se ejecuta en el dispositivo, qué llega a un servicio en la nube y qué dice el fabricante sobre el uso en entrevistas.
 - entrevista simulada ia mac
-- **Meetini es una app de código cerrado para Mac con Apple Silicon que transcribe reuniones en el Mac, escribe notas sin bot y añade IA de pago para entrevistas.** Según su aviso del 20 de diciembre de 2026, la IA envía contenido a un proveedor sin nombre.
+- **Meetini es una app de código cerrado para Mac con Apple Silicon que, según su aviso, transcribe reuniones en el Mac, escribe notas sin bot y añade IA de pago para entrevistas.** Según ese aviso, la IA envía contenido a un proveedor sin nombre.
 - En parte, según su propio aviso de privacidad. El aviso, vigente desde el 20 de diciembre de 2026, dice que la transcripción y el reconocimiento de hablantes se ejecutan en el Mac y que el audio de las reuniones no se sube. Las notas de IA, las palabras clave, las respuestas automáticas y las entrev
 - Notes Free incluye transcripción ilimitada que, según la página de precios, se ejecuta en tu Mac.
 - Notes de pago añade notas de IA con guardado en la nube; Career añade entrevistas simuladas ilimitadas.
@@ -202,7 +202,7 @@
 - Mantenimiento: el nombre del archivo del instalador muestra la versión 0.1.18, pero no se publica fecha de lanzamiento; por eso no se pudo datar la última actualización de la app y no se aplica ninguna advertencia de proyecto inactivo.
 - Coste: un plan Notes gratuito; Notes de pago desde 4 $ cada 7 días; Career desde 74,99 $ cada 30 días; facturación en dólares estadounidenses mediante PayPal.
 - Plataformas: Mac con Apple Silicon y macOS 14.2 o posterior; el blog del fabricante dice que una app para Windows llegará pronto.
-- Datos: el audio se transcribe en el Mac; las funciones de IA envían contenido a un proveedor sin nombre; la sincronización en la nube está activada por defecto.
+- Datos: según el aviso de privacidad, el audio se transcribe en el Mac; las funciones de IA envían contenido a un proveedor sin nombre; la sincronización en la nube está activada por defecto.
 - Uso en entrevistas: la página de inicio presenta las ventanas emergentes como «Hidden from screen sharing», mientras que el blog del fabricante dice que la ayuda oculta en una ronda en directo cuenta como trampa.
 - Esta reseña se basa en el sitio, la página de precios, las condiciones, el aviso de privacidad y el blog del fabricante, leídos el 22 de diciembre de 2026. PromptQuorum no ha instalado ni probado la app, así que no evalúa la precisión de los subtítulos, la calidad de las respuestas, la latencia ni l
 - **Meetini te ayuda a seguir reuniones en directo, producir transcripciones y notas y practicar entrevistas con un entrevistador de IA.** Así lo describen sus condiciones de uso; la página de inicio añade que Meetini se ejecuta en tu Mac, escucha el sonido de la reunión y tu micrófono, y funciona con
@@ -220,13 +220,13 @@
 - Avisar a los demás participantes
 - Las condiciones te piden informar a los participantes y obtener su consentimiento cuando lo exija la ley aplicable a ti o a ellos; para las grabaciones añaden que algunas leyes, incluida la de California, exigen el consentimiento de todos los participantes.
 - Probar antes la función de ocultación
-- El fabricante dice que la ocultación depende del Mac y de la app de reunión, y aconseja probar una vez con un uso compartido privado hacia un segundo dispositivo.
+- El fabricante dice que la ocultación depende del Mac y de la app de reunión, y aconseja probar una vez con un uso compartido privado hacia un segundo dispositivo. Usa las ventanas emergentes en una entrevista en directo solo si el empleador permite la ayuda de IA; consulta «Ventanas ocultas y reglas
 - **Cada punto de abajo procede del sitio, la página de precios o las condiciones del fabricante; ninguno se ha probado de forma independiente.**
 - **Transcripción gratuita.** Notes Free incluye transcripción ilimitada que, según la página de precios, se ejecuta en tu Mac, más una nota de reunión de IA por cuenta guardada en el Mac.
 - **Subtítulos en directo y notas.** Los subtítulos en directo forman parte de todos los planes; las notas de IA con decisiones y próximos pasos se preparan al terminar la reunión, y Notes de pago las guarda en la nube.
 - **Ventanas emergentes.** Subtítulos en directo, palabras clave y respuestas automáticas aparecen en ventanas pequeñas que, según el fabricante, quedan fuera de lo que se comparte en Mac y apps de reunión compatibles; la ventana principal no se oculta.
 - **Entrevistas simuladas con IA.** Introduces un puesto y algo de contexto, un entrevistador de IA hace preguntas en voz alta y Meetini muestra qué funcionó y qué mejorar; según el fabricante, no da puntuaciones.
-- **Respuestas automáticas.** En llamadas en directo, la app redacta una respuesta sugerida cuando oye una pregunta, con palabras clave y preguntas de seguimiento al lado.
+- **Respuestas automáticas.** En llamadas en directo, la app redacta una respuesta sugerida cuando oye una pregunta, con palabras clave y preguntas de seguimiento al lado. La ayuda para programar puede usar una ventana o pantalla que selecciones.
 - Palabras clave, preguntas de seguimiento, respuestas automáticas y entrevistas simuladas usan minutos de IA salvo que tengas un plan Career de pago; cada cuenta recibe una vez 60 minutos de IA gratis, y los subtítulos continúan cuando se agotan. Las páginas del fabricante indican inglés o chino simp
 - **Las páginas del fabricante ya coinciden en que la transcripción se ejecuta en el Mac.** El aviso de privacidad, vigente desde el 20 de diciembre de 2026, dice que Meetini transcribe el audio de las reuniones en tu Mac y que ese audio no se sube a los servidores de Meetini, a su proveedor de IA ni 
 - **Las funciones de IA envían contenido a un proveedor sin nombre.** Según el aviso, cuando usas una función de IA, el texto de la reunión que necesita, el contexto, la descripción del puesto y el currículo que introduces y una imagen de cualquier ventana o pantalla que compartas se envían a través d
@@ -291,7 +291,7 @@
 - Avis sur Meetini : offres gratuite et payantes, prérequis Mac, ce que la politique de confidentialité dit rester sur l’appareil et ce que l’éditeur dit de l’usage en entretien.
 - Utilisateurs de Mac qui comparent des outils de notes de réunion et d’entretien et veulent savoir ce qui s’exécute sur l’appareil, ce qui part vers un service cloud et ce que l’éditeur dit de l’usage en entretien.
 - notes de réunion sans bot mac
-- **Meetini est une application Mac à code fermé pour Apple Silicon qui transcrit les réunions sur le Mac, rédige des notes sans bot et ajoute de l’IA payante pour les entretiens.** Selon sa politique du 20 décembre 2026, l’IA envoie du contenu à un fournisseur non nommé.
+- **Meetini est une application Mac à code fermé pour Apple Silicon qui, selon sa politique, transcrit les réunions sur le Mac, rédige des notes sans bot et ajoute de l’IA payante pour les entretiens.** Elle ajoute que l’IA envoie du contenu à un fournisseur non nommé.
 - En partie, selon sa propre politique de confidentialité. Celle-ci, en vigueur depuis le 20 décembre 2026, indique que la transcription et la reconnaissance des locuteurs s’exécutent sur le Mac et que l’audio des réunions n’est pas téléversé. Les notes d’IA, les mots-clés, les réponses automatiques e
 - Notes Free inclut une transcription illimitée qui, selon la page des prix, s’exécute sur votre Mac.
 - Notes payant ajoute des notes d’IA avec sauvegarde cloud ; Career ajoute des entretiens simulés illimités.
@@ -305,7 +305,7 @@
 - Maintenance : le nom du fichier d’installation indique la version 0.1.18, mais aucune date de sortie n’est publiée ; la dernière mise à jour de l’application n’a donc pas pu être datée et aucun avertissement de projet inactif ne s’applique.
 - Coût : une offre Notes gratuite ; Notes payant à partir de 4 $ tous les 7 jours ; Career à partir de 74,99 $ tous les 30 jours ; facturation en dollars américains via PayPal.
 - Plateformes : Mac Apple Silicon sous macOS 14.2 ou version ultérieure ; le blog de l’éditeur annonce une appli Windows prochainement.
-- Données : l’audio est transcrit sur le Mac ; les fonctions d’IA envoient du contenu à un fournisseur non nommé ; la synchronisation cloud est activée par défaut.
+- Données : selon la politique de confidentialité, l’audio est transcrit sur le Mac ; les fonctions d’IA envoient du contenu à un fournisseur non nommé ; la synchronisation cloud est activée par défaut.
 - Usage en entretien : la page d’accueil présente les fenêtres flottantes comme « Hidden from screen sharing », alors que le blog de l’éditeur dit qu’une aide cachée pendant un entretien en direct relève de la triche.
 - Cet avis repose sur le site, la page des prix, les conditions, la politique de confidentialité et le blog de l’éditeur, lus le 22 décembre 2026. PromptQuorum n’a ni installé ni testé l’application : la précision des sous-titres, la qualité des réponses, la latence et la fonction de masquage ne sont 
 - **Meetini vous aide à suivre des réunions en direct, à produire des transcriptions et des notes et à vous entraîner aux entretiens avec un intervieweur IA.** C’est ainsi que le décrivent ses conditions d’utilisation ; la page d’accueil ajoute que Meetini s’exécute sur votre Mac, écoute le son de la 
@@ -323,13 +323,13 @@
 - Prévenir les autres participants
 - Les conditions vous demandent d’informer les participants et d’obtenir leur consentement lorsque le droit qui s’applique à vous ou à eux l’exige ; pour les enregistrements, elles ajoutent que certaines lois, dont celle de Californie, exigent le consentement de tous les participants.
 - Tester d’abord la fonction de masquage
-- L’éditeur indique que le masquage dépend du Mac et de l’application de réunion, et conseille de tester une fois avec un partage privé vers un second appareil.
+- L’éditeur indique que le masquage dépend du Mac et de l’application de réunion, et conseille de tester une fois avec un partage privé vers un second appareil. N’utilisez les fenêtres flottantes lors d’un entretien en direct que si l’employeur autorise l’aide de l’IA ; voir « Fenêtres masquées et règ
 - **Chaque point ci-dessous provient du site, de la page des prix ou des conditions de l’éditeur ; aucun n’a été testé de manière indépendante.**
 - **Transcription gratuite.** Notes Free inclut une transcription illimitée qui, selon la page des prix, s’exécute sur votre Mac, plus une note de réunion d’IA par compte enregistrée sur le Mac.
 - **Sous-titres en direct et notes.** Les sous-titres en direct font partie de chaque offre ; les notes d’IA avec décisions et prochaines étapes sont préparées à la fin de la réunion, et Notes payant les enregistre dans le cloud.
 - **Fenêtres flottantes.** Sous-titres en direct, mots-clés et réponses automatiques apparaissent dans de petites fenêtres qui, selon l’éditeur, restent hors des partages d’écran sur les Mac et applis de réunion compatibles ; la fenêtre principale n’est pas masquée.
 - **Entretiens simulés par IA.** Vous saisissez un poste et un peu de contexte, un intervieweur IA pose des questions à voix haute et Meetini indique ce qui a fonctionné et ce qui peut être amélioré ; selon l’éditeur, il ne donne pas de notes chiffrées.
-- **Réponses automatiques.** Pour les appels en direct, l’application rédige une réponse suggérée lorsqu’elle entend une question, avec des mots-clés et des questions de suivi à côté.
+- **Réponses automatiques.** Pour les appels en direct, l’application rédige une réponse suggérée lorsqu’elle entend une question, avec des mots-clés et des questions de suivi à côté. L’aide au code peut utiliser une fenêtre ou un écran que vous sélectionnez.
 - Mots-clés, questions de suivi, réponses automatiques et entretiens simulés consomment des minutes d’IA sans offre Career payante ; chaque compte reçoit une fois 60 minutes d’IA gratuites, et les sous-titres continuent lorsqu’elles sont épuisées. Les pages de l’éditeur indiquent l’anglais ou le chino
 - **Les pages de l’éditeur s’accordent désormais sur le fait que la transcription s’exécute sur le Mac.** La politique de confidentialité, en vigueur depuis le 20 décembre 2026, indique que Meetini transcrit l’audio des réunions sur votre Mac et que cet audio n’est téléversé ni vers les serveurs de Me
 - **Les fonctions d’IA envoient du contenu à un fournisseur non nommé.** Selon la politique, lorsque vous utilisez une fonction d’IA, le texte de réunion nécessaire, le contexte, la description de poste et le CV que vous saisissez, ainsi qu’une image de toute fenêtre ou de tout écran partagé, sont env
@@ -392,7 +392,7 @@
 - Meetiniのレビュー。無料のNotesプラン、有料のAI模擬面接、画面共有に映らないウィンドウを備えたMacアプリ。文字起こしはMac上、AI機能はクラウド処理です。
 - Meetiniのレビュー：無料・有料プラン、Macの要件、プライバシー通知でデバイス上に残るとされる範囲、面接での利用に関する提供元自身のルールを整理します。
 - 会議メモや面接対策のツールを比較しているMacユーザーで、どこがデバイス上で動き、どこがクラウドに送られ、提供元が面接での利用について何と述べているのかを知りたい方向けの記事です。
-- **Meetiniは、Mac上で会議を文字起こしし、ボットなしでメモを作る、Apple Silicon向けのクローズドソースのアプリです。** 2026年12月20日施行のプライバシー通知によれば、AI機能は名前の明かされていないプロバイダーにコンテンツを送ります。
+- **Meetiniは、プライバシー通知によれば、Mac上で会議を文字起こしし、ボットなしでメモを作る、Apple Silicon向けのクローズドソースのアプリです。** 同じ通知（2026年12月20日施行）は、AI機能が名前の明かされていないプロバイダーにコンテンツを送るとも述べています。
 - 自社のプライバシー通知によれば、一部のみです。2026年12月20日施行の通知は、文字起こしと話者認識はMac上で動き、会議音声はアップロードされないと述べています。AIメモ、キーワード、自動回答、模擬面接は、会議のテキスト、履歴書、音声を社名の明かされていないAIプロバイダーに送り、サインイン後はクラウド同期が既定でオンです。
 - Notes Freeには文字起こしが無制限で含まれ、料金ページによればMac上で動きます。
 - 有料のNotesはクラウド保存付きのAIメモを追加し、Careerは模擬面接を無制限にします。
@@ -403,7 +403,7 @@
 - メンテナンス：インストーラーのファイル名はバージョン0.1.18を示しますが、公開されたリリース日はなく、アプリの最終更新日を特定できなかったため、停滞プロジェクトの警告は付けていません。
 - 費用：無料のNotesプラン、有料のNotesは7日ごとに4ドルから、Careerは30日ごとに74.99ドルから。請求は米ドルで、PayPal経由です。
 - 対応環境：macOS 14.2以降のApple Silicon搭載Mac。提供元のブログはWindows版が近日登場すると述べています。
-- データ：音声はMac上で文字起こしされ、AI機能は社名の明かされていないプロバイダーにコンテンツを送り、クラウド同期は既定でオンです。
+- データ：プライバシー通知によれば、音声はMac上で文字起こしされ、AI機能は社名の明かされていないプロバイダーにコンテンツを送り、クラウド同期は既定でオンです。
 - 面接での利用：トップページはポップアウトウィンドウを「Hidden from screen sharing」として訴求する一方、提供元のブログは、ライブの面接で隠れて使う支援は不正に当たると述べています。
 - このレビューは、2026年12月22日に読み取った提供元のWebサイト、料金ページ、利用規約、プライバシー通知、ブログに基づきます。PromptQuorumはアプリをインストールも検証もしていないため、字幕の精度、回答の質、遅延、非表示機能は評価していません。
 - **Meetiniは、ライブ会議を追い、文字起こしとメモを作り、AI面接官を相手に面接を練習するためのアプリです。** 利用規約はこのように説明しており、トップページはMeetiniがMac上で動き、会議の音とマイクを聞き取り、ボットを参加させずにZoom、Google Meet、Microsoft Teamsで使えると付け加えています。運営はMoonveil AI Inc.で、プライバシー通知にカリフォルニア州メンロパークの住所が記載されています。
@@ -412,18 +412,18 @@
 - [ダウンロードページ](https://meetini.net/download)；Apple Silicon、macOS 14.2以降
 - 4ドル/7日、10.99ドル/月、21ドル/3か月
 - 74.99ドル/30日、200ドル/90日、290ドル/365日
-- レビュー対象のバージョン：0.1.18。2026年12月22日にダウンロードリンクが返したインストーラーのファイル名から取りました。読み取ったどのページにもリリース日がないため、アプリの最終アップストリーム更新日は不明で、停滞の警告は設定していません。価格は提供元が示す税抜きの米ドルで、PayPalでカード決済され、2026年12月22日に読み取った値を換算せずに掲載しています。トップページのFAQには「Model 1 requires macOS 26 or later; use Model 2 on earlier versions」とありますが、モデルの説明はありません。
+- レビュー対象のバージョン：0.1.18。2026年12月22日にダウンロードリンクが返したインストーラーのファイル名から取りました。読み取ったどのページにもリリース日がないため、アプリの最終アップストリーム更新日は不明で、停滞の警告は設定していません。価格は提供元が示す米ドルの金額で、PayPalでカード決済され、2026年12月22日に読み取った値を換算せずに掲載しています。読み取ったページには、税が加算されるかどうかの記載はありません。トップページのFAQには「Model 1 requires macOS 26 or later; use Model 2 on earlier versio
 - **以下の手順はダウンロードページ、トップページのFAQ、利用規約に基づくもので、PromptQuorumは実行していません。**
 - ダウンロードページからDMGを取得し、MeetiniをApplicationsにドラッグして開きます。ページによれば、初回はブラウザーでサインインするか無料アカウントを作成します。
 - 利用規約によれば、Meetiniはマイクと、許可した場合はコンピューターのシステム音声を取り込み、他の参加者の声が含まれることがあります。
 - 利用規約は、自分または相手に適用される法律が求める場合に、参加者に知らせて同意を得るよう求めています。録音については、カリフォルニア州を含む一部の法律が全参加者の同意を求めると付け加えています。
-- 提供元は、非表示の可否はMacと会議アプリに依存すると述べ、2台目のデバイスへの非公開の共有で一度試すよう勧めています。
+- 提供元は、非表示の可否はMacと会議アプリに依存すると述べ、2台目のデバイスへの非公開の共有で一度試すよう勧めています。ライブの面接でポップアウトウィンドウを使うのは、雇用主がAIの支援を認めている場合に限ってください。「非表示ウィンドウと面接のルール」を参照してください。
 - **以下の項目はすべて提供元のWebサイト、料金ページ、利用規約に基づくもので、独立した検証は行っていません。**
 - **無料の文字起こし。** Notes Freeには文字起こしが無制限で含まれ、料金ページによればMac上で動きます。AI会議メモも1アカウントにつき1件、Macに保存されます。
 - **ライブ字幕とメモ。** ライブ字幕は全プランに含まれます。決定事項と次のステップを含むAIメモは会議終了後に作成され、有料のNotesはそれをクラウドに保存します。
 - **ポップアウトウィンドウ。** ライブ字幕、キーワード、自動回答は小さなウィンドウに表示され、提供元によれば、対応するMacと会議アプリでは画面共有に映りません。メインウィンドウは非表示になりません。
 - **AI模擬面接。** 職種と背景を入力すると、AI面接官が音声で質問し、Meetiniが良かった点と改善点を示します。提供元によれば、点数は付きません。
-- **自動回答。** ライブ通話では、質問を聞き取ると回答案を作成し、隣にキーワードとフォローアップの質問を表示します。
+- **自動回答。** ライブ通話では、質問を聞き取ると回答案を作成し、隣にキーワードとフォローアップの質問を表示します。コーディング支援では、選択したウィンドウや画面を使えます。
 - キーワード、フォローアップの質問、自動回答、模擬面接は、有料のCareerプランでない限りAI分数を使います。各アカウントには一度だけ60分の無料枠があり、使い切っても字幕は続きます。提供元のページは、面接官と自動回答について英語または簡体字中国語と記しています。
 - **提供元の各ページは、文字起こしがMac上で動くという点で一致するようになりました。** 2026年12月20日施行のプライバシー通知は、Meetiniが会議音声をMac上で文字起こしし、同期を選んだ録音を除き、会議音声はMeetiniのサーバー、AIプロバイダー、クラウド履歴にアップロードされないと述べています。暗号化された一時的な音声バックアップはMacに残り、テキストが保存されると削除され、遅くとも24時間以内に削除されます。
 - **AI機能は社名の明かされていないプロバイダーにコンテンツを送ります。** 通知によれば、AI機能を使うと、必要な会議テキスト、入力した背景、職務記述書、履歴書、共有したウィンドウや画面の画像が、Meetiniのサーバー経由で「our AI provider」に送られます。模擬面接中は、マイクの音声がMacからそのプロバイダーに直接ストリーミングされます。通知はプロバイダー名も保持期間も示していません。
@@ -474,7 +474,7 @@
 - Usuários de Mac que comparam ferramentas de notas de reuniões e entrevistas e precisam saber o que roda no dispositivo, o que chega a um serviço na nuvem e o que o fabricante diz sobre o uso em entrevistas.
 - entrevista simulada ia mac
 - notas de reunião sem bot mac
-- **O Meetini é um app de código fechado para Mac com Apple Silicon que transcreve reuniões no Mac, escreve notas sem bot e acrescenta IA paga para entrevistas.** Segundo o aviso de 20 de dezembro de 2026, a IA envia conteúdo a um provedor sem nome.
+- **O Meetini é um app de código fechado para Mac com Apple Silicon que, segundo o aviso de privacidade, transcreve reuniões no Mac, escreve notas sem bot e acrescenta IA paga para entrevistas.** O aviso diz também que a IA envia conteúdo a um provedor sem nome.
 - Em parte, segundo o próprio aviso de privacidade. O aviso, em vigor desde 20 de dezembro de 2026, diz que a transcrição e o reconhecimento de falantes rodam no Mac e que o áudio das reuniões não é enviado. Notas de IA, termos-chave, respostas automáticas e entrevistas simuladas enviam texto da reuni
 - O Notes Free inclui transcrição ilimitada que, segundo a página de preços, roda no seu Mac.
 - O Notes pago acrescenta notas de IA com armazenamento na nuvem; o Career acrescenta entrevistas simuladas ilimitadas.
@@ -488,7 +488,7 @@
 - Manutenção: o nome do arquivo do instalador mostra a versão 0.1.18, mas não há data de lançamento publicada; por isso a última atualização do app não pôde ser datada e nenhum aviso de projeto parado se aplica.
 - Custo: um plano Notes gratuito; Notes pago a partir de US$ 4 a cada 7 dias; Career a partir de US$ 74,99 a cada 30 dias; cobrança em dólares americanos via PayPal.
 - Plataformas: Macs com Apple Silicon e macOS 14.2 ou posterior; o blog do fabricante diz que um app para Windows chegará em breve.
-- Dados: o áudio é transcrito no Mac; os recursos de IA enviam conteúdo a um provedor sem nome; a sincronização na nuvem vem ativada por padrão.
+- Dados: segundo o aviso de privacidade, o áudio é transcrito no Mac; os recursos de IA enviam conteúdo a um provedor sem nome; a sincronização na nuvem vem ativada por padrão.
 - Uso em entrevistas: a página inicial anuncia as janelas flutuantes como “Hidden from screen sharing”, enquanto o blog do fabricante diz que ajuda oculta numa rodada ao vivo conta como trapaça.
 - Esta análise se baseia no site, na página de preços, nos termos, no aviso de privacidade e no blog do fabricante, lidos em 22 de dezembro de 2026. O PromptQuorum não instalou nem testou o app, então precisão das legendas, qualidade das respostas, latência e o recurso de ocultação não são avaliados.
 - **O Meetini ajuda você a acompanhar reuniões ao vivo, gerar transcrições e notas e praticar entrevistas com um entrevistador de IA.** É assim que seus termos de uso o descrevem; a página inicial acrescenta que o Meetini roda no seu Mac, escuta o som da reunião e o seu microfone e funciona com Zoom, 
@@ -506,13 +506,13 @@
 - Avisar os outros participantes
 - Os termos pedem que você informe os participantes e obtenha consentimento quando a lei aplicável a você ou a eles exigir; para gravações, acrescentam que algumas leis, inclusive a da Califórnia, exigem o consentimento de todos os participantes.
 - Testar antes o recurso de ocultação
-- O fabricante diz que a ocultação depende do Mac e do app de reunião e aconselha testar uma vez com um compartilhamento privado para um segundo dispositivo.
+- O fabricante diz que a ocultação depende do Mac e do app de reunião e aconselha testar uma vez com um compartilhamento privado para um segundo dispositivo. Use as janelas flutuantes numa entrevista ao vivo só se o empregador permitir ajuda de IA; veja “Janelas ocultas e regras de entrevista”.
 - **Cada item abaixo vem do site, da página de preços ou dos termos do fabricante; nenhum foi testado de forma independente.**
 - **Transcrição gratuita.** O Notes Free inclui transcrição ilimitada que, segundo a página de preços, roda no seu Mac, além de uma nota de reunião de IA por conta salva no Mac.
 - **Legendas ao vivo e notas.** As legendas ao vivo fazem parte de todos os planos; as notas de IA com decisões e próximos passos são preparadas depois que a reunião termina, e o Notes pago as salva na nuvem.
 - **Janelas flutuantes.** Legendas ao vivo, termos-chave e respostas automáticas aparecem em janelas pequenas que, segundo o fabricante, ficam fora do compartilhamento de tela em Macs e apps de reunião compatíveis; a janela principal não é ocultada.
 - **Entrevistas simuladas com IA.** Você informa um cargo e algum contexto, um entrevistador de IA faz perguntas em voz alta e o Meetini mostra o que funcionou e o que melhorar; segundo o fabricante, não há notas.
-- **Respostas automáticas.** Em chamadas ao vivo, o app redige uma resposta sugerida quando ouve uma pergunta, com termos-chave e perguntas de acompanhamento ao lado.
+- **Respostas automáticas.** Em chamadas ao vivo, o app redige uma resposta sugerida quando ouve uma pergunta, com termos-chave e perguntas de acompanhamento ao lado. A ajuda de programação pode usar uma janela ou tela que você selecionar.
 - Termos-chave, perguntas de acompanhamento, respostas automáticas e entrevistas simuladas usam minutos de IA, a menos que você tenha um plano Career pago; cada conta recebe 60 minutos de IA grátis uma vez, e as legendas continuam quando eles acabam. As páginas do fabricante indicam inglês ou chinês s
 - **As páginas do fabricante agora concordam que a transcrição roda no Mac.** O aviso de privacidade, em vigor desde 20 de dezembro de 2026, diz que o Meetini transcreve o áudio das reuniões no seu Mac e que esse áudio não é enviado aos servidores do Meetini, ao provedor de IA nem ao seu histórico na 
 - **Os recursos de IA enviam conteúdo a um provedor sem nome.** Segundo o aviso, quando você usa um recurso de IA, o texto da reunião de que ele precisa, o contexto, a descrição da vaga e o currículo que você informa e uma imagem de qualquer janela ou tela que você compartilhar são enviados, pelo serv
@@ -576,7 +576,7 @@
 - مستخدمو Mac الذين يقارنون أدوات ملاحظات الاجتماعات والمقابلات ويريدون معرفة ما يعمل على الجهاز وما يصل إلى خدمة سحابية وما تقوله الشركة عن الاستخدام في المقابلات.
 - مقابلة تجريبية بالذكاء الاصطناعي mac
 - ملاحظات اجتماعات بدون بوت mac
-- **Meetini تطبيق مغلق المصدر لأجهزة Mac بمعالج Apple Silicon ينسخ الاجتماعات نصيًا على الجهاز ويكتب الملاحظات دون بوت في المكالمة ويضيف ميزات مدفوعة للمقابلات بالذكاء الاصطناعي.** وبحسب إشعار الخصوصية السارية صيغته منذ 20 ديسمبر 2026، ترسل ميزات الذكاء الاصطناعي المحتوى إلى مزوّد غير مسمّى.
+- **Meetini تطبيق مغلق المصدر لأجهزة Mac بمعالج Apple Silicon ينسخ الاجتماعات نصيًا على الجهاز، بحسب إشعار الخصوصية، ويكتب الملاحظات دون بوت في المكالمة ويضيف ميزات مدفوعة للمقابلات بالذكاء الاصطناعي.** ويضيف الإشعار، السارية صيغته منذ 20 ديسمبر 2026، أن ميزات الذكاء الاصطناعي ترسل المحتوى إلى مزوّد غ
 - جزئيًا، بحسب إشعار الخصوصية الخاص به. يقول الإشعار، السارية صيغته منذ 20 ديسمبر 2026، إن النسخ النصي والتعرّف على المتحدثين يعملان على جهاز Mac وإن صوت الاجتماعات لا يُرفع. أما ملاحظات الذكاء الاصطناعي والمصطلحات الرئيسية والإجابات التلقائية والمقابلات التجريبية فترسل نص الاجتماع أو السير الذاتية أو
 - تتضمن Notes Free نسخًا نصيًا غير محدود تقول صفحة الأسعار إنه يعمل على جهاز Mac.
 - تضيف Notes المدفوعة ملاحظات الذكاء الاصطناعي مع الحفظ السحابي، وتضيف Career مقابلات تجريبية غير محدودة.
@@ -588,27 +588,27 @@
 - الصيانة: يُظهر اسم ملف المثبّت الإصدار 0.1.18، لكن لا يوجد تاريخ إصدار منشور، لذلك تعذّر تحديد تاريخ آخر تحديث للتطبيق ولا ينطبق تحذير المشروع المتوقف.
 - التكلفة: خطة Notes مجانية؛ وNotes المدفوعة بدءًا من 4 دولارات كل 7 أيام؛ وCareer بدءًا من 74.99 دولارًا كل 30 يومًا؛ والفوترة بالدولار الأمريكي عبر PayPal.
 - المنصات: أجهزة Mac بمعالج Apple Silicon وmacOS 14.2 أو أحدث؛ وتقول مدونة الشركة إن تطبيق Windows قادم قريبًا.
-- البيانات: يُنسخ الصوت نصيًا على Mac؛ وترسل ميزات الذكاء الاصطناعي المحتوى إلى مزوّد غير مسمّى؛ والمزامنة السحابية مفعّلة افتراضيًا.
+- البيانات: بحسب إشعار الخصوصية يُنسخ الصوت نصيًا على Mac؛ وترسل ميزات الذكاء الاصطناعي المحتوى إلى مزوّد غير مسمّى؛ والمزامنة السحابية مفعّلة افتراضيًا.
 - الاستخدام في المقابلات: تسوّق الصفحة الرئيسية النوافذ المنبثقة بعبارة “Hidden from screen sharing”، بينما تقول مدونة الشركة إن المساعدة الخفية في جولة مباشرة تُعدّ غشًا.
 - تستند هذه المراجعة إلى موقع الشركة وصفحة الأسعار والشروط وإشعار الخصوصية والمدونة، وقد قُرئت في 22 ديسمبر 2026. لم يثبّت PromptQuorum التطبيق ولم يجرّبه، لذلك لا تُقيَّم دقة الترجمة النصية الفورية وجودة الإجابات وزمن الاستجابة وميزة الإخفاء.
 - **يساعدك Meetini على متابعة الاجتماعات المباشرة وإنتاج النصوص والملاحظات والتدرّب على المقابلات مع محاور بالذكاء الاصطناعي.** هكذا تصفه شروط الاستخدام؛ وتضيف الصفحة الرئيسية أنه يعمل على جهاز Mac ويستمع إلى صوت الاجتماع وميكروفونك ويعمل مع Zoom وGoogle Meet وMicrosoft Teams دون انضمام بوت. الجهة الم
 - للمنتج ثلاثة جوانب. تغطي Notes الترجمة النصية الفورية والنصوص، وبعد انتهاء الاجتماع ملخصًا بالقرارات والخطوات التالية. ويضيف جانب المقابلات المصطلحات الرئيسية وأسئلة المتابعة والإجابات التلقائية ومقابلات تجريبية بالذكاء الاصطناعي لجولات السلوك والبرمجة وتصميم الأنظمة والتعلّم الآلي. وتذكر الشروط أيض
 - **Meetini ملف DMG لأجهزة Mac بمعالج Apple Silicon من صفحة التنزيل لدى الشركة؛ ولا تذكر الصفحات المقروءة إصدارًا لـ Windows أو Linux أو الجوال أو الويب.**
 - [صفحة التنزيل](https://meetini.net/download)؛ Apple Silicon وmacOS 14.2+
-- 4 دولارات / 7 أيام، 10.99 دولارًا / شهر، 21 دولارًا / 3 أشهر
+- $4 / 7 أيام، $10.99 / شهر، $21 / 3 أشهر
 - $74.99 / 30 يومًا، $200 / 90 يومًا، $290 / سنة
-- الإصدار محل المراجعة: 0.1.18، مأخوذ من اسم ملف المثبّت الذي قدّمه رابط التنزيل في 22 ديسمبر 2026؛ لا تذكر أي صفحة مقروءة تاريخ إصدار، لذلك فإن آخر تحديث للتطبيق غير مؤرَّخ ولم يُضبط أي تحذير بالتوقف. الأسعار هي أرقام الشركة بالدولار الأمريكي قبل الضريبة، تُدفع بالبطاقة عبر PayPal، وقُرئت في 22 ديسمب
+- الإصدار محل المراجعة: 0.1.18، مأخوذ من اسم ملف المثبّت الذي قدّمه رابط التنزيل في 22 ديسمبر 2026؛ لا تذكر أي صفحة مقروءة تاريخ إصدار، لذلك فإن آخر تحديث للتطبيق غير مؤرَّخ ولم يُضبط أي تحذير بالتوقف. الأسعار هي أرقام الشركة بالدولار الأمريكي، تُدفع بالبطاقة عبر PayPal، وقُرئت في 22 ديسمبر 2026 ولم ت
 - **تأتي هذه الخطوات من صفحة التنزيل والأسئلة الشائعة في الصفحة الرئيسية وشروط الاستخدام؛ ولم ينفّذها PromptQuorum.**
 - نزّل ملف DMG من صفحة التنزيل واسحب Meetini إلى Applications ثم افتحه؛ وبحسب الصفحة تسجّل الدخول أو تنشئ حسابًا مجانيًا في المتصفح عند أول مرة.
 - بحسب الشروط يلتقط Meetini ميكروفونك، وإن سمحت صوت النظام في حاسوبك، وقد يتضمن ذلك أصوات أشخاص آخرين.
 - تطلب الشروط إبلاغ المشاركين والحصول على موافقتهم حيث يقتضي القانون المنطبق عليك أو عليهم ذلك؛ وتضيف بخصوص التسجيلات أن بعض القوانين، ومنها قانون كاليفورنيا، تشترط موافقة جميع المشاركين.
-- تقول الشركة إن الإخفاء يعتمد على جهاز Mac وتطبيق الاجتماع، وتنصح بالاختبار مرة واحدة بمشاركة خاصة إلى جهاز ثانٍ.
+- تقول الشركة إن الإخفاء يعتمد على جهاز Mac وتطبيق الاجتماع، وتنصح بالاختبار مرة واحدة بمشاركة خاصة إلى جهاز ثانٍ. لا تستخدم النوافذ المنبثقة في مقابلة مباشرة إلا إذا كان صاحب العمل يسمح بمساعدة الذكاء الاصطناعي؛ راجع «النوافذ المخفية وقواعد المقابلات».
 - **كل بند أدناه مصدره موقع الشركة أو صفحة الأسعار أو الشروط؛ ولم يُختبر أي منها بصورة مستقلة.**
 - **نسخ نصي مجاني.** تتضمن Notes Free نسخًا نصيًا غير محدود تقول صفحة الأسعار إنه يعمل على جهاز Mac، إضافة إلى ملاحظة اجتماع واحدة بالذكاء الاصطناعي لكل حساب تُحفظ على Mac.
 - **ترجمة فورية وملاحظات.** الترجمة النصية الفورية جزء من كل الخطط؛ وتُجهَّز ملاحظات الذكاء الاصطناعي بالقرارات والخطوات التالية بعد انتهاء الاجتماع، وتحفظها Notes المدفوعة في السحابة.
 - **النوافذ المنبثقة.** تظهر الترجمة الفورية والمصطلحات الرئيسية والإجابات التلقائية في نوافذ صغيرة تقول الشركة إنها تبقى خارج مشاركة الشاشة على أجهزة Mac وتطبيقات الاجتماعات المدعومة؛ أما النافذة الرئيسية فلا تُخفى.
 - **مقابلات تجريبية بالذكاء الاصطناعي.** تُدخل المنصب وبعض الخلفية، ويطرح محاور بالذكاء الاصطناعي الأسئلة بصوت مسموع، ويعرض Meetini ما نجح وما يحتاج إلى تحسين؛ وتقول الشركة إنه لا يمنح درجات.
-- **إجابات تلقائية.** في المكالمات المباشرة يصيغ التطبيق إجابة مقترحة عندما يسمع سؤالًا، مع المصطلحات الرئيسية وأسئلة المتابعة بجانبها.
+- **إجابات تلقائية.** في المكالمات المباشرة يصيغ التطبيق إجابة مقترحة عندما يسمع سؤالًا، مع المصطلحات الرئيسية وأسئلة المتابعة بجانبها. ويمكن لمساعدة البرمجة استخدام نافذة أو شاشة تحددها.
 - تستهلك المصطلحات الرئيسية وأسئلة المتابعة والإجابات التلقائية والمقابلات التجريبية دقائق الذكاء الاصطناعي ما لم تكن لديك خطة Career مدفوعة؛ يحصل كل حساب على 60 دقيقة ذكاء اصطناعي مجانية مرة واحدة، وتستمر الترجمة الفورية عند نفادها. وتذكر صفحات الشركة الإنجليزية أو الصينية المبسّطة للمحاور وللإجابات 
 - **تتفق صفحات الشركة الآن على أن النسخ النصي يعمل على جهاز Mac.** يقول إشعار الخصوصية، السارية صيغته منذ 20 ديسمبر 2026، إن Meetini ينسخ صوت الاجتماعات نصيًا على جهازك وإن هذا الصوت لا يُرفع إلى خوادم Meetini ولا إلى مزوّد الذكاء الاصطناعي ولا إلى سجلك السحابي، باستثناء التسجيلات التي تختار مزامنتها.
 - **ترسل ميزات الذكاء الاصطناعي المحتوى إلى مزوّد غير مسمّى.** بحسب الإشعار، عند استخدام ميزة ذكاء اصطناعي يُرسَل نص الاجتماع الذي تحتاجه والخلفية والوصف الوظيفي والسيرة الذاتية التي تُدخلها وصورة لأي نافذة أو شاشة تشاركها عبر خادم Meetini إلى “our AI provider”. وأثناء المقابلة التجريبية يُبثّ صوت الم
@@ -666,7 +666,7 @@
 - Meetini 点评：Mac 应用，含免费 Notes 方案、付费 AI 模拟面试和隐藏的弹出窗口。转写在 Mac 上运行，AI 功能使用云端服务商。
 - Meetini 点评：免费与付费方案、Mac 要求、隐私声明称留在设备上的内容，以及开发方自己对面试场景使用的说明。
 - 正在比较会议笔记与面试工具的 Mac 用户，想知道哪些部分在设备上运行、哪些会到达云服务，以及开发方对面试场景使用怎么说。
-- **Meetini 是面向 Apple Silicon Mac 的闭源应用，在 Mac 上转写会议，无需机器人即可生成笔记。** 其隐私声明（2026 年 12 月 20 日起生效）称，AI 功能会把内容发送给一家未具名的服务商。
+- **据其隐私声明，Meetini 是面向 Apple Silicon Mac 的闭源应用，在 Mac 上转写会议，无需机器人即可生成笔记。** 该声明（2026 年 12 月 20 日起生效）还称，AI 功能会把内容发送给一家未具名的服务商。
 - 据其自身的隐私声明，只是一部分。该声明（2026 年 12 月 20 日起生效）称，转写和说话人识别在 Mac 上运行，会议音频不会上传。AI 笔记、关键词、自动回答和模拟面试会把会议文本、简历或音频发送给一家未具名的 AI 服务商，登录后云同步默认开启。
 - Notes Free 含无限转写，定价页称其在你的 Mac 上运行。
 - 付费 Notes 增加带云端保存的 AI 笔记；Career 增加无限 AI 模拟面试。
@@ -677,7 +677,7 @@
 - 维护情况：安装包文件名显示版本为 0.1.18，但未公布发布日期，因此无法确定该应用的最近更新日期，也不适用停更警告。
 - 费用：免费的 Notes 方案；付费 Notes 每 7 天 $4 起；Career 每 30 天 $74.99 起；以美元计费，经 PayPal 支付。
 - 平台：搭载 Apple Silicon、运行 macOS 14.2 或更高版本的 Mac；开发方博客称 Windows 版即将推出。
-- 数据：音频在 Mac 上转写；AI 功能把内容发送给一家未具名的服务商；云同步默认开启。
+- 数据：据隐私声明，音频在 Mac 上转写；AI 功能把内容发送给一家未具名的服务商；云同步默认开启。
 - 面试场景：官网把弹出窗口宣传为“Hidden from screen sharing”，而开发方博客称，在现场面试环节中隐藏式的帮助属于作弊。
 - 本点评基于 2026 年 12 月 22 日读取的开发方官网、定价页、条款、隐私声明和博客。PromptQuorum 没有安装或测试该应用，因此不评估字幕准确度、回答质量、延迟和隐藏功能。
 - **Meetini 帮助你跟进实时会议、生成转写和笔记，并与 AI 面试官练习面试。** 其使用条款是这样描述的；官网补充说，Meetini 在你的 Mac 上运行，收听会议声音和你的麦克风，可配合 Zoom、Google Meet 和 Microsoft Teams 使用，无需机器人加入。运营方是 Moonveil AI Inc.，其隐私声明列出了加利福尼亚州门洛帕克的地址。
@@ -686,18 +686,18 @@
 - [下载页](https://meetini.net/download)；Apple Silicon，macOS 14.2 或更高
 - $4 / 7 天，$10.99 / 月，$21 / 3 个月
 - $74.99 / 30 天，$200 / 90 天，$290 / 365 天
-- 点评的版本：0.1.18，取自 2026 年 12 月 22 日下载链接返回的安装包文件名；已读取的页面均未给出发布日期，因此该应用的最近上游更新日期不明，未设置停更警告。价格是开发方以美元标示的税前金额，经 PayPal 刷卡支付，读取于 2026 年 12 月 22 日，未做换算。官网常见问题还提到“Model 1 requires macOS 26 or later; use Model 2 on earlier versions”，但未解释这两个模型。
+- 点评的版本：0.1.18，取自 2026 年 12 月 22 日下载链接返回的安装包文件名；已读取的页面均未给出发布日期，因此该应用的最近上游更新日期不明，未设置停更警告。价格是开发方以美元标示的金额，经 PayPal 刷卡支付，读取于 2026 年 12 月 22 日，未做换算；已读取的页面未说明是否另加税费。官网常见问题还提到“Model 1 requires macOS 26 or later; use Model 2 on earlier versions”，但未解释这两个模型。
 - **以下步骤来自下载页、官网常见问题和使用条款；PromptQuorum 没有实际执行。**
 - 从下载页获取 DMG，把 Meetini 拖进“应用程序”并打开；据该页面，首次使用时需在浏览器中登录或创建免费账号。
 - 条款称，Meetini 会采集你的麦克风，并在你允许时采集电脑的系统音频，其中可能包含他人的声音。
 - 条款要求在适用于你或对方的法律有规定时，告知参与者并取得同意；对于录音，条款补充说，包括加利福尼亚州在内的一些法律要求所有参与者同意。
-- 开发方称，隐藏效果取决于 Mac 和会议应用，建议先用私下共享到第二台设备测试一次。
+- 开发方称，隐藏效果取决于 Mac 和会议应用，建议先用私下共享到第二台设备测试一次。仅在雇主允许 AI 辅助时，才在现场面试中使用弹出窗口；参见“隐藏窗口与面试规则”。
 - **下面每一项都来自开发方的官网、定价页或条款；均未经独立测试。**
 - **免费转写。** Notes Free 含无限转写，定价页称其在你的 Mac 上运行，另含每个账号一条保存在 Mac 上的 AI 会议笔记。
 - **实时字幕与笔记。** 实时字幕包含在所有方案中；含决定和后续步骤的 AI 笔记在会议结束后生成，付费 Notes 会将其保存到云端。
 - **弹出窗口。** 实时字幕、关键词和自动回答显示在小窗口中，开发方称在受支持的 Mac 和会议应用上这些窗口不会出现在屏幕共享里；主窗口不会被隐藏。
 - **AI 模拟面试。** 你输入职位和一些背景，AI 面试官口头提问，Meetini 显示哪些回答有效、哪些需要改进；开发方称不打分。
-- **自动回答。** 在实时通话中，应用听到问题时会起草一个建议回答，旁边显示关键词和追问。
+- **自动回答。** 在实时通话中，应用听到问题时会起草一个建议回答，旁边显示关键词和追问。编码辅助可使用你选择的窗口或屏幕。
 - 除非你有付费的 Career 方案，关键词、追问、自动回答和模拟面试会消耗 AI 分钟；每个账号一次性获得 60 分钟免费 AI 时长，用完后字幕仍会继续。开发方的页面称面试官和自动回答使用英语或简体中文。
 - **开发方的各页面现在一致表示，转写在 Mac 上运行。** 隐私声明（2026 年 12 月 20 日起生效）称，Meetini 在你的 Mac 上转写会议音频，除你选择同步的录音外，会议音频不会上传到 Meetini 的服务器、其 AI 服务商或你的云端历史记录。一份加密的临时音频备份保留在 Mac 上，文本保存后即删除，无论如何不超过 24 小时。
 - **AI 功能会把内容发送给一家未具名的服务商。** 声明称，当你使用 AI 功能时，所需的会议文本、你输入的背景、职位描述和简历，以及你共享的任何窗口或屏幕的图像，会经 Meetini 的服务器发送给“our AI provider”。模拟面试期间，麦克风音频直接从 Mac 流式传输给该服务商。声明既未指明服务商，也未给出其保留期限。
@@ -729,7 +729,7 @@
 - 开发方关于模拟面试和自动回答的页面称使用英语或简体中文。已读取的页面均未说明转写支持哪些语言，且这些页面是英文的。如需用中文转写，建议先用免费的 Notes 试一试。
 - 不会，据开发方的常见问题：隐藏仅在受支持的 Mac 和会议应用上有效，部分较新的 macOS 版本仍会显示这些窗口，主窗口也不会被隐藏。开发方建议先用私下共享测试。
 - 条款要求用户在适用于自己或其他参与者的法律有规定时，告知参与者并取得同意，并遵守工作场所和平台的规则。无需机器人采集音频并不能省去这一步。这不构成法律建议。
-- Meetini 是闭源的 Mac 选择，把无机器人会议笔记与面试练习结合在一起，PromptQuorum 点评过的其他会议笔记应用没有这样的描述。其各页面现在一致表示转写在 Mac 上运行，也有免费的 Notes 方案。另一方面，AI 功能会把文本和简历发送给一家未具名的服务商，云同步默认开启，不发邮件就无法删除账号，0.1.18 版本没有日期，弹出窗口被宣传为不会出现在屏幕共享中，而开发方博客称在现场面试环节中隐藏式的帮助属于作弊。它适合接受云端 AI 处理、并先核对雇主或考官规则的 Apple Silicon 用户；需要让全部内容留在设备上的人，应关闭云同步、不使用 AI 功能，并询问开发
+- Meetini 是闭源的 Mac 选择，把无机器人会议笔记与面试练习结合在一起，PromptQuorum 点评过的其他会议笔记应用没有这样的描述。其各页面现在一致表示转写在 Mac 上运行，也有免费的 Notes 方案。另一方面，AI 功能会把文本和简历发送给一家未具名的服务商，云同步默认开启，不发邮件就无法删除账号，0.1.18 版本没有日期，弹出窗口被宣传为不会出现在屏幕共享中，而开发方博客称在现场面试环节中隐藏式的帮助属于作弊。它适合接受云端 AI 处理、并先核对雇主或考官规则的 Apple Silicon 用户；需要让全部内容留在设备上的人，应关闭云同步（据声明，云端已有记录在删除前仍
 - [Meetini 官网](https://meetini.net) — 产品说明、常见问题和方案概览，读取于 2026 年 12 月 22 日。
 - [定价](https://meetini.net/pricing) — 方案、免费额度和计费，读取于 2026 年 12 月 22 日。
 - [下载页](https://meetini.net/download) — 平台和 macOS 要求；安装包链接在文件名中给出版本 0.1.18，读取于 2026 年 12 月 22 日。
@@ -747,7 +747,7 @@
 - Meetini 리뷰: 무료·유료 플랜, Mac 요구 사항, 개인정보 처리 안내가 기기에 남는다고 밝히는 범위, 면접 사용에 대한 제작사 자신의 규칙을 정리합니다.
 - 회의 메모와 면접 준비 도구를 비교하는 Mac 사용자로서, 어떤 부분이 기기에서 실행되고 어떤 부분이 클라우드로 전달되는지, 면접 사용에 대해 제작사가 무엇이라고 말하는지 알고 싶은 분을 위한 글입니다.
 - 회의 어시스턴트 mac apple silicon
-- **Meetini는 Mac에서 회의를 전사하고 봇 없이 메모를 작성하는 Apple Silicon용 클로즈드 소스 앱입니다.** 2026년 12월 20일 시행된 개인정보 처리 안내에 따르면 AI 기능은 이름이 밝혀지지 않은 제공업체로 콘텐츠를 보냅니다.
+- **Meetini는 개인정보 처리 안내에 따르면 Mac에서 회의를 전사하고 봇 없이 메모를 작성하는 Apple Silicon용 클로즈드 소스 앱입니다.** 2026년 12월 20일 시행된 같은 안내는 AI 기능이 이름이 밝혀지지 않은 제공업체로 콘텐츠를 보낸다고도 밝힙니다.
 - 자체 개인정보 처리 안내에 따르면 일부만 그렇습니다. 2026년 12월 20일 시행된 안내는 전사와 화자 인식이 Mac에서 실행되고 회의 오디오는 업로드되지 않는다고 밝힙니다. AI 메모, 핵심 용어, 자동 답변, 모의 면접은 회의 텍스트, 이력서 또는 오디오를 이름이 밝혀지지 않은 AI 제공업체로 보내며, 로그인 후에는 클라우드 동기화가 기본으로 켜져 있습니다.
 - Notes Free에는 무제한 전사가 포함되며, 요금 페이지는 이것이 사용자의 Mac에서 실행된다고 밝힙니다.
 - 유료 Notes는 클라우드 저장이 되는 AI 메모를 더하고, Career는 무제한 AI 모의 면접을 더합니다.
@@ -758,7 +758,7 @@
 - 유지 관리: 설치 파일 이름은 버전 0.1.18을 보여 주지만 공개된 출시일이 없어 앱의 마지막 업데이트 날짜를 확인할 수 없었으므로, 개발 중단 경고는 적용하지 않았습니다.
 - 비용: 무료 Notes 플랜, 유료 Notes는 7일에 $4부터, Career는 30일에 $74.99부터이며, 미국 달러로 PayPal을 통해 결제합니다.
 - 플랫폼: macOS 14.2 이상의 Apple Silicon Mac. 제작사 블로그는 Windows 앱이 곧 나온다고 밝힙니다.
-- 데이터: 오디오는 Mac에서 전사되고, AI 기능은 이름이 밝혀지지 않은 제공업체로 콘텐츠를 보내며, 클라우드 동기화는 기본으로 켜져 있습니다.
+- 데이터: 개인정보 처리 안내에 따르면 오디오는 Mac에서 전사되고, AI 기능은 이름이 밝혀지지 않은 제공업체로 콘텐츠를 보내며, 클라우드 동기화는 기본으로 켜져 있습니다.
 - 면접 사용: 홈페이지는 팝아웃 창을 “Hidden from screen sharing”으로 홍보하지만, 제작사 블로그는 실시간 면접에서 숨긴 도움은 부정행위에 해당한다고 밝힙니다.
 - 이 리뷰는 2026년 12월 22일에 읽은 제작사의 웹사이트, 요금 페이지, 약관, 개인정보 처리 안내, 블로그를 바탕으로 합니다. PromptQuorum은 앱을 설치하거나 테스트하지 않았으므로 자막 정확도, 답변 품질, 지연 시간, 숨김 기능은 평가하지 않습니다.
 - **Meetini는 실시간 회의를 따라가고, 전사와 메모를 만들고, AI 면접관과 면접을 연습하도록 돕는 앱입니다.** 이용 약관이 이렇게 설명하며, 홈페이지는 Meetini가 Mac에서 실행되어 회의 소리와 마이크를 듣고, 봇이 참여하지 않아도 Zoom, Google Meet, Microsoft Teams와 함께 작동한다고 덧붙입니다. 운영사는 Moonveil AI Inc.이며 개인정보 처리 안내에 캘리포니아주 멘로파크의 주소를 적어 두었습니다.
@@ -767,18 +767,18 @@
 - [다운로드 페이지](https://meetini.net/download); Apple Silicon, macOS 14.2 이상
 - $4 / 7일, $10.99 / 월, $21 / 3개월
 - $74.99 / 30일, $200 / 90일, $290 / 365일
-- 리뷰한 버전: 0.1.18. 2026년 12월 22일에 다운로드 링크가 내려 준 설치 파일 이름에서 가져왔습니다. 읽은 어떤 페이지에도 출시일이 없으므로 앱의 마지막 업스트림 업데이트는 날짜를 알 수 없으며 정체 경고는 설정하지 않았습니다. 가격은 제작사가 세전 미국 달러로 제시한 금액이며 PayPal로 카드 결제하고, 2026년 12월 22일에 읽은 값을 환산 없이 실었습니다. 홈페이지 FAQ에는 “Model 1 requires macOS 26 or later; use Model 2 on earlier versions”라는 문장도
+- 리뷰한 버전: 0.1.18. 2026년 12월 22일에 다운로드 링크가 내려 준 설치 파일 이름에서 가져왔습니다. 읽은 어떤 페이지에도 출시일이 없으므로 앱의 마지막 업스트림 업데이트는 날짜를 알 수 없으며 정체 경고는 설정하지 않았습니다. 가격은 제작사가 미국 달러로 제시한 금액이며 PayPal로 카드 결제하고, 2026년 12월 22일에 읽은 값을 환산 없이 실었습니다. 읽은 페이지에는 세금이 별도로 붙는지 나와 있지 않습니다. 홈페이지 FAQ에는 “Model 1 requires macOS 26 or later; use Mode
 - **아래 단계는 다운로드 페이지, 홈페이지 FAQ, 이용 약관에 따른 것이며 PromptQuorum이 직접 실행해 보지는 않았습니다.**
 - 다운로드 페이지에서 DMG를 받아 Meetini를 응용 프로그램으로 끌어다 놓고 엽니다. 페이지에 따르면 처음에는 브라우저에서 로그인하거나 무료 계정을 만듭니다.
 - 약관에 따르면 Meetini는 마이크와, 허용한 경우 컴퓨터의 시스템 오디오를 캡처하며, 여기에 다른 사람의 목소리가 포함될 수 있습니다.
 - 약관은 본인 또는 상대에게 적용되는 법이 요구하는 경우 참가자에게 알리고 동의를 얻도록 요청합니다. 녹음에 대해서는 캘리포니아주를 포함한 일부 법이 모든 참가자의 동의를 요구한다고 덧붙입니다.
-- 제작사는 숨김 여부가 Mac과 회의 앱에 달려 있다고 밝히며, 두 번째 기기로 비공개 공유를 한 번 해 보라고 권합니다.
+- 제작사는 숨김 여부가 Mac과 회의 앱에 달려 있다고 밝히며, 두 번째 기기로 비공개 공유를 한 번 해 보라고 권합니다. 실시간 면접에서는 고용주가 AI 지원을 허용하는 경우에만 팝아웃 창을 사용하십시오. “숨김 창과 면접 규칙”을 참고하십시오.
 - **아래 항목은 모두 제작사의 웹사이트, 요금 페이지, 약관에 근거하며, 독립적으로 테스트하지는 않았습니다.**
 - **무료 전사.** Notes Free에는 요금 페이지에 따르면 Mac에서 실행되는 무제한 전사와, 계정당 하나의 AI 회의 메모(Mac에 저장)가 포함됩니다.
 - **실시간 자막과 메모.** 실시간 자막은 모든 플랜에 포함됩니다. 결정 사항과 다음 단계가 담긴 AI 메모는 회의가 끝난 뒤 만들어지며, 유료 Notes는 이를 클라우드에 저장합니다.
 - **팝아웃 창.** 실시간 자막, 핵심 용어, 자동 답변은 작은 창에 표시되며, 제작사에 따르면 지원되는 Mac과 회의 앱에서 화면 공유에 나타나지 않습니다. 메인 창은 숨겨지지 않습니다.
 - **AI 모의 면접.** 직무와 배경을 입력하면 AI 면접관이 소리 내어 질문하고, Meetini가 잘한 점과 개선할 점을 보여 줍니다. 제작사에 따르면 점수는 주지 않습니다.
-- **자동 답변.** 실시간 통화에서 질문을 들으면 앱이 답변 초안을 작성하며, 옆에 핵심 용어와 후속 질문이 함께 표시됩니다.
+- **자동 답변.** 실시간 통화에서 질문을 들으면 앱이 답변 초안을 작성하며, 옆에 핵심 용어와 후속 질문이 함께 표시됩니다. 코딩 지원은 사용자가 선택한 창이나 화면을 사용할 수 있습니다.
 - 유료 Career 플랜이 없다면 핵심 용어, 후속 질문, 자동 답변, 모의 면접은 AI 분을 사용합니다. 각 계정은 한 번 60분의 무료 AI 시간을 받으며, 소진된 뒤에도 자막은 계속됩니다. 제작사의 페이지는 면접관과 자동 답변에 영어 또는 중국어 간체를 명시합니다.
 - **제작사의 페이지들은 이제 전사가 Mac에서 실행된다는 점에서 일치합니다.** 2026년 12월 20일 시행된 개인정보 처리 안내는 Meetini가 회의 오디오를 Mac에서 전사하며, 동기화하기로 선택한 녹음을 제외하면 회의 오디오가 Meetini 서버, AI 제공업체, 클라우드 기록으로 업로드되지 않는다고 밝힙니다. 암호화된 임시 오디오 백업은 Mac에 남아 있다가 텍스트가 저장되면 삭제되며, 어떤 경우에도 24시간 안에 삭제됩니다.
 - **AI 기능은 이름이 밝혀지지 않은 제공업체로 콘텐츠를 보냅니다.** 안내에 따르면 AI 기능을 사용할 때 필요한 회의 텍스트, 입력한 배경, 채용 공고, 이력서, 공유한 창이나 화면의 이미지가 Meetini 서버를 거쳐 “our AI provider”로 전송됩니다. 모의 면접 중에는 마이크 오디오가 Mac에서 해당 제공업체로 직접 스트리밍됩니다. 안내는 제공업체의 이름도 보관 기간도 밝히지 않습니다.
