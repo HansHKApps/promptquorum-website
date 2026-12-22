@@ -1,0 +1,556 @@
+
+## 2026-12-22 (vs origin/main)
+- GDPR-Friendly Private Smart Home Guide (EU, 2026)
+- A local smart home keeps most processing on your own hardware in your home. That supports GDPR data minimisation and removes cloud vendors as processors for the features that run locally, but it does not make a setup compliant by itself. This EU-focused guide explains how GDPR applies to connected d
+- Build a private smart home with GDPR in mind: what local processing changes, where the household exemption ends, and what stays open. An EU guide.
+- A local smart home can support GDPR data minimisation, but cloud features, remote access and outdoor cameras can still bring duties back. An EU guide.
+- **A local smart home can support GDPR principles such as data minimisation, because device, voice, and camera data can stay on hardware in your home.** Cloud features, remote access, and cameras that record public space or a neighbour\'s property can still bring GDPR duties back.
+- It can help, but it is not automatic. Processing device, voice, and camera data on your own hardware supports GDPR data minimisation and avoids a cloud processor for those features. Cloud features, remote access, and cameras that record public space or a neighbour\'s property can still bring GDPR du
+- Local processing keeps the features that run locally off vendor servers
+- Fewer third-party processors, not zero: updates and remote access can still involve vendors
+- Cameras that record public space fall outside the household exemption
+- Security (Art. 32 GDPR) stays your job on a local setup
+- What a Local Setup Does Not Cover
+- A local smart home can process device, voice, and camera data on your own hardware, which supports GDPR data minimisation and avoids a cloud processor for those features.
+- Sending household data to a vendor cloud involves that vendor as a processor or a controller, depending on the service. A local smart home avoids this for the features that run on your own hardware. Remote access, updates, and cloud integrations can still involve outside parties, so check each one.
+- Local processing keeps device, voice, and camera data on your own hardware for the features that run locally
+- Without a cloud feature, no vendor processes that data; remote access, updates, and integrations can still involve vendors
+- This supports GDPR data minimisation, but it does not make a setup compliant by itself
+- Cloud devices send personal data to vendor servers, where the vendor acts as a processor or a controller
+- Cloud processing involves a vendor as processor or controller for that data.
+- Local processing keeps that data on your hardware, with no external processor for those features.
+- Data you process only inside your own home for private purposes can fall under the household exemption.
+- In Ryneš (C-212/13, 11 December 2014) the CJEU held that a camera continuously recording part of a public space is not a purely household activity. That case was decided under the earlier Directive 95/46/EC; the EDPB guidelines apply the same reasoning under the GDPR.
+- The EDPB video-device guidelines read the exemption narrowly. Their example is a camera covering a fenced garden: the exemption can apply only if the camera does not extend even partially to a public space or a neighbouring property. See [EDPB Guidelines 3/2019](https://www.edpb.europa.eu/our-work-t
+- The Irish Data Protection Commission reported 157 complaints in 2024 about recording devices such as domestic CCTV and smart doorbells used by private individuals, and advises that cameras should not capture public footpaths, roadways, or neighbours\' homes and gardens ([DPC case study](https://www.
+- A cloud-device vendor stays bound by GDPR for its own processing (Recital 18 covers those who provide the means for household processing), and facial recognition or other biometric features trigger stricter rules; consult a data-protection professional.
+- **Cloud smart home devices can transmit usage data, voice queries, and camera footage to vendor servers, sometimes outside the EU.** Depending on the service, the vendor acts as a processor or as a controller for its own purposes, and transfers outside the EU can raise further questions.
+- Usage and telemetry can flow to vendor analytics systems.
+- Voice assistants can process recordings in the cloud.
+- Camera footage can be stored on vendor servers — see [smart home privacy risks](/smart-home/smart-home-privacy-risks).
+- Where a vendor acts as controller, you can ask for access to your data (Art. 15 GDPR) or its erasure (Art. 17); start with the contact route in the vendor\'s privacy policy.
+- **Local processing keeps data on your own hardware by default: data processed only on-site does not leave your home unless a feature sends it out.** This supports GDPR data-minimisation and storage-limitation principles, and residency questions arise only for the parts that use the cloud.
+- No cross-border transfer arises from processing that stays on-site; cloud features, remote access, and update checks can still send data out.
+- You limit data collection to what your setup actually stores and set the retention period yourself.
+- Local Voice and AI: No Cloud Processor for Speech
+- **Local voice and a local LLM can remove the cloud processor for your speech and home context.** Voice recordings are personal data; they become special-category biometric data under Art. 9 GDPR only when processed to uniquely identify a person.
+- The French data-protection authority CNIL says in its 2020 white paper on voice assistants (in French) that a device in a private home that exchanges nothing with an outside server can potentially benefit from the household exemption ([CNIL, Livre blanc](https://www.cnil.fr/sites/cnil/files/atoms/fi
+- What a Local Setup Does Not Cover
+- **A local setup removes some processors, but not your own duties or every outside connection.** These points stay open.
+- Remote access, update checks, and cloud integrations (a voice service or a cloud backup, for example) can still send data to vendors; review each one.
+- If GDPR applies to you, for example because a camera covers public space, Art. 32 asks for security measures appropriate to the risk. On a home network that typically includes timely updates, strong credentials, and network separation.
+- Art. 25 requires controllers to build in data protection by design and by default; when you choose a device, check whether its defaults share data with the vendor.
+- When device, app, and cloud service come from different companies, Art. 26 (joint controllers) and Art. 28 (processor contracts) can decide who is responsible; the vendor\'s privacy policy should name its role.
+- Other EU rules apply alongside GDPR: ePrivacy Directive Art. 5(3) covers access to information stored on a device, the [EU Data Act](https://digital-strategy.ec.europa.eu/en/policies/data-act) has applied since 12 September 2025, and Cyber Resilience Act reporting duties for manufacturers apply from
+- **Favour local-capable devices, a local hub, and local voice/AI to keep household data on your own hardware where you can.** The table contrasts cloud and local on GDPR-relevant points.
+- Your home, plus cloud features
+- Processor terms, transfers
+- Yes, for the vendors that process the data. Smart home devices generate personal data such as presence, routines, voice, and video. Cloud devices that send it to vendor servers involve a vendor as processor or controller, while your own purely household use is largely outside GDPR (Art. 2(2)(c)).
+- For features that run entirely on your own hardware, there is no external processor. Remote access, updates, and cloud integrations can still involve vendors, so check each connection. Local processing supports data minimisation, but it does not make a setup compliant by itself.
+- Voice recordings are personal data. They count as special-category biometric data under Art. 9 only when used to uniquely identify a person. Cloud assistants process recordings on vendor servers; local speech-to-text (Whisper) and text-to-speech (Piper) keep that processing on-device.
+- A local-first setup is generally among the stronger privacy options because the features that run locally do not depend on a hosting location. For any cloud features you do use, check where the provider processes data and consult a data-protection professional for your specific needs.
+- It can. Under the CJEU\'s Ryneš ruling (decided under the earlier Directive 95/46/EC) and the EDPB\'s video-device guidelines, a camera that continuously records part of a street or a neighbour\'s property is generally not a household activity, so GDPR duties such as a legal basis, transparency, and
+- Can I ask a smart home vendor for my data or its deletion?
+- Where a vendor acts as controller for your personal data, Art. 15 GDPR gives you a right of access and Art. 17 a right to erasure under the conditions set there. Start with the contact route in the vendor\'s privacy policy; if that fails, your national data-protection authority can help.
+- How long should camera footage be kept?
+- If GDPR applies to your camera, the EDPB guidelines say footage should ideally be erased automatically after a few days, and the longer the storage period (especially beyond 72 hours), the more justification is needed. A short, automatic deletion window is the safer default.
+- Build a private smart home with GDPR in mind: what local processing changes, where the household exemption ends, and what stays open. An EU guide.
+- Yes, for the vendors that process the data. Smart home devices generate personal data such as presence, routines, voice, and video. Cloud devices that send it to vendor servers involve a vendor as processor or controller, while your own purely household use is largely outside GDPR (Art. 2(2)(c)).
+- For features that run entirely on your own hardware, there is no external processor. Remote access, updates, and cloud integrations can still involve vendors, so check each connection. Local processing supports data minimisation, but it does not make a setup compliant by itself.
+- Voice recordings are personal data. They count as special-category biometric data under Art. 9 only when used to uniquely identify a person. Cloud assistants process recordings on vendor servers; local speech-to-text (Whisper) and text-to-speech (Piper) keep that processing on-device.
+- A local-first setup is generally among the stronger privacy options because the features that run locally do not depend on a hosting location. For any cloud features you do use, check where the provider processes data and consult a data-protection professional for your specific needs.
+- It can. Under the CJEU\'s Ryneš ruling (decided under the earlier Directive 95/46/EC) and the EDPB\'s video-device guidelines, a camera that continuously records part of a street or a neighbour\'s property is generally not a household activity, so GDPR duties such as a legal basis, transparency, and
+- Can I ask a smart home vendor for my data or its deletion?
+- Where a vendor acts as controller for your personal data, Art. 15 GDPR gives you a right of access and Art. 17 a right to erasure under the conditions set there. Start with the contact route in the vendor\'s privacy policy; if that fails, your national data-protection authority can help.
+- How long should camera footage be kept?
+- If GDPR applies to your camera, the EDPB guidelines say footage should ideally be erased automatically after a few days, and the longer the storage period (especially beyond 72 hours), the more justification is needed. A short, automatic deletion window is the safer default.
+- يُبقي المنزل الذكي المحلي معظم عمليات المعالجة على أجهزتك الخاصة في منزلك. يدعم هذا مبدأ تقليل البيانات في GDPR ويُخرج مزوّدي السحابة من دور المعالج في الوظائف التي تعمل محليًا، لكنه لا يجعل الإعداد متوافقًا بحد ذاته. يشرح هذا الدليل الموجه للاتحاد الأوروبي كيف تنطبق GDPR على الأجهزة المتصلة، وأين ي
+- المنزل الذكي الخاص وGDPR: ما الذي تغيّره المعالجة المحلية، وأين ينتهي استثناء الاستخدام المنزلي، وما يبقى مفتوحًا. دليل للاتحاد الأوروبي.
+- قد يدعم المنزل الذكي المحلي تقليل البيانات وفق GDPR، لكن ميزات السحابة والوصول عن بُعد والكاميرات الخارجية قد تعيد الالتزامات. دليل للاتحاد الأوروبي.
+- **يمكن للمنزل الذكي المحلي أن يدعم مبادئ GDPR مثل تقليل البيانات، لأن بيانات الأجهزة والصوت والكاميرا يمكن أن تبقى على أجهزة في منزلك.** لكن ميزات السحابة والوصول عن بُعد والكاميرات التي تسجّل مساحة عامة أو ملكية الجار قد تعيد التزامات GDPR.
+- هل المنزل الذكي المحلي مفيد من ناحية GDPR؟
+- قد يفيد، لكنه ليس تلقائيًا. معالجة بيانات الأجهزة والصوت والكاميرا على أجهزتك الخاصة تدعم تقليل البيانات وفق GDPR وتتجنب معالجًا سحابيًا لهذه الوظائف. لكن ميزات السحابة والوصول عن بُعد والكاميرات التي تسجّل مساحة عامة أو ملكية الجار قد تعيد التزامات GDPR.
+- تُبقي المعالجة المحلية الوظائف المحلية بعيدة عن خوادم الموردين
+- معالجون خارجيون أقل، لا صفر: قد تشمل التحديثات والوصول عن بُعد موردين
+- الكاميرات التي تسجّل مساحة عامة تقع خارج استثناء الاستخدام المنزلي
+- يبقى الأمان (المادة 32 من GDPR) مهمتك في الإعداد المحلي
+- ما لا يغطيه الإعداد المحلي
+- يمكن للمنزل الذكي المحلي معالجة بيانات الأجهزة والصوت والكاميرا على أجهزتك الخاصة، مما يدعم تقليل البيانات وفق GDPR ويتجنب معالجًا سحابيًا لهذه الوظائف.
+- إرسال بيانات منزلك إلى سحابة المورد يُدخل ذلك المورد بصفة معالج أو متحكّم بحسب الخدمة. يتجنب المنزل الذكي المحلي ذلك في الوظائف التي تعمل على أجهزتك الخاصة. قد يظل الوصول عن بُعد والتحديثات وتكاملات السحابة تشمل أطرافًا خارجية، لذا تحقق من كل منها.
+- تُبقي المعالجة المحلية بيانات الأجهزة والصوت والكاميرا على أجهزتك الخاصة في الوظائف التي تعمل محليًا
+- بدون ميزة سحابية لا يعالج أي مورد هذه البيانات؛ وقد يظل الوصول عن بُعد والتحديثات والتكاملات تشمل موردين
+- يدعم هذا تقليل البيانات وفق GDPR، لكنه لا يجعل الإعداد متوافقًا بحد ذاته
+- ترسل أجهزة السحابة البيانات الشخصية إلى خوادم الموردين، حيث يعمل المورد بصفة معالج أو متحكّم
+- تُدخل المعالجة السحابية موردًا يكون، بحسب الخدمة، معالجًا (المادة 28 من GDPR) أو متحكّمًا بحد ذاته.
+- تُبقي المعالجة المحلية هذه البيانات على أجهزتك، دون معالج خارجي لهذه الوظائف.
+- البيانات التي تعالجها داخل منزلك فقط لأغراض خاصة قد تندرج تحت استثناء الاستخدام المنزلي.
+- في قضية Ryneš (C-212/13، 11 ديسمبر 2014) قضت محكمة العدل الأوروبية (CJEU) بأن الكاميرا التي تسجّل باستمرار، ولو جزئيًا، مساحة عامة ليست نشاطًا منزليًا بحتًا. صدر الحكم في ظل التوجيه 95/46/EC، وتطبّق إرشادات EDPB المنطق نفسه على GDPR.
+- تقرأ إرشادات EDPB بشأن أجهزة الفيديو هذا الاستثناء قراءة ضيقة. ومثالها كاميرا تغطي حديقة مسوّرة: لا ينطبق الاستثناء إلا إذا لم تمتد الكاميرا، ولو جزئيًا، إلى مساحة عامة أو ملكية مجاورة — انظر [إرشادات EDPB 3/2019](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-pr
+- أفادت هيئة حماية البيانات الأيرلندية (DPC) بتلقي 157 شكوى في 2024 بشأن أجهزة التسجيل مثل كاميرات المراقبة المنزلية وأجراس الأبواب الذكية، وتنصح بعدم تصوير الأرصفة والطرق العامة ولا منازل الجيران وحدائقهم ([دراسة حالة DPC، بالإنجليزية](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv))
+- يبقى مصنّع الجهاز السحابي ملزمًا بـ GDPR فيما يخص معالجته الخاصة (تشمل الفقرة التمهيدية 18 من يوفّر وسائل المعالجة للأنشطة المنزلية)، وتخضع ميزات التعرف على الوجه أو غيرها من الميزات البيومترية لقواعد أشد؛ استشر مختصًا في حماية البيانات.
+- **قد تنقل أجهزة المنزل الذكي السحابية بيانات الاستخدام واستعلامات الصوت ولقطات الكاميرا إلى خوادم الموردين، وأحيانًا خارج الاتحاد الأوروبي.** بحسب الخدمة، يعمل المورد معالجًا أو متحكّمًا لأغراضه الخاصة، وقد يثير النقل خارج الاتحاد الأوروبي تساؤلات إضافية.
+- قد تتدفق بيانات الاستخدام والقياس عن بُعد إلى أنظمة تحليلات الموردين.
+- قد تعالج المساعدات الصوتية التسجيلات في السحابة.
+- قد تُخزَّن لقطات الكاميرا على خوادم الموردين — راجع [مخاطر الخصوصية في المنزل الذكي](/ar/smart-home/smart-home-privacy-risks).
+- عندما يكون المورد هو المتحكّم، يمكنك طلب الاطلاع على بياناتك (المادة 15 من GDPR) أو محوها (المادة 17)؛ ابدأ بقناة الاتصال في سياسة الخصوصية لدى المورد.
+- **تُبقي المعالجة المحلية البيانات على أجهزتك الخاصة افتراضيًا: ما يُعالَج في الموقع فقط لا يغادر منزلك ما لم ترسله ميزة ما إلى الخارج.** يدعم هذا مبدأي تقليل البيانات وتحديد مدة التخزين في GDPR، ولا تنشأ تساؤلات الإقامة إلا في الأجزاء التي تستخدم السحابة.
+- لا ينشأ نقل عابر للحدود من معالجة تبقى في الموقع؛ لكن ميزات السحابة والوصول عن بُعد وفحوصات التحديث قد ترسل بيانات إلى الخارج.
+- تحصر جمع البيانات فيما يخزّنه إعدادك فعلًا، وتحدد مدة الاحتفاظ بنفسك.
+- الصوت والذكاء الاصطناعي المحليان: بلا معالج سحابي لكلامك
+- **قد يزيل الصوت المحلي ونموذج اللغة المحلي المعالج السحابي لكلامك وسياق منزلك.** التسجيلات الصوتية بيانات شخصية؛ ولا تصبح بيانات بيومترية من الفئة الخاصة بموجب المادة 9 من GDPR إلا عندما تُعالَج لتحديد هوية شخص تحديدًا فريدًا.
+- تذكر هيئة حماية البيانات الفرنسية CNIL في كتابها الأبيض لعام 2020 عن المساعدات الصوتية (بالفرنسية) أن الجهاز الموجود في سكن خاص والذي لا يتبادل شيئًا مع خادم خارجي قد يستفيد، من حيث المبدأ، من استثناء الاستخدام المنزلي ([CNIL، الكتاب الأبيض](https://www.cnil.fr/sites/cnil/files/atoms/files/cnil_livr
+- ما لا يغطيه الإعداد المحلي
+- **يُزيل الإعداد المحلي بعض المعالجين، لكنه لا يُزيل التزاماتك الخاصة ولا كل الاتصالات الخارجية.** تبقى هذه النقاط مفتوحة.
+- قد يظل الوصول عن بُعد وفحوصات التحديث وتكاملات السحابة (مثل خدمة صوتية أو نسخ احتياطي سحابي) ترسل بيانات إلى الموردين؛ تحقق من كل منها.
+- إذا انطبقت GDPR عليك، مثلًا لأن كاميرا تغطي مساحة عامة، فإن المادة 32 تتطلب تدابير أمنية تناسب المخاطر. وفي الشبكة المنزلية يشمل ذلك عادةً التحديثات في وقتها وبيانات اعتماد قوية وفصل الشبكات.
+- تلزم المادة 25 المتحكّمين بحماية البيانات بحكم التصميم والإعدادات الافتراضية؛ عند اختيار جهاز، تحقق مما إذا كانت إعداداته الافتراضية تشارك البيانات مع المورد.
+- عندما يأتي الجهاز والتطبيق والخدمة السحابية من شركات مختلفة، قد تحدد المادة 26 (المتحكّمون المشتركون) والمادة 28 (عقود المعالجين) من المسؤول عن ماذا؛ ويجب أن تذكر سياسة خصوصية المورد دوره.
+- تنطبق قواعد أوروبية أخرى إلى جانب GDPR: تتناول المادة 5(3) من توجيه ePrivacy الوصول إلى المعلومات المخزّنة على الجهاز، و[قانون البيانات الأوروبي](https://digital-strategy.ec.europa.eu/en/policies/data-act) مطبّق منذ 12 سبتمبر 2025، وتنطبق التزامات الإبلاغ في قانون المرونة السيبرانية على المصنّعين من
+- **فضّل الأجهزة ذات القدرة المحلية والمركز المحلي والصوت/الذكاء الاصطناعي المحليين للحفاظ على بيانات منزلك على أجهزتك الخاصة قدر الإمكان.** يُقارن الجدول بين السحابة والمحلي على النقاط ذات الصلة بـ GDPR.
+- لا يوجد في الوظائف المحلية
+- نعم، بالنسبة إلى الموردين الذين يعالجون البيانات. تولّد أجهزة المنزل الذكي بيانات شخصية مثل بيانات التواجد والروتين والصوت والفيديو. وأجهزة السحابة التي ترسلها إلى خوادم الموردين تُدخل موردًا بصفة معالج أو متحكّم، بينما يقع استخدامك المنزلي البحت في معظمه خارج GDPR (المادة 2(2)(c)).
+- بالنسبة إلى الوظائف التي تعمل بالكامل على أجهزتك الخاصة لا يوجد معالج خارجي. لكن الوصول عن بُعد والتحديثات وتكاملات السحابة قد تظل تشمل موردين، لذا تحقق من كل اتصال. تدعم المعالجة المحلية تقليل البيانات، لكنها لا تجعل الإعداد متوافقًا بحد ذاتها.
+- التسجيلات الصوتية بيانات شخصية. وتُعدّ بيانات بيومترية من الفئة الخاصة (المادة 9) فقط عندما تُستخدم لتحديد هوية شخص تحديدًا فريدًا. تعالج المساعدات السحابية التسجيلات على خوادم الموردين؛ ويُبقي استخدام الكلام إلى نص (Whisper) والنص إلى كلام (Piper) محليًا هذه المعالجة على الجهاز.
+- يُعدّ الإعداد المحلي أولًا عمومًا من خيارات الخصوصية الأقوى، لأن الوظائف التي تعمل محليًا لا تعتمد على موقع استضافة. لأي ميزات سحابية تستخدمها، تحقق من مكان معالجة المزود للبيانات واستشر متخصصًا في حماية البيانات لاحتياجاتك الخاصة.
+- يمكن ذلك. وفق حكم Ryneš الصادر عن CJEU (في ظل التوجيه 95/46/EC) وإرشادات EDPB بشأن أجهزة الفيديو، فإن الكاميرا التي تسجّل باستمرار جزءًا من الشارع أو ملكية الجار ليست عادةً نشاطًا منزليًا، وقد تسري عليك التزامات GDPR مثل الأساس القانوني والشفافية ومدد الاحتفاظ. وجّه الكاميرات نحو ملكيتك، وأخفِ المنا
+- هل يمكنني أن أطلب من مورد المنزل الذكي بياناتي أو محوها؟
+- عندما يكون المورد متحكّمًا في بياناتك الشخصية، تمنحك المادة 15 من GDPR حق الاطلاع، وتمنحك المادة 17 حق المحو وفق الشروط الواردة فيها. ابدأ بقناة الاتصال في سياسة الخصوصية لديه؛ وإن لم يُجدِ ذلك فقد تساعدك هيئة حماية البيانات في بلدك.
+- كم ينبغي الاحتفاظ بتسجيلات الكاميرا؟
+- إذا انطبقت GDPR على كاميرتك، فتشير إرشادات EDPB إلى أن الأفضل أن تُمحى التسجيلات تلقائيًا بعد بضعة أيام، وأنه كلما طالت مدة التخزين (خصوصًا بعد 72 ساعة) لزم مزيد من التبرير. نافذة محو قصيرة وتلقائية هي الإعداد الافتراضي الأكثر أمانًا.
+- المنزل الذكي الخاص وGDPR: ما الذي تغيّره المعالجة المحلية، وأين ينتهي استثناء الاستخدام المنزلي، وما يبقى مفتوحًا. دليل للاتحاد الأوروبي.
+- نعم، بالنسبة إلى الموردين الذين يعالجون البيانات. تولّد أجهزة المنزل الذكي بيانات شخصية مثل بيانات التواجد والروتين والصوت والفيديو. وأجهزة السحابة التي ترسلها إلى خوادم الموردين تُدخل موردًا بصفة معالج أو متحكّم، بينما يقع استخدامك المنزلي البحت في معظمه خارج GDPR (المادة 2(2)(c)).
+- بالنسبة إلى الوظائف التي تعمل بالكامل على أجهزتك الخاصة لا يوجد معالج خارجي. لكن الوصول عن بُعد والتحديثات وتكاملات السحابة قد تظل تشمل موردين، لذا تحقق من كل اتصال. تدعم المعالجة المحلية تقليل البيانات، لكنها لا تجعل الإعداد متوافقًا بحد ذاتها.
+- التسجيلات الصوتية بيانات شخصية. وتُعدّ بيانات بيومترية من الفئة الخاصة (المادة 9) فقط عندما تُستخدم لتحديد هوية شخص تحديدًا فريدًا. تعالج المساعدات السحابية التسجيلات على خوادم الموردين؛ ويُبقي استخدام الكلام إلى نص (Whisper) والنص إلى كلام (Piper) محليًا هذه المعالجة على الجهاز.
+- يُعدّ الإعداد المحلي أولًا عمومًا من خيارات الخصوصية الأقوى، لأن الوظائف التي تعمل محليًا لا تعتمد على موقع استضافة. لأي ميزات سحابية تستخدمها، تحقق من مكان معالجة المزود للبيانات واستشر متخصصًا في حماية البيانات لاحتياجاتك الخاصة.
+- يمكن ذلك. وفق حكم Ryneš الصادر عن CJEU (في ظل التوجيه 95/46/EC) وإرشادات EDPB بشأن أجهزة الفيديو، فإن الكاميرا التي تسجّل باستمرار جزءًا من الشارع أو ملكية الجار ليست عادةً نشاطًا منزليًا، وقد تسري عليك التزامات GDPR مثل الأساس القانوني والشفافية ومدد الاحتفاظ. وجّه الكاميرات نحو ملكيتك، وأخفِ المنا
+- هل يمكنني أن أطلب من مورد المنزل الذكي بياناتي أو محوها؟
+- عندما يكون المورد متحكّمًا في بياناتك الشخصية، تمنحك المادة 15 من GDPR حق الاطلاع، وتمنحك المادة 17 حق المحو وفق الشروط الواردة فيها. ابدأ بقناة الاتصال في سياسة الخصوصية لديه؛ وإن لم يُجدِ ذلك فقد تساعدك هيئة حماية البيانات في بلدك.
+- كم ينبغي الاحتفاظ بتسجيلات الكاميرا؟
+- إذا انطبقت GDPR على كاميرتك، فتشير إرشادات EDPB إلى أن الأفضل أن تُمحى التسجيلات تلقائيًا بعد بضعة أيام، وأنه كلما طالت مدة التخزين (خصوصًا بعد 72 ساعة) لزم مزيد من التبرير. نافذة محو قصيرة وتلقائية هي الإعداد الافتراضي الأكثر أمانًا.
+- Ein lokales Smart Home hält den Großteil der Verarbeitung auf Ihrer eigenen Hardware zu Hause. Das unterstützt die DSGVO-Datenminimierung und entfernt Cloud-Anbieter als Auftragsverarbeiter für die Funktionen, die lokal laufen – ein Setup wird dadurch aber nicht von selbst rechtskonform. Dieser EU-L
+- Datenschutz im Smart Home: Was lokale Verarbeitung ändert, wo die Haushaltsausnahme der DSGVO endet und was offen bleibt. EU-Leitfaden mit Checkliste.
+- Ein lokales Smart Home kann die DSGVO-Datenminimierung unterstützen, doch Cloud-Funktionen, Fernzugriff und Außenkameras können Pflichten zurückbringen. Ein EU-Leitfaden.
+- **Ein lokales Smart Home kann DSGVO-Prinzipien wie Datenminimierung unterstützen, weil Geräte-, Sprach- und Kameradaten auf Hardware in Ihrem Zuhause bleiben können.** Cloud-Funktionen, Fernzugriff und Kameras, die öffentlichen Raum oder ein Nachbargrundstück erfassen, können DSGVO-Pflichten dennoch
+- Es kann helfen, ist aber kein Automatismus. Wer Geräte-, Sprach- und Kameradaten auf der eigenen Hardware verarbeitet, unterstützt die DSGVO-Datenminimierung und vermeidet für diese Funktionen einen Cloud-Auftragsverarbeiter. Cloud-Funktionen, Fernzugriff und Kameras, die öffentlichen Raum oder ein 
+- Lokale Verarbeitung hält die lokal laufenden Funktionen von Hersteller-Servern fern
+- Weniger Auftragsverarbeiter, nicht null: Updates und Fernzugriff können Hersteller einbeziehen
+- Kameras, die öffentlichen Raum erfassen, fallen nicht unter die Haushaltsausnahme
+- Sicherheit (Art. 32 DSGVO) bleibt bei einem lokalen Setup Ihre Aufgabe
+- Was ein lokales Setup nicht abdeckt
+- Ein lokales Smart Home kann Geräte-, Sprach- und Kameradaten auf Ihrer eigenen Hardware verarbeiten, was die DSGVO-Datenminimierung unterstützt und für diese Funktionen einen Cloud-Auftragsverarbeiter vermeidet.
+- Wer Haushaltsdaten an die Cloud eines Herstellers sendet, bezieht diesen Hersteller je nach Dienst als Auftragsverarbeiter oder als Verantwortlichen ein. Ein lokales Smart Home vermeidet das für die Funktionen, die auf eigener Hardware laufen. Fernzugriff, Updates und Cloud-Integrationen können weit
+- Lokale Verarbeitung hält Geräte-, Sprach- und Kameradaten für die lokal laufenden Funktionen auf Ihrer eigenen Hardware
+- Ohne Cloud-Funktion verarbeitet kein Hersteller diese Daten; Fernzugriff, Updates und Integrationen können Hersteller weiterhin einbeziehen
+- Das unterstützt die DSGVO-Datenminimierung, macht ein Setup aber nicht von selbst rechtskonform
+- Cloud-Geräte senden personenbezogene Daten an Hersteller-Server, wo der Hersteller als Auftragsverarbeiter oder Verantwortlicher agiert
+- Cloud-Verarbeitung bezieht einen Hersteller ein, der je nach Dienst Auftragsverarbeiter (Art. 28 DSGVO) oder eigener Verantwortlicher ist.
+- Lokale Verarbeitung hält diese Daten auf Ihrer Hardware, ohne externen Verarbeiter für diese Funktionen.
+- Daten, die Sie nur innerhalb Ihres Zuhauses zu privaten Zwecken verarbeiten, können unter die Haushaltsausnahme fallen.
+- Im Urteil Ryneš (C-212/13, 11. Dezember 2014) hat der EuGH entschieden, dass eine Kamera, die dauerhaft auch nur teilweise den öffentlichen Raum erfasst, keine rein familiäre Tätigkeit ist. Das Urteil erging noch zur Richtlinie 95/46/EG; die EDSA-Leitlinien übertragen die Überlegungen auf die DSGVO.
+- Die Leitlinien des EDSA zu Videogeräten legen die Ausnahme eng aus. Ihr Beispiel ist eine Kamera, die einen eingezäunten Garten erfasst: Die Ausnahme kann nur greifen, wenn die Kamera auch nicht teilweise den öffentlichen Raum oder ein Nachbargrundstück erfasst – siehe [EDSA-Leitlinien 3/2019](https
+- Die irische Datenschutzbehörde (DPC) meldete für 2024 insgesamt 157 Beschwerden über Aufnahmegeräte wie private Überwachungskameras und smarte Türklingeln und rät, öffentliche Gehwege, Straßen sowie Häuser und Gärten von Nachbarn nicht zu erfassen ([DPC-Fallstudie, englisch](https://www.dataprotecti
+- Der Hersteller eines Cloud-Geräts bleibt für seine eigene Verarbeitung an die DSGVO gebunden (Erwägungsgrund 18 erfasst auch, wer die Mittel für die Verarbeitung zu familiären Tätigkeiten bereitstellt); Gesichtserkennung oder andere biometrische Funktionen unterliegen strengeren Regeln – wenden Sie 
+- **Cloud-Smart-Home-Geräte können Nutzungsdaten, Sprachanfragen und Kameraaufnahmen an Hersteller-Server übertragen, manchmal außerhalb der EU.** Je nach Dienst handelt der Hersteller als Auftragsverarbeiter oder als Verantwortlicher für eigene Zwecke; Übermittlungen außerhalb der EU können weitere F
+- Nutzungs- und Telemetriedaten können in die Analysesysteme des Herstellers fließen.
+- Sprachassistenten können Aufnahmen in der Cloud verarbeiten.
+- Kameraaufnahmen können auf Hersteller-Servern gespeichert werden – siehe [Smart-Home-Datenschutzrisiken](/de/smart-home/smart-home-privacy-risks).
+- Ist ein Hersteller Verantwortlicher, können Sie Auskunft über Ihre Daten (Art. 15 DSGVO) oder deren Löschung (Art. 17) verlangen; beginnen Sie mit dem Kontaktweg in der Datenschutzerklärung des Herstellers.
+- **Lokale Verarbeitung hält Daten standardmäßig auf Ihrer eigenen Hardware: Was nur vor Ort verarbeitet wird, verlässt Ihr Zuhause nicht, es sei denn, eine Funktion sendet es hinaus.** Das unterstützt die DSGVO-Prinzipien Datenminimierung und Speicherbegrenzung; Fragen zur Datenresidenz stellen sich 
+- Aus Verarbeitung, die vor Ort bleibt, entsteht keine grenzüberschreitende Übermittlung; Cloud-Funktionen, Fernzugriff und Update-Abfragen können dennoch Daten senden.
+- Sie begrenzen die Datenerhebung auf das, was Ihr Setup tatsächlich speichert, und legen die Aufbewahrungsdauer selbst fest.
+- Lokale Sprache und KI: kein Cloud-Verarbeiter für Sprache
+- **Lokale Sprache und ein lokales LLM können den Cloud-Verarbeiter für Ihre Sprache und Ihren Wohnkontext entfernen.** Sprachaufnahmen sind personenbezogene Daten; nach Art. 9 DSGVO werden sie nur dann zu einer besonderen Kategorie (biometrische Daten), wenn sie zur eindeutigen Identifizierung einer 
+- Die französische Aufsichtsbehörde CNIL schreibt in ihrem Weißbuch zu Sprachassistenten von 2020 (auf Französisch), dass ein Gerät in einer Privatwohnung, das nichts an einen externen Server übermittelt, potenziell von der Haushaltsausnahme profitieren kann ([CNIL, Livre blanc](https://www.cnil.fr/si
+- Was ein lokales Setup nicht abdeckt
+- **Ein lokales Setup entfernt einige Auftragsverarbeiter, aber nicht Ihre eigenen Pflichten oder jede externe Verbindung.** Diese Punkte bleiben offen.
+- Fernzugriff, Update-Abfragen und Cloud-Integrationen (etwa ein Sprachdienst oder ein Cloud-Backup) können weiterhin Daten an Hersteller senden; prüfen Sie jede einzelne.
+- Gilt die DSGVO für Sie, etwa weil eine Kamera öffentlichen Raum erfasst, verlangt Art. 32 Sicherheitsmaßnahmen, die dem Risiko angemessen sind. In einem Heimnetz gehören dazu typischerweise zeitnahe Updates, starke Zugangsdaten und Netzwerktrennung.
+- Art. 25 verpflichtet Verantwortliche zu Datenschutz durch Technikgestaltung und durch datenschutzfreundliche Voreinstellungen; prüfen Sie bei der Gerätewahl, ob die Voreinstellungen Daten an den Hersteller weitergeben.
+- Stammen Gerät, App und Cloud-Dienst von verschiedenen Unternehmen, können Art. 26 (gemeinsam Verantwortliche) und Art. 28 (Auftragsverarbeitung) die Zuständigkeit klären; die Datenschutzerklärung des Herstellers sollte seine Rolle nennen.
+- Neben der DSGVO gelten weitere EU-Regeln: Art. 5 Abs. 3 der ePrivacy-Richtlinie betrifft den Zugriff auf Informationen, die auf einem Gerät gespeichert sind, der [EU Data Act](https://digital-strategy.ec.europa.eu/de/policies/data-act) gilt seit dem 12. September 2025, und die Meldepflichten des Cyb
+- **Bevorzugen Sie lokal-fähige Geräte, einen lokalen Hub und lokale Sprache/KI, um Haushaltsdaten möglichst auf Ihrer eigenen Hardware zu halten.** Die Tabelle stellt Cloud und lokal an DSGVO-relevanten Punkten gegenüber.
+- Ihr Zuhause, plus Cloud-Funktionen
+- Keiner bei lokalen Funktionen
+- Verarbeiter-Vertrag, Übermittlung
+- Sicherheit, Kamerabereich
+- Ja, für die Hersteller, die die Daten verarbeiten. Smart-Home-Geräte erzeugen personenbezogene Daten wie Anwesenheit, Routinen, Sprache und Video. Cloud-Geräte, die sie an Hersteller-Server senden, beziehen einen Hersteller als Auftragsverarbeiter oder Verantwortlichen ein, während Ihre rein private
+- Bei Funktionen, die vollständig auf Ihrer eigenen Hardware laufen, gibt es keinen externen Verarbeiter. Fernzugriff, Updates und Cloud-Integrationen können weiterhin Hersteller einbeziehen – prüfen Sie jede Verbindung. Lokale Verarbeitung unterstützt die Datenminimierung, macht ein Setup aber nicht 
+- Sprachaufnahmen sind personenbezogene Daten. Als besondere Kategorie (biometrische Daten, Art. 9) gelten sie nur, wenn sie zur eindeutigen Identifizierung einer Person verwendet werden. Cloud-Assistenten verarbeiten Aufnahmen auf Hersteller-Servern; lokale Sprache-zu-Text (Whisper) und Text-zu-Sprac
+- Ein Local-First-Setup gehört in der Regel zu den stärkeren Datenschutzoptionen, weil lokal laufende Funktionen nicht von einem Hosting-Ort abhängen. Prüfen Sie bei genutzten Cloud-Funktionen, wo der Anbieter Daten verarbeitet, und konsultieren Sie für Ihren konkreten Bedarf eine Datenschutz-Fachpers
+- Relevant sind vor allem Art. 5 (Datenminimierung, Speicherbegrenzung) und Art. 28 (Auftragsverarbeitung), sobald ein Cloud-Anbieter Ihre Daten verarbeitet. Ein lokales Setup ohne externen Verarbeiter reduziert diese Pflichten erheblich, beseitigt aber keine Pflichten, die gelten, wenn Sie über das e
+- Nur eingeschränkt als DSGVO-Argument. Die Haushaltsausnahme gilt nur für rein persönliche oder familiäre Tätigkeiten; wer Kameras oder Sensoren betrieblich einsetzt, etwa mit Beschäftigten oder Kunden, fällt in der Regel nicht darunter und braucht eine eigene Prüfung. Ein lokales Setup kann Auftrags
+- Das ist möglich. Nach dem EuGH-Urteil Ryneš (noch zur Richtlinie 95/46/EG ergangen) und den EDSA-Leitlinien zu Videogeräten ist eine Kamera, die dauerhaft einen Teil der Straße oder ein Nachbargrundstück aufzeichnet, in der Regel keine rein familiäre Tätigkeit; dann können DSGVO-Pflichten wie Rechts
+- Kann ich von einem Smart-Home-Hersteller meine Daten oder deren Löschung verlangen?
+- Ist ein Hersteller für Ihre personenbezogenen Daten Verantwortlicher, gibt Ihnen Art. 15 DSGVO ein Auskunftsrecht und Art. 17 unter den dort genannten Voraussetzungen ein Recht auf Löschung. Beginnen Sie mit dem Kontaktweg in der Datenschutzerklärung des Herstellers; hilft das nicht, kann Ihre Daten
+- Wie lange sollten Kameraaufnahmen gespeichert werden?
+- Gilt die DSGVO für Ihre Kamera, sollen Aufnahmen laut EDSA-Leitlinien idealerweise automatisch nach wenigen Tagen gelöscht werden; je länger die Speicherdauer (insbesondere über 72 Stunden), desto mehr Begründung ist nötig. Ein kurzes, automatisches Löschfenster ist die sicherere Voreinstellung.
+- Woran erkenne ich bei Smart-Home-Herstellern guten Datenschutz?
+- Prüfen Sie, ob die Datenschutzerklärung die Rolle des Herstellers (Auftragsverarbeiter oder Verantwortlicher) und den Speicherort nennt, ob sich die Geräte ohne Cloud-Konto lokal steuern lassen, ob eine Dauer für Sicherheitsupdates zugesagt wird und ob es einen Weg für Auskunft und Löschung gibt. Da
+- Datenschutz im Smart Home: Was lokale Verarbeitung ändert, wo die Haushaltsausnahme der DSGVO endet und was offen bleibt. EU-Leitfaden mit Checkliste.
+- Ja, für die Hersteller, die die Daten verarbeiten. Smart-Home-Geräte erzeugen personenbezogene Daten wie Anwesenheit, Routinen, Sprache und Video. Cloud-Geräte, die sie an Hersteller-Server senden, beziehen einen Hersteller als Auftragsverarbeiter oder Verantwortlichen ein, während Ihre rein private
+- Bei Funktionen, die vollständig auf Ihrer eigenen Hardware laufen, gibt es keinen externen Verarbeiter. Fernzugriff, Updates und Cloud-Integrationen können weiterhin Hersteller einbeziehen – prüfen Sie jede Verbindung. Lokale Verarbeitung unterstützt die Datenminimierung, macht ein Setup aber nicht 
+- Sprachaufnahmen sind personenbezogene Daten. Als besondere Kategorie (biometrische Daten, Art. 9) gelten sie nur, wenn sie zur eindeutigen Identifizierung einer Person verwendet werden. Cloud-Assistenten verarbeiten Aufnahmen auf Hersteller-Servern; lokale Sprache-zu-Text (Whisper) und Text-zu-Sprac
+- Ein Local-First-Setup gehört in der Regel zu den stärkeren Datenschutzoptionen, weil lokal laufende Funktionen nicht von einem Hosting-Ort abhängen. Prüfen Sie bei genutzten Cloud-Funktionen, wo der Anbieter Daten verarbeitet, und konsultieren Sie für Ihren konkreten Bedarf eine Datenschutz-Fachpers
+- Relevant sind vor allem Art. 5 (Datenminimierung, Speicherbegrenzung) und Art. 28 (Auftragsverarbeitung), sobald ein Cloud-Anbieter Ihre Daten verarbeitet. Ein lokales Setup ohne externen Verarbeiter reduziert diese Pflichten erheblich, beseitigt aber keine Pflichten, die gelten, wenn Sie über das e
+- Nur eingeschränkt als DSGVO-Argument. Die Haushaltsausnahme gilt nur für rein persönliche oder familiäre Tätigkeiten; wer Kameras oder Sensoren betrieblich einsetzt, etwa mit Beschäftigten oder Kunden, fällt in der Regel nicht darunter und braucht eine eigene Prüfung. Ein lokales Setup kann Auftrags
+- Das ist möglich. Nach dem EuGH-Urteil Ryneš (noch zur Richtlinie 95/46/EG ergangen) und den EDSA-Leitlinien zu Videogeräten ist eine Kamera, die dauerhaft einen Teil der Straße oder ein Nachbargrundstück aufzeichnet, in der Regel keine rein familiäre Tätigkeit; dann können DSGVO-Pflichten wie Rechts
+- Kann ich von einem Smart-Home-Hersteller meine Daten oder deren Löschung verlangen?
+- Ist ein Hersteller für Ihre personenbezogenen Daten Verantwortlicher, gibt Ihnen Art. 15 DSGVO ein Auskunftsrecht und Art. 17 unter den dort genannten Voraussetzungen ein Recht auf Löschung. Beginnen Sie mit dem Kontaktweg in der Datenschutzerklärung des Herstellers; hilft das nicht, kann Ihre Daten
+- Wie lange sollten Kameraaufnahmen gespeichert werden?
+- Gilt die DSGVO für Ihre Kamera, sollen Aufnahmen laut EDSA-Leitlinien idealerweise automatisch nach wenigen Tagen gelöscht werden; je länger die Speicherdauer (insbesondere über 72 Stunden), desto mehr Begründung ist nötig. Ein kurzes, automatisches Löschfenster ist die sicherere Voreinstellung.
+- Woran erkenne ich bei Smart-Home-Herstellern guten Datenschutz?
+- Prüfen Sie, ob die Datenschutzerklärung die Rolle des Herstellers (Auftragsverarbeiter oder Verantwortlicher) und den Speicherort nennt, ob sich die Geräte ohne Cloud-Konto lokal steuern lassen, ob eine Dauer für Sicherheitsupdates zugesagt wird und ob es einen Weg für Auskunft und Löschung gibt. Da
+- Un smart home local mantiene la mayor parte del procesamiento en tu propio hardware en casa. Eso apoya la minimización de datos del RGPD y elimina a los proveedores en la nube como encargados del tratamiento para las funciones que se ejecutan en local, pero no hace que una instalación cumpla la norm
+- Smart home privado y RGPD: qué cambia el procesamiento local, dónde termina la exención doméstica y qué queda abierto. Guía de la UE con lista de compra.
+- Un smart home local puede apoyar la minimización de datos del RGPD, pero la nube, el acceso remoto y las cámaras exteriores pueden devolver obligaciones. Una guía UE.
+- **Un smart home local puede apoyar la minimización de datos del RGPD, porque los datos de dispositivos, voz y cámara pueden quedarse en tu hardware.** La nube, el acceso remoto y las cámaras que graban espacio público pueden devolver obligaciones.
+- Puede ayudar, pero no es automático. Procesar los datos de dispositivos, voz y cámara en tu propio hardware apoya la minimización de datos del RGPD y evita un encargado en la nube para esas funciones. Las funciones en la nube, el acceso remoto y las cámaras que graban el espacio público o la propied
+- El procesamiento local mantiene las funciones locales fuera de los servidores del fabricante
+- Menos encargados externos, no cero: las actualizaciones y el acceso remoto pueden implicar a fabricantes
+- Las cámaras que graban el espacio público quedan fuera de la exención doméstica
+- La seguridad (art. 32 RGPD) sigue siendo tu tarea en una instalación local
+- Lo que una instalación local no cubre
+- Un smart home local puede procesar los datos de dispositivos, voz y cámara en tu propio hardware, lo que apoya la minimización de datos del RGPD y evita un encargado en la nube para esas funciones.
+- Enviar los datos del hogar a la nube de un fabricante implica a ese fabricante como encargado o como responsable, según el servicio. Un smart home local lo evita en las funciones que se ejecutan en tu propio hardware. El acceso remoto, las actualizaciones y las integraciones en la nube pueden seguir
+- El procesamiento local mantiene los datos de dispositivos, voz y cámara en tu propio hardware para las funciones que se ejecutan en local
+- Sin una función en la nube, ningún fabricante trata esos datos; el acceso remoto, las actualizaciones y las integraciones pueden seguir implicando a fabricantes
+- Esto apoya la minimización de datos del RGPD, pero no hace que una instalación cumpla la norma por sí sola
+- Los dispositivos en la nube envían datos personales a servidores del fabricante, que actúa como encargado o como responsable
+- El procesamiento en la nube implica a un fabricante que, según el servicio, es encargado del tratamiento (RGPD art. 28) o responsable por cuenta propia.
+- El procesamiento local mantiene esos datos en tu hardware, sin encargado externo para esas funciones.
+- Los datos que tratas solo dentro de tu casa con fines privados pueden quedar bajo la exención doméstica.
+- En el asunto Ryneš (C-212/13, 11 de diciembre de 2014), el TJUE declaró que una cámara que graba de forma continua, aunque sea parcialmente, un espacio público no es una actividad puramente doméstica. La sentencia se dictó bajo la Directiva 95/46/CE; las directrices del CEPD aplican el mismo razonam
+- Las directrices del CEPD sobre dispositivos de vídeo interpretan la exención de forma restrictiva. Su ejemplo es una cámara que cubre un jardín vallado: la exención solo puede aplicarse si la cámara no alcanza, ni siquiera parcialmente, un espacio público o una propiedad vecina — véase [Directrices 
+- La autoridad irlandesa de protección de datos (DPC) informó de 157 reclamaciones en 2024 sobre dispositivos de grabación como el CCTV doméstico y los timbres inteligentes, y aconseja no captar aceras ni calzadas públicas ni las casas y jardines de los vecinos ([estudio de caso de la DPC, en inglés](
+- El fabricante de un dispositivo en la nube sigue sujeto al RGPD por su propio tratamiento (el considerando 18 incluye a quien proporciona los medios para el tratamiento doméstico), y el reconocimiento facial u otras funciones biométricas activan reglas más estrictas; consulta a un profesional de la 
+- **Los dispositivos de smart home en la nube pueden transmitir datos de uso, consultas de voz y vídeo de cámaras a servidores del fabricante, a veces fuera de la UE.** Según el servicio, el fabricante actúa como encargado o como responsable por sus propios fines, y las transferencias fuera de la UE p
+- El uso y la telemetría pueden fluir a los sistemas de análisis del fabricante.
+- Los asistentes de voz pueden procesar las grabaciones en la nube.
+- El vídeo de cámaras puede almacenarse en servidores del fabricante — consulta [riesgos de privacidad del smart home](/es/smart-home/smart-home-privacy-risks).
+- Si el fabricante actúa como responsable, puedes pedirle acceso a tus datos (art. 15 RGPD) o su supresión (art. 17); empieza por la vía de contacto de su política de privacidad.
+- **El procesamiento local mantiene los datos en tu propio hardware por defecto: lo que se procesa solo in situ no sale de tu casa salvo que una función lo envíe fuera.** Esto apoya los principios del RGPD de minimización y limitación del plazo de conservación; las cuestiones de residencia solo surgen
+- El procesamiento que se queda in situ no genera transferencia transfronteriza; las funciones en la nube, el acceso remoto y las comprobaciones de actualización sí pueden enviar datos fuera.
+- Limitas la recopilación de datos a lo que tu instalación almacena realmente y fijas tú el plazo de conservación.
+- Voz e IA locales: sin encargado en la nube para tu voz
+- **La voz local y un LLM local pueden eliminar al encargado en la nube para tu habla y el contexto de tu hogar.** Las grabaciones de voz son datos personales; solo pasan a ser datos biométricos de categoría especial (art. 9 RGPD) cuando se tratan para identificar de forma única a una persona.
+- La autoridad francesa de protección de datos (CNIL) indica en su libro blanco de 2020 sobre asistentes de voz (en francés) que un dispositivo en un domicilio privado que no intercambia nada con un servidor externo puede, potencialmente, acogerse a la exención doméstica ([CNIL, Livre blanc](https://w
+- Lo que una instalación local no cubre
+- **Una instalación local elimina algunos encargados, pero no tus propias obligaciones ni todas las conexiones externas.** Estos puntos siguen abiertos.
+- El acceso remoto, las comprobaciones de actualización y las integraciones en la nube (un servicio de voz o una copia de seguridad en la nube, por ejemplo) pueden seguir enviando datos a fabricantes; revisa cada uno.
+- Si el RGPD se aplica a ti, por ejemplo porque una cámara cubre el espacio público, el art. 32 exige medidas de seguridad adecuadas al riesgo. En una red doméstica suelen incluir actualizaciones a tiempo, credenciales sólidas y separación de redes.
+- El art. 25 exige a los responsables la protección de datos desde el diseño y por defecto; al elegir un dispositivo, comprueba si sus ajustes por defecto comparten datos con el fabricante.
+- Cuando dispositivo, app y servicio en la nube proceden de empresas distintas, el art. 26 (corresponsables) y el art. 28 (contratos con encargados) pueden decidir quién responde de qué; la política de privacidad del fabricante debería indicar su papel.
+- Junto al RGPD se aplican otras normas de la UE: el art. 5, apartado 3, de la Directiva ePrivacy cubre el acceso a la información almacenada en un dispositivo, la [Ley de Datos de la UE](https://digital-strategy.ec.europa.eu/es/policies/data-act) se aplica desde el 12 de septiembre de 2025, y las obl
+- **Prioriza dispositivos con capacidad local, un hub local y voz/IA locales para mantener los datos de tu hogar en tu propio hardware siempre que puedas.** La tabla contrasta nube y local en puntos relevantes para el RGPD. Otras leyes, como la LGPD (Brasil), la LFPDPPP (México) o la Ley 1581 (Colombi
+- Tu casa, más funciones en la nube
+- Ninguno en funciones locales
+- Contrato de encargado, transferencias
+- Seguridad, zona de cámara
+- Sí, para los fabricantes que tratan los datos. Los dispositivos de smart home generan datos personales como presencia, rutinas, voz y vídeo. Los dispositivos en la nube que los envían a servidores del fabricante implican a un fabricante como encargado o responsable, mientras que tu uso estrictamente
+- Para las funciones que se ejecutan por completo en tu propio hardware, no hay encargado externo. El acceso remoto, las actualizaciones y las integraciones en la nube pueden seguir implicando a fabricantes, así que revisa cada conexión. El procesamiento local apoya la minimización de datos, pero no h
+- Las grabaciones de voz son datos personales. Cuentan como datos biométricos de categoría especial (art. 9) solo cuando se usan para identificar de forma única a una persona. Los asistentes en la nube procesan las grabaciones en servidores del fabricante; el voz-a-texto (Whisper) y el texto-a-voz (Pi
+- Una configuración local-first suele ser una de las opciones de privacidad más sólidas porque las funciones que se ejecutan en local no dependen de un lugar de alojamiento. Si usas funciones en la nube, comprueba dónde procesa los datos el proveedor y consulta a un profesional de la protección de dat
+- Es posible. Según la sentencia Ryneš del TJUE (dictada bajo la Directiva 95/46/CE) y las directrices del CEPD sobre dispositivos de vídeo, una cámara que graba de forma continua parte de la calle o de la propiedad de un vecino generalmente no es una actividad doméstica, por lo que pueden aplicarse a
+- ¿Puedo pedir a un fabricante de smart home mis datos o su supresión?
+- Si el fabricante actúa como responsable de tus datos personales, el art. 15 del RGPD te da derecho de acceso y el art. 17 derecho de supresión en las condiciones que establece. Empieza por la vía de contacto de su política de privacidad; si no funciona, tu autoridad nacional de protección de datos p
+- ¿Cuánto tiempo deben conservarse las grabaciones de una cámara?
+- Si el RGPD se aplica a tu cámara, las directrices del CEPD indican que las grabaciones deberían borrarse idealmente de forma automática tras unos pocos días, y que cuanto más largo sea el plazo de conservación (sobre todo más allá de 72 horas), más justificación hace falta. Una ventana de borrado co
+- Smart home privado y RGPD: qué cambia el procesamiento local, dónde termina la exención doméstica y qué queda abierto. Guía de la UE con lista de compra.
+- Sí, para los fabricantes que tratan los datos. Los dispositivos de smart home generan datos personales como presencia, rutinas, voz y vídeo. Los dispositivos en la nube que los envían a servidores del fabricante implican a un fabricante como encargado o responsable, mientras que tu uso estrictamente
+- Para las funciones que se ejecutan por completo en tu propio hardware, no hay encargado externo. El acceso remoto, las actualizaciones y las integraciones en la nube pueden seguir implicando a fabricantes, así que revisa cada conexión. El procesamiento local apoya la minimización de datos, pero no h
+- Las grabaciones de voz son datos personales. Cuentan como datos biométricos de categoría especial (art. 9) solo cuando se usan para identificar de forma única a una persona. Los asistentes en la nube procesan las grabaciones en servidores del fabricante; el voz-a-texto (Whisper) y el texto-a-voz (Pi
+- Una configuración local-first suele ser una de las opciones de privacidad más sólidas porque las funciones que se ejecutan en local no dependen de un lugar de alojamiento. Si usas funciones en la nube, comprueba dónde procesa los datos el proveedor y consulta a un profesional de la protección de dat
+- Es posible. Según la sentencia Ryneš del TJUE (dictada bajo la Directiva 95/46/CE) y las directrices del CEPD sobre dispositivos de vídeo, una cámara que graba de forma continua parte de la calle o de la propiedad de un vecino generalmente no es una actividad doméstica, por lo que pueden aplicarse a
+- ¿Puedo pedir a un fabricante de smart home mis datos o su supresión?
+- Si el fabricante actúa como responsable de tus datos personales, el art. 15 del RGPD te da derecho de acceso y el art. 17 derecho de supresión en las condiciones que establece. Empieza por la vía de contacto de su política de privacidad; si no funciona, tu autoridad nacional de protección de datos p
+- ¿Cuánto tiempo deben conservarse las grabaciones de una cámara?
+- Si el RGPD se aplica a tu cámara, las directrices del CEPD indican que las grabaciones deberían borrarse idealmente de forma automática tras unos pocos días, y que cuanto más largo sea el plazo de conservación (sobre todo más allá de 72 horas), más justificación hace falta. Una ventana de borrado co
+- 로컬 스마트홈은 대부분의 처리를 집 안의 자신의 하드웨어에서 수행하므로 데이터 최소화를 지원하고, 로컬로 실행되는 기능에서는 클라우드 업체가 처리수탁자로 개입하지 않습니다. 다만 그것만으로 개인정보 보호법(PIPA) 준수가 보장되지는 않습니다. 이 가이드는 PIPA가 스마트 기기에 어떻게 적용될 수 있는지, 가정 내 사용의 한계는 어디인지, 클라우드 기기가 데이터를 어디로 전송하는지, 로컬 구성이 다루지 못하는 부분은 무엇인지 설명하며, 프라이빗 스마트홈 구축을 위한 체크리스트를 제공합니다.
+- 프라이빗 스마트홈과 개인정보 보호법(PIPA): 로컬 처리로 달라지는 점, 가정 내 사용의 한계, 남는 과제를 정리한 한국 가이드와 체크리스트.
+- 로컬 스마트홈은 데이터 최소화를 지원할 수 있지만, 클라우드 기능·원격 접속·외부 카메라는 여전히 의무를 부를 수 있습니다. 한국 가이드.
+- **로컬 스마트홈은 기기, 음성, 카메라 데이터를 집 안의 하드웨어에 둘 수 있어 개인정보 보호법(PIPA)의 데이터 최소화 원칙을 지원할 수 있습니다.** 다만 클라우드 기능, 원격 접속, 공용 공간이나 이웃 공간을 촬영하는 카메라는 여전히 법적 의무를 부를 수 있습니다.
+- 로컬 스마트홈은 개인정보 보호법(PIPA) 측면에서 유리합니까?
+- 도움이 되지만 자동으로 준수되는 것은 아닙니다. 기기, 음성, 카메라 데이터를 자신의 하드웨어에서 처리하면 데이터 최소화 원칙을 지원하고 해당 기능에서 클라우드 처리수탁자를 피할 수 있습니다. 다만 클라우드 기능, 원격 접속, 공용 공간이나 이웃 공간을 촬영하는 카메라는 여전히 의무를 부를 수 있습니다.
+- 로컬 처리는 로컬로 실행되는 기능을 제조사 서버에서 분리합니다
+- 외부 처리수탁자는 줄어들 뿐 0은 아닙니다: 업데이트와 원격 접속에는 제조사가 관여할 수 있습니다
+- 로컬 음성(Whisper/Piper)은 클라우드 음성 처리를 피하게 해 줍니다
+- 공용 공간을 촬영하는 카메라는 가정 내 사용으로 보기 어려울 수 있습니다
+- 보안 점검(업데이트·인증)은 로컬 구성에서도 사용자의 몫입니다
+- 로컬 스마트홈은 기기, 음성, 카메라 데이터를 자신의 하드웨어에서 처리할 수 있어, 개인정보 보호법(PIPA)의 데이터 최소화 원칙을 지원하고 해당 기능에서 클라우드 처리수탁자를 피합니다.
+- 가정 데이터를 제조사 클라우드로 전송하면 서비스에 따라 해당 제조사가 처리수탁자 또는 개인정보처리자로 개입합니다. 로컬 스마트홈은 자신의 하드웨어에서 실행되는 기능에서 이를 피합니다. 원격 접속, 업데이트, 클라우드 연동에는 여전히 외부 업체가 관여할 수 있으므로 하나씩 확인하십시오.
+- 로컬 처리는 로컬로 실행되는 기능의 기기, 음성, 카메라 데이터를 자신의 하드웨어에 유지합니다
+- 클라우드 기능이 없으면 그 데이터를 처리하는 제조사가 없습니다. 원격 접속, 업데이트, 연동에는 여전히 제조사가 관여할 수 있습니다
+- 로컬 음성(Whisper + Piper)과 로컬 LLM은 클라우드 음성/AI 처리를 피하게 해 줍니다
+- 이는 PIPA의 데이터 최소화 원칙을 지원하지만, 그것만으로 구성이 법을 준수하게 되는 것은 아닙니다
+- 클라우드 기기는 개인 데이터를 제조사 서버로 전송하며, 제조사는 서비스에 따라 처리수탁자 또는 개인정보처리자가 됩니다
+- 클라우드 처리에는 서비스에 따라 처리수탁자 또는 개인정보처리자인 제조사가 개입합니다.
+- 2026년 3월 10일 공포된 개정 개인정보 보호법(법률 제21445호)은 2026년 9월 11일부터 시행됩니다. 뉴시스 보도에 따르면 개인정보보호위원회는 반복적이거나 중대한 위반에 대해 전체 매출액의 최대 10%까지 과징금을 부과할 수 있다고 밝혔으며, 이는 제조사 같은 사업자에게 해당합니다 ([국가법령정보센터](https://www.law.go.kr/법령/개인정보보호법), [뉴시스](https://www.newsis.com/view/NISX20260309_0003540588)).
+- 로컬 처리는 로컬로 실행되는 기능에서 외부 수탁자 없이 데이터를 사용자 쪽에 둡니다.
+- 클라우드 기기 제조사는 자체 처리에 대해 PIPA상 책임을 집니다. 얼굴 인식 등 생체정보 기능은 더 엄격한 규율 대상이 될 수 있으므로 최신 개인정보보호위원회(PIPC) 안내를 확인하거나 전문가와 상담하십시오.
+- **클라우드 스마트홈 기기는 사용 데이터, 음성 쿼리, 카메라 영상을 제조사 서버로 전송할 수 있으며, 때로는 국외로 전송됩니다.** 서비스에 따라 제조사는 처리수탁자 또는 자체 목적의 개인정보처리자가 되며, 국외 이전은 추가 문제를 낳을 수 있습니다.
+- 사용 데이터 및 텔레메트리가 제조사 분석 시스템으로 전송될 수 있습니다.
+- 음성 어시스턴트는 녹음을 클라우드에서 처리할 수 있습니다.
+- 카메라 영상이 제조사 서버에 저장될 수 있습니다 — [스마트홈 프라이버시 위험](/ko/smart-home/smart-home-privacy-risks)을 참조하십시오.
+- **로컬 처리는 기본적으로 데이터를 자신의 하드웨어에 유지합니다: 현장에서만 처리되는 데이터는 기능이 외부로 보내지 않는 한 집을 떠나지 않습니다.** 이는 PIPA의 최소 수집 원칙을 지원하며, 상주 문제는 클라우드를 쓰는 부분에서만 생깁니다.
+- 현장에 머무는 처리에서는 국경 간 이전이 생기지 않습니다. 클라우드 기능, 원격 접속, 업데이트 확인은 데이터를 밖으로 보낼 수 있습니다.
+- 실제로 저장하는 데이터로 수집 범위를 한정하고 보관 기간도 직접 정할 수 있습니다.
+- 로컬 음성·AI: 음성에 대한 클라우드 처리수탁자 없음
+- **로컬 음성과 로컬 LLM은 음성과 가정 맥락에 대한 클라우드 처리수탁자를 없앨 수 있습니다.** 음성 녹음은 개인정보이며, 개인정보 보호법(PIPA)상 어떤 범주로 다뤄지는지는 처리 목적과 방식에 따라 달라질 수 있으므로 최신 개인정보보호위원회(PIPC) 안내를 확인하십시오.
+- **로컬 구성은 일부 외부 처리수탁자를 없애지만, 사용자 본인의 책임이나 모든 외부 연결을 없애지는 않습니다.** 다음 항목은 여전히 남습니다.
+- 원격 접속, 업데이트 확인, 클라우드 연동(음성 서비스, 클라우드 백업 등)은 여전히 제조사로 데이터를 보낼 수 있으므로 하나씩 확인하십시오.
+- 보안은 사용자의 몫입니다. 한국인터넷진흥원(KISA)과 한국소비자원은 2026. 11. 12. 시중 IP 카메라 10개 제품을 점검한 결과 3개 제품은 사용자 인증 절차가 미비했고 6개 제품은 제조사가 보안 업데이트를 언제까지 지원하는지 알 수 없었다고 밝혔습니다 ([KISA 보도자료](https://www.kisa.or.kr/402/form?postSeq=2657)). 기기를 고를 때 업데이트 지원 기간과 인증 방식을 확인하십시오.
+- 기기를 고를 때 기본 설정이 데이터를 제조사와 공유하는지 확인하고, 앱·클라우드·기기가 서로 다른 회사 제품이라면 각 회사의 개인정보 처리방침에서 그 회사의 역할(수탁자 또는 개인정보처리자)을 확인하십시오.
+- **가정 데이터를 가능한 한 자신의 하드웨어에 유지하려면 로컬 지원 기기, 로컬 허브, 로컬 음성/AI를 우선시하십시오.** 표는 PIPA 관련 항목에서 클라우드와 로컬을 대조합니다. 이 가이드는 개인정보 보호법(PIPA)과 개인정보보호위원회(PIPC)에 초점을 맞추며, 2026년 개정법은 2026년 9월 11일부터 시행됩니다.
+- 네, 데이터를 처리하는 제조사에게는 관련이 있습니다. 스마트홈 기기는 재실, 루틴, 음성, 영상 등 개인 데이터를 생성하며, 클라우드 기기는 데이터를 제조사 서버로 전송해 서비스에 따라 제조사가 처리수탁자 또는 개인정보처리자로 개입합니다.
+- 자신의 하드웨어에서만 실행되는 기능에는 외부 처리수탁자가 없습니다. 원격 접속, 업데이트, 클라우드 연동에는 여전히 제조사가 관여할 수 있으므로 각 연결을 확인하십시오. 로컬 처리는 데이터 최소화를 지원하지만 그것만으로 구성이 법을 준수하게 되는 것은 아닙니다.
+- 음성 녹음은 개인 데이터이며, 클라우드 어시스턴트는 제조사 서버에서 이를 처리할 수 있습니다. 로컬 음성-텍스트 변환(Whisper)과 텍스트-음성 변환(Piper)을 사용하면 음성 처리가 기기 내에서 이루어져 음성에 대한 클라우드 처리수탁자를 피할 수 있습니다. 어떤 범주로 다뤄지는지는 처리 목적과 방식에 따라 달라질 수 있습니다.
+- 로컬 우선 구성은 대체로 더 강한 프라이버시 옵션입니다. 로컬로 실행되는 기능은 호스팅 위치에 의존하지 않기 때문입니다. 사용하는 클라우드 기능에 대해서는 제공자가 데이터를 어디서 처리하는지 확인하고 구체적인 필요에 맞는 개인정보보호 전문가와 상담하십시오.
+- 스마트 카메라를 고를 때 무엇을 확인해야 합니까?
+- 한국인터넷진흥원(KISA)과 한국소비자원이 2026. 11. 12. 발표한 IP 카메라 10개 제품 점검에서는 3개 제품의 사용자 인증이 미비했고 6개 제품은 제조사가 보안 업데이트를 언제까지 지원하는지 알 수 없었습니다. 보안 업데이트 지원 기간, 사용자 인증 방식, 데이터가 제조사 서버로 나가는지 여부를 제품 설명과 개인정보 처리방침에서 확인하십시오.
+- 프라이빗 스마트홈과 개인정보 보호법(PIPA): 로컬 처리로 달라지는 점, 가정 내 사용의 한계, 남는 과제를 정리한 한국 가이드와 체크리스트.
+- 네, 데이터를 처리하는 제조사에게는 관련이 있습니다. 스마트홈 기기는 재실, 루틴, 음성, 영상 등 개인 데이터를 생성하며, 클라우드 기기는 데이터를 제조사 서버로 전송해 서비스에 따라 제조사가 처리수탁자 또는 개인정보처리자로 개입합니다.
+- 자신의 하드웨어에서만 실행되는 기능에는 외부 처리수탁자가 없습니다. 원격 접속, 업데이트, 클라우드 연동에는 여전히 제조사가 관여할 수 있으므로 각 연결을 확인하십시오. 로컬 처리는 데이터 최소화를 지원하지만 그것만으로 구성이 법을 준수하게 되는 것은 아닙니다.
+- 음성 녹음은 개인 데이터이며, 클라우드 어시스턴트는 제조사 서버에서 이를 처리할 수 있습니다. 로컬 음성-텍스트 변환(Whisper)과 텍스트-음성 변환(Piper)을 사용하면 음성 처리가 기기 내에서 이루어져 음성에 대한 클라우드 처리수탁자를 피할 수 있습니다. 어떤 범주로 다뤄지는지는 처리 목적과 방식에 따라 달라질 수 있습니다.
+- 로컬 우선 구성은 대체로 더 강한 프라이버시 옵션입니다. 로컬로 실행되는 기능은 호스팅 위치에 의존하지 않기 때문입니다. 사용하는 클라우드 기능에 대해서는 제공자가 데이터를 어디서 처리하는지 확인하고 구체적인 필요에 맞는 개인정보보호 전문가와 상담하십시오.
+- 스마트 카메라를 고를 때 무엇을 확인해야 합니까?
+- 한국인터넷진흥원(KISA)과 한국소비자원이 2026. 11. 12. 발표한 IP 카메라 10개 제품 점검에서는 3개 제품의 사용자 인증이 미비했고 6개 제품은 제조사가 보안 업데이트를 언제까지 지원하는지 알 수 없었습니다. 보안 업데이트 지원 기간, 사용자 인증 방식, 데이터가 제조사 서버로 나가는지 여부를 제품 설명과 개인정보 처리방침에서 확인하십시오.
+- Une maison connectée locale garde l\'essentiel du traitement sur votre propre matériel chez vous. Cela soutient la minimisation des données du RGPD et retire les fournisseurs cloud du rôle de sous-traitant pour les fonctions qui tournent en local, sans rendre une installation conforme à elle seule. 
+- Maison connectée privée et RGPD : ce que change le traitement local, où s\'arrête l\'exception domestique et ce qui reste ouvert. Guide UE, liste d\'achat.
+- Une maison connectée locale peut soutenir la minimisation des données du RGPD, mais le cloud, l\'accès à distance et les caméras extérieures peuvent ramener des obligations. Un guide UE.
+- **Une maison connectée locale peut soutenir la minimisation des données du RGPD, car les données d\'appareils, de voix et de caméra peuvent rester sur votre matériel.** Le cloud, l\'accès à distance et les caméras qui filment l\'espace public peuvent ramener des obligations.
+- Cela peut aider, mais ce n\'est pas automatique. Traiter les données d\'appareils, de voix et de caméra sur votre propre matériel soutient la minimisation des données du RGPD et évite un sous-traitant cloud pour ces fonctions. Les fonctions cloud, l\'accès à distance et les caméras qui filment l\'es
+- Le traitement local tient les fonctions locales à l\'écart des serveurs du fabricant
+- Moins de sous-traitants externes, pas zéro : mises à jour et accès à distance peuvent impliquer des fabricants
+- Les caméras qui filment l\'espace public sortent de l\'exception domestique
+- La sécurité (art. 32 du RGPD) reste votre tâche dans une installation locale
+- Ce qu\'une installation locale ne couvre pas
+- Une maison connectée locale peut traiter les données d\'appareils, de voix et de caméra sur votre propre matériel, ce qui soutient la minimisation des données du RGPD et évite un sous-traitant cloud pour ces fonctions.
+- Envoyer les données de votre foyer au cloud d\'un fabricant implique ce fabricant comme sous-traitant ou comme responsable de traitement, selon le service. Une maison connectée locale l\'évite pour les fonctions qui tournent sur votre propre matériel. L\'accès à distance, les mises à jour et les int
+- Le traitement local garde les données d\'appareils, de voix et de caméra sur votre propre matériel pour les fonctions qui tournent en local
+- Sans fonction cloud, aucun fabricant ne traite ces données ; l\'accès à distance, les mises à jour et les intégrations peuvent encore impliquer des fabricants
+- Cela soutient la minimisation des données du RGPD, mais ne rend pas une installation conforme à elle seule
+- Les appareils cloud envoient des données personnelles à des serveurs du fabricant, qui agit comme sous-traitant ou comme responsable de traitement
+- Le traitement cloud implique un fabricant qui, selon le service, est sous-traitant (RGPD art. 28) ou responsable de traitement pour son propre compte.
+- Le traitement local garde ces données sur votre matériel, sans sous-traitant externe pour ces fonctions.
+- Les données que vous traitez uniquement chez vous, à des fins privées, peuvent relever de l\'exception domestique.
+- Dans l\'arrêt Ryneš (C-212/13, 11 décembre 2014), la CJUE a jugé qu\'une caméra qui enregistre en continu, même partiellement, l\'espace public n\'est pas une activité purement domestique. Cet arrêt a été rendu sous la directive 95/46/CE ; les lignes directrices du CEPD reprennent le même raisonneme
+- Les lignes directrices du CEPD sur les dispositifs vidéo interprètent l\'exception de façon restrictive. Leur exemple est une caméra qui couvre un jardin clos : l\'exception ne peut s\'appliquer que si la caméra ne s\'étend pas, même partiellement, à l\'espace public ou à une propriété voisine — voi
+- L\'autorité irlandaise de protection des données (DPC) a fait état de 157 plaintes en 2024 sur des dispositifs d\'enregistrement tels que la vidéosurveillance domestique et les sonnettes connectées, et conseille de ne pas filmer les trottoirs et chaussées publics ni les maisons et jardins des voisin
+- Le fabricant d\'un appareil cloud reste soumis au RGPD pour son propre traitement (le considérant 18 vise aussi ceux qui fournissent les moyens du traitement domestique), et la reconnaissance faciale ou d\'autres fonctions biométriques déclenchent des règles plus strictes ; consultez un professionne
+- **Les appareils de maison connectée cloud peuvent transmettre les données d\'usage, les requêtes vocales et les images de caméra aux serveurs du fabricant, parfois hors de l\'UE.** Selon le service, le fabricant agit comme sous-traitant ou comme responsable de traitement pour ses propres finalités, 
+- L\'usage et la télémétrie peuvent circuler vers les systèmes d\'analyse du fabricant.
+- Les assistants vocaux peuvent traiter les enregistrements dans le cloud.
+- Les images de caméra peuvent être stockées sur les serveurs du fabricant — voir [risques de confidentialité de la maison connectée](/fr/smart-home/smart-home-privacy-risks).
+- Lorsqu\'un fabricant agit comme responsable de traitement, vous pouvez demander l\'accès à vos données (art. 15 du RGPD) ou leur effacement (art. 17) ; commencez par la voie de contact indiquée dans sa politique de confidentialité.
+- **Le traitement local garde les données sur votre propre matériel par défaut : ce qui est traité uniquement sur place ne quitte pas votre foyer, sauf si une fonction l\'envoie à l\'extérieur.** Cela soutient les principes du RGPD de minimisation et de limitation de la conservation ; les questions de
+- Un traitement qui reste sur place ne crée pas de transfert transfrontalier ; les fonctions cloud, l\'accès à distance et les vérifications de mise à jour peuvent toutefois envoyer des données.
+- Vous limitez la collecte à ce que votre installation stocke réellement et fixez vous-même la durée de conservation.
+- Voix et IA locales : pas de sous-traitant cloud pour votre voix
+- **La voix locale et un LLM local peuvent supprimer le sous-traitant cloud pour votre parole et le contexte de votre foyer.** Les enregistrements vocaux sont des données personnelles ; ils ne deviennent des données biométriques de catégorie particulière (art. 9 du RGPD) que lorsqu\'ils sont traités p
+- Dans son livre blanc de 2020 sur les assistants vocaux (en français), la CNIL invite les concepteurs à « privilégier le local au distant » et indique qu\'un appareil situé dans un domicile privé qui n\'échange rien avec un serveur extérieur peut potentiellement bénéficier de l\'exception domestique 
+- Ce qu\'une installation locale ne couvre pas
+- **Une installation locale retire certains sous-traitants, mais pas vos propres obligations ni toutes les connexions externes.** Ces points restent ouverts.
+- L\'accès à distance, les vérifications de mise à jour et les intégrations cloud (un service vocal ou une sauvegarde cloud, par exemple) peuvent encore envoyer des données à des fabricants ; vérifiez chacun.
+- Si le RGPD s\'applique à vous, par exemple parce qu\'une caméra couvre l\'espace public, l\'art. 32 demande des mesures de sécurité adaptées au risque. Sur un réseau domestique, cela comprend typiquement des mises à jour rapides, des identifiants solides et une séparation des réseaux.
+- L\'art. 25 impose aux responsables de traitement la protection des données dès la conception et par défaut ; en choisissant un appareil, vérifiez si ses réglages par défaut partagent des données avec le fabricant.
+- Lorsque l\'appareil, l\'appli et le service cloud viennent d\'entreprises différentes, l\'art. 26 (responsables conjoints) et l\'art. 28 (contrats de sous-traitance) peuvent déterminer qui est responsable de quoi ; la politique de confidentialité du fabricant devrait indiquer son rôle.
+- D\'autres règles de l\'UE s\'appliquent en plus du RGPD : l\'art. 5, par. 3, de la directive ePrivacy couvre l\'accès aux informations stockées sur un appareil, le [Data Act de l\'UE](https://digital-strategy.ec.europa.eu/fr/policies/data-act) s\'applique depuis le 12 septembre 2025, et les obligati
+- **Privilégiez les appareils à capacité locale, un hub local et la voix/IA locales pour garder les données de votre foyer sur votre propre matériel autant que possible.** Le tableau oppose cloud et local sur des points pertinents pour le RGPD.
+- Votre foyer, plus fonctions cloud
+- Aucun pour les fonctions locales
+- Contrat de sous-traitance, transferts
+- Sécurité, champ des caméras
+- Oui, pour les fabricants qui traitent les données. Les appareils de maison connectée génèrent des données personnelles telles que présence, routines, voix et vidéo. Les appareils cloud qui les envoient aux serveurs du fabricant impliquent un fabricant comme sous-traitant ou responsable de traitement
+- Pour les fonctions qui tournent entièrement sur votre propre matériel, il n\'y a pas de sous-traitant externe. L\'accès à distance, les mises à jour et les intégrations cloud peuvent encore impliquer des fabricants : vérifiez chaque connexion. Le traitement local soutient la minimisation des données
+- Les enregistrements vocaux sont des données personnelles. Ils comptent comme données biométriques de catégorie particulière (art. 9) uniquement lorsqu\'ils servent à identifier une personne de manière unique. Les assistants cloud traitent les enregistrements sur les serveurs du fabricant ; la reconn
+- Une configuration local-first figure généralement parmi les options de confidentialité les plus solides, car les fonctions qui tournent en local ne dépendent pas d\'un lieu d\'hébergement. Pour toute fonction cloud que vous utilisez, vérifiez où le fournisseur traite les données et consultez un prof
+- C\'est possible. Selon l\'arrêt Ryneš de la CJUE (rendu sous la directive 95/46/CE) et les lignes directrices du CEPD sur les dispositifs vidéo, une caméra qui filme en continu une partie de la rue ou la propriété d\'un voisin n\'est en général pas une activité domestique ; des obligations telles qu
+- Puis-je demander à un fabricant mes données ou leur effacement ?
+- Lorsqu\'un fabricant agit comme responsable de traitement de vos données personnelles, l\'art. 15 du RGPD vous donne un droit d\'accès et l\'art. 17 un droit à l\'effacement dans les conditions qu\'il fixe. Commencez par la voie de contact de sa politique de confidentialité ; en cas d\'échec, votre 
+- Combien de temps conserver les enregistrements d\'une caméra ?
+- Si le RGPD s\'applique à votre caméra, les lignes directrices du CEPD indiquent que les enregistrements devraient idéalement être effacés automatiquement après quelques jours, et que plus la durée de conservation est longue (surtout au-delà de 72 heures), plus il faut de justification. Une fenêtre d
+- Maison connectée privée et RGPD : ce que change le traitement local, où s\'arrête l\'exception domestique et ce qui reste ouvert. Guide UE, liste d\'achat.
+- Oui, pour les fabricants qui traitent les données. Les appareils de maison connectée génèrent des données personnelles telles que présence, routines, voix et vidéo. Les appareils cloud qui les envoient aux serveurs du fabricant impliquent un fabricant comme sous-traitant ou responsable de traitement
+- Pour les fonctions qui tournent entièrement sur votre propre matériel, il n\'y a pas de sous-traitant externe. L\'accès à distance, les mises à jour et les intégrations cloud peuvent encore impliquer des fabricants : vérifiez chaque connexion. Le traitement local soutient la minimisation des données
+- Les enregistrements vocaux sont des données personnelles. Ils comptent comme données biométriques de catégorie particulière (art. 9) uniquement lorsqu\'ils servent à identifier une personne de manière unique. Les assistants cloud traitent les enregistrements sur les serveurs du fabricant ; la reconn
+- Une configuration local-first figure généralement parmi les options de confidentialité les plus solides, car les fonctions qui tournent en local ne dépendent pas d\'un lieu d\'hébergement. Pour toute fonction cloud que vous utilisez, vérifiez où le fournisseur traite les données et consultez un prof
+- C\'est possible. Selon l\'arrêt Ryneš de la CJUE (rendu sous la directive 95/46/CE) et les lignes directrices du CEPD sur les dispositifs vidéo, une caméra qui filme en continu une partie de la rue ou la propriété d\'un voisin n\'est en général pas une activité domestique ; des obligations telles qu
+- Puis-je demander à un fabricant mes données ou leur effacement ?
+- Lorsqu\'un fabricant agit comme responsable de traitement de vos données personnelles, l\'art. 15 du RGPD vous donne un droit d\'accès et l\'art. 17 un droit à l\'effacement dans les conditions qu\'il fixe. Commencez par la voie de contact de sa politique de confidentialité ; en cas d\'échec, votre 
+- Combien de temps conserver les enregistrements d\'une caméra ?
+- Si le RGPD s\'applique à votre caméra, les lignes directrices du CEPD indiquent que les enregistrements devraient idéalement être effacés automatiquement après quelques jours, et que plus la durée de conservation est longue (surtout au-delà de 72 heures), plus il faut de justification. Une fenêtre d
+- ローカルスマートホームは、処理の大部分を自宅の自分のハードウェアで行います。これにより GDPR のデータ最小化をサポートでき、ローカルで動く機能についてはクラウド事業者が処理者として関与しなくなりますが、それだけで構成が適法になるわけではありません。本 EU 向けガイドは、GDPR が接続機器にどう適用されるか、家庭内活動の例外がどこで終わるか、クラウド機器がどこへデータを送るか、ローカル構成で残る課題は何かを説明し、プライベートな構成のための購入チェックリストを示します。
+- GDPR に配慮したプライベートスマートホーム：ローカル処理で変わる点、家庭内活動の例外の限界、残る課題を整理した EU 向けガイドとチェックリスト。
+- ローカルスマートホームは GDPR のデータ最小化をサポートできますが、クラウド機能・遠隔アクセス・屋外カメラでは義務が生じ得ます。EU ガイド。
+- **ローカルスマートホームは、機器・音声・カメラのデータを自宅のハードウェアにとどめられるため、GDPR のデータ最小化の原則をサポートできます。** ただし、クラウド機能、遠隔アクセス、公共空間や隣家の敷地を撮影するカメラには、引き続き GDPR の義務が生じ得ます。
+- ローカルスマートホームは GDPR の面で有利ですか？
+- 役立ちますが、自動的に適法になるわけではありません。機器・音声・カメラのデータを自分のハードウェアで処理すれば、GDPR のデータ最小化をサポートし、その機能についてクラウドの処理者を避けられます。ただし、クラウド機能、遠隔アクセス、公共空間や隣家の敷地を撮影するカメラには、引き続き GDPR の義務が生じ得ます。
+- ローカル処理は、ローカルで動く機能をメーカーのサーバーから切り離す
+- 外部の処理者は減るがゼロではない：アップデートや遠隔アクセスにメーカーが関わり得る
+- 公共空間を撮影するカメラは家庭内活動の例外の対象外
+- ローカル構成でもセキュリティ（GDPR 第32条）は自分の仕事
+- ローカルスマートホームは機器・音声・カメラのデータを自分のハードウェアで処理でき、GDPR のデータ最小化をサポートし、その機能についてクラウドの処理者を避けられます。
+- 世帯のデータをメーカーのクラウドへ送ると、サービスによってそのメーカーが処理者または管理者として関与します。ローカルスマートホームは、自分のハードウェアで動く機能についてこれを避けます。遠隔アクセス、アップデート、クラウド連携には引き続き外部の事業者が関わり得るため、一つずつ確認してください。
+- ローカル処理は、ローカルで動く機能について機器・音声・カメラのデータを自分のハードウェアにとどめる
+- クラウド機能がなければ、そのデータを扱うメーカーは存在しない。遠隔アクセス、アップデート、連携にはメーカーが関わり得る
+- これは GDPR のデータ最小化をサポートするが、それだけで構成が適法になるわけではない
+- クラウド機器は個人データをメーカーのサーバーへ送り、メーカーはサービスにより処理者または管理者として動作する
+- クラウド処理には、サービスにより処理者（GDPR 第28条）または独自の管理者となるメーカーが関与します。
+- ローカル処理は、その機能についてデータを自分のハードウェアにとどめ、外部の処理者を置きません。
+- 自宅内だけで私的目的のために処理するデータは、家庭内活動の例外に当たり得ます。
+- Ryneš 事件（C-212/13、2014年12月11日）で欧州司法裁判所（CJEU）は、公共空間を一部でも継続的に撮影するカメラは純粋な家庭内活動ではないと判断しました。この判決は旧データ保護指令（95/46/EC）の下で下されたもので、EDPB のガイドラインは同じ考え方を GDPR に当てはめています。
+- 欧州データ保護会議（EDPB）の映像機器ガイドラインは、この例外を狭く解釈します。例として、柵で囲まれた庭を撮影するカメラが挙げられ、例外が適用され得るのは、カメラが公共空間や隣接する敷地に部分的にも及ばない場合に限られます — [EDPB ガイドライン 3/2019](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video_en) を参照。
+- アイルランドのデータ保護委員会（DPC）は、2024年に家庭用防犯カメラやスマートドアベルなどの録画機器について157件の苦情を受けたと報告し、公道や歩道、隣人の家や庭を撮影しないよう助言しています（[DPC の事例紹介、英語](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)）。
+- クラウド機器のメーカーは自社の処理について引き続き GDPR の拘束を受けます（前文第18項は、家庭内活動のための処理手段を提供する者にも言及しています）。顔認識などの生体認証機能にはより厳しい規則が適用されます — データ保護の専門家に相談してください。
+- **クラウド型スマートホーム機器は、利用データ・音声クエリ・カメラ映像をメーカーのサーバーへ、ときに EU 外へ送信することがあります。** サービスによってメーカーは処理者、または自社目的の管理者となり、EU 域外への移転はさらに問題を生じ得ます。
+- 利用とテレメトリは、メーカーの分析システムへ流れることがあります。
+- 音声アシスタントは、録音をクラウドで処理することがあります。
+- カメラ映像は、メーカーのサーバーに保存されることがあります——[スマートホームのプライバシーリスク](/ja/smart-home/smart-home-privacy-risks)を参照。
+- メーカーが管理者である場合、自分のデータへのアクセス（GDPR 第15条）や消去（第17条）を求められます。まずメーカーのプライバシーポリシーにある連絡窓口を使ってください。
+- **ローカル処理は標準でデータを自分のハードウェアにとどめます：現場だけで処理されるデータは、機能が外部へ送らない限り家を出ません。** これは GDPR のデータ最小化と保存制限の原則をサポートし、レジデンシーの問題はクラウドを使う部分にだけ生じます。
+- 現場にとどまる処理では越境移転は生じません。ただしクラウド機能、遠隔アクセス、アップデート確認はデータを外へ送ることがあります。
+- 実際に保存するデータに収集を絞り、保存期間も自分で決められます。
+- ローカル音声とAI：音声についてクラウドの処理者なし
+- **ローカル音声とローカルLLMは、音声と住まいの文脈についてクラウドの処理者を取り除けます。** 音声録音は個人データであり、GDPR 第9条の特別な種類（生体データ）になるのは、個人を一意に識別する目的で処理される場合に限られます。
+- フランスのデータ保護当局 CNIL は、2020年の音声アシスタントに関する白書（フランス語）で、外部サーバーと何もやり取りしない私的な住居内の機器は、家庭内活動の例外の恩恵を受け得ると述べています（[CNIL 白書](https://www.cnil.fr/sites/cnil/files/atoms/files/cnil_livre-blanc-assistants-vocaux.pdf)）。
+- **ローカル構成は一部の処理者を取り除きますが、自分自身の義務やすべての外部接続までは取り除きません。** 次の点は残ります。
+- 遠隔アクセス、アップデート確認、クラウド連携（音声サービスやクラウドバックアップなど）は、引き続きメーカーへデータを送ることがあります。一つずつ確認してください。
+- GDPR が自分に適用される場合（たとえばカメラが公共空間を撮影する場合）、第32条はリスクに見合うセキュリティ措置を求めます。家庭内ネットワークでは、速やかなアップデート、強固な認証情報、ネットワークの分離などが通常含まれます。
+- 第25条は、管理者にデータ保護バイデザインとバイデフォルトを求めています。機器を選ぶ際は、初期設定がメーカーとデータを共有しないか確認してください。
+- 機器・アプリ・クラウドサービスが別々の会社のものである場合、第26条（共同管理者）と第28条（処理者との契約）が責任の所在を左右し得ます。メーカーのプライバシーポリシーにその役割が書かれているはずです。
+- GDPR のほかにも EU の規則が並行して適用されます：ePrivacy 指令第5条3項は端末に保存された情報へのアクセスを扱い、[EU データ法](https://digital-strategy.ec.europa.eu/en/policies/data-act)は2025年9月12日から適用され、サイバーレジリエンス法のメーカー向け報告義務は2026年9月11日から、主要な義務は2027年12月11日から適用されます（[欧州委員会](https://commission.europa.eu/news-and-media/news/safer-and-more-secure-digita
+- 日本の事例：電子情報技術産業協会（JEITA）の「スマートホーム IoT データプライバシーガイドライン」（令和5年3月）は、家電・住設機器から集めたデータが個人情報に該当しない場合は個人情報保護法のルールは適用されないが、事業者が講ずべきプライバシー保護措置は多数あるとしています（[JEITA ガイドライン](https://home.jeita.or.jp/smarthome/pdf/smarthome-IoTdata-privacyguideline.pdf)）。住まい手向けの JEITA リーフレット（2021年3月）は、ソフトウェアアップデートで品質が維持される機器を選ぶこと、機器を
+- **世帯のデータをできるだけ自分のハードウェアに保つため、ローカル対応機器、ローカルハブ、ローカル音声/AIを優先しましょう。** 表は GDPR に関連する点でクラウドとローカルを対比します。
+- データを処理するメーカーにとっては関係します。スマートホーム機器は在宅、習慣、音声、映像といった個人データを生成します。メーカーのサーバーへ送るクラウド機器には、処理者または管理者としてメーカーが関与し、純粋に私的な家庭内の利用は大部分が GDPR の対象外です（第2条2項(c)）。
+- 自分のハードウェアだけで動く機能には、外部の処理者はいません。遠隔アクセス、アップデート、クラウド連携にはメーカーが関わり得るため、各接続を確認してください。ローカル処理はデータ最小化をサポートしますが、それだけで構成が適法になるわけではありません。
+- 音声録音は個人データです。個人を一意に識別するために使う場合にのみ、第9条の特別な種類（生体データ）になります。クラウドアシスタントは録音をメーカーのサーバーで処理します。ローカルの音声認識（Whisper）と音声合成（Piper）を使えば、その処理を機器上に保てます。
+- ローカルファースト構成は、ローカルで動く機能がホスティングの所在に依存しないため、一般にプライバシー面で強い選択肢の一つです。利用するクラウド機能については、提供者がどこでデータを処理するかを確認し、具体的なニーズはデータ保護の専門家に相談してください。
+- あり得ます。CJEU の Ryneš 判決（旧データ保護指令 95/46/EC の下で下された）と EDPB の映像機器ガイドラインによれば、道路の一部や隣家の敷地を継続的に撮影するカメラは通常、家庭内活動に当たらず、法的根拠・透明性・保存期間といった GDPR 上の義務が自分にも及ぶ可能性があります。カメラは自分の敷地に向け、可能なら公共エリアをマスクし、各国のデータ保護当局または専門家に確認してください。
+- スマートホームのメーカーに自分のデータや削除を求められますか？
+- メーカーが自分の個人データの管理者である場合、GDPR 第15条はアクセス権を、第17条は所定の条件の下での消去権を与えます。まずメーカーのプライバシーポリシーにある連絡窓口を使い、解決しない場合は各国のデータ保護当局に相談してください。
+- GDPR が自分のカメラに適用される場合、EDPB のガイドラインは、映像は理想的には数日後に自動的に消去すべきであり、保存期間が長いほど（特に72時間を超える場合）より多くの正当化が必要になるとしています。短い自動削除の期間を設定するのが、より安全な初期設定です。
+- GDPR に配慮したプライベートスマートホーム：ローカル処理で変わる点、家庭内活動の例外の限界、残る課題を整理した EU 向けガイドとチェックリスト。
+- データを処理するメーカーにとっては関係します。スマートホーム機器は在宅、習慣、音声、映像といった個人データを生成します。メーカーのサーバーへ送るクラウド機器には、処理者または管理者としてメーカーが関与し、純粋に私的な家庭内の利用は大部分が GDPR の対象外です（第2条2項(c)）。
+- 自分のハードウェアだけで動く機能には、外部の処理者はいません。遠隔アクセス、アップデート、クラウド連携にはメーカーが関わり得るため、各接続を確認してください。ローカル処理はデータ最小化をサポートしますが、それだけで構成が適法になるわけではありません。
+- 音声録音は個人データです。個人を一意に識別するために使う場合にのみ、第9条の特別な種類（生体データ）になります。クラウドアシスタントは録音をメーカーのサーバーで処理します。ローカルの音声認識（Whisper）と音声合成（Piper）を使えば、その処理を機器上に保てます。
+- ローカルファースト構成は、ローカルで動く機能がホスティングの所在に依存しないため、一般にプライバシー面で強い選択肢の一つです。利用するクラウド機能については、提供者がどこでデータを処理するかを確認し、具体的なニーズはデータ保護の専門家に相談してください。
+- あり得ます。CJEU の Ryneš 判決（旧データ保護指令 95/46/EC の下で下された）と EDPB の映像機器ガイドラインによれば、道路の一部や隣家の敷地を継続的に撮影するカメラは通常、家庭内活動に当たらず、法的根拠・透明性・保存期間といった GDPR 上の義務が自分にも及ぶ可能性があります。カメラは自分の敷地に向け、可能なら公共エリアをマスクし、各国のデータ保護当局または専門家に確認してください。
+- スマートホームのメーカーに自分のデータや削除を求められますか？
+- メーカーが自分の個人データの管理者である場合、GDPR 第15条はアクセス権を、第17条は所定の条件の下での消去権を与えます。まずメーカーのプライバシーポリシーにある連絡窓口を使い、解決しない場合は各国のデータ保護当局に相談してください。
+- GDPR が自分のカメラに適用される場合、EDPB のガイドラインは、映像は理想的には数日後に自動的に消去すべきであり、保存期間が長いほど（特に72時間を超える場合）より多くの正当化が必要になるとしています。短い自動削除の期間を設定するのが、より安全な初期設定です。
+- Uma casa inteligente local mantém a maior parte do processamento no seu próprio hardware em casa. Isso apoia a minimização de dados e tira os provedores na nuvem do papel de operador nas funções que rodam localmente, mas não torna uma configuração conforme por si só. Este guia explica como o GDPR (n
+- Casa inteligente privada, GDPR e LGPD: o que o processamento local muda, onde termina a exceção doméstica e o que fica em aberto. Guia com checklist.
+- Uma casa inteligente local pode apoiar a minimização de dados do GDPR/LGPD, mas nuvem, acesso remoto e câmeras externas podem trazer deveres de volta.
+- **Uma casa inteligente local pode apoiar a minimização de dados do GDPR e da LGPD, porque os dados de dispositivos, voz e câmera podem ficar no seu hardware.** Nuvem, acesso remoto e câmeras que gravam espaço público podem trazer obrigações de volta.
+- Uma casa inteligente local ajuda na conformidade com a LGPD e o GDPR?
+- Pode ajudar, mas não é automático. Processar os dados de dispositivos, voz e câmera no seu próprio hardware apoia a minimização de dados — princípio presente no GDPR (UE) e na LGPD (Brasil) — e evita um operador na nuvem nessas funções. Recursos na nuvem, acesso remoto e câmeras que gravam espaço pú
+- O processamento local mantém as funções locais fora dos servidores do fabricante
+- Menos operadores externos, não zero: atualizações e acesso remoto podem envolver fabricantes
+- Câmeras que gravam espaço público ficam fora da exceção doméstica
+- A segurança (art. 32 do GDPR) continua sendo tarefa sua numa configuração local
+- O que uma configuração local não cobre
+- Uma casa inteligente local pode processar os dados de dispositivos, voz e câmera no seu próprio hardware, o que apoia a minimização de dados do GDPR/LGPD e evita um operador na nuvem nessas funções.
+- Enviar os dados do seu lar para a nuvem de um fabricante envolve esse fabricante como operador ou como controlador, conforme o serviço. Uma casa inteligente local evita isso nas funções que rodam no seu próprio hardware. Acesso remoto, atualizações e integrações na nuvem ainda podem envolver terceir
+- O processamento local mantém os dados de dispositivos, voz e câmera no seu próprio hardware nas funções que rodam localmente
+- Sem um recurso na nuvem, nenhum fabricante trata esses dados; acesso remoto, atualizações e integrações ainda podem envolver fabricantes
+- Isso apoia a minimização de dados do GDPR/LGPD, mas não torna uma configuração conforme por si só
+- Dispositivos na nuvem enviam dados pessoais a servidores do fabricante, que atua como operador ou como controlador
+- O processamento na nuvem envolve um fabricante que, conforme o serviço, é operador (LGPD art. 5; GDPR art. 28) ou controlador por conta própria.
+- O processamento local mantém esses dados no seu hardware, sem operador externo nessas funções.
+- Dados que você trata apenas dentro de casa, para fins privados, podem ficar sob a exceção doméstica.
+- No caso Ryneš (C-212/13, 11 de dezembro de 2014), o TJUE decidiu que uma câmera que grava continuamente, mesmo que parcialmente, um espaço público não é uma atividade puramente doméstica. A decisão foi proferida sob a Diretiva 95/46/CE; as diretrizes do CEPD aplicam o mesmo raciocínio ao GDPR.
+- As diretrizes do CEPD sobre dispositivos de vídeo leem a exceção de forma restrita. O exemplo delas é uma câmera que cobre um jardim cercado: a exceção só pode se aplicar se a câmera não alcançar, nem parcialmente, um espaço público ou uma propriedade vizinha — veja as [Diretrizes 3/2019 do CEPD](ht
+- A autoridade irlandesa de proteção de dados (DPC) relatou 157 reclamações em 2024 sobre dispositivos de gravação, como CFTV doméstico e campainhas inteligentes, e aconselha a não captar calçadas e vias públicas nem as casas e jardins dos vizinhos ([estudo de caso da DPC, em inglês](https://www.datap
+- O fabricante de um dispositivo em nuvem continua sujeito à lei por seu próprio tratamento (o considerando 18 do GDPR alcança quem fornece os meios para o tratamento doméstico), e reconhecimento facial ou outros recursos biométricos acionam regras mais rigorosas; consulte um profissional de proteção 
+- **Dispositivos de casa inteligente na nuvem podem transmitir dados de uso, consultas de voz e imagens de câmeras a servidores do fabricante, às vezes em outro país.** Conforme o serviço, o fabricante atua como operador ou como controlador para os próprios fins, e transferências para fora da UE podem
+- Uso e telemetria podem fluir para os sistemas de análise do fabricante.
+- Assistentes de voz podem processar as gravações na nuvem.
+- As imagens de câmeras podem ficar em servidores do fabricante — veja [riscos de privacidade da casa inteligente](/pt/smart-home/smart-home-privacy-risks).
+- Quando o fabricante atua como controlador, você pode pedir acesso aos seus dados (art. 15 do GDPR) ou a eliminação deles (art. 17); comece pelo canal de contato da política de privacidade dele.
+- **O processamento local mantém os dados no seu próprio hardware por padrão: o que é processado apenas no local não sai da sua casa, a menos que um recurso o envie para fora.** Isso apoia os princípios de minimização e limitação da conservação do GDPR e da LGPD; questões de residência só surgem nas p
+- O processamento que fica no local não gera transferência internacional; recursos na nuvem, acesso remoto e verificações de atualização podem, porém, enviar dados para fora.
+- Você limita a coleta ao que a sua configuração realmente armazena e define você mesmo o prazo de retenção.
+- Voz e IA locais: sem operador na nuvem para a sua fala
+- **A voz local e um LLM local podem eliminar o operador na nuvem para a sua fala e o contexto do seu lar.** As gravações de voz são dados pessoais; só passam a ser dados biométricos de categoria especial (art. 9 do GDPR) quando tratadas para identificar uma pessoa de forma única. No Brasil, a ANPD fi
+- A autoridade francesa de proteção de dados (CNIL) afirma, em seu livro branco de 2020 sobre assistentes de voz (em francês), que um dispositivo em residência privada que não troca nada com um servidor externo pode, potencialmente, beneficiar-se da exceção doméstica ([CNIL, Livre blanc](https://www.c
+- O que uma configuração local não cobre
+- **Uma configuração local elimina alguns operadores, mas não os seus próprios deveres nem todas as conexões externas.** Estes pontos continuam em aberto.
+- Acesso remoto, verificações de atualização e integrações na nuvem (um serviço de voz ou um backup na nuvem, por exemplo) ainda podem enviar dados a fabricantes; verifique cada um.
+- Se o GDPR se aplica a você, por exemplo porque uma câmera cobre espaço público, o art. 32 exige medidas de segurança adequadas ao risco. Numa rede doméstica, isso costuma incluir atualizações em dia, credenciais fortes e separação de redes.
+- O art. 25 exige dos controladores proteção de dados desde a concepção e por defeito; ao escolher um dispositivo, verifique se as configurações padrão compartilham dados com o fabricante.
+- Quando dispositivo, app e serviço na nuvem vêm de empresas diferentes, o art. 26 (controladores conjuntos) e o art. 28 (contratos com operadores) podem definir quem responde por quê; a política de privacidade do fabricante deveria indicar o papel dele.
+- Outras regras da UE se aplicam junto com o GDPR: o art. 5.º, n.º 3, da Diretiva ePrivacy trata do acesso a informações armazenadas num dispositivo, a [Lei de Dados da UE](https://digital-strategy.ec.europa.eu/pt/policies/data-act) se aplica desde 12 de setembro de 2025, e as obrigações de notificaçã
+- **Prefira dispositivos com capacidade local, um hub local e voz/IA locais para manter os dados do seu lar no seu próprio hardware sempre que possível.** A tabela contrasta nuvem e local em pontos relevantes para o GDPR e a LGPD.
+- Sua casa, mais recursos na nuvem
+- Nenhum nas funções locais
+- Contrato com operador, transferências
+- Segurança, alcance da câmera
+- Sim, para os fabricantes que tratam os dados. Os dispositivos de casa inteligente geram dados pessoais como presença, rotinas, voz e vídeo. Dispositivos na nuvem que os enviam a servidores do fabricante envolvem um fabricante como operador ou controlador, enquanto o seu uso puramente doméstico fica 
+- Para as funções que rodam inteiramente no seu próprio hardware, não há operador externo. Acesso remoto, atualizações e integrações na nuvem ainda podem envolver fabricantes, então verifique cada conexão. O processamento local apoia a minimização de dados, mas não torna uma configuração conforme por 
+- As gravações de voz são dados pessoais. Contam como dados biométricos de categoria especial (art. 9 do GDPR) apenas quando usadas para identificar uma pessoa de forma única. Assistentes na nuvem processam as gravações em servidores do fabricante; voz-para-texto (Whisper) e texto-para-voz (Piper) loc
+- Uma configuração local-first costuma estar entre as opções de privacidade mais fortes, porque as funções que rodam localmente não dependem de um local de hospedagem. Para qualquer recurso na nuvem que você use, verifique onde o provedor processa os dados e consulte um profissional de proteção de dad
+- Pode. Segundo a decisão Ryneš do TJUE (proferida sob a Diretiva 95/46/CE) e as diretrizes do CEPD sobre dispositivos de vídeo, uma câmera que grava continuamente parte da rua ou a propriedade de um vizinho em geral não é atividade doméstica, e podem recair sobre você deveres como base legal, transpa
+- Posso pedir a um fabricante os meus dados ou a eliminação deles?
+- Quando o fabricante atua como controlador dos seus dados pessoais, o art. 15 do GDPR dá a você um direito de acesso e o art. 17 um direito de apagamento, nas condições que fixa. Comece pelo canal de contato da política de privacidade dele; se não resolver, a autoridade de proteção de dados do seu pa
+- Por quanto tempo guardar as gravações de uma câmera?
+- Se o GDPR se aplica à sua câmera, as diretrizes do CEPD indicam que as gravações devem, idealmente, ser apagadas automaticamente após poucos dias, e que quanto mais longo o prazo de conservação (sobretudo acima de 72 horas), mais justificação é necessária. Uma janela de exclusão curta e automática é
+- Casa inteligente privada, GDPR e LGPD: o que o processamento local muda, onde termina a exceção doméstica e o que fica em aberto. Guia com checklist.
+- Sim, para os fabricantes que tratam os dados. Os dispositivos de casa inteligente geram dados pessoais como presença, rotinas, voz e vídeo. Dispositivos na nuvem que os enviam a servidores do fabricante envolvem um fabricante como operador ou controlador, enquanto o seu uso puramente doméstico fica 
+- Para as funções que rodam inteiramente no seu próprio hardware, não há operador externo. Acesso remoto, atualizações e integrações na nuvem ainda podem envolver fabricantes, então verifique cada conexão. O processamento local apoia a minimização de dados, mas não torna uma configuração conforme por 
+- As gravações de voz são dados pessoais. Contam como dados biométricos de categoria especial (art. 9 do GDPR) apenas quando usadas para identificar uma pessoa de forma única. Assistentes na nuvem processam as gravações em servidores do fabricante; voz-para-texto (Whisper) e texto-para-voz (Piper) loc
+- Uma configuração local-first costuma estar entre as opções de privacidade mais fortes, porque as funções que rodam localmente não dependem de um local de hospedagem. Para qualquer recurso na nuvem que você use, verifique onde o provedor processa os dados e consulte um profissional de proteção de dad
+- Pode. Segundo a decisão Ryneš do TJUE (proferida sob a Diretiva 95/46/CE) e as diretrizes do CEPD sobre dispositivos de vídeo, uma câmera que grava continuamente parte da rua ou a propriedade de um vizinho em geral não é atividade doméstica, e podem recair sobre você deveres como base legal, transpa
+- Posso pedir a um fabricante os meus dados ou a eliminação deles?
+- Quando o fabricante atua como controlador dos seus dados pessoais, o art. 15 do GDPR dá a você um direito de acesso e o art. 17 um direito de apagamento, nas condições que fixa. Comece pelo canal de contato da política de privacidade dele; se não resolver, a autoridade de proteção de dados do seu pa
+- Por quanto tempo guardar as gravações de uma câmera?
+- Se o GDPR se aplica à sua câmera, as diretrizes do CEPD indicam que as gravações devem, idealmente, ser apagadas automaticamente após poucos dias, e que quanto mais longo o prazo de conservação (sobretudo acima de 72 horas), mais justificação é necessária. Uma janela de exclusão curta e automática é
+- 本地智能家居把大部分处理保留在你自己家中的硬件上。这有助于 GDPR 的数据最小化，并让云厂商在本地运行的功能上不再充当处理方，但这本身并不能让配置自动合规。本面向欧盟的指南解释 GDPR 如何适用于联网设备、家庭豁免在哪里终止、云端设备把数据发往何处、本地配置仍留下哪些问题，并提供一份用于私密配置的购买清单。
+- 私密智能家居与 GDPR：本地处理带来哪些变化、家庭豁免在哪里终止、哪些问题仍然存在。面向欧盟用户的完整指南，附购买清单、常见问题解答与安全注意事项。
+- 本地智能家居可以支持 GDPR 的数据最小化，但云端功能、远程访问和室外摄像头仍可能带来义务。一份欧盟指南。
+- **本地智能家居可以支持 GDPR 的数据最小化等原则，因为设备、语音和摄像头数据可以留在你家中的硬件上。** 但云端功能、远程访问，以及拍摄公共空间或邻居房产的摄像头，仍可能让 GDPR 义务重新适用。
+- 有帮助，但不会自动合规。在你自己的硬件上处理设备、语音和摄像头数据，有助于 GDPR 的数据最小化，并让这些功能无需云端处理方。但云端功能、远程访问，以及拍摄公共空间或邻居房产的摄像头，仍可能让 GDPR 义务重新适用。
+- 外部处理方变少而非为零：更新和远程访问仍可能涉及厂商
+- 本地配置下，安全（GDPR 第 32 条）仍是你的责任
+- 本地智能家居可以在你自己的硬件上处理设备、语音和摄像头数据，这有助于 GDPR 的数据最小化，并让这些功能无需云端处理方。
+- 把家庭数据发送到厂商云端，会让该厂商视服务而定成为处理方或控制方。本地智能家居在运行于你自己硬件上的功能中避免了这一点。远程访问、更新和云端集成仍可能涉及外部方，请逐一核查。
+- 本地处理让本地运行的功能把设备、语音和摄像头数据留在你自己的硬件上
+- 没有云端功能，就没有厂商处理这些数据；远程访问、更新和集成仍可能涉及厂商
+- 这有助于 GDPR 的数据最小化，但本身并不能让配置自动合规
+- 云端设备把个人数据发往厂商服务器，厂商视服务而定充当处理方或控制方
+- 云端处理会涉及一个厂商，视服务而定，它是处理方（GDPR 第 28 条）或独立的控制方。
+- 本地处理让这些数据留在你的硬件上，这些功能无需外部处理方。
+- 仅在自家范围内、出于私人目的处理的数据，可能属于家庭豁免。
+- 在 Ryneš 案（C-212/13，2014年12月11日）中，欧盟法院（CJEU）认定，持续拍摄哪怕只是部分公共空间的摄像头不属于纯粹的家庭活动。该案依据的是旧的 95/46/EC 指令；EDPB 指南把同样的推理适用于 GDPR。
+- 欧洲数据保护委员会（EDPB）的视频设备指南对该豁免作狭义解释。其示例是拍摄有围栏花园的摄像头：只有当摄像头连部分也未延伸到公共空间或邻居房产时，豁免才可能适用 — 参见 [EDPB 指南 3/2019](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-32019-processing-personal-data-through-video_en)。
+- 爱尔兰数据保护委员会（DPC）报告称，2024 年收到 157 起关于家用监控和智能门铃等录像设备的投诉，并建议不要拍摄公共人行道、道路，以及邻居的房屋和花园（[DPC 案例说明，英文](https://www.dataprotection.ie/en/dpc-guidance/case-studies/cctv)）。
+- 云设备厂商对其自身的处理仍受 GDPR 约束（前言第 18 条涉及为家庭活动提供处理手段的一方），而人脸识别等生物识别功能适用更严格的规则；请咨询数据保护专业人士。
+- **云端智能家居设备可能把使用数据、语音查询和摄像头录像传输到厂商服务器，有时位于欧盟之外。** 视服务而定，厂商充当处理方，或为自身目的充当控制方，向欧盟以外传输还可能引发其他问题。
+- 摄像头录像可能存储在厂商服务器上——参见[智能家居隐私风险](/zh/smart-home/smart-home-privacy-risks)。
+- 厂商作为控制方时，你可以要求访问自己的数据（GDPR 第 15 条）或删除数据（第 17 条）；请先使用其隐私政策中的联系渠道。
+- **本地处理默认让数据留在你自己的硬件上：仅在本地处理的数据不会离开你家，除非某项功能把它发送出去。** 这有助于 GDPR 的数据最小化与存储限制原则，数据本地化问题只出现在使用云端的部分。
+- 留在本地的处理不会产生跨境传输；但云端功能、远程访问和更新检查仍可能把数据发送出去。
+- 你把数据收集限制在配置实际存储的内容上，并自行决定保存期限。
+- **本地语音和本地 LLM 可以让你的话语和家庭情境无需云端处理方。** 语音录音属于个人数据；只有当其被用于唯一识别某个人时，才会成为 GDPR 第 9 条所称的特殊类别（生物识别）数据。在中国，《个人信息保护法》（PIPL）与《数据安全法》各有自己的要求；本地处理可以减少外部处理方，但不能替代对适用义务的具体判断。
+- 法国数据保护机构 CNIL 在 2020 年关于语音助手的白皮书（法文）中指出，位于私人住所、不与外部服务器交换任何数据的设备，有可能适用家庭豁免（[CNIL 白皮书](https://www.cnil.fr/sites/cnil/files/atoms/files/cnil_livre-blanc-assistants-vocaux.pdf)）。
+- **本地配置去除了一些处理方，但并没有去除你自己的义务，也没有去除所有外部连接。** 以下几点依然存在。
+- 远程访问、更新检查和云端集成（例如语音服务或云备份）仍可能把数据发送给厂商；请逐一核查。
+- 如果 GDPR 适用于你，例如摄像头拍到公共空间，第 32 条要求采取与风险相称的安全措施。在家庭网络中，这通常包括及时更新、强凭据和网络隔离。
+- 第 25 条要求控制方在设计和默认设置中落实数据保护；选购设备时，请检查其默认设置是否会与厂商共享数据。
+- 当设备、应用和云服务来自不同公司时，第 26 条（共同控制方）和第 28 条（处理方合同）可能决定各方责任；厂商的隐私政策应说明其角色。
+- 除 GDPR 外，欧盟其他规则同样适用：ePrivacy 指令第 5 条第 3 款涉及访问存储在设备上的信息，[欧盟《数据法案》](https://digital-strategy.ec.europa.eu/en/policies/data-act)自 2025 年 9 月 12 日起适用，《网络韧性法案》对制造商的报告义务自 2026 年 9 月 11 日起适用，主要义务自 2027 年 12 月 11 日起适用（[欧盟委员会](https://commission.europa.eu/news-and-media/news/safer-and-more-secure-digital-pro
+- **优先选择支持本地的设备、本地中枢以及本地语音/AI，尽可能把你的家庭数据留在自己的硬件上。** 下表在与 GDPR 相关的要点上对比云端与本地。
+- 对处理数据的厂商而言相关。智能家居设备会生成在家情况、作息、语音和视频等个人数据。把数据发往厂商服务器的云端设备会涉及厂商作为处理方或控制方，而你纯粹的家庭使用在很大程度上不在 GDPR 范围内（第 2 条第 2 款(c)项）。
+- 对完全运行在你自己硬件上的功能而言，没有外部处理方。远程访问、更新和云端集成仍可能涉及厂商，请核查每一个连接。本地处理有助于数据最小化，但本身并不能让配置自动合规。
+- 语音录音属于个人数据。只有在被用于唯一识别某个人时，才算第 9 条的特殊类别（生物识别）数据。云端助手在厂商服务器上处理录音；本地语音转文字（Whisper）和文字转语音（Piper）可把这类处理保留在设备上。
+- 本地优先配置通常属于更强的隐私选项，因为在本地运行的功能不依赖托管地点。对于你所使用的任何云端功能，请核查提供商在何处处理数据，并就你的具体需求咨询数据保护专业人士。
+- 有可能。根据 CJEU 的 Ryneš 判决（依据旧的 95/46/EC 指令作出）和 EDPB 的视频设备指南，持续拍摄部分街道或邻居房产的摄像头通常不属于家庭活动，法律依据、透明度和保存期限等 GDPR 义务可能适用于你。请让摄像头对准自家房产，尽可能遮蔽公共区域，并咨询本国数据保护机构或专业人士。
+- 如果厂商是你个人数据的控制方，GDPR 第 15 条赋予你访问权，第 17 条在其规定的条件下赋予你删除权。请先使用其隐私政策中的联系渠道；若无结果，你所在国的数据保护机构可以提供帮助。
+- 如果 GDPR 适用于你的摄像头，EDPB 指南指出，录像最好在数天后自动删除；保存期越长（尤其超过 72 小时），所需的理由就越充分。设置较短的自动删除期限是更稳妥的默认做法。
+- 私密智能家居与 GDPR：本地处理带来哪些变化、家庭豁免在哪里终止、哪些问题仍然存在。面向欧盟用户的完整指南，附购买清单、常见问题解答与安全注意事项。
+- 对处理数据的厂商而言相关。智能家居设备会生成在家情况、作息、语音和视频等个人数据。把数据发往厂商服务器的云端设备会涉及厂商作为处理方或控制方，而你纯粹的家庭使用在很大程度上不在 GDPR 范围内（第 2 条第 2 款(c)项）。
+- 对完全运行在你自己硬件上的功能而言，没有外部处理方。远程访问、更新和云端集成仍可能涉及厂商，请核查每一个连接。本地处理有助于数据最小化，但本身并不能让配置自动合规。
+- 语音录音属于个人数据。只有在被用于唯一识别某个人时，才算第 9 条的特殊类别（生物识别）数据。云端助手在厂商服务器上处理录音；本地语音转文字（Whisper）和文字转语音（Piper）可把这类处理保留在设备上。
+- 本地优先配置通常属于更强的隐私选项，因为在本地运行的功能不依赖托管地点。对于你所使用的任何云端功能，请核查提供商在何处处理数据，并就你的具体需求咨询数据保护专业人士。
+- 有可能。根据 CJEU 的 Ryneš 判决（依据旧的 95/46/EC 指令作出）和 EDPB 的视频设备指南，持续拍摄部分街道或邻居房产的摄像头通常不属于家庭活动，法律依据、透明度和保存期限等 GDPR 义务可能适用于你。请让摄像头对准自家房产，尽可能遮蔽公共区域，并咨询本国数据保护机构或专业人士。
+- 如果厂商是你个人数据的控制方，GDPR 第 15 条赋予你访问权，第 17 条在其规定的条件下赋予你删除权。请先使用其隐私政策中的联系渠道；若无结果，你所在国的数据保护机构可以提供帮助。
+- 如果 GDPR 适用于你的摄像头，EDPB 指南指出，录像最好在数天后自动删除；保存期越长（尤其超过 72 小时），所需的理由就越充分。设置较短的自动删除期限是更稳妥的默认做法。
