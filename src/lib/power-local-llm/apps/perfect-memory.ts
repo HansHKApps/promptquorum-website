@@ -1,15 +1,18 @@
 // Local AI App Directory — Perfect Memory AI: searchable screen and meeting memory (layer: desktop, personal assistants)
-// Added 2026-10-30 at the owner's request. Facts verified 2026-10-30 from perfectmemory.ai (home, /pricing, /pricing/pro-offline,
-// /download, /private-by-design, /mcp, /blog, /support/getting-started/how-to-install), the privacy policy at /privacy (last updated
-// 2026-06-30; company "Perfect Memory llc", country of incorporation not stated) and GitHub Releases of DariusKocar/PerfectMemoryMac-releases
-// (a public Sparkle update feed + release assets, no source code): v0.17.25 published 2026-10-17 (stable), earlier 0.17.x builds are marked pre-release.
-// Windows: /download/windows redirects to downloads.perfectmemory.ai/static/4.0.187/Perfect Memory.msi (installer file name; the file itself is
-// dated 2024-10-28 and the app updates itself, so no Windows release date is claimed). Microsoft Store listing XP9M33WLFS472F exists.
+// Added 2026-10-30 at the owner's request; refreshed 2026-12-22. Facts verified 2026-10-30 and 2026-12-22 from perfectmemory.ai (home, /pricing, /pricing/pro-offline,
+// /download, /private-by-design, /mcp, /blog, /terms, support pages, /support/getting-started/how-to-install), the privacy policy at /privacy (last updated
+// 2026-06-30; company "Perfect Memory llc"; no country of incorporation stated there) and GitHub Releases of DariusKocar/PerfectMemoryMac-releases
+// (a public Sparkle update feed + release assets, no source code): v0.17.28 pre-release published 2026-12-22, v0.17.25 stable published 2026-10-17.
+// Windows: on 2026-12-22 /download/windows redirected to downloads.perfectmemory.ai/static/4.5.135/Perfect Memory.msi (was 4.0.187 on 2026-10-30; file
+// Last-Modified 2026-12-09; whether 4.5.135 is the app version is not stated, so no Windows version is claimed). The Microsoft Store listing XP9M33WLFS472F shows
+// a package update on 2026-12-09, rating 3.9 from 10 ratings, English as the only listed language.
+// HQ: the privacy policy names no country (only US data storage); the terms (effective 2026-06-30) give Perfect Memory LLC an address in Hillsboro, Oregon and
+// Colorado governing law. hqCountry is left unset on purpose for the owner to decide (flag for owner in the 2026-12-22 report).
 // Locality is hybrid: capture, OCR, speech recognition and storage are on the PC/Mac; the built-in AI sends the question and the history
 // excerpts it needs through the maker's server to the AI provider (OpenAI per the privacy policy); pointing the assistant at Ollama, LM Studio
 // or Jan keeps answers on the machine (/private-by-design, homepage). Pro Offline ($79) "requires you to provide your own AI". The optional
 // MCP connection (off by default) relays requests through the maker's cloud to Claude/ChatGPT.
-// No version number is published on the site; the Mac version comes from the release feed, the Windows installer folder is 4.0.187 (unconfirmed as app version).
+// No version number is published on the site; the Mac version comes from the release feed, the Windows installer folder is 4.5.135 (unconfirmed as app version).
 // No `compare` block: languages, speaker labels and CPU-only use are not stated by the maker.
 
 import type { ToolRecord } from './types'
@@ -35,7 +38,7 @@ export const app: ToolRecord = {
     web: 'https://www.perfectmemory.ai',
   },
   installEffort: 'installer',
-  installEvidence: 'perfectmemory.ai/download checked 2026-10-30: Windows "Perfect Memory.msi" (folder 4.0.187) and Microsoft Store listing XP9M33WLFS472F; macOS PerfectMemory-0.17.25.dmg via the GitHub Releases feed (macOS 14+, Apple silicon); signed installers, self-updating',
+  installEvidence: 'perfectmemory.ai/download read 2026-12-22: Windows "Perfect Memory.msi" (folder 4.5.135) and Microsoft Store listing XP9M33WLFS472F (package updated 2026-12-09); macOS PerfectMemory-0.17.25.dmg (stable) via the GitHub Releases feed, beta 0.17.28 published 2026-12-22 (macOS 14+, Apple silicon); signed installers, self-updating',
   tagline: {
     en: 'Windows and Mac app that records your screen and meetings on your own machine so you can search them later, with AI answers that stay local only if you connect Ollama, LM Studio or Jan',
     de: 'Windows- und Mac-App, die Bildschirm und Meetings auf Ihrem eigenen Rechner aufzeichnet und durchsuchbar macht; KI-Antworten bleiben nur lokal, wenn Sie Ollama, LM Studio oder Jan anbinden',
@@ -49,12 +52,12 @@ export const app: ToolRecord = {
   },
   reviewSlug: 'perfect-memory-review',
   pqReview: {
-    date: '2026-10-30',
-    version: '0.17.25',
-    versionSourceUrl: 'https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.25',
+    date: '2026-12-22',
+    version: '0.17.28', // Mac beta (pre-release); latest stable is 0.17.25 (2026-10-17)
+    versionSourceUrl: 'https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28',
   },
-  verdict: 'Best for people who want a searchable record of their screen and meetings and are willing to connect Ollama, LM Studio or Jan to keep AI answers on their machine; limited by a default AI path that goes through the maker\'s server to OpenAI, closed source, no published version for Windows and privacy and security claims PromptQuorum could not check.',
-  lastVerifiedDate: '2026-10-30',
-  lastUpstreamUpdate: '2026-10-17', // Mac release v0.17.25 (GitHub Releases, read 2026-10-30); Windows installer has no dated release
-  lastUpstreamUpdateSource: 'https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.25',
+  verdict: 'Best for people who want a searchable record of their screen and meetings and are willing to connect Ollama, LM Studio or Jan to keep AI answers on their machine; limited by a default AI path that goes through the maker\'s server to OpenAI, closed source, a licence for personal non-commercial use, no stated app version for Windows, no independent hands-on review found and privacy and security claims PromptQuorum could not check.',
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-22', // Mac beta v0.17.28 (GitHub Releases pre-release, read 2026-12-22); stable 0.17.25 is 2026-10-17; Windows Store package updated 2026-12-09
+  lastUpstreamUpdateSource: 'https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28',
 }
