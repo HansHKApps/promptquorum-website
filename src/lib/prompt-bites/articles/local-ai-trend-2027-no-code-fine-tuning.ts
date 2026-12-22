@@ -32,7 +32,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Product and ops teams without a dedicated ML engineer who are evaluating whether fine-tuning a local model is within reach',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
     is_living_page: false,
     leadAnswerBlock: '<strong>No-code fine-tuning is the workflow trend to watch: guided interfaces replace training scripts.</strong> Early versions exist, including Unsloth Studio, Unsloth Desktop and LLaMA-Factory\'s web UI. This final Part 10 of Local AI Trends 2027 separates them from forecasts.',
     quickAnswerTop: {
@@ -153,7 +153,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Produkt- und Betriebsteams ohne dedizierten ML-Engineer, die prüfen, ob Fine-Tuning eines lokalen Modells für sie erreichbar ist',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
     is_living_page: false,
     leadAnswerBlock: '<strong>Der Trend: No-Code-Fine-Tuning ersetzt Trainingsskripte durch geführte Oberflächen.</strong> Frühe Versionen sind Unsloth Studio, Unsloth Desktop und die Weboberfläche von LLaMA-Factory. Teil 10 von 10 trennt sie von Prognosen.',
     quickAnswerTop: {
@@ -274,7 +274,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Équipes produit et ops sans ingénieur ML dédié évaluant si le fine-tuning d\'un modèle local est à leur portée',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
     is_living_page: false,
     leadAnswerBlock: '<strong>La tendance : le fine-tuning no-code remplace les scripts par des interfaces guidées.</strong> Des versions précoces existent : Unsloth Studio, Unsloth Desktop et l\'interface web de LLaMA-Factory. Cette partie 10 sur 10 les distingue des prévisions.',
     quickAnswerTop: {
@@ -395,7 +395,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: '専任のML(機械学習)エンジニアがいない中で、ローカルモデルのファインチューニングが自分たちの手の届く範囲かを検討している製品・運用チーム',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
     is_living_page: false,
     leadAnswerBlock: '<strong>注目の流れは、スクリプトをガイド付き画面に置き換えるノーコードのファインチューニングです。</strong>Unsloth StudioやUnsloth Desktopなど初期の形は既にあります。全10回の第10回では、現状と予測を分けて扱います。',
     quickAnswerTop: {
@@ -516,7 +516,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: '没有专职机器学习工程师、正在评估本地模型微调是否触手可及的产品和运营团队',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
     is_living_page: false,
     leadAnswerBlock: '<strong>值得关注的趋势是无代码微调:用引导式界面代替训练脚本。</strong>Unsloth Studio、Unsloth Desktop和LLaMA-Factory网页界面等早期版本已经存在。本文是全10篇的第10篇,区分现状与预测。',
     quickAnswerTop: {
@@ -637,7 +637,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Equipos de producto y operaciones sin un ingeniero de ML dedicado que evalúan si el fine-tuning de un modelo local está a su alcance',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
     is_living_page: false,
     leadAnswerBlock: '<strong>La tendencia: el fine-tuning sin código sustituye los scripts por interfaces guiadas.</strong> Ya existen versiones tempranas: Unsloth Studio, Unsloth Desktop y la interfaz web de LLaMA-Factory. Esta parte 10 de 10 las separa de las previsiones.',
     quickAnswerTop: {
@@ -758,7 +758,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'Equipes de produto e operações sem um engenheiro de ML dedicado que estão avaliando se o fine-tuning de um modelo local está ao alcance delas',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
     is_living_page: false,
     leadAnswerBlock: '<strong>A tendência: o fine-tuning sem código troca scripts por interfaces guiadas.</strong> Já existem versões iniciais: Unsloth Studio, Unsloth Desktop e a interface web do LLaMA-Factory. Esta parte 10 de 10 as separa das previsões.',
     quickAnswerTop: {
@@ -879,7 +879,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: 'فرق المنتج والتشغيل التي لا تملك مهندس تعلّم آلي مخصصًا وتقيّم ما إذا كان الضبط الدقيق لنموذج محلي في متناولها',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
     is_living_page: false,
     leadAnswerBlock: '<strong>الاتجاه الجدير بالمتابعة: ضبط دقيق بلا كود عبر واجهات موجَّهة بدل السكربتات.</strong> توجد نسخ مبكرة مثل Unsloth Studio وUnsloth Desktop وواجهة LLaMA-Factory. يفصل هذا الجزء 10 من 10 بينها وبين التوقعات.',
     quickAnswerTop: {
@@ -1000,7 +1000,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     current_hardware_mentioned: [],
     educationalLevel: 'Intermediate',
     audience: '전담 ML 엔지니어 없이 로컬 모델 파인튜닝이 현실적으로 가능한지 검토하는 제품 및 운영 팀',
-    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-2027-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
+    siblingBites: ['local-ai-trend-cloud-subsidy-collapse', 'local-ai-trend-2027-ai-pc-npu-normalization', 'local-ai-trend-small-language-models', 'local-ai-trend-2027-private-rag', 'local-ai-trend-2027-frontier-desktop-ai', 'local-ai-trend-hybrid-local-cloud-routing', 'local-ai-trend-2027-ai-nas-home-server', 'local-ai-trend-2027-local-agentic-ai', 'local-ai-trend-2027-data-sovereignty-compliance'],
     is_living_page: false,
     leadAnswerBlock: '<strong>주목할 흐름은 스크립트 대신 안내형 화면을 쓰는 노코드 파인튜닝입니다.</strong> Unsloth Studio, Unsloth Desktop, LLaMA-Factory 웹 UI 같은 초기 버전이 이미 있습니다. 10부 중 10부인 이 글은 현재와 전망을 구분합니다.',
     quickAnswerTop: {
