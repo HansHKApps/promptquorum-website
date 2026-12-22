@@ -1,0 +1,782 @@
+
+## 2026-12-22 (vs origin/main)
+- Home-Gallery is a free, MIT-licensed web gallery that you host yourself to browse, tag and search a large collection of photos and videos. Its AI features (similar-image search, object detection and face recognition) are done by an API server, and the project\'s README says that by default this is i
+- **Home-Gallery (latest tag v1.22.0, built 7 November 2026) is a free, MIT-licensed web gallery you host yourself for large photo and video folders, with tagging and AI discovery.** It runs from a terminal-started binary or a Docker image, not an installer.
+- Maintenance: the newest tag is v1.22.0, built on 7 November 2026, and the repository\'s last push was the same day, so no stale warning applies. The changelog dates v1.19.0 to v1.22.0 as 5 January 2025, 14 August 2025, 1 March 2026 and 7 November 2026. The repository has no GitHub Releases.
+- This review is based on the project\'s website, README, documentation, FAQ, changelog, API-server README and tags, read on 22 December 2026. PromptQuorum has not installed Home-Gallery, so speed, search quality and face-recognition accuracy are not assessed.
+- Version reviewed: v1.22.0, dated 7 November 2026 in the download index, the changelog and the git tag; the repository has no GitHub Releases. The binaries are x64 builds, and the Docker image supports amd64 and arm64. Installation needs a terminal. Per the binary install guide, the first start is sl
+- **Files and sources.** Per the FAQ, RAW images are handled through a JPG sidecar file or the preview embedded in the file (read with exiftool). The README also lists video transcoding, XMP sidecar export, a static gallery export, read-only and offline sources, and duplicate detection by content.
+- **Resource settings.** Per the configuration page, database.maxMemory defaults to 2048 MB, with 4096 MB recommended above 50,000 images. The FAQ gives a rule of thumb of about 20% of the original size for the storage folder with previews, and says the first import can take hours to days for images a
+- **By default, similar-image search, object detection and face recognition use the project\'s public API at api.home-gallery.org, and per the README all preview images are sent there; the FAQ words it as all low-resolution preview images.** Both documents add that no images or privacy data are kept; 
+- The API server can run locally instead, as the Docker image xemle/home-gallery-api-server, and the gallery configuration can point at it or switch each AI feature off. Home-Gallery is therefore hybrid out of the box and local only once you host the API server. Per the API-server README, the models a
+- Access: per the FAQ, the gallery serves the images without any user authentication by default, and the only built-in authentication is HTTP Basic Auth, which the FAQ calls insecure without HTTPS. The configuration page documents a default listen address of 0.0.0.0 on port 3000, so unless you configu
+- **AI quality and speed.** The API-server README names the models (MobileNet v1, Coco SSD and face-api.js), but search relevance, face-recognition accuracy and speed were not tested.
+- **Hardware needs.** The docs give no minimum RAM or CPU for the gallery. They do give a database memory setting (default 2048 MB), and the API-server README says its fastest backend, node, needs a CPU with AVX instructions, with wasm (the default) and cpu as the other backends. Whether a given devic
+- **Fully local operation.** Running with a self-hosted API server and no internet connection was not tested.
+- **Apple Silicon.** Only x64 builds are listed for macOS, and the docs say the most tested platform is Linux/Debian, with Mac and Windows barely tested. Whether it runs well on recent Macs is not stated.
+- **Release cadence and support.** The changelog dates are 5 January 2025, 14 August 2025, 1 March 2026 and 7 November 2026, and the README calls it a private spare-time project without any warranty. Response times on issues were not assessed.
+- **Backups and mobile sync.** The FAQ says Home-Gallery provides no file sync from mobile devices and no backup of your pictures. Restoring from the backup files it names (events.db plus the configuration and storage folders) was not tested.
+- **Install steps.** The steps come from the documentation; PromptQuorum did not run them.
+- NAS makers ship their own photo apps. Synology\'s Synology Photos page, read on 22 December 2026, says the app runs on a Synology NAS, has no premium tier, builds automatic albums from face and object recognition, geolocation and tags, and supports RAW: [Synology Photos](https://www.synology.com/en-
+- [Photoview](/power-local-llm/photoview-review)
+- Folder-based gallery; per its review, face recognition runs inside the server process, while Home-Gallery hands this step to an API server
+- Check each app\'s own page for its current price, license and platform. The Synology statements come from its page read on 22 December 2026.
+- How do I keep the AI steps on my own machine?
+- Run the Docker image xemle/home-gallery-api-server (amd64 and arm64) and set extractor.apiServer.url in gallery.config.yml to its address; the documentation shows port 3001 as an example. You can also switch features off with extractor.apiServer.disable, which accepts similarDetection, objectDetecti
+- Is there a login by default?
+- No. Per the FAQ, the gallery serves the images without any user authentication by default. The built-in option is HTTP Basic Auth, which the FAQ calls insecure without HTTPS, so its warning applies if the gallery is reachable beyond your home network. PromptQuorum did not test the authentication set
+- Can I use Home-Gallery on my phone?
+- The README lists viewing your media on a phone as a goal, and the website lists a PWA. No native phone app was found. Per the FAQ, there is no file sync from mobile devices; it recommends SyncThing for that.
+- Does it support multiple users?
+- The README targets one user, while the configuration page describes users, access rules and per-user filters. PromptQuorum did not test a multi-user setup.
+- How long does the first import take and how much space does it need?
+- Per the FAQ, the first import can take hours to days for images and days to weeks for videos, and the storage folder with previews needs roughly 20% of the original media size as a rule of thumb. The configuration page lists database.maxMemory at 2048 MB by default and recommends 4096 MB above 50,00
+- How do I update, and what do I back up?
+- Per the binary install guide, stop the server, replace the binary and run the import command before restarting. The FAQ says to back up events.db (your manual tag events) together with the configuration and storage folders; everything else can be recreated. For the pictures themselves it recommends 
+- Home-Gallery is a free, MIT-licensed way to serve a large photo and video archive from your own server, with tagging and AI discovery. On the other side, setup needs a terminal, the AI features send preview images to the project\'s public API unless you host the API server, the gallery has no login 
+- [Home-Gallery website](https://home-gallery.org/) — overview, platforms and documentation links, read on 22 December 2026.
+- [Home-Gallery README](https://github.com/xemle/home-gallery/blob/master/README.md) — motivation, quick start, limits, and the external services and privacy sections, read on 22 December 2026.
+- [Home-Gallery FAQ](https://home-gallery.org/docs/faq/index.html) — authentication, backups, public API, storage and disabling the AI features, read on 22 December 2026.
+- [API server documentation](https://home-gallery.org/docs/api-server/index.html) — the public API and the local Docker setup, read on 22 December 2026.
+- [API-server README](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — models and backends, read on 22 December 2026.
+- [Configuration documentation](https://home-gallery.org/docs/configuration/index.html) — server, authentication, extractor and database settings, read on 22 December 2026.
+- [Binary install guide](https://home-gallery.org/docs/install/binary.html) — platforms, first start and upgrade notes, read on 22 December 2026.
+- [Docker Compose install guide](https://home-gallery.org/docs/install/docker-compose.html) — gallery and API server side by side, read on 22 December 2026.
+- [Changelog](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — release dates and changes for v1.19.0 to v1.22.0, read on 22 December 2026.
+- [Home-Gallery on GitHub](https://github.com/xemle/home-gallery/tags) — tags, license and commit activity, read on 22 December 2026.
+- [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos) — the NAS maker\'s own photo app, per Synology\'s page, read on 22 December 2026.
+- [Home-Gallery on a Synology NAS (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — a third-party Docker guide for v1.19.0, read on 22 December 2026. PromptQuorum did not try it.
+- [Photoview Review](/power-local-llm/photoview-review) — a folder-based self-hosted gallery with face recognition inside the server.
+- [LibrePhotos Review](/power-local-llm/librephotos-review) — an MIT-licensed self-hosted photo manager whose AI models run on your own computer or server.
+- [Ente Photos Review](/power-local-llm/ente-photos-review) — end-to-end encrypted photo storage with on-device machine learning.
+- Home-Gallery ist eine kostenlose, MIT-lizenzierte Web-Galerie, die Sie selbst hosten, um große Sammlungen von Fotos und Videos zu durchsuchen, zu taggen und zu finden. Die KI-Funktionen (Suche nach ähnlichen Bildern, Objekterkennung und Gesichtserkennung) übernimmt ein API-Server, und laut README is
+- **Home-Gallery (neuester Tag v1.22.0, gebaut am 7. November 2026) ist eine kostenlose, MIT-lizenzierte Web-Galerie zum Selbsthosten für große Foto- und Videoordner, mit Tags und KI-gestützter Bildsuche.** Sie läuft als im Terminal gestartete Binärdatei oder als Docker-Image, nicht über einen Install
+- Pflege: Der neueste Tag ist v1.22.0, gebaut am 7. November 2026, und der letzte Push ins Repository erfolgte am selben Tag, daher gilt keine Warnung vor einem eingeschlafenen Projekt. Der Changelog datiert v1.19.0 bis v1.22.0 auf den 5. Januar 2025, 14. August 2025, 1. März 2026 und 7. November 2026
+- Diese Rezension beruht auf Website, README, Dokumentation, FAQ, Changelog, API-Server-README und Tags des Projekts, gelesen am 22. Dezember 2026. PromptQuorum hat Home-Gallery nicht installiert, daher wurden Geschwindigkeit, Suchqualität und Genauigkeit der Gesichtserkennung nicht bewertet.
+- Betrachtete Version: v1.22.0, im Download-Index, im Changelog und im Git-Tag auf den 7. November 2026 datiert; das Repository hat keine GitHub Releases. Die Binärdateien sind x64-Builds, das Docker-Image unterstützt amd64 und arm64. Die Installation erfordert ein Terminal. Laut Binär-Installationsan
+- **Dateien und Quellen.** Laut FAQ werden RAW-Bilder über eine JPG-Sidecar-Datei oder die in der Datei eingebettete Vorschau (mit exiftool gelesen) verarbeitet. Das README nennt außerdem Videotranskodierung, XMP-Sidecar-Export, einen statischen Galerie-Export, schreibgeschützte und Offline-Quellen so
+- **Ressourcen-Einstellungen.** Laut Konfigurationsseite ist database.maxMemory standardmäßig 2048 MB, ab 50.000 Bildern werden 4096 MB empfohlen. Die FAQ nennt als Faustregel etwa 20 % der Originalgröße für den Speicherordner mit den Vorschauen und sagt, der erste Import könne bei Bildern Stunden bis
+- **Standardmäßig nutzen die Suche nach ähnlichen Bildern, die Objekterkennung und die Gesichtserkennung die öffentliche API des Projekts unter api.home-gallery.org, und laut README werden alle Vorschaubilder dorthin gesendet; die FAQ spricht von allen Vorschaubildern in niedriger Auflösung.** Beide D
+- Der API-Server lässt sich stattdessen lokal betreiben, als Docker-Image xemle/home-gallery-api-server, und die Galerie-Konfiguration kann darauf verweisen oder jede KI-Funktion abschalten. Damit ist Home-Gallery ab Werk hybrid und erst lokal, wenn Sie den API-Server selbst hosten. Laut README des AP
+- Zugriff: Laut FAQ liefert die Galerie die Bilder standardmäßig ohne Benutzerauthentifizierung aus, und die einzige eingebaute Authentifizierung ist HTTP Basic Auth, die die FAQ ohne HTTPS als unsicher bezeichnet. Die Konfigurationsseite nennt als Standard-Listen-Adresse 0.0.0.0 auf Port 3000; solang
+- **KI-Qualität und Geschwindigkeit.** Das README des API-Servers nennt die Modelle (MobileNet v1, Coco SSD und face-api.js), doch Suchrelevanz, Genauigkeit der Gesichtserkennung und Geschwindigkeit wurden nicht getestet.
+- **Hardware-Anforderungen.** Die Dokumentation nennt keinen Mindest-RAM und keine Mindest-CPU für die Galerie. Sie nennt eine Einstellung für den Datenbankspeicher (Standard 2048 MB), und laut README des API-Servers braucht dessen schnellstes Backend, node, eine CPU mit AVX-Befehlen; wasm (Standard) 
+- **Rein lokaler Betrieb.** Der Betrieb mit selbst gehostetem API-Server ohne Internetverbindung wurde nicht getestet.
+- **Apple Silicon.** Für macOS sind nur x64-Builds aufgeführt, und die Dokumentation nennt Linux/Debian als am besten getestete Plattform, Mac und Windows seien kaum getestet. Ob es auf aktuellen Macs gut läuft, ist nicht angegeben.
+- **Release-Rhythmus und Support.** Der Changelog datiert die Releases auf den 5. Januar 2025, 14. August 2025, 1. März 2026 und 7. November 2026, und das README nennt es ein privates Freizeitprojekt ohne jede Gewährleistung. Reaktionszeiten bei Issues wurden nicht bewertet.
+- **Backups und Handy-Sync.** Laut FAQ bietet Home-Gallery keine Dateisynchronisation von Mobilgeräten und kein Backup Ihrer Bilder. Die Wiederherstellung aus den dort genannten Sicherungsdateien (events.db sowie Konfigurations- und Speicherordner) wurde nicht getestet.
+- **Installationsschritte.** Die Schritte stammen aus der Dokumentation; PromptQuorum hat sie nicht ausgeführt.
+- NAS-Hersteller liefern eigene Foto-Apps. Auf der Seite zu Synology Photos, gelesen am 22. Dezember 2026, steht, dass die App auf einem Synology-NAS läuft, keine Premium-Stufe hat, automatische Alben aus Gesichts- und Objekterkennung, Geodaten und Tags erstellt und RAW unterstützt: [Synology Photos](
+- [Photoview](/de/power-local-llm/photoview-review)
+- Ordnerbasierte Galerie; laut Rezension läuft die Gesichtserkennung im Serverprozess, während Home-Gallery diesen Schritt an einen API-Server abgibt
+- Aktuellen Preis, Lizenz und Plattform finden Sie auf der jeweiligen App-Seite. Die Angaben zu Synology stammen von deren Seite, gelesen am 22. Dezember 2026.
+- Wie halte ich die KI-Schritte auf meinem eigenen Rechner?
+- Starten Sie das Docker-Image xemle/home-gallery-api-server (amd64 und arm64) und tragen Sie in gallery.config.yml bei extractor.apiServer.url dessen Adresse ein; die Dokumentation zeigt Port 3001 als Beispiel. Mit extractor.apiServer.disable lassen sich Funktionen auch abschalten (möglich sind simil
+- Gibt es standardmäßig einen Login?
+- Nein. Laut FAQ liefert die Galerie die Bilder standardmäßig ohne Benutzerauthentifizierung aus. Die eingebaute Option ist HTTP Basic Auth, die die FAQ ohne HTTPS als unsicher bezeichnet; ihre Warnung gilt also, wenn die Galerie über Ihr Heimnetz hinaus erreichbar ist. PromptQuorum hat die Authentifi
+- Kann ich Home-Gallery auf dem Handy nutzen?
+- Das README nennt das Ansehen der eigenen Medien auf dem Handy als Ziel, und die Website führt eine PWA auf. Eine native Handy-App wurde nicht gefunden. Laut FAQ gibt es keine Dateisynchronisation von Mobilgeräten; dafür empfiehlt sie SyncThing.
+- Unterstützt es mehrere Benutzer?
+- Das README zielt auf einen Benutzer, während die Konfigurationsseite Benutzer, Zugriffsregeln und Filter pro Benutzer beschreibt. PromptQuorum hat keine Mehrbenutzer-Einrichtung getestet.
+- Wie lange dauert der erste Import und wie viel Platz braucht er?
+- Laut FAQ kann der erste Import bei Bildern Stunden bis Tage und bei Videos Tage bis Wochen dauern, und der Speicherordner mit den Vorschauen braucht als Faustregel etwa 20 % der Originalgröße. Die Konfigurationsseite nennt für database.maxMemory standardmäßig 2048 MB und empfiehlt ab 50.000 Bildern 
+- Wie aktualisiere ich, und was sichere ich?
+- Laut Binär-Installationsanleitung stoppen Sie den Server, ersetzen die Binärdatei und führen den Import-Befehl aus, bevor Sie neu starten. Die FAQ sagt, sichern Sie events.db (Ihre manuellen Tag-Ereignisse) zusammen mit Konfigurations- und Speicherordner; alles andere lasse sich neu erzeugen. Für di
+- Home-Gallery ist ein kostenloser, MIT-lizenzierter Weg, ein großes Foto- und Videoarchiv vom eigenen Server auszuliefern, mit Tags und KI-gestützter Suche. Dagegen erfordert die Einrichtung ein Terminal, die KI-Funktionen senden Vorschaubilder an die öffentliche API des Projekts, sofern Sie den API-
+- [Home-Gallery-Website](https://home-gallery.org/) — Überblick, Plattformen und Links zur Dokumentation, gelesen am 22. Dezember 2026.
+- [Home-Gallery-README](https://github.com/xemle/home-gallery/blob/master/README.md) — Motivation, Schnellstart, Grenzen sowie die Abschnitte zu externen Diensten und Datenschutz, gelesen am 22. Dezember 2026.
+- [Home-Gallery-FAQ](https://home-gallery.org/docs/faq/index.html) — Authentifizierung, Backups, öffentliche API, Speicher und Abschalten der KI-Funktionen, gelesen am 22. Dezember 2026.
+- [Dokumentation des API-Servers](https://home-gallery.org/docs/api-server/index.html) — öffentliche API und lokale Docker-Einrichtung, gelesen am 22. Dezember 2026.
+- [README des API-Servers](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — Modelle und Backends, gelesen am 22. Dezember 2026.
+- [Konfigurationsdokumentation](https://home-gallery.org/docs/configuration/index.html) — Server-, Authentifizierungs-, Extraktor- und Datenbank-Einstellungen, gelesen am 22. Dezember 2026.
+- [Binär-Installationsanleitung](https://home-gallery.org/docs/install/binary.html) — Plattformen, erster Start und Upgrade-Hinweise, gelesen am 22. Dezember 2026.
+- [Docker-Compose-Installationsanleitung](https://home-gallery.org/docs/install/docker-compose.html) — Galerie und API-Server nebeneinander, gelesen am 22. Dezember 2026.
+- [Changelog](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — Release-Daten und Änderungen von v1.19.0 bis v1.22.0, gelesen am 22. Dezember 2026.
+- [Home-Gallery auf GitHub](https://github.com/xemle/home-gallery/tags) — Tags, Lizenz und Commit-Aktivität, gelesen am 22. Dezember 2026.
+- [Synology Photos](https://www.synology.com/de-de/dsm/feature/photos) — die Foto-App des NAS-Herstellers, laut Synology-Seite, gelesen am 22. Dezember 2026.
+- [Home-Gallery auf einem Synology-NAS (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — eine Docker-Anleitung eines Dritten, für v1.19.0 geschrieben, von PromptQuorum nicht getestet, gelesen am 22. Dezember 2026.
+- [Photoview-Rezension](/de/power-local-llm/photoview-review) — eine ordnerbasierte, selbst gehostete Galerie mit Gesichtserkennung im Server.
+- [LibrePhotos-Rezension](/de/power-local-llm/librephotos-review) — ein MIT-lizenzierter, selbst gehosteter Fotomanager, dessen KI-Modelle auf Ihrem eigenen Rechner oder Server laufen.
+- [Ente-Photos-Rezension](/de/power-local-llm/ente-photos-review) — Ende-zu-Ende-verschlüsselte Fotospeicherung mit maschinellem Lernen auf dem Gerät.
+- Home-Gallery es una galería web gratuita con licencia MIT que alojas tú mismo para explorar, etiquetar y buscar grandes colecciones de fotos y vídeos. Sus funciones de IA (búsqueda de imágenes similares, detección de objetos y reconocimiento facial) las realiza un servidor de API, y según el README,
+- **Home-Gallery (última etiqueta v1.22.0, compilada el 7 de noviembre de 2026) es una galería web gratuita con licencia MIT que se aloja uno mismo para carpetas grandes de fotos y vídeos, con etiquetas y descubrimiento de imágenes con IA.** Se ejecuta con un binario iniciado desde la terminal o una i
+- Mantenimiento: la última etiqueta es v1.22.0, compilada el 7 de noviembre de 2026, y el último push al repositorio fue el mismo día, por lo que no se aplica ningún aviso de proyecto abandonado. El registro de cambios fecha v1.19.0 a v1.22.0 el 5 de enero de 2025, el 14 de agosto de 2025, el 1 de mar
+- Este análisis se basa en el sitio web, el README, la documentación, las preguntas frecuentes, el registro de cambios, el README del servidor de API y las etiquetas del proyecto, leídos el 22 de diciembre de 2026. PromptQuorum no ha instalado Home-Gallery, así que no se evalúan la velocidad, la calid
+- Versión analizada: v1.22.0, fechada el 7 de noviembre de 2026 en el índice de descargas, en el registro de cambios y en la etiqueta de git; el repositorio no tiene GitHub Releases. Los binarios son compilaciones x64 y la imagen de Docker admite amd64 y arm64. La instalación requiere una terminal. Se
+- **Archivos y fuentes.** Según las preguntas frecuentes, las imágenes RAW se gestionan con un archivo JPG auxiliar o con la vista previa incrustada en el archivo (leída con exiftool). El README también menciona la transcodificación de vídeo, la exportación de archivos XMP auxiliares, una exportación 
+- **Ajustes de recursos.** Según la página de configuración, database.maxMemory es de 2048 MB por defecto y se recomiendan 4096 MB a partir de 50.000 imágenes. Las preguntas frecuentes dan como regla general un 20 % del tamaño original para la carpeta de almacenamiento con las vistas previas, y dicen 
+- **Por defecto, la búsqueda de imágenes similares, la detección de objetos y el reconocimiento facial usan la API pública del proyecto en api.home-gallery.org, y según el README todas las imágenes de vista previa se envían allí; las preguntas frecuentes hablan de todas las vistas previas de baja reso
+- El servidor de API puede ejecutarse en local como imagen de Docker xemle/home-gallery-api-server, y la configuración de la galería puede apuntar a él o desactivar cada función de IA. Por eso Home-Gallery es híbrido de fábrica y solo es local cuando alojas tú el servidor de API. Según el README del s
+- Acceso: según las preguntas frecuentes, la galería sirve las imágenes por defecto sin autenticación de usuarios, y la única autenticación integrada es HTTP Basic Auth, que las preguntas frecuentes califican de insegura sin HTTPS. La página de configuración documenta como dirección de escucha por def
+- **Calidad de la IA y velocidad.** El README del servidor de API nombra los modelos (MobileNet v1, Coco SSD y face-api.js), pero no se probaron la relevancia de la búsqueda, la precisión del reconocimiento facial ni la velocidad.
+- **Requisitos de hardware.** La documentación no indica una RAM ni una CPU mínimas para la galería. Sí da un ajuste de memoria de la base de datos (2048 MB por defecto), y según el README del servidor de API su backend más rápido, node, necesita una CPU con instrucciones AVX; wasm (por defecto) y cpu
+- **Funcionamiento totalmente local.** No se probó el uso con un servidor de API propio y sin conexión a internet.
+- **Apple Silicon.** Para macOS solo se listan compilaciones x64, y la documentación dice que la plataforma más probada es Linux/Debian y que Mac y Windows apenas se han probado. No se indica si funciona bien en Mac recientes.
+- **Ritmo de versiones y soporte.** El registro de cambios fecha las versiones el 5 de enero de 2025, el 14 de agosto de 2025, el 1 de marzo de 2026 y el 7 de noviembre de 2026, y el README lo describe como un proyecto privado de tiempo libre sin ninguna garantía. No se evaluaron los tiempos de respue
+- **Copias de seguridad y sincronización móvil.** Según las preguntas frecuentes, Home-Gallery no ofrece sincronización de archivos desde dispositivos móviles ni copia de seguridad de tus imágenes. No se probó restaurar desde los archivos de copia que menciona (events.db más las carpetas de configurac
+- **Pasos de instalación.** Los pasos proceden de la documentación; PromptQuorum no los ejecutó.
+- Los fabricantes de NAS incluyen sus propias apps de fotos. La página de Synology Photos, leída el 22 de diciembre de 2026, dice que la app funciona en un NAS Synology, no tiene nivel premium, crea álbumes automáticos a partir del reconocimiento de rostros y objetos, la geolocalización y las etiqueta
+- [Photoview](/es/power-local-llm/photoview-review)
+- Servidor (Docker), navegador
+- Galería basada en carpetas; según su análisis, el reconocimiento facial se ejecuta dentro del proceso del servidor, mientras que Home-Gallery delega ese paso en un servidor de API
+- Consulta el precio, la licencia y la plataforma actuales en la página de cada app. Lo que se dice de Synology procede de su página, leída el 22 de diciembre de 2026.
+- ¿Cómo mantengo los pasos de IA en mi propio equipo?
+- Ejecuta la imagen de Docker xemle/home-gallery-api-server (amd64 y arm64) e indica su dirección en extractor.apiServer.url de gallery.config.yml; la documentación muestra el puerto 3001 como ejemplo. También puedes desactivar funciones con extractor.apiServer.disable, que admite similarDetection, ob
+- ¿Hay un inicio de sesión por defecto?
+- No. Según las preguntas frecuentes, la galería sirve las imágenes por defecto sin autenticación de usuarios. La opción integrada es HTTP Basic Auth, que las preguntas frecuentes califican de insegura sin HTTPS; su advertencia se aplica si la galería es accesible fuera de tu red doméstica. PromptQuor
+- ¿Puedo usar Home-Gallery en el móvil?
+- El README menciona ver tus propios medios en el móvil como objetivo, y el sitio web indica una PWA. No se encontró ninguna app móvil nativa. Según las preguntas frecuentes, no hay sincronización de archivos desde dispositivos móviles; para eso recomiendan SyncThing.
+- El README apunta a un solo usuario, mientras que la página de configuración describe usuarios, reglas de acceso y filtros por usuario. PromptQuorum no probó una configuración multiusuario.
+- ¿Cuánto tarda la primera importación y cuánto espacio necesita?
+- Según las preguntas frecuentes, la primera importación puede tardar de horas a días con imágenes y de días a semanas con vídeos, y la carpeta de almacenamiento con las vistas previas necesita, como regla general, un 20 % del tamaño original. La página de configuración indica database.maxMemory en 20
+- ¿Cómo se actualiza y qué se respalda?
+- Según la guía de instalación del binario, detén el servidor, sustituye el binario y ejecuta el comando de importación antes de reiniciar. Las preguntas frecuentes indican respaldar events.db (tus eventos de etiquetas manuales) junto con las carpetas de configuración y almacenamiento; todo lo demás s
+- Home-Gallery es una forma gratuita y con licencia MIT de servir un gran archivo de fotos y vídeos desde tu propio servidor, con etiquetas y descubrimiento con IA. En contra, la instalación requiere una terminal, las funciones de IA envían imágenes de vista previa a la API pública del proyecto salvo 
+- [Sitio web de Home-Gallery](https://home-gallery.org/) — resumen, plataformas y enlaces a la documentación, leído el 22 de diciembre de 2026.
+- [README de Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — motivación, inicio rápido, límites y las secciones de servicios externos y privacidad, leído el 22 de diciembre de 2026.
+- [Preguntas frecuentes de Home-Gallery](https://home-gallery.org/docs/faq/index.html) — autenticación, copias de seguridad, API pública, almacenamiento y desactivación de la IA, leído el 22 de diciembre de 2026.
+- [Documentación del servidor de API](https://home-gallery.org/docs/api-server/index.html) — la API pública y la configuración local con Docker, leído el 22 de diciembre de 2026.
+- [README del servidor de API](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — modelos y backends, leído el 22 de diciembre de 2026.
+- [Documentación de configuración](https://home-gallery.org/docs/configuration/index.html) — ajustes del servidor, la autenticación, el extractor y la base de datos, leído el 22 de diciembre de 2026.
+- [Guía de instalación del binario](https://home-gallery.org/docs/install/binary.html) — plataformas, primer arranque y notas de actualización, leído el 22 de diciembre de 2026.
+- [Guía de instalación con Docker Compose](https://home-gallery.org/docs/install/docker-compose.html) — galería y servidor de API juntos, leído el 22 de diciembre de 2026.
+- [Registro de cambios](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — fechas y cambios de v1.19.0 a v1.22.0, leído el 22 de diciembre de 2026.
+- [Home-Gallery en GitHub](https://github.com/xemle/home-gallery/tags) — etiquetas, licencia y actividad de commits, leído el 22 de diciembre de 2026.
+- [Synology Photos](https://www.synology.com/es-es/dsm/feature/photos) — la app de fotos del fabricante de NAS, según la página de Synology, leído el 22 de diciembre de 2026.
+- [Home-Gallery en un NAS Synology (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — una guía de Docker de terceros, escrita para v1.19.0, no probada por PromptQuorum, leída el 22 de diciembre de 2026.
+- [Análisis de Photoview](/es/power-local-llm/photoview-review) — una galería autoalojada basada en carpetas, con reconocimiento facial dentro del servidor.
+- [Análisis de LibrePhotos](/es/power-local-llm/librephotos-review) — un gestor de fotos autoalojado con licencia MIT cuyos modelos de IA se ejecutan en tu propio equipo o servidor.
+- [Análisis de Ente Photos](/es/power-local-llm/ente-photos-review) — almacenamiento de fotos con cifrado de extremo a extremo y aprendizaje automático en el dispositivo.
+- Home-Gallery est une galerie web gratuite sous licence MIT que vous hébergez vous-même pour parcourir, étiqueter et rechercher de grandes collections de photos et de vidéos. Ses fonctions d’IA (recherche d’images similaires, détection d’objets et reconnaissance faciale) sont assurées par un serveur 
+- **Home-Gallery (dernier tag v1.22.0, compilé le 7 novembre 2026) est une galerie web gratuite sous licence MIT, à héberger soi-même, pour de gros dossiers de photos et de vidéos, avec étiquettes et découverte d’images par IA.** Elle fonctionne avec un binaire lancé depuis un terminal ou une image Do
+- Maintenance : le dernier tag est v1.22.0, compilé le 7 novembre 2026, et le dernier push sur le dépôt date du même jour, donc aucun avertissement de projet à l’abandon ne s’applique. Le journal des modifications date v1.19.0 à v1.22.0 du 5 janvier 2025, du 14 août 2025, du 1er mars 2026 et du 7 nove
+- Ce test s’appuie sur le site web, le README, la documentation, la FAQ, le journal des modifications, le README du serveur d’API et les tags du projet, lus le 22 décembre 2026. PromptQuorum n’a pas installé Home-Gallery : la vitesse, la qualité de la recherche et la précision de la reconnaissance fac
+- Version examinée : v1.22.0, datée du 7 novembre 2026 dans l’index de téléchargement, le journal des modifications et le tag git ; le dépôt n’a pas de GitHub Releases. Les binaires sont des builds x64, et l’image Docker prend en charge amd64 et arm64. L’installation nécessite un terminal. D’après le 
+- **Fichiers et sources.** D’après la FAQ, les images RAW sont gérées via un fichier JPG annexe ou l’aperçu intégré au fichier (lu avec exiftool). Le README mentionne aussi le transcodage vidéo, l’export de fichiers annexes XMP, un export de galerie statique, des sources en lecture seule et hors ligne
+- **Paramètres de ressources.** D’après la page de configuration, database.maxMemory vaut 2048 Mo par défaut, et 4096 Mo sont recommandés au-delà de 50 000 images. La FAQ donne comme règle empirique environ 20 % de la taille d’origine pour le dossier de stockage contenant les aperçus, et indique que l
+- **Par défaut, la recherche d’images similaires, la détection d’objets et la reconnaissance faciale utilisent l’API publique du projet à l’adresse api.home-gallery.org, et d’après le README, tous les aperçus y sont envoyés ; la FAQ parle de tous les aperçus en basse résolution.** Les deux documents a
+- Le serveur d’API peut à la place s’exécuter en local, sous la forme de l’image Docker xemle/home-gallery-api-server, et la configuration de la galerie peut le désigner ou désactiver chaque fonction d’IA. Home-Gallery est donc hybride dès l’installation et ne devient local que si vous hébergez le ser
+- Accès : d’après la FAQ, la galerie sert les images par défaut sans aucune authentification d’utilisateur, et la seule authentification intégrée est HTTP Basic Auth, que la FAQ juge peu sûre sans HTTPS. La page de configuration documente comme adresse d’écoute par défaut 0.0.0.0 sur le port 3000 ; sa
+- **Qualité de l’IA et vitesse.** Le README du serveur d’API nomme les modèles (MobileNet v1, Coco SSD et face-api.js), mais la pertinence de la recherche, la précision de la reconnaissance faciale et la vitesse n’ont pas été testées.
+- **Besoins matériels.** La documentation n’indique ni RAM ni CPU minimum pour la galerie. Elle donne un réglage de mémoire pour la base de données (2048 Mo par défaut), et d’après le README du serveur d’API, son backend le plus rapide, node, exige un CPU avec instructions AVX ; wasm (par défaut) et c
+- **Fonctionnement entièrement local.** L’utilisation avec un serveur d’API auto-hébergé et sans connexion internet n’a pas été testée.
+- **Apple Silicon.** Seuls des builds x64 sont listés pour macOS, et la documentation indique que la plateforme la plus testée est Linux/Debian, Mac et Windows étant à peine testés. Elle ne dit pas si l’application tourne bien sur les Mac récents.
+- **Rythme des versions et support.** Le journal des modifications date les versions du 5 janvier 2025, du 14 août 2025, du 1er mars 2026 et du 7 novembre 2026, et le README décrit un projet privé mené sur le temps libre, sans aucune garantie. Les délais de réponse sur les issues n’ont pas été évalués
+- **Sauvegardes et synchronisation mobile.** D’après la FAQ, Home-Gallery n’offre ni synchronisation de fichiers depuis les appareils mobiles ni sauvegarde de vos images. La restauration à partir des fichiers de sauvegarde qu’elle cite (events.db plus les dossiers de configuration et de stockage) n’a 
+- **Étapes d’installation.** Les étapes proviennent de la documentation ; PromptQuorum ne les a pas exécutées.
+- Les fabricants de NAS proposent leurs propres applications photo. La page de Synology Photos, lue le 22 décembre 2026, indique que l’application fonctionne sur un NAS Synology, n’a pas d’offre premium, crée des albums automatiques à partir de la reconnaissance des visages et des objets, de la géoloc
+- [Photoview](/fr/power-local-llm/photoview-review)
+- Serveur (Docker), navigateur
+- Galerie basée sur des dossiers ; d’après son test, la reconnaissance faciale s’exécute dans le processus du serveur, alors que Home-Gallery confie cette étape à un serveur d’API
+- Consultez la page de chaque application pour son prix, sa licence et sa plateforme actuels. Les indications sur Synology proviennent de sa page, lue le 22 décembre 2026.
+- Comment garder les étapes d’IA sur ma propre machine ?
+- Lancez l’image Docker xemle/home-gallery-api-server (amd64 et arm64) et indiquez son adresse dans extractor.apiServer.url de gallery.config.yml ; la documentation donne le port 3001 en exemple. Vous pouvez aussi désactiver des fonctions avec extractor.apiServer.disable, qui accepte similarDetection,
+- Y a-t-il une connexion par défaut ?
+- Non. D’après la FAQ, la galerie sert les images par défaut sans aucune authentification d’utilisateur. L’option intégrée est HTTP Basic Auth, que la FAQ juge peu sûre sans HTTPS ; son avertissement s’applique donc si la galerie est accessible au-delà de votre réseau domestique. PromptQuorum n’a pas 
+- Puis-je utiliser Home-Gallery sur mon téléphone ?
+- Le README cite la consultation de ses propres médias sur un téléphone comme objectif, et le site indique une PWA. Aucune application mobile native n’a été trouvée. D’après la FAQ, il n’y a pas de synchronisation de fichiers depuis les appareils mobiles ; elle recommande SyncThing pour cela.
+- Prend-elle en charge plusieurs utilisateurs ?
+- Le README vise un seul utilisateur, tandis que la page de configuration décrit des utilisateurs, des règles d’accès et des filtres par utilisateur. PromptQuorum n’a pas testé de configuration multi-utilisateur.
+- Combien de temps dure la première importation et quelle place faut-il ?
+- D’après la FAQ, la première importation peut prendre de quelques heures à quelques jours pour les images et de quelques jours à quelques semaines pour les vidéos, et le dossier de stockage avec les aperçus demande, en règle empirique, environ 20 % de la taille d’origine. La page de configuration ind
+- Comment mettre à jour, et que sauvegarder ?
+- D’après le guide d’installation du binaire, arrêtez le serveur, remplacez le binaire et lancez la commande d’importation avant de redémarrer. La FAQ indique de sauvegarder events.db (vos événements d’étiquetage manuels) avec les dossiers de configuration et de stockage ; tout le reste peut être recr
+- Home-Gallery est un moyen gratuit, sous licence MIT, de servir une grande archive de photos et de vidéos depuis votre propre serveur, avec étiquettes et découverte par IA. En revanche, l’installation demande un terminal, les fonctions d’IA envoient des aperçus à l’API publique du projet sauf si vous
+- [Site web de Home-Gallery](https://home-gallery.org/) — aperçu, plateformes et liens vers la documentation, lu le 22 décembre 2026.
+- [README de Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — motivation, démarrage rapide, limites, et sections sur les services externes et la confidentialité, lu le 22 décembre 2026.
+- [FAQ de Home-Gallery](https://home-gallery.org/docs/faq/index.html) — authentification, sauvegardes, API publique, stockage et désactivation de l’IA, lu le 22 décembre 2026.
+- [Documentation du serveur d’API](https://home-gallery.org/docs/api-server/index.html) — l’API publique et la mise en place locale avec Docker, lu le 22 décembre 2026.
+- [README du serveur d’API](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — modèles et backends, lu le 22 décembre 2026.
+- [Documentation de configuration](https://home-gallery.org/docs/configuration/index.html) — réglages du serveur, de l’authentification, de l’extracteur et de la base de données, lu le 22 décembre 2026.
+- [Guide d’installation du binaire](https://home-gallery.org/docs/install/binary.html) — plateformes, premier démarrage et notes de mise à jour, lu le 22 décembre 2026.
+- [Guide d’installation avec Docker Compose](https://home-gallery.org/docs/install/docker-compose.html) — galerie et serveur d’API côte à côte, lu le 22 décembre 2026.
+- [Journal des modifications](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — dates et changements de v1.19.0 à v1.22.0, lu le 22 décembre 2026.
+- [Home-Gallery sur GitHub](https://github.com/xemle/home-gallery/tags) — tags, licence et activité des commits, lu le 22 décembre 2026.
+- [Synology Photos](https://www.synology.com/fr-fr/dsm/feature/photos) — l’application photo du fabricant de NAS, d’après la page de Synology, lue le 22 décembre 2026.
+- [Home-Gallery sur un NAS Synology (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — un guide Docker tiers, écrit pour la v1.19.0, non testé par PromptQuorum, lu le 22 décembre 2026.
+- [Test de Photoview](/fr/power-local-llm/photoview-review) — une galerie auto-hébergée basée sur des dossiers, avec reconnaissance faciale dans le serveur.
+- [Test de LibrePhotos](/fr/power-local-llm/librephotos-review) — un gestionnaire de photos auto-hébergé sous licence MIT, dont les modèles d’IA s’exécutent sur votre propre ordinateur ou serveur.
+- [Test d’Ente Photos](/fr/power-local-llm/ente-photos-review) — un stockage de photos chiffré de bout en bout avec apprentissage automatique sur l’appareil.
+- Home-Galleryは、大量の写真や動画を閲覧・タグ付け・検索するために自分でホストする、無料のMITライセンスのWebギャラリーです。AI機能（類似画像検索、物体検出、顔認識）はAPIサーバーが処理し、READMEによるとデフォルトではプロジェクトの公開APIを使います。このレビューは、2026年12月22日に読み取ったプロジェクトのWebサイト、README、ドキュメント、FAQ、変更履歴、タグに基づいています。
+- **Home-Gallery（最新タグv1.22.0、2026年11月7日ビルド）は、大きな写真・動画フォルダーを自分でホストして使う、無料のMITライセンスのWebギャラリーで、タグ付けとAIによる画像探索を備えています。** インストーラーではなく、ターミナルから起動するバイナリまたはDockerイメージで動きます。
+- メンテナンス：最新タグはv1.22.0で、2026年11月7日にビルドされ、リポジトリへの最後のプッシュも同じ日なので、放置プロジェクトの警告は当てはまりません。変更履歴ではv1.19.0〜v1.22.0が2025年1月5日、2025年8月14日、2026年3月1日、2026年11月7日の日付です。リポジトリにGitHub Releasesはありません。
+- このレビューは、2026年12月22日に読み取ったプロジェクトのWebサイト、README、ドキュメント、FAQ、変更履歴、APIサーバーのREADME、タグに基づいています。PromptQuorumはHome-Galleryをインストールしていないため、速度、検索品質、顔認識の精度は評価していません。
+- 対象バージョン：v1.22.0。ダウンロード索引、変更履歴、gitタグのいずれでも2026年11月7日の日付です。リポジトリにGitHub Releasesはありません。バイナリはx64ビルドで、Dockerイメージはamd64とarm64に対応します。インストールにはターミナルが必要です。バイナリのインストールガイドによると、初回起動は遅く、macOSやWindowsのセキュリティソフトがアプリをブロックし、許可が必要になることがあります。SynologyのNASでDockerを使って動かす第三者のガイドがあります（そのページによるとv1.19.0向けに書かれたもの）。PromptQuoru
+- **ファイルとソース。** FAQによると、RAW画像はJPGのサイドカーファイル、またはファイルに埋め込まれたプレビュー（exiftoolで読み取り）で扱われます。READMEには、動画のトランスコード、XMPサイドカーの書き出し、静的ギャラリーの書き出し、読み取り専用・オフラインのソース、内容による重複検出も挙げられています。
+- **リソース設定。** 設定ページによると、database.maxMemoryの既定値は2048 MBで、5万枚を超える場合は4096 MBが推奨されています。FAQは、プレビューを含む保存フォルダーの目安として元のサイズの約20%を挙げ、初回インポートは画像で数時間から数日、動画で数日から数週間かかることがあると述べています。
+- **デフォルトでは、類似画像検索、物体検出、顔認識はapi.home-gallery.orgにあるプロジェクトの公開APIを使い、READMEによるとすべてのプレビュー画像がそこへ送信されます。FAQでは、低解像度のプレビュー画像すべて、と表現されています。** どちらの文書も、画像やプライバシーに関わるデータは保持されないと付け加えていますが、これはプロジェクト自身の説明であり、PromptQuorumは確認できません。READMEは、この公開APIがRaspberry Piのような低性能デバイスに対応するとも述べています。
+- APIサーバーはDockerイメージxemle/home-gallery-api-serverとしてローカルで動かすこともでき、ギャラリーの設定でそのサーバーを指定したり、各AI機能をオフにしたりできます。そのためHome-Galleryは初期状態ではハイブリッドで、APIサーバーを自分でホストして初めてローカルになります。APIサーバーのREADMEによると、モデルは類似度にMobileNet v1、物体検出にCoco SSD、顔検出にface-api.jsで、いずれもTensorFlow.js上で動きます。顔検出の出力例には、顔の枠と、年齢・性別・表情のスコアが含まれています。Home-G
+- アクセス：FAQによると、ギャラリーはデフォルトではユーザー認証なしで画像を配信し、組み込みの認証はHTTP Basic認証のみで、FAQはHTTPSなしでは安全でないとしています。設定ページには、既定のリッスンアドレスが0.0.0.0、ポートが3000と記載されているため、ユーザーやリバースプロキシを設定しない限り、そのポートに到達できるものはギャラリーを開けます（ドキュメントに対するPromptQuorumの解釈）。1.22.0の変更履歴にはプロキシへの信頼が既定でオフのserver.trustProxyオプションの追加が、1.21.0の変更履歴にはsource APIによる任意ファイルア
+- **AIの品質と速度。** APIサーバーのREADMEにはモデル（MobileNet v1、Coco SSD、face-api.js）が記載されていますが、検索の関連性、顔認識の精度、速度はテストしていません。
+- **ハードウェア要件。** ドキュメントには、ギャラリー本体の最小RAMやCPUは記載されていません。データベースのメモリ設定（既定2048 MB）はあり、APIサーバーのREADMEによると最速のバックエンドnodeにはAVX命令対応のCPUが必要で、wasm（既定）とcpuが他のバックエンドです。特定のデバイスで十分な速度が出るかはテストしていません。
+- **完全なローカル運用。** 自分でホストしたAPIサーバーを使い、インターネットなしで動かす場合はテストしていません。
+- **Apple Silicon。** macOS向けにはx64ビルドのみが記載されており、ドキュメントは最もテストされているプラットフォームはLinux/Debianで、MacとWindowsはほとんどテストされていないと述べています。最近のMacでよく動くかは記載がありません。
+- **リリースの頻度とサポート。** 変更履歴の日付は2025年1月5日、2025年8月14日、2026年3月1日、2026年11月7日で、READMEは保証のない個人の余暇プロジェクトとしています。Issueへの応答時間は評価していません。
+- **バックアップとモバイル同期。** FAQによると、Home-Galleryにはモバイル端末からのファイル同期も、写真のバックアップ機能もありません。そこで挙げられているバックアップ対象（events.dbと設定・保存フォルダー）からの復元はテストしていません。
+- **インストール手順。** 手順はドキュメントに基づくもので、PromptQuorumは実行していません。
+- NASメーカーは独自の写真アプリを提供しています。2026年12月22日に読み取ったSynology Photosのページによると、このアプリはSynology NASで動作し、プレミアム版はなく、顔・物体認識、位置情報、タグから自動でアルバムを作り、RAWに対応しています：[Synology Photos](https://www.synology.com/ja-jp/dsm/feature/photos)。
+- [Photoview](/ja/power-local-llm/photoview-review)
+- フォルダーベースのギャラリー。レビューによると顔認識はサーバー内で動作し、Home-Galleryはこの工程をAPIサーバーに任せます
+- 各アプリの最新の価格、ライセンス、対応プラットフォームは、それぞれのページでご確認ください。Synologyに関する記述は、2026年12月22日に読み取った同社のページによるものです。
+- AI処理を自分のマシンに置くにはどうすればよいですか。
+- Dockerイメージxemle/home-gallery-api-server（amd64とarm64）を実行し、gallery.config.ymlのextractor.apiServer.urlにそのアドレスを設定します。ドキュメントにはポート3001の例があります。extractor.apiServer.disableで機能を無効にすることもでき、similarDetection、objectDetection、faceDetectionを指定できます。FAQによると、この設定は新規インストールで有効です。既存のインストールでは、類似度・物体・顔のマッパーを無効にしてデータベースを再構築
+- いいえ。FAQによると、ギャラリーはデフォルトではユーザー認証なしで画像を配信します。組み込みの選択肢はHTTP Basic認証で、FAQはHTTPSなしでは安全でないとしているため、ギャラリーが自宅ネットワークの外から到達できる場合はその警告が当てはまります。PromptQuorumは認証設定をテストしていません。
+- スマートフォンでHome-Galleryを使えますか。
+- READMEは、スマートフォンで自分のメディアを見ることを目標に挙げ、WebサイトにはPWAと記載されています。ネイティブのスマートフォンアプリは見つかりませんでした。FAQによると、モバイル端末からのファイル同期はなく、その用途にはSyncThingを勧めています。
+- READMEは1人のユーザーを想定していますが、設定ページにはユーザー、アクセスルール、ユーザーごとのフィルターが説明されています。PromptQuorumは複数ユーザーの構成をテストしていません。
+- 初回インポートにはどのくらい時間がかかり、どのくらいの容量が必要ですか。
+- FAQによると、初回インポートは画像で数時間から数日、動画で数日から数週間かかることがあり、プレビューを含む保存フォルダーには目安として元のメディアの約20%の容量が必要です。設定ページはdatabase.maxMemoryの既定を2048 MBとし、5万枚を超える場合は4096 MBを推奨しています。これらの数値はドキュメントに基づくもので、PromptQuorumは測定していません。
+- バイナリのインストールガイドによると、サーバーを止め、バイナリを置き換え、再起動の前にインポートコマンドを実行します。FAQは、events.db（手動のタグイベント）を設定フォルダーと保存フォルダーとともにバックアップするよう述べており、それ以外は再作成できるとしています。写真そのものにはBorgBackupやResticなどのツールを勧めています。
+- Home-Galleryは、大きな写真・動画アーカイブを自分のサーバーから、タグ付けとAI探索つきで配信できる、無料のMITライセンスの方法です。一方で、セットアップにはターミナルが必要で、APIサーバーを自分でホストしない限りAI機能はプレビュー画像をプロジェクトの公開APIに送り、ギャラリーにはデフォルトでログインがなく、AIの品質についてはここでは何も確認できませんでした。リリースは頻繁ではありませんが最近のもので、最新タグv1.22.0は2026年11月7日の日付です。Dockerやコマンドラインになじみのあるセルフホスターに向いています。ダブルクリックで使えるアプリ、スマートフォンの
+- [Home-GalleryのWebサイト](https://home-gallery.org/) — 概要、対応プラットフォーム、ドキュメントへのリンク。2026年12月22日に読み取った。
+- [Home-GalleryのREADME](https://github.com/xemle/home-gallery/blob/master/README.md) — 動機、クイックスタート、制限、外部サービスとプライバシーの節。2026年12月22日に読み取った。
+- [Home-GalleryのFAQ](https://home-gallery.org/docs/faq/index.html) — 認証、バックアップ、公開API、ストレージ、AI機能の無効化。2026年12月22日に読み取った。
+- [APIサーバーのドキュメント](https://home-gallery.org/docs/api-server/index.html) — 公開APIとローカルのDocker構成。2026年12月22日に読み取った。
+- [APIサーバーのREADME](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — モデルとバックエンド。2026年12月22日に読み取った。
+- [設定ドキュメント](https://home-gallery.org/docs/configuration/index.html) — サーバー、認証、抽出器、データベースの設定。2026年12月22日に読み取った。
+- [バイナリのインストールガイド](https://home-gallery.org/docs/install/binary.html) — 対応プラットフォーム、初回起動、アップグレードの注意点。2026年12月22日に読み取った。
+- [Docker Composeのインストールガイド](https://home-gallery.org/docs/install/docker-compose.html) — ギャラリーとAPIサーバーを並べた構成。2026年12月22日に読み取った。
+- [変更履歴](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — v1.19.0からv1.22.0までのリリース日と変更点。2026年12月22日に読み取った。
+- [GitHubのHome-Gallery](https://github.com/xemle/home-gallery/tags) — タグ、ライセンス、コミットの動き。2026年12月22日に読み取った。
+- [Synology Photos](https://www.synology.com/ja-jp/dsm/feature/photos) — NASメーカー自身の写真アプリ。Synologyのページによる。2026年12月22日に読み取った。
+- [SynologyのNASでHome-Gallery（Marius Hosting）](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — 第三者によるDockerガイド。v1.19.0向けで、PromptQuorumは試していない。2026年12月22日に読み取った。
+- [Photoviewレビュー](/ja/power-local-llm/photoview-review) — フォルダーベースのセルフホスト型ギャラリーで、顔認識はサーバー内で動きます。
+- [LibrePhotosレビュー](/ja/power-local-llm/librephotos-review) — MITライセンスのセルフホスト型フォトマネージャーで、AIモデルは自分のコンピューターやサーバーで動きます。
+- [Ente Photosレビュー](/ja/power-local-llm/ente-photos-review) — エンドツーエンド暗号化の写真ストレージで、機械学習は端末上で動きます。
+- O Home-Gallery é uma galeria web gratuita com licença MIT que você hospeda por conta própria para navegar, etiquetar e pesquisar grandes coleções de fotos e vídeos. Seus recursos de IA (busca por imagens semelhantes, detecção de objetos e reconhecimento facial) são feitos por um servidor de API e, s
+- **O Home-Gallery (última tag v1.22.0, compilada em 7 de novembro de 2026) é uma galeria web gratuita com licença MIT, hospedada por você, para pastas grandes de fotos e vídeos, com etiquetas e descoberta de imagens por IA.** Ele roda com um binário iniciado no terminal ou uma imagem Docker, sem inst
+- Manutenção: a tag mais recente é a v1.22.0, compilada em 7 de novembro de 2026, e o último push no repositório foi no mesmo dia, então nenhum aviso de projeto abandonado se aplica. O histórico de alterações data da v1.19.0 à v1.22.0 em 5 de janeiro de 2025, 14 de agosto de 2025, 1º de março de 2026 
+- Esta análise se baseia no site, no README, na documentação, no FAQ, no histórico de alterações, no README do servidor de API e nas tags do projeto, lidos em 22 de dezembro de 2026. A PromptQuorum não instalou o Home-Gallery, então velocidade, qualidade da busca e precisão do reconhecimento facial nã
+- Versão analisada: v1.22.0, datada de 7 de novembro de 2026 no índice de downloads, no histórico de alterações e na tag do git; o repositório não tem GitHub Releases. Os binários são builds x64 e a imagem Docker oferece suporte a amd64 e arm64. A instalação exige um terminal. Segundo o guia de instal
+- **Arquivos e fontes.** Segundo o FAQ, imagens RAW são tratadas por um arquivo JPG auxiliar ou pela prévia incorporada ao arquivo (lida com o exiftool). O README também lista transcodificação de vídeo, exportação de arquivos XMP auxiliares, exportação de galeria estática, fontes somente leitura e off
+- **Configurações de recursos.** Segundo a página de configuração, database.maxMemory tem padrão de 2048 MB, com 4096 MB recomendados acima de 50.000 imagens. O FAQ dá como regra prática cerca de 20% do tamanho original para a pasta de armazenamento com as prévias e diz que a primeira importação pode 
+- **Por padrão, a busca por imagens semelhantes, a detecção de objetos e o reconhecimento facial usam a API pública do projeto em api.home-gallery.org e, segundo o README, todas as imagens de prévia são enviadas para lá; o FAQ fala em todas as prévias em baixa resolução.** Os dois documentos acrescent
+- O servidor de API pode rodar localmente, como a imagem Docker xemle/home-gallery-api-server, e a configuração da galeria pode apontar para ele ou desativar cada recurso de IA. Por isso o Home-Gallery é híbrido de fábrica e só fica local quando você hospeda o servidor de API. Segundo o README do serv
+- Acesso: segundo o FAQ, a galeria serve as imagens por padrão sem autenticação de usuário, e a única autenticação embutida é o HTTP Basic Auth, que o FAQ considera inseguro sem HTTPS. A página de configuração documenta como endereço de escuta padrão 0.0.0.0 na porta 3000; a menos que você configure u
+- **Qualidade da IA e velocidade.** O README do servidor de API cita os modelos (MobileNet v1, Coco SSD e face-api.js), mas relevância da busca, precisão do reconhecimento facial e velocidade não foram testadas.
+- **Requisitos de hardware.** A documentação não dá RAM nem CPU mínimas para a galeria. Ela dá uma configuração de memória do banco de dados (padrão 2048 MB) e, segundo o README do servidor de API, o backend mais rápido, node, exige uma CPU com instruções AVX; wasm (padrão) e cpu são os outros backend
+- **Operação totalmente local.** O uso com um servidor de API próprio e sem conexão com a internet não foi testado.
+- **Apple Silicon.** Para macOS só há builds x64 listados, e a documentação diz que a plataforma mais testada é Linux/Debian, com Mac e Windows quase sem testes. Não se informa se roda bem em Macs recentes.
+- **Ritmo de versões e suporte.** O histórico de alterações data os lançamentos de 5 de janeiro de 2025, 14 de agosto de 2025, 1º de março de 2026 e 7 de novembro de 2026, e o README o descreve como um projeto particular de tempo livre, sem qualquer garantia. Os tempos de resposta nos issues não foram
+- **Backups e sincronização do celular.** Segundo o FAQ, o Home-Gallery não oferece sincronização de arquivos de dispositivos móveis nem backup das suas imagens. Restaurar a partir dos arquivos de backup que ele cita (events.db mais as pastas de configuração e armazenamento) não foi testado.
+- **Etapas de instalação.** As etapas vêm da documentação; a PromptQuorum não as executou.
+- Fabricantes de NAS oferecem seus próprios apps de fotos. A página do Synology Photos, lida em 22 de dezembro de 2026, diz que o app roda em um NAS Synology, não tem nível premium, cria álbuns automáticos a partir do reconhecimento de rostos e objetos, da geolocalização e das etiquetas, e oferece sup
+- [Photoview](/pt/power-local-llm/photoview-review)
+- Servidor (Docker), navegador
+- Galeria baseada em pastas; segundo a análise dele, o reconhecimento facial roda dentro do processo do servidor, enquanto o Home-Gallery delega essa etapa a um servidor de API
+- Consulte a página de cada app para ver o preço, a licença e a plataforma atuais. As declarações sobre a Synology vêm da página dela, lida em 22 de dezembro de 2026.
+- Como mantenho as etapas de IA no meu próprio computador?
+- Execute a imagem Docker xemle/home-gallery-api-server (amd64 e arm64) e informe o endereço dela em extractor.apiServer.url no gallery.config.yml; a documentação mostra a porta 3001 como exemplo. Você também pode desativar recursos com extractor.apiServer.disable, que aceita similarDetection, objectD
+- Não. Segundo o FAQ, a galeria serve as imagens por padrão sem autenticação de usuário. A opção embutida é o HTTP Basic Auth, que o FAQ considera inseguro sem HTTPS; por isso o aviso dele vale se a galeria for acessível além da sua rede doméstica. A PromptQuorum não testou as configurações de autenti
+- Posso usar o Home-Gallery no celular?
+- O README cita ver suas próprias mídias no celular como objetivo, e o site lista um PWA. Nenhum app nativo para celular foi encontrado. Segundo o FAQ, não há sincronização de arquivos de dispositivos móveis; para isso ele recomenda o SyncThing.
+- Ele oferece suporte a vários usuários?
+- O README mira um único usuário, enquanto a página de configuração descreve usuários, regras de acesso e filtros por usuário. A PromptQuorum não testou uma configuração com vários usuários.
+- Quanto tempo leva a primeira importação e quanto espaço ela exige?
+- Segundo o FAQ, a primeira importação pode levar de horas a dias para imagens e de dias a semanas para vídeos, e a pasta de armazenamento com as prévias exige, como regra prática, cerca de 20% do tamanho original. A página de configuração lista database.maxMemory em 2048 MB por padrão e recomenda 409
+- Como atualizo e o que devo fazer de backup?
+- Segundo o guia de instalação do binário, pare o servidor, substitua o binário e execute o comando de importação antes de reiniciar. O FAQ diz para fazer backup do events.db (seus eventos de etiquetas manuais) junto com as pastas de configuração e armazenamento; todo o resto pode ser recriado. Para a
+- O Home-Gallery é uma forma gratuita, com licença MIT, de servir um grande acervo de fotos e vídeos a partir do seu próprio servidor, com etiquetas e descoberta por IA. Em contrapartida, a configuração exige um terminal, os recursos de IA enviam imagens de prévia à API pública do projeto, a menos que
+- [Site do Home-Gallery](https://home-gallery.org/) — visão geral, plataformas e links da documentação, lido em 22 de dezembro de 2026.
+- [README do Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — motivação, início rápido, limites e as seções sobre serviços externos e privacidade, lido em 22 de dezembro de 2026.
+- [FAQ do Home-Gallery](https://home-gallery.org/docs/faq/index.html) — autenticação, backups, API pública, armazenamento e desativação dos recursos de IA, lido em 22 de dezembro de 2026.
+- [Documentação do servidor de API](https://home-gallery.org/docs/api-server/index.html) — a API pública e a configuração local com Docker, lida em 22 de dezembro de 2026.
+- [README do servidor de API](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — modelos e backends, lido em 22 de dezembro de 2026.
+- [Documentação de configuração](https://home-gallery.org/docs/configuration/index.html) — configurações de servidor, autenticação, extrator e banco de dados, lida em 22 de dezembro de 2026.
+- [Guia de instalação do binário](https://home-gallery.org/docs/install/binary.html) — plataformas, primeira inicialização e notas de atualização, lido em 22 de dezembro de 2026.
+- [Guia de instalação com Docker Compose](https://home-gallery.org/docs/install/docker-compose.html) — galeria e servidor de API lado a lado, lido em 22 de dezembro de 2026.
+- [Histórico de alterações](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — datas e mudanças da v1.19.0 à v1.22.0, lido em 22 de dezembro de 2026.
+- [Home-Gallery no GitHub](https://github.com/xemle/home-gallery/tags) — tags, licença e atividade de commits, lido em 22 de dezembro de 2026.
+- [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos) — o app de fotos do fabricante de NAS, segundo a página da Synology, lida em 22 de dezembro de 2026.
+- [Home-Gallery em um NAS Synology (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — um guia de Docker de terceiros, escrito para a v1.19.0, não testado pela PromptQuorum, lido em 22 de dezembro de 2026.
+- [Análise do Photoview](/pt/power-local-llm/photoview-review) — uma galeria auto-hospedada baseada em pastas, com reconhecimento facial dentro do servidor.
+- [Análise do LibrePhotos](/pt/power-local-llm/librephotos-review) — um gerenciador de fotos auto-hospedado com licença MIT, cujos modelos de IA rodam no seu próprio computador ou servidor.
+- [Análise do Ente Photos](/pt/power-local-llm/ente-photos-review) — armazenamento de fotos com criptografia de ponta a ponta e aprendizado de máquina no próprio dispositivo.
+- Home-Gallery معرض ويب مجاني بترخيص MIT تستضيفه بنفسك لتصفّح مجموعات كبيرة من الصور والفيديوهات ووسمها والبحث فيها. تتولى خادم API ميزات الذكاء الاصطناعي فيه (البحث عن صور مشابهة واكتشاف الكائنات والتعرّف على الوجوه)، وبحسب ملف README فإن الخيار الافتراضي هو واجهة API العامة للمشروع. تستند هذه المراج
+- **Home-Gallery (أحدث وسم v1.22.0، بُني في 7 نوفمبر 2026) معرض ويب مجاني بترخيص MIT تستضيفه بنفسك لمجلدات الصور والفيديوهات الكبيرة، مع الوسوم واكتشاف الصور بالذكاء الاصطناعي.** يعمل بملف تنفيذي يُشغَّل من الطرفية أو بصورة Docker، لا بمثبّت.
+- الصيانة: أحدث وسم هو v1.22.0 وقد بُني في 7 نوفمبر 2026، وكان آخر push إلى المستودع في اليوم نفسه، لذا لا ينطبق تحذير المشروع المتوقف. يؤرّخ سجل التغييرات الإصدارات من v1.19.0 إلى v1.22.0 في 5 يناير 2025 و14 أغسطس 2025 و1 مارس 2026 و7 نوفمبر 2026. ولا يحتوي المستودع على GitHub Releases.
+- تستند هذه المراجعة إلى موقع المشروع وملف README والوثائق والأسئلة الشائعة وسجل التغييرات وملف README الخاص بخادم API والوسوم، وقد قُرئت في 22 ديسمبر 2026. لم تثبّت PromptQuorum تطبيق Home-Gallery، لذا لم تُقيَّم السرعة ولا جودة البحث ولا دقة التعرّف على الوجوه.
+- النسخة المعتمدة في المراجعة: v1.22.0، وتاريخها 7 نوفمبر 2026 في فهرس التنزيل وسجل التغييرات ووسم git؛ ولا يحتوي المستودع على GitHub Releases. الملفات التنفيذية بنيات x64، وصورة Docker تدعم amd64 وarm64. يتطلب التثبيت طرفية. بحسب دليل تثبيت الملف التنفيذي فإن التشغيل الأول بطيء، وقد يحجب برنامج الأما
+- **الملفات والمصادر.** بحسب الأسئلة الشائعة، تُعالَج صور RAW عبر ملف JPG مرافق أو المعاينة المضمّنة في الملف (تُقرأ بأداة exiftool). ويذكر README أيضًا تحويل ترميز الفيديو وتصدير ملفات XMP المرافقة وتصدير معرض ثابت ومصادر للقراءة فقط أو دون اتصال، وكشف التكرار بحسب المحتوى.
+- **إعدادات الموارد.** بحسب صفحة الإعدادات، القيمة الافتراضية لـ database.maxMemory هي 2048 MB، ويُوصى بـ 4096 MB عند تجاوز 50,000 صورة. وتذكر الأسئلة الشائعة قاعدة تقريبية هي نحو 20% من الحجم الأصلي لمجلد التخزين الذي يضم المعاينات، وتقول إن الاستيراد الأول قد يستغرق من ساعات إلى أيام للصور ومن أيام 
+- **افتراضيًا، يستخدم البحث عن الصور المشابهة واكتشاف الكائنات والتعرّف على الوجوه واجهة API العامة للمشروع على api.home-gallery.org، وبحسب README تُرسَل جميع صور المعاينة إليها؛ أما الأسئلة الشائعة فتصفها بأنها جميع صور المعاينة منخفضة الدقة.** وتضيف الوثيقتان أنه لا يُحتفظ بأي صور أو بيانات خاصة؛ وه
+- يمكن تشغيل خادم API محليًا بدلًا من ذلك، بصورة Docker باسم xemle/home-gallery-api-server، وتستطيع إعدادات المعرض الإشارة إليه أو إيقاف كل ميزة ذكاء اصطناعي. لذلك فإن Home-Gallery هجين افتراضيًا، ولا يصبح محليًا إلا إذا استضفت خادم API بنفسك. بحسب README الخاص بخادم API فإن النماذج هي MobileNet v1 لل
+- الوصول: بحسب الأسئلة الشائعة، يقدّم المعرض الصور افتراضيًا دون أي مصادقة للمستخدمين، والمصادقة المدمجة الوحيدة هي HTTP Basic Auth التي تصفها الأسئلة الشائعة بأنها غير آمنة دون HTTPS. وتذكر صفحة الإعدادات أن عنوان الاستماع الافتراضي هو 0.0.0.0 على المنفذ 3000، وبالتالي فما لم تُعدّ مستخدمين أو وكيلًا
+- **جودة الذكاء الاصطناعي والسرعة.** يذكر README الخاص بخادم API النماذج (MobileNet v1 وCoco SSD وface-api.js)، لكن لم تُختبر صلة نتائج البحث ولا دقة التعرّف على الوجوه ولا السرعة.
+- **متطلبات العتاد.** لا تذكر الوثائق حدًّا أدنى لذاكرة RAM أو المعالج للمعرض. وهي تذكر إعدادًا لذاكرة قاعدة البيانات (الافتراضي 2048 MB)، وبحسب README الخاص بخادم API فإن أسرع واجهة خلفية، node، تحتاج إلى معالج يدعم تعليمات AVX، بينما wasm (الافتراضية) وcpu هما الواجهتان الأخريان. ولم يُختبر ما إذا ك
+- **التشغيل المحلي بالكامل.** لم يُختبر التشغيل بخادم API مستضاف ذاتيًا ودون اتصال بالإنترنت.
+- **Apple Silicon.** لا تُذكر لنظام macOS سوى بنيات x64، وتقول الوثائق إن المنصة الأكثر اختبارًا هي Linux/Debian وإن Mac وWindows بالكاد اختُبرتا. ولم يُذكر هل يعمل جيدًا على أجهزة Mac الحديثة.
+- **وتيرة الإصدارات والدعم.** يؤرّخ سجل التغييرات الإصدارات في 5 يناير 2025 و14 أغسطس 2025 و1 مارس 2026 و7 نوفمبر 2026، ويصفه README بأنه مشروع شخصي في وقت الفراغ دون أي ضمان. ولم تُقيَّم أوقات الاستجابة في issues.
+- **النسخ الاحتياطي والمزامنة من الهاتف.** بحسب الأسئلة الشائعة لا يوفّر Home-Gallery مزامنة للملفات من الأجهزة المحمولة ولا نسخًا احتياطيًا لصورك. ولم تُختبر الاستعادة من ملفات النسخ الاحتياطي التي تذكرها (events.db مع مجلدي الإعدادات والتخزين).
+- **خطوات التثبيت.** الخطوات مأخوذة من الوثائق، ولم تنفّذها PromptQuorum.
+- تقدّم الشركات المصنّعة لأجهزة NAS تطبيقات صور خاصة بها. تقول صفحة Synology Photos، التي قُرئت في 22 ديسمبر 2026، إن التطبيق يعمل على Synology NAS وليس له مستوى مميز، وينشئ ألبومات تلقائية من التعرّف على الوجوه والكائنات والموقع الجغرافي والوسوم، ويدعم RAW: [Synology Photos](https://www.synology.com/
+- [Photoview](/ar/power-local-llm/photoview-review)
+- معرض قائم على المجلدات؛ بحسب مراجعته يعمل التعرّف على الوجوه داخل عملية الخادم، بينما يوكل Home-Gallery هذه الخطوة إلى خادم API
+- راجع صفحة كل تطبيق لمعرفة سعره وترخيصه ومنصاته الحالية. أما ما ورد عن Synology فمصدره صفحتها التي قُرئت في 22 ديسمبر 2026.
+- كيف أُبقي خطوات الذكاء الاصطناعي على جهازي؟
+- شغّل صورة Docker باسم xemle/home-gallery-api-server (تدعم amd64 وarm64) واكتب عنوانها في extractor.apiServer.url داخل gallery.config.yml؛ وتعرض الوثائق المنفذ 3001 مثالًا. ويمكنك أيضًا إيقاف الميزات عبر extractor.apiServer.disable الذي يقبل similarDetection وobjectDetection وfaceDetection. بحسب الأس
+- هل يوجد تسجيل دخول افتراضيًا؟
+- لا. بحسب الأسئلة الشائعة يقدّم المعرض الصور افتراضيًا دون أي مصادقة للمستخدمين. والخيار المدمج هو HTTP Basic Auth التي تصفها الأسئلة الشائعة بأنها غير آمنة دون HTTPS، فينطبق تحذيرها إذا كان المعرض متاحًا خارج شبكتك المنزلية. ولم تختبر PromptQuorum إعدادات المصادقة.
+- هل يمكنني استخدام Home-Gallery على هاتفي؟
+- يذكر README عرض وسائطك على الهاتف هدفًا له، ويذكر الموقع PWA. ولم يُعثر على تطبيق هاتف أصلي. وبحسب الأسئلة الشائعة لا توجد مزامنة للملفات من الأجهزة المحمولة؛ وتوصي بـ SyncThing لذلك.
+- يستهدف README مستخدمًا واحدًا، بينما تصف صفحة الإعدادات المستخدمين وقواعد الوصول وعوامل التصفية لكل مستخدم. ولم تختبر PromptQuorum إعدادًا متعدد المستخدمين.
+- كم يستغرق الاستيراد الأول وكم مساحة يحتاج؟
+- بحسب الأسئلة الشائعة قد يستغرق الاستيراد الأول من ساعات إلى أيام للصور ومن أيام إلى أسابيع للفيديوهات، ويحتاج مجلد التخزين الذي يضم المعاينات إلى نحو 20% من حجم الوسائط الأصلي كقاعدة تقريبية. وتذكر صفحة الإعدادات أن القيمة الافتراضية لـ database.maxMemory هي 2048 MB وتوصي بـ 4096 MB عند تجاوز 50,000
+- كيف أُحدّث، وماذا أنسخ احتياطيًا؟
+- بحسب دليل تثبيت الملف التنفيذي: أوقف الخادم واستبدل الملف التنفيذي ثم شغّل أمر الاستيراد قبل إعادة التشغيل. وتقول الأسئلة الشائعة بنسخ events.db (أحداث الوسوم اليدوية) احتياطيًا مع مجلدي الإعدادات والتخزين؛ ويمكن إعادة إنشاء كل ما عدا ذلك. أما الصور نفسها فتوصي لها بأدوات مثل BorgBackup أو Restic.
+- Home-Gallery طريقة مجانية وبترخيص MIT لتقديم أرشيف كبير من الصور والفيديوهات من خادمك الخاص، مع الوسوم والاكتشاف بالذكاء الاصطناعي. في المقابل يتطلب الإعداد طرفية، وترسل ميزات الذكاء الاصطناعي صور المعاينة إلى واجهة API العامة للمشروع ما لم تستضف خادم API بنفسك، ولا يوجد تسجيل دخول افتراضي في المعرض
+- [موقع Home-Gallery](https://home-gallery.org/) — نظرة عامة والمنصات وروابط الوثائق، قُرئ في 22 ديسمبر 2026.
+- [README الخاص بـ Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — الدافع والبدء السريع والحدود وقسما الخدمات الخارجية والخصوصية، قُرئ في 22 ديسمبر 2026.
+- [الأسئلة الشائعة لـ Home-Gallery](https://home-gallery.org/docs/faq/index.html) — المصادقة والنسخ الاحتياطي وواجهة API العامة والتخزين وإيقاف ميزات الذكاء الاصطناعي، قُرئ في 22 ديسمبر 2026.
+- [وثائق خادم API](https://home-gallery.org/docs/api-server/index.html) — واجهة API العامة وإعداد Docker المحلي، قُرئ في 22 ديسمبر 2026.
+- [README الخاص بخادم API](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — النماذج والواجهات الخلفية، قُرئ في 22 ديسمبر 2026.
+- [وثائق الإعدادات](https://home-gallery.org/docs/configuration/index.html) — إعدادات الخادم والمصادقة والمستخرِج وقاعدة البيانات، قُرئ في 22 ديسمبر 2026.
+- [دليل تثبيت الملف التنفيذي](https://home-gallery.org/docs/install/binary.html) — المنصات والتشغيل الأول وملاحظات الترقية، قُرئ في 22 ديسمبر 2026.
+- [دليل التثبيت عبر Docker Compose](https://home-gallery.org/docs/install/docker-compose.html) — المعرض وخادم API جنبًا إلى جنب، قُرئ في 22 ديسمبر 2026.
+- [سجل التغييرات](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — تواريخ الإصدارات والتغييرات من v1.19.0 إلى v1.22.0، قُرئ في 22 ديسمبر 2026.
+- [Home-Gallery على GitHub](https://github.com/xemle/home-gallery/tags) — الوسوم والترخيص ونشاط الـ commits، قُرئ في 22 ديسمبر 2026.
+- [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos) — تطبيق الصور الخاص بالشركة المصنّعة لـ NAS بحسب صفحة Synology، قُرئ في 22 ديسمبر 2026.
+- [Home-Gallery على Synology NAS (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — دليل Docker من جهة خارجية، كُتب للإصدار v1.19.0 ولم تختبره PromptQuorum، قُرئ في 22 ديسمبر 2026.
+- [مراجعة Photoview](/ar/power-local-llm/photoview-review) — معرض مستضاف ذاتيًا قائم على المجلدات مع تعرّف على الوجوه داخل الخادم.
+- [مراجعة LibrePhotos](/ar/power-local-llm/librephotos-review) — مدير صور مستضاف ذاتيًا بترخيص MIT تعمل نماذج الذكاء الاصطناعي فيه على حاسوبك أو خادمك.
+- [مراجعة Ente Photos](/ar/power-local-llm/ente-photos-review) — تخزين صور بتشفير تام بين الطرفين مع تعلّم آلي على الجهاز.
+- Home-Gallery 是一款免费、采用 MIT 许可证的网页图库，由你自己托管，用来浏览、打标签和搜索大量照片与视频。它的 AI 功能（相似图片搜索、物体检测和人脸识别）由 API 服务器完成，而按 README 所述，默认使用的是项目的公共 API。本评测基于 2026 年 12 月 22 日读取的项目官网、README、文档、常见问题、更新日志和标签。
+- **Home-Gallery（最新标签 v1.22.0，构建于 2026 年 11 月 7 日）是一款免费、采用 MIT 许可证的网页图库，由你自己托管，用于大型照片和视频文件夹，支持标签和 AI 图片发现。** 它通过终端启动的二进制文件或 Docker 镜像运行，而不是安装程序。
+- 维护情况：最新标签是 v1.22.0，构建于 2026 年 11 月 7 日，仓库最近一次推送也在同一天，因此不适用停更警告。更新日志把 v1.19.0 到 v1.22.0 的日期记为 2025 年 1 月 5 日、2025 年 8 月 14 日、2026 年 3 月 1 日和 2026 年 11 月 7 日。该仓库没有 GitHub Releases。
+- 本评测基于 2026 年 12 月 22 日读取的项目官网、README、文档、常见问题、更新日志、API 服务器 README 和标签。PromptQuorum 没有安装 Home-Gallery，因此未评估速度、搜索质量和人脸识别准确度。
+- 评测版本：v1.22.0，下载索引、更新日志和 git 标签上的日期均为 2026 年 11 月 7 日；该仓库没有 GitHub Releases。二进制文件是 x64 构建，Docker 镜像支持 amd64 和 arm64。安装需要终端。根据二进制安装指南，首次启动较慢，macOS 或 Windows 的安全软件可能拦截该应用，需要手动放行。有一份第三方指南介绍如何在 Synology NAS 上用 Docker 运行它（按其页面所述为 v1.19.0 编写）；PromptQuorum 没有测试过。在项目网站和已阅读的文档中没有找到独立的隐私政策页面；隐私相关说明见 README、常见问
+- **文件与来源。** 按常见问题所述，RAW 图片通过 JPG 附属文件或文件内嵌的预览图（用 exiftool 读取）处理。README 还列出了视频转码、XMP 附属文件导出、静态图库导出、只读和离线来源，以及按内容检测重复文件。
+- **资源设置。** 按配置页面所述，database.maxMemory 默认值为 2048 MB，超过 5 万张图片时建议 4096 MB。常见问题给出的经验值是：带预览的存储文件夹约为原始大小的 20%，并称首次导入图片可能需要数小时到数天，视频则需要数天到数周。
+- **默认情况下，相似图片搜索、物体检测和人脸识别使用项目位于 api.home-gallery.org 的公共 API，按 README 所述，所有预览图都会发送到那里；常见问题则表述为所有低分辨率预览图。** 两份文档都补充说不会保留图片或隐私数据；这是项目自己的说法，PromptQuorum 无法核实。README 还提到，这个公共 API 支持树莓派（Raspberry Pi）等低性能设备。
+- API 服务器也可以作为 Docker 镜像 xemle/home-gallery-api-server 在本地运行，图库配置可以指向它，或关闭每一项 AI 功能。因此 Home-Gallery 开箱即为混合模式，自行托管 API 服务器后才是本地模式。按 API 服务器 README 所述，所用模型为：相似度用 MobileNet v1，物体检测用 Coco SSD，人脸检测用 face-api.js，均基于 TensorFlow.js；其人脸检测输出示例包含人脸框以及年龄、性别和表情的分值。Home-Gallery 会从这些输出中保存什么，未作检查。反向地理编码时，图库会向 OpenStr
+- 访问方面：按常见问题所述，图库默认不经任何用户认证就提供图片，内置的认证只有 HTTP Basic 认证，常见问题称其在没有 HTTPS 时不安全。配置页面记载的默认监听地址是 0.0.0.0、端口 3000，因此除非你配置用户或反向代理，能连到该端口的任何设备都能打开图库（这是 PromptQuorum 对文档的理解）。1.22.0 的更新日志新增了 server.trustProxy 选项，默认不信任代理；1.21.0 的更新日志列出了对通过 source API 任意访问文件问题的修复；PromptQuorum 没有评估这两项。
+- **AI 质量与速度。** API 服务器 README 列出了模型（MobileNet v1、Coco SSD 和 face-api.js），但搜索相关性、人脸识别准确度和速度均未测试。
+- **硬件需求。** 文档没有给出图库本身的最低内存或 CPU 要求，只给出数据库内存设置（默认 2048 MB）；按 API 服务器 README 所述，其最快的后端 node 需要支持 AVX 指令的 CPU，wasm（默认）和 cpu 是另外两个后端。具体设备是否足够快，未测试。
+- **Apple Silicon。** macOS 只列出了 x64 构建，文档称测试最充分的平台是 Linux/Debian，Mac 和 Windows 几乎没有测试。文中没有说明它能否在较新的 Mac 上良好运行。
+- **发布节奏与支持。** 更新日志把版本日期记为 2025 年 1 月 5 日、2025 年 8 月 14 日、2026 年 3 月 1 日和 2026 年 11 月 7 日，README 称其为没有任何担保的个人业余项目。Issue 的响应时间未评估。
+- **备份与手机同步。** 按常见问题所述，Home-Gallery 不提供来自移动设备的文件同步，也不备份你的图片。从其所列备份文件（events.db 加配置和存储文件夹）恢复的过程未测试。
+- NAS 厂商自带照片应用。2026 年 12 月 22 日读取的 Synology Photos 页面称，该应用运行在 Synology NAS 上，没有高级版，会根据人脸和物体识别、地理位置和标签自动生成相册，并支持 RAW：[Synology Photos](https://www.synology.com/en-global/dsm/feature/photos)。
+- [Photoview](/zh/power-local-llm/photoview-review)
+- 基于文件夹的图库；据其评测，人脸识别在服务器进程内运行，而 Home-Gallery 把这一步交给 API 服务器
+- 请在各应用自己的页面确认其当前价格、许可证和平台。关于 Synology 的说明来自 2026 年 12 月 22 日读取的该公司页面。
+- 运行 Docker 镜像 xemle/home-gallery-api-server（支持 amd64 和 arm64），并在 gallery.config.yml 的 extractor.apiServer.url 中填入它的地址；文档给出了端口 3001 的示例。也可以用 extractor.apiServer.disable 关闭功能，可选值为 similarDetection、objectDetection 和 faceDetection。按常见问题所述，该设置适用于全新安装；已有的安装还需要停用相似度、物体和人脸这三个映射器，并重建数据库。
+- 没有。按常见问题所述，图库默认不经任何用户认证就提供图片。内置选项是 HTTP Basic 认证，常见问题称其在没有 HTTPS 时不安全，因此如果图库能从家庭网络之外访问，这一警告就适用。PromptQuorum 没有测试认证设置。
+- README 把在手机上查看自己的媒体列为目标，官网列出了 PWA。未发现原生手机应用。按常见问题所述，没有来自移动设备的文件同步，它为此推荐 SyncThing。
+- 按常见问题所述，首次导入图片可能需要数小时到数天，视频则需要数天到数周；带预览的存储文件夹按经验值需要约原始媒体大小的 20%。配置页面把 database.maxMemory 默认值列为 2048 MB，并建议超过 5 万张图片时使用 4096 MB。这些数字来自文档，PromptQuorum 没有测量。
+- 按二进制安装指南，先停止服务器，替换二进制文件，并在重新启动之前运行导入命令。常见问题称应备份 events.db（你手动打的标签事件）以及配置和存储文件夹，其余内容都可以重新生成；对于图片本身，它推荐 BorgBackup 或 Restic 等工具。
+- Home-Gallery 是一种免费、采用 MIT 许可证的方式，可以从你自己的服务器提供大型照片和视频档案，并带有标签和 AI 发现功能。另一方面，部署需要终端，除非你自己托管 API 服务器，否则 AI 功能会把预览图发送到项目的公共 API，图库默认没有登录，而且关于 AI 质量的说法这里都无法核实。版本发布不频繁，但并不过时：最新标签 v1.22.0 的日期是 2026 年 11 月 7 日。它适合习惯使用 Docker 或命令行的自托管用户；想要双击即用的应用、手机备份或开箱即完全本地的 AI 的用户，应该另选其他工具。
+- [Home-Gallery 官网](https://home-gallery.org/) — 概览、平台和文档链接，2026 年 12 月 22 日读取。
+- [Home-Gallery README](https://github.com/xemle/home-gallery/blob/master/README.md) — 动机、快速开始、限制，以及外部服务与隐私章节，2026 年 12 月 22 日读取。
+- [Home-Gallery 常见问题](https://home-gallery.org/docs/faq/index.html) — 认证、备份、公共 API、存储以及关闭 AI 功能，2026 年 12 月 22 日读取。
+- [API 服务器文档](https://home-gallery.org/docs/api-server/index.html) — 公共 API 与本地 Docker 部署，2026 年 12 月 22 日读取。
+- [API 服务器 README](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — 模型与后端，2026 年 12 月 22 日读取。
+- [配置文档](https://home-gallery.org/docs/configuration/index.html) — 服务器、认证、提取器和数据库设置，2026 年 12 月 22 日读取。
+- [二进制安装指南](https://home-gallery.org/docs/install/binary.html) — 平台、首次启动和升级说明，2026 年 12 月 22 日读取。
+- [Docker Compose 安装指南](https://home-gallery.org/docs/install/docker-compose.html) — 图库与 API 服务器并排部署，2026 年 12 月 22 日读取。
+- [更新日志](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — v1.19.0 到 v1.22.0 的发布日期和改动，2026 年 12 月 22 日读取。
+- [GitHub 上的 Home-Gallery](https://github.com/xemle/home-gallery/tags) — 标签、许可证和提交活动，2026 年 12 月 22 日读取。
+- [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos) — NAS 厂商自己的照片应用，据 Synology 页面，2026 年 12 月 22 日读取。
+- [在 Synology NAS 上运行 Home-Gallery（Marius Hosting）](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — 第三方 Docker 指南，为 v1.19.0 编写，PromptQuorum 未测试，2026 年 12 月 22 日读取。
+- [Photoview 评测](/zh/power-local-llm/photoview-review) — 基于文件夹的自托管图库，人脸识别在服务器内运行。
+- [LibrePhotos 评测](/zh/power-local-llm/librephotos-review) — 采用 MIT 许可证的自托管照片管理器，AI 模型在你自己的电脑或服务器上运行。
+- [Ente Photos 评测](/zh/power-local-llm/ente-photos-review) — 端到端加密的照片存储，机器学习在设备上运行。
+- Home-Gallery는 많은 사진과 동영상을 둘러보고 태그를 붙이고 검색하기 위해 직접 운영하는 무료 MIT 라이선스 웹 갤러리입니다. AI 기능(유사 이미지 검색, 객체 감지, 얼굴 인식)은 API 서버가 처리하며, README에 따르면 기본값은 프로젝트의 공개 API입니다. 이 리뷰는 2026년 12월 22일에 읽은 웹사이트, README, 문서, FAQ, 변경 이력, 태그를 바탕으로 합니다.
+- **Home-Gallery(최신 태그 v1.22.0, 2026년 11월 7일 빌드)는 큰 사진·동영상 폴더를 위해 직접 운영하는 무료 MIT 라이선스 웹 갤러리로, 태그와 AI 이미지 탐색을 제공합니다.** 설치 프로그램이 아니라 터미널에서 시작하는 바이너리 또는 Docker 이미지로 실행합니다.
+- 유지 관리: 최신 태그는 v1.22.0으로 2026년 11월 7일에 빌드되었고 저장소의 마지막 푸시도 같은 날이므로 개발 중단 경고는 적용되지 않습니다. 변경 이력은 v1.19.0부터 v1.22.0까지의 날짜를 2025년 1월 5일, 2025년 8월 14일, 2026년 3월 1일, 2026년 11월 7일로 적고 있습니다. 저장소에는 GitHub Releases가 없습니다.
+- 이 리뷰는 2026년 12월 22일에 읽은 프로젝트의 웹사이트, README, 문서, FAQ, 변경 이력, API 서버 README, 태그를 바탕으로 합니다. PromptQuorum은 Home-Gallery를 설치하지 않았으므로 속도, 검색 품질, 얼굴 인식 정확도는 평가하지 않았습니다.
+- 리뷰한 버전: v1.22.0으로, 다운로드 색인, 변경 이력, git 태그 모두 2026년 11월 7일로 표시됩니다. 저장소에 GitHub Releases는 없습니다. 바이너리는 x64 빌드이며 Docker 이미지는 amd64와 arm64를 지원합니다. 설치에는 터미널이 필요합니다. 바이너리 설치 가이드에 따르면 첫 실행은 느리며, macOS나 Windows의 보안 소프트웨어가 앱을 차단해 직접 허용해야 할 수 있습니다. Synology NAS에서 Docker로 실행하는 제3자 가이드가 있습니다(해당 페이지에 따르면 v1.19.0용
+- **파일과 소스.** FAQ에 따르면 RAW 이미지는 JPG 사이드카 파일 또는 파일에 내장된 미리보기(exiftool로 읽음)로 처리됩니다. README에는 동영상 트랜스코딩, XMP 사이드카 내보내기, 정적 갤러리 내보내기, 읽기 전용·오프라인 소스, 내용 기반 중복 감지도 나와 있습니다.
+- **리소스 설정.** 설정 페이지에 따르면 database.maxMemory의 기본값은 2048 MB이며, 이미지가 5만 장을 넘으면 4096 MB가 권장됩니다. FAQ는 미리보기를 담은 저장 폴더에 대해 원본 크기의 약 20%라는 경험칙을 제시하고, 첫 가져오기는 이미지는 몇 시간에서 며칠, 동영상은 며칠에서 몇 주가 걸릴 수 있다고 말합니다.
+- **기본적으로 유사 이미지 검색, 객체 감지, 얼굴 인식은 api.home-gallery.org의 프로젝트 공개 API를 사용하며, README에 따르면 모든 미리보기 이미지가 그곳으로 전송됩니다. FAQ는 이를 모든 저해상도 미리보기 이미지라고 표현합니다.** 두 문서 모두 이미지나 개인 데이터를 보관하지 않는다고 덧붙이지만, 이는 프로젝트 자체의 주장이며 PromptQuorum은 확인할 수 없습니다. README는 또한 이 공개 API가 Raspberry Pi 같은 저사양 기기를 지원한다고 말합니다.
+- API 서버는 대신 Docker 이미지 xemle/home-gallery-api-server로 로컬에서 실행할 수 있고, 갤러리 설정에서 그 서버를 지정하거나 각 AI 기능을 끌 수 있습니다. 따라서 Home-Gallery는 기본 상태에서는 하이브리드이고, API 서버를 직접 운영하면 로컬이 됩니다. API 서버 README에 따르면 모델은 유사도에 MobileNet v1, 객체 감지에 Coco SSD, 얼굴 감지에 face-api.js이며, 모두 TensorFlow.js 기반입니다. 얼굴 감지 출력 예시에는 얼굴 상자와 나이, 성
+- 접근: FAQ에 따르면 갤러리는 기본적으로 사용자 인증 없이 이미지를 제공하고, 내장 인증은 HTTP Basic 인증뿐이며 FAQ는 HTTPS 없이는 안전하지 않다고 말합니다. 설정 페이지에는 기본 수신 주소가 0.0.0.0, 포트가 3000으로 문서화되어 있으므로, 사용자나 리버스 프록시를 설정하지 않으면 그 포트에 닿는 모든 것이 갤러리를 열 수 있습니다(문서에 대한 PromptQuorum의 해석). 1.22.0 변경 이력에는 프록시 신뢰가 기본적으로 꺼진 server.trustProxy 옵션의 추가가, 1.21.0 변경 이력에
+- **AI 품질과 속도.** API 서버 README에 모델(MobileNet v1, Coco SSD, face-api.js)이 나와 있지만, 검색 관련도, 얼굴 인식 정확도, 속도는 테스트하지 않았습니다.
+- **하드웨어 요구 사항.** 문서에는 갤러리의 RAM·CPU 최소 사양이 나와 있지 않습니다. 데이터베이스 메모리 설정(기본 2048 MB)은 나와 있고, API 서버 README에 따르면 가장 빠른 백엔드인 node에는 AVX 명령을 지원하는 CPU가 필요하며 wasm(기본값)과 cpu가 다른 백엔드입니다. 특정 기기가 충분히 빠른지는 테스트하지 않았습니다.
+- **Apple Silicon.** macOS용으로는 x64 빌드만 나와 있고, 문서는 가장 많이 테스트된 플랫폼이 Linux/Debian이며 Mac과 Windows는 거의 테스트되지 않았다고 말합니다. 최신 Mac에서 잘 실행되는지는 명시되어 있지 않습니다.
+- **릴리스 주기와 지원.** 변경 이력의 날짜는 2025년 1월 5일, 2025년 8월 14일, 2026년 3월 1일, 2026년 11월 7일이며, README는 보증이 전혀 없는 개인 여가 프로젝트라고 설명합니다. 이슈 응답 시간은 평가하지 않았습니다.
+- **백업과 모바일 동기화.** FAQ에 따르면 Home-Gallery는 모바일 기기의 파일 동기화도, 사진 백업도 제공하지 않습니다. FAQ가 언급한 백업 파일(events.db와 설정·저장 폴더)로 복원하는 과정은 테스트하지 않았습니다.
+- NAS 제조사는 자체 사진 앱을 제공합니다. 2026년 12월 22일에 읽은 Synology Photos 페이지에 따르면 이 앱은 Synology NAS에서 실행되고, 프리미엄 요금제가 없으며, 얼굴·객체 인식, 위치 정보, 태그로 자동 앨범을 만들고, RAW를 지원합니다: [Synology Photos](https://www.synology.com/ko-kr/dsm/feature/photos).
+- [Photoview](/ko/power-local-llm/photoview-review)
+- 폴더 기반 갤러리. 리뷰에 따르면 얼굴 인식이 서버 프로세스 안에서 실행되지만, Home-Gallery는 이 단계를 API 서버에 맡깁니다
+- 각 앱의 최신 가격, 라이선스, 플랫폼은 해당 앱 페이지에서 확인하십시오. Synology에 관한 내용은 2026년 12월 22일에 읽은 해당 회사 페이지에서 가져왔습니다.
+- Docker 이미지 xemle/home-gallery-api-server(amd64, arm64)를 실행하고 gallery.config.yml의 extractor.apiServer.url에 그 주소를 지정합니다. 문서에는 포트 3001 예시가 있습니다. extractor.apiServer.disable로 기능을 끌 수도 있으며, similarDetection, objectDetection, faceDetection을 지정할 수 있습니다. FAQ에 따르면 이 설정은 새로 설치한 경우에 동작하며, 기존 설치에서는 유사도·객체·얼굴 매퍼
+- 아니요. FAQ에 따르면 갤러리는 기본적으로 사용자 인증 없이 이미지를 제공합니다. 내장 옵션은 HTTP Basic 인증이며 FAQ는 HTTPS 없이는 안전하지 않다고 말하므로, 갤러리가 집 네트워크 밖에서 접근 가능하다면 그 경고가 적용됩니다. PromptQuorum은 인증 설정을 테스트하지 않았습니다.
+- README는 휴대폰에서 내 미디어를 보는 것을 목표로 들고 있고, 웹사이트에는 PWA가 나와 있습니다. 네이티브 휴대폰 앱은 찾지 못했습니다. FAQ에 따르면 모바일 기기의 파일 동기화는 없으며, 이를 위해 SyncThing을 권합니다.
+- 첫 가져오기는 얼마나 걸리고 공간은 얼마나 필요합니까?
+- FAQ에 따르면 첫 가져오기는 이미지는 몇 시간에서 며칠, 동영상은 며칠에서 몇 주가 걸릴 수 있고, 미리보기를 담은 저장 폴더는 경험칙으로 원본 미디어 크기의 약 20%가 필요합니다. 설정 페이지는 database.maxMemory 기본값을 2048 MB로 적고, 이미지가 5만 장을 넘으면 4096 MB를 권장합니다. 이 수치는 문서에서 가져온 것이며 PromptQuorum이 측정하지 않았습니다.
+- 어떻게 업데이트하고, 무엇을 백업해야 합니까?
+- 바이너리 설치 가이드에 따르면 서버를 멈추고 바이너리를 교체한 뒤, 다시 시작하기 전에 가져오기 명령을 실행합니다. FAQ는 events.db(수동 태그 이벤트)를 설정·저장 폴더와 함께 백업하라고 하며, 나머지는 다시 만들 수 있다고 합니다. 사진 자체에는 BorgBackup이나 Restic 같은 도구를 권합니다.
+- Home-Gallery는 큰 사진·동영상 보관함을 내 서버에서 태그와 AI 탐색 기능과 함께 제공하는 무료 MIT 라이선스 방법입니다. 반면 설치에는 터미널이 필요하고, API 서버를 직접 운영하지 않으면 AI 기능이 미리보기 이미지를 프로젝트의 공개 API로 보내며, 갤러리에는 기본 로그인이 없고, AI 품질에 관한 주장은 여기서 확인할 수 없었습니다. 릴리스는 드물지만 최근의 것으로, 최신 태그 v1.22.0은 2026년 11월 7일자입니다. Docker나 명령줄에 익숙한 셀프 호스팅 사용자에게 적합하며, 더블클릭으로 쓰는 앱,
+- [Home-Gallery 웹사이트](https://home-gallery.org/) — 개요, 플랫폼, 문서 링크. 2026년 12월 22일에 읽음.
+- [Home-Gallery README](https://github.com/xemle/home-gallery/blob/master/README.md) — 동기, 빠른 시작, 한계, 외부 서비스와 개인정보 항목. 2026년 12월 22일에 읽음.
+- [Home-Gallery FAQ](https://home-gallery.org/docs/faq/index.html) — 인증, 백업, 공개 API, 저장 공간, AI 기능 끄기. 2026년 12월 22일에 읽음.
+- [API 서버 문서](https://home-gallery.org/docs/api-server/index.html) — 공개 API와 로컬 Docker 구성. 2026년 12월 22일에 읽음.
+- [API 서버 README](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — 모델과 백엔드. 2026년 12월 22일에 읽음.
+- [설정 문서](https://home-gallery.org/docs/configuration/index.html) — 서버, 인증, 추출기, 데이터베이스 설정. 2026년 12월 22일에 읽음.
+- [바이너리 설치 가이드](https://home-gallery.org/docs/install/binary.html) — 플랫폼, 첫 실행, 업그레이드 안내. 2026년 12월 22일에 읽음.
+- [Docker Compose 설치 가이드](https://home-gallery.org/docs/install/docker-compose.html) — 갤러리와 API 서버를 나란히 구성. 2026년 12월 22일에 읽음.
+- [변경 이력](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — v1.19.0부터 v1.22.0까지의 릴리스 날짜와 변경 사항. 2026년 12월 22일에 읽음.
+- [GitHub의 Home-Gallery](https://github.com/xemle/home-gallery/tags) — 태그, 라이선스, 커밋 활동. 2026년 12월 22일에 읽음.
+- [Synology Photos](https://www.synology.com/ko-kr/dsm/feature/photos) — NAS 제조사의 자체 사진 앱, Synology 페이지에 따름. 2026년 12월 22일에 읽음.
+- [Synology NAS에서 Home-Gallery 실행(Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — 제3자의 Docker 가이드. v1.19.0용이며 PromptQuorum은 테스트하지 않음. 2026년 12월 22일에 읽음.
+- [Photoview 리뷰](/ko/power-local-llm/photoview-review) — 서버 안에서 얼굴 인식이 실행되는 폴더 기반 셀프 호스팅 갤러리.
+- [LibrePhotos 리뷰](/ko/power-local-llm/librephotos-review) — AI 모델이 내 컴퓨터나 서버에서 실행되는 MIT 라이선스 셀프 호스팅 사진 관리자.
+- [Ente Photos 리뷰](/ko/power-local-llm/ente-photos-review) — 종단간 암호화 사진 저장소로, 머신러닝은 기기에서 실행됩니다.
+
+## 2026-12-22 (vs origin/main)
+- Home-Gallery is a free, MIT-licensed web gallery that you host yourself to browse, tag and search a large collection of photos and videos. Its AI features (similar-image search, object detection and face recognition) are done by an API server, and the project\'s README says that by default this is i
+- **Home-Gallery (latest tag v1.22.0, built 7 November 2026) is a free, MIT-licensed web gallery you host yourself for large photo and video folders, with tagging and AI discovery.** It runs from a terminal-started binary or a Docker image, not an installer.
+- Maintenance: the newest tag is v1.22.0, built on 7 November 2026, and the repository\'s last push was the same day, so no stale warning applies. The changelog dates v1.19.0 to v1.22.0 as 5 January 2025, 14 August 2025, 1 March 2026 and 7 November 2026. The repository has no GitHub Releases.
+- This review is based on the project\'s website, README, documentation, FAQ, changelog, API-server README and tags, read on 22 December 2026. PromptQuorum has not installed Home-Gallery, so speed, search quality and face-recognition accuracy are not assessed.
+- Version reviewed: v1.22.0, dated 7 November 2026 in the download index, the changelog and the git tag; the repository has no GitHub Releases. The binaries are x64 builds, and the Docker image supports amd64 and arm64. Installation needs a terminal. Per the binary install guide, the first start is sl
+- **Files and sources.** Per the FAQ, RAW images are handled through a JPG sidecar file or the preview embedded in the file (read with exiftool). The README also lists video transcoding, XMP sidecar export, a static gallery export, read-only and offline sources, and duplicate detection by content.
+- **Resource settings.** Per the configuration page, database.maxMemory defaults to 2048 MB, with 4096 MB recommended above 50,000 images. The FAQ gives a rule of thumb of about 20% of the original size for the storage folder with previews, and says the first import can take hours to days for images a
+- The API server can run locally instead, as the Docker image xemle/home-gallery-api-server, and the gallery configuration can point at it or switch each AI feature off. Home-Gallery is therefore hybrid out of the box and local only once you host the API server. Per the API-server README, the models a
+- Access: per the FAQ, the gallery serves the images without any user authentication by default, and the only built-in authentication is HTTP Basic Auth, which the FAQ calls insecure without HTTPS. The configuration page documents a default listen address of 0.0.0.0 on port 3000, so unless you configu
+- **AI quality and speed.** The API-server README names the models (MobileNet v1, Coco SSD and face-api.js), but search relevance, face-recognition accuracy and speed were not tested.
+- **Hardware needs.** The docs give no minimum RAM or CPU for the gallery. They do give a database memory setting (default 2048 MB), and the API-server README says its fastest backend, node, needs a CPU with AVX instructions, with wasm (the default) and cpu as the other backends. Whether a given devic
+- **Release cadence and support.** The changelog dates are 5 January 2025, 14 August 2025, 1 March 2026 and 7 November 2026, and the README calls it a private spare-time project without any warranty. Response times on issues were not assessed.
+- **Platform testing.** The docs say the most tested platform is Linux/Debian and that Mac and Windows are barely tested.
+- **Backups and mobile sync.** The FAQ says Home-Gallery provides no file sync from mobile devices and no backup of your pictures. Restoring from the backup files it names (events.db plus the configuration and storage folders) was not tested.
+- NAS makers ship their own photo apps. Synology\'s Synology Photos page, read on 22 December 2026, says the app runs on a Synology NAS, has no premium tier, builds automatic albums from face and object recognition, geolocation and tags, and supports RAW: [Synology Photos](https://www.synology.com/en-
+- [Photoview](/power-local-llm/photoview-review)
+- Folder-based gallery; per its review, face recognition runs inside the server process, while Home-Gallery hands this step to an API server
+- Run the Docker image xemle/home-gallery-api-server (amd64 and arm64) and set extractor.apiServer.url in gallery.config.yml to its address; the documentation shows port 3001 as an example. You can also switch features off with extractor.apiServer.disable, which accepts similarDetection, objectDetecti
+- Is there a login by default?
+- No. Per the FAQ, the gallery serves the images without any user authentication by default. The built-in option is HTTP Basic Auth, which the FAQ calls insecure without HTTPS, so its warning applies if the gallery is reachable beyond your home network. PromptQuorum did not test the authentication set
+- How long does the first import take and how much space does it need?
+- Per the FAQ, the first import can take hours to days for images and days to weeks for videos, and the storage folder with previews needs roughly 20% of the original media size as a rule of thumb. The configuration page lists database.maxMemory at 2048 MB by default and recommends 4096 MB above 50,00
+- Does it sync photos from my phone or back them up?
+- No. Per the FAQ, Home-Gallery provides no file sync from mobile devices and no backup of your pictures; it recommends SyncThing for syncing and tools such as BorgBackup or Restic for backups. It says to back up events.db (your manual tag events) together with the configuration and storage folders; e
+- Home-Gallery is a free, MIT-licensed way to serve a large photo and video archive from your own server, with tagging and AI discovery. On the other side, setup needs a terminal, the AI features send preview images to the project\'s public API unless you host the API server, the gallery has no login 
+- [Home-Gallery website](https://home-gallery.org/) — overview, platforms and documentation links, read on 22 December 2026.
+- [Home-Gallery README](https://github.com/xemle/home-gallery/blob/master/README.md) — motivation, quick start, limits, and the external services and privacy sections, read on 22 December 2026.
+- [Home-Gallery FAQ](https://home-gallery.org/docs/faq/index.html) — authentication, backups, public API, storage and disabling the AI features, read on 22 December 2026.
+- [API server documentation](https://home-gallery.org/docs/api-server/index.html) — the public API and the local Docker setup, read on 22 December 2026.
+- [API-server README](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — models and backends, read on 22 December 2026.
+- [Configuration documentation](https://home-gallery.org/docs/configuration/index.html) — server, authentication, extractor and database settings, read on 22 December 2026.
+- [Binary install guide](https://home-gallery.org/docs/install/binary.html) — platforms, first start and upgrade notes, read on 22 December 2026.
+- [Docker Compose install guide](https://home-gallery.org/docs/install/docker-compose.html) — gallery and API server side by side, read on 22 December 2026.
+- [Changelog](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — release dates and changes for v1.19.0 to v1.22.0, read on 22 December 2026.
+- [Home-Gallery on GitHub](https://github.com/xemle/home-gallery/tags) — tags, license and commit activity, read on 22 December 2026.
+- [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos) — the NAS maker\'s own photo app, per Synology\'s page, read on 22 December 2026.
+- [Home-Gallery on a Synology NAS (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — a third-party Docker guide for v1.19.0, read on 22 December 2026. PromptQuorum did not try it.
+- [Photoview Review](/power-local-llm/photoview-review) — a folder-based self-hosted gallery with face recognition inside the server.
+- [LibrePhotos Review](/power-local-llm/librephotos-review) — an MIT-licensed self-hosted photo manager whose AI models run on your own computer or server.
+- [Ente Photos Review](/power-local-llm/ente-photos-review) — end-to-end encrypted photo storage with on-device machine learning.
+- Home-Gallery ist eine kostenlose, MIT-lizenzierte Web-Galerie, die Sie selbst hosten, um große Sammlungen von Fotos und Videos zu durchsuchen, zu taggen und zu finden. Die KI-Funktionen (Suche nach ähnlichen Bildern, Objekterkennung und Gesichtserkennung) übernimmt ein API-Server, und laut README is
+- **Home-Gallery (neuester Tag v1.22.0, gebaut am 7. November 2026) ist eine kostenlose, MIT-lizenzierte Web-Galerie zum Selbsthosten für große Foto- und Videoordner, mit Tags und KI-gestützter Bildsuche.** Sie läuft als im Terminal gestartete Binärdatei oder als Docker-Image, nicht über einen Install
+- Pflege: Der neueste Tag ist v1.22.0, gebaut am 7. November 2026, und der letzte Push ins Repository erfolgte am selben Tag, daher gilt keine Warnung vor einem eingeschlafenen Projekt. Der Changelog datiert v1.19.0 bis v1.22.0 auf den 5. Januar 2025, 14. August 2025, 1. März 2026 und 7. November 2026
+- Diese Rezension beruht auf Website, README, Dokumentation, FAQ, Changelog, API-Server-README und Tags des Projekts, gelesen am 22. Dezember 2026. PromptQuorum hat Home-Gallery nicht installiert, daher wurden Geschwindigkeit, Suchqualität und Genauigkeit der Gesichtserkennung nicht bewertet.
+- Betrachtete Version: v1.22.0, im Download-Index, im Changelog und im Git-Tag auf den 7. November 2026 datiert; das Repository hat keine GitHub Releases. Die Binärdateien sind x64-Builds, das Docker-Image unterstützt amd64 und arm64. Die Installation erfordert ein Terminal. Laut Binär-Installationsan
+- **Dateien und Quellen.** Laut FAQ werden RAW-Bilder über eine JPG-Sidecar-Datei oder die in der Datei eingebettete Vorschau (mit exiftool gelesen) verarbeitet. Das README nennt außerdem Videotranskodierung, XMP-Sidecar-Export, einen statischen Galerie-Export, schreibgeschützte und Offline-Quellen so
+- **Ressourcen-Einstellungen.** Laut Konfigurationsseite ist database.maxMemory standardmäßig 2048 MB, ab 50.000 Bildern werden 4096 MB empfohlen. Die FAQ nennt als Faustregel etwa 20 % der Originalgröße für den Speicherordner mit den Vorschauen und sagt, der erste Import könne bei Bildern Stunden bis
+- Der API-Server lässt sich stattdessen lokal betreiben, als Docker-Image xemle/home-gallery-api-server, und die Galerie-Konfiguration kann darauf verweisen oder jede KI-Funktion abschalten. Damit ist Home-Gallery ab Werk hybrid und erst lokal, wenn Sie den API-Server selbst hosten. Laut README des AP
+- Zugriff: Laut FAQ liefert die Galerie die Bilder standardmäßig ohne Benutzerauthentifizierung aus, und die einzige eingebaute Authentifizierung ist HTTP Basic Auth, die die FAQ ohne HTTPS als unsicher bezeichnet. Die Konfigurationsseite nennt als Standard-Listen-Adresse 0.0.0.0 auf Port 3000; solang
+- **KI-Qualität und Geschwindigkeit.** Das README des API-Servers nennt die Modelle (MobileNet v1, Coco SSD und face-api.js), doch Suchrelevanz, Genauigkeit der Gesichtserkennung und Geschwindigkeit wurden nicht getestet.
+- **Hardware-Anforderungen.** Die Dokumentation nennt keinen Mindest-RAM und keine Mindest-CPU für die Galerie. Sie nennt eine Einstellung für den Datenbankspeicher (Standard 2048 MB), und laut README des API-Servers braucht dessen schnellstes Backend, node, eine CPU mit AVX-Befehlen; wasm (Standard) 
+- **Release-Rhythmus und Support.** Der Changelog datiert die Releases auf den 5. Januar 2025, 14. August 2025, 1. März 2026 und 7. November 2026, und das README nennt es ein privates Freizeitprojekt ohne jede Gewährleistung. Reaktionszeiten bei Issues wurden nicht bewertet.
+- **Plattform-Tests.** Laut Dokumentation ist Linux/Debian die am besten getestete Plattform, Mac und Windows seien kaum getestet.
+- **Backups und Handy-Sync.** Laut FAQ bietet Home-Gallery keine Dateisynchronisation von Mobilgeräten und kein Backup Ihrer Bilder. Die Wiederherstellung aus den dort genannten Sicherungsdateien (events.db sowie Konfigurations- und Speicherordner) wurde nicht getestet.
+- NAS-Hersteller liefern eigene Foto-Apps. Auf der Seite zu Synology Photos, gelesen am 22. Dezember 2026, steht, dass die App auf einem Synology-NAS läuft, keine Premium-Stufe hat, automatische Alben aus Gesichts- und Objekterkennung, Geodaten und Tags erstellt und RAW unterstützt: [Synology Photos](
+- [Photoview](/de/power-local-llm/photoview-review)
+- Ordnerbasierte Galerie; laut Rezension läuft die Gesichtserkennung im Serverprozess, während Home-Gallery diesen Schritt an einen API-Server abgibt
+- Starten Sie das Docker-Image xemle/home-gallery-api-server (amd64 und arm64) und tragen Sie in gallery.config.yml bei extractor.apiServer.url dessen Adresse ein; die Dokumentation zeigt Port 3001 als Beispiel. Mit extractor.apiServer.disable lassen sich Funktionen auch abschalten (möglich sind simil
+- Gibt es standardmäßig einen Login?
+- Nein. Laut FAQ liefert die Galerie die Bilder standardmäßig ohne Benutzerauthentifizierung aus. Die eingebaute Option ist HTTP Basic Auth, die die FAQ ohne HTTPS als unsicher bezeichnet; ihre Warnung gilt also, wenn die Galerie über Ihr Heimnetz hinaus erreichbar ist. PromptQuorum hat die Authentifi
+- Wie lange dauert der erste Import und wie viel Platz braucht er?
+- Laut FAQ kann der erste Import bei Bildern Stunden bis Tage und bei Videos Tage bis Wochen dauern, und der Speicherordner mit den Vorschauen braucht als Faustregel etwa 20 % der Originalgröße. Die Konfigurationsseite nennt für database.maxMemory standardmäßig 2048 MB und empfiehlt ab 50.000 Bildern 
+- Synchronisiert es Fotos vom Handy oder sichert es sie?
+- Nein. Laut FAQ bietet Home-Gallery keine Dateisynchronisation von Mobilgeräten und kein Backup Ihrer Bilder; für die Synchronisation empfiehlt sie SyncThing, für Backups Werkzeuge wie BorgBackup oder Restic. Zu sichern sind events.db (Ihre manuellen Tag-Ereignisse) sowie Konfigurations- und Speicher
+- Home-Gallery ist ein kostenloser, MIT-lizenzierter Weg, ein großes Foto- und Videoarchiv vom eigenen Server auszuliefern, mit Tags und KI-gestützter Suche. Dagegen erfordert die Einrichtung ein Terminal, die KI-Funktionen senden Vorschaubilder an die öffentliche API des Projekts, sofern Sie den API-
+- [Home-Gallery-Website](https://home-gallery.org/) — Überblick, Plattformen und Links zur Dokumentation, gelesen am 22. Dezember 2026.
+- [Home-Gallery-README](https://github.com/xemle/home-gallery/blob/master/README.md) — Motivation, Schnellstart, Grenzen sowie die Abschnitte zu externen Diensten und Datenschutz, gelesen am 22. Dezember 2026.
+- [Home-Gallery-FAQ](https://home-gallery.org/docs/faq/index.html) — Authentifizierung, Backups, öffentliche API, Speicher und Abschalten der KI-Funktionen, gelesen am 22. Dezember 2026.
+- [Dokumentation des API-Servers](https://home-gallery.org/docs/api-server/index.html) — öffentliche API und lokale Docker-Einrichtung, gelesen am 22. Dezember 2026.
+- [README des API-Servers](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — Modelle und Backends, gelesen am 22. Dezember 2026.
+- [Konfigurationsdokumentation](https://home-gallery.org/docs/configuration/index.html) — Server-, Authentifizierungs-, Extraktor- und Datenbank-Einstellungen, gelesen am 22. Dezember 2026.
+- [Binär-Installationsanleitung](https://home-gallery.org/docs/install/binary.html) — Plattformen, erster Start und Upgrade-Hinweise, gelesen am 22. Dezember 2026.
+- [Docker-Compose-Installationsanleitung](https://home-gallery.org/docs/install/docker-compose.html) — Galerie und API-Server nebeneinander, gelesen am 22. Dezember 2026.
+- [Changelog](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — Release-Daten und Änderungen von v1.19.0 bis v1.22.0, gelesen am 22. Dezember 2026.
+- [Home-Gallery auf GitHub](https://github.com/xemle/home-gallery/tags) — Tags, Lizenz und Commit-Aktivität, gelesen am 22. Dezember 2026.
+- [Synology Photos](https://www.synology.com/de-de/dsm/feature/photos) — die Foto-App des NAS-Herstellers, laut Synology-Seite, gelesen am 22. Dezember 2026.
+- [Home-Gallery auf einem Synology-NAS (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — eine Docker-Anleitung eines Dritten, für v1.19.0 geschrieben, von PromptQuorum nicht getestet, gelesen am 22. Dezember 2026.
+- [Photoview-Rezension](/de/power-local-llm/photoview-review) — eine ordnerbasierte, selbst gehostete Galerie mit Gesichtserkennung im Server.
+- [LibrePhotos-Rezension](/de/power-local-llm/librephotos-review) — ein MIT-lizenzierter, selbst gehosteter Fotomanager, dessen KI-Modelle auf Ihrem eigenen Rechner oder Server laufen.
+- [Ente-Photos-Rezension](/de/power-local-llm/ente-photos-review) — Ende-zu-Ende-verschlüsselte Fotospeicherung mit maschinellem Lernen auf dem Gerät.
+- Home-Gallery es una galería web gratuita con licencia MIT que alojas tú mismo para explorar, etiquetar y buscar grandes colecciones de fotos y vídeos. Sus funciones de IA (búsqueda de imágenes similares, detección de objetos y reconocimiento facial) las realiza un servidor de API, y según el README,
+- **Home-Gallery (última etiqueta v1.22.0, compilada el 7 de noviembre de 2026) es una galería web gratuita con licencia MIT que se aloja uno mismo para carpetas grandes de fotos y vídeos, con etiquetas y descubrimiento de imágenes con IA.** Se ejecuta con un binario iniciado desde la terminal o una i
+- Mantenimiento: la última etiqueta es v1.22.0, compilada el 7 de noviembre de 2026, y el último push al repositorio fue el mismo día, por lo que no se aplica ningún aviso de proyecto abandonado. El registro de cambios fecha v1.19.0 a v1.22.0 el 5 de enero de 2025, el 14 de agosto de 2025, el 1 de mar
+- Este análisis se basa en el sitio web, el README, la documentación, las preguntas frecuentes, el registro de cambios, el README del servidor de API y las etiquetas del proyecto, leídos el 22 de diciembre de 2026. PromptQuorum no ha instalado Home-Gallery, así que no se evalúan la velocidad, la calid
+- Versión analizada: v1.22.0, fechada el 7 de noviembre de 2026 en el índice de descargas, en el registro de cambios y en la etiqueta de git; el repositorio no tiene GitHub Releases. Los binarios son compilaciones x64 y la imagen de Docker admite amd64 y arm64. La instalación requiere una terminal. Se
+- **Archivos y fuentes.** Según las preguntas frecuentes, las imágenes RAW se gestionan con un archivo JPG auxiliar o con la vista previa incrustada en el archivo (leída con exiftool). El README también menciona la transcodificación de vídeo, la exportación de archivos XMP auxiliares, una exportación 
+- **Ajustes de recursos.** Según la página de configuración, database.maxMemory es de 2048 MB por defecto y se recomiendan 4096 MB a partir de 50.000 imágenes. Las preguntas frecuentes dan como regla general un 20 % del tamaño original para la carpeta de almacenamiento con las vistas previas, y dicen 
+- El servidor de API puede ejecutarse en local como imagen de Docker xemle/home-gallery-api-server, y la configuración de la galería puede apuntar a él o desactivar cada función de IA. Por eso Home-Gallery es híbrido de fábrica y solo es local cuando alojas tú el servidor de API. Según el README del s
+- Acceso: según las preguntas frecuentes, la galería sirve las imágenes por defecto sin autenticación de usuarios, y la única autenticación integrada es HTTP Basic Auth, que las preguntas frecuentes califican de insegura sin HTTPS. La página de configuración documenta como dirección de escucha por def
+- **Calidad de la IA y velocidad.** El README del servidor de API nombra los modelos (MobileNet v1, Coco SSD y face-api.js), pero no se probaron la relevancia de la búsqueda, la precisión del reconocimiento facial ni la velocidad.
+- **Requisitos de hardware.** La documentación no indica una RAM ni una CPU mínimas para la galería. Sí da un ajuste de memoria de la base de datos (2048 MB por defecto), y según el README del servidor de API su backend más rápido, node, necesita una CPU con instrucciones AVX; wasm (por defecto) y cpu
+- **Ritmo de versiones y soporte.** El registro de cambios fecha las versiones el 5 de enero de 2025, el 14 de agosto de 2025, el 1 de marzo de 2026 y el 7 de noviembre de 2026, y el README lo describe como un proyecto privado de tiempo libre sin ninguna garantía. No se evaluaron los tiempos de respue
+- **Pruebas por plataforma.** La documentación dice que la plataforma más probada es Linux/Debian y que Mac y Windows apenas se han probado.
+- **Copias de seguridad y sincronización móvil.** Según las preguntas frecuentes, Home-Gallery no ofrece sincronización de archivos desde dispositivos móviles ni copia de seguridad de tus imágenes. No se probó restaurar desde los archivos de copia que menciona (events.db más las carpetas de configurac
+- Los fabricantes de NAS incluyen sus propias apps de fotos. La página de Synology Photos, leída el 22 de diciembre de 2026, dice que la app funciona en un NAS Synology, no tiene nivel premium, crea álbumes automáticos a partir del reconocimiento de rostros y objetos, la geolocalización y las etiqueta
+- [Photoview](/es/power-local-llm/photoview-review)
+- Servidor (Docker), navegador
+- Galería basada en carpetas; según su análisis, el reconocimiento facial se ejecuta dentro del proceso del servidor, mientras que Home-Gallery delega ese paso en un servidor de API
+- Ejecuta la imagen de Docker xemle/home-gallery-api-server (amd64 y arm64) e indica su dirección en extractor.apiServer.url de gallery.config.yml; la documentación muestra el puerto 3001 como ejemplo. También puedes desactivar funciones con extractor.apiServer.disable, que admite similarDetection, ob
+- ¿Hay un inicio de sesión por defecto?
+- No. Según las preguntas frecuentes, la galería sirve las imágenes por defecto sin autenticación de usuarios. La opción integrada es HTTP Basic Auth, que las preguntas frecuentes califican de insegura sin HTTPS; su advertencia se aplica si la galería es accesible fuera de tu red doméstica. PromptQuor
+- ¿Cuánto tarda la primera importación y cuánto espacio necesita?
+- Según las preguntas frecuentes, la primera importación puede tardar de horas a días con imágenes y de días a semanas con vídeos, y la carpeta de almacenamiento con las vistas previas necesita, como regla general, un 20 % del tamaño original. La página de configuración indica database.maxMemory en 20
+- ¿Sincroniza las fotos del móvil o hace copias de seguridad?
+- No. Según las preguntas frecuentes, Home-Gallery no ofrece sincronización de archivos desde dispositivos móviles ni copia de seguridad de tus imágenes; para sincronizar recomiendan SyncThing y para las copias, herramientas como BorgBackup o Restic. Indican respaldar events.db (tus eventos de etiquet
+- Home-Gallery es una forma gratuita y con licencia MIT de servir un gran archivo de fotos y vídeos desde tu propio servidor, con etiquetas y descubrimiento con IA. En contra, la instalación requiere una terminal, las funciones de IA envían imágenes de vista previa a la API pública del proyecto salvo 
+- [Sitio web de Home-Gallery](https://home-gallery.org/) — resumen, plataformas y enlaces a la documentación, leído el 22 de diciembre de 2026.
+- [README de Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — motivación, inicio rápido, límites y las secciones de servicios externos y privacidad, leído el 22 de diciembre de 2026.
+- [Preguntas frecuentes de Home-Gallery](https://home-gallery.org/docs/faq/index.html) — autenticación, copias de seguridad, API pública, almacenamiento y desactivación de la IA, leído el 22 de diciembre de 2026.
+- [Documentación del servidor de API](https://home-gallery.org/docs/api-server/index.html) — la API pública y la configuración local con Docker, leído el 22 de diciembre de 2026.
+- [README del servidor de API](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — modelos y backends, leído el 22 de diciembre de 2026.
+- [Documentación de configuración](https://home-gallery.org/docs/configuration/index.html) — ajustes del servidor, la autenticación, el extractor y la base de datos, leído el 22 de diciembre de 2026.
+- [Guía de instalación del binario](https://home-gallery.org/docs/install/binary.html) — plataformas, primer arranque y notas de actualización, leído el 22 de diciembre de 2026.
+- [Guía de instalación con Docker Compose](https://home-gallery.org/docs/install/docker-compose.html) — galería y servidor de API juntos, leído el 22 de diciembre de 2026.
+- [Registro de cambios](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — fechas y cambios de v1.19.0 a v1.22.0, leído el 22 de diciembre de 2026.
+- [Home-Gallery en GitHub](https://github.com/xemle/home-gallery/tags) — etiquetas, licencia y actividad de commits, leído el 22 de diciembre de 2026.
+- [Synology Photos](https://www.synology.com/es-es/dsm/feature/photos) — la app de fotos del fabricante de NAS, según la página de Synology, leído el 22 de diciembre de 2026.
+- [Home-Gallery en un NAS Synology (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — una guía de Docker de terceros, escrita para v1.19.0, no probada por PromptQuorum, leída el 22 de diciembre de 2026.
+- [Análisis de Photoview](/es/power-local-llm/photoview-review) — una galería autoalojada basada en carpetas, con reconocimiento facial dentro del servidor.
+- [Análisis de LibrePhotos](/es/power-local-llm/librephotos-review) — un gestor de fotos autoalojado con licencia MIT cuyos modelos de IA se ejecutan en tu propio equipo o servidor.
+- [Análisis de Ente Photos](/es/power-local-llm/ente-photos-review) — almacenamiento de fotos con cifrado de extremo a extremo y aprendizaje automático en el dispositivo.
+- Home-Gallery est une galerie web gratuite sous licence MIT que vous hébergez vous-même pour parcourir, étiqueter et rechercher de grandes collections de photos et de vidéos. Ses fonctions d’IA (recherche d’images similaires, détection d’objets et reconnaissance faciale) sont assurées par un serveur 
+- **Home-Gallery (dernier tag v1.22.0, compilé le 7 novembre 2026) est une galerie web gratuite sous licence MIT, à héberger soi-même, pour de gros dossiers de photos et de vidéos, avec étiquettes et découverte d’images par IA.** Elle fonctionne avec un binaire lancé depuis un terminal ou une image Do
+- Maintenance : le dernier tag est v1.22.0, compilé le 7 novembre 2026, et le dernier push sur le dépôt date du même jour, donc aucun avertissement de projet à l’abandon ne s’applique. Le journal des modifications date v1.19.0 à v1.22.0 du 5 janvier 2025, du 14 août 2025, du 1er mars 2026 et du 7 nove
+- Ce test s’appuie sur le site web, le README, la documentation, la FAQ, le journal des modifications, le README du serveur d’API et les tags du projet, lus le 22 décembre 2026. PromptQuorum n’a pas installé Home-Gallery : la vitesse, la qualité de la recherche et la précision de la reconnaissance fac
+- Version examinée : v1.22.0, datée du 7 novembre 2026 dans l’index de téléchargement, le journal des modifications et le tag git ; le dépôt n’a pas de GitHub Releases. Les binaires sont des builds x64, et l’image Docker prend en charge amd64 et arm64. L’installation nécessite un terminal. D’après le 
+- **Fichiers et sources.** D’après la FAQ, les images RAW sont gérées via un fichier JPG annexe ou l’aperçu intégré au fichier (lu avec exiftool). Le README mentionne aussi le transcodage vidéo, l’export de fichiers annexes XMP, un export de galerie statique, des sources en lecture seule et hors ligne
+- **Paramètres de ressources.** D’après la page de configuration, database.maxMemory vaut 2048 Mo par défaut, et 4096 Mo sont recommandés au-delà de 50 000 images. La FAQ donne comme règle empirique environ 20 % de la taille d’origine pour le dossier de stockage contenant les aperçus, et indique que l
+- Le serveur d’API peut à la place s’exécuter en local, sous la forme de l’image Docker xemle/home-gallery-api-server, et la configuration de la galerie peut le désigner ou désactiver chaque fonction d’IA. Home-Gallery est donc hybride dès l’installation et ne devient local que si vous hébergez le ser
+- Accès : d’après la FAQ, la galerie sert les images par défaut sans aucune authentification d’utilisateur, et la seule authentification intégrée est HTTP Basic Auth, que la FAQ juge peu sûre sans HTTPS. La page de configuration documente comme adresse d’écoute par défaut 0.0.0.0 sur le port 3000 ; sa
+- **Qualité de l’IA et vitesse.** Le README du serveur d’API nomme les modèles (MobileNet v1, Coco SSD et face-api.js), mais la pertinence de la recherche, la précision de la reconnaissance faciale et la vitesse n’ont pas été testées.
+- **Besoins matériels.** La documentation n’indique ni RAM ni CPU minimum pour la galerie. Elle donne un réglage de mémoire pour la base de données (2048 Mo par défaut), et d’après le README du serveur d’API, son backend le plus rapide, node, exige un CPU avec instructions AVX ; wasm (par défaut) et c
+- **Rythme des versions et support.** Le journal des modifications date les versions du 5 janvier 2025, du 14 août 2025, du 1er mars 2026 et du 7 novembre 2026, et le README décrit un projet privé mené sur le temps libre, sans aucune garantie. Les délais de réponse sur les issues n’ont pas été évalués
+- **Tests par plateforme.** La documentation indique que la plateforme la plus testée est Linux/Debian et que Mac et Windows sont à peine testés.
+- **Sauvegardes et synchronisation mobile.** D’après la FAQ, Home-Gallery n’offre ni synchronisation de fichiers depuis les appareils mobiles ni sauvegarde de vos images. La restauration à partir des fichiers de sauvegarde qu’elle cite (events.db plus les dossiers de configuration et de stockage) n’a 
+- Les fabricants de NAS proposent leurs propres applications photo. La page de Synology Photos, lue le 22 décembre 2026, indique que l’application fonctionne sur un NAS Synology, n’a pas d’offre premium, crée des albums automatiques à partir de la reconnaissance des visages et des objets, de la géoloc
+- [Photoview](/fr/power-local-llm/photoview-review)
+- Serveur (Docker), navigateur
+- Galerie basée sur des dossiers ; d’après son test, la reconnaissance faciale s’exécute dans le processus du serveur, alors que Home-Gallery confie cette étape à un serveur d’API
+- Lancez l’image Docker xemle/home-gallery-api-server (amd64 et arm64) et indiquez son adresse dans extractor.apiServer.url de gallery.config.yml ; la documentation donne le port 3001 en exemple. Vous pouvez aussi désactiver des fonctions avec extractor.apiServer.disable, qui accepte similarDetection,
+- Y a-t-il une connexion par défaut ?
+- Non. D’après la FAQ, la galerie sert les images par défaut sans aucune authentification d’utilisateur. L’option intégrée est HTTP Basic Auth, que la FAQ juge peu sûre sans HTTPS ; son avertissement s’applique donc si la galerie est accessible au-delà de votre réseau domestique. PromptQuorum n’a pas 
+- Combien de temps dure la première importation et quelle place faut-il ?
+- D’après la FAQ, la première importation peut prendre de quelques heures à quelques jours pour les images et de quelques jours à quelques semaines pour les vidéos, et le dossier de stockage avec les aperçus demande, en règle empirique, environ 20 % de la taille d’origine. La page de configuration ind
+- Synchronise-t-elle les photos du téléphone ou les sauvegarde-t-elle ?
+- Non. D’après la FAQ, Home-Gallery n’offre ni synchronisation de fichiers depuis les appareils mobiles ni sauvegarde de vos images ; elle recommande SyncThing pour la synchronisation et des outils comme BorgBackup ou Restic pour les sauvegardes. Elle indique de sauvegarder events.db (vos événements d
+- Home-Gallery est un moyen gratuit, sous licence MIT, de servir une grande archive de photos et de vidéos depuis votre propre serveur, avec étiquettes et découverte par IA. En revanche, l’installation demande un terminal, les fonctions d’IA envoient des aperçus à l’API publique du projet sauf si vous
+- [Site web de Home-Gallery](https://home-gallery.org/) — aperçu, plateformes et liens vers la documentation, lu le 22 décembre 2026.
+- [README de Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — motivation, démarrage rapide, limites, et sections sur les services externes et la confidentialité, lu le 22 décembre 2026.
+- [FAQ de Home-Gallery](https://home-gallery.org/docs/faq/index.html) — authentification, sauvegardes, API publique, stockage et désactivation de l’IA, lu le 22 décembre 2026.
+- [Documentation du serveur d’API](https://home-gallery.org/docs/api-server/index.html) — l’API publique et la mise en place locale avec Docker, lu le 22 décembre 2026.
+- [README du serveur d’API](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — modèles et backends, lu le 22 décembre 2026.
+- [Documentation de configuration](https://home-gallery.org/docs/configuration/index.html) — réglages du serveur, de l’authentification, de l’extracteur et de la base de données, lu le 22 décembre 2026.
+- [Guide d’installation du binaire](https://home-gallery.org/docs/install/binary.html) — plateformes, premier démarrage et notes de mise à jour, lu le 22 décembre 2026.
+- [Guide d’installation avec Docker Compose](https://home-gallery.org/docs/install/docker-compose.html) — galerie et serveur d’API côte à côte, lu le 22 décembre 2026.
+- [Journal des modifications](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — dates et changements de v1.19.0 à v1.22.0, lu le 22 décembre 2026.
+- [Home-Gallery sur GitHub](https://github.com/xemle/home-gallery/tags) — tags, licence et activité des commits, lu le 22 décembre 2026.
+- [Synology Photos](https://www.synology.com/fr-fr/dsm/feature/photos) — l’application photo du fabricant de NAS, d’après la page de Synology, lue le 22 décembre 2026.
+- [Home-Gallery sur un NAS Synology (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — un guide Docker tiers, écrit pour la v1.19.0, non testé par PromptQuorum, lu le 22 décembre 2026.
+- [Test de Photoview](/fr/power-local-llm/photoview-review) — une galerie auto-hébergée basée sur des dossiers, avec reconnaissance faciale dans le serveur.
+- [Test de LibrePhotos](/fr/power-local-llm/librephotos-review) — un gestionnaire de photos auto-hébergé sous licence MIT, dont les modèles d’IA s’exécutent sur votre propre ordinateur ou serveur.
+- [Test d’Ente Photos](/fr/power-local-llm/ente-photos-review) — un stockage de photos chiffré de bout en bout avec apprentissage automatique sur l’appareil.
+- Home-Galleryは、大量の写真や動画を閲覧・タグ付け・検索するために自分でホストする、無料のMITライセンスのWebギャラリーです。AI機能（類似画像検索、物体検出、顔認識）はAPIサーバーが処理し、READMEによるとデフォルトではプロジェクトの公開APIを使います。このレビューは、2026年12月22日に読み取ったプロジェクトのWebサイト、README、ドキュメント、FAQ、変更履歴、タグに基づいています。
+- **Home-Gallery（最新タグv1.22.0、2026年11月7日ビルド）は、大きな写真・動画フォルダーを自分でホストして使う、無料のMITライセンスのWebギャラリーで、タグ付けとAIによる画像探索を備えています。** インストーラーではなく、ターミナルから起動するバイナリまたはDockerイメージで動きます。
+- メンテナンス：最新タグはv1.22.0で、2026年11月7日にビルドされ、リポジトリへの最後のプッシュも同じ日なので、放置プロジェクトの警告は当てはまりません。変更履歴ではv1.19.0〜v1.22.0が2025年1月5日、2025年8月14日、2026年3月1日、2026年11月7日の日付です。リポジトリにGitHub Releasesはありません。
+- このレビューは、2026年12月22日に読み取ったプロジェクトのWebサイト、README、ドキュメント、FAQ、変更履歴、APIサーバーのREADME、タグに基づいています。PromptQuorumはHome-Galleryをインストールしていないため、速度、検索品質、顔認識の精度は評価していません。
+- 対象バージョン：v1.22.0。ダウンロード索引、変更履歴、gitタグのいずれでも2026年11月7日の日付です。リポジトリにGitHub Releasesはありません。バイナリはx64ビルドで、Dockerイメージはamd64とarm64に対応します。インストールにはターミナルが必要です。バイナリのインストールガイドによると、初回起動は遅く、macOSやWindowsのセキュリティソフトがアプリをブロックし、許可が必要になることがあります。SynologyのNASでDockerを使って動かす第三者のガイドがあります（そのページによるとv1.19.0向けに書かれたもの）。PromptQuoru
+- **ファイルとソース。** FAQによると、RAW画像はJPGのサイドカーファイル、またはファイルに埋め込まれたプレビュー（exiftoolで読み取り）で扱われます。READMEには、動画のトランスコード、XMPサイドカーの書き出し、静的ギャラリーの書き出し、読み取り専用・オフラインのソース、内容による重複検出も挙げられています。
+- **リソース設定。** 設定ページによると、database.maxMemoryの既定値は2048 MBで、5万枚を超える場合は4096 MBが推奨されています。FAQは、プレビューを含む保存フォルダーの目安として元のサイズの約20%を挙げ、初回インポートは画像で数時間から数日、動画で数日から数週間かかることがあると述べています。
+- APIサーバーはDockerイメージxemle/home-gallery-api-serverとしてローカルで動かすこともでき、ギャラリーの設定でそのサーバーを指定したり、各AI機能をオフにしたりできます。そのためHome-Galleryは初期状態ではハイブリッドで、APIサーバーを自分でホストして初めてローカルになります。APIサーバーのREADMEによると、モデルは類似度にMobileNet v1、物体検出にCoco SSD、顔検出にface-api.jsで、いずれもTensorFlow.js上で動きます。顔検出の出力例には、顔の枠と、年齢・性別・表情のスコアが含まれています。Home-G
+- アクセス：FAQによると、ギャラリーはデフォルトではユーザー認証なしで画像を配信し、組み込みの認証はHTTP Basic認証のみで、FAQはHTTPSなしでは安全でないとしています。設定ページには、既定のリッスンアドレスが0.0.0.0、ポートが3000と記載されているため、ユーザーやリバースプロキシを設定しない限り、そのポートに到達できるものはギャラリーを開けます（ドキュメントに対するPromptQuorumの解釈）。1.22.0の変更履歴にはプロキシへの信頼が既定でオフのserver.trustProxyオプションの追加が、1.21.0の変更履歴にはsource APIによる任意ファイルア
+- **AIの品質と速度。** APIサーバーのREADMEにはモデル（MobileNet v1、Coco SSD、face-api.js）が記載されていますが、検索の関連性、顔認識の精度、速度はテストしていません。
+- **ハードウェア要件。** ドキュメントには、ギャラリー本体の最小RAMやCPUは記載されていません。データベースのメモリ設定（既定2048 MB）はあり、APIサーバーのREADMEによると最速のバックエンドnodeにはAVX命令対応のCPUが必要で、wasm（既定）とcpuが他のバックエンドです。特定のデバイスで十分な速度が出るかはテストしていません。
+- **リリースの頻度とサポート。** 変更履歴の日付は2025年1月5日、2025年8月14日、2026年3月1日、2026年11月7日で、READMEは保証のない個人の余暇プロジェクトとしています。Issueへの応答時間は評価していません。
+- **プラットフォームごとのテスト状況。** ドキュメントは、最もテストされているのはLinux/Debianで、MacとWindowsはほとんどテストされていないと述べています。
+- **バックアップとモバイル同期。** FAQによると、Home-Galleryにはモバイル端末からのファイル同期も、写真のバックアップ機能もありません。そこで挙げられているバックアップ対象（events.dbと設定・保存フォルダー）からの復元はテストしていません。
+- NASメーカーは独自の写真アプリを提供しています。2026年12月22日に読み取ったSynology Photosのページによると、このアプリはSynology NASで動作し、プレミアム版はなく、顔・物体認識、位置情報、タグから自動でアルバムを作り、RAWに対応しています：[Synology Photos](https://www.synology.com/ja-jp/dsm/feature/photos)。
+- [Photoview](/ja/power-local-llm/photoview-review)
+- フォルダーベースのギャラリー。レビューによると顔認識はサーバー内で動作し、Home-Galleryはこの工程をAPIサーバーに任せます
+- Dockerイメージxemle/home-gallery-api-server（amd64とarm64）を実行し、gallery.config.ymlのextractor.apiServer.urlにそのアドレスを設定します。ドキュメントにはポート3001の例があります。extractor.apiServer.disableで機能を無効にすることもでき、similarDetection、objectDetection、faceDetectionを指定できます。FAQによると、この設定は新規インストールで有効です。既存のインストールでは、類似度・物体・顔のマッパーを無効にしてデータベースを再構築
+- いいえ。FAQによると、ギャラリーはデフォルトではユーザー認証なしで画像を配信します。組み込みの選択肢はHTTP Basic認証で、FAQはHTTPSなしでは安全でないとしているため、ギャラリーが自宅ネットワークの外から到達できる場合はその警告が当てはまります。PromptQuorumは認証設定をテストしていません。
+- 初回インポートにはどのくらい時間がかかり、どのくらいの容量が必要ですか。
+- FAQによると、初回インポートは画像で数時間から数日、動画で数日から数週間かかることがあり、プレビューを含む保存フォルダーには目安として元のメディアの約20%の容量が必要です。設定ページはdatabase.maxMemoryの既定を2048 MBとし、5万枚を超える場合は4096 MBを推奨しています。これらの数値はドキュメントに基づくもので、PromptQuorumは測定していません。
+- スマートフォンの写真を同期したり、バックアップしたりできますか。
+- いいえ。FAQによると、Home-Galleryにはモバイル端末からのファイル同期も写真のバックアップ機能もなく、同期にはSyncThing、バックアップにはBorgBackupやResticなどのツールを勧めています。バックアップするのはevents.db（手動のタグイベント）と設定・保存フォルダーで、それ以外は再作成できるとしています。PromptQuorumは復元をテストしていません。
+- Home-Galleryは、大きな写真・動画アーカイブを自分のサーバーから、タグ付けとAI探索つきで配信できる、無料のMITライセンスの方法です。一方で、セットアップにはターミナルが必要で、APIサーバーを自分でホストしない限りAI機能はプレビュー画像をプロジェクトの公開APIに送り、ギャラリーにはデフォルトでログインがなく、AIの品質についてはここでは何も確認できませんでした。リリースは頻繁ではありませんが最近のもので、最新タグv1.22.0は2026年11月7日の日付です。Dockerやコマンドラインになじみのあるセルフホスターに向いています。ダブルクリックで使えるアプリ、スマートフォンの
+- [Home-GalleryのWebサイト](https://home-gallery.org/) — 概要、対応プラットフォーム、ドキュメントへのリンク。2026年12月22日に読み取った。
+- [Home-GalleryのREADME](https://github.com/xemle/home-gallery/blob/master/README.md) — 動機、クイックスタート、制限、外部サービスとプライバシーの節。2026年12月22日に読み取った。
+- [Home-GalleryのFAQ](https://home-gallery.org/docs/faq/index.html) — 認証、バックアップ、公開API、ストレージ、AI機能の無効化。2026年12月22日に読み取った。
+- [APIサーバーのドキュメント](https://home-gallery.org/docs/api-server/index.html) — 公開APIとローカルのDocker構成。2026年12月22日に読み取った。
+- [APIサーバーのREADME](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — モデルとバックエンド。2026年12月22日に読み取った。
+- [設定ドキュメント](https://home-gallery.org/docs/configuration/index.html) — サーバー、認証、抽出器、データベースの設定。2026年12月22日に読み取った。
+- [バイナリのインストールガイド](https://home-gallery.org/docs/install/binary.html) — 対応プラットフォーム、初回起動、アップグレードの注意点。2026年12月22日に読み取った。
+- [Docker Composeのインストールガイド](https://home-gallery.org/docs/install/docker-compose.html) — ギャラリーとAPIサーバーを並べた構成。2026年12月22日に読み取った。
+- [変更履歴](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — v1.19.0からv1.22.0までのリリース日と変更点。2026年12月22日に読み取った。
+- [GitHubのHome-Gallery](https://github.com/xemle/home-gallery/tags) — タグ、ライセンス、コミットの動き。2026年12月22日に読み取った。
+- [Synology Photos](https://www.synology.com/ja-jp/dsm/feature/photos) — NASメーカー自身の写真アプリ。Synologyのページによる。2026年12月22日に読み取った。
+- [SynologyのNASでHome-Gallery（Marius Hosting）](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — 第三者によるDockerガイド。v1.19.0向けで、PromptQuorumは試していない。2026年12月22日に読み取った。
+- [Photoviewレビュー](/ja/power-local-llm/photoview-review) — フォルダーベースのセルフホスト型ギャラリーで、顔認識はサーバー内で動きます。
+- [LibrePhotosレビュー](/ja/power-local-llm/librephotos-review) — MITライセンスのセルフホスト型フォトマネージャーで、AIモデルは自分のコンピューターやサーバーで動きます。
+- [Ente Photosレビュー](/ja/power-local-llm/ente-photos-review) — エンドツーエンド暗号化の写真ストレージで、機械学習は端末上で動きます。
+- O Home-Gallery é uma galeria web gratuita com licença MIT que você hospeda por conta própria para navegar, etiquetar e pesquisar grandes coleções de fotos e vídeos. Seus recursos de IA (busca por imagens semelhantes, detecção de objetos e reconhecimento facial) são feitos por um servidor de API e, s
+- **O Home-Gallery (última tag v1.22.0, compilada em 7 de novembro de 2026) é uma galeria web gratuita com licença MIT, hospedada por você, para pastas grandes de fotos e vídeos, com etiquetas e descoberta de imagens por IA.** Ele roda com um binário iniciado no terminal ou uma imagem Docker, sem inst
+- Manutenção: a tag mais recente é a v1.22.0, compilada em 7 de novembro de 2026, e o último push no repositório foi no mesmo dia, então nenhum aviso de projeto abandonado se aplica. O histórico de alterações data da v1.19.0 à v1.22.0 em 5 de janeiro de 2025, 14 de agosto de 2025, 1º de março de 2026 
+- Esta análise se baseia no site, no README, na documentação, no FAQ, no histórico de alterações, no README do servidor de API e nas tags do projeto, lidos em 22 de dezembro de 2026. A PromptQuorum não instalou o Home-Gallery, então velocidade, qualidade da busca e precisão do reconhecimento facial nã
+- Versão analisada: v1.22.0, datada de 7 de novembro de 2026 no índice de downloads, no histórico de alterações e na tag do git; o repositório não tem GitHub Releases. Os binários são builds x64 e a imagem Docker oferece suporte a amd64 e arm64. A instalação exige um terminal. Segundo o guia de instal
+- **Arquivos e fontes.** Segundo o FAQ, imagens RAW são tratadas por um arquivo JPG auxiliar ou pela prévia incorporada ao arquivo (lida com o exiftool). O README também lista transcodificação de vídeo, exportação de arquivos XMP auxiliares, exportação de galeria estática, fontes somente leitura e off
+- **Configurações de recursos.** Segundo a página de configuração, database.maxMemory tem padrão de 2048 MB, com 4096 MB recomendados acima de 50.000 imagens. O FAQ dá como regra prática cerca de 20% do tamanho original para a pasta de armazenamento com as prévias e diz que a primeira importação pode 
+- O servidor de API pode rodar localmente, como a imagem Docker xemle/home-gallery-api-server, e a configuração da galeria pode apontar para ele ou desativar cada recurso de IA. Por isso o Home-Gallery é híbrido de fábrica e só fica local quando você hospeda o servidor de API. Segundo o README do serv
+- Acesso: segundo o FAQ, a galeria serve as imagens por padrão sem autenticação de usuário, e a única autenticação embutida é o HTTP Basic Auth, que o FAQ considera inseguro sem HTTPS. A página de configuração documenta como endereço de escuta padrão 0.0.0.0 na porta 3000; a menos que você configure u
+- **Qualidade da IA e velocidade.** O README do servidor de API cita os modelos (MobileNet v1, Coco SSD e face-api.js), mas relevância da busca, precisão do reconhecimento facial e velocidade não foram testadas.
+- **Requisitos de hardware.** A documentação não dá RAM nem CPU mínimas para a galeria. Ela dá uma configuração de memória do banco de dados (padrão 2048 MB) e, segundo o README do servidor de API, o backend mais rápido, node, exige uma CPU com instruções AVX; wasm (padrão) e cpu são os outros backend
+- **Ritmo de versões e suporte.** O histórico de alterações data os lançamentos de 5 de janeiro de 2025, 14 de agosto de 2025, 1º de março de 2026 e 7 de novembro de 2026, e o README o descreve como um projeto particular de tempo livre, sem qualquer garantia. Os tempos de resposta nos issues não foram
+- **Testes por plataforma.** A documentação diz que a plataforma mais testada é Linux/Debian e que Mac e Windows quase não foram testados.
+- **Backups e sincronização do celular.** Segundo o FAQ, o Home-Gallery não oferece sincronização de arquivos de dispositivos móveis nem backup das suas imagens. Restaurar a partir dos arquivos de backup que ele cita (events.db mais as pastas de configuração e armazenamento) não foi testado.
+- Fabricantes de NAS oferecem seus próprios apps de fotos. A página do Synology Photos, lida em 22 de dezembro de 2026, diz que o app roda em um NAS Synology, não tem nível premium, cria álbuns automáticos a partir do reconhecimento de rostos e objetos, da geolocalização e das etiquetas, e oferece sup
+- [Photoview](/pt/power-local-llm/photoview-review)
+- Servidor (Docker), navegador
+- Galeria baseada em pastas; segundo a análise dele, o reconhecimento facial roda dentro do processo do servidor, enquanto o Home-Gallery delega essa etapa a um servidor de API
+- Execute a imagem Docker xemle/home-gallery-api-server (amd64 e arm64) e informe o endereço dela em extractor.apiServer.url no gallery.config.yml; a documentação mostra a porta 3001 como exemplo. Você também pode desativar recursos com extractor.apiServer.disable, que aceita similarDetection, objectD
+- Não. Segundo o FAQ, a galeria serve as imagens por padrão sem autenticação de usuário. A opção embutida é o HTTP Basic Auth, que o FAQ considera inseguro sem HTTPS; por isso o aviso dele vale se a galeria for acessível além da sua rede doméstica. A PromptQuorum não testou as configurações de autenti
+- Quanto tempo leva a primeira importação e quanto espaço ela exige?
+- Segundo o FAQ, a primeira importação pode levar de horas a dias para imagens e de dias a semanas para vídeos, e a pasta de armazenamento com as prévias exige, como regra prática, cerca de 20% do tamanho original. A página de configuração lista database.maxMemory em 2048 MB por padrão e recomenda 409
+- Ele sincroniza as fotos do celular ou faz backup delas?
+- Não. Segundo o FAQ, o Home-Gallery não oferece sincronização de arquivos de dispositivos móveis nem backup das suas imagens; para sincronizar ele recomenda o SyncThing, e para backup ferramentas como BorgBackup ou Restic. Ele diz para fazer backup do events.db (seus eventos de etiquetas manuais) jun
+- O Home-Gallery é uma forma gratuita, com licença MIT, de servir um grande acervo de fotos e vídeos a partir do seu próprio servidor, com etiquetas e descoberta por IA. Em contrapartida, a configuração exige um terminal, os recursos de IA enviam imagens de prévia à API pública do projeto, a menos que
+- [Site do Home-Gallery](https://home-gallery.org/) — visão geral, plataformas e links da documentação, lido em 22 de dezembro de 2026.
+- [README do Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — motivação, início rápido, limites e as seções sobre serviços externos e privacidade, lido em 22 de dezembro de 2026.
+- [FAQ do Home-Gallery](https://home-gallery.org/docs/faq/index.html) — autenticação, backups, API pública, armazenamento e desativação dos recursos de IA, lido em 22 de dezembro de 2026.
+- [Documentação do servidor de API](https://home-gallery.org/docs/api-server/index.html) — a API pública e a configuração local com Docker, lida em 22 de dezembro de 2026.
+- [README do servidor de API](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — modelos e backends, lido em 22 de dezembro de 2026.
+- [Documentação de configuração](https://home-gallery.org/docs/configuration/index.html) — configurações de servidor, autenticação, extrator e banco de dados, lida em 22 de dezembro de 2026.
+- [Guia de instalação do binário](https://home-gallery.org/docs/install/binary.html) — plataformas, primeira inicialização e notas de atualização, lido em 22 de dezembro de 2026.
+- [Guia de instalação com Docker Compose](https://home-gallery.org/docs/install/docker-compose.html) — galeria e servidor de API lado a lado, lido em 22 de dezembro de 2026.
+- [Histórico de alterações](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — datas e mudanças da v1.19.0 à v1.22.0, lido em 22 de dezembro de 2026.
+- [Home-Gallery no GitHub](https://github.com/xemle/home-gallery/tags) — tags, licença e atividade de commits, lido em 22 de dezembro de 2026.
+- [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos) — o app de fotos do fabricante de NAS, segundo a página da Synology, lida em 22 de dezembro de 2026.
+- [Home-Gallery em um NAS Synology (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — um guia de Docker de terceiros, escrito para a v1.19.0, não testado pela PromptQuorum, lido em 22 de dezembro de 2026.
+- [Análise do Photoview](/pt/power-local-llm/photoview-review) — uma galeria auto-hospedada baseada em pastas, com reconhecimento facial dentro do servidor.
+- [Análise do LibrePhotos](/pt/power-local-llm/librephotos-review) — um gerenciador de fotos auto-hospedado com licença MIT, cujos modelos de IA rodam no seu próprio computador ou servidor.
+- [Análise do Ente Photos](/pt/power-local-llm/ente-photos-review) — armazenamento de fotos com criptografia de ponta a ponta e aprendizado de máquina no próprio dispositivo.
+- Home-Gallery معرض ويب مجاني بترخيص MIT تستضيفه بنفسك لتصفّح مجموعات كبيرة من الصور والفيديوهات ووسمها والبحث فيها. تتولى خادم API ميزات الذكاء الاصطناعي فيه (البحث عن صور مشابهة واكتشاف الكائنات والتعرّف على الوجوه)، وبحسب ملف README فإن الخيار الافتراضي هو واجهة API العامة للمشروع. تستند هذه المراج
+- **Home-Gallery (أحدث وسم v1.22.0، بُني في 7 نوفمبر 2026) معرض ويب مجاني بترخيص MIT تستضيفه بنفسك لمجلدات الصور والفيديوهات الكبيرة، مع الوسوم واكتشاف الصور بالذكاء الاصطناعي.** يعمل بملف تنفيذي يُشغَّل من الطرفية أو بصورة Docker، لا بمثبّت.
+- الصيانة: أحدث وسم هو v1.22.0 وقد بُني في 7 نوفمبر 2026، وكان آخر push إلى المستودع في اليوم نفسه، لذا لا ينطبق تحذير المشروع المتوقف. يؤرّخ سجل التغييرات الإصدارات من v1.19.0 إلى v1.22.0 في 5 يناير 2025 و14 أغسطس 2025 و1 مارس 2026 و7 نوفمبر 2026. ولا يحتوي المستودع على GitHub Releases.
+- تستند هذه المراجعة إلى موقع المشروع وملف README والوثائق والأسئلة الشائعة وسجل التغييرات وملف README الخاص بخادم API والوسوم، وقد قُرئت في 22 ديسمبر 2026. لم تثبّت PromptQuorum تطبيق Home-Gallery، لذا لم تُقيَّم السرعة ولا جودة البحث ولا دقة التعرّف على الوجوه.
+- النسخة المعتمدة في المراجعة: v1.22.0، وتاريخها 7 نوفمبر 2026 في فهرس التنزيل وسجل التغييرات ووسم git؛ ولا يحتوي المستودع على GitHub Releases. الملفات التنفيذية بنيات x64، وصورة Docker تدعم amd64 وarm64. يتطلب التثبيت طرفية. بحسب دليل تثبيت الملف التنفيذي فإن التشغيل الأول بطيء، وقد يحجب برنامج الأما
+- **الملفات والمصادر.** بحسب الأسئلة الشائعة، تُعالَج صور RAW عبر ملف JPG مرافق أو المعاينة المضمّنة في الملف (تُقرأ بأداة exiftool). ويذكر README أيضًا تحويل ترميز الفيديو وتصدير ملفات XMP المرافقة وتصدير معرض ثابت ومصادر للقراءة فقط أو دون اتصال، وكشف التكرار بحسب المحتوى.
+- **إعدادات الموارد.** بحسب صفحة الإعدادات، القيمة الافتراضية لـ database.maxMemory هي 2048 MB، ويُوصى بـ 4096 MB عند تجاوز 50,000 صورة. وتذكر الأسئلة الشائعة قاعدة تقريبية هي نحو 20% من الحجم الأصلي لمجلد التخزين الذي يضم المعاينات، وتقول إن الاستيراد الأول قد يستغرق من ساعات إلى أيام للصور ومن أيام 
+- يمكن تشغيل خادم API محليًا بدلًا من ذلك، بصورة Docker باسم xemle/home-gallery-api-server، وتستطيع إعدادات المعرض الإشارة إليه أو إيقاف كل ميزة ذكاء اصطناعي. لذلك فإن Home-Gallery هجين افتراضيًا، ولا يصبح محليًا إلا إذا استضفت خادم API بنفسك. بحسب README الخاص بخادم API فإن النماذج هي MobileNet v1 لل
+- الوصول: بحسب الأسئلة الشائعة، يقدّم المعرض الصور افتراضيًا دون أي مصادقة للمستخدمين، والمصادقة المدمجة الوحيدة هي HTTP Basic Auth التي تصفها الأسئلة الشائعة بأنها غير آمنة دون HTTPS. وتذكر صفحة الإعدادات أن عنوان الاستماع الافتراضي هو 0.0.0.0 على المنفذ 3000، وبالتالي فما لم تُعدّ مستخدمين أو وكيلًا
+- **جودة الذكاء الاصطناعي والسرعة.** يذكر README الخاص بخادم API النماذج (MobileNet v1 وCoco SSD وface-api.js)، لكن لم تُختبر صلة نتائج البحث ولا دقة التعرّف على الوجوه ولا السرعة.
+- **متطلبات العتاد.** لا تذكر الوثائق حدًّا أدنى لذاكرة RAM أو المعالج للمعرض. وهي تذكر إعدادًا لذاكرة قاعدة البيانات (الافتراضي 2048 MB)، وبحسب README الخاص بخادم API فإن أسرع واجهة خلفية، node، تحتاج إلى معالج يدعم تعليمات AVX، بينما wasm (الافتراضية) وcpu هما الواجهتان الأخريان. ولم يُختبر ما إذا ك
+- **وتيرة الإصدارات والدعم.** يؤرّخ سجل التغييرات الإصدارات في 5 يناير 2025 و14 أغسطس 2025 و1 مارس 2026 و7 نوفمبر 2026، ويصفه README بأنه مشروع شخصي في وقت الفراغ دون أي ضمان. ولم تُقيَّم أوقات الاستجابة في issues.
+- **اختبار المنصات.** تقول الوثائق إن المنصة الأكثر اختبارًا هي Linux/Debian وإن Mac وWindows بالكاد اختُبرتا.
+- **النسخ الاحتياطي والمزامنة من الهاتف.** بحسب الأسئلة الشائعة لا يوفّر Home-Gallery مزامنة للملفات من الأجهزة المحمولة ولا نسخًا احتياطيًا لصورك. ولم تُختبر الاستعادة من ملفات النسخ الاحتياطي التي تذكرها (events.db مع مجلدي الإعدادات والتخزين).
+- تقدّم الشركات المصنّعة لأجهزة NAS تطبيقات صور خاصة بها. تقول صفحة Synology Photos، التي قُرئت في 22 ديسمبر 2026، إن التطبيق يعمل على Synology NAS وليس له مستوى مميز، وينشئ ألبومات تلقائية من التعرّف على الوجوه والكائنات والموقع الجغرافي والوسوم، ويدعم RAW: [Synology Photos](https://www.synology.com/
+- [Photoview](/ar/power-local-llm/photoview-review)
+- معرض قائم على المجلدات؛ بحسب مراجعته يعمل التعرّف على الوجوه داخل عملية الخادم، بينما يوكل Home-Gallery هذه الخطوة إلى خادم API
+- شغّل صورة Docker باسم xemle/home-gallery-api-server (تدعم amd64 وarm64) واكتب عنوانها في extractor.apiServer.url داخل gallery.config.yml؛ وتعرض الوثائق المنفذ 3001 مثالًا. ويمكنك أيضًا إيقاف الميزات عبر extractor.apiServer.disable الذي يقبل similarDetection وobjectDetection وfaceDetection. بحسب الأس
+- هل يوجد تسجيل دخول افتراضيًا؟
+- لا. بحسب الأسئلة الشائعة يقدّم المعرض الصور افتراضيًا دون أي مصادقة للمستخدمين. والخيار المدمج هو HTTP Basic Auth التي تصفها الأسئلة الشائعة بأنها غير آمنة دون HTTPS، فينطبق تحذيرها إذا كان المعرض متاحًا خارج شبكتك المنزلية. ولم تختبر PromptQuorum إعدادات المصادقة.
+- كم يستغرق الاستيراد الأول وكم مساحة يحتاج؟
+- بحسب الأسئلة الشائعة قد يستغرق الاستيراد الأول من ساعات إلى أيام للصور ومن أيام إلى أسابيع للفيديوهات، ويحتاج مجلد التخزين الذي يضم المعاينات إلى نحو 20% من حجم الوسائط الأصلي كقاعدة تقريبية. وتذكر صفحة الإعدادات أن القيمة الافتراضية لـ database.maxMemory هي 2048 MB وتوصي بـ 4096 MB عند تجاوز 50,000
+- هل يزامن صور الهاتف أو ينسخها احتياطيًا؟
+- لا. بحسب الأسئلة الشائعة لا يوفّر Home-Gallery مزامنة للملفات من الأجهزة المحمولة ولا نسخًا احتياطيًا لصورك؛ وتوصي بـ SyncThing للمزامنة وبأدوات مثل BorgBackup أو Restic للنسخ الاحتياطي. وتقول بنسخ events.db (أحداث الوسوم اليدوية) احتياطيًا مع مجلدي الإعدادات والتخزين؛ ويمكن إعادة إنشاء كل ما عدا ذل
+- Home-Gallery طريقة مجانية وبترخيص MIT لتقديم أرشيف كبير من الصور والفيديوهات من خادمك الخاص، مع الوسوم والاكتشاف بالذكاء الاصطناعي. في المقابل يتطلب الإعداد طرفية، وترسل ميزات الذكاء الاصطناعي صور المعاينة إلى واجهة API العامة للمشروع ما لم تستضف خادم API بنفسك، ولا يوجد تسجيل دخول افتراضي في المعرض
+- [موقع Home-Gallery](https://home-gallery.org/) — نظرة عامة والمنصات وروابط الوثائق، قُرئ في 22 ديسمبر 2026.
+- [README الخاص بـ Home-Gallery](https://github.com/xemle/home-gallery/blob/master/README.md) — الدافع والبدء السريع والحدود وقسما الخدمات الخارجية والخصوصية، قُرئ في 22 ديسمبر 2026.
+- [الأسئلة الشائعة لـ Home-Gallery](https://home-gallery.org/docs/faq/index.html) — المصادقة والنسخ الاحتياطي وواجهة API العامة والتخزين وإيقاف ميزات الذكاء الاصطناعي، قُرئ في 22 ديسمبر 2026.
+- [وثائق خادم API](https://home-gallery.org/docs/api-server/index.html) — واجهة API العامة وإعداد Docker المحلي، قُرئ في 22 ديسمبر 2026.
+- [README الخاص بخادم API](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — النماذج والواجهات الخلفية، قُرئ في 22 ديسمبر 2026.
+- [وثائق الإعدادات](https://home-gallery.org/docs/configuration/index.html) — إعدادات الخادم والمصادقة والمستخرِج وقاعدة البيانات، قُرئ في 22 ديسمبر 2026.
+- [دليل تثبيت الملف التنفيذي](https://home-gallery.org/docs/install/binary.html) — المنصات والتشغيل الأول وملاحظات الترقية، قُرئ في 22 ديسمبر 2026.
+- [دليل التثبيت عبر Docker Compose](https://home-gallery.org/docs/install/docker-compose.html) — المعرض وخادم API جنبًا إلى جنب، قُرئ في 22 ديسمبر 2026.
+- [سجل التغييرات](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — تواريخ الإصدارات والتغييرات من v1.19.0 إلى v1.22.0، قُرئ في 22 ديسمبر 2026.
+- [Home-Gallery على GitHub](https://github.com/xemle/home-gallery/tags) — الوسوم والترخيص ونشاط الـ commits، قُرئ في 22 ديسمبر 2026.
+- [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos) — تطبيق الصور الخاص بالشركة المصنّعة لـ NAS بحسب صفحة Synology، قُرئ في 22 ديسمبر 2026.
+- [Home-Gallery على Synology NAS (Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — دليل Docker من جهة خارجية، كُتب للإصدار v1.19.0 ولم تختبره PromptQuorum، قُرئ في 22 ديسمبر 2026.
+- [مراجعة Photoview](/ar/power-local-llm/photoview-review) — معرض مستضاف ذاتيًا قائم على المجلدات مع تعرّف على الوجوه داخل الخادم.
+- [مراجعة LibrePhotos](/ar/power-local-llm/librephotos-review) — مدير صور مستضاف ذاتيًا بترخيص MIT تعمل نماذج الذكاء الاصطناعي فيه على حاسوبك أو خادمك.
+- [مراجعة Ente Photos](/ar/power-local-llm/ente-photos-review) — تخزين صور بتشفير تام بين الطرفين مع تعلّم آلي على الجهاز.
+- Home-Gallery 是一款免费、采用 MIT 许可证的网页图库，由你自己托管，用来浏览、打标签和搜索大量照片与视频。它的 AI 功能（相似图片搜索、物体检测和人脸识别）由 API 服务器完成，而按 README 所述，默认使用的是项目的公共 API。本评测基于 2026 年 12 月 22 日读取的项目官网、README、文档、常见问题、更新日志和标签。
+- **Home-Gallery（最新标签 v1.22.0，构建于 2026 年 11 月 7 日）是一款免费、采用 MIT 许可证的网页图库，由你自己托管，用于大型照片和视频文件夹，支持标签和 AI 图片发现。** 它通过终端启动的二进制文件或 Docker 镜像运行，而不是安装程序。
+- 维护情况：最新标签是 v1.22.0，构建于 2026 年 11 月 7 日，仓库最近一次推送也在同一天，因此不适用停更警告。更新日志把 v1.19.0 到 v1.22.0 的日期记为 2025 年 1 月 5 日、2025 年 8 月 14 日、2026 年 3 月 1 日和 2026 年 11 月 7 日。该仓库没有 GitHub Releases。
+- 本评测基于 2026 年 12 月 22 日读取的项目官网、README、文档、常见问题、更新日志、API 服务器 README 和标签。PromptQuorum 没有安装 Home-Gallery，因此未评估速度、搜索质量和人脸识别准确度。
+- 评测版本：v1.22.0，下载索引、更新日志和 git 标签上的日期均为 2026 年 11 月 7 日；该仓库没有 GitHub Releases。二进制文件是 x64 构建，Docker 镜像支持 amd64 和 arm64。安装需要终端。根据二进制安装指南，首次启动较慢，macOS 或 Windows 的安全软件可能拦截该应用，需要手动放行。有一份第三方指南介绍如何在 Synology NAS 上用 Docker 运行它（按其页面所述为 v1.19.0 编写）；PromptQuorum 没有测试过。在项目网站和已阅读的文档中没有找到独立的隐私政策页面；隐私相关说明见 README、常见问
+- **文件与来源。** 按常见问题所述，RAW 图片通过 JPG 附属文件或文件内嵌的预览图（用 exiftool 读取）处理。README 还列出了视频转码、XMP 附属文件导出、静态图库导出、只读和离线来源，以及按内容检测重复文件。
+- **资源设置。** 按配置页面所述，database.maxMemory 默认值为 2048 MB，超过 5 万张图片时建议 4096 MB。常见问题给出的经验值是：带预览的存储文件夹约为原始大小的 20%，并称首次导入图片可能需要数小时到数天，视频则需要数天到数周。
+- API 服务器也可以作为 Docker 镜像 xemle/home-gallery-api-server 在本地运行，图库配置可以指向它，或关闭每一项 AI 功能。因此 Home-Gallery 开箱即为混合模式，自行托管 API 服务器后才是本地模式。按 API 服务器 README 所述，所用模型为：相似度用 MobileNet v1，物体检测用 Coco SSD，人脸检测用 face-api.js，均基于 TensorFlow.js；其人脸检测输出示例包含人脸框以及年龄、性别和表情的分值。Home-Gallery 会从这些输出中保存什么，未作检查。反向地理编码时，图库会向 OpenStr
+- 访问方面：按常见问题所述，图库默认不经任何用户认证就提供图片，内置的认证只有 HTTP Basic 认证，常见问题称其在没有 HTTPS 时不安全。配置页面记载的默认监听地址是 0.0.0.0、端口 3000，因此除非你配置用户或反向代理，能连到该端口的任何设备都能打开图库（这是 PromptQuorum 对文档的理解）。1.22.0 的更新日志新增了 server.trustProxy 选项，默认不信任代理；1.21.0 的更新日志列出了对通过 source API 任意访问文件问题的修复；PromptQuorum 没有评估这两项。
+- **AI 质量与速度。** API 服务器 README 列出了模型（MobileNet v1、Coco SSD 和 face-api.js），但搜索相关性、人脸识别准确度和速度均未测试。
+- **硬件需求。** 文档没有给出图库本身的最低内存或 CPU 要求，只给出数据库内存设置（默认 2048 MB）；按 API 服务器 README 所述，其最快的后端 node 需要支持 AVX 指令的 CPU，wasm（默认）和 cpu 是另外两个后端。具体设备是否足够快，未测试。
+- **发布节奏与支持。** 更新日志把版本日期记为 2025 年 1 月 5 日、2025 年 8 月 14 日、2026 年 3 月 1 日和 2026 年 11 月 7 日，README 称其为没有任何担保的个人业余项目。Issue 的响应时间未评估。
+- **各平台的测试情况。** 文档称测试最充分的平台是 Linux/Debian，Mac 和 Windows 几乎没有测试。
+- **备份与手机同步。** 按常见问题所述，Home-Gallery 不提供来自移动设备的文件同步，也不备份你的图片。从其所列备份文件（events.db 加配置和存储文件夹）恢复的过程未测试。
+- NAS 厂商自带照片应用。2026 年 12 月 22 日读取的 Synology Photos 页面称，该应用运行在 Synology NAS 上，没有高级版，会根据人脸和物体识别、地理位置和标签自动生成相册，并支持 RAW：[Synology Photos](https://www.synology.com/en-global/dsm/feature/photos)。
+- [Photoview](/zh/power-local-llm/photoview-review)
+- 基于文件夹的图库；据其评测，人脸识别在服务器进程内运行，而 Home-Gallery 把这一步交给 API 服务器
+- 运行 Docker 镜像 xemle/home-gallery-api-server（支持 amd64 和 arm64），并在 gallery.config.yml 的 extractor.apiServer.url 中填入它的地址；文档给出了端口 3001 的示例。也可以用 extractor.apiServer.disable 关闭功能，可选值为 similarDetection、objectDetection 和 faceDetection。按常见问题所述，该设置适用于全新安装；已有的安装还需要停用相似度、物体和人脸这三个映射器，并重建数据库。
+- 没有。按常见问题所述，图库默认不经任何用户认证就提供图片。内置选项是 HTTP Basic 认证，常见问题称其在没有 HTTPS 时不安全，因此如果图库能从家庭网络之外访问，这一警告就适用。PromptQuorum 没有测试认证设置。
+- 按常见问题所述，首次导入图片可能需要数小时到数天，视频则需要数天到数周；带预览的存储文件夹按经验值需要约原始媒体大小的 20%。配置页面把 database.maxMemory 默认值列为 2048 MB，并建议超过 5 万张图片时使用 4096 MB。这些数字来自文档，PromptQuorum 没有测量。
+- 不能。按常见问题所述，Home-Gallery 不提供来自移动设备的文件同步，也不备份你的图片；它推荐用 SyncThing 同步，用 BorgBackup 或 Restic 等工具备份。它称应备份 events.db（你手动打的标签事件）以及配置和存储文件夹，其余内容都可以重新生成。PromptQuorum 没有测试恢复过程。
+- Home-Gallery 是一种免费、采用 MIT 许可证的方式，可以从你自己的服务器提供大型照片和视频档案，并带有标签和 AI 发现功能。另一方面，部署需要终端，除非你自己托管 API 服务器，否则 AI 功能会把预览图发送到项目的公共 API，图库默认没有登录，而且关于 AI 质量的说法这里都无法核实。版本发布不频繁，但并不过时：最新标签 v1.22.0 的日期是 2026 年 11 月 7 日。它适合习惯使用 Docker 或命令行的自托管用户；想要双击即用的应用、手机备份或开箱即完全本地的 AI 的用户，应该另选其他工具。
+- [Home-Gallery 官网](https://home-gallery.org/) — 概览、平台和文档链接，2026 年 12 月 22 日读取。
+- [Home-Gallery README](https://github.com/xemle/home-gallery/blob/master/README.md) — 动机、快速开始、限制，以及外部服务与隐私章节，2026 年 12 月 22 日读取。
+- [Home-Gallery 常见问题](https://home-gallery.org/docs/faq/index.html) — 认证、备份、公共 API、存储以及关闭 AI 功能，2026 年 12 月 22 日读取。
+- [API 服务器文档](https://home-gallery.org/docs/api-server/index.html) — 公共 API 与本地 Docker 部署，2026 年 12 月 22 日读取。
+- [API 服务器 README](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — 模型与后端，2026 年 12 月 22 日读取。
+- [配置文档](https://home-gallery.org/docs/configuration/index.html) — 服务器、认证、提取器和数据库设置，2026 年 12 月 22 日读取。
+- [二进制安装指南](https://home-gallery.org/docs/install/binary.html) — 平台、首次启动和升级说明，2026 年 12 月 22 日读取。
+- [Docker Compose 安装指南](https://home-gallery.org/docs/install/docker-compose.html) — 图库与 API 服务器并排部署，2026 年 12 月 22 日读取。
+- [更新日志](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — v1.19.0 到 v1.22.0 的发布日期和改动，2026 年 12 月 22 日读取。
+- [GitHub 上的 Home-Gallery](https://github.com/xemle/home-gallery/tags) — 标签、许可证和提交活动，2026 年 12 月 22 日读取。
+- [Synology Photos](https://www.synology.com/en-global/dsm/feature/photos) — NAS 厂商自己的照片应用，据 Synology 页面，2026 年 12 月 22 日读取。
+- [在 Synology NAS 上运行 Home-Gallery（Marius Hosting）](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — 第三方 Docker 指南，为 v1.19.0 编写，PromptQuorum 未测试，2026 年 12 月 22 日读取。
+- [Photoview 评测](/zh/power-local-llm/photoview-review) — 基于文件夹的自托管图库，人脸识别在服务器内运行。
+- [LibrePhotos 评测](/zh/power-local-llm/librephotos-review) — 采用 MIT 许可证的自托管照片管理器，AI 模型在你自己的电脑或服务器上运行。
+- [Ente Photos 评测](/zh/power-local-llm/ente-photos-review) — 端到端加密的照片存储，机器学习在设备上运行。
+- Home-Gallery는 많은 사진과 동영상을 둘러보고 태그를 붙이고 검색하기 위해 직접 운영하는 무료 MIT 라이선스 웹 갤러리입니다. AI 기능(유사 이미지 검색, 객체 감지, 얼굴 인식)은 API 서버가 처리하며, README에 따르면 기본값은 프로젝트의 공개 API입니다. 이 리뷰는 2026년 12월 22일에 읽은 웹사이트, README, 문서, FAQ, 변경 이력, 태그를 바탕으로 합니다.
+- **Home-Gallery(최신 태그 v1.22.0, 2026년 11월 7일 빌드)는 큰 사진·동영상 폴더를 위해 직접 운영하는 무료 MIT 라이선스 웹 갤러리로, 태그와 AI 이미지 탐색을 제공합니다.** 설치 프로그램이 아니라 터미널에서 시작하는 바이너리 또는 Docker 이미지로 실행합니다.
+- 유지 관리: 최신 태그는 v1.22.0으로 2026년 11월 7일에 빌드되었고 저장소의 마지막 푸시도 같은 날이므로 개발 중단 경고는 적용되지 않습니다. 변경 이력은 v1.19.0부터 v1.22.0까지의 날짜를 2025년 1월 5일, 2025년 8월 14일, 2026년 3월 1일, 2026년 11월 7일로 적고 있습니다. 저장소에는 GitHub Releases가 없습니다.
+- 이 리뷰는 2026년 12월 22일에 읽은 프로젝트의 웹사이트, README, 문서, FAQ, 변경 이력, API 서버 README, 태그를 바탕으로 합니다. PromptQuorum은 Home-Gallery를 설치하지 않았으므로 속도, 검색 품질, 얼굴 인식 정확도는 평가하지 않았습니다.
+- 리뷰한 버전: v1.22.0으로, 다운로드 색인, 변경 이력, git 태그 모두 2026년 11월 7일로 표시됩니다. 저장소에 GitHub Releases는 없습니다. 바이너리는 x64 빌드이며 Docker 이미지는 amd64와 arm64를 지원합니다. 설치에는 터미널이 필요합니다. 바이너리 설치 가이드에 따르면 첫 실행은 느리며, macOS나 Windows의 보안 소프트웨어가 앱을 차단해 직접 허용해야 할 수 있습니다. Synology NAS에서 Docker로 실행하는 제3자 가이드가 있습니다(해당 페이지에 따르면 v1.19.0용
+- **파일과 소스.** FAQ에 따르면 RAW 이미지는 JPG 사이드카 파일 또는 파일에 내장된 미리보기(exiftool로 읽음)로 처리됩니다. README에는 동영상 트랜스코딩, XMP 사이드카 내보내기, 정적 갤러리 내보내기, 읽기 전용·오프라인 소스, 내용 기반 중복 감지도 나와 있습니다.
+- **리소스 설정.** 설정 페이지에 따르면 database.maxMemory의 기본값은 2048 MB이며, 이미지가 5만 장을 넘으면 4096 MB가 권장됩니다. FAQ는 미리보기를 담은 저장 폴더에 대해 원본 크기의 약 20%라는 경험칙을 제시하고, 첫 가져오기는 이미지는 몇 시간에서 며칠, 동영상은 며칠에서 몇 주가 걸릴 수 있다고 말합니다.
+- API 서버는 대신 Docker 이미지 xemle/home-gallery-api-server로 로컬에서 실행할 수 있고, 갤러리 설정에서 그 서버를 지정하거나 각 AI 기능을 끌 수 있습니다. 따라서 Home-Gallery는 기본 상태에서는 하이브리드이고, API 서버를 직접 운영하면 로컬이 됩니다. API 서버 README에 따르면 모델은 유사도에 MobileNet v1, 객체 감지에 Coco SSD, 얼굴 감지에 face-api.js이며, 모두 TensorFlow.js 기반입니다. 얼굴 감지 출력 예시에는 얼굴 상자와 나이, 성
+- 접근: FAQ에 따르면 갤러리는 기본적으로 사용자 인증 없이 이미지를 제공하고, 내장 인증은 HTTP Basic 인증뿐이며 FAQ는 HTTPS 없이는 안전하지 않다고 말합니다. 설정 페이지에는 기본 수신 주소가 0.0.0.0, 포트가 3000으로 문서화되어 있으므로, 사용자나 리버스 프록시를 설정하지 않으면 그 포트에 닿는 모든 것이 갤러리를 열 수 있습니다(문서에 대한 PromptQuorum의 해석). 1.22.0 변경 이력에는 프록시 신뢰가 기본적으로 꺼진 server.trustProxy 옵션의 추가가, 1.21.0 변경 이력에
+- **AI 품질과 속도.** API 서버 README에 모델(MobileNet v1, Coco SSD, face-api.js)이 나와 있지만, 검색 관련도, 얼굴 인식 정확도, 속도는 테스트하지 않았습니다.
+- **하드웨어 요구 사항.** 문서에는 갤러리의 RAM·CPU 최소 사양이 나와 있지 않습니다. 데이터베이스 메모리 설정(기본 2048 MB)은 나와 있고, API 서버 README에 따르면 가장 빠른 백엔드인 node에는 AVX 명령을 지원하는 CPU가 필요하며 wasm(기본값)과 cpu가 다른 백엔드입니다. 특정 기기가 충분히 빠른지는 테스트하지 않았습니다.
+- **릴리스 주기와 지원.** 변경 이력의 날짜는 2025년 1월 5일, 2025년 8월 14일, 2026년 3월 1일, 2026년 11월 7일이며, README는 보증이 전혀 없는 개인 여가 프로젝트라고 설명합니다. 이슈 응답 시간은 평가하지 않았습니다.
+- **플랫폼별 테스트.** 문서는 가장 많이 테스트된 플랫폼이 Linux/Debian이며 Mac과 Windows는 거의 테스트되지 않았다고 말합니다.
+- **백업과 모바일 동기화.** FAQ에 따르면 Home-Gallery는 모바일 기기의 파일 동기화도, 사진 백업도 제공하지 않습니다. FAQ가 언급한 백업 파일(events.db와 설정·저장 폴더)로 복원하는 과정은 테스트하지 않았습니다.
+- NAS 제조사는 자체 사진 앱을 제공합니다. 2026년 12월 22일에 읽은 Synology Photos 페이지에 따르면 이 앱은 Synology NAS에서 실행되고, 프리미엄 요금제가 없으며, 얼굴·객체 인식, 위치 정보, 태그로 자동 앨범을 만들고, RAW를 지원합니다: [Synology Photos](https://www.synology.com/ko-kr/dsm/feature/photos).
+- [Photoview](/ko/power-local-llm/photoview-review)
+- 폴더 기반 갤러리. 리뷰에 따르면 얼굴 인식이 서버 프로세스 안에서 실행되지만, Home-Gallery는 이 단계를 API 서버에 맡깁니다
+- Docker 이미지 xemle/home-gallery-api-server(amd64, arm64)를 실행하고 gallery.config.yml의 extractor.apiServer.url에 그 주소를 지정합니다. 문서에는 포트 3001 예시가 있습니다. extractor.apiServer.disable로 기능을 끌 수도 있으며, similarDetection, objectDetection, faceDetection을 지정할 수 있습니다. FAQ에 따르면 이 설정은 새로 설치한 경우에 동작하며, 기존 설치에서는 유사도·객체·얼굴 매퍼
+- 아니요. FAQ에 따르면 갤러리는 기본적으로 사용자 인증 없이 이미지를 제공합니다. 내장 옵션은 HTTP Basic 인증이며 FAQ는 HTTPS 없이는 안전하지 않다고 말하므로, 갤러리가 집 네트워크 밖에서 접근 가능하다면 그 경고가 적용됩니다. PromptQuorum은 인증 설정을 테스트하지 않았습니다.
+- 첫 가져오기는 얼마나 걸리고 공간은 얼마나 필요합니까?
+- FAQ에 따르면 첫 가져오기는 이미지는 몇 시간에서 며칠, 동영상은 며칠에서 몇 주가 걸릴 수 있고, 미리보기를 담은 저장 폴더는 경험칙으로 원본 미디어 크기의 약 20%가 필요합니다. 설정 페이지는 database.maxMemory 기본값을 2048 MB로 적고, 이미지가 5만 장을 넘으면 4096 MB를 권장합니다. 이 수치는 문서에서 가져온 것이며 PromptQuorum이 측정하지 않았습니다.
+- 아니요. FAQ에 따르면 Home-Gallery는 모바일 기기의 파일 동기화도 사진 백업도 제공하지 않으며, 동기화에는 SyncThing, 백업에는 BorgBackup이나 Restic 같은 도구를 권합니다. events.db(수동 태그 이벤트)를 설정·저장 폴더와 함께 백업하라고 하며, 나머지는 다시 만들 수 있다고 합니다. PromptQuorum은 복원을 테스트하지 않았습니다.
+- Home-Gallery는 큰 사진·동영상 보관함을 내 서버에서 태그와 AI 탐색 기능과 함께 제공하는 무료 MIT 라이선스 방법입니다. 반면 설치에는 터미널이 필요하고, API 서버를 직접 운영하지 않으면 AI 기능이 미리보기 이미지를 프로젝트의 공개 API로 보내며, 갤러리에는 기본 로그인이 없고, AI 품질에 관한 주장은 여기서 확인할 수 없었습니다. 릴리스는 드물지만 최근의 것으로, 최신 태그 v1.22.0은 2026년 11월 7일자입니다. Docker나 명령줄에 익숙한 셀프 호스팅 사용자에게 적합하며, 더블클릭으로 쓰는 앱,
+- [Home-Gallery 웹사이트](https://home-gallery.org/) — 개요, 플랫폼, 문서 링크. 2026년 12월 22일에 읽음.
+- [Home-Gallery README](https://github.com/xemle/home-gallery/blob/master/README.md) — 동기, 빠른 시작, 한계, 외부 서비스와 개인정보 항목. 2026년 12월 22일에 읽음.
+- [Home-Gallery FAQ](https://home-gallery.org/docs/faq/index.html) — 인증, 백업, 공개 API, 저장 공간, AI 기능 끄기. 2026년 12월 22일에 읽음.
+- [API 서버 문서](https://home-gallery.org/docs/api-server/index.html) — 공개 API와 로컬 Docker 구성. 2026년 12월 22일에 읽음.
+- [API 서버 README](https://github.com/xemle/home-gallery/blob/master/packages/api-server/README.md) — 모델과 백엔드. 2026년 12월 22일에 읽음.
+- [설정 문서](https://home-gallery.org/docs/configuration/index.html) — 서버, 인증, 추출기, 데이터베이스 설정. 2026년 12월 22일에 읽음.
+- [바이너리 설치 가이드](https://home-gallery.org/docs/install/binary.html) — 플랫폼, 첫 실행, 업그레이드 안내. 2026년 12월 22일에 읽음.
+- [Docker Compose 설치 가이드](https://home-gallery.org/docs/install/docker-compose.html) — 갤러리와 API 서버를 나란히 구성. 2026년 12월 22일에 읽음.
+- [변경 이력](https://github.com/xemle/home-gallery/blob/master/CHANGELOG.md) — v1.19.0부터 v1.22.0까지의 릴리스 날짜와 변경 사항. 2026년 12월 22일에 읽음.
+- [GitHub의 Home-Gallery](https://github.com/xemle/home-gallery/tags) — 태그, 라이선스, 커밋 활동. 2026년 12월 22일에 읽음.
+- [Synology Photos](https://www.synology.com/ko-kr/dsm/feature/photos) — NAS 제조사의 자체 사진 앱, Synology 페이지에 따름. 2026년 12월 22일에 읽음.
+- [Synology NAS에서 Home-Gallery 실행(Marius Hosting)](https://mariushosting.com/how-to-install-home-gallery-on-your-synology-nas/) — 제3자의 Docker 가이드. v1.19.0용이며 PromptQuorum은 테스트하지 않음. 2026년 12월 22일에 읽음.
+- [Photoview 리뷰](/ko/power-local-llm/photoview-review) — 서버 안에서 얼굴 인식이 실행되는 폴더 기반 셀프 호스팅 갤러리.
+- [LibrePhotos 리뷰](/ko/power-local-llm/librephotos-review) — AI 모델이 내 컴퓨터나 서버에서 실행되는 MIT 라이선스 셀프 호스팅 사진 관리자.
+- [Ente Photos 리뷰](/ko/power-local-llm/ente-photos-review) — 종단간 암호화 사진 저장소로, 머신러닝은 기기에서 실행됩니다.
