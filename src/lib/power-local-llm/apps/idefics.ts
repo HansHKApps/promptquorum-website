@@ -14,7 +14,7 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'],
   worksWith: null,
   engine: 'library',
-  license: 'Apache 2.0',
+  license: 'Apache 2.0 (Idefics2/3 cards; Idefics3 backbone: Llama 3.1 terms)', // Idefics3-8B-Llama3 card says Apache 2.0, backbone under Meta's Llama 3.1 Community License; original Idefics-9b/80b: non-commercial research licence for LLaMA(1) weights. Read 2026-12-22, see /power-local-llm/idefics-review
   price: 'free',
   hardware: { ramGb: null, vramGb: 18, cpuOnly: false }, // per huggingface.co/HuggingFaceM4/idefics-9b-instruct model card + HF's automated model-memory estimate (~16.4GB for float16/bfloat16 inference of the 9B variant, rounded up for overhead); the 80B variant needs far more — no official RAM figure published, verified 2026-09-13
   stars: null,
@@ -36,5 +36,5 @@ export const app: ToolRecord = {
   reviewSlug: 'idefics-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { multiImage: true },
-  lastVerifiedDate: '2026-10-19', // Verified against HuggingFace model cards for idefics-80b, idefics2-8b, and Idefics3-8B-Llama3 — see /power-local-llm/idefics-review
+  lastVerifiedDate: '2026-12-22', // HuggingFace model cards for idefics-80b, idefics2-8b and Idefics3-8B-Llama3 read 2026-12-22 — see /power-local-llm/idefics-review. lastUpstreamUpdate stays unset on purpose (model-weight repo; Idefics3 repo last changed 2024-12-02, a model-card edit).
 }
