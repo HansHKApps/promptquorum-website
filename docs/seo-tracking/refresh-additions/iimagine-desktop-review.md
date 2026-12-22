@@ -962,3 +962,506 @@
 - [IIMAGINE Desktop 소스 파일](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md, engine/version.json, engine-manager.js, manifest-manager.js, main.js, storage.js, tts-service.js, model-registry-bundled.json, package.json, docs/user-guide/models.md. 2026년 12월 22일에 읽은 내용.
 - [Local AI 페이지](https://www.iimagine.ai/features/local-ai) — 제작사의 데스크톱 앱, 로컬 API, 모델 추천 설명. 2026년 10월 24일에 읽은 내용(2026년 12월 22일은 HTTP 403).
 - [IIMAGINE 개인정보 처리방침](https://www.iimagine.ai/privacy) — 적용 범위, 제3자, Desktop Companion 항목. 최종 업데이트 2026년 8월, 2026년 10월 24일에 읽은 내용(2026년 12월 22일은 HTTP 403).
+
+## 2026-12-22 (vs origin/main)
+- IIMAGINE Desktop is a free, MIT-licensed desktop chat app from [IIMAGINE](https://www.iimagine.ai/open-source) for macOS, Windows and Linux. It bundles a local inference engine, chats with your documents (per its README), speaks, and exposes an OpenAI-compatible API on localhost, with optional cloud
+- IIMAGINE Desktop review: MIT open-source desktop app; per its README a bundled local engine, document chat, voice, localhost API. Version 0.1.2; untested.
+- **IIMAGINE Desktop 0.1.2 (released 31 August 2026) is an open-source desktop chat app that runs local models through a bundled engine, with cloud providers optional.** GitHub shows no update since, so it may be unmaintained; its privacy claims come from the maker, not from tests.
+- Document chat for PDF, Word, CSV and Markdown files, per the README; the source files PromptQuorum read do not confirm it.
+- MCP client, agent runner, skills, personas, plugins and an OpenAI-compatible endpoint on localhost.
+- Latest version 0.1.2 is dated 31 August 2026; GitHub showed nothing newer on 22 December 2026 (113 days), so the project may be unmaintained.
+- Features Listed by the Maker
+- What PromptQuorum Could Not Verify
+- You install it like any app, let it pick a model that fits your RAM, and chat; per the maker the app itself needs no account, and sending a chat to a cloud provider is a choice you make per conversation.
+- Maintenance: version 0.1.2 was published on 31 August 2026, 113 days before 22 December 2026; GitHub showed no later release or commit, so the project is past the three-month line and may be unmaintained.
+- Maturity: a 0.x line; the GitHub release page lists v0.1.1 (24 July 2026) and v0.1.2 (31 August 2026), so expect rough edges.
+- Engine: a bundled "iimagine-engine", which the repository identifies as a renamed llama.cpp server build (b9524, dated 5 June 2026), running GGUF models from Hugging Face.
+- Warning: IIMAGINE Desktop has had no update since 31 August 2026 (version 0.1.2), so it may be unmaintained: check that it still works on your system before relying on it.
+- This review is based on the GitHub repository (README, release page and source files, read on 22 December 2026) and on iimagine.ai and its privacy policy (read on 24 October 2026; the site returned HTTP 403 to PromptQuorum\'s automated request on 22 December 2026, so those pages could not be re-read
+- **IIMAGINE Desktop is a standalone desktop app for chatting with open models on your own machine, published under the MIT license in the GitHub repository iimagine-ai/desktop.** It is built with Electron and, per the maker, stores conversations in an encrypted SQLite database and works without an ac
+- The repository\'s ARCHITECTURE.md and engine/version.json describe the engine as a renamed llama-server binary from llama.cpp, pinned to build b9524 (release dated 5 June 2026), which starts when a model is selected or a message is sent (read on 22 December 2026).
+- Version reviewed: 0.1.2, the latest release on the GitHub release page on 22 December 2026. The release files confirm a macOS build for Apple Silicon only (arm64 .dmg and .zip) and a Linux AppImage that first appears in 0.1.2. The maker\'s download page (read on 24 October 2026) describes the macOS 
+- The bundled list (model-registry-bundled.json) has 25 entries: 17 chat models from Gemma 4, Qwen 3, Llama, Mistral, DeepSeek R1 Distill and Phi 4, three MOSS TTS, three image-generation and two embedding models; one is a community "Uncensored (Aggressive)" Qwen build
+- GGUF files come from Hugging Face through the in-app Model Browser, so the first model needs internet; most registry links point to bartowski quantizations
+- GPU offloading is supported (engine-manager.js asks for all layers on the GPU unless set otherwise); a GPU is not stated as required
+- The user guide says one model is active in memory at a time and unloads after two minutes idle by default; typical model sizes are 1.5 to 8 GB
+- engine-manager.js defaults to 4096 tokens unless you change it in settings
+- tts-service.js creates a Python virtual environment and runs pip install for kokoro, soundfile and numpy, so Python 3.10 or newer is needed for local speech
+- Model list and defaults come from model-registry-bundled.json, engine-manager.js, tts-service.js and the user guide in the repository (read on 22 December 2026). The README says no external software is needed; local text-to-speech is the exception found in the source. PromptQuorum did not run the ap
+- Features Listed by the Maker
+- **Every item below comes from the maker\'s website or README; none has been tested, and the source files PromptQuorum read do not confirm all of them (see "What PromptQuorum Could Not Verify").**
+- **Local API.** An OpenAI-compatible endpoint on localhost, which the maker says other tools such as Cursor and VS Code can use; in the source it is the bundled engine\'s server, started on 127.0.0.1.
+- **Storage.** The README says conversations are kept in SQLite with SQLCipher (AES-256) encryption; PromptQuorum could not find that encryption in the source files it read (see "What PromptQuorum Could Not Verify").
+- The site and README state that the app collects no telemetry and needs no account, and that a local model makes no network calls; the repository\'s user guide adds that all models "run locally on your machine, meaning your data never leaves your computer." Model downloads, web search, cloud text-to-
+- PromptQuorum also read source files in the public repository on 22 December 2026. engine-manager.js starts the model server with --host 127.0.0.1, so it listens on the loopback address. manifest-manager.js requests a model list from raw.githubusercontent.com/iimagine-ai/model-registry when the app s
+- These are the maker\'s declarations and PromptQuorum\'s reading of public source files, not an audit. PromptQuorum has not run the app or inspected its network traffic, so treat "no telemetry" and "no data leaves the machine" as unverified here.
+- What PromptQuorum Could Not Verify
+- **Maintenance.** On 22 December 2026 the GitHub repository showed no release or commit after 31 August 2026 (113 days). PromptQuorum could not tell whether development continues privately or elsewhere.
+- **Privacy claims.** "No telemetry" and "works fully offline with local models" come from the README (the website was not re-read); the policy has no desktop-specific section for this release and the traffic was not inspected. The source shows a startup request for a model list, an optional pip insta
+- **Encrypted storage.** The README and ARCHITECTURE.md say AES-256 via SQLCipher with a key from the operating-system keychain. In storage.js the database is opened with better-sqlite3 as new Database(dbPath), with no key or cipher setting; package.json lists no SQLCipher package, and PromptQuorum fo
+- **Documents and images.** The README lists a knowledge base and Folder Connect with the files kb-storage.js and folder-connect.js; neither is in the repository tree PromptQuorum read, although main.js has code that attaches PDF (up to 20 MB), Word, text and image files (images up to 10 MB). ARCHITEC
+- **Local API.** ARCHITECTURE.md says the engine serves an OpenAI-compatible API on a dynamic localhost port; the code defaults to port 8847 and its launch arguments contain no API-key option. Whether the app offers this endpoint to other tools as the maker says, and what protects it beyond the loopba
+- **Maturity.** The repository was created on 11 July 2026 and lists two releases; on 22 December 2026 the GitHub API reported zero forks and zero open issues, so there is little community track record.
+- **Maker\'s website.** iimagine.ai returned HTTP 403 to PromptQuorum\'s automated requests on 22 December 2026, so statements taken from the download page, the features page and the privacy policy date from the read on 24 October 2026 and were not re-read.
+- Not in the release files: GitHub release v0.1.2 offers only arm64 macOS builds (.dmg and .zip), and the maker\'s download page (read on 24 October 2026) lists Apple Silicon (M1 to M4) only. Windows and Linux builds are 64-bit.
+- The maker\'s download page (read on 24 October 2026) states that the Windows installer is not yet code-signed, so SmartScreen may show a warning that you have to click through with "More info" and "Run anyway".
+- The maker says it serves an OpenAI-compatible API on localhost that tools such as Cursor and VS Code can connect to. In the source, the bundled engine is started with --host 127.0.0.1 and exposes /v1/chat/completions, /v1/embeddings and /health according to ARCHITECTURE.md; the launch arguments cont
+- Is IIMAGINE Desktop still being updated?
+- Version 0.1.2 is dated 31 August 2026. On 22 December 2026, 113 days later, the GitHub repository showed no newer release or commit, which is past PromptQuorum\'s three-month line for a possibly unmaintained project. PromptQuorum found no statement in the sources it read that the project is archived
+- How much memory does it need?
+- The sources state no minimum for the app itself. The README maps 4, 8, 16 and 32 GB or more of RAM to four Gemma 4 sizes, and the user guide warns that a model needing 16 GB does not fit on a 16 GB machine because the operating system and other programs need memory too. Only one model is loaded at a
+- Does the app update itself?
+- PromptQuorum found no auto-update code in main.js or package.json on 22 December 2026, and ARCHITECTURE.md says engine updates ship with app updates only. How the maker delivers new versions is not stated in the sources PromptQuorum read, so check the GitHub release page.
+- Can I use it in languages other than English?
+- PromptQuorum found no translation files in the repository on 22 December 2026 and the README names no interface languages, so expect an English interface. How well a model answers in another language depends on the model; the bundled list describes Qwen 3 8B as having "multilingual support", and Pro
+- IIMAGINE Desktop is a promising-looking way to get an open-source desktop chat app that installs like normal software, runs local models, chats with your files and offers a localhost API, with cloud providers kept optional. Against that, it is an early 0.x release whose repository showed no update a
+- [IIMAGINE Desktop on iimagine.ai](https://www.iimagine.ai/open-source) — feature list, technology stack, privacy levels and platforms, read on 24 October 2026; the site returned HTTP 403 to PromptQuorum\'s automated request on 22 December 2026.
+- [IIMAGINE Desktop downloads](https://www.iimagine.ai/downloads) — version 0.1.2, platform requirements and installation notes, read on 24 October 2026 (HTTP 403 on 22 December 2026).
+- [IIMAGINE Desktop on GitHub](https://github.com/iimagine-ai/desktop) — README, MIT licence, repository data and the release page (v0.1.2 published 31 August 2026, v0.1.1 on 24 July 2026), read on 22 December 2026.
+- [Source files of IIMAGINE Desktop](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md, engine/version.json, engine-manager.js, manifest-manager.js, main.js, storage.js, tts-service.js, model-registry-bundled.json, package.json and docs/user-guide/models.md, read on 22 December 2026.
+- [Local AI page](https://www.iimagine.ai/features/local-ai) — the maker\'s description of the desktop app, local API and model recommendations, read on 24 October 2026 (HTTP 403 on 22 December 2026).
+- [IIMAGINE privacy policy](https://www.iimagine.ai/privacy) — scope, third parties and the Desktop Companion section, dated August 2026 on the page itself, read on 24 October 2026 (HTTP 403 on 22 December 2026).
+- IIMAGINE Desktop review: an MIT-licensed desktop chat app with a bundled local engine, document chat per its README, voice and a localhost API. Platforms, privacy and what the sources leave unconfirmed.
+- IIMAGINE Desktop Rezension: quelloffene lokale KI-Chat-App
+- IIMAGINE Desktop ist eine kostenlose Desktop-Chat-App von [IIMAGINE](https://www.iimagine.ai/open-source) unter MIT-Lizenz für macOS, Windows und Linux. Sie bringt eine lokale Inferenz-Engine mit, chattet laut README mit Ihren Dokumenten, spricht und stellt auf localhost eine OpenAI-kompatible API b
+- IIMAGINE Desktop Rezension: quelloffene MIT-App mit lokaler Engine, laut README Dokumenten-Chat, Sprache, localhost-API. Version 0.1.2, ungetestet.
+- **IIMAGINE Desktop 0.1.2 (veröffentlicht am 31. August 2026) ist eine quelloffene Desktop-Chat-App, die lokale Modelle über eine mitgelieferte Engine ausführt; Cloud-Anbieter sind optional.** GitHub zeigt seither kein Update, sie wird womöglich nicht mehr gepflegt; Datenschutzangaben stammen vom Her
+- Dokumenten-Chat für PDF-, Word-, CSV- und Markdown-Dateien laut README; die von PromptQuorum gelesenen Quelldateien bestätigen ihn nicht.
+- MCP-Client, Agent-Runner, Skills, Personas, Plugins und ein OpenAI-kompatibler Endpunkt auf localhost.
+- Version 0.1.2 stammt vom 31. August 2026; GitHub zeigte am 22. Dezember 2026 (113 Tage später) nichts Neueres, das Projekt wird womöglich nicht mehr gepflegt.
+- Vom Hersteller genannte Funktionen
+- Was PromptQuorum nicht überprüfen konnte
+- Sie installieren sie wie jede andere App, lassen sich ein zum Arbeitsspeicher passendes Modell vorschlagen und chatten; die App selbst braucht laut Hersteller kein Konto, und ob ein Chat an einen Cloud-Anbieter geht, entscheiden Sie pro Unterhaltung.
+- Pflege: Version 0.1.2 erschien am 31. August 2026, 113 Tage vor dem 22. Dezember 2026; GitHub zeigte kein späteres Release und keinen späteren Commit, das Projekt liegt damit jenseits der Drei-Monats-Grenze und wird womöglich nicht mehr gepflegt.
+- Reifegrad: eine 0.x-Linie; die Release-Seite auf GitHub nennt v0.1.1 (24. Juli 2026) und v0.1.2 (31. August 2026), mit entsprechenden Ecken und Kanten.
+- Engine: eine mitgelieferte „iimagine-engine“, die das Repository als umbenannten llama.cpp-Server (Build b9524 vom 5. Juni 2026) ausweist und die GGUF-Modelle von Hugging Face ausführt.
+- Warnung: IIMAGINE Desktop hat seit dem 31. August 2026 (Version 0.1.2) kein Update mehr erhalten und wird womöglich nicht mehr gepflegt; prüfen Sie, ob die App auf Ihrem System noch funktioniert, bevor Sie sich darauf verlassen.
+- Diese Rezension stützt sich auf das GitHub-Repository (README, Release-Seite und Quelldateien, gelesen am 22. Dezember 2026) sowie auf iimagine.ai und die Datenschutzerklärung (gelesen am 24. Oktober 2026; die Website lieferte auf die automatisierte Anfrage von PromptQuorum am 22. Dezember 2026 HTTP
+- **IIMAGINE Desktop ist eine eigenständige Desktop-App zum Chatten mit offenen Modellen auf Ihrem eigenen Rechner, veröffentlicht unter der MIT-Lizenz im GitHub-Repository iimagine-ai/desktop.** Sie basiert auf Electron und speichert Unterhaltungen laut Hersteller in einer verschlüsselten SQLite-Date
+- ARCHITECTURE.md und engine/version.json des Repositorys beschreiben die Engine als umbenannte llama-server-Binärdatei von llama.cpp, festgelegt auf Build b9524 (Release vom 5. Juni 2026); sie startet, sobald ein Modell gewählt oder eine Nachricht gesendet wird (gelesen am 22. Dezember 2026).
+- Besprochene Version: 0.1.2, das jüngste Release auf der GitHub-Release-Seite am 22. Dezember 2026. Die Release-Dateien bestätigen einen macOS-Build nur für Apple Silicon (arm64-.dmg und -.zip) und ein Linux-AppImage, das erstmals in 0.1.2 auftaucht. Die Download-Seite des Herstellers (gelesen am 24.
+- Die mitgelieferte Liste (model-registry-bundled.json) hat 25 Einträge: 17 Chat-Modelle aus Gemma 4, Qwen 3, Llama, Mistral, DeepSeek R1 Distill und Phi 4, drei MOSS-TTS-, drei Bildgenerierungs- und zwei Embedding-Modelle; ein Eintrag ist ein Community-Qwen-Build mit dem Zusatz „Uncensored (Aggressiv
+- GGUF-Dateien kommen über den integrierten Model Browser von Hugging Face, das erste Modell braucht also Internet; die meisten Registry-Links verweisen auf Quantisierungen von bartowski
+- GPU-Offloading wird unterstützt (engine-manager.js verlangt standardmäßig alle Schichten auf der GPU); eine GPU ist nicht als Pflicht genannt
+- Laut Benutzerhandbuch ist jeweils ein Modell im Speicher aktiv und wird standardmäßig nach zwei Minuten Leerlauf entladen; typische Modellgrößen liegen bei 1,5 bis 8 GB
+- engine-manager.js setzt standardmäßig 4096 Token, sofern Sie es in den Einstellungen nicht ändern
+- tts-service.js legt eine virtuelle Python-Umgebung an und führt pip install für kokoro, soundfile und numpy aus; für lokale Sprachausgabe ist daher Python 3.10 oder neuer nötig
+- Modellliste und Standardwerte stammen aus model-registry-bundled.json, engine-manager.js, tts-service.js und dem Benutzerhandbuch im Repository (gelesen am 22. Dezember 2026). Die README sagt, dass keine externe Software nötig ist; die lokale Sprachausgabe ist die Ausnahme, die im Quellcode zu finde
+- Vom Hersteller genannte Funktionen
+- **Jeder Punkt unten stammt von der Website oder der README des Herstellers; keiner wurde getestet, und die von PromptQuorum gelesenen Quelldateien bestätigen nicht alle (siehe „Was PromptQuorum nicht überprüfen konnte“).**
+- **Lokale API.** Ein OpenAI-kompatibler Endpunkt auf localhost, den laut Hersteller andere Werkzeuge wie Cursor und VS Code nutzen können; im Quellcode ist es der Server der mitgelieferten Engine, gestartet auf 127.0.0.1.
+- **Speicherung.** Laut README liegen Unterhaltungen in SQLite mit SQLCipher-Verschlüsselung (AES-256); PromptQuorum konnte diese Verschlüsselung in den gelesenen Quelldateien nicht finden (siehe „Was PromptQuorum nicht überprüfen konnte“).
+- Website und README geben an, dass die App keine Telemetrie erhebt und kein Konto braucht und dass ein lokales Modell keine Netzwerkaufrufe auslöst; das Benutzerhandbuch im Repository ergänzt sinngemäß, alle Modelle liefen lokal auf Ihrem Rechner, Ihre Daten verließen den Computer also nicht. Modell-
+- PromptQuorum hat am 22. Dezember 2026 außerdem Quelldateien im öffentlichen Repository gelesen. engine-manager.js startet den Modellserver mit --host 127.0.0.1, er lauscht also auf der Loopback-Adresse. manifest-manager.js fragt beim Start der App eine Modellliste von raw.githubusercontent.com/iimag
+- Dies sind Erklärungen des Herstellers und PromptQuorums Lektüre öffentlicher Quelldateien, kein Audit. PromptQuorum hat die App nicht ausgeführt und ihren Netzwerkverkehr nicht untersucht; „keine Telemetrie“ und „keine Daten verlassen den Rechner“ gelten hier daher als nicht überprüft.
+- Was PromptQuorum nicht überprüfen konnte
+- **Pflege.** Am 22. Dezember 2026 zeigte das GitHub-Repository kein Release und keinen Commit nach dem 31. August 2026 (113 Tage). PromptQuorum konnte nicht beurteilen, ob die Entwicklung privat oder anderswo weitergeht.
+- **Datenschutzangaben.** „Keine Telemetrie“ und „funktioniert vollständig offline mit lokalen Modellen“ stammen aus der README (die Website wurde nicht erneut gelesen); die Erklärung hat für diese Version keinen desktopspezifischen Abschnitt, und der Datenverkehr wurde nicht untersucht. Der Quellcode
+- **Verschlüsselte Speicherung.** README und ARCHITECTURE.md nennen AES-256 über SQLCipher mit einem Schlüssel aus dem Schlüsselbund des Betriebssystems. In storage.js wird die Datenbank mit better-sqlite3 als new Database(dbPath) geöffnet, ohne Schlüssel oder Cipher-Einstellung; package.json führt ke
+- **Dokumente und Bilder.** Die README nennt eine Wissensdatenbank und Folder Connect samt den Dateien kb-storage.js und folder-connect.js; keine davon liegt im gelesenen Repository-Baum, obwohl main.js Code zum Anhängen von PDF- (bis 20 MB), Word-, Text- und Bilddateien (Bilder bis 10 MB) enthält. AR
+- **Lokale API.** ARCHITECTURE.md zufolge stellt die Engine eine OpenAI-kompatible API auf einem dynamischen localhost-Port bereit; der Code nutzt standardmäßig Port 8847, und die Startargumente enthalten keine Option für einen API-Schlüssel. Ob die App diesen Endpunkt wie vom Hersteller angegeben and
+- **Reife.** Das Repository entstand am 11. Juli 2026 und führt zwei Releases; am 22. Dezember 2026 meldete die GitHub-API null Forks und null offene Issues, es gibt also kaum Erfahrungswerte aus der Community.
+- **Website des Herstellers.** iimagine.ai lieferte auf die automatisierten Anfragen von PromptQuorum am 22. Dezember 2026 HTTP 403; Angaben von Download-Seite, Funktionsseite und Datenschutzerklärung stammen daher aus der Lektüre vom 24. Oktober 2026 und wurden nicht erneut gelesen.
+- Laut Release-Dateien nicht: Das GitHub-Release v0.1.2 enthält nur macOS-Builds für arm64 (.dmg und .zip), und die Download-Seite des Herstellers (gelesen am 24. Oktober 2026) nennt nur Apple Silicon (M1 bis M4). Die Windows- und Linux-Builds sind 64-Bit.
+- Die Download-Seite des Herstellers (gelesen am 24. Oktober 2026) gibt an, dass der Windows-Installer noch nicht code-signiert ist; SmartScreen kann daher eine Warnung zeigen, die Sie mit „Weitere Informationen“ und „Trotzdem ausführen“ bestätigen müssen.
+- Der Hersteller sagt, dass eine OpenAI-kompatible API auf localhost bereitsteht, mit der sich Werkzeuge wie Cursor und VS Code verbinden können. Im Quellcode wird die mitgelieferte Engine mit --host 127.0.0.1 gestartet und bietet laut ARCHITECTURE.md /v1/chat/completions, /v1/embeddings und /health; 
+- Wird IIMAGINE Desktop noch weiterentwickelt?
+- Version 0.1.2 stammt vom 31. August 2026. Am 22. Dezember 2026, 113 Tage später, zeigte das GitHub-Repository kein neueres Release und keinen neueren Commit; das liegt jenseits der Drei-Monats-Grenze, ab der PromptQuorum ein Projekt als möglicherweise nicht mehr gepflegt kennzeichnet. In den gelesen
+- Wie viel Arbeitsspeicher braucht die App?
+- Die Quellen nennen kein Minimum für die App selbst. Die README ordnet 4, 8, 16 und 32 GB oder mehr RAM vier Gemma-4-Größen zu, und das Benutzerhandbuch warnt, dass ein Modell mit 16 GB Bedarf auf einem Rechner mit 16 GB nicht passt, weil auch Betriebssystem und andere Programme Speicher brauchen. Es
+- Aktualisiert sich die App selbst?
+- PromptQuorum fand am 22. Dezember 2026 weder in main.js noch in package.json Code für automatische Updates, und ARCHITECTURE.md sagt, Engine-Updates kämen nur mit App-Updates. Wie der Hersteller neue Versionen ausliefert, steht in den gelesenen Quellen nicht; prüfen Sie die Release-Seite auf GitHub.
+- Kann ich sie auch in anderen Sprachen als Englisch nutzen?
+- PromptQuorum fand am 22. Dezember 2026 keine Übersetzungsdateien im Repository, und die README nennt keine Oberflächensprachen; rechnen Sie also mit einer englischen Oberfläche. Wie gut ein Modell in einer anderen Sprache antwortet, hängt vom Modell ab; die mitgelieferte Liste beschreibt Qwen 3 8B m
+- IIMAGINE Desktop wirkt wie ein vielversprechender Weg zu einer quelloffenen Desktop-Chat-App, die sich wie normale Software installieren lässt, lokale Modelle ausführt, mit Ihren Dateien chattet und eine localhost-API bietet, wobei Cloud-Anbieter optional bleiben. Dem stehen eine frühe 0.x-Version, 
+- [IIMAGINE Desktop auf iimagine.ai](https://www.iimagine.ai/open-source) — Funktionsliste, Technologie-Stack, Datenschutzstufen und Plattformen, gelesen am 24. Oktober 2026; die Website lieferte auf die automatisierte Anfrage von PromptQuorum am 22. Dezember 2026 HTTP 403.
+- [Downloads von IIMAGINE Desktop](https://www.iimagine.ai/downloads) — Version 0.1.2, Plattformanforderungen und Installationshinweise, gelesen am 24. Oktober 2026 (HTTP 403 am 22. Dezember 2026).
+- [IIMAGINE Desktop auf GitHub](https://github.com/iimagine-ai/desktop) — README, MIT-Lizenz, Repository-Daten und Release-Seite (v0.1.2 veröffentlicht am 31. August 2026, v0.1.1 am 24. Juli 2026), gelesen am 22. Dezember 2026.
+- [Quelldateien von IIMAGINE Desktop](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md, engine/version.json, engine-manager.js, manifest-manager.js, main.js, storage.js, tts-service.js, model-registry-bundled.json, package.json und docs/user-guide/models.md, gelesen am 22. Dezember 
+- [Seite „Local AI“](https://www.iimagine.ai/features/local-ai) — Beschreibung der Desktop-App, der lokalen API und der Modellempfehlungen durch den Hersteller, gelesen am 24. Oktober 2026 (HTTP 403 am 22. Dezember 2026).
+- [Datenschutzerklärung von IIMAGINE](https://www.iimagine.ai/privacy) — Geltungsbereich, Drittanbieter und Abschnitt zum Desktop Companion, zuletzt aktualisiert im August 2026, gelesen am 24. Oktober 2026 (HTTP 403 am 22. Dezember 2026).
+- IIMAGINE Desktop es una app de chat de escritorio gratuita, con licencia MIT, de [IIMAGINE](https://www.iimagine.ai/open-source) para macOS, Windows y Linux. Incluye un motor de inferencia local, chatea con tus documentos (según el README), habla y expone en localhost una API compatible con OpenAI, 
+- Reseña de IIMAGINE Desktop: app MIT de código abierto con motor local; según el README, chat con documentos, voz y API localhost. v0.1.2; sin probar.
+- **IIMAGINE Desktop 0.1.2 (31 de agosto de 2026) es una app de chat de escritorio de código abierto que ejecuta modelos locales con un motor incluido; la nube es opcional.** GitHub no muestra novedades desde entonces, así que puede estar sin mantenimiento; la privacidad la declara el fabricante.
+- Chat con documentos PDF, Word, CSV y Markdown según el README; los archivos de código fuente que PromptQuorum leyó no lo confirman.
+- Cliente MCP, ejecutor de agentes, skills, personas, plugins y un endpoint compatible con OpenAI en localhost.
+- La versión 0.1.2 es del 31 de agosto de 2026; GitHub no mostraba nada más reciente el 22 de diciembre de 2026 (113 días después), así que el proyecto puede estar sin mantenimiento.
+- Funciones indicadas por el fabricante
+- Lo que PromptQuorum no pudo verificar
+- La instalas como cualquier app, dejas que elija un modelo acorde con tu RAM y chateas; según el fabricante, la app en sí no necesita cuenta, y enviar un chat a un proveedor en la nube es una decisión que tomas en cada conversación.
+- Mantenimiento: la versión 0.1.2 se publicó el 31 de agosto de 2026, 113 días antes del 22 de diciembre de 2026; GitHub no mostraba ninguna versión ni commit posterior, así que el proyecto supera el límite de tres meses y puede estar sin mantenimiento.
+- Madurez: una serie 0.x; la página de versiones de GitHub lista la v0.1.1 (24 de julio de 2026) y la v0.1.2 (31 de agosto de 2026), así que cabe esperar aristas sin pulir.
+- Motor: un «iimagine-engine» incluido que el repositorio identifica como un servidor llama.cpp renombrado (compilación b9524 del 5 de junio de 2026) y que ejecuta modelos GGUF de Hugging Face.
+- Aviso: IIMAGINE Desktop no recibe ninguna actualización desde el 31 de agosto de 2026 (versión 0.1.2) y puede estar sin mantenimiento; comprueba que sigue funcionando en tu sistema antes de depender de ella.
+- Esta reseña se basa en el repositorio de GitHub (README, página de versiones y archivos de código fuente, leídos el 22 de diciembre de 2026) y en iimagine.ai y su política de privacidad (leídos el 24 de octubre de 2026; el sitio devolvió HTTP 403 a la petición automatizada de PromptQuorum el 22 de d
+- **IIMAGINE Desktop es una app de escritorio independiente para chatear con modelos abiertos en tu propio equipo, publicada con licencia MIT en el repositorio de GitHub iimagine-ai/desktop.** Está construida con Electron y, según el fabricante, guarda las conversaciones en una base de datos SQLite ci
+- ARCHITECTURE.md y engine/version.json del repositorio describen el motor como un binario llama-server de llama.cpp renombrado, fijado en la compilación b9524 (versión del 5 de junio de 2026), que se inicia al elegir un modelo o enviar un mensaje (leído el 22 de diciembre de 2026).
+- Versión reseñada: 0.1.2, la última en la página de versiones de GitHub el 22 de diciembre de 2026. Los archivos de la versión confirman una compilación para macOS solo para Apple Silicon (.dmg y .zip arm64) y un AppImage de Linux que aparece por primera vez en la 0.1.2. La página de descargas del fa
+- La lista incluida (model-registry-bundled.json) tiene 25 entradas: 17 modelos de chat de Gemma 4, Qwen 3, Llama, Mistral, DeepSeek R1 Distill y Phi 4, tres modelos MOSS TTS, tres de generación de imágenes y dos de embeddings; una entrada es una versión comunitaria de Qwen con la etiqueta «Uncensored
+- Los archivos GGUF vienen de Hugging Face mediante el Model Browser integrado, así que el primer modelo requiere internet; la mayoría de los enlaces del registro apuntan a cuantizaciones de bartowski
+- Se admite la descarga de capas a la GPU (engine-manager.js pide todas las capas en la GPU salvo que se cambie); no se indica que sea obligatoria
+- Según la guía de usuario, solo hay un modelo activo en memoria a la vez y se descarga tras dos minutos de inactividad por defecto; los tamaños habituales van de 1,5 a 8 GB
+- engine-manager.js usa 4096 tokens por defecto, salvo que lo cambies en los ajustes
+- tts-service.js crea un entorno virtual de Python y ejecuta pip install de kokoro, soundfile y numpy, así que la voz local necesita Python 3.10 o posterior
+- La lista de modelos y los valores por defecto proceden de model-registry-bundled.json, engine-manager.js, tts-service.js y la guía de usuario del repositorio (leídos el 22 de diciembre de 2026). El README dice que no hace falta software externo; la síntesis de voz local es la excepción que se encont
+- Funciones indicadas por el fabricante
+- **Cada punto de abajo procede del sitio web o del README del fabricante; ninguno se ha probado, y los archivos de código fuente que PromptQuorum leyó no confirman todos (véase «Lo que PromptQuorum no pudo verificar»).**
+- **API local.** Un endpoint compatible con OpenAI en localhost que, según el fabricante, otras herramientas como Cursor y VS Code pueden usar; en el código fuente es el servidor del motor incluido, iniciado en 127.0.0.1.
+- **Almacenamiento.** El README dice que las conversaciones se guardan en SQLite con cifrado SQLCipher (AES-256); PromptQuorum no encontró ese cifrado en los archivos de código fuente que leyó (véase «Lo que PromptQuorum no pudo verificar»).
+- El sitio y el README afirman que la app no recopila telemetría ni necesita cuenta, y que un modelo local no realiza llamadas de red; la guía de usuario del repositorio añade, en esencia, que todos los modelos se ejecutan en tu equipo y que tus datos no salen de él. Las descargas de modelos, la búsqu
+- PromptQuorum también leyó archivos de código fuente del repositorio público el 22 de diciembre de 2026. engine-manager.js inicia el servidor de modelos con --host 127.0.0.1, así que escucha en la dirección de bucle local. manifest-manager.js pide una lista de modelos a raw.githubusercontent.com/iima
+- Son declaraciones del fabricante y la lectura de PromptQuorum de archivos de código fuente públicos, no una auditoría. PromptQuorum no ha ejecutado la app ni ha inspeccionado su tráfico de red, así que «sin telemetría» y «ningún dato sale del equipo» se consideran aquí no verificados.
+- Lo que PromptQuorum no pudo verificar
+- **Mantenimiento.** El 22 de diciembre de 2026 el repositorio de GitHub no mostraba ninguna versión ni commit posterior al 31 de agosto de 2026 (113 días). PromptQuorum no pudo saber si el desarrollo continúa en privado o en otro sitio.
+- **Afirmaciones de privacidad.** «Sin telemetría» y «funciona totalmente sin conexión con modelos locales» proceden del README (el sitio web no se volvió a leer); la política no tiene una sección específica de escritorio para esta versión y no se inspeccionó el tráfico. El código fuente muestra una p
+- **Almacenamiento cifrado.** El README y ARCHITECTURE.md hablan de AES-256 con SQLCipher y una clave del llavero del sistema operativo. En storage.js la base de datos se abre con better-sqlite3 como new Database(dbPath), sin clave ni ajuste de cifrado; package.json no lista ningún paquete SQLCipher y
+- **Documentos e imágenes.** El README menciona una base de conocimiento y Folder Connect con los archivos kb-storage.js y folder-connect.js; ninguno está en el árbol del repositorio que PromptQuorum leyó, aunque main.js contiene código para adjuntar archivos PDF (hasta 20 MB), Word, de texto e imágen
+- **API local.** ARCHITECTURE.md dice que el motor sirve una API compatible con OpenAI en un puerto localhost dinámico; el código usa por defecto el puerto 8847 y sus argumentos de arranque no incluyen ninguna opción de clave de API. No está confirmado que la app ofrezca ese endpoint a otras herramien
+- **Madurez.** El repositorio se creó el 11 de julio de 2026 y lista dos versiones; el 22 de diciembre de 2026 la API de GitHub informaba de cero forks y cero incidencias abiertas, así que apenas hay trayectoria en la comunidad.
+- **Sitio web del fabricante.** iimagine.ai devolvió HTTP 403 a las peticiones automatizadas de PromptQuorum el 22 de diciembre de 2026, así que lo tomado de la página de descargas, la página de funciones y la política de privacidad procede de la lectura del 24 de octubre de 2026 y no se volvió a leer
+- No según los archivos de la versión: la versión v0.1.2 de GitHub ofrece solo compilaciones de macOS para arm64 (.dmg y .zip), y la página de descargas del fabricante (leída el 24 de octubre de 2026) lista solo Apple Silicon (M1 a M4). Las compilaciones de Windows y Linux son de 64 bits.
+- La página de descargas del fabricante (leída el 24 de octubre de 2026) indica que el instalador de Windows aún no está firmado con certificado de código, por lo que SmartScreen puede mostrar un aviso que debes superar con «Más información» y «Ejecutar de todas formas».
+- El fabricante dice que sirve una API compatible con OpenAI en localhost a la que pueden conectarse herramientas como Cursor y VS Code. En el código fuente, el motor incluido se inicia con --host 127.0.0.1 y, según ARCHITECTURE.md, ofrece /v1/chat/completions, /v1/embeddings y /health; los argumentos
+- ¿Se sigue actualizando IIMAGINE Desktop?
+- La versión 0.1.2 es del 31 de agosto de 2026. El 22 de diciembre de 2026, 113 días después, el repositorio de GitHub no mostraba ninguna versión ni commit más reciente, lo que supera el límite de tres meses con el que PromptQuorum marca un proyecto posiblemente sin mantenimiento. En las fuentes que 
+- ¿Cuánta memoria necesita?
+- Las fuentes no indican un mínimo para la app en sí. El README asocia 4, 8, 16 y 32 GB o más de RAM con cuatro tamaños de Gemma 4, y la guía de usuario advierte de que un modelo que necesita 16 GB no cabe en un equipo de 16 GB, porque el sistema operativo y otros programas también necesitan memoria. 
+- ¿Se actualiza sola la app?
+- PromptQuorum no encontró el 22 de diciembre de 2026 código de actualización automática en main.js ni en package.json, y ARCHITECTURE.md dice que las actualizaciones del motor llegan solo con las de la app. Las fuentes que leyó PromptQuorum no explican cómo entrega el fabricante las nuevas versiones;
+- ¿Puedo usarla en otros idiomas además del inglés?
+- PromptQuorum no encontró archivos de traducción en el repositorio el 22 de diciembre de 2026 y el README no nombra idiomas de interfaz, así que cuenta con una interfaz en inglés. Lo bien que responda un modelo en otro idioma depende del modelo; la lista incluida describe Qwen 3 8B con «multilingual 
+- IIMAGINE Desktop parece una opción prometedora para tener una app de chat de escritorio de código abierto que se instala como un programa normal, ejecuta modelos locales, chatea con tus archivos y ofrece una API localhost, con los proveedores en la nube como algo opcional. En contra, es una versión 
+- [IIMAGINE Desktop en iimagine.ai](https://www.iimagine.ai/open-source) — lista de funciones, pila tecnológica, niveles de privacidad y plataformas, leído el 24 de octubre de 2026; el sitio devolvió HTTP 403 a la petición automatizada de PromptQuorum el 22 de diciembre de 2026.
+- [Descargas de IIMAGINE Desktop](https://www.iimagine.ai/downloads) — versión 0.1.2, requisitos de plataforma y notas de instalación, leído el 24 de octubre de 2026 (HTTP 403 el 22 de diciembre de 2026).
+- [IIMAGINE Desktop en GitHub](https://github.com/iimagine-ai/desktop) — README, licencia MIT, datos del repositorio y página de versiones (v0.1.2 publicada el 31 de agosto de 2026, v0.1.1 el 24 de julio de 2026), leídos el 22 de diciembre de 2026.
+- [Archivos de código fuente de IIMAGINE Desktop](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md, engine/version.json, engine-manager.js, manifest-manager.js, main.js, storage.js, tts-service.js, model-registry-bundled.json, package.json y docs/user-guide/models.md, leídos el 22 d
+- [Página Local AI](https://www.iimagine.ai/features/local-ai) — descripción del fabricante de la app de escritorio, la API local y las recomendaciones de modelos, leída el 24 de octubre de 2026 (HTTP 403 el 22 de diciembre de 2026).
+- [Política de privacidad de IIMAGINE](https://www.iimagine.ai/privacy) — ámbito, terceros y la sección del Desktop Companion, actualizada por última vez en agosto de 2026, leída el 24 de octubre de 2026 (HTTP 403 el 22 de diciembre de 2026).
+- Avis sur IIMAGINE Desktop : appli de chat IA locale open source
+- Avis sur IIMAGINE Desktop : chat IA local open source
+- IIMAGINE Desktop est une application de chat de bureau gratuite, sous licence MIT, éditée par [IIMAGINE](https://www.iimagine.ai/open-source) pour macOS, Windows et Linux. Elle embarque un moteur d\'inférence local, discute avec vos documents (selon le README), parle et expose sur localhost une API 
+- Avis sur IIMAGINE Desktop : appli MIT open source, moteur local ; selon le README, chat avec documents, voix, API localhost. 0.1.2 ; non testée.
+- Avis sur IIMAGINE Desktop : appli de chat MIT gratuite avec moteur local, clés cloud facultatives et API localhost. Ce que confirment les sources, et ce qu\'elles ne confirment pas.
+- **IIMAGINE Desktop 0.1.2 (publiée le 31 août 2026) est une appli de chat de bureau open source qui exécute des modèles locaux via un moteur intégré, avec des fournisseurs cloud facultatifs.** GitHub n\'affiche aucune mise à jour depuis, projet peut-être abandonné ; confidentialité selon l\'éditeur.
+- Chat avec des fichiers PDF, Word, CSV et Markdown selon le README ; les fichiers sources lus par PromptQuorum ne le confirment pas.
+- Client MCP, exécuteur d\'agents, skills, personas, plugins et un point d\'accès compatible OpenAI sur localhost.
+- La version 0.1.2 date du 31 août 2026 ; GitHub n\'affichait rien de plus récent le 22 décembre 2026 (113 jours plus tard) : le projet est peut-être abandonné.
+- Fonctions annoncées par l\'éditeur
+- Ce que PromptQuorum n\'a pas pu vérifier
+- Vous l\'installez comme n\'importe quelle appli, la laissez choisir un modèle adapté à votre RAM et discutez ; selon l\'éditeur, l\'application elle-même n\'exige aucun compte, et envoyer une conversation à un fournisseur cloud est un choix que vous faites au cas par cas.
+- Maintenance : la version 0.1.2 a été publiée le 31 août 2026, 113 jours avant le 22 décembre 2026 ; GitHub n\'affichait ni version ni commit plus récents, le projet dépasse donc la limite de trois mois et est peut-être abandonné.
+- Maturité : une série 0.x ; la page des versions GitHub liste la v0.1.1 (24 juillet 2026) et la v0.1.2 (31 août 2026) ; attendez-vous à des aspérités.
+- Moteur : un « iimagine-engine » intégré que le dépôt présente comme un serveur llama.cpp renommé (build b9524 du 5 juin 2026), exécutant des modèles GGUF issus de Hugging Face.
+- Éditeur : IIMAGINE, qui vend aussi une plateforme cloud distincte que cet avis ne couvre pas.
+- Avertissement : IIMAGINE Desktop n\'a reçu aucune mise à jour depuis le 31 août 2026 (version 0.1.2) et est peut-être abandonné ; vérifiez qu\'il fonctionne encore sur votre système avant de vous y fier.
+- Cet avis s\'appuie sur le dépôt GitHub (README, page des versions et fichiers sources, lus le 22 décembre 2026) ainsi que sur iimagine.ai et sa politique de confidentialité (lus le 24 octobre 2026 ; le site a répondu HTTP 403 à la requête automatisée de PromptQuorum le 22 décembre 2026, ces pages n\
+- **IIMAGINE Desktop est une application de bureau autonome pour discuter avec des modèles ouverts sur votre propre machine, publiée sous licence MIT dans le dépôt GitHub iimagine-ai/desktop.** Elle repose sur Electron et, selon l\'éditeur, stocke les conversations dans une base SQLite chiffrée et fon
+- L\'entreprise IIMAGINE exploite aussi une plateforme cloud distincte, avec comptes et forfaits à crédits. C\'est un autre produit ; cet avis ne couvre que l\'application de bureau et ne traite les options cloud de l\'éditeur que là où l\'application elle-même les propose.
+- ARCHITECTURE.md et engine/version.json du dépôt décrivent le moteur comme un binaire llama-server de llama.cpp renommé, figé sur le build b9524 (version du 5 juin 2026), qui démarre quand on choisit un modèle ou envoie un message (lu le 22 décembre 2026).
+- Version examinée : 0.1.2, la dernière sur la page des versions GitHub le 22 décembre 2026. Les fichiers de la version confirment une version macOS réservée à Apple Silicon (.dmg et .zip arm64) et un AppImage Linux qui apparaît pour la première fois dans la 0.1.2. La page de téléchargement de l\'édit
+- La liste intégrée (model-registry-bundled.json) compte 25 entrées : 17 modèles de chat issus de Gemma 4, Qwen 3, Llama, Mistral, DeepSeek R1 Distill et Phi 4, trois modèles MOSS TTS, trois de génération d\'images et deux d\'embeddings ; une entrée est un Qwen communautaire libellé « Uncensored (Aggr
+- Les fichiers GGUF viennent de Hugging Face via le Model Browser intégré : le premier modèle nécessite donc internet ; la plupart des liens du registre pointent vers des quantifications de bartowski
+- Le déchargement sur GPU est pris en charge (engine-manager.js demande toutes les couches sur le GPU sauf réglage contraire) ; un GPU n\'est pas indiqué comme obligatoire
+- Selon le guide utilisateur, un seul modèle est actif en mémoire à la fois et il est déchargé après deux minutes d\'inactivité par défaut ; les tailles courantes vont de 1,5 à 8 Go
+- engine-manager.js utilise 4096 jetons par défaut, sauf réglage contraire dans les paramètres
+- tts-service.js crée un environnement virtuel Python et exécute pip install pour kokoro, soundfile et numpy ; la voix locale exige donc Python 3.10 ou ultérieur
+- La liste de modèles et les valeurs par défaut viennent de model-registry-bundled.json, engine-manager.js, tts-service.js et du guide utilisateur du dépôt (lus le 22 décembre 2026). Le README dit qu\'aucun logiciel externe n\'est nécessaire ; la synthèse vocale locale est l\'exception trouvée dans le
+- Fonctions annoncées par l\'éditeur
+- **Chaque point ci-dessous provient du site ou du README de l\'éditeur ; aucun n\'a été testé, et les fichiers sources lus par PromptQuorum ne les confirment pas tous (voir « Ce que PromptQuorum n\'a pas pu vérifier »).**
+- **API locale.** Un point d\'accès compatible OpenAI sur localhost que, selon l\'éditeur, d\'autres outils comme Cursor et VS Code peuvent utiliser ; dans le code source, c\'est le serveur du moteur intégré, lancé sur 127.0.0.1.
+- **Stockage.** Le README indique que les conversations sont conservées dans SQLite avec chiffrement SQLCipher (AES-256) ; PromptQuorum n\'a pas trouvé ce chiffrement dans les fichiers sources lus (voir « Ce que PromptQuorum n\'a pas pu vérifier »).
+- Le site et le README affirment que l\'application ne collecte aucune télémétrie, n\'exige pas de compte et qu\'un modèle local n\'effectue aucun appel réseau ; le guide utilisateur du dépôt ajoute en substance que tous les modèles tournent sur votre machine et que vos données ne la quittent pas. Les
+- PromptQuorum a aussi lu des fichiers sources du dépôt public le 22 décembre 2026. engine-manager.js lance le serveur de modèles avec --host 127.0.0.1 : il écoute donc sur l\'adresse de bouclage. manifest-manager.js demande une liste de modèles à raw.githubusercontent.com/iimagine-ai/model-registry a
+- Ce sont des déclarations de l\'éditeur et la lecture par PromptQuorum de fichiers sources publics, pas un audit. PromptQuorum n\'a pas exécuté l\'application ni inspecté son trafic réseau ; « pas de télémétrie » et « aucune donnée ne quitte la machine » sont donc ici considérés comme non vérifiés.
+- Ce que PromptQuorum n\'a pas pu vérifier
+- **Maintenance.** Le 22 décembre 2026, le dépôt GitHub n\'affichait ni version ni commit postérieur au 31 août 2026 (113 jours). PromptQuorum n\'a pas pu savoir si le développement se poursuit en privé ou ailleurs.
+- **Affirmations de confidentialité.** « Pas de télémétrie » et « fonctionne entièrement hors ligne avec des modèles locaux » viennent du README (le site n\'a pas été relu) ; la politique n\'a pas de section propre au bureau pour cette version et le trafic n\'a pas été inspecté. Le code source montre 
+- **Stockage chiffré.** Le README et ARCHITECTURE.md parlent d\'AES-256 via SQLCipher avec une clé issue du trousseau du système. Dans storage.js, la base est ouverte avec better-sqlite3 sous la forme new Database(dbPath), sans clé ni réglage de chiffrement ; package.json ne liste aucun paquet SQLCiph
+- **Documents et images.** Le README cite une base de connaissances et Folder Connect avec les fichiers kb-storage.js et folder-connect.js ; ni l\'un ni l\'autre ne figure dans l\'arborescence du dépôt lue par PromptQuorum, alors que main.js contient du code pour joindre des fichiers PDF (jusqu\'à 20 
+- **API locale.** ARCHITECTURE.md indique que le moteur sert une API compatible OpenAI sur un port localhost dynamique ; le code utilise par défaut le port 8847 et ses arguments de lancement ne comportent aucune option de clé d\'API. Que l\'application propose ce point d\'accès à d\'autres outils comm
+- **Maturité.** Le dépôt a été créé le 11 juillet 2026 et liste deux versions ; le 22 décembre 2026, l\'API GitHub indiquait zéro fork et zéro ticket ouvert : le recul de la communauté est faible.
+- **Site de l\'éditeur.** iimagine.ai a répondu HTTP 403 aux requêtes automatisées de PromptQuorum le 22 décembre 2026 ; ce qui provient de la page de téléchargement, de la page de fonctions et de la politique de confidentialité date donc de la lecture du 24 octobre 2026 et n\'a pas été relu.
+- Pas d\'après les fichiers de la version : la version GitHub v0.1.2 ne propose que des versions macOS arm64 (.dmg et .zip), et la page de téléchargement de l\'éditeur (lue le 24 octobre 2026) ne liste qu\'Apple Silicon (M1 à M4). Les versions Windows et Linux sont en 64 bits.
+- La page de téléchargement de l\'éditeur (lue le 24 octobre 2026) indique que l\'installateur Windows n\'est pas encore signé ; SmartScreen peut donc afficher un avertissement qu\'il faut passer avec « Informations complémentaires » puis « Exécuter quand même ».
+- L\'éditeur indique qu\'elle sert une API compatible OpenAI sur localhost à laquelle des outils comme Cursor et VS Code peuvent se connecter. Dans le code source, le moteur intégré est lancé avec --host 127.0.0.1 et expose /v1/chat/completions, /v1/embeddings et /health selon ARCHITECTURE.md ; les ar
+- IIMAGINE Desktop est-elle toujours mise à jour ?
+- La version 0.1.2 date du 31 août 2026. Le 22 décembre 2026, 113 jours plus tard, le dépôt GitHub n\'affichait ni version ni commit plus récents, ce qui dépasse la limite de trois mois à partir de laquelle PromptQuorum signale un projet peut-être abandonné. Dans les sources lues, PromptQuorum n\'a tr
+- De combien de mémoire a-t-elle besoin ?
+- Les sources n\'indiquent aucun minimum pour l\'application elle-même. Le README associe 4, 8, 16 et 32 Go de RAM ou plus à quatre tailles de Gemma 4, et le guide utilisateur prévient qu\'un modèle qui exige 16 Go ne tient pas sur une machine de 16 Go, car le système et les autres programmes ont auss
+- L\'application se met-elle à jour toute seule ?
+- PromptQuorum n\'a trouvé le 22 décembre 2026 aucun code de mise à jour automatique dans main.js ni dans package.json, et ARCHITECTURE.md indique que les mises à jour du moteur n\'arrivent qu\'avec celles de l\'application. Les sources lues par PromptQuorum ne disent pas comment l\'éditeur livre les 
+- Puis-je l\'utiliser dans d\'autres langues que l\'anglais ?
+- PromptQuorum n\'a trouvé aucun fichier de traduction dans le dépôt le 22 décembre 2026 et le README ne cite aucune langue d\'interface : comptez sur une interface en anglais. La qualité des réponses d\'un modèle dans une autre langue dépend du modèle ; la liste intégrée décrit Qwen 3 8B avec « multi
+- IIMAGINE Desktop semble une piste prometteuse pour obtenir une appli de chat de bureau open source qui s\'installe comme un logiciel ordinaire, exécute des modèles locaux, discute avec vos fichiers et offre une API localhost, les fournisseurs cloud restant facultatifs. En face, on trouve une version
+- [IIMAGINE Desktop sur iimagine.ai](https://www.iimagine.ai/open-source) — liste des fonctions, pile technique, niveaux de confidentialité et plateformes, lue le 24 octobre 2026 ; le site a répondu HTTP 403 à la requête automatisée de PromptQuorum le 22 décembre 2026.
+- [Téléchargements d\'IIMAGINE Desktop](https://www.iimagine.ai/downloads) — version 0.1.2, exigences par plateforme et notes d\'installation, lus le 24 octobre 2026 (HTTP 403 le 22 décembre 2026).
+- [IIMAGINE Desktop sur GitHub](https://github.com/iimagine-ai/desktop) — README, licence MIT, données du dépôt et page des versions (v0.1.2 publiée le 31 août 2026, v0.1.1 le 24 juillet 2026), lus le 22 décembre 2026.
+- [Fichiers sources d\'IIMAGINE Desktop](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md, engine/version.json, engine-manager.js, manifest-manager.js, main.js, storage.js, tts-service.js, model-registry-bundled.json, package.json et docs/user-guide/models.md, lus le 22 décembre 202
+- [Page Local AI](https://www.iimagine.ai/features/local-ai) — description par l\'éditeur de l\'application de bureau, de l\'API locale et des recommandations de modèles, lue le 24 octobre 2026 (HTTP 403 le 22 décembre 2026).
+- [Politique de confidentialité d\'IIMAGINE](https://www.iimagine.ai/privacy) — champ d\'application, tiers et section sur le Desktop Companion, mise à jour en août 2026, lue le 24 octobre 2026 (HTTP 403 le 22 décembre 2026).
+- [Avis sur Jan](/fr/power-local-llm/jan-review) — une appli de chat de bureau open source et hors ligne.
+- [Avis sur GPT4All](/fr/power-local-llm/gpt4all-review) — une appli de bureau axée sur le local avec chat avec documents.
+- [Avis sur LM Studio](/fr/power-local-llm/lm-studio-review) — un exécuteur de modèles de bureau avec serveur local.
+- IIMAGINE Desktopは、[IIMAGINE](https://www.iimagine.ai/open-source)が提供する、macOS・Windows・Linux向けの無料のMITライセンス製デスクトップチャットアプリです。ローカル推論エンジンを同梱し、READMEによれば文書とのチャットや音声読み上げに対応し、localhostにOpenAI互換APIを公開します。クラウドのプロバイダーは任意です。最新のリリース0.1.2は2026年8月31日の公開で、3か月以上更新がありません。このレビューは、GitHubリポジトリ（リリースページとソースファイル、2026年12月22日
+- IIMAGINE Desktopのレビュー。MITのオープンソースアプリ。ローカルエンジン同梱、READMEによれば文書チャット、音声、localhost APIを備える。バージョン0.1.2、未検証。
+- **IIMAGINE Desktop（バージョン0.1.2、2026年8月31日公開）は、同梱エンジンでローカルモデルを動かし、クラウドのプロバイダーは任意とするオープンソースのデスクトップチャットアプリです。** GitHubではその後の更新がなく、保守が止まっている可能性があります。プライバシーの記述は検証結果ではなく提供元自身の主張です。
+- README上はPDF・Word・CSV・Markdownのファイルとチャットできますが、PromptQuorumが読んだソースファイルでは確認できませんでした。
+- MCPクライアント、エージェントランナー、スキル、ペルソナ、プラグインの仕組みがあり、localhostにOpenAI互換のエンドポイントがあります。
+- バージョン0.1.2は2026年8月31日の公開で、2026年12月22日（113日後）時点のGitHubにそれ以降の更新はなく、保守が止まっている可能性があります。
+- 普通のアプリと同じようにインストールし、RAMに合ったモデルを選んでもらってチャットします。アプリ自体にアカウントは不要と提供元は説明しており、会話をクラウドに送るかどうかは会話ごとに自分で決めます。
+- メンテナンス：バージョン0.1.2は2026年8月31日に公開され、2026年12月22日の時点で113日前です。GitHubにそれ以降のリリースもコミットもなく、3か月の目安を超えているため、保守が止まっている可能性があります。
+- 成熟度：0.xのシリーズで、GitHubのリリースページにはv0.1.1（2026年7月24日）とv0.1.2（2026年8月31日）が載っており、粗い部分が残ると考えられます。
+- エンジン：同梱の「iimagine-engine」は、リポジトリによればllama.cpp（ビルドb9524、2026年6月5日）のサーバーを改名したもので、Hugging FaceのGGUFモデルを実行します。
+- 警告：IIMAGINE Desktopは2026年8月31日（バージョン0.1.2）以降更新がなく、保守が止まっている可能性があります。頼る前に、お使いの環境で今も動くかを確かめてください。
+- このレビューは、GitHubリポジトリ（README、リリースページ、ソースファイル。2026年12月22日に読み取った内容）と、iimagine.aiおよびプライバシーポリシー（2026年10月24日に読み取った内容）に基づきます。iimagine.aiは2026年12月22日のPromptQuorumの自動リクエストにHTTP 403を返したため、それらのページは再読できませんでした。PromptQuorumはアプリのインストール、実行、計測を行っていないため、速度や回答品質は評価していません。
+- **IIMAGINE Desktopは、自分のマシン上でオープンモデルとチャットするための単体のデスクトップアプリで、GitHubリポジトリiimagine-ai/desktopでMITライセンスのもと公開されています。** Electronで作られ、提供元によれば、会話を暗号化したSQLiteデータベースに保存し、アカウントなしで動作します。
+- リポジトリのARCHITECTURE.mdとengine/version.jsonは、エンジンをllama.cppのllama-serverバイナリを改名したもので、ビルドb9524（2026年6月5日のリリース）に固定されていると説明しています。モデルを選ぶかメッセージを送ると起動します（2026年12月22日に読み取った内容）。
+- レビュー対象のバージョンは0.1.2で、2026年12月22日時点でGitHubのリリースページにある最新のリリースです。リリースファイルで確認できるmacOS版はApple Silicon向け（arm64の.dmgと.zip）のみで、LinuxのAppImageは0.1.2で初めて登場します。提供元のダウンロードページ（2026年10月24日に読み取った内容）は、macOS版を署名と公証済み、Windowsのインストーラーをコード署名なしと説明しており、SmartScreenが警告を出す場合があります。PromptQuorumは2026年12月22日にこのページを再読できませんでした（HTT
+- 同梱の一覧（model-registry-bundled.json）は25件です。チャット向け17件はGemma 4、Qwen 3、Llama、Mistral、DeepSeek R1 Distill、Phi 4で、ほかにMOSSの音声読み上げ3件、画像生成3件、埋め込み2件があります。1件はコミュニティ製のQwenモデルで、名称に「Uncensored (Aggressive)」とあります
+- GGUFファイルはアプリ内のModel BrowserからHugging Faceで取得するため、最初のモデルにはインターネットが必要です。一覧の多くはbartowskiによる量子化版へのリンクです
+- GPUオフロードに対応しています（engine-manager.jsの既定は全レイヤーをGPUに載せる設定）。GPUが必須とは書かれていません
+- ユーザーガイドによれば、メモリ上のモデルは1つだけで、既定では2分間使わないと解放されます。モデルの一般的なサイズは1.5〜8 GBです
+- engine-manager.jsの既定は4096トークンで、設定で変更しない限りこの値です
+- tts-service.jsは仮想のPython環境を作ってkokoro、soundfile、numpyをpipでインストールするため、ローカルの音声読み上げにはPython 3.10以降が必要になります
+- モデルの一覧と既定値は、リポジトリのmodel-registry-bundled.json、engine-manager.js、tts-service.js、ユーザーガイドから読み取りました（2026年12月22日に読み取った内容）。READMEは外部ソフトは不要としていますが、ローカルの音声読み上げはソースコードで見つかった例外です。PromptQuorumはアプリを実行していないため、アプリ内のカタログは見ていません。OSの最低バージョンは提供元のダウンロードページ（2026年10月24日に読み取った内容）によるもので、再読していません。
+- **以下の項目はすべて提供元のウェブサイトまたはREADMEに基づいており、いずれもテストしていません。PromptQuorumが読んだソースファイルでは確認できない項目もあります（「PromptQuorumが確認できなかった点」を参照）。**
+- **ローカルAPI。** localhostのOpenAI互換エンドポイントで、提供元によればCursorやVS Codeなどのツールから使えます。ソースコードでは同梱エンジンのサーバーで、127.0.0.1で起動します。
+- **保存。** READMEによれば、会話はディスク上のSQLiteにSQLCipher（AES-256）で暗号化して保存されます。PromptQuorumが読んだソースファイルでは、この暗号化は見つかりませんでした（「PromptQuorumが確認できなかった点」を参照）。
+- サイトとREADMEは、テレメトリを収集せずアカウントも不要で、ローカルモデルはネットワーク通信を行わないとしています。リポジトリのユーザーガイドも、すべてのモデルは自分のマシン上で動くため、データはコンピューターの外に出ないという趣旨を述べています。モデルのダウンロード、ウェブ検索、クラウド音声、プレミアムプラグインのマーケットプレイスは、性質上インターネットを必要とします。プライバシーポリシー（2026年8月更新、2026年10月24日に読み取った内容）は適用範囲に「desktop applications」を挙げていますが、説明しているのはウェブプラットフォームと将来の「Desktop 
+- PromptQuorumは2026年12月22日に、公開リポジトリのソースファイルも読みました。engine-manager.jsはモデルサーバーを--host 127.0.0.1で起動するため、ループバックアドレスで待ち受けます。manifest-manager.jsはアプリの起動時にraw.githubusercontent.com/iimagine-ai/model-registryからモデル一覧を取得し、失敗すれば同梱の一覧に戻ります。このアドレスは2026年12月22日にHTTP 404を返しました。tts-service.jsはKokoroのパッケージをpipでインストールします。
+- これらは提供元の主張と、PromptQuorumによる公開ソースファイルの読み取りであり、監査の結果ではありません。PromptQuorumはアプリを実行しておらず、通信も調べていないため、「テレメトリなし」や「データが端末の外に出ない」は未検証として扱います。
+- **メンテナンス。** 2026年12月22日の時点で、GitHubのリポジトリに2026年8月31日（113日前）より新しいリリースもコミットもありませんでした。非公開や別の場所で開発が続いているかどうかは、PromptQuorumには判断できませんでした。
+- **プライバシーの主張。** 「テレメトリなし」「ローカルモデルなら完全にオフラインで動作」はREADMEの記述です（サイトの文言は再読していません）。ポリシーにこのリリース向けのデスクトップ専用の節はなく、通信も調べていません。ソースコードには、起動時のモデル一覧の取得、音声読み上げ用の任意のpipインストール、任意のクラウド経路があります（「ローカルとクラウドのデータの流れ」を参照）。
+- **暗号化された保存。** READMEとARCHITECTURE.mdは、OSのキーチェーンの鍵を使うSQLCipher経由のAES-256としています。storage.jsはbetter-sqlite3でnew Database(dbPath)としてデータベースを開いており、鍵も暗号の設定もありません。package.jsonにSQLCipherのパッケージはなく、依存関係のkeytarを呼ぶコードもJavaScriptファイルの中で見つかりませんでした。そのため、暗号化の記述は未確認です。
+- **文書と画像。** READMEはナレッジベースとFolder Connect、およびkb-storage.jsとfolder-connect.jsに言及しますが、読み取ったリポジトリのツリーにどちらのファイルもありません。一方でmain.jsには、PDF（20 MBまで）、Word、テキスト、画像（10 MBまで）を添付するコードがあります。ARCHITECTURE.mdが挙げるStable Diffusionのエンジンのファイルも見当たらず、モデルの一覧には画像生成が3件あります。リポジトリのコミット履歴では、kb-storage.js、folder-connect.js、assista
+- **ローカルAPI。** ARCHITECTURE.mdによれば、エンジンはOpenAI互換のAPIを動的なlocalhostのポートで提供します。コードの既定ポートは8847で、起動引数にAPIキーのオプションはありません。提供元の説明どおり他のツールにこのエンドポイントを開放するのか、ループバックアドレス以外に何が保護しているのかは未確認です。
+- **成熟度。** リポジトリは2026年7月11日に作成され、リリースは2回です。2026年12月22日にGitHub APIが返したフォークと未解決のIssueはどちらも0で、コミュニティの実績はほとんどありません。
+- **提供元のウェブサイト。** iimagine.aiは2026年12月22日のPromptQuorumの自動リクエストにHTTP 403を返しました。ダウンロードページ、機能ページ、プライバシーポリシーの内容は2026年10月24日に読み取ったもので、再読していません。
+- リリースファイルによれば動かない見込みです。GitHubのv0.1.2のリリースにあるmacOS版はarm64（.dmgと.zip）のみで、提供元のダウンロードページ（2026年10月24日に読み取った内容）もApple Silicon（M1〜M4）のみを記載しています。WindowsとLinuxのビルドは64ビットです。
+- 提供元のダウンロードページ（2026年10月24日に読み取った内容）は、Windows版のインストーラーがまだコード署名されていないと説明しています。そのためSmartScreenの警告が出る場合があり、「詳細情報」から「実行」を選んで進みます。
+- 提供元は、CursorやVS Codeなどのツールが接続できるOpenAI互換APIをlocalhostで提供するとしています。ソースコードでは同梱エンジンが--host 127.0.0.1で起動し、ARCHITECTURE.mdによれば/v1/chat/completions、/v1/embeddings、/healthを備えます。起動引数にAPIキーのオプションはなく、他のツールから使う前提のエンドポイントかどうかは、PromptQuorumは確認していません。
+- IIMAGINE Desktopは今も開発されていますか？
+- バージョン0.1.2は2026年8月31日の公開です。2026年12月22日（113日後）のGitHubには、それより新しいリリースもコミットもありませんでした。PromptQuorumが保守が止まっている可能性があるとして扱う3か月の目安を超えています。読み取った情報源に、プロジェクトがアーカイブや終了されたという記述はありませんでした。
+- 情報源にアプリ自体の最小要件はありません。READMEはRAM 4・8・16・32 GB以上をGemma 4の4サイズに対応づけ、ユーザーガイドは、OSや他のソフトもメモリを使うため、16 GBを要するモデルは16 GBのマシンには収まらないと注意しています。読み込まれるモデルは常に1つで、既定では2分間使わないと解放されます。
+- PromptQuorumが2026年12月22日にmain.jsとpackage.jsonを読んだ範囲では、自動更新のコードは見つかりませんでした。ARCHITECTURE.mdは、エンジンの更新はアプリの更新と一緒にのみ届くとしています。新しいバージョンをどう配布するかは読み取った情報源になく、GitHubのリリースページで確認してください。
+- PromptQuorumが2026年12月22日にリポジトリを調べた範囲では翻訳ファイルはなく、READMEにも画面の言語の記載がないため、画面は英語を想定してください。日本語や韓国語での回答の質はモデルによります。同梱の一覧はQwen 3 8Bを「multilingual support」と説明していますが、PromptQuorumはテストしていません。
+- IIMAGINE Desktopは、通常のソフトのようにインストールでき、ローカルモデルを動かし、ファイルとチャットし、localhost APIも備えたオープンソースのデスクトップチャットアプリで、クラウドは任意のまま使えるという点で有望に見えます。一方で、2026年8月31日以降の更新がGitHubになく保守が止まっている可能性がある初期の0.xリリースで、公開された実績がなく、Mac版はApple Silicon専用、提供元によればWindowsのインストーラーは未署名で、プライバシーと暗号化の記述はソースコードでは確認できませんでした。無料で読みやすいMITのコードを試し、保守のリスク
+- [iimagine.aiのIIMAGINE Desktop](https://www.iimagine.ai/open-source) — 機能一覧、技術スタック、プライバシーレベル、対応OS。2026年10月24日に読み取った内容で、2026年12月22日のPromptQuorumの自動リクエストにはHTTP 403が返りました。
+- [IIMAGINE Desktopのダウンロード](https://www.iimagine.ai/downloads) — バージョン0.1.2、プラットフォーム別の要件、インストール手順。2026年10月24日に読み取った内容（2026年12月22日はHTTP 403）。
+- [GitHubのIIMAGINE Desktop](https://github.com/iimagine-ai/desktop) — README、MITライセンス、リポジトリ情報、リリースページ（v0.1.2は2026年8月31日、v0.1.1は2026年7月24日の公開）。2026年12月22日に読み取った内容。
+- [IIMAGINE Desktopのソースファイル](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md、engine/version.json、engine-manager.js、manifest-manager.js、main.js、storage.js、tts-service.js、model-registry-bundled.json、package.json、docs/user-guide/models.md。2026年12月22日に読み取った内容。
+- [Local AIのページ](https://www.iimagine.ai/features/local-ai) — 提供元によるデスクトップアプリ、ローカルAPI、モデル推奨の説明。2026年10月24日に読み取った内容（2026年12月22日はHTTP 403）。
+- [IIMAGINEのプライバシーポリシー](https://www.iimagine.ai/privacy) — 適用範囲、第三者、Desktop Companionの節。最終更新は2026年8月で、2026年10月24日に読み取った内容（2026年12月22日はHTTP 403）。
+- O IIMAGINE Desktop é um app de chat para desktop gratuito, com licença MIT, da [IIMAGINE](https://www.iimagine.ai/open-source) para macOS, Windows e Linux. Ele traz um motor de inferência local, conversa com seus documentos (segundo o README), fala e expõe no localhost uma API compatível com a OpenA
+- Análise do IIMAGINE Desktop: app MIT de código aberto com motor local; segundo o README, chat com documentos, voz e API localhost. v0.1.2; não testado.
+- **O IIMAGINE Desktop 0.1.2 (31 de agosto de 2026) é um app de chat de código aberto que roda modelos locais por um motor incluído, com nuvem opcional.** O GitHub não mostra atualização desde então, então pode estar sem manutenção; a privacidade vem do fabricante.
+- Chat com arquivos PDF, Word, CSV e Markdown, segundo o README; os arquivos-fonte lidos pelo PromptQuorum não o confirmam.
+- Cliente MCP, executor de agentes, skills, personas, plugins e um endpoint compatível com a OpenAI no localhost.
+- A versão 0.1.2 é de 31 de agosto de 2026; em 22 de dezembro de 2026 (113 dias depois), o GitHub não mostrava nada mais novo, e o projeto pode estar sem manutenção.
+- Recursos informados pelo fabricante
+- O que o PromptQuorum não conseguiu verificar
+- Você instala como qualquer app, deixa que ele sugira um modelo compatível com sua RAM e conversa; segundo o fabricante, o app não exige conta, e enviar um chat a um provedor em nuvem é uma escolha sua a cada conversa.
+- Manutenção: a versão 0.1.2 foi publicada em 31 de agosto de 2026, 113 dias antes de 22 de dezembro de 2026; o GitHub não mostrava versão nem commit posterior, o que passa do limite de três meses, e o projeto pode estar sem manutenção.
+- Maturidade: uma linha 0.x; a página de versões do GitHub lista a v0.1.1 (24 de julho de 2026) e a v0.1.2 (31 de agosto de 2026), com as arestas esperadas.
+- Motor: um "iimagine-engine" incluído que o repositório identifica como o servidor do llama.cpp renomeado (build b9524, de 5 de junho de 2026) e que executa modelos GGUF do Hugging Face.
+- Aviso: o IIMAGINE Desktop não recebe atualização desde 31 de agosto de 2026 (versão 0.1.2) e pode estar sem manutenção; confirme que o app ainda funciona no seu sistema antes de depender dele.
+- Esta análise se baseia no repositório do GitHub (README, página de versões e arquivos-fonte, lidos em 22 de dezembro de 2026) e no iimagine.ai e na política de privacidade (lidos em 24 de outubro de 2026; o site respondeu com HTTP 403 à requisição automatizada do PromptQuorum em 22 de dezembro de 20
+- **O IIMAGINE Desktop é um app de desktop independente para conversar com modelos abertos no seu próprio computador, publicado sob a licença MIT no repositório do GitHub iimagine-ai/desktop.** Ele é construído com Electron e, segundo o fabricante, guarda as conversas em um banco SQLite criptografado 
+- O ARCHITECTURE.md e o engine/version.json do repositório descrevem o motor como o binário llama-server do llama.cpp renomeado e fixado no build b9524 (versão de 5 de junho de 2026); ele inicia quando um modelo é escolhido ou uma mensagem é enviada (lido em 22 de dezembro de 2026).
+- Versão analisada: 0.1.2, a mais recente na página de versões do GitHub em 22 de dezembro de 2026. Os arquivos da versão confirmam um build para macOS só para Apple Silicon (arm64, .dmg e .zip) e um AppImage do Linux que aparece pela primeira vez na 0.1.2. A página de downloads do fabricante (lida em
+- A lista incluída (model-registry-bundled.json) tem 25 entradas: 17 modelos de chat entre Gemma 4, Qwen 3, Llama, Mistral, DeepSeek R1 Distill e Phi 4, três de síntese de voz MOSS, três de geração de imagens e dois de embeddings; uma entrada é um modelo Qwen da comunidade com o sufixo "Uncensored (Ag
+- Os arquivos GGUF vêm do Hugging Face pelo Model Browser integrado, então o primeiro modelo exige internet; a maioria dos links da lista aponta para quantizações de bartowski
+- Há suporte a offload para a GPU (o engine-manager.js pede todas as camadas na GPU por padrão); não se diz que ela seja obrigatória
+- Segundo o guia do usuário, só um modelo fica ativo na memória por vez e, por padrão, ele é descarregado após dois minutos de inatividade; os tamanhos típicos de modelo vão de 1,5 a 8 GB
+- O engine-manager.js usa 4096 tokens por padrão, a menos que você mude isso nas configurações
+- O tts-service.js cria um ambiente virtual do Python e executa pip install de kokoro, soundfile e numpy; por isso a síntese de voz local exige Python 3.10 ou posterior
+- A lista de modelos e os valores padrão vêm do model-registry-bundled.json, do engine-manager.js, do tts-service.js e do guia do usuário do repositório (lidos em 22 de dezembro de 2026). O README diz que nenhum software externo é necessário; a síntese de voz local é a exceção encontrada no código-fon
+- Recursos informados pelo fabricante
+- **Cada item abaixo vem do site ou do README do fabricante; nenhum foi testado, e os arquivos-fonte lidos pelo PromptQuorum não confirmam todos (veja "O que o PromptQuorum não conseguiu verificar").**
+- **API local.** Um endpoint compatível com a OpenAI no localhost que, segundo o fabricante, outras ferramentas como Cursor e VS Code podem usar; no código-fonte, é o servidor do motor incluído, iniciado em 127.0.0.1.
+- **Armazenamento.** Segundo o README, as conversas ficam em SQLite com criptografia SQLCipher (AES-256) no seu disco; o PromptQuorum não encontrou essa criptografia nos arquivos-fonte lidos (veja "O que o PromptQuorum não conseguiu verificar").
+- O site e o README afirmam que o app não coleta telemetria nem exige conta, e que um modelo local não faz chamadas de rede; o guia do usuário do repositório acrescenta, em essência, que todos os modelos rodam localmente no seu computador e, portanto, seus dados não saem dele. Downloads de modelos, bu
+- Em 22 de dezembro de 2026, o PromptQuorum também leu arquivos-fonte do repositório público. O engine-manager.js inicia o servidor de modelos com --host 127.0.0.1, ou seja, ele escuta no endereço de loopback. O manifest-manager.js busca uma lista de modelos em raw.githubusercontent.com/iimagine-ai/mo
+- São declarações do fabricante e a leitura de arquivos-fonte públicos pelo PromptQuorum, não uma auditoria. O PromptQuorum não executou o app nem inspecionou o tráfego de rede dele; por isso, "sem telemetria" e "nenhum dado sai do computador" são tratados aqui como não verificados.
+- O que o PromptQuorum não conseguiu verificar
+- **Manutenção.** Em 22 de dezembro de 2026, o repositório do GitHub não mostrava versão nem commit depois de 31 de agosto de 2026 (113 dias). O PromptQuorum não conseguiu avaliar se o desenvolvimento continua em privado ou em outro lugar.
+- **Afirmações de privacidade.** "Sem telemetria" e "funciona totalmente offline com modelos locais" vêm do README (o site não foi relido); a política não tem uma seção específica de desktop para esta versão, e o tráfego não foi inspecionado. O código-fonte mostra uma busca de lista de modelos na inic
+- **Armazenamento criptografado.** O README e o ARCHITECTURE.md citam AES-256 via SQLCipher, com uma chave do chaveiro do sistema operacional. No storage.js, o banco é aberto com o better-sqlite3 como new Database(dbPath), sem chave nem configuração de cifra; o package.json não lista nenhum pacote SQL
+- **Documentos e imagens.** O README cita uma base de conhecimento e o Folder Connect, com os arquivos kb-storage.js e folder-connect.js; nenhum deles está na árvore do repositório lida, embora o main.js tenha código para anexar arquivos PDF (até 20 MB), Word, de texto e imagens (até 10 MB). O ARCHITE
+- **API local.** Segundo o ARCHITECTURE.md, o motor serve uma API compatível com a OpenAI em uma porta dinâmica do localhost; o código usa a porta 8847 por padrão, e os argumentos de inicialização não têm opção de chave de API. Não está confirmado se o app expõe esse endpoint a outras ferramentas como
+- **Maturidade.** O repositório foi criado em 11 de julho de 2026 e tem duas versões; em 22 de dezembro de 2026, a API do GitHub informava zero forks e zero issues abertas, então quase não há histórico na comunidade.
+- **Site do fabricante.** O iimagine.ai respondeu com HTTP 403 às requisições automatizadas do PromptQuorum em 22 de dezembro de 2026; o que vem da página de downloads, da página de recursos e da política de privacidade foi lido em 24 de outubro de 2026 e não foi relido.
+- Segundo os arquivos da versão, não: a v0.1.2 do GitHub traz apenas builds de macOS para arm64 (.dmg e .zip), e a página de downloads do fabricante (lida em 24 de outubro de 2026) lista só Apple Silicon (M1 a M4). As versões para Windows e Linux são de 64 bits.
+- A página de downloads do fabricante (lida em 24 de outubro de 2026) informa que o instalador do Windows ainda não tem assinatura de código; o SmartScreen pode exibir um aviso que você precisa superar com "Mais informações" e "Executar mesmo assim".
+- O fabricante diz que serve uma API compatível com a OpenAI no localhost à qual ferramentas como Cursor e VS Code podem se conectar. No código-fonte, o motor incluído é iniciado com --host 127.0.0.1 e, segundo o ARCHITECTURE.md, oferece /v1/chat/completions, /v1/embeddings e /health; os argumentos de
+- O IIMAGINE Desktop ainda recebe atualizações?
+- A versão 0.1.2 é de 31 de agosto de 2026. Em 22 de dezembro de 2026, 113 dias depois, o repositório do GitHub não mostrava versão nem commit mais novo; isso passa do limite de três meses a partir do qual o PromptQuorum sinaliza um projeto como possivelmente sem manutenção. Nas fontes lidas, o Prompt
+- De quanta memória o app precisa?
+- As fontes não informam um mínimo para o app em si. O README associa 4, 8, 16 e 32 GB ou mais de RAM a quatro tamanhos do Gemma 4, e o guia do usuário avisa que um modelo que pede 16 GB não cabe em um computador de 16 GB, porque o sistema e outros programas também usam memória. Só um modelo fica carr
+- O app se atualiza sozinho?
+- Em 22 de dezembro de 2026, o PromptQuorum não encontrou código de atualização automática no main.js nem no package.json, e o ARCHITECTURE.md diz que as atualizações do motor só chegam com as atualizações do app. Como o fabricante entrega novas versões não consta nas fontes lidas; confira a página de
+- Posso usar o app em português ou em outros idiomas?
+- Em 22 de dezembro de 2026, o PromptQuorum não encontrou arquivos de tradução no repositório, e o README não cita idiomas de interface; espere, portanto, uma interface em inglês. A qualidade das respostas em português ou em outro idioma depende do modelo; a lista incluída descreve o Qwen 3 8B com "mu
+- O IIMAGINE Desktop parece uma opção promissora para ter um app de chat para desktop de código aberto que se instala como um programa comum, roda modelos locais, conversa com seus arquivos e oferece uma API localhost, com os provedores em nuvem mantidos como opcionais. Em contrapartida, é uma versão 
+- [IIMAGINE Desktop no iimagine.ai](https://www.iimagine.ai/open-source) — lista de recursos, pilha tecnológica, níveis de privacidade e plataformas, lidos em 24 de outubro de 2026; o site respondeu com HTTP 403 à requisição automatizada do PromptQuorum em 22 de dezembro de 2026.
+- [Downloads do IIMAGINE Desktop](https://www.iimagine.ai/downloads) — versão 0.1.2, requisitos por plataforma e notas de instalação, lidos em 24 de outubro de 2026 (HTTP 403 em 22 de dezembro de 2026).
+- [IIMAGINE Desktop no GitHub](https://github.com/iimagine-ai/desktop) — README, licença MIT, dados do repositório e página de versões (v0.1.2 publicada em 31 de agosto de 2026, v0.1.1 em 24 de julho de 2026), lidos em 22 de dezembro de 2026.
+- [Arquivos-fonte do IIMAGINE Desktop](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md, engine/version.json, engine-manager.js, manifest-manager.js, main.js, storage.js, tts-service.js, model-registry-bundled.json, package.json e docs/user-guide/models.md, lidos em 22 de dezembro d
+- [Página Local AI](https://www.iimagine.ai/features/local-ai) — descrição do fabricante sobre o app de desktop, a API local e as recomendações de modelos, lida em 24 de outubro de 2026 (HTTP 403 em 22 de dezembro de 2026).
+- [Política de privacidade da IIMAGINE](https://www.iimagine.ai/privacy) — escopo, terceiros e a seção do Desktop Companion, atualizada pela última vez em agosto de 2026 e lida em 24 de outubro de 2026 (HTTP 403 em 22 de dezembro de 2026).
+- IIMAGINE Desktop تطبيق دردشة مجاني لسطح المكتب بترخيص MIT من [IIMAGINE](https://www.iimagine.ai/open-source) يعمل على macOS وWindows وLinux. يضم محرك استدلال محليًا، ويدردش بحسب README مع مستنداتك، وينطق الردود، ويتيح واجهة API متوافقة مع OpenAI على localhost، مع مزوّدي سحابة اختياريين. أحدث إصدار ه
+- مراجعة IIMAGINE Desktop: تطبيق مفتوح المصدر (MIT) بمحرك محلي؛ وبحسب README دردشة مع المستندات وصوت وAPI على localhost. الإصدار 0.1.2؛ لم يُختبر.
+- **IIMAGINE Desktop 0.1.2 (نُشر في 31 أغسطس 2026) تطبيق دردشة مفتوح المصدر لسطح المكتب يشغّل النماذج المحلية عبر محرك مدمج، ومزوّدو السحابة اختياريون.** لا يُظهر GitHub أي تحديث منذ ذلك الحين، فقد يكون بلا صيانة؛ وتأتي ادعاءات الخصوصية من الشركة لا من اختبارات.
+- دردشة مع ملفات PDF وWord وCSV وMarkdown بحسب README؛ ولم تؤكدها ملفات الشيفرة المصدرية التي قرأها PromptQuorum.
+- عميل MCP ومشغّل وكلاء ومهارات وشخصيات وإضافات، ونقطة نهاية متوافقة مع OpenAI على localhost.
+- صدر الإصدار 0.1.2 في 31 أغسطس 2026؛ وفي 22 ديسمبر 2026 (بعد 113 يومًا) لم يُظهر GitHub أي شيء أحدث، فقد يكون المشروع بلا صيانة.
+- المزايا التي تذكرها الشركة
+- ما لم يستطع PromptQuorum التحقق منه
+- تثبّته كأي تطبيق، وتدعه يقترح نموذجًا يناسب ذاكرتك، ثم تدردش؛ ولا يحتاج التطبيق إلى حساب بحسب الشركة، وقرار إرسال محادثة إلى مزوّد سحابي يعود إليك في كل محادثة.
+- الصيانة: نُشر الإصدار 0.1.2 في 31 أغسطس 2026، أي قبل 113 يومًا من 22 ديسمبر 2026؛ ولم يُظهر GitHub إصدارًا ولا commit أحدث، وهذا يتجاوز حد الأشهر الثلاثة، فقد يكون المشروع بلا صيانة.
+- النضج: سلسلة 0.x؛ وتسرد صفحة الإصدارات على GitHub الإصدارين v0.1.1 (24 يوليو 2026) وv0.1.2 (31 أغسطس 2026)، فتوقّع بعض الجوانب غير المصقولة.
+- المحرك: «iimagine-engine» مدمج يحدده المستودع بأنه خادم llama.cpp بعد إعادة تسميته (البناء b9524 بتاريخ 5 يونيو 2026)، ويشغّل نماذج GGUF من Hugging Face.
+- تحذير: لم يتلقَّ IIMAGINE Desktop أي تحديث منذ 31 أغسطس 2026 (الإصدار 0.1.2)، وقد يكون بلا صيانة؛ تأكد من أنه ما زال يعمل على نظامك قبل أن تعتمد عليه.
+- تستند هذه المراجعة إلى مستودع GitHub (README وصفحة الإصدارات وملفات الشيفرة المصدرية، قُرئت في 22 ديسمبر 2026) وإلى iimagine.ai وسياسة الخصوصية (قُرئا في 24 أكتوبر 2026؛ وقد ردّ الموقع على طلب PromptQuorum الآلي في 22 ديسمبر 2026 برمز HTTP 403، فتعذّرت إعادة قراءة هاتين الصفحتين). لم يثبّت PromptQuo
+- **IIMAGINE Desktop تطبيق مستقل لسطح المكتب للدردشة مع النماذج المفتوحة على جهازك، ويُنشر بترخيص MIT في مستودع GitHub باسم iimagine-ai/desktop.** بُني بـ Electron، ويحفظ المحادثات بحسب الشركة في قاعدة بيانات SQLite مشفّرة، ويعمل دون حساب.
+- يصف ملفا ARCHITECTURE.md وengine/version.json في المستودع المحرك بأنه الملف التنفيذي llama-server من llama.cpp بعد إعادة تسميته ومثبّت على البناء b9524 (إصدار 5 يونيو 2026)؛ ويبدأ عند اختيار نموذج أو إرسال رسالة (قُرئ في 22 ديسمبر 2026).
+- الإصدار الذي رُوجع: 0.1.2، وهو الأحدث في صفحة الإصدارات على GitHub في 22 ديسمبر 2026. تؤكد ملفات الإصدار وجود بناء macOS لمعالجات Apple Silicon فقط (arm64 بصيغتي .dmg و.zip) وملف AppImage لنظام Linux يظهر لأول مرة في الإصدار 0.1.2. وتصف صفحة التنزيل لدى الشركة (قُرئت في 24 أكتوبر 2026) بناء macOS بأ
+- تضم القائمة المدمجة (model-registry-bundled.json) 25 إدخالًا: 17 نموذج دردشة من Gemma 4 وQwen 3 وLlama وMistral وDeepSeek R1 Distill وPhi 4، وثلاثة نماذج نطق MOSS، وثلاثة لتوليد الصور، واثنان للتضمين؛ وأحد الإدخالات نموذج Qwen من إنتاج المجتمع تحمل اللاحقة «Uncensored (Aggressive)»
+- تأتي ملفات GGUF من Hugging Face عبر Model Browser المدمج، فيحتاج النموذج الأول إلى الإنترنت؛ وتشير معظم روابط القائمة إلى نسخ مكمَّمة من bartowski
+- يدعم نقل جزء من الحمل إلى GPU (يطلب engine-manager.js كل الطبقات على GPU افتراضيًا)؛ ولا يُذكر أنه إلزامي
+- بحسب دليل المستخدم يبقى نموذج واحد فقط نشطًا في الذاكرة، ويُفرَّغ افتراضيًا بعد دقيقتين من الخمول؛ وتتراوح أحجام النماذج المعتادة بين 1.5 و8 GB
+- يستخدم engine-manager.js القيمة 4096 رمزًا افتراضيًا ما لم تغيّرها في الإعدادات
+- ينشئ tts-service.js بيئة Python افتراضية وينفّذ pip install لـ kokoro وsoundfile وnumpy؛ لذا يتطلب النطق المحلي Python 3.10 أو أحدث
+- تأتي قائمة النماذج والقيم الافتراضية من model-registry-bundled.json وengine-manager.js وtts-service.js ودليل المستخدم في المستودع (قُرئت في 22 ديسمبر 2026). يقول README إن لا حاجة إلى برنامج خارجي؛ والنطق المحلي هو الاستثناء الذي وُجد في الشيفرة المصدرية. ولم يشغّل PromptQuorum التطبيق، فلم يرَ الفه
+- المزايا التي تذكرها الشركة
+- **كل بند أدناه مأخوذ من موقع الشركة أو ملف README؛ ولم يُختبر أي منها، ولا تؤكد ملفات الشيفرة المصدرية التي قرأها PromptQuorum كل البنود (انظر «ما لم يستطع PromptQuorum التحقق منه»).**
+- **واجهة API محلية.** نقطة نهاية متوافقة مع OpenAI على localhost تقول الشركة إن أدوات مثل Cursor وVS Code تستطيع استخدامها؛ وهي في الشيفرة المصدرية خادم المحرك المدمج الذي يبدأ على 127.0.0.1.
+- **التخزين.** بحسب README تُحفظ المحادثات في SQLite بتشفير SQLCipher (AES-256) على قرصك؛ ولم يجد PromptQuorum هذا التشفير في ملفات الشيفرة المصدرية التي قرأها (انظر «ما لم يستطع PromptQuorum التحقق منه»).
+- يذكر الموقع وREADME أن التطبيق لا يجمع بيانات قياس عن بُعد ولا يحتاج إلى حساب، وأن النموذج المحلي لا يجري أي اتصال بالشبكة؛ ويضيف دليل المستخدم في المستودع، بمعناه، أن كل النماذج تعمل محليًا على جهازك وأن بياناتك لا تغادره. أما تنزيل النماذج والبحث على الويب والنطق السحابي وسوق الإضافات المميزة فتحت
+- قرأ PromptQuorum في 22 ديسمبر 2026 أيضًا ملفات شيفرة مصدرية في المستودع العام. يشغّل engine-manager.js خادم النماذج بالخيار --host 127.0.0.1، فهو يستمع على عنوان الاسترجاع الذاتي. ويجلب manifest-manager.js قائمة نماذج من raw.githubusercontent.com/iimagine-ai/model-registry عند بدء التطبيق ثم يعود إل
+- هذه تصريحات من الشركة وقراءة PromptQuorum لملفات شيفرة مصدرية عامة، وليست تدقيقًا. لم يشغّل PromptQuorum التطبيق ولم يفحص حركة الشبكة له، لذلك يُعدّ «لا قياس عن بُعد» و«لا بيانات تغادر جهازك» غير متحقَّق منهما هنا.
+- ما لم يستطع PromptQuorum التحقق منه
+- **الصيانة.** في 22 ديسمبر 2026 لم يُظهر مستودع GitHub أي إصدار ولا commit بعد 31 أغسطس 2026 (113 يومًا). ولم يستطع PromptQuorum تقدير ما إذا كان التطوير مستمرًا بشكل خاص أو في مكان آخر.
+- **ادعاءات الخصوصية.** «لا قياس عن بُعد» و«يعمل دون اتصال بالكامل مع النماذج المحلية» مصدرهما README (ولم تُعد قراءة الموقع)؛ وليس في السياسة قسم خاص بسطح المكتب لهذا الإصدار، ولم تُفحص حركة الشبكة. وتُظهر الشيفرة المصدرية جلب قائمة نماذج عند البدء، وتثبيتًا اختياريًا عبر pip للنطق، ومسارات سحابية اخ
+- **التخزين المشفّر.** يذكر README وARCHITECTURE.md تشفير AES-256 عبر SQLCipher بمفتاح من سلسلة مفاتيح نظام التشغيل. وفي storage.js تُفتح قاعدة البيانات بـ better-sqlite3 على الصورة new Database(dbPath) دون مفتاح ولا إعداد تشفير؛ ولا يضم package.json أي حزمة SQLCipher، ولم يجد PromptQuorum في ملفات Ja
+- **المستندات والصور.** يذكر README قاعدة معرفة وFolder Connect مع الملفين kb-storage.js وfolder-connect.js؛ وليس أي منهما في شجرة المستودع المقروءة، مع أن main.js يحتوي شيفرة لإرفاق ملفات PDF (حتى 20 MB) وWord ونصية وصور (حتى 10 MB). ويذكر ARCHITECTURE.md أيضًا ملف محرك Stable Diffusion غير الموجود ك
+- **واجهة API المحلية.** بحسب ARCHITECTURE.md يقدّم المحرك واجهة API متوافقة مع OpenAI على منفذ localhost ديناميكي؛ وتستخدم الشيفرة المنفذ 8847 افتراضيًا، وليس بين وسائط البدء خيار لمفتاح API. ولا يُعرف هل يتيح التطبيق نقطة النهاية هذه لأدوات أخرى كما تصف الشركة، ولا ما الذي يحميها غير عنوان الاسترجاع
+- **النضج.** أُنشئ المستودع في 11 يوليو 2026 وله إصداران؛ وفي 22 ديسمبر 2026 أفادت واجهة GitHub البرمجية بصفر فروع وصفر مسائل مفتوحة، فلا يوجد سجل مجتمعي يُذكر.
+- **موقع الشركة.** ردّ iimagine.ai على الطلبات الآلية من PromptQuorum في 22 ديسمبر 2026 برمز HTTP 403؛ لذا فإن ما يخص صفحة التنزيل وصفحة المزايا وسياسة الخصوصية قُرئ في 24 أكتوبر 2026 ولم تُعد قراءته.
+- لا بحسب ملفات الإصدار: يضم إصدار v0.1.2 على GitHub بناءات macOS لمعالجات arm64 فقط (.dmg و.zip)، وتذكر صفحة التنزيل لدى الشركة (قُرئت في 24 أكتوبر 2026) Apple Silicon فقط (من M1 إلى M4). أما بناءا Windows وLinux فبنظام 64 بت.
+- تذكر صفحة التنزيل لدى الشركة (قُرئت في 24 أكتوبر 2026) أن مثبّت Windows غير موقّع رقميًا بعد، لذا قد يعرض SmartScreen تحذيرًا يلزم تجاوزه بالنقر على «مزيد من المعلومات» ثم «تشغيل على أي حال».
+- تقول الشركة إنه يقدّم واجهة API متوافقة مع OpenAI على localhost يمكن لأدوات مثل Cursor وVS Code الاتصال بها. وفي الشيفرة المصدرية يبدأ المحرك المدمج بالخيار --host 127.0.0.1 ويوفّر بحسب ARCHITECTURE.md المسارات /v1/chat/completions و/v1/embeddings و/health؛ وليس بين وسائط البدء خيار لمفتاح API، ولم 
+- هل ما زال IIMAGINE Desktop يتلقى تحديثات؟
+- الإصدار 0.1.2 بتاريخ 31 أغسطس 2026. وفي 22 ديسمبر 2026، بعد 113 يومًا، لم يُظهر مستودع GitHub إصدارًا ولا commit أحدث؛ وهذا يتجاوز حد الأشهر الثلاثة الذي يضع PromptQuorum عنده علامة «قد يكون بلا صيانة» على المشروع. ولم يجد PromptQuorum في المصادر المقروءة أي بيان بأن المشروع أُرشف أو أُوقف.
+- لا تذكر المصادر حدًا أدنى للتطبيق نفسه. يربط README بين 4 و8 و16 و32 GB من الذاكرة أو أكثر وأربعة أحجام من Gemma 4، ويحذّر دليل المستخدم من أن نموذجًا يحتاج 16 GB لا يتسع في حاسوب بذاكرة 16 GB لأن النظام والبرامج الأخرى تستهلك ذاكرة أيضًا. ولا يُحمَّل إلا نموذج واحد في كل مرة، ويُفرَّغ افتراضيًا بعد
+- هل يحدّث التطبيق نفسه تلقائيًا؟
+- في 22 ديسمبر 2026 لم يجد PromptQuorum شيفرة تحديث تلقائي في main.js ولا في package.json، ويقول ARCHITECTURE.md إن تحديثات المحرك تصل مع تحديثات التطبيق فقط. وكيف تسلّم الشركة الإصدارات الجديدة غير مذكور في المصادر المقروءة؛ راجع صفحة الإصدارات على GitHub.
+- هل أستطيع استخدامه بالعربية أو بلغات أخرى غير الإنجليزية؟
+- في 22 ديسمبر 2026 لم يجد PromptQuorum ملفات ترجمة في المستودع، ولا يذكر README لغات للواجهة؛ فتوقّع واجهة بالإنجليزية. وتعتمد جودة الإجابات بالعربية أو بلغة أخرى على النموذج؛ وتصف القائمة المدمجة نموذج Qwen 3 8B بعبارة «multilingual support»، ولم يختبر PromptQuorum ذلك.
+- يبدو IIMAGINE Desktop خيارًا واعدًا للحصول على تطبيق دردشة مفتوح المصدر لسطح المكتب يُثبَّت كالبرامج العادية ويشغّل نماذج محلية ويدردش مع ملفاتك ويوفّر واجهة API على localhost، مع بقاء مزوّدي السحابة اختياريين. في المقابل، هو إصدار 0.x مبكر لم يُظهر مستودعه أي تحديث بعد 31 أغسطس 2026 فقد يكون بلا صي
+- [IIMAGINE Desktop على iimagine.ai](https://www.iimagine.ai/open-source) — قائمة المزايا وحزمة التقنيات ومستويات الخصوصية والمنصات، قُرئت في 24 أكتوبر 2026؛ وردّ الموقع على طلب PromptQuorum الآلي في 22 ديسمبر 2026 برمز HTTP 403.
+- [تنزيلات IIMAGINE Desktop](https://www.iimagine.ai/downloads) — الإصدار 0.1.2 ومتطلبات المنصات وملاحظات التثبيت، قُرئت في 24 أكتوبر 2026 (HTTP 403 في 22 ديسمبر 2026).
+- [IIMAGINE Desktop على GitHub](https://github.com/iimagine-ai/desktop) — README وترخيص MIT وبيانات المستودع وصفحة الإصدارات (v0.1.2 بتاريخ 31 أغسطس 2026 وv0.1.1 بتاريخ 24 يوليو 2026)، قُرئت في 22 ديسمبر 2026.
+- [ملفات الشيفرة المصدرية لـ IIMAGINE Desktop](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md وengine/version.json وengine-manager.js وmanifest-manager.js وmain.js وstorage.js وtts-service.js وmodel-registry-bundled.json وpackage.json وdocs/user-guide/models.md، قُرئت في 22 ديسمبر
+- [صفحة Local AI](https://www.iimagine.ai/features/local-ai) — وصف الشركة لتطبيق سطح المكتب وواجهة API المحلية وتوصيات النماذج، قُرئت في 24 أكتوبر 2026 (HTTP 403 في 22 ديسمبر 2026).
+- [سياسة خصوصية IIMAGINE](https://www.iimagine.ai/privacy) — النطاق والأطراف الثالثة وقسم Desktop Companion، آخر تحديث في أغسطس 2026، قُرئت في 24 أكتوبر 2026 (HTTP 403 في 22 ديسمبر 2026).
+- IIMAGINE Desktop 是 [IIMAGINE](https://www.iimagine.ai/open-source) 推出的免费桌面聊天应用，采用 MIT 许可证，支持 macOS、Windows 和 Linux。它内置本地推理引擎，据 README 可与你的文档对话、朗读回答，并在 localhost 上提供兼容 OpenAI 的 API，云端服务商为可选项。最新版本 0.1.2 发布于 2026 年 8 月 31 日，项目已超过三个月没有更新。本评测依据 GitHub 仓库（发布页面和源文件，读取于 2026 年 12 月 22 日）以及开发方的网站和隐私政策（读取于 20
+- IIMAGINE Desktop 评测：MIT 开源桌面应用，内置本地引擎；据 README，支持文档对话、语音和 localhost API。版本 0.1.2，未经实测。
+- **IIMAGINE Desktop（版本 0.1.2，2026 年 8 月 31 日发布）是一款开源桌面聊天应用，通过内置引擎运行本地模型，云端服务商为可选项。** GitHub 上此后没有更新，可能已停止维护；隐私方面的说法来自开发方自己，而非测试结果。
+- 据 README，可与 PDF、Word、CSV 和 Markdown 文件对话；PromptQuorum 读取的源文件未能证实这一点。
+- 提供 MCP 客户端、智能体运行器、技能、角色和插件系统，并在 localhost 上提供兼容 OpenAI 的端点。
+- 0.1.2 版发布于 2026 年 8 月 31 日；截至 2026 年 12 月 22 日（113 天后），GitHub 上没有更新的内容，项目可能已停止维护。
+- 像普通软件一样安装，让它按你的内存推荐一个模型就能聊天；据开发方称应用本身无需账号，是否把某次对话发送给云端服务商，由你逐次决定。
+- 维护情况：0.1.2 版发布于 2026 年 8 月 31 日，距 2026 年 12 月 22 日已 113 天；GitHub 上没有更晚的发布或提交，已超过三个月的界线，项目可能已停止维护。
+- 成熟度：0.x 阶段；GitHub 发布页面列出 v0.1.1（2026 年 7 月 24 日）和 v0.1.2（2026 年 8 月 31 日），预计仍有不少粗糙之处。
+- 引擎：内置的“iimagine-engine”，仓库将其标明为改名后的 llama.cpp 服务器（构建 b9524，2026 年 6 月 5 日），运行来自 Hugging Face 的 GGUF 模型。
+- 警告：IIMAGINE Desktop 自 2026 年 8 月 31 日（0.1.2 版）以来没有更新，可能已停止维护；依赖它之前，请先确认它在你的系统上仍能运行。
+- 本评测依据 GitHub 仓库（README、发布页面和源文件，读取于 2026 年 12 月 22 日）以及 iimagine.ai 和隐私政策（读取于 2026 年 10 月 24 日；该网站在 2026 年 12 月 22 日对 PromptQuorum 的自动请求返回了 HTTP 403，因此这些页面无法重新读取）。PromptQuorum 未安装、运行或测评该应用，因此不评估速度和回答质量。
+- **IIMAGINE Desktop 是一款独立的桌面应用，用于在你自己的电脑上与开放模型对话，以 MIT 许可证发布在 GitHub 仓库 iimagine-ai/desktop。** 它基于 Electron 构建，据开发方称，它把对话保存在加密的 SQLite 数据库中，无需账号即可使用。
+- 仓库中的 ARCHITECTURE.md 和 engine/version.json 把该引擎描述为改名后的 llama.cpp llama-server 可执行文件，固定在构建 b9524（2026 年 6 月 5 日发布）；选择模型或发送消息时启动（读取于 2026 年 12 月 22 日）。
+- 评测版本：0.1.2，即 2026 年 12 月 22 日 GitHub 发布页面上的最新版本。发布文件证实的 macOS 版仅支持 Apple Silicon（arm64 的 .dmg 和 .zip），Linux 的 AppImage 在 0.1.2 中首次出现。开发方的下载页（读取于 2026 年 10 月 24 日）称 macOS 版已签名并经过公证，Windows 安装程序未做代码签名，SmartScreen 可能弹出警告；PromptQuorum 在 2026 年 12 月 22 日无法重新读取该页面（HTTP 403）。据开发方称应用免费且无需账号；使用 Node.js 18 或更
+- 内置列表（model-registry-bundled.json）共 25 项：17 个聊天模型来自 Gemma 4、Qwen 3、Llama、Mistral、DeepSeek R1 Distill 和 Phi 4，另有 3 个 MOSS 语音朗读模型、3 个图像生成模型和 2 个嵌入模型；其中一项是社区制作的 Qwen 模型，名称带有“Uncensored (Aggressive)”
+- GGUF 文件通过应用内的 Model Browser 从 Hugging Face 获取，因此第一个模型需要联网；列表中的多数链接指向 bartowski 的量化版本
+- 支持 GPU 卸载（engine-manager.js 默认要求把所有层放在 GPU 上）；资料未说明必须有 GPU
+- 据用户指南，内存中同一时间只有一个模型处于活动状态，默认闲置两分钟后卸载；常见模型大小为 1.5 至 8 GB
+- engine-manager.js 默认使用 4096 个词元，除非你在设置中更改
+- tts-service.js 会创建 Python 虚拟环境并用 pip 安装 kokoro、soundfile 和 numpy，因此本地语音朗读需要 Python 3.10 或更高版本
+- 模型列表和默认值来自仓库中的 model-registry-bundled.json、engine-manager.js、tts-service.js 和用户指南（读取于 2026 年 12 月 22 日）。README 称无需外部软件；本地语音朗读是在源代码中发现的例外。PromptQuorum 没有运行该应用，因此没有看到应用内的目录。操作系统的最低版本来自开发方的下载页（读取于 2026 年 10 月 24 日），没有重新读取。
+- **以下各项均来自开发方的网站或 README，均未经测试，PromptQuorum 读取的源文件也并未证实全部内容（见“PromptQuorum 无法核实的内容”）。**
+- **本地 API。** 在 localhost 上提供兼容 OpenAI 的端点，据开发方称 Cursor 和 VS Code 等工具可以使用；在源代码中它是内置引擎的服务器，绑定在 127.0.0.1 上。
+- **存储。** 据 README，对话保存在你磁盘上的 SQLite 中，并使用 SQLCipher（AES-256）加密；PromptQuorum 在读取的源文件中没有找到这种加密（见“PromptQuorum 无法核实的内容”）。
+- 网站和 README 声称应用不收集遥测数据、无需账号，本地模型也不发起网络调用；仓库中的用户指南大意补充说，所有模型都在你的电脑上本地运行，数据不会离开电脑。模型下载、联网搜索、云端语音和高级插件市场本身都需要联网。隐私政策（2026 年 8 月更新，读取于 2026 年 10 月 24 日）在适用范围中列出了“desktop applications”，但其内容讲的是网页平台和未来的“Desktop Companion”的数据处理，并未提及 IIMAGINE Desktop 0.1.2，也未提及“无遥测”的说法。
+- PromptQuorum 在 2026 年 12 月 22 日还读取了公开仓库中的源文件。engine-manager.js 以 --host 127.0.0.1 启动模型服务器，因此它只监听回环地址。manifest-manager.js 在应用启动时从 raw.githubusercontent.com/iimagine-ai/model-registry 获取模型列表，失败时回退到内置列表；这个地址在 2026 年 12 月 22 日返回了 HTTP 404。tts-service.js 用 pip 安装 Kokoro 软件包。main.js 用保存的密钥把云端聊天发送给 OpenAI、
+- 以上是开发方的声明和 PromptQuorum 对公开源文件的读取，而非审计结果。PromptQuorum 没有运行该应用，也没有检查其网络流量，因此“无遥测”和“没有数据离开你的设备”在此视为未经验证。
+- **维护情况。** 2026 年 12 月 22 日，GitHub 仓库中没有晚于 2026 年 8 月 31 日（113 天前）的发布或提交。PromptQuorum 无法判断开发是否在私下或其他地方继续。
+- **隐私说法。**“无遥测”和“使用本地模型时可完全离线运行”来自 README（网站的措辞没有重新读取）；政策中没有针对此版本的桌面专门章节，也未检查流量。源代码显示启动时会获取模型列表，语音朗读可选用 pip 安装，并有可选的云端路径（见数据流向一节）。
+- **加密存储。** README 和 ARCHITECTURE.md 称通过 SQLCipher 使用 AES-256，密钥来自操作系统的钥匙串。storage.js 用 better-sqlite3 以 new Database(dbPath) 打开数据库，没有密钥或加密设置；package.json 没有列出任何 SQLCipher 软件包，PromptQuorum 在 JavaScript 文件中也没有找到对依赖项 keytar 的调用。因此加密的说法尚未得到证实。
+- **文档与图像。** README 提到知识库和 Folder Connect，以及 kb-storage.js 和 folder-connect.js 两个文件；读取到的仓库目录树中都没有它们，不过 main.js 中有附加 PDF（最大 20 MB）、Word、文本和图像（最大 10 MB）文件的代码。ARCHITECTURE.md 还提到一个 Stable Diffusion 引擎文件，同样不存在，而模型列表中有三个图像生成条目。仓库的提交历史显示，kb-storage.js、folder-connect.js 和 assistant-storage.js 在 2026 年 8 月 19
+- **本地 API。** 据 ARCHITECTURE.md，引擎在动态的 localhost 端口上提供兼容 OpenAI 的 API；代码默认使用端口 8847，启动参数中没有 API 密钥选项。应用是否像开发方所称向其他工具开放该端点，以及除回环地址外还有什么保护它，尚未得到证实。
+- **成熟度。** 仓库创建于 2026 年 7 月 11 日，只有两次发布；2026 年 12 月 22 日 GitHub API 显示复刻数和未解决的议题数均为 0，几乎没有社区使用记录。
+- **开发方网站。** iimagine.ai 在 2026 年 12 月 22 日对 PromptQuorum 的自动请求返回 HTTP 403；下载页、功能页和隐私政策的内容读取于 2026 年 10 月 24 日，没有重新读取。
+- 据发布文件，不能：GitHub 上 v0.1.2 的 macOS 版只有 arm64（.dmg 和 .zip），开发方下载页（读取于 2026 年 10 月 24 日）也只列出 Apple Silicon（M1 至 M4）。Windows 和 Linux 版本均为 64 位。
+- 开发方下载页（读取于 2026 年 10 月 24 日）说明 Windows 安装程序尚未做代码签名，因此 SmartScreen 可能弹出警告，需要点击“更多信息”再选择“仍要运行”。
+- 开发方称它在 localhost 上提供兼容 OpenAI 的 API，Cursor 和 VS Code 等工具可以连接。在源代码中，内置引擎以 --host 127.0.0.1 启动，据 ARCHITECTURE.md 提供 /v1/chat/completions、/v1/embeddings 和 /health；启动参数中没有 API 密钥选项，PromptQuorum 也没有确认该端点是否面向其他工具使用。
+- 0.1.2 版发布于 2026 年 8 月 31 日。2026 年 12 月 22 日（113 天后），GitHub 仓库中没有更新的发布或提交；这超过了 PromptQuorum 将项目标为可能已停止维护的三个月界线。在读取的资料中，PromptQuorum 没有找到项目已归档或终止的说明。
+- 资料没有给出应用本身的最低要求。README 把 4、8、16 和 32 GB 以上内存分别对应四种 Gemma 4 规格，用户指南提醒，需要 16 GB 的模型无法装进 16 GB 的电脑，因为系统和其他程序也要占用内存。同一时间只加载一个模型，默认闲置两分钟后卸载。
+- 2026 年 12 月 22 日，PromptQuorum 在 main.js 和 package.json 中没有找到自动更新代码，ARCHITECTURE.md 说引擎更新只随应用更新一起提供。开发方如何分发新版本，读取的资料中没有说明；请查看 GitHub 的发布页面。
+- 2026 年 12 月 22 日，PromptQuorum 没有在仓库中找到翻译文件，README 也没有列出界面语言，因此请预期界面为英文。用中文或其他语言得到的回答质量取决于模型；内置列表把 Qwen 3 8B 描述为“multilingual support”，PromptQuorum 没有测试这一点。
+- IIMAGINE Desktop 看起来是一个有前景的选择：这款开源桌面聊天应用能像普通软件一样安装，运行本地模型，与你的文件对话，并提供 localhost API，云端服务商保持可选。另一方面，它是 2026 年 8 月 31 日之后仓库没有更新、因此可能已停止维护的早期 0.x 版本，缺乏公开使用记录，Mac 版仅支持 Apple Silicon，据开发方称 Windows 安装程序未签名，隐私和加密的说法 PromptQuorum 也未能在源代码中证实。它适合想试用免费、可读的 MIT 代码、能接受维护风险并先确认最新版本在自己系统上仍能运行的桌面用户；处理敏感数据的人应自行验证，例如
+- [iimagine.ai 上的 IIMAGINE Desktop](https://www.iimagine.ai/open-source) — 功能列表、技术栈、隐私级别和平台，读取于 2026 年 10 月 24 日；该网站在 2026 年 12 月 22 日对 PromptQuorum 的自动请求返回了 HTTP 403。
+- [IIMAGINE Desktop 下载页](https://www.iimagine.ai/downloads) — 版本 0.1.2、各平台要求和安装说明，读取于 2026 年 10 月 24 日（2026 年 12 月 22 日为 HTTP 403）。
+- [GitHub 上的 IIMAGINE Desktop](https://github.com/iimagine-ai/desktop) — README、MIT 许可证、仓库数据和发布页面（v0.1.2 发布于 2026 年 8 月 31 日，v0.1.1 发布于 2026 年 7 月 24 日），读取于 2026 年 12 月 22 日。
+- [IIMAGINE Desktop 源文件](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md、engine/version.json、engine-manager.js、manifest-manager.js、main.js、storage.js、tts-service.js、model-registry-bundled.json、package.json 和 docs/user-guide/models.md，读取于 2026 年 12 月 22 日。
+- [Local AI 页面](https://www.iimagine.ai/features/local-ai) — 开发方对桌面应用、本地 API 和模型推荐的说明，读取于 2026 年 10 月 24 日（2026 年 12 月 22 日为 HTTP 403）。
+- [IIMAGINE 隐私政策](https://www.iimagine.ai/privacy) — 适用范围、第三方和 Desktop Companion 章节，最近更新于 2026 年 8 月，读取于 2026 年 10 月 24 日（2026 年 12 月 22 日为 HTTP 403）。
+- IIMAGINE Desktop은 [IIMAGINE](https://www.iimagine.ai/open-source)이 macOS, Windows, Linux용으로 내놓은 무료 MIT 라이선스 데스크톱 채팅 앱입니다. 로컬 추론 엔진을 내장하고, README에 따르면 문서와 대화하며, 음성으로 읽어 주고, localhost에 OpenAI 호환 API를 제공하며, 클라우드 제공자는 선택 사항입니다. 최신 릴리스 0.1.2는 2026년 8월 31일에 공개되었고, 3개월 넘게 업데이트가 없습니다. 이 리뷰는 GitHub 저장소(릴리스 페
+- IIMAGINE Desktop 리뷰: MIT 오픈소스 앱. README에 따르면 로컬 엔진, 문서 채팅, 음성, localhost API 제공. 0.1.2, 미검증.
+- **IIMAGINE Desktop 0.1.2(2026년 8월 31일 공개)는 내장 엔진으로 로컬 모델을 실행하는 오픈소스 데스크톱 채팅 앱이며, 클라우드 제공자는 선택 사항입니다.** GitHub에 이후 업데이트가 없어 유지보수가 중단되었을 수 있으며, 개인정보 설명은 테스트가 아니라 제작사 주장에 근거합니다.
+- README에 따르면 PDF, Word, CSV, Markdown 파일과 대화할 수 있지만, PromptQuorum이 읽은 소스 파일에서는 확인되지 않았습니다.
+- MCP 클라이언트, 에이전트 러너, 스킬, 페르소나, 플러그인 시스템이 있고, localhost에 OpenAI 호환 엔드포인트를 제공합니다.
+- 버전 0.1.2는 2026년 8월 31일에 공개되었고, 2026년 12월 22일(113일 뒤) GitHub에서 더 새로운 내용은 보이지 않았으므로 유지보수가 중단되었을 수 있습니다.
+- 일반 앱처럼 설치하고 RAM에 맞는 모델을 추천받아 대화하면 됩니다. 제작사에 따르면 앱 자체에는 계정이 필요 없으며, 대화를 클라우드 제공자에게 보낼지는 대화마다 직접 정합니다.
+- 유지보수: 버전 0.1.2는 2026년 8월 31일에 공개되어 2026년 12월 22일 기준 113일 전입니다. GitHub에는 그 이후의 릴리스도 커밋도 없었고 3개월 기준을 넘었으므로 유지보수가 중단되었을 수 있습니다.
+- 성숙도: 0.x 계열이며, GitHub 릴리스 페이지에는 v0.1.1(2026년 7월 24일)과 v0.1.2(2026년 8월 31일)가 올라 있어 거친 부분이 있을 수 있습니다.
+- 엔진: 내장된 "iimagine-engine"은 저장소에 따르면 이름을 바꾼 llama.cpp 서버(빌드 b9524, 2026년 6월 5일)이며 Hugging Face의 GGUF 모델을 실행합니다.
+- 경고: IIMAGINE Desktop은 2026년 8월 31일(버전 0.1.2) 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 내 시스템에서 여전히 실행되는지 확인하십시오.
+- 이 리뷰는 GitHub 저장소(README, 릴리스 페이지, 소스 파일. 2026년 12월 22일에 읽은 내용)와 iimagine.ai 및 개인정보 처리방침(2026년 10월 24일에 읽은 내용)에 근거합니다. iimagine.ai는 2026년 12월 22일 PromptQuorum의 자동 요청에 HTTP 403으로 응답해 이 페이지들은 다시 읽지 못했습니다. PromptQuorum은 앱을 설치하거나 실행하거나 측정하지 않았으므로 속도와 답변 품질은 평가하지 않습니다.
+- **IIMAGINE Desktop은 내 컴퓨터에서 오픈 모델과 대화하는 독립 실행형 데스크톱 앱으로, GitHub 저장소 iimagine-ai/desktop에 MIT 라이선스로 공개되어 있습니다.** Electron으로 만들었고, 제작사에 따르면 대화를 암호화된 SQLite 데이터베이스에 저장하며 계정 없이 작동합니다.
+- 저장소의 ARCHITECTURE.md와 engine/version.json은 엔진을 이름을 바꾼 llama.cpp의 llama-server 실행 파일로 설명하며 빌드 b9524(2026년 6월 5일 릴리스)에 고정되어 있다고 밝힙니다. 모델을 고르거나 메시지를 보내면 시작됩니다(2026년 12월 22일에 읽은 내용).
+- 리뷰한 버전은 0.1.2이며, 2026년 12월 22일 기준 GitHub 릴리스 페이지의 최신 릴리스입니다. 릴리스 파일로 확인되는 macOS 빌드는 Apple Silicon용(arm64 .dmg와 .zip)뿐이고, Linux AppImage는 0.1.2에서 처음 등장합니다. 제작사의 다운로드 페이지(2026년 10월 24일에 읽은 내용)는 macOS 빌드를 서명 및 공증을 마친 것으로, Windows 설치 파일은 코드 서명이 없는 것으로 설명하므로 SmartScreen 경고가 나타날 수 있습니다. PromptQuorum은 2026
+- 내장 목록(model-registry-bundled.json)은 25개 항목입니다. 채팅 모델 17개는 Gemma 4, Qwen 3, Llama, Mistral, DeepSeek R1 Distill, Phi 4이고, 그 밖에 MOSS 음성 읽기 3개, 이미지 생성 3개, 임베딩 2개가 있습니다. 한 항목은 이름에 "Uncensored (Aggressive)"가 붙은 커뮤니티가 만든 Qwen 모델입니다
+- GGUF 파일은 앱 내 Model Browser를 통해 Hugging Face에서 받으므로 첫 모델에는 인터넷이 필요합니다. 목록의 링크 대부분은 bartowski의 양자화 버전을 가리킵니다
+- GPU 오프로딩을 지원합니다(engine-manager.js는 기본으로 모든 레이어를 GPU에 올리도록 요청합니다). GPU가 필수라는 언급은 없습니다
+- 사용자 가이드에 따르면 메모리에서 활성 상태인 모델은 한 번에 하나이며 기본적으로 2분간 사용하지 않으면 해제됩니다. 일반적인 모델 크기는 1.5~8 GB입니다
+- engine-manager.js는 기본으로 4096 토큰을 쓰며, 설정에서 바꾸지 않는 한 이 값입니다
+- tts-service.js는 Python 가상 환경을 만들어 kokoro, soundfile, numpy를 pip로 설치하므로 로컬 음성 읽기에는 Python 3.10 이상이 필요합니다
+- 모델 목록과 기본값은 저장소의 model-registry-bundled.json, engine-manager.js, tts-service.js, 사용자 가이드에서 읽었습니다(2026년 12월 22일에 읽은 내용). README는 외부 소프트웨어가 필요 없다고 밝히지만, 로컬 음성 읽기는 소스 코드에서 발견된 예외입니다. PromptQuorum은 앱을 실행하지 않았으므로 앱 내 카탈로그는 보지 못했습니다. 운영체제 최소 버전은 제작사의 다운로드 페이지(2026년 10월 24일에 읽은 내용)에서 가져왔으며 다시 읽지 않았습니다.
+- **아래 항목은 모두 제작사의 웹사이트나 README에서 가져왔으며 테스트하지 않았습니다. PromptQuorum이 읽은 소스 파일에서 확인되지 않는 항목도 있습니다("PromptQuorum이 확인하지 못한 내용" 참조).**
+- **로컬 API.** localhost의 OpenAI 호환 엔드포인트로, 제작사에 따르면 Cursor나 VS Code 같은 도구가 사용할 수 있습니다. 소스 코드에서는 내장 엔진의 서버이며 127.0.0.1에서 시작합니다.
+- **저장.** README에 따르면 대화는 디스크의 SQLite에 SQLCipher(AES-256) 암호화로 저장됩니다. PromptQuorum이 읽은 소스 파일에서는 이 암호화를 찾지 못했습니다("PromptQuorum이 확인하지 못한 내용" 참조).
+- 사이트와 README는 앱이 텔레메트리를 수집하지 않고 계정도 필요 없으며 로컬 모델은 네트워크 호출을 하지 않는다고 밝힙니다. 저장소의 사용자 가이드도 모든 모델이 내 컴퓨터에서 로컬로 실행되므로 데이터가 컴퓨터 밖으로 나가지 않는다는 취지로 덧붙입니다. 모델 다운로드, 웹 검색, 클라우드 음성, 프리미엄 플러그인 마켓플레이스는 성격상 인터넷이 필요합니다. 개인정보 처리방침(2026년 8월 업데이트, 2026년 10월 24일에 읽은 내용)은 적용 범위에 "desktop applications"를 포함하지만, 설명하는 것은 웹 플랫
+- PromptQuorum은 2026년 12월 22일 공개 저장소의 소스 파일도 읽었습니다. engine-manager.js는 모델 서버를 --host 127.0.0.1로 시작하므로 루프백 주소에서만 수신합니다. manifest-manager.js는 앱을 시작할 때 raw.githubusercontent.com/iimagine-ai/model-registry에서 모델 목록을 가져오고, 실패하면 내장 목록으로 돌아갑니다. 이 주소는 2026년 12월 22일 HTTP 404를 반환했습니다. tts-service.js는 Kokoro 패키지를
+- 이는 제작사의 선언과 PromptQuorum이 공개 소스 파일을 읽은 내용이며 감사 결과가 아닙니다. PromptQuorum은 앱을 실행하지 않았고 네트워크 트래픽도 점검하지 않았으므로, "텔레메트리 없음"과 "기기 밖으로 데이터가 나가지 않음"는 여기서 검증되지 않은 것으로 봅니다.
+- **유지보수.** 2026년 12월 22일 GitHub 저장소에는 2026년 8월 31일(113일 전) 이후의 릴리스도 커밋도 없었습니다. 개발이 비공개로 또는 다른 곳에서 이어지는지는 PromptQuorum이 판단하지 못했습니다.
+- **개인정보 주장.** "텔레메트리 없음"과 "로컬 모델에서는 완전히 오프라인으로 작동"은 README의 설명입니다(웹사이트의 문구는 다시 읽지 않았습니다). 정책에는 이 릴리스를 다루는 데스크톱 전용 항목이 없고 트래픽도 점검하지 않았습니다. 소스 코드에는 시작 시 모델 목록 요청, 음성 읽기를 위한 선택적 pip 설치, 선택적 클라우드 경로가 있습니다("로컬과 클라우드의 데이터 흐름" 참조).
+- **암호화된 저장.** README와 ARCHITECTURE.md는 운영체제 키체인의 키를 쓰는 SQLCipher 기반 AES-256이라고 밝힙니다. storage.js는 better-sqlite3로 new Database(dbPath) 형태로 데이터베이스를 열며 키나 암호 설정이 없습니다. package.json에는 SQLCipher 패키지가 없고, 의존성 keytar를 호출하는 코드도 JavaScript 파일에서 찾지 못했습니다. 따라서 암호화 주장은 확인되지 않았습니다.
+- **문서와 이미지.** README는 지식 베이스와 Folder Connect, 그리고 kb-storage.js와 folder-connect.js 파일을 언급하지만, 읽은 저장소 트리에는 둘 다 없습니다. 반면 main.js에는 PDF(최대 20 MB), Word, 텍스트, 이미지(최대 10 MB) 파일을 첨부하는 코드가 있습니다. ARCHITECTURE.md가 언급하는 Stable Diffusion 엔진 파일도 없고, 모델 목록에는 이미지 생성 항목이 3개 있습니다. 저장소의 커밋 기록에 따르면 kb-storage.js, fold
+- **로컬 API.** ARCHITECTURE.md에 따르면 엔진은 동적 localhost 포트에서 OpenAI 호환 API를 제공합니다. 코드의 기본 포트는 8847이고 시작 인자에 API 키 옵션은 없습니다. 제작사의 설명대로 앱이 이 엔드포인트를 다른 도구에 열어 주는지, 루프백 주소 외에 무엇이 보호하는지는 확인되지 않았습니다.
+- **성숙도.** 저장소는 2026년 7월 11일에 만들어졌고 릴리스는 두 번입니다. 2026년 12월 22일 GitHub API는 포크와 열린 이슈가 모두 0이라고 응답했으므로 커뮤니티 이력이 거의 없습니다.
+- **제작사 웹사이트.** iimagine.ai는 2026년 12월 22일 PromptQuorum의 자동 요청에 HTTP 403으로 응답했습니다. 다운로드 페이지, 기능 페이지, 개인정보 처리방침의 내용은 2026년 10월 24일에 읽은 것이며 다시 읽지 않았습니다.
+- 릴리스 파일에 따르면 실행되지 않는 것으로 보입니다. GitHub의 v0.1.2 릴리스에서 macOS 빌드는 arm64(.dmg와 .zip)뿐이고, 제작사의 다운로드 페이지(2026년 10월 24일에 읽은 내용)도 Apple Silicon(M1~M4)만 표기합니다. Windows와 Linux 빌드는 64비트입니다.
+- 제작사의 다운로드 페이지(2026년 10월 24일에 읽은 내용)는 Windows 설치 파일에 아직 코드 서명이 없다고 밝힙니다. 그래서 SmartScreen 경고가 나타날 수 있으며 "추가 정보"와 "실행"을 눌러 진행해야 합니다.
+- 제작사는 Cursor나 VS Code 같은 도구가 연결할 수 있는 OpenAI 호환 API를 localhost에서 제공한다고 합니다. 소스 코드에서 내장 엔진은 --host 127.0.0.1로 시작하며 ARCHITECTURE.md에 따르면 /v1/chat/completions, /v1/embeddings, /health를 제공합니다. 시작 인자에 API 키 옵션은 없고, 이 엔드포인트가 다른 도구가 쓰도록 만든 것인지는 PromptQuorum이 확인하지 않았습니다.
+- IIMAGINE Desktop은 아직 업데이트되고 있습니까?
+- 버전 0.1.2는 2026년 8월 31일에 공개되었습니다. 2026년 12월 22일(113일 뒤) GitHub 저장소에는 더 새로운 릴리스도 커밋도 없었습니다. PromptQuorum이 유지보수가 중단되었을 수 있다고 표시하는 3개월 기준을 넘은 것입니다. 읽은 출처에서 프로젝트가 보관되었거나 종료되었다는 설명은 찾지 못했습니다.
+- 출처에는 앱 자체의 최소 요구 사항이 없습니다. README는 RAM 4, 8, 16, 32 GB 이상을 Gemma 4의 네 가지 크기에 대응시키고, 사용자 가이드는 운영체제와 다른 프로그램도 메모리를 쓰므로 16 GB가 필요한 모델은 16 GB 컴퓨터에 들어가지 않는다고 경고합니다. 한 번에 모델 하나만 로드되며 기본적으로 2분간 사용하지 않으면 해제됩니다.
+- PromptQuorum은 2026년 12월 22일 main.js와 package.json에서 자동 업데이트 코드를 찾지 못했고, ARCHITECTURE.md는 엔진 업데이트가 앱 업데이트와 함께만 제공된다고 밝힙니다. 제작사가 새 버전을 어떻게 배포하는지는 읽은 출처에 없으므로 GitHub의 릴리스 페이지를 확인하십시오.
+- 한국어나 영어 외의 다른 언어로도 쓸 수 있습니까?
+- PromptQuorum은 2026년 12월 22일 저장소에서 번역 파일을 찾지 못했고 README에도 화면 언어에 관한 언급이 없으므로, 화면은 영어일 것으로 예상하십시오. 한국어나 다른 언어의 답변 품질은 모델에 따라 다릅니다. 내장 목록은 Qwen 3 8B를 "multilingual support"로 설명하지만 PromptQuorum은 이를 테스트하지 않았습니다.
+- IIMAGINE Desktop은 일반 소프트웨어처럼 설치되고, 로컬 모델을 실행하며, 파일과 대화하고, localhost API를 제공하면서 클라우드 제공자는 선택 사항으로 남겨 둔 오픈소스 데스크톱 채팅 앱이라는 점에서 유망해 보입니다. 반면 2026년 8월 31일 이후 저장소에 업데이트가 없어 유지보수가 중단되었을 수 있는 초기 0.x 릴리스이고, 공개된 이력이 없으며, Mac 빌드는 Apple Silicon 전용이고, 제작사에 따르면 Windows 설치 파일은 서명되지 않았으며, 개인정보와 암호화 주장은 PromptQuorum
+- [iimagine.ai의 IIMAGINE Desktop](https://www.iimagine.ai/open-source) — 기능 목록, 기술 스택, 개인정보 보호 수준, 플랫폼. 2026년 10월 24일에 읽은 내용이며, 사이트는 2026년 12월 22일 PromptQuorum의 자동 요청에 HTTP 403으로 응답했습니다.
+- [IIMAGINE Desktop 다운로드](https://www.iimagine.ai/downloads) — 버전 0.1.2, 플랫폼별 요구 사항, 설치 안내. 2026년 10월 24일에 읽은 내용(2026년 12월 22일은 HTTP 403).
+- [GitHub의 IIMAGINE Desktop](https://github.com/iimagine-ai/desktop) — README, MIT 라이선스, 저장소 정보, 릴리스 페이지(v0.1.2는 2026년 8월 31일, v0.1.1은 2026년 7월 24일 공개). 2026년 12월 22일에 읽은 내용.
+- [IIMAGINE Desktop 소스 파일](https://github.com/iimagine-ai/desktop/tree/main) — ARCHITECTURE.md, engine/version.json, engine-manager.js, manifest-manager.js, main.js, storage.js, tts-service.js, model-registry-bundled.json, package.json, docs/user-guide/models.md. 2026년 12월 22일에 읽은 내용.
+- [Local AI 페이지](https://www.iimagine.ai/features/local-ai) — 제작사의 데스크톱 앱, 로컬 API, 모델 추천 설명. 2026년 10월 24일에 읽은 내용(2026년 12월 22일은 HTTP 403).
+- [IIMAGINE 개인정보 처리방침](https://www.iimagine.ai/privacy) — 적용 범위, 제3자, Desktop Companion 항목. 최종 업데이트 2026년 8월, 2026년 10월 24일에 읽은 내용(2026년 12월 22일은 HTTP 403).
