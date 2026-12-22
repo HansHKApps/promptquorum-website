@@ -1,12 +1,12 @@
 // Local AI App Directory — Local Operator (layer: agent, desktop app + terminal)
-// Added 2026-10-24 on request. Verified on 2026-10-24 against: local-operator.com (home, /download, /privacy-policy), the GitHub
+// Added 2026-10-24 on request. Refreshed 2026-12-22 (desktop app v0.80.3, runtime v0.130.9; site download page shows v0.80.2; docs, FAQ,
+// privacy policy effective 2026-11-24, Local Operator Computer on macOS 14+). Earlier read 2026-10-24 against: local-operator.com (home, /download, /privacy-policy), the GitHub
 // repositories damianvtran/local-operator (core agent runtime, Python, MIT, created 2025-01-25, latest release v0.88.3 published
 // 2026-10-24) and damianvtran/local-operator-ui (desktop app, MIT, latest release v0.42.2 published 2026-10-24T06:58Z with assets
 // local-operator-ui-0.42.2-arm64.dmg / -x64.dmg / -arm64.zip / -x64.zip, local-operator-ui-setup-0.42.2(-x64|-arm64).exe,
 // -x86_64.AppImage, -amd64.deb, -x86_64.rpm), plus the core README (providers, safety model).
-// VERSION CONFLICT RESOLVED: the website's /download page and footer are stale — they show "v0.12.8, published 11 February 2026",
-// with Windows/Linux files named 0.12.8 and macOS files named 0.19.7 (universal .dmg/.zip). The GitHub Releases page of the desktop
-// app is the primary source and shows 0.42.2 (2026-10-24), so 0.42.2 is the version recorded here; the maker is Radient Inc.
+// VERSION: the GitHub Releases page of the desktop app is the primary source and shows v0.80.3 (2026-12-22T07:42Z); the website
+// download page and footer show v0.80.2 (22 December 2026). The recorded version is the GitHub one; the maker is Radient Inc.
 // LOCALITY = hybrid: the agent runtime and the files it works on stay on the computer, but the model can be a hosted one
 // (Radient Pass, or the user's own OpenAI/Anthropic/etc. keys), in which case the conversation text goes to that provider; only a
 // local model server (Ollama, LM Studio, vLLM, llama.cpp) keeps everything on the machine. Web search is on by default (README).
@@ -26,7 +26,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free', // app free and open source, "no paid tier of the app itself"; hosted model usage (Radient Pass / own keys) costs extra
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // no RAM/VRAM floor stated; depends on the model chosen. OS floor: macOS 11+, Windows 10+, x86_64 Linux
-  stars: 218, // damianvtran/local-operator via GitHub API, read 2026-10-24
+  stars: 235, // refreshed below with npm run refresh-app-stars (2026-12-22)
   addedDate: '2026-10-24',
   status: 'listed',
   uses: ['agent', 'code'],
@@ -36,7 +36,7 @@ export const app: ToolRecord = {
     github: 'https://github.com/damianvtran/local-operator',
   },
   installEffort: 'installer',
-  installEvidence: 'GitHub Releases of damianvtran/local-operator-ui v0.42.2 (2026-10-24): .dmg (arm64, x64), .exe setup (x64, arm64, combined), .AppImage, .deb, .rpm; the website /download page lists the same installer types (but stale file names, v0.12.8); backend installs itself on first run; macOS Gatekeeper and Windows SmartScreen prompts documented; read 2026-10-24',
+  installEvidence: 'GitHub Releases of damianvtran/local-operator-ui v0.80.3 (2026-12-22): .dmg (arm64, x64), .exe setup (x64, arm64, combined), .AppImage, .deb, .rpm; the website /download page lists the same installer types (v0.80.2); backend installs itself on first run; macOS Gatekeeper and Windows SmartScreen prompts documented; read 2026-12-22',
   tagline: {
     en: 'Free, open-source desktop agent app that writes and runs code on your computer, with a local Ollama model or a hosted one',
     de: 'Kostenlose Open-Source-Desktop-Agenten-App, die Code auf Ihrem Computer schreibt und ausführt – mit lokalem Ollama-Modell oder gehostetem Modell',
@@ -56,12 +56,12 @@ export const app: ToolRecord = {
   mcpSupport: true, // README "MCP servers" section: MCP client over the official SDK; not tested
   reviewSlug: 'local-operator-review',
   pqReview: {
-    date: '2026-10-24',
-    version: '0.42.2',
-    versionSourceUrl: 'https://github.com/damianvtran/local-operator-ui/releases/tag/v0.42.2',
+    date: '2026-12-22',
+    version: '0.80.3',
+    versionSourceUrl: 'https://github.com/damianvtran/local-operator-ui/releases/tag/v0.80.3',
   },
-  verdict: 'Worth a look for Mac, Windows and Linux users who want a free, approval-gated agent that works on their own files and can run entirely on a local Ollama model, if they accept that a hosted model sends the conversation to its provider and that the project ships many releases a day.',
-  lastVerifiedDate: '2026-10-24',
-  lastUpstreamUpdate: '2026-10-24', // desktop app v0.42.2 published 2026-10-24T06:58Z; core v0.88.3 the same day
-  lastUpstreamUpdateSource: 'https://github.com/damianvtran/local-operator-ui/releases/tag/v0.42.2',
+  verdict: 'Worth a look for Mac, Windows and Linux users who want a free, approval-gated agent that works on their own files and can run on a local Ollama model, if they accept that a hosted model receives the parts of the task it needs, including file content that becomes part of the conversation, and that the project ships frequent releases.',
+  lastVerifiedDate: '2026-12-22',
+  lastUpstreamUpdate: '2026-12-22', // desktop app v0.80.3 published 2026-12-22T07:42Z; core v0.130.9 published 2026-12-22T15:07Z
+  lastUpstreamUpdateSource: 'https://github.com/damianvtran/local-operator-ui/releases/tag/v0.80.3',
 }

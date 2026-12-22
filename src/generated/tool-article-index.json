@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 231,
+    "totalCount": 232,
     "capped": true
   },
   "vLLM": {
@@ -5666,7 +5666,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 254,
+    "totalCount": 255,
     "capped": true
   },
   "Piper TTS": {
@@ -5961,6 +5961,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "loyal-ai-review",
+        "title": "Loyal Review (Formerly Underdog): Invite-Only Personal AI for Mac, Local by the Maker's Account",
+        "url": "/power-local-llm/loyal-ai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-tts-mac",
         "title": "Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon",
         "url": "/power-local-llm/best-local-tts-mac",
@@ -6022,17 +6030,9 @@
         "url": "/power-local-llm/coqui-tts-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-llm-vtuber-review",
-        "title": "Open-LLM-VTuber Review: Self-Hosted Voice Chat with a Live2D Avatar",
-        "url": "/power-local-llm/open-llm-vtuber-review",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "StyleTTS 2": {
@@ -7225,6 +7225,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localmindai-review",
+        "title": "LocalMindAI Review: On-Device AI Companion for iPhone",
+        "url": "/power-local-llm/localmindai-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cloak-local-ai-review",
         "title": "Cloak AI Review: Polyaura Cloak, Offline AI on iPhone",
         "url": "/power-local-llm/cloak-local-ai-review",
@@ -7236,14 +7244,6 @@
         "slug": "kernelai-review",
         "title": "KernelAI Review: Free Offline AI Chat for iPhone and Android",
         "url": "/power-local-llm/kernelai-review",
-        "dateModified": "2026-12-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "llm-studio-go-review",
-        "title": "LLM Studio Go Review: Local AI Chat, Voice and Music on iPhone and iPad",
-        "url": "/power-local-llm/llm-studio-go-review",
         "dateModified": "2026-12-19",
         "tier": "mentioned"
       }
@@ -11322,7 +11322,7 @@
         "slug": "localmindai-review",
         "title": "LocalMindAI Review: On-Device AI Companion for iPhone",
         "url": "/power-local-llm/localmindai-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -16297,6 +16297,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localmindai-review",
+        "title": "LocalMindAI Review: On-Device AI Companion for iPhone",
+        "url": "/power-local-llm/localmindai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -16309,14 +16317,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "localmindai-review",
-        "title": "LocalMindAI Review: On-Device AI Companion for iPhone",
-        "url": "/power-local-llm/localmindai-review",
-        "dateModified": "2026-10-24",
         "tier": "about"
       }
     ],

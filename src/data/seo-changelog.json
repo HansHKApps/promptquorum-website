@@ -126078,5 +126078,32 @@
       "period": "28d 2026-11-25 to 2026-12-22 (last 1-2 days provisional)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "ec60908a-f7a0-4eaf-a682-d7ed2cf036e2",
+    "slug": "/power-local-llm/local-operator-review",
+    "date": "2026-12-22T15:53:25.518Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "Oct 24 text: v0.42.2, separate security-checking agent, files stay local",
+        "new": "Dec 22 text: v0.80.3, attributed safety and privacy claims, computer-use section, 6 FAQs"
+      }
+    ],
+    "reason": "Full refresh batch 3: version 0.80.3 / runtime 0.130.9, unverified separate-security-agent claim removed, privacy and signing attributed to sources, Mac desktop control and voice section, Team plan price; titles and metas unchanged (queries already grade A)",
+    "queries": [
+      "local operator",
+      "local operator review",
+      "agent ia local",
+      "local operator radient"
+    ],
+    "baseline": {
+      "position": 7.29,
+      "impressions": 229,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d, page+query)"
+    },
+    "deployedAt": null
   }
 ]
