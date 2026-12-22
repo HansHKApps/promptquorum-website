@@ -1,27 +1,45 @@
 // Nekoni Review: A Self-Hosted AI Agent You Reach From Your iPhone
 // Slug: nekoni-review
-// Companion to: localghost-review, odysseus-review, khoj-ai-second-brain-review
-// Sources: nekoni.dev, the nekonihq/nekoni GitHub repository (README, install.sh, docs/setup, config, security and architecture, PRIVACY.md [last updated 2026-03-21],
-// LICENSE, GitHub API) and the App Store listing (apps.apple.com/us/app/nekoni/id6760954228, iTunes lookup: v2.0, 2026-04-06, free, iOS 15.1+), all checked 2026-10-24 — no hands-on testing.
-// Maker: not named on the site; App Store seller and repository commit author are both Denys Malykhin. Not related to our Murmur (AI music) review; nekonihq's own "murmur" is a BLE shell for Raspberry Pi.
-// An official website exists (nekoni.dev), so the Get It table carries Website and Privacy-policy rows. No prices to localise (App Store price is free). No founder badge, no founder quote.
+// Companion to: localghost-review, odysseus-review, khoj-ai-second-brain-review; sibling for the iPhone angle: lm-mini-review
+// Refresh 2026-12-22: sources read on 2026-12-22 -- nekoni.dev, the nekonihq/nekoni GitHub repository (README, install.sh, docs/setup, config, security and architecture,
+// PRIVACY.md [dated 2026-03-21], SECURITY.md, LICENSE, GitHub API: commits, issues, releases), the three WebRTC source files (peer.py, two useWebRTC.ts), the App Store listing
+// (apps.apple.com/us/app/nekoni/id6760954228; iTunes lookup US/DE/JP/KR/BR: v2.0, free, iOS 15.1+, English only), the Show HN post, Meta's Llama 3.2 model card and the Ollama llama3.2 page -- no hands-on testing.
+// Last upstream update: 2026-10-24 (GitHub pushed_at; commits of 23-24 Oct only touch signalling-server deploy scripts and a Node pin, last feature/doc commit 2026-04-21) = 59 days -> no stale warning.
+// Maker: not named on the site; App Store seller and repository commit author are both Denys Malykhin. No country named in the privacy policy, SECURITY.md or website -> hqCountry stays unset.
+// Not related to our Murmur (AI music) review; nekonihq's own "murmur" is a BLE shell for Raspberry Pi.
+// Independent coverage: none found in EN/KO/JA/DE searches of 2026-12-22. An official website exists (nekoni.dev). No prices to localise (App Store price is free). No founder badge, no founder quote.
+// geo-translation: APPLIED (all 9 locales in this file).
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
+import { starsFor } from '@/lib/power-local-llm/app-facts'
+
+// Star counts come from the directory tile (GEO_WRITING_GUIDELINES.md Rule 49) -- never type them into a string.
+const st = {
+  en: starsFor('en'),
+  de: starsFor('de'),
+  es: starsFor('es'),
+  fr: starsFor('fr'),
+  ja: starsFor('ja'),
+  pt: starsFor('pt'),
+  ar: starsFor('ar'),
+  zh: starsFor('zh'),
+  ko: starsFor('ko'),
+}
 
 export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/nekoni-review-hero-en.webp',
     title: 'Nekoni Review: A Self-Hosted AI Agent You Reach From Your iPhone',
     seoTitle: 'Nekoni Review: Self-Hosted AI Agent for iPhone and Web',
     intro:
-      'Nekoni is an MIT-licensed, self-hosted AI agent: you run it on your own Mac or Linux computer with Ollama, then chat with it from an iPhone app or a browser over a direct WebRTC link. This review is based on the project\'s website, GitHub repository and App Store listing, checked on 24 October 2026; PromptQuorum has not tested it hands-on.',
+      'Nekoni is an MIT-licensed, self-hosted AI agent: you run it on your own Mac or Linux computer with Ollama, then chat with it from an iPhone app or a browser over a direct WebRTC link. This review is based on the project\'s website, GitHub repository, App Store listing and privacy policy, read on 22 December 2026; the repository\'s latest commit is dated 24 October 2026. PromptQuorum has not tested it hands-on.',
     metaDescription:
       'Nekoni review: self-hosted AI agent that runs Ollama on your own computer and links to an iPhone app or browser over WebRTC. MIT, free; untested.',
     twitterDescription:
@@ -44,19 +62,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (iPhone app 2.0, repository updated on 24 October 2026) is a self-hosted AI agent that runs on a computer you own and that you chat with from an iPhone or a browser.** It is free and MIT-licensed, installs with one terminal command on macOS or Linux, and every statement here comes from its website, repository and App Store listing.',
+      '**Nekoni (iPhone app 2.0; repository commit 24 October 2026) is a self-hosted AI agent that runs on a computer you own and that you chat with from an iPhone or browser.** It is free and MIT-licensed; PromptQuorum read its sources on 22 December 2026 without testing it.',
     quickAnswerTop: {
       en: {
         question: 'Does Nekoni keep my chats on my own hardware?',
         answer:
-          'Per the project, yes: inference runs in Ollama on your own computer, phone and agent talk over a direct WebRTC channel, and the only public service is a signalling server that exchanges connection set-up data. The privacy policy says the developer collects no messages, accounts, analytics or ads; these are declarations that PromptQuorum has not verified.',
+          'Per the project, yes: inference runs in Ollama on your own computer, phone and agent talk over a direct WebRTC channel, and the only public service the project runs is a signalling server that exchanges connection set-up data (the source files also list Google\'s public STUN server). The privacy policy says the developer collects no messages, accounts, analytics or ads; these are declarations that PromptQuorum has not verified.',
         bullets: [
           'Chat with any model you run through Ollama; the default is llama3.2.',
           'A knowledge base answers questions about the PDF, Office, HTML and image files you upload.',
           'Skills are named prompt templates that can run on a cron schedule.',
           'You pair your phone once by scanning a QR code and approving it in the dashboard.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -67,8 +85,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'How to Get Started', anchor: 'getting-started' },
       { label: 'Features Confirmed by the Sources', anchor: 'key-features' },
       { label: 'Data Flow and Privacy', anchor: 'privacy' },
+      { label: 'Project Activity', anchor: 'project-activity' },
       { label: 'Who Should Use It', anchor: 'who-should-use' },
-      { label: 'What We Could Not Verify', anchor: 'who-should-not-use' },
+      { label: 'What PromptQuorum Could Not Verify', anchor: 'who-should-not-use' },
       { label: 'Competitors and Alternatives', anchor: 'vs-alternatives' },
       { label: 'Frequently Asked Questions', anchor: 'faq' },
       { label: 'Verdict', anchor: 'verdict' },
@@ -85,14 +104,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'You run one install command at home, scan a QR code with your phone, and then chat with a local model, ask questions about your documents and schedule recurring prompts from anywhere.' },
         ],
         items: [
-          'Maintenance: the repository received commits through 24 October 2026, but its only tagged release is v0.1.0 from 27 March 2026 and the iPhone app 2.0 dates from 6 April 2026, so no stale-project warning applies.',
+          'Maintenance: the repository\'s latest commit is dated 24 October 2026, 59 days before PromptQuorum read it on 22 December 2026, so no stale-project warning applies; the only tagged release is v0.1.0 from 27 March 2026 and iPhone app 2.0 is dated 6 April 2026.',
           'Install: one command on macOS or Linux (Windows through WSL2) that sets up Docker, Ollama and a model of roughly 4 GB.',
           'Clients: an iPhone app on the App Store and a browser app; Android is listed as coming soon.',
           'Cost: free, with the code under the MIT license.',
           'Maker: not named on the website; the App Store seller and the commit author are one individual.',
         ],
         callouts: [
-          { type: 'note', text: 'This review is based on the website, repository and App Store listing, checked on 24 October 2026. PromptQuorum has not installed or benchmarked Nekoni, so speed, answer quality and connection reliability are not assessed.' },
+          { type: 'note', text: 'This review is based on the website, repository, App Store listing and privacy policy, read on 22 December 2026. PromptQuorum has not installed or benchmarked Nekoni, so speed, answer quality and connection reliability are not assessed.' },
         ],
       },
       overview: {
@@ -101,6 +120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Nekoni is a self-hosted AI agent made of a Python agent, a web dashboard and a signalling server, with a React Native iPhone app and a browser app as clients.** The agent uses Ollama for inference, ChromaDB for search over your documents and SQLite for its data, and the repository describes itself as a monorepo of five apps.',
           'The website does not name a maker. The App Store lists the seller as Denys Malykhin, the same name appears as the author of the repository\'s commits, and his [GitHub profile](https://github.com/malykhin) points to nekoni.dev. The same GitHub organization also publishes a separate project called murmur, a Bluetooth shell for a Raspberry Pi, which is a different product from the [Murmur](/power-local-llm/murmur-review) AI music app reviewed on PromptQuorum.',
+          'A Show HN post under the username denysm announced the project. The [hnshowcase.com mirror](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) dates it 24 March 2026, and the [Hacker News item](https://news.ycombinator.com/item?id=47507998) showed 1 point and no comments when PromptQuorum read it on 22 December 2026.',
         ],
       },
       getIt: {
@@ -115,10 +135,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Browser', 'How to get it': '[app.nekoni.dev](https://app.nekoni.dev), a web app that pairs with the same agent' },
           { 'Option': 'Android', 'How to get it': 'Listed as "coming soon" on the website; no store listing found' },
           { 'Option': 'Website', 'How to get it': '[nekoni.dev](https://nekoni.dev)' },
-          { 'Option': 'Privacy policy', 'How to get it': '[PRIVACY.md in the repository](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), last updated on 21 March 2026; the website has no separate privacy page' },
+          { 'Option': 'Privacy policy', 'How to get it': '[PRIVACY.md in the repository](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), dated 21 March 2026; the website has no separate privacy page' },
           { 'Option': 'Source code', 'How to get it': '[github.com/nekonihq/nekoni](https://github.com/nekonihq/nekoni), MIT license' },
         ],
-        note: 'A terminal and administrator rights are required: the installer adds Docker, uv and Ollama when they are missing. The iPhone app is a normal App Store install but does nothing useful without the agent running at home. Version reviewed: iPhone app 2.0 (released on 6 April 2026, 47.9 MB, iOS 15.1 or later); the repository has one tagged release, v0.1.0, with no downloadable binaries.',
+        note: 'A terminal and administrator rights are required: the installer adds Docker, uv and Ollama when they are missing. The iPhone app is a normal App Store install but does nothing useful without the agent running at home. Version reviewed: iPhone app 2.0 (US App Store release date 6 April 2026, 47.9 MB, iOS 15.1 or later, interface in English only); the repository has one tagged release, v0.1.0, with no downloadable binaries.',
       },
       requirements: {
         id: 'requirements',
@@ -127,11 +147,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: ['**The agent needs macOS or Linux (Windows through WSL2), Docker and about 4 GB of free disk space for the default model.**'],
         columns: ['Item', 'What the sources say'],
         rows: [
-          { 'Item': 'Operating system', 'What the sources say': 'macOS or Linux for the agent; Windows through WSL2 per the README. The installer\'s Windows hint points to an install.ps1 script that returned a 404 error at [nekoni.dev](https://nekoni.dev) on 24 October 2026' },
+          { 'Item': 'Operating system', 'What the sources say': 'macOS or Linux for the agent; Windows through WSL2 per the README. The installer\'s Windows hint points to an install.ps1 script that returned a 404 error at [nekoni.dev](https://nekoni.dev) on 22 December 2026' },
           { 'Item': 'Software', 'What the sources say': 'Docker (installed by the script through Homebrew on macOS or [get.docker.com](https://get.docker.com) on Linux), uv and Ollama; on macOS the script stops if Homebrew is missing' },
-          { 'Item': 'Model', 'What the sources say': 'llama3.2 by default, about 4 GB of disk; changeable through the OLLAMA_MODEL setting' },
-          { 'Item': 'iPhone', 'What the sources say': 'iOS 15.1 or later per the App Store; the camera scans the pairing QR code' },
-          { 'Item': 'Network', 'What the sources say': 'Pairing happens once on the local network; afterwards phone and agent find each other through the project\'s public signalling server' },
+          { 'Item': 'Model', 'What the sources say': 'llama3.2 by default (the Ollama library lists the default 3B build at 2.0 GB), and the README plans about 4 GB of disk; changeable through the OLLAMA_MODEL setting' },
+          { 'Item': 'iPhone', 'What the sources say': 'iOS 15.1 or later per the App Store; the listing offers the interface in English only; the camera scans the pairing QR code' },
+          { 'Item': 'Network', 'What the sources say': 'Pairing happens once on the local network; afterwards phone and agent find each other through the project\'s public signalling server, and the source files list Google\'s public STUN server (see Data Flow and Privacy)' },
+          { 'Item': 'Availability', 'What the sources say': 'Per the architecture document the agent connects outward to the signalling server and the phone reaches it that way, so the agent has to be running on your computer (README: make up and make down)' },
         ],
         note: 'The documentation gives no RAM, GPU or CPU requirement, so how large a model your computer can run depends on the Ollama model you choose and is not stated.',
       },
@@ -163,11 +184,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Data Flow and Privacy',
         content: [
-          '**The privacy policy, last updated on 21 March 2026, says the app and the developer collect no messages, name, email, location, analytics or advertising data.** Chat history is stored on the iPhone, the Ed25519 identity key sits in the iOS Keychain, and documents and logs stay on the machine that runs the agent.',
+          '**The privacy policy, dated 21 March 2026, says the app and the developer collect no messages, name, email, location, analytics or advertising data.** The App Store listing shows the privacy label "Data Not Collected" and notes that Apple has not verified the developer\'s answers. Chat history is stored on the iPhone, the Ed25519 identity key sits in the iOS Keychain, and documents and logs stay on the machine that runs the agent.',
           'The project describes one public component, a signalling server that it operates. According to the policy it exchanges only the WebRTC set-up data (SDP and ICE) and does not log or store data beyond the active session; after connecting, messages travel over an encrypted channel between phone and agent. The security documentation adds that every signalling message is signed and that a four-step mutual authentication runs before the agent accepts a message. The camera is used only to scan the pairing QR code.',
+          'Two details go beyond the policy text. The project\'s security policy file says chat traffic is encrypted end to end over the WebRTC data channel using DTLS. And in the three source files PromptQuorum read (the agent\'s peer.py and the useWebRTC.ts files of the iPhone and web apps), the WebRTC configuration lists Google\'s public STUN server stun.l.google.com:19302 and no relay (TURN) server; in WebRTC a STUN server is typically used to learn a device\'s public network address. The privacy policy names only signal.nekoni.dev.',
         ],
         callouts: [
           { type: 'note', text: 'These are the project\'s own declarations, not audit results, and PromptQuorum has not inspected the network traffic. The policy speaks of the mobile app and does not mention the hosted browser app.' },
+        ],
+      },
+      projectActivity: {
+        id: 'project-activity',
+        title: 'Project Activity',
+        content: ['**The repository\'s latest commit is dated 24 October 2026, 59 days before PromptQuorum read it on 22 December 2026; PromptQuorum shows a stale-project warning once the last update is more than 90 days old.**'],
+        items: [
+          '**Repository.** Created on 21 March 2026, one contributor and one tagged release, v0.1.0 of 27 March 2026, with no downloadable files (GitHub, read on 22 December 2026).',
+          '**Latest commits.** The commits of 23 and 24 October 2026 change the signalling server\'s deployment scripts and pin a patched Node.js version in two Dockerfiles and package.json; the commit message cites CVE-2026-111497. The latest commits that add features or change documentation date from 20 and 21 April 2026 (Docling document parsing).',
+          '**iPhone app.** The App Store lists version 2.0, with a release date of 6 April 2026 on the US storefront and 27 July 2026 on the German one (Apple\'s iTunes lookup, read on 22 December 2026).',
+          '**Issues.** The 13 open issues were all opened on 25 March 2026 by the account that made the repository\'s commits, as a list of small tasks such as new tools and documentation; none comes from another user.',
+          '**Community.** The repository shows ' + st.en('nekoni') + ' GitHub stars, and the Show HN post of 24 March 2026 had 1 point and no comments when PromptQuorum read it.',
         ],
       },
       whoShouldUse: {
@@ -181,13 +215,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'What We Could Not Verify',
+        title: 'What PromptQuorum Could Not Verify',
         items: [
           '**Speed and quality.** PromptQuorum did not run the agent, so answer quality, response time and the load on your computer are not assessed; the documentation names no minimum hardware.',
-          '**Connection reliability.** The project says phone and agent connect directly; whether this works from other networks was not tested.',
+          '**Connection reliability.** The project says phone and agent connect directly; PromptQuorum found no relay (TURN) server in the three source files it read and did not test whether connections work from other or restrictive networks.',
           '**Security.** The authentication design is documented, but no independent audit is listed in the repository or on the website, and PromptQuorum has not reviewed the code.',
           '**Project maturity.** The repository was created in March 2026, shows a single tagged release and lists one contributor, so long-term maintenance is unknown.',
-          '**Ratings.** The App Store listing showed no user ratings on 24 October 2026.',
+          '**Ratings.** The US App Store listing showed no user ratings on 22 December 2026.',
+          '**Independent coverage.** PromptQuorum searched in English, Korean, Japanese and German on 22 December 2026 and found no hands-on review of Nekoni beyond the project\'s own pages and PromptQuorum\'s; the Show HN post is the project\'s own announcement.',
         ],
       },
       vsAlternatives: {
@@ -196,6 +231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competitors and Alternatives',
         columns: ['App', 'Platforms', 'Price / license', 'Key difference'],
         rows: [
+          { 'App': '[LM Mini](/power-local-llm/lm-mini-review)', 'Platforms': 'iPhone, iPad, Mac, Android', 'Price / license': 'Free; Pro in-app / MIT core per its maker', 'Key difference': 'Chat app that runs models on the device or connects to your own LM Studio, Ollama or Jan server' },
           { 'App': '[LocalGhost](/power-local-llm/localghost-review)', 'Platforms': 'Linux server, Android app', 'Price / license': 'Free / MIT', 'Key difference': 'Personal AI server that keeps photos, notes and voice notes, with an Android app as the only client' },
           { 'App': '[Odysseus](/power-local-llm/odysseus-review)', 'Platforms': 'Windows, macOS, Linux', 'Price / license': 'Free / AGPL-3.0', 'Key difference': 'Self-hosted AI workspace for chat, agents, research and documents, used from a desktop app or the browser' },
           { 'App': '[Khoj](/power-local-llm/khoj-ai-second-brain-review)', 'Platforms': 'Windows, macOS, Linux, web', 'Price / license': 'Free / AGPL 3.0', 'Key difference': 'Second brain that searches your notes and documents and syncs with tools such as Obsidian' },
@@ -208,7 +244,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Does Nekoni work on Windows or Android?', a: 'The README supports Windows for the agent only through WSL2, and the website lists the Android app as coming soon without a date. The browser app is the alternative to the iPhone app.' },
           { q: 'Which model does Nekoni use?', a: 'The default is llama3.2, pulled through Ollama. Changing the OLLAMA_MODEL setting and running make pull switches to another Ollama model; PromptQuorum did not test other models.' },
-          { q: 'Does it need an internet connection?', a: 'Inference and storage are local, but phone and agent find each other through the project\'s public signalling server, so both need internet access when you connect from outside your home.' },
+          { q: 'Does it need an internet connection?', a: 'Inference and storage are local, but phone and agent find each other through the project\'s public signalling server, and the source files PromptQuorum read also list Google\'s public STUN server, so both need internet access when you connect from outside your home.' },
+          { q: 'Which languages does Nekoni support?', a: 'Meta, the maker of the default model Llama 3.2, lists English, German, French, Italian, Portuguese, Hindi, Spanish and Thai as officially supported and says the model was trained on more languages than these eight. Japanese, Korean, Chinese and Arabic are not on that list, and PromptQuorum tested no model. The App Store lists the iPhone app\'s interface in English only; another Ollama model can be set with OLLAMA_MODEL.' },
+          { q: 'Does my computer have to stay on for Nekoni to work?', a: 'Per the project\'s architecture document, the agent connects outward to the signalling server and the phone reaches it through that connection, so the agent has to be running on your computer when you chat. The setup and architecture documents PromptQuorum read describe no hosted option, and PromptQuorum did not test sleep or wake behaviour.' },
           { q: 'How do I stop or restart it?', a: 'The README gives `cd ~/.nekoni && make down` to stop the agent and `cd ~/.nekoni && make up` to start it again.' },
         ],
       },
@@ -216,16 +254,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Nekoni is a lean, MIT-licensed way to put a local Ollama agent, document search and scheduled prompts behind an iPhone app, with a one-line install and no subscription. Against that, it is a young project that appears to come from one developer, its only tagged release dates from March 2026, the mobile client exists only for iPhone, and its privacy and security statements rest on the project\'s own documents and were not tested here. It suits self-hosters who already run Docker and Ollama and want remote access; anyone who needs an audited or Android-ready product should wait or check the repository first.',
+          'Nekoni is a lean, MIT-licensed way to put a local Ollama agent, document search and scheduled prompts behind an iPhone app, with a one-line install and no subscription. Against that, it is a young project that appears to come from one developer, its only tagged release dates from March 2026, its latest commits (October 2026) concern the signalling server\'s deployment and a Node.js version pin, the mobile client exists only for iPhone with an English-only interface, and its privacy and security statements rest on the project\'s own documents and were not tested here; the privacy policy also does not mention the Google STUN server that the source files list. It suits self-hosters who already run Docker and Ollama and want remote access; anyone who needs an audited or Android-ready product should wait or check the repository first.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Nekoni on the App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — description, version, seller, requirements and price, checked on 24 October 2026.',
-          '[Nekoni website](https://nekoni.dev) — feature list, install command and platform notes, checked on 24 October 2026.',
-          '[Nekoni on GitHub](https://github.com/nekonihq/nekoni) — README, install script, setup, configuration and security documents, license and commit history, checked on 24 October 2026.',
-          '[Nekoni privacy policy](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — data collection, signalling server and camera use, last updated on 21 March 2026.',
+          '[Nekoni on the App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — description, version, seller, requirements, price and privacy label, read on 22 December 2026, plus Apple\'s iTunes lookup for the US, German, Japanese, Korean and Brazilian storefronts, read on 22 December 2026.',
+          '[Nekoni website](https://nekoni.dev) — feature list, install command and platform notes, read on 22 December 2026.',
+          '[Nekoni on GitHub](https://github.com/nekonihq/nekoni) — README, install script, setup, configuration, architecture and security documents, SECURITY.md, license, commits, issues and releases (GitHub API), read on 22 December 2026.',
+          '[Nekoni privacy policy](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — data collection, signalling server and camera use, dated 21 March 2026, read on 22 December 2026.',
+          'WebRTC configuration in the source: [agent peer.py](https://github.com/nekonihq/nekoni/blob/main/apps/agent/src/nekoni_agent/webrtc/peer.py), [iPhone app useWebRTC.ts](https://github.com/nekonihq/nekoni/blob/main/apps/mobile/src/hooks/useWebRTC.ts) and [web app useWebRTC.ts](https://github.com/nekonihq/nekoni/blob/main/apps/web/src/hooks/useWebRTC.ts), read on 22 December 2026.',
+          '[Show HN post on Hacker News](https://news.ycombinator.com/item?id=47507998) and its [hnshowcase.com mirror](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) — the project\'s own announcement, read on 22 December 2026.',
+          '[Llama 3.2 model card](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) and the [Ollama library page for llama3.2](https://ollama.com/library/llama3.2) — supported languages and default model size, read on 22 December 2026.',
         ],
       },
       relatedReading: {
@@ -235,6 +276,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LocalGhost Review](/power-local-llm/localghost-review) — a personal AI server on your own hardware with an Android app.',
           '[Odysseus Review](/power-local-llm/odysseus-review) — a self-hosted AI workspace for chat, agents and documents.',
           '[Khoj Review](/power-local-llm/khoj-ai-second-brain-review) — a second brain that searches your notes and documents.',
+          '[LM Mini Review](/power-local-llm/lm-mini-review) — a chat app that runs models on the device or connects to your own Ollama or LM Studio server.',
+          '[Local AI on iPhone Guide](/power-local-llm/local-ai-on-iphone-guide) — what runs on an iPhone and which apps the guide covers.',
           '[Local LLM Software Directory](/directory) — the full catalogue of local AI tools.',
         ],
       },
@@ -248,7 +291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/nekoni-review',
       inLanguage: 'en',
       datePublished: '2026-10-24',
-      dateModified: '2026-10-24',
+      dateModified: '2026-12-22',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Beginner',
@@ -276,14 +319,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/nekoni-review-hero-de.webp',
     title: 'Nekoni-Rezension: Selbst gehosteter KI-Agent, den Sie vom iPhone aus erreichen',
     seoTitle: 'Nekoni-Rezension: selbst gehosteter KI-Agent fürs iPhone',
     intro:
-      'Nekoni ist ein selbst gehosteter KI-Agent unter MIT-Lizenz: Sie betreiben ihn mit Ollama auf Ihrem eigenen Mac oder Linux-Rechner und chatten dann per iPhone-App oder Browser über eine direkte WebRTC-Verbindung mit ihm. Diese Rezension stützt sich auf die Website, das GitHub-Repository und den App-Store-Eintrag des Projekts, geprüft am 24. Oktober 2026; PromptQuorum hat ihn nicht selbst getestet.',
+      'Nekoni ist ein selbst gehosteter KI-Agent unter MIT-Lizenz: Sie betreiben ihn mit Ollama auf Ihrem eigenen Mac oder Linux-Rechner und chatten dann per iPhone-App oder Browser über eine direkte WebRTC-Verbindung mit ihm. Diese Rezension stützt sich auf die Website, das GitHub-Repository, den App-Store-Eintrag und die Datenschutzerklärung des Projekts, gelesen am 22. Dezember 2026; der jüngste Commit des Repositorys trägt das Datum 24. Oktober 2026. PromptQuorum hat Nekoni nicht selbst getestet.',
     metaDescription:
       'Nekoni-Rezension: selbst gehosteter KI-Agent mit Ollama auf Ihrem Rechner, per WebRTC mit iPhone-App oder Browser verbunden. MIT, gratis; ungetestet.',
     twitterDescription:
@@ -306,19 +349,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (iPhone-App 2.0, Repository aktualisiert am 24. Oktober 2026) ist ein selbst gehosteter KI-Agent, der auf einem Rechner läuft, der Ihnen gehört, und mit dem Sie per iPhone oder Browser chatten.** Er ist kostenlos und steht unter der MIT-Lizenz, wird unter macOS oder Linux mit einem einzigen Terminal-Befehl installiert, und jede Aussage hier stammt von Website, Repository und App-Store-Eintrag.',
+      '**Nekoni (iPhone-App 2.0; Commit vom 24. Oktober 2026) ist ein selbst gehosteter KI-Agent auf Ihrem eigenen Rechner, den Sie per iPhone oder Browser nutzen.** Kostenlos und MIT-lizenziert; PromptQuorum las die Quellen am 22. Dezember 2026, ohne ihn zu testen.',
     quickAnswerTop: {
       de: {
         question: 'Bleiben meine Chats bei Nekoni auf meiner eigenen Hardware?',
         answer:
-          'Laut Projekt ja: Die Inferenz läuft in Ollama auf Ihrem eigenen Rechner, Telefon und Agent sprechen über einen direkten WebRTC-Kanal miteinander, und der einzige öffentliche Dienst ist ein Signalisierungsserver, der Daten zum Verbindungsaufbau austauscht. Laut Datenschutzerklärung erhebt der Entwickler keine Nachrichten, Konten, Analysen oder Werbedaten; das sind Angaben, die PromptQuorum nicht überprüft hat.',
+          'Laut Projekt ja: Die Inferenz läuft in Ollama auf Ihrem eigenen Rechner, Telefon und Agent sprechen über einen direkten WebRTC-Kanal miteinander, und der einzige öffentliche Dienst, den das Projekt selbst betreibt, ist ein Signalisierungsserver, der Daten zum Verbindungsaufbau austauscht (die Quelldateien nennen außerdem Googles öffentlichen STUN-Server). Laut Datenschutzerklärung erhebt der Entwickler keine Nachrichten, Konten, Analysen oder Werbedaten; das sind Angaben, die PromptQuorum nicht überprüft hat.',
         bullets: [
           'Chatten Sie mit jedem Modell, das Sie über Ollama betreiben; Standard ist llama3.2.',
           'Eine Wissensdatenbank beantwortet Fragen zu hochgeladenen PDF-, Office-, HTML- und Bilddateien.',
           'Skills sind benannte Prompt-Vorlagen, die per Cron-Zeitplan laufen können.',
           'Sie koppeln das Telefon einmal per QR-Code und bestätigen das im Dashboard.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -329,8 +372,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'So gelingt der Einstieg', anchor: 'getting-started' },
       { label: 'Von den Quellen bestätigte Funktionen', anchor: 'key-features' },
       { label: 'Datenfluss und Datenschutz', anchor: 'privacy' },
+      { label: 'Projektaktivität', anchor: 'project-activity' },
       { label: 'Für wen sich Nekoni eignet', anchor: 'who-should-use' },
-      { label: 'Was wir nicht überprüfen konnten', anchor: 'who-should-not-use' },
+      { label: 'Was PromptQuorum nicht überprüfen konnte', anchor: 'who-should-not-use' },
       { label: 'Wettbewerber und Alternativen', anchor: 'vs-alternatives' },
       { label: 'Häufig gestellte Fragen', anchor: 'faq' },
       { label: 'Fazit', anchor: 'verdict' },
@@ -347,14 +391,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Sie führen zu Hause einen Installationsbefehl aus, scannen mit dem Telefon einen QR-Code und chatten dann von überall mit einem lokalen Modell, stellen Fragen zu Ihren Dokumenten und planen wiederkehrende Prompts.' },
         ],
         items: [
-          'Pflege: Das Repository erhielt Commits bis zum 24. Oktober 2026, der einzige getaggte Release v0.1.0 stammt jedoch vom 27. März 2026 und die iPhone-App 2.0 vom 6. April 2026; ein Warnhinweis für veraltete Projekte entfällt daher.',
+          'Pflege: Der jüngste Commit des Repositorys trägt das Datum 24. Oktober 2026, 59 Tage bevor PromptQuorum es am 22. Dezember 2026 gelesen hat; ein Warnhinweis für veraltete Projekte entfällt daher. Der einzige getaggte Release ist v0.1.0 vom 27. März 2026, die iPhone-App 2.0 trägt das Datum 6. April 2026.',
           'Installation: ein Befehl unter macOS oder Linux (Windows über WSL2), der Docker, Ollama und ein Modell von rund 4 GB einrichtet.',
           'Clients: eine iPhone-App im App Store und eine Browser-App; Android ist als „coming soon“ angekündigt.',
           'Kosten: kostenlos, der Code steht unter der MIT-Lizenz.',
           'Hersteller: auf der Website nicht genannt; App-Store-Anbieter und Commit-Autor sind dieselbe Einzelperson.',
         ],
         callouts: [
-          { type: 'note', text: 'Diese Rezension stützt sich auf Website, Repository und App-Store-Eintrag, geprüft am 24. Oktober 2026. PromptQuorum hat Nekoni weder installiert noch gemessen; Geschwindigkeit, Antwortqualität und Verbindungsstabilität werden daher nicht bewertet.' },
+          { type: 'note', text: 'Diese Rezension stützt sich auf Website, Repository, App-Store-Eintrag und Datenschutzerklärung, gelesen am 22. Dezember 2026. PromptQuorum hat Nekoni weder installiert noch gemessen; Geschwindigkeit, Antwortqualität und Verbindungsstabilität werden daher nicht bewertet.' },
         ],
       },
       overview: {
@@ -363,6 +407,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Nekoni ist ein selbst gehosteter KI-Agent aus einem Python-Agenten, einem Web-Dashboard und einem Signalisierungsserver, mit einer React-Native-iPhone-App und einer Browser-App als Clients.** Der Agent nutzt Ollama für die Inferenz, ChromaDB für die Suche in Ihren Dokumenten und SQLite für seine Daten; das Repository beschreibt sich selbst als Monorepo aus fünf Apps.',
           'Die Website nennt keinen Hersteller. Der App Store führt Denys Malykhin als Anbieter, derselbe Name steht als Autor bei den Commits des Repositorys, und sein [GitHub-Profil](https://github.com/malykhin) verweist auf nekoni.dev. Dieselbe GitHub-Organisation veröffentlicht außerdem ein separates Projekt namens murmur, eine Bluetooth-Shell für einen Raspberry Pi; das ist ein anderes Produkt als die in PromptQuorum besprochene KI-Musik-App [Murmur](/de/power-local-llm/murmur-review).',
+          'Ein Show-HN-Beitrag unter dem Nutzernamen denysm kündigte das Projekt an. Die [Spiegelseite hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) datiert ihn auf den 24. März 2026, und der [Hacker-News-Eintrag](https://news.ycombinator.com/item?id=47507998) zeigte 1 Punkt und keine Kommentare, als PromptQuorum ihn am 22. Dezember 2026 las.',
         ],
       },
       getIt: {
@@ -377,10 +422,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Browser', 'Bezug': '[app.nekoni.dev](https://app.nekoni.dev), eine Web-App, die sich mit demselben Agenten koppelt' },
           { 'Option': 'Android', 'Bezug': 'Auf der Website als „coming soon“ aufgeführt; kein Store-Eintrag gefunden' },
           { 'Option': 'Website', 'Bezug': '[nekoni.dev](https://nekoni.dev)' },
-          { 'Option': 'Datenschutzerklärung', 'Bezug': '[PRIVACY.md im Repository](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), zuletzt aktualisiert am 21. März 2026; die Website hat keine eigene Datenschutzseite' },
+          { 'Option': 'Datenschutzerklärung', 'Bezug': '[PRIVACY.md im Repository](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), datiert vom 21. März 2026; die Website hat keine eigene Datenschutzseite' },
           { 'Option': 'Quellcode', 'Bezug': '[github.com/nekonihq/nekoni](https://github.com/nekonihq/nekoni), MIT-Lizenz' },
         ],
-        note: 'Nötig sind ein Terminal und Administratorrechte: Der Installer ergänzt Docker, uv und Ollama, falls sie fehlen. Die iPhone-App ist eine normale App-Store-Installation, ist ohne den zu Hause laufenden Agenten aber nutzlos. Geprüfte Version: iPhone-App 2.0 (veröffentlicht am 6. April 2026, 47,9 MB, iOS 15.1 oder neuer); das Repository hat einen getaggten Release, v0.1.0, ohne herunterladbare Binärdateien.',
+        note: 'Nötig sind ein Terminal und Administratorrechte: Der Installer ergänzt Docker, uv und Ollama, falls sie fehlen. Die iPhone-App ist eine normale App-Store-Installation, ist ohne den zu Hause laufenden Agenten aber nutzlos. Besprochene Version: iPhone-App 2.0 (Veröffentlichungsdatum im US-App-Store 6. April 2026, 47,9 MB, iOS 15.1 oder neuer, Oberfläche nur auf Englisch); das Repository hat einen getaggten Release, v0.1.0, ohne herunterladbare Binärdateien.',
       },
       requirements: {
         id: 'requirements',
@@ -389,11 +434,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: ['**Der Agent braucht macOS oder Linux (Windows über WSL2), Docker und rund 4 GB freien Speicherplatz für das Standardmodell.**'],
         columns: ['Punkt', 'Angaben der Quellen'],
         rows: [
-          { 'Punkt': 'Betriebssystem', 'Angaben der Quellen': 'macOS oder Linux für den Agenten; Windows laut README über WSL2. Der Windows-Hinweis des Installers verweist auf ein Skript install.ps1, das bei [nekoni.dev](https://nekoni.dev) am 24. Oktober 2026 den Fehler 404 lieferte' },
+          { 'Punkt': 'Betriebssystem', 'Angaben der Quellen': 'macOS oder Linux für den Agenten; Windows laut README über WSL2. Der Windows-Hinweis des Installers verweist auf ein Skript install.ps1, das bei [nekoni.dev](https://nekoni.dev) am 22. Dezember 2026 den Fehler 404 lieferte' },
           { 'Punkt': 'Software', 'Angaben der Quellen': 'Docker (vom Skript unter macOS über Homebrew, unter Linux über [get.docker.com](https://get.docker.com) installiert), uv und Ollama; unter macOS bricht das Skript ab, wenn Homebrew fehlt' },
-          { 'Punkt': 'Modell', 'Angaben der Quellen': 'Standardmäßig llama3.2, rund 4 GB Speicherplatz; über die Einstellung OLLAMA_MODEL änderbar' },
-          { 'Punkt': 'iPhone', 'Angaben der Quellen': 'Laut App Store iOS 15.1 oder neuer; die Kamera scannt den Kopplungs-QR-Code' },
-          { 'Punkt': 'Netzwerk', 'Angaben der Quellen': 'Die Kopplung erfolgt einmalig im lokalen Netzwerk; danach finden sich Telefon und Agent über den öffentlichen Signalisierungsserver des Projekts' },
+          { 'Punkt': 'Modell', 'Angaben der Quellen': 'Standardmäßig llama3.2 (die Ollama-Bibliothek führt die Standardvariante mit 3B bei 2,0 GB), die README plant rund 4 GB Speicherplatz ein; über die Einstellung OLLAMA_MODEL änderbar' },
+          { 'Punkt': 'iPhone', 'Angaben der Quellen': 'Laut App Store iOS 15.1 oder neuer; der Eintrag nennt die Oberfläche nur auf Englisch; die Kamera scannt den Kopplungs-QR-Code' },
+          { 'Punkt': 'Netzwerk', 'Angaben der Quellen': 'Die Kopplung erfolgt einmalig im lokalen Netzwerk; danach finden sich Telefon und Agent über den öffentlichen Signalisierungsserver des Projekts, und die Quelldateien nennen Googles öffentlichen STUN-Server (siehe Datenfluss und Datenschutz)' },
+          { 'Punkt': 'Verfügbarkeit', 'Angaben der Quellen': 'Laut Architekturdokument verbindet sich der Agent nach außen mit dem Signalisierungsserver und das Telefon erreicht ihn auf diesem Weg; der Agent muss also auf Ihrem Rechner laufen (README: make up und make down)' },
         ],
         note: 'Die Dokumentation nennt keine Anforderung an RAM, GPU oder CPU; wie groß ein Modell sein darf, das Ihr Rechner bewältigt, hängt vom gewählten Ollama-Modell ab und ist nicht angegeben.',
       },
@@ -425,11 +471,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Datenfluss und Datenschutz',
         content: [
-          '**Laut Datenschutzerklärung, zuletzt aktualisiert am 21. März 2026, erheben App und Entwickler keine Nachrichten, Namen, E-Mail-Adressen, Standortdaten, Analysen oder Werbedaten.** Der Chatverlauf liegt auf dem iPhone, der Ed25519-Identitätsschlüssel im iOS-Schlüsselbund, und Dokumente und Protokolle bleiben auf dem Rechner, auf dem der Agent läuft.',
+          '**Laut Datenschutzerklärung vom 21. März 2026 erheben App und Entwickler keine Nachrichten, Namen, E-Mail-Adressen, Standortdaten, Analysen oder Werbedaten.** Der App-Store-Eintrag zeigt das Datenschutzlabel „Data Not Collected“ und vermerkt, dass Apple die Angaben des Entwicklers nicht überprüft hat. Der Chatverlauf liegt auf dem iPhone, der Ed25519-Identitätsschlüssel im iOS-Schlüsselbund, und Dokumente und Protokolle bleiben auf dem Rechner, auf dem der Agent läuft.',
           'Als einzige öffentliche Komponente nennt das Projekt einen von ihm betriebenen Signalisierungsserver. Laut Erklärung tauscht er nur die WebRTC-Verbindungsdaten (SDP und ICE) aus und protokolliert oder speichert nichts über die aktive Sitzung hinaus; nach dem Verbindungsaufbau laufen Nachrichten über einen verschlüsselten Kanal zwischen Telefon und Agent. Die Sicherheitsdokumentation ergänzt, dass jede Signalisierungsnachricht signiert ist und vor der Annahme einer Nachricht eine vierstufige gegenseitige Authentifizierung stattfindet. Die Kamera dient nur zum Scannen des Kopplungs-QR-Codes.',
+          'Zwei Angaben gehen über den Text der Erklärung hinaus. Die Sicherheitsrichtlinie des Projekts sagt, der Chat-Verkehr sei über den WebRTC-Datenkanal per DTLS Ende-zu-Ende verschlüsselt. Und in den drei Quelldateien, die PromptQuorum gelesen hat (peer.py des Agenten sowie die useWebRTC.ts-Dateien der iPhone- und der Web-App), nennt die WebRTC-Konfiguration Googles öffentlichen STUN-Server stun.l.google.com:19302 und keinen Relay-Server (TURN); in WebRTC dient ein STUN-Server typischerweise dazu, die öffentliche Netzwerkadresse eines Geräts zu ermitteln. Die Datenschutzerklärung nennt nur signal.nekoni.dev.',
         ],
         callouts: [
           { type: 'note', text: 'Dies sind Angaben des Projekts selbst, keine Prüfergebnisse, und PromptQuorum hat den Netzwerkverkehr nicht untersucht. Die Erklärung spricht von der mobilen App und erwähnt die gehostete Browser-App nicht.' },
+        ],
+      },
+      projectActivity: {
+        id: 'project-activity',
+        title: 'Projektaktivität',
+        content: ['**Der jüngste Commit des Repositorys trägt das Datum 24. Oktober 2026, 59 Tage bevor PromptQuorum es am 22. Dezember 2026 gelesen hat; PromptQuorum zeigt einen Warnhinweis für veraltete Projekte, sobald das letzte Update mehr als 90 Tage zurückliegt.**'],
+        items: [
+          '**Repository.** Angelegt am 21. März 2026, ein Mitwirkender und ein getaggter Release, v0.1.0 vom 27. März 2026, ohne herunterladbare Dateien (GitHub, gelesen am 22. Dezember 2026).',
+          '**Jüngste Commits.** Die Commits vom 23. und 24. Oktober 2026 ändern die Bereitstellungsskripte des Signalisierungsservers und legen in zwei Dockerfiles und der package.json eine gepatchte Node.js-Version fest; die Commit-Meldung nennt CVE-2026-111497. Die jüngsten Commits, die Funktionen hinzufügen oder die Dokumentation ändern, stammen vom 20. und 21. April 2026 (Docling-Dokumentenanalyse).',
+          '**iPhone-App.** Der App Store führt Version 2.0 mit dem Veröffentlichungsdatum 6. April 2026 im US-Store und 27. Juli 2026 im deutschen Store (iTunes-Lookup von Apple, gelesen am 22. Dezember 2026).',
+          '**Issues.** Die 13 offenen Issues wurden alle am 25. März 2026 von dem Konto eröffnet, das die Commits des Repositorys erstellt hat, als Liste kleiner Aufgaben wie neue Tools und Dokumentation; keines stammt von einem anderen Nutzer.',
+          '**Community.** Das Repository zeigt ' + st.de('nekoni') + ' GitHub-Sterne, und der Show-HN-Beitrag vom 24. März 2026 hatte beim Lesen durch PromptQuorum 1 Punkt und keine Kommentare.',
         ],
       },
       whoShouldUse: {
@@ -443,13 +502,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'Was wir nicht überprüfen konnten',
+        title: 'Was PromptQuorum nicht überprüfen konnte',
         items: [
           '**Geschwindigkeit und Qualität.** PromptQuorum hat den Agenten nicht ausgeführt; Antwortqualität, Antwortzeit und die Last auf Ihrem Rechner werden daher nicht bewertet, und die Dokumentation nennt keine Mindest-Hardware.',
-          '**Verbindungsstabilität.** Laut Projekt verbinden sich Telefon und Agent direkt; ob das auch aus anderen Netzwerken funktioniert, wurde nicht getestet.',
+          '**Verbindungsstabilität.** Laut Projekt verbinden sich Telefon und Agent direkt; PromptQuorum fand in den drei gelesenen Quelldateien keinen Relay-Server (TURN) und hat nicht getestet, ob Verbindungen aus anderen oder restriktiven Netzwerken funktionieren.',
           '**Sicherheit.** Das Authentifizierungskonzept ist dokumentiert, doch weder im Repository noch auf der Website ist ein unabhängiges Audit aufgeführt, und PromptQuorum hat den Code nicht geprüft.',
           '**Reife des Projekts.** Das Repository wurde im März 2026 angelegt, zeigt einen einzigen getaggten Release und nennt einen Mitwirkenden; die langfristige Pflege ist daher unbekannt.',
-          '**Bewertungen.** Der App-Store-Eintrag zeigte am 24. Oktober 2026 keine Nutzerbewertungen.',
+          '**Bewertungen.** Der US-App-Store-Eintrag zeigte am 22. Dezember 2026 keine Nutzerbewertungen.',
+          '**Unabhängige Berichte.** PromptQuorum hat am 22. Dezember 2026 auf Englisch, Koreanisch, Japanisch und Deutsch gesucht und außer den eigenen Seiten des Projekts und denen von PromptQuorum keine praktische Rezension zu Nekoni gefunden; der Show-HN-Beitrag ist die Ankündigung des Projekts selbst.',
         ],
       },
       vsAlternatives: {
@@ -458,6 +518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Wettbewerber und Alternativen',
         columns: ['App', 'Plattformen', 'Preis / Lizenz', 'Wichtigster Unterschied'],
         rows: [
+          { 'App': '[LM Mini](/de/power-local-llm/lm-mini-review)', 'Plattformen': 'iPhone, iPad, Mac, Android', 'Preis / Lizenz': 'Kostenlos; Pro per In-App-Kauf / MIT-Kern laut Hersteller', 'Wichtigster Unterschied': 'Chat-App, die Modelle auf dem Gerät ausführt oder sich mit Ihrem eigenen LM-Studio-, Ollama- oder Jan-Server verbindet' },
           { 'App': '[LocalGhost](/de/power-local-llm/localghost-review)', 'Plattformen': 'Linux-Server, Android-App', 'Preis / Lizenz': 'Kostenlos / MIT', 'Wichtigster Unterschied': 'Persönlicher KI-Server, der Fotos, Notizen und Sprachnotizen verwahrt, mit einer Android-App als einzigem Client' },
           { 'App': '[Odysseus](/de/power-local-llm/odysseus-review)', 'Plattformen': 'Windows, macOS, Linux', 'Preis / Lizenz': 'Kostenlos / AGPL-3.0', 'Wichtigster Unterschied': 'Selbst gehosteter KI-Arbeitsbereich für Chat, Agenten, Recherche und Dokumente, nutzbar als Desktop-App oder im Browser' },
           { 'App': '[Khoj](/de/power-local-llm/khoj-ai-second-brain-review)', 'Plattformen': 'Windows, macOS, Linux, Web', 'Preis / Lizenz': 'Kostenlos / AGPL 3.0', 'Wichtigster Unterschied': 'Zweites Gehirn, das Ihre Notizen und Dokumente durchsucht und sich mit Werkzeugen wie Obsidian abgleicht' },
@@ -470,7 +531,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Läuft Nekoni unter Windows oder Android?', a: 'Die README unterstützt Windows für den Agenten nur über WSL2, und die Website führt die Android-App als „coming soon“ ohne Datum auf. Die Browser-App ist die Alternative zur iPhone-App.' },
           { q: 'Welches Modell nutzt Nekoni?', a: 'Standard ist llama3.2, bezogen über Ollama. Wer die Einstellung OLLAMA_MODEL ändert und make pull ausführt, wechselt zu einem anderen Ollama-Modell; PromptQuorum hat andere Modelle nicht getestet.' },
-          { q: 'Braucht es eine Internetverbindung?', a: 'Inferenz und Speicherung sind lokal, doch Telefon und Agent finden sich über den öffentlichen Signalisierungsserver des Projekts; beide brauchen daher Internetzugang, wenn Sie sich von außerhalb Ihres Zuhauses verbinden.' },
+          { q: 'Braucht es eine Internetverbindung?', a: 'Inferenz und Speicherung sind lokal, doch Telefon und Agent finden sich über den öffentlichen Signalisierungsserver des Projekts, und die von PromptQuorum gelesenen Quelldateien nennen zusätzlich Googles öffentlichen STUN-Server; beide brauchen daher Internetzugang, wenn Sie sich von außerhalb Ihres Zuhauses verbinden.' },
+          { q: 'Welche Sprachen unterstützt Nekoni?', a: 'Meta, der Hersteller des Standardmodells Llama 3.2, nennt Englisch, Deutsch, Französisch, Italienisch, Portugiesisch, Hindi, Spanisch und Thai als offiziell unterstützt und gibt an, das Modell sei mit mehr Sprachen als diesen acht trainiert worden. Japanisch, Koreanisch, Chinesisch und Arabisch stehen nicht auf dieser Liste, und PromptQuorum hat kein Modell getestet. Der App Store führt die Oberfläche der iPhone-App nur auf Englisch; mit OLLAMA_MODEL lässt sich ein anderes Ollama-Modell einstellen.' },
+          { q: 'Muss mein Rechner für Nekoni eingeschaltet bleiben?', a: 'Laut Architekturdokument des Projekts verbindet sich der Agent nach außen mit dem Signalisierungsserver und das Telefon erreicht ihn über diese Verbindung; der Agent muss also auf Ihrem Rechner laufen, wenn Sie chatten. Die von PromptQuorum gelesenen Setup- und Architekturdokumente beschreiben keine gehostete Option, und PromptQuorum hat das Verhalten im Ruhezustand nicht getestet.' },
           { q: 'Wie halte ich Nekoni an oder starte es neu?', a: 'Die README nennt `cd ~/.nekoni && make down`, um den Agenten zu stoppen, und `cd ~/.nekoni && make up`, um ihn wieder zu starten.' },
         ],
       },
@@ -478,16 +541,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Nekoni ist ein schlanker, MIT-lizenzierter Weg, einen lokalen Ollama-Agenten samt Dokumentensuche und geplanten Prompts hinter eine iPhone-App zu setzen, mit einzeiliger Installation und ohne Abo. Dem stehen gegenüber: Es ist ein junges Projekt, das offenbar von einem einzelnen Entwickler stammt, der einzige getaggte Release datiert vom März 2026, der mobile Client existiert nur für das iPhone, und die Aussagen zu Datenschutz und Sicherheit stützen sich auf Dokumente des Projekts selbst und wurden hier nicht getestet. Es passt zu Selbst-Hostern, die bereits Docker und Ollama betreiben und Fernzugriff wollen; wer ein geprüftes oder Android-taugliches Produkt braucht, sollte warten oder zuerst das Repository ansehen.',
+          'Nekoni ist ein schlanker, MIT-lizenzierter Weg, einen lokalen Ollama-Agenten samt Dokumentensuche und geplanten Prompts hinter eine iPhone-App zu setzen, mit einzeiliger Installation und ohne Abo. Dem stehen gegenüber: Es ist ein junges Projekt, das offenbar von einem einzelnen Entwickler stammt, der einzige getaggte Release datiert vom März 2026, die jüngsten Commits (Oktober 2026) betreffen die Bereitstellung des Signalisierungsservers und eine Node.js-Versionsfestlegung, der mobile Client existiert nur für das iPhone mit englischer Oberfläche, und die Aussagen zu Datenschutz und Sicherheit stützen sich auf Dokumente des Projekts selbst und wurden hier nicht getestet; die Datenschutzerklärung erwähnt zudem den Google-STUN-Server nicht, den die Quelldateien nennen. Es passt zu Selbst-Hostern, die bereits Docker und Ollama betreiben und Fernzugriff wollen; wer ein geprüftes oder Android-taugliches Produkt braucht, sollte warten oder zuerst das Repository ansehen.',
       },
       sources: {
         id: 'sources',
         title: 'Quellen',
         items: [
-          '[Nekoni im App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — Beschreibung, Version, Anbieter, Anforderungen und Preis, geprüft am 24. Oktober 2026.',
-          '[Website von Nekoni](https://nekoni.dev) — Funktionsliste, Installationsbefehl und Plattformhinweise, geprüft am 24. Oktober 2026.',
-          '[Nekoni auf GitHub](https://github.com/nekonihq/nekoni) — README, Installationsskript, Setup-, Konfigurations- und Sicherheitsdokumente, Lizenz und Commit-Verlauf, geprüft am 24. Oktober 2026.',
-          '[Datenschutzerklärung von Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — Datenerhebung, Signalisierungsserver und Kameranutzung, zuletzt aktualisiert am 21. März 2026.',
+          '[Nekoni im App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — Beschreibung, Version, Anbieter, Anforderungen, Preis und Datenschutzlabel, gelesen am 22. Dezember 2026, dazu der iTunes-Lookup von Apple für die Stores der USA, Deutschlands, Japans, Koreas und Brasiliens, gelesen am 22. Dezember 2026.',
+          '[Website von Nekoni](https://nekoni.dev) — Funktionsliste, Installationsbefehl und Plattformhinweise, gelesen am 22. Dezember 2026.',
+          '[Nekoni auf GitHub](https://github.com/nekonihq/nekoni) — README, Installationsskript, Setup-, Konfigurations-, Architektur- und Sicherheitsdokumente, SECURITY.md, Lizenz, Commits, Issues und Releases (GitHub-API), gelesen am 22. Dezember 2026.',
+          '[Datenschutzerklärung von Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — Datenerhebung, Signalisierungsserver und Kameranutzung, datiert vom 21. März 2026, gelesen am 22. Dezember 2026.',
+          'WebRTC-Konfiguration im Quellcode: [peer.py des Agenten](https://github.com/nekonihq/nekoni/blob/main/apps/agent/src/nekoni_agent/webrtc/peer.py), [useWebRTC.ts der iPhone-App](https://github.com/nekonihq/nekoni/blob/main/apps/mobile/src/hooks/useWebRTC.ts) und [useWebRTC.ts der Web-App](https://github.com/nekonihq/nekoni/blob/main/apps/web/src/hooks/useWebRTC.ts), gelesen am 22. Dezember 2026.',
+          '[Show-HN-Beitrag auf Hacker News](https://news.ycombinator.com/item?id=47507998) und seine [Spiegelseite auf hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) — die Ankündigung des Projekts selbst, gelesen am 22. Dezember 2026.',
+          '[Modellkarte von Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) und die [Ollama-Bibliotheksseite zu llama3.2](https://ollama.com/library/llama3.2) — unterstützte Sprachen und Größe des Standardmodells, gelesen am 22. Dezember 2026.',
         ],
       },
       relatedReading: {
@@ -497,6 +563,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LocalGhost-Rezension](/de/power-local-llm/localghost-review) — ein persönlicher KI-Server auf eigener Hardware mit Android-App.',
           '[Odysseus-Rezension](/de/power-local-llm/odysseus-review) — ein selbst gehosteter KI-Arbeitsbereich für Chat, Agenten und Dokumente.',
           '[Khoj-Rezension](/de/power-local-llm/khoj-ai-second-brain-review) — ein zweites Gehirn, das Ihre Notizen und Dokumente durchsucht.',
+          '[LM-Mini-Rezension](/de/power-local-llm/lm-mini-review) — eine Chat-App, die Modelle auf dem Gerät ausführt oder sich mit Ihrem eigenen Ollama- oder LM-Studio-Server verbindet.',
+          '[Leitfaden Lokale KI auf dem iPhone](/de/power-local-llm/local-ai-on-iphone-guide) — was auf einem iPhone läuft und welche Apps der Leitfaden behandelt.',
           '[Verzeichnis lokaler LLM-Software](/de/directory) — der vollständige Katalog lokaler KI-Werkzeuge.',
         ],
       },
@@ -506,14 +574,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/nekoni-review-hero-es.webp',
     title: 'Reseña de Nekoni: un agente de IA autoalojado al que accedes desde el iPhone',
     seoTitle: 'Reseña de Nekoni: agente de IA autoalojado para iPhone',
     intro:
-      'Nekoni es un agente de IA autoalojado con licencia MIT: lo ejecutas con Ollama en tu propio Mac u ordenador Linux y chateas con él desde una app de iPhone o un navegador mediante un enlace WebRTC directo. Esta reseña se basa en el sitio web, el repositorio de GitHub y la ficha de App Store del proyecto, consultados el 24 de octubre de 2026; PromptQuorum no lo ha probado en la práctica.',
+      'Nekoni es un agente de IA autoalojado con licencia MIT: lo ejecutas con Ollama en tu propio Mac u ordenador Linux y chateas con él desde una app de iPhone o un navegador mediante un enlace WebRTC directo. Esta reseña se basa en el sitio web, el repositorio de GitHub, la ficha de App Store y la política de privacidad del proyecto, leídos el 22 de diciembre de 2026; el último commit del repositorio lleva fecha del 24 de octubre de 2026. PromptQuorum no lo ha probado en la práctica.',
     metaDescription:
       'Reseña de Nekoni: agente de IA autoalojado con Ollama en tu ordenador, conectado por WebRTC a una app de iPhone o al navegador. MIT, gratis; sin probar.',
     twitterDescription:
@@ -536,19 +604,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (app de iPhone 2.0, repositorio actualizado el 24 de octubre de 2026) es un agente de IA autoalojado que se ejecuta en un ordenador tuyo y con el que chateas desde un iPhone o un navegador.** Es gratuito, tiene licencia MIT, se instala con un solo comando de terminal en macOS o Linux, y todo lo que se afirma aquí procede de su sitio web, su repositorio y su ficha de App Store.',
+      '**Nekoni (app de iPhone 2.0; commit del 24 de octubre de 2026) es un agente de IA autoalojado en tu propio ordenador, accesible desde un iPhone o un navegador.** Es gratuito y de licencia MIT; PromptQuorum leyó sus fuentes el 22 de diciembre de 2026 sin probarlo.',
     quickAnswerTop: {
       es: {
         question: '¿Nekoni mantiene mis chats en mi propio hardware?',
         answer:
-          'Según el proyecto, sí: la inferencia se ejecuta en Ollama en tu propio ordenador, el teléfono y el agente hablan por un canal WebRTC directo, y el único servicio público es un servidor de señalización que intercambia datos para establecer la conexión. La política de privacidad dice que el desarrollador no recopila mensajes, cuentas, analíticas ni publicidad; son declaraciones que PromptQuorum no ha verificado.',
+          'Según el proyecto, sí: la inferencia se ejecuta en Ollama en tu propio ordenador, el teléfono y el agente hablan por un canal WebRTC directo, y el único servicio público que opera el propio proyecto es un servidor de señalización que intercambia datos para establecer la conexión (los archivos fuente citan además el servidor STUN público de Google). La política de privacidad dice que el desarrollador no recopila mensajes, cuentas, analíticas ni publicidad; son declaraciones que PromptQuorum no ha verificado.',
         bullets: [
           'Chatea con cualquier modelo que ejecutes mediante Ollama; el predeterminado es llama3.2.',
           'Una base de conocimiento responde preguntas sobre los archivos PDF, de Office, HTML e imágenes que subas.',
           'Las skills son plantillas de prompts con nombre que pueden ejecutarse con un horario cron.',
           'Vinculas el teléfono una vez escaneando un código QR y aprobándolo en el panel.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -559,8 +627,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Cómo empezar', anchor: 'getting-started' },
       { label: 'Funciones confirmadas por las fuentes', anchor: 'key-features' },
       { label: 'Flujo de datos y privacidad', anchor: 'privacy' },
+      { label: 'Actividad del proyecto', anchor: 'project-activity' },
       { label: 'Para quién es', anchor: 'who-should-use' },
-      { label: 'Lo que no pudimos verificar', anchor: 'who-should-not-use' },
+      { label: 'Lo que PromptQuorum no pudo verificar', anchor: 'who-should-not-use' },
       { label: 'Competidores y alternativas', anchor: 'vs-alternatives' },
       { label: 'Preguntas frecuentes', anchor: 'faq' },
       { label: 'Veredicto', anchor: 'verdict' },
@@ -577,14 +646,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Ejecutas un comando de instalación en casa, escaneas un código QR con el teléfono y luego chateas desde cualquier lugar con un modelo local, haces preguntas sobre tus documentos y programas prompts recurrentes.' },
         ],
         items: [
-          'Mantenimiento: el repositorio recibió commits hasta el 24 de octubre de 2026, pero su única versión etiquetada es la v0.1.0 del 27 de marzo de 2026 y la app de iPhone 2.0 es del 6 de abril de 2026, por lo que no se aplica advertencia de proyecto abandonado.',
+          'Mantenimiento: el último commit del repositorio lleva fecha del 24 de octubre de 2026, 59 días antes de que PromptQuorum lo leyera el 22 de diciembre de 2026, por lo que no se aplica advertencia de proyecto abandonado; la única versión etiquetada es la v0.1.0 del 27 de marzo de 2026 y la app de iPhone 2.0 es del 6 de abril de 2026.',
           'Instalación: un comando en macOS o Linux (Windows mediante WSL2) que configura Docker, Ollama y un modelo de unos 4 GB.',
           'Clientes: una app de iPhone en App Store y una app de navegador; Android figura como «próximamente».',
           'Coste: gratis, con el código bajo licencia MIT.',
           'Autor: no se nombra en el sitio web; el vendedor en App Store y el autor de los commits son una misma persona.',
         ],
         callouts: [
-          { type: 'note', text: 'Esta reseña se basa en el sitio web, el repositorio y la ficha de App Store, consultados el 24 de octubre de 2026. PromptQuorum no ha instalado ni medido Nekoni, así que no se evalúan la velocidad, la calidad de las respuestas ni la fiabilidad de la conexión.' },
+          { type: 'note', text: 'Esta reseña se basa en el sitio web, el repositorio, la ficha de App Store y la política de privacidad, leídos el 22 de diciembre de 2026. PromptQuorum no ha instalado ni medido Nekoni, así que no se evalúan la velocidad, la calidad de las respuestas ni la fiabilidad de la conexión.' },
         ],
       },
       overview: {
@@ -593,6 +662,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Nekoni es un agente de IA autoalojado formado por un agente en Python, un panel web y un servidor de señalización, con una app de iPhone en React Native y una app de navegador como clientes.** El agente usa Ollama para la inferencia, ChromaDB para buscar en tus documentos y SQLite para sus datos, y el repositorio se describe como un monorepo de cinco apps.',
           'El sitio web no nombra a ningún autor. App Store indica como vendedor a Denys Malykhin, el mismo nombre figura como autor de los commits del repositorio y su [perfil de GitHub](https://github.com/malykhin) remite a nekoni.dev. La misma organización de GitHub publica además un proyecto aparte llamado murmur, una shell Bluetooth para una Raspberry Pi, que es un producto distinto de la app de música con IA [Murmur](/es/power-local-llm/murmur-review) reseñada en PromptQuorum.',
+          'Una publicación Show HN con el nombre de usuario denysm anunció el proyecto. La [página espejo de hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) la fecha el 24 de marzo de 2026, y el [elemento de Hacker News](https://news.ycombinator.com/item?id=47507998) mostraba 1 punto y ningún comentario cuando PromptQuorum lo leyó el 22 de diciembre de 2026.',
         ],
       },
       getIt: {
@@ -607,10 +677,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opción': 'Navegador', 'Cómo conseguirlo': '[app.nekoni.dev](https://app.nekoni.dev), una app web que se vincula con el mismo agente' },
           { 'Opción': 'Android', 'Cómo conseguirlo': 'Figura como «próximamente» en el sitio web; no se encontró ficha en ninguna tienda' },
           { 'Opción': 'Sitio web', 'Cómo conseguirlo': '[nekoni.dev](https://nekoni.dev)' },
-          { 'Opción': 'Política de privacidad', 'Cómo conseguirlo': '[PRIVACY.md en el repositorio](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), actualizada por última vez el 21 de marzo de 2026; el sitio web no tiene una página de privacidad aparte' },
+          { 'Opción': 'Política de privacidad', 'Cómo conseguirlo': '[PRIVACY.md en el repositorio](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), con fecha del 21 de marzo de 2026; el sitio web no tiene una página de privacidad aparte' },
           { 'Opción': 'Código fuente', 'Cómo conseguirlo': '[github.com/nekonihq/nekoni](https://github.com/nekonihq/nekoni), licencia MIT' },
         ],
-        note: 'Hacen falta una terminal y permisos de administrador: el instalador añade Docker, uv y Ollama si faltan. La app de iPhone se instala como cualquier app de App Store, pero no sirve de nada sin el agente funcionando en casa. Versión reseñada: app de iPhone 2.0 (publicada el 6 de abril de 2026, 47,9 MB, iOS 15.1 o posterior); el repositorio tiene una única versión etiquetada, v0.1.0, sin binarios descargables.',
+        note: 'Hacen falta una terminal y permisos de administrador: el instalador añade Docker, uv y Ollama si faltan. La app de iPhone se instala como cualquier app de App Store, pero no sirve de nada sin el agente funcionando en casa. Versión reseñada: app de iPhone 2.0 (fecha de publicación en App Store de EE. UU. 6 de abril de 2026, 47,9 MB, iOS 15.1 o posterior, interfaz solo en inglés); el repositorio tiene una única versión etiquetada, v0.1.0, sin binarios descargables.',
       },
       requirements: {
         id: 'requirements',
@@ -619,11 +689,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: ['**El agente necesita macOS o Linux (Windows mediante WSL2), Docker y unos 4 GB de disco libre para el modelo predeterminado.**'],
         columns: ['Elemento', 'Qué dicen las fuentes'],
         rows: [
-          { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'macOS o Linux para el agente; Windows mediante WSL2 según el README. El aviso para Windows del instalador apunta a un script install.ps1 que devolvió un error 404 en [nekoni.dev](https://nekoni.dev) el 24 de octubre de 2026' },
+          { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'macOS o Linux para el agente; Windows mediante WSL2 según el README. El aviso para Windows del instalador apunta a un script install.ps1 que devolvió un error 404 en [nekoni.dev](https://nekoni.dev) el 22 de diciembre de 2026' },
           { 'Elemento': 'Software', 'Qué dicen las fuentes': 'Docker (instalado por el script con Homebrew en macOS o con [get.docker.com](https://get.docker.com) en Linux), uv y Ollama; en macOS el script se detiene si falta Homebrew' },
-          { 'Elemento': 'Modelo', 'Qué dicen las fuentes': 'llama3.2 de forma predeterminada, unos 4 GB de disco; se cambia con el ajuste OLLAMA_MODEL' },
-          { 'Elemento': 'iPhone', 'Qué dicen las fuentes': 'iOS 15.1 o posterior según App Store; la cámara escanea el código QR de vinculación' },
-          { 'Elemento': 'Red', 'Qué dicen las fuentes': 'La vinculación se hace una vez en la red local; después el teléfono y el agente se encuentran a través del servidor de señalización público del proyecto' },
+          { 'Elemento': 'Modelo', 'Qué dicen las fuentes': 'llama3.2 de forma predeterminada (la biblioteca de Ollama indica 2,0 GB para la variante de 3B por defecto) y el README prevé unos 4 GB de disco; se cambia con el ajuste OLLAMA_MODEL' },
+          { 'Elemento': 'iPhone', 'Qué dicen las fuentes': 'iOS 15.1 o posterior según App Store; la ficha ofrece la interfaz solo en inglés; la cámara escanea el código QR de vinculación' },
+          { 'Elemento': 'Red', 'Qué dicen las fuentes': 'La vinculación se hace una vez en la red local; después el teléfono y el agente se encuentran a través del servidor de señalización público del proyecto, y los archivos fuente citan el servidor STUN público de Google (véase Flujo de datos y privacidad)' },
+          { 'Elemento': 'Disponibilidad', 'Qué dicen las fuentes': 'Según el documento de arquitectura, el agente se conecta hacia fuera con el servidor de señalización y el teléfono lo alcanza por esa vía, así que el agente tiene que estar funcionando en tu ordenador (README: make up y make down)' },
         ],
         note: 'La documentación no indica requisitos de RAM, GPU ni CPU, así que el tamaño de modelo que tu ordenador puede ejecutar depende del modelo de Ollama que elijas y no se especifica.',
       },
@@ -655,11 +726,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flujo de datos y privacidad',
         content: [
-          '**La política de privacidad, actualizada por última vez el 21 de marzo de 2026, dice que la app y el desarrollador no recopilan mensajes, nombre, correo, ubicación, analíticas ni datos publicitarios.** El historial de chat se guarda en el iPhone, la clave de identidad Ed25519 está en el llavero de iOS, y los documentos y registros permanecen en la máquina que ejecuta el agente.',
+          '**La política de privacidad, con fecha del 21 de marzo de 2026, dice que la app y el desarrollador no recopilan mensajes, nombre, correo, ubicación, analíticas ni datos publicitarios.** La ficha de App Store muestra la etiqueta de privacidad «Data Not Collected» e indica que Apple no ha verificado las respuestas del desarrollador. El historial de chat se guarda en el iPhone, la clave de identidad Ed25519 está en el llavero de iOS, y los documentos y registros permanecen en la máquina que ejecuta el agente.',
           'El proyecto describe un único componente público: un servidor de señalización que opera él mismo. Según la política solo intercambia los datos de establecimiento de WebRTC (SDP e ICE) y no registra ni almacena datos más allá de la sesión activa; tras conectar, los mensajes viajan por un canal cifrado entre teléfono y agente. La documentación de seguridad añade que cada mensaje de señalización va firmado y que antes de aceptar un mensaje se ejecuta una autenticación mutua de cuatro pasos. La cámara solo se usa para escanear el código QR de vinculación.',
+          'Dos datos van más allá del texto de la política. El archivo de política de seguridad del proyecto dice que el tráfico del chat va cifrado de extremo a extremo por el canal de datos WebRTC mediante DTLS. Y en los tres archivos fuente que PromptQuorum leyó (el peer.py del agente y los useWebRTC.ts de las apps de iPhone y web), la configuración de WebRTC cita el servidor STUN público de Google stun.l.google.com:19302 y ningún servidor de retransmisión (TURN); en WebRTC un servidor STUN suele usarse para conocer la dirección de red pública de un dispositivo. La política de privacidad solo nombra signal.nekoni.dev.',
         ],
         callouts: [
           { type: 'note', text: 'Son declaraciones del propio proyecto, no resultados de una auditoría, y PromptQuorum no ha inspeccionado el tráfico de red. La política habla de la app móvil y no menciona la app de navegador alojada.' },
+        ],
+      },
+      projectActivity: {
+        id: 'project-activity',
+        title: 'Actividad del proyecto',
+        content: ['**El último commit del repositorio lleva fecha del 24 de octubre de 2026, 59 días antes de que PromptQuorum lo leyera el 22 de diciembre de 2026; PromptQuorum muestra una advertencia de proyecto abandonado cuando la última actualización tiene más de 90 días.**'],
+        items: [
+          '**Repositorio.** Creado el 21 de marzo de 2026, con un colaborador y una única versión etiquetada, la v0.1.0 del 27 de marzo de 2026, sin archivos descargables (GitHub, leído el 22 de diciembre de 2026).',
+          '**Últimos commits.** Los commits del 23 y 24 de octubre de 2026 modifican los scripts de despliegue del servidor de señalización y fijan una versión corregida de Node.js en dos Dockerfile y en package.json; el mensaje del commit cita CVE-2026-111497. Los últimos commits que añaden funciones o cambian la documentación son del 20 y 21 de abril de 2026 (análisis de documentos con Docling).',
+          '**App de iPhone.** App Store indica la versión 2.0, con fecha de publicación del 6 de abril de 2026 en la tienda de EE. UU. y del 27 de julio de 2026 en la alemana (búsqueda iTunes de Apple, leída el 22 de diciembre de 2026).',
+          '**Issues.** Las 13 issues abiertas las creó el 25 de marzo de 2026 la cuenta que hizo los commits del repositorio, como lista de tareas pequeñas, por ejemplo nuevas herramientas y documentación; ninguna procede de otro usuario.',
+          '**Comunidad.** El repositorio muestra ' + st.es('nekoni') + ' estrellas en GitHub, y la publicación Show HN del 24 de marzo de 2026 tenía 1 punto y ningún comentario cuando PromptQuorum la leyó.',
         ],
       },
       whoShouldUse: {
@@ -673,13 +757,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'Lo que no pudimos verificar',
+        title: 'Lo que PromptQuorum no pudo verificar',
         items: [
           '**Velocidad y calidad.** PromptQuorum no ejecutó el agente, así que no se evalúan la calidad de las respuestas, el tiempo de respuesta ni la carga en tu ordenador; la documentación no indica un hardware mínimo.',
-          '**Fiabilidad de la conexión.** El proyecto dice que teléfono y agente se conectan directamente; no se probó si funciona desde otras redes.',
+          '**Fiabilidad de la conexión.** El proyecto dice que teléfono y agente se conectan directamente; PromptQuorum no encontró ningún servidor de retransmisión (TURN) en los tres archivos fuente que leyó y no probó si las conexiones funcionan desde otras redes o redes restrictivas.',
           '**Seguridad.** El diseño de autenticación está documentado, pero no hay ninguna auditoría independiente listada en el repositorio ni en el sitio web, y PromptQuorum no ha revisado el código.',
           '**Madurez del proyecto.** El repositorio se creó en marzo de 2026, muestra una única versión etiquetada y lista un colaborador, por lo que se desconoce el mantenimiento a largo plazo.',
-          '**Valoraciones.** La ficha de App Store no mostraba valoraciones de usuarios el 24 de octubre de 2026.',
+          '**Valoraciones.** La ficha de App Store de EE. UU. no mostraba valoraciones de usuarios el 22 de diciembre de 2026.',
+          '**Cobertura independiente.** PromptQuorum buscó en inglés, coreano, japonés y alemán el 22 de diciembre de 2026 y no encontró ninguna reseña práctica de Nekoni aparte de las páginas del propio proyecto y las de PromptQuorum; la publicación Show HN es el anuncio del propio proyecto.',
         ],
       },
       vsAlternatives: {
@@ -688,6 +773,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Competidores y alternativas',
         columns: ['App', 'Plataformas', 'Precio / licencia', 'Diferencia clave'],
         rows: [
+          { 'App': '[LM Mini](/es/power-local-llm/lm-mini-review)', 'Plataformas': 'iPhone, iPad, Mac, Android', 'Precio / licencia': 'Gratis; Pro con compra in-app / núcleo MIT según su autor', 'Diferencia clave': 'App de chat que ejecuta modelos en el dispositivo o se conecta a tu propio servidor de LM Studio, Ollama o Jan' },
           { 'App': '[LocalGhost](/es/power-local-llm/localghost-review)', 'Plataformas': 'Servidor Linux, app de Android', 'Precio / licencia': 'Gratis / MIT', 'Diferencia clave': 'Servidor de IA personal que guarda fotos, notas y notas de voz, con una app de Android como único cliente' },
           { 'App': '[Odysseus](/es/power-local-llm/odysseus-review)', 'Plataformas': 'Windows, macOS, Linux', 'Precio / licencia': 'Gratis / AGPL-3.0', 'Diferencia clave': 'Espacio de trabajo de IA autoalojado para chat, agentes, investigación y documentos, que se usa desde una app de escritorio o el navegador' },
           { 'App': '[Khoj](/es/power-local-llm/khoj-ai-second-brain-review)', 'Plataformas': 'Windows, macOS, Linux, web', 'Precio / licencia': 'Gratis / AGPL 3.0', 'Diferencia clave': 'Segundo cerebro que busca en tus notas y documentos y se sincroniza con herramientas como Obsidian' },
@@ -700,7 +786,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: '¿Funciona Nekoni en Windows o Android?', a: 'El README admite Windows para el agente solo mediante WSL2, y el sitio web indica la app de Android como «próximamente» sin fecha. La app de navegador es la alternativa a la app de iPhone.' },
           { q: '¿Qué modelo usa Nekoni?', a: 'El predeterminado es llama3.2, descargado mediante Ollama. Si cambias el ajuste OLLAMA_MODEL y ejecutas make pull, pasas a otro modelo de Ollama; PromptQuorum no probó otros modelos.' },
-          { q: '¿Necesita conexión a internet?', a: 'La inferencia y el almacenamiento son locales, pero el teléfono y el agente se encuentran a través del servidor de señalización público del proyecto, así que ambos necesitan acceso a internet cuando te conectas desde fuera de casa.' },
+          { q: '¿Necesita conexión a internet?', a: 'La inferencia y el almacenamiento son locales, pero el teléfono y el agente se encuentran a través del servidor de señalización público del proyecto, y los archivos fuente que PromptQuorum leyó citan además el servidor STUN público de Google, así que ambos necesitan acceso a internet cuando te conectas desde fuera de casa.' },
+          { q: '¿Qué idiomas admite Nekoni?', a: 'Meta, creadora del modelo predeterminado Llama 3.2, indica como idiomas con soporte oficial el inglés, alemán, francés, italiano, portugués, hindi, español y tailandés, y señala que el modelo se entrenó con más idiomas que estos ocho. Japonés, coreano, chino y árabe no figuran en esa lista, y PromptQuorum no probó ningún modelo. App Store indica que la interfaz de la app de iPhone está solo en inglés; con OLLAMA_MODEL se puede elegir otro modelo de Ollama.' },
+          { q: '¿Mi ordenador tiene que estar encendido para que funcione Nekoni?', a: 'Según el documento de arquitectura del proyecto, el agente se conecta hacia fuera con el servidor de señalización y el teléfono lo alcanza por esa conexión, así que el agente tiene que estar funcionando en tu ordenador cuando chateas. Los documentos de instalación y arquitectura que PromptQuorum leyó no describen ninguna opción alojada, y PromptQuorum no probó el comportamiento en suspensión.' },
           { q: '¿Cómo lo detengo o lo reinicio?', a: 'El README indica `cd ~/.nekoni && make down` para detener el agente y `cd ~/.nekoni && make up` para volver a iniciarlo.' },
         ],
       },
@@ -708,16 +796,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Nekoni es una forma sencilla y con licencia MIT de poner un agente local de Ollama, búsqueda en documentos y prompts programados detrás de una app de iPhone, con instalación de una línea y sin suscripción. En contra, es un proyecto joven que parece proceder de un solo desarrollador, su única versión etiquetada es de marzo de 2026, el cliente móvil existe solo para iPhone, y sus declaraciones de privacidad y seguridad se apoyan en documentos del propio proyecto y no se probaron aquí. Encaja con quienes ya ejecutan Docker y Ollama y quieren acceso remoto; quien necesite un producto auditado o listo para Android debería esperar o revisar antes el repositorio.',
+          'Nekoni es una forma sencilla y con licencia MIT de poner un agente local de Ollama, búsqueda en documentos y prompts programados detrás de una app de iPhone, con instalación de una línea y sin suscripción. En contra, es un proyecto joven que parece proceder de un solo desarrollador, su única versión etiquetada es de marzo de 2026, sus últimos commits (octubre de 2026) afectan al despliegue del servidor de señalización y a la fijación de una versión de Node.js, el cliente móvil existe solo para iPhone y con interfaz solo en inglés, y sus declaraciones de privacidad y seguridad se apoyan en documentos del propio proyecto y no se probaron aquí; además, la política de privacidad no menciona el servidor STUN de Google que citan los archivos fuente. Encaja con quienes ya ejecutan Docker y Ollama y quieren acceso remoto; quien necesite un producto auditado o listo para Android debería esperar o revisar antes el repositorio.',
       },
       sources: {
         id: 'sources',
         title: 'Fuentes',
         items: [
-          '[Nekoni en App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — descripción, versión, vendedor, requisitos y precio, consultados el 24 de octubre de 2026.',
-          '[Sitio web de Nekoni](https://nekoni.dev) — lista de funciones, comando de instalación y notas de plataforma, consultados el 24 de octubre de 2026.',
-          '[Nekoni en GitHub](https://github.com/nekonihq/nekoni) — README, script de instalación, documentos de configuración y seguridad, licencia e historial de commits, consultados el 24 de octubre de 2026.',
-          '[Política de privacidad de Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — recopilación de datos, servidor de señalización y uso de la cámara, actualizada por última vez el 21 de marzo de 2026.',
+          '[Nekoni en App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — descripción, versión, vendedor, requisitos, precio y etiqueta de privacidad, leídos el 22 de diciembre de 2026, más la búsqueda iTunes de Apple para las tiendas de EE. UU., Alemania, Japón, Corea y Brasil, leída el 22 de diciembre de 2026.',
+          '[Sitio web de Nekoni](https://nekoni.dev) — lista de funciones, comando de instalación y notas de plataforma, leídos el 22 de diciembre de 2026.',
+          '[Nekoni en GitHub](https://github.com/nekonihq/nekoni) — README, script de instalación, documentos de configuración, arquitectura y seguridad, SECURITY.md, licencia, commits, issues y versiones (API de GitHub), leídos el 22 de diciembre de 2026.',
+          '[Política de privacidad de Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — recopilación de datos, servidor de señalización y uso de la cámara, con fecha del 21 de marzo de 2026, leída el 22 de diciembre de 2026.',
+          'Configuración de WebRTC en el código fuente: [peer.py del agente](https://github.com/nekonihq/nekoni/blob/main/apps/agent/src/nekoni_agent/webrtc/peer.py), [useWebRTC.ts de la app de iPhone](https://github.com/nekonihq/nekoni/blob/main/apps/mobile/src/hooks/useWebRTC.ts) y [useWebRTC.ts de la app web](https://github.com/nekonihq/nekoni/blob/main/apps/web/src/hooks/useWebRTC.ts), leídos el 22 de diciembre de 2026.',
+          '[Publicación Show HN en Hacker News](https://news.ycombinator.com/item?id=47507998) y su [página espejo en hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) — el anuncio del propio proyecto, leídos el 22 de diciembre de 2026.',
+          '[Ficha del modelo Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) y la [página de llama3.2 en la biblioteca de Ollama](https://ollama.com/library/llama3.2) — idiomas admitidos y tamaño del modelo predeterminado, leídas el 22 de diciembre de 2026.',
         ],
       },
       relatedReading: {
@@ -727,6 +818,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Reseña de LocalGhost](/es/power-local-llm/localghost-review) — un servidor de IA personal en tu propio hardware con app de Android.',
           '[Reseña de Odysseus](/es/power-local-llm/odysseus-review) — un espacio de trabajo de IA autoalojado para chat, agentes y documentos.',
           '[Reseña de Khoj](/es/power-local-llm/khoj-ai-second-brain-review) — un segundo cerebro que busca en tus notas y documentos.',
+          '[Reseña de LM Mini](/es/power-local-llm/lm-mini-review) — una app de chat que ejecuta modelos en el dispositivo o se conecta a tu propio servidor de Ollama o LM Studio.',
+          '[Guía de IA local en iPhone](/es/power-local-llm/local-ai-on-iphone-guide) — qué se ejecuta en un iPhone y qué apps cubre la guía.',
           '[Directorio de software de LLM local](/es/directory) — el catálogo completo de herramientas de IA local.',
         ],
       },
@@ -736,26 +829,26 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/nekoni-review-hero-fr.webp',
-    title: 'Test de Nekoni : un agent IA auto-hébergé que vous pilotez depuis l’iPhone',
-    seoTitle: 'Test de Nekoni : agent IA auto-hébergé pour iPhone et web',
+    title: 'Avis sur Nekoni : un agent IA auto-hébergé que vous pilotez depuis l’iPhone',
+    seoTitle: 'Avis sur Nekoni : agent IA auto-hébergé pour iPhone et web',
     intro:
-      'Nekoni est un agent IA auto-hébergé sous licence MIT : vous le faites tourner avec Ollama sur votre propre Mac ou ordinateur Linux, puis vous discutez avec lui depuis une application iPhone ou un navigateur via une liaison WebRTC directe. Ce test s’appuie sur le site web, le dépôt GitHub et la fiche App Store du projet, consultés le 24 octobre 2026 ; PromptQuorum ne l’a pas testé en pratique.',
+      'Nekoni est un agent IA auto-hébergé sous licence MIT : vous le faites tourner avec Ollama sur votre propre Mac ou ordinateur Linux, puis vous discutez avec lui depuis une application iPhone ou un navigateur via une liaison WebRTC directe. Cet avis s’appuie sur le site web, le dépôt GitHub, la fiche App Store et la politique de confidentialité du projet, lus le 22 décembre 2026 ; le dernier commit du dépôt date du 24 octobre 2026. PromptQuorum ne l’a pas testé en pratique.',
     metaDescription:
-      'Test de Nekoni : agent IA auto-hébergé avec Ollama sur votre ordinateur, relié par WebRTC à une appli iPhone ou au navigateur. MIT, gratuit ; non testé.',
+      'Avis sur Nekoni : agent IA auto-hébergé avec Ollama sur votre ordinateur, relié par WebRTC à une appli iPhone ou au navigateur. MIT, gratuit ; non testé.',
     twitterDescription:
-      'Test de Nekoni : un agent IA auto-hébergé sur votre ordinateur, accessible depuis une appli iPhone ou un navigateur. Gratuit, MIT : ce que confirment les sources, et ce qu’elles ne confirment pas.',
+      'Avis sur Nekoni : un agent IA auto-hébergé sur votre ordinateur, accessible depuis une appli iPhone ou un navigateur. Gratuit, MIT : ce que confirment les sources, et ce qu’elles ne confirment pas.',
     audience:
       'Auto-hébergeurs, amateurs de homelab et utilisateurs d’Ollama qui veulent joindre un agent IA privé depuis un iPhone et doivent savoir ce que confirment les sources, ce que le projet affirme seulement et ce que l’installation exige.',
     readTime: '6 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'test de nekoni',
+    primaryTerm: 'avis sur nekoni',
     targetKeywords: [
-      'test nekoni',
+      'avis nekoni',
       'nekoni agent ia',
       'agent ia auto-hébergé iphone',
       'application iphone ollama',
@@ -766,19 +859,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (appli iPhone 2.0, dépôt mis à jour le 24 octobre 2026) est un agent IA auto-hébergé qui tourne sur un ordinateur que vous possédez et avec lequel vous discutez depuis un iPhone ou un navigateur.** Il est gratuit, sous licence MIT, s’installe avec une seule commande de terminal sous macOS ou Linux, et tout ce qui est indiqué ici provient de son site web, de son dépôt et de sa fiche App Store.',
+      '**Nekoni (appli iPhone 2.0 ; commit du 24 octobre 2026) est un agent IA auto-hébergé sur votre propre ordinateur, accessible depuis un iPhone ou un navigateur.** Gratuit, sous licence MIT ; PromptQuorum a lu ses sources le 22 décembre 2026 sans le tester.',
     quickAnswerTop: {
       fr: {
         question: 'Nekoni garde-t-il mes conversations sur mon propre matériel ?',
         answer:
-          'D’après le projet, oui : l’inférence s’exécute dans Ollama sur votre ordinateur, le téléphone et l’agent communiquent par un canal WebRTC direct, et le seul service public est un serveur de signalisation qui échange des données d’établissement de connexion. La politique de confidentialité indique que le développeur ne collecte ni messages, ni comptes, ni mesures d’audience, ni publicité ; ce sont des déclarations que PromptQuorum n’a pas vérifiées.',
+          'Selon le projet, oui : l’inférence s’exécute dans Ollama sur votre propre ordinateur, le téléphone et l’agent communiquent par un canal WebRTC direct, et le seul service public exploité par le projet est un serveur de signalisation qui échange des données d’établissement de la connexion (les fichiers source mentionnent aussi le serveur STUN public de Google). La politique de confidentialité indique que le développeur ne collecte ni messages, ni comptes, ni mesures d’audience, ni publicité ; ce sont des déclarations que PromptQuorum n’a pas vérifiées.',
         bullets: [
           'Discutez avec n’importe quel modèle exécuté via Ollama ; le modèle par défaut est llama3.2.',
           'Une base de connaissances répond aux questions sur les fichiers PDF, Office, HTML et images que vous téléversez.',
           'Les skills sont des modèles de prompts nommés qui peuvent s’exécuter selon un calendrier cron.',
           'Vous associez le téléphone une seule fois en scannant un code QR et en l’approuvant dans le tableau de bord.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -789,8 +882,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Premiers pas', anchor: 'getting-started' },
       { label: 'Fonctions confirmées par les sources', anchor: 'key-features' },
       { label: 'Flux de données et confidentialité', anchor: 'privacy' },
+      { label: 'Activité du projet', anchor: 'project-activity' },
       { label: 'À qui il s’adresse', anchor: 'who-should-use' },
-      { label: 'Ce que nous n’avons pas pu vérifier', anchor: 'who-should-not-use' },
+      { label: 'Ce que PromptQuorum n’a pas pu vérifier', anchor: 'who-should-not-use' },
       { label: 'Concurrents et alternatives', anchor: 'vs-alternatives' },
       { label: 'Questions fréquentes', anchor: 'faq' },
       { label: 'Verdict', anchor: 'verdict' },
@@ -807,14 +901,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Vous lancez une commande d’installation chez vous, scannez un code QR avec le téléphone, puis discutez de n’importe où avec un modèle local, posez des questions sur vos documents et planifiez des prompts récurrents.' },
         ],
         items: [
-          'Maintenance : le dépôt a reçu des commits jusqu’au 24 octobre 2026, mais sa seule version étiquetée est la v0.1.0 du 27 mars 2026 et l’appli iPhone 2.0 date du 6 avril 2026 ; aucun avertissement de projet abandonné ne s’applique donc.',
+          'Maintenance : le dernier commit du dépôt date du 24 octobre 2026, soit 59 jours avant la lecture de PromptQuorum le 22 décembre 2026 ; aucun avertissement de projet délaissé ne s’applique. La seule version étiquetée est la v0.1.0 du 27 mars 2026 et l’appli iPhone 2.0 date du 6 avril 2026.',
           'Installation : une commande sous macOS ou Linux (Windows via WSL2) qui met en place Docker, Ollama et un modèle d’environ 4 Go.',
           'Clients : une appli iPhone sur l’App Store et une appli de navigateur ; Android est annoncé comme « bientôt disponible ».',
           'Coût : gratuit, code sous licence MIT.',
           'Éditeur : non nommé sur le site ; le vendeur de l’App Store et l’auteur des commits sont une seule et même personne.',
         ],
         callouts: [
-          { type: 'note', text: 'Ce test s’appuie sur le site web, le dépôt et la fiche App Store, consultés le 24 octobre 2026. PromptQuorum n’a ni installé ni mesuré Nekoni : la vitesse, la qualité des réponses et la fiabilité de la connexion ne sont donc pas évaluées.' },
+          { type: 'note', text: 'Cet avis s’appuie sur le site web, le dépôt, la fiche App Store et la politique de confidentialité, lus le 22 décembre 2026. PromptQuorum n’a ni installé ni mesuré Nekoni : la vitesse, la qualité des réponses et la fiabilité de la connexion ne sont pas évaluées.' },
         ],
       },
       overview: {
@@ -823,6 +917,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Nekoni est un agent IA auto-hébergé composé d’un agent Python, d’un tableau de bord web et d’un serveur de signalisation, avec une appli iPhone en React Native et une appli de navigateur comme clients.** L’agent utilise Ollama pour l’inférence, ChromaDB pour la recherche dans vos documents et SQLite pour ses données ; le dépôt se décrit comme un monorepo de cinq applications.',
           'Le site web ne nomme aucun éditeur. L’App Store indique Denys Malykhin comme vendeur, le même nom figure comme auteur des commits du dépôt, et son [profil GitHub](https://github.com/malykhin) renvoie vers nekoni.dev. La même organisation GitHub publie aussi un projet distinct nommé murmur, un shell Bluetooth pour Raspberry Pi, qui est un autre produit que l’appli de musique IA [Murmur](/fr/power-local-llm/murmur-review) testée sur PromptQuorum.',
+          'Une publication Show HN sous le nom d’utilisateur denysm a annoncé le projet. Le [miroir hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) la date du 24 mars 2026, et la [page Hacker News](https://news.ycombinator.com/item?id=47507998) affichait 1 point et aucun commentaire lorsque PromptQuorum l’a lue le 22 décembre 2026.',
         ],
       },
       getIt: {
@@ -837,10 +932,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Navigateur', 'Comment l’obtenir': '[app.nekoni.dev](https://app.nekoni.dev), une appli web qui s’associe au même agent' },
           { 'Option': 'Android', 'Comment l’obtenir': 'Indiqué « coming soon » sur le site web ; aucune fiche de boutique trouvée' },
           { 'Option': 'Site web', 'Comment l’obtenir': '[nekoni.dev](https://nekoni.dev)' },
-          { 'Option': 'Politique de confidentialité', 'Comment l’obtenir': '[PRIVACY.md dans le dépôt](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), dernière mise à jour le 21 mars 2026 ; le site web n’a pas de page de confidentialité distincte' },
+          { 'Option': 'Politique de confidentialité', 'Comment l’obtenir': '[PRIVACY.md dans le dépôt](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), datée du 21 mars 2026 ; le site web n’a pas de page de confidentialité distincte' },
           { 'Option': 'Code source', 'Comment l’obtenir': '[github.com/nekonihq/nekoni](https://github.com/nekonihq/nekoni), licence MIT' },
         ],
-        note: 'Un terminal et des droits d’administrateur sont nécessaires : l’installateur ajoute Docker, uv et Ollama s’ils manquent. L’appli iPhone s’installe comme n’importe quelle appli de l’App Store, mais ne sert à rien sans l’agent qui tourne chez vous. Version testée : appli iPhone 2.0 (publiée le 6 avril 2026, 47,9 Mo, iOS 15.1 ou ultérieur) ; le dépôt n’a qu’une version étiquetée, v0.1.0, sans binaire à télécharger.',
+        note: 'Un terminal et des droits d’administrateur sont nécessaires : l’installateur ajoute Docker, uv et Ollama s’ils manquent. L’appli iPhone s’installe comme n’importe quelle appli de l’App Store, mais ne sert à rien sans l’agent en marche à la maison. Version examinée : appli iPhone 2.0 (date de sortie sur l’App Store américain : 6 avril 2026, 47,9 Mo, iOS 15.1 ou ultérieur, interface en anglais uniquement) ; le dépôt a une seule version étiquetée, v0.1.0, sans binaire à télécharger.',
       },
       requirements: {
         id: 'requirements',
@@ -849,11 +944,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: ['**L’agent exige macOS ou Linux (Windows via WSL2), Docker et environ 4 Go d’espace disque libre pour le modèle par défaut.**'],
         columns: ['Élément', 'Ce que disent les sources'],
         rows: [
-          { 'Élément': 'Système d’exploitation', 'Ce que disent les sources': 'macOS ou Linux pour l’agent ; Windows via WSL2 selon le README. L’indication Windows de l’installateur renvoie à un script install.ps1 qui a renvoyé une erreur 404 sur [nekoni.dev](https://nekoni.dev) le 24 octobre 2026' },
+          { 'Élément': 'Système d’exploitation', 'Ce que disent les sources': 'macOS ou Linux pour l’agent ; Windows via WSL2 selon le README. L’indication Windows de l’installateur renvoie à un script install.ps1 qui a renvoyé une erreur 404 sur [nekoni.dev](https://nekoni.dev) le 22 décembre 2026' },
           { 'Élément': 'Logiciels', 'Ce que disent les sources': 'Docker (installé par le script via Homebrew sous macOS ou via [get.docker.com](https://get.docker.com) sous Linux), uv et Ollama ; sous macOS, le script s’arrête si Homebrew est absent' },
-          { 'Élément': 'Modèle', 'Ce que disent les sources': 'llama3.2 par défaut, environ 4 Go de disque ; modifiable via le paramètre OLLAMA_MODEL' },
-          { 'Élément': 'iPhone', 'Ce que disent les sources': 'iOS 15.1 ou ultérieur selon l’App Store ; l’appareil photo scanne le code QR d’association' },
-          { 'Élément': 'Réseau', 'Ce que disent les sources': 'L’association se fait une fois sur le réseau local ; ensuite, téléphone et agent se retrouvent via le serveur de signalisation public du projet' },
+          { 'Élément': 'Modèle', 'Ce que disent les sources': 'llama3.2 par défaut (la bibliothèque Ollama indique 2,0 Go pour la variante 3B par défaut), et le README prévoit environ 4 Go de disque ; modifiable avec le paramètre OLLAMA_MODEL' },
+          { 'Élément': 'iPhone', 'Ce que disent les sources': 'iOS 15.1 ou ultérieur selon l’App Store ; la fiche propose l’interface en anglais uniquement ; l’appareil photo scanne le QR code d’appairage' },
+          { 'Élément': 'Réseau', 'Ce que disent les sources': 'L’appairage se fait une fois sur le réseau local ; ensuite téléphone et agent se trouvent via le serveur de signalisation public du projet, et les fichiers source mentionnent le serveur STUN public de Google (voir Flux de données et confidentialité)' },
+          { 'Élément': 'Disponibilité', 'Ce que disent les sources': 'Selon le document d’architecture, l’agent se connecte vers l’extérieur au serveur de signalisation et le téléphone l’atteint ainsi ; l’agent doit donc tourner sur votre ordinateur (README : make up et make down)' },
         ],
         note: 'La documentation n’indique aucune exigence de RAM, de GPU ou de CPU ; la taille de modèle que votre ordinateur peut exécuter dépend du modèle Ollama choisi et n’est pas précisée.',
       },
@@ -885,11 +981,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Flux de données et confidentialité',
         content: [
-          '**La politique de confidentialité, mise à jour pour la dernière fois le 21 mars 2026, indique que l’appli et le développeur ne collectent ni messages, ni nom, ni e-mail, ni position, ni mesures d’audience, ni données publicitaires.** L’historique de chat est stocké sur l’iPhone, la clé d’identité Ed25519 se trouve dans le trousseau iOS, et les documents et journaux restent sur la machine qui exécute l’agent.',
+          '**La politique de confidentialité, datée du 21 mars 2026, indique que l’appli et le développeur ne collectent ni messages, ni nom, ni e-mail, ni position, ni mesures d’audience, ni données publicitaires.** La fiche App Store affiche l’étiquette de confidentialité « Data Not Collected » et précise qu’Apple n’a pas vérifié les réponses du développeur. L’historique de discussion est stocké sur l’iPhone, la clé d’identité Ed25519 se trouve dans le trousseau iOS, et les documents et journaux restent sur la machine qui exécute l’agent.',
           'Le projet décrit un seul composant public : un serveur de signalisation qu’il exploite. Selon la politique, il n’échange que les données d’établissement WebRTC (SDP et ICE) et ne journalise ni ne conserve de données au-delà de la session active ; une fois connectés, les messages circulent par un canal chiffré entre le téléphone et l’agent. La documentation de sécurité ajoute que chaque message de signalisation est signé et qu’une authentification mutuelle en quatre étapes a lieu avant que l’agent n’accepte un message. L’appareil photo ne sert qu’à scanner le code QR d’association.',
+          'Deux points vont au-delà du texte de la politique. Le fichier de politique de sécurité du projet indique que le trafic de discussion est chiffré de bout en bout sur le canal de données WebRTC avec DTLS. Et dans les trois fichiers source lus par PromptQuorum (le peer.py de l’agent et les useWebRTC.ts des applis iPhone et web), la configuration WebRTC mentionne le serveur STUN public de Google stun.l.google.com:19302 et aucun serveur de relais (TURN) ; en WebRTC, un serveur STUN sert typiquement à connaître l’adresse réseau publique d’un appareil. La politique de confidentialité ne nomme que signal.nekoni.dev.',
         ],
         callouts: [
           { type: 'note', text: 'Ce sont des déclarations du projet lui-même, pas des résultats d’audit, et PromptQuorum n’a pas inspecté le trafic réseau. La politique parle de l’appli mobile et ne mentionne pas l’appli de navigateur hébergée.' },
+        ],
+      },
+      projectActivity: {
+        id: 'project-activity',
+        title: 'Activité du projet',
+        content: ['**Le dernier commit du dépôt date du 24 octobre 2026, soit 59 jours avant la lecture de PromptQuorum le 22 décembre 2026 ; PromptQuorum affiche un avertissement de projet délaissé lorsque la dernière mise à jour remonte à plus de 90 jours.**'],
+        items: [
+          '**Dépôt.** Créé le 21 mars 2026, un contributeur et une seule version étiquetée, la v0.1.0 du 27 mars 2026, sans fichier à télécharger (GitHub, lu le 22 décembre 2026).',
+          '**Derniers commits.** Les commits des 23 et 24 octobre 2026 modifient les scripts de déploiement du serveur de signalisation et épinglent une version corrigée de Node.js dans deux Dockerfile et dans package.json ; le message du commit cite CVE-2026-111497. Les derniers commits qui ajoutent des fonctions ou modifient la documentation datent des 20 et 21 avril 2026 (analyse de documents avec Docling).',
+          '**Appli iPhone.** L’App Store indique la version 2.0, avec une date de sortie du 6 avril 2026 sur la boutique américaine et du 27 juillet 2026 sur la boutique allemande (recherche iTunes d’Apple, lue le 22 décembre 2026).',
+          '**Issues.** Les 13 issues ouvertes ont toutes été créées le 25 mars 2026 par le compte qui a fait les commits du dépôt, sous forme de liste de petites tâches comme de nouveaux outils et de la documentation ; aucune ne vient d’un autre utilisateur.',
+          '**Communauté.** Le dépôt affiche ' + st.fr('nekoni') + ' étoiles GitHub, et la publication Show HN du 24 mars 2026 avait 1 point et aucun commentaire lors de la lecture par PromptQuorum.',
         ],
       },
       whoShouldUse: {
@@ -903,13 +1012,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'Ce que nous n’avons pas pu vérifier',
+        title: 'Ce que PromptQuorum n’a pas pu vérifier',
         items: [
           '**Vitesse et qualité.** PromptQuorum n’a pas exécuté l’agent : la qualité des réponses, le temps de réponse et la charge sur votre ordinateur ne sont pas évalués, et la documentation ne donne aucun matériel minimal.',
-          '**Fiabilité de la connexion.** Le projet indique que téléphone et agent se connectent directement ; le fonctionnement depuis d’autres réseaux n’a pas été testé.',
+          '**Fiabilité de la connexion.** Le projet indique que téléphone et agent se connectent directement ; PromptQuorum n’a trouvé aucun serveur de relais (TURN) dans les trois fichiers source lus et n’a pas testé si les connexions fonctionnent depuis d’autres réseaux ou des réseaux restrictifs.',
           '**Sécurité.** La conception de l’authentification est documentée, mais aucun audit indépendant n’est mentionné dans le dépôt ni sur le site web, et PromptQuorum n’a pas relu le code.',
           '**Maturité du projet.** Le dépôt a été créé en mars 2026, n’affiche qu’une version étiquetée et ne liste qu’un contributeur ; la maintenance à long terme est donc inconnue.',
-          '**Notes.** La fiche App Store n’affichait aucune note d’utilisateur le 24 octobre 2026.',
+          '**Notes.** La fiche de l’App Store américain n’affichait aucune note d’utilisateur le 22 décembre 2026.',
+          '**Couverture indépendante.** PromptQuorum a cherché en anglais, coréen, japonais et allemand le 22 décembre 2026 et n’a trouvé aucun avis pratique sur Nekoni en dehors des pages du projet et de celles de PromptQuorum ; la publication Show HN est l’annonce du projet lui-même.',
         ],
       },
       vsAlternatives: {
@@ -918,6 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concurrents et alternatives',
         columns: ['Application', 'Plateformes', 'Prix / licence', 'Différence clé'],
         rows: [
+          { 'Application': '[LM Mini](/fr/power-local-llm/lm-mini-review)', 'Plateformes': 'iPhone, iPad, Mac, Android', 'Prix / licence': 'Gratuit ; Pro en achat intégré / noyau MIT selon l’éditeur', 'Différence clé': 'Appli de chat qui exécute des modèles sur l’appareil ou se connecte à votre propre serveur LM Studio, Ollama ou Jan' },
           { 'Application': '[LocalGhost](/fr/power-local-llm/localghost-review)', 'Plateformes': 'Serveur Linux, appli Android', 'Prix / licence': 'Gratuit / MIT', 'Différence clé': 'Serveur d’IA personnel qui conserve photos, notes et mémos vocaux, avec une appli Android comme seul client' },
           { 'Application': '[Odysseus](/fr/power-local-llm/odysseus-review)', 'Plateformes': 'Windows, macOS, Linux', 'Prix / licence': 'Gratuit / AGPL-3.0', 'Différence clé': 'Espace de travail IA auto-hébergé pour le chat, les agents, la recherche et les documents, utilisable depuis une appli de bureau ou le navigateur' },
           { 'Application': '[Khoj](/fr/power-local-llm/khoj-ai-second-brain-review)', 'Plateformes': 'Windows, macOS, Linux, web', 'Prix / licence': 'Gratuit / AGPL 3.0', 'Différence clé': 'Second cerveau qui cherche dans vos notes et documents et se synchronise avec des outils comme Obsidian' },
@@ -930,7 +1041,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Nekoni fonctionne-t-il sous Windows ou Android ?', a: 'Le README ne prend en charge Windows pour l’agent que via WSL2, et le site web annonce l’appli Android comme « coming soon » sans date. L’appli de navigateur est l’alternative à l’appli iPhone.' },
           { q: 'Quel modèle Nekoni utilise-t-il ?', a: 'Le modèle par défaut est llama3.2, récupéré via Ollama. Modifier le paramètre OLLAMA_MODEL puis exécuter make pull permet de passer à un autre modèle Ollama ; PromptQuorum n’a pas testé d’autres modèles.' },
-          { q: 'Faut-il une connexion internet ?', a: 'L’inférence et le stockage sont locaux, mais téléphone et agent se retrouvent via le serveur de signalisation public du projet : les deux ont donc besoin d’un accès internet lorsque vous vous connectez depuis l’extérieur de chez vous.' },
+          { q: 'Faut-il une connexion internet ?', a: 'L’inférence et le stockage sont locaux, mais téléphone et agent se trouvent via le serveur de signalisation public du projet, et les fichiers source lus par PromptQuorum mentionnent en plus le serveur STUN public de Google ; les deux ont donc besoin d’un accès internet lorsque vous vous connectez depuis l’extérieur de chez vous.' },
+          { q: 'Quelles langues Nekoni prend-il en charge ?', a: 'Meta, qui a créé le modèle par défaut Llama 3.2, indique comme langues officiellement prises en charge l’anglais, l’allemand, le français, l’italien, le portugais, l’hindi, l’espagnol et le thaï, et précise que le modèle a été entraîné sur davantage de langues que ces huit. Le japonais, le coréen, le chinois et l’arabe ne figurent pas dans cette liste, et PromptQuorum n’a testé aucun modèle. L’App Store indique l’interface de l’appli iPhone en anglais uniquement ; OLLAMA_MODEL permet de choisir un autre modèle Ollama.' },
+          { q: 'Mon ordinateur doit-il rester allumé pour Nekoni ?', a: 'Selon le document d’architecture du projet, l’agent se connecte vers l’extérieur au serveur de signalisation et le téléphone l’atteint par cette connexion ; l’agent doit donc tourner sur votre ordinateur pendant que vous discutez. Les documents d’installation et d’architecture lus par PromptQuorum ne décrivent aucune option hébergée, et PromptQuorum n’a pas testé le comportement en veille.' },
           { q: 'Comment l’arrêter ou le redémarrer ?', a: 'Le README donne `cd ~/.nekoni && make down` pour arrêter l’agent et `cd ~/.nekoni && make up` pour le relancer.' },
         ],
       },
@@ -938,25 +1051,30 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Nekoni est une façon simple, sous licence MIT, de placer un agent Ollama local, la recherche dans les documents et des prompts planifiés derrière une appli iPhone, avec une installation d’une ligne et sans abonnement. En contrepartie, c’est un projet jeune qui semble venir d’un seul développeur, sa seule version étiquetée date de mars 2026, le client mobile n’existe que pour l’iPhone, et ses déclarations sur la confidentialité et la sécurité reposent sur les documents du projet et n’ont pas été testées ici. Il convient à ceux qui font déjà tourner Docker et Ollama et veulent un accès à distance ; qui a besoin d’un produit audité ou prêt pour Android devrait attendre ou consulter d’abord le dépôt.',
+          'Nekoni est une façon simple, sous licence MIT, de placer un agent Ollama local, la recherche dans les documents et des prompts planifiés derrière une appli iPhone, avec une installation en une ligne et sans abonnement. En face, c’est un projet jeune qui semble venir d’un seul développeur, sa seule version étiquetée date de mars 2026, ses derniers commits (octobre 2026) concernent le déploiement du serveur de signalisation et l’épinglage d’une version de Node.js, le client mobile n’existe que pour iPhone avec une interface en anglais, et ses déclarations de confidentialité et de sécurité reposent sur les documents du projet et n’ont pas été testées ici ; la politique de confidentialité ne mentionne en outre pas le serveur STUN de Google que citent les fichiers source. Il convient à ceux qui font déjà tourner Docker et Ollama et veulent un accès à distance ; qui a besoin d’un produit audité ou compatible Android devrait attendre ou examiner d’abord le dépôt.',
       },
       sources: {
         id: 'sources',
         title: 'Sources',
         items: [
-          '[Nekoni sur l’App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — description, version, vendeur, prérequis et prix, consultés le 24 octobre 2026.',
-          '[Site web de Nekoni](https://nekoni.dev) — liste des fonctions, commande d’installation et notes de plateforme, consultés le 24 octobre 2026.',
-          '[Nekoni sur GitHub](https://github.com/nekonihq/nekoni) — README, script d’installation, documents de configuration et de sécurité, licence et historique des commits, consultés le 24 octobre 2026.',
-          '[Politique de confidentialité de Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — collecte de données, serveur de signalisation et usage de l’appareil photo, dernière mise à jour le 21 mars 2026.',
+          '[Nekoni sur l’App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — description, version, éditeur, prérequis, prix et étiquette de confidentialité, lus le 22 décembre 2026, ainsi que la recherche iTunes d’Apple pour les boutiques des États-Unis, d’Allemagne, du Japon, de Corée et du Brésil, lue le 22 décembre 2026.',
+          '[Site web de Nekoni](https://nekoni.dev) — liste des fonctions, commande d’installation et notes de plateforme, lus le 22 décembre 2026.',
+          '[Nekoni sur GitHub](https://github.com/nekonihq/nekoni) — README, script d’installation, documents de configuration, d’architecture et de sécurité, SECURITY.md, licence, commits, issues et versions (API GitHub), lus le 22 décembre 2026.',
+          '[Politique de confidentialité de Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — collecte de données, serveur de signalisation et usage de l’appareil photo, datée du 21 mars 2026, lue le 22 décembre 2026.',
+          'Configuration WebRTC dans le code source : [peer.py de l’agent](https://github.com/nekonihq/nekoni/blob/main/apps/agent/src/nekoni_agent/webrtc/peer.py), [useWebRTC.ts de l’appli iPhone](https://github.com/nekonihq/nekoni/blob/main/apps/mobile/src/hooks/useWebRTC.ts) et [useWebRTC.ts de l’appli web](https://github.com/nekonihq/nekoni/blob/main/apps/web/src/hooks/useWebRTC.ts), lus le 22 décembre 2026.',
+          '[Publication Show HN sur Hacker News](https://news.ycombinator.com/item?id=47507998) et son [miroir sur hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) — l’annonce du projet lui-même, lus le 22 décembre 2026.',
+          '[Fiche du modèle Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) et la [page llama3.2 de la bibliothèque Ollama](https://ollama.com/library/llama3.2) — langues prises en charge et taille du modèle par défaut, lues le 22 décembre 2026.',
         ],
       },
       relatedReading: {
         id: 'related-reading',
         title: 'Lectures associées',
         items: [
-          '[Test de LocalGhost](/fr/power-local-llm/localghost-review) — un serveur d’IA personnel sur votre propre matériel avec une appli Android.',
-          '[Test d’Odysseus](/fr/power-local-llm/odysseus-review) — un espace de travail IA auto-hébergé pour le chat, les agents et les documents.',
-          '[Test de Khoj](/fr/power-local-llm/khoj-ai-second-brain-review) — un second cerveau qui cherche dans vos notes et documents.',
+          '[Avis sur LocalGhost](/fr/power-local-llm/localghost-review) — un serveur d’IA personnel sur votre propre matériel avec une appli Android.',
+          '[Avis sur Odysseus](/fr/power-local-llm/odysseus-review) — un espace de travail IA auto-hébergé pour le chat, les agents et les documents.',
+          '[Avis sur Khoj](/fr/power-local-llm/khoj-ai-second-brain-review) — un second cerveau qui cherche dans vos notes et documents.',
+          '[Avis sur LM Mini](/fr/power-local-llm/lm-mini-review) — une appli de chat qui exécute des modèles sur l’appareil ou se connecte à votre propre serveur Ollama ou LM Studio.',
+          '[Guide de l’IA locale sur iPhone](/fr/power-local-llm/local-ai-on-iphone-guide) — ce qui tourne sur un iPhone et les applis couvertes par le guide.',
           '[Annuaire des logiciels LLM locaux](/fr/directory) — le catalogue complet des outils d’IA locale.',
         ],
       },
@@ -966,14 +1084,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/nekoni-review-hero-ja.webp',
     title: 'Nekoniレビュー：iPhoneから使えるセルフホスト型AIエージェント',
     seoTitle: 'Nekoniレビュー：iPhoneから使うセルフホストAI',
     intro:
-      'Nekoniは、MITライセンスで公開されているセルフホスト型のAIエージェントです。自分のMacまたはLinuxパソコンでOllamaと一緒に動かし、iPhoneアプリやブラウザからWebRTCの直接接続でチャットします。本レビューはプロジェクトのWebサイト、GitHubリポジトリ、App Storeの掲載情報（2026年10月24日確認）に基づいており、PromptQuorumは実機での検証を行っていません。',
+      'Nekoniは、MITライセンスのセルフホスト型AIエージェントです。自分のMacまたはLinuxパソコンでOllamaとともに動かし、iPhoneアプリやブラウザからWebRTCの直接接続でチャットします。このレビューは、プロジェクトのWebサイト、GitHubリポジトリ、App Storeの掲載情報、プライバシーポリシーを2026年12月22日に読み取った内容に基づいています。リポジトリの最新コミットは2026年10月24日付です。PromptQuorumは実機で試していません。',
     metaDescription:
       'Nekoniレビュー：自分のパソコンでOllamaを動かし、iPhoneアプリやブラウザとWebRTCで直接つなぐセルフホスト型AIエージェント。MIT・無料。未検証。',
     twitterDescription:
@@ -996,19 +1114,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni（iPhoneアプリ2.0、リポジトリは2026年10月24日に更新）は、自分のパソコンで動かし、iPhoneやブラウザからチャットするセルフホスト型のAIエージェントです。** 無料でMITライセンスのもと、macOSまたはLinuxでターミナルのコマンド1つでインストールでき、ここに書いた内容はすべてWebサイト、リポジトリ、App Storeの掲載情報に基づきます。',
+      '**Nekoni（iPhoneアプリ2.0、リポジトリのコミットは2026年10月24日）は、自分が所有するパソコンで動かし、iPhoneやブラウザからチャットするセルフホスト型AIエージェントです。** 無料でMITライセンスです。PromptQuorumは2026年12月22日に情報源を読み取りましたが、試用はしていません。',
     quickAnswerTop: {
       ja: {
         question: 'Nekoniでは会話が自分のハードウェアの外に出ませんか？',
         answer:
-          'プロジェクトの説明では、推論は自分のパソコン上のOllamaで実行され、スマートフォンとエージェントはWebRTCの直接チャネルで通信し、公開されているのは接続設定用のデータを交換するシグナリングサーバーだけです。プライバシーポリシーには、開発者はメッセージ、アカウント、解析、広告のデータを収集しないとありますが、これは自己申告であり、PromptQuorumは検証していません。',
+          'プロジェクトの説明では、はい。推論は自分のパソコン上のOllamaで実行され、スマートフォンとエージェントはWebRTCの直接チャネルで通信し、プロジェクト自身が運用する公開サービスは接続設定用のデータを交換するシグナリングサーバーだけです（ソースファイルにはGoogleの公開STUNサーバーも記載されています）。プライバシーポリシーには、開発者はメッセージ、アカウント、解析、広告のデータを収集しないとありますが、これは自己申告であり、PromptQuorumは検証していません。',
         bullets: [
           'Ollamaで動かす任意のモデルとチャットできます。既定はllama3.2です。',
           'ナレッジベースが、アップロードしたPDF、Office、HTML、画像ファイルについての質問に答えます。',
           'スキルは名前付きのプロンプトテンプレートで、cronスケジュールで実行できます。',
           'スマートフォンはQRコードのスキャンとダッシュボードでの承認で一度だけペアリングします。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1019,8 +1137,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '始め方', anchor: 'getting-started' },
       { label: '情報源で確認できた機能', anchor: 'key-features' },
       { label: 'データの流れとプライバシー', anchor: 'privacy' },
+      { label: 'プロジェクトの活動状況', anchor: 'project-activity' },
       { label: '向いている人', anchor: 'who-should-use' },
-      { label: '確認できなかった点', anchor: 'who-should-not-use' },
+      { label: 'PromptQuorumが確認できなかった点', anchor: 'who-should-not-use' },
       { label: '競合と代替ツール', anchor: 'vs-alternatives' },
       { label: 'よくある質問', anchor: 'faq' },
       { label: '総評', anchor: 'verdict' },
@@ -1037,14 +1156,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '自宅でインストールコマンドを1回実行し、スマートフォンでQRコードを読み取れば、あとはどこからでもローカルモデルとチャットし、文書について質問し、定期実行のプロンプトを設定できます。' },
         ],
         items: [
-          'メンテナンス：リポジトリには2026年10月24日までコミットがありますが、タグ付きリリースはv0.1.0（2026年3月27日）のみで、iPhoneアプリ2.0は2026年4月6日のため、開発停止の警告は付けていません。',
+          'メンテナンス：リポジトリの最新コミットは2026年10月24日付で、PromptQuorumが2026年12月22日に読み取る59日前です。そのため更新停止の警告は表示しません。タグ付きリリースはv0.1.0（2026年3月27日）のみで、iPhoneアプリ2.0は2026年4月6日付です。',
           'インストール：macOSまたはLinux（WindowsはWSL2経由）で、Docker、Ollama、約4GBのモデルをまとめて用意するコマンド1つです。',
           'クライアント：App StoreのiPhoneアプリとブラウザアプリ。Androidは「coming soon」と記載されています。',
           '費用：無料で、コードはMITライセンスです。',
           '開発元：Webサイトには記載がなく、App Storeの販売元とコミットの作者は同一の個人です。',
         ],
         callouts: [
-          { type: 'note', text: '本レビューはWebサイト、リポジトリ、App Storeの掲載情報（2026年10月24日確認）に基づきます。PromptQuorumはNekoniをインストールも計測もしていないため、速度、回答品質、接続の安定性は評価していません。' },
+          { type: 'note', text: 'このレビューは、Webサイト、リポジトリ、App Storeの掲載情報、プライバシーポリシーを2026年12月22日に読み取った内容に基づいています。PromptQuorumはNekoniをインストールも計測もしていないため、速度、回答品質、接続の安定性は評価していません。' },
         ],
       },
       overview: {
@@ -1053,6 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Nekoniは、Python製のエージェント、Webダッシュボード、シグナリングサーバーで構成されるセルフホスト型AIエージェントで、React NativeのiPhoneアプリとブラウザアプリがクライアントです。** エージェントは推論にOllama、文書検索にChromaDB、データ保存にSQLiteを使い、リポジトリ自身は5つのアプリからなるモノレポと説明しています。',
           'Webサイトには開発元の記載がありません。App Storeの販売元はDenys Malykhin氏で、リポジトリのコミット作者も同じ名前であり、本人の[GitHubプロフィール](https://github.com/malykhin)はnekoni.devを指しています。同じGitHub組織はmurmurという別プロジェクト（Raspberry Pi向けのBluetoothシェル）も公開していますが、これはPromptQuorumでレビューしているAI音楽アプリ[Murmur](/ja/power-local-llm/murmur-review)とは別の製品です。',
+          'ユーザー名denysmによるShow HNの投稿でプロジェクトが告知されました。[hnshowcase.comのミラー](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud)は投稿日を2026年3月24日としており、PromptQuorumが2026年12月22日に読み取った時点の[Hacker Newsのページ](https://news.ycombinator.com/item?id=47507998)は1ポイント、コメントなしでした。',
         ],
       },
       getIt: {
@@ -1067,10 +1187,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': 'ブラウザ', '入手方法': '[app.nekoni.dev](https://app.nekoni.dev)、同じエージェントとペアリングするWebアプリ' },
           { '項目': 'Android', '入手方法': 'Webサイトに「coming soon」とあり、ストアの掲載は見つかりませんでした' },
           { '項目': 'ウェブサイト', '入手方法': '[nekoni.dev](https://nekoni.dev)' },
-          { '項目': 'プライバシーポリシー', '入手方法': '[リポジトリ内のPRIVACY.md](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md)（最終更新2026年3月21日）。Webサイトに独立したプライバシーページはありません' },
+          { '項目': 'プライバシーポリシー', '入手方法': '[リポジトリ内のPRIVACY.md](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md)（2026年3月21日付）。Webサイトに独立したプライバシーページはありません' },
           { '項目': 'ソースコード', '入手方法': '[github.com/nekonihq/nekoni](https://github.com/nekonihq/nekoni)、MITライセンス' },
         ],
-        note: 'ターミナルと管理者権限が必要です。インストーラーはDocker、uv、Ollamaが無ければ追加します。iPhoneアプリは通常のApp Storeアプリですが、自宅でエージェントが動いていないと役に立ちません。確認したバージョン：iPhoneアプリ2.0（2026年4月6日公開、47.9MB、iOS 15.1以降）。リポジトリのタグ付きリリースはv0.1.0のみで、ダウンロード用のバイナリはありません。',
+        note: 'ターミナルと管理者権限が必要です。インストーラーはDocker、uv、Ollamaがなければ追加します。iPhoneアプリは通常のApp Storeインストールですが、自宅でエージェントが動いていなければ役に立ちません。レビュー対象のバージョンはiPhoneアプリ2.0（米国App Storeの公開日2026年4月6日、47.9 MB、iOS 15.1以降、表示言語は英語のみ）です。リポジトリのタグ付きリリースはv0.1.0のみで、ダウンロードできるバイナリはありません。',
       },
       requirements: {
         id: 'requirements',
@@ -1079,11 +1199,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: ['**エージェントにはmacOSまたはLinux（WindowsはWSL2経由）、Docker、既定モデル用に約4GBの空きディスク容量が必要です。**'],
         columns: ['項目', '情報源の記載'],
         rows: [
-          { '項目': 'OS', '情報源の記載': 'エージェントはmacOSまたはLinux。WindowsはREADMEによるとWSL2経由。インストーラーのWindows向け案内が指すinstall.ps1は、2026年10月24日に[nekoni.dev](https://nekoni.dev)で404エラーを返しました' },
+          { '項目': 'OS', '情報源の記載': 'エージェントはmacOSまたはLinux、WindowsはREADMEによるとWSL2経由です。インストーラーのWindows向け案内が指すinstall.ps1スクリプトは、2026年12月22日に[nekoni.dev](https://nekoni.dev)で404エラーを返しました' },
           { '項目': 'ソフトウェア', '情報源の記載': 'Docker（スクリプトがmacOSではHomebrew、Linuxでは[get.docker.com](https://get.docker.com)経由で導入）、uv、Ollama。macOSでHomebrewが無いとスクリプトは停止します' },
-          { '項目': 'モデル', '情報源の記載': '既定はllama3.2、ディスク約4GB。OLLAMA_MODEL設定で変更可能' },
-          { '項目': 'iPhone', '情報源の記載': 'App StoreによるとiOS 15.1以降。カメラでペアリング用QRコードを読み取ります' },
-          { '項目': 'ネットワーク', '情報源の記載': 'ペアリングはローカルネットワークで一度だけ行い、以降はプロジェクトの公開シグナリングサーバー経由でスマートフォンとエージェントが互いを見つけます' },
+          { '項目': 'モデル', '情報源の記載': '既定はllama3.2（Ollamaライブラリは既定の3B版を2.0 GBと記載）で、READMEはディスク約4 GBを見込んでいます。OLLAMA_MODEL設定で変更できます' },
+          { '項目': 'iPhone', '情報源の記載': 'App StoreによるとiOS 15.1以降。日本のストアでも価格は無料、表示言語は英語のみです（AppleのiTunes検索、2026年12月22日に読み取り）。カメラでペアリング用QRコードを読み取ります' },
+          { '項目': 'ネットワーク', '情報源の記載': 'ペアリングはローカルネットワークで一度だけ行い、以降はプロジェクトの公開シグナリングサーバー経由でスマートフォンとエージェントが互いを見つけます。ソースファイルにはGoogleの公開STUNサーバーも記載されています（データの流れとプライバシーを参照）' },
+          { '項目': '稼働条件', '情報源の記載': 'アーキテクチャ文書によると、エージェントはシグナリングサーバーへ外向きに接続し、スマートフォンはその経路でエージェントに届きます。そのため、エージェントを自分のパソコンで動かし続ける必要があります（README：make upとmake down）' },
         ],
         note: 'ドキュメントにはRAM、GPU、CPUの要件がなく、パソコンでどの大きさのモデルが動くかは選んだOllamaモデル次第で、記載されていません。',
       },
@@ -1115,11 +1236,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'データの流れとプライバシー',
         content: [
-          '**最終更新が2026年3月21日のプライバシーポリシーによると、アプリと開発者はメッセージ、氏名、メールアドレス、位置情報、解析データ、広告データを収集しません。** チャット履歴はiPhone内に、Ed25519の識別キーはiOSのキーチェーンに保存され、文書とログはエージェントを動かすマシンに残ります。',
+          '**2026年3月21日付のプライバシーポリシーによると、アプリと開発者はメッセージ、氏名、メールアドレス、位置情報、解析データ、広告データを収集しません。** App Storeの掲載情報にはプライバシーラベル「Data Not Collected」が表示され、開発者の回答をAppleは検証していないと注記されています。チャット履歴はiPhone内に、Ed25519の識別キーはiOSのキーチェーンに保存され、文書とログはエージェントを動かすマシンに残ります。',
           'プロジェクトの説明では、公開されているコンポーネントはプロジェクトが運用するシグナリングサーバー1つです。ポリシーによれば、交換するのはWebRTCの接続設定データ（SDPとICE）のみで、アクティブなセッションを超えてデータを記録・保存しません。接続後のメッセージは、スマートフォンとエージェントの間の暗号化されたチャネルを通ります。セキュリティ文書には、すべてのシグナリングメッセージに署名があり、エージェントがメッセージを受け付ける前に4段階の相互認証が行われるとあります。カメラはペアリング用QRコードの読み取りにのみ使われます。',
+          'ポリシー本文を超える点が2つあります。プロジェクトのセキュリティポリシーのファイルには、チャット通信はWebRTCのデータチャネル上でDTLSにより端から端まで暗号化されるとあります。また、PromptQuorumが読み取った3つのソースファイル（エージェントのpeer.pyと、iPhoneアプリおよびWebアプリのuseWebRTC.ts）のWebRTC設定には、GoogleのSTUNサーバーstun.l.google.com:19302が記載され、中継（TURN）サーバーは見当たりませんでした。WebRTCでは、STUNサーバーは通常、端末の公開ネットワークアドレスを知るために使われます。プライバシーポリシーが名指ししているのはsignal.nekoni.devだけです。',
         ],
         callouts: [
           { type: 'note', text: 'これらはプロジェクト自身の申告であり、監査結果ではありません。PromptQuorumはネットワーク通信を調べていません。ポリシーはモバイルアプリについて述べており、ホスト型のブラウザアプリには触れていません。' },
+        ],
+      },
+      projectActivity: {
+        id: 'project-activity',
+        title: 'プロジェクトの活動状況',
+        content: ['**リポジトリの最新コミットは2026年10月24日付で、PromptQuorumが2026年12月22日に読み取る59日前です。PromptQuorumは、最終更新から90日を超えると更新停止の警告を表示します。**'],
+        items: [
+          '**リポジトリ。** 2026年3月21日に作成され、コントリビューターは1人、タグ付きリリースはv0.1.0（2026年3月27日）のみで、ダウンロードできるファイルはありません（GitHub、2026年12月22日に読み取り）。',
+          '**最新のコミット。** 2026年10月23日と24日のコミットは、シグナリングサーバーのデプロイ用スクリプトを変更し、2つのDockerfileとpackage.jsonで修正版のNode.jsバージョンを固定しています。コミットメッセージにはCVE-2026-111497とあります。機能追加やドキュメント変更を伴う最新のコミットは2026年4月20日と21日付です（Doclingによる文書解析）。',
+          '**iPhoneアプリ。** App Storeにはバージョン2.0があり、公開日は米国ストアで2026年4月6日、ドイツのストアで2026年7月27日です（AppleのiTunes検索、2026年12月22日に読み取り）。',
+          '**イシュー。** 公開中の13件のイシューはすべて、2026年3月25日にリポジトリのコミットを作成したアカウントが、新しいツールやドキュメントなどの小さなタスク一覧として立てたものです。他のユーザーによるものはありません。',
+          '**コミュニティ。** リポジトリのGitHubスターは' + st.ja('nekoni') + '件で、2026年3月24日のShow HN投稿はPromptQuorumが読み取った時点で1ポイント、コメントなしでした。',
         ],
       },
       whoShouldUse: {
@@ -1133,13 +1267,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: '確認できなかった点',
+        title: 'PromptQuorumが確認できなかった点',
         items: [
           '**速度と品質。** PromptQuorumはエージェントを実行していないため、回答品質、応答時間、パソコンへの負荷は評価しておらず、ドキュメントにも最小ハードウェアの記載はありません。',
-          '**接続の安定性。** プロジェクトはスマートフォンとエージェントが直接つながると説明していますが、別のネットワークからの接続は検証していません。',
+          '**接続の安定性。** プロジェクトは、スマートフォンとエージェントが直接接続すると説明しています。PromptQuorumは、読み取った3つのソースファイルに中継（TURN）サーバーを見つけられず、他のネットワークや制限のあるネットワークから接続できるかは試していません。',
           '**セキュリティ。** 認証の設計は文書化されていますが、独立した監査はリポジトリにもWebサイトにも記載がなく、PromptQuorumもコードをレビューしていません。',
           '**プロジェクトの成熟度。** リポジトリは2026年3月に作成され、タグ付きリリースは1つ、コントリビューターは1人のため、長期的な保守は不明です。',
-          '**評価。** 2026年10月24日時点で、App Storeの掲載にユーザー評価はありませんでした。',
+          '**評価。** 米国のApp Storeの掲載情報には、2026年12月22日時点でユーザー評価がありませんでした。',
+          '**第三者の報道。** PromptQuorumは2026年12月22日に英語、韓国語、日本語、ドイツ語で検索しましたが、プロジェクト自身のページとPromptQuorumのページ以外にNekoniの実機レビューは見つかりませんでした。Show HNの投稿はプロジェクト自身の告知です。',
         ],
       },
       vsAlternatives: {
@@ -1148,6 +1283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '競合と代替ツール',
         columns: ['アプリ', '対応プラットフォーム', '価格／ライセンス', '主な違い'],
         rows: [
+          { 'アプリ': '[LM Mini](/ja/power-local-llm/lm-mini-review)', '対応プラットフォーム': 'iPhone、iPad、Mac、Android', '価格／ライセンス': '無料、Proはアプリ内課金／開発者によるとコアはMIT', '主な違い': '端末上でモデルを動かす、または自分のLM Studio、Ollama、Janサーバーに接続するチャットアプリ' },
           { 'アプリ': '[LocalGhost](/ja/power-local-llm/localghost-review)', '対応プラットフォーム': 'Linuxサーバー、Androidアプリ', '価格／ライセンス': '無料／MIT', '主な違い': '写真・メモ・音声メモを保管するパーソナルAIサーバーで、クライアントはAndroidアプリのみ' },
           { 'アプリ': '[Odysseus](/ja/power-local-llm/odysseus-review)', '対応プラットフォーム': 'Windows、macOS、Linux', '価格／ライセンス': '無料／AGPL-3.0', '主な違い': 'チャット、エージェント、リサーチ、文書のためのセルフホスト型AIワークスペース。デスクトップアプリまたはブラウザで利用' },
           { 'アプリ': '[Khoj](/ja/power-local-llm/khoj-ai-second-brain-review)', '対応プラットフォーム': 'Windows、macOS、Linux、Web', '価格／ライセンス': '無料／AGPL 3.0', '主な違い': 'メモや文書を検索し、Obsidianなどと同期するセカンドブレイン' },
@@ -1160,7 +1296,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'NekoniはWindowsやAndroidで使えますか？', a: 'READMEがエージェントのWindows対応としているのはWSL2経由のみで、WebサイトはAndroidアプリを日付なしで「coming soon」としています。iPhoneアプリの代わりにはブラウザアプリを使えます。' },
           { q: 'Nekoniはどのモデルを使いますか？', a: '既定はOllama経由で取得するllama3.2です。OLLAMA_MODEL設定を変更してmake pullを実行すると別のOllamaモデルに切り替わります。PromptQuorumは他のモデルを試していません。' },
-          { q: 'インターネット接続は必要ですか？', a: '推論と保存はローカルですが、スマートフォンとエージェントはプロジェクトの公開シグナリングサーバー経由で互いを見つけるため、外出先から接続するときは双方にインターネット接続が必要です。' },
+          { q: 'インターネット接続は必要ですか？', a: '推論と保存はローカルですが、スマートフォンとエージェントはプロジェクトの公開シグナリングサーバー経由で互いを見つけ、PromptQuorumが読み取ったソースファイルにはGoogleの公開STUNサーバーも記載されています。そのため、自宅の外から接続する場合はどちらにもインターネット接続が必要です。' },
+          { q: 'Nekoniは日本語に対応していますか？', a: '既定モデルLlama 3.2を作ったMetaは、公式に対応する言語として英語、ドイツ語、フランス語、イタリア語、ポルトガル語、ヒンディー語、スペイン語、タイ語を挙げ、モデルはこの8言語より多くの言語で学習されたと説明しています。日本語、韓国語、中国語、アラビア語はこの一覧にありません。PromptQuorumはモデルを試していません。日本のApp Storeでは、iPhoneアプリの表示言語は英語のみで、価格は無料です。OLLAMA_MODELで別のOllamaモデルを指定することもできます。' },
+          { q: 'Nekoniを使うにはパソコンの電源を入れておく必要がありますか？', a: 'プロジェクトのアーキテクチャ文書によると、エージェントはシグナリングサーバーへ外向きに接続し、スマートフォンはその接続経由でエージェントに届きます。そのため、チャットするときはエージェントが自分のパソコンで動いている必要があります。PromptQuorumが読み取ったセットアップ文書とアーキテクチャ文書にホスト型の選択肢の記載はなく、スリープ時の挙動は試していません。' },
           { q: '停止や再起動はどうしますか？', a: 'READMEでは、`cd ~/.nekoni && make down`でエージェントを停止し、`cd ~/.nekoni && make up`で再び起動するとされています。' },
         ],
       },
@@ -1168,16 +1306,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '総評',
         content:
-          'Nekoniは、ローカルのOllamaエージェント、文書検索、定期実行プロンプトをiPhoneアプリの裏に置く、MITライセンスの軽量な方法で、1行でインストールでき、サブスクリプションもありません。一方で、1人の開発者によるとみられる若いプロジェクトで、タグ付きリリースは2026年3月のものだけ、モバイルクライアントはiPhoneのみ、プライバシーとセキュリティに関する記述はプロジェクト自身の文書に基づいており、今回は検証していません。すでにDockerとOllamaを動かしていてリモートアクセスが欲しいセルフホスト利用者に向いています。監査済み、またはAndroid対応の製品が必要な方は、待つか、先にリポジトリを確認してください。',
+          'Nekoniは、ローカルのOllamaエージェント、文書検索、スケジュール実行のプロンプトをiPhoneアプリの背後に置く、MITライセンスの手軽な方法で、1行でインストールでき、サブスクリプションもありません。一方で、1人の開発者によるとみられる若いプロジェクトで、タグ付きリリースは2026年3月のものだけです。最新のコミット（2026年10月）はシグナリングサーバーのデプロイとNode.jsバージョンの固定に関するもので、モバイルクライアントは表示言語が英語のみのiPhone向けしかありません。プライバシーとセキュリティの説明はプロジェクト自身の文書に基づき、ここでは試していません。しかもプライバシーポリシーには、ソースファイルにあるGoogleのSTUNサーバーへの言及がありません。すでにDockerとOllamaを動かしていてリモートアクセスを望むセルフホスト派に向きます。監査済みの製品やAndroid対応が必要な人は、待つか、まずリポジトリを確認するのがよいでしょう。',
       },
       sources: {
         id: 'sources',
         title: '情報源',
         items: [
-          '[App StoreのNekoni](https://apps.apple.com/us/app/nekoni/id6760954228) — 説明、バージョン、販売元、要件、価格（2026年10月24日確認）。',
-          '[Nekoniのウェブサイト](https://nekoni.dev) — 機能一覧、インストールコマンド、プラットフォームの注記（2026年10月24日確認）。',
-          '[GitHubのNekoni](https://github.com/nekonihq/nekoni) — README、インストールスクリプト、セットアップ・設定・セキュリティ文書、ライセンス、コミット履歴（2026年10月24日確認）。',
-          '[Nekoniのプライバシーポリシー](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — データ収集、シグナリングサーバー、カメラの利用（最終更新2026年3月21日）。',
+          '[App StoreのNekoni](https://apps.apple.com/us/app/nekoni/id6760954228) — 説明、バージョン、販売元、要件、価格、プライバシーラベル。2026年12月22日に読み取り。あわせて、米国、ドイツ、日本、韓国、ブラジルのストアに対するAppleのiTunes検索を2026年12月22日に読み取りました。',
+          '[Nekoniの公式サイト](https://nekoni.dev) — 機能一覧、インストールコマンド、対応プラットフォームの記載。2026年12月22日に読み取り。',
+          '[GitHubのNekoni](https://github.com/nekonihq/nekoni) — README、インストールスクリプト、セットアップ、設定、アーキテクチャ、セキュリティの各文書、SECURITY.md、ライセンス、コミット、イシュー、リリース（GitHub API）。2026年12月22日に読み取り。',
+          '[Nekoniのプライバシーポリシー](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — データ収集、シグナリングサーバー、カメラの利用。2026年3月21日付、2026年12月22日に読み取り。',
+          'ソースコード内のWebRTC設定：[エージェントのpeer.py](https://github.com/nekonihq/nekoni/blob/main/apps/agent/src/nekoni_agent/webrtc/peer.py)、[iPhoneアプリのuseWebRTC.ts](https://github.com/nekonihq/nekoni/blob/main/apps/mobile/src/hooks/useWebRTC.ts)、[WebアプリのuseWebRTC.ts](https://github.com/nekonihq/nekoni/blob/main/apps/web/src/hooks/useWebRTC.ts)。2026年12月22日に読み取り。',
+          '[Hacker NewsのShow HN投稿](https://news.ycombinator.com/item?id=47507998)と[hnshowcase.comのミラー](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) — プロジェクト自身の告知。2026年12月22日に読み取り。',
+          '[Llama 3.2のモデルカード](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md)と[Ollamaライブラリのllama3.2ページ](https://ollama.com/library/llama3.2) — 対応言語と既定モデルのサイズ。2026年12月22日に読み取り。',
         ],
       },
       relatedReading: {
@@ -1187,6 +1328,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LocalGhostレビュー](/ja/power-local-llm/localghost-review) — 自分のハードウェアで動くパーソナルAIサーバーとAndroidアプリ。',
           '[Odysseusレビュー](/ja/power-local-llm/odysseus-review) — チャット、エージェント、文書のためのセルフホスト型AIワークスペース。',
           '[Khojレビュー](/ja/power-local-llm/khoj-ai-second-brain-review) — メモや文書を検索するセカンドブレイン。',
+          '[LM Miniのレビュー](/ja/power-local-llm/lm-mini-review) — 端末上でモデルを動かす、または自分のOllamaやLM Studioサーバーに接続するチャットアプリ。',
+          '[iPhoneで動かすローカルAIガイド](/ja/power-local-llm/local-ai-on-iphone-guide) — iPhoneで動くものと、ガイドが扱うアプリ。',
           '[ローカルLLMソフトウェアディレクトリ](/ja/directory) — ローカルAIツールの全カタログ。',
         ],
       },
@@ -1196,14 +1339,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/nekoni-review-hero-pt.webp',
     title: 'Análise do Nekoni: um agente de IA auto-hospedado que você acessa pelo iPhone',
     seoTitle: 'Análise do Nekoni: agente de IA auto-hospedado no iPhone',
     intro:
-      'O Nekoni é um agente de IA auto-hospedado com licença MIT: você o executa com o Ollama no seu próprio Mac ou computador Linux e conversa com ele por um app de iPhone ou pelo navegador, por meio de um link WebRTC direto. Esta análise se baseia no site, no repositório do GitHub e na página da App Store do projeto, consultados em 24 de outubro de 2026; o PromptQuorum não o testou na prática.',
+      'O Nekoni é um agente de IA auto-hospedado com licença MIT: você o executa com o Ollama no seu próprio Mac ou computador Linux e conversa com ele por um app de iPhone ou pelo navegador, por meio de um link WebRTC direto. Esta análise se baseia no site, no repositório do GitHub, na página da App Store e na política de privacidade do projeto, lidos em 22 de dezembro de 2026; o último commit do repositório é de 24 de outubro de 2026. A PromptQuorum não o testou na prática.',
     metaDescription:
       'Análise do Nekoni: agente de IA auto-hospedado com Ollama no seu PC, conectado por WebRTC a um app de iPhone ou ao navegador. MIT, grátis; não testado.',
     twitterDescription:
@@ -1226,19 +1369,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**O Nekoni (app de iPhone 2.0, repositório atualizado em 24 de outubro de 2026) é um agente de IA auto-hospedado que roda em um computador seu e com o qual você conversa pelo iPhone ou pelo navegador.** É gratuito, tem licença MIT, instala com um único comando de terminal no macOS ou Linux, e tudo o que se afirma aqui vem do site, do repositório e da página da App Store.',
+      '**O Nekoni (app de iPhone 2.0; commit de 24 de outubro de 2026) é um agente de IA auto-hospedado no seu próprio computador, acessível pelo iPhone ou pelo navegador.** Gratuito, com licença MIT; a PromptQuorum leu suas fontes em 22 de dezembro de 2026 sem testá-lo.',
     quickAnswerTop: {
       pt: {
         question: 'O Nekoni mantém minhas conversas no meu próprio hardware?',
         answer:
-          'Segundo o projeto, sim: a inferência roda no Ollama no seu computador, o celular e o agente conversam por um canal WebRTC direto, e o único serviço público é um servidor de sinalização que troca dados para estabelecer a conexão. A política de privacidade diz que o desenvolvedor não coleta mensagens, contas, análises nem publicidade; são declarações que o PromptQuorum não verificou.',
+          'Segundo o projeto, sim: a inferência roda no Ollama no seu próprio computador, o telefone e o agente se comunicam por um canal WebRTC direto, e o único serviço público operado pelo projeto é um servidor de sinalização que troca dados para estabelecer a conexão (os arquivos-fonte também listam o servidor STUN público do Google). A política de privacidade diz que o desenvolvedor não coleta mensagens, contas, análises nem dados de publicidade; são declarações que a PromptQuorum não verificou.',
         bullets: [
           'Converse com qualquer modelo que você rode pelo Ollama; o padrão é o llama3.2.',
           'Uma base de conhecimento responde perguntas sobre os arquivos PDF, Office, HTML e imagens que você enviar.',
           'Skills são modelos de prompt com nome que podem rodar em um agendamento cron.',
           'Você pareia o celular uma vez, escaneando um QR code e aprovando no painel.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1249,8 +1392,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Como começar', anchor: 'getting-started' },
       { label: 'Recursos confirmados pelas fontes', anchor: 'key-features' },
       { label: 'Fluxo de dados e privacidade', anchor: 'privacy' },
+      { label: 'Atividade do projeto', anchor: 'project-activity' },
       { label: 'Para quem serve', anchor: 'who-should-use' },
-      { label: 'O que não conseguimos verificar', anchor: 'who-should-not-use' },
+      { label: 'O que a PromptQuorum não conseguiu verificar', anchor: 'who-should-not-use' },
       { label: 'Concorrentes e alternativas', anchor: 'vs-alternatives' },
       { label: 'Perguntas frequentes', anchor: 'faq' },
       { label: 'Veredicto', anchor: 'verdict' },
@@ -1267,14 +1411,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'Você roda um comando de instalação em casa, escaneia um QR code com o celular e depois conversa de qualquer lugar com um modelo local, faz perguntas sobre seus documentos e agenda prompts recorrentes.' },
         ],
         items: [
-          'Manutenção: o repositório recebeu commits até 24 de outubro de 2026, mas a única versão etiquetada é a v0.1.0 de 27 de março de 2026 e o app de iPhone 2.0 é de 6 de abril de 2026; por isso não se aplica aviso de projeto abandonado.',
+          'Manutenção: o último commit do repositório é de 24 de outubro de 2026, 59 dias antes de a PromptQuorum o ler em 22 de dezembro de 2026, portanto não se aplica aviso de projeto parado. A única versão marcada é a v0.1.0, de 27 de março de 2026, e o app de iPhone 2.0 é de 6 de abril de 2026.',
           'Instalação: um comando no macOS ou Linux (Windows via WSL2) que configura Docker, Ollama e um modelo de cerca de 4 GB.',
           'Clientes: um app de iPhone na App Store e um app de navegador; o Android consta como «em breve».',
           'Custo: grátis, com o código sob licença MIT.',
           'Autor: não nomeado no site; o vendedor na App Store e o autor dos commits são uma única pessoa.',
         ],
         callouts: [
-          { type: 'note', text: 'Esta análise se baseia no site, no repositório e na página da App Store, consultados em 24 de outubro de 2026. O PromptQuorum não instalou nem mediu o Nekoni; por isso, velocidade, qualidade das respostas e confiabilidade da conexão não são avaliadas.' },
+          { type: 'note', text: 'Esta análise se baseia no site, no repositório, na página da App Store e na política de privacidade, lidos em 22 de dezembro de 2026. A PromptQuorum não instalou nem mediu o Nekoni, por isso velocidade, qualidade das respostas e estabilidade da conexão não são avaliadas.' },
         ],
       },
       overview: {
@@ -1283,6 +1427,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O Nekoni é um agente de IA auto-hospedado formado por um agente em Python, um painel web e um servidor de sinalização, com um app de iPhone em React Native e um app de navegador como clientes.** O agente usa o Ollama para inferência, o ChromaDB para buscar nos seus documentos e o SQLite para seus dados, e o repositório se descreve como um monorepo de cinco apps.',
           'O site não nomeia nenhum autor. A App Store lista Denys Malykhin como vendedor, o mesmo nome aparece como autor dos commits do repositório e o [perfil dele no GitHub](https://github.com/malykhin) aponta para nekoni.dev. A mesma organização do GitHub publica ainda um projeto separado chamado murmur, um shell Bluetooth para Raspberry Pi, que é um produto diferente do app de música com IA [Murmur](/pt/power-local-llm/murmur-review) analisado no PromptQuorum.',
+          'Uma publicação Show HN com o nome de usuário denysm anunciou o projeto. O [espelho hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) a data de 24 de março de 2026, e o [item do Hacker News](https://news.ycombinator.com/item?id=47507998) mostrava 1 ponto e nenhum comentário quando a PromptQuorum o leu em 22 de dezembro de 2026.',
         ],
       },
       getIt: {
@@ -1297,10 +1442,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opção': 'Navegador', 'Onde obter': '[app.nekoni.dev](https://app.nekoni.dev), um app web que se pareia com o mesmo agente' },
           { 'Opção': 'Android', 'Onde obter': 'Consta como «coming soon» no site; nenhuma página de loja encontrada' },
           { 'Opção': 'Site', 'Onde obter': '[nekoni.dev](https://nekoni.dev)' },
-          { 'Opção': 'Política de privacidade', 'Onde obter': '[PRIVACY.md no repositório](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), atualizada pela última vez em 21 de março de 2026; o site não tem uma página de privacidade separada' },
+          { 'Opção': 'Política de privacidade', 'Onde obter': '[PRIVACY.md no repositório](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), de 21 de março de 2026; o site não tem uma página de privacidade separada' },
           { 'Opção': 'Código-fonte', 'Onde obter': '[github.com/nekonihq/nekoni](https://github.com/nekonihq/nekoni), licença MIT' },
         ],
-        note: 'São necessários um terminal e permissões de administrador: o instalador adiciona Docker, uv e Ollama se estiverem ausentes. O app de iPhone se instala como qualquer app da App Store, mas não serve para nada sem o agente rodando em casa. Versão analisada: app de iPhone 2.0 (lançado em 6 de abril de 2026, 47,9 MB, iOS 15.1 ou posterior); o repositório tem uma única versão etiquetada, a v0.1.0, sem binários para baixar.',
+        note: 'São necessários um terminal e direitos de administrador: o instalador adiciona Docker, uv e Ollama se estiverem faltando. O app de iPhone é uma instalação comum da App Store, mas não serve para nada sem o agente rodando em casa. Versão analisada: app de iPhone 2.0 (data de lançamento na App Store dos EUA: 6 de abril de 2026, 47,9 MB, iOS 15.1 ou posterior, interface apenas em inglês); o repositório tem uma única versão marcada, v0.1.0, sem binários para baixar.',
       },
       requirements: {
         id: 'requirements',
@@ -1309,11 +1454,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: ['**O agente exige macOS ou Linux (Windows via WSL2), Docker e cerca de 4 GB de disco livre para o modelo padrão.**'],
         columns: ['Item', 'O que dizem as fontes'],
         rows: [
-          { 'Item': 'Sistema operacional', 'O que dizem as fontes': 'macOS ou Linux para o agente; Windows via WSL2 segundo o README. A dica de Windows do instalador aponta para um script install.ps1 que retornou erro 404 em [nekoni.dev](https://nekoni.dev) em 24 de outubro de 2026' },
+          { 'Item': 'Sistema operacional', 'O que dizem as fontes': 'macOS ou Linux para o agente; Windows via WSL2, segundo o README. A dica do instalador para Windows aponta para um script install.ps1 que retornou erro 404 em [nekoni.dev](https://nekoni.dev) em 22 de dezembro de 2026' },
           { 'Item': 'Software', 'O que dizem as fontes': 'Docker (instalado pelo script via Homebrew no macOS ou via [get.docker.com](https://get.docker.com) no Linux), uv e Ollama; no macOS o script para se o Homebrew estiver ausente' },
-          { 'Item': 'Modelo', 'O que dizem as fontes': 'llama3.2 por padrão, cerca de 4 GB de disco; pode ser trocado pela configuração OLLAMA_MODEL' },
-          { 'Item': 'iPhone', 'O que dizem as fontes': 'iOS 15.1 ou posterior segundo a App Store; a câmera escaneia o QR code de pareamento' },
-          { 'Item': 'Rede', 'O que dizem as fontes': 'O pareamento acontece uma vez na rede local; depois, celular e agente se encontram pelo servidor de sinalização público do projeto' },
+          { 'Item': 'Modelo', 'O que dizem as fontes': 'llama3.2 por padrão (a biblioteca do Ollama indica 2,0 GB para a versão padrão de 3B), e o README prevê cerca de 4 GB de disco; pode ser alterado pela configuração OLLAMA_MODEL' },
+          { 'Item': 'iPhone', 'O que dizem as fontes': 'iOS 15.1 ou posterior segundo a App Store; a página oferece a interface apenas em inglês; a câmera lê o QR code de pareamento' },
+          { 'Item': 'Rede', 'O que dizem as fontes': 'O pareamento é feito uma vez na rede local; depois, telefone e agente se encontram pelo servidor de sinalização público do projeto, e os arquivos-fonte listam o servidor STUN público do Google (veja Fluxo de dados e privacidade)' },
+          { 'Item': 'Disponibilidade', 'O que dizem as fontes': 'Segundo o documento de arquitetura, o agente se conecta para fora ao servidor de sinalização e o telefone chega a ele por esse caminho; por isso o agente precisa estar rodando no seu computador (README: make up e make down)' },
         ],
         note: 'A documentação não informa requisito de RAM, GPU ou CPU; o tamanho de modelo que seu computador consegue rodar depende do modelo do Ollama escolhido e não é especificado.',
       },
@@ -1345,11 +1491,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Fluxo de dados e privacidade',
         content: [
-          '**A política de privacidade, atualizada pela última vez em 21 de março de 2026, diz que o app e o desenvolvedor não coletam mensagens, nome, e-mail, localização, análises nem dados de publicidade.** O histórico de chat fica no iPhone, a chave de identidade Ed25519 fica no Keychain do iOS, e documentos e registros permanecem na máquina que executa o agente.',
+          '**A política de privacidade, de 21 de março de 2026, diz que o app e o desenvolvedor não coletam mensagens, nome, e-mail, localização, dados de análise nem de publicidade.** A página da App Store mostra o rótulo de privacidade “Data Not Collected” e informa que a Apple não verificou as respostas do desenvolvedor. O histórico de conversas fica no iPhone, a chave de identidade Ed25519 fica no Keychain do iOS, e documentos e logs permanecem na máquina que executa o agente.',
           'O projeto descreve um único componente público: um servidor de sinalização que ele mesmo opera. Segundo a política, ele troca apenas os dados de estabelecimento do WebRTC (SDP e ICE) e não registra nem armazena dados além da sessão ativa; depois de conectadas, as mensagens trafegam por um canal criptografado entre celular e agente. A documentação de segurança acrescenta que cada mensagem de sinalização é assinada e que uma autenticação mútua em quatro etapas ocorre antes de o agente aceitar qualquer mensagem. A câmera é usada apenas para escanear o QR code de pareamento.',
+          'Dois detalhes vão além do texto da política. O arquivo de política de segurança do projeto diz que o tráfego do chat é criptografado de ponta a ponta pelo canal de dados WebRTC com DTLS. E nos três arquivos-fonte que a PromptQuorum leu (o peer.py do agente e os useWebRTC.ts dos apps de iPhone e web), a configuração do WebRTC lista o servidor STUN público do Google stun.l.google.com:19302 e nenhum servidor de retransmissão (TURN); no WebRTC, um servidor STUN costuma servir para descobrir o endereço de rede público de um dispositivo. A política de privacidade cita apenas signal.nekoni.dev.',
         ],
         callouts: [
           { type: 'note', text: 'Estas são declarações do próprio projeto, não resultados de auditoria, e o PromptQuorum não inspecionou o tráfego de rede. A política fala do app móvel e não menciona o app de navegador hospedado.' },
+        ],
+      },
+      projectActivity: {
+        id: 'project-activity',
+        title: 'Atividade do projeto',
+        content: ['**O último commit do repositório é de 24 de outubro de 2026, 59 dias antes de a PromptQuorum o ler em 22 de dezembro de 2026; a PromptQuorum mostra um aviso de projeto parado quando a última atualização tem mais de 90 dias.**'],
+        items: [
+          '**Repositório.** Criado em 21 de março de 2026, com um contribuidor e uma única versão marcada, a v0.1.0 de 27 de março de 2026, sem arquivos para baixar (GitHub, lido em 22 de dezembro de 2026).',
+          '**Últimos commits.** Os commits de 23 e 24 de outubro de 2026 alteram os scripts de implantação do servidor de sinalização e fixam uma versão corrigida do Node.js em dois Dockerfiles e no package.json; a mensagem do commit cita CVE-2026-111497. Os últimos commits que adicionam recursos ou alteram a documentação são de 20 e 21 de abril de 2026 (análise de documentos com Docling).',
+          '**App de iPhone.** A App Store lista a versão 2.0, com data de lançamento de 6 de abril de 2026 na loja dos EUA e de 27 de julho de 2026 na loja alemã (consulta iTunes da Apple, lida em 22 de dezembro de 2026).',
+          '**Issues.** As 13 issues abertas foram todas criadas em 25 de março de 2026 pela conta que fez os commits do repositório, como uma lista de tarefas pequenas, por exemplo novas ferramentas e documentação; nenhuma vem de outro usuário.',
+          '**Comunidade.** O repositório mostra ' + st.pt('nekoni') + ' estrelas no GitHub, e a publicação Show HN de 24 de março de 2026 tinha 1 ponto e nenhum comentário quando a PromptQuorum a leu.',
         ],
       },
       whoShouldUse: {
@@ -1363,13 +1522,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'O que não conseguimos verificar',
+        title: 'O que a PromptQuorum não conseguiu verificar',
         items: [
           '**Velocidade e qualidade.** O PromptQuorum não executou o agente; por isso qualidade das respostas, tempo de resposta e carga no seu computador não são avaliados, e a documentação não indica hardware mínimo.',
-          '**Confiabilidade da conexão.** O projeto diz que celular e agente se conectam diretamente; não foi testado se isso funciona a partir de outras redes.',
+          '**Estabilidade da conexão.** O projeto diz que telefone e agente se conectam diretamente; a PromptQuorum não encontrou servidor de retransmissão (TURN) nos três arquivos-fonte que leu e não testou se as conexões funcionam a partir de outras redes ou de redes restritivas.',
           '**Segurança.** O desenho da autenticação está documentado, mas nenhuma auditoria independente é listada no repositório nem no site, e o PromptQuorum não revisou o código.',
           '**Maturidade do projeto.** O repositório foi criado em março de 2026, mostra uma única versão etiquetada e lista um colaborador; a manutenção de longo prazo é, portanto, desconhecida.',
-          '**Avaliações.** A página da App Store não mostrava avaliações de usuários em 24 de outubro de 2026.',
+          '**Avaliações.** A página da App Store dos EUA não mostrava avaliações de usuários em 22 de dezembro de 2026.',
+          '**Cobertura independente.** A PromptQuorum pesquisou em inglês, coreano, japonês e alemão em 22 de dezembro de 2026 e não encontrou nenhuma análise prática do Nekoni além das páginas do próprio projeto e das da PromptQuorum; a publicação Show HN é o anúncio do próprio projeto.',
         ],
       },
       vsAlternatives: {
@@ -1378,6 +1538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Concorrentes e alternativas',
         columns: ['App', 'Plataformas', 'Preço / licença', 'Diferença principal'],
         rows: [
+          { 'App': '[LM Mini](/pt/power-local-llm/lm-mini-review)', 'Plataformas': 'iPhone, iPad, Mac, Android', 'Preço / licença': 'Grátis; Pro por compra no app / núcleo MIT segundo o criador', 'Diferença principal': 'App de chat que executa modelos no dispositivo ou se conecta ao seu próprio servidor LM Studio, Ollama ou Jan' },
           { 'App': '[LocalGhost](/pt/power-local-llm/localghost-review)', 'Plataformas': 'Servidor Linux, app Android', 'Preço / licença': 'Grátis / MIT', 'Diferença principal': 'Servidor de IA pessoal que guarda fotos, notas e notas de voz, com um app Android como único cliente' },
           { 'App': '[Odysseus](/pt/power-local-llm/odysseus-review)', 'Plataformas': 'Windows, macOS, Linux', 'Preço / licença': 'Grátis / AGPL-3.0', 'Diferença principal': 'Espaço de trabalho de IA auto-hospedado para chat, agentes, pesquisa e documentos, usado em app de desktop ou no navegador' },
           { 'App': '[Khoj](/pt/power-local-llm/khoj-ai-second-brain-review)', 'Plataformas': 'Windows, macOS, Linux, web', 'Preço / licença': 'Grátis / AGPL 3.0', 'Diferença principal': 'Segundo cérebro que busca nas suas notas e documentos e sincroniza com ferramentas como o Obsidian' },
@@ -1390,7 +1551,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'O Nekoni funciona no Windows ou no Android?', a: 'O README oferece suporte ao agente no Windows apenas via WSL2, e o site lista o app Android como «coming soon», sem data. O app de navegador é a alternativa ao app de iPhone.' },
           { q: 'Qual modelo o Nekoni usa?', a: 'O padrão é o llama3.2, obtido pelo Ollama. Alterar a configuração OLLAMA_MODEL e executar make pull troca para outro modelo do Ollama; o PromptQuorum não testou outros modelos.' },
-          { q: 'Precisa de conexão com a internet?', a: 'Inferência e armazenamento são locais, mas celular e agente se encontram pelo servidor de sinalização público do projeto; por isso ambos precisam de acesso à internet quando você se conecta de fora de casa.' },
+          { q: 'Precisa de conexão com a internet?', a: 'A inferência e o armazenamento são locais, mas telefone e agente se encontram pelo servidor de sinalização público do projeto, e os arquivos-fonte lidos pela PromptQuorum listam também o servidor STUN público do Google; por isso os dois precisam de acesso à internet quando você se conecta de fora de casa.' },
+          { q: 'Quais idiomas o Nekoni suporta?', a: 'A Meta, criadora do modelo padrão Llama 3.2, lista inglês, alemão, francês, italiano, português, híndi, espanhol e tailandês como idiomas oficialmente suportados e diz que o modelo foi treinado com mais idiomas do que esses oito. Japonês, coreano, chinês e árabe não estão nessa lista, e a PromptQuorum não testou nenhum modelo. A App Store indica a interface do app de iPhone apenas em inglês; com OLLAMA_MODEL é possível escolher outro modelo do Ollama.' },
+          { q: 'Meu computador precisa ficar ligado para o Nekoni funcionar?', a: 'Segundo o documento de arquitetura do projeto, o agente se conecta para fora ao servidor de sinalização e o telefone chega a ele por essa conexão; por isso o agente precisa estar rodando no seu computador enquanto você conversa. Os documentos de instalação e de arquitetura lidos pela PromptQuorum não descrevem nenhuma opção hospedada, e a PromptQuorum não testou o comportamento em repouso.' },
           { q: 'Como paro ou reinicio?', a: 'O README indica `cd ~/.nekoni && make down` para parar o agente e `cd ~/.nekoni && make up` para iniciá-lo de novo.' },
         ],
       },
@@ -1398,16 +1561,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'O Nekoni é um caminho enxuto, com licença MIT, para colocar um agente local do Ollama, busca em documentos e prompts agendados atrás de um app de iPhone, com instalação de uma linha e sem assinatura. Em contrapartida, é um projeto jovem que parece vir de um único desenvolvedor, sua única versão etiquetada é de março de 2026, o cliente móvel existe apenas para iPhone, e as declarações de privacidade e segurança se apoiam em documentos do próprio projeto e não foram testadas aqui. Serve a quem já roda Docker e Ollama e quer acesso remoto; quem precisa de um produto auditado ou pronto para Android deve esperar ou conferir antes o repositório.',
+          'O Nekoni é um jeito simples, com licença MIT, de colocar um agente local do Ollama, busca em documentos e prompts agendados atrás de um app de iPhone, com instalação em uma linha e sem assinatura. Em contrapartida, é um projeto jovem que parece vir de um único desenvolvedor, sua única versão marcada é de março de 2026, seus últimos commits (outubro de 2026) tratam da implantação do servidor de sinalização e da fixação de uma versão do Node.js, o cliente móvel existe só para iPhone com interface apenas em inglês, e suas declarações de privacidade e segurança se apoiam em documentos do próprio projeto e não foram testadas aqui; além disso, a política de privacidade não menciona o servidor STUN do Google que os arquivos-fonte listam. Serve a quem já roda Docker e Ollama e quer acesso remoto; quem precisa de um produto auditado ou compatível com Android deve esperar ou examinar antes o repositório.',
       },
       sources: {
         id: 'sources',
         title: 'Fontes',
         items: [
-          '[Nekoni na App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — descrição, versão, vendedor, requisitos e preço, consultados em 24 de outubro de 2026.',
-          '[Site do Nekoni](https://nekoni.dev) — lista de recursos, comando de instalação e notas de plataforma, consultados em 24 de outubro de 2026.',
-          '[Nekoni no GitHub](https://github.com/nekonihq/nekoni) — README, script de instalação, documentos de configuração e segurança, licença e histórico de commits, consultados em 24 de outubro de 2026.',
-          '[Política de privacidade do Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — coleta de dados, servidor de sinalização e uso da câmera, atualizada pela última vez em 21 de março de 2026.',
+          '[Nekoni na App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — descrição, versão, vendedor, requisitos, preço e rótulo de privacidade, lidos em 22 de dezembro de 2026, mais a consulta iTunes da Apple para as lojas dos EUA, da Alemanha, do Japão, da Coreia e do Brasil, lida em 22 de dezembro de 2026.',
+          '[Site do Nekoni](https://nekoni.dev) — lista de recursos, comando de instalação e notas de plataforma, lidos em 22 de dezembro de 2026.',
+          '[Nekoni no GitHub](https://github.com/nekonihq/nekoni) — README, script de instalação, documentos de configuração, arquitetura e segurança, SECURITY.md, licença, commits, issues e versões (API do GitHub), lidos em 22 de dezembro de 2026.',
+          '[Política de privacidade do Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — coleta de dados, servidor de sinalização e uso da câmera, de 21 de março de 2026, lida em 22 de dezembro de 2026.',
+          'Configuração do WebRTC no código-fonte: [peer.py do agente](https://github.com/nekonihq/nekoni/blob/main/apps/agent/src/nekoni_agent/webrtc/peer.py), [useWebRTC.ts do app de iPhone](https://github.com/nekonihq/nekoni/blob/main/apps/mobile/src/hooks/useWebRTC.ts) e [useWebRTC.ts do app web](https://github.com/nekonihq/nekoni/blob/main/apps/web/src/hooks/useWebRTC.ts), lidos em 22 de dezembro de 2026.',
+          '[Publicação Show HN no Hacker News](https://news.ycombinator.com/item?id=47507998) e seu [espelho no hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) — o anúncio do próprio projeto, lidos em 22 de dezembro de 2026.',
+          '[Ficha do modelo Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) e a [página do llama3.2 na biblioteca do Ollama](https://ollama.com/library/llama3.2) — idiomas suportados e tamanho do modelo padrão, lidas em 22 de dezembro de 2026.',
         ],
       },
       relatedReading: {
@@ -1417,6 +1583,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Análise do LocalGhost](/pt/power-local-llm/localghost-review) — um servidor de IA pessoal no seu próprio hardware com app Android.',
           '[Análise do Odysseus](/pt/power-local-llm/odysseus-review) — um espaço de trabalho de IA auto-hospedado para chat, agentes e documentos.',
           '[Análise do Khoj](/pt/power-local-llm/khoj-ai-second-brain-review) — um segundo cérebro que busca nas suas notas e documentos.',
+          '[Análise do LM Mini](/pt/power-local-llm/lm-mini-review) — um app de chat que executa modelos no dispositivo ou se conecta ao seu próprio servidor Ollama ou LM Studio.',
+          '[Guia de IA local no iPhone](/pt/power-local-llm/local-ai-on-iphone-guide) — o que roda em um iPhone e quais apps o guia cobre.',
           '[Diretório de software para LLMs locais](/pt/directory) — o catálogo completo de ferramentas de IA local.',
         ],
       },
@@ -1426,14 +1594,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/nekoni-review-hero-ar.webp',
     title: 'مراجعة Nekoni: وكيل ذكاء اصطناعي مستضاف ذاتيًا تصل إليه من iPhone',
     seoTitle: 'مراجعة Nekoni: وكيل AI مستضاف ذاتيًا لـ iPhone',
     intro:
-      'Nekoni وكيل ذكاء اصطناعي مستضاف ذاتيًا بترخيص MIT: تشغّله على جهاز Mac أو Linux الخاص بك مع Ollama، ثم تتحدث معه من تطبيق iPhone أو من المتصفح عبر اتصال WebRTC مباشر. تستند هذه المراجعة إلى موقع المشروع ومستودعه على GitHub وصفحته في App Store، وقد روجعت في 24 أكتوبر 2026؛ ولم يجرّبه PromptQuorum عمليًا.',
+      'Nekoni وكيل ذكاء اصطناعي مستضاف ذاتيًا بترخيص MIT: تشغّله على جهاز Mac أو Linux الخاص بك مع Ollama، ثم تتحدث معه من تطبيق iPhone أو من المتصفح عبر اتصال WebRTC مباشر. تستند هذه المراجعة إلى موقع المشروع ومستودعه على GitHub وصفحته في App Store وسياسة الخصوصية، وقد قُرئت في 22 ديسمبر 2026؛ وتاريخ آخر إيداع (commit) في المستودع هو 24 أكتوبر 2026. لم تجرّبه PromptQuorum عمليًا.',
     metaDescription:
       'مراجعة Nekoni: وكيل ذكاء اصطناعي مستضاف ذاتيًا يشغّل Ollama على حاسوبك ويتصل عبر WebRTC بتطبيق iPhone أو المتصفح. ترخيص MIT ومجاني؛ لم يُختبر.',
     twitterDescription:
@@ -1456,19 +1624,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni (تطبيق iPhone الإصدار 2.0، وتحديث المستودع في 24 أكتوبر 2026) وكيل ذكاء اصطناعي مستضاف ذاتيًا يعمل على حاسوب تملكه وتتحدث معه من iPhone أو من المتصفح.** وهو مجاني بترخيص MIT، ويُثبَّت بأمر طرفية واحد على macOS أو Linux، وكل ما يرد هنا مصدره موقعه ومستودعه وصفحته في App Store.',
+      '**Nekoni (تطبيق iPhone الإصدار 2.0، وإيداع المستودع في 24 أكتوبر 2026) وكيل ذكاء اصطناعي مستضاف ذاتيًا يعمل على حاسوب تملكه وتتحدث معه من iPhone أو من المتصفح.** وهو مجاني بترخيص MIT؛ وقد قرأت PromptQuorum مصادره في 22 ديسمبر 2026 دون تجربته.',
     quickAnswerTop: {
       ar: {
         question: 'هل يُبقي Nekoni محادثاتي على عتادي الخاص؟',
         answer:
-          'بحسب المشروع، نعم: يعمل الاستدلال في Ollama على حاسوبك، ويتواصل الهاتف والوكيل عبر قناة WebRTC مباشرة، والخدمة العامة الوحيدة هي خادم إشارات يتبادل بيانات إعداد الاتصال. وتقول سياسة الخصوصية إن المطوّر لا يجمع الرسائل ولا الحسابات ولا بيانات التحليلات أو الإعلانات؛ وهذه تصريحات لم يتحقق منها PromptQuorum.',
+          'بحسب المشروع، نعم: يعمل الاستدلال داخل Ollama على حاسوبك، ويتواصل الهاتف والوكيل عبر قناة WebRTC مباشرة، والخدمة العامة الوحيدة التي يشغّلها المشروع هي خادم إشارة (signalling) يتبادل بيانات إعداد الاتصال (وتذكر ملفات المصدر أيضًا خادم STUN العام من Google). وتقول سياسة الخصوصية إن المطوّر لا يجمع الرسائل ولا الحسابات ولا بيانات التحليلات ولا الإعلانات؛ وهذه إقرارات لم تتحقق منها PromptQuorum.',
         bullets: [
           'تحدّث مع أي نموذج تشغّله عبر Ollama؛ والنموذج الافتراضي هو llama3.2.',
           'تجيب قاعدة معرفة عن أسئلة حول ملفات PDF وOffice وHTML والصور التي ترفعها.',
           'المهارات (Skills) قوالب أوامر مسمّاة يمكن تشغيلها وفق جدول cron.',
           'تقترن بالهاتف مرة واحدة بمسح رمز QR والموافقة عليه في لوحة التحكم.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1479,8 +1647,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'كيف تبدأ', anchor: 'getting-started' },
       { label: 'الميزات التي أكدتها المصادر', anchor: 'key-features' },
       { label: 'تدفق البيانات والخصوصية', anchor: 'privacy' },
+      { label: 'نشاط المشروع', anchor: 'project-activity' },
       { label: 'لمن يناسب', anchor: 'who-should-use' },
-      { label: 'ما لم نتمكن من التحقق منه', anchor: 'who-should-not-use' },
+      { label: 'ما لم تتمكن PromptQuorum من التحقق منه', anchor: 'who-should-not-use' },
       { label: 'المنافسون والبدائل', anchor: 'vs-alternatives' },
       { label: 'الأسئلة الشائعة', anchor: 'faq' },
       { label: 'الخلاصة', anchor: 'verdict' },
@@ -1497,14 +1666,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: 'تشغّل أمر تثبيت واحدًا في المنزل، وتمسح رمز QR بهاتفك، ثم تتحدث من أي مكان مع نموذج محلي، وتسأل عن مستنداتك، وتجدول أوامر متكررة.' },
         ],
         items: [
-          'الصيانة: تلقى المستودع إيداعات (commits) حتى 24 أكتوبر 2026، لكن إصداره الموسوم الوحيد هو v0.1.0 بتاريخ 27 مارس 2026، وتطبيق iPhone 2.0 يعود إلى 6 أبريل 2026، ولذلك لا ينطبق تحذير المشروع المتوقف.',
+          'الصيانة: تاريخ آخر إيداع في المستودع هو 24 أكتوبر 2026، أي قبل 59 يومًا من قراءة PromptQuorum له في 22 ديسمبر 2026، لذا لا يظهر تحذير المشروع المتوقف. الإصدار الوحيد الموسوم هو v0.1.0 بتاريخ 27 مارس 2026، وتاريخ تطبيق iPhone 2.0 هو 6 أبريل 2026.',
           'التثبيت: أمر واحد على macOS أو Linux (وعلى Windows عبر WSL2) يُعدّ Docker وOllama ونموذجًا بحجم نحو 4 GB.',
           'العملاء: تطبيق iPhone في App Store وتطبيق متصفح؛ ويُذكر Android على أنه «قريبًا».',
           'التكلفة: مجاني، والشيفرة بترخيص MIT.',
           'الجهة المطوِّرة: لا يذكرها الموقع؛ والبائع في App Store ومؤلف الإيداعات شخص واحد.',
         ],
         callouts: [
-          { type: 'note', text: 'تستند هذه المراجعة إلى الموقع والمستودع وصفحة App Store، وقد روجعت في 24 أكتوبر 2026. لم يثبّت PromptQuorum تطبيق Nekoni ولم يقِس أداءه، ولذلك لا تُقيَّم السرعة ولا جودة الإجابات ولا موثوقية الاتصال.' },
+          { type: 'note', text: 'تستند هذه المراجعة إلى الموقع والمستودع وصفحة App Store وسياسة الخصوصية، وقد قُرئت في 22 ديسمبر 2026. لم تثبّت PromptQuorum تطبيق Nekoni ولم تقِس أداءه، لذلك لا تُقيَّم السرعة ولا جودة الإجابات ولا استقرار الاتصال.' },
         ],
       },
       overview: {
@@ -1513,6 +1682,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Nekoni وكيل ذكاء اصطناعي مستضاف ذاتيًا يتكوّن من وكيل بلغة Python ولوحة تحكم ويب وخادم إشارات، وعملاؤه تطبيق iPhone بتقنية React Native وتطبيق متصفح.** يستخدم الوكيل Ollama للاستدلال وChromaDB للبحث في مستنداتك وSQLite لبياناته، ويصف المستودع نفسه بأنه مستودع أحادي (monorepo) من خمسة تطبيقات.',
           'لا يذكر الموقع جهة مطوِّرة. يدرج App Store البائع باسم Denys Malykhin، ويظهر الاسم نفسه مؤلفًا لإيداعات المستودع، ويشير [ملفه على GitHub](https://github.com/malykhin) إلى nekoni.dev. وتنشر مؤسسة GitHub نفسها أيضًا مشروعًا منفصلًا اسمه murmur، وهو صدفة (shell) عبر Bluetooth لجهاز Raspberry Pi، وهو منتج مختلف عن تطبيق الموسيقى بالذكاء الاصطناعي [Murmur](/ar/power-local-llm/murmur-review) الذي راجعه PromptQuorum.',
+          'أعلن عن المشروع منشور Show HN باسم المستخدم denysm. تؤرّخه [نسخة hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) في 24 مارس 2026، وكان [عنصر Hacker News](https://news.ycombinator.com/item?id=47507998) يعرض نقطة واحدة وبلا تعليقات عندما قرأته PromptQuorum في 22 ديسمبر 2026.',
         ],
       },
       getIt: {
@@ -1527,10 +1697,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخيار': 'المتصفح', 'مصدر الحصول عليه': '[app.nekoni.dev](https://app.nekoni.dev)، تطبيق ويب يقترن بالوكيل نفسه' },
           { 'الخيار': 'Android', 'مصدر الحصول عليه': 'مذكور على الموقع بعبارة «coming soon»؛ ولم نجد صفحة في أي متجر' },
           { 'الخيار': 'الموقع', 'مصدر الحصول عليه': '[nekoni.dev](https://nekoni.dev)' },
-          { 'الخيار': 'سياسة الخصوصية', 'مصدر الحصول عليه': '[ملف PRIVACY.md في المستودع](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md)، آخر تحديث في 21 مارس 2026؛ وليس للموقع صفحة خصوصية مستقلة' },
+          { 'الخيار': 'سياسة الخصوصية', 'مصدر الحصول عليه': '[ملف PRIVACY.md في المستودع](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) بتاريخ 21 مارس 2026؛ ولا توجد صفحة خصوصية منفصلة في الموقع' },
           { 'الخيار': 'الشيفرة المصدرية', 'مصدر الحصول عليه': '[github.com/nekonihq/nekoni](https://github.com/nekonihq/nekoni)، ترخيص MIT' },
         ],
-        note: 'يلزم وجود طرفية وصلاحيات المسؤول: يضيف المثبّت Docker وuv وOllama إن كانت مفقودة. تطبيق iPhone يُثبَّت من App Store كأي تطبيق، لكنه لا يفيد بدون الوكيل العامل في المنزل. الإصدار المراجَع: تطبيق iPhone 2.0 (صدر في 6 أبريل 2026، بحجم 47.9 MB، ويتطلب iOS 15.1 أو أحدث)؛ وللمستودع إصدار موسوم واحد هو v0.1.0 بلا ملفات تنفيذية للتنزيل.',
+        note: 'يلزم طرفية وصلاحيات المسؤول: يضيف المثبّت Docker وuv وOllama إن كانت غير موجودة. تطبيق iPhone تثبيت عادي من App Store لكنه لا يفيد دون تشغيل الوكيل في المنزل. النسخة المراجَعة: تطبيق iPhone الإصدار 2.0 (تاريخ الإصدار في App Store الأمريكي 6 أبريل 2026، وحجمه 47.9 ميغابايت، ويتطلب iOS 15.1 أو أحدث، والواجهة بالإنجليزية فقط)؛ وللمستودع إصدار موسوم واحد هو v0.1.0 دون ملفات تنفيذية للتنزيل.',
       },
       requirements: {
         id: 'requirements',
@@ -1539,11 +1709,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: ['**يتطلب الوكيل macOS أو Linux (وعلى Windows عبر WSL2) وDocker ونحو 4 GB من مساحة القرص الحرة للنموذج الافتراضي.**'],
         columns: ['البند', 'ما تقوله المصادر'],
         rows: [
-          { 'البند': 'نظام التشغيل', 'ما تقوله المصادر': 'macOS أو Linux للوكيل؛ وWindows عبر WSL2 بحسب README. وتلميح Windows في المثبّت يشير إلى سكربت install.ps1 الذي أعاد خطأ 404 على [nekoni.dev](https://nekoni.dev) في 24 أكتوبر 2026' },
+          { 'البند': 'نظام التشغيل', 'ما تقوله المصادر': 'macOS أو Linux للوكيل؛ وWindows عبر WSL2 بحسب README. يشير تلميح المثبّت الخاص بـ Windows إلى سكربت install.ps1 الذي أعاد خطأ 404 على [nekoni.dev](https://nekoni.dev) في 22 ديسمبر 2026' },
           { 'البند': 'البرمجيات', 'ما تقوله المصادر': 'Docker (يثبّته السكربت عبر Homebrew على macOS أو عبر [get.docker.com](https://get.docker.com) على Linux) وuv وOllama؛ وعلى macOS يتوقف السكربت إذا لم يكن Homebrew موجودًا' },
-          { 'البند': 'النموذج', 'ما تقوله المصادر': 'llama3.2 افتراضيًا، ونحو 4 GB من القرص؛ ويمكن تغييره عبر إعداد OLLAMA_MODEL' },
-          { 'البند': 'iPhone', 'ما تقوله المصادر': 'iOS 15.1 أو أحدث بحسب App Store؛ وتمسح الكاميرا رمز QR الخاص بالاقتران' },
-          { 'البند': 'الشبكة', 'ما تقوله المصادر': 'يتم الاقتران مرة واحدة على الشبكة المحلية؛ وبعدها يجد الهاتف والوكيل أحدهما الآخر عبر خادم الإشارات العام الخاص بالمشروع' },
+          { 'البند': 'النموذج', 'ما تقوله المصادر': 'llama3.2 افتراضيًا (تذكر مكتبة Ollama أن الإصدار الافتراضي 3B يبلغ 2.0 غيغابايت)، ويفترض README نحو 4 غيغابايت من القرص؛ ويمكن تغييره عبر الإعداد OLLAMA_MODEL' },
+          { 'البند': 'iPhone', 'ما تقوله المصادر': 'iOS 15.1 أو أحدث بحسب App Store؛ وتعرض الصفحة الواجهة بالإنجليزية فقط؛ وتمسح الكاميرا رمز QR للاقتران' },
+          { 'البند': 'الشبكة', 'ما تقوله المصادر': 'يتم الاقتران مرة واحدة على الشبكة المحلية؛ وبعدها يجد الهاتف والوكيل أحدهما الآخر عبر خادم الإشارة العام للمشروع، وتذكر ملفات المصدر خادم STUN العام من Google (انظر تدفق البيانات والخصوصية)' },
+          { 'البند': 'التوفر', 'ما تقوله المصادر': 'بحسب وثيقة البنية، يتصل الوكيل إلى الخارج بخادم الإشارة ويصل إليه الهاتف عبر ذلك المسار، لذا يجب أن يكون الوكيل قيد التشغيل على حاسوبك (README: make up وmake down)' },
         ],
         note: 'لا تذكر الوثائق أي متطلبات لذاكرة RAM أو وحدة GPU أو المعالج، ولذلك فإن حجم النموذج الذي يستطيع حاسوبك تشغيله يعتمد على نموذج Ollama الذي تختاره ولم يُحدَّد.',
       },
@@ -1575,11 +1746,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'تدفق البيانات والخصوصية',
         content: [
-          '**تقول سياسة الخصوصية، التي حُدّثت آخر مرة في 21 مارس 2026، إن التطبيق والمطوّر لا يجمعان الرسائل ولا الاسم ولا البريد الإلكتروني ولا الموقع ولا بيانات التحليلات أو الإعلانات.** يُخزَّن سجل المحادثة على iPhone، ويوجد مفتاح الهوية Ed25519 في سلسلة مفاتيح iOS، وتبقى المستندات والسجلات على الجهاز الذي يشغّل الوكيل.',
+          '**تقول سياسة الخصوصية بتاريخ 21 مارس 2026 إن التطبيق والمطوّر لا يجمعان الرسائل ولا الاسم ولا البريد الإلكتروني ولا الموقع ولا بيانات التحليلات ولا بيانات الإعلانات.** وتعرض صفحة App Store ملصق الخصوصية «Data Not Collected» مع ملاحظة أن Apple لم تتحقق من إجابات المطوّر. يُخزَّن سجل المحادثات على iPhone، ويوجد مفتاح الهوية Ed25519 في سلسلة مفاتيح iOS، وتبقى المستندات والسجلات على الجهاز الذي يشغّل الوكيل.',
           'يصف المشروع مكوّنًا عامًا واحدًا هو خادم إشارات يديره. بحسب السياسة فهو يتبادل بيانات إعداد WebRTC فقط (SDP وICE) ولا يسجّل ولا يخزّن بيانات بعد انتهاء الجلسة النشطة؛ وبعد الاتصال تنتقل الرسائل عبر قناة مشفّرة بين الهاتف والوكيل. وتضيف وثائق الأمان أن كل رسالة إشارات موقّعة وأن مصادقة متبادلة من أربع خطوات تجري قبل أن يقبل الوكيل أي رسالة. ولا تُستخدم الكاميرا إلا لمسح رمز QR الخاص بالاقتران.',
+          'هناك تفصيلان يتجاوزان نص السياسة. يقول ملف سياسة الأمان في المشروع إن حركة المحادثة مشفّرة من طرف إلى طرف عبر قناة بيانات WebRTC باستخدام DTLS. وفي ملفات المصدر الثلاثة التي قرأتها PromptQuorum (ملف peer.py للوكيل وملفا useWebRTC.ts لتطبيقي iPhone والويب)، تذكر إعدادات WebRTC خادم STUN العام من Google وهو stun.l.google.com:19302 ولا تذكر خادم ترحيل (TURN)؛ وفي WebRTC يُستخدم خادم STUN عادةً لمعرفة عنوان الشبكة العام للجهاز. أما سياسة الخصوصية فلا تذكر سوى signal.nekoni.dev.',
         ],
         callouts: [
           { type: 'note', text: 'هذه تصريحات المشروع نفسه وليست نتائج تدقيق، ولم يفحص PromptQuorum حركة الشبكة. وتتحدث السياسة عن تطبيق الجوال ولا تذكر تطبيق المتصفح المستضاف.' },
+        ],
+      },
+      projectActivity: {
+        id: 'project-activity',
+        title: 'نشاط المشروع',
+        content: ['**تاريخ آخر إيداع في المستودع هو 24 أكتوبر 2026، أي قبل 59 يومًا من قراءة PromptQuorum له في 22 ديسمبر 2026؛ وتعرض PromptQuorum تحذير المشروع المتوقف عندما يتجاوز عمر آخر تحديث 90 يومًا.**'],
+        items: [
+          '**المستودع.** أُنشئ في 21 مارس 2026، وله مساهم واحد وإصدار موسوم واحد هو v0.1.0 بتاريخ 27 مارس 2026 دون ملفات للتنزيل (GitHub، قُرئ في 22 ديسمبر 2026).',
+          '**آخر الإيداعات.** تعدّل إيداعات 23 و24 أكتوبر 2026 سكربتات نشر خادم الإشارة وتثبّت إصدارًا مُصحَّحًا من Node.js في ملفَّي Dockerfile وفي package.json؛ وتذكر رسالة الإيداع الثغرة CVE-2026-111497. أما آخر الإيداعات التي تضيف ميزات أو تغيّر التوثيق فتعود إلى 20 و21 أبريل 2026 (تحليل المستندات باستخدام Docling).',
+          '**تطبيق iPhone.** يعرض App Store الإصدار 2.0 بتاريخ إصدار 6 أبريل 2026 في المتجر الأمريكي و27 يوليو 2026 في المتجر الألماني (استعلام iTunes من Apple، قُرئ في 22 ديسمبر 2026).',
+          '**المشكلات (issues).** فُتحت المشكلات المفتوحة الثلاث عشرة جميعها في 25 مارس 2026 من الحساب الذي أنشأ إيداعات المستودع، على هيئة قائمة مهام صغيرة مثل أدوات جديدة وتوثيق؛ ولا توجد أي منها من مستخدم آخر.',
+          '**المجتمع.** يعرض المستودع ' + st.ar('nekoni') + ' نجمة على GitHub، وكان منشور Show HN بتاريخ 24 مارس 2026 يحمل نقطة واحدة وبلا تعليقات عندما قرأته PromptQuorum.',
         ],
       },
       whoShouldUse: {
@@ -1593,13 +1777,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: 'ما لم نتمكن من التحقق منه',
+        title: 'ما لم تتمكن PromptQuorum من التحقق منه',
         items: [
           '**السرعة والجودة.** لم يشغّل PromptQuorum الوكيل، ولذلك لا تُقيَّم جودة الإجابات ولا زمن الاستجابة ولا الحمل على حاسوبك؛ ولا تذكر الوثائق حدًا أدنى للعتاد.',
-          '**موثوقية الاتصال.** يقول المشروع إن الهاتف والوكيل يتصلان مباشرة؛ ولم يُختبر ما إذا كان ذلك يعمل من شبكات أخرى.',
+          '**استقرار الاتصال.** يقول المشروع إن الهاتف والوكيل يتصلان مباشرة؛ ولم تعثر PromptQuorum على خادم ترحيل (TURN) في ملفات المصدر الثلاثة التي قرأتها، ولم تختبر هل تعمل الاتصالات من شبكات أخرى أو مقيِّدة.',
           '**الأمان.** تصميم المصادقة موثّق، لكن لا يُذكر تدقيق مستقل في المستودع ولا على الموقع، ولم يراجع PromptQuorum الشيفرة.',
           '**نضج المشروع.** أُنشئ المستودع في مارس 2026 ويُظهر إصدارًا موسومًا واحدًا ومساهمًا واحدًا، ولذلك فإن الصيانة طويلة الأمد غير معروفة.',
-          '**التقييمات.** لم تُظهر صفحة App Store أي تقييمات للمستخدمين في 24 أكتوبر 2026.',
+          '**التقييمات.** لم تعرض صفحة App Store الأمريكية أي تقييمات للمستخدمين في 22 ديسمبر 2026.',
+          '**التغطية المستقلة.** بحثت PromptQuorum بالإنجليزية والكورية واليابانية والألمانية في 22 ديسمبر 2026 ولم تجد مراجعة عملية لـ Nekoni خارج صفحات المشروع نفسه وصفحات PromptQuorum؛ ومنشور Show HN هو إعلان المشروع نفسه.',
         ],
       },
       vsAlternatives: {
@@ -1608,6 +1793,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'المنافسون والبدائل',
         columns: ['التطبيق', 'المنصات', 'السعر / الرخصة', 'الفرق الأبرز'],
         rows: [
+          { 'التطبيق': '[LM Mini](/ar/power-local-llm/lm-mini-review)', 'المنصات': 'iPhone وiPad وMac وAndroid', 'السعر / الرخصة': 'مجاني؛ وPro بشراء داخل التطبيق / نواة MIT بحسب المطوّر', 'الفرق الأبرز': 'تطبيق دردشة يشغّل النماذج على الجهاز أو يتصل بخادم LM Studio أو Ollama أو Jan الخاص بك' },
           { 'التطبيق': '[LocalGhost](/ar/power-local-llm/localghost-review)', 'المنصات': 'خادم Linux وتطبيق Android', 'السعر / الرخصة': 'مجاني / MIT', 'الفرق الأبرز': 'خادم ذكاء اصطناعي شخصي يحتفظ بالصور والملاحظات والملاحظات الصوتية، وعميله الوحيد تطبيق Android' },
           { 'التطبيق': '[Odysseus](/ar/power-local-llm/odysseus-review)', 'المنصات': 'Windows وmacOS وLinux', 'السعر / الرخصة': 'مجاني / AGPL-3.0', 'الفرق الأبرز': 'مساحة عمل ذكاء اصطناعي مستضافة ذاتيًا للمحادثة والوكلاء والبحث والمستندات، تُستخدم من تطبيق سطح مكتب أو المتصفح' },
           { 'التطبيق': '[Khoj](/ar/power-local-llm/khoj-ai-second-brain-review)', 'المنصات': 'Windows وmacOS وLinux والويب', 'السعر / الرخصة': 'مجاني / AGPL 3.0', 'الفرق الأبرز': 'دماغ ثانٍ يبحث في ملاحظاتك ومستنداتك ويتزامن مع أدوات مثل Obsidian' },
@@ -1620,7 +1806,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'هل يعمل Nekoni على Windows أو Android؟', a: 'يدعم README تشغيل الوكيل على Windows عبر WSL2 فقط، ويذكر الموقع تطبيق Android بعبارة «coming soon» دون تاريخ. وتطبيق المتصفح هو البديل عن تطبيق iPhone.' },
           { q: 'ما النموذج الذي يستخدمه Nekoni؟', a: 'النموذج الافتراضي هو llama3.2 ويُسحب عبر Ollama. وتغيير إعداد OLLAMA_MODEL ثم تشغيل make pull ينقلك إلى نموذج Ollama آخر؛ ولم يختبر PromptQuorum نماذج أخرى.' },
-          { q: 'هل يحتاج إلى اتصال بالإنترنت؟', a: 'الاستدلال والتخزين محليان، لكن الهاتف والوكيل يجد أحدهما الآخر عبر خادم الإشارات العام للمشروع، ولذلك يحتاج كلاهما إلى الإنترنت عند الاتصال من خارج منزلك.' },
+          { q: 'هل يحتاج إلى اتصال بالإنترنت؟', a: 'الاستدلال والتخزين محليان، لكن الهاتف والوكيل يجد أحدهما الآخر عبر خادم الإشارة العام للمشروع، كما تذكر ملفات المصدر التي قرأتها PromptQuorum خادم STUN العام من Google؛ لذا يحتاج الطرفان إلى الإنترنت عند الاتصال من خارج المنزل.' },
+          { q: 'ما اللغات التي يدعمها Nekoni؟', a: 'تذكر Meta، مطوّرة النموذج الافتراضي Llama 3.2، أن اللغات المدعومة رسميًا هي الإنجليزية والألمانية والفرنسية والإيطالية والبرتغالية والهندية والإسبانية والتايلاندية، وتقول إن النموذج دُرِّب على لغات أكثر من هذه الثماني. العربية واليابانية والكورية والصينية ليست في هذه القائمة، ولم تختبر PromptQuorum أي نموذج. ويذكر App Store أن واجهة تطبيق iPhone بالإنجليزية فقط؛ ويمكن اختيار نموذج Ollama آخر عبر OLLAMA_MODEL.' },
+          { q: 'هل يجب أن يبقى حاسوبي قيد التشغيل لاستخدام Nekoni؟', a: 'بحسب وثيقة بنية المشروع، يتصل الوكيل إلى الخارج بخادم الإشارة ويصل إليه الهاتف عبر هذا الاتصال؛ لذا يجب أن يكون الوكيل قيد التشغيل على حاسوبك أثناء المحادثة. ولا تصف وثائق الإعداد والبنية التي قرأتها PromptQuorum أي خيار مستضاف، ولم تختبر PromptQuorum السلوك في وضع السكون.' },
           { q: 'كيف أوقفه أو أعيد تشغيله؟', a: 'يذكر README الأمر `cd ~/.nekoni && make down` لإيقاف الوكيل والأمر `cd ~/.nekoni && make up` لتشغيله من جديد.' },
         ],
       },
@@ -1628,16 +1816,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'Nekoni طريقة رشيقة بترخيص MIT لوضع وكيل Ollama محلي وبحث في المستندات وأوامر مجدولة خلف تطبيق iPhone، بتثبيت من سطر واحد ودون اشتراك. في المقابل هو مشروع حديث يبدو أنه من تطوير شخص واحد، وإصداره الموسوم الوحيد يعود إلى مارس 2026، وعميل الجوال متاح لـ iPhone فقط، وتصريحاته عن الخصوصية والأمان تستند إلى وثائق المشروع نفسه ولم تُختبر هنا. وهو يناسب المستضيفين الذاتيين الذين يشغّلون Docker وOllama أصلًا ويريدون وصولًا عن بُعد؛ ومن يحتاج إلى منتج مدقَّق أو جاهز لـ Android فعليه الانتظار أو الاطلاع على المستودع أولًا.',
+          'Nekoni طريقة بسيطة بترخيص MIT لوضع وكيل Ollama محلي وبحث في المستندات ومطالبات مجدولة خلف تطبيق iPhone، بتثبيت في سطر واحد ودون اشتراك. في المقابل هو مشروع حديث يبدو أنه من مطوّر واحد، وإصداره الموسوم الوحيد من مارس 2026، وتتعلق آخر إيداعاته (أكتوبر 2026) بنشر خادم الإشارة وتثبيت إصدار Node.js، والعميل المحمول متاح لـ iPhone فقط بواجهة إنجليزية فقط، وتستند إقرارات الخصوصية والأمان إلى وثائق المشروع نفسه ولم تُختبر هنا؛ كما أن سياسة الخصوصية لا تذكر خادم STUN من Google الذي تذكره ملفات المصدر. يناسب من يشغّلون Docker وOllama أصلًا ويريدون وصولًا عن بُعد؛ ومن يحتاج منتجًا مدقَّقًا أو يدعم Android فعليه الانتظار أو فحص المستودع أولًا.',
       },
       sources: {
         id: 'sources',
         title: 'المصادر',
         items: [
-          '[Nekoni في App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — الوصف والإصدار والبائع والمتطلبات والسعر، روجعت في 24 أكتوبر 2026.',
-          '[موقع Nekoni](https://nekoni.dev) — قائمة الميزات وأمر التثبيت وملاحظات المنصات، روجعت في 24 أكتوبر 2026.',
-          '[Nekoni على GitHub](https://github.com/nekonihq/nekoni) — README وسكربت التثبيت ووثائق الإعداد والإعدادات والأمان والرخصة وسجل الإيداعات، روجعت في 24 أكتوبر 2026.',
-          '[سياسة خصوصية Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — جمع البيانات وخادم الإشارات واستخدام الكاميرا، آخر تحديث في 21 مارس 2026.',
+          '[Nekoni في App Store](https://apps.apple.com/us/app/nekoni/id6760954228) — الوصف والإصدار والبائع والمتطلبات والسعر وملصق الخصوصية، قُرئت في 22 ديسمبر 2026، إضافة إلى استعلام iTunes من Apple لمتاجر الولايات المتحدة وألمانيا واليابان وكوريا والبرازيل، قُرئ في 22 ديسمبر 2026.',
+          '[موقع Nekoni](https://nekoni.dev) — قائمة الميزات وأمر التثبيت وملاحظات المنصات، قُرئت في 22 ديسمبر 2026.',
+          '[Nekoni على GitHub](https://github.com/nekonihq/nekoni) — README وسكربت التثبيت ووثائق الإعداد والتهيئة والبنية والأمان وSECURITY.md والترخيص والإيداعات والمشكلات والإصدارات (واجهة GitHub البرمجية)، قُرئت في 22 ديسمبر 2026.',
+          '[سياسة خصوصية Nekoni](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — جمع البيانات وخادم الإشارة واستخدام الكاميرا، بتاريخ 21 مارس 2026، قُرئت في 22 ديسمبر 2026.',
+          'إعدادات WebRTC في الشيفرة المصدرية: [ملف peer.py للوكيل](https://github.com/nekonihq/nekoni/blob/main/apps/agent/src/nekoni_agent/webrtc/peer.py) و[ملف useWebRTC.ts لتطبيق iPhone](https://github.com/nekonihq/nekoni/blob/main/apps/mobile/src/hooks/useWebRTC.ts) و[ملف useWebRTC.ts لتطبيق الويب](https://github.com/nekonihq/nekoni/blob/main/apps/web/src/hooks/useWebRTC.ts)، قُرئت في 22 ديسمبر 2026.',
+          '[منشور Show HN على Hacker News](https://news.ycombinator.com/item?id=47507998) و[نسخته على hnshowcase.com](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) — إعلان المشروع نفسه، قُرئا في 22 ديسمبر 2026.',
+          '[بطاقة نموذج Llama 3.2](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md) و[صفحة llama3.2 في مكتبة Ollama](https://ollama.com/library/llama3.2) — اللغات المدعومة وحجم النموذج الافتراضي، قُرئتا في 22 ديسمبر 2026.',
         ],
       },
       relatedReading: {
@@ -1647,6 +1838,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[مراجعة LocalGhost](/ar/power-local-llm/localghost-review) — خادم ذكاء اصطناعي شخصي على عتادك الخاص مع تطبيق Android.',
           '[مراجعة Odysseus](/ar/power-local-llm/odysseus-review) — مساحة عمل ذكاء اصطناعي مستضافة ذاتيًا للمحادثة والوكلاء والمستندات.',
           '[مراجعة Khoj](/ar/power-local-llm/khoj-ai-second-brain-review) — دماغ ثانٍ يبحث في ملاحظاتك ومستنداتك.',
+          '[مراجعة LM Mini](/ar/power-local-llm/lm-mini-review) — تطبيق دردشة يشغّل النماذج على الجهاز أو يتصل بخادم Ollama أو LM Studio الخاص بك.',
+          '[دليل الذكاء الاصطناعي المحلي على iPhone](/ar/power-local-llm/local-ai-on-iphone-guide) — ما الذي يعمل على iPhone وما التطبيقات التي يغطيها الدليل.',
           '[دليل برامج LLM المحلية](/ar/directory) — الفهرس الكامل لأدوات الذكاء الاصطناعي المحلية.',
         ],
       },
@@ -1656,14 +1849,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/nekoni-review-hero-zh.webp',
     title: 'Nekoni 评测：可从 iPhone 访问的自托管 AI 智能体',
     seoTitle: 'Nekoni 评测：iPhone 可用的自托管 AI 智能体',
     intro:
-      'Nekoni 是一个采用 MIT 许可证的自托管 AI 智能体：你在自己的 Mac 或 Linux 电脑上配合 Ollama 运行它，再通过 iPhone 应用或浏览器，经 WebRTC 直连与它对话。本评测依据该项目的网站、GitHub 仓库和 App Store 页面（2026 年 10 月 24 日核对），PromptQuorum 未进行实际上手测试。',
+      'Nekoni 是一个采用 MIT 许可证的自托管 AI 智能体：你在自己的 Mac 或 Linux 电脑上配合 Ollama 运行它，再通过 iPhone 应用或浏览器，经 WebRTC 直连与它对话。本评测依据该项目的网站、GitHub 仓库、App Store 页面和隐私政策（于 2026 年 12 月 22 日读取），仓库最新一次提交的日期为 2026 年 10 月 24 日。PromptQuorum 未进行实际上手测试。',
     metaDescription:
       'Nekoni 评测：在自己电脑上用 Ollama 运行、经 WebRTC 与 iPhone 应用或浏览器直连的自托管 AI 智能体。MIT 许可证、免费，未经测试。',
     twitterDescription:
@@ -1686,19 +1879,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni（iPhone 应用 2.0，仓库于 2026 年 10 月 24 日更新）是一个自托管 AI 智能体，运行在你自己的电脑上，你可以从 iPhone 或浏览器与它对话。** 它免费、采用 MIT 许可证，在 macOS 或 Linux 上用一条终端命令即可安装，本文所有说明均来自其网站、仓库和 App Store 页面。',
+      '**Nekoni（iPhone 应用 2.0，仓库提交日期 2026 年 10 月 24 日）是一个自托管 AI 智能体，运行在你自己的电脑上，你可以从 iPhone 或浏览器与它对话。** 它免费、采用 MIT 许可证；PromptQuorum 于 2026 年 12 月 22 日读取了其来源，但未进行测试。',
     quickAnswerTop: {
       zh: {
         question: 'Nekoni 会把我的对话留在自己的硬件上吗？',
         answer:
-          '据项目介绍，会：推理由你自己电脑上的 Ollama 完成，手机与智能体通过 WebRTC 直连通道通信，唯一的公共服务是交换连接建立数据的信令服务器。隐私政策称开发者不收集消息、账号、分析数据或广告数据；这些是项目自己的声明，PromptQuorum 未予核实。',
+          '据项目介绍，是的：推理在你自己电脑上的 Ollama 中运行，手机与智能体通过 WebRTC 直连通道通信，项目自身运营的公开服务只有一个交换连接建立数据的信令服务器（源文件中还列出了 Google 的公共 STUN 服务器）。隐私政策称开发者不收集消息、账户、分析或广告数据；这些是项目的自我声明，PromptQuorum 未予验证。',
         bullets: [
           '可与你通过 Ollama 运行的任何模型对话，默认模型为 llama3.2。',
           '知识库可回答你上传的 PDF、Office、HTML 和图片文件相关的问题。',
           '技能是带名称的提示词模板，可按 cron 计划运行。',
           '手机只需配对一次：扫描二维码，并在仪表盘中批准。',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1709,8 +1902,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '上手步骤', anchor: 'getting-started' },
       { label: '来源已证实的功能', anchor: 'key-features' },
       { label: '数据流向与隐私', anchor: 'privacy' },
+      { label: '项目活跃度', anchor: 'project-activity' },
       { label: '适合哪些人', anchor: 'who-should-use' },
-      { label: '我们未能核实的内容', anchor: 'who-should-not-use' },
+      { label: 'PromptQuorum 未能核实的内容', anchor: 'who-should-not-use' },
       { label: '竞品与替代方案', anchor: 'vs-alternatives' },
       { label: '常见问题', anchor: 'faq' },
       { label: '结论', anchor: 'verdict' },
@@ -1727,14 +1921,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '你在家里运行一条安装命令，用手机扫描二维码，之后就能随时随地与本地模型对话、就文档提问，并安排定期运行的提示词。' },
         ],
         items: [
-          '维护情况：仓库在 2026 年 10 月 24 日前仍有提交，但唯一的标记版本是 2026 年 3 月 27 日的 v0.1.0，iPhone 应用 2.0 发布于 2026 年 4 月 6 日，因此不触发停止维护警告。',
+          '维护情况：仓库最新一次提交的日期为 2026 年 10 月 24 日，比 PromptQuorum 于 2026 年 12 月 22 日读取早 59 天，因此不显示项目停更警告。唯一带标签的发布版本是 2026 年 3 月 27 日的 v0.1.0，iPhone 应用 2.0 的日期为 2026 年 4 月 6 日。',
           '安装：在 macOS 或 Linux（Windows 通过 WSL2）上用一条命令配置 Docker、Ollama 和约 4 GB 的模型。',
           '客户端：App Store 上的 iPhone 应用和一个浏览器应用；网站标注 Android 版“即将推出”。',
           '费用：免费，代码采用 MIT 许可证。',
           '开发者：网站未署名；App Store 的销售方与提交记录的作者是同一个人。',
         ],
         callouts: [
-          { type: 'note', text: '本评测依据网站、仓库和 App Store 页面（2026 年 10 月 24 日核对）。PromptQuorum 未安装或测试 Nekoni，因此不评估速度、回答质量和连接可靠性。' },
+          { type: 'note', text: '本评测依据网站、仓库、App Store 页面和隐私政策（于 2026 年 12 月 22 日读取）。PromptQuorum 未安装也未测量 Nekoni，因此不评估速度、回答质量和连接稳定性。' },
         ],
       },
       overview: {
@@ -1743,6 +1937,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Nekoni 是一个自托管 AI 智能体，由 Python 智能体、网页仪表盘和信令服务器组成，客户端是 React Native 的 iPhone 应用和一个浏览器应用。** 智能体用 Ollama 做推理、ChromaDB 检索你的文档、SQLite 存储数据，仓库自称是包含五个应用的单体仓库。',
           '网站没有署名开发者。App Store 将销售方列为 Denys Malykhin，仓库提交的作者也是同一名字，其 [GitHub 个人主页](https://github.com/malykhin)指向 nekoni.dev。同一 GitHub 组织还发布了另一个名为 murmur 的项目（面向树莓派的蓝牙 Shell），它与 PromptQuorum 评测过的 AI 音乐应用 [Murmur](/zh/power-local-llm/murmur-review) 是不同的产品。',
+          '用户名为 denysm 的 Show HN 帖子发布了该项目。[hnshowcase.com 镜像](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud)将其日期记为 2026 年 3 月 24 日，PromptQuorum 于 2026 年 12 月 22 日读取时，[Hacker News 条目](https://news.ycombinator.com/item?id=47507998)为 1 分、无评论。',
         ],
       },
       getIt: {
@@ -1757,10 +1952,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '选项': '浏览器', '获取方式': '[app.nekoni.dev](https://app.nekoni.dev)，与同一智能体配对的网页应用' },
           { '选项': 'Android', '获取方式': '网站标注“coming soon”；未找到应用商店页面' },
           { '选项': '网站', '获取方式': '[nekoni.dev](https://nekoni.dev)' },
-          { '选项': '隐私政策', '获取方式': '[仓库中的 PRIVACY.md](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md)，最后更新于 2026 年 3 月 21 日；网站没有单独的隐私页面' },
+          { '选项': '隐私政策', '获取方式': '[仓库中的 PRIVACY.md](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md)，日期为 2026 年 3 月 21 日；网站没有单独的隐私页面' },
           { '选项': '源代码', '获取方式': '[github.com/nekonihq/nekoni](https://github.com/nekonihq/nekoni)，MIT 许可证' },
         ],
-        note: '需要终端和管理员权限：安装程序会在缺少时补装 Docker、uv 和 Ollama。iPhone 应用是普通的 App Store 安装，但没有在家中运行的智能体就毫无用处。评测版本：iPhone 应用 2.0（2026 年 4 月 6 日发布，47.9 MB，需要 iOS 15.1 或更高）；仓库只有一个标记版本 v0.1.0，没有可下载的二进制文件。',
+        note: '需要终端和管理员权限：若缺少 Docker、uv 和 Ollama，安装程序会补装。iPhone 应用是普通的 App Store 安装，但家里的智能体没有运行时毫无用处。评测的版本为 iPhone 应用 2.0（美国 App Store 发布日期 2026 年 4 月 6 日，47.9 MB，iOS 15.1 或更高，界面仅有英文）；仓库只有一个带标签的发布版本 v0.1.0，没有可下载的二进制文件。',
       },
       requirements: {
         id: 'requirements',
@@ -1769,11 +1964,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: ['**智能体需要 macOS 或 Linux（Windows 通过 WSL2）、Docker，以及默认模型所需的约 4 GB 可用磁盘空间。**'],
         columns: ['项目', '来源说明'],
         rows: [
-          { '项目': '操作系统', '来源说明': '智能体支持 macOS 或 Linux；据 README，Windows 需通过 WSL2。安装脚本中的 Windows 提示指向 install.ps1，该脚本在 2026 年 10 月 24 日于 [nekoni.dev](https://nekoni.dev) 返回 404 错误' },
+          { '项目': '操作系统', '来源说明': '智能体需要 macOS 或 Linux，Windows 据 README 通过 WSL2。安装程序中针对 Windows 的提示指向 install.ps1 脚本，该脚本于 2026 年 12 月 22 日在 [nekoni.dev](https://nekoni.dev) 返回 404 错误' },
           { '项目': '软件', '来源说明': 'Docker（脚本在 macOS 上通过 Homebrew、在 Linux 上通过 [get.docker.com](https://get.docker.com) 安装）、uv 和 Ollama；macOS 上若没有 Homebrew，脚本会中止' },
-          { '项目': '模型', '来源说明': '默认 llama3.2，约占 4 GB 磁盘；可通过 OLLAMA_MODEL 设置更改' },
-          { '项目': 'iPhone', '来源说明': '据 App Store，需要 iOS 15.1 或更高；相机用于扫描配对二维码' },
-          { '项目': '网络', '来源说明': '配对在本地网络中进行一次；之后手机与智能体通过项目的公共信令服务器互相找到对方' },
+          { '项目': '模型', '来源说明': '默认为 llama3.2（Ollama 库将默认的 3B 版本标为 2.0 GB），README 预留约 4 GB 磁盘；可通过 OLLAMA_MODEL 设置更改' },
+          { '项目': 'iPhone', '来源说明': '据 App Store 为 iOS 15.1 或更高；页面注明界面仅有英文；用摄像头扫描配对二维码' },
+          { '项目': '网络', '来源说明': '配对只需在本地网络中进行一次；之后手机与智能体通过项目的公共信令服务器互相发现，源文件中还列出了 Google 的公共 STUN 服务器（见数据流与隐私）' },
+          { '项目': '运行条件', '来源说明': '据架构文档，智能体会向外连接信令服务器，手机经此路径找到它，因此智能体必须在你的电脑上保持运行（README：make up 和 make down）' },
         ],
         note: '文档没有给出 RAM、GPU 或 CPU 要求，你的电脑能运行多大的模型取决于所选的 Ollama 模型，文中并未说明。',
       },
@@ -1805,11 +2001,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '数据流向与隐私',
         content: [
-          '**隐私政策（最后更新于 2026 年 3 月 21 日）称，应用和开发者不收集消息、姓名、电子邮件、位置、分析数据或广告数据。** 聊天记录保存在 iPhone 上，Ed25519 身份密钥存放在 iOS 钥匙串中，文档和日志留在运行智能体的机器上。',
+          '**日期为 2026 年 3 月 21 日的隐私政策称，应用和开发者不收集消息、姓名、电子邮件、位置、分析数据或广告数据。** App Store 页面显示隐私标签 “Data Not Collected”，并注明 Apple 未验证开发者的回答。聊天记录保存在 iPhone 上，Ed25519 身份密钥存放在 iOS 钥匙串中，文档和日志留在运行智能体的机器上。',
           '项目称其唯一的公共组件是自己运营的信令服务器。据政策所述，它只交换 WebRTC 建立连接所需的数据（SDP 和 ICE），不记录也不保存超出当前会话的数据；连接建立后，消息经手机与智能体之间的加密通道传输。安全文档补充说，每条信令消息都带签名，智能体接受消息前会先完成四步双向认证。相机仅用于扫描配对二维码。',
+          '有两点超出了政策正文。项目的安全政策文件称，聊天流量通过 WebRTC 数据通道使用 DTLS 进行端到端加密。此外，在 PromptQuorum 读取的三个源文件（智能体的 peer.py 以及 iPhone 应用和网页应用的 useWebRTC.ts）中，WebRTC 配置列出了 Google 的公共 STUN 服务器 stun.l.google.com:19302，没有中继（TURN）服务器；在 WebRTC 中，STUN 服务器通常用于获知设备的公网地址。隐私政策只提到 signal.nekoni.dev。',
         ],
         callouts: [
           { type: 'note', text: '这些是项目自己的声明，而非审计结果，PromptQuorum 未检查网络流量。政策谈的是移动应用，没有提到托管的浏览器应用。' },
+        ],
+      },
+      projectActivity: {
+        id: 'project-activity',
+        title: '项目活跃度',
+        content: ['**仓库最新一次提交的日期为 2026 年 10 月 24 日，比 PromptQuorum 于 2026 年 12 月 22 日读取早 59 天；最近一次更新超过 90 天时，PromptQuorum 会显示项目停更警告。**'],
+        items: [
+          '**仓库。** 创建于 2026 年 3 月 21 日，有 1 位贡献者和 1 个带标签的发布版本，即 2026 年 3 月 27 日的 v0.1.0，没有可下载文件（GitHub，于 2026 年 12 月 22 日读取）。',
+          '**最近的提交。** 2026 年 10 月 23 日和 24 日的提交修改了信令服务器的部署脚本，并在两个 Dockerfile 和 package.json 中固定了已修补的 Node.js 版本；提交说明提到 CVE-2026-111497。最近一次新增功能或修改文档的提交是 2026 年 4 月 20 日和 21 日（Docling 文档解析）。',
+          '**iPhone 应用。** App Store 显示版本 2.0，美国商店的发布日期为 2026 年 4 月 6 日，德国商店为 2026 年 7 月 27 日（Apple 的 iTunes 查询，于 2026 年 12 月 22 日读取）。',
+          '**议题。** 13 个未关闭的议题均由创建仓库提交的账号于 2026 年 3 月 25 日提出，是新工具和文档等小任务清单；没有来自其他用户的议题。',
+          '**社区。** 仓库有 ' + st.zh('nekoni') + ' 个 GitHub 星标，2026 年 3 月 24 日的 Show HN 帖子在 PromptQuorum 读取时为 1 分、无评论。',
         ],
       },
       whoShouldUse: {
@@ -1823,13 +2032,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: '我们未能核实的内容',
+        title: 'PromptQuorum 未能核实的内容',
         items: [
           '**速度与质量。** PromptQuorum 未运行该智能体，因此不评估回答质量、响应时间和对电脑的负载；文档也未给出最低硬件要求。',
-          '**连接可靠性。** 项目称手机与智能体直接连接；从其他网络是否可行，未经测试。',
+          '**连接稳定性。** 项目称手机与智能体直接连接；PromptQuorum 在读取的三个源文件中没有找到中继（TURN）服务器，也没有测试从其他网络或受限网络能否连接。',
           '**安全性。** 认证设计有文档说明，但仓库和网站均未列出独立审计，PromptQuorum 也未审阅代码。',
           '**项目成熟度。** 仓库创建于 2026 年 3 月，只有一个标记版本，贡献者列表中只有一人，长期维护情况未知。',
-          '**评分。** 2026 年 10 月 24 日，App Store 页面没有用户评分。',
+          '**评分。** 美国 App Store 页面在 2026 年 12 月 22 日没有用户评分。',
+          '**独立报道。** PromptQuorum 于 2026 年 12 月 22 日用英语、韩语、日语和德语搜索，除项目自身页面和 PromptQuorum 的页面外，没有找到关于 Nekoni 的实际使用评测；Show HN 帖子是项目自己的发布公告。',
         ],
       },
       vsAlternatives: {
@@ -1838,6 +2048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '竞品与替代方案',
         columns: ['应用', '平台', '价格 / 许可证', '主要区别'],
         rows: [
+          { '应用': '[LM Mini](/zh/power-local-llm/lm-mini-review)', '平台': 'iPhone、iPad、Mac、Android', '价格 / 许可证': '免费；Pro 为应用内购买 / 开发者称核心为 MIT', '主要区别': '在设备上运行模型，或连接你自己的 LM Studio、Ollama 或 Jan 服务器的聊天应用' },
           { '应用': '[LocalGhost](/zh/power-local-llm/localghost-review)', '平台': 'Linux 服务器、Android 应用', '价格 / 许可证': '免费 / MIT', '主要区别': '保存照片、笔记和语音备忘的个人 AI 服务器，唯一的客户端是 Android 应用' },
           { '应用': '[Odysseus](/zh/power-local-llm/odysseus-review)', '平台': 'Windows、macOS、Linux', '价格 / 许可证': '免费 / AGPL-3.0', '主要区别': '用于对话、智能体、研究和文档的自托管 AI 工作区，可用桌面应用或浏览器访问' },
           { '应用': '[Khoj](/zh/power-local-llm/khoj-ai-second-brain-review)', '平台': 'Windows、macOS、Linux、网页', '价格 / 许可证': '免费 / AGPL 3.0', '主要区别': '检索你的笔记和文档的“第二大脑”，可与 Obsidian 等工具同步' },
@@ -1850,7 +2061,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Nekoni 能在 Windows 或 Android 上使用吗？', a: 'README 只支持智能体通过 WSL2 在 Windows 上运行，网站则把 Android 应用标为“coming soon”，没有给出日期。浏览器应用是 iPhone 应用的替代选择。' },
           { q: 'Nekoni 使用哪个模型？', a: '默认是通过 Ollama 获取的 llama3.2。修改 OLLAMA_MODEL 设置并运行 make pull 即可切换到其他 Ollama 模型；PromptQuorum 未测试其他模型。' },
-          { q: '需要联网吗？', a: '推理和存储在本地，但手机与智能体通过项目的公共信令服务器互相找到对方，因此在家庭网络之外连接时，两端都需要联网。' },
+          { q: '需要联网吗？', a: '推理和存储在本地，但手机与智能体通过项目的公共信令服务器互相发现，PromptQuorum 读取的源文件中还列出了 Google 的公共 STUN 服务器；因此从家以外的地方连接时，两端都需要访问互联网。' },
+          { q: 'Nekoni 支持哪些语言？', a: '默认模型 Llama 3.2 的开发者 Meta 列出的官方支持语言为英语、德语、法语、意大利语、葡萄牙语、印地语、西班牙语和泰语，并称模型训练所用的语言多于这八种。中文、日语、韩语和阿拉伯语不在这份清单中，PromptQuorum 没有测试任何模型。App Store 注明 iPhone 应用的界面仅有英文；可通过 OLLAMA_MODEL 指定其他 Ollama 模型。' },
+          { q: '使用 Nekoni 时电脑必须一直开着吗？', a: '据项目的架构文档，智能体会向外连接信令服务器，手机通过这条连接找到它，因此聊天时智能体必须在你的电脑上运行。PromptQuorum 读取的安装和架构文档没有描述托管选项，PromptQuorum 也没有测试休眠状态下的行为。' },
           { q: '如何停止或重启？', a: 'README 给出的命令是：用 `cd ~/.nekoni && make down` 停止智能体，用 `cd ~/.nekoni && make up` 重新启动。' },
         ],
       },
@@ -1858,16 +2071,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'Nekoni 是一种精简、采用 MIT 许可证的方式，可把本地 Ollama 智能体、文档检索和定时提示词放在 iPhone 应用背后，一行命令安装，无需订阅。另一方面，它是一个看起来出自单个开发者的新项目，唯一的标记版本是 2026 年 3 月的，移动客户端只有 iPhone 版，隐私和安全方面的说法依据项目自己的文档，本次未经测试。它适合已经运行 Docker 和 Ollama、希望远程访问的自托管用户；需要经过审计或支持 Android 的产品的人，应先等待或查看仓库。',
+          'Nekoni 是一种简单、采用 MIT 许可证的方式，把本地 Ollama 智能体、文档检索和定时提示词放在 iPhone 应用背后，一行命令即可安装，无需订阅。另一方面，它是一个看似出自单个开发者之手的年轻项目，唯一带标签的发布版本是 2026 年 3 月的；最近的提交（2026 年 10 月）涉及信令服务器的部署和 Node.js 版本的固定；移动客户端只有界面仅为英文的 iPhone 版；隐私和安全说明依据项目自己的文档，此处未经测试，而且隐私政策没有提到源文件中列出的 Google STUN 服务器。它适合已经在运行 Docker 和 Ollama、想要远程访问的自托管用户；需要经过审计或支持 Android 的产品的人，应先等待或先查看仓库。',
       },
       sources: {
         id: 'sources',
         title: '来源',
         items: [
-          '[App Store 上的 Nekoni](https://apps.apple.com/us/app/nekoni/id6760954228) — 描述、版本、销售方、要求和价格，2026 年 10 月 24 日核对。',
-          '[Nekoni 网站](https://nekoni.dev) — 功能列表、安装命令和平台说明，2026 年 10 月 24 日核对。',
-          '[GitHub 上的 Nekoni](https://github.com/nekonihq/nekoni) — README、安装脚本、安装/配置/安全文档、许可证和提交历史，2026 年 10 月 24 日核对。',
-          '[Nekoni 隐私政策](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — 数据收集、信令服务器和相机使用，最后更新于 2026 年 3 月 21 日。',
+          '[App Store 上的 Nekoni](https://apps.apple.com/us/app/nekoni/id6760954228) — 描述、版本、卖家、要求、价格和隐私标签，于 2026 年 12 月 22 日读取；另有 Apple 针对美国、德国、日本、韩国和巴西商店的 iTunes 查询，于 2026 年 12 月 22 日读取。',
+          '[Nekoni 网站](https://nekoni.dev) — 功能列表、安装命令和平台说明，于 2026 年 12 月 22 日读取。',
+          '[GitHub 上的 Nekoni](https://github.com/nekonihq/nekoni) — README、安装脚本、安装、配置、架构和安全文档、SECURITY.md、许可证、提交、议题和发布版本（GitHub API），于 2026 年 12 月 22 日读取。',
+          '[Nekoni 隐私政策](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — 数据收集、信令服务器和摄像头使用，日期为 2026 年 3 月 21 日，于 2026 年 12 月 22 日读取。',
+          '源代码中的 WebRTC 配置：[智能体的 peer.py](https://github.com/nekonihq/nekoni/blob/main/apps/agent/src/nekoni_agent/webrtc/peer.py)、[iPhone 应用的 useWebRTC.ts](https://github.com/nekonihq/nekoni/blob/main/apps/mobile/src/hooks/useWebRTC.ts) 和[网页应用的 useWebRTC.ts](https://github.com/nekonihq/nekoni/blob/main/apps/web/src/hooks/useWebRTC.ts)，于 2026 年 12 月 22 日读取。',
+          '[Hacker News 上的 Show HN 帖子](https://news.ycombinator.com/item?id=47507998)及其 [hnshowcase.com 镜像](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) — 项目自己的发布公告，于 2026 年 12 月 22 日读取。',
+          '[Llama 3.2 模型卡](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md)和 [Ollama 库的 llama3.2 页面](https://ollama.com/library/llama3.2) — 支持的语言和默认模型大小，于 2026 年 12 月 22 日读取。',
         ],
       },
       relatedReading: {
@@ -1877,6 +2093,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LocalGhost 评测](/zh/power-local-llm/localghost-review) — 运行在自有硬件上的个人 AI 服务器，配 Android 应用。',
           '[Odysseus 评测](/zh/power-local-llm/odysseus-review) — 用于对话、智能体和文档的自托管 AI 工作区。',
           '[Khoj 评测](/zh/power-local-llm/khoj-ai-second-brain-review) — 检索你的笔记和文档的第二大脑。',
+          '[LM Mini 评测](/zh/power-local-llm/lm-mini-review) — 在设备上运行模型，或连接你自己的 Ollama 或 LM Studio 服务器的聊天应用。',
+          '[iPhone 本地 AI 指南](/zh/power-local-llm/local-ai-on-iphone-guide) — iPhone 上能运行什么，以及该指南涵盖的应用。',
           '[本地 LLM 软件目录](/zh/directory) — 本地 AI 工具完整目录。',
         ],
       },
@@ -1886,14 +2104,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-24',
-    dateModified: '2026-10-24',
-    next_refresh_due: '2027-04-24',
+    dateModified: '2026-12-22',
+    next_refresh_due: '2027-06-22',
     theme: 'Overview & Reference',
     heroImage: '/images/nekoni-review-hero-ko.webp',
     title: 'Nekoni 리뷰: iPhone에서 접속하는 셀프 호스팅 AI 에이전트',
     seoTitle: 'Nekoni 리뷰: iPhone용 셀프 호스팅 AI 에이전트',
     intro:
-      'Nekoni는 MIT 라이선스의 셀프 호스팅 AI 에이전트입니다. 내 Mac 또는 Linux 컴퓨터에서 Ollama와 함께 실행하고, iPhone 앱이나 브라우저에서 WebRTC 직접 연결로 대화합니다. 이 리뷰는 프로젝트의 웹사이트, GitHub 저장소, App Store 페이지(2026년 10월 24일 확인)를 바탕으로 하며, PromptQuorum은 직접 사용해 보지 않았습니다.',
+      'Nekoni는 MIT 라이선스의 셀프 호스팅 AI 에이전트입니다. 내 Mac이나 Linux 컴퓨터에서 Ollama로 실행하고, iPhone 앱이나 브라우저에서 WebRTC 직접 연결로 대화합니다. 이 리뷰는 프로젝트의 웹사이트, GitHub 저장소, App Store 정보, 개인정보 처리방침을 2026년 12월 22일에 읽은 내용을 바탕으로 하며, 저장소의 최신 커밋은 2026년 10월 24일자입니다. PromptQuorum은 직접 사용해 보지 않았습니다.',
     metaDescription:
       'Nekoni 리뷰: 내 컴퓨터에서 Ollama를 실행하고 WebRTC로 iPhone 앱이나 브라우저와 직접 연결되는 셀프 호스팅 AI 에이전트. MIT, 무료, 미검증.',
     twitterDescription:
@@ -1916,19 +2134,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['llama3.2'],
     current_hardware_mentioned: ['iPhone', 'Mac'],
     leadAnswerBlock:
-      '**Nekoni(iPhone 앱 2.0, 저장소 2026년 10월 24일 갱신)는 내가 가진 컴퓨터에서 실행하고 iPhone이나 브라우저로 대화하는 셀프 호스팅 AI 에이전트입니다.** 무료이며 MIT 라이선스이고, macOS나 Linux에서 터미널 명령 한 줄로 설치하며, 여기 적은 내용은 모두 웹사이트, 저장소, App Store 페이지에서 가져왔습니다.',
+      '**Nekoni(iPhone 앱 2.0, 저장소 커밋 2026년 10월 24일)는 내가 소유한 컴퓨터에서 실행하고 iPhone이나 브라우저로 대화하는 셀프 호스팅 AI 에이전트입니다.** 무료이며 MIT 라이선스입니다. PromptQuorum은 2026년 12월 22일에 출처를 읽었지만 사용해 보지는 않았습니다.',
     quickAnswerTop: {
       ko: {
         question: 'Nekoni는 내 대화를 내 하드웨어 안에만 보관합니까?',
         answer:
-          '프로젝트 설명에 따르면 그렇습니다. 추론은 내 컴퓨터의 Ollama에서 실행되고, 휴대폰과 에이전트는 WebRTC 직접 채널로 통신하며, 공개된 서비스는 연결 설정 데이터를 주고받는 시그널링 서버뿐입니다. 개인정보 처리방침은 개발자가 메시지, 계정, 분석, 광고 데이터를 수집하지 않는다고 밝히지만, 이는 프로젝트 자체의 선언이며 PromptQuorum이 검증하지 않았습니다.',
+          '프로젝트 설명에 따르면 그렇습니다. 추론은 내 컴퓨터의 Ollama에서 실행되고, 휴대폰과 에이전트는 WebRTC 직접 채널로 통신하며, 프로젝트가 직접 운영하는 공개 서비스는 연결 설정 데이터를 주고받는 시그널링 서버뿐입니다(소스 파일에는 Google의 공개 STUN 서버도 적혀 있습니다). 개인정보 처리방침은 개발자가 메시지, 계정, 분석, 광고 데이터를 수집하지 않는다고 밝히지만, 이는 프로젝트 자체의 선언이며 PromptQuorum이 검증하지 않았습니다.',
         bullets: [
           'Ollama로 실행하는 모든 모델과 대화할 수 있으며 기본값은 llama3.2입니다.',
           '지식 베이스가 업로드한 PDF, Office, HTML, 이미지 파일에 관한 질문에 답합니다.',
           '스킬은 이름이 붙은 프롬프트 템플릿으로, cron 일정에 따라 실행할 수 있습니다.',
           '휴대폰은 QR 코드를 스캔하고 대시보드에서 승인하는 방식으로 한 번만 페어링합니다.',
         ],
-        updatedDate: '2026-10',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1939,8 +2157,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '시작하는 방법', anchor: 'getting-started' },
       { label: '출처로 확인된 기능', anchor: 'key-features' },
       { label: '데이터 흐름과 개인정보', anchor: 'privacy' },
+      { label: '프로젝트 활동 현황', anchor: 'project-activity' },
       { label: '이런 분께 적합합니다', anchor: 'who-should-use' },
-      { label: '확인하지 못한 사항', anchor: 'who-should-not-use' },
+      { label: 'PromptQuorum이 확인하지 못한 사항', anchor: 'who-should-not-use' },
       { label: '경쟁 제품과 대안', anchor: 'vs-alternatives' },
       { label: '자주 묻는 질문', anchor: 'faq' },
       { label: '결론', anchor: 'verdict' },
@@ -1957,14 +2176,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'plain-terms', text: '집에서 설치 명령을 한 번 실행하고 휴대폰으로 QR 코드를 스캔하면, 이후 어디서든 로컬 모델과 대화하고, 문서에 대해 질문하고, 반복 실행할 프롬프트를 예약할 수 있습니다.' },
         ],
         items: [
-          '유지 관리: 저장소에는 2026년 10월 24일까지 커밋이 있지만 태그된 릴리스는 2026년 3월 27일의 v0.1.0 하나뿐이고 iPhone 앱 2.0은 2026년 4월 6일 버전이므로, 중단된 프로젝트 경고는 적용하지 않습니다.',
+          '유지보수: 저장소의 최신 커밋은 2026년 10월 24일자로, PromptQuorum이 2026년 12월 22일에 읽기 59일 전입니다. 따라서 방치 프로젝트 경고는 표시하지 않습니다. 태그가 붙은 릴리스는 2026년 3월 27일의 v0.1.0뿐이며, iPhone 앱 2.0은 2026년 4월 6일자입니다.',
           '설치: macOS 또는 Linux(Windows는 WSL2 경유)에서 Docker, Ollama, 약 4GB 모델을 설정하는 명령 한 줄입니다.',
           '클라이언트: App Store의 iPhone 앱과 브라우저 앱이 있으며, Android는 “coming soon”으로 표기되어 있습니다.',
           '비용: 무료이며 코드는 MIT 라이선스입니다.',
           '제작자: 웹사이트에는 이름이 없으며, App Store 판매자와 커밋 작성자는 동일한 개인입니다.',
         ],
         callouts: [
-          { type: 'note', text: '이 리뷰는 웹사이트, 저장소, App Store 페이지(2026년 10월 24일 확인)를 바탕으로 합니다. PromptQuorum은 Nekoni를 설치하거나 측정하지 않았으므로 속도, 답변 품질, 연결 안정성은 평가하지 않습니다.' },
+          { type: 'note', text: '이 리뷰는 웹사이트, 저장소, App Store 정보, 개인정보 처리방침을 2026년 12월 22일에 읽은 내용을 바탕으로 합니다. PromptQuorum은 Nekoni를 설치하거나 측정하지 않았으므로 속도, 답변 품질, 연결 안정성은 평가하지 않습니다.' },
         ],
       },
       overview: {
@@ -1973,6 +2192,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Nekoni는 Python 에이전트, 웹 대시보드, 시그널링 서버로 구성된 셀프 호스팅 AI 에이전트이며, React Native iPhone 앱과 브라우저 앱이 클라이언트입니다.** 에이전트는 추론에 Ollama, 문서 검색에 ChromaDB, 데이터 저장에 SQLite를 사용하며, 저장소는 스스로를 앱 다섯 개로 이루어진 모노레포라고 설명합니다.',
           '웹사이트에는 제작자가 명시되어 있지 않습니다. App Store의 판매자는 Denys Malykhin이고, 저장소 커밋의 작성자도 같은 이름이며, 그의 [GitHub 프로필](https://github.com/malykhin)은 nekoni.dev를 가리킵니다. 같은 GitHub 조직은 Raspberry Pi용 블루투스 셸인 murmur라는 별도 프로젝트도 공개하는데, 이는 PromptQuorum이 리뷰한 AI 음악 앱 [Murmur](/ko/power-local-llm/murmur-review)와 다른 제품입니다.',
+          '사용자 이름 denysm의 Show HN 게시물로 프로젝트가 공개되었습니다. [hnshowcase.com 미러](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud)는 게시일을 2026년 3월 24일로 적고 있으며, PromptQuorum이 2026년 12월 22일에 읽을 때 [Hacker News 항목](https://news.ycombinator.com/item?id=47507998)은 1포인트에 댓글이 없었습니다.',
         ],
       },
       getIt: {
@@ -1987,10 +2207,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '옵션': '브라우저', '입수 방법': '[app.nekoni.dev](https://app.nekoni.dev), 같은 에이전트와 페어링하는 웹 앱' },
           { '옵션': 'Android', '입수 방법': '웹사이트에 “coming soon”으로 표기, 스토어 페이지는 찾지 못했습니다' },
           { '옵션': '웹사이트', '입수 방법': '[nekoni.dev](https://nekoni.dev)' },
-          { '옵션': '개인정보 처리방침', '입수 방법': '[저장소의 PRIVACY.md](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), 최종 갱신 2026년 3월 21일. 웹사이트에는 별도의 개인정보 페이지가 없습니다' },
+          { '옵션': '개인정보 처리방침', '입수 방법': '[저장소의 PRIVACY.md](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md), 2026년 3월 21일자. 웹사이트에는 별도의 개인정보 페이지가 없습니다' },
           { '옵션': '소스 코드', '입수 방법': '[github.com/nekonihq/nekoni](https://github.com/nekonihq/nekoni), MIT 라이선스' },
         ],
-        note: '터미널과 관리자 권한이 필요합니다. 설치 프로그램은 Docker, uv, Ollama가 없으면 추가로 설치합니다. iPhone 앱은 일반적인 App Store 설치이지만, 집에서 에이전트가 실행 중이지 않으면 쓸모가 없습니다. 확인한 버전: iPhone 앱 2.0(2026년 4월 6일 출시, 47.9MB, iOS 15.1 이상). 저장소의 태그된 릴리스는 v0.1.0 하나뿐이며 내려받을 바이너리는 없습니다.',
+        note: '터미널과 관리자 권한이 필요합니다. 설치 프로그램은 Docker, uv, Ollama가 없으면 추가합니다. iPhone 앱은 일반 App Store 설치이지만, 집에서 에이전트가 실행 중이 아니면 쓸모가 없습니다. 리뷰 대상 버전은 iPhone 앱 2.0(미국 App Store 출시일 2026년 4월 6일, 47.9 MB, iOS 15.1 이상, 화면 언어는 영어만)입니다. 저장소의 태그된 릴리스는 v0.1.0 하나뿐이며 내려받을 바이너리는 없습니다.',
       },
       requirements: {
         id: 'requirements',
@@ -1999,11 +2219,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: ['**에이전트에는 macOS 또는 Linux(Windows는 WSL2 경유), Docker, 기본 모델용 여유 디스크 약 4GB가 필요합니다.**'],
         columns: ['항목', '출처의 설명'],
         rows: [
-          { '항목': '운영 체제', '출처의 설명': '에이전트는 macOS 또는 Linux, Windows는 README에 따라 WSL2 경유. 설치 스크립트의 Windows 안내가 가리키는 install.ps1은 2026년 10월 24일 [nekoni.dev](https://nekoni.dev)에서 404 오류를 반환했습니다' },
+          { '항목': '운영체제', '출처의 설명': '에이전트는 macOS 또는 Linux, Windows는 README에 따르면 WSL2를 통해 사용합니다. 설치 프로그램의 Windows 안내가 가리키는 install.ps1 스크립트는 2026년 12월 22일 [nekoni.dev](https://nekoni.dev)에서 404 오류를 반환했습니다' },
           { '항목': '소프트웨어', '출처의 설명': 'Docker(스크립트가 macOS에서는 Homebrew, Linux에서는 [get.docker.com](https://get.docker.com)으로 설치), uv, Ollama. macOS에서 Homebrew가 없으면 스크립트가 중단됩니다' },
-          { '항목': '모델', '출처의 설명': '기본값 llama3.2, 디스크 약 4GB. OLLAMA_MODEL 설정으로 변경 가능' },
-          { '항목': 'iPhone', '출처의 설명': 'App Store 기준 iOS 15.1 이상. 카메라로 페어링 QR 코드를 스캔합니다' },
-          { '항목': '네트워크', '출처의 설명': '페어링은 로컬 네트워크에서 한 번 수행하며, 이후에는 프로젝트의 공개 시그널링 서버를 통해 휴대폰과 에이전트가 서로를 찾습니다' },
+          { '항목': '모델', '출처의 설명': '기본값은 llama3.2(Ollama 라이브러리는 기본 3B 빌드를 2.0 GB로 표기)이며, README는 디스크 약 4 GB를 예상합니다. OLLAMA_MODEL 설정으로 바꿀 수 있습니다' },
+          { '항목': 'iPhone', '출처의 설명': 'App Store 기준 iOS 15.1 이상. 한국 스토어에서도 가격은 무료이고 화면 언어는 영어만입니다(Apple iTunes 조회, 2026년 12월 22일에 읽음). 카메라로 페어링 QR 코드를 스캔합니다' },
+          { '항목': '네트워크', '출처의 설명': '페어링은 로컬 네트워크에서 한 번 수행하며, 이후에는 프로젝트의 공개 시그널링 서버를 통해 휴대폰과 에이전트가 서로를 찾습니다. 소스 파일에는 Google의 공개 STUN 서버도 적혀 있습니다(데이터 흐름과 개인정보 참조)' },
+          { '항목': '가동 조건', '출처의 설명': '아키텍처 문서에 따르면 에이전트는 시그널링 서버로 외부 연결을 맺고 휴대폰은 그 경로로 에이전트에 닿으므로, 에이전트가 내 컴퓨터에서 계속 실행 중이어야 합니다(README: make up, make down)' },
         ],
         note: '문서에는 RAM, GPU, CPU 요구 사항이 없습니다. 컴퓨터에서 어느 크기의 모델을 돌릴 수 있는지는 선택한 Ollama 모델에 따라 다르며 명시되어 있지 않습니다.',
       },
@@ -2035,11 +2256,24 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '데이터 흐름과 개인정보',
         content: [
-          '**2026년 3월 21일에 마지막으로 갱신된 개인정보 처리방침은 앱과 개발자가 메시지, 이름, 이메일, 위치, 분석, 광고 데이터를 수집하지 않는다고 밝힙니다.** 채팅 기록은 iPhone에, Ed25519 신원 키는 iOS 키체인에 저장되고, 문서와 로그는 에이전트를 실행하는 기기에 남습니다.',
+          '**2026년 3월 21일자 개인정보 처리방침에 따르면 앱과 개발자는 메시지, 이름, 이메일, 위치, 분석 데이터, 광고 데이터를 수집하지 않습니다.** App Store 정보에는 개인정보 라벨 "Data Not Collected"가 표시되며, 개발자의 응답을 Apple이 검증하지 않았다는 안내가 붙어 있습니다. 채팅 기록은 iPhone에, Ed25519 식별 키는 iOS 키체인에 저장되고, 문서와 로그는 에이전트를 실행하는 기기에 남습니다.',
           '프로젝트는 공개 구성 요소로 자체 운영하는 시그널링 서버 하나를 듭니다. 방침에 따르면 WebRTC 연결 설정 데이터(SDP와 ICE)만 교환하며 활성 세션 이후에는 데이터를 기록하거나 저장하지 않습니다. 연결 후 메시지는 휴대폰과 에이전트 사이의 암호화된 채널로 전달됩니다. 보안 문서는 모든 시그널링 메시지에 서명이 있고, 에이전트가 메시지를 받기 전에 4단계 상호 인증이 수행된다고 덧붙입니다. 카메라는 페어링 QR 코드를 스캔하는 데만 사용됩니다.',
+          '처리방침 본문을 넘어서는 내용이 두 가지 있습니다. 프로젝트의 보안 정책 파일은 채팅 트래픽이 WebRTC 데이터 채널에서 DTLS로 종단 간 암호화된다고 밝힙니다. 또 PromptQuorum이 읽은 소스 파일 세 개(에이전트의 peer.py와 iPhone 앱 및 웹 앱의 useWebRTC.ts)의 WebRTC 설정에는 Google의 공개 STUN 서버 stun.l.google.com:19302가 적혀 있고 중계(TURN) 서버는 없습니다. WebRTC에서 STUN 서버는 보통 기기의 공개 네트워크 주소를 알아내는 데 쓰입니다. 개인정보 처리방침이 언급하는 것은 signal.nekoni.dev뿐입니다.',
         ],
         callouts: [
           { type: 'note', text: '이는 프로젝트 자체의 선언이며 감사 결과가 아닙니다. PromptQuorum은 네트워크 트래픽을 점검하지 않았습니다. 방침은 모바일 앱을 다루며 호스팅되는 브라우저 앱은 언급하지 않습니다.' },
+        ],
+      },
+      projectActivity: {
+        id: 'project-activity',
+        title: '프로젝트 활동 현황',
+        content: ['**저장소의 최신 커밋은 2026년 10월 24일자로, PromptQuorum이 2026년 12월 22일에 읽기 59일 전입니다. PromptQuorum은 마지막 업데이트가 90일을 넘으면 방치 프로젝트 경고를 표시합니다.**'],
+        items: [
+          '**저장소.** 2026년 3월 21일에 생성되었고 기여자는 1명이며, 태그된 릴리스는 2026년 3월 27일의 v0.1.0 하나뿐이고 내려받을 파일은 없습니다(GitHub, 2026년 12월 22일에 읽음).',
+          '**최신 커밋.** 2026년 10월 23일과 24일의 커밋은 시그널링 서버의 배포 스크립트를 수정하고, 두 Dockerfile과 package.json에 패치된 Node.js 버전을 고정합니다. 커밋 메시지는 CVE-2026-111497을 언급합니다. 기능을 추가하거나 문서를 바꾼 가장 최근 커밋은 2026년 4월 20일과 21일자입니다(Docling 문서 분석).',
+          '**iPhone 앱.** App Store는 버전 2.0을 표시하며, 출시일은 미국 스토어 2026년 4월 6일, 독일 스토어 2026년 7월 27일입니다(Apple iTunes 조회, 2026년 12월 22일에 읽음).',
+          '**이슈.** 열려 있는 이슈 13건은 모두 2026년 3월 25일에 저장소의 커밋을 만든 계정이 새 도구, 문서 같은 작은 작업 목록으로 등록한 것이며, 다른 사용자가 올린 것은 없습니다.',
+          '**커뮤니티.** 저장소의 GitHub 스타는 ' + st.ko('nekoni') + '개이며, 2026년 3월 24일의 Show HN 게시물은 PromptQuorum이 읽을 때 1포인트에 댓글이 없었습니다.',
         ],
       },
       whoShouldUse: {
@@ -2053,13 +2287,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       },
       whoShouldNotUse: {
         id: 'who-should-not-use',
-        title: '확인하지 못한 사항',
+        title: 'PromptQuorum이 확인하지 못한 사항',
         items: [
           '**속도와 품질.** PromptQuorum은 에이전트를 실행하지 않았으므로 답변 품질, 응답 시간, 컴퓨터에 걸리는 부하는 평가하지 않았으며, 문서에는 최소 하드웨어 사양도 없습니다.',
-          '**연결 안정성.** 프로젝트는 휴대폰과 에이전트가 직접 연결된다고 설명하지만, 다른 네트워크에서 작동하는지는 테스트하지 않았습니다.',
+          '**연결 안정성.** 프로젝트는 휴대폰과 에이전트가 직접 연결된다고 설명합니다. PromptQuorum은 읽은 소스 파일 세 개에서 중계(TURN) 서버를 찾지 못했고, 다른 네트워크나 제한적인 네트워크에서 연결이 되는지는 시험하지 않았습니다.',
           '**보안.** 인증 설계는 문서화되어 있으나 저장소와 웹사이트 어디에도 독립 감사가 명시되어 있지 않고, PromptQuorum도 코드를 검토하지 않았습니다.',
           '**프로젝트 성숙도.** 저장소는 2026년 3월에 만들어졌고 태그된 릴리스가 하나이며 기여자도 한 명이어서, 장기적인 유지 관리 여부는 알 수 없습니다.',
-          '**평점.** 2026년 10월 24일 기준 App Store 페이지에는 사용자 평점이 없었습니다.',
+          '**평점.** 미국 App Store 정보에는 2026년 12월 22일 기준 사용자 평점이 없었습니다.',
+          '**독립적인 보도.** PromptQuorum은 2026년 12월 22일에 영어, 한국어, 일본어, 독일어로 검색했지만 프로젝트 자체 페이지와 PromptQuorum 페이지 외에는 Nekoni의 실사용 리뷰를 찾지 못했습니다. Show HN 게시물은 프로젝트 자체의 공지입니다.',
         ],
       },
       vsAlternatives: {
@@ -2068,6 +2303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '경쟁 제품과 대안',
         columns: ['앱', '플랫폼', '가격 / 라이선스', '핵심 차이점'],
         rows: [
+          { '앱': '[LM Mini](/ko/power-local-llm/lm-mini-review)', '플랫폼': 'iPhone, iPad, Mac, Android', '가격 / 라이선스': '무료, Pro는 인앱 구매 / 개발자에 따르면 코어는 MIT', '핵심 차이점': '기기에서 모델을 실행하거나 내 LM Studio, Ollama, Jan 서버에 연결하는 채팅 앱' },
           { '앱': '[LocalGhost](/ko/power-local-llm/localghost-review)', '플랫폼': 'Linux 서버, Android 앱', '가격 / 라이선스': '무료 / MIT', '핵심 차이점': '사진·메모·음성 메모를 보관하는 개인용 AI 서버로, 클라이언트는 Android 앱뿐' },
           { '앱': '[Odysseus](/ko/power-local-llm/odysseus-review)', '플랫폼': 'Windows, macOS, Linux', '가격 / 라이선스': '무료 / AGPL-3.0', '핵심 차이점': '채팅, 에이전트, 리서치, 문서를 위한 셀프 호스팅 AI 작업 공간으로, 데스크톱 앱이나 브라우저에서 사용' },
           { '앱': '[Khoj](/ko/power-local-llm/khoj-ai-second-brain-review)', '플랫폼': 'Windows, macOS, Linux, 웹', '가격 / 라이선스': '무료 / AGPL 3.0', '핵심 차이점': '메모와 문서를 검색하고 Obsidian 같은 도구와 동기화하는 세컨드 브레인' },
@@ -2080,7 +2316,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           { q: 'Nekoni는 Windows나 Android에서 작동합니까?', a: 'README는 에이전트의 Windows 지원을 WSL2 경유로만 안내하며, 웹사이트는 Android 앱을 날짜 없이 “coming soon”으로 표기합니다. iPhone 앱의 대안은 브라우저 앱입니다.' },
           { q: 'Nekoni는 어떤 모델을 사용합니까?', a: '기본값은 Ollama로 받는 llama3.2입니다. OLLAMA_MODEL 설정을 바꾸고 make pull을 실행하면 다른 Ollama 모델로 전환됩니다. PromptQuorum은 다른 모델을 테스트하지 않았습니다.' },
-          { q: '인터넷 연결이 필요합니까?', a: '추론과 저장은 로컬이지만, 휴대폰과 에이전트는 프로젝트의 공개 시그널링 서버를 통해 서로를 찾으므로 집 밖에서 접속할 때는 양쪽 모두 인터넷이 필요합니다.' },
+          { q: '인터넷 연결이 필요한가요?', a: '추론과 저장은 로컬이지만, 휴대폰과 에이전트는 프로젝트의 공개 시그널링 서버를 통해 서로를 찾고, PromptQuorum이 읽은 소스 파일에는 Google의 공개 STUN 서버도 적혀 있습니다. 따라서 집 밖에서 연결할 때는 양쪽 모두 인터넷 연결이 필요합니다.' },
+          { q: 'Nekoni는 한국어를 지원하나요?', a: '기본 모델 Llama 3.2를 만든 Meta는 공식 지원 언어로 영어, 독일어, 프랑스어, 이탈리아어, 포르투갈어, 힌디어, 스페인어, 태국어를 들고, 모델이 이 여덟 언어보다 더 많은 언어로 학습되었다고 설명합니다. 한국어, 일본어, 중국어, 아랍어는 이 목록에 없으며, PromptQuorum은 어떤 모델도 시험하지 않았습니다. 한국 App Store에서 iPhone 앱의 화면 언어는 영어만이고 가격은 무료입니다. OLLAMA_MODEL로 다른 Ollama 모델을 지정할 수도 있습니다.' },
+          { q: 'Nekoni를 쓰려면 컴퓨터를 계속 켜 두어야 하나요?', a: '프로젝트의 아키텍처 문서에 따르면 에이전트는 시그널링 서버로 외부 연결을 맺고 휴대폰은 그 연결을 통해 에이전트에 닿습니다. 따라서 채팅하는 동안 에이전트가 내 컴퓨터에서 실행 중이어야 합니다. PromptQuorum이 읽은 설치 문서와 아키텍처 문서에는 호스팅 옵션이 나오지 않으며, 절전 상태의 동작은 시험하지 않았습니다.' },
           { q: '어떻게 중지하거나 다시 시작합니까?', a: 'README는 `cd ~/.nekoni && make down`으로 에이전트를 중지하고 `cd ~/.nekoni && make up`으로 다시 시작하라고 안내합니다.' },
         ],
       },
@@ -2088,16 +2326,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'Nekoni는 로컬 Ollama 에이전트, 문서 검색, 예약 프롬프트를 iPhone 앱 뒤에 두는 간결한 MIT 라이선스 방법으로, 설치는 한 줄이고 구독도 없습니다. 반면 한 명의 개발자가 만든 것으로 보이는 신생 프로젝트이고, 태그된 릴리스는 2026년 3월 것뿐이며, 모바일 클라이언트는 iPhone용만 있고, 개인정보와 보안에 관한 설명은 프로젝트 자체 문서에 근거하며 여기서는 테스트하지 않았습니다. 이미 Docker와 Ollama를 운영하며 원격 접속을 원하는 셀프 호스팅 사용자에게 어울립니다. 감사를 거친 제품이나 Android를 지원하는 제품이 필요하다면 기다리거나 먼저 저장소를 확인하십시오.',
+          'Nekoni는 로컬 Ollama 에이전트, 문서 검색, 예약 프롬프트를 iPhone 앱 뒤에 두는 간단한 MIT 라이선스 방식으로, 한 줄로 설치할 수 있고 구독이 없습니다. 반면 한 명의 개발자가 만든 것으로 보이는 젊은 프로젝트이고, 태그된 릴리스는 2026년 3월의 것뿐입니다. 최신 커밋(2026년 10월)은 시그널링 서버 배포와 Node.js 버전 고정에 관한 것이며, 모바일 클라이언트는 화면 언어가 영어뿐인 iPhone용만 있습니다. 개인정보와 보안에 관한 설명은 프로젝트 자체 문서에 근거하며 여기서 시험하지 않았고, 개인정보 처리방침에는 소스 파일에 있는 Google STUN 서버에 대한 언급이 없습니다. 이미 Docker와 Ollama를 쓰면서 원격 접속을 원하는 셀프 호스터에게 맞습니다. 감사를 거친 제품이나 Android 지원이 필요한 사람은 기다리거나 먼저 저장소를 살펴보는 편이 좋습니다.',
       },
       sources: {
         id: 'sources',
         title: '출처',
         items: [
-          '[App Store의 Nekoni](https://apps.apple.com/us/app/nekoni/id6760954228) — 설명, 버전, 판매자, 요구 사항, 가격. 2026년 10월 24일 확인.',
-          '[Nekoni 웹사이트](https://nekoni.dev) — 기능 목록, 설치 명령, 플랫폼 안내. 2026년 10월 24일 확인.',
-          '[GitHub의 Nekoni](https://github.com/nekonihq/nekoni) — README, 설치 스크립트, 설치·설정·보안 문서, 라이선스, 커밋 기록. 2026년 10월 24일 확인.',
-          '[Nekoni 개인정보 처리방침](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — 데이터 수집, 시그널링 서버, 카메라 사용. 최종 갱신 2026년 3월 21일.',
+          '[App Store의 Nekoni](https://apps.apple.com/us/app/nekoni/id6760954228) — 설명, 버전, 판매자, 요구 사항, 가격, 개인정보 라벨. 2026년 12월 22일에 읽음. 미국, 독일, 일본, 한국, 브라질 스토어에 대한 Apple iTunes 조회도 2026년 12월 22일에 읽었습니다.',
+          '[Nekoni 웹사이트](https://nekoni.dev) — 기능 목록, 설치 명령, 플랫폼 안내. 2026년 12월 22일에 읽음.',
+          '[GitHub의 Nekoni](https://github.com/nekonihq/nekoni) — README, 설치 스크립트, 설정, 구성, 아키텍처, 보안 문서, SECURITY.md, 라이선스, 커밋, 이슈, 릴리스(GitHub API). 2026년 12월 22일에 읽음.',
+          '[Nekoni 개인정보 처리방침](https://github.com/nekonihq/nekoni/blob/main/PRIVACY.md) — 데이터 수집, 시그널링 서버, 카메라 사용. 2026년 3월 21일자, 2026년 12월 22일에 읽음.',
+          '소스 코드의 WebRTC 설정: [에이전트의 peer.py](https://github.com/nekonihq/nekoni/blob/main/apps/agent/src/nekoni_agent/webrtc/peer.py), [iPhone 앱의 useWebRTC.ts](https://github.com/nekonihq/nekoni/blob/main/apps/mobile/src/hooks/useWebRTC.ts), [웹 앱의 useWebRTC.ts](https://github.com/nekonihq/nekoni/blob/main/apps/web/src/hooks/useWebRTC.ts). 2026년 12월 22일에 읽음.',
+          '[Hacker News의 Show HN 게시물](https://news.ycombinator.com/item?id=47507998)과 [hnshowcase.com 미러](https://hnshowcase.com/post/47507998/nekoni-local-ai-agent-accessible-from-your-phone-no-cloud) — 프로젝트 자체의 공지. 2026년 12월 22일에 읽음.',
+          '[Llama 3.2 모델 카드](https://github.com/meta-llama/llama-models/blob/main/models/llama3_2/MODEL_CARD.md)와 [Ollama 라이브러리의 llama3.2 페이지](https://ollama.com/library/llama3.2) — 지원 언어와 기본 모델 크기. 2026년 12월 22일에 읽음.',
         ],
       },
       relatedReading: {
@@ -2107,6 +2348,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[LocalGhost 리뷰](/ko/power-local-llm/localghost-review) — 내 하드웨어에서 실행하는 개인용 AI 서버와 Android 앱.',
           '[Odysseus 리뷰](/ko/power-local-llm/odysseus-review) — 채팅, 에이전트, 문서를 위한 셀프 호스팅 AI 작업 공간.',
           '[Khoj 리뷰](/ko/power-local-llm/khoj-ai-second-brain-review) — 메모와 문서를 검색하는 세컨드 브레인.',
+          '[LM Mini 리뷰](/ko/power-local-llm/lm-mini-review) — 기기에서 모델을 실행하거나 내 Ollama, LM Studio 서버에 연결하는 채팅 앱.',
+          '[iPhone 로컬 AI 가이드](/ko/power-local-llm/local-ai-on-iphone-guide) — iPhone에서 실행되는 것과 가이드가 다루는 앱.',
           '[로컬 LLM 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구 전체 목록.',
         ],
       },
