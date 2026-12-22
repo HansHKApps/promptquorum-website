@@ -2154,6 +2154,11 @@
     "urlSlug": "grist-review",
     "url": "/power-local-llm/grist-review"
   },
+  "kangaroo": {
+    "cluster": "power-local-llm",
+    "urlSlug": "kangaroo-review",
+    "url": "/power-local-llm/kangaroo-review"
+  },
   "codepilot": {
     "cluster": "power-local-llm",
     "urlSlug": "codepilot-review",
