@@ -18,7 +18,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Prosumers and small-office admins running local LLM setups who are evaluating whether their NAS should take on an AI role',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -163,7 +163,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Technikaffine Nutzer und kleine IT-Teams, die lokale LLM-Setups betreiben und prüfen, ob ihr NAS eine KI-Rolle übernehmen sollte',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -313,7 +313,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Utilisateurs avertis et petites équipes IT exploitant des configurations LLM locales et évaluant si leur NAS devrait jouer un rôle IA',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -458,7 +458,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'ローカルLLM環境を運用し、自宅のNASにAIの役割を持たせるべきか検討している上級ユーザーや小規模チームの管理者',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -605,7 +605,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: '运行本地LLM环境、正在评估是否应让家中NAS承担AI角色的资深用户和小型团队IT管理员',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -750,7 +750,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Usuarios avanzados y administradores de pequeños equipos que ejecutan configuraciones LLM locales y evalúan si su NAS debería asumir un rol de IA',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -895,7 +895,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'Usuários avançados e administradores de pequenas equipes que rodam configurações de LLM local e estão avaliando se o NAS deveria assumir um papel de IA',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -1040,7 +1040,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: 'المستخدمون المتقدمون ومسؤولو الفرق الصغيرة الذين يشغّلون إعدادات نماذج لغوية محلية ويقيّمون ما إذا كان ينبغي لجهاز NAS لديهم أن يتولى دورًا في الذكاء الاصطناعي',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',
@@ -1185,7 +1185,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     educationalLevel: 'Advanced',
     audience: '로컬 LLM 환경을 운영하며 자신의 NAS가 AI 역할을 맡아야 할지 평가 중인 파워 유저 및 소규모 팀 IT 관리자',
     siblingBites: [
-      'local-ai-trend-2027-cloud-subsidy-collapse',
+      'local-ai-trend-cloud-subsidy-collapse',
       'local-ai-trend-2027-ai-pc-npu-normalization',
       'local-ai-trend-2027-small-language-models',
       'local-ai-trend-2027-private-rag',

@@ -7,7 +7,7 @@ import type { PromptBiteArticle } from '../types'
 // no claims about current tool performance — every capability claim here is
 // framed as a forecast and attributed to a named analyst source (Gartner).
 const SIBLING_BITES = [
-  'local-ai-trend-2027-cloud-subsidy-collapse',
+  'local-ai-trend-cloud-subsidy-collapse',
   'local-ai-trend-2027-ai-pc-npu-normalization',
   'local-ai-trend-2027-small-language-models',
   'local-ai-trend-2027-private-rag',
