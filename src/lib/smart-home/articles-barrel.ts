@@ -52,7 +52,7 @@ import { article as a_minisforum_um890_pro_local_ai_review } from './articles/mi
 import { article as a_local_smart_home_energy_management } from './articles/local-smart-home-energy-management'
 import { article as a_matter_solar_inverter_heat_pump_integration } from './articles/matter-solar-inverter-heat-pump-integration'
 import { article as a_home_assistant_energy_dashboard_guide } from './articles/home-assistant-energy-dashboard-guide'
-import { article as a_home_as_energy_microgrid_2027 } from './articles/home-as-energy-microgrid-2027'
+import { article as a_home_as_energy_microgrid } from './articles/home-as-energy-microgrid'
 // Category 6 — 2027 Protocols & Regulation (SH-30–33)
 import { article as a_matter_1_6_explained } from './articles/matter-1-6-explained'
 import { article as a_thread_14_wifi_7_routers_guide } from './articles/thread-14-wifi-7-routers-guide'
@@ -62,7 +62,7 @@ import { article as a_ikea_matter_ecosystem_guide_2027 } from './articles/ikea-m
 import { article as a_local_small_language_models_smart_home } from './articles/local-small-language-models-smart-home'
 import { article as a_radar_presence_sensing_no_camera } from './articles/radar-presence-sensing-no-camera'
 import { article as a_reducing_llm_hallucinations_home_automation } from './articles/reducing-llm-hallucinations-home-automation'
-import { article as a_sensor_fusion_smart_home_2027 } from './articles/sensor-fusion-smart-home-2027'
+import { article as a_sensor_fusion_smart_home } from './articles/sensor-fusion-smart-home'
 import { article as a_home_digital_twin_explained } from './articles/home-digital-twin-explained'
 // Category 8 — Buyer's Guides (SH-39–45)
 import { article as a_best_local_security_cameras_2027 } from './articles/best-local-security-cameras-2027'
@@ -113,7 +113,7 @@ export const smartHomeContent: Record<string, Partial<Record<Language, LLMArticl
   'local-smart-home-energy-management':     a_local_smart_home_energy_management,
   'matter-solar-inverter-heat-pump-integration':  a_matter_solar_inverter_heat_pump_integration,
   'home-assistant-energy-dashboard-guide':        a_home_assistant_energy_dashboard_guide,
-  'home-as-energy-microgrid-2027':                a_home_as_energy_microgrid_2027,
+  'home-as-energy-microgrid':                     a_home_as_energy_microgrid,
   // Category 6 — 2027 Protocols & Regulation
   'matter-1-6-explained':                a_matter_1_6_explained,
   'thread-14-wifi-7-routers-guide':      a_thread_14_wifi_7_routers_guide,
@@ -123,7 +123,7 @@ export const smartHomeContent: Record<string, Partial<Record<Language, LLMArticl
   'local-small-language-models-smart-home':      a_local_small_language_models_smart_home,
   'radar-presence-sensing-no-camera':            a_radar_presence_sensing_no_camera,
   'reducing-llm-hallucinations-home-automation':  a_reducing_llm_hallucinations_home_automation,
-  'sensor-fusion-smart-home-2027':                a_sensor_fusion_smart_home_2027,
+  'sensor-fusion-smart-home':                     a_sensor_fusion_smart_home,
   'home-digital-twin-explained':                  a_home_digital_twin_explained,
   // Category 8 — Buyer's Guides
   'best-local-security-cameras-2027':             a_best_local_security_cameras_2027,
