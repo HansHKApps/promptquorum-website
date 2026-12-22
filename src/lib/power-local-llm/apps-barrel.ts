@@ -203,6 +203,7 @@ import { app as app_grist } from './apps/grist'
 import { app as app_silverbullet } from './apps/silverbullet'
 import { app as app_netron } from './apps/netron'
 import { app as app_docmost } from './apps/docmost'
+import { app as app_kiln } from './apps/kiln'
 import { app as app_pygpt } from './apps/pygpt'
 import { app as app_qownnotes } from './apps/qownnotes'
 import { app as app_kelivo } from './apps/kelivo'
@@ -953,6 +954,7 @@ export const localAiApps: ToolRecord[] = [
   app_silverbullet,
   app_netron,
   app_docmost,
+  app_kiln,
   app_pygpt,
   app_qownnotes,
   app_kelivo,
