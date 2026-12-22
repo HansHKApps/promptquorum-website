@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-22',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -105,6 +105,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Local AI: Offline Private Chat: Free to Try, One-Time Unlock (Not Benchmarked)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: Open-Source Chat App for Your Server or On-Device MLX (Not Benchmarked)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: Offline Translation with Local AI (Not Benchmarked)', anchor: '#on-device-ai-translator' },
+      { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)', anchor: '#kelivo' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -618,6 +619,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      kelivo: {
+        id: 'kelivo',
+        title: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)',
+        content:
+          '**Kelivo is an iPhone, Android and desktop chat client that connects to your own API keys and OpenAI-compatible endpoints instead of running models on the phone.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing.',
+        items: [
+          '**Backends:** Your own API keys, ChatGPT, Grok or Kimi Code sign-in and any OpenAI-compatible endpoint, including self-hosted models; Kelivo does not run the models itself.',
+          '**Features:** Chat with web search, MCP servers, skills, long-term memory, image and document input, speech input and output, and workspaces where the model can edit files in a Linux sandbox on the phone.',
+          '**Requirements and price:** iOS 15.0+ per the App Store listing. Free on the App Store; model and search providers bill separately.',
+          '**Privacy and licence:** The privacy policy says the developer collects no personal data and uses no analytics SDKs; prompts go to the providers you configure. The policy text read predates several features. AGPL-3.0 source code.',
+          '**Install path:** App Store. The App Store lists version 1.3.10, updated on 21 December 2026; the GitHub release 1.3.10 is from 14 December 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'The details above come from the App Store listing, the README and the privacy policy; PromptQuorum did not test Kelivo on a phone. Full notes: [Kelivo review](/power-local-llm/kelivo-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Models by iPhone Tier',
@@ -825,7 +845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-22',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -921,6 +941,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Local AI: Offline Private Chat: Gratis testen, Einmalkauf (nicht gemessen)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: Open-Source-Chat-App für Ihren Server oder MLX auf dem Gerät (nicht gemessen)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: Offline-Übersetzen mit lokaler KI (nicht gemessen)', anchor: '#on-device-ai-translator' },
+      { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)', anchor: '#kelivo' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1434,6 +1455,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      kelivo: {
+        id: 'kelivo',
+        title: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)',
+        content:
+          '**Kelivo ist ein iPhone-, Android- und Desktop-Chat-Client, der sich mit Ihren eigenen API-Schlüsseln und OpenAI-kompatiblen Endpunkten verbindet, statt Modelle auf dem Telefon auszuführen.** Er wurde nach dem Hauptvergleich ergänzt, steht deshalb nicht in der Vergleichstabelle und war nicht Teil unseres Tests.',
+        items: [
+          '**Backends:** Eigene API-Schlüssel, Anmeldung mit ChatGPT-, Grok- oder Kimi-Code-Konto und jeder OpenAI-kompatible Endpunkt, auch selbst gehostete Modelle; Kelivo führt die Modelle nicht selbst aus.',
+          '**Funktionen:** Chat mit Websuche, MCP-Servern, Skills, Langzeitgedächtnis, Bild- und Dokumenteingabe, Sprachein- und -ausgabe sowie Workspaces, in denen das Modell Dateien in einer Linux-Sandbox auf dem Telefon bearbeiten kann.',
+          '**Anforderungen und Preis:** iOS 15.0 oder neuer laut App-Store-Eintrag. Kostenlos im App Store; Modell- und Suchanbieter rechnen separat ab.',
+          '**Datenschutz und Lizenz:** Laut Datenschutzerklärung erhebt der Entwickler keine personenbezogenen Daten und nutzt keine Analyse-SDKs; Prompts gehen an die Anbieter, die Sie einrichten. Der gelesene Text der Erklärung ist älter als mehrere Funktionen. Quellcode unter AGPL-3.0.',
+          '**Installationsweg:** App Store. Der App Store nennt Version 1.3.10, aktualisiert am 21. Dezember 2026; das GitHub-Release 1.3.10 stammt vom 14. Dezember 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag, der README und der Datenschutzerklärung; PromptQuorum hat Kelivo nicht auf einem Telefon getestet. Alle Details: [Kelivo-Test](/de/power-local-llm/kelivo-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelle nach iPhone-Modell',
@@ -1649,7 +1689,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-22',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -1745,6 +1785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Local AI: Offline Private Chat：無料で試せる買い切り型（未計測）", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient：自分のサーバーにも端末上のMLXにも対応するオープンソースチャット（未計測）', anchor: '#openclient' },
       { label: 'On-Device AI Translator：ローカルAIでオフライン翻訳（未計測）', anchor: '#on-device-ai-translator' },
+      { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）', anchor: '#kelivo' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -2258,6 +2299,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      kelivo: {
+        id: 'kelivo',
+        title: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）',
+        content:
+          '**Kelivoは、iPhone・Android・デスクトップ向けのチャットクライアントで、スマートフォン上でモデルを実行するのではなく、自分のAPIキーやOpenAI互換エンドポイントに接続します。**メインの比較のあとに追加したため、比較表には含まれず、当方のテスト対象でもありません。',
+        items: [
+          '**接続先：**自分のAPIキー、ChatGPT・Grok・Kimi Codeアカウントでのサインイン、セルフホストのモデルを含むOpenAI互換エンドポイント。Kelivo自身はモデルを実行しません。',
+          '**機能：**Web検索、MCPサーバー、スキル、長期メモリ、画像とドキュメントの入力、音声入出力に対応したチャット。スマートフォン上のLinuxサンドボックスで、モデルがファイルを編集できるワークスペースもあります。',
+          '**動作要件と価格：**App Storeの掲載情報ではiOS 15.0以降。App Storeでは無料で、モデルと検索のプロバイダーの利用料は別途かかります。',
+          '**プライバシーとライセンス：**プライバシーポリシーは、開発者は個人データを収集せず分析用SDKも使わないと述べており、プロンプトは設定したプロバイダーに送られます。確認したポリシーの本文は複数の機能より古いものです。ソースコードはAGPL-3.0。',
+          '**入手経路：**App Store。App Storeにはバージョン1.3.10（2026年12月21日更新）と表示されています。GitHubのリリース1.3.10は2026年12月14日公開です。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '上記の内容は、App Storeの掲載情報、README、プライバシーポリシーに基づきます。PromptQuorumはKelivoをスマートフォンでテストしていません。 詳細： [Kelivoレビュー](/ja/power-local-llm/kelivo-review)。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhoneモデル別推奨モデル',
@@ -2465,7 +2525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-22',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -2561,6 +2621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Local AI: Offline Private Chat : essai gratuit, achat unique (non mesuré)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient : chat open source pour votre serveur ou MLX sur l’appareil (non mesuré)', anchor: '#openclient' },
       { label: 'On-Device AI Translator : traduction hors ligne avec l’IA locale (non mesuré)', anchor: '#on-device-ai-translator' },
+      { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)', anchor: '#kelivo' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -3074,6 +3135,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      kelivo: {
+        id: 'kelivo',
+        title: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)',
+        content:
+          '**Kelivo est un client de chat iPhone, Android et ordinateur qui se connecte à vos propres clés API et à des points d’accès compatibles OpenAI au lieu d’exécuter des modèles sur le téléphone.** Il a été ajouté après le comparatif principal ; il ne figure donc pas dans le tableau comparatif et n’a pas fait partie de nos tests.',
+        items: [
+          '**Serveurs :** Vos propres clés API, connexion avec un compte ChatGPT, Grok ou Kimi Code et tout point d’accès compatible OpenAI, y compris des modèles auto-hébergés ; Kelivo n’exécute pas lui-même les modèles.',
+          '**Fonctions :** Chat avec recherche web, serveurs MCP, skills, mémoire à long terme, saisie d’images et de documents, entrée et sortie vocales, et espaces de travail où le modèle peut modifier des fichiers dans un bac à sable Linux sur le téléphone.',
+          '**Configuration et prix :** iOS 15.0 ou ultérieur selon la fiche de l’App Store. Gratuit sur l’App Store ; les fournisseurs de modèles et de recherche facturent à part.',
+          '**Confidentialité et licence :** La politique de confidentialité indique que le développeur ne collecte pas de données personnelles et n’utilise pas de SDK d’analyse ; les prompts vont aux fournisseurs que vous configurez. Le texte lu est antérieur à plusieurs fonctions. Code source sous AGPL-3.0.',
+          '**Voie d’installation :** App Store. L’App Store indique la version 1.3.10, mise à jour le 21 décembre 2026 ; la version GitHub 1.3.10 date du 14 décembre 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store, du README et de la politique de confidentialité ; PromptQuorum n’a pas testé Kelivo sur un téléphone. Notes complètes : [test de Kelivo](/fr/power-local-llm/kelivo-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modèles par génération d\'iPhone',
@@ -3281,7 +3361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-22',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -3377,6 +3457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Local AI: Offline Private Chat：免费试用、一次性解锁（未测速）", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient：可连接自建服务器或在设备上运行 MLX 的开源聊天应用（未实测）', anchor: '#openclient' },
       { label: 'On-Device AI Translator：用本地AI离线翻译（未实测）', anchor: '#on-device-ai-translator' },
+      { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）', anchor: '#kelivo' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -3890,6 +3971,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      kelivo: {
+        id: 'kelivo',
+        title: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）',
+        content:
+          '**Kelivo 是 iPhone、Android 和桌面聊天客户端，连接你自己的 API 密钥和兼容 OpenAI 的接口，而不是在手机上运行模型。**它是在主体对比之后加入的，因此不在对比表中，也未参与我们的测试。',
+        items: [
+          '**后端：**自己的 API 密钥、用 ChatGPT、Grok 或 Kimi Code 账号登录，以及任何兼容 OpenAI 的接口（包括自托管模型）；Kelivo 自己不运行模型。',
+          '**功能：**聊天支持网页搜索、MCP 服务器、技能、长期记忆、图片和文档输入、语音输入输出，以及让模型在手机上的 Linux 沙盒中编辑文件的工作区。',
+          '**要求与价格：**据 App Store 页面为 iOS 15.0 或更高。App Store 中免费；模型和搜索服务商另行收费。',
+          '**隐私与许可：**隐私政策称开发者不收集个人数据，也不使用分析 SDK；提示词会发送给你配置的服务商。已读取的政策文本早于多项功能。源代码为 AGPL-3.0。',
+          '**安装途径：**App Store。App Store 显示 1.3.10 版，更新于 2026年12月21日；GitHub 上的 1.3.10 发布于 2026年12月14日。',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '以上内容来自 App Store 页面、README 和隐私政策；PromptQuorum 没有在手机上测试 Kelivo。 完整说明： [Kelivo 评测](/zh/power-local-llm/kelivo-review)。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: '按iPhone档次推荐模型',
@@ -4097,7 +4197,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-22',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -4193,6 +4293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Local AI: Offline Private Chat: prueba gratis, compra única (sin medir)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: chat open source para tu servidor o MLX en el dispositivo (sin medir)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: traducción sin conexión con IA local (sin medir)', anchor: '#on-device-ai-translator' },
+      { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)', anchor: '#kelivo' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -4706,6 +4807,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      kelivo: {
+        id: 'kelivo',
+        title: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)',
+        content:
+          '**Kelivo es un cliente de chat para iPhone, Android y escritorio que se conecta a tus propias claves de API y a endpoints compatibles con OpenAI en lugar de ejecutar modelos en el móvil.** Se añadió después de la comparativa principal, así que no figura en la tabla comparativa y no formó parte de nuestras pruebas.',
+        items: [
+          '**Backends:** Tus propias claves de API, inicio de sesión con una cuenta de ChatGPT, Grok o Kimi Code y cualquier endpoint compatible con OpenAI, incluidos modelos autoalojados; Kelivo no ejecuta los modelos por sí mismo.',
+          '**Funciones:** Chat con búsqueda web, servidores MCP, skills, memoria a largo plazo, entrada de imágenes y documentos, entrada y salida de voz, y espacios de trabajo donde el modelo puede editar archivos en un sandbox de Linux en el móvil.',
+          '**Requisitos y precio:** iOS 15.0 o posterior según la ficha de la App Store. Gratis en la App Store; los proveedores de modelos y búsqueda facturan aparte.',
+          '**Privacidad y licencia:** La política de privacidad dice que el desarrollador no recopila datos personales ni usa SDK de analítica; los prompts van a los proveedores que configures. El texto leído es anterior a varias funciones. Código fuente bajo AGPL-3.0.',
+          '**Vía de instalación:** App Store. La App Store indica la versión 1.3.10, actualizada el 21 de diciembre de 2026; la versión 1.3.10 de GitHub es del 14 de diciembre de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de la ficha de la App Store, el README y la política de privacidad; PromptQuorum no probó Kelivo en un móvil. Notas completas: [reseña de Kelivo](/es/power-local-llm/kelivo-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos según el modelo de iPhone',
@@ -4913,7 +5033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-22',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -5009,6 +5129,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Local AI: Offline Private Chat: 무료 체험, 일회성 해제 (미측정)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: 내 서버 또는 기기 내 MLX를 쓰는 오픈소스 채팅 앱(미측정)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: 로컬 AI로 오프라인 번역(미측정)', anchor: '#on-device-ai-translator' },
+      { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)', anchor: '#kelivo' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -5524,6 +5645,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      kelivo: {
+        id: 'kelivo',
+        title: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)',
+        content:
+          '**Kelivo는 휴대폰에서 모델을 실행하는 대신 본인의 API 키와 OpenAI 호환 엔드포인트에 연결하는 iPhone·Android·데스크톱용 채팅 클라이언트입니다.** 주요 비교 이후에 추가되어 비교 표에는 없으며 우리의 테스트 대상도 아니었습니다.',
+        items: [
+          '**백엔드:** 본인의 API 키, ChatGPT·Grok·Kimi Code 계정 로그인, 자체 호스팅 모델을 포함한 모든 OpenAI 호환 엔드포인트. Kelivo 자체는 모델을 실행하지 않습니다.',
+          '**기능:** 웹 검색, MCP 서버, 스킬, 장기 메모리, 이미지·문서 입력, 음성 입출력을 지원하는 채팅과, 모델이 휴대폰의 Linux 샌드박스에서 파일을 편집할 수 있는 워크스페이스.',
+          '**요구 사항과 가격:** App Store 등록 정보에 따르면 iOS 15.0 이상. App Store에서 무료이며 모델·검색 제공업체 비용은 별도 청구됩니다.',
+          '**개인정보와 라이선스:** 개인정보 처리방침은 개발자가 개인 데이터를 수집하지 않고 분석 SDK도 쓰지 않는다고 밝히며, 프롬프트는 설정한 제공업체로 전송됩니다. 확인한 방침 본문은 여러 기능보다 오래되었습니다. 소스 코드는 AGPL-3.0.',
+          '**설치 경로:** App Store. App Store에는 2026년 12월 21일에 업데이트된 버전 1.3.10이 표시됩니다. GitHub 릴리스 1.3.10은 2026년 12월 14일에 공개되었습니다.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: '위 내용은 App Store 등록 정보, README, 개인정보 처리방침에서 가져온 것이며, PromptQuorum은 휴대폰에서 Kelivo를 테스트하지 않았습니다. 자세한 내용: [Kelivo 리뷰](/ko/power-local-llm/kelivo-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhone 등급별 모델',
@@ -5734,7 +5874,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-22',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -5830,6 +5970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Local AI: Offline Private Chat: teste grátis, compra única (sem medição)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: chat open source para o seu servidor ou MLX no aparelho (sem medição)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: tradução offline com IA local (sem medição)', anchor: '#on-device-ai-translator' },
+      { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)', anchor: '#kelivo' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -6343,6 +6484,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      kelivo: {
+        id: 'kelivo',
+        title: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)',
+        content:
+          '**O Kelivo é um cliente de chat para iPhone, Android e desktop que se conecta às suas próprias chaves de API e a endpoints compatíveis com OpenAI, em vez de executar modelos no celular.** Foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não fez parte dos nossos testes.',
+        items: [
+          '**Backends:** Suas próprias chaves de API, login com conta do ChatGPT, Grok ou Kimi Code e qualquer endpoint compatível com OpenAI, inclusive modelos auto-hospedados; o Kelivo não executa os modelos por conta própria.',
+          '**Recursos:** Chat com busca na web, servidores MCP, skills, memória de longo prazo, entrada de imagens e documentos, entrada e saída de voz, e espaços de trabalho em que o modelo pode editar arquivos em um sandbox de Linux no celular.',
+          '**Requisitos e preço:** iOS 15.0 ou superior segundo a página da App Store. Grátis na App Store; provedores de modelos e de busca cobram à parte.',
+          '**Privacidade e licença:** A política de privacidade diz que o desenvolvedor não coleta dados pessoais nem usa SDKs de análise; os prompts vão para os provedores que você configurar. O texto lido é anterior a vários recursos. Código-fonte sob AGPL-3.0.',
+          '**Caminho de instalação:** App Store. A App Store indica a versão 1.3.10, atualizada em 21 de dezembro de 2026; a versão 1.3.10 do GitHub é de 14 de dezembro de 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'Os dados acima vêm da página da App Store, do README e da política de privacidade; a PromptQuorum não testou o Kelivo em um celular. Notas completas: [análise do Kelivo](/pt/power-local-llm/kelivo-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos conforme o modelo de iPhone',
@@ -6550,7 +6710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-20',
+    dateModified: '2026-12-22',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -6646,6 +6806,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: "Local AI: Offline Private Chat: تجربة مجانية وشراء لمرة واحدة (دون قياس)", anchor: '#local-ai-huaxiaoman' },
       { label: 'OpenClient: دردشة مفتوحة المصدر لخادمك أو لنماذج MLX على الجهاز (دون قياس)', anchor: '#openclient' },
       { label: 'On-Device AI Translator: ترجمة دون اتصال بالذكاء الاصطناعي المحلي (دون قياس)', anchor: '#on-device-ai-translator' },
+      { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#kelivo' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -7156,6 +7317,25 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'تستند المعلومات أعلاه إلى صفحة App Store وسياسة خصوصية المطوّر؛ ولم نقِس أداء هذا التطبيق على هواتف الاختبار لدينا. التفاصيل: [مراجعة On-Device AI Translator](/ar/power-local-llm/on-device-ai-translator-review).',
+          },
+        ],
+      },
+      kelivo: {
+        id: 'kelivo',
+        title: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)',
+        content:
+          '**Kelivo عميل دردشة لأجهزة iPhone وAndroid وسطح المكتب يتصل بمفاتيح API الخاصة بك ونقاط نهاية متوافقة مع OpenAI بدلًا من تشغيل النماذج على الهاتف.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في جدول المقارنة ولم يكن جزءًا من اختبارنا.',
+        items: [
+          '**الخوادم:** مفاتيح API الخاصة بك وتسجيل الدخول بحساب ChatGPT أو Grok أو Kimi Code وأي نقطة نهاية متوافقة مع OpenAI، بما فيها النماذج المستضافة ذاتيًا؛ ولا يشغّل Kelivo النماذج بنفسه.',
+          '**الميزات:** دردشة مع بحث في الويب وخوادم MCP والمهارات وذاكرة طويلة الأمد وإدخال الصور والمستندات وإدخال الصوت وإخراجه، ومساحات عمل يستطيع النموذج فيها تعديل الملفات داخل بيئة Linux معزولة على الهاتف.',
+          '**المتطلبات والسعر:** iOS 15.0 أو أحدث بحسب صفحة App Store. مجاني على App Store؛ ويحاسب مزودو النماذج والبحث بشكل منفصل.',
+          '**الخصوصية والترخيص:** تقول سياسة الخصوصية إن المطوّر لا يجمع بيانات شخصية ولا يستخدم حزم SDK للتحليلات؛ وتذهب المطالبات إلى المزودين الذين تضبطهم. نص السياسة المقروء أقدم من عدة ميزات. الشيفرة المصدرية بترخيص AGPL-3.0.',
+          '**طريقة التثبيت:** App Store. يذكر App Store الإصدار 1.3.10 المحدَّث في 21 ديسمبر 2026؛ وإصدار GitHub رقم 1.3.10 يعود إلى 14 ديسمبر 2026.',
+        ],
+        callouts: [
+          {
+            type: 'tip',
+            text: 'التفاصيل أعلاه مصدرها صفحة App Store وREADME وسياسة الخصوصية؛ ولم تختبر PromptQuorum تطبيق Kelivo على هاتف. ملاحظات كاملة: [مراجعة Kelivo](/ar/power-local-llm/kelivo-review).',
           },
         ],
       },
