@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Developers choosing an inference server for local or small-scale production use',
     siblingBites: ['ollama-vs-lm-studio', 'gguf-vs-gptq-vs-awq', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Ollama is best for single-user local use; vLLM is the pick for many concurrent users, and TGI is now archived and in maintenance mode.</strong> Hugging Face archived the <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI repository</a> on March 21, 2026 and recommends vLLM and SGLang, so choose TGI only for existing deployments.',
+    leadAnswerBlock: '<strong>Ollama suits single-user local use; vLLM is the pick for many concurrent users, and TGI is now archived and in maintenance mode.</strong> Hugging Face archived the <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI repository</a> on March 21, 2026; its README recommends vLLM and SGLang going forward, so choose TGI only for existing deployments.',
     toc: [
       { label: 'TGI Is Archived: Hugging Face Made Its Repository Read-Only', anchor: '#tgi-status' },
       { label: 'Best Pick: Match the Tool to Your Concurrency Needs', anchor: '#best-pick' },
@@ -34,11 +34,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Should I use Ollama, vLLM, or TGI for local LLM serving?',
-        answer: 'Use Ollama for single-user local use — it is the simplest setup. Use vLLM when you need to serve many concurrent users efficiently. Hugging Face has put TGI in maintenance mode and recommends vLLM and SGLang, so treat TGI as a legacy option.',
+        answer: 'Use Ollama for single-user local use — it is the simplest setup. Use vLLM when you need to serve many concurrent users efficiently. Hugging Face archived the TGI repository on March 21, 2026, and its README recommends vLLM and SGLang going forward, so treat TGI as a legacy option.',
         bullets: [
           'Ollama: simplest setup, GGUF-native, OpenAI-compatible API with streaming — ideal for one developer on their own machine.',
           'vLLM: PagedAttention memory management + continuous batching — built for high-throughput multi-user serving.',
-          'TGI (Hugging Face Text Generation Inference): in maintenance mode, repository archived on March 21, 2026 — Hugging Face recommends vLLM and SGLang for new deployments.',
+          'TGI (Hugging Face Text Generation Inference): in maintenance mode, repository archived on March 21, 2026 — Hugging Face\'s README recommends vLLM, SGLang and local engines such as llama.cpp or MLX going forward.',
         ],
         updatedDate: '2026-12',
       },
@@ -50,7 +50,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ollama: the right choice for a single developer running models locally — simplest setup, GGUF-native, OpenAI-compatible API',
           'vLLM: built for high-throughput concurrent serving via PagedAttention and continuous batching',
-          'TGI: in maintenance mode, repository archived on March 21, 2026 — Hugging Face recommends vLLM and SGLang for new deployments',
+          'TGI: in maintenance mode, repository archived on March 21, 2026 — Hugging Face\'s README recommends vLLM, SGLang and local engines such as llama.cpp or MLX going forward',
           'Pick based on concurrent users and deployment needs, not raw model support — all three run most popular open models',
           'All three can be self-hosted, so prompts and outputs can stay on your own infrastructure',
         ],
@@ -106,13 +106,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'platforms',
         title: 'Platforms and Hardware: Ollama Runs on macOS and Windows, vLLM Targets Linux',
         content: [
-          'Ollama\'s README lists macOS, Windows and Linux, and its <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPU documentation</a> covers NVIDIA GPUs with compute capability 5.0 or higher, AMD ROCm, Apple Metal and Vulkan. vLLM\'s <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">GPU installation guide</a> lists Linux with NVIDIA compute capability 7.5 or higher, AMD ROCm or Intel XPU; Apple Silicon is covered by a separate plugin. The <a href="https://huggingface.co/docs/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI documentation</a> targets NVIDIA and AMD Instinct GPUs plus a few other accelerators and says CPU is not the intended platform.',
+          'Ollama\'s README lists macOS, Windows and Linux, and its <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPU documentation</a> covers NVIDIA GPUs with compute capability 5.0 or higher, AMD ROCm, Apple Metal and Vulkan. vLLM\'s <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">GPU installation guide</a> lists Linux with NVIDIA compute capability 7.5 or higher, AMD ROCm or Intel XPU; Apple Silicon is covered by a separate plugin. The <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI repository README</a> lists NVIDIA, AMD Instinct and Intel GPUs plus a few other accelerators, and says CPU is not the intended platform, so performance might be subpar.',
         ],
         columns: ['Tool', 'Operating system', 'GPU support', 'Model formats'],
         rows: [
           { 'Tool': 'Ollama', 'Operating system': 'macOS, Windows, Linux', 'GPU support': 'NVIDIA, AMD, Apple Metal, Vulkan', 'Model formats': 'GGUF; Safetensors via Modelfile' },
           { 'Tool': 'vLLM', 'Operating system': 'Linux (GPU install)', 'GPU support': 'NVIDIA, AMD, Intel GPUs; CPUs; plugins', 'Model formats': 'Hugging Face weights, AWQ, GPTQ, FP8' },
-          { 'Tool': 'TGI', 'Operating system': 'Docker image', 'GPU support': 'NVIDIA, AMD Instinct; no CPU', 'Model formats': 'Hugging Face weights, GPTQ, AWQ, FP8' },
+          { 'Tool': 'TGI', 'Operating system': 'Docker image', 'GPU support': 'NVIDIA, AMD Instinct, Intel; CPU not intended', 'Model formats': 'Hugging Face weights, GPTQ, AWQ, FP8' },
         ],
       },
       setup: {
@@ -148,7 +148,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Is TGI free to use, and is it still maintained?',
-            a: 'TGI is open source under the Apache-2.0 license. Self-hosted on your own GPU it is free beyond hardware costs, while Hugging Face\'s managed Inference Endpoints charge for hosted compute. It is no longer actively developed, though: the <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repository</a> was archived and made read-only on March 21, 2026, and Hugging Face recommends vLLM and SGLang for new projects.',
+            a: 'TGI is open source under the Apache-2.0 license. Self-hosted on your own GPU it is free beyond hardware costs, while Hugging Face\'s managed Inference Endpoints charge for hosted compute. It is no longer actively developed, though: the <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repository</a> was archived and made read-only on March 21, 2026, and its README recommends vLLM, SGLang and local engines such as llama.cpp or MLX going forward.',
           },
           {
             q: 'Can I switch from Ollama to vLLM later without re-downloading models?',
@@ -172,7 +172,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'How much faster is vLLM than Ollama and TGI?',
-            a: 'It depends on concurrency and hardware. In a <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostinger benchmark</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct in FP16, 8 concurrent requests, untuned, median of three runs), vLLM reached 371.63 tokens/s and Ollama 10.86 tokens/s. A single-author <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXiv preprint</a> reports vLLM at up to 24x TGI\'s throughput under high concurrency. Both are third-party results; test your own load.',
+            a: 'In a <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostinger benchmark</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct in FP16, 8 concurrent requests, untuned, median of three runs, vLLM 0.33.0 and Ollama 0.40.14, tested November 4, 2026), vLLM reached 371.63 tokens/s and Ollama 10.86 tokens/s. A single-author <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXiv preprint</a> on LLaMA-2 models reports vLLM at up to 24x TGI\'s throughput under high concurrency, but finds TGI better suited to latency-sensitive interactive use at moderate concurrency. Both are third-party results; test your own load.',
           },
           {
             q: 'Can vLLM run on Windows or macOS?',
@@ -215,7 +215,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'المطورون الذين يختارون خادم استدلال للاستخدام المحلي أو الإنتاجي صغير النطاق',
     siblingBites: ['ollama-vs-lm-studio', 'gguf-vs-gptq-vs-awq', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Ollama هو الأفضل للاستخدام المحلي بمستخدم واحد؛ أما vLLM فهو الخيار لخدمة مستخدمين متزامنين كثيرين، وقد أصبح TGI الآن مؤرشفًا وفي وضع الصيانة.</strong> أرشفت Hugging Face <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">مستودع TGI</a> في 21 مارس 2026 وتوصي بـ vLLM وSGLang، لذا اختر TGI فقط لإبقاء نشر قائم.',
+    leadAnswerBlock: '<strong>Ollama مناسب للاستخدام المحلي بمستخدم واحد؛ أما vLLM فهو الخيار لخدمة مستخدمين متزامنين كثيرين، وقد أصبح TGI الآن مؤرشفًا وفي وضع الصيانة.</strong> أرشفت Hugging Face <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">مستودع TGI</a> في 21 مارس 2026، ويوصي README بـ vLLM وSGLang مستقبلًا، لذا اختر TGI فقط لإبقاء نشر قائم.',
     toc: [
       { label: 'TGI مؤرشف: جعلت Hugging Face مستودعه للقراءة فقط', anchor: '#tgi-status' },
       { label: 'أفضل اختيار: طابق الأداة مع احتياجات التزامن لديك', anchor: '#best-pick' },
@@ -230,11 +230,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل يجب أن أستخدم Ollama أم vLLM أم TGI لتقديم LLM محليًا؟',
-        answer: 'استخدم Ollama للاستخدام المحلي بمستخدم واحد — إنه الإعداد الأبسط. استخدم vLLM عندما تحتاج إلى خدمة مستخدمين متزامنين كثيرين بكفاءة. وضعت Hugging Face خدمة TGI في وضع الصيانة وتوصي بـ vLLM وSGLang، لذا تعامل مع TGI كخيار قديم.',
+        answer: 'استخدم Ollama للاستخدام المحلي بمستخدم واحد — إنه الإعداد الأبسط. استخدم vLLM عندما تحتاج إلى خدمة مستخدمين متزامنين كثيرين بكفاءة. أرشفت Hugging Face مستودع TGI في 21 مارس 2026، ويوصي README بـ vLLM وSGLang مستقبلًا، لذا تعامل مع TGI كخيار قديم.',
         bullets: [
           'Ollama: الإعداد الأبسط، أصلي لـ GGUF، واجهة برمجة متوافقة مع OpenAI مع البث — مثالي لمطور واحد على جهازه الخاص.',
           'vLLM: إدارة ذاكرة PagedAttention + دفعات مستمرة — مبني للتقديم عالي الإنتاجية متعدد المستخدمين.',
-          'TGI (استدلال توليد النص من Hugging Face): في وضع الصيانة، والمستودع مؤرشف منذ 21 مارس 2026 — توصي Hugging Face بـ vLLM وSGLang للنشر الجديد.',
+          'TGI (استدلال توليد النص من Hugging Face): في وضع الصيانة، والمستودع مؤرشف منذ 21 مارس 2026 — يوصي README الخاص بـ Hugging Face بـ vLLM وSGLang ومحركات محلية مثل llama.cpp أو MLX مستقبلًا.',
         ],
         updatedDate: '2026-12',
       },
@@ -246,7 +246,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ollama: الاختيار الصحيح لمطور واحد يشغّل نماذج محليًا — الإعداد الأبسط، أصلي لـ GGUF، واجهة متوافقة مع OpenAI',
           'vLLM: مبني للتقديم المتزامن عالي الإنتاجية عبر PagedAttention والدفعات المستمرة',
-          'TGI: في وضع الصيانة، والمستودع مؤرشف منذ 21 مارس 2026 — توصي Hugging Face بـ vLLM وSGLang للنشر الجديد',
+          'TGI: في وضع الصيانة، والمستودع مؤرشف منذ 21 مارس 2026 — يوصي README الخاص بـ Hugging Face بـ vLLM وSGLang ومحركات محلية مثل llama.cpp أو MLX مستقبلًا',
           'اختر بناءً على المستخدمين المتزامنين واحتياجات النشر، وليس دعم النماذج الخام — تشغّل الأدوات الثلاث معظم النماذج المفتوحة الشائعة',
           'يمكن استضافة الأدوات الثلاث ذاتيًا، لذا يمكن أن تبقى المطالبات والمخرجات على بنيتك التحتية الخاصة',
         ],
@@ -302,13 +302,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'platforms',
         title: 'المنصات والعتاد: يعمل Ollama على macOS وWindows ويستهدف vLLM نظام Linux',
         content: [
-          'بحسب README، يعمل Ollama على macOS وWindows وLinux، وتغطي <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">وثائق GPU</a> الخاصة به بطاقات NVIDIA بقدرة حوسبة 5.0 أو أعلى وAMD ROCm وApple Metal وVulkan. يذكر <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">دليل تثبيت GPU لـ vLLM</a> نظام Linux مع NVIDIA بقدرة حوسبة 7.5 أو أعلى أو AMD ROCm أو Intel XPU، ويُدعم Apple Silicon عبر إضافة منفصلة. تستهدف <a href="https://huggingface.co/docs/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">وثائق TGI</a> بطاقات NVIDIA وAMD Instinct وبعض المسرّعات الأخرى، ولا تعدّ المعالج المركزي منصة مقصودة.',
+          'بحسب README، يعمل Ollama على macOS وWindows وLinux، وتغطي <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">وثائق GPU</a> الخاصة به بطاقات NVIDIA بقدرة حوسبة 5.0 أو أعلى وAMD ROCm وApple Metal وVulkan. يذكر <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">دليل تثبيت GPU لـ vLLM</a> نظام Linux مع NVIDIA بقدرة حوسبة 7.5 أو أعلى أو AMD ROCm أو Intel XPU، ويُدعم Apple Silicon عبر إضافة منفصلة. يذكر <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">ملف README لمستودع TGI</a> بطاقات NVIDIA وAMD Instinct وIntel وبعض المسرّعات الأخرى، ويقول إن المعالج المركزي ليس المنصة المقصودة وقد يكون الأداء ضعيفًا.',
         ],
         columns: ['الأداة', 'نظام التشغيل', 'دعم GPU', 'صيغ النماذج'],
         rows: [
           { 'الأداة': 'Ollama', 'نظام التشغيل': 'macOS وWindows وLinux', 'دعم GPU': 'NVIDIA وAMD وApple Metal وVulkan', 'صيغ النماذج': 'GGUF؛ Safetensors عبر Modelfile' },
           { 'الأداة': 'vLLM', 'نظام التشغيل': 'Linux (تثبيت GPU)', 'دعم GPU': 'NVIDIA وAMD وIntel؛ CPU؛ إضافات', 'صيغ النماذج': 'أوزان Hugging Face وAWQ وGPTQ وFP8' },
-          { 'الأداة': 'TGI', 'نظام التشغيل': 'صورة Docker', 'دعم GPU': 'NVIDIA وAMD Instinct؛ دون CPU', 'صيغ النماذج': 'أوزان Hugging Face وGPTQ وAWQ وFP8' },
+          { 'الأداة': 'TGI', 'نظام التشغيل': 'صورة Docker', 'دعم GPU': 'NVIDIA وAMD Instinct وIntel؛ CPU غير مقصود', 'صيغ النماذج': 'أوزان Hugging Face وGPTQ وAWQ وFP8' },
         ],
       },
       setup: {
@@ -344,7 +344,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'هل TGI مجاني الاستخدام، وهل لا يزال مدعومًا؟',
-            a: 'TGI مفتوح المصدر بترخيص Apache-2.0. الاستضافة الذاتية على بطاقة GPU الخاصة بك مجانية بخلاف تكاليف العتاد، بينما تفرض Inference Endpoints المُدارة من Hugging Face رسومًا على الحوسبة المُستضافة. لكنه لم يعد قيد التطوير النشط: أُرشف <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">المستودع</a> وأصبح للقراءة فقط في 21 مارس 2026، وتوصي Hugging Face بـ vLLM وSGLang للمشاريع الجديدة.',
+            a: 'TGI مفتوح المصدر بترخيص Apache-2.0. الاستضافة الذاتية على بطاقة GPU الخاصة بك مجانية بخلاف تكاليف العتاد، بينما تفرض Inference Endpoints المُدارة من Hugging Face رسومًا على الحوسبة المُستضافة. لكنه لم يعد قيد التطوير النشط: أُرشف <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">المستودع</a> وأصبح للقراءة فقط في 21 مارس 2026، ويوصي README بـ vLLM وSGLang ومحركات محلية مثل llama.cpp أو MLX مستقبلًا.',
           },
           {
             q: 'هل يمكنني الانتقال من Ollama إلى vLLM لاحقًا دون إعادة تنزيل النماذج؟',
@@ -368,7 +368,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'ما مقدار تفوّق vLLM في السرعة على Ollama وTGI؟',
-            a: 'يعتمد ذلك على التزامن والعتاد. في <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">اختبار Hostinger</a> (NVIDIA L40S، نموذج Qwen2.5-Coder-7B-Instruct بدقة FP16، 8 طلبات متزامنة، دون ضبط، وسيط ثلاث تشغيلات) حقق vLLM 371.63 رمزًا في الثانية وحقق Ollama 10.86 رمزًا في الثانية. وتذكر <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">ورقة arXiv</a> أولية لمؤلف واحد أن إنتاجية vLLM تصل إلى 24 ضعف إنتاجية TGI عند التزامن العالي. كلاهما نتائج طرف ثالث، فاختبر حِملك الخاص.',
+            a: 'في <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">اختبار Hostinger</a> (NVIDIA L40S، نموذج Qwen2.5-Coder-7B-Instruct بدقة FP16، 8 طلبات متزامنة، دون ضبط، وسيط ثلاث تشغيلات، وإصدارا vLLM 0.33.0 وOllama 0.40.14، أُجري في 4 نوفمبر 2026) حقق vLLM 371.63 رمزًا في الثانية وحقق Ollama 10.86 رمزًا في الثانية. وتذكر <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">ورقة arXiv</a> أولية لمؤلف واحد على نماذج LLaMA-2 أن إنتاجية vLLM تصل إلى 24 ضعف إنتاجية TGI عند التزامن العالي، لكنها ترى TGI أنسب للاستخدام التفاعلي الحساس للتأخير عند تزامن معتدل. كلاهما نتائج طرف ثالث، فاختبر حِملك الخاص.',
           },
           {
             q: 'هل يعمل vLLM على Windows أو macOS؟',
@@ -411,7 +411,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Entwickler, die einen Inferenzserver für lokale oder kleinere Produktionsnutzung wählen',
     siblingBites: ['ollama-vs-lm-studio', 'gguf-vs-gptq-vs-awq', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Ollama ist am besten für Einzelnutzer-Betrieb geeignet; vLLM ist die Wahl für viele gleichzeitige Nutzer, und TGI ist jetzt archiviert und im Wartungsmodus.</strong> Hugging Face hat das <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI-Repository</a> am 21. März 2026 archiviert und empfiehlt vLLM und SGLang – wählen Sie TGI daher nur für bestehende Deployments.',
+    leadAnswerBlock: '<strong>Ollama eignet sich für den Einzelnutzer-Betrieb; vLLM ist die Wahl für viele gleichzeitige Nutzer, und TGI ist jetzt archiviert und im Wartungsmodus.</strong> Hugging Face hat das <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI-Repository</a> am 21. März 2026 archiviert und empfiehlt laut README künftig vLLM und SGLang; wählen Sie TGI nur für bestehende Deployments.',
     toc: [
       { label: 'TGI ist archiviert: Hugging Face hat das Repository schreibgeschützt', anchor: '#tgi-status' },
       { label: 'Beste Wahl: Das Tool an Ihren Nebenläufigkeitsbedarf anpassen', anchor: '#best-pick' },
@@ -426,11 +426,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Sollte ich Ollama, vLLM oder TGI für lokales LLM-Serving verwenden?',
-        answer: 'Nutzen Sie Ollama für Einzelnutzer-Betrieb — die einfachste Einrichtung. Nutzen Sie vLLM, wenn Sie viele gleichzeitige Nutzer effizient bedienen müssen. Hugging Face hat TGI in den Wartungsmodus versetzt und empfiehlt vLLM und SGLang; betrachten Sie TGI daher als Altlösung.',
+        answer: 'Nutzen Sie Ollama für Einzelnutzer-Betrieb — die einfachste Einrichtung. Nutzen Sie vLLM, wenn Sie viele gleichzeitige Nutzer effizient bedienen müssen. Hugging Face hat das TGI-Repository am 21. März 2026 archiviert, und laut README empfiehlt es künftig vLLM und SGLang; betrachten Sie TGI daher als Altlösung.',
         bullets: [
           'Ollama: einfachste Einrichtung, GGUF-nativ, OpenAI-kompatible API mit Streaming — ideal für einen Entwickler auf der eigenen Maschine.',
           'vLLM: PagedAttention-Speicherverwaltung + kontinuierliches Batching — gebaut für Hochdurchsatz-Multi-User-Serving.',
-          'TGI (Hugging Face Text Generation Inference): im Wartungsmodus, Repository am 21. März 2026 archiviert — Hugging Face empfiehlt vLLM und SGLang für neue Deployments.',
+          'TGI (Hugging Face Text Generation Inference): im Wartungsmodus, Repository am 21. März 2026 archiviert — laut README empfiehlt Hugging Face künftig vLLM, SGLang sowie lokale Engines wie llama.cpp oder MLX.',
         ],
         updatedDate: '2026-12',
       },
@@ -442,7 +442,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ollama: die richtige Wahl für einen einzelnen Entwickler, der Modelle lokal betreibt — einfachste Einrichtung, GGUF-nativ, OpenAI-kompatible API',
           'vLLM: gebaut für Hochdurchsatz-Nebenläufigkeit via PagedAttention und kontinuierliches Batching',
-          'TGI: im Wartungsmodus, Repository am 21. März 2026 archiviert — Hugging Face empfiehlt vLLM und SGLang für neue Deployments',
+          'TGI: im Wartungsmodus, Repository am 21. März 2026 archiviert — laut README empfiehlt Hugging Face künftig vLLM, SGLang sowie lokale Engines wie llama.cpp oder MLX',
           'Wählen Sie nach gleichzeitigen Nutzern und Deployment-Bedarf, nicht nach rohem Modell-Support — alle drei laufen die meisten populären offenen Modelle',
           'Alle drei lassen sich selbst hosten, sodass Prompts und Ausgaben auf Ihrer eigenen Infrastruktur bleiben können',
         ],
@@ -498,13 +498,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'platforms',
         title: 'Plattformen und Hardware: Ollama läuft auf macOS und Windows, vLLM zielt auf Linux',
         content: [
-          'Laut README läuft Ollama unter macOS, Windows und Linux; die <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPU-Dokumentation</a> nennt NVIDIA-GPUs ab Compute Capability 5.0, AMD ROCm, Apple Metal und Vulkan. Die <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">GPU-Installationsanleitung von vLLM</a> nennt Linux mit NVIDIA ab Compute Capability 7.5, AMD ROCm oder Intel XPU; Apple Silicon wird über ein separates Plugin abgedeckt. Die <a href="https://huggingface.co/docs/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI-Dokumentation</a> richtet sich an NVIDIA- und AMD-Instinct-GPUs sowie einige weitere Beschleuniger und nennt die CPU nicht als vorgesehene Plattform.',
+          'Laut README läuft Ollama unter macOS, Windows und Linux; die <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPU-Dokumentation</a> nennt NVIDIA-GPUs ab Compute Capability 5.0, AMD ROCm, Apple Metal und Vulkan. Die <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">GPU-Installationsanleitung von vLLM</a> nennt Linux mit NVIDIA ab Compute Capability 7.5, AMD ROCm oder Intel XPU; Apple Silicon wird über ein separates Plugin abgedeckt. Laut <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">README des TGI-Repositorys</a> unterstützt TGI NVIDIA-, AMD-Instinct- und Intel-GPUs sowie einige weitere Beschleuniger; die CPU ist nicht die vorgesehene Plattform, die Leistung kann dort schwächer ausfallen.',
         ],
         columns: ['Tool', 'Betriebssystem', 'GPU-Unterstützung', 'Modellformate'],
         rows: [
           { 'Tool': 'Ollama', 'Betriebssystem': 'macOS, Windows, Linux', 'GPU-Unterstützung': 'NVIDIA, AMD, Apple Metal, Vulkan', 'Modellformate': 'GGUF; Safetensors per Modelfile' },
           { 'Tool': 'vLLM', 'Betriebssystem': 'Linux (GPU-Installation)', 'GPU-Unterstützung': 'NVIDIA-, AMD-, Intel-GPUs; CPUs; Plugins', 'Modellformate': 'Hugging-Face-Gewichte, AWQ, GPTQ, FP8' },
-          { 'Tool': 'TGI', 'Betriebssystem': 'Docker-Image', 'GPU-Unterstützung': 'NVIDIA, AMD Instinct; keine CPU', 'Modellformate': 'Hugging-Face-Gewichte, GPTQ, AWQ, FP8' },
+          { 'Tool': 'TGI', 'Betriebssystem': 'Docker-Image', 'GPU-Unterstützung': 'NVIDIA, AMD Instinct, Intel; CPU nicht vorgesehen', 'Modellformate': 'Hugging-Face-Gewichte, GPTQ, AWQ, FP8' },
         ],
       },
       setup: {
@@ -540,7 +540,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Ist TGI kostenlos nutzbar, und wird es noch gepflegt?',
-            a: 'TGI ist Open Source unter der Apache-2.0-Lizenz. Selbst gehostet auf eigener GPU ist es über die Hardwarekosten hinaus kostenlos, während Hugging Faces verwaltete Inference Endpoints für gehostete Rechenleistung abrechnen. Es wird jedoch nicht mehr aktiv entwickelt: Das <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">Repository</a> wurde am 21. März 2026 archiviert und ist schreibgeschützt, und Hugging Face empfiehlt für neue Projekte vLLM und SGLang.',
+            a: 'TGI ist Open Source unter der Apache-2.0-Lizenz. Selbst gehostet auf eigener GPU ist es über die Hardwarekosten hinaus kostenlos, während Hugging Faces verwaltete Inference Endpoints für gehostete Rechenleistung abrechnen. Es wird jedoch nicht mehr aktiv entwickelt: Das <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">Repository</a> wurde am 21. März 2026 archiviert und ist schreibgeschützt, und laut README empfiehlt Hugging Face künftig vLLM, SGLang sowie lokale Engines wie llama.cpp oder MLX.',
           },
           {
             q: 'Kann ich später ohne erneuten Modell-Download von Ollama zu vLLM wechseln?',
@@ -564,7 +564,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Wie viel schneller ist vLLM als Ollama und TGI?',
-            a: 'Das hängt von Parallelität und Hardware ab. In einem <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostinger-Benchmark</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct in FP16, 8 parallele Anfragen, ohne Tuning, Median aus drei Läufen) erreichte vLLM 371,63 Token/s und Ollama 10,86 Token/s. Ein <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXiv-Preprint</a> eines einzelnen Autors nennt für vLLM bis zu 24-fachen Durchsatz gegenüber TGI bei hoher Parallelität. Beides sind Drittergebnisse; testen Sie Ihre eigene Last.',
+            a: 'In einem <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostinger-Benchmark</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct in FP16, 8 parallele Anfragen, ohne Tuning, Median aus drei Läufen, vLLM 0.33.0 und Ollama 0.40.14, getestet am 4. November 2026) erreichte vLLM 371,63 Token/s und Ollama 10,86 Token/s. Ein <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXiv-Preprint</a> eines einzelnen Autors zu LLaMA-2-Modellen nennt für vLLM bis zu 24-fachen Durchsatz gegenüber TGI bei hoher Parallelität, sieht TGI aber bei latenzempfindlicher, interaktiver Nutzung mit moderater Parallelität besser geeignet. Beides sind Drittergebnisse; testen Sie Ihre eigene Last.',
           },
           {
             q: 'Läuft vLLM unter Windows oder macOS?',
@@ -607,7 +607,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Desarrolladores que eligen un servidor de inferencia para uso local o de producción a pequeña escala',
     siblingBites: ['ollama-vs-lm-studio', 'gguf-vs-gptq-vs-awq', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Ollama es mejor para uso local individual; vLLM, para muchos usuarios concurrentes, y TGI está archivado y en modo de mantenimiento.</strong> Hugging Face archivó el <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repositorio de TGI</a> el 21 de marzo de 2026 y recomienda vLLM y SGLang; elige TGI solo para mantener un despliegue existente.',
+    leadAnswerBlock: '<strong>Ollama sirve para uso local individual; vLLM, para muchos usuarios concurrentes, y TGI está archivado y en modo de mantenimiento.</strong> Hugging Face archivó el <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repositorio de TGI</a> el 21 de marzo de 2026; su README recomienda vLLM y SGLang a futuro; elige TGI solo para despliegues existentes.',
     toc: [
       { label: 'TGI está archivado: Hugging Face dejó su repositorio en solo lectura', anchor: '#tgi-status' },
       { label: 'Mejor Opción: Ajusta la Herramienta a tus Necesidades de Concurrencia', anchor: '#best-pick' },
@@ -622,11 +622,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Debería usar Ollama, vLLM o TGI para servicio de LLM local?',
-        answer: 'Usa Ollama para uso local de un solo usuario — es la configuración más simple. Usa vLLM cuando necesites servir eficientemente a muchos usuarios concurrentes. Hugging Face ha puesto TGI en modo de mantenimiento y recomienda vLLM y SGLang, así que trata TGI como una opción heredada.',
+        answer: 'Usa Ollama para uso local de un solo usuario — es la configuración más simple. Usa vLLM cuando necesites servir eficientemente a muchos usuarios concurrentes. Hugging Face archivó el repositorio de TGI el 21 de marzo de 2026 y su README recomienda vLLM y SGLang de ahora en adelante, así que trata TGI como una opción heredada.',
         bullets: [
           'Ollama: configuración más simple, nativo de GGUF, API compatible con OpenAI con streaming — ideal para un desarrollador en su propia máquina.',
           'vLLM: gestión de memoria PagedAttention + batching continuo — construido para servicio multiusuario de alto rendimiento.',
-          'TGI (Text Generation Inference de Hugging Face): en modo de mantenimiento, repositorio archivado el 21 de marzo de 2026 — Hugging Face recomienda vLLM y SGLang para nuevos despliegues.',
+          'TGI (Text Generation Inference de Hugging Face): en modo de mantenimiento, repositorio archivado el 21 de marzo de 2026 — el README de Hugging Face recomienda vLLM, SGLang y motores locales como llama.cpp o MLX de ahora en adelante.',
         ],
         updatedDate: '2026-12',
       },
@@ -638,7 +638,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ollama: la elección correcta para un solo desarrollador ejecutando modelos localmente — configuración más simple, nativo de GGUF, API compatible con OpenAI',
           'vLLM: construido para servicio concurrente de alto rendimiento mediante PagedAttention y batching continuo',
-          'TGI: en modo de mantenimiento, repositorio archivado el 21 de marzo de 2026 — Hugging Face recomienda vLLM y SGLang para nuevos despliegues',
+          'TGI: en modo de mantenimiento, repositorio archivado el 21 de marzo de 2026 — el README de Hugging Face recomienda vLLM, SGLang y motores locales como llama.cpp o MLX de ahora en adelante',
           'Elige según los usuarios concurrentes y las necesidades de despliegue, no el soporte bruto de modelos — los tres ejecutan la mayoría de los modelos abiertos populares',
           'Los tres se pueden autoalojar, así que los prompts y las salidas pueden quedarse en tu propia infraestructura',
         ],
@@ -694,13 +694,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'platforms',
         title: 'Plataformas y hardware: Ollama corre en macOS y Windows, vLLM apunta a Linux',
         content: [
-          'Según su README, Ollama funciona en macOS, Windows y Linux; su <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">documentación de GPU</a> cubre GPU NVIDIA con compute capability 5.0 o superior, AMD ROCm, Apple Metal y Vulkan. La <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">guía de instalación en GPU de vLLM</a> indica Linux con NVIDIA de compute capability 7.5 o superior, AMD ROCm o Intel XPU; Apple Silicon se cubre con un plugin aparte. La <a href="https://huggingface.co/docs/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">documentación de TGI</a> apunta a GPU NVIDIA y AMD Instinct y a algunos otros aceleradores, y no presenta la CPU como plataforma prevista.',
+          'Según su README, Ollama funciona en macOS, Windows y Linux; su <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">documentación de GPU</a> cubre GPU NVIDIA con compute capability 5.0 o superior, AMD ROCm, Apple Metal y Vulkan. La <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">guía de instalación en GPU de vLLM</a> indica Linux con NVIDIA de compute capability 7.5 o superior, AMD ROCm o Intel XPU; Apple Silicon se cubre con un plugin aparte. El <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">README del repositorio de TGI</a> menciona GPU NVIDIA, AMD Instinct e Intel y algunos otros aceleradores, y señala que la CPU no es la plataforma prevista, por lo que el rendimiento puede ser deficiente.',
         ],
         columns: ['Herramienta', 'Sistema operativo', 'Soporte de GPU', 'Formatos de modelo'],
         rows: [
           { 'Herramienta': 'Ollama', 'Sistema operativo': 'macOS, Windows, Linux', 'Soporte de GPU': 'NVIDIA, AMD, Apple Metal, Vulkan', 'Formatos de modelo': 'GGUF; Safetensors vía Modelfile' },
           { 'Herramienta': 'vLLM', 'Sistema operativo': 'Linux (instalación GPU)', 'Soporte de GPU': 'GPU NVIDIA, AMD, Intel; CPU; plugins', 'Formatos de modelo': 'Pesos de Hugging Face, AWQ, GPTQ, FP8' },
-          { 'Herramienta': 'TGI', 'Sistema operativo': 'Imagen Docker', 'Soporte de GPU': 'NVIDIA, AMD Instinct; sin CPU', 'Formatos de modelo': 'Pesos de Hugging Face, GPTQ, AWQ, FP8' },
+          { 'Herramienta': 'TGI', 'Sistema operativo': 'Imagen Docker', 'Soporte de GPU': 'NVIDIA, AMD Instinct, Intel; CPU no prevista', 'Formatos de modelo': 'Pesos de Hugging Face, GPTQ, AWQ, FP8' },
         ],
       },
       setup: {
@@ -736,7 +736,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Es TGI gratuito para usar y sigue manteniéndose?',
-            a: 'TGI es código abierto bajo la licencia Apache-2.0. Auto-alojado en tu propia GPU es gratuito más allá de los costos de hardware, mientras que los Inference Endpoints gestionados de Hugging Face cobran por cómputo alojado. Sin embargo, ya no se desarrolla activamente: el <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repositorio</a> se archivó como solo lectura el 21 de marzo de 2026 y Hugging Face recomienda vLLM y SGLang para proyectos nuevos.',
+            a: 'TGI es código abierto bajo la licencia Apache-2.0. Auto-alojado en tu propia GPU es gratuito más allá de los costos de hardware, mientras que los Inference Endpoints gestionados de Hugging Face cobran por cómputo alojado. Sin embargo, ya no se desarrolla activamente: el <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repositorio</a> se archivó como solo lectura el 21 de marzo de 2026 y su README recomienda vLLM, SGLang y motores locales como llama.cpp o MLX de ahora en adelante.',
           },
           {
             q: '¿Puedo cambiar de Ollama a vLLM después sin volver a descargar modelos?',
@@ -760,7 +760,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: '¿Cuánto más rápido es vLLM que Ollama y TGI?',
-            a: 'Depende de la concurrencia y del hardware. En un <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">benchmark de Hostinger</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct en FP16, 8 solicitudes simultáneas, sin ajustes, mediana de tres ejecuciones), vLLM alcanzó 371.63 tokens/s y Ollama 10.86 tokens/s. Un <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">preprint de arXiv</a> de un solo autor indica hasta 24 veces el rendimiento de TGI para vLLM con alta concurrencia. Son resultados de terceros; prueba tu propia carga.',
+            a: 'En un <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">benchmark de Hostinger</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct en FP16, 8 solicitudes simultáneas, sin ajustes, mediana de tres ejecuciones, vLLM 0.33.0 y Ollama 0.40.14, probados el 4 de noviembre de 2026), vLLM alcanzó 371.63 tokens/s y Ollama 10.86 tokens/s. Un <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">preprint de arXiv</a> de un solo autor sobre modelos LLaMA-2 indica hasta 24 veces el rendimiento de TGI para vLLM con alta concurrencia, pero considera TGI más adecuado para uso interactivo sensible a la latencia con concurrencia moderada. Son resultados de terceros; prueba tu propia carga.',
           },
           {
             q: '¿Puede vLLM funcionar en Windows o macOS?',
@@ -803,7 +803,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Développeurs qui choisissent un serveur d\'inférence pour un usage local ou une production à petite échelle',
     siblingBites: ['ollama-vs-lm-studio', 'gguf-vs-gptq-vs-awq', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Ollama est idéal en usage local mono-utilisateur ; vLLM pour de nombreux utilisateurs simultanés, et TGI est désormais archivé (mode maintenance).</strong> Hugging Face a archivé le <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">dépôt de TGI</a> le 21 mars 2026 et recommande vLLM et SGLang ; ne gardez TGI que pour un déploiement existant.',
+    leadAnswerBlock: '<strong>Ollama convient à l\'usage local mono-utilisateur ; vLLM aux nombreux utilisateurs simultanés, et TGI est désormais archivé (mode maintenance).</strong> Hugging Face a archivé le <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">dépôt de TGI</a> le 21 mars 2026 ; son README recommande désormais vLLM et SGLang ; ne gardez TGI que pour un déploiement existant.',
     toc: [
       { label: 'TGI est archivé : Hugging Face a mis son dépôt en lecture seule', anchor: '#tgi-status' },
       { label: 'Meilleur choix : adaptez l\'outil à vos besoins de concurrence', anchor: '#best-pick' },
@@ -818,11 +818,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Faut-il utiliser Ollama, vLLM ou TGI pour le déploiement local de LLM ?',
-        answer: 'Utilisez Ollama pour un usage local mono-utilisateur — c\'est la configuration la plus simple. Utilisez vLLM si vous devez servir efficacement de nombreux utilisateurs simultanés. Hugging Face a placé TGI en mode maintenance et recommande vLLM et SGLang ; considérez donc TGI comme une option héritée.',
+        answer: 'Utilisez Ollama pour un usage local mono-utilisateur — c\'est la configuration la plus simple. Utilisez vLLM si vous devez servir efficacement de nombreux utilisateurs simultanés. Hugging Face a archivé le dépôt de TGI le 21 mars 2026 et son README recommande désormais vLLM et SGLang ; considérez donc TGI comme une option héritée.',
         bullets: [
           'Ollama : configuration la plus simple, natif GGUF, API compatible OpenAI avec streaming — idéal pour un développeur sur sa propre machine.',
           'vLLM : gestion mémoire PagedAttention + batching continu — conçu pour un déploiement multi-utilisateur à haut débit.',
-          'TGI (Hugging Face Text Generation Inference) : en mode maintenance, dépôt archivé le 21 mars 2026 — Hugging Face recommande vLLM et SGLang pour les nouveaux déploiements.',
+          'TGI (Hugging Face Text Generation Inference) : en mode maintenance, dépôt archivé le 21 mars 2026 — selon son README, Hugging Face recommande désormais vLLM, SGLang et des moteurs locaux comme llama.cpp ou MLX.',
         ],
         updatedDate: '2026-12',
       },
@@ -834,7 +834,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ollama : le bon choix pour un développeur seul exécutant des modèles en local — configuration la plus simple, natif GGUF, API compatible OpenAI',
           'vLLM : conçu pour un déploiement concurrent à haut débit via PagedAttention et le batching continu',
-          'TGI : en mode maintenance, dépôt archivé le 21 mars 2026 — Hugging Face recommande vLLM et SGLang pour les nouveaux déploiements',
+          'TGI : en mode maintenance, dépôt archivé le 21 mars 2026 — selon son README, Hugging Face recommande désormais vLLM, SGLang et des moteurs locaux comme llama.cpp ou MLX',
           'Choisissez selon le nombre d\'utilisateurs simultanés et les besoins de déploiement, pas la simple compatibilité des modèles — les trois outils exécutent la plupart des modèles ouverts populaires',
           'Les trois peuvent être auto-hébergés : prompts et sorties peuvent rester sur votre propre infrastructure',
         ],
@@ -890,13 +890,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'platforms',
         title: 'Plateformes et matériel : Ollama tourne sous macOS et Windows, vLLM vise Linux',
         content: [
-          'D\'après son README, Ollama fonctionne sous macOS, Windows et Linux ; sa <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">documentation GPU</a> mentionne les GPU NVIDIA à partir de la compute capability 5.0, AMD ROCm, Apple Metal et Vulkan. Le <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">guide d\'installation GPU de vLLM</a> indique Linux avec NVIDIA à partir de la compute capability 7.5, AMD ROCm ou Intel XPU ; Apple Silicon passe par un plugin distinct. La <a href="https://huggingface.co/docs/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">documentation de TGI</a> cible les GPU NVIDIA et AMD Instinct ainsi que quelques autres accélérateurs, et ne présente pas le CPU comme plateforme prévue.',
+          'D\'après son README, Ollama fonctionne sous macOS, Windows et Linux ; sa <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">documentation GPU</a> mentionne les GPU NVIDIA à partir de la compute capability 5.0, AMD ROCm, Apple Metal et Vulkan. Le <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">guide d\'installation GPU de vLLM</a> indique Linux avec NVIDIA à partir de la compute capability 7.5, AMD ROCm ou Intel XPU ; Apple Silicon passe par un plugin distinct. Le <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">README du dépôt de TGI</a> cite les GPU NVIDIA, AMD Instinct et Intel ainsi que quelques autres accélérateurs, et précise que le CPU n\'est pas la plateforme prévue, si bien que les performances peuvent être médiocres.',
         ],
         columns: ['Outil', 'Système', 'Prise en charge GPU', 'Formats de modèle'],
         rows: [
           { 'Outil': 'Ollama', 'Système': 'macOS, Windows, Linux', 'Prise en charge GPU': 'NVIDIA, AMD, Apple Metal, Vulkan', 'Formats de modèle': 'GGUF ; Safetensors via Modelfile' },
           { 'Outil': 'vLLM', 'Système': 'Linux (installation GPU)', 'Prise en charge GPU': 'GPU NVIDIA, AMD, Intel ; CPU ; plugins', 'Formats de modèle': 'Poids Hugging Face, AWQ, GPTQ, FP8' },
-          { 'Outil': 'TGI', 'Système': 'Image Docker', 'Prise en charge GPU': 'NVIDIA, AMD Instinct ; pas de CPU', 'Formats de modèle': 'Poids Hugging Face, GPTQ, AWQ, FP8' },
+          { 'Outil': 'TGI', 'Système': 'Image Docker', 'Prise en charge GPU': 'NVIDIA, AMD Instinct, Intel ; CPU non prévu', 'Formats de modèle': 'Poids Hugging Face, GPTQ, AWQ, FP8' },
         ],
       },
       setup: {
@@ -932,7 +932,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'TGI est-il gratuit, et est-il toujours maintenu ?',
-            a: 'TGI est open source sous licence Apache-2.0. Auto-hébergé sur votre propre GPU, il est gratuit au-delà du coût du matériel, tandis que les Inference Endpoints gérés par Hugging Face facturent le calcul hébergé. Il n\'est toutefois plus développé activement : le <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">dépôt</a> a été archivé en lecture seule le 21 mars 2026, et Hugging Face recommande vLLM et SGLang pour les nouveaux projets.',
+            a: 'TGI est open source sous licence Apache-2.0. Auto-hébergé sur votre propre GPU, il est gratuit au-delà du coût du matériel, tandis que les Inference Endpoints gérés par Hugging Face facturent le calcul hébergé. Il n\'est toutefois plus développé activement : le <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">dépôt</a> a été archivé en lecture seule le 21 mars 2026, et son README recommande désormais vLLM, SGLang et des moteurs locaux comme llama.cpp ou MLX.',
           },
           {
             q: 'Puis-je passer d\'Ollama à vLLM plus tard sans retélécharger les modèles ?',
@@ -956,7 +956,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quelle est la différence de vitesse entre vLLM, Ollama et TGI ?',
-            a: 'Cela dépend de la concurrence et du matériel. Dans un <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">benchmark de Hostinger</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct en FP16, 8 requêtes simultanées, sans réglage, médiane de trois exécutions), vLLM atteint 371.63 tokens/s et Ollama 10.86 tokens/s. Un <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">preprint arXiv</a> d\'un seul auteur indique jusqu\'à 24 fois le débit de TGI pour vLLM en forte concurrence. Ce sont des résultats tiers ; testez votre propre charge.',
+            a: 'Dans un <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">benchmark de Hostinger</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct en FP16, 8 requêtes simultanées, sans réglage, médiane de trois exécutions, vLLM 0.33.0 et Ollama 0.40.14, testés le 4 novembre 2026), vLLM atteint 371.63 tokens/s et Ollama 10.86 tokens/s. Un <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">preprint arXiv</a> d\'un seul auteur sur des modèles LLaMA-2 indique jusqu\'à 24 fois le débit de TGI pour vLLM en forte concurrence, mais juge TGI mieux adapté à un usage interactif sensible à la latence avec une concurrence modérée. Ce sont des résultats tiers ; testez votre propre charge.',
           },
           {
             q: 'vLLM fonctionne-t-il sous Windows ou macOS ?',
@@ -999,7 +999,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'ローカルまたは小規模な本番用途の推論サーバーを選ぶ開発者',
     siblingBites: ['ollama-vs-lm-studio', 'gguf-vs-gptq-vs-awq', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Ollamaはシングルユーザーのローカル用途に最適で、多数の同時ユーザーへのサービングにはvLLMを選びます。TGIは現在アーカイブ済みでメンテナンスモードです。</strong>Ollamaはシンプルなセットアップと GGUF互換性のためにllama.cppをラップしており、vLLMのPagedAttentionと連続バッチ処理は多数の同時リクエストにわたるスループットを最大化します。Hugging Faceは<a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGIをメンテナンスモードに移行</a>し、今後はvLLMとSGLangを推奨しているため、TGIは既存のデプロイを維持する場合にのみ選んでください。',
+    leadAnswerBlock: '<strong>Ollamaはシングルユーザーのローカル用途に向いており、多数の同時ユーザーへのサービングにはvLLMを選びます。TGIは現在アーカイブ済みでメンテナンスモードです。</strong>Ollamaはシンプルなセットアップと GGUF互換性のためにllama.cppをラップしており、vLLMのPagedAttentionと連続バッチ処理は多数の同時リクエストにわたるスループットを最大化します。Hugging Faceは<a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGIをメンテナンスモードに移行</a>し、今後はvLLMとSGLangを推奨しているため、TGIは既存のデプロイを維持する場合にのみ選んでください。',
     toc: [
       { label: 'TGIはアーカイブ済み:Hugging Faceがリポジトリを読み取り専用にしました', anchor: '#tgi-status' },
       { label: 'ベストピック: 同時実行のニーズにツールを合わせる', anchor: '#best-pick' },
@@ -1014,11 +1014,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'ローカルLLMサービングにOllama、vLLM、TGIのどれを使うべきですか?',
-        answer: 'シングルユーザーのローカル用途にはOllamaを使ってください — 最もシンプルなセットアップです。多数の同時ユーザーを効率的にサービングする必要があるならvLLMを使ってください。Hugging FaceはTGIをメンテナンスモードにしてvLLMとSGLangを推奨しているため、TGIはレガシーの選択肢として扱ってください。',
+        answer: 'シングルユーザーのローカル用途にはOllamaを使ってください — 最もシンプルなセットアップです。多数の同時ユーザーを効率的にサービングする必要があるならvLLMを使ってください。Hugging Faceは2026年3月21日にTGIのリポジトリをアーカイブし、READMEは今後vLLMとSGLangを推奨しているため、TGIはレガシーの選択肢として扱ってください。',
         bullets: [
           'Ollama: 最もシンプルなセットアップ、GGUFネイティブ、ストリーミング対応のOpenAI互換API — 自分のマシンで動かす一人の開発者に理想的。',
           'vLLM: PagedAttentionメモリ管理+連続バッチ処理 — 高スループットのマルチユーザーサービング向けに構築。',
-          'TGI(Hugging Face Text Generation Inference): メンテナンスモード、リポジトリは2026年3月21日にアーカイブ済み — Hugging Faceは新規デプロイにvLLMとSGLangを推奨。',
+          'TGI(Hugging Face Text Generation Inference): メンテナンスモード、リポジトリは2026年3月21日にアーカイブ済み — READMEはvLLM、SGLang、llama.cppやMLXなどのローカルエンジンを今後の推奨としている。',
         ],
         updatedDate: '2026-12',
       },
@@ -1030,7 +1030,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ollama: ローカルでモデルを動かす一人の開発者に正しい選択 — 最もシンプルなセットアップ、GGUFネイティブ、OpenAI互換API',
           'vLLM: PagedAttentionと連続バッチ処理による高スループットの同時サービング向けに構築',
-          'TGI: メンテナンスモード、リポジトリは2026年3月21日にアーカイブ済み — Hugging Faceは新規デプロイにvLLMとSGLangを推奨',
+          'TGI: メンテナンスモード、リポジトリは2026年3月21日にアーカイブ済み — READMEはvLLM、SGLang、llama.cppやMLXなどのローカルエンジンを今後の推奨としている',
           '生のモデルサポートではなく同時ユーザー数とデプロイの要件に基づいて選ぶこと — 3つとも大半の人気オープンモデルを動かす',
           '3つともセルフホストでき、プロンプトと出力を自社のインフラ内にとどめられる',
         ],
@@ -1086,13 +1086,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'platforms',
         title: 'プラットフォームとハードウェア:OllamaはmacOSとWindowsでも動き、vLLMはLinuxが対象です',
         content: [
-          'OllamaはREADMEによればmacOS、Windows、Linuxで動作し、<a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPUドキュメント</a>ではCompute Capability 5.0以上のNVIDIA GPU、AMD ROCm、Apple Metal、Vulkanが挙げられています。<a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">vLLMのGPUインストールガイド</a>にはLinux上でCompute Capability 7.5以上のNVIDIA、AMD ROCm、Intel XPUが記載され、Apple Siliconは別プラグインで対応します。<a href="https://huggingface.co/docs/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGIのドキュメント</a>はNVIDIAとAMD Instinct GPUおよび一部のアクセラレータが対象で、CPUは想定プラットフォームではないとされています。',
+          'OllamaはREADMEによればmacOS、Windows、Linuxで動作し、<a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPUドキュメント</a>ではCompute Capability 5.0以上のNVIDIA GPU、AMD ROCm、Apple Metal、Vulkanが挙げられています。<a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">vLLMのGPUインストールガイド</a>にはLinux上でCompute Capability 7.5以上のNVIDIA、AMD ROCm、Intel XPUが記載され、Apple Siliconは別プラグインで対応します。<a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGIリポジトリのREADME</a>にはNVIDIA、AMD Instinct、Intel GPUおよび一部のアクセラレータが挙げられ、CPUは想定プラットフォームではなく、性能が低くなる場合があるとされています。',
         ],
         columns: ['ツール', 'OS', 'GPU対応', 'モデル形式'],
         rows: [
           { 'ツール': 'Ollama', 'OS': 'macOS、Windows、Linux', 'GPU対応': 'NVIDIA、AMD、Apple Metal、Vulkan', 'モデル形式': 'GGUF、Safetensors(Modelfile経由)' },
           { 'ツール': 'vLLM', 'OS': 'Linux(GPU版インストール)', 'GPU対応': 'NVIDIA・AMD・Intel GPU、CPU、プラグイン', 'モデル形式': 'Hugging Faceの重み、AWQ、GPTQ、FP8' },
-          { 'ツール': 'TGI', 'OS': 'Dockerイメージ', 'GPU対応': 'NVIDIA、AMD Instinct。CPUは対象外', 'モデル形式': 'Hugging Faceの重み、GPTQ、AWQ、FP8' },
+          { 'ツール': 'TGI', 'OS': 'Dockerイメージ', 'GPU対応': 'NVIDIA、AMD Instinct、Intel。CPUは想定外', 'モデル形式': 'Hugging Faceの重み、GPTQ、AWQ、FP8' },
         ],
       },
       setup: {
@@ -1128,7 +1128,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'TGIは無料で使えますか?まだメンテナンスされていますか?',
-            a: 'TGIはApache-2.0ライセンスのオープンソースです。自分のGPUでセルフホストする場合はハードウェアコスト以外無料で、Hugging Faceのマネージドインファレンスエンドポイントはホスティングされた計算に課金されます。ただし積極的な開発は終了しており、<a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">リポジトリ</a>は2026年3月21日にアーカイブされて読み取り専用になり、Hugging Faceは新規プロジェクトにvLLMとSGLangを推奨しています。',
+            a: 'TGIはApache-2.0ライセンスのオープンソースです。自分のGPUでセルフホストする場合はハードウェアコスト以外無料で、Hugging Faceのマネージドインファレンスエンドポイントはホスティングされた計算に課金されます。ただし積極的な開発は終了しており、<a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">リポジトリ</a>は2026年3月21日にアーカイブされて読み取り専用になり、READMEはvLLM、SGLang、llama.cppやMLXなどのローカルエンジンを今後の推奨としています。',
           },
           {
             q: 'モデルを再ダウンロードせずに後でOllamaからvLLMに切り替えられますか?',
@@ -1152,7 +1152,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'vLLMはOllamaやTGIよりどれくらい速いですか?',
-            a: '同時実行数とハードウェアによって異なります。<a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostingerのベンチマーク</a>(NVIDIA L40S、Qwen2.5-Coder-7B-InstructをFP16で使用、同時リクエスト8件、チューニングなし、3回の中央値)では、vLLMが371.63トークン/秒、Ollamaが10.86トークン/秒でした。単独著者の<a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXivプレプリント</a>は、高い同時実行下でvLLMのスループットがTGIの最大24倍と報告しています。いずれも第三者の結果ですので、ご自身の負荷で確認してください。',
+            a: '<a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostingerのベンチマーク</a>(NVIDIA L40S、Qwen2.5-Coder-7B-InstructをFP16で使用、同時リクエスト8件、チューニングなし、3回の中央値、vLLM 0.33.0とOllama 0.40.14、2026年11月4日実施)では、vLLMが371.63トークン/秒、Ollamaが10.86トークン/秒でした。単独著者の<a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXivプレプリント</a>はLLaMA-2モデルで、高い同時実行下でvLLMのスループットがTGIの最大24倍と報告する一方、レイテンシに敏感な対話用途では中程度の同時実行ならTGIが適しているとしています。いずれも第三者の結果ですので、ご自身の負荷で確認してください。',
           },
           {
             q: 'vLLMはWindowsやmacOSで動きますか?',
@@ -1195,7 +1195,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: '로컬 또는 소규모 프로덕션 사용을 위한 추론 서버를 선택하는 개발자',
     siblingBites: ['ollama-vs-lm-studio', 'gguf-vs-gptq-vs-awq', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Ollama는 단일 사용자 로컬 사용에 최적이고, 다수의 동시 사용자 서빙에는 vLLM을 선택하며, TGI는 이제 아카이브되어 유지보수 모드입니다.</strong> Ollama는 간단한 설정과 GGUF 호환성을 위해 llama.cpp를 감싸고 있으며, vLLM의 PagedAttention과 연속 배치 처리는 다수의 동시 요청에서 처리량을 극대화합니다. Hugging Face는 <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI를 유지보수 모드로 전환</a>하고 앞으로 vLLM과 SGLang을 권장하므로, TGI는 기존 배포를 유지할 때만 선택하십시오.',
+    leadAnswerBlock: '<strong>Ollama는 단일 사용자 로컬 사용에 적합하고, 다수의 동시 사용자 서빙에는 vLLM을 선택하며, TGI는 이제 아카이브되어 유지보수 모드입니다.</strong> Ollama는 간단한 설정과 GGUF 호환성을 위해 llama.cpp를 감싸고 있으며, vLLM의 PagedAttention과 연속 배치 처리는 다수의 동시 요청에서 처리량을 극대화합니다. Hugging Face는 <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI를 유지보수 모드로 전환</a>하고 앞으로 vLLM과 SGLang을 권장하므로, TGI는 기존 배포를 유지할 때만 선택하십시오.',
     toc: [
       { label: 'TGI는 아카이브되었습니다: Hugging Face가 저장소를 읽기 전용으로 바꿨습니다', anchor: '#tgi-status' },
       { label: '최적의 선택: 동시성 요구에 맞는 도구 선택하기', anchor: '#best-pick' },
@@ -1210,11 +1210,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       ko: {
         question: '로컬 LLM 서빙에 Ollama, vLLM, TGI 중 무엇을 사용해야 합니까?',
-        answer: '단일 사용자 로컬 사용에는 Ollama를 사용하십시오 — 가장 간단한 설정입니다. 다수의 동시 사용자를 효율적으로 서빙해야 한다면 vLLM을 사용하십시오. Hugging Face가 TGI를 유지보수 모드로 전환하고 vLLM과 SGLang을 권장하므로, TGI는 레거시 선택지로 보십시오.',
+        answer: '단일 사용자 로컬 사용에는 Ollama를 사용하십시오 — 가장 간단한 설정입니다. 다수의 동시 사용자를 효율적으로 서빙해야 한다면 vLLM을 사용하십시오. Hugging Face는 2026년 3월 21일 TGI 저장소를 아카이브했고 README는 앞으로 vLLM과 SGLang을 권장하므로, TGI는 레거시 선택지로 보십시오.',
         bullets: [
           'Ollama: 가장 간단한 설정, GGUF 네이티브, 스트리밍을 지원하는 OpenAI 호환 API — 자신의 컴퓨터에서 구동하는 한 명의 개발자에게 이상적입니다.',
           'vLLM: PagedAttention 메모리 관리 + 연속 배치 처리 — 고처리량 다중 사용자 서빙을 위해 만들어졌습니다.',
-          'TGI(Hugging Face Text Generation Inference): 유지보수 모드, 저장소는 2026년 3월 21일 아카이브됨 — Hugging Face는 신규 배포에 vLLM과 SGLang을 권장합니다.',
+          'TGI(Hugging Face Text Generation Inference): 유지보수 모드, 저장소는 2026년 3월 21일 아카이브됨 — README는 앞으로 vLLM, SGLang, llama.cpp나 MLX 같은 로컬 엔진을 권장합니다.',
         ],
         updatedDate: '2026-12',
       },
@@ -1226,7 +1226,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ollama: 로컬에서 모델을 구동하는 단일 개발자에게 올바른 선택 — 가장 간단한 설정, GGUF 네이티브, OpenAI 호환 API',
           'vLLM: PagedAttention과 연속 배치 처리를 통한 고처리량 동시 서빙을 위해 만들어졌습니다',
-          'TGI: 유지보수 모드, 저장소는 2026년 3월 21일 아카이브됨 — Hugging Face는 신규 배포에 vLLM과 SGLang을 권장합니다',
+          'TGI: 유지보수 모드, 저장소는 2026년 3월 21일 아카이브됨 — README는 앞으로 vLLM, SGLang, llama.cpp나 MLX 같은 로컬 엔진을 권장합니다',
           '원시 모델 지원이 아니라 동시 사용자 수와 배포 요구를 기준으로 선택하십시오 — 세 가지 모두 대부분의 인기 있는 오픈 모델을 구동합니다',
           '세 가지 모두 셀프 호스팅이 가능하므로 프롬프트와 출력을 자체 인프라 안에 둘 수 있습니다',
         ],
@@ -1282,13 +1282,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'platforms',
         title: '플랫폼과 하드웨어: Ollama는 macOS와 Windows에서도 실행되고 vLLM은 Linux가 대상입니다',
         content: [
-          'Ollama는 README에 따르면 macOS, Windows, Linux에서 실행되며, <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPU 문서</a>에는 Compute Capability 5.0 이상의 NVIDIA GPU, AMD ROCm, Apple Metal, Vulkan이 나옵니다. <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">vLLM의 GPU 설치 가이드</a>에는 Linux에서 Compute Capability 7.5 이상의 NVIDIA, AMD ROCm 또는 Intel XPU가 나와 있으며, Apple Silicon은 별도 플러그인으로 지원합니다. <a href="https://huggingface.co/docs/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI 문서</a>는 NVIDIA와 AMD Instinct GPU 및 일부 가속기를 대상으로 하며, CPU는 의도된 플랫폼이 아니라고 밝힙니다.',
+          'Ollama는 README에 따르면 macOS, Windows, Linux에서 실행되며, <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPU 문서</a>에는 Compute Capability 5.0 이상의 NVIDIA GPU, AMD ROCm, Apple Metal, Vulkan이 나옵니다. <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">vLLM의 GPU 설치 가이드</a>에는 Linux에서 Compute Capability 7.5 이상의 NVIDIA, AMD ROCm 또는 Intel XPU가 나와 있으며, Apple Silicon은 별도 플러그인으로 지원합니다. <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI 저장소 README</a>에는 NVIDIA, AMD Instinct, Intel GPU 및 일부 가속기가 나오며, CPU는 의도된 플랫폼이 아니므로 성능이 낮을 수 있다고 밝힙니다.',
         ],
         columns: ['도구', '운영체제', 'GPU 지원', '모델 형식'],
         rows: [
           { '도구': 'Ollama', '운영체제': 'macOS, Windows, Linux', 'GPU 지원': 'NVIDIA, AMD, Apple Metal, Vulkan', '모델 형식': 'GGUF, Safetensors (Modelfile)' },
           { '도구': 'vLLM', '운영체제': 'Linux (GPU 설치 기준)', 'GPU 지원': 'NVIDIA·AMD·Intel GPU, CPU, 플러그인', '모델 형식': 'Hugging Face 가중치, AWQ, GPTQ, FP8' },
-          { '도구': 'TGI', '운영체제': 'Docker 이미지', 'GPU 지원': 'NVIDIA, AMD Instinct, CPU 제외', '모델 형식': 'Hugging Face 가중치, GPTQ, AWQ, FP8' },
+          { '도구': 'TGI', '운영체제': 'Docker 이미지', 'GPU 지원': 'NVIDIA, AMD Instinct, Intel, CPU는 의도된 대상 아님', '모델 형식': 'Hugging Face 가중치, GPTQ, AWQ, FP8' },
         ],
       },
       setup: {
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'TGI는 무료로 사용할 수 있으며 아직 유지보수됩니까?',
-            a: 'TGI는 Apache-2.0 라이선스의 오픈소스입니다. 자체 GPU에서 셀프 호스팅하면 하드웨어 비용 외에는 무료이며, Hugging Face의 관리형 Inference Endpoints는 호스팅된 컴퓨팅에 대해 요금을 부과합니다. 다만 더 이상 활발히 개발되지 않습니다. <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">저장소</a>는 2026년 3월 21일 아카이브되어 읽기 전용이 되었고, Hugging Face는 신규 프로젝트에 vLLM과 SGLang을 권장합니다.',
+            a: 'TGI는 Apache-2.0 라이선스의 오픈소스입니다. 자체 GPU에서 셀프 호스팅하면 하드웨어 비용 외에는 무료이며, Hugging Face의 관리형 Inference Endpoints는 호스팅된 컴퓨팅에 대해 요금을 부과합니다. 다만 더 이상 활발히 개발되지 않습니다. <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">저장소</a>는 2026년 3월 21일 아카이브되어 읽기 전용이 되었고, README는 앞으로 vLLM, SGLang, llama.cpp나 MLX 같은 로컬 엔진을 권장합니다.',
           },
           {
             q: '모델을 다시 다운로드하지 않고 나중에 Ollama에서 vLLM으로 전환할 수 있습니까?',
@@ -1348,7 +1348,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'vLLM은 Ollama와 TGI보다 얼마나 빠릅니까?',
-            a: '동시 요청 수와 하드웨어에 따라 다릅니다. <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostinger 벤치마크</a>(NVIDIA L40S, FP16 Qwen2.5-Coder-7B-Instruct, 동시 요청 8개, 튜닝 없음, 3회 실행의 중앙값)에서 vLLM은 초당 371.63토큰, Ollama는 초당 10.86토큰이었습니다. 단일 저자의 <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXiv 프리프린트</a>는 높은 동시성에서 vLLM의 처리량이 TGI의 최대 24배라고 보고합니다. 모두 제3자 결과이므로 직접 부하로 확인하십시오.',
+            a: '<a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostinger 벤치마크</a>(NVIDIA L40S, FP16 Qwen2.5-Coder-7B-Instruct, 동시 요청 8개, 튜닝 없음, 3회 실행의 중앙값, vLLM 0.33.0과 Ollama 0.40.14, 2026년 11월 4일 실행)에서 vLLM은 초당 371.63토큰, Ollama는 초당 10.86토큰이었습니다. 단일 저자의 <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXiv 프리프린트</a>는 LLaMA-2 모델에서 높은 동시성일 때 vLLM의 처리량이 TGI의 최대 24배라고 보고하지만, 지연 시간에 민감한 대화형 용도에서는 동시성이 중간 수준일 때 TGI가 더 적합하다고 봅니다. 모두 제3자 결과이므로 직접 부하로 확인하십시오.',
           },
           {
             q: 'vLLM은 Windows나 macOS에서 실행됩니까?',
@@ -1391,7 +1391,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: 'Desenvolvedores escolhendo um servidor de inferência para uso local ou em pequena escala em produção',
     siblingBites: ['ollama-vs-lm-studio', 'gguf-vs-gptq-vs-awq', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>O Ollama é melhor para uso local individual; o vLLM, para muitos usuários simultâneos, e o TGI está arquivado.</strong> A Hugging Face arquivou o <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repositório do TGI</a> em 21 de março de 2026 e recomenda vLLM e SGLang; use o TGI só para manter uma implantação existente.',
+    leadAnswerBlock: '<strong>O Ollama atende ao uso local individual; o vLLM, a muitos usuários simultâneos, e o TGI está arquivado.</strong> A Hugging Face arquivou o <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repositório do TGI</a> em 21 de março de 2026; o README recomenda vLLM e SGLang daqui em diante; use o TGI só em implantações existentes.',
     toc: [
       { label: 'O TGI está arquivado: a Hugging Face deixou o repositório somente leitura', anchor: '#tgi-status' },
       { label: 'Melhor Escolha: Combine a Ferramenta às Suas Necessidades de Concorrência', anchor: '#best-pick' },
@@ -1406,11 +1406,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Devo usar Ollama, vLLM ou TGI para servir LLM local?',
-        answer: 'Use Ollama para uso local de um único usuário — é a configuração mais simples. Use vLLM quando precisar servir muitos usuários simultâneos de forma eficiente. A Hugging Face colocou o TGI em modo de manutenção e recomenda vLLM e SGLang, então trate o TGI como uma opção legada.',
+        answer: 'Use Ollama para uso local de um único usuário — é a configuração mais simples. Use vLLM quando precisar servir muitos usuários simultâneos de forma eficiente. A Hugging Face arquivou o repositório do TGI em 21 de março de 2026 e o README recomenda vLLM e SGLang daqui em diante, então trate o TGI como uma opção legada.',
         bullets: [
           'Ollama: configuração mais simples, nativo em GGUF, API compatível com OpenAI com streaming — ideal para um único desenvolvedor na própria máquina.',
           'vLLM: gerenciamento de memória PagedAttention + batching contínuo — construído para servir multiusuário de alto rendimento.',
-          'TGI (Hugging Face Text Generation Inference): em modo de manutenção, repositório arquivado em 21 de março de 2026 — a Hugging Face recomenda vLLM e SGLang para novas implantações.',
+          'TGI (Hugging Face Text Generation Inference): em modo de manutenção, repositório arquivado em 21 de março de 2026 — o README da Hugging Face recomenda vLLM, SGLang e mecanismos locais como llama.cpp ou MLX daqui em diante.',
         ],
         updatedDate: '2026-12',
       },
@@ -1422,7 +1422,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ollama: a escolha certa para um único desenvolvedor rodando modelos localmente — configuração mais simples, nativo em GGUF, API compatível com OpenAI',
           'vLLM: construído para servir concorrente de alto rendimento via PagedAttention e batching contínuo',
-          'TGI: em modo de manutenção, repositório arquivado em 21 de março de 2026 — a Hugging Face recomenda vLLM e SGLang para novas implantações',
+          'TGI: em modo de manutenção, repositório arquivado em 21 de março de 2026 — o README da Hugging Face recomenda vLLM, SGLang e mecanismos locais como llama.cpp ou MLX daqui em diante',
           'Escolha com base em usuários simultâneos e necessidades de implantação, não suporte bruto de modelos — os três rodam a maioria dos modelos abertos populares',
           'Os três podem ser auto-hospedados, então prompts e saídas podem ficar na sua própria infraestrutura',
         ],
@@ -1478,13 +1478,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'platforms',
         title: 'Plataformas e hardware: o Ollama roda em macOS e Windows, o vLLM mira o Linux',
         content: [
-          'Segundo o README, o Ollama roda em macOS, Windows e Linux; a <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">documentação de GPU</a> cobre GPUs NVIDIA com compute capability 5.0 ou superior, AMD ROCm, Apple Metal e Vulkan. O <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">guia de instalação em GPU do vLLM</a> indica Linux com NVIDIA de compute capability 7.5 ou superior, AMD ROCm ou Intel XPU; o Apple Silicon é coberto por um plugin separado. A <a href="https://huggingface.co/docs/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">documentação do TGI</a> mira GPUs NVIDIA e AMD Instinct e alguns outros aceleradores, e não apresenta a CPU como plataforma prevista.',
+          'Segundo o README, o Ollama roda em macOS, Windows e Linux; a <a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">documentação de GPU</a> cobre GPUs NVIDIA com compute capability 5.0 ou superior, AMD ROCm, Apple Metal e Vulkan. O <a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">guia de instalação em GPU do vLLM</a> indica Linux com NVIDIA de compute capability 7.5 ou superior, AMD ROCm ou Intel XPU; o Apple Silicon é coberto por um plugin separado. O <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">README do repositório do TGI</a> cita GPUs NVIDIA, AMD Instinct e Intel e alguns outros aceleradores, e diz que a CPU não é a plataforma prevista, então o desempenho pode ser fraco.',
         ],
         columns: ['Ferramenta', 'Sistema operacional', 'Suporte a GPU', 'Formatos de modelo'],
         rows: [
           { 'Ferramenta': 'Ollama', 'Sistema operacional': 'macOS, Windows, Linux', 'Suporte a GPU': 'NVIDIA, AMD, Apple Metal, Vulkan', 'Formatos de modelo': 'GGUF; Safetensors via Modelfile' },
           { 'Ferramenta': 'vLLM', 'Sistema operacional': 'Linux (instalação com GPU)', 'Suporte a GPU': 'GPUs NVIDIA, AMD, Intel; CPUs; plugins', 'Formatos de modelo': 'Pesos da Hugging Face, AWQ, GPTQ, FP8' },
-          { 'Ferramenta': 'TGI', 'Sistema operacional': 'Imagem Docker', 'Suporte a GPU': 'NVIDIA, AMD Instinct; sem CPU', 'Formatos de modelo': 'Pesos da Hugging Face, GPTQ, AWQ, FP8' },
+          { 'Ferramenta': 'TGI', 'Sistema operacional': 'Imagem Docker', 'Suporte a GPU': 'NVIDIA, AMD Instinct, Intel; CPU não prevista', 'Formatos de modelo': 'Pesos da Hugging Face, GPTQ, AWQ, FP8' },
         ],
       },
       setup: {
@@ -1520,7 +1520,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'O TGI é gratuito e ainda é mantido?',
-            a: 'O TGI é de código aberto sob a licença Apache-2.0. Auto-hospedado na sua própria GPU, é gratuito além dos custos de hardware, enquanto o Inference Endpoints gerenciado da Hugging Face cobra pela computação hospedada. Porém, ele não é mais desenvolvido ativamente: o <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repositório</a> foi arquivado como somente leitura em 21 de março de 2026 e a Hugging Face recomenda vLLM e SGLang para novos projetos.',
+            a: 'O TGI é de código aberto sob a licença Apache-2.0. Auto-hospedado na sua própria GPU, é gratuito além dos custos de hardware, enquanto o Inference Endpoints gerenciado da Hugging Face cobra pela computação hospedada. Porém, ele não é mais desenvolvido ativamente: o <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">repositório</a> foi arquivado como somente leitura em 21 de março de 2026 e o README recomenda vLLM, SGLang e mecanismos locais como llama.cpp ou MLX daqui em diante.',
           },
           {
             q: 'Posso mudar do Ollama para o vLLM depois sem precisar baixar os modelos de novo?',
@@ -1544,7 +1544,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'Quanto o vLLM é mais rápido que o Ollama e o TGI?',
-            a: 'Depende da concorrência e do hardware. Em um <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">benchmark da Hostinger</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct em FP16, 8 requisições simultâneas, sem ajustes, mediana de três execuções), o vLLM chegou a 371.63 tokens/s e o Ollama a 10.86 tokens/s. Um <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">preprint no arXiv</a> de um único autor relata até 24 vezes a vazão do TGI para o vLLM sob alta concorrência. São resultados de terceiros; teste a sua própria carga.',
+            a: 'Em um <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">benchmark da Hostinger</a> (NVIDIA L40S, Qwen2.5-Coder-7B-Instruct em FP16, 8 requisições simultâneas, sem ajustes, mediana de três execuções, vLLM 0.33.0 e Ollama 0.40.14, testados em 4 de novembro de 2026), o vLLM chegou a 371.63 tokens/s e o Ollama a 10.86 tokens/s. Um <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">preprint no arXiv</a> de um único autor com modelos LLaMA-2 relata até 24 vezes a vazão do TGI para o vLLM sob alta concorrência, mas considera o TGI mais adequado para uso interativo sensível à latência com concorrência moderada. São resultados de terceiros; teste a sua própria carga.',
           },
           {
             q: 'O vLLM roda no Windows ou no macOS?',
@@ -1587,7 +1587,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     audience: '为本地或小规模生产环境选择推理服务器的开发者',
     siblingBites: ['ollama-vs-lm-studio', 'gguf-vs-gptq-vs-awq', 'sglang-vs-vllm-local-serving'],
     is_living_page: false,
-    leadAnswerBlock: '<strong>Ollama 最适合单用户本地使用；服务大量并发用户应选 vLLM，而 TGI 现已归档并进入维护模式。</strong>Ollama 封装了 llama.cpp 以简化配置并兼容 GGUF，而 vLLM 的 PagedAttention 和连续批处理能在许多并发请求中最大化吞吐量。Hugging Face 已将 <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI 置于维护模式</a>，并建议今后使用 vLLM 和 SGLang，因此只有在维持现有部署时才应选择 TGI。',
+    leadAnswerBlock: '<strong>Ollama 适合单用户本地使用；服务大量并发用户应选 vLLM，而 TGI 现已归档并进入维护模式。</strong>Ollama 封装了 llama.cpp 以简化配置并兼容 GGUF，而 vLLM 的 PagedAttention 和连续批处理能在许多并发请求中最大化吞吐量。Hugging Face 已将 <a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI 置于维护模式</a>，并建议今后使用 vLLM 和 SGLang，因此只有在维持现有部署时才应选择 TGI。',
     toc: [
       { label: 'TGI 已归档：Hugging Face 将其仓库设为只读', anchor: '#tgi-status' },
       { label: '最佳选择：根据并发需求匹配工具', anchor: '#best-pick' },
@@ -1602,11 +1602,11 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '本地 LLM 服务应该用 Ollama、vLLM 还是 TGI？',
-        answer: '单用户本地使用选 Ollama——配置最简单。需要高效服务大量并发用户时，选择 vLLM。Hugging Face 已将 TGI 置于维护模式并推荐 vLLM 和 SGLang，因此应把 TGI 视为遗留选项。',
+        answer: '单用户本地使用选 Ollama——配置最简单。需要高效服务大量并发用户时，选择 vLLM。Hugging Face 已于 2026 年 3 月 21 日归档 TGI 仓库，其 README 建议今后使用 vLLM 和 SGLang，因此应把 TGI 视为遗留选项。',
         bullets: [
           'Ollama：配置最简单，原生支持 GGUF，提供支持流式输出的 OpenAI 兼容 API——非常适合单个开发者在自己机器上运行。',
           'vLLM：PagedAttention 显存管理加连续批处理——专为高吞吐量多用户服务而构建。',
-          'TGI（Hugging Face 文本生成推理）：维护模式，仓库已于 2026 年 3 月 21 日归档——Hugging Face 建议新部署使用 vLLM 和 SGLang。',
+          'TGI（Hugging Face 文本生成推理）：维护模式，仓库已于 2026 年 3 月 21 日归档——README 建议今后使用 vLLM、SGLang 以及 llama.cpp 或 MLX 等本地引擎。',
         ],
         updatedDate: '2026-12',
       },
@@ -1618,7 +1618,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         items: [
           'Ollama：单个开发者本地运行模型的正确选择——配置最简单，原生支持 GGUF，提供 OpenAI 兼容 API',
           'vLLM：通过 PagedAttention 和连续批处理为高吞吐量并发服务而构建',
-          'TGI：维护模式，仓库已于 2026 年 3 月 21 日归档——Hugging Face 建议新部署使用 vLLM 和 SGLang',
+          'TGI：维护模式，仓库已于 2026 年 3 月 21 日归档——README 建议今后使用 vLLM、SGLang 以及 llama.cpp 或 MLX 等本地引擎',
           '应根据并发用户数和部署需求而非单纯的模型支持范围来选择——三者都能运行大多数流行的开放模型',
           '三者都可以自行托管，因此提示词和输出可以留在你自己的基础设施上',
         ],
@@ -1674,13 +1674,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         id: 'platforms',
         title: '平台与硬件：Ollama 可在 macOS 和 Windows 运行，vLLM 面向 Linux',
         content: [
-          '据 README，Ollama 可在 macOS、Windows 和 Linux 上运行，其<a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPU 文档</a>涵盖 Compute Capability 5.0 及以上的 NVIDIA GPU、AMD ROCm、Apple Metal 和 Vulkan。<a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">vLLM 的 GPU 安装指南</a>列出的是 Linux，配合 Compute Capability 7.5 及以上的 NVIDIA、AMD ROCm 或 Intel XPU；Apple Silicon 由单独的插件支持。<a href="https://huggingface.co/docs/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI 文档</a>面向 NVIDIA 和 AMD Instinct GPU 及少数其他加速器，并说明 CPU 不是预期平台。',
+          '据 README，Ollama 可在 macOS、Windows 和 Linux 上运行，其<a href="https://docs.ollama.com/gpu" class="text-primary hover:underline" rel="noopener noreferrer">GPU 文档</a>涵盖 Compute Capability 5.0 及以上的 NVIDIA GPU、AMD ROCm、Apple Metal 和 Vulkan。<a href="https://docs.vllm.ai/en/latest/getting_started/installation/gpu/" class="text-primary hover:underline" rel="noopener noreferrer">vLLM 的 GPU 安装指南</a>列出的是 Linux，配合 Compute Capability 7.5 及以上的 NVIDIA、AMD ROCm 或 Intel XPU；Apple Silicon 由单独的插件支持。<a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">TGI 仓库 README</a>列出 NVIDIA、AMD Instinct、Intel GPU 及少数其他加速器，并说明 CPU 不是预期平台，性能可能不佳。',
         ],
         columns: ['工具', '操作系统', 'GPU 支持', '模型格式'],
         rows: [
           { '工具': 'Ollama', '操作系统': 'macOS、Windows、Linux', 'GPU 支持': 'NVIDIA、AMD、Apple Metal、Vulkan', '模型格式': 'GGUF；Safetensors（经 Modelfile）' },
           { '工具': 'vLLM', '操作系统': 'Linux（GPU 版安装）', 'GPU 支持': 'NVIDIA、AMD、Intel GPU；CPU；插件', '模型格式': 'Hugging Face 权重、AWQ、GPTQ、FP8' },
-          { '工具': 'TGI', '操作系统': 'Docker 镜像', 'GPU 支持': 'NVIDIA、AMD Instinct；不含 CPU', '模型格式': 'Hugging Face 权重、GPTQ、AWQ、FP8' },
+          { '工具': 'TGI', '操作系统': 'Docker 镜像', 'GPU 支持': 'NVIDIA、AMD Instinct、Intel；CPU 非预期平台', '模型格式': 'Hugging Face 权重、GPTQ、AWQ、FP8' },
         ],
       },
       setup: {
@@ -1716,7 +1716,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'TGI 免费使用吗？还在维护吗？',
-            a: 'TGI 是 Apache-2.0 许可证的开源项目。在自己的 GPU 上自托管除硬件成本外免费，而 Hugging Face 的托管 Inference Endpoints 会对托管计算收费。不过它已不再积极开发：其<a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">仓库</a>已于 2026 年 3 月 21 日归档并设为只读，Hugging Face 建议新项目使用 vLLM 和 SGLang。',
+            a: 'TGI 是 Apache-2.0 许可证的开源项目。在自己的 GPU 上自托管除硬件成本外免费，而 Hugging Face 的托管 Inference Endpoints 会对托管计算收费。不过它已不再积极开发：其<a href="https://github.com/huggingface/text-generation-inference" class="text-primary hover:underline" rel="noopener noreferrer">仓库</a>已于 2026 年 3 月 21 日归档并设为只读，README 建议今后使用 vLLM、SGLang 以及 llama.cpp 或 MLX 等本地引擎。',
           },
           {
             q: '我能在不重新下载模型的情况下从 Ollama 切换到 vLLM 吗？',
@@ -1740,7 +1740,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           {
             q: 'vLLM 比 Ollama 和 TGI 快多少？',
-            a: '取决于并发量和硬件。在 <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostinger 的基准测试</a>中（NVIDIA L40S，FP16 的 Qwen2.5-Coder-7B-Instruct，8 个并发请求，未调优，三次运行的中位数），vLLM 为 371.63 token/s，Ollama 为 10.86 token/s。一篇单作者的 <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXiv 预印本</a>称，高并发下 vLLM 的吞吐量最高可达 TGI 的 24 倍。二者都是第三方结果，请用自己的负载测试。',
+            a: '在 <a href="https://www.hostinger.com/tutorials/vllm-vs-ollama" class="text-primary hover:underline" rel="noopener noreferrer">Hostinger 的基准测试</a>中（NVIDIA L40S，FP16 的 Qwen2.5-Coder-7B-Instruct，8 个并发请求，未调优，三次运行的中位数，vLLM 0.33.0 与 Ollama 0.40.14，2026 年 11 月 4 日测试），vLLM 为 371.63 token/s，Ollama 为 10.86 token/s。一篇单作者的 <a href="https://arxiv.org/abs/2511.17593" class="text-primary hover:underline" rel="noopener noreferrer">arXiv 预印本</a>基于 LLaMA-2 模型，称高并发下 vLLM 的吞吐量最高可达 TGI 的 24 倍，但认为对延迟敏感、并发适中的交互场景 TGI 更合适。二者都是第三方结果，请用自己的负载测试。',
           },
           {
             q: 'vLLM 能在 Windows 或 macOS 上运行吗？',
