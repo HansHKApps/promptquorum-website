@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMindAI Review: On-Device AI Companion for iPhone',
     seoTitle: 'LocalMindAI Review: On-Device AI Companion for iPhone',
     intro:
-      'LocalMindAI is a free iPhone and iPad app that chats with you, remembers what you tell it and reads documents you add, all of it processed on the device according to the developer. It is a young release (first published in October 2026) from an individual developer, so this review sticks to what its App Store listing, website and privacy policy say, as read on 22 December 2026.',
+      'LocalMindAI is a free iPhone and iPad app that chats with you, remembers what you tell it and reads documents you add, all of it processed on the device according to the developer. It is a young release (first published in October 2026) from a developer listed under a personal name (HIROTAKA SAKAIDA), so this review sticks to what its App Store listing, website and privacy policy say, as read on 22 December 2026.',
     metaDescription:
       'LocalMindAI review: free iPhone and iPad AI companion with on-device chat, memory and documents. Models, ads and tips, data flow and look-alike app names.',
     twitterDescription:
@@ -95,7 +95,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Cost: free to download; optional tips remove the ads and unlock no other feature.',
           'Device: requires iOS or iPadOS 26.0 or later; there is no Android or desktop version.',
           'Models: Apple\'s built-in model on devices with Apple Intelligence, or downloads of about 0.5 to 8 GB each.',
-          'Transparency: closed source, no ratings on the US storefront on 22 December 2026 and an individual developer as publisher.',
+          'Transparency: closed source, no ratings on the US storefront on 22 December 2026 and a developer listed under a personal name (HIROTAKA SAKAIDA).',
         ],
         callouts: [
           {
@@ -142,7 +142,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Item': 'Model storage', 'What the sources say': 'About 0.5–8 GB per downloaded model' },
           { 'Item': 'Apple model', 'What the sources say': 'Only on devices with Apple Intelligence' },
           { 'Item': 'Age', 'What the sources say': '16+ on the US listing; ratings vary by country' },
-          { 'Item': 'Permissions', 'What the sources say': 'Microphone, speech recognition, selected photos; tracking is optional' },
+          { 'Item': 'Permissions', 'What the sources say': 'Microphone, speech recognition, photos; tracking optional' },
         ],
         note: 'The sources publish no RAM figure and no list of iPhones for the downloaded models, so which devices can run the larger ones is not stated. For the built-in Apple model, [Apple\'s support page](https://support.apple.com/en-us/121115) lists the supported devices, among them iPhone 15 Pro, iPhone 15 Pro Max, iPhone 16 models or later and iPad models with M1 or later.',
       },
@@ -199,7 +199,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Data Flow, Ads and Tips',
         content: [
           '**Per the privacy policy, conversations, memories, photos, voice recordings and imported documents are stored and processed only on the device, and the developer says it operates no server that receives them.** The policy lists three network uses: downloading models and the model list from Hugging Face, checking for new versions through GitHub Pages, and Google AdMob ads for users who have not left a tip.',
-          'AdMob may collect device information, an advertising identifier (only if you allow tracking), approximate location from your IP address and ad-interaction data, but the policy says conversations and memories are never sent to advertisers. The App Store privacy label, which the developer fills in, lists identifiers and usage data as used for tracking, usage data and performance diagnostics as linked to you, and coarse location, device ID and crash data as not linked. Consent for personalized ads is requested where required, and app data may be included in iOS backups, except downloaded models.',
+          'AdMob may collect device information, an advertising identifier (only if you allow tracking), approximate location from your IP address and ad-interaction data, but the policy says conversations and memories are never sent to advertisers. The App Store privacy label, which the developer fills in, lists identifiers and usage data as data that may be used for tracking, usage data and performance diagnostics as linked to you, and coarse location, device ID and crash data as not linked. Consent for personalized ads is requested where required, and app data may be included in iOS backups, except downloaded models.',
           'The developer\'s [terms](https://utsugumi-apps.web.app/localmind/), effective 20 October 2026, require users to be 16 or older, say that models downloaded from Hugging Face come from third parties under their own licenses, and state that the terms are governed by the laws of Japan.',
         ],
         callouts: [
@@ -245,7 +245,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: 'Apps With Similar Names',
         content: [
-          '**Several unrelated App Store apps carry "LocalMind" in their names, and this review covers only "LocalMindAI - On-Device AI" by HIROTAKA SAKAIDA.** The table lists listings that a US App Store search returned on 22 December 2026; PromptQuorum has not tested any of them.',
+          '**Several other App Store apps carry "LocalMind" in their names, and this review covers only "LocalMindAI - On-Device AI" by HIROTAKA SAKAIDA.** The table lists some of the listings that a US App Store search returned on 22 December 2026; PromptQuorum has not tested any of them.',
         ],
         columns: ['App', 'Developer', 'Relation'],
         rows: [
@@ -253,6 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[LocalMind: Ollama & LM Studio](/power-local-llm/localmind-review)', 'Developer': 'Abdul Momin Sakib', 'Relation': 'Different app' },
           { 'App': 'LocalMind AI', 'Developer': 'Gobling Company', 'Relation': 'Different app' },
           { 'App': 'LocalMind: Offline AI Talk', 'Developer': 'Mohammed Alsaleh', 'Relation': 'Different app' },
+          { 'App': 'LocalMind Private AI', 'Developer': 'BIN WANG', 'Relation': 'Different app' },
         ],
         note: 'Developer names come from the store listings, which change, so check the developer name before installing.',
       },
@@ -362,7 +363,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMindAI-Rezension: KI-Begleiter auf dem iPhone',
     seoTitle: 'LocalMindAI-Rezension: On-Device-KI-Begleiter fürs iPhone',
     intro:
-      'LocalMindAI ist eine kostenlose iPhone- und iPad-App, die mit Ihnen chattet, sich merkt, was Sie ihr sagen, und von Ihnen hinzugefügte Dokumente liest – laut Entwickler geschieht die gesamte Verarbeitung auf dem Gerät. Die App ist noch jung (Erstveröffentlichung im Oktober 2026) und stammt von einem einzelnen Entwickler; diese Rezension beschränkt sich daher auf das, was App-Store-Eintrag, Website und Datenschutzerklärung aussagen, gelesen am 22. Dezember 2026.',
+      'LocalMindAI ist eine kostenlose iPhone- und iPad-App, die mit Ihnen chattet, sich merkt, was Sie ihr sagen, und von Ihnen hinzugefügte Dokumente liest – laut Entwickler geschieht die gesamte Verarbeitung auf dem Gerät. Die App ist noch jung (Erstveröffentlichung im Oktober 2026) und wird unter einem Personennamen (HIROTAKA SAKAIDA) geführt; diese Rezension beschränkt sich daher auf das, was App-Store-Eintrag, Website und Datenschutzerklärung aussagen, gelesen am 22. Dezember 2026.',
     metaDescription:
       'LocalMindAI-Rezension: kostenloser KI-Begleiter für iPhone und iPad mit Chat, Gedächtnis und Dokumenten auf dem Gerät. Modelle, Werbung, Datenfluss.',
     twitterDescription:
@@ -432,11 +433,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Das letzte Update, Version 1.2.0, stammt vom 31. Oktober 2026; ein Warnhinweis für veraltete Projekte entfällt daher zum 22. Dezember 2026.',
+          'Pflege: Das letzte Update, Version 1.2.0, stammt vom 31. Oktober 2026; ein Warnhinweis für veraltete Projekte entfällt daher (Eintrag gelesen am 22. Dezember 2026).',
           'Kosten: kostenloser Download; optionale Trinkgelder schalten die Werbung ab und bringen keine weiteren Funktionen.',
           'Gerät: erfordert iOS oder iPadOS 26.0 oder neuer; es gibt keine Android- oder Desktop-Version.',
           'Modelle: Apples integriertes Modell auf Geräten mit Apple Intelligence oder Downloads von je etwa 0,5 bis 8 GB.',
-          'Transparenz: nicht quelloffen, am 22. Dezember 2026 keine Bewertungen im US-Store und ein einzelner Entwickler als Herausgeber.',
+          'Transparenz: nicht quelloffen, am 22. Dezember 2026 keine Bewertungen im US-Store und ein unter einem Personennamen (HIROTAKA SAKAIDA) geführter Entwickler.',
         ],
         callouts: [
           {
@@ -483,7 +484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Punkt': 'Modellspeicher', 'Laut Quellen': 'Etwa 0,5–8 GB je heruntergeladenem Modell' },
           { 'Punkt': 'Apple-Modell', 'Laut Quellen': 'Nur auf Geräten mit Apple Intelligence' },
           { 'Punkt': 'Alter', 'Laut Quellen': 'Ab 16 Jahren laut Eintrag; je Land verschieden' },
-          { 'Punkt': 'Berechtigungen', 'Laut Quellen': 'Mikrofon, Spracherkennung, ausgewählte Fotos; Tracking ist optional' },
+          { 'Punkt': 'Berechtigungen', 'Laut Quellen': 'Mikrofon, Spracherkennung, Fotos; Tracking optional' },
         ],
         note: 'Die Quellen nennen weder einen RAM-Wert noch eine Liste von iPhones für die heruntergeladenen Modelle; welche Geräte die größeren ausführen können, ist daher nicht angegeben. Für das integrierte Apple-Modell nennt die [Support-Seite von Apple](https://support.apple.com/de-de/121115) die unterstützten Geräte, darunter iPhone 15 Pro, iPhone 15 Pro Max, iPhone-16-Modelle oder neuer und iPad-Modelle mit M1 oder neuer.',
       },
@@ -540,7 +541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenfluss, Werbung und Trinkgelder',
         content: [
           '**Laut Datenschutzerklärung werden Gespräche, Erinnerungen, Fotos, Sprachaufnahmen und importierte Dokumente nur auf dem Gerät gespeichert und verarbeitet, und der Entwickler betreibt nach eigener Aussage keinen Server, der sie empfängt.** Die Erklärung nennt drei Netzwerknutzungen: das Herunterladen von Modellen und der Modellliste von Hugging Face, die Versionsprüfung über GitHub Pages und Google-AdMob-Werbung für Nutzer, die kein Trinkgeld gegeben haben.',
-          'AdMob kann Geräteinformationen, eine Werbe-ID (nur wenn Sie Tracking erlauben), den anhand der IP-Adresse ermittelten ungefähren Standort und Interaktionsdaten mit Anzeigen erfassen; laut Erklärung werden Gespräche und Erinnerungen jedoch nie an Werbetreibende gesendet. Das vom Entwickler ausgefüllte Datenschutzlabel im App Store führt Kennungen und Nutzungsdaten als für Tracking verwendet auf, Nutzungsdaten und Leistungsdiagnosen als mit Ihnen verknüpft sowie groben Standort, Geräte-ID und Absturzdaten als nicht verknüpft. Wo erforderlich, wird die Einwilligung zu personalisierter Werbung eingeholt, und App-Daten können in iOS-Backups enthalten sein, mit Ausnahme heruntergeladener Modelle.',
+          'AdMob kann Geräteinformationen, eine Werbe-ID (nur wenn Sie Tracking erlauben), den anhand der IP-Adresse ermittelten ungefähren Standort und Interaktionsdaten mit Anzeigen erfassen; laut Erklärung werden Gespräche und Erinnerungen jedoch nie an Werbetreibende gesendet. Das vom Entwickler ausgefüllte Datenschutzlabel im App Store führt Kennungen und Nutzungsdaten als Daten auf, die für Tracking verwendet werden können, Nutzungsdaten und Leistungsdiagnosen als mit Ihnen verknüpft sowie groben Standort, Geräte-ID und Absturzdaten als nicht verknüpft. Wo erforderlich, wird die Einwilligung zu personalisierter Werbung eingeholt, und App-Daten können in iOS-Backups enthalten sein, mit Ausnahme heruntergeladener Modelle.',
           'Die [Nutzungsbedingungen](https://utsugumi-apps.web.app/localmind/) des Entwicklers, gültig ab 20. Oktober 2026, verlangen ein Mindestalter von 16 Jahren, nennen von Hugging Face heruntergeladene Modelle als Angebote Dritter unter deren eigenen Lizenzen und unterstellen die Bedingungen japanischem Recht.',
         ],
         callouts: [
@@ -586,7 +587,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: 'Apps mit ähnlichen Namen',
         content: [
-          '**Mehrere nicht verwandte App-Store-Apps tragen „LocalMind“ im Namen; diese Rezension behandelt nur „LocalMindAI - Lokale KI“ von HIROTAKA SAKAIDA.** Die Tabelle nennt Einträge, die eine Suche im US-App-Store am 22. Dezember 2026 lieferte; PromptQuorum hat keine davon getestet.',
+          '**Mehrere andere App-Store-Apps tragen „LocalMind“ im Namen; diese Rezension behandelt nur „LocalMindAI - Lokale KI“ von HIROTAKA SAKAIDA.** Die Tabelle nennt einige der Einträge, die eine Suche im US-App-Store am 22. Dezember 2026 lieferte; PromptQuorum hat keine davon getestet.',
         ],
         columns: ['App', 'Entwickler', 'Beziehung'],
         rows: [
@@ -594,6 +595,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[LocalMind: Ollama & LM Studio](/de/power-local-llm/localmind-review)', 'Entwickler': 'Abdul Momin Sakib', 'Beziehung': 'Andere App' },
           { 'App': 'LocalMind AI', 'Entwickler': 'Gobling Company', 'Beziehung': 'Andere App' },
           { 'App': 'LocalMind: Offline AI Talk', 'Entwickler': 'Mohammed Alsaleh', 'Beziehung': 'Andere App' },
+          { 'App': 'LocalMind Private AI', 'Entwickler': 'BIN WANG', 'Beziehung': 'Andere App' },
         ],
         note: 'Die Entwicklernamen stammen aus den Store-Einträgen, die sich ändern; prüfen Sie den Entwicklernamen vor der Installation.',
       },
@@ -671,7 +673,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de LocalMindAI: compañero de IA en el iPhone',
     seoTitle: 'Reseña de LocalMindAI: compañero de IA en el dispositivo',
     intro:
-      'LocalMindAI es una app gratuita para iPhone y iPad que conversa contigo, recuerda lo que le cuentas y lee los documentos que añades; según el desarrollador, todo se procesa en el dispositivo. Es un lanzamiento reciente (publicado por primera vez en octubre de 2026) de un desarrollador individual, así que esta reseña se limita a lo que dicen su ficha de App Store, su web y su política de privacidad, leídas el 22 de diciembre de 2026.',
+      'LocalMindAI es una app gratuita para iPhone y iPad que conversa contigo, recuerda lo que le cuentas y lee los documentos que añades; según el desarrollador, todo se procesa en el dispositivo. Es un lanzamiento reciente (publicado por primera vez en octubre de 2026) de un desarrollador registrado con un nombre personal (HIROTAKA SAKAIDA), así que esta reseña se limita a lo que dicen su ficha de App Store, su web y su política de privacidad, leídas el 22 de diciembre de 2026.',
     metaDescription:
       'Reseña de LocalMindAI: compañero de IA gratuito para iPhone y iPad con chat, memoria y documentos en el dispositivo. Modelos, anuncios y datos.',
     twitterDescription:
@@ -741,11 +743,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: la última actualización, la versión 1.2.0, es del 31 de octubre de 2026, así que a 22 de diciembre de 2026 no se aplica ningún aviso de proyecto obsoleto.',
+          'Mantenimiento: la última actualización, la versión 1.2.0, es del 31 de octubre de 2026, así que no se aplica ningún aviso de proyecto obsoleto (ficha leída el 22 de diciembre de 2026).',
           'Coste: descarga gratuita; las propinas opcionales quitan los anuncios y no desbloquean ninguna otra función.',
           'Dispositivo: requiere iOS o iPadOS 26.0 o posterior; no hay versión para Android ni para escritorio.',
-          'Modelos: el modelo integrado de Apple en dispositivos con Apple Intelligence, o descargas de unos 0.5 a 8 GB cada una.',
-          'Transparencia: código cerrado, sin valoraciones en la tienda de EE. UU. el 22 de diciembre de 2026 y un desarrollador individual como editor.',
+          'Modelos: el modelo integrado de Apple en dispositivos con Apple Intelligence, o descargas de unos 0,5 a 8 GB cada una.',
+          'Transparencia: código cerrado, sin valoraciones en la tienda de EE. UU. el 22 de diciembre de 2026 y un desarrollador registrado con un nombre personal (HIROTAKA SAKAIDA).',
         ],
         callouts: [
           {
@@ -783,16 +785,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'requirements',
         title: 'Requisitos',
         content: [
-          '**La ficha exige iOS o iPadOS 26.0 o posterior, una descarga de unos 49.3 MB y espacio adicional para cada modelo que añadas.**',
+          '**La ficha exige iOS o iPadOS 26.0 o posterior, una descarga de unos 49,3 MB y espacio adicional para cada modelo que añadas.**',
         ],
         columns: ['Elemento', 'Qué dicen las fuentes'],
         rows: [
           { 'Elemento': 'Sistema operativo', 'Qué dicen las fuentes': 'iOS o iPadOS 26.0 o posterior' },
-          { 'Elemento': 'Tamaño de la app', 'Qué dicen las fuentes': '49.3 MB antes de descargar modelos' },
-          { 'Elemento': 'Almacenamiento de modelos', 'Qué dicen las fuentes': 'Unos 0.5–8 GB por modelo descargado' },
+          { 'Elemento': 'Tamaño de la app', 'Qué dicen las fuentes': '49,3 MB antes de descargar modelos' },
+          { 'Elemento': 'Almacenamiento de modelos', 'Qué dicen las fuentes': 'Unos 0,5–8 GB por modelo descargado' },
           { 'Elemento': 'Modelo de Apple', 'Qué dicen las fuentes': 'Solo en dispositivos con Apple Intelligence' },
           { 'Elemento': 'Edad', 'Qué dicen las fuentes': '16+ en la ficha de EE. UU.; varía según el país' },
-          { 'Elemento': 'Permisos', 'Qué dicen las fuentes': 'Micrófono, reconocimiento de voz, fotos seleccionadas; el rastreo es opcional' },
+          { 'Elemento': 'Permisos', 'Qué dicen las fuentes': 'Micrófono, voz, fotos elegidas; rastreo opcional' },
         ],
         note: 'Las fuentes no publican la RAM necesaria ni una lista de iPhone para los modelos descargados, así que no se indica qué dispositivos pueden ejecutar los más grandes. Para el modelo integrado de Apple, la [página de soporte de Apple](https://support.apple.com/es-es/121115) enumera los dispositivos compatibles, entre ellos iPhone 15 Pro, iPhone 15 Pro Max, los modelos iPhone 16 o posteriores y los iPad con M1 o posterior.',
       },
@@ -849,7 +851,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Flujo de datos, anuncios y propinas',
         content: [
           '**Según la política de privacidad, las conversaciones, recuerdos, fotos, grabaciones de voz y documentos importados se guardan y procesan solo en el dispositivo, y el desarrollador afirma que no opera ningún servidor que los reciba.** La política enumera tres usos de red: descargar modelos y la lista de modelos desde Hugging Face, comprobar nuevas versiones mediante GitHub Pages y los anuncios de Google AdMob para quienes no han dejado una propina.',
-          'AdMob puede recoger información del dispositivo, un identificador de publicidad (solo si permites el rastreo), la ubicación aproximada derivada de tu IP y datos de interacción con los anuncios, pero la política dice que las conversaciones y los recuerdos nunca se envían a los anunciantes. La etiqueta de privacidad de App Store, que rellena el desarrollador, indica que los identificadores y los datos de uso se usan para rastreo, que los datos de uso y los diagnósticos de rendimiento están vinculados a ti y que la ubicación aproximada, el ID de dispositivo y los datos de fallos no lo están. Donde es obligatorio se pide el consentimiento para anuncios personalizados, y los datos de la app pueden incluirse en las copias de seguridad de iOS, salvo los modelos descargados.',
+          'AdMob puede recoger información del dispositivo, un identificador de publicidad (solo si permites el rastreo), la ubicación aproximada derivada de tu IP y datos de interacción con los anuncios, pero la política dice que las conversaciones y los recuerdos nunca se envían a los anunciantes. La etiqueta de privacidad de App Store, que rellena el desarrollador, indica que los identificadores y los datos de uso pueden usarse para rastreo, que los datos de uso y los diagnósticos de rendimiento están vinculados a ti y que la ubicación aproximada, el ID de dispositivo y los datos de fallos no lo están. Donde es obligatorio se pide el consentimiento para anuncios personalizados, y los datos de la app pueden incluirse en las copias de seguridad de iOS, salvo los modelos descargados.',
           'Los [términos](https://utsugumi-apps.web.app/localmind/) del desarrollador, vigentes desde el 20 de octubre de 2026, exigen tener 16 años o más, indican que los modelos descargados de Hugging Face son de terceros y se rigen por sus propias licencias, y establecen que los términos se rigen por las leyes de Japón.',
         ],
         callouts: [
@@ -895,7 +897,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: 'Apps con nombres parecidos',
         content: [
-          '**Varias apps de App Store sin relación entre sí llevan «LocalMind» en el nombre, y esta reseña trata solo «LocalMindAI - IA en el móvil» de HIROTAKA SAKAIDA.** La tabla enumera fichas que devolvió una búsqueda en la App Store de EE. UU. el 22 de diciembre de 2026; PromptQuorum no ha probado ninguna.',
+          '**Otras varias apps de App Store llevan «LocalMind» en el nombre, y esta reseña trata solo «LocalMindAI - IA en el móvil» de HIROTAKA SAKAIDA.** La tabla enumera algunas de las fichas que devolvió una búsqueda en la App Store de EE. UU. el 22 de diciembre de 2026; PromptQuorum no ha probado ninguna.',
         ],
         columns: ['App', 'Desarrollador', 'Relación'],
         rows: [
@@ -903,6 +905,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[LocalMind: Ollama & LM Studio](/es/power-local-llm/localmind-review)', 'Desarrollador': 'Abdul Momin Sakib', 'Relación': 'App distinta' },
           { 'App': 'LocalMind AI', 'Desarrollador': 'Gobling Company', 'Relación': 'App distinta' },
           { 'App': 'LocalMind: Offline AI Talk', 'Desarrollador': 'Mohammed Alsaleh', 'Relación': 'App distinta' },
+          { 'App': 'LocalMind Private AI', 'Desarrollador': 'BIN WANG', 'Relación': 'App distinta' },
         ],
         note: 'Los nombres de los desarrolladores proceden de las fichas de la tienda, que cambian; comprueba el nombre del desarrollador antes de instalar.',
       },
@@ -977,22 +980,22 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     next_refresh_due: '2027-06-22',
     theme: 'Mobile & Edge LLMs',
     heroImage: '/images/localmindai-review-hero-fr.webp',
-    title: 'Test de LocalMindAI : compagnon IA sur l\'iPhone',
-    seoTitle: 'Test de LocalMindAI : compagnon IA local pour iPhone',
+    title: 'Avis sur LocalMindAI : compagnon IA sur l\'iPhone',
+    seoTitle: 'Avis sur LocalMindAI : compagnon IA local pour iPhone',
     intro:
-      'LocalMindAI est une application gratuite pour iPhone et iPad qui discute avec vous, retient ce que vous lui dites et lit les documents que vous ajoutez ; selon le développeur, tout est traité sur l\'appareil. Il s\'agit d\'une version récente (publiée pour la première fois en octobre 2026) d\'un développeur individuel : ce test se limite donc à ce que disent sa fiche App Store, son site et sa politique de confidentialité, lus le 22 décembre 2026.',
+      'LocalMindAI est une application gratuite pour iPhone et iPad qui discute avec vous, retient ce que vous lui dites et lit les documents que vous ajoutez ; selon le développeur, tout est traité sur l\'appareil. Il s\'agit d\'une version récente (publiée pour la première fois en octobre 2026) d\'un développeur présenté sous un nom de personne (HIROTAKA SAKAIDA) : cet avis se limite donc à ce que disent sa fiche App Store, son site et sa politique de confidentialité, lus le 22 décembre 2026.',
     metaDescription:
-      'Test de LocalMindAI : compagnon IA gratuit pour iPhone et iPad avec chat, mémoire et documents sur l\'appareil. Modèles, publicités, données.',
+      'Avis sur LocalMindAI : compagnon IA gratuit pour iPhone et iPad avec chat, mémoire et documents sur l\'appareil. Modèles, publicités, données.',
     twitterDescription:
-      'Test de LocalMindAI : un compagnon IA gratuit sur l\'appareil pour iPhone et iPad. Modèles, publicités, flux de données et ce que les sources ne confirment pas.',
+      'Avis sur LocalMindAI : un compagnon IA gratuit sur l\'appareil pour iPhone et iPad. Modèles, publicités, flux de données et ce que les sources ne confirment pas.',
     audience:
       'Utilisateurs d\'iPhone et d\'iPad qui hésitent à essayer une application de compagnon IA locale toute récente et doivent savoir ce qu\'elle exige, ce qu\'elle coûte, ce qui quitte le téléphone et ce que les sources ne confirment pas.',
     readTime: '6 min de lecture',
     educationalLevel: 'Beginner',
     affiliateDisclosure: false,
-    primaryTerm: 'test LocalMindAI',
+    primaryTerm: 'avis LocalMindAI',
     targetKeywords: [
-      'test localmindai',
+      'avis localmindai',
       'ia sur l\'appareil iphone',
       'compagnon ia hors ligne iphone',
       'chat ia privé ios',
@@ -1050,16 +1053,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : la dernière mise à jour, la version 1.2.0, date du 31 octobre 2026 ; aucun avertissement de projet abandonné ne s\'applique donc au 22 décembre 2026.',
+          'Maintenance : la dernière mise à jour, la version 1.2.0, date du 31 octobre 2026 ; aucun avertissement de projet abandonné ne s\'applique donc (fiche lue le 22 décembre 2026).',
           'Coût : téléchargement gratuit ; les pourboires facultatifs suppriment les publicités et ne débloquent aucune autre fonction.',
           'Appareil : exige iOS ou iPadOS 26.0 ou version ultérieure ; il n\'existe pas de version Android ni de bureau.',
           'Modèles : le modèle intégré d\'Apple sur les appareils compatibles Apple Intelligence, ou des téléchargements d\'environ 0,5 à 8 Go chacun.',
-          'Transparence : code fermé, aucun avis sur la boutique américaine le 22 décembre 2026 et un développeur individuel comme éditeur.',
+          'Transparence : code fermé, aucun avis sur la boutique américaine le 22 décembre 2026 et un développeur présenté sous un nom de personne (HIROTAKA SAKAIDA).',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Ce test repose sur la fiche App Store, le site du développeur et la politique de confidentialité, lus le 22 décembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'application.',
+            text: 'Cet avis repose sur la fiche App Store, le site du développeur et la politique de confidentialité, lus le 22 décembre 2026. PromptQuorum n\'a ni installé, ni testé, ni mesuré l\'application.',
           },
         ],
       },
@@ -1081,12 +1084,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Élément': 'Plateforme', 'Détails': 'iPhone et iPad' },
           { 'Élément': 'App Store', 'Détails': '[LocalMindAI - IA locale](https://apps.apple.com/fr/app/localmindai-ia-locale/id6822007135)' },
-          { 'Élément': 'Prix', 'Détails': 'Gratuit ; les pourboires facultatifs suppriment les publicités' },
+          { 'Élément': 'Prix', 'Détails': 'Gratuit ; un pourboire facultatif supprime les publicités' },
           { 'Élément': 'Site web', 'Détails': '[utsugumi-apps.web.app/localmind](https://utsugumi-apps.web.app/localmind/)' },
           { 'Élément': 'Politique de confidentialité', 'Détails': '[Politique de confidentialité de LocalMindAI](https://ninjya54.github.io/app-pages/localmindai/privacy.html)' },
           { 'Élément': 'Code source', 'Détails': 'Aucun trouvé' },
         ],
-        note: 'Version de ce test : 1.2.0, sortie le 31 octobre 2026 d\'après la [fiche App Store](https://apps.apple.com/fr/app/localmindai-ia-locale/id6822007135) ; l\'historique des versions indique aussi la 1.1.1 (24 octobre) et la 1.1 (21 octobre) après la première version d\'octobre 2026. La fiche indique aussi une compatibilité avec le Mac (Apple M1 ou plus récent) et visionOS, mais présente l\'application comme conçue pour iPhone et iPad. Le titre en boutique varie selon le pays, par exemple « LocalMindAI - IA locale » en France, « LocalMindAI - 온디바이스 AI » en Corée et « LocalMindAI » au Japon.',
+        note: 'Version de cet avis : 1.2.0, sortie le 31 octobre 2026 d\'après la [fiche App Store](https://apps.apple.com/fr/app/localmindai-ia-locale/id6822007135) ; l\'historique des versions indique aussi la 1.1.1 (24 octobre) et la 1.1 (21 octobre) après la première version d\'octobre 2026. La fiche indique aussi une compatibilité avec le Mac (Apple M1 ou plus récent) et visionOS, mais présente l\'application comme conçue pour iPhone et iPad. Le titre en boutique varie selon le pays, par exemple « LocalMindAI - IA locale » en France, « LocalMindAI - 온디바이스 AI » en Corée et « LocalMindAI » au Japon.',
       },
       requirements: {
         id: 'requirements',
@@ -1101,7 +1104,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Élément': 'Stockage des modèles', 'Ce que disent les sources': 'Environ 0,5–8 Go par modèle téléchargé' },
           { 'Élément': 'Modèle d\'Apple', 'Ce que disent les sources': 'Uniquement sur les appareils Apple Intelligence' },
           { 'Élément': 'Âge', 'Ce que disent les sources': '16+ sur la fiche américaine ; varie selon le pays' },
-          { 'Élément': 'Autorisations', 'Ce que disent les sources': 'Micro, reconnaissance vocale, photos choisies ; le suivi est facultatif' },
+          { 'Élément': 'Autorisations', 'Ce que disent les sources': 'Micro, voix, photos choisies ; suivi facultatif' },
         ],
         note: 'Les sources ne publient ni quantité de RAM ni liste d\'iPhone pour les modèles téléchargés ; les appareils capables d\'exécuter les plus gros ne sont donc pas précisés. Pour le modèle intégré d\'Apple, la [page d\'assistance d\'Apple](https://support.apple.com/fr-fr/121115) énumère les appareils compatibles, dont les iPhone 15 Pro, iPhone 15 Pro Max, les modèles iPhone 16 ou ultérieurs et les iPad avec puce M1 ou ultérieure.',
       },
@@ -1158,7 +1161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Flux de données, publicités et pourboires',
         content: [
           '**Selon la politique de confidentialité, les conversations, souvenirs, photos, enregistrements vocaux et documents importés sont stockés et traités uniquement sur l\'appareil, et le développeur affirme n\'exploiter aucun serveur qui les reçoive.** La politique énumère trois usages du réseau : le téléchargement des modèles et de la liste des modèles depuis Hugging Face, la vérification des versions via GitHub Pages et les publicités Google AdMob pour les utilisateurs qui n\'ont pas laissé de pourboire.',
-          'AdMob peut collecter des informations sur l\'appareil, un identifiant publicitaire (seulement si vous autorisez le suivi), une localisation approximative déduite de l\'adresse IP et des données d\'interaction avec les annonces, mais la politique indique que les conversations et les souvenirs ne sont jamais envoyés aux annonceurs. L\'étiquette de confidentialité de l\'App Store, renseignée par le développeur, classe les identifiants et les données d\'usage parmi les données utilisées pour le suivi, les données d\'usage et les diagnostics de performance parmi celles liées à vous, et la localisation approximative, l\'identifiant d\'appareil et les données de plantage parmi celles qui ne le sont pas. Le consentement aux publicités personnalisées est demandé là où c\'est requis, et les données de l\'application peuvent figurer dans les sauvegardes iOS, hors modèles téléchargés.',
+          'AdMob peut collecter des informations sur l\'appareil, un identifiant publicitaire (seulement si vous autorisez le suivi), une localisation approximative déduite de l\'adresse IP et des données d\'interaction avec les annonces, mais la politique indique que les conversations et les souvenirs ne sont jamais envoyés aux annonceurs. L\'étiquette de confidentialité de l\'App Store, renseignée par le développeur, classe les identifiants et les données d\'usage parmi les données pouvant être utilisées pour le suivi, les données d\'usage et les diagnostics de performance parmi celles liées à vous, et la localisation approximative, l\'identifiant d\'appareil et les données de plantage parmi celles qui ne le sont pas. Le consentement aux publicités personnalisées est demandé là où c\'est requis, et les données de l\'application peuvent figurer dans les sauvegardes iOS, hors modèles téléchargés.',
           'Les [conditions](https://utsugumi-apps.web.app/localmind/) du développeur, en vigueur depuis le 20 octobre 2026, exigent d\'avoir 16 ans ou plus, indiquent que les modèles téléchargés depuis Hugging Face viennent de tiers sous leurs propres licences, et précisent que les conditions sont régies par le droit japonais.',
         ],
         callouts: [
@@ -1204,7 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: 'Applications aux noms proches',
         content: [
-          '**Plusieurs applications de l\'App Store sans lien entre elles portent « LocalMind » dans leur nom, et ce test ne traite que « LocalMindAI - IA locale » de HIROTAKA SAKAIDA.** Le tableau énumère des fiches renvoyées par une recherche sur l\'App Store américain le 22 décembre 2026 ; PromptQuorum n\'en a testé aucune.',
+          '**Plusieurs autres applications de l\'App Store portent « LocalMind » dans leur nom, et cet avis ne traite que « LocalMindAI - IA locale » de HIROTAKA SAKAIDA.** Le tableau énumère quelques-unes des fiches renvoyées par une recherche sur l\'App Store américain le 22 décembre 2026 ; PromptQuorum n\'en a testé aucune.',
         ],
         columns: ['App', 'Développeur', 'Relation'],
         rows: [
@@ -1212,6 +1215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[LocalMind: Ollama & LM Studio](/fr/power-local-llm/localmind-review)', 'Développeur': 'Abdul Momin Sakib', 'Relation': 'Autre application' },
           { 'App': 'LocalMind AI', 'Développeur': 'Gobling Company', 'Relation': 'Autre application' },
           { 'App': 'LocalMind: Offline AI Talk', 'Développeur': 'Mohammed Alsaleh', 'Relation': 'Autre application' },
+          { 'App': 'LocalMind Private AI', 'Développeur': 'BIN WANG', 'Relation': 'Autre application' },
         ],
         note: 'Les noms de développeurs viennent des fiches de la boutique, qui changent ; vérifiez le nom du développeur avant d\'installer.',
       },
@@ -1289,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMindAIレビュー：iPhoneで動くオンデバイスAIコンパニオン',
     seoTitle: 'LocalMindAIレビュー｜iPhoneのオンデバイスAI',
     intro:
-      'LocalMindAIは、会話し、話した内容を覚え、追加した資料を読み取る無料のiPhone・iPad向けアプリで、開発者によればその処理はすべて端末内で行われます。2026年10月に初公開されたばかりの個人開発者による作品のため、このレビューはApp Storeの掲載情報、公式サイト、プライバシーポリシー（2026年12月22日閲覧）の記載の範囲にとどめています。',
+      'LocalMindAIは、会話し、話した内容を覚え、追加した資料を読み取る無料のiPhone・iPad向けアプリで、開発者によればその処理はすべて端末内で行われます。2026年10月に初公開されたばかりの、個人名（HIROTAKA SAKAIDA）で掲載されている開発者によるアプリのため、このレビューはApp Storeの掲載情報、公式サイト、プライバシーポリシー（2026年12月22日閲覧）の記載の範囲にとどめています。',
     metaDescription:
       'LocalMindAIレビュー：端末内でチャット・記憶・資料読み取りを行う無料のiPhone・iPad向けAIコンパニオン。モデル、広告と応援、データの流れ、未確認事項を整理。',
     twitterDescription:
@@ -1363,7 +1367,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '費用：ダウンロードは無料で、任意の応援（投げ銭）をすると広告が消えますが、ほかの機能は増えません。',
           '対応端末：iOS／iPadOS 26.0以降が必要で、Androidやデスクトップのバージョンはありません。',
           'モデル：Apple Intelligence対応端末ではAppleの内蔵モデル、またはダウンロード式でそれぞれ約0.5〜8GBのモデルを使います。',
-          '透明性：クローズドソースで、2026年12月22日の米国ストアでは評価がなく、公開者は個人の開発者です。',
+          '透明性：クローズドソースで、2026年12月22日の米国ストアでは評価がなく、開発者は個人名（HIROTAKA SAKAIDA）で掲載されています。',
         ],
         callouts: [
           {
@@ -1467,7 +1471,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'データの流れ・広告・応援',
         content: [
           '**プライバシーポリシーによれば、会話、記憶、写真、音声、取り込んだ資料は端末内だけで保存・処理され、開発者はそれらを受け取るサーバーを運用していないとしています。** ポリシーが挙げる通信は3つで、Hugging Faceからのモデルとモデル一覧のダウンロード、GitHub Pagesでのバージョン確認、応援をしていない利用者向けのGoogle AdMob広告です。',
-          'AdMobは、端末情報、広告識別子（トラッキングを許可した場合のみ）、IPアドレスから推定されるおおよその位置、広告の操作データを収集することがありますが、会話や記憶が広告事業者に送られることはないとポリシーは述べています。開発者が記入したApp Storeのプライバシーラベルでは、識別子と利用状況データがトラッキングに使われるデータ、利用状況データと性能診断がユーザーに関連付けられるデータ、おおよその位置・デバイスID・クラッシュデータが関連付けられないデータとして挙げられています。必要な地域ではパーソナライズ広告への同意を求め、アプリのデータはダウンロード済みモデルを除きiOSのバックアップに含まれることがあります。',
+          'AdMobは、端末情報、広告識別子（トラッキングを許可した場合のみ）、IPアドレスから推定されるおおよその位置、広告の操作データを収集することがありますが、会話や記憶が広告事業者に送られることはないとポリシーは述べています。開発者が記入したApp Storeのプライバシーラベルでは、識別子と利用状況データがトラッキングに使われる可能性のあるデータ、利用状況データと性能診断がユーザーに関連付けられるデータ、おおよその位置・デバイスID・クラッシュデータが関連付けられないデータとして挙げられています。必要な地域ではパーソナライズ広告への同意を求め、アプリのデータはダウンロード済みモデルを除きiOSのバックアップに含まれることがあります。',
           '開発者の[利用規約](https://utsugumi-apps.web.app/localmind/)（施行日：2026年10月20日）は、16歳以上であることを求め、Hugging Faceからダウンロードするモデルは第三者が各自のライセンスで提供するものだとし、規約は日本法に準拠すると定めています。',
         ],
         callouts: [
@@ -1513,7 +1517,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: '名前が似たほかのアプリ',
         content: [
-          '**App Storeには「LocalMind」を名前に含む無関係のアプリが複数あり、このレビューが扱うのはHIROTAKA SAKAIDA名義の「LocalMindAI」だけです。** 表は、2026年12月22日に米国App Storeの検索で表示された掲載情報です。PromptQuorumはどれも検証していません。',
+          '**App Storeには「LocalMind」を名前に含む別のアプリが複数あり、このレビューが扱うのはHIROTAKA SAKAIDA名義の「LocalMindAI」だけです。** 表は、2026年12月22日に米国App Storeの検索で表示された掲載情報の一部です。PromptQuorumはどれも検証していません。',
         ],
         columns: ['アプリ', '開発者', '関係'],
         rows: [
@@ -1521,6 +1525,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'アプリ': '[LocalMind: Ollama & LM Studio](/ja/power-local-llm/localmind-review)', '開発者': 'Abdul Momin Sakib', '関係': '別のアプリ' },
           { 'アプリ': 'LocalMind AI', '開発者': 'Gobling Company', '関係': '別のアプリ' },
           { 'アプリ': 'LocalMind: Offline AI Talk', '開発者': 'Mohammed Alsaleh', '関係': '別のアプリ' },
+          { 'アプリ': 'LocalMind Private AI', '開発者': 'BIN WANG', '関係': '別のアプリ' },
         ],
         note: '開発者名はストアの掲載情報によるもので、掲載情報は変わります。インストール前に開発者名を確認してください。',
       },
@@ -1598,7 +1603,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do LocalMindAI: companheiro de IA no iPhone',
     seoTitle: 'Análise do LocalMindAI: companheiro de IA no aparelho',
     intro:
-      'O LocalMindAI é um app gratuito para iPhone e iPad que conversa com você, lembra o que você conta e lê os documentos que você adiciona; segundo o desenvolvedor, tudo é processado no aparelho. É um lançamento recente (publicado pela primeira vez em outubro de 2026) de um desenvolvedor individual, por isso esta análise se limita ao que dizem a página da App Store, o site e a política de privacidade, lidos em 22 de dezembro de 2026.',
+      'O LocalMindAI é um app gratuito para iPhone e iPad que conversa com você, lembra o que você conta e lê os documentos que você adiciona; segundo o desenvolvedor, tudo é processado no aparelho. É um lançamento recente (publicado pela primeira vez em outubro de 2026) de um desenvolvedor listado com um nome pessoal (HIROTAKA SAKAIDA), por isso esta análise se limita ao que dizem a página da App Store, o site e a política de privacidade, lidos em 22 de dezembro de 2026.',
     metaDescription:
       'Análise do LocalMindAI: companheiro de IA gratuito para iPhone e iPad com chat, memória e documentos no aparelho. Modelos, anúncios e dados.',
     twitterDescription:
@@ -1668,11 +1673,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: a última atualização, a versão 1.2.0, é de 31 de outubro de 2026, então em 22 de dezembro de 2026 nenhum aviso de projeto abandonado se aplica.',
+          'Manutenção: a última atualização, a versão 1.2.0, é de 31 de outubro de 2026, então nenhum aviso de projeto abandonado se aplica (página lida em 22 de dezembro de 2026).',
           'Custo: download gratuito; gorjetas opcionais removem os anúncios e não liberam nenhum outro recurso.',
           'Aparelho: exige iOS ou iPadOS 26.0 ou posterior; não há versão para Android nem para desktop.',
-          'Modelos: o modelo integrado da Apple em aparelhos com Apple Intelligence, ou downloads de cerca de 0.5 a 8 GB cada.',
-          'Transparência: código fechado, sem avaliações na loja dos EUA em 22 de dezembro de 2026 e um desenvolvedor individual como editor.',
+          'Modelos: o modelo integrado da Apple em aparelhos com Apple Intelligence, ou downloads de cerca de 0,5 a 8 GB cada.',
+          'Transparência: código fechado, sem avaliações na loja dos EUA em 22 de dezembro de 2026 e um desenvolvedor listado com um nome pessoal (HIROTAKA SAKAIDA).',
         ],
         callouts: [
           {
@@ -1710,16 +1715,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'requirements',
         title: 'Requisitos',
         content: [
-          '**A página exige iOS ou iPadOS 26.0 ou posterior, um download de cerca de 49.3 MB e espaço adicional para cada modelo que você incluir.**',
+          '**A página exige iOS ou iPadOS 26.0 ou posterior, um download de cerca de 49,3 MB e espaço adicional para cada modelo que você incluir.**',
         ],
         columns: ['Item', 'O que as fontes dizem'],
         rows: [
           { 'Item': 'Sistema operacional', 'O que as fontes dizem': 'iOS ou iPadOS 26.0 ou posterior' },
-          { 'Item': 'Tamanho do app', 'O que as fontes dizem': '49.3 MB antes de baixar modelos' },
-          { 'Item': 'Armazenamento de modelos', 'O que as fontes dizem': 'Cerca de 0.5–8 GB por modelo baixado' },
+          { 'Item': 'Tamanho do app', 'O que as fontes dizem': '49,3 MB antes de baixar modelos' },
+          { 'Item': 'Armazenamento de modelos', 'O que as fontes dizem': 'Cerca de 0,5–8 GB por modelo baixado' },
           { 'Item': 'Modelo da Apple', 'O que as fontes dizem': 'Só em aparelhos com Apple Intelligence' },
           { 'Item': 'Idade', 'O que as fontes dizem': '16+ na página dos EUA; varia por país' },
-          { 'Item': 'Permissões', 'O que as fontes dizem': 'Microfone, reconhecimento de voz, fotos selecionadas; o rastreamento é opcional' },
+          { 'Item': 'Permissões', 'O que as fontes dizem': 'Microfone, voz, fotos selecionadas; rastreamento opcional' },
         ],
         note: 'As fontes não publicam a RAM necessária nem uma lista de iPhones para os modelos baixados, então não se sabe quais aparelhos conseguem executar os maiores. Para o modelo integrado da Apple, a [página de suporte da Apple](https://support.apple.com/pt-br/121115) lista os aparelhos compatíveis, entre eles iPhone 15 Pro, iPhone 15 Pro Max, modelos iPhone 16 ou posteriores e iPads com M1 ou posterior.',
       },
@@ -1776,7 +1781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Fluxo de dados, anúncios e gorjetas',
         content: [
           '**Segundo a política de privacidade, conversas, memórias, fotos, gravações de voz e documentos importados são armazenados e processados apenas no aparelho, e o desenvolvedor diz não operar nenhum servidor que os receba.** A política lista três usos de rede: baixar modelos e a lista de modelos do Hugging Face, verificar novas versões pelo GitHub Pages e exibir anúncios do Google AdMob para quem não deixou gorjeta.',
-          'O AdMob pode coletar informações do aparelho, um identificador de publicidade (somente se você permitir o rastreamento), a localização aproximada derivada do IP e dados de interação com anúncios, mas a política diz que conversas e memórias nunca são enviadas a anunciantes. O rótulo de privacidade da App Store, preenchido pelo desenvolvedor, lista identificadores e dados de uso como usados para rastreamento, dados de uso e diagnósticos de desempenho como vinculados a você, e localização aproximada, ID do dispositivo e dados de falhas como não vinculados. Onde exigido, o app pede consentimento para anúncios personalizados, e os dados do app podem entrar nos backups do iOS, exceto os modelos baixados.',
+          'O AdMob pode coletar informações do aparelho, um identificador de publicidade (somente se você permitir o rastreamento), a localização aproximada derivada do IP e dados de interação com anúncios, mas a política diz que conversas e memórias nunca são enviadas a anunciantes. O rótulo de privacidade da App Store, preenchido pelo desenvolvedor, lista identificadores e dados de uso como dados que podem ser usados para rastreamento, dados de uso e diagnósticos de desempenho como vinculados a você, e localização aproximada, ID do dispositivo e dados de falhas como não vinculados. Onde exigido, o app pede consentimento para anúncios personalizados, e os dados do app podem entrar nos backups do iOS, exceto os modelos baixados.',
           'Os [termos](https://utsugumi-apps.web.app/localmind/) do desenvolvedor, em vigor desde 20 de outubro de 2026, exigem ter 16 anos ou mais, dizem que os modelos baixados do Hugging Face vêm de terceiros sob licenças próprias e estabelecem que os termos são regidos pelas leis do Japão.',
         ],
         callouts: [
@@ -1822,7 +1827,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: 'Apps com nomes parecidos',
         content: [
-          '**Vários apps da App Store sem relação entre si trazem «LocalMind» no nome, e esta análise trata apenas do «LocalMindAI - IA no aparelho» de HIROTAKA SAKAIDA.** A tabela lista páginas que uma busca na App Store dos EUA retornou em 22 de dezembro de 2026; o PromptQuorum não testou nenhuma delas.',
+          '**Vários outros apps da App Store trazem «LocalMind» no nome, e esta análise trata apenas do «LocalMindAI - IA no aparelho» de HIROTAKA SAKAIDA.** A tabela lista algumas das páginas que uma busca na App Store dos EUA retornou em 22 de dezembro de 2026; o PromptQuorum não testou nenhuma delas.',
         ],
         columns: ['App', 'Desenvolvedor', 'Relação'],
         rows: [
@@ -1830,6 +1835,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'App': '[LocalMind: Ollama & LM Studio](/pt/power-local-llm/localmind-review)', 'Desenvolvedor': 'Abdul Momin Sakib', 'Relação': 'App diferente' },
           { 'App': 'LocalMind AI', 'Desenvolvedor': 'Gobling Company', 'Relação': 'App diferente' },
           { 'App': 'LocalMind: Offline AI Talk', 'Desenvolvedor': 'Mohammed Alsaleh', 'Relação': 'App diferente' },
+          { 'App': 'LocalMind Private AI', 'Desenvolvedor': 'BIN WANG', 'Relação': 'App diferente' },
         ],
         note: 'Os nomes dos desenvolvedores vêm das páginas da loja, que mudam; confira o nome do desenvolvedor antes de instalar.',
       },
@@ -1907,7 +1913,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة LocalMindAI: رفيق ذكاء اصطناعي على الجهاز لـ iPhone',
     seoTitle: 'مراجعة LocalMindAI: رفيق ذكاء اصطناعي على iPhone',
     intro:
-      'LocalMindAI تطبيق مجاني لـ iPhone وiPad يدردش معك ويتذكر ما تخبره به ويقرأ المستندات التي تضيفها، وتجري معالجة ذلك كله على الجهاز بحسب المطوّر. هو إصدار حديث (نُشر أول مرة في أكتوبر 2026) من مطوّر فردي، لذلك تقتصر هذه المراجعة على ما تذكره صفحة التطبيق في App Store وموقعه وسياسة الخصوصية، التي قُرئت في 22 ديسمبر 2026.',
+      'LocalMindAI تطبيق مجاني لـ iPhone وiPad يدردش معك ويتذكر ما تخبره به ويقرأ المستندات التي تضيفها، وتجري معالجة ذلك كله على الجهاز بحسب المطوّر. هو إصدار حديث (نُشر أول مرة في أكتوبر 2026) من مطوّر مدرج باسم شخصي (HIROTAKA SAKAIDA)، لذلك تقتصر هذه المراجعة على ما تذكره صفحة التطبيق في App Store وموقعه وسياسة الخصوصية، التي قُرئت في 22 ديسمبر 2026.',
     metaDescription:
       'مراجعة LocalMindAI: رفيق ذكاء اصطناعي مجاني لـ iPhone وiPad بدردشة وذاكرة ومستندات على الجهاز. النماذج والإعلانات وتدفق البيانات وما لم يُتحقق منه.',
     twitterDescription:
@@ -1977,11 +1983,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: آخر تحديث هو الإصدار 1.2.0 بتاريخ 31 أكتوبر 2026، فلا ينطبق تحذير المشروع المتوقف في 22 ديسمبر 2026.',
+          'الصيانة: آخر تحديث هو الإصدار 1.2.0 بتاريخ 31 أكتوبر 2026، فلا ينطبق تحذير المشروع المتوقف (قُرئت الصفحة في 22 ديسمبر 2026).',
           'التكلفة: التنزيل مجاني؛ ويزيل البقشيش الاختياري الإعلانات دون فتح أي ميزة أخرى.',
           'الجهاز: يتطلب iOS أو iPadOS 26.0 أو أحدث؛ ولا توجد نسخة لـ Android أو سطح المكتب.',
           'النماذج: نموذج Apple المدمج على أجهزة Apple Intelligence، أو تنزيلات يبلغ حجم كل منها نحو 0.5 إلى 8 GB.',
-          'الشفافية: مغلق المصدر، ولا تقييمات في متجر الولايات المتحدة في 22 ديسمبر 2026، والناشر مطوّر فردي.',
+          'الشفافية: مغلق المصدر، ولا تقييمات في متجر الولايات المتحدة في 22 ديسمبر 2026، والمطوّر مدرج باسم شخصي (HIROTAKA SAKAIDA).',
         ],
         callouts: [
           {
@@ -2085,7 +2091,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'تدفق البيانات والإعلانات والبقشيش',
         content: [
           '**بحسب سياسة الخصوصية، تُخزَّن المحادثات والذكريات والصور والتسجيلات الصوتية والمستندات المستوردة وتُعالَج على الجهاز فقط، ويقول المطوّر إنه لا يشغّل أي خادم يستقبلها.** وتذكر السياسة ثلاثة استخدامات للشبكة: تنزيل النماذج وقائمة النماذج من Hugging Face، وفحص الإصدارات الجديدة عبر GitHub Pages، وإعلانات Google AdMob للمستخدمين الذين لم يتركوا بقشيشًا.',
-          'قد يجمع AdMob معلومات الجهاز ومعرّف الإعلانات (فقط إذا سمحت بالتتبع) والموقع التقريبي المستنتج من عنوان IP وبيانات التفاعل مع الإعلانات، لكن السياسة تقول إن المحادثات والذكريات لا تُرسل إلى المعلنين أبدًا. وتدرج ملصقة الخصوصية في App Store، التي يملؤها المطوّر، المعرّفات وبيانات الاستخدام ضمن البيانات المستخدمة للتتبع، وبيانات الاستخدام وتشخيصات الأداء ضمن البيانات المرتبطة بك، والموقع التقريبي ومعرّف الجهاز وبيانات الأعطال ضمن البيانات غير المرتبطة بك. تُطلب الموافقة على الإعلانات المخصصة حيث يلزم ذلك، وقد تُدرج بيانات التطبيق في النسخ الاحتياطية لـ iOS باستثناء النماذج المنزَّلة.',
+          'قد يجمع AdMob معلومات الجهاز ومعرّف الإعلانات (فقط إذا سمحت بالتتبع) والموقع التقريبي المستنتج من عنوان IP وبيانات التفاعل مع الإعلانات، لكن السياسة تقول إن المحادثات والذكريات لا تُرسل إلى المعلنين أبدًا. وتدرج ملصقة الخصوصية في App Store، التي يملؤها المطوّر، المعرّفات وبيانات الاستخدام ضمن البيانات التي قد تُستخدم للتتبع، وبيانات الاستخدام وتشخيصات الأداء ضمن البيانات المرتبطة بك، والموقع التقريبي ومعرّف الجهاز وبيانات الأعطال ضمن البيانات غير المرتبطة بك. تُطلب الموافقة على الإعلانات المخصصة حيث يلزم ذلك، وقد تُدرج بيانات التطبيق في النسخ الاحتياطية لـ iOS باستثناء النماذج المنزَّلة.',
           'تشترط [شروط](https://utsugumi-apps.web.app/localmind/) المطوّر، السارية من 20 أكتوبر 2026، أن يبلغ المستخدم 16 عامًا أو أكثر، وتذكر أن النماذج المنزَّلة من Hugging Face مقدَّمة من جهات خارجية بتراخيصها الخاصة، وتنص على أن الشروط تخضع لقوانين اليابان.',
         ],
         callouts: [
@@ -2131,7 +2137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: 'تطبيقات بأسماء متشابهة',
         content: [
-          '**تحمل عدة تطبيقات غير مترابطة في App Store كلمة «LocalMind» في اسمها، وتتناول هذه المراجعة تطبيق «LocalMindAI - On-Device AI» من HIROTAKA SAKAIDA فقط.** يسرد الجدول صفحات أعادها بحث في App Store بالولايات المتحدة في 22 ديسمبر 2026؛ ولم يختبر PromptQuorum أيًّا منها.',
+          '**تحمل عدة تطبيقات أخرى في App Store كلمة «LocalMind» في اسمها، وتتناول هذه المراجعة تطبيق «LocalMindAI - On-Device AI» من HIROTAKA SAKAIDA فقط.** يسرد الجدول بعض الصفحات التي أعادها بحث في App Store بالولايات المتحدة في 22 ديسمبر 2026؛ ولم يختبر PromptQuorum أيًّا منها.',
         ],
         columns: ['التطبيق', 'المطوّر', 'العلاقة'],
         rows: [
@@ -2139,6 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'التطبيق': '[LocalMind: Ollama & LM Studio](/ar/power-local-llm/localmind-review)', 'المطوّر': 'Abdul Momin Sakib', 'العلاقة': 'تطبيق مختلف' },
           { 'التطبيق': 'LocalMind AI', 'المطوّر': 'Gobling Company', 'العلاقة': 'تطبيق مختلف' },
           { 'التطبيق': 'LocalMind: Offline AI Talk', 'المطوّر': 'Mohammed Alsaleh', 'العلاقة': 'تطبيق مختلف' },
+          { 'التطبيق': 'LocalMind Private AI', 'المطوّر': 'BIN WANG', 'العلاقة': 'تطبيق مختلف' },
         ],
         note: 'أسماء المطوّرين مأخوذة من صفحات المتجر التي تتغير؛ تحقق من اسم المطوّر قبل التثبيت.',
       },
@@ -2216,7 +2223,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMindAI 评测：iPhone 上的设备端 AI 伙伴',
     seoTitle: 'LocalMindAI 评测：iPhone 设备端 AI 伙伴',
     intro:
-      'LocalMindAI 是一款免费的 iPhone 和 iPad 应用，可以与你聊天、记住你告诉它的内容并读取你添加的文档，据开发者称，所有处理都在设备上完成。它是个人开发者较新的应用（2026 年 10 月首次发布），因此本评测只依据其 App Store 页面、官网和隐私政策（均于 2026 年 12 月 22 日读取）的说法。',
+      'LocalMindAI 是一款免费的 iPhone 和 iPad 应用，可以与你聊天、记住你告诉它的内容并读取你添加的文档，据开发者称，所有处理都在设备上完成。它是一款较新的应用（2026 年 10 月首次发布），开发者以个人姓名（HIROTAKA SAKAIDA）列出，因此本评测只依据其 App Store 页面、官网和隐私政策（均于 2026 年 12 月 22 日读取）的说法。',
     metaDescription:
       'LocalMindAI 评测：在设备上完成聊天、记忆和文档读取的免费 iPhone/iPad AI 伙伴应用。模型、广告与打赏、数据流向及尚未确认的问题。',
     twitterDescription:
@@ -2286,11 +2293,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护：最新更新是 2026 年 10 月 31 日的 1.2.0 版，因此在 2026 年 12 月 22 日不适用项目停更警告。',
+          '维护：最新更新是 2026 年 10 月 31 日的 1.2.0 版，因此不适用项目停更警告（2026 年 12 月 22 日读取的页面）。',
           '费用：免费下载；可选打赏会关闭广告，不解锁其他功能。',
           '设备：需要 iOS 或 iPadOS 26.0 及以上；没有 Android 或桌面版本。',
           '模型：支持 Apple Intelligence 的设备上的苹果内置模型，或每个约 0.5 至 8 GB 的下载模型。',
-          '透明度：闭源，2026 年 12 月 22 日美国商店暂无评分，发布者为个人开发者。',
+          '透明度：闭源，2026 年 12 月 22 日美国商店暂无评分，开发者以个人姓名（HIROTAKA SAKAIDA）列出。',
         ],
         callouts: [
           {
@@ -2394,7 +2401,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '数据流向、广告与打赏',
         content: [
           '**按隐私政策，对话、记忆、照片、语音录音和导入的文档只在设备上存储和处理，开发者称自己没有运营接收这些数据的服务器。** 政策列出三类联网用途：从 Hugging Face 下载模型和模型列表、通过 GitHub Pages 检查新版本，以及向未打赏用户展示 Google AdMob 广告。',
-          'AdMob 可能收集设备信息、广告标识符（仅在你允许跟踪时）、根据 IP 地址推算的大致位置以及广告互动数据，但政策称对话和记忆绝不会发送给广告商。由开发者填写的 App Store 隐私标签将标识符和使用数据列为用于跟踪的数据，将使用数据和性能诊断列为与你关联的数据，将大致位置、设备 ID 和崩溃数据列为不与你关联的数据。在法规要求的地区会征求个性化广告的同意；应用数据可能包含在 iOS 备份中，已下载的模型除外。',
+          'AdMob 可能收集设备信息、广告标识符（仅在你允许跟踪时）、根据 IP 地址推算的大致位置以及广告互动数据，但政策称对话和记忆绝不会发送给广告商。由开发者填写的 App Store 隐私标签将标识符和使用数据列为可能用于跟踪的数据，将使用数据和性能诊断列为与你关联的数据，将大致位置、设备 ID 和崩溃数据列为不与你关联的数据。在法规要求的地区会征求个性化广告的同意；应用数据可能包含在 iOS 备份中，已下载的模型除外。',
           '开发者的[条款](https://utsugumi-apps.web.app/localmind/)（2026 年 10 月 20 日生效）要求用户年满 16 岁，称从 Hugging Face 下载的模型由第三方按其各自的许可证提供，并规定条款受日本法律管辖。',
         ],
         callouts: [
@@ -2440,7 +2447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: '名称相近的其他应用',
         content: [
-          '**App Store 中有多个互不相关的应用名称里带有“LocalMind”，本评测只涉及 HIROTAKA SAKAIDA 发布的“LocalMindAI - On-Device AI”。** 下表列出 2026 年 12 月 22 日在美国 App Store 搜索中返回的页面；PromptQuorum 没有测试其中任何一个。',
+          '**App Store 中有多个其他应用名称里带有“LocalMind”，本评测只涉及 HIROTAKA SAKAIDA 发布的“LocalMindAI - On-Device AI”。** 下表列出 2026 年 12 月 22 日在美国 App Store 搜索中返回的部分页面；PromptQuorum 没有测试其中任何一个。',
         ],
         columns: ['应用', '开发者', '关系'],
         rows: [
@@ -2448,6 +2455,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '应用': '[LocalMind: Ollama & LM Studio](/zh/power-local-llm/localmind-review)', '开发者': 'Abdul Momin Sakib', '关系': '不同的应用' },
           { '应用': 'LocalMind AI', '开发者': 'Gobling Company', '关系': '不同的应用' },
           { '应用': 'LocalMind: Offline AI Talk', '开发者': 'Mohammed Alsaleh', '关系': '不同的应用' },
+          { '应用': 'LocalMind Private AI', '开发者': 'BIN WANG', '关系': '不同的应用' },
         ],
         note: '开发者名称来自商店页面，而页面会变化；安装前请核对开发者名称。',
       },
@@ -2525,7 +2533,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'LocalMindAI 리뷰: iPhone용 온디바이스 AI 컴패니언',
     seoTitle: 'LocalMindAI 리뷰: iPhone 온디바이스 AI',
     intro:
-      'LocalMindAI는 대화하고, 말한 내용을 기억하며, 추가한 문서를 읽는 무료 iPhone·iPad 앱으로, 개발자에 따르면 모든 처리가 기기 안에서 이루어집니다. 2026년 10월에 처음 공개된 개인 개발자의 신작이므로, 이 리뷰는 2026년 12월 22일에 읽은 App Store 페이지, 공식 웹사이트, 개인정보 처리방침의 내용으로 한정합니다.',
+      'LocalMindAI는 대화하고, 말한 내용을 기억하며, 추가한 문서를 읽는 무료 iPhone·iPad 앱으로, 개발자에 따르면 모든 처리가 기기 안에서 이루어집니다. 2026년 10월에 처음 공개된 신작이며 개발자가 개인 이름(HIROTAKA SAKAIDA)으로 등록되어 있으므로, 이 리뷰는 2026년 12월 22일에 읽은 App Store 페이지, 공식 웹사이트, 개인정보 처리방침의 내용으로 한정합니다.',
     metaDescription:
       'LocalMindAI 리뷰: 기기 안에서 채팅·기억·문서 읽기를 하는 무료 iPhone·iPad AI 컴패니언. 모델, 광고와 응원, 데이터 흐름, 확인하지 못한 점을 정리했습니다.',
     twitterDescription:
@@ -2595,11 +2603,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지보수: 가장 최근 업데이트인 버전 1.2.0은 2026년 10월 31일 자이므로, 2026년 12월 22일 기준으로 방치 프로젝트 경고는 해당하지 않습니다.',
+          '유지보수: 가장 최근 업데이트인 버전 1.2.0은 2026년 10월 31일 자이므로, 방치 프로젝트 경고는 해당하지 않습니다(2026년 12월 22일에 읽은 페이지에서).',
           '비용: 다운로드는 무료이며, 선택 사항인 응원(팁)을 하면 광고가 사라지지만 다른 기능은 열리지 않습니다.',
           '기기: iOS 또는 iPadOS 26.0 이상이 필요하며 Android나 데스크톱 버전은 없습니다.',
           '모델: Apple Intelligence 지원 기기에서는 Apple 내장 모델, 또는 각각 약 0.5~8GB의 내려받는 모델을 씁니다.',
-          '투명성: 클로즈드 소스이고 2026년 12월 22일 미국 스토어에는 평점이 없으며, 게시자는 개인 개발자입니다.',
+          '투명성: 클로즈드 소스이고 2026년 12월 22일 미국 스토어에는 평점이 없으며, 개발자는 개인 이름(HIROTAKA SAKAIDA)으로 등록되어 있습니다.',
         ],
         callouts: [
           {
@@ -2703,7 +2711,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '데이터 흐름, 광고, 응원',
         content: [
           '**개인정보 처리방침에 따르면 대화, 기억, 사진, 음성 녹음, 가져온 문서는 기기 안에서만 저장·처리되며, 개발자는 이를 수신하는 서버를 운영하지 않는다고 밝힙니다.** 방침이 밝힌 네트워크 사용은 세 가지로, Hugging Face에서 모델과 모델 목록 내려받기, GitHub Pages를 통한 버전 확인, 응원하지 않은 사용자에게 보이는 Google AdMob 광고입니다.',
-          'AdMob은 기기 정보, 광고 식별자(추적을 허용한 경우에만), IP 주소로 추정한 대략적인 위치, 광고 상호작용 데이터를 수집할 수 있지만, 방침은 대화와 기억이 광고주에게 전송되는 일은 없다고 말합니다. 개발자가 직접 작성한 App Store 개인정보 보호 라벨에는 식별자와 사용 데이터가 추적에 사용되는 데이터로, 사용 데이터와 성능 진단이 사용자에게 연결되는 데이터로, 대략적인 위치·기기 ID·비정상 종료 데이터가 연결되지 않는 데이터로 나열되어 있습니다. 필요한 지역에서는 맞춤 광고 동의를 요청하며, 앱 데이터는 내려받은 모델을 제외하고 iOS 백업에 포함될 수 있습니다.',
+          'AdMob은 기기 정보, 광고 식별자(추적을 허용한 경우에만), IP 주소로 추정한 대략적인 위치, 광고 상호작용 데이터를 수집할 수 있지만, 방침은 대화와 기억이 광고주에게 전송되는 일은 없다고 말합니다. 개발자가 직접 작성한 App Store 개인정보 보호 라벨에는 식별자와 사용 데이터가 추적에 사용될 수 있는 데이터로, 사용 데이터와 성능 진단이 사용자에게 연결되는 데이터로, 대략적인 위치·기기 ID·비정상 종료 데이터가 연결되지 않는 데이터로 나열되어 있습니다. 필요한 지역에서는 맞춤 광고 동의를 요청하며, 앱 데이터는 내려받은 모델을 제외하고 iOS 백업에 포함될 수 있습니다.',
           '개발자의 [약관](https://utsugumi-apps.web.app/localmind/)(2026년 10월 20일 시행)은 만 16세 이상일 것을 요구하고, Hugging Face에서 내려받는 모델은 제3자가 각자의 라이선스로 제공한다고 밝히며, 약관의 준거법을 일본법으로 정합니다.',
         ],
         callouts: [
@@ -2749,7 +2757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'similar-names',
         title: '이름이 비슷한 다른 앱',
         content: [
-          '**App Store에는 이름에 \'LocalMind\'가 들어간 서로 무관한 앱이 여러 개 있으며, 이 리뷰가 다루는 것은 HIROTAKA SAKAIDA의 \'LocalMindAI\'뿐입니다.** 표는 2026년 12월 22일 미국 App Store 검색에서 나온 페이지를 나열한 것이며, PromptQuorum은 이 중 어느 것도 테스트하지 않았습니다.',
+          '**App Store에는 이름에 \'LocalMind\'가 들어간 다른 앱이 여러 개 있으며, 이 리뷰가 다루는 것은 HIROTAKA SAKAIDA의 \'LocalMindAI\'뿐입니다.** 표는 2026년 12월 22일 미국 App Store 검색에서 나온 페이지 중 일부를 나열한 것이며, PromptQuorum은 이 중 어느 것도 테스트하지 않았습니다.',
         ],
         columns: ['앱', '개발자', '관계'],
         rows: [
@@ -2757,6 +2765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '앱': '[LocalMind: Ollama & LM Studio](/ko/power-local-llm/localmind-review)', '개발자': 'Abdul Momin Sakib', '관계': '다른 앱' },
           { '앱': 'LocalMind AI', '개발자': 'Gobling Company', '관계': '다른 앱' },
           { '앱': 'LocalMind: Offline AI Talk', '개발자': 'Mohammed Alsaleh', '관계': '다른 앱' },
+          { '앱': 'LocalMind Private AI', '개발자': 'BIN WANG', '관계': '다른 앱' },
         ],
         note: '개발자 이름은 스토어 페이지에서 가져온 것이며 페이지는 바뀔 수 있으므로, 설치 전에 개발자 이름을 확인하십시오.',
       },
