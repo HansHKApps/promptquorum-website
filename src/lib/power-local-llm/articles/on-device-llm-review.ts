@@ -26,9 +26,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'On Device LLM is a free Android chat app that, according to its Google Play listing and privacy policy, runs open-weight language models on the phone without an account. Google Play titles it "Local LLM"; it is a different app from the iPhone and Mac apps On Device AI and AI on Device. This review reflects the store listing and the developer\'s website and privacy policy, as checked on 22 December 2026.',
     metaDescription:
-      'On Device LLM review: free, closed-source Android app (com.ondevicellm) that says it runs open-weight models offline. Licences, languages, offline check.',
+      'On Device LLM review: free Android app (com.ondevicellm), no public source code found, says it runs models offline. Licences, languages, how to check it.',
     twitterDescription:
-      'On Device LLM review: a new free Android app that says its AI runs offline. What the Google Play listing and privacy policy claim, how they differ on analytics, and what is unverified.',
+      'On Device LLM review: a free Android app that says its AI runs offline. What the Google Play listing and privacy policy claim, how they differ on analytics, and what is unverified.',
     audience:
       'Android users who want a free offline chat app with their own choice of models, and who need to know what the sources confirm, what they do not, and how new the project is.',
     readTime: '6 min read',
@@ -49,7 +49,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['SmolLM2 360M', 'Qwen2.5 0.5B', 'TinyLlama 1.1B', 'Llama 3.2 1B', 'Qwen2.5 1.5B', 'Gemma 2 2B', 'Llama 3.2 3B'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**Warning: no update since 11 September 2026 (version 1.0), so it may be unmaintained — check it on your device before relying on it.** **On Device LLM is a free, closed-source Android app that says it runs open-weight models such as Llama 3.2 offline, with no account.**',
+      '**Warning: no update since 11 September 2026 (version 1.0), so it may be unmaintained — check it before relying on it.** **On Device LLM is a free Android app, with no public source code found, that says it runs open-weight models such as Llama 3.2 offline, with no account.**',
     quickAnswerTop: {
       en: {
         question: 'Does On Device LLM really run offline?',
@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On Device LLM is a closed-source Android app that, according to its developer, runs open-weight language models on the phone with no account, no ads and no server.',
+            text: 'On Device LLM is an Android app with no public source code found that, according to its developer, runs open-weight language models on the phone with no account and no ads, and no server for the chat itself.',
           },
           {
             type: 'plain-terms',
@@ -96,7 +96,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Developer: an individual in India, listed on Google Play as Raushan kumar Pandey; the store page also shows the byline "Feather AI".',
+          'Developer: Raushan kumar Pandey, India, as listed on Google Play; the store page also shows the byline "Feather AI".',
           'Age and reach: the first release is version 1.0, last updated on 11 September 2026, and Google Play now shows 1K+ downloads, so there is little track record yet.',
           'Platform: Android 7.0 or later on 64-bit devices, through Google Play only; no iPhone, desktop or web build was found.',
           'Maintenance: the last update is 102 days old as of 22 December 2026, past the 3-month mark, so a stale warning applies.',
@@ -196,14 +196,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacy and Network Use',
         content: [
           '**According to the privacy policy, messages and replies stay in a private database on the device, and no prompt is ever sent to a server.** There is no account, and the listing says there are no ads. The Google Play Data safety section says "No data collected" and "No data shared with third parties".',
-          'The policy is more detailed than that card. It says the app uses Google Firebase Analytics to record anonymous events: event names, the model name, message length in characters (not the text), durations, an anonymous app instance ID and standard device information. It also lists model downloads from the host you select (by default huggingface.co) and a read-only Google Cloud Firestore request at startup for the model catalogue and update checks. The two statements differ on analytics, so the policy is the fuller source.',
+          'The policy is more detailed than that card. It says the app uses Google Firebase Analytics to record anonymous events: event names, the model name, message length in characters (not the text), durations, an anonymous app instance ID and standard device information. It also lists model downloads from the host you select (by default huggingface.co) and a read-only Google Cloud Firestore request at startup for the model catalogue and update checks. The Play description itself says "Anonymous usage analytics only, never message content", so on analytics only the Data safety card differs from the policy, and the policy is the fuller source.',
           'The optional local API has no authentication: the policy says anything on your network that can reach the phone can send prompts and read replies, and advises enabling it only on networks you trust.',
           'The [terms of service](https://on-device-llm-ff80d.web.app/terms.html), last updated on 24 August 2026, add that the app is provided as is and may change or be discontinued at any time, and that each downloaded model carries its publisher\'s own licence. They say the developer cannot monitor or filter output generated on your device, and they ask you not to expose the local API to a network you do not trust. They are governed by the laws of India.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'The app is closed source, so none of these claims can be checked in code, and PromptQuorum has not audited network traffic. Anyone handling confidential material should verify behavior on their own device first.',
+            text: 'No public source code was found, so none of these claims can be checked in code, and PromptQuorum has not audited network traffic. Anyone handling confidential material should verify behavior on their own device first.',
           },
         ],
       },
@@ -305,7 +305,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How does On Device LLM differ from PocketPal AI?',
-            a: 'Both run GGUF models on the phone. On Device LLM is closed source, Android-only and lists an optional OpenAI-compatible local API; [PocketPal AI](/power-local-llm/pocketpal-ai-review) is MIT-licensed and available for iOS and Android.',
+            a: 'Both run GGUF models on the phone. On Device LLM has no public source repository that was found, is Android-only and lists an optional OpenAI-compatible local API; [PocketPal AI](/power-local-llm/pocketpal-ai-review) is MIT-licensed and available for iOS and Android.',
           },
           {
             q: 'Does On Device LLM answer in German, Japanese or Korean?',
@@ -325,7 +325,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'On Device LLM is a free Android chat app with a clear offline pitch, a GGUF link import and a local API, but it has had no update since 11 September 2026, is closed source and shows 1K+ downloads, and its offline and privacy claims are untested. It suits readers who want to try a small, account-less assistant and accept those risks; anyone who wants an open-source, actively maintained client should compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review).',
+          'On Device LLM is a free Android chat app with a clear offline pitch, a GGUF link import and a local API, but it has had no update since 11 September 2026, has no public source repository that was found, shows 1K+ downloads, and its offline and privacy claims are untested. It suits readers who want to try a small, account-less assistant and accept those risks; anyone who wants an open-source, actively maintained client should compare [PocketPal AI](/power-local-llm/pocketpal-ai-review) or [Private Mind](/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
@@ -356,7 +356,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@type': 'TechArticle',
       headline: 'On Device LLM Review: Free Offline Android Chat App',
       description:
-        'On Device LLM review: a free, closed-source Android chat app that says it runs open-weight models offline. What the Google Play listing and privacy policy claim, how they differ on analytics, and what is unverified.',
+        'On Device LLM review: a free Android chat app, with no public source code found, that says it runs open-weight models offline. What the Google Play listing and privacy policy claim, how they differ on analytics, and what is unverified.',
       url: 'https://www.promptquorum.com/power-local-llm/on-device-llm-review',
       inLanguage: 'en',
       datePublished: '2026-10-26',
@@ -396,9 +396,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'On Device LLM ist eine kostenlose Android-Chat-App, die laut Google-Play-Eintrag und Datenschutzerklärung Open-Weight-Sprachmodelle ohne Konto auf dem Telefon ausführt. Bei Google Play heißt sie „Local LLM“; sie ist eine andere App als die iPhone- und Mac-Apps On Device AI und AI on Device. Diese Rezension gibt den Store-Eintrag sowie die Website und die Datenschutzerklärung des Entwicklers wieder, wie am 22. Dezember 2026 geprüft.',
     metaDescription:
-      'On-Device-LLM-Rezension: kostenlose, nicht quelloffene Android-Chat-App, die Open-Weight-Modelle laut Entwickler offline ausführt, mit GGUF-Import.',
+      'On-Device-LLM-Rezension: kostenlose Android-App ohne auffindbaren Quellcode, die Open-Weight-Modelle laut Entwickler offline ausführt, mit GGUF-Import.',
     twitterDescription:
-      'On-Device-LLM-Rezension: eine neue, kostenlose Android-App, deren KI laut Entwickler offline läuft. Was der Google-Play-Eintrag und die Datenschutzerklärung behaupten, wo sie sich bei der Analyse unterscheiden und was ungeprüft ist.',
+      'On-Device-LLM-Rezension: eine kostenlose Android-App, deren KI laut Entwickler offline läuft. Was der Google-Play-Eintrag und die Datenschutzerklärung behaupten, wo sie sich bei der Analyse unterscheiden und was ungeprüft ist.',
     audience:
       'Android-Nutzer, die eine kostenlose Offline-Chat-App mit eigener Modellwahl suchen und wissen müssen, was die Quellen bestätigen, was nicht und wie neu das Projekt ist.',
     readTime: '6 Min. Lesezeit',
@@ -419,7 +419,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['SmolLM2 360M', 'Qwen2.5 0.5B', 'TinyLlama 1.1B', 'Llama 3.2 1B', 'Qwen2.5 1.5B', 'Gemma 2 2B', 'Llama 3.2 3B'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**Warnung: seit dem 11. September 2026 (Version 1.0) kein Update, möglicherweise nicht mehr gepflegt — prüfen Sie die App auf Ihrem Gerät, bevor Sie sich darauf verlassen.** **On Device LLM ist eine kostenlose, nicht quelloffene Android-App, die Open-Weight-Modelle wie Llama 3.2 laut eigener Angabe ohne Konto auf dem Telefon ausführt.**',
+      '**Warnung: seit dem 11. September 2026 (Version 1.0) kein Update, möglicherweise nicht mehr gepflegt — prüfen Sie die App, bevor Sie sich darauf verlassen.** **On Device LLM ist eine kostenlose Android-App ohne auffindbaren Quellcode, die Open-Weight-Modelle wie Llama 3.2 laut eigener Angabe ohne Konto auf dem Telefon ausführt.**',
     quickAnswerTop: {
       de: {
         question: 'Läuft On Device LLM wirklich offline?',
@@ -458,7 +458,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On Device LLM ist eine nicht quelloffene Android-App, die laut Entwickler Open-Weight-Sprachmodelle ohne Konto, ohne Werbung und ohne Server auf dem Telefon ausführt.',
+            text: 'On Device LLM ist eine Android-App ohne auffindbaren Quellcode, die laut Entwickler Open-Weight-Sprachmodelle ohne Konto und ohne Werbung auf dem Telefon ausführt, und ohne Server für den Chat selbst.',
           },
           {
             type: 'plain-terms',
@@ -466,7 +466,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Entwickler: eine Einzelperson in Indien, bei Google Play als Raushan kumar Pandey geführt; die Store-Seite zeigt zudem die Zeile „Feather AI“.',
+          'Entwickler: Raushan kumar Pandey, Indien, wie bei Google Play angegeben; die Store-Seite zeigt zudem die Zeile „Feather AI“.',
           'Alter und Reichweite: Die erste Veröffentlichung ist Version 1.0, zuletzt aktualisiert am 11. September 2026, und Google Play zeigt inzwischen 1K+ Downloads; es gibt also noch kaum eine Erfolgsbilanz.',
           'Plattform: Android 7.0 oder neuer auf 64-Bit-Geräten, nur über Google Play; ein Build für iPhone, Desktop oder Web wurde nicht gefunden.',
           'Pflege: Das letzte Update liegt zum 22. Dezember 2026 102 Tage zurück und damit über der Grenze von drei Monaten, daher gilt eine Warnung wegen fehlender Pflege.',
@@ -566,14 +566,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Datenschutz und Netzwerknutzung',
         content: [
           '**Laut Datenschutzerklärung bleiben Nachrichten und Antworten in einer privaten Datenbank auf dem Gerät, und kein Prompt wird je an einen Server gesendet.** Es gibt kein Konto, und laut Eintrag gibt es keine Werbung. Der Abschnitt „Datensicherheit“ (Data safety) bei Google Play sagt „Keine Daten erhoben“ und „Keine Daten an Dritte weitergegeben“.',
-          'Die Erklärung ist detaillierter als diese Karte. Sie sagt, die App nutze Google Firebase Analytics, um anonyme Ereignisse aufzuzeichnen: Ereignisnamen, den Modellnamen, die Nachrichtenlänge in Zeichen (nicht den Text), Dauern, eine anonyme App-Instanz-ID und übliche Geräteinformationen. Außerdem nennt sie Modell-Downloads vom ausgewählten Host (standardmäßig huggingface.co) und beim Start eine schreibgeschützte Google-Cloud-Firestore-Anfrage für den Modellkatalog und Update-Prüfungen. Beide Aussagen unterscheiden sich bei der Analyse, daher ist die Erklärung die ausführlichere Quelle.',
+          'Die Erklärung ist detaillierter als diese Karte. Sie sagt, die App nutze Google Firebase Analytics, um anonyme Ereignisse aufzuzeichnen: Ereignisnamen, den Modellnamen, die Nachrichtenlänge in Zeichen (nicht den Text), Dauern, eine anonyme App-Instanz-ID und übliche Geräteinformationen. Außerdem nennt sie Modell-Downloads vom ausgewählten Host (standardmäßig huggingface.co) und beim Start eine schreibgeschützte Google-Cloud-Firestore-Anfrage für den Modellkatalog und Update-Prüfungen. Die Play-Beschreibung selbst nennt „Anonymous usage analytics only, never message content“ (nur anonyme Nutzungsanalysen, nie Nachrichteninhalte); bei der Analyse weicht also nur die Datensicherheitskarte von der Erklärung ab, und die Erklärung ist die ausführlichere Quelle.',
           'Die optionale lokale API hat keine Authentifizierung: Laut Erklärung kann jedes Gerät in Ihrem Netzwerk, das das Telefon erreicht, Prompts senden und Antworten lesen; sie rät, die API nur in Netzwerken zu aktivieren, denen Sie vertrauen.',
           'Die [Nutzungsbedingungen](https://on-device-llm-ff80d.web.app/terms.html), zuletzt aktualisiert am 24. August 2026, ergänzen, dass die App „wie besehen“ bereitgestellt wird und jederzeit geändert oder eingestellt werden kann und dass jedes heruntergeladene Modell der Lizenz seines Herausgebers unterliegt. Der Entwickler könne die auf Ihrem Gerät erzeugten Ausgaben weder überwachen noch filtern, und die lokale API solle nicht in einem Netzwerk bereitgestellt werden, dem Sie nicht vertrauen. Es gilt indisches Recht.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'Die App ist nicht quelloffen, daher lässt sich keine dieser Angaben im Code prüfen, und PromptQuorum hat den Netzwerkverkehr nicht geprüft. Wer vertrauliche Inhalte verarbeitet, sollte das Verhalten zuerst auf dem eigenen Gerät überprüfen.',
+            text: 'Es wurde kein öffentlicher Quellcode gefunden, daher lässt sich keine dieser Angaben im Code prüfen, und PromptQuorum hat den Netzwerkverkehr nicht geprüft. Wer vertrauliche Inhalte verarbeitet, sollte das Verhalten zuerst auf dem eigenen Gerät überprüfen.',
           },
         ],
       },
@@ -675,7 +675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Worin unterscheidet sich On Device LLM von PocketPal AI?',
-            a: 'Beide führen GGUF-Modelle auf dem Telefon aus. On Device LLM ist nicht quelloffen, nur für Android verfügbar und nennt eine optionale OpenAI-kompatible lokale API; [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) steht unter der MIT-Lizenz und läuft auf iOS und Android.',
+            a: 'Beide führen GGUF-Modelle auf dem Telefon aus. Für On Device LLM wurde kein öffentliches Quellcode-Repository gefunden; die App ist nur für Android verfügbar und nennt eine optionale OpenAI-kompatible lokale API; [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) steht unter der MIT-Lizenz und läuft auf iOS und Android.',
           },
           {
             q: 'Antwortet On Device LLM auf Deutsch, Japanisch oder Koreanisch?',
@@ -695,7 +695,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'On Device LLM ist eine kostenlose Android-Chat-App mit klarem Offline-Versprechen, GGUF-Link-Import und lokaler API, aber sie wurde seit dem 11. September 2026 nicht aktualisiert, ist nicht quelloffen und zeigt 1K+ Downloads, und ihre Angaben zu Offline-Betrieb und Datenschutz sind ungetestet. Sie eignet sich für Leser, die einen kleinen Assistenten ohne Konto ausprobieren und diese Risiken akzeptieren; wer einen quelloffenen, aktiv gepflegten Client möchte, sollte [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen.',
+          'On Device LLM ist eine kostenlose Android-Chat-App mit klarem Offline-Versprechen, GGUF-Link-Import und lokaler API, aber sie wurde seit dem 11. September 2026 nicht aktualisiert, hat kein auffindbares öffentliches Quellcode-Repository, zeigt 1K+ Downloads, und ihre Angaben zu Offline-Betrieb und Datenschutz sind ungetestet. Sie eignet sich für Leser, die einen kleinen Assistenten ohne Konto ausprobieren und diese Risiken akzeptieren; wer einen quelloffenen, aktiv gepflegten Client möchte, sollte [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) oder [Private Mind](/de/power-local-llm/private-mind-review) vergleichen.',
       },
       sources: {
         id: 'sources',
@@ -735,9 +735,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'On Device LLM es una app de chat gratuita para Android que, según su ficha de Google Play y su política de privacidad, ejecuta modelos de lenguaje de pesos abiertos en el teléfono sin necesidad de cuenta. Google Play la titula «Local LLM»; es una app distinta de las apps para iPhone y Mac On Device AI y AI on Device. Este análisis refleja la ficha de la tienda y el sitio web y la política de privacidad del desarrollador, consultados el 22 de diciembre de 2026.',
     metaDescription:
-      'Análisis de On Device LLM: app gratuita de código cerrado para Android que dice ejecutar modelos abiertos offline, con GGUF y API local opcional.',
+      'Análisis de On Device LLM: app gratuita para Android sin código público localizado que dice ejecutar modelos abiertos offline, con GGUF y API local.',
     twitterDescription:
-      'Análisis de On Device LLM: una app gratuita y nueva para Android que dice ejecutar su IA sin conexión. Lo que afirman la ficha de Google Play y la política de privacidad, en qué difieren sobre las analíticas y lo que no está verificado.',
+      'Análisis de On Device LLM: una app gratuita para Android que dice ejecutar su IA sin conexión. Lo que afirman la ficha de Google Play y la política de privacidad, en qué difieren sobre las analíticas y lo que no está verificado.',
     audience:
       'Usuarios de Android que quieren una app de chat gratuita y offline con los modelos que elijan, y que necesitan saber qué confirman las fuentes, qué no confirman y lo reciente que es el proyecto.',
     readTime: '6 min de lectura',
@@ -758,7 +758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['SmolLM2 360M', 'Qwen2.5 0.5B', 'TinyLlama 1.1B', 'Llama 3.2 1B', 'Qwen2.5 1.5B', 'Gemma 2 2B', 'Llama 3.2 3B'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**Advertencia: sin actualizaciones desde el 11 de septiembre de 2026, podría estar sin mantenimiento; pruébala antes de depender de ella.** **On Device LLM es una app gratuita y de código cerrado para Android que dice ejecutar modelos de pesos abiertos como Llama 3.2 en el teléfono, sin cuenta.**',
+      '**Advertencia: sin actualizaciones desde el 11 de septiembre de 2026, podría estar sin mantenimiento; pruébala antes de depender de ella.** **On Device LLM es una app gratuita para Android, sin código público localizado, que dice ejecutar modelos abiertos como Llama 3.2 en el teléfono, sin cuenta.**',
     quickAnswerTop: {
       es: {
         question: '¿On Device LLM funciona de verdad sin conexión?',
@@ -797,7 +797,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On Device LLM es una app de código cerrado para Android que, según su desarrollador, ejecuta modelos de lenguaje de pesos abiertos en el teléfono sin cuenta, sin anuncios y sin servidor.',
+            text: 'On Device LLM es una app para Android sin código público localizado que, según su desarrollador, ejecuta modelos de lenguaje de pesos abiertos en el teléfono sin cuenta y sin anuncios, y sin servidor para el chat en sí.',
           },
           {
             type: 'plain-terms',
@@ -805,7 +805,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Desarrollador: una persona de la India, que figura en Google Play como Raushan kumar Pandey; la página de la tienda muestra además la firma «Feather AI».',
+          'Desarrollador: Raushan kumar Pandey, India, según figura en Google Play; la página de la tienda muestra además la firma «Feather AI».',
           'Antigüedad y alcance: la primera versión es la 1.0, actualizada por última vez el 11 de septiembre de 2026, y Google Play muestra ahora más de 1000 descargas, así que todavía hay poco historial.',
           'Plataforma: Android 7.0 o posterior en dispositivos de 64 bits, solo a través de Google Play; no se encontró ninguna versión para iPhone, escritorio ni web.',
           'Mantenimiento: la última actualización tiene 102 días a 22 de diciembre de 2026, más allá del umbral de tres meses, por lo que se aplica una advertencia de falta de mantenimiento.',
@@ -905,14 +905,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidad y uso de la red',
         content: [
           '**Según la política de privacidad, los mensajes y las respuestas se quedan en una base de datos privada del dispositivo y ningún prompt se envía nunca a un servidor.** No hay cuenta, y la ficha dice que no hay anuncios. La sección Seguridad de los datos de Google Play dice «No data collected» y «No data shared with third parties».',
-          'La política es más detallada que esa tarjeta. Dice que la app usa Google Firebase Analytics para registrar eventos anónimos: nombres de eventos, el nombre del modelo, la longitud del mensaje en caracteres (no el texto), duraciones, un identificador anónimo de la instancia de la app e información estándar del dispositivo. También enumera las descargas de modelos desde el host que elijas (por defecto huggingface.co) y una consulta de solo lectura a Google Cloud Firestore al iniciar la app para obtener el catálogo de modelos y comprobar actualizaciones. Las dos declaraciones difieren en las analíticas, por lo que la política es la fuente más completa.',
+          'La política es más detallada que esa tarjeta. Dice que la app usa Google Firebase Analytics para registrar eventos anónimos: nombres de eventos, el nombre del modelo, la longitud del mensaje en caracteres (no el texto), duraciones, un identificador anónimo de la instancia de la app e información estándar del dispositivo. También enumera las descargas de modelos desde el host que elijas (por defecto huggingface.co) y una consulta de solo lectura a Google Cloud Firestore al iniciar la app para obtener el catálogo de modelos y comprobar actualizaciones. La propia descripción de Play dice «Anonymous usage analytics only, never message content» (solo analíticas de uso anónimas, nunca el contenido de los mensajes), así que en analíticas solo la tarjeta de seguridad de los datos difiere de la política, y la política es la fuente más completa.',
           'La API local opcional no tiene autenticación: la política dice que cualquier dispositivo de tu red que pueda llegar al teléfono puede enviar prompts y leer las respuestas, y recomienda activarla solo en redes de confianza.',
           'Los [términos del servicio](https://on-device-llm-ff80d.web.app/terms.html), actualizados por última vez el 24 de agosto de 2026, añaden que la app se ofrece «tal cual» y puede cambiar o dejar de ofrecerse en cualquier momento, y que cada modelo descargado lleva la licencia de su editor. Dicen que el desarrollador no puede supervisar ni filtrar lo que se genera en tu dispositivo y piden no exponer la API local en una red en la que no confíes. Se rigen por la ley de la India.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'La app es de código cerrado, por lo que ninguna de estas afirmaciones se puede comprobar en el código, y PromptQuorum no ha auditado el tráfico de red. Quien maneje material confidencial debería verificar el comportamiento en su propio dispositivo primero.',
+            text: 'No se encontró código fuente público, por lo que ninguna de estas afirmaciones se puede comprobar en el código, y PromptQuorum no ha auditado el tráfico de red. Quien maneje material confidencial debería verificar el comportamiento en su propio dispositivo primero.',
           },
         ],
       },
@@ -1014,7 +1014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿En qué se diferencia On Device LLM de PocketPal AI?',
-            a: 'Ambas ejecutan modelos GGUF en el teléfono. On Device LLM es de código cerrado, solo para Android, y anuncia una API local compatible con OpenAI opcional; [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) tiene licencia MIT y está disponible para iOS y Android.',
+            a: 'Ambas ejecutan modelos GGUF en el teléfono. De On Device LLM no se encontró un repositorio de código público; es solo para Android y anuncia una API local compatible con OpenAI opcional; [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) tiene licencia MIT y está disponible para iOS y Android.',
           },
           {
             q: '¿On Device LLM responde en alemán, japonés o coreano?',
@@ -1034,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'On Device LLM es una app de chat gratuita para Android con un planteamiento claro sin conexión, importación de enlaces GGUF y una API local, pero no recibe actualizaciones desde el 11 de septiembre de 2026, es de código cerrado y muestra más de 1000 descargas, y sus afirmaciones sobre el funcionamiento sin conexión y la privacidad no se han probado. Encaja con quien quiera probar un asistente pequeño y sin cuenta y acepte esos riesgos; quien busque un cliente de código abierto y mantenido activamente debería comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review).',
+          'On Device LLM es una app de chat gratuita para Android con un planteamiento claro sin conexión, importación de enlaces GGUF y una API local, pero no recibe actualizaciones desde el 11 de septiembre de 2026, no tiene un repositorio de código público localizado, muestra más de 1000 descargas, y sus afirmaciones sobre el funcionamiento sin conexión y la privacidad no se han probado. Encaja con quien quiera probar un asistente pequeño y sin cuenta y acepte esos riesgos; quien busque un cliente de código abierto y mantenido activamente debería comparar [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) o [Private Mind](/es/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
@@ -1074,9 +1074,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'On Device LLM est une application de chat gratuite pour Android qui, selon sa fiche Google Play et sa politique de confidentialité, exécute des modèles de langage à poids ouverts sur le téléphone, sans compte. Google Play l\'intitule « Local LLM » ; c\'est une autre application que les applications iPhone et Mac On Device AI et AI on Device. Cet avis reflète la fiche de la boutique ainsi que le site web et la politique de confidentialité du développeur, consultés le 22 décembre 2026.',
     metaDescription:
-      'Avis On Device LLM : appli Android gratuite, à code fermé, qui dit exécuter des modèles ouverts hors ligne, avec import GGUF et API locale en option.',
+      'Avis On Device LLM : appli Android gratuite, sans code public trouvé, qui dit exécuter des modèles ouverts hors ligne, avec import GGUF et API locale.',
     twitterDescription:
-      'Avis On Device LLM : une nouvelle appli Android gratuite dont l\'IA fonctionnerait hors ligne. Ce que disent la fiche Google Play et la politique de confidentialité, leurs écarts sur l\'analytique et ce qui n\'est pas vérifié.',
+      'Avis On Device LLM : une appli Android gratuite dont l\'IA fonctionnerait hors ligne. Ce que disent la fiche Google Play et la politique de confidentialité, leurs écarts sur l\'analytique et ce qui n\'est pas vérifié.',
     audience:
       'Utilisateurs d\'Android qui veulent une application de chat gratuite et hors ligne avec le choix de leurs propres modèles, et qui ont besoin de savoir ce que les sources confirment, ce qu\'elles ne confirment pas et à quel point le projet est récent.',
     readTime: '6 min de lecture',
@@ -1097,7 +1097,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['SmolLM2 360M', 'Qwen2.5 0.5B', 'TinyLlama 1.1B', 'Llama 3.2 1B', 'Qwen2.5 1.5B', 'Gemma 2 2B', 'Llama 3.2 3B'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**Avertissement : aucune mise à jour depuis le 11 septembre 2026, peut-être plus maintenue ; testez-la avant de vous y fier.** **On Device LLM est une application Android gratuite et fermée, qui affirme exécuter des modèles ouverts comme Llama 3.2 sur le téléphone, sans compte.**',
+      '**Avertissement : aucune mise à jour depuis le 11 septembre 2026, peut-être plus maintenue ; testez-la avant de vous y fier.** **On Device LLM est une application Android gratuite, sans code public trouvé, qui affirme exécuter des modèles ouverts comme Llama 3.2 sur le téléphone, sans compte.**',
     quickAnswerTop: {
       fr: {
         question: 'On Device LLM fonctionne-t-elle vraiment hors ligne ?',
@@ -1136,7 +1136,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On Device LLM est une application Android à code source fermé qui, selon son développeur, exécute des modèles de langage à poids ouverts sur le téléphone, sans compte, sans publicité et sans serveur.',
+            text: 'On Device LLM est une application Android dont aucun code source public n\'a été trouvé et qui, selon son développeur, exécute des modèles de langage à poids ouverts sur le téléphone, sans compte ni publicité, et sans serveur pour le chat lui-même.',
           },
           {
             type: 'plain-terms',
@@ -1144,7 +1144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Développeur : un particulier en Inde, indiqué sur Google Play sous le nom de Raushan kumar Pandey ; la page de la boutique affiche aussi la mention « Feather AI ».',
+          'Développeur : Raushan kumar Pandey, Inde, tel qu\'indiqué sur Google Play ; la page de la boutique affiche aussi la mention « Feather AI ».',
           'Ancienneté et audience : la première version est la 1.0, mise à jour pour la dernière fois le 11 septembre 2026, et Google Play affiche désormais plus de 1 000 téléchargements ; l\'historique reste donc très mince.',
           'Plateforme : Android 7.0 ou version ultérieure sur appareils 64 bits, uniquement via Google Play ; aucune version pour iPhone, ordinateur ou web n\'a été trouvée.',
           'Maintenance : la dernière mise à jour date de 102 jours au 22 décembre 2026, au-delà du seuil de trois mois ; un avertissement de non-maintenance s\'applique donc.',
@@ -1244,14 +1244,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Confidentialité et usage du réseau',
         content: [
           '**Selon la politique de confidentialité, les messages et les réponses restent dans une base de données privée sur l\'appareil, et aucune requête n\'est jamais envoyée à un serveur.** Il n\'y a pas de compte, et la fiche indique l\'absence de publicité. La section Sécurité des données de Google Play affiche « Aucune donnée collectée » et « Aucune donnée partagée avec des tiers ».',
-          'La politique est plus détaillée que cette fiche. Elle indique que l\'application utilise Google Firebase Analytics pour enregistrer des événements anonymes : noms d\'événements, nom du modèle, longueur des messages en caractères (et non le texte), durées, identifiant anonyme d\'instance de l\'application et informations standard sur l\'appareil. Elle mentionne aussi les téléchargements de modèles depuis l\'hôte que vous sélectionnez (par défaut huggingface.co) et une requête Google Cloud Firestore en lecture seule au démarrage, pour le catalogue de modèles et la recherche de mises à jour. Les deux textes divergent sur l\'analytique : la politique est donc la source la plus complète.',
+          'La politique est plus détaillée que cette fiche. Elle indique que l\'application utilise Google Firebase Analytics pour enregistrer des événements anonymes : noms d\'événements, nom du modèle, longueur des messages en caractères (et non le texte), durées, identifiant anonyme d\'instance de l\'application et informations standard sur l\'appareil. Elle mentionne aussi les téléchargements de modèles depuis l\'hôte que vous sélectionnez (par défaut huggingface.co) et une requête Google Cloud Firestore en lecture seule au démarrage, pour le catalogue de modèles et la recherche de mises à jour. La description Play elle-même indique « Anonymous usage analytics only, never message content » (analytique d\'usage anonyme uniquement, jamais le contenu des messages) : sur l\'analytique, seule la fiche Sécurité des données diffère de la politique, qui reste la source la plus complète.',
           'L\'API locale facultative n\'a aucune authentification : selon la politique, tout appareil de votre réseau qui peut joindre le téléphone peut envoyer des requêtes et lire les réponses, et elle recommande de ne l\'activer que sur des réseaux de confiance.',
           'Les [conditions d\'utilisation](https://on-device-llm-ff80d.web.app/terms.html), mises à jour pour la dernière fois le 24 août 2026, ajoutent que l\'appli est fournie « en l\'état » et peut être modifiée ou arrêtée à tout moment, et que chaque modèle téléchargé relève de la licence de son éditeur. Le développeur indique ne pouvoir ni surveiller ni filtrer les contenus générés sur votre appareil, et demande de ne pas exposer l\'API locale sur un réseau auquel vous ne faites pas confiance. Elles sont régies par le droit indien.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'L\'application étant à code source fermé, aucune de ces affirmations ne peut être vérifiée dans le code, et PromptQuorum n\'a pas audité le trafic réseau. Quiconque traite des documents confidentiels devrait d\'abord vérifier le comportement sur son propre appareil.',
+            text: 'Aucun code source public n\'ayant été trouvé, aucune de ces affirmations ne peut être vérifiée dans le code, et PromptQuorum n\'a pas audité le trafic réseau. Quiconque traite des documents confidentiels devrait d\'abord vérifier le comportement sur son propre appareil.',
           },
         ],
       },
@@ -1345,7 +1345,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Existe-t-il un APK d\'On Device LLM, et faut-il l\'installer manuellement ?',
-            a: 'Le site du développeur ne propose aucun lien de téléchargement, et Google Play est la seule source officielle trouvée par ce test ; installez donc l\'appli depuis Google Play. Un APK issu d\'un miroir tiers ne peut pas être rattaché au développeur, et rien dans cet article ne le couvre.',
+            a: 'Le site du développeur ne propose aucun lien de téléchargement, et Google Play est la seule source officielle trouvée par cet avis ; installez donc l\'appli depuis Google Play. Un APK issu d\'un miroir tiers ne peut pas être rattaché au développeur, et rien dans cet article ne le couvre.',
           },
           {
             q: 'Que signifie « ondevicellm » ?',
@@ -1353,7 +1353,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'En quoi On Device LLM diffère-t-elle de PocketPal AI ?',
-            a: 'Les deux exécutent des modèles GGUF sur le téléphone. On Device LLM est à code fermé, réservée à Android, et annonce une API locale compatible OpenAI en option ; [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est sous licence MIT et disponible sur iOS et Android.',
+            a: 'Les deux exécutent des modèles GGUF sur le téléphone. Aucun dépôt de code public n\'a été trouvé pour On Device LLM, application réservée à Android qui annonce une API locale compatible OpenAI en option ; [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est sous licence MIT et disponible sur iOS et Android.',
           },
           {
             q: 'On Device LLM répond-elle en allemand, en japonais ou en coréen ?',
@@ -1373,7 +1373,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'On Device LLM est une appli de chat gratuite pour Android avec un argument hors ligne clair, l\'import de liens GGUF et une API locale, mais elle n\'a reçu aucune mise à jour depuis le 11 septembre 2026, son code est fermé, elle affiche plus de 1 000 téléchargements et ses affirmations sur le fonctionnement hors ligne et la confidentialité n\'ont pas été testées. Elle convient à ceux qui veulent essayer un petit assistant sans compte et acceptent ces risques ; qui souhaite un client open source et activement maintenu devrait comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review).',
+          'On Device LLM est une appli de chat gratuite pour Android avec un argument hors ligne clair, l\'import de liens GGUF et une API locale, mais elle n\'a reçu aucune mise à jour depuis le 11 septembre 2026, aucun dépôt de code public n\'a été trouvé, elle affiche plus de 1 000 téléchargements et ses affirmations sur le fonctionnement hors ligne et la confidentialité n\'ont pas été testées. Elle convient à ceux qui veulent essayer un petit assistant sans compte et acceptent ces risques ; qui souhaite un client open source et activement maintenu devrait comparer [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) ou [Private Mind](/fr/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
@@ -1413,9 +1413,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'On Device LLMは、Google Playの掲載情報とプライバシーポリシーによれば、アカウントなしでオープンウェイトの言語モデルを端末上で動かす、Android向けの無料チャットアプリです。Google Playでの掲載タイトルは「Local LLM」で、iPhone・Mac向けのアプリOn Device AIやAI on Deviceとは別のアプリです。本レビューは、2026年12月22日に確認したストアの掲載情報と、開発者のウェブサイトおよびプライバシーポリシーに基づいています。',
     metaDescription:
-      'On Device LLMレビュー:オフラインで動くとされる、無料でソース非公開のAndroidチャットアプリ。GGUFの読み込みとオプションのローカルAPIを備えます。',
+      'On Device LLMレビュー:オフラインで動くとされる無料のAndroidチャットアプリ。公開ソースは見当たりません。GGUFの読み込みとローカルAPIを備えます。',
     twitterDescription:
-      'On Device LLMレビュー:AIがオフラインで動くとされる、新しい無料のAndroidアプリ。Google Playの掲載情報とプライバシーポリシーの主張、分析機能に関する両者の違い、未検証の点を解説します。',
+      'On Device LLMレビュー:AIがオフラインで動くとされる、無料のAndroidアプリ。Google Playの掲載情報とプライバシーポリシーの主張、分析機能に関する両者の違い、未検証の点を解説します。',
     audience:
       '好きなモデルを選べる無料のオフラインチャットアプリを探しているAndroidユーザーで、情報源が何を確認していて何を確認していないのか、プロジェクトがどれほど新しいのかを知りたい方向け。',
     readTime: '6分で読める',
@@ -1436,7 +1436,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['SmolLM2 360M', 'Qwen2.5 0.5B', 'TinyLlama 1.1B', 'Llama 3.2 1B', 'Qwen2.5 1.5B', 'Gemma 2 2B', 'Llama 3.2 3B'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**警告：On Device LLMは2026年9月11日(バージョン1.0)以降更新されておらず、メンテナンスが終了している可能性があります。利用前にお使いの端末で動作するか確認してください。** **On Device LLMは、Llama 3.2などのオープンウェイトモデルをアカウントなしで端末上で動かすとされる、無料でソース非公開のAndroidアプリです。**',
+      '**警告：On Device LLMは2026年9月11日(バージョン1.0)以降更新されておらず、メンテナンスが終了している可能性があります。利用前にお使いの端末で動作するか確認してください。** **On Device LLMは、Llama 3.2などのオープンウェイトモデルをアカウントなしで端末上で動かすとされる、無料で、公開ソースが見当たらないAndroidアプリです。**',
     quickAnswerTop: {
       ja: {
         question: 'On Device LLMは本当にオフラインで動きますか?',
@@ -1475,7 +1475,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On Device LLMは、ソース非公開のAndroidアプリで、開発者によれば、アカウントも広告もサーバーも使わず、オープンウェイトの言語モデルを端末上で動かす。',
+            text: 'On Device LLMは、公開ソースが見当たらないAndroidアプリで、開発者によれば、アカウントも広告も使わず、オープンウェイトの言語モデルを端末上で動かし、チャット自体にサーバーは使わない。',
           },
           {
             type: 'plain-terms',
@@ -1483,7 +1483,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '開発元:インドの個人開発者で、Google PlayではRaushan kumar Pandeyと表示。ストアのページには「Feather AI」という表記も見られる。',
+          '開発元:インドのRaushan kumar Pandey(Google Playの表記)。ストアのページには「Feather AI」という表記も見られる。',
           '公開時期と利用実績:最初のリリースであるバージョン1.0の最終更新は2026年9月11日で、Google Playのダウンロード数は現在1K+のため、実績はまだ乏しい。',
           'プラットフォーム:64ビット端末のAndroid 7.0以降で、Google Play経由のみ。iPhone版、デスクトップ版、ウェブ版は見つからなかった。',
           'メンテナンス:最終更新は2026年12月22日時点で102日前で、3か月の目安を超えているため、更新停止の警告が該当する。',
@@ -1583,14 +1583,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'プライバシーとネットワーク利用',
         content: [
           '**プライバシーポリシーによれば、メッセージと返信は端末上の非公開データベースにとどまり、プロンプトがサーバーに送信されることはありません。** アカウントはなく、掲載情報には広告もないと書かれています。Google PlayのData safetyセクションには「No data collected」(収集されるデータなし)と「No data shared with third parties」(第三者とのデータ共有なし)とあります。',
-          'ポリシーは、このカードより詳しい内容です。アプリはGoogle Firebase Analyticsを使って匿名のイベントを記録するとあり、記録されるのはイベント名、モデル名、メッセージの文字数(本文ではない)、所要時間、匿名のアプリインスタンスID、標準的な端末情報です。また、選択したホスト(デフォルトはhuggingface.co)からのモデルのダウンロードと、モデルカタログと更新確認のための、起動時の読み取り専用のGoogle Cloud Firestoreへのリクエストも挙げられています。分析に関しては両者の記述が異なるため、ポリシーのほうが詳しい情報源です。',
+          'ポリシーは、このカードより詳しい内容です。アプリはGoogle Firebase Analyticsを使って匿名のイベントを記録するとあり、記録されるのはイベント名、モデル名、メッセージの文字数(本文ではない)、所要時間、匿名のアプリインスタンスID、標準的な端末情報です。また、選択したホスト(デフォルトはhuggingface.co)からのモデルのダウンロードと、モデルカタログと更新確認のための、起動時の読み取り専用のGoogle Cloud Firestoreへのリクエストも挙げられています。Playの説明文自体に「Anonymous usage analytics only, never message content」(匿名の利用分析のみで、メッセージの内容は対象外)とあるため、分析に関して食い違うのはData safetyカードとポリシーだけで、ポリシーのほうが詳しい情報源です。',
           'オプションのローカルAPIには認証がありません。ポリシーによれば、端末に到達できるネットワーク上のあらゆる機器がプロンプトを送信して返信を読み取れるため、信頼できるネットワークでのみ有効にするよう勧められています。',
           '[利用規約](https://on-device-llm-ff80d.web.app/terms.html)(最終更新は2026年8月24日)には、アプリが現状有姿で提供され、いつでも変更または終了される可能性があること、ダウンロードした各モデルには提供元のライセンスが適用されることが加えて記されています。開発者は端末上で生成された出力を監視もフィルタリングもできないとされ、信頼できないネットワークにローカルAPIを公開しないよう求められています。準拠法はインドの法律です。',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'アプリはソース非公開のため、これらの主張をコードで確認することはできず、PromptQuorumはネットワーク通信の監査も行っていません。機密性の高い内容を扱う方は、先にご自身の端末で動作を確認してください。',
+            text: '公開ソースが見つからなかったため、これらの主張をコードで確認することはできず、PromptQuorumはネットワーク通信の監査も行っていません。機密性の高い内容を扱う方は、先にご自身の端末で動作を確認してください。',
           },
         ],
       },
@@ -1692,7 +1692,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'On Device LLMとPocketPal AIの違いは何ですか?',
-            a: 'どちらもGGUFモデルを端末上で動かします。On Device LLMはソース非公開でAndroid専用、オプションのOpenAI互換ローカルAPIを備えるとされています。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)はMITライセンスで、iOSとAndroidに対応しています。',
+            a: 'どちらもGGUFモデルを端末上で動かします。On Device LLMは公開ソースのリポジトリが見つからず、Android専用で、オプションのOpenAI互換ローカルAPIを備えるとされています。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)はMITライセンスで、iOSとAndroidに対応しています。',
           },
           {
             q: 'On Device LLMは日本語やドイツ語、韓国語で答えられますか?',
@@ -1712,7 +1712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'On Device LLMは、オフラインを明確に打ち出し、GGUFのリンク読み込みとローカルAPIを備えた、無料のAndroid向けチャットアプリです。ただし、2026年9月11日以降更新されておらず、ソースは非公開で、ダウンロード数は1K+にとどまり、オフラインとプライバシーに関する主張は未検証です。アカウント不要の小さなアシスタントを試してみたく、これらのリスクを受け入れられる方に向いています。オープンソースで継続的にメンテナンスされているクライアントを求める方は、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Private Mind](/ja/power-local-llm/private-mind-review)と比較してみてください。',
+          'On Device LLMは、オフラインを明確に打ち出し、GGUFのリンク読み込みとローカルAPIを備えた、無料のAndroid向けチャットアプリです。ただし、2026年9月11日以降更新されておらず、公開ソースのリポジトリは見つからず、ダウンロード数は1K+と表示されており、オフラインとプライバシーに関する主張は未検証です。アカウント不要の小さなアシスタントを試してみたく、これらのリスクを受け入れられる方に向いています。オープンソースで継続的にメンテナンスされているクライアントを求める方は、[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)や[Private Mind](/ja/power-local-llm/private-mind-review)と比較してみてください。',
       },
       sources: {
         id: 'sources',
@@ -1752,9 +1752,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'O On Device LLM é um app de chat gratuito para Android que, segundo a ficha dele no Google Play e a política de privacidade, roda modelos de linguagem de pesos abertos no celular, sem conta. O Google Play o intitula “Local LLM”; ele é um app diferente dos apps para iPhone e Mac On Device AI e AI on Device. Esta análise reflete a ficha da loja, o site do desenvolvedor e a política de privacidade, consultados em 22 de dezembro de 2026.',
     metaDescription:
-      'Análise do On Device LLM: app Android grátis e de código fechado que diz rodar modelos abertos offline, com importação de GGUF e API local opcional.',
+      'Análise do On Device LLM: app Android grátis, sem código público encontrado, que diz rodar modelos abertos offline, com importação de GGUF e API local.',
     twitterDescription:
-      'Análise do On Device LLM: um app Android gratuito e novo que diz rodar a IA offline. O que a ficha do Google Play e a política de privacidade afirmam, como divergem sobre analytics e o que não foi verificado.',
+      'Análise do On Device LLM: um app Android gratuito que diz rodar a IA offline. O que a ficha do Google Play e a política de privacidade afirmam, como divergem sobre analytics e o que não foi verificado.',
     audience:
       'Usuários de Android que querem um app de chat offline gratuito, com escolha própria de modelos, e que precisam saber o que as fontes confirmam, o que não confirmam e quão novo é o projeto.',
     readTime: '6 min de leitura',
@@ -1775,7 +1775,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['SmolLM2 360M', 'Qwen2.5 0.5B', 'TinyLlama 1.1B', 'Llama 3.2 1B', 'Qwen2.5 1.5B', 'Gemma 2 2B', 'Llama 3.2 3B'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**Aviso: sem atualização desde 11 de setembro de 2026, pode estar sem manutenção — teste antes de depender dele.** **O On Device LLM é um app Android gratuito e fechado que diz rodar modelos abertos como o Llama 3.2 no celular, sem conta.**',
+      '**Aviso: sem atualização desde 11 de setembro de 2026, pode estar sem manutenção — teste antes de depender dele.** **O On Device LLM é um app Android gratuito, sem código público encontrado, que diz rodar modelos abertos como o Llama 3.2 no celular, sem conta.**',
     quickAnswerTop: {
       pt: {
         question: 'O On Device LLM roda mesmo offline?',
@@ -1814,7 +1814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'O On Device LLM é um app Android de código fechado que, segundo o desenvolvedor, roda modelos de linguagem de pesos abertos no celular, sem conta, sem anúncios e sem servidor.',
+            text: 'O On Device LLM é um app Android sem código público encontrado que, segundo o desenvolvedor, roda modelos de linguagem de pesos abertos no celular, sem conta e sem anúncios, e sem servidor para o próprio chat.',
           },
           {
             type: 'plain-terms',
@@ -1822,7 +1822,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Desenvolvedor: uma pessoa física na Índia, listada no Google Play como Raushan kumar Pandey; a página da loja também mostra a assinatura “Feather AI”.',
+          'Desenvolvedor: Raushan kumar Pandey, Índia, conforme listado no Google Play; a página da loja também mostra a assinatura “Feather AI”.',
           'Idade e alcance: a primeira versão é a 1.0, atualizada pela última vez em 11 de setembro de 2026, e o Google Play agora mostra mais de 1.000 downloads, então ainda há pouco histórico.',
           'Plataforma: Android 7.0 ou posterior em dispositivos de 64 bits, somente pelo Google Play; não encontramos versão para iPhone, desktop ou web.',
           'Manutenção: a última atualização tem 102 dias em 22 de dezembro de 2026, acima do limite de três meses, por isso vale um aviso de falta de manutenção.',
@@ -1922,14 +1922,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Privacidade e uso da rede',
         content: [
           '**Segundo a política de privacidade, as mensagens e as respostas ficam em um banco de dados privado no dispositivo, e nenhum prompt é enviado a um servidor.** Não há conta, e a ficha diz que não há anúncios. A seção Segurança dos dados do Google Play diz “Nenhum dado coletado” e “Nenhum dado compartilhado com terceiros”.',
-          'A política é mais detalhada que esse cartão. Ela diz que o app usa o Google Firebase Analytics para registrar eventos anônimos: nomes de eventos, o nome do modelo, o tamanho da mensagem em caracteres (não o texto), durações, um ID anônimo da instância do app e informações padrão do dispositivo. Ela também lista os downloads de modelos a partir do host que você selecionar (por padrão, huggingface.co) e uma requisição somente de leitura ao Google Cloud Firestore na inicialização, para o catálogo de modelos e a verificação de atualizações. As duas declarações divergem sobre analytics, então a política é a fonte mais completa.',
+          'A política é mais detalhada que esse cartão. Ela diz que o app usa o Google Firebase Analytics para registrar eventos anônimos: nomes de eventos, o nome do modelo, o tamanho da mensagem em caracteres (não o texto), durações, um ID anônimo da instância do app e informações padrão do dispositivo. Ela também lista os downloads de modelos a partir do host que você selecionar (por padrão, huggingface.co) e uma requisição somente de leitura ao Google Cloud Firestore na inicialização, para o catálogo de modelos e a verificação de atualizações. A própria descrição do Play diz “Anonymous usage analytics only, never message content” (apenas analytics de uso anônimos, nunca o conteúdo das mensagens); portanto, sobre analytics, só o cartão Segurança dos dados diverge da política, que é a fonte mais completa.',
           'A API local opcional não tem autenticação: a política diz que qualquer dispositivo da sua rede que consiga alcançar o celular pode enviar prompts e ler as respostas, e recomenda ativá-la apenas em redes confiáveis.',
           'Os [termos de serviço](https://on-device-llm-ff80d.web.app/terms.html), atualizados pela última vez em 24 de agosto de 2026, acrescentam que o app é fornecido «no estado em que se encontra» e pode mudar ou ser descontinuado a qualquer momento, e que cada modelo baixado tem a licença do seu editor. Eles afirmam que o desenvolvedor não pode monitorar nem filtrar o que é gerado no seu dispositivo e pedem que você não exponha a API local em uma rede em que não confia. Aplica-se a lei da Índia.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'O app é de código fechado, então nenhuma dessas afirmações pode ser conferida no código, e a PromptQuorum não auditou o tráfego de rede. Quem lida com material confidencial deve verificar o comportamento no próprio aparelho antes.',
+            text: 'Não foi encontrado código-fonte público, então nenhuma dessas afirmações pode ser conferida no código, e a PromptQuorum não auditou o tráfego de rede. Quem lida com material confidencial deve verificar o comportamento no próprio aparelho antes.',
           },
         ],
       },
@@ -2031,7 +2031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Em que o On Device LLM difere do PocketPal AI?',
-            a: 'Os dois executam modelos GGUF no celular. O On Device LLM é de código fechado, só para Android e anuncia uma API local compatível com OpenAI opcional; o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) tem licença MIT e está disponível para iOS e Android.',
+            a: 'Os dois executam modelos GGUF no celular. Não foi encontrado repositório de código público do On Device LLM, que é só para Android e anuncia uma API local compatível com OpenAI opcional; o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) tem licença MIT e está disponível para iOS e Android.',
           },
           {
             q: 'O On Device LLM responde em alemão, japonês ou coreano?',
@@ -2051,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'O On Device LLM é um app de chat gratuito para Android com uma proposta offline clara, importação de links GGUF e uma API local, mas não recebe atualização desde 11 de setembro de 2026, é de código fechado e mostra mais de 1.000 downloads, e suas afirmações sobre funcionamento offline e privacidade não foram testadas. Serve para quem quer experimentar um assistente pequeno e sem conta e aceita esses riscos; quem quer um cliente de código aberto e mantido ativamente deve comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Private Mind](/pt/power-local-llm/private-mind-review).',
+          'O On Device LLM é um app de chat gratuito para Android com uma proposta offline clara, importação de links GGUF e uma API local, mas não recebe atualização desde 11 de setembro de 2026, não tem repositório de código público encontrado, mostra mais de 1.000 downloads, e suas afirmações sobre funcionamento offline e privacidade não foram testadas. Serve para quem quer experimentar um assistente pequeno e sem conta e aceita esses riscos; quem quer um cliente de código aberto e mantido ativamente deve comparar o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) ou o [Private Mind](/pt/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
@@ -2091,9 +2091,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'On Device LLM تطبيق دردشة مجاني لنظام Android يشغّل، بحسب صفحته على Google Play وسياسة الخصوصية، نماذج لغوية مفتوحة الأوزان على الهاتف دون حساب. تعنونه Google Play بـ «Local LLM»، وهو تطبيق مختلف عن تطبيقَي iPhone وMac المسميين On Device AI وAI on Device. تعكس هذه المراجعة صفحة المتجر وموقع المطوّر وسياسة الخصوصية، كما جرى التحقق منها في 22 ديسمبر 2026.',
     metaDescription:
-      'مراجعة On Device LLM: تطبيق دردشة مجاني ومغلق المصدر على Android يقول إنه يشغّل نماذج مفتوحة الأوزان دون اتصال، مع استيراد GGUF وAPI محلي اختياري.',
+      'مراجعة On Device LLM: تطبيق دردشة مجاني على Android لم يُعثر له على شيفرة عامة، يقول إنه يشغّل نماذج مفتوحة دون اتصال، مع استيراد GGUF وAPI محلي.',
     twitterDescription:
-      'مراجعة On Device LLM: تطبيق Android مجاني وجديد يقول إن ذكاءه الاصطناعي يعمل دون اتصال. ما تدّعيه صفحة Google Play وسياسة الخصوصية، وكيف تختلفان في التحليلات، وما لم يُتحقق منه.',
+      'مراجعة On Device LLM: تطبيق Android مجاني يقول إن ذكاءه الاصطناعي يعمل دون اتصال. ما تدّعيه صفحة Google Play وسياسة الخصوصية، وكيف تختلفان في التحليلات، وما لم يُتحقق منه.',
     audience:
       'مستخدمو Android الذين يريدون تطبيق دردشة مجانياً يعمل دون اتصال مع اختيار نماذجهم بأنفسهم، ويحتاجون إلى معرفة ما تؤكده المصادر وما لا تؤكده، ومدى حداثة المشروع.',
     readTime: '6 دقائق للقراءة',
@@ -2114,7 +2114,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['SmolLM2 360M', 'Qwen2.5 0.5B', 'TinyLlama 1.1B', 'Llama 3.2 1B', 'Qwen2.5 1.5B', 'Gemma 2 2B', 'Llama 3.2 3B'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**تحذير: لا تحديث منذ 11 سبتمبر 2026 (الإصدار 1.0)، وقد يكون غير مدعوم — جرّبه على جهازك قبل الاعتماد عليه.** **On Device LLM تطبيق مجاني مغلق المصدر لنظام Android يقول إنه يشغّل نماذج مفتوحة الأوزان مثل Llama 3.2 على الهاتف دون حساب.**',
+      '**تحذير: لا تحديث منذ 11 سبتمبر 2026 (الإصدار 1.0)، وقد يكون غير مدعوم — جرّبه على جهازك قبل الاعتماد عليه.** **On Device LLM تطبيق مجاني لنظام Android لم يُعثر له على شيفرة عامة، يقول إنه يشغّل نماذج مفتوحة الأوزان مثل Llama 3.2 على الهاتف دون حساب.**',
     quickAnswerTop: {
       ar: {
         question: 'هل يعمل On Device LLM فعلاً دون اتصال؟',
@@ -2153,7 +2153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On Device LLM تطبيق مغلق المصدر لنظام Android يشغّل، بحسب مطوّره، نماذج لغوية مفتوحة الأوزان على الهاتف دون حساب ودون إعلانات ودون خادم.',
+            text: 'On Device LLM تطبيق لنظام Android لم يُعثر له على شيفرة عامة، يشغّل، بحسب مطوّره، نماذج لغوية مفتوحة الأوزان على الهاتف دون حساب ودون إعلانات، ودون خادم للدردشة نفسها.',
           },
           {
             type: 'plain-terms',
@@ -2161,7 +2161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'المطوّر: فرد في الهند، مدرج على Google Play باسم Raushan kumar Pandey؛ وتعرض صفحة المتجر أيضاً العبارة «Feather AI».',
+          'المطوّر: Raushan kumar Pandey في الهند، كما هو مدرج على Google Play؛ وتعرض صفحة المتجر أيضاً العبارة «Feather AI».',
           'العمر والانتشار: الإصدار الأول هو 1.0 وآخر تحديث له في 11 سبتمبر 2026، ويعرض Google Play الآن أكثر من 1000 عملية تنزيل، لذا لا يزال سجله قصيراً.',
           'المنصة: Android 7.0 أو أحدث على أجهزة 64 بت عبر Google Play فقط؛ ولم نعثر على نسخة لـ iPhone أو سطح المكتب أو الويب.',
           'الصيانة: مضى على آخر تحديث 102 يوماً حتى 22 ديسمبر 2026، أي أكثر من حد الأشهر الثلاثة، لذلك ينطبق تحذير انقطاع الصيانة.',
@@ -2261,14 +2261,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الخصوصية واستخدام الشبكة',
         content: [
           '**بحسب سياسة الخصوصية، تبقى الرسائل والردود في قاعدة بيانات خاصة على الجهاز، ولا يُرسل أي موجّه إلى خادم.** لا يوجد حساب، وتقول الصفحة إنه لا توجد إعلانات. ويذكر قسم Data safety في Google Play عبارتَي «No data collected» و«No data shared with third parties».',
-          'السياسة أكثر تفصيلاً من هذه البطاقة. فهي تقول إن التطبيق يستخدم Google Firebase Analytics لتسجيل أحداث مجهولة: أسماء الأحداث واسم النموذج وطول الرسالة بالأحرف (لا نصها) والمدد ومعرّف مجهول لنسخة التطبيق ومعلومات الجهاز القياسية. وتذكر أيضاً تنزيل النماذج من المضيف الذي تختاره (huggingface.co افتراضياً) وطلب قراءة فقط إلى Google Cloud Firestore عند بدء التشغيل لكتالوج النماذج والتحقق من التحديثات. ويختلف القولان في شأن التحليلات، لذا تُعدّ السياسة المصدر الأشمل.',
+          'السياسة أكثر تفصيلاً من هذه البطاقة. فهي تقول إن التطبيق يستخدم Google Firebase Analytics لتسجيل أحداث مجهولة: أسماء الأحداث واسم النموذج وطول الرسالة بالأحرف (لا نصها) والمدد ومعرّف مجهول لنسخة التطبيق ومعلومات الجهاز القياسية. وتذكر أيضاً تنزيل النماذج من المضيف الذي تختاره (huggingface.co افتراضياً) وطلب قراءة فقط إلى Google Cloud Firestore عند بدء التشغيل لكتالوج النماذج والتحقق من التحديثات. ويذكر وصف Google Play نفسه عبارة «Anonymous usage analytics only, never message content» (تحليلات استخدام مجهولة فقط، وليس محتوى الرسائل)؛ لذا فالبطاقة وحدها هي ما يختلف عن السياسة في شأن التحليلات، وتبقى السياسة المصدر الأشمل.',
           'لا تتطلب واجهة API المحلية الاختيارية أي مصادقة: تقول السياسة إن أي جهاز على شبكتك يستطيع الوصول إلى الهاتف يمكنه إرسال موجّهات وقراءة الردود، وتنصح بتفعيلها فقط على شبكات تثق بها.',
           'تضيف [شروط الخدمة](https://on-device-llm-ff80d.web.app/terms.html)، التي جرى تحديثها آخر مرة في 24 أغسطس 2026، أن التطبيق يُقدَّم «كما هو» وقد يتغير أو يتوقف في أي وقت، وأن لكل نموذج يُنزَّل ترخيص ناشره الخاص. وتذكر أن المطوّر لا يستطيع مراقبة ما يُولَّد على جهازك ولا ترشيحه، وتطلب ألا تعرّض الواجهة المحلية (API) على شبكة لا تثق بها. وتخضع الشروط لقوانين الهند.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'التطبيق مغلق المصدر، لذا لا يمكن التحقق من أي من هذه الادعاءات في الكود، ولم تدقق PromptQuorum حركة الشبكة. وينبغي لمن يتعامل مع مواد سرية أن يتحقق من السلوك على جهازه أولاً.',
+            text: 'لم يُعثر على شيفرة مصدرية عامة للتطبيق، لذا لا يمكن التحقق من أي من هذه الادعاءات في الكود، ولم تدقق PromptQuorum حركة الشبكة. وينبغي لمن يتعامل مع مواد سرية أن يتحقق من السلوك على جهازه أولاً.',
           },
         ],
       },
@@ -2370,7 +2370,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'بماذا يختلف On Device LLM عن PocketPal AI؟',
-            a: 'كلاهما يشغّل نماذج GGUF على الهاتف. أما On Device LLM فمغلق المصدر ولنظام Android فقط ويذكر واجهة API محلية اختيارية متوافقة مع OpenAI؛ بينما [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) بترخيص MIT ومتاح لنظامي iOS وAndroid.',
+            a: 'كلاهما يشغّل نماذج GGUF على الهاتف. أما On Device LLM فلم يُعثر له على مستودع شيفرة عام وهو لنظام Android فقط ويذكر واجهة API محلية اختيارية متوافقة مع OpenAI؛ بينما [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) بترخيص MIT ومتاح لنظامي iOS وAndroid.',
           },
           {
             q: 'هل يجيب On Device LLM بالألمانية أو اليابانية أو الكورية؟',
@@ -2390,7 +2390,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الخلاصة',
         content:
-          'On Device LLM تطبيق دردشة مجاني لنظام Android بطرح واضح للعمل دون اتصال واستيراد روابط GGUF وواجهة API محلية، لكنه لم يتلقَّ أي تحديث منذ 11 سبتمبر 2026، وهو مغلق المصدر ويعرض أكثر من 1000 عملية تنزيل، ولم تُختبر ادعاءاته بشأن العمل دون اتصال والخصوصية. يناسب من يريد تجربة مساعد صغير بلا حساب ويقبل هذه المخاطر؛ ومن يريد عميلاً مفتوح المصدر وصيانته نشطة فعليه مقارنته بـ [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review).',
+          'On Device LLM تطبيق دردشة مجاني لنظام Android بطرح واضح للعمل دون اتصال واستيراد روابط GGUF وواجهة API محلية، لكنه لم يتلقَّ أي تحديث منذ 11 سبتمبر 2026، ولم يُعثر له على مستودع شيفرة عام، ويعرض أكثر من 1000 عملية تنزيل، ولم تُختبر ادعاءاته بشأن العمل دون اتصال والخصوصية. يناسب من يريد تجربة مساعد صغير بلا حساب ويقبل هذه المخاطر؛ ومن يريد عميلاً مفتوح المصدر وصيانته نشطة فعليه مقارنته بـ [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) أو [Private Mind](/ar/power-local-llm/private-mind-review).',
       },
       sources: {
         id: 'sources',
@@ -2430,9 +2430,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'On Device LLM 是一款适用于 Android 的免费聊天应用。根据其 Google Play 页面和隐私政策，它在手机上运行开放权重语言模型，无需账号。Google Play 上的标题是“Local LLM”；它与 iPhone 和 Mac 应用 On Device AI 及 AI on Device 是不同的应用。本评测反映其应用商店页面以及开发者网站和隐私政策在 2026 年 12 月 22 日的情况。',
     metaDescription:
-      'On Device LLM 评测：免费闭源的 Android 聊天应用，称其开放权重模型离线运行，支持导入 GGUF 和可选的本地 API。内容基于商店页面和隐私政策，未经实测。',
+      'On Device LLM 评测：免费 Android 聊天应用，未找到公开源代码，称可离线运行开放权重模型，支持导入 GGUF 和本地 API。内容基于商店页面和隐私政策，未经实测。',
     twitterDescription:
-      'On Device LLM 评测：一款称其 AI 离线运行的新免费 Android 应用。Google Play 页面和隐私政策的说法、两者在数据分析上的差异，以及未经核实的部分。',
+      'On Device LLM 评测：一款称其 AI 离线运行的免费 Android 应用。Google Play 页面和隐私政策的说法、两者在数据分析上的差异，以及未经核实的部分。',
     audience:
       '希望使用可自选模型的免费离线聊天应用的 Android 用户，并且需要了解哪些内容已被来源确认、哪些没有，以及该项目有多新。',
     readTime: '阅读约6分钟',
@@ -2453,7 +2453,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['SmolLM2 360M', 'Qwen2.5 0.5B', 'TinyLlama 1.1B', 'Llama 3.2 1B', 'Qwen2.5 1.5B', 'Gemma 2 2B', 'Llama 3.2 3B'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**警告：On Device LLM 自 2026 年 9 月 11 日（版本 1.0）以来未再更新，可能已无人维护——使用前请先确认它能在你的设备上正常运行。** **On Device LLM 是一款免费、闭源的 Android 应用，称其在手机上运行 Llama 3.2 等开放权重模型，无需账号。**',
+      '**警告：On Device LLM 自 2026 年 9 月 11 日（版本 1.0）以来未再更新，可能已无人维护——使用前请先确认它能在你的设备上正常运行。** **On Device LLM 是一款免费的 Android 应用（未找到公开源代码），称其在手机上运行 Llama 3.2 等开放权重模型，无需账号。**',
     quickAnswerTop: {
       zh: {
         question: 'On Device LLM 真的能离线运行吗？',
@@ -2492,7 +2492,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On Device LLM 是一款闭源的 Android 应用，据其开发者称，它在手机上运行开放权重语言模型，无需账号、没有广告、也没有服务器。',
+            text: 'On Device LLM 是一款未找到公开源代码的 Android 应用，据其开发者称，它在手机上运行开放权重语言模型，无需账号、没有广告，聊天本身也不使用服务器。',
           },
           {
             type: 'plain-terms',
@@ -2500,7 +2500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '开发者：印度的一名个人开发者，在 Google Play 上列为 Raushan kumar Pandey；应用商店页面还显示署名“Feather AI”。',
+          '开发者：印度的 Raushan kumar Pandey（以 Google Play 所列为准）；应用商店页面还显示署名“Feather AI”。',
           '发布时间与覆盖面：首个版本为 1.0，最后更新于 2026 年 9 月 11 日，Google Play 目前显示下载量 1K+，因此尚无足够的使用记录可供参考。',
           '平台：仅通过 Google Play 提供，需要 64 位设备上的 Android 7.0 或更高版本；未发现 iPhone、桌面或网页版本。',
           '维护情况：截至 2026 年 12 月 22 日，最后一次更新已过去 102 天，超过 3 个月的界限，因此适用停止维护警告。',
@@ -2600,14 +2600,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '隐私与网络使用',
         content: [
           '**根据隐私政策，消息和回复保存在设备上的私有数据库中，任何提示都不会发送到服务器。** 无需账号，页面称没有广告。Google Play 的数据安全（Data safety）部分写明“未收集数据”和“未与第三方共享数据”。',
-          '政策比该说明卡更详细。它称应用使用 Google Firebase Analytics 记录匿名事件：事件名称、模型名称、消息长度（以字符数计，而非文本本身）、时长、匿名的应用实例 ID 和标准设备信息。政策还列出了从你所选主机（默认为 huggingface.co）下载模型，以及启动时一次只读的 Google Cloud Firestore 请求，用于获取模型目录和检查更新。两处说法在数据分析上存在差异，因此政策是更完整的来源。',
+          '政策比该说明卡更详细。它称应用使用 Google Firebase Analytics 记录匿名事件：事件名称、模型名称、消息长度（以字符数计，而非文本本身）、时长、匿名的应用实例 ID 和标准设备信息。政策还列出了从你所选主机（默认为 huggingface.co）下载模型，以及启动时一次只读的 Google Cloud Firestore 请求，用于获取模型目录和检查更新。Google Play 的描述本身写有“Anonymous usage analytics only, never message content”（仅匿名使用分析，绝不包含消息内容），因此在数据分析上只有数据安全卡片与政策不一致，政策是更完整的来源。',
           '可选的本地 API 没有身份验证：政策称，网络中任何能访问该手机的设备都可以发送提示并读取回复，并建议只在你信任的网络上启用它。',
           '[服务条款](https://on-device-llm-ff80d.web.app/terms.html)（最后更新于 2026 年 8 月 24 日）补充说明：应用按“现状”提供，可能随时变更或停止提供，每个下载的模型适用其发布者自己的许可证。条款称开发者无法监控或过滤在你的设备上生成的内容，并要求你不要把本地 API 暴露在不信任的网络上。条款适用印度法律。',
         ],
         callouts: [
           {
             type: 'note',
-            text: '该应用为闭源，因此这些说法均无法通过代码核查，PromptQuorum 也未审计其网络流量。处理机密材料的人应先在自己的设备上核实其行为。',
+            text: '未找到该应用的公开源代码，因此这些说法均无法通过代码核查，PromptQuorum 也未审计其网络流量。处理机密材料的人应先在自己的设备上核实其行为。',
           },
         ],
       },
@@ -2709,7 +2709,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'On Device LLM 与 PocketPal AI 有何不同？',
-            a: '两者都在手机上运行 GGUF 模型。On Device LLM 闭源、仅支持 Android，并提供可选的兼容 OpenAI 的本地 API；[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 采用 MIT 许可证，支持 iOS 和 Android。',
+            a: '两者都在手机上运行 GGUF 模型。On Device LLM 未找到公开源代码仓库、仅支持 Android，并提供可选的兼容 OpenAI 的本地 API；[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 采用 MIT 许可证，支持 iOS 和 Android。',
           },
           {
             q: 'On Device LLM 能用中文、德语、日语或韩语回答吗？',
@@ -2729,7 +2729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          'On Device LLM 是一款免费的 Android 聊天应用，主打离线，支持导入 GGUF 链接并提供本地 API，但自 2026 年 9 月 11 日以来未再更新，闭源，下载量显示为 1K+，其离线和隐私说法均未经测试。它适合想试用无需账号的小型助手并接受这些风险的读者；想要开源且持续维护的客户端，可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。',
+          'On Device LLM 是一款免费的 Android 聊天应用，主打离线，支持导入 GGUF 链接并提供本地 API，但自 2026 年 9 月 11 日以来未再更新，未找到公开源代码仓库，下载量显示为 1K+，其离线和隐私说法均未经测试。它适合想试用无需账号的小型助手并接受这些风险的读者；想要开源且持续维护的客户端，可对比 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或 [Private Mind](/zh/power-local-llm/private-mind-review)。',
       },
       sources: {
         id: 'sources',
@@ -2769,9 +2769,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'On Device LLM은 Google Play 게재 정보와 개인정보 처리방침에 따르면 계정 없이 오픈 웨이트 언어 모델을 휴대폰에서 실행하는 Android용 무료 채팅 앱입니다. Google Play에서는 "Local LLM"이라는 제목으로 등록되어 있으며, iPhone·Mac 앱인 On Device AI, AI on Device와는 다른 앱입니다. 이 리뷰는 2026년 12월 22일에 확인한 스토어 게재 정보와 개발자 웹사이트 및 개인정보 처리방침을 반영합니다.',
     metaDescription:
-      'On Device LLM 리뷰: 오픈 웨이트 모델을 오프라인으로 실행한다는 무료 비공개 소스 Android 채팅 앱. GGUF 가져오기와 선택형 로컬 API를 다룹니다.',
+      'On Device LLM 리뷰: 오프라인 실행을 내세우는 무료 Android 채팅 앱으로 공개 소스는 확인되지 않았습니다. GGUF 가져오기와 로컬 API를 다룹니다.',
     twitterDescription:
-      'On Device LLM 리뷰: AI가 오프라인으로 실행된다는 새로운 무료 Android 앱. Google Play 게재 정보와 개인정보 처리방침의 주장, 분석 항목에서 둘의 차이, 확인되지 않은 사항을 다룹니다.',
+      'On Device LLM 리뷰: AI가 오프라인으로 실행된다는 무료 Android 앱. Google Play 게재 정보와 개인정보 처리방침의 주장, 분석 항목에서 둘의 차이, 확인되지 않은 사항을 다룹니다.',
     audience:
       '원하는 모델을 직접 고를 수 있는 무료 오프라인 채팅 앱을 찾는 Android 이용자로, 출처가 무엇을 확인해 주고 무엇을 확인해 주지 않는지, 프로젝트가 얼마나 새로운지 알아야 하는 분들.',
     readTime: '6분 읽기',
@@ -2792,7 +2792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['SmolLM2 360M', 'Qwen2.5 0.5B', 'TinyLlama 1.1B', 'Llama 3.2 1B', 'Qwen2.5 1.5B', 'Gemma 2 2B', 'Llama 3.2 3B'],
     current_hardware_mentioned: ['Android'],
     leadAnswerBlock:
-      '**경고: On Device LLM은 2026년 9월 11일(버전 1.0) 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 사용 전에 기기에서 정상 작동하는지 확인하십시오.** **On Device LLM은 Llama 3.2 같은 오픈 웨이트 모델을 계정 없이 휴대폰에서 실행한다고 밝히는 무료 비공개 소스 Android 앱입니다.**',
+      '**경고: On Device LLM은 2026년 9월 11일(버전 1.0) 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 사용 전에 기기에서 정상 작동하는지 확인하십시오.** **On Device LLM은 Llama 3.2 같은 오픈 웨이트 모델을 계정 없이 휴대폰에서 실행한다고 밝히는, 공개 소스가 확인되지 않는 무료 Android 앱입니다.**',
     quickAnswerTop: {
       ko: {
         question: 'On Device LLM은 정말 오프라인으로 실행됩니까?',
@@ -2831,7 +2831,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         snippetBlocks: [
           {
             type: 'one-sentence',
-            text: 'On Device LLM은 개발자에 따르면 계정, 광고, 서버 없이 오픈 웨이트 언어 모델을 휴대폰에서 실행하는 비공개 소스 Android 앱입니다.',
+            text: 'On Device LLM은 공개 소스가 확인되지 않는 Android 앱으로, 개발자에 따르면 계정과 광고 없이 오픈 웨이트 언어 모델을 휴대폰에서 실행하며 채팅 자체에는 서버를 쓰지 않습니다.',
           },
           {
             type: 'plain-terms',
@@ -2839,7 +2839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '개발자: 인도의 개인 개발자로, Google Play에는 Raushan kumar Pandey로 등록되어 있으며 스토어 페이지에는 "Feather AI"라는 표기도 보입니다.',
+          '개발자: 인도의 Raushan kumar Pandey(Google Play 표기 기준)이며, 스토어 페이지에는 "Feather AI"라는 표기도 보입니다.',
           '연식과 도달 범위: 첫 릴리스는 버전 1.0이며 2026년 9월 11일에 마지막으로 업데이트되었고, Google Play에는 이제 다운로드 1K+가 표시되어 있으나 아직 검증된 이력이 부족합니다.',
           '플랫폼: Google Play를 통한 64비트 기기의 Android 7.0 이상만 지원하며, iPhone, 데스크톱, 웹 빌드는 찾지 못했습니다.',
           '유지보수: 마지막 업데이트는 2026년 12월 22일 기준 102일 전으로 3개월 기준을 넘었으므로 유지보수 중단 경고가 적용됩니다.',
@@ -2939,7 +2939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '개인정보와 네트워크 사용',
         content: [
           '**개인정보 처리방침에 따르면 메시지와 답변은 기기의 비공개 데이터베이스에 머물며, 어떤 프롬프트도 서버로 전송되지 않습니다.** 계정이 없고 게재 정보에는 광고가 없다고 되어 있습니다. Google Play 데이터 보안 항목에는 "수집된 데이터 없음"과 "제3자와 공유되는 데이터 없음"이라고 표시되어 있습니다.',
-          '처리방침은 이 카드보다 더 자세합니다. 앱은 Google Firebase Analytics를 사용해 익명 이벤트를 기록한다고 합니다. 이벤트 이름, 모델 이름, 메시지 길이(텍스트가 아닌 글자 수), 소요 시간, 익명 앱 인스턴스 ID, 표준 기기 정보입니다. 또한 선택한 호스트(기본값 huggingface.co)에서의 모델 다운로드와, 시작 시 모델 카탈로그와 업데이트 확인을 위한 Google Cloud Firestore 읽기 전용 요청도 명시합니다. 두 설명은 분석 항목에서 서로 다르므로 처리방침이 더 상세한 출처입니다.',
+          '처리방침은 이 카드보다 더 자세합니다. 앱은 Google Firebase Analytics를 사용해 익명 이벤트를 기록한다고 합니다. 이벤트 이름, 모델 이름, 메시지 길이(텍스트가 아닌 글자 수), 소요 시간, 익명 앱 인스턴스 ID, 표준 기기 정보입니다. 또한 선택한 호스트(기본값 huggingface.co)에서의 모델 다운로드와, 시작 시 모델 카탈로그와 업데이트 확인을 위한 Google Cloud Firestore 읽기 전용 요청도 명시합니다. Google Play 설명 자체에도 "Anonymous usage analytics only, never message content"(익명 사용 분석만, 메시지 내용은 제외)라고 되어 있으므로, 분석 항목에서 처리방침과 다른 것은 데이터 보안 카드뿐이며 처리방침이 더 상세한 출처입니다.',
           '선택형 로컬 API에는 인증이 없습니다. 처리방침에 따르면 휴대폰에 접근할 수 있는 네트워크상의 누구나 프롬프트를 보내고 답변을 읽을 수 있으며, 신뢰할 수 있는 네트워크에서만 사용하도록 권고합니다.',
           '[이용약관](https://on-device-llm-ff80d.web.app/terms.html)(2026년 8월 24일 마지막 업데이트)은 앱이 "있는 그대로" 제공되며 언제든 변경되거나 중단될 수 있고, 내려받은 각 모델에는 게시자의 라이선스가 적용된다고 덧붙입니다. 개발자는 기기에서 생성된 출력을 모니터링하거나 필터링할 수 없다고 하며, 신뢰할 수 없는 네트워크에는 로컬 API를 노출하지 말 것을 요청합니다. 준거법은 인도 법입니다.',
         ],
@@ -3048,7 +3048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'On Device LLM과 PocketPal AI는 무엇이 다른가요?',
-            a: '둘 다 휴대폰에서 GGUF 모델을 실행합니다. On Device LLM은 비공개 소스에 Android 전용이며 선택형 OpenAI 호환 로컬 API를 제공한다고 되어 있고, [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 MIT 라이선스이며 iOS와 Android를 지원합니다.',
+            a: '둘 다 휴대폰에서 GGUF 모델을 실행합니다. On Device LLM은 공개 소스 저장소가 확인되지 않고 Android 전용이며 선택형 OpenAI 호환 로컬 API를 제공한다고 되어 있고, [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 MIT 라이선스이며 iOS와 Android를 지원합니다.',
           },
           {
             q: 'On Device LLM은 한국어, 일본어, 독일어로 답하나요?',
@@ -3068,7 +3068,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          'On Device LLM은 오프라인이라는 분명한 장점, GGUF 링크 가져오기, 로컬 API를 갖춘 무료 Android 채팅 앱이지만, 2026년 9월 11일 이후 업데이트가 없고 소스 코드가 공개되어 있지 않으며 다운로드는 1K+에 그치고, 오프라인 및 개인정보 주장은 테스트되지 않았습니다. 계정 없는 작은 어시스턴트를 써 보고 이런 위험을 감수할 수 있는 분께 맞으며, 오픈 소스이면서 활발히 유지보수되는 클라이언트를 원하는 분은 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나 [Private Mind](/ko/power-local-llm/private-mind-review)를 비교해 보시기 바랍니다.',
+          'On Device LLM은 오프라인이라는 분명한 장점, GGUF 링크 가져오기, 로컬 API를 갖춘 무료 Android 채팅 앱이지만, 2026년 9월 11일 이후 업데이트가 없고 공개 소스 저장소가 확인되지 않고 다운로드는 1K+로 표시되며, 오프라인 및 개인정보 주장은 테스트되지 않았습니다. 계정 없는 작은 어시스턴트를 써 보고 이런 위험을 감수할 수 있는 분께 맞으며, 오픈 소스이면서 활발히 유지보수되는 클라이언트를 원하는 분은 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)나 [Private Mind](/ko/power-local-llm/private-mind-review)를 비교해 보시기 바랍니다.',
       },
       sources: {
         id: 'sources',

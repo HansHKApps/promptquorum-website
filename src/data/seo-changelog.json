@@ -125454,8 +125454,8 @@
     "fields": [
       {
         "field": "metaDescription",
-        "old": "previous EN meta",
-        "new": "On Device LLM review: free, closed-source Android app (com.ondevicellm) ... Licences, languages, offline check."
+        "old": "On Device LLM review: free, closed-source Android chat app that says it runs open-weight models offline, with GGUF import and an optional local API.",
+        "new": "On Device LLM review: free Android app (com.ondevicellm), no public source code found, says it runs models offline. Licences, languages, how to check it."
       }
     ],
     "queries": [
