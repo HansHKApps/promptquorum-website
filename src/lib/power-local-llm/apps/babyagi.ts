@@ -14,7 +14,7 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'],
   worksWith: null,
   engine: 'library',
-  license: 'MIT',
+  license: 'MIT', // per README; the main repo has no LICENSE file (read 2026-12-22)
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/yoheinakajima/babyagi README: no RAM/GPU requirements stated — a Python script that calls an LLM API, hardware floor depends entirely on the backend the user configures; verified 2026-09-13
   stars: 22367,
@@ -30,7 +30,7 @@ export const app: ToolRecord = {
     zh: '轻量级自主智能体',
     es: 'Agente autónomo ligero',
     pt: 'Agente autônomo leve',
-    ar: 'عميل مستقل خفيف الوزن',
+    ar: 'وكيل مستقل خفيف الوزن',
     ko: '경량 자율 에이전트',
   },
   reviewSlug: 'babyagi-review-autonomous-agent', // dedicated PromptQuorum review — pinned to #1 in the article index
