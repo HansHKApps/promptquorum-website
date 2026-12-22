@@ -259,6 +259,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'lekh-ai': 'lekh-ai',
   'local-by-base-compute': 'local-by-base-compute',
   'docmost': 'docmost',
+  'vegaflow': 'vegaflow',
   'localdive': 'localdive',
   'dux': 'dux',
   'openflowkit': 'openflowkit',
