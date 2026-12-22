@@ -1346,6 +1346,7 @@ const HUB_THEMES: Array<{
       'orcah-studio-review',
       'affine-review',
       'grist-review',
+      'kangaroo-review',
       'codepilot-review',
       'row-bot-review',
       'chat2db-review',

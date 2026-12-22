@@ -199,6 +199,7 @@ import { app as app_airunner } from './apps/airunner'
 import { app as app_orcah_studio } from './apps/orcah-studio'
 import { app as app_affine } from './apps/affine'
 import { app as app_grist } from './apps/grist'
+import { app as app_kangaroo } from './apps/kangaroo'
 import { app as app_codepilot } from './apps/codepilot'
 import { app as app_row_bot } from './apps/row-bot'
 import { app as app_chat2db } from './apps/chat2db'
@@ -937,6 +938,7 @@ export const localAiApps: ToolRecord[] = [
   app_orcah_studio,
   app_affine,
   app_grist,
+  app_kangaroo,
   app_codepilot,
   app_row_bot,
   app_chat2db,

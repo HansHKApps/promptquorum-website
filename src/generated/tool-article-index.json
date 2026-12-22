@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 452,
+    "totalCount": 453,
     "capped": true
   },
   "llama.cpp": {
@@ -17950,9 +17950,17 @@
         "url": "/power-local-llm/smart-second-brain-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "OpenChatCut": {
@@ -18224,6 +18232,20 @@
         "slug": "grist-review",
         "title": "Grist Review: Open-Source Relational Spreadsheet",
         "url": "/power-local-llm/grist-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Kangaroo": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "kangaroo-review",
+        "title": "Kangaroo Review: AI-Assisted SQL Client for Eight Databases",
+        "url": "/power-local-llm/kangaroo-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
