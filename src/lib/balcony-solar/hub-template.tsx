@@ -61,7 +61,7 @@ const START_SLUGS = {
   kits: 'best-balcony-solar-kits-2026',
   rules: 'balkonkraftwerk-germany-rules',
   noCloud: 'home-assistant-balcony-solar-no-cloud',
-  payback: 'balcony-solar-payback-worth-it-2026',
+  payback: 'balcony-solar-payback-worth-it',
 } as const
 const COUNTRY_GUIDE_SLUG = 'is-balcony-solar-legal-country-guide'
 

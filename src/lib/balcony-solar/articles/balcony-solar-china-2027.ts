@@ -116,7 +116,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[Balcony Solar Payback: Is It Worth It?](/balcony-solar/balcony-solar-payback-worth-it-2026) — covers China\'s export-tax rebate changes affecting hardware pricing',
+          '[Balcony Solar Payback: Is It Worth It?](/balcony-solar/balcony-solar-payback-worth-it) — covers China\'s export-tax rebate changes affecting hardware pricing',
           '[EcoFlow vs. Anker vs. Zendure Balcony Solar](/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — Shenzhen-based export brand comparison',
           '[Is Balcony Solar Legal? A Country-by-Country Guide](/balcony-solar/is-balcony-solar-legal-country-guide) — global legal tracker',
         ],
@@ -228,7 +228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[Balkonkraftwerk-Amortisation: Lohnt es sich?](/de/balcony-solar/balcony-solar-payback-worth-it-2026) — behandelt Chinas Änderungen bei der Exportsteuerrückerstattung, die die Hardwarepreise beeinflussen',
+          '[Balkonkraftwerk-Amortisation: Lohnt es sich?](/de/balcony-solar/balcony-solar-payback-worth-it) — behandelt Chinas Änderungen bei der Exportsteuerrückerstattung, die die Hardwarepreise beeinflussen',
           '[EcoFlow vs. Anker vs. Zendure Balkonkraftwerke](/de/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — Vergleich der Exportmarken aus Shenzhen',
           '[Ist ein Balkonkraftwerk legal? Ein Länderleitfaden](/de/balcony-solar/is-balcony-solar-legal-country-guide) — globaler Rechts-Tracker',
         ],
@@ -340,7 +340,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Amortización de la energía solar de balcón: ¿vale la pena?](/es/balcony-solar/balcony-solar-payback-worth-it-2026) — cubre los cambios de China en el reembolso del impuesto a la exportación que afectan los precios del hardware',
+          '[Amortización de la energía solar de balcón: ¿vale la pena?](/es/balcony-solar/balcony-solar-payback-worth-it) — cubre los cambios de China en el reembolso del impuesto a la exportación que afectan los precios del hardware',
           '[EcoFlow vs. Anker vs. Zendure: energía solar de balcón](/es/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — comparación de marcas exportadoras con sede en Shenzhen',
           '[¿Es legal la energía solar de balcón? Guía país por país](/es/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador legal global',
         ],
@@ -452,7 +452,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Pour aller plus loin',
         items: [
-          "[Rentabilité du solaire de balcon : est-ce rentable ?](/fr/balcony-solar/balcony-solar-payback-worth-it-2026) — traite des changements chinois de remboursement de la taxe à l'exportation affectant les prix du matériel",
+          "[Rentabilité du solaire de balcon : est-ce rentable ?](/fr/balcony-solar/balcony-solar-payback-worth-it) — traite des changements chinois de remboursement de la taxe à l'exportation affectant les prix du matériel",
           "[EcoFlow vs Anker vs Zendure : solaire de balcon](/fr/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — comparatif des marques exportatrices basées à Shenzhen",
           "[Le solaire de balcon est-il légal ? Guide pays par pays](/fr/balcony-solar/is-balcony-solar-legal-country-guide) — suivi juridique mondial",
         ],
@@ -564,7 +564,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[عائد الاستثمار في الطاقة الشمسية للشرفات: هل يستحق العناء؟](/ar/balcony-solar/balcony-solar-payback-worth-it-2026) — يتناول تغييرات استرداد ضريبة التصدير الصينية المؤثرة على أسعار المعدات',
+          '[عائد الاستثمار في الطاقة الشمسية للشرفات: هل يستحق العناء؟](/ar/balcony-solar/balcony-solar-payback-worth-it) — يتناول تغييرات استرداد ضريبة التصدير الصينية المؤثرة على أسعار المعدات',
           '[EcoFlow مقابل Anker مقابل Zendure للطاقة الشمسية للشرفات](/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — مقارنة بين العلامات التجارية المُصدِّرة التي مقرها شنتشن',
           '[هل الطاقة الشمسية للشرفات قانونية؟ دليل حسب كل دولة](/ar/balcony-solar/is-balcony-solar-legal-country-guide) — متتبّع قانوني عالمي',
         ],
@@ -676,7 +676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[バルコニー太陽光発電の投資回収：元は取れるのか](/ja/balcony-solar/balcony-solar-payback-worth-it-2026) — ハードウェア価格に影響する中国の輸出税還付の変更を解説',
+          '[バルコニー太陽光発電の投資回収：元は取れるのか](/ja/balcony-solar/balcony-solar-payback-worth-it) — ハードウェア価格に影響する中国の輸出税還付の変更を解説',
           '[EcoFlow対Anker対Zendure バルコニー太陽光発電比較](/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 深圳拠点の輸出ブランド比較',
           '[バルコニー太陽光発電は合法か：国別ガイド](/ja/balcony-solar/is-balcony-solar-legal-country-guide) — 世界の法規制トラッカー',
         ],
@@ -788,7 +788,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 읽을거리',
         items: [
-          '[발코니 태양광 투자 회수: 그만한 가치가 있을까](/ko/balcony-solar/balcony-solar-payback-worth-it-2026) — 장비 가격에 영향을 미치는 중국의 수출세 환급 변경을 다룹니다',
+          '[발코니 태양광 투자 회수: 그만한 가치가 있을까](/ko/balcony-solar/balcony-solar-payback-worth-it) — 장비 가격에 영향을 미치는 중국의 수출세 환급 변경을 다룹니다',
           '[EcoFlow 대 Anker 대 Zendure 발코니 태양광](/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 선전 소재 수출 브랜드 비교',
           '[발코니 태양광은 합법인가: 국가별 가이드](/ko/balcony-solar/is-balcony-solar-legal-country-guide) — 전 세계 법률 현황 추적',
         ],
@@ -900,7 +900,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leituras Relacionadas',
         items: [
-          '[Retorno do Investimento em Energia Solar de Varanda: Vale a Pena?](/pt/balcony-solar/balcony-solar-payback-worth-it-2026) — aborda as mudanças da China no reembolso do imposto de exportação que afetam os preços dos equipamentos',
+          '[Retorno do Investimento em Energia Solar de Varanda: Vale a Pena?](/pt/balcony-solar/balcony-solar-payback-worth-it) — aborda as mudanças da China no reembolso do imposto de exportação que afetam os preços dos equipamentos',
           '[EcoFlow vs. Anker vs. Zendure Energia Solar de Varanda](/pt/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — comparação de marcas exportadoras sediadas em Shenzhen',
           '[A Energia Solar de Varanda É Legal? Um Guia País a País](/pt/balcony-solar/is-balcony-solar-legal-country-guide) — rastreador jurídico global',
         ],
@@ -1012,7 +1012,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '相关阅读',
         items: [
-          '[阳台光伏投资回报：值得吗？](/zh/balcony-solar/balcony-solar-payback-worth-it-2026) — 涉及影响设备价格的中国出口退税变化',
+          '[阳台光伏投资回报：值得吗？](/zh/balcony-solar/balcony-solar-payback-worth-it) — 涉及影响设备价格的中国出口退税变化',
           '[EcoFlow vs. Anker vs. Zendure 阳台光伏对比](/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar) — 深圳出口品牌对比',
           '[阳台光伏合法吗？各国指南](/zh/balcony-solar/is-balcony-solar-legal-country-guide) — 全球法律追踪',
         ],
