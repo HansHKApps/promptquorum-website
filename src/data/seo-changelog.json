@@ -126043,5 +126043,67 @@
       "period": "90d to 2026-12-22"
     },
     "deployedAt": null
+  },
+  {
+    "id": "508712bb-9c49-44fd-ae90-8474b6d82e2c",
+    "slug": "/power-local-llm/opendataloader-pdf-review",
+    "date": "2026-12-22T16:19:11.245Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "OpenDataLoader PDF review: Apache 2.0 PDF parser for RAG. Needs Java 11+; default mode runs locally per the README. Benchmarks are the vendor's.",
+        "new": "OpenDataLoader PDF review (also written Open Data Loader): Apache 2.0 parser with bounding boxes, Java 11+, local by default per its README."
+      },
+      {
+        "field": "faq",
+        "old": "5 FAQs",
+        "new": "9 FAQs (GitHub repository, open-source PDF parser with bounding boxes, Accessure, scanned CJK PDFs added)"
+      }
+    ],
+    "reason": "Refresh 2026-12-22 (v2.7.0): meta description now names bounding boxes and the spaced spelling Open Data Loader (queries 'open data loader', 'open data loader pdf' graded B); 2 FAQs added for the GitHub and bounding-box queries (coverage grade C/B); Accessure split, hybrid backends and OCR language codes added",
+    "queries": [
+      "opendataloader",
+      "opendataloader pdf",
+      "open data loader",
+      "open data loader pdf",
+      "opendataloader pdf github",
+      "open source pdf parser",
+      "what's the best open-source pdf parser that returns text with bounding boxes?"
+    ],
+    "baseline": {
+      "position": 16.28,
+      "impressions": 605,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "28d 2026-11-25 to 2026-12-22 (last 1-2 days provisional)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "ec60908a-f7a0-4eaf-a682-d7ed2cf036e2",
+    "slug": "/power-local-llm/local-operator-review",
+    "date": "2026-12-22T15:53:25.518Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "Oct 24 text: v0.42.2, separate security-checking agent, files stay local",
+        "new": "Dec 22 text: v0.80.3, attributed safety and privacy claims, computer-use section, 6 FAQs"
+      }
+    ],
+    "reason": "Full refresh batch 3: version 0.80.3 / runtime 0.130.9, unverified separate-security-agent claim removed, privacy and signing attributed to sources, Mac desktop control and voice section, Team plan price; titles and metas unchanged (queries already grade A)",
+    "queries": [
+      "local operator",
+      "local operator review",
+      "agent ia local",
+      "local operator radient"
+    ],
+    "baseline": {
+      "position": 7.29,
+      "impressions": 229,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24..2026-12-22 (90d, page+query)"
+    },
+    "deployedAt": null
   }
 ]

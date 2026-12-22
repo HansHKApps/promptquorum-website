@@ -159,6 +159,11 @@
     "urlSlug": "voxa-review",
     "url": "/power-local-llm/voxa-review"
   },
+  "voxtmini": {
+    "cluster": "power-local-llm",
+    "urlSlug": "voxtmini-review",
+    "url": "/power-local-llm/voxtmini-review"
+  },
   "jarvis": {
     "cluster": "power-local-llm",
     "urlSlug": "jarvis-mac-review",
@@ -1169,6 +1174,11 @@
     "urlSlug": "inbox-zero-review",
     "url": "/power-local-llm/inbox-zero-review"
   },
+  "inboxly": {
+    "cluster": "power-local-llm",
+    "urlSlug": "inboxly-review",
+    "url": "/power-local-llm/inboxly-review"
+  },
   "browser-use": {
     "cluster": "power-local-llm",
     "urlSlug": "browser-use-review",
@@ -2014,6 +2024,11 @@
     "urlSlug": "thunai-edge-review",
     "url": "/power-local-llm/thunai-edge-review"
   },
+  "loyal-ai": {
+    "cluster": "power-local-llm",
+    "urlSlug": "loyal-ai-review",
+    "url": "/power-local-llm/loyal-ai-review"
+  },
   "vostlinx": {
     "cluster": "power-local-llm",
     "urlSlug": "vostlinx-review",
@@ -2103,6 +2118,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "macparakeet-review",
     "url": "/power-local-llm/macparakeet-review"
+  },
+  "dicta-actnow": {
+    "cluster": "power-local-llm",
+    "urlSlug": "dicta-actnow-review",
+    "url": "/power-local-llm/dicta-actnow-review"
   },
   "murmure": {
     "cluster": "power-local-llm",
@@ -2428,6 +2448,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "pixafind-review",
     "url": "/power-local-llm/pixafind-review"
+  },
+  "refto": {
+    "cluster": "power-local-llm",
+    "urlSlug": "refto-review",
+    "url": "/power-local-llm/refto-review"
   },
   "rin-chat": {
     "cluster": "power-local-llm",

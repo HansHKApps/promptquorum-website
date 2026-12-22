@@ -38,6 +38,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'osaurus':                                 'osaurus',
   'bobe':                                    'bobe',
   'voxa':                                    'voxa',
+  'voxtmini':                                'voxtmini',
   'jarvis':                                  'jarvis',
   'open-webui':                              'open-webui',
   'librechat':                               'librechat',
@@ -240,6 +241,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'notely-voice': 'notely-voice',
   'voiceink': 'voiceink',
   'macparakeet': 'macparakeet',
+  'dicta-actnow': 'dicta-actnow',
   'murmure': 'murmure',
   'voicetypr': 'voicetypr',
   'smart-second-brain': 'smart-second-brain',
@@ -303,6 +305,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'weesper-neon-flow':                       'weesper-neon-flow',
   'whispy':                                  'whispy',
   'pixafind':                                'pixafind',
+  'refto': 'refto',
   'rin-chat':                                'rin-chat',
   'sablate':                                 'sablate',
   'cocoindex':                               'cocoindex',
@@ -427,6 +430,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'paperclip':                              'paperclip',
   'next-ai-draw-io':                        'next-ai-draw-io',
   'inbox-zero':                             'inbox-zero',
+  'inboxly':                                'inboxly',
   't3-code':                                't3-code',
   'browser-use':                            'browser-use',
   'nanobrowser':                            'nanobrowser',
@@ -455,6 +459,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'bolt-diy':                               'bolt-diy',
   'librephotos':                            'librephotos',
   'thunai-edge':                            'thunai-edge',
+  'loyal-ai':                               'loyal-ai',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

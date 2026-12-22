@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           content: [
             '**Directionally, yes, for some tasks.** Newer small models are noticeably more capable than earlier ones of the same size. Whether a 1–3B model matches an older 7B model depends on the model, the task and the benchmark. Contributing factors include better training data, including synthetic data, distillation and architecture refinements.',
             'In practice, 1–3B models are worth testing for summarization, simple Q&A and light code completion on modest hardware, such as a machine with 4 GB of free memory for a quantized model.',
-            'For the deployment-pattern angle — which use cases actually benefit from a smaller model versus when parameter count still matters — see [Are Small Language Models the Right Choice for Your Use Case?](/prompt-bites/local-ai-trend-2027-small-language-models).',
+            'For the deployment-pattern angle — which use cases actually benefit from a smaller model versus when parameter count still matters — see [Are Small Language Models the Right Choice for Your Use Case?](/prompt-bites/local-ai-trend-small-language-models).',
           ],
         },
         onDevice: {
@@ -168,7 +168,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           faqs: [
             {
               q: 'What is the biggest local LLM trend in 2026?',
-              a: 'More capability for the size of the model. Better training data, distillation and architecture refinements are improving small models. See [Are Small Language Models the Right Choice for Your Use Case?](/prompt-bites/local-ai-trend-2027-small-language-models) for the deployment-pattern breakdown.',
+              a: 'More capability for the size of the model. Better training data, distillation and architecture refinements are improving small models. See [Are Small Language Models the Right Choice for Your Use Case?](/prompt-bites/local-ai-trend-small-language-models) for the deployment-pattern breakdown.',
             },
             {
               q: 'Can smartphones run local LLMs in 2026?',
@@ -406,7 +406,7 @@ schema: {
           content: [
             '**En tendencia, sí, en algunas tareas.** Los modelos pequeños nuevos son claramente más capaces que los anteriores del mismo tamaño. Que un modelo de 1–3B iguale a un 7B antiguo depende del modelo, la tarea y el benchmark. Influyen mejores datos de entrenamiento, también sintéticos, la destilación y las mejoras de arquitectura.',
             'En la práctica, merece la pena probar modelos de 1–3B para resúmenes, preguntas sencillas y autocompletado ligero de código en hardware modesto, por ejemplo con 4 GB de memoria libre para un modelo cuantizado.',
-            'Para el ángulo de los patrones de despliegue — qué casos de uso realmente se benefician de un modelo más pequeño frente a cuándo el número de parámetros sigue importando — consulta [¿Son los modelos de lenguaje pequeños la opción correcta para tu caso de uso?](/es/prompt-bites/local-ai-trend-2027-small-language-models).',
+            'Para el ángulo de los patrones de despliegue — qué casos de uso realmente se benefician de un modelo más pequeño frente a cuándo el número de parámetros sigue importando — consulta [¿Son los modelos de lenguaje pequeños la opción correcta para tu caso de uso?](/es/prompt-bites/local-ai-trend-small-language-models).',
           ],
         },
         onDevice: {
@@ -473,7 +473,7 @@ schema: {
           faqs: [
             {
               q: '¿Cuál es la mayor tendencia de LLM local en 2026?',
-              a: 'Más capacidad para el mismo tamaño. Mejores datos de entrenamiento, destilación y mejoras de arquitectura hacen mejores los modelos pequeños. Consulta [¿Son los modelos de lenguaje pequeños la opción correcta para tu caso de uso?](/es/prompt-bites/local-ai-trend-2027-small-language-models) para el desglose por patrones de despliegue.',
+              a: 'Más capacidad para el mismo tamaño. Mejores datos de entrenamiento, destilación y mejoras de arquitectura hacen mejores los modelos pequeños. Consulta [¿Son los modelos de lenguaje pequeños la opción correcta para tu caso de uso?](/es/prompt-bites/local-ai-trend-small-language-models) para el desglose por patrones de despliegue.',
             },
             {
               q: '¿Los smartphones pueden ejecutar LLMs locales en 2026?',
@@ -717,7 +717,7 @@ schema: {
           content: [
             '**من حيث الاتجاه نعم، في بعض المهام.** النماذج الصغيرة الأحدث أقدر بوضوح من الأقدم المماثلة لها حجماً. أما مضاهاة نموذج 1–3B لنموذج 7B قديم فتتوقف على النموذج والمهمة والمعيار. ومن العوامل المساهمة بيانات تدريب أفضل، ومنها الاصطناعية، والتقطير وتحسينات البنية.',
             'عملياً يستحق الأمر تجربة نماذج 1–3B في التلخيص والأسئلة البسيطة وإكمال الكود الخفيف على عتاد متواضع، مثلاً مع 4 GB من الذاكرة الحرة لنموذج مكمّم.',
-            'لمعرفة زاوية أنماط النشر — أي حالات الاستخدام تستفيد فعلاً من نموذج أصغر مقابل الحالات التي لا يزال فيها عدد المعاملات مهماً — راجع [هل النماذج اللغوية الصغيرة هي الخيار الصحيح لحالة استخدامك؟](/ar/prompt-bites/local-ai-trend-2027-small-language-models).',
+            'لمعرفة زاوية أنماط النشر — أي حالات الاستخدام تستفيد فعلاً من نموذج أصغر مقابل الحالات التي لا يزال فيها عدد المعاملات مهماً — راجع [هل النماذج اللغوية الصغيرة هي الخيار الصحيح لحالة استخدامك؟](/ar/prompt-bites/local-ai-trend-small-language-models).',
           ],
         },
         onDevice: {
@@ -784,7 +784,7 @@ schema: {
           faqs: [
             {
               q: 'ما هو أكبر اتجاه لنماذج LLM المحلية في 2026؟',
-              a: 'قدرة أكبر قياساً بحجم النموذج. بيانات تدريب أفضل والتقطير وتحسينات البنية تجعل النماذج الصغيرة أفضل. للتفصيل حسب أنماط النشر راجع [هل النماذج اللغوية الصغيرة هي الخيار الصحيح لحالة استخدامك؟](/ar/prompt-bites/local-ai-trend-2027-small-language-models).',
+              a: 'قدرة أكبر قياساً بحجم النموذج. بيانات تدريب أفضل والتقطير وتحسينات البنية تجعل النماذج الصغيرة أفضل. للتفصيل حسب أنماط النشر راجع [هل النماذج اللغوية الصغيرة هي الخيار الصحيح لحالة استخدامك؟](/ar/prompt-bites/local-ai-trend-small-language-models).',
             },
             {
               q: 'هل تستطيع الهواتف الذكية تشغيل نماذج LLM محلية في 2026؟',
@@ -1019,7 +1019,7 @@ schema: {
           items: [
             'Os modelos pequenos novos são mais capazes que os antigos do mesmo tamanho; o resultado depende do modelo, da tarefa e do benchmark.',
             'O fine-tuning com bons dados do seu domínio pode ajudar um modelo pequeno em uma tarefa específica. Meça com os seus próprios exemplos antes de concluir que ele supera um modelo maior.',
-            'Para o panorama de quando um modelo menor compensa, veja [Modelos de linguagem pequenos são a escolha certa para o seu caso de uso?](/pt/prompt-bites/local-ai-trend-2027-small-language-models).',
+            'Para o panorama de quando um modelo menor compensa, veja [Modelos de linguagem pequenos são a escolha certa para o seu caso de uso?](/pt/prompt-bites/local-ai-trend-small-language-models).',
           ],
         },
         onDevice: {
@@ -1047,7 +1047,7 @@ schema: {
           id: 'faq',
           title: 'Perguntas frequentes sobre o futuro dos LLMs locais',
           faqs: [
-            { q: 'Modelos de 1–3B realmente rivalizam com os de 7B em 2026?', a: 'Depende da tarefa. Modelos pequenos novos melhoraram bastante, e o fine-tuning pode ajudar em tarefas específicas, mas não presuma equivalência no uso geral. Compare com os seus exemplos. Veja [Modelos de linguagem pequenos são a escolha certa para o seu caso de uso?](/pt/prompt-bites/local-ai-trend-2027-small-language-models) para o detalhamento por padrão de uso.' },
+            { q: 'Modelos de 1–3B realmente rivalizam com os de 7B em 2026?', a: 'Depende da tarefa. Modelos pequenos novos melhoraram bastante, e o fine-tuning pode ajudar em tarefas específicas, mas não presuma equivalência no uso geral. Compare com os seus exemplos. Veja [Modelos de linguagem pequenos são a escolha certa para o seu caso de uso?](/pt/prompt-bites/local-ai-trend-small-language-models) para o detalhamento por padrão de uso.' },
             { q: 'Quando os smartphones executarão LLMs localmente de forma confiável?', a: 'Para modelos pequenos, isso já é possível em muitos celulares topo de linha recentes com um app adequado, com velocidade e consumo de bateria que variam. Modelos de cerca de 7B ainda ficam apertados em memória, calor e bateria.' },
             { q: 'O Brasil tem infraestrutura de hardware para LLMs locais?', a: 'O hardware para rodar modelos locais, como computadores com GPU ou Mac com memória unificada, pode ser comprado no Brasil, mas disponibilidade e preço variam. Esta página não verificou preços em reais nem calculou retorno do investimento; compare com os seus custos de API.' },
           ],
@@ -1180,7 +1180,7 @@ schema: {
           content: [
             '**Tendenziell ja, bei manchen Aufgaben.** Neuere kleine Modelle sind spürbar leistungsfähiger als ältere gleicher Größe. Ob ein 1–3B-Modell ein älteres 7B-Modell erreicht, hängt von Modell, Aufgabe und Benchmark ab. Beitragen können bessere Trainingsdaten, auch synthetische, Destillation und Verbesserungen der Architektur.',
             'Praktisch lohnt es, 1–3B-Modelle für Zusammenfassungen, einfache Fragen und leichte Code-Vervollständigung auf bescheidener Hardware zu testen, etwa mit 4 GB freiem Speicher für ein quantisiertes Modell.',
-            'Zum Deployment-Aspekt — welche Anwendungsfälle wirklich von einem kleineren Modell profitieren und wann die Parameterzahl weiterhin zählt — siehe [Sind kleine Sprachmodelle die richtige Wahl für Ihren Anwendungsfall?](/de/prompt-bites/local-ai-trend-2027-small-language-models).',
+            'Zum Deployment-Aspekt — welche Anwendungsfälle wirklich von einem kleineren Modell profitieren und wann die Parameterzahl weiterhin zählt — siehe [Sind kleine Sprachmodelle die richtige Wahl für Ihren Anwendungsfall?](/de/prompt-bites/local-ai-trend-small-language-models).',
           ],
         },
         onDevice: {
@@ -1245,7 +1245,7 @@ schema: {
           id: 'faq',
           title: 'Häufig gestellte Fragen',
           faqs: [
-            { q: 'Was ist der größte lokale LLM-Trend 2026?', a: 'Mehr Leistung bei gleicher Modellgröße. Bessere Trainingsdaten, Destillation und Architekturverbesserungen machen kleine Modelle besser. Die Einordnung nach Einsatzmustern finden Sie unter [Sind kleine Sprachmodelle die richtige Wahl für Ihren Anwendungsfall?](/de/prompt-bites/local-ai-trend-2027-small-language-models).' },
+            { q: 'Was ist der größte lokale LLM-Trend 2026?', a: 'Mehr Leistung bei gleicher Modellgröße. Bessere Trainingsdaten, Destillation und Architekturverbesserungen machen kleine Modelle besser. Die Einordnung nach Einsatzmustern finden Sie unter [Sind kleine Sprachmodelle die richtige Wahl für Ihren Anwendungsfall?](/de/prompt-bites/local-ai-trend-small-language-models).' },
             { q: 'Können Smartphones 2026 lokale LLMs durchführen?', a: 'Ja, mit Grenzen. Viele aktuelle Spitzen-Smartphones können quantisierte Modelle mit etwa 1–3B für kurze Zusammenfassungen, Fragen und kurze Prompts ausführen; das Tempo hängt von Gerät und App ab. Modelle mit etwa 7B sind bei Speicher, Wärme und Akku knapp. Auf Smartphones nutzt man meist mobile Apps oder Laufzeiten wie llama.cpp oder MLC LLM; gehen Sie nicht davon aus, dass die Desktop-Versionen von Ollama oder LM Studio unter iOS oder Android laufen, und prüfen Sie die aktuellen Mobil-Angebote der Projekte.' },
             { q: 'Was sind Reasoning-Modelle und wie unterscheiden sie sich von Standard-LLMs?', a: 'Reasoning-Modelle wie DeepSeek-R1 und OpenAI o1 arbeiten vor der Antwort Zwischenschritte ab; manche zeigen sie, andere nicht. Das kann Ergebnisse bei Mathematik, Logik und mehrstufigen Aufgaben verbessern, in einem Umfang, der von der Aufgabe abhängt. Kompromiss: oft deutlich mehr erzeugte Tokens und damit längere Wartezeiten. Lokal möglich sind etwa die DeepSeek-R1-Distills und QwQ-32B.' },
             { q: 'Wann wird Fine-Tuning von lokalen LLMs einfach?', a: 'Es wird bereits einfacher: Unsloth Studio, eine No-Code-Weboberfläche, erschien im März 2026 als Beta. Wir erwarten, dass solche Werkzeuge bis 2027 reifen, Datenvorbereitung und Bewertung brauchen aber weiter Sorgfalt. Die Workflow-Analyse finden Sie unter [No-Code Fine-Tuning: Wie nah sind wir dran?](/de/prompt-bites/local-ai-trend-2027-no-code-fine-tuning).' },
@@ -1509,7 +1509,7 @@ schema: {
           content: [
             '**En tendance, oui, pour certaines tâches.** Les petits modèles récents sont nettement plus capables que les anciens de même taille. Qu\'un modèle 1–3B égale un ancien 7B dépend du modèle, de la tâche et du benchmark. De meilleures données d\'entraînement, y compris synthétiques, la distillation et des progrès d\'architecture y contribuent.',
             'En pratique, il vaut la peine de tester des modèles 1–3B pour le résumé, les questions simples et une complétion de code légère sur un matériel modeste, par exemple avec 4 Go de mémoire libre pour un modèle quantifié.',
-            'Pour l\'angle des schémas de déploiement — quels cas d\'usage bénéficient réellement d\'un modèle plus petit et quand le nombre de paramètres compte encore — voir [Les petits modèles de langage sont-ils le bon choix pour votre cas d\'usage ?](/fr/prompt-bites/local-ai-trend-2027-small-language-models).',
+            'Pour l\'angle des schémas de déploiement — quels cas d\'usage bénéficient réellement d\'un modèle plus petit et quand le nombre de paramètres compte encore — voir [Les petits modèles de langage sont-ils le bon choix pour votre cas d\'usage ?](/fr/prompt-bites/local-ai-trend-small-language-models).',
           ],
         },
         onDevice: {
@@ -1576,7 +1576,7 @@ schema: {
           faqs: [
             {
               q: 'Quelle est la plus grande tendance des LLM locaux en 2026?',
-              a: 'Plus de capacité à taille égale. De meilleures données d\'entraînement, la distillation et des progrès d\'architecture améliorent les petits modèles. Voir [Les petits modèles de langage sont-ils le bon choix pour votre cas d\'usage ?](/fr/prompt-bites/local-ai-trend-2027-small-language-models) pour l\'analyse par mode de déploiement.',
+              a: 'Plus de capacité à taille égale. De meilleures données d\'entraînement, la distillation et des progrès d\'architecture améliorent les petits modèles. Voir [Les petits modèles de langage sont-ils le bon choix pour votre cas d\'usage ?](/fr/prompt-bites/local-ai-trend-small-language-models) pour l\'analyse par mode de déploiement.',
             },
             {
               q: 'Les smartphones peuvent-ils exécuter des LLM locaux en 2026?',
@@ -1820,7 +1820,7 @@ schema: {
           content: [
             '**一部の作業では、方向性としては「はい」です。** 新しい小型モデルは、同じサイズの旧モデルより明らかに高性能です。1〜3Bモデルが旧世代の7Bに並ぶかは、モデル、作業、ベンチマークによります。合成データを含む学習データの改善、蒸留、構造の改良が要因に挙げられます。',
             '実用面では、量子化モデル用に空きメモリ4 GB程度の控えめな環境で、要約、簡単なQ&A、軽いコード補完に1〜3Bモデルを試す価値があります。',
-            '「どのユースケースが実際に小型モデルの恩恵を受けるか、逆にパラメータ数がなお重要なケースはどこか」という展開パターンの詳細は[小型言語モデルはあなたのユースケースに適した選択か？](/ja/prompt-bites/local-ai-trend-2027-small-language-models)を参照。',
+            '「どのユースケースが実際に小型モデルの恩恵を受けるか、逆にパラメータ数がなお重要なケースはどこか」という展開パターンの詳細は[小型言語モデルはあなたのユースケースに適した選択か？](/ja/prompt-bites/local-ai-trend-small-language-models)を参照。',
           ],
         },
         onDevice: {
@@ -1887,7 +1887,7 @@ schema: {
           faqs: [
             {
               q: '2026年ローカルLLM最大トレンド？',
-              a: 'モデルのサイズに対する能力の向上です。学習データの改善、蒸留、構造の改良で小型モデルが良くなっています。展開パターン別の解説は[小型言語モデルはあなたのユースケースに適した選択か？](/ja/prompt-bites/local-ai-trend-2027-small-language-models)を参照してください。',
+              a: 'モデルのサイズに対する能力の向上です。学習データの改善、蒸留、構造の改良で小型モデルが良くなっています。展開パターン別の解説は[小型言語モデルはあなたのユースケースに適した選択か？](/ja/prompt-bites/local-ai-trend-small-language-models)を参照してください。',
             },
             {
               q: '2026年スマートフォンはローカルLLM実行可能？',
@@ -2131,7 +2131,7 @@ schema: {
           content: [
             '**从方向上看，在部分任务上是的。** 较新的小模型明显强于过去同等规模的模型。1–3B 模型能否追上旧一代 7B 模型，取决于模型、任务和基准。可能的原因包括更好的训练数据（含合成数据）、蒸馏和架构改进。',
             '实际使用中，可以在普通硬件上（例如为量化模型留出约 4 GB 空闲内存）测试 1–3B 模型做摘要、简单问答和轻量代码补全。',
-            '关于部署模式的深入分析——哪些用例真正受益于更小的模型，以及何时参数量仍然重要——见[小型语言模型是否适合你的用例？](/zh/prompt-bites/local-ai-trend-2027-small-language-models)。',
+            '关于部署模式的深入分析——哪些用例真正受益于更小的模型，以及何时参数量仍然重要——见[小型语言模型是否适合你的用例？](/zh/prompt-bites/local-ai-trend-small-language-models)。',
           ],
         },
         onDevice: {
@@ -2198,7 +2198,7 @@ schema: {
           faqs: [
             {
               q: '2026年本地LLM最大趋势？',
-              a: '相对于模型规模的能力提升。更好的训练数据、蒸馏和架构改进正在让小模型变得更好。按部署场景的分析见[小型语言模型是否适合你的用例？](/zh/prompt-bites/local-ai-trend-2027-small-language-models)。',
+              a: '相对于模型规模的能力提升。更好的训练数据、蒸馏和架构改进正在让小模型变得更好。按部署场景的分析见[小型语言模型是否适合你的用例？](/zh/prompt-bites/local-ai-trend-small-language-models)。',
             },
             {
               q: '2026年智能手机能运行本地LLM吗？',
@@ -2469,7 +2469,7 @@ schema: {
           content: [
             '**일부 작업에서는 방향상 그렇습니다.** 최신 소형 모델은 같은 크기의 이전 모델보다 뚜렷하게 유능합니다. 1–3B 모델이 이전 세대 7B 모델에 맞먹는지는 모델, 작업, 벤치마크에 따라 다릅니다. 합성 데이터를 포함한 더 나은 학습 데이터, 증류, 구조 개선이 요인으로 꼽힙니다.',
             '실제로는 양자화 모델용 여유 메모리 4 GB 정도의 평범한 하드웨어에서 요약, 간단한 질의응답, 가벼운 코드 자동완성에 1–3B 모델을 시험해 볼 만합니다.',
-            '실제로 어떤 사용 사례가 소형 모델의 이점을 누리는지, 반대로 파라미터 수가 여전히 중요한 경우는 언제인지에 대한 배포 패턴 관점은 [소형 언어 모델이 당신의 사용 사례에 적합한 선택인가?](/ko/prompt-bites/local-ai-trend-2027-small-language-models)를 참고하세요.',
+            '실제로 어떤 사용 사례가 소형 모델의 이점을 누리는지, 반대로 파라미터 수가 여전히 중요한 경우는 언제인지에 대한 배포 패턴 관점은 [소형 언어 모델이 당신의 사용 사례에 적합한 선택인가?](/ko/prompt-bites/local-ai-trend-small-language-models)를 참고하세요.',
           ],
         },
         onDevice: {
@@ -2536,7 +2536,7 @@ schema: {
           faqs: [
             {
               q: '2026년 가장 큰 로컬 LLM 트렌드는 무엇인가요?',
-              a: '모델 크기 대비 능력의 향상입니다. 더 나은 학습 데이터, 증류, 구조 개선이 소형 모델을 발전시키고 있습니다. 배포 패턴별 분석은 [소형 언어 모델이 당신의 사용 사례에 적합한 선택인가?](/ko/prompt-bites/local-ai-trend-2027-small-language-models)를 참고하십시오.',
+              a: '모델 크기 대비 능력의 향상입니다. 더 나은 학습 데이터, 증류, 구조 개선이 소형 모델을 발전시키고 있습니다. 배포 패턴별 분석은 [소형 언어 모델이 당신의 사용 사례에 적합한 선택인가?](/ko/prompt-bites/local-ai-trend-small-language-models)를 참고하십시오.',
             },
             {
               q: '2026년에 스마트폰이 로컬 LLM을 실행할 수 있나요?',

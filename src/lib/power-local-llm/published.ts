@@ -661,6 +661,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'openwork-review',
   'airi-review',
   'inbox-zero-review',
+  'inboxly-review',
   'browser-use-review',
   'nanobrowser-review',
   'pagegrok-review',
@@ -813,6 +814,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'weesper-neon-flow-review',
   'whispy-review',
   'pixafind-review',
+  'refto-review',
   'rin-chat-review',
   'sablate-review',
 
@@ -874,6 +876,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   // Wafflenote review (Voice, Speech & Multimodal, bot-free meeting notes, local by default) — 2026-12-04
   'wafflenote-review',
   'thunai-edge-review',
+  'loyal-ai-review',
   'vostlinx-review',
   'outlier-review',
   // Pocketbot review (Mobile & Edge LLMs, private AI chat for iPhone and iPad) — 2026-12-05
@@ -895,8 +898,10 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'notely-voice-review',
   'voiceink-review',
   'macparakeet-review',
+  'dicta-actnow-review',
   'murmure-review',
   'voicetypr-review',
+  'voxtmini-review',
   'smart-second-brain-review',
   'openchatcut-review',
   'miosub-review',
