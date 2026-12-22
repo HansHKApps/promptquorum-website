@@ -9,20 +9,29 @@
 - Scope: a parsing library for developers, limited to PDF input; the accessibility auto-tagging that older versions included now lives in a separate project, Accessure.
 - Cost: the open-source tools are free under Apache 2.0; an enterprise tier exists with custom pricing and no published price list.
 - This review is based on the project website, the GitHub repository, PyPI and the project\'s documentation, read on 22 December 2026. PromptQuorum has not tested OpenDataLoader PDF, so speed, accuracy and memory use are not assessed here.
+- The maker is the GitHub organisation opendataloader-project, and the site footer reads "© 2026 OpenDataLoader". The homepage says the accessibility work was developed with Hancom and with Dual Lab, which the homepage describes as a veraPDF developer; it does not say that Hancom makes the parser. The
 - Since version 2.6.0 the accessibility auto-tagging is no longer part of this package: the release notes say the tagged-PDF output moved to a separate project, [OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure), which is Apache 2.0 and whose README says
+- `pip install -U opendataloader-pdf` ([PyPI](https://pypi.org/project/opendataloader-pdf/))
+- `org.opendataloader:opendataloader-pdf-core` ([quick start](https://opendataloader.org/docs/quick-start-java))
+- `pip install "opendataloader-pdf[hybrid]"`
 - `opendataloader-pdf-cli-2.7.0.zip` on [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.7.0)
+- [Privacy policy](https://accounts.hancom.com/policy/privacy/current/en), linked from the site footer
+- [github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 - Version read: 2.7.0, published on 17 December 2026, which is also the date of the last upstream update (source: [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)). A terminal and a developer environment are required: Java 11 or newer must be on the PATH (check 
+- **In its default mode the parser runs on your machine: the README says "100% locally", "No API calls, no data transmission", and the [product page](https://opendataloader.org/dataloader) says "No API keys, no cloud".** No GPU is required, and no RAM figure is published.
+- Hybrid mode adds OCR, formula and chart handling and better table accuracy by sending hard pages to an AI backend. The Python HybridServer helper listens on 127.0.0.1 per the README, while the hybrid-mode docs list a default bind address of 0.0.0.0 for the standalone server, so set `--host` yourself
 - According to the [hybrid-mode documentation](https://opendataloader.org/docs/hybrid-mode), without the `--hybrid` option every page is parsed by the local Java engine and nothing leaves the machine. The only backend listed as available is `docling-fast`, which runs a local docling-serve; Hancom, Azu
 - **OCR language codes.** In hybrid mode the OCR language is set with `--ocr-lang`; the README lists EasyOCR codes such as `ko`, `ja`, `ch_sim`, `ch_tra`, `de`, `fr` and `ar`, other codes for RapidOCR and Tesseract, and advises comparing engines on your own representative pages.
-- **AI-safety filtering.** The project\'s AI-safety page describes filters that remove hidden or off-page content before text reaches a model; per that page some are on by default and can be switched off with `--content-safety-off`, while others, such as `--filter-hidden-text` and `--sanitize` (which 
+- **AI-safety filtering.** The project\'s AI-safety page describes filters that remove hidden or off-page content before text reaches a model and says some are on by default. Per the [CLI reference](https://opendataloader.org/docs/reference/cli-options), `--content-safety-off` disables them, `--filter
 - **Other integrations.** The [Haystack documentation](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) lists an `OpenDataLoaderConverter` in the `opendataloader-pdf-haystack` package, and the project\'s GitHub organisation hosts `opendataloader-pdf-llamaindex`; both need Java 11 or newe
 - **Existing PDF tags.** The core can read the tags of PDFs that are already tagged (`--use-struct-tree`); the result depends on the quality of those tags. Creating tags and PDF/UA export belong to the separate Accessure project, whose site says tagging and validation do not guarantee conformance with
 - The repository also holds an MCP server folder (`python/opendataloader-pdf-mcp`) whose README says `pip install opendataloader-pdf-mcp`, but PyPI had no package of that name on 22 December 2026, so this review confirms no install route.
 - Corpus and scoring: the README says the benchmark uses 200 real-world PDFs and that its speed was measured on an Apple M4; per the [description by Nutrient](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/), a vendor of a competing product, table accuracy (TEDS) is scored 
-- Third-party re-run: Nutrient, which sells a competing product, re-ran the benchmark on an Apple M3 Ultra with other versions and reported slightly different figures; PromptQuorum has not reproduced either set.
+- Third-party run: Nutrient, which sells a competing product, published its own run of the benchmark on an Apple M3 Ultra with other versions and reported different figures; PromptQuorum has not reproduced either set.
 - **The code is licensed under Apache 2.0, per the repository\'s [LICENSE file](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE); releases before 2.0 were under MPL 2.0.** The homepage lists the open-source tools as free.
 - The homepage lists an enterprise tier at "Custom pricing" built on the Hancom Semantix Engine (OCR, layout, tables, charts, formulas and image captioning) and says the price depends on document volume and deployment. Accessure has its own enterprise tier with PDF/UA export, validation and a remediat
 - **Accessibility teams** who want to read existing PDF tags with the core, or to evaluate the separate Accessure project for tagging and veraPDF-based checks.
+- **Docker.** The [product page](https://opendataloader.org/dataloader) shows a container route, but the README does not and no image was found.
 - **Operating systems.** No support list is published; most CI workflows in the repository run on Ubuntu, and one smoke-test workflow also runs on Windows and macOS.
 - **Other file types.** Word, Excel, PowerPoint and image input are not processed by the core; the README still labels Hancom Data Loader "Coming Soon".
 - **Maintainer.** The core README names no company; the Accessure README and Korean press name Hancom, but the project does not say which legal entity maintains the core.
@@ -47,29 +56,38 @@
 - [OpenDataLoader Accessure on GitHub](https://github.com/opendataloader-project/opendataloader-pdf-accessure) — README of the separate tagged-PDF project, read 22 December 2026.
 - [OpenDataLoaderConverter in the Haystack documentation](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) — package name and local processing, read 22 December 2026.
 - [Byline Network](https://byline.network/2026/03/12-553/) and [Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766) — Korean press reports of 12 March 2026 on Hancom\'s release of version 2.0, read 22 December 2026.
-- [Nutrient: the opendataloader-bench benchmark](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — corpus, scoring and a competing vendor\'s re-run, read 22 December 2026.
+- [Nutrient: the opendataloader-bench benchmark](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — corpus, scoring and a competing vendor\'s own run, read 22 December 2026.
 - [Docling Review](/power-local-llm/docling-review) — an open-source document parser that appears here as a hybrid-mode backend.
 - [Local PDF Parsers Compared](/power-local-llm/local-pdf-parsers-compared) — Docling, Marker, MinerU and OpenDataLoader PDF side by side.
-- OpenDataLoader PDF ist ein Open-Source-Parser, der PDF-Dateien in strukturierte Daten für RAG- und LLM-Pipelines umwandelt. Es ist eine Bibliothek und ein Kommandozeilenwerkzeug, keine Desktop-App und kein gehosteter Dienst. Dieser Test stützt sich auf [opendataloader.org](https://opendataloader.org
+- OpenDataLoader PDF ist ein Open-Source-Parser, der PDF-Dateien in strukturierte Daten für RAG- und LLM-Pipelines umwandelt. Es ist eine Bibliothek und ein Kommandozeilenwerkzeug, keine Desktop-App und kein gehosteter Dienst. Diese Rezension stützt sich auf [opendataloader.org](https://opendataloader
 - **OpenDataLoader PDF (Version 2.7.0) ist ein quelloffener Parser unter Apache 2.0, der PDFs für RAG-Pipelines in JSON mit Bounding-Boxen, Markdown und HTML umwandelt.** Es setzt Java 11 oder neuer und ein Terminal voraus und ist daher ein Entwicklerwerkzeug, keine App.
 - Wartung: Die neueste Version 2.7.0 erschien am 17. Dezember 2026, am selben Tag wie das letzte Update des Repositorys (gelesen am 22. Dezember 2026); eine Warnung vor einem verwaisten Projekt gilt daher nicht.
 - Umfang: eine Parsing-Bibliothek für Entwickler, beschränkt auf PDF-Eingaben; die automatische Barrierefreiheits-Auszeichnung älterer Versionen liegt jetzt in einem eigenen Projekt namens Accessure.
 - Kosten: Die Open-Source-Werkzeuge sind unter Apache 2.0 kostenlos; es gibt eine Enterprise-Stufe mit individueller Preisgestaltung und ohne veröffentlichte Preisliste.
-- Dieser Test stützt sich auf die Projekt-Website, das GitHub-Repository, PyPI und die Dokumentation des Projekts, gelesen am 22. Dezember 2026. PromptQuorum hat OpenDataLoader PDF nicht getestet; Geschwindigkeit, Genauigkeit und Speicherbedarf werden hier daher nicht bewertet.
+- Diese Rezension stützt sich auf die Projekt-Website, das GitHub-Repository, PyPI und die Dokumentation des Projekts, gelesen am 22. Dezember 2026. PromptQuorum hat OpenDataLoader PDF nicht getestet; Geschwindigkeit, Genauigkeit und Speicherbedarf werden hier daher nicht bewertet.
+- Hersteller ist die GitHub-Organisation opendataloader-project, und die Fußzeile der Website lautet „© 2026 OpenDataLoader“. Laut Startseite wurde die Barrierefreiheitsfunktion gemeinsam mit Hancom und mit Dual Lab entwickelt, das die Startseite als Entwickler von veraPDF bezeichnet; dass Hancom den 
 - Seit Version 2.6.0 gehört die automatische Auszeichnung für Barrierefreiheit nicht mehr zu diesem Paket: Laut Release-Notes wurde die Ausgabe getaggter PDFs in ein eigenes Projekt verschoben, [OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure), das unte
+- `pip install -U opendataloader-pdf` ([PyPI](https://pypi.org/project/opendataloader-pdf/))
+- `org.opendataloader:opendataloader-pdf-core` ([Schnellstart](https://opendataloader.org/docs/quick-start-java))
+- `pip install "opendataloader-pdf[hybrid]"`
 - `opendataloader-pdf-cli-2.7.0.zip` auf [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.7.0)
+- [Datenschutzerklärung](https://accounts.hancom.com/policy/privacy/current/en), in der Fußzeile verlinkt
+- [github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 - Gelesene Version: 2.7.0, veröffentlicht am 17. Dezember 2026, zugleich das Datum des letzten Upstream-Updates (Quelle: [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)). Ein Terminal und eine Entwicklungsumgebung sind nötig: Java 11 oder neuer muss im PATH lie
+- **Im Standardmodus läuft der Parser auf Ihrem Rechner: Laut README „100% locally“ und „No API calls, no data transmission“, und die [Produktseite](https://opendataloader.org/dataloader) nennt „No API keys, no cloud“.** Eine GPU ist nicht nötig, und eine RAM-Angabe wird nicht veröffentlicht.
+- Der Hybridmodus ergänzt OCR, Formel- und Diagrammverarbeitung sowie eine genauere Tabellenerkennung, indem er schwierige Seiten an ein KI-Backend sendet. Der Python-Helfer HybridServer lauscht laut README auf 127.0.0.1, die Dokumentation nennt für den eigenständigen Server dagegen 0.0.0.0 als Standa
 - Laut der [Dokumentation zum Hybridmodus](https://opendataloader.org/docs/hybrid-mode) wird ohne die Option `--hybrid` jede Seite von der lokalen Java-Engine verarbeitet, und nichts verlässt den Rechner. Als einziges Backend ist `docling-fast` als verfügbar gelistet, das einen lokalen docling-serve n
 - **OCR-Sprachcodes.** Im Hybridmodus wird die OCR-Sprache mit `--ocr-lang` gesetzt; das README nennt EasyOCR-Codes wie `ko`, `ja`, `ch_sim`, `ch_tra`, `de`, `fr` und `ar`, andere Codes für RapidOCR und Tesseract und rät, die Engines an eigenen repräsentativen Seiten zu vergleichen.
-- **KI-Sicherheitsfilter.** Die KI-Sicherheitsseite des Projekts beschreibt Filter, die versteckte oder außerhalb der Seite liegende Inhalte entfernen, bevor Text ein Modell erreicht; laut Seite gelten einige standardmäßig und lassen sich mit `--content-safety-off` abschalten, andere wie `--filter-hid
+- **KI-Sicherheitsfilter.** Die KI-Sicherheitsseite des Projekts beschreibt Filter, die versteckte oder außerhalb der Seite liegende Inhalte entfernen, bevor Text ein Modell erreicht, und nennt einige davon standardmäßig aktiv. Laut [CLI-Referenz](https://opendataloader.org/docs/reference/cli-options)
 - **Weitere Integrationen.** Die [Haystack-Dokumentation](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) führt einen `OpenDataLoaderConverter` im Paket `opendataloader-pdf-haystack`, und die GitHub-Organisation des Projekts hostet `opendataloader-pdf-llamaindex`; beide benötigen Java 1
 - **Vorhandene PDF-Tags.** Der Kern kann die Tags bereits getaggter PDFs lesen (`--use-struct-tree`); das Ergebnis hängt von der Qualität dieser Tags ab. Das Erzeugen von Tags und der PDF/UA-Export gehören zum separaten Projekt Accessure, dessen Website sagt, dass Tagging und Validierung keine Konform
-- Das Repository enthält außerdem einen MCP-Server-Ordner (`python/opendataloader-pdf-mcp`), dessen README `pip install opendataloader-pdf-mcp` nennt; auf PyPI gab es am 22. Dezember 2026 jedoch kein Paket dieses Namens, daher bestätigt dieser Test keinen Installationsweg.
+- Das Repository enthält außerdem einen MCP-Server-Ordner (`python/opendataloader-pdf-mcp`), dessen README `pip install opendataloader-pdf-mcp` nennt; auf PyPI gab es am 22. Dezember 2026 jedoch kein Paket dieses Namens, daher bestätigt diese Rezension keinen Installationsweg.
 - Korpus und Wertung: Laut README nutzt der Benchmark 200 reale PDFs, und die Geschwindigkeit wurde auf einem Apple M4 gemessen; laut der [Beschreibung von Nutrient](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/), einem Anbieter eines Konkurrenzprodukts, wird die Tabellen
-- Wiederholung durch Dritte: Nutrient, das ein Konkurrenzprodukt verkauft, hat den Benchmark auf einem Apple M3 Ultra mit anderen Versionen erneut laufen lassen und leicht abweichende Werte gemeldet; PromptQuorum hat keinen der beiden Wertesätze nachgemessen.
+- Durchlauf durch Dritte: Nutrient, das ein Konkurrenzprodukt verkauft, hat einen eigenen Lauf des Benchmarks auf einem Apple M3 Ultra mit anderen Versionen veröffentlicht und abweichende Werte gemeldet; PromptQuorum hat keinen der beiden Wertesätze nachgemessen.
 - **Der Code steht unter Apache 2.0, laut [LICENSE-Datei](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE) des Repositorys; Versionen vor 2.0 standen unter MPL 2.0.** Die Startseite führt die Open-Source-Werkzeuge als kostenlos.
 - Die Startseite nennt eine Enterprise-Stufe mit „Custom pricing“ auf Basis der Hancom Semantix Engine (OCR, Layout, Tabellen, Diagramme, Formeln und Bildbeschreibungen) und sagt, der Preis hänge von Dokumentenmenge und Bereitstellung ab. Accessure hat eine eigene Enterprise-Stufe mit PDF/UA-Export, V
 - **Barrierefreiheits-Teams**, die vorhandene PDF-Tags mit dem Kern lesen oder das separate Projekt Accessure für Tagging und veraPDF-basierte Prüfungen bewerten möchten.
+- **Docker.** Die [Produktseite](https://opendataloader.org/dataloader) zeigt einen Container-Weg, das README dagegen nicht, und es wurde kein Image gefunden.
 - **Betriebssysteme.** Eine Support-Liste wird nicht veröffentlicht; die meisten CI-Workflows im Repository laufen auf Ubuntu, ein Smoke-Test-Workflow läuft zusätzlich auf Windows und macOS.
 - **Andere Dateitypen.** Word-, Excel-, PowerPoint- und Bildeingaben verarbeitet der Kern nicht; das README bezeichnet Hancom Data Loader weiterhin als „Coming Soon“.
 - **Maintainer.** Das README des Kerns nennt kein Unternehmen; das README von Accessure und koreanische Presseberichte nennen Hancom, doch das Projekt sagt nicht, welche juristische Person den Kern pflegt.
@@ -94,34 +112,49 @@
 - [OpenDataLoader Accessure auf GitHub](https://github.com/opendataloader-project/opendataloader-pdf-accessure) — README des separaten Projekts für getaggte PDFs, gelesen am 22. Dezember 2026.
 - [OpenDataLoaderConverter in der Haystack-Dokumentation](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) — Paketname und lokale Verarbeitung, gelesen am 22. Dezember 2026.
 - [Byline Network](https://byline.network/2026/03/12-553/) und [Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766) — koreanische Presseberichte vom 12. März 2026 zur Veröffentlichung von Version 2.0 durch Hancom, gelesen am 22. Dezember 2026.
-- [Nutrient: der Benchmark opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — Korpus, Wertung und erneuter Lauf eines Anbieters von Konkurrenzprodukten, gelesen am 22. Dezember 2026.
+- [Nutrient: der Benchmark opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — Korpus, Wertung und eigener Lauf eines Anbieters von Konkurrenzprodukten, gelesen am 22. Dezember 2026.
 - [Docling im Test](/de/power-local-llm/docling-review) — ein Open-Source-Dokumentenparser, der hier als Hybrid-Backend auftaucht.
 - [Lokale PDF-Parser im Vergleich](/de/power-local-llm/local-pdf-parsers-compared) — Docling, Marker, MinerU und OpenDataLoader PDF nebeneinander.
-- OpenDataLoader PDF est un parseur open source qui transforme des fichiers PDF en données structurées pour les pipelines RAG et LLM. C’est une bibliothèque et un outil en ligne de commande, pas une application de bureau ni un service hébergé. Ce test s’appuie sur [opendataloader.org](https://opendata
+- Avis sur OpenDataLoader PDF : parseur PDF open source pour RAG
+- Avis sur OpenDataLoader PDF : parseur PDF open source
+- OpenDataLoader PDF est un parseur open source qui transforme des fichiers PDF en données structurées pour les pipelines RAG et LLM. C’est une bibliothèque et un outil en ligne de commande, pas une application de bureau ni un service hébergé. Cet avis s’appuie sur [opendataloader.org](https://opendat
+- Avis sur OpenDataLoader PDF : parseur Apache 2.0 pour RAG, sortie JSON. Java 11+ requis ; mode par défaut local selon le README. Benchmarks de l’éditeur.
+- Avis sur OpenDataLoader PDF : un parseur PDF open source pour RAG. Ce qui tourne en local, ce que change le mode hybride, ce qui exige Java et ce que les sources laissent ouvert.
 - **OpenDataLoader PDF (version 2.7.0) est un parseur open source Apache 2.0 qui convertit des PDF en JSON avec zones englobantes, en Markdown et en HTML pour les pipelines RAG.** Il exige Java 11 ou plus récent et un terminal : c’est un outil de développeur, pas une application.
 - Maintenance : la dernière version, 2.7.0, a été publiée le 17 décembre 2026, le jour de la dernière mise à jour du dépôt (lu le 22 décembre 2026) ; aucun avertissement de projet abandonné ne s’applique.
 - Périmètre : une bibliothèque d’analyse pour développeurs, limitée aux PDF en entrée ; le balisage automatique pour l’accessibilité des anciennes versions relève désormais d’un projet distinct, Accessure.
 - Coût : les outils open source sont gratuits sous Apache 2.0 ; une offre entreprise existe, à tarification sur mesure et sans grille de prix publiée.
-- Ce test s’appuie sur le site du projet, le dépôt GitHub, PyPI et la documentation du projet, lus le 22 décembre 2026. PromptQuorum n’a pas testé OpenDataLoader PDF : la vitesse, la précision et la consommation de mémoire ne sont donc pas évaluées ici.
+- Cet avis s’appuie sur le site du projet, le dépôt GitHub, PyPI et la documentation du projet, lus le 22 décembre 2026. PromptQuorum n’a pas testé OpenDataLoader PDF : la vitesse, la précision et la consommation de mémoire ne sont donc pas évaluées ici.
+- L’éditeur est l’organisation GitHub opendataloader-project, et le pied de page du site indique « © 2026 OpenDataLoader ». La page d’accueil précise que le travail sur l’accessibilité a été mené avec Hancom et avec Dual Lab, que la page décrit comme un développeur de veraPDF ; elle ne dit pas que Han
 - Depuis la version 2.6.0, le balisage automatique pour l’accessibilité ne fait plus partie de ce paquet : selon les notes de version, la sortie de PDF balisés a été déplacée vers un projet distinct, [OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure), so
+- `pip install -U opendataloader-pdf` ([PyPI](https://pypi.org/project/opendataloader-pdf/))
+- `@opendataloader/pdf` sur npm ([démarrage](https://opendataloader.org/docs/quick-start-nodejs))
+- `org.opendataloader:opendataloader-pdf-core` ([démarrage](https://opendataloader.org/docs/quick-start-java))
+- `pip install "opendataloader-pdf[hybrid]"`
 - `opendataloader-pdf-cli-2.7.0.zip` sur [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.7.0)
+- [Politique de confidentialité](https://accounts.hancom.com/policy/privacy/current/en), liée depuis le pied de page
+- [github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 - Version lue : 2.7.0, publiée le 17 décembre 2026, qui est aussi la date de la dernière mise à jour en amont (source : [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)). Il faut un terminal et un environnement de développement : Java 11 ou plus récent doit figu
+- **Dans son mode par défaut, le parseur s’exécute sur votre machine : le README indique « 100% locally » et « No API calls, no data transmission », et la [page produit](https://opendataloader.org/dataloader) « No API keys, no cloud ».** Aucun GPU n’est requis, et aucune valeur de RAM n’est publiée.
+- Le mode hybride ajoute l’OCR, le traitement des formules et des graphiques et une meilleure précision sur les tableaux, en envoyant les pages difficiles à un serveur d’IA. L’assistant Python HybridServer écoute sur 127.0.0.1 d’après le README, alors que la documentation indique 0.0.0.0 comme adresse
 - D’après la [documentation du mode hybride](https://opendataloader.org/docs/hybrid-mode), sans l’option `--hybrid`, chaque page est traitée par le moteur Java local et rien ne quitte la machine. Le seul backend indiqué comme disponible est `docling-fast`, qui utilise un docling-serve local ; les back
 - **Codes de langue pour l’OCR.** En mode hybride, la langue d’OCR se règle avec `--ocr-lang` ; le README cite des codes EasyOCR comme `ko`, `ja`, `ch_sim`, `ch_tra`, `de`, `fr` et `ar`, d’autres codes pour RapidOCR et Tesseract, et conseille de comparer les moteurs sur vos propres pages représentativ
-- **Filtrage de sécurité IA.** La page de sécurité IA du projet décrit des filtres qui retirent le contenu caché ou hors page avant que le texte n’atteigne un modèle ; selon elle, certains sont actifs par défaut et se désactivent avec `--content-safety-off`, d’autres, comme `--filter-hidden-text` et `
+- **Filtrage de sécurité IA.** La page de sécurité IA du projet décrit des filtres qui retirent le contenu caché ou hors page avant que le texte n’atteigne un modèle, et indique que certains sont actifs par défaut. D’après la [référence de la CLI](https://opendataloader.org/docs/reference/cli-options)
 - **Autres intégrations.** La [documentation de Haystack](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) cite un `OpenDataLoaderConverter` dans le paquet `opendataloader-pdf-haystack`, et l’organisation GitHub du projet héberge `opendataloader-pdf-llamaindex` ; les deux exigent Java 11
 - **Balises déjà présentes.** Le noyau peut lire les balises de PDF déjà balisés (`--use-struct-tree`) ; le résultat dépend de leur qualité. La création de balises et l’export PDF/UA relèvent du projet distinct Accessure, dont le site précise que le balisage et la validation ne garantissent pas la con
-- Le dépôt contient aussi un dossier de serveur MCP (`python/opendataloader-pdf-mcp`) dont le README indique `pip install opendataloader-pdf-mcp` ; PyPI ne proposait toutefois aucun paquet de ce nom le 22 décembre 2026, et ce test ne confirme donc aucune voie d’installation.
+- Le dépôt contient aussi un dossier de serveur MCP (`python/opendataloader-pdf-mcp`) dont le README indique `pip install opendataloader-pdf-mcp` ; PyPI ne proposait toutefois aucun paquet de ce nom le 22 décembre 2026, et cet avis ne confirme donc aucune voie d’installation.
 - Corpus et notation : d’après le README, le benchmark porte sur 200 PDF réels et la vitesse a été mesurée sur un Apple M4 ; selon la [description de Nutrient](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/), éditeur d’un produit concurrent, la précision des tableaux (TEDS
-- Nouvelle exécution par un tiers : Nutrient, qui vend un produit concurrent, a relancé le benchmark sur un Apple M3 Ultra avec d’autres versions et publie des chiffres légèrement différents ; PromptQuorum n’a reproduit aucun des deux jeux de chiffres.
+- Exécution par un tiers : Nutrient, qui vend un produit concurrent, a publié sa propre exécution du benchmark sur un Apple M3 Ultra avec d’autres versions et indique des chiffres différents ; PromptQuorum n’a reproduit aucun des deux jeux de chiffres.
 - **Le code est placé sous licence Apache 2.0, d’après le [fichier LICENSE](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE) du dépôt ; les versions antérieures à 2.0 étaient sous MPL 2.0.** La page d’accueil présente les outils open source comme gratuits.
 - La page d’accueil mentionne une offre entreprise « Custom pricing » fondée sur le Hancom Semantix Engine (OCR, mise en page, tableaux, graphiques, formules et légendes d’images) et indique que le prix dépend du volume de documents et du déploiement. Accessure a sa propre offre entreprise, avec expor
 - **Les équipes accessibilité** qui veulent lire les balises de PDF existants avec le noyau, ou évaluer le projet distinct Accessure pour le balisage et les contrôles fondés sur veraPDF.
+- **Docker.** La [page produit](https://opendataloader.org/dataloader) montre une voie par conteneur, mais pas le README, et aucune image n’a été trouvée.
 - **Systèmes d’exploitation.** Aucune liste de prise en charge n’est publiée ; la plupart des workflows CI du dépôt s’exécutent sous Ubuntu, et un workflow de test de fumée tourne aussi sous Windows et macOS.
 - **Autres types de fichiers.** Le noyau ne traite ni Word, ni Excel, ni PowerPoint, ni les images ; le README classe toujours Hancom Data Loader comme « Coming Soon ».
 - **Mainteneur.** Le README du noyau ne nomme aucune entreprise ; le README d’Accessure et la presse coréenne nomment Hancom, mais le projet n’indique pas quelle entité juridique maintient le noyau.
 - [Docling](/fr/power-local-llm/docling-review)
 - Boîte à outils Python qui lit aussi DOCX et PPTX ; son docling-serve peut servir de backend hybride ici
+- Docling et Nutrient figurent dans le tableau de benchmarks du projet lui-même, seule comparaison sur laquelle cet avis s’appuie. Vérifiez le prix, la licence et les plateformes actuels de chaque outil sur sa propre fiche avant de choisir.
 - Le README le présente comme un produit entreprise distinct, toujours indiqué « Coming Soon », prévu pour lire DOCX, XLSX, PPTX, HWP et des images, avec un objectif au deuxième ou troisième trimestre 2026. Le site SDK de Hancom propose une page « Data Loader API » qui convertit des fichiers HWP et PD
 - Installez `langchain-opendataloader-pdf` et utilisez son `OpenDataLoaderPDFLoader`, comme décrit dans le README. Des paquets pour LlamaIndex (`opendataloader-pdf-llamaindex`) et Haystack (`opendataloader-pdf-haystack`) existent aussi ; PromptQuorum n’en a exécuté aucun.
 - Que devient le balisage automatique des PDF ?
@@ -141,29 +174,39 @@
 - [OpenDataLoader Accessure sur GitHub](https://github.com/opendataloader-project/opendataloader-pdf-accessure) — README du projet distinct pour les PDF balisés, lu le 22 décembre 2026.
 - [OpenDataLoaderConverter dans la documentation de Haystack](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) — nom du paquet et traitement local, lu le 22 décembre 2026.
 - [Byline Network](https://byline.network/2026/03/12-553/) et [Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766) — articles de presse coréens du 12 mars 2026 sur la publication de la version 2.0 par Hancom, lus le 22 décembre 2026.
-- [Nutrient : le benchmark opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — corpus, notation et nouvelle exécution par un éditeur concurrent, lu le 22 décembre 2026.
+- [Nutrient : le benchmark opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — corpus, notation et exécution propre d’un éditeur concurrent, lu le 22 décembre 2026.
 - [Test de Docling](/fr/power-local-llm/docling-review) — un parseur de documents open source qui apparaît ici comme backend du mode hybride.
 - [Analyseurs PDF locaux comparés](/fr/power-local-llm/local-pdf-parsers-compared) — Docling, Marker, MinerU et OpenDataLoader PDF côte à côte.
+- Avis sur OpenDataLoader PDF : parseur PDF open source pour RAG
+- Avis sur OpenDataLoader PDF : un parseur PDF Apache 2.0 pour pipelines RAG, avec JSON, Markdown et zones englobantes. Prérequis d’installation, flux de données local et hybride, benchmarks de l’éditeur et ce que les sources laissent non confirmé.
+- Avis sur OpenDataLoader PDF
 - OpenDataLoader PDFは、PDFファイルをRAGやLLMパイプライン向けの構造化データに変換するオープンソースのパーサーです。ライブラリとコマンドラインツールであり、デスクトップアプリでもホスト型サービスでもありません。本レビューは[opendataloader.org](https://opendataloader.org)、[GitHubリポジトリ](https://github.com/opendataloader-project/opendataloader-pdf)、PyPIを2026年12月22日に読み取った内容に基づいています。PromptQuorumはインストール
 - **OpenDataLoader PDF（バージョン2.7.0）は、PDFをバウンディングボックス付きのJSON、Markdown、HTMLに変換してRAGパイプラインで使えるようにする、Apache 2.0のオープンソースパーサーです。** Java 11以上とターミナルが必要で、アプリではなく開発者向けのツールです。
 - 保守状況：最新リリース2.7.0は2026年12月17日に公開され、リポジトリの最終更新も同日です（2026年12月22日に読み取り）。放置プロジェクトの警告は該当しません。
 - 範囲：開発者向けのパースライブラリで、入力はPDFのみです。以前のバージョンにあったアクセシビリティ用の自動タグ付けは、別プロジェクトのAccessureに移りました。
 - 費用：オープンソースのツールはApache 2.0で無料です。エンタープライズ版は個別見積もりで、価格表は公開されていません。
 - 本レビューは、プロジェクトのウェブサイト、GitHubリポジトリ、PyPI、プロジェクトのドキュメントを2026年12月22日に読み取った内容に基づいています。PromptQuorumはOpenDataLoader PDFを試していないため、速度、精度、メモリ使用量は評価していません。
+- 開発元はGitHub組織のopendataloader-projectで、サイトのフッターには「© 2026 OpenDataLoader」とあります。ホームページによると、アクセシビリティ関連の作業はHancomおよびDual Labとともに進められたもの（ホームページはDual LabをveraPDFの開発者の一つと説明しています）ですが、Hancomがパーサーを作っているとは書かれていません。どの法人がプロジェクトを保守しているかは、情報源に記載がありません。別のエンタープライズ製品Hancom Data LoaderはREADMEで「Coming Soon」と表示されており、オープンソ
 - バージョン2.6.0以降、アクセシビリティ用の自動タグ付けはこのパッケージに含まれません。リリースノートによると、タグ付きPDFの出力は別プロジェクトの[OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure)に移されました。AccessureのライセンスはApache 2.0で、READMEはHancomがDual Labとともに開発していると記しています。中核部分のREADMEには企業名が書かれていません。2026年3月12日の韓国メディアの報道（[By
+- `pip install -U opendataloader-pdf`（[PyPI](https://pypi.org/project/opendataloader-pdf/)）
+- `pip install "opendataloader-pdf[hybrid]"`
 - [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.7.0)の`opendataloader-pdf-cli-2.7.0.zip`
+- [github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 - 読み取ったバージョン：2.7.0（2026年12月17日公開）。これは上流の最終更新日でもあります（出典：[GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)）。ターミナルと開発環境が必要です。Java 11以上をPATHに通しておく必要があり（`java -version`で確認）、pipを使う場合はPython 3.11以上が必要です。これはREADME、PyPI、Pythonクイックスタートのいずれにも記載されています。プロジェクトはオペレーティングシステムの一覧を
+- **デフォルトモードでは、パーサーは自分のマシン上で動作します。READMEは「100% locally」「No API calls, no data transmission」と述べ、[製品ページ](https://opendataloader.org/dataloader)は「No API keys, no cloud」と述べています。** GPUは不要で、RAMの目安は公表されていません。
+- ハイブリッドモードは、難しいページをAIバックエンドに送ることで、OCR、数式とグラフの処理、表の精度を高めます。READMEによると、PythonのHybridServerヘルパーは127.0.0.1で待ち受けますが、ドキュメントでは単体のサーバーの既定のバインドアドレスは0.0.0.0とされているため、`--host`は自分で指定してください。画像の説明にはローカルのSmolVLM-256Mモデルが使われ、`--hybrid-url`オプションには任意のアドレスを指定できます。リモートのサーバーを指定すると、ページがそこへ送られ、「クラウド不使用」という記述はお使いの構成には当てはまらなく
 - [ハイブリッドモードのドキュメント](https://opendataloader.org/docs/hybrid-mode)によると、`--hybrid`オプションを付けない場合、すべてのページがローカルのJavaエンジンで処理され、データがマシンの外に出ることはありません。利用可能と記載されているバックエンドは、ローカルのdocling-serveを使う`docling-fast`のみで、Hancom、Azure、Googleのバックエンドは計画中とされています。エアギャップ環境については、接続できるうちに依存関係を事前にインストールするよう案内されています。
 - **OCRの言語コード。** ハイブリッドモードでは`--ocr-lang`でOCRの言語を指定します。READMEにはEasyOCRのコードとして`ko`、`ja`、`ch_sim`、`ch_tra`、`de`、`fr`、`ar`などが挙げられ、RapidOCRとTesseractには別のコードがあります。また、代表的な自分のページでエンジンを比較するよう勧めています。
-- **AIセーフティのフィルター。** プロジェクトのAIセーフティのページには、隠しテキストやページ外のコンテンツがモデルに届く前に取り除くフィルターが説明されています。同ページによると、一部は初期状態で有効で`--content-safety-off`で無効にでき、`--filter-hidden-text`や`--sanitize`（メールアドレス、URL、電話番号をプレースホルダーに置き換える）などはオプションです。
+- **AIセーフティのフィルター。** プロジェクトのAIセーフティのページには、隠しテキストやページ外のコンテンツがモデルに届く前に取り除くフィルターが説明され、一部は初期状態で有効とされています。[CLIリファレンス](https://opendataloader.org/docs/reference/cli-options)によると、`--content-safety-off`でそれらを無効にでき、`--filter-hidden-text`は初期状態でオフ、`--sanitize`（メールアドレス、電話番号、IP、クレジットカード番号、URLをプレースホルダーに置き換える）はオプションで
 - **そのほかの連携。** [Haystackのドキュメント](https://docs.haystack.deepset.ai/docs/opendataloaderconverter)には、パッケージ`opendataloader-pdf-haystack`の`OpenDataLoaderConverter`が掲載されており、プロジェクトのGitHub組織は`opendataloader-pdf-llamaindex`を公開しています。どちらもJava 11以上が必要です。
 - **既存のPDFタグ。** 中核部分は、すでにタグが付いたPDFのタグを読み取れます（`--use-struct-tree`）。結果はそのタグの品質に左右されます。タグの作成とPDF/UAエクスポートは別プロジェクトのAccessureの役割で、そのサイトは、タグ付けと検証がPDF/UA、WCAG、EN 301 549への適合を保証するものではないと述べています。
 - リポジトリにはMCPサーバーのフォルダー（`python/opendataloader-pdf-mcp`）もあり、そのREADMEは`pip install opendataloader-pdf-mcp`を案内しています。しかし2026年12月22日時点でPyPIにその名前のパッケージはなく、本レビューはインストール方法を確認していません。
 - コーパスと採点：READMEによると、ベンチマークは実世界のPDF 200件を使い、速度はApple M4で測定されています。競合製品のベンダーであるNutrientの[説明](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/)によると、表の精度（TEDS）は200件のうち42件、見出し構造は107件でのみ採点されます。
-- 第三者による再実行：競合製品を販売するNutrientは、Apple M3 Ultraで別のバージョンを使ってベンチマークを再実行し、やや異なる数値を報告しています。PromptQuorumはどちらの数値も再現していません。
+- 第三者による実行：競合製品を販売するNutrientは、Apple M3 Ultraで別のバージョンを使って自社でベンチマークを実行した結果を公開し、異なる数値を報告しています。PromptQuorumはどちらの数値も再現していません。
 - **コードはApache 2.0でライセンスされています（リポジトリの[LICENSEファイル](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE)による）。2.0より前のリリースはMPL 2.0でした。** ホームページはオープンソースのツールを無料としています。
 - ホームページには、Hancom Semantix Engine（OCR、レイアウト、表、グラフ、数式、画像キャプション）に基づく「Custom pricing」のエンタープライズ版が掲載され、価格は文書量と導入形態によると書かれています。Accessureには別のエンタープライズ版があり、PDF/UAエクスポート、検証、修正ツールが含まれます。問い合わせは[お問い合わせページ](https://opendataloader.org/contact)から行います。
 - **アクセシビリティ担当のチーム** で、既存PDFのタグを中核部分で読み取りたい方、またはタグ付けとveraPDFによる確認のために別プロジェクトのAccessureを評価したい方。
+- **Docker。** [製品ページ](https://opendataloader.org/dataloader)にはコンテナでの利用が示されていますが、READMEにはなく、イメージも見つかりませんでした。
 - **オペレーティングシステム。** 対応一覧は公表されておらず、リポジトリのCIワークフローの大半はUbuntuで動作し、スモークテストの1つはWindowsとmacOSでも動作します。
 - **ほかのファイル形式。** Word、Excel、PowerPoint、画像の入力は中核部分では処理されません。READMEはHancom Data Loaderを引き続き「Coming Soon」としています。
 - **保守主体。** 中核部分のREADMEには企業名がありません。AccessureのREADMEと韓国メディアはHancomを挙げていますが、中核部分をどの法人が保守しているかはプロジェクトに記載がありません。
@@ -172,7 +215,7 @@
 - READMEは、DOCX、XLSX、PPTX、HWP、画像を読み取る予定の別のエンタープライズ製品として紹介し、いまも「Coming Soon」とし、2026年の第2四半期または第3四半期を目標としています。HancomのSDKサイトには、HWPとPDFを構造化データに変換する「Data Loader API」のページがありますが、同じ製品かどうか、また提供状況や価格はPromptQuorumでは確認していません。
 - `langchain-opendataloader-pdf`をインストールし、READMEに記載の`OpenDataLoaderPDFLoader`を使います。LlamaIndex用（`opendataloader-pdf-llamaindex`）とHaystack用（`opendataloader-pdf-haystack`）のパッケージもありますが、PromptQuorumはどれも実行していません。
 - バージョン2.6.0で、タグ付きPDFの出力は別のApache 2.0プロジェクトであるOpenDataLoader Accessureに移されました。同サイトによると、タグ付けと検証はPDF/UA、WCAG、EN 301 549、その他のアクセシビリティ関連法への適合を保証するものではありません。
-- READMEによると、デジタルPDFはそのまま処理できますが、スキャンしたPDFはハイブリッドモードで`--force-ocr`と`--ocr-lang`を指定する必要があります。READMEは韓国語の例として`--ocr-lang "ko,en"`を示しており、日本語ではEasyOCRのコード`ja`（RapidOCRでは`japan`）を同じ形式で指定する想定です。Zennの2025年8月の検証記事は、日本語PDFに画像として含まれる表をDoclingのOCRエンジンがうまく認識できなかったと報告していますが、これはOpenDataLoaderの測定ではありません。READMEどおり自分の
+- READMEによると、デジタルPDFはそのまま処理できますが、スキャンしたPDFはハイブリッドモードで`--force-ocr`と`--ocr-lang`を指定する必要があります。READMEは韓国語の例として`--ocr-lang "ko,en"`を示しており、日本語ではEasyOCRのコード`ja`（RapidOCRでは`japan`）を同じ形式で指定する想定です。[ZennのDoclingのOCR検証記事](https://zenn.dev/data_and_ai/articles/e06e47eb702fd5)（2025年8月1日公開、著者nan77）は、日本語PDFに画像として含まれ
 - OpenDataLoader PDFのGitHubリポジトリはどこですか？
 - 中核のパーサー、SDK、CLIは[opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)にあります。アクセシビリティ用の自動タグ付けは別の[Accessureリポジトリ](https://github.com/opendataloader-project/opendataloader-pdf-accessure)にあり、PythonパッケージはPyPIにopendataloader-pdfとして公開されています。
 - バウンディングボックス付きでテキストを返すオープンソースのPDFパーサーはどれですか？
@@ -186,7 +229,7 @@
 - [GitHubのOpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure) — タグ付きPDFを扱う別プロジェクトのREADME（2026年12月22日に読み取り）。
 - [HaystackドキュメントのOpenDataLoaderConverter](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) — パッケージ名とローカル処理（2026年12月22日に読み取り）。
 - [Byline Network](https://byline.network/2026/03/12-553/)と[Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766) — Hancomによるバージョン2.0公開を伝える2026年3月12日の韓国メディアの報道（2026年12月22日に読み取り）。
-- [Nutrient：opendataloader-benchベンチマーク](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — コーパス、採点、競合ベンダーによる再実行（2026年12月22日に読み取り）。
+- [Nutrient：opendataloader-benchベンチマーク](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — コーパス、採点、競合ベンダー自身の実行（2026年12月22日に読み取り）。
 - [Doclingレビュー](/ja/power-local-llm/docling-review) — このページでハイブリッドモードのバックエンドとして登場するオープンソースの文書パーサー。
 - [ローカルPDFパーサー比較](/ja/power-local-llm/local-pdf-parsers-compared) — Docling、Marker、MinerU、OpenDataLoader PDFの比較。
 - OpenDataLoader PDF 是一款开源解析器，可把 PDF 文件转换为面向 RAG 和 LLM 流水线的结构化数据。它是库和命令行工具，不是桌面应用，也不是托管服务。本评测依据 [opendataloader.org](https://opendataloader.org)、[GitHub 仓库](https://github.com/opendataloader-project/opendataloader-pdf)和 PyPI，读取日期为 2026 年 12 月 22 日；PromptQuorum 没有安装或运行过它。
@@ -195,20 +238,27 @@
 - 范围：面向开发者的解析库，输入仅限 PDF；旧版本带有的无障碍自动标记功能现已移到独立项目 Accessure。
 - 费用：开源工具在 Apache 2.0 下免费；另有企业版，价格需单独洽谈，未公布价目表。
 - 本评测依据项目网站、GitHub 仓库、PyPI 和项目文档，读取日期为 2026 年 12 月 22 日。PromptQuorum 没有测试过 OpenDataLoader PDF，因此这里不评估速度、准确率和内存占用。
+- 开发方是 GitHub 组织 opendataloader-project，网站页脚写着“© 2026 OpenDataLoader”。主页称无障碍方面的工作是与 Hancom 以及 Dual Lab（主页称其为 veraPDF 的开发者之一）一起完成的；它并没有说解析器由 Hancom 制作。资料没有说明由哪个法律实体维护该项目。另一款企业产品 Hancom Data Loader README 标注为“Coming Soon”，不属于开源核心。
 - 自 2.6.0 版起，无障碍自动标记不再属于这个软件包：根据发布说明，带标签 PDF 的输出已移到独立项目 [OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure)，该项目采用 Apache 2.0 许可，其 README 称由 Hancom 与 Dual Lab 共同开发。核心部分的 README 没有提到任何公司；2026 年 3 月 12 日的韩国媒体报道（[Byline Network](https://byline.network/2026/03
+- `pip install -U opendataloader-pdf`（[PyPI](https://pypi.org/project/opendataloader-pdf/)）
+- `pip install "opendataloader-pdf[hybrid]"`
 - [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.7.0) 上的 `opendataloader-pdf-cli-2.7.0.zip`
-- 读取的版本：2.7.0，于 2026 年 12 月 17 日发布，这也是上游最近一次更新的日期（来源：[GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)）。需要终端和开发环境：Java 11 或更高版本必须在 PATH 中（用 `java -version` 检查），pip 方式需要 Python 3.11 或更高版本，README、PyPI 和 Python 快速入门页面的说法一致。项目没有公布操作系统清单；PyPI 把该软件包标注为与操作系统无关。
+- [github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
+- 读取的版本：2.7.0，于 2026 年 12 月 17 日发布，这也是上游最近一次更新的日期（来源：[GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)）。需要终端和开发环境：Java 11 或更高版本必须在 PATH 中（用 `java -version` 检查），pip 方式需要 Python 3.11 或更高版本，README、PyPI 和 Python 快速入门页面的说法一致。项目没有公布操作系统清单；PyPI 把该软件包标注为与操作系统无关。README 称混
+- **默认模式下，解析器在你自己的机器上运行：README 写着“100% locally”和“No API calls, no data transmission”，[产品页面](https://opendataloader.org/dataloader)写着“No API keys, no cloud”。** 不需要 GPU，也没有公布内存需求。
+- 混合模式把难处理的页面发送给 AI 后端，从而增加 OCR、公式和图表处理，并提高表格准确率。按 README 所述，Python 的 HybridServer 辅助类监听 127.0.0.1，而文档给出的独立服务器默认绑定地址是 0.0.0.0，因此请自行设置 `--host`。图片描述使用本地的 SmolVLM-256M 模型，`--hybrid-url` 选项可以接受任意地址。如果你把它指向远程服务器，页面就会发送到那里，“无云”的说法就不再适用于你的配置。
 - 根据[混合模式文档](https://opendataloader.org/docs/hybrid-mode)，不加 `--hybrid` 选项时，每一页都由本地 Java 引擎处理，数据不会离开本机。文档中标为可用的后端只有 `docling-fast`（使用本地 docling-serve）；Hancom、Azure 和 Google 的后端标为计划中。对于隔离网络的环境，该页建议在联网时预先安装依赖。
 - **OCR 语言代码。** 在混合模式下用 `--ocr-lang` 设置 OCR 语言；README 列出了 EasyOCR 的代码，如 `ko`、`ja`、`ch_sim`、`ch_tra`、`de`、`fr`、`ar`，RapidOCR 和 Tesseract 另有各自的代码，并建议用自己有代表性的页面比较各引擎。
-- **AI 安全过滤。** 项目的 AI 安全页面介绍了在文本到达模型之前移除隐藏内容或页面之外内容的过滤器；按该页所述，部分过滤默认开启，可用 `--content-safety-off` 关闭，另一些如 `--filter-hidden-text` 和 `--sanitize`（把邮箱、网址和电话号码替换为占位符）为可选项。
+- **AI 安全过滤。** 项目的 AI 安全页面介绍了在文本到达模型之前移除隐藏内容或页面之外内容的过滤器，并称其中一部分默认开启。按 [CLI 参考](https://opendataloader.org/docs/reference/cli-options)所述，`--content-safety-off` 可将其关闭，`--filter-hidden-text` 默认关闭，`--sanitize`（把邮箱、电话号码、IP、信用卡号和网址替换为占位符）为可选项。
 - **其他集成。** [Haystack 文档](https://docs.haystack.deepset.ai/docs/opendataloaderconverter)列出了软件包 `opendataloader-pdf-haystack` 中的 `OpenDataLoaderConverter`，项目的 GitHub 组织还托管 `opendataloader-pdf-llamaindex`；两者都需要 Java 11 或更高版本。
 - **已有的 PDF 标签。** 核心部分可以读取已带标签的 PDF 的标签（`--use-struct-tree`），结果取决于这些标签的质量。创建标签和 PDF/UA 导出属于独立项目 Accessure，其网站称标记和验证不保证符合 PDF/UA、WCAG 或 EN 301 549。
 - 仓库里还有一个 MCP 服务器文件夹（`python/opendataloader-pdf-mcp`），其 README 给出 `pip install opendataloader-pdf-mcp`；但 2026 年 12 月 22 日 PyPI 上没有这个名称的软件包，因此本评测不确认任何安装途径。
 - 语料与评分：README 称基准测试使用 200 份真实 PDF，速度在 Apple M4 上测得；竞品厂商 Nutrient 的[说明](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/)称，表格准确率（TEDS）只在 200 份文档中的 42 份上评分，标题结构只在 107 份上评分。
-- 第三方重跑：销售竞品的 Nutrient 在 Apple M3 Ultra 上用其他版本重新运行了该基准，报告的数字略有不同；PromptQuorum 没有复现任何一组数字。
+- 第三方运行：销售竞品的 Nutrient 在 Apple M3 Ultra 上用其他版本自行运行了该基准并发布结果，报告的数字有所不同；PromptQuorum 没有复现任何一组数字。
 - **代码采用 Apache 2.0 许可，依据仓库的 [LICENSE 文件](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE)；2.0 之前的版本采用 MPL 2.0。** 主页把开源工具列为免费。
 - 主页列出了基于 Hancom Semantix Engine（OCR、版面、表格、图表、公式和图片说明）的企业版，标注为“Custom pricing”，并称价格取决于文档量和部署方式。Accessure 有自己的企业版，含 PDF/UA 导出、验证和修复工具；咨询请通过[联系页面](https://opendataloader.org/contact)。
 - **无障碍团队**：想用核心部分读取现有 PDF 的标签，或想评估独立项目 Accessure 用于标记和基于 veraPDF 的检查。
+- **Docker。** [产品页面](https://opendataloader.org/dataloader)展示了容器方式，但 README 没有，也没有找到镜像。
 - **操作系统。** 没有公布支持清单；仓库中大多数 CI 工作流在 Ubuntu 上运行，一个冒烟测试工作流还会在 Windows 和 macOS 上运行。
 - **其他文件类型。** 核心部分不处理 Word、Excel、PowerPoint 和图片输入；README 仍把 Hancom Data Loader 标为“Coming Soon”。
 - **维护方。** 核心部分的 README 没有提到任何公司；Accessure 的 README 和韩国媒体提到 Hancom，但项目没有说明由哪个法律主体维护核心部分。
@@ -230,7 +280,7 @@
 - [GitHub 上的 OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure) — 处理带标签 PDF 的独立项目的 README，读取于 2026 年 12 月 22 日。
 - [Haystack 文档中的 OpenDataLoaderConverter](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) — 软件包名称和本地处理，读取于 2026 年 12 月 22 日。
 - [Byline Network](https://byline.network/2026/03/12-553/) 和 [Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766) — 2026 年 3 月 12 日韩国媒体关于 Hancom 发布 2.0 版的报道，读取于 2026 年 12 月 22 日。
-- [Nutrient：opendataloader-bench 基准测试](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — 语料、评分，以及竞品厂商的重跑，读取于 2026 年 12 月 22 日。
+- [Nutrient：opendataloader-bench 基准测试](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — 语料、评分，以及竞品厂商自己的运行，读取于 2026 年 12 月 22 日。
 - [Docling 评测](/zh/power-local-llm/docling-review) — 在本文中作为混合模式后端出现的开源文档解析器。
 - [本地 PDF 解析器对比](/zh/power-local-llm/local-pdf-parsers-compared) — Docling、Marker、MinerU 与 OpenDataLoader PDF 并排比较。
 - OpenDataLoader PDF es un analizador de código abierto que convierte archivos PDF en datos estructurados para pipelines de RAG y LLM. Es una biblioteca y una herramienta de línea de comandos, no una aplicación de escritorio ni un servicio alojado. Esta reseña se basa en [opendataloader.org](https://o
@@ -239,20 +289,30 @@
 - Alcance: una biblioteca de análisis para desarrolladores, limitada a PDF de entrada; el etiquetado automático de accesibilidad de versiones anteriores ahora vive en un proyecto aparte, Accessure.
 - Coste: las herramientas de código abierto son gratuitas con Apache 2.0; existe un nivel empresarial con precio a medida y sin tarifa publicada.
 - Esta reseña se basa en el sitio web del proyecto, el repositorio de GitHub, PyPI y la documentación del proyecto, leídos el 22 de diciembre de 2026. PromptQuorum no ha probado OpenDataLoader PDF, así que aquí no se evalúan la velocidad, la precisión ni el uso de memoria.
+- El fabricante es la organización de GitHub opendataloader-project, y el pie del sitio dice "© 2026 OpenDataLoader". La página de inicio afirma que el trabajo de accesibilidad se desarrolló con Hancom y con Dual Lab, que la página describe como desarrolladora de veraPDF; no dice que Hancom fabrique e
 - Desde la versión 2.6.0, el etiquetado automático de accesibilidad ya no forma parte de este paquete: según las notas de la versión, la salida de PDF etiquetados pasó a un proyecto aparte, [OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure), con licencia
+- `pip install -U opendataloader-pdf` ([PyPI](https://pypi.org/project/opendataloader-pdf/))
+- `@opendataloader/pdf` en npm ([inicio rápido](https://opendataloader.org/docs/quick-start-nodejs))
+- `org.opendataloader:opendataloader-pdf-core` ([inicio rápido](https://opendataloader.org/docs/quick-start-java))
+- `pip install "opendataloader-pdf[hybrid]"`
 - `opendataloader-pdf-cli-2.7.0.zip` en [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.7.0)
+- [Política de privacidad](https://accounts.hancom.com/policy/privacy/current/en), enlazada desde el pie del sitio
+- [github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 - Versión leída: 2.7.0, publicada el 17 de diciembre de 2026, que es también la fecha de la última actualización del proyecto (fuente: [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)). Hacen falta un terminal y un entorno de desarrollo: Java 11 o posterior debe
+- **En su modo predeterminado el parser se ejecuta en tu equipo: el README dice "100% locally" y "No API calls, no data transmission", y la [página del producto](https://opendataloader.org/dataloader) dice "No API keys, no cloud".** No hace falta GPU y no se publica ninguna cifra de RAM.
+- El modo híbrido añade OCR, tratamiento de fórmulas y gráficos y mayor precisión en las tablas enviando las páginas difíciles a un backend de IA. Según el README, el asistente HybridServer de Python escucha en 127.0.0.1, mientras que la documentación indica 0.0.0.0 como dirección de enlace predetermi
 - Según la [documentación del modo híbrido](https://opendataloader.org/docs/hybrid-mode), sin la opción `--hybrid` cada página la procesa el motor local de Java y nada sale del equipo. El único backend marcado como disponible es `docling-fast`, que usa un docling-serve local; los backends de Hancom, A
 - **Códigos de idioma del OCR.** En modo híbrido el idioma del OCR se fija con `--ocr-lang`; el README cita códigos de EasyOCR como `ko`, `ja`, `ch_sim`, `ch_tra`, `de`, `fr` y `ar`, otros códigos para RapidOCR y Tesseract, y aconseja comparar los motores con tus propias páginas representativas.
-- **Filtrado de seguridad para IA.** La página de seguridad para IA del proyecto describe filtros que eliminan el contenido oculto o situado fuera de la página antes de que el texto llegue a un modelo; según ella, algunos están activos por defecto y se desactivan con `--content-safety-off`, y otros, c
+- **Filtrado de seguridad para IA.** La página de seguridad para IA del proyecto describe filtros que eliminan el contenido oculto o situado fuera de la página antes de que el texto llegue a un modelo, y dice que algunos están activos por defecto. Según la [referencia de la CLI](https://opendataloader
 - **Otras integraciones.** La [documentación de Haystack](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) incluye un `OpenDataLoaderConverter` en el paquete `opendataloader-pdf-haystack`, y la organización de GitHub del proyecto aloja `opendataloader-pdf-llamaindex`; ambos requieren Jav
 - **Etiquetas ya existentes.** El núcleo puede leer las etiquetas de PDF que ya están etiquetados (`--use-struct-tree`); el resultado depende de la calidad de esas etiquetas. Crear etiquetas y exportar a PDF/UA corresponde al proyecto aparte Accessure, cuyo sitio indica que el etiquetado y la validaci
 - El repositorio también incluye una carpeta con un servidor MCP (`python/opendataloader-pdf-mcp`) cuyo README indica `pip install opendataloader-pdf-mcp`; sin embargo, PyPI no tenía ningún paquete con ese nombre el 22 de diciembre de 2026, así que esta reseña no confirma ninguna vía de instalación.
 - Corpus y puntuación: según el README, el benchmark usa 200 PDF reales y la velocidad se midió en un Apple M4; según la [descripción de Nutrient](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/), fabricante de un producto competidor, la precisión de tablas (TEDS) se puntúa
-- Repetición por un tercero: Nutrient, que vende un producto competidor, volvió a ejecutar el benchmark en un Apple M3 Ultra con otras versiones y comunicó cifras algo distintas; PromptQuorum no ha reproducido ninguno de los dos conjuntos.
+- Ejecución por un tercero: Nutrient, que vende un producto competidor, publicó su propia ejecución del benchmark en un Apple M3 Ultra con otras versiones y comunicó cifras distintas; PromptQuorum no ha reproducido ninguno de los dos conjuntos.
 - **El código tiene licencia Apache 2.0, según el [archivo LICENSE](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE) del repositorio; las versiones anteriores a la 2.0 usaban MPL 2.0.** La página de inicio presenta las herramientas de código abierto como gratuitas.
 - La página de inicio menciona un nivel empresarial con «Custom pricing» basado en el Hancom Semantix Engine (OCR, diseño, tablas, gráficos, fórmulas y descripción de imágenes) y dice que el precio depende del volumen de documentos y del despliegue. Accessure tiene su propio nivel empresarial con expo
 - **Equipos de accesibilidad** que quieren leer las etiquetas de PDF existentes con el núcleo, o evaluar el proyecto aparte Accessure para etiquetar y comprobar con veraPDF.
+- **Docker.** La [página del producto](https://opendataloader.org/dataloader) muestra una vía con contenedor, pero el README no y no se encontró ninguna imagen.
 - **Sistemas operativos.** No se publica una lista de compatibilidad; la mayoría de los flujos de CI del repositorio se ejecutan en Ubuntu y un flujo de pruebas de humo también corre en Windows y macOS.
 - **Otros tipos de archivo.** El núcleo no procesa entradas Word, Excel, PowerPoint ni imágenes; el README sigue etiquetando Hancom Data Loader como «Coming Soon».
 - **Mantenedor.** El README del núcleo no nombra ninguna empresa; el README de Accessure y la prensa coreana nombran a Hancom, pero el proyecto no dice qué entidad jurídica mantiene el núcleo.
@@ -277,7 +337,7 @@
 - [OpenDataLoader Accessure en GitHub](https://github.com/opendataloader-project/opendataloader-pdf-accessure) — README del proyecto aparte para PDF etiquetados, leído el 22 de diciembre de 2026.
 - [OpenDataLoaderConverter en la documentación de Haystack](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) — nombre del paquete y procesamiento local, leído el 22 de diciembre de 2026.
 - [Byline Network](https://byline.network/2026/03/12-553/) y [Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766) — informes de prensa coreana del 12 de marzo de 2026 sobre la publicación de la versión 2.0 por Hancom, leídos el 22 de diciembre de 2026.
-- [Nutrient: el benchmark opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — corpus, puntuación y nueva ejecución de un proveedor competidor, leído el 22 de diciembre de 2026.
+- [Nutrient: el benchmark opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — corpus, puntuación y ejecución propia de un proveedor competidor, leído el 22 de diciembre de 2026.
 - [Reseña de Docling](/es/power-local-llm/docling-review) — un analizador de documentos de código abierto que aparece aquí como backend del modo híbrido.
 - [Analizadores de PDF locales comparados](/es/power-local-llm/local-pdf-parsers-compared) — Docling, Marker, MinerU y OpenDataLoader PDF lado a lado.
 - OpenDataLoader PDF é um analisador de código aberto que converte arquivos PDF em dados estruturados para pipelines de RAG e LLM. É uma biblioteca e uma ferramenta de linha de comando, não um aplicativo de desktop nem um serviço hospedado. Esta análise se baseia em [opendataloader.org](https://openda
@@ -286,20 +346,30 @@
 - Escopo: uma biblioteca de análise para desenvolvedores, limitada a PDFs de entrada; a marcação automática de acessibilidade das versões anteriores agora fica em um projeto separado, o Accessure.
 - Custo: as ferramentas de código aberto são gratuitas sob Apache 2.0; existe um nível empresarial com preço sob consulta e sem tabela de preços publicada.
 - Esta análise se baseia no site do projeto, no repositório do GitHub, no PyPI e na documentação do projeto, lidos em 22 de dezembro de 2026. O PromptQuorum não testou o OpenDataLoader PDF, então velocidade, precisão e uso de memória não são avaliados aqui.
+- O fabricante é a organização do GitHub opendataloader-project, e o rodapé do site diz "© 2026 OpenDataLoader". A página inicial diz que o trabalho de acessibilidade foi desenvolvido com a Hancom e com a Dual Lab, que a página descreve como desenvolvedora do veraPDF; ela não diz que a Hancom fabrica 
 - Desde a versão 2.6.0, a marcação automática de acessibilidade não faz mais parte deste pacote: segundo as notas de versão, a saída de PDFs marcados passou para um projeto separado, o [OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure), sob Apache 2.0, c
+- `pip install -U opendataloader-pdf` ([PyPI](https://pypi.org/project/opendataloader-pdf/))
+- `@opendataloader/pdf` no npm ([início rápido](https://opendataloader.org/docs/quick-start-nodejs))
+- `org.opendataloader:opendataloader-pdf-core` ([início rápido](https://opendataloader.org/docs/quick-start-java))
+- `pip install "opendataloader-pdf[hybrid]"`
 - `opendataloader-pdf-cli-2.7.0.zip` no [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.7.0)
+- [Política de privacidade](https://accounts.hancom.com/policy/privacy/current/en), com link no rodapé do site
+- [github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 - Versão lida: 2.7.0, publicada em 17 de dezembro de 2026, que também é a data da última atualização do projeto (fonte: [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)). São necessários um terminal e um ambiente de desenvolvimento: o Java 11 ou mais recente pre
+- **No modo padrão, o parser roda na sua máquina: o README diz "100% locally", "No API calls, no data transmission", e a [página do produto](https://opendataloader.org/dataloader) diz "No API keys, no cloud".** Não é necessária GPU, e nenhum valor de RAM é divulgado.
+- O modo híbrido acrescenta OCR, tratamento de fórmulas e gráficos e maior precisão em tabelas, enviando as páginas difíceis para um backend de IA. Segundo o README, o auxiliar HybridServer do Python escuta em 127.0.0.1, enquanto a documentação indica 0.0.0.0 como endereço de escuta padrão do servidor
 - Segundo a [documentação do modo híbrido](https://opendataloader.org/docs/hybrid-mode), sem a opção `--hybrid` cada página é processada pelo mecanismo Java local e nada sai da máquina. O único backend listado como disponível é o `docling-fast`, que usa um docling-serve local; os backends da Hancom, d
 - **Códigos de idioma do OCR.** No modo híbrido, o idioma do OCR é definido com `--ocr-lang`; o README cita códigos do EasyOCR como `ko`, `ja`, `ch_sim`, `ch_tra`, `de`, `fr` e `ar`, outros códigos para RapidOCR e Tesseract, e recomenda comparar os mecanismos com suas próprias páginas representativas.
-- **Filtragem de segurança para IA.** A página de segurança para IA do projeto descreve filtros que removem conteúdo oculto ou fora da página antes de o texto chegar a um modelo; segundo ela, alguns ficam ativos por padrão e são desligados com `--content-safety-off`, e outros, como `--filter-hidden-te
+- **Filtragem de segurança para IA.** A página de segurança para IA do projeto descreve filtros que removem conteúdo oculto ou fora da página antes de o texto chegar a um modelo e diz que alguns ficam ativos por padrão. Segundo a [referência da CLI](https://opendataloader.org/docs/reference/cli-option
 - **Outras integrações.** A [documentação do Haystack](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) lista um `OpenDataLoaderConverter` no pacote `opendataloader-pdf-haystack`, e a organização do projeto no GitHub hospeda o `opendataloader-pdf-llamaindex`; ambos exigem Java 11 ou mais
 - **Marcações já existentes.** O núcleo consegue ler as marcações de PDFs que já estão marcados (`--use-struct-tree`); o resultado depende da qualidade dessas marcações. Criar marcações e exportar para PDF/UA cabe ao projeto separado Accessure, cujo site diz que a marcação e a validação não garantem c
 - O repositório também tem uma pasta com um servidor MCP (`python/opendataloader-pdf-mcp`) cujo README indica `pip install opendataloader-pdf-mcp`; porém o PyPI não tinha nenhum pacote com esse nome em 22 de dezembro de 2026, então esta análise não confirma nenhum caminho de instalação.
 - Corpus e pontuação: segundo o README, o benchmark usa 200 PDFs reais e a velocidade foi medida em um Apple M4; segundo a [descrição da Nutrient](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/), fabricante de um produto concorrente, a precisão de tabelas (TEDS) é pontuada
-- Nova execução por terceiros: a Nutrient, que vende um produto concorrente, executou o benchmark de novo em um Apple M3 Ultra com outras versões e informou números um pouco diferentes; o PromptQuorum não reproduziu nenhum dos dois conjuntos.
+- Execução por terceiros: a Nutrient, que vende um produto concorrente, publicou a própria execução do benchmark em um Apple M3 Ultra com outras versões e informou números diferentes; o PromptQuorum não reproduziu nenhum dos dois conjuntos.
 - **O código é licenciado sob Apache 2.0, segundo o [arquivo LICENSE](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE) do repositório; as versões anteriores à 2.0 usavam MPL 2.0.** A página inicial apresenta as ferramentas de código aberto como gratuitas.
 - A página inicial menciona um nível empresarial com "Custom pricing" baseado no Hancom Semantix Engine (OCR, layout, tabelas, gráficos, fórmulas e descrição de imagens) e diz que o preço depende do volume de documentos e da implantação. O Accessure tem seu próprio nível empresarial, com exportação PD
 - **Equipes de acessibilidade** que querem ler as marcações de PDFs existentes com o núcleo ou avaliar o projeto separado Accessure para marcação e verificações baseadas no veraPDF.
+- **Docker.** A [página do produto](https://opendataloader.org/dataloader) mostra uma via com contêiner, mas o README não mostra e nenhuma imagem foi encontrada.
 - **Sistemas operacionais.** Não há lista de suporte publicada; a maioria dos fluxos de CI do repositório roda no Ubuntu, e um fluxo de teste rápido também roda no Windows e no macOS.
 - **Outros tipos de arquivo.** O núcleo não processa entradas Word, Excel, PowerPoint nem imagens; o README ainda marca o Hancom Data Loader como "Coming Soon".
 - **Mantenedor.** O README do núcleo não cita nenhuma empresa; o README do Accessure e a imprensa coreana citam a Hancom, mas o projeto não diz qual entidade jurídica mantém o núcleo.
@@ -324,7 +394,7 @@
 - [OpenDataLoader Accessure no GitHub](https://github.com/opendataloader-project/opendataloader-pdf-accessure) — README do projeto separado para PDFs marcados, lido em 22 de dezembro de 2026.
 - [OpenDataLoaderConverter na documentação do Haystack](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) — nome do pacote e processamento local, lido em 22 de dezembro de 2026.
 - [Byline Network](https://byline.network/2026/03/12-553/) e [Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766) — reportagens da imprensa coreana de 12 de março de 2026 sobre o lançamento da versão 2.0 pela Hancom, lidas em 22 de dezembro de 2026.
-- [Nutrient: o benchmark opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — corpus, pontuação e nova execução de um fornecedor concorrente, lido em 22 de dezembro de 2026.
+- [Nutrient: o benchmark opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — corpus, pontuação e execução própria de um fornecedor concorrente, lido em 22 de dezembro de 2026.
 - [Análise do Docling](/pt/power-local-llm/docling-review) — um analisador de documentos de código aberto que aparece aqui como backend do modo híbrido.
 - [Analisadores de PDF locais comparados](/pt/power-local-llm/local-pdf-parsers-compared) — Docling, Marker, MinerU e OpenDataLoader PDF lado a lado.
 - OpenDataLoader PDF محلّل مفتوح المصدر يحوّل ملفات PDF إلى بيانات منظمة لخطوط RAG وLLM. وهو مكتبة وأداة سطر أوامر، وليس تطبيق سطح مكتب ولا خدمة مستضافة. تستند هذه المراجعة إلى [opendataloader.org](https://opendataloader.org) و[مستودع GitHub](https://github.com/opendataloader-project/opendataloader-pd
@@ -333,20 +403,29 @@
 - النطاق: مكتبة تحليل للمطورين، تقتصر مدخلاتها على PDF؛ أما الوسم التلقائي لإمكانية الوصول الذي كان في الإصدارات الأقدم فقد انتقل إلى مشروع منفصل اسمه Accessure.
 - التكلفة: الأدوات المفتوحة المصدر مجانية بموجب Apache 2.0؛ وتوجد فئة للمؤسسات بتسعير حسب الطلب وبلا قائمة أسعار منشورة.
 - تستند هذه المراجعة إلى موقع المشروع ومستودع GitHub وPyPI ووثائق المشروع، وقد قُرئت في 22 ديسمبر 2026. لم تختبر PromptQuorum أداة OpenDataLoader PDF، لذا لا تُقيَّم هنا السرعة ولا الدقة ولا استهلاك الذاكرة.
+- الجهة المطوِّرة هي منظمة GitHub باسم opendataloader-project، ويرد في تذييل الموقع "© 2026 OpenDataLoader". وتقول الصفحة الرئيسية إن عمل إمكانية الوصول طُوّر مع Hancom ومع Dual Lab التي تصفها الصفحة الرئيسية بأنها من مطوّري veraPDF؛ ولا تقول إن Hancom هي التي تصنع المحلّل. ولا تسمّي المصادر الكيان ال
 - منذ الإصدار 2.6.0 لم يعد الوسم التلقائي لإمكانية الوصول جزءًا من هذه الحزمة: فبحسب ملاحظات الإصدار انتقل إخراج ملفات PDF الموسومة إلى مشروع منفصل هو [OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure)، وهو بترخيص Apache 2.0 وينص ملف README الخاص به على 
+- `pip install -U opendataloader-pdf` ([PyPI](https://pypi.org/project/opendataloader-pdf/))
+- `org.opendataloader:opendataloader-pdf-core` ([البدء السريع](https://opendataloader.org/docs/quick-start-java))
+- `pip install "opendataloader-pdf[hybrid]"`
 - `opendataloader-pdf-cli-2.7.0.zip` على [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.7.0)
+- [سياسة الخصوصية](https://accounts.hancom.com/policy/privacy/current/en)، المرتبطة من تذييل الموقع
+- [github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 - الإصدار المقروء: 2.7.0، نُشر في 17 ديسمبر 2026، وهو أيضًا تاريخ آخر تحديث للمشروع (المصدر: [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)). يلزم طرفية وبيئة تطوير: يجب أن يكون Java 11 أو أحدث في PATH (تحقق بالأمر `java -version`)، ويلزم Python 3.11 أو أحدث ل
+- **في وضعه الافتراضي يعمل المحلّل على جهازك: يقول README "100% locally" و"No API calls, no data transmission"، وتقول [صفحة المنتج](https://opendataloader.org/dataloader) "No API keys, no cloud".** لا يلزم GPU، ولا يُنشر رقم لـ RAM.
+- يضيف الوضع الهجين OCR ومعالجة المعادلات والمخططات ودقة أفضل للجداول بإرسال الصفحات الصعبة إلى خلفية ذكاء اصطناعي. بحسب README تستمع أداة HybridServer المساعدة في Python على 127.0.0.1، بينما تذكر الوثائق 0.0.0.0 عنوان ربط افتراضيًا للخادم المستقل، لذا حدّد `--host` بنفسك. ووصف الصور يستخدم نموذج Smol
 - بحسب [وثائق الوضع الهجين](https://opendataloader.org/docs/hybrid-mode)، فإن كل صفحة من دون الخيار `--hybrid` يعالجها محرك Java المحلي ولا يغادر شيء الجهاز. والواجهة الخلفية الوحيدة المدرجة على أنها متاحة هي `docling-fast` التي تستخدم docling-serve محليًا، أما واجهات Hancom وAzure وGoogle فمدرجة على 
 - **رموز لغات OCR.** في الوضع الهجين تُحدَّد لغة OCR بالخيار `--ocr-lang`؛ ويذكر README رموز EasyOCR مثل `ko` و`ja` و`ch_sim` و`ch_tra` و`de` و`fr` و`ar`، ورموزًا أخرى لـ RapidOCR وTesseract، وينصح بمقارنة المحركات على صفحات تمثّل عملك.
-- **مرشحات أمان الذكاء الاصطناعي.** تصف صفحة أمان الذكاء الاصطناعي في المشروع مرشحات تزيل المحتوى المخفي أو الواقع خارج الصفحة قبل وصول النص إلى نموذج؛ وبحسبها يعمل بعضها افتراضيًا ويمكن إيقافه بالخيار `--content-safety-off`، وبعضها الآخر مثل `--filter-hidden-text` و`--sanitize` (يستبدل عناوين البريد 
+- **مرشحات أمان الذكاء الاصطناعي.** تصف صفحة أمان الذكاء الاصطناعي في المشروع مرشحات تزيل المحتوى المخفي أو الواقع خارج الصفحة قبل وصول النص إلى نموذج، وتذكر أن بعضها يعمل افتراضيًا. وبحسب [مرجع واجهة سطر الأوامر](https://opendataloader.org/docs/reference/cli-options) يعطّلها الخيار `--content-safety-
 - **تكاملات أخرى.** تدرج [وثائق Haystack](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) المكوّن `OpenDataLoaderConverter` في الحزمة `opendataloader-pdf-haystack`، وتستضيف مؤسسة المشروع على GitHub الحزمة `opendataloader-pdf-llamaindex`؛ وكلتاهما تحتاج إلى Java 11 أو أحدث.
 - **الوسوم الموجودة أصلًا.** تستطيع النواة قراءة وسوم ملفات PDF الموسومة مسبقًا (`--use-struct-tree`)، وتتوقف النتيجة على جودة تلك الوسوم. أما إنشاء الوسوم وتصدير PDF/UA فيتبعان مشروع Accessure المنفصل، الذي يذكر موقعه أن الوسم والتحقق لا يضمنان الامتثال لـ PDF/UA أو WCAG أو EN 301 549.
 - يحتوي المستودع أيضًا على مجلد لخادم MCP (`python/opendataloader-pdf-mcp`) يذكر README الخاص به الأمر `pip install opendataloader-pdf-mcp`؛ لكن PyPI لم تكن فيه حزمة بهذا الاسم في 22 ديسمبر 2026، لذلك لا تؤكد هذه المراجعة أي طريقة تثبيت.
 - المجموعة وطريقة التقييم: يذكر README أن الاختبار يستخدم 200 ملف PDF من الواقع وأن السرعة قيست على Apple M4؛ وتذكر [وصف Nutrient](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/)، وهي شركة تبيع منتجًا منافسًا، أن دقة الجداول (TEDS) تُقيَّم على 42 فقط من أصل 200 مستند، وبني
-- إعادة تشغيل من طرف ثالث: أعادت Nutrient، التي تبيع منتجًا منافسًا، تشغيل الاختبار على Apple M3 Ultra بإصدارات أخرى وأبلغت عن أرقام مختلفة قليلًا؛ ولم تعِد PromptQuorum إنتاج أي من المجموعتين.
+- تشغيل من طرف ثالث: نشرت Nutrient، التي تبيع منتجًا منافسًا، نتيجة تشغيلها الخاص للاختبار على Apple M3 Ultra بإصدارات أخرى وأبلغت عن أرقام مختلفة؛ ولم تعِد PromptQuorum إنتاج أي من المجموعتين.
 - **الشيفرة مرخّصة بموجب Apache 2.0 بحسب [ملف LICENSE](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE) في المستودع؛ أما الإصدارات السابقة للإصدار 2.0 فكانت بترخيص MPL 2.0.** وتعرض الصفحة الرئيسية الأدوات المفتوحة المصدر على أنها مجانية.
 - تذكر الصفحة الرئيسية فئة للمؤسسات بـ«Custom pricing» مبنية على Hancom Semantix Engine (OCR والتخطيط والجداول والمخططات والمعادلات ووصف الصور)، وتقول إن السعر يعتمد على حجم المستندات وطريقة النشر. ولدى Accessure فئة مؤسسات خاصة به تتضمن تصدير PDF/UA والتحقق وأداة إصلاح؛ وتُرسل الطلبات عبر [صفحة التوا
 - **فرق إمكانية الوصول** التي تريد قراءة وسوم ملفات PDF الموجودة بالنواة، أو تقييم مشروع Accessure المنفصل للوسم والفحص المعتمد على veraPDF.
+- **Docker.** تعرض [صفحة المنتج](https://opendataloader.org/dataloader) مسار حاوية، لكن README لا يذكره ولم يُعثر على صورة.
 - **أنظمة التشغيل.** لا تُنشر قائمة دعم؛ ومعظم مسارات CI في المستودع تعمل على Ubuntu، ويعمل مسار اختبار سريع واحد أيضًا على Windows وmacOS.
 - **أنواع الملفات الأخرى.** لا تعالج النواة مدخلات Word وExcel وPowerPoint والصور؛ ولا يزال README يصنّف Hancom Data Loader على أنه «Coming Soon».
 - **الجهة المسؤولة عن الصيانة.** لا يذكر README الخاص بالنواة أي شركة؛ ويذكر README الخاص بـ Accessure والصحافة الكورية شركة Hancom، لكن المشروع لا يبيّن أي كيان قانوني يصون النواة.
@@ -371,7 +450,7 @@
 - [OpenDataLoader Accessure على GitHub](https://github.com/opendataloader-project/opendataloader-pdf-accessure) — README المشروع المنفصل الخاص بملفات PDF الموسومة، قُرئ في 22 ديسمبر 2026.
 - [OpenDataLoaderConverter في وثائق Haystack](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) — اسم الحزمة والمعالجة المحلية، قُرئ في 22 ديسمبر 2026.
 - [Byline Network](https://byline.network/2026/03/12-553/) و[Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766) — تقارير صحفية كورية بتاريخ 12 مارس 2026 عن إصدار Hancom للنسخة 2.0، قُرئت في 22 ديسمبر 2026.
-- [Nutrient: اختبار opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — المجموعة وطريقة التقييم وإعادة تشغيل من شركة منافسة، قُرئ في 22 ديسمبر 2026.
+- [Nutrient: اختبار opendataloader-bench](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — المجموعة وطريقة التقييم وتشغيل خاص من شركة منافسة، قُرئ في 22 ديسمبر 2026.
 - [مراجعة Docling](/ar/power-local-llm/docling-review) — محلل مستندات مفتوح المصدر يظهر هنا بوصفه واجهة خلفية للوضع الهجين.
 - [مقارنة محلّلات PDF المحلية](/ar/power-local-llm/local-pdf-parsers-compared) — Docling وMarker وMinerU وOpenDataLoader PDF جنبًا إلى جنب.
 - OpenDataLoader PDF는 PDF 파일을 RAG와 LLM 파이프라인용 구조화 데이터로 변환하는 오픈소스 파서입니다. 라이브러리이자 명령줄 도구이며, 데스크톱 앱도 호스팅 서비스도 아닙니다. 이 리뷰는 [opendataloader.org](https://opendataloader.org), [GitHub 저장소](https://github.com/opendataloader-project/opendataloader-pdf), PyPI를 2026년 12월 22일에 읽은 내용에 기반하며, PromptQuorum은 설치하거나 실행하
@@ -380,20 +459,27 @@
 - 범위: 개발자를 위한 파싱 라이브러리로, 입력은 PDF로 한정됩니다. 이전 버전에 있던 접근성 자동 태깅은 이제 별도 프로젝트인 Accessure로 옮겨졌습니다.
 - 비용: 오픈소스 도구는 Apache 2.0으로 무료이며, 가격표가 공개되지 않은 맞춤 견적 방식의 엔터프라이즈 등급이 있습니다.
 - 이 리뷰는 프로젝트 웹사이트, GitHub 저장소, PyPI, 프로젝트 문서를 2026년 12월 22일에 읽은 내용에 기반합니다. PromptQuorum은 OpenDataLoader PDF를 테스트하지 않았으므로 속도, 정확도, 메모리 사용량은 여기서 평가하지 않습니다.
+- 개발 주체는 GitHub 조직 opendataloader-project이며, 사이트 하단에는 "© 2026 OpenDataLoader"라고 적혀 있습니다. 홈페이지는 접근성 관련 작업이 Hancom, 그리고 홈페이지가 veraPDF 개발자 중 하나로 설명하는 Dual Lab과 함께 개발되었다고 하지만, 파서를 Hancom이 만든다고는 하지 않습니다. 어느 법인이 프로젝트를 유지 관리하는지는 출처에 나와 있지 않습니다. 별도의 엔터프라이즈 제품 Hancom Data Loader는 README에서 "Coming Soon"으로 표시되어 
 - 버전 2.6.0부터 접근성 자동 태깅은 이 패키지에 포함되지 않습니다. 릴리스 노트에 따르면 태그가 있는 PDF 출력은 별도 프로젝트인 [OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure)로 옮겨졌으며, 이 프로젝트는 Apache 2.0 라이선스이고 README는 Hancom이 Dual Lab과 함께 개발한다고 밝힙니다. 핵심 부분의 README에는 회사 이름이 없습니다. 2026년 3월 12일자 국내 언론 보
+- `pip install -U opendataloader-pdf` ([PyPI](https://pypi.org/project/opendataloader-pdf/))
+- `pip install "opendataloader-pdf[hybrid]"`
 - [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.7.0)의 `opendataloader-pdf-cli-2.7.0.zip`
+- [github.com/opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf)
 - 읽은 버전: 2.7.0, 2026년 12월 17일 공개이며, 이는 업스트림의 마지막 업데이트 날짜이기도 합니다(출처: [GitHub Releases](https://github.com/opendataloader-project/opendataloader-pdf/releases)). 터미널과 개발 환경이 필요합니다. Java 11 이상이 PATH에 있어야 하고(`java -version`으로 확인), pip 경로에는 Python 3.11 이상이 필요하며 README, PyPI, Python 빠른 시작 페이지가 모두 같은 내용을 밝힙니다
+- **기본 모드에서 파서는 사용자의 기기에서 실행됩니다. README는 "100% locally", "No API calls, no data transmission"이라고 밝히고, [제품 페이지](https://opendataloader.org/dataloader)는 "No API keys, no cloud"라고 밝힙니다.** GPU는 필요하지 않으며 RAM 사양은 공개되어 있지 않습니다.
+- 하이브리드 모드는 어려운 페이지를 AI 백엔드로 보내 OCR, 수식과 차트 처리, 표 정확도를 높입니다. README에 따르면 Python의 HybridServer 도우미는 127.0.0.1에서 수신하지만, 문서는 독립 실행 서버의 기본 바인드 주소를 0.0.0.0으로 적고 있으므로 `--host`를 직접 지정하십시오. 이미지 설명에는 로컬 SmolVLM-256M 모델이 쓰이고, `--hybrid-url` 옵션은 어떤 주소든 받습니다. 원격 서버를 지정하면 페이지가 그곳으로 전송되며, "클라우드 없음"이라는 설명은 더 이상 사용자의
 - [하이브리드 모드 문서](https://opendataloader.org/docs/hybrid-mode)에 따르면 `--hybrid` 옵션을 쓰지 않으면 모든 페이지를 로컬 Java 엔진이 처리하고 데이터는 기기 밖으로 나가지 않습니다. 사용 가능으로 표시된 백엔드는 로컬 docling-serve를 쓰는 `docling-fast`뿐이고, Hancom, Azure, Google 백엔드는 예정으로 표시되어 있습니다. 망 분리 환경에서는 연결이 되는 동안 의존성을 미리 설치하라고 안내합니다.
 - **OCR 언어 코드.** 하이브리드 모드에서는 `--ocr-lang`으로 OCR 언어를 지정합니다. README는 EasyOCR 코드로 `ko`, `ja`, `ch_sim`, `ch_tra`, `de`, `fr`, `ar` 등을 들고, RapidOCR와 Tesseract에는 다른 코드를 쓰며, 대표적인 자신의 페이지로 엔진을 비교하라고 권합니다.
-- **AI 안전 필터.** 프로젝트의 AI 안전 페이지는 숨겨진 콘텐츠나 페이지 밖 콘텐츠가 모델에 닿기 전에 걸러 내는 필터를 설명합니다. 이 페이지에 따르면 일부는 기본으로 켜져 있어 `--content-safety-off`로 끌 수 있고, `--filter-hidden-text`와 `--sanitize`(이메일, URL, 전화번호를 자리표시자로 바꿈) 같은 것은 선택 사항입니다.
+- **AI 안전 필터.** 프로젝트의 AI 안전 페이지는 숨겨진 콘텐츠나 페이지 밖 콘텐츠가 모델에 닿기 전에 걸러 내는 필터를 설명하며 일부는 기본으로 켜져 있다고 합니다. [CLI 레퍼런스](https://opendataloader.org/docs/reference/cli-options)에 따르면 `--content-safety-off`로 이를 끌 수 있고, `--filter-hidden-text`는 기본값이 꺼짐이며, `--sanitize`(이메일, 전화번호, IP, 신용카드 번호, URL을 자리표시자로 바꿈)는 선택 사항입니다
 - **기타 연동.** [Haystack 문서](https://docs.haystack.deepset.ai/docs/opendataloaderconverter)는 `opendataloader-pdf-haystack` 패키지의 `OpenDataLoaderConverter`를 소개하고, 프로젝트의 GitHub 조직은 `opendataloader-pdf-llamaindex`를 호스팅합니다. 둘 다 Java 11 이상이 필요합니다.
 - **기존 PDF 태그.** 핵심 부분은 이미 태그가 있는 PDF의 태그를 읽을 수 있으며(`--use-struct-tree`), 결과는 그 태그의 품질에 달려 있습니다. 태그 생성과 PDF/UA 내보내기는 별도 프로젝트인 Accessure의 몫이며, 이 사이트는 태깅과 검증이 PDF/UA, WCAG, EN 301 549 준수를 보장하지 않는다고 밝힙니다.
 - 저장소에는 MCP 서버 폴더(`python/opendataloader-pdf-mcp`)도 있고 그 README는 `pip install opendataloader-pdf-mcp`를 안내하지만, 2026년 12월 22일 기준 PyPI에는 그 이름의 패키지가 없어 이 리뷰는 설치 경로를 확인하지 않습니다.
 - 코퍼스와 채점: README에 따르면 벤치마크는 실제 PDF 200건을 쓰고 속도는 Apple M4에서 측정되었습니다. 경쟁 제품을 파는 Nutrient의 [설명](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/)에 따르면 표 정확도(TEDS)는 200건 중 42건, 제목 구조는 107건에서만 채점됩니다.
-- 제3자의 재실행: 경쟁 제품을 판매하는 Nutrient는 Apple M3 Ultra에서 다른 버전으로 벤치마크를 다시 돌려 약간 다른 수치를 보고했습니다. PromptQuorum은 어느 쪽 수치도 재현하지 않았습니다.
+- 제3자의 실행: 경쟁 제품을 판매하는 Nutrient는 Apple M3 Ultra에서 다른 버전으로 자체 실행한 벤치마크 결과를 공개하며 다른 수치를 보고했습니다. PromptQuorum은 어느 쪽 수치도 재현하지 않았습니다.
 - **코드는 저장소의 [LICENSE 파일](https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE)에 따라 Apache 2.0으로 배포되며, 2.0 이전 릴리스는 MPL 2.0이었습니다.** 홈페이지는 오픈소스 도구를 무료로 표시합니다.
 - 홈페이지에는 Hancom Semantix Engine(OCR, 레이아웃, 표, 차트, 수식, 이미지 설명)을 기반으로 한 "Custom pricing" 엔터프라이즈 등급이 나와 있고, 가격은 문서량과 배포 방식에 따라 달라진다고 합니다. Accessure에는 PDF/UA 내보내기, 검증, 수정 도구를 포함한 별도의 엔터프라이즈 등급이 있으며, 문의는 [문의 페이지](https://opendataloader.org/contact)를 통해 합니다.
 - **접근성 담당 팀** 중 핵심 부분으로 기존 PDF의 태그를 읽으려는 팀, 또는 태깅과 veraPDF 기반 점검을 위해 별도 프로젝트 Accessure를 평가하려는 팀.
+- **Docker.** [제품 페이지](https://opendataloader.org/dataloader)에는 컨테이너 방식이 나오지만 README에는 없고 이미지도 찾지 못했습니다.
 - **운영체제.** 지원 목록이 공개되어 있지 않습니다. 저장소의 CI 워크플로 대부분은 Ubuntu에서 실행되고, 스모크 테스트 워크플로 하나는 Windows와 macOS에서도 실행됩니다.
 - **다른 파일 형식.** Word, Excel, PowerPoint, 이미지 입력은 핵심 부분에서 처리되지 않으며, README는 Hancom Data Loader를 여전히 "Coming Soon"으로 표시합니다.
 - **유지 관리 주체.** 핵심 부분의 README에는 회사 이름이 없습니다. Accessure의 README와 국내 언론은 Hancom을 언급하지만, 핵심 부분을 어느 법인이 유지 관리하는지는 프로젝트가 밝히지 않았습니다.
@@ -416,6 +502,6 @@
 - [GitHub의 OpenDataLoader Accessure](https://github.com/opendataloader-project/opendataloader-pdf-accessure) — 태그가 있는 PDF를 다루는 별도 프로젝트의 README(2026년 12월 22일에 읽음).
 - [Haystack 문서의 OpenDataLoaderConverter](https://docs.haystack.deepset.ai/docs/opendataloaderconverter) — 패키지 이름과 로컬 처리(2026년 12월 22일에 읽음).
 - [Byline Network](https://byline.network/2026/03/12-553/)와 [Money Today](https://www.mt.co.kr/stock/2026/03/12/2026031210029674766) — Hancom의 2.0 버전 공개를 전한 2026년 3월 12일자 국내 언론 보도(2026년 12월 22일에 읽음).
-- [Nutrient: opendataloader-bench 벤치마크](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — 코퍼스, 채점, 경쟁 업체의 재실행(2026년 12월 22일에 읽음).
+- [Nutrient: opendataloader-bench 벤치마크](https://www.nutrient.io/blog/pdf-extraction-benchmark-opendataloader-bench/) — 코퍼스, 채점, 경쟁 업체의 자체 실행(2026년 12월 22일에 읽음).
 - [Docling 리뷰](/ko/power-local-llm/docling-review) — 이 글에서 하이브리드 모드의 백엔드로 등장하는 오픈소스 문서 파서.
 - [로컬 PDF 파서 비교](/ko/power-local-llm/local-pdf-parsers-compared) — Docling, Marker, MinerU, OpenDataLoader PDF 비교.
