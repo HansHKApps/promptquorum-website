@@ -1,13 +1,13 @@
 // Local AI App Directory — Perfect Memory AI: searchable screen and meeting memory (layer: desktop, personal assistants)
 // Added 2026-10-30 at the owner's request; refreshed 2026-12-22. Facts verified 2026-10-30 and 2026-12-22 from perfectmemory.ai (home, /pricing, /pricing/pro-offline,
 // /download, /private-by-design, /mcp, /blog, /terms, support pages, /support/getting-started/how-to-install), the privacy policy at /privacy (last updated
-// 2026-06-30; company "Perfect Memory llc"; no country of incorporation stated there) and GitHub Releases of DariusKocar/PerfectMemoryMac-releases
+// 2026-06-30; company "Perfect Memory LLC"; no country of incorporation stated there) and GitHub Releases of DariusKocar/PerfectMemoryMac-releases
 // (a public Sparkle update feed + release assets, no source code): v0.17.28 pre-release published 2026-12-22, v0.17.25 stable published 2026-10-17.
 // Windows: on 2026-12-22 /download/windows redirected to downloads.perfectmemory.ai/static/4.5.135/Perfect Memory.msi (was 4.0.187 on 2026-10-30; file
 // Last-Modified 2026-12-09; whether 4.5.135 is the app version is not stated, so no Windows version is claimed). The Microsoft Store listing XP9M33WLFS472F shows
 // a package update on 2026-12-09, rating 3.9 from 10 ratings, English as the only listed language.
 // HQ: the privacy policy names no country (only US data storage); the terms (effective 2026-06-30) give Perfect Memory LLC an address in Hillsboro, Oregon and
-// Colorado governing law. hqCountry is left unset on purpose for the owner to decide (flag for owner in the 2026-12-22 report).
+// Colorado governing law. hqCountry is set to US from the terms page (owner rule: country from the legal documents).
 // Locality is hybrid: capture, OCR, speech recognition and storage are on the PC/Mac; the built-in AI sends the question and the history
 // excerpts it needs through the maker's server to the AI provider (OpenAI per the privacy policy); pointing the assistant at Ollama, LM Studio
 // or Jan keeps answers on the machine (/private-by-design, homepage). Pro Offline ($79) "requires you to provide your own AI". The optional
@@ -58,6 +58,8 @@ export const app: ToolRecord = {
   },
   verdict: 'Best for people who want a searchable record of their screen and meetings and are willing to connect Ollama, LM Studio or Jan to keep AI answers on their machine; limited by a default AI path that goes through the maker\'s server to OpenAI, closed source, a licence for personal non-commercial use, no stated app version for Windows, no independent hands-on review found and privacy and security claims PromptQuorum could not check.',
   lastVerifiedDate: '2026-12-22',
+  hqCountry: 'US',
+  hqCountrySource: 'https://www.perfectmemory.ai/terms', // Perfect Memory LLC, Hillsboro, Oregon; Colorado law
   lastUpstreamUpdate: '2026-12-22', // Mac beta v0.17.28 (GitHub Releases pre-release, read 2026-12-22); stable 0.17.25 is 2026-10-17; Windows Store package updated 2026-12-09
   lastUpstreamUpdateSource: 'https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28',
 }

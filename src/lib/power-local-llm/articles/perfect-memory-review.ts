@@ -22,7 +22,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Perfect Memory AI Review: Searchable Screen and Meeting Memory',
     seoTitle: 'Perfect Memory AI Review: Searchable Screen and Meetings',
     intro:
-      'Perfect Memory AI is a Windows and Mac app from [Perfect Memory llc](https://www.perfectmemory.ai) that, per its maker, records what appears on your screen and transcribes your meetings on your own machine, so you can search and ask about them later. Its AI answers are local only if you connect Ollama, LM Studio or Jan; otherwise they go through the maker\'s server. This review is based on the maker\'s website, terms, privacy policy, support pages, blog, Microsoft Store listing and release feed, read on 22 December 2026; PromptQuorum has not tested the app hands-on.',
+      'Perfect Memory AI is a Windows and Mac app from [Perfect Memory LLC](https://www.perfectmemory.ai) that, per its maker, records what appears on your screen and transcribes your meetings on your own machine, so you can search and ask about them later. Its AI answers are local only if you connect Ollama, LM Studio or Jan; otherwise they go through the maker\'s server. This review is based on the maker\'s website, terms, privacy policy, support pages, blog, Microsoft Store listing and release feed, read on 22 December 2026; PromptQuorum has not tested the app hands-on.',
     metaDescription:
       'Perfect Memory AI review: per its maker, a Windows and Mac app that records screen and meetings locally. AI stays local only with Ollama, LM Studio or Jan.',
     twitterDescription:
@@ -92,10 +92,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance: per the maker\'s [release feed](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases), Mac beta 0.17.28 came out on 22 December 2026 and the latest stable Mac build, 0.17.25, on 17 October 2026 (read on 22 December 2026), so no stale-project warning applies.',
-          'Cost: per the [pricing pages](https://www.perfectmemory.ai/pricing) read on 22 December 2026, a free plan, Pro at $15 a month billed yearly, and a one-time Pro Offline plan at $79 for people who bring their own AI.',
+          'Maintenance: per the maker\'s [release feed](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases), Mac beta 0.17.28 came out on 22 December 2026 and the latest stable Mac build, 0.17.25, on 17 October 2026, so no stale-project warning applies.',
+          'Cost: per the [pricing pages](https://www.perfectmemory.ai/pricing), a free plan, Pro at $15 a month billed yearly, and a one-time Pro Offline plan at $79 for people who bring their own AI.',
           'Platforms: Windows 10 and 11, and macOS 14 or later on Apple silicon.',
-          'Maker: Perfect Memory llc, with no published source code; its [terms](https://www.perfectmemory.ai/terms) grant a licence "solely for your personal, non-commercial use".',
+          'Maker: Perfect Memory LLC, with no published source code; its [terms](https://www.perfectmemory.ai/terms) grant a licence "solely for your personal, non-commercial use".',
           'Integrations: an optional MCP connection with six tools for Claude, ChatGPT and other assistants, off by default.',
         ],
         callouts: [
@@ -109,7 +109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-perfect-memory',
         title: 'What Is Perfect Memory AI?',
         content: [
-          '**Perfect Memory AI records your screen and your meetings on a Windows PC or Mac, reads the text on screen, and lets you search and question that history.** The maker, Perfect Memory llc, calls it a way to ask about “anything you\'ve seen, said or heard”. It is sold in a free plan, a yearly Pro plan and a one-time Pro Offline plan.',
+          '**Perfect Memory AI records your screen and your meetings on a Windows PC or Mac, reads the text on screen, and lets you search and question that history.** The maker, Perfect Memory LLC, calls it a way to ask about “anything you\'ve seen, said or heard”. It is sold in a free plan, a yearly Pro plan and a one-time Pro Offline plan.',
           'The Mac app is labelled new on the download page. The Windows app has its own download and a Microsoft Store listing. The maker also publishes comparison posts on its [blog](https://www.perfectmemory.ai/blog) against Microsoft Recall, Screenpipe, Rewind, Granola and ChatGPT Computer History; these are the maker\'s own views and were not evaluated here.',
         ],
       },
@@ -132,7 +132,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Terms', 'How to get it': '[perfectmemory.ai/terms](https://www.perfectmemory.ai/terms)' },
           { 'Option': 'Source code', 'How to get it': 'Not published' },
         ],
-        note: 'Versions read on 22 December 2026: Mac stable 0.17.25 (published 17 October 2026) and Mac beta 0.17.28, a pre-release published on 22 December 2026, on the maker\'s [release feed](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28). For Windows, the [Microsoft Store listing](https://apps.microsoft.com/detail/xp9m33wlfs472f) shows a package update on 9 December 2026, a rating of 3.9 from 10 ratings and English as its only listed language; the MSI link now serves a folder named 4.5.135 (it was 4.0.187 on 30 October 2026), but the site does not say whether that is the app version. Prices are the maker\'s USD figures, read on 22 December 2026, and are not converted; a maker blog post names Pro at $19 a month, which the pricing page does not list. The release notes and blog also mention an iPhone app, but PromptQuorum found no App Store listing on 22 December 2026.',
+        note: 'Versions read on 22 December 2026: Mac stable 0.17.25 (published 17 October 2026) and Mac beta 0.17.28, a pre-release published on 22 December 2026, on the maker\'s [release feed](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28). For Windows, the [Microsoft Store listing](https://apps.microsoft.com/detail/xp9m33wlfs472f) shows a package update on 9 December 2026, a rating of 3.9 from 10 ratings and English as its only listed language; the MSI link now serves a folder named 4.5.135 (it was 4.0.187 on 30 October 2026), but the site does not say whether that is the app version. Prices are the maker\'s USD figures, read on 22 December 2026, and are not converted; a maker blog post gives Pro as $15 a month billed yearly or $19 billed monthly; the pricing page lists only the $15 with yearly billing. The release notes and blog also mention an iPhone app, but PromptQuorum found no App Store listing on 22 December 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -173,11 +173,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Local vs. Cloud: Data Flow and Privacy',
         content: [
-          '**Screenshots, the text read from them and meeting transcripts are made and stored on your own computer, and the maker says it does not upload recordings.** The [privacy policy](https://www.perfectmemory.ai/privacy), dated 30 June 2026, says that by default no screenshots, video or audio leave the device. Usage analytics and crash reports can be switched off; the policy lists Vercel, AppCenter, Sentry, Fathom and Segment as analytics partners, and says data is stored in the United States.',
-          '**AI answers are the hybrid part.** If you point the assistant at a model on your computer through Ollama, LM Studio or Jan, the maker says questions are answered there. With the built-in AI, your question and the parts of your history it needs go through the maker\'s server to the AI provider, which the policy names as OpenAI, without your account details; where that processing happens is not stated. The maker\'s blog says a count of AI requests, by kind and provider but not content, is also sent to its server.',
+          '**Per the maker, screenshots, the text read from them and meeting transcripts are made and stored on your own computer, and it does not upload recordings.** The [privacy policy](https://www.perfectmemory.ai/privacy), dated 30 June 2026, says that by default no screenshots, video or audio leave the device. Usage analytics and crash reports can be switched off; the policy lists Vercel, AppCenter, Sentry, Fathom and Segment as analytics partners, and says data is stored in the United States.',
+          '**AI answers are the hybrid part.** If you point the assistant at a model on your computer through Ollama, LM Studio or Jan, the maker says questions are answered there. With the built-in AI, your question and the parts of your history it needs go through the maker\'s server to the AI provider, which the policy names as OpenAI (the maker\'s Private by design page adds that it receives them without your account details); where that processing happens is not stated. The maker\'s blog says a count of AI requests, by kind and provider but not content, is also sent to its server.',
           'The Claude and ChatGPT connection is off until you turn it on. When an assistant asks, a cloud relay passes the request to your computer and the result back without keeping either; the content then reaches that assistant\'s provider under its own terms. You choose whether it can read screen history, meetings or both. The blog says the iPhone app reaches your history through the same relay.',
           'The maker says that on a Mac every screenshot is encrypted with AES-256 and the key sits in the Keychain; on Windows the database, including recognised text, is encrypted automatically and screenshots can be encrypted in Settings. The search index is not encrypted by the app, so it relies on FileVault or BitLocker. Recording pauses in private and incognito browser windows, apps such as a password manager can be excluded, and you can delete the last 15 minutes or everything.',
-          'The [terms](https://www.perfectmemory.ai/terms), effective 30 June 2026, name Perfect Memory LLC at an address in Hillsboro, Oregon, are governed by Colorado law, require users to be 18 or older and provide for binding arbitration. On consent, the maker\'s [legal-compliance page](https://www.perfectmemory.ai/support/meetings/legal-compliance) says nobody in a call is told that it is being transcribed, suggests saying “I use a tool that takes notes for me”, and states that it is not legal advice.',
+          'The [terms](https://www.perfectmemory.ai/terms), effective 30 June 2026, name Perfect Memory LLC at an address in Hillsboro, Oregon, are governed by Colorado law, require users to be 18 or older and provide for binding arbitration. On consent, the maker\'s [legal-compliance page](https://www.perfectmemory.ai/support/meetings/legal-compliance) says nobody in a call is told that it is being transcribed, suggests saying “I use a tool that takes notes for me”, and states that it is not legal advice. The page adds that about a dozen US states require everyone\'s agreement first.',
         ],
         callouts: [
           {
@@ -344,7 +344,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Perfect Memory AI Rezension: durchsuchbares Bildschirm- und Meeting-Gedächtnis',
     seoTitle: 'Perfect Memory AI Rezension: Bildschirm & Meetings suchen',
     intro:
-      'Perfect Memory AI ist eine Windows- und Mac-App von [Perfect Memory llc](https://www.perfectmemory.ai), die laut Hersteller auf Ihrem eigenen Rechner aufzeichnet, was auf dem Bildschirm erscheint, und Ihre Meetings transkribiert, damit Sie später darin suchen und Fragen dazu stellen können. Die KI-Antworten bleiben nur lokal, wenn Sie Ollama, LM Studio oder Jan anbinden; sonst laufen sie über den Server des Herstellers. Diese Rezension stützt sich auf Website, Nutzungsbedingungen, Datenschutzerklärung, Support-Seiten, Blog, Microsoft-Store-Eintrag und Release-Feed des Herstellers, gelesen am 22. Dezember 2026; PromptQuorum hat die App nicht praktisch getestet.',
+      'Perfect Memory AI ist eine Windows- und Mac-App von [Perfect Memory LLC](https://www.perfectmemory.ai), die laut Hersteller auf Ihrem eigenen Rechner aufzeichnet, was auf dem Bildschirm erscheint, und Ihre Meetings transkribiert, damit Sie später darin suchen und Fragen dazu stellen können. Die KI-Antworten bleiben nur lokal, wenn Sie Ollama, LM Studio oder Jan anbinden; sonst laufen sie über den Server des Herstellers. Diese Rezension stützt sich auf Website, Nutzungsbedingungen, Datenschutzerklärung, Support-Seiten, Blog, Microsoft-Store-Eintrag und Release-Feed des Herstellers, gelesen am 22. Dezember 2026; PromptQuorum hat die App nicht praktisch getestet.',
     metaDescription:
       'Perfect Memory AI Rezension: laut Hersteller zeichnet die Windows- und Mac-App Bildschirm und Meetings auf. KI lokal nur mit Ollama, LM Studio oder Jan.',
     twitterDescription:
@@ -414,10 +414,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Pflege: Laut [Release-Feed](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) des Herstellers erschien die Mac-Beta 0.17.28 am 22. Dezember 2026 und der aktuelle stabile Mac-Build 0.17.25 am 17. Oktober 2026 (gelesen am 22. Dezember 2026); eine Warnung vor einem veralteten Projekt entfällt daher.',
-          'Kosten: Laut den [Preisseiten](https://www.perfectmemory.ai/pricing), gelesen am 22. Dezember 2026, ein kostenloser Tarif, Pro für $15 im Monat bei jährlicher Abrechnung und das einmalige Pro Offline für $79 für alle, die ihre eigene KI mitbringen.',
+          'Pflege: Laut [Release-Feed](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) des Herstellers erschien die Mac-Beta 0.17.28 am 22. Dezember 2026 und der aktuelle stabile Mac-Build 0.17.25 am 17. Oktober 2026; eine Warnung vor einem veralteten Projekt entfällt daher.',
+          'Kosten laut den [Preisseiten](https://www.perfectmemory.ai/pricing): ein kostenloser Tarif, Pro für $15 im Monat bei jährlicher Abrechnung und das einmalige Pro Offline für $79 für alle, die ihre eigene KI mitbringen.',
           'Plattformen: Windows 10 und 11 sowie macOS 14 oder neuer auf Apple Silicon.',
-          'Hersteller: Perfect Memory llc, ohne veröffentlichten Quellcode; die [Nutzungsbedingungen](https://www.perfectmemory.ai/terms) gewähren eine Lizenz „ausschließlich für Ihre persönliche, nicht kommerzielle Nutzung“.',
+          'Hersteller: Perfect Memory LLC, ohne veröffentlichten Quellcode; die [Nutzungsbedingungen](https://www.perfectmemory.ai/terms) gewähren eine Lizenz „ausschließlich für Ihre persönliche, nicht kommerzielle Nutzung“.',
           'Integrationen: eine optionale MCP-Verbindung mit sechs Tools für Claude, ChatGPT und andere Assistenten, standardmäßig aus.',
         ],
         callouts: [
@@ -431,7 +431,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-perfect-memory',
         title: 'Was ist Perfect Memory AI?',
         content: [
-          '**Perfect Memory AI zeichnet Ihren Bildschirm und Ihre Meetings auf einem Windows-PC oder Mac auf, liest den Text auf dem Bildschirm und lässt Sie diesen Verlauf durchsuchen und befragen.** Der Hersteller Perfect Memory llc beschreibt es als Möglichkeit, nach „allem, was Sie gesehen, gesagt oder gehört haben“ zu fragen. Es gibt einen kostenlosen Tarif, einen jährlichen Pro-Tarif und einen einmaligen Pro-Offline-Tarif.',
+          '**Perfect Memory AI zeichnet Ihren Bildschirm und Ihre Meetings auf einem Windows-PC oder Mac auf, liest den Text auf dem Bildschirm und lässt Sie diesen Verlauf durchsuchen und befragen.** Der Hersteller Perfect Memory LLC beschreibt es als Möglichkeit, nach „allem, was Sie gesehen, gesagt oder gehört haben“ zu fragen. Es gibt einen kostenlosen Tarif, einen jährlichen Pro-Tarif und einen einmaligen Pro-Offline-Tarif.',
           'Auf der Download-Seite ist die Mac-App als neu gekennzeichnet. Die Windows-App hat einen eigenen Download und einen Eintrag im Microsoft Store. Im [Blog](https://www.perfectmemory.ai/blog) veröffentlicht der Hersteller außerdem Vergleichsbeiträge zu Microsoft Recall, Screenpipe, Rewind, Granola und ChatGPT Computer History; das sind eigene Einschätzungen des Herstellers und wurden hier nicht bewertet.',
         ],
       },
@@ -454,7 +454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Nutzungsbedingungen', 'So erhalten Sie sie': '[perfectmemory.ai/terms](https://www.perfectmemory.ai/terms)' },
           { 'Option': 'Quellcode', 'So erhalten Sie sie': 'Nicht veröffentlicht' },
         ],
-        note: 'Am 22. Dezember 2026 gelesene Versionen: stabiler Mac-Build 0.17.25 (veröffentlicht am 17. Oktober 2026) und Mac-Beta 0.17.28, ein Pre-Release vom 22. Dezember 2026, im [Release-Feed](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) des Herstellers. Für Windows zeigt der [Microsoft-Store-Eintrag](https://apps.microsoft.com/detail/xp9m33wlfs472f) ein Paket-Update vom 9. Dezember 2026, eine Bewertung von 3,9 aus 10 Bewertungen und Englisch als einzige aufgeführte Sprache; der MSI-Link liefert jetzt einen Ordner namens 4.5.135 (am 30. Oktober 2026 war es 4.0.187), doch die Seite sagt nicht, ob das die App-Version ist. Preise sind die US-Dollar-Angaben des Herstellers, gelesen am 22. Dezember 2026, und wurden nicht umgerechnet; ein Blogbeitrag des Herstellers nennt Pro mit $19 im Monat, was die Preisseite nicht aufführt. Release-Notes und Blog erwähnen auch eine iPhone-App, doch PromptQuorum fand am 22. Dezember 2026 keinen App-Store-Eintrag.',
+        note: 'Am 22. Dezember 2026 gelesene Versionen: stabiler Mac-Build 0.17.25 (veröffentlicht am 17. Oktober 2026) und Mac-Beta 0.17.28, ein Pre-Release vom 22. Dezember 2026, im [Release-Feed](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) des Herstellers. Für Windows zeigt der [Microsoft-Store-Eintrag](https://apps.microsoft.com/detail/xp9m33wlfs472f) ein Paket-Update vom 9. Dezember 2026, eine Bewertung von 3,9 aus 10 Bewertungen und Englisch als einzige aufgeführte Sprache; der MSI-Link liefert jetzt einen Ordner namens 4.5.135 (am 30. Oktober 2026 war es 4.0.187), doch die Seite sagt nicht, ob das die App-Version ist. Preise sind die US-Dollar-Angaben des Herstellers, gelesen am 22. Dezember 2026, und wurden nicht umgerechnet; ein Blogbeitrag des Herstellers nennt Pro mit $15 im Monat bei jährlicher oder $19 bei monatlicher Abrechnung; die Preisseite führt nur die $15 bei jährlicher Abrechnung auf. Release-Notes und Blog erwähnen auch eine iPhone-App, doch PromptQuorum fand am 22. Dezember 2026 keinen App-Store-Eintrag.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -495,11 +495,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Lokal oder Cloud: Datenfluss und Datenschutz',
         content: [
-          '**Screenshots, der daraus gelesene Text und Meeting-Transkripte entstehen und liegen auf Ihrem eigenen Rechner; laut Hersteller lädt er keine Aufnahmen hoch.** Die [Datenschutzerklärung](https://www.perfectmemory.ai/privacy), vom 30. Juni 2026, sagt, dass standardmäßig keine Screenshots, Videos oder Audiodaten das Gerät verlassen. Nutzungsanalysen und Absturzberichte lassen sich abschalten; die Erklärung nennt Vercel, AppCenter, Sentry, Fathom und Segment als Analysepartner und sagt, die Daten würden in den USA gespeichert.',
-          '**Die KI-Antworten sind der hybride Teil.** Zeigen Sie den Assistenten über Ollama, LM Studio oder Jan auf ein Modell auf Ihrem Rechner, werden Fragen laut Hersteller dort beantwortet. Bei der eingebauten KI laufen Ihre Frage und die nötigen Teile Ihres Verlaufs über den Server des Herstellers zum KI-Anbieter, den die Erklärung als OpenAI nennt, ohne Ihre Kontodaten; wo diese Verarbeitung stattfindet, steht dort nicht. Laut Blog des Herstellers wird zudem die Anzahl der KI-Anfragen, nach Art und Anbieter, aber ohne Inhalt, an seinen Server gesendet.',
+          '**Laut Hersteller entstehen und liegen Screenshots, der daraus gelesene Text und Meeting-Transkripte auf Ihrem eigenen Rechner, und er lädt keine Aufnahmen hoch.** Die [Datenschutzerklärung](https://www.perfectmemory.ai/privacy), vom 30. Juni 2026, sagt, dass standardmäßig keine Screenshots, Videos oder Audiodaten das Gerät verlassen. Nutzungsanalysen und Absturzberichte lassen sich abschalten; die Erklärung nennt Vercel, AppCenter, Sentry, Fathom und Segment als Analysepartner und sagt, die Daten würden in den USA gespeichert.',
+          '**Die KI-Antworten sind der hybride Teil.** Zeigen Sie den Assistenten über Ollama, LM Studio oder Jan auf ein Modell auf Ihrem Rechner, werden Fragen laut Hersteller dort beantwortet. Bei der eingebauten KI laufen Ihre Frage und die nötigen Teile Ihres Verlaufs über den Server des Herstellers zum KI-Anbieter, den die Erklärung als OpenAI nennt (laut Seite „Private by design“ des Herstellers ohne Ihre Kontodaten); wo diese Verarbeitung stattfindet, steht dort nicht. Laut Blog des Herstellers wird zudem die Anzahl der KI-Anfragen, nach Art und Anbieter, aber ohne Inhalt, an seinen Server gesendet.',
           'Die Verbindung zu Claude und ChatGPT ist aus, bis Sie sie einschalten. Fragt ein Assistent an, reicht ein Cloud-Relay die Anfrage an Ihren Rechner und das Ergebnis zurück, ohne beides zu speichern; die Inhalte gelangen dann nach dessen eigenen Bedingungen zum Anbieter des Assistenten. Sie legen fest, ob er Bildschirmverlauf, Meetings oder beides lesen darf. Laut Blog erreicht die iPhone-App Ihren Verlauf über dasselbe Relay.',
           'Laut Hersteller wird am Mac jeder Screenshot mit AES-256 verschlüsselt, der Schlüssel liegt im Schlüsselbund; unter Windows wird die Datenbank samt erkanntem Text automatisch verschlüsselt, Screenshots lassen sich in den Einstellungen verschlüsseln. Der Suchindex wird von der App nicht verschlüsselt und verlässt sich auf FileVault oder BitLocker. In privaten Browserfenstern pausiert die Aufzeichnung, Apps wie ein Passwortmanager lassen sich ausschließen, und Sie können die letzten 15 Minuten oder alles löschen.',
-          'Die [Nutzungsbedingungen](https://www.perfectmemory.ai/terms), gültig ab 30. Juni 2026, nennen Perfect Memory LLC mit einer Adresse in Hillsboro, Oregon, unterliegen dem Recht von Colorado, verlangen ein Mindestalter von 18 Jahren und sehen ein verbindliches Schiedsverfahren vor. Zur Einwilligung sagt die [Seite des Herstellers zur Rechtslage](https://www.perfectmemory.ai/support/meetings/legal-compliance), dass niemand im Gespräch erfährt, dass transkribiert wird; sie empfiehlt den Satz „Ich nutze ein Tool, das für mich Notizen macht“ und betont, dass sie keine Rechtsberatung ist.',
+          'Die [Nutzungsbedingungen](https://www.perfectmemory.ai/terms), gültig ab 30. Juni 2026, nennen Perfect Memory LLC mit einer Adresse in Hillsboro, Oregon, unterliegen dem Recht von Colorado, verlangen ein Mindestalter von 18 Jahren und sehen ein verbindliches Schiedsverfahren vor. Zur Einwilligung sagt die [Seite des Herstellers zur Rechtslage](https://www.perfectmemory.ai/support/meetings/legal-compliance), dass niemand im Gespräch erfährt, dass transkribiert wird; sie empfiehlt den Satz „Ich nutze ein Tool, das für mich Notizen macht“ und betont, dass sie keine Rechtsberatung ist. Die Seite fügt hinzu, dass etwa ein Dutzend US-Bundesstaaten zuerst die Zustimmung aller verlangen.',
         ],
         callouts: [
           {
@@ -634,7 +634,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Reseña de Perfect Memory AI: memoria de pantalla y reuniones con búsqueda',
     seoTitle: 'Reseña de Perfect Memory AI: pantalla y reuniones',
     intro:
-      'Perfect Memory AI es una app para Windows y Mac de [Perfect Memory llc](https://www.perfectmemory.ai) que, según su fabricante, registra lo que aparece en tu pantalla y transcribe tus reuniones en tu propio equipo, para que luego puedas buscar y preguntar sobre ellas. Sus respuestas de IA solo son locales si conectas Ollama, LM Studio o Jan; si no, pasan por el servidor del fabricante. Esta reseña se basa en el sitio web, los términos, la política de privacidad, las páginas de soporte, el blog, la ficha de Microsoft Store y el feed de versiones del fabricante, leídos el 22 de diciembre de 2026; PromptQuorum no ha probado la app en la práctica.',
+      'Perfect Memory AI es una app para Windows y Mac de [Perfect Memory LLC](https://www.perfectmemory.ai) que, según su fabricante, registra lo que aparece en tu pantalla y transcribe tus reuniones en tu propio equipo, para que luego puedas buscar y preguntar sobre ellas. Sus respuestas de IA solo son locales si conectas Ollama, LM Studio o Jan; si no, pasan por el servidor del fabricante. Esta reseña se basa en el sitio web, los términos, la política de privacidad, las páginas de soporte, el blog, la ficha de Microsoft Store y el feed de versiones del fabricante, leídos el 22 de diciembre de 2026; PromptQuorum no ha probado la app en la práctica.',
     metaDescription:
       'Reseña de Perfect Memory AI: según su fabricante, app para Windows y Mac que graba pantalla y reuniones. IA local solo con Ollama, LM Studio o Jan.',
     twitterDescription:
@@ -704,10 +704,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Mantenimiento: según el [feed de versiones](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) del fabricante, la beta 0.17.28 para Mac salió el 22 de diciembre de 2026 y la última versión estable para Mac, la 0.17.25, el 17 de octubre de 2026 (leído el 22 de diciembre de 2026), por lo que no corresponde una advertencia de proyecto abandonado.',
-          'Coste: según las [páginas de precios](https://www.perfectmemory.ai/pricing) leídas el 22 de diciembre de 2026, un plan gratuito, Pro a $15 al mes facturado anualmente y un plan Pro Offline de pago único de $79 para quien aporta su propia IA.',
+          'Mantenimiento: según el [feed de versiones](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) del fabricante, la beta 0.17.28 para Mac salió el 22 de diciembre de 2026 y la última versión estable para Mac, la 0.17.25, el 17 de octubre de 2026, por lo que no corresponde una advertencia de proyecto abandonado.',
+          'Coste: según las [páginas de precios](https://www.perfectmemory.ai/pricing), un plan gratuito, Pro a $15 al mes facturado anualmente y un plan Pro Offline de pago único de $79 para quien aporta su propia IA.',
           'Plataformas: Windows 10 y 11, y macOS 14 o posterior en Apple Silicon.',
-          'Fabricante: Perfect Memory llc, sin código fuente publicado; sus [términos](https://www.perfectmemory.ai/terms) conceden una licencia «únicamente para tu uso personal y no comercial».',
+          'Fabricante: Perfect Memory LLC, sin código fuente publicado; sus [términos](https://www.perfectmemory.ai/terms) conceden una licencia «únicamente para tu uso personal y no comercial».',
           'Integraciones: una conexión MCP opcional con seis herramientas para Claude, ChatGPT y otros asistentes, desactivada por defecto.',
         ],
         callouts: [
@@ -721,7 +721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-perfect-memory',
         title: '¿Qué es Perfect Memory AI?',
         content: [
-          '**Perfect Memory AI registra tu pantalla y tus reuniones en un PC con Windows o un Mac, lee el texto de la pantalla y te permite buscar y consultar ese historial.** El fabricante, Perfect Memory llc, lo presenta como una forma de preguntar sobre «todo lo que has visto, dicho u oído». Se ofrece en un plan gratuito, un plan Pro anual y un plan Pro Offline de pago único.',
+          '**Perfect Memory AI registra tu pantalla y tus reuniones en un PC con Windows o un Mac, lee el texto de la pantalla y te permite buscar y consultar ese historial.** El fabricante, Perfect Memory LLC, lo presenta como una forma de preguntar sobre «todo lo que has visto, dicho u oído». Se ofrece en un plan gratuito, un plan Pro anual y un plan Pro Offline de pago único.',
           'La app para Mac aparece marcada como nueva en la página de descarga. La app para Windows tiene su propia descarga y una ficha en Microsoft Store. El fabricante también publica en su [blog](https://www.perfectmemory.ai/blog) comparativas con Microsoft Recall, Screenpipe, Rewind, Granola y ChatGPT Computer History; son opiniones del propio fabricante y no se han evaluado aquí.',
         ],
       },
@@ -744,7 +744,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opción': 'Términos', 'Cómo conseguirla': '[perfectmemory.ai/terms](https://www.perfectmemory.ai/terms)' },
           { 'Opción': 'Código fuente', 'Cómo conseguirla': 'No publicado' },
         ],
-        note: 'Versiones leídas el 22 de diciembre de 2026: Mac estable 0.17.25 (publicada el 17 de octubre de 2026) y beta para Mac 0.17.28, una versión preliminar publicada el 22 de diciembre de 2026, en el [feed de versiones](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) del fabricante. En Windows, la [ficha de Microsoft Store](https://apps.microsoft.com/detail/xp9m33wlfs472f) muestra una actualización del paquete el 9 de diciembre de 2026, una valoración de 3,9 sobre 10 valoraciones y el inglés como único idioma indicado; el enlace MSI ahora sirve una carpeta llamada 4.5.135 (era 4.0.187 el 30 de octubre de 2026), pero el sitio no dice si es la versión de la app. Los precios son las cifras en dólares estadounidenses del fabricante, leídas el 22 de diciembre de 2026, y no se han convertido; una entrada del blog del fabricante cita Pro a $19 al mes, algo que la página de precios no indica. Las notas de versión y el blog también mencionan una app para iPhone, pero PromptQuorum no encontró ninguna ficha en App Store el 22 de diciembre de 2026.',
+        note: 'Versiones leídas el 22 de diciembre de 2026: Mac estable 0.17.25 (publicada el 17 de octubre de 2026) y beta para Mac 0.17.28, una versión preliminar publicada el 22 de diciembre de 2026, en el [feed de versiones](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) del fabricante. En Windows, la [ficha de Microsoft Store](https://apps.microsoft.com/detail/xp9m33wlfs472f) muestra una actualización del paquete el 9 de diciembre de 2026, una valoración de 3,9 sobre 10 valoraciones y el inglés como único idioma indicado; el enlace MSI ahora sirve una carpeta llamada 4.5.135 (era 4.0.187 el 30 de octubre de 2026), pero el sitio no dice si es la versión de la app. Los precios son las cifras en dólares estadounidenses del fabricante, leídas el 22 de diciembre de 2026, y no se han convertido; una entrada del blog del fabricante indica Pro a $15 al mes facturado anualmente o $19 facturado mensualmente; la página de precios solo indica los $15 con facturación anual. Las notas de versión y el blog también mencionan una app para iPhone, pero PromptQuorum no encontró ninguna ficha en App Store el 22 de diciembre de 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -785,11 +785,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Local o nube: flujo de datos y privacidad',
         content: [
-          '**Las capturas, el texto leído de ellas y las transcripciones de reuniones se generan y se guardan en tu propio equipo, y el fabricante dice que no sube las grabaciones.** La [política de privacidad](https://www.perfectmemory.ai/privacy), fechada el 30 de junio de 2026, indica que por defecto ninguna captura, vídeo ni audio sale del dispositivo. Las analíticas de uso y los informes de fallos se pueden desactivar; la política nombra a Vercel, AppCenter, Sentry, Fathom y Segment como socios de analítica y dice que los datos se almacenan en Estados Unidos.',
-          '**Las respuestas de IA son la parte híbrida.** Si apuntas el asistente a un modelo de tu equipo mediante Ollama, LM Studio o Jan, el fabricante dice que las preguntas se responden allí. Con la IA integrada, tu pregunta y las partes de tu historial que necesita pasan por el servidor del fabricante hasta el proveedor de IA, que la política nombra como OpenAI, sin los datos de tu cuenta; no se indica dónde se realiza ese procesamiento. Según el blog del fabricante, también se envía a su servidor un recuento de las solicitudes de IA, por tipo y proveedor pero sin contenido.',
+          '**Según el fabricante, las capturas, el texto leído de ellas y las transcripciones de reuniones se generan y se guardan en tu propio equipo, y no sube las grabaciones.** La [política de privacidad](https://www.perfectmemory.ai/privacy), fechada el 30 de junio de 2026, indica que por defecto ninguna captura, vídeo ni audio sale del dispositivo. Las analíticas de uso y los informes de fallos se pueden desactivar; la política nombra a Vercel, AppCenter, Sentry, Fathom y Segment como socios de analítica y dice que los datos se almacenan en Estados Unidos.',
+          '**Las respuestas de IA son la parte híbrida.** Si apuntas el asistente a un modelo de tu equipo mediante Ollama, LM Studio o Jan, el fabricante dice que las preguntas se responden allí. Con la IA integrada, tu pregunta y las partes de tu historial que necesita pasan por el servidor del fabricante hasta el proveedor de IA, que la política nombra como OpenAI (según la página Private by design del fabricante, sin los datos de tu cuenta); no se indica dónde se realiza ese procesamiento. Según el blog del fabricante, también se envía a su servidor un recuento de las solicitudes de IA, por tipo y proveedor pero sin contenido.',
           'La conexión con Claude y ChatGPT está desactivada hasta que la actives. Cuando un asistente la solicita, un relé en la nube pasa la petición a tu equipo y devuelve el resultado sin guardar ninguna de las dos cosas; el contenido llega entonces al proveedor de ese asistente bajo sus propios términos. Tú eliges si puede leer el historial de pantalla, las reuniones o ambos. Según el blog, la app para iPhone accede a tu historial por el mismo relé.',
           'Según el fabricante, en Mac cada captura se cifra con AES-256 y la clave se guarda en el Llavero; en Windows la base de datos, con el texto reconocido, se cifra automáticamente y las capturas pueden cifrarse en Ajustes. La app no cifra el índice de búsqueda, que depende de FileVault o BitLocker. La grabación se pausa en ventanas de navegación privada, se pueden excluir apps como un gestor de contraseñas y puedes borrar los últimos 15 minutos o todo.',
-          'Los [términos](https://www.perfectmemory.ai/terms), vigentes desde el 30 de junio de 2026, nombran a Perfect Memory LLC con una dirección en Hillsboro, Oregón, se rigen por la ley de Colorado, exigen tener 18 años o más y prevén arbitraje vinculante. Sobre el consentimiento, la [página legal del fabricante](https://www.perfectmemory.ai/support/meetings/legal-compliance) dice que nadie en una llamada es avisado de la transcripción, sugiere decir «Uso una herramienta que toma notas por mí» y señala que no es asesoramiento jurídico.',
+          'Los [términos](https://www.perfectmemory.ai/terms), vigentes desde el 30 de junio de 2026, nombran a Perfect Memory LLC con una dirección en Hillsboro, Oregón, se rigen por la ley de Colorado, exigen tener 18 años o más y prevén arbitraje vinculante. Sobre el consentimiento, la [página legal del fabricante](https://www.perfectmemory.ai/support/meetings/legal-compliance) dice que nadie en una llamada es avisado de la transcripción, sugiere decir «Uso una herramienta que toma notas por mí» y señala que no es asesoramiento jurídico. La página añade que alrededor de una docena de estados de EE. UU. exigen primero el acuerdo de todos.',
         ],
         callouts: [
           {
@@ -924,7 +924,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Avis sur Perfect Memory AI : mémoire d\'écran et de réunions consultable',
     seoTitle: 'Avis sur Perfect Memory AI : recherche écran et réunions',
     intro:
-      'Perfect Memory AI est une application Windows et Mac de [Perfect Memory llc](https://www.perfectmemory.ai) qui, selon son éditeur, enregistre ce qui s\'affiche à l\'écran et transcrit vos réunions sur votre propre machine, pour que vous puissiez ensuite y chercher et l\'interroger. Ses réponses d\'IA ne sont locales que si vous connectez Ollama, LM Studio ou Jan ; sinon elles passent par le serveur de l\'éditeur. Cet avis s\'appuie sur le site de l\'éditeur, ses conditions d\'utilisation, sa politique de confidentialité, ses pages d\'assistance, son blog, sa fiche Microsoft Store et son flux de versions, lus le 22 décembre 2026 ; PromptQuorum n\'a pas testé l\'application en pratique.',
+      'Perfect Memory AI est une application Windows et Mac de [Perfect Memory LLC](https://www.perfectmemory.ai) qui, selon son éditeur, enregistre ce qui s\'affiche à l\'écran et transcrit vos réunions sur votre propre machine, pour que vous puissiez ensuite y chercher et l\'interroger. Ses réponses d\'IA ne sont locales que si vous connectez Ollama, LM Studio ou Jan ; sinon elles passent par le serveur de l\'éditeur. Cet avis s\'appuie sur le site de l\'éditeur, ses conditions d\'utilisation, sa politique de confidentialité, ses pages d\'assistance, son blog, sa fiche Microsoft Store et son flux de versions, lus le 22 décembre 2026 ; PromptQuorum n\'a pas testé l\'application en pratique.',
     metaDescription:
       'Avis sur Perfect Memory AI : selon l\'éditeur, appli Windows/Mac qui enregistre écran et réunions. IA locale seulement avec Ollama, LM Studio ou Jan.',
     twitterDescription:
@@ -994,10 +994,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Maintenance : selon le [flux de versions](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) de l\'éditeur, la bêta Mac 0.17.28 est sortie le 22 décembre 2026 et la dernière version stable pour Mac, 0.17.25, le 17 octobre 2026 (lu le 22 décembre 2026) ; aucun avertissement de projet inactif ne s\'applique donc.',
-          'Coût : selon les [pages de tarifs](https://www.perfectmemory.ai/pricing) lues le 22 décembre 2026, une offre gratuite, Pro à $15 par mois facturé à l\'année, et une offre Pro Offline à $79 en paiement unique pour ceux qui apportent leur propre IA.',
+          'Maintenance : selon le [flux de versions](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) de l\'éditeur, la bêta Mac 0.17.28 est sortie le 22 décembre 2026 et la dernière version stable pour Mac, 0.17.25, le 17 octobre 2026 ; aucun avertissement de projet inactif ne s\'applique donc.',
+          'Coût : selon les [pages de tarifs](https://www.perfectmemory.ai/pricing), une offre gratuite, Pro à $15 par mois facturé à l\'année, et une offre Pro Offline à $79 en paiement unique pour ceux qui apportent leur propre IA.',
           'Plateformes : Windows 10 et 11, et macOS 14 ou plus récent sur Apple Silicon.',
-          'Éditeur : Perfect Memory llc, sans code source publié ; ses [conditions d\'utilisation](https://www.perfectmemory.ai/terms) accordent une licence « uniquement pour votre usage personnel et non commercial ».',
+          'Éditeur : Perfect Memory LLC, sans code source publié ; ses [conditions d\'utilisation](https://www.perfectmemory.ai/terms) accordent une licence « uniquement pour votre usage personnel et non commercial ».',
           'Intégrations : une connexion MCP facultative à six outils pour Claude, ChatGPT et d\'autres assistants, désactivée par défaut.',
         ],
         callouts: [
@@ -1011,7 +1011,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-perfect-memory',
         title: 'Qu\'est-ce que Perfect Memory AI ?',
         content: [
-          '**Perfect Memory AI enregistre votre écran et vos réunions sur un PC Windows ou un Mac, lit le texte affiché et vous laisse rechercher et interroger cet historique.** L\'éditeur, Perfect Memory llc, la présente comme un moyen de poser des questions sur « tout ce que vous avez vu, dit ou entendu ». Elle existe en offre gratuite, en offre Pro facturée à l\'année et en offre Pro Offline à paiement unique.',
+          '**Perfect Memory AI enregistre votre écran et vos réunions sur un PC Windows ou un Mac, lit le texte affiché et vous laisse rechercher et interroger cet historique.** L\'éditeur, Perfect Memory LLC, la présente comme un moyen de poser des questions sur « tout ce que vous avez vu, dit ou entendu ». Elle existe en offre gratuite, en offre Pro facturée à l\'année et en offre Pro Offline à paiement unique.',
           'L\'application Mac est signalée comme nouvelle sur la page de téléchargement. L\'application Windows a son propre téléchargement et une fiche Microsoft Store. L\'éditeur publie aussi sur son [blog](https://www.perfectmemory.ai/blog) des comparatifs avec Microsoft Recall, Screenpipe, Rewind, Granola et ChatGPT Computer History ; ce sont ses propres points de vue, non évalués ici.',
         ],
       },
@@ -1034,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Option': 'Conditions d\'utilisation', 'Comment l\'obtenir': '[perfectmemory.ai/terms](https://www.perfectmemory.ai/terms)' },
           { 'Option': 'Code source', 'Comment l\'obtenir': 'Non publié' },
         ],
-        note: 'Versions lues le 22 décembre 2026 : Mac stable 0.17.25 (publiée le 17 octobre 2026) et bêta Mac 0.17.28, une préversion publiée le 22 décembre 2026, dans le [flux de versions](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) de l\'éditeur. Pour Windows, la [fiche Microsoft Store](https://apps.microsoft.com/detail/xp9m33wlfs472f) indique une mise à jour du paquet le 9 décembre 2026, une note de 3,9 sur 10 évaluations et l\'anglais comme seule langue listée ; le lien MSI renvoie désormais un dossier nommé 4.5.135 (4.0.187 le 30 octobre 2026), mais le site ne précise pas s\'il s\'agit de la version de l\'application. Les prix sont les montants en dollars américains de l\'éditeur, lus le 22 décembre 2026, et ne sont pas convertis ; un article de blog de l\'éditeur cite Pro à $19 par mois, ce que la page des tarifs n\'indique pas. Les notes de version et le blog mentionnent aussi une application iPhone, mais PromptQuorum n\'a trouvé aucune fiche App Store le 22 décembre 2026.',
+        note: 'Versions lues le 22 décembre 2026 : Mac stable 0.17.25 (publiée le 17 octobre 2026) et bêta Mac 0.17.28, une préversion publiée le 22 décembre 2026, dans le [flux de versions](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) de l\'éditeur. Pour Windows, la [fiche Microsoft Store](https://apps.microsoft.com/detail/xp9m33wlfs472f) indique une mise à jour du paquet le 9 décembre 2026, une note de 3,9 sur 10 évaluations et l\'anglais comme seule langue listée ; le lien MSI renvoie désormais un dossier nommé 4.5.135 (4.0.187 le 30 octobre 2026), mais le site ne précise pas s\'il s\'agit de la version de l\'application. Les prix sont les montants en dollars américains de l\'éditeur, lus le 22 décembre 2026, et ne sont pas convertis ; un article de blog de l\'éditeur indique Pro à $15 par mois facturé à l\'année ou $19 facturé au mois ; la page des tarifs ne mentionne que les $15 en facturation annuelle. Les notes de version et le blog mentionnent aussi une application iPhone, mais PromptQuorum n\'a trouvé aucune fiche App Store le 22 décembre 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1075,11 +1075,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Local ou cloud : flux de données et confidentialité',
         content: [
-          '**Les captures d\'écran, le texte qui en est lu et les transcriptions de réunions sont produits et stockés sur votre propre ordinateur, et l\'éditeur affirme ne pas téléverser les enregistrements.** La [politique de confidentialité](https://www.perfectmemory.ai/privacy), datée du 30 juin 2026, indique que, par défaut, aucune capture, vidéo ni donnée audio ne quitte l\'appareil. Les statistiques d\'usage et les rapports de plantage peuvent être désactivés ; la politique cite Vercel, AppCenter, Sentry, Fathom et Segment comme partenaires d\'analyse et dit que les données sont stockées aux États-Unis.',
-          '**Les réponses d\'IA sont la partie hybride.** Si vous dirigez l\'assistant vers un modèle de votre ordinateur via Ollama, LM Studio ou Jan, l\'éditeur dit que les questions y sont traitées. Avec l\'IA intégrée, votre question et les parties de votre historique nécessaires transitent par le serveur de l\'éditeur jusqu\'au fournisseur d\'IA, que la politique nomme OpenAI, sans vos données de compte ; le lieu de ce traitement n\'est pas indiqué. Selon le blog de l\'éditeur, un décompte des requêtes d\'IA, par type et fournisseur mais sans contenu, est aussi envoyé à son serveur.',
+          '**Selon l\'éditeur, les captures d\'écran, le texte qui en est lu et les transcriptions de réunions sont produits et stockés sur votre propre ordinateur, et il ne téléverse pas les enregistrements.** La [politique de confidentialité](https://www.perfectmemory.ai/privacy), datée du 30 juin 2026, indique que, par défaut, aucune capture, vidéo ni donnée audio ne quitte l\'appareil. Les statistiques d\'usage et les rapports de plantage peuvent être désactivés ; la politique cite Vercel, AppCenter, Sentry, Fathom et Segment comme partenaires d\'analyse et dit que les données sont stockées aux États-Unis.',
+          '**Les réponses d\'IA sont la partie hybride.** Si vous dirigez l\'assistant vers un modèle de votre ordinateur via Ollama, LM Studio ou Jan, l\'éditeur dit que les questions y sont traitées. Avec l\'IA intégrée, votre question et les parties de votre historique nécessaires transitent par le serveur de l\'éditeur jusqu\'au fournisseur d\'IA, que la politique nomme OpenAI (selon la page Private by design de l\'éditeur, sans vos données de compte) ; le lieu de ce traitement n\'est pas indiqué. Selon le blog de l\'éditeur, un décompte des requêtes d\'IA, par type et fournisseur mais sans contenu, est aussi envoyé à son serveur.',
           'La connexion à Claude et à ChatGPT est désactivée tant que vous ne l\'activez pas. Quand un assistant la sollicite, un relais cloud transmet la requête à votre ordinateur et le résultat en retour, sans conserver ni l\'une ni l\'autre ; le contenu parvient ensuite au fournisseur de cet assistant selon ses propres conditions. Vous choisissez s\'il peut lire l\'historique d\'écran, les réunions ou les deux. Selon le blog, l\'application iPhone accède à votre historique par le même relais.',
           'Selon l\'éditeur, sur Mac, chaque capture est chiffrée en AES-256 et la clé reste dans le Trousseau ; sous Windows, la base de données, texte reconnu compris, est chiffrée automatiquement et les captures peuvent l\'être dans les réglages. L\'index de recherche n\'est pas chiffré par l\'application et s\'appuie sur FileVault ou BitLocker. L\'enregistrement se met en pause dans les fenêtres de navigation privée, des applications comme un gestionnaire de mots de passe peuvent être exclues, et vous pouvez supprimer les 15 dernières minutes ou tout.',
-          'Les [conditions d\'utilisation](https://www.perfectmemory.ai/terms), en vigueur le 30 juin 2026, nomment Perfect Memory LLC avec une adresse à Hillsboro, dans l\'Oregon, sont régies par le droit du Colorado, exigent d\'avoir 18 ans ou plus et prévoient un arbitrage contraignant. Sur le consentement, la [page juridique de l\'éditeur](https://www.perfectmemory.ai/support/meetings/legal-compliance) dit que personne dans un appel n\'est prévenu de la transcription, suggère de dire « J\'utilise un outil qui prend des notes pour moi » et précise qu\'elle ne constitue pas un conseil juridique.',
+          'Les [conditions d\'utilisation](https://www.perfectmemory.ai/terms), en vigueur le 30 juin 2026, nomment Perfect Memory LLC avec une adresse à Hillsboro, dans l\'Oregon, sont régies par le droit du Colorado, exigent d\'avoir 18 ans ou plus et prévoient un arbitrage contraignant. Sur le consentement, la [page juridique de l\'éditeur](https://www.perfectmemory.ai/support/meetings/legal-compliance) dit que personne dans un appel n\'est prévenu de la transcription, suggère de dire « J\'utilise un outil qui prend des notes pour moi » et précise qu\'elle ne constitue pas un conseil juridique. La page ajoute qu\'environ une douzaine d\'États américains exigent d\'abord l\'accord de tous.',
         ],
         callouts: [
           {
@@ -1214,7 +1214,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Perfect Memory AI レビュー：画面と会議を検索できる記憶アプリ',
     seoTitle: 'Perfect Memory AI レビュー：画面と会議を検索',
     intro:
-      'Perfect Memory AIは、[Perfect Memory llc](https://www.perfectmemory.ai)が提供するWindows・Mac向けアプリで、開発元によると、画面に表示された内容を記録し、会議を自分のパソコン上で文字起こしして、あとから検索や質問ができます。AIの回答がローカルで完結するのはOllama、LM Studio、Janを接続した場合だけで、それ以外は開発元のサーバーを経由します。このレビューは、開発元のウェブサイト、利用規約、プライバシーポリシー、サポートページ、ブログ、Microsoft Storeの掲載ページ、リリースフィードを2026年12月22日に読み取った内容に基づいています。PromptQuorumはこのアプリを実際には試していません。',
+      'Perfect Memory AIは、[Perfect Memory LLC](https://www.perfectmemory.ai)が提供するWindows・Mac向けアプリで、開発元によると、画面に表示された内容を記録し、会議を自分のパソコン上で文字起こしして、あとから検索や質問ができます。AIの回答がローカルで完結するのはOllama、LM Studio、Janを接続した場合だけで、それ以外は開発元のサーバーを経由します。このレビューは、開発元のウェブサイト、利用規約、プライバシーポリシー、サポートページ、ブログ、Microsoft Storeの掲載ページ、リリースフィードを2026年12月22日に読み取った内容に基づいています。PromptQuorumはこのアプリを実際には試していません。',
     metaDescription:
       'Perfect Memory AIのレビュー。開発元によるとWindows・Macで画面と会議をローカル記録するアプリ。AIがローカルになるのはOllama、LM Studio、Janを使う場合のみ。',
     twitterDescription:
@@ -1284,10 +1284,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '更新状況：開発元の[リリースフィード](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases)によると、Mac版ベータ0.17.28は2026年12月22日、Mac版の最新の安定版0.17.25は2026年10月17日に公開されました（2026年12月22日に読み取った内容）。停止プロジェクトの警告は該当しません。',
-          '費用：2026年12月22日に読み取った[料金ページ](https://www.perfectmemory.ai/pricing)によると、無料プラン、年払いで月額$15のPro、自分のAIを使う人向けの買い切り$79のPro Offlineがあります。',
+          '更新状況：開発元の[リリースフィード](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases)によると、Mac版ベータ0.17.28は2026年12月22日、Mac版の最新の安定版0.17.25は2026年10月17日に公開されました。停止プロジェクトの警告は該当しません。',
+          '費用：[料金ページ](https://www.perfectmemory.ai/pricing)によると、無料プラン、年払いで月額$15のPro、自分のAIを使う人向けの買い切り$79のPro Offlineがあります。',
           '対応プラットフォーム：Windows 10／11、およびApple SiliconのmacOS 14以降です。',
-          '開発元：Perfect Memory llc。ソースコードは非公開で、[利用規約](https://www.perfectmemory.ai/terms)は「個人的かつ非商用の利用に限る」ライセンスを付与しています。',
+          '開発元：Perfect Memory LLC。ソースコードは非公開で、[利用規約](https://www.perfectmemory.ai/terms)は「個人的かつ非商用の利用に限る」ライセンスを付与しています。',
           '連携：Claude、ChatGPTなどのアシスタント向けに、6つのツールを持つ任意のMCP接続があり、初期設定ではオフです。',
         ],
         callouts: [
@@ -1301,7 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-perfect-memory',
         title: 'Perfect Memory AIとは',
         content: [
-          '**Perfect Memory AIは、WindowsのPCまたはMac上で画面と会議を記録し、表示されたテキストを読み取って、その履歴を検索・質問できるようにします。** 提供元のPerfect Memory llcは、「見たこと、話したこと、聞いたことのすべて」について質問できるものと説明しています。無料プラン、年払いのProプラン、買い切りのPro Offlineプランがあります。',
+          '**Perfect Memory AIは、WindowsのPCまたはMac上で画面と会議を記録し、表示されたテキストを読み取って、その履歴を検索・質問できるようにします。** 提供元のPerfect Memory LLCは、「見たこと、話したこと、聞いたことのすべて」について質問できるものと説明しています。無料プラン、年払いのProプラン、買い切りのPro Offlineプランがあります。',
           'ダウンロードページではMac版に「新着」の表示があります。Windows版には専用のダウンロードとMicrosoft Storeの掲載ページがあります。開発元は[ブログ](https://www.perfectmemory.ai/blog)で、Microsoft Recall、Screenpipe、Rewind、Granola、ChatGPT Computer Historyとの比較記事も公開しています。これらは開発元自身の見解で、ここでは評価していません。',
         ],
       },
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '項目': '利用規約', '入手方法': '[perfectmemory.ai/terms](https://www.perfectmemory.ai/terms)' },
           { '項目': 'ソースコード', '入手方法': '非公開' },
         ],
-        note: '2026年12月22日に読み取ったバージョン：開発元の[リリースフィード](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28)では、Mac版の安定版は0.17.25（2026年10月17日公開）、Mac版ベータは0.17.28（2026年12月22日公開のプレリリース）です。Windows版では、[Microsoft Storeの掲載ページ](https://apps.microsoft.com/detail/xp9m33wlfs472f)にパッケージの2026年12月9日の更新、10件の評価で3.9、対応言語は英語のみと表示されています。MSIリンクは現在4.5.135というフォルダーを返しますが（2026年10月30日は4.0.187）、これがアプリのバージョンかどうかはサイトに記載がありません。価格は開発元が示す米ドルの金額で、換算していません。開発元のブログ記事にはProが月額$19とありますが、料金ページには記載がありません。リリースノートとブログにはiPhoneアプリへの言及がありますが、PromptQuorumは2026年12月22日にApp Storeの掲載ページを見つけられませんでした。',
+        note: '2026年12月22日に読み取ったバージョン：開発元の[リリースフィード](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28)では、Mac版の安定版は0.17.25（2026年10月17日公開）、Mac版ベータは0.17.28（2026年12月22日公開のプレリリース）です。Windows版では、[Microsoft Storeの掲載ページ](https://apps.microsoft.com/detail/xp9m33wlfs472f)にパッケージの2026年12月9日の更新、10件の評価で3.9、対応言語は英語のみと表示されています。MSIリンクは現在4.5.135というフォルダーを返しますが（2026年10月30日は4.0.187）、これがアプリのバージョンかどうかはサイトに記載がありません。価格は開発元が示す米ドルの金額で、換算していません。開発元のブログ記事にはProが年払いで月額$15、月払いなら$19とありますが、料金ページに載っているのは年払いの$15だけです。リリースノートとブログにはiPhoneアプリへの言及がありますが、PromptQuorumは2026年12月22日にApp Storeの掲載ページを見つけられませんでした。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -1365,11 +1365,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'ローカルかクラウドか：データの流れとプライバシー',
         content: [
-          '**スクリーンショット、そこから読み取った文字、会議の文字起こしは自分のパソコン上で作られて保存され、開発元は録画をアップロードしないとしています。** 2026年6月30日付の[プライバシーポリシー](https://www.perfectmemory.ai/privacy)は、初期設定ではスクリーンショット、動画、音声は端末の外に出ないと述べています。利用状況の分析とクラッシュレポートはオフにできます。ポリシーは分析パートナーとしてVercel、AppCenter、Sentry、Fathom、Segmentを挙げ、データは米国に保存されるとしています。',
-          '**AIの回答がハイブリッドの部分です。** Ollama、LM Studio、Janでパソコン上のモデルにアシスタントを向ければ、質問はそこで答えられると開発元は述べています。内蔵AIでは、質問と必要な履歴の一部が開発元のサーバーを通ってAIプロバイダーに届きます。ポリシーはそれをOpenAIとし、アカウント情報は含まれないとしていますが、その処理がどこで行われるかは記載がありません。開発元のブログによると、AIリクエストの件数（種類とプロバイダー別で、内容は含まない）も同社のサーバーに送られます。',
+          '**開発元によると、スクリーンショット、そこから読み取った文字、会議の文字起こしは自分のパソコン上で作られて保存され、録画はアップロードされません。** 2026年6月30日付の[プライバシーポリシー](https://www.perfectmemory.ai/privacy)は、初期設定ではスクリーンショット、動画、音声は端末の外に出ないと述べています。利用状況の分析とクラッシュレポートはオフにできます。ポリシーは分析パートナーとしてVercel、AppCenter、Sentry、Fathom、Segmentを挙げ、データは米国に保存されるとしています。',
+          '**AIの回答がハイブリッドの部分です。** Ollama、LM Studio、Janでパソコン上のモデルにアシスタントを向ければ、質問はそこで答えられると開発元は述べています。内蔵AIでは、質問と必要な履歴の一部が開発元のサーバーを通ってAIプロバイダーに届きます。ポリシーはそれをOpenAIとしており、開発元のPrivate by designページによればアカウント情報は含まれませんが、その処理がどこで行われるかは記載がありません。開発元のブログによると、AIリクエストの件数（種類とプロバイダー別で、内容は含まない）も同社のサーバーに送られます。',
           'ClaudeやChatGPTとの接続は、有効にするまでオフです。アシスタントが要求すると、クラウドのリレーが要求をパソコンに渡して結果を返し、どちらも保存しません。内容はその後、そのアシスタントの提供元に、その提供元の規約のもとで届きます。画面履歴、会議、またはその両方のどれを読ませるかは自分で選べます。ブログによると、iPhoneアプリも同じリレーを通じて履歴にアクセスします。',
           '提供元によれば、Macでは各スクリーンショットがAES-256で暗号化され、鍵はキーチェーンに保管されます。Windowsでは認識されたテキストを含むデータベースが自動で暗号化され、スクリーンショットも設定で暗号化できます。検索インデックスはアプリでは暗号化されないため、FileVaultやBitLockerに頼ることになります。プライベートブラウズのウィンドウでは記録が一時停止し、パスワードマネージャーなどのアプリを除外でき、直近15分または全データを削除できます。',
-          '2026年6月30日施行の[利用規約](https://www.perfectmemory.ai/terms)は、Perfect Memory LLCをオレゴン州ヒルズボロの住所で示し、準拠法はコロラド州法、利用は18歳以上、拘束力のある仲裁を定めています。同意については、開発元の[法令順守のページ](https://www.perfectmemory.ai/support/meetings/legal-compliance)が、通話の参加者には文字起こしが知らされないと述べ、「自分の代わりにメモを取るツールを使っています」と伝えることを勧めたうえで、法的助言ではないとしています。',
+          '2026年6月30日施行の[利用規約](https://www.perfectmemory.ai/terms)は、Perfect Memory LLCをオレゴン州ヒルズボロの住所で示し、準拠法はコロラド州法、利用は18歳以上、拘束力のある仲裁を定めています。同意については、開発元の[法令順守のページ](https://www.perfectmemory.ai/support/meetings/legal-compliance)が、通話の参加者には文字起こしが知らされないと述べ、「自分の代わりにメモを取るツールを使っています」と伝えることを勧めたうえで、法的助言ではないとしています。同ページによると、米国の約12の州では、まず全員の同意が必要です。',
         ],
         callouts: [
           {
@@ -1504,7 +1504,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Análise do Perfect Memory AI: memória de tela e reuniões com busca',
     seoTitle: 'Análise do Perfect Memory AI: tela e reuniões pesquisáveis',
     intro:
-      'O Perfect Memory AI é um app para Windows e Mac da [Perfect Memory llc](https://www.perfectmemory.ai) que, segundo o fabricante, registra o que aparece na sua tela e transcreve suas reuniões no seu próprio computador, para que você possa pesquisar e perguntar sobre elas depois. As respostas de IA só são locais se você conectar Ollama, LM Studio ou Jan; caso contrário, passam pelo servidor do fabricante. Esta análise se baseia no site, nos termos, na política de privacidade, nas páginas de suporte, no blog, na página da Microsoft Store e no feed de versões do fabricante, lidos em 22 de dezembro de 2026; o PromptQuorum não testou o app na prática.',
+      'O Perfect Memory AI é um app para Windows e Mac da [Perfect Memory LLC](https://www.perfectmemory.ai) que, segundo o fabricante, registra o que aparece na sua tela e transcreve suas reuniões no seu próprio computador, para que você possa pesquisar e perguntar sobre elas depois. As respostas de IA só são locais se você conectar Ollama, LM Studio ou Jan; caso contrário, passam pelo servidor do fabricante. Esta análise se baseia no site, nos termos, na política de privacidade, nas páginas de suporte, no blog, na página da Microsoft Store e no feed de versões do fabricante, lidos em 22 de dezembro de 2026; o PromptQuorum não testou o app na prática.',
     metaDescription:
       'Análise do Perfect Memory AI: segundo o fabricante, app para Windows e Mac que grava tela e reuniões. IA local só com Ollama, LM Studio ou Jan.',
     twitterDescription:
@@ -1574,10 +1574,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'Manutenção: segundo o [feed de versões](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) do fabricante, o beta 0.17.28 para Mac saiu em 22 de dezembro de 2026 e a última versão estável para Mac, a 0.17.25, em 17 de outubro de 2026 (lido em 22 de dezembro de 2026), então não se aplica aviso de projeto parado.',
-          'Custo: segundo as [páginas de preços](https://www.perfectmemory.ai/pricing) lidas em 22 de dezembro de 2026, um plano gratuito, o Pro a $15 por mês cobrado anualmente e o plano Pro Offline de pagamento único por $79 para quem traz a própria IA.',
+          'Manutenção: segundo o [feed de versões](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) do fabricante, o beta 0.17.28 para Mac saiu em 22 de dezembro de 2026 e a última versão estável para Mac, a 0.17.25, em 17 de outubro de 2026, então não se aplica aviso de projeto parado.',
+          'Custo: segundo as [páginas de preços](https://www.perfectmemory.ai/pricing), um plano gratuito, o Pro a $15 por mês cobrado anualmente e o plano Pro Offline de pagamento único por $79 para quem traz a própria IA.',
           'Plataformas: Windows 10 e 11, e macOS 14 ou posterior em Apple Silicon.',
-          'Fabricante: Perfect Memory llc, sem código-fonte publicado; os [termos](https://www.perfectmemory.ai/terms) concedem uma licença "somente para o seu uso pessoal e não comercial".',
+          'Fabricante: Perfect Memory LLC, sem código-fonte publicado; os [termos](https://www.perfectmemory.ai/terms) concedem uma licença "somente para o seu uso pessoal e não comercial".',
           'Integrações: uma conexão MCP opcional com seis ferramentas para Claude, ChatGPT e outros assistentes, desativada por padrão.',
         ],
         callouts: [
@@ -1591,7 +1591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-perfect-memory',
         title: 'O que é o Perfect Memory AI?',
         content: [
-          '**O Perfect Memory AI registra sua tela e suas reuniões em um PC com Windows ou em um Mac, lê o texto da tela e permite pesquisar e consultar esse histórico.** O fabricante, Perfect Memory llc, o apresenta como um jeito de perguntar sobre “tudo o que você viu, disse ou ouviu”. Ele é oferecido em um plano gratuito, um plano Pro anual e um plano Pro Offline de pagamento único.',
+          '**O Perfect Memory AI registra sua tela e suas reuniões em um PC com Windows ou em um Mac, lê o texto da tela e permite pesquisar e consultar esse histórico.** O fabricante, Perfect Memory LLC, o apresenta como um jeito de perguntar sobre “tudo o que você viu, disse ou ouviu”. Ele é oferecido em um plano gratuito, um plano Pro anual e um plano Pro Offline de pagamento único.',
           'O app para Mac aparece marcado como novo na página de download. O app para Windows tem download próprio e uma página na Microsoft Store. O fabricante também publica em seu [blog](https://www.perfectmemory.ai/blog) comparativos com Microsoft Recall, Screenpipe, Rewind, Granola e ChatGPT Computer History; são opiniões do próprio fabricante e não foram avaliadas aqui.',
         ],
       },
@@ -1614,13 +1614,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Opção': 'Termos', 'Como obter': '[perfectmemory.ai/terms](https://www.perfectmemory.ai/terms)' },
           { 'Opção': 'Código-fonte', 'Como obter': 'Não publicado' },
         ],
-        note: 'Versões lidas em 22 de dezembro de 2026: Mac estável 0.17.25 (publicada em 17 de outubro de 2026) e beta para Mac 0.17.28, uma pré-versão publicada em 22 de dezembro de 2026, no [feed de versões](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) do fabricante. No Windows, a [página da Microsoft Store](https://apps.microsoft.com/detail/xp9m33wlfs472f) mostra uma atualização do pacote em 9 de dezembro de 2026, nota 3,9 em 10 avaliações e o inglês como único idioma listado; o link MSI agora serve uma pasta chamada 4.5.135 (era 4.0.187 em 30 de outubro de 2026), mas o site não diz se é a versão do app. Os preços são os valores em dólares americanos do fabricante, lidos em 22 de dezembro de 2026, e não foram convertidos; uma postagem do blog do fabricante cita o Pro a $19 por mês, o que a página de preços não lista. As notas de versão e o blog também mencionam um app para iPhone, mas o PromptQuorum não encontrou página na App Store em 22 de dezembro de 2026.',
+        note: 'Versões lidas em 22 de dezembro de 2026: Mac estável 0.17.25 (publicada em 17 de outubro de 2026) e beta para Mac 0.17.28, uma pré-versão publicada em 22 de dezembro de 2026, no [feed de versões](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) do fabricante. No Windows, a [página da Microsoft Store](https://apps.microsoft.com/detail/xp9m33wlfs472f) mostra uma atualização do pacote em 9 de dezembro de 2026, nota 3,9 em 10 avaliações e o inglês como único idioma listado; o link MSI agora serve uma pasta chamada 4.5.135 (era 4.0.187 em 30 de outubro de 2026), mas o site não diz se é a versão do app. Os preços são os valores em dólares americanos do fabricante, lidos em 22 de dezembro de 2026, e não foram convertidos; uma postagem do blog do fabricante cita o Pro a $15 por mês cobrado anualmente ou $19 cobrado mensalmente; a página de preços lista apenas os $15 com cobrança anual. As notas de versão e o blog também mencionam um app para iPhone, mas o PromptQuorum não encontrou página na App Store em 22 de dezembro de 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
         title: 'Primeiros passos',
         content: [
-          '**Os passos seguem o guia de instalação do fabricante; a PromptQuorum não os executou.**',
+          '**Os passos seguem o guia de instalação do fabricante; o PromptQuorum não os executou.**',
         ],
         numberedItems: [
           {
@@ -1655,11 +1655,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Local ou nuvem: fluxo de dados e privacidade',
         content: [
-          '**As capturas de tela, o texto lido delas e as transcrições de reuniões são geradas e guardadas no seu próprio computador, e o fabricante diz que não envia as gravações.** A [política de privacidade](https://www.perfectmemory.ai/privacy), datada de 30 de junho de 2026, diz que, por padrão, nenhuma captura, vídeo ou áudio sai do dispositivo. As análises de uso e os relatórios de falhas podem ser desativados; a política cita Vercel, AppCenter, Sentry, Fathom e Segment como parceiros de análise e diz que os dados ficam armazenados nos Estados Unidos.',
-          '**As respostas de IA são a parte híbrida.** Se você apontar o assistente para um modelo no seu computador por Ollama, LM Studio ou Jan, o fabricante diz que as perguntas são respondidas ali. Com a IA integrada, sua pergunta e as partes do histórico de que ela precisa passam pelo servidor do fabricante até o provedor de IA, que a política nomeia como OpenAI, sem os dados da sua conta; onde esse processamento ocorre não é informado. Segundo o blog do fabricante, uma contagem das solicitações de IA, por tipo e provedor mas sem conteúdo, também é enviada ao servidor dele.',
+          '**Segundo o fabricante, as capturas de tela, o texto lido delas e as transcrições de reuniões são geradas e guardadas no seu próprio computador, e as gravações não são enviadas.** A [política de privacidade](https://www.perfectmemory.ai/privacy), datada de 30 de junho de 2026, diz que, por padrão, nenhuma captura, vídeo ou áudio sai do dispositivo. As análises de uso e os relatórios de falhas podem ser desativados; a política cita Vercel, AppCenter, Sentry, Fathom e Segment como parceiros de análise e diz que os dados ficam armazenados nos Estados Unidos.',
+          '**As respostas de IA são a parte híbrida.** Se você apontar o assistente para um modelo no seu computador por Ollama, LM Studio ou Jan, o fabricante diz que as perguntas são respondidas ali. Com a IA integrada, sua pergunta e as partes do histórico de que ela precisa passam pelo servidor do fabricante até o provedor de IA, que a política nomeia como OpenAI (segundo a página Private by design do fabricante, sem os dados da sua conta); onde esse processamento ocorre não é informado. Segundo o blog do fabricante, uma contagem das solicitações de IA, por tipo e provedor mas sem conteúdo, também é enviada ao servidor dele.',
           'A conexão com Claude e ChatGPT fica desligada até você ativá-la. Quando um assistente pede, um relé na nuvem repassa a solicitação ao seu computador e devolve o resultado sem guardar nenhum dos dois; o conteúdo chega então ao provedor desse assistente sob os termos dele. Você escolhe se ele pode ler o histórico de tela, as reuniões ou ambos. Segundo o blog, o app para iPhone acessa seu histórico pelo mesmo relé.',
           'Segundo o fabricante, no Mac, cada captura é criptografada com AES-256 e a chave fica no Chaveiro; no Windows, o banco de dados, inclusive o texto reconhecido, é criptografado automaticamente e as capturas podem ser criptografadas nos Ajustes. O índice de busca não é criptografado pelo app e depende do FileVault ou do BitLocker. A gravação pausa em janelas de navegação privada, apps como um gerenciador de senhas podem ser excluídos, e você pode apagar os últimos 15 minutos ou tudo.',
-          'Os [termos](https://www.perfectmemory.ai/terms), em vigor desde 30 de junho de 2026, nomeiam a Perfect Memory LLC com endereço em Hillsboro, Oregon, são regidos pela lei do Colorado, exigem idade mínima de 18 anos e preveem arbitragem vinculante. Sobre consentimento, a [página jurídica do fabricante](https://www.perfectmemory.ai/support/meetings/legal-compliance) diz que ninguém na chamada é avisado da transcrição, sugere dizer “Uso uma ferramenta que faz anotações para mim” e afirma que não é aconselhamento jurídico.',
+          'Os [termos](https://www.perfectmemory.ai/terms), em vigor desde 30 de junho de 2026, nomeiam a Perfect Memory LLC com endereço em Hillsboro, Oregon, são regidos pela lei do Colorado, exigem idade mínima de 18 anos e preveem arbitragem vinculante. Sobre consentimento, a [página jurídica do fabricante](https://www.perfectmemory.ai/support/meetings/legal-compliance) diz que ninguém na chamada é avisado da transcrição, sugere dizer “Uso uma ferramenta que faz anotações para mim” e afirma que não é aconselhamento jurídico. A página acrescenta que cerca de uma dúzia de estados dos EUA exigem antes o acordo de todos.',
         ],
         callouts: [
           {
@@ -1724,7 +1724,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Posso usar sem enviar dados à OpenAI?',
-            a: 'Sim, segundo o fabricante: aponte o assistente para um modelo que rode no seu próprio computador. Para isso você precisa de hardware capaz de executar esse modelo, e a PromptQuorum não testou o resultado.',
+            a: 'Sim, segundo o fabricante: aponte o assistente para um modelo que rode no seu próprio computador. Para isso você precisa de hardware capaz de executar esse modelo, e o PromptQuorum não testou o resultado.',
           },
           {
             q: 'O que o plano Pro Offline de $79 oferece?',
@@ -1794,7 +1794,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'مراجعة Perfect Memory AI: ذاكرة قابلة للبحث للشاشة والاجتماعات',
     seoTitle: 'مراجعة Perfect Memory AI: بحث في الشاشة والاجتماعات',
     intro:
-      'Perfect Memory AI تطبيق لنظامي Windows وMac من [Perfect Memory llc](https://www.perfectmemory.ai) يسجّل، بحسب الشركة المصنِّعة، ما يظهر على شاشتك ويفرّغ اجتماعاتك نصيًا على جهازك، لتتمكن لاحقًا من البحث فيها وطرح الأسئلة عنها. لا تبقى إجابات الذكاء الاصطناعي محلية إلا إذا ربطت Ollama أو LM Studio أو Jan؛ وإلا فإنها تمر عبر خادم الشركة. تستند هذه المراجعة إلى موقع الشركة وشروطها وسياسة الخصوصية وصفحات الدعم والمدونة وصفحة Microsoft Store وخلاصة الإصدارات، وقد قُرئت في 22 ديسمبر 2026؛ ولم يجرّب PromptQuorum التطبيق عمليًا.',
+      'Perfect Memory AI تطبيق لنظامي Windows وMac من [Perfect Memory LLC](https://www.perfectmemory.ai) يسجّل، بحسب الشركة المصنِّعة، ما يظهر على شاشتك ويفرّغ اجتماعاتك نصيًا على جهازك، لتتمكن لاحقًا من البحث فيها وطرح الأسئلة عنها. لا تبقى إجابات الذكاء الاصطناعي محلية إلا إذا ربطت Ollama أو LM Studio أو Jan؛ وإلا فإنها تمر عبر خادم الشركة. تستند هذه المراجعة إلى موقع الشركة وشروطها وسياسة الخصوصية وصفحات الدعم والمدونة وصفحة Microsoft Store وخلاصة الإصدارات، وقد قُرئت في 22 ديسمبر 2026؛ ولم يجرّب PromptQuorum التطبيق عمليًا.',
     metaDescription:
       'مراجعة Perfect Memory AI: تطبيق Windows وMac يسجّل الشاشة والاجتماعات محليًا بحسب الشركة. الذكاء الاصطناعي محلي مع Ollama أو LM Studio أو Jan فقط.',
     twitterDescription:
@@ -1864,10 +1864,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          'الصيانة: بحسب [خلاصة الإصدارات](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) لدى الشركة، صدرت نسخة Mac التجريبية 0.17.28 في 22 ديسمبر 2026 وأحدث نسخة مستقرة لـ Mac، 0.17.25، في 17 أكتوبر 2026 (قُرئ في 22 ديسمبر 2026)، فلا ينطبق تحذير المشروع المتوقف.',
-          'التكلفة: بحسب [صفحات الأسعار](https://www.perfectmemory.ai/pricing) التي قُرئت في 22 ديسمبر 2026، خطة مجانية، وخطة Pro بسعر $15 شهريًا تُدفع سنويًا، وخطة Pro Offline لمرة واحدة بسعر $79 لمن يأتي بذكائه الاصطناعي الخاص.',
+          'الصيانة: بحسب [خلاصة الإصدارات](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases) لدى الشركة، صدرت نسخة Mac التجريبية 0.17.28 في 22 ديسمبر 2026 وأحدث نسخة مستقرة لـ Mac، 0.17.25، في 17 أكتوبر 2026، فلا ينطبق تحذير المشروع المتوقف.',
+          'التكلفة: بحسب [صفحات الأسعار](https://www.perfectmemory.ai/pricing)، خطة مجانية، وخطة Pro بسعر $15 شهريًا تُدفع سنويًا، وخطة Pro Offline لمرة واحدة بسعر $79 لمن يأتي بذكائه الاصطناعي الخاص.',
           'المنصات: Windows 10 و11، وmacOS 14 أو أحدث على معالجات Apple Silicon.',
-          'الشركة: Perfect Memory llc، دون شيفرة مصدرية منشورة؛ وتمنح [شروطها](https://www.perfectmemory.ai/terms) ترخيصًا “لاستخدامك الشخصي غير التجاري فقط”.',
+          'الشركة: Perfect Memory LLC، دون شيفرة مصدرية منشورة؛ وتمنح [شروطها](https://www.perfectmemory.ai/terms) ترخيصًا “لاستخدامك الشخصي غير التجاري فقط”.',
           'التكامل: اتصال MCP اختياري بست أدوات لـ Claude وChatGPT ومساعدين آخرين، وهو معطّل افتراضيًا.',
         ],
         callouts: [
@@ -1881,7 +1881,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-perfect-memory',
         title: 'ما هو Perfect Memory AI؟',
         content: [
-          '**يسجّل Perfect Memory AI شاشتك واجتماعاتك على حاسوب Windows أو Mac، ويقرأ النص الظاهر على الشاشة، ويتيح لك البحث في هذا السجل والاستعلام عنه.** وتصفه الشركة Perfect Memory llc بأنه وسيلة للسؤال عن “أي شيء رأيته أو قلته أو سمعته”. يُباع بخطة مجانية وخطة Pro سنوية وخطة Pro Offline لمرة واحدة.',
+          '**يسجّل Perfect Memory AI شاشتك واجتماعاتك على حاسوب Windows أو Mac، ويقرأ النص الظاهر على الشاشة، ويتيح لك البحث في هذا السجل والاستعلام عنه.** وتصفه الشركة Perfect Memory LLC بأنه وسيلة للسؤال عن “أي شيء رأيته أو قلته أو سمعته”. يُباع بخطة مجانية وخطة Pro سنوية وخطة Pro Offline لمرة واحدة.',
           'تُوسَم نسخة Mac بأنها جديدة في صفحة التنزيل. أما نسخة Windows فلها تنزيل خاص وصفحة في Microsoft Store. وتنشر الشركة أيضًا في [مدونتها](https://www.perfectmemory.ai/blog) مقالات مقارنة مع Microsoft Recall وScreenpipe وRewind وGranola وChatGPT Computer History؛ وهذه آراء الشركة نفسها ولم تُقيَّم هنا.',
         ],
       },
@@ -1904,13 +1904,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الخيار': 'الشروط', 'طريقة الحصول عليه': '[perfectmemory.ai/terms](https://www.perfectmemory.ai/terms)' },
           { 'الخيار': 'الشيفرة المصدرية', 'طريقة الحصول عليه': 'غير منشورة' },
         ],
-        note: 'الإصدارات التي قُرئت في 22 ديسمبر 2026: نسخة Mac المستقرة 0.17.25 (نُشرت في 17 أكتوبر 2026) ونسخة Mac التجريبية 0.17.28، وهي إصدار تمهيدي نُشر في 22 ديسمبر 2026، على [خلاصة الإصدارات](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) لدى الشركة. أما على Windows فتعرض [صفحة Microsoft Store](https://apps.microsoft.com/detail/xp9m33wlfs472f) تحديثًا للحزمة في 9 ديسمبر 2026 وتقييمًا 3.9 من 10 تقييمات واللغة الإنجليزية لغةً وحيدة مدرجة؛ ويقدّم رابط MSI الآن مجلدًا اسمه 4.5.135 (كان 4.0.187 في 30 أكتوبر 2026)، لكن الموقع لا يذكر هل هذا رقم إصدار التطبيق. الأسعار هي أرقام الشركة بالدولار الأمريكي، قُرئت في 22 ديسمبر 2026 ولم تُحوَّل؛ وتذكر مقالة في مدونة الشركة سعر Pro بـ $19 شهريًا، وهو ما لا تدرجه صفحة الأسعار. وتذكر ملاحظات الإصدار والمدونة تطبيق iPhone، لكن PromptQuorum لم يجد صفحة في App Store في 22 ديسمبر 2026.',
+        note: 'الإصدارات التي قُرئت في 22 ديسمبر 2026: نسخة Mac المستقرة 0.17.25 (نُشرت في 17 أكتوبر 2026) ونسخة Mac التجريبية 0.17.28، وهي إصدار تمهيدي نُشر في 22 ديسمبر 2026، على [خلاصة الإصدارات](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28) لدى الشركة. أما على Windows فتعرض [صفحة Microsoft Store](https://apps.microsoft.com/detail/xp9m33wlfs472f) تحديثًا للحزمة في 9 ديسمبر 2026 وتقييمًا 3.9 من 10 تقييمات واللغة الإنجليزية لغةً وحيدة مدرجة؛ ويقدّم رابط MSI الآن مجلدًا اسمه 4.5.135 (كان 4.0.187 في 30 أكتوبر 2026)، لكن الموقع لا يذكر هل هذا رقم إصدار التطبيق. الأسعار هي أرقام الشركة بالدولار الأمريكي، قُرئت في 22 ديسمبر 2026 ولم تُحوَّل؛ وتذكر مقالة في مدونة الشركة سعر Pro بـ $15 شهريًا عند الدفع سنويًا أو $19 عند الدفع شهريًا، بينما لا تدرج صفحة الأسعار سوى $15 مع الدفع السنوي. وتذكر ملاحظات الإصدار والمدونة تطبيق iPhone، لكن PromptQuorum لم يجد صفحة في App Store في 22 ديسمبر 2026.',
       },
       gettingStarted: {
         id: 'getting-started',
         title: 'كيف تبدأ',
         content: [
-          '**تتبع الخطوات دليل التثبيت الصادر عن الشركة؛ ولم تنفذها PromptQuorum.**',
+          '**تتبع الخطوات دليل التثبيت الصادر عن الشركة؛ ولم ينفذها PromptQuorum.**',
         ],
         numberedItems: [
           {
@@ -1945,16 +1945,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'محلي أم سحابي: تدفق البيانات والخصوصية',
         content: [
-          '**تُنشأ لقطات الشاشة والنص المقروء منها وتفريغات الاجتماعات وتُخزَّن على جهازك، وتقول الشركة إنها لا ترفع التسجيلات.** وتذكر [سياسة الخصوصية](https://www.perfectmemory.ai/privacy)، المؤرَّخة في 30 يونيو 2026، أنه افتراضيًا لا تغادر أي لقطات شاشة أو فيديو أو صوت الجهاز. يمكن إيقاف تحليلات الاستخدام وتقارير الأعطال؛ وتدرج السياسة Vercel وAppCenter وSentry وFathom وSegment شركاء للتحليلات، وتقول إن البيانات تُخزَّن في الولايات المتحدة.',
-          '**إجابات الذكاء الاصطناعي هي الجزء الهجين.** إذا وجّهت المساعد إلى نموذج على جهازك عبر Ollama أو LM Studio أو Jan، تقول الشركة إن الأسئلة تُجاب هناك. أما مع الذكاء الاصطناعي المدمج فيمرّ سؤالك والأجزاء اللازمة من سجلك عبر خادم الشركة إلى مزوّد الذكاء الاصطناعي الذي تسميه السياسة OpenAI، دون بيانات حسابك؛ ولا يُذكر أين تجري هذه المعالجة. وبحسب مدونة الشركة يُرسَل إلى خادمها أيضًا عدد طلبات الذكاء الاصطناعي، بحسب النوع والمزوّد دون المحتوى.',
+          '**بحسب الشركة، تُنشأ لقطات الشاشة والنص المقروء منها وتفريغات الاجتماعات وتُخزَّن على جهازك، ولا ترفع الشركة التسجيلات.** وتذكر [سياسة الخصوصية](https://www.perfectmemory.ai/privacy)، المؤرَّخة في 30 يونيو 2026، أنه افتراضيًا لا تغادر أي لقطات شاشة أو فيديو أو صوت الجهاز. يمكن إيقاف تحليلات الاستخدام وتقارير الأعطال؛ وتدرج السياسة Vercel وAppCenter وSentry وFathom وSegment شركاء للتحليلات، وتقول إن البيانات تُخزَّن في الولايات المتحدة.',
+          '**إجابات الذكاء الاصطناعي هي الجزء الهجين.** إذا وجّهت المساعد إلى نموذج على جهازك عبر Ollama أو LM Studio أو Jan، تقول الشركة إن الأسئلة تُجاب هناك. أما مع الذكاء الاصطناعي المدمج فيمرّ سؤالك والأجزاء اللازمة من سجلك عبر خادم الشركة إلى مزوّد الذكاء الاصطناعي الذي تسميه السياسة OpenAI (وتذكر صفحة Private by design لدى الشركة أنه يتلقاها دون بيانات حسابك)؛ ولا يُذكر أين تجري هذه المعالجة. وبحسب مدونة الشركة يُرسَل إلى خادمها أيضًا عدد طلبات الذكاء الاصطناعي، بحسب النوع والمزوّد دون المحتوى.',
           'اتصال Claude وChatGPT معطّل حتى تفعّله. وحين يطلب مساعد شيئًا، يمرّر مرحّل سحابي الطلب إلى جهازك ويعيد النتيجة دون الاحتفاظ بأي منهما؛ ثم يصل المحتوى إلى مزوّد ذلك المساعد بموجب شروطه الخاصة. وأنت تختار هل يقرأ سجل الشاشة أو الاجتماعات أو كليهما. وبحسب المدونة يصل تطبيق iPhone إلى سجلك عبر المرحّل نفسه.',
           'تذكر الشركة أنه على Mac تُشفَّر كل لقطة بـ AES-256 ويبقى المفتاح في سلسلة المفاتيح؛ وعلى Windows تُشفَّر قاعدة البيانات، بما فيها النص المعروف، تلقائيًا ويمكن تشفير اللقطات من الإعدادات. ولا يشفّر التطبيق فهرس البحث، فيعتمد على FileVault أو BitLocker. يتوقف التسجيل مؤقتًا في نوافذ التصفح الخاص، ويمكن استثناء تطبيقات مثل مدير كلمات المرور، ويمكنك حذف آخر 15 دقيقة أو كل شيء.',
-          'تذكر [الشروط](https://www.perfectmemory.ai/terms)، السارية من 30 يونيو 2026، شركة Perfect Memory LLC بعنوان في هيلزبورو بولاية أوريغون، وتخضع لقانون ولاية كولورادو، وتشترط بلوغ 18 عامًا، وتنص على تحكيم ملزم. وبخصوص الموافقة، تقول [صفحة الامتثال القانوني لدى الشركة](https://www.perfectmemory.ai/support/meetings/legal-compliance) إن أحدًا في المكالمة لا يُبلَّغ بالتفريغ، وتقترح قول “أستخدم أداة تدوّن الملاحظات عني”، وتنص على أنها ليست استشارة قانونية.',
+          'تذكر [الشروط](https://www.perfectmemory.ai/terms)، السارية من 30 يونيو 2026، شركة Perfect Memory LLC بعنوان في هيلزبورو بولاية أوريغون، وتخضع لقانون ولاية كولورادو، وتشترط بلوغ 18 عامًا، وتنص على تحكيم ملزم. وبخصوص الموافقة، تقول [صفحة الامتثال القانوني لدى الشركة](https://www.perfectmemory.ai/support/meetings/legal-compliance) إن أحدًا في المكالمة لا يُبلَّغ بالتفريغ، وتقترح قول “أستخدم أداة تدوّن الملاحظات عني”، وتنص على أنها ليست استشارة قانونية. وتضيف الصفحة أن نحو اثنتي عشرة ولاية أمريكية تشترط أولًا موافقة الجميع.',
         ],
         callouts: [
           {
             type: 'note',
-            text: 'هذه تصريحات من الشركة لا نتائج تدقيق، ولا توجد شيفرة مصدرية منشورة. لم تفحص PromptQuorum حركة شبكة التطبيق. قد يلتقط تسجيل الشاشات والاجتماعات معلومات عن أشخاص آخرين، فتحقق من قواعد الموافقة المناسبة لحالتك؛ وهذا ليس استشارة قانونية.',
+            text: 'هذه تصريحات من الشركة لا نتائج تدقيق، ولا توجد شيفرة مصدرية منشورة. لم يفحص PromptQuorum حركة شبكة التطبيق. قد يلتقط تسجيل الشاشات والاجتماعات معلومات عن أشخاص آخرين، فتحقق من قواعد الموافقة المناسبة لحالتك؛ وهذا ليس استشارة قانونية.',
           },
         ],
       },
@@ -1986,7 +1986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'who-should-not-use',
         title: 'ما لم يتسنَّ التحقق منه',
         items: [
-          '**نتائج النماذج المحلية.** لم تشغّل PromptQuorum أي نموذج محلي مع التطبيق، لذا فجودة الإجابات وسرعتها والعتاد المطلوب غير معروفة؛ ولا يذكر الموقع متطلبات نظام سوى نظام التشغيل.',
+          '**نتائج النماذج المحلية.** لم يشغّل PromptQuorum أي نموذج محلي مع التطبيق، لذا فجودة الإجابات وسرعتها والعتاد المطلوب غير معروفة؛ ولا يذكر الموقع متطلبات نظام سوى نظام التشغيل.',
           '**الأمان والتدقيق.** لا توجد شيفرة مصدرية ولا تدقيق مستقل منشوران. ولم يقرأ PromptQuorum أي تصريح ببلد تأسيس الشركة، ولا يُذكر أين تجري معالجة OpenAI.',
           '**إصدار Windows.** قدّم رابط MSI في 22 ديسمبر 2026 مجلدًا اسمه 4.5.135، ولا يذكر الموقع هل هو رقم إصدار التطبيق. ويحمل تطبيق Mac أرقام إصدارات مبكرة 0.x وبناءات تمهيدية حديثة.',
           '**نطاق Pro Offline.** تذكر الصفحة تحديثات وميزات جديدة مدى الحياة، لكن قائمة ميزات ثانية فيها بلا عنوان، فلم يتمكن PromptQuorum من معرفة هل تلك الإضافات مشمولة.',
@@ -2014,7 +2014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'هل يمكنني استخدامه دون إرسال بيانات إلى OpenAI؟',
-            a: 'نعم، بحسب الشركة: وجّه المساعد إلى نموذج يعمل على حاسوبك. ستحتاج حينها إلى عتاد يستطيع تشغيل ذلك النموذج، ولم تختبر PromptQuorum النتيجة.',
+            a: 'نعم، بحسب الشركة: وجّه المساعد إلى نموذج يعمل على حاسوبك. ستحتاج حينها إلى عتاد يستطيع تشغيل ذلك النموذج، ولم يختبر PromptQuorum النتيجة.',
           },
           {
             q: 'ماذا تقدّم خطة Pro Offline بسعر $79؟',
@@ -2084,7 +2084,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Perfect Memory AI 评测：可搜索的屏幕与会议记忆应用',
     seoTitle: 'Perfect Memory AI 评测：可搜索屏幕与会议',
     intro:
-      'Perfect Memory AI 是 [Perfect Memory llc](https://www.perfectmemory.ai) 推出的 Windows 和 Mac 应用，据厂商称，它在你自己的电脑上记录屏幕内容并转写会议，方便日后搜索和提问。只有连接 Ollama、LM Studio 或 Jan 时，AI 回答才会留在本机；否则会经由厂商的服务器。本评测基于厂商网站、使用条款、隐私政策、支持页面、博客、Microsoft Store 页面和发布源，均读取于 2026 年 12 月 22 日；PromptQuorum 没有亲自实测该应用。',
+      'Perfect Memory AI 是 [Perfect Memory LLC](https://www.perfectmemory.ai) 推出的 Windows 和 Mac 应用，据厂商称，它在你自己的电脑上记录屏幕内容并转写会议，方便日后搜索和提问。只有连接 Ollama、LM Studio 或 Jan 时，AI 回答才会留在本机；否则会经由厂商的服务器。本评测基于厂商网站、使用条款、隐私政策、支持页面、博客、Microsoft Store 页面和发布源，均读取于 2026 年 12 月 22 日；PromptQuorum 没有亲自实测该应用。',
     metaDescription:
       'Perfect Memory AI 评测：据厂商称，这是在本机记录屏幕和会议的 Windows 与 Mac 应用。仅在使用 Ollama、LM Studio 或 Jan 时，AI 回答才留在本地。',
     twitterDescription:
@@ -2154,10 +2154,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '维护情况：据厂商的[发布源](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases)，Mac 测试版 0.17.28 发布于 2026 年 12 月 22 日，Mac 最新稳定版 0.17.25 发布于 2026 年 10 月 17 日（读取于 2026 年 12 月 22 日），因此不适用停止维护警告。',
-          '费用：据读取于 2026 年 12 月 22 日的[价格页面](https://www.perfectmemory.ai/pricing)，有免费方案、按年计费的 Pro（每月 $15），以及面向自带 AI 用户的一次性买断 Pro Offline（$79）。',
+          '维护情况：据厂商的[发布源](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases)，Mac 测试版 0.17.28 发布于 2026 年 12 月 22 日，Mac 最新稳定版 0.17.25 发布于 2026 年 10 月 17 日，因此不适用停止维护警告。',
+          '费用：据[价格页面](https://www.perfectmemory.ai/pricing)，有免费方案、按年计费的 Pro（每月 $15），以及面向自带 AI 用户的一次性买断 Pro Offline（$79）。',
           '平台：Windows 10 和 11，以及 Apple Silicon 上的 macOS 14 或更高版本。',
-          '厂商：Perfect Memory llc，未公开源代码；其[使用条款](https://www.perfectmemory.ai/terms)授予“仅限个人、非商业使用”的许可。',
+          '厂商：Perfect Memory LLC，未公开源代码；其[使用条款](https://www.perfectmemory.ai/terms)授予“仅限个人、非商业使用”的许可。',
           '集成：面向 Claude、ChatGPT 等助手的可选 MCP 连接，含六个工具，默认关闭。',
         ],
         callouts: [
@@ -2171,7 +2171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-perfect-memory',
         title: 'Perfect Memory AI 是什么？',
         content: [
-          '**Perfect Memory AI 在 Windows 电脑或 Mac 上记录你的屏幕和会议，读取屏幕上的文字，并让你搜索和查询这份历史记录。** 厂商 Perfect Memory llc 称它可以用来询问“你看过、说过或听到的一切”。它提供免费方案、按年计费的 Pro 方案和一次性买断的 Pro Offline 方案。',
+          '**Perfect Memory AI 在 Windows 电脑或 Mac 上记录你的屏幕和会议，读取屏幕上的文字，并让你搜索和查询这份历史记录。** 厂商 Perfect Memory LLC 称它可以用来询问“你看过、说过或听到的一切”。它提供免费方案、按年计费的 Pro 方案和一次性买断的 Pro Offline 方案。',
           '下载页将 Mac 版标注为新版本。Windows 版有独立下载，并有 Microsoft Store 页面。厂商还在[博客](https://www.perfectmemory.ai/blog)上发布了与 Microsoft Recall、Screenpipe、Rewind、Granola 和 ChatGPT Computer History 的对比文章；这些是厂商自己的看法，此处未作评估。',
         ],
       },
@@ -2194,7 +2194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '选项': '使用条款', '获取方式': '[perfectmemory.ai/terms](https://www.perfectmemory.ai/terms)' },
           { '选项': '源代码', '获取方式': '未公开' },
         ],
-        note: '读取于 2026 年 12 月 22 日的版本：厂商[发布源](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28)上，Mac 稳定版为 0.17.25（2026 年 10 月 17 日发布），Mac 测试版为 0.17.28（2026 年 12 月 22 日发布的预发布版）。Windows 方面，[Microsoft Store 页面](https://apps.microsoft.com/detail/xp9m33wlfs472f)显示软件包于 2026 年 12 月 9 日更新，10 条评分的平均分为 3.9，列出的语言只有英语；MSI 链接现在指向名为 4.5.135 的文件夹（2026 年 10 月 30 日为 4.0.187），但网站没有说明这是否就是应用版本号。价格为厂商给出的美元金额，未作换算；厂商的一篇博客文章把 Pro 写作每月 $19，价格页面没有列出这一数字。发布说明和博客提到了 iPhone 应用，但 PromptQuorum 于 2026 年 12 月 22 日未找到 App Store 页面。',
+        note: '读取于 2026 年 12 月 22 日的版本：厂商[发布源](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28)上，Mac 稳定版为 0.17.25（2026 年 10 月 17 日发布），Mac 测试版为 0.17.28（2026 年 12 月 22 日发布的预发布版）。Windows 方面，[Microsoft Store 页面](https://apps.microsoft.com/detail/xp9m33wlfs472f)显示软件包于 2026 年 12 月 9 日更新，10 条评分的平均分为 3.9，列出的语言只有英语；MSI 链接现在指向名为 4.5.135 的文件夹（2026 年 10 月 30 日为 4.0.187），但网站没有说明这是否就是应用版本号。价格为厂商给出的美元金额，未作换算；厂商的一篇博客文章写明 Pro 按年计费为每月 $15、按月计费为 $19；价格页面只列出按年计费的 $15。发布说明和博客提到了 iPhone 应用，但 PromptQuorum 于 2026 年 12 月 22 日未找到 App Store 页面。',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2235,11 +2235,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '本地还是云端：数据流向与隐私',
         content: [
-          '**截图、从中读取的文字和会议转写都在你自己的电脑上生成并保存，厂商称不会上传录制内容。** 日期为 2026 年 6 月 30 日的[隐私政策](https://www.perfectmemory.ai/privacy)说明，默认情况下不会有截图、视频或音频离开设备。使用情况分析和崩溃报告可以关闭；政策列出 Vercel、AppCenter、Sentry、Fathom 和 Segment 为分析合作方，并称数据存储在美国。',
-          '**AI 回答是混合的部分。** 如果通过 Ollama、LM Studio 或 Jan 把助手指向你电脑上的模型，厂商称问题会在本地得到回答。使用内置 AI 时，你的问题和它所需的那部分历史记录会经厂商服务器发送给 AI 提供商，政策指明为 OpenAI，且不含你的账户信息；这一处理发生在何处并未说明。据厂商博客，AI 请求的次数（按类型和提供商统计，不含内容）也会发送到其服务器。',
+          '**据厂商称，截图、从中读取的文字和会议转写都在你自己的电脑上生成并保存，且不会上传录制内容。** 日期为 2026 年 6 月 30 日的[隐私政策](https://www.perfectmemory.ai/privacy)说明，默认情况下不会有截图、视频或音频离开设备。使用情况分析和崩溃报告可以关闭；政策列出 Vercel、AppCenter、Sentry、Fathom 和 Segment 为分析合作方，并称数据存储在美国。',
+          '**AI 回答是混合的部分。** 如果通过 Ollama、LM Studio 或 Jan 把助手指向你电脑上的模型，厂商称问题会在本地得到回答。使用内置 AI 时，你的问题和它所需的那部分历史记录会经厂商服务器发送给 AI 提供商，政策指明为 OpenAI（厂商的 Private by design 页面称其不会收到你的账户信息）；这一处理发生在何处并未说明。据厂商博客，AI 请求的次数（按类型和提供商统计，不含内容）也会发送到其服务器。',
           '与 Claude 和 ChatGPT 的连接在你开启之前是关闭的。助手发出请求时，云端中继会把请求转给你的电脑并把结果送回，两者都不保存；内容随后按该助手提供商自己的条款到达其手中。你可以选择它能读取屏幕历史、会议，还是两者。据博客，iPhone 应用通过同一中继访问你的历史记录。',
           '据厂商所述，在 Mac 上，每张截图都用 AES-256 加密，密钥保存在钥匙串中；在 Windows 上，包含识别文字的数据库会自动加密，截图可在设置中加密。搜索索引不由应用加密，因此依赖 FileVault 或 BitLocker。在隐私或无痕浏览窗口中录制会暂停，可以排除密码管理器等应用，也可以删除最近 15 分钟或全部内容。',
-          '2026 年 6 月 30 日生效的[使用条款](https://www.perfectmemory.ai/terms)把 Perfect Memory LLC 的地址写在俄勒冈州希尔斯伯勒，适用科罗拉多州法律，要求用户年满 18 岁，并规定具有约束力的仲裁。关于同意，厂商的[合规页面](https://www.perfectmemory.ai/support/meetings/legal-compliance)称通话中的其他人不会被告知正在转写，建议说一句“我用一个替我记笔记的工具”，并声明这不是法律意见。',
+          '2026 年 6 月 30 日生效的[使用条款](https://www.perfectmemory.ai/terms)把 Perfect Memory LLC 的地址写在俄勒冈州希尔斯伯勒，适用科罗拉多州法律，要求用户年满 18 岁，并规定具有约束力的仲裁。关于同意，厂商的[合规页面](https://www.perfectmemory.ai/support/meetings/legal-compliance)称通话中的其他人不会被告知正在转写，建议说一句“我用一个替我记笔记的工具”，并声明这不是法律意见。该页面还称，美国约有十几个州要求先取得所有人的同意。',
         ],
         callouts: [
           {
@@ -2374,7 +2374,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Perfect Memory AI 리뷰: 검색 가능한 화면·회의 기억 앱',
     seoTitle: 'Perfect Memory AI 리뷰: 화면·회의 검색',
     intro:
-      'Perfect Memory AI는 [Perfect Memory llc](https://www.perfectmemory.ai)가 만든 Windows·Mac 앱으로, 개발사에 따르면 화면에 나타나는 내용을 기록하고 회의를 내 컴퓨터에서 받아 적어 나중에 검색하고 질문할 수 있게 합니다. AI 답변은 Ollama, LM Studio 또는 Jan을 연결할 때만 로컬에서 처리되며, 그렇지 않으면 개발사 서버를 거칩니다. 이 리뷰는 개발사의 웹사이트, 이용약관, 개인정보처리방침, 지원 페이지, 블로그, Microsoft Store 페이지, 릴리스 피드를 2026년 12월 22일에 읽은 내용에 근거하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
+      'Perfect Memory AI는 [Perfect Memory LLC](https://www.perfectmemory.ai)가 만든 Windows·Mac 앱으로, 개발사에 따르면 화면에 나타나는 내용을 기록하고 회의를 내 컴퓨터에서 받아 적어 나중에 검색하고 질문할 수 있게 합니다. AI 답변은 Ollama, LM Studio 또는 Jan을 연결할 때만 로컬에서 처리되며, 그렇지 않으면 개발사 서버를 거칩니다. 이 리뷰는 개발사의 웹사이트, 이용약관, 개인정보처리방침, 지원 페이지, 블로그, Microsoft Store 페이지, 릴리스 피드를 2026년 12월 22일에 읽은 내용에 근거하며, PromptQuorum은 앱을 직접 사용해 보지 않았습니다.',
     metaDescription:
       'Perfect Memory AI 리뷰: 개발사에 따르면 화면과 회의를 로컬로 기록하는 Windows·Mac 앱입니다. AI는 Ollama, LM Studio, Jan을 쓸 때만 로컬로 처리됩니다.',
     twitterDescription:
@@ -2444,10 +2444,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
         items: [
-          '유지 관리: 개발사의 [릴리스 피드](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases)에 따르면 Mac 베타 0.17.28은 2026년 12월 22일에, Mac 최신 안정 빌드 0.17.25는 2026년 10월 17일에 나왔습니다(2026년 12월 22일에 읽은 내용). 방치된 프로젝트 경고는 해당하지 않습니다.',
-          '비용: 2026년 12월 22일에 읽은 [요금 페이지](https://www.perfectmemory.ai/pricing)에 따르면 무료 플랜, 연 결제 시 월 $15인 Pro, 자체 AI를 쓰는 사용자를 위한 일회성 $79 Pro Offline이 있습니다.',
+          '유지 관리: 개발사의 [릴리스 피드](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases)에 따르면 Mac 베타 0.17.28은 2026년 12월 22일에, Mac 최신 안정 빌드 0.17.25는 2026년 10월 17일에 나왔습니다. 방치된 프로젝트 경고는 해당하지 않습니다.',
+          '비용: [요금 페이지](https://www.perfectmemory.ai/pricing)에 따르면 무료 플랜, 연 결제 시 월 $15인 Pro, 자체 AI를 쓰는 사용자를 위한 일회성 $79 Pro Offline이 있습니다.',
           '플랫폼: Windows 10·11, 그리고 Apple Silicon의 macOS 14 이상입니다.',
-          '개발사: Perfect Memory llc, 소스 코드는 공개되지 않았으며 [이용약관](https://www.perfectmemory.ai/terms)은 “개인적이고 비상업적인 사용에 한해” 라이선스를 부여합니다.',
+          '개발사: Perfect Memory LLC, 소스 코드는 공개되지 않았으며 [이용약관](https://www.perfectmemory.ai/terms)은 “개인적이고 비상업적인 사용에 한해” 라이선스를 부여합니다.',
           '연동: Claude, ChatGPT 등 어시스턴트용 도구 6개를 갖춘 선택형 MCP 연결이며 기본값은 꺼짐입니다.',
         ],
         callouts: [
@@ -2461,7 +2461,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'what-is-perfect-memory',
         title: 'Perfect Memory AI란?',
         content: [
-          '**Perfect Memory AI는 Windows PC 또는 Mac에서 화면과 회의를 기록하고, 화면의 텍스트를 읽어 그 기록을 검색하고 질문할 수 있게 해 줍니다.** 제작사인 Perfect Memory llc는 “보고, 말하고, 들은 모든 것”에 대해 물어볼 수 있는 도구라고 소개합니다. 무료 요금제, 연간 Pro 요금제, 1회 결제 Pro Offline 요금제로 제공됩니다.',
+          '**Perfect Memory AI는 Windows PC 또는 Mac에서 화면과 회의를 기록하고, 화면의 텍스트를 읽어 그 기록을 검색하고 질문할 수 있게 해 줍니다.** 제작사인 Perfect Memory LLC는 “보고, 말하고, 들은 모든 것”에 대해 물어볼 수 있는 도구라고 소개합니다. 무료 요금제, 연간 Pro 요금제, 1회 결제 Pro Offline 요금제로 제공됩니다.',
           '다운로드 페이지에서 Mac 앱은 새 항목으로 표시됩니다. Windows 앱은 별도 다운로드와 Microsoft Store 페이지가 있습니다. 개발사는 [블로그](https://www.perfectmemory.ai/blog)에 Microsoft Recall, Screenpipe, Rewind, Granola, ChatGPT Computer History와의 비교 글도 올리는데, 이는 개발사 자신의 견해이며 여기서는 평가하지 않았습니다.',
         ],
       },
@@ -2484,7 +2484,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '항목': '이용약관', '받는 방법': '[perfectmemory.ai/terms](https://www.perfectmemory.ai/terms)' },
           { '항목': '소스 코드', '받는 방법': '공개되지 않음' },
         ],
-        note: '2026년 12월 22일에 읽은 버전: 개발사 [릴리스 피드](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28)에서 Mac 안정 버전은 0.17.25(2026년 10월 17일 게시), Mac 베타는 0.17.28(2026년 12월 22일 게시된 프리릴리스)입니다. Windows는 [Microsoft Store 페이지](https://apps.microsoft.com/detail/xp9m33wlfs472f)에 패키지 업데이트 2026년 12월 9일, 평가 10건에 평점 3.9, 표시된 언어는 영어뿐입니다. MSI 링크는 이제 4.5.135라는 폴더를 제공하지만(2026년 10월 30일에는 4.0.187) 이것이 앱 버전인지는 사이트에 나와 있지 않습니다. 가격은 개발사가 제시한 미국 달러 금액이며 환산하지 않았습니다. 개발사 블로그 글은 Pro를 월 $19로 적고 있으나 요금 페이지에는 나와 있지 않습니다. 릴리스 노트와 블로그에는 iPhone 앱이 언급되지만 PromptQuorum은 2026년 12월 22일에 App Store 페이지를 찾지 못했습니다.',
+        note: '2026년 12월 22일에 읽은 버전: 개발사 [릴리스 피드](https://github.com/DariusKocar/PerfectMemoryMac-releases/releases/tag/v0.17.28)에서 Mac 안정 버전은 0.17.25(2026년 10월 17일 게시), Mac 베타는 0.17.28(2026년 12월 22일 게시된 프리릴리스)입니다. Windows는 [Microsoft Store 페이지](https://apps.microsoft.com/detail/xp9m33wlfs472f)에 패키지 업데이트 2026년 12월 9일, 평가 10건에 평점 3.9, 표시된 언어는 영어뿐입니다. MSI 링크는 이제 4.5.135라는 폴더를 제공하지만(2026년 10월 30일에는 4.0.187) 이것이 앱 버전인지는 사이트에 나와 있지 않습니다. 가격은 개발사가 제시한 미국 달러 금액이며 환산하지 않았습니다. 개발사 블로그 글은 Pro를 연 결제 시 월 $15, 월 결제 시 $19로 적고 있으나 요금 페이지에는 연 결제 월 $15만 나와 있습니다. 릴리스 노트와 블로그에는 iPhone 앱이 언급되지만 PromptQuorum은 2026년 12월 22일에 App Store 페이지를 찾지 못했습니다.',
       },
       gettingStarted: {
         id: 'getting-started',
@@ -2525,11 +2525,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '로컬과 클라우드: 데이터 흐름과 개인정보',
         content: [
-          '**스크린샷, 거기서 읽은 글자, 회의 전사본은 내 컴퓨터에서 만들어져 저장되며, 개발사는 녹화본을 업로드하지 않는다고 밝힙니다.** 2026년 6월 30일자 [개인정보처리방침](https://www.perfectmemory.ai/privacy)은 기본적으로 스크린샷, 영상, 오디오가 기기를 떠나지 않는다고 말합니다. 사용 분석과 충돌 보고서는 끌 수 있으며, 방침은 분석 파트너로 Vercel, AppCenter, Sentry, Fathom, Segment를 들고 데이터가 미국에 저장된다고 밝힙니다.',
-          '**AI 답변은 하이브리드 부분입니다.** Ollama, LM Studio, Jan으로 어시스턴트를 내 컴퓨터의 모델에 연결하면 질문이 그곳에서 답해진다고 개발사는 말합니다. 내장 AI를 쓰면 질문과 필요한 기록 일부가 개발사 서버를 거쳐 AI 제공업체로 가며, 방침은 이를 OpenAI로 지목하고 계정 정보는 포함되지 않는다고 하지만 그 처리가 어디서 이뤄지는지는 나와 있지 않습니다. 개발사 블로그에 따르면 AI 요청 횟수(종류와 제공업체별이며 내용은 아님)도 개발사 서버로 전송됩니다.',
+          '**개발사에 따르면 스크린샷, 거기서 읽은 글자, 회의 전사본은 내 컴퓨터에서 만들어져 저장되며 녹화본은 업로드되지 않습니다.** 2026년 6월 30일자 [개인정보처리방침](https://www.perfectmemory.ai/privacy)은 기본적으로 스크린샷, 영상, 오디오가 기기를 떠나지 않는다고 말합니다. 사용 분석과 충돌 보고서는 끌 수 있으며, 방침은 분석 파트너로 Vercel, AppCenter, Sentry, Fathom, Segment를 들고 데이터가 미국에 저장된다고 밝힙니다.',
+          '**AI 답변은 하이브리드 부분입니다.** Ollama, LM Studio, Jan으로 어시스턴트를 내 컴퓨터의 모델에 연결하면 질문이 그곳에서 답해진다고 개발사는 말합니다. 내장 AI를 쓰면 질문과 필요한 기록 일부가 개발사 서버를 거쳐 AI 제공업체로 가며, 방침은 이를 OpenAI로 지목합니다(개발사의 Private by design 페이지에 따르면 계정 정보는 포함되지 않습니다). 그 처리가 어디서 이뤄지는지는 나와 있지 않습니다. 개발사 블로그에 따르면 AI 요청 횟수(종류와 제공업체별이며 내용은 아님)도 개발사 서버로 전송됩니다.',
           'Claude와 ChatGPT 연결은 켜기 전까지 꺼져 있습니다. 어시스턴트가 요청하면 클라우드 릴레이가 요청을 내 컴퓨터에 전달하고 결과를 돌려보내며 둘 다 저장하지 않습니다. 그 내용은 이후 해당 어시스턴트 제공업체의 약관에 따라 그쪽에 닿습니다. 화면 기록, 회의, 또는 둘 다 읽게 할지는 직접 고릅니다. 블로그에 따르면 iPhone 앱도 같은 릴레이를 통해 기록에 접근합니다.',
           '제작사에 따르면 Mac에서는 모든 스크린샷이 AES-256으로 암호화되고 키는 키체인에 보관됩니다. Windows에서는 인식된 텍스트를 포함한 데이터베이스가 자동으로 암호화되며 스크린샷은 설정에서 암호화할 수 있습니다. 검색 색인은 앱이 암호화하지 않으므로 FileVault나 BitLocker에 의존합니다. 비공개·시크릿 브라우저 창에서는 녹화가 일시 중지되고, 비밀번호 관리자 같은 앱은 제외할 수 있으며, 최근 15분 또는 전체를 삭제할 수 있습니다.',
-          '2026년 6월 30일 시행된 [이용약관](https://www.perfectmemory.ai/terms)은 Perfect Memory LLC를 오리건주 힐스버러 주소로 밝히고, 콜로라도주 법을 준거법으로 하며, 18세 이상 사용을 요구하고 구속력 있는 중재를 규정합니다. 동의에 관해 개발사의 [법적 준수 페이지](https://www.perfectmemory.ai/support/meetings/legal-compliance)는 통화 참가자에게 전사 사실이 알려지지 않는다고 말하고, “나를 위해 메모하는 도구를 사용합니다”라고 알릴 것을 권하며 법률 자문이 아니라고 밝힙니다.',
+          '2026년 6월 30일 시행된 [이용약관](https://www.perfectmemory.ai/terms)은 Perfect Memory LLC를 오리건주 힐스버러 주소로 밝히고, 콜로라도주 법을 준거법으로 하며, 18세 이상 사용을 요구하고 구속력 있는 중재를 규정합니다. 동의에 관해 개발사의 [법적 준수 페이지](https://www.perfectmemory.ai/support/meetings/legal-compliance)는 통화 참가자에게 전사 사실이 알려지지 않는다고 말하고, “나를 위해 메모하는 도구를 사용합니다”라고 알릴 것을 권하며 법률 자문이 아니라고 밝힙니다. 이 페이지는 미국의 약 12개 주가 먼저 모두의 동의를 요구한다고 덧붙입니다.',
         ],
         callouts: [
           {
