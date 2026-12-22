@@ -21,7 +21,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Prospective balcony solar buyers weighing whether the investment makes sense',
     primaryTerm: 'is balcony solar worth it',
     targetKeywords: ['is balcony solar worth it 2026', 'balcony solar roi', 'plug in solar worth the money', 'balcony solar cost benefit'],
-    leadAnswerBlock: '**Balcony solar is worth it when your local electricity rate is high enough and your hardware cost low enough that payback happens within a timeframe you\'re comfortable with — typically a few years in markets with both favorable pricing and decent sun exposure, longer elsewhere.** It is not a universal yes: the math genuinely doesn\'t work as well in every market, and the share of the power you use yourself matters as much as the sticker price. The hardware price spike around China\'s PV export-rebate removal was front-loaded and wholesale module prices have since eased, so the case for rushing a purchase is weaker than it looked in the first half of 2026.',
+    leadAnswerBlock: '**Balcony solar is worth it when your electricity rate is high enough and hardware cost low enough for payback within a timeframe you accept — usually a few years with favorable prices and decent sun, longer elsewhere.** Your self-consumed share matters as much as the price.',
     quickAnswerTop: {
       en: {
         question: 'Is balcony solar worth it?',
@@ -158,7 +158,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores potenciales de energía solar de balcón que evalúan si la inversión tiene sentido',
     primaryTerm: 'vale la pena la energía solar de balcón',
     targetKeywords: ['vale la pena la energía solar de balcón 2026', 'roi de la energía solar de balcón', 'vale la pena la energía solar de enchufar', 'costo beneficio energía solar de balcón'],
-    leadAnswerBlock: '**La energía solar de balcón vale la pena cuando tu tarifa eléctrica local es lo bastante alta y el costo del hardware lo bastante bajo como para que la inversión se recupere en un plazo con el que te sientas cómodo — normalmente unos pocos años en mercados con precios favorables y buena exposición solar, más tiempo en otros.** No es un sí universal: la cuenta simplemente no sale igual de bien en todos los mercados, y la parte de la energía que consumes tú mismo importa tanto como el precio de etiqueta. El pico de precios del hardware en torno a la eliminación del reembolso a la exportación fotovoltaica de China se concentró al principio y los precios mayoristas de los módulos se han moderado desde entonces, así que hoy hay menos motivos para comprar con prisa que en el primer semestre de 2026.',
+    leadAnswerBlock: '**La energía solar de balcón vale la pena cuando tu tarifa eléctrica es lo bastante alta y el hardware lo bastante barato para recuperar la inversión en un plazo aceptable — unos años con precios y sol favorables, más en otros casos.** Lo que autoconsumes importa tanto como el precio.',
     quickAnswerTop: {
       es: {
         question: '¿Vale la pena la energía solar de balcón?',
@@ -296,7 +296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Compradores em potencial de energia solar de varanda avaliando se o investimento vale a pena',
     primaryTerm: 'a energia solar de varanda vale a pena',
     targetKeywords: ['a energia solar de varanda vale a pena 2026', 'roi da energia solar de varanda', 'vale a pena o kit solar plug and play', 'custo benefício da energia solar de varanda'],
-    leadAnswerBlock: '**A energia solar de varanda vale a pena quando a sua tarifa de energia elétrica local é alta o suficiente e o custo do hardware é baixo o suficiente para que o retorno do investimento aconteça em um prazo com o qual você se sinta confortável — normalmente alguns anos em mercados com preços favoráveis e boa exposição solar, mais tempo em outros lugares.** Não é um sim universal: a conta simplesmente não fecha igualmente bem em todos os mercados, e a parcela da energia que você mesmo consome importa tanto quanto o preço de etiqueta. O pico de preços do hardware em torno do fim do reembolso à exportação fotovoltaica da China ocorreu no início e os preços de atacado dos módulos recuaram desde então, então hoje há menos motivo para comprar com pressa do que no primeiro semestre de 2026.',
+    leadAnswerBlock: '**A energia solar de varanda compensa quando sua tarifa de energia é alta e o hardware barato o bastante para a inversão se pagar em um prazo aceitável — alguns anos com preços e sol favoráveis, mais em outros casos.** O que você mesmo consome importa tanto quanto o preço.',
     quickAnswerTop: {
       pt: {
         question: 'A energia solar de varanda vale a pena?',
@@ -434,7 +434,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'المشترون المحتملون للطاقة الشمسية للشرفة الذين يقيّمون ما إذا كان الاستثمار منطقيًا',
     primaryTerm: 'هل تستحق الطاقة الشمسية للشرفة الاستثمار',
     targetKeywords: ['هل تستحق الطاقة الشمسية للشرفة الاستثمار 2026', 'عائد استثمار الطاقة الشمسية للشرفة', 'هل تستحق أنظمة الطاقة الشمسية بالتوصيل المباشر الاستثمار', 'جدوى تكلفة الطاقة الشمسية للشرفة'],
-    leadAnswerBlock: 'تستحق الطاقة الشمسية للشرفة الاستثمار عندما تكون تعرفة الكهرباء لديك مرتفعة بما يكفي وتكلفة الأجهزة منخفضة بما يكفي بحيث يحدث استرداد التكلفة خلال إطار زمني تشعر بالارتياح تجاهه — عادةً بضع سنوات في الأسواق ذات الأسعار المواتية والتعرض الجيد لأشعة الشمس، ومدة أطول في أماكن أخرى. ليست إجابة عامة بنعم: فالحسابات لا تنجح بالقدر نفسه في كل سوق، والجزء الذي تستهلكه بنفسك من الكهرباء المنتجة لا يقل أهمية عن سعر الجهاز. وقد تركّز ارتفاع أسعار الأجهزة المرتبط بإلغاء الصين لاسترداد ضريبة التصدير الكهروضوئي في بدايته، ثم تراجعت أسعار الوحدات بالجملة، لذا فالدافع إلى الشراء المتسرّع أضعف مما بدا في النصف الأول من 2026.',
+    leadAnswerBlock: '**تستحق الطاقة الشمسية للشرفة العناء عندما تكون تعرفة الكهرباء مرتفعة بما يكفي وتكلفة الأجهزة منخفضة بما يكفي ليُسترد الاستثمار خلال مدة مقبولة — عادةً بضع سنوات مع أسعار مناسبة وشمس جيدة، وأطول في غير ذلك.** والاستهلاك الذاتي لا يقل أهمية عن السعر.',
     quickAnswerTop: {
       ar: {
         question: 'هل تستحق الطاقة الشمسية للشرفة الاستثمار؟',
@@ -572,7 +572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Kaufinteressenten für Balkonkraftwerke, die abwägen, ob die Investition sinnvoll ist',
     primaryTerm: 'Balkonkraftwerk lohnt sich',
     targetKeywords: ['Balkonkraftwerk lohnt sich 2026', 'Balkonkraftwerk ROI', 'Steckersolar lohnt sich', 'Balkonkraftwerk Kosten-Nutzen'],
-    leadAnswerBlock: '**Ein Balkonkraftwerk lohnt sich, wenn Ihr lokaler Strompreis hoch genug und die Hardwarekosten niedrig genug sind, sodass sich die Investition in einem für Sie akzeptablen Zeitraum amortisiert — in der Regel einige Jahre in Märkten mit günstigen Preisen und ausreichend Sonneneinstrahlung, anderswo länger.** Es ist kein pauschales Ja: Die Rechnung geht nicht in jedem Markt gleich gut auf, und der Anteil des Stroms, den Sie selbst verbrauchen, zählt ebenso viel wie der Anschaffungspreis. Der Hardware-Preissprung rund um den Wegfall der chinesischen Exportrückerstattung für Photovoltaik kam früh, und die Großhandelspreise für Module haben seither nachgegeben – ein hastiger Kauf ist daher weniger dringend, als es im ersten Halbjahr 2026 wirkte.',
+    leadAnswerBlock: '**Ein Balkonkraftwerk lohnt sich, wenn Strompreis hoch und Hardwarekosten niedrig genug sind, damit sich die Investition in einem akzeptablen Zeitraum amortisiert — oft nach einigen Jahren bei günstigen Preisen und guter Sonne, sonst später.** Der Eigenverbrauchsanteil zählt ebenso viel wie der Preis.',
     quickAnswerTop: {
       de: {
         question: 'Lohnt sich ein Balkonkraftwerk?',
@@ -986,7 +986,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     audience: 'Acheteurs potentiels de solaire de balcon évaluant si l\'investissement est justifié',
     primaryTerm: 'le solaire de balcon en vaut-il la peine',
     targetKeywords: ['le solaire de balcon en vaut-il la peine 2026', 'roi du solaire de balcon', 'le solaire plug-and-play en vaut-il la peine', 'rapport coût-bénéfice du solaire de balcon'],
-    leadAnswerBlock: '**Le solaire de balcon en vaut la peine lorsque votre tarif d\'électricité local est suffisamment élevé et le coût du matériel suffisamment bas pour que le retour sur investissement se produise dans un délai qui vous convient — généralement quelques années sur les marchés où les prix sont favorables et l\'ensoleillement correct, plus longtemps ailleurs.** Ce n\'est pas un oui universel: le calcul ne fonctionne pas aussi bien sur tous les marchés, et la part de l\'électricité que vous consommez vous-même compte autant que le prix d\'achat. La hausse des prix du matériel autour de la suppression du remboursement chinois à l\'exportation photovoltaïque est survenue tôt et les prix de gros des modules ont reflué depuis; se précipiter pour acheter est donc moins justifié qu\'il n\'y paraissait au premier semestre 2026.',
+    leadAnswerBlock: '**Le solaire de balcon vaut la peine quand votre tarif d\'électricité est assez élevé et le matériel assez bon marché pour un retour acceptable — souvent quelques années avec prix et soleil favorables, plus longtemps ailleurs.** La part autoconsommée compte autant que le prix.',
     quickAnswerTop: {
       fr: {
         question: 'Le solaire de balcon en vaut-il la peine?',
