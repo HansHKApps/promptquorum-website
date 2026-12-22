@@ -65,6 +65,7 @@ import { article as a_aiko_review } from './articles/aiko-review'
 import { article as a_weesper_transcribe_review } from './articles/weesper-transcribe-review'
 import { article as a_wafflenote_review } from './articles/wafflenote-review'
 import { article as a_thunai_edge_review } from './articles/thunai-edge-review'
+import { article as a_loyal_ai_review } from './articles/loyal-ai-review'
 import { article as a_vostlinx_review } from './articles/vostlinx-review'
 import { article as a_outlier_review } from './articles/outlier-review'
 import { article as a_readanydoc_review } from './articles/readanydoc-review'
@@ -101,6 +102,7 @@ import { article as a_silverbullet_review } from './articles/silverbullet-review
 import { article as a_netron_review } from './articles/netron-review'
 import { article as a_turnstone_review } from './articles/turnstone-review'
 import { article as a_lekh_ai_review } from './articles/lekh-ai-review'
+import { article as a_colloqio_review } from './articles/colloqio-review'
 import { article as a_local_by_base_compute_review } from './articles/local-by-base-compute-review'
 import { article as a_apfel_review } from './articles/apfel-review'
 import { article as a_docmost_review } from './articles/docmost-review'
@@ -629,6 +631,7 @@ import { article as a_llmfit_review } from './articles/llmfit-review'
 import { article as a_orca_review } from './articles/orca-review'
 import { article as a_valo_review } from './articles/valo-review'
 import { article as a_webbrain_review } from './articles/webbrain-review'
+import { article as a_nativemind_review } from './articles/nativemind-review'
 import { article as a_atomic_review } from './articles/atomic-review'
 import { article as a_reactive_resume_review } from './articles/reactive-resume-review'
 import { article as a_t3_code_review } from './articles/t3-code-review'
@@ -959,6 +962,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'weesper-transcribe-review':                     a_weesper_transcribe_review,
   'wafflenote-review':                             a_wafflenote_review,
   'thunai-edge-review': a_thunai_edge_review,
+  'loyal-ai-review': a_loyal_ai_review,
   'vostlinx-review':                               a_vostlinx_review,
   'outlier-review':                                a_outlier_review,
   'readanydoc-review':                             a_readanydoc_review,
@@ -995,6 +999,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'netron-review': a_netron_review,
   'turnstone-review': a_turnstone_review,
   'lekh-ai-review': a_lekh_ai_review,
+  'colloqio-review': a_colloqio_review,
   'local-by-base-compute-review': a_local_by_base_compute_review,
   'apfel-review': a_apfel_review,
   'docmost-review': a_docmost_review,
@@ -1308,6 +1313,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'orca-review':                                         a_orca_review,
   'valo-review':                                         a_valo_review,
   'webbrain-review':                                     a_webbrain_review,
+  'nativemind-review':                                   a_nativemind_review,
   'atomic-review':                                       a_atomic_review,
   'reactive-resume-review':                              a_reactive_resume_review,
   't3-code-review':                                      a_t3_code_review,
