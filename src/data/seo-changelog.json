@@ -125672,9 +125672,9 @@
     "date": "2026-12-22T08:12:05.212Z",
     "fields": [
       {
-        "field": "seoTitle+metaDescription (en)",
+        "field": "seoTitle (9 locales) + intro GitHub link",
         "old": "Snug Protocol Explained: Portable AI-Built Personal Apps",
-        "new": "What Is Snug Protocol? Portable AI-Built Apps Explained"
+        "new": "What Is Snug? Open-Source Personal AI Apps in One File"
       }
     ],
     "queries": [
@@ -125804,6 +125804,243 @@
       "clicks": 5,
       "ctr": 0.009398496240601503,
       "period": "90d 2026-09-24..2026-12-22 (EN page; 28d 2026-11-25..2026-12-22: 269 imp, 0 clicks, pos 9.74)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "45bd33eb-c237-46a3-8e9b-7b6ead61cc13",
+    "slug": "/power-local-llm/libredb-studio-review",
+    "date": "2026-12-22T14:57:37.751Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "LibreDB Studio review: free, MIT-licensed browser SQL editor for 41 database engines with an optional AI agent that can use local Ollama. Setup, limits.",
+        "new": "LibreDB Studio review: free, MIT-licensed browser SQL editor listing 41 database engines, with an optional AI agent for local Ollama. Setup, limits."
+      }
+    ],
+    "reason": "Hedge the engine count as the project's own listing (risk review); no query-driven change, brand queries only",
+    "queries": [
+      "libredb studio",
+      "libredb",
+      "libredb-studio",
+      "libredb studio github"
+    ],
+    "baseline": {
+      "position": 9.09,
+      "impressions": 658,
+      "clicks": 5,
+      "ctr": 0.007598784194528876,
+      "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "a352eab8-3f7a-4758-af9e-bd6531342794",
+    "slug": "/de/power-local-llm/libredb-studio-review",
+    "date": "2026-12-22T14:57:37.882Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "LibreDB-Studio-Rezension: kostenloser SQL-Editor (MIT) im Browser für 41 Datenbank-Engines, optionaler KI-Agent mit lokalem Ollama. Setup, Grenzen.",
+        "new": "LibreDB-Studio-Rezension: kostenloser SQL-Editor (MIT) im Browser mit 41 gelisteten Engines, optionaler KI-Agent mit lokalem Ollama. Setup, Grenzen."
+      }
+    ],
+    "reason": "Hedge the engine count as the project's own listing (risk review); no query-driven change, brand queries only",
+    "queries": [
+      "libredb studio",
+      "libredb",
+      "libredb-studio",
+      "libredb studio github"
+    ],
+    "baseline": {
+      "position": 6.47,
+      "impressions": 66,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "47107585-cbba-4019-86a9-be52765208ea",
+    "slug": "/es/power-local-llm/libredb-studio-review",
+    "date": "2026-12-22T14:57:38.010Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Reseña de LibreDB Studio: editor SQL gratuito (MIT) en el navegador para 41 motores de bases de datos, con agente de IA opcional que usa Ollama local.",
+        "new": "Reseña de LibreDB Studio: editor SQL gratuito (MIT) en el navegador con 41 motores listados, con agente de IA opcional que usa Ollama local."
+      }
+    ],
+    "reason": "Hedge the engine count as the project's own listing (risk review); no query-driven change, brand queries only",
+    "queries": [
+      "libredb studio",
+      "libredb",
+      "libredb-studio",
+      "libredb studio github"
+    ],
+    "baseline": {
+      "position": 5.26,
+      "impressions": 80,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c1561a7f-0233-4b03-9580-245aa0c49cc9",
+    "slug": "/fr/power-local-llm/libredb-studio-review",
+    "date": "2026-12-22T14:57:38.137Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Test de LibreDB Studio : éditeur SQL gratuit (MIT) dans le navigateur pour 41 moteurs de bases de données, avec agent IA facultatif pour Ollama local.",
+        "new": "Test de LibreDB Studio : éditeur SQL gratuit (MIT) dans le navigateur listant 41 moteurs de bases de données, avec agent IA facultatif pour Ollama local."
+      }
+    ],
+    "reason": "Hedge the engine count as the project's own listing (risk review); no query-driven change, brand queries only",
+    "queries": [
+      "libredb studio",
+      "libredb",
+      "libredb-studio",
+      "libredb studio github"
+    ],
+    "baseline": {
+      "position": 4.83,
+      "impressions": 36,
+      "clicks": 1,
+      "ctr": 0.027777777777777776,
+      "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "f7d3fbfe-d52c-44e0-b2dc-a239243cee90",
+    "slug": "/ja/power-local-llm/libredb-studio-review",
+    "date": "2026-12-22T14:57:38.262Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "LibreDB Studioレビュー：41種類のデータベースエンジンに対応する無料のMITライセンス製ブラウザ型SQLエディタ。ローカルOllamaで動かせる任意のAIエージェントも解説します。",
+        "new": "LibreDB Studioレビュー：41種類のデータベースエンジンを挙げる無料のMITライセンス製ブラウザ型SQLエディタ。ローカルOllamaで動かせる任意のAIエージェントも解説します。"
+      }
+    ],
+    "reason": "Hedge the engine count as the project's own listing (risk review); no query-driven change, brand queries only",
+    "queries": [
+      "libredb studio",
+      "libredb",
+      "libredb-studio",
+      "libredb studio github"
+    ],
+    "baseline": {
+      "position": 12.31,
+      "impressions": 42,
+      "clicks": 1,
+      "ctr": 0.023809523809523808,
+      "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "b5216ebb-80c9-43af-9622-c0dc0fe87458",
+    "slug": "/pt/power-local-llm/libredb-studio-review",
+    "date": "2026-12-22T14:57:38.389Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Análise do LibreDB Studio: editor SQL gratuito (MIT) no navegador para 41 mecanismos de banco de dados, com agente de IA opcional que usa Ollama local.",
+        "new": "Análise do LibreDB Studio: editor SQL gratuito (MIT) no navegador com 41 mecanismos listados, com agente de IA opcional que usa Ollama local."
+      }
+    ],
+    "reason": "Hedge the engine count as the project's own listing (risk review); no query-driven change, brand queries only",
+    "queries": [
+      "libredb studio",
+      "libredb",
+      "libredb-studio",
+      "libredb studio github"
+    ],
+    "baseline": {
+      "position": 8.57,
+      "impressions": 30,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "c0638176-8a98-4955-8dac-a69033ea6f0d",
+    "slug": "/ar/power-local-llm/libredb-studio-review",
+    "date": "2026-12-22T14:57:38.515Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "مراجعة LibreDB Studio: محرّر SQL مجاني (MIT) في المتصفح لـ 41 محرك قواعد بيانات، مع وكيل ذكاء اصطناعي اختياري يعمل على Ollama محلي. التثبيت والحدود.",
+        "new": "مراجعة LibreDB Studio: محرّر SQL مجاني (MIT) في المتصفح يسرد 41 محرك قواعد بيانات، مع وكيل ذكاء اصطناعي اختياري يعمل على Ollama محلي. التثبيت والحدود."
+      }
+    ],
+    "reason": "Hedge the engine count as the project's own listing (risk review); no query-driven change, brand queries only",
+    "queries": [
+      "libredb studio",
+      "libredb",
+      "libredb-studio",
+      "libredb studio github"
+    ],
+    "baseline": null,
+    "deployedAt": null
+  },
+  {
+    "id": "2411eea3-3a95-4e9c-9ef4-ca6a95d371b7",
+    "slug": "/zh/power-local-llm/libredb-studio-review",
+    "date": "2026-12-22T14:57:38.642Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "LibreDB Studio评测：免费、MIT许可证的浏览器SQL编辑器，支持41种数据库引擎，可选AI智能体能运行在本地Ollama上。安装方式与局限。",
+        "new": "LibreDB Studio评测：免费、MIT许可证的浏览器SQL编辑器，列出41种数据库引擎，可选AI智能体能运行在本地Ollama上。安装方式与局限。"
+      }
+    ],
+    "reason": "Hedge the engine count as the project's own listing (risk review); no query-driven change, brand queries only",
+    "queries": [
+      "libredb studio",
+      "libredb",
+      "libredb-studio",
+      "libredb studio github"
+    ],
+    "baseline": {
+      "position": 5.29,
+      "impressions": 24,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "90d to 2026-12-22"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "537c888a-de96-4d17-a5c7-236201726b89",
+    "slug": "/ko/power-local-llm/libredb-studio-review",
+    "date": "2026-12-22T14:57:38.768Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "LibreDB Studio 리뷰: 41개 데이터베이스 엔진을 지원하는 무료 MIT 라이선스 브라우저 SQL 편집기. 로컬 Ollama로 실행할 수 있는 선택형 AI 에이전트를 살펴봅니다.",
+        "new": "LibreDB Studio 리뷰: 41개 데이터베이스 엔진을 나열하는 무료 MIT 라이선스 브라우저 SQL 편집기. 로컬 Ollama로 실행할 수 있는 선택형 AI 에이전트를 살펴봅니다."
+      }
+    ],
+    "reason": "Hedge the engine count as the project's own listing (risk review); no query-driven change, brand queries only",
+    "queries": [
+      "libredb studio",
+      "libredb",
+      "libredb-studio",
+      "libredb studio github"
+    ],
+    "baseline": {
+      "position": 5.62,
+      "impressions": 32,
+      "clicks": 2,
+      "ctr": 0.0625,
+      "period": "90d to 2026-12-22"
     },
     "deployedAt": null
   }
