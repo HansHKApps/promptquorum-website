@@ -75,14 +75,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "linkwarden-review",
-        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
-        "url": "/power-local-llm/linkwarden-review",
+        "slug": "libredb-studio-review",
+        "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
+        "url": "/power-local-llm/libredb-studio-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
     ],
-    "totalCount": 467,
+    "totalCount": 468,
     "capped": true
   },
   "llama.cpp": {
@@ -168,7 +168,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 231,
+    "totalCount": 232,
     "capped": true
   },
   "vLLM": {
@@ -2715,6 +2715,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nativemind-review",
+        "title": "NativeMind Review: Local AI in Your Browser Through Ollama, With a Maintenance Warning",
+        "url": "/power-local-llm/nativemind-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pagegrok-review",
         "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
         "url": "/power-local-llm/pagegrok-review",
@@ -2722,7 +2730,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 6,
+    "totalCount": 7,
     "capped": false
   },
   "LastBrowser": {
@@ -3207,6 +3215,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "libredb-studio-review",
+        "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
+        "url": "/power-local-llm/libredb-studio-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kilo-code-review",
         "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
         "url": "/power-local-llm/kilo-code-review",
@@ -3251,14 +3267,6 @@
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sourcegraph-cody-review",
-        "title": "Sourcegraph Cody Review: Now Enterprise-Only, After Spinning Off Amp",
-        "url": "/power-local-llm/sourcegraph-cody-review",
-        "dateModified": "2026-11-21",
         "tier": "mentioned"
       }
     ],
@@ -5658,7 +5666,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 254,
+    "totalCount": 255,
     "capped": true
   },
   "Piper TTS": {
@@ -5953,6 +5961,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "loyal-ai-review",
+        "title": "Loyal Review (Formerly Underdog): Invite-Only Personal AI for Mac, Local by the Maker's Account",
+        "url": "/power-local-llm/loyal-ai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-tts-mac",
         "title": "Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon",
         "url": "/power-local-llm/best-local-tts-mac",
@@ -6014,17 +6030,9 @@
         "url": "/power-local-llm/coqui-tts-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "open-llm-vtuber-review",
-        "title": "Open-LLM-VTuber Review: Self-Hosted Voice Chat with a Live2D Avatar",
-        "url": "/power-local-llm/open-llm-vtuber-review",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 13,
+    "totalCount": 14,
     "capped": true
   },
   "StyleTTS 2": {
@@ -7217,6 +7225,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localmindai-review",
+        "title": "LocalMindAI Review: On-Device AI Companion for iPhone",
+        "url": "/power-local-llm/localmindai-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "cloak-local-ai-review",
         "title": "Cloak AI Review: Polyaura Cloak, Offline AI on iPhone",
         "url": "/power-local-llm/cloak-local-ai-review",
@@ -7228,14 +7244,6 @@
         "slug": "kernelai-review",
         "title": "KernelAI Review: Free Offline AI Chat for iPhone and Android",
         "url": "/power-local-llm/kernelai-review",
-        "dateModified": "2026-12-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "llm-studio-go-review",
-        "title": "LLM Studio Go Review: Local AI Chat, Voice and Music on iPhone and iPad",
-        "url": "/power-local-llm/llm-studio-go-review",
         "dateModified": "2026-12-19",
         "tier": "mentioned"
       }
@@ -11248,7 +11256,7 @@
         "slug": "libredb-studio-review",
         "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
         "url": "/power-local-llm/libredb-studio-review",
-        "dateModified": "2026-10-23",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11314,7 +11322,7 @@
         "slug": "localmindai-review",
         "title": "LocalMindAI Review: On-Device AI Companion for iPhone",
         "url": "/power-local-llm/localmindai-review",
-        "dateModified": "2026-10-24",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -11999,6 +12007,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "nativemind-review",
+        "title": "NativeMind Review: Local AI in Your Browser Through Ollama, With a Maintenance Warning",
+        "url": "/power-local-llm/nativemind-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "pagegrok-review",
         "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
         "url": "/power-local-llm/pagegrok-review",
@@ -12014,7 +12030,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "PageGrok": {
@@ -14167,6 +14183,28 @@
     "totalCount": 2,
     "capped": false
   },
+  "NativeMind": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "nativemind-review",
+        "title": "NativeMind Review: Local AI in Your Browser Through Ollama, With a Maintenance Warning",
+        "url": "/power-local-llm/nativemind-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-code-development-compared",
+        "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
+        "url": "/power-local-llm/local-llm-code-development-compared",
+        "dateModified": "2026-12-11",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
   "Atomic": {
     "articles": [
       {
@@ -15305,22 +15343,22 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "linkwarden-review",
-        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
-        "url": "/power-local-llm/linkwarden-review",
+        "slug": "libredb-studio-review",
+        "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
+        "url": "/power-local-llm/libredb-studio-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "media-search-review",
-        "title": "Media Search Review: Offline AI Search for Photos, Videos and Documents on Android",
-        "url": "/power-local-llm/media-search-review",
+        "slug": "linkwarden-review",
+        "title": "Linkwarden Review: Self-Hosted Bookmarks with Local AI Tagging",
+        "url": "/power-local-llm/linkwarden-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 328,
+    "totalCount": 330,
     "capped": true
   },
   "Qdrant": {
@@ -16259,6 +16297,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "localmindai-review",
+        "title": "LocalMindAI Review: On-Device AI Companion for iPhone",
+        "url": "/power-local-llm/localmindai-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -16271,14 +16317,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "localmindai-review",
-        "title": "LocalMindAI Review: On-Device AI Companion for iPhone",
-        "url": "/power-local-llm/localmindai-review",
-        "dateModified": "2026-10-24",
         "tier": "about"
       }
     ],
@@ -18545,6 +18583,36 @@
     "totalCount": 3,
     "capped": false
   },
+  "Colloqio": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "colloqio-review",
+        "title": "Colloqio Review: On-Device AI Companion and Mood Journal for iPhone and iPad",
+        "url": "/power-local-llm/colloqio-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-llm-apps-iphone-2026",
+        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
+        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-chat-assistants-compared",
+        "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
+        "url": "/power-local-llm/local-llm-chat-assistants-compared",
+        "dateModified": "2026-11-20",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 3,
+    "capped": false
+  },
   "Local by Base Compute": {
     "articles": [
       {
@@ -19068,9 +19136,17 @@
         "url": "/power-local-llm/chat2db-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "libredb-studio-review",
+        "title": "LibreDB Studio Review: Open-Source SQL Editor With an Optional Local AI Agent",
+        "url": "/power-local-llm/libredb-studio-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Pinokio": {
