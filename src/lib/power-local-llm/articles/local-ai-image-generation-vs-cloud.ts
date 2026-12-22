@@ -1530,9 +1530,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     affiliateDisclosure: true,
     publishDate: '2026-08-21',
-    dateModified: '2026-11-20',
-    next_refresh_due: '2027-05-20',
-    last_full_refresh: '2026-11-20',
+    dateModified: '2026-12-23',
+    next_refresh_due: '2027-06-23',
+    last_full_refresh: '2026-12-23',
     designSkin: 'hub',
     theme: 'Image & Video Generation',
     heroImage: '/images/local-ai-image-generation-vs-cloud-hero-fr.webp',
@@ -1541,7 +1541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       'Les modèles d’images ouverts tournent désormais confortablement sur des GPU grand public — FLUX, Stable Diffusion 3.5 et Qwen-Image génèrent des images en local, sans abonnement ni coût par image. Les services cloud offrent en échange un flux de travail dans le navigateur, des garanties de sécurité commerciale et aucune exigence matérielle. Ce guide compare les principales familles de modèles locaux sur les conditions de licence, les besoins en VRAM et les cas d’usage réels, puis examine deux services cloud qui valent leur prix — avec les clauses de licence et les tarifs que la plupart des comparatifs omettent.',
     metaDescription:
-      'FLUX, SD 3.5 et Qwen-Image gratuits sur votre GPU, ou Adobe Firefly et getimg.ai dans le cloud. VRAM, licences et clauses comparées, avec cas d’usage.',
+      'FLUX, SD 3.5, Qwen-Image et Z-Image Turbo sur votre GPU, ou Adobe Firefly et getimg.ai dans le cloud : VRAM, licences et prix comparés.',
     twitterDescription:
       'Génération d’images IA locale 2026 : FLUX, SD 3.5, Qwen-Image comparés sur licence, VRAM et qualité — et quand un service cloud comme Adobe Firefly est le meilleur choix.',
     audience:
@@ -1571,10 +1571,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'FLUX.2 klein 4B',
       'FLUX 3 Image Klein',
       'Qwen-Image-2512',
+      'Z-Image Turbo',
+      'Qwen-Image-2.1',
     ],
     current_hardware_mentioned: ['8 GB VRAM', '12 GB VRAM', '16 GB VRAM', '24 GB VRAM', 'RTX 3060', 'RTX 3090', 'RTX 4090'],
     leadAnswerBlock:
-      '**Pour la plupart des utilisateurs avec un GPU de 8 Go+, Qwen-Image est un bon point de départ local** — Apache 2.0, aucun plafond de revenus, aucune restriction territoriale, et un rendu de texte solide dans l’image. **FLUX.1 schnell est le plus rapide et le plus léger (également Apache 2.0), tandis que FLUX.1/2 dev et Kontext exigent une licence payante Black Forest Labs pour utiliser le modèle commercialement** — poids ouverts ne signifie pas gratuit commercialement pour ces variantes. **Stable Diffusion 3.5 a l’écosystème LoRA et styles le plus riche, mais plafonne l’usage commercial gratuit à 1 M$ de revenus annuels.** Sans GPU, ou pour des garanties de données d’entraînement sûres commercialement sur des projets clients, un service cloud comme Adobe Firefly est le choix le plus pratique.',
+      '**Qwen-Image et FLUX.1 schnell (tous deux Apache 2.0) conviennent pour débuter dès 8 Go de VRAM ; FLUX dev, SD 3.5 au-delà de 1 M$ et Qwen-Image-2.1 limitent l’usage commercial selon les licences lues par PromptQuorum le 23/12/2026. Sans GPU, le cloud, comme Adobe Firefly, convient.**',
     quickAnswerTop: {
       fr: {
         question: 'Faut-il générer des images IA en local ou utiliser un service cloud ?',
@@ -1584,10 +1586,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Moins de 8 Go de VRAM → un service cloud est le choix pratique, même si les images demandent bien moins de matériel que la vidéo.',
           '8 Go de VRAM → FLUX.1 schnell, Stable Diffusion 3.5, SDXL ou Qwen-Image (quantifié GGUF) — l’essentiel du menu local passe déjà.',
           '12-16 Go de VRAM → FLUX.1 dev et Kontext (licence non commerciale), Qwen-Image en précision supérieure.',
-          'Usage commercial au-delà de 1 M$ de revenus → vérifiez la licence non commerciale de FLUX dev/Kontext et le plafond de 1 M$ de SD 3.5 avant de choisir ; Qwen-Image et FLUX schnell n’ont aucune limite de ce type.',
+          'Usage commercial au-delà de 1 M$ de revenus → vérifiez la licence non commerciale de FLUX dev/Kontext et le plafond de 1 M$ de SD 3.5 avant de choisir ; le texte Apache 2.0 de Qwen-Image et FLUX schnell ne fixe pas de plafond de revenus, mais Qwen-Image-2.1 est limité à la recherche ou à l’évaluation.',
           'Texte lisible dans l’image → essayez Qwen-Image en local ; ses développeurs annoncent un bon rendu de texte.',
         ],
-        updatedDate: '2026-08-21',
+        updatedDate: '2026-12-23',
       },
     },
     toc: [
@@ -1601,10 +1603,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Nouveautés récentes', anchor: '#newer-releases' },
       { label: 'Le seuil matériel', anchor: '#hardware-gate' },
       { label: 'La réalité du DIY : ce que « gratuit » exige de vous', anchor: '#diy-reality' },
+      { label: 'ComfyUI et cinq autres interfaces', anchor: '#interfaces' },
       { label: 'À quoi servent vraiment les images IA', anchor: '#use-cases' },
       { label: 'La voie cloud : deux services à considérer', anchor: '#cloud-door' },
       { label: 'Adobe Firefly', anchor: '#adobe-firefly' },
       { label: 'getimg.ai', anchor: '#getimg-ai' },
+      { label: 'Seuil de rentabilité face à un abonnement', anchor: '#volume-cost' },
       { label: 'Cloud ou local : quelle voie est la vôtre ?', anchor: '#decision-guide' },
       { label: 'Les voir en action', anchor: '#video-roundup' },
       { label: 'FAQ', anchor: '#faq' },
@@ -1617,19 +1621,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'key-takeaways',
         isTldr: true,
         items: [
-          '**Qwen-Image est un modèle d’image local haut de gamme sous licence permissive Apache 2.0, avec un rendu de texte solide.** Aucun plafond de revenus, aucune exclusion territoriale — et une option locale de premier plan pour du texte lisible et correctement orthographié dans les images.',
-          '**La licence de FLUX varie selon la variante.** FLUX.1 schnell est Apache 2.0 (usage commercial sans restriction) ; FLUX.1/2 dev et Kontext utilisent la licence non commerciale de Black Forest Labs — l’usage commercial du modèle lui-même exige une licence payante, tandis que le texte de la licence FLUX.1 [dev] autorise sous conditions l’usage commercial des sorties générées.',
+          '**Qwen-Image est un modèle d’image local haut de gamme sous licence permissive Apache 2.0, avec un rendu de texte solide.** Le texte Apache 2.0 ne fixe pas de plafond de revenus. Qwen-Image-2.1 (septembre 2026) est différent : sa licence, lue le 23/12/2026, n’autorise que l’usage non commercial.',
+          '**La licence de FLUX varie selon la variante.** FLUX.1 schnell est Apache 2.0 (usage commercial permis dans les conditions de cette licence) ; FLUX.1/2 dev et Kontext utilisent la licence non commerciale de Black Forest Labs — l’usage commercial du modèle lui-même exige une licence payante, tandis que le texte de la licence FLUX.1 [dev] autorise sous conditions l’usage commercial des sorties générées.',
           '**Stable Diffusion 3.5 dispose de l’écosystème local le plus riche** (LoRAs, ControlNets, tutoriels), mais sa Community License plafonne l’usage commercial gratuit à 1 M$ de revenus annuels.',
           '**8 Go de VRAM couvrent l’essentiel du menu local.** Les images demandent bien moins de matériel que la vidéo — un GPU qui peine sur la génération vidéo gère la plupart des modèles d’image sans difficulté.',
           '**PromptQuorum n’a aucune relation d’affiliation avec les services cités dans cet article.** Tous les liens sont de simples liens de référence qui ne rapportent aucune commission, quel que soit le mérite du service.',
-          '**Rien n’est gratuit côté confidentialité.** Certaines offres gratuites, comme celle d’Ideogram, peuvent rendre les images publiques (vérifiez les conditions actuelles) ; la génération locale reste privée par défaut.',
+          '**La confidentialité dépend du forfait.** La page des forfaits d’Ideogram, lue le 23/12/2026, associe la génération privée au forfait payant Plus ; la génération locale reste privée par défaut.',
         ],
       },
       marketContext: {
         id: 'market-context',
         title: 'Pourquoi 2026 est l’année où l’image locale est devenue sérieuse',
         content:
-          'Les modèles d’image ouverts ont rattrapé leur retard — et dans certaines catégories, pris de l’avance. HiDream-O1, un modèle (8B) publié sous licence MIT en mai 2026, s’est classé parmi les meilleures entrées à poids ouverts de l’arène text-to-image d’Artificial Analysis, pour une fraction de la taille de ses rivaux plus lourds. Qwen-Image d’Alibaba rend bien le texte lisible dans les images. Et les modèles d’édition — Qwen-Image-Edit, FLUX Kontext — modifient désormais objets, arrière-plans et texte dans des photos existantes à partir d’une simple instruction en langage naturel, en local et gratuitement.\n\nLe cloud a aussi son histoire 2026 : le marché s’est consolidé autour de quelques acteurs sérieux, les prix d’entrée sont tombés autour de 8-10 $/mois, et des données d’entraînement sûres commercialement sont devenues un vrai argument pour les entreprises. Les deux voies sont réellement bonnes. La question est de savoir laquelle vous convient — et contrairement à la vidéo, le seuil matériel pour l’image est assez bas pour rendre la voie locale réaliste pour bien plus de monde.',
+          'Les modèles d’image ouverts ont rattrapé leur retard — et dans certaines catégories, pris de l’avance. HiDream-O1, un modèle (8B) publié sous licence MIT en mai 2026, s’est classé parmi les meilleures entrées à poids ouverts de l’arène text-to-image d’Artificial Analysis, pour une fraction de la taille de ses rivaux plus lourds. Qwen-Image d’Alibaba rend bien le texte lisible dans les images. Et les modèles d’édition — Qwen-Image-Edit, FLUX Kontext — modifient désormais objets, arrière-plans et texte dans des photos existantes à partir d’une simple instruction en langage naturel, en local et gratuitement.\n\nLe cloud a aussi son histoire 2026 : le marché s’est consolidé autour de quelques acteurs sérieux, les forfaits payants d’entrée démarrent autour de 10 € par mois (Adobe Firefly Standard : 11,08 € par mois TTC, lu le 23/12/2026), et des données d’entraînement sûres commercialement sont devenues un vrai argument pour les entreprises. Les deux voies sont réellement bonnes. La question est de savoir laquelle vous convient — et contrairement à la vidéo, le seuil matériel pour l’image est assez bas pour rendre la voie locale réaliste pour bien plus de monde.',
       },
       localModels: {
         id: 'local-models',
@@ -1644,7 +1648,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         rows: [
           { 'Famille': 'FLUX (Black Forest Labs)', 'Licence': 'Variable — schnell est Apache 2.0, dev/Kontext sont non commerciaux sans licence payante', 'VRAM': '8 Go (schnell) à 24 Go (FLUX.2 dev)', 'Point fort': 'Référence en photoréalisme ; Kontext en tête pour l’édition locale' },
           { 'Famille': 'Stable Diffusion 3.5 + SDXL (Stability AI)', 'Licence': 'Stability Community License — gratuite sous 1 M$ de revenus', 'VRAM': '8-12 Go', 'Point fort': 'Écosystème LoRA/ControlNet local le plus riche' },
-          { 'Famille': 'Qwen-Image (Alibaba)', 'Licence': 'Apache 2.0 — permissive', 'VRAM': '8 Go (GGUF) à 24 Go (pleine précision)', 'Point fort': 'Rendu solide du texte lisible dans l’image' },
+          { 'Famille': 'Qwen-Image (Alibaba)', 'Licence': 'Apache 2.0 (Qwen-Image, -2512)', 'VRAM': '8 Go (GGUF) à 24 Go (pleine précision)', 'Point fort': 'Rendu solide du texte lisible dans l’image' },
         ],
         note:
           'Téléchargez ces modèles uniquement depuis les dépôts officiels liés ci-dessous — les sites tiers de « téléchargement gratuit » reconditionnent les modèles avec on ne sait quoi à l’intérieur.',
@@ -1653,7 +1657,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'flux',
         title: 'FLUX (Black Forest Labs) — la référence photoréalisme, avec des niveaux de licence',
         content:
-          'La famille FLUX est la référence par défaut pour le travail d’image local sérieux. FLUX.2 [dev] (32B) domine sur le photoréalisme et la haute résolution, combinant jusqu’à 10 images de référence tout en gardant personnage, produit et style cohérents. FLUX.1 [schnell] génère des images de qualité en 1 à 4 étapes avec seulement 8 Go de VRAM. FLUX.1 Kontext est le leader local pour l’édition d’images existantes.\n\n**Licence — lisez bien ce point : la famille se divise en plusieurs licences.** FLUX.1 [schnell] est Apache 2.0 — sans restriction, usage commercial inclus. FLUX.1/2 [dev] et Kontext utilisent la licence non commerciale de Black Forest Labs — exploiter le modèle lui-même dans un produit ou service commercial exige une licence payante auprès de BFL. Pour FLUX.1 [dev], le texte de la licence (v1.1.1) autorise par ailleurs l’usage des sorties générées à toute fin, y compris commerciale, si vous respectez ses conditions (filtrage ou revue du contenu, mention de l’usage de l’IA lorsque la loi l’exige) ; lisez vous-même les licences de FLUX.2 [dev] et Kontext. « Poids ouverts » ne signifie pas « autorisé commercialement » ici.\n\nMatériel : 8 Go (schnell), 12-16 Go (dev/Kontext), 24 Go (FLUX.2 dev, GGUF Q4).',
+          'La famille FLUX est la référence par défaut pour le travail d’image local sérieux. FLUX.2 [dev] (32B) domine sur le photoréalisme et la haute résolution, combinant jusqu’à 10 images de référence tout en gardant personnage, produit et style cohérents. FLUX.1 [schnell] génère des images de qualité en 1 à 4 étapes avec seulement 8 Go de VRAM. FLUX.1 Kontext est le leader local pour l’édition d’images existantes.\n\n**Licence — lisez bien ce point : la famille se divise en plusieurs licences.** FLUX.1 [schnell] est Apache 2.0, qui permet l’usage commercial dans les conditions de sa licence. FLUX.1/2 [dev] et Kontext utilisent la licence non commerciale de Black Forest Labs — exploiter le modèle lui-même dans un produit ou service commercial exige une licence payante auprès de BFL. Pour FLUX.1 [dev], le texte de la licence (v1.1.1) autorise par ailleurs l’usage des sorties générées à toute fin, y compris commerciale, si vous respectez ses conditions (filtrage ou revue du contenu, mention de l’usage de l’IA lorsque la loi l’exige) ; lisez vous-même les licences de FLUX.2 [dev] et Kontext. « Poids ouverts » ne signifie pas « autorisé commercialement » ici.\n\nMatériel : 8 Go (schnell), 12-16 Go (dev/Kontext), 24 Go (FLUX.2 dev, GGUF Q4).',
         affiliateLinks: [
           { url: 'https://huggingface.co/black-forest-labs/FLUX.1-schnell', productName: 'FLUX.1 schnell on Hugging Face', productCategory: 'image-model', label: 'FLUX.1 schnell on Hugging Face' },
           { url: 'https://huggingface.co/black-forest-labs/FLUX.2-dev', productName: 'FLUX.2 dev on Hugging Face', productCategory: 'image-model', label: 'FLUX.2 dev on Hugging Face' },
@@ -1672,8 +1676,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'qwen-image',
         title: 'Qwen-Image (Alibaba) — Apache 2.0 et solide en rendu de texte',
         content:
-          'Alibaba a ouvert Qwen-Image (20B) en open source en août 2025 sous Apache 2.0 — aucun seuil de revenus, aucune clause non commerciale, aucun jeu territorial. Sa spécialité est un point où la plupart des modèles échouent encore : du texte lisible et correctement orthographié dans l’image, en plusieurs langues. Affiches, panneaux, infographies, miniatures avec titres — c’est le modèle pour ça.\n\nBonus : Qwen-Image-Edit effectue des retouches précises, guidées par prompt, sur des photos existantes — changer la couleur d’un objet, remplacer un arrière-plan, corriger du texte — en préservant tout le reste.\n\nMatériel : 8 Go (quantifié GGUF) à 24 Go (pleine précision). Licence : Apache 2.0 — permissive ; lisez tout de même le texte de la licence avant un usage commercial.',
+          'Alibaba a ouvert Qwen-Image (20B) en open source en août 2025 sous Apache 2.0 ; le texte de la licence ne fixe ni seuil de revenus ni clause non commerciale. Sa spécialité est un point où la plupart des modèles échouent encore : du texte lisible et correctement orthographié dans l’image, en plusieurs langues. Affiches, panneaux, infographies et miniatures avec titres sont les usages que ses développeurs mettent en avant.\n\nBonus : Qwen-Image-Edit effectue des retouches précises, guidées par prompt, sur des photos existantes — changer la couleur d’un objet, remplacer un arrière-plan, corriger du texte — en préservant tout le reste.\n\nMatériel : 8 Go (quantifié GGUF) à 24 Go (pleine précision). Licence : Apache 2.0 — permissive ; lisez tout de même le texte de la licence avant un usage commercial.\n\n**Toutes les versions de Qwen-Image ne sont pas sous Apache 2.0.** Qwen-Image-2.1 (publié le 20 septembre 2026) relève de la Qwen Research License Agreement. PromptQuorum a lu son fichier LICENSE le 23/12/2026 : il définit « non commercial » comme la recherche ou l’évaluation uniquement et exige, pour un usage commercial, une licence distincte demandée au concédant. Hugging Face indique Apache 2.0 pour Qwen-Image et Qwen-Image-2512.',
         affiliateLinks: [
+          { url: 'https://huggingface.co/Qwen/Qwen-Image-2.1', productName: 'Qwen-Image-2.1 on Hugging Face', productCategory: 'image-model', label: 'Qwen-Image-2.1 on Hugging Face' },
           { url: 'https://huggingface.co/Qwen/Qwen-Image', productName: 'Qwen-Image on Hugging Face', productCategory: 'image-model', label: 'Qwen-Image on Hugging Face' },
           { url: 'https://huggingface.co/Qwen/Qwen-Image-Edit', productName: 'Qwen-Image-Edit on Hugging Face', productCategory: 'image-model', label: 'Qwen-Image-Edit on Hugging Face' },
         ],
@@ -1682,16 +1687,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'one-to-watch',
         title: 'À surveiller : HiDream-O1',
         content:
-          'Publié en mai 2026 sous licence MIT — encore plus permissive qu’Apache 2.0 — HiDream-O1 (8B) s’est classé parmi les meilleures entrées à poids ouverts de l’arène text-to-image d’Artificial Analysis peu après sa sortie, rivalisant avec des modèles plusieurs fois plus grands. Il est jeune, l’écosystème est mince, et le support à long terme n’est pas prouvé (ce classement est mono-source au moment de la rédaction — à vérifier avant de le considérer comme acquis). Mais si la trajectoire se confirme, cette liste sera réécrite d’ici un an.',
+          'Publié en mai 2026 sous licence MIT — encore plus permissive qu’Apache 2.0 — HiDream-O1 (8B) s’est classé parmi les meilleures entrées à poids ouverts de l’arène text-to-image d’Artificial Analysis peu après sa sortie, rivalisant avec des modèles plusieurs fois plus grands. Il est jeune, l’écosystème est mince, et le support à long terme n’est pas prouvé (le classement ne provient que de la fiche du modèle, lue le 23/12/2026 — à considérer comme non confirmé). Mais si la trajectoire se confirme, cette liste sera réécrite d’ici un an.',
         affiliateLinks: [
           { url: 'https://huggingface.co/HiDream-ai/HiDream-O1-Image', productName: 'HiDream-O1 on Hugging Face', productCategory: 'image-model', label: 'HiDream-O1 on Hugging Face' },
         ],
       },
       newerReleases: {
         id: 'newer-releases',
-        title: 'Nouveautés à connaître (FLUX.2 [klein], Qwen-Image-2512)',
-        content: 'Trois sorties sont postérieures à la première version de ce comparatif. Les informations ci-dessous proviennent des fiches officielles Hugging Face et sont déclarées par les développeurs.',
+        title: 'Nouveautés à connaître (Qwen-Image-2.1, Z-Image Turbo, FLUX.2 [klein])',
+        content: 'Cinq sorties sont postérieures à la première version de ce comparatif. Les informations ci-dessous proviennent des fiches officielles Hugging Face et des fichiers de licence lus par PromptQuorum le 23/12/2026, et sont déclarées par les développeurs.',
         items: [
+          '**Qwen-Image-2.1** — publié le 20 septembre 2026 selon son fichier de licence ; son README décrit 7B paramètres dans le composant de génération visuelle et jusqu’à 10 images de référence. La Qwen Research License Agreement limite l’usage à la recherche ou à l’évaluation et renvoie l’usage commercial à une demande de licence distincte : les conditions Apache 2.0 du Qwen-Image d’origine ne s’appliquent donc pas. [Fiche](https://huggingface.co/Qwen/Qwen-Image-2.1)',
+          '**Z-Image Turbo** — Apache 2.0, 6B paramètres ; sa fiche mentionne 8 évaluations de fonction, un encombrement compatible avec les appareils grand public de 16 Go de VRAM et un rendu de texte bilingue (chinois et anglais). [Fiche](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo)',
           '**FLUX.2 [klein] 4B** — Apache 2.0, 4 Md de paramètres ; Black Forest Labs indique qu’il fonctionne avec environ 13 Go de VRAM (classe RTX 3090/4070 et au-delà) et peut générer en moins d’une seconde sur du matériel adapté. Les variantes [klein] 9B utilisent une licence non commerciale. [Fiche](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B)',
           '**FLUX 3 Image Klein** — 5.6B de poids ouverts sous la FLUX Kommunity License v1.0 (usage non commercial, plus génération commerciale de sorties pour les utilisateurs éligibles sous 5 M US$ de revenu brut annualisé ; les autres usages exigent une licence commerciale). Sa fiche indique 25–31 Go de mémoire GPU maximale dans son banc d’essai (B200, 1024×1024) : ce n’est donc pas une option 8 Go. [Fiche](https://huggingface.co/black-forest-labs/flux-3-image-klein)',
           '**Qwen-Image-2512** — la mise à jour de Qwen-Image de décembre 2025 : même taille (20B) et licence Apache 2.0, avec un meilleur réalisme humain, plus de détails naturels et un meilleur rendu de texte selon sa fiche. [Fiche](https://huggingface.co/Qwen/Qwen-Image-2512)',
@@ -1703,7 +1710,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'hardware-gate',
         title: 'Le seuil matériel (plus bas que vous ne le pensez)',
         content: [
-          'Si notre article vidéo vous a effrayé, voici le tableau qui rassure : les images représentent une charge de travail bien plus légère. Une RTX 3060 12 Go d’occasion (environ 220-370 $ selon les prix demandés récents sur eBay, prix US) couvre les deux premières lignes ci-dessous. À comparer à la génération vidéo, où 24 Go est le palier confortable.',
+          'Si l’article vidéo associé vous a effrayé, voici le tableau qui rassure : les images représentent une charge de travail bien plus légère. Une RTX 3060 12 Go d’occasion (environ 220-370 $ selon les prix demandés récents sur eBay, prix US) couvre les deux premières lignes ci-dessous. À comparer à la génération vidéo, où 24 Go est le palier confortable.',
           'Vous ne savez pas où se situe votre matériel ? Ces guides font le calcul : [Calculateur de VRAM](/fr/local-llms/vram-calculator-local-llm) pour les besoins exacts par modèle, [Combien de VRAM vous faut-il ?](/fr/local-llms/how-much-vram-local-llm) pour des graphiques par taille de modèle, [Meilleurs GPU pour l’IA locale](/fr/local-llms/best-gpus-for-local-llms) et [Meilleurs GPU petit budget](/fr/local-llms/best-budget-gpus-local-llm) pour des choix matériels, et [GPU vs CPU vs Apple Silicon](/fr/local-llms/gpu-vs-cpu-vs-apple-silicon) pour les comparatifs de plateformes.',
         ],
         columns: ['Votre GPU', 'Ce que vous pouvez exécuter'],
@@ -1713,19 +1720,33 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Votre GPU': '24 Go+ de VRAM', 'Ce que vous pouvez exécuter': 'Tout, y compris FLUX.2 dev en pleine qualité' },
         ],
         note:
-          'Coût matériel approximatif en août 2026 (prix US) : une RTX 3060 12 Go d’occasion est affichée sur eBay (prix demandés au 20/11/2026, données secondaires) autour de 220-370 $. Les prix des GPU évoluent — vérifiez le tarif actuel avant d’acheter plutôt que de vous fier à ce chiffre au-delà de quelques mois.',
+          'Coût matériel approximatif (prix US) : une RTX 3060 12 Go d’occasion est affichée sur eBay (prix demandés lus le 20/11/2026, données secondaires) autour de 220-370 $. La page eBay n’a pas pu être relue le 23/12/2026 ; le chiffre date donc de la lecture précédente. Les prix des GPU évoluent — vérifiez le tarif actuel avant d’acheter. Prix en dollars US ; les prix en France peuvent varier.',
       },
       diyReality: {
         id: 'diy-reality',
         title: 'La réalité du DIY : ce que « gratuit » exige de vous',
         content:
-          'Même honnêteté que dans l’article vidéo. La génération d’images en local implique :\n\n**L’installation.** ComfyUI ou une interface similaire, les fichiers de modèles au bon endroit, une erreur de dépendance de temps en temps. Une soirée, pas une semaine — les installations image sont bien plus simples que la vidéo — mais votre soirée quand même.\n\n**Le prompting.** Aucune aide au prompt intégrée, aucun préréglage de style, aucun filtre de contenu (contrôle total — et responsabilité totale). Vous écrivez vos prompts vous-même. Nos guides sur [prompts système vs prompts utilisateur](/fr/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference) et [le prompt engineering pour les modèles locaux](/fr/local-llms/prompt-engineering-for-local-models) couvrent les fondamentaux directement transposables.\n\n**La finition.** Upscaling, correction des visages, organisation des lots — des outils et nodes séparés que vous choisissez vous-même. Vous voulez un personnage cohérent sur 30 images ? C’est l’entraînement LoRA : faisable, documenté, mais un vrai projet.',
+          'Même honnêteté que dans l’article vidéo associé. La génération d’images en local implique :\n\n**L’installation.** ComfyUI ou une interface similaire, les fichiers de modèles au bon endroit, une erreur de dépendance de temps en temps. Une soirée, pas une semaine — les installations image sont bien plus simples que la vidéo — mais votre soirée quand même. Les modèles récents demandent plus d’un fichier : la page d’exemples Flux de ComfyUI, lue le 23/12/2026, place les encodeurs de texte (t5xxl et clip_l) dans models/text_encoders, le VAE dans models/vae et le modèle dans models/diffusion_models, et chaque modèle exige un workflow adapté. Les checkpoints et LoRAs de la communauté ont leurs propres licences, distinctes de celle du modèle de base.\n\n**Le prompting.** Aucune aide au prompt intégrée, aucun préréglage de style, aucun filtre de contenu (contrôle total — et responsabilité totale). Vous écrivez vos prompts vous-même. Les guides de PromptQuorum sur [prompts système vs prompts utilisateur](/fr/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference) et [le prompt engineering pour les modèles locaux](/fr/local-llms/prompt-engineering-for-local-models) couvrent les fondamentaux directement transposables.\n\n**La finition.** Upscaling, correction des visages, organisation des lots — des outils et nodes séparés que vous choisissez vous-même. Vous voulez un personnage cohérent sur 30 images ? C’est l’entraînement LoRA : faisable, documenté, mais un vrai projet.',
         promptExamples: [
           { label: 'Faible (une ligne)', text: 'Un chat' },
           { label: 'Structuré (ce dont les modèles d’image ont besoin)', text: 'Portrait studio d’un chat roux avec une petite écharpe tricotée, lumière douce de fenêtre venant de la gauche, faible profondeur de champ, rendu objectif 85 mm, tons chauds d’automne, détails élevés' },
         ],
         note:
           'Sujet, style/support, éclairage, composition, ambiance — cinq ingrédients, une phrase. Structurer les prompts ainsi est exactement ce que PromptQuorum automatise.',
+      },
+      interfaces: {
+        id: 'interfaces',
+        title: 'ComfyUI est l’interface que suppose cet article, cinq autres méritent d’être connues',
+        content:
+          'Un fichier de modèle a besoin d’une interface pour tourner. Le répertoire de PromptQuorum couvre ces six interfaces ; les modèles que chacune charge diffèrent, lisez donc la documentation de l’application avant de télécharger un modèle.',
+        items: [
+          '[ComfyUI](/fr/power-local-llm/comfyui-review) — interface à nœuds pour les workflows de génération d’images (Windows, macOS, Linux).',
+          '[Stable Diffusion WebUI Forge](/fr/power-local-llm/stable-diffusion-forge-review) — fork optimisé de la WebUI Stable Diffusion pour une inférence plus rapide et une moindre consommation de VRAM.',
+          '[Fooocus](/fr/power-local-llm/fooocus-review) — interface Stable Diffusion simplifiée ; son README, lu le 23/12/2026, indique le statut du projet « Limited Long-Term Support (LTS) with Bug Fixes Only ».',
+          '[InvokeAI](/fr/power-local-llm/invokeai-review) — interface de génération d’images sous Apache 2.0 pour Windows, Linux et macOS.',
+          '[Draw Things](/fr/power-local-llm/draw-things-review) — génération d’images en local sur macOS et iOS (code fermé).',
+          '[DiffusionBee](/fr/power-local-llm/diffusionbee-review) — application Mac prête à l’emploi en un clic pour Stable Diffusion en local.',
+        ],
       },
       useCases: {
         id: 'use-cases',
@@ -1737,13 +1758,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'cloud-door',
         title: 'La voie cloud : deux services à considérer',
         content:
-          'Nous avons choisi Adobe Firefly et getimg.ai car ils couvrent véritablement les deux besoins cloud les plus courants : la sécurité commerciale maximale, et le pont le plus simple entre local et cloud. Midjourney et ChatGPT sont eux aussi largement utilisés pour la génération d’images, mais aucun des deux ne répond aussi directement à ces deux besoins spécifiques — Firefly et getimg.ai sont les choix les plus pertinents pour ce comparatif, pas un défaut par principe.',
+          'PromptQuorum a choisi Adobe Firefly et getimg.ai car ils couvrent véritablement les deux besoins cloud les plus courants : la sécurité commerciale maximale, et le pont le plus simple entre local et cloud. Midjourney et ChatGPT sont eux aussi largement utilisés pour la génération d’images, mais aucun des deux ne répond aussi directement à ces deux besoins spécifiques — Firefly et getimg.ai sont les choix les plus pertinents pour ce comparatif, pas un défaut par principe.',
       },
       adobeFirefly: {
         id: 'adobe-firefly',
         title: 'Adobe Firefly — le choix sûr commercialement',
         content:
-          'Firefly est entraîné sur Adobe Stock et du contenu sous licence ouverte — ce qui, selon Adobe, vise à réduire le risque de droits d’auteur pour les entreprises — et s’intègre directement à Photoshop et au reste de Creative Cloud. Si le travail client ou la sécurité de marque est votre priorité, c’est la voie cloud à choisir. Un essai gratuit permet de le tester avant de payer ; les forfaits payants démarrent à 9,99 $/mois pour 2 000 crédits génératifs (niveau Standard). Idéal pour : les professionnels, les agences, et quiconque a des clients qui demandent « est-ce légalement sûr ? »',
+          'Firefly est entraîné sur Adobe Stock et du contenu sous licence ouverte — ce qui, selon Adobe, vise à réduire le risque de droits d’auteur pour les entreprises — et s’intègre directement à Photoshop et au reste de Creative Cloud. Si le travail client ou la sécurité de marque est votre priorité, c’est la voie cloud à choisir. La page des forfaits d’Adobe, lue le 23/12/2026, indique un forfait Free avec des générations quotidiennes limitées ; en France, le forfait Standard coûte 11,08 € par mois TTC pour 2 000 crédits génératifs. Idéal pour : les professionnels, les agences, et quiconque a des clients qui demandent « est-ce légalement sûr ? »',
         blockquote:
           '**Envie d’essayer l’option cloud sûre commercialement ?** Sans GPU, ou pour éviter de gérer des modèles locaux, essayez Adobe Firefly avant de vous lancer dans une installation locale. [Essayer Adobe Firefly →](https://firefly.adobe.com/)',
         affiliateLinks: [
@@ -1754,12 +1775,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'getimg-ai',
         title: 'getimg.ai — la version cloud des modèles locaux',
         content:
-          'Voici la nuance que la plupart des comparatifs manquent : getimg.ai fait tourner les mêmes modèles ouverts que vous installeriez en local — FLUX et consorts, plus de 20 modèles dans une seule interface — mais sur leurs GPU, pas les vôtres. Aucune installation, aucun calcul de VRAM, droits commerciaux inclus sur tous les forfaits. Si la voie locale vous tente mais que votre matériel dit non, voici le pont. La tarification est payante uniquement depuis début 2026 (l’offre gratuite a été retirée) — à partir de 8 $/mois facturés annuellement (10 $/mois facturés mensuellement) pour 3 000 crédits ; les niveaux supérieurs montent en gamme à partir de là. Idéal pour : les curieux du local sans GPU, et quiconque veut la variété des modèles ouverts sans la courbe d’apprentissage de ComfyUI.\n\n(Mention honorable : Ideogram — un leader cloud pour le texte dans l’image, avec une offre gratuite limitée dont les images peuvent être publiques (vérifiez ses conditions actuelles), et des forfaits payants à partir d’environ 20 $/mois.)',
+          'Voici la nuance que la plupart des comparatifs manquent : getimg.ai fait tourner les mêmes modèles ouverts que vous installeriez en local — FLUX et consorts, plus de 20 modèles dans une seule interface — mais sur leurs GPU, pas les vôtres. Aucune installation, aucun calcul de VRAM, droits commerciaux inclus sur tous les forfaits. Si la voie locale vous tente mais que votre matériel dit non, voici le pont. La page des tarifs, lue le 23/12/2026 depuis une adresse IP allemande, n’affichait aucun forfait gratuit et donnait Entry à 16 € par mois pour 8 000 crédits (Core 38 € pour 19 000, Plus 85 € pour 42 500, Ultra 210 € pour 107 500), facturé mensuellement, taxes comprises ; la facturation annuelle est indiquée 29 % moins chère et les prix peuvent varier selon le pays. Idéal pour : les curieux du local sans GPU, et quiconque veut la variété des modèles ouverts sans la courbe d’apprentissage de ComfyUI.\n\n(Mention honorable : Ideogram, un service cloud orienté texte dans l’image. Sa page des forfaits, lue le 23/12/2026, indique qu’un nouveau compte ne peut que parcourir tant que vous n’achetez pas de crédits ou ne vous abonnez pas ; Plus coûte 20 $ par mois (16 $ en facturation annuelle) pour 2 400 crédits et inclut la génération privée.)',
         blockquote:
           '**Envie des modèles locaux sans posséder de GPU ?** getimg.ai vous donne accès à des modèles ouverts comme FLUX via le cloud, sans installation ComfyUI ni exigence de VRAM. [Essayer getimg.ai →](https://getimg.ai/)',
         affiliateLinks: [
           { url: 'https://getimg.ai/', productName: 'getimg.ai', productCategory: 'cloud-image-service', label: 'getimg.ai' },
         ],
+      },
+      volumeCost: {
+        id: 'volume-cost',
+        title: 'Le seuil de rentabilité face à un abonnement va d’environ 11 à 37 mois',
+        content:
+          'Le seuil de rentabilité dépend de ce que vous possédez déjà. Le calcul de PromptQuorum à partir des prix ci-dessus : une RTX 3060 12 Go d’occasion à environ 220-370 $ (prix demandés sur eBay lus le 20/11/2026) équivaut à environ 22-37 mois d’Adobe Firefly Standard à 9,99 $ par mois, ou à environ 11-19 mois d’Ideogram Plus à 20 $ par mois. Le calcul exclut l’électricité, le reste du PC et votre temps d’installation, et suppose que les crédits mensuels de l’abonnement couvrent votre volume : Adobe indique 2 000 crédits pour Standard, getimg.ai 8 000 pour Entry à 16 € par mois. Les crédits par image varient selon le modèle ; comptez vos propres images avant de comparer. Prix en dollars US ; les prix en France peuvent varier.',
       },
       decisionGuide: {
         id: 'decision-guide',
@@ -1768,17 +1795,17 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: 'En bref, selon votre situation :',
         columns: ['Votre situation', 'Recommandation'],
         rows: [
-          { 'Votre situation': 'Aucun GPU, ou moins de 8 Go de VRAM', 'Recommandation': 'Cloud : getimg.ai (modèles ouverts, sans installation) ou l’essai gratuit d’Adobe Firefly pour tester' },
+          { 'Votre situation': 'Aucun GPU, ou moins de 8 Go de VRAM', 'Recommandation': 'Cloud : getimg.ai (modèles ouverts, sans installation) ou le forfait Free d’Adobe Firefly pour tester' },
           { 'Votre situation': 'Besoin d’images occasionnel, aucune tolérance à l’installation', 'Recommandation': 'Cloud : Adobe Firefly (le plus simple) ou getimg.ai (le plus grand choix de modèles)' },
           { 'Votre situation': 'Texte dans les images (affiches, miniatures)', 'Recommandation': 'Local : Qwen-Image' },
           { 'Votre situation': 'Produit commercial à grande échelle', 'Recommandation': 'Local : Qwen-Image ou FLUX schnell (Apache 2.0) — vérifiez d’abord le plafond de 1 M$ de SD 3.5 et les conditions non commerciales de FLUX dev' },
           { 'Votre situation': 'Travail client où la sécurité légale est en question', 'Recommandation': 'Cloud : Adobe Firefly (données d’entraînement sûres commercialement)' },
-          { 'Votre situation': 'Travail client, produits non lancés, sensible côté confidentialité', 'Recommandation': 'Local — rien ne quitte votre machine. Pour les données professionnelles sensibles (financières, médicales, juridiques), la CNIL recommande de privilégier un traitement local des données lorsque c’est possible.' },
+          { 'Votre situation': 'Travail client, produits non lancés, sensible côté confidentialité', 'Recommandation': 'Local — rien ne quitte votre machine. Pour des données personnelles ou de la documentation sensible, les questions-réponses de la CNIL sur l’IA générative (lues le 23/12/2026) jugent généralement plus opportun et plus sécurisé de privilégier un déploiement sur site (« on premise »), tout en notant que son coût fait souvent préférer un système hébergé ([questions-réponses de la CNIL sur l’IA générative](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative)).' },
           { 'Votre situation': 'GPU 8 Go+, volume élevé, coût marginal de 0 $', 'Recommandation': 'Local : schnell pour la vitesse, Qwen-Image pour le texte, SD 3.5 pour les styles' },
           { 'Votre situation': 'Personnage/style cohérent sur de nombreuses images', 'Recommandation': 'Local avec LoRAs (écosystème SD 3.5/SDXL)' },
         ],
         blockquote:
-          '**Pas de GPU ? Commencez par le cloud.** En cas de doute, essayez l’essai gratuit de Firefly ou utilisez getimg.ai pour expérimenter des modèles ouverts sans acheter de matériel. [Essayer Adobe Firefly →](https://firefly.adobe.com/) · [Essayer getimg.ai →](https://getimg.ai/)',
+          '**Pas de GPU ? Commencez par le cloud.** En cas de doute, essayez le forfait Free de Firefly ou utilisez getimg.ai pour expérimenter des modèles ouverts sans acheter de matériel. [Essayer Adobe Firefly →](https://firefly.adobe.com/) · [Essayer getimg.ai →](https://getimg.ai/)',
       },
       videoRoundup: {
         id: 'video-roundup',
@@ -1798,15 +1825,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Puis-je générer des images IA avec 8 Go de VRAM ?',
-            a: 'Oui — sans difficulté. FLUX.1 schnell, SD 3.5, SDXL et Qwen-Image quantifié tournent tous sur 8 Go. Les images sont bien plus légères que la vidéo ; c’est la plus grande différence avec notre comparatif vidéo.',
+            a: 'Oui — sans difficulté. FLUX.1 schnell, SD 3.5, SDXL et Qwen-Image quantifié tournent tous sur 8 Go. Les images sont bien plus légères que la vidéo ; c’est la plus grande différence avec le comparatif vidéo de PromptQuorum.',
           },
           {
             q: 'Quel modèle d’image local est vraiment gratuit pour un usage commercial ?',
             a: 'Qwen-Image et FLUX.1 schnell (tous deux Apache 2.0), ainsi que HiDream-O1 (MIT). SD 3.5 n’est gratuit commercialement que sous 1 M$ de revenus annuels. Les poids de FLUX dev/Kontext sont non commerciaux sans licence payante Black Forest Labs.',
           },
           {
+            q: 'Puis-je utiliser Qwen-Image-2.1 commercialement ?',
+            a: 'Pas selon la licence que PromptQuorum a lue le 23/12/2026 : la Qwen Research License Agreement définit « non commercial » comme la recherche ou l’évaluation uniquement et exige une licence commerciale distincte du concédant. Hugging Face indique Apache 2.0 pour les Qwen-Image et Qwen-Image-2512 antérieurs.',
+          },
+          {
             q: 'Quels outils cloud d’image ont une offre gratuite ?',
-            a: 'Adobe Firefly propose un essai gratuit (le nombre exact de crédits varie — consultez firefly.adobe.com pour le chiffre actuel). Ideogram propose une offre gratuite limitée ; vérifiez ses conditions actuelles pour savoir si les images sont publiques. getimg.ai a retiré son offre gratuite début 2026 — c’est désormais payant uniquement, à partir de 8 $/mois en facturation annuelle.',
+            a: 'La page des forfaits d’Adobe, lue le 23/12/2026, indique un forfait Free avec des générations quotidiennes limitées. La documentation d’Ideogram précise qu’un nouveau compte ne peut que parcourir tant que vous n’achetez pas de crédits ou ne vous abonnez pas. La page des tarifs de getimg.ai, lue le même jour, n’affichait aucun forfait gratuit ; les forfaits payants démarraient à 16 € par mois (lu depuis une adresse IP allemande ; les prix peuvent varier selon le pays).',
           },
           {
             q: 'Les modèles IA peuvent-ils intégrer du texte lisible dans les images ?',
@@ -1814,7 +1845,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Mes images générées dans le cloud sont-elles privées ?',
-            a: 'Cela dépend du service. Certaines offres gratuites (dont celle d’Ideogram) peuvent publier les générations publiquement par défaut. Vérifiez les conditions de confidentialité actuelles de chaque service avant de générer quoi que ce soit de sensible — la génération locale reste privée par défaut, puisque rien ne quitte votre machine. Pour les données professionnelles sensibles (financières, médicales, juridiques), la CNIL recommande de privilégier un traitement local lorsque c’est possible.',
+            a: 'Cela dépend du service et du forfait. La page des forfaits d’Ideogram, lue le 23/12/2026, associe la génération privée au forfait payant Plus. Vérifiez les conditions de confidentialité actuelles de chaque service avant de générer quoi que ce soit de sensible — la génération locale reste privée par défaut, puisque rien ne quitte votre machine. Pour des données personnelles ou de la documentation sensible, les questions-réponses de la CNIL sur l’IA générative (lues le 23/12/2026) jugent généralement plus opportun et plus sécurisé de privilégier un déploiement sur site (« on premise »), tout en notant que son coût fait souvent préférer un système hébergé ([questions-réponses de la CNIL sur l’IA générative](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative)).',
           },
           {
             q: 'Puis-je éditer mes propres photos avec ces outils ?',
@@ -1826,7 +1857,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Local ou cloud pour une petite entreprise ?',
-            a: 'Si vous générez moins de 200 images par mois et n’avez pas de GPU : le cloud — Adobe Firefly si la sécurité légale compte, getimg.ai pour la variété de modèles. Au-delà de ce volume, ou si la confidentialité client compte, un GPU d’occasion et Qwen-Image peuvent valoir la peine ; comparez le coût total selon votre volume.',
+            a: 'Cela dépend de votre volume et du GPU que vous possédez déjà. À titre d’exemple, une RTX 3060 12 Go d’occasion à environ 220-370 $ (prix demandés sur eBay lus le 20/11/2026) équivaut à environ 22-37 mois d’Adobe Firefly Standard à 9,99 $ par mois, ou à 11-19 mois d’Ideogram Plus à 20 $, hors électricité et reste du PC. Sans GPU et pour un usage occasionnel : le cloud — Adobe Firefly si la sécurité légale compte, getimg.ai pour la variété de modèles. Avec un gros volume ou si la confidentialité client compte, un GPU d’occasion et Qwen-Image peuvent valoir la peine.',
           },
         ],
       },
@@ -1847,14 +1878,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Qwen-Image sur Hugging Face](https://huggingface.co/Qwen/Qwen-Image) — fiche modèle officielle et licence Apache 2.0.',
           '[Qwen-Image-Edit sur Hugging Face](https://huggingface.co/Qwen/Qwen-Image-Edit) — fiche modèle officielle.',
           '[HiDream-O1 sur Hugging Face](https://huggingface.co/HiDream-ai/HiDream-O1-Image) — fiche modèle officielle et licence MIT.',
-          '[Adobe Firefly](https://firefly.adobe.com/) — page officielle produit et tarifs.',
-          '[Tarifs getimg.ai](https://getimg.ai/pricing) — détails officiels des forfaits et tarifs.',
+          '[Adobe Firefly](https://firefly.adobe.com/) — page officielle du produit.',
+          '[Tarifs getimg.ai](https://getimg.ai/pricing) — détails officiels des forfaits et tarifs, lus le 23/12/2026 (prix en euros pour une adresse IP allemande).',
           '[FLUX.2 [klein] 4B sur Hugging Face](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) — fiche officielle et licence Apache 2.0.',
           '[FLUX 3 Image Klein sur Hugging Face](https://huggingface.co/black-forest-labs/flux-3-image-klein) — fiche officielle et conditions de la FLUX Kommunity License.',
           '[Qwen-Image-2512 sur Hugging Face](https://huggingface.co/Qwen/Qwen-Image-2512) — fiche officielle.',
-          '[Forfaits Adobe Firefly](https://www.adobe.com/products/firefly/plans.html) — noms, prix et offre Free.',
-          '[Documentation d’Ideogram](https://docs.ideogram.ai/) — aperçu des offres gratuites et payantes.',
-          '[eBay : RTX 3060 12 Go d’occasion](https://www.ebay.com/shop/rtx-3060-12gb) — prix demandés consultés le 20/11/2026 (données secondaires).',
+          '[Forfaits Adobe Firefly](https://www.adobe.com/products/firefly/plans.html) — noms, prix et offre Free, lus le 23/12/2026.',
+          '[Documentation d’Ideogram](https://docs.ideogram.ai/) — page Plans and Credits, lue le 23/12/2026.',
+          '[LICENSE de Qwen-Image-2.1 sur Hugging Face](https://huggingface.co/Qwen/Qwen-Image-2.1/blob/main/LICENSE) — Qwen Research License Agreement, lue le 23/12/2026.',
+          '[Z-Image-Turbo sur Hugging Face](https://huggingface.co/Tongyi-MAI/Z-Image-Turbo) — fiche officielle et licence Apache 2.0, lues le 23/12/2026.',
+          '[Exemples Flux de ComfyUI](https://comfyanonymous.github.io/ComfyUI_examples/flux/) — noms de fichiers et dossiers des encodeurs de texte, du VAE et du modèle, lus le 23/12/2026.',
+          '[Fooocus sur GitHub](https://github.com/lllyasviel/Fooocus) — statut du projet dans le README, lu le 23/12/2026.',
+          '[Questions-réponses de la CNIL sur l’IA générative](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative) — question 5 sur le mode de déploiement, lue le 23/12/2026.',
+          '[eBay : RTX 3060 12 Go d’occasion](https://www.ebay.com/shop/rtx-3060-12gb) — prix demandés lus le 20/11/2026 (données secondaires).',
         ],
       },
       relatedReading: {
@@ -1870,7 +1906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[GPU vs CPU vs Apple Silicon](/fr/local-llms/gpu-vs-cpu-vs-apple-silicon) — comparatif de plateformes pour l’inférence locale.',
           '[Prompts système vs prompts utilisateur](/fr/prompt-engineering/system-prompt-vs-user-prompt-whats-the-difference) — fondamentaux de structuration de prompts transposables au prompting d’image.',
           '[Le prompt engineering pour les modèles locaux](/fr/local-llms/prompt-engineering-for-local-models) — techniques de prompting structuré.',
-          '[Test de Modly](/fr/power-local-llm/modly-review) — une application de bureau qui transforme une image ou un prompt texte en maillage 3D avec des modèles IA téléchargeables (licences variables selon le modèle) sur votre propre GPU, un pas au-delà de la génération d\'images 2D.',
+          '[Avis sur Modly](/fr/power-local-llm/modly-review) — une application de bureau qui transforme une image ou un prompt texte en maillage 3D avec des modèles IA téléchargeables (licences variables selon le modèle) sur votre propre GPU, un pas au-delà de la génération d\'images 2D.',
         ],
       },
     },
