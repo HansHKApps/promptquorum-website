@@ -6,7 +6,7 @@
 // HQ: privacy page and terms name Kerr & Company LLC, Grand Rapids, MI; terms governed by Michigan law -> US.
 // 2026-12-18: maker (Matthew Kerr) confirmed the review is accurate and sent two updates. Windows: outlier.host homepage + /download/ + GitHub release v1.11.1022 (2026-12-14):
 // Windows 10 22H2 or 11, 64-bit x86 with AVX2; homepage and maker: only Nano and Lite there, even with Pro. (The release notes say Pro adds Quick and Core when the PC passes a hardware check; not stated on the site, so the page follows the homepage/maker.)
-// Pro 50% off ($19.50) through 2026-12-31 per the maker and the homepage sale bar. The homepage still says the licence covers up to 3 Macs.
+// Pro sale per the maker (email 2026-12-22): 50% off ($19.50) through 2026-12-24 (US Eastern); 2026-12-25 to 2027-01-31 33% off with code NEWYEAR ($26.13); regular $39 once. Homepage still showed $19.50 on 2026-12-22. The homepage still says the licence covers up to 3 Macs.
 // Not checked: app binary, network traffic, speed. No hands-on testing by PromptQuorum.
 
 import type { ToolRecord } from './types'
