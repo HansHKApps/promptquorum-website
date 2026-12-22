@@ -15456,7 +15456,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 330,
+    "totalCount": 331,
     "capped": true
   },
   "Qdrant": {
@@ -21000,6 +21000,20 @@
         "slug": "snapotter-review",
         "title": "SnapOtter Review: Self-Hosted File Toolkit with Local AI",
         "url": "/power-local-llm/snapotter-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
+  "Photonix": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "photonix-review",
+        "title": "Photonix Review: Self-Hosted Photo Manager with Local AI",
+        "url": "/power-local-llm/photonix-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }

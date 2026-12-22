@@ -2633,5 +2633,10 @@
     "cluster": "power-local-llm",
     "urlSlug": "snapotter-review",
     "url": "/power-local-llm/snapotter-review"
+  },
+  "photonix": {
+    "cluster": "power-local-llm",
+    "urlSlug": "photonix-review",
+    "url": "/power-local-llm/photonix-review"
   }
 }

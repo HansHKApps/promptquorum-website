@@ -1470,6 +1470,7 @@ const HUB_THEMES: Array<{
       'librephotos-review',
       'ente-photos-review',
       'immich-review',
+      'photonix-review',
       'facet-review',
       'home-gallery-review',
       'excire-foto-review',

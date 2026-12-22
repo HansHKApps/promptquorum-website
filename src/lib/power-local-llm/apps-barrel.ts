@@ -542,6 +542,7 @@ import { app as app_openqodex } from './apps/openqodex'
 import { app as app_fabric } from './apps/fabric'
 import { app as app_bolt_diy } from './apps/bolt-diy'
 import { app as app_snapotter } from './apps/snapotter'
+import { app as app_photonix } from './apps/photonix'
 
 export const localAiApps: ToolRecord[] = [
   app_ollama,
@@ -1074,6 +1075,7 @@ export const localAiApps: ToolRecord[] = [
   app_fabric,
   app_bolt_diy,
   app_snapotter,
+  app_photonix,
 ]
 
 export const TOTAL_TOOL_COUNT = localAiApps.length
