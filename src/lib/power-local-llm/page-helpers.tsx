@@ -1459,6 +1459,7 @@ const HUB_THEMES: Array<{
       'phosphene-review',
       'easy-diffusion-review',
       'stable-diffusion-forge-review',
+      'short-video-factory-review',
       'radiant-canvas',
       'ai-cutoutwerk-review',
       'openmontage-review',

@@ -252,6 +252,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'orcah-studio': 'orcah-studio',
   'affine': 'affine',
   'grist': 'grist',
+  'short-video-factory': 'short-video-factory',
   'kangaroo': 'kangaroo',
   'codepilot': 'codepilot',
   'row-bot': 'row-bot',
