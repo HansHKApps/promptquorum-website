@@ -82,7 +82,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 466,
+    "totalCount": 467,
     "capped": true
   },
   "llama.cpp": {
@@ -6349,18 +6349,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "llm-radar-review",
-        "title": "LLM Radar Review: See Which Local AI Apps Hold Your Mac’s Memory",
-        "url": "/power-local-llm/llm-radar-review",
-        "dateModified": "2026-12-17",
+        "slug": "mlxhub-review",
+        "title": "MLXHub Review: On-Device MLX Chat and LAN Server for iPhone and iPad",
+        "url": "/power-local-llm/mlxhub-review",
+        "dateModified": "2026-12-22",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlxhub-review",
-        "title": "MLXHub Review: On-Device MLX Chat and LAN Server for iPhone and iPad",
-        "url": "/power-local-llm/mlxhub-review",
-        "dateModified": "2026-10-19",
+        "slug": "llm-radar-review",
+        "title": "LLM Radar Review: See Which Local AI Apps Hold Your Mac’s Memory",
+        "url": "/power-local-llm/llm-radar-review",
+        "dateModified": "2026-12-17",
         "tier": "mentioned"
       }
     ],
@@ -12336,6 +12336,14 @@
         "tier": "mentioned"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "mlxhub-review",
+        "title": "MLXHub Review: On-Device MLX Chat and LAN Server for iPhone and iPad",
+        "url": "/power-local-llm/mlxhub-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
@@ -12357,14 +12365,6 @@
         "title": "WeChat Bot with Local LLM: Build a Private AI Personal Assistant (2026)",
         "url": "/power-local-llm/wechat-bot-local-llm-personal-assistant-2026",
         "dateModified": "2026-12-20",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-ai-engines-compared",
-        "title": "Local AI Engines 2026: llama.cpp, MLX, vLLM and More",
-        "url": "/local-llms/local-ai-engines-compared",
-        "dateModified": "2026-12-19",
         "tier": "mentioned"
       }
     ],
@@ -12536,7 +12536,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 117,
+    "totalCount": 118,
     "capped": true
   },
   "Sokuji": {
@@ -15227,9 +15227,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "note-companion-review",
-        "title": "Note Companion Review: Obsidian Plugin With Cloud Subscription or Self-Hosted Backend",
-        "url": "/power-local-llm/note-companion-review",
+        "slug": "mlxhub-review",
+        "title": "MLXHub Review: On-Device MLX Chat and LAN Server for iPhone and iPad",
+        "url": "/power-local-llm/mlxhub-review",
         "dateModified": "2026-12-22",
         "tier": "mentioned"
       }
@@ -16011,6 +16011,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "mlxhub-review",
+        "title": "MLXHub Review: On-Device MLX Chat and LAN Server for iPhone and iPad",
+        "url": "/power-local-llm/mlxhub-review",
+        "dateModified": "2026-12-22",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "on-device-llm-review",
         "title": "On Device LLM Review: Free Offline Android Chat App",
         "url": "/power-local-llm/on-device-llm-review",
@@ -16038,14 +16046,6 @@
         "slug": "honey-llm-review",
         "title": "Honey LLM Review: Offline AI Chat and Document Q&A for Android",
         "url": "/power-local-llm/honey-llm-review",
-        "dateModified": "2026-12-15",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-geetmark-review",
-        "title": "Local AI: Offline Chat & Image Review: Free Android App with Stable Diffusion and Prompt Toolkits",
-        "url": "/power-local-llm/local-ai-geetmark-review",
         "dateModified": "2026-12-15",
         "tier": "mentioned"
       }
@@ -16392,7 +16392,7 @@
         "slug": "mlxhub-review",
         "title": "MLXHub Review: On-Device MLX Chat and LAN Server for iPhone and iPad",
         "url": "/power-local-llm/mlxhub-review",
-        "dateModified": "2026-10-19",
+        "dateModified": "2026-12-22",
         "tier": "about"
       },
       {
@@ -17472,6 +17472,28 @@
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
         "tier": "about"
+      }
+    ],
+    "totalCount": 2,
+    "capped": false
+  },
+  "Thunai Edge": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "thunai-edge-review",
+        "title": "Thunai Edge Review: Bot-Free Call Recorder with Optional Local AI for Mac and Windows",
+        "url": "/power-local-llm/thunai-edge-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-voice-audio-compared",
+        "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
+        "url": "/power-local-llm/local-llm-voice-audio-compared",
+        "dateModified": "2026-12-11",
+        "tier": "mentioned"
       }
     ],
     "totalCount": 2,

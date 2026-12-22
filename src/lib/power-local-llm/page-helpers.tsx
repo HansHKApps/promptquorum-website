@@ -1430,6 +1430,7 @@ const HUB_THEMES: Array<{
       'sablate-review',
       'meetini-review',
       'wafflenote-review',
+      'thunai-edge-review',
       'lyonesse-review',
       'willow-inference-server-review',
       'ultimate-vocal-remover-review',
