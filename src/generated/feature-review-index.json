@@ -1504,6 +1504,11 @@
     "urlSlug": "webbrain-review",
     "url": "/power-local-llm/webbrain-review"
   },
+  "nativemind": {
+    "cluster": "power-local-llm",
+    "urlSlug": "nativemind-review",
+    "url": "/power-local-llm/nativemind-review"
+  },
   "atomic": {
     "cluster": "power-local-llm",
     "urlSlug": "atomic-review",
@@ -2193,6 +2198,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "lekh-ai-review",
     "url": "/power-local-llm/lekh-ai-review"
+  },
+  "colloqio": {
+    "cluster": "power-local-llm",
+    "urlSlug": "colloqio-review",
+    "url": "/power-local-llm/colloqio-review"
   },
   "local-by-base-compute": {
     "cluster": "power-local-llm",

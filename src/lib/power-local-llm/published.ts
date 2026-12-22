@@ -869,6 +869,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'orca-review',
   'valo-review',
   'webbrain-review',
+  'nativemind-review',
   'atomic-review',
   // Wafflenote review (Voice, Speech & Multimodal, bot-free meeting notes, local by default) — 2026-12-04
   'wafflenote-review',
@@ -913,6 +914,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'netron-review',
   'turnstone-review',
   'lekh-ai-review',
+  'colloqio-review',
   'local-by-base-compute-review',
   'apfel-review',
   'docmost-review',

@@ -107,6 +107,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On-Device AI Translator: Offline Translation with Local AI (Not Benchmarked)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: Chat Client for Your Own API Keys and Endpoints (Not Benchmarked)', anchor: '#kelivo' },
       { label: 'Lekh AI: On-Device Chat, Image Tools and a Local Server (Not Benchmarked)', anchor: '#lekh-ai' },
+      { label: 'Colloqio: On-Device AI Companion and Journal (Not Benchmarked)', anchor: '#colloqio' },
       { label: 'Models by iPhone Tier', anchor: '#models-by-tier' },
       { label: 'Battery Drain and Thermal Throttling', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri, and Sideloading', anchor: '#ios-integration' },
@@ -658,6 +659,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      colloqio: {
+        id: 'colloqio',
+        title: 'Colloqio: On-Device AI Companion and Journal (Not Benchmarked)',
+        content:
+          '**Colloqio is an iPhone and iPad AI companion app that, according to the maker, runs its chat model on the device after a one-time download of about 2 GB.** It was added after the main comparison, so it is not in the comparison table and was not part of our testing. The App Store shows no update since 23 January 2026, so it may be unmaintained.',
+        items: [
+          '**Features:** Companion chat with memory of your name, preferences and past conversations, and since version 1.6 a journal with 10 moods, photo memories, a calendar, streaks and AI-generated day summaries. Optional premium avatar generation is the one cloud feature, per the maker.',
+          '**Requirements and price:** iOS or iPadOS 18.6 or later. Free to download; the App Store lists in-app purchases (Premium $2.99 per month or $29.99 per year, 10 avatar generations $1.99). English only on the App Store.',
+          '**Privacy and licence:** The privacy policy says conversations never leave the device and nothing is collected; anonymized crash reports may be collected. Closed source.',
+          '**Maintenance:** Version 1.6, updated on 23 January 2026, with no update since; it may be unmaintained, so check before relying on it.',
+          '**Install path:** App Store.',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text: 'No update since 23 January 2026 (version 1.6). Colloqio may be unmaintained: check that it still works on your iOS version before relying on it.',
+          },
+          {
+            type: 'tip',
+            text: 'The details above come from the App Store listing and the maker\'s website; PromptQuorum did not test Colloqio on a phone. Colloqio is not medical advice or care. Full notes: [Colloqio review](/power-local-llm/colloqio-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Models by iPhone Tier',
@@ -963,6 +987,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On-Device AI Translator: Offline-Übersetzen mit lokaler KI (nicht gemessen)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: Chat-Client für eigene API-Schlüssel und Endpunkte (nicht gemessen)', anchor: '#kelivo' },
       { label: 'Lekh AI: Chat auf dem Gerät, Bildwerkzeuge und lokaler Server (nicht gemessen)', anchor: '#lekh-ai' },
+      { label: 'Colloqio: KI-Begleiter und Tagebuch auf dem Gerät (nicht gemessen)', anchor: '#colloqio' },
       { label: 'Modelle nach iPhone-Modell', anchor: '#models-by-tier' },
       { label: 'Akkuverbrauch und thermisches Throttling', anchor: '#battery-heat' },
       { label: 'iOS Kurzbefehle, Siri und Sideloading', anchor: '#ios-integration' },
@@ -1514,6 +1539,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      colloqio: {
+        id: 'colloqio',
+        title: 'Colloqio: KI-Begleiter und Tagebuch auf dem Gerät (nicht gemessen)',
+        content:
+          '**Colloqio ist laut Hersteller eine KI-Begleiter-App für iPhone und iPad, die ihr Chat-Modell nach einem einmaligen Download von etwa 2 GB auf dem Gerät ausführt.** Sie wurde nach dem Hauptvergleich ergänzt, steht deshalb nicht in der Vergleichstabelle und war nicht Teil unseres Tests. Der App Store zeigt kein Update seit dem 23. Januar 2026; die App könnte nicht mehr gepflegt werden.',
+        items: [
+          '**Funktionen:** Begleiter-Chat mit Gedächtnis für Namen, Vorlieben und frühere Gespräche und seit Version 1.6 ein Tagebuch mit 10 Stimmungen, Foto-Erinnerungen, Kalender, Serien und KI-generierten Tageszusammenfassungen. Die optionale Premium-Avatarerstellung ist laut Hersteller die einzige Cloud-Funktion.',
+          '**Anforderungen und Preis:** iOS oder iPadOS 18.6 oder neuer. Kostenlos ladbar; der App Store nennt In-App-Käufe (Premium 2,99 $ pro Monat oder 29,99 $ pro Jahr, 10 Avatar-Erstellungen 1,99 $). Preise in US-Dollar; die Preise in Deutschland können abweichen. Im App Store nur auf Englisch.',
+          '**Datenschutz und Lizenz:** Laut Datenschutzerklärung verlassen Unterhaltungen das Gerät nie und nichts wird erhoben; anonymisierte Absturzberichte können erhoben werden. Nicht quelloffen.',
+          '**Wartung:** Version 1.6, aktualisiert am 23. Januar 2026, seitdem kein Update; die App könnte nicht mehr gepflegt werden, prüfen Sie das daher, bevor Sie sich darauf verlassen.',
+          '**Installationsweg:** App Store.',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text: 'Kein Update seit dem 23. Januar 2026 (Version 1.6). Colloqio könnte nicht mehr gepflegt werden: Prüfen Sie, ob die App auf Ihrer iOS-Version noch funktioniert, bevor Sie sich darauf verlassen.',
+          },
+          {
+            type: 'tip',
+            text: 'Die Angaben stammen aus dem App-Store-Eintrag und der Website des Herstellers; PromptQuorum hat Colloqio nicht auf einem Telefon getestet. Colloqio ist kein medizinischer Rat und keine medizinische Versorgung. Alle Details: [Colloqio-Test](/de/power-local-llm/colloqio-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelle nach iPhone-Modell',
@@ -1827,6 +1875,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On-Device AI Translator：ローカルAIでオフライン翻訳（未計測）', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo：自分のAPIキーとエンドポイント向けチャットクライアント（未計測）', anchor: '#kelivo' },
       { label: 'Lekh AI：端末上のチャット、画像ツール、ローカルサーバー（未計測）', anchor: '#lekh-ai' },
+      { label: 'Colloqio：端末上のAIコンパニオンとジャーナル（未計測）', anchor: '#colloqio' },
       { label: 'iPhoneモデル別推奨モデル', anchor: '#models-by-tier' },
       { label: 'バッテリー消耗と熱スロットリング', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts、Siri、サイドローディング', anchor: '#ios-integration' },
@@ -2378,6 +2427,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      colloqio: {
+        id: 'colloqio',
+        title: 'Colloqio：端末上のAIコンパニオンとジャーナル（未計測）',
+        content:
+          '**Colloqioは、提供元によれば、約2 GBのモデルを一度ダウンロードした後、チャットモデルを端末上で実行するiPhone・iPad向けAIコンパニオンアプリです。**メインの比較のあとに追加したため、比較表には含まれず、当方のテスト対象でもありません。App Storeでは2026年1月23日以降の更新が表示されておらず、メンテナンスされていない可能性があります。',
+        items: [
+          '**機能：**名前、好み、過去の会話を覚えるコンパニオンチャットに加え、バージョン1.6からは10種類の気分、写真の思い出、カレンダー、連続記録、AI生成の1日の要約を備えたジャーナルがあります。任意のプレミアムのアバター生成が、提供元によれば唯一のクラウド機能です。',
+          '**要件と価格：**iOSまたはiPadOS 18.6以降。無料でダウンロードでき、App Storeにはアプリ内課金があります（Premium月額$2.99または年額$29.99、アバター生成10回$1.99）。価格は米ドル表記です。日本での価格は地域や販売店によって異なります。App Storeでは英語のみです。',
+          '**プライバシーとライセンス：**プライバシーポリシーによれば、会話は端末の外に出ず、何も収集されません。匿名化されたクラッシュレポートは収集される場合があります。ソース非公開です。',
+          '**保守状況：**バージョン1.6（2026年1月23日更新）以降は更新がなく、メンテナンスされていない可能性があります。利用前にご自身で確認してください。',
+          '**インストール方法：**App Store。',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text: '2026年1月23日（バージョン1.6）以降、更新がありません。Colloqioはメンテナンスされていない可能性があります。利用前に、お使いのiOSで動作するか確認してください。',
+          },
+          {
+            type: 'tip',
+            text: '上記の内容は、App Storeの掲載情報と提供元のウェブサイトに基づきます。PromptQuorumはColloqioをスマートフォンでテストしていません。Colloqioは医療上の助言やケアではありません。 詳細： [Colloqioレビュー](/ja/power-local-llm/colloqio-review)。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhoneモデル別推奨モデル',
@@ -2683,6 +2755,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On-Device AI Translator : traduction hors ligne avec l’IA locale (non mesuré)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo : client de chat pour vos propres clés API et points d’accès (non mesuré)', anchor: '#kelivo' },
       { label: 'Lekh AI : chat sur l’appareil, outils d’image et serveur local (non mesuré)', anchor: '#lekh-ai' },
+      { label: 'Colloqio : compagnon IA et journal sur l’appareil (non mesuré)', anchor: '#colloqio' },
       { label: 'Modèles par génération d\'iPhone', anchor: '#models-by-tier' },
       { label: 'Autonomie et surchauffe', anchor: '#battery-heat' },
       { label: 'Raccourcis iOS, Siri et chargement latéral', anchor: '#ios-integration' },
@@ -3234,6 +3307,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      colloqio: {
+        id: 'colloqio',
+        title: 'Colloqio : compagnon IA et journal sur l’appareil (non mesuré)',
+        content:
+          '**Colloqio est, selon l’éditeur, une application de compagnon IA pour iPhone et iPad qui exécute son modèle de chat sur l’appareil après un téléchargement unique d’environ 2 Go.** Elle a été ajoutée après le comparatif principal ; elle ne figure donc pas dans le tableau comparatif et n’a pas fait partie de nos tests. L’App Store n’affiche aucune mise à jour depuis le 23 janvier 2026 ; l’application peut ne plus être maintenue.',
+        items: [
+          '**Fonctions :** chat de compagnon avec mémoire du prénom, des préférences et des conversations passées et, depuis la version 1.6, un journal avec 10 humeurs, souvenirs en photos, calendrier, séries et résumés de la journée générés par l’IA. La génération d’avatars premium, optionnelle, est selon l’éditeur la seule fonction cloud.',
+          '**Configuration et prix :** iOS ou iPadOS 18.6 ou version ultérieure. Gratuit à télécharger ; l’App Store liste des achats intégrés (Premium 2,99 $ par mois ou 29,99 $ par an, 10 générations d’avatars 1,99 $). Prix en dollars US ; les prix en France peuvent varier. En anglais uniquement sur l’App Store.',
+          '**Confidentialité et licence :** selon la politique de confidentialité, les conversations ne quittent jamais l’appareil et rien n’est collecté ; des rapports de plantage anonymisés peuvent l’être. Code fermé.',
+          '**Maintenance :** version 1.6, mise à jour le 23 janvier 2026, sans mise à jour depuis ; l’application peut ne plus être maintenue, vérifiez donc avant de vous y fier.',
+          '**Mode d’installation :** App Store.',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text: 'Aucune mise à jour depuis le 23 janvier 2026 (version 1.6). Colloqio peut ne plus être maintenue : vérifiez qu’elle fonctionne encore avec votre version d’iOS avant de vous y fier.',
+          },
+          {
+            type: 'tip',
+            text: 'Les informations ci-dessus proviennent de la fiche de l’App Store et du site de l’éditeur ; PromptQuorum n’a pas testé Colloqio sur un téléphone. Colloqio n’est ni un avis médical ni un soin. Notes complètes : [test de Colloqio](/fr/power-local-llm/colloqio-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modèles par génération d\'iPhone',
@@ -3539,6 +3635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On-Device AI Translator：用本地AI离线翻译（未实测）', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo：使用自己 API 密钥和接口的聊天客户端（未测速）', anchor: '#kelivo' },
       { label: 'Lekh AI：设备端聊天、图像工具与本地服务器（未测速）', anchor: '#lekh-ai' },
+      { label: 'Colloqio：设备端 AI 陪伴与日记（未测速）', anchor: '#colloqio' },
       { label: '按iPhone档次推荐模型', anchor: '#models-by-tier' },
       { label: '电池消耗与过热问题', anchor: '#battery-heat' },
       { label: 'iOS快捷指令、Siri与侧载', anchor: '#ios-integration' },
@@ -4090,6 +4187,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      colloqio: {
+        id: 'colloqio',
+        title: 'Colloqio：设备端 AI 陪伴与日记（未测速）',
+        content:
+          '**据开发方称，Colloqio 是一款 iPhone 和 iPad 的 AI 陪伴应用，一次性下载约 2 GB 的模型后，聊天模型在设备上运行。**它是在主体对比之后加入的，因此不在对比表中，也未参与我们的测试。App Store 显示自 2026 年 1 月 23 日起没有更新，可能已无人维护。',
+        items: [
+          '**功能：**带记忆的陪伴聊天，能记住名字、偏好和以往对话；自 1.6 版起有日记，含 10 种情绪、照片回忆、日历、连续记录和 AI 生成的每日摘要。据开发方称，可选的付费头像生成是唯一的云端功能。',
+          '**要求与价格：**iOS 或 iPadOS 18.6 及以上。可免费下载；App Store 列出应用内购买（Premium 每月 $2.99 或每年 $29.99，10 次头像生成 $1.99）。App Store 上仅提供英语。',
+          '**隐私与许可证：**隐私政策称对话不会离开设备，也不收集任何数据；可能会收集匿名化的崩溃报告。闭源。',
+          '**维护状态：**1.6 版，更新于 2026 年 1 月 23 日，此后没有更新；可能已无人维护，依赖它之前请先自行确认。',
+          '**安装方式：**App Store。',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text: '自 2026 年 1 月 23 日（1.6 版）起没有更新。Colloqio 可能已无人维护：依赖它之前，请确认它在你的 iOS 版本上仍能运行。',
+          },
+          {
+            type: 'tip',
+            text: '以上内容来自 App Store 页面和开发方网站；PromptQuorum 没有在手机上测试 Colloqio。Colloqio 不构成医疗建议或医疗服务。 完整说明： [Colloqio 评测](/zh/power-local-llm/colloqio-review)。',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: '按iPhone档次推荐模型',
@@ -4395,6 +4515,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On-Device AI Translator: traducción sin conexión con IA local (sin medir)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: cliente de chat para tus propias claves de API y endpoints (sin medir)', anchor: '#kelivo' },
       { label: 'Lekh AI: chat en el dispositivo, herramientas de imagen y servidor local (sin medir)', anchor: '#lekh-ai' },
+      { label: 'Colloqio: compañero de IA y diario en el dispositivo (sin medir)', anchor: '#colloqio' },
       { label: 'Modelos según el modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de batería y throttling térmico', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri y carga lateral', anchor: '#ios-integration' },
@@ -4946,6 +5067,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      colloqio: {
+        id: 'colloqio',
+        title: 'Colloqio: compañero de IA y diario en el dispositivo (sin medir)',
+        content:
+          '**Colloqio es, según su creador, una app de compañero de IA para iPhone y iPad que ejecuta su modelo de chat en el dispositivo tras una descarga única de unos 2 GB.** Se añadió después de la comparativa principal, por lo que no está en la tabla comparativa ni formó parte de nuestras pruebas. La App Store no muestra ninguna actualización desde el 23 de enero de 2026, así que puede estar abandonada.',
+        items: [
+          '**Funciones:** chat de compañero con memoria del nombre, las preferencias y las conversaciones anteriores y, desde la versión 1.6, un diario con 10 estados de ánimo, recuerdos con fotos, calendario, rachas y resúmenes del día generados por IA. La generación opcional de avatares premium es, según el creador, la única función en la nube.',
+          '**Requisitos y precio:** iOS o iPadOS 18.6 o posterior. Se descarga gratis; la App Store lista compras integradas (Premium 2,99 $ al mes o 29,99 $ al año, 10 generaciones de avatares 1,99 $). Los precios en tu país pueden variar según impuestos locales. Solo en inglés en la App Store.',
+          '**Privacidad y licencia:** la política de privacidad dice que las conversaciones nunca salen del dispositivo y que no se recopila nada; pueden recopilarse informes de fallos anonimizados. Código cerrado.',
+          '**Mantenimiento:** versión 1.6, actualizada el 23 de enero de 2026, sin actualizaciones desde entonces; puede estar abandonada, así que compruébalo antes de depender de ella.',
+          '**Forma de instalación:** App Store.',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text: 'Sin actualizaciones desde el 23 de enero de 2026 (versión 1.6). Colloqio puede estar abandonada: comprueba que sigue funcionando con tu versión de iOS antes de depender de ella.',
+          },
+          {
+            type: 'tip',
+            text: 'Los datos anteriores proceden de la ficha de la App Store y del sitio web del creador; PromptQuorum no probó Colloqio en un teléfono. Colloqio no es asesoramiento ni atención médica. Notas completas: [reseña de Colloqio](/es/power-local-llm/colloqio-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos según el modelo de iPhone',
@@ -5251,6 +5395,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On-Device AI Translator: 로컬 AI로 오프라인 번역(미측정)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: 본인의 API 키와 엔드포인트용 채팅 클라이언트(미측정)', anchor: '#kelivo' },
       { label: 'Lekh AI: 기기 내 채팅, 이미지 도구, 로컬 서버(미측정)', anchor: '#lekh-ai' },
+      { label: 'Colloqio: 기기 내 AI 컴패니언과 일기(미측정)', anchor: '#colloqio' },
       { label: 'iPhone 등급별 모델', anchor: '#models-by-tier' },
       { label: '배터리 소모와 열 제한', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri 및 사이드로딩', anchor: '#ios-integration' },
@@ -5804,6 +5949,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      colloqio: {
+        id: 'colloqio',
+        title: 'Colloqio: 기기 내 AI 컴패니언과 일기(미측정)',
+        content:
+          '**Colloqio는 제작자에 따르면 약 2 GB를 한 번 내려받은 뒤 채팅 모델을 기기에서 실행하는 iPhone·iPad용 AI 컴패니언 앱입니다.** 주요 비교 이후에 추가되어 비교표에는 없으며 저희 테스트 대상도 아니었습니다. App Store에는 2026년 1월 23일 이후 업데이트가 표시되지 않아 유지 관리되지 않을 수 있습니다.',
+        items: [
+          '**기능:** 이름, 취향, 지난 대화를 기억하는 컴패니언 채팅과, 버전 1.6부터 10가지 기분, 사진 추억, 캘린더, 연속 기록, AI가 생성한 하루 요약을 갖춘 일기가 있습니다. 제작자에 따르면 선택 사항인 프리미엄 아바타 생성이 유일한 클라우드 기능입니다.',
+          '**요구 사항과 가격:** iOS 또는 iPadOS 18.6 이상. 무료로 내려받을 수 있으며 App Store에는 앱 내 구매가 있습니다(Premium 월 $2.99 또는 연 $29.99, 아바타 생성 10회 $1.99). 가격은 미국 달러 기준이며, 한국에서의 가격은 판매처와 세금에 따라 다를 수 있습니다. App Store에서는 영어만 제공됩니다.',
+          '**개인정보와 라이선스:** 개인정보 처리방침에 따르면 대화는 기기를 떠나지 않고 아무것도 수집되지 않으며, 익명화된 충돌 보고서는 수집될 수 있습니다. 소스 비공개.',
+          '**유지 관리:** 버전 1.6(2026년 1월 23일 업데이트) 이후 업데이트가 없어 유지 관리되지 않을 수 있으니, 의존하기 전에 확인하십시오.',
+          '**설치 경로:** App Store.',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text: '2026년 1월 23일(버전 1.6) 이후 업데이트가 없습니다. Colloqio는 유지 관리되지 않을 수 있으니, 의존하기 전에 사용 중인 iOS에서 작동하는지 확인하십시오.',
+          },
+          {
+            type: 'tip',
+            text: '위 내용은 App Store 목록과 제작자 웹사이트에 근거하며, PromptQuorum은 Colloqio를 휴대폰에서 테스트하지 않았습니다. Colloqio는 의학적 조언이나 치료가 아닙니다. 전체 내용: [Colloqio 리뷰](/ko/power-local-llm/colloqio-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'iPhone 등급별 모델',
@@ -6112,6 +6280,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On-Device AI Translator: tradução offline com IA local (sem medição)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: cliente de chat para suas próprias chaves de API e endpoints (não medido)', anchor: '#kelivo' },
       { label: 'Lekh AI: chat no dispositivo, ferramentas de imagem e servidor local (não medido)', anchor: '#lekh-ai' },
+      { label: 'Colloqio: companheiro de IA e diário no dispositivo (não medido)', anchor: '#colloqio' },
       { label: 'Modelos conforme o modelo de iPhone', anchor: '#models-by-tier' },
       { label: 'Consumo de bateria e limitação térmica', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts, Siri e sideloading', anchor: '#ios-integration' },
@@ -6663,6 +6832,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
         ],
       },
+      colloqio: {
+        id: 'colloqio',
+        title: 'Colloqio: companheiro de IA e diário no dispositivo (não medido)',
+        content:
+          '**O Colloqio é, segundo o criador, um app de companheiro de IA para iPhone e iPad que executa seu modelo de chat no dispositivo após um download único de cerca de 2 GB.** Foi adicionado depois da comparação principal, por isso não está na tabela comparativa e não fez parte dos nossos testes. A App Store não mostra nenhuma atualização desde 23 de janeiro de 2026, então o app pode estar abandonado.',
+        items: [
+          '**Recursos:** chat de companheiro com memória do nome, das preferências e das conversas anteriores e, desde a versão 1.6, um diário com 10 humores, lembranças em fotos, calendário, sequências e resumos do dia gerados por IA. A geração opcional de avatares premium é, segundo o criador, o único recurso em nuvem.',
+          '**Requisitos e preço:** iOS ou iPadOS 18.6 ou posterior. Gratuito para baixar; a App Store lista compras no app (Premium $2,99 por mês ou $29,99 por ano, 10 gerações de avatar $1,99). Os preços no Brasil podem variar bastante devido a impostos de importação. Só em inglês na App Store.',
+          '**Privacidade e licença:** a política de privacidade diz que as conversas nunca saem do dispositivo e que nada é coletado; relatórios de falha anonimizados podem ser coletados. Código fechado.',
+          '**Manutenção:** versão 1.6, atualizada em 23 de janeiro de 2026, sem atualização desde então; o app pode estar abandonado, então confira antes de depender dele.',
+          '**Forma de instalação:** App Store.',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text: 'Sem atualização desde 23 de janeiro de 2026 (versão 1.6). O Colloqio pode estar abandonado: confira se ele ainda funciona na sua versão do iOS antes de depender dele.',
+          },
+          {
+            type: 'tip',
+            text: 'Os detalhes acima vêm da página da App Store e do site do criador; a PromptQuorum não testou o Colloqio em um celular. O Colloqio não é aconselhamento nem atendimento médico. Notas completas: [análise do Colloqio](/pt/power-local-llm/colloqio-review).',
+          },
+        ],
+      },
       modelsByDevice: {
         id: 'models-by-tier',
         title: 'Modelos conforme o modelo de iPhone',
@@ -6968,6 +7160,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'On-Device AI Translator: ترجمة دون اتصال بالذكاء الاصطناعي المحلي (دون قياس)', anchor: '#on-device-ai-translator' },
       { label: 'Kelivo: عميل دردشة لمفاتيح API ونقاط النهاية الخاصة بك (لم يُقَس)', anchor: '#kelivo' },
       { label: 'Lekh AI: دردشة على الجهاز وأدوات صور وخادم محلي (لم يُقَس)', anchor: '#lekh-ai' },
+      { label: 'Colloqio: رفيق ذكاء اصطناعي ويوميات على الجهاز (لم يُقَس)', anchor: '#colloqio' },
       { label: 'النماذج حسب فئة iPhone', anchor: '#models-by-tier' },
       { label: 'استنزاف البطارية والتباطؤ الحراري', anchor: '#battery-heat' },
       { label: 'iOS Shortcuts وSiri والتحميل الجانبي', anchor: '#ios-integration' },
@@ -7516,6 +7709,29 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             type: 'tip',
             text: 'التفاصيل أعلاه مصدرها صفحة App Store وسياسة الخصوصية؛ ولم تختبر PromptQuorum تطبيق Lekh AI على هاتف. ملاحظات كاملة: [مراجعة Lekh AI](/ar/power-local-llm/lekh-ai-review).',
+          },
+        ],
+      },
+      colloqio: {
+        id: 'colloqio',
+        title: 'Colloqio: رفيق ذكاء اصطناعي ويوميات على الجهاز (لم يُقَس)',
+        content:
+          '**Colloqio، بحسب الجهة المطوّرة، تطبيق رفيق ذكاء اصطناعي لأجهزة iPhone وiPad يشغّل نموذج الدردشة على الجهاز بعد تنزيل واحد بحجم نحو 2 GB.** أُضيف بعد المقارنة الرئيسية، لذلك لا يظهر في جدول المقارنة ولم يكن جزءًا من اختبارنا. لا يعرض App Store أي تحديث منذ 23 يناير 2026، فقد يكون التطبيق غير مُصان.',
+        items: [
+          '**الميزات:** دردشة رفيق بذاكرة للاسم والتفضيلات والمحادثات السابقة، ومنذ الإصدار 1.6 يوميات بـ 10 حالات مزاج وذكريات بالصور وتقويم وسلاسل أيام وملخصات يومية يولّدها الذكاء الاصطناعي. وإنشاء الصور الرمزية المميز الاختياري هو، بحسب الصانع، الميزة السحابية الوحيدة.',
+          '**المتطلبات والسعر:** iOS أو iPadOS 18.6 أو أحدث. مجاني التنزيل؛ يعرض App Store عمليات شراء داخل التطبيق (Premium بسعر $2.99 شهريًا أو $29.99 سنويًا، و10 عمليات إنشاء صور رمزية بسعر $1.99). بالإنجليزية فقط على App Store.',
+          '**الخصوصية والترخيص:** تقول سياسة الخصوصية إن المحادثات لا تغادر الجهاز أبدًا وإنه لا يُجمع أي شيء؛ وقد تُجمع تقارير أعطال مجهولة الهوية. مغلق المصدر.',
+          '**الصيانة:** الإصدار 1.6، حُدّث في 23 يناير 2026، ولا تحديث بعده؛ وقد يكون غير مُصان، فتحقق قبل الاعتماد عليه.',
+          '**طريقة التثبيت:** App Store.',
+        ],
+        callouts: [
+          {
+            type: 'warning',
+            text: 'لا تحديث منذ 23 يناير 2026 (الإصدار 1.6). قد يكون Colloqio غير مُصان: تحقق من أنه ما زال يعمل على إصدار iOS لديك قبل الاعتماد عليه.',
+          },
+          {
+            type: 'tip',
+            text: 'التفاصيل أعلاه مصدرها صفحة App Store وموقع الصانع؛ ولم تختبر PromptQuorum تطبيق Colloqio على هاتف. Colloqio ليس نصيحة طبية ولا رعاية طبية. التفاصيل الكاملة: [مراجعة Colloqio](/ar/power-local-llm/colloqio-review).',
           },
         ],
       },
