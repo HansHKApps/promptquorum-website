@@ -463,6 +463,7 @@ export const LOCAL_AI_APP_SLUG_TO_KEY: Record<string, string> = {
   'thunai-edge':                            'thunai-edge',
   'loyal-ai':                               'loyal-ai',
   'weknora': 'weknora',
+  'pandawiki': 'pandawiki',
 }
 
 export const LOCAL_AI_APP_SLUGS: string[] = Object.keys(LOCAL_AI_APP_SLUG_TO_KEY)

@@ -1359,6 +1359,7 @@ const HUB_THEMES: Array<{
       'affine-review',
       'silverbullet-review',
       'docmost-review',
+      'pandawiki-review',
       'weknora-review',
       'localsr-review',
       'mercury-cli-review',

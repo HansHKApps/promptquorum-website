@@ -955,6 +955,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'fish-speech-review',
   'mtplx-review',
   'weknora-review',
+  'pandawiki-review',
 
 ])
 
