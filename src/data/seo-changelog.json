@@ -126105,5 +126105,57 @@
       "period": "2026-09-24..2026-12-22 (90d, page+query)"
     },
     "deployedAt": null
+  },
+  {
+    "id": "df6442d5-2b44-4d5a-8b43-96b7cbd664be",
+    "slug": "/prompt-bites/is-balcony-solar-legal-vermont",
+    "date": "2026-12-22T18:06:41.479Z",
+    "fields": [
+      {
+        "field": "seoTitle",
+        "old": "Is Balcony Solar Legal in Vermont? | Prompt Bites | PromptQuorum",
+        "new": "Is Plug-In Solar Legal in Vermont? Act 149 Rules, 1,200 W"
+      }
+    ],
+    "reason": "Full refresh batch 3: rewritten from Act 149 enacted text; title framed on plug-in solar and Vermont law queries",
+    "queries": [
+      "vermont plug in solar law",
+      "balcony solar vermont",
+      "is plug in solar legal in vermont"
+    ],
+    "baseline": {
+      "position": 9.97,
+      "impressions": 86,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24 to 2026-12-22 (90d, EN)"
+    },
+    "deployedAt": null
+  },
+  {
+    "id": "fe4d7388-78d2-4a71-ba37-48c7296cd6fa",
+    "slug": "/prompt-bites/is-balcony-solar-legal-vermont",
+    "date": "2026-12-22T18:06:41.630Z",
+    "fields": [
+      {
+        "field": "metaDescription",
+        "old": "Yes — in effect since July 1, 2026 under S.202/H.598. 1,200W cap, UL 3700 certification explicitly required, net metering excluded. Quick answer from PromptQuorum.",
+        "new": "Vermont Act 149 (S.202) took effect July 1, 2026: 1,200 W cap per meter, smart meter needed, UL 3700 in the definition, no net metering. Quick answer."
+      }
+    ],
+    "reason": "Full refresh batch 3: meta description now names Act 149 (S.202), 1,200 W cap, smart meter, UL 3700, net metering; H.598 label removed",
+    "queries": [
+      "vermont plug in solar law",
+      "balcony solar vermont",
+      "is plug in solar legal in vermont"
+    ],
+    "baseline": {
+      "position": 9.97,
+      "impressions": 86,
+      "clicks": 0,
+      "ctr": 0,
+      "period": "2026-09-24 to 2026-12-22 (90d, EN)"
+    },
+    "deployedAt": null
   }
 ]
