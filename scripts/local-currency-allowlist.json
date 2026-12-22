@@ -32,6 +32,10 @@
     "src/lib/power-local-llm/articles/perfect-memory-review.ts": {
       "reason": "All dollar amounts are vendor-billed USD plan prices from Perfect Memory LLC: Free $0, Pro $15 a month billed yearly (a maker blog post names $19 monthly), Pro Offline $79 one-time, and the Dayflow Pro $20 a month figure from its own review; no hardware or retail prices.",
       "date": "2026-12-22"
+    },
+    "src/lib/power-local-llm/articles/univocal-review.ts": {
+      "reason": "All dollar amounts are Univocal's own vendor-billed USD prices on its purchase page: one-time $39 licence and the $27.30 holiday price; no hardware, shop or retail prices.",
+      "date": "2026-12-22"
     }
   }
 }
