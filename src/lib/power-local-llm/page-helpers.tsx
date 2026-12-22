@@ -1350,6 +1350,8 @@ const HUB_THEMES: Array<{
       'affine-review',
       'silverbullet-review',
       'docmost-review',
+      'dux-review',
+      'openflowkit-review',
       'kiln-review',
       'qownnotes-review',
       'grist-review',

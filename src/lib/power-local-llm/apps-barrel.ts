@@ -205,6 +205,8 @@ import { app as app_netron } from './apps/netron'
 import { app as app_turnstone } from './apps/turnstone'
 import { app as app_lekh_ai } from './apps/lekh-ai'
 import { app as app_docmost } from './apps/docmost'
+import { app as app_dux } from './apps/dux'
+import { app as app_openflowkit } from './apps/openflowkit'
 import { app as app_kiln } from './apps/kiln'
 import { app as app_pygpt } from './apps/pygpt'
 import { app as app_qownnotes } from './apps/qownnotes'
@@ -958,6 +960,8 @@ export const localAiApps: ToolRecord[] = [
   app_turnstone,
   app_lekh_ai,
   app_docmost,
+  app_dux,
+  app_openflowkit,
   app_kiln,
   app_pygpt,
   app_qownnotes,
