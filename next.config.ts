@@ -113,6 +113,28 @@ const nextConfig: NextConfig = {
         destination: '/:lang/prompt-bites/local-ai-trend-local-agentic-ai',
         permanent: true,
       },
+      // Year dropped from the slug (2026-12-22): local-ai-trend-2027-frontier-desktop-ai -> local-ai-trend-frontier-desktop-ai (all 9 locales).
+      {
+        source: '/prompt-bites/local-ai-trend-2027-frontier-desktop-ai',
+        destination: '/prompt-bites/local-ai-trend-frontier-desktop-ai',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/prompt-bites/local-ai-trend-2027-frontier-desktop-ai',
+        destination: '/:lang/prompt-bites/local-ai-trend-frontier-desktop-ai',
+        permanent: true,
+      },
+      // Year dropped from the slug (2026-12-22): local-ai-trend-2027-hybrid-local-cloud-routing -> local-ai-trend-hybrid-local-cloud-routing (all 9 locales).
+      {
+        source: '/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing',
+        destination: '/prompt-bites/local-ai-trend-hybrid-local-cloud-routing',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/prompt-bites/local-ai-trend-2027-hybrid-local-cloud-routing',
+        destination: '/:lang/prompt-bites/local-ai-trend-hybrid-local-cloud-routing',
+        permanent: true,
+      },
       // Year dropped from the slug (2026-12-22): balcony-solar-payback-worth-it-2026 -> balcony-solar-payback-worth-it (all 9 locales).
       {
         source: '/balcony-solar/balcony-solar-payback-worth-it-2026',
@@ -790,6 +812,17 @@ const nextConfig: NextConfig = {
         source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/power-local-llm/local-llm-software-directory',
         destination: '/:lang/directory',
         statusCode: 301,
+      },
+      // Year dropped from the slug (2026-12-22): sensor-fusion-smart-home-2027 -> sensor-fusion-smart-home (all 9 locales).
+      {
+        source: '/smart-home/sensor-fusion-smart-home-2027',
+        destination: '/smart-home/sensor-fusion-smart-home',
+        permanent: true,
+      },
+      {
+        source: '/:lang(de|fr|ja|zh|es|pt|ar|ko)/smart-home/sensor-fusion-smart-home-2027',
+        destination: '/:lang/smart-home/sensor-fusion-smart-home',
+        permanent: true,
       },
       // Year removed from slug (2026-10-19): no year or month in URLs.
       {
