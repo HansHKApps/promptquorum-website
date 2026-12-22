@@ -860,6 +860,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'indie-ingenuity-compass-review',
   'onetrainer-review',
   'pr-agent-review',
+  'openqodex-review',
   'fabric-review',
   'bolt-diy-review',
   'myagents-review',
@@ -872,6 +873,7 @@ export const POWER_LLM_PUBLISHED_SLUGS: ReadonlySet<string> = new Set([
   'valo-review',
   'webbrain-review',
   'nativemind-review',
+  'audiosmith-review',
   'atomic-review',
   // Wafflenote review (Voice, Speech & Multimodal, bot-free meeting notes, local by default) — 2026-12-04
   'wafflenote-review',

@@ -1519,6 +1519,11 @@
     "urlSlug": "nativemind-review",
     "url": "/power-local-llm/nativemind-review"
   },
+  "audiosmith": {
+    "cluster": "power-local-llm",
+    "urlSlug": "audiosmith-review",
+    "url": "/power-local-llm/audiosmith-review"
+  },
   "atomic": {
     "cluster": "power-local-llm",
     "urlSlug": "atomic-review",
@@ -2608,6 +2613,11 @@
     "cluster": "power-local-llm",
     "urlSlug": "pr-agent-review",
     "url": "/power-local-llm/pr-agent-review"
+  },
+  "openqodex": {
+    "cluster": "power-local-llm",
+    "urlSlug": "openqodex-review",
+    "url": "/power-local-llm/openqodex-review"
   },
   "fabric": {
     "cluster": "power-local-llm",

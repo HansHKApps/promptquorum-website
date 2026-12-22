@@ -141,6 +141,7 @@ import { article as a_vow_ask_your_files_review } from './articles/vow-ask-your-
 import { article as a_indie_ingenuity_compass_review } from './articles/indie-ingenuity-compass-review'
 import { article as a_onetrainer_review } from './articles/onetrainer-review'
 import { article as a_pr_agent_review } from './articles/pr-agent-review'
+import { article as a_openqodex_review } from './articles/openqodex-review'
 import { article as a_fabric_review } from './articles/fabric-review'
 import { article as a_bolt_diy_review } from './articles/bolt-diy-review'
 import { article as a_librephotos_review } from './articles/librephotos-review'
@@ -636,6 +637,7 @@ import { article as a_orca_review } from './articles/orca-review'
 import { article as a_valo_review } from './articles/valo-review'
 import { article as a_webbrain_review } from './articles/webbrain-review'
 import { article as a_nativemind_review } from './articles/nativemind-review'
+import { article as a_audiosmith_review } from './articles/audiosmith-review'
 import { article as a_atomic_review } from './articles/atomic-review'
 import { article as a_reactive_resume_review } from './articles/reactive-resume-review'
 import { article as a_t3_code_review } from './articles/t3-code-review'
@@ -1042,6 +1044,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'indie-ingenuity-compass-review': a_indie_ingenuity_compass_review,
   'onetrainer-review': a_onetrainer_review,
   'pr-agent-review': a_pr_agent_review,
+  'openqodex-review': a_openqodex_review,
   'fabric-review': a_fabric_review,
   'bolt-diy-review': a_bolt_diy_review,
   'librephotos-review': a_librephotos_review,
@@ -1322,6 +1325,7 @@ export const powerLLMContent: Record<string, Partial<Record<Language, LLMArticle
   'valo-review':                                         a_valo_review,
   'webbrain-review':                                     a_webbrain_review,
   'nativemind-review':                                   a_nativemind_review,
+  'audiosmith-review':                                   a_audiosmith_review,
   'atomic-review':                                       a_atomic_review,
   'reactive-resume-review':                              a_reactive_resume_review,
   't3-code-review':                                      a_t3_code_review,
