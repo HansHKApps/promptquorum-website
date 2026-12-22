@@ -75,14 +75,14 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "row-bot-review",
-        "title": "Row-Bot Review: Local-First AI Assistant",
-        "url": "/power-local-llm/row-bot-review",
+        "slug": "pygpt-review",
+        "title": "PyGPT Review: Open-Source Desktop AI Assistant for Windows, Linux and macOS",
+        "url": "/power-local-llm/pygpt-review",
         "dateModified": "2026-12-22",
         "tier": "about"
       }
     ],
-    "totalCount": 458,
+    "totalCount": 459,
     "capped": true
   },
   "llama.cpp": {
@@ -4148,7 +4148,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 29,
+    "totalCount": 30,
     "capped": true
   },
   "Haystack": {
@@ -18341,6 +18341,20 @@
     "totalCount": 1,
     "capped": false
   },
+  "PyGPT": {
+    "articles": [
+      {
+        "cluster": "power-local-llm",
+        "slug": "pygpt-review",
+        "title": "PyGPT Review: Open-Source Desktop AI Assistant for Windows, Linux and macOS",
+        "url": "/power-local-llm/pygpt-review",
+        "dateModified": "2026-12-22",
+        "tier": "about"
+      }
+    ],
+    "totalCount": 1,
+    "capped": false
+  },
   "QOwnNotes": {
     "articles": [
       {
@@ -18350,9 +18364,17 @@
         "url": "/power-local-llm/qownnotes-review",
         "dateModified": "2026-12-22",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "local-llm-knowledge-retrieval-compared",
+        "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
+        "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
+        "dateModified": "2026-11-20",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "Kelivo": {
